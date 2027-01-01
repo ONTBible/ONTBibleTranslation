@@ -15,19 +15,19 @@
 
 [[Mōʾāv]] ist ==das Volk von Kəmōsh==: *ʿam Kəmōsh* (עַם כְּמוֹשׁ), sagt ein Lied, das die *Tōřāh* anführt (*Numeri* 21:29). Und dieses Lied erzählt von einem Gott, der ==seine eigenen Söhne als Flüchtlinge und seine Töchter in die Gefangenschaft ausliefert== an [[Siḥon|Sīḥōn]], den König der [[ʾĔmořī]].
 
-[[Yiftaḥ|Yiftāḥ]], der [[Yisřāʾél]] richtet, spricht zum König der Söhne von [[ʿAmmōn]] in der Sprache der Grenze: „Was Kəmōsh, dein **ʾĕlohīm**, dir zum Besitz gibt, besitzt du das nicht? Und alles, was **YHWH**, unser **ʾĔlohīm**, vor uns enteignet hat, das besitzen wir“ (*Richter* 11:24). Seltsam ist, dass Kəmōsh der Gott von [[Moʾav|Mōʾāv]] ist und nicht von [[ʿAmmon|ʿAmmōn]]; mehrere Gelehrte sehen darin einen Fehler der Abschrift oder der Erzählung. Der Text erklärt es nicht. Er lässt einen Mann mit den Worten des anderen argumentieren und weist ihn nicht zurecht.
+[[Yiftaḥ|Yiftāḥ]], der [[YisřāʾÉl]] richtet, spricht zum König der Söhne von [[ʿAmmōn]] in der Sprache der Grenze: „Was Kəmōsh, dein **ʾĕlohīm**, dir zum Besitz gibt, besitzt du das nicht? Und alles, was **YHWH**, unser **ʾĔlohīm**, vor uns enteignet hat, das besitzen wir“ (*Richter* 11:24). Seltsam ist, dass Kəmōsh der Gott von [[Moʾav|Mōʾāv]] ist und nicht von [[ʿAmmon|ʿAmmōn]]; mehrere Gelehrte sehen darin einen Fehler der Abschrift oder der Erzählung. Der Text erklärt es nicht. Er lässt einen Mann mit den Worten des anderen argumentieren und weist ihn nicht zurecht.
 
-Dann spricht [[Yirmeyahu|Yiřməyāhū]] sein Ende aus: Kəmōsh ==wird ins Exil gehen, mit seinen **kohănīm** und seinen Oberen== (*Jeremia* 48:7). Der Gott, der sein Volk tragen sollte, wird mit ihm fortgetragen. Und [[Mōʾāv]] wird sich für Kəmōsh schämen, ==wie sich das Haus [[Yisřāʾél]] für [[Bet-ʾEl|Béth-ʾÉl]] geschämt hat==, auf das es vertraute (48:13) — der Text stellt den Gott des Nachbarn und das Heiligtum von [[Yisřāʾél]] in dieselbe Zeile.
+Dann spricht [[Yirmeyahu|YiřməYāhū]] sein Ende aus: Kəmōsh ==wird ins Exil gehen, mit seinen **kohănīm** und seinen Oberen== (*Jeremia* 48:7). Der Gott, der sein Volk tragen sollte, wird mit ihm fortgetragen. Und [[Mōʾāv]] wird sich für Kəmōsh schämen, ==wie sich das Haus [[YisřāʾÉl]] für [[Bet-ʾEl|Béth-ʾÉl]] geschämt hat==, auf das es vertraute (48:13) — der Text stellt den Gott des Nachbarn und das Heiligtum von [[YisřāʾÉl]] in dieselbe Zeile.
 
 ## Der Stein des Königs von Mōʾāv
 
-Im 9. Jahrhundert vor unserer Zeitrechnung lässt ein König von [[Mōʾāv]], [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] (Mescha), eine Stele beschriften. Er schreibt darauf, dass [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], der König von [[Yisřāʾél]], ==[[Moʾav|Mōʾāv]] viele Tage lang unterdrückte, weil Kəmōsh über sein Land zornig war==; dann, dass Kəmōsh zu ihm sagte „geh“ und dass er seine Städte zurückeroberte. In [[Nevo|Nəvō]], sagt er, nahm er die Geräte von **YHWH** und schleifte sie vor Kəmōsh.
+Im 9. Jahrhundert vor unserer Zeitrechnung lässt ein König von [[Mōʾāv]], [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] (Mescha), eine Stele beschriften. Er schreibt darauf, dass [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], der König von [[YisřāʾÉl]], ==[[Moʾav|Mōʾāv]] viele Tage lang unterdrückte, weil Kəmōsh über sein Land zornig war==; dann, dass Kəmōsh zu ihm sagte „geh“ und dass er seine Städte zurückeroberte. In [[Nevo|Nəvō]], sagt er, nahm er die Geräte von **YHWH** und schleifte sie vor Kəmōsh.
 
 Der Stein ist ein Block aus schwarzem Basalt. Er wurde in Dhiban gefunden, östlich des Salzmeers, und er ist heute im Louvre.
 
 Es ist eine der ältesten Erwähnungen von **YHWH** außerhalb des Korpus. Und es ist ==derselbe Gedankengang wie in *Shofətīm*==, von der anderen Seite der Grenze aus: Ein Volk wird ausgeliefert, wenn sein Gott sich von ihm abwendet, und aufgerichtet, wenn er zurückkommt.
 
-Der hebräische Text erzählt vom Aufstand desselben Königs und vom Feldzug, der darauf folgt (*2. Könige* 3:4-27). [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], belagert, bringt seinen erstgeborenen Sohn auf der Mauer als **ʿolāh** dar, ==„und es kam ein großer Zorn über [[Yisřāʾél]]“== (3:27). Der Text sagt nicht, wessen Zorn.
+Der hebräische Text erzählt vom Aufstand desselben Königs und vom Feldzug, der darauf folgt (*2. Könige* 3:4-27). [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], belagert, bringt seinen erstgeborenen Sohn auf der Mauer als **ʿolāh** dar, ==„und es kam ein großer Zorn über [[YisřāʾÉl]]“== (3:27). Der Text sagt nicht, wessen Zorn.
 
 ## Siehe auch
 
@@ -46,3 +46,5 @@ Die Götter der Nachbarn, denen [[Shelomoh|Shəlomoh]] neben ihm gedient hat: [[
 3645 · כְּמוֹשׁ
 
 In *Jeremia* 48:7 schreibt der Text כמיש (*Kəmīsh*), und man liest *Kəmōsh*: eine Variante der Abschrift, auf die die Schreiber der Vokalpunkte hingewiesen haben, ohne sie zu berichtigen.
+
+Nature : dieu

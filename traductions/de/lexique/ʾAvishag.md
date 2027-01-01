@@ -14,13 +14,13 @@
 
 ## Um einen alten König zu wärmen
 
-[[Dawid|Dāwid]] ist sehr alt. Man deckt ihn mit Kleidern zu, und ihm ist immer noch kalt. Seine Diener lassen in ganz [[Yisraʾel|Yisřāʾél]] ein schönes junges Mädchen suchen, das an seiner Seite schlafen soll. Sie finden ʾĂvīshag, eine [[Shunem|Shūnammīth]], das heißt eine Tochter von [[Shunem|Shūném]] (*1. Könige* 1:3).
+[[Dawid|Dāwid]] ist sehr alt. Man deckt ihn mit Kleidern zu, und ihm ist immer noch kalt. Seine Diener lassen in ganz [[Yisraʾel|YisřāʾÉl]] ein schönes junges Mädchen suchen, das an seiner Seite schlafen soll. Sie finden ʾĂvīshag, eine [[Shunem|Shūnammīth]], das heißt eine Tochter von [[Shunem|Shūném]] (*1. Könige* 1:3).
 
 Sie pflegt den König und dient ihm. Die Erzählung fügt hinzu: „*Und der **mèlèkh** erkannte sie nicht*“ (*1. Könige* 1:4). Er vereinigte sich nicht mit ihr. Sie ist im Zimmer, als [[Bat-Shevaʿ|Bath-Shèvaʿ]] kommt und den Thron für ihren Sohn [[Shelomoh|Shəlomoh]] erbittet (*1. Könige* 1:15).
 
 ## Zur Frau erbeten
 
-[[Dawid|Dāwid]] ist tot, und [[Shelomoh|Shəlomoh]] ist König. Sein älterer Bruder [[ʾAdoniyyah|ʾĂdoniyyāhū]], der den Thron wollte, lässt um ʾĂvīshag als **ʾishshāh** bitten, als Ehefrau. [[Bat-Shevaʿ|Bath-Shèvaʿ]] überbringt die Bitte. Sie spricht von einer ganz kleinen Sache.
+[[Dawid|Dāwid]] ist tot, und [[Shelomoh|Shəlomoh]] ist König. Sein älterer Bruder [[ʾAdoniyyah|ʾĂdoniYYāhū]], der den Thron wollte, lässt um ʾĂvīshag als **ʾishshāh** bitten, als Ehefrau. [[Bat-Shevaʿ|Bath-Shèvaʿ]] überbringt die Bitte. Sie spricht von einer ganz kleinen Sache.
 
 [[Shelomoh|Shəlomoh]] antwortet: „*Bitte doch gleich um das Königtum für ihn!*“ (*1. Könige* 2:22). Wer die Frau nimmt, die beim alten König schlief, der zielt für ihn auf dessen Platz. ==Er lässt seinen Bruder noch am selben Tag töten.== ʾĂvīshag hat in der ganzen Geschichte kein Wort gesagt. Der Text erzählt nicht, was aus ihr wurde.
 
@@ -32,3 +32,5 @@ Sie pflegt den König und dient ihm. Die Erzählung fügt hinzu: „*Und der **m
 ## Source
 
 49 · אֲבִישַׁג
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 C'est un village d'exilés. Des gens de [[Yehudah|Yəhūdāh]], déportés à [[Bavel|Bāvèl]], vivent là, au bord du [[Kevar|Kəvāř]].
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] vient de voir les **shāmayim** s'ouvrir. On l'envoie parler aux siens. Il arrive chez eux, et il n'ouvre pas la bouche : « *Je m'assis là sept jours, hébété, au milieu d'eux* » (*Ézéchiel* 3:15). ==Avant de leur parler, il reste assis là où ils sont assis.==
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] vient de voir les **shāmayim** s'ouvrir. On l'envoie parler aux siens. Il arrive chez eux, et il n'ouvre pas la bouche : « *Je m'assis là sept jours, hébété, au milieu d'eux* » (*Ézéchiel* 3:15). ==Avant de leur parler, il reste assis là où ils sont assis.==
 
 ## La ville d'aujourd'hui
 
@@ -23,7 +23,7 @@ La grande ville au bord de la mer, à côté de [[Yafo|Yāfō]], porte ce nom de
 
 ## Voir aussi
 
-Celui qui s'y assoit : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. L'eau qui passe là : le [[Kevar|Kəvāř]]. Le pays : [[Bavel|Bāvèl]].
+Celui qui s'y assoit : [[Yeḥezqeʾl|YəḥèzqÉʾl]]. L'eau qui passe là : le [[Kevar|Kəvāř]]. Le pays : [[Bavel|Bāvèl]].
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Celui qui s'y assoit : [[Yeḥezqeʾl|Yəḥèzqéʾl]]. L'eau qui passe là : l
 ## Source
 
 8512 · תֵּל אָבִיב
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Known through a son
 
-[[Shelomoh|Shəlomoh]] divides [[Yisraʾel|Yisřāʾél]] among twelve stewards. Each one has to feed the house of the **mèlèkh** for one month of the year (*1 Kings* 4:7).
+[[Shelomoh|Shəlomoh]] divides [[Yisraʾel|YisřāʾÉl]] among twelve stewards. Each one has to feed the house of the **mèlèkh** for one month of the year (*1 Kings* 4:7).
 
 The first on the list is in charge of the hill country of [[ʾEfrayim|ʾÈfřayim]]. The verse calls him only [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], “*son of Ḥūř*”, without giving any other name (*1 Kings* 4:8). This is how the father's name was kept. We know nothing more about this man.
 
@@ -28,7 +28,7 @@ Three other people bear it.
 
 - [[Ḥur-de-Yehudah|Ḥūř of Yəhūdāh]]
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh of Midyān]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, father of Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, father of ŘəfāYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · חוּר
 
 Several people bear this name; the number 1133 belongs to all of them.
+
+Nature : personne

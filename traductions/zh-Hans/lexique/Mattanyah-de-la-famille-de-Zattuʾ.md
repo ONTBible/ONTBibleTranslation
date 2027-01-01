@@ -1,4 +1,4 @@
-# Zattūʾ（扎特图¯′）家族的 Mattanyāh（玛特塔恩雅¯°）
+# Zattūʾ（扎特图¯′）家族的 MattanYāh（玛特塔恩雅¯°）
 
 ## 读音
 
@@ -10,23 +10,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mattanyāh* / מַתַּנְיָה）（玛特塔恩雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*MattanYāh* / מַתַּנְיָה）（玛特塔恩雅¯°）的意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## Zattūʾ（扎特图¯′）家族的第三个
 
-前后只隔一节，两个家族各有一个 Mattanyāh（玛特塔恩雅¯°）。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家族把[[Mattanyah-de-la-famille-de-ʿElam|他们的那一个]]列在第一位。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）家族把这一个列在第三位，在 [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）和 [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]（艾勒雅¯席¯弗）后面（*以斯拉记* 10:26-27）。他也娶了外族女人。从十月初一起，一些按名字选出来的家族首领和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一同坐下来，审查这些婚姻（*以斯拉记* 10:16）。
+前后只隔一节，两个家族各有一个 MattanYāh（玛特塔恩雅¯°）。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家族把[[Mattanyah-de-la-famille-de-ʿElam|他们的那一个]]列在第一位。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）家族把这一个列在第三位，在 [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）和 [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]（艾勒雅¯席¯弗）后面（*以斯拉记* 10:26-27）。他也娶了外族女人。从十月初一起，一些按名字选出来的家族首领和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一同坐下来，审查这些婚姻（*以斯拉记* 10:16）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mattanyāh（玛特塔恩雅¯°）]]
-- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Mattanyāh（玛特塔恩雅¯°）]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Mattanyāh（玛特塔恩雅¯°）]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（玛特塔恩雅¯°），ʿUzzī（伍兹济¯）的曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（玛特塔恩雅¯°），Ḥānān（海¯纳¯恩）的祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（玛特塔恩雅¯°），Yəʿīʾél（耶依¯埃勒）的父亲]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（玛特塔恩雅¯°），领唱赞美的人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 MattanYāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 MattanYāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 MattanYāh（玛特塔恩雅¯°）]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh（玛特塔恩雅¯°），ʿUzzī（伍兹济¯）的曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh（玛特塔恩雅¯°），Ḥānān（海¯纳¯恩）的祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh（玛特塔恩雅¯°），YəʿīʾÉl（耶依¯埃勒）的父亲]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh（玛特塔恩雅¯°），领唱赞美的人]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · מַתַּנְיָה
 
 叫这个名字的不止一个人；编号 4983 是他们共用的。
+
+Nature : personne

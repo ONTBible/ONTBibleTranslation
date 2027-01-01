@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は神の家の前の広場を離れ、ある部屋に引きこもります。ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の息子[[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]]（イェ˘ホーʿハーナーン）の部屋です（*エズラ記* 10:6）。この父については、これ以上のことは分かっていません。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代の大**kohén**（コヘーン）も[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）といい、その子孫には[[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]]（ヨーʿハーナーン）がいます。同じ家族だと考える人が大勢います。けれどもこれはよくある名で、節は何の称号も記していません。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代の大**kohén**（コヘーン）も[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）といい、その子孫には[[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]]（ヨーʿハーナーン）がいます。同じ家族だと考える人が大勢います。けれどもこれはよくある名で、節は何の称号も記していません。
 
 ## あわせて読む
 
@@ -30,7 +30,7 @@
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Bānī（バーニー）の第二の一族の人]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、よその国の女性をめとった歌い手]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yōyāqīm（ヨーヤーʿキーㇺ）の息子]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、倉を受け持つkohén（コヘーン）]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、第十一の組のkohén（コヘーン）]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、羊の門を建てる人]]
@@ -46,3 +46,5 @@
 — · אֶלְיָשִׁיב
 
 この名を持つ人は何人もいます。475番は、その全員に共通の番号です。
+
+Nature : personne

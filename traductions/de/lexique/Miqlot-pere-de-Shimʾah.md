@@ -15,7 +15,7 @@
 
 Die Liste von [[Binyamin|Binyāmin]] nennt die Söhne des Gründers von [[Givʿon|Givʿōn]], dann geht sie weiter: „*und Miqlōth zeugte [[Shimʾah-fils-de-Miqlot|Shimʾāh]]*“ (*1. Chronik* 8:32). Man weiß nicht, woher dieser Miqlōth kommt, denn er ist nicht vorgestellt worden.
 
-Das nächste Kapitel nimmt dieselbe Liste wieder auf. Dort steht sein Name an seinem Platz, am Ende der Söhne von [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], nach [[Zekher|Zəkhařyāh]] (*1. Chronik* 9:37). Ein Abschreiber hat ihn an der ersten Stelle wohl übersprungen.
+Das nächste Kapitel nimmt dieselbe Liste wieder auf. Dort steht sein Name an seinem Platz, am Ende der Söhne von [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], nach [[Zekher|ZəkhařYāh]] (*1. Chronik* 9:37). Ein Abschreiber hat ihn an der ersten Stelle wohl übersprungen.
 
 ## Zwischen Givʿōn und Yəřūshālayim
 
@@ -25,7 +25,7 @@ Von Miqlōth kennt man einen einzigen Sohn, [[Shimʾah-fils-de-Miqlot|Shimʾāh]
 
 ## Siehe auch
 
-Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], der Vater.
+Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], der Vater.
 
 Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]] und [[Zekher|Zèkhèř]].
 
@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 — · מִקְלוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4732 gehört ihnen allen.
+
+Nature : personne

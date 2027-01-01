@@ -27,3 +27,5 @@ El capítulo siguiente pasa a la casa de su gemelo, [[Yaʿaqov-fils-de-Yitsḥaq
 ## Source
 
 5902 · עִירָם
+
+Nature : personne

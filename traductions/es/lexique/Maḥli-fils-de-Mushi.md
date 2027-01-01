@@ -52,3 +52,5 @@ Otra persona lo lleva.
 — · מַחְלִי
 
 Varias personas llevan este nombre; el número 4249 es el de todas ellas.
+
+Nature : personne

@@ -30,3 +30,5 @@
 ## Source
 
 6067 · עֲנָת
+
+Nature : personne

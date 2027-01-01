@@ -20,7 +20,7 @@ Quizá ya conoces la palabra. La Reina-Valera de 1960 escribe «el Seol»: es es
 
 El texto lo describe sobre todo por lo que falta. Allí ya no se alaba a **YHWH** (Salmos 6:6 (6:5)). No hay «*ni obra, ni cálculo, ni* **daʿath**, *ni* **ḥokhmāh**» (Eclesiastés 9:10). Es «*el país del olvido*» (Salmos 88:13 (88:12)). Nadie atormenta a nadie. ==Todo se ha parado.==
 
-Y sin embargo, alguna vez se habla. Llega el rey de [[Bavel|Bāvèl]], y las sombras de los reyes se levantan de sus tronos: «*también tú, sin fuerza, como nosotros*» (Isaías 14:9-10). Es un canto de burla. [[Yeḥezqeʾl|Yəḥèzqéʾl]] tiene uno parecido (Ezequiel 32:21). Ahí los muertos no callan.
+Y sin embargo, alguna vez se habla. Llega el rey de [[Bavel|Bāvèl]], y las sombras de los reyes se levantan de sus tronos: «*también tú, sin fuerza, como nosotros*» (Isaías 14:9-10). Es un canto de burla. [[Yeḥezqeʾl|YəḥèzqÉʾl]] tiene uno parecido (Ezequiel 32:21). Ahí los muertos no callan.
 
 ## No es el infierno
 

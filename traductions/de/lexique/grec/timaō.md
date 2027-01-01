@@ -10,7 +10,7 @@
 
 Das Verb (*timaō* / τιμάω) kommt von *timē*, das zugleich der Preis und die Ehre ist. Es behält beide Seiten: den Wert einer Sache festsetzen und jemanden so behandeln, wie er es wert ist.
 
-Der erste Sinn kommt nur in einem Vers vor. Dreißig Silberstücke sind dort „*der Preis des* tetimēmenou, *den einige von den Söhnen von* [[Yisraʾel|Yisřāʾél]] etimēsanto“ (*Matthäus* 27:9). ==Man hat ihn geschätzt wie eine Ware.==
+Der erste Sinn kommt nur in einem Vers vor. Dreißig Silberstücke sind dort „*der Preis des* tetimēmenou, *den einige von den Söhnen von* [[Yisraʾel|YisřāʾÉl]] etimēsanto“ (*Matthäus* 27:9). ==Man hat ihn geschätzt wie eine Ware.==
 
 ### Vater und Mutter
 

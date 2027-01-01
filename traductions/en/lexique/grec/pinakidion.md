@@ -10,7 +10,7 @@
 
 It is a tablet for writing, and a small one: (*pinakidion* / πινακίδιον) is a diminutive from the family of *pinax*, the board.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] can no longer speak. His son has just been born, and those around want to give the child his father's name. The mother refuses. So they ask the father by signs. “*Having asked for a* pinakidion, *he wrote, saying:* ‘[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *is his name.’ And all were amazed*” (*Luke* 1:63).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] can no longer speak. His son has just been born, and those around want to give the child his father's name. The mother refuses. So they ask the father by signs. “*Having asked for a* pinakidion, *he wrote, saying:* ‘[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *is his name.’ And all were amazed*” (*Luke* 1:63).
 
 The written sentence is in the present. The child ==already has== his **shém**.
 

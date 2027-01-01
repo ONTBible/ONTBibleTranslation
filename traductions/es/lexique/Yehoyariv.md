@@ -15,7 +15,7 @@
 
 ## El primer nombre que sale
 
-Veinticuatro familias de **kohănīm** esperan. Todas servirán en la casa de **YHWH**, pero hace falta un orden. Para no favorecer a nadie, se echa a suertes. «*La primera suerte salió para Yəhōyāřīv*» (*1 Crónicas* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] lo escribe en lo alto de su lista. Después de la vuelta de [[Bavel|Bāvèl]], el mismo nombre, un poco acortado en [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], lo lleva todavía una familia de **kohănīm** (*Nehemías* 12:19).
+Veinticuatro familias de **kohănīm** esperan. Todas servirán en la casa de **YHWH**, pero hace falta un orden. Para no favorecer a nadie, se echa a suertes. «*La primera suerte salió para Yəhōyāřīv*» (*1 Crónicas* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] lo escribe en lo alto de su lista. Después de la vuelta de [[Bavel|Bāvèl]], el mismo nombre, un poco acortado en [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], lo lleva todavía una familia de **kohănīm** (*Nehemías* 12:19).
 
 ## Cómo lo sabemos
 
@@ -27,3 +27,5 @@ Veinticuatro familias de **kohănīm** esperan. Todas servirán en la casa de **
 — · יְהוֹיָרִיב
 
 El número 3080 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

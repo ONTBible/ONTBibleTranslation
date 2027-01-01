@@ -19,7 +19,7 @@
 
 En español lo más parecido es una palabra suelta, *ambos*: solo sirve para dos. El hebreo lleva ese «ambos» metido en el final del nombre.
 
-Solo los nombres lo llevan: ni los verbos, ni los adjetivos. Y sigue pegado al par aunque la cuenta pase de dos. Los seres que [[Yeshaʿyahu|Yəshaʿyāhū]] ve alrededor del trono tienen «*seis alas*», y «alas» conserva ahí la forma de dos (*Isaías* 6:2).
+Solo los nombres lo llevan: ni los verbos, ni los adjetivos. Y sigue pegado al par aunque la cuenta pase de dos. Los seres que [[Yeshaʿyahu|YəshaʿYāhū]] ve alrededor del trono tienen «*seis alas*», y «alas» conserva ahí la forma de dos (*Isaías* 6:2).
 
 Cuidado con dos palabras muy conocidas: **shāmayim**, los cielos, y *mayim*, las aguas. Terminan también en *-ayim*, y a menudo se las toma por duales. Los gramáticos explican que ==no lo son==: son plurales que solo lo parecen. No hay «dos cielos» escondidos en la palabra.
 

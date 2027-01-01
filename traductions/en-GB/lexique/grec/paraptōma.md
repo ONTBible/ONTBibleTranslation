@@ -22,7 +22,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, gives it no fixed cou
 
 A person can be caught in a *paraptōma*. [[Shaʾul-de-Tarsos|Shāʾūl]] then asks that this person be set straight “*in a* **řūaḥ** *of gentleness*” (*Galatians* 6:1). And [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ties two acts together: “*if you release people from their* paraptōmata, *your Father of the* **shāmayim** *will release you too*” (*Matthew* 6:14).
 
-Nine of the nineteen uses are in the letter to the Romans. There [[Shaʾul-de-Tarsos|Shāʾūl]] asks about [[Yisraʾel|Yisřāʾél]]: “*did they stumble so as to fall? Certainly not! But through their* paraptōmati, *deliverance has come to the* **gōyim**” (*Romans* 11:11).
+Nine of the nineteen uses are in the letter to the Romans. There [[Shaʾul-de-Tarsos|Shāʾūl]] asks about [[Yisraʾel|YisřāʾÉl]]: “*did they stumble so as to fall? Certainly not! But through their* paraptōmati, *deliverance has come to the* **gōyim**” (*Romans* 11:11).
 
 ## How we know this
 

@@ -34,3 +34,5 @@
 ## Source
 
 1043 · בֵּית עֲנָת
+
+Nature : lieu

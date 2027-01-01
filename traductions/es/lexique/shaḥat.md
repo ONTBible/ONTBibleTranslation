@@ -10,7 +10,7 @@
 
 ## Una palabra de taller y de campo
 
-Toma un cinturón de lino. [[Yirmeyahu|Yiřməyāhū]] lo entierra cerca de un río, vuelve mucho tiempo después y lo saca: está *nishḥath*, echado a perder, «*ya no sirve para nada*» (*Jeremías* 13:7). Ve luego al taller del alfarero. La vasija que está torneando se le echa a perder en la mano. Es el mismo verbo, y él hace otra con el mismo barro (*Jeremías* 18:4).
+Toma un cinturón de lino. [[Yirmeyahu|YiřməYāhū]] lo entierra cerca de un río, vuelve mucho tiempo después y lo saca: está *nishḥath*, echado a perder, «*ya no sirve para nada*» (*Jeremías* 13:7). Ve luego al taller del alfarero. La vasija que está torneando se le echa a perder en la mano. Es el mismo verbo, y él hace otra con el mismo barro (*Jeremías* 18:4).
 
 La palabra sirve para toda clase de cosas:
 

@@ -26,3 +26,5 @@ At that moment, the queen has guests of her own: she has invited the women. So t
 ## Source
 
 2242 · זֵתַר
+
+Nature : personne

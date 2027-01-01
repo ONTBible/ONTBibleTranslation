@@ -16,13 +16,13 @@
 
 ʿAvdōn is the fourth son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). Seven verses further on, [[ʿAvdon-fils-aîne-de-Maʿakhah|another ʿAvdōn]] is the eldest of a family of [[Givʿon|Givʿōn]], also from the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:30).
 
-[[ʿAvdon-fils-de-Hillel|The best known]] led [[Yisraʾel|Yisřāʾél]] for eight years. It was told of him that his forty sons and his thirty grandsons rode on seventy donkeys (*Judges* 12:14).
+[[ʿAvdon-fils-de-Hillel|The best known]] led [[Yisraʾel|YisřāʾÉl]] for eight years. It was told of him that his forty sons and his thirty grandsons rode on seventy donkeys (*Judges* 12:14).
 
 ## See also
 
 House: [[Shashaq|Shāshāq]], the father.
 
-Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] and [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## The same name
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · עַבְדּוֹן
 
 Several people bear this name; the number 5658 belongs to all of them.
+
+Nature : personne

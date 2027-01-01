@@ -37,3 +37,5 @@ Children: [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] and [[ʾAyyah-fils-de-Tsivʿon|ʾ
 — · צִבְעוֹן
 
 The number 6649 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

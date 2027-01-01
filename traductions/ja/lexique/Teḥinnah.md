@@ -32,3 +32,5 @@ Təḥinnāh（テ˘ʿヒンナー）は、[[ʾEshton|ʾÈshtōn]]（エㇱト�
 ## Source
 
 8468 · תְּחִנָּה
+
+Nature : personne

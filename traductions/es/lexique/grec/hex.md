@@ -18,7 +18,7 @@ El hombre retoma un mandamiento: «*Seis días servirás*» (*Éxodo* 20:9). El 
 
 En [[Qanah-de-Galil|Qānāh]] hay «hex *tinajas de piedra*» para la purificación de los [[Ioudaioi|Yəhūdīm]], de dos o tres medidas cada una (*Juan* 2:6). En el *Apocalipsis*, los cuatro vivientes tienen cada uno «hex *alas*» (*Apocalipsis* 4:8). Seis hermanos acompañan a [[Kefaʾ|Kéfāʾ]] a casa de un hombre de los **gōyim** (*Hechos de los Apóstoles* 11:12).
 
-Dos libros le dan la misma duración al tiempo sin lluvia de los días de [[ʾEliyyahu|ʾÉliyyāhū]]: «*tres años y* hex *meses*» (*Lucas* 4:25 ; *Santiago* 5:17).
+Dos libros le dan la misma duración al tiempo sin lluvia de los días de [[ʾEliyyahu|ʾÉliYYāhū]]: «*tres años y* hex *meses*» (*Lucas* 4:25 ; *Santiago* 5:17).
 
 ### Una fecha precisa
 

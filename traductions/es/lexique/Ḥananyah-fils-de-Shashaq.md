@@ -1,4 +1,4 @@
-# Ḥănanyāh, hijo de Shāshāq
+# ḤănanYāh, hijo de Shāshāq
 
 ## Pronunciación
 
@@ -10,39 +10,39 @@
 
 ## El **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) significa «Yāh ha mostrado su favor». *Yāh* es una forma corta de **YHWH**.
+(*ḤănanYāh* / חֲנַנְיָה) significa «Yāh ha mostrado su favor». *Yāh* es una forma corta de **YHWH**.
 
 ## Un nombre que muchos llevan
 
-Ḥănanyāh es el séptimo hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:24). El nombre es uno de los más extendidos de la Biblia.
+ḤănanYāh es el séptimo hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:24). El nombre es uno de los más extendidos de la Biblia.
 
-Uno de los que lo llevan es [[Ḥananyah-compagnon-de-Daniyyeʾl|un joven de Yəhūdāh]] llevado a [[Bavel|Bāvèl]] con [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 1:6). Otro, [[Ḥananyah-fils-de-ʿAzzur|hijo de ʿAzzūř]], viene de [[Givʿon|Givʿōn]], una ciudad de [[Binyamin|Binyāmin]], la tribu de nuestro hombre. Se opone a [[Yirmeyahu|Yiřməyāhū]] delante de todo el pueblo (*Jeremías* 28:1).
+Uno de los que lo llevan es [[Ḥananyah-compagnon-de-Daniyyeʾl|un joven de Yəhūdāh]] llevado a [[Bavel|Bāvèl]] con [[Daniyyeʾl|DāniyyÉʾl]] (*Daniel* 1:6). Otro, [[Ḥananyah-fils-de-ʿAzzur|hijo de ʿAzzūř]], viene de [[Givʿon|Givʿōn]], una ciudad de [[Binyamin|Binyāmin]], la tribu de nuestro hombre. Se opone a [[Yirmeyahu|YiřməYāhū]] delante de todo el pueblo (*Jeremías* 28:1).
 
 ## Ver también
 
 Su casa: [[Shashaq|Shāshāq]], su padre.
 
-Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] y [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] y [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## El mismo nombre
 
 Otras quince personas lo llevan.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, hijo de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, abuelo de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, el kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la familia de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compañero de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, hijo de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, hijo de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, abuelo de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, el kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Otras quince personas lo llevan.
 — · חֲנַנְיָה
 
 Varias personas llevan este nombre; el número 2608 es el de todas ellas.
+
+Nature : personne

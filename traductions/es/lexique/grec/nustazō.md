@@ -15,7 +15,7 @@ Diez muchachas esperan a un novio que se demora. Mateo distingue los dos tiempos
 
 El otro uso es una amenaza. Unos hombres engañan con palabras inventadas a los que han dado su confianza, y «*su perdición no* nustazei» (*2 Pedro* 2:3).
 
-Un salmo emplea la misma imagen para tranquilizar. El que guarda a [[Yisraʾel|Yisřāʾél]] «*no dormita ni duerme*» (*Salmos* 121:4). El primer verbo hebreo es ahí *nūm*, el que la Septuaginta, la traducción griega de la Biblia hebrea, traduce por *nustazō* en *Nahúm* 3:18.
+Un salmo emplea la misma imagen para tranquilizar. El que guarda a [[Yisraʾel|YisřāʾÉl]] «*no dormita ni duerme*» (*Salmos* 121:4). El primer verbo hebreo es ahí *nūm*, el que la Septuaginta, la traducción griega de la Biblia hebrea, traduce por *nustazō* en *Nahúm* 3:18.
 
 ## Cómo lo sabemos
 

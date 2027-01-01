@@ -30,7 +30,7 @@ Así se puede preguntar a quien está más arriba que uno. [[Dawid|Dāwid]] le p
 
 ### Los que no habían preguntado nada
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]], donde quien habla es **ʾĔlohīm**: «*Me hallaron los que no me buscaban, me mostré a los que no me* eperōtōsin» (*Romanos* 10:20). El versículo hebreo, *Isaías* 65:1, contiene los dos verbos, *shāʾal* y *dāřash*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]], donde quien habla es **ʾĔlohīm**: «*Me hallaron los que no me buscaban, me mostré a los que no me* eperōtōsin» (*Romanos* 10:20). El versículo hebreo, *Isaías* 65:1, contiene los dos verbos, *shāʾal* y *dāřash*.
 
 ## Cómo lo sabemos
 

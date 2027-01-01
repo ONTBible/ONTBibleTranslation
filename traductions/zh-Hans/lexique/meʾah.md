@@ -42,7 +42,7 @@
 
 ## Formes
 
-meʾah · meʾot · meʾat · maʾtayim
+meʾah · meʾat
 
 ## Source
 

@@ -35,3 +35,5 @@ Der, mit dem sie streiten: [[Stefanos]].
 ## Source
 
 G3032 · Λιβερτῖνος
+
+Nature : peuple

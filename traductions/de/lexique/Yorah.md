@@ -24,3 +24,5 @@ Hundertzwölf Männer dieser Familie kehren aus [[Bavel|Bāvèl]] heim. Das Buch
 ## Source
 
 3139 · יוֹרָה
+
+Nature : personne

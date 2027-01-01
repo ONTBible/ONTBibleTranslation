@@ -17,7 +17,7 @@
 
 Dort erschlagen ihn zwei seiner Söhne, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] und [[Sarʾetser|Sařʾètsèř]], mit dem Schwert. Sie fliehen in das Land [[ʾArarat|ʾĂřāřāt]], und ein anderer Sohn, [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]], herrscht an seiner Stelle (*2. Könige* 19:37; *Jesaja* 37:38).
 
-[[Sanḥeriv|Sanḥéřīv]] hatte [[Ḥizqiyyahu|Ḥizqiyyāhū]], der in [[Yerushalayim|Yəřūshālayim]] herrschte, ausrichten lassen, er solle sich nicht auf seinen Gott verlassen (*2. Könige* 19:10). ==Er selbst stirbt, während er zu seinem betet.== Der Text stellt die beiden Tatsachen hin und fügt nichts hinzu.
+[[Sanḥeriv|Sanḥéřīv]] hatte [[Ḥizqiyyahu|ḤizqiYYāhū]], der in [[Yerushalayim|Yəřūshālayim]] herrschte, ausrichten lassen, er solle sich nicht auf seinen Gott verlassen (*2. Könige* 19:10). ==Er selbst stirbt, während er zu seinem betet.== Der Text stellt die beiden Tatsachen hin und fügt nichts hinzu.
 
 ## Welcher Gott?
 
@@ -39,3 +39,5 @@ Der, der zu ihm betete: [[Sanḥeriv|Sanḥéřīv]]. Dessen Stadt: [[Ninweh|Nī
 ## Source
 
 5268 · נִסְרֹךְ
+
+Nature : dieu

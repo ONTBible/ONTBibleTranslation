@@ -13,7 +13,7 @@ Alguien habla, y el otro no se conforma con oírlo: presta oído, cede a lo que 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 143 de las 183 veces para (*shāmaʿ* / שָׁמַע | *eisakouō* / εἰσακούω), que significa oír, y también obedecer. ==Los dos sentidos caben en un solo verbo hebreo==, y el verbo griego también los lleva.
 
-Escuchar una oración, primero. Un **malʾākh** le dice a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: «*tu petición* eisēkousthē», ha sido escuchada (*Lucas* 1:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de los que multiplican las palabras y piensan que así «eisakousthēsontai», serán escuchados (*Mateo* 6:7).
+Escuchar una oración, primero. Un **malʾākh** le dice a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: «*tu petición* eisēkousthē», ha sido escuchada (*Lucas* 1:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de los que multiplican las palabras y piensan que así «eisakousthēsontai», serán escuchados (*Mateo* 6:7).
 
 Obedecer, después. [[Shaʾul-de-Tarsos|Shāʾūl]] cita la Escritura sobre un pueblo al que se le habla en una lengua extranjera, «*y ni aun así me* eisakousontai» (*1 Corintios* 14:21), no me escucharán. El hebreo de *Isaías* 28:12 tiene ahí, en efecto, *shāmaʿ*.
 

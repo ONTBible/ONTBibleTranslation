@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 — · אָחָז
 
 Mehrere Personen tragen diesen Namen; die Nummer 271 gehört ihnen allen.
+
+Nature : personne

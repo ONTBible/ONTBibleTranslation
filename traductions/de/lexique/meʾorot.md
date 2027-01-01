@@ -31,7 +31,7 @@ Beide haben einen Dienst. Die Leuchten am Himmel trennen Tag und Nacht, zeigen d
 
 Bei den Nachbarn waren Sonne und Mond Götter. In Babylonien hatte der Sonnengott Shamash seine Tempel in Sippar und in Larsa. Der Mondgott Sîn hatte die seinen vor allem in [[ʾUr Kasdim|ʾŪř]] und in [[Ḥaran|Ḥāřān]], und aus diesen beiden Städten kommt die Familie von [[ʾAvram|ʾAvřām]].
 
-[[Yisraʾel|Yisřāʾél]] kannte die Versuchung. Das Gesetz warnt: „*damit du nicht die Augen zu den* **shāmayim** *hebst, die Sonne, den Mond und die Sterne siehst, […] und dich vor ihnen niederwirfst*“ (Deuteronomium 4:19). Und unter den letzten Königen von [[Yehudah|Yəhūdāh]] wurde ihnen tatsächlich Räucherwerk verbrannt (2. Könige 23:5).
+[[Yisraʾel|YisřāʾÉl]] kannte die Versuchung. Das Gesetz warnt: „*damit du nicht die Augen zu den* **shāmayim** *hebst, die Sonne, den Mond und die Sterne siehst, […] und dich vor ihnen niederwirfst*“ (Deuteronomium 4:19). Und unter den letzten Königen von [[Yehudah|Yəhūdāh]] wurde ihnen tatsächlich Räucherwerk verbrannt (2. Könige 23:5).
 
 Viele Leser halten das Schweigen in Genesis 1 deshalb für Absicht: keine Namen, die auch Götternamen sind, nur eine Aufgabe. Der Text selbst erklärt es nicht. Und eines darf man nicht hineinlesen: „Lampe“ ist kein Spott. In [[Mitsrayim|Mitsřayim]] nannte man den Sonnengott „die lebendige Lampe“, und ein Lied von [[Dawid|Dāwid]] sagt zu **YHWH**: „*Du bist meine Lampe*“ (2. Samuel 22:29).
 

@@ -15,7 +15,7 @@ Here, both uses speak of the same journey. At the death of [[Yeshuaʿ-de-Natsrat
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] recalls this journey in a speech. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], risen from among the dead, “*was seen for many days by those who had* sunanabasin *with him from the* [[Galil|Gālīl]] *to* [[Yerushalayim|Yəřūshālayim]], *those who are now his witnesses to the people*” (*Acts of the Apostles* 13:31). ==The witnesses are those who made the climb.==
 
-The Septuagint, the Greek translation of the Hebrew Bible, has the same verb at the departure from [[Mitsrayim|Mitsřayim]], for the mixed crowd that goes up with the sons of [[Yisraʾel|Yisřāʾél]] (*Exodus* 12:38).
+The Septuagint, the Greek translation of the Hebrew Bible, has the same verb at the departure from [[Mitsrayim|Mitsřayim]], for the mixed crowd that goes up with the sons of [[Yisraʾel|YisřāʾÉl]] (*Exodus* 12:38).
 
 ## How we know this
 

@@ -30,7 +30,7 @@ Alors, quand *ʾattāh* s'ajoute à un verbe, ==ce n'est pas pour la grammaire. 
 
 Parfois, le mot est là pour une raison plus simple. On veut dire à quelqu'un d'entrer avec les siens. Le verbe ne dit que « tu ». Il faut donc redire « toi », pour y accrocher les autres.
 
-> « *Tu entreras dans l'arche, toi, et tes fils, et ton **ʾishshāh**, et les **nəshé** de tes fils avec toi.* »
+> « *Tu entreras dans l'arche, toi, tes fils, ta **ʾishshāh** et les **nāshīm** de tes fils avec toi.* »
 
 C'est *Genèse* 6:18. Il en va de même à l'appel (7:1) et à la sortie (8:16). [[Noaḥ]] est le premier de la file.
 

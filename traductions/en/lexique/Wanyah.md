@@ -27,3 +27,5 @@ The man is the seventh of the family of [[Bani-ancêtre-de-la-famille-de-Maʿada
 ## Source
 
 2057 · וַנְיָה
+
+Nature : personne

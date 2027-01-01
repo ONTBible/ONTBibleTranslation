@@ -8,7 +8,7 @@
 
 La huella que deja un latigazo, la piel hinchada y amoratada: eso es un (*mōlōps* / μώλωψ). La palabra nombra la marca, no el golpe.
 
-La primera carta de [[Kefaʾ|Kéfāʾ]] se dirige ahí a unos servidores, algunos de los cuales reciben golpes sin haberlos merecido. Les habla del Ungido: «*por su* mōlōpi *fueron ustedes curados*» (*1 Pedro* 2:24). La frase viene de [[Yeshaʿyahu|Yəshaʿyāhū]], donde el hebreo dice *ḥăvuřāthō*, su magulladura (*Isaías* 53:5). La misma palabra, *ḥabbūřāh*, está en la regla «*magulladura por magulladura*» (*Éxodo* 21:25), que la Septuaginta, la traducción griega, traduce también por *mōlōps*. El hebreo decía «nosotros»; la carta dice «ustedes».
+La primera carta de [[Kefaʾ|Kéfāʾ]] se dirige ahí a unos servidores, algunos de los cuales reciben golpes sin haberlos merecido. Les habla del Ungido: «*por su* mōlōpi *fueron ustedes curados*» (*1 Pedro* 2:24). La frase viene de [[Yeshaʿyahu|YəshaʿYāhū]], donde el hebreo dice *ḥăvuřāthō*, su magulladura (*Isaías* 53:5). La misma palabra, *ḥabbūřāh*, está en la regla «*magulladura por magulladura*» (*Éxodo* 21:25), que la Septuaginta, la traducción griega, traduce también por *mōlōps*. El hebreo decía «nosotros»; la carta dice «ustedes».
 
 ## Cómo lo sabemos
 

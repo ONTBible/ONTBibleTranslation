@@ -27,7 +27,7 @@ Für den Vergleich hat das Griechische *pleiōn*, „mehr“. Im Tempel sieht [[
 
 Wenn wir „viele“ sagen, meinen wir oft „nicht alle“. Das griechische *polloi*, „viele“, sagt das nicht unbedingt. [[Shaʾul-de-Tarsos|Shāʾūl]] stellt *hoi polloi*, „die Vielen“, einem Einzigen gegenüber: Durch den Gehorsam eines Einzigen „*werden die* polloi *als* **tsaddīqīm** *dastehen*“ (*Römer* 5:19). Einen Satz vorher hatte er „*alle Menschen*“ geschrieben (*Römer* 5:18).
 
-Dahinter kann man einen Satz von [[Yeshaʿyahu|Yəshaʿyāhū]] hören, über den Knecht, der „*lā-řabbīm*“, die Vielen, **tsaddīq** machen wird (*Jesaja* 53:11). *Řabbīm* ist der Plural von *řav*. Derselbe Ausdruck steht ohne Artikel bei [[Markos|Mařqūs]]: Der Menschensohn ist gekommen, „*um seine* **nèfèsh** *als Lösegeld für* pollōn *zu geben*“ (*Markus* 10:45). Wie weit diese Zahl reicht, sagt der Satz nicht.
+Dahinter kann man einen Satz von [[Yeshaʿyahu|YəshaʿYāhū]] hören, über den Knecht, der „*lā-řabbīm*“, die Vielen, **tsaddīq** machen wird (*Jesaja* 53:11). *Řabbīm* ist der Plural von *řav*. Derselbe Ausdruck steht ohne Artikel bei [[Markos|Mařqūs]]: Der Menschensohn ist gekommen, „*um seine* **nèfèsh** *als Lösegeld für* pollōn *zu geben*“ (*Markus* 10:45). Wie weit diese Zahl reicht, sagt der Satz nicht.
 
 ## Woher wir das wissen
 

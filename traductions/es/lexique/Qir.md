@@ -13,7 +13,7 @@
 
 ## De dónde se viene, adónde se vuelve
 
-Qīř es un país lejano. El **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] dice que **YHWH** hizo subir de allí a [[ʾAram|ʾĂřām]], como hizo subir a [[Yisraʾel|Yisřāʾél]] de [[Mitsrayim|Mitsřayim]] y a los [[Pelishtim|Pəlishtīm]] de [[Kaftorim|Kaftōř]] (*Amós* 9:7).
+Qīř es un país lejano. El **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] dice que **YHWH** hizo subir de allí a [[ʾAram|ʾĂřām]], como hizo subir a [[Yisraʾel|YisřāʾÉl]] de [[Mitsrayim|Mitsřayim]] y a los [[Pelishtim|Pəlishtīm]] de [[Kaftorim|Kaftōř]] (*Amós* 9:7).
 
 Anuncia también el camino inverso. [[Dammeseq|Dammèsèq]] caerá, «*y el pueblo de [[ʾAram|ʾĂřām]] será deportado a Qīř*» (*Amós* 1:5).
 
@@ -39,3 +39,5 @@ El pueblo que viene de allí: [[ʾAram|ʾĂřām]]. Su ciudad: [[Dammeseq|Dammè
 ## Source
 
 7024 b · קִיר
+
+Nature : lieu

@@ -32,3 +32,5 @@
 ## Source
 
 3132 · יוֹעֵאלָה
+
+Nature : personne

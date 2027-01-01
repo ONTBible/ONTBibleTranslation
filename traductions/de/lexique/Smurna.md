@@ -49,3 +49,5 @@ Die andere Versammlung ohne Vorwurf: [[Filadelfeia]]. Die Stadt davor in der Lis
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

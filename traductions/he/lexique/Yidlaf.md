@@ -27,3 +27,5 @@
 ## Source
 
 3044 · יִדְלָף
+
+Nature : personne

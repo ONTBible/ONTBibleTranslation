@@ -24,13 +24,13 @@ Au bord du [[Yarden|Yařdén]], les descendants de Gūnī forment « *le clan d
 
 Sa maison : [[Naftali|Naftālī]] son père.
 
-Ses frères : [[Yaḥtseʾel|Yaḥtsəʾél]], [[Yetser-fils-de-Naftali|Yétsèř]] et [[Shillem|Shillém]].
+Ses frères : [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Yetser-fils-de-Naftali|Yétsèř]] et [[Shillem|Shillém]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Guni-pere-de-ʿAvdiʾel|Gūnī, père de ʿAvdīʾél]]
+- [[Guni-pere-de-ʿAvdiʾel|Gūnī, père de ʿAvdīʾÉl]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · גּוּנִי
 
 Plusieurs personnes portent ce nom ; le numéro 1476 est le leur à toutes.
+
+Nature : personne

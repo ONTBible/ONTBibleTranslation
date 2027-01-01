@@ -11,7 +11,7 @@
 
 ## Una cosa que gira
 
-[[ʾAdoniyyah|ʾĂdoniyyāhū]] acaba de perder. En el trono está [[Shelomoh|Shəlomoh]], su hermano menor, y él va a ver a la madre del vencedor para pedirle un favor. Empieza así:
+[[ʾAdoniyyah|ʾĂdoniYYāhū]] acaba de perder. En el trono está [[Shelomoh|Shəlomoh]], su hermano menor, y él va a ver a la madre del vencedor para pedirle un favor. Empieza así:
 
 > «*Tú sabes que la* **məlūkhāh** *era mía* […] *y la* **məlūkhāh** *giró, y vino a ser de mi hermano.*» (1 Reyes 2:15)
 
@@ -39,7 +39,7 @@ Síguela de versículo en versículo, por la historia de los reyes.
 - Al hijo de [[Shelomoh|Shəlomoh]] se la «*quitan de la mano*», y se la dan a [[Yarovʿam|Yāřovʿām]] (1 Reyes 11:35).
 - [[Reḥavʿam|Řəḥavʿām]] levanta un ejército para «*hacerla volver*», y tiene que desistir (1 Reyes 12:21).
 
-Tomar, dar, girar, traer de vuelta. Una sola vez alguien la «hace». Es [[ʾIzevel|ʾĪzèvèl]], burlándose de su marido: «*¿eres tú, ahora, quien hace la* **məlūkhāh** *sobre [[Yisraʾel|Yisřāʾél]]?*» (1 Reyes 21:7). En español, *hacer de rey* suena a teatro. En hebreo quiere decir ejercer de verdad. Y es ella la que va a actuar en su lugar.
+Tomar, dar, girar, traer de vuelta. Una sola vez alguien la «hace». Es [[ʾIzevel|ʾĪzèvèl]], burlándose de su marido: «*¿eres tú, ahora, quien hace la* **məlūkhāh** *sobre [[Yisraʾel|YisřāʾÉl]]?*» (1 Reyes 21:7). En español, *hacer de rey* suena a teatro. En hebreo quiere decir ejercer de verdad. Y es ella la que va a actuar en su lugar.
 
 ## La semilla de la məlūkhāh
 
@@ -51,9 +51,9 @@ El rey de Babilonia toma a uno de ellos, y corta una **bəřīth** con él (Ezeq
 
 ## Dónde se detiene
 
-El pequeño libro de [[ʿOvadyah|ʿOvadyāh]] termina con tres palabras hebreas: «*y la* **məlūkhāh** *será de* **YHWH**» (Abdías 21). Un salmo que empieza en la angustia lo dice en presente: «*porque de* **YHWH** *es la* **məlūkhāh**» (Salmo 22:29 (22:28)).
+El pequeño libro de [[ʿOvadyah|ʿOvadYāh]] termina con tres palabras hebreas: «*y la* **məlūkhāh** *será de* **YHWH**» (Abdías 21). Un salmo que empieza en la angustia lo dice en presente: «*porque de* **YHWH** *es la* **məlūkhāh**» (Salmo 22:29 (22:28)).
 
-Vuelve a escuchar a [[ʾAdoniyyah|ʾĂdoniyyāhū]]: «*era mía*», «*vino a ser de mi hermano*». En hebreo es el mismo giro: la palabrita *lə-*, «a», y aquel de quien es la cosa. Ha dado muchas vueltas. Aquí ha encontrado dónde posarse.
+Vuelve a escuchar a [[ʾAdoniyyah|ʾĂdoniYYāhū]]: «*era mía*», «*vino a ser de mi hermano*». En hebreo es el mismo giro: la palabrita *lə-*, «a», y aquel de quien es la cosa. Ha dado muchas vueltas. Aquí ha encontrado dónde posarse.
 
 ## Ver también
 

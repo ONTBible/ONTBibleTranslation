@@ -1,4 +1,4 @@
-# Gaddīʾél
+# GaddīʾÉl
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Gaddīʾél* / גַּדִּיאֵל). El nombre significa «**ʾÉl** es mi suerte».
+(*GaddīʾÉl* / גַּדִּיאֵל). El nombre significa «**ʾÉl** es mi suerte».
 
 ## Un racimo llevado entre dos
 
-Gaddīʾél parte a ver [[Kenaʿan|Kənaʿan]] por la tribu de [[Zevulun|Zəvūlun]] (*Números* 13:10). Es la estación de las primeras uvas.
+GaddīʾÉl parte a ver [[Kenaʿan|Kənaʿan]] por la tribu de [[Zevulun|Zəvūlun]] (*Números* 13:10). Es la estación de las primeras uvas.
 
 En un valle cercano a [[Ḥevron|Ḥèvřōn]], los enviados cortan una rama con un solo racimo. ==La llevan entre dos, colgada de una vara.== Toman también granadas e higos (*Números* 13:23). El lugar conservará el nombre de valle de [[ʾEshkol-la-vallee|ʾÈshkōl]], «el racimo». El texto no dice cuáles de los doce sostenían la vara.
 
@@ -29,3 +29,5 @@ Su casa: [[Sodi|Sōdī]], su padre.
 ## Source
 
 1427 · גַּדִּיאֵל
+
+Nature : personne

@@ -22,14 +22,14 @@
 
 家：父[[ʿUllaʾ|ʿUllāʾ]]（ʿウッラ゚ーʾ）。[[Shuʿal|Shūʿāl]]（シューʿアーㇽ゚）のことかもしれません。
 
-兄弟：[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（ʿハンニーエーㇽ゚）、[[Ritsyaʾ|Řitsyāʾ]]（リツヤーʾ）。
+兄弟：[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（ʿハンニーエーㇽ゚）、[[Ritsyaʾ|Řitsyāʾ]]（リツヤーʾ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ（アーラʿㇵ）、最初に帰還した一族の先祖]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ（アーラʿㇵ）、Shəkhanyāh（シェ˘ッハンヤー）の父]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ（アーラʿㇵ）、ShəkhanYāh（シェ˘ッハンヤー）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · אָרַח
 
 この名を持つ人は何人もいます。733番は、その全員に共通の番号です。
+
+Nature : personne

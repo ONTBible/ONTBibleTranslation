@@ -41,3 +41,5 @@ At [[Efesos]], then at [[Rome|Rōmē]], an assembly of disciples meets in their 
 G207 · Ἀκύλας
 
 This name comes to us only from the Greek of the New Testament: Ἀκύλας.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 At the start, a blow: (*kopos* / κόπος) comes from *koptō*, to strike. Then it is the state of someone whom work has beaten, tiredness, and finally the work itself. Neighboring words speak of the effort or the hardness of the task; *kopos* looks above all at the weariness.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, ten uses out of twenty-one stand for (*ʿāmāl* / עָמָל | *kopos* / κόπος), toil and trouble. ==This word does not always suppose a piece of work.== [[Yirmeyahu|Yiřməyāhū]] asks why he came out of the womb “to see *ʿāmāl* and grief” (*Jeremiah* 20:18).
+In the Septuagint, the Greek translation of the Hebrew Bible, ten uses out of twenty-one stand for (*ʿāmāl* / עָמָל | *kopos* / κόπος), toil and trouble. ==This word does not always suppose a piece of work.== [[Yirmeyahu|YiřməYāhū]] asks why he came out of the womb “to see *ʿāmāl* and grief” (*Jeremiah* 20:18).
 
 ### Giving trouble
 

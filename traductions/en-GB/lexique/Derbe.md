@@ -39,3 +39,5 @@ The man healed at [[Lustra]]: [[L-infirme-de-Lustra|the disabled man of Lustra]]
 ## Source
 
 G1191 · Δέρβη
+
+Nature : lieu

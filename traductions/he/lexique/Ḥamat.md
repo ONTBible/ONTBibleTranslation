@@ -46,3 +46,5 @@
 ## Source
 
 2574 · חֲמָת
+
+Nature : lieu

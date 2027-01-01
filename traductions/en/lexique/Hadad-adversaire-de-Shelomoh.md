@@ -36,7 +36,7 @@ Son: [[Genuvat|Gənuvath]].
 Two other people bear it.
 
 - [[Hadad-fils-de-Bedad|Hădad, son of Bədad]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, husband of Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, husband of MəhétavʾÉl]]
 
 ## How we know this
 
@@ -50,3 +50,5 @@ Two other people bear it.
 — · הֲדַד
 
 Several people bear this name; the number 1908 belongs to all of them.
+
+Nature : personne

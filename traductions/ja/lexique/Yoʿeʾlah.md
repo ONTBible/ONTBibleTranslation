@@ -14,7 +14,7 @@
 
 ## 二人の兄弟の一人目
 
-Yōʿéʾlāh（ヨーʿエーʾラ゚ー）と[[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）は、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）に来た最初の男たちの一覧を締めくくります（*歴代誌上* 12:8 (12:7)）。二人は[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）の人で、父は[[Yeroḥam-de-Gedor|Yəřoḥām]]（イェ˘ロʿハーㇺ）といいます。
+Yōʿéʾlāh（ヨーʿエーʾラ゚ー）と[[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）は、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）に来た最初の男たちの一覧を締めくくります（*歴代誌上* 12:8 (12:7)）。二人は[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）の人で、父は[[Yeroḥam-de-Gedor|Yəřoḥām]]（イェ˘ロʿハーㇺ）といいます。
 
 [[Dawid|Dāwid]]（ダーウィㇳ゙）はまだ、追われて逃げる身にすぎません。与えられる宮殿も国もありません。それでも兄弟たちが連れ立ってやって来て、彼に仕えます。Yōʿéʾlāh（ヨーʿエーʾラ゚ー）の名が本当に願いだったのなら、それはここでかなったわけです。
 
@@ -22,7 +22,7 @@ Yōʿéʾlāh（ヨーʿエーʾラ゚ー）と[[Zevadyah-fils-de-Yeroḥam|Zəv
 
 家：父[[Yeroḥam-de-Gedor|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）。
+兄弟：[[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Yōʿéʾlāh（ヨーʿエーʾラ゚ー）と[[Zevadyah-fils-de-Yeroḥam|Zəv
 ## Source
 
 3132 · יוֹעֵאלָה
+
+Nature : personne

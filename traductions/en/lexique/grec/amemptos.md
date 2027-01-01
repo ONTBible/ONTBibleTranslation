@@ -10,7 +10,7 @@
 
 It has been looked into, and no one found anything to say against it. *Memfomai* means “to find fault”; (*amemptos* / ἄμεμπτος) is the one in whom no one finds any. The word stands ==on the side of the one who is looking==: a dinner can be *amemptos*, if there is nothing in it to complain about.
 
-“Blameless” fits well, as long as you do not put a hidden perfection into it. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] walk, *amemptoi*, in all the commandments of the Lord (*Luke* 1:6). [[Shaʾul-de-Tarsos|Shāʾūl]] says it of his former life: “*according to the* **tsədāqāh** *that is in the* Tōřāh, *having become* amemptos” (*Philippians* 3:6). In the same sentence, he recalls that he was persecuting the assembly.
+“Blameless” fits well, as long as you do not put a hidden perfection into it. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] walk, *amemptoi*, in all the commandments of the Lord (*Luke* 1:6). [[Shaʾul-de-Tarsos|Shāʾūl]] says it of his former life: “*according to the* **tsədāqāh** *that is in the* Tōřāh, *having become* amemptos” (*Philippians* 3:6). In the same sentence, he recalls that he was persecuting the assembly.
 
 The letter to the Hebrews applies it to a **bəřīth**: “*if that first one had been* amemptos, *no one would have looked for a place for a second*” (*Hebrews* 8:7). The next verse picks up the verb *memfomai*, and there the reproach is addressed to people.
 

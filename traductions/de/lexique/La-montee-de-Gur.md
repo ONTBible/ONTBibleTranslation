@@ -13,7 +13,7 @@
 
 ## Ein verfolgter Wagen
 
-[[Yehuʾ|Yéhūʾ]] hat gerade mit einem Pfeil [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] getötet, den König von [[Yisraʾel|Yisřāʾél]]. Ein anderer König war bei ihm: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], König von [[Yehudah|Yəhūdāh]]. Er sieht das und flieht auf seinem Wagen.
+[[Yehuʾ|Yéhūʾ]] hat gerade mit einem Pfeil [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] getötet, den König von [[Yisraʾel|YisřāʾÉl]]. Ein anderer König war bei ihm: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], König von [[Yehudah|Yəhūdāh]]. Er sieht das und flieht auf seinem Wagen.
 
 [[Yehuʾ|Yéhūʾ]] verfolgt ihn und ruft: „*Auch ihn, schlagt ihn!*“ Das ist „*am Anstieg von [[Gur|Gūř]], nahe bei* [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]“ (*2. Könige* 9:27). Das Hebräische gibt nur den Befehl wieder und erzählt den Schlag nicht. Aber die Fortsetzung lässt ihn erraten: Der König flieht noch bis [[Megiddo|Məgiddō]], und ==dort stirbt er==.
 
@@ -25,7 +25,7 @@ Bei [[Bilʿam-ville-de-Menashsheh|Yivləʿām]], das man weniger als einen Kilom
 
 ## Siehe auch
 
-Der, der flieht: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. Der, der ihn verfolgt: [[Yehuʾ|Yéhūʾ]]. Die Nachbarstadt: [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. Ein Fluss trägt im *Ḥăzōn ʾAvřāhām* denselben Namen: [[Gur|der Gūř]].
+Der, der flieht: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]. Der, der ihn verfolgt: [[Yehuʾ|Yéhūʾ]]. Die Nachbarstadt: [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. Ein Fluss trägt im *Ḥăzōn ʾAvřāhām* denselben Namen: [[Gur|der Gūř]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Der, der flieht: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. Der, der ihn verfo
 ## Source
 
 1483 · גּוּר
+
+Nature : lieu

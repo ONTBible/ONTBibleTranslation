@@ -18,7 +18,7 @@ Man braucht sie zum Suchen. Welche Frau, fragt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 ### *Néř*
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 24 von 29 verglichenen Stellen (*néř* / נֵר | *lukhnos* / λύχνος) wieder, die Lampe. Sie ist noch nicht erloschen, als [[Shemuʾel|Shəmūʾél]] im Tempel liegt, dort, wo die Lade steht (*1. Samuel* 3:3).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 24 von 29 verglichenen Stellen (*néř* / נֵר | *lukhnos* / λύχνος) wieder, die Lampe. Sie ist noch nicht erloschen, als [[Shemuʾel|ShəmūʾÉl]] im Tempel liegt, dort, wo die Lade steht (*1. Samuel* 3:3).
 
 ### Lampen, die jemand sind
 

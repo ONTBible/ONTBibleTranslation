@@ -34,3 +34,5 @@
 ## Source
 
 7609 · שֶׁאֱרָה
+
+Nature : personne

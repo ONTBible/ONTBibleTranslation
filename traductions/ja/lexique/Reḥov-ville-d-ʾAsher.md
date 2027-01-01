@@ -38,3 +38,5 @@
 ## Source
 
 7340 · רְחֹב
+
+Nature : lieu

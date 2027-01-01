@@ -16,13 +16,13 @@
 
 La palabra se lee otra vez en la Biblia, para el árbol mismo. Un hombre quiere madera para fabricarse un dios: «*planta un ʾořèn, y la lluvia lo hace crecer*» (*Isaías* 44:14).
 
-El hombre que lleva este nombre es el tercer hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:25). No se sabe nada de su vida.
+El hombre que lleva este nombre es el tercer hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:25). No se sabe nada de su vida.
 
 ## Ver también
 
-Su casa: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], su padre.
+Su casa: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], su padre.
 
-Sus hermanos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] y [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Sus hermanos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] y [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 La (*odunē* / ὀδύνη) es el dolor, el del cuerpo o el de la pena. Un autor griego advierte que de una pequeña *odunē* puede salir un gran sufrimiento.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] la emplea para sí mismo: «*tengo una gran tristeza, y una* odunē *incesante en mi* **lév**» (*Romanos* 9:2). Piensa en sus hermanos de nacimiento, el pueblo de [[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] la emplea para sí mismo: «*tengo una gran tristeza, y una* odunē *incesante en mi* **lév**» (*Romanos* 9:2). Piensa en sus hermanos de nacimiento, el pueblo de [[Yisraʾel|YisřāʾÉl]].
 
 El otro uso le añade la imagen de una punta. Algunos, llevados por el amor al dinero, se extraviaron, «*y se traspasaron a sí mismos con muchas* odunai» (*1 Timoteo* 6:10). ==La herida, aquí, se la hace uno mismo.==
 

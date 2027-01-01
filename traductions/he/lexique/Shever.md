@@ -33,3 +33,5 @@
 ## Source
 
 7669 · שֶׁבֶר
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 Er tut nichts in der Erzählung, und er sagt nichts: Er ist ==der Vater von [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]==, und der Text nennt ihn nur, um seinen Sohn zu nennen.
 
-Es ist die Szene an der Mauer. Das Heer von [[ʾAssur|ʾAshshūř]] steht vor [[Yerushalayim|Yəřūshālayim]], und der Offizier des Königs, der [[Ravshaqeh|Řav-Shāqéh]], ruft nach [[Ḥizqiyyāhū]]. Drei Männer kommen heraus: [[ʾÈlyāqīm]], Sohn von [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]], ==der über das Haus gesetzt ist==; [[Shèvnāʾ]], der Schreiber; ==und [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], Sohn von ʾĀsāf, der *mazkīř*== (*2. Könige* 18:18; *Jesaja* 36:3).
+Es ist die Szene an der Mauer. Das Heer von [[ʾAssur|ʾAshshūř]] steht vor [[Yerushalayim|Yəřūshālayim]], und der Offizier des Königs, der [[Ravshaqeh|Řav-Shāqéh]], ruft nach [[ḤizqiYYāhū]]. Drei Männer kommen heraus: [[ʾÈlyāqīm]], Sohn von [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]], ==der über das Haus gesetzt ist==; [[Shèvnāʾ]], der Schreiber; ==und [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], Sohn von ʾĀsāf, der *mazkīř*== (*2. Könige* 18:18; *Jesaja* 36:3).
 
 Sie bitten den Offizier, Aramäisch mit ihnen zu reden, ==und nicht *yəhūdīth*, vor den Ohren des Volkes, das auf der Mauer ist== (*2. Könige* 18:26). Er weigert sich und redet lauter. Die drei kehren zum König zurück, ==mit zerrissenen Kleidern== (18:37; *Jesaja* 36:22).
 
@@ -29,16 +29,16 @@ Sie bitten den Offizier, Aramäisch mit ihnen zu reden, ==und nicht *yəhūdīth
 
 ## Siehe auch
 
-Derselbe **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von Bèřèkhyāhū]], der Sänger von [[Dawid|Dāwid]]; [[ʾAsaf-gardien-du-parc|ʾĀsāf, Hüter des Parks]], zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Derselbe **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von BèřèkhYāhū]], der Sänger von [[Dawid|Dāwid]]; [[ʾAsaf-gardien-du-parc|ʾĀsāf, Hüter des Parks]], zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
-Die, die mit seinem Sohn herauskommen: [[ʾÈlyāqīm]], [[Shèvnāʾ]]. Der König, dem sie dienen: [[Ḥizqiyyāhū]].
+Die, die mit seinem Sohn herauskommen: [[ʾÈlyāqīm]], [[Shèvnāʾ]]. Der König, dem sie dienen: [[ḤizqiYYāhū]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, Vorfahr von Mattanyāh]]
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von Bèřèkhyāhū]]
+- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, Vorfahr von MattanYāh]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von BèřèkhYāhū]]
 - [[ʾAsaf-gardien-du-parc|ʾĀsāf, Hüter des Parks]]
 
 ## Woher wir das wissen
@@ -51,4 +51,6 @@ Drei weitere Personen tragen ihn.
 
 — · אָסָף
 
-Der Name ist unter 623 eingeordnet, zusammen mit dem des Sängers, ʾĀsāf, Sohn von Bèřèkhyāhū.
+Der Name ist unter 623 eingeordnet, zusammen mit dem des Sängers, ʾĀsāf, Sohn von BèřèkhYāhū.
+
+Nature : personne

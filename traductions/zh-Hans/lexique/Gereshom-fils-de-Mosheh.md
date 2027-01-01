@@ -26,7 +26,7 @@
 
 ## 看管宝库的人
 
-在 [[Dawid|Dāwid]]（达¯威德）的时代，另一个后代 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（舍武¯埃勒）负责 **YHWH** 之家的宝库（*历代志上* 26:24）。“Géřəshom（盖叻硕姆）的儿子”在这里是说他属于这个家族，已经是好几代以后的人了。
+在 [[Dawid|Dāwid]]（达¯威德）的时代，另一个后代 [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]]（舍武¯埃勒）负责 **YHWH** 之家的宝库（*历代志上* 26:24）。“Géřəshom（盖叻硕姆）的儿子”在这里是说他属于这个家族，已经是好几代以后的人了。
 
 ## 另见
 
@@ -34,7 +34,7 @@
 
 兄弟：[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）。
 
-儿女：[[Yehonatan-fils-de-Gereshom|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）和 [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（舍武¯埃勒）。
+儿女：[[Yehonatan-fils-de-Gereshom|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）和 [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]]（舍武¯埃勒）。
 
 ## 同名的人
 
@@ -55,3 +55,5 @@
 — · גֵּרְשֹׁם
 
 叫这个名字的不止一个人；编号 1647 是他们共用的。
+
+Nature : personne

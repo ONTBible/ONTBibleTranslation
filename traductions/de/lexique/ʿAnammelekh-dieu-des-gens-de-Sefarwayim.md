@@ -27,3 +27,5 @@ Sie lernen, **YHWH** zu fürchten, den Gott des Landes, dienen aber weiter den e
 ## Source
 
 6048 · עֲנַמֶּלֶךְ
+
+Nature : dieu

@@ -12,7 +12,7 @@ Estar (*enantion* / ἐναντίον) de alguien es estar frente a él, donde �
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la pone para el rostro, (*pānīm* / פָּנִים | *enantion* / ἐναντίον), en 123 de los 249 usos comparados, y casi una vez de cada cuatro para el ojo, *ʿayin*. ==Estar delante de alguien es ser visto.==
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] son «*los dos* **tsaddīqīm** enantion de **ʾĔlohīm**» (*Lucas* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] recibe favor y **ḥokhmāh** «enantion *de* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]» (*Hechos de los Apóstoles* 7:10).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] son «*los dos* **tsaddīqīm** enantion de **ʾĔlohīm**» (*Lucas* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] recibe favor y **ḥokhmāh** «enantion *de* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]» (*Hechos de los Apóstoles* 7:10).
 
 También se puede estar delante de quien lo tiene a uno en sus manos: «*como un cordero mudo* enantion *del que lo esquila*» (*Hechos de los Apóstoles* 8:32, que cita *Isaías* 53:7). El hebreo habla ahí de una oveja «ante el rostro» de los que la esquilan.
 

@@ -26,3 +26,5 @@ Die Erstlinge sind die ersten Früchte einer Ernte. [[Asia]] ist die Provinz von
 G1866 · Ἐπαίνετος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Ἐπαίνετος.
+
+Nature : personne

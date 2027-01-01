@@ -42,3 +42,5 @@ G1042 · Γαββαθα
 Langue : araméen
 
 La forma aramea se da sin sus vocales.
+
+Nature : lieu

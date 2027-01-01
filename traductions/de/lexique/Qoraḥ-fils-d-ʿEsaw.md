@@ -26,7 +26,7 @@ Der bekannteste [[Qoraḥ|Qořaḥ]] wird später kommen. Es ist ein Mann aus [[
 
 Die Eltern: [[ʿEsaw|ʿÉsāw]], der Vater, und [[ʾOholivamah|ʾOhŏlīvāmāh]], die Mutter.
 
-Die Brüder: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] und [[Yaʿlam|Yaʿlām]].
+Die Brüder: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] und [[Yaʿlam|Yaʿlām]].
 
 ## Derselbe Name
 
@@ -47,3 +47,5 @@ Drei weitere Personen tragen ihn.
 — · קֹרַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 7141 gehört ihnen allen.
+
+Nature : personne

@@ -8,9 +8,9 @@
 
 A point goes into a body. (*ekkenteō* / ἐκκεντέω) is to pierce. The Greeks used it for eyes that are put out, for a man who is run through.
 
-Here the word comes from a verse of [[Zekharyah-le-naviʾ|Zəkhařyāh]]. The Hebrew has *dāqāřū* there, “they pierced” (*Zechariah* 12:10): it is (*dāqař* / דָּקַר | *ekkenteō* / ἐκκεντέω). The story in *John* quotes this sentence before the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*They will look toward the one whom they* exekentēsan” (*John* 19:37). In the Hebrew, the one who is speaking says “*toward me*”.
+Here the word comes from a verse of [[Zekharyah-le-naviʾ|ZəkhařYāh]]. The Hebrew has *dāqāřū* there, “they pierced” (*Zechariah* 12:10): it is (*dāqař* / דָּקַר | *ekkenteō* / ἐκκεντέω). The story in *John* quotes this sentence before the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*They will look toward the one whom they* exekentēsan” (*John* 19:37). In the Hebrew, the one who is speaking says “*toward me*”.
 
-*Revelation* takes up the picture and widens it. He comes with the clouds, “*and every eye will see him, and those who* exekentēsan *him*” (*Revelation* 1:7). All the tribes of the earth mourn over him, as people already mourn in the verse of [[Zekharyah-le-naviʾ|Zəkhařyāh]].
+*Revelation* takes up the picture and widens it. He comes with the clouds, “*and every eye will see him, and those who* exekentēsan *him*” (*Revelation* 1:7). All the tribes of the earth mourn over him, as people already mourn in the verse of [[Zekharyah-le-naviʾ|ZəkhařYāh]].
 
 ## How we know this
 

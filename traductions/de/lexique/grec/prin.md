@@ -19,9 +19,9 @@ Die Grenze kann auch weit zurückliegen: „Prin [[ʾAvraham|ʾAvřāhām]] *wur
 
 ### Das hebräische Noch-nicht
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich vierundzwanzig Stellen mit *prin* vergleichen. Die Hälfte entspricht (*tèřèm* / טֶרֶם | *prin* / πρίν), „bevor“. Dieses kleine hebräische Wort kann sagen, dass etwas noch nicht geschehen ist. Es steht bei [[Shemuʾel|Shəmūʾél]], am Anfang seiner Geschichte: Er kannte **YHWH** noch nicht (*1. Samuel* 3:7).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich vierundzwanzig Stellen mit *prin* vergleichen. Die Hälfte entspricht (*tèřèm* / טֶרֶם | *prin* / πρίν), „bevor“. Dieses kleine hebräische Wort kann sagen, dass etwas noch nicht geschehen ist. Es steht bei [[Shemuʾel|ShəmūʾÉl]], am Anfang seiner Geschichte: Er kannte **YHWH** noch nicht (*1. Samuel* 3:7).
 
-Wo [[Kefaʾ|Kéfāʾ]] den **nāvīʾ** [[Yoʾel|Yōʾél]] anführt, hat das Griechische „prin *der Tag von* **YHWH** *kommt*“ (*Apostelgeschichte* 2:20). Das Hebräische sagt dort etwas anderes, *lifné*, „vor dem Gesicht von“ (*Joel* 3:4 (2:31)).
+Wo [[Kefaʾ|Kéfāʾ]] den **nāvīʾ** [[Yoʾel|YōʾÉl]] anführt, hat das Griechische „prin *der Tag von* **YHWH** *kommt*“ (*Apostelgeschichte* 2:20). Das Hebräische sagt dort etwas anderes, *lifné*, „vor dem Gesicht von“ (*Joel* 3:4 (2:31)).
 
 ## Woher wir das wissen
 

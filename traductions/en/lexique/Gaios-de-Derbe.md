@@ -36,3 +36,5 @@ Three other people bear it.
 G1050 · Γάϊος
 
 This name comes to us only from the Greek of the New Testament: Γάϊος.
+
+Nature : personne

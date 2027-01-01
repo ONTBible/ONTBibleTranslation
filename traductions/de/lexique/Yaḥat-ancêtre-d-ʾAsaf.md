@@ -31,7 +31,7 @@ Vier weitere Personen tragen ihn.
 
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, Sohn von Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, Sohn von Shəlomīth]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, Sohn von Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, Sohn von ŘəʾāYāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
@@ -46,3 +46,5 @@ Vier weitere Personen tragen ihn.
 — · יַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3189 gehört ihnen allen.
+
+Nature : personne

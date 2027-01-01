@@ -35,3 +35,5 @@ Celui qu'on y laisse malade : [[Trofimos|Trofimos]]. Celui qui fait ses adieux :
 ## Source
 
 G3399 · Μίλητος
+
+Nature : lieu

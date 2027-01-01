@@ -21,7 +21,7 @@ Die ersten beiden Städte sind berühmt. Die dritte wird nur hier genannt. Ihr N
 
 Das Haus: [[Ḥur-de-Yehudah|Ḥūř]], der Vater.
 
-Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōv�
 ## Source
 
 2780 · חָרֵף
+
+Nature : personne

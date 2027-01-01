@@ -36,3 +36,5 @@ Su hijo: [[Taḥat-fils-de-Bered|Taḥath]].
 — · בֶּרֶד
 
 El número 1260 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

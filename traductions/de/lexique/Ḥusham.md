@@ -34,3 +34,5 @@ Man weiß nichts von dem, was er getan hat. Sein Nachfolger, [[Hadad-fils-de-Bed
 ## Source
 
 2367 · חֻשָׁם
+
+Nature : personne

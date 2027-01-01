@@ -29,3 +29,5 @@
 ## Source
 
 5593 · סַף
+
+Nature : personne

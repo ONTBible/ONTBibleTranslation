@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
+# ʾÈlYəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -11,23 +11,23 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי)（エㇽ゚イェ˘ホーʿエーナィ）は「わたしの目は**YHWH**に向かう」という意味です。
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי)（エㇽ゚イェ˘ホーʿエーナィ）は「わたしの目は**YHWH**に向かう」という意味です。
 
 ## 七人の最後
 
-[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）のまわりには七人の息子がいて、ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）は末の子です（*歴代誌上* 26:3）。彼の名は、目のことを言っています。彼の仕事は、その目を開けておくことです。この家族は**YHWH**の家の門を見張っているのです。別の[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）は、何百年も後の人です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに、二百人を[[Bavel|Bāvèl]]（バーヴェㇽ゚）から連れ帰ります（*エズラ記* 8:4）。
+[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）のまわりには七人の息子がいて、ʾÈlYəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）は末の子です（*歴代誌上* 26:3）。彼の名は、目のことを言っています。彼の仕事は、その目を開けておくことです。この家族は**YHWH**の家の門を見張っているのです。別の[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）は、何百年も後の人です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに、二百人を[[Bavel|Bāvèl]]（バーヴェㇽ゚）から連れ帰ります（*エズラ記* 8:4）。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
+家：父[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|YathnīʾÉl]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）、Zəřaḥyāh（ゼ˘ラʿㇵヤー）の息子]]
+- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）、ZəřaḥYāh（ゼ˘ラʿㇵヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · אֶלְיְהוֹעֵינַי
 
 この名を持つ人は何人もいます。454番は、その全員に共通の番号です。
+
+Nature : personne

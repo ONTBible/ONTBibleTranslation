@@ -28,3 +28,5 @@ El rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] les manda ir a buscar a la reina 
 ## Source
 
 968 · בִּזְּתָא
+
+Nature : personne

@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · אֲחִימַן
 
 Varias personas llevan este nombre; el número 289 es el de todas ellas.
+
+Nature : personne

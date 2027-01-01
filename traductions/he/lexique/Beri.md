@@ -29,3 +29,5 @@
 ## Source
 
 1275 · בֵּרִי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, father of Zəvadyāhū
+# YishmāʿÉʾl, father of ZəvadYāhū
 
 ## Pronunciation
 
@@ -10,27 +10,27 @@
 
 ## The **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is the name of God in the singular.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is the name of God in the singular.
 
 ## The father of a high official
 
-His name serves to introduce his son, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has just set up a court at [[Yerushalayim|Yəřūshālayim]]. He entrusts to [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], “*son of Yishmāʿéʾl*”, the matters that concern the **mèlèkh** (*2 Chronicles* 19:11).
+His name serves to introduce his son, [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]. The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has just set up a court at [[Yerushalayim|Yəřūshālayim]]. He entrusts to [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], “*son of YishmāʿÉʾl*”, the matters that concern the **mèlèkh** (*2 Chronicles* 19:11).
 
 So the family matters in [[Yehudah|Yəhūdāh]]. But we know nothing else about this father. He has the same name as [[ʾAvraham|ʾAvřāhām]]'s first son, the one [[Hagar|Hāgāř]] brought into the world (*Genesis* 16:15).
 
 ## See also
 
-Son: [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]].
+Son: [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, son of ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, son of ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, son of Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, son of Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén of the family of Pashḥūř]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, son of ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, son of ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, son of NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, son of Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén of the family of Pashḥūř]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · יִשְׁמָעֵאל
 
 Several people bear this name; the number 3458 belongs to all of them.
+
+Nature : personne

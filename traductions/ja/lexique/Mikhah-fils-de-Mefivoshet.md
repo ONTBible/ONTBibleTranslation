@@ -34,7 +34,7 @@ Mīkhāh（ミーッハー）は、最初の王[[Shaʾul-fils-de-Qish|Shāʾūl]
 - [[Mikhah|Mōřèshèth（モーレシェㇲ゚）のMīkhāh（ミーッハー）]]
 - [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayim（エㇷライィㇺ）の山のMīkhāh（ミーッハー）]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh（ミーッハー）、Shimʿī（シㇺʿイー）の息子]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（ミーッハー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（ミーッハー）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@ Mīkhāh（ミーッハー）は、最初の王[[Shaʾul-fils-de-Qish|Shāʾūl]
 — · מִיכָה
 
 この名を持つ人は何人もいます。4318番は、その全員に共通の番号です。
+
+Nature : personne

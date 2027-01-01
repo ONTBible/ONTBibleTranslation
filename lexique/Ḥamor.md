@@ -58,3 +58,5 @@ Son fils : [[Shekhem-fils-de-Ḥamor|Shəkhèm]].
 
 2544 · חֲמוֹר
 G1697 · Ἑμμώρ
+
+Nature : personne

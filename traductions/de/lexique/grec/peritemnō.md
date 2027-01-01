@@ -14,7 +14,7 @@ Ein Winzer schneidet seine Reben, ein Goldschmied beschneidet sein Metall: Die G
 
 ### Die Handlung der **bəřīth**
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben acht von zehn verglichenen Stellen (*mūl* / מוּל | *peritemnō* / περιτέμνω) wieder, das Verb der **mīlāh**. Dann trägt die Handlung eine Verpflichtung: „*Das ist meine* **bəřīth**, *die ihr halten sollt* […]*: Alles Männliche unter euch soll beschnitten werden*“ (*Genesis* 17:10). [[ʾAvraham|ʾAvřāhām]] vollzieht sie an [[Yitsḥaq|Yitsḥāq]] „*am achten Tag*“ (*Apostelgeschichte* 7:8). Ebenfalls am achten Tag kommt man, um den Sohn von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] zu *peritemein* (*Lukas* 1:59).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben acht von zehn verglichenen Stellen (*mūl* / מוּל | *peritemnō* / περιτέμνω) wieder, das Verb der **mīlāh**. Dann trägt die Handlung eine Verpflichtung: „*Das ist meine* **bəřīth**, *die ihr halten sollt* […]*: Alles Männliche unter euch soll beschnitten werden*“ (*Genesis* 17:10). [[ʾAvraham|ʾAvřāhām]] vollzieht sie an [[Yitsḥaq|Yitsḥāq]] „*am achten Tag*“ (*Apostelgeschichte* 7:8). Ebenfalls am achten Tag kommt man, um den Sohn von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] zu *peritemein* (*Lukas* 1:59).
 
 ### Die Frage der **gōyim**
 

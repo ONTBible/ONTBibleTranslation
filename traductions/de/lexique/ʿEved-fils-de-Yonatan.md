@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · עֶבֶד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5651 gehört ihnen allen.
+
+Nature : personne

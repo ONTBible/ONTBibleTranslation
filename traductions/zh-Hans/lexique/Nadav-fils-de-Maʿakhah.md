@@ -14,11 +14,11 @@
 
 Nādāv（纳¯达¯弗）在 [[Givʿon|Givʿōn]]（吉弗俄¯恩）长大，在那城的创建者和 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）的家里。[[Binyamin|Binyāmin]]（比恩雅¯米恩）的名单两次写到他。第一次，他跟在兄弟 [[Baʿal-fils-de-Maʿakhah|Baʿal]]（巴亚勒）后面（*历代志上* 8:30）。第二次，两人中间多出一个名字：[[Ner-fils-de-ʾAviʾel|Néř]]（内尔；*历代志上* 9:36）。
 
-[[Nadav-fils-de-Yarovʿam|Yisřāʾél（易斯喇¯埃勒）的一个王]]也叫 [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）。他只作了两年王（*列王纪上* 15:25）。
+[[Nadav-fils-de-Yarovʿam|YisřāʾÉl（易斯喇¯埃勒）的一个王]]也叫 [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）。他只作了两年王（*列王纪上* 15:25）。
 
 ## 另见
 
-他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（耶依¯埃勒）。
+他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（耶依¯埃勒）。
 
 兄弟：[[Qish|Qīsh]]（季¯什）、[[Ner-fils-de-ʾAviʾel|Néř]]（内尔）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（亚弗多¯恩）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（楚¯尔）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（巴亚勒）、[[Gedor|Gədōř]]（葛多¯尔）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（阿合约¯）、[[Zekher|Zèkhèř]]（择淮尔）和 [[Miqlot-pere-de-Shimʾah|Miqlōth]]（米刻罗¯思）。
 
@@ -41,3 +41,5 @@ Nādāv（纳¯达¯弗）在 [[Givʿon|Givʿōn]]（吉弗俄¯恩）长大，�
 — · נָדָב
 
 叫这个名字的不止一个人；编号 5070 是他们共用的。
+
+Nature : personne

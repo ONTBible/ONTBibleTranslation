@@ -72,7 +72,7 @@
 
 ## Formes
 
-shed · shedim · la-shedim · Shed
+shed · Shed
 
 ## Source
 

@@ -31,3 +31,5 @@ Məḥīř（默希¯尔）是 [[Keluv-pere-de-Meḥir|Kəlūv]]（柯鲁¯弗�
 ## Source
 
 4243 · מְחִיר
+
+Nature : personne

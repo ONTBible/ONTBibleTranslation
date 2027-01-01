@@ -46,3 +46,5 @@
 ## Source
 
 2313 · חִדֶּקֶל
+
+Nature : lieu

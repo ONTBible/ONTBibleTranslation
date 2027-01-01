@@ -14,13 +14,13 @@
 
 ## «¿No es la hija de ʾĔlīʿām?»
 
-Una tarde, [[Dawid|Dāwid]] ve desde su azotea a una mujer que se lava. Pregunta quién es. Le responden con dos nombres de hombres: «*¿No es [[Bat-Shevaʿ|Bath-Shèvaʿ]], hija de ʾĔlīʿām, **ʾishshāh** de [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] el [[Ḥitti|Ḥittī]]?*» (*2 Samuel* 11:3).
+Una tarde, [[Dawid|Dāwid]] ve desde su azotea a una mujer que se lava. Pregunta quién es. Le responden con dos nombres de hombres: «*¿No es [[Bat-Shevaʿ|Bath-Shèvaʿ]], hija de ʾĔlīʿām, **ʾishshāh** de [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] el [[Ḥitti|Ḥittī]]?*» (*2 Samuel* 11:3).
 
 A ʾĔlīʿām solo se le conoce por esa respuesta. [[Dawid|Dāwid]] sabe, pues, que ella está casada. La manda buscar de todos modos.
 
 ## Un nombre al revés
 
-*1 Crónicas* 3:5 llama a este padre ʿAmmīʾél. Son las mismas dos piezas, en el orden inverso.
+*1 Crónicas* 3:5 llama a este padre ʿAmmīʾÉl. Son las mismas dos piezas, en el orden inverso.
 
 Entre los combatientes de élite de [[Dawid|Dāwid]] está también un [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], hijo de [[ʾAḥitofel|ʾĂḥīthofèl]], el consejero que traicionará a [[Dawid|Dāwid]] (*2 Samuel* 23:34). Si fuera el mismo hombre, [[Bat-Shevaʿ|Bath-Shèvaʿ]] sería la nieta de ese consejero. El texto no lo dice.
 
@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · אֱלִיעָם
 
 Varias personas llevan este nombre; el número 463 es el de todas ellas.
+
+Nature : personne

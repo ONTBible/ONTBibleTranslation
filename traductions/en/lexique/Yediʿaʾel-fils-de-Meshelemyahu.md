@@ -1,4 +1,4 @@
-# Yədīʿăʾél, son of Məshèlèmyāhū
+# YədīʿăʾÉl, son of MəshèlèmYāhū
 
 ## Pronunciation
 
@@ -10,25 +10,25 @@
 
 ## The **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל) joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It can be understood as “the one who knows God” or “the one whom God knows”.
+(*YədīʿăʾÉl* / יְדִיעֲאֵל) joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It can be understood as “the one who knows God” or “the one whom God knows”.
 
 ## The counselor's brother
 
-Yədīʿăʾél is the second son of [[Meshelemyahu|Məshèlèmyāhū]], a gatekeeper of the family of [[Qoraḥ|Qořaḥ]] (*1 Chronicles* 26:2). The eldest, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], is known for his good advice, and he receives a gate of his own, on the north (*1 Chronicles* 26:14). Of the second, only his rank is told. He is counted among the eighteen sons and brothers of this house, “*men of worth*” (*1 Chronicles* 26:9).
+YədīʿăʾÉl is the second son of [[Meshelemyahu|MəshèlèmYāhū]], a gatekeeper of the family of [[Qoraḥ|Qořaḥ]] (*1 Chronicles* 26:2). The eldest, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], is known for his good advice, and he receives a gate of his own, on the north (*1 Chronicles* 26:14). Of the second, only his rank is told. He is counted among the eighteen sons and brothers of this house, “*men of worth*” (*1 Chronicles* 26:9).
 
 ## See also
 
-House: [[Meshelemyahu|Məshèlèmyāhū]], the father.
+House: [[Meshelemyahu|MəshèlèmYāhū]], the father.
 
-Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Brothers: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél, leader of a thousand from Mənashshèh]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, son of Binyāmin]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, son of Shimřī]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl, leader of a thousand from Mənashshèh]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, son of Binyāmin]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, son of Shimřī]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · יְדִיעֲאֵל
 
 Several people bear this name; the number 3043 belongs to all of them.
+
+Nature : personne

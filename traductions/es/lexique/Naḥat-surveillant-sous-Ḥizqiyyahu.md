@@ -1,4 +1,4 @@
-# Naḥath, supervisor bajo Ḥizqiyyāhū
+# Naḥath, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## El tercer supervisor
 
-Naḥath está colocado entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] y [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] en la lista de los diez hombres que velan por los almacenes del Templo (*2 Crónicas* 31:13). Otro [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Biblia no es de [[Yisraʾel|Yisřāʾél]]: es un nieto de [[ʿEsaw|ʿÉsāw]] (*Génesis* 36:13). Este sirve bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], en un Templo que acaba de reabrirse. No se conoce su familia.
+Naḥath está colocado entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū]] y [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] en la lista de los diez hombres que velan por los almacenes del Templo (*2 Crónicas* 31:13). Otro [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Biblia no es de [[Yisraʾel|YisřāʾÉl]]: es un nieto de [[ʿEsaw|ʿÉsāw]] (*Génesis* 36:13). Este sirve bajo [[Ḥizqiyyahu|ḤizqiYYāhū]], en un Templo que acaba de reabrirse. No se conoce su familia.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Naḥat-fils-de-Reʿuʾel|Naḥath, hijo de Řəʿūʾél]]
+- [[Naḥat-fils-de-Reʿuʾel|Naḥath, hijo de ŘəʿūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · נַחַת
 
 Varias personas llevan este nombre; el número 5184 es el de todas ellas.
+
+Nature : personne

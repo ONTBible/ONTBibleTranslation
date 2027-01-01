@@ -22,7 +22,7 @@ Bei [[Shimʿon-le-Farisaios|Shimʿōn]] steht eine Frau weinend hinter [[Yeshua�
 
 ### Die, die jemand abwischt
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es an 16 von 18 verglichenen Stellen (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον) wieder, die Tränen. [[Yeshaʿyahu|Yəshaʿyāhū]] kündigt an, dass **ʾĂdonāy** **YHWH** die *dimʿāh* von allen Gesichtern wischen wird (*Jesaja* 25:8).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es an 16 von 18 verglichenen Stellen (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον) wieder, die Tränen. [[Yeshaʿyahu|YəshaʿYāhū]] kündigt an, dass **ʾĂdonāy** **YHWH** die *dimʿāh* von allen Gesichtern wischen wird (*Jesaja* 25:8).
 
 Die *Offenbarung* nimmt das Bild zweimal auf: „*Und* **ʾĔlohīm** *wird jeden* dakruon *von ihren Augen abwischen*“ (*Offenbarung* 7:17, ebenso 21:4). Das Wort steht dort in der Einzahl: jeden *dakruon*, jede einzelne Träne.
 

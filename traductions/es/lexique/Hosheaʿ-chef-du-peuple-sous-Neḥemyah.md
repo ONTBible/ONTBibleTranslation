@@ -1,4 +1,4 @@
-# Hōshéaʿ, jefe del pueblo bajo Nəḥèmyāh
+# Hōshéaʿ, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -15,9 +15,9 @@
 
 ## Un nombre que llevaron grandes hombres
 
-Hōshéaʿ es el trigésimo de los jefes del pueblo que sellan el compromiso, delante de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemías* 10:24 (10:23)). De él solo se sabe eso.
+Hōshéaʿ es el trigésimo de los jefes del pueblo que sellan el compromiso, delante de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Nehemías* 10:24 (10:23)). De él solo se sabe eso.
 
-Su nombre, en cambio, tiene una historia. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nun|Nūn]], se llamaba primero Hōshéaʿ (*Números* 13:16). [[Hosheaʿ|Un nāvīʾ]] lo llevó, el del libro de *Oseas*. Y [[Hosheaʿ-fils-d-ʾElah|el último mèlèkh]] de [[Yisraʾel|Yisřāʾél]], en [[Shomron|Shoməřōn]], también (*2 Reyes* 17:1).
+Su nombre, en cambio, tiene una historia. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nun|Nūn]], se llamaba primero Hōshéaʿ (*Números* 13:16). [[Hosheaʿ|Un nāvīʾ]] lo llevó, el del libro de *Oseas*. Y [[Hosheaʿ-fils-d-ʾElah|el último mèlèkh]] de [[Yisraʾel|YisřāʾÉl]], en [[Shomron|Shoməřōn]], también (*2 Reyes* 17:1).
 
 ## El mismo nombre
 
@@ -25,7 +25,7 @@ Otras tres personas lo llevan.
 
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, hijo de ʾÉlāh]]
 - [[Hosheaʿ|Hōshéaʿ, hijo de Bəʾéřī]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, hijo de ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, hijo de ʿĂzazYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · הוֹשֵׁעַ
 
 Varias personas llevan este nombre; el número 1954 es el de todas ellas.
+
+Nature : personne

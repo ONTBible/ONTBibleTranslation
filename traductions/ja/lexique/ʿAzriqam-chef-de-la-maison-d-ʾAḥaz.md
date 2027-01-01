@@ -22,8 +22,8 @@
 ほかに3人がこの名を持っています。
 
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、NəʿařYāh（ネ˘ʿアㇽヤー）の息子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@
 — · עַזְרִיקָם
 
 この名を持つ人は何人もいます。5840番は、その全員に共通の番号です。
+
+Nature : personne

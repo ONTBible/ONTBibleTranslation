@@ -1,4 +1,4 @@
-# Ḥāshum, jefe del pueblo bajo Nəḥèmyāh
+# Ḥāshum, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · חָשֻׁם
 
 Varias personas llevan este nombre; el número 2828 es el de todas ellas.
+
+Nature : personne

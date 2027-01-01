@@ -50,3 +50,5 @@
 ## Source
 
 6034 · עֲנָה
+
+Nature : personne

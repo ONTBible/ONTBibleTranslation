@@ -14,7 +14,7 @@
 
 ## Where the list stops
 
-Before telling how [[Shaʾul-fils-de-Qish|Shāʾūl]] becomes **mèlèkh**, the story gives his ancestors. It goes back through [[Qish|Qīsh]], [[ʾAviʾel|ʾĂvīʾél]], [[Tseror|Tsəřōř]] and [[Bekhorat|Bəkhōřath]], and ends with ʾĂfīaḥ.
+Before telling how [[Shaʾul-fils-de-Qish|Shāʾūl]] becomes **mèlèkh**, the story gives his ancestors. It goes back through [[Qish|Qīsh]], [[ʾAviʾel|ʾĂvīʾÉl]], [[Tseror|Tsəřōř]] and [[Bekhorat|Bəkhōřath]], and ends with ʾĂfīaḥ.
 
 He is “*son of a man of [[Binyamin|Yəmīn]]*”, that is, of the tribe of [[Binyamin|Binyāmin]] (*1 Samuel* 9:1). One more name was expected. The text does not give one: it stops at the tribe. So ʾĂfīaḥ is the most distant ancestor of [[Shaʾul-fils-de-Qish|Shāʾūl]] that this verse knows.
 
@@ -30,3 +30,5 @@ Son: [[Bekhorat|Bəkhōřath]].
 ## Source
 
 647 · אֲפִיחַ
+
+Nature : personne

@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · בֶּלַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 1106 gehört ihnen allen.
+
+Nature : personne

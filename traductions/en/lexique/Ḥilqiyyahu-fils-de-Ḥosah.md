@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, son of Ḥosāh
+# ḤilqiYYāhū, son of Ḥosāh
 
 ## Pronunciation
 
@@ -12,25 +12,25 @@
 
 ## The **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ) means “my share is Yāhū”. *Yāhū* is a short form of **YHWH**.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ) means “my share is Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## The second, behind Shimřī
 
-Ḥilqiyyāhū is the second son of [[Ḥosah|Ḥosāh]] (*1 Chronicles* 26:11). His brother [[Shimri-fils-de-Ḥosah|Shimřī]] goes before him, because their father decided it so. The house numbers thirteen men. It is the smallest of the families of gatekeepers. It keeps the west side (*1 Chronicles* 26:16). Other men with this name are better known, such as the head of the **kohănīm** who will find the book of the law, centuries later (*2 Kings* 22:8).
+ḤilqiYYāhū is the second son of [[Ḥosah|Ḥosāh]] (*1 Chronicles* 26:11). His brother [[Shimri-fils-de-Ḥosah|Shimřī]] goes before him, because their father decided it so. The house numbers thirteen men. It is the smallest of the families of gatekeepers. It keeps the west side (*1 Chronicles* 26:16). Other men with this name are better known, such as the head of the **kohănīm** who will find the book of the law, centuries later (*2 Kings* 22:8).
 
 ## See also
 
 House: [[Ḥosah|Ḥosāh]], the father.
 
-Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Tevalyahu|Təvalyāhū]] and [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Tevalyahu|TəvalYāhū]] and [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, son of Shallūm]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū, father of ʾÈlyāqīm]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū, father of Yiřməyāhū]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū, son of Shallūm]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū, father of ʾÈlyāqīm]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū, father of YiřməYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · חִלְקִיָּהוּ
 
 Several people bear this name; the number 2518 belongs to all of them.
+
+Nature : personne

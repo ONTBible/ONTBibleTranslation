@@ -18,7 +18,7 @@ Gesandte aus [[Yerushalayim|Yəřūshālayim]] kommen zu [[Yoḥanan-fils-de-Zek
 
 *Ti* fragt oft nach mehr als „was“. Es genügt, um ==warum== zu fragen. Zu den Männern, die immer noch nach oben starren, heißt es: „Ti *steht ihr da und schaut zum* **shāmayim**?“ (*Apostelgeschichte* 1:11).
 
-Mit einer Präposition wird die Frage genauer. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] fragt *kata ti*, „woran“: „*Woran soll ich das erkennen? Denn ich bin alt*“ (*Lukas* 1:18).
+Mit einer Präposition wird die Frage genauer. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] fragt *kata ti*, „woran“: „*Woran soll ich das erkennen? Denn ich bin alt*“ (*Lukas* 1:18).
 
 ### Zwei hebräische Wörter
 

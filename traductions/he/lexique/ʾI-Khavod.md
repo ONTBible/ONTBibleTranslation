@@ -39,3 +39,5 @@
 ## Source
 
 350 · אִי־כָבוֹד
+
+Nature : personne

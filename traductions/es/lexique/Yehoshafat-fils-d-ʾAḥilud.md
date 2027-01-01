@@ -15,7 +15,7 @@
 
 ## El que hace recordar
 
-Cuando [[Dawid|Dāwid]] reina sobre todo [[Yisraʾel|Yisřāʾél]], el texto hace la lista de los hombres que lo rodean. [[Yoʾav|Yōʾāv]] manda el ejército. Yəhōshāfāt, por su parte, es *mazkīř* (*2 Samuel* 8:16).
+Cuando [[Dawid|Dāwid]] reina sobre todo [[Yisraʾel|YisřāʾÉl]], el texto hace la lista de los hombres que lo rodean. [[Yoʾav|Yōʾāv]] manda el ejército. Yəhōshāfāt, por su parte, es *mazkīř* (*2 Samuel* 8:16).
 
 Esta palabra viene del verbo «recordar». El *mazkīř* es el que recuerda las cosas a los demás. La Biblia no describe su trabajo. Se piensa que tenía al **mèlèkh** al corriente de los asuntos, o que guardaba la huella escrita de lo que se hacía.
 
@@ -50,3 +50,5 @@ Otras tres personas lo llevan.
 — · יְהוֹשָׁפָט
 
 Varias personas llevan este nombre; el número 3092 es el de todas ellas.
+
+Nature : personne

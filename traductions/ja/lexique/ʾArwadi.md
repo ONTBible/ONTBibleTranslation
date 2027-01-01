@@ -36,3 +36,5 @@
 ## Source
 
 721 · הָאַרְוָדִי
+
+Nature : peuple

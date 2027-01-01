@@ -13,7 +13,7 @@
 
 When someone close to you dies, there is the sorrow, and there is the mourning you carry on in front of everyone. (*penthos* / πένθος) means the sorrow, above all the sorrow you have for the dead. In Greek, “to make a *penthos*” is to hold public mourning. Dictionaries relate it to *paskhō*, “to undergo”.
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it almost always, twelve times out of fourteen, for (*ʾévèl* / אֵבֶל | *penthos* / πένθος), mourning. This is the time that goes by before [[Dawid|Dāwid]] has the wife of [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] brought to his house (*2 Samuel* 11:27).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it almost always, twelve times out of fourteen, for (*ʾévèl* / אֵבֶל | *penthos* / πένθος), mourning. This is the time that goes by before [[Dawid|Dāwid]] has the wife of [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] brought to his house (*2 Samuel* 11:27).
 
 ### The one who will see none
 

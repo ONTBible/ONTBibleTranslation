@@ -16,13 +16,13 @@
 
 ## 書記の家族の最初の名
 
-Məshullām（メ˘シュッラ゚ーㇺ）の名は一度だけ、孫を紹介する言葉の終わりに出てきます。「*Məshullām（メ˘シュッラ゚ーㇺ）の子[[ʾAtsalyahu|ʾĂtsalyāhū]]（ア˘ツァㇽ゚ヤーフー）の子、書記の[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*（シャーファーン）」（*列王記下* 22:3）。書記の[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（シャーファーン）は、**mèlèkh**（メレ゚ッㇸ）の[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）のために書き、読む人です。
+Məshullām（メ˘シュッラ゚ーㇺ）の名は一度だけ、孫を紹介する言葉の終わりに出てきます。「*Məshullām（メ˘シュッラ゚ーㇺ）の子[[ʾAtsalyahu|ʾĂtsalYāhū]]（ア˘ツァㇽ゚ヤーフー）の子、書記の[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*（シャーファーン）」（*列王記下* 22:3）。書記の[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（シャーファーン）は、**mèlèkh**（メレ゚ッㇸ）の[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）のために書き、読む人です。
 
 父と祖父の名を言うのは、その人がどこから来たのかを示すためです。Məshullām（メ˘シュッラ゚ーㇺ）がもう書記だったのかどうか、本文ははっきり言っていません。
 
 ## あわせて読む
 
-息子：[[ʾAtsalyahu|ʾĂtsalyāhū]]（ア˘ツァㇽ゚ヤーフー）。
+息子：[[ʾAtsalyahu|ʾĂtsalYāhū]]（ア˘ツァㇽ゚ヤーフー）。
 
 ## 同じ名の人
 
@@ -31,16 +31,16 @@ Məshullām（メ˘シュッラ゚ーㇺ）の名は一度だけ、孫を紹介�
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の一族の人]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām（メ˘シュッラ゚ーㇺ）、Bānī（バーニー）の一族の人]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām（メ˘シュッラ゚ーㇺ）、Ginnəthōn（ギンネ˘ソ゚ーン）の一族の人]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（メ˘シュッラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（メ˘シュッラ゚ーㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām（メ˘シュッラ゚ーㇺ）、ʾIddō（イッドー）のもとへ遣わされた人]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām（メ˘シュッラ゚ーㇺ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām（メ˘シュッラ゚ーㇺ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bèřèkhyāh（ベレッㇸヤー）の息子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bəsōdəyāh（ベ˘ソーデ˘ヤー）の息子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、Hōdawyāh（ホーダゥヤー）の息子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、BèřèkhYāh（ベレッㇸヤー）の息子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、BəsōdəYāh（ベ˘ソーデ˘ヤー）の息子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、HōdawYāh（ホーダゥヤー）の息子]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām（メ˘シュッラ゚ーㇺ）、Məshillémīth（メ˘シッレ゚ーミーㇲ゚）の息子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、ShəfatYāh（シェ˘ファㇳヤー）の息子]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām（メ˘シュッラ゚ーㇺ）、Yōʿéd（ヨーʿエーㇳ゙）の息子]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām（メ˘シュッラ゚ーㇺ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
 - [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām（メ˘シュッラ゚ーㇺ）、誓約に印を押したkohén（コヘーン）]]
@@ -60,3 +60,5 @@ Məshullām（メ˘シュッラ゚ーㇺ）の名は一度だけ、孫を紹介�
 — · מְשֻׁלָּם
 
 この名を持つ人は何人もいます。4918番は、その全員に共通の番号です。
+
+Nature : personne

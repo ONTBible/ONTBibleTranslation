@@ -10,7 +10,7 @@
 
 Un hombre está sentado en su puesto de peaje. Ese puesto es el (*telōnion* / τελώνιον): el lugar donde se paga el impuesto, *telos*, al recaudador, el *telōnēs*. Los griegos le dan a veces el mismo nombre al impuesto mismo.
 
-La palabra aparece tres veces, y es siempre el mismo encuentro. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa y «*vio a* [[Lewi-fils-de-Ḥalfay|Léwī]]*, el hijo de* [[Ḥalfay|Ḥalfay]]*, sentado en el* telōnion, *y le dice: Sígueme. Y él se levantó y lo siguió*» (*Marcos* 2:14). *Lucas* también lo llama [[Lewi-fils-de-Ḥalfay|Léwī]] (*Lucas* 5:27). En *Mateo* 9:9, el hombre sentado allí se llama [[Mattityahu|Mattithyāhū]].
+La palabra aparece tres veces, y es siempre el mismo encuentro. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa y «*vio a* [[Lewi-fils-de-Ḥalfay|Léwī]]*, el hijo de* [[Ḥalfay|Ḥalfay]]*, sentado en el* telōnion, *y le dice: Sígueme. Y él se levantó y lo siguió*» (*Marcos* 2:14). *Lucas* también lo llama [[Lewi-fils-de-Ḥalfay|Léwī]] (*Lucas* 5:27). En *Mateo* 9:9, el hombre sentado allí se llama [[Mattityahu|MattithYāhū]].
 
 ## Cómo lo sabemos
 

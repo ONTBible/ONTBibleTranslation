@@ -23,7 +23,7 @@
 
 家人：[[ʾEḥud|ʾÉḥūd]]（埃户¯德），也许是他的父亲。
 
-兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（阿˘希伊雅¯°）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）和 [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（伍兹扎¯′）。
+兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（阿˘希伊雅¯°）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）和 [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（伍兹扎¯′）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 284 · אֲחִיחֻד
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Ein Gesetz setzen: Die (*nomothesia* / νομοθεσία) verbindet *nomos*, das Gesetz, mit einer Wurzel, die „setzen“ bedeutet. Das Wort meint den Vorgang, Gesetze zu geben. Es meint auch die Gesamtheit der gegebenen Gesetze.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zählt auf, was den Seinen gehört, dem Volk [[Yisraʾel|Yisřāʾél]]: „*Ihnen gehören die Annahme als Söhne und die* **kāvōd** *und die* **bəřīth** *und die* nomothesia *und der Dienst und die Versprechen*“ (*Römer* 9:4). Er hätte *nomos* schreiben können. Das Wort, das er wählt, kann mithören lassen, dass die *Tōřāh* gegeben wurde, und nicht nur an ihren Text denken lassen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zählt auf, was den Seinen gehört, dem Volk [[Yisraʾel|YisřāʾÉl]]: „*Ihnen gehören die Annahme als Söhne und die* **kāvōd** *und die* **bəřīth** *und die* nomothesia *und der Dienst und die Versprechen*“ (*Römer* 9:4). Er hätte *nomos* schreiben können. Das Wort, das er wählt, kann mithören lassen, dass die *Tōřāh* gegeben wurde, und nicht nur an ihren Text denken lassen.
 
 ## Woher wir das wissen
 

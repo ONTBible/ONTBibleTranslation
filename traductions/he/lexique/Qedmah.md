@@ -38,3 +38,5 @@
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

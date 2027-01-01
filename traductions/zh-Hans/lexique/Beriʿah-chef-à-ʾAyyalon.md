@@ -23,9 +23,9 @@ Bəřiʿāh（伯哩亚¯°）和 [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭�
 
 家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
-儿女：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
+儿女：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
 
 ## 同名的人
 
@@ -47,3 +47,5 @@ Bəřiʿāh（伯哩亚¯°）和 [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭�
 — · בְּרִעָה
 
 叫这个名字的不止一个人；编号 1283 是他们共用的。
+
+Nature : personne

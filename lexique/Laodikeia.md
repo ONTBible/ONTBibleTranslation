@@ -42,3 +42,5 @@ Celle qui ouvre sa maison : [[Numfa|Numfa]]. Celui qui se donne du mal pour la v
 G2993 · Λαοδίκεια
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

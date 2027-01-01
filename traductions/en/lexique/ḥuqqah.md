@@ -26,9 +26,9 @@ English Bibles say “statute” or “ordinance”, and those words smell of th
 
 Most often, these are the rules of the service: the Pèsaḥ, the day of atonement, the lamps of the sanctuary. Twenty-three times, the text adds **ʿōlām**: *ḥuqqath ʿōlām*, an ordinance whose end cannot be seen (Exodus 12:14, Leviticus 16:34).
 
-But the sky has its own too. **YHWH** asks [[ʾIyyov|ʾIyyōv]]: “*do you know the* ḥuqqōth *of the sky?*” (Job 38:33). In [[Yirmeyahu|Yiřməyāhū]], the moon and the stars have theirs (Jeremiah 31:35). One word covers the path of the stars and the movements of a **kohén** lighting a lamp.
+But the sky has its own too. **YHWH** asks [[ʾIyyov|ʾIyyōv]]: “*do you know the* ḥuqqōth *of the sky?*” (Job 38:33). In [[Yirmeyahu|YiřməYāhū]], the moon and the stars have theirs (Jeremiah 31:35). One word covers the path of the stars and the movements of a **kohén** lighting a lamp.
 
-And the other peoples have their own *ḥuqqōth*, which [[Yisraʾel|Yisřāʾél]] must not follow (Leviticus 18:3). So the word does not say whether what is carved there is good. It says only that ==it is established==.
+And the other peoples have their own *ḥuqqōth*, which [[Yisraʾel|YisřāʾÉl]] must not follow (Leviticus 18:3). So the word does not say whether what is carved there is good. It says only that ==it is established==.
 
 ## Its twin, ḥoq
 
@@ -39,7 +39,7 @@ Hebrew has a second word from the same root, a masculine one: *ḥoq* (*ḥoq* /
 | *ḥoq* (חֹק) | the share that is due to someone, the task that is set, the limit that is not crossed — the sea has its own (Jeremiah 5:22) |
 | **ḥuqqāh** (חֻקָּה) | the rule of a rite, the ordinance that remains |
 
-Do not press the difference too hard. What [[Yirmeyahu|Yiřməyāhū]] calls *ḥuqqōth* in one verse, he calls *ḥuqqīm* in the next (Jeremiah 31:35-36). And the rule of the Pèsaḥ has both names in the same chapter (Exodus 12:14 and 12:24).
+Do not press the difference too hard. What [[Yirmeyahu|YiřməYāhū]] calls *ḥuqqōth* in one verse, he calls *ḥuqqīm* in the next (Jeremiah 31:35-36). And the rule of the Pèsaḥ has both names in the same chapter (Exodus 12:14 and 12:24).
 
 ## Why the ONT gives its own texts this name
 

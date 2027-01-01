@@ -17,7 +17,7 @@ Elle est tout au septentrion du pays, au pied du [[Ḥermon|Ḥèřmōn]]. Tout 
 
 ## La question sur la route
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] marche avec ses disciples vers les villages d'alentour. En chemin, il leur demande : « *Qui dit-on que je suis ?* » Les uns disent [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immergeait. D'autres disent [[ʾEliyyahu|ʾÉliyyāhū]].
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] marche avec ses disciples vers les villages d'alentour. En chemin, il leur demande : « *Qui dit-on que je suis ?* » Les uns disent [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immergeait. D'autres disent [[ʾEliyyahu|ʾÉliYYāhū]].
 
 « *Et vous, qui dites-vous que je suis ?* » [[Kefaʾ|Kéfāʾ]] répond : ==« *Tu es l'Oint* »== (*Marc* 8:27-29). L'Oint, c'est le roi que l'on attend, celui sur qui l'huile a été versée.
 
@@ -36,3 +36,5 @@ Celui qui lui donne son nom : [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Cel
 
 G2542 · Καισάρεια
 G5376 · Φίλιππος
+
+Nature : lieu

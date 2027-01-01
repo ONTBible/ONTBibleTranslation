@@ -35,3 +35,5 @@ Das Land: [[Lukia]]. Der andere Hafen dieses Landes: [[Mura]]. Die Halte davor: 
 ## Source
 
 G3959 · Πάταρα
+
+Nature : lieu

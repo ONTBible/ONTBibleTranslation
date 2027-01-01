@@ -10,7 +10,7 @@
 
 Zwischen zwei gespreizten Fingern liegt ein (*diastēma* / διάστημα). Zwischen zwei Tönen auch, und ebenso zwischen der Mitte eines Kreises und seinem Rand. ==Es ist der Raum, der zwei Punkte trennt==, und das Griechische sagt es von der Zeit wie von Orten.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] ist gerade tot umgefallen, und man hat ihn begraben. „*Es verging ein* diastēma *von etwa drei Stunden, da kam seine* **ʾishshāh** *herein, die nicht wusste, was geschehen war*“ (*Apostelgeschichte* 5:7). Die Erzählung lässt diese Zeit leer. Sie sagt nur, dass [[Shappiraʾ|Shappīřāʾ]] von nichts weiß.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] ist gerade tot umgefallen, und man hat ihn begraben. „*Es verging ein* diastēma *von etwa drei Stunden, da kam seine* **ʾishshāh** *herein, die nicht wusste, was geschehen war*“ (*Apostelgeschichte* 5:7). Die Erzählung lässt diese Zeit leer. Sie sagt nur, dass [[Shappiraʾ|Shappīřāʾ]] von nichts weiß.
 
 ## Woher wir das wissen
 

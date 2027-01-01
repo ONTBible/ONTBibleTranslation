@@ -29,3 +29,5 @@
 ## Source
 
 3133 · יוֹעֵד
+
+Nature : personne

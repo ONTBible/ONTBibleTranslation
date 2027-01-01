@@ -69,3 +69,5 @@ Eine weitere Person trägt ihn.
 — · הָרָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2039 gehört ihnen allen.
+
+Nature : personne

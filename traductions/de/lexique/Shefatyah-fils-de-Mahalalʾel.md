@@ -1,4 +1,4 @@
-# Shəfatyāh, Sohn von Mahălalʾél
+# ShəfatYāh, Sohn von MahălalʾÉl
 
 ## Aussprache
 
@@ -10,27 +10,27 @@
 
 ## Der **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft.
+(*ShəfatYāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft.
 
 ## Ein Zweig von Pèřèts
 
-Shəfatyāh ist ein Vorfahr von [[ʿAtayah|ʿĂthāyāh]], der sich in [[Yerushalayim|Yəřūshālayim]] niederlässt, als die Stadt wieder bevölkert wird (*Nehemia* 11:4). Vier Generationen trennen sie. Die Familie stammt von [[Perets-fils-de-Yehudah|Pèřèts]] ab, wie die von [[Dawid|Dāwid]]. Übrigens hieß auch einer der Söhne von [[Dawid|Dāwid]] [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2. Samuel* 3:4), aber er ist es nicht: Hier ist der Vater [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]].
+ShəfatYāh ist ein Vorfahr von [[ʿAtayah|ʿĂthāyāh]], der sich in [[Yerushalayim|Yəřūshālayim]] niederlässt, als die Stadt wieder bevölkert wird (*Nehemia* 11:4). Vier Generationen trennen sie. Die Familie stammt von [[Perets-fils-de-Yehudah|Pèřèts]] ab, wie die von [[Dawid|Dāwid]]. Übrigens hieß auch einer der Söhne von [[Dawid|Dāwid]] [[Shefatyah-fils-de-Dawid|ShəfatYāh]] (*2. Samuel* 3:4), aber er ist es nicht: Hier ist der Vater [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]].
 
 ## Siehe auch
 
-Das Haus: [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]], der Vater.
+Das Haus: [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]], der Vater.
 
-Der Sohn: [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh]].
+Der Sohn: [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, Vorfahr von 372 zurückgekehrten Männern]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, Vorfahr von Dienern von Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, Sohn von Dāwid]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, Sohn von Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, Sohn von Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, Vorfahr von 372 zurückgekehrten Männern]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, Vorfahr von Dienern von Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, Sohn von Dāwid]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, Sohn von Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, Sohn von ŘəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · שְׁפַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

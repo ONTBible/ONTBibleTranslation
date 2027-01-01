@@ -31,3 +31,5 @@
 ## Source
 
 869 · אֶתְנַן
+
+Nature : personne

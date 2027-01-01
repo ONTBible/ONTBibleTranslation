@@ -16,7 +16,7 @@
 
 Gədōř is in the mountains of [[Yehudah|Yəhūdāh]], listed with [[Bet-Tsur|Béth-Tsūř]] (*Joshua* 15:58). It is recognized in a ruin, Khirbet Jedur, about eleven kilometers north of [[Ḥevron|Ḥèvřōn]].
 
-Two men are called “*father of Gədōř*”: [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1 Chronicles* 4:4) and [[Yered-pere-de-Gedor|Yèřèd]] (*1 Chronicles* 4:18). In these lists, the “father” of a town is often the one whose family founded it.
+Two men are called “*father of Gədōř*”: [[Penuʾel-pere-de-Gedor|PənūʾÉl]] (*1 Chronicles* 4:4) and [[Yered-pere-de-Gedor|Yèřèd]] (*1 Chronicles* 4:18). In these lists, the “father” of a town is often the one whose family founded it.
 
 ## Two uncertain passages
 
@@ -37,3 +37,5 @@ A man bears the same name: [[Gedor|Gədōř]], from [[Givʿon|Givʿōn]].
 ## Source
 
 1446 · גְּדוֹר
+
+Nature : lieu

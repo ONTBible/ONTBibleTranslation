@@ -19,7 +19,7 @@ La suerte da a [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] la puerta del mediodía. A sus
 
 Su casa: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], su padre.
 
-Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
+Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָח
 
 Varias personas llevan este nombre; el número 3098 es el de todas ellas.
+
+Nature : personne

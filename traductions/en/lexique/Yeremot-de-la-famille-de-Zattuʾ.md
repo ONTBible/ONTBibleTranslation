@@ -37,3 +37,5 @@ Four other people bear it.
 — · יְרֵמוֹת
 
 Several people bear this name; the number 3406 belongs to all of them.
+
+Nature : personne

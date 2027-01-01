@@ -46,3 +46,5 @@
 ## Source
 
 G4523 · Σαδδουκαῖος
+
+Nature : peuple

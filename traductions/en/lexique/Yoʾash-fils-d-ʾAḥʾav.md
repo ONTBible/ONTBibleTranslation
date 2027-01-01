@@ -15,13 +15,13 @@
 
 His father [[ʾAḥʾav|ʾAḥʾāv]] goes off to war against [[ʾAram|ʾĂřām]]. Yōʾāsh does not seem to go with him: it is to him and to [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], the leader of the city, that [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] must be handed over, the **nāvīʾ** whom the **mèlèkh** is having imprisoned (*1 Kings* 22:26).
 
-The verse calls him only “*son of the **mèlèkh***”, without naming the father. Yōʾāsh does not reign. After [[ʾAḥʾav|ʾAḥʾāv]], it is another son, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], who takes his place. *2 Chronicles* 18:25 copies this scene, and the name does not come back.
+The verse calls him only “*son of the **mèlèkh***”, without naming the father. Yōʾāsh does not reign. After [[ʾAḥʾav|ʾAḥʾāv]], it is another son, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], who takes his place. *2 Chronicles* 18:25 copies this scene, and the name does not come back.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Yoʾash|Yōʾāsh, son of ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, son of ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, son of Shélāh]]
 - [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh, son of Shəmāʿāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, son of Yəhōʾāḥāz]]
@@ -38,3 +38,5 @@ Five other people bear it.
 — · יוֹאָשׁ
 
 Several people bear this name; the number 3101 belongs to all of them.
+
+Nature : personne

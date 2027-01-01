@@ -59,11 +59,11 @@ Pařʿoh（パㇽʿオ）は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセー
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|Mitsřayim（ミツライィㇺ）を出るときのPařʿoh（パㇽʿオ）]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（パㇽʿオ）、ʾAvřām（アヴラーㇺ）の時代の人]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（パㇽʿオ）、Shəlomoh（シェ˘ロ゚モ）の時代の人]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（パㇽʿオ）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の人]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（パㇽʿオ）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の人]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（パㇽʿオ）、ぶどう酒の杯の話の人]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（パㇽʿオ）、Bithyāh（ビㇲ゚ヤー）の父]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（パㇽʿオ）、BithYāh（ビㇲ゚ヤー）の父]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（パㇽʿオ）、男の子たちを川に投げ込ませる人]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（パㇽʿオ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の時代のḤofřaʿ（ʿホㇷラʿァ）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（パㇽʿオ）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の時代のḤofřaʿ（ʿホㇷラʿァ）]]
 
 ## どうして分かるのか
 
@@ -79,3 +79,5 @@ Pařʿoh（パㇽʿオ）は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセー
 G5328 · Φαραώ
 
 この名を持つ人は何人もいます。6547番は、その全員に共通の番号です。
+
+Nature : personne

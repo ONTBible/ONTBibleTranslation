@@ -42,3 +42,5 @@ Son: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]].
 G1664 · Ἐλιούδ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 有两次，得到的是许诺过的东西。[[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）“*耐心等候，就* epetukhen *那许诺*”（*希伯来书* 6:15）。后面还有一些人，靠着信任“epetukhon *一些许诺*”（*希伯来书* 11:33）。
 
-没有得到，也用这个动词来说。“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*所求的，它没有* epetukhen”，[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）这样写（*罗马书* 11:7）。[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（雅亚˘廓弗）的信对那些贪图、争斗的人说：“*你们不能* epitukhein”（*雅各书* 4:2）。
+没有得到，也用这个动词来说。“[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*所求的，它没有* epetukhen”，[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）这样写（*罗马书* 11:7）。[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（雅亚˘廓弗）的信对那些贪图、争斗的人说：“*你们不能* epitukhein”（*雅各书* 4:2）。
 
 ## 我们从哪里知道
 

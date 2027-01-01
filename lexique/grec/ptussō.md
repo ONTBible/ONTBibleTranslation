@@ -11,7 +11,7 @@
 
 On plie un vêtement avant de le ranger, on croise les bras autour de quelqu'un : (*ptussō* / πτύσσω), plier. Avec un livre, c'est le refermer. Et comme le livre est ici un rouleau, on l'enroule.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à [[Natsrat|Nātsəřath]], un jour de *shabbāth*. Il a lu debout quelques lignes de [[Yeshaʿyahu|Yəshaʿyāhū]]. « *Et,* ptuxas *le livre, l'ayant rendu au serviteur, il s'assit* » (*Luc* 4:20). Tous les yeux sont fixés sur lui.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à [[Natsrat|Nātsəřath]], un jour de *shabbāth*. Il a lu debout quelques lignes de [[Yeshaʿyahu|YəshaʿYāhū]]. « *Et,* ptuxas *le livre, l'ayant rendu au serviteur, il s'assit* » (*Luc* 4:20). Tous les yeux sont fixés sur lui.
 
 ## D'où nous le savons
 

@@ -33,3 +33,5 @@ Brothers: [[Ḥemdan|Ḥèmdān]], [[Yitran-fils-de-Dishan|Yithřān]] and [[Ker
 ## Source
 
 790 · אֶשְׁבָּן
+
+Nature : personne

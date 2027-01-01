@@ -1,4 +1,4 @@
-# ʿĂdāyāh of the second family of Bānī
+# ʿĂdāYāh of the second family of Bānī
 
 ## Pronunciation
 
@@ -9,21 +9,21 @@
 
 ## The **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) means “**YHWH** has adorned himself”, as one puts on jewels.
+(*ʿĂdāYāh* / עֲדָיָה) means “**YHWH** has adorned himself”, as one puts on jewels.
 
 ## The eighteenth
 
-ʿĂdāyāh comes after [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:39). Seventeen men of this family are named before him, nine after him. All of them have married women from other peoples. Another [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] has already been noted for the same reason, he too among sons of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Ezra* 10:29). The book counts them separately.
+ʿĂdāYāh comes after [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:39). Seventeen men of this family are named before him, nine after him. All of them have married women from other peoples. Another [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh]] has already been noted for the same reason, he too among sons of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Ezra* 10:29). The book counts them separately.
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh of the first family of Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, son of Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, son of Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, son of Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, father of Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh of the first family of Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, son of Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, son of Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, son of Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, father of Yədīdāh]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Five other people bear it.
 — · עֲדָיָה
 
 Several people bear this name; the number 5718 belongs to all of them.
+
+Nature : personne

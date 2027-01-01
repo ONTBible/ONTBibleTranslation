@@ -14,9 +14,9 @@
 
 ## The broken ships
 
-[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]], goes into partnership with [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. They have ships built at the port of [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], to go as far as [[Tarshish|Tařshīsh]], very far away by sea.
+[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]], goes into partnership with [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. They have ships built at the port of [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], to go as far as [[Tarshish|Tařshīsh]], very far away by sea.
 
-ʾĔlīʿèzèř comes from the town of [[Mareshah-ville-de-Yehudah|Māřéshāh]]. He brings [[Yehoshafat|Yəhōshāfāt]] a word of blame: “*Because you have joined with ʾĂḥazyāhū, **YHWH** has broken what you have made*” (*2 Chronicles* 20:37). ==The ships are wrecked, and none leaves for [[Tarshish|Tařshīsh]].== The book does not speak of ʾĔlīʿèzèř again.
+ʾĔlīʿèzèř comes from the town of [[Mareshah-ville-de-Yehudah|Māřéshāh]]. He brings [[Yehoshafat|Yəhōshāfāt]] a word of blame: “*Because you have joined with ʾĂḥazYāhū, **YHWH** has broken what you have made*” (*2 Chronicles* 20:37). ==The ships are wrecked, and none leaves for [[Tarshish|Tařshīsh]].== The book does not speak of ʾĔlīʿèzèř again.
 
 ## See also
 
@@ -48,3 +48,5 @@ Ten other people bear it.
 — · אֱלִיעֶזֶר
 
 Several people bear this name; the number 461 belongs to all of them.
+
+Nature : personne

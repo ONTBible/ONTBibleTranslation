@@ -14,7 +14,7 @@ Se pisa la uva en el lagar, y el jugo corre hacia abajo. La cuba que lo recibe e
 
 Un hombre planta una viña, «*la rodeó con una cerca, cavó un* hupolēnion *y construyó una torre*» (*Marcos* 12:1). Esa cuba es, pues, un hoyo que se cava.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] ya cantaba una viña con su torre y su *yèqèv*, la cuba, labrado en ella (*Isaías* 5:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] ya cantaba una viña con su torre y su *yèqèv*, la cuba, labrado en ella (*Isaías* 5:2).
 
 ## Cómo lo sabemos
 

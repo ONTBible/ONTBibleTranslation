@@ -21,7 +21,7 @@ Eines Tages hatte [[Dawid|Dāwid]] Angst, die heilige Lade von **YHWH** bei sich
 
 Das Haus: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], der Vater.
 
-Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[Peʿulletay|Pəʿulləthay]].
+Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[Peʿulletay|Pəʿulləthay]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · יְהוֹזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3075 gehört ihnen allen.
+
+Nature : personne

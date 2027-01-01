@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay, son of Zəřaḥyāh
+# ʾÈlYəhōʿénay, son of ZəřaḥYāh
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) means “my eyes are turned toward **YHWH**”.
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי) means “my eyes are turned toward **YHWH**”.
 
 ## Two hundred men to lead
 
-ʾÈlyəhōʿénay, son of [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He leads two hundred men of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Ezra* 8:4). Only two other families on this journey are larger.
+ʾÈlYəhōʿénay, son of [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]], leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He leads two hundred men of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Ezra* 8:4). Only two other families on this journey are larger.
 
-His people had already given many men to the first return: 2,812 (*Ezra* 2:6). Those whom ʾÈlyəhōʿénay leads had stayed in [[Bavel|Bāvèl]] until then.
+His people had already given many men to the first return: 2,812 (*Ezra* 2:6). Those whom ʾÈlYəhōʿénay leads had stayed in [[Bavel|Bāvèl]] until then.
 
 ## See also
 
-House: [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], the father.
+House: [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]], the father.
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay, son of Məshèlèmyāhū]]
+- [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay, son of MəshèlèmYāhū]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · אֶלְיְהוֹעֵינַי
 
 Several people bear this name; the number 454 belongs to all of them.
+
+Nature : personne

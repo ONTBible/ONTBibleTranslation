@@ -16,7 +16,7 @@ La palabra *řaʿmāh* existe también en *Job* 39:19, para el cuello del caball
 
 ## Lo que el corpus hace con él
 
-*Yəḥèzqéʾl* hace la lista de los que comercian con [[Tsor|Tsoř]]. Pone en ella a «*los mercaderes de* [[Shevaʾ|Shəvāʾ]] *y de Řaʿmāh*», y dice lo que traen: «*lo mejor de todos los perfumes, todas las piedras preciosas y el oro*» (Ezequiel 27:22).
+*YəḥèzqÉʾl* hace la lista de los que comercian con [[Tsor|Tsoř]]. Pone en ella a «*los mercaderes de* [[Shevaʾ|Shəvāʾ]] *y de Řaʿmāh*», y dice lo que traen: «*lo mejor de todos los perfumes, todas las piedras preciosas y el oro*» (Ezequiel 27:22).
 
 En la tabla de los pueblos, es hijo de [[Koush|Kūsh]] y padre de [[Shevaʾ|Shəvāʾ]] y de [[Dedan|Dədān]] (Génesis 10:7). ==La lista de familia y la lista de las mercancías se responden==: el padre y el hijo venden juntos. La tabla ordena a los pueblos por parentesco, y ese parentesco se parece a una ruta.
 
@@ -38,3 +38,5 @@ Sus hijos: [[Shevaʾ|Shəvāʾ]] y [[Dedan|Dədān]].
 ## Source
 
 7484 · רַעְמָה
+
+Nature : personne · peuple

@@ -14,7 +14,7 @@
 
 ## Family names that come back
 
-Pūʾāh is the father of [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], the man who judges [[Yisraʾel|Yisřāʾél]] for twenty-three years. This is all we know of him, along with the name of his tribe, [[Yissakhar|Yissākhāř]] (*Judges* 10:1).
+Pūʾāh is the father of [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], the man who judges [[Yisraʾel|YisřāʾÉl]] for twenty-three years. This is all we know of him, along with the name of his tribe, [[Yissakhar|Yissākhāř]] (*Judges* 10:1).
 
 His name and his son's are old in the tribe. Long before them, [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], the ancestor of the tribe, had called his first two sons [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] and [[Puwwah|Puwwāh]], almost the same name as Pūʾāh (*Genesis* 46:13). So here the father and the son bear the names of two brothers of long ago.
 
@@ -36,3 +36,5 @@ Son: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]].
 — · פּוּאָה
 
 Several people bear this name; the number 6312 belongs to all of them.
+
+Nature : personne

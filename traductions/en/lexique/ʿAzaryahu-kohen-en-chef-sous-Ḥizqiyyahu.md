@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, head kohén under Ḥizqiyyāhū
+# ʿĂzařYāhū, head kohén under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -11,24 +11,24 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Heaps and heaps
 
-The people bring wheat, wine, oil, honey and animals to the Temple. They are piled up in heaps, from the third to the seventh month. [[Ḥizqiyyahu|Ḥizqiyyāhū]] asks for an explanation. ʿĂzařyāhū answers: he is the chief **kohén**, of the house of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==“*We have eaten, we have had our fill, and much of it is left*”== (*2 Chronicles* 31:10). The king then has rooms prepared to store what is left. ʿĂzařyāhū appoints the overseers with him. There he has another title: “*leader of the house of **ʾĔlohīm***”, the Temple (*2 Chronicles* 31:13).
+The people bring wheat, wine, oil, honey and animals to the Temple. They are piled up in heaps, from the third to the seventh month. [[Ḥizqiyyahu|ḤizqiYYāhū]] asks for an explanation. ʿĂzařYāhū answers: he is the chief **kohén**, of the house of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==“*We have eaten, we have had our fill, and much of it is left*”== (*2 Chronicles* 31:10). The king then has rooms prepared to store what is left. ʿĂzařYāhū appoints the overseers with him. There he has another title: “*leader of the house of **ʾĔlohīm***”, the Temple (*2 Chronicles* 31:13).
 
 ## The same name
 
 Eight other people bear it.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, son of Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, son of Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, son of Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, son of Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, son of ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, son of ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, head kohén under ʿUzziyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, father of Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, son of Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, son of YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, son of Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, son of Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, son of ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, son of ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, head kohén under ʿUzziYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, father of YōʾÉl]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Eight other people bear it.
 — · עֲזַרְיָהוּ
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

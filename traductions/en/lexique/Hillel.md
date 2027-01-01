@@ -13,7 +13,7 @@
 
 ## The father of the judge with seventy donkeys
 
-Hillél is named only to say whose son [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] is. The book writes it twice: when [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] begins to judge [[Yisraʾel|Yisřāʾél]], and when he dies (*Judges* 12:13 and 12:15).
+Hillél is named only to say whose son [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] is. The book writes it twice: when [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] begins to judge [[Yisraʾel|YisřāʾÉl]], and when he dies (*Judges* 12:13 and 12:15).
 
 The family is from [[Pirʿaton|Piřʿāthōn]], a town in the land of [[ʾEfrayim|ʾÈfřayim]]. Through [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], Hillél had forty grandsons. That is all we know of him.
 
@@ -29,3 +29,5 @@ Son: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]].
 ## Source
 
 1985 · הִלֵּל
+
+Nature : personne

@@ -48,3 +48,5 @@
 ## Source
 
 5825 · עֲזֵקָה
+
+Nature : lieu

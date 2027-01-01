@@ -21,7 +21,7 @@ Cada grupo vuelve a hacer sus dioses en su nueva ciudad (*2 Reyes* 17:29). Los d
 
 ## Un nombre gritado ante la muralla
 
-Más tarde, el ejército de [[ʾAssur|ʾAshshūř]] amenaza [[Yerushalayim|Yəřūshālayim]]. Su enviado grita ante la muralla: ¿acaso los dioses de las otras ciudades las salvaron? «*¿Dónde están los **ʾĕlohīm** de [[Sefarwayim|Səfařwayim]], de Hénaʿ y de ʿIwwāh?*» (*2 Reyes* 18:34). Una carta a [[Ḥizqiyyahu|Ḥizqiyyāhū]] repite la amenaza, y esta vez pregunta dónde están sus reyes (*2 Reyes* 19:13; *Isaías* 37:13).
+Más tarde, el ejército de [[ʾAssur|ʾAshshūř]] amenaza [[Yerushalayim|Yəřūshālayim]]. Su enviado grita ante la muralla: ¿acaso los dioses de las otras ciudades las salvaron? «*¿Dónde están los **ʾĕlohīm** de [[Sefarwayim|Səfařwayim]], de Hénaʿ y de ʿIwwāh?*» (*2 Reyes* 18:34). Una carta a [[Ḥizqiyyahu|ḤizqiYYāhū]] repite la amenaza, y esta vez pregunta dónde están sus reyes (*2 Reyes* 19:13; *Isaías* 37:13).
 
 ==El nombre de la ciudad ya solo sirve para meter miedo.==
 
@@ -42,3 +42,5 @@ Otro pueblo de nombre parecido: los [[ʿAwwim|ʿAwwīm]] de la orilla del mar. L
 ## Source
 
 5755 · עַוָּא
+
+Nature : lieu

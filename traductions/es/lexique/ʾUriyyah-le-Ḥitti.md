@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, el Ḥittī
+# ʾŪřiYYāh, el Ḥittī
 
 ## Pronunciación
 
@@ -12,37 +12,37 @@
 
 ## El **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה). El nombre significa «llama de **YHWH**», o «mi luz es **YHWH**». Termina en *Yāh*, una forma corta de **YHWH**. Sin embargo, al que lo lleva lo llaman «el [[Ḥitti|Ḥittī]]», por el nombre de otro pueblo.
+(*ʾŪřiYYāh* / אוּרִיָּה). El nombre significa «llama de **YHWH**», o «mi luz es **YHWH**». Termina en *Yāh*, una forma corta de **YHWH**. Sin embargo, al que lo lleva lo llaman «el [[Ḥitti|Ḥittī]]», por el nombre de otro pueblo.
 
 ## Llamado de vuelta desde el asedio
 
-El ejército de [[Dawid|Dāwid]] asedia [[Rabbah|Řabbāh]], la ciudad de los hijos de [[ʿAmmon|ʿAmmōn]]. ʾŪřiyyāh está en el combate. [[Dawid|Dāwid]], en cambio, se ha quedado en [[Yerushalayim|Yəřūshālayim]]. Se ha acostado con [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiyyāh, y ella espera un hijo.
+El ejército de [[Dawid|Dāwid]] asedia [[Rabbah|Řabbāh]], la ciudad de los hijos de [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh está en el combate. [[Dawid|Dāwid]], en cambio, se ha quedado en [[Yerushalayim|Yəřūshālayim]]. Se ha acostado con [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiYYāh, y ella espera un hijo.
 
-[[Dawid|Dāwid]] hace volver a ʾŪřiyyāh. Le pide noticias de la guerra, y luego le dice que baje a su casa y se lave los pies. Si duerme en su casa, creerán que el niño es de él.
+[[Dawid|Dāwid]] hace volver a ʾŪřiYYāh. Le pide noticias de la guerra, y luego le dice que baje a su casa y se lave los pies. Si duerme en su casa, creerán que el niño es de él.
 
 ## Duerme delante de la puerta
 
-ʾŪřiyyāh no va a su casa. Se acuesta a la entrada del palacio, con los servidores (*2 Samuel* 11:9). [[Dawid|Dāwid]] se sorprende. ʾŪřiyyāh le responde que el arca, el cofre de la **bəřīth**, está bajo un abrigo, igual que [[Yisraʾel|Yisřāʾél]] y [[Yehudah|Yəhūdāh]], y que sus compañeros acampan en pleno campo.
+ʾŪřiYYāh no va a su casa. Se acuesta a la entrada del palacio, con los servidores (*2 Samuel* 11:9). [[Dawid|Dāwid]] se sorprende. ʾŪřiYYāh le responde que el arca, el cofre de la **bəřīth**, está bajo un abrigo, igual que [[Yisraʾel|YisřāʾÉl]] y [[Yehudah|Yəhūdāh]], y que sus compañeros acampan en pleno campo.
 
 «*¿Y yo iría a mi casa para comer, para beber y para acostarme con mi **ʾishshāh**?*» (*2 Samuel* 11:11). Jura que no lo hará.
 
-Al día siguiente, [[Dawid|Dāwid]] lo invita a su mesa y le hace beber hasta la embriaguez. Incluso ebrio, ʾŪřiyyāh vuelve a dormir con los servidores (*2 Samuel* 11:13). El texto no dice si sospechaba algo.
+Al día siguiente, [[Dawid|Dāwid]] lo invita a su mesa y le hace beber hasta la embriaguez. Incluso ebrio, ʾŪřiYYāh vuelve a dormir con los servidores (*2 Samuel* 11:13). El texto no dice si sospechaba algo.
 
 ## La carta
 
-Por la mañana, [[Dawid|Dāwid]] escribe a [[Yoʾav|Yōʾāv]], el comandante del ejército. ==Es ʾŪřiyyāh quien lleva la carta, y ella ordena su muerte.== «*Pongan a ʾŪřiyyāh enfrente, en lo más duro del combate, y retírense de detrás de él: que sea herido y que muera*» (*2 Samuel* 11:15).
+Por la mañana, [[Dawid|Dāwid]] escribe a [[Yoʾav|Yōʾāv]], el comandante del ejército. ==Es ʾŪřiYYāh quien lleva la carta, y ella ordena su muerte.== «*Pongan a ʾŪřiYYāh enfrente, en lo más duro del combate, y retírense de detrás de él: que sea herido y que muera*» (*2 Samuel* 11:15).
 
-[[Yoʾav|Yōʾāv]] lo envía allí donde los defensores son los mejores. Los hombres de la ciudad salen. Caen soldados de [[Dawid|Dāwid]], «*y ʾŪřiyyāh el [[Ḥitti|Ḥittī]] murió también*» (*2 Samuel* 11:17).
+[[Yoʾav|Yōʾāv]] lo envía allí donde los defensores son los mejores. Los hombres de la ciudad salen. Caen soldados de [[Dawid|Dāwid]], «*y ʾŪřiYYāh el [[Ḥitti|Ḥittī]] murió también*» (*2 Samuel* 11:17).
 
 Un mensajero trae la noticia. [[Dawid|Dāwid]] manda decir a [[Yoʾav|Yōʾāv]] que no se inquiete, porque la espada devora unas veces a uno y otras veces a otro. [[Bat-Shevaʿ|Bath-Shèvaʿ]] llora a su marido. Terminado el duelo, [[Dawid|Dāwid]] la toma en su casa.
 
 ## Su nombre queda
 
-**YHWH** envía a [[Natan-le-naviʾ|Nāthān]], su **nāvīʾ**, a hablar con [[Dawid|Dāwid]]. Le dice la cosa a la cara: «*A ʾŪřiyyāh el [[Ḥitti|Ḥittī]], tú lo has herido a espada*» (*2 Samuel* 12:9). En adelante, la espada ya no se apartará de su casa.
+**YHWH** envía a [[Natan-le-naviʾ|Nāthān]], su **nāvīʾ**, a hablar con [[Dawid|Dāwid]]. Le dice la cosa a la cara: «*A ʾŪřiYYāh el [[Ḥitti|Ḥittī]], tú lo has herido a espada*» (*2 Samuel* 12:9). En adelante, la espada ya no se apartará de su casa.
 
-ʾŪřiyyāh formaba parte de los treinta **gibbōřīm** de [[Dawid|Dāwid]], sus combatientes de élite. Su nombre cierra la lista (*2 Samuel* 23:39). *1 Reyes* 15:5 dice que [[Dawid|Dāwid]] hizo lo que es recto toda su vida, «*salvo en el asunto de ʾŪřiyyāh el [[Ḥitti|Ḥittī]]*».
+ʾŪřiYYāh formaba parte de los treinta **gibbōřīm** de [[Dawid|Dāwid]], sus combatientes de élite. Su nombre cierra la lista (*2 Samuel* 23:39). *1 Reyes* 15:5 dice que [[Dawid|Dāwid]] hizo lo que es recto toda su vida, «*salvo en el asunto de ʾŪřiYYāh el [[Ḥitti|Ḥittī]]*».
 
-Mucho más tarde, el libro de *Mateo* enumera a los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. No nombra a la madre de [[Shelomoh|Shəlomoh]]. La llama «*la de ʾŪřiyyāh*» (*Mateo* 1:6).
+Mucho más tarde, el libro de *Mateo* enumera a los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. No nombra a la madre de [[Shelomoh|Shəlomoh]]. La llama «*la de ʾŪřiYYāh*» (*Mateo* 1:6).
 
 ## En griego
 
@@ -60,9 +60,9 @@ Su **ʾishshāh**: [[Bat-Shevaʿ|Bath-Shèvaʿ]].
 
 Otras tres personas lo llevan.
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, de pie a la derecha de ʿÈzřāʾ]]
-- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, hijo de ha-Qōts]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén en tiempos de ʾĀḥāz]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiYYāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh, hijo de ha-Qōts]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh, kohén en tiempos de ʾĀḥāz]]
 
 ## Cómo lo sabemos
 
@@ -77,3 +77,5 @@ Otras tres personas lo llevan.
 G3774 · Οὐρίας
 
 Varias personas llevan este nombre; el número 223 es el de todas ellas.
+
+Nature : personne

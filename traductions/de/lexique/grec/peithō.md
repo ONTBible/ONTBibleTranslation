@@ -24,7 +24,7 @@ Vom Überzeugten zu dem, der folgt, ist es nur ein Schritt, und das Griechische 
 
 Eine dritte Form, *pepoitha*, meint den Zustand danach: Man verlässt sich auf jemanden oder auf etwas. Ein starker Mann bewacht seinen Hof. Ein stärkerer kommt, besiegt ihn und nimmt ihm „*die Rüstung, auf die er* epepoithei“ (*Lukas* 11:22).
 
-Hier wird das Hebräische hörbar. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an 60 von 85 verglichenen Stellen das Verb (*bātaḥ* / בָּטַח | *peithō* / πείθω), „sich verlassen“, oder das Nomen aus derselben Familie, *bètaḥ*, die Sicherheit. So lässt ein Gesandter des Königs von [[ʾAssur|ʾAshshūř]] den König [[Ḥizqiyyahu|Ḥizqiyyāhū]] fragen: „*Was ist das für eine Sicherheit, auf die du dich verlässt?*“ (*2. Könige* 18:19).
+Hier wird das Hebräische hörbar. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an 60 von 85 verglichenen Stellen das Verb (*bātaḥ* / בָּטַח | *peithō* / πείθω), „sich verlassen“, oder das Nomen aus derselben Familie, *bètaḥ*, die Sicherheit. So lässt ein Gesandter des Königs von [[ʾAssur|ʾAshshūř]] den König [[Ḥizqiyyahu|ḤizqiYYāhū]] fragen: „*Was ist das für eine Sicherheit, auf die du dich verlässt?*“ (*2. Könige* 18:19).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] erzählt von einer Not, so schwer, dass er nicht mehr damit rechnete zu überleben. Er sagt, wozu sie gut war: „*damit wir nicht auf uns selbst* pepoithotes, *sondern auf den* **ʾĔlohīm**, *der die Toten aufrichtet*“ (*2. Korinther* 1:9).
 

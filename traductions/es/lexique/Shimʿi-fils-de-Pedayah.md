@@ -1,4 +1,4 @@
-# Shimʿī, hijo de Pədāyāh
+# Shimʿī, hijo de PədāYāh
 
 ## Pronunciación
 
@@ -14,11 +14,11 @@
 
 ## El hermano de Zəřubbāvèl
 
-Dos hermanos nacieron de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], en la casa de [[Dawid|Dāwid]]. [[Zerubbavel|Zəřubbāvèl]] lleva de vuelta a un grupo de cautivos a [[Yerushalayim|Yəřūshālayim]], y al menos cuatro libros hablan de él. Shimʿī solo tiene una palabra en un versículo (*1 Crónicas* 3:19). ¿Partió con su hermano, o se quedó en [[Bavel|Bāvèl]]? Nadie lo dice. La lista da después los hijos de [[Zerubbavel|Zəřubbāvèl]], y ninguno para él.
+Dos hermanos nacieron de [[Pedayah-pere-de-Zerubbavel|PədāYāh]], en la casa de [[Dawid|Dāwid]]. [[Zerubbavel|Zəřubbāvèl]] lleva de vuelta a un grupo de cautivos a [[Yerushalayim|Yəřūshālayim]], y al menos cuatro libros hablan de él. Shimʿī solo tiene una palabra en un versículo (*1 Crónicas* 3:19). ¿Partió con su hermano, o se quedó en [[Bavel|Bāvèl]]? Nadie lo dice. La lista da después los hijos de [[Zerubbavel|Zəřubbāvèl]], y ninguno para él.
 
 ## Ver también
 
-Su casa: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], su padre.
+Su casa: [[Pedayah-pere-de-Zerubbavel|PədāYāh]], su padre.
 
 Su hermano: [[Zerubbavel|Zəřubbāvèl]].
 
@@ -39,7 +39,7 @@ Otras 17 personas lo llevan.
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, hijo de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, hijo de Livnī]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, hijo de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, guardián de las viñas de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, abuelo de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, padre de Yāqīm]]
@@ -56,3 +56,5 @@ Otras 17 personas lo llevan.
 — · שִׁמְעִי
 
 Varias personas llevan este nombre; el número 8096 es el de todas ellas.
+
+Nature : personne

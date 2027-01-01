@@ -13,7 +13,7 @@
 
 ## Un frère vite oublié
 
-Yōnāthān et son frère [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] viennent à [[Mitspah|Mitspāh]] avec leurs hommes. Ils veulent savoir ce que le nouveau gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], attend d'eux. Il leur demande de rester et de faire la récolte (*Jérémie* 40:8-10).
+Yōnāthān et son frère [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] viennent à [[Mitspah|Mitspāh]] avec leurs hommes. Ils veulent savoir ce que le nouveau gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], attend d'eux. Il leur demande de rester et de faire la récolte (*Jérémie* 40:8-10).
 
 Ensuite, on ne parle plus que de [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. *2 Rois* 25:23, qui donne la même liste, ne connaît pas Yōnāthān. Les deux noms se ressemblent beaucoup en hébreu, et l'un a pu être copié deux fois, ou sauté une fois.
 
@@ -28,9 +28,9 @@ Son frère : [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
 Six autres personnes le portent.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, fils de Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, fils de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, père de ʿÈvèd]]
 
@@ -45,3 +45,5 @@ Six autres personnes le portent.
 — · יוֹנָתָן
 
 Plusieurs personnes portent ce nom ; le numéro 3129 est le leur à toutes.
+
+Nature : personne

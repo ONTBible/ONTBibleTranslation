@@ -12,7 +12,7 @@
 
 On tresse des joncs, et l'on obtient une corde. (*skhoinion* / σχοινίον) est un petit nom tiré de *skhoinos*, le jonc. L'usage l'a étendu à toute corde, celle qui amarre un navire comme celle qui sert à mesurer un champ.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie neuf fois sur dix pour (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), la corde. Les serviteurs d'un roi vaincu s'en mettent sur la tête pour aller demander au roi d'[[Yisraʾel|Yisřāʾél]] de le laisser vivre (*1 Rois* 20:31-32).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie neuf fois sur dix pour (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), la corde. Les serviteurs d'un roi vaincu s'en mettent sur la tête pour aller demander au roi d'[[Yisraʾel|YisřāʾÉl]] de le laisser vivre (*1 Rois* 20:31-32).
 
 Dans le Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trouve des vendeurs de bœufs, de brebis et de colombes. « *Ayant fait un fouet de* skhoiniōn, *il les chassa tous du Temple, et les brebis et les bœufs* » (*Jean* 2:15).
 

@@ -35,3 +35,5 @@ Las dos tribus vecinas: [[Yehudah|Yəhūdāh]] y [[Binyamin|Binyāmin]]. La ciud
 ## Source
 
 5318 · נֶפְתּוֹחַ
+
+Nature : lieu

@@ -25,3 +25,5 @@ Bigthān（ビㇰ゙サ゚ーン）は、[[Teresh|Tèřèsh]]（テレㇱ）と�
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

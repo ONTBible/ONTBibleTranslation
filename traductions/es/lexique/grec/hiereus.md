@@ -18,7 +18,7 @@ Alguien presenta la ofrenda de los demás a aquel a quien honran: es el (*hiereu
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra tiene un solo gran uso. De los 682 usos comparados, 668 traducen (**kohén** / כֹּהֵן | *hiereus* / ἱερεύς). Es él quien se lee detrás de casi todos los *hiereis* del Nuevo Testamento.
 
-Se lo ve trabajar. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a un leproso curado: «*Ve a mostrarte al* hierei, *y ofrece por tu purificación lo que* [[Mosheh|Moshèh]] *prescribió*» (*Marcos* 1:44). El **kohén** examina al hombre, y la ofrenda pasa por él. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] es uno de ellos, y pertenece a un grupo que tiene su turno de servicio (*Lucas* 1:5).
+Se lo ve trabajar. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a un leproso curado: «*Ve a mostrarte al* hierei, *y ofrece por tu purificación lo que* [[Mosheh|Moshèh]] *prescribió*» (*Marcos* 1:44). El **kohén** examina al hombre, y la ofrenda pasa por él. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] es uno de ellos, y pertenece a un grupo que tiene su turno de servicio (*Lucas* 1:5).
 
 ### Otro orden
 

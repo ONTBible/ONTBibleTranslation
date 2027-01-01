@@ -27,7 +27,7 @@ Gilʿād（吉勒亚¯德）和一个妓女生了 [[Yiftaḥ|Yiftāḥ]]（易�
 另有两个人也叫这个名字。
 
 - [[Gilʿad-fils-de-Makhir|Gilʿād（吉勒亚¯德），Mākhīř（玛¯辉¯尔）的儿子]]
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād（吉勒亚¯德），Mīkhāʾél（米¯桦¯埃勒）的儿子]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād（吉勒亚¯德），MīkhāʾÉl（米¯桦¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@ Gilʿād（吉勒亚¯德）和一个妓女生了 [[Yiftaḥ|Yiftāḥ]]（易�
 — · גִּלְעָד
 
 叫这个名字的不止一个人；编号 1568 是他们共用的。
+
+Nature : personne

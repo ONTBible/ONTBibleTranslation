@@ -1,4 +1,4 @@
-# Kənaʿănāh, father of Tsidqiyyāhū
+# Kənaʿănāh, father of TsidqiYYāhū
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## Horns of iron
 
-We know Kənaʿănāh only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. This son is one of the four hundred **nəvīʾīm** gathered before [[ʾAḥʾav|ʾAḥʾāv]], at the gate of [[Shomron|Shoməřōn]]. He has made himself horns of iron. He promises the **mèlèkh** that he will strike [[ʾAram|ʾĂřām]] with them, like a bull, until he has finished it off (*1 Kings* 22:11).
+We know Kənaʿănāh only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]]. This son is one of the four hundred **nəvīʾīm** gathered before [[ʾAḥʾav|ʾAḥʾāv]], at the gate of [[Shomron|Shoməřōn]]. He has made himself horns of iron. He promises the **mèlèkh** that he will strike [[ʾAram|ʾĂřām]] with them, like a bull, until he has finished it off (*1 Kings* 22:11).
 
 ## A slap
 
@@ -24,7 +24,7 @@ The son of Kənaʿănāh then comes up and strikes him on the cheek. He asks him
 
 ## See also
 
-Son: [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+Son: [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]].
 
 ## The same name
 
@@ -44,3 +44,5 @@ One other person bears it.
 — · כְּנַעֲנָה
 
 Several people bear this name; the number 3668 belongs to all of them.
+
+Nature : personne

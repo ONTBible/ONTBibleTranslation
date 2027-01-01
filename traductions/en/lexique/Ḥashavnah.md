@@ -15,7 +15,7 @@
 
 ## The firstborn of the flock
 
-Ḥăshavnāh is the thirty-seventh of the leaders of the people, between [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] and [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh]] (*Nehemiah* 10:26 (10:25)). He is named only here.
+Ḥăshavnāh is the thirty-seventh of the leaders of the people, between [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] and [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh]] (*Nehemiah* 10:26 (10:25)). He is named only here.
 
 With the others, he makes a pledge for his sons and for his animals. The firstborn, including those of the cows and the sheep, will be presented at the house of God, to the **kohănīm** who serve there (*Nehemiah* 10:37 (10:36)).
 
@@ -28,3 +28,5 @@ With the others, he makes a pledge for his sons and for his animals. The firstbo
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

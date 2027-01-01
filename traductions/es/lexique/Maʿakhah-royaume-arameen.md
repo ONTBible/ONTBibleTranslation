@@ -20,7 +20,7 @@ Es un pequeño reino de [[ʾAram|ʾĂřām]], al pie del [[Ḥermon|Ḥèřmōn]
 
 ## Un reino que quedó en medio
 
-Mucho antes, [[Yisraʾel|Yisřāʾél]] había tomado las tierras de alrededor de Maʿăkhāh. Pero no había expulsado a la gente. El reino de [[Geshur|Gəshūř]] y el de Maʿăkhāh, dice el texto, habitan «*en medio de* [[Yisraʾel|Yisřāʾél]] *hasta el día de hoy*» (*Josué* 13:13).
+Mucho antes, [[Yisraʾel|YisřāʾÉl]] había tomado las tierras de alrededor de Maʿăkhāh. Pero no había expulsado a la gente. El reino de [[Geshur|Gəshūř]] y el de Maʿăkhāh, dice el texto, habitan «*en medio de* [[Yisraʾel|YisřāʾÉl]] *hasta el día de hoy*» (*Josué* 13:13).
 
 A un hombre de Maʿăkhāh lo llaman «el Maʿăkhāthī». Uno de los guerreros de [[Dawid|Dāwid]] viene de una familia de allí (*2 Samuel* 23:34).
 
@@ -39,3 +39,5 @@ El pueblo: [[ʾAram|ʾĂřām]]. El reino vecino: [[Geshur|Gəshūř]]. La monta
 — · מַעֲכָה
 
 El número 4601 sirve también para las personas que llevan este nombre.
+
+Nature : lieu

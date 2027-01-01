@@ -21,3 +21,5 @@ Luego llega el Kūshī: «*¡Que mi señor el rey reciba la buena noticia! **YHW
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

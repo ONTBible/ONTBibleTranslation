@@ -1,4 +1,4 @@
-# ʿOmřī, mèlèkh of Yisřāʾél
+# ʿOmřī, mèlèkh of YisřāʾÉl
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## Chosen by the soldiers
 
-ʿOmřī is the general of the army of [[Yisraʾel|Yisřāʾél]]. He is camped with his men before [[Gibbeton|Gibbəthōn]], a city of the [[Pelishtim|Pəlishtīm]]. News comes that [[Zimri-melekh-pendant-sept-jours|Zimřī]], an officer of the chariots, has killed the **mèlèkh** at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. That same day, right there in the camp, the soldiers make ʿOmřī their **mèlèkh** (*1 Kings* 16:16).
+ʿOmřī is the general of the army of [[Yisraʾel|YisřāʾÉl]]. He is camped with his men before [[Gibbeton|Gibbəthōn]], a city of the [[Pelishtim|Pəlishtīm]]. News comes that [[Zimri-melekh-pendant-sept-jours|Zimřī]], an officer of the chariots, has killed the **mèlèkh** at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. That same day, right there in the camp, the soldiers make ʿOmřī their **mèlèkh** (*1 Kings* 16:16).
 
 He lifts the siege and marches on [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. The city falls. [[Zimri-melekh-pendant-sept-jours|Zimřī]] burns with the palace.
 
@@ -28,7 +28,7 @@ Going by the dates, this division lasted several years. [[Zimri-melekh-pendant-s
 
 For six years, ʿOmřī reigns at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Then he gives himself a new capital.
 
-He chooses a mountain and buys it from its owner, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two *kikkāř* of silver. A *kikkāř* weighs more than thirty kilos. ==He builds a city there and calls it [[Shomron|Shoməřōn]], after the name of the seller== (*1 Kings* 16:24). The **məlākhīm** of [[Yisraʾel|Yisřāʾél]] will reign there until the end of the country, and that is where he is buried.
+He chooses a mountain and buys it from its owner, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two *kikkāř* of silver. A *kikkāř* weighs more than thirty kilos. ==He builds a city there and calls it [[Shomron|Shoməřōn]], after the name of the seller== (*1 Kings* 16:24). The **məlākhīm** of [[Yisraʾel|YisřāʾÉl]] will reign there until the end of the country, and that is where he is buried.
 
 ## What the book remembers of him
 
@@ -38,7 +38,7 @@ His son [[ʾAḥʾav|ʾAḥʾāv]] succeeds him. The text will say the same thin
 
 ## As far as Yəřūshālayim
 
-His family also enters the house of [[Dawid|Dāwid]]. [[ʿAtalyah|ʿĂthalyāhū]], mother of a **mèlèkh** of [[Yehudah|Yəhūdāh]], is called “*daughter of ʿOmřī*” (*2 Kings* 8:26). Another verse says that her husband had married a daughter of [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 8:18). So she would be the granddaughter of ʿOmřī: in Hebrew, “daughter” can also mean that.
+His family also enters the house of [[Dawid|Dāwid]]. [[ʿAtalyah|ʿĂthalYāhū]], mother of a **mèlèkh** of [[Yehudah|Yəhūdāh]], is called “*daughter of ʿOmřī*” (*2 Kings* 8:26). Another verse says that her husband had married a daughter of [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 8:18). So she would be the granddaughter of ʿOmřī: in Hebrew, “daughter” can also mean that.
 
 More than a century after his death, people still speak of him. The **nāvīʾ** [[Mikhah|Mīkhāh]] blames the people of his time for keeping “*the rules of ʿOmřī*” and doing as the house of [[ʾAḥʾav|ʾAḥʾāv]] did (*Micah* 6:16).
 
@@ -52,7 +52,7 @@ Three other people bear it.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, son of ʾImřī]]
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, son of Bèkhèř]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, son of Mīkhāʾél]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, son of MīkhāʾÉl]]
 
 ## How we know this
 
@@ -67,3 +67,5 @@ Three other people bear it.
 — · עׇמְרִי
 
 Several people bear this name; the number 6018 belongs to all of them.
+
+Nature : personne

@@ -22,7 +22,7 @@ En casa de [[Shimʿon-le-Farisaios|Shimʿōn]], una mujer llora detrás de [[Yes
 
 ### Las que alguien enjuga
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 16 de los 18 usos comparados traducen (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον), las lágrimas. [[Yeshaʿyahu|Yəshaʿyāhū]] anuncia que **ʾĂdonāy** **YHWH** borrará la *dimʿāh* de todos los rostros (*Isaías* 25:8).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 16 de los 18 usos comparados traducen (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον), las lágrimas. [[Yeshaʿyahu|YəshaʿYāhū]] anuncia que **ʾĂdonāy** **YHWH** borrará la *dimʿāh* de todos los rostros (*Isaías* 25:8).
 
 El *Apocalipsis* retoma la imagen dos veces: «*y* **ʾĔlohīm** *enjugará todo* dakruon *de sus ojos*» (*Apocalipsis* 7:17, y lo mismo en 21:4). Ahí la palabra está en singular: todo *dakruon*, cada una.
 

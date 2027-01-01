@@ -13,7 +13,7 @@
 
 «*Sus padres iban cada año a* [[Yerushalayim|Yəřūshālayim]] *para la* heortē *de la* Pèsaḥ» (*Lucas* 2:41). Una (*heortē* / ἑορτή) es una fiesta: días que vuelven, y gente que se pone en camino. Los griegos empleaban también la palabra para la multitud misma que se reúne ese día, y para una simple diversión.
 
-En la *Bəřīth Ḥădāshāh* suele ser una fiesta del calendario de [[Yisraʾel|Yisřāʾél]]. *Juan* la emplea diecisiete de las veinticinco veces. Su relato avanza de fiesta en fiesta: la de la *Pèsaḥ* (2:23), la de las cabañas (7:2).
+En la *Bəřīth Ḥădāshāh* suele ser una fiesta del calendario de [[Yisraʾel|YisřāʾÉl]]. *Juan* la emplea diecisiete de las veinticinco veces. Su relato avanza de fiesta en fiesta: la de la *Pèsaḥ* (2:23), la de las cabañas (7:2).
 
 ### Ḥag y mōʿéd
 

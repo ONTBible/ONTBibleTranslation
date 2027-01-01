@@ -14,9 +14,9 @@
 
 ## Gilʿād（ギㇽ゚ʿアーㇳ゙）の東で敗れる
 
-Yətūř（イェ˘トゥーㇽ）は[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の十番目の息子です（*創世記* 25:15）。その名は、やがて一つの民の名になります。
+Yətūř（イェ˘トゥーㇽ）は[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の十番目の息子です（*創世記* 25:15）。その名は、やがて一つの民の名になります。
 
-この民は戦いに敗れます。[[Yarden|Yařdén]]（ヤㇽデーン）の東に住み着いた[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の部族、[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）と[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）と[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の半分が、[[Hagri|Hagřīʾīm]]（ハㇰ゙リーイーㇺ）、Yətūř（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Nodav|Nōdāv]]（ノーダーヴ）を攻めます（*歴代誌上* 5:19）。そして五万頭のらくだと多くの捕虜を連れ去り、敗れた人々の土地に住み着きます。
+この民は戦いに敗れます。[[Yarden|Yařdén]]（ヤㇽデーン）の東に住み着いた[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の部族、[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）と[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）と[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の半分が、[[Hagri|Hagřīʾīm]]（ハㇰ゙リーイーㇺ）、Yətūř（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Nodav|Nōdāv]]（ノーダーヴ）を攻めます（*歴代誌上* 5:19）。そして五万頭のらくだと多くの捕虜を連れ去り、敗れた人々の土地に住み着きます。
 
 ## ギリシア語で
 
@@ -28,9 +28,9 @@ Yətūř（イェ˘トゥーㇽ）は[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱ
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
+家：父[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾél]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Yətūř（イェ˘トゥーㇽ）は[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱ
 G2484 · Ἰτουραῖος
 
 3195番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne · peuple

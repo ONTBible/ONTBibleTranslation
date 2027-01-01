@@ -17,7 +17,7 @@ El español elige entre «enfermedad» y «debilidad». El griego no tiene que e
 
 ### Llevada por otro
 
-*Mateo* 8:17 cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Él tomó nuestras* astheneias *y cargó con las enfermedades*». El hebreo de *Isaías* 53:4 tiene ahí *ḥŏlī*, la enfermedad. El versículo viene justo después de unas curaciones.
+*Mateo* 8:17 cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Él tomó nuestras* astheneias *y cargó con las enfermedades*». El hebreo de *Isaías* 53:4 tiene ahí *ḥŏlī*, la enfermedad. El versículo viene justo después de unas curaciones.
 
 ### Presumir de ella
 

@@ -15,7 +15,7 @@ Besser weiß man, wo man ihn suchen muss. Die Könige von Assyrien kannten dort 
 
 ## Ein Pferdemarkt
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] beschreibt den Hafen von [[Tsor|Tsoř]] zur Zeit seines Reichtums. Jedes Volk bringt dorthin, was es Bestes hat: Silber, Elfenbein, Weizen. Und dann hört man Hufe: „*aus dem Haus Togařmāh Pferde, Kriegspferde und Maultiere*“ (*Ezechiel* 27:14).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] beschreibt den Hafen von [[Tsor|Tsoř]] zur Zeit seines Reichtums. Jedes Volk bringt dorthin, was es Bestes hat: Silber, Elfenbein, Weizen. Und dann hört man Hufe: „*aus dem Haus Togařmāh Pferde, Kriegspferde und Maultiere*“ (*Ezechiel* 27:14).
 
 Später sieht derselbe **nāvīʾ** dieses Haus wieder, und es verkauft nichts mehr. Es zieht herab „*aus dem äußersten Norden*“ mit all seinen Truppen, im Heer von [[Gog-du-pays-de-Magog|Gōg]] (*Ezechiel* 38:6). ==Die Pferde, die man im Hafen kaufte, kommen jetzt mit ihren Reitern.==
 
@@ -27,7 +27,7 @@ Josephus sagt im ersten Jahrhundert, dass die Griechen dieses Volk Phryger nannt
 
 Das Haus: [[Gomèř]], der Vater; [[Yafet|Yèfèth]], der Großvater; die Brüder [[ʾAshkenaz|ʾAshkənaz]] und [[Rifat|Řīfath]].
 
-Wo das Korpus ihn wieder aufnimmt: *Yəḥèzqéʾl* 27 für den Markt, 38 für das Heer von [[Gog-du-pays-de-Magog|Gōg]] — mit [[Gomèř]] und [[Māgōg]].
+Wo das Korpus ihn wieder aufnimmt: *YəḥèzqÉʾl* 27 für den Markt, 38 für das Heer von [[Gog-du-pays-de-Magog|Gōg]] — mit [[Gomèř]] und [[Māgōg]].
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Wo das Korpus ihn wieder aufnimmt: *Yəḥèzqéʾl* 27 für den Markt, 38 für 
 8425 · תֹּגַרְמָה
 
 Man liest diesen Namen in *Genesis* 10:3.
+
+Nature : personne · peuple

@@ -22,7 +22,7 @@ El hebreo tiene dos palabras principales debajo del griego de la Septuaginta, la
 
 ### Lo que se seca
 
-*Ḥātsīř* es lo que se lee en [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Todo* **bāsāř** *es* ḥātsīř» (*Isaías* 40:6). La carta de [[Kefaʾ|Kéfāʾ]] cita ese pasaje: «*Todo* **bāsāř** *es como el* khortos […] *el* khortos *se secó, y la flor cayó*» (*1 Pedro* 1:24).
+*Ḥātsīř* es lo que se lee en [[Yeshaʿyahu|YəshaʿYāhū]]: «*Todo* **bāsāř** *es* ḥātsīř» (*Isaías* 40:6). La carta de [[Kefaʾ|Kéfāʾ]] cita ese pasaje: «*Todo* **bāsāř** *es como el* khortos […] *el* khortos *se secó, y la flor cayó*» (*1 Pedro* 1:24).
 
 En otro lugar, la hierba del campo hoy está ahí, y mañana la echan al horno. Y aun así, **ʾĔlohīm** la viste (*Mateo* 6:30).
 

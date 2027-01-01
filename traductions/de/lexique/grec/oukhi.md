@@ -15,7 +15,7 @@ Häng an *ou*, „nicht“, eine Silbe an, und du hast (*oukhi* / οὐχί). Es
 
 ### Nein, sondern
 
-Steht das Wort allein, schneidet es das Gespräch ab. Am achten Tag wollen die Nachbarn und Verwandten das Kind [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] nennen, wie seinen Vater. Seine Mutter, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], antwortet: „Oukhi! *Er soll* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *heißen*“ (*Lukas* 1:60).
+Steht das Wort allein, schneidet es das Gespräch ab. Am achten Tag wollen die Nachbarn und Verwandten das Kind [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] nennen, wie seinen Vater. Seine Mutter, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], antwortet: „Oukhi! *Er soll* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *heißen*“ (*Lukas* 1:60).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stößt damit um, was alle erwarten: „*Meint ihr, ich sei gekommen, um* **shālōm** *auf die* **ʾèřèts** *zu bringen?* Oukhi, *sage ich euch, sondern vielmehr Entzweiung*“ (*Lukas* 12:51).
 

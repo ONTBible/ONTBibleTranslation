@@ -16,7 +16,7 @@
 
 Es una ciudad del mediodía de [[Yehudah|Yəhūdāh]], dada después a la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Josué* 15:32; 19:7). Su nombre va detrás del de ʿAyin, «la fuente», y los dos acaban siendo uno solo: ʿÉn Řimmōn, «la fuente de la granada» (*Nehemías* 11:29).
 
-Para decir todo el país, [[Zekharyah-le-naviʾ|Zəkhařyāh]] va de una punta a la otra: «*desde [[Gevaʿ|Gèvaʿ]] hasta Řimmōn, al mediodía de [[Yerushalayim|Yəřūshālayim]]*» (*Zacarías* 14:10). [[Gevaʿ|Gèvaʿ]] está al septentrión.
+Para decir todo el país, [[Zekharyah-le-naviʾ|ZəkhařYāh]] va de una punta a la otra: «*desde [[Gevaʿ|Gèvaʿ]] hasta Řimmōn, al mediodía de [[Yerushalayim|Yəřūshālayim]]*» (*Zacarías* 14:10). [[Gevaʿ|Gèvaʿ]] está al septentrión.
 
 Lo más frecuente es situarla en Khirbet Umm er-Rumamin, a unos quince kilómetros al septentrión de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
 
@@ -38,3 +38,5 @@ Las tribus: [[Yehudah|Yəhūdāh]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Z
 ## Source
 
 7417 c · רִמּוֹן
+
+Nature : lieu

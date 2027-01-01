@@ -20,7 +20,7 @@ The same form is used to swear “by” someone. **ʾĔlohīm** had no one great
 
 ### According to
 
-With the other form, *kata* follows a line: “along”, “according to”. This is by far its most common use. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is chosen by lot “kata *the custom*” of the **kohănīm** (*Luke* 1:9).
+With the other form, *kata* follows a line: “along”, “according to”. This is by far its most common use. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is chosen by lot “kata *the custom*” of the **kohănīm** (*Luke* 1:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] makes it a way of looking. Among the Corinthians who were called, few are wise “kata **bāsāř**”, in human eyes (*1 Corinthians* 1:26). The son was born from the **zèřaʿ** of [[Dawid|Dāwid]] “kata **bāsāř**” (*Romans* 1:3): there the same expression speaks of ancestry.
 

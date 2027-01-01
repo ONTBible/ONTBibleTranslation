@@ -1,4 +1,4 @@
-# Zəkhařyāhū, son of Yəhōshāfāt
+# ZəkhařYāhū, son of Yəhōshāfāt
 
 ## Pronunciation
 
@@ -12,34 +12,34 @@
 
 ## The **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
 
 ## The third of the six brothers
 
-Zəkhařyāhū is a son of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. He is the third in the list of those who will not reign (*2 Chronicles* 21:2). His father gives him, like the others, presents and walled towns.
+ZəkhařYāhū is a son of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. He is the third in the list of those who will not reign (*2 Chronicles* 21:2). His father gives him, like the others, presents and walled towns.
 
-[[Yoram-fils-de-Yehoshafat|Yəhōřām]], the eldest, already has the kingdom. Yet he has Zəkhařyāhū and all his brothers killed (*2 Chronicles* 21:4). Was he afraid of these brothers who held fortified towns? The text gives no reason.
+[[Yoram-fils-de-Yehoshafat|Yəhōřām]], the eldest, already has the kingdom. Yet he has ZəkhařYāhū and all his brothers killed (*2 Chronicles* 21:4). Was he afraid of these brothers who held fortified towns? The text gives no reason.
 
 ## See also
 
 House: [[Yehoshafat|Yəhōshāfāt]], the father.
 
-Brothers: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]], [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]] and [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Brothers: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]], [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]] and [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## The same name
 
 Ten other people bear it.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū of the tribe of Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, in the time of ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, leader of the Temple under Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant of ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, son of Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, son of Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, son of Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, son of Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, son of Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, father of Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū of the tribe of Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, in the time of ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, leader of the Temple under YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendant of ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, son of BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, son of MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, son of YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, son of YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, son of Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, father of Yiddō]]
 
 ## How we know this
 
@@ -53,3 +53,5 @@ Ten other people bear it.
 — · זְכַרְיָהוּ
 
 Several people bear this name; the number 2148 belongs to all of them.
+
+Nature : personne

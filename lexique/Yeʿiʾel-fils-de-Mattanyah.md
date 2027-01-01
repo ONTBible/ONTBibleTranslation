@@ -1,4 +1,4 @@
-# Yəʿīʾél, fils de Mattanyāh
+# YəʿīʾÉl, fils de MattanYāh
 
 ## Prononciation
 
@@ -10,32 +10,32 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
+(*YəʿīʾÉl* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Une famille de chanteurs
 
-Yəʿīʾél descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur du temps de [[Dawid|Dāwid]]. Il est l'arrière-grand-père de [[Yaḥaziʾel|Yaḥăzīʾél]], l'homme sur qui vient la **řūaḥ** de **YHWH**, son souffle, un jour de grand danger (*2 Chroniques* 20:14).
+YəʿīʾÉl descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur du temps de [[Dawid|Dāwid]]. Il est l'arrière-grand-père de [[Yaḥaziʾel|YaḥăzīʾÉl]], l'homme sur qui vient la **řūaḥ** de **YHWH**, son souffle, un jour de grand danger (*2 Chroniques* 20:14).
 
-[[Yaḥaziʾel|Yaḥăzīʾél]] annonce que le peuple n'aura pas à combattre. Le lendemain, des chanteurs marchent devant les soldats (*2 Chroniques* 20:21). Le livre ne dit pas si des gens de la famille de Yəʿīʾél étaient parmi eux.
+[[Yaḥaziʾel|YaḥăzīʾÉl]] annonce que le peuple n'aura pas à combattre. Le lendemain, des chanteurs marchent devant les soldats (*2 Chroniques* 20:21). Le livre ne dit pas si des gens de la famille de YəʿīʾÉl étaient parmi eux.
 
 ## Voir aussi
 
-Sa maison : [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh]] son père.
+Sa maison : [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh]] son père.
 
-Son fils : [[Benayah-fils-de-Yeʿiʾel|Bənāyāh]].
+Son fils : [[Benayah-fils-de-Yeʿiʾel|BənāYāh]].
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la famille d'ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la famille de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, chef dans la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, chef des Ləwiyyim sous Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant d'ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, fils de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portier et joueur de lyre]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la famille d'ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la famille de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, chef dans la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, chef des Ləwiyyim sous YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant d'ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, fils de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portier et joueur de lyre]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -49,3 +49,5 @@ Huit autres personnes le portent.
 — · יְעִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3273 est le leur à toutes.
+
+Nature : personne

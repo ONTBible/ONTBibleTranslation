@@ -15,7 +15,7 @@
 
 ## Der Steinhaufen
 
-[[Yeriḥo|Yəřīḥō]] ist gefallen. Nichts durfte dort genommen werden. Ein Mann, [[ʿAkhan|ʿĀkhān]], hat unter seinem Zelt einen Mantel, Silber und Gold versteckt. Seinetwegen verliert [[Yisraʾel|Yisřāʾél]] die nächste Schlacht, vor [[ʿAi|ʿAy]].
+[[Yeriḥo|Yəřīḥō]] ist gefallen. Nichts durfte dort genommen werden. Ein Mann, [[ʿAkhan|ʿĀkhān]], hat unter seinem Zelt einen Mantel, Silber und Gold versteckt. Seinetwegen verliert [[Yisraʾel|YisřāʾÉl]] die nächste Schlacht, vor [[ʿAi|ʿAy]].
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lässt ihn in dieses Tal hinaufführen, mit den Seinen und allem, was er hat. Er sagt zu ihm: „*Warum hast du uns ins Unglück gestürzt? **YHWH** wird dich an diesem Tag ins Unglück stürzen*“ (*Josua* 7:25). Man steinigt ihn. Der Text fügt hinzu, dass man „*sie*“ verbrennt und dass man „*sie*“ steinigt: auch die Seinen, wie es scheint. Über ihm errichtet man einen großen Steinhaufen. ==Aus dem Verb wird der Name des Ortes.==
 
@@ -40,3 +40,5 @@ Der, der dort stirbt: [[ʿAkhan|ʿĀkhān]]. Die Nachbarstadt: [[Yeriḥo|Yəř�
 ## Source
 
 5911 · עָכוֹר
+
+Nature : lieu

@@ -35,3 +35,5 @@
 ## Source
 
 2538 · חָמוּל
+
+Nature : personne

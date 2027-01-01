@@ -16,11 +16,11 @@
 
 Ḥōthām is the man from [[ʿAroʿer|ʿĂřoʿéř]]. A city of this name stands right at the edge of the ravine of the [[ʾArnon|ʾAřnōn]], to the east of the Dead Sea (*Deuteronomy* 2:36). There are others with the same name, and the verse does not say which.
 
-Two of his sons, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] and [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], fight at [[Dawid|Dāwid]]'s side (*1 Chronicles* 11:44). The father is named only for their sake, like a seal at the bottom of their name.
+Two of his sons, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] and [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]], fight at [[Dawid|Dāwid]]'s side (*1 Chronicles* 11:44). The father is named only for their sake, like a seal at the bottom of their name.
 
 ## See also
 
-Children: [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] and [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]].
+Children: [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] and [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · חוֹתָם
 
 Several people bear this name; the number 2369 belongs to all of them.
+
+Nature : personne

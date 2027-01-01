@@ -52,3 +52,5 @@ Səřūg（瑟噜¯格）活到三十岁，生了儿子 [[Naḥor-fils-de-Serug|
 
 8286 · שְׂרוּג
 G4562 · Σερούχ
+
+Nature : personne · lieu

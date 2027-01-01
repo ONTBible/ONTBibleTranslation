@@ -8,13 +8,13 @@
 
 ## Der **Shém**
 
-(*Néř* / נֵר). Der Name bedeutet „Lampe“. Die Männer von [[Dawid|Dāwid]] verwenden dieses Wort für ihn: Sie wollen nicht, dass man „*die Lampe von [[Yisraʾel|Yisřāʾél]]*“ auslöscht (*2. Samuel* 21:17).
+(*Néř* / נֵר). Der Name bedeutet „Lampe“. Die Männer von [[Dawid|Dāwid]] verwenden dieses Wort für ihn: Sie wollen nicht, dass man „*die Lampe von [[Yisraʾel|YisřāʾÉl]]*“ auslöscht (*2. Samuel* 21:17).
 
 ## Bruder von Qīsh oder sein Vater?
 
 Néř gehört zur Familie des ersten **mèlèkh**, [[Shaʾul-fils-de-Qish|Shāʾūl]]. Seinen genauen Platz kann man schwer bestimmen, denn die Bücher sagen nicht dasselbe.
 
-In *1. Samuel* 14:51 ist [[Qish|Qīsh]] der Vater von [[Shaʾul-fils-de-Qish|Shāʾūl]] und Néř der Vater von [[ʾAvner|ʾAvnéř]]. Beide scheinen Söhne von [[ʾAviʾel|ʾĂvīʾél]] zu sein. Néř ist dann der Onkel von [[Shaʾul-fils-de-Qish|Shāʾūl]].
+In *1. Samuel* 14:51 ist [[Qish|Qīsh]] der Vater von [[Shaʾul-fils-de-Qish|Shāʾūl]] und Néř der Vater von [[ʾAvner|ʾAvnéř]]. Beide scheinen Söhne von [[ʾAviʾel|ʾĂvīʾÉl]] zu sein. Néř ist dann der Onkel von [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 Aber in *1. Chronik* 8:33 liest man: „*Néř zeugte [[Qish|Qīsh]], und [[Qish|Qīsh]] zeugte [[Shaʾul-fils-de-Qish|Shāʾūl]]*“. Diesmal ist Néř der Großvater. Eine andere Liste führt noch einen Néř und einen Qīsh unter den Söhnen ein und desselben Mannes auf, in [[Givʿon|Givʿōn]] (*1. Chronik* 9:36). Vielleicht gab es zwei Néř in der Familie. Der Text entscheidet es nicht.
 
@@ -34,7 +34,7 @@ Den Namen von Néř liest man auch in den Aufzeichnungen des Heiligtums. [[ʾAvn
 
 ## Siehe auch
 
-Das Haus: [[ʾAviʾel|ʾĂvīʾél]], der Vater; [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], vielleicht die Mutter.
+Das Haus: [[ʾAviʾel|ʾĂvīʾÉl]], der Vater; [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], vielleicht die Mutter.
 
 Der Bruder: [[Qish|Qīsh]].
 
@@ -53,3 +53,5 @@ Der Sohn: [[ʾAvner|ʾAvnéř]].
 — · נֵר
 
 Die Nummer 5369 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

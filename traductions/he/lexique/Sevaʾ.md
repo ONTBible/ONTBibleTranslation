@@ -37,3 +37,5 @@
 ## Source
 
 5434 · סְבָא
+
+Nature : personne · peuple

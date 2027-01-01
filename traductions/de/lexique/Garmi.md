@@ -12,7 +12,7 @@
 
 ## „Der Vater von Qəʿīlāh“
 
-Die Liste des Stammes [[Yehudah|Yəhūdāh]] nennt die Söhne der **ʾishshāh** von [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]], Schwester von [[Naḥam-fils-de-Hodiyyah|Naḥam]]: „*der Vater von [[Qeʿilah|Qəʿīlāh]], der Gařmī, und [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], der [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*“ (*1. Chronik* 4:19).
+Die Liste des Stammes [[Yehudah|Yəhūdāh]] nennt die Söhne der **ʾishshāh** von [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]], Schwester von [[Naḥam-fils-de-Hodiyyah|Naḥam]]: „*der Vater von [[Qeʿilah|Qəʿīlāh]], der Gařmī, und [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], der [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*“ (*1. Chronik* 4:19).
 
 [[Qeʿilah|Qəʿīlāh]] ist eine Stadt. In diesen Listen ist der „Vater“ einer Stadt der, der sie gegründet hat, oder der, von dem ihre Bewohner abstammen.
 
@@ -20,7 +20,7 @@ Man kann den Satz auch anders gliedern: „*Schwester von [[Naḥam-fils-de-Hodi
 
 ## Siehe auch
 
-Die Mutter: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]], oder die **ʾishshāh** von [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Die Mutter: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]], oder die **ʾishshāh** von [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 Der Bruder der Mutter: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 
@@ -34,3 +34,5 @@ Der Bruder der Mutter: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

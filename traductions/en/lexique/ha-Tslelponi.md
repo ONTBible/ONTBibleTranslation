@@ -13,7 +13,7 @@
 
 ## The sister who was not forgotten
 
-The verse mentions three brothers, connected with the city of [[ʿEtam|ʿÉtām]], in [[Yehudah|Yəhūdāh]]: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]] and [[Yidbash|Yidbāsh]]. Then it adds: “*and the **shém** of their sister was ha-Tslèlpōnī*” (*1 Chronicles* 4:3).
+The verse mentions three brothers, connected with the city of [[ʿEtam|ʿÉtām]], in [[Yehudah|Yəhūdāh]]: [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]] and [[Yidbash|Yidbāsh]]. Then it adds: “*and the **shém** of their sister was ha-Tslèlpōnī*” (*1 Chronicles* 4:3).
 
 In these lists, women are rare. Usually, they are named as mothers or as wives. She is named without a husband and without a child. The text does not give the reason.
 
@@ -21,7 +21,7 @@ In these lists, women are rare. Usually, they are named as mothers or as wives. 
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [
 ## Source
 
 6753 · הַצְלֶלְפּוֹנִי
+
+Nature : personne

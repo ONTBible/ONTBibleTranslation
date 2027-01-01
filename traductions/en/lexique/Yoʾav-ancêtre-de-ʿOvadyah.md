@@ -1,4 +1,4 @@
-# Yōʾāv, ancestor of ʿOvadyāh
+# Yōʾāv, ancestor of ʿOvadYāh
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## A family counted separately
 
-Yōʾāv is the ancestor who gives his name to a family. Two hundred and eighteen of its men come back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Ezra* 8:9). It is the second largest group of the journey.
+Yōʾāv is the ancestor who gives his name to a family. Two hundred and eighteen of its men come back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]] (*Ezra* 8:9). It is the second largest group of the journey.
 
 At the first return, a [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] family was counted with a larger one, that of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Ezra* 2:6). It is probably the same. This time, it has its own line.
 
@@ -22,7 +22,7 @@ At the first return, a [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] famil
 Three other people bear it.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv of the family of Paḥath Mōʾāv]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, son of Səřāyāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, son of SəřāYāh]]
 - [[Yoʾav|Yōʾāv, son of Tsəřūyāh]]
 
 ## How we know this
@@ -36,3 +36,5 @@ Three other people bear it.
 — · יוֹאָב
 
 Several people bear this name; the number 3097 belongs to all of them.
+
+Nature : personne

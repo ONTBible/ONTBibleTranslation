@@ -10,7 +10,7 @@
 
 Closing your eyes takes a single verb in Greek, (*kammuō* / καμμύω). It is the shortened form of *katamuō*.
 
-It appears twice, in the same saying of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*their eyes they have* closed, *for fear that they might see with their eyes*” (*Matthew* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes it again in [[Rome|Rōmē]] (*Acts of the Apostles* 28:27).
+It appears twice, in the same saying of [[Yeshaʿyahu|YəshaʿYāhū]]: “*their eyes they have* closed, *for fear that they might see with their eyes*” (*Matthew* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes it again in [[Rome|Rōmē]] (*Acts of the Apostles* 28:27).
 
 The Hebrew said something else. In it, **YHWH** gives an order to the **nāvīʾ**: “*their eyes, smear them shut*” (*Isaiah* 6:10). The Hebrew verb speaks of coating, of gluing the eyelids. ==In Greek, the order has disappeared: the people themselves close their eyes.== The Septuagint, the Greek translation of the Hebrew Bible, had already chosen this verb, and the two books follow it.
 

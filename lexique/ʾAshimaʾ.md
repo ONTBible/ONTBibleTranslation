@@ -33,3 +33,5 @@ Ses gens : ceux de [[Ḥamat|Ḥămāth]]. Les autres dieux venus avec les dépl
 ## Source
 
 807 · אֲשִׁימָא
+
+Nature : dieu

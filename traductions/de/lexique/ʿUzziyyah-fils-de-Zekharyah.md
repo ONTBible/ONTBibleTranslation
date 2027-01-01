@@ -1,4 +1,4 @@
-# ʿUzziyyāh, Sohn von Zəkhařyāh
+# ʿUzziYYāh, Sohn von ZəkhařYāh
 
 ## Aussprache
 
@@ -11,15 +11,15 @@
 
 ## Der **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה) bedeutet „meine Kraft, das ist **YHWH**“.
+(*ʿUzziYYāh* / עֻזִּיָּה) bedeutet „meine Kraft, das ist **YHWH**“.
 
 ## Der Vater dessen, der sich niederlässt
 
-Der Sohn von ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], zieht nach der Rückkehr aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]]. Der Text sagt nicht, ob ʿUzziyyāh schon dort lebte, und nicht einmal, ob er noch am Leben war (*Nehemia* 11:4). Er gibt nur seinen Platz an: der erste der fünf genannten Vorfahren, im Stamm [[Yehudah|Yəhūdāh]]. Ein **mèlèkh** von [[Yehudah|Yəhūdāh]], ein König, hatte denselben Namen getragen, drei Jahrhunderte früher.
+Der Sohn von ʿUzziYYāh, [[ʿAtayah|ʿĂthāyāh]], zieht nach der Rückkehr aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]]. Der Text sagt nicht, ob ʿUzziYYāh schon dort lebte, und nicht einmal, ob er noch am Leben war (*Nehemia* 11:4). Er gibt nur seinen Platz an: der erste der fünf genannten Vorfahren, im Stamm [[Yehudah|Yəhūdāh]]. Ein **mèlèkh** von [[Yehudah|Yəhūdāh]], ein König, hatte denselben Namen getragen, drei Jahrhunderte früher.
 
 ## Siehe auch
 
-Das Haus: [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]], der Vater.
+Das Haus: [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]], der Vater.
 
 Der Sohn: [[ʿAtayah|ʿĂthāyāh]].
 
@@ -27,8 +27,8 @@ Der Sohn: [[ʿAtayah|ʿĂthāyāh]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh, Sohn von ʾŪřīʾél]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh, kohén aus der Familie von Ḥāřim]]
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh, Sohn von ʾŪřīʾÉl]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh, kohén aus der Familie von Ḥāřim]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · עֻזִּיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5818 gehört ihnen allen.
+
+Nature : personne

@@ -16,7 +16,7 @@ Dann eine Einzelheit, die die Übersetzung verwischt. Bei [[Reʾuven-fils-de-Ya�
 
 Das Korpus zeigt ihn zuerst ==in der Gewalt==. Ihre Schwester [[Dinah|Dīnāh]] wurde vom Sohn des Fürsten von [[Shekhem|Shəkhèm]] genommen. Die Söhne von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] verlangen, dass alle Männer der Stadt die **mīlāh** empfangen; am dritten Tag, als sie Schmerzen haben, dringen [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] und Léwī mit dem Schwert in der Hand ein und töten alle Männlichen (*Genesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sagt ihnen, sie hätten ihn bei den Bewohnern des Landes verhasst gemacht (*Genesis* 34:30). Sie antworten mit einer einzigen Frage: „*Durfte man unsere Schwester wie eine Hure behandeln?*“ (34:31).
 
-Auf seinem Sterbebett hat [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] es nicht vergessen: „[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *und Léwī sind Brüder; ihre Waffen sind Werkzeuge der Gewalt*“ (*kəlé ḥāmās*). Und er spricht aus: „*Ich werde sie in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] aufteilen, ich werde sie in [[Yisraʾel|Yisřāʾél]] zerstreuen*“ (*Genesis* 49:5-7). Diese Zerstreuung wird zu einem Amt werden: dem des Stammes, [[Léwī]].
+Auf seinem Sterbebett hat [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] es nicht vergessen: „[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *und Léwī sind Brüder; ihre Waffen sind Werkzeuge der Gewalt*“ (*kəlé ḥāmās*). Und er spricht aus: „*Ich werde sie in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] aufteilen, ich werde sie in [[Yisraʾel|YisřāʾÉl]] zerstreuen*“ (*Genesis* 49:5-7). Diese Zerstreuung wird zu einem Amt werden: dem des Stammes, [[Léwī]].
 
 Der Text zählt seine Jahre, was er nicht bei allen seinen Brüdern tut: ==hundertsiebenunddreißig Jahre== (*Exodus* 6:16). Und er nennt eine Tochter, [[Yokheved|Yōkhèvèd]], ==Léwī in [[Mitsřayim]] geboren==, die die Mutter von [[ʾAhăřon]], [[Moshèh]] und [[Miryam-sœur-de-Mosheh|Miřyām]] werden wird (*Numeri* 26:59).
 
@@ -58,3 +58,5 @@ Zwei weitere Personen tragen ihn.
 G3017 · Λευί
 
 Die Wörterbücher führen diesen Namen unter der Nummer 3878, der von Léwī, dem Stamm: Der hebräische Text nennt dort den Stamm öfter als den Mann, von dem er seinen Namen hat.
+
+Nature : personne

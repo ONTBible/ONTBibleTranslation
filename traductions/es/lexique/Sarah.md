@@ -45,7 +45,7 @@ Como termina en *a*, el nombre se declina como un nombre griego: *Sarras* signif
 
 Lo que era: [[Sarai|Sāřay]].
 
-Su casa: [[ʾAvřāhām]], su **ʾīsh**; [[Yitsḥāq]], su hijo; [[Hāgāř]] y [[Yishmāʿéʾl]], a quienes hace expulsar.
+Su casa: [[ʾAvřāhām]], su **ʾīsh**; [[Yitsḥāq]], su hijo; [[Hāgāř]] y [[YishmāʿÉʾl]], a quienes hace expulsar.
 
 ## Cómo lo sabemos
 
@@ -59,3 +59,5 @@ Su casa: [[ʾAvřāhām]], su **ʾīsh**; [[Yitsḥāq]], su hijo; [[Hāgāř]] 
 
 8283 · שָׂרָה
 G4564 · Σάρρα
+
+Nature : personne

@@ -21,7 +21,7 @@ El nombre dice *vean*; la razón dice ==**YHWH** ha visto==. La mirada que esper
 
 ==Las mandrágoras.== Su primer gesto es el de un niño para su madre: en el tiempo de la siega del trigo, le trae del campo unas mandrágoras (*Génesis* 30:14). Todo lo que sigue entre las dos hermanas parte de ahí — hasta el nacimiento de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
-==El lecho de su padre.== Un versículo muy corto dice que fue a acostarse con [[Bilhah|Bilhāh]], la concubina de su padre — la que había sido la **shifḥāh** de [[Řāḥél]] —, «*y [[Yisraʾel|Yisřāʾél]] lo supo*» (*Génesis* 35:22). El texto no dice nada más — en ese momento.
+==El lecho de su padre.== Un versículo muy corto dice que fue a acostarse con [[Bilhah|Bilhāh]], la concubina de su padre — la que había sido la **shifḥāh** de [[Řāḥél]] —, «*y [[Yisraʾel|YisřāʾÉl]] lo supo*» (*Génesis* 35:22). El texto no dice nada más — en ese momento.
 
 ==La cisterna.== En [[Dotan|Dothān]], cuando los hermanos quieren matar a [[Yosef-fils-de-Yaʿaqov|Yōséf]], es él quien dice: nada de sangre, échenlo en esta cisterna — ==con la idea de volver a sacarlo==. Vuelve: la cisterna está vacía. Rasga sus vestiduras: «*el niño ya no está; y yo, ¿adónde voy yo?*» (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Génesis* 37:29-30). Años más tarde, en [[Mitsřayim]], cuando la desgracia cae sobre los hermanos, se lo recuerda: «*¿no se lo había dicho yo: no hagan **ḥātāʾ** contra el niño? Y ustedes no escucharon*» (*Génesis* 42:22).
 
@@ -55,3 +55,5 @@ El otro *ʾōnī*: [[Bèn-ʾŌnī]].
 — · רְאוּבֵן
 
 Los diccionarios ponen este nombre bajo el número 7205, el de Řəʾūvén, la tribu: el texto hebreo nombra a la tribu más veces que al hombre de quien ella tiene su nombre.
+
+Nature : personne

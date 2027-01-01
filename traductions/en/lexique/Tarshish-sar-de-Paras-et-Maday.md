@@ -36,3 +36,5 @@ Two other people bear it.
 — · תַּרְשִׁישׁ
 
 Several people bear this name; the number 8659 belongs to all of them.
+
+Nature : personne

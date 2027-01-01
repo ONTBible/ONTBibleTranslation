@@ -1,4 +1,4 @@
-# Bévay（贝瓦伊），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# Bévay（贝瓦伊），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -21,7 +21,7 @@
 另有两个人也叫这个名字。
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay（贝瓦伊），第一批回归者中一个家族的祖先]]
-- [[Bevay-pere-de-Zekharyah|Bévay（贝瓦伊），Zəkhařyāh（泽桦尔雅¯°）的父亲]]
+- [[Bevay-pere-de-Zekharyah|Bévay（贝瓦伊），ZəkhařYāh（泽桦尔雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · בֵּבַי
 
 叫这个名字的不止一个人；编号 893 是他们共用的。
+
+Nature : personne

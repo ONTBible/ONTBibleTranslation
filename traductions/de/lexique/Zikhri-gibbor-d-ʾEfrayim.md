@@ -13,13 +13,13 @@
 
 ## Drei Tote rund um den Thron
 
-Zikhřī ist ein **gibbōř**, ein mächtiger Kämpfer, aus dem Stamm [[ʾEfrayim|ʾÈfřayim]]. Er kämpft im Heer des Nordens gegen [[Yehudah|Yəhūdāh]]. ==Er tötet drei Männer vom Hof von [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], den Sohn des **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], den Vorsteher des Palastes, und [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], den Zweiten im Königreich (*2. Chronik* 28:7). Der Text sagt nicht, wo, und auch nicht, ob es am selben Tag war. Danach kommt Zikhřī in der Erzählung nicht mehr vor.
+Zikhřī ist ein **gibbōř**, ein mächtiger Kämpfer, aus dem Stamm [[ʾEfrayim|ʾÈfřayim]]. Er kämpft im Heer des Nordens gegen [[Yehudah|Yəhūdāh]]. ==Er tötet drei Männer vom Hof von [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū]], den Sohn des **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], den Vorsteher des Palastes, und [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], den Zweiten im Königreich (*2. Chronik* 28:7). Der Text sagt nicht, wo, und auch nicht, ob es am selben Tag war. Danach kommt Zikhřī in der Erzählung nicht mehr vor.
 
 ## Derselbe Name
 
 Elf weitere Personen tragen ihn.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī aus der Familie von ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī aus der Familie von ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī aus dem Stamm Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, Sohn von ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, Sohn von Shimʿī]]
@@ -28,8 +28,8 @@ Elf weitere Personen tragen ihn.
 - [[Zikhri-fils-de-Yoram|Zikhřī, Sohn von Yořām]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, Sohn von Yəřoḥām]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, Vater von ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, Vater von Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, Vater von ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, Vater von YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, Vater von ʿĂmasYāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Elf weitere Personen tragen ihn.
 — · זִכְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2147 gehört ihnen allen.
+
+Nature : personne

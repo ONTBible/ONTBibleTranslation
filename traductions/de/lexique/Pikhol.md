@@ -33,3 +33,5 @@ Ist es derselbe Pīkhol wie zur Zeit von [[ʾAvraham|ʾAvřāhām]] oder ein and
 ## Source
 
 6369 · פִּיכֹל
+
+Nature : personne

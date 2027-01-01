@@ -24,7 +24,7 @@ Genau so kann ein hebräischer Schwur gebaut sein, nur fehlt oft der Besen. [[ʾ
 
 Da bricht der Satz ab. Trotzdem ist er klar: ==„Ich werde nichts nehmen.“== In einem Schwur bedeutet *ʾim* „ganz sicher nicht“.
 
-Warum? Oft wird es so erklärt: Die zweite Hälfte bleibt unausgesprochen. *Wenn ich das tue… soll das Unglück über mich kommen.* Manchmal ist sie halb zu sehen. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] sagt zum jungen [[Shemuʾel|Shəmūʾél]]: „*So tue dir* **ʾĔlohīm** *und noch mehr, ==wenn== du mir ein Wort verschweigst*“ (1. Samuel 3:17). Die Grammatiker warnen allerdings, dass die Erklärung nicht sicher ist. Und mit unserem Besen wird gescherzt; hier meint es jemand ernst.
+Warum? Oft wird es so erklärt: Die zweite Hälfte bleibt unausgesprochen. *Wenn ich das tue… soll das Unglück über mich kommen.* Manchmal ist sie halb zu sehen. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] sagt zum jungen [[Shemuʾel|ShəmūʾÉl]]: „*So tue dir* **ʾĔlohīm** *und noch mehr, ==wenn== du mir ein Wort verschweigst*“ (1. Samuel 3:17). Die Grammatiker warnen allerdings, dass die Erklärung nicht sicher ist. Und mit unserem Besen wird gescherzt; hier meint es jemand ernst.
 
 **YHWH** schwört auf dieselbe Weise: „*==Wenn== sie in meine Ruhe hineingehen…*“ (Psalm 95:11). Mit anderen Worten: Sie werden nicht hineingehen.
 

@@ -1,4 +1,4 @@
-# Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子
+# Zakkūř（ザックーㇽ）、ḤammūʾÉl（ʿハㇺムーエーㇽ゚）の息子
 
 ## 発音
 
@@ -12,13 +12,13 @@
 
 (*Zakkūř* / זַכּוּר)（ザックーㇽ）。この名は動詞*zākhař*（思い出す）から来ています。
 
-## Ḥammūʾél（ʿハㇺムーエーㇽ゚）との間、Shimʿī（シㇺʿイー）との間
+## ḤammūʾÉl（ʿハㇺムーエーㇽ゚）との間、Shimʿī（シㇺʿイー）との間
 
-Zakkūř（ザックーㇽ）は、この地のいちばん南に住みついた[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の人です。[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）の息子で、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）の父です。[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）は、息子が16人、娘が6人いた人です（*歴代誌上* 4:26-27）。一覧は、Zakkūř（ザックーㇽ）の子を一人しか挙げません。けれども、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）の「*兄弟たち*」のことを語っています。この語を文字どおりにとるなら、Zakkūř（ザックーㇽ）にはほかにも息子がいたことになります。
+Zakkūř（ザックーㇽ）は、この地のいちばん南に住みついた[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族の人です。[[Ḥammuʾel|ḤammūʾÉl]]（ʿハㇺムーエーㇽ゚）の息子で、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）の父です。[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）は、息子が16人、娘が6人いた人です（*歴代誌上* 4:26-27）。一覧は、Zakkūř（ザックーㇽ）の子を一人しか挙げません。けれども、[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）の「*兄弟たち*」のことを語っています。この語を文字どおりにとるなら、Zakkūř（ザックーㇽ）にはほかにも息子がいたことになります。
 
 ## あわせて読む
 
-家：父[[Ḥammuʾel|Ḥammūʾél]]（ʿハㇺムーエーㇽ゚）。
+家：父[[Ḥammuʾel|ḤammūʾÉl]]（ʿハㇺムーエーㇽ゚）。
 
 息子：[[Shimʿi-fils-de-Zakkur|Shimʿī]]（シㇺʿイー）。
 
@@ -30,8 +30,8 @@ Zakkūř（ザックーㇽ）は、この地のいちばん南に住みついた
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、MattanYāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、YaʿăziYYāhū（ヤʿア˘ズィッヤーフー）の息子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
@@ -46,3 +46,5 @@ Zakkūř（ザックーㇽ）は、この地のいちばん南に住みついた
 — · זַכּוּר
 
 この名を持つ人は何人もいます。2139番は、その全員に共通の番号です。
+
+Nature : personne

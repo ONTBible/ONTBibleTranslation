@@ -14,7 +14,7 @@
 
 ## Two brothers with almost the same name
 
-ʿUzzī is the second son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. The third is called [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]: the same word, with the name of God added (*1 Chronicles* 7:7). Their family, in the tribe of [[Binyamin|Binyāmin]], counts 22,034 fighters.
+ʿUzzī is the second son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. The third is called [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]: the same word, with the name of God added (*1 Chronicles* 7:7). Their family, in the tribe of [[Binyamin|Binyāmin]], counts 22,034 fighters.
 
 A few lines earlier, another [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] leads a family of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:2).
 
@@ -22,13 +22,13 @@ A few lines earlier, another [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] leads a family of
 
 House: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the father.
 
-Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī of the family of Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī of the family of YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, son of Buqqī]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, son of Bānī]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī, son of Mikhřī]]
@@ -47,3 +47,5 @@ Six other people bear it.
 — · עֻזִּי
 
 Several people bear this name; the number 5813 belongs to all of them.
+
+Nature : personne

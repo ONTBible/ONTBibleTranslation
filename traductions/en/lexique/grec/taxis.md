@@ -14,7 +14,7 @@ Soldiers hold their line: that is a (*taxis* / τάξις). The word names the r
 
 ### The turn of the kohănīm
 
-The word also has its place in the Temple. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is serving “*in the* taxei *of his division*” (*Luke* 1:8): it is his group's turn.
+The word also has its place in the Temple. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is serving “*in the* taxei *of his division*” (*Luke* 1:8): it is his group's turn.
 
 Six of the nine uses are in the letter to the Hebrews. Only one concerns [[ʾAharon|ʾAhăřon]]. The other five say “according to the *taxin* of [[Malki-tsedeq|Malkī-Tsèdèq]]”, after *Psalms* 110:4, “*You are a* **kohén** *for the age, according to the* taxin *of* [[Malki-tsedeq|Malkī-Tsèdèq]]” (*Hebrews* 5:6). In that word the Greek hears a rank, an office. The Hebrew of the psalm has *divřāh*, a word that elsewhere speaks rather of the cause or the reason (*Ecclesiastes* 8:2).
 

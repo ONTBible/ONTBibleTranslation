@@ -1,4 +1,4 @@
-# Pədāyāh, son of Qōlāyāh
+# PədāYāh, son of QōlāYāh
 
 ## Pronunciation
 
@@ -9,15 +9,15 @@
 
 ## The **Shém**
 
-(*Pədāyāh* / פְּדָיָה) means “**YHWH** has redeemed”, as one pays to set someone free.
+(*PədāYāh* / פְּדָיָה) means “**YHWH** has redeemed”, as one pays to set someone free.
 
 ## A family of Binyāmin
 
-Pədāyāh is the third ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemiah* 11:7). His tribe, [[Binyamin|Binyāmin]], lives very close to [[Yerushalayim|Yəřūshālayim]], on the north side. After the return from [[Bavel|Bāvèl]], some of its people stay in the villages, at [[Gevaʿ|Gèvaʿ]], at [[Bet-ʾEl|Béth ʾÉl]], at [[ʿAnatot|ʿĂnāthōth]] (*Nehemiah* 11:31-32). Others come to live in the city, like [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. The text does not say where Pədāyāh had lived.
+PədāYāh is the third ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemiah* 11:7). His tribe, [[Binyamin|Binyāmin]], lives very close to [[Yerushalayim|Yəřūshālayim]], on the north side. After the return from [[Bavel|Bāvèl]], some of its people stay in the villages, at [[Gevaʿ|Gèvaʿ]], at [[Bet-ʾEl|Béth ʾÉl]], at [[ʿAnatot|ʿĂnāthōth]] (*Nehemiah* 11:31-32). Others come to live in the city, like [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. The text does not say where PədāYāh had lived.
 
 ## See also
 
-House: [[Qolayah-fils-de-Maʿaseyah|Qōlāyāh]], the father.
+House: [[Qolayah-fils-de-Maʿaseyah|QōlāYāh]], the father.
 
 Son: [[Yoʿed|Yōʿéd]].
 
@@ -25,11 +25,11 @@ Son: [[Yoʿed|Yōʿéd]].
 
 Five other people bear it.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, keeper of the storerooms]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, standing to the left of ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, son of Pařʿosh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, father of Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, father of Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī, keeper of the storerooms]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, standing to the left of ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, son of Pařʿosh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, father of Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, father of Zəřubbāvèl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Five other people bear it.
 — · פְּדָיָה
 
 Several people bear this name; the number 6305 belongs to all of them.
+
+Nature : personne

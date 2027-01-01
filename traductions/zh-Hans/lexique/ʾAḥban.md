@@ -32,3 +32,5 @@
 ## Source
 
 257 · אַחְבָּן
+
+Nature : personne

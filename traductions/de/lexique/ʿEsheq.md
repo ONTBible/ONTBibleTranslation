@@ -14,7 +14,7 @@
 
 ## Das Haus der Bogenschützen
 
-ʿÉshèq stammt von [[Shaʾul-fils-de-Qish|Shāʾūl]] ab, dem ersten **mèlèkh** von [[Yisraʾel|Yisřāʾél]]. Die Liste hat gerade die sechs Söhne von [[ʾAtsel|ʾĀtsél]] genannt, dann fügt sie hinzu: „*die Söhne von ʿÉshèq, seinem Bruder*“ (*1. Chronik* 8:39).
+ʿÉshèq stammt von [[Shaʾul-fils-de-Qish|Shāʾūl]] ab, dem ersten **mèlèkh** von [[Yisraʾel|YisřāʾÉl]]. Die Liste hat gerade die sechs Söhne von [[ʾAtsel|ʾĀtsél]] genannt, dann fügt sie hinzu: „*die Söhne von ʿÉshèq, seinem Bruder*“ (*1. Chronik* 8:39).
 
 Es sind drei, in der Reihenfolge ihrer Geburt: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] und [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]. Die Söhne von [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] sind starke Kämpfer, die mit dem Bogen schießen. Sie haben viele Söhne und Enkel: hundertfünfzig (*1. Chronik* 8:40).
 
@@ -36,3 +36,5 @@ Die Söhne: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿ
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

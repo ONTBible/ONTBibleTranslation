@@ -17,7 +17,7 @@
 
 ʾÈlʿāsāh（艾勒亚¯萨¯°）是 [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]]（鹤列茨）的儿子，[[Sismay]]（西斯玛伊）的父亲（*历代志上* 2:39-40）。
 
-还有三个人叫这个名字。[[ʾElʿasah-descendant-de-Shaʾul|一个]]是王 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代。[[ʾElʿasah-fils-de-Shafan|一个]]把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的信带到 [[Bavel|Bāvèl]]（巴¯苇勒；*耶利米书* 29:3）。[[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|最后一个]]是 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）时代的 **kohén**（科亥恩）。这一位是 [[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂）的后代，[[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂）是从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）来的仆人；他属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。
+还有三个人叫这个名字。[[ʾElʿasah-descendant-de-Shaʾul|一个]]是王 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代。[[ʾElʿasah-fils-de-Shafan|一个]]把 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的信带到 [[Bavel|Bāvèl]]（巴¯苇勒；*耶利米书* 29:3）。[[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|最后一个]]是 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）时代的 **kohén**（科亥恩）。这一位是 [[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂）的后代，[[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂）是从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）来的仆人；他属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。
 
 ## 另见
 
@@ -44,3 +44,5 @@
 — · אֶלְעָשָׂה
 
 叫这个名字的不止一个人；编号 501 是他们共用的。
+
+Nature : personne

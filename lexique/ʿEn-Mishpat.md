@@ -41,3 +41,5 @@ L'étape d'avant : [[ʾÉl Pāʾřān]]. Celle d'après : [[Ḥatsatson-Tamar|�
 ## Source
 
 5880 · עֵין מִשְׁפָּט
+
+Nature : lieu

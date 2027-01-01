@@ -38,3 +38,5 @@
 ## Source
 
 27 · אֲבִידָן
+
+Nature : personne

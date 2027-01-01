@@ -15,7 +15,7 @@
 
 Depuis Alexandre, on parle grec de [[Mitsrayim|Mitsřayim]] à la Syrie, et bien au-delà. On peut donc être appelé Hellēn sans avoir un seul ancêtre en Grèce. Il suffit d'en avoir la langue et les usages.
 
-Près de [[Tsor|Tsoř]], [[La-femme-syro-phenicienne|une mère]] supplie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour sa fille. Elle est « *une Hellēnis, syro-phénicienne de naissance* » (*Marc* 7:26). Sa famille est donc de Phénicie, au bord de la Syrie, et on l'appelle pourtant ainsi.
+Près de [[Tsor|Tsoř]], [[La-femme-syro-phenicienne|une mère]] supplie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour [[La-fille-de-la-femme-syro-phenicienne|sa fille]]. Elle est « *une Hellēnis, syro-phénicienne de naissance* » (*Marc* 7:26). Sa famille est donc de Phénicie, au bord de la Syrie, et on l'appelle pourtant ainsi.
 
 ## Face aux [[Ioudaioi|Yəhūdīm]]
 
@@ -49,3 +49,5 @@ Un nom presque pareil, et d'autres gens : [[Hellenistai|Hellēnistai]]. Ceux qu'
 G1672 · Ἕλλην
 
 G1674 · Ἑλληνίς
+
+Nature : peuple

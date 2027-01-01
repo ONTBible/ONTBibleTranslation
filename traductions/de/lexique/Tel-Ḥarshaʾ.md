@@ -15,7 +15,7 @@
 
 ## Der Ort des Aufbruchs
 
-Verbannte verlassen [[Bavel|Bāvèl]], um nach [[Yerushalayim|Yəřūshālayim]] zurückzukehren. Man zählt sie, Familie für Familie. Eine Gruppe kommt aus fünf Orten, darunter [[Tel-Melaḥ|Tél Mèlaḥ]] und Tél Ḥařshāʾ. Und die haben ein Problem: „*Sie konnten das Haus ihrer Väter nicht angeben*“ (*Esra* 2:59). Nichts beweist, dass sie aus [[Yisraʾel|Yisřāʾél]] sind.
+Verbannte verlassen [[Bavel|Bāvèl]], um nach [[Yerushalayim|Yəřūshālayim]] zurückzukehren. Man zählt sie, Familie für Familie. Eine Gruppe kommt aus fünf Orten, darunter [[Tel-Melaḥ|Tél Mèlaḥ]] und Tél Ḥařshāʾ. Und die haben ein Problem: „*Sie konnten das Haus ihrer Väter nicht angeben*“ (*Esra* 2:59). Nichts beweist, dass sie aus [[Yisraʾel|YisřāʾÉl]] sind.
 
 ==Man schreibt sie trotzdem auf.== Es sind sechshundertzweiundfünfzig (*Esra* 2:60). *Nehemia* 7:61-62 schreibt die Liste ab und zählt sechshundertzweiundvierzig.
 
@@ -23,7 +23,7 @@ Der Ort liegt in Babylonien. Man hat ihn nicht wiedergefunden.
 
 ## Siehe auch
 
-Der andere Hügel: [[Tel-Melaḥ|Tél Mèlaḥ]]. Die Familien: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Ein Mann mit demselben Namen: [[Ḥarshaʾ|Ḥařshāʾ]].
+Der andere Hügel: [[Tel-Melaḥ|Tél Mèlaḥ]]. Die Familien: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Ein Mann mit demselben Namen: [[Ḥarshaʾ|Ḥařshāʾ]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Der andere Hügel: [[Tel-Melaḥ|Tél Mèlaḥ]]. Die Familien: [[Delayah-ancêt
 ## Source
 
 8521 · תֵּל חַרְשָׁא
+
+Nature : lieu

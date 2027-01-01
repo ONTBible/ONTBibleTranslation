@@ -15,11 +15,11 @@
 
 ## Mother of the fourth son
 
-Ḥaggīth is one of the wives that [[Dawid|Dāwid]] had at [[Ḥevron|Ḥèvřōn]]. She gives birth to his fourth son, [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*2 Samuel* 3:4). Where she comes from and who her father is, we do not know.
+Ḥaggīth is one of the wives that [[Dawid|Dāwid]] had at [[Ḥevron|Ḥèvřōn]]. She gives birth to his fourth son, [[ʾAdoniyyah|ʾĂdoniYYāhū]] (*2 Samuel* 3:4). Where she comes from and who her father is, we do not know.
 
 ## Two mothers, a single throne
 
-[[Dawid|Dāwid]] has become very old. “[[ʾAdoniyyah|ʾĂdoniyyāh]]*, son of Ḥaggīth, was lifting himself up, saying: I am the one who will reign*” (*1 Kings* 1:5). He gets himself a chariot and runners.
+[[Dawid|Dāwid]] has become very old. “[[ʾAdoniyyah|ʾĂdoniYYāh]]*, son of Ḥaggīth, was lifting himself up, saying: I am the one who will reign*” (*1 Kings* 1:5). He gets himself a chariot and runners.
 
 The **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] goes at once to warn another wife of [[Dawid|Dāwid]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], the mother of [[Shelomoh|Shəlomoh]]. He tells her that “*the son of Ḥaggīth*” is already reigning, without [[Dawid|Dāwid]] knowing it (*1 Kings* 1:11). [[Bat-Shevaʿ|Bath-Shèvaʿ]] acts for her son, and [[Shelomoh|Shəlomoh]] becomes **mèlèkh**.
 
@@ -29,7 +29,7 @@ The **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] goes at once to warn another wife 
 
 **ʾīsh**: [[Dawid|Dāwid]].
 
-Son: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+Son: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Son: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
 ## Source
 
 2294 · חַגִּית
+
+Nature : personne

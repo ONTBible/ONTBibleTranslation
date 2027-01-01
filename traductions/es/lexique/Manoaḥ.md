@@ -52,3 +52,5 @@ Lo que ve subir en la llama: el **malʾākh**, y la **ʿolāh**.
 4495 · מָנוֹחַ
 
 Los diccionarios separan el **shém** de la palabra corriente: *mānōaḥ*, el lugar donde uno se posa, lleva el número 4494 (*Génesis* 8:9, *Rut* 3:1). Las mismas letras, las mismas vocales; solo el número los distingue.
+
+Nature : personne

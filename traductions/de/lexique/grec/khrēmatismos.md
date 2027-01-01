@@ -12,7 +12,7 @@
 
 Ein König antwortet auf eine Bitte, ein Richter gibt seine Entscheidung bekannt, ein Gott antwortet dem, der ihn befragt: Alle drei Antworten heißen (*khrēmatismos* / χρηματισμός). Es ist ein amtliches Wort, auf das man gewartet hat und das eine Sache regelt.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] erinnert an die Klage von [[ʾEliyyahu|ʾÉliyyāhū]]: Man hat die **nəvīʾīm** getötet, und er ist allein übrig. „*Aber was sagt ihm der* khrēmatismos? *Ich habe mir siebentausend Männer übrig behalten, die vor* [[Baʿal]] *nicht das Knie gebeugt haben*“ (*Römer* 11:4). Wer da spricht, sagt [[Shaʾul-de-Tarsos|Shāʾūl]] nicht. In *1. Könige* 19:18 ist es **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] erinnert an die Klage von [[ʾEliyyahu|ʾÉliYYāhū]]: Man hat die **nəvīʾīm** getötet, und er ist allein übrig. „*Aber was sagt ihm der* khrēmatismos? *Ich habe mir siebentausend Männer übrig behalten, die vor* [[Baʿal]] *nicht das Knie gebeugt haben*“ (*Römer* 11:4). Wer da spricht, sagt [[Shaʾul-de-Tarsos|Shāʾūl]] nicht. In *1. Könige* 19:18 ist es **YHWH**.
 
 ## Woher wir das wissen
 

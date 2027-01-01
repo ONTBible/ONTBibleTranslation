@@ -13,7 +13,7 @@ Un vêtement usé jusqu'à la trame, une loque, une bande de tissu, un morceau d
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'une couture ratée. « *Personne ne pose une pièce de* rakous *non foulé sur un vieux manteau* » (*Matthieu* 9:16). Fouler, c'est assouplir et resserrer l'étoffe neuve. La pièce tire sur le manteau, et la déchirure devient pire. Dans ce verset, *rakos* n'est donc pas une guenille : ==c'est le morceau neuf qui abîme le vieux==. *Marc* 2:21 raconte la même chose.
 
-La Septante, la traduction grecque de la Bible hébraïque, garde le sens de chiffon. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] prend de vieilles loques et les fait descendre à [[Yirmeyahu|Yiřməyāhū]], au fond de la citerne (*Jérémie* 38:11).
+La Septante, la traduction grecque de la Bible hébraïque, garde le sens de chiffon. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] prend de vieilles loques et les fait descendre à [[Yirmeyahu|YiřməYāhū]], au fond de la citerne (*Jérémie* 38:11).
 
 ## D'où nous le savons
 

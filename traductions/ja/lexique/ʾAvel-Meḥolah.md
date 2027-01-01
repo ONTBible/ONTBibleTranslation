@@ -20,7 +20,7 @@
 
 ## ʾĔlīshāʿ（エ˘リ゚ーシャーʿァ）の町
 
-**YHWH**は[[ʾEliyyahu|ʾÉliyyāhū]]（エーリ゚ッヤーフー）を遣わし、彼に代わる**nāvīʾ**（ナーヴィーʾ）に油を注がせます。「[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）、*ʾĀvél Məḥōlāh（アーヴェーㇽ゚・メ˘ʿホーラ゚ー）の、[[Shafat-pere-d-ʾElishaʿ|Shāfāt]]（シャーファーㇳ）の子*」です（*列王記上* 19:16）。==[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）は、この町の人です。==[[ʾEliyyahu|ʾÉliyyāhū]]（エーリ゚ッヤーフー）が見つけたとき、彼は十二くびきの牛で畑を耕しています（19:19）。
+**YHWH**は[[ʾEliyyahu|ʾÉliYYāhū]]（エーリ゚ッヤーフー）を遣わし、彼に代わる**nāvīʾ**（ナーヴィーʾ）に油を注がせます。「[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）、*ʾĀvél Məḥōlāh（アーヴェーㇽ゚・メ˘ʿホーラ゚ー）の、[[Shafat-pere-d-ʾElishaʿ|Shāfāt]]（シャーファーㇳ）の子*」です（*列王記上* 19:16）。==[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）は、この町の人です。==[[ʾEliyyahu|ʾÉliYYāhū]]（エーリ゚ッヤーフー）が見つけたとき、彼は十二くびきの牛で畑を耕しています（19:19）。
 
 [[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の時代、この町は、[[Megiddo|Məgiddō]]（メ˘ギッドー）や[[Bet-Sheʾan|Béth Shəʾān]]（ベーㇲ゚・シェ˘アーン）とともに、[[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]]（バʿア˘ナーʾ）の受け持つ地区の一方の端になっています（*列王記上* 4:12）。
 
@@ -30,15 +30,17 @@
 
 ## あわせて読む
 
-「Məḥolāthī（メ˘ʿホラ゚ース゚ィー）」と呼ばれる人、おそらくこの町の人：[[ʿAdriʾel|ʿAdřīʾél]]（ʿアㇳ゙リーエーㇽ゚）。[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）が自分の娘を与えた相手です。
+「Məḥolāthī（メ˘ʿホラ゚ース゚ィー）」と呼ばれる人、おそらくこの町の人：[[ʿAdriʾel|ʿAdřīʾÉl]]（ʿアㇳ゙リーエーㇽ゚）。[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）が自分の娘を与えた相手です。
 
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は3回書かれており、三つの節をすべて読みなおしました。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָבֵלの項：「踊りの草地」。
-- [「Abel-meholah」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html)：エウセビオスとヒエロニムスの記す距離と、ʿAdřīʾél（ʿアㇳ゙リーエーㇽ゚）とのありそうなつながり。
+- [「Abel-meholah」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html)：エウセビオスとヒエロニムスの記す距離と、ʿAdřīʾÉl（ʿアㇳ゙リーエーㇽ゚）とのありそうなつながり。
 - [「Abel-meholah」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Abel-meholah)：Tell Abu Susと、場所が確かでないこと。
 
 ## Source
 
 65 · אָבֵל מְחוֹלָה
+
+Nature : lieu

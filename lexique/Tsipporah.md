@@ -43,3 +43,5 @@ Ses enfants : [[Gereshom-fils-de-Mosheh|Géřəshom]] et [[ʾEliʿezer-fils-de-M
 ## Source
 
 6855 · צִפֹּרָה
+
+Nature : personne

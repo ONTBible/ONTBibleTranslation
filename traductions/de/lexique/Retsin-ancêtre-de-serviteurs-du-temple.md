@@ -15,7 +15,7 @@
 
 ## Der Name eines feindlichen Königs
 
-[[Retsin-roi-d-ʾAram|Ein anderer Řətsīn]] war **mèlèkh** von [[ʾAram|ʾĂřām]], nördlich von [[Yisraʾel|Yisřāʾél]]. Er zog zur Zeit des Königs [[ʾAḥaz|ʾĀḥāz]] gegen [[Yerushalayim|Yəřūshālayim]] in den Krieg, ohne es einnehmen zu können (*Jesaja* 7:1). Und nun trägt diesen Namen eine Familie, die im Tempel dieser Stadt dient. Sie kehrt mit den anderen aus [[Bavel|Bāvèl]] zurück (*Esra* 2:48; *Nehemia* 7:50). Nichts sagt, dass sie eine Verbindung mit dem König hat.
+[[Retsin-roi-d-ʾAram|Ein anderer Řətsīn]] war **mèlèkh** von [[ʾAram|ʾĂřām]], nördlich von [[Yisraʾel|YisřāʾÉl]]. Er zog zur Zeit des Königs [[ʾAḥaz|ʾĀḥāz]] gegen [[Yerushalayim|Yəřūshālayim]] in den Krieg, ohne es einnehmen zu können (*Jesaja* 7:1). Und nun trägt diesen Namen eine Familie, die im Tempel dieser Stadt dient. Sie kehrt mit den anderen aus [[Bavel|Bāvèl]] zurück (*Esra* 2:48; *Nehemia* 7:50). Nichts sagt, dass sie eine Verbindung mit dem König hat.
 
 ## Derselbe Name
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · רְצִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 7526 gehört ihnen allen.
+
+Nature : personne

@@ -38,3 +38,5 @@ L'île d'où le vent a chassé le bateau : [[Krete|Krētē]]. L'île où il se b
 ## Source
 
 G99 · Ἀδρίας
+
+Nature : lieu

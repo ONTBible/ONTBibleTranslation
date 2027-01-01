@@ -10,7 +10,7 @@
 
 ## Nachkomme eines Knechts des Königs
 
-König [[Shelomoh|Shəlomoh]] hatte die Völker, die von vor [[Yisraʾel|Yisřāʾél]] im Land geblieben waren, zur Zwangsarbeit herangezogen (*1. Könige* 9:20-21). „*Die Söhne der Knechte von [[Shelomoh|Shəlomoh]]*“, die aus [[Bavel|Bāvèl]] heimkehren, stammen vielleicht von diesen Leuten ab. Die Familie von Sotay ist die erste, die unter ihnen genannt wird (*Esra* 2:55; *Nehemia* 7:57). Das Buch sagt nicht, was ihre Arbeit war.
+König [[Shelomoh|Shəlomoh]] hatte die Völker, die von vor [[Yisraʾel|YisřāʾÉl]] im Land geblieben waren, zur Zwangsarbeit herangezogen (*1. Könige* 9:20-21). „*Die Söhne der Knechte von [[Shelomoh|Shəlomoh]]*“, die aus [[Bavel|Bāvèl]] heimkehren, stammen vielleicht von diesen Leuten ab. Die Familie von Sotay ist die erste, die unter ihnen genannt wird (*Esra* 2:55; *Nehemia* 7:57). Das Buch sagt nicht, was ihre Arbeit war.
 
 ## Woher wir das wissen
 
@@ -21,3 +21,5 @@ König [[Shelomoh|Shəlomoh]] hatte die Völker, die von vor [[Yisraʾel|Yisřā
 ## Source
 
 5479 · סֹטַי
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 (*ʿĀkhān* / עָכָן) — ==no se conoce la etimología==, y la ONT no le atribuye ninguna.
 
-Pero el nombre tiene ==una segunda forma==. *1 Crónicas* 2:7 no lo llama ʿĀkhān: lo llama *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|Yisřāʾél]]*, ==el que turbó a [[Yisřāʾél]]==. De una forma a otra cambia una sola letra, y el **shém** dice lo que hizo el hombre.
+Pero el nombre tiene ==una segunda forma==. *1 Crónicas* 2:7 no lo llama ʿĀkhān: lo llama *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|YisřāʾÉl]]*, ==el que turbó a [[YisřāʾÉl]]==. De una forma a otra cambia una sola letra, y el **shém** dice lo que hizo el hombre.
 
 ¿Cuál de las dos es la primera? No se sabe. El griego de *Josué* ya lo llama *Akhar*, allí donde el hebreo escribe ʿĀkhān.
 
@@ -20,7 +20,7 @@ Pero el nombre tiene ==una segunda forma==. *1 Crónicas* 2:7 no lo llama ʿĀkh
 
 [[Yeriḥo|Yəřīḥō]] acaba de caer. Todo lo que contenía era *ḥéřèm* (*ḥéřèm* / חֵרֶם): ==retirado de todo uso humano y entregado a **YHWH**==, la plata y el oro para el tesoro, el resto a la destrucción. Nada debía salir de allí para ir a una tienda.
 
-El texto no empieza por el hombre. Empieza por ==el pueblo==: «los hijos de [[Yisřāʾél]] cometieron una infidelidad en el *ḥéřèm*». Luego nombra a aquel por quien ocurrió: ʿĀkhān, hijo de [[Karmi-fils-de-Zavdi|Kařmī]], hijo de [[Zavdi-fils-de-Zeraḥ|Zavdī]], hijo de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]] — ==cuatro generaciones==, para que nadie dude de quién se trata.
+El texto no empieza por el hombre. Empieza por ==el pueblo==: «los hijos de [[YisřāʾÉl]] cometieron una infidelidad en el *ḥéřèm*». Luego nombra a aquel por quien ocurrió: ʿĀkhān, hijo de [[Karmi-fils-de-Zavdi|Kařmī]], hijo de [[Zavdi-fils-de-Zeraḥ|Zavdī]], hijo de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]] — ==cuatro generaciones==, para que nadie dude de quién se trata.
 
 El asalto siguiente, contra [[ʿAi|ʿAy]], fracasa. Caen treinta y seis hombres, y el **lév** del pueblo ==se derrite y se vuelve agua==.
 
@@ -57,3 +57,5 @@ La ciudad de donde viene el botín: [[Yeriḥo|Yəřīḥō]]. La ciudad donde s
 5912 · עָכָן
 
 La otra forma, ʿĀkhāř, lleva el número 5917, y es el mismo hombre. El verbo *ʿākhāř*, turbar, es el 5916.
+
+Nature : personne

@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · שֻׁפִּם
 
 Varias personas llevan este nombre; el número 8206 es el de todas ellas.
+
+Nature : personne

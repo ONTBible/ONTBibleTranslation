@@ -14,7 +14,7 @@
 
 ## Ein Name in einer Verschwörung
 
-[[Peqaḥ|Pèqaḥ]], ein Offizier, tötet den **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] in seinem Palast in [[Shomron|Shoməřōn]]. Fünfzig Männer aus [[Gilʿad|Gilʿād]] sind bei ihm. Mitten im Satz stehen zwei Namen, ʾAřgov und [[ʾAryeh|ʾAřyéh]] (*2. Könige* 15:25).
+[[Peqaḥ|Pèqaḥ]], ein Offizier, tötet den **mèlèkh** [[Peqaḥyah|PəqaḥYāh]] in seinem Palast in [[Shomron|Shoməřōn]]. Fünfzig Männer aus [[Gilʿad|Gilʿād]] sind bei ihm. Mitten im Satz stehen zwei Namen, ʾAřgov und [[ʾAryeh|ʾAřyéh]] (*2. Könige* 15:25).
 
 Das Hebräische sagt nicht klar, welche Rolle sie haben. Es können zwei Getreue des **mèlèkh** sein, mit ihm getötet. Es können auch zwei Komplizen von [[Peqaḥ|Pèqaḥ]] sein. Da ʾAřgov anderswo der Name eines Ortes ist, denken manche sogar, dass hier gar keine Person gemeint ist.
 
@@ -29,3 +29,5 @@ Das Hebräische sagt nicht klar, welche Rolle sie haben. Es können zwei Getreue
 — · אַרְגֹּב
 
 Die Nummer 709 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

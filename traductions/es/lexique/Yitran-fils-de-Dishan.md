@@ -16,7 +16,7 @@
 
 Los [[Ḥorim|Ḥořī]] eran un pueblo de la montaña, repartido en siete clanes. [[Dishan-pere-de-Ḥemdan|Dīshān]] dirigía uno de ellos. Yithřān es el tercero de sus cuatro hijos (*Génesis* 36:26; *1 Crónicas* 1:41).
 
-Otro [[Yitran-fils-de-Tsofaḥ|Yithřān]] se encuentra en [[Yisraʾel|Yisřāʾél]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:37). Los dos hombres solo tienen en común el nombre.
+Otro [[Yitran-fils-de-Tsofaḥ|Yithřān]] se encuentra en [[Yisraʾel|YisřāʾÉl]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:37). Los dos hombres solo tienen en común el nombre.
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · יִתְרָן
 
 Varias personas llevan este nombre; el número 3506 es el de todas ellas.
+
+Nature : personne

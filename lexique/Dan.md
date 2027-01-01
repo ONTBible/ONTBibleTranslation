@@ -37,3 +37,5 @@ La poursuite : [[ʾAvřām]], jusqu'à [[Dān]], puis jusqu'à [[Ḥōvāh]].
 ## Source
 
 1835 · דָּן
+
+Nature : personne · peuple · lieu

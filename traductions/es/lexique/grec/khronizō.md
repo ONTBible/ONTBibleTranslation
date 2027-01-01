@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-El pueblo espera fuera. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ha entrado en el santuario, y la gente se extraña «*de que* khronizein *en el santuario*» (*Lucas* 1:21). (*khronizō* / χρονίζω) viene de *khronos*, el tiempo: tomar tiempo, tardar. Los griegos lo dicen también de una enfermedad que se instala, de un vino que envejece.
+El pueblo espera fuera. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ha entrado en el santuario, y la gente se extraña «*de que* khronizein *en el santuario*» (*Lucas* 1:21). (*khronizō* / χρονίζω) viene de *khronos*, el tiempo: tomar tiempo, tardar. Los griegos lo dicen también de una enfermedad que se instala, de un vino que envejece.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, nueve de los once usos traducen (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω), «tardar».
 

@@ -28,3 +28,5 @@ Su señor: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Otro a quien le pidieron lo mismo
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子
+# ShəfatYāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子
 
 ## 発音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」という意味です。
+(*ShəfatYāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」という意味です。
 
 ## mèlèkh（メレ゚ッㇸ）の前の四人
 
-Shəfatyāh（シェ˘ファㇳヤー）は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が民に話すのを聞く四人の高官の、最初の人です（*エレミヤ書* 38:1）。彼らに言わせれば、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は兵士たちの気力を失わせ、町の災いばかりを求めています。彼らはその死を求めます。
+ShəfatYāh（シェ˘ファㇳヤー）は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）が民に話すのを聞く四人の高官の、最初の人です（*エレミヤ書* 38:1）。彼らに言わせれば、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は兵士たちの気力を失わせ、町の災いばかりを求めています。彼らはその死を求めます。
 
-**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は彼らに答えます。「*見よ、彼はあなたたちの手の中にある*」（*エレミヤ書* 38:5）。彼らは自分の手では殺しません。水のない水溜めの穴に置き去りにし、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）はその泥の中に沈んでいきます。
+**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）は彼らに答えます。「*見よ、彼はあなたたちの手の中にある*」（*エレミヤ書* 38:5）。彼らは自分の手では殺しません。水のない水溜めの穴に置き去りにし、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）はその泥の中に沈んでいきます。
 
 ## あわせて読む
 
@@ -26,11 +26,11 @@ Shəfatyāh（シェ˘ファㇳヤー）は、[[Yirmeyahu|Yiřməyāhū]]（イ�
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh（シェ˘ファㇳヤー）、MahălalʾÉl（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh（シェ˘ファㇳヤー）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Shəfatyāh（シェ˘ファㇳヤー）は、[[Yirmeyahu|Yiřməyāhū]]（イ�
 — · שְׁפַטְיָה
 
 この名を持つ人は何人もいます。8203番は、その全員に共通の番号です。
+
+Nature : personne

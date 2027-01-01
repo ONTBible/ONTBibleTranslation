@@ -16,7 +16,7 @@ Les eaux du **mabbūl** montent. Elles portent l'arche, elles couvrent le sol, e
 
 ## Ce qui est haut
 
-Regarde ce que le mot accompagne d'ordinaire. Des murailles, celles des villes du [[Bashan|Bāshān]] (*Deutéronome* 3:5). Des portes, des tours, des collines. Un poteau de cinquante coudées dressé pour pendre un homme (*Esther* 5:14). L'autel de bois vu par [[Yeḥezqeʾl|Yəḥèzqéʾl]], « *trois coudées de haut* » (*Ézéchiel* 41:22).
+Regarde ce que le mot accompagne d'ordinaire. Des murailles, celles des villes du [[Bashan|Bāshān]] (*Deutéronome* 3:5). Des portes, des tours, des collines. Un poteau de cinquante coudées dressé pour pendre un homme (*Esther* 5:14). L'autel de bois vu par [[Yeḥezqeʾl|YəḥèzqÉʾl]], « *trois coudées de haut* » (*Ézéchiel* 41:22).
 
 Et ce verset, dans un chant qui fait le tour du monde et donne à chacun sa place :
 
@@ -32,9 +32,9 @@ Le mot sert aussi pour les gens, et là il change de ton. « *Ne multipliez pas
 
 Quand l'orgueil est au-dedans, l'hébreu ajoute l'endroit : « *haut de **lév*** » (*gəvah lév* / גְּבַהּ לֵב), *Proverbes* 16:5. Ou les yeux, ou la **řūaḥ** : « *mieux vaut une **řūaḥ** patiente qu'une **řūaḥ** haute* » (*Ecclésiaste* 7:8).
 
-## L'erreur de Shəmūʾél
+## L'erreur de ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] vient chez [[Yishai|Yishay]] désigner un roi. Il voit entrer le fils aîné, grand, solide, et il se dit que c'est lui. **YHWH** l'arrête :
+[[Shemuʾel|ShəmūʾÉl]] vient chez [[Yishai|Yishay]] désigner un roi. Il voit entrer le fils aîné, grand, solide, et il se dit que c'est lui. **YHWH** l'arrête :
 
 > « *Ne regarde pas son apparence, ni sa haute **qōmāh**, car je l'ai écarté. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le **lévāv**.* »
 

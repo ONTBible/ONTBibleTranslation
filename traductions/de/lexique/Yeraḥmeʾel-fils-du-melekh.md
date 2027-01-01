@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, Sohn des mèlèkh
+# YəřaḥməʾÉl, Sohn des mèlèkh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) bedeutet „möge **ʾÉl** Erbarmen haben“.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) bedeutet „möge **ʾÉl** Erbarmen haben“.
 
 ## Er sucht zwei versteckte Männer
 
-Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hat die Rolle bis zum letzten Stück verbrannt. Er schickt Yəřaḥməʾél und zwei andere aus, um [[Barukh|Bāřūkh]], den Schreiber, und [[Yirmeyahu|Yiřməyāhū]], den **nāvīʾ**, zu ergreifen. Die Suche bleibt erfolglos: „**YHWH** *verbarg sie*“ (*Jeremia* 36:26).
+Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hat die Rolle bis zum letzten Stück verbrannt. Er schickt YəřaḥməʾÉl und zwei andere aus, um [[Barukh|Bāřūkh]], den Schreiber, und [[Yirmeyahu|YiřməYāhū]], den **nāvīʾ**, zu ergreifen. Die Suche bleibt erfolglos: „**YHWH** *verbarg sie*“ (*Jeremia* 36:26).
 
 „Sohn des **mèlèkh**“ bedeutet nicht unbedingt Sohn von [[Yehoyaqim|Yəhōyāqīm]], der damals um die dreißig Jahre alt war. Es konnte ein anderes Mitglied der königlichen Familie sein oder ein Titel, den man im Palast trug.
 
@@ -23,8 +23,8 @@ Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hat die Rolle bis zum letzten Stüc
 
 Zwei weitere Personen tragen ihn.
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél, Sohn von Qīsh]]
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, Sohn von Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl, Sohn von Qīsh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, Sohn von Ḥètsřōn]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · יְרַחְמְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3396 gehört ihnen allen.
+
+Nature : personne

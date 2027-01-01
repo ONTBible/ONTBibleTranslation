@@ -48,3 +48,5 @@
 ## Source
 
 1712 · דָּגוֹן
+
+Nature : dieu

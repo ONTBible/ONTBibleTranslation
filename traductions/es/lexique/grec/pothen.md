@@ -13,7 +13,7 @@
 
 Crece cizaña en un campo sembrado de buen grano. Los esclavos le preguntan al dueño: «¿Pothen *tiene, pues, cizaña?*» (*Mateo* 13:27). (*pothen* / πόθεν) busca el punto de partida: ==«¿de dónde?»==.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 15 de los 29 usos comparados tienen (*ʾayin* / אַיִן | *pothen* / πόθεν), «¿dónde?». El hebreo le pone delante la palabrita «de»: *mé-ʾayin*. Así interroga [[Yeshaʿyahu|Yəshaʿyāhū]] al rey sobre sus visitantes: «*¿y de dónde vienen a ti?*» (*2 Reyes* 20:14).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 15 de los 29 usos comparados tienen (*ʾayin* / אַיִן | *pothen* / πόθεν), «¿dónde?». El hebreo le pone delante la palabrita «de»: *mé-ʾayin*. Así interroga [[Yeshaʿyahu|YəshaʿYāhū]] al rey sobre sus visitantes: «*¿y de dónde vienen a ti?*» (*2 Reyes* 20:14).
 
 ### Un hombre, ¿venido de dónde?
 

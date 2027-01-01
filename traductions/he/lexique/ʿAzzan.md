@@ -31,3 +31,5 @@
 ## Source
 
 5821 · עַזָּן
+
+Nature : personne

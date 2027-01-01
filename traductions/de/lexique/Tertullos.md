@@ -14,7 +14,7 @@
 
 ## Der Anwalt der Ankläger
 
-Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] und einige Älteste gehen nach [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hinab, um [[Shaʾul-de-Tarsos|Shāʾūl]] anzuklagen. Sie bringen einen Mann mit, dessen Beruf das Reden ist: Tertullos.
+Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] und einige Älteste gehen nach [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hinab, um [[Shaʾul-de-Tarsos|Shāʾūl]] anzuklagen. Sie bringen einen Mann mit, dessen Beruf das Reden ist: Tertullos.
 
 Er schmeichelt zuerst dem Statthalter, dem das Land „*einen großen Frieden*“ verdankt (*Apostelgeschichte* 24:2). Er verspricht, sich kurz zu fassen. Dann klagt er an: Dieser Mann ist „*eine Pest*“, er wiegelt überall die [[Ioudaioi|Yəhūdīm]] auf, er hat versucht, den Tempel zu verunreinigen (*Apostelgeschichte* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet, dass niemand es beweisen kann. Der Statthalter entscheidet nichts.
 
@@ -28,3 +28,5 @@ Er schmeichelt zuerst dem Statthalter, dem das Land „*einen großen Frieden*�
 G5061 · Τέρτυλλος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τέρτυλλος.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pəlatyāh, Sohn von Yishʿī
+# PəlatYāh, Sohn von Yishʿī
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה). Der Name bedeutet „Yāh hat befreit“, er hat jemanden der Gefahr entkommen lassen. *Yāh* ist eine Kurzform von **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה). Der Name bedeutet „Yāh hat befreit“, er hat jemanden der Gefahr entkommen lassen. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der erste der vier Brüder
 
-Pəlatyāh steht an erster Stelle der vier Söhne von [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], die fünfhundert Männer von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] zum Gebirge von [[Seʿir|Séʿīř]] führen (*1. Chronik* 4:42).
+PəlatYāh steht an erster Stelle der vier Söhne von [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], die fünfhundert Männer von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] zum Gebirge von [[Seʿir|Séʿīř]] führen (*1. Chronik* 4:42).
 
 Der nächste Vers enthält ein Wort aus derselben Familie wie sein Name. Die Truppe schlägt „*den Rest der Entkommenen von [[ʿAmaleq|ʿĂmāléq]]*“ (*1. Chronik* 4:43). *Pəlétāh*, das sind im Hebräischen die, die davongekommen sind. Diesmal entkommen sie nicht.
 
@@ -21,14 +21,14 @@ Der nächste Vers enthält ein Wort aus derselben Familie wie sein Name. Die Tru
 
 Das Haus: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], der Vater.
 
-Die Brüder: [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] und [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Die Brüder: [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] und [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh, Sohn von Ḥănanyāh]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh, Sohn von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · פְּלַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6410 gehört ihnen allen.
+
+Nature : personne

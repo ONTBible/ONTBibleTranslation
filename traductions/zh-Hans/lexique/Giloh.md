@@ -37,3 +37,5 @@ Giloh（吉罗°）是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）山地的一�
 ## Source
 
 1542 · גִּלֹה
+
+Nature : lieu

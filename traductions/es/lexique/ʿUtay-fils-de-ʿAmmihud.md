@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · עוּתַי
 
 Varias personas llevan este nombre; el número 5793 es el de todas ellas.
+
+Nature : personne

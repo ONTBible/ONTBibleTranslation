@@ -10,7 +10,7 @@
 
 El nombre se escribe (*Lèmèkh* / לֶמֶךְ), y su etimología se escapa — las raíces propuestas siguen siendo conjeturas. Es el mismo **shém** que lleva [[Lamekh-fils-de-Metoushael|Lèmèkh]], en el otro linaje. El texto no comenta el encuentro.
 
-Pero no es el único. Las dos listas tienen también cada una un Ḥănōkh (*Génesis* 4:17 y 5:18). Y otros nombres se parecen en ellas: [[Qayin]] y [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] y [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] y [[Metoushelaḥ|Məthūshèlaḥ]]. ==El linaje de [[Shet|Shéth]] no tiene nombres aparte: varios suenan como los del otro.==
+Pero no es el único. Las dos listas tienen también cada una un Ḥănōkh (*Génesis* 4:17 y 5:18). Y otros nombres se parecen en ellas: [[Qayin]] y [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] y [[Yered|Yèřèd]], [[Metoushaʾel|MəthūshāʾÉl]] y [[Metoushelaḥ|Məthūshèlaḥ]]. ==El linaje de [[Shet|Shéth]] no tiene nombres aparte: varios suenan como los del otro.==
 
 ## El que nombra el descanso
 
@@ -48,7 +48,7 @@ Lo que toca su palabra: el **nāḥam**, del que es la primera aparición en el 
 
 Otra persona lo lleva.
 
-- [[Lamekh-fils-de-Metoushael|Lèmèkh, hijo de Məthūshāʾél]]
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, hijo de MəthūshāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -63,3 +63,5 @@ Otra persona lo lleva.
 G2984 · Λάμεχ
 
 Los diccionarios dan un solo número a este nombre, 3929, y dos hombres lo llevan en el *Génesis*. Ninguna de las dos páginas lo lleva, porque designa tanto a uno como al otro.
+
+Nature : personne

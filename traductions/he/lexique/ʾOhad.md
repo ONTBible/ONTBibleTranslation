@@ -33,3 +33,5 @@
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

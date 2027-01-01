@@ -13,7 +13,7 @@
 
 ## Vor seinen Altären getötet
 
-In [[Yerushalayim|Yəřūshālayim]] gibt es ein Haus des [[Baʿal]], mit seinen Altären und Statuen. Mattān ist dort der **kohén**: Er verrichtet dort den Dienst. Solange [[ʿAtalyah|ʿĂthalyāhū]] herrscht, stört ihn niemand.
+In [[Yerushalayim|Yəřūshālayim]] gibt es ein Haus des [[Baʿal]], mit seinen Altären und Statuen. Mattān ist dort der **kohén**: Er verrichtet dort den Dienst. Solange [[ʿAtalyah|ʿĂthalYāhū]] herrscht, stört ihn niemand.
 
 An dem Tag, an dem sie getötet wird und der kleine [[Yoʾash|Yōʾāsh]] **mèlèkh** wird, zieht das ganze Volk zu diesem Haus. Man reißt es nieder, man zerschlägt die Altäre und die Statuen. Mattān wird an Ort und Stelle getötet, „*vor den Altären*“ (*2. Könige* 11:18). *2. Chronik* 23:17 erzählt es fast mit denselben Worten. Die Bibel sagt nichts über seine Familie und nichts über sein Land.
 
@@ -22,7 +22,7 @@ An dem Tag, an dem sie getötet wird und der kleine [[Yoʾash|Yōʾāsh]] **mèl
 Zwei weitere Personen tragen ihn.
 
 - [[Mattan-fils-d-ʾElʿazar|Mattān, Sohn von ʾÈlʿāzāř]]
-- [[Mattan-pere-de-Shefatyah|Mattān, Vater von Shəfatyāh]]
+- [[Mattan-pere-de-Shefatyah|Mattān, Vater von ShəfatYāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · מַתָּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 4977 gehört ihnen allen.
+
+Nature : personne

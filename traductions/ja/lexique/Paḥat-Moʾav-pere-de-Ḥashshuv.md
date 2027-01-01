@@ -26,7 +26,7 @@
 ほかに2人がこの名を持っています。
 
 - [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）、最初に帰還した一族の先祖]]
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · פַּחַת מוֹאָב
 
 この名を持つ人は何人もいます。6355番は、その全員に共通の番号です。
+
+Nature : personne · peuple

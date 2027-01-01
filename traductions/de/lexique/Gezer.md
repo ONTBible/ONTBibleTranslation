@@ -27,7 +27,7 @@ In *1. Chronik* 20:4 ist sie der Ort, an dem [[Sibbekhay|Sibbəkhay]] einen ries
 
 ## Was die Erde bewahrt hat
 
-Schon ein König von [[Mitsrayim|Mitsřayim]], Merneptah, rühmt sich auf einem Stein, Gèzèř eingenommen zu haben. Derselbe Stein nennt [[Yisraʾel|Yisřāʾél]].
+Schon ein König von [[Mitsrayim|Mitsřayim]], Merneptah, rühmt sich auf einem Stein, Gèzèř eingenommen zu haben. Derselbe Stein nennt [[Yisraʾel|YisřāʾÉl]].
 
 In der Nähe des Hügels hat man Felsen gefunden, in die jemand „*Grenze von Gèzèř*“ eingeritzt hat. Deshalb ist man sich des Ortes sicher.
 
@@ -47,3 +47,5 @@ Ihr König: [[Horam|Hořām]]. Der sie wieder aufbaut: [[Shelomoh|Shəlomoh]]. D
 ## Source
 
 1507 · גֶּזֶר
+
+Nature : lieu

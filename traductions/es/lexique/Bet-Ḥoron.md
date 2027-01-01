@@ -21,11 +21,11 @@ Las construyó una mujer, [[Sheʾerah|Shèʾĕřāh]], de la familia de [[ʾEfra
 
 ## Las piedras del cielo
 
-Cinco reyes asedian [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] camina toda la noche, los sorprende y los persigue por ese camino. «*Mientras huían delante de [[Yisraʾel|Yisřāʾél]], en la bajada de Béth Ḥōřōn, **YHWH** arrojó sobre ellos desde el cielo grandes piedras*» (*Josué* 10:11). El granizo mata a más que la espada. Es el día en que pide al sol que se detenga sobre [[Givʿon|Givʿōn]], y a la luna, sobre el valle de [[ʾAyyalon|ʾAyyālōn]].
+Cinco reyes asedian [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] camina toda la noche, los sorprende y los persigue por ese camino. «*Mientras huían delante de [[Yisraʾel|YisřāʾÉl]], en la bajada de Béth Ḥōřōn, **YHWH** arrojó sobre ellos desde el cielo grandes piedras*» (*Josué* 10:11). El granizo mata a más que la espada. Es el día en que pide al sol que se detenga sobre [[Givʿon|Givʿōn]], y a la luna, sobre el valle de [[ʾAyyalon|ʾAyyālōn]].
 
 ## El camino de los ejércitos
 
-Otros pasan por ahí después. Una banda de [[Pelishtim|Pəlishtīm]] toma ese camino para saquear (*1 Samuel* 13:18). [[Shelomoh|Shəlomoh]] fortifica los dos pueblos, con muros, puertas y barras (*2 Crónicas* 8:5). Más tarde, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] manda de vuelta a casa a unos soldados que había pagado. Furiosos, saquean las ciudades hasta Béth Ḥōřōn y matan a tres mil personas (*2 Crónicas* 25:13).
+Otros pasan por ahí después. Una banda de [[Pelishtim|Pəlishtīm]] toma ese camino para saquear (*1 Samuel* 13:18). [[Shelomoh|Shəlomoh]] fortifica los dos pueblos, con muros, puertas y barras (*2 Crónicas* 8:5). Más tarde, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] manda de vuelta a casa a unos soldados que había pagado. Furiosos, saquean las ciudades hasta Béth Ḥōřōn y matan a tres mil personas (*2 Crónicas* 25:13).
 
 Un trozo de cerámica, escrito en el siglo VIII o en el VII antes de nuestra era, anota treinta siclos de oro de [[ʾOfir|ʾŌfīř]] «para Béth Ḥōřōn». Quizá sea este lugar.
 
@@ -43,3 +43,5 @@ Son dos pueblos árabes, Beit Ur el-Foqa, «la alta», y Beit Ur et-Tahta, «la 
 ## Source
 
 1032 · בֵּית חוֹרֹן
+
+Nature : lieu

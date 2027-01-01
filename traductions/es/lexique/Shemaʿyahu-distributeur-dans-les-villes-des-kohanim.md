@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, repartidor en las ciudades de los kohănīm
+# ShəmaʿYāhū, repartidor en las ciudades de los kohănīm
 
 ## Pronunciación
 
@@ -12,20 +12,20 @@
 
 ## El **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. Yāhū es una forma corta de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. Yāhū es una forma corta de **YHWH**.
 
 ## El cuarto nombre
 
-Bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], se organiza el reparto de los dones ciudad por ciudad. Shəmaʿyāhū es el cuarto de los seis hombres encargados de ello, con [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] y [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] antes que él (*2 Crónicas* 31:15). Dan a gente a quienes el versículo llama «*sus hermanos*». Ellos mismos son, pues, probablemente **kohănīm** o [[Lewi|Ləwiyyim]].
+Bajo [[Ḥizqiyyahu|ḤizqiYYāhū]], se organiza el reparto de los dones ciudad por ciudad. ShəmaʿYāhū es el cuarto de los seis hombres encargados de ello, con [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] y [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] antes que él (*2 Crónicas* 31:15). Dan a gente a quienes el versículo llama «*sus hermanos*». Ellos mismos son, pues, probablemente **kohănīm** o [[Lewi|Ləwiyyim]].
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī enviado por Yəhōshāfāt]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, hermano de Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, padre de ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, padre de Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī enviado por Yəhōshāfāt]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, hermano de KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, padre de ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, padre de DəlāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras cuatro personas lo llevan.
 — · שְׁמַעְיָהוּ
 
 Varias personas llevan este nombre; el número 8098 es el de todas ellas.
+
+Nature : personne

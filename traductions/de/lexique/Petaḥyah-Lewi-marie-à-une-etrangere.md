@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī, verheiratet mit einer Fremden
+# PəthaḥYāh, Léwī, verheiratet mit einer Fremden
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“, von *pāthaḥ*, öffnen. Yāh ist eine Kurzform von **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“, von *pāthaḥ*, öffnen. Yāh ist eine Kurzform von **YHWH**.
 
 ## Vielleicht auf dem Podest, später
 
-Pəthaḥyāh ist ein Mann aus dem Stamm [[Lewi|Léwī]]. Die Untersuchung von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stellt fest, dass er mit einer Fremden verheiratet ist. Er wird zwischen [[Qelayah|Qélāyāh]] und [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] genannt (*Esra* 10:23).
+PəthaḥYāh ist ein Mann aus dem Stamm [[Lewi|Léwī]]. Die Untersuchung von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stellt fest, dass er mit einer Fremden verheiratet ist. Er wird zwischen [[Qelayah|Qélāyāh]] und [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] genannt (*Esra* 10:23).
 
-Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] fastet das Volk und bekennt seine Fehler. Ein [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], auch er ein Mann aus [[Lewi|Léwī]], gehört zu denen, die es aufrufen, aufzustehen und Gott zu segnen (*Nehemia* 9:5). Es kann derselbe Mann sein.
+Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] fastet das Volk und bekennt seine Fehler. Ein [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh]], auch er ein Mann aus [[Lewi|Léwī]], gehört zu denen, die es aufrufen, aufzustehen und Gott zu segnen (*Nehemia* 9:5). Es kann derselbe Mann sein.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī, der zum Segnen aufruft]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, Sohn von Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén der neunzehnten Dienstabteilung]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī, der zum Segnen aufruft]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, Sohn von MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén der neunzehnten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · פְּתַחְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6611 gehört ihnen allen.
+
+Nature : personne

@@ -35,3 +35,5 @@ The two neighboring tribes: [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]]. T
 ## Source
 
 5318 · נֶפְתּוֹחַ
+
+Nature : lieu

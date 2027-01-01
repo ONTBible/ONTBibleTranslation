@@ -13,7 +13,7 @@
 
 ## 人人知道的智者
 
-有四位智者被拿来和 [[Shelomoh|Shəlomoh]]（舍罗摩°）相比，Hémān（亥玛¯恩）是第二位（*列王纪上* 5:11 (4:31)）。名单上挨着他的是 [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（埃撒¯恩）。[[Dawid|Dāwid]]（达¯威德）的时代也有一位歌手叫 [[Heman-le-chanteur|Hémān]]（亥玛¯恩），但那人的父亲叫 [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]（约¯埃勒）。
+有四位智者被拿来和 [[Shelomoh|Shəlomoh]]（舍罗摩°）相比，Hémān（亥玛¯恩）是第二位（*列王纪上* 5:11 (4:31)）。名单上挨着他的是 [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]（埃撒¯恩）。[[Dawid|Dāwid]]（达¯威德）的时代也有一位歌手叫 [[Heman-le-chanteur|Hémān]]（亥玛¯恩），但那人的父亲叫 [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]（约¯埃勒）。
 
 ## 黑夜的诗篇
 
@@ -43,3 +43,5 @@
 — · הֵימָן
 
 叫这个名字的不止一个人；编号 1968 是他们共用的。
+
+Nature : personne

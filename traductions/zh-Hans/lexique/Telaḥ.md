@@ -31,3 +31,5 @@ Tèlaḥ（帖拉合）属于 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支�
 ## Source
 
 8520 · תֶּלַח
+
+Nature : personne

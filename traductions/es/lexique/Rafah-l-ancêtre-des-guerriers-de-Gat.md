@@ -15,7 +15,7 @@
 
 Řāfāh nunca actúa. Solo se habla de los que «*habían nacido de Řāfāh, en [[Gat|Gath]]*» (*2 Samuel* 21:22). Son guerreros de los [[Pelishtim|Pəlishtīm]], y [[Dawid|Dāwid]] los encuentra delante de él al final de sus guerras.
 
-Uno lleva una lanza cuya punta pesa trescientas pesas de bronce. [[Saf|Otro]] cae bajo los golpes de [[Sibbekhay|Sibbəkhay]]. Un tercero, muy alto, tiene seis dedos en cada mano y en cada pie, «*veinticuatro en total*» (*2 Samuel* 21:20). Se burla de [[Yisraʾel|Yisřāʾél]], y un sobrino de [[Dawid|Dāwid]] lo mata.
+Uno lleva una lanza cuya punta pesa trescientas pesas de bronce. [[Saf|Otro]] cae bajo los golpes de [[Sibbekhay|Sibbəkhay]]. Un tercero, muy alto, tiene seis dedos en cada mano y en cada pie, «*veinticuatro en total*» (*2 Samuel* 21:20). Se burla de [[Yisraʾel|YisřāʾÉl]], y un sobrino de [[Dawid|Dāwid]] lo mata.
 
 El relato hace la cuenta: cuatro hombres, todos caídos por la mano de [[Dawid|Dāwid]] y de sus servidores.
 
@@ -47,3 +47,5 @@ Otra persona lo lleva.
 — · רָפָה
 
 Varias personas llevan este nombre; el número 7497 es el de todas ellas.
+
+Nature : personne · peuple

@@ -52,7 +52,7 @@ Bis dahin hatte er sich eins nach dem anderen angesehen. ==Erst dieses kleine Wo
 
 ## Formes
 
-kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz
 
 ## Source
 

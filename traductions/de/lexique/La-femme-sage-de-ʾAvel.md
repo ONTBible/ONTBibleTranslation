@@ -10,7 +10,7 @@ Eine Frau ruft aus der Stadt: „*Hört, hört! Sagt doch zu [[Yoʾav|Yōʾāv]]
 
 Sie prüft zuerst, mit wem sie spricht: „*Bist du [[Yoʾav|Yōʾāv]]?*“ Dann erinnert sie ihn an ein altes Sprichwort. Früher kam man nach [[ʾAvel-Bet-Maʿakhah|ʾĀvél]], um Rat zu holen, und die Sache war geregelt.
 
-Und sie stellt die Frage geradeheraus: „*Du, du willst eine Stadt töten, eine Mutter in [[Yisraʾel|Yisřāʾél]]. Warum willst du verschlingen, was **YHWH** gehört?*“ (*2. Samuel* 20:19).
+Und sie stellt die Frage geradeheraus: „*Du, du willst eine Stadt töten, eine Mutter in [[Yisraʾel|YisřāʾÉl]]. Warum willst du verschlingen, was **YHWH** gehört?*“ (*2. Samuel* 20:19).
 
 ## Ein Kopf für die Stadt
 
@@ -25,3 +25,5 @@ Sie geht zum ganzen Volk mit ihrer *ḥokhmāh*, ihrem Können, das eine Sache z
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

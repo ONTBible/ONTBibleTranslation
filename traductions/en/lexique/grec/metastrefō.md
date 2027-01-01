@@ -11,7 +11,7 @@
 
 A warrior wheels around, to face the enemy or to run. An accusation is turned back against the one who made it. The verb (*metastrefō* / μεταστρέφω) speaks of this about-face, and then of anything that changes completely.
 
-[[Kefaʾ|Kéfāʾ]] says it when he quotes [[Yoʾel|Yōʾél]]: “*the sun* metastrafēsetai *into darkness, and the moon into blood*” (*Acts of the Apostles* 2:20). The Hebrew of this verse (*Joel* 3:4 (2:31)) has the verb *hāfakh* (הָפַךְ), “to overturn”. According to Abbott-Smith, this is the verb for which the Septuagint, the Greek translation of the Hebrew Bible, most often uses *metastrefō*.
+[[Kefaʾ|Kéfāʾ]] says it when he quotes [[Yoʾel|YōʾÉl]]: “*the sun* metastrafēsetai *into darkness, and the moon into blood*” (*Acts of the Apostles* 2:20). The Hebrew of this verse (*Joel* 3:4 (2:31)) has the verb *hāfakh* (הָפַךְ), “to overturn”. According to Abbott-Smith, this is the verb for which the Septuagint, the Greek translation of the Hebrew Bible, most often uses *metastrefō*.
 
 A thing can also be turned toward the bad, until it is false. To the Galatians, [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of people who are troubling them “*and who want to* metastrepsai *the good news of the Anointed One*” (*Galatians* 1:7).
 

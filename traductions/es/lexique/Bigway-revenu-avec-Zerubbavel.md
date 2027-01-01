@@ -19,7 +19,7 @@ Bigway es uno de los hombres que marchan a la cabeza, con [[Zerubbavel|Zəřubb�
 Otras dos personas lo llevan.
 
 - [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway, antepasado de una familia del primer regreso]]
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Otras dos personas lo llevan.
 — · בִּגְוַי
 
 Varias personas llevan este nombre; el número 902 es el de todas ellas.
+
+Nature : personne

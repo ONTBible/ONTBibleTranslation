@@ -10,7 +10,7 @@
 
 Someone whom fear has taken over completely is (*ekfobos* / ἔκφοβος). *Fobos* is fear; *ek* makes it stronger. The word appears only twice, and both times on a mountain.
 
-[[Kefaʾ|Kéfāʾ]] offers to put up three tents, one for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], one for [[Mosheh|Moshèh]], one for [[ʾEliyyahu|ʾÉliyyāhū]]. The story explains at once: “*he did not know what to answer, for they had become* ekfoboi” (*Mark* 9:6).
+[[Kefaʾ|Kéfāʾ]] offers to put up three tents, one for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], one for [[Mosheh|Moshèh]], one for [[ʾEliyyahu|ʾÉliYYāhū]]. The story explains at once: “*he did not know what to answer, for they had become* ekfoboi” (*Mark* 9:6).
 
 The other mountain is the one that not even an animal was allowed to touch. The letter to the Hebrews has [[Mosheh|Moshèh]] say: “*I am* ekfobos *and trembling all over*” (*Hebrews* 12:21). In *Deuteronomy* 9:19, he already says “*I was afraid*”, but it is of the anger of **YHWH**, and he does not speak of trembling. The Septuagint, the Greek translation of the Hebrew Bible, uses this very word there, *ekfobos*.
 

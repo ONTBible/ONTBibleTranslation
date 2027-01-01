@@ -21,7 +21,7 @@ Und ʿĂnāthōth ist gerade der Name seines [[ʿAnatot-fils-de-Bekher|Bruders]]
 
 Das Haus: [[Bekher-fils-de-Binyamin|Bèkhèř]], der Vater.
 
-Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]] und [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]].
+Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]] und [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · עָלֶמֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5964 gehört ihnen allen.
+
+Nature : personne

@@ -19,13 +19,13 @@ The story says what [[Shaʾul-fils-de-Qish|Shāʾūl]] has in mind. He hopes tha
 
 ## Given to another
 
-[[Dawid|Dāwid]] answers that he is too small a person to become the son-in-law of the **mèlèkh**. When the time comes, Méřav is given to [[ʿAdriʾel|ʿAdřīʾél]] (*1 Samuel* 18:19). No one explains why, and we do not know what she thinks of it. It is her sister [[Mikhal|Mīkhal]] whom [[Dawid|Dāwid]] marries.
+[[Dawid|Dāwid]] answers that he is too small a person to become the son-in-law of the **mèlèkh**. When the time comes, Méřav is given to [[ʿAdriʾel|ʿAdřīʾÉl]] (*1 Samuel* 18:19). No one explains why, and we do not know what she thinks of it. It is her sister [[Mikhal|Mīkhal]] whom [[Dawid|Dāwid]] marries.
 
 ## Five sons put to death
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] had put people of [[Givʿon|Givʿōn]] to death. Years later, they demand seven men of his family. [[Dawid|Dāwid]] hands over to them two sons of [[Shaʾul-fils-de-Qish|Shāʾūl]] and five of his grandsons, born to [[ʿAdriʾel|ʿAdřīʾél]] (*2 Samuel* 21:8).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] had put people of [[Givʿon|Givʿōn]] to death. Years later, they demand seven men of his family. [[Dawid|Dāwid]] hands over to them two sons of [[Shaʾul-fils-de-Qish|Shāʾūl]] and five of his grandsons, born to [[ʿAdriʾel|ʿAdřīʾÉl]] (*2 Samuel* 21:8).
 
-The Hebrew says that their mother is [[Mikhal|Mīkhal]]. But [[Mikhal|Mīkhal]] had no child (*2 Samuel* 6:23), and [[ʿAdriʾel|ʿAdřīʾél]] is Méřav's husband. So several translations write “Méřav” here.
+The Hebrew says that their mother is [[Mikhal|Mīkhal]]. But [[Mikhal|Mīkhal]] had no child (*2 Samuel* 6:23), and [[ʿAdriʾel|ʿAdřīʾÉl]] is Méřav's husband. So several translations write “Méřav” here.
 
 ## See also
 
@@ -33,7 +33,7 @@ Parents: [[Shaʾul-fils-de-Qish|Shāʾūl]], the father, and [[ʾAḥinoʿam-fil
 
 Brothers and sisters: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]], [[Malki-Shuaʿ|Malkī-Shūaʿ]], [[Mikhal|Mīkhal]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]], [[ʾArmoni|ʾAřmonī]] and [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]].
 
-**ʾīsh**: [[ʿAdriʾel|ʿAdřīʾél]].
+**ʾīsh**: [[ʿAdriʾel|ʿAdřīʾÉl]].
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Brothers and sisters: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul
 ## Source
 
 4764 · מֵרַב
+
+Nature : personne

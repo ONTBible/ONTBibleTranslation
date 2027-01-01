@@ -33,3 +33,5 @@
 ## Source
 
 3398 · יַרְחָע
+
+Nature : personne

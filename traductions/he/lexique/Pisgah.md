@@ -39,3 +39,5 @@
 ## Source
 
 6449 · פִּסְגָּה
+
+Nature : lieu

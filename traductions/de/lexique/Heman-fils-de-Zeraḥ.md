@@ -15,7 +15,7 @@
 
 Dieser hier ist der dritte der fünf Söhne von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], in der Familie von [[Yehudah|Yəhūdāh]] (*1. Chronik* 2:6). Sein Name ist alles, was man von ihm weiß.
 
-Es gibt auch [[Heman-fils-de-Maḥol|den Weisen]], den [[Shelomoh|Shəlomoh]] an Weisheit übertrifft (*1. Könige* 5:11 (4:31)). Vielleicht ist er es, denn seine Gefährten tragen die Namen seiner Brüder. Und es gibt [[Heman-le-chanteur|den Sänger]] aus der Zeit von [[Dawid|Dāwid]]. Der ist ein anderer Mann: Er stammt von [[Lewi-fils-de-Yaʿaqov|Léwī]] ab, und sein Vater heißt [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] (*1. Chronik* 6:18 (6:33)).
+Es gibt auch [[Heman-fils-de-Maḥol|den Weisen]], den [[Shelomoh|Shəlomoh]] an Weisheit übertrifft (*1. Könige* 5:11 (4:31)). Vielleicht ist er es, denn seine Gefährten tragen die Namen seiner Brüder. Und es gibt [[Heman-le-chanteur|den Sänger]] aus der Zeit von [[Dawid|Dāwid]]. Der ist ein anderer Mann: Er stammt von [[Lewi-fils-de-Yaʿaqov|Léwī]] ab, und sein Vater heißt [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] (*1. Chronik* 6:18 (6:33)).
 
 ## Siehe auch
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · הֵימָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1968 gehört ihnen allen.
+
+Nature : personne

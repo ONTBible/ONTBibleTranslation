@@ -35,3 +35,5 @@ Der Vater: [[Dedan-fils-de-Yoqshan|Dədān]]. Dessen Vater: [[Yoqshan|Yoqshān]]
 ## Source
 
 805 · אַשּׁוּרִם
+
+Nature : peuple

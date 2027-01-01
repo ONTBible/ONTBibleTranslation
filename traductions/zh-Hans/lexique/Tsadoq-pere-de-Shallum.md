@@ -33,7 +33,7 @@
 
 另有七个人也叫这个名字。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Tsadoq-fils-d-Azor|Tsādōq（察¯多¯刻），Azōr（娅佐¯洱）的儿子]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（察¯多¯刻），Baʿănāʾ（巴亚˘纳¯′）的儿子]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq（察¯多¯刻），ʾImméř（以姆梅尔）的儿子]]
@@ -52,3 +52,5 @@
 — · צָדוֹק
 
 叫这个名字的不止一个人；编号 6659 是他们共用的。
+
+Nature : personne

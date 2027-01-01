@@ -1,4 +1,4 @@
-# Zəkhařyāhū, Sohn von Bənāyāh
+# ZəkhařYāhū, Sohn von BənāYāh
 
 ## Aussprache
 
@@ -12,34 +12,34 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“, von *zākhař*, sich erinnern. Yāhū ist eine Kurzform von **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“, von *zākhař*, sich erinnern. Yāhū ist eine Kurzform von **YHWH**.
 
-## Der Vater von Yaḥăzīʾél
+## Der Vater von YaḥăzīʾÉl
 
 [[Moʾav|Mōʾāv]] und [[ʿAmmon|ʿAmmōn]] greifen [[Yehudah|Yəhūdāh]] an. Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] betet vor dem ganzen Volk und schließt so: „*Wir wissen nicht, was wir tun sollen*“ (*2. Chronik* 20:12).
 
-Da beginnt der Sohn von Zəkhařyāhū, [[Yaḥaziʾel|Yaḥăzīʾél]], mitten im **qāhāl**, der zusammengerufenen Versammlung, zu sprechen (*2. Chronik* 20:14). Er sagt ihnen, sie sollen keine Angst haben: „*Dieser Kampf ist nicht eurer, er gehört **ʾĔlohīm***“ (*2. Chronik* 20:15). Von Zəkhařyāhū nennt der Text nur den Namen und die Familie.
+Da beginnt der Sohn von ZəkhařYāhū, [[Yaḥaziʾel|YaḥăzīʾÉl]], mitten im **qāhāl**, der zusammengerufenen Versammlung, zu sprechen (*2. Chronik* 20:14). Er sagt ihnen, sie sollen keine Angst haben: „*Dieser Kampf ist nicht eurer, er gehört **ʾĔlohīm***“ (*2. Chronik* 20:15). Von ZəkhařYāhū nennt der Text nur den Namen und die Familie.
 
 ## Siehe auch
 
-Das Haus: [[Benayah-fils-de-Yeʿiʾel|Bənāyāh]], der Vater.
+Das Haus: [[Benayah-fils-de-Yeʿiʾel|BənāYāh]], der Vater.
 
-Der Sohn: [[Yaḥaziʾel|Yaḥăzīʾél]].
+Der Sohn: [[Yaḥaziʾel|YaḥăzīʾÉl]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū aus dem Stamm Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, zur Zeit von ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, Vorsteher des Tempels unter Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, Nachkomme von ʾĀsāf]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, Sohn von Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, Sohn von Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, Sohn von Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, Sohn von Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, Sohn von Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, Vater von Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū aus dem Stamm Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, zur Zeit von ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, Vorsteher des Tempels unter YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, Nachkomme von ʾĀsāf]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, Sohn von MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, Sohn von YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, Sohn von Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, Sohn von YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, Sohn von Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, Vater von Yiddō]]
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Zehn weitere Personen tragen ihn.
 — · זְכַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

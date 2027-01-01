@@ -12,7 +12,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם）（俄韦德·艾˘多¯姆）。这个名字的意思是“[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的仆人”。[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）在这里可能是一个神的名字。它也是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）邻近一个民族的名字。
+（*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם）（俄韦德·艾˘多¯姆）。这个名字的意思是“[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的仆人”。[[ʾEdom|ʾĔdōm]]（艾˘多¯姆）在这里可能是一个神的名字。它也是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）邻近一个民族的名字。
 
 ## 让人害怕的约柜
 
@@ -28,7 +28,7 @@
 
 ## 里拉琴和门
 
-第二次抬约柜上去的时候，有一个 ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）参加了。他在弹里拉琴的人里（*历代志上* 15:21）。他又和 [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]（耶希伊雅¯°）一起，被列为约柜的守门人（*历代志上* 15:24）。
+第二次抬约柜上去的时候，有一个 ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）参加了。他在弹里拉琴的人里（*历代志上* 15:21）。他又和 [[Yeʿiʾel-portier-et-joueur-de-lyre|YəḥiYYāh]]（耶希伊雅¯°）一起，被列为约柜的守门人（*历代志上* 15:24）。
 
 约柜安放好以后，他留下来侍奉。我们在 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的乐手里看见他（*历代志上* 16:5），又在门口看见他，和六十八个亲族在一起（*历代志上* 16:38）。
 
@@ -50,9 +50,9 @@
 
 家人：父亲 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）。
 
-兄弟：[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（玛特提思雅¯胡¯）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（葛达勒雅¯胡¯）、[[Tseri|Tsəřī]]（策哩¯）、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）和 [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（海˘沙弗雅¯胡¯）。
+兄弟：[[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]]（玛特提思雅¯胡¯）、[[Gedalyahu-fils-de-Yedutun|GədalYāhū]]（葛达勒雅¯胡¯）、[[Tseri|Tsəřī]]（策哩¯）、[[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）和 [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]]（海˘沙弗雅¯胡¯）。
 
-他的孩子：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Sakhar|Sākhāř]]（萨¯桦¯尔）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（讷撒恩埃勒）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（亚姆米¯埃勒）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（易斯萨¯桦¯尔）和 [[Peʿulletay|Pəʿulləthay]]（珀伍勒乐撒伊）。
+他的孩子：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（耶荷¯扎¯瓦¯德）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（约¯阿¯合）、[[Sakhar|Sākhāř]]（萨¯桦¯尔）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（讷撒恩埃勒）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（亚姆米¯埃勒）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（易斯萨¯桦¯尔）和 [[Peʿulletay|Pəʿulləthay]]（珀伍勒乐撒伊）。
 
 ## 我们从哪里知道
 
@@ -62,3 +62,5 @@
 ## Source
 
 5654 · עֹבֵד אֱדוֹם
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## La ciudad de un rey
 
-Antes de que [[Yisraʾel|Yisřāʾél]] tuviera reyes, [[ʾEdom|ʾĔdōm]] ya los tenía. El cuarto de la lista es [[Hadad-fils-de-Bedad|Hădad]], hijo de [[Bedad|Bədad]]. Había derrotado a [[Midyan|Midyān]] «*en el campo de [[Moʾav|Mōʾāv]]. Y el nombre de su ciudad era ʿĂwīth*» (*Génesis* 36:35).
+Antes de que [[Yisraʾel|YisřāʾÉl]] tuviera reyes, [[ʾEdom|ʾĔdōm]] ya los tenía. El cuarto de la lista es [[Hadad-fils-de-Bedad|Hădad]], hijo de [[Bedad|Bədad]]. Había derrotado a [[Midyan|Midyān]] «*en el campo de [[Moʾav|Mōʾāv]]. Y el nombre de su ciudad era ʿĂwīth*» (*Génesis* 36:35).
 
 Cada uno de estos reyes viene de un lugar distinto. El siguiente, [[Samlah|Samlāh]], es de [[Masreqah|Masřéqāh]].
 
@@ -31,3 +31,5 @@ La ciudad estaba probablemente en [[ʾEdom|ʾĔdōm]]. No se sabe dónde.
 ## Source
 
 5762 · עֲוִית
+
+Nature : lieu

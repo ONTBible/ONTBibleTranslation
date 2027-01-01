@@ -28,7 +28,7 @@ Tiqwāh（ティʿㇰワー）は[[Shallum-fils-de-Tiqwah|Shallum]]（シャッ�
 
 ほかに1人がこの名を持っています。
 
-- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh（ティʿㇰワー）、Yaḥzəyāh（ヤʿㇵゼ˘ヤー）の父]]
+- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh（ティʿㇰワー）、YaḥzəYāh（ヤʿㇵゼ˘ヤー）の父]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Tiqwāh（ティʿㇰワー）は[[Shallum-fils-de-Tiqwah|Shallum]]（シャッ�
 — · תִּקְוָה
 
 この名を持つ人は何人もいます。8616番は、その全員に共通の番号です。
+
+Nature : personne

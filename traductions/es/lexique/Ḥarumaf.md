@@ -14,11 +14,11 @@
 
 ## El padre del que construye en su casa
 
-Ḥăřūmaf tiene un hijo, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], que repara la muralla de [[Yerushalayim|Yəřūshālayim]]. Lo hace «*frente a su casa*» (*Nehemías* 3:10). La familia vivía, pues, contra el muro, o muy cerca. El libro no dice si Ḥăřūmaf vivía todavía allí. Su nombre no se encuentra en ningún otro pasaje.
+Ḥăřūmaf tiene un hijo, [[Yedayah-fils-de-Ḥarumaf|YədāYāh]], que repara la muralla de [[Yerushalayim|Yəřūshālayim]]. Lo hace «*frente a su casa*» (*Nehemías* 3:10). La familia vivía, pues, contra el muro, o muy cerca. El libro no dice si Ḥăřūmaf vivía todavía allí. Su nombre no se encuentra en ningún otro pasaje.
 
 ## Ver también
 
-Su hijo: [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
+Su hijo: [[Yedayah-fils-de-Ḥarumaf|YədāYāh]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su hijo: [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
 ## Source
 
 2739 · חֲרוּמַף
+
+Nature : personne

@@ -61,3 +61,5 @@ G4533 · Σαλμών
 G4527 · Σαλά
 
 Varias personas llevan este nombre; el número 8007 es el de todas ellas.
+
+Nature : personne

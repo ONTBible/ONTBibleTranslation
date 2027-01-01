@@ -15,7 +15,7 @@
 
 ʾĔlīʾāv es de la tribu de [[Reʾuven|Řəʾūvén]], el mayor de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su padre es [[Palluʾ|Pallūʾ]], y él es el único hijo que la lista le da (*Números* 26:8).
 
-Él mismo tiene tres hijos: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Números* 26:9).
+Él mismo tiene tres hijos: [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Números* 26:9).
 
 ## El nombre que llevan los rebeldes
 
@@ -29,7 +29,7 @@ En el mismo momento, otro [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], hijo de [[
 
 Su casa: [[Palluʾ|Pallūʾ]], su padre.
 
-Sus hijos: [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] y [[Nemuʾel|Nəmūʾél]].
+Sus hijos: [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] y [[Nemuʾel|NəmūʾÉl]].
 
 ## El mismo nombre
 
@@ -51,3 +51,5 @@ Otras cuatro personas lo llevan.
 — · אֱלִיאָב
 
 Varias personas llevan este nombre; el número 446 es el de todas ellas.
+
+Nature : personne

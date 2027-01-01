@@ -34,3 +34,5 @@
 ## Source
 
 1388 · גִּבְעָא
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — el propio texto da su origen. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], rey de [[Yisřāʾél]], compra una colina a un hombre llamado [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos talentos de plata; construye en ella una ciudad, ==y la llama con el nombre de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], el dueño de la colina== (*1 Reyes* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — el propio texto da su origen. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], rey de [[YisřāʾÉl]], compra una colina a un hombre llamado [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos talentos de plata; construye en ella una ciudad, ==y la llama con el nombre de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], el dueño de la colina== (*1 Reyes* 16:24).
 
 Bajo el nombre del hombre hay una raíz: *shāmař* (שָׁמַר), ==guardar, velar==. *Shoməřōn* es también ==el lugar de guardia, el puesto de vigía==. Las dos cosas no se excluyen — un hombre que se llamaba *guardia* vendió la colina que guarda.
 
@@ -27,7 +27,7 @@ Los **nəvīʾīm** ven en ella la seguridad de un pueblo que no teme nada. ==La
 
 Un asedio la mata de hambre en tiempos de [[ʾĔlīshāʿ]]. Una cabeza de asno se vende allí por ochenta piezas de plata. El **nāvīʾ** anuncia que mañana, ==a la puerta de Shoməřōn==, la flor de harina se venderá a un siclo la medida; y son cuatro hombres afectados de *tsāřaʿath*, sentados afuera ante la puerta, quienes descubren vacío el campamento arameo.
 
-Luego el rey de [[ʾAssur|ʾAshshūř]] sube, asedia la ciudad tres años y la toma. [[Yisraʾel|Yisřāʾél]] es llevado al exilio: el rey Sargón se jacta, en sus inscripciones, de haber deportado de ella a 27 290 habitantes. En su lugar se hace venir a gente de [[Bāvèl]], de [[Kutah|Kūthāh]], de [[Ḥamat|Ḥămāth]] y de otras partes, y se la instala ==en las ciudades de Shoməřōn==. El texto los describe con una frase: temían a **YHWH** — el verbo de la **yiřʾāh** — ==y servían a sus propios **ʾĕlohīm**==. Es allí, y una sola vez en toda la Biblia hebrea, donde aparece la palabra *ha-Shoməřonīm*, ==la gente de Shoməřōn== (*2 Reyes* 17:29).
+Luego el rey de [[ʾAssur|ʾAshshūř]] sube, asedia la ciudad tres años y la toma. [[Yisraʾel|YisřāʾÉl]] es llevado al exilio: el rey Sargón se jacta, en sus inscripciones, de haber deportado de ella a 27 290 habitantes. En su lugar se hace venir a gente de [[Bāvèl]], de [[Kutah|Kūthāh]], de [[Ḥamat|Ḥămāth]] y de otras partes, y se la instala ==en las ciudades de Shoməřōn==. El texto los describe con una frase: temían a **YHWH** — el verbo de la **yiřʾāh** — ==y servían a sus propios **ʾĕlohīm**==. Es allí, y una sola vez en toda la Biblia hebrea, donde aparece la palabra *ha-Shoməřonīm*, ==la gente de Shoməřōn== (*2 Reyes* 17:29).
 
 ## Lo que hacen de ella las Bəsōřōth
 
@@ -47,7 +47,7 @@ En hebreo, se oye en él «guardar». En griego, ya no se oye. Nuestra «Samaria
 
 ## Ver también
 
-Sus reyes: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. El **nāvīʾ** que vive en ella: [[ʾĔlīshāʿ]], a quien viene a buscar allí [[Naʿămān]]. El imperio que la toma: [[ʾAssur|ʾAshshūř]].
+Sus reyes: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. El **nāvīʾ** que vive en ella: [[ʾĔlīshāʿ]], a quien viene a buscar allí [[Naʿămān]]. El imperio que la toma: [[ʾAssur|ʾAshshūř]].
 
 ## Cómo lo sabemos
 
@@ -66,3 +66,5 @@ Shoməřōn
 
 8111 · שֹׁמְרוֹן
 G4540 · Σαμάρεια
+
+Nature : lieu

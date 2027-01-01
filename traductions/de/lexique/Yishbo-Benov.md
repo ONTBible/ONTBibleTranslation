@@ -16,7 +16,7 @@
 
 Der Krieg gegen die [[Pelishtim|Pəlishtīm]] hat wieder begonnen. [[Dawid|Dāwid]] kämpft und wird erschöpft. Yishbō, ein Nachkomme von [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], will ihn erschlagen. Die Spitze seiner Lanze wiegt dreihundert Gewichte Bronze, und er trägt eine neue Waffe (*2. Samuel* 21:16).
 
-[[ʾAvishay|ʾĂvīshay]] kommt dem König zu Hilfe und tötet den Mann. Da lassen die Soldaten [[Dawid|Dāwid]] schwören, nicht mehr mit in den Kampf zu ziehen: „*Du sollst die Lampe von [[Yisraʾel|Yisřāʾél]] nicht auslöschen*“ (*2. Samuel* 21:17).
+[[ʾAvishay|ʾĂvīshay]] kommt dem König zu Hilfe und tötet den Mann. Da lassen die Soldaten [[Dawid|Dāwid]] schwören, nicht mehr mit in den Kampf zu ziehen: „*Du sollst die Lampe von [[Yisraʾel|YisřāʾÉl]] nicht auslöschen*“ (*2. Samuel* 21:17).
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Die Brüder: [[Golyat|Golyath]], [[Saf]] und [[Laḥmi|Laḥmī]].
 ## Source
 
 3430 · יִשְׁבּוֹ בְּנֹב
+
+Nature : personne

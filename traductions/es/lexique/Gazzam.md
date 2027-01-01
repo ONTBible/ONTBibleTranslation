@@ -24,3 +24,5 @@ Los hijos de Gazzām sirven en el templo. Vuelven de [[Bavel|Bāvèl]] con las o
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

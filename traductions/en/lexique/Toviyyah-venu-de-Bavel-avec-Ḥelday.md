@@ -1,4 +1,4 @@
-# Tōviyyāh, who came from Bāvèl with Ḥèlday
+# TōviYYāh, who came from Bāvèl with Ḥèlday
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה). The name means “Yāh is my good”. You can hear in it the word **tōv**, good. *Yāh* is a short form of **YHWH**.
+(*TōviYYāh* / טוֹבִיָּה). The name means “Yāh is my good”. You can hear in it the word **tōv**, good. *Yāh* is a short form of **YHWH**.
 
 ## Gold for a crown
 
-Tōviyyāh is one of the three men from whom [[Zekharyah-le-naviʾ|Zəkhařyāh]] is to receive silver and gold, at the house of [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zechariah* 6:10). They have come from [[Bavel|Bāvèl]]. The temple is still being built.
+TōviYYāh is one of the three men from whom [[Zekharyah-le-naviʾ|ZəkhařYāh]] is to receive silver and gold, at the house of [[Yoʾshiyyah|YoʾshiYYāh]] (*Zechariah* 6:10). They have come from [[Bavel|Bāvèl]]. The temple is still being built.
 
-When the crowns are placed on the head of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], a word goes with them: a man called “Sprout” is going to build the temple of **YHWH** (*Zechariah* 6:12). The crowns will then stay there, and Tōviyyāh is one of those whose name they will keep (*Zechariah* 6:14).
+When the crowns are placed on the head of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], a word goes with them: a man called “Sprout” is going to build the temple of **YHWH** (*Zechariah* 6:12). The crowns will then stay there, and TōviYYāh is one of those whose name they will keep (*Zechariah* 6:14).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh, ancestor of a family of uncertain origin]]
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh, the ʿAmmonī]]
+- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh, ancestor of a family of uncertain origin]]
+- [[Toviyyah-l-ʿAmmoni|TōviYYāh, the ʿAmmonī]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · טוֹבִיָּה
 
 Several people bear this name; the number 2900 belongs to all of them.
+
+Nature : personne

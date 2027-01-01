@@ -36,7 +36,7 @@ Su hijo: [[Gidʿon|Gidʿōn]].
 Otras cinco personas lo llevan.
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh, hijo de ʾAḥʾāv]]
-- [[Yoʾash|Yōʾāsh, hijo de ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, hijo de ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, hijo de Shélāh]]
 - [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh, hijo de Shəmāʿāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, hijo de Yəhōʾāḥāz]]
@@ -52,3 +52,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָשׁ
 
 Varias personas llevan este nombre; el número 3101 es el de todas ellas.
+
+Nature : personne

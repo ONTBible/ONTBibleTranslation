@@ -39,3 +39,5 @@
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] deja la plaza que está delante de la casa de Dios y se retira a una sala. Es la de [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], hijo de ʾÈlyāshīv (*Esdras* 10:6). No se sabe nada más de ese padre.
 
-El gran **kohén** de tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] también se llama [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], y tiene un [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] entre sus descendientes. Muchos piensan que es la misma familia. Sin embargo, el nombre es corriente, y el versículo no da ningún título.
+El gran **kohén** de tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] también se llama [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], y tiene un [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] entre sus descendientes. Muchos piensan que es la misma familia. Sin embargo, el nombre es corriente, y el versículo no da ningún título.
 
 ## Ver también
 
@@ -30,7 +30,7 @@ Otras ocho personas lo llevan.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la segunda familia de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, cantor casado con una extranjera]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, hijo de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén encargado de los almacenes]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén del undécimo turno]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, que construye la puerta de las Ovejas]]
@@ -46,3 +46,5 @@ Otras ocho personas lo llevan.
 — · אֶלְיָשִׁיב
 
 Varias personas llevan este nombre; el número 475 es el de todas ellas.
+
+Nature : personne

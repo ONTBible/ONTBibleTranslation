@@ -31,3 +31,5 @@
 ## Source
 
 3461 · יִשְׁמְרַי
+
+Nature : personne

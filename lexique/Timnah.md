@@ -19,9 +19,9 @@ Timnāh est dans la vallée de [[Soreq|Sořéq]], entre les collines de [[Yehuda
 
 [[Shimshon|Shimshōn]] descend à Timnāh. Il y voit une femme et dit à son père : « *Prends-la-moi, car elle me plaît* » (*Juges* 14:3). En route, près des vignes, un jeune lion rugit devant lui. Il le déchire. Quand il repasse, des abeilles ont fait du miel dans la carcasse (*Juges* 14:5-9).
 
-Il en tire une énigme pour la noce. Les invités font pression sur sa **ʾishshāh** pour avoir la réponse. Il perd, il part furieux, et on donne sa **ʾishshāh** à un autre (*Juges* 14:20).
+Il en tire une énigme pour la noce. Les invités font pression sur sa **ʾishshāh** pour avoir la réponse. Il perd, il part furieux, et on donne sa **ʾishshāh** à [[Le-compagnon-de-noces-de-Shimshon|un autre]] (*Juges* 14:20).
 
-Alors il brûle les champs. Les [[Pelishtim|Pəlishtīm]] demandent qui a fait cela. On répond : « [[Shimshon|Shimshōn]], *le gendre du Timnī* », l'homme de Timnāh. ==Ils brûlent la jeune femme et son père== (*Juges* 15:6).
+Alors il brûle les champs. Les [[Pelishtim|Pəlishtīm]] demandent qui a fait cela. On répond : « [[Shimshon|Shimshōn]], *le gendre du Timnī* », l'homme de Timnāh. ==Ils brûlent la jeune femme et [[Le-pere-de-la-femme-de-Timnah|son père]]== (*Juges* 15:6).
 
 ## La route de Tāmāř
 
@@ -49,3 +49,5 @@ Celle qui y vit : [[La-femme-de-Timnah-epouse-de-Shimshon|la femme de Timnāh]].
 ## Source
 
 8553 · תִּמְנָה
+
+Nature : lieu

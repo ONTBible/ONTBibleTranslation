@@ -57,3 +57,5 @@ Eine weitere Person trägt ihn.
 — · אֲבִימֶלֶךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 40 gehört ihnen allen.
+
+Nature : personne

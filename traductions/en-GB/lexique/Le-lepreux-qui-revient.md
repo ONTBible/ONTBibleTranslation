@@ -25,3 +25,5 @@ The text says neither his name, nor whether he then went to see a **kohén**.
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

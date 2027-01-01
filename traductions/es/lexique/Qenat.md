@@ -33,3 +33,5 @@ El que la toma: [[Novaḥ]]. Los que la recuperan: [[Geshur|Gəshūř]], [[ʾAra
 ## Source
 
 7079 · קְנָת
+
+Nature : lieu

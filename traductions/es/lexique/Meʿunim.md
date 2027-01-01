@@ -17,9 +17,9 @@
 
 Los Məʿūnīm viven al mediodía de [[Kenaʿan|Kənaʿan]], probablemente en tiendas. Se los ve sobre todo cuando los atacan.
 
-En tiempos del **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], unas familias de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] buscan hierba para sus ovejas. Encuentran un valle ancho y tranquilo. Allí hay Məʿūnīm. La gente de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ataca las tiendas del lugar y a los Məʿūnīm que se encuentran allí. Los hacen desaparecer, «*y habitaron en su lugar, porque allí había pastos para sus ovejas*» (*1 Crónicas* 4:41).
+En tiempos del **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], unas familias de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] buscan hierba para sus ovejas. Encuentran un valle ancho y tranquilo. Allí hay Məʿūnīm. La gente de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ataca las tiendas del lugar y a los Məʿūnīm que se encuentran allí. Los hacen desaparecer, «*y habitaron en su lugar, porque allí había pastos para sus ovejas*» (*1 Crónicas* 4:41).
 
-Antes de eso, el **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]] ya había luchado contra ellos, y también contra los [[Pelishtim|Pəlishtīm]] y contra unos árabes (*2 Crónicas* 26:7).
+Antes de eso, el **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]] ya había luchado contra ellos, y también contra los [[Pelishtim|Pəlishtīm]] y contra unos árabes (*2 Crónicas* 26:7).
 
 ## Al servicio del templo
 
@@ -29,7 +29,7 @@ Se ha propuesto que descienden de prisioneros de esas guerras, entregados al tem
 
 ## Ver también
 
-Los que luchan contra ellos: [[ʿUzziyyahu|ʿUzziyyāhū]] y [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. La familia nombrada justo antes de ellos en el regreso: [[ʾAsnah|ʾAsnāh]].
+Los que luchan contra ellos: [[ʿUzziyyahu|ʿUzziYYāhū]] y [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. La familia nombrada justo antes de ellos en el regreso: [[ʾAsnah|ʾAsnāh]].
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Los que luchan contra ellos: [[ʿUzziyyahu|ʿUzziyyāhū]] y [[Shimʿon-fils-de-
 ## Source
 
 4586 · מְעוּנִים
+
+Nature : peuple

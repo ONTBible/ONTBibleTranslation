@@ -38,3 +38,5 @@
 ## Source
 
 704 · אַרְבַּע
+
+Nature : personne

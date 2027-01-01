@@ -30,3 +30,5 @@ Shimʾāh（シㇺアー）は、[[Givʿon|Givʿōn]]（ギヴʿオーン）の�
 ## Source
 
 8039 · שִׁמְאָה
+
+Nature : personne

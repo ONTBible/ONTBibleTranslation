@@ -37,3 +37,5 @@ Die andere Schule: [[Stoikoi]]. Zwei Menschen, die [[Shaʾul-de-Tarsos|Shāʾūl
 ## Source
 
 G1946 · Ἐπικούρειος
+
+Nature : peuple

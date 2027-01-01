@@ -13,13 +13,13 @@
 
 ## 要看管的宝库
 
-Zéthām（载撒¯姆）和兄弟 [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（约¯埃勒）一起做事。两个人都是 [[Lewi|Ləwiyyim]]（乐威伊易姆），属于 [[Gereshon|Géřəshōn]]（盖叻硕¯恩）家族。他们看管 **YHWH** 殿里的宝库（*历代志上* 26:22）。人们献上的东西就收在那里：金子，银子，还有宝石，由 [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]（耶希¯埃勒）收下（*历代志上* 29:8）。在家族名单上，[[Livni-fils-de-Gereshon|Laʿdān]]（拉鄂达¯恩）有三个儿子，Zéthām（载撒¯姆）是第二个（*历代志上* 23:8）。
+Zéthām（载撒¯姆）和兄弟 [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]（约¯埃勒）一起做事。两个人都是 [[Lewi|Ləwiyyim]]（乐威伊易姆），属于 [[Gereshon|Géřəshōn]]（盖叻硕¯恩）家族。他们看管 **YHWH** 殿里的宝库（*历代志上* 26:22）。人们献上的东西就收在那里：金子，银子，还有宝石，由 [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]]（耶希¯埃勒）收下（*历代志上* 29:8）。在家族名单上，[[Livni-fils-de-Gereshon|Laʿdān]]（拉鄂达¯恩）有三个儿子，Zéthām（载撒¯姆）是第二个（*历代志上* 23:8）。
 
 ## 另见
 
 家人：父亲 [[Livni-fils-de-Gereshon|Laʿdān]]（拉鄂达¯恩）。Laʿdān（拉鄂达¯恩）也许是 [[Livni-fils-de-Gereshon|Livnī]]（利弗尼¯）的另一个名字。
 
-兄弟：[[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]（耶希¯埃勒）和 [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（约¯埃勒）。
+兄弟：[[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]]（耶希¯埃勒）和 [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]（约¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@ Zéthām（载撒¯姆）和兄弟 [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾ
 ## Source
 
 2241 · זֵתָם
+
+Nature : personne

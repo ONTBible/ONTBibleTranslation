@@ -22,7 +22,7 @@ Unos hijos de Bigway siguen en [[Bavel|Bāvèl]] cuando [[ʿEzraʾ-fils-de-Seray
 
 Otras dos personas lo llevan.
 
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, jefe del pueblo bajo NəḥèmYāh]]
 - [[Bigway-revenu-avec-Zerubbavel|Bigway, que volvió con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · בִּגְוַי
 
 Varias personas llevan este nombre; el número 902 es el de todas ellas.
+
+Nature : personne

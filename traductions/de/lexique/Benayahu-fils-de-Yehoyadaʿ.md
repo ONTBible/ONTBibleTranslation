@@ -1,4 +1,4 @@
-# Bənāyāhū, Sohn von Yəhōyādāʿ
+# BənāYāhū, Sohn von Yəhōyādāʿ
 
 ## Aussprache
 
@@ -10,39 +10,39 @@
 
 ## Der **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ). Der Name bedeutet „**YHWH** hat gebaut“. Er endet auf *Yāhū*, eine Kurzform von **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ). Der Name bedeutet „**YHWH** hat gebaut“. Er endet auf *Yāhū*, eine Kurzform von **YHWH**.
 
 ## Ein Löwe, an einem Schneetag
 
-Bənāyāhū, Sohn von [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], kommt aus [[Qavtseʾel|Qavtsəʾél]], einer Stadt im Süden von [[Yehudah|Yəhūdāh]]. Der Text erzählt drei seiner Heldentaten.
+BənāYāhū, Sohn von [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], kommt aus [[Qavtseʾel|QavtsəʾÉl]], einer Stadt im Süden von [[Yehudah|Yəhūdāh]]. Der Text erzählt drei seiner Heldentaten.
 
-Er hat die beiden ʾĂřiʾél von [[Moʾav|Mōʾāv]] erschlagen; man weiß nicht genau, was dieses Wort bezeichnet. An einem Schneetag ist er in eine Zisterne hinabgestiegen und hat dort einen Löwen getötet (*2. Samuel* 23:20).
+Er hat die beiden ʾĂřiʾÉl von [[Moʾav|Mōʾāv]] erschlagen; man weiß nicht genau, was dieses Wort bezeichnet. An einem Schneetag ist er in eine Zisterne hinabgestiegen und hat dort einen Löwen getötet (*2. Samuel* 23:20).
 
-Er hat sich auch einem Mann aus [[Mitsrayim|Mitsřayim]] gestellt, einem Riesen von fünf Ellen, mehr als zwei Metern, mit einem gewaltigen Speer bewaffnet (*1. Chronik* 11:23). Bənāyāhū hatte nur einen Stock. ==Er hat ihm den Speer aus den Händen gerissen und ihn damit getötet.==
+Er hat sich auch einem Mann aus [[Mitsrayim|Mitsřayim]] gestellt, einem Riesen von fünf Ellen, mehr als zwei Metern, mit einem gewaltigen Speer bewaffnet (*1. Chronik* 11:23). BənāYāhū hatte nur einen Stock. ==Er hat ihm den Speer aus den Händen gerissen und ihn damit getötet.==
 
 ## Der Befehlshaber der Leibwache
 
-[[Dawid|Dāwid]] hat dreißig **gibbōřīm** um sich, Elitekämpfer, und drei andere, die über allen stehen. Bənāyāhū wird mehr geehrt als die dreißig, ohne den dreien gleichzukommen. [[Dawid|Dāwid]] stellt ihn an die Spitze seiner Leibwache (*2. Samuel* 23:23).
+[[Dawid|Dāwid]] hat dreißig **gibbōřīm** um sich, Elitekämpfer, und drei andere, die über allen stehen. BənāYāhū wird mehr geehrt als die dreißig, ohne den dreien gleichzukommen. [[Dawid|Dāwid]] stellt ihn an die Spitze seiner Leibwache (*2. Samuel* 23:23).
 
 Er befehligt die [[Kereti|Kəřéthī]] und die [[Peleti|Pəléthī]], Soldaten, die dem **mèlèkh** persönlich zugeordnet sind (*2. Samuel* 20:23). Eine andere Liste gibt ihm auch die Truppe des dritten Monats: vierundzwanzigtausend Mann, um die sich sein Sohn [[ʿAmmizavad|ʿAmmīzāvād]] mit ihm kümmert (*1. Chronik* 27:5-6).
 
 ## „ʾĀmén“
 
-[[Dawid|Dāwid]] wird alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniyyāhū]] ruft sich zum **mèlèkh** aus, ohne ihm etwas zu sagen. Bənāyāhū folgt ihm nicht (*1. Könige* 1:8).
+[[Dawid|Dāwid]] wird alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniYYāhū]] ruft sich zum **mèlèkh** aus, ohne ihm etwas zu sagen. BənāYāhū folgt ihm nicht (*1. Könige* 1:8).
 
-[[Dawid|Dāwid]] wählt [[Shelomoh|Shəlomoh]] und gibt seine Befehle. Bənāyāhū antwortet als Erster: „*ʾĀmén! So spreche **YHWH**, der **ʾĔlohīm** meines Herrn, des **mèlèkh***“ (*1. Könige* 1:36). Dann begleitet er [[Shelomoh|Shəlomoh]] mit seinen Männern bis zur Quelle [[Giḥon-source-de-Yerushalayim|Giḥōn]].
+[[Dawid|Dāwid]] wählt [[Shelomoh|Shəlomoh]] und gibt seine Befehle. BənāYāhū antwortet als Erster: „*ʾĀmén! So spreche **YHWH**, der **ʾĔlohīm** meines Herrn, des **mèlèkh***“ (*1. Könige* 1:36). Dann begleitet er [[Shelomoh|Shəlomoh]] mit seinen Männern bis zur Quelle [[Giḥon-source-de-Yerushalayim|Giḥōn]].
 
 ## Der Mann, der ausführt
 
-Als [[Shelomoh|Shəlomoh]] **mèlèkh** geworden ist, entledigt er sich derer, die er fürchtet. Jedes Mal schickt er Bənāyāhū. [[ʾAdoniyyah|ʾĂdoniyyāhū]] stirbt als Erster (*1. Könige* 2:25).
+Als [[Shelomoh|Shəlomoh]] **mèlèkh** geworden ist, entledigt er sich derer, die er fürchtet. Jedes Mal schickt er BənāYāhū. [[ʾAdoniyyah|ʾĂdoniYYāhū]] stirbt als Erster (*1. Könige* 2:25).
 
-Dann ist [[Yoʾav|Yōʾāv]] an der Reihe, der alte Befehlshaber des Heeres. Er hat sich in das Zelt von **YHWH** geflüchtet und hält den Altar fest. Bənāyāhū sagt ihm, er soll herauskommen. [[Yoʾav|Yōʾāv]] weigert sich: „*Nein, hier werde ich sterben*“ (*1. Könige* 2:30). Bənāyāhū schlägt nicht zu. Er geht zurück und fragt, was er tun soll. Der Befehl wird bestätigt, und er gehorcht.
+Dann ist [[Yoʾav|Yōʾāv]] an der Reihe, der alte Befehlshaber des Heeres. Er hat sich in das Zelt von **YHWH** geflüchtet und hält den Altar fest. BənāYāhū sagt ihm, er soll herauskommen. [[Yoʾav|Yōʾāv]] weigert sich: „*Nein, hier werde ich sterben*“ (*1. Könige* 2:30). BənāYāhū schlägt nicht zu. Er geht zurück und fragt, was er tun soll. Der Befehl wird bestätigt, und er gehorcht.
 
 Drei Jahre später tötet er noch [[Shimʿi-fils-de-Geraʾ|Shimʿī]], einen Mann, der [[Dawid|Dāwid]] verflucht hatte (*1. Könige* 2:46).
 
 ## An der Stelle von Yōʾāv
 
-[[Shelomoh|Shəlomoh]] vertraut ihm das ganze Heer an, genau das Amt des Mannes, den er gerade getötet hat (*1. Könige* 2:35). Bənāyāhū wird mit diesem Amt noch einmal in der Liste der **sāřīm** von [[Shelomoh|Shəlomoh]] genannt, seiner Verantwortlichen (*1. Könige* 4:4). Die Bibel erzählt nicht von seinem Tod.
+[[Shelomoh|Shəlomoh]] vertraut ihm das ganze Heer an, genau das Amt des Mannes, den er gerade getötet hat (*1. Könige* 2:35). BənāYāhū wird mit diesem Amt noch einmal in der Liste der **sāřīm** von [[Shelomoh|Shəlomoh]] genannt, seiner Verantwortlichen (*1. Könige* 4:4). Die Bibel erzählt nicht von seinem Tod.
 
 ## Siehe auch
 
@@ -54,10 +54,10 @@ Der Sohn: [[ʿAmmizavad|ʿAmmīzāvād]].
 
 Vier weitere Personen tragen ihn.
 
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, Musiker vor der Lade]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, Vater von Pəlatyāhū]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, Vater des Ratgebers Yəhōyādāʿ]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū, Aufseher unter Ḥizqiyyāhū]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, Musiker vor der Lade]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, Vater von PəlatYāhū]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, Vater des Ratgebers Yəhōyādāʿ]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|BənāYāhū, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -71,3 +71,5 @@ Vier weitere Personen tragen ihn.
 — · בְּנָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1141 gehört ihnen allen.
+
+Nature : personne

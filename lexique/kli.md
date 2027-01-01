@@ -8,7 +8,7 @@
 
 ## Le potier et l'objet manqué
 
-Entre chez un potier. [[Yirmeyahu|Yiřməyāhū]] y est descendu, et il regarde les deux pierres tourner.
+Entre chez [[Le-potier-chez-qui-descend-Yirmeyahu|un potier]]. [[Yirmeyahu|YiřməYāhū]] y est descendu, et il regarde les deux pierres tourner.
 
 > « *Et le* **kəlī** *qu'il faisait avec l'argile fut gâté dans la main du potier. Et il recommença, et il en fit un autre* **kəlī**, *comme il était droit aux yeux du potier de le faire.* » (Jérémie 18:4)
 
@@ -55,6 +55,10 @@ Aucun verset n'emploie le mot **kəlī** pour dire où la **Řūaḥ** de **YHWH
 ## Voir aussi
 
 **kālāh**, dont on l'a souvent rapproché. **qodèsh**, l'état de ce qui est mis à part. **ʿōlām**, ce qui échappe au regard. **ḥokhmāh**, le savoir-faire de l'artisan.
+
+## Le pluriel
+
+Au pluriel : **kélīm**.
 
 ## D'où nous le savons
 

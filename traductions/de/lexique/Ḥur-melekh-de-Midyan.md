@@ -14,7 +14,7 @@ Das *ū* spricht man ==wie ein langes „u“==, wie in „gut“: *ḥūř*.
 
 ## Nach Pəʿōř
 
-Die Erzählung beginnt anderswo. In [[Peʿor|Pəʿōř]] haben sich Söhne von [[Yisraʾel|Yisřāʾél]] an den [[Baʿal]] des Ortes gehängt, mit den Frauen von [[Moʾav|Mōʾāv]] und von [[Midyan|Midyān]] (*Numeri* 25). Was das kostet, kommt in *Numeri* 31. **YHWH** sagt zu [[Moshèh]], er solle ==die Rache der Söhne von [[Yisraʾel|Yisřāʾél]] an den [[Midyan|Midyānīm]]== vollziehen, und das wird seine letzte Tat sein: „*danach wirst du zu deinem Volk gesammelt werden*“ (31:2).
+Die Erzählung beginnt anderswo. In [[Peʿor|Pəʿōř]] haben sich Söhne von [[Yisraʾel|YisřāʾÉl]] an den [[Baʿal]] des Ortes gehängt, mit den Frauen von [[Moʾav|Mōʾāv]] und von [[Midyan|Midyān]] (*Numeri* 25). Was das kostet, kommt in *Numeri* 31. **YHWH** sagt zu [[Moshèh]], er solle ==die Rache der Söhne von [[Yisraʾel|YisřāʾÉl]] an den [[Midyan|Midyānīm]]== vollziehen, und das wird seine letzte Tat sein: „*danach wirst du zu deinem Volk gesammelt werden*“ (31:2).
 
 Tausend Männer pro Stamm ziehen los, und mit ihnen [[Pinḥas|Pīnəḥās]], Sohn von [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], dem **kohén**, ==die Geräte des **qodèsh** und die Trompeten in der Hand== (31:6). Sie töten alles, was männlich ist.
 
@@ -42,7 +42,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Ḥur-de-Yehudah|Ḥūř von Yəhūdāh]]
 - [[Ḥur-pere-de-l-intendant|Ḥūř, Vater des Verwalters]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, Vater von Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, Vater von ŘəfāYāh]]
 
 ## Woher wir das wissen
 
@@ -55,3 +55,5 @@ Drei weitere Personen tragen ihn.
 — · חוּר
 
 Im hebräischen Text trägt dieser Name die Nummer 2354, dieselbe wie bei Ḥūř von Yəhūdāh.
+
+Nature : personne

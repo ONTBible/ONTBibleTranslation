@@ -12,7 +12,7 @@
 
 (*Ḥātsōř* / חָצוֹר) — von *ḥātséř* (*ḥātséř* / חָצֵר), ==das Gehege==, der von einem Zaun umgebene Raum: der Hof eines Hauses, der Vorhof des Zeltes oder der Weiler ohne Mauer. *Ḥātsōř*: ==der umfriedete Ort==.
 
-Der Name ist häufig, und der Text gibt ihn ==mehreren Orten==: Dörfern in [[Yehudah|Yəhūdāh]] und in [[Binyāmin]] und, bei [[Yirmeyahu|Yiřməyāhū]], „Königreichen von Ḥātsōř“ tief in der Wüste, bei den Söhnen von [[Qedar|Qédāř]]. Der bekannteste ist ==die große Stadt des Nordens==, und ihr folgen wir hier.
+Der Name ist häufig, und der Text gibt ihn ==mehreren Orten==: Dörfern in [[Yehudah|Yəhūdāh]] und in [[Binyāmin]] und, bei [[Yirmeyahu|YiřməYāhū]], „Königreichen von Ḥātsōř“ tief in der Wüste, bei den Söhnen von [[Qedar|Qédāř]]. Der bekannteste ist ==die große Stadt des Nordens==, und ihr folgen wir hier.
 
 ## Der Ort
 
@@ -20,11 +20,11 @@ Eine für ihre Zeit riesige Stadt, im Norden des Landes, oberhalb des Tals des [
 
 ## Was das Korpus daraus macht
 
-Ihr **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], sammelt gegen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] alle Könige des Nordens. Sie werden geschlagen. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kehrt um, nimmt die Stadt ein, erschlägt ihren König mit dem Schwert — und ==er brennt sie nieder==. Der Text betont dieses Detail, und es ist einmalig: All die anderen Städte, die auf ihren Hügeln standen, brannte [[Yisřāʾél]] nicht nieder — ==nur Ḥātsōř brannte [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] nieder== (11:13).
+Ihr **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], sammelt gegen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] alle Könige des Nordens. Sie werden geschlagen. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kehrt um, nimmt die Stadt ein, erschlägt ihren König mit dem Schwert — und ==er brennt sie nieder==. Der Text betont dieses Detail, und es ist einmalig: All die anderen Städte, die auf ihren Hügeln standen, brannte [[YisřāʾÉl]] nicht nieder — ==nur Ḥātsōř brannte [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] nieder== (11:13).
 
 ### Der zweite Yāvīn
 
-Dann, später, lässt das Buch *Shofətīm* ==einen [[Yavin-maître-de-Siseraʾ|Yāvīn]], König von [[Kenaʿan|Kənaʿan]], der in Ḥātsōř regiert==, wieder auftreten. Sein Heerführer heißt [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]; seine neunhundert eisernen Wagen unterdrücken [[Yisřāʾél]] zwanzig Jahre lang. Gegen ihn steht [[Devorah|Dəvōřāh]] auf. Derselbe **shém** eines Königs, dieselbe Stadt, nachdem sie niedergebrannt wurde. ==Der Text erklärt es nicht==: ein Dynastiename, eine wieder aufgebaute Stadt, zwei Erzählungen einer einzigen Erinnerung — diese Lesarten gibt es, und die ONT legt sich nicht fest.
+Dann, später, lässt das Buch *Shofətīm* ==einen [[Yavin-maître-de-Siseraʾ|Yāvīn]], König von [[Kenaʿan|Kənaʿan]], der in Ḥātsōř regiert==, wieder auftreten. Sein Heerführer heißt [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]; seine neunhundert eisernen Wagen unterdrücken [[YisřāʾÉl]] zwanzig Jahre lang. Gegen ihn steht [[Devorah|Dəvōřāh]] auf. Derselbe **shém** eines Königs, dieselbe Stadt, nachdem sie niedergebrannt wurde. ==Der Text erklärt es nicht==: ein Dynastiename, eine wieder aufgebaute Stadt, zwei Erzählungen einer einzigen Erinnerung — diese Lesarten gibt es, und die ONT legt sich nicht fest.
 
 ### Was folgt
 
@@ -49,3 +49,5 @@ Der, der sie einnimmt und niederbrennt: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 ## Source
 
 2674 · חָצוֹר
+
+Nature : lieu

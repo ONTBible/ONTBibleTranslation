@@ -19,7 +19,7 @@ Para situar a una mujer, el texto dice de ella que es «*hermana de Naḥam*» (
 
 ## Ver también
 
-Su hermana: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Su hermana: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su hermana: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

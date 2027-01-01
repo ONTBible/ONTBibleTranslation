@@ -24,7 +24,7 @@ Hier berührt die Erzählung einen Boden, den ihre Leser kannten. Der erste Flus
 
 ## Die Vision am Wasser
 
-Der Name kommt nur noch ==ein einziges Mal== vor, viel später. [[Daniyyeʾl|Dāniyyéʾl]] ist fern von seinem Land, im Reich der Perser. Seit drei Wochen trauert er, ohne Fleisch und ohne Wein.
+Der Name kommt nur noch ==ein einziges Mal== vor, viel später. [[Daniyyeʾl|DāniyyÉʾl]] ist fern von seinem Land, im Reich der Perser. Seit drei Wochen trauert er, ohne Fleisch und ohne Wein.
 
 > „*Ich war am Ufer des großen Flusses, das ist der Ḥiddèqèl. Ich hob die Augen und sah: ein **ʾīsh**, in Leinen gekleidet.*“ (*Daniel* 10:4-5)
 
@@ -46,3 +46,5 @@ Das Land, aus dem sie kommen: [[ʿÉdèn]].
 ## Source
 
 2313 · חִדֶּקֶל
+
+Nature : lieu

@@ -14,7 +14,7 @@ The dead man sits up and begins to speak. We do not know what he says.
 
 ## Given back to his mother
 
-“*And he gave him to his mother*” (*Luke* 7:15). Centuries earlier, the **nāvīʾ** [[ʾEliyyahu|ʾÉliyyāhū]] had brought a widow's son back to life, at [[Tsarefat|Tsāřəfath]]. The book of Kings then says the same thing: “*he gave him to his mother*” (*1 Kings* 17:23).
+“*And he gave him to his mother*” (*Luke* 7:15). Centuries earlier, the **nāvīʾ** [[ʾEliyyahu|ʾÉliYYāhū]] had brought a widow's son back to life, at [[Tsarefat|Tsāřəfath]]. The book of Kings then says the same thing: “*he gave him to his mother*” (*1 Kings* 17:23).
 
 The people are afraid. They say that a great **nāvīʾ**, a man who carries the word of **YHWH**, has risen among them (*Luke* 7:16). The mother herself says nothing in this story. We do not know what became of her and her son.
 
@@ -25,3 +25,5 @@ The people are afraid. They say that a great **nāvīʾ**, a man who carries the
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

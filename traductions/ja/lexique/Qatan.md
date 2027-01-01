@@ -29,3 +29,5 @@
 ## Source
 
 6997 · קָטָן
+
+Nature : personne

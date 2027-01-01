@@ -29,7 +29,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht 
 
 ### Sich sehen lassen
 
-Im Passiv sagt man *ōfthē* von dem, der erscheint: Er „wurde gesehen“ oder „ließ sich sehen“. Ein **malʾākh** des Herrn, der neben dem Altar steht, *ōfthē* dem [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Lukas* 1:11). „*Der* **ʾĔlohīm** *der* **kāvōd** ōfthē *unserem Vater* [[ʾAvraham|ʾAvřāhām]]“, sagt [[Stefanos]] (*Apostelgeschichte* 7:2).
+Im Passiv sagt man *ōfthē* von dem, der erscheint: Er „wurde gesehen“ oder „ließ sich sehen“. Ein **malʾākh** des Herrn, der neben dem Altar steht, *ōfthē* dem [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Lukas* 1:11). „*Der* **ʾĔlohīm** *der* **kāvōd** ōfthē *unserem Vater* [[ʾAvraham|ʾAvřāhām]]“, sagt [[Stefanos]] (*Apostelgeschichte* 7:2).
 
 Das Hebräische macht es genauso: In *Genesis* 12:7 heißt es von **YHWH** *wa-yéřāʾ*, als er sich [[ʾAvraham|ʾAvřām]] zeigt. Es ist dasselbe Verb *řāʾāh*, nun aus der Sicht dessen, der sich zeigt.
 

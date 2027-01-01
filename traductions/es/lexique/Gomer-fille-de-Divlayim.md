@@ -22,7 +22,7 @@ Su casa: [[Divlayim]], su padre.
 
 Su **ʾīsh**: [[Hosheaʿ|Hōshéaʿ]].
 
-Sus hijos: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] y [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
+Sus hijos: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] y [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · גֹּמֶר
 
 Varias personas llevan este nombre; el número 1586 es el de todas ellas.
+
+Nature : personne

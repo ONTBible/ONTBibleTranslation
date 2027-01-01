@@ -15,7 +15,7 @@
 
 [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], rey de [[ʾAram|ʾĂřām]], acaba de ser derrotado en la montaña. Sus consejeros tienen una explicación: aquel a quien sirven sus enemigos es «*un **ʾĕlohīm** de montañas*», un dios que solo es fuerte allá arriba (*1 Reyes* 20:23). Bastará con pelear en terreno llano.
 
-Al año siguiente, sube, pues, a ʾĂféq. Enfrente, los hijos de [[Yisraʾel|Yisřāʾél]] acampan «*como dos pequeños rebaños de cabras*», y [[ʾAram|ʾĂřām]] llena el país (*1 Reyes* 20:27). Los dos campamentos quedan siete días frente a frente. Al séptimo empieza la batalla, y [[ʾAram|ʾĂřām]] la pierde (*1 Reyes* 20:29).
+Al año siguiente, sube, pues, a ʾĂféq. Enfrente, los hijos de [[Yisraʾel|YisřāʾÉl]] acampan «*como dos pequeños rebaños de cabras*», y [[ʾAram|ʾĂřām]] llena el país (*1 Reyes* 20:27). Los dos campamentos quedan siete días frente a frente. Al séptimo empieza la batalla, y [[ʾAram|ʾĂřām]] la pierde (*1 Reyes* 20:29).
 
 Los que quedan huyen a la ciudad. La muralla cae sobre veintisiete mil hombres. [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] se esconde de cuarto en cuarto (*1 Reyes* 20:30). Acaba por suplicarle al rey [[ʾAḥʾav|ʾAḥʾāv]] que le deje la vida, y él se la deja (*1 Reyes* 20:32-34).
 
@@ -40,3 +40,5 @@ Los dos reyes: [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] y [[ʾAḥʾav|ʾAḥ
 ## Source
 
 663 · אֲפֵק
+
+Nature : lieu

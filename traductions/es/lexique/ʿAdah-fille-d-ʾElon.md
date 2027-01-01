@@ -21,7 +21,7 @@ Otro pasaje cuenta este matrimonio: [[ʿEsaw|ʿÉsāw]] tiene cuarenta años, y 
 
 Le da a [[ʿEsaw|ʿÉsāw]] su primer hijo, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Génesis* 36:4). Por él, su familia llega a ser la más numerosa. Cuando la lista llega a los jefes del país de [[ʾEdom|ʾĔdōm]], cuenta siete de este lado, y termina con estas palabras: «*estos son los hijos de ʿĀdāh*» (*Génesis* 36:16).
 
-Entre sus nietos está [[ʿAmaleq|ʿĂmāléq]]. Su nombre será el de un pueblo que atacará a [[Yisraʾel|Yisřāʾél]] en el desierto (*Éxodo* 17:8).
+Entre sus nietos está [[ʿAmaleq|ʿĂmāléq]]. Su nombre será el de un pueblo que atacará a [[Yisraʾel|YisřāʾÉl]] en el desierto (*Éxodo* 17:8).
 
 ## Ver también
 
@@ -49,3 +49,5 @@ Otra persona lo lleva.
 — · עָדָה
 
 Varias personas llevan este nombre; el número 5711 es el de todas ellas.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 «Terminar un trabajo», «terminar un juramento», «terminar el día»: (*teleutaō* / τελευτάω) es, ante todo, acabar. Así decían los griegos «terminar la vida». Después dejaron caer la palabra «vida», y «terminar» a secas pasó a significar «morir». El español hace algo parecido con «se apagó» o «se acerca su fin».
 
-Un padre viene a buscar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Mi hija, ahora mismo,* eteleutēsen» (*Mateo* 9:18). [[Kefaʾ|Kéfāʾ]] dice de [[Dawid|Dāwid]] que «eteleutēsen *y fue sepultado*», y que su tumba sigue ahí (*Hechos de los Apóstoles* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]], «teleutōn», recuerda la salida de los hijos de [[Yisraʾel|Yisřāʾél]] y da órdenes sobre sus huesos (*Hebreos* 11:22).
+Un padre viene a buscar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Mi hija, ahora mismo,* eteleutēsen» (*Mateo* 9:18). [[Kefaʾ|Kéfāʾ]] dice de [[Dawid|Dāwid]] que «eteleutēsen *y fue sepultado*», y que su tumba sigue ahí (*Hechos de los Apóstoles* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]], «teleutōn», recuerda la salida de los hijos de [[Yisraʾel|YisřāʾÉl]] y da órdenes sobre sus huesos (*Hebreos* 11:22).
 
 ### El hebreo dice «morir»
 

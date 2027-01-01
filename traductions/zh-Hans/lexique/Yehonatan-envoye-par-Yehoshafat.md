@@ -22,10 +22,10 @@ Yəhōnāthān（耶荷¯纳¯撒¯恩）是 [[Lewi|Léwī]]（莱威¯）支派
 另有六个人也叫这个名字。
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān（约¯纳¯撒¯恩），ʾÈvyāthāř（艾弗雅¯撒¯尔）的儿子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Shəmaʿyāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|ShəmaʿYāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（耶荷¯纳¯撒¯恩），Géřəshom（盖叻硕姆）的儿子]]
 - [[Yehonatan|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shāʾūl（沙¯乌¯勒）的儿子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的儿子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（耶荷¯纳¯撒¯恩），文士]]
 
 ## 我们从哪里知道
@@ -39,3 +39,5 @@ Yəhōnāthān（耶荷¯纳¯撒¯恩）是 [[Lewi|Léwī]]（莱威¯）支派
 — · יְהוֹנָתָן
 
 叫这个名字的不止一个人；编号 3083 是他们共用的。
+
+Nature : personne

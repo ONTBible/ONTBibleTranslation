@@ -31,7 +31,7 @@ Shèmaʿ（榭玛鄂）是 [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ（榭玛鄂），在 ʾAyyālōn（阿伊雅¯罗¯恩）的首领]]
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ（榭玛鄂），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），Yōʾél（约¯埃勒）的儿子]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），YōʾÉl（约¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Shèmaʿ（榭玛鄂）是 [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰
 — · שֶׁמַע
 
 叫这个名字的不止一个人；编号 8087 是他们共用的。
+
+Nature : personne

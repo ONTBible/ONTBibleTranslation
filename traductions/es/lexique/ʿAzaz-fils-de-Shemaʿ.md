@@ -14,7 +14,7 @@
 
 ʿĀzāz es de la tribu de [[Reʾuven|Řəʾūvén]]. Su hijo [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] habita un gran territorio, al oriente del mar de la Sal, «*en [[ʿAroʿer|ʿĂřoʿéř]], y hasta [[Nevo|Nəvō]] y [[Baʿal-Meʿon|Baʿal Məʿōn]]*» (*1 Crónicas* 5:8).
 
-¿Tenía ya ʿĀzāz esas tierras? El texto solo habla de su hijo. Luego remonta dos generaciones: ʿĀzāz es hijo de [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], hijo de [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. Es el único que lleva este nombre en la Biblia.
+¿Tenía ya ʿĀzāz esas tierras? El texto solo habla de su hijo. Luego remonta dos generaciones: ʿĀzāz es hijo de [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], hijo de [[Yoʾel-pere-de-Shemaʿ|YōʾÉl]]. Es el único que lleva este nombre en la Biblia.
 
 ## Ver también
 
@@ -31,3 +31,5 @@ Su hijo: [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]].
 ## Source
 
 5811 · עָזָז
+
+Nature : personne

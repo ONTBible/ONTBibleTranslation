@@ -1,4 +1,4 @@
-# Shəmaʿyāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子
+# ShəmaʿYāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子
 
 ## 発音
 
@@ -11,48 +11,48 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）は「Yāhは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。*Yāh*は**YHWH**の短い形です。
+(*ShəmaʿYāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）は「Yāhは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。*Yāh*は**YHWH**の短い形です。
 
 ## 最初に生まれた子
 
-Shəmaʿyāh（シェ˘マʿァヤー）は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の八人の息子の長子です（*歴代誌上* 26:4）。一族は、**YHWH**の家の門と倉を守る務めを負っています。[[Dawid|Dāwid]]（ダーウィㇳ゙）がこの奉仕を整えた時代、門番の一族の中で飛びぬけて人数が多く、六十二人です。ほかの二つは、十八人と十三人です。
+ShəmaʿYāh（シェ˘マʿァヤー）は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の八人の息子の長子です（*歴代誌上* 26:4）。一族は、**YHWH**の家の門と倉を守る務めを負っています。[[Dawid|Dāwid]]（ダーウィㇳ゙）がこの奉仕を整えた時代、門番の一族の中で飛びぬけて人数が多く、六十二人です。ほかの二つは、十八人と十三人です。
 
 ## 人を率いる息子たち
 
-彼の弟たちについては、名と順番しか分かりません。彼については、もう一つ分かることがあります。彼には息子たちがいて、父の家を率いています。「*彼らは力ある**gibbōřīm**（ギッボーリーㇺ）だから*」、強く有能な男たちだからです（*歴代誌上* 26:6）。次の節はその名を記しています。[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|Řəfāʾél]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）、それから[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）と[[Semakhyahu|Səmakhyāhū]]（セ˘マッㇵヤーフー）です（*歴代誌上* 26:7）。==こうして、同じ家族の三世代が、門のところで一緒に数えられています。==祖父の[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）は南の側に当たりました。その息子たちは倉を受け持ちます（*歴代誌上* 26:15）。
+彼の弟たちについては、名と順番しか分かりません。彼については、もう一つ分かることがあります。彼には息子たちがいて、父の家を率いています。「*彼らは力ある**gibbōřīm**（ギッボーリーㇺ）だから*」、強く有能な男たちだからです（*歴代誌上* 26:6）。次の節はその名を記しています。[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|ŘəfāʾÉl]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）、それから[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）と[[Semakhyahu|SəmakhYāhū]]（セ˘マッㇵヤーフー）です（*歴代誌上* 26:7）。==こうして、同じ家族の三世代が、門のところで一緒に数えられています。==祖父の[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）は南の側に当たりました。その息子たちは倉を受け持ちます（*歴代誌上* 26:15）。
 
 ## あわせて読む
 
 家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
+兄弟：[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
-子ども：[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|Řəfāʾél]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）、[[Semakhyahu|Səmakhyāhū]]（セ˘マッㇵヤーフー）。
+子ども：[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|ŘəfāʾÉl]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）、[[Semakhyahu|SəmakhYāhū]]（セ˘マッㇵヤーフー）。
 
 ## 同じ名の人
 
 ほかに20人がこの名を持っています。
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh（シェ˘マʿァヤー）、Dəlāyāh（デ˘ラ゚ーヤー）の息子]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh（シェ˘マʿァヤー）、Mattanyāh（マッタンヤー）の息子]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh（シェ˘マʿァヤー）、Yōʾél（ヨーエーㇽ゚）の息子]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh（シェ˘マʿァヤー）、東の門の番人]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh（シェ˘マʿァヤー）、DəlāYāh（デ˘ラ゚ーヤー）の息子]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh（シェ˘マʿァヤー）、MattanYāh（マッタンヤー）の息子]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh（シェ˘マʿァヤー）、YōʾÉl（ヨーエーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh（シェ˘マʿァヤー）、東の門の番人]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
 
 ## どうして分かるのか
 
@@ -66,3 +66,5 @@ Shəmaʿyāh（シェ˘マʿァヤー）は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]
 — · שְׁמַעְיָה
 
 この名を持つ人は何人もいます。8098番は、その全員に共通の番号です。
+
+Nature : personne

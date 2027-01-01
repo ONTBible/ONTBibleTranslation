@@ -22,7 +22,7 @@ It serves to tell the age of another city: “[[Ḥevron|Ḥèvřōn]] *was buil
 
 A psalm places there the wonders of the going out from [[Mitsrayim|Mitsřayim]]. **YHWH** did them “*in the land of [[Mitsrayim|Mitsřayim]], in the field of Tsoʿan*” (*Psalms* 78:12).
 
-For *Isaiah*, it is the city of bad advice: “*The **sāřīm** of Tsoʿan are nothing but fools*” (*Isaiah* 19:11). The **sāřīm** are the men in office. [[Yeḥezqeʾl|Yəḥèzqéʾl]] announces that it will burn (*Ezekiel* 30:14).
+For *Isaiah*, it is the city of bad advice: “*The **sāřīm** of Tsoʿan are nothing but fools*” (*Isaiah* 19:11). The **sāřīm** are the men in office. [[Yeḥezqeʾl|YəḥèzqÉʾl]] announces that it will burn (*Ezekiel* 30:14).
 
 ## See also
 
@@ -42,3 +42,5 @@ The king whom its **sāřīm** advise, probably: [[Parʿoh-au-temps-de-Ḥizqiyy
 ## Source
 
 6814 · צֹעַן
+
+Nature : lieu

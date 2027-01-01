@@ -1,4 +1,4 @@
-# Qōlāyāh, Sohn von Maʿăséyāh
+# QōlāYāh, Sohn von MaʿăséYāh
 
 ## Aussprache
 
@@ -9,23 +9,23 @@
 
 ## Der **Shém**
 
-(*Qōlāyāh* / קוֹלָיָה) bedeutet „Stimme von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*QōlāYāh* / קוֹלָיָה) bedeutet „Stimme von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der vierte Vorfahr von Sallūʾ
 
-Neunhundertachtundzwanzig Männer aus [[Binyamin|Binyāmin]] wohnen zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] in [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:8). Der erste, der genannt wird, ist [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. Geht man seine Familie zurück, so trifft man an vierter Stelle auf Qōlāyāh (*Nehemia* 11:7). Er muss vor dem Exil in [[Bavel|Bāvèl]] gelebt haben oder währenddessen: Ein Datum wird nicht angegeben. Ein [[Qolayah-pere-d-ʾAḥʾav|anderer Qōlāyāh]] wird von [[Yirmeyahu|Yiřməyāhū]] erwähnt, als Vater eines verbannten Mannes (*Jeremia* 29:21).
+Neunhundertachtundzwanzig Männer aus [[Binyamin|Binyāmin]] wohnen zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] in [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:8). Der erste, der genannt wird, ist [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. Geht man seine Familie zurück, so trifft man an vierter Stelle auf QōlāYāh (*Nehemia* 11:7). Er muss vor dem Exil in [[Bavel|Bāvèl]] gelebt haben oder währenddessen: Ein Datum wird nicht angegeben. Ein [[Qolayah-pere-d-ʾAḥʾav|anderer QōlāYāh]] wird von [[Yirmeyahu|YiřməYāhū]] erwähnt, als Vater eines verbannten Mannes (*Jeremia* 29:21).
 
 ## Siehe auch
 
-Das Haus: [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]], der Vater.
+Das Haus: [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh]], der Vater.
 
-Der Sohn: [[Pedayah-fils-de-Qolayah|Pədāyāh]].
+Der Sohn: [[Pedayah-fils-de-Qolayah|PədāYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh, Vater von ʾAḥʾāv]]
+- [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh, Vater von ʾAḥʾāv]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · קוֹלָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6964 gehört ihnen allen.
+
+Nature : personne

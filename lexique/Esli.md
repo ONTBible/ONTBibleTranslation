@@ -32,3 +32,5 @@ Son fils : [[Naḥum-fils-d-Esli|Naḥūm]].
 G2069 · Ἑσλί
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἐσλί.
+
+Nature : personne

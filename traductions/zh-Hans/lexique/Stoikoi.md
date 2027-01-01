@@ -40,3 +40,5 @@
 ## Source
 
 G4770 · Στοϊκός
+
+Nature : peuple

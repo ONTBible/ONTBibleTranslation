@@ -22,7 +22,7 @@ Sein Name hat eine lange Geschichte. Vor ihm trug ihn schon der [[ʾEliʿezer|Kn
 
 Das Haus: [[Bekher-fils-de-Binyamin|Bèkhèř]], der Vater.
 
-Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Derselbe Name
 
@@ -50,3 +50,5 @@ Zehn weitere Personen tragen ihn.
 — · אֱלִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 461 gehört ihnen allen.
+
+Nature : personne

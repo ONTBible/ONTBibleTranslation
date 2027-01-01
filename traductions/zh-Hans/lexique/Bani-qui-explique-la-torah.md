@@ -20,7 +20,7 @@ Bānī（巴¯尼¯）是 [[Lewi|Léwī]]（莱威¯）族的人，这个支派�
 
 ## Bānī（巴¯尼¯）还是 Binnūy（比恩努¯伊）？
 
-另外两份 [[Lewi|Ləwiyyim]]（乐威伊易姆）的名单都以 [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]（叶舒¯娅鄂）和 [[Qadmiʾel|Qadmīʾél]]（喀德米¯埃勒）开头。在他们两人之间，写的不是 Bānī（巴¯尼¯），而是 Binnūy（比恩努¯伊；*尼希米记* 10:10 (10:9) 和 12:8）。这两个名字在希伯来文里非常像。也许是同一个人。文本没有说明。
+另外两份 [[Lewi|Ləwiyyim]]（乐威伊易姆）的名单都以 [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]（叶舒¯娅鄂）和 [[Qadmiʾel|QadmīʾÉl]]（喀德米¯埃勒）开头。在他们两人之间，写的不是 Bānī（巴¯尼¯），而是 Binnūy（比恩努¯伊；*尼希米记* 10:10 (10:9) 和 12:8）。这两个名字在希伯来文里非常像。也许是同一个人。文本没有说明。
 
 ## 同名的人
 
@@ -29,9 +29,9 @@ Bānī（巴¯尼¯）是 [[Lewi|Léwī]]（莱威¯）族的人，这个支派�
 - [[Bani-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Bānī（巴¯尼¯）]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（巴¯尼¯），第一批回归者中一个家族的祖先]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（巴¯尼¯），Maʿăday（玛亚˘达伊）家族的祖先]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Bani-fils-de-Shemer|Bānī（巴¯尼¯），Shèmèř（榭麦尔）的儿子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī（巴¯尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（巴¯尼¯），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 - [[Bani-le-Gadi|Bānī（巴¯尼¯），Gādī（加¯迪¯）]]
 - [[Bani-pere-d-ʾImri|Bānī（巴¯尼¯），ʾImřī（以姆哩¯）的父亲]]
 - [[Bani-pere-de-Reḥum|Bānī（巴¯尼¯），Řəḥūm（叻户¯姆）的父亲]]
@@ -49,3 +49,5 @@ Bānī（巴¯尼¯）是 [[Lewi|Léwī]]（莱威¯）族的人，这个支派�
 — · בָּנִי
 
 叫这个名字的不止一个人；编号 1137 是他们共用的。
+
+Nature : personne

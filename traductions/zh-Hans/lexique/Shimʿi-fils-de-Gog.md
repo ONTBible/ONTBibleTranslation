@@ -14,9 +14,9 @@
 
 ## 在一串首领中间
 
-Shimʿī（席姆依¯）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派。他的曾祖父 [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]]（约¯埃勒）开头，名单一共写了八个人，每一个都是前一个的儿子。他是第四个（*历代志上* 5:4）。
+Shimʿī（席姆依¯）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派。他的曾祖父 [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]]（约¯埃勒）开头，名单一共写了八个人，每一个都是前一个的儿子。他是第四个（*历代志上* 5:4）。
 
-他的祖父叫 [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]]（舍玛鄂雅¯°），“Yāh 听见了”。同一个动词就这样出现在两个名字里，隔了两代。圣经里还有十五个左右的人叫 Shimʿī（席姆依¯）。
+他的祖父叫 [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]]（舍玛鄂雅¯°），“Yāh 听见了”。同一个动词就这样出现在两个名字里，隔了两代。圣经里还有十五个左右的人叫 Shimʿī（席姆依¯）。
 
 ## 另见
 
@@ -39,9 +39,9 @@ Shimʿī（席姆依¯）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支
 - [[Shimʿi-fils-de-Gereshon|Shimʿī（席姆依¯），Géřəshōn（盖叻硕¯恩）的儿子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
@@ -58,3 +58,5 @@ Shimʿī（席姆依¯）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支
 — · שִׁמְעִי
 
 叫这个名字的不止一个人；编号 8096 是他们共用的。
+
+Nature : personne

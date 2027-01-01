@@ -14,7 +14,7 @@ Zu dieser Zeit sind es Sippen, jede mit ihren eigenen Oberhäuptern. Später hab
 
 Er ist der dritte Sohn von [[Yafet|Yèfèth]] (*Genesis* 10:2). Danach begegnet man ihm in zwei ernsten Augenblicken wieder.
 
-Der erste ist ein Exil. Als der König von [[ʾAssur|ʾAshshūř]] [[Shomron|Shoməřōn]] einnimmt, führt er die Leute von [[Yisraʾel|Yisřāʾél]] fort und siedelt sie unter anderem „*in den Städten von Māday*“ an (*2. Könige* 17:6). ==Die Völkertafel nennt also ein Land, in dem die Kinder von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] unter Zwang leben werden.==
+Der erste ist ein Exil. Als der König von [[ʾAssur|ʾAshshūř]] [[Shomron|Shoməřōn]] einnimmt, führt er die Leute von [[Yisraʾel|YisřāʾÉl]] fort und siedelt sie unter anderem „*in den Städten von Māday*“ an (*2. Könige* 17:6). ==Die Völkertafel nennt also ein Land, in dem die Kinder von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] unter Zwang leben werden.==
 
 Der zweite ist ein Sturz, der von [[Bavel|Bāvèl]]. *Jesaja* 13:17 kündigt ihn an: „*siehe, ich stachle Māday gegen sie auf, die das Silber nicht achten und am Gold keine Freude haben*“. Man wird sie also nicht kaufen können. *Jeremia* 51:11 sagt dasselbe anders: **YHWH** „*hat die **řūaḥ** der Könige von Māday erweckt*“.
 
@@ -48,3 +48,5 @@ Māday
 
 4074 · מָדַי
 G3370 · Μῆδος
+
+Nature : personne · peuple

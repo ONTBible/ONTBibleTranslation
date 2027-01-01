@@ -35,3 +35,5 @@ El pozo de antes: [[ʿEseq|ʿÉsèq]]. El pozo de después: [[Reḥovot|Řəḥo
 ## Source
 
 7856 · שִׂטְנָה
+
+Nature : lieu

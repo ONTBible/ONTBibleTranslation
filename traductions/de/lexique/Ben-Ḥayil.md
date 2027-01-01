@@ -23,3 +23,5 @@ Im dritten Jahr seiner Herrschaft trifft [[Yehoshafat|Yəhōshāfāt]], **mèlè
 ## Source
 
 1134 · בֶּן־חַיִל
+
+Nature : personne

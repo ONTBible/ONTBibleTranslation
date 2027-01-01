@@ -14,7 +14,7 @@
 
 ## What the word says
 
-[[Shemuʾel|Shəmūʾél]] pours the oil on [[Dawid|Dāwid]], with his brothers standing around him, “*and the* **Řūaḥ** *of* **YHWH** *rushed upon [[Dawid|Dāwid]], from that day on*” (1 Samuel 16:13). Keep that scene in mind, and take the two words one at a time.
+[[Shemuʾel|ShəmūʾÉl]] pours the oil on [[Dawid|Dāwid]], with his brothers standing around him, “*and the* **Řūaḥ** *of* **YHWH** *rushed upon [[Dawid|Dāwid]], from that day on*” (1 Samuel 16:13). Keep that scene in mind, and take the two words one at a time.
 
 **Řūaḥ**: what you cannot see, and what sets things moving. The wind in a narrow pass, the breath going in and out of you. One word for all of that.
 

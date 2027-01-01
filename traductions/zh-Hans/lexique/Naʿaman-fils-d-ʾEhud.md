@@ -21,7 +21,7 @@
 
 家人：[[ʾEḥud|ʾÉḥūd]]（埃户¯德），也许是他的父亲。
 
-兄弟：[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（阿˘希伊雅¯°）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（伍兹扎¯′）和 [[ʾAḥiḥud|ʾĂḥīḥud]]（阿˘希¯户德）。
+兄弟：[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（阿˘希伊雅¯°）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（伍兹扎¯′）和 [[ʾAḥiḥud|ʾĂḥīḥud]]（阿˘希¯户德）。
 
 ## 同名的人
 
@@ -43,3 +43,5 @@
 — · נַעֲמָן
 
 叫这个名字的不止一个人；编号 5283 是他们共用的。
+
+Nature : personne

@@ -30,3 +30,5 @@
 ## Source
 
 690 · אֲרָא
+
+Nature : personne

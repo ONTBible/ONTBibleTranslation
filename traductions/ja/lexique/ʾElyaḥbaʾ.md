@@ -25,3 +25,5 @@
 ## Source
 
 455 · אֶלְיַחְבָּא
+
+Nature : personne

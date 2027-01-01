@@ -1,4 +1,4 @@
-# Dəlāyāh, père de Shəmaʿyāh
+# DəlāYāh, père de ShəmaʿYāh
 
 ## Prononciation
 
@@ -9,24 +9,24 @@
 
 ## Le **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) veut dire « Yāh a puisé », comme on remonte un seau du puits. Yāh est une forme courte de **YHWH**.
+(*DəlāYāh* / דְּלָיָה) veut dire « Yāh a puisé », comme on remonte un seau du puits. Yāh est une forme courte de **YHWH**.
 
 ## Le père de l'homme payé
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] raconte qu'il est entré un jour chez [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], fils de Dəlāyāh. Celui-ci lui conseille de se cacher dans le Temple, parce qu'on viendrait le tuer la nuit (*Néhémie* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] comprend que ses ennemis l'ont payé pour parler ainsi (*Néhémie* 6:12). Dəlāyāh n'est nommé que pour dire de qui [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] est le fils. Rien ne montre qu'il ait connu l'affaire.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] raconte qu'il est entré un jour chez [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]], fils de DəlāYāh. Celui-ci lui conseille de se cacher dans le Temple, parce qu'on viendrait le tuer la nuit (*Néhémie* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] comprend que ses ennemis l'ont payé pour parler ainsi (*Néhémie* 6:12). DəlāYāh n'est nommé que pour dire de qui [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] est le fils. Rien ne montre qu'il ait connu l'affaire.
 
 ## Voir aussi
 
-Sa maison : [[Mehetavʾel-pere-de-Delayah|Məhétavʾél]] son père.
+Sa maison : [[Mehetavʾel-pere-de-Delayah|MəhétavʾÉl]] son père.
 
-Son fils : [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]].
+Son fils : [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh, ancêtre d'une famille d'origine incertaine]]
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, fils de ʾÈlyōʿénay]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh, ancêtre d'une famille d'origine incertaine]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, fils de ʾÈlYōʿénay]]
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · דְּלָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1806 est le leur à toutes.
+
+Nature : personne

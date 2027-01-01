@@ -1,4 +1,4 @@
-# Yigʾāl（イィㇰ゙アーㇽ゚）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
+# Yigʾāl（イィㇰ゙アーㇽ゚）、ShəmaʿYāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -12,13 +12,13 @@
 
 ## 三人の人、三つの時代
 
-[[Yigʾal-fils-de-Yosef|一人目]]のYigʾāl（イィㇰ゙アーㇽ゚）は、[[Mosheh|Moshèh]]（モシェ）がこの地を探りに送る十二人の一人です（*民数記* 13:7）。[[Yigʾal-fils-de-Natan|二人目]]は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の戦士です（*サムエル記下* 23:36）。この人が最後の一人です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に生きています。[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子として、[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）の次、二番目に挙げられています（*歴代誌上* 3:22）。
+[[Yigʾal-fils-de-Yosef|一人目]]のYigʾāl（イィㇰ゙アーㇽ゚）は、[[Mosheh|Moshèh]]（モシェ）がこの地を探りに送る十二人の一人です（*民数記* 13:7）。[[Yigʾal-fils-de-Natan|二人目]]は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の戦士です（*サムエル記下* 23:36）。この人が最後の一人です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後に生きています。[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（シェ˘マʿァヤー）の息子として、[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）の次、二番目に挙げられています（*歴代誌上* 3:22）。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+家：父[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Shafat-fils-de-Shemaʿyah|Shāfāt]]（シャーファーㇳ）。
+兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（ネ˘ʿアㇽヤー）、[[Shafat-fils-de-Shemaʿyah|Shāfāt]]（シャーファーㇳ）。
 
 ## 同じ名の人
 
@@ -38,3 +38,5 @@
 — · יִגְאָל
 
 この名を持つ人は何人もいます。3008番は、その全員に共通の番号です。
+
+Nature : personne

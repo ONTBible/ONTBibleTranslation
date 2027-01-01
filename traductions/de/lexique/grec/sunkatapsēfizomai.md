@@ -11,7 +11,7 @@
 
 Ein kleiner Kieselstein, *psēfos*, diente den Griechen zum Abstimmen und zum Rechnen. Er steckt in dem Wort (*sunkatapsēfizomai* / συγκαταψηφίζομαι). Anderswo bedeutet dieses Verb „mit anderen verurteilen“. An seiner einzigen Stelle im Neuen Testament bedeutet es „dazugezählt werden“.
 
-Den Zwölf fehlt ein Mann. Zwei Namen werden vorgeschlagen, man betet, dann wird gelost. „*Das Los fiel auf* [[Mattityah-choisi-par-le-sort|Mattithyāh]], *und er wurde zu den elf* **shəlīḥīm** dazugezählt“ (*Apostelgeschichte* 1:26). Der Kieselstein steckt nur noch im Verb: Die Erzählung spricht von Losen, nicht von einer Abstimmung.
+Den Zwölf fehlt ein Mann. Zwei Namen werden vorgeschlagen, man betet, dann wird gelost. „*Das Los fiel auf* [[Mattityah-choisi-par-le-sort|MattithYāh]], *und er wurde zu den elf* **shəlīḥīm** dazugezählt“ (*Apostelgeschichte* 1:26). Der Kieselstein steckt nur noch im Verb: Die Erzählung spricht von Losen, nicht von einer Abstimmung.
 
 ## Woher wir das wissen
 

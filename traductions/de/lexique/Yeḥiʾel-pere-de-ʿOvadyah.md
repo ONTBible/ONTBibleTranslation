@@ -1,4 +1,4 @@
-# Yəḥīʾél, Vater von ʿOvadyāh
+# YəḥīʾÉl, Vater von ʿOvadYāh
 
 ## Aussprache
 
@@ -10,32 +10,32 @@
 
 ## Der **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) bedeutet „**ʾÉl** soll leben“. **ʾÉl** ist ein Name Gottes.
+(*YəḥīʾÉl* / יְחִיאֵל) bedeutet „**ʾÉl** soll leben“. **ʾÉl** ist ein Name Gottes.
 
 ## Der Vater eines Anführers
 
-Yəḥīʾél ist aus der Familie von [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. Sein Sohn [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] führt zweihundertachtzehn Männer dieser Familie an, als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] aufbricht (*Esra* 8:9).
+YəḥīʾÉl ist aus der Familie von [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. Sein Sohn [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]] führt zweihundertachtzehn Männer dieser Familie an, als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] aufbricht (*Esra* 8:9).
 
 Der Name kehrt in Kapitel 10 desselben Buches dreimal wieder: für den [[Yeḥiʾel-pere-de-Shekhanyah|Vater]] eines Mannes, der vor der Menge spricht, und für zwei Männer, die mit fremden Frauen verheiratet sind. Keiner von ihnen ist aus der Familie von [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]].
 
 ## Siehe auch
 
-Der Sohn: [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]].
+Der Sohn: [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, Vorsteher des Tempels unter Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, Nachkomme von Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, Sohn von Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, Sohn von Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, Harfenspieler unter Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén aus der Familie von Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, der Hüter des Schatzes]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, Mann einer Fremden bei ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, Vater von Shəkhanyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, Aufseher unter Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, Vorsteher des Tempels unter YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, Nachkomme von Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, Sohn von Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, Sohn von Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, Harfenspieler unter Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén aus der Familie von Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, der Hüter des Schatzes]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, Mann einer Fremden bei ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, Vater von ShəkhanYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Zehn weitere Personen tragen ihn.
 — · יְחִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3171 gehört ihnen allen.
+
+Nature : personne

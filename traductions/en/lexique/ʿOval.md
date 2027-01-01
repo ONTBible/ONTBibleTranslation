@@ -23,7 +23,7 @@ There is another [[ʿEval|ʿÉvāl]] in the same book: a grandson of [[Seʿir|S�
 
 ## See also
 
-House: [[Yoqtān]], the father; [[ʿÉvèř]], the grandfather. Neighbors in the list: [[Diqlāh]] and [[ʾĂvīmāʾél]].
+House: [[Yoqtān]], the father; [[ʿÉvèř]], the grandfather. Neighbors in the list: [[Diqlāh]] and [[ʾĂvīmāʾÉl]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ House: [[Yoqtān]], the father; [[ʿÉvèř]], the grandfather. Neighbors in the
 ## Source
 
 5745 · עוֹבָל
+
+Nature : personne

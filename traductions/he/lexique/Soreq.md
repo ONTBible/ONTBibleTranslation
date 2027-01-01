@@ -37,3 +37,5 @@
 ## Source
 
 7796 · שֹׂרֵק
+
+Nature : lieu

@@ -28,7 +28,7 @@ Un jour, [[Klaudios]], le maître de l'empire, « *ordonne à tous les Juifs de
 
 On l'arrête à [[Yerushalayim|Yəřūshālayim]]. Une nuit, le Seigneur se tient près de lui et lui dit : « *Il faut que tu témoignes aussi à Rōmē* » (*Actes* 23:11). Il fait donc le voyage en prisonnier, à travers une tempête.
 
-Un soldat le garde (28:16). Il loge à ses frais, et reçoit tous ceux qui viennent, pendant deux ans (28:30). Le livre s'arrête là. Il ne raconte pas la suite.
+[[Le-soldat-qui-garde-Shaʾul-a-Rome|Un soldat]] le garde (28:16). Il loge à ses frais, et reçoit tous ceux qui viennent, pendant deux ans (28:30). Le livre s'arrête là. Il ne raconte pas la suite.
 
 Un ami, [[Onesiforos|Onēsiforos]], l'a cherché dans la grande ville jusqu'à le trouver (*2 Timothée* 1:17).
 
@@ -44,3 +44,5 @@ Ceux qui en sont chassés : [[Akulas]], [[Priskilla]]. Celui qui les chasse : [[
 ## Source
 
 G4516 · Ῥώμη
+
+Nature : lieu

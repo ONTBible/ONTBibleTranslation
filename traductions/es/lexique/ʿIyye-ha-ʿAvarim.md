@@ -17,7 +17,7 @@
 
 ## El final del desierto
 
-[[Yisraʾel|Yisřāʾél]] se acerca por fin a las tierras habitadas. Deja [[ʾOvot|ʾOvoth]] y acampa en ʿIyyé hā-ʿĂvāřīm, «*en el desierto que está frente a* [[Moʾav|Mōʾāv]], *del lado del sol naciente*» (*Números* 21:11). La lista de las etapas dice: «*en la frontera de* [[Moʾav|Mōʾāv]]» (*Números* 33:44).
+[[Yisraʾel|YisřāʾÉl]] se acerca por fin a las tierras habitadas. Deja [[ʾOvot|ʾOvoth]] y acampa en ʿIyyé hā-ʿĂvāřīm, «*en el desierto que está frente a* [[Moʾav|Mōʾāv]], *del lado del sol naciente*» (*Números* 21:11). La lista de las etapas dice: «*en la frontera de* [[Moʾav|Mōʾāv]]» (*Números* 33:44).
 
 ==Al borde de un país habitado, el campamento lleva el nombre de un montón de ruinas.== El texto no dice qué ciudad había caído allí.
 
@@ -38,3 +38,5 @@ La etapa anterior: [[ʾOvot|ʾOvoth]]. Las montañas: [[ʿAvarim|ʿĂvāřīm]].
 ## Source
 
 5863 · עִיֵּי הָעֲבָרִים
+
+Nature : lieu

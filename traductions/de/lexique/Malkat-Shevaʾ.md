@@ -30,7 +30,7 @@ Da spricht sie. Es war also wahr, sagt sie, was ich in meinem Land gehört hatte
 
 ## Was sie von YHWH sagt
 
-Diese fremde Königin spricht auch von **YHWH**. Sie segnet ihn dafür, dass er [[Shelomoh|Shəlomoh]] auf den Thron von [[Yisraʾel|Yisřāʾél]] gesetzt hat. Sie sagt sogar, warum er ihn dorthin gesetzt hat: „*um **mishpāt** und **tsədāqāh** zu tun*“, um recht zu richten und gerecht zu handeln (*1. Könige* 10:9).
+Diese fremde Königin spricht auch von **YHWH**. Sie segnet ihn dafür, dass er [[Shelomoh|Shəlomoh]] auf den Thron von [[Yisraʾel|YisřāʾÉl]] gesetzt hat. Sie sagt sogar, warum er ihn dorthin gesetzt hat: „*um **mishpāt** und **tsədāqāh** zu tun*“, um recht zu richten und gerecht zu handeln (*1. Könige* 10:9).
 
 Der Text sagt nicht, ob sie angefangen hat, **YHWH** zu dienen. Sie nennt ihn „*dein **ʾĔlohīm***“, als sie mit [[Shelomoh|Shəlomoh]] spricht.
 
@@ -56,3 +56,5 @@ Viele Jahrhunderte später stellt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sie den Leu
 — · מַלְכַּת־שְׁבָא
 
 Die Nummer 4436 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

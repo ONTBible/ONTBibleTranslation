@@ -35,3 +35,5 @@ Rēgion（唻¯吉欧恩）在 [[Italia]]（怡塔利娅）的尖端，隔着海
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

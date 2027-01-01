@@ -37,3 +37,5 @@ Die Wasser schöpft: [[La-Samaritaine|die Frau am Brunnen]]. Die große Stadt in
 G4965 · Συχάρ
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

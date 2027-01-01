@@ -13,7 +13,7 @@ El barro espeso, el de un lodazal o de una cloaca: el (*borboros* / βόρβορ
 
 La palabra llega en un proverbio, a propósito de gente que conoció «*el camino de la* **tsədāqāh**» y se volvió atrás. «*El perro que vuelve a su propio vómito*», y «*la cerda lavada, a revolcarse en el* borboros» (*2 Pedro* 2:22).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, solo se ha podido comparar un uso. Es el barro de la cisterna a la que bajan a [[Yirmeyahu|Yiřməyāhū]] con cuerdas, y donde se hunde (*Jeremías* 38:6). El hebreo dice *tīt*.
+En la Septuaginta, la traducción griega de la Biblia hebrea, solo se ha podido comparar un uso. Es el barro de la cisterna a la que bajan a [[Yirmeyahu|YiřməYāhū]] con cuerdas, y donde se hunde (*Jeremías* 38:6). El hebreo dice *tīt*.
 
 ## Cómo lo sabemos
 

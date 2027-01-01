@@ -1,4 +1,4 @@
-# Řamyāh
+# ŘamYāh
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Řamyāh* / רַמְיָה) bedeutet vielleicht „**YHWH** hat gelöst“. Diese Bedeutung ist nicht sicher.
+(*ŘamYāh* / רַמְיָה) bedeutet vielleicht „**YHWH** hat gelöst“. Diese Bedeutung ist nicht sicher.
 
 ## Der erste Name aus dem Volk
 
-Die Liste der Männer, die mit Fremden verheiratet sind, folgt einer Ordnung. Sie beginnt mit den **kohănīm**, die im Heiligtum dienen. Dann kommen die [[Lewi|Ləwiyyim]], die ihnen helfen, die Sänger und die Torhüter. Erst danach liest man: „*und aus [[Yisraʾel|Yisřāʾél]]*“ (*Esra* 10:25). Das ist das übrige Volk. Řamyāh, aus der Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], wird als erster genannt. Die Bibel spricht nur hier von ihm.
+Die Liste der Männer, die mit Fremden verheiratet sind, folgt einer Ordnung. Sie beginnt mit den **kohănīm**, die im Heiligtum dienen. Dann kommen die [[Lewi|Ləwiyyim]], die ihnen helfen, die Sänger und die Torhüter. Erst danach liest man: „*und aus [[Yisraʾel|YisřāʾÉl]]*“ (*Esra* 10:25). Das ist das übrige Volk. ŘamYāh, aus der Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], wird als erster genannt. Die Bibel spricht nur hier von ihm.
 
 ## Woher wir das wissen
 
@@ -24,3 +24,5 @@ Die Liste der Männer, die mit Fremden verheiratet sind, folgt einer Ordnung. Si
 ## Source
 
 7422 · רַמְיָה
+
+Nature : personne

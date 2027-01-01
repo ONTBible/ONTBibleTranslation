@@ -36,3 +36,5 @@ The country: the [[Galil|Gālīl]]. The town people often think of: [[Migdal|Mig
 ## Source
 
 G1148 · Δαλμανουθά
+
+Nature : lieu

@@ -32,3 +32,5 @@
 ## Source
 
 765 · אֲרָן
+
+Nature : personne

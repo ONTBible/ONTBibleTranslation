@@ -13,7 +13,7 @@
 
 ## Una tumba de familia
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**, el primer rey de [[Yisraʾel|Yisřāʾél]], murió en combate con su hijo [[Yehonatan|Yəhōnāthān]]. Enterraron sus huesos lejos de su tierra, al otro lado del [[Yarden|Yařdén]], en [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
+[[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**, el primer rey de [[Yisraʾel|YisřāʾÉl]], murió en combate con su hijo [[Yehonatan|Yəhōnāthān]]. Enterraron sus huesos lejos de su tierra, al otro lado del [[Yarden|Yařdén]], en [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 
 [[Dawid|Dāwid]] va a buscarlos. Los entierran «*en el país de [[Binyamin|Binyāmin]], en Tsélāʿ, en la tumba de [[Qish|Qīsh]], su padre*» (*2 Samuel* 21:14). Así vuelve el rey entre los suyos.
 
@@ -33,3 +33,5 @@ Donde estaban sus huesos: [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 ## Source
 
 6762 · צֵלַע
+
+Nature : lieu

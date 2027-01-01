@@ -1,4 +1,4 @@
-# Mīshāʾél, hijo de ʿUzzīʾél
+# MīshāʾÉl, hijo de ʿUzzīʾÉl
 
 ## Pronunciación
 
@@ -9,26 +9,26 @@
 
 ## El **Shém**
 
-(*Mīshāʾél* / מִישָׁאֵל). El nombre es una pregunta: «¿Quién es lo que es **ʾÉl**?»
+(*MīshāʾÉl* / מִישָׁאֵל). El nombre es una pregunta: «¿Quién es lo que es **ʾÉl**?»
 
 ## Llevar a los muertos afuera
 
-Mīshāʾél es primo de [[ʾAharon|ʾAhăřon]] y de [[Mosheh|Moshèh]]. Dos hijos de [[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] y [[ʾAvihuʾ|ʾĂvīhūʾ]], acaban de morir ante **YHWH**, muertos por un fuego.
+MīshāʾÉl es primo de [[ʾAharon|ʾAhăřon]] y de [[Mosheh|Moshèh]]. Dos hijos de [[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] y [[ʾAvihuʾ|ʾĂvīhūʾ]], acaban de morir ante **YHWH**, muertos por un fuego.
 
-[[Mosheh|Moshèh]] llama a Mīshāʾél y a su hermano [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: «*Acérquense, lleven a sus hermanos lejos del santuario, fuera del campamento*» (*Levítico* 10:4). Ellos se acercan y se los llevan, vestidos todavía con sus túnicas. [[ʾAharon|ʾAhăřon]] y sus otros dos hijos, en cambio, no tienen derecho a salir de la tienda.
+[[Mosheh|Moshèh]] llama a MīshāʾÉl y a su hermano [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: «*Acérquense, lleven a sus hermanos lejos del santuario, fuera del campamento*» (*Levítico* 10:4). Ellos se acercan y se los llevan, vestidos todavía con sus túnicas. [[ʾAharon|ʾAhăřon]] y sus otros dos hijos, en cambio, no tienen derecho a salir de la tienda.
 
 ## Ver también
 
-Su casa: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], su padre.
+Su casa: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]], su padre.
 
-Sus hermanos: [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] y [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Sus hermanos: [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] y [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél, compañero de Dāniyyéʾl]]
-- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|Mīshāʾél, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl, compañero de DāniyyÉʾl]]
+- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|MīshāʾÉl, de pie a la izquierda de ʿÈzřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · מִישָׁאֵל
 
 Varias personas llevan este nombre; el número 4332 es el de todas ellas.
+
+Nature : personne

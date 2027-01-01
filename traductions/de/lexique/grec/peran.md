@@ -21,7 +21,7 @@ Welche Seite die andere ist, hängt davon ab, wo man steht. Als das Boot zurück
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es fast immer für (*ʿévèř* / עֵבֶר | *peran* / πέραν): an 65 von 69 Stellen. Das Hebräische meint die Seite, das Ufer gegenüber.
 
-*Matthäus* zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Land von* [[Zevulun|Zəvūlun]] *und Land von* [[Naftali|Naftālī]], *Straße am Meer,* peran *des* [[Yarden|Yařdén]], [[Galil|Gālīl]] *der* **gōyim**“ (*Matthäus* 4:15). Im Hebräischen, *Jesaja* 8:23 (9:1), steht tatsächlich *ʿévèř* vor dem Namen des [[Yarden|Yařdén]].
+*Matthäus* zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Land von* [[Zevulun|Zəvūlun]] *und Land von* [[Naftali|Naftālī]], *Straße am Meer,* peran *des* [[Yarden|Yařdén]], [[Galil|Gālīl]] *der* **gōyim**“ (*Matthäus* 4:15). Im Hebräischen, *Jesaja* 8:23 (9:1), steht tatsächlich *ʿévèř* vor dem Namen des [[Yarden|Yařdén]].
 
 Auch aus dieser Gegend strömen die Leute herbei, neben denen aus [[Galil|Gālīl]] und aus [[Yerushalayim|Yəřūshālayim]] (*Matthäus* 4:25). „Die andere Seite des [[Yarden|Yařdén]]“ ist dort der Name eines Gebiets.
 

@@ -35,3 +35,5 @@ Después, el relato dice solamente que «*se transmitieron*» las palabras de [[
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

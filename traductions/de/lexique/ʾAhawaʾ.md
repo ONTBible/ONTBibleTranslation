@@ -37,3 +37,5 @@ Der die Reise führt: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Der Männer schi
 ## Source
 
 163 · אַהֲוָא
+
+Nature : lieu

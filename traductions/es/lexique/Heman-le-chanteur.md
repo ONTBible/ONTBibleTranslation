@@ -11,11 +11,11 @@
 
 (*Hémān* / הֵימָן). El nombre significa «fiel». Es de la familia de la palabra *ʾāmén*.
 
-## El nieto de Shəmūʾél
+## El nieto de ShəmūʾÉl
 
-Hémān es de la tribu de [[Lewi|Léwī]]. Su padre se llama [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], y su abuelo es [[Shemuʾel|Shəmūʾél]], el **nāvīʾ** (*1 Crónicas* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] había acabado mal: juez en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], aceptaba dinero para torcer sus juicios (*1 Samuel* 8:2-3).
+Hémān es de la tribu de [[Lewi|Léwī]]. Su padre se llama [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]], y su abuelo es [[Shemuʾel|ShəmūʾÉl]], el **nāvīʾ** (*1 Crónicas* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] había acabado mal: juez en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], aceptaba dinero para torcer sus juicios (*1 Samuel* 8:2-3).
 
-Un antepasado más lejano es [[Qoraḥ|Qořaḥ]], tragado por la tierra por haberse levantado contra [[Mosheh|Moshèh]]. El libro remonta así más de veinte nombres, de Hémān hasta [[Yisraʾel|Yisřāʾél]], el padre de las doce tribus.
+Un antepasado más lejano es [[Qoraḥ|Qořaḥ]], tragado por la tierra por haberse levantado contra [[Mosheh|Moshèh]]. El libro remonta así más de veinte nombres, de Hémān hasta [[Yisraʾel|YisřāʾÉl]], el padre de las doce tribus.
 
 ## Címbalos de bronce
 
@@ -37,7 +37,7 @@ Hémān no solo canta. Lo llaman *ḥozéh* del **mèlèkh**: un vidente, alguie
 
 Cuando el templo de [[Shelomoh|Shəlomoh]] está listo, los cantores están allí, Hémān con ellos, sus hijos y sus parientes. Llevan lino fino. Están de pie al oriente del altar. Ciento veinte **kohănīm** soplan trompetas. Todos acaban por hacer oír una sola voz, y la casa se llena de una nube (*2 Crónicas* 5:12-13).
 
-Casi tres siglos más tarde, dos de sus descendientes ayudan a purificar ese templo, bajo el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Crónicas* 29:14). Todavía bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]], los cantores ocupan su lugar como Hémān y los otros lo habían ordenado (*2 Crónicas* 35:15).
+Casi tres siglos más tarde, dos de sus descendientes ayudan a purificar ese templo, bajo el **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Crónicas* 29:14). Todavía bajo [[Yoʾshiyyahu|YoʾshiYYāhū]], los cantores ocupan su lugar como Hémān y los otros lo habían ordenado (*2 Crónicas* 35:15).
 
 ## ¿Y el salmo 88?
 
@@ -45,9 +45,9 @@ Este salmo se atribuye a «*Hémān el [[ʾEzraḥi|ʾÈzřāḥī]]*» (*Salmos
 
 ## Ver también
 
-Su casa: [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], su padre.
+Su casa: [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]], su padre.
 
-Sus hijos: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] y [[Maḥaziʾot|Maḥăzīʾōth]], y otros.
+Sus hijos: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] y [[Maḥaziʾot|Maḥăzīʾōth]], y otros.
 
 ## El mismo nombre
 
@@ -67,3 +67,5 @@ Otras dos personas lo llevan.
 — · הֵימָן
 
 Varias personas llevan este nombre; el número 1968 es el de todas ellas.
+
+Nature : personne

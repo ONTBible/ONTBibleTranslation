@@ -14,7 +14,7 @@
 
 ## 传来传去的杯
 
-**YHWH** 递给 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）一杯酒：那是他的怒气。所有的民族都要喝。他们会东倒西歪，因为刀剑就要来了（*耶利米书* 25:15-16）。
+**YHWH** 递给 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）一杯酒：那是他的怒气。所有的民族都要喝。他们会东倒西歪，因为刀剑就要来了（*耶利米书* 25:15-16）。
 
 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）第一个喝。紧接着的是“[[Mitsrayim|Mitsřayim]]（米茨喇易姆）*的 **mèlèkh**（麦列赫） Pařʿoh（帕尔俄°），他的臣仆，他的 **sāřīm**（萨¯哩¯姆）和他的全体百姓*”（*耶利米书* 25:19）。**sāřīm**（萨¯哩¯姆）是他的高官。这位王的名字，文本没有给出。
 
@@ -26,10 +26,10 @@
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），ḤizqiYYāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），BithYāh（比思雅¯°）的父亲]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），TsidqiYYāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · פַּרְעֹה
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。
+
+Nature : personne

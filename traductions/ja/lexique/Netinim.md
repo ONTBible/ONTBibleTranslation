@@ -43,3 +43,5 @@
 ## Source
 
 5411 · נְתִינִים
+
+Nature : peuple

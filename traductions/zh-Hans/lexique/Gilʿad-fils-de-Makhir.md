@@ -30,13 +30,13 @@
 
 兄弟姐妹：[[Peresh|Pèřèsh]]（派咧什）、[[Sharesh|Shāřèsh]]（沙¯咧什）和 [[ha-Molekhet|ha-Molèkhèth]]（哈-摩列淮思）。
 
-儿女：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（阿˘维¯爱择尔）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（黑列刻）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（阿斯哩¯埃勒）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（榭淮姆）、[[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）和 [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（黑斐尔）。
+儿女：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（阿˘维¯爱择尔）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（黑列刻）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（阿斯哩¯埃勒）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（榭淮姆）、[[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）和 [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（黑斐尔）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād（吉勒亚¯德），Mīkhāʾél（米¯桦¯埃勒）的儿子]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād（吉勒亚¯德），MīkhāʾÉl（米¯桦¯埃勒）的儿子]]
 - [[Gilʿad-pere-de-Yiftaḥ|Gilʿād（吉勒亚¯德），Yiftāḥ（易夫塔¯合）的父亲]]
 
 ## 我们从哪里知道
@@ -50,3 +50,5 @@
 — · גִּלְעָד
 
 叫这个名字的不止一个人；编号 1568 是他们共用的。
+
+Nature : personne · peuple · lieu

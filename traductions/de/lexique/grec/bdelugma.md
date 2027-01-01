@@ -13,7 +13,7 @@ Ein Götzenbild, aufgestellt, wo es nicht hingehört: Das ist eine der stärkste
 
 In „Gräuel“, wie es in vielen deutschen Bibeln steht, spürt man diesen Brechreiz nicht mehr. Das Hebräische hat mehrere Wörter. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entsprechen 48 von 80 Stellen (*tōʿévāh* / תּוֹעֵבָה | *bdelugma* / βδέλυγμα) und 14 *shiqqūts* (שִׁקּוּץ), dem Wort für die Götzenbilder, die man in [[Mitsrayim|Mitsřayim]] und bei den **gōyim** gesehen hat, Holz und Stein, Silber und Gold (*Deuteronomium* 29:16 (29:17)).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] übernimmt aus dem Buch von [[Daniyyeʾl|Dāniyyéʾl]] „*den* bdelugma *der Verwüstung*“, „*aufgestellt an einem Ort, der* **qādōsh** *ist*“ (*Matthäus* 24:15). [[Daniyyeʾl|Dāniyyéʾl]] sprach von einem *shiqqūts*, der im entweihten Heiligtum aufgestellt wird (*Daniel* 11:31).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] übernimmt aus dem Buch von [[Daniyyeʾl|DāniyyÉʾl]] „*den* bdelugma *der Verwüstung*“, „*aufgestellt an einem Ort, der* **qādōsh** *ist*“ (*Matthäus* 24:15). [[Daniyyeʾl|DāniyyÉʾl]] sprach von einem *shiqqūts*, der im entweihten Heiligtum aufgestellt wird (*Daniel* 11:31).
 
 Das Wort kann auch etwas anderes treffen als ein Götzenbild. Leuten, die das Geld lieben, antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Was unter den Menschen hoch steht, ist* bdelugma *vor* **ʾĔlohīm**“ (*Lukas* 16:15).
 

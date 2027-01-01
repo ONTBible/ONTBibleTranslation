@@ -16,7 +16,7 @@
 
 ## 我们知道的
 
-[[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（海˘诺¯赫）的儿子，[[Qayin]]（喀易恩）的孙子，[[Meḥouyaʾel|Məḥūyāʾél]]（默户¯雅¯埃勒）的父亲：全都在一节里（创世记 4:18）。他没有说话，没有做事，也没有写他怎么死的。
+[[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（海˘诺¯赫）的儿子，[[Qayin]]（喀易恩）的孙子，[[Meḥouyaʾel|MəḥūyāʾÉl]]（默户¯雅¯埃勒）的父亲：全都在一节里（创世记 4:18）。他没有说话，没有做事，也没有写他怎么死的。
 
 他是==链子上的一环==。这一支要经过他，才到 [[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫），最后写到名字的，就是 [[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫）的孩子们（创世记 4:19-22）。
 
@@ -26,7 +26,7 @@
 
 ## 另见
 
-他这一支：[[Qayin]]（喀易恩），父亲 [[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（海˘诺¯赫），儿子 [[Meḥouyaʾel|Məḥūyāʾél]]（默户¯雅¯埃勒），然后是 [[Metoushaʾel|Məthūshāʾél]]（默素¯沙¯埃勒）和 [[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫）。
+他这一支：[[Qayin]]（喀易恩），父亲 [[Ḥanokh-fils-de-Qayin|Ḥănōkh]]（海˘诺¯赫），儿子 [[Meḥouyaʾel|MəḥūyāʾÉl]]（默户¯雅¯埃勒），然后是 [[Metoushaʾel|MəthūshāʾÉl]]（默素¯沙¯埃勒）和 [[Lamekh-fils-de-Metoushael|Lèmèkh]]（列麦赫）。
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 ## Source
 
 5897 · עִירָד
+
+Nature : personne

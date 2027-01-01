@@ -16,7 +16,7 @@ Es primero el nombre del segundo hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], nac
 
 ## La tribu en el corazón de las colinas
 
-La tribu recibe el corazón de las colinas — *hař ʾÈfřayim*, ==la montaña de ʾÈfřayim== —, y en ella [[Shiloh]], donde toda la asamblea de los hijos de [[Yisřāʾél]] se reúne para levantar la tienda del encuentro (*Josué* 18:1). El verbo es el del **qāhāl**. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hijo de [[Nūn]] es de ella (*Números* 13:8), y lo entierran ==en su parte, en la montaña de ʾÈfřayim== (*Josué* 24:30).
+La tribu recibe el corazón de las colinas — *hař ʾÈfřayim*, ==la montaña de ʾÈfřayim== —, y en ella [[Shiloh]], donde toda la asamblea de los hijos de [[YisřāʾÉl]] se reúne para levantar la tienda del encuentro (*Josué* 18:1). El verbo es el del **qāhāl**. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hijo de [[Nūn]] es de ella (*Números* 13:8), y lo entierran ==en su parte, en la montaña de ʾÈfřayim== (*Josué* 24:30).
 
 *Deuteronomio* 33:17 la nombra con su hermana en una sola línea: «*estas son las miríadas de ʾÈfřayim, y estos son los millares de [[Menashsheh|Mənashshèh]]*». ==Las miríadas delante de los millares==: el menor vuelve a pasar, como sobre las rodillas del anciano.
 
@@ -32,7 +32,7 @@ Los **nəvīʾīm** hablan de ʾÈfřayim como de un hijo.
 
 [[Hōshéaʿ]] oye a **YHWH** decir: «*¿cómo te entregaría, ʾÈfřayim? ... mi **lév** se da la vuelta en mí*» (*Oseas* 11:8). Y lo que sigue en el versículo dice que sus *niḥūmīm* (נִחוּמִים), de la raíz de **nāḥam**, ==se han encendido a la vez== — *nikhməřū* (נִכְמְרוּ), el verbo mismo de las entrañas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] ante su hermano (*Génesis* 43:30).
 
-Y [[Yirmeyahu|Yiřməyāhū]]: «*¿Es ʾÈfřayim para mí un hijo precioso, un niño de delicias? Cada vez que hablo contra él, me acuerdo de él todavía; por eso mis entrañas se estremecen por él*» (*Jeremías* 31:20). Unos versículos antes, el menor ha recibido el rango que no le habían dado al nacer: «*ʾÈfřayim es mi primogénito*» (*Jeremías* 31:9).
+Y [[Yirmeyahu|YiřməYāhū]]: «*¿Es ʾÈfřayim para mí un hijo precioso, un niño de delicias? Cada vez que hablo contra él, me acuerdo de él todavía; por eso mis entrañas se estremecen por él*» (*Jeremías* 31:20). Unos versículos antes, el menor ha recibido el rango que no le habían dado al nacer: «*ʾÈfřayim es mi primogénito*» (*Jeremías* 31:9).
 
 ## Ver también
 
@@ -40,7 +40,7 @@ El hombre cuyo nombre lleva: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
 Su hermana: [[Menashsheh|Mənashshèh]]. Su vecina al mediodía: [[Binyāmin]]. El reino al que se enfrenta: [[Yehudah|Yəhūdāh]].
 
-Los que hablan de ella como de un hijo: [[Hōshéaʿ]], [[Yirmeyahu|Yiřməyāhū]].
+Los que hablan de ella como de un hijo: [[Hōshéaʿ]], [[Yirmeyahu|YiřməYāhū]].
 
 La palabra que lleva su **shém**: **ʿŏnī**, el doblegamiento del país donde vino el fruto.
 
@@ -59,3 +59,5 @@ Efrayim
 669 · אֶפְרַיִם
 
 El mismo número vale para el hombre, el segundo hijo de Yōséf.
+
+Nature : personne · peuple · lieu

@@ -24,7 +24,7 @@ The ONT nevertheless keeps *Fandana*, because that is what the manuscripts write
 
 ## A road that *Genesis* knows
 
-Loaded camels going down to [[Mitsřayim]]: *Genesis* shows some too. They are [[Yishmaʿeʾl|Yishməʿéʾlīm]] coming from [[Gilʿad|Gilʿād]], with gums and balms, and it is to them that brothers will sell their brother (*Genesis* 37:25-28).
+Loaded camels going down to [[Mitsřayim]]: *Genesis* shows some too. They are [[Yishmaʿeʾl|YishməʿÉʾlīm]] coming from [[Gilʿad|Gilʿād]], with gums and balms, and it is to them that brothers will sell their brother (*Genesis* 37:25-28).
 
 So the book places its story ==on an ordinary road, in the middle of business==. And what makes the gods fall is neither a fight nor a miracle. It is a camel that cries out.
 
@@ -43,3 +43,5 @@ So the book places its story ==on an ordinary road, in the middle of business==.
 — · *(no Hebrew text has it)*
 
 The name comes to us only from Church Slavonic, through a lost Greek text. No Hebrew form is attested, and no number can be assigned to it.
+
+Nature : lieu

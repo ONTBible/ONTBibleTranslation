@@ -1,4 +1,4 @@
-# Bənāyāhū, overseer under Ḥizqiyyāhū
+# BənāYāhū, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) means “Yāhū has built”. Yāhū is a short form of **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) means “Yāhū has built”. Yāhū is a short form of **YHWH**.
 
 ## The last of the ten
 
-Bənāyāhū closes the list of the Temple overseers. Right after his name, the verse explains their office: they are placed under the authority of [[Konanyahu|Kōnanyāhū]] and of [[Shimʿi-frere-de-Konanyahu|Shimʿī]], by order of the **mèlèkh** (*2 Chronicles* 31:13). The best-known [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] commanded the guard of [[Dawid|Dāwid]]. This one looks after provisions.
+BənāYāhū closes the list of the Temple overseers. Right after his name, the verse explains their office: they are placed under the authority of [[Konanyahu|KōnanYāhū]] and of [[Shimʿi-frere-de-Konanyahu|Shimʿī]], by order of the **mèlèkh** (*2 Chronicles* 31:13). The best-known [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] commanded the guard of [[Dawid|Dāwid]]. This one looks after provisions.
 
 ## The same name
 
 Four other people bear it.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, son of Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, musician before the ark]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, father of Pəlatyāhū]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, father of the adviser Yəhōyādāʿ]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, son of Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, musician before the ark]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, father of PəlatYāhū]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, father of the adviser Yəhōyādāʿ]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Four other people bear it.
 — · בְּנָיָהוּ
 
 Several people bear this name; the number 1141 belongs to all of them.
+
+Nature : personne

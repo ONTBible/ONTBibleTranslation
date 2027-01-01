@@ -32,3 +32,5 @@ Der Text sagt nicht, warum. *Jeremia* 52:31 erzählt dieselbe Szene, mit zwei Ta
 ## Source
 
 192 · אֱוִיל מְרֹדַךְ
+
+Nature : personne

@@ -20,15 +20,15 @@
 
 家人：父亲 [[Ḥosah|Ḥosāh]]（豁萨¯°）。
 
-兄弟：[[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯）、[[Tevalyahu|Təvalyāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
+兄弟：[[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]]（希勒季伊雅¯胡¯）、[[Tevalyahu|TəvalYāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī（席姆哩¯），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），YədīʿăʾÉl（耶迪¯亚˘埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · שִׁמְרִי
 
 叫这个名字的不止一个人；编号 8113 是他们共用的。
+
+Nature : personne

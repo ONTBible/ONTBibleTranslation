@@ -21,7 +21,7 @@ La ville au nom de sol est devenue un sol mort.
 
 ## Le cœur qui se retourne
 
-Dans le livre de [[Hosheaʿ|Hōshéaʿ]], **YHWH** parle de [[Yisraʾel|Yisřāʾél]] comme d'un enfant à qui il a appris à marcher, et qui est parti. Tout est prêt pour la condamnation. Et il s'arrête : « *comment ferais-je de toi une ʾAdmāh ? comment te rendrais-je pareil à* [[Tsevoyim|Tsəvoyīm]] *? Mon **lév** se retourne en moi* » (*Osée* 11:8).
+Dans le livre de [[Hosheaʿ|Hōshéaʿ]], **YHWH** parle de [[Yisraʾel|YisřāʾÉl]] comme d'un enfant à qui il a appris à marcher, et qui est parti. Tout est prêt pour la condamnation. Et il s'arrête : « *comment ferais-je de toi une ʾAdmāh ? comment te rendrais-je pareil à* [[Tsevoyim|Tsəvoyīm]] *? Mon **lév** se retourne en moi* » (*Osée* 11:8).
 
 Regarde le verbe. « Se retourne », c'est *nèhpakh*. Et pour les villes, « bouleversa », c'est *hāfakh*. ==C'est le même.==
 
@@ -42,3 +42,5 @@ Son roi : [[Shinʾav|Shinʾāv]]. Le mot qu'on entend dans son nom : **ʾădām�
 ## Source
 
 126 · אַדְמָה
+
+Nature : lieu

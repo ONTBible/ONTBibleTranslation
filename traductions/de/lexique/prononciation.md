@@ -116,7 +116,7 @@ Diese Laute kannst du alle. Nur die Schreibung führt dich in die Irre.
 - *ts*: das „z“ in „Zeit“.
 - *w*: das englische *w* in *week*, mit runden Lippen, nie das in „Wasser“. *Dāwid*: *da-ŴID*.
 - *v*: das „w“ in „Wasser“, nie ein „f“ wie in „Vogel“. **nāvīʾ**: *na-WI*.
-- *y*: das „j“ in „ja“. [[Yisraʾel|Yisřāʾél]].
+- *y*: das „j“ in „ja“. [[Yisraʾel|YisřāʾÉl]].
 - *h*: ein richtiger Hauch wie in „Haus“, auch mitten im Wort. In „sehen“ ist das *h* meist stumm. In *ʾĔlohīm* hörst du es: *ʾä-lo-HIM*, nicht „elo-im“. Am Ende eines Wortes ist es fast immer stumm.
 - *g*: immer wie in „gut“, auch vor *i* und *é*: **gibbōř**.
 - *s*: immer scharf wie in „Wasser“, auch am Wortanfang und zwischen zwei Vokalen. **ḥèsèd** hat nicht das weiche *s* aus „Hose“.

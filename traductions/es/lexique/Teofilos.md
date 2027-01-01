@@ -27,3 +27,5 @@ El autor lo llama «*muy excelente*» (*Lucas* 1:3). En *Hechos*, se habla así 
 G2321 · Θεόφιλος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Θεόφιλος.
+
+Nature : personne

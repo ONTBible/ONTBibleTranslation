@@ -30,3 +30,5 @@ Der Mann aus dieser Sippe: [[Ḥushay|Ḥūshay]]. Die Nachbarstadt: [[Bet-ʾEl|
 ## Source
 
 757 · אַרְכִּי
+
+Nature : peuple

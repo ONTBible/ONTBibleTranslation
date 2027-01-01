@@ -1,4 +1,4 @@
-# Bèřèkhyāh, hijo de ʾĀsāʾ
+# BèřèkhYāh, hijo de ʾĀsāʾ
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
 
 ## La aldea de los cantores
 
-Bèřèkhyāh cierra la lista de los [[Lewi|Ləwiyyim]], antes de la de los porteros. El versículo termina con estas palabras: «*que vive en las aldeas de [[Netofah|Nətofāthī]]*» (*1 Crónicas* 9:16). Pueden hablar de él, o de su abuelo [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+BèřèkhYāh cierra la lista de los [[Lewi|Ləwiyyim]], antes de la de los porteros. El versículo termina con estas palabras: «*que vive en las aldeas de [[Netofah|Nətofāthī]]*» (*1 Crónicas* 9:16). Pueden hablar de él, o de su abuelo [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-En esas aldeas vivían cantores. El día en que se celebra la muralla de [[Yerushalayim|Yəřūshālayim]], por fin reconstruida, van a buscarlos hasta allí (*Nehemías* 12:28). El versículo no dice si Bèřèkhyāh cantaba.
+En esas aldeas vivían cantores. El día en que se celebra la muralla de [[Yerushalayim|Yəřūshālayim]], por fin reconstruida, van a buscarlos hasta allí (*Nehemías* 12:28). El versículo no dice si BèřèkhYāh cantaba.
 
 ## Ver también
 
@@ -26,9 +26,9 @@ Su casa: [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], su padre.
 
 Otras tres personas lo llevan.
 
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, hijo de Məshézavʾél]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, hijo de Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, hijo de ʿIddōʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, hijo de MəshézavʾÉl]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, hijo de Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, hijo de ʿIddōʾ]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · בֶּרֶכְיָה
 
 Varias personas llevan este nombre; el número 1296 es el de todas ellas.
+
+Nature : personne

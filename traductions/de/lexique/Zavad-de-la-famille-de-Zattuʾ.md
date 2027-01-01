@@ -36,3 +36,5 @@ Fünf weitere Personen tragen ihn.
 — · זָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 2066 gehört ihnen allen.
+
+Nature : personne

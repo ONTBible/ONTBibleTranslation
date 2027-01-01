@@ -10,7 +10,7 @@
 
 “What country are you from?” That is what the old form of this word, *podapos*, used to ask. Later, (*potapos* / ποταπός) asked something else: “of what kind?”. ==Where you come from became what you are like.==
 
-The word often comes with surprise. The wind has dropped, the sea has grown calm, and the men say: “Potapos *is this one, that even the winds and the sea obey him?*” (*Matthew* 8:27). A disciple points to the Temple: “*Teacher, look,* potapoi *stones and* potapai *buildings!*” (*Mark* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]], greeted by [[Gavriʾel|Gavřīʾél]], is troubled and wonders “potapos *this greeting could be*” (*Luke* 1:29).
+The word often comes with surprise. The wind has dropped, the sea has grown calm, and the men say: “Potapos *is this one, that even the winds and the sea obey him?*” (*Matthew* 8:27). A disciple points to the Temple: “*Teacher, look,* potapoi *stones and* potapai *buildings!*” (*Mark* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]], greeted by [[Gavriʾel|GavřīʾÉl]], is troubled and wonders “potapos *this greeting could be*” (*Luke* 1:29).
 
 One letter uses it to ask for a way of living: since all this is to come apart, “potapous *must you be*” (*2 Peter* 3:11).
 

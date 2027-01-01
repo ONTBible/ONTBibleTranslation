@@ -13,7 +13,7 @@
 
 ## 第三个兄弟
 
-Məřāřī（默喇¯哩¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）三个儿子里最小的。他和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）一家下到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆；*创世记* 46:11）。他有两个儿子，[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）和 [[Mushi|Mūshī]]（穆¯席¯；*出埃及记* 6:19）。*历代志上* 24:26-27 又给他加上一个，[[Yaʿaziyyahu|Yaʿăziyyāhū]]（雅亚˘济伊雅¯胡¯）。
+Məřāřī（默喇¯哩¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）三个儿子里最小的。他和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）一家下到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆；*创世记* 46:11）。他有两个儿子，[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）和 [[Mushi|Mūshī]]（穆¯席¯；*出埃及记* 6:19）。*历代志上* 24:26-27 又给他加上一个，[[Yaʿaziyyahu|YaʿăziYYāhū]]（雅亚˘济伊雅¯胡¯）。
 
 ## 最重的担子
 
@@ -31,13 +31,13 @@ Məřāřī（默喇¯哩¯）的子孙得到十二座城，在 [[Reʾuven|Řə�
 
 ## 守门，唱歌，监工
 
-在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），**YHWH** 的殿里，Məřāřī（默喇¯哩¯）家有一个人叫 [[ʾEtan-fils-de-Qishi|ʾÉthān]]（埃撒¯恩），在 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）左边唱歌（*历代志上* 6:29 (6:44)）。[[Ḥosah|Ḥosāh]]（豁萨¯°）和他的儿子们看守西边的一道门（*历代志上* 26:10-16）。在 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的时代，人们整修殿宇，这一家有两个人监督工匠（*历代志下* 34:12）。
+在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），**YHWH** 的殿里，Məřāřī（默喇¯哩¯）家有一个人叫 [[ʾEtan-fils-de-Qishi|ʾÉthān]]（埃撒¯恩），在 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）左边唱歌（*历代志上* 6:29 (6:44)）。[[Ḥosah|Ḥosāh]]（豁萨¯°）和他的儿子们看守西边的一道门（*历代志上* 26:10-16）。在 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的时代，人们整修殿宇，这一家有两个人监督工匠（*历代志下* 34:12）。
 
 ## 在河边
 
 几个世纪以后，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）带着一群人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来。他在一条河边停了三天，看看都有谁在。他找到了几位 **kohănīm**（科哈˘尼¯姆），可是“[[Lewi|Léwī]]（莱威¯）*的子孙，我一个也没有找到*”（*以斯拉记* 8:15）。
 
-他就派人去找。来了三十八个人：先是 [[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）家的 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°）和他的亲族，然后是“*Məřāřī（默喇¯哩¯）子孙中的*” [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（海˘沙弗雅¯°）和 [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]（耶沙鄂雅¯°），以及他们的亲族（*以斯拉记* 8:18-19）。[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）是 Məřāřī（默喇¯哩¯）的儿子，所以那里提到名字的 [[Lewi|Léwī]]（莱威¯）子孙，全都出自这一家。
+他就派人去找。来了三十八个人：先是 [[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）家的 [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]（谢嘞伏雅¯°）和他的亲族，然后是“*Məřāřī（默喇¯哩¯）子孙中的*” [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（海˘沙弗雅¯°）和 [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]]（耶沙鄂雅¯°），以及他们的亲族（*以斯拉记* 8:18-19）。[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）是 Məřāřī（默喇¯哩¯）的儿子，所以那里提到名字的 [[Lewi|Léwī]]（莱威¯）子孙，全都出自这一家。
 
 ## 另见
 
@@ -45,7 +45,7 @@ Məřāřī（默喇¯哩¯）的子孙得到十二座城，在 [[Reʾuven|Řə�
 
 兄弟姐妹：[[Gereshon|Géřəshōn]]（盖叻硕¯恩）、[[Qehat|Qəhāth]]（客哈¯思）和 [[Yokheved|Yōkhèvèd]]（约¯淮苇德）。
 
-儿女：[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）、[[Mushi|Mūshī]]（穆¯席¯）和 [[Yaʿaziyyahu|Yaʿăziyyāhū]]（雅亚˘济伊雅¯胡¯）。
+儿女：[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）、[[Mushi|Mūshī]]（穆¯席¯）和 [[Yaʿaziyyahu|YaʿăziYYāhū]]（雅亚˘济伊雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -56,3 +56,5 @@ Məřāřī（默喇¯哩¯）的子孙得到十二座城，在 [[Reʾuven|Řə�
 ## Source
 
 4847 · מְרָרִי
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 12 des 13 emplois comparés rendent un seul verbe, (*bāsař* / בָּשַׂר | *euangelizō* / εὐαγγελίζω), « porter une nouvelle ». Le lien est serré dans les deux sens : ce verbe hébreu devient presque toujours *euangelizō*.
 
-Celui qui le fait s'appelle le **məvasséř**. [[Yeshaʿyahu|Yəshaʿyāhū]] regarde ses pieds sur les montagnes : il fait entendre le **shālōm**, et il dit à [[Tsiyyon|Tsiyyōn]] : « *Ton* **ʾĔlohīm** *règne* » (*Ésaïe* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] cite ce verset au pluriel : « *Qu'ils sont beaux, les pieds de ceux qui* euangelizomenōn *de bonnes choses !* » (*Romains* 10:15).
+Celui qui le fait s'appelle le **məvasséř**. [[Yeshaʿyahu|YəshaʿYāhū]] regarde ses pieds sur les montagnes : il fait entendre le **shālōm**, et il dit à [[Tsiyyon|Tsiyyōn]] : « *Ton* **ʾĔlohīm** *règne* » (*Ésaïe* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] cite ce verset au pluriel : « *Qu'ils sont beaux, les pieds de ceux qui* euangelizomenōn *de bonnes choses !* » (*Romains* 10:15).
 
 ### Aux pauvres
 

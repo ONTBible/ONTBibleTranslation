@@ -34,3 +34,5 @@ Unos cuatro siglos después, unas personas que huyen hacia [[Mitsrayim|Mitsřayi
 — · כִּמְהָם
 
 El número 3643 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

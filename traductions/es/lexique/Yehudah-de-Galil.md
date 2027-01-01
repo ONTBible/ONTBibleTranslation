@@ -16,7 +16,7 @@
 
 Los romanos cuentan a los habitantes del país. Es en ese momento cuando Yəhūdāh, un hombre de [[Galil|Gālīl]], se levanta y arrastra gente tras de sí (*Hechos de los Apóstoles* 5:37).
 
-Es [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], un maestro de la *tōřāh*, quien lo cuenta ante el gran consejo de [[Yerushalayim|Yəřūshālayim]]. Lo añade a un primer ejemplo, el de [[Teudas|Theudas]]. También Yəhūdāh pereció, y todos los que lo seguían fueron dispersados. El texto no dice cómo murió.
+Es [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], un maestro de la *tōřāh*, quien lo cuenta ante el gran consejo de [[Yerushalayim|Yəřūshālayim]]. Lo añade a un primer ejemplo, el de [[Teudas|Theudas]]. También Yəhūdāh pereció, y todos los que lo seguían fueron dispersados. El texto no dice cómo murió.
 
 ## En griego
 
@@ -54,3 +54,5 @@ Otras once personas lo llevan.
 G2455 · Ἰούδας
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

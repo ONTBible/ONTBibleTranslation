@@ -19,7 +19,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 ### „Dein **Shém** werde abgesondert“
 
-„*Unser Vater, der du in den* **shāmayim** *bist,* hagiasthētō *dein* **Shém**“ (*Matthäus* 6:9). „Geheiligt werde dein Name“ ist so vertraut, dass man es nicht mehr hört. Niemand macht hier den **Shém** besser: Man bittet, dass mit ihm umgegangen wird wie mit etwas, das abgesondert ist. Bei [[Yeḥezqeʾl|Yəḥèzqéʾl]] sagt **YHWH**, dass er es selbst tun wird, mit dem Verb *qādash*, für seinen **Shém**, der unter den **gōyim** entweiht wurde (*Ezechiel* 36:23).
+„*Unser Vater, der du in den* **shāmayim** *bist,* hagiasthētō *dein* **Shém**“ (*Matthäus* 6:9). „Geheiligt werde dein Name“ ist so vertraut, dass man es nicht mehr hört. Niemand macht hier den **Shém** besser: Man bittet, dass mit ihm umgegangen wird wie mit etwas, das abgesondert ist. Bei [[Yeḥezqeʾl|YəḥèzqÉʾl]] sagt **YHWH**, dass er es selbst tun wird, mit dem Verb *qādash*, für seinen **Shém**, der unter den **gōyim** entweiht wurde (*Ezechiel* 36:23).
 
 ### Abgesondert, um gesandt zu werden
 

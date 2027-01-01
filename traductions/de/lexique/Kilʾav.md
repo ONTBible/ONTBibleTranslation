@@ -15,7 +15,7 @@
 
 Kilʾāv ist der zweite Sohn von [[Dawid|Dāwid]], geboren in [[Ḥevron|Ḥèvřōn]]. Seine Mutter ist [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. Der Vers erinnert daran, dass sie zuerst die **ʾishshāh** von [[Naval|Nāvāl]] gewesen war, einem reichen Viehzüchter, der starb, bevor sie [[Dawid|Dāwid]] heiratete (*2. Samuel* 3:3).
 
-Die andere Liste der Söhne von [[Dawid|Dāwid]] nennt an dieser Stelle einen anderen Namen: „*der zweite, Dāniyyéʾl, von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*“ (*1. Chronik* 3:1). Derselbe Platz, dieselbe Mutter: Es ist wohl derselbe Sohn.
+Die andere Liste der Söhne von [[Dawid|Dāwid]] nennt an dieser Stelle einen anderen Namen: „*der zweite, DāniyyÉʾl, von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*“ (*1. Chronik* 3:1). Derselbe Platz, dieselbe Mutter: Es ist wohl derselbe Sohn.
 
 Er wird in keiner Erzählung genannt, nicht einmal, als seine Brüder um den Thron streiten.
 
@@ -23,7 +23,7 @@ Er wird in keiner Erzählung genannt, nicht einmal, als seine Brüder um den Thr
 
 Die Eltern: [[Dawid|Dāwid]], der Vater, und [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], die Mutter.
 
-Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
+Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]]
 ## Source
 
 3609 · כִּלְאָב
+
+Nature : personne

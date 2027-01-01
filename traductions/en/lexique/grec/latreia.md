@@ -10,7 +10,7 @@
 
 “*What is this service to you?*” the children will ask about the Passover (*Exodus* 12:26). The Hebrew says *ʿăvodāh*, service, work. There the Septuagint, the Greek translation of the Hebrew Bible, writes (*latreia* / λατρεία).
 
-Among the Greeks, it is first the condition of someone who is hired and works for another, then the service given to the gods. In our five uses, ==it is always the service given to **ʾĔlohīm**==. The **kohănīm** go into the first tent “*carrying out the* latreias” (*Hebrews* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] counts the *latreia* among the things that belong to [[Yisraʾel|Yisřāʾél]] (*Romans* 9:4).
+Among the Greeks, it is first the condition of someone who is hired and works for another, then the service given to the gods. In our five uses, ==it is always the service given to **ʾĔlohīm**==. The **kohănīm** go into the first tent “*carrying out the* latreias” (*Hebrews* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] counts the *latreia* among the things that belong to [[Yisraʾel|YisřāʾÉl]] (*Romans* 9:4).
 
 He also asks the people of [[Rome|Rōmē]] to offer their bodies as a living offering: that is “*your reasonable* latreia” (*Romans* 12:1).
 

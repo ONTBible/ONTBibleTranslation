@@ -40,3 +40,5 @@ Su **ʾishshāh**: [[Rut|Řūth]].
 ## Source
 
 4248 · מַחְלוֹן
+
+Nature : personne

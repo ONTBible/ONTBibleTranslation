@@ -26,7 +26,7 @@ Así se pone en camino [[Mosheh|Moshèh]], a los cuarenta años: le «*subió al
 
 ### Subir y bajar
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había visto en sueños a unos **malʾākhīm** que subían y bajaban (*Génesis* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma esos dos verbos, en el mismo orden, ante [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Juan* 1:51).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había visto en sueños a unos **malʾākhīm** que subían y bajaban (*Génesis* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma esos dos verbos, en el mismo orden, ante [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*Juan* 1:51).
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] los mantiene unidos hasta el final: nadie ha subido al **shāmayim**, sino el que bajó de él (*Juan* 3:13). Y la mañana en que [[Miryam-de-Migdal|Miřyām de Migdāl]] vuelve a encontrar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], él le dice: «Subo *a mi padre y al padre de ustedes*» (*Juan* 20:17).
 

@@ -16,13 +16,13 @@
 
 ʿOfřāh gehört der Familie von [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], aus dem Stamm [[Menashsheh|Mənashshèh]]. Man weiß nicht mehr, wo es lag.
 
-In jener Zeit plündern die Leute von [[Midyan|Midyān]] alle Ernten. Deshalb drischt [[Gidʿon|Gidʿōn]] seinen Weizen in einer Kelter, einer Grube, in der man sonst die Trauben tritt, damit ihn niemand sieht. Ein **malʾākh** von **YHWH**, sein Gesandter, kommt und setzt sich unter den großen Baum von ʿOfřāh. Er nennt diesen versteckten Mann „*tapferer* **gibbōř**“ und schickt ihn los, [[Yisraʾel|Yisřāʾél]] zu retten (*Richter* 6:11-14).
+In jener Zeit plündern die Leute von [[Midyan|Midyān]] alle Ernten. Deshalb drischt [[Gidʿon|Gidʿōn]] seinen Weizen in einer Kelter, einer Grube, in der man sonst die Trauben tritt, damit ihn niemand sieht. Ein **malʾākh** von **YHWH**, sein Gesandter, kommt und setzt sich unter den großen Baum von ʿOfřāh. Er nennt diesen versteckten Mann „*tapferer* **gibbōř**“ und schickt ihn los, [[Yisraʾel|YisřāʾÉl]] zu retten (*Richter* 6:11-14).
 
 [[Gidʿon|Gidʿōn]] baut dort einen Altar. Er nennt ihn „**YHWH** **shālōm**“ (*Richter* 6:24).
 
 ## Das Gold des Sieges
 
-[[Gidʿon|Gidʿōn]] gewinnt den Krieg und weigert sich, König zu werden. Aber er bittet um die goldenen Ringe, die man dem Feind abgenommen hat. Er macht daraus einen *ʾéfōd*, einen heiligen Gegenstand, und stellt ihn in ʿOfřāh auf. Ganz [[Yisraʾel|Yisřāʾél]] kommt und wendet sich diesem Gegenstand zu, und er wird „*eine Falle für [[Gidʿon|Gidʿōn]] und für sein Haus*“ (*Richter* 8:27).
+[[Gidʿon|Gidʿōn]] gewinnt den Krieg und weigert sich, König zu werden. Aber er bittet um die goldenen Ringe, die man dem Feind abgenommen hat. Er macht daraus einen *ʾéfōd*, einen heiligen Gegenstand, und stellt ihn in ʿOfřāh auf. Ganz [[Yisraʾel|YisřāʾÉl]] kommt und wendet sich diesem Gegenstand zu, und er wird „*eine Falle für [[Gidʿon|Gidʿōn]] und für sein Haus*“ (*Richter* 8:27).
 
 Er stirbt im Alter, und man begräbt ihn in ʿOfřāh, im Grab seines Vaters [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]].
 
@@ -43,3 +43,5 @@ Das Haus: [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]], [[Gidʿon|Gidʿōn]], [[ʾAvime
 ## Source
 
 6084 · עָפְרָה
+
+Nature : lieu

@@ -40,3 +40,5 @@
 ## Source
 
 5611 · סְפָר
+
+Nature : lieu

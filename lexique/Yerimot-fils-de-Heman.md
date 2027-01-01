@@ -20,7 +20,7 @@ Yəřīmōth est le cinquième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniq
 
 Sa maison : [[Heman-le-chanteur|Hémān]] son père.
 
-Ses frères : [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] et [[Hotir|Hōthīř]], et d'autres.
+Ses frères : [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] et [[Hotir|Hōthīř]], et d'autres.
 
 ## Le même nom
 
@@ -30,8 +30,8 @@ Six autres personnes le portent.
 - [[Yerimot-fils-de-Belaʿ|Yəřīmōth, fils de Bèlaʿ]]
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, fils de Dāwid]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, fils de Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, fils de ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, surveillant sous Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, fils de ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Six autres personnes le portent.
 — · יְרִימוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 3406 est le leur à toutes.
+
+Nature : personne

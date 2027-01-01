@@ -36,3 +36,5 @@
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

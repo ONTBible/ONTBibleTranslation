@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, Vater von Shəkhanyāh
+# YaḥăzīʾÉl, Vater von ShəkhanYāh
 
 ## Aussprache
 
@@ -9,22 +9,22 @@
 
 ## Der **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“. **ʾÉl** ist ein Name Gottes.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“. **ʾÉl** ist ein Name Gottes.
 
 ## Der Vater eines Oberhaupts, aber welches?
 
-Dreihundert Männer verlassen [[Bavel|Bāvèl]] mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], „*von den Söhnen von [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], der Sohn von Yaḥăzīʾél*“ (*Esra* 8:5). Der Satz lässt sich auf zwei Arten verstehen.
+Dreihundert Männer verlassen [[Bavel|Bāvèl]] mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], „*von den Söhnen von [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], der Sohn von YaḥăzīʾÉl*“ (*Esra* 8:5). Der Satz lässt sich auf zwei Arten verstehen.
 
-Yaḥăzīʾél kann der Vater von [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]] sein, der der Familie seinen Namen gegeben hat. Er kann auch der Vater des Oberhaupts dieser Gruppe sein, dessen Name dann fehlen würde. Fast überall sonst nennt die Liste zuerst die Familie, dann das Oberhaupt, dann dessen Vater.
+YaḥăzīʾÉl kann der Vater von [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]] sein, der der Familie seinen Namen gegeben hat. Er kann auch der Vater des Oberhaupts dieser Gruppe sein, dessen Name dann fehlen würde. Fast überall sonst nennt die Liste zuerst die Familie, dann das Oberhaupt, dann dessen Vater.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, Bogenschütze aus Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, Sohn von Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, Sohn von Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén mit der Trompete]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, Bogenschütze aus Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, Sohn von ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, Sohn von Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén mit der Trompete]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · יַחֲזִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3166 gehört ihnen allen.
+
+Nature : personne

@@ -26,3 +26,5 @@ Los hijos de Ḥařshāʾ son servidores del templo. Vuelven de [[Bavel|Bāvèl]
 ## Source
 
 2797 · חַרְשָׁא
+
+Nature : personne

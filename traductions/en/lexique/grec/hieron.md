@@ -14,7 +14,7 @@
 
 People go in through gates, they walk there, they teach there, they sell animals there. The (*hieron* / ἱερόν) is the consecrated place as a whole, courtyards included. The word is the adjective *hieros*, “consecrated”, turned into a noun.
 
-The Greek of the New Testament has a second word, *naos*, for the building of the sanctuary. English Bibles often say “temple” for both, and it is easy to get lost. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] goes into the *naos* to burn the incense, and the people stay outside (*Luke* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], on the other hand, “*went into the* hieron *and threw out all those who were selling and buying in the* hierō” (*Matthew* 21:12). So the sellers' tables and seats are in the precinct, not in the sanctuary.
+The Greek of the New Testament has a second word, *naos*, for the building of the sanctuary. English Bibles often say “temple” for both, and it is easy to get lost. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] goes into the *naos* to burn the incense, and the people stay outside (*Luke* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], on the other hand, “*went into the* hieron *and threw out all those who were selling and buying in the* hierō” (*Matthew* 21:12). So the sellers' tables and seats are in the precinct, not in the sanctuary.
 
 ### People teach there, people pray there
 

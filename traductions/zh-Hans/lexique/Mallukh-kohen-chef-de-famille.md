@@ -14,11 +14,11 @@
 
 ## 二十二个里的第五个
 
-Mallūkh（玛勒鲁¯赫）是一位 **kohén**（科亥恩），在圣所服务的人。[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）带着第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的时候，有二十二位 **kohănīm**（科哈˘尼¯姆）的首领同行。Mallūkh（玛勒鲁¯赫）是第五个，在 [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]]（阿˘玛尔雅¯°）和 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什）之间（*尼希米记* 12:2）。
+Mallūkh（玛勒鲁¯赫）是一位 **kohén**（科亥恩），在圣所服务的人。[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）带着第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的时候，有二十二位 **kohănīm**（科哈˘尼¯姆）的首领同行。Mallūkh（玛勒鲁¯赫）是第五个，在 [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]]（阿˘玛尔雅¯°）和 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什）之间（*尼希米记* 12:2）。
 
 在他以后，[[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]]（约¯纳¯撒¯恩）带领这个家族。在那一节里，Mallūkh（玛勒鲁¯赫）的名字写法不同，多了一个字母，而诵读的传统又提出另一种形式（*尼希米记* 12:14）。
 
-## 在 Nəḥèmyāh（讷鹤姆雅¯°）的文书上
+## 在 NəḥèmYāh（讷鹤姆雅¯°）的文书上
 
 有一个 Mallūkh（玛勒鲁¯赫）在百姓的誓约上盖印，是 **kohănīm**（科哈˘尼¯姆）中的第九个（*尼希米记* 10:5 (10:4)）。离归来那时已经过了许多年。这也许是一个孙子，也许是这个家族用祖先的名字签名。
 
@@ -31,7 +31,7 @@ Mallūkh（玛勒鲁¯赫）是一位 **kohén**（科亥恩），在圣所服�
 - [[Mallukh-de-la-famille-de-Bani|Bānī（巴¯尼¯）家族的 Mallūkh（玛勒鲁¯赫）]]
 - [[Mallukh-de-la-famille-de-Ḥarim|Ḥāřim（海¯哩姆）家族的 Mallūkh（玛勒鲁¯赫）]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh（玛勒鲁¯赫），在誓约上签名的百姓首领]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（玛勒鲁¯赫），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（玛勒鲁¯赫），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Mallūkh（玛勒鲁¯赫）是一位 **kohén**（科亥恩），在圣所服�
 — · מַלּוּךְ
 
 叫这个名字的不止一个人；编号 4409 是他们共用的。
+
+Nature : personne

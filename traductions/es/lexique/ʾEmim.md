@@ -36,3 +36,5 @@ Dónde: en [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]].
 368 · אֵימִים
 
 Este nombre se lee en *Génesis* 14:5.
+
+Nature : peuple

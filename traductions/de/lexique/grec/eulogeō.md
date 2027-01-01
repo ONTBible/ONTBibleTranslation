@@ -20,7 +20,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat es fü
 
 Es geht nach unten. **ʾĔlohīm** hat seinen Knecht gesandt, „eulogounta *euch, indem er jeden von euch von seinen Bosheiten abbringt*“ (*Apostelgeschichte* 3:26).
 
-Es geht auch nach oben. Der Mund von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] öffnet sich, und er spricht, „eulogōn **ʾĔlohīm**“ (*Lukas* 1:64). Vor fünf Broten und zwei Fischen blickt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zum **shāmayim** auf, dann „eulogēsen *er, brach die Brote und gab sie den Jüngern*“ (*Matthäus* 14:19).
+Es geht auch nach oben. Der Mund von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] öffnet sich, und er spricht, „eulogōn **ʾĔlohīm**“ (*Lukas* 1:64). Vor fünf Broten und zwei Fischen blickt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zum **shāmayim** auf, dann „eulogēsen *er, brach die Brote und gab sie den Jüngern*“ (*Matthäus* 14:19).
 
 Und es geht von einem Menschen zum anderen. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] ruft [[Miryam-mère-de-Yeshuaʿ|Miřyām]] zu: „Eulogēmenē *bist du unter den* **nāshīm**“ (*Lukas* 1:42). Und [[Shaʾul-de-Tarsos|Shāʾūl]] dehnt es auf die aus, die Böses tun: „Eulogeite *die, die euch verfolgen,* eulogeite *und verflucht nicht*“ (*Römer* 12:14).
 

@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · שׁוּתֶלַח
 
 Plusieurs personnes portent ce nom ; le numéro 7803 est le leur à toutes.
+
+Nature : personne

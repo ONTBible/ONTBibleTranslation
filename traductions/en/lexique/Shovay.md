@@ -24,3 +24,5 @@ The family of Shovāy closes the short list of the gatekeepers who came back fro
 ## Source
 
 7630 · שֹׁבָי
+
+Nature : personne

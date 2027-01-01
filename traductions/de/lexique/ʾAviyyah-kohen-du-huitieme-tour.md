@@ -1,4 +1,4 @@
-# ʾĂviyyāh, kohén der achten Dienstabteilung
+# ʾĂviYYāh, kohén der achten Dienstabteilung
 
 ## Aussprache
 
@@ -11,32 +11,32 @@
 
 ## Der **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה) bedeutet „Yāh ist mein Vater“. Yāh ist eine Kurzform von **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה) bedeutet „Yāh ist mein Vater“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Tausend Jahre später
 
-Zur Zeit von [[Dawid|Dāwid]] gibt das Los ʾĂviyyāh die achte Dienstabteilung der **kohănīm** (*1. Chronik* 24:10). Er scheint nur ein Name unter vierundzwanzig zu sein.
+Zur Zeit von [[Dawid|Dāwid]] gibt das Los ʾĂviYYāh die achte Dienstabteilung der **kohănīm** (*1. Chronik* 24:10). Er scheint nur ein Name unter vierundzwanzig zu sein.
 
-Ungefähr tausend Jahre danach, zur Zeit von Herodes, gibt es die Dienstabteilungen immer noch. *Lukas* 1:5 stellt einen **kohén** namens [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] so vor: Er ist „*aus der Dienstabteilung von ʾĂviyyāh*“. Er wird der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute in den [[Yarden|Yařdén]] taucht. Während seine Gruppe Dienst hat, geht er in das Haus von **YHWH**, um den Weihrauch zu verbrennen (*Lukas* 1:8-9).
+Ungefähr tausend Jahre danach, zur Zeit von Herodes, gibt es die Dienstabteilungen immer noch. *Lukas* 1:5 stellt einen **kohén** namens [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] so vor: Er ist „*aus der Dienstabteilung von ʾĂviYYāh*“. Er wird der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute in den [[Yarden|Yařdén]] taucht. Während seine Gruppe Dienst hat, geht er in das Haus von **YHWH**, um den Weihrauch zu verbrennen (*Lukas* 1:8-9).
 
 ## Auf Griechisch
 
 *a-bi-A* — betont wird *A*.
 
-*Lukas* 1:5 schreibt (*Abia* / Ἀβιά) für (*ʾĂviyyāh* / אֲבִיָּה). Das *v* wird zu einem *b*, und das stumme *h* am Ende verschwindet.
+*Lukas* 1:5 schreibt (*Abia* / Ἀβιά) für (*ʾĂviYYāh* / אֲבִיָּה). Das *v* wird zu einem *b*, und das stumme *h* am Ende verschwindet.
 
-Derselbe Vers nennt [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. Beide Namen enden im Hebräischen auf *-yāh*, im Griechischen aber nicht auf dieselbe Weise: *Zakharias* hat ein *s* bekommen, *Abia* hat nichts bekommen.
+Derselbe Vers nennt [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]. Beide Namen enden im Hebräischen auf *-yāh*, im Griechischen aber nicht auf dieselbe Weise: *Zakharias* hat ein *s* bekommen, *Abia* hat nichts bekommen.
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, Frau von Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, Sohn von Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, Sohn von Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, Sohn von Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, Sohn von Řəḥavʿām]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén, aus Bāvèl zurückgekehrt]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, Frau von Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, Sohn von Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, Sohn von ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, Sohn von Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, Sohn von Řəḥavʿām]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén, aus Bāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Sechs weitere Personen tragen ihn.
 G7 · Ἀβιά
 
 Mehrere Personen tragen diesen Namen; die Nummer 29 gehört ihnen allen.
+
+Nature : personne

@@ -38,3 +38,5 @@ One other person bears it.
 — · חוֹרִי
 
 Several people bear this name; the number 2753 belongs to all of them.
+
+Nature : personne

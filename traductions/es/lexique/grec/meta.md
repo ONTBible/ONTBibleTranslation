@@ -18,7 +18,7 @@ Delante de vocal se acorta en *met'*, o en *meth'* si la vocal lleva un soplo.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo muestra bien. De 1157 usos comparados, 657 traducen (*ʿim* / עִם | *meta* / μετά), «con», y 253 traducen (*ʾaḥař* / אַחַר | *meta* / μετά), «después». En hebreo ==son dos palabras distintas==.
 
-[[Mattityahu|Mattithyāhū]] cita un nombre que contiene la primera, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], y lo traduce: «meth' *nosotros* **ʾĔlohīm**» (*Mateo* 1:23). Su libro se cierra con la misma palabra, en primera persona: «*Yo estoy* meth' *ustedes todos los días*» (*Mateo* 28:20).
+[[Mattityahu|MattithYāhū]] cita un nombre que contiene la primera, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], y lo traduce: «meth' *nosotros* **ʾĔlohīm**» (*Mateo* 1:23). Su libro se cierra con la misma palabra, en primera persona: «*Yo estoy* meth' *ustedes todos los días*» (*Mateo* 28:20).
 
 ### A la mesa, en guerra
 

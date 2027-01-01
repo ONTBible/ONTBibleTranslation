@@ -1,4 +1,4 @@
-# Səřāyāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子
+# SəřāYāh（瑟喇¯雅¯°），Qənaz（客纳兹）的儿子
 
 ## 读音
 
@@ -10,17 +10,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Səřāyāh* / שְׂרָיָה）（瑟喇¯雅¯°）。这个名字的意思是“**YHWH** 坚立不动”。它的结尾是 *Yāh*，**YHWH** 的简短形式。
+（*SəřāYāh* / שְׂרָיָה）（瑟喇¯雅¯°）。这个名字的意思是“**YHWH** 坚立不动”。它的结尾是 *Yāh*，**YHWH** 的简短形式。
 
-## ʿOthnīʾél（俄思尼¯埃勒）的兄弟
+## ʿOthnīʾÉl（俄思尼¯埃勒）的兄弟
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）有两个儿子（*历代志上* 4:13）。[[ʿOtniʾel|ʿOthnīʾél]]（俄思尼¯埃勒）夺取了一座城，解救了自己的百姓。关于 Səřāyāh（瑟喇¯雅¯°），没有打仗的故事。但他是 [[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）的父亲，而 [[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）是工匠谷的祖先，“*因为他们都是工匠*”（*历代志上* 4:14）。同一家里，一个兄弟留下了战士的名声，另一个留下了一群手艺人。
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）有两个儿子（*历代志上* 4:13）。[[ʿOtniʾel|ʿOthnīʾÉl]]（俄思尼¯埃勒）夺取了一座城，解救了自己的百姓。关于 SəřāYāh（瑟喇¯雅¯°），没有打仗的故事。但他是 [[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）的父亲，而 [[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）是工匠谷的祖先，“*因为他们都是工匠*”（*历代志上* 4:14）。同一家里，一个兄弟留下了战士的名声，另一个留下了一群手艺人。
 
 ## 另见
 
 家人：父亲 [[Qenaz-pere-de-ʿOtniʾel|Qənaz]]（客纳兹）。
 
-兄弟：[[ʿOtniʾel|ʿOthnīʾél]]（俄思尼¯埃勒）。
+兄弟：[[ʿOtniʾel|ʿOthnīʾÉl]]（俄思尼¯埃勒）。
 
 儿子：[[Yoʾav-fils-de-Serayah|Yōʾāv]]（约¯阿¯弗）。
 
@@ -28,12 +28,12 @@
 
 另有六个人也叫这个名字。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（瑟喇¯雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh（瑟喇¯雅¯°），Néřiyyāh（内哩伊雅¯°）的儿子]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh（瑟喇¯雅¯°），ʿĂsīʾél（亚˘西¯埃勒）的儿子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh（瑟喇¯雅¯°），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh（瑟喇¯雅¯°），NéřiYYāh（内哩伊雅¯°）的儿子]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh（瑟喇¯雅¯°），Tanḥumèth（塔恩户麦思）的儿子]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh（瑟喇¯雅¯°），ʿĂsīʾÉl（亚˘西¯埃勒）的儿子]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh（瑟喇¯雅¯°），Dāwid（达¯威德）的书记]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh（瑟喇¯雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@
 — · שְׂרָיָה
 
 叫这个名字的不止一个人；编号 8304 是他们共用的。
+
+Nature : personne

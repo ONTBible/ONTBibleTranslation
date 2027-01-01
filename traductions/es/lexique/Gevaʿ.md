@@ -22,7 +22,7 @@ Gèvaʿ está en el país de [[Binyamin|Binyāmin]], a unos diez kilómetros al 
 
 ## La frontera
 
-Cuando el reino se parte en dos, Gèvaʿ queda en el límite. [[Baʿshaʾ|Baʿshāʾ]], rey de [[Yisraʾel|Yisřāʾél]], fortifica [[Ramah|Řāmāh]] para cerrar el camino. [[ʾAsaʾ|ʾĀsāʾ]], rey de [[Yehudah|Yəhūdāh]], paga al rey de [[ʾAram|ʾĂřām]] para que ataque a [[Baʿshaʾ|Baʿshāʾ]], que tiene que irse. [[ʾAsaʾ|ʾĀsāʾ]] toma las piedras y la madera que quedaron allí, y con ellas construye Gèvaʿ y [[Mitspah|Mitspāh]] (*1 Reyes* 15:22).
+Cuando el reino se parte en dos, Gèvaʿ queda en el límite. [[Baʿshaʾ|Baʿshāʾ]], rey de [[Yisraʾel|YisřāʾÉl]], fortifica [[Ramah|Řāmāh]] para cerrar el camino. [[ʾAsaʾ|ʾĀsāʾ]], rey de [[Yehudah|Yəhūdāh]], paga al rey de [[ʾAram|ʾĂřām]] para que ataque a [[Baʿshaʾ|Baʿshāʾ]], que tiene que irse. [[ʾAsaʾ|ʾĀsāʾ]] toma las piedras y la madera que quedaron allí, y con ellas construye Gèvaʿ y [[Mitspah|Mitspāh]] (*1 Reyes* 15:22).
 
 Para decir «todo el reino de [[Yehudah|Yəhūdāh]]», se dice entonces «*de Gèvaʿ a [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]*» (*2 Reyes* 23:8).
 
@@ -43,3 +43,5 @@ Enfrente: [[Mikhmas|Mikhmās]]. Los que acampan en ella: [[Shaʾul-fils-de-Qish|
 ## Source
 
 1387 · גֶּבַע
+
+Nature : lieu

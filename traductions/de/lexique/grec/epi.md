@@ -14,7 +14,7 @@ Vor einem Vokal verliert es sein Ende: *ep'*. Vor einem *h* wird es zu *ef'*.
 
 ### Was über jemanden kommt
 
-Auch eine Angst, eine Kraft, ein Unglück können über einen Menschen kommen. Vor dem **malʾākh** „*fiel Furcht* ep' *ihn*“, sagt Lukas von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Lukas* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] erzählt, er habe die **Řūaḥ** wie eine Taube herabkommen sehen, „*und sie blieb* ep' *ihm*“ (*Johannes* 1:32).
+Auch eine Angst, eine Kraft, ein Unglück können über einen Menschen kommen. Vor dem **malʾākh** „*fiel Furcht* ep' *ihn*“, sagt Lukas von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Lukas* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] erzählt, er habe die **Řūaḥ** wie eine Taube herabkommen sehen, „*und sie blieb* ep' *ihm*“ (*Johannes* 1:32).
 
 Von „auf“ kommt man zu „gegen“, so in einem gespaltenen Haus: „*drei* epi *zwei und zwei* epi *drei*“ (*Lukas* 12:52). Man kommt auch zu „noch dazu“: „*Trauer* epi *Trauer*“ (*Philipper* 2:27).
 
@@ -22,7 +22,7 @@ Von „auf“ kommt man zu „gegen“, so in einem gespaltenen Haus: „*drei* 
 
 Ein Gefühl beruht auf seiner Ursache. Die Zuhörer von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sind betroffen „epi *seine Lehre*“ (*Markus* 1:22): Im Deutschen sagt man hier „über“.
 
-Mit der Zeit ist es genauso. *Epi* mit dem Namen eines Mannes heißt „zur Zeit von“: Viele Aussätzige lebten in [[Yisraʾel|Yisřāʾél]] „ep' [[ʾElishaʿ|ʾĔlīshāʿ]], *dem* **nāvīʾ**“ (*Lukas* 4:27).
+Mit der Zeit ist es genauso. *Epi* mit dem Namen eines Mannes heißt „zur Zeit von“: Viele Aussätzige lebten in [[Yisraʾel|YisřāʾÉl]] „ep' [[ʾElishaʿ|ʾĔlīshāʿ]], *dem* **nāvīʾ**“ (*Lukas* 4:27).
 
 ### Das hebräische ʿal
 

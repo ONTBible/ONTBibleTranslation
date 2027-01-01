@@ -1,4 +1,4 @@
-# ʾĂtsalyāhū
+# ʾĂtsalYāhū
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*ʾĂtsalyāhū* / אֲצַלְיָהוּ). Der Name bedeutet „Yāh hat beiseitegelegt, hat vorbehalten“. *Yāhū*, am Ende, ist eine Form von **YHWH**.
+(*ʾĂtsalYāhū* / אֲצַלְיָהוּ). Der Name bedeutet „Yāh hat beiseitegelegt, hat vorbehalten“. *Yāhū*, am Ende, ist eine Form von **YHWH**.
 
 ## Zwischen einem Vater und einem Sohn
 
-Im achtzehnten Jahr seiner Herrschaft schickt [[Yoʾshiyyahu|Yoʾshiyyāhū]] seinen Schreiber zum Tempel. Der Text stellt diesen Schreiber mit zwei Generationen vor: „[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, Sohn von ʾĂtsalyāhū, Sohn von [[Meshullam-grand-pere-de-Shafan|Məshullām]]*“ (*2. Könige* 22:3).
+Im achtzehnten Jahr seiner Herrschaft schickt [[Yoʾshiyyahu|YoʾshiYYāhū]] seinen Schreiber zum Tempel. Der Text stellt diesen Schreiber mit zwei Generationen vor: „[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, Sohn von ʾĂtsalYāhū, Sohn von [[Meshullam-grand-pere-de-Shafan|Məshullām]]*“ (*2. Könige* 22:3).
 
-ʾĂtsalyāhū ist der Mann in der Mitte. *2. Chronik* 34:8 nennt ihn auch, lässt aber den Großvater weg. Durch [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] kennt man die Familie: An diesem Tag kommt er mit einem wiedergefundenen Buch zurück. Von ʾĂtsalyāhū selbst wird nichts erzählt.
+ʾĂtsalYāhū ist der Mann in der Mitte. *2. Chronik* 34:8 nennt ihn auch, lässt aber den Großvater weg. Durch [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] kennt man die Familie: An diesem Tag kommt er mit einem wiedergefundenen Buch zurück. Von ʾĂtsalYāhū selbst wird nichts erzählt.
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Der Sohn: [[Shafan-fils-d-ʾAtsalyahu|Shāfān]].
 ## Source
 
 683 · אֲצַלְיָהוּ
+
+Nature : personne

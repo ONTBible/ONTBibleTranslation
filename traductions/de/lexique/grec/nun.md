@@ -31,7 +31,7 @@ Manchmal stellt *nun* ==das, was ist, dem gegenüber, was hätte sein können==.
 
 ### Ein Tag, der da ist
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]] über eine günstige Zeit und einen Tag der Befreiung und wendet es dann auf die an, die ihn lesen: „*Siehe,* nun *ist die willkommene Zeit, siehe,* nun *ist der Tag der Befreiung*“ (*2. Korinther* 6:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]] über eine günstige Zeit und einen Tag der Befreiung und wendet es dann auf die an, die ihn lesen: „*Siehe,* nun *ist die willkommene Zeit, siehe,* nun *ist der Tag der Befreiung*“ (*2. Korinther* 6:2).
 
 ## Woher wir das wissen
 

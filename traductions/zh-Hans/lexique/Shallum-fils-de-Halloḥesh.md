@@ -15,7 +15,7 @@
 
 ## “他和他的女儿们”
 
-Shallūm（沙勒鲁¯姆）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）半个辖区的 **sař**（萨尔），也就是长官。他修自己那一段城墙，这一节还加上：“*他和他的女儿们*”（*尼希米记* 3:12）。==在整份建造者的名单里，提到的女人只有她们。==她们的名字没有写出来。另外半个辖区的长官 [[Refayah-fils-de-Ḥur|Řəfāyāh]]（叻法¯雅¯°），在稍靠上的地方干活。在别处，“女儿”有时指一座城周围的村子，有人就这样理解。但是在这里，这个词跟在一个男人的名字后面。
+Shallūm（沙勒鲁¯姆）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）半个辖区的 **sař**（萨尔），也就是长官。他修自己那一段城墙，这一节还加上：“*他和他的女儿们*”（*尼希米记* 3:12）。==在整份建造者的名单里，提到的女人只有她们。==她们的名字没有写出来。另外半个辖区的长官 [[Refayah-fils-de-Ḥur|ŘəfāYāh]]（叻法¯雅¯°），在稍靠上的地方干活。在别处，“女儿”有时指一座城周围的村子，有人就这样理解。但是在这里，这个词跟在一个男人的名字后面。
 
 ## 另见
 
@@ -27,15 +27,15 @@ Shallūm（沙勒鲁¯姆）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙�
 
 - [[Shallum-fils-de-Shaʾul|Shallum（沙勒鲁姆），Shāʾūl（沙¯乌¯勒）的儿子]]
 - [[Shallum-fils-de-Tiqwah|Shallum（沙勒鲁姆），Tiqwāh（提刻娃¯°）的儿子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），Yiřməyāhū（易尔默雅¯胡¯）父亲的兄弟]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），YiřməYāhū（易尔默雅¯胡¯）父亲的兄弟]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum（沙勒鲁姆），娶了外族女人的守门人]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），Maʿăséyāhū（玛亚˘塞雅¯胡¯）的父亲]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），Yəḥizqiyyāhū（耶希兹季伊雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），MaʿăséYāhū（玛亚˘塞雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），YəḥizqiYYāhū（耶希兹季伊雅¯胡¯）的父亲]]
 - [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shallūm（沙勒鲁¯姆）]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm（沙勒鲁¯姆），Qōřéʾ（廓¯嘞′）的儿子]]
 - [[Shallum-fils-de-Sismay|Shallūm（沙勒鲁¯姆），Sismay（西斯玛伊）的儿子]]
 - [[Shallum-fils-de-Tsadoq|Shallūm（沙勒鲁¯姆），Tsādōq（察¯多¯刻）的儿子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Shallum-fils-de-Yavesh|Shallūm（沙勒鲁¯姆），Yāvésh（雅¯韦什）的儿子]]
 
 ## 我们从哪里知道
@@ -49,3 +49,5 @@ Shallūm（沙勒鲁¯姆）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙�
 — · שַׁלּוּם
 
 叫这个名字的不止一个人；编号 7967 是他们共用的。
+
+Nature : personne

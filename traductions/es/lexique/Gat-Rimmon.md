@@ -34,3 +34,5 @@ La otra ciudad con nombre de lagar: [[Gat|Gath]]. La tribu que la da: [[Dan|Dān
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

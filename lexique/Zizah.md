@@ -29,3 +29,5 @@ Ses frères : [[Yaḥat-fils-de-Shimʿi|Yaḥath]], [[Yeʿush-fils-de-Shimʿi|Y�
 ## Source
 
 2125 · זִיזָה
+
+Nature : personne

@@ -20,7 +20,7 @@ Près d'une rivière, à [[Filippoi]], le Seigneur ouvre le **lév** de [[Ludia]
 
 La Septante, la traduction grecque de la Bible hébraïque, emploie ce verbe pour (*shāmař* / שָׁמַר | *prosekhō* / προσέχω), « garder », 16 fois sur 50 emplois comparés. L'hébreu dit : « *garde-toi* », (*hishshāmèř ləkhā* / הִשָּׁמֶר לְךָ), « *de peur que tu n'oublies* » (*Deutéronome* 4:9).
 
-La même tournure revient en grec dans la bouche de [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], devant ses collègues en colère : « prosekhete *à vous-mêmes* » (*Actes* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie contre le levain des [[Farisaioi|Pəřūshīm]], qui est l'hypocrisie (*Luc* 12:1).
+La même tournure revient en grec dans la bouche de [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], devant ses collègues en colère : « prosekhete *à vous-mêmes* » (*Actes* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie contre le levain des [[Farisaioi|Pəřūshīm]], qui est l'hypocrisie (*Luc* 12:1).
 
 ### S'attacher
 

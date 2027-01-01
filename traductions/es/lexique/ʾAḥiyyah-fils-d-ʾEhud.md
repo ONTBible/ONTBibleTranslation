@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, hijo de ʾÉhūd
+# ʾĂḥiYYāh, hijo de ʾÉhūd
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «hermano de *Yāh*». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). El nombre significa «hermano de *Yāh*». *Yāh* es una forma corta de **YHWH**.
 
 ## Una familia que cambia de ciudad
 
 *1 Crónicas* 8 hace la lista de las familias de la tribu de [[Binyamin|Binyāmin]]. La de [[ʾEḥud|ʾÉḥūd]] vive en [[Gevaʿ|Gèvaʿ]]. Luego tiene que irse: la llevan a [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]], sin que el texto diga quién la obliga (*1 Crónicas* 8:6).
 
-ʾĂḥiyyāh es nombrado justo después, entre [[Naʿaman-fils-d-ʾEhud|Naʿămān]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Crónicas* 8:7). El texto no dice nada más de él.
+ʾĂḥiYYāh es nombrado justo después, entre [[Naʿaman-fils-d-ʾEhud|Naʿămān]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Crónicas* 8:7). El texto no dice nada más de él.
 
 ## Ver también
 
@@ -29,14 +29,14 @@ Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[Geraʾ-fils-d-ʾEhud|Gé�
 
 Otras ocho personas lo llevan.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, hijo de ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, hijo de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, guardián de los tesoros]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, el Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, padre de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, escriba de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, hijo de ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, hijo de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, guardián de los tesoros]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, el Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, padre de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, escriba de Shəlomoh]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras ocho personas lo llevan.
 — · אֲחִיָּה
 
 Varias personas llevan este nombre; el número 281 es el de todas ellas.
+
+Nature : personne

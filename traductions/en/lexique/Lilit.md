@@ -12,7 +12,7 @@
 
 ## A place in the ruins
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] describes the land of [[ʾEdom|ʾĔdōm]] after its ruin. The palaces are full of thorns. Wild animals settle in them. The **sāʿīř**, the hairy one, calls to his companion. And among them: “*there too Līlīth has settled, she has found for herself a place of rest*” (*Isaiah* 34:14).
+[[Yeshaʿyahu|YəshaʿYāhū]] describes the land of [[ʾEdom|ʾĔdōm]] after its ruin. The palaces are full of thorns. Wild animals settle in them. The **sāʿīř**, the hairy one, calls to his companion. And among them: “*there too Līlīth has settled, she has found for herself a place of rest*” (*Isaiah* 34:14).
 
 ==That is all the Bible says of her.== No description, no story.
 
@@ -24,7 +24,7 @@ In [[Bavel|Bāvèl]], people feared beings called *lilû* and *lilītu*: dead pe
 
 A very old scroll found near the Salt Sea writes the word in the plural: *līliyyōth*. So it was not necessarily the name of only one.
 
-It is sometimes told that Līlīth was the first wife of **ʾĀdām**. ==That story is not in the Bible.== It was written more than a thousand years after [[Yeshaʿyahu|Yəshaʿyāhū]].
+It is sometimes told that Līlīth was the first wife of **ʾĀdām**. ==That story is not in the Bible.== It was written more than a thousand years after [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## See also
 

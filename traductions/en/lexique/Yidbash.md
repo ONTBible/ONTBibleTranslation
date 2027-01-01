@@ -12,13 +12,13 @@
 
 ## A brother from ʿÉtām
 
-Yidbāsh is the third of three brothers, with [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] and [[Yishmaʾ|Yishmāʾ]] (*1 Chronicles* 4:3). The beginning of the verse is obscure. Word for word it says: “*and these, the father of [[ʿEtam|ʿÉtām]]*”. It is understood that the three are sons of the man who founded [[ʿEtam|ʿÉtām]], or that they founded it together. [[ʿEtam|ʿÉtām]] is a town of [[Yehudah|Yəhūdāh]]. Later, King [[Reḥavʿam|Řəḥavʿām]] surrounded it with walls (*2 Chronicles* 11:6).
+Yidbāsh is the third of three brothers, with [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]] and [[Yishmaʾ|Yishmāʾ]] (*1 Chronicles* 4:3). The beginning of the verse is obscure. Word for word it says: “*and these, the father of [[ʿEtam|ʿÉtām]]*”. It is understood that the three are sons of the man who founded [[ʿEtam|ʿÉtām]], or that they founded it together. [[ʿEtam|ʿÉtām]] is a town of [[Yehudah|Yəhūdāh]]. Later, King [[Reḥavʿam|Řəḥavʿām]] surrounded it with walls (*2 Chronicles* 11:6).
 
 ## See also
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|S
 ## Source
 
 3031 · יִדְבָּשׁ
+
+Nature : personne

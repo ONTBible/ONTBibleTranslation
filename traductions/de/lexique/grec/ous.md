@@ -17,7 +17,7 @@ Der (*ous* / οὖς) ist das Ohr. Auch an Krügen und Bechern sahen die Grieche
 
 ### Wirklich hören
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dahinter fast immer (*ʾozèn* / אֹזֶן | *ous* / οὖς): an 136 von 143 verglichenen Stellen. Das Ohr kann da sein und trotzdem nicht hören. [[Yirmeyahu|Yiřməyāhū]] sagt von seinem Volk: „*Ihr* ʾozèn *ist unbeschnitten, sie können nicht achtgeben*“ (*Jeremia* 6:10).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dahinter fast immer (*ʾozèn* / אֹזֶן | *ous* / οὖς): an 136 von 143 verglichenen Stellen. Das Ohr kann da sein und trotzdem nicht hören. [[Yirmeyahu|YiřməYāhū]] sagt von seinem Volk: „*Ihr* ʾozèn *ist unbeschnitten, sie können nicht achtgeben*“ (*Jeremia* 6:10).
 
 [[Stefanos]] greift das Bild vor seinen Richtern auf: „*unbeschnitten am* **lév** *und an den* ōsin“ (*Apostelgeschichte* 7:51). Ein paar Verse später halten sie sich die *ōta* zu (*Apostelgeschichte* 7:57).
 

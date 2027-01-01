@@ -32,3 +32,5 @@
 ## Source
 
 1873 · דָּרַע
+
+Nature : personne

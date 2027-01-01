@@ -32,3 +32,5 @@
 ## Source
 
 2364 · חוּשָׁה
+
+Nature : personne · lieu

@@ -20,7 +20,7 @@
 
 ## 另见
 
-家人：父亲 [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]]（伍兹济伊雅¯°）。
+家人：父亲 [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]]（伍兹济伊雅¯°）。
 
 ## 我们从哪里知道
 
@@ -30,3 +30,5 @@
 ## Source
 
 6265 · עֲתָיָה
+
+Nature : personne

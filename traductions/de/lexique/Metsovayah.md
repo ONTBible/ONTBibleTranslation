@@ -15,13 +15,13 @@
 
 ## Das letzte Wort einer Liste
 
-Es ist der Beiname von [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]], dem allerletzten der Kämpfer von [[Dawid|Dāwid]] in der Liste von *1. Chronik* 11:47. Das Wort beendet die Liste, und es kommt nirgends sonst vor.
+Es ist der Beiname von [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl]], dem allerletzten der Kämpfer von [[Dawid|Dāwid]] in der Liste von *1. Chronik* 11:47. Das Wort beendet die Liste, und es kommt nirgends sonst vor.
 
 Es ähnelt ein wenig [[Tsovah|Tsōvāh]], einem Königreich von [[ʾAram|ʾĂřām]], gegen das [[Dawid|Dāwid]] gekämpft hat. Das ist nur eine Ähnlichkeit. Es kann auch sein, dass ein Abschreiber das Wort beschädigt hat.
 
 ## Siehe auch
 
-Der Mann, der diesen Beinamen trägt: [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]].
+Der Mann, der diesen Beinamen trägt: [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Mann, der diesen Beinamen trägt: [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél
 ## Source
 
 4677 · מְצֹבָיָה
+
+Nature : personne

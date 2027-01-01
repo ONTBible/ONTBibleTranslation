@@ -20,7 +20,7 @@ In Lustra, [[Shaʾul-de-Tarsos|Shāʾūl]] fixes his eyes on a man whose feet ar
 
 ### The face no one could look at steadily
 
-The last two uses look toward [[Sinai|Sīnay]]. The sons of [[Yisraʾel|Yisřāʾél]], writes [[Shaʾul-de-Tarsos|Shāʾūl]], “*could not fix their eyes on the face of* [[Mosheh|Moshèh]] *because of the* **kāvōd** *of his face*” (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corinthians* 3:7.
+The last two uses look toward [[Sinai|Sīnay]]. The sons of [[Yisraʾel|YisřāʾÉl]], writes [[Shaʾul-de-Tarsos|Shāʾūl]], “*could not fix their eyes on the face of* [[Mosheh|Moshèh]] *because of the* **kāvōd** *of his face*” (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corinthians* 3:7.
 
 The Hebrew tells the scene differently. [[Mosheh|Moshèh]] comes down from the mountain “*and did not know that the skin of his face was shining*” (*kī qāřan ʿōř pānāw* / כִּי קָרַן עוֹר פָּנָיו), *Exodus* 34:29. [[ʾAharon|ʾAhăřon]] and all the people see him, “*and they were afraid to come near him*” (*wa-yīřəʾū mi-gèshèth ʾélāw* / וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו), verse 30. The text does not say that they could not look: it says that they ==did not dare to come forward==. [[Shaʾul-de-Tarsos|Shāʾūl]] says something else: a gaze that cannot hold. He is not alone in telling it this way: Philo, a Jew of Alexandria from the same century, writes that their eyes could not bear the brightness that flashed from him like the rays of the sun. And the Hebrew keeps a sign that points that way: Moshèh ends up ==putting a veil over his face== (*maswèh* / מַסְוֶה), *Exodus* 34:33.
 

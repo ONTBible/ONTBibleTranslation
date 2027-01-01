@@ -1,4 +1,4 @@
-# Yaʾăzanyāh, hijo de Yiřməyāhū el Řékhāvī
+# YaʾăzanYāh, hijo de YiřməYāhū el Řékhāvī
 
 ## Pronunciación
 
@@ -10,23 +10,23 @@
 
 ## El **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה) significa «Yāh escucha». Se oye en él la palabra *ʾozèn*, «oreja». *Yāh* es una forma corta de **YHWH**.
+(*YaʾăzanYāh* / יַאֲזַנְיָה) significa «Yāh escucha». Se oye en él la palabra *ʾozèn*, «oreja». *Yāh* es una forma corta de **YHWH**.
 
 ## Copas llenas ante él
 
-Yaʾăzanyāh es uno de los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], un clan que vive en tiendas y no bebe vino. El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] lo lleva con sus hermanos y sus hijos a una sala de la casa de **YHWH**. Pone ante ellos jarras llenas y copas: «*Beban vino*» (*Jeremías* 35:5).
+YaʾăzanYāh es uno de los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], un clan que vive en tiendas y no bebe vino. El **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] lo lleva con sus hermanos y sus hijos a una sala de la casa de **YHWH**. Pone ante ellos jarras llenas y copas: «*Beban vino*» (*Jeremías* 35:5).
 
-Ellos se niegan. Su antepasado [[Yehonadav|Yōnādāv]] lo prohibió, y le obedecen desde hace generaciones. [[Yirmeyahu|Yiřməyāhū]] los pone como ejemplo ante toda la ciudad. ==Ellos escuchan a un hombre muerto hace mucho tiempo, y [[Yehudah|Yəhūdāh]] no escucha a **YHWH**.==
+Ellos se niegan. Su antepasado [[Yehonadav|Yōnādāv]] lo prohibió, y le obedecen desde hace generaciones. [[Yirmeyahu|YiřməYāhū]] los pone como ejemplo ante toda la ciudad. ==Ellos escuchan a un hombre muerto hace mucho tiempo, y [[Yehudah|Yəhūdāh]] no escucha a **YHWH**.==
 
 ## Ver también
 
-Su casa: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]], su padre.
+Su casa: [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]], su padre.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh, hijo de ʿAzzuř]]
+- [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh, hijo de ʿAzzuř]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · יַאֲזַנְיָה
 
 Varias personas llevan este nombre; el número 2970 es el de todas ellas.
+
+Nature : personne

@@ -16,7 +16,7 @@ Le mot *řaʿmāh* existe aussi dans *Job* 39:19, pour le cou du cheval, la crin
 
 ## Ce que le corpus en fait
 
-*Yəḥèzqéʾl* dresse la liste de ceux qui commercent avec [[Tsor|Tsoř]]. Il y met « *les marchands de* [[Shevaʾ|Shəvāʾ]] *et de Řaʿmāh* », et il dit ce qu'ils apportent : « *le meilleur de tous les parfums, toutes les pierres précieuses et l'or* » (Ézéchiel 27:22).
+*YəḥèzqÉʾl* dresse la liste de ceux qui commercent avec [[Tsor|Tsoř]]. Il y met « *les marchands de* [[Shevaʾ|Shəvāʾ]] *et de Řaʿmāh* », et il dit ce qu'ils apportent : « *le meilleur de tous les parfums, toutes les pierres précieuses et l'or* » (Ézéchiel 27:22).
 
 Dans la table des peuples, il est fils de [[Koush|Kūsh]] et père de [[Shevaʾ|Shəvāʾ]] et de [[Dedan|Dədān]] (Genèse 10:7). ==La liste de famille et la liste des marchandises se répondent== : le père et le fils vendent ensemble. La table range les peuples par parenté, et cette parenté ressemble à une route.
 
@@ -38,3 +38,5 @@ Ses fils : [[Shevaʾ|Shəvāʾ]] et [[Dedan|Dədān]].
 ## Source
 
 7484 · רַעְמָה
+
+Nature : personne · peuple

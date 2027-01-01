@@ -11,7 +11,7 @@
 
 Mit einem anderen wissen, was er getan hat: Das ist (*sunoida* / σύνοιδα). Das Wort verbindet *sun*, „mit“, und *oida*, „wissen“. Bei den Griechen ist das besonders die Lage eines Zeugen: Er war eingeweiht, er kann für oder gegen jemanden aussagen.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] hat ein Grundstück verkauft und behält einen Teil des Erlöses für sich, „*und auch seine Frau* suneiduiēs *es*“ (*Apostelgeschichte* 5:2). [[Shappiraʾ|Shappīřāʾ]] war eingeweiht. Später wirft [[Kefaʾ|Kéfāʾ]] ihr sogar vor, sich mit ihrem Mann abgesprochen zu haben (*Apostelgeschichte* 5:9).
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] hat ein Grundstück verkauft und behält einen Teil des Erlöses für sich, „*und auch seine Frau* suneiduiēs *es*“ (*Apostelgeschichte* 5:2). [[Shappiraʾ|Shappīřāʾ]] war eingeweiht. Später wirft [[Kefaʾ|Kéfāʾ]] ihr sogar vor, sich mit ihrem Mann abgesprochen zu haben (*Apostelgeschichte* 5:9).
 
 Man kann auch ==sein eigener Zeuge== sein, eingeweiht in das, was man selbst getan hat. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Ich* sunoida *nichts gegen mich selbst, aber deshalb bin ich noch nicht als* **tsaddīq** *anerkannt; der mich prüft, ist der Herr*“ (*1. Korinther* 4:4).
 

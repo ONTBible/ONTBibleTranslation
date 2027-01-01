@@ -16,7 +16,7 @@ There are no leftovers. Nothing comes back to the one who gave. The flour goes u
 
 That is the word. **Kālīl** (*kālīl* / כָּלִיל) does not say “a lot”; it says ==all==.
 
-It goes with the **ʿolāh**, the offering that goes up. [[Shemuʾel|Shəmūʾél]] takes a suckling lamb and makes it go up as **ʿolāh** **kālīl** for **YHWH** (1 Samuel 7:9). The blessing of [[Lewi|Léwī]] names it beside the incense (Deuteronomy 33:10), and a psalm puts the two words side by side, “**ʿolāh** *and* **kālīl**” (Psalm 51:21 (51:19)).
+It goes with the **ʿolāh**, the offering that goes up. [[Shemuʾel|ShəmūʾÉl]] takes a suckling lamb and makes it go up as **ʿolāh** **kālīl** for **YHWH** (1 Samuel 7:9). The blessing of [[Lewi|Léwī]] names it beside the incense (Deuteronomy 33:10), and a psalm puts the two words side by side, “**ʿolāh** *and* **kālīl**” (Psalm 51:21 (51:19)).
 
 It is used for cloth too. The robe of the high **kohén** is **kālīl** of violet blue (Exodus 28:31): there is no other colour in it. So is the cloth that covers the ark of **YHWH** on the journey (Numbers 4:6).
 

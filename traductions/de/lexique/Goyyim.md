@@ -37,3 +37,5 @@ Die fünf, die sich aufgelehnt haben: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]
 ## Source
 
 1471 b · גּוֹיִם
+
+Nature : peuple · lieu

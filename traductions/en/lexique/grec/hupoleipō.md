@@ -11,7 +11,7 @@
 
 What was not taken, the person the others left behind: the verb (*hupoleipō* / ὑπολείπω) means “to leave as a remainder”. In the passive, it is to be left when the others are no longer there.
 
-[[ʾEliyyahu|ʾÉliyyāhū]] speaks to **ʾĔlohīm** against [[Yisraʾel|Yisřāʾél]]: “*Lord, they have killed your* **nəvīʾīm**, *they have torn down your altars, and I have been* hupeleifthēn *alone, and they are seeking my* **nèfèsh**” (*Romans* 11:3). The Hebrew has *yāthař* there, “to be left” (*1 Kings* 19:10).
+[[ʾEliyyahu|ʾÉliYYāhū]] speaks to **ʾĔlohīm** against [[Yisraʾel|YisřāʾÉl]]: “*Lord, they have killed your* **nəvīʾīm**, *they have torn down your altars, and I have been* hupeleifthēn *alone, and they are seeking my* **nèfèsh**” (*Romans* 11:3). The Hebrew has *yāthař* there, “to be left” (*1 Kings* 19:10).
 
 The answer, in the next verse, corrects his count: seven thousand men have been kept.
 

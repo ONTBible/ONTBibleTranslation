@@ -17,13 +17,13 @@
 
 Mindestens dreizehn Männer heißen in der Bibel Shallūm: Könige, Torhüter, **kohănīm**. Um zu wissen, von welchem die Rede ist, braucht man den Namen des Vaters.
 
-Dieser hier ist der Sohn von [[Sismay]] und der Vater von [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1. Chronik* 2:40-41). Er ist der drittletzte der langen Linie, die bei [[Sheshan|Shéshān]] und seinem Knecht beginnt. Das Buch sagt nicht, zu welcher Zeit er gelebt hat.
+Dieser hier ist der Sohn von [[Sismay]] und der Vater von [[Yeqamyah-fils-de-Shallum|YəqamYāh]] (*1. Chronik* 2:40-41). Er ist der drittletzte der langen Linie, die bei [[Sheshan|Shéshān]] und seinem Knecht beginnt. Das Buch sagt nicht, zu welcher Zeit er gelebt hat.
 
 ## Siehe auch
 
 Das Haus: [[Sismay]], der Vater.
 
-Der Sohn: [[Yeqamyah-fils-de-Shallum|Yəqamyāh]].
+Der Sohn: [[Yeqamyah-fils-de-Shallum|YəqamYāh]].
 
 ## Derselbe Name
 
@@ -31,15 +31,15 @@ Zwölf weitere Personen tragen ihn.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, Sohn von Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, Sohn von Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, Onkel von Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, Onkel von YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, Torhüter, verheiratet mit einer Fremden]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, Vater von Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, Vater von Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, Vater von MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, Vater von YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm aus der zweiten Familie von Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, Sohn von Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, Sohn von Qōřéʾ]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, Sohn von Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, Sohn von Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, Sohn von YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, Sohn von Yāvésh]]
 
 ## Woher wir das wissen
@@ -53,3 +53,5 @@ Zwölf weitere Personen tragen ihn.
 — · שַׁלּוּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7967 gehört ihnen allen.
+
+Nature : personne

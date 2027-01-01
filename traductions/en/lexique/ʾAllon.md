@@ -20,7 +20,7 @@ Many men of the Bible bear a name that speaks of God. This one bears the name of
 
 ## See also
 
-House: [[Yedayah-fils-de-Shimri|Yədāyāh]], the father.
+House: [[Yedayah-fils-de-Shimri|YədāYāh]], the father.
 
 Son: [[Shifʿi|Shifʿī]].
 
@@ -34,3 +34,5 @@ Son: [[Shifʿi|Shifʿī]].
 — · אַלּוֹן
 
 The number 438 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

@@ -36,3 +36,5 @@ Ses frères : [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-
 ## Source
 
 8294 · שֶׂרַח
+
+Nature : personne

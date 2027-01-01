@@ -36,3 +36,5 @@ One other person bears it.
 — · אַדְרַמֶּלֶךְ
 
 Several people bear this name; the number 152 belongs to all of them.
+
+Nature : dieu

@@ -10,7 +10,7 @@
 
 ### The little one
 
-“*On the eighth day, they came to circumcise the* paidion, *and they were calling him by his father's name,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]” (*Luke* 1:59). The child is a week old and has not yet received his name. The word (*paidion* / παιδίον) is a diminutive of *pais*, “child”. One Greek author takes it up to the age of seven.
+“*On the eighth day, they came to circumcise the* paidion, *and they were calling him by his father's name,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]” (*Luke* 1:59). The child is a week old and has not yet received his name. The word (*paidion* / παιδίον) is a diminutive of *pais*, “child”. One Greek author takes it up to the age of seven.
 
 The limit is not strict. The girl whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raises up is twelve years old (*Mark* 5:42), and he says of her: “*The* paidion *is not dead, but sleeping*” (*Mark* 5:39). In Greek, the word is neuter, neither masculine nor feminine. It works for a girl as well as for a boy.
 
@@ -22,7 +22,7 @@ The second chapter of *Matthew* repeats it nine times, always for [[Yeshuaʿ-de-
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *paidion* first of all stands for (*yèlèd* / יֶלֶד | *paidion* / παιδίον), the child, in 30 of the 72 uses compared. Then comes *naʿař*, the young person, 19 times.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] said: “*Here I am, I and the* yəlādīm *whom* **YHWH** *has given me*” (*Isaiah* 8:18). The letter to the Hebrews puts this sentence in the mouth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Here I am, I and the* paidia *whom* **ʾĔlohīm** *has given me*” (*Hebrews* 2:13). The children are then those whom he calls his brothers.
+[[Yeshaʿyahu|YəshaʿYāhū]] said: “*Here I am, I and the* yəlādīm *whom* **YHWH** *has given me*” (*Isaiah* 8:18). The letter to the Hebrews puts this sentence in the mouth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Here I am, I and the* paidia *whom* **ʾĔlohīm** *has given me*” (*Hebrews* 2:13). The children are then those whom he calls his brothers.
 
 ### Calling adults this
 

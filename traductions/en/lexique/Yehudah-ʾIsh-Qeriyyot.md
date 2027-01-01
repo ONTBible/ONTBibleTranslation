@@ -35,7 +35,7 @@ At [[Beit-Anyah|Béth-ʿAnyāh]], six days before the Pèsaḥ, [[Miryam-de-Beit
 
 He goes to the chief **kohănīm** to hand him over to them, and they promise him money (Mark 14:10-11). Matthew gives the amount: “*what are you willing to give me?*” — and they ==weigh out== thirty pieces of silver for him (Matthew 26:15).
 
-It is the price named by [[Zekharyah-le-naviʾ|Zəkhařyāh]]: “*they weighed out my wages: thirty pieces of silver*” (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Zechariah 11:12. And the next verse has them thrown ==into the house of **YHWH**, to the potter==.
+It is the price named by [[Zekharyah-le-naviʾ|ZəkhařYāh]]: “*they weighed out my wages: thirty pieces of silver*” (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Zechariah 11:12. And the next verse has them thrown ==into the house of **YHWH**, to the potter==.
 
 ## The morsel, and the night
 
@@ -53,7 +53,7 @@ Luke introduces him with a verb: he ==became== a traitor (*hos egeneto prodotēs
 
 Matthew tells one of them. Seeing [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] condemned, he is seized with regret, brings back the thirty pieces and says: “*I have* **ḥātāʾ** *by handing over innocent blood*” — the Greek says *hēmarton*, the verb by which the Septuagint renders **ḥātāʾ** in the great majority of cases. They answer him: “*what is that to us? See to it yourself.*”
 
-He throws the silver into the sanctuary, goes away and hangs himself. The chief **kohănīm** cannot put it into the treasury — the Greek says *korbanas*, from the Hebrew *qořbān* — since it is ==the price of blood==; with it they buy the potter's field, to bury foreigners there, and it is called ==the field of blood== (Matthew 27:3-8). Matthew attributes the saying to [[Yirmeyahu|Yiřməyāhū]]; the words he quotes are, for the most part, those of Zechariah 11:12-13.
+He throws the silver into the sanctuary, goes away and hangs himself. The chief **kohănīm** cannot put it into the treasury — the Greek says *korbanas*, from the Hebrew *qořbān* — since it is ==the price of blood==; with it they buy the potter's field, to bury foreigners there, and it is called ==the field of blood== (Matthew 27:3-8). Matthew attributes the saying to [[Yirmeyahu|YiřməYāhū]]; the words he quotes are, for the most part, those of Zechariah 11:12-13.
 
 The *Gəvūřōth ha-Nəvīʾīm* tell another. It is he who acquires a field with the wages of injustice; he falls headfirst, breaks open in the middle, and his entrails spill out. The people of [[Yerushalayim|Yəřūshālayim]] call this field, in their language, Ἁκελδαμάχ, *Hakeldamakh* — ==the field of blood== (Acts of the Apostles 1:18-19).
 
@@ -77,7 +77,7 @@ His byname has two forms. (*Iskariōth* / Ἰσκαριώθ), in *Mark*, keeps t
 
 Those around him: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], whom he hands over; [[Miryam-de-Beit-Anyah|Miřyām]], whose perfume he judges wasted. The places: [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Shemanim|Gath-Shəmānīm]], [[Yerushalayim|Yəřūshālayim]].
 
-What his story recalls: [[Zekharyah-le-naviʾ|Zəkhařyāh]] and his thirty pieces; **ḥātāʾ**, the word he says at the end.
+What his story recalls: [[Zekharyah-le-naviʾ|ZəkhařYāh]] and his thirty pieces; **ḥātāʾ**, the word he says at the end.
 
 ## The same name
 
@@ -109,3 +109,5 @@ G2469 · Ἰσκαριώτης
 G2469 · Ἰσκαριώθ
 
 In a Hebrew verse, יְהוּדָה means the son of Yaʿăqov, his tribe or his country, or another man. This one comes to us only from the Greek, Ἰούδας.
+
+Nature : personne

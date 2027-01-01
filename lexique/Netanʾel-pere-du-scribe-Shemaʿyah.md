@@ -1,4 +1,4 @@
-# Nəthanʾél, père du scribe Shəmaʿyāh
+# NəthanʾÉl, père du scribe ShəmaʿYāh
 
 ## Prononciation
 
@@ -11,30 +11,30 @@
 
 ## Le **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) veut dire « **ʾÉl** a donné », du verbe *nāthan*, donner. **ʾÉl** est un nom de Dieu.
+(*NəthanʾÉl* / נְתַנְאֵל) veut dire « **ʾÉl** a donné », du verbe *nāthan*, donner. **ʾÉl** est un nom de Dieu.
 
 ## Connu par son fils
 
-Nəthanʾél ne fait rien dans le récit. Il est nommé une fois, pour dire de qui [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] est le fils (*1 Chroniques* 24:6). Ce fils est scribe : il sait écrire, et on lui confie une liste importante, celle des vingt-quatre tours des **kohănīm**. Nəthanʾél est donc un [[Lewi|Léwī]], comme lui. En hébreu, on présente souvent un homme par son père. Cela permet de le distinguer de tous les autres Shəmaʿyāh, et ils sont nombreux.
+NəthanʾÉl ne fait rien dans le récit. Il est nommé une fois, pour dire de qui [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] est le fils (*1 Chroniques* 24:6). Ce fils est scribe : il sait écrire, et on lui confie une liste importante, celle des vingt-quatre tours des **kohănīm**. NəthanʾÉl est donc un [[Lewi|Léwī]], comme lui. En hébreu, on présente souvent un homme par son père. Cela permet de le distinguer de tous les autres ShəmaʿYāh, et ils sont nombreux.
 
 ## Voir aussi
 
-Son fils : [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]].
+Son fils : [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél de Kana en Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la seconde famille de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, chef sous Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, fils de Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, fils de Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, fils de ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, frère de Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén de la famille de Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén à la trompette]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, musicien à la fête du mur]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la seconde famille de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, chef sous Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, fils de Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, fils de Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, fils de ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, frère de KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén de la famille de Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén à la trompette]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, musicien à la fête du mur]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Dix autres personnes le portent.
 — · נְתַנְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5417 est le leur à toutes.
+
+Nature : personne

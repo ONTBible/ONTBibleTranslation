@@ -32,3 +32,5 @@ Der Sohn: [[Yozavad-fils-de-Shimʿat|Yōzāvād]].
 ## Source
 
 8100 · שִׁמְעָת
+
+Nature : personne

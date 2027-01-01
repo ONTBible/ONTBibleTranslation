@@ -14,15 +14,15 @@
 
 ## L'homme qu'on envoie à Mitsřayim
 
-ʾÈlnāthān fait partie des **sāřīm**, les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Son père [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servait déjà la cour au temps de [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+ʾÈlnāthān fait partie des **sāřīm**, les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Son père [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servait déjà la cour au temps de [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-[[ʾUriyyahu|ʾŪřiyyāhū]] a parlé contre [[Yerushalayim|Yəřūshālayim]], puis il s'est enfui. ʾÈlnāthān part avec des hommes le chercher à [[Mitsrayim|Mitsřayim]]. Il le ramène, et le **mèlèkh** le tue (*Jérémie* 26:22-23).
+[[ʾUriyyahu|ʾŪřiYYāhū]] a parlé contre [[Yerushalayim|Yəřūshālayim]], puis il s'est enfui. ʾÈlnāthān part avec des hommes le chercher à [[Mitsrayim|Mitsřayim]]. Il le ramène, et le **mèlèkh** le tue (*Jérémie* 26:22-23).
 
 ## Devant le feu
 
-On le retrouve au palais, en hiver, avec les autres responsables. Il y a là un rouleau : les paroles de [[Yirmeyahu|Yiřməyāhū]]. Le **mèlèkh** en fait couper les colonnes et les jette dans un brasier.
+On le retrouve au palais, en hiver, avec les autres responsables. Il y a là un rouleau : les paroles de [[Yirmeyahu|YiřməYāhū]]. Le **mèlèkh** en fait couper les colonnes et les jette dans un brasier.
 
-ʾÈlnāthān et deux autres le supplient de ne pas brûler le rouleau. « *Il ne les écouta pas* » (*Jérémie* 36:25). L'homme qui avait ramené [[ʾUriyyahu|ʾŪřiyyāhū]] à la mort essaie, cette fois, de sauver un livre. Le texte n'explique pas pourquoi.
+ʾÈlnāthān et deux autres le supplient de ne pas brûler le rouleau. « *Il ne les écouta pas* » (*Jérémie* 36:25). L'homme qui avait ramené [[ʾUriyyahu|ʾŪřiYYāhū]] à la mort essaie, cette fois, de sauver un livre. Le texte n'explique pas pourquoi.
 
 Un [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān]] de [[Yerushalayim|Yəřūshālayim]] est aussi le grand-père du **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]] (*2 Rois* 24:8). C'est peut-être lui.
 
@@ -50,3 +50,5 @@ Quatre autres personnes le portent.
 — · אֶלְנָתָן
 
 Plusieurs personnes portent ce nom ; le numéro 494 est le leur à toutes.
+
+Nature : personne

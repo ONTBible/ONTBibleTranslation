@@ -13,13 +13,13 @@
 
 ## Le dix-septième tour
 
-Le porc est un animal que [[Yisraʾel|Yisřāʾél]] ne mange pas (*Lévitique* 11:7). Si le nom de Ḥézīř en vient, il est surprenant pour un **kohén**, un homme de l'autel. On ne peut pas en être sûr. Ce qui est sûr, c'est sa place : le dix-septième tour sur vingt-quatre (*1 Chroniques* 24:15). Un [[Ḥezir-chef-du-peuple-sous-Neḥemyah|autre Ḥézīř]] signe un engagement au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], parmi les chefs du peuple (*Néhémie* 10:21 (10:20)).
+Le porc est un animal que [[Yisraʾel|YisřāʾÉl]] ne mange pas (*Lévitique* 11:7). Si le nom de Ḥézīř en vient, il est surprenant pour un **kohén**, un homme de l'autel. On ne peut pas en être sûr. Ce qui est sûr, c'est sa place : le dix-septième tour sur vingt-quatre (*1 Chroniques* 24:15). Un [[Ḥezir-chef-du-peuple-sous-Neḥemyah|autre Ḥézīř]] signe un engagement au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], parmi les chefs du peuple (*Néhémie* 10:21 (10:20)).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, chef du peuple sous Nəḥèmyāh]]
+- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, chef du peuple sous NəḥèmYāh]]
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Une autre personne le porte.
 — · חֵזִיר
 
 Plusieurs personnes portent ce nom ; le numéro 2387 est le leur à toutes.
+
+Nature : personne

@@ -36,3 +36,5 @@ L'avis plaît au roi, qui fait « *selon la parole de Məmūkhān* » (*Esther
 ## Source
 
 4462 · מְמוּכָן
+
+Nature : personne

@@ -22,7 +22,7 @@ La lista lo pone en sexto lugar, entre dos hermanos de nombres casi iguales, [[D
 
 Sus hijos son [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] y un tercero cuyo nombre cambia de un libro a otro: [[Yaʿaqan|ʿĂqān]] en *Génesis* 36:27, [[Yaʿaqan|Yaʿăqān]] en *1 Crónicas* 1:42.
 
-Este último nombre se encuentra también en la ruta del desierto. Después de la salida de [[Mitsrayim|Mitsřayim]], [[Yisraʾel|Yisřāʾél]] acampa en [[Bene-Yaʿaqan|Bəné Yaʿăqān]], «los hijos de [[Yaʿaqan|Yaʿăqān]]» (*Números* 33:31). Había allí unos pozos (*Deuteronomio* 10:6). Era quizá el territorio de esa familia; el texto no lo precisa.
+Este último nombre se encuentra también en la ruta del desierto. Después de la salida de [[Mitsrayim|Mitsřayim]], [[Yisraʾel|YisřāʾÉl]] acampa en [[Bene-Yaʿaqan|Bəné Yaʿăqān]], «los hijos de [[Yaʿaqan|Yaʿăqān]]» (*Números* 33:31). Había allí unos pozos (*Deuteronomio* 10:6). Era quizá el territorio de esa familia; el texto no lo precisa.
 
 ## Ver también
 
@@ -40,3 +40,5 @@ Sus hijos: [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] y [[Yaʿa
 ## Source
 
 687 · אֵצֶר
+
+Nature : personne

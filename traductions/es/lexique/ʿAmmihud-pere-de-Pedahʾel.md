@@ -1,4 +1,4 @@
-# ʿAmmīhūd, padre de Pədahʾél
+# ʿAmmīhūd, padre de PədahʾÉl
 
 ## Pronunciación
 
@@ -16,13 +16,13 @@
 
 ## El último padre de la lista
 
-La lista de los hombres que repartirán [[Kenaʿan|Kənaʿan]] termina con la tribu de [[Naftali|Naftālī]]: «*un jefe: [[Pedahʾel|Pədahʾél]], hijo de ʿAmmīhūd*» (*Números* 34:28).
+La lista de los hombres que repartirán [[Kenaʿan|Kənaʿan]] termina con la tribu de [[Naftali|Naftālī]]: «*un jefe: [[Pedahʾel|PədahʾÉl]], hijo de ʿAmmīhūd*» (*Números* 34:28).
 
-El mismo nombre ya ha pasado más arriba, para la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: ese otro [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] es el padre de [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]. Un tercero, en [[ʾEfrayim|ʾÈfřayim]], es el abuelo de [[Nun|Nūn]], el padre de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. El nombre era, pues, corriente en esa época.
+El mismo nombre ya ha pasado más arriba, para la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: ese otro [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] es el padre de [[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]. Un tercero, en [[ʾEfrayim|ʾÈfřayim]], es el abuelo de [[Nun|Nūn]], el padre de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. El nombre era, pues, corriente en esa época.
 
 ## Ver también
 
-Su hijo: [[Pedahʾel|Pədahʾél]].
+Su hijo: [[Pedahʾel|PədahʾÉl]].
 
 ## El mismo nombre
 
@@ -30,7 +30,7 @@ Otras cuatro personas lo llevan.
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd, hijo de Laʿdān]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd, hijo de ʿOmřī]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, padre de Shəmūʾél]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, padre de ShəmūʾÉl]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd, padre de Talmay]]
 
 ## Cómo lo sabemos
@@ -44,3 +44,5 @@ Otras cuatro personas lo llevan.
 — · עַמִּיהוּד
 
 Varias personas llevan este nombre; el número 5989 es el de todas ellas.
+
+Nature : personne

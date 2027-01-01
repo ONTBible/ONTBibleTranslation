@@ -20,7 +20,7 @@ Mishʿām est le deuxième des trois fils d'[[ʾElpaʿal|ʾÈlpaʿal]] nommés e
 
 Sa maison : [[ʾElpaʿal|ʾÈlpaʿal]] son père.
 
-Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## D'où nous le savons
 
@@ -31,3 +31,5 @@ Ses frères : [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Ber
 ## Source
 
 4936 · מִשְׁעָם
+
+Nature : personne

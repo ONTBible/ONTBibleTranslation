@@ -1,4 +1,4 @@
-# Tōviyyāh, venido de Bāvèl con Ḥèlday
+# TōviYYāh, venido de Bāvèl con Ḥèlday
 
 ## Pronunciación
 
@@ -10,20 +10,20 @@
 
 ## El **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה). El nombre significa «Yāh es mi bien». Se oye en él la palabra **tōv**, bueno. *Yāh* es una forma corta de **YHWH**.
+(*TōviYYāh* / טוֹבִיָּה). El nombre significa «Yāh es mi bien». Se oye en él la palabra **tōv**, bueno. *Yāh* es una forma corta de **YHWH**.
 
 ## Oro para una corona
 
-Tōviyyāh es uno de los tres hombres de quienes [[Zekharyah-le-naviʾ|Zəkhařyāh]] debe recibir plata y oro, en casa de [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zacarías* 6:10). Llegan de [[Bavel|Bāvèl]]. El templo está todavía en obras.
+TōviYYāh es uno de los tres hombres de quienes [[Zekharyah-le-naviʾ|ZəkhařYāh]] debe recibir plata y oro, en casa de [[Yoʾshiyyah|YoʾshiYYāh]] (*Zacarías* 6:10). Llegan de [[Bavel|Bāvèl]]. El templo está todavía en obras.
 
-Cuando se ponen las coronas sobre la cabeza de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], unas palabras las acompañan: un hombre llamado «Germen» va a construir el templo de **YHWH** (*Zacarías* 6:12). Las coronas se quedarán allí después, y Tōviyyāh es uno de aquellos cuyo nombre guardarán (*Zacarías* 6:14).
+Cuando se ponen las coronas sobre la cabeza de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], unas palabras las acompañan: un hombre llamado «Germen» va a construir el templo de **YHWH** (*Zacarías* 6:12). Las coronas se quedarán allí después, y TōviYYāh es uno de aquellos cuyo nombre guardarán (*Zacarías* 6:14).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh, antepasado de una familia de origen incierto]]
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh, el ʿAmmonī]]
+- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh, antepasado de una familia de origen incierto]]
+- [[Toviyyah-l-ʿAmmoni|TōviYYāh, el ʿAmmonī]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · טוֹבִיָּה
 
 Varias personas llevan este nombre; el número 2900 es el de todas ellas.
+
+Nature : personne

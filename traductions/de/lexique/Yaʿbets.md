@@ -15,7 +15,7 @@
 
 Mitten in einer langen Liste von Namen hält der Text bei einem einzigen Mann an. Yaʿbéts ist „*mehr geehrt als seine Brüder*“. Warum, wird nicht gesagt.
 
-Er ruft den **ʾĔlohīm** von [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] an: Segne mich, mach mein Gebiet größer, deine Hand sei mit mir, bewahre mich vor dem Übel, „*damit ich keinen Schmerz habe*“. Das Wort seiner Geburt kehrt wieder. ==„*Und **ʾĔlohīm** ließ kommen, worum er gebeten hatte*“== (*1. Chronik* 4:10).
+Er ruft den **ʾĔlohīm** von [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] an: Segne mich, mach mein Gebiet größer, deine Hand sei mit mir, bewahre mich vor dem Übel, „*damit ich keinen Schmerz habe*“. Das Wort seiner Geburt kehrt wieder. ==„*Und **ʾĔlohīm** ließ kommen, worum er gebeten hatte*“== (*1. Chronik* 4:10).
 
 Auch eine Stadt der Schreiber in [[Yehudah|Yəhūdāh]] heißt [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]] (*1. Chronik* 2:55).
 
@@ -36,3 +36,5 @@ Die Brüder: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] und [[Harum|Hāřūm]]
 — · יַעְבֵּץ
 
 Die Nummer 3258 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

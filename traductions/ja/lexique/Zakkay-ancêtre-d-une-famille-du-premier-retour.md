@@ -29,3 +29,5 @@ Zakkay（ザッカィ）の子らは、[[Bavel|Bāvèl]]（バーヴェㇽ゚）
 ## Source
 
 2140 · זַכַּי
+
+Nature : personne

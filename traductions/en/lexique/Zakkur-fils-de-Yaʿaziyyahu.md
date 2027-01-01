@@ -1,4 +1,4 @@
-# Zakkūř, son of Yaʿăziyyāhū
+# Zakkūř, son of YaʿăziYYāhū
 
 ## Pronunciation
 
@@ -18,7 +18,7 @@ Zakkūř is named between [[Shoham]] and [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]
 
 ## See also
 
-House: [[Yaʿaziyyahu|Yaʿăziyyāhū]], the father.
+House: [[Yaʿaziyyahu|YaʿăziYYāhū]], the father.
 
 Brothers: [[Beno|Bənō]], [[Shoham]] and [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -30,8 +30,8 @@ Seven other people bear it.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī who seals the pledge]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, son of ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, son of ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of Mattanyāh]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of MattanYāh]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, father of Shammūaʿ]]
 
 ## How we know this
@@ -46,3 +46,5 @@ Seven other people bear it.
 — · זַכּוּר
 
 Several people bear this name; the number 2139 belongs to all of them.
+
+Nature : personne

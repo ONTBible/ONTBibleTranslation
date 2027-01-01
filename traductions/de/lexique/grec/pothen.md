@@ -13,7 +13,7 @@
 
 Auf einem Feld, das mit gutem Korn besät wurde, wächst Unkraut. Die Knechte fragen den Herrn: „Pothen *hat es denn Unkraut?*“ (*Matthäus* 13:27). (*pothen* / πόθεν) sucht den Ausgangspunkt: ==„woher?“==.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, haben 15 von 29 verglichenen Stellen (*ʾayin* / אַיִן | *pothen* / πόθεν), „wo?“. Das Hebräische stellt das kleine Wort „von“ davor: *mé-ʾayin*. So befragt [[Yeshaʿyahu|Yəshaʿyāhū]] den König nach seinen Besuchern: „*Und woher kommen sie zu dir?*“ (*2. Könige* 20:14).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, haben 15 von 29 verglichenen Stellen (*ʾayin* / אַיִן | *pothen* / πόθεν), „wo?“. Das Hebräische stellt das kleine Wort „von“ davor: *mé-ʾayin*. So befragt [[Yeshaʿyahu|YəshaʿYāhū]] den König nach seinen Besuchern: „*Und woher kommen sie zu dir?*“ (*2. Könige* 20:14).
 
 ### Woher kommt dieser Mann?
 

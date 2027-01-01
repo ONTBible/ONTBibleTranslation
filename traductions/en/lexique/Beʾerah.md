@@ -32,3 +32,5 @@ House: [[Baʿal-fils-de-Reʾayah|Baʿal]], the father.
 ## Source
 
 880 · בְּאֵרָה
+
+Nature : personne

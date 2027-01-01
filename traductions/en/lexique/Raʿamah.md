@@ -16,7 +16,7 @@ The word *řaʿmāh* also exists in *Job* 39:19, for the horse's neck, perhaps t
 
 ## What the corpus does with it
 
-*Yəḥèzqéʾl* draws up the list of those who trade with [[Tsor|Tsoř]]. He puts in it “*the merchants of* [[Shevaʾ|Shəvāʾ]] *and of Řaʿmāh*”, and he says what they bring: “*the best of all perfumes, all the precious stones and gold*” (Ezekiel 27:22).
+*YəḥèzqÉʾl* draws up the list of those who trade with [[Tsor|Tsoř]]. He puts in it “*the merchants of* [[Shevaʾ|Shəvāʾ]] *and of Řaʿmāh*”, and he says what they bring: “*the best of all perfumes, all the precious stones and gold*” (Ezekiel 27:22).
 
 In the table of peoples, he is the son of [[Koush|Kūsh]] and the father of [[Shevaʾ|Shəvāʾ]] and [[Dedan|Dədān]] (Genesis 10:7). ==The list of family and the list of goods answer each other==: the father and the son sell together. The table arranges the peoples by kinship, and this kinship looks like a road.
 
@@ -38,3 +38,5 @@ His sons: [[Shevaʾ|Shəvāʾ]] and [[Dedan|Dədān]].
 ## Source
 
 7484 · רַעְמָה
+
+Nature : personne · peuple

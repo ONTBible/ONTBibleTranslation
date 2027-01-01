@@ -11,7 +11,7 @@
 
 Laying down a law: (*nomothesia* / νομοθεσία) brings together *nomos*, the law, and a root that means “to put, to lay”. The word names the act of giving laws. It also names the whole body of laws that have been given.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lists what belongs to his own, the people of [[Yisraʾel|Yisřāʾél]]: “*theirs are the adoption, and the* **kāvōd**, *and the* **bəřīth**, *and the* nomothesia, *and the service, and the promises*” (*Romans* 9:4). He could have written *nomos*. The word he chose may let you hear the giving of the *Tōřāh*, and not only its text.
+[[Shaʾul-de-Tarsos|Shāʾūl]] lists what belongs to his own, the people of [[Yisraʾel|YisřāʾÉl]]: “*theirs are the adoption, and the* **kāvōd**, *and the* **bəřīth**, *and the* nomothesia, *and the service, and the promises*” (*Romans* 9:4). He could have written *nomos*. The word he chose may let you hear the giving of the *Tōřāh*, and not only its text.
 
 ## How we know this
 

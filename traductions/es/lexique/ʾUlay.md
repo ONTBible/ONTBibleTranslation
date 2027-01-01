@@ -13,9 +13,9 @@
 
 ## Una visión a la orilla del agua
 
-[[Daniyyeʾl|Dāniyyéʾl]] se ve en [[Shushan|Shūshan]], la ciudad fortificada del país de [[ʿElam|ʿÉlām]], lejos al oriente de [[Bavel|Bāvèl]]. Está a la orilla del ʾŪlāy (*Daniel* 8:2). Un carnero de dos cuernos está de pie ante el agua. Un macho cabrío llega del occidente, tan rápido que no toca tierra, y lo derriba (*Daniel* 8:3-7).
+[[Daniyyeʾl|DāniyyÉʾl]] se ve en [[Shushan|Shūshan]], la ciudad fortificada del país de [[ʿElam|ʿÉlām]], lejos al oriente de [[Bavel|Bāvèl]]. Está a la orilla del ʾŪlāy (*Daniel* 8:2). Un carnero de dos cuernos está de pie ante el agua. Un macho cabrío llega del occidente, tan rápido que no toca tierra, y lo derriba (*Daniel* 8:3-7).
 
-[[Daniyyeʾl|Dāniyyéʾl]] no comprende. Entonces una voz de hombre llama, de entre las dos orillas: «[[Gavriʾel|Gavřīʾél]], *explícale a este la visión*» (*Daniel* 8:16). El carnero son los reyes de [[Madai|Māday]], los medos, y de [[Paras|Pāřas]], Persia; el macho cabrío, el rey de [[Yawan|Yāwān]], Grecia (*Daniel* 8:20-21).
+[[Daniyyeʾl|DāniyyÉʾl]] no comprende. Entonces una voz de hombre llama, de entre las dos orillas: «[[Gavriʾel|GavřīʾÉl]], *explícale a este la visión*» (*Daniel* 8:16). El carnero son los reyes de [[Madai|Māday]], los medos, y de [[Paras|Pāřas]], Persia; el macho cabrío, el rey de [[Yawan|Yāwān]], Grecia (*Daniel* 8:20-21).
 
 ## Dónde está
 
@@ -23,7 +23,7 @@ Los griegos lo llamaban *Eulaios*. Varios ríos pasan cerca de [[Shushan|Shūsha
 
 ## Ver también
 
-El que ve: [[Daniyyeʾl|Dāniyyéʾl]]. El que explica: [[Gavriʾel|Gavřīʾél]].
+El que ve: [[Daniyyeʾl|DāniyyÉʾl]]. El que explica: [[Gavriʾel|GavřīʾÉl]].
 
 El país: [[ʿElam|ʿÉlām]].
 
@@ -37,3 +37,5 @@ El país: [[ʿElam|ʿÉlām]].
 ## Source
 
 195 · אוּלַי
+
+Nature : lieu

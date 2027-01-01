@@ -25,7 +25,7 @@ El primer libro de las *Crónicas* dedica capítulos enteros a las tribus. Para 
 
 Su casa: [[Naftali|Naftālī]], su padre.
 
-Sus hermanos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] y [[Shillem|Shillém]].
+Sus hermanos: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]] y [[Shillem|Shillém]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Sus hermanos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] y
 ## Source
 
 3337 · יֵצֶר
+
+Nature : personne

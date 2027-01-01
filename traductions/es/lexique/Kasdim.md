@@ -26,9 +26,9 @@ Es el punto que da a este **shém** todo su peso, y hay que exponerlo despacio p
 
 [[ʾAvřām]] sale de [[ʾŪř Kasdīm]]. Toda la historia de su pueblo comienza con esa partida, y **YHWH** la reivindicará como un acto fundador: «*yo soy **YHWH** que te hice salir de [[ʾUr Kasdim|ʾŪř Kasdīm]]*» (*Génesis* 15:7).
 
-Y siglos más tarde, en el mismo corpus, ese nombre vuelve — pero como ==el imperio==. Los Kasdīm son entonces la potencia neobabilónica: la que sube contra [[Yerushalayim|Yəřūshālayim]], la que quema el Bayith y derriba los muros (*2 Reyes* 25:9-10), y la que se lleva al pueblo hacia el país de donde [[ʾAvram|ʾAvřām]] había partido. El nombre aparece ochenta veces en el corpus, y *Yiřməyāhū* lleva cuarenta y seis él solo. *Ḥăvaqqūq* se asombra ante **YHWH**, que responde haciendo levantarse a «*los Kasdīm, el pueblo amargo y presuroso*» (*Habacuc* 1:6).
+Y siglos más tarde, en el mismo corpus, ese nombre vuelve — pero como ==el imperio==. Los Kasdīm son entonces la potencia neobabilónica: la que sube contra [[Yerushalayim|Yəřūshālayim]], la que quema el Bayith y derriba los muros (*2 Reyes* 25:9-10), y la que se lleva al pueblo hacia el país de donde [[ʾAvram|ʾAvřām]] había partido. El nombre aparece ochenta veces en el corpus, y *YiřməYāhū* lleva cuarenta y seis él solo. *Ḥăvaqqūq* se asombra ante **YHWH**, que responde haciendo levantarse a «*los Kasdīm, el pueblo amargo y presuroso*» (*Habacuc* 1:6).
 
-*Yəḥèzqéʾl* recibe su visión «*en el país de los Kasdīm*», entre los deportados (*Ezequiel* 1:3). Y en *Daniel*, la palabra cambia otra vez: los *kasdīm* son allí también ==aquellos a quienes un rey llama para leer sus sueños== (*Daniel* 2:2). Los griegos la emplearán igual, para decir los astrólogos.
+*YəḥèzqÉʾl* recibe su visión «*en el país de los Kasdīm*», entre los deportados (*Ezequiel* 1:3). Y en *Daniel*, la palabra cambia otra vez: los *kasdīm* son allí también ==aquellos a quienes un rey llama para leer sus sueños== (*Daniel* 2:2). Los griegos la emplearán igual, para decir los astrólogos.
 
 Pon los dos extremos uno al lado del otro: ==la familia de la promesa sale del país que, un día, la deportará==. Se parte de Ur, se recibe una tierra, se la pierde, y se es llevado de nuevo al país de los ríos, de donde se venía.
 
@@ -59,3 +59,5 @@ El otro nombre dado demasiado pronto: [[ʿĂmāléqīm]], por el mismo procedimi
 
 3778 · כַּשְׂדִּים
 G5466 · Χαλδαῖος
+
+Nature : peuple

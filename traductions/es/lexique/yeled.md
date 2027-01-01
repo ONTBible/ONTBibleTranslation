@@ -78,7 +78,7 @@ En esa frase no los llama sus hijos. Los llama ==los dados a luz, todavía tiern
 
 ## Formes
 
-yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
+yeled · ha-yeled
 
 ## Source
 

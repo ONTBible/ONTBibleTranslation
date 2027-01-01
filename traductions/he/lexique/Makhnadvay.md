@@ -24,3 +24,5 @@
 ## Source
 
 4367 · מַכְנַדְבַי
+
+Nature : personne

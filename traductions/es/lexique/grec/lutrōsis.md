@@ -12,7 +12,7 @@
 
 La (*lutrōsis* / λύτρωσις) es el acto de rescatar: cautivos que se liberan, una prenda que se recupera. El rescate, *lutron*, es la suma; la *lutrōsis* es lo que ella obtiene.
 
-Los dos primeros usos están al principio de *Lucas*, junto a dos personas ancianas. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] bendice a **ʾĔlohīm**, que «*ha hecho una* lutrōsin *para su pueblo*» (*Lucas* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] habla del niño a todos los que «*esperaban la* lutrōsin *de* [[Yerushalayim|Yəřūshālayim]]» (*Lucas* 2:38). ==Se trata de liberar a un pueblo y a una ciudad.==
+Los dos primeros usos están al principio de *Lucas*, junto a dos personas ancianas. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] bendice a **ʾĔlohīm**, que «*ha hecho una* lutrōsin *para su pueblo*» (*Lucas* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] habla del niño a todos los que «*esperaban la* lutrōsin *de* [[Yerushalayim|Yəřūshālayim]]» (*Lucas* 2:38). ==Se trata de liberar a un pueblo y a una ciudad.==
 
 Un salmo ya llevaba esa espera: junto a **YHWH** está el **ḥèsèd**, y abundante es la *pədūth*, el rescate (*Salmos* 130:7). La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *lutrōsis*.
 

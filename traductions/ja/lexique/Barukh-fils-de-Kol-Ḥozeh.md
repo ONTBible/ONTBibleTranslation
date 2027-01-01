@@ -14,7 +14,7 @@
 
 ## 新しい住民の父
 
-村を離れて[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む人々は、くじで決められます。長たちのほうは、自分から進んで住みつきます（*ネヘミヤ記* 11:1）。Bāřūkh（バールーッㇷ）の息子[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）は、その一人です（*ネヘミヤ記* 11:5）。
+村を離れて[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む人々は、くじで決められます。長たちのほうは、自分から進んで住みつきます（*ネヘミヤ記* 11:1）。Bāřūkh（バールーッㇷ）の息子[[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]]（マʿア˘セーヤー）は、その一人です（*ネヘミヤ記* 11:5）。
 
 Bāřūkh（バールーッㇷ）の父は、[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]（コㇽ゚＝ʿホゼ）というめずらしい名を持っています。泉の門を直した[[Shallun|Shallūn]]（シャッル゚ーン）の父も、同じ名です（*ネヘミヤ記* 3:15）。同じ人なら、Bāřūkh（バールーッㇷ）と[[Shallun|Shallūn]]（シャッル゚ーン）は兄弟です。本文は語っていません。
 
@@ -22,13 +22,13 @@ Bāřūkh（バールーッㇷ）の父は、[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol
 
 家：父[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]（コㇽ゚＝ʿホゼ）。
 
-息子：[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（マʿア˘セーヤー）。
+息子：[[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]]（マʿア˘セーヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Barukh|Bāřūkh（バールーッㇷ）、Néřiyyāhū（ネーリッヤーフー）の息子]]
+- [[Barukh|Bāřūkh（バールーッㇷ）、NéřiYYāhū（ネーリッヤーフー）の息子]]
 - [[Barukh-fils-de-Zabbay|Bāřūkh（バールーッㇷ）、Zabbay（ザッバィ）の息子]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh（バールーッㇷ）、誓約に印を押したkohén（コヘーン）]]
 
@@ -43,3 +43,5 @@ Bāřūkh（バールーッㇷ）の父は、[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol
 — · בָּרוּךְ
 
 この名を持つ人は何人もいます。1263番は、その全員に共通の番号です。
+
+Nature : personne

@@ -26,7 +26,7 @@ Su hijo: [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]].
 Otras dos personas lo llevan.
 
 - [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv, antepasado de una familia del primer regreso]]
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · פַּחַת מוֹאָב
 
 Varias personas llevan este nombre; el número 6355 es el de todas ellas.
+
+Nature : personne · peuple

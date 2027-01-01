@@ -20,7 +20,7 @@ C'est la saison où l'on tond les bêtes, un jour de fête et de bons repas. [[D
 
 Nāvāl répond : « *Qui est [[Dawid|Dāwid]] ? Qui est le fils de [[Yishai|Yishay]] ? Ils sont nombreux aujourd'hui, les serviteurs qui s'échappent de chez leur maître* » (*1 Samuel* 25:10). Il refuse de donner son pain, son eau et sa viande à des gens venus on ne sait d'où.
 
-[[Dawid|Dāwid]] fait prendre les épées à quatre cents hommes. Chez Nāvāl, les serviteurs ont peur. L'un d'eux dit que les hommes de [[Dawid|Dāwid]] étaient pour eux un mur, de nuit comme de jour. Il va trouver [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], car on ne peut pas parler à un tel maître. Elle part avec des vivres et arrête [[Dawid|Dāwid]] en chemin. ==Nāvāl ne sait rien de tout cela.==
+[[Dawid|Dāwid]] fait prendre les épées à quatre cents hommes. Chez Nāvāl, les serviteurs ont peur. [[Le-serviteur-qui-avertit-ʾAvigayil|L'un d'eux]] dit que les hommes de [[Dawid|Dāwid]] étaient pour eux un mur, de nuit comme de jour. Il va trouver [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], car on ne peut pas parler à un tel maître. Elle part avec des vivres et arrête [[Dawid|Dāwid]] en chemin. ==Nāvāl ne sait rien de tout cela.==
 
 ## Le matin après le festin
 
@@ -43,3 +43,5 @@ Sa **ʾishshāh** : [[ʾAvigayil-de-Karmel|ʾĂvīgayil]].
 ## Source
 
 5037 · נָבָל
+
+Nature : personne

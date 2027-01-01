@@ -20,7 +20,7 @@ The name Yəhūdāh lets the verb “to praise”, “to thank” be heard. From
 
 House: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], the father.
 
-Brothers: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Brothers: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## The same name
 
@@ -50,3 +50,5 @@ Eleven other people bear it.
 — · יְהוּדָה
 
 Several people bear this name; the number 3063 belongs to all of them.
+
+Nature : personne

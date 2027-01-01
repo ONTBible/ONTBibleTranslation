@@ -1,4 +1,4 @@
-# Pashḥūř, padre de Gədalyāhū
+# Pashḥūř, padre de GədalYāhū
 
 ## Pronunciación
 
@@ -15,13 +15,13 @@
 
 ## Dos Pashḥūř en un solo versículo
 
-*Jeremías* 38:1 nombra a «[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] *hijo de Pashḥūř*», y, un poco más adelante, a «[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *hijo de [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]*». El primero es el padre de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]; el segundo forma parte del grupo que quiere la muerte de [[Yirmeyahu|Yiřməyāhū]].
+*Jeremías* 38:1 nombra a «[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]] *hijo de Pashḥūř*», y, un poco más adelante, a «[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *hijo de [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]*». El primero es el padre de [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]; el segundo forma parte del grupo que quiere la muerte de [[Yirmeyahu|YiřməYāhū]].
 
-¿Es el padre de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] el [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] hijo de [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], el **kohén** que había puesto a [[Yirmeyahu|Yiřməyāhū]] en el cepo? El hijo habría continuado entonces la querella del padre. Es posible, pero el texto no lo dice.
+¿Es el padre de [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]] el [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] hijo de [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], el **kohén** que había puesto a [[Yirmeyahu|YiřməYāhū]] en el cepo? El hijo habría continuado entonces la querella del padre. Es posible, pero el texto no lo dice.
 
 ## Ver también
 
-Su hijo: [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]].
+Su hijo: [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]].
 
 ## El mismo nombre
 
@@ -29,7 +29,7 @@ Otras cuatro personas lo llevan.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, antepasado de una familia de kohănīm]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, hijo de ʾImméř]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, hijo de Malkiyyāh enviado por Tsidqiyyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, hijo de MalkiYYāh enviado por TsidqiYYāhū]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén que sella el compromiso]]
 
 ## Cómo lo sabemos
@@ -44,3 +44,5 @@ Otras cuatro personas lo llevan.
 — · פַּשְׁחוּר
 
 Varias personas llevan este nombre; el número 6583 es el de todas ellas.
+
+Nature : personne

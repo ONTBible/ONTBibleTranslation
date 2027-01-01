@@ -23,3 +23,5 @@ The list of the servants of the temple who came back from [[Bavel|Bāvèl]] has 
 ## Source
 
 8547 · תָּמַח
+
+Nature : personne

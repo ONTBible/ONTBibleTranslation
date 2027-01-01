@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · *(aucun témoin hébreu)*
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σαλώμη.
+
+Nature : personne

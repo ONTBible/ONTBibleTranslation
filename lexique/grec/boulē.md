@@ -12,7 +12,7 @@
 
 Des soldats craignent que leurs prisonniers s'échappent à la nage. « *Ce fut la* boulē *des soldats de tuer les prisonniers* » (*Actes* 27:42). La (*boulē* / βουλή) est ce qu'on a décidé après réflexion : un plan, une résolution. En amont, c'est le conseil que l'on donne ou que l'on tient. À [[Athenai|Athēnai]], c'était aussi le nom du Conseil lui-même, avec ses cinq cents membres.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] emploie le mot pour les compagnons de [[Kefaʾ|Kéfāʾ]] : « *si cette* boulē *ou cette œuvre vient des hommes, elle sera détruite* » (*Actes* 5:38). Et [[Shaʾul-de-Tarsos|Shāʾūl]] annonce que le Seigneur rendra visibles « *les* boulai *des* **lév** » (*1 Corinthiens* 4:5).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] emploie le mot pour les compagnons de [[Kefaʾ|Kéfāʾ]] : « *si cette* boulē *ou cette œuvre vient des hommes, elle sera détruite* » (*Actes* 5:38). Et [[Shaʾul-de-Tarsos|Shāʾūl]] annonce que le Seigneur rendra visibles « *les* boulai *des* **lév** » (*1 Corinthiens* 4:5).
 
 ### Le mot de l'*ʿétsāh*
 

@@ -23,7 +23,7 @@ Shəvāʾ（舍瓦¯′）是 [[Yoqtan|Yoqtān]]（约刻塔¯恩）十三个儿
 
 家人：父亲 [[Yoqtan|Yoqtān]]（约刻塔¯恩）。
 
-兄弟：[[ʾAlmodad|ʾAlmōdād]]（阿勒摩¯达¯德）、[[Shelef|Shèlèf]]（榭列夫）、[[Ḥatsarmawet|Ḥătsařmāwèth]]（海˘察尔玛¯伟思）、[[Yeraḥ|Yèřaḥ]]（业喇合）、[[Hadoram|Hădōřām]]（哈˘多¯喇¯姆）、[[ʾOuzal|ʾŪzāl]]（乌¯扎¯勒）、[[Diqlah|Diqlāh]]（迪刻拉¯°）、[[ʿOval|ʿŌvāl]]（俄¯瓦¯勒）、[[ʾAvimaʾel|ʾĂvīmāʾél]]（阿˘维¯玛¯埃勒）、[[ʾOfir|ʾŌfīř]]（奥¯菲¯尔）、[[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]]（海˘威¯拉¯°）和 [[Yovav|Yōvāv]]（约¯瓦¯弗）。
+兄弟：[[ʾAlmodad|ʾAlmōdād]]（阿勒摩¯达¯德）、[[Shelef|Shèlèf]]（榭列夫）、[[Ḥatsarmawet|Ḥătsařmāwèth]]（海˘察尔玛¯伟思）、[[Yeraḥ|Yèřaḥ]]（业喇合）、[[Hadoram|Hădōřām]]（哈˘多¯喇¯姆）、[[ʾOuzal|ʾŪzāl]]（乌¯扎¯勒）、[[Diqlah|Diqlāh]]（迪刻拉¯°）、[[ʿOval|ʿŌvāl]]（俄¯瓦¯勒）、[[ʾAvimaʾel|ʾĂvīmāʾÉl]]（阿˘维¯玛¯埃勒）、[[ʾOfir|ʾŌfīř]]（奥¯菲¯尔）、[[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]]（海˘威¯拉¯°）和 [[Yovav|Yōvāv]]（约¯瓦¯弗）。
 
 ## 同名的人
 
@@ -44,3 +44,5 @@ Shəvāʾ（舍瓦¯′）是 [[Yoqtan|Yoqtān]]（约刻塔¯恩）十三个儿
 — · שְׁבָא
 
 叫这个名字的不止一个人；编号 7614 是他们共用的。
+
+Nature : personne · peuple · lieu

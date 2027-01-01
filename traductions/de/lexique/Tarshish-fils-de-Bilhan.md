@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · תַּרְשִׁישׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8659 gehört ihnen allen.
+
+Nature : personne

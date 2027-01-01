@@ -34,7 +34,7 @@ It is a family quarrel, about how to live the *tōřāh*. Later, in English as i
 
 ## Those we know by name
 
-[[Naqdimon|Nikodēmos]] comes to see [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] at night, and later helps to bury him (*John* 3:1-2 and 19:39). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] speaks up in the council, and they give up the idea of killing the envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Acts of the Apostles* 5:33-40). The envoys are beaten, then released. Other Pəřūshīm put their trust in [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. They speak up among his disciples, in [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 15:5).
+[[Naqdimon|Nikodēmos]] comes to see [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] at night, and later helps to bury him (*John* 3:1-2 and 19:39). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] speaks up in the council, and they give up the idea of killing the envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Acts of the Apostles* 5:33-40). The envoys are beaten, then released. Other Pəřūshīm put their trust in [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. They speak up among his disciples, in [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 15:5).
 
 And [[Shaʾul-de-Tarsos|Shāʾūl]] does not say it in the past tense. In front of the council, he cries out: “*I am a* Farisaios*, a son of* Farisaioi” (*Acts of the Apostles* 23:6).
 
@@ -58,3 +58,5 @@ The other party in the council: [[Saddoukaioi]]. Those who sometimes join them: 
 — · פְּרוּשִׁים
 
 G5330 · Φαρισαῖος
+
+Nature : peuple

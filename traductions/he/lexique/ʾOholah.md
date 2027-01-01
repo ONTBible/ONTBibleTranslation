@@ -37,3 +37,5 @@
 ## Source
 
 170 · אׇהֳלָה
+
+Nature : personne · lieu

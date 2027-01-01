@@ -16,13 +16,13 @@
 
 ʿAvdōn es el cuarto hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). Siete versículos más adelante, [[ʿAvdon-fils-aîne-de-Maʿakhah|otro ʿAvdōn]] es el primogénito de una familia de [[Givʿon|Givʿōn]], también ella de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:30).
 
-[[ʿAvdon-fils-de-Hillel|El más conocido]] dirigió a [[Yisraʾel|Yisřāʾél]] durante ocho años. De él se contaba que sus cuarenta hijos y sus treinta nietos montaban setenta asnos (*Jueces* 12:14).
+[[ʿAvdon-fils-de-Hillel|El más conocido]] dirigió a [[Yisraʾel|YisřāʾÉl]] durante ocho años. De él se contaba que sus cuarenta hijos y sus treinta nietos montaban setenta asnos (*Jueces* 12:14).
 
 ## Ver también
 
 Su casa: [[Shashaq|Shāshāq]], su padre.
 
-Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] y [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] y [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## El mismo nombre
 
@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · עַבְדּוֹן
 
 Varias personas llevan este nombre; el número 5658 es el de todas ellas.
+
+Nature : personne

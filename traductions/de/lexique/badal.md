@@ -29,7 +29,7 @@ Im Deutschen steckt dieser Gedanke noch in „unterscheiden“: Da hörst du „
 
 An anderen Stellen geht es um Menschen.
 
-> „*Ist es euch zu wenig, dass der **ʾĔlohīm** von [[Yisraʾel|Yisřāʾél]] euch von der Gemeinde von [[Yisraʾel|Yisřāʾél]] getrennt hat, um euch zu sich nahen zu lassen?*“
+> „*Ist es euch zu wenig, dass der **ʾĔlohīm** von [[Yisraʾel|YisřāʾÉl]] euch von der Gemeinde von [[Yisraʾel|YisřāʾÉl]] getrennt hat, um euch zu sich nahen zu lassen?*“
 
 Das sagt [[Mosheh|Moshèh]] zu Männern aus [[Lewi|Léwī]] (*Numeri* 16:9). Sie wurden ==für etwas== ausgesondert: für den Dienst an der Wohnung. Ebenso werden drei Städte ausgewählt und abgetrennt. Dorthin kann laufen, wer ohne Absicht getötet hat (*Deuteronomium* 19:2-7). Und auch vom ganzen Volk heißt es: „*Ich habe euch von den Völkern getrennt, damit ihr mir gehört*“ (*Levitikus* 20:26).
 

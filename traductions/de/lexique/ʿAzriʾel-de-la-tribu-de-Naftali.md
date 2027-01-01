@@ -1,4 +1,4 @@
-# ʿAzřīʾél aus dem Stamm Naftālī
+# ʿAzřīʾÉl aus dem Stamm Naftālī
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל) bedeutet „meine Hilfe ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʿAzřīʾÉl* / עַזְרִיאֵל) bedeutet „meine Hilfe ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Im Norden des Landes
 
-Der Stamm [[Naftali|Naftālī]] wohnt im Norden, bei den Bergen. Sein Oberhaupt unter [[Dawid|Dāwid]] ist [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], „*Sohn von ʿAzřīʾél*“ (*1. Chronik* 27:19). Man kennt ʿAzřīʾél nur durch diesen Sohn. Ein anderer [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] ist ein Familienoberhaupt aus dem Stamm [[Menashsheh|Mənashshèh]], im Osten des [[Yarden|Yařdén]] (*1. Chronik* 5:24).
+Der Stamm [[Naftali|Naftālī]] wohnt im Norden, bei den Bergen. Sein Oberhaupt unter [[Dawid|Dāwid]] ist [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], „*Sohn von ʿAzřīʾÉl*“ (*1. Chronik* 27:19). Man kennt ʿAzřīʾÉl nur durch diesen Sohn. Ein anderer [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl]] ist ein Familienoberhaupt aus dem Stamm [[Menashsheh|Mənashshèh]], im Osten des [[Yarden|Yařdén]] (*1. Chronik* 5:24).
 
 ## Siehe auch
 
@@ -24,8 +24,8 @@ Der Sohn: [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél aus dem Stamm Mənashshèh]]
-- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél, Vater von Səřāyāhū]]
+- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl aus dem Stamm Mənashshèh]]
+- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl, Vater von SəřāYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · עַזְרִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5837 gehört ihnen allen.
+
+Nature : personne

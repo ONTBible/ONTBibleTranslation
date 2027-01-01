@@ -24,3 +24,5 @@
 ## Source
 
 2285 · חָגָב
+
+Nature : personne

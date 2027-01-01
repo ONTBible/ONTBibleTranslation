@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · עַתַּי
 
 Plusieurs personnes portent ce nom ; le numéro 6262 est le leur à toutes.
+
+Nature : personne

@@ -47,3 +47,5 @@ Aquello de donde sale: el **mabbūl**.
 ## Source
 
 780 · אֲרָרָט
+
+Nature : lieu

@@ -21,7 +21,7 @@ Eine andere Stelle erzählt von dieser Heirat: [[ʿEsaw|ʿÉsāw]] ist vierzig J
 
 Sie schenkt [[ʿEsaw|ʿÉsāw]] seinen ersten Sohn, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genesis* 36:4). Durch ihn wird ihre Familie die zahlreichste. Als die Liste zu den Oberhäuptern des Landes [[ʾEdom|ʾĔdōm]] kommt, zählt sie auf dieser Seite sieben und schließt mit den Worten: „*Das sind die Söhne von ʿĀdāh*“ (*Genesis* 36:16).
 
-Unter ihren Enkeln ist [[ʿAmaleq|ʿĂmāléq]]. Sein Name wird der eines Volkes sein, das [[Yisraʾel|Yisřāʾél]] in der Wüste angreift (*Exodus* 17:8).
+Unter ihren Enkeln ist [[ʿAmaleq|ʿĂmāléq]]. Sein Name wird der eines Volkes sein, das [[Yisraʾel|YisřāʾÉl]] in der Wüste angreift (*Exodus* 17:8).
 
 ## Siehe auch
 
@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 — · עָדָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5711 gehört ihnen allen.
+
+Nature : personne

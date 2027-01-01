@@ -13,7 +13,7 @@
 
 ## Der Name, der sich nicht ändert
 
-Zwei Listen führen dieselbe Familie aus dem Stamm [[Lewi|Léwī]] auf, die eine absteigend, die andere aufsteigend. Rund um Zèřaḥ unterscheiden sich die Namen. Sein Vater ist [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] in der ersten, ʿĂdāyāh in der zweiten. Sein Sohn ist [[Yeʾotray|Yəʾothřay]], dann [[Yeʾotray|ʾÈthnī]] (*1. Chronik* 6:6 (6:21); *1. Chronik* 6:26 (6:41)).
+Zwei Listen führen dieselbe Familie aus dem Stamm [[Lewi|Léwī]] auf, die eine absteigend, die andere aufsteigend. Rund um Zèřaḥ unterscheiden sich die Namen. Sein Vater ist [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] in der ersten, ʿĂdāYāh in der zweiten. Sein Sohn ist [[Yeʾotray|Yəʾothřay]], dann [[Yeʾotray|ʾÈthnī]] (*1. Chronik* 6:6 (6:21); *1. Chronik* 6:26 (6:41)).
 
 Sein eigener Name ist in beiden gleich geschrieben. ==An ihm sieht man, dass von denselben Leuten die Rede ist.== Unter seinen Nachkommen ist [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], der Sänger.
 
@@ -30,7 +30,7 @@ Fünf weitere Personen tragen ihn.
 - [[Zeraḥ-de-Kush|Zèřaḥ von Kūsh]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, Sohn von Shimʿōn]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, Sohn von Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, Sohn von Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, Sohn von ŘəʿūʾÉl]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, Vater von Yōvāv]]
 
 ## Woher wir das wissen
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · זֶרַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 2226 gehört ihnen allen.
+
+Nature : personne

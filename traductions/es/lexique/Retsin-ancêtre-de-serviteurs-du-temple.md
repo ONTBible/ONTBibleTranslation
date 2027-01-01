@@ -15,7 +15,7 @@
 
 ## El nombre de un rey enemigo
 
-[[Retsin-roi-d-ʾAram|Otro Řətsīn]] era **mèlèkh** de [[ʾAram|ʾĂřām]], al septentrión de [[Yisraʾel|Yisřāʾél]]. Subió a hacer la guerra a [[Yerushalayim|Yəřūshālayim]], en tiempos del rey [[ʾAḥaz|ʾĀḥāz]], sin poder tomarla (*Isaías* 7:1). Y he aquí ese nombre llevado por una familia que sirve en el templo de esa ciudad. Vuelve de [[Bavel|Bāvèl]] con las demás (*Esdras* 2:48; *Nehemías* 7:50). Nada dice que tenga un vínculo con el rey.
+[[Retsin-roi-d-ʾAram|Otro Řətsīn]] era **mèlèkh** de [[ʾAram|ʾĂřām]], al septentrión de [[Yisraʾel|YisřāʾÉl]]. Subió a hacer la guerra a [[Yerushalayim|Yəřūshālayim]], en tiempos del rey [[ʾAḥaz|ʾĀḥāz]], sin poder tomarla (*Isaías* 7:1). Y he aquí ese nombre llevado por una familia que sirve en el templo de esa ciudad. Vuelve de [[Bavel|Bāvèl]] con las demás (*Esdras* 2:48; *Nehemías* 7:50). Nada dice que tenga un vínculo con el rey.
 
 ## El mismo nombre
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · רְצִין
 
 Varias personas llevan este nombre; el número 7526 es el de todas ellas.
+
+Nature : personne

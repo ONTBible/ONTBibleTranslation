@@ -15,7 +15,7 @@
 
 Der Text sagt *naḥal Sořéq*: Ein *naḥal* ist ein Tal, in dem nach dem Regen Wasser fließt. Dieses hier kommt aus den Bergen bei [[Yerushalayim|Yəřūshālayim]] herunter und zieht sich bis zum Meer.
 
-[[Yisraʾel|Yisřāʾél]] lebt auf den Höhen, die [[Pelishtim|Pəlishtīm]] in der Ebene. Das Tal führt von den einen zu den anderen. [[Tsorʿah|Tsořʿāh]], das Dorf von [[Shimshon|Shimshōn]], liegt am Rand; [[Bet-Shemesh|Béth Shèmèsh]] und [[Timnah|Timnāh]] sind nicht weit.
+[[Yisraʾel|YisřāʾÉl]] lebt auf den Höhen, die [[Pelishtim|Pəlishtīm]] in der Ebene. Das Tal führt von den einen zu den anderen. [[Tsorʿah|Tsořʿāh]], das Dorf von [[Shimshon|Shimshōn]], liegt am Rand; [[Bet-Shemesh|Béth Shèmèsh]] und [[Timnah|Timnāh]] sind nicht weit.
 
 ## Dəlīlāh
 
@@ -37,3 +37,5 @@ Die dort lebt: [[Delilah|Dəlīlāh]]. Der dorthin hinabgeht: [[Shimshon|Shimsh�
 ## Source
 
 7796 · שֹׂרֵק
+
+Nature : lieu

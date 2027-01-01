@@ -41,3 +41,5 @@ Tres ciudades que estaban en Frugia, aunque el texto no lo diga: [[Kolossai]], [
 ## Source
 
 G5435 · Φρυγία
+
+Nature : lieu

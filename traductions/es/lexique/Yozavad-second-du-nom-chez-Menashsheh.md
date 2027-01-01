@@ -13,7 +13,7 @@
 
 ## El quinto de los siete
 
-Siete jefes de [[Menashsheh|Mənashshèh]] se unen a [[Dawid|Dāwid]] en el camino de [[Tsiqlag|Tsīqəlag]]. Este Yōzāvād es el quinto, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] y [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Crónicas* 12:21 (12:20)). Al [[Yozavad-premier-du-nom-chez-Menashsheh|primer Yōzāvād]] ya se lo ha nombrado en segundo lugar. Se podría creer en un error de copista, que habría escrito el nombre dos veces. Pero el texto hebreo los cuenta claramente a los dos, y los llama a todos «*cabezas de millares*»: cada uno tiene mil hombres a sus órdenes.
+Siete jefes de [[Menashsheh|Mənashshèh]] se unen a [[Dawid|Dāwid]] en el camino de [[Tsiqlag|Tsīqəlag]]. Este Yōzāvād es el quinto, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl]] y [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Crónicas* 12:21 (12:20)). Al [[Yozavad-premier-du-nom-chez-Menashsheh|primer Yōzāvād]] ya se lo ha nombrado en segundo lugar. Se podría creer en un error de copista, que habría escrito el nombre dos veces. Pero el texto hebreo los cuenta claramente a los dos, y los llama a todos «*cabezas de millares*»: cada uno tiene mil hombres a sus órdenes.
 
 ## El mismo nombre
 
@@ -22,13 +22,13 @@ Otras diez personas lo llevan.
 - [[Yozavad-de-Gederah|Yōzāvād de Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī casado con una extranjera]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, encargado de los trabajos de afuera]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, hijo de Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, hijo de Yéshūaʿ]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén de la familia de Pashḥūř]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, primero de ese nombre entre los de Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, que explica la tōřāh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, supervisor bajo Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras diez personas lo llevan.
 — · יוֹזָבָד
 
 Varias personas llevan este nombre; el número 3107 es el de todas ellas.
+
+Nature : personne

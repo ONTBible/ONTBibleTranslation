@@ -2,11 +2,11 @@
 
 ## A flask of oil and an order
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] calls one of the “*sons of the **nəvīʾīm***”, those men who live around him and carry the word of **YHWH**. He gives him a small flask of oil and sends him to [[Ramot-Gilʿad|Řāmoth Gilʿād]]. The army of [[Yisraʾel|Yisřāʾél]] is guarding the border there against [[ʾAram|ʾĂřām]].
+[[ʾElishaʿ|ʾĔlīshāʿ]] calls one of the “*sons of the **nəvīʾīm***”, those men who live around him and carry the word of **YHWH**. He gives him a small flask of oil and sends him to [[Ramot-Gilʿad|Řāmoth Gilʿād]]. The army of [[Yisraʾel|YisřāʾÉl]] is guarding the border there against [[ʾAram|ʾĂřām]].
 
-The instructions are precise. Find [[Yehuʾ|Yéhūʾ]], one of the commanders. Have him get up from among the others. Take him into a room at the back. Pour the oil on his head and tell him that **YHWH** has anointed him as **mèlèkh**, king of [[Yisraʾel|Yisřāʾél]]. And then: “*You will open the door and flee, without waiting*” (*2 Kings* 9:3).
+The instructions are precise. Find [[Yehuʾ|Yéhūʾ]], one of the commanders. Have him get up from among the others. Take him into a room at the back. Pour the oil on his head and tell him that **YHWH** has anointed him as **mèlèkh**, king of [[Yisraʾel|YisřāʾÉl]]. And then: “*You will open the door and flee, without waiting*” (*2 Kings* 9:3).
 
-The business is dangerous. [[Yisraʾel|Yisřāʾél]] already has a king, [[Yoram-fils-de-ʾAḥʾav|Yōřām]], the son of [[ʾAḥʾav|ʾAḥʾāv]]. The text calls the man who is sent “*the young man, the young **nāvīʾ***” (*2 Kings* 9:4) and does not say his name.
+The business is dangerous. [[Yisraʾel|YisřāʾÉl]] already has a king, [[Yoram-fils-de-ʾAḥʾav|Yōřām]], the son of [[ʾAḥʾav|ʾAḥʾāv]]. The text calls the man who is sent “*the young man, the young **nāvīʾ***” (*2 Kings* 9:4) and does not say his name.
 
 ## Among the officers
 
@@ -24,7 +24,7 @@ Had [[ʾElishaʿ|ʾĔlīshāʿ]] dictated all this to him? The text does not say
 
 [[Yehuʾ|Yéhūʾ]] comes back out. The officers are worried: “*Is everything all right? Why did that madman come to you?*” (*2 Kings* 9:11). He tries to avoid the question: “*You know the man and his way of talking*”. They do not believe him. In the end he tells them that he has been anointed.
 
-At once, each man takes his cloak and spreads it under him, on the steps. They blow the horn and shout: “[[Yehuʾ|Yéhūʾ]] *is **mèlèkh**!*” (*2 Kings* 9:13). ==The one they were calling a madman has just changed the king of [[Yisraʾel|Yisřāʾél]], and he is already far away.== [[Yoram-fils-de-ʾAḥʾav|Yōřām]] will be killed soon after by [[Yehuʾ|Yéhūʾ]] (*2 Kings* 9:24). The young man is not mentioned again.
+At once, each man takes his cloak and spreads it under him, on the steps. They blow the horn and shout: “[[Yehuʾ|Yéhūʾ]] *is **mèlèkh**!*” (*2 Kings* 9:13). ==The one they were calling a madman has just changed the king of [[Yisraʾel|YisřāʾÉl]], and he is already far away.== [[Yoram-fils-de-ʾAḥʾav|Yōřām]] will be killed soon after by [[Yehuʾ|Yéhūʾ]] (*2 Kings* 9:24). The young man is not mentioned again.
 
 ## How we know this
 
@@ -33,3 +33,5 @@ At once, each man takes his cloak and spreads it under him, on the steps. They b
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

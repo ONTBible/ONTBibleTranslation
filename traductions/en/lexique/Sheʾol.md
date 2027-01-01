@@ -34,7 +34,7 @@ Is there a hell? That is another question. ==This word does not answer it.==
 
 The text describes the place mostly by what is missing. No one praises **YHWH** there any more (Psalms 6:6 (6:5)). There is “*neither work, nor reckoning, nor* **daʿath**, *nor* **ḥokhmāh**” (Ecclesiastes 9:10). It is “*the land of forgetting*” (Psalms 88:13 (88:12)). No one is being tormented. ==Everything has stopped.==
 
-And yet, now and then, someone speaks. The king of [[Bavel|Bāvèl]] arrives, and the shades of the kings rise from their thrones: “*you too, here you are without strength like us*” (Isaiah 14:9-10). It is a song of mockery, and [[Yeḥezqeʾl|Yəḥèzqéʾl]] has one like it (Ezekiel 32:21). In those songs the dead are not silent.
+And yet, now and then, someone speaks. The king of [[Bavel|Bāvèl]] arrives, and the shades of the kings rise from their thrones: “*you too, here you are without strength like us*” (Isaiah 14:9-10). It is a song of mockery, and [[Yeḥezqeʾl|YəḥèzqÉʾl]] has one like it (Ezekiel 32:21). In those songs the dead are not silent.
 
 ## Does anyone wait for something there?
 

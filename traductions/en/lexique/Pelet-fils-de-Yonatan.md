@@ -12,7 +12,7 @@
 
 ## A name already read in the desert
 
-Pèlèth is the elder of the two sons of [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], in the family of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:33).
+Pèlèth is the elder of the two sons of [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], in the family of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Chronicles* 2:33).
 
 Another [[Pelet-pere-de-ʾOn|Pèlèth]] is mentioned in *Numbers*. He is of the tribe of [[Reʾuven|Řəʾūvén]], and his son [[ʾOn|ʾŌn]] rises up against [[Mosheh|Moshèh]] with [[Qoraḥ|Qořaḥ]] (*Numbers* 16:1). The two men have only the name in common. About this one, the list tells nothing.
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · פֶּלֶת
 
 Several people bear this name; the number 6431 belongs to all of them.
+
+Nature : personne

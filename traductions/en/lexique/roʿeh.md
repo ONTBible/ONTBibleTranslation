@@ -34,7 +34,7 @@ And there is the psalm that many people know by heart, even people who own no Bi
 
 ## The chapter of the bad shepherds
 
-The verb and its participle appear ==thirty-one times== in a single chapter, *Ezekiel* 34. **YHWH** speaks there against the **řoʿīm** of [[Yisraʾel|Yisřāʾél]], ==who feed themselves==: they eat the fat, they dress in the wool, and they do not feed the flock (34:2-3). Then he says: “*here I am, I myself, and I will search for my sheep*” (34:11).
+The verb and its participle appear ==thirty-one times== in a single chapter, *Ezekiel* 34. **YHWH** speaks there against the **řoʿīm** of [[Yisraʾel|YisřāʾÉl]], ==who feed themselves==: they eat the fat, they dress in the wool, and they do not feed the flock (34:2-3). Then he says: “*here I am, I myself, and I will search for my sheep*” (34:11).
 
 That is how the word is measured. You judge a **řoʿèh** by ==what becomes of the flock==, not by what he gets out of it.
 
@@ -61,7 +61,7 @@ The ONT counts five dimensions in the **nāvīʾ**: the **řoʿèh**, the **shā
 - [[Gad-le-naviʾ|Gād]] is “*the* **nāvīʾ**, *the* **ḥozèh** *of [[Dawid|Dāwid]]*” (*2 Samuel* 24:11).
 - In Isaiah, the one who announces is also sent (*Isaiah* 61:1).
 
-[[Hosheaʿ|Hōshéaʿ]] goes from the shepherd to the **nāvīʾ** with a single verb. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], for an **ʾishshāh**, “*kept*” the flocks of [[Lavan|Lāvān]]; and [[Yisraʾel|Yisřāʾél]], “*by a* **nāvīʾ**, *was kept*” (*Hosea* 12:13-14 (12:12-13)). ==The **nāvīʾ** carries those who are entrusted to him.== The West made this one dimension into a calling of its own, and named it “pastor”.
+[[Hosheaʿ|Hōshéaʿ]] goes from the shepherd to the **nāvīʾ** with a single verb. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], for an **ʾishshāh**, “*kept*” the flocks of [[Lavan|Lāvān]]; and [[Yisraʾel|YisřāʾÉl]], “*by a* **nāvīʾ**, *was kept*” (*Hosea* 12:13-14 (12:12-13)). ==The **nāvīʾ** carries those who are entrusted to him.== The West made this one dimension into a calling of its own, and named it “pastor”.
 
 ## How we know this
 
@@ -72,7 +72,7 @@ The ONT counts five dimensions in the **nāvīʾ**: the **řoʿèh**, the **shā
 
 ## Formes
 
-roʿim · roʿeh tsoʾn · Roʿeh
+roʿeh tsoʾn · Roʿeh
 
 ## Source
 

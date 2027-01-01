@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, Sohn von Ḥètsřōn
+# YəřaḥməʾÉl, Sohn von Ḥètsřōn
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) bedeutet „möge **ʾÉl** Erbarmen haben“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) bedeutet „möge **ʾÉl** Erbarmen haben“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Der Erstgeborene
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]], ein Enkel von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], hat drei Söhne, die zusammen genannt werden: Yəřaḥməʾél, [[Ram-fils-de-Ḥetsron|Řām]] und [[Kalev-fils-de-Ḥetsron|Kəlūvay]], was ein anderer Name von [[Kalev-fils-de-Ḥetsron|Kālév]] ist (*1. Chronik* 2:9). Yəřaḥməʾél ist der Erstgeborene. Doch [[Dawid|Dāwid]] stammt von [[Ram-fils-de-Ḥetsron|Řām]] ab, seinem Bruder.
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]], ein Enkel von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], hat drei Söhne, die zusammen genannt werden: YəřaḥməʾÉl, [[Ram-fils-de-Ḥetsron|Řām]] und [[Kalev-fils-de-Ḥetsron|Kəlūvay]], was ein anderer Name von [[Kalev-fils-de-Ḥetsron|Kālév]] ist (*1. Chronik* 2:9). YəřaḥməʾÉl ist der Erstgeborene. Doch [[Dawid|Dāwid]] stammt von [[Ram-fils-de-Ḥetsron|Řām]] ab, seinem Bruder.
 
-Der Erstgeborene hat zwei Frauen. Die erste schenkt ihm fünf Söhne, und ihr Name wird nicht klar gesagt. Die andere heißt [[ʿAtarah|ʿĂtāřāh]]. Der Text verfolgt ihre Kinder über mehrere Generationen. Er vermerkt sogar die, die ohne Söhne sterben. Dann schließt er die Liste: „*Das waren die Söhne von Yəřaḥməʾél*“ (*1. Chronik* 2:33).
+Der Erstgeborene hat zwei Frauen. Die erste schenkt ihm fünf Söhne, und ihr Name wird nicht klar gesagt. Die andere heißt [[ʿAtarah|ʿĂtāřāh]]. Der Text verfolgt ihre Kinder über mehrere Generationen. Er vermerkt sogar die, die ohne Söhne sterben. Dann schließt er die Liste: „*Das waren die Söhne von YəřaḥməʾÉl*“ (*1. Chronik* 2:33).
 
 ## Dörfer im Süden
 
 Zur Zeit von [[Dawid|Dāwid]] ist dieser Name der einer Sippe. Sie bewohnt Dörfer im Süden des Landes [[Yehudah|Yəhūdāh]].
 
-[[Dawid|Dāwid]] lebt damals bei den [[Pelishtim|Pəlishtīm]], im Dienst von [[ʾAkhish|ʾĀkhīsh]]. Dieser fragt ihn, wo er auf Beutezug war. [[Dawid|Dāwid]] antwortet: bei den Leuten von [[Yehudah|Yəhūdāh]], bei denen von Yəřaḥməʾél, bei den [[Qeni|Qénī]] (*1. Samuel* 27:10). ==Das ist eine Lüge.== In Wirklichkeit griff er andere Völker an und ließ niemanden am Leben, der davon erzählen konnte.
+[[Dawid|Dāwid]] lebt damals bei den [[Pelishtim|Pəlishtīm]], im Dienst von [[ʾAkhish|ʾĀkhīsh]]. Dieser fragt ihn, wo er auf Beutezug war. [[Dawid|Dāwid]] antwortet: bei den Leuten von [[Yehudah|Yəhūdāh]], bei denen von YəřaḥməʾÉl, bei den [[Qeni|Qénī]] (*1. Samuel* 27:10). ==Das ist eine Lüge.== In Wirklichkeit griff er andere Völker an und ließ niemanden am Leben, der davon erzählen konnte.
 
-Später schickt er einen Teil seiner Beute „*an die in den Städten von Yəřaḥməʾél*“ (*1. Samuel* 30:29). Er behandelt sie als Freunde.
+Später schickt er einen Teil seiner Beute „*an die in den Städten von YəřaḥməʾÉl*“ (*1. Samuel* 30:29). Er behandelt sie als Freunde.
 
 ## Siehe auch
 
@@ -35,14 +35,14 @@ Die Brüder: [[Ram-fils-de-Ḥetsron|Řām]], [[Kalev-fils-de-Ḥetsron|Kālév]
 
 Die **ʾishshāh**: [[ʿAtarah|ʿĂtāřāh]].
 
-Die Kinder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Die Kinder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél, Sohn von Qīsh]]
-- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél, Sohn des mèlèkh]]
+- [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl, Sohn von Qīsh]]
+- [[Yeraḥmeʾel-fils-du-melekh|YəřaḥməʾÉl, Sohn des mèlèkh]]
 
 ## Woher wir das wissen
 
@@ -55,3 +55,5 @@ Zwei weitere Personen tragen ihn.
 — · יְרַחְמְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3396 gehört ihnen allen.
+
+Nature : personne · peuple

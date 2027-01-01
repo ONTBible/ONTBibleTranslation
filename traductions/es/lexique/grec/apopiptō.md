@@ -8,7 +8,7 @@
 
 Una gota de rocío se desprende y cae. Algo cae de la roca. (*Apopiptō* / ἀποπίπτω) es caer ==despegándose==: *piptō*, caer, con *apo*, «lejos de».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] no ve desde lo ocurrido en el camino. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] entra en la casa y le pone las manos encima. «*Y al momento* apepesan *de sus ojos como unas escamas, y recobró la vista*» (*Hechos de los Apóstoles* 9:18). El texto dice «como»: compara, no dice que fueran escamas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] no ve desde lo ocurrido en el camino. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] entra en la casa y le pone las manos encima. «*Y al momento* apepesan *de sus ojos como unas escamas, y recobró la vista*» (*Hechos de los Apóstoles* 9:18). El texto dice «como»: compara, no dice que fueran escamas.
 
 ## Cómo lo sabemos
 

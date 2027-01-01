@@ -16,7 +16,7 @@
 
 ## Der Ofenturm
 
-Ḥashshūv arbeitet mit [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]. Zu zweit bessern sie ein Stück der Mauer und einen Turm aus, den man den Ofenturm nannte (*Nehemia* 3:11). Vielleicht wurde in diesem Viertel das Brot gebacken. Als die Mauer fertig ist, zieht ein Festzug singend auf ihr entlang, und er kommt oberhalb dieses Turms vorbei (*Nehemia* 12:38). Ein anderer [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] baut auf der anderen Seite der Stadt, vor seinem Haus.
+Ḥashshūv arbeitet mit [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]]. Zu zweit bessern sie ein Stück der Mauer und einen Turm aus, den man den Ofenturm nannte (*Nehemia* 3:11). Vielleicht wurde in diesem Viertel das Brot gebacken. Als die Mauer fertig ist, zieht ein Festzug singend auf ihr entlang, und er kommt oberhalb dieses Turms vorbei (*Nehemia* 12:38). Ein anderer [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] baut auf der anderen Seite der Stadt, vor seinem Haus.
 
 ## Siehe auch
 
@@ -26,7 +26,7 @@ Das Haus: [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], der Vater.
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, Sohn von ʿAzřīqām]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv, Nachbar von Binyāmin]]
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · חַשּׁוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 2815 gehört ihnen allen.
+
+Nature : personne

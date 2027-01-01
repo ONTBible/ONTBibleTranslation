@@ -26,3 +26,5 @@
 ## Source
 
 3509 · יְתֵת
+
+Nature : personne

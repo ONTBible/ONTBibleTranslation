@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv, Oberhaupt des Volkes unter Nəḥèmyāh
+# Paḥath Mōʾāv, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · פַּחַת מוֹאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 6355 gehört ihnen allen.
+
+Nature : personne · peuple

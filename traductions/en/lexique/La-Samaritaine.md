@@ -2,7 +2,7 @@
 
 ## At the well, at noon
 
-Near the town of [[Sukhar]], in the country of [[Shomron|Shoməřōn]], there is the well of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the ancestor of [[Yisraʾel|Yisřāʾél]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has sat down beside it, tired from the road. It is about noon. A woman comes to draw water. The text does not give her name.
+Near the town of [[Sukhar]], in the country of [[Shomron|Shoməřōn]], there is the well of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the ancestor of [[Yisraʾel|YisřāʾÉl]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has sat down beside it, tired from the road. It is about noon. A woman comes to draw water. The text does not give her name.
 
 He says to her: “*Give me something to drink*” (*John* 4:7). She is surprised: “*What! You, a Yəhūdī, you ask me for a drink, me, a woman of [[Shomron|Shoməřōn]]?*” (*John* 4:9). The two peoples do not mix with each other.
 
@@ -33,3 +33,5 @@ The people go out and come. Many lean on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] beca
 ## Source
 
 G4542 · Σαμαρῖτις
+
+Nature : personne

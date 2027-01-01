@@ -1,4 +1,4 @@
-# Dəlāyāhū, Sohn von Shəmaʿyāhū
+# DəlāYāhū, Sohn von ShəmaʿYāhū
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) bedeutet „Yāhū hat geschöpft“, so wie man einen Eimer aus dem Brunnen heraufzieht. *Yāhū* ist eine Kurzform von **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) bedeutet „Yāhū hat geschöpft“, so wie man einen Eimer aus dem Brunnen heraufzieht. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Eine Stimme gegen das Feuer
 
-Dəlāyāhū ist einer der **sāřīm**, der hohen Verantwortlichen des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Er sitzt im Raum des Schreibers, als man kommt und erzählt, was [[Barukh|Bāřūkh]] dem Volk vorliest (*Jeremia* 36:12).
+DəlāYāhū ist einer der **sāřīm**, der hohen Verantwortlichen des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Er sitzt im Raum des Schreibers, als man kommt und erzählt, was [[Barukh|Bāřūkh]] dem Volk vorliest (*Jeremia* 36:12).
 
-Später wirft der **mèlèkh** die Schriftrolle ins Feuer, Stück für Stück. Die meisten um ihn herum zeigen keinerlei Furcht. Dəlāyāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] und [[Gemaryahu|Gəmařyāhū]] flehen ihn an, sie nicht zu verbrennen. Er weigert sich (*Jeremia* 36:24-25).
+Später wirft der **mèlèkh** die Schriftrolle ins Feuer, Stück für Stück. Die meisten um ihn herum zeigen keinerlei Furcht. DəlāYāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] und [[Gemaryahu|GəmařYāhū]] flehen ihn an, sie nicht zu verbrennen. Er weigert sich (*Jeremia* 36:24-25).
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū]], der Vater.
+Das Haus: [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū]], der Vater.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Delayahu-kohen-du-vingt-troisieme-tour|Dəlāyāhū, kohén der dreiundzwanzigsten Dienstabteilung]]
+- [[Delayahu-kohen-du-vingt-troisieme-tour|DəlāYāhū, kohén der dreiundzwanzigsten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · דְּלָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1806 gehört ihnen allen.
+
+Nature : personne

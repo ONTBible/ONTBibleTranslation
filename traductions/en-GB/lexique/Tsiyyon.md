@@ -32,7 +32,7 @@ So the psalm takes ==the name of the neighbouring god's mountain==, and gives it
 
 ### The name that is sung far from her
 
-The name is ==not once in the *Tōřāh*==. It lives in the psalms, in the **nəvīʾīm** — forty-six times in [[Yeshaʿyahu|Yəshaʿyāhū]] — and in *Lamentations*, where it comes back fifteen times over a city in ruins.
+The name is ==not once in the *Tōřāh*==. It lives in the psalms, in the **nəvīʾīm** — forty-six times in [[Yeshaʿyahu|YəshaʿYāhū]] — and in *Lamentations*, where it comes back fifteen times over a city in ruins.
 
 And it survives the exile as a song that people refuse to sing: “*by the rivers of* [[Bāvèl]]… *we wept as we remembered Tsiyyōn*”. The conquerors ask: “*sing us one of the songs of Tsiyyōn*” (*Psalms* 137:1-3).
 
@@ -64,3 +64,5 @@ The one who takes it: [[Dāwid]]. Those who held it: the [[Yevousi|Yəvūsī]].
 
 6726 · צִיּוֹן
 G4622 · Σιών
+
+Nature : lieu

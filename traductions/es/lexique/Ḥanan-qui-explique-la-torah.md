@@ -15,7 +15,7 @@
 
 Ḥānān es el penúltimo de los trece hombres que hacen comprender la *tōřāh* al pueblo, en la plaza de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 8:7).
 
-El mismo mes, el pueblo pone por escrito un compromiso. Promete seguir esa *tōřāh*. Un Ḥānān está entre los [[Lewi|Ləwiyyim]] que ponen en él su sello (*Nehemías* 10:11 (10:10)). Es probablemente él: tres de sus vecinos, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] y [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], se encuentran también en las dos listas.
+El mismo mes, el pueblo pone por escrito un compromiso. Promete seguir esa *tōřāh*. Un Ḥānān está entre los [[Lewi|Ləwiyyim]] que ponen en él su sello (*Nehemías* 10:11 (10:10)). Es probablemente él: tres de sus vecinos, [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]], [[Qelitaʾ|Qəlītāʾ]] y [[Pelaʾyah-qui-explique-la-torah|PəlāʾYāh]], se encuentran también en las dos listas.
 
 ## El mismo nombre
 
@@ -23,11 +23,11 @@ Otras nueve personas lo llevan.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, antepasado de servidores del templo]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, suegro de Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, hijo o hija de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, hijo de ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, hijo de Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, hijo de Zakkūř]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, que firma antes que ʿĀnān]]
 
@@ -42,3 +42,5 @@ Otras nueve personas lo llevan.
 — · חָנָן
 
 Varias personas llevan este nombre; el número 2605 es el de todas ellas.
+
+Nature : personne

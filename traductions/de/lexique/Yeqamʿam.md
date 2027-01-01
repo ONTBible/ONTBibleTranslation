@@ -15,13 +15,13 @@
 
 ## Vierter von vier
 
-Yəqamʿām beschließt zweimal dieselbe Liste, die der Söhne von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1. Chronik* 23:19 und 24:23). [[Yeriyyahu|Yəřiyyāhū]] eröffnet sie. Es sind [[Lewi|Ləwiyyim]], die [[Dawid|Dāwid]] am Ende seines Lebens für den Dienst im Haus von **YHWH** einschreibt. Der Vierte zu sein, zählt wenig: Bei der Auslosung ist „*das Oberhaupt seinem jüngsten Bruder gleich*“ (*1. Chronik* 24:31). Niemand sonst trägt seinen Namen in der Bibel.
+Yəqamʿām beschließt zweimal dieselbe Liste, die der Söhne von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1. Chronik* 23:19 und 24:23). [[Yeriyyahu|YəřiYYāhū]] eröffnet sie. Es sind [[Lewi|Ləwiyyim]], die [[Dawid|Dāwid]] am Ende seines Lebens für den Dienst im Haus von **YHWH** einschreibt. Der Vierte zu sein, zählt wenig: Bei der Auslosung ist „*das Oberhaupt seinem jüngsten Bruder gleich*“ (*1. Chronik* 24:31). Niemand sonst trägt seinen Namen in der Bibel.
 
 ## Siehe auch
 
 Das Haus: [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], der Vater.
 
-Die Brüder: [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]] und [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]].
+Die Brüder: [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]] und [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařy
 ## Source
 
 3360 · יְקַמְעָם
+
+Nature : personne

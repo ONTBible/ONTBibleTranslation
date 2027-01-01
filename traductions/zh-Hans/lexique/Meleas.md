@@ -32,3 +32,5 @@ Meleas（梅˘莱˘娅斯）是 [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]（艾�
 G3190 · Μελεά
 
 这个名字只从新约的希腊文传给我们：Μελεᾶς。
+
+Nature : personne

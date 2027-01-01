@@ -19,7 +19,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）は牢を出て、[[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（パㇽʿオ）の夢を解き明かし、国全体を任されます。[[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（パㇽʿオ）は彼にエジプト語の名と、**ʾishshāh**（イッシャー）を与えます。ʾŌn（オーン）の**kohén**（コヘーン）、[[Poti-Feraʿ|Pōtī-Fèřaʿ]]（ポーティー＝フェラʿァ）の娘[[ʾAsenat|ʾĀsənath]]（アーセ˘ナㇲ゚）です（*創世記* 41:45）。
 
-兄弟たちに売られたヘブライ人の羊飼いが、こうして国の有力な一族に入ります。==[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の二つの部族は、このʾŌn（オーン）の娘から出ています==。[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）と[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）です（*創世記* 46:20）。
+兄弟たちに売られたヘブライ人の羊飼いが、こうして国の有力な一族に入ります。==[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の二つの部族は、このʾŌn（オーン）の娘から出ています==。[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）と[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）です（*創世記* 46:20）。
 
 ## あわせて読む
 
@@ -34,3 +34,5 @@
 ## Source
 
 204 · אוֹן
+
+Nature : lieu

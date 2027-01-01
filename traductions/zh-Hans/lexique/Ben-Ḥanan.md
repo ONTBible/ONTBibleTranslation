@@ -31,3 +31,5 @@
 ## Source
 
 1135 · בֶּן־חָנָן
+
+Nature : personne

@@ -16,7 +16,7 @@ Someone is walking down a road. He stops, he turns around, he starts walking the
 
 In the Hebrew Bible, the noun says little more than this, and says it simply. It has only eight uses.
 
-- [[Shemuʾel|Shəmūʾél]] makes his rounds as a judge, then comes “*his return to [[Ramah|Řāmāh]], for there was his house*” (*1 Samuel* 7:17).
+- [[Shemuʾel|ShəmūʾÉl]] makes his rounds as a judge, then comes “*his return to [[Ramah|Řāmāh]], for there was his house*” (*1 Samuel* 7:17).
 - Five times, it is “*the return of the year*”, the season when kings go out to war again (*2 Samuel* 11:1; *1 Kings* 20:22).
 - Twice, in *Job*, it is ==an answer==: the word that comes back (*Job* 21:34 and 34:36).
 
@@ -24,7 +24,7 @@ In the Hebrew Bible, the noun says little more than this, and says it simply. It
 
 The return to **YHWH** is in these books too. But ==the verb== carries it, and often as a call.
 
-- “*Come back, [[Yisraʾel|Yisřāʾél]], all the way to **YHWH** your **ʾĔlohīm***” (*Hosea* 14:2 (14:1)).
+- “*Come back, [[Yisraʾel|YisřāʾÉl]], all the way to **YHWH** your **ʾĔlohīm***” (*Hosea* 14:2 (14:1)).
 - “*Come back to me, and I will come back to you*” (*Zechariah* 1:3; *Malachi* 3:7).
 
 Listen to the second sentence. ==The same verb goes both ways.== One comes back, and the other comes back too. No one is standing in front of a judge. Two who had lost each other are walking towards the same spot.

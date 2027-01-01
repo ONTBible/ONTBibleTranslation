@@ -1,4 +1,4 @@
-# Gamlīʾél, hijo de Pədāh-Tsūř
+# GamlīʾÉl, hijo de Pədāh-Tsūř
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Gamlīʾél* / גַּמְלִיאֵל). El nombre significa «recompensa de **ʾÉl**».
+(*GamlīʾÉl* / גַּמְלִיאֵל). El nombre significa «recompensa de **ʾÉl**».
 
 ## La tribu más pequeña
 
-Gamlīʾél es el jefe de [[Menashsheh|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Números* 1:10). Cuando se cuenta a los hombres del campamento, la suya queda la última en número: 32 200. En el recuento siguiente, al final de los años de desierto, tendrá 52 700 (*Números* 26:34).
+GamlīʾÉl es el jefe de [[Menashsheh|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Números* 1:10). Cuando se cuenta a los hombres del campamento, la suya queda la última en número: 32 200. En el recuento siguiente, al final de los años de desierto, tendrá 52 700 (*Números* 26:34).
 
 ## Una pequeña copa de oro
 
@@ -21,7 +21,7 @@ El octavo día de las ofrendas es su turno (*Números* 7:54). Pone delante del a
 
 ## Su lugar en la marcha
 
-[[Menashsheh|Mənashshèh]] acampa al occidente, al lado de [[ʾEfrayim|ʾÈfřayim]], la tribu hermana (*Números* 2:20). En camino, Gamlīʾél sigue, pues, a [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], el jefe de [[ʾEfrayim|ʾÈfřayim]] (*Números* 10:23). Después de esa partida, la Biblia no habla más de él.
+[[Menashsheh|Mənashshèh]] acampa al occidente, al lado de [[ʾEfrayim|ʾÈfřayim]], la tribu hermana (*Números* 2:20). En camino, GamlīʾÉl sigue, pues, a [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], el jefe de [[ʾEfrayim|ʾÈfřayim]] (*Números* 10:23). Después de esa partida, la Biblia no habla más de él.
 
 ## Ver también
 
@@ -31,7 +31,7 @@ Su casa: [[Pedah-Tsur|Pədāh-Tsūř]], su padre.
 
 Otra persona lo lleva.
 
-- [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél, maestro de Shāʾūl]]
+- [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl, maestro de Shāʾūl]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 ## Source
 
 1583 · גַּמְלִיאֵל
+
+Nature : personne

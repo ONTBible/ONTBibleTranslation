@@ -15,7 +15,7 @@ Los dos usos muestran los dos lados. Una **řūaḥ** impura ha salido de un **�
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], en cambio, les habla a unos esposos. Que no se priven el uno del otro, salvo de común acuerdo y por un tiempo, «*para que ustedes* skholasēte *a la oración*» (*1 Corintios* 7:5). Se trata de hacerse un tiempo para ella.
 
-La Septuaginta, la traducción griega, lo pone en boca de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] contra los hijos de [[Yisraʾel|Yisřāʾél]] que quieren ir a sacrificar (*Éxodo* 5:17). El hebreo dice *nirpīm*, flojos: a sus ojos, unos holgazanes.
+La Septuaginta, la traducción griega, lo pone en boca de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] contra los hijos de [[Yisraʾel|YisřāʾÉl]] que quieren ir a sacrificar (*Éxodo* 5:17). El hebreo dice *nirpīm*, flojos: a sus ojos, unos holgazanes.
 
 ## Cómo lo sabemos
 

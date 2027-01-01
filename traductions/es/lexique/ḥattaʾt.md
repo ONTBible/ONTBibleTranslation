@@ -49,7 +49,7 @@ La falta de [[Sedom|Sədom]] y de [[ʿAmorah|ʿĂmořāh]], en cambio, sí es un
 
 ## Formes
 
-ḥattāʾāh · ḥattāʾth
+ḥattāʾāh · ḥattāʾth · ḥattaʾim
 
 ## Source
 

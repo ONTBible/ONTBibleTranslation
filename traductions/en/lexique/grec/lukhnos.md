@@ -18,7 +18,7 @@ It is used for searching. What woman, asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], i
 
 ### *Néř*
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 24 of the 29 uses compared stand for (*néř* / נֵר | *lukhnos* / λύχνος), the lamp. This is the lamp that has not yet gone out when [[Shemuʾel|Shəmūʾél]] is lying down in the Temple, where the ark is (*1 Samuel* 3:3).
+In the Septuagint, the Greek translation of the Hebrew Bible, 24 of the 29 uses compared stand for (*néř* / נֵר | *lukhnos* / λύχνος), the lamp. This is the lamp that has not yet gone out when [[Shemuʾel|ShəmūʾÉl]] is lying down in the Temple, where the ark is (*1 Samuel* 3:3).
 
 ### Lamps that are someone
 

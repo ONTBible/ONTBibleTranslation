@@ -1,4 +1,4 @@
-# Řəʾāyāh, fils de Mīkhāh
+# ŘəʾāYāh, fils de Mīkhāh
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*Řəʾāyāh* / רְאָיָה). Le nom veut dire « Yāh a vu ». *Yāh* est une forme courte de **YHWH**.
+(*ŘəʾāYāh* / רְאָיָה). Le nom veut dire « Yāh a vu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le même verbe que Řəʾūvén
 
-Řəʾāyāh est de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Chroniques* 5:5). Son nom commence comme celui de l'ancêtre, par le verbe *řāʾāh*, voir. À la naissance de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], sa mère [[Leʾah|Léʾāh]] avait dit : « *Oui, **YHWH** a vu ma peine* » (*Genèse* 29:32).
+ŘəʾāYāh est de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Chroniques* 5:5). Son nom commence comme celui de l'ancêtre, par le verbe *řāʾāh*, voir. À la naissance de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], sa mère [[Leʾah|Léʾāh]] avait dit : « *Oui, **YHWH** a vu ma peine* » (*Genèse* 29:32).
 
-Řəʾāyāh est le grand-père de [[Beʾerah|Bəʾéřāh]], le chef que le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] emmènera loin du pays.
+ŘəʾāYāh est le grand-père de [[Beʾerah|Bəʾéřāh]], le chef que le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] emmènera loin du pays.
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Son fils : [[Baʿal-fils-de-Reʾayah|Baʿal]].
 
 Une autre personne le porte.
 
-- [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh, ancêtre de serviteurs du temple]]
+- [[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh, ancêtre de serviteurs du temple]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · רְאָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 7211 est le leur à toutes.
+
+Nature : personne

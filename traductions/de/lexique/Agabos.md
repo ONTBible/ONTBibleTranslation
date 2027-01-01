@@ -27,3 +27,5 @@ Jahre später, in [[Kaisareia-au-bord-de-la-mer|Kaisareia]], nimmt er den Gürte
 G13 · Ἅγαβος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἄγαβος.
+
+Nature : personne

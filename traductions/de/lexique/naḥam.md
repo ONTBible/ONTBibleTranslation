@@ -37,7 +37,7 @@ Ein Mann hatte gehofft, dass ihm die Mühsal abgenommen wird. ==Jetzt ist der Sc
 
 „Da reute es den HERRN“, steht hier in mehreren deutschen Bibeln, und in einer: „er bereute“. Da stutzt man. Wer im Deutschen bereut, gibt ein Unrecht zu. Das hebräische Verb sagt nichts von einem Unrecht. Es spricht von ==einer Bewegung==, und der Text sagt sie von **YHWH**, ohne sie abzumildern.
 
-Ein einziges Kapitel stellt die Frage ganz offen. **YHWH** sagt: „*Ich **nāḥam**e mich, [[Shaʾul-fils-de-Qish|Shāʾūl]] zum König gemacht zu haben*“ (*1. Samuel* 15:11). Dann erklärt [[Shemuʾel|Shəmūʾél]] dem König: Der Ruhm von [[Yisraʾel|Yisřāʾél]] „**nāḥam**t *sich nicht, denn er ist kein **ʾādām**, um sich zu **nāḥam**en*“ (15:29). Und am Ende des Kapitels steht: „*Und **YHWH** **nāḥam**te sich, [[Shaʾul-fils-de-Qish|Shāʾūl]] zum König gemacht zu haben*“ (15:35). ==Der Text stellt beides hin und entscheidet nicht.==
+Ein einziges Kapitel stellt die Frage ganz offen. **YHWH** sagt: „*Ich **nāḥam**e mich, [[Shaʾul-fils-de-Qish|Shāʾūl]] zum König gemacht zu haben*“ (*1. Samuel* 15:11). Dann erklärt [[Shemuʾel|ShəmūʾÉl]] dem König: Der Ruhm von [[Yisraʾel|YisřāʾÉl]] „**nāḥam**t *sich nicht, denn er ist kein **ʾādām**, um sich zu **nāḥam**en*“ (15:29). Und am Ende des Kapitels steht: „*Und **YHWH** **nāḥam**te sich, [[Shaʾul-fils-de-Qish|Shāʾūl]] zum König gemacht zu haben*“ (15:35). ==Der Text stellt beides hin und entscheidet nicht.==
 
 Andere Erzählungen zeigen, wo das Wort gebraucht wird. In [[Ninweh|Nīnəwéh]] kehren die Leute von ihrem schlechten Weg um, „*und der **ʾĔlohīm** **nāḥam**te sich des **řaʿ**, von dem er gesagt hatte, er werde es ihnen tun, und er tat es nicht*“ (*Jona* 3:10). ==Sie kehren um, und er kehrt um.==
 

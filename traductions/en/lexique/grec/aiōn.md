@@ -16,7 +16,7 @@ A man's life, from birth to death: that is an (*aiōn* / αἰών) for the old 
 
 The Septuagint, the Greek translation of the Hebrew Bible, settled how the word is used. Out of 321 uses compared, 307 times the Hebrew has (**ʿōlām** / עוֹלָם | *aiōn* / αἰών). Behind the Greek of these books, this is the word you hear.
 
-The **ʿōlām** faces both ways. Looking back, it is the days of old: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] speaks of the **nəvīʾīm** “*from the* aiōn” (*Luke* 1:70). Looking ahead, it is a time whose end you cannot see. How long it lasts depends on what is being spoken of. The slave who refuses to leave will serve his master *lə-ʿōlām* (*Exodus* 21:6): for the length of a life.
+The **ʿōlām** faces both ways. Looking back, it is the days of old: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] speaks of the **nəvīʾīm** “*from the* aiōn” (*Luke* 1:70). Looking ahead, it is a time whose end you cannot see. How long it lasts depends on what is being spoken of. The slave who refuses to leave will serve his master *lə-ʿōlām* (*Exodus* 21:6): for the length of a life.
 
 “*To the* aiōn”, *eis ton aiōna*, is the Greek way of saying *lə-ʿōlām*. Whoever drinks this water “*will not be thirsty again, to the* aiōn” (*John* 4:14). We would say “never”. To go farther still, the word is put in the plural: “*he will reign over the house of* [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] *to the* aiōnes” (*Luke* 1:33).
 

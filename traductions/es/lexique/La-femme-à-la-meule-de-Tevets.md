@@ -10,7 +10,7 @@ Todos los habitantes, hombres y mujeres, se encierran en la torre fuerte y suben
 
 «*Una mujer arrojó una piedra de molino sobre la cabeza de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] y le rompió el cráneo*» (*Jueces* 9:53). Es la piedra de arriba, la que se hace girar sobre la otra para triturar el grano. Moler era el trabajo de cada día en las casas. El texto no explica cómo estaba la piedra allá arriba.
 
-Él todavía no ha muerto. Llama deprisa al muchacho que lleva sus armas: «*Saca tu espada y mátame, para que no se diga de mí: una mujer lo mató*» (*Jueces* 9:54). El muchacho obedece. Los hombres de [[Yisraʾel|Yisřāʾél]] se vuelven a sus casas.
+Él todavía no ha muerto. Llama deprisa al muchacho que lleva sus armas: «*Saca tu espada y mátame, para que no se diga de mí: una mujer lo mató*» (*Jueces* 9:54). El muchacho obedece. Los hombres de [[Yisraʾel|YisřāʾÉl]] se vuelven a sus casas.
 
 ## Se dice de todos modos
 
@@ -23,3 +23,5 @@ Generaciones más tarde, un jefe de guerra cita esa muerte para recordar que no 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

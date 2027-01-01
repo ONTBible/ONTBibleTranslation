@@ -31,3 +31,5 @@ Yohday（约贺达伊）是谁？也许是 [[Kalev-fils-de-Ḥetsron|Kālév]]�
 ## Source
 
 3056 · יָהְדָּי
+
+Nature : personne

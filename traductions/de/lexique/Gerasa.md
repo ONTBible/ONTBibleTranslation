@@ -41,3 +41,5 @@ Aber es liegt etwa dreißig Kilometer vom [[Yarden|Yařdén]] entfernt, und vom 
 ## Source
 
 G1086 · Γερασηνός
+
+Nature : lieu

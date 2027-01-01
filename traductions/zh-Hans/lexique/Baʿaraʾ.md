@@ -31,3 +31,5 @@ Baʿăřāʾ（巴亚˘喇¯′）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩
 ## Source
 
 1199 · בַּעֲרָא
+
+Nature : personne

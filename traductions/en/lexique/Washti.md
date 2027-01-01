@@ -47,3 +47,5 @@ One of them is [[ʾEster|ʾÈstéř]]. The king places the crown on her head and
 ## Source
 
 2060 · וַשְׁתִּי
+
+Nature : personne

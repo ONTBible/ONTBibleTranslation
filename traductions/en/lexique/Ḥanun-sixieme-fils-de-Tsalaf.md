@@ -14,7 +14,7 @@
 
 ## The sixth
 
-Ḥānūn is introduced in a rare way: “*Ḥānūn, son of [[Tsalaf|Tsālāf]], the sixth*” (*Nehemiah* 3:30). So he had at least five older brothers. None of them is named on the work site. Why was his rank noted? The book does not explain it. He repairs a second section of the wall with [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]. Another [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] rebuilt the Valley Gate, on the opposite side of the city (*Nehemiah* 3:13).
+Ḥānūn is introduced in a rare way: “*Ḥānūn, son of [[Tsalaf|Tsālāf]], the sixth*” (*Nehemiah* 3:30). So he had at least five older brothers. None of them is named on the work site. Why was his rank noted? The book does not explain it. He repairs a second section of the wall with [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]]. Another [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] rebuilt the Valley Gate, on the opposite side of the city (*Nehemiah* 3:13).
 
 ## See also
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · חָנוּן
 
 Several people bear this name; the number 2586 belongs to all of them.
+
+Nature : personne

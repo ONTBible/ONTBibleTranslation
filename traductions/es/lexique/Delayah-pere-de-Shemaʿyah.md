@@ -1,4 +1,4 @@
-# Dəlāyāh, padre de Shəmaʿyāh
+# DəlāYāh, padre de ShəmaʿYāh
 
 ## Pronunciación
 
@@ -9,24 +9,24 @@
 
 ## El **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) significa «Yāh ha sacado agua», como se sube un cubo del pozo. Yāh es una forma corta de **YHWH**.
+(*DəlāYāh* / דְּלָיָה) significa «Yāh ha sacado agua», como se sube un cubo del pozo. Yāh es una forma corta de **YHWH**.
 
 ## El padre del hombre pagado
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] cuenta que un día entró en casa de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], hijo de Dəlāyāh. Este le aconseja esconderse en el Templo, porque vendrían a matarlo de noche (*Nehemías* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] comprende que sus enemigos le han pagado para que hable así (*Nehemías* 6:12). A Dəlāyāh solo se lo nombra para decir de quién es hijo [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]]. Nada muestra que conociera el asunto.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] cuenta que un día entró en casa de [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]], hijo de DəlāYāh. Este le aconseja esconderse en el Templo, porque vendrían a matarlo de noche (*Nehemías* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] comprende que sus enemigos le han pagado para que hable así (*Nehemías* 6:12). A DəlāYāh solo se lo nombra para decir de quién es hijo [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]]. Nada muestra que conociera el asunto.
 
 ## Ver también
 
-Su casa: [[Mehetavʾel-pere-de-Delayah|Məhétavʾél]], su padre.
+Su casa: [[Mehetavʾel-pere-de-Delayah|MəhétavʾÉl]], su padre.
 
-Su hijo: [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]].
+Su hijo: [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh, antepasado de una familia de origen incierto]]
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, hijo de ʾÈlyōʿénay]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh, antepasado de una familia de origen incierto]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, hijo de ʾÈlYōʿénay]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · דְּלָיָה
 
 Varias personas llevan este nombre; el número 1806 es el de todas ellas.
+
+Nature : personne

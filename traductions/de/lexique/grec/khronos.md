@@ -26,7 +26,7 @@ Das Griechische der *Bəřīth Ḥădāshāh* behält etwas von dieser Art. Wo e
 
 ### Das nächste hebräische Wort kommt spät
 
-Das Hebräische hat durchaus ein Wort, das *khronos* ähnelt: (*zəmān* / זְמָן), die festgesetzte Zeit. Es steht nur viermal da, und immer in Büchern aus der Zeit nach dem Exil — *Qohèlèth*, *ʾÈstéř*, *Nəḥèmyāh*. Wohl kam es aus dem Aramäischen, und dieses hatte es vom akkadischen *simānu*, dem festgesetzten Zeitpunkt. Die ältere Sprache sagte: die Tage.
+Das Hebräische hat durchaus ein Wort, das *khronos* ähnelt: (*zəmān* / זְמָן), die festgesetzte Zeit. Es steht nur viermal da, und immer in Büchern aus der Zeit nach dem Exil — *Qohèlèth*, *ʾÈstéř*, *NəḥèmYāh*. Wohl kam es aus dem Aramäischen, und dieses hatte es vom akkadischen *simānu*, dem festgesetzten Zeitpunkt. Die ältere Sprache sagte: die Tage.
 
 Und eben dieses Wort gibt die Septuaginta mit *khronos* wieder, in dem Vers, der das Gedicht über die Zeiten eröffnet: „*la-kol zəmān wə-ʿéth lə-khol ḥéfèts taḥath ha-shāmāyim*“, „*für alles eine Zeit; und ein Augenblick für jede Sache, die man will, unter den* **shāmayim**“ (*Kohelet* 3:1). Aus *zəmān* wird *khronos*, und aus *ʿéth* wird *kairos*.
 

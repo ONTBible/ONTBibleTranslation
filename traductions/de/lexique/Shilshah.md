@@ -30,3 +30,5 @@ Die Brüder: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿ
 ## Source
 
 8030 · שִׁלְשָׁה
+
+Nature : personne

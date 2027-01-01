@@ -22,8 +22,8 @@
 另有三个人也叫这个名字。
 
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀtsél（阿¯采勒）的儿子]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（亚兹哩¯喀¯姆），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（亚兹哩¯喀¯姆），NəʿařYāh（讷亚尔雅¯°）的儿子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 — · עַזְרִיקָם
 
 叫这个名字的不止一个人；编号 5840 是他们共用的。
+
+Nature : personne

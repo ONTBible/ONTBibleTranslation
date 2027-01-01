@@ -32,7 +32,7 @@ Y **YHWH** lo toma para sí. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], ya viejo,
 
 ## El capítulo de los malos pastores
 
-El verbo y su participio aparecen ==treinta y una veces== en un solo capítulo, *Ezequiel* 34. **YHWH** habla allí contra los **řoʿīm** de [[Yisraʾel|Yisřāʾél]], ==que se apacientan a sí mismos==: comen la grasa, se visten con la lana, y no apacientan el rebaño (34:2-3). Luego dice: «*aquí estoy yo, y buscaré mis ovejas*» (34:11).
+El verbo y su participio aparecen ==treinta y una veces== en un solo capítulo, *Ezequiel* 34. **YHWH** habla allí contra los **řoʿīm** de [[Yisraʾel|YisřāʾÉl]], ==que se apacientan a sí mismos==: comen la grasa, se visten con la lana, y no apacientan el rebaño (34:2-3). Luego dice: «*aquí estoy yo, y buscaré mis ovejas*» (34:11).
 
 Con eso se mide la palabra. A un **řoʿèh** se lo juzga por ==cómo está el rebaño==, no por lo que le saca.
 
@@ -55,7 +55,7 @@ La ONT cuenta en el **nāvīʾ** cinco dimensiones: el **řoʿèh**, el **shāl�
 - [[Gad-le-naviʾ|Gād]] es «*el* **nāvīʾ**, *el* **ḥozèh** *de [[Dawid|Dāwid]]*» (*2 Samuel* 24:11).
 - En Isaías, el que anuncia es también enviado (*Isaías* 61:1).
 
-[[Hosheaʿ|Hōshéaʿ]] pasa del pastor al **nāvīʾ** con un solo verbo. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], por una **ʾishshāh**, «*guardó*» los rebaños de [[Lavan|Lāvān]]; y [[Yisraʾel|Yisřāʾél]], «*por un* **nāvīʾ**, *fue guardado*» (*Oseas* 12:13-14 (12:12-13)). ==El **nāvīʾ** carga con los que le confían.== Más tarde, esta dimensión se volvió en Occidente un oficio aparte, que también se llamó «pastor».
+[[Hosheaʿ|Hōshéaʿ]] pasa del pastor al **nāvīʾ** con un solo verbo. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], por una **ʾishshāh**, «*guardó*» los rebaños de [[Lavan|Lāvān]]; y [[Yisraʾel|YisřāʾÉl]], «*por un* **nāvīʾ**, *fue guardado*» (*Oseas* 12:13-14 (12:12-13)). ==El **nāvīʾ** carga con los que le confían.== Más tarde, esta dimensión se volvió en Occidente un oficio aparte, que también se llamó «pastor».
 
 ## Cómo lo sabemos
 
@@ -65,7 +65,7 @@ La ONT cuenta en el **nāvīʾ** cinco dimensiones: el **řoʿèh**, el **shāl�
 
 ## Formes
 
-roʿim · roʿeh tsoʾn · Roʿeh
+roʿeh tsoʾn · Roʿeh
 
 ## Source
 

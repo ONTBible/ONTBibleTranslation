@@ -20,7 +20,7 @@ Im deutschen „darbringen“ fehlt diese Höhe. Man hört sie, wenn es von [[ʾ
 
 ### Eine Last tragen
 
-Das Verb bedeutet auch, ein Gewicht auf sich zu nehmen. „*Er selbst hat unsere Verfehlungen in seinem Körper auf das Holz getragen*“ (*1. Petrus* 2:24). Man kann verstehen, dass er sie getragen hat oder dass er sie bis dort hinaufgebracht hat. Hinter dem Satz hört man [[Yeshaʿyahu|Yəshaʿyāhū]], bei dem der Knecht „*die Verfehlung von vielen getragen*“ hat (*Jesaja* 53:12); die Septuaginta verwendet dort schon dieses Verb, und im Hebräischen steht *nāsāʾ*, „heben, tragen“.
+Das Verb bedeutet auch, ein Gewicht auf sich zu nehmen. „*Er selbst hat unsere Verfehlungen in seinem Körper auf das Holz getragen*“ (*1. Petrus* 2:24). Man kann verstehen, dass er sie getragen hat oder dass er sie bis dort hinaufgebracht hat. Hinter dem Satz hört man [[Yeshaʿyahu|YəshaʿYāhū]], bei dem der Knecht „*die Verfehlung von vielen getragen*“ hat (*Jesaja* 53:12); die Septuaginta verwendet dort schon dieses Verb, und im Hebräischen steht *nāsāʾ*, „heben, tragen“.
 
 ## Woher wir das wissen
 

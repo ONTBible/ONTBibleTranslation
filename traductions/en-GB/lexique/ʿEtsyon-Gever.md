@@ -17,13 +17,13 @@
 
 ## Ships in the desert
 
-This port is at the tip of the Red Sea, in the land of [[ʾEdom|ʾĔdōm]], next to [[ʾElat|ʾÉlath]]. [[Yisraʾel|Yisřāʾél]] camped there on the way from [[Mitsrayim|Mitsřayim]] (*Numbers* 33:35).
+This port is at the tip of the Red Sea, in the land of [[ʾEdom|ʾĔdōm]], next to [[ʾElat|ʾÉlath]]. [[Yisraʾel|YisřāʾÉl]] camped there on the way from [[Mitsrayim|Mitsřayim]] (*Numbers* 33:35).
 
 [[Shelomoh|Shəlomoh]] builds ships there. His people do not know the sea. [[Ḥiram-roi-de-Tsor|Ḥīřām]], the king of [[Tsor|Tsoř]], sends him sailors (*1 Kings* 9:26-27). They go to [[ʾOfir|ʾŌfīř]] and bring back four hundred and twenty *kikkāř* of gold. A *kikkāř* weighs more than thirty kilos: that makes tons of it (*1 Kings* 9:28).
 
 ## The ships that never sailed
 
-A century later, [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]], wants to do it again. *2 Chronicles* 20:35-37 tells how he joins with [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], king of [[Yisraʾel|Yisřāʾél]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] comes to tell him that **YHWH** is breaking this work, because he has joined with that king.
+A century later, [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]], wants to do it again. *2 Chronicles* 20:35-37 tells how he joins with [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], king of [[Yisraʾel|YisřāʾÉl]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] comes to tell him that **YHWH** is breaking this work, because he has joined with that king.
 
 “*The ships were broken, and they could not go to [[Tarshish|Tařshīsh]]*” (*2 Chronicles* 20:37). *1 Kings* 22:49 (22:48) says so too: ==they were broken at ʿÈtsyōn Gèvèř, in the port itself.==
 
@@ -45,3 +45,5 @@ The neighbouring town: [[ʾElat|ʾÉlath]]. Where the ships go: [[ʾOfir|ʾŌfī
 ## Source
 
 6100 · עֶצְיוֹן גֶּבֶר
+
+Nature : lieu

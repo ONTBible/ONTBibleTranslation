@@ -1,4 +1,4 @@
-# Yōzāvād, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū
+# Yōzāvād, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Der sechste Spender
 
-Yōzāvād beschließt die Liste der Oberhäupter, die den [[Lewi|Ləwiyyim]] Tiere für *pèsaḥ* geben, im achtzehnten Jahr von [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2. Chronik* 35:9). Ein [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] und ein [[Konanyahu|Kōnanyāhū]] standen schon einmal zusammen in einer Liste des Tempels, etwa hundert Jahre früher (*2. Chronik* 31:13). Es sind also andere Männer. Bei den [[Lewi|Ləwiyyim]] verwendete man dieselben Namen wieder.
+Yōzāvād beschließt die Liste der Oberhäupter, die den [[Lewi|Ləwiyyim]] Tiere für *pèsaḥ* geben, im achtzehnten Jahr von [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2. Chronik* 35:9). Ein [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] und ein [[Konanyahu|KōnanYāhū]] standen schon einmal zusammen in einer Liste des Tempels, etwa hundert Jahre früher (*2. Chronik* 31:13). Es sind also andere Männer. Bei den [[Lewi|Ləwiyyim]] verwendete man dieselben Namen wieder.
 
 ## Derselbe Name
 
@@ -28,7 +28,7 @@ Zehn weitere Personen tragen ihn.
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, der erste dieses Namens bei Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, der die tōřāh erklärt]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, der zweite dieses Namens bei Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, Aufseher unter Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zehn weitere Personen tragen ihn.
 — · יוֹזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3107 gehört ihnen allen.
+
+Nature : personne

@@ -23,7 +23,7 @@ En el desierto, sus descendientes forman un clan de la tribu de [[Yehudah|Yəhū
 
 El libro de *Rut* termina con una lista de diez nombres, de padre a hijo. Parte de [[Perets-fils-de-Yehudah|Pèřèts]] y se detiene en [[Dawid|Dāwid]]. Ḥètsřōn es el segundo: «[[Perets-fils-de-Yehudah|Pèřèts]] *engendró a Ḥètsřōn, y Ḥètsřōn engendró a [[Ram-fils-de-Ḥetsron|Řām]]*» (*Rut* 4:18-19).
 
-La línea pasa, pues, por [[Ram-fils-de-Ḥetsron|Řām]]. Sin embargo, no es el primogénito. *1 Crónicas* 2:9 da tres hijos a Ḥètsřōn: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], luego [[Ram-fils-de-Ḥetsron|Řām]], luego [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Este último es probablemente aquel a quien el resto del capítulo llama [[Kalev-fils-de-Ḥetsron|Kālév]], «*hijo de Ḥètsřōn*» (*1 Crónicas* 2:18).
+La línea pasa, pues, por [[Ram-fils-de-Ḥetsron|Řām]]. Sin embargo, no es el primogénito. *1 Crónicas* 2:9 da tres hijos a Ḥètsřōn: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], luego [[Ram-fils-de-Ḥetsron|Řām]], luego [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Este último es probablemente aquel a quien el resto del capítulo llama [[Kalev-fils-de-Ḥetsron|Kālév]], «*hijo de Ḥètsřōn*» (*1 Crónicas* 2:18).
 
 *Mateo* 1:3 y *Lucas* 3:33 retoman su nombre entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
@@ -35,11 +35,11 @@ Ella da a luz a [[Seguv-fils-de-Ḥetsron|Səgūv]]. ==El hijo de [[Seguv-fils-d
 
 ## Un hijo nacido después de su muerte
 
-El versículo sobre su muerte es difícil de leer. Dice más o menos: «*Después de la muerte de Ḥètsřōn en Kālév [[ʾEfratah|ʾÈfřāthāh]], la **ʾishshāh** de Ḥètsřōn, [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]], le dio a luz a [[ʾAshḥur|ʾAshḥūř]], padre de [[Teqoaʿ|Təqōaʿ]]*» (*1 Crónicas* 2:24).
+El versículo sobre su muerte es difícil de leer. Dice más o menos: «*Después de la muerte de Ḥètsřōn en Kālév [[ʾEfratah|ʾÈfřāthāh]], la **ʾishshāh** de Ḥètsřōn, [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]], le dio a luz a [[ʾAshḥur|ʾAshḥūř]], padre de [[Teqoaʿ|Təqōaʿ]]*» (*1 Crónicas* 2:24).
 
 El niño habría nacido, pues, cuando su padre ya no estaba. [[Teqoaʿ|Təqōaʿ]] es una ciudad de [[Yehudah|Yəhūdāh]]. En hebreo se dice con facilidad de un hombre que es el «padre» de una ciudad, cuando sus descendientes viven en ella.
 
-*1 Crónicas* 2 sigue después a los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], su primogénito. Casi toda la lista de la tribu, en este capítulo, desciende de Ḥètsřōn.
+*1 Crónicas* 2 sigue después a los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], su primogénito. Casi toda la lista de la tribu, en este capítulo, desciende de Ḥètsřōn.
 
 ## En griego
 
@@ -55,9 +55,9 @@ Su casa: [[Perets-fils-de-Yehudah|Pèřèts]], su padre.
 
 Su hermano: [[Ḥamul|Ḥāmūl]].
 
-Sus mujeres: [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]] y la hija de [[Makhir-fils-de-Menashsheh|Mākhīř]].
+Sus mujeres: [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]] y la hija de [[Makhir-fils-de-Menashsheh|Mākhīř]].
 
-Sus hijos: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] y [[ʾAshḥur|ʾAshḥūř]].
+Sus hijos: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] y [[ʾAshḥur|ʾAshḥūř]].
 
 ## El mismo nombre
 
@@ -79,3 +79,5 @@ Otra persona lo lleva.
 G2074 · Ἑσρώμ
 
 Varias personas llevan este nombre; el número 2696 es el de todas ellas.
+
+Nature : personne

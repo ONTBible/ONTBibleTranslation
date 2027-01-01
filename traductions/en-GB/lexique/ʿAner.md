@@ -38,3 +38,5 @@ The one they are bound to: [[ʾAvřāhām]], who is still called [[ʾAvřām]].
 ## Source
 
 6063 · עָנֵר
+
+Nature : personne

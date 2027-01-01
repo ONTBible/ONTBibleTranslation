@@ -12,7 +12,7 @@
 
 Papyrus wächst in [[Mitsrayim|Mitsřayim]]. Aus seinen Fasern macht man etwas, worauf man schreiben kann. Die Pflanze, *bublos*, hat dem Buch seinen Namen gegeben: (*biblos* / βίβλος).
 
-Das Wort ist viel seltener als seine Verkleinerungsform *biblion*: zehn Stellen gegen vierunddreißig. Abbott-Smith hört einen ehrfürchtigen Ton heraus. Da ist „*der* biblos *von* [[Mosheh|Moshèh]]“ (*Markus* 12:26), der mit den Worten von [[Yeshaʿyahu|Yəshaʿyāhū]] (*Lukas* 3:4), der der Psalmen (*Apostelgeschichte* 1:20). Aber in [[Efesos]] bringen Leute, die Magie getrieben hatten, ihre *bibloi* herbei und verbrennen sie vor aller Augen (*Apostelgeschichte* 19:19). Das Wort ist also nicht verehrten Büchern vorbehalten.
+Das Wort ist viel seltener als seine Verkleinerungsform *biblion*: zehn Stellen gegen vierunddreißig. Abbott-Smith hört einen ehrfürchtigen Ton heraus. Da ist „*der* biblos *von* [[Mosheh|Moshèh]]“ (*Markus* 12:26), der mit den Worten von [[Yeshaʿyahu|YəshaʿYāhū]] (*Lukas* 3:4), der der Psalmen (*Apostelgeschichte* 1:20). Aber in [[Efesos]] bringen Leute, die Magie getrieben hatten, ihre *bibloi* herbei und verbrennen sie vor aller Augen (*Apostelgeschichte* 19:19). Das Wort ist also nicht verehrten Büchern vorbehalten.
 
 ### Das erste Wort bei *Matthäus*
 

@@ -21,14 +21,14 @@ The sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] are named right after. Th
 
 House: [[ʾElpaʿal|ʾÈlpaʿal]], the father.
 
-Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## The same name
 
 Three other people bear it.
 
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ, standing to the right of ʿÈzřāʾ]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, son of Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, son of YōʾÉl]]
 - [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ, son of Ḥèvřōn]]
 
 ## How we know this
@@ -43,3 +43,5 @@ Three other people bear it.
 — · שֶׁמַע
 
 Several people bear this name; the number 8087 belongs to all of them.
+
+Nature : personne

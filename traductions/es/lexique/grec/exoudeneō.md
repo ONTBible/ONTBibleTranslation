@@ -10,7 +10,7 @@
 
 Hay un «nada» en este verbo: *ouden*. (*exoudeneō* / ἐξουδενέω) es tener a alguien por nada y tratarlo así. *Exoutheneō* es otra manera de escribirlo, mucho más corriente en el Nuevo Testamento.
 
-Al bajar de la montaña, los discípulos le preguntan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] por la venida de [[ʾEliyyahu|ʾÉliyyāhū]]. Él responde, y luego pregunta a su vez: «*¿cómo es que está escrito, acerca del hijo del hombre, que sufra mucho y* exoudenēthē*?*» (*Marcos* 9:12). No dice en qué pasaje de la Escritura está pensando.
+Al bajar de la montaña, los discípulos le preguntan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] por la venida de [[ʾEliyyahu|ʾÉliYYāhū]]. Él responde, y luego pregunta a su vez: «*¿cómo es que está escrito, acerca del hijo del hombre, que sufra mucho y* exoudenēthē*?*» (*Marcos* 9:12). No dice en qué pasaje de la Escritura está pensando.
 
 ## Cómo lo sabemos
 

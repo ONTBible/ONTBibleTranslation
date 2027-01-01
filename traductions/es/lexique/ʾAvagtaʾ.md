@@ -26,3 +26,5 @@ La palabra hebrea para esos hombres es *sāřīsīm*: servidores del palacio, a 
 ## Source
 
 5 · אֲבַגְתָא
+
+Nature : personne

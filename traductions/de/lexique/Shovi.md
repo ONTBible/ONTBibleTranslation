@@ -30,3 +30,5 @@ Das Haus: [[Naḥash-pere-de-Shovi|Nāḥāsh]], der Vater.
 ## Source
 
 7629 · שֹׁבִי
+
+Nature : personne

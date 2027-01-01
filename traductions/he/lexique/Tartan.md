@@ -26,3 +26,5 @@
 ## Source
 
 8661 · תַּרְתָּן
+
+Nature : personne

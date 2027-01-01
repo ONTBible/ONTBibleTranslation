@@ -39,3 +39,5 @@ Depuis Josèphe, au premier siècle, on montre la montagne d'[[ʾAharon|ʾAhăř
 ## Source
 
 2023 · הֹר הָהָר
+
+Nature : lieu

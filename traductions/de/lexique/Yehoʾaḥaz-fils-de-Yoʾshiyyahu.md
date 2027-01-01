@@ -1,4 +1,4 @@
-# Yəhōʾāḥāz, Sohn von Yoʾshiyyāhū
+# Yəhōʾāḥāz, Sohn von YoʾshiYYāhū
 
 ## Aussprache
 
@@ -15,7 +15,7 @@
 
 ## Vom Volk gewählt
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] ist gerade in [[Megiddo|Məgiddō]] vom König von [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]], getötet worden. Man bringt seinen Leichnam nach [[Yerushalayim|Yəřūshālayim]] zurück. Da nimmt das Volk des Landes Yəhōʾāḥāz, gießt das Öl über ihn und macht ihn zum **mèlèkh** (*2. Könige* 23:30).
+[[Yoʾshiyyahu|YoʾshiYYāhū]] ist gerade in [[Megiddo|Məgiddō]] vom König von [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]], getötet worden. Man bringt seinen Leichnam nach [[Yerushalayim|Yəřūshālayim]] zurück. Da nimmt das Volk des Landes Yəhōʾāḥāz, gießt das Öl über ihn und macht ihn zum **mèlèkh** (*2. Könige* 23:30).
 
 Er ist dreiundzwanzig Jahre alt. Sein Bruder [[Yehoyaqim|Yəhōyāqīm]] ist zwei Jahre älter, aber nicht ihn hat man gewählt.
 
@@ -25,15 +25,15 @@ Er ist dreiundzwanzig Jahre alt. Sein Bruder [[Yehoyaqim|Yəhōyāqīm]] ist zwe
 
 ## Der, um den man weinen soll
 
-Das Buch *Jeremia* spricht von einem Sohn von [[Yoʾshiyyahu|Yoʾshiyyāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], der nach seinem Vater herrschte und den man in die Ferne führte. Das ist wohl er, unter einem anderen Namen. „*Weint um den, der fortgeht, denn er wird nicht mehr zurückkommen*“ (*Jeremia* 22:10-11).
+Das Buch *Jeremia* spricht von einem Sohn von [[Yoʾshiyyahu|YoʾshiYYāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], der nach seinem Vater herrschte und den man in die Ferne führte. Das ist wohl er, unter einem anderen Namen. „*Weint um den, der fortgeht, denn er wird nicht mehr zurückkommen*“ (*Jeremia* 22:10-11).
 
 Auch eine Liste der königlichen Familie nennt einen [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]], den vierten der Brüder (*1. Chronik* 3:15).
 
 ## Siehe auch
 
-Die Eltern: [[Yoʾshiyyahu|Yoʾshiyyāhū]], der Vater, und [[Ḥamutal|Ḥămūtal]], die Mutter.
+Die Eltern: [[Yoʾshiyyahu|YoʾshiYYāhū]], der Vater, und [[Ḥamutal|Ḥămūtal]], die Mutter.
 
-Die Brüder: [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] und [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]].
+Die Brüder: [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] und [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]].
 
 ## Derselbe Name
 
@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 — · יְהוֹאָחָז
 
 Mehrere Personen tragen diesen Namen; die Nummer 3059 gehört ihnen allen.
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 7506 · רֶפַח
+
+Nature : personne

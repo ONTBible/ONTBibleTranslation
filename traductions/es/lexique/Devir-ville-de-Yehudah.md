@@ -18,11 +18,11 @@ Tuvo otros dos nombres. Antes se llamaba Qiřyath Séfèř (*Josué* 15:15). *Qi
 
 La ciudad está en la montaña de [[Yehudah|Yəhūdāh]], del lado de [[Ḥevron|Ḥèvřōn]]. Viven en ella unos [[ʿAnaqim|ʿĂnāqīm]], hombres muy altos (*Josué* 11:21).
 
-[[Kalev|Kālév]] hace una promesa: «*Al que golpee a Qiřyath Séfèř y la tome, le daré a [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] mi hija por **ʾishshāh***» (*Josué* 15:16). [[ʿOtniʾel|ʿOthnīʾél]] la toma, y se casa con [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Josué* 15:17).
+[[Kalev|Kālév]] hace una promesa: «*Al que golpee a Qiřyath Séfèř y la tome, le daré a [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] mi hija por **ʾishshāh***» (*Josué* 15:16). [[ʿOtniʾel|ʿOthnīʾÉl]] la toma, y se casa con [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Josué* 15:17).
 
 La tierra que ella recibe es seca. Va a ver a su padre y se baja del asno. [[Kalev|Kālév]] le pregunta qué le pasa. Ella responde: «*Me has dado una tierra del mediodía. Dame también fuentes de agua*» (*Jueces* 1:15). ==Él le da las fuentes de arriba y las fuentes de abajo.==
 
-Otro relato dice que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] tomó la ciudad con todo [[Yisraʾel|Yisřāʾél]] (*Josué* 10:38-39). El texto conserva los dos.
+Otro relato dice que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] tomó la ciudad con todo [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:38-39). El texto conserva los dos.
 
 Más tarde, Dəvīř se da a los hijos de [[ʾAharon|ʾAhăřon]], los **kohănīm** (*Josué* 21:15).
 
@@ -34,7 +34,7 @@ Otros dos lugares llevan este nombre: uno cerca del valle de [[ʿEmeq-ʿAkhor|ʿ
 
 ## Ver también
 
-El que la toma: [[ʿOtniʾel|ʿOthnīʾél]]. La que pide el agua: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. El rey del mismo nombre: [[Devir-melekh-de-ʿEglon|Dəvīř]].
+El que la toma: [[ʿOtniʾel|ʿOthnīʾÉl]]. La que pide el agua: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. El rey del mismo nombre: [[Devir-melekh-de-ʿEglon|Dəvīř]].
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ El que la toma: [[ʿOtniʾel|ʿOthnīʾél]]. La que pide el agua: [[ʿAkhsah-fe
 1688 · דְּבִיר
 
 El número 1688 sirve también para otros dos lugares y para el rey de ʿÈglōn.
+
+Nature : lieu

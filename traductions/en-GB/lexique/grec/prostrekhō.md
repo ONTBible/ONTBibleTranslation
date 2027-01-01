@@ -14,7 +14,7 @@ A man comes running up the road and falls to his knees before [[Yeshuaʿ-de-Nats
 
 A little earlier, a whole crowd had done it. When they saw him, all of them were seized with wonder, “*and*, prostrekhontes, *they greeted him*” (*Mark* 9:15).
 
-The third run is alongside a chariot. The **Řūaḥ** has told [[Filippos-un-des-Sept|Filippos]] to catch up with it. “Prosdramōn, [[Filippos-un-des-Sept|Filippos]] *heard him reading the* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], *and he said: Do you really understand what you are reading?*” (*Acts of the Apostles* 8:30). So the man was reading aloud.
+The third run is alongside a chariot. The **Řūaḥ** has told [[Filippos-un-des-Sept|Filippos]] to catch up with it. “Prosdramōn, [[Filippos-un-des-Sept|Filippos]] *heard him reading the* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], *and he said: Do you really understand what you are reading?*” (*Acts of the Apostles* 8:30). So the man was reading aloud.
 
 ## How we know this
 

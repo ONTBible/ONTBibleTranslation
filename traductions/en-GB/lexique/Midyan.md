@@ -22,7 +22,7 @@ The Bible tells no story about the man himself. His name, on the other hand, com
 
 Merchants of Midyān pass by when [[Yosef-fils-de-Yaʿaqov|Yōséf]] is at the bottom of the pit (*Genesis* 37:28). Later, [[Mosheh|Moshèh]] flees from [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] and stops “*in the land of Midyān*”, near a well (*Exodus* 2:15). The **kohén** of that land has seven daughters, and one of them becomes the **ʾishshāh** of [[Mosheh|Moshèh]].
 
-In the time of [[Gidʿon|Gidʿōn]], this same people comes up against [[Yisraʾel|Yisřāʾél]] as soon as the fields are sown (*Judges* 6:3). ==All these people come, according to the list, from a son of [[ʾAvraham|ʾAvřāhām]].==
+In the time of [[Gidʿon|Gidʿōn]], this same people comes up against [[Yisraʾel|YisřāʾÉl]] as soon as the fields are sown (*Judges* 6:3). ==All these people come, according to the list, from a son of [[ʾAvraham|ʾAvřāhām]].==
 
 ## In Greek
 
@@ -36,7 +36,7 @@ The name does not take a Greek ending: it is the word *gē*, “land”, placed 
 
 Parents: [[ʾAvraham|ʾAvřāhām]], the father, and [[Qeturah|Qətūřāh]], the mother.
 
-Brothers: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Yishbaq|Yishbāq]] and [[Shuaḥ|Shūaḥ]].
+Brothers: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Yishbaq|Yishbāq]] and [[Shuaḥ|Shūaḥ]].
 
 Children: [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉfèř]], [[Ḥanokh-fils-de-Midyan|Ḥănokh]], [[ʾAvidaʿ|ʾĂvīdāʿ]] and [[ʾEldaʿah|ʾÈldāʿāh]].
 
@@ -53,3 +53,5 @@ Children: [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉfèř]
 G3099 · Μαδιάμ
 
 The number 4080 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · peuple · lieu

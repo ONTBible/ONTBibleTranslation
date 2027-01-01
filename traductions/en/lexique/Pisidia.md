@@ -35,3 +35,5 @@ The city where the road begins: [[Perge|Pergē]]. The one where it arrives: [[An
 G4099 · Πισιδία
 
 This name comes to us only from the Greek.
+
+Nature : lieu

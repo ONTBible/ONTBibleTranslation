@@ -22,7 +22,7 @@ This little Greek word has carried a Hebrew body. In the Septuagint, the Greek t
 
 ### Before the one who reigns
 
-So the word is used for someone who comes before a greater one. “*I am* [[Gavriʾel|Gavřīʾél]], *the one who stands* enōpion **ʾĔlohīm**” (*Luke* 1:19). In Revelation, seven lamps burn “enōpion *the throne*” (*Revelation* 4:5), and the twenty-four elders throw down their crowns there.
+So the word is used for someone who comes before a greater one. “*I am* [[Gavriʾel|GavřīʾÉl]], *the one who stands* enōpion **ʾĔlohīm**” (*Luke* 1:19). In Revelation, seven lamps burn “enōpion *the throne*” (*Revelation* 4:5), and the twenty-four elders throw down their crowns there.
 
 When [[Dawid|Dāwid]] says “*I saw* **YHWH** enōpion *me always*” (*Acts of the Apostles* 2:25), the words come from *Psalms* 16:8. There the Hebrew uses a third word, *nègèd*, “facing”.
 

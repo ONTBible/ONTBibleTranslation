@@ -36,3 +36,5 @@ Bāsəmath（バーセ˘マㇲ゚）の夫[[ʾAḥimaʿats-gendre-de-Shelomoh|ʾ
 — · בָּשְׂמַת
 
 1315番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne

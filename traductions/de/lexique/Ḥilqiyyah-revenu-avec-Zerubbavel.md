@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, mit Zəřubbāvèl zurückgekehrt
+# ḤilqiYYāh, mit Zəřubbāvèl zurückgekehrt
 
 ## Aussprache
 
@@ -11,20 +11,20 @@
 
 ## Der **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה) bedeutet „mein Anteil, das ist Yāh“. *Yāh* ist eine Kurzform von **YHWH**. Der Anteil ist das, was bei einer Verteilung jemandem zufällt.
+(*ḤilqiYYāh* / חִלְקִיָּה) bedeutet „mein Anteil, das ist Yāh“. *Yāh* ist eine Kurzform von **YHWH**. Der Anteil ist das, was bei einer Verteilung jemandem zufällt.
 
 ## Ein Name, der gut zu einem kohén passt
 
 Die **kohănīm** dienen im Heiligtum. Als das Land unter die Stämme verteilt wurde, hatten sie keinen Boden bekommen: **YHWH** hatte zu [[ʾAharon|ʾAhăřon]] gesagt, dass er selbst sein Anteil sein werde (*Numeri* 18:20).
 
-Ḥilqiyyāh ist eines ihrer Oberhäupter bei der Rückkehr aus [[Bavel|Bāvèl]] (*Nehemia* 12:7). In der folgenden Generation wird seine Familie von [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] geführt (*Nehemia* 12:21).
+ḤilqiYYāh ist eines ihrer Oberhäupter bei der Rückkehr aus [[Bavel|Bāvèl]] (*Nehemia* 12:7). In der folgenden Generation wird seine Familie von [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh]] geführt (*Nehemia* 12:21).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh, steht rechts von ʿÈzřāʾ]]
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh, Sohn von ʾAmtsī]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|ḤilqiYYāh, steht rechts von ʿÈzřāʾ]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh, Sohn von ʾAmtsī]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · חִלְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2518 gehört ihnen allen.
+
+Nature : personne

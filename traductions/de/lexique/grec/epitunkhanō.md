@@ -13,7 +13,7 @@ Das Ziel treffen, auf das man gezielt hat: Das Griechische sagt (*epitunkhanō* 
 
 Zweimal war das, was erlangt wurde, versprochen. [[ʾAvraham|ʾAvřāhām]] „*hatte Geduld und* epetukhen *das Versprechen*“ (*Hebräer* 6:15). Andere, etwas später, „epetukhon *Versprechen*“ durch ihr Vertrauen (*Hebräer* 11:33).
 
-Das Verb dient auch dazu, das Scheitern auszusprechen. „*Was* [[Yisraʾel|Yisřāʾél]] *sucht, das* epetukhen *es nicht*“, schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] (*Römer* 11:7). Und der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sagt denen, die begehren und sich bekämpfen: „*Ihr könnt nicht* epitukhein“ (*Jakobus* 4:2).
+Das Verb dient auch dazu, das Scheitern auszusprechen. „*Was* [[Yisraʾel|YisřāʾÉl]] *sucht, das* epetukhen *es nicht*“, schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] (*Römer* 11:7). Und der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] sagt denen, die begehren und sich bekämpfen: „*Ihr könnt nicht* epitukhein“ (*Jakobus* 4:2).
 
 ## Woher wir das wissen
 

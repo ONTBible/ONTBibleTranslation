@@ -18,7 +18,7 @@ The letter to the Hebrews has half of the uses. It speaks of the tent in the wil
 
 ### Tents of human beings
 
-[[ʾAvraham|ʾAvřāhām]] lives in *skēnais* in the promised land (*Hebrews* 11:9). On the mountain, [[Kefaʾ|Kéfāʾ]] suggests to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] that they make “*three* skēnas, *one for you, one for* [[Mosheh|Moshèh]], *one for* [[ʾEliyyahu|ʾÉliyyāhū]]” (*Mark* 9:5).
+[[ʾAvraham|ʾAvřāhām]] lives in *skēnais* in the promised land (*Hebrews* 11:9). On the mountain, [[Kefaʾ|Kéfāʾ]] suggests to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] that they make “*three* skēnas, *one for you, one for* [[Mosheh|Moshèh]], *one for* [[ʾEliyyahu|ʾÉliYYāhū]]” (*Mark* 9:5).
 
 ### The last one
 

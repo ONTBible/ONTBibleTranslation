@@ -13,7 +13,7 @@
 
 ## Er nimmt die Probe an
 
-Der Oberste der Palastdiener hat ihm aufgetragen, über vier junge Männer aus [[Yehudah|Yəhūdāh]] zu wachen. [[Daniyyeʾl|Dāniyyéʾl]] bittet ihn, ihnen zehn Tage lang Gemüse und Wasser zu geben und dann nach ihrem Aussehen zu urteilen (*Daniel* 1:11-13).
+Der Oberste der Palastdiener hat ihm aufgetragen, über vier junge Männer aus [[Yehudah|Yəhūdāh]] zu wachen. [[Daniyyeʾl|DāniyyÉʾl]] bittet ihn, ihnen zehn Tage lang Gemüse und Wasser zu geben und dann nach ihrem Aussehen zu urteilen (*Daniel* 1:11-13).
 
 Der Oberste hatte Angst gehabt, den Kopf zu verlieren. Der Wächter sagt ja. Die Probe gelingt, und er macht weiter: Er nimmt das Fleisch und den Wein des Königs weg und gibt ihnen Gemüse (*Daniel* 1:16).
 
@@ -26,3 +26,5 @@ Der Oberste hatte Angst gehabt, den Kopf zu verlieren. Der Wächter sagt ja. Die
 ## Source
 
 4453 · מֶּלְצַר
+
+Nature : personne

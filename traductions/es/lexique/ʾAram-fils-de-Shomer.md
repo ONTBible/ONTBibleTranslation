@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*ʾĂřām* / אֲרָם). Es el nombre de un pueblo y de un país, al septentrión de [[Yisraʾel|Yisřāʾél]]. No se está seguro de lo que significa.
+(*ʾĂřām* / אֲרָם). Es el nombre de un pueblo y de un país, al septentrión de [[Yisraʾel|YisřāʾÉl]]. No se está seguro de lo que significa.
 
 ## Un nombre de país para un niño de ʾĀshéř
 
@@ -29,7 +29,7 @@ Sus hermanos: [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Rohgah|Řohgāh]] y [[Ḥu
 Otras dos personas lo llevan.
 
 - [[ʾAram|ʾĂřām]]
-- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, hijo de Qəmūʾél]]
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, hijo de QəmūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · אֲרָם
 
 Varias personas llevan este nombre; el número 758 es el de todas ellas.
+
+Nature : personne

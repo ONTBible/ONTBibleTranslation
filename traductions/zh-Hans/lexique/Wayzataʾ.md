@@ -33,3 +33,5 @@
 ## Source
 
 2055 · וַיְזָתָא
+
+Nature : personne

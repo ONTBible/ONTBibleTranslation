@@ -14,13 +14,13 @@
 
 ## 町の名を持つ人
 
-[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）が荒れ野からやって来たとき、ʿĂřād（ʿア˘ラーㇳ゙）の町の王が襲いかかり、人々を捕らえました（*民数記* 21:1）。何百年も後、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の息子の一人がこの名を持っています。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の九人兄弟の五番目です（*歴代誌上* 8:15）。家族がこの町と関わりがあったと示すものは、何もありません。聖書の中でこの名を持つ人は、彼だけです。
+[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）が荒れ野からやって来たとき、ʿĂřād（ʿア˘ラーㇳ゙）の町の王が襲いかかり、人々を捕らえました（*民数記* 21:1）。何百年も後、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の息子の一人がこの名を持っています。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の九人兄弟の五番目です（*歴代誌上* 8:15）。家族がこの町と関わりがあったと示すものは、何もありません。聖書の中でこの名を持つ人は、彼だけです。
 
 ## あわせて読む
 
 家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）。
 
-兄弟：[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
+兄弟：[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 — · עֲרָד
 
 6166番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne

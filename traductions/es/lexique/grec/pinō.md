@@ -28,7 +28,7 @@ Bajo *pinō*, la Septuaginta, la traducción griega de la Biblia hebrea, tiene c
 
 También se bebe lo que a uno le toca. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] piden sentarse a los lados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Él responde: «¿*Pueden* piein *la copa que yo* pinō?» (*Marcos* 10:38). La copa es lo que va a tener que sufrir.
 
-El hebreo conoce esa imagen. [[Yirmeyahu|Yiřməyāhū]] tiene que ofrecerles a los **gōyim** una copa recibida de la mano de **YHWH**, y «*beberán, se tambalearán*» (*Jeremías* 25:16). El primer verbo es, en efecto, *shāthāh*.
+El hebreo conoce esa imagen. [[Yirmeyahu|YiřməYāhū]] tiene que ofrecerles a los **gōyim** una copa recibida de la mano de **YHWH**, y «*beberán, se tambalearán*» (*Jeremías* 25:16). El primer verbo es, en efecto, *shāthāh*.
 
 Más tarde, la noche en que lo detienen, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ora: «*si esto no puede pasar sin que yo lo* piō, *que se haga tu voluntad*» (*Mateo* 26:42).
 

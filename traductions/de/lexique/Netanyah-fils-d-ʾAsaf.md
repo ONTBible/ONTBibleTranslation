@@ -1,4 +1,4 @@
-# Nəthanyāh, Sohn von ʾĀsāf
+# NəthanYāh, Sohn von ʾĀsāf
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Nəthanyāh* / נְתַנְיָה) bedeutet „Yāh hat gegeben“, von *nāthan*, geben. *Yāh* ist eine Kurzform von **YHWH**.
+(*NəthanYāh* / נְתַנְיָה) bedeutet „Yāh hat gegeben“, von *nāthan*, geben. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Unter der Hand seines Vaters
 
-Vier Söhne von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] singen mit ihm, und Nəthanyāh ist der dritte. Der Text sagt, dass sie „*unter der Hand von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*“ sind: Er leitet sie. Er selbst spricht als **nāvīʾ**, im Namen Gottes, auf Befehl des **mèlèkh** (*1. Chronik* 25:2). Beim Losen bekommt Nəthanyāh die fünfte Dienstabteilung. Sein Name wird dann in einer längeren Form geschrieben, Nəthanyāhū (*1. Chronik* 25:12).
+Vier Söhne von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] singen mit ihm, und NəthanYāh ist der dritte. Der Text sagt, dass sie „*unter der Hand von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*“ sind: Er leitet sie. Er selbst spricht als **nāvīʾ**, im Namen Gottes, auf Befehl des **mèlèkh** (*1. Chronik* 25:2). Beim Losen bekommt NəthanYāh die fünfte Dienstabteilung. Sein Name wird dann in einer längeren Form geschrieben, NəthanYāhū (*1. Chronik* 25:12).
 
 ## Siehe auch
 
@@ -27,7 +27,7 @@ Die Brüder: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] 
 
 Eine weitere Person trägt ihn.
 
-- [[Netanyah-fils-d-ʾElishamaʿ|Nəthanyāh, Sohn von ʾĔlīshāmāʿ]]
+- [[Netanyah-fils-d-ʾElishamaʿ|NəthanYāh, Sohn von ʾĔlīshāmāʿ]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · נְתַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5418 gehört ihnen allen.
+
+Nature : personne

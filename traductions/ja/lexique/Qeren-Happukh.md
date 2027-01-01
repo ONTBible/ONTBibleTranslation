@@ -36,3 +36,5 @@
 ## Source
 
 7163 · קֶרֶן הַפּוּךְ
+
+Nature : personne

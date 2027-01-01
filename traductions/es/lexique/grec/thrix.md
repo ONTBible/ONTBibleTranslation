@@ -19,7 +19,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, 19 de los 23 usos 
 
 Un cabello es casi nada. Los griegos dicen «por un pelo», como nosotros. Sin embargo, ni siquiera podemos cambiarle el color: «*no puedes volver blanco o negro un solo* trikha» (*Mateo* 5:36). Y los de nuestra cabeza están todos contados (*Mateo* 10:30).
 
-En el mar, antes del naufragio, [[Shaʾul-de-Tarsos|Shāʾūl]] anima a sus compañeros a comer: «*de ninguno de ustedes se perderá un* thrix *de la cabeza*» (*Hechos de los Apóstoles* 27:34). El giro es antiguo. [[Shelomoh|Shəlomoh]] ya le prometía a su hermano [[ʾAdoniyyah|ʾĂdoniyyāh]] que salvaría la vida si se portaba bien: ni uno de sus cabellos caería a tierra (*1 Reyes* 1:52).
+En el mar, antes del naufragio, [[Shaʾul-de-Tarsos|Shāʾūl]] anima a sus compañeros a comer: «*de ninguno de ustedes se perderá un* thrix *de la cabeza*» (*Hechos de los Apóstoles* 27:34). El giro es antiguo. [[Shelomoh|Shəlomoh]] ya le prometía a su hermano [[ʾAdoniyyah|ʾĂdoniYYāh]] que salvaría la vida si se portaba bien: ni uno de sus cabellos caería a tierra (*1 Reyes* 1:52).
 
 ### Para secar unos pies
 

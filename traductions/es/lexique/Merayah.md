@@ -14,7 +14,7 @@
 
 ## El primero de la nueva generación
 
-Veintidós jefes de **kohănīm** habían vuelto de [[Bavel|Bāvèl]]. Pasa el tiempo, y [[Yoyaqim|Yōyāqīm]] llega a ser gran **kohén**. El libro retoma entonces la lista de las familias, en el mismo orden o casi, con el nombre de quien las dirige ahora. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] iba a la cabeza la primera vez. Es, pues, Məřāyāh, el jefe de su familia, quien abre la segunda lista (*Nehemías* 12:12).
+Veintidós jefes de **kohănīm** habían vuelto de [[Bavel|Bāvèl]]. Pasa el tiempo, y [[Yoyaqim|Yōyāqīm]] llega a ser gran **kohén**. El libro retoma entonces la lista de las familias, en el mismo orden o casi, con el nombre de quien las dirige ahora. [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] iba a la cabeza la primera vez. Es, pues, Məřāyāh, el jefe de su familia, quien abre la segunda lista (*Nehemías* 12:12).
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Veintidós jefes de **kohănīm** habían vuelto de [[Bavel|Bāvèl]]. Pasa el t
 ## Source
 
 4811 · מְרָיָה
+
+Nature : personne

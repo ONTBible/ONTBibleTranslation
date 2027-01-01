@@ -15,13 +15,13 @@
 
 ## Nətofāh（讷托法¯°）人，也许不是
 
-Tanḥumèth（塔恩户麦思）是 [[Serayah-fils-de-Tanḥumet|Səřāyāh]]（瑟喇¯雅¯°）的父亲或母亲，而 [[Serayah-fils-de-Tanḥumet|Səřāyāh]]（瑟喇¯雅¯°）是到 [[Mitspah|Mitspāh]]（米茨帕¯°）去见总督 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）的首领之一。
+Tanḥumèth（塔恩户麦思）是 [[Serayah-fils-de-Tanḥumet|SəřāYāh]]（瑟喇¯雅¯°）的父亲或母亲，而 [[Serayah-fils-de-Tanḥumet|SəřāYāh]]（瑟喇¯雅¯°）是到 [[Mitspah|Mitspāh]]（米茨帕¯°）去见总督 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯）的首领之一。
 
-有两卷书列出这些首领，说法不完全一样。*列王纪下* 25:23 写的是“*Tanḥumèth（塔恩户麦思）的儿子 [[Serayah-fils-de-Tanḥumet|Səřāyāh]]（瑟喇¯雅¯°），[[Netofah|Nətofāthī]]（讷托法¯锡¯）人*”：也就是 [[Netofah|Nətofāh]]（讷托法¯°）城的人。*耶利米书* 40:8 在中间插进了别的字，“*和* [[ʿOfay|ʿŌfay]]（俄¯法伊）*的儿子们*”。这样一来，出自 [[Netofah|Nətofāh]]（讷托法¯°）的就是 [[ʿOfay|ʿŌfay]]（俄¯法伊）。所以 Tanḥumèth（塔恩户麦思）家是哪里人，我们不知道。
+有两卷书列出这些首领，说法不完全一样。*列王纪下* 25:23 写的是“*Tanḥumèth（塔恩户麦思）的儿子 [[Serayah-fils-de-Tanḥumet|SəřāYāh]]（瑟喇¯雅¯°），[[Netofah|Nətofāthī]]（讷托法¯锡¯）人*”：也就是 [[Netofah|Nətofāh]]（讷托法¯°）城的人。*耶利米书* 40:8 在中间插进了别的字，“*和* [[ʿOfay|ʿŌfay]]（俄¯法伊）*的儿子们*”。这样一来，出自 [[Netofah|Nətofāh]]（讷托法¯°）的就是 [[ʿOfay|ʿŌfay]]（俄¯法伊）。所以 Tanḥumèth（塔恩户麦思）家是哪里人，我们不知道。
 
 ## 另见
 
-儿子：[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（瑟喇¯雅¯°）。
+儿子：[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（瑟喇¯雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@ Tanḥumèth（塔恩户麦思）是 [[Serayah-fils-de-Tanḥumet|Səřāyāh]]�
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

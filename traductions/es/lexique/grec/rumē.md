@@ -11,7 +11,7 @@
 
 En griego antiguo es un impulso: la carga de los soldados, el batir de las alas, la carrera de la sangre por las venas. Más tarde, la misma palabra (*rumē* / ῥύμη) nombra una calle, una callejuela, un pasillo en un campamento. Los diccionarios dan los dos sentidos sin explicar cómo se pasó del uno al otro.
 
-Aquí solo hay calles. En [[Dammeseq|Dammèsèq]], el Señor envía a [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] a «*la* rumē *llamada Recta*» (*Hechos de los Apóstoles* 9:11). Cuando la puerta de hierro se abre ante [[Kefaʾ|Kéfāʾ]], el **malʾākh** y él avanzan una sola *rumē*, y el **malʾākh** lo deja (*Hechos de los Apóstoles* 12:10).
+Aquí solo hay calles. En [[Dammeseq|Dammèsèq]], el Señor envía a [[Ḥananyah-de-Dammaseq|ḤănanYāh]] a «*la* rumē *llamada Recta*» (*Hechos de los Apóstoles* 9:11). Cuando la puerta de hierro se abre ante [[Kefaʾ|Kéfāʾ]], el **malʾākh** y él avanzan una sola *rumē*, y el **malʾākh** lo deja (*Hechos de los Apóstoles* 12:10).
 
 En una parábola, un señor cuyos invitados no vienen le dice a su servidor: «*Sal pronto a las plazas y a las* rumas *de la ciudad*» (*Lucas* 14:21). Después de las plazas vienen, pues, los pasos estrechos. De allí el servidor tiene que traer a los pobres, los lisiados, los ciegos y los cojos.
 

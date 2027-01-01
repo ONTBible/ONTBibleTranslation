@@ -31,3 +31,5 @@ Das Haus: [[Meʿonotay|Məʿōnothay]], der Vater.
 — · עׇפְרָה
 
 Die Nummer 6084 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

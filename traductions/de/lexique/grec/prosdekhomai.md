@@ -20,7 +20,7 @@ Man kann auch annehmen, was niemand haben möchte. Der Brief an die Hebräer eri
 
 Dasselbe Verb bedeutet auch warten. ==Man ist schon bereit, zu empfangen, was noch nicht da ist.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] will seine Jünger mit brennenden Lampen sehen, „*Menschen ähnlich, die ihren Herrn* prosdekhomenois“, um ihm zu öffnen, sobald er klopft (*Lukas* 12:36).
 
-In [[Yerushalayim|Yəřūshālayim]] ist [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] „**tsaddīq** *und fromm*, prosdekhomenos *den Trost* von [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 2:25). [[Yosef-de-Harimataia|Yōséf von Harimathaia]] wartet auf die Königsherrschaft von **ʾĔlohīm** (*Markus* 15:43).
+In [[Yerushalayim|Yəřūshālayim]] ist [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] „**tsaddīq** *und fromm*, prosdekhomenos *den Trost* von [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 2:25). [[Yosef-de-Harimataia|Yōséf von Harimathaia]] wartet auf die Königsherrschaft von **ʾĔlohīm** (*Markus* 15:43).
 
 Nicht immer ist das Warten gut. Mehr als vierzig Männer wollen [[Shaʾul-de-Tarsos|Shāʾūl]] töten. Sein Neffe warnt den Tribun: Sie sind bereit, „prosdekhomenoi *das Versprechen, das von dir kommt*“ (*Apostelgeschichte* 23:21).
 

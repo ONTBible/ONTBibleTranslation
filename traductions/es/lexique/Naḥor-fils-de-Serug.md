@@ -52,3 +52,5 @@ Otra persona lo lleva.
 G3493 · Ναχώρ
 
 Los diccionarios dan un solo número a este nombre, 5152, y dos hombres lo llevan en el *Génesis*. Ninguna de las dos páginas lo lleva, porque designa tanto a uno como al otro.
+
+Nature : personne

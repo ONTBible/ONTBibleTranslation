@@ -30,3 +30,5 @@ Son: [[Bar-Timai|Bař-Tīmay]].
 G5090 · Τιμαῖος
 
 This name comes to us only from the Greek of the New Testament: Τιμαῖος.
+
+Nature : personne

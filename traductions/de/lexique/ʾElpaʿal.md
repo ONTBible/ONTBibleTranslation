@@ -27,7 +27,7 @@ Die Eltern: [[Shaḥarayim|Shaḥăřayim]], der Vater, und [[Ḥushim-femme-de-
 
 Die Brüder: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]], [[Malkam|Malkām]], [[Yeʿuts|Yəʿūts]], [[Sakheyah|Sākhəyāh]], [[Mirmah|Miřmāh]] und [[ʾAvituv|ʾĂvītūv]].
 
-Die Kinder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Die Kinder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Die Kinder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Sh
 ## Source
 
 508 · אֶלְפַּעַל
+
+Nature : personne

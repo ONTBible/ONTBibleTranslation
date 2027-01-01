@@ -1,4 +1,4 @@
-# Yəřīmōth, Aufseher unter Ḥizqiyyāhū
+# Yəřīmōth, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -14,7 +14,7 @@
 
 ## Der Fünfte der Gruppe
 
-Yəřīmōth arbeitet mit neun anderen Aufsehern in den Vorratskammern des Tempels. Er kommt als fünfter, nach [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] und vor [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2. Chronik* 31:13). Die Räume, die sie bewachen, sind gerade erst hergerichtet worden. [[Ḥizqiyyahu|Ḥizqiyyāhū]] hatte es verlangt, als er die Haufen von Gaben sah (*2. Chronik* 31:11).
+Yəřīmōth arbeitet mit neun anderen Aufsehern in den Vorratskammern des Tempels. Er kommt als fünfter, nach [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] und vor [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2. Chronik* 31:13). Die Räume, die sie bewachen, sind gerade erst hergerichtet worden. [[Ḥizqiyyahu|ḤizqiYYāhū]] hatte es verlangt, als er die Haufen von Gaben sah (*2. Chronik* 31:11).
 
 ## Derselbe Name
 
@@ -25,7 +25,7 @@ Sechs weitere Personen tragen ihn.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, Sohn von Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, Sohn von Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, Sohn von Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, Sohn von ʿAzřīʾél]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, Sohn von ʿAzřīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרִימוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3406 gehört ihnen allen.
+
+Nature : personne

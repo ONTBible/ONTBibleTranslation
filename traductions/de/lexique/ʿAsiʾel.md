@@ -1,4 +1,4 @@
-# ʿĂsīʾél
+# ʿĂsīʾÉl
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*ʿĂsīʾél* / עֲשִׂיאֵל). Der Name bedeutet „gemacht von **ʾÉl**“, von Gott.
+(*ʿĂsīʾÉl* / עֲשִׂיאֵל). Der Name bedeutet „gemacht von **ʾÉl**“, von Gott.
 
 ## Drei Generationen vor Yéhūʾ
 
-Bei [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], einem Oberhaupt von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], begnügt sich die Liste nicht mit dem Vater. Sie geht weiter zurück: „*Sohn von [[Yoshivyah|Yōshivyāh]], Sohn von [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], Sohn von ʿĂsīʾél*“ (*1. Chronik* 4:35). ʿĂsīʾél ist der Urgroßvater, und bei ihm hält man an. Dieser Familie lag wohl viel an ihrem Vorfahren. Er lebte mehrere Jahrzehnte vor dem Aufbruch der Oberhäupter zu den Weiden von [[Gedor-ville-de-Yehudah|Gədoř]].
+Bei [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], einem Oberhaupt von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], begnügt sich die Liste nicht mit dem Vater. Sie geht weiter zurück: „*Sohn von [[Yoshivyah|YōshivYāh]], Sohn von [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]], Sohn von ʿĂsīʾÉl*“ (*1. Chronik* 4:35). ʿĂsīʾÉl ist der Urgroßvater, und bei ihm hält man an. Dieser Familie lag wohl viel an ihrem Vorfahren. Er lebte mehrere Jahrzehnte vor dem Aufbruch der Oberhäupter zu den Weiden von [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Siehe auch
 
-Der Sohn: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
+Der Sohn: [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
 ## Source
 
 6221 · עֲשִׂיאֵל
+
+Nature : personne

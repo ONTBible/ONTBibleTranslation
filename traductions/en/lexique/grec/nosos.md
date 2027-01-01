@@ -20,7 +20,7 @@ Several verses name alongside them the evil **řūaḥ** or the *daimonia*, with
 
 ### Carrying the sicknesses
 
-*Matthew* 8:17 quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*He himself took our weaknesses, and he carried the* nosoi”. The Hebrew of *Isaiah* 53:4 has two words, sickness and then pain, and the second thing carried is pain. So the quotation does not follow the Hebrew word for word. Nor does it follow the Septuagint, the Greek translation of the Hebrew Bible, where he carries “our failings”.
+*Matthew* 8:17 quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*He himself took our weaknesses, and he carried the* nosoi”. The Hebrew of *Isaiah* 53:4 has two words, sickness and then pain, and the second thing carried is pain. So the quotation does not follow the Hebrew word for word. Nor does it follow the Septuagint, the Greek translation of the Hebrew Bible, where he carries “our failings”.
 
 For *nosos*, the Septuagint offers only seven uses compared, spread over several Hebrew words for sickness.
 

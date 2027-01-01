@@ -46,3 +46,5 @@
 ## Source
 
 4124 · מוֹאָב
+
+Nature : personne · peuple · lieu

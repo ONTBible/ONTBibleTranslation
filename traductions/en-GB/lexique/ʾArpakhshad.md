@@ -49,3 +49,5 @@ His line: [[Shèlaḥ]] his son, then [[ʿÉvèř]], [[Pèlèg]], and on to [[ʾ
 
 775 · אַרְפַּכְשַׁד
 G742 · Ἀρφαξάδ
+
+Nature : personne

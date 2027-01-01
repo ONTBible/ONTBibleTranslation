@@ -17,7 +17,7 @@
 
 La lista de los hombres casados con extranjeras nombra a diecisiete **kohănīm**. ʾÈlʿāsāh es el decimoséptimo. Pertenece a la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], y viene después de [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22). Después de él, el texto pasa a los [[Lewi|Ləwiyyim]].
 
-En tiempos de [[Yirmeyahu|Yiřməyāhū]], otro [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] había llevado una carta de [[Yerushalayim|Yəřūshālayim]] a los exiliados de [[Bavel|Bāvèl]] (*Jeremías* 29:3).
+En tiempos de [[Yirmeyahu|YiřməYāhū]], otro [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] había llevado una carta de [[Yerushalayim|Yəřūshālayim]] a los exiliados de [[Bavel|Bāvèl]] (*Jeremías* 29:3).
 
 ## El mismo nombre
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · אֶלְעָשָׂה
 
 Varias personas llevan este nombre; el número 501 es el de todas ellas.
+
+Nature : personne

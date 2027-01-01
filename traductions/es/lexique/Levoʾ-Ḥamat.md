@@ -43,3 +43,5 @@ La gran ciudad: [[Ḥamat|Ḥămāth]]. Las montañas vecinas: [[Levanon|Ləvān
 — · לְבוֹא חֲמָת
 
 El nombre está hecho de dos palabras, y cada una tiene su número.
+
+Nature : lieu

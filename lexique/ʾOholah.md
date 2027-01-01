@@ -13,7 +13,7 @@
 
 ## Une ville sous les traits d'une femme
 
-ʾOhŏlāh n'a pas vécu. C'est un personnage d'une histoire que **YHWH** raconte à [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Deux sœurs grandissent à [[Mitsrayim|Mitsřayim]]. L'aînée s'appelle ʾOhŏlāh, la cadette [[ʾOholivah|ʾOhŏlīvāh]]. « *Elles furent à moi* », dit **YHWH**, et elles eurent des fils et des filles.
+ʾOhŏlāh n'a pas vécu. C'est un personnage d'une histoire que **YHWH** raconte à [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Deux sœurs grandissent à [[Mitsrayim|Mitsřayim]]. L'aînée s'appelle ʾOhŏlāh, la cadette [[ʾOholivah|ʾOhŏlīvāh]]. « *Elles furent à moi* », dit **YHWH**, et elles eurent des fils et des filles.
 
 Le récit donne lui-même la clé : ʾOhŏlāh est [[Shomron|Shoməřōn]], la ville capitale du royaume du septentrion (*Ézéchiel* 23:4).
 
@@ -37,3 +37,5 @@ Sa sœur : [[ʾOholivah|ʾOhŏlīvāh]].
 ## Source
 
 170 · אׇהֳלָה
+
+Nature : personne · lieu

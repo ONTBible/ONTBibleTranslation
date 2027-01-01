@@ -40,3 +40,5 @@ Maḥlōn（玛合罗¯恩）生在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）�
 ## Source
 
 4248 · מַחְלוֹן
+
+Nature : personne

@@ -18,7 +18,7 @@
 
 La Septuaginta, la traducción griega de la Biblia hebrea, le dio este verbo a (*pālal* / פָּלַל | *proseukhomai* / προσεύχομαι), «orar», en 34 de los 39 usos comparados. Es el verbo de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], que no tiene hijos: «*amarga de* **nèfèsh**, *oró a* **YHWH**, *y llorar, lloró*» (*1 Samuel* 1:10).
 
-El hebreo saca del mismo verbo el nombre de la oración, *təfillāh*. El griego hace lo mismo con *proseukhē*. La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pone los dos juntos para hablar de [[ʾEliyyahu|ʾÉliyyāhū]]: «proseukhē prosēuxato», palabra por palabra «*con una oración oró*» (*Santiago* 5:17). Duplicar así un verbo con su nombre es ==una manera hebrea de recalcar==.
+El hebreo saca del mismo verbo el nombre de la oración, *təfillāh*. El griego hace lo mismo con *proseukhē*. La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pone los dos juntos para hablar de [[ʾEliyyahu|ʾÉliYYāhū]]: «proseukhē prosēuxato», palabra por palabra «*con una oración oró*» (*Santiago* 5:17). Duplicar así un verbo con su nombre es ==una manera hebrea de recalcar==.
 
 ### De pie, de rodillas, rostro en tierra
 

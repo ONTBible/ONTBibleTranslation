@@ -14,7 +14,7 @@
 
 ## 三番目のくじ
 
-Ḥāřim（ʿハーリㇺ）は**kohén**（コヘーン）で、祭壇で仕えます。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、彼の一族のような家が二十四の組に分けられます。くじで彼に当たったのは、[[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]]（イェ˘ダʿァヤー）の次、第三の組です（*歴代誌上* 24:8）。
+Ḥāřim（ʿハーリㇺ）は**kohén**（コヘーン）で、祭壇で仕えます。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、彼の一族のような家が二十四の組に分けられます。くじで彼に当たったのは、[[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]]（イェ˘ダʿァヤー）の次、第三の組です（*歴代誌上* 24:8）。
 
 ## 千と十七人
 
@@ -22,9 +22,9 @@
 
 ## 結婚した男たちの一覧
 
-後に[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、ほかの民の女をめとった男たちの一覧を作らせます。そのうち五人が、Ḥāřim（ʿハーリㇺ）の子らです。[[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]]（マʿア˘セーヤー）、[[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）、[[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]]（ʿウッズィッヤー）です（*エズラ記* 10:21）。
+後に[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、ほかの民の女をめとった男たちの一覧を作らせます。そのうち五人が、Ḥāřim（ʿハーリㇺ）の子らです。[[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh]]（マʿア˘セーヤー）、[[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]]（エーリ゚ッヤー）、[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）、[[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh]]（ʿウッズィッヤー）です（*エズラ記* 10:21）。
 
-十節先で、Ḥāřim（ʿハーリㇺ）の名は、別の男たちとともにもう一度出てきます（*エズラ記* 10:31）。けれどもそのとき一覧は、もう**kohănīm**（コハ˘ニーㇺ）ではなく、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）のふつうの人々のところに来ています。おそらく別の一族でしょう。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の一覧にも、この名の一族が二つあります。
+十節先で、Ḥāřim（ʿハーリㇺ）の名は、別の男たちとともにもう一度出てきます（*エズラ記* 10:31）。けれどもそのとき一覧は、もう**kohănīm**（コハ˘ニーㇺ）ではなく、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）のふつうの人々のところに来ています。おそらく別の一族でしょう。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の一覧にも、この名の一族が二つあります。
 
 ## 同じ名の人
 
@@ -32,7 +32,7 @@
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim（ʿハーリㇺ）、帰還した320人の先祖]]
 - [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim（ʿハーリㇺ）、誓約に署名する民の長]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim（ʿハーリㇺ）、Malkiyyāh（マㇽ゚キッヤー）の父]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim（ʿハーリㇺ）、MalkiYYāh（マㇽ゚キッヤー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · חָרִם
 
 この名を持つ人は何人もいます。2766番は、その全員に共通の番号です。
+
+Nature : personne

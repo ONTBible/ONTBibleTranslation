@@ -1,4 +1,4 @@
-# Ḥannāh（海恩纳¯°），Pənūʾél（珀努¯埃勒）的女儿
+# Ḥannāh（海恩纳¯°），PənūʾÉl（珀努¯埃勒）的女儿
 
 ## 读音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]（海恩纳¯°） / חַנָּה）——来自 *ḥānan*（海¯纳恩；חָנַן），==俯身向着某人，要给他什么==：这是 *ḥén*（黑恩），恩惠，的词根。名字说的是，有人从别处先走了一步。至于凭什么配得，它一点也没有说。[[Loukas|Lūqās]]（鲁¯喀¯斯）的希腊文写作 *Hanna*（Ἅννα），这和一千年前 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）的母亲 [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]（海恩纳¯°），==是同一个 **shém**（谢姆）==。
+（[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]（海恩纳¯°） / חַנָּה）——来自 *ḥānan*（海¯纳恩；חָנַן），==俯身向着某人，要给他什么==：这是 *ḥén*（黑恩），恩惠，的词根。名字说的是，有人从别处先走了一步。至于凭什么配得，它一点也没有说。[[Loukas|Lūqās]]（鲁¯喀¯斯）的希腊文写作 *Hanna*（Ἅννα），这和一千年前 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）的母亲 [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]（海恩纳¯°），==是同一个 **shém**（谢姆）==。
 
 ## 在圣殿里
 
-她出现在 [[Loukas|Lūqās]]（鲁¯喀¯斯）的 *bəsōřāh* 里。她是 [[Penuʾel|Pənūʾél]]（珀努¯埃勒）的女儿，[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]（阿˘榭尔）支派的人，和丈夫过了七年，以后就一直守寡。文本说她八十四岁——或者说她守寡八十四年：==希腊文两样都说得通==，ONT 不下定论（*路加福音* 2:36-37）。它说她==上了许多年岁==，这和 *路加福音* 1:7 说 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）和 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）的话几乎一样。
+她出现在 [[Loukas|Lūqās]]（鲁¯喀¯斯）的 *bəsōřāh* 里。她是 [[Penuʾel|PənūʾÉl]]（珀努¯埃勒）的女儿，[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]（阿˘榭尔）支派的人，和丈夫过了七年，以后就一直守寡。文本说她八十四岁——或者说她守寡八十四年：==希腊文两样都说得通==，ONT 不下定论（*路加福音* 2:36-37）。它说她==上了许多年岁==，这和 *路加福音* 1:7 说 [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）和 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）的话几乎一样。
 
 她不再离开 **YHWH** 的家，禁食祷告，不分昼夜。就在人们把一个四十天大的孩子带来献上的时候（*路加福音* 2:22；*利未记* 12:2-4），她来了；那孩子是 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。她称颂，又向所有等候 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）得解救的人讲说他（*路加福音* 2:38）。[[Loukas|Lūqās]]（鲁¯喀¯斯）给了她这个称号（*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις）——**nāvīʾ**（纳¯维¯′）的阴性。
 
@@ -30,7 +30,7 @@
 
 ## 另见
 
-她的父亲：[[Penuʾel|Pənūʾél]]（珀努¯埃勒）。她讲说的孩子：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。用自己的歌接着唱第一位 Ḥannāh（海恩纳¯°）的人：[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）。
+她的父亲：[[Penuʾel|PənūʾÉl]]（珀努¯埃勒）。她讲说的孩子：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。用自己的歌接着唱第一位 Ḥannāh（海恩纳¯°）的人：[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）。
 
 同一个 **shém**（谢姆），另一个女人也有：[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]（海恩纳¯°）。
 
@@ -38,16 +38,18 @@
 
 另有一个人也叫这个名字。
 
-- [[Ḥannah-mère-de-Shemuʾel|Ḥannāh（海恩纳¯°），Shəmūʾél（舍穆¯埃勒）的母亲]]
+- [[Ḥannah-mère-de-Shemuʾel|Ḥannāh（海恩纳¯°），ShəmūʾÉl（舍穆¯埃勒）的母亲]]
 
 ## 我们从哪里知道
 
 - *Bəřīth Ḥădāshāh*（伯哩¯思·海˘达¯沙¯°）的==希腊文本==，用 SBLGNT 版。她只出现在 *路加福音* 2:36-38。那里说她的年纪，用的是“*守寡，直到八十四岁/年*”，两种读法都可以。
-- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 חַנָּה 条。希伯来名字，和它的希腊文写法 *Anna*。在希伯来圣经里，叫这个名字的只有 Shəmūʾél（舍穆¯埃勒）的母亲，十三次，都在 *撒母耳记上* 1-2。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 חַנָּה 条。希伯来名字，和它的希腊文写法 *Anna*。在希伯来圣经里，叫这个名字的只有 ShəmūʾÉl（舍穆¯埃勒）的母亲，十三次，都在 *撒母耳记上* 1-2。
 
 ## Source
 
 — · חַנָּה
 G451 · Ἅννα
 
-她只从 Lūqās 的希腊文来到我们这里，Ἅννα。这个希伯来名字的编号是 2584，那是 Shəmūʾél 的母亲 Ḥannāh 的编号，希伯来文本里写到的只有她。
+她只从 Lūqās 的希腊文来到我们这里，Ἅννα。这个希伯来名字的编号是 2584，那是 ShəmūʾÉl 的母亲 Ḥannāh 的编号，希伯来文本里写到的只有她。
+
+Nature : personne

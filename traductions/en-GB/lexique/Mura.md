@@ -36,3 +36,5 @@ Its country: [[Lukia]]. The other port of this country: [[Patara]]. The stop bef
 ## Source
 
 G3460 · Μύρα
+
+Nature : lieu

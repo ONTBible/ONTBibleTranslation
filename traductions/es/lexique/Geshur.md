@@ -16,7 +16,7 @@
 
 ## Un pequeño reino que no se fue
 
-Gəshūř es un reino de [[ʾAram|ʾĂřām]], a oriente del lago que atraviesa el [[Yarden|Yařdén]], al borde del [[Bashan|Bāshān]]. [[Yisraʾel|Yisřāʾél]] toma el país de alrededor, pero no lo expulsa: «*Gəshūř y* [[Maʿakhah-royaume-arameen|Maʿăkhāth]] *viven en medio de* [[Yisraʾel|Yisřāʾél]] *hasta el día de hoy*» (*Josué* 13:13).
+Gəshūř es un reino de [[ʾAram|ʾĂřām]], a oriente del lago que atraviesa el [[Yarden|Yařdén]], al borde del [[Bashan|Bāshān]]. [[Yisraʾel|YisřāʾÉl]] toma el país de alrededor, pero no lo expulsa: «*Gəshūř y* [[Maʿakhah-royaume-arameen|Maʿăkhāth]] *viven en medio de* [[Yisraʾel|YisřāʾÉl]] *hasta el día de hoy*» (*Josué* 13:13).
 
 [[Dawid|Dāwid]] se casa con [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]], la hija de [[Talmay-roi-de-Geshur|Talmay]], el **mèlèkh** de Gəshūř (*2 Samuel* 3:3).
 
@@ -50,3 +50,5 @@ Su gente: [[Talmay-roi-de-Geshur|Talmay]], [[Maʿakhah-fille-de-Talmay|Maʿăkh�
 ## Source
 
 1650 · גְּשׁוּר
+
+Nature : peuple · lieu

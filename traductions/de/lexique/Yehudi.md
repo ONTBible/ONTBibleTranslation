@@ -14,7 +14,7 @@
 
 ## Hol die Rolle
 
-Im Palast erfahren die hohen Beamten, dass [[Barukh|Bāřūkh]] dem Volk gerade eine Rolle von [[Yirmeyahu|Yiřməyāhū]] vorgelesen hat. Sie schicken Yəhūdī, der ihm sagen soll, er möge mit der Rolle kommen (*Jeremia* 36:14).
+Im Palast erfahren die hohen Beamten, dass [[Barukh|Bāřūkh]] dem Volk gerade eine Rolle von [[Yirmeyahu|YiřməYāhū]] vorgelesen hat. Sie schicken Yəhūdī, der ihm sagen soll, er möge mit der Rolle kommen (*Jeremia* 36:14).
 
 [[Barukh|Bāřūkh]] kommt und liest. Dann sprechen die Beamten mit dem **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Dieser schickt nun seinerseits Yəhūdī, diesmal in den Raum des Schreibers [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], wo man die Rolle gelassen hat.
 
@@ -28,7 +28,7 @@ Wer hält das Messer? Das Hebräische sagt nur „*er zerriss sie*“. Es kann d
 
 ## Siehe auch
 
-Das Haus: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], der Vater.
+Das Haus: [[Netanyahu-pere-de-Yehudi|NəthanYāhū]], der Vater.
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Das Haus: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], der Vater.
 ## Source
 
 3065 · יְהוּדִי
+
+Nature : personne

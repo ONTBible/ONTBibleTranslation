@@ -34,3 +34,5 @@ Die dort durchkommen: [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Markos]].
 ## Source
 
 G4011 · Πέργη
+
+Nature : lieu

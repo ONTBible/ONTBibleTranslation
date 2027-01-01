@@ -34,3 +34,5 @@ Yəhūdīth（イェ˘フーディーㇲ゚）は、[[Kenaʿan|Kənaʿan]]（ケ
 ## Source
 
 3067 · יְהוּדִית
+
+Nature : personne

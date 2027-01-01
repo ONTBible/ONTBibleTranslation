@@ -10,7 +10,7 @@
 
 ### Bitten, weil etwas fehlt
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und seine Frau haben kein Kind. Ein **malʾākh** sagt zu ihm: „*Hab keine Angst* […]*: Deine* deēsis *ist erhört worden, und deine Frau* […] *wird dir einen Sohn gebären*“ (*Lukas* 1:13). Die (*deēsis* / δέησις) ist die Bitte eines Menschen, dem etwas fehlt. Das Nomen kommt von *deomai*, „brauchen“, dann „jemanden um etwas bitten“. Bei den Griechen bedeutet es zugleich den Bedarf und das Gesuch, sogar das schriftliche.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und seine Frau haben kein Kind. Ein **malʾākh** sagt zu ihm: „*Hab keine Angst* […]*: Deine* deēsis *ist erhört worden, und deine Frau* […] *wird dir einen Sohn gebären*“ (*Lukas* 1:13). Die (*deēsis* / δέησις) ist die Bitte eines Menschen, dem etwas fehlt. Das Nomen kommt von *deomai*, „brauchen“, dann „jemanden um etwas bitten“. Bei den Griechen bedeutet es zugleich den Bedarf und das Gesuch, sogar das schriftliche.
 
 „Gebet“ ist keine falsche Übersetzung, aber das Griechische hat ein anderes, weiteres Wort, *proseukhē*, das dem Gebet zu **ʾĔlohīm** vorbehalten ist. Der *deēsis* ==merkt man den Mangel noch an, aus dem sie kommt==. Ein Brief stellt beide nebeneinander: „*Mit jeder* proseukhēs *und* deēseōs *betet zu jeder Zeit in* **Řūaḥ**“ (*Epheser* 6:18).
 
@@ -20,7 +20,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht 
 
 ### Für einen anderen
 
-Man bittet so auch für andere. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt über die Seinen, [[Yisraʾel|Yisřāʾél]]: „*Der Wunsch meines* **lév** *und meine* deēsis *zu* **ʾĔlohīm** *für sie zielen auf die Rettung*“ (*Römer* 10:1). Und er zählt auf die der Leute von [[Korinthos]], die ihm damit helfen (*2. Korinther* 1:11).
+Man bittet so auch für andere. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt über die Seinen, [[Yisraʾel|YisřāʾÉl]]: „*Der Wunsch meines* **lév** *und meine* deēsis *zu* **ʾĔlohīm** *für sie zielen auf die Rettung*“ (*Römer* 10:1). Und er zählt auf die der Leute von [[Korinthos]], die ihm damit helfen (*2. Korinther* 1:11).
 
 ## Woher wir das wissen
 

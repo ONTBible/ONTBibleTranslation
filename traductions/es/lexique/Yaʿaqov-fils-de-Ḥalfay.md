@@ -36,7 +36,7 @@ El Nuevo Testamento escribe (*Iakōbos* / Ἰάκωβος). La *ʿ* de *Yaʿăqo
 
 Su casa: [[Ḥalfay]], su padre; [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], quizá su madre.
 
-Quizá sus hermanos: [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] y [[Mattityahu|Mattithyāhū]].
+Quizá sus hermanos: [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] y [[Mattityahu|MattithYāhū]].
 
 ## El mismo nombre
 
@@ -59,3 +59,5 @@ Otras cuatro personas lo llevan.
 G2385 · Ἰάκωβος
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

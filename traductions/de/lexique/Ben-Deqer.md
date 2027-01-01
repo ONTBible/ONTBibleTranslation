@@ -30,3 +30,5 @@ Das Haus: [[Deqer|Dèqèř]], der Vater.
 ## Source
 
 1128 · בֶּן־דֶּקֶר
+
+Nature : personne

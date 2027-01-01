@@ -31,3 +31,5 @@ The name next to it: [[Tselaʿ|Tsélaʿ]]. The tribe: [[Binyamin|Binyāmin]].
 ## Source
 
 507 · אֶלֶף
+
+Nature : lieu

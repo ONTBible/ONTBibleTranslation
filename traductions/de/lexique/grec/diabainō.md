@@ -8,7 +8,7 @@
 
 Ein Graben, ein Fluss, ein Meeresarm: Man will auf die andere Seite. Das Verb (*diabainō* / διαβαίνω) meint zuerst den großen Schritt mit gespreizten Beinen, dann das Hinübergehen.
 
-Die Septuaginta verwendet es an 89 von 98 Stellen für (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), „hinübergehen“. Es ist das Verb für den Fluss, den man überquert: „*Trockenen Fußes ist* [[Yisraʾel|Yisřāʾél]] *durch diesen* [[Yarden|Yařdén]] *gegangen*“ (*Josua* 4:22).
+Die Septuaginta verwendet es an 89 von 98 Stellen für (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), „hinübergehen“. Es ist das Verb für den Fluss, den man überquert: „*Trockenen Fußes ist* [[Yisraʾel|YisřāʾÉl]] *durch diesen* [[Yarden|Yařdén]] *gegangen*“ (*Josua* 4:22).
 
 Der Brief an die Hebräer behält dieses Verb für den anderen Durchzug: „*Durch Vertrauen* diebēsan *sie das Rote Meer wie trockenes Land*“ (*Hebräer* 11:29). In [[Troas|Trōas]] erscheint [[Shaʾul-de-Tarsos|Shāʾūl]] nachts ein Mann aus [[Makedonia]]: „Diabas *nach* [[Makedonia]] *und hilf uns*“ (*Apostelgeschichte* 16:9).
 

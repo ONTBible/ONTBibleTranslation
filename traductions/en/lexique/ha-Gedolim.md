@@ -15,11 +15,11 @@
 
 ## A man, or the great?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] leads 128 **kohănīm** in [[Yerushalayim|Yəřūshālayim]]. The verse calls him “*son of ha-Gədōlīm*” (*Nehemiah* 11:14). This may be the name of his father. It can also be translated “son of the great”: a man born into an important family. The Hebrew is written the same way in both cases, and the text gives no other detail.
+[[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]] leads 128 **kohănīm** in [[Yerushalayim|Yəřūshālayim]]. The verse calls him “*son of ha-Gədōlīm*” (*Nehemiah* 11:14). This may be the name of his father. It can also be translated “son of the great”: a man born into an important family. The Hebrew is written the same way in both cases, and the text gives no other detail.
 
 ## See also
 
-Son: [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
+Son: [[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Son: [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
 — · הַגְּדוֹלִים
 
 The number 1419 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

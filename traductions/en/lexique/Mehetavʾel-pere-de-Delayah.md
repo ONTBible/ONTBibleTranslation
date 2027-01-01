@@ -1,4 +1,4 @@
-# Məhétavʾél, father of Dəlāyāh
+# MəhétavʾÉl, father of DəlāYāh
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Məhétavʾél* / מְהֵיטַבְאֵל) means “**ʾÉl** does good”. **ʾÉl** means God.
+(*MəhétavʾÉl* / מְהֵיטַבְאֵל) means “**ʾÉl** does good”. **ʾÉl** means God.
 
 ## The grandfather
 
-When [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] speaks of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], the man paid to frighten him, he gives his father, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], and his grandfather, Məhétavʾél (*Nehemiah* 6:10). He points him out precisely in this way, because many men are called Shəmaʿyāh at that time. The name Məhétavʾél, on the other hand, is very rare. The only other person who bears it is [[Mehetavʾel-fille-de-Matred|a woman]], the wife of a king of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:39).
+When [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] speaks of [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]], the man paid to frighten him, he gives his father, [[Delayah-pere-de-Shemaʿyah|DəlāYāh]], and his grandfather, MəhétavʾÉl (*Nehemiah* 6:10). He points him out precisely in this way, because many men are called ShəmaʿYāh at that time. The name MəhétavʾÉl, on the other hand, is very rare. The only other person who bears it is [[Mehetavʾel-fille-de-Matred|a woman]], the wife of a king of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:39).
 
 ## See also
 
-Son: [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]].
+Son: [[Delayah-pere-de-Shemaʿyah|DəlāYāh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Mehetavʾel-fille-de-Matred|Məhétavʾél, daughter of Matřéd]]
+- [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl, daughter of Matřéd]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · מְהֵיטַבְאֵל
 
 Several people bear this name; the number 4105 belongs to all of them.
+
+Nature : personne

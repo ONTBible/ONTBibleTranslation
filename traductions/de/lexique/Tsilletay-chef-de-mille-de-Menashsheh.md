@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · צִלְּתַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6769 gehört ihnen allen.
+
+Nature : personne

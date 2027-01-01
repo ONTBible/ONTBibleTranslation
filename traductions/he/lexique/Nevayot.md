@@ -40,3 +40,5 @@
 ## Source
 
 5032 · נְבָיוֹת
+
+Nature : personne · peuple

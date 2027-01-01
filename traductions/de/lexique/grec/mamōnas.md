@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Das Wort ist nicht griechisch. Es ist aramäisch, *māmōnāʾ*, das Vermögen, der Reichtum. [[Mattityahu|Mattithyāhū]] und [[Loukas|Lūqās]] lassen es stehen und geben ihm nur eine griechische Endung: (*mamōnas* / μαμωνᾶς).
+Das Wort ist nicht griechisch. Es ist aramäisch, *māmōnāʾ*, das Vermögen, der Reichtum. [[Mattityahu|MattithYāhū]] und [[Loukas|Lūqās]] lassen es stehen und geben ihm nur eine griechische Endung: (*mamōnas* / μαμωνᾶς).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] setzt es an die Stelle eines Herrn: „*Ihr könnt nicht* **ʾĔlohīm** *dienen und dem* mamōna“ (*Matthäus* 6:24). ==Das Geld wird zu jemandem, dem man gehorcht.== [[Loukas|Lūqās]] überliefert dasselbe Wort (*Lukas* 16:13). Manchmal hat man aus „Mammon“ den Namen eines Gottes gemacht; dass es einen solchen Gott gab, sagt der Text nicht.
 

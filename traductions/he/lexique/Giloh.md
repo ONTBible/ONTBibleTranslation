@@ -37,3 +37,5 @@
 ## Source
 
 1542 · גִּלֹה
+
+Nature : lieu

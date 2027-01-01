@@ -39,3 +39,5 @@ One other person bears it.
 — · בְּאֵרִי
 
 Several people bear this name; the number 882 belongs to all of them.
+
+Nature : personne

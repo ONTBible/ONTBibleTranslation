@@ -54,3 +54,5 @@ Eleven other people bear it.
 G2455 · Ἰούδας
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

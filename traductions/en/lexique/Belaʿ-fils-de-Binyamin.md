@@ -26,9 +26,9 @@ At the edge of the [[Yarden|Yařdén]], his family forms a clan, and two of his 
 
 House: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the father.
 
-Brothers: [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Brothers: [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
-His children: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+His children: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## The same name
 
@@ -49,3 +49,5 @@ Two other people bear it.
 — · בֶּלַע
 
 Several people bear this name; the number 1106 belongs to all of them.
+
+Nature : personne

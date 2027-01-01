@@ -12,7 +12,7 @@ A child has to be fed, and that goes on for years. (*anatrefō* / ἀνατρέ�
 
 [[Stefanos]] tells the beginnings of [[Mosheh|Moshèh]] in this way, in two houses. He “*was fed for three months in the house of his father*” (*Acts of the Apostles* 7:20). Then he is abandoned, and the daughter of [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] takes him in “*and brought him up for herself, as her son*” (*Acts of the Apostles* 7:21). ==The same verb serves for both.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] introduces himself to the crowd of [[Yerushalayim|Yəřūshālayim]] with three verbs in a row: born in [[Tarsos]], “*brought up in this city*”, instructed according to the law of the fathers (*Acts of the Apostles* 22:3). The name of [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] comes between the last two.
+[[Shaʾul-de-Tarsos|Shāʾūl]] introduces himself to the crowd of [[Yerushalayim|Yəřūshālayim]] with three verbs in a row: born in [[Tarsos]], “*brought up in this city*”, instructed according to the law of the fathers (*Acts of the Apostles* 22:3). The name of [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] comes between the last two.
 
 ## How we know this
 

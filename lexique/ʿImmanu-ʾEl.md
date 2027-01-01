@@ -15,9 +15,9 @@
 
 ## Un enfant annoncé pendant une guerre
 
-Deux rois marchent sur [[Yerushalayim|Yəřūshālayim]] : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]], et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*Ésaïe* 7:1). Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] a peur, et tout son peuple tremble avec lui « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2). [[Yeshaʿyahu|Yəshaʿyāhū]] lui propose un signe. [[ʾAḥaz|ʾĀḥāz]] refuse d'en demander un.
+Deux rois marchent sur [[Yerushalayim|Yəřūshālayim]] : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]], et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*Ésaïe* 7:1). Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] a peur, et tout son peuple tremble avec lui « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2). [[Yeshaʿyahu|YəshaʿYāhū]] lui propose un signe. [[ʾAḥaz|ʾĀḥāz]] refuse d'en demander un.
 
-Le signe vient quand même : « *Voici, la jeune femme est enceinte, elle met au monde un fils, et elle l'appelle ʿImmānū-ʾÉl* » (*Ésaïe* 7:14). Avant que ce garçon sache rejeter le **řaʿ** et choisir le **tōv**, la terre des deux rois qui font peur à [[ʾAḥaz|ʾĀḥāz]] sera abandonnée (*Ésaïe* 7:16).
+Le signe vient quand même : « *Voici,* [[La-ʿalmah-de-Yeshaʿyahu|la jeune femme]] *est enceinte, elle met au monde un fils, et elle l'appelle ʿImmānū-ʾÉl* » (*Ésaïe* 7:14). Avant que ce garçon sache rejeter le **řaʿ** et choisir le **tōv**, la terre des deux rois qui font peur à [[ʾAḥaz|ʾĀḥāz]] sera abandonnée (*Ésaïe* 7:16).
 
 ## Le nom crié
 
@@ -25,7 +25,7 @@ Le nom revient au chapitre suivant. L'armée d'[[ʾAssur|ʾAshshūř]] déborde 
 
 ## Qui est-il ?
 
-Le texte ne nomme ni son père ni sa mère, et il ne raconte pas sa naissance. On a pensé à un fils de [[Yeshaʿyahu|Yəshaʿyāhū]], dont les autres enfants portent aussi des noms-messages, comme [[Sheʾar-Yashuv|Shəʾāř Yāshūv]] et [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]]. On a pensé à un fils du **mèlèkh**. Rien ne tranche.
+Le texte ne nomme ni son père ni sa mère, et il ne raconte pas sa naissance. On a pensé à un fils de [[Yeshaʿyahu|YəshaʿYāhū]], dont les autres enfants portent aussi des noms-messages, comme [[Sheʾar-Yashuv|Shəʾāř Yāshūv]] et [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]]. On a pensé à un fils du **mèlèkh**. Rien ne tranche.
 
 L'hébreu dit *ʿalmāh*, une jeune femme. La traduction grecque a mis *parthenos*, une vierge. C'est elle que cite *Matthieu* quand il raconte la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il explique le nom à ses lecteurs : « *avec nous Dieu* » (*Matthieu* 1:23).
 
@@ -39,7 +39,7 @@ Le grec garde le son, pas le sens. *Matthieu* traduit donc aussitôt : (*meth' h
 
 ## Voir aussi
 
-Celui qui l'annonce : [[Yeshaʿyahu|Yəshaʿyāhū]].
+Celui qui l'annonce : [[Yeshaʿyahu|YəshaʿYāhū]].
 
 Celui qui reçoit le signe : [[ʾAḥaz|ʾĀḥāz]].
 
@@ -55,3 +55,5 @@ Celui qui reçoit le signe : [[ʾAḥaz|ʾĀḥāz]].
 
 6005 · עִמָּנוּ אֵל
 G1694 · Ἐμμανουήλ
+
+Nature : personne

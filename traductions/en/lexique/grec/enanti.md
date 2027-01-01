@@ -6,9 +6,9 @@
 
 ## What the word says
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is on duty at the Temple. He does his work as a **kohén** “*in the turn of his division*, enanti **ʾĔlohīm**” (*Luke* 1:8). The word (*enanti* / ἔναντι) means “before”, “in the presence of”.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is on duty at the Temple. He does his work as a **kohén** “*in the turn of his division*, enanti **ʾĔlohīm**” (*Luke* 1:8). The word (*enanti* / ἔναντι) means “before”, “in the presence of”.
 
-The Septuagint, the Greek translation of the Hebrew Bible, writes it mostly where the Hebrew says the face: (*pānīm* / פָּנִים | *enanti* / ἔναντι), in 151 of the 189 uses compared. So the service of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is done, as Hebrew would say, at the face of **ʾĔlohīm**.
+The Septuagint, the Greek translation of the Hebrew Bible, writes it mostly where the Hebrew says the face: (*pānīm* / פָּנִים | *enanti* / ἔναντι), in 151 of the 189 uses compared. So the service of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is done, as Hebrew would say, at the face of **ʾĔlohīm**.
 
 The other use looks inside a person. [[Shimʿon-le-magicien|Shimʿōn]], the magician, has offered money to be able to give the **Řūaḥ**. [[Kefaʾ|Kéfāʾ]] answers him: “*your* **lév** *is not straight* enanti **ʾĔlohīm**” (*Acts of the Apostles* 8:21).
 

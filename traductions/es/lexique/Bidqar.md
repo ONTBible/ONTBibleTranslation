@@ -13,7 +13,7 @@
 
 ## Un recuerdo de dos soldados
 
-Bidqař es oficial de [[Yehuʾ|Yéhūʾ]]. Este acaba de matar de un flechazo a [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], en su carro. Pide a Bidqař que tome el cuerpo y lo arroje al campo de [[Navot|Nāvōth]], el hombre al que habían matado para quitarle su viña.
+Bidqař es oficial de [[Yehuʾ|Yéhūʾ]]. Este acaba de matar de un flechazo a [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], en su carro. Pide a Bidqař que tome el cuerpo y lo arroje al campo de [[Navot|Nāvōth]], el hombre al que habían matado para quitarle su viña.
 
 Luego le recuerda el pasado de ambos: «*Acuérdate: tú y yo íbamos montados uno al lado del otro detrás de [[ʾAḥʾav|ʾAḥʾāv]], su padre*» (*2 Reyes* 9:25). Aquel día, **YHWH** había anunciado que la sangre de [[Navot|Nāvōth]] se pagaría en ese mismo campo. El texto no recoge ninguna respuesta de Bidqař.
 
@@ -26,3 +26,5 @@ Luego le recuerda el pasado de ambos: «*Acuérdate: tú y yo íbamos montados u
 ## Source
 
 920 · בִּדְקַר
+
+Nature : personne

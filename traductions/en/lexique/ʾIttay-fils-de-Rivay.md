@@ -39,3 +39,5 @@ One other person bears it.
 — · אִתַּי
 
 Several people bear this name; the number 863 belongs to all of them.
+
+Nature : personne

@@ -35,3 +35,5 @@ Der Felsen gegenüber: [[Senneh|Sènnèh]]. Der Ort des Kampfes: [[Mikhmas|Mikhm
 ## Source
 
 949 · בּוֹצֵץ
+
+Nature : lieu

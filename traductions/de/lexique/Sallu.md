@@ -27,3 +27,5 @@ Sallū kehrt mit den ersten Verbannten aus [[Bavel|Bāvèl]] zurück. Er ist das
 — · סַלּוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5543 gehört ihnen allen.
+
+Nature : personne

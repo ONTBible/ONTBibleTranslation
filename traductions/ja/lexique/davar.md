@@ -52,10 +52,6 @@
 - [「誠」](https://kotobank.jp/word/%E8%AA%A0-544431)と[「言霊」](https://kotobank.jp/word/%E8%A8%80%E9%9C%8A-503099)、『精選版 日本国語大辞典』ほか（Kotobank）：「まこと」は真の事、真の言。言霊は、言葉に宿ると信じられた力。
 - [伊藤益「言霊論―解釈の転回―」](https://www.ajih.jp/backnumber/pdf/19_02_02.pdf)、11-22ページ、1987年：古代の人々が言と事を同じものと見ていた、という説明への反論。
 
-## Formes
-
-dəvāřīm
-
 ## Source
 
 1697 · דָּבָר

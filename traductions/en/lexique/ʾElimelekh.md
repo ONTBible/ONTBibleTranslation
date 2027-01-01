@@ -17,7 +17,7 @@ He opens the book of *Řūth*, and he leaves it at the third verse.
 
 “*In the days when the **shofətīm** were judging, there was a famine in the land.*” An **ʾīsh** leaves [[Beit-Leḥem|Béth Lèḥèm]] — ==the house of bread== — because there is no more bread, and goes to stay in the fields of [[Mōʾāv]] with his **ʾishshāh** [[Naʿomi|Noʿŏmī]] and his two sons. He dies there. The text says neither how nor why.
 
-The time in which he lives is the one that *Judges* 21:25 sums up as its last word: ==there was no **mèlèkh** in [[Yisřāʾél]]==. A man whose **shém** says “my **ʾÉl** is **mèlèkh**” lives in that time. The text does not bring the two together. The sages of Israel did stop at this name. In *Ruth Rabbah* (2:5), they change one vowel of it: no longer *ʾélī*, “my **ʾÉl**”, but *ʾélay*, “to me”. “*It is to me that the kingship will come*”, this man used to say. And the book does end on a **mèlèkh**: its last word is [[Dāwid]] (*Ruth* 4:22).
+The time in which he lives is the one that *Judges* 21:25 sums up as its last word: ==there was no **mèlèkh** in [[YisřāʾÉl]]==. A man whose **shém** says “my **ʾÉl** is **mèlèkh**” lives in that time. The text does not bring the two together. The sages of Israel did stop at this name. In *Ruth Rabbah* (2:5), they change one vowel of it: no longer *ʾélī*, “my **ʾÉl**”, but *ʾélay*, “to me”. “*It is to me that the kingship will come*”, this man used to say. And the book does end on a **mèlèkh**: its last word is [[Dāwid]] (*Ruth* 4:22).
 
 ### What remains of him
 
@@ -40,3 +40,5 @@ What his **shém** carries: **ʾÉl**, **mèlèkh**.
 ## Source
 
 458 · אֱלִימֶלֶךְ
+
+Nature : personne

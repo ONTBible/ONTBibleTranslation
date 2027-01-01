@@ -23,7 +23,7 @@ Almost all the names in the list are a single word. This one is a short sentence
 
 House: [[Zerubbavel|Zəřubbāvèl]], the father.
 
-Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] and [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] and [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah
 ## Source
 
 3142 · יוּשַׁב חֶסֶד
+
+Nature : personne

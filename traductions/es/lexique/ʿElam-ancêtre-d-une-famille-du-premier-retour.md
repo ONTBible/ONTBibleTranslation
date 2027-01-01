@@ -17,15 +17,15 @@ La lista del regreso de [[Bavel|Bāvèl]] cuenta 1 254 hombres entre los hijos d
 
 ## El que habla a ʿÈzřāʾ
 
-Otros setenta hombres de ʿÉlām llegan más tarde con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], conducidos por [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] (*Esdras* 8:7). Es un hombre de esta familia, [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], quien rompe el silencio cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llora delante de la casa de Dios. Reconoce que el pueblo se ha casado con extranjeras, y añade: «*todavía hay una esperanza para [[Yisraʾel|Yisřāʾél]]*» (*Esdras* 10:2). Seis hombres de ʿÉlām se nombran luego entre los que habían hecho un matrimonio así (*Esdras* 10:26).
+Otros setenta hombres de ʿÉlām llegan más tarde con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], conducidos por [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh]] (*Esdras* 8:7). Es un hombre de esta familia, [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]], quien rompe el silencio cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llora delante de la casa de Dios. Reconoce que el pueblo se ha casado con extranjeras, y añade: «*todavía hay una esperanza para [[Yisraʾel|YisřāʾÉl]]*» (*Esdras* 10:2). Seis hombres de ʿÉlām se nombran luego entre los que habían hecho un matrimonio así (*Esdras* 10:26).
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
 - [[ʿElam|ʿÉlām]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, hijo de Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, presente en la fiesta de la muralla]]
 
@@ -41,3 +41,5 @@ Otras cinco personas lo llevan.
 — · עֵילָם
 
 Varias personas llevan este nombre; el número 5867 es el de todas ellas.
+
+Nature : personne

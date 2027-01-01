@@ -25,3 +25,5 @@
 ## Source
 
 1874 · דַּרְקוֹן
+
+Nature : personne

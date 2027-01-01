@@ -30,3 +30,5 @@ Un autre homme de [[Netofah|Nətofāh]] est nommé juste après lui, [[Ḥelev|�
 ## Source
 
 4121 · מַהְרַי
+
+Nature : personne

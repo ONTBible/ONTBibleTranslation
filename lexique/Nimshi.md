@@ -15,11 +15,11 @@
 
 Nimshī est le grand-père de [[Yehuʾ|Yéhūʾ]], l'officier qui renverse la maison d'[[ʾAḥʾav|ʾAḥʾāv]]. Le père s'appelle [[Yehoshafat-fils-de-Nimshi|Yəhōshāfāt]] : *2 Rois* 9:2 donne les trois générations.
 
-Le plus souvent, pourtant, on saute le père et l'on dit « [[Yehuʾ|Yéhūʾ]]*, fils de Nimshī* ». C'est possible, car en hébreu « fils » peut désigner un petit-fils. **YHWH** lui-même l'appelle ainsi quand il parle à [[ʾEliyyahu|ʾÉliyyāhū]] (*1 Rois* 19:16). Nimshī était peut-être plus connu que son fils. Il y avait aussi un **mèlèkh** de [[Yehudah|Yəhūdāh]] appelé [[Yehoshafat|Yəhōshāfāt]] : dire « fils de Nimshī » évitait de confondre.
+Le plus souvent, pourtant, on saute le père et l'on dit « [[Yehuʾ|Yéhūʾ]]*, fils de Nimshī* ». C'est possible, car en hébreu « fils » peut désigner un petit-fils. **YHWH** lui-même l'appelle ainsi quand il parle à [[ʾEliyyahu|ʾÉliYYāhū]] (*1 Rois* 19:16). Nimshī était peut-être plus connu que son fils. Il y avait aussi un **mèlèkh** de [[Yehudah|Yəhūdāh]] appelé [[Yehoshafat|Yəhōshāfāt]] : dire « fils de Nimshī » évitait de confondre.
 
 ## Reconnu de loin
 
-Un guetteur se tient sur la tour de [[Yizreʿeʾl|Yizřəʿèʾl]]. Il voit arriver une troupe et un char lancé à toute vitesse. Deux cavaliers envoyés à sa rencontre ne reviennent pas. Il crie : « *Il conduit comme [[Yehuʾ|Yéhūʾ]], fils de Nimshī, car il conduit comme un fou* » (*2 Rois* 9:20).
+[[Le-guetteur-de-Yizreʿeʾl|Un guetteur]] se tient sur la tour de [[Yizreʿeʾl|YizřəʿÈʾl]]. Il voit arriver une troupe et un char lancé à toute vitesse. Deux cavaliers envoyés à sa rencontre ne reviennent pas. Il annonce : « *La conduite est comme celle de [[Yehuʾ|Yéhūʾ]], fils de Nimshī, car il conduit comme un fou* » (*2 Rois* 9:20).
 
 La famille était donc assez connue pour qu'un simple soldat la nomme. De Nimshī lui-même, rien n'est raconté.
 
@@ -36,3 +36,5 @@ Son fils : [[Yehoshafat-fils-de-Nimshi|Yəhōshāfāt]].
 ## Source
 
 5250 · נִמְשִׁי
+
+Nature : personne

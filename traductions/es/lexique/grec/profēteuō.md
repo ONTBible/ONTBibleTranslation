@@ -16,7 +16,7 @@ El español «profetizar» hace pensar en el futuro. El verbo puede llegar hasta
 
 ### El verbo del nāvīʾ
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 64 de los 67 usos traducen (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω), el verbo del **nāvīʾ**. En el desierto, la **Řūaḥ** se posa sobre setenta ancianos, y ellos se ponen a actuar como **nəvīʾīm** (*Números* 11:25). ==Primero viene la **Řūaḥ**, después la palabra.== El anuncio que hizo [[Yoʾel|Yōʾél]] guarda ese orden: «*derramaré de mi* **Řūaḥ** *sobre todo* **bāsāř**, *y sus hijos y sus hijas* profēteusousin» (*Hechos de los Apóstoles* 2:17).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 64 de los 67 usos traducen (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω), el verbo del **nāvīʾ**. En el desierto, la **Řūaḥ** se posa sobre setenta ancianos, y ellos se ponen a actuar como **nəvīʾīm** (*Números* 11:25). ==Primero viene la **Řūaḥ**, después la palabra.== El anuncio que hizo [[Yoʾel|YōʾÉl]] guarda ese orden: «*derramaré de mi* **Řūaḥ** *sobre todo* **bāsāř**, *y sus hijos y sus hijas* profēteusousin» (*Hechos de los Apóstoles* 2:17).
 
 ### Sin saberlo, o por burla
 

@@ -1,4 +1,4 @@
-# Zikhřī of the family of ʾĂviyyāh
+# Zikhřī of the family of ʾĂviYYāh
 
 ## Pronunciation
 
@@ -13,9 +13,9 @@
 
 ## A family that lasts
 
-Zikhřī is at the head of the family of [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:17). A group of **kohănīm** had borne this name since [[Dawid|Dāwid]]: it had received the eighth division (*1 Chronicles* 24:10).
+Zikhřī is at the head of the family of [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:17). A group of **kohănīm** had borne this name since [[Dawid|Dāwid]]: it had received the eighth division (*1 Chronicles* 24:10).
 
-The group of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] is still serving centuries later. The father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who will plunge people into the water of the [[Yarden|Yařdén]], belongs to it (*Luke* 1:5).
+The group of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]] is still serving centuries later. The father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who will plunge people into the water of the [[Yarden|Yařdén]], belongs to it (*Luke* 1:5).
 
 ## The same name
 
@@ -30,8 +30,8 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

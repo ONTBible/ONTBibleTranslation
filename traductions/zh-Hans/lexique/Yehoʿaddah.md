@@ -34,3 +34,5 @@ Yəhōʿaddāh（耶荷¯亚德达¯°）是 [[ʾAḥaz-fils-de-Mikhah|ʾĀḥā
 ## Source
 
 3085 · יְהוֹעַדָּה
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ### El aceite derramado
 
-[[Shemuʾel|Shəmūʾél]] toma el cuerno de aceite y unge a [[Dawid|Dāwid]] en medio de sus hermanos. La **Řūaḥ** de **YHWH** se lanza entonces sobre [[Dawid|Dāwid]], «*a partir de aquel día*» (*1 Samuel* 16:13). Al hombre que ha recibido ese aceite, el hebreo lo llama *māshīaḥ*, el Ungido. El griego dice (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
+[[Shemuʾel|ShəmūʾÉl]] toma el cuerno de aceite y unge a [[Dawid|Dāwid]] en medio de sus hermanos. La **Řūaḥ** de **YHWH** se lanza entonces sobre [[Dawid|Dāwid]], «*a partir de aquel día*» (*1 Samuel* 16:13). Al hombre que ha recibido ese aceite, el hebreo lo llama *māshīaḥ*, el Ungido. El griego dice (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
 
 La palabra griega viene del verbo *khriō*, «untar, ungir». Fuera de la Escritura, se dice primero de un producto: lo que se aplica frotando, como un ungüento. Es la Septuaginta, la traducción griega de la Biblia hebrea, la que hace de ella una palabra para hombres. De los 27 usos comparados, 24 traducen *māshīaḥ*.
 

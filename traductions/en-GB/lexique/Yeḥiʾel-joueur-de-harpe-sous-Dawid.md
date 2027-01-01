@@ -1,4 +1,4 @@
-# Yəḥīʾél, harp player under Dāwid
+# YəḥīʾÉl, harp player under Dāwid
 
 ## Pronunciation
 
@@ -10,32 +10,32 @@
 
 ## The **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
+(*YəḥīʾÉl* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## Chosen for joy
 
-[[Dawid|Dāwid]] gives an order to the leaders of the [[Lewi|Ləwiyyim]]: to place musicians, “*to make the voice go up, with joy*” (*1 Chronicles* 15:16). Three masters are named first. Yəḥīʾél comes next, among their brothers of the second rank (*1 Chronicles* 15:18).
+[[Dawid|Dāwid]] gives an order to the leaders of the [[Lewi|Ləwiyyim]]: to place musicians, “*to make the voice go up, with joy*” (*1 Chronicles* 15:16). Three masters are named first. YəḥīʾÉl comes next, among their brothers of the second rank (*1 Chronicles* 15:18).
 
-He receives a harp (*1 Chronicles* 15:20). When the day comes, there are shouts, the horn, the trumpets, the cymbals, the harps and the lyres. All [[Yisraʾel|Yisřāʾél]] brings up the ark of **YHWH**.
+He receives a harp (*1 Chronicles* 15:20). When the day comes, there are shouts, the horn, the trumpets, the cymbals, the harps and the lyres. All [[Yisraʾel|YisřāʾÉl]] brings up the ark of **YHWH**.
 
 ## Before the tent
 
-Once the feast is over, the music has to go on. [[Dawid|Dāwid]] appoints about ten men, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] at their head. Yəḥīʾél is one of them, right after [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 16:5). That day, for the first time, [[Dawid|Dāwid]] entrusts them with giving thanks to **YHWH** (*1 Chronicles* 16:7).
+Once the feast is over, the music has to go on. [[Dawid|Dāwid]] appoints about ten men, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] at their head. YəḥīʾÉl is one of them, right after [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 16:5). That day, for the first time, [[Dawid|Dāwid]] entrusts them with giving thanks to **YHWH** (*1 Chronicles* 16:7).
 
 ## The same name
 
 Ten other people bear it.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, leader of the Temple under Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendant of Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, son of Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, son of Ḥakhmōnī]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén of the family of Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, the keeper of the treasury]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, husband of a foreign woman in the family of ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, father of Shəkhanyāh]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, father of ʿOvadyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, overseer under Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, leader of the Temple under YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendant of Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, son of Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, son of Ḥakhmōnī]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén of the family of Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, the keeper of the treasury]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, husband of a foreign woman in the family of ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, father of ShəkhanYāh]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, father of ʿOvadYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Ten other people bear it.
 — · יְחִיאֵל
 
 Several people bear this name; the number 3171 belongs to all of them.
+
+Nature : personne

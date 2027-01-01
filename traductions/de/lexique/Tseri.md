@@ -20,7 +20,7 @@ Er ist der zweite Sohn von [[Yedutun|Yədūthūn]], dem Leierspieler (*1. Chroni
 
 Das Haus: [[Yedutun|Yədūthūn]], der Vater.
 
-Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] und [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]] und [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre
 ## Source
 
 6874 · צְרִי
+
+Nature : personne

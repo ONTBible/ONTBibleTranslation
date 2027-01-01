@@ -1,4 +1,4 @@
-# ʿUzziyyāh, son of ʾŪřīʾél
+# ʿUzziYYāh, son of ʾŪřīʾÉl
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה). The name means “my strength is Yāh”. *Yāh* is a short form of **YHWH**.
+(*ʿUzziYYāh* / עֻזִּיָּה). The name means “my strength is Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Two names, like the mèlèkh
 
-ʿUzziyyāh is from the tribe of [[Lewi|Léwī]], son of [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] and father of [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chronicles* 6:9 (6:24)). In the list that goes back from [[Heman-le-chanteur|Hémān]], the man placed there is called ʿĂzařyāh (*1 Chronicles* 6:21 (6:36)).
+ʿUzziYYāh is from the tribe of [[Lewi|Léwī]], son of [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]] and father of [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chronicles* 6:9 (6:24)). In the list that goes back from [[Heman-le-chanteur|Hémān]], the man placed there is called ʿĂzařYāh (*1 Chronicles* 6:21 (6:36)).
 
-There is a similar case, and that one is certain. A **mèlèkh** of [[Yehudah|Yəhūdāh]] is named sometimes [[ʿUzziyyahu|ʿUzziyyāh]], sometimes [[ʿUzziyyahu|ʿĂzařyāh]]. The two names look alike and may have been used for one person.
+There is a similar case, and that one is certain. A **mèlèkh** of [[Yehudah|Yəhūdāh]] is named sometimes [[ʿUzziyyahu|ʿUzziYYāh]], sometimes [[ʿUzziyyahu|ʿĂzařYāh]]. The two names look alike and may have been used for one person.
 
 ## See also
 
-House: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]], the father.
+House: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]], the father.
 
 Son: [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
@@ -29,8 +29,8 @@ Son: [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
 Two other people bear it.
 
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh, son of Zəkhařyāh]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh, kohén of the family of Ḥāřim]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh, son of ZəkhařYāh]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh, kohén of the family of Ḥāřim]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · עֻזִּיָּה
 
 Several people bear this name; the number 5818 belongs to all of them.
+
+Nature : personne

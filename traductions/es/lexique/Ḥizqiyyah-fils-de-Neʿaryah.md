@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, hijo de Nəʿařyāh
+# ḤizqiYYāh, hijo de NəʿařYāh
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה). El nombre significa «**YHWH** ha hecho fuerte».
+(*ḤizqiYYāh* / חִזְקִיָּה). El nombre significa «**YHWH** ha hecho fuerte».
 
 ## El nombre de un antepasado rey
 
-Diez versículos más arriba, la misma lista cita a [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], uno de los reyes más estimados (*1 Crónicas* 3:13). Ḥizqiyyāh, hijo de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], desciende de él y lleva el mismo nombre, más corto. Es el segundo de tres hermanos (*1 Crónicas* 3:23). Entre el antepasado y él estuvieron la toma de [[Yerushalayim|Yəřūshālayim]], el cautiverio en [[Bavel|Bāvèl]] y la vuelta. Él no es rey.
+Diez versículos más arriba, la misma lista cita a [[Ḥizqiyyahu|ḤizqiYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], uno de los reyes más estimados (*1 Crónicas* 3:13). ḤizqiYYāh, hijo de [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]], desciende de él y lleva el mismo nombre, más corto. Es el segundo de tres hermanos (*1 Crónicas* 3:23). Entre el antepasado y él estuvieron la toma de [[Yerushalayim|Yəřūshālayim]], el cautiverio en [[Bavel|Bāvèl]] y la vuelta. Él no es rey.
 
 ## Ver también
 
-Su casa: [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], su padre.
+Su casa: [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]], su padre.
 
-Sus hermanos: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] y [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Sus hermanos: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] y [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh de la familia de ʾĀtéř]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, padre de ʾĂmařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh de la familia de ʾĀtéř]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, padre de ʾĂmařYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · חִזְקִיָּה
 
 Varias personas llevan este nombre; el número 2396 es el de todas ellas.
+
+Nature : personne

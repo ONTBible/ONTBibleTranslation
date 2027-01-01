@@ -46,3 +46,5 @@ Die Station davor: [[ʿÉn Mishpāt]]. Die Schlacht: das Tal von [[Siddīm]].
 2688 · חַצְצֹן תָּמָר
 
 Der Name wird in zwei Wörtern geschrieben, aber die Wörterbücher zählen ihn als einen einzigen Namen mit einer einzigen Nummer (*Genesis* 14:7).
+
+Nature : lieu

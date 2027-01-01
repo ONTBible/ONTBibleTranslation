@@ -21,7 +21,7 @@ One day, [[Dawid|Dāwid]] was afraid to keep near him the sacred ark of **YHWH**
 
 House: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], the father.
 
-Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
+Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · יְהוֹזָבָד
 
 Several people bear this name; the number 3075 belongs to all of them.
+
+Nature : personne

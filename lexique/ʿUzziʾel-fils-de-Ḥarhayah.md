@@ -1,4 +1,4 @@
-# ʿUzzīʾél, fils de Ḥařhăyāh
+# ʿUzzīʾÉl, fils de ḤařhăYāh
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** veut dire Dieu.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** veut dire Dieu.
 
 ## L'orfèvre
 
-ʿUzzīʾél fond et travaille les métaux précieux. Sur le chantier de la muraille, il répare un morceau entre les hommes de [[Givʿon|Givʿōn]] et [[Ḥananyah-le-parfumeur|Ḥănanyāh]] le parfumeur (*Néhémie* 3:8). Il n'est pas le seul de son métier à venir : d'autres orfèvres ferment le tour de la ville, avec les marchands, près de la porte des Brebis (*Néhémie* 3:32). Le livre ne dit rien d'autre de lui.
+ʿUzzīʾÉl fond et travaille les métaux précieux. Sur le chantier de la muraille, il répare un morceau entre les hommes de [[Givʿon|Givʿōn]] et [[Ḥananyah-le-parfumeur|ḤănanYāh]] le parfumeur (*Néhémie* 3:8). Il n'est pas le seul de son métier à venir : d'autres orfèvres ferment le tour de la ville, avec les marchands, près de la porte des Brebis (*Néhémie* 3:32). Le livre ne dit rien d'autre de lui.
 
 ## Voir aussi
 
-Sa maison : [[Ḥarhayah|Ḥařhăyāh]] son père.
+Sa maison : [[Ḥarhayah|ḤařhăYāh]] son père.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendant de Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, fils de Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, fils de Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, fils de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, fils de Yishʿī]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendant de Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, fils de Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, fils de Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, fils de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, fils de Yishʿī]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Cinq autres personnes le portent.
 — · עֻזִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5816 est le leur à toutes.
+
+Nature : personne

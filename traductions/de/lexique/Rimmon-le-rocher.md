@@ -14,7 +14,7 @@
 
 ## Sechshundert Männer und vier Monate
 
-In [[Yisraʾel|Yisřāʾél]] bricht ein Krieg aus. Alle Stämme erheben sich gegen einen einzigen, [[Binyamin|Binyāmin]]. Leute aus [[Givʿah-de-Binyamin|Givʿāh]], einer seiner Städte, hatten eine Frau getötet, und [[Binyamin|Binyāmin]] hat sich geweigert, sie auszuliefern.
+In [[Yisraʾel|YisřāʾÉl]] bricht ein Krieg aus. Alle Stämme erheben sich gegen einen einzigen, [[Binyamin|Binyāmin]]. Leute aus [[Givʿah-de-Binyamin|Givʿāh]], einer seiner Städte, hatten eine Frau getötet, und [[Binyamin|Binyāmin]] hat sich geweigert, sie auszuliefern.
 
 Der Stamm ist fast vernichtet. „*Und sie wandten sich um und flohen in die Wüste, zum Felsen von Řimmōn, sechshundert Mann, und sie blieben am Felsen von Řimmōn vier Monate*“ (*Richter* 20:47).
 
@@ -41,3 +41,5 @@ Der Stamm: [[Binyamin|Binyāmin]]. Die Stadt, in der alles beginnt: [[Givʿah-de
 — · רִמּוֹן
 
 Die Nummer 7417 dient auch für die Stadt im Süden.
+
+Nature : lieu

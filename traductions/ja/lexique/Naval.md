@@ -43,3 +43,5 @@ Nāvāl（ナーヴァーㇽ゚）は答えます。「[[Dawid|Dāwid]]（ダー
 ## Source
 
 5037 · נָבָל
+
+Nature : personne

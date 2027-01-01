@@ -16,7 +16,7 @@
 
 Řaḥam（喇海姆）是 [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]]（榭玛鄂）的儿子，[[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]（鹤弗啰¯恩）的孙子。他是“[[Yorqoʿam|Yořqŏʿām]]（约尔廓˘亚¯姆）*的父亲*”（*历代志上* 2:44）。
 
-Yəřaḥməʾél（耶喇合默埃勒）这个名字的意思是“愿 **ʾÉl**（埃勒）怜悯”，中间那几个字母，正是 Řaḥam（喇海姆）的字母。而 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）恰好是他祖先 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的兄弟。这也许只是巧合。文本没有说什么。
+YəřaḥməʾÉl（耶喇合默埃勒）这个名字的意思是“愿 **ʾÉl**（埃勒）怜悯”，中间那几个字母，正是 Řaḥam（喇海姆）的字母。而 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）恰好是他祖先 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的兄弟。这也许只是巧合。文本没有说什么。
 
 ## 另见
 
@@ -32,3 +32,5 @@ Yəřaḥməʾél（耶喇合默埃勒）这个名字的意思是“愿 **ʾÉl*
 ## Source
 
 7357 · רַחַם
+
+Nature : personne

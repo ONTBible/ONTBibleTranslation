@@ -2,11 +2,11 @@
 
 ## Une fiole d'huile et un ordre
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] appelle un des « *fils des **nəvīʾīm*** », ces hommes qui vivent autour de lui et portent la parole de **YHWH**. Il lui donne une petite fiole d'huile et l'envoie à [[Ramot-Gilʿad|Řāmoth Gilʿād]]. L'armée de [[Yisraʾel|Yisřāʾél]] y garde la frontière contre [[ʾAram|ʾĂřām]].
+[[ʾElishaʿ|ʾĔlīshāʿ]] appelle un des « *fils des **nəvīʾīm*** », ces hommes qui vivent autour de lui et portent la parole de **YHWH**. Il lui donne une petite fiole d'huile et l'envoie à [[Ramot-Gilʿad|Řāmoth Gilʿād]]. L'armée de [[Yisraʾel|YisřāʾÉl]] y garde la frontière contre [[ʾAram|ʾĂřām]].
 
-Les consignes sont précises. Trouver [[Yehuʾ|Yéhūʾ]], un des chefs. Le faire lever du milieu des autres. L'emmener dans une chambre au fond. Lui verser l'huile sur la tête et lui dire que **YHWH** l'a oint comme **mèlèkh**, roi de [[Yisraʾel|Yisřāʾél]]. Et ensuite : « *Tu ouvriras la porte et tu t'enfuiras, sans attendre* » (*2 Rois* 9:3).
+Les consignes sont précises. Trouver [[Yehuʾ|Yéhūʾ]], un des chefs. Le faire lever du milieu des autres. L'emmener dans une chambre au fond. Lui verser l'huile sur la tête et lui dire que **YHWH** l'a oint comme **mèlèkh**, roi de [[Yisraʾel|YisřāʾÉl]]. Et ensuite : « *Tu ouvriras la porte et tu t'enfuiras, sans attendre* » (*2 Rois* 9:3).
 
-L'affaire est dangereuse. [[Yisraʾel|Yisřāʾél]] a déjà un roi, [[Yoram-fils-de-ʾAḥʾav|Yōřām]], le fils d'[[ʾAḥʾav|ʾAḥʾāv]]. Le texte appelle l'envoyé « *le jeune homme, le jeune **nāvīʾ*** » (*2 Rois* 9:4) et ne dit pas son nom.
+L'affaire est dangereuse. [[Yisraʾel|YisřāʾÉl]] a déjà un roi, [[Yoram-fils-de-ʾAḥʾav|Yōřām]], le fils d'[[ʾAḥʾav|ʾAḥʾāv]]. Le texte appelle l'envoyé « *le jeune homme, le jeune **nāvīʾ*** » (*2 Rois* 9:4) et ne dit pas son nom.
 
 ## Au milieu des officiers
 
@@ -24,7 +24,7 @@ Il verse l'huile et dit la phrase demandée. Puis il parle plus longtemps que ne
 
 [[Yehuʾ|Yéhūʾ]] ressort. Les officiers sont inquiets : « *Est-ce que tout va bien ? Pourquoi ce fou est-il venu vers toi ?* » (*2 Rois* 9:11). Il essaie d'éviter la question : « *Vous connaissez l'homme et sa façon de parler* ». Ils ne le croient pas. Il finit par leur dire qu'il a été oint.
 
-Aussitôt, chacun prend son manteau et l'étend sous lui, sur les marches. On sonne du cor, on crie : « [[Yehuʾ|Yéhūʾ]] *est **mèlèkh** !* » (*2 Rois* 9:13). ==Celui qu'ils traitaient de fou vient de changer le roi de [[Yisraʾel|Yisřāʾél]], et il est déjà loin.== [[Yoram-fils-de-ʾAḥʾav|Yōřām]] sera tué peu après par [[Yehuʾ|Yéhūʾ]] (*2 Rois* 9:24). Le jeune homme n'est plus mentionné.
+Aussitôt, chacun prend son manteau et l'étend sous lui, sur les marches. On sonne du cor, on crie : « [[Yehuʾ|Yéhūʾ]] *est **mèlèkh** !* » (*2 Rois* 9:13). ==Celui qu'ils traitaient de fou vient de changer le roi de [[Yisraʾel|YisřāʾÉl]], et il est déjà loin.== [[Yoram-fils-de-ʾAḥʾav|Yōřām]] sera tué peu après par [[Yehuʾ|Yéhūʾ]] (*2 Rois* 9:24). Le jeune homme n'est plus mentionné.
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Aussitôt, chacun prend son manteau et l'étend sous lui, sur les marches. On so
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

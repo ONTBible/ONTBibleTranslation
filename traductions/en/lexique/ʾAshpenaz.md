@@ -14,9 +14,9 @@
 
 ## He chooses the boys
 
-ʾAshpənaz is in charge of the servants of the palace of [[Bavel|Bāvèl]]. King [[Nevukhadnettsar|Nəvūkhadnètstsař]] orders him to pick out, among the captives of [[Yisraʾel|Yisřāʾél]], boys from noble families (*Daniel* 1:3). He wants them handsome, without defect, quick to learn. For three years they will be taught the writing and the language of the [[Kasdim|Kasdīm]].
+ʾAshpənaz is in charge of the servants of the palace of [[Bavel|Bāvèl]]. King [[Nevukhadnettsar|Nəvūkhadnètstsař]] orders him to pick out, among the captives of [[Yisraʾel|YisřāʾÉl]], boys from noble families (*Daniel* 1:3). He wants them handsome, without defect, quick to learn. For three years they will be taught the writing and the language of the [[Kasdim|Kasdīm]].
 
-The chief of the servants also gives them new names (*Daniel* 1:7). [[Daniyyeʾl|Dāniyyéʾl]] asks him for other food. He is fond of him, but he is afraid: if you grow thin, he says, the king will have my head (*Daniel* 1:10).
+The chief of the servants also gives them new names (*Daniel* 1:7). [[Daniyyeʾl|DāniyyÉʾl]] asks him for other food. He is fond of him, but he is afraid: if you grow thin, he says, the king will have my head (*Daniel* 1:10).
 
 ## How we know this
 
@@ -26,3 +26,5 @@ The chief of the servants also gives them new names (*Daniel* 1:7). [[Daniyyeʾl
 ## Source
 
 828 · אַשְׁפְּנַז
+
+Nature : personne

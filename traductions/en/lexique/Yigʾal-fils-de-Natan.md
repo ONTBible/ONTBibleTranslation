@@ -14,7 +14,7 @@
 
 Yigʾāl, son of [[Natan-de-Tsovah|Nāthān]], is one of the Thirty of [[Dawid|Dāwid]]. He comes “*from [[Tsovah|Tsovāh]]*” (*2 Samuel* 23:36). [[Tsovah|Tsovāh]] was a kingdom of the [[ʾAram|ʾĂřammīm]], to the north, and [[Dawid|Dāwid]] had made war on it (*2 Samuel* 8:3). So Yigʾāl perhaps came from a defeated land.
 
-In about the same place, the other list gives “[[Yoʾel-frere-de-Natan|Yōʾél]]*, brother of [[Natan-de-Tsovah|Nāthān]]*” (*1 Chronicles* 11:38). In Hebrew, Yigʾāl and Yōʾél are written almost the same way. We do not know which name is the right one.
+In about the same place, the other list gives “[[Yoʾel-frere-de-Natan|YōʾÉl]]*, brother of [[Natan-de-Tsovah|Nāthān]]*” (*1 Chronicles* 11:38). In Hebrew, Yigʾāl and YōʾÉl are written almost the same way. We do not know which name is the right one.
 
 ## See also
 
@@ -24,7 +24,7 @@ House: [[Natan-de-Tsovah|Nāthān]], the father.
 
 Two other people bear it.
 
-- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl, son of Shəmaʿyāh]]
+- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl, son of ShəmaʿYāh]]
 - [[Yigʾal-fils-de-Yosef|Yigʾāl, son of Yōséf]]
 
 ## How we know this
@@ -38,3 +38,5 @@ Two other people bear it.
 — · יִגְאָל
 
 Several people bear this name; the number 3008 belongs to all of them.
+
+Nature : personne

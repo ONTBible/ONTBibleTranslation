@@ -15,7 +15,7 @@
 
 ## Der erste gezogene Name
 
-Vierundzwanzig Familien von **kohănīm** warten. Alle werden im Haus von **YHWH** dienen, aber es braucht eine Reihenfolge. Damit niemand bevorzugt wird, wirft man das Los. „*Das erste Los kam für Yəhōyāřīv heraus*“ (*1. Chronik* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] schreibt ihn oben auf seine Liste. Nach der Rückkehr aus [[Bavel|Bāvèl]] trägt noch immer eine Familie von **kohănīm** denselben Namen, ein wenig zu [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] verkürzt (*Nehemia* 12:19).
+Vierundzwanzig Familien von **kohănīm** warten. Alle werden im Haus von **YHWH** dienen, aber es braucht eine Reihenfolge. Damit niemand bevorzugt wird, wirft man das Los. „*Das erste Los kam für Yəhōyāřīv heraus*“ (*1. Chronik* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] schreibt ihn oben auf seine Liste. Nach der Rückkehr aus [[Bavel|Bāvèl]] trägt noch immer eine Familie von **kohănīm** denselben Namen, ein wenig zu [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] verkürzt (*Nehemia* 12:19).
 
 ## Woher wir das wissen
 
@@ -27,3 +27,5 @@ Vierundzwanzig Familien von **kohănīm** warten. Alle werden im Haus von **YHWH
 — · יְהוֹיָרִיב
 
 Die Nummer 3080 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

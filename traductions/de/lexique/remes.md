@@ -30,7 +30,7 @@ Nach den Wassern umfasst das Wort alle Tiere. **ʾĔlohīm** sagt zu [[Noaḥ]]:
 
 ## An einer Wand, in der Nacht
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] wird in einer Vision in den Tempel gebracht. Er soll eine Mauer durchbrechen. Dahinter ist es dunkel, und Älteste verbrennen Räucherwerk. Ringsum sind in die Wand geritzt „*alle Arten von Bildern von* řèmès *und von Tieren*“ (*Ezechiel* 8:10-12).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] wird in einer Vision in den Tempel gebracht. Er soll eine Mauer durchbrechen. Dahinter ist es dunkel, und Älteste verbrennen Räucherwerk. Ringsum sind in die Wand geritzt „*alle Arten von Bildern von* řèmès *und von Tieren*“ (*Ezechiel* 8:10-12).
 
 Mit den Tieren ist alles in Ordnung. ==Das Abscheuliche ist, dass man sich versteckt, um sie anzubeten.==
 

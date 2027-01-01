@@ -33,3 +33,5 @@ The book ends on him: “*It is this disciple who bears witness to these things 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

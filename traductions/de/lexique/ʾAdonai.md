@@ -60,4 +60,4 @@ Christliche Leser haben später die Konsonanten des einen mit den Vokalen des an
 
 136 · אֲדֹנָי
 
-Nature : mot
+Nature : nom divin

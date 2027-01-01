@@ -26,7 +26,7 @@
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv（亚刻窟¯弗），圣殿仆役的祖先]]
 - [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv（亚刻窟¯弗），一个守门人家族的首领]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv（亚刻窟¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv（亚刻窟¯弗），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · עַקּוּב
 
 叫这个名字的不止一个人；编号 6126 是他们共用的。
+
+Nature : personne

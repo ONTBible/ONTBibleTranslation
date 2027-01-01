@@ -15,7 +15,7 @@
 
 ## 被排除，后来又回来了？
 
-[[Dawid|Dāwid]]（达¯威德）的时候，在圣所供职的 **kohănīm**（科哈˘尼¯姆）分成多班，第七班就已经叫 [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]]（哈-廓¯茨；*历代志上* 24:10）。可是从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，这一家在名册里找不到自己的名字。他们的职务就被拿掉了（*以斯拉记* 2:61-62）。后来有一个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）的儿子，[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）又是 [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（哈-廓¯茨）的儿子，他修了一段城墙（*尼希米记* 3:4）。而有一个 **kohén**（科亥恩）名叫 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），也是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）的儿子，他称量了殿里的金子（*以斯拉记* 8:33）。这一家也许已经恢复了职务。
+[[Dawid|Dāwid]]（达¯威德）的时候，在圣所供职的 **kohănīm**（科哈˘尼¯姆）分成多班，第七班就已经叫 [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]]（哈-廓¯茨；*历代志上* 24:10）。可是从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，这一家在名册里找不到自己的名字。他们的职务就被拿掉了（*以斯拉记* 2:61-62）。后来有一个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（乌¯哩伊雅¯°）的儿子，[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（乌¯哩伊雅¯°）又是 [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]（哈-廓¯茨）的儿子，他修了一段城墙（*尼希米记* 3:4）。而有一个 **kohén**（科亥恩）名叫 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），也是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（乌¯哩伊雅¯°）的儿子，他称量了殿里的金子（*以斯拉记* 8:33）。这一家也许已经恢复了职务。
 
 ## 同名的人
 
@@ -36,3 +36,5 @@
 — · הַקּוֹץ
 
 叫这个名字的不止一个人；编号 6976 是他们共用的。
+
+Nature : personne · peuple

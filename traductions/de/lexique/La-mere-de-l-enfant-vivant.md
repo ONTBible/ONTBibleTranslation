@@ -14,7 +14,7 @@ Der König lässt ein Schwert bringen: „*Schneidet das lebende Kind entzwei*�
 
 Erst da erkennt man sie. „*Ihr Innerstes brannte für ihren Sohn*“ (*1. Könige* 3:26). Sie sagt: „*Ich bitte dich, mein Herr, gebt ihr das lebende Kind, tötet es nicht!*“ ==Lieber will sie es verlieren als sehen, wie es getötet wird.==
 
-Der König entscheidet mit ihren eigenen Worten: „*Gebt ihr das lebende Kind, tötet es nicht. Sie ist seine Mutter*“ (*1. Könige* 3:27). Ganz [[Yisraʾel|Yisřāʾél]] hört von diesem **mishpāt**, dieser Entscheidung, die die Dinge wieder an ihren Platz bringt. Wie es mit ihr und dem Kleinen weiterging, weiß man nicht.
+Der König entscheidet mit ihren eigenen Worten: „*Gebt ihr das lebende Kind, tötet es nicht. Sie ist seine Mutter*“ (*1. Könige* 3:27). Ganz [[Yisraʾel|YisřāʾÉl]] hört von diesem **mishpāt**, dieser Entscheidung, die die Dinge wieder an ihren Platz bringt. Wie es mit ihr und dem Kleinen weiterging, weiß man nicht.
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Der König entscheidet mit ihren eigenen Worten: „*Gebt ihr das lebende Kind, 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

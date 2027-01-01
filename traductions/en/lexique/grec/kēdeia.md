@@ -8,7 +8,7 @@
 
 Someone dies, and the family takes care of the body. This care given to the dead, and the funeral, is the (*kēdeia* / κηδεία). The same noun is also said of mourning. It has another use, a more surprising one: ==the bond that a marriage creates between two families==.
 
-[[ʾadam|ʾĀdām]] is dead. [[Mikhaʾel|Mīkhāʾél]] prays to **ʾĔlohīm** “*about the* kēdeia *of the remains*” (*Apocalypse of Moses*, chapter 38). Then **ʾĔlohīm** orders all the **malʾākhīm** to gather, each in his rank. Some have censers, others trumpets, and they go to get the body.
+[[ʾadam|ʾĀdām]] is dead. [[Mikhaʾel|MīkhāʾÉl]] prays to **ʾĔlohīm** “*about the* kēdeia *of the remains*” (*Apocalypse of Moses*, chapter 38). Then **ʾĔlohīm** orders all the **malʾākhīm** to gather, each in his rank. Some have censers, others trumpets, and they go to get the body.
 
 ## How we know this
 

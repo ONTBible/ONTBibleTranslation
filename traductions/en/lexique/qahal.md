@@ -31,7 +31,7 @@ Sometimes no one has called. At the very foot of [[Sinai|Sīnay]], the people co
 
 ## Not always for good
 
-The word is wider than worship. It can be a crowd on the move: “*now this ==qāhāl== is going to graze away everything around us, as the ox grazes the grass of the field*”, says [[Moʾav|Mōʾāv]] on seeing [[Yisraʾel|Yisřāʾél]] arrive (Numbers 22:4). It can be the “*==qāhāl== of evildoers*” (Psalms 26:5), and even that of the **řəfāʾīm**, the dead (Proverbs 21:16).
+The word is wider than worship. It can be a crowd on the move: “*now this ==qāhāl== is going to graze away everything around us, as the ox grazes the grass of the field*”, says [[Moʾav|Mōʾāv]] on seeing [[Yisraʾel|YisřāʾÉl]] arrive (Numbers 22:4). It can be the “*==qāhāl== of evildoers*” (Psalms 26:5), and even that of the **řəfāʾīm**, the dead (Proverbs 21:16).
 
 ==What a gathering is worth depends on whose it is.== Hence the expression *qəhal YHWH*, the ==qāhāl== of **YHWH** (Numbers 16:3).
 

@@ -19,7 +19,7 @@ On ne le voit jamais agir. Il est nommé trois fois, toujours pour dire de qui [
 
 ## Le grand-père de deux tribus
 
-Pōtī-Fèřaʿ devient ainsi le beau-père de [[Yosef-fils-de-Yaʿaqov|Yōséf]], un Hébreu qui était encore en prison peu avant. Ses petits-fils, [[Menashsheh-fils-de-Yosef|Mənashshèh]] et [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], donneront leur nom à deux tribus de [[Yisraʾel|Yisřāʾél]] (*Genèse* 46:20).
+Pōtī-Fèřaʿ devient ainsi le beau-père de [[Yosef-fils-de-Yaʿaqov|Yōséf]], un Hébreu qui était encore en prison peu avant. Ses petits-fils, [[Menashsheh-fils-de-Yosef|Mənashshèh]] et [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], donneront leur nom à deux tribus de [[Yisraʾel|YisřāʾÉl]] (*Genèse* 46:20).
 
 Plus tard, la faim oblige les gens de [[Mitsrayim|Mitsřayim]] à vendre leurs champs à [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]. Les **kohănīm** du pays, eux, gardent les leurs, car [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] les nourrit (*Genèse* 47:22). Le texte ne dit pas si Pōtī-Fèřaʿ vivait encore.
 
@@ -36,3 +36,5 @@ Sa fille : [[ʾAsenat|ʾĀsənath]].
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

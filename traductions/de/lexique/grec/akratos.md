@@ -11,7 +11,7 @@
 
 Bei Tisch verdünnten die Griechen ihren Wein mit Wasser. Wein, der (*akratos* / ἄκρατος) ist, hat man nicht verdünnt: *a-*, „ohne“, und das Verb „mischen“. Er steigt schnell zu Kopf.
 
-Die *Offenbarung* spricht vom Wein des Zorns von **ʾĔlohīm**, „*gemischt,* akratos, *im Becher*“ (*Offenbarung* 14:10). ==„Ungemischt gemischt“: Die beiden griechischen Wörter stoßen gegeneinander.== Meist versteht man es so: Dieser Wein ist zubereitet und eingeschenkt, aber kein Wasser mildert ihn. Das Bild ist alt. [[Yirmeyahu|Yiřməyāhū]] soll aus der Hand von **YHWH** einen Becher mit Wein nehmen, dem Wein der Wut, und die **gōyim** daraus trinken lassen (*Jeremia* 25:15). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort schon dieses Wort: „*den Wein,* akratos“.
+Die *Offenbarung* spricht vom Wein des Zorns von **ʾĔlohīm**, „*gemischt,* akratos, *im Becher*“ (*Offenbarung* 14:10). ==„Ungemischt gemischt“: Die beiden griechischen Wörter stoßen gegeneinander.== Meist versteht man es so: Dieser Wein ist zubereitet und eingeschenkt, aber kein Wasser mildert ihn. Das Bild ist alt. [[Yirmeyahu|YiřməYāhū]] soll aus der Hand von **YHWH** einen Becher mit Wein nehmen, dem Wein der Wut, und die **gōyim** daraus trinken lassen (*Jeremia* 25:15). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort schon dieses Wort: „*den Wein,* akratos“.
 
 ## Woher wir das wissen
 

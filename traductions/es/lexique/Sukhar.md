@@ -37,3 +37,5 @@ La que saca agua: [[La-Samaritaine|la mujer del pozo]]. La gran ciudad vecina: [
 G4965 · Συχάρ
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

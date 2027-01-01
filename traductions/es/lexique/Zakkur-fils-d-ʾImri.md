@@ -27,9 +27,9 @@ Otras siete personas lo llevan.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř de la familia de Bigway]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī que sella el compromiso]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, hijo de ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, padre de Shammūaʿ]]
 
 ## Cómo lo sabemos
@@ -44,3 +44,5 @@ Otras siete personas lo llevan.
 — · זַכּוּר
 
 Varias personas llevan este nombre; el número 2139 es el de todas ellas.
+
+Nature : personne

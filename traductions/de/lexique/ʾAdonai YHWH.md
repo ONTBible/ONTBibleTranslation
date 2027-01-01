@@ -37,7 +37,7 @@ Zum ersten Mal hören wir die beiden Wörter in der Nacht eines Versprechens. [[
 
 *ʾĂdonāy* kommt vom Wort des Knechtes: *ʾādōn*, der Herr. Seinen Herrn darf man fragen: Was wirst du mir geben? [[ʾAvram|ʾAvřām]] hakt nach, und er bleibt.
 
-## Die Stimme von Yəḥèzqéʾl
+## Die Stimme von YəḥèzqÉʾl
 
 Mehr als zwei Drittel der Stellen stehen in einem einzigen Buch: 217-mal in *Ezechiel*. Meistens beginnt der **nāvīʾ** so: *koh ʾāmař **ʾĂdonāy** **YHWH***, „so spricht **ʾĂdonāy** **YHWH**“. Diese Worte kehren dort 122-mal wieder.
 

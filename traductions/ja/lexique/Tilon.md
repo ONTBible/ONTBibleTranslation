@@ -31,3 +31,5 @@ Tīlōn（ティーロ゚ーン）は、[[Yehudah|Yəhūdāh]]（イェ˘フー�
 ## Source
 
 8436 · תִּילוֹן
+
+Nature : personne

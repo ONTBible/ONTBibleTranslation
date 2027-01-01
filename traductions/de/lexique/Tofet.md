@@ -24,9 +24,9 @@ Und gleich danach lässt er **YHWH** sprechen: „*was ich nicht befohlen hatte 
 
 ### Was die Könige und der nāvīʾ daraus machen
 
-[[Yoʾshiyyāhū]] ==macht den Tofèth unrein==, damit dort niemand mehr seinen Sohn oder seine Tochter für [[Molèkh]] durch das Feuer gehen lässt (*2. Könige* 23:10). Er zerstört ihn nicht: Er macht ihn unbrauchbar für das, was man dort tat.
+[[YoʾshiYYāhū]] ==macht den Tofèth unrein==, damit dort niemand mehr seinen Sohn oder seine Tochter für [[Molèkh]] durch das Feuer gehen lässt (*2. Könige* 23:10). Er zerstört ihn nicht: Er macht ihn unbrauchbar für das, was man dort tat.
 
-[[Yirmeyahu|Yiřməyāhū]] macht aus dem Namen ==ein Maß für das, was die Stadt erwartet==. Die Toten werden dort so zahlreich sein, dass man dort begräbt, weil anderswo kein Platz mehr ist (*Jeremia* 7:32). Dann wird diese Stadt ==wie der Tofèth== gemacht, und ihre Häuser werden unrein sein „*wie der Ort des Tofèth*“ (*Jeremia* 19:12-13). Von dort kommt er zurück, um im Hof des Bayith zu sprechen (*Jeremia* 19:14).
+[[Yirmeyahu|YiřməYāhū]] macht aus dem Namen ==ein Maß für das, was die Stadt erwartet==. Die Toten werden dort so zahlreich sein, dass man dort begräbt, weil anderswo kein Platz mehr ist (*Jeremia* 7:32). Dann wird diese Stadt ==wie der Tofèth== gemacht, und ihre Häuser werden unrein sein „*wie der Ort des Tofèth*“ (*Jeremia* 19:12-13). Von dort kommt er zurück, um im Hof des Bayith zu sprechen (*Jeremia* 19:14).
 
 *Jesaja* 30:33 verwendet eine ähnliche Form, *toftèh* — ==eine im Voraus bereitete Feuerstelle, tief und breit==, die die **nəshāmāh** von **YHWH** ==wie ein Strom von Schwefel== anzündet. Die Wörterbücher zählen sie als ein anderes Wort oder als dasselbe, falsch abgeschrieben.
 
@@ -34,7 +34,7 @@ Und gleich danach lässt er **YHWH** sprechen: „*was ich nicht befohlen hatte 
 
 Das Tal, in dem er liegt: [[Hinnom]]. Der Gott, für den man dort die Kinder durch das Feuer gehen ließ: [[Molèkh]], und [[Baʿal]], den *Jeremia* 19:5 ebenfalls nennt.
 
-Der König, der ihn unrein machte: [[Yoʾshiyyāhū]]. Der **nāvīʾ**, der daraus einen Urteilsspruch machte: [[Yirmeyahu|Yiřməyāhū]].
+Der König, der ihn unrein machte: [[YoʾshiYYāhū]]. Der **nāvīʾ**, der daraus einen Urteilsspruch machte: [[Yirmeyahu|YiřməYāhū]].
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Der König, der ihn unrein machte: [[Yoʾshiyyāhū]]. Der **nāvīʾ**, der dar
 ## Source
 
 8612 · תֹּפֶת
+
+Nature : lieu

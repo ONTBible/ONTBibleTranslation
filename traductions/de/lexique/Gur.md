@@ -43,3 +43,5 @@ Das Buch ist uns nur auf Slawisch überliefert. Man kennt den Namen nicht, den d
 — · *(in keinem hebräischen Text belegt)*
 
 Der Name ist uns nur auf Kirchenslawisch überliefert, über einen verlorenen griechischen Text. Keine hebräische Form ist belegt, und keine Nummer kann ihm zugewiesen werden.
+
+Nature : lieu

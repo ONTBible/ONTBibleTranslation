@@ -27,7 +27,7 @@ Ese es el sentido que vuelve en *Judas*: los **malʾākhīm** «*que no guardaro
 
 ### Una palabra griega, varias palabras hebreas
 
-En plural, las *arkhai* van en pareja con las *exousiai*: «*sean* arkhai, *sean* exousiai», *Colosenses* 1:16; «*contra las* arkhai, *contra las* exousiai», *Efesios* 6:12. El griego oye ahí también a su vecino *arkhōn*, el jefe: es la palabra que la Septuaginta pone para **sař**, setenta y nueve veces de cada cien. En *Daniel* 10:13, [[Mikhaʾel|Mīkhāʾél]], «*uno de los primeros* **sāřīm**», es ahí un *arkhōn*.
+En plural, las *arkhai* van en pareja con las *exousiai*: «*sean* arkhai, *sean* exousiai», *Colosenses* 1:16; «*contra las* arkhai, *contra las* exousiai», *Efesios* 6:12. El griego oye ahí también a su vecino *arkhōn*, el jefe: es la palabra que la Septuaginta pone para **sař**, setenta y nueve veces de cada cien. En *Daniel* 10:13, [[Mikhaʾel|MīkhāʾÉl]], «*uno de los primeros* **sāřīm**», es ahí un *arkhōn*.
 
 Ahí se mide lo que el griego gana y lo que pierde. Reúne en una sola familia — *arkhē*, *arkhō*, *arkhōn* — lo que el hebreo reparte entre *řoʾsh*, *řéʾshīth*, *təḥillāh*, *qèdèm*, *mèmshālāh* y **sař**. El comienzo y el mando se tocan en ella hasta tal punto que ya no se sabe cuál de los dos se oye. El hebreo los guarda en palabras distintas, y ==es el lector el que ata el lazo==: la cabeza, la primera parte, el jefe.
 

@@ -1,4 +1,4 @@
-# Yōʾāv, Sohn von Səřāyāh
+# Yōʾāv, Sohn von SəřāYāh
 
 ## Aussprache
 
@@ -13,20 +13,20 @@
 
 ## Das Tal der Handwerker
 
-Dieser Yōʾāv ist nicht [[Yoʾav|der Befehlshaber]] von [[Dawid|Dāwid]]. Er ist älter. Sein Vater ist [[Serayah-fils-de-Qenaz|Səřāyāh]], aus der Familie von [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+Dieser Yōʾāv ist nicht [[Yoʾav|der Befehlshaber]] von [[Dawid|Dāwid]]. Er ist älter. Sein Vater ist [[Serayah-fils-de-Qenaz|SəřāYāh]], aus der Familie von [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 Er wird „*Vater von [[Ge-Ḥarashim|Gé Ḥăřāshīm]]*“ genannt, dem Tal der Handwerker, und der Text erklärt diesen Namen sofort: „*denn sie waren Handwerker*“ (*1. Chronik* 4:14). Das Wort bezeichnet die, die Holz, Stein oder Metall bearbeiten. Ein Tal desselben Namens wird nach der Rückkehr aus [[Bavel|Bāvèl]] noch einmal genannt, bei [[Lod]] und [[ʾOno|ʾŌnō]] (*Nehemia* 11:35).
 
 ## Siehe auch
 
-Das Haus: [[Serayah-fils-de-Qenaz|Səřāyāh]], der Vater.
+Das Haus: [[Serayah-fils-de-Qenaz|SəřāYāh]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv aus der Familie von Paḥath Mōʾāv]]
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, Vorfahr von ʿOvadyāh]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, Vorfahr von ʿOvadYāh]]
 - [[Yoʾav|Yōʾāv, Sohn von Tsəřūyāh]]
 
 ## Woher wir das wissen
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · יוֹאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3097 gehört ihnen allen.
+
+Nature : personne

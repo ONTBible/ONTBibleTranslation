@@ -24,7 +24,7 @@ Una familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] h
 Otras dos personas lo llevan.
 
 - [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum, antepasado de una familia del primer regreso]]
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · חָשֻׁם
 
 Varias personas llevan este nombre; el número 2828 es el de todas ellas.
+
+Nature : personne

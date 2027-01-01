@@ -13,7 +13,7 @@
 
 ## 在 Shəlomoh（舍罗摩°）的人当中
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，有十个家族归在“[[Shelomoh|Shəlomoh]]（舍罗摩°）*仆人的子孙*”这个标题下。Ḥattīl（海特提¯勒）家是第八个。它排在 [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh]]（舍法特雅¯°）家后面，那是地道的希伯来名字，很常见（*以斯拉记* 2:57；*尼希米记* 7:59）。Ḥattīl（海特提¯勒）这个名字却只在这两节里读得到。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，有十个家族归在“[[Shelomoh|Shəlomoh]]（舍罗摩°）*仆人的子孙*”这个标题下。Ḥattīl（海特提¯勒）家是第八个。它排在 [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh]]（舍法特雅¯°）家后面，那是地道的希伯来名字，很常见（*以斯拉记* 2:57；*尼希米记* 7:59）。Ḥattīl（海特提¯勒）这个名字却只在这两节里读得到。
 
 ## 我们从哪里知道
 
@@ -24,3 +24,5 @@
 ## Source
 
 2411 · חַטִּיל
+
+Nature : personne

@@ -34,3 +34,5 @@ No se sabe nada de lo que hizo. Su sucesor, [[Hadad-fils-de-Bedad|Hădad]], gan�
 ## Source
 
 2367 · חֻשָׁם
+
+Nature : personne

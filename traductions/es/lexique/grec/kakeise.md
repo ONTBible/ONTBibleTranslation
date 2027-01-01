@@ -10,7 +10,7 @@
 
 Dos palabras pequeñas se han soldado: *kai*, «y, también», y *ekeise*, «hacia allá». El resultado es (*kakeise* / κἀκεῖσε), «y allá», o «allá también». El signo puesto sobre la alfa muestra la soldadura.
 
-**ʾĔlohīm** pone a [[ʾadam|ʾĀdām]], muerto, en manos de [[Mikhaʾel|Mīkhāʾél]]. Le dice que lo lleve al Jardín, hasta el tercero de los **shāmayim**. «*Y déjalo* kakeise *hasta aquel día grande y temible*» (*Apocalipsis de Moisés*, capítulo 37).
+**ʾĔlohīm** pone a [[ʾadam|ʾĀdām]], muerto, en manos de [[Mikhaʾel|MīkhāʾÉl]]. Le dice que lo lleve al Jardín, hasta el tercero de los **shāmayim**. «*Y déjalo* kakeise *hasta aquel día grande y temible*» (*Apocalipsis de Moisés*, capítulo 37).
 
 *Ekeise* se dice primero del lugar adonde se va. Aquí es también ==el lugar donde uno se queda==.
 

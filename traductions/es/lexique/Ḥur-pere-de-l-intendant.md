@@ -14,7 +14,7 @@
 
 ## Conocido por su hijo
 
-[[Shelomoh|Shəlomoh]] reparte [[Yisraʾel|Yisřāʾél]] entre doce administradores. Cada uno debe alimentar la casa del **mèlèkh** durante un mes del año (*1 Reyes* 4:7).
+[[Shelomoh|Shəlomoh]] reparte [[Yisraʾel|YisřāʾÉl]] entre doce administradores. Cada uno debe alimentar la casa del **mèlèkh** durante un mes del año (*1 Reyes* 4:7).
 
 El primero de la lista se ocupa de la montaña de [[ʾEfrayim|ʾÈfřayim]]. El versículo lo llama solamente [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], «*hijo de Ḥūř*», sin dar otro nombre (*1 Reyes* 4:8). Así es como se conservó el nombre del padre. No se sabe nada más de este hombre.
 
@@ -28,7 +28,7 @@ Otras tres personas lo llevan.
 
 - [[Ḥur-de-Yehudah|Ḥūř de Yəhūdāh]]
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh de Midyān]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, padre de Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, padre de ŘəfāYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · חוּר
 
 Varias personas llevan este nombre; el número 1133 es el de todas ellas.
+
+Nature : personne

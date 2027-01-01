@@ -43,3 +43,5 @@ Hahyah（哈贺雅°）是 **gibbarayaʾ**（吉卜巴啦雅′）当中的一�
 Langue : araméen
 
 这个名字是阿拉米语。它见于 Qumrân 的残片，没有写元音（4Q203、4Q530）。希伯来文本的任何一卷书里都没有它：所以它没有编号。
+
+Nature : personne

@@ -54,7 +54,7 @@
 
 ## Formes
 
-kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz
 
 ## Source
 

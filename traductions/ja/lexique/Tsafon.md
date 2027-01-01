@@ -41,3 +41,5 @@
 ## Source
 
 6829 · צָפוֹן
+
+Nature : lieu

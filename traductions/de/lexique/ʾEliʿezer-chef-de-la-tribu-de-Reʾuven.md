@@ -14,7 +14,7 @@
 
 ## An der Spitze der Stämme
 
-Nach den Befehlshabern des Heeres gibt das Buch für jeden Stamm von [[Yisraʾel|Yisřāʾél]] ein Oberhaupt an. Die Liste beginnt mit [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], dem ältesten Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Dessen Oberhaupt ist ʾĔlīʿèzèř, Sohn von [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1. Chronik* 27:16). Dieser Stamm wohnt östlich des [[Yarden|Yařdén]]. Die Liste steht nahe bei einer Zählung des Volkes, die [[Yoʾav|Yōʾāv]] begonnen und nie beendet hat (*1. Chronik* 27:24).
+Nach den Befehlshabern des Heeres gibt das Buch für jeden Stamm von [[Yisraʾel|YisřāʾÉl]] ein Oberhaupt an. Die Liste beginnt mit [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], dem ältesten Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Dessen Oberhaupt ist ʾĔlīʿèzèř, Sohn von [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1. Chronik* 27:16). Dieser Stamm wohnt östlich des [[Yarden|Yařdén]]. Die Liste steht nahe bei einer Zählung des Volkes, die [[Yoʾav|Yōʾāv]] begonnen und nie beendet hat (*1. Chronik* 27:24).
 
 ## Siehe auch
 
@@ -46,3 +46,5 @@ Zehn weitere Personen tragen ihn.
 — · אֱלִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 461 gehört ihnen allen.
+
+Nature : personne

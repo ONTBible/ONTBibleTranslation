@@ -34,3 +34,5 @@ La etapa anterior: [[Mitulene|Mitulēnē]]. La etapa siguiente: [[Samos]].
 ## Source
 
 G5508 · Χίος
+
+Nature : lieu

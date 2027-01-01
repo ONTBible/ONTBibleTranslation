@@ -14,7 +14,7 @@
 
 ## Muerto con otros cuatro
 
-A Řèqèm se lo nombra el segundo de los cinco **məlākhīm**, los reyes, a los que [[Yisraʾel|Yisřāʾél]] mata en [[Midyan|Midyān]] (*Números* 31:8). El ejército no había partido solo. [[Pinḥas|Pīnəḥās]], el hijo del **kohén**, marchaba con él y llevaba las trompetas (*Números* 31:6).
+A Řèqèm se lo nombra el segundo de los cinco **məlākhīm**, los reyes, a los que [[Yisraʾel|YisřāʾÉl]] mata en [[Midyan|Midyān]] (*Números* 31:8). El ejército no había partido solo. [[Pinḥas|Pīnəḥās]], el hijo del **kohén**, marchaba con él y llevaba las trompetas (*Números* 31:6).
 
 Después de su muerte, queman sus ciudades y sus campamentos. El país donde vivían esos jefes pasa a la tribu de [[Reʾuven|Řəʾūvén]] (*Josué* 13:21).
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · רֶקֶם
 
 Varias personas llevan este nombre; el número 7552 es el de todas ellas.
+
+Nature : personne

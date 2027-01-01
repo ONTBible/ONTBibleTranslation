@@ -48,3 +48,5 @@ One other person bears it.
 — · בֻּקִּי
 
 Several people bear this name; the number 1231 belongs to all of them.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ## 百姓的一半
 
-[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）死在王宫的大火里。军队已经选了 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）。可是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）分成了两半：“*百姓的一半跟从 [[Ginat|Gīnath]]（吉¯纳思）的儿子 Tivnī（提弗尼¯），要立他作王*”（*列王纪上* 16:21）。
+[[Zimri-melekh-pendant-sept-jours|Zimřī]]（济姆哩¯）死在王宫的大火里。军队已经选了 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）。可是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）分成了两半：“*百姓的一半跟从 [[Ginat|Gīnath]]（吉¯纳思）的儿子 Tivnī（提弗尼¯），要立他作王*”（*列王纪上* 16:21）。
 
 最后，[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）这一派占了上风。“*Tivnī（提弗尼¯）死了，[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]（俄姆哩¯）就作了王*”（*列王纪上* 16:22）。他是怎么死的，文本没有说。文本也没有把他算在 **məlākhīm**（默拉¯辉¯姆）里。
 
@@ -29,3 +29,5 @@
 ## Source
 
 8402 · תִּבְנִי
+
+Nature : personne

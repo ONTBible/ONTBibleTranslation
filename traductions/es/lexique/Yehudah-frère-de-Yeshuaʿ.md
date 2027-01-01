@@ -26,7 +26,7 @@ El griego dice *adelfos*, hermano. Las tradiciones no se ponen de acuerdo sobre 
 
 Una de las *ʾIggəřōth*, la *ʾIggèřèth Yəhūdāh*, se abre así: «*Yəhūdāh, servidor de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] …, hermano de* [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]» (*Judas* 1). No se llama hermano de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sino ==su *doulos*==, su servidor; y se sitúa por el otro hermano, el que está al frente de [[Yerushalayim|Yəřūshālayim]]. Tampoco se llama **shālīaḥ**. Remite a sus lectores a las palabras «*dichas de antemano por los* **shəlīḥīm** *de nuestro señor*» (*Judas* 17), como a otros distintos de él.
 
-La carta es corta, veinticinco versículos, y toma de lo que la mirada común no atraviesa. Habla de los **malʾākhīm** «*que no guardaron su dominio, sino que dejaron su propia morada*» (*Judas* 6). Muestra a [[Mīkhāʾél]] disputándole al acusador — el griego dice *diabolos* — el cuerpo de [[Mosheh|Moshèh]], sin atreverse a pronunciar él mismo el juicio: «*que el señor te reprenda*» (*Judas* 9). Son las palabras de *Zacarías* 3:2, donde **ha-sātān** está de pie ante el **malʾākh** de **YHWH** para acusar: *yigʿař YHWH bəkhā*, «*que* **YHWH** *te reprenda*». Y ==cita por su nombre== a [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], a quien cuenta como lo hace *Bə-řéʾshīth* 5 — «*el séptimo desde* **ʾĀdām**» (*Judas* 14). El pasaje citado se lee en el libro de *Ḥănōkh* (*1 Enoc* 1:9).
+La carta es corta, veinticinco versículos, y toma de lo que la mirada común no atraviesa. Habla de los **malʾākhīm** «*que no guardaron su dominio, sino que dejaron su propia morada*» (*Judas* 6). Muestra a [[MīkhāʾÉl]] disputándole al acusador — el griego dice *diabolos* — el cuerpo de [[Mosheh|Moshèh]], sin atreverse a pronunciar él mismo el juicio: «*que el señor te reprenda*» (*Judas* 9). Son las palabras de *Zacarías* 3:2, donde **ha-sātān** está de pie ante el **malʾākh** de **YHWH** para acusar: *yigʿař YHWH bəkhā*, «*que* **YHWH** *te reprenda*». Y ==cita por su nombre== a [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], a quien cuenta como lo hace *Bə-řéʾshīth* 5 — «*el séptimo desde* **ʾĀdām**» (*Judas* 14). El pasaje citado se lee en el libro de *Ḥănōkh* (*1 Enoc* 1:9).
 
 ## ¿Un solo hombre, o dos?
 
@@ -54,7 +54,7 @@ La carta que lleva este nombre se abre con esta palabra, *Ioudas* (*Judas* 1:1).
 
 Su casa: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], su hermano; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], el hermano por quien se nombra; [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Natsrat|Nātsəřath]], el pueblo.
 
-Lo que su carta hace ver: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], a quien cita; [[Mīkhāʾél]]; los **malʾākhīm** que dejaron su morada.
+Lo que su carta hace ver: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], a quien cita; [[MīkhāʾÉl]]; los **malʾākhīm** que dejaron su morada.
 
 ## El mismo nombre
 
@@ -77,7 +77,7 @@ Otras once personas lo llevan.
 - ==El texto griego== de la *Bəřīth Ḥădāshāh*, leído en [la edición de la SBL](https://sblgnt.com/), 2010, y en el texto bizantino de Robinson y Pierpont. Se lo nombra allí entre los hermanos en *Marcos* 6:3 y en *Mateo* 13:55; la carta se lee en *Judas* 1 a 25.
 - [Eusebio de Cesarea, *Historia eclesiástica*, libro III](https://www.newadvent.org/fathers/250103.htm), capítulos 19 y 20, donde cita a Hegesipo.
 - [R. H. Charles, *The Book of Enoch*](http://www.pseudepigrapha.com/pseudepigrapha/enoch.htm), 1917, capítulo 1, versículo 9, para el pasaje que la carta cita.
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Zacarías* 3:2, para las palabras que Mīkhāʾél retoma.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Zacarías* 3:2, para las palabras que MīkhāʾÉl retoma.
 
 ## Source
 
@@ -85,3 +85,5 @@ Otras once personas lo llevan.
 G2455 · Ἰούδας
 
 Este hombre no aparece en ningún versículo hebreo; solo nos llega por el griego, Ἰούδας.
+
+Nature : personne

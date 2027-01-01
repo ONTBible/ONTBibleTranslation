@@ -1,4 +1,4 @@
-# Mattithyāh, Sohn von Shimʿī
+# MattithYāh, Sohn von Shimʿī
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). Ein hebräischer Name auf griechische Art: „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*MattithYāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). Ein hebräischer Name auf griechische Art: „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Eine Familie, die das Wort „Gabe“ mag
 
-Fünf Männer dieser Liste haben einen Namen, der von einer empfangenen Gabe spricht: zwei [[Mattat-pere-de-ʿEli|Mattāth]], zwei Mattithyāh und [[Mattattah-fils-de-Natan|Mattattāh]] (*Lukas* 3:24-31).
+Fünf Männer dieser Liste haben einen Namen, der von einer empfangenen Gabe spricht: zwei [[Mattat-pere-de-ʿEli|Mattāth]], zwei MattithYāh und [[Mattattah-fils-de-Natan|Mattattāh]] (*Lukas* 3:24-31).
 
 Dieser hier ist der Sohn von [[Shimʿi-fils-de-Iosekh|Shimʿī]] und der Vater von [[Maat|Maath]]. Über sein Leben weiß man nichts.
 
@@ -36,11 +36,11 @@ Der Sohn: [[Maat|Maath]].
 
 Fünf weitere Personen tragen ihn.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh aus der Familie von Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, durch das Los gewählt]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, steht rechts von ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, Sohn von Shallūm]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, Sohn von ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh aus der Familie von Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, durch das Los gewählt]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, steht rechts von ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, Sohn von Shallūm]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, Sohn von ʿĀmōs]]
 
 ## Woher wir das wissen
 
@@ -54,3 +54,5 @@ Fünf weitere Personen tragen ihn.
 G3161 · Ματταθίας
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

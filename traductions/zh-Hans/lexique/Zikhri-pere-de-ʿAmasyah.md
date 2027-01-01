@@ -1,4 +1,4 @@
-# Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲
+# Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲
 
 ## 读音
 
@@ -13,19 +13,19 @@
 
 ## 唯一写出名字的父亲
 
-*历代志* 列出 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）的五个军队首领。其中四个，没有说是谁的儿子。第三个例外：[[ʿAmasyah|ʿĂmasyāh]]（亚˘玛斯雅¯°），“*Zikhřī（济赫哩¯）的儿子*”（*历代志下* 17:16）。
+*历代志* 列出 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）的五个军队首领。其中四个，没有说是谁的儿子。第三个例外：[[ʿAmasyah|ʿĂmasYāh]]（亚˘玛斯雅¯°），“*Zikhřī（济赫哩¯）的儿子*”（*历代志下* 17:16）。
 
 我们知道 Zikhřī（济赫哩¯），只靠这一行。大约过了一代，又有一个军队首领，父亲也叫 [[Zikhri-pere-d-ʾElishafat|Zikhřī]]（济赫哩¯；*历代志下* 23:1）。文本没有把两个人连起来。
 
 ## 另见
 
-儿子：[[ʿAmasyah|ʿĂmasyāh]]（亚˘玛斯雅¯°）。
+儿子：[[ʿAmasyah|ʿĂmasYāh]]（亚˘玛斯雅¯°）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（济赫哩¯），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（济赫哩¯），Shimʿī（席姆依¯）的儿子]]
@@ -35,7 +35,7 @@
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

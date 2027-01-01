@@ -12,7 +12,7 @@
 
 ## El primero en dar
 
-Unos hombres llegan de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] con plata y oro. **YHWH** dice a [[Zekharyah-le-naviʾ|Zəkhařyāh]] que los reciba de Ḥèlday, de [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] y de [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]], ese mismo día (*Zacarías* 6:10). Con ese metal hará coronas y las pondrá sobre la cabeza de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], el **kohén gādōl**, el primero de los que sirven en el templo.
+Unos hombres llegan de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] con plata y oro. **YHWH** dice a [[Zekharyah-le-naviʾ|ZəkhařYāh]] que los reciba de Ḥèlday, de [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]] y de [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh]], ese mismo día (*Zacarías* 6:10). Con ese metal hará coronas y las pondrá sobre la cabeza de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], el **kohén gādōl**, el primero de los que sirven en el templo.
 
 Cuatro versículos más adelante vuelve la lista de los donantes. En lugar de Ḥèlday se lee *Ḥélèm* (*Zacarías* 6:14). Es probablemente el mismo hombre, escrito de otra forma.
 
@@ -25,3 +25,5 @@ Cuatro versículos más adelante vuelve la lista de los donantes. En lugar de �
 ## Source
 
 2469 · חֶלְדַּי
+
+Nature : personne

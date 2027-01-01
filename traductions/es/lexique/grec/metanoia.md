@@ -20,7 +20,7 @@ Se piensa entonces en la **təshūvāh**, la vuelta hacia **ʾĔlohīm**, que es
 
 ### Llevado, y recibido
 
-No siempre se llega a ella solo. «*La bondad* de **ʾĔlohīm** *te lleva a la* metanoia» (*Romanos* 2:4). En otro lugar, le es dada a [[Yisraʾel|Yisřāʾél]] (*Hechos de los Apóstoles* 5:31).
+No siempre se llega a ella solo. «*La bondad* de **ʾĔlohīm** *te lleva a la* metanoia» (*Romanos* 2:4). En otro lugar, le es dada a [[Yisraʾel|YisřāʾÉl]] (*Hechos de los Apóstoles* 5:31).
 
 ## Cómo lo sabemos
 

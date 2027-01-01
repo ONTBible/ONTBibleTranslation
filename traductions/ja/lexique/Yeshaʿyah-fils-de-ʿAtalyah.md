@@ -1,4 +1,4 @@
-# Yəshaʿyāh（イェ˘シャʿァヤー）、ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）の息子
+# YəshaʿYāh（イェ˘シャʿァヤー）、ʿĂthalYāh（ʿア˘サ゚ㇽ゚ヤー）の息子
 
 ## 発音
 
@@ -11,25 +11,25 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yəshaʿyāh* / יְשַׁעְיָה)（イェ˘シャʿァヤー）。この名は「Yāhの救い出し」という意味です。Yāhは**YHWH**の短い形です。
+(*YəshaʿYāh* / יְשַׁעְיָה)（イェ˘シャʿァヤー）。この名は「Yāhの救い出し」という意味です。Yāhは**YHWH**の短い形です。
 
 ## ʿÉlām（ʿエーラ゚ーㇺ）の七十人
 
-[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）の息子Yəshaʿyāh（イェ˘シャʿァヤー）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を離れる[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の家の人々を率います。七十人です（*エズラ記* 8:7）。ずっと前の最初の帰還では、この家の1,254人が出発していました。
+[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]]（ʿア˘サ゚ㇽ゚ヤー）の息子Yəshaʿyāh（イェ˘シャʿァヤー）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を離れる[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の家の人々を率います。七十人です（*エズラ記* 8:7）。ずっと前の最初の帰還では、この家の1,254人が出発していました。
 
-聖書の書の一つに名を残す**nāvīʾ**（ナーヴィーʾ）は、[[Yeshaʿyahu|Yəshaʿyāhū]]（イェ˘シャʿァヤーフー）といいます。同じ名の、もっと長い形です。もう一人の[[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]（イェ˘シャʿァヤー）が、途中から旅に加わります。
+聖書の書の一つに名を残す**nāvīʾ**（ナーヴィーʾ）は、[[Yeshaʿyahu|YəshaʿYāhū]]（イェ˘シャʿァヤーフー）といいます。同じ名の、もっと長い形です。もう一人の[[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]]（イェ˘シャʿァヤー）が、途中から旅に加わります。
 
 ## あわせて読む
 
-家：父[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）。
+家：父[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]]（ʿア˘サ゚ㇽ゚ヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh（イェ˘シャʿァヤー）、Məřāřī（メ˘ラーリー）の一族の人]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh（イェ˘シャʿァヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh（イェ˘シャʿァヤー）、ʾĪthīʾél（イース゚ィーエーㇽ゚）の父]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh（イェ˘シャʿァヤー）、Məřāřī（メ˘ラーリー）の一族の人]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh（イェ˘シャʿァヤー）、ḤănanYāh（ʿハ˘ナンヤー）の息子]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh（イェ˘シャʿァヤー）、ʾĪthīʾÉl（イース゚ィーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · יְשַׁעְיָה
 
 この名を持つ人は何人もいます。3470番は、その全員に共通の番号です。
+
+Nature : personne

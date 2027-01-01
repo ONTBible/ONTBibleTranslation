@@ -23,7 +23,7 @@ In der Wüste bilden seine Nachkommen eine Sippe des Stammes [[Yehudah|Yəhūdā
 
 Das Buch *Rut* endet mit einer Liste von zehn Namen, vom Vater zum Sohn. Sie beginnt bei [[Perets-fils-de-Yehudah|Pèřèts]] und endet bei [[Dawid|Dāwid]]. Ḥètsřōn ist der zweite: „[[Perets-fils-de-Yehudah|Pèřèts]] *zeugte Ḥètsřōn, und Ḥètsřōn zeugte [[Ram-fils-de-Ḥetsron|Řām]]*“ (*Rut* 4:18-19).
 
-Die Linie geht also über [[Ram-fils-de-Ḥetsron|Řām]]. Dabei ist er nicht der Erstgeborene. *1. Chronik* 2:9 gibt Ḥètsřōn drei Söhne: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], dann [[Ram-fils-de-Ḥetsron|Řām]], dann [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Dieser letzte ist wohl der, den das Kapitel weiter unten [[Kalev-fils-de-Ḥetsron|Kālév]] nennt, „*Sohn von Ḥètsřōn*“ (*1. Chronik* 2:18).
+Die Linie geht also über [[Ram-fils-de-Ḥetsron|Řām]]. Dabei ist er nicht der Erstgeborene. *1. Chronik* 2:9 gibt Ḥètsřōn drei Söhne: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], dann [[Ram-fils-de-Ḥetsron|Řām]], dann [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Dieser letzte ist wohl der, den das Kapitel weiter unten [[Kalev-fils-de-Ḥetsron|Kālév]] nennt, „*Sohn von Ḥètsřōn*“ (*1. Chronik* 2:18).
 
 *Matthäus* 1:3 und *Lukas* 3:33 nehmen seinen Namen unter den Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf.
 
@@ -35,11 +35,11 @@ Sie bringt [[Seguv-fils-de-Ḥetsron|Səgūv]] zur Welt. ==Der Sohn von [[Seguv-
 
 ## Ein Sohn, der nach seinem Tod geboren wird
 
-Der Vers über seinen Tod ist schwer zu lesen. Er sagt ungefähr: „*Nach dem Tod von Ḥètsřōn in Kālév [[ʾEfratah|ʾÈfřāthāh]] gebar ihm die **ʾishshāh** von Ḥètsřōn, [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]], [[ʾAshḥur|ʾAshḥūř]], den Vater von [[Teqoaʿ|Təqōaʿ]]*“ (*1. Chronik* 2:24).
+Der Vers über seinen Tod ist schwer zu lesen. Er sagt ungefähr: „*Nach dem Tod von Ḥètsřōn in Kālév [[ʾEfratah|ʾÈfřāthāh]] gebar ihm die **ʾishshāh** von Ḥètsřōn, [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]], [[ʾAshḥur|ʾAshḥūř]], den Vater von [[Teqoaʿ|Təqōaʿ]]*“ (*1. Chronik* 2:24).
 
 Das Kind wäre also geboren, als sein Vater schon nicht mehr da war. [[Teqoaʿ|Təqōaʿ]] ist eine Stadt in [[Yehudah|Yəhūdāh]]. Im Hebräischen sagt man gern von einem Mann, er sei der „Vater“ einer Stadt, wenn seine Nachkommen sie bewohnen.
 
-*1. Chronik* 2 folgt dann den Kindern von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], seinem Erstgeborenen. Fast die ganze Liste des Stammes stammt in diesem Kapitel von Ḥètsřōn ab.
+*1. Chronik* 2 folgt dann den Kindern von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], seinem Erstgeborenen. Fast die ganze Liste des Stammes stammt in diesem Kapitel von Ḥètsřōn ab.
 
 ## Auf Griechisch
 
@@ -55,9 +55,9 @@ Das Haus: [[Perets-fils-de-Yehudah|Pèřèts]], der Vater.
 
 Der Bruder: [[Ḥamul|Ḥāmūl]].
 
-Die Frauen: [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]] und die Tochter von [[Makhir-fils-de-Menashsheh|Mākhīř]].
+Die Frauen: [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]] und die Tochter von [[Makhir-fils-de-Menashsheh|Mākhīř]].
 
-Die Kinder: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] und [[ʾAshḥur|ʾAshḥūř]].
+Die Kinder: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] und [[ʾAshḥur|ʾAshḥūř]].
 
 ## Derselbe Name
 
@@ -79,3 +79,5 @@ Eine weitere Person trägt ihn.
 G2074 · Ἑσρώμ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2696 gehört ihnen allen.
+
+Nature : personne

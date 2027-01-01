@@ -26,3 +26,5 @@ Kleopas responde: «*¿Eres tú el único, de paso por [[Yerushalayim|Yəřūsh�
 G2810 · Κλεοπᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλεόπας.
+
+Nature : personne

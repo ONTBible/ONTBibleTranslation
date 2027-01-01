@@ -35,3 +35,5 @@ Noʿāh（ノʿアー）は、荒れ野で息子のないまま死んだ[[Tselof
 ## Source
 
 5270 · נֹעָה
+
+Nature : personne

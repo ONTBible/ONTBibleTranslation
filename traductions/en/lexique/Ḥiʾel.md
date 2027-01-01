@@ -1,4 +1,4 @@
-# Ḥīʾél
+# ḤīʾÉl
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Ḥīʾél* / חִיאֵל). The name means “**ʾÉl** lives”. **ʾÉl** is a name of God.
+(*ḤīʾÉl* / חִיאֵל). The name means “**ʾÉl** lives”. **ʾÉl** is a name of God.
 
 ## The man who rebuilds Yəřīḥoh
 
-Ḥīʾél is from [[Bet-ʾEl|Béth ʾÉl]]. In the time of [[ʾAḥʾav|ʾAḥʾāv]], he rebuilds [[Yeriḥo|Yəřīḥoh]]. Centuries earlier, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had taken and burned this city. He had then warned the one who would rebuild it: “*At the price of his firstborn he will lay its foundations, at the price of his youngest he will set up its gates*” (*Joshua* 6:26).
+ḤīʾÉl is from [[Bet-ʾEl|Béth ʾÉl]]. In the time of [[ʾAḥʾav|ʾAḥʾāv]], he rebuilds [[Yeriḥo|Yəřīḥoh]]. Centuries earlier, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had taken and burned this city. He had then warned the one who would rebuild it: “*At the price of his firstborn he will lay its foundations, at the price of his youngest he will set up its gates*” (*Joshua* 6:26).
 
-That is what happens. Ḥīʾél loses [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] at the beginning of the works, and [[Seguv-fils-de-Ḥiʾel|Səgūv]] at the end (*1 Kings* 16:34). The text does not say whether he knew what [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had said.
+That is what happens. ḤīʾÉl loses [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] at the beginning of the works, and [[Seguv-fils-de-Ḥiʾel|Səgūv]] at the end (*1 Kings* 16:34). The text does not say whether he knew what [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had said.
 
 ## See also
 
@@ -29,3 +29,5 @@ Children: [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] and [[Seguv-fils-de-Ḥiʾe
 ## Source
 
 2419 · חִיאֵל
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 Deux maisons se touchent, et un seul mur les sépare. Il appartient aux deux côtés à la fois. C'est le (*mesotoikhon* / μεσότοιχον) : *mesos*, « au milieu », et *toikhos*, « le mur ». Le français dit « mur mitoyen ».
 
-La lettre aux Éphésiens l'emploie pour [[Yisraʾel|Yisřāʾél]] et les **gōyim**, ceux qui étaient près et ceux qui étaient loin. L'Oint est « *celui qui a fait des deux une seule chose et qui a défait le* mesotoikhon *de la clôture* » (*Éphésiens* 2:14). Le même verset nomme aussitôt ce qui tombe : l'hostilité.
+La lettre aux Éphésiens l'emploie pour [[Yisraʾel|YisřāʾÉl]] et les **gōyim**, ceux qui étaient près et ceux qui étaient loin. L'Oint est « *celui qui a fait des deux une seule chose et qui a défait le* mesotoikhon *de la clôture* » (*Éphésiens* 2:14). Le même verset nomme aussitôt ce qui tombe : l'hostilité.
 
 ## D'où nous le savons
 

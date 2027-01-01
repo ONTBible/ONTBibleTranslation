@@ -32,3 +32,5 @@ El **mèlèkh** al que sirven: [[Dawid|Dāwid]]. Un sobrenombre parecido: [[Ḥa
 ## Source
 
 2043 · הֲרָרִי
+
+Nature : peuple

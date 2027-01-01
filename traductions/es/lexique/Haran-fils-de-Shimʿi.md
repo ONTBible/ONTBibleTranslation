@@ -14,13 +14,13 @@
 
 ## El mismo nombre que un hermano de ʾAvřām
 
-El [[Haran|Hāřān]] más conocido es el hermano de ʾAvřām, muerto en su país natal antes que su padre (*Génesis* 11:28). Este es un hombre de [[Lewi|Léwī]]. Es el último de los tres hijos de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], después de [[Shelomot-fils-de-Shimʿi|Shəlomōth]] y [[Ḥaziʾel|Ḥăzīʾél]]. Los tres hermanos son jefes de familia en la casa de Laʿdān (*1 Crónicas* 23:9). [[Dawid|Dāwid]] los hace inscribir para el servicio de la casa de **YHWH**. No se conoce ningún hijo de Hāřān.
+El [[Haran|Hāřān]] más conocido es el hermano de ʾAvřām, muerto en su país natal antes que su padre (*Génesis* 11:28). Este es un hombre de [[Lewi|Léwī]]. Es el último de los tres hijos de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], después de [[Shelomot-fils-de-Shimʿi|Shəlomōth]] y [[Ḥaziʾel|ḤăzīʾÉl]]. Los tres hermanos son jefes de familia en la casa de Laʿdān (*1 Crónicas* 23:9). [[Dawid|Dāwid]] los hace inscribir para el servicio de la casa de **YHWH**. No se conoce ningún hijo de Hāřān.
 
 ## Ver también
 
 Su casa: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], su padre, quizá el antepasado de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Sus hermanos: [[Shelomot-fils-de-Shimʿi|Shəlomōth]] y [[Ḥaziʾel|Ḥăzīʾél]].
+Sus hermanos: [[Shelomot-fils-de-Shimʿi|Shəlomōth]] y [[Ḥaziʾel|ḤăzīʾÉl]].
 
 ## El mismo nombre
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · הָרָן
 
 Varias personas llevan este nombre; el número 2039 es el de todas ellas.
+
+Nature : personne

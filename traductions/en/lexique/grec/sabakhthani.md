@@ -16,7 +16,7 @@ The Greek translates at once: “*My* **ʾĔlohīm**, *my* **ʾĔlohīm**, *why 
 
 This cry is the opening of a psalm: “*My* **ʾÉl**, *my* **ʾÉl**, *why have you abandoned me?*” (*Psalms* 22:2 (22:1)). The Hebrew there says *ʿăzavtānī*. ==So [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is not crying out the word of the scroll, but its Aramaic equivalent.==
 
-Around him, some people hear a name: “*He is calling* [[ʾEliyyahu|ʾÉliyyāhū]]” (*Matthew* 27:47).
+Around him, some people hear a name: “*He is calling* [[ʾEliyyahu|ʾÉliYYāhū]]” (*Matthew* 27:47).
 
 ## How we know this
 

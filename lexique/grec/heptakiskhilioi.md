@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-[[ʾEliyyahu|ʾÉliyyāhū]] se croit resté seul. La réponse qu'il reçoit est un nombre : « *Je me suis gardé* heptakiskhilious *hommes, qui n'ont pas plié le genou devant* [[Baʿal]] » (*Romains* 11:4). Le mot (*heptakiskhilioi* / ἑπτακισχίλιοι) veut dire sept mille. Le grec le bâtit comme une multiplication : *heptakis*, « sept fois », et *khilioi*, « mille ».
+[[ʾEliyyahu|ʾÉliYYāhū]] se croit resté seul. La réponse qu'il reçoit est un nombre : « *Je me suis gardé* heptakiskhilious *hommes, qui n'ont pas plié le genou devant* [[Baʿal]] » (*Romains* 11:4). Le mot (*heptakiskhilioi* / ἑπτακισχίλιοι) veut dire sept mille. Le grec le bâtit comme une multiplication : *heptakis*, « sept fois », et *khilioi*, « mille ».
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cite le livre des Rois, où l'hébreu dit en deux mots *shivʿath ʾălāfīm*, « sept milliers » (*1 Rois* 19:18).
 

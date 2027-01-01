@@ -31,3 +31,5 @@ Sus hermanos: [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿāl]], [[Beri|Béř
 ## Source
 
 5477 · סוּחַ
+
+Nature : personne

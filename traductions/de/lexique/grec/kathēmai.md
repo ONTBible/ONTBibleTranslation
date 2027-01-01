@@ -10,7 +10,7 @@
 
 ### Sitzen
 
-(*kathēmai* / κάθημαι) heißt dasitzen. Das Verb beschreibt eine Haltung, die andauert, und oft verrät der Ort, an dem einer sitzt, was er tut. [[Mattityahu|Mattithyāhū]] ist „kathēmenon *an der Zollstelle*“, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn ruft (*Matthäus* 9:9). [[Bar-Timai|Bař-Tīmay]], der blind ist, „ekathēto *am Straßenrand*“ und bettelt (*Markus* 10:46). Geldwechsler sitzen im Tempel (*Johannes* 2:14). Zwei Frauen bleiben gegenüber dem Grab sitzen (*Matthäus* 27:61).
+(*kathēmai* / κάθημαι) heißt dasitzen. Das Verb beschreibt eine Haltung, die andauert, und oft verrät der Ort, an dem einer sitzt, was er tut. [[Mattityahu|MattithYāhū]] ist „kathēmenon *an der Zollstelle*“, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn ruft (*Matthäus* 9:9). [[Bar-Timai|Bař-Tīmay]], der blind ist, „ekathēto *am Straßenrand*“ und bettelt (*Markus* 10:46). Geldwechsler sitzen im Tempel (*Johannes* 2:14). Zwei Frauen bleiben gegenüber dem Grab sitzen (*Matthäus* 27:61).
 
 ### Der, der zu Gericht sitzt
 
@@ -22,7 +22,7 @@ Allein auf die Offenbarung entfallen 33 der 91 Stellen. Immer wieder kommt dort 
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 103 von 110 verglichenen Stellen für (*yāshav* / יָשַׁב | *kathēmai* / κάθημαι). Und *yāshav* bedeutet zugleich „sitzen“ und „wohnen“. ==Sich irgendwo hinsetzen heißt im Hebräischen auch, dort zu bleiben.==
 
-Schon das Griechische kannte diese Verwendung des Verbs, „ansässig sein“, und auch das Neue Testament hat sie. Ein Tag wird kommen „*über alle, die* kathēmenous *sind auf dem Angesicht der ganzen* **ʾèřèts**“ (*Lukas* 21:35): Das sind ihre Bewohner. Ebenso „*hat das Volk,* kathēmenos *in der Finsternis, ein großes Licht gesehen*“ (*Matthäus* 4:16). Im Hebräischen von [[Yeshaʿyahu|Yəshaʿyāhū]] geht dieses Volk in der Finsternis; erst die nächste Zeile hat *yāshav* (*Jesaja* 9:1 (9:2)).
+Schon das Griechische kannte diese Verwendung des Verbs, „ansässig sein“, und auch das Neue Testament hat sie. Ein Tag wird kommen „*über alle, die* kathēmenous *sind auf dem Angesicht der ganzen* **ʾèřèts**“ (*Lukas* 21:35): Das sind ihre Bewohner. Ebenso „*hat das Volk,* kathēmenos *in der Finsternis, ein großes Licht gesehen*“ (*Matthäus* 4:16). Im Hebräischen von [[Yeshaʿyahu|YəshaʿYāhū]] geht dieses Volk in der Finsternis; erst die nächste Zeile hat *yāshav* (*Jesaja* 9:1 (9:2)).
 
 ### „Setz dich zu meiner Rechten“
 

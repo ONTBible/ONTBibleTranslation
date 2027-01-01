@@ -24,7 +24,7 @@ Después de él, la familia cambia de ciudad. Los hijos siguientes de [[Dawid|D�
 
 Sus padres: [[Dawid|Dāwid]], su padre, y [[ʿEglah|ʿÈglāh]], su madre.
 
-Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
+Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]
 ## Source
 
 3507 · יִתְרְעָם
+
+Nature : personne

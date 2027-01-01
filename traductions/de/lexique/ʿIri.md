@@ -21,7 +21,7 @@ Fünf Verse weiter liest man den Namen eines gewissen [[ʿIr-pere-de-Shuppim|ʿ�
 
 Das Haus: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], der Vater.
 
-Die Brüder: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] und [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Die Brüder: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] und [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿăm�
 ## Source
 
 5901 · עִירִי
+
+Nature : personne

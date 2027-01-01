@@ -16,7 +16,7 @@ Wer alten Wein getrunken hat, will keinen neuen: „*Der alte ist* khrēstos“ 
 
 Bei einem Menschen meint das Wort die Güte, die Gutes tut. Der Höchste „*ist* khrēstos *zu den Undankbaren und Bösen*“ (*Lukas* 6:35).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 22 von 24 Stellen (**tōv** / טוֹב | *khrēstos* / χρηστός) wieder, „gut, angenehm“. So sieht [[Yirmeyahu|Yiřməyāhū]] einen Korb mit sehr guten Feigen und einen anderen mit Feigen, die man nicht essen kann (*Jeremia* 24:2).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 22 von 24 Stellen (**tōv** / טוֹב | *khrēstos* / χρηστός) wieder, „gut, angenehm“. So sieht [[Yirmeyahu|YiřməYāhū]] einen Korb mit sehr guten Feigen und einen anderen mit Feigen, die man nicht essen kann (*Jeremia* 24:2).
 
 ## Woher wir das wissen
 

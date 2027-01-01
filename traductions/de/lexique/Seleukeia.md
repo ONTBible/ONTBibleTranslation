@@ -35,3 +35,5 @@ Die Stadt, deren Hafen es ist: [[Antiokheia-de-Syrie|Antiokheia]]. Die Insel, zu
 ## Source
 
 G4581 · Σελεύκεια
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 ## Das Erstgeborene der Herde
 
-Ḥăshavnāh ist der siebenunddreißigste der Oberhäupter des Volkes, zwischen [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] und [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh]] (*Nehemia* 10:26 (10:25)). Er wird nur hier genannt.
+Ḥăshavnāh ist der siebenunddreißigste der Oberhäupter des Volkes, zwischen [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] und [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh]] (*Nehemia* 10:26 (10:25)). Er wird nur hier genannt.
 
 Mit den anderen verpflichtet er sich für seine Söhne und für seine Tiere. Die Erstgeborenen, auch die der Kühe und der Schafe, werden zum Haus Gottes gebracht, zu den **kohănīm**, die dort dienen (*Nehemia* 10:37 (10:36)).
 
@@ -28,3 +28,5 @@ Mit den anderen verpflichtet er sich für seine Söhne und für seine Tiere. Die
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

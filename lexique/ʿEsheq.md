@@ -14,7 +14,7 @@
 
 ## La maison des archers
 
-ʿÉshèq descend de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. La liste vient de nommer les six fils d'[[ʾAtsel|ʾĀtsél]], puis elle ajoute : « *les fils de ʿÉshèq, son frère* » (*1 Chroniques* 8:39).
+ʿÉshèq descend de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. La liste vient de nommer les six fils d'[[ʾAtsel|ʾĀtsél]], puis elle ajoute : « *les fils de ʿÉshèq, son frère* » (*1 Chroniques* 8:39).
 
 Ils sont trois, donnés dans l'ordre de leur naissance : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]. Les fils d'[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] sont des combattants forts, qui tirent à l'arc. Ils ont beaucoup de fils et de petits-fils : cent cinquante (*1 Chroniques* 8:40).
 
@@ -36,3 +36,5 @@ Ses fils : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿ�
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

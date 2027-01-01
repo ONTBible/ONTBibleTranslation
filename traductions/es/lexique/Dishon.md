@@ -35,3 +35,5 @@ Su hermana: [[ʾOholivamah|ʾOhŏlīvāmāh]].
 — · דִּישׁוֹן
 
 Varias personas llevan este nombre; el número 1787 es el de todas ellas.
+
+Nature : personne

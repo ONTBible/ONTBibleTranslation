@@ -22,7 +22,7 @@ Más adelante, escribe: «*Que cada uno permanezca en la* klēsis *en que fue ll
 
 ### Una llamada que se mantiene
 
-A propósito de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: los dones y la *klēsis* de **ʾĔlohīm** son «*sin vuelta atrás*» (*Romanos* 11:29). La carta a los Efesios saca de la llamada una manera de vivir: «*caminar de un modo digno de la* klēsis *con que fueron llamados*» (*Efesios* 4:1). Y [[Shaʾul-de-Tarsos|Shāʾūl]] corre «*hacia el premio de la* klēsis *de arriba*» (*Filipenses* 3:14).
+A propósito de [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: los dones y la *klēsis* de **ʾĔlohīm** son «*sin vuelta atrás*» (*Romanos* 11:29). La carta a los Efesios saca de la llamada una manera de vivir: «*caminar de un modo digno de la* klēsis *con que fueron llamados*» (*Efesios* 4:1). Y [[Shaʾul-de-Tarsos|Shāʾūl]] corre «*hacia el premio de la* klēsis *de arriba*» (*Filipenses* 3:14).
 
 ## Cómo lo sabemos
 

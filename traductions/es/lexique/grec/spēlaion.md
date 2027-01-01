@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-La roca se abre, se puede entrar, dormir, esconderse, poner allí a un muerto. El (*spēlaion* / σπήλαιον) es la cueva. En la Septuaginta, la traducción griega de la Biblia hebrea, es la mayoría de las veces (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον): 22 de los 29 usos comparados. [[ʾEliyyahu|ʾÉliyyāhū]] pasa allí la noche cuando atentan contra su vida (*1 Reyes* 19:9).
+La roca se abre, se puede entrar, dormir, esconderse, poner allí a un muerto. El (*spēlaion* / σπήλαιον) es la cueva. En la Septuaginta, la traducción griega de la Biblia hebrea, es la mayoría de las veces (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον): 22 de los 29 usos comparados. [[ʾEliyyahu|ʾÉliYYāhū]] pasa allí la noche cuando atentan contra su vida (*1 Reyes* 19:9).
 
 La carta a los Hebreos recuerda a hombres errantes «*por los desiertos, las montañas, los* spēlaiois *y los agujeros de la* **ʾèřèts**» (*Hebreos* 11:38). La tumba de [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] también es una: «*era un* spēlaion, *y una piedra estaba puesta encima*» (*Juan* 11:38).
 

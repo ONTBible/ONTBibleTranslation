@@ -29,3 +29,5 @@ Shifřāh（席夫喇¯°）是接生婆，[[Puʿah-l-accoucheuse|Pūʿāh]]（�
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

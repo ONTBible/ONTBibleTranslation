@@ -10,7 +10,7 @@
 
 C'est une tablette pour écrire, et une petite : (*pinakidion* / πινακίδιον) est un diminutif de la famille de *pinax*, la planche.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ne peut plus parler. Son fils vient de naître, et l'entourage veut lui donner le nom du père. La mère refuse. On interroge alors le père par signes. « *Ayant demandé un* pinakidion, *il écrivit, disant :* “[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *est son nom.” Et tous s'étonnèrent* » (*Luc* 1:63).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ne peut plus parler. Son fils vient de naître, et l'entourage veut lui donner le nom du père. La mère refuse. On interroge alors le père par signes. « *Ayant demandé un* pinakidion, *il écrivit, disant :* “[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *est son nom.” Et tous s'étonnèrent* » (*Luc* 1:63).
 
 La phrase écrite est au présent. L'enfant ==a déjà== son **shém**.
 

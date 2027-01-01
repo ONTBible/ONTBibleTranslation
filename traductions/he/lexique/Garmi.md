@@ -34,3 +34,5 @@
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

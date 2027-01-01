@@ -35,3 +35,5 @@ Der, der wieder lebt: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]]. Der Stamm: [[
 ## Source
 
 G2187 · Ἐφραίμ
+
+Nature : lieu

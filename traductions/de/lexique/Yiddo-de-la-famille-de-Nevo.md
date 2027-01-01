@@ -12,13 +12,13 @@
 
 ## Yiddō oder Yadday?
 
-Der hebräische Text schreibt drei Buchstaben, ידו, die man Yiddō lesen kann. Eine Notiz der Abschreiber verlangt, Yadday zu lesen, mit einem י am Ende statt des ו. Diese beiden Buchstaben verwechselt man leicht. Der Mann ist der fünfte der sieben von [[Nevo|Nəvō]], die fremde Frauen geheiratet haben, zwischen [[Zevinaʾ|Zəvīnāʾ]] und [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] (*Esra* 10:43). Ein älterer [[Yiddo-fils-de-Zekharyahu|Yiddō]] war unter [[Dawid|Dāwid]] Oberhaupt eines halben Stammes (*1. Chronik* 27:21).
+Der hebräische Text schreibt drei Buchstaben, ידו, die man Yiddō lesen kann. Eine Notiz der Abschreiber verlangt, Yadday zu lesen, mit einem י am Ende statt des ו. Diese beiden Buchstaben verwechselt man leicht. Der Mann ist der fünfte der sieben von [[Nevo|Nəvō]], die fremde Frauen geheiratet haben, zwischen [[Zevinaʾ|Zəvīnāʾ]] und [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl]] (*Esra* 10:43). Ein älterer [[Yiddo-fils-de-Zekharyahu|Yiddō]] war unter [[Dawid|Dāwid]] Oberhaupt eines halben Stammes (*1. Chronik* 27:21).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yiddo-fils-de-Zekharyahu|Yiddō, Sohn von Zəkhařyāhū]]
+- [[Yiddo-fils-de-Zekharyahu|Yiddō, Sohn von ZəkhařYāhū]]
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · יִדּוֹ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3035 gehört ihnen allen.
+
+Nature : personne

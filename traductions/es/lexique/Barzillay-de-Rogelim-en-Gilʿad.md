@@ -32,7 +32,7 @@ Siglos más tarde, una familia de **kohănīm** lleva su nombre. [[Barzillay-le-
 Otras dos personas lo llevan.
 
 - [[Barzillay-le-kohen|Bařzillay, el kohén]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, padre de ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, padre de ʿAdřīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras dos personas lo llevan.
 — · בַּרְזִלַּי
 
 Varias personas llevan este nombre; el número 1271 es el de todas ellas.
+
+Nature : personne

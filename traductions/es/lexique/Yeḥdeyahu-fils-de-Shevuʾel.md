@@ -1,4 +1,4 @@
-# Yèḥdəyāhū, hijo de Shəvūʾél
+# YèḥdəYāhū, hijo de ShəvūʾÉl
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Yèḥdəyāhū* / יֶחְדְּיָהוּ) significa «que **YHWH** dé alegría». Termina en Yāhū, una forma corta de **YHWH**.
+(*YèḥdəYāhū* / יֶחְדְּיָהוּ) significa «que **YHWH** dé alegría». Termina en Yāhū, una forma corta de **YHWH**.
 
 ## Entre los descendientes de Moshèh
 
-Los **kohănīm** han recibido sus turnos. Se pasa al «*resto de los hijos de [[Lewi|Léwī]]*». Yèḥdəyāhū es el primer nombre nuevo. Es de la familia de [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], que desciende de [[Mosheh|Moshèh]] (*1 Crónicas* 24:20). «Hijo» puede significar aquí descendiente. [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Otro Yèḥdəyāhū]] vive en la misma época. Se ocupa de las burras de [[Dawid|Dāwid]] (*1 Crónicas* 27:30).
+Los **kohănīm** han recibido sus turnos. Se pasa al «*resto de los hijos de [[Lewi|Léwī]]*». YèḥdəYāhū es el primer nombre nuevo. Es de la familia de [[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]], que desciende de [[Mosheh|Moshèh]] (*1 Crónicas* 24:20). «Hijo» puede significar aquí descendiente. [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Otro YèḥdəYāhū]] vive en la misma época. Se ocupa de las burras de [[Dawid|Dāwid]] (*1 Crónicas* 27:30).
 
 ## Ver también
 
-Su casa: [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], su padre.
+Su casa: [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū, guardián de las asnas de Dāwid]]
+- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū, guardián de las asnas de Dāwid]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · יֶחְדְּיָהוּ
 
 Varias personas llevan este nombre; el número 3165 es el de todas ellas.
+
+Nature : personne

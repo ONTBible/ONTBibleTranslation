@@ -18,7 +18,7 @@
 
 Su casa: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], su padre.
 
-Sus hermanos: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] y [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Sus hermanos: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] y [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Sus hermanos: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-
 ## Source
 
 1562 · גִּלֲלַי
+
+Nature : personne

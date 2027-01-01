@@ -29,3 +29,5 @@ Sus hermanos: [[Yefunneh-fils-de-Yitran|Yəfunnèh]] y [[ʾAraʾ|ʾĂřāʾ]].
 ## Source
 
 6462 · פִּסְפָּה
+
+Nature : personne

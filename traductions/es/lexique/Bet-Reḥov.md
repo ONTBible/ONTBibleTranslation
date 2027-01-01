@@ -37,3 +37,5 @@ Un hombre de nombre casi igual: [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], padre
 ## Source
 
 1050 · בֵּית רְחוֹב
+
+Nature : lieu

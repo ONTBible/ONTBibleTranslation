@@ -33,3 +33,5 @@
 ## Source
 
 2175 · זִמְרָן
+
+Nature : personne

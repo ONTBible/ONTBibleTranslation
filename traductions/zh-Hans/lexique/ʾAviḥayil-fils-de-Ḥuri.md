@@ -22,7 +22,7 @@
 
 家人：父亲 [[Ḥuri|Ḥūřī]]（户¯哩¯）。
 
-儿女：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Yaʿkan|Yaʿkān]]（雅鄂卡¯恩）、[[Ziaʿ|Zīaʿ]]（济¯娅鄂）和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（蔼苇尔）。
+儿女：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Yaʿkan|Yaʿkān]]（雅鄂卡¯恩）、[[Ziaʿ|Zīaʿ]]（济¯娅鄂）和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（蔼苇尔）。
 
 ## 同名的人
 
@@ -31,7 +31,7 @@
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil（阿˘维¯海易勒），ʾĂvīshūř（阿˘维¯舒¯尔）的妻子]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil（阿˘维¯海易勒），ʾĔlīʾāv（艾˘利¯阿¯弗）的女儿]]
 - [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil（阿˘维¯海易勒），ʾÈstéř（艾斯泰尔）的父亲]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（阿˘维¯海易勒），Tsūřīʾél（楚¯哩¯埃勒）的父亲]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（阿˘维¯海易勒），TsūřīʾÉl（楚¯哩¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · אֲבִיחַיִל
 
 叫这个名字的不止一个人；编号 32 是他们共用的。
+
+Nature : personne

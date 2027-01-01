@@ -16,9 +16,9 @@ La tradición griega cuenta que Pitágoras fue el primero en llamar así al conj
 
 ### En la Septuaginta, adorna
 
-La Septuaginta emplea poco esta palabra, y la mayoría de las veces para *ʿădī* (עֲדִי), el adorno. Al pie del [[Ḥorev|Ḥořév]], después del becerro de oro, «*los hijos de Yisřāʾél se despojaron de sus adornos*» (*wa-yithnattsəlū vəné Yisřāʾél ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Éxodo* 33:6. Y en [[Yeḥezqeʾl|Yəḥèzqéʾl]], **YHWH** le dice a la ciudad que ha recogido: «*te adorné con adornos*» (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ezequiel* 16:11.
+La Septuaginta emplea poco esta palabra, y la mayoría de las veces para *ʿădī* (עֲדִי), el adorno. Al pie del [[Ḥorev|Ḥořév]], después del becerro de oro, «*los hijos de YisřāʾÉl se despojaron de sus adornos*» (*wa-yithnattsəlū vəné YisřāʾÉl ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Éxodo* 33:6. Y en [[Yeḥezqeʾl|YəḥèzqÉʾl]], **YHWH** le dice a la ciudad que ha recogido: «*te adorné con adornos*» (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ezequiel* 16:11.
 
-El traductor griego conservó, pues, el sentido de Homero. Para él, el *kosmos* de [[Yisraʾel|Yisřāʾél]] son sus joyas.
+El traductor griego conservó, pues, el sentido de Homero. Para él, el *kosmos* de [[Yisraʾel|YisřāʾÉl]] son sus joyas.
 
 Hay una excepción que merece decirse. Al término de la obra, el hebreo escribe que los **shāmayim** y el **ʾèřèts** fueron llevados a su término «*y todo su ejército*» (*wə-khol tsəvāʾām* / וְכָל צְבָאָם), *Génesis* 2:1. La Septuaginta escribe ahí *pas ho kosmos autōn*, «*y todo su* kosmos». Un ejército bien formado, un adorno: el griego permite oír las dos cosas.
 

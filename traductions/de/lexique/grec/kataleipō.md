@@ -16,7 +16,7 @@ Der Steuereintreiber, den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ruft, steht auf, �
 
 Das Hebräische hat zwei Verben, wo das Griechische mit einem auskommen kann. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wurden 66 Stellen verglichen. Am häufigsten, 28-mal, ist es (*shāʾař* / שָׁאַר | *kataleipō* / καταλείπω), „übrig bleiben“. Und 17-mal ist es (*ʿāzav* / עָזַב), „verlassen, im Stich lassen“.
 
-Das Neue Testament zitiert beide. „*Der Mann* kataleipsei *seinen Vater und seine Mutter*“ (*Markus* 10:7) kommt aus *Genesis* 2:24, wo im Hebräischen *ʿāzav* steht. „*Ich habe mir siebentausend* **ʾănāshīm** katelipon“ (*Römer* 11:4) kommt aus *1. Könige* 19:18, wo *shāʾař* steht. [[ʾEliyyahu|ʾÉliyyāhū]] glaubte, er sei allein. Er erfährt, ==was übrig bleibt==.
+Das Neue Testament zitiert beide. „*Der Mann* kataleipsei *seinen Vater und seine Mutter*“ (*Markus* 10:7) kommt aus *Genesis* 2:24, wo im Hebräischen *ʿāzav* steht. „*Ich habe mir siebentausend* **ʾănāshīm** katelipon“ (*Römer* 11:4) kommt aus *1. Könige* 19:18, wo *shāʾař* steht. [[ʾEliyyahu|ʾÉliYYāhū]] glaubte, er sei allein. Er erfährt, ==was übrig bleibt==.
 
 ## Woher wir das wissen
 

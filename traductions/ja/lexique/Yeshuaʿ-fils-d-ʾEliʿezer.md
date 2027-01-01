@@ -40,8 +40,8 @@
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ（イェーシューァʿ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の第九の組の人]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanyāh（ア˘ザンヤー）の息子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（イェーシューァʿ）、Qadmīʾél（ʿカㇳ゙ミーエーㇽ゚）の息子]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanYāh（ア˘ザンヤー）の息子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（イェーシューァʿ）、QadmīʾÉl（ʿカㇳ゙ミーエーㇽ゚）の息子]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（イェーシューァʿ）、Yōzāvād（ヨーザーヴァーㇳ゙）の父]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（イェーシューァʿ）、ʿÉzèř（ʿエーゼㇽ）の父]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（イェ˘ホーシュァʿ）、Yəhōtsādāq（イェ˘ホーツァーダーʿㇰ）の息子]]
@@ -58,3 +58,5 @@
 G2424 · Ἰησοῦς
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

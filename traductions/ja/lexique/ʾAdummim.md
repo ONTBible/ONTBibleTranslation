@@ -35,3 +35,5 @@
 ## Source
 
 131 · אֲדֻמִּים
+
+Nature : lieu

@@ -45,3 +45,5 @@ Bəʾéř laḥay řoʾī
 883 · בְּאֵר לַחַי רֹאִי
 
 El nombre se escribe en tres palabras, pero los diccionarios lo cuentan como un solo nombre, con un solo número (*Génesis* 16:14).
+
+Nature : lieu

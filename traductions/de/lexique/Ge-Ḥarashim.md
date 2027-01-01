@@ -17,7 +17,7 @@
 
 ## Die Erklärung des Namens
 
-[[Yoʾav-fils-de-Serayah|Yōʾāv]], Sohn von [[Serayah-fils-de-Qenaz|Səřāyāh]], wird „*Vater von Gé Ḥăřāshīm, denn sie waren Handwerker*“ genannt (*1. Chronik* 4:14). Der „Vater“ eines Ortes ist wohl der Vorfahr der Leute, die dort leben. ==Ein ganzes Tal lebt vom selben Handwerk, und das Handwerk wird zu seinem Namen.==
+[[Yoʾav-fils-de-Serayah|Yōʾāv]], Sohn von [[Serayah-fils-de-Qenaz|SəřāYāh]], wird „*Vater von Gé Ḥăřāshīm, denn sie waren Handwerker*“ genannt (*1. Chronik* 4:14). Der „Vater“ eines Ortes ist wohl der Vorfahr der Leute, die dort leben. ==Ein ganzes Tal lebt vom selben Handwerk, und das Handwerk wird zu seinem Namen.==
 
 Jahrhunderte später kommen Leute aus [[Bavel|Bāvèl]] zurück. Die von [[Binyamin|Binyāmin]] lassen sich in ihren alten Dörfern nieder. Der letzte Eintrag der Liste ist „[[Lod]] *und [[ʾOno|ʾŌnō]], das Tal der Handwerker*“ (*Nehemia* 11:35). [[Lod]] liegt in der Ebene, zwischen [[Yerushalayim|Yəřūshālayim]] und dem Meer. Das Tal muss in dieser Gegend liegen.
 
@@ -34,3 +34,5 @@ Der, den man seinen Vater nennt: [[Yoʾav-fils-de-Serayah|Yōʾāv]]. Das Nachba
 ## Source
 
 2798 · גֵּיא חֲרָשִׁים
+
+Nature : lieu

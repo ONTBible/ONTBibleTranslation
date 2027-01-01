@@ -30,7 +30,7 @@ Draußen läuft alles ineinander, das Wasser von oben und das Wasser von unten. 
 
 ## Bei Tisch und auf dem Feld
 
-Welche Tiere darf man essen, welche nicht? Auch in diesen Listen steht das Wort, bei den Vögeln und den Heuschrecken: ein Falke „*und seine Art*“, eine Heuschrecke „*und ihre Art*“ (Levitikus 11:14 und 11:22). [[Yeḥezqeʾl|Yəḥèzqéʾl]] verwendet es für Fische. In seinem Bild ist das Tote Meer geheilt, und es wimmelt darin so bunt wie im Großen Meer (Ezechiel 47:10).
+Welche Tiere darf man essen, welche nicht? Auch in diesen Listen steht das Wort, bei den Vögeln und den Heuschrecken: ein Falke „*und seine Art*“, eine Heuschrecke „*und ihre Art*“ (Levitikus 11:14 und 11:22). [[Yeḥezqeʾl|YəḥèzqÉʾl]] verwendet es für Fische. In seinem Bild ist das Tote Meer geheilt, und es wimmelt darin so bunt wie im Großen Meer (Ezechiel 47:10).
 
 Ein Gesetz in der Nähe verbietet, zwei Arten Vieh zu kreuzen und zweierlei Samen auf dasselbe Feld zu säen (Levitikus 19:19). Es verwendet ein anderes Wort, *kilʾayim*, „zwei zusammen“. Ramban erklärt es im dreizehnten Jahrhundert mit unserem Kehrreim: Jedes Lebewesen wurde *nach seiner Art* gemacht, und wer sie kreuzt, verändert das Werk des Anfangs.
 

@@ -31,3 +31,5 @@ Brothers: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿāl
 ## Source
 
 878 · בְּאֵרָא
+
+Nature : personne

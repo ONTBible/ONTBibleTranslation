@@ -25,7 +25,7 @@ The first book of *Chronicles* gives whole chapters to the tribes. For [[Naftali
 
 House: [[Naftali|Naftālī]], the father.
 
-Brothers: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] and [[Shillem|Shillém]].
+Brothers: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]] and [[Shillem|Shillém]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Brothers: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] and [
 ## Source
 
 3337 · יֵצֶר
+
+Nature : personne

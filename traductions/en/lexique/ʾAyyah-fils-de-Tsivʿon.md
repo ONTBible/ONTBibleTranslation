@@ -41,3 +41,5 @@ One other person bears it.
 — · אַיָּה
 
 Several people bear this name; the number 345 belongs to all of them.
+
+Nature : personne

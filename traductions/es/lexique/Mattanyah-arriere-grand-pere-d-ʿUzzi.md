@@ -1,4 +1,4 @@
-# Mattanyāh, bisabuelo de ʿUzzī
+# MattanYāh, bisabuelo de ʿUzzī
 
 ## Pronunciación
 
@@ -10,31 +10,31 @@
 
 ## El **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos ramas de músicos
 
-Mattanyāh es un descendiente de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor. Se lo encuentra en el origen de dos ramas. Por un lado está [[ʿUzzi-fils-de-Bani|ʿUzzī]], que dirige a los [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:22). Por el otro, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], que toca una trompeta el día en que se celebra el muro reparado (*Nehemías* 12:35).
+MattanYāh es un descendiente de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor. Se lo encuentra en el origen de dos ramas. Por un lado está [[ʿUzzi-fils-de-Bani|ʿUzzī]], que dirige a los [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:22). Por el otro, [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], que toca una trompeta el día en que se celebra el muro reparado (*Nehemías* 12:35).
 
-Un [[Mattanyah-qui-entonne-la-louange|Mattanyāh hijo de Mīkhāʾ]] entona la alabanza en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 11:17). El padre tiene el mismo nombre, y el antepasado también. ¿Un solo hombre, o dos? Nada permite afirmarlo.
+Un [[Mattanyah-qui-entonne-la-louange|MattanYāh hijo de Mīkhāʾ]] entona la alabanza en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 11:17). El padre tiene el mismo nombre, y el antepasado también. ¿Un solo hombre, o dos? Nada permite afirmarlo.
 
 ## Ver también
 
 Su casa: [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]], su padre.
 
-Sus hijos: [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]] y [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]].
+Sus hijos: [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh]] y [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]].
 
 ## El mismo nombre
 
 Otras siete personas lo llevan.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh de la familia de Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh de la familia de Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh de la familia de ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh de la segunda familia de Bānī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, abuelo de Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, padre de Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, que entona la alabanza]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh de la familia de Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh de la familia de Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh de la familia de ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh de la segunda familia de Bānī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, abuelo de Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, padre de YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, que entona la alabanza]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras siete personas lo llevan.
 — · מַתַּנְיָה
 
 Varias personas llevan este nombre; el número 4983 es el de todas ellas.
+
+Nature : personne

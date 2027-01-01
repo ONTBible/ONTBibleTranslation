@@ -13,7 +13,7 @@
 
 ## El suegro de un rey
 
-Tsādōq tiene una hija, [[Yerushaʾ|Yəřūshāʾ]]. Ella se casa con el **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], y el hijo de ambos, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], reina dieciséis años en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 15:33; *2 Crónicas* 27:1).
+Tsādōq tiene una hija, [[Yerushaʾ|Yəřūshāʾ]]. Ella se casa con el **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]], y el hijo de ambos, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], reina dieciséis años en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 15:33; *2 Crónicas* 27:1).
 
 Un **kohén** célebre, en tiempos de [[Dawid|Dāwid]], se llamaba también [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], y ese nombre se quedó en su familia. El padre de [[Yerushaʾ|Yəřūshāʾ]] quizá venía de ella. El texto no lo dice: da su nombre, sin oficio y sin antepasado.
 
@@ -25,7 +25,7 @@ Su hija: [[Yerushaʾ|Yəřūshāʾ]].
 
 Otras siete personas lo llevan.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, hijo de Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, hijo de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, hijo de ʾImméř]]
@@ -44,3 +44,5 @@ Otras siete personas lo llevan.
 — · צָדוֹק
 
 Varias personas llevan este nombre; el número 6659 es el de todas ellas.
+
+Nature : personne

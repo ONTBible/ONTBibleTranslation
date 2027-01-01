@@ -35,7 +35,7 @@ After the waters, **YHWH** speaks in his **lév**, and he speaks of the ground: 
 
 The other word is **ʾèřèts**: the land, or the earth under the sky. English divides the same field with other fences. It has *earth*, *land*, *ground*, *soil*, and it moves from one to the other without telling you which Hebrew word is underneath.
 
-The two do not say the same thing, but ==they often touch==. In *Numbers*, [[Mosheh|Moshèh]] announces that the **ʾădāmāh** will open its mouth (16:30). Two verses later, the **ʾèřèts** opens it (16:32). “*All the families of* the **ʾădāmāh**” (Genesis 12:3) become “*all the* **gōyim** *of* the **ʾèřèts**” (18:18). And [[Yeḥezqeʾl|Yəḥèzqéʾl]] says *ʾadmath [[Yisraʾel|Yisřāʾél]]* seventeen times, for the whole country.
+The two do not say the same thing, but ==they often touch==. In *Numbers*, [[Mosheh|Moshèh]] announces that the **ʾădāmāh** will open its mouth (16:30). Two verses later, the **ʾèřèts** opens it (16:32). “*All the families of* the **ʾădāmāh**” (Genesis 12:3) become “*all the* **gōyim** *of* the **ʾèřèts**” (18:18). And [[Yeḥezqeʾl|YəḥèzqÉʾl]] says *ʾadmath [[Yisraʾel|YisřāʾÉl]]* seventeen times, for the whole country.
 
 The Greek translators almost always wrote one word for both: *gē*, the earth. The ONT keeps the two Hebrew words, so that you can see which one the text chose.
 

@@ -13,7 +13,7 @@
 
 ## Der, der festhält, was geschieht
 
-Yōʾāḥ ist der *mazkīř* des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]: der Mann, der an die Ereignisse erinnern und sie festhalten soll. Das Wort kommt vom Verb „sich erinnern“.
+Yōʾāḥ ist der *mazkīř* des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]]: der Mann, der an die Ereignisse erinnern und sie festhalten soll. Das Wort kommt vom Verb „sich erinnern“.
 
 Das Heer von [[ʾAssur|ʾAshshūř]] steht vor [[Yerushalayim|Yəřūshālayim]]. Drei Männer gehen hinaus, um es anzuhören: der Palastvorsteher, der Schreiber und Yōʾāḥ (*2. Könige* 18:18). Er wird immer als dritter genannt.
 
@@ -50,3 +50,5 @@ Fünf weitere Personen tragen ihn.
 — · יוֹאָח
 
 Mehrere Personen tragen diesen Namen; die Nummer 3098 gehört ihnen allen.
+
+Nature : personne

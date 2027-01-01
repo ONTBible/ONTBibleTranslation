@@ -34,3 +34,5 @@
 ## Source
 
 3192 · יָטְבָה
+
+Nature : lieu

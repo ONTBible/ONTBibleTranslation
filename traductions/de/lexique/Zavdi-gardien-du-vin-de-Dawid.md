@@ -33,3 +33,5 @@ Zwei weitere Personen tragen ihn.
 — · זַבְדִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2067 gehört ihnen allen.
+
+Nature : personne

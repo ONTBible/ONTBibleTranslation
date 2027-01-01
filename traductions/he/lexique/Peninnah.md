@@ -35,3 +35,5 @@
 ## Source
 
 6444 · פְּנִנָּה
+
+Nature : personne

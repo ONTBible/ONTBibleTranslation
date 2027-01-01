@@ -42,3 +42,5 @@ Two other people bear it.
 — · תַּחַת
 
 Several people bear this name; the number 8480 belongs to all of them.
+
+Nature : personne

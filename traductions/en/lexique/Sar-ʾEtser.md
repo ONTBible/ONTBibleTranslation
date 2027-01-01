@@ -30,3 +30,5 @@ The Hebrew sentence begins with “*And sent Béth ʾÉl Sař-ʾÈtsèř*”. It
 — · שַׂר־אֶצֶר
 
 Several people bear this name; the number 8272 belongs to all of them.
+
+Nature : personne

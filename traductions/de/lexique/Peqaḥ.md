@@ -9,17 +9,17 @@
 
 ## Der **Shém**
 
-(*Pèqaḥ* / פֶּקַח). Der Name kommt von einem Verb, das „öffnen“ bedeutet, vor allem die Augen öffnen. Der **mèlèkh**, den er ermordet, heißt fast wie er, [[Peqaḥyah|Pəqaḥyāh]].
+(*Pèqaḥ* / פֶּקַח). Der Name kommt von einem Verb, das „öffnen“ bedeutet, vor allem die Augen öffnen. Der **mèlèkh**, den er ermordet, heißt fast wie er, [[Peqaḥyah|PəqaḥYāh]].
 
 ## Der Offizier, der den Thron nimmt
 
-Pèqaḥ, Sohn von [[Remalyahu|Řəmalyāhū]], ist Offizier von [[Peqaḥyah|Pəqaḥyāh]], dem **mèlèkh** von [[Yisraʾel|Yisřāʾél]]. Mit fünfzig Männern aus [[Gilʿad|Gilʿād]] tötet er ihn in seinem Palast in [[Shomron|Shoməřōn]]. Dann herrscht er. Das Buch zählt für ihn zwanzig Jahre Herrschaft und sagt, dass er tat, was **řaʿ** ist (*2. Könige* 15:25-28).
+Pèqaḥ, Sohn von [[Remalyahu|ŘəmalYāhū]], ist Offizier von [[Peqaḥyah|PəqaḥYāh]], dem **mèlèkh** von [[Yisraʾel|YisřāʾÉl]]. Mit fünfzig Männern aus [[Gilʿad|Gilʿād]] tötet er ihn in seinem Palast in [[Shomron|Shoməřōn]]. Dann herrscht er. Das Buch zählt für ihn zwanzig Jahre Herrschaft und sagt, dass er tat, was **řaʿ** ist (*2. Könige* 15:25-28).
 
 ## Zwei rauchende Holzstücke
 
 Er verbündet sich mit [[Retsin-roi-d-ʾAram|Řətsīn]], dem **mèlèkh** von [[ʾAram|ʾĂřām]]. Gemeinsam ziehen sie gegen [[Yerushalayim|Yəřūshālayim]], wo [[ʾAḥaz|ʾĀḥāz]] herrscht. An seine Stelle wollen sie einen Mann setzen, der zu ihnen hält, den Sohn von [[Taveʾal|Tāvəʾal]] (*Jesaja* 7:6).
 
-In der Stadt zittert man wie die Bäume des Waldes im Wind. Der **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] sagt zu [[ʾAḥaz|ʾĀḥāz]], er solle ruhig bleiben. ==Er nennt die beiden Könige „*zwei rauchende Stummel von Feuerbränden*“==, fast erloschene Holzstücke (*Jesaja* 7:4). Sie belagern die Stadt und nehmen sie nicht ein (*2. Könige* 16:5).
+In der Stadt zittert man wie die Bäume des Waldes im Wind. Der **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] sagt zu [[ʾAḥaz|ʾĀḥāz]], er solle ruhig bleiben. ==Er nennt die beiden Könige „*zwei rauchende Stummel von Feuerbränden*“==, fast erloschene Holzstücke (*Jesaja* 7:4). Sie belagern die Stadt und nehmen sie nicht ein (*2. Könige* 16:5).
 
 ## Die zurückgegebenen Gefangenen
 
@@ -35,7 +35,7 @@ Pèqaḥ endet, wie er angefangen hat. Ein Mann verschwört sich gegen ihn, töt
 
 ## Siehe auch
 
-Das Haus: [[Remalyahu|Řəmalyāhū]], der Vater.
+Das Haus: [[Remalyahu|ŘəmalYāhū]], der Vater.
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Das Haus: [[Remalyahu|Řəmalyāhū]], der Vater.
 ## Source
 
 6492 · פֶּקַח
+
+Nature : personne

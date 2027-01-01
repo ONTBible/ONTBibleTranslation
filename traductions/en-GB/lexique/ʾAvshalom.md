@@ -15,13 +15,13 @@
 
 ## What the text does with it
 
-He is the third son of [[Dāwid]], born in [[Ḥèvřōn]]. The text says that in all [[Yisřāʾél]] no man so handsome could be found. His hair, which he cut once a year, ==weighed== two hundred shekels — it was *kāvéd* on him, heavy, the word of weightiness (*2 Samuel* 14:25-26).
+He is the third son of [[Dāwid]], born in [[Ḥèvřōn]]. The text says that in all [[YisřāʾÉl]] no man so handsome could be found. His hair, which he cut once a year, ==weighed== two hundred shekels — it was *kāvéd* on him, heavy, the word of weightiness (*2 Samuel* 14:25-26).
 
 His sister [[Tamar-fille-de-Dawid|Tāmāř]] is raped by their half brother [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. ʾAvshālōm says nothing to him, “*neither **řaʿ** nor **tōv***” (*2 Samuel* 13:22) — the two ends named in order to say: nothing at all. He waits two years.
 
 Then comes the shearing feast, the one when a flock gives up its wool. ʾAvshālōm has shearers at [[Baʿal-Ḥatsor|Baʿal-Ḥātsōř]], he invites all the sons of the **mèlèkh** there, and there [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] dies (*2 Samuel* 13:23-29). The murder takes place ==in the middle of a shearing feast== — the verb is **gāzaz**.
 
-He flees for three years to [[Geshur|Gəshūř]]. A woman from [[Teqoaʿ|Təqōaʿ]], sent by [[Yōʾāv]], obtains his return. Then he sits down every morning near the gate. To every man who comes to the **mèlèkh** for a **mishpāt**, he says that he would rule in his favour, if he were judge. “*And ʾAvshālōm stole the **lév** of the men of [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 15:6).
+He flees for three years to [[Geshur|Gəshūř]]. A woman from [[Teqoaʿ|Təqōaʿ]], sent by [[Yōʾāv]], obtains his return. Then he sits down every morning near the gate. To every man who comes to the **mèlèkh** for a **mishpāt**, he says that he would rule in his favour, if he were judge. “*And ʾAvshālōm stole the **lév** of the men of [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 15:6).
 
 The revolt breaks out in [[Ḥevron|Ḥèvřōn]]. [[Dāwid]] leaves the city on foot, his head covered, weeping, by the ascent of the Olives (*2 Samuel* 15:30).
 
@@ -51,3 +51,5 @@ His father: [[Dāwid]]. The one who brings him back and the one who kills him: [
 ## Source
 
 53 · אַבְשָׁלוֹם
+
+Nature : personne

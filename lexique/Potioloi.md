@@ -33,3 +33,5 @@ L'étape d'avant : [[Region|Rēgion]]. Sur la route de [[Rome|Rōmē]] : [[Appio
 ## Source
 
 G4223 · Ποτίολοι
+
+Nature : lieu

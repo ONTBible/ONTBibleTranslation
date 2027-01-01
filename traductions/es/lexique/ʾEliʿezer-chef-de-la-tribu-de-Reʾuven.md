@@ -14,7 +14,7 @@
 
 ## Al frente de las tribus
 
-Después de los comandantes del ejército, el libro da un jefe para cada tribu de [[Yisraʾel|Yisřāʾél]]. La lista empieza por [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el hijo mayor de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su jefe es ʾĔlīʿèzèř, hijo de [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Crónicas* 27:16). Esta tribu vive al oriente del [[Yarden|Yařdén]]. La lista está colocada junto a un censo del pueblo que [[Yoʾav|Yōʾāv]] empezó y nunca terminó (*1 Crónicas* 27:24).
+Después de los comandantes del ejército, el libro da un jefe para cada tribu de [[Yisraʾel|YisřāʾÉl]]. La lista empieza por [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el hijo mayor de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su jefe es ʾĔlīʿèzèř, hijo de [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Crónicas* 27:16). Esta tribu vive al oriente del [[Yarden|Yařdén]]. La lista está colocada junto a un censo del pueblo que [[Yoʾav|Yōʾāv]] empezó y nunca terminó (*1 Crónicas* 27:24).
 
 ## Ver también
 
@@ -46,3 +46,5 @@ Otras diez personas lo llevan.
 — · אֱלִיעֶזֶר
 
 Varias personas llevan este nombre; el número 461 es el de todas ellas.
+
+Nature : personne

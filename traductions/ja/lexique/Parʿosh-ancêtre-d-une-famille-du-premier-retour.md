@@ -18,15 +18,15 @@
 
 ## 一族のその後
 
-みなが出発したわけではありませんでした。のちに、Pařʿosh（パㇽʿオㇱ）の別の150人が、[[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]（ゼ˘ッハㇽヤー）に率いられて、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに旅に出ます（*エズラ記* 8:3）。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）では、よその国の女性との結婚を調べたとき、この一族から七人が見つかります。最初に名を挙げられるのは[[Ramyah|Řamyāh]]（ラㇺヤー）です（*エズラ記* 10:25）。Pařʿosh（パㇽʿオㇱ）の息子の一人[[Pedayah-fils-de-Parʿosh|Pədāyāh]]（ペ˘ダーヤー）も、町の城壁を立て直すために働きます（*ネヘミヤ記* 3:25）。同じ一族の人かもしれません。
+みなが出発したわけではありませんでした。のちに、Pařʿosh（パㇽʿオㇱ）の別の150人が、[[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]]（ゼ˘ッハㇽヤー）に率いられて、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに旅に出ます（*エズラ記* 8:3）。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）では、よその国の女性との結婚を調べたとき、この一族から七人が見つかります。最初に名を挙げられるのは[[Ramyah|ŘamYāh]]（ラㇺヤー）です（*エズラ記* 10:25）。Pařʿosh（パㇽʿオㇱ）の息子の一人[[Pedayah-fils-de-Parʿosh|PədāYāh]]（ペ˘ダーヤー）も、町の城壁を立て直すために働きます（*ネヘミヤ記* 3:25）。同じ一族の人かもしれません。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（パㇽʿオㇱ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の先祖]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（パㇽʿオㇱ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh（パㇽʿオㇱ）、Pədāyāh（ペ˘ダーヤー）の父]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（パㇽʿオㇱ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の先祖]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（パㇽʿオㇱ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh（パㇽʿオㇱ）、PədāYāh（ペ˘ダーヤー）の父]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · פַּרְעֹשׁ
 
 この名を持つ人は何人もいます。6551番は、その全員に共通の番号です。
+
+Nature : personne · peuple

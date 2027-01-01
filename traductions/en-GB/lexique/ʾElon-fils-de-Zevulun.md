@@ -15,20 +15,20 @@
 
 ʾÉlōn is the second of the three sons of [[Zevulun|Zəvūlun]]. He makes the journey to [[Mitsrayim|Mitsřayim]] with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s family (*Genesis* 46:14). When the people camp near the [[Yarden|Yařdén]], his descendants are a clan, “*the clan of the ʾÉlonī*” (*Numbers* 26:26).
 
-Long afterwards, another [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], of the same tribe, leads [[Yisraʾel|Yisřāʾél]] for ten years (*Judges* 12:11). The book does not say whether he was of this clan.
+Long afterwards, another [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], of the same tribe, leads [[Yisraʾel|YisřāʾÉl]] for ten years (*Judges* 12:11). The book does not say whether he was of this clan.
 
 ## See also
 
 House: [[Zevulun|Zəvūlun]], the father.
 
-Brothers: [[Sered|Sèřèd]] and [[Yaḥleʾel|Yaḥləʾél]].
+Brothers: [[Sered|Sèřèd]] and [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## The same name
 
 Two other people bear it.
 
 - [[ʾElon-le-Ḥitti|ʾÉlon, the Ḥittī]]
-- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, who judges Yisřāʾél]]
+- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, who judges YisřāʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · אֵלוֹן
 
 Several people bear this name; the number 356 belongs to all of them.
+
+Nature : personne

@@ -30,7 +30,7 @@ Die Erzählung beschreibt dann, was den Besitzer wechselt, so genau wie ein Kauf
 
 ## Sein Name bleibt an dem Feld haften
 
-ʿÈfřōn tritt nicht mehr auf, aber man sagt weiterhin „*das Feld von ʿÈfřōn*“. [[Yitsḥaq|Yitsḥāq]] und [[Yishmaʿeʾl|Yishmāʿéʾl]] begraben dort ihren Vater [[ʾAvraham|ʾAvřāhām]] (*Genesis* 25:9).
+ʿÈfřōn tritt nicht mehr auf, aber man sagt weiterhin „*das Feld von ʿÈfřōn*“. [[Yitsḥaq|Yitsḥāq]] und [[Yishmaʿeʾl|YishmāʿÉʾl]] begraben dort ihren Vater [[ʾAvraham|ʾAvřāhām]] (*Genesis* 25:9).
 
 Viel später liegt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] in [[Mitsrayim|Mitsřayim]] im Sterben. Er bittet seine Söhne, ihn „*in die Höhle auf dem Feld von ʿÈfřōn, dem [[Ḥitti|Ḥittī]]*“ zu bringen (*Genesis* 49:29). Er zählt auf, wer dort ruht: [[ʾAvraham|ʾAvřāhām]] und [[Sarah|Sāřāh]], [[Yitsḥaq|Yitsḥāq]] und [[Rivqah|Řivqāh]], und [[Leʾah|Léʾāh]]. Seine Söhne machen die Reise und legen auch ihn dort nieder (*Genesis* 50:13).
 
@@ -49,3 +49,5 @@ Das Haus: [[Tsoḥar|Tsoḥař]], der Vater.
 — · עֶפְרוֹן
 
 Die Nummer 6085 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

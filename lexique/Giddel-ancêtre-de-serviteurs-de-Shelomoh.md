@@ -32,3 +32,5 @@ Une autre personne le porte.
 — · גִּדֵּל
 
 Plusieurs personnes portent ce nom ; le numéro 1435 est le leur à toutes.
+
+Nature : personne

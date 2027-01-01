@@ -1,4 +1,4 @@
-# Pařʿosh, padre de Pədāyāh
+# Pařʿosh, padre de PədāYāh
 
 ## Pronunciación
 
@@ -14,19 +14,19 @@
 
 ## Un animal pequeño, una familia grande
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]], uno de los constructores de la muralla, es «*hijo de Pařʿosh*» (*Nehemías* 3:25). Es quizá su padre. Es quizá también el antepasado de su familia: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|los hijos de Pařʿosh]] son los primeros en la lista de la gente vuelta de [[Bavel|Bāvèl]], y son dos mil ciento setenta y dos (*Esdras* 2:3). El nombre del más pequeño de los insectos lo llevaba, pues, una de las familias más grandes.
+[[Pedayah-fils-de-Parʿosh|PədāYāh]], uno de los constructores de la muralla, es «*hijo de Pařʿosh*» (*Nehemías* 3:25). Es quizá su padre. Es quizá también el antepasado de su familia: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|los hijos de Pařʿosh]] son los primeros en la lista de la gente vuelta de [[Bavel|Bāvèl]], y son dos mil ciento setenta y dos (*Esdras* 2:3). El nombre del más pequeño de los insectos lo llevaba, pues, una de las familias más grandes.
 
 ## Ver también
 
-Su hijo: [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Su hijo: [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, antepasado de una familia del primer regreso]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, antepasado de Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, antepasado de ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · פַּרְעֹשׁ
 
 Varias personas llevan este nombre; el número 6551 es el de todas ellas.
+
+Nature : personne · peuple

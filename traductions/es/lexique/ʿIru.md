@@ -31,3 +31,5 @@ Sus hermanos y hermanas: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʾElah-fi
 ## Source
 
 5900 · עִירוּ
+
+Nature : personne

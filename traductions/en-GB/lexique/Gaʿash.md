@@ -32,3 +32,5 @@ The one who rests close by: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. The one who
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

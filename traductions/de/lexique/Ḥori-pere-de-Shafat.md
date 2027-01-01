@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · חוֹרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2753 gehört ihnen allen.
+
+Nature : personne

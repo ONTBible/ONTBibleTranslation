@@ -20,8 +20,8 @@
 When a **mèlèkh** dies, the book often says where to read the rest of his story. Three times, it sends the reader to ʿIddō:
 
 - for the end of [[Shelomoh|Shəlomoh]], to his visions “*about [[Yarovʿam|Yāřovʿām]], son of [[Nevat|Nəvāt]]*” (*2 Chronicles* 9:29);
-- for [[Reḥavʿam|Řəḥavʿām]], to a writing where he is cited with the **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] (*2 Chronicles* 12:15);
-- for [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], to his *midřāsh*, a story that searches and explains (*2 Chronicles* 13:22).
+- for [[Reḥavʿam|Řəḥavʿām]], to a writing where he is cited with the **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]] (*2 Chronicles* 12:15);
+- for [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], to his *midřāsh*, a story that searches and explains (*2 Chronicles* 13:22).
 
 None of these texts has come down to us.
 
@@ -47,3 +47,5 @@ One other person bears it.
 — · עִדּוֹ
 
 Several people bear this name; the number 5714 belongs to all of them.
+
+Nature : personne

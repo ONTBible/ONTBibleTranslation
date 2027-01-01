@@ -14,7 +14,7 @@
 
 ## La única mujer nombrada del libro
 
-Shəlomīth es de la tribu de [[Dan|Dān]]. Tuvo un hijo con un hombre de [[Mitsrayim|Mitsřayim]]. Un día, en el campamento, ese hijo se pelea con un hombre de [[Yisraʾel|Yisřāʾél]]. Pronuncia el **shém** de **YHWH** y maldice (*Levítico* 24:11).
+Shəlomīth es de la tribu de [[Dan|Dān]]. Tuvo un hijo con un hombre de [[Mitsrayim|Mitsřayim]]. Un día, en el campamento, ese hijo se pelea con un hombre de [[Yisraʾel|YisřāʾÉl]]. Pronuncia el **shém** de **YHWH** y maldice (*Levítico* 24:11).
 
 Lo tienen encerrado hasta saber qué decide **YHWH**. Luego lo llevan fuera del campamento, y el pueblo lo mata a pedradas (*Levítico* 24:23). El relato calla el nombre del hijo y da el de la madre. No dice qué es de ella.
 
@@ -29,7 +29,7 @@ Otras cuatro personas lo llevan.
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth, hijo o hija de Řəḥavʿām]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, hija de Zəřubbāvèl]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth, hijo de Yitshāř]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, hijo de Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, hijo de YōsifYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras cuatro personas lo llevan.
 — · שְׁלֹמִית
 
 Varias personas llevan este nombre; el número 8019 es el de todas ellas.
+
+Nature : personne

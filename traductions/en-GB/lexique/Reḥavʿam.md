@@ -17,7 +17,7 @@
 
 ## “Lighten our load”
 
-[[Shelomoh|Shəlomoh]] is dead. His son Řəḥavʿām is forty-one years old. He goes to [[Shekhem|Shəkhèm]], where all [[Yisraʾel|Yisřāʾél]] has come to make him **mèlèkh**.
+[[Shelomoh|Shəlomoh]] is dead. His son Řəḥavʿām is forty-one years old. He goes to [[Shekhem|Shəkhèm]], where all [[Yisraʾel|YisřāʾÉl]] has come to make him **mèlèkh**.
 
 The people set a condition. [[Shelomoh|Shəlomoh]] imposed hard labour on them: “*Your father made our yoke heavy to bear*”. Let him lighten it, and they will serve him (*1 Kings* 12:4). A yoke is the piece of wood that is put on the necks of oxen. Řəḥavʿām asks for three days.
 
@@ -27,15 +27,15 @@ First he questions the elders, who used to advise his father. Answer them with *
 
 On the third day, [[Yarovʿam|Yāřovʿām]] and the people come back. Řəḥavʿām speaks like the young men: “*My father corrected you with whips; I will correct you with scorpions*” (*1 Kings* 12:14).
 
-The answer comes at once: “*What share do we have in [[Dawid|Dāwid]]? To your tents, [[Yisraʾel|Yisřāʾél]]!*” (*1 Kings* 12:16). And everyone goes home.
+The answer comes at once: “*What share do we have in [[Dawid|Dāwid]]? To your tents, [[Yisraʾel|YisřāʾÉl]]!*” (*1 Kings* 12:16). And everyone goes home.
 
 Řəḥavʿām sends them [[ʾAdoram|ʾĂdořām]], the head of forced labour. He is stoned to death. ==The **mèlèkh** jumps onto his chariot and flees to [[Yerushalayim|Yəřūshālayim]].== All he has left is [[Yehudah|Yəhūdāh]], with [[Binyamin|Binyāmin]]. The story adds that this came from **YHWH**, who had announced it to [[Yarovʿam|Yāřovʿām]].
 
 ## A war stopped by a word
 
-He gathers one hundred and eighty thousand men to take back what he has lost. A man of **ʾĔlohīm**, [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]], comes to tell him not to fight against his brothers. Řəḥavʿām listens, and they all go home (*1 Kings* 12:24).
+He gathers one hundred and eighty thousand men to take back what he has lost. A man of **ʾĔlohīm**, [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]], comes to tell him not to fight against his brothers. Řəḥavʿām listens, and they all go home (*1 Kings* 12:24).
 
-He then fortifies fifteen towns, among them [[Beit-Leḥem|Béth Lèḥèm]] and [[Ḥevron|Ḥèvřōn]]. He puts commanders, food and weapons in them (*2 Chronicles* 11:5-12). He has eighteen wives and sixty concubines. The one he loves most is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. He prepares his son [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] to reign after him.
+He then fortifies fifteen towns, among them [[Beit-Leḥem|Béth Lèḥèm]] and [[Ḥevron|Ḥèvřōn]]. He puts commanders, food and weapons in them (*2 Chronicles* 11:5-12). He has eighteen wives and sixty concubines. The one he loves most is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. He prepares his son [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] to reign after him.
 
 ## Shields of bronze
 
@@ -61,7 +61,7 @@ Sisters: [[Tafat|Tāfath]] and [[Basemat|Bāsəmath]].
 
 His wives: [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] and [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 
-Children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## How we know this
 
@@ -74,3 +74,5 @@ Children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥ
 
 7346 · רְחַבְעָם
 G4497 · Ῥοβοάμ
+
+Nature : personne

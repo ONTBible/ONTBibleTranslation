@@ -21,7 +21,7 @@ Shimřāth ends the list of the nine sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]].
 
 House: [[Shimʿi-pere-de-Yaqim|Shimʿī]], the father.
 
-Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]] and [[Beraʾyah|Bəřāʾyāh]].
+Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]] and [[Beraʾyah|BəřāʾYāh]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]]
 ## Source
 
 8119 · שִׁמְרָת
+
+Nature : personne

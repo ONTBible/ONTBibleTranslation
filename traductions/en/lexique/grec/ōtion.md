@@ -12,7 +12,7 @@ The (*ōtion* / ὠτίον) is the ear. By its form, the word says “little ea
 
 *Luke* shows this in two verses. One of those around [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes off the right ear of the servant of the **kohén gādōl**, and *Luke* writes *ous* (*Luke* 22:50). In the next verse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stops his followers, “*and, touching* the ōtiou, *he healed him*” (*Luke* 22:51). All three uses of the word speak of that same ear.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the 11 uses compared all stand for (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). Hebrew has a beautiful way of saying that someone reveals a secret: “**YHWH** *had uncovered the ear of* [[Shemuʾel|Shəmūʾél]]” (*1 Samuel* 9:15). The Greek keeps *ōtion* there.
+In the Septuagint, the Greek translation of the Hebrew Bible, the 11 uses compared all stand for (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). Hebrew has a beautiful way of saying that someone reveals a secret: “**YHWH** *had uncovered the ear of* [[Shemuʾel|ShəmūʾÉl]]” (*1 Samuel* 9:15). The Greek keeps *ōtion* there.
 
 ## How we know this
 

@@ -54,3 +54,5 @@ Zwei weitere Personen tragen ihn.
 — · עֻזָּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5798 gehört ihnen allen.
+
+Nature : personne

@@ -19,7 +19,7 @@ En el texto, [[Ḥamat|Ḥămāth]] sirve sobre todo de punto de referencia. [[L
 
 ## El ir y venir de los exiliados
 
-Más tarde, Asiria desplaza a los pueblos. Gentes de [[Ḥamat|Ḥămāth]] son instaladas en [[Shomron|Shoməřōn]], en lugar de los hijos de [[Yisraʾel|Yisřāʾél]] (*2 Reyes* 17:24). Y *Isaías* 11:11 habla de aquellos que **YHWH** irá a buscar, justamente a [[Ḥamat|Ḥămāth]].
+Más tarde, Asiria desplaza a los pueblos. Gentes de [[Ḥamat|Ḥămāth]] son instaladas en [[Shomron|Shoməřōn]], en lugar de los hijos de [[Yisraʾel|YisřāʾÉl]] (*2 Reyes* 17:24). Y *Isaías* 11:11 habla de aquellos que **YHWH** irá a buscar, justamente a [[Ḥamat|Ḥămāth]].
 
 ==El mojón del país se ha convertido en un lugar de exilio.== Y en un lugar del que se vuelve.
 
@@ -37,3 +37,5 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥam|Ḥām]], su abuelo; sus herm
 ## Source
 
 2577 · הַחֲמָתִי
+
+Nature : peuple

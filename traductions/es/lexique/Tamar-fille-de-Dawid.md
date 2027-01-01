@@ -18,7 +18,7 @@ Tāmāř es la hija de [[Dawid|Dāwid]] y la hermana de [[ʾAvshalom|ʾAvshālō
 
 ## Lo que ella dice
 
-Ella se niega, y habla con claridad. «*No, hermano mío, no me hagas violencia, porque no se actúa así en [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 13:12). Pregunta adónde llevaría su vergüenza. Le dice que se dirija al padre de ambos, el **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] no quiere escucharla. ==Es más fuerte que ella, y la viola== (*2 Samuel* 13:14).
+Ella se niega, y habla con claridad. «*No, hermano mío, no me hagas violencia, porque no se actúa así en [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 13:12). Pregunta adónde llevaría su vergüenza. Le dice que se dirija al padre de ambos, el **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] no quiere escucharla. ==Es más fuerte que ella, y la viola== (*2 Samuel* 13:14).
 
 Inmediatamente después, empieza a odiarla. Le ordena que se vaya. Ella protesta otra vez: echarla sería peor que lo que acaba de hacer (*2 Samuel* 13:16). Él la hace echar fuera, y un servidor cierra la puerta con cerrojo.
 
@@ -38,7 +38,7 @@ No se la vuelve a ver. [[ʾAvshalom|ʾAvshālōm]] tendrá una hija, que se llam
 
 Su casa: [[Dawid|Dāwid]], su padre.
 
-Sus hermanos: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] y [[ʾElishuaʿ|ʾĔlīshūaʿ]], y otros.
+Sus hermanos: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] y [[ʾElishuaʿ|ʾĔlīshūaʿ]], y otros.
 
 ## El mismo nombre
 
@@ -59,3 +59,5 @@ Otras dos personas lo llevan.
 — · תָּמָר
 
 Varias personas llevan este nombre; el número 8559 es el de todas ellas.
+
+Nature : personne

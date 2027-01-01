@@ -54,3 +54,5 @@ Los que viven después de la puerta: [[Ḥawwāh]], [[Qayin]] en el país de [[N
 ## Source
 
 5731 b · עֵדֶן
+
+Nature : lieu

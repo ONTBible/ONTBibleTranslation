@@ -13,7 +13,7 @@
 
 Quand un proche meurt, il y a la peine, et il y a le deuil que l'on mène devant tous. (*penthos* / πένθος) dit la peine, et surtout celle qu'on a pour un mort. En grec, « faire un *penthos* », c'est tenir un deuil public. Les dictionnaires le rapprochent de *paskhō*, « subir ».
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours, douze fois sur quatorze, pour (*ʾévèl* / אֵבֶל | *penthos* / πένθος), le deuil. C'est le temps qui passe avant que [[Dawid|Dāwid]] fasse venir chez lui la femme d'[[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] (*2 Samuel* 11:27).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours, douze fois sur quatorze, pour (*ʾévèl* / אֵבֶל | *penthos* / πένθος), le deuil. C'est le temps qui passe avant que [[Dawid|Dāwid]] fasse venir chez lui la femme d'[[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] (*2 Samuel* 11:27).
 
 ### Celle qui n'en verra pas
 

@@ -32,3 +32,5 @@
 ## Source
 
 4407 · בֵּית מִלֹּא
+
+Nature : lieu

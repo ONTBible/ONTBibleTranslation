@@ -57,3 +57,5 @@ Eine weitere Person trägt ihn.
 — · עָדָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5711 gehört ihnen allen.
+
+Nature : personne

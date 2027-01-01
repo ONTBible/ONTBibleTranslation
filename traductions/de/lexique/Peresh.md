@@ -32,3 +32,5 @@ Die Geschwister: [[Gilʿad-fils-de-Makhir|Gilʿād]], [[Sharesh|Shāřèsh]] und
 ## Source
 
 6570 · פֶּרֶשׁ
+
+Nature : personne

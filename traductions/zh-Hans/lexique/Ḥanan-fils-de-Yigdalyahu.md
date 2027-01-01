@@ -1,4 +1,4 @@
-# Ḥānān（海¯纳¯恩），Yigdalyāhū（易格达勒雅¯胡¯）的儿子
+# Ḥānān（海¯纳¯恩），YigdalYāhū（易格达勒雅¯胡¯）的儿子
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 他儿子们的房间
 
-**YHWH** 的家四周有许多房间。其中一间叫“*Ḥānān（海¯纳¯恩）儿子们的房间*”（*耶利米书* 35:4）。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）就是在那里请 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（嘞桦¯维¯姆）坐下，给他们酒喝，他们却不喝。
+**YHWH** 的家四周有许多房间。其中一间叫“*Ḥānān（海¯纳¯恩）儿子们的房间*”（*耶利米书* 35:4）。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）就是在那里请 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（嘞桦¯维¯姆）坐下，给他们酒喝，他们却不喝。
 
 “儿子”可以指他的孩子，也可以指聚在他身边的学生。不管是哪一种，能在这个地方有一间房，一定是受人敬重的：它就挨着 **sāřīm**（萨¯哩¯姆）的房间，他们是国中的高官。
 
 ## 另见
 
-家人：父亲 [[Yigdalyahu|Yigdalyāhū]]（易格达勒雅¯胡¯）。
+家人：父亲 [[Yigdalyahu|YigdalYāhū]]（易格达勒雅¯胡¯）。
 
 ## 同名的人
 
@@ -27,7 +27,7 @@
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（海¯纳¯恩），圣殿仆役的祖先]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（海¯纳¯恩），Qayyāfāʾ（喀伊雅¯法¯′）的岳父]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（海¯纳¯恩），名字排在 Pəlatyāh（珀拉特雅¯°）后面的首领]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（海¯纳¯恩），名字排在 PəlatYāh（珀拉特雅¯°）后面的首领]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（海¯纳¯恩），Maʿăkhāh（玛亚˘桦¯°）的孩子]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān（海¯纳¯恩），ʾĀtsél（阿¯采勒）的儿子]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān（海¯纳¯恩），Shāshāq（沙¯沙¯刻）的儿子]]
@@ -46,3 +46,5 @@
 — · חָנָן
 
 叫这个名字的不止一个人；编号 2605 是他们共用的。
+
+Nature : personne

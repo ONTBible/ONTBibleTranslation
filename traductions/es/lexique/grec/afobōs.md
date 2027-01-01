@@ -10,7 +10,7 @@
 
 *Fobos* es el miedo. Con la *a-* que quiere decir «sin», y la terminación que dice la manera, se obtiene (*afobōs* / ἀφόβως): sin tener miedo.
 
-Para [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], es la vida de un pueblo al que el enemigo ya no amenaza: arrancado de su mano, puede servir a **ʾĔlohīm** *afobōs* (*Lucas* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] lo pide para [[Timoteos|Timotheos]], que debe pasar por [[Korinthos]]: «*procuren que esté* afobōs *entre ustedes*» (*1 Corintios* 16:10). Esta vez, quienes podrían dar miedo son los que lo reciben.
+Para [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], es la vida de un pueblo al que el enemigo ya no amenaza: arrancado de su mano, puede servir a **ʾĔlohīm** *afobōs* (*Lucas* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] lo pide para [[Timoteos|Timotheos]], que debe pasar por [[Korinthos]]: «*procuren que esté* afobōs *entre ustedes*» (*1 Corintios* 16:10). Esta vez, quienes podrían dar miedo son los que lo reciben.
 
 ### Cuando habría que temer
 

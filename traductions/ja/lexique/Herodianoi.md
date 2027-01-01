@@ -38,3 +38,5 @@
 ## Source
 
 G2265 · Ἡρῳδιανοί
+
+Nature : peuple

@@ -34,7 +34,7 @@ Mattān（マッターン）は[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（�
 ほかに2人がこの名を持っています。
 
 - [[Mattan-kohen-du-Baʿal|Mattān（マッターン）、Baʿal（バʿアㇽ゚）のkohén（コヘーン）]]
-- [[Mattan-pere-de-Shefatyah|Mattān（マッターン）、Shəfatyāh（シェ˘ファㇳヤー）の父]]
+- [[Mattan-pere-de-Shefatyah|Mattān（マッターン）、ShəfatYāh（シェ˘ファㇳヤー）の父]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@ Mattān（マッターン）は[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（�
 G3157 · Ματθάν
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

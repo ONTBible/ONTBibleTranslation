@@ -1,4 +1,4 @@
-# Lāʾél
+# LāʾÉl
 
 ## Pronunciation
 
@@ -8,13 +8,13 @@
 
 ## The **Shém**
 
-(*Lāʾél* / לָאֵל). The name means “to **ʾÉl**”, that is, “who belongs to **ʾÉl**”.
+(*LāʾÉl* / לָאֵל). The name means “to **ʾÉl**”, that is, “who belongs to **ʾÉl**”.
 
 ## A name of two syllables
 
 Two small words are enough to make it: *lā*, “to”, and **ʾÉl**, God.
 
-Lāʾél is of the family of [[Gereshon|Géřəshōn]], in the tribe of [[Lewi|Léwī]]. He is known from a single verse, where he is the father of [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]] (*Numbers* 3:24). His son leads those who fold and carry the cloths of the tent of **YHWH** in the desert.
+LāʾÉl is of the family of [[Gereshon|Géřəshōn]], in the tribe of [[Lewi|Léwī]]. He is known from a single verse, where he is the father of [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]] (*Numbers* 3:24). His son leads those who fold and carry the cloths of the tent of **YHWH** in the desert.
 
 ## See also
 
@@ -28,3 +28,5 @@ Son: [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]].
 ## Source
 
 3815 · לָאֵל
+
+Nature : personne

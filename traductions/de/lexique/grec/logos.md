@@ -17,7 +17,7 @@ Die Philosophen haben darauf aufgebaut. Für Aristoteles ist der Mensch das einz
 
 ### In neun von zehn Fällen ein dāvāř
 
-Vergleicht man die Septuaginta mit dem Hebräischen, dann steht *logos* 738-mal einem hebräischen Wort gegenüber, und 668-mal ist es **dāvāř**: ==in neun von zehn Fällen==. Als [[Yirmeyahu|Yiřməyāhū]] erzählt, wie er gerufen wurde, heißt es: „*Es geschah der* **dāvāř** *von* **YHWH** *zu mir hin*“ (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jeremia* 1:4, und im Griechischen steht *logos kuriou*.
+Vergleicht man die Septuaginta mit dem Hebräischen, dann steht *logos* 738-mal einem hebräischen Wort gegenüber, und 668-mal ist es **dāvāř**: ==in neun von zehn Fällen==. Als [[Yirmeyahu|YiřməYāhū]] erzählt, wie er gerufen wurde, heißt es: „*Es geschah der* **dāvāř** *von* **YHWH** *zu mir hin*“ (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jeremia* 1:4, und im Griechischen steht *logos kuriou*.
 
 [[Mikhah|Mīkhāh]] setzt es neben die *tōřāh*, in zwei genau parallelen Zeilen: „*Aus* [[Tsiyyon|Tsiyyōn]] *wird die* torah *hervorgehen und der* **dāvāř** *von* **YHWH** *aus* [[Yerushalayim|Yəřūshālayim]]“ (*kī mi-Tsiyyōn tétséʾ thōřāh ū-dəvař YHWH mīřūshālayim* / כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר יְהוָה מִירוּשָׁלִָם), *Micha* 4:2. Das Griechische schreibt hier *nomos* und *logos*.
 

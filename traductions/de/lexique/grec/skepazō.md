@@ -10,7 +10,7 @@
 
 Eine Decke über jemandem, ein Schutz vor der Hitze, eine Rüstung am Körper: bedecken, um zu schützen, das ist (*skepazō* / σκεπάζω). Das Verb passt auch zu einem mächtigen Mann, der einen anderen in Schutz nimmt.
 
-**ʾĔlohīm** hat aus dem Garten drei Tücher aus feinem Leinen und Seide holen lassen. Er sagt zu [[Mikhaʾel|Mīkhāʾél]] und zu drei anderen **malʾākhīm**: „Bedeckt *mit den Tüchern den Körper* von [[ʾadam|ʾĀdām]]“ (*Apokalypse des Mose*, Kapitel 40). Sie sollen auch duftendes Öl über ihn gießen. Danach bringt man den Körper von [[Hevel|Hèvèl]], und für ihn nimmt man andere Tücher.
+**ʾĔlohīm** hat aus dem Garten drei Tücher aus feinem Leinen und Seide holen lassen. Er sagt zu [[Mikhaʾel|MīkhāʾÉl]] und zu drei anderen **malʾākhīm**: „Bedeckt *mit den Tüchern den Körper* von [[ʾadam|ʾĀdām]]“ (*Apokalypse des Mose*, Kapitel 40). Sie sollen auch duftendes Öl über ihn gießen. Danach bringt man den Körper von [[Hevel|Hèvèl]], und für ihn nimmt man andere Tücher.
 
 ## Woher wir das wissen
 

@@ -1,4 +1,4 @@
-# Yaʾăzanyāhū
+# YaʾăzanYāhū
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). El nombre significa «Yāhū oye». *Yāhū* es una forma corta de **YHWH**.
+(*YaʾăzanYāhū* / יַאֲזַנְיָהוּ). El nombre significa «Yāhū oye». *Yāhū* es una forma corta de **YHWH**.
 
 ## En la cámara oscura
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] está en [[Bavel|Bāvèl]], y se ve transportado al templo de [[Yerushalayim|Yəřūshālayim]]. Cava un agujero en un muro, encuentra una puerta, entra. Todo alrededor, hay animales que se arrastran e ídolos grabados en la pared.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] está en [[Bavel|Bāvèl]], y se ve transportado al templo de [[Yerushalayim|Yəřūshālayim]]. Cava un agujero en un muro, encuentra una puerta, entra. Todo alrededor, hay animales que se arrastran e ídolos grabados en la pared.
 
-Setenta ancianos de [[Yisraʾel|Yisřāʾél]] están de pie ante esas imágenes, cada uno con su incensario en la mano. En medio de ellos, a uno solo se lo nombra: Yaʾăzanyāhū (*Ezequiel* 8:11). Se dicen: «**YHWH** *no nos ve*» (*Ezequiel* 8:12). ==El hombre cuyo nombre dice que **YHWH** oye está entre ellos.==
+Setenta ancianos de [[Yisraʾel|YisřāʾÉl]] están de pie ante esas imágenes, cada uno con su incensario en la mano. En medio de ellos, a uno solo se lo nombra: YaʾăzanYāhū (*Ezequiel* 8:11). Se dicen: «**YHWH** *no nos ve*» (*Ezequiel* 8:12). ==El hombre cuyo nombre dice que **YHWH** oye está entre ellos.==
 
 ## Ver también
 
@@ -34,3 +34,5 @@ Su casa: [[Shafan-pere-de-Yaʾazanyahu|Shāfān]], su padre.
 — · יַאֲזַנְיָהוּ
 
 Varias personas llevan este nombre; el número 2970 es el de todas ellas.
+
+Nature : personne

@@ -18,7 +18,7 @@
 
 Gibbəthōn se le da a la tribu de [[Dan|Dān]] (*Josué* 19:44), y después a los hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:23). Pero más tarde está en manos de los [[Pelishtim|Pəlishtīm]].
 
-[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], viene a rodearla con todo su ejército. [[Baʿshaʾ|Baʿshāʾ]] lo mata allí, delante de los muros, y reina en su lugar (*1 Reyes* 15:27-28).
+[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], viene a rodearla con todo su ejército. [[Baʿshaʾ|Baʿshāʾ]] lo mata allí, delante de los muros, y reina en su lugar (*1 Reyes* 15:27-28).
 
 Pasan veinticuatro años. El ejército acampa de nuevo ante Gibbəthōn. Llega una noticia al campamento: [[Zimri-melekh-pendant-sept-jours|Zimřī]] ha matado al **mèlèkh**, en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. ==Ese mismo día, entre las tiendas, los soldados hacen **mèlèkh** a su comandante, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]].== Él levanta el asedio y marcha sobre [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] (*1 Reyes* 16:15-17).
 
@@ -37,3 +37,5 @@ Los que la asedian: [[Nadav-fils-de-Yarovʿam|Nādāv]], [[ʿOmri-melekh-d-Yisra
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

@@ -35,3 +35,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater; [[Ḥām]], der Großvater; die Br�
 6786 · צְמָרִי
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „der“: הַצְּמָרִי, zum Beispiel in *Genesis* 10:18. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie genau so.
+
+Nature : peuple

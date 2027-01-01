@@ -15,7 +15,7 @@
 
 ## El montón de piedras
 
-[[Yeriḥo|Yəřīḥō]] ha caído. No se debía tomar nada de ella. Un hombre, [[ʿAkhan|ʿĀkhān]], escondió bajo su tienda un manto, plata y oro. Por su culpa, [[Yisraʾel|Yisřāʾél]] pierde la batalla siguiente, ante [[ʿAi|ʿAy]].
+[[Yeriḥo|Yəřīḥō]] ha caído. No se debía tomar nada de ella. Un hombre, [[ʿAkhan|ʿĀkhān]], escondió bajo su tienda un manto, plata y oro. Por su culpa, [[Yisraʾel|YisřāʾÉl]] pierde la batalla siguiente, ante [[ʿAi|ʿAy]].
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lo hace subir a este valle, con los suyos y todo lo que tiene. Le dice: «*¿Por qué nos has turbado? **YHWH** te turbará en este día*» (*Josué* 7:25). Lo apedrean. El texto añade que «*los*» queman y que «*los*» apedrean: a los suyos también, parece. Levantan sobre él un gran montón de piedras. ==El verbo se convierte en el nombre del lugar.==
 
@@ -40,3 +40,5 @@ El que muere allí: [[ʿAkhan|ʿĀkhān]]. La ciudad vecina: [[Yeriḥo|Yəřī�
 ## Source
 
 5911 · עָכוֹר
+
+Nature : lieu

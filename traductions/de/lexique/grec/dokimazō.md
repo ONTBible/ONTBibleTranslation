@@ -16,7 +16,7 @@ Das Verb hat zwei Schritte, und das Griechische hält sie zusammen: ==auf die Pr
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an elf von dreizehn Stellen für (*bāḥan* / בָּחַן | *dokimazō* / δοκιμάζω), prüfen. Das Bild vom Metall ist dort schon da: „*Du hast uns geprüft,* **ʾĔlohīm**, *du hast uns geschmolzen, wie man Silber schmilzt*“ (*Psalmen* 66:10).
 
-Bei [[Yirmeyahu|Yiřməyāhū]] ist es **YHWH**, der prüft, und er prüft die Nieren und den **lév** (*Jeremia* 11:20). Ganz ähnlich spricht [[Shaʾul-de-Tarsos|Shāʾūl]] von **ʾĔlohīm**, „*der unsere* **lév** dokimazonti“ (*1. Thessalonicher* 2:4). Am Anfang desselben Satzes sagt er, er sei selbst geprüft worden, also für würdig befunden, die gute Nachricht zu empfangen.
+Bei [[Yirmeyahu|YiřməYāhū]] ist es **YHWH**, der prüft, und er prüft die Nieren und den **lév** (*Jeremia* 11:20). Ganz ähnlich spricht [[Shaʾul-de-Tarsos|Shāʾūl]] von **ʾĔlohīm**, „*der unsere* **lév** dokimazonti“ (*1. Thessalonicher* 2:4). Am Anfang desselben Satzes sagt er, er sei selbst geprüft worden, also für würdig befunden, die gute Nachricht zu empfangen.
 
 ### Jeder soll es tun
 

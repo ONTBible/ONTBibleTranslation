@@ -26,3 +26,5 @@ Nākhōn（ナーッホーン）は、この麦打ち場の持ち主かもしれ
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

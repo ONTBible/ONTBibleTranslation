@@ -24,3 +24,5 @@
 ## Source
 
 6483 · פִּצֵּץ
+
+Nature : personne

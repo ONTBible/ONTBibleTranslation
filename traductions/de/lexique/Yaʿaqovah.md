@@ -28,3 +28,5 @@ Er ist das Oberhaupt einer Sippe von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], ei
 ## Source
 
 3291 · יַעֲקֹבָה
+
+Nature : personne

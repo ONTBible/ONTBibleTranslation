@@ -28,7 +28,7 @@ When the family leaves for [[Mitsrayim|Mitsřayim]], sixteen people descended fr
 
 ## See also
 
-**ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+**ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Children: [[Gad-fils-de-Yaʿaqov|Gād]] and [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
@@ -41,3 +41,5 @@ Children: [[Gad-fils-de-Yaʿaqov|Gād]] and [[ʾAsher-fils-de-Yisraʾel|ʾĀshé
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

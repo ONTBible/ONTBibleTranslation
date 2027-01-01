@@ -37,3 +37,5 @@
 ## Source
 
 G675 · Ἀππίου Φόρον
+
+Nature : lieu

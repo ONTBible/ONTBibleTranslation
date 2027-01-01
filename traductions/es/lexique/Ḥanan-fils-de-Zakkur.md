@@ -13,9 +13,9 @@
 
 ## Un hombre del que uno se fía
 
-Los [[Lewi|Ləwiyyim]] ya no recibían su parte. Para comer, habían dejado el santuario y vuelto al trabajo de los campos (*Nehemías* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] los hace volver, y el pueblo trae de nuevo el grano, el vino nuevo y el aceite.
+Los [[Lewi|Ləwiyyim]] ya no recibían su parte. Para comer, habían dejado el santuario y vuelto al trabajo de los campos (*Nehemías* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] los hace volver, y el pueblo trae de nuevo el grano, el vino nuevo y el aceite.
 
-Hacen falta entonces hombres seguros para repartir. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] elige a tres, un **kohén**, un escriba y un hombre de [[Lewi|Léwī]]. Les da a Ḥānān para ayudarlos, «*pues eran tenidos por seguros*» (*Nehemías* 13:13).
+Hacen falta entonces hombres seguros para repartir. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] elige a tres, un **kohén**, un escriba y un hombre de [[Lewi|Léwī]]. Les da a Ḥānān para ayudarlos, «*pues eran tenidos por seguros*» (*Nehemías* 13:13).
 
 ## Ver también
 
@@ -27,11 +27,11 @@ Otras nueve personas lo llevan.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, antepasado de servidores del templo]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, suegro de Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, hijo o hija de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, hijo de ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, hijo de Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de YigdalYāhū]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, que explica la tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, que firma antes que ʿĀnān]]
 
@@ -46,3 +46,5 @@ Otras nueve personas lo llevan.
 — · חָנָן
 
 Varias personas llevan este nombre; el número 2605 es el de todas ellas.
+
+Nature : personne

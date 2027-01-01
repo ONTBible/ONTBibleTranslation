@@ -27,7 +27,7 @@ Dann steht es bei [[ʾAvraham|ʾAvřām]], der aufbricht, „*wie* **YHWH** *zu 
 
 *Dibbèř* hat dieselben Buchstaben wie **dāvāř**, das Wort und die Sache. Woher sie kommen, weiß man nicht genau. Manche haben an ein Geräusch gedacht, an Stimmengesumm, dasselbe, das im Namen der Biene steckt, *dəvōřāh*.
 
-Das fünfte Buch beginnt mit beiden: „*Das sind die* **dəvāřīm**, *die* [[Mosheh|Moshèh]] *zu ganz [[Yisraʾel|Yisřāʾél]] redete*“ (Deuteronomium 1:1). Daher sein hebräischer Name, *Dəvāřīm*. ==Ein Mann redet zu einem Volk, bevor er stirbt.==
+Das fünfte Buch beginnt mit beiden: „*Das sind die* **dəvāřīm**, *die* [[Mosheh|Moshèh]] *zu ganz [[Yisraʾel|YisřāʾÉl]] redete*“ (Deuteronomium 1:1). Daher sein hebräischer Name, *Dəvāřīm*. ==Ein Mann redet zu einem Volk, bevor er stirbt.==
 
 In vielen deutschen Bibeln heißt das Buch einfach „5. Mose“. Der andere Name, Deuteronomium, hat eine eigene Geschichte. Der Text verlangt vom König, sich „*eine Abschrift dieser* tōřāh“ zu machen (Deuteronomium 17:18). Die griechischen Übersetzer haben „dieses zweite Gesetz“ verstanden, *deuteronomion*, und dabei ist es geblieben.
 

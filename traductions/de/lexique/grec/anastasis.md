@@ -14,7 +14,7 @@ Jemand saß, lag oder war gefallen, und nun steht er. Das ist (*anastasis* / ἀ
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat es sehr selten: drei verglichene Stellen. Eine davon gibt *qīmāh*, das Aufstehen, wieder (*Klagelieder* 3:63).
 
-[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] bewahrt diesen einfachen Sinn. Er hat das Kind [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf die Arme genommen und sagt: „*Dieser ist da zum Fall und zur* anastasis *vieler in* [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 2:34). Fallen dieselben, bevor sie wieder aufstehen, oder sind es zwei Gruppen? Der Satz sagt es nicht.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] bewahrt diesen einfachen Sinn. Er hat das Kind [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf die Arme genommen und sagt: „*Dieser ist da zum Fall und zur* anastasis *vieler in* [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 2:34). Fallen dieselben, bevor sie wieder aufstehen, oder sind es zwei Gruppen? Der Satz sagt es nicht.
 
 ### Von den Toten aufstehen
 

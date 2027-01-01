@@ -21,7 +21,7 @@ He was held to be the son of [[Merodakh|Məřodākh]], the great god of [[Bavel|
 
 Every year, at the new year, his statue was carried from his city, Borsippa, to [[Bavel|Bāvèl]], so that he could greet his father. It was a feast.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] also shows statues on the road, but they are leaving for exile: “[[Merodakh|Bél]] *has bowed down, Nəvō is collapsing*” (*Isaiah* 46:1). They have been loaded onto animals, and the animals are exhausted. The gods could not save the load: they themselves are being taken away (46:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] also shows statues on the road, but they are leaving for exile: “[[Merodakh|Bél]] *has bowed down, Nəvō is collapsing*” (*Isaiah* 46:1). They have been loaded onto animals, and the animals are exhausted. The gods could not save the load: they themselves are being taken away (46:2).
 
 Then **YHWH** speaks to the house of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. That house he has carried since its mother's womb, and he will carry it until its hair is white (46:3-4). ==They are carried; he carries.==
 
@@ -40,3 +40,5 @@ The one named with him: [[Merodakh|Məřodākh, or Bél]]. The mountain and the 
 5015 b · נְבוֹ
 
 The letter *a* of the same number belongs to the mountain and the towns.
+
+Nature : dieu

@@ -12,9 +12,9 @@
 
 ## A neighbour king behind a murder
 
-Baʿălīs is the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]], east of the [[Yarden|Yařdén]]. Troop commanders come to warn the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: “*Do you really know that Baʿălīs has sent [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] to kill you?*” (*Jeremiah* 40:14).
+Baʿălīs is the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]], east of the [[Yarden|Yařdén]]. Troop commanders come to warn the governor [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]: “*Do you really know that Baʿălīs has sent [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] to kill you?*” (*Jeremiah* 40:14).
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] does not believe them, and he is assassinated. The murderer then takes refuge with the sons of [[ʿAmmon|ʿAmmōn]], which fits the accusation. The text does not say what Baʿălīs hoped to gain from it.
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] does not believe them, and he is assassinated. The murderer then takes refuge with the sons of [[ʿAmmon|ʿAmmōn]], which fits the accusation. The text does not say what Baʿălīs hoped to gain from it.
 
 ## How we know this
 
@@ -25,3 +25,5 @@ Baʿălīs is the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]], east of the 
 ## Source
 
 1185 · בַּעֲלִיס
+
+Nature : personne

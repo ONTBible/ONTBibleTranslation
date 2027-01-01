@@ -22,7 +22,7 @@ Die Frau aus [[Shomron|Shoməřōn]] am Brunnen wartet auf den Gesalbten: „*We
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, benutzt dieses Verb an 145 von 191 Stellen für (*nāgad* / נָגַד | *anangellō* / ἀναγγέλλω), „sagen, erzählen“. Die beiden Verben tun dieselbe Arbeit: Jemand weiß etwas und setzt den anderen ins Bild.
 
-In dem Vers von [[Yeshaʿyahu|Yəshaʿyāhū]], der in *Römer* 15:21 angeführt wird, „*die, denen nichts über ihn* anēngelē *wurde, werden sehen*“, hat der hebräische Text ein anderes Verb, *sāfař* (*Jesaja* 52:15).
+In dem Vers von [[Yeshaʿyahu|YəshaʿYāhū]], der in *Römer* 15:21 angeführt wird, „*die, denen nichts über ihn* anēngelē *wurde, werden sehen*“, hat der hebräische Text ein anderes Verb, *sāfař* (*Jesaja* 52:15).
 
 ## Woher wir das wissen
 

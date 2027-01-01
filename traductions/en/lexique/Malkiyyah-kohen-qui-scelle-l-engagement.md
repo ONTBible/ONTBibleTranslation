@@ -1,4 +1,4 @@
-# Malkiyyāh, kohén who seals the pledge
+# MalkiYYāh, kohén who seals the pledge
 
 ## Pronunciation
 
@@ -9,30 +9,30 @@
 
 ## The **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) means “my king is Yāh”. Yāh is a short form of **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) means “my king is Yāh”. Yāh is a short form of **YHWH**.
 
 ## An old name among the kohănīm
 
-Malkiyyāh is the sixth of the **kohănīm** who put their seal on the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:4 (10:3)). He follows [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]].
+MalkiYYāh is the sixth of the **kohănīm** who put their seal on the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 10:4 (10:3)). He follows [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]].
 
-Long before him, under [[Dawid|Dāwid]], the fifth of the twenty-four groups of **kohănīm** was already called [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh]] (*1 Chronicles* 24:9). The one in the document may descend from him. But this name does not appear on the list of the **kohănīm** of the first return (*Nehemiah* 12:1-7).
+Long before him, under [[Dawid|Dāwid]], the fifth of the twenty-four groups of **kohănīm** was already called [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh]] (*1 Chronicles* 24:9). The one in the document may descend from him. But this name does not appear on the list of the **kohănīm** of the first return (*Nehemiah* 12:1-7).
 
 ## The same name
 
 Twelve other people bear it.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, ancestor of ʾĀsāf]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, ancestor of ʿĂdāyāh]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, standing to the left of ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, son of Řékhāv]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, son of Ḥāřim]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén of the fifth division]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, the goldsmith]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, husband of a foreign woman in the family of Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, first of the name in the family of Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, present at the celebration of the wall]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh, father of the Pashḥūř sent by Tsidqiyyāhū]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, second of the name in the family of Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, ancestor of ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh, ancestor of ʿĂdāYāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, standing to the left of ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh, son of Řékhāv]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh, son of Ḥāřim]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh, kohén of the fifth division]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, the goldsmith]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, husband of a foreign woman in the family of Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, first of the name in the family of Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, present at the celebration of the wall]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh, father of the Pashḥūř sent by TsidqiYYāhū]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, second of the name in the family of Pařʿosh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Twelve other people bear it.
 — · מַלְכִּיָּה
 
 Several people bear this name; the number 4441 belongs to all of them.
+
+Nature : personne

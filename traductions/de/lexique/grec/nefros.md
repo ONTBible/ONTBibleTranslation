@@ -11,7 +11,7 @@
 
 Die Niere, in der Mehrzahl die Nieren: Der (*nefros* / νεφρός) ist zuerst ein Organ. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt mit ihm an allen fünfzehn verglichenen Stellen (*kilyāh* / כִּלְיָה | *nefros* / νεφρός) wieder.
 
-Im Hebräischen stehen die Nieren auch für das Innere: für das, was man will, und das, was man empfindet. Bei [[Yirmeyahu|Yiřməyāhū]] erforscht **YHWH** den **lév** und stellt die Nieren auf die Probe, um jedem nach seinen Taten zu geben (*Jeremia* 17:10). Bis heute prüfen wir jemanden „auf Herz und Nieren“.
+Im Hebräischen stehen die Nieren auch für das Innere: für das, was man will, und das, was man empfindet. Bei [[Yirmeyahu|YiřməYāhū]] erforscht **YHWH** den **lév** und stellt die Nieren auf die Probe, um jedem nach seinen Taten zu geben (*Jeremia* 17:10). Bis heute prüfen wir jemanden „auf Herz und Nieren“.
 
 Der Brief an den **qāhāl** in [[Thuateira]] nimmt den Satz fast wörtlich auf: „*Ich bin es, der die* nefrous *und die* **lév** *erforscht*“ (*Offenbarung* 2:23). Der hier spricht, ist „*der Sohn von* **ʾĔlohīm**“ (2:18).
 

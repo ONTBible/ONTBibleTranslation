@@ -14,7 +14,7 @@ A broken bone, scraped skin: (*suntrimma* / σύντριμμα) is what remains 
 
 In the Septuagint, the Greek translation of the Hebrew Bible, it stands mostly for (*shèvèř* / שֶׁבֶר | *suntrimma* / σύντριμμα), the breaking: 10 of the 16 uses compared.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lines up words of Scripture about people whose feet run to shed blood: “Suntrimma *and misery in their paths*” (*Romans* 3:16). The sentence comes from [[Yeshaʿyahu|Yəshaʿyāhū]], where the Hebrew sets violence and breaking side by side (*Isaiah* 59:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] lines up words of Scripture about people whose feet run to shed blood: “Suntrimma *and misery in their paths*” (*Romans* 3:16). The sentence comes from [[Yeshaʿyahu|YəshaʿYāhū]], where the Hebrew sets violence and breaking side by side (*Isaiah* 59:7).
 
 ## How we know this
 

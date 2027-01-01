@@ -19,7 +19,7 @@ Im Frühling ist alles grün: Er lebt. Im Sommer verbrennt die Sonne das Gras, u
 
 ## Frauen, die am Tor sitzen
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] ist im Exil, weit weg von [[Yerushalayim|Yəřūshālayim]]. Eine Vision versetzt ihn dorthin und zeigt ihm, was im Haus von **YHWH** geschieht.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] ist im Exil, weit weg von [[Yerushalayim|Yəřūshālayim]]. Eine Vision versetzt ihn dorthin und zeigt ihm, was im Haus von **YHWH** geschieht.
 
 Am Nordtor „*saßen die Frauen und beweinten den Tammūz*“ (*Ezechiel* 8:14). Der Vers gibt kein Wort von ihnen wieder.
 
@@ -31,7 +31,7 @@ Der Name ist geblieben. Im jüdischen Kalender liegt der Monat *Tammūz* noch he
 
 ## Siehe auch
 
-Der die Szene sieht: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Andere Kulte, die im selben Haus eingerichtet wurden: [[ʾAsherah|ʾĂshéřāh]].
+Der die Szene sieht: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Andere Kulte, die im selben Haus eingerichtet wurden: [[ʾAsherah|ʾĂshéřāh]].
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Der die Szene sieht: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Andere Kulte, die im selb
 ## Source
 
 8542 · תַּמּוּז
+
+Nature : dieu

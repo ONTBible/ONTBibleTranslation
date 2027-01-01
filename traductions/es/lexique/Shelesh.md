@@ -31,3 +31,5 @@ Sus hermanos: [[Tsofaḥ|Tsōfaḥ]], [[Yimnaʿ|Yimnāʿ]] y [[ʿAmal|ʿĀmāl]]
 ## Source
 
 8028 · שֵׁלֶשׁ
+
+Nature : personne

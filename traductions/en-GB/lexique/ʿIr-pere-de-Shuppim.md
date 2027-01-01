@@ -30,3 +30,5 @@ Children: [[Shuppim-fils-de-ʿIr|Shuppim]], [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] a
 ## Source
 
 5893 · עִיר
+
+Nature : personne

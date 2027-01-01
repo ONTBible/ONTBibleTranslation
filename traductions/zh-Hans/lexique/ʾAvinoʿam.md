@@ -37,3 +37,5 @@
 ## Source
 
 42 · אֲבִינֹעַם
+
+Nature : personne

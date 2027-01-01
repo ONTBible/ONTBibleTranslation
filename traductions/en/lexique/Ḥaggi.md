@@ -32,3 +32,5 @@ Brothers: [[Tsifyon|Tsifyōn]], [[Shuni|Shūnī]], [[ʾEtsbon-fils-de-Gad|ʾÈts
 ## Source
 
 2291 · חַגִּי
+
+Nature : personne

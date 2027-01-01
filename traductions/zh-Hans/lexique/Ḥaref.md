@@ -21,7 +21,7 @@
 
 家人：父亲 [[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）。
 
-兄弟姐妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Shoval-fils-de-Ḥur|Shōvāl]]（硕¯瓦¯勒）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
+兄弟姐妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Shoval-fils-de-Ḥur|Shōvāl]]（硕¯瓦¯勒）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯）、[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 2780 · חָרֵף
+
+Nature : personne

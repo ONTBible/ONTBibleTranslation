@@ -36,3 +36,5 @@ Vier weitere Personen tragen ihn.
 — · עֵבֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5677 gehört ihnen allen.
+
+Nature : personne

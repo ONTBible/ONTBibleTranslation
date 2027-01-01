@@ -48,3 +48,5 @@ Around 325, the emperor Constantine learns that people of several religions are 
 ## Source
 
 4471 · מַמְרֵא
+
+Nature : personne · lieu

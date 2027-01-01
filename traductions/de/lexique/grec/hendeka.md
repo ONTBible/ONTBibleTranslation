@@ -14,7 +14,7 @@ Eins und zehn, *hen* und *deka*: (*hendeka* / ἕνδεκα), elf. Das Griechisc
 
 In der *Bəřīth Ḥădāshāh* zählt diese Zahl nur eines: die Jünger, nachdem [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] weggegangen ist. Sie waren zwölf. Jetzt gehen „*die* hendeka *Jünger*“ nach [[Galil|Gālīl]] (*Matthäus* 28:16). Man sagt sogar „die Elf“, ohne etwas hinzuzufügen: Die Frauen, die vom Grab zurückkommen, erzählen alles „*den* hendeka *und allen anderen*“ (*Lukas* 24:9).
 
-Die Lücke wird bald darauf gefüllt. Das Los fällt auf [[Mattityah-choisi-par-le-sort|Mattithyāh]], „*und er wurde zu den* hendeka **shəlīḥīm** *gezählt*“ (*Apostelgeschichte* 1:26).
+Die Lücke wird bald darauf gefüllt. Das Los fällt auf [[Mattityah-choisi-par-le-sort|MattithYāh]], „*und er wurde zu den* hendeka **shəlīḥīm** *gezählt*“ (*Apostelgeschichte* 1:26).
 
 Auch in [[Athenai|Athēnai]] war „die Elf“ ein Titel: Er gehörte den Beamten, die für die Polizei zuständig waren.
 

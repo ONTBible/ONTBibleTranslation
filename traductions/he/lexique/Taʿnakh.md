@@ -45,3 +45,5 @@
 ## Source
 
 8590 · תַּעְנַךְ
+
+Nature : lieu

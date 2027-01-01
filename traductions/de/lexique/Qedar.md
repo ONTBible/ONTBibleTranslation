@@ -13,7 +13,7 @@
 
 ## Der zweite der zwölf
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]] hat zwölf Söhne. Qédāř wird als zweiter geboren, nach [[Nevayot|Nəvāyōth]] (*Genesis* 25:13). Jeder der zwölf wird das Oberhaupt eines Volkes, mit seinen Dörfern und seinen Lagern (*Genesis* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]] hat zwölf Söhne. Qédāř wird als zweiter geboren, nach [[Nevayot|Nəvāyōth]] (*Genesis* 25:13). Jeder der zwölf wird das Oberhaupt eines Volkes, mit seinen Dörfern und seinen Lagern (*Genesis* 25:16).
 
 Von dem Mann selbst weiß man sonst nichts. Überall sonst ist Qédāř der Name seiner Nachkommen, Nomaden der arabischen Wüste. Keiner seiner Brüder wird so oft erwähnt.
 
@@ -27,19 +27,19 @@ In einem Psalm klagt ein Mann, dass er als Fremder lebt, „*bei den Zelten von 
 
 Qédāř züchtet Schafe und Ziegen. Seine Oberhäupter treiben Handel mit [[Tsor|Tsoř]], dem großen Hafen: Sie verkaufen ihm Lämmer, Widder und Böcke (*Ezechiel* 27:21).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] stellt sich diese Herden auf dem Weg nach [[Yerushalayim|Yəřūshālayim]] vor: „*Alle Schafe und Ziegen von Qédāř werden sich bei dir sammeln*“ (*Jesaja* 60:7). An anderer Stelle lädt er die Dörfer von Qédāř ein, ihre Stimme zu erheben, zusammen mit der ganzen Wüste (*Jesaja* 42:11).
+[[Yeshaʿyahu|YəshaʿYāhū]] stellt sich diese Herden auf dem Weg nach [[Yerushalayim|Yəřūshālayim]] vor: „*Alle Schafe und Ziegen von Qédāř werden sich bei dir sammeln*“ (*Jesaja* 60:7). An anderer Stelle lädt er die Dörfer von Qédāř ein, ihre Stimme zu erheben, zusammen mit der ganzen Wüste (*Jesaja* 42:11).
 
 ## Das angekündigte Ende
 
-Qédāř hat auch Bogenschützen, **gibbōřīm**, gefürchtete Kämpfer. [[Yeshaʿyahu|Yəshaʿyāhū]] kündigt trotzdem an, dass in einem Jahr, auf den Tag genau gezählt, „*die ganze **kāvōd** von Qédāř enden wird*“: alles, was sein Gewicht und seine Kraft ausmacht. Von den Bogenschützen werden wenige übrig bleiben (*Jesaja* 21:16-17).
+Qédāř hat auch Bogenschützen, **gibbōřīm**, gefürchtete Kämpfer. [[Yeshaʿyahu|YəshaʿYāhū]] kündigt trotzdem an, dass in einem Jahr, auf den Tag genau gezählt, „*die ganze **kāvōd** von Qédāř enden wird*“: alles, was sein Gewicht und seine Kraft ausmacht. Von den Bogenschützen werden wenige übrig bleiben (*Jesaja* 21:16-17).
 
-[[Yirmeyahu|Yiřməyāhū]] spricht von dem Schlag, den ihnen [[Nevukhadnettsar|Nəvūkhadnètstsař]] versetzt, der **mèlèkh** von [[Bavel|Bāvèl]]. Der Befehl ergeht, ihre Zelte, ihre Herden und ihre Kamele zu nehmen (*Jeremia* 49:28-29). ==Es ist ein Volk, das ruhig lebt, sagt der Text, ohne Türen und ohne Riegel== (*Jeremia* 49:31).
+[[Yirmeyahu|YiřməYāhū]] spricht von dem Schlag, den ihnen [[Nevukhadnettsar|Nəvūkhadnètstsař]] versetzt, der **mèlèkh** von [[Bavel|Bāvèl]]. Der Befehl ergeht, ihre Zelte, ihre Herden und ihre Kamele zu nehmen (*Jeremia* 49:28-29). ==Es ist ein Volk, das ruhig lebt, sagt der Text, ohne Türen und ohne Riegel== (*Jeremia* 49:31).
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-
 ## Source
 
 6938 · קֵדָר
+
+Nature : personne · peuple

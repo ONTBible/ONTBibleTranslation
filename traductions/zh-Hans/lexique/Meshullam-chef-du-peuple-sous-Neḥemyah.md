@@ -1,4 +1,4 @@
-# Məshullām（默舒勒拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# Məshullām（默舒勒拉¯姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -18,7 +18,7 @@
 
 Məshullām（默舒勒拉¯姆）是写下的誓约上民众的第二十二个首领（*尼希米记* 10:21 (10:20)）。前面已经有[[Meshullam-kohen-qui-scelle-l-engagement|一个 Məshullām（默舒勒拉¯姆）]] 盖过印，列在 **kohănīm**（科哈˘尼¯姆）当中。
 
-修城墙的人里有两个叫这个名字：[[Meshullam-fils-de-Berekhyah|Bèřèkhyāh（别咧赫雅¯°）的儿子]]和[[Meshullam-fils-de-Besodeyah|Bəsōdəyāh（伯索¯得雅¯°）的儿子]]（*尼希米记* 3:4 和 3:6）。还有一个，在那次大宣读的时候站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）旁边（*尼希米记* 8:4）。这个首领可能是三个人里的一个，也可能是第四个人。文件只写了他的名字。
+修城墙的人里有两个叫这个名字：[[Meshullam-fils-de-Berekhyah|BèřèkhYāh（别咧赫雅¯°）的儿子]]和[[Meshullam-fils-de-Besodeyah|BəsōdəYāh（伯索¯得雅¯°）的儿子]]（*尼希米记* 3:4 和 3:6）。还有一个，在那次大宣读的时候站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）旁边（*尼希米记* 8:4）。这个首领可能是三个人里的一个，也可能是第四个人。文件只写了他的名字。
 
 ## 同名的人
 
@@ -31,11 +31,11 @@ Məshullām（默舒勒拉¯姆）是写下的誓约上民众的第二十二个�
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām（默舒勒拉¯姆），被差到 ʾIddō（以德多¯）那里的人]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām（默舒勒拉¯姆），ʾÈlpaʿal（艾勒帕亚勒）的儿子]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām（默舒勒拉¯姆），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），Bèřèkhyāh（别咧赫雅¯°）的儿子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），Bəsōdəyāh（伯索¯得雅¯°）的儿子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），Hōdawyāh（荷¯达邬雅¯°）的儿子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），BèřèkhYāh（别咧赫雅¯°）的儿子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），BəsōdəYāh（伯索¯得雅¯°）的儿子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），HōdawYāh（荷¯达邬雅¯°）的儿子]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām（默舒勒拉¯姆），Məshillémīth（默席勒莱米¯思）的儿子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），ShəfatYāh（舍法特雅¯°）的儿子]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām（默舒勒拉¯姆），Yōʿéd（约¯蔼德）的儿子]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām（默舒勒拉¯姆），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām（默舒勒拉¯姆），Shāfān（沙¯法¯恩）的祖父]]
@@ -56,3 +56,5 @@ Məshullām（默舒勒拉¯姆）是写下的誓约上民众的第二十二个�
 — · מְשֻׁלָּם
 
 叫这个名字的不止一个人；编号 4918 是他们共用的。
+
+Nature : personne

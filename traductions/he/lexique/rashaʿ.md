@@ -59,10 +59,6 @@
 - [ארנסט קליין, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, בערך רשׁע: רע; אשם.
 - [מילון מילוג, בערך "רשע"](https://milog.co.il/%D7%A8%D7%A9%D7%A2), לשימוש של היום.
 
-## Formes
-
-řəshāʿīm · reshaʿim
-
 ## Source
 
 7563 · רָשָׁע

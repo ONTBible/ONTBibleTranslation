@@ -18,29 +18,29 @@ Lo llevan sobre todo dos hombres. El primero es un **nāvīʾ**, [[Yehuʾ-naviʾ
 
 ## Lo que el texto hace con él
 
-En [[Ḥořév]], [[ʾÉliyyāhū]] recibe la orden de ungirlo rey sobre [[Yisřāʾél]]. ==El texto no cuenta nunca que lo hiciera.== Es [[ʾĔlīshāʿ]], años más tarde, quien envía a un joven de los hijos de los **nəvīʾīm**, con un frasco de aceite en la mano, a [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]].
+En [[Ḥořév]], [[ʾÉliYYāhū]] recibe la orden de ungirlo rey sobre [[YisřāʾÉl]]. ==El texto no cuenta nunca que lo hiciera.== Es [[ʾĔlīshāʿ]], años más tarde, quien envía a un joven de los hijos de los **nəvīʾīm**, con un frasco de aceite en la mano, a [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]].
 
-El joven lo lleva aparte, a una habitación en el fondo de otra habitación, le derrama el aceite sobre la cabeza, pronuncia la palabra, abre la puerta ==y huye==. Afuera, los oficiales preguntan: «*¿Por qué ha venido a verte ese loco?*» Él se lo dice. Ellos extienden sus mantos bajo sus pies, sobre los escalones desnudos, y tocan el *shōfāř*: «*¡Yéhūʾ es rey!*» Y el vigía de [[Yizreʿeʾl|Yizřəʿèʾl]] lo reconoce de lejos, por su manera de conducir: ==conduce como un loco==. El hebreo dice *bə-shiggāʿōn*, «con locura». Es la misma raíz que *ha-məshuggāʿ*, «el loco», que los oficiales le habían lanzado al enviado de [[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Reyes* 9:11, 20).
+El joven lo lleva aparte, a una habitación en el fondo de otra habitación, le derrama el aceite sobre la cabeza, pronuncia la palabra, abre la puerta ==y huye==. Afuera, los oficiales preguntan: «*¿Por qué ha venido a verte ese loco?*» Él se lo dice. Ellos extienden sus mantos bajo sus pies, sobre los escalones desnudos, y tocan el *shōfāř*: «*¡Yéhūʾ es rey!*» Y el vigía de [[Yizreʿeʾl|YizřəʿÈʾl]] lo reconoce de lejos, por su manera de conducir: ==conduce como un loco==. El hebreo dice *bə-shiggāʿōn*, «con locura». Es la misma raíz que *ha-məshuggāʿ*, «el loco», que los oficiales le habían lanzado al enviado de [[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Reyes* 9:11, 20).
 
 Ya había oído la palabra que va a cumplir. De joven, cabalgaba detrás de [[ʾAḥʾāv]], al lado de otro oficial, el día en que **YHWH** pronunció contra él el juicio de la viña de [[Navot|Nāvōth]]. ==Lo recuerda en voz alta==, en el momento de arrojar un cuerpo a ese campo.
 
 El capítulo de su carrera está tejido con una sola palabra. Los jinetes de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] le preguntan *hă-shālōm?*; el propio [[Yoram-fils-de-ʾAḥʾav|Yōřām]] lo pregunta; [[ʾĪzèvèl]] lo pregunta desde su ventana. ==Nueve veces la palabra **shālōm** en este solo capítulo.== Y Yéhūʾ le responde al jinete: «*¿Qué tienes tú que ver con el* **shālōm**? *Pasa detrás de mí*».
 
-Luego dispara. [[Yoram-fils-de-ʾAḥʾav|Yōřām]] se desploma en su carro, herido ==entre los brazos==, con la flecha salida por el **lév**. A [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], rey de [[Yehudah|Yəhūdāh]], lo hieren en su huida. A [[ʾIzevel|ʾĪzèvèl]] la arrojan por la ventana. Él escribe cartas a [[Shomron|Shoməřōn]] — ==el mismo instrumento que había matado a [[Navot|Nāvōth]]== —, y le llegan en cestos setenta cabezas de hijos de [[ʾAḥʾav|ʾAḥʾāv]].
+Luego dispara. [[Yoram-fils-de-ʾAḥʾav|Yōřām]] se desploma en su carro, herido ==entre los brazos==, con la flecha salida por el **lév**. A [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], rey de [[Yehudah|Yəhūdāh]], lo hieren en su huida. A [[ʾIzevel|ʾĪzèvèl]] la arrojan por la ventana. Él escribe cartas a [[Shomron|Shoməřōn]] — ==el mismo instrumento que había matado a [[Navot|Nāvōth]]== —, y le llegan en cestos setenta cabezas de hijos de [[ʾAḥʾav|ʾAḥʾāv]].
 
 Reúne por último a los servidores de [[Baʿal]] con una astucia: «[[ʾAḥʾav|ʾAḥʾāv]] *sirvió a [[Baʿal]] un poco; Yéhūʾ lo servirá mucho*» (*2 Reyes* 10:18). Los hace matar a todos en la casa de [[Baʿal]], y la casa se convierte en letrinas ==hasta el día de hoy==.
 
 ### Lo que el texto guarda de los dos lados
 
-Destruyó a [[Baʿal]] de [[Yisraʾel|Yisřāʾél]]. No tocó los becerros de oro de [[Yarovʿam|Yāřovʿām]], en [[Bet-ʾEl|Béth-ʾÉl]] y en [[Dān]], y ==no tuvo cuidado de andar en la *tōřāh* de **YHWH** con todo su **lév**==.
+Destruyó a [[Baʿal]] de [[Yisraʾel|YisřāʾÉl]]. No tocó los becerros de oro de [[Yarovʿam|Yāřovʿām]], en [[Bet-ʾEl|Béth-ʾÉl]] y en [[Dān]], y ==no tuvo cuidado de andar en la *tōřāh* de **YHWH** con todo su **lév**==.
 
-**YHWH** le promete cuatro generaciones en el trono, ==porque ha hecho bien== lo que era recto a sus ojos (*2 Reyes* 10:30). Y un siglo más tarde, por [[Hōshéaʿ]]: ==pediré cuentas de la sangre de [[Yizreʿeʾl|Yizřəʿèʾl]] a la casa de Yéhūʾ== (*Oseas* 1:4). Las dos palabras tratan de la misma sangre. El texto no las pone de acuerdo, y la ONT no las pone de acuerdo en su lugar.
+**YHWH** le promete cuatro generaciones en el trono, ==porque ha hecho bien== lo que era recto a sus ojos (*2 Reyes* 10:30). Y un siglo más tarde, por [[Hōshéaʿ]]: ==pediré cuentas de la sangre de [[Yizreʿeʾl|YizřəʿÈʾl]] a la casa de Yéhūʾ== (*Oseas* 1:4). Las dos palabras tratan de la misma sangre. El texto no las pone de acuerdo, y la ONT no las pone de acuerdo en su lugar.
 
 Los vecinos guardaron una imagen de este reinado. En el Obelisco negro del rey de [[ʾAssur|ʾAshshūř]] Shalmaneser III, un hombre está ==de rodillas, con la frente en el suelo==, y detrás de él traen un tributo. Es Yéhūʾ, o su enviado. La inscripción lo nombra *Yaʾua, hijo de Ḫumri*, es decir, de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]: el nombre de la misma casa que acababa de derribar. Algunos estudiosos leen ahí más bien a otro rey, [[Yoram-fils-de-ʾAḥʾav|Yōřām]].
 
 ## Ver también
 
-Quien lo hace ungir: [[ʾĔlīshāʿ]]. La casa que derriba: [[ʾAḥʾāv]], [[ʾĪzèvèl]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]]. El rey de [[Yehudah|Yəhūdāh]] que se lleva con ella: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. La madre de ese rey, que toma el poder en [[Yerushalayim|Yəřūshālayim]] cuando cae su hijo: [[ʿAtalyah|ʿĂthalyāh]].
+Quien lo hace ungir: [[ʾĔlīshāʿ]]. La casa que derriba: [[ʾAḥʾāv]], [[ʾĪzèvèl]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]]. El rey de [[Yehudah|Yəhūdāh]] que se lleva con ella: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]. La madre de ese rey, que toma el poder en [[Yerushalayim|Yəřūshālayim]] cuando cae su hijo: [[ʿAtalyah|ʿĂthalYāh]].
 
 ## El mismo nombre
 
@@ -48,7 +48,7 @@ Otras cuatro personas lo llevan.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ de ʿĂnāthōth]]
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, hijo de ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, hijo de Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, hijo de YōshivYāh]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ hijo de Ḥănānī]]
 
 ## Cómo lo sabemos
@@ -63,3 +63,5 @@ Otras cuatro personas lo llevan.
 — · יֵהוּא
 
 Varias personas llevan este nombre; el número 3058 es el de todas ellas.
+
+Nature : personne

@@ -22,8 +22,8 @@ In the time of the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]], the armies of the north
 Three other people bear it.
 
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām, son of ʾĀtsél]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, son of Nəʿařyāh]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, son of Ḥăshavyāh]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, son of NəʿařYāh]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, son of ḤăshavYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · עַזְרִיקָם
 
 Several people bear this name; the number 5840 belongs to all of them.
+
+Nature : personne

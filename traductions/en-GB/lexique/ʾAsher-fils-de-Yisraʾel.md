@@ -34,7 +34,7 @@ The next time, he answers. When [[Gidʿon|Gidʿōn]] sends his messengers, the m
 
 ## A few come all the same
 
-Much later, the **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] invites all [[Yisraʾel|Yisřāʾél]] to celebrate Pèsaḥ in [[Yerushalayim|Yəřūshālayim]]. His runners go from town to town, and almost everywhere people laugh at them. Yet some men of ʾĀshéř agree to humble themselves and make the journey (*2 Chronicles* 30:10-11).
+Much later, the **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] invites all [[Yisraʾel|YisřāʾÉl]] to celebrate Pèsaḥ in [[Yerushalayim|Yəřūshālayim]]. His runners go from town to town, and almost everywhere people laugh at them. Yet some men of ʾĀshéř agree to humble themselves and make the journey (*2 Chronicles* 30:10-11).
 
 The Gospel of *Luke* still knows a woman of this tribe: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], a very old widow, who does not leave the Temple (*Luke* 2:36-37).
 
@@ -48,7 +48,7 @@ In Hebrew, you hear happiness in the name. Greek keeps only the sound.
 
 ## See also
 
-Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Zilpah|Zilpāh]], the mother.
+Parents: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], the father, and [[Zilpah|Zilpāh]], the mother.
 
 Brothers and sisters: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] and [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -64,3 +64,5 @@ Children: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fils
 
 836 · אָשֵׁר
 G768 · Ἀσήρ
+
+Nature : personne · peuple

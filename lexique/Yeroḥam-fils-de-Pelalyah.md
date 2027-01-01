@@ -1,4 +1,4 @@
-# Yəřoḥām, fils de Pəlalyāh
+# Yəřoḥām, fils de PəlalYāh
 
 ## Prononciation
 
@@ -15,15 +15,15 @@
 
 ## Son père dépend de la page
 
-Dans *1 Chroniques* 9:12, Yəřoḥām est « *fils de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]* ». Dans *Néhémie* 11:12, il est « *fils de [[Pelalyah|Pəlalyāh]]* », et [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] n'arrive que trois noms plus haut. La première liste a sans doute raccourci : elle a sauté du père à un ancêtre connu.
+Dans *1 Chroniques* 9:12, Yəřoḥām est « *fils de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]* ». Dans *Néhémie* 11:12, il est « *fils de [[Pelalyah|PəlalYāh]]* », et [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] n'arrive que trois noms plus haut. La première liste a sans doute raccourci : elle a sauté du père à un ancêtre connu.
 
-Son fils [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un **kohén** qui s'installe à [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. De Yəřoḥām lui-même, la Bible ne raconte rien.
+Son fils [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] est un **kohén** qui s'installe à [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. De Yəřoḥām lui-même, la Bible ne raconte rien.
 
 ## Voir aussi
 
-Sa maison : [[Pelalyah|Pəlalyāh]] son père.
+Sa maison : [[Pelalyah|PəlalYāh]] son père.
 
-Son fils : [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]].
+Son fils : [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]].
 
 ## Le même nom
 
@@ -33,8 +33,8 @@ Six autres personnes le portent.
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, fils d'ʾĔlīhūʾ]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, père de Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, père de YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Six autres personnes le portent.
 — · יְרֹחָם
 
 Plusieurs personnes portent ce nom ; le numéro 3395 est le leur à toutes.
+
+Nature : personne

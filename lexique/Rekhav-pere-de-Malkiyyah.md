@@ -1,4 +1,4 @@
-# Řékhāv, père de Malkiyyāh
+# Řékhāv, père de MalkiYYāh
 
 ## Prononciation
 
@@ -14,11 +14,11 @@
 
 ## Les gens des tentes ?
 
-[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], fils de Řékhāv, rebâtit la porte des Ordures (*Néhémie* 3:14). Un [[Rekhav-pere-de-Yehonadav|Řékhāv]] plus ancien a donné son nom à une famille connue. Ses descendants ne buvaient pas de vin, ne construisaient pas de maisons et vivaient sous la tente (*Jérémie* 35:6-10). Si [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] est de cette famille, le voilà bâtisseur, et chef d'un district nommé « maison de la vigne ». Le texte ne dit pas si c'est le cas.
+[[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], fils de Řékhāv, rebâtit la porte des Ordures (*Néhémie* 3:14). Un [[Rekhav-pere-de-Yehonadav|Řékhāv]] plus ancien a donné son nom à une famille connue. Ses descendants ne buvaient pas de vin, ne construisaient pas de maisons et vivaient sous la tente (*Jérémie* 35:6-10). Si [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]] est de cette famille, le voilà bâtisseur, et chef d'un district nommé « maison de la vigne ». Le texte ne dit pas si c'est le cas.
 
 ## Voir aussi
 
-Son fils : [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]].
+Son fils : [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]].
 
 ## Le même nom
 
@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · רֵכָב
 
 Plusieurs personnes portent ce nom ; le numéro 7394 est le leur à toutes.
+
+Nature : personne

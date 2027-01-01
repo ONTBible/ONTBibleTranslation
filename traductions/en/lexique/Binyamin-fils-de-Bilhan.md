@@ -42,3 +42,5 @@ Four other people bear it.
 — · בִּנְיָמִן
 
 Several people bear this name; the number 1144 belongs to all of them.
+
+Nature : personne

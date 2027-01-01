@@ -8,7 +8,7 @@
 
 Una voz canta unas palabras: es una (*ōdē* / ᾠδή). Los griegos dan ese nombre tanto al canto de duelo como al de victoria, a las tonadas de tal o cual trabajo, y hasta al canto de los pájaros. Nuestra palabra «oda» viene de ahí, pero ya casi solo designa un poema que se lee.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, los 25 usos comparados traducen todos (*shīř* / שִׁיר | *ōdē* / ᾠδή), «canto», o su forma femenina *shīřāh*. Es *shīřāh* lo que [[Mosheh|Moshèh]] y los hijos de [[Yisraʾel|Yisřāʾél]] cantan en *Éxodo* 15:1, después del mar.
+En la Septuaginta, la traducción griega de la Biblia hebrea, los 25 usos comparados traducen todos (*shīř* / שִׁיר | *ōdē* / ᾠδή), «canto», o su forma femenina *shīřāh*. Es *shīřāh* lo que [[Mosheh|Moshèh]] y los hijos de [[Yisraʾel|YisřāʾÉl]] cantan en *Éxodo* 15:1, después del mar.
 
 El Apocalipsis se acuerda de ello. Unos vencedores, de pie sobre un mar de vidrio, o en su orilla, «*cantan la* ōdēn *de* [[Mosheh|Moshèh]] […] *y la* ōdēn *del cordero*» (*Apocalipsis* 15:3).
 

@@ -9,21 +9,21 @@
 
 ## El **Shém**
 
-(*ʾĂvī* / אֲבִי). El nombre significa «mi padre». *2 Crónicas* 29:1 lo da entero: *ʾĂviyyāh*, «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂvī* / אֲבִי). El nombre significa «mi padre». *2 Crónicas* 29:1 lo da entero: *ʾĂviYYāh*, «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**.
 
-## La madre de Ḥizqiyyāhū
+## La madre de ḤizqiYYāhū
 
-ʾĂvī es hija de [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. Se casa con [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. El libro cuenta que este hizo pasar a uno de sus hijos por el fuego (*2 Reyes* 16:3).
+ʾĂvī es hija de [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Se casa con [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. El libro cuenta que este hizo pasar a uno de sus hijos por el fuego (*2 Reyes* 16:3).
 
-Otro hijo, el de ʾĂvī, llega a ser **mèlèkh** a los veinticinco años. Es [[Ḥizqiyyahu|Ḥizqiyyāhū]], que hace desaparecer los lugares altos donde se ofrecían sacrificios, y reina veintinueve años (*2 Reyes* 18:2-4). A su madre solo se la nombra al principio de su reinado.
+Otro hijo, el de ʾĂvī, llega a ser **mèlèkh** a los veinticinco años. Es [[Ḥizqiyyahu|ḤizqiYYāhū]], que hace desaparecer los lugares altos donde se ofrecían sacrificios, y reina veintinueve años (*2 Reyes* 18:2-4). A su madre solo se la nombra al principio de su reinado.
 
 ## Ver también
 
-Su casa: [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]], su padre.
+Su casa: [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]], su padre.
 
 Su **ʾīsh**: [[ʾAḥaz|ʾĀḥāz]].
 
-Su hijo: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Su hijo: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su hijo: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 ## Source
 
 21 · אֲבִי
+
+Nature : personne

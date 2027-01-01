@@ -14,20 +14,20 @@
 
 Ḥănānī is the last of the eight musicians named in the first procession (*Nehemiah* 12:36). Their path is not flat. After the Fountain Gate, they go up the steps of the city of [[Dawid|Dāwid]], as far as the Water Gate, on the east side (*Nehemiah* 12:37).
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has a [[Ḥanani-frere-de-Neḥemyah|brother named Ḥănānī]]. He is the one who had brought the news of the destroyed wall (*Nehemiah* 1:2-3). The musician is another man, judging by the family that the text gives him.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] has a [[Ḥanani-frere-de-Neḥemyah|brother named Ḥănānī]]. He is the one who had brought the news of the destroyed wall (*Nehemiah* 1:2-3). The musician is another man, judging by the family that the text gives him.
 
 ## See also
 
 House: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], the father.
 
-Brothers: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] and [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]].
+Brothers: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] and [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]].
 
 ## The same name
 
 Four other people bear it.
 
 - [[Ḥanani-fils-de-Heman|Ḥănānī, son of Hémān]]
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, brother of Nəḥèmyāh]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, brother of NəḥèmYāh]]
 - [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī, kohén of the family of ʾImméř]]
 - [[Ḥanani|Ḥănānī, the seer]]
 
@@ -43,3 +43,5 @@ Four other people bear it.
 — · חֲנָנִי
 
 Several people bear this name; the number 2607 belongs to all of them.
+
+Nature : personne

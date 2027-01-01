@@ -29,3 +29,5 @@ Béřī（ベーリー）には兄弟が十人います。父は、[[ʾAsher-fil
 ## Source
 
 1275 · בֵּרִי
+
+Nature : personne

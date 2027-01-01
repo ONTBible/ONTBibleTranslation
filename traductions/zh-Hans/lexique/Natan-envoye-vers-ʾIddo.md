@@ -13,7 +13,7 @@
 
 ## 去找缺少的人
 
-在 [[ʾAhawaʾ|ʾAhăwāʾ]]（阿哈˘娃¯′）河边，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）发现同行的人里没有一个 [[Lewi|Léwī]]（莱威¯）族的人。可是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所需要他们去服事。他挑了十一个使者。Nāthān（纳¯撒¯恩）是第七个，排在一个 [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]]（艾勒纳¯撒¯恩）和 [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]]（泽桦尔雅¯°）之间（*以斯拉记* 8:16）。
+在 [[ʾAhawaʾ|ʾAhăwāʾ]]（阿哈˘娃¯′）河边，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）发现同行的人里没有一个 [[Lewi|Léwī]]（莱威¯）族的人。可是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所需要他们去服事。他挑了十一个使者。Nāthān（纳¯撒¯恩）是第七个，排在一个 [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]]（艾勒纳¯撒¯恩）和 [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh]]（泽桦尔雅¯°）之间（*以斯拉记* 8:16）。
 
 圣经里最有名的 [[Natan-le-naviʾ|Nāthān]]（纳¯撒¯恩）比他早得多：就是对 [[Dawid|Dāwid]]（达¯威德）说话的那位 **nāvīʾ**（纳¯维¯′）。
 
@@ -39,3 +39,5 @@
 — · נָתָן
 
 叫这个名字的不止一个人；编号 5416 是他们共用的。
+
+Nature : personne

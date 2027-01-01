@@ -48,3 +48,5 @@ Two other people bear it.
 — · חֻשִׁים
 
 Several people bear this name; the number 2366 belongs to all of them.
+
+Nature : personne

@@ -12,17 +12,17 @@
 
 ## El ganadero de Təqōaʿ
 
-ʿĀmōs viene de [[Teqoaʿ|Təqōaʿ]], un pueblo al mediodía de [[Yerushalayim|Yəřūshālayim]]. Allí cría ovejas. Cuida también sicómoros, cuyos frutos se comen. Ve lo que va a sucederle a [[Yisraʾel|Yisřāʾél]] en tiempos de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], «*dos años antes del terremoto*» (*Amós* 1:1).
+ʿĀmōs viene de [[Teqoaʿ|Təqōaʿ]], un pueblo al mediodía de [[Yerushalayim|Yəřūshālayim]]. Allí cría ovejas. Cuida también sicómoros, cuyos frutos se comen. Ve lo que va a sucederle a [[Yisraʾel|YisřāʾÉl]] en tiempos de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], «*dos años antes del terremoto*» (*Amós* 1:1).
 
 ## Una canasta de frutas
 
-**YHWH** le muestra cosas y le pregunta: «*¿Qué ves, ʿĀmōs?*» Un día es un objeto de metal contra un muro, que a menudo se traduce por «plomada» (*Amós* 7:8). Otro día es una canasta de frutas de verano, *qayits*. **YHWH** responde con una palabra casi igual, *qéts*, el fin: «*Ha llegado el fin para mi pueblo [[Yisraʾel|Yisřāʾél]]*» (*Amós* 8:2).
+**YHWH** le muestra cosas y le pregunta: «*¿Qué ves, ʿĀmōs?*» Un día es un objeto de metal contra un muro, que a menudo se traduce por «plomada» (*Amós* 7:8). Otro día es una canasta de frutas de verano, *qayits*. **YHWH** responde con una palabra casi igual, *qéts*, el fin: «*Ha llegado el fin para mi pueblo [[Yisraʾel|YisřāʾÉl]]*» (*Amós* 8:2).
 
 ## «Vete»
 
-En [[Bet-ʾEl|Béth ʾÉl]], el **kohén** [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]] lo denuncia ante el **mèlèkh** y lo manda de vuelta a su país. ʿĀmōs responde: «*No soy **nāvīʾ**, no soy hijo de **nāvīʾ***» (*Amós* 7:14). La frase no tiene verbo en hebreo. También se puede entender: «no lo era».
+En [[Bet-ʾEl|Béth ʾÉl]], el **kohén** [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh]] lo denuncia ante el **mèlèkh** y lo manda de vuelta a su país. ʿĀmōs responde: «*No soy **nāvīʾ**, no soy hijo de **nāvīʾ***» (*Amós* 7:14). La frase no tiene verbo en hebreo. También se puede entender: «no lo era».
 
-Entonces explica cómo empezó todo. ==**YHWH** lo tomó de detrás de sus animales y le dijo que fuera a hablar a [[Yisraʾel|Yisřāʾél]]== (*Amós* 7:15).
+Entonces explica cómo empezó todo. ==**YHWH** lo tomó de detrás de sus animales y le dijo que fuera a hablar a [[Yisraʾel|YisřāʾÉl]]== (*Amós* 7:15).
 
 ## El mismo nombre
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 ## Source
 
 5986 · עָמוֹס
+
+Nature : personne

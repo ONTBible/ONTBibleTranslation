@@ -62,3 +62,5 @@ La palabra vecina: **ʾĀdām**.
 
 583 · אֱנוֹשׁ
 G1800 · Ἐνώς
+
+Nature : personne

@@ -39,3 +39,5 @@
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

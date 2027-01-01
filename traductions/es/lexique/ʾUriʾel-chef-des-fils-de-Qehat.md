@@ -1,4 +1,4 @@
-# ʾŪřīʾél, jefe de los hijos de Qəhāth
+# ʾŪřīʾÉl, jefe de los hijos de Qəhāth
 
 ## Pronunciación
 
@@ -10,18 +10,18 @@
 
 ## El **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל) significa «llama de **ʾÉl**», o «mi luz es **ʾÉl**». **ʾÉl** es un nombre de Dios.
+(*ʾŪřīʾÉl* / אוּרִיאֵל) significa «llama de **ʾÉl**», o «mi luz es **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## Los que llevan al hombro
 
-[[Dawid|Dāwid]] ya ha intentado traer a [[Yerushalayim|Yəřūshālayim]] el arca de **YHWH**. La habían puesto en un carro, y un hombre murió por ello. Esta vez, los [[Lewi|Ləwiyyim]] la llevarán al hombro, con varas. ʾŪřīʾél es el **sař**, el jefe, de los hijos de [[Qehat|Qəhāth]]: ciento veinte hombres (*1 Crónicas* 15:5). Es el primero nombrado. En el desierto, era ya la familia de [[Qehat|Qəhāth]] la que tenía a su cargo el arca (*Números* 3:31).
+[[Dawid|Dāwid]] ya ha intentado traer a [[Yerushalayim|Yəřūshālayim]] el arca de **YHWH**. La habían puesto en un carro, y un hombre murió por ello. Esta vez, los [[Lewi|Ləwiyyim]] la llevarán al hombro, con varas. ʾŪřīʾÉl es el **sař**, el jefe, de los hijos de [[Qehat|Qəhāth]]: ciento veinte hombres (*1 Crónicas* 15:5). Es el primero nombrado. En el desierto, era ya la familia de [[Qehat|Qəhāth]] la que tenía a su cargo el arca (*Números* 3:31).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʾUriʾel-de-Givʿah|ʾŪřīʾél de Givʿāh]]
-- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél, hijo de Taḥath]]
+- [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl de Givʿāh]]
+- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl, hijo de Taḥath]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · אוּרִיאֵל
 
 Varias personas llevan este nombre; el número 222 es el de todas ellas.
+
+Nature : personne

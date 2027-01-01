@@ -29,3 +29,5 @@
 ## Source
 
 1985 · הִלֵּל
+
+Nature : personne

@@ -23,7 +23,7 @@ Kol-Ḥozèh（コㇽ゚＝ʿホゼ）の息子[[Shallun|Shallūn]]（シャッ�
 
 ほかに1人がこの名を持っています。
 
-- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh（コㇽ゚＝ʿホゼ）、Ḥăzāyāh（ʿハ˘ザーヤー）の息子]]
+- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh（コㇽ゚＝ʿホゼ）、ḤăzāYāh（ʿハ˘ザーヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@ Kol-Ḥozèh（コㇽ゚＝ʿホゼ）の息子[[Shallun|Shallūn]]（シャッ�
 — · כׇּל־חֹזֶה
 
 この名を持つ人は何人もいます。3626番は、その全員に共通の番号です。
+
+Nature : personne

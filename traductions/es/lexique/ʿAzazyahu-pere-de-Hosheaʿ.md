@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, padre de Hōshéaʿ
+# ʿĂzazYāhū, padre de Hōshéaʿ
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) significa «**YHWH** es fuerte».
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) significa «**YHWH** es fuerte».
 
 ## De la tribu de ʾÈfřayim
 
-[[ʾEfrayim|ʾÈfřayim]] es una de las grandes tribus del país. Su jefe, bajo [[Dawid|Dāwid]], es [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], «*hijo de ʿĂzazyāhū*» (*1 Crónicas* 27:20). El padre solo aparece ahí. En la misma época, otro [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] toca la lira delante del arca, el cofre sagrado de **YHWH**, el día en que [[Dawid|Dāwid]] la hace subir a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 15:21).
+[[ʾEfrayim|ʾÈfřayim]] es una de las grandes tribus del país. Su jefe, bajo [[Dawid|Dāwid]], es [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], «*hijo de ʿĂzazYāhū*» (*1 Crónicas* 27:20). El padre solo aparece ahí. En la misma época, otro [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]] toca la lira delante del arca, el cofre sagrado de **YHWH**, el día en que [[Dawid|Dāwid]] la hace subir a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 15:21).
 
 ## Ver también
 
@@ -24,8 +24,8 @@ Su hijo: [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]].
 
 Otras dos personas lo llevan.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, tañedor de lira bajo Dāwid]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, supervisor bajo Ḥizqiyyāhū]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, tañedor de lira bajo Dāwid]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · עֲזַזְיָהוּ
 
 Varias personas llevan este nombre; el número 5812 es el de todas ellas.
+
+Nature : personne

@@ -28,3 +28,5 @@ Nach Hermas kommen „*die Brüder, die bei ihnen sind*“. Deren Namen stehen n
 G2057 · Ἑρμᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἑρμᾶς.
+
+Nature : personne

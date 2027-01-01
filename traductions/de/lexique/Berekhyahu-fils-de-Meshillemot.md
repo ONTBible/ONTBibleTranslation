@@ -1,4 +1,4 @@
-# Bèřèkhyāhū, Sohn von Məshillémōth
+# BèřèkhYāhū, Sohn von Məshillémōth
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ) bedeutet „Yāhū segnet“. Yāhū ist eine Kurzform von **YHWH**.
+(*BèřèkhYāhū* / בֶּרֶכְיָהוּ) bedeutet „Yāhū segnet“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Kleider für die Gefangenen
 
-Bèřèkhyāhū ist eines der vier Oberhäupter von [[ʾEfrayim|ʾÈfřayim]], die sich weigern, die Gefangenen aus [[Yehudah|Yəhūdāh]] zu behalten (*2. Chronik* 28:12). Die Soldaten lassen die Gefangenen und die Beute dort zurück. Da stehen Männer auf, die „*mit ihrem Namen bestimmt*“ sind. Es sind vielleicht diese vier. ==Mit der Beute kleiden sie die, die nackt sind==; sie geben ihnen Sandalen, zu essen, zu trinken und setzen die Schwächsten auf Esel (*2. Chronik* 28:15).
+BèřèkhYāhū ist eines der vier Oberhäupter von [[ʾEfrayim|ʾÈfřayim]], die sich weigern, die Gefangenen aus [[Yehudah|Yəhūdāh]] zu behalten (*2. Chronik* 28:12). Die Soldaten lassen die Gefangenen und die Beute dort zurück. Da stehen Männer auf, die „*mit ihrem Namen bestimmt*“ sind. Es sind vielleicht diese vier. ==Mit der Beute kleiden sie die, die nackt sind==; sie geben ihnen Sandalen, zu essen, zu trinken und setzen die Schwächsten auf Esel (*2. Chronik* 28:15).
 
 ## Siehe auch
 
@@ -25,7 +25,7 @@ Das Haus: [[Meshillemot|Məshillémōth]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū, Sohn von Shimʿāʾ]]
+- [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū, Sohn von Shimʿāʾ]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · בֶּרֶכְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1296 gehört ihnen allen.
+
+Nature : personne

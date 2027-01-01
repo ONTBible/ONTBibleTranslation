@@ -1,4 +1,4 @@
-# Miqnéyāhū
+# MiqnéYāhū
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Miqnéyāhū* / מִקְנֵיָהוּ) veut dire « possession de Yāhū », ce qui lui appartient. Yāhū est une forme courte de **YHWH**. Personne d'autre ne porte ce nom dans la Bible.
+(*MiqnéYāhū* / מִקְנֵיָהוּ) veut dire « possession de Yāhū », ce qui lui appartient. Yāhū est une forme courte de **YHWH**. Personne d'autre ne porte ce nom dans la Bible.
 
 ## Une lyre entre deux voisins
 
-Miqnéyāhū paraît deux fois, à trois versets de distance, et toujours entre les deux mêmes hommes : [[ʾElifelehu|ʾĔlīfəléhū]] avant lui, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] après. La première fois, on choisit les musiciens du coffre de **YHWH** (*1 Chroniques* 15:18). La seconde fois, on leur donne un instrument, et il a une lyre (*1 Chroniques* 15:21). Le coffre arrivé, d'autres sont désignés pour rester. Lui n'est plus nommé.
+MiqnéYāhū paraît deux fois, à trois versets de distance, et toujours entre les deux mêmes hommes : [[ʾElifelehu|ʾĔlīfəléhū]] avant lui, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] après. La première fois, on choisit les musiciens du coffre de **YHWH** (*1 Chroniques* 15:18). La seconde fois, on leur donne un instrument, et il a une lyre (*1 Chroniques* 15:21). Le coffre arrivé, d'autres sont désignés pour rester. Lui n'est plus nommé.
 
 ## D'où nous le savons
 
@@ -24,3 +24,5 @@ Miqnéyāhū paraît deux fois, à trois versets de distance, et toujours entre 
 ## Source
 
 4737 · מִקְנֵיָהוּ
+
+Nature : personne

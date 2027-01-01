@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 1789 · דִּישָׁן
+
+Nature : personne

@@ -33,7 +33,7 @@ Después de las aguas, la palabra abarca a todos los animales. **ʾĔlohīm** le
 
 ## En un muro, de noche
 
-A [[Yeḥezqeʾl|Yəḥèzqéʾl]] lo llevan en visión al templo. Le hacen abrir un agujero en un muro. Detrás está oscuro, y unos ancianos queman incienso. Alrededor, grabadas en la pared, «*toda clase de imágenes de* řèmès *y de animales*» (*Ezequiel* 8:10-12).
+A [[Yeḥezqeʾl|YəḥèzqÉʾl]] lo llevan en visión al templo. Le hacen abrir un agujero en un muro. Detrás está oscuro, y unos ancianos queman incienso. Alrededor, grabadas en la pared, «*toda clase de imágenes de* řèmès *y de animales*» (*Ezequiel* 8:10-12).
 
 Lo que causa horror no son los animales. ==Es que se esconden para adorarlos.==
 

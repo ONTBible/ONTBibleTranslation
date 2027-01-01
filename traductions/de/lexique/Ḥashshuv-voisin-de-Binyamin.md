@@ -22,7 +22,7 @@ Das Viertel ist das der **kohănīm**, ganz nahe beim Haus des **kohén gādōl*
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv, Sohn von Paḥath Mōʾāv]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, Sohn von ʿAzřīqām]]
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · חַשּׁוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 2815 gehört ihnen allen.
+
+Nature : personne

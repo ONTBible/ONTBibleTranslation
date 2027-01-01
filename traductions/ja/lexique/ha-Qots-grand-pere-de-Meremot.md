@@ -15,13 +15,13 @@
 
 ## とげの一族
 
-城壁を築く人々の一人が[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）です。[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（ウーリッヤー）の子で、[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（ウーリッヤー）はha-Qōts（ハ＝ʿコーツ）の子です。彼は城壁の二か所を直します（*ネヘミヤ記* 3:4と3:21）。
+城壁を築く人々の一人が[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）です。[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（ウーリッヤー）の子で、[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（ウーリッヤー）はha-Qōts（ハ＝ʿコーツ）の子です。彼は城壁の二か所を直します（*ネヘミヤ記* 3:4と3:21）。
 
 ha-Qōts（ハ＝ʿコーツ）は、聖所で仕える**kohănīm**（コハ˘ニーㇺ）の[[ha-Qots-dont-la-famille-est-ecartee|ある一族]]の名でもあります。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったとき、この一族は自分の名を記録の中に見つけられず、務めから外されました（*エズラ記* 2:61-62）。ここでの「ha-Qōts（ハ＝ʿコーツ）の子」は、もしかすると[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）がこの一族の出だという意味かもしれません。本文ははっきり語っていません。
 
 ## あわせて読む
 
-息子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（ウーリッヤー）。
+息子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（ウーリッヤー）。
 
 ## 同じ名の人
 
@@ -42,3 +42,5 @@ ha-Qōts（ハ＝ʿコーツ）は、聖所で仕える**kohănīm**（コハ˘�
 — · הַקּוֹץ
 
 この名を持つ人は何人もいます。6976番は、その全員に共通の番号です。
+
+Nature : personne

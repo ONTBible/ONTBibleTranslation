@@ -20,7 +20,7 @@ Zavdī（扎弗迪¯）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派 [
 
 家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（亚˘达¯雅¯°）、[[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（济赫哩¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（亚˘达¯雅¯°）、[[Beraʾyah|BəřāʾYāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@ Zavdī（扎弗迪¯）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派 [
 — · זַבְדִּי
 
 叫这个名字的不止一个人；编号 2067 是他们共用的。
+
+Nature : personne

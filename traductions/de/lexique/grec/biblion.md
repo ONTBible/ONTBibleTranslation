@@ -10,7 +10,7 @@
 
 ### Ein Blatt, eine Rolle
 
-In der Synagoge reicht man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] den (*biblion* / βιβλίον) des **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]. Er rollt ihn auf und findet die Stelle (*Lukas* 4:17). Dann rollt er ihn zusammen und gibt ihn zurück (*Lukas* 4:20). ==Seiten zum Umblättern gibt es nicht.== Die *Offenbarung* macht daraus ein Bild: Die **shāmayim** ziehen sich zurück „*wie ein* biblion, *den man zusammenrollt*“ (*Offenbarung* 6:14).
+In der Synagoge reicht man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] den (*biblion* / βιβλίον) des **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]. Er rollt ihn auf und findet die Stelle (*Lukas* 4:17). Dann rollt er ihn zusammen und gibt ihn zurück (*Lukas* 4:20). ==Seiten zum Umblättern gibt es nicht.== Die *Offenbarung* macht daraus ein Bild: Die **shāmayim** ziehen sich zurück „*wie ein* biblion, *den man zusammenrollt*“ (*Offenbarung* 6:14).
 
 Das Wort ist eine Verkleinerungsform von *biblos*. Es meint zuerst ein Stück Papyrus, also auch ein einfaches Schriftstück: eine Bittschrift, eine Urkunde. Einige [[Farisaioi|Pəřūshīm]] fragen, warum [[Mosheh|Moshèh]] geboten hat, der Frau, die man verstößt, „*einen* biblion *der Entlassung zu geben*“ (*Matthäus* 19:7).
 

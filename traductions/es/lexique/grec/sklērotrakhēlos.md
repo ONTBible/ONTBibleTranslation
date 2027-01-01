@@ -12,7 +12,7 @@
 
 Un cuello rígido no se dobla ni se gira. (*sklērotrakhēlos* / σκληροτράχηλος) junta *sklēros*, duro, y *trakhēlos*, el cuello. Es ==la copia de una expresión hebrea==, *qəshéh ʿořèf*, «duro de nuca».
 
-**YHWH** se lo dice de [[Yisraʾel|Yisřāʾél]] a [[Mosheh|Moshèh]], después del becerro de metal fundido: es «*un pueblo duro de nuca*» (*Éxodo* 32:9).
+**YHWH** se lo dice de [[Yisraʾel|YisřāʾÉl]] a [[Mosheh|Moshèh]], después del becerro de metal fundido: es «*un pueblo duro de nuca*» (*Éxodo* 32:9).
 
 [[Stefanos]] vuelve la fórmula contra los que lo juzgan. «Sklērotrakhēloi *e incircuncisos de* **lév** *y de oídos, ustedes siempre se resisten a la* **Řūaḥ ha-Qodèsh**, *ustedes igual que sus padres*» (*Hechos de los Apóstoles* 7:51).
 

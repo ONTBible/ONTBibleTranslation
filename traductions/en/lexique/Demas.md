@@ -34,3 +34,5 @@ In another letter, [[Shaʾul-de-Tarsos|Shāʾūl]] is waiting for death in priso
 G1214 · Δημᾶς
 
 This name comes to us only from the Greek of the New Testament: Δημᾶς.
+
+Nature : personne

@@ -21,7 +21,7 @@ The Hebrew vowels are ==debated==. The name was pronounced *ʿAshtart* among the
 
 ==The Hebrew of the text has no word for “goddess”.== When the text names ʿAshtořèth, it calls her *ʾĕlohé [[Tsidon|Tsīdonīm]]*, the **ʾĕlohīm** of the [[Tsidon|Tsīdonīm]] (*1 Kings* 11:5, 33) — the same word, in the masculine, as for any god. The feminine that the neighbours had for her is not found anywhere in the Hebrew text.
 
-The singular appears only three times, and always with [[Shelomoh|Shəlomoh]]: the aging king goes after her (11:5), and [[Yoʾshiyyāhū]] defiles the high place that [[Shelomoh|Shəlomoh]] had built for her, “*the horror of the [[Tsidon|Tsīdonīm]]*” (*2 Kings* 23:13). In the plural, the [[ʿAshtarot|ʿAshtāřōth]] go with the [[Baʿal|Bəʿālīm]]: they abandoned **YHWH** and served the [[Baʿal]] and the [[ʿAshtarot|ʿAshtāřōth]] (*Judges* 2:13). [[Shemuʾel|Shəmūʾél]] asks for the [[ʿAshtarot|ʿAshtāřōth]] to be removed from among the people (*1 Samuel* 7:3). And when [[Shaʾul-fils-de-Qish|Shāʾūl]] falls on the [[Gilboaʿ]], the [[Pelishtim|Pəlishtīm]] place his weapons ==in the house of the [[ʿAshtarot|ʿAshtāřōth]]== (*1 Samuel* 31:10).
+The singular appears only three times, and always with [[Shelomoh|Shəlomoh]]: the aging king goes after her (11:5), and [[YoʾshiYYāhū]] defiles the high place that [[Shelomoh|Shəlomoh]] had built for her, “*the horror of the [[Tsidon|Tsīdonīm]]*” (*2 Kings* 23:13). In the plural, the [[ʿAshtarot|ʿAshtāřōth]] go with the [[Baʿal|Bəʿālīm]]: they abandoned **YHWH** and served the [[Baʿal]] and the [[ʿAshtarot|ʿAshtāřōth]] (*Judges* 2:13). [[Shemuʾel|ShəmūʾÉl]] asks for the [[ʿAshtarot|ʿAshtāřōth]] to be removed from among the people (*1 Samuel* 7:3). And when [[Shaʾul-fils-de-Qish|Shāʾūl]] falls on the [[Gilboaʿ]], the [[Pelishtim|Pəlishtīm]] place his weapons ==in the house of the [[ʿAshtarot|ʿAshtāřōth]]== (*1 Samuel* 31:10).
 
 ### The name that became a herder's word
 
@@ -52,3 +52,5 @@ The one who was served along with her: [[Baʿal]].
 6253 · עַשְׁתֹּרֶת
 
 The plural has another number, 6252, which is also that of the city — see [[ʿAshtarot|ʿAshtāřōth]]. And *ʿashtəřoth*, the ewe lambs, has a third, 6251.
+
+Nature : dieu

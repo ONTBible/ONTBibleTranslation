@@ -13,7 +13,7 @@
 
 ## Eleven sons
 
-Shāshāq is the second son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader at [[ʾAyyalon|ʾAyyālōn]] (*1 Chronicles* 8:14). His own children come a little further on: [[Yishpan|Yishpān]] first, [[Penuʾel-fils-de-Shashaq|Pənūʾél]] last (*1 Chronicles* 8:22-25). That makes eleven sons, more than all the other fathers in this part of the list.
+Shāshāq is the second son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader at [[ʾAyyalon|ʾAyyālōn]] (*1 Chronicles* 8:14). His own children come a little further on: [[Yishpan|Yishpān]] first, [[Penuʾel-fils-de-Shashaq|PənūʾÉl]] last (*1 Chronicles* 8:22-25). That makes eleven sons, more than all the other fathers in this part of the list.
 
 The family did not stay at [[ʾAyyalon|ʾAyyālōn]]. The text ends in this way: “*these lived in [[Yerushalayim|Yəřūshālayim]]*” (*1 Chronicles* 8:28).
 
@@ -21,9 +21,9 @@ The family did not stay at [[ʾAyyalon|ʾAyyālōn]]. The text ends in this way:
 
 House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
 
-Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
-His children: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+His children: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] and [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ His children: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEl
 ## Source
 
 8349 · שָׁשָׁק
+
+Nature : personne

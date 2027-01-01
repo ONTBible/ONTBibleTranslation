@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-Tote verlassen ein Land für ein anderes. Die Väter von [[Yisraʾel|Yisřāʾél]] sind in [[Mitsrayim|Mitsřayim]] gestorben; „*sie* metetethēsan *nach* [[Shekhem|Shəkhèm]] *und wurden in das Grab gelegt*“, das [[ʾAvraham|ʾAvřāhām]] gekauft hatte (*Apostelgeschichte* 7:16). *Tithēmi* heißt „legen, setzen“. Mit (*metatithēmi* / μετατίθημι) legt man etwas anderswohin.
+Tote verlassen ein Land für ein anderes. Die Väter von [[Yisraʾel|YisřāʾÉl]] sind in [[Mitsrayim|Mitsřayim]] gestorben; „*sie* metetethēsan *nach* [[Shekhem|Shəkhèm]] *und wurden in das Grab gelegt*“, das [[ʾAvraham|ʾAvřāhām]] gekauft hatte (*Apostelgeschichte* 7:16). *Tithēmi* heißt „legen, setzen“. Mit (*metatithēmi* / μετατίθημι) legt man etwas anderswohin.
 
 Dasselbe Verb steht für [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], der „metetethē, *damit er den Tod nicht sah*“ (*Hebräer* 11:5). Der Satz nimmt das Griechische von *Genesis* 5:24 auf. Im Hebräischen steht dort, dass **ʾĔlohīm** ihn „genommen“ hat (*lāqaḥ* / לָקַח).
 

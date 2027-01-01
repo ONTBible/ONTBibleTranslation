@@ -35,3 +35,5 @@ Shədéʾūř（舍代乌¯尔）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦�
 ## Source
 
 7707 · שְׁדֵיאוּר
+
+Nature : personne

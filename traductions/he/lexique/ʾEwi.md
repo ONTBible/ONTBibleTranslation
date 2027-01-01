@@ -25,3 +25,5 @@
 ## Source
 
 189 · אֱוִי
+
+Nature : personne

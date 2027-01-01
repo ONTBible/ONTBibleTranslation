@@ -1,4 +1,4 @@
-# Yōʾél, son of Pəthūʾél
+# YōʾÉl, son of PəthūʾÉl
 
 ## Pronunciation
 
@@ -8,15 +8,15 @@
 
 ## The **Shém**
 
-(*Yōʾél* / יוֹאֵל) — two divine names side by side. *Yo-*, the short form of the Name that opens so many **shémōth**, and **ʾÉl**. ==**YHWH** is **ʾÉl**.== This is the most common reading; a few scholars look for the name elsewhere, in Phoenician or Arabic.
+(*YōʾÉl* / יוֹאֵל) — two divine names side by side. *Yo-*, the short form of the Name that opens so many **shémōth**, and **ʾÉl**. ==**YHWH** is **ʾÉl**.== This is the most common reading; a few scholars look for the name elsewhere, in Phoenician or Arabic.
 
-It is the name of [[ʾÉliyyāhū]] ==the other way round==. He says [[ʾEliyyahu|ʾÉliyyāhū]], my **ʾÉl** is **YHWH**. This one says *Yōʾél*: **YHWH** is **ʾÉl**. The same two pieces, in the other order, and ==the same sentence==.
+It is the name of [[ʾÉliYYāhū]] ==the other way round==. He says [[ʾEliyyahu|ʾÉliYYāhū]], my **ʾÉl** is **YHWH**. This one says *YōʾÉl*: **YHWH** is **ʾÉl**. The same two pieces, in the other order, and ==the same sentence==.
 
 ## A very common name
 
-The Hebrew text writes it for ==at least a dozen men==, almost all in the lists of *Chronicles*, *ʿÈzřāʾ* and *Nəḥèmyāh*: [[Lewi|Ləwiyyim]], heads of families, a warrior of [[Dāwid]]. The first one we meet is ==the eldest son of [[Shemuʾel|Shəmūʾél]]==, appointed judge in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] with his brother, and who ==takes gifts and bends the law== (*1 Samuel* 8:2-3). It is because of him and his brother that the people ask for a king.
+The Hebrew text writes it for ==at least a dozen men==, almost all in the lists of *Chronicles*, *ʿÈzřāʾ* and *NəḥèmYāh*: [[Lewi|Ləwiyyim]], heads of families, a warrior of [[Dāwid]]. The first one we meet is ==the eldest son of [[Shemuʾel|ShəmūʾÉl]]==, appointed judge in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] with his brother, and who ==takes gifts and bends the law== (*1 Samuel* 8:2-3). It is because of him and his brother that the people ask for a king.
 
-The one this entry is about is ==the **nāvīʾ**==, son of [[Petuʾel|Pəthūʾél]] (*Joel* 1:1).
+The one this entry is about is ==the **nāvīʾ**==, son of [[Petuʾel|PəthūʾÉl]] (*Joel* 1:1).
 
 ## A book without a date
 
@@ -38,23 +38,23 @@ Then the promise: “*after that, I will pour out my* **řūaḥ** *on all* **b�
 
 And it goes one step further down, towards those who are not counted: ==even on the male servants and the female servants== — the *shəfāḥōth*, the plural of **shifḥāh** (*Joel* 3:2 (2:29)). Those who belong to someone else's house.
 
-On the day of Shāvuʿoth, in [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] stands up and says: ==“*this is what was said by the* **nāvīʾ** *Yōʾél*”== (*Acts of the Apostles* 2:16-21). The *Bəřīth Ḥădāshāh* names him only there. Yet [[Shaʾul-de-Tarsos|Shāʾūl]] quotes, without naming him, the sentence that closes this promise: whoever calls on the **shém** of **YHWH** will escape — *yimmālét* (*Joel* 3:5 (2:32)). The Greek says *sōthēsetai*, “*will be delivered*” (*Romans* 10:13).
+On the day of Shāvuʿoth, in [[Yerushalayim|Yəřūshālayim]], [[Kéfāʾ]] stands up and says: ==“*this is what was said by the* **nāvīʾ** *YōʾÉl*”== (*Acts of the Apostles* 2:16-21). The *Bəřīth Ḥădāshāh* names him only there. Yet [[Shaʾul-de-Tarsos|Shāʾūl]] quotes, without naming him, the sentence that closes this promise: whoever calls on the **shém** of **YHWH** will escape — *yimmālét* (*Joel* 3:5 (2:32)). The Greek says *sōthēsetai*, “*will be delivered*” (*Romans* 10:13).
 
 ## The book that bears this name
 
-*Yōʾél*, the second of the Twelve, which the ONT places in the **Nəvīʾīm**.
+*YōʾÉl*, the second of the Twelve, which the ONT places in the **Nəvīʾīm**.
 
 ## In Greek
 
 *ee-oh-EHL* — the stress is on *EHL*.
 
-Greek writes (*Iōēl* / Ἰωήλ) for (*Yōʾél* / יוֹאֵל). It has no letter for the catch in the voice, *ʾ*, in the middle of the name: the two vowels follow one another. Nothing is added at the end.
+Greek writes (*Iōēl* / Ἰωήλ) for (*YōʾÉl* / יוֹאֵל). It has no letter for the catch in the voice, *ʾ*, in the middle of the name: the two vowels follow one another. Nothing is added at the end.
 
 In Hebrew, these two halves are two divine names. Greek keeps their sounds, but no longer lets you recognize them.
 
 ## See also
 
-His name the other way round: [[ʾÉliyyāhū]].
+His name the other way round: [[ʾÉliYYāhū]].
 
 The book that answers him almost word for word: [[Yōnāh]].
 
@@ -64,19 +64,19 @@ The one who quotes him: [[Kéfāʾ]].
 
 Thirteen other people bear it.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél of the family of Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, leader in the tribe of Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, leader in the tribe of Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, leader of the sons of Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, son of Pədāyāhū]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, son of Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, son of Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, son of Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, son of ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, brother of Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, keeper of the treasuries with Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, father of Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, father of Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl of the family of Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, leader in the tribe of Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, leader in the tribe of Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, leader of the sons of Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, son of PədāYāhū]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, son of ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, son of YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, son of Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, son of ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, brother of Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, keeper of the treasuries with Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, father of Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, father of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -92,3 +92,5 @@ Thirteen other people bear it.
 G2493 · Ἰωήλ
 
 Several people bear this name; the number 3100 belongs to all of them.
+
+Nature : personne

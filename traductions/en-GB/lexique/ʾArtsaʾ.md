@@ -27,3 +27,5 @@ Was ʾAřtsāʾ part of the plot? The text does not say. Nor does it say what be
 ## Source
 
 777 · אַרְצָא
+
+Nature : personne

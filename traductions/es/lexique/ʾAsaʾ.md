@@ -23,7 +23,7 @@ Y hace una cosa que el texto no cuenta de ningún otro rey: destituye a su propi
 
 [[Zeraḥ-de-Kush|Zèřaḥ]], un hombre de [[Koush|Kūsh]], sube contra él con un ejército inmenso. ʾĀsāʾ clama: ==solo estás tú para ayudar, entre el fuerte y el que no tiene fuerza; ayúdanos, **YHWH**, porque en ti nos apoyamos== (*2 Crónicas* 14:10 (14:11)). El ejército es puesto en fuga.
 
-Años más tarde, amenazado por el rey de [[Yisřāʾél]], toma ==la plata y el oro de la casa de **YHWH**==, y los de su propia casa (16:2), y los envía al rey de [[ʾĂřām]] para comprar su alianza. [[Ḥănānī]] el **řoʾèh** viene a verlo: ==porque te apoyaste en el rey de [[ʾAram|ʾĂřām]], y no en **YHWH**==… (16:7). Y añade: ==los ojos de **YHWH** recorren toda la **ʾèřèts**, para sostener a aquellos cuyo **lévāv** está entero hacia él== (16:9). ʾĀsāʾ se enoja y hace poner al **řoʾèh** en el cepo (16:10).
+Años más tarde, amenazado por el rey de [[YisřāʾÉl]], toma ==la plata y el oro de la casa de **YHWH**==, y los de su propia casa (16:2), y los envía al rey de [[ʾĂřām]] para comprar su alianza. [[Ḥănānī]] el **řoʾèh** viene a verlo: ==porque te apoyaste en el rey de [[ʾAram|ʾĂřām]], y no en **YHWH**==… (16:7). Y añade: ==los ojos de **YHWH** recorren toda la **ʾèřèts**, para sostener a aquellos cuyo **lévāv** está entero hacia él== (16:9). ʾĀsāʾ se enoja y hace poner al **řoʾèh** en el cepo (16:10).
 
 ### Los pies
 
@@ -39,7 +39,7 @@ Si su nombre significa en efecto *sanador*, el rey con nombre de sanador se vuel
 
 *a-SAF* — el acento va en *SAF*.
 
-En *Mateo* 1:7-8, la edición de la Society of Biblical Literature escribe (*Asaf* / Ἀσάφ). Sin embargo, el hebreo (*ʾĀsāʾ* / אָסָא) no tiene *f*. La edición bizantina tampoco la tiene: (*Asa* / Ἀσά). La lista, en cambio, no deja duda: es el hijo de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] y el padre de [[Yehoshafat|Yəhōshāfāt]].
+En *Mateo* 1:7-8, la edición de la Society of Biblical Literature escribe (*Asaf* / Ἀσάφ). Sin embargo, el hebreo (*ʾĀsāʾ* / אָסָא) no tiene *f*. La edición bizantina tampoco la tiene: (*Asa* / Ἀσά). La lista, en cambio, no deja duda: es el hijo de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] y el padre de [[Yehoshafat|Yəhōshāfāt]].
 
 ## Ver también
 
@@ -68,3 +68,5 @@ G760 · Ἀσάφ
 Varias personas llevan este nombre; el número 609 es el de todas ellas.
 
 El mismo número designa también a un hombre de Léwī de las listas (*1 Crónicas* 9:16).
+
+Nature : personne

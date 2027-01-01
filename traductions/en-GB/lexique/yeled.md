@@ -79,7 +79,7 @@ In this sentence he does not call them his sons. He calls them ==the ones who we
 
 ## Formes
 
-yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
+yeled · ha-yeled
 
 ## Source
 

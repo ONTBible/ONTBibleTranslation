@@ -20,7 +20,7 @@ You can guess the reproach from an answer that [[Yoḥanan-fils-de-Zekharyah|Yō
 
 ### At the same table
 
-Many of them eat with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and his disciples, “*for there were many of them and they followed him*” (*Mark* 2:15). One of the Twelve bears the title beside his name: “[[Mattityahu|Mattithyāhū]] *the* telōnēs” (*Matthew* 10:3).
+Many of them eat with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and his disciples, “*for there were many of them and they followed him*” (*Mark* 2:15). One of the Twelve bears the title beside his name: “[[Mattityahu|MattithYāhū]] *the* telōnēs” (*Matthew* 10:3).
 
 ## How we know this
 

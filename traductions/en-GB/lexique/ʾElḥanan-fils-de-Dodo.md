@@ -14,7 +14,7 @@
 
 ## Among the Thirty
 
-The Thirty are [[Dawid|Dāwid]]'s elite troop. In the list, ʾÈlḥānān comes just after [[ʿAsahʾel|ʿĂsāhʾél]], the brother of [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). His father is [[Dodo-pere-d-ʾElḥanan|Dodō]], and he is from [[Beit-Leḥem|Béth Lèḥèm]], like [[Dawid|Dāwid]].
+The Thirty are [[Dawid|Dāwid]]'s elite troop. In the list, ʾÈlḥānān comes just after [[ʿAsahʾel|ʿĂsāhʾÉl]], the brother of [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). His father is [[Dodo-pere-d-ʾElḥanan|Dodō]], and he is from [[Beit-Leḥem|Béth Lèḥèm]], like [[Dawid|Dāwid]].
 
 [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Another ʾÈlḥānān]] of [[Beit-Leḥem|Béth Lèḥèm]] defeated a giant from [[Gat|Gath]]. His father has a different name. So they are counted as two men, though we cannot state it.
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · אֶלְחָנָן
 
 Several people bear this name; the number 445 belongs to all of them.
+
+Nature : personne

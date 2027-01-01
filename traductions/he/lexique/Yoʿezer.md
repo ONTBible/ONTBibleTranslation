@@ -25,3 +25,5 @@
 ## Source
 
 3134 · יוֹעֶזֶר
+
+Nature : personne

@@ -37,3 +37,5 @@ L'arrêt suivant vers [[Rome|Rōmē]] : [[Treis-Tabernai|Treis Tabernai]]. Le po
 ## Source
 
 G675 · Ἀππίου Φόρον
+
+Nature : lieu

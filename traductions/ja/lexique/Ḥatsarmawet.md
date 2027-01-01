@@ -36,3 +36,5 @@
 ## Source
 
 2700 · חֲצַרְמָוֶת
+
+Nature : personne · lieu

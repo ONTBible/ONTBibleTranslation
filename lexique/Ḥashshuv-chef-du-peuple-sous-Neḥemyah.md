@@ -1,4 +1,4 @@
-# Ḥashshūv, chef du peuple sous Nəḥèmyāh
+# Ḥashshūv, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -16,7 +16,7 @@
 
 ## Des hommes du chantier
 
-Ḥashshūv est le trente-deuxième des chefs du peuple, à côté de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Néhémie* 10:24 (10:23)).
+Ḥashshūv est le trente-deuxième des chefs du peuple, à côté de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Néhémie* 10:24 (10:23)).
 
 Deux Ḥashshūv ont travaillé à la muraille. [[Ḥashshuv-fils-de-Paḥat-Moʾav|L'un]], de la famille de [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], a réparé aussi la tour des Fours (*Néhémie* 3:11). [[Ḥashshuv-voisin-de-Binyamin|L'autre]], avec [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], a réparé le mur devant leur maison (*Néhémie* 3:23). Le chef du document est peut-être l'un des deux. Le texte ne donne pas de père pour le vérifier.
 
@@ -39,3 +39,5 @@ Trois autres personnes le portent.
 — · חַשּׁוּב
 
 Plusieurs personnes portent ce nom ; le numéro 2815 est le leur à toutes.
+
+Nature : personne

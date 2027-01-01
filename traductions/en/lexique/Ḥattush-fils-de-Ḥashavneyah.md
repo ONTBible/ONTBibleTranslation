@@ -1,4 +1,4 @@
-# Ḥattūsh, son of Ḥăshavnəyāh
+# Ḥattūsh, son of ḤăshavnəYāh
 
 ## Pronunciation
 
@@ -15,17 +15,17 @@
 
 ## A section without an address
 
-The book of Nehemiah follows the wall of [[Yerushalayim|Yəřūshālayim]] section by section, and says who repairs each one. His neighbor [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] works opposite his own house. For Ḥattūsh, the verse gives only the name of his father, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Nehemiah* 3:10). So we do not know where he lived. A [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] is found later among the **kohănīm** who sign a pledge (*Nehemiah* 10:5 (10:4)). Nothing says that it is he.
+The book of Nehemiah follows the wall of [[Yerushalayim|Yəřūshālayim]] section by section, and says who repairs each one. His neighbor [[Yedayah-fils-de-Ḥarumaf|YədāYāh]] works opposite his own house. For Ḥattūsh, the verse gives only the name of his father, [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]] (*Nehemiah* 3:10). So we do not know where he lived. A [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] is found later among the **kohănīm** who sign a pledge (*Nehemiah* 10:5 (10:4)). Nothing says that it is he.
 
 ## See also
 
-House: [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]], the father.
+House: [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]], the father.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, son of Shəmaʿyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, son of ShəmaʿYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén, head of a family]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, who goes up with ʿÈzřāʾ]]
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · חַטּוּשׁ
 
 Several people bear this name; the number 2407 belongs to all of them.
+
+Nature : personne

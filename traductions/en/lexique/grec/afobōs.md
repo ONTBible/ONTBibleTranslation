@@ -10,7 +10,7 @@
 
 *Fobos* is fear. With the *a-* that means “without”, and the ending that tells the manner, you get (*afobōs* / ἀφόβως): without being afraid.
 
-For [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], it is the life of a people no longer threatened by the enemy: torn out of his hand, it can serve **ʾĔlohīm** *afobōs* (*Luke* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] asks it for [[Timoteos|Timotheos]], who is to stop in [[Korinthos]]: “*see to it that he is* afobōs *among you*” (*1 Corinthians* 16:10). This time, it is the hosts who might be frightening.
+For [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], it is the life of a people no longer threatened by the enemy: torn out of his hand, it can serve **ʾĔlohīm** *afobōs* (*Luke* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] asks it for [[Timoteos|Timotheos]], who is to stop in [[Korinthos]]: “*see to it that he is* afobōs *among you*” (*1 Corinthians* 16:10). This time, it is the hosts who might be frightening.
 
 ### When there should be fear
 

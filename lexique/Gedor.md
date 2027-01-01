@@ -18,7 +18,7 @@ Une ville de [[Yehudah|Yəhūdāh]] s'appelle [[Gedor-ville-de-Yehudah|Gədōř]
 
 ## Voir aussi
 
-Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] son père.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -32,3 +32,5 @@ Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-a�
 — · גְּדוֹר
 
 Le numéro 1446 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

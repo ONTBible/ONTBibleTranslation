@@ -16,7 +16,7 @@
 
 Kənaʿănāh（ケ˘ナʿア˘ナー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（ビㇽ゚ハーン）の七人の息子の四番目です（*歴代誌上* 7:10）。
 
-[[Kenaʿanah-pere-de-Tsidqiyyahu|もう一人のKənaʿănāh（ケ˘ナʿア˘ナー）]]は、息子の[[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]（ツィㇳ゙ʿキッヤー）によってしか知られていません。この息子はある日、鉄の角を作ります。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、つまり王に、戦いに勝つと告げるためです（*列王記上* 22:11）。
+[[Kenaʿanah-pere-de-Tsidqiyyahu|もう一人のKənaʿănāh（ケ˘ナʿア˘ナー）]]は、息子の[[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāh]]（ツィㇳ゙ʿキッヤー）によってしか知られていません。この息子はある日、鉄の角を作ります。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、つまり王に、戦いに勝つと告げるためです（*列王記上* 22:11）。
 
 ## あわせて読む
 
@@ -28,7 +28,7 @@ Kənaʿănāh（ケ˘ナʿア˘ナー）は、[[Binyamin|Binyāmin]]（ビンヤ
 
 ほかに1人がこの名を持っています。
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh（ケ˘ナʿア˘ナー）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh（ケ˘ナʿア˘ナー）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@ Kənaʿănāh（ケ˘ナʿア˘ナー）は、[[Binyamin|Binyāmin]]（ビンヤ
 — · כְּנַעֲנָה
 
 この名を持つ人は何人もいます。3668番は、その全員に共通の番号です。
+
+Nature : personne

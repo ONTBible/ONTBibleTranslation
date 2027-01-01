@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · שֻׁפִּים
 
 Mehrere Personen tragen diesen Namen; die Nummer 8206 gehört ihnen allen.
+
+Nature : personne

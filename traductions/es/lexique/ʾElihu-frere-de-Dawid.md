@@ -24,7 +24,7 @@ Su hermano: [[Dawid|Dāwid]].
 
 Otra persona lo lleva.
 
-- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, hijo de Shəmaʿyāh]]
+- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, hijo de ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · אֱלִיהוּ
 
 Varias personas llevan este nombre; el número 453 es el de todas ellas.
+
+Nature : personne

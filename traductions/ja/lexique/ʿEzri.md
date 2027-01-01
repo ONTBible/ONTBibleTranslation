@@ -28,3 +28,5 @@
 ## Source
 
 5836 · עֶזְרִי
+
+Nature : personne

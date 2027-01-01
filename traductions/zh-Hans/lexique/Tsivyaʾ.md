@@ -31,3 +31,5 @@
 ## Source
 
 6644 · צִבְיָא
+
+Nature : personne

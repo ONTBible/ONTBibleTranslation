@@ -29,3 +29,5 @@ During this march, seven leaders of [[Menashsheh|Mənashshèh]] come over to his
 — · עַדְנַח
 
 Several people bear this name; the number 5734 belongs to all of them.
+
+Nature : personne

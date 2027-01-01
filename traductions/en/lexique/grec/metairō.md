@@ -10,7 +10,7 @@
 
 “*And it came to pass, when* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *had finished these parables, that he* metēren *from there*” (*Matthew* 13:53). Six chapters further on, the same phrasing returns: he has finished “these words”, and he leaves the [[Galil|Gālīl]] for the territory of [[Yehudah|Yəhūdāh]] (*Matthew* 19:1). The verb (*metairō* / μεταίρω) appears only there. It closes a time of speaking and sets [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] on the road again.
 
-It is made of *meta*, which marks change, and *airō*, “to lift”. Its first meaning is to take a thing from its place, a statue from its base, for example. The Septuagint, the Greek translation of the Hebrew Bible, says it of a vine taken from [[Mitsrayim|Mitsřayim]] to be planted elsewhere (*Psalms* 80:9 (80:8)). In [[Mattityahu|Mattithyāhū]], the verb simply means “to leave”.
+It is made of *meta*, which marks change, and *airō*, “to lift”. Its first meaning is to take a thing from its place, a statue from its base, for example. The Septuagint, the Greek translation of the Hebrew Bible, says it of a vine taken from [[Mitsrayim|Mitsřayim]] to be planted elsewhere (*Psalms* 80:9 (80:8)). In [[Mattityahu|MattithYāhū]], the verb simply means “to leave”.
 
 ## How we know this
 

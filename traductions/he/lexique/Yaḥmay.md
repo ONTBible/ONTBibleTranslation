@@ -29,3 +29,5 @@
 ## Source
 
 3181 · יַחְמַי
+
+Nature : personne

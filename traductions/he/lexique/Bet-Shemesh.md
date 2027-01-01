@@ -57,3 +57,5 @@
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

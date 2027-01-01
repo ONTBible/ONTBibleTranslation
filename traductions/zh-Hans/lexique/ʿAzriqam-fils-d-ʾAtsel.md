@@ -17,21 +17,21 @@
 
 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）有六个儿子，第一个写到的是 ʿAzřīqām（亚兹哩¯喀¯姆；*历代志上* 8:38 和 9:44）。[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）王的后代名单，到他们就结束了。
 
-另有一个同名的人，是[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|王宫的总管]]，在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）和 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一场战争中被杀（*历代志下* 28:7）。没有听说这两个人有什么关系。
+另有一个同名的人，是[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|王宫的总管]]，在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）和 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一场战争中被杀（*历代志下* 28:7）。没有听说这两个人有什么关系。
 
 ## 另见
 
 家人：父亲 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）。
 
-兄弟：[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|Shəʿařyāh]]（舍亚尔雅¯°）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
+兄弟：[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|ShəʿařYāh]]（舍亚尔雅¯°）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀḥāz（阿¯海¯兹）家的总管]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（亚兹哩¯喀¯姆），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（亚兹哩¯喀¯姆），NəʿařYāh（讷亚尔雅¯°）的儿子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · עַזְרִיקָם
 
 叫这个名字的不止一个人；编号 5840 是他们共用的。
+
+Nature : personne

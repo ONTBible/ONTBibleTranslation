@@ -11,7 +11,7 @@
 
 Two men are running to a tomb. “*The two were running* homou; *and the other disciple ran ahead, faster than* [[Kefaʾ|Kéfāʾ]]” (*John* 20:4). They set out side by side and do not arrive at the same time. The adverb (*homou* / ὁμοῦ) means “together”, and first of all ==in the same place==. It comes from *homos*, “the same”.
 
-It does point to a place on the shore of the lake, where [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] and others “*were* homou” (*John* 21:2). So too on the day of Pentecost: “*they were all* homou *in the same place*” (*Acts of the Apostles* 2:1).
+It does point to a place on the shore of the lake, where [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] and others “*were* homou” (*John* 21:2). So too on the day of Pentecost: “*they were all* homou *in the same place*” (*Acts of the Apostles* 2:1).
 
 It can also leave the place aside. A proverb separates the one who sows from the one who reaps. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] brings them together: “*so that the one who sows may rejoice* homou, *and the one who reaps*” (*John* 4:36).
 

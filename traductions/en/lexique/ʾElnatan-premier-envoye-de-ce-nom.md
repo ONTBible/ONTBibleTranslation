@@ -14,7 +14,7 @@
 
 ## Three times in the same verse
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends eleven men to look for [[Lewi|Ləwiyyim]], those who help the **kohănīm** in the sanctuary. ==In the list, the name ʾÈlnāthān comes three times== (*Ezra* 8:16). This one is the first, in fourth place, between [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] and [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. He is a leader.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends eleven men to look for [[Lewi|Ləwiyyim]], those who help the **kohănīm** in the sanctuary. ==In the list, the name ʾÈlnāthān comes three times== (*Ezra* 8:16). This one is the first, in fourth place, between [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh]] and [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. He is a leader.
 
 It is possible to find three men of the same name in so small a group. It may also be that a copyist repeated the name. We cannot know.
 
@@ -38,3 +38,5 @@ Four other people bear it.
 — · אֶלְנָתָן
 
 Several people bear this name; the number 494 belongs to all of them.
+
+Nature : personne

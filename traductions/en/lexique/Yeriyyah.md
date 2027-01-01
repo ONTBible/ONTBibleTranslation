@@ -1,4 +1,4 @@
-# Yəřiyyāh
+# YəřiYYāh
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yəřiyyāh* / יְרִיָּה): we do not really know what this name means. It ends with *Yāh*, a short form of **YHWH**.
+(*YəřiYYāh* / יְרִיָּה): we do not really know what this name means. It ends with *Yāh*, a short form of **YHWH**.
 
 ## A search, in the fortieth year
 
-It is the fortieth year of the reign of [[Dawid|Dāwid]], the last. A search is made in the families of [[Lewi|Léwī]]. At [[Yaʿzer|Yaʿzéř]], in the land of [[Gilʿad|Gilʿād]], **gibbōřīm** of worth are found, strong men, of the family of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chronicles* 26:31). Yəřiyyāh is their chief. [[Dawid|Dāwid]] entrusts to him, with 2,700 of his kin, the tribes settled east of the [[Yarden|Yařdén]] (*1 Chronicles* 26:32). He is probably the man called [[Yeriyyahu|Yəřiyyāhū]] elsewhere (*1 Chronicles* 23:19).
+It is the fortieth year of the reign of [[Dawid|Dāwid]], the last. A search is made in the families of [[Lewi|Léwī]]. At [[Yaʿzer|Yaʿzéř]], in the land of [[Gilʿad|Gilʿād]], **gibbōřīm** of worth are found, strong men, of the family of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chronicles* 26:31). YəřiYYāh is their chief. [[Dawid|Dāwid]] entrusts to him, with 2,700 of his kin, the tribes settled east of the [[Yarden|Yařdén]] (*1 Chronicles* 26:32). He is probably the man called [[Yeriyyahu|YəřiYYāhū]] elsewhere (*1 Chronicles* 23:19).
 
 ## How we know this
 
@@ -29,3 +29,5 @@ It is the fortieth year of the reign of [[Dawid|Dāwid]], the last. A search is 
 — · יְרִיָּה
 
 Several people bear this name; the number 3404 belongs to all of them.
+
+Nature : personne

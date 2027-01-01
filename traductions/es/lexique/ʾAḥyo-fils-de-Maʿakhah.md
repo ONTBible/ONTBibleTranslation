@@ -19,7 +19,7 @@ Su madre es [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. No se sabe nada 
 
 ## Ver también
 
-Su casa: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], su padre.
+Su casa: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], su padre.
 
 Sus hermanos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[Zekher|Zèkhèř]] y [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · אַחְיוֹ
 
 Varias personas llevan este nombre; el número 283 es el de todas ellas.
+
+Nature : personne

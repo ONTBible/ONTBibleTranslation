@@ -1,4 +1,4 @@
-# Yəshaʿyāh, Vater von ʾĪthīʾél
+# YəshaʿYāh, Vater von ʾĪthīʾÉl
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) bedeutet „Hilfe von Yāh“: Yāh rettet. *Yāh* ist eine Kurzform von **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) bedeutet „Hilfe von Yāh“: Yāh rettet. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ganz oben in der Ahnenreihe
 
-[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], aus dem Stamm [[Binyamin|Binyāmin]], wird mit sieben Vorfahren vorgestellt. Yəshaʿyāh ist der siebte, der fernste (*Nehemia* 11:7). Bei ihm endet die Liste. Sein Name ist eine Kurzform des Namens des **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], der zur Zeit der Könige von [[Yehudah|Yəhūdāh]] das Wort von **YHWH** trug. Es sind zwei verschiedene Männer: Der **nāvīʾ** war Sohn von [[ʾAmots|ʾĀmōts]] (*Jesaja* 1:1).
+[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], aus dem Stamm [[Binyamin|Binyāmin]], wird mit sieben Vorfahren vorgestellt. YəshaʿYāh ist der siebte, der fernste (*Nehemia* 11:7). Bei ihm endet die Liste. Sein Name ist eine Kurzform des Namens des **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], der zur Zeit der Könige von [[Yehudah|Yəhūdāh]] das Wort von **YHWH** trug. Es sind zwei verschiedene Männer: Der **nāvīʾ** war Sohn von [[ʾAmots|ʾĀmōts]] (*Jesaja* 1:1).
 
 ## Siehe auch
 
-Der Sohn: [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél]].
+Der Sohn: [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾÉl]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh aus der Familie von Məřāřī]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, Sohn von ʿĂthalyāh]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, Sohn von Ḥănanyāh]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh aus der Familie von Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, Sohn von ʿĂthalYāh]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, Sohn von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · יְשַׁעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.
+
+Nature : personne

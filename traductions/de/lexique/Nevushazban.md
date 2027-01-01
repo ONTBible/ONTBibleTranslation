@@ -16,9 +16,9 @@
 
 ## Er befreit einen Gefangenen
 
-Nəvūshazbān ist *řav-sāřīs*, der Oberste der Vertrauensleute des Palastes. [[Yerushalayim|Yəřūshālayim]] brennt, und man sortiert die Gefangenen. Zusammen mit [[Nevuzarʾadan|Nəvūzařʾădān]] und anderen Anführern lässt er [[Yirmeyahu|Yiřməyāhū]] aus dem Wachhof holen (*Jeremia* 39:13-14).
+Nəvūshazbān ist *řav-sāřīs*, der Oberste der Vertrauensleute des Palastes. [[Yerushalayim|Yəřūshālayim]] brennt, und man sortiert die Gefangenen. Zusammen mit [[Nevuzarʾadan|Nəvūzařʾădān]] und anderen Anführern lässt er [[Yirmeyahu|YiřməYāhū]] aus dem Wachhof holen (*Jeremia* 39:13-14).
 
-Sie vertrauen ihn [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] an, damit er nach Hause zurückkehrt. [[Yirmeyahu|Yiřməyāhū]], den die eigenen Leute eingesperrt hatten, wird von den Siegern befreit.
+Sie vertrauen ihn [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] an, damit er nach Hause zurückkehrt. [[Yirmeyahu|YiřməYāhū]], den die eigenen Leute eingesperrt hatten, wird von den Siegern befreit.
 
 ## Woher wir das wissen
 
@@ -28,3 +28,5 @@ Sie vertrauen ihn [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] an, damit er nach
 ## Source
 
 5021 · נְבוּשַׁזְבָּן
+
+Nature : personne

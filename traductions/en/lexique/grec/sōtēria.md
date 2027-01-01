@@ -15,9 +15,9 @@ The ship is in the storm. For fourteen days, people have been waiting without ea
 
 ### A victory, in Hebrew
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses this word for several nouns of one family: (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) in 36 of the 89 uses compared, *təshūʿāh* 27 times, *yéshaʿ* 12 times. These words are also said of a battle. The people defend [[Yehonatan|Yəhōnāthān]] before his father: he is the one “*who has done this great* yəshūʿāh *in* [[Yisraʾel|Yisřāʾél]]” (*1 Samuel* 14:45).
+The Septuagint, the Greek translation of the Hebrew Bible, uses this word for several nouns of one family: (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) in 36 of the 89 uses compared, *təshūʿāh* 27 times, *yéshaʿ* 12 times. These words are also said of a battle. The people defend [[Yehonatan|Yəhōnāthān]] before his father: he is the one “*who has done this great* yəshūʿāh *in* [[Yisraʾel|YisřāʾÉl]]” (*1 Samuel* 14:45).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] still speaks this way, after the birth of his son, of a “sōtēria *far from our enemies and from the hand of all who hate us*” (*Luke* 1:71).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] still speaks this way, after the birth of his son, of a “sōtēria *far from our enemies and from the hand of all who hate us*” (*Luke* 1:71).
 
 ### What “salvation” makes us forget
 

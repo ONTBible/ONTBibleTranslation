@@ -1,4 +1,4 @@
-# Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人
+# Zikhřī（ズィッㇶリー）、ʾĂviYYāh（ア˘ヴィッヤー）の一族の人
 
 ## 発音
 
@@ -13,9 +13,9 @@
 
 ## 長く続く家族
 
-Zikhřī（ズィッㇶリー）は、大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代に、[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（ア˘ヴィッヤー）の一族を率いています（*ネヘミヤ記* 12:17）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から、**kohănīm**（コハ˘ニーㇺ）の一つの組がこの名を持っていました。八番目の務めの組に当たっていたのです（*歴代誌上* 24:10）。
+Zikhřī（ズィッㇶリー）は、大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代に、[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]]（ア˘ヴィッヤー）の一族を率いています（*ネヘミヤ記* 12:17）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から、**kohănīm**（コハ˘ニーㇺ）の一つの組がこの名を持っていました。八番目の務めの組に当たっていたのです（*歴代誌上* 24:10）。
 
-[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（ア˘ヴィッヤー）の組は、何百年も後になっても仕えています。やがて[[Yarden|Yařdén]]（ヤㇽデーン）の水に人々を沈めることになる[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の、その父がこの組の人です（*ルカ福音書* 1:5）。
+[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]（ア˘ヴィッヤー）の組は、何百年も後になっても仕えています。やがて[[Yarden|Yařdén]]（ヤㇽデーン）の水に人々を沈めることになる[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の、その父がこの組の人です（*ルカ福音書* 1:5）。
 
 ## 同じ名の人
 
@@ -30,8 +30,8 @@ Zikhřī（ズィッㇶリー）は、大**kohén**（コヘーン）の[[Yoyaqi
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（ズィッㇶリー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（ズィッㇶリー）、ʾĔlīshāfāt（エ˘リ゚ーシャーファーㇳ）の父]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、YōʾÉl（ヨーエーㇽ゚）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasYāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Zikhřī（ズィッㇶリー）は、大**kohén**（コヘーン）の[[Yoyaqi
 — · זִכְרִי
 
 この名を持つ人は何人もいます。2147番は、その全員に共通の番号です。
+
+Nature : personne

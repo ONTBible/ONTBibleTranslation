@@ -21,7 +21,7 @@ Der *hēlios* ordnet das Leben. In [[Kefar-Naḥum|Kəfař-Naḥūm]] bringt man
 
 ### Wenn sie erlischt
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt ihn an 124 von 133 verglichenen Stellen für (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος). Dieses Wort steht bei [[Yoʾel|Yōʾél]], den [[Kefaʾ|Kéfāʾ]] zitiert: „*Der* hēlios *wird sich in Finsternis verwandeln und der Mond in Blut*“ (*Apostelgeschichte* 2:20 ; *Joel* 3:4 (2:31)).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt ihn an 124 von 133 verglichenen Stellen für (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος). Dieses Wort steht bei [[Yoʾel|YōʾÉl]], den [[Kefaʾ|Kéfāʾ]] zitiert: „*Der* hēlios *wird sich in Finsternis verwandeln und der Mond in Blut*“ (*Apostelgeschichte* 2:20 ; *Joel* 3:4 (2:31)).
 
 Die *Offenbarung* gebraucht das Wort dreizehnmal und endet mit einer Stadt, in der die Sonne nicht mehr nötig ist. Die Stadt „*braucht weder den* hēliou *noch den Mond, um ihr zu leuchten, denn die* **Kāvōd** *von* **ʾĔlohīm** *hat sie erhellt*“ (*Offenbarung* 21:23).
 

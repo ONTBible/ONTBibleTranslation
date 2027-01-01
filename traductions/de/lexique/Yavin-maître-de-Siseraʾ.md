@@ -15,7 +15,7 @@
 
 Yāvīn wird der **mèlèkh**, der König, von [[Kenaʿan|Kənaʿan]] genannt. Er herrscht in [[Ḥatsor|Ḥātsōř]], einer Stadt, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] doch verbrannt hatte, nachdem er einen anderen [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]] besiegt hatte. Der Name wurde vielleicht in der königlichen Familie weitergegeben. Der Text sagt es nicht.
 
-Er hat neunhundert eiserne Streitwagen, und er unterdrückt [[Yisraʾel|Yisřāʾél]] zwanzig Jahre lang (*Richter* 4:3).
+Er hat neunhundert eiserne Streitwagen, und er unterdrückt [[Yisraʾel|YisřāʾÉl]] zwanzig Jahre lang (*Richter* 4:3).
 
 ## Ein König, den man nicht sieht
 
@@ -25,7 +25,7 @@ Es gibt aber eine wichtige Einzelheit. Yāvīn ist im **shālōm**, im Frieden, 
 
 ## Nach und nach
 
-An diesem Tag wird Yāvīn gedemütigt. Vernichtet ist er noch nicht. Die Hand von [[Yisraʾel|Yisřāʾél]] liegt immer schwerer auf ihm, bis zu seinem Ende (*Richter* 4:24).
+An diesem Tag wird Yāvīn gedemütigt. Vernichtet ist er noch nicht. Die Hand von [[Yisraʾel|YisřāʾÉl]] liegt immer schwerer auf ihm, bis zu seinem Ende (*Richter* 4:24).
 
 Ein Psalm bittet **ʾĔlohīm**, andere Feinde zu behandeln „*wie [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], wie Yāvīn, am Bach [[Qishon|Qīshōn]]*“ (*Psalmen* 83:10 (83:9)).
 
@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 — · יָבִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 2985 gehört ihnen allen.
+
+Nature : personne

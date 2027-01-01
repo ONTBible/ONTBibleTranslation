@@ -12,13 +12,13 @@
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא). El nombre significa «él es mi **ʾÉl**», él es mi Dios.
 
-## El bisabuelo de Shəmūʾél
+## El bisabuelo de ShəmūʾÉl
 
-Este libro se abre con un hombre de la montaña de [[ʾEfrayim|ʾÈfřayim]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], el padre de [[Shemuʾel|Shəmūʾél]]. Antes de contar su historia, nombra a cuatro de sus antepasados. ʾĔlīhūʾ es el segundo hacia atrás: es el abuelo de [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] (*1 Samuel* 1:1).
+Este libro se abre con un hombre de la montaña de [[ʾEfrayim|ʾÈfřayim]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], el padre de [[Shemuʾel|ShəmūʾÉl]]. Antes de contar su historia, nombra a cuatro de sus antepasados. ʾĔlīhūʾ es el segundo hacia atrás: es el abuelo de [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] (*1 Samuel* 1:1).
 
 ## ¿Tres nombres para un solo hombre?
 
-Las *Crónicas* dan dos veces la misma familia, y el hombre que está en su lugar no lleva allí el mismo nombre. En *1 Crónicas* 6:12 (6:27), es ʾĔlīʾāv, «**ʾÉl** es padre». En *1 Crónicas* 6:19 (6:34), es ʾĔlīʾél, «mi Dios es **ʾÉl**».
+Las *Crónicas* dan dos veces la misma familia, y el hombre que está en su lugar no lleva allí el mismo nombre. En *1 Crónicas* 6:12 (6:27), es ʾĔlīʾāv, «**ʾÉl** es padre». En *1 Crónicas* 6:19 (6:34), es ʾĔlīʾÉl, «mi Dios es **ʾÉl**».
 
 Los tres nombres empiezan de la misma manera, y el padre de [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]] no es tres hombres. Se piensa, pues, que es el mismo, bajo tres formas de su nombre. Ninguno de los textos lo explica.
 
@@ -35,7 +35,7 @@ Su hijo: [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]].
 Otras dos personas lo llevan.
 
 - [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ, jefe de mil de Mənashshèh]]
-- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, hijo de Bařakhʾél]]
+- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, hijo de BařakhʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras dos personas lo llevan.
 — · אֱלִיהוּא
 
 Varias personas llevan este nombre; el número 453 es el de todas ellas.
+
+Nature : personne

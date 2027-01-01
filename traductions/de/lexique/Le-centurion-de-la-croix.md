@@ -19,3 +19,5 @@ Der Zenturio bestätigt es. Erst dann gibt [[Pilatos]] [[Yosef-de-Harimataia|Yō
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

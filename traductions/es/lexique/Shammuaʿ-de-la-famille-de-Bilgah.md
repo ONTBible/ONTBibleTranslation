@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · שַׁמּוּעַ
 
 Varias personas llevan este nombre; el número 8051 es el de todas ellas.
+
+Nature : personne

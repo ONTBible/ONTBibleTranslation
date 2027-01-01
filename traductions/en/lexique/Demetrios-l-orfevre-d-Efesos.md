@@ -34,3 +34,5 @@ One other person bears it.
 G1216 · Δημήτριος
 
 This name comes to us only from the Greek of the New Testament: Δημήτριος.
+
+Nature : personne

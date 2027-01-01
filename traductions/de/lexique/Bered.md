@@ -36,3 +36,5 @@ Der Sohn: [[Taḥat-fils-de-Bered|Taḥath]].
 — · בֶּרֶד
 
 Die Nummer 1260 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -64,3 +64,5 @@ What lies in wait at his brother's door: the **ḥattāʾth**.
 
 1893 · הֶבֶל
 G6 · Ἅβελ
+
+Nature : personne

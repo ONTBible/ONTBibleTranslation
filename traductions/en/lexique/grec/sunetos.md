@@ -13,7 +13,7 @@ A man quickly grasps what a thing is about: he is (*sunetos* / συνετός). 
 
 [[Sergios-Paulos|Sergios Paulos]], the governor of [[Kupros]], is “*a man who is* sunetō” (*Acts of the Apostles* 13:7). He sends for [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] and wants to hear the **dāvāř** of **ʾĔlohīm**. Here the word is praise.
 
-In the three other uses, these are the people who miss what is in front of them. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks to his father: “*you hid this from the wise and from the* sunetōn, *and you uncovered it to little ones*” (*Matthew* 11:25). *Luke* 10:21 reports the same words. And [[Shaʾul-de-Tarsos|Shāʾūl]] quotes an announcement of [[Yeshaʿyahu|Yəshaʿyāhū]] against the understanding of the *sunetoi* (*1 Corinthians* 1:19).
+In the three other uses, these are the people who miss what is in front of them. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks to his father: “*you hid this from the wise and from the* sunetōn, *and you uncovered it to little ones*” (*Matthew* 11:25). *Luke* 10:21 reports the same words. And [[Shaʾul-de-Tarsos|Shāʾūl]] quotes an announcement of [[Yeshaʿyahu|YəshaʿYāhū]] against the understanding of the *sunetoi* (*1 Corinthians* 1:19).
 
 ## How we know this
 

@@ -13,9 +13,9 @@
 
 ## Il lève la main, et personne n'écoute
 
-Le théâtre d'[[Efesos]] est plein de gens en colère contre [[Shaʾul-de-Tarsos|Shāʾūl]]. Les [[Ioudaioi|Yəhūdīm]] de la ville, ceux du peuple de [[Yisraʾel|Yisřāʾél]], poussent Alexandros en avant. Il fait signe de la main : il veut présenter une défense devant le peuple (*Actes* 19:33).
+Le théâtre d'[[Efesos]] est plein de gens en colère contre [[Shaʾul-de-Tarsos|Shāʾūl]]. Les [[Ioudaioi|Yəhūdīm]] de la ville, ceux du peuple de [[Yisraʾel|YisřāʾÉl]], poussent Alexandros en avant. Il fait signe de la main : il veut présenter une défense devant le peuple (*Actes* 19:33).
 
-La foule reconnaît alors qu'il est Yəhūdī. Une seule voix monte, pendant près de deux heures : « *Grande est l'[[Artemis|Artémis]] des Éphésiens !* » (*Actes* 19:34). Alexandros n'a rien pu dire. On ne sait pas ce qu'il voulait expliquer.
+La foule reconnaît alors qu'il est Yəhūdī. Une seule voix monte, pendant près de deux heures : « *Grande est l'[[Artemis]] des Éphésiens !* » (*Actes* 19:34). Alexandros n'a rien pu dire. On ne sait pas ce qu'il voulait expliquer.
 
 ## Le même nom
 
@@ -36,3 +36,5 @@ Trois autres personnes le portent.
 G223 · Ἀλέξανδρος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀλέξανδρος.
+
+Nature : personne

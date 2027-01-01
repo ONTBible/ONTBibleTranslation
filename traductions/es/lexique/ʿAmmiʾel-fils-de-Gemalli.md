@@ -1,4 +1,4 @@
-# ʿAmmīʾél, hijo de Gəmallī
+# ʿAmmīʾÉl, hijo de Gəmallī
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל). El nombre significa «mi pariente es **ʾÉl**».
+(*ʿAmmīʾÉl* / עַמִּיאֵל). El nombre significa «mi pariente es **ʾÉl**».
 
 ## Como saltamontes
 
-ʿAmmīʾél es enviado a [[Kenaʿan|Kənaʿan]] por la tribu de [[Dan|Dān]] (*Números* 13:12).
+ʿAmmīʾÉl es enviado a [[Kenaʿan|Kənaʿan]] por la tribu de [[Dan|Dān]] (*Números* 13:12).
 
-A su regreso, él y sus compañeros cuentan lo que los asustó. Vieron a unos hombres muy altos, los hijos de [[ʿAnaq|ʿĂnāq]]: «*Éramos a nuestros ojos como saltamontes, y también lo éramos a los ojos de ellos*» (*Números* 13:33). [[Kalev|Kālév]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dicen que no hay que tener miedo. ʿAmmīʾél y los otros nueve no los siguen. El pueblo llora toda la noche.
+A su regreso, él y sus compañeros cuentan lo que los asustó. Vieron a unos hombres muy altos, los hijos de [[ʿAnaq|ʿĂnāq]]: «*Éramos a nuestros ojos como saltamontes, y también lo éramos a los ojos de ellos*» (*Números* 13:33). [[Kalev|Kālév]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dicen que no hay que tener miedo. ʿAmmīʾÉl y los otros nueve no los siguen. El pueblo llora toda la noche.
 
 ## Ver también
 
@@ -26,8 +26,8 @@ Su casa: [[Gemalli|Gəmallī]], su padre.
 
 Otras dos personas lo llevan.
 
-- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél, hijo de ʿOvéd ʾĔdōm]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél, padre de Mākhīř]]
+- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl, hijo de ʿOvéd ʾĔdōm]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl, padre de Mākhīř]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · עַמִּיאֵל
 
 Varias personas llevan este nombre; el número 5988 es el de todas ellas.
+
+Nature : personne

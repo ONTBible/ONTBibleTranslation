@@ -30,3 +30,5 @@ The man who bears this byname: [[Tsofar|Tsofař]]. The one he comes to see: [[ʾ
 ## Source
 
 5284 · נַעֲמָתִי
+
+Nature : peuple

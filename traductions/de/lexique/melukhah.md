@@ -11,7 +11,7 @@
 
 ## Das Blatt hat sich gewendet
 
-[[ʾAdoniyyah|ʾĂdoniyyāhū]] hat gerade verloren. Auf dem Thron sitzt sein jüngerer Bruder [[Shelomoh|Shəlomoh]]. Nun geht er zur Mutter des Siegers und möchte sie um einen Gefallen bitten. Er beginnt so:
+[[ʾAdoniyyah|ʾĂdoniYYāhū]] hat gerade verloren. Auf dem Thron sitzt sein jüngerer Bruder [[Shelomoh|Shəlomoh]]. Nun geht er zur Mutter des Siegers und möchte sie um einen Gefallen bitten. Er beginnt so:
 
 > „*Du weißt, dass die* **məlūkhāh** *mir gehörte* […] *und die* **məlūkhāh** *hat sich gewendet, und sie ist meinem Bruder zugefallen.*“ (1. Könige 2:15)
 
@@ -39,7 +39,7 @@ Folge ihr durch die Geschichte der Könige, von Vers zu Vers.
 - Dem Sohn von [[Shelomoh|Shəlomoh]] wird sie „*aus der Hand genommen*“, und [[Yarovʿam|Yāřovʿām]] bekommt sie (1. Könige 11:35).
 - [[Reḥavʿam|Řəḥavʿām]] stellt ein Heer auf, um sie „*zurückzuholen*“, und muss es lassen (1. Könige 12:21).
 
-Nehmen, geben, wenden, zurückholen. Nur einmal „macht“ sie jemand, das heißt: übt sie aus. [[ʾIzevel|ʾĪzèvèl]] verspottet ihren Mann: „*Du bist es jetzt also, der die* **məlūkhāh** *über [[Yisraʾel|Yisřāʾél]] macht?*“ (1. Könige 21:7). Und dann handelt sie an seiner Stelle.
+Nehmen, geben, wenden, zurückholen. Nur einmal „macht“ sie jemand, das heißt: übt sie aus. [[ʾIzevel|ʾĪzèvèl]] verspottet ihren Mann: „*Du bist es jetzt also, der die* **məlūkhāh** *über [[Yisraʾel|YisřāʾÉl]] macht?*“ (1. Könige 21:7). Und dann handelt sie an seiner Stelle.
 
 ## Die Saat der məlūkhāh
 
@@ -51,9 +51,9 @@ Der König von Babylon nimmt einen von ihnen und schneidet mit ihm eine **bəř�
 
 ## Wo sie zur Ruhe kommt
 
-Das kleine Buch von [[ʿOvadyah|ʿOvadyāh]] endet auf drei hebräische Wörter: „*Und die* **məlūkhāh** *wird* **YHWH** *gehören*“ (Obadja 21). Ein Psalm, der in der Not beginnt, sagt es in der Gegenwart: „*Denn* **YHWH** *gehört die* **məlūkhāh**“ (Psalm 22:29 (22:28)).
+Das kleine Buch von [[ʿOvadyah|ʿOvadYāh]] endet auf drei hebräische Wörter: „*Und die* **məlūkhāh** *wird* **YHWH** *gehören*“ (Obadja 21). Ein Psalm, der in der Not beginnt, sagt es in der Gegenwart: „*Denn* **YHWH** *gehört die* **məlūkhāh**“ (Psalm 22:29 (22:28)).
 
-Hör noch einmal auf [[ʾAdoniyyah|ʾĂdoniyyāhū]]: „*Sie gehörte mir*“, „*sie ist meinem Bruder zugefallen*“. Im Hebräischen ist das jedes Mal dieselbe Wendung, *la-* und ein Nomen. Sie ist durch viele Hände gegangen. Hier darf sie bleiben.
+Hör noch einmal auf [[ʾAdoniyyah|ʾĂdoniYYāhū]]: „*Sie gehörte mir*“, „*sie ist meinem Bruder zugefallen*“. Im Hebräischen ist das jedes Mal dieselbe Wendung, *la-* und ein Nomen. Sie ist durch viele Hände gegangen. Hier darf sie bleiben.
 
 ## Siehe auch
 

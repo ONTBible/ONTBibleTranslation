@@ -16,7 +16,7 @@
 
 Cuando se remonta el Nilo, Səwénéh es la última ciudad de [[Mitsrayim|Mitsřayim]]. Allí, unas rocas cierran el paso al río: es la primera catarata. Después empieza [[Koush|Kūsh]].
 
-El **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] la usa para decir «todo el país». [[Mitsrayim|Mitsřayim]] será arruinado «*desde [[Migdol]] hasta* Səwénéh, *y hasta la frontera de* [[Koush|Kūsh]]» (*Ezequiel* 29:10). [[Migdol]] está en el otro extremo, cerca del mar. ==Es como decir: de punta a punta, sin olvidar nada.== Lo repite un poco más adelante (*Ezequiel* 30:6).
+El **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]] la usa para decir «todo el país». [[Mitsrayim|Mitsřayim]] será arruinado «*desde [[Migdol]] hasta* Səwénéh, *y hasta la frontera de* [[Koush|Kūsh]]» (*Ezequiel* 29:10). [[Migdol]] está en el otro extremo, cerca del mar. ==Es como decir: de punta a punta, sin olvidar nada.== Lo repite un poco más adelante (*Ezequiel* 30:6).
 
 ## Unos Yəhūdīm al borde de la catarata
 
@@ -24,7 +24,7 @@ Una isla, Elefantina, está frente a la ciudad. Allí se encontraron papiros. Mu
 
 ## Ver también
 
-El país que acaba allí: [[Mitsrayim|Mitsřayim]]. El que empieza: [[Koush|Kūsh]]. El que la nombra: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+El país que acaba allí: [[Mitsrayim|Mitsřayim]]. El que empieza: [[Koush|Kūsh]]. El que la nombra: [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ El país que acaba allí: [[Mitsrayim|Mitsřayim]]. El que empieza: [[Koush|Kūs
 ## Source
 
 5482 · סְוֵנֵה
+
+Nature : lieu

@@ -45,3 +45,5 @@ Der Erbauer, nach einer der beiden Lesarten: [[Nimrod|Nimřod]].
 7344 + 5892 b · רְחֹבֹת עִיר
 
 Der Name besteht aus zwei Wörtern, und jedes hat in den Wörterbüchern seine Nummer: רְחֹבֹת (7344), dann עִיר (5892 b), „Stadt“ (*Genesis* 10:11).
+
+Nature : lieu

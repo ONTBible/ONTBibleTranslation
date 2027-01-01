@@ -30,7 +30,7 @@ Desde allí, [[Dawid|Dāwid]] ataca a pueblos del desierto, del lado de [[Mitsra
 
 ## La despedida antes de la batalla
 
-Los [[Pelishtim|Pəlishtīm]] se reúnen contra [[Yisraʾel|Yisřāʾél]]. ʾĀkhīsh quiere llevar consigo a [[Dawid|Dāwid]] y promete hacer de él el guardián de su cabeza, es decir, su guardia personal (*1 Samuel* 28:2). Los dos hombres marchan en la retaguardia del ejército.
+Los [[Pelishtim|Pəlishtīm]] se reúnen contra [[Yisraʾel|YisřāʾÉl]]. ʾĀkhīsh quiere llevar consigo a [[Dawid|Dāwid]] y promete hacer de él el guardián de su cabeza, es decir, su guardia personal (*1 Samuel* 28:2). Los dos hombres marchan en la retaguardia del ejército.
 
 Los **sāřīm** de los [[Pelishtim|Pəlishtīm]], sus jefes, se niegan. Temen que [[Dawid|Dāwid]] se vuelva contra ellos en pleno combate. ʾĀkhīsh lo defiende, y luego cede. Jura por **YHWH** que no ha encontrado nada malo en él. Hasta le dice: «*Eres **tōv** a mis ojos como un **malʾākh** de **ʾĔlohīm***» (*1 Samuel* 29:9). Un **malʾākh** es un enviado. Al día siguiente, al alba, [[Dawid|Dāwid]] se va.
 
@@ -53,3 +53,5 @@ Su casa: [[Maʿokh|Māʿōkh]], su padre.
 ## Source
 
 397 · אָכִישׁ
+
+Nature : personne

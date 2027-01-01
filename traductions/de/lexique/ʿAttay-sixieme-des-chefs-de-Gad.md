@@ -13,7 +13,7 @@
 
 ## Mitten unter den elf
 
-ʿAttay ist „*der sechste*“ (*1. Chronik* 12:12 (12:11)). Vor ihm stehen fünf Anführer und hinter ihm fünf. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél]] folgt auf ihn.
+ʿAttay ist „*der sechste*“ (*1. Chronik* 12:12 (12:11)). Vor ihm stehen fünf Anführer und hinter ihm fünf. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl]] folgt auf ihn.
 
 Als sie vom [[Yarden|Yařdén]] herkam, hat die Truppe von [[Gad-fils-de-Yaʿaqov|Gād]] die Leute aus den Tälern in die Flucht geschlagen, „*nach Osten und nach Westen*“ (*1. Chronik* 12:16 (12:15)). [[Dawid|Dāwid]] sieht sie also mit einem Ruf kommen, den sie sich schon gemacht haben. Ein anderer, älterer [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]] hatte einen Knecht aus [[Mitsrayim|Mitsřayim]] zum Vater (*1. Chronik* 2:34-35).
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · עַתַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6262 gehört ihnen allen.
+
+Nature : personne

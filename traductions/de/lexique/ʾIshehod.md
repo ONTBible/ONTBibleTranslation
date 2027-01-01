@@ -34,3 +34,5 @@ Die Geschwister: [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]] und [[Ma�
 ## Source
 
 379 · אִישְׁהוֹד
+
+Nature : personne

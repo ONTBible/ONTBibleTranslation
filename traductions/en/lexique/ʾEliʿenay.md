@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʾĔlīʿénay* / אֱלִיעֵינַי). It is probably a short form of ʾÈlyōʿénay, “toward **YHWH** are my eyes”.
+(*ʾĔlīʿénay* / אֱלִיעֵינַי). It is probably a short form of ʾÈlYōʿénay, “toward **YHWH** are my eyes”.
 
 ## The fourth son
 
@@ -19,7 +19,7 @@
 
 House: [[Shimʿi-pere-de-Yaqim|Shimʿī]], the father.
 
-Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]].
+Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]]
 ## Source
 
 462 · אֱלִיעֵינַי
+
+Nature : personne

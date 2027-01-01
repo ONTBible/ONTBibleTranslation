@@ -31,3 +31,5 @@ Bèn-Ḥèsèd（ベン＝ʿヘセㇳ゙）は、[[Shelomoh|Shəlomoh]]（シェ
 ## Source
 
 1136 · בֶּן־חֶסֶד
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Məthūshāʾél
+# MəthūshāʾÉl
 
 ## Aussprache
 
@@ -12,7 +12,7 @@
 
 ## Der **Shém**
 
-*Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) lässt sich in drei Stücke teilen: *məthū*, der Mann; *shā*, „von“; und **ʾÉl**. Das Ganze ergäbe ==„der Mann von **ʾÉl**“==.
+*MəthūshāʾÉl* (*MəthūshāʾÉl* / מְתוּשָׁאֵל) lässt sich in drei Stücke teilen: *məthū*, der Mann; *shā*, „von“; und **ʾÉl**. Das Ganze ergäbe ==„der Mann von **ʾÉl**“==.
 
 *Məthū* ist ein altes Wort. Das Hebräische hat es allein nur in der Mehrzahl bewahrt, *məthīm*, „Männer“. Das kleine *shā* ist nicht hebräisch: Es wäre babylonisch, wie in *mutu ša ili*, „der Mann des Gottes“. Das ist die verbreitetste Erklärung. Sie hat eine Schwäche: Die Fachleute, die sie vorgeschlagen haben, kannten keinen Mann, der in Babylonien diesen Namen trug.
 
@@ -20,7 +20,7 @@ Ein hebräisches Ohr kann etwas anderes hören. *Shāʾal* (*shāʾal* / שָׁ�
 
 ## Im Haus von Qayin
 
-Er ist der fünfte der Linie, wenn man [[Qayin]] mitzählt. Auch sein Vater [[Meḥouyaʾel|Məḥūyāʾél]] trägt **ʾÉl** in seinem Namen. Der Text erzählt weder von dem einen noch von dem anderen etwas.
+Er ist der fünfte der Linie, wenn man [[Qayin]] mitzählt. Auch sein Vater [[Meḥouyaʾel|MəḥūyāʾÉl]] trägt **ʾÉl** in seinem Namen. Der Text erzählt weder von dem einen noch von dem anderen etwas.
 
 Und doch zählt diese Einzelheit. [[Qayin]] ist „*weg von* **YHWH**“ gegangen (*Genesis* 4:16). ==Und zwei seiner Nachkommen tragen noch **ʾÉl** in ihrem Namen.== Man hätte meinen können, dass seine Familie niemanden mehr so nannte.
 
@@ -32,7 +32,7 @@ In der anderen Linie, der von [[Shet|Shéth]], trägt ein Mann einen fast gleich
 
 ## Siehe auch
 
-Die Linie: [[Meḥouyaʾel|Məḥūyāʾél]], der Vater, [[Lamekh-fils-de-Metoushael|Lèmèkh]], der Sohn.
+Die Linie: [[Meḥouyaʾel|MəḥūyāʾÉl]], der Vater, [[Lamekh-fils-de-Metoushael|Lèmèkh]], der Sohn.
 
 Der benachbarte Name: [[Metoushelaḥ|Məthūshèlaḥ]].
 
@@ -46,8 +46,10 @@ Der benachbarte Name: [[Metoushelaḥ|Məthūshèlaḥ]].
 
 ## Formes
 
-Məthūshāʾél
+MəthūshāʾÉl
 
 ## Source
 
 4967 · מְתוּשָׁאֵל
+
+Nature : personne

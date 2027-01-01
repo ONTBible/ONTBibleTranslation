@@ -27,3 +27,5 @@
 G3488 · Νάρκισσος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νάρκισσος.
+
+Nature : personne

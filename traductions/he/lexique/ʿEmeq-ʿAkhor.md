@@ -40,3 +40,5 @@
 ## Source
 
 5911 · עָכוֹר
+
+Nature : lieu

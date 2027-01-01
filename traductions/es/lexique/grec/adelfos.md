@@ -18,13 +18,13 @@ El plural *adelfoi* puede abarcar a un hermano y a una hermana, como en español
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa casi únicamente para (*ʾāḥ* / אָח | *adelfos* / ἀδελφός): 565 de los 587 usos comparados. Y la palabra hebrea llega lejos. Dice el hijo de la misma madre, luego el pariente, luego cualquier hombre del mismo pueblo.
 
-Lo muestra *Deuteronomio* 15:3, donde al extranjero se le puede reclamar la deuda, y al *ʾāḥ* se le perdona. [[Shaʾul-de-Tarsos|Shāʾūl]] habla de la misma manera cuando piensa en [[Yisraʾel|Yisřāʾél]]: «*mis* adelfoi, *mis parientes según el* **bāsāř**» (*Romanos* 9:3).
+Lo muestra *Deuteronomio* 15:3, donde al extranjero se le puede reclamar la deuda, y al *ʾāḥ* se le perdona. [[Shaʾul-de-Tarsos|Shāʾūl]] habla de la misma manera cuando piensa en [[Yisraʾel|YisřāʾÉl]]: «*mis* adelfoi, *mis parientes según el* **bāsāř**» (*Romanos* 9:3).
 
 ### Los que no tienen la misma madre
 
 Los discípulos se llaman así entre ellos. La costumbre no es solo suya: había griegos que también lo decían entre miembros de un mismo culto o de una misma asociación.
 
-Decir la palabra puede costar caro. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] entra en la casa donde está el hombre que venía a detener a los suyos, le pone las manos encima y empieza: «[[Shaʾul-de-Tarsos|Shāʾūl]], *hermano*» (*Hechos de los Apóstoles* 9:17). Más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] devuelve a [[Onesimos|Onēsimos]] a su amo, «*ya no como un esclavo, sino mejor que un esclavo, un* adelfos *amado*» (*Filemón* 1:16).
+Decir la palabra puede costar caro. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] entra en la casa donde está el hombre que venía a detener a los suyos, le pone las manos encima y empieza: «[[Shaʾul-de-Tarsos|Shāʾūl]], *hermano*» (*Hechos de los Apóstoles* 9:17). Más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] devuelve a [[Onesimos|Onēsimos]] a su amo, «*ya no como un esclavo, sino mejor que un esclavo, un* adelfos *amado*» (*Filemón* 1:16).
 
 ### ¿Hermanos o primos?
 

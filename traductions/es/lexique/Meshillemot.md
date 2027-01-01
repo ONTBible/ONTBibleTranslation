@@ -15,11 +15,11 @@
 
 ## El padre de un jefe de ʾÈfřayim
 
-Cuatro hombres se levantan en [[Shomron|Shoməřōn]] para defender a unos cautivos. Uno de ellos es [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], «*hijo de Məshillémōth*» (*2 Crónicas* 28:12). Es todo lo que se sabe del padre. La acción del hijo, en cambio, tiene una continuación: los prisioneros vuelven con sus hermanos en [[Yeriḥo|Yəřīḥō]], «*la ciudad de las palmeras*» (*2 Crónicas* 28:15).
+Cuatro hombres se levantan en [[Shomron|Shoməřōn]] para defender a unos cautivos. Uno de ellos es [[Berekhyahu-fils-de-Meshillemot|BèřèkhYāhū]], «*hijo de Məshillémōth*» (*2 Crónicas* 28:12). Es todo lo que se sabe del padre. La acción del hijo, en cambio, tiene una continuación: los prisioneros vuelven con sus hermanos en [[Yeriḥo|Yəřīḥō]], «*la ciudad de las palmeras*» (*2 Crónicas* 28:15).
 
 ## Ver también
 
-Su hijo: [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]].
+Su hijo: [[Berekhyahu-fils-de-Meshillemot|BèřèkhYāhū]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Su hijo: [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]].
 — · מְשִׁלֵּמוֹת
 
 El número 4919 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

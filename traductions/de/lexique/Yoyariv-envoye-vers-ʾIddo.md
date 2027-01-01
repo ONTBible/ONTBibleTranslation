@@ -22,7 +22,7 @@ Der Auftrag verlangte, dass man zu reden verstand. Man musste [[ʾIddo|ʾIddō]]
 Zwei weitere Personen tragen ihn.
 
 - [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv, Familienoberhaupt von kohănīm]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, Sohn von Zəkhařyāh]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, Sohn von ZəkhařYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · יוֹיָרִיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3114 gehört ihnen allen.
+
+Nature : personne

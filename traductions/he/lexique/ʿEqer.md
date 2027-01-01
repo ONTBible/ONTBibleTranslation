@@ -33,3 +33,5 @@
 ## Source
 
 6134 · עֵקֶר
+
+Nature : personne

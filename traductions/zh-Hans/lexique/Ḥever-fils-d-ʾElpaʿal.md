@@ -14,7 +14,7 @@
 
 ## 一节里的四个名字
 
-这一节只有四个名字：[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）和 Ḥèvèř（鹤苇尔；*历代志上* 8:17）。他们是 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）的儿子，属 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，一家人住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 8:28）。
+这一节只有四个名字：[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）和 Ḥèvèř（鹤苇尔；*历代志上* 8:17）。他们是 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）的儿子，属 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，一家人住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 8:28）。
 
 更为人知的是[[Ḥever-le-Qeni|另一个 Ḥèvèř（鹤苇尔）]]。敌军的统领 [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]（西¯瑟喇¯′）跑来躲藏，进的就是他的 **ʾishshāh**（以什沙¯°） [[Yaʿel|Yāʿél]]（雅¯蔼勒）的帐篷（*士师记* 4:17）。
 
@@ -22,7 +22,7 @@
 
 家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
 ## 同名的人
 
@@ -44,3 +44,5 @@
 — · חֶבֶר
 
 叫这个名字的不止一个人；编号 2268 是他们共用的。
+
+Nature : personne

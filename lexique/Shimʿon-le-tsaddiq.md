@@ -13,7 +13,7 @@
 
 C'est ==le même **shém**== que celui du fils de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, entendre : ==**YHWH** a entendu==. C'est l'explication que [[Leʾah|Léʾāh]] en donne à la naissance de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]] (*Genèse* 29:33).
 
-La mémoire de [[Yisraʾel|Yisřāʾél]] le distingue par ce qu'il était : *Shimʿōn ha-tsaddīq*, celui qui est **tsaddīq** — ajusté à l'ordre. Non « le Juste » au sens d'une vertu qu'on cultive : un homme qui tenait sa place dans l'ordre.
+La mémoire de [[Yisraʾel|YisřāʾÉl]] le distingue par ce qu'il était : *Shimʿōn ha-tsaddīq*, celui qui est **tsaddīq** — ajusté à l'ordre. Non « le Juste » au sens d'une vertu qu'on cultive : un homme qui tenait sa place dans l'ordre.
 
 ## Le kohén gādōl dont on se souvient
 
@@ -23,7 +23,7 @@ Le Talmud garde de son service un signe : pendant les quarante ans où il fut **
 
 ## Lequel des deux
 
-Deux hommes nommés Shimʿōn, chacun fils d'un Ḥonyo, ont été **kohén gādōl** à environ un siècle d'écart, et la tradition hésite entre eux. *Yōséf bén Mattithyāhū* (Josèphe) donne le surnom au premier : on l'appelait ainsi, écrit-il, pour sa piété envers **ʾĔlohīm** et sa bienveillance envers les siens (*Antiquités judaïques* XII, 2, 5). Ben Sira, lui, chante « Shimʿōn, fils de Ḥonyo, le **kohén gādōl** », qu'on prend souvent pour le second : sous lui la maison fut réparée et le Temple fortifié, et Ben Sira le montre sortant de la maison du voile ==« comme l'étoile du matin au milieu des nuées »== (*Siracide* 50:1-6).
+Deux hommes nommés Shimʿōn, chacun fils d'un Ḥonyo, ont été **kohén gādōl** à environ un siècle d'écart, et la tradition hésite entre eux. *Yōséf bén MattithYāhū* (Josèphe) donne le surnom au premier : on l'appelait ainsi, écrit-il, pour sa piété envers **ʾĔlohīm** et sa bienveillance envers les siens (*Antiquités judaïques* XII, 2, 5). Ben Sira, lui, chante « Shimʿōn, fils de Ḥonyo, le **kohén gādōl** », qu'on prend souvent pour le second : sous lui la maison fut réparée et le Temple fortifié, et Ben Sira le montre sortant de la maison du voile ==« comme l'étoile du matin au milieu des nuées »== (*Siracide* 50:1-6).
 
 ==On ne sait pas avec certitude lequel des deux la mémoire a gardé== ; la plupart des savants récents penchent pour le second.
 
@@ -61,4 +61,6 @@ Onze autres personnes le portent.
 
 — · שִׁמְעוֹן
 
-Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que de la *Mishnah*, du Talmud, de *Yōséf bén Mattithyāhū* et de Ben Sira. Dans la Bible hébraïque, le nom est celui du fils de Yaʿăqov et de la tribu qui sort de lui.
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que de la *Mishnah*, du Talmud, de *Yōséf bén MattithYāhū* et de Ben Sira. Dans la Bible hébraïque, le nom est celui du fils de Yaʿăqov et de la tribu qui sort de lui.
+
+Nature : personne

@@ -33,3 +33,5 @@
 ## Source
 
 790 · אֶשְׁבָּן
+
+Nature : personne

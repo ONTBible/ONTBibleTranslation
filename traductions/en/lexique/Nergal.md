@@ -37,3 +37,5 @@ His city: [[Kutah|Kūthāh]]. Those who bear his name: [[Nergal-Sharʾetser-le-r
 ## Source
 
 5370 · נֵרְגַל
+
+Nature : dieu

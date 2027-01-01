@@ -10,13 +10,13 @@
 
 ### Detenerse delante
 
-El pueblo espera a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], que ha entrado en el santuario, «*y* ethaumazon *de que tardara*» (*Lucas* 1:21). (*thaumazō* / θαυμάζω) es asombrarse. El verbo abarca todo el camino, de la pregunta a la admiración. No dice si uno aprueba.
+El pueblo espera a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], que ha entrado en el santuario, «*y* ethaumazon *de que tardara*» (*Lucas* 1:21). (*thaumazō* / θαυμάζω) es asombrarse. El verbo abarca todo el camino, de la pregunta a la admiración. No dice si uno aprueba.
 
 *Lucas* es quien más lo usa, trece de las cuarenta y tres veces. La gente se asombra de lo que cuentan unos pastores (*Lucas* 2:18). [[Kefaʾ|Kéfāʾ]] vuelve de la tumba vacía «thaumazōn *de lo que había sucedido*» (*Lucas* 24:12).
 
 ### El que se asombra a su vez
 
-También [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se asombra. Ante un oficial: «ethaumasen *y dijo a los que lo seguían* […]*: en nadie, en* [[Yisraʾel|Yisřāʾél]], *he encontrado una confianza así*» (*Mateo* 8:10). Y en su propia tierra, «ethaumazen *de su falta de confianza*» (*Marcos* 6:6).
+También [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se asombra. Ante un oficial: «ethaumasen *y dijo a los que lo seguían* […]*: en nadie, en* [[Yisraʾel|YisřāʾÉl]], *he encontrado una confianza así*» (*Mateo* 8:10). Y en su propia tierra, «ethaumazen *de su falta de confianza*» (*Marcos* 6:6).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lo convierte en un reproche: «Thaumazō *de que se aparten tan pronto* […] *hacia otra buena noticia*» (*Gálatas* 1:6).
 

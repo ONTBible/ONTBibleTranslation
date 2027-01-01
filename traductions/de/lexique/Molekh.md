@@ -22,9 +22,9 @@ Die Septuaginta liest darin einen Titel: In *Levitikus* 18:21 übersetzt sie *ar
 
 Kein Vers beschreibt den Molèkh. Man gibt ihm weder eine Erzählung noch eine Statue noch ein Wort. Der Text beschreibt ==eine Handlung==: *lə-haʿăvīř* (לְהַעֲבִיר), einen Sohn oder eine Tochter ==hindurchgehen lassen==, ==durch das Feuer==, für den Molèkh.
 
-Die Handlung hat einen Ort: den [[Tofet|Tofèth]], im Tal von [[Hinnom|Bèn-Hinnom]], am Fuß von [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] macht ihn unrein, ==damit niemand dort mehr sein Kind hindurchgehen lässt== (*2. Könige* 23:10).
+Die Handlung hat einen Ort: den [[Tofet|Tofèth]], im Tal von [[Hinnom|Bèn-Hinnom]], am Fuß von [[Yerushalayim|Yəřūshālayim]]. [[YoʾshiYYāhū]] macht ihn unrein, ==damit niemand dort mehr sein Kind hindurchgehen lässt== (*2. Könige* 23:10).
 
-Die *Tōřāh* verbietet es und verbindet es mit dem **Shém**: von seinem Samen zu geben, um ihn dem Molèkh hindurchgehen zu lassen, das heißt ==den **Shém** entweihen==, den seines **ʾĔlohīm** (*Levitikus* 18:21). Und [[Yirmeyahu|Yiřməyāhū]] lässt **YHWH** einen sehr harten Satz sagen: Diese Handlung, ==„ich habe sie nicht befohlen, und sie ist nicht in meinen **lév** aufgestiegen“== (*Jeremia* 32:35).
+Die *Tōřāh* verbietet es und verbindet es mit dem **Shém**: von seinem Samen zu geben, um ihn dem Molèkh hindurchgehen zu lassen, das heißt ==den **Shém** entweihen==, den seines **ʾĔlohīm** (*Levitikus* 18:21). Und [[Yirmeyahu|YiřməYāhū]] lässt **YHWH** einen sehr harten Satz sagen: Diese Handlung, ==„ich habe sie nicht befohlen, und sie ist nicht in meinen **lév** aufgestiegen“== (*Jeremia* 32:35).
 
 In *1. Könige* 11:7 ist der Molèkh ==der Abscheu der Söhne von [[ʿAmmōn]]== — dort, wo die benachbarten Verse [[Milkom]] nennen. Ein Gott mit zwei Namen oder zwei Götter: Der Text sagt es nicht.
 
@@ -60,3 +60,5 @@ Die benachbarten Götter: [[Kemosh|Kəmōsh]], [[Baʿal]].
 
 4432 · מֹלֶךְ
 G3434 · Μολόχ
+
+Nature : dieu

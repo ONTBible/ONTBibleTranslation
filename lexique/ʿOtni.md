@@ -13,13 +13,13 @@
 
 ## Premier des petits-fils
 
-[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] est l'aîné de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], un portier de la maison de **YHWH**. Il a lui-même des fils, et ʿOthnī est nommé en tête (*1 Chroniques* 26:7). La phrase qui les présente dit deux choses. Ils dirigent la maison de leur père, et ce sont des **gibbōřīm** de valeur, des hommes forts (*1 Chroniques* 26:6). Garder une porte demande donc de la force autant que de la confiance. Le nom de ʿOthnī ne se lit nulle part ailleurs.
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] est l'aîné de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], un portier de la maison de **YHWH**. Il a lui-même des fils, et ʿOthnī est nommé en tête (*1 Chroniques* 26:7). La phrase qui les présente dit deux choses. Ils dirigent la maison de leur père, et ce sont des **gibbōřīm** de valeur, des hommes forts (*1 Chroniques* 26:6). Garder une porte demande donc de la force autant que de la confiance. Le nom de ʿOthnī ne se lit nulle part ailleurs.
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] son père.
 
-Ses frères : [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|Səmakhyāhū]].
+Ses frères : [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|SəmakhYāhū]].
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Ses frères : [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]],
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## Presente, luego ausente
 
-Ḥattūsh es un jefe de **kohănīm** que subió de [[Bavel|Bāvèl]] en la primera vuelta, el sexto de la lista (*Nehemías* 12:2). Un Ḥattūsh pone también su sello en el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:5 (10:4)). Dos generaciones separan las dos listas: es quizá un descendiente.
+Ḥattūsh es un jefe de **kohănīm** que subió de [[Bavel|Bāvèl]] en la primera vuelta, el sexto de la lista (*Nehemías* 12:2). Un Ḥattūsh pone también su sello en el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 10:5 (10:4)). Dos generaciones separan las dos listas: es quizá un descendiente.
 
 Una tercera lista da, familia por familia, los jefes de la generación siguiente (*Nehemías* 12:12-21). [[Mallukh-kohen-chef-de-famille|Mallūkh]], su vecino, está en ella. Ḥattūsh no está. El texto no dice por qué.
 
@@ -23,8 +23,8 @@ Una tercera lista da, familia por familia, los jefes de la generación siguiente
 
 Otras tres personas lo llevan.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, hijo de Shəmaʿyāh]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, hijo de Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, hijo de ShəmaʿYāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, hijo de ḤăshavnəYāh]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, que sube con ʿÈzřāʾ]]
 
 ## Cómo lo sabemos
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · חַטּוּשׁ
 
 Varias personas llevan este nombre; el número 2407 es el de todas ellas.
+
+Nature : personne

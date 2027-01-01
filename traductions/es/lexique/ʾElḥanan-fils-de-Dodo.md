@@ -14,7 +14,7 @@
 
 ## Entre los Treinta
 
-Los Treinta son la tropa de élite de [[Dawid|Dāwid]]. En la lista, ʾÈlḥānān viene justo después de [[ʿAsahʾel|ʿĂsāhʾél]], el hermano de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). Su padre es [[Dodo-pere-d-ʾElḥanan|Dodō]], y es de [[Beit-Leḥem|Béth Lèḥèm]], como [[Dawid|Dāwid]].
+Los Treinta son la tropa de élite de [[Dawid|Dāwid]]. En la lista, ʾÈlḥānān viene justo después de [[ʿAsahʾel|ʿĂsāhʾÉl]], el hermano de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). Su padre es [[Dodo-pere-d-ʾElḥanan|Dodō]], y es de [[Beit-Leḥem|Béth Lèḥèm]], como [[Dawid|Dāwid]].
 
 [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Otro ʾÈlḥānān]] de [[Beit-Leḥem|Béth Lèḥèm]] venció a un gigante de [[Gat|Gath]]. Su padre lleva un nombre distinto. Por eso se los cuenta como dos hombres, sin poder afirmarlo.
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · אֶלְחָנָן
 
 Varias personas llevan este nombre; el número 445 es el de todas ellas.
+
+Nature : personne

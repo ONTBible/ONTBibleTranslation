@@ -43,3 +43,5 @@ Die **ʾishshāh**: [[ʾAvigayil-de-Karmel|ʾĂvīgayil]].
 ## Source
 
 5037 · נָבָל
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Una piedra preciosa, azul. Nuestra palabra «zafiro» viene de (*sapfiros* / σάπφιρος), pero los antiguos llamaban así probablemente a otra piedra, el lapislázuli, del que conocían dos clases, la azul y la dorada.
 
-El hebreo tiene la misma palabra, *sappīř*, y la Septuaginta pasa de una a otra. Bajo los pies del **ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]], [[Mosheh|Moshèh]] y los que subieron con él ven «*como una obra de ladrillo de* sappīř» (*Éxodo* 24:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve un trono que tiene el aspecto de esa piedra (*Ezequiel* 1:26).
+El hebreo tiene la misma palabra, *sappīř*, y la Septuaginta pasa de una a otra. Bajo los pies del **ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]], [[Mosheh|Moshèh]] y los que subieron con él ven «*como una obra de ladrillo de* sappīř» (*Éxodo* 24:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] ve un trono que tiene el aspecto de esa piedra (*Ezequiel* 1:26).
 
 En la ciudad del Apocalipsis, es el segundo de los doce cimientos (*Apocalipsis* 21:19).
 

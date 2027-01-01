@@ -11,7 +11,7 @@
 
 Speaking alone is not enough: it takes at least two. (*Sullaleō* / συλλαλέω) is made of *sun*, “with”, and *laleō*, “to speak”. People converse, they talk things over.
 
-On the mountain, three disciples see [[Mosheh|Moshèh]] and [[ʾEliyyahu|ʾÉliyyāhū]] “sullalountes *with him*”, with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 17:3). *Luke* is the only one to give the subject of the conversation: his departure, which he was going to accomplish in [[Yerushalayim|Yəřūshālayim]] (*Luke* 9:31).
+On the mountain, three disciples see [[Mosheh|Moshèh]] and [[ʾEliyyahu|ʾÉliYYāhū]] “sullalountes *with him*”, with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 17:3). *Luke* is the only one to give the subject of the conversation: his departure, which he was going to accomplish in [[Yerushalayim|Yəřūshālayim]] (*Luke* 9:31).
 
 In the synagogue, after a *daimonion* has come out, the astonished people “sunelaloun *with one another*” (*Luke* 4:36).
 

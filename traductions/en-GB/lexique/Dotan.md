@@ -13,7 +13,7 @@
 
 ## The place
 
-A town in the north, some twenty kilometres beyond [[Shekhem|Shəkhèm]], near one of the passes that cross the heights of the [[Kařmèl]]. In the fourth century, Eusebius still places it twelve miles north of Samaria. It is identified with Tell Dothan, where excavations have uncovered great ramparts much older than the kings of [[Yisřāʾél]].
+A town in the north, some twenty kilometres beyond [[Shekhem|Shəkhèm]], near one of the passes that cross the heights of the [[Kařmèl]]. In the fourth century, Eusebius still places it twelve miles north of Samaria. It is identified with Tell Dothan, where excavations have uncovered great ramparts much older than the kings of [[YisřāʾÉl]].
 
 ==Caravans pass through it== — and that is what decides the first scene.
 
@@ -49,3 +49,5 @@ Dotaynah
 ## Source
 
 1886 · דֹּתָן
+
+Nature : lieu

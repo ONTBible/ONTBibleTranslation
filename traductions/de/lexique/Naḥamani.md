@@ -24,3 +24,5 @@ Dieselbe Liste liest man im Buch *Esra* (*Esra* 2:2). Dort stehen nur elf Namen:
 ## Source
 
 5167 · נַחֲמָנִי
+
+Nature : personne

@@ -27,9 +27,9 @@ Seven other people bear it.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř of the family of Bigway]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī who seals the pledge]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, son of ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, father of Shammūaʿ]]
 
 ## How we know this
@@ -44,3 +44,5 @@ Seven other people bear it.
 — · זַכּוּר
 
 Several people bear this name; the number 2139 belongs to all of them.
+
+Nature : personne

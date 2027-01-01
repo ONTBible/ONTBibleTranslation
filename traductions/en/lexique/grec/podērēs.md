@@ -13,7 +13,7 @@ A robe that falls to the feet is (*podērēs* / ποδήρης), from *pous*, fo
 
 In the middle of seven golden lampstands, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sees someone “*like a son of man, dressed in a* podērē, *with a golden belt around his chest*” (*Revelation* 1:13).
 
-The Septuagint, the Greek translation of the Hebrew Bible, has only seven uses that can be compared. There the word serves for a garment of [[ʾAharon|ʾAhăřon]], the **kohén** (*Exodus* 29:5), and for the man dressed in linen whom [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees (*Ezekiel* 9:2).
+The Septuagint, the Greek translation of the Hebrew Bible, has only seven uses that can be compared. There the word serves for a garment of [[ʾAharon|ʾAhăřon]], the **kohén** (*Exodus* 29:5), and for the man dressed in linen whom [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees (*Ezekiel* 9:2).
 
 ## How we know this
 

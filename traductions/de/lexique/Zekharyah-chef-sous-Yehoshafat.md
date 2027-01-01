@@ -1,4 +1,4 @@
-# Zəkhařyāh, Oberhaupt unter Yəhōshāfāt
+# ZəkhařYāh, Oberhaupt unter Yəhōshāfāt
 
 ## Aussprache
 
@@ -11,33 +11,33 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Unterwegs, um zu lehren
 
-Zəkhařyāh wird in der Mitte der fünf **sāřīm** genannt, der Anführer, die [[Yehoshafat|Yəhōshāfāt]] in die Städte von [[Yehudah|Yəhūdāh]] schickt (*2. Chronik* 17:7). Der Text erzählt gleich, was daraus wird. Die benachbarten Königreiche haben Angst vor **YHWH**, und keines führt Krieg gegen den König (*2. Chronik* 17:10). Dieser Zəkhařyāh ist nicht der Sohn des Königs, der fast genauso heißt und den sein Bruder töten lassen wird (*2. Chronik* 21:2-4).
+ZəkhařYāh wird in der Mitte der fünf **sāřīm** genannt, der Anführer, die [[Yehoshafat|Yəhōshāfāt]] in die Städte von [[Yehudah|Yəhūdāh]] schickt (*2. Chronik* 17:7). Der Text erzählt gleich, was daraus wird. Die benachbarten Königreiche haben Angst vor **YHWH**, und keines führt Krieg gegen den König (*2. Chronik* 17:10). Dieser ZəkhařYāh ist nicht der Sohn des Königs, der fast genauso heißt und den sein Bruder töten lassen wird (*2. Chronik* 21:2-4).
 
 ## Derselbe Name
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Zəkhařyāh wird in der Mitte der fünf **sāřīm** genannt, der Anführer, di
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

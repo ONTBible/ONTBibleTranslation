@@ -13,7 +13,7 @@
 
 ## Zikhřī, Zavdī oder Zakkūř
 
-Zikhřī ist der Großvater von [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], dem Mann aus [[Lewi|Léwī]], der nach der Rückkehr aus [[Bavel|Bāvèl]] den Lobgesang anstimmt. *1. Chronik* 9:15 nennt ihn „*Zikhřī, Sohn von [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*“. An derselben Stelle schreibt *Nehemia* 11:17 Zavdī. Im Hebräischen sehen sich die beiden Namen sehr ähnlich: זכרי und זבדי. Ein Abschreiber kann sie verwechselt haben.
+Zikhřī ist der Großvater von [[Mattanyah-qui-entonne-la-louange|MattanYāh]], dem Mann aus [[Lewi|Léwī]], der nach der Rückkehr aus [[Bavel|Bāvèl]] den Lobgesang anstimmt. *1. Chronik* 9:15 nennt ihn „*Zikhřī, Sohn von [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*“. An derselben Stelle schreibt *Nehemia* 11:17 Zavdī. Im Hebräischen sehen sich die beiden Namen sehr ähnlich: זכרי und זבדי. Ein Abschreiber kann sie verwechselt haben.
 
 Eine sehr ähnliche Linie, in *Nehemia* 12:35, hat [[Zakkur-fils-d-ʾAsaf|Zakkūř]]. Auch dieser Name kommt vom Verb „sich erinnern“.
 
@@ -27,7 +27,7 @@ Der Sohn: [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]].
 
 Elf weitere Personen tragen ihn.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī aus der Familie von ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī aus der Familie von ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī aus dem Stamm Řəʾūvén]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, Sohn von Shimʿī]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī, Sohn von Shāshāq]]
@@ -36,8 +36,8 @@ Elf weitere Personen tragen ihn.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, Sohn von Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř von ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, Vater von ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, Vater von Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, Vater von ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, Vater von YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, Vater von ʿĂmasYāh]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Elf weitere Personen tragen ihn.
 — · זִכְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2147 gehört ihnen allen.
+
+Nature : personne

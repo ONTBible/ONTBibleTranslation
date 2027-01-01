@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, Aufseher unter Ḥizqiyyāhū
+# ʿĂsāhʾÉl, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -11,19 +11,19 @@
 
 ## Der **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) bedeutet „Gott hat gemacht“.
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) bedeutet „Gott hat gemacht“.
 
 ## Nach dem Läufer
 
-Der [[ʿAsahʾel|erste ʿĂsāhʾél]] der Bibel lief „*wie eine Gazelle*“ und starb im Krieg, zur Zeit von [[Dawid|Dāwid]] (*2. Samuel* 2:18). Dieser hier hat eine ruhigere Aufgabe. Er beaufsichtigt die Vorräte des Tempels: das Getreide, das Öl und den Wein, die das Volk gegeben hat. Er ist der vierte der zehn Männer, die [[Konanyahu|Kōnanyāhū]] unterstellt sind (*2. Chronik* 31:13).
+Der [[ʿAsahʾel|erste ʿĂsāhʾÉl]] der Bibel lief „*wie eine Gazelle*“ und starb im Krieg, zur Zeit von [[Dawid|Dāwid]] (*2. Samuel* 2:18). Dieser hier hat eine ruhigere Aufgabe. Er beaufsichtigt die Vorräte des Tempels: das Getreide, das Öl und den Wein, die das Volk gegeben hat. Er ist der vierte der zehn Männer, die [[Konanyahu|KōnanYāhū]] unterstellt sind (*2. Chronik* 31:13).
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾél, von Yəhōshāfāt gesandt]]
-- [[ʿAsahʾel|ʿĂsāhʾél, Sohn von Tsəřūyāh]]
-- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél, Vater von Yōnāthān]]
+- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾÉl, von Yəhōshāfāt gesandt]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, Sohn von Tsəřūyāh]]
+- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl, Vater von Yōnāthān]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · עֲשָׂהאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 6214 gehört ihnen allen.
+
+Nature : personne

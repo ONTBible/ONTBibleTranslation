@@ -1,4 +1,4 @@
-# Ḥăzāyāh
+# ḤăzāYāh
 
 ## Pronunciación
 
@@ -9,15 +9,15 @@
 
 ## El **Shém**
 
-(*Ḥăzāyāh* / חֲזָיָה) significa «Yāh ha visto». *Yāh* es una forma corta de **YHWH**.
+(*ḤăzāYāh* / חֲזָיָה) significa «Yāh ha visto». *Yāh* es una forma corta de **YHWH**.
 
 ## Un nombre único
 
-Nadie más se llama Ḥăzāyāh en la Biblia. Lo encontramos en la lista de la gente de [[Yehudah|Yəhūdāh]] instalada en [[Yerushalayim|Yəřūshālayim]], en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 11:5). El habitante inscrito es su bisnieto, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]. Para decir de dónde viene un hombre, la lista nombra a su padre, luego al padre de su padre, y así va subiendo. Ḥăzāyāh es el tercero.
+Nadie más se llama ḤăzāYāh en la Biblia. Lo encontramos en la lista de la gente de [[Yehudah|Yəhūdāh]] instalada en [[Yerushalayim|Yəřūshālayim]], en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 11:5). El habitante inscrito es su bisnieto, [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]]. Para decir de dónde viene un hombre, la lista nombra a su padre, luego al padre de su padre, y así va subiendo. ḤăzāYāh es el tercero.
 
 ## Ver también
 
-Su casa: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh]], su padre.
+Su casa: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh]], su padre.
 
 Su hijo: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]].
 
@@ -29,3 +29,5 @@ Su hijo: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]].
 ## Source
 
 2382 · חֲזָיָה
+
+Nature : personne

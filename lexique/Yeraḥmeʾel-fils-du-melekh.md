@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, fils du mèlèkh
+# YəřaḥməʾÉl, fils du mèlèkh
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) veut dire « qu'**ʾÉl** ait compassion ».
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) veut dire « qu'**ʾÉl** ait compassion ».
 
 ## Il cherche deux hommes cachés
 
-Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] a brûlé le rouleau jusqu'au dernier morceau. Il envoie Yəřaḥməʾél et deux autres saisir [[Barukh|Bāřūkh]] le scribe et [[Yirmeyahu|Yiřməyāhū]] le **nāvīʾ**. La recherche ne donne rien : « **YHWH** *les cacha* » (*Jérémie* 36:26).
+Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] a brûlé le rouleau jusqu'au dernier morceau. Il envoie YəřaḥməʾÉl et deux autres saisir [[Barukh|Bāřūkh]] le scribe et [[Yirmeyahu|YiřməYāhū]] le **nāvīʾ**. La recherche ne donne rien : « **YHWH** *les cacha* » (*Jérémie* 36:26).
 
 « Fils du **mèlèkh** » ne veut pas forcément dire fils de [[Yehoyaqim|Yəhōyāqīm]], qui avait alors une trentaine d'années. Ce pouvait être un autre membre de la famille royale, ou un titre porté au palais.
 
@@ -23,8 +23,8 @@ Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] a brûlé le rouleau jusqu'au dernie
 
 Deux autres personnes le portent.
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél, fils de Qīsh]]
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, fils de Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl, fils de Qīsh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, fils de Ḥètsřōn]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · יְרַחְמְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3396 est le leur à toutes.
+
+Nature : personne

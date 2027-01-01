@@ -24,7 +24,7 @@
 另有四个人也叫这个名字。
 
 - [[Shafat-de-la-tribu-de-Gad|Gād（加¯德）支派的 Shāfāt（沙¯法¯特）]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt（沙¯法¯特），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt（沙¯法¯特），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Shafat-fils-de-Ḥori|Shāfāt（沙¯法¯特），Ḥōřī（豁¯哩¯）的儿子]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt（沙¯法¯特），ʾĔlīshāʿ（艾˘利¯沙¯鄂）的父亲]]
 
@@ -39,3 +39,5 @@
 — · שָׁפָט
 
 叫这个名字的不止一个人；编号 8202 是他们共用的。
+
+Nature : personne

@@ -38,3 +38,5 @@ Aquel con quien están ligados: [[ʾAvřāhām]], que todavía se llama [[ʾAvř
 ## Source
 
 6063 · עָנֵר
+
+Nature : personne

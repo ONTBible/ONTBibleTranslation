@@ -1,4 +1,4 @@
-# Yōʾél, Sohn von Pəthūʾél
+# YōʾÉl, Sohn von PəthūʾÉl
 
 ## Aussprache
 
@@ -8,15 +8,15 @@
 
 ## Der **Shém**
 
-(*Yōʾél* / יוֹאֵל) — zwei Gottesnamen nebeneinander. *Yo-*, die Kurzform des Namens, mit der so viele **shémōth** beginnen, und **ʾÉl**. ==**YHWH** ist **ʾÉl**.== Das ist die häufigste Deutung; einige Gelehrte suchen den Namen anderswo, im Phönizischen oder im Arabischen.
+(*YōʾÉl* / יוֹאֵל) — zwei Gottesnamen nebeneinander. *Yo-*, die Kurzform des Namens, mit der so viele **shémōth** beginnen, und **ʾÉl**. ==**YHWH** ist **ʾÉl**.== Das ist die häufigste Deutung; einige Gelehrte suchen den Namen anderswo, im Phönizischen oder im Arabischen.
 
-Es ist der Name von [[ʾÉliyyāhū]] ==umgekehrt==. Jener sagt [[ʾEliyyahu|ʾÉliyyāhū]], mein **ʾÉl** ist **YHWH**. Dieser sagt *Yōʾél*: **YHWH** ist **ʾÉl**. Dieselben zwei Teile, in der anderen Reihenfolge, und ==derselbe Satz==.
+Es ist der Name von [[ʾÉliYYāhū]] ==umgekehrt==. Jener sagt [[ʾEliyyahu|ʾÉliYYāhū]], mein **ʾÉl** ist **YHWH**. Dieser sagt *YōʾÉl*: **YHWH** ist **ʾÉl**. Dieselben zwei Teile, in der anderen Reihenfolge, und ==derselbe Satz==.
 
 ## Ein häufiger Name
 
-Der hebräische Text schreibt ihn für ==mindestens ein Dutzend Männer==, fast alle in den Listen der *Chronik*, von *ʿÈzřāʾ* und von *Nəḥèmyāh*: [[Lewi|Ləwiyyim]], Familienoberhäupter, ein Krieger von [[Dāwid]]. Der erste, dem man begegnet, ist ==der älteste Sohn von [[Shemuʾel|Shəmūʾél]]==, mit seinem Bruder als Richter in [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] eingesetzt, der ==Geschenke nimmt und das Recht beugt== (*1. Samuel* 8:2-3). Seinetwegen und wegen seines Bruders verlangt das Volk einen König.
+Der hebräische Text schreibt ihn für ==mindestens ein Dutzend Männer==, fast alle in den Listen der *Chronik*, von *ʿÈzřāʾ* und von *NəḥèmYāh*: [[Lewi|Ləwiyyim]], Familienoberhäupter, ein Krieger von [[Dāwid]]. Der erste, dem man begegnet, ist ==der älteste Sohn von [[Shemuʾel|ShəmūʾÉl]]==, mit seinem Bruder als Richter in [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] eingesetzt, der ==Geschenke nimmt und das Recht beugt== (*1. Samuel* 8:2-3). Seinetwegen und wegen seines Bruders verlangt das Volk einen König.
 
-Der, von dem hier die Rede ist, ist ==der **nāvīʾ**==, Sohn von [[Petuʾel|Pəthūʾél]] (*Joel* 1:1).
+Der, von dem hier die Rede ist, ist ==der **nāvīʾ**==, Sohn von [[Petuʾel|PəthūʾÉl]] (*Joel* 1:1).
 
 ## Ein Buch ohne Datum
 
@@ -38,23 +38,23 @@ Dann das Versprechen: „*Danach werde ich meine* **řūaḥ** *ausgießen auf a
 
 Und er geht noch eine Stufe tiefer, zu denen, die man nicht mitzählt: ==sogar auf die Knechte und auf die Dienerinnen== — die *shəfāḥōth*, die Mehrzahl von **shifḥāh** (*Joel* 3:2 (2:29)). Zu denen, die zum Haus eines anderen gehören.
 
-Am Tag von Shāvuʿoth, in [[Yerushalayim|Yəřūshālayim]], steht [[Kéfāʾ]] auf und sagt: ==„*Das ist es, was durch den* **nāvīʾ** *Yōʾél gesagt wurde*“== (*Apostelgeschichte* 2:16-21). Die *Bəřīth Ḥădāshāh* nennt ihn nur dort. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert aber, ohne ihn zu nennen, den Satz, der dieses Versprechen abschließt: Jeder, der den **shém** von **YHWH** anruft, wird entkommen — *yimmālét* (*Joel* 3:5 (2:32)). Das Griechische sagt *sōthēsetai*, „*wird befreit werden*“ (*Römer* 10:13).
+Am Tag von Shāvuʿoth, in [[Yerushalayim|Yəřūshālayim]], steht [[Kéfāʾ]] auf und sagt: ==„*Das ist es, was durch den* **nāvīʾ** *YōʾÉl gesagt wurde*“== (*Apostelgeschichte* 2:16-21). Die *Bəřīth Ḥădāshāh* nennt ihn nur dort. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert aber, ohne ihn zu nennen, den Satz, der dieses Versprechen abschließt: Jeder, der den **shém** von **YHWH** anruft, wird entkommen — *yimmālét* (*Joel* 3:5 (2:32)). Das Griechische sagt *sōthēsetai*, „*wird befreit werden*“ (*Römer* 10:13).
 
 ## Das Buch, das seinen Namen trägt
 
-*Yōʾél*, der zweite der Zwölf, die die ONT zu den **Nəvīʾīm** stellt.
+*YōʾÉl*, der zweite der Zwölf, die die ONT zu den **Nəvīʾīm** stellt.
 
 ## Auf Griechisch
 
 *i-o-ÄL* — betont wird *ÄL*.
 
-Das Griechische schreibt (*Iōēl* / Ἰωήλ) für (*Yōʾél* / יוֹאֵל). Es hat keinen Buchstaben für den Stopp der Stimme, *ʾ*, in der Mitte des Namens: Die beiden Vokale folgen direkt aufeinander. Am Ende kommt nichts dazu.
+Das Griechische schreibt (*Iōēl* / Ἰωήλ) für (*YōʾÉl* / יוֹאֵל). Es hat keinen Buchstaben für den Stopp der Stimme, *ʾ*, in der Mitte des Namens: Die beiden Vokale folgen direkt aufeinander. Am Ende kommt nichts dazu.
 
 Auf Hebräisch sind diese beiden Hälften zwei Gottesnamen. Das Griechische behält ihre Laute, aber man erkennt sie nicht mehr.
 
 ## Siehe auch
 
-Sein Name umgekehrt: [[ʾÉliyyāhū]].
+Sein Name umgekehrt: [[ʾÉliYYāhū]].
 
 Das Buch, das ihm fast Wort für Wort antwortet: [[Yōnāh]].
 
@@ -64,19 +64,19 @@ Der ihn zitiert: [[Kéfāʾ]].
 
 Dreizehn weitere Personen tragen ihn.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél aus der Familie von Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, Oberhaupt im Stamm Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, Oberhaupt im Stamm Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, Oberhaupt der Söhne von Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, Sohn von Pədāyāhū]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, Sohn von Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, Sohn von Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, Sohn von Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, Sohn von ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, Bruder von Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, Hüter der Schätze mit Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, Vater von Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, Vater von Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl aus der Familie von Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, Oberhaupt im Stamm Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, Oberhaupt im Stamm Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, Oberhaupt der Söhne von Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, Sohn von PədāYāhū]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, Sohn von ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, Sohn von YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, Sohn von Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, Sohn von ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, Bruder von Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, Hüter der Schätze mit Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, Vater von Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, Vater von ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -92,3 +92,5 @@ Dreizehn weitere Personen tragen ihn.
 G2493 · Ἰωήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3100 gehört ihnen allen.
+
+Nature : personne

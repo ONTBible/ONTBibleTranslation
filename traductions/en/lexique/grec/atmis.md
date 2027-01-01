@@ -12,7 +12,7 @@ Water is heating, a mist rises and comes apart in the air: that is (*atmis* / �
 
 The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks to people who are making plans for a year, the journey, the trade, the profit. “*You are an* atmis *that appears for a little while, then disappears*” (*James* 4:14).
 
-In *Acts of the Apostles*, [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|Yōʾél]]: “*blood, and fire, and an* atmida *of smoke*” (*Acts of the Apostles* 2:19). Here the Greek puts together the two words it usually keeps apart. The Hebrew of the verse sees a more upright shape: *tīmăřōth ʿāshān*, columns of smoke (*Joel* 3:3 (2:30)).
+In *Acts of the Apostles*, [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|YōʾÉl]]: “*blood, and fire, and an* atmida *of smoke*” (*Acts of the Apostles* 2:19). Here the Greek puts together the two words it usually keeps apart. The Hebrew of the verse sees a more upright shape: *tīmăřōth ʿāshān*, columns of smoke (*Joel* 3:3 (2:30)).
 
 ## How we know this
 

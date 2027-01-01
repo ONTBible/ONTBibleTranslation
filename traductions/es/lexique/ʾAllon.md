@@ -20,7 +20,7 @@ Muchos hombres de la Biblia llevan un nombre que habla de Dios. Este lleva un no
 
 ## Ver también
 
-Su casa: [[Yedayah-fils-de-Shimri|Yədāyāh]], su padre.
+Su casa: [[Yedayah-fils-de-Shimri|YədāYāh]], su padre.
 
 Su hijo: [[Shifʿi|Shifʿī]].
 
@@ -34,3 +34,5 @@ Su hijo: [[Shifʿi|Shifʿī]].
 — · אַלּוֹן
 
 El número 438 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

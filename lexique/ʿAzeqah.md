@@ -48,3 +48,5 @@ La ville voisine : [[Sokho|Sōkhoh]]. L'autre dernière ville : [[Lakhish|Lākh�
 ## Source
 
 5825 · עֲזֵקָה
+
+Nature : lieu

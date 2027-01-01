@@ -10,7 +10,7 @@
 
 On a coin, a figure is struck into the metal. On a shield, the sculptor Pheidias had carved, it is said, his own face. The verb (*entupoō* / ἐντυπόω) serves for both gestures: to mark a shape in a material.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] uses it for the tablets of [[Mosheh|Moshèh]]. He speaks of a service “*of death, in letters*, entetupōmenē *in stones*”, which nevertheless came with such **kāvōd** that the sons of [[Yisraʾel|Yisřāʾél]] could not look steadily at the face of [[Mosheh|Moshèh]] (*2 Corinthians* 3:7). The sentence before sets the letter, which kills, against the **Řūaḥ**, which gives life.
+[[Shaʾul-de-Tarsos|Shāʾūl]] uses it for the tablets of [[Mosheh|Moshèh]]. He speaks of a service “*of death, in letters*, entetupōmenē *in stones*”, which nevertheless came with such **kāvōd** that the sons of [[Yisraʾel|YisřāʾÉl]] could not look steadily at the face of [[Mosheh|Moshèh]] (*2 Corinthians* 3:7). The sentence before sets the letter, which kills, against the **Řūaḥ**, which gives life.
 
 ## How we know this
 

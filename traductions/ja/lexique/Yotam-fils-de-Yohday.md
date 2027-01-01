@@ -28,7 +28,7 @@
 ほかに2人がこの名を持っています。
 
 - [[Yotam-fils-de-Gidʿon|Yōthām（ヨーサ゚ーㇺ）、Gidʿōn（ギㇳ゙ʿオーン）の息子]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām（ヨーサ゚ーㇺ）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām（ヨーサ゚ーㇺ）、ʿUzziYYāhū（ʿウッズィッヤーフー）の息子]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · יוֹתָם
 
 この名を持つ人は何人もいます。3147番は、その全員に共通の番号です。
+
+Nature : personne

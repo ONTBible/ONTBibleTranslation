@@ -33,3 +33,5 @@ La suite de sa vie n'est pas racontée.
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 This is the name of a lake, (*Akherousa* / Ἀχέρουσα). [[ʾadam|ʾĀdām]] has just died. The **malʾākhīm** cry out that **ʾĔlohīm** has had pity on him. Then one of the six-winged *Serafim* “*carried* [[ʾadam|ʾĀdām]] *off to the lake* Akherousa, *and washed him before* **ʾĔlohīm**” (*Apocalypse of Moses*, chapter 37).
 
-[[ʾadam|ʾĀdām]] stays lying there for three hours. Then the Master of all things stretches out his hands, raises him up and entrusts him to [[Mikhaʾel|Mīkhāʾél]], to be carried into the Garden.
+[[ʾadam|ʾĀdām]] stays lying there for three hours. Then the Master of all things stretches out his hands, raises him up and entrusts him to [[Mikhaʾel|MīkhāʾÉl]], to be carried into the Garden.
 
 The story does not say where this lake is, or where its name comes from.
 

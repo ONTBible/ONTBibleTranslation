@@ -14,7 +14,7 @@
 
 ## Un jeu avec un nom
 
-C'est une ville du bas pays de [[Yehudah|Yəhūdāh]] (*Josué* 15:44). Le **nāvīʾ** [[Mikhah|Mīkhāh]] voit la guerre venir sur cette région. Il prend les villes une à une et tire de chaque nom un malheur. Pour celle-ci : « *les maisons d'ʾAkhzīv seront un* ʾakhzāv *pour les rois de [[Yisraʾel|Yisřāʾél]]* » (*Michée* 1:14). Ils compteront sur elle, et il n'y aura rien.
+C'est une ville du bas pays de [[Yehudah|Yəhūdāh]] (*Josué* 15:44). Le **nāvīʾ** [[Mikhah|Mīkhāh]] voit la guerre venir sur cette région. Il prend les villes une à une et tire de chaque nom un malheur. Pour celle-ci : « *les maisons d'ʾAkhzīv seront un* ʾakhzāv *pour les rois de [[Yisraʾel|YisřāʾÉl]]* » (*Michée* 1:14). Ils compteront sur elle, et il n'y aura rien.
 
 C'est peut-être la même ville que [[Keziv|Kəzīv]], où [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] se trouvait à la naissance de son fils [[Shelah|Shélāh]] (*Genèse* 38:5). Les deux noms ont la même racine.
 
@@ -36,3 +36,5 @@ Le **nāvīʾ** qui joue sur son nom : [[Mikhah|Mīkhāh]]. Une ville voisine da
 ## Source
 
 392 · אַכְזִיב
+
+Nature : lieu

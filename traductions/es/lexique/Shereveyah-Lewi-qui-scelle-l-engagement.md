@@ -1,4 +1,4 @@
-# Shéřévəyāh, Léwī que sella el compromiso
+# ShéřévəYāh, Léwī que sella el compromiso
 
 ## Pronunciación
 
@@ -12,25 +12,25 @@
 
 ## El **Shém**
 
-(*Shéřévəyāh* / שֵׁרֵבְיָה) quizá significa «Yāh ha enviado un calor ardiente». Yāh es una forma corta de **YHWH**.
+(*ShéřévəYāh* / שֵׁרֵבְיָה) quizá significa «Yāh ha enviado un calor ardiente». Yāh es una forma corta de **YHWH**.
 
 ## Un sello
 
-Shéřévəyāh es un hombre de [[Lewi|Léwī]], de la tribu que sirve en el templo. En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el pueblo de [[Yerushalayim|Yəřūshālayim]] pone por escrito sus promesas a Dios. Diecisiete [[Lewi|Ləwiyyim]] ponen allí su sello, que vale como firma. Shéřévəyāh es el decimotercero, entre [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] y [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh]] (*Nehemías* 10:13 (10:12)).
+ShéřévəYāh es un hombre de [[Lewi|Léwī]], de la tribu que sirve en el templo. En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el pueblo de [[Yerushalayim|Yəřūshālayim]] pone por escrito sus promesas a Dios. Diecisiete [[Lewi|Ləwiyyim]] ponen allí su sello, que vale como firma. ShéřévəYāh es el decimotercero, entre [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] y [[Shevanyah-Lewi-nomme-apres-Shereveyah|ShəvanYāh]] (*Nehemías* 10:13 (10:12)).
 
 ## Cantar frente a frente
 
-Su nombre está también en la lista de los [[Lewi|Ləwiyyim]] del primer regreso de [[Bavel|Bāvèl]] (*Nehemías* 12:8), y en la de sus jefes, más tarde. Ahí se sabe qué hacen. Con [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] y [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]], se coloca ante sus hermanos, un grupo frente al otro, para alabar y dar gracias a **YHWH**. Así lo había pedido [[Dawid|Dāwid]] (*Nehemías* 12:24).
+Su nombre está también en la lista de los [[Lewi|Ləwiyyim]] del primer regreso de [[Bavel|Bāvèl]] (*Nehemías* 12:8), y en la de sus jefes, más tarde. Ahí se sabe qué hacen. Con [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] y [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]], se coloca ante sus hermanos, un grupo frente al otro, para alabar y dar gracias a **YHWH**. Así lo había pedido [[Dawid|Dāwid]] (*Nehemías* 12:24).
 
 ## ¿Uno o varios?
 
-Un [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] llegó de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], mucho después del primer regreso. Guarda la plata del templo, y luego explica la *tōřāh* al pueblo. Quizá sea él quien sella y quien canta. El de *Nehemías* 12:8 sería entonces un antepasado del mismo nombre. El texto no los separa.
+Un [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] llegó de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], mucho después del primer regreso. Guarda la plata del templo, y luego explica la *tōřāh* al pueblo. Quizá sea él quien sella y quien canta. El de *Nehemías* 12:8 sería entonces un antepasado del mismo nombre. El texto no los separa.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh de la familia de Maḥlī]]
+- [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh de la familia de Maḥlī]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · שֵׁרֵבְיָה
 
 Varias personas llevan este nombre; el número 8274 es el de todas ellas.
+
+Nature : personne

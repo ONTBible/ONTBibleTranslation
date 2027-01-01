@@ -27,3 +27,5 @@
 ## Source
 
 8369 · שֵׁתָר
+
+Nature : personne

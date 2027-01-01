@@ -1,4 +1,4 @@
-# Yəḥizqiyyāhū
+# YəḥizqiYYāhū
 
 ## Pronunciación
 
@@ -13,11 +13,11 @@
 
 ## El **Shém**
 
-(*Yəḥizqiyyāhū* / יְחִזְקִיָּהוּ) significa «**YHWH** hace fuerte».
+(*YəḥizqiYYāhū* / יְחִזְקִיָּהוּ) significa «**YHWH** hace fuerte».
 
 ## El mismo nombre que el futuro rey
 
-En ese mismo momento, en Yəřūshālayim, un hijo del **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] lleva este nombre: [[Ḥizqiyyahu|Ḥizqiyyāhū]], cuyo nombre el libro escribe a menudo Yəḥizqiyyāhū. El hombre del que se habla aquí vive en el otro reino, el del septentrión. Es jefe en [[ʾEfrayim|ʾÈfřayim]]. Cuando el ejército vuelve de [[Yehudah|Yəhūdāh]] con mujeres y niños cautivos, se levanta con otros tres jefes para que los liberen (*2 Crónicas* 28:12). Se lo nombra en tercer lugar.
+En ese mismo momento, en Yəřūshālayim, un hijo del **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] lleva este nombre: [[Ḥizqiyyahu|ḤizqiYYāhū]], cuyo nombre el libro escribe a menudo YəḥizqiYYāhū. El hombre del que se habla aquí vive en el otro reino, el del septentrión. Es jefe en [[ʾEfrayim|ʾÈfřayim]]. Cuando el ejército vuelve de [[Yehudah|Yəhūdāh]] con mujeres y niños cautivos, se levanta con otros tres jefes para que los liberen (*2 Crónicas* 28:12). Se lo nombra en tercer lugar.
 
 ## Ver también
 
@@ -31,3 +31,5 @@ Su casa: [[Shallum-pere-de-Yeḥizqiyyahu|Shallum]], su padre.
 ## Source
 
 3169 · יְחִזְקִיָּהוּ
+
+Nature : personne

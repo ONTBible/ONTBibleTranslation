@@ -12,7 +12,7 @@ The *mna*, the mina, is a weight, and also ==a sum of money: a hundred drachmas=
 
 ### A word that came from the Semites
 
-The Greeks did not invent this name; they received it from the Semitic world. Hebrew has the same one: (*mānèh* / מָנֶה | *mna* / μνᾶ). The book of [[Yeḥezqeʾl|Yəḥèzqéʾl]] sets its weight (*Ezekiel* 45:12).
+The Greeks did not invent this name; they received it from the Semitic world. Hebrew has the same one: (*mānèh* / מָנֶה | *mna* / μνᾶ). The book of [[Yeḥezqeʾl|YəḥèzqÉʾl]] sets its weight (*Ezekiel* 45:12).
 
 ### In a cloth
 

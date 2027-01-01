@@ -26,7 +26,7 @@
 
 ## 另见
 
-被称为它父亲的人：[[Yishbaḥ|Yishbāḥ]]（易什巴¯合）。家族和它有关的女子：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（荷¯迪伊雅¯°）。
+被称为它父亲的人：[[Yishbaḥ|Yishbāḥ]]（易什巴¯合）。家族和它有关的女子：[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（荷¯迪伊雅¯°）。
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 ## Source
 
 851 · אֶשְׁתְּמֹעַ
+
+Nature : lieu

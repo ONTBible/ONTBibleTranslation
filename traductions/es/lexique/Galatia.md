@@ -36,3 +36,5 @@ El que se va allá más tarde: [[Kreskes|Krēskēs]]. Las ciudades del mediodía
 ## Source
 
 G1053 · Γαλατία
+
+Nature : lieu

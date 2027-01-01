@@ -26,3 +26,5 @@ Est-ce une femme ou un homme ? Les copies anciennes ne sont pas d'accord : les u
 G3564 · Νύμφας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Νύμφα.
+
+Nature : personne

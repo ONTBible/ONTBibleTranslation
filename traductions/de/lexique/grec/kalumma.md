@@ -12,7 +12,7 @@
 
 In dieser Erzählung hat das Hebräische (*maswèh* / מַסְוֶה | *kalumma* / κάλυμμα), einen Schleier, und die Septuaginta, die griechische Übersetzung, gibt ihn dreimal so wieder (*Exodus* 34:33-35). [[Mosheh|Moshèh]] nahm ihn ab, wenn er vor **YHWH** trat.
 
-Davon geht [[Shaʾul-de-Tarsos|Shāʾūl]] aus. Er schreibt den Korinthern, dass [[Mosheh|Moshèh]] einen *kalumma* auf sein Gesicht legte. Dann verschiebt er das Tuch: Wenn bei den Söhnen von [[Yisraʾel|Yisřāʾél]] [[Mosheh|Moshèh]] gelesen wird, „*liegt ein* kalumma *auf ihrem* **lév**“ (*2. Korinther* 3:15). ==Vom Gesicht dessen, der spricht, ist der Schleier auf die übergegangen, die zuhören.== Und er greift die Geste der alten Erzählung auf, das Abnehmen: „*Wenn man sich dem Herrn zuwendet, wird der* kalumma *weggenommen*“ (*2. Korinther* 3:16).
+Davon geht [[Shaʾul-de-Tarsos|Shāʾūl]] aus. Er schreibt den Korinthern, dass [[Mosheh|Moshèh]] einen *kalumma* auf sein Gesicht legte. Dann verschiebt er das Tuch: Wenn bei den Söhnen von [[Yisraʾel|YisřāʾÉl]] [[Mosheh|Moshèh]] gelesen wird, „*liegt ein* kalumma *auf ihrem* **lév**“ (*2. Korinther* 3:15). ==Vom Gesicht dessen, der spricht, ist der Schleier auf die übergegangen, die zuhören.== Und er greift die Geste der alten Erzählung auf, das Abnehmen: „*Wenn man sich dem Herrn zuwendet, wird der* kalumma *weggenommen*“ (*2. Korinther* 3:16).
 
 ## Woher wir das wissen
 

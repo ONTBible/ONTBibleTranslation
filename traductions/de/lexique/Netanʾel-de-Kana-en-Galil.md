@@ -1,4 +1,4 @@
-# Nəthanʾél von Kana in Gālīl
+# NəthanʾÉl von Kana in Gālīl
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). Es ist ein hebräischer Name, dem das Griechische genau folgt: „**ʾÉl** hat gegeben“. **ʾÉl** ist ein Name Gottes.
+(*NəthanʾÉl* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). Es ist ein hebräischer Name, dem das Griechische genau folgt: „**ʾÉl** hat gegeben“. **ʾÉl** ist ein Name Gottes.
 
 ## „Aus Nātsəřath?“
 
-[[Filippos-l-un-des-Douze|Filippos]] ist gerade [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] begegnet. Er läuft zu Nəthanʾél, um es ihm zu sagen: Den, von dem [[Mosheh|Moshèh]] und die **nəvīʾīm** sprechen, die das Wort von **YHWH** trugen, haben wir gefunden. Er kommt aus [[Natsrat|Nātsəřath]].
+[[Filippos-l-un-des-Douze|Filippos]] ist gerade [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] begegnet. Er läuft zu NəthanʾÉl, um es ihm zu sagen: Den, von dem [[Mosheh|Moshèh]] und die **nəvīʾīm** sprechen, die das Wort von **YHWH** trugen, haben wir gefunden. Er kommt aus [[Natsrat|Nātsəřath]].
 
-Nəthanʾél ist nicht überzeugt: „*Aus [[Natsrat|Nātsəřath]], kann von dort etwas Gutes kommen?*“ (*Johannes* 1:46). Er selbst ist aus Kana, einem Dorf im selben [[Galil|Gālīl]] (*Johannes* 21:2). [[Filippos-l-un-des-Douze|Filippos]] streitet nicht: „*Komm und sieh*“.
+NəthanʾÉl ist nicht überzeugt: „*Aus [[Natsrat|Nātsəřath]], kann von dort etwas Gutes kommen?*“ (*Johannes* 1:46). Er selbst ist aus Kana, einem Dorf im selben [[Galil|Gālīl]] (*Johannes* 21:2). [[Filippos-l-un-des-Douze|Filippos]] streitet nicht: „*Komm und sieh*“.
 
 ## Unter dem Feigenbaum
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sieht ihn näher kommen und sagt: „*Das ist wirklich ein Mann aus [[Yisraʾel|Yisřāʾél]], in dem keine List ist*“ (*Johannes* 1:47). Nəthanʾél wundert sich: Woher kennst du mich? „*Bevor [[Filippos-l-un-des-Douze|Filippos]] dich rief, als du unter dem Feigenbaum warst, habe ich dich gesehen*“ (*Johannes* 1:48).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sieht ihn näher kommen und sagt: „*Das ist wirklich ein Mann aus [[Yisraʾel|YisřāʾÉl]], in dem keine List ist*“ (*Johannes* 1:47). NəthanʾÉl wundert sich: Woher kennst du mich? „*Bevor [[Filippos-l-un-des-Douze|Filippos]] dich rief, als du unter dem Feigenbaum warst, habe ich dich gesehen*“ (*Johannes* 1:48).
 
-Man weiß nicht, was unter diesem Feigenbaum geschehen war. Aber diese Worte genügen Nəthanʾél: „*Rabbi, du bist der Sohn Gottes, du bist der **mèlèkh** von [[Yisraʾel|Yisřāʾél]]*“, sein König (*Johannes* 1:49). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verspricht ihm, dass er noch Größeres sehen wird.
+Man weiß nicht, was unter diesem Feigenbaum geschehen war. Aber diese Worte genügen NəthanʾÉl: „*Rabbi, du bist der Sohn Gottes, du bist der **mèlèkh** von [[Yisraʾel|YisřāʾÉl]]*“, sein König (*Johannes* 1:49). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verspricht ihm, dass er noch Größeres sehen wird.
 
 ## Am See
 
-Man begegnet ihm am Ende des Buches wieder. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist gestorben, dann hat er sich lebendig gezeigt. Nəthanʾél verbringt eine Nacht beim Fischen mit [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] und vier anderen. Sie fangen nichts. Am Morgen wartet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] am Ufer auf sie (*Johannes* 21:2-4).
+Man begegnet ihm am Ende des Buches wieder. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist gestorben, dann hat er sich lebendig gezeigt. NəthanʾÉl verbringt eine Nacht beim Fischen mit [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] und vier anderen. Sie fangen nichts. Am Morgen wartet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] am Ufer auf sie (*Johannes* 21:2-4).
 
 Sein Name steht in keiner Liste der Zwölf. Nur *Johannes* spricht von ihm.
 
@@ -43,16 +43,16 @@ Keine Endung kommt dazu, und der Name behält überall dieselbe Form. Das deutsc
 
 Zehn weitere Personen tragen ihn.
 
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél aus der zweiten Familie von Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, Oberhaupt unter Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, Sohn von Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, Sohn von Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, Sohn von ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, Bruder von Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén aus der Familie von Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén mit der Trompete]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, Musiker beim Fest der Mauer]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, Vater des Schreibers Shəmaʿyāh]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl aus der zweiten Familie von YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, Oberhaupt unter Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, Sohn von Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, Sohn von Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, Sohn von ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, Bruder von KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén aus der Familie von Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén mit der Trompete]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, Musiker beim Fest der Mauer]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, Vater des Schreibers ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -66,3 +66,5 @@ Zehn weitere Personen tragen ihn.
 G3482 · Ναθαναήλ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

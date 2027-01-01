@@ -27,3 +27,5 @@ Casi toda la carta a los *Romanos* dice «yo», y ese «yo» es [[Shaʾul-de-Tar
 G5060 · Τέρτιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τέρτιος.
+
+Nature : personne

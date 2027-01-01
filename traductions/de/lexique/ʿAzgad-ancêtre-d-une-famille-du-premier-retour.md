@@ -23,7 +23,7 @@ Ein Teil der Familie war in [[Bavel|Bāvèl]] geblieben. Hundertzehn Männer bre
 
 Eine weitere Person trägt ihn.
 
-- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · עַזְגָּד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5803 gehört ihnen allen.
+
+Nature : personne

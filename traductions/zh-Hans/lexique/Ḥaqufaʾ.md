@@ -26,3 +26,5 @@
 ## Source
 
 2709 · חֲקוּפָא
+
+Nature : personne

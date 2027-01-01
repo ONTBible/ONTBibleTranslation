@@ -27,11 +27,11 @@ An einer Stelle hört das Bild vom Kärtchen allerdings auf. Morgen sitzt an dem
 
 ## Qādōsh, dreimal
 
-Das Wort reicht aber höher, und dort steht es am häufigsten. Im Tempel hört [[Yeshaʿyahu|Yəshaʿyāhū]], wie *səřāfīm* einander zurufen: „Qādōsh, qādōsh, qādōsh, **YHWH** *der Heere*“ (*Jesaja* 6:3).
+Das Wort reicht aber höher, und dort steht es am häufigsten. Im Tempel hört [[Yeshaʿyahu|YəshaʿYāhū]], wie *səřāfīm* einander zurufen: „Qādōsh, qādōsh, qādōsh, **YHWH** *der Heere*“ (*Jesaja* 6:3).
 
-Ihn hat niemand reserviert. ==Er ist anders, von sich aus.== Ein Vers aus *Hosea* sagt es knapp: „*Ich bin Gott und kein Mensch, in deiner Mitte bin ich* qādōsh“ (*Hosea* 11:9). Das Buch Jesaja macht daraus einen Namen, „*der* qādōsh *von [[Yisraʾel|Yisřāʾél]]*“, und wiederholt ihn fünfundzwanzigmal.
+Ihn hat niemand reserviert. ==Er ist anders, von sich aus.== Ein Vers aus *Hosea* sagt es knapp: „*Ich bin Gott und kein Mensch, in deiner Mitte bin ich* qādōsh“ (*Hosea* 11:9). Das Buch Jesaja macht daraus einen Namen, „*der* qādōsh *von [[Yisraʾel|YisřāʾÉl]]*“, und wiederholt ihn fünfundzwanzigmal.
 
-Und was empfindet [[Yeshaʿyahu|Yəshaʿyāhū]], als er vor ihm steht? „*Weh mir! Ich bin ein Mann mit unreinen Lippen*“ (*Jesaja* 6:5).
+Und was empfindet [[Yeshaʿyahu|YəshaʿYāhū]], als er vor ihm steht? „*Weh mir! Ich bin ein Mann mit unreinen Lippen*“ (*Jesaja* 6:5).
 
 ## „Seid qədoshīm“
 
@@ -47,7 +47,7 @@ Ein Kapitel weiter erklärt der Text sich selbst: „*Ich habe euch von den Völ
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, geschrieben um das Jahr 1008. Das Wort steht dort 118-mal, davon 38-mal in *Jesaja*, wo „*der* qādōsh *von Yisřāʾél*“ 25-mal wiederkehrt.
+- ==Der hebräische Text== des Codex Leningradensis, geschrieben um das Jahr 1008. Das Wort steht dort 118-mal, davon 38-mal in *Jesaja*, wo „*der* qādōsh *von YisřāʾÉl*“ 25-mal wiederkehrt.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort קָדוֹשׁ: geweiht, heilig; Gott, als getrennt und erhaben; dann die Orte, die Personen, die Tage. Unter der Wurzel: ursprünglich vielleicht der Gedanke des Trennens.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter der Wurzel קדשׁ: Die erste Bedeutung ist „wahrscheinlich“ trennen.
 - [*Digitales Wörterbuch der deutschen Sprache*](https://www.dwds.de/wb/heilig), unter dem Stichwort „heilig“: über das Irdische erhaben, von höchster Reinheit; dazu das Stichwort [„scheinheilig“](https://www.dwds.de/wb/scheinheilig).

@@ -25,7 +25,7 @@ Su casa: [[Toʿi|Toʿī]], su padre.
 
 Otra persona lo lleva.
 
-- [[Yoram-fils-de-Yeshaʿyahu|Yořām, hijo de Yəshaʿyāhū]]
+- [[Yoram-fils-de-Yeshaʿyahu|Yořām, hijo de YəshaʿYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · יוֹרָם
 
 Varias personas llevan este nombre; el número 3141 es el de todas ellas.
+
+Nature : personne

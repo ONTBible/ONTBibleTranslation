@@ -10,7 +10,7 @@ A Roman officer is questioning [[Shaʾul-de-Tarsos|Shāʾūl]], whom he has had 
 
 Here the (*politeia* / πολιτεία) is ==citizenship==, the standing and the rights of a citizen. The word is broader than that. The Greeks also use it for a citizen's daily life, for the way a state is governed, and for the body of citizens itself.
 
-The letter to the Ephesians leans towards that last meaning. It reminds some **gōyim** that they were once “*strangers to the* politeia *of* [[Yisraʾel|Yisřāʾél]]” (*Ephesians* 2:12). This may be the community they were not part of, or the right to belong to it, which they lacked.
+The letter to the Ephesians leans towards that last meaning. It reminds some **gōyim** that they were once “*strangers to the* politeia *of* [[Yisraʾel|YisřāʾÉl]]” (*Ephesians* 2:12). This may be the community they were not part of, or the right to belong to it, which they lacked.
 
 ## How we know this
 

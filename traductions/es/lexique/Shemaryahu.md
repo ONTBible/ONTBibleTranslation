@@ -1,4 +1,4 @@
-# Shəmařyāhū
+# ShəmařYāhū
 
 ## Pronunciación
 
@@ -12,13 +12,13 @@
 
 ## El **Shém**
 
-(*Shəmařyāhū* / שְׁמַרְיָהוּ) significa «Yāhū ha guardado», ha protegido. *Yāhū* es una forma corta de **YHWH**.
+(*ShəmařYāhū* / שְׁמַרְיָהוּ) significa «Yāhū ha guardado», ha protegido. *Yāhū* es una forma corta de **YHWH**.
 
 ## Guardado, él también
 
-El verbo *shāmař* se dice de un pastor que vela por sus animales, o de un guardia ante una puerta. Es ese verbo el que lleva el nombre de Shəmařyāhū.
+El verbo *shāmař* se dice de un pastor que vela por sus animales, o de un guardia ante una puerta. Es ese verbo el que lleva el nombre de ShəmařYāhū.
 
-Es de [[Binyamin|Binyāmin]]. Se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], con [[Beʿalyah|Bəʿalyāh]] y otros tres (*1 Crónicas* 12:6 (12:5)). La ciudad será quemada poco después, un día en que [[Dawid|Dāwid]] y sus hombres se habían marchado (*1 Samuel* 30:1). No se sabe si Shəmařyāhū estaba en esa partida.
+Es de [[Binyamin|Binyāmin]]. Se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], con [[Beʿalyah|BəʿalYāh]] y otros tres (*1 Crónicas* 12:6 (12:5)). La ciudad será quemada poco después, un día en que [[Dawid|Dāwid]] y sus hombres se habían marchado (*1 Samuel* 30:1). No se sabe si ShəmařYāhū estaba en esa partida.
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Es de [[Binyamin|Binyāmin]]. Se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]
 — · שְׁמַרְיָהוּ
 
 Varias personas llevan este nombre; el número 8114 es el de todas ellas.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Meat that is cut up, that is boiled or roasted: this is (*kreas* / κρέας). The word usually comes in the plural when it is about meat that has been prepared: *krea*, “meats”.
 
-Hebrew says this with a broader word. In the Septuagint, the Greek translation of the Hebrew Bible, 69 times out of 73, *kreas* stands for (**bāsāř** / בָּשָׂר | *kreas* / κρέας). It is **bāsāř** that the ravens bring to [[ʾEliyyahu|ʾÉliyyāhū]] morning and evening (*1 Kings* 17:6). But **bāsāř** also means the living body, our own. ==*Kreas* mostly keeps the part of it that is eaten.==
+Hebrew says this with a broader word. In the Septuagint, the Greek translation of the Hebrew Bible, 69 times out of 73, *kreas* stands for (**bāsāř** / בָּשָׂר | *kreas* / κρέας). It is **bāsāř** that the ravens bring to [[ʾEliyyahu|ʾÉliYYāhū]] morning and evening (*1 Kings* 17:6). But **bāsāř** also means the living body, our own. ==*Kreas* mostly keeps the part of it that is eaten.==
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is the only one to use it here, and both times he speaks of doing without it. In [[Korinthos]], people are arguing about meat offered to idols. He concludes: “*if a food makes my brother stumble, I will not eat* krea *anymore, ever*” (*1 Corinthians* 8:13). He writes the same to the Romans: “*it is good not to eat* krea” if a brother is going to stumble over it (*Romans* 14:21).
 

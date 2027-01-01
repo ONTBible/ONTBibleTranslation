@@ -14,13 +14,13 @@
 
 ## 一个用城名作名字的人
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）从荒漠过来的时候，ʿĂřād（亚˘喇¯德）城的王攻打他们，掳走了一些人（*民数记* 21:1）。几百年以后，[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的一个儿子叫了这个名字。他在九个兄弟里排第五，属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派（*历代志上* 8:15）。没有什么表明他的家族和那座城有过关系。圣经里只有他一个人叫这个名字。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）从荒漠过来的时候，ʿĂřād（亚˘喇¯德）城的王攻打他们，掳走了一些人（*民数记* 21:1）。几百年以后，[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的一个儿子叫了这个名字。他在九个兄弟里排第五，属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派（*历代志上* 8:15）。没有什么表明他的家族和那座城有过关系。圣经里只有他一个人叫这个名字。
 
 ## 另见
 
 家人：父亲 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）。
 
-兄弟：[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
+兄弟：[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@
 — · עֲרָד
 
 编号 6166 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

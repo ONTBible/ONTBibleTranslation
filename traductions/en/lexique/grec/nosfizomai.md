@@ -10,7 +10,7 @@
 
 A field is sold. The man takes out part of the price, then brings the rest. The verb (*nosfizomai* / νοσφίζομαι) names that taking: ==to set aside for yourself==, to embezzle. It comes from *nosfi*, “apart, away”. In the old Greek poets, it meant to turn away from someone, to abandon them.
 
-The man with the field is called [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]]: “*he* enosfisato *part of the price, and his wife knew it too*” (*Acts of the Apostles* 5:2). The next verse takes up the verb again, in the question [[Kefaʾ|Kéfāʾ]] asks. He then makes clear that the money was the seller's to dispose of. What he blames him for is having lied.
+The man with the field is called [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: “*he* enosfisato *part of the price, and his wife knew it too*” (*Acts of the Apostles* 5:2). The next verse takes up the verb again, in the question [[Kefaʾ|Kéfāʾ]] asks. He then makes clear that the money was the seller's to dispose of. What he blames him for is having lied.
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses this verb in the story of [[ʿAkhan|ʿĀkhān]], who had taken some of what was devoted to **YHWH** (*Joshua* 7:1).
 

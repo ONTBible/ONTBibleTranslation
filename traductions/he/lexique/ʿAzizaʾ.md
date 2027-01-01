@@ -24,3 +24,5 @@
 ## Source
 
 5819 · עֲזִיזָא
+
+Nature : personne

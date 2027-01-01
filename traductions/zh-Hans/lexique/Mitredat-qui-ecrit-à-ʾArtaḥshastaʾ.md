@@ -14,7 +14,7 @@
 
 ## 第二个署名的人
 
-Mithřədāth（米思叻达¯思）和 [[Bishlam|Bishlām]]（比什拉¯姆）、[[Taveʾel|Tāvəʾél]]（塔¯伏埃勒）以及另外一些同伴，一起写信给 **mèlèkh**（麦列赫） [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]（阿尔塔合沙斯塔¯′；*以斯拉记* 4:7）。他担任什么职务，住在哪里，我们都不知道。
+Mithřədāth（米思叻达¯思）和 [[Bishlam|Bishlām]]（比什拉¯姆）、[[Taveʾel|TāvəʾÉl]]（塔¯伏埃勒）以及另外一些同伴，一起写信给 **mèlèkh**（麦列赫） [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]（阿尔塔合沙斯塔¯′；*以斯拉记* 4:7）。他担任什么职务，住在哪里，我们都不知道。
 
 同一卷书里还讲到另一个 [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]]（米思叻达¯思），时代更早。那一个是 **mèlèkh**（麦列赫） [[Koresh|Kōřèsh]]（科¯咧什）的司库。**YHWH** 殿里的器皿要送回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），就是他点的数（*以斯拉记* 1:8）。
 
@@ -36,3 +36,5 @@ Mithřədāth（米思叻达¯思）和 [[Bishlam|Bishlām]]（比什拉¯姆）
 — · מִתְרְדָת
 
 叫这个名字的不止一个人；编号 4990 是他们共用的。
+
+Nature : personne

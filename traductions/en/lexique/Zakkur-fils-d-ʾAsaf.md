@@ -18,13 +18,13 @@
 
 ## Centuries later, on the wall
 
-[[Yerushalayim|Yəřūshālayim]] was destroyed, then rebuilt. On the day when the new wall is celebrated, two large choirs walk along the top of it. In the first walks [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]. The text goes back up the list of his fathers: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]], [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]], [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], then “*son of Zakkūř, son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*Nehemiah* 12:35). So the family of Zakkūř is still making music for **YHWH**.
+[[Yerushalayim|Yəřūshālayim]] was destroyed, then rebuilt. On the day when the new wall is celebrated, two large choirs walk along the top of it. In the first walks [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]. The text goes back up the list of his fathers: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]], [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]], [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]], then “*son of Zakkūř, son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*Nehemiah* 12:35). So the family of Zakkūř is still making music for **YHWH**.
 
 ## See also
 
 House: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the father.
 
-Brothers: [[Yosef-fils-d-ʾAsaf|Yōséf]], [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]] and [[ʾAsarʾelah|ʾĂsařʾélāh]].
+Brothers: [[Yosef-fils-d-ʾAsaf|Yōséf]], [[Netanyah-fils-d-ʾAsaf|NəthanYāh]] and [[ʾAsarʾelah|ʾĂsařʾélāh]].
 
 ## The same name
 
@@ -33,9 +33,9 @@ Seven other people bear it.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř of the family of Bigway]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī who seals the pledge]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, son of ʾImřī]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, son of MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, father of Shammūaʿ]]
 
 ## How we know this
@@ -50,3 +50,5 @@ Seven other people bear it.
 — · זַכּוּר
 
 Several people bear this name; the number 2139 belongs to all of them.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Père, ou ville ?
 
-Yāvésh paraît trois fois, toujours dans la même formule : « [[Shallum-fils-de-Yavesh|Shallūm]], fils de Yāvésh ». Ce [[Shallum-fils-de-Yavesh|Shallūm]] tue le **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] et prend son trône à [[Shomron|Shoməřōn]] (*2 Rois* 15:10). Il le garde un mois. Puis [[Menaḥem-fils-de-Gadi|Mənaḥém]] vient de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] et le tue à son tour (*2 Rois* 15:13-14).
+Yāvésh paraît trois fois, toujours dans la même formule : « [[Shallum-fils-de-Yavesh|Shallūm]], fils de Yāvésh ». Ce [[Shallum-fils-de-Yavesh|Shallūm]] tue le **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh]] et prend son trône à [[Shomron|Shoməřōn]] (*2 Rois* 15:10). Il le garde un mois. Puis [[Menaḥem-fils-de-Gadi|Mənaḥém]] vient de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] et le tue à son tour (*2 Rois* 15:13-14).
 
 ## Une ville du même nom
 
@@ -34,3 +34,5 @@ Son fils : [[Shallum-fils-de-Yavesh|Shallūm]].
 — · יָבֵשׁ
 
 Le numéro 3003 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-«*Yo soy un* presbutēs, *y mi mujer está avanzada en sus días*» (*Lucas* 1:18). Así le responde [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] al **malʾākh** que le anuncia un hijo. El (*presbutēs* / πρεσβύτης) es el hombre de edad.
+«*Yo soy un* presbutēs, *y mi mujer está avanzada en sus días*» (*Lucas* 1:18). Así le responde [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] al **malʾākh** que le anuncia un hijo. El (*presbutēs* / πρεσβύτης) es el hombre de edad.
 
 ### La palabra del viejo
 

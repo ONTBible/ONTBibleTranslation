@@ -14,7 +14,7 @@ Zuerst ist es das Eis, das Wasser, das in der Kälte fest geworden ist. Das Wort
 
 In der *Offenbarung* steht das Wort zweimal, beide Male in einem Vergleich. Vor dem Thron ist „*etwas wie ein gläsernes Meer, ähnlich dem* krustallō“ (*Offenbarung* 4:6). Und vom Thron geht ein Strom mit Wasser des Lebens aus, „*glänzend wie* krustallon“ (*Offenbarung* 22:1).
 
-Eis oder Kristall? Eine ältere Vision lässt einen zögern. [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht über den Lebewesen eine ausgespannte Fläche, die glänzt wie *qèřaḥ* (קֶרַח), das Eis (*Ezechiel* 1:22). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dort *krustallos*. Auch in der *Offenbarung* umgeben vier Lebewesen den Thron.
+Eis oder Kristall? Eine ältere Vision lässt einen zögern. [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht über den Lebewesen eine ausgespannte Fläche, die glänzt wie *qèřaḥ* (קֶרַח), das Eis (*Ezechiel* 1:22). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dort *krustallos*. Auch in der *Offenbarung* umgeben vier Lebewesen den Thron.
 
 ## Woher wir das wissen
 

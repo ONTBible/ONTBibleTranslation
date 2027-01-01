@@ -64,3 +64,5 @@ Lo que acecha a la puerta de su hermano: la **ḥattāʾth**.
 
 1893 · הֶבֶל
 G6 · Ἅβελ
+
+Nature : personne

@@ -23,7 +23,7 @@ Un autre [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduisait le chariot qui port
 
 Sa maison : [[ʾEḥud|ʾÉḥūd]], peut-être son père.
 
-Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
+Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Le même nom
 
@@ -44,3 +44,5 @@ Deux autres personnes le portent.
 — · עֻזָּא
 
 Plusieurs personnes portent ce nom ; le numéro 5798 est le leur à toutes.
+
+Nature : personne

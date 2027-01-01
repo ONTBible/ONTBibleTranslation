@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Das Griechische schreibt hier einen hebräischen Namen. Man weiß nicht, was er bedeutet. Er ähnelt dem Verb *ʿālāh*, hinaufsteigen. Der [[ʿEli-kohen-à-Shiloh|kohén]], der den kleinen [[Shemuʾel|Shəmūʾél]] aufzog, hieß ebenso.
+(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Das Griechische schreibt hier einen hebräischen Namen. Man weiß nicht, was er bedeutet. Er ähnelt dem Verb *ʿālāh*, hinaufsteigen. Der [[ʿEli-kohen-à-Shiloh|kohén]], der den kleinen [[Shemuʾel|ShəmūʾÉl]] aufzog, hieß ebenso.
 
 ## Der Großvater, nach Lukas
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 G2242 · Ἠλί
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

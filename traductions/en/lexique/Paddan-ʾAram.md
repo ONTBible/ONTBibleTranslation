@@ -16,17 +16,17 @@
 
 ## The land of the family
 
-This is the region of [[Ḥaran|Ḥāřān]], far to the north of [[Kenaʿan|Kənaʿan]], beyond the great river, the Euphrates. The family of [[ʾAvraham|ʾAvřāhām]] stayed there when he left. [[Rivqah|Řivqāh]] comes from there. [[Betuʾel|Bəthūʾél]] her father and [[Lavan|Lāvān]] her brother live there (*Genesis* 25:20).
+This is the region of [[Ḥaran|Ḥāřān]], far to the north of [[Kenaʿan|Kənaʿan]], beyond the great river, the Euphrates. The family of [[ʾAvraham|ʾAvřāhām]] stayed there when he left. [[Rivqah|Řivqāh]] comes from there. [[Betuʾel|BəthūʾÉl]] her father and [[Lavan|Lāvān]] her brother live there (*Genesis* 25:20).
 
 ## Leaving alone, coming back many
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] took by trickery what his father [[Yitsḥaq|Yitsḥāq]] was keeping for [[ʿEsaw|ʿÉsāw]]. His brother wants to kill him. So [[Yitsḥaq|Yitsḥāq]] sends him to Paddan ʾĂřām: “*Get up, go to Paddan ʾĂřām, to the house of [[Betuʾel|Bəthūʾél]], your mother's father, and take for yourself there an* **ʾishshāh**” (*Genesis* 28:2).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] took by trickery what his father [[Yitsḥaq|Yitsḥāq]] was keeping for [[ʿEsaw|ʿÉsāw]]. His brother wants to kill him. So [[Yitsḥaq|Yitsḥāq]] sends him to Paddan ʾĂřām: “*Get up, go to Paddan ʾĂřām, to the house of [[Betuʾel|BəthūʾÉl]], your mother's father, and take for yourself there an* **ʾishshāh**” (*Genesis* 28:2).
 
-He stays there twenty years, in the service of [[Lavan|Lāvān]]. He leaves with [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]], their servants [[Bilhah|Bilhāh]] and [[Zilpah|Zilpāh]], children and great flocks (*Genesis* 31:18). ==Almost all the tribes of [[Yisraʾel|Yisřāʾél]] have an ancestor born there==, on foreign soil. Only one of the twelve is born on the way, in the land of [[Kenaʿan|Kənaʿan]]: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Yet the text counts him with the others, “*born in Paddan ʾĂřām*” (*Genesis* 35:26).
+He stays there twenty years, in the service of [[Lavan|Lāvān]]. He leaves with [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]], their servants [[Bilhah|Bilhāh]] and [[Zilpah|Zilpāh]], children and great flocks (*Genesis* 31:18). ==Almost all the tribes of [[Yisraʾel|YisřāʾÉl]] have an ancestor born there==, on foreign soil. Only one of the twelve is born on the way, in the land of [[Kenaʿan|Kənaʿan]]: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Yet the text counts him with the others, “*born in Paddan ʾĂřām*” (*Genesis* 35:26).
 
 ## See also
 
-Those who live there: [[Betuʾel|Bəthūʾél]], [[Lavan|Lāvān]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]]. The city: [[Ḥaran|Ḥāřān]]. The land: [[ʾAram|ʾĂřām]].
+Those who live there: [[Betuʾel|BəthūʾÉl]], [[Lavan|Lāvān]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]]. The city: [[Ḥaran|Ḥāřān]]. The land: [[ʾAram|ʾĂřām]].
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Those who live there: [[Betuʾel|Bəthūʾél]], [[Lavan|Lāvān]], [[Rivqah|Ři
 ## Source
 
 6307 · פַּדַּן אֲרָם
+
+Nature : lieu

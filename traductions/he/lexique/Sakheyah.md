@@ -31,3 +31,5 @@
 ## Source
 
 7634 · שָׂכְיָה
+
+Nature : personne

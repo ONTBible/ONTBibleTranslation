@@ -1,4 +1,4 @@
-# ʿĂnāthōth, jefe del pueblo bajo Nəḥèmyāh
+# ʿĂnāthōth, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). No se sabe qué significa este nombre. Es también el de una ciudad cercana a [[Yerushalayim|Yəřūshālayim]], al septentrión: la de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 1:1).
+(*ʿĂnāthōth* / עֲנָתוֹת). No se sabe qué significa este nombre. Es también el de una ciudad cercana a [[Yerushalayim|Yəřūshālayim]], al septentrión: la de [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 1:1).
 
 ## ¿Un hombre o una ciudad?
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · עֲנָתוֹת
 
 Varias personas llevan este nombre; el número 6068 es el de todas ellas.
+
+Nature : personne

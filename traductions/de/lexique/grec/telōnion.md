@@ -10,7 +10,7 @@
 
 Ein Mann sitzt an seiner Zollstelle. Diese Stelle ist der (*telōnion* / τελώνιον): der Ort, an dem man dem Steuereintreiber, dem *telōnēs*, die Abgabe zahlt, *telos*. Manchmal nennen die Griechen auch die Abgabe selbst so.
 
-Das Wort steht dreimal, und jedes Mal ist es dieselbe Begegnung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht vorbei und „*sah* [[Lewi-fils-de-Ḥalfay|Léwī]], *den Sohn von* [[Ḥalfay|Ḥalfay]], *am* telōnion *sitzen, und er sagt zu ihm: Folge mir. Und er stand auf und folgte ihm*“ (*Markus* 2:14). Auch *Lukas* nennt ihn [[Lewi-fils-de-Ḥalfay|Léwī]] (*Lukas* 5:27). In *Matthäus* 9:9 heißt der Mann, der dort sitzt, [[Mattityahu|Mattithyāhū]].
+Das Wort steht dreimal, und jedes Mal ist es dieselbe Begegnung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht vorbei und „*sah* [[Lewi-fils-de-Ḥalfay|Léwī]], *den Sohn von* [[Ḥalfay|Ḥalfay]], *am* telōnion *sitzen, und er sagt zu ihm: Folge mir. Und er stand auf und folgte ihm*“ (*Markus* 2:14). Auch *Lukas* nennt ihn [[Lewi-fils-de-Ḥalfay|Léwī]] (*Lukas* 5:27). In *Matthäus* 9:9 heißt der Mann, der dort sitzt, [[Mattityahu|MattithYāhū]].
 
 ## Woher wir das wissen
 

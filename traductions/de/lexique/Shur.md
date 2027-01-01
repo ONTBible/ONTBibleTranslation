@@ -20,7 +20,7 @@ Eine solche Reihe hat es gegeben. In einer alten ägyptischen Erzählung flieht 
 
 Er stellt ihr zwei Fragen: „*Woher kommst du, und wohin gehst du?*“ Sie antwortet nur auf die erste: „*Ich fliehe vor [[Sarai|Sāřay]], meiner Herrin*“ (16:8). ==Sie weiß, was sie verlässt. Sie sagt nicht, wohin sie geht.==
 
-Später wird [[ʾAvřāhām]] „*zwischen [[Qādésh]] und Shūř*“ lagern (20:1), und die Söhne von [[Yishmāʿéʾl]] werden sich bis dorthin ausbreiten (25:18). Wenn das Volk aus [[Mitsřayim]] auszieht, wird es zuerst in diese Wüste kommen: ==drei Tagesmärsche, ohne Wasser zu finden== (*Exodus* 15:22).
+Später wird [[ʾAvřāhām]] „*zwischen [[Qādésh]] und Shūř*“ lagern (20:1), und die Söhne von [[YishmāʿÉʾl]] werden sich bis dorthin ausbreiten (25:18). Wenn das Volk aus [[Mitsřayim]] auszieht, wird es zuerst in diese Wüste kommen: ==drei Tagesmärsche, ohne Wasser zu finden== (*Exodus* 15:22).
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Der Brunnen an diesem Weg: [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]].
 ## Source
 
 7793 · שׁוּר
+
+Nature : lieu

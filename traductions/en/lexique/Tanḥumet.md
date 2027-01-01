@@ -15,13 +15,13 @@
 
 ## From Nətofāh, or perhaps not
 
-Tanḥumèth is the parent of [[Serayah-fils-de-Tanḥumet|Səřāyāh]], one of the commanders who present themselves at [[Mitspah|Mitspāh]] before the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
+Tanḥumèth is the parent of [[Serayah-fils-de-Tanḥumet|SəřāYāh]], one of the commanders who present themselves at [[Mitspah|Mitspāh]] before the governor [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]].
 
-Two books give the list of these commanders, and they do not say quite the same thing. In *2 Kings* 25:23, we read “[[Serayah-fils-de-Tanḥumet|Səřāyāh]] *son of Tanḥumèth, the [[Netofah|Nətofāthī]]*”: the man of the town of [[Netofah|Nətofāh]]. In *Jeremiah* 40:8, other words slip in between the two, “*and the sons of [[ʿOfay|ʿŌfay]]*”. Then it is [[ʿOfay|ʿŌfay]] who comes from [[Netofah|Nətofāh]]. So we do not know where the family of Tanḥumèth came from.
+Two books give the list of these commanders, and they do not say quite the same thing. In *2 Kings* 25:23, we read “[[Serayah-fils-de-Tanḥumet|SəřāYāh]] *son of Tanḥumèth, the [[Netofah|Nətofāthī]]*”: the man of the town of [[Netofah|Nətofāh]]. In *Jeremiah* 40:8, other words slip in between the two, “*and the sons of [[ʿOfay|ʿŌfay]]*”. Then it is [[ʿOfay|ʿŌfay]] who comes from [[Netofah|Nətofāh]]. So we do not know where the family of Tanḥumèth came from.
 
 ## See also
 
-Son: [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
+Son: [[Serayah-fils-de-Tanḥumet|SəřāYāh]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Son: [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

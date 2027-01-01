@@ -40,3 +40,5 @@
 ## Source
 
 43 · אֶבְיָסָף
+
+Nature : personne

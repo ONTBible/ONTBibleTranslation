@@ -23,3 +23,5 @@ Kəlāl（ケ˘ラ゚ーㇽ゚）は、[[Paḥat-Moʾav-ancêtre-d-une-famille-d
 ## Source
 
 3636 · כְּלָל
+
+Nature : personne

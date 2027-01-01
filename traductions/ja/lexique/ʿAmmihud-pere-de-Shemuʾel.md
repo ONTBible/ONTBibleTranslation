@@ -1,4 +1,4 @@
-# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Shəmūʾél（シェ˘ムーエーㇽ゚）の父
+# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ShəmūʾÉl（シェ˘ムーエーㇽ゚）の父
 
 ## 発音
 
@@ -16,13 +16,13 @@
 
 ## 選ばれた人の父
 
-[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は、これから[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）に入ります。地を分けるための人が、部族ごとに一人ずつ必要です。その一覧を、**YHWH**がみずから[[Mosheh|Moshèh]]（モシェ）に示します。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）からは「*ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*（シェ˘ムーエーㇽ゚）」です（*民数記* 34:20）。
+[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）は、これから[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）に入ります。地を分けるための人が、部族ごとに一人ずつ必要です。その一覧を、**YHWH**がみずから[[Mosheh|Moshèh]]（モシェ）に示します。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）からは「*ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]*（シェ˘ムーエーㇽ゚）」です（*民数記* 34:20）。
 
 ʿAmmīhūd（ʿアㇺミーフーㇳ゙）は、この節でしか知られていません。八節先では、別の[[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）が、[[Naftali|Naftālī]]（ナㇷターリ゚ー）のために選ばれた長の父です。名のほかに、二人を結びつけるものはありません。
 
 ## あわせて読む
 
-息子：[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
+息子：[[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -30,7 +30,7 @@
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Laʿdān（ラ゚ʿァダーン）の息子]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ʿOmřī（ʿオㇺリー）の息子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Pədahʾél（ペ˘ダㇵエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、PədahʾÉl（ペ˘ダㇵエーㇽ゚）の父]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Talmay（タㇽ゚マィ）の父]]
 
 ## どうして分かるのか
@@ -44,3 +44,5 @@
 — · עַמִּיהוּד
 
 この名を持つ人は何人もいます。5989番は、その全員に共通の番号です。
+
+Nature : personne

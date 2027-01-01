@@ -35,7 +35,7 @@ Nach der Flut spricht **YHWH** in seinem **lév**, und er spricht von ihr: „*I
 
 Es gibt ein zweites Wort: **ʾèřèts**, das Land, die Erde unter dem Himmel. Im Deutschen könntest du „Acker“ und „Land“ sagen und hättest den Unterschied ungefähr getroffen. Aber ==die beiden hebräischen Wörter berühren sich oft==.
 
-Im Buch *Numeri* kündigt [[Mosheh|Moshèh]] an, dass die **ʾădāmāh** ihren Mund öffnen wird (16:30). Zwei Verse weiter öffnet ihn die **ʾèřèts** (16:32). „*Alle Familien* der **ʾădāmāh**“ (Genesis 12:3) heißen später „*alle* **gōyim** der **ʾèřèts**“ (18:18). Und [[Yeḥezqeʾl|Yəḥèzqéʾl]] sagt siebzehnmal *ʾadmath [[Yisraʾel|Yisřāʾél]]* und meint das ganze Land.
+Im Buch *Numeri* kündigt [[Mosheh|Moshèh]] an, dass die **ʾădāmāh** ihren Mund öffnen wird (16:30). Zwei Verse weiter öffnet ihn die **ʾèřèts** (16:32). „*Alle Familien* der **ʾădāmāh**“ (Genesis 12:3) heißen später „*alle* **gōyim** der **ʾèřèts**“ (18:18). Und [[Yeḥezqeʾl|YəḥèzqÉʾl]] sagt siebzehnmal *ʾadmath [[Yisraʾel|YisřāʾÉl]]* und meint das ganze Land.
 
 Die griechischen Übersetzer schrieben für beide fast immer dasselbe Wort: *gē*, die Erde. Deutsche Bibeln wechseln; wo die **ʾădāmāh** *ʾāřūř* wird, steht „Acker“ oder „Erdboden“ (Genesis 3:17). Die ONT behält die beiden hebräischen Wörter. So siehst du, welches der Text gewählt hat.
 

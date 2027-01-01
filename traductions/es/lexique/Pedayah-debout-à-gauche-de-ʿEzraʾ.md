@@ -1,4 +1,4 @@
-# Pədāyāh, de pie a la izquierda de ʿÈzřāʾ
+# PədāYāh, de pie a la izquierda de ʿÈzřāʾ
 
 ## Pronunciación
 
@@ -9,23 +9,23 @@
 
 ## El **Shém**
 
-(*Pədāyāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien. Yāh, al final, es una forma corta de **YHWH**.
+(*PədāYāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien. Yāh, al final, es una forma corta de **YHWH**.
 
 ## El primero a la izquierda
 
-Pədāyāh abre la fila de los siete hombres colocados a la izquierda de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], para la gran lectura de la *tōřāh* (*Nehemías* 8:4).
+PədāYāh abre la fila de los siete hombres colocados a la izquierda de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], para la gran lectura de la *tōřāh* (*Nehemías* 8:4).
 
-Otros dos Pədāyāh viven en ese momento. [[Pedayah-fils-de-Parʿosh|Uno]], hijo de [[Parʿosh-pere-de-Pedayah|Pařʿosh]], reparó un trozo de la muralla (*Nehemías* 3:25). [[Pedayah-Lewi-gardien-des-reserves|El otro]], un hombre de [[Lewi|Léwī]], será encargado de los almacenes del templo con un **kohén** y un escriba (*Nehemías* 13:13). El del estrado es quizá uno de los dos.
+Otros dos PədāYāh viven en ese momento. [[Pedayah-fils-de-Parʿosh|Uno]], hijo de [[Parʿosh-pere-de-Pedayah|Pařʿosh]], reparó un trozo de la muralla (*Nehemías* 3:25). [[Pedayah-Lewi-gardien-des-reserves|El otro]], un hombre de [[Lewi|Léwī]], será encargado de los almacenes del templo con un **kohén** y un escriba (*Nehemías* 13:13). El del estrado es quizá uno de los dos.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī guardián de los almacenes]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, hijo de Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, hijo de Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, padre de Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, padre de Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī guardián de los almacenes]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, hijo de Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, hijo de QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, padre de Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, padre de Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras cinco personas lo llevan.
 — · פְּדָיָה
 
 Varias personas llevan este nombre; el número 6305 es el de todas ellas.
+
+Nature : personne

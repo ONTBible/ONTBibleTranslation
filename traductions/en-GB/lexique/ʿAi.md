@@ -50,3 +50,5 @@ Where the corpus takes it up again: the campaign of [[Yehoshuaʿ-fils-de-Nun|Yə
 ## Source
 
 5857 · עַי
+
+Nature : lieu

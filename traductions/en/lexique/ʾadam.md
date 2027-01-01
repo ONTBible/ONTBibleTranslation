@@ -43,7 +43,7 @@ He will eat from it with pain. Then he will go back to it, “*for it is from it
 
 ## Son of ʾādām
 
-To say “a human”, Hebrew also says *bèn ʾādām*, “son of **ʾādām**”. **YHWH** calls [[Yeḥezqeʾl|Yəḥèzqéʾl]] by this, ninety-three times.
+To say “a human”, Hebrew also says *bèn ʾādām*, “son of **ʾādām**”. **YHWH** calls [[Yeḥezqeʾl|YəḥèzqÉʾl]] by this, ninety-three times.
 
 Many English Bibles write “son of man”, and it sounds like a great title. In this book, hear something much plainer: *you, the human one*. One modern version simply puts “O mortal”.
 

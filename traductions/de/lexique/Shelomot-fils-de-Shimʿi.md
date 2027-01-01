@@ -20,7 +20,7 @@ Shəlomōth eröffnet die Liste der drei Söhne von [[Shimʿi-ancêtre-d-ʾAsaf|
 
 Das Haus: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], der Vater, vielleicht der Vorfahr von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Die Brüder: [[Ḥaziʾel|Ḥăzīʾél]] und [[Haran-fils-de-Shimʿi|Hāřān]].
+Die Brüder: [[Ḥaziʾel|ḤăzīʾÉl]] und [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## Derselbe Name
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · שְׁלֹמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 8013 gehört ihnen allen.
+
+Nature : personne

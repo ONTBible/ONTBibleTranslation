@@ -14,7 +14,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] will nach [[Galil|Gālīl]] aufbrechen. Er findet Filippos und sagt nur zu ihm: „*Folge mir*“ (*Johannes* 1:43). Filippos ist aus [[Beit-Tsaida|Bēthsaida]], der Stadt von [[Andreas]] und [[Kefaʾ|Kéfāʾ]].
 
-Sofort sucht er [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] auf: Den, von dem [[Mosheh|Moshèh]] und die **nəvīʾīm** geschrieben haben, sagt er, den haben wir gefunden, es ist [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], der Sohn von [[Yosef-epoux-de-Miryam|Yōséf]], aus [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] fragt, ob aus [[Natsrat|Nātsəřath]] etwas Gutes kommen kann. Filippos streitet nicht: „*Komm und sieh*“ (*Johannes* 1:46).
+Sofort sucht er [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] auf: Den, von dem [[Mosheh|Moshèh]] und die **nəvīʾīm** geschrieben haben, sagt er, den haben wir gefunden, es ist [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], der Sohn von [[Yosef-epoux-de-Miryam|Yōséf]], aus [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] fragt, ob aus [[Natsrat|Nātsəřath]] etwas Gutes kommen kann. Filippos streitet nicht: „*Komm und sieh*“ (*Johannes* 1:46).
 
 ## Der Preis des Brotes
 
@@ -57,3 +57,5 @@ Drei weitere Personen tragen ihn.
 G5376 · Φίλιππος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Φίλιππος.
+
+Nature : personne

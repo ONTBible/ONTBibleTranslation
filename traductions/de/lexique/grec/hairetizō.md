@@ -11,7 +11,7 @@
 
 Jemanden wählen und ihn als den Seinen annehmen: (*hairetizō* / αἱρετίζω) ist eng verwandt mit *haireomai*, „wählen“.
 
-*Matthäus* 12:18 ist hier die einzige Stelle. Die Erzählung zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Hier ist mein Knecht, den ich* hēretisa, *mein Geliebter, an dem meine* **nèfèsh** *Gefallen gefunden hat*“. Das Hebräische von *Jesaja* 42:1 sagt erst „*ich halte ihn*“, dann „*mein Erwählter*“.
+*Matthäus* 12:18 ist hier die einzige Stelle. Die Erzählung zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Hier ist mein Knecht, den ich* hēretisa, *mein Geliebter, an dem meine* **nèfèsh** *Gefallen gefunden hat*“. Das Hebräische von *Jesaja* 42:1 sagt erst „*ich halte ihn*“, dann „*mein Erwählter*“.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Verb am häufigsten (*bāḥař* / בָּחַר | *hairetizō* / αἱρετίζω) wieder, „wählen“: an 11 von 17 verglichenen Stellen. Der „Erwählte“ bei *Jesaja* gehört zu dieser Familie.
 

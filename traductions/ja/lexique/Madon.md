@@ -31,3 +31,5 @@ Mādōn（マードーン）は[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）の�
 ## Source
 
 4068 · מָדוֹן
+
+Nature : lieu

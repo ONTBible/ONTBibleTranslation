@@ -28,7 +28,7 @@ Als die Familie nach [[Mitsrayim|Mitsřayim]] aufbricht, zählt man sechzehn Men
 
 ## Siehe auch
 
-Der **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+Der **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Die Kinder: [[Gad-fils-de-Yaʿaqov|Gād]] und [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
@@ -41,3 +41,5 @@ Die Kinder: [[Gad-fils-de-Yaʿaqov|Gād]] und [[ʾAsher-fils-de-Yisraʾel|ʾĀsh
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

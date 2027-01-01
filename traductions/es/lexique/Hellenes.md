@@ -49,3 +49,5 @@ Un nombre casi igual, y otra gente: [[Hellenistai|Hellēnistai]]. Los que se pon
 G1672 · Ἕλλην
 
 G1674 · Ἑλληνίς
+
+Nature : peuple

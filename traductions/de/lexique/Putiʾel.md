@@ -1,4 +1,4 @@
-# Pūtīʾél
+# PūtīʾÉl
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Pūtīʾél* / פּוּטִיאֵל). Man weiß nicht, was der Anfang dieses Namens bedeutet. Das Ende ist **ʾÉl**.
+(*PūtīʾÉl* / פּוּטִיאֵל). Man weiß nicht, was der Anfang dieses Namens bedeutet. Das Ende ist **ʾÉl**.
 
 ## Der Vater einer Braut ohne Namen
 
-[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], Sohn von [[ʾAharon|ʾAhăřon]], nimmt als **ʾishshāh** „*eine der Töchter von Pūtīʾél*“ (*Exodus* 6:25). Der Vers sagt nicht, wie sie heißt. Er sagt auch nicht, aus welchem Stamm oder aus welchem Land ihr Vater kommt, obwohl dieser ganze Abschnitt die Leute nach Stämmen ordnet.
+[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], Sohn von [[ʾAharon|ʾAhăřon]], nimmt als **ʾishshāh** „*eine der Töchter von PūtīʾÉl*“ (*Exodus* 6:25). Der Vers sagt nicht, wie sie heißt. Er sagt auch nicht, aus welchem Stamm oder aus welchem Land ihr Vater kommt, obwohl dieser ganze Abschnitt die Leute nach Stämmen ordnet.
 
-Sie bringt [[Pinḥas|Pīnəḥās]] zur Welt, der seinerseits **kohén** werden wird. Pūtīʾél ist also sein Großvater.
+Sie bringt [[Pinḥas|Pīnəḥās]] zur Welt, der seinerseits **kohén** werden wird. PūtīʾÉl ist also sein Großvater.
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Sie bringt [[Pinḥas|Pīnəḥās]] zur Welt, der seinerseits **kohén** werden
 ## Source
 
 6317 · פּוּטִיאֵל
+
+Nature : personne

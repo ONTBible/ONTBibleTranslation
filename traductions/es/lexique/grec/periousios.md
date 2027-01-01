@@ -12,7 +12,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se entregó, dice la carta a [[Titos]], para «*purificar para sí un pueblo* periousios, *ardiente por las obras hermosas*» (*Tito* 2:14).
 
-En griego corriente, (*periousios* / περιούσιος) se dice de quien tiene más de lo que necesita. La expresión «pueblo *periousios*» se lee en la Septuaginta, la traducción griega de la Biblia hebrea. Tres usos comparados, y las tres veces (*səgullāh* / סְגֻלָּה | *periousios* / περιούσιος), «la posesión». **YHWH** escogió a [[Yisraʾel|Yisřāʾél]] «*para que sea para él un pueblo de* səgullāh, *entre todos los pueblos*» (*Deuteronomio* 7:6).
+En griego corriente, (*periousios* / περιούσιος) se dice de quien tiene más de lo que necesita. La expresión «pueblo *periousios*» se lee en la Septuaginta, la traducción griega de la Biblia hebrea. Tres usos comparados, y las tres veces (*səgullāh* / סְגֻלָּה | *periousios* / περιούσιος), «la posesión». **YHWH** escogió a [[Yisraʾel|YisřāʾÉl]] «*para que sea para él un pueblo de* səgullāh, *entre todos los pueblos*» (*Deuteronomio* 7:6).
 
 ## Cómo lo sabemos
 

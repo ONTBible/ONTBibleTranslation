@@ -1,4 +1,4 @@
-# Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者
+# MaʿăséYāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者
 
 ## 発音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
 
 ## ただ一日のため？
 
-Maʿăséyāhū（マʿア˘セーヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が**YHWH**の箱を運ばせるとき、楽のために選ばれた[[Lewi|Léwī]]（レ゚ーウィー）の者です（*歴代誌上* 15:18）。ほかの七人とともに、[[Benayahu-musicien-devant-le-coffre|Bənāyāhū]]（ベ˘ナーヤーフー）と並んで琴をひきます（*歴代誌上* 15:20）。やがて箱が着き、[[Dawid|Dāwid]]（ダーウィㇳ゙）は、これからその前で奏でる人々の名を挙げます。ほかの琴のひき手は、ほとんどみなそこにいます。Maʿăséyāhū（マʿア˘セーヤーフー）と[[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]]（ʿウンニー）はいません（*歴代誌上* 16:5）。その理由は書かれていません。
+MaʿăséYāhū（マʿア˘セーヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が**YHWH**の箱を運ばせるとき、楽のために選ばれた[[Lewi|Léwī]]（レ゚ーウィー）の者です（*歴代誌上* 15:18）。ほかの七人とともに、[[Benayahu-musicien-devant-le-coffre|BənāYāhū]]（ベ˘ナーヤーフー）と並んで琴をひきます（*歴代誌上* 15:20）。やがて箱が着き、[[Dawid|Dāwid]]（ダーウィㇳ゙）は、これからその前で奏でる人々の名を挙げます。ほかの琴のひき手は、ほとんどみなそこにいます。MaʿăséYāhū（マʿア˘セーヤーフー）と[[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]]（ʿウンニー）はいません（*歴代誌上* 16:5）。その理由は書かれていません。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū（マʿア˘セーヤーフー）、ʿĂdāYāhū（ʿア˘ダーヤーフー）の息子]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū（マʿア˘セーヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@ Maʿăséyāhū（マʿア˘セーヤーフー）は、[[Dawid|Dāwid]]（ダー
 — · מַעֲשֵׂיָהוּ
 
 この名を持つ人は何人もいます。4641番は、その全員に共通の番号です。
+
+Nature : personne

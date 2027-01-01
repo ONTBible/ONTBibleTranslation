@@ -15,7 +15,7 @@
 
 Seventeen [[Lewi|Ləwiyyim]] make a written pledge with the people of [[Yerushalayim|Yəřūshālayim]]. Bənīnū is the seventeenth (*Nehemiah* 10:14 (10:13)). Right after him begins the list of the leaders of the people.
 
-In his verse, the three names are short and follow one another without explanation: [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. No one else bears his in the Bible.
+In his verse, the three names are short and follow one another without explanation: [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. No one else bears his in the Bible.
 
 ## How we know this
 
@@ -25,3 +25,5 @@ In his verse, the three names are short and follow one another without explanati
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

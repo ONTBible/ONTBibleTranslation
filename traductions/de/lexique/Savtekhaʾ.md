@@ -36,3 +36,5 @@ Das Haus: [[Koush|Kūsh]], der Vater; [[Ḥam|Ḥām]], der Großvater; die Brü
 5455 · סַבְתְּכָא
 
 Man liest diesen Namen in *Genesis* 10:7.
+
+Nature : personne

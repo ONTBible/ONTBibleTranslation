@@ -17,7 +17,7 @@ Diesen Namen trug schon sein Großvater, [[Naḥor-fils-de-Serug|Nāḥōř]], S
 
 [[Tèřaḥ]] verlässt [[ʾŪř Kasdīm]]. Der Text nennt die, die er mitnimmt: [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genesis* 11:31). ==Nāḥōř kommt in dem Satz nicht vor.==
 
-Er verschwindet deshalb nicht. Er hat seine Nichte [[Milkāh]] zur **ʾishshāh** genommen, und eines Tages kommt die Nachricht zu seinem Bruder: Sie hat ihm acht Söhne geschenkt (*Genesis* 22:20-23). Einer von ihnen, [[Betuʾel|Bəthūʾél]], ist der Vater von [[Rivqah|Řivqāh]].
+Er verschwindet deshalb nicht. Er hat seine Nichte [[Milkāh]] zur **ʾishshāh** genommen, und eines Tages kommt die Nachricht zu seinem Bruder: Sie hat ihm acht Söhne geschenkt (*Genesis* 22:20-23). Einer von ihnen, [[Betuʾel|BəthūʾÉl]], ist der Vater von [[Rivqah|Řivqāh]].
 
 Da kommt man auf ihn zurück. Der Knecht von [[ʾAvřāhām]] belädt zehn Kamele und zieht zur „*Stadt von Nāḥōř*“, um eine **ʾishshāh** für [[Yitsḥaq|Yitsḥāq]] zu suchen (*Genesis* 24:10). Später fragt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] Hirten: „*Kennt ihr [[Lavan|Lāvān]], den Sohn von Nāḥōř?*“ (*Genesis* 29:5).
 
@@ -53,3 +53,5 @@ Eine weitere Person trägt ihn.
 — · נָחוֹר
 
 Die Wörterbücher geben diesem Namen eine einzige Nummer, 5152, und zwei Männer tragen ihn in der *Genesis*. Keine der beiden Seiten führt sie, weil sie den einen ebenso bezeichnet wie den anderen.
+
+Nature : personne

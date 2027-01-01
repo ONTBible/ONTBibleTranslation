@@ -35,3 +35,5 @@ Die große Stadt des Landes: [[Kurene|Kurēnē]]. Ein Mann aus dieser Stadt: [[S
 ## Source
 
 G3033 · Λιβύη
+
+Nature : lieu

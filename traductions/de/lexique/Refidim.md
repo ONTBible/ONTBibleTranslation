@@ -14,7 +14,7 @@
 
 ## Kein Wasser
 
-[[Yisraʾel|Yisřāʾél]] ist aus [[Mitsrayim|Mitsřayim]] ausgezogen und wandert durch die Wüste. In Řəfīdīm schlägt man die Zelte auf, „*und kein Wasser, das das Volk trinken könnte*“ (*Exodus* 17:1).
+[[Yisraʾel|YisřāʾÉl]] ist aus [[Mitsrayim|Mitsřayim]] ausgezogen und wandert durch die Wüste. In Řəfīdīm schlägt man die Zelte auf, „*und kein Wasser, das das Volk trinken könnte*“ (*Exodus* 17:1).
 
 Der Durst wächst, und der Zorn mit ihm. „*Warum hast du uns aus [[Mitsrayim|Mitsřayim]] heraufgeführt? Um mich verdursten zu lassen, mich, meine Söhne und meine Herden?*“ (17:3). [[Mosheh|Moshèh]] schreit zu **YHWH**: Es fehlt nicht viel, und sie steinigen ihn.
 
@@ -22,7 +22,7 @@ Der Durst wächst, und der Zorn mit ihm. „*Warum hast du uns aus [[Mitsrayim|M
 
 ## Zu schwere Hände
 
-Dann greift [[ʿAmaleq|ʿĂmāléq]] an. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] führt den Kampf. [[Mosheh|Moshèh]] steigt auf den Hügel. Solange er die Hand erhoben hält, ist [[Yisraʾel|Yisřāʾél]] stärker. Lässt er sie sinken, ist es [[ʿAmaleq|ʿĂmāléq]].
+Dann greift [[ʿAmaleq|ʿĂmāléq]] an. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] führt den Kampf. [[Mosheh|Moshèh]] steigt auf den Hügel. Solange er die Hand erhoben hält, ist [[Yisraʾel|YisřāʾÉl]] stärker. Lässt er sie sinken, ist es [[ʿAmaleq|ʿĂmāléq]].
 
 Seine Hände werden schwer. Man schiebt ihm einen Stein hin, damit er sich setzen kann. [[ʾAharon|ʾAhăřon]] und [[Ḥur-de-Yehudah|Ḥūř]] stützen seine Hände, einer auf jeder Seite, und sie halten durch „*bis zum Sonnenuntergang*“ (17:12). ==Zwei Männer waren nötig, um die Arme eines dritten zu halten.==
 
@@ -47,3 +47,5 @@ Das Wasser: [[Mosheh|Moshèh]], [[Merivah|Məřīvāh]]. Der Kampf: [[Yehoshuaʿ
 ## Source
 
 7508 · רְפִידִים
+
+Nature : lieu

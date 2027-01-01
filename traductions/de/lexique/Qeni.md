@@ -22,11 +22,11 @@ Als **YHWH** [[ʾAvřām]] das Land verspricht, nennt er zehn Völker, die darin
 
 ## Treue Nachbarn
 
-Man findet sie immer ganz nah bei [[Yisraʾel|Yisřāʾél]] und fast nie mit ihm vermischt:
+Man findet sie immer ganz nah bei [[Yisraʾel|YisřāʾÉl]] und fast nie mit ihm vermischt:
 
 - die Familie des Schwiegervaters von [[Mosheh|Moshèh]] wird *Qénī* genannt (*Richter* 1:16);
 - [[Yaʿel|Yāʿél]], die **ʾishshāh** von [[Ḥever-le-Qeni|Ḥèvèř]] dem Qénī, nimmt in ihrem Zelt einen feindlichen Anführer auf der Flucht auf und tötet ihn mit einem Pflock (*Richter* 4:17-21);
-- [[Shaʾul-fils-de-Qish|Shāʾūl]] sagt ihnen, bevor er ihre Nachbarn angreift, sie sollen sich entfernen: „*Du hast mit **ḥèsèd** gehandelt an allen Söhnen von [[Yisraʾel|Yisřāʾél]], als sie aus [[Mitsřayim]] heraufzogen*“ (*1. Samuel* 15:6).
+- [[Shaʾul-fils-de-Qish|Shāʾūl]] sagt ihnen, bevor er ihre Nachbarn angreift, sie sollen sich entfernen: „*Du hast mit **ḥèsèd** gehandelt an allen Söhnen von [[Yisraʾel|YisřāʾÉl]], als sie aus [[Mitsřayim]] heraufzogen*“ (*1. Samuel* 15:6).
 
 Ein Volk der Liste, und doch ein Freund. ==Man erinnert sich an das, was sie auf dem Weg getan haben.==
 
@@ -46,3 +46,5 @@ Der verwandte Name: [[Qayin]], und [[Tūval-Qayin]], der Bronze und Eisen bearbe
 ## Source
 
 7017 · קֵינִי
+
+Nature : peuple

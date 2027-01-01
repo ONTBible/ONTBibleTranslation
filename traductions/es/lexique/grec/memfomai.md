@@ -10,7 +10,7 @@ Uno se queja de un regalo, le reprocha a otro lo que hizo: los griegos dicen (*m
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] presta la palabra a alguien que discute. Si **ʾĔlohīm** endurece a quien quiere, «*¿por qué entonces* memfetai *todavía? Porque ¿quién ha resistido a su designio?*» (*Romanos* 9:19).
 
-En la carta a los Hebreos, el reproche abre una cita de [[Yirmeyahu|Yiřməyāhū]]: «*Porque, a ellos* memfomenos, *dice: Mira, vienen días, dice* **YHWH**» (*Hebreos* 8:8). ¿A quién va el reproche? El texto que se sigue aquí hace de «ellos» el complemento directo: son hombres a quienes apunta el reproche. Otras ediciones tienen «les», complemento indirecto, y la frase puede entonces cortarse de otra manera: hace un reproche, y les dice. La primera **bəřīth** sería en este caso lo que él critica.
+En la carta a los Hebreos, el reproche abre una cita de [[Yirmeyahu|YiřməYāhū]]: «*Porque, a ellos* memfomenos, *dice: Mira, vienen días, dice* **YHWH**» (*Hebreos* 8:8). ¿A quién va el reproche? El texto que se sigue aquí hace de «ellos» el complemento directo: son hombres a quienes apunta el reproche. Otras ediciones tienen «les», complemento indirecto, y la frase puede entonces cortarse de otra manera: hace un reproche, y les dice. La primera **bəřīth** sería en este caso lo que él critica.
 
 ## Cómo lo sabemos
 

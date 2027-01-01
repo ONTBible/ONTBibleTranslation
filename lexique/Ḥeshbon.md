@@ -10,19 +10,19 @@
 
 ## Le **Shém**
 
-(*Ḥèshbōn* / חֶשְׁבּוֹן). Le même mot veut dire « le compte, le calcul ». On ne sait pas pourquoi la ville s'appelle ainsi. [[Yirmeyahu|Yiřməyāhū]] joue avec : « *à Ḥèshbōn, on a calculé contre elle un malheur* » (*Jérémie* 48:2). « Elle », c'est [[Moʾav|Mōʾāv]], dont la ville fait alors partie. En hébreu, la ville et le verbe sonnent presque pareil.
+(*Ḥèshbōn* / חֶשְׁבּוֹן). Le même mot veut dire « le compte, le calcul ». On ne sait pas pourquoi la ville s'appelle ainsi. [[Yirmeyahu|YiřməYāhū]] joue avec : « *à Ḥèshbōn, on a calculé contre elle un malheur* » (*Jérémie* 48:2). « Elle », c'est [[Moʾav|Mōʾāv]], dont la ville fait alors partie. En hébreu, la ville et le verbe sonnent presque pareil.
 
 ## La ville de Sīḥōn
 
 [[Siḥon|Sīḥōn]], roi des [[ʾEmori|ʾĔmořī]], y habite. Il l'a gagnée sur [[Moʾav|Mōʾāv]]. On en a fait une chanson : « *Un feu est sorti de Ḥèshbōn, une flamme de la cité de [[Siḥon|Sīḥōn]]* » (*Nombres* 21:28).
 
-[[Mosheh|Moshèh]] demande à traverser le pays. [[Siḥon|Sīḥōn]] refuse et vient se battre. Il perd, et [[Yisraʾel|Yisřāʾél]] s'installe dans sa ville (21:25). Le peuple n'a pas encore passé le [[Yarden|Yařdén]]. ==De l'autre côté, on a entendu, et on a peur== (*Josué* 2:10-11).
+[[Mosheh|Moshèh]] demande à traverser le pays. [[Siḥon|Sīḥōn]] refuse et vient se battre. Il perd, et [[Yisraʾel|YisřāʾÉl]] s'installe dans sa ville (21:25). Le peuple n'a pas encore passé le [[Yarden|Yařdén]]. ==De l'autre côté, on a entendu, et on a peur== (*Josué* 2:10-11).
 
 ## Une ville qui change de mains
 
-Les gens de [[Reʾuven|Řəʾūvén]] la rebâtissent (*Nombres* 32:37). Elle est ensuite donnée à des gens de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] rappelle au roi d'[[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|Yisřāʾél]] y vit depuis trois cents ans (*Juges* 11:26).
+Les gens de [[Reʾuven|Řəʾūvén]] la rebâtissent (*Nombres* 32:37). Elle est ensuite donnée à des gens de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] rappelle au [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|roi]] d'[[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|YisřāʾÉl]] y vit depuis trois cents ans (*Juges* 11:26).
 
-Puis elle redevient une ville de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|Yəshaʿyāhū]] l'entend crier (*Ésaïe* 15:4), et ses champs sont fanés (16:8).
+Puis elle redevient une ville de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāhū]] l'entend crier (*Ésaïe* 15:4), et ses champs sont fanés (16:8).
 
 ## Les bassins
 
@@ -42,3 +42,5 @@ C'est Tell Hesban, à une vingtaine de kilomètres au midi-occident d'Amman, en 
 ## Source
 
 2809 · חֶשְׁבּוֹן
+
+Nature : lieu

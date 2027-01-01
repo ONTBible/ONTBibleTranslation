@@ -31,7 +31,7 @@ Es gibt eine dritte Verwendung, und sie verwirrt zuerst.
 
 **Mōřèh** ist auch ==der Frühregen==: der, der im Herbst fällt, der eine Erde aufweicht, die zu Stein geworden ist, und der ==die Zeit des Pflügens eröffnet==. Ohne ihn kann man den Boden nicht einmal aufbrechen. Der ganze Rest des Jahres hängt davon ab.
 
-*Yōʾél* nennt ihn in einem Vers, der das Wort zweimal enthält (*Joel* 2:23). Beim zweiten Mal gibt es keinen Zweifel — das Hebräische schreibt *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): der Regen, der vom Anfang und der vom Ende, die beiden Grenzen des bäuerlichen Jahres.
+*YōʾÉl* nennt ihn in einem Vers, der das Wort zweimal enthält (*Joel* 2:23). Beim zweiten Mal gibt es keinen Zweifel — das Hebräische schreibt *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): der Regen, der vom Anfang und der vom Ende, die beiden Grenzen des bäuerlichen Jahres.
 
 Sieh jetzt, was der Regen tut. ==Er wird von oben nach unten geschleudert.== Das ist die Geste des Bogenschützen, zur Erde gewandt. Der gewöhnliche Name dieses Regens, *yōřèh* (*yōřèh* / יוֹרֶה), in *Deuteronomium* 11:14, ist vom selben Verb gebildet.
 
@@ -44,7 +44,7 @@ Die Verbindung ist jedenfalls alt. Der Talmud erklärt den Namen des Regens durc
 
 ### Und die erste Hälfte des Verses lässt sich nicht entscheiden
 
-Derselbe Satz von *Yōʾél* beginnt mit *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), und dort ==lässt das Hebräische beide Lesarten offen==:
+Derselbe Satz von *YōʾÉl* beginnt mit *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), und dort ==lässt das Hebräische beide Lesarten offen==:
 
 - ==er hat euch den Frühregen gegeben zur **tsədāqāh**== — der Regen als Handlung, die zurechtrückt, das, was den Lauf der Jahreszeiten wieder an seinen Platz bringt;
 - ==er hat euch den **mōřèh** der **tsədāqāh** gegeben== — den, der zeigt, wo die rechte Ordnung verläuft.
@@ -67,13 +67,13 @@ Nicht „das hier ist verboten“, sondern ==„hierhin musst du schauen, hier g
 
 Das Wort bezeichnet auch eine Person. Als fremde Siedler Samaria bevölkern, schickt man ihnen einen verschleppten **kohén**, und er ist bei ihnen ==*mōřèh*==: Er zeigt ihnen, wie man vor **YHWH** steht (*2. Könige* 17:28).
 
-Die schönste Stelle ist bei *Yəshaʿyāhū*. „*Deine Augen werden deinen **mōřèh** sehen, und deine Ohren werden ein Wort hinter dir hören: Das ist der Weg, geht ihn*“ (*Jesaja* 30:20-21). Der, der lehrt, steht zuerst vorn, dort, wo man ihn sieht. Dann tritt er nach hinten, und es bleibt nur seine Stimme, die sagt, ==wo es entlanggeht==. Das Lehren ist noch immer ein Weg, den man zeigt.
+Die schönste Stelle ist bei *YəshaʿYāhū*. „*Deine Augen werden deinen **mōřèh** sehen, und deine Ohren werden ein Wort hinter dir hören: Das ist der Weg, geht ihn*“ (*Jesaja* 30:20-21). Der, der lehrt, steht zuerst vorn, dort, wo man ihn sieht. Dann tritt er nach hinten, und es bleibt nur seine Stimme, die sagt, ==wo es entlanggeht==. Das Lehren ist noch immer ein Weg, den man zeigt.
 
 ## Was „Lehrer“ hat fallen lassen
 
 Das deutsche Wort meint jemanden, der ==ein Wissen besitzt== und es weitergibt. Man misst sein Können an dem, was er weiß, und man kann viel wissen, ohne etwas erlebt zu haben.
 
-Das Hebräische stellt den **mōřèh** neben die **daʿath**. „*Wen wird er lehren* (yōřèh) *die* déʿāh*?*“, fragt *Yəshaʿyāhū* (*Jesaja* 28:9), mit einem Wort derselben Familie. Und die Lippen des **kohén** „*bewahren die **daʿath***“, wenn man die *tōřāh* aus seinem Mund sucht (*Maleachi* 2:7). Dieses Kennen sagt man aber auch vom **ʾādām** und von [[Ḥawwah|Ḥawwāh]], seiner **ʾishshāh** (*Genesis* 4:1). Es ist Kennen, ==weil man nahe herangekommen ist==, nicht, weil man gelesen hat.
+Das Hebräische stellt den **mōřèh** neben die **daʿath**. „*Wen wird er lehren* (yōřèh) *die* déʿāh*?*“, fragt *YəshaʿYāhū* (*Jesaja* 28:9), mit einem Wort derselben Familie. Und die Lippen des **kohén** „*bewahren die **daʿath***“, wenn man die *tōřāh* aus seinem Mund sucht (*Maleachi* 2:7). Dieses Kennen sagt man aber auch vom **ʾādām** und von [[Ḥawwah|Ḥawwāh]], seiner **ʾishshāh** (*Genesis* 4:1). Es ist Kennen, ==weil man nahe herangekommen ist==, nicht, weil man gelesen hat.
 
 Anders gesagt:
 
@@ -116,7 +116,7 @@ Der Name kehrt zweimal wieder, und nie als bloßer Punkt auf einer Karte.
 
 ## Sein Platz unter den fünf
 
-Als [[Shemuʾel|Shəmūʾél]] die Führung des Volkes an einen König abgibt, verspricht er ihm noch etwas: „*ich werde euch den Weg lehren, der **tōv** und gerade ist*“ (*1. Samuel* 12:23). Es ist das Verb des **mōřèh**, im Mund eines **nāvīʾ**.
+Als [[Shemuʾel|ShəmūʾÉl]] die Führung des Volkes an einen König abgibt, verspricht er ihm noch etwas: „*ich werde euch den Weg lehren, der **tōv** und gerade ist*“ (*1. Samuel* 12:23). Es ist das Verb des **mōřèh**, im Mund eines **nāvīʾ**.
 
 Die ONT zählt das Lehren deshalb zu den fünf Aufgaben, die sie beim **nāvīʾ** sieht, und diese ist ==die, die nach ihm bleibt==. Der **məvasséř** trägt hinaus, der **ḥozèh** dringt in das Verhüllte ein, der **řoʿèh** führt. Der **mōřèh** ==baut, was dauern wird==: Menschen, die empfangen können und deshalb selbst weitergeben.
 

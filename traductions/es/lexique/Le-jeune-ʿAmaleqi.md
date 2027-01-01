@@ -4,7 +4,7 @@
 
 El tercer día después de su regreso a [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] ve llegar a un hombre. Tiene la ropa desgarrada y tierra sobre la cabeza: las señales del duelo. Se arroja al suelo ante él. El texto lo llama «*el joven que contaba*» y no da su nombre.
 
-Ha escapado del campamento de [[Yisraʾel|Yisřāʾél]]. El ejército ha huido, muchos han muerto, «*y también [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]], su hijo*» (*2 Samuel* 1:4).
+Ha escapado del campamento de [[Yisraʾel|YisřāʾÉl]]. El ejército ha huido, muchos han muerto, «*y también [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]], su hijo*» (*2 Samuel* 1:4).
 
 ## Lo que dice haber hecho
 
@@ -33,3 +33,5 @@ Un capítulo antes, se leyó otra cosa. [[Shaʾul-fils-de-Qish|Shāʾūl]], heri
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

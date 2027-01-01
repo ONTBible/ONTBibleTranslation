@@ -33,3 +33,5 @@ House: [[Mitsrayim|Mitsřayim]], the father; [[Ḥam|Ḥām]], the grandfather; 
 ## Source
 
 5320 · נַפְתֻּחִים
+
+Nature : peuple

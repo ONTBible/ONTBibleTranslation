@@ -26,7 +26,7 @@ This is how [[Mosheh|Moshèh]], at forty, sets out: it “*went up on his* **lé
 
 ### Going up and coming down
 
-In a dream, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had seen **malʾākhīm** going up and coming down (*Genesis* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up these two verbs, in the same order, in front of [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*John* 1:51).
+In a dream, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had seen **malʾākhīm** going up and coming down (*Genesis* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up these two verbs, in the same order, in front of [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*John* 1:51).
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] keeps them tied together to the end: no one has gone up to the **shāmayim**, except the one who came down from it (*John* 3:13). And on the morning when [[Miryam-de-Migdal|Miřyām of Migdāl]] finds [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] again, he tells her: “*I am* going up *to my father and your father*” (*John* 20:17).
 

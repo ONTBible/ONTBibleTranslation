@@ -30,3 +30,5 @@ Shīzāʾ（席¯扎¯′）属于 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）
 ## Source
 
 7877 · שִׁיזָא
+
+Nature : personne

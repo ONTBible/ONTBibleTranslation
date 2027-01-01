@@ -1,4 +1,4 @@
-# Nəʿařyāh, Sohn von Yishʿī
+# NəʿařYāh, Sohn von Yishʿī
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*Nəʿařyāh* / נְעַרְיָה). Der Name bedeutet „Knecht von Yāh“. Er verbindet *naʿař*, junger Mann oder Knecht, und *Yāh*, eine Kurzform von **YHWH**.
+(*NəʿařYāh* / נְעַרְיָה). Der Name bedeutet „Knecht von Yāh“. Er verbindet *naʿař*, junger Mann oder Knecht, und *Yāh*, eine Kurzform von **YHWH**.
 
 ## Zum Bergland von Séʿīř
 
-Nəʿařyāh und seine drei Brüder führen fünfhundert Männer aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] an. Sie ziehen gegen [[Seʿir|Séʿīř]], ein Gebirge östlich ihrer Wüste, im Land [[ʾEdom|ʾĔdōm]] (*1. Chronik* 4:42).
+NəʿařYāh und seine drei Brüder führen fünfhundert Männer aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] an. Sie ziehen gegen [[Seʿir|Séʿīř]], ein Gebirge östlich ihrer Wüste, im Land [[ʾEdom|ʾĔdōm]] (*1. Chronik* 4:42).
 
-Dort leben Leute von [[ʿAmaleq|ʿĂmāléq]], die früheren Kriegen entkommen sind. [[ʿAmaleq|ʿĂmāléq]] war ein alter Feind: Er hatte [[Yisraʾel|Yisřāʾél]] beim Auszug aus [[Mitsrayim|Mitsřayim]] angegriffen (*Exodus* 17:8). Die Truppe von Nəʿařyāh schlägt sie und nimmt ihren Platz ein.
+Dort leben Leute von [[ʿAmaleq|ʿĂmāléq]], die früheren Kriegen entkommen sind. [[ʿAmaleq|ʿĂmāléq]] war ein alter Feind: Er hatte [[Yisraʾel|YisřāʾÉl]] beim Auszug aus [[Mitsrayim|Mitsřayim]] angegriffen (*Exodus* 17:8). Die Truppe von NəʿařYāh schlägt sie und nimmt ihren Platz ein.
 
 ## Siehe auch
 
 Das Haus: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], der Vater.
 
-Die Brüder: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] und [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Die Brüder: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] und [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh, Sohn von Shəmaʿyāh]]
+- [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh, Sohn von ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · נְעַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5294 gehört ihnen allen.
+
+Nature : personne

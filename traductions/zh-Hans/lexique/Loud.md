@@ -48,3 +48,5 @@ Lūd
 3865 · לוּד
 
 这个名字可以在 *创世记* 10:22 读到。
+
+Nature : personne · peuple

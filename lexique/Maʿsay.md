@@ -12,13 +12,13 @@
 
 ## Cinq ancêtres derrière lui
 
-Maʿsay est un **kohén** de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. Sa lignée remonte de cinq degrés, de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] jusqu'à [[ʾImmer-pere-de-Meshillemit|ʾImméř]] (*1 Chroniques* 9:12).
+Maʿsay est un **kohén** de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. Sa lignée remonte de cinq degrés, de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]] jusqu'à [[ʾImmer-pere-de-Meshillemit|ʾImméř]] (*1 Chroniques* 9:12).
 
 Au même endroit de la liste, *Néhémie* 11:13 nomme un homme au nom proche, ʿĂmashsay, dont la lignée finit elle aussi par [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. C'est probablement lui. Ses frères sont 128, des **gibbōřīm**, des hommes de force (*Néhémie* 11:14). Il en faut : le service de la maison de Dieu demande des bras.
 
 ## Voir aussi
 
-Sa maison : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] son père.
+Sa maison : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]] son père.
 
 ## D'où nous le savons
 
@@ -28,3 +28,5 @@ Sa maison : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] son père.
 ## Source
 
 4640 · מַעְשַׂי
+
+Nature : personne

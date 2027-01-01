@@ -22,13 +22,13 @@
 
 家：父[[Bani-fils-de-Shemer|Bānī]]（バーニー）。
 
-息子：[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）。
+息子：[[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]]（ʿヒㇽ゚ʿキッヤー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī（アㇺツィー）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī（アㇺツィー）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · אַמְצִי
 
 この名を持つ人は何人もいます。557番は、その全員に共通の番号です。
+
+Nature : personne

@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · בּוּז
 
 Mehrere Personen tragen diesen Namen; die Nummer 938 gehört ihnen allen.
+
+Nature : personne

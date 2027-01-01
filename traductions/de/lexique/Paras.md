@@ -20,23 +20,23 @@ Das Buch [[ʾÈstéř]] spielt ganz an seinem Hof und lehrt den Leser dort ==ein
 
 ## Das Wort an der Wand
 
-Eines Abends trinkt in [[Bāvèl]] der König aus den goldenen **kélīm**, die aus dem Haus von [[Yerushalayim|Yəřūshālayim]] genommen wurden. Eine Hand schreibt auf den Putz der Wand. [[Dāniyyéʾl]] liest die Inschrift und erklärt ihr letztes Wort: *pəřés* — „*dein Reich ist geteilt und [[Madai|Māday]] und Pāřas gegeben*“ (*Daniel* 5:28). Das Wort, das urteilt, und der Name dessen, der kommt, haben ==dieselben Konsonanten==. Noch in derselben Nacht wechselt das Reich den Herrn.
+Eines Abends trinkt in [[Bāvèl]] der König aus den goldenen **kélīm**, die aus dem Haus von [[Yerushalayim|Yəřūshālayim]] genommen wurden. Eine Hand schreibt auf den Putz der Wand. [[DāniyyÉʾl]] liest die Inschrift und erklärt ihr letztes Wort: *pəřés* — „*dein Reich ist geteilt und [[Madai|Māday]] und Pāřas gegeben*“ (*Daniel* 5:28). Das Wort, das urteilt, und der Name dessen, der kommt, haben ==dieselben Konsonanten==. Noch in derselben Nacht wechselt das Reich den Herrn.
 
 ## Der *sař* von Pāřas
 
-*Daniel* 10 betrachtet dasselbe Reich von einem anderen Ort aus. Ein Gesandter, den der Text nicht nennt, kommt zu [[Dāniyyéʾl]] und erklärt ihm, warum er so spät kommt: „*Der **sař** des Reiches von Pāřas hat sich mir einundzwanzig Tage lang entgegengestellt; und siehe, [[Mīkhāʾél]], einer der ersten **sāřīm**, ist mir zu Hilfe gekommen*“ (*Daniel* 10:13).
+*Daniel* 10 betrachtet dasselbe Reich von einem anderen Ort aus. Ein Gesandter, den der Text nicht nennt, kommt zu [[DāniyyÉʾl]] und erklärt ihm, warum er so spät kommt: „*Der **sař** des Reiches von Pāřas hat sich mir einundzwanzig Tage lang entgegengestellt; und siehe, [[MīkhāʾÉl]], einer der ersten **sāřīm**, ist mir zu Hilfe gekommen*“ (*Daniel* 10:13).
 
 **Sař** (*sař* / שַׂר) ist ein Wort für ein Amt: der Befehlshaber eines Heeres, der hohe Beamte eines Hofes. Die Bibel verwendet es für Menschen und hier für eine Gestalt, die man nicht sieht, ==die zu einem Reich gehört==. Derselbe Vers endet mit „*den Königen von Pāřas*“, bei denen der Gesandte geblieben ist; der Text nennt beide in einem einzigen Satz und sagt nicht, was sie verbindet.
 
-Einundzwanzig Tage: Genau so lange hat [[Daniyyeʾl|Dāniyyéʾl]] gerade getrauert, ==drei Wochen== ohne feines Brot, ohne Fleisch und Wein (*Daniel* 10:2-3). Der Text stellt die beiden Zeiträume nebeneinander und sagt nicht mehr dazu.
+Einundzwanzig Tage: Genau so lange hat [[Daniyyeʾl|DāniyyÉʾl]] gerade getrauert, ==drei Wochen== ohne feines Brot, ohne Fleisch und Wein (*Daniel* 10:2-3). Der Text stellt die beiden Zeiträume nebeneinander und sagt nicht mehr dazu.
 
 Und was folgt, macht die Szene größer: „*Ich kehre zurück, um gegen den **sař** von Pāřas zu kämpfen; und wenn ich hinausgehe, siehe, dann kommt der **sař** von [[Yāwān]]*“ (*Daniel* 10:20). Wie die Reiche aufeinander folgen, Pāřas und dann [[Yawan|Yāwān]], wird auch ==von dieser Seite== erzählt.
 
-Was dieser **sař** ist, sagt der Text nicht. Er nennt ihn nicht **malʾākh**, sagt weder, woher er kommt, noch, wie der Kampf geführt wird. Ein älterer Vers berührt die Frage, ohne sie zu klären: *Deuteronomium* 32:8 sagt, dass ʿÈlyōn die Grenzen der Völker festlegte „*nach der Zahl der Söhne von [[Yisraʾel|Yisřāʾél]]*“. Eine Handschrift aus Qumran liest dort „*der Söhne von* **ʾĔlohīm**“ und die Septuaginta „der **malʾākhīm** Gottes“. Die Handschriften stimmen nicht überein, und *Daniel* entscheidet es nicht.
+Was dieser **sař** ist, sagt der Text nicht. Er nennt ihn nicht **malʾākh**, sagt weder, woher er kommt, noch, wie der Kampf geführt wird. Ein älterer Vers berührt die Frage, ohne sie zu klären: *Deuteronomium* 32:8 sagt, dass ʿÈlyōn die Grenzen der Völker festlegte „*nach der Zahl der Söhne von [[Yisraʾel|YisřāʾÉl]]*“. Eine Handschrift aus Qumran liest dort „*der Söhne von* **ʾĔlohīm**“ und die Septuaginta „der **malʾākhīm** Gottes“. Die Handschriften stimmen nicht überein, und *Daniel* entscheidet es nicht.
 
 ## Siehe auch
 
-Seine Könige: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Sein Nachbar und Verbündeter: [[Madai|Māday]]. Das Reich, an dessen Stelle er tritt: [[Bāvèl]]; das, das an seine Stelle treten wird: [[Yāwān]]. Der **sař** des Volkes von [[Daniyyeʾl|Dāniyyéʾl]]: [[Mīkhāʾél]].
+Seine Könige: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Sein Nachbar und Verbündeter: [[Madai|Māday]]. Das Reich, an dessen Stelle er tritt: [[Bāvèl]]; das, das an seine Stelle treten wird: [[Yāwān]]. Der **sař** des Volkes von [[Daniyyeʾl|DāniyyÉʾl]]: [[MīkhāʾÉl]].
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Seine Könige: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Se
 ## Source
 
 6539 + 6540 · פָּרַס
+
+Nature : peuple · lieu

@@ -21,13 +21,13 @@ Maḥălath（マʿハ˘ラ゚ㇲ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ�
 
 この人の**ʾīsh**（イーㇱ）：[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）。
 
-子ども：[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）。
+子ども：[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath（マʿハ˘ラ゚ㇲ゚）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の娘]]
+- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath（マʿハ˘ラ゚ㇲ゚）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の娘]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Maḥălath（マʿハ˘ラ゚ㇲ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ�
 — · מַחֲלַת
 
 この名を持つ人は何人もいます。4258番は、その全員に共通の番号です。
+
+Nature : personne

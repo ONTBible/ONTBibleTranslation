@@ -19,7 +19,7 @@
 
 El hebreo ya tenía ese doble sentido. En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce casi siempre (*kèsèf* / כֶּסֶף | *argurion* / ἀργύριον): 273 de los 285 usos. El *kèsèf* es la plata, metal y precio a la vez, y ==se pesa==.
 
-En [[Zekharyah-le-naviʾ|Zəkhařyāh]], unos hombres pagan un salario: «*pesaron mi salario, treinta* kèsèf» (*Zacarías* 11:12). Cuando [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] pregunta qué le van a dar por entregar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], la cifra vuelve: «*le fijaron treinta* arguria» (*Mateo* 26:15). El verbo griego, *estēsan*, puede decir «fijar» o «pesar», y la Septuaginta tiene el mismo en *Zacarías*.
+En [[Zekharyah-le-naviʾ|ZəkhařYāh]], unos hombres pagan un salario: «*pesaron mi salario, treinta* kèsèf» (*Zacarías* 11:12). Cuando [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] pregunta qué le van a dar por entregar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], la cifra vuelve: «*le fijaron treinta* arguria» (*Mateo* 26:15). El verbo griego, *estēsan*, puede decir «fijar» o «pesar», y la Septuaginta tiene el mismo en *Zacarías*.
 
 ### Lo que no compra
 

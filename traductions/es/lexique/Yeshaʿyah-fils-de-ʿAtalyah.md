@@ -1,4 +1,4 @@
-# Yəshaʿyāh, hijo de ʿĂthalyāh
+# YəshaʿYāh, hijo de ʿĂthalYāh
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) significa «la liberación de Yāh». Yāh es una forma corta de **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) significa «la liberación de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Setenta hombres de ʿÉlām
 
-Yəshaʿyāh, hijo de [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], conduce a los hombres de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] que dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Son setenta (*Esdras* 8:7). En la primera vuelta, mucho antes que ellos, habían partido 1 254 hombres de esa familia.
+YəshaʿYāh, hijo de [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]], conduce a los hombres de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] que dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Son setenta (*Esdras* 8:7). En la primera vuelta, mucho antes que ellos, habían partido 1 254 hombres de esa familia.
 
-El **nāvīʾ** cuyo nombre lleva un libro de la Biblia se llama [[Yeshaʿyahu|Yəshaʿyāhū]]: es el mismo nombre, en una forma más larga. Otro [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] se une al viaje por el camino.
+El **nāvīʾ** cuyo nombre lleva un libro de la Biblia se llama [[Yeshaʿyahu|YəshaʿYāhū]]: es el mismo nombre, en una forma más larga. Otro [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] se une al viaje por el camino.
 
 ## Ver también
 
-Su casa: [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], su padre.
+Su casa: [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]], su padre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh de la familia de Məřāřī]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, hijo de Ḥănanyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, padre de ʾĪthīʾél]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh de la familia de Məřāřī]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, hijo de ḤănanYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, padre de ʾĪthīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · יְשַׁעְיָה
 
 Varias personas llevan este nombre; el número 3470 es el de todas ellas.
+
+Nature : personne

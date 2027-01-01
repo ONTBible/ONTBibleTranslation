@@ -24,3 +24,5 @@ El [[Sharon|Shāřōn]] es una larga llanura a orillas del mar, con buenos pasto
 ## Source
 
 7861 · שִׁטְרַי
+
+Nature : personne

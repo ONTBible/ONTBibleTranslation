@@ -10,7 +10,7 @@
 
 Un hombre es puesto en poder de otra gente. Está (*ekdotos* / ἔκδοτος), «entregado», sobre todo cuando hay traición. La misma palabra se decía de una hija dada en matrimonio. Viene de *ekdidōmi*, «dar, entregar».
 
-[[Kefaʾ|Kéfāʾ]] habla de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ante la gente de [[Yisraʾel|Yisřāʾél]]: «*a este hombre,* ekdoton *por el designio fijado y el conocimiento previo de* **ʾĔlohīm**, *ustedes lo clavaron por mano de hombres sin ley, y le dieron muerte*» (*Hechos de los Apóstoles* 2:23). La frase sostiene juntos el designio de **ʾĔlohīm** y el acto de los hombres. No explica cómo.
+[[Kefaʾ|Kéfāʾ]] habla de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ante la gente de [[Yisraʾel|YisřāʾÉl]]: «*a este hombre,* ekdoton *por el designio fijado y el conocimiento previo de* **ʾĔlohīm**, *ustedes lo clavaron por mano de hombres sin ley, y le dieron muerte*» (*Hechos de los Apóstoles* 2:23). La frase sostiene juntos el designio de **ʾĔlohīm** y el acto de los hombres. No explica cómo.
 
 ## Cómo lo sabemos
 

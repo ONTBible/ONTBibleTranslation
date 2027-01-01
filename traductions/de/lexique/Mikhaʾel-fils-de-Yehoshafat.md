@@ -1,4 +1,4 @@
-# Mīkhāʾél, Sohn von Yəhōshāfāt
+# MīkhāʾÉl, Sohn von Yəhōshāfāt
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“ **ʾÉl** ist der Name Gottes in der Einzahl.
+(*MīkhāʾÉl* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“ **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Von seinem Bruder getötet
 
-Mīkhāʾél ist ein Sohn von [[Yehoshafat|Yəhōshāfāt]], der vorletzte der Liste (*2. Chronik* 21:2). Nach dem Tod des Vaters übernimmt der Erstgeborene, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], das Königreich. Er lässt seine sechs Brüder töten und mit ihnen einige **sāřīm**, Oberhäupter des Landes.
+MīkhāʾÉl ist ein Sohn von [[Yehoshafat|Yəhōshāfāt]], der vorletzte der Liste (*2. Chronik* 21:2). Nach dem Tod des Vaters übernimmt der Erstgeborene, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], das Königreich. Er lässt seine sechs Brüder töten und mit ihnen einige **sāřīm**, Oberhäupter des Landes.
 
 Danach trifft es in der Erzählung die Familie von [[Yoram-fils-de-Yehoshafat|Yəhōřām]] selbst. Feinde dringen in sein Haus ein und führen seine Frauen und seine Söhne weg. Ihm bleibt nur der jüngste (*2. Chronik* 21:17).
 
@@ -21,22 +21,22 @@ Danach trifft es in der Erzählung die Familie von [[Yoram-fils-de-Yehoshafat|Y�
 
 Das Haus: [[Yehoshafat|Yəhōshāfāt]], der Vater.
 
-Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]] und [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]] und [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, Anführer von tausend aus Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, Sohn von ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, Sohn von Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, Sohn von Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, Sohn von Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, Sohn von Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, der malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, Vater von Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, Vater von Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, Vater von ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, Anführer von tausend aus Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, Sohn von ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, Sohn von BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, Sohn von Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, Sohn von YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, Sohn von Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, der malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, Vater von Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, Vater von ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, Vater von ʿOmřī]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zehn weitere Personen tragen ihn.
 — · מִיכָאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4317 gehört ihnen allen.
+
+Nature : personne

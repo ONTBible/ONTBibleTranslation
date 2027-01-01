@@ -20,7 +20,7 @@ He is the second son of [[Yedutun|Yədūthūn]], the lyre player (*1 Chronicles*
 
 House: [[Yedutun|Yədūthūn]], the father.
 
-Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] and [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]] and [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Ma
 ## Source
 
 6874 · צְרִי
+
+Nature : personne

@@ -16,7 +16,7 @@ In English, “boasting” sounds like a fault. The Greek verb does not judge ye
 
 ### Hebrew also says “to praise”
 
-The Septuagint, the Greek translation of the Hebrew Bible, offers only 13 uses to compare. In 8 of them, the Hebrew has (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), a verb that also speaks of praise. In [[Yirmeyahu|Yiřməyāhū]], the wise man must not boast of his wisdom, nor the rich man of his riches, but of knowing **YHWH** (*Jeremiah* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] sums it up: “*let the* kaukhōmenos kaukhasthō *in* **YHWH**” (*1 Corinthians* 1:31), let the one who boasts do so in him.
+The Septuagint, the Greek translation of the Hebrew Bible, offers only 13 uses to compare. In 8 of them, the Hebrew has (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), a verb that also speaks of praise. In [[Yirmeyahu|YiřməYāhū]], the wise man must not boast of his wisdom, nor the rich man of his riches, but of knowing **YHWH** (*Jeremiah* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] sums it up: “*let the* kaukhōmenos kaukhasthō *in* **YHWH**” (*1 Corinthians* 1:31), let the one who boasts do so in him.
 
 ### A verb of the letters
 

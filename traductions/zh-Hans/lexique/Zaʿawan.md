@@ -32,3 +32,5 @@
 ## Source
 
 2190 · זַעֲוָן
+
+Nature : personne

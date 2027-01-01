@@ -18,7 +18,7 @@ Die Söhne von ʾĂdonīqām sind eine der Familien, die mit dem ersten Zug aus 
 
 ## „Die Letzten“
 
-Viele Jahre danach zieht auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] los. Er schreibt die Männer auf, die ihm folgen, Familie für Familie. Für fast alle nennt er nur ein Oberhaupt. Für die Söhne von ʾĂdonīqām nennt er drei: [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] und [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]], mit sechzig Männern. Er fügt ein Wort hinzu: Das sind „*die Letzten*“ (*Esra* 8:13). Man kann verstehen, dass nun die ganze Familie fortgezogen war und niemand mehr von ihr in [[Bavel|Bāvèl]] blieb. Man kann auch verstehen, dass sie nach den anderen angekommen sind. Der Text sagt es nicht.
+Viele Jahre danach zieht auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] los. Er schreibt die Männer auf, die ihm folgen, Familie für Familie. Für fast alle nennt er nur ein Oberhaupt. Für die Söhne von ʾĂdonīqām nennt er drei: [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]] und [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]], mit sechzig Männern. Er fügt ein Wort hinzu: Das sind „*die Letzten*“ (*Esra* 8:13). Man kann verstehen, dass nun die ganze Familie fortgezogen war und niemand mehr von ihr in [[Bavel|Bāvèl]] blieb. Man kann auch verstehen, dass sie nach den anderen angekommen sind. Der Text sagt es nicht.
 
 ## Woher wir das wissen
 
@@ -28,3 +28,5 @@ Viele Jahre danach zieht auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bav
 ## Source
 
 140 · אֲדֹנִיקָם
+
+Nature : personne

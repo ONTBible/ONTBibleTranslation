@@ -37,3 +37,5 @@ La etapa de antes: [[Troas|Trōas]]. La de después: [[Mitulene|Mitulēnē]]. Su
 ## Source
 
 G789 · Ἆσσος
+
+Nature : lieu

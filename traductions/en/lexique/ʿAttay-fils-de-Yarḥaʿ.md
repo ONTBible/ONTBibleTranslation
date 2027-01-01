@@ -42,3 +42,5 @@ Two other people bear it.
 — · עַתַּי
 
 Several people bear this name; the number 6262 belongs to all of them.
+
+Nature : personne

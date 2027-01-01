@@ -1,4 +1,4 @@
-# ʾÈlzāvād（エㇽ゚ザーヴァーㇳ゙）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
+# ʾÈlzāvād（エㇽ゚ザーヴァーㇳ゙）、ShəmaʿYāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -14,13 +14,13 @@
 
 ## おじとほとんど同じ名
 
-ʾÈlzāvād（エㇽ゚ザーヴァーㇳ゙）は、名を挙げられた[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子の四番目です（*歴代誌上* 26:7）。おじは[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、「**YHWH**は贈り物をした」といいます。動詞は同じで、神の名が変わります。おいには**ʾÉl**（エーㇽ゚）、おじには**YHWH**の一つの形です。二人とも、**YHWH**の家の門番です。聖書には、もう一人の[[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）がいます。[[Dawid|Dāwid]]（ダーウィㇳ゙）に加わりに来た戦士です（*歴代誌上* 12:13 (12:12)）。
+ʾÈlzāvād（エㇽ゚ザーヴァーㇳ゙）は、名を挙げられた[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）の息子の四番目です（*歴代誌上* 26:7）。おじは[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、「**YHWH**は贈り物をした」といいます。動詞は同じで、神の名が変わります。おいには**ʾÉl**（エーㇽ゚）、おじには**YHWH**の一つの形です。二人とも、**YHWH**の家の門番です。聖書には、もう一人の[[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]]（エㇽ゚ザーヴァーㇳ゙）がいます。[[Dawid|Dāwid]]（ダーウィㇳ゙）に加わりに来た戦士です（*歴代誌上* 12:13 (12:12)）。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+家：父[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|Řəfāʾél]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）、[[Semakhyahu|Səmakhyāhū]]（セ˘マッㇵヤーフー）。
+兄弟：[[ʿOtni|ʿOthnī]]（ʿオㇲ゚ニー）、[[Refaʾel|ŘəfāʾÉl]]（レ˘ファーエーㇽ゚）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（ʿオーヴェーㇳ゙）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（エ˘リ゚ーフー）、[[Semakhyahu|SəmakhYāhū]]（セ˘マッㇵヤーフー）。
 
 ## 同じ名の人
 
@@ -39,3 +39,5 @@
 — · אֶלְזָבָד
 
 この名を持つ人は何人もいます。443番は、その全員に共通の番号です。
+
+Nature : personne

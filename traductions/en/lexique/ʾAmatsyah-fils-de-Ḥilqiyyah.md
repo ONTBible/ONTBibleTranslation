@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, son of Ḥilqiyyāh
+# ʾĂmatsYāh, son of ḤilqiYYāh
 
 ## Pronunciation
 
@@ -10,26 +10,26 @@
 
 ## The **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). The name means “Yāh has been mighty”. Yāh is a short form of **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). The name means “Yāh has been mighty”. Yāh is a short form of **YHWH**.
 
 ## The same verb, twice in the family
 
-This ʾĂmatsyāh is an ancestor of the singer [[ʾEtan-fils-de-Qishi|ʾÉthān]], in the tribe of [[Lewi|Léwī]] (*1 Chronicles* 6:30 (6:45)). His father is [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], and his grandfather is called [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chronicles* 6:31 (6:46)).
+This ʾĂmatsYāh is an ancestor of the singer [[ʾEtan-fils-de-Qishi|ʾÉthān]], in the tribe of [[Lewi|Léwī]] (*1 Chronicles* 6:30 (6:45)). His father is [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]], and his grandfather is called [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chronicles* 6:31 (6:46)).
 
-ʾAmtsī and ʾĂmatsyāh come from the same verb, *ʾāmats*, “to be strong”. So the grandson bears almost the name of his grandfather, with Yāh added.
+ʾAmtsī and ʾĂmatsYāh come from the same verb, *ʾāmats*, “to be strong”. So the grandson bears almost the name of his grandfather, with Yāh added.
 
 ## See also
 
-House: [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], the father.
+House: [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]], the father.
 
-Son: [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]].
+Son: [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén of Béth-ʾÉl]]
-- [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh, father of Yōshāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén of Béth-ʾÉl]]
+- [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh, father of Yōshāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · אֲמַצְיָה
 
 Several people bear this name; the number 558 belongs to all of them.
+
+Nature : personne

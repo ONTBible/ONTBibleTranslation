@@ -17,7 +17,7 @@ Dos relatos dan este nombre a un lugar. En los dos, el pueblo tiene sed y el agu
 
 ## La primera sed
 
-[[Yisraʾel|Yisřāʾél]] acaba de dejar [[Mitsrayim|Mitsřayim]]. Acampa en [[Refidim|Řəfīdīm]], y no hay agua. El pueblo la toma con [[Mosheh|Moshèh]]: «*¿Por qué nos hiciste subir de [[Mitsrayim|Mitsřayim]]? ¿Para hacerme morir de sed, a mí, a mis hijos y a mis animales?*» (*Éxodo* 17:3).
+[[Yisraʾel|YisřāʾÉl]] acaba de dejar [[Mitsrayim|Mitsřayim]]. Acampa en [[Refidim|Řəfīdīm]], y no hay agua. El pueblo la toma con [[Mosheh|Moshèh]]: «*¿Por qué nos hiciste subir de [[Mitsrayim|Mitsřayim]]? ¿Para hacerme morir de sed, a mí, a mis hijos y a mis animales?*» (*Éxodo* 17:3).
 
 [[Mosheh|Moshèh]] teme que lo maten a pedradas. **YHWH** le dice que golpee la roca, en el [[Ḥorev|Ḥořév]], con su bastón. El agua sale, y el pueblo bebe.
 
@@ -33,7 +33,7 @@ Pero la sentencia cae sobre los dos hermanos: «*Ustedes no se apoyaron en mí*�
 
 ## ¿Un lugar o dos?
 
-El primer relato ocurre cerca del [[Ḥorev|Ḥořév]], al principio del camino. El segundo, en [[Qadesh|Qādésh]], hacia el final. A este se lo llama también *Məřīvath [[Qadesh|Qādésh]]*, «la disputa de [[Qadesh|Qādésh]]» (*Deuteronomio* 32:51), para no confundirlos. [[Yeḥezqeʾl|Yəḥèzqéʾl]] hace de él una señal de la frontera del mediodía (*Ezequiel* 47:19).
+El primer relato ocurre cerca del [[Ḥorev|Ḥořév]], al principio del camino. El segundo, en [[Qadesh|Qādésh]], hacia el final. A este se lo llama también *Məřīvath [[Qadesh|Qādésh]]*, «la disputa de [[Qadesh|Qādésh]]» (*Deuteronomio* 32:51), para no confundirlos. [[Yeḥezqeʾl|YəḥèzqÉʾl]] hace de él una señal de la frontera del mediodía (*Ezequiel* 47:19).
 
 Los *Salmos* guardan el nombre como una advertencia: «*No endurezcan su* **lév** *como en Məřīvāh*» (*Salmos* 95:8).
 
@@ -50,3 +50,5 @@ Los que son juzgados allí: [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]]. Los do
 ## Source
 
 4809 · מְרִיבָה
+
+Nature : lieu

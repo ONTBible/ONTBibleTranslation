@@ -14,7 +14,7 @@ Soldaten halten ihre Linie: Das ist eine (*taxis* / τάξις). Das Wort bezeic
 
 ### Wenn die kohănīm an der Reihe sind
 
-Auch im Tempel hat das Wort seinen Platz. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] tut seinen Dienst „*in der* taxei *seiner Abteilung*“ (*Lukas* 1:8): Seine Gruppe ist an der Reihe.
+Auch im Tempel hat das Wort seinen Platz. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] tut seinen Dienst „*in der* taxei *seiner Abteilung*“ (*Lukas* 1:8): Seine Gruppe ist an der Reihe.
 
 Sechs von neun Stellen stehen im Brief an die Hebräer. Nur eine betrifft [[ʾAharon|ʾAhăřon]]. Die fünf anderen sagen „nach der *taxin* von [[Malki-tsedeq|Malkī-Tsèdèq]]“, nach *Psalmen* 110:4 — „*Du bist* **kohén** *für das Zeitalter, nach der* taxin *von* [[Malki-tsedeq|Malkī-Tsèdèq]]“ (*Hebräer* 5:6). Das Griechische hört darin einen Rang, ein Amt. Im Hebräischen des Psalms steht *divřāh*, ein Wort, das anderswo eher den Grund oder Anlass meint (*Kohelet* 8:2).
 

@@ -17,7 +17,7 @@ Zwei Erzählungen geben einem Ort diesen Namen. In beiden hat das Volk Durst, un
 
 ## Der erste Durst
 
-[[Yisraʾel|Yisřāʾél]] hat gerade [[Mitsrayim|Mitsřayim]] verlassen. Es lagert in [[Refidim|Řəfīdīm]], und dort gibt es kein Wasser. Das Volk geht auf [[Mosheh|Moshèh]] los: „*Warum hast du uns denn aus [[Mitsrayim|Mitsřayim]] heraufgeführt? Damit ich vor Durst sterbe, ich, meine Söhne und mein Vieh?*“ (*Exodus* 17:3).
+[[Yisraʾel|YisřāʾÉl]] hat gerade [[Mitsrayim|Mitsřayim]] verlassen. Es lagert in [[Refidim|Řəfīdīm]], und dort gibt es kein Wasser. Das Volk geht auf [[Mosheh|Moshèh]] los: „*Warum hast du uns denn aus [[Mitsrayim|Mitsřayim]] heraufgeführt? Damit ich vor Durst sterbe, ich, meine Söhne und mein Vieh?*“ (*Exodus* 17:3).
 
 [[Mosheh|Moshèh]] hat Angst, gesteinigt zu werden. **YHWH** sagt ihm, er soll am [[Ḥorev|Ḥořév]] mit seinem Stab auf den Felsen schlagen. Das Wasser kommt heraus, und das Volk trinkt.
 
@@ -33,7 +33,7 @@ Aber das Urteil trifft die beiden Brüder: „*Ihr habt euch nicht auf mich gest
 
 ## Ein Ort oder zwei?
 
-Die erste Erzählung spielt beim [[Ḥorev|Ḥořév]], am Anfang des Weges. Die zweite spielt in [[Qadesh|Qādésh]], gegen Ende. Man nennt diesen Ort auch *Məřīvath [[Qadesh|Qādésh]]*, „der Streit von [[Qadesh|Qādésh]]“ (*Deuteronomium* 32:51), um die beiden nicht zu verwechseln. [[Yeḥezqeʾl|Yəḥèzqéʾl]] macht ihn zu einem Merkpunkt der Südgrenze (*Ezechiel* 47:19).
+Die erste Erzählung spielt beim [[Ḥorev|Ḥořév]], am Anfang des Weges. Die zweite spielt in [[Qadesh|Qādésh]], gegen Ende. Man nennt diesen Ort auch *Məřīvath [[Qadesh|Qādésh]]*, „der Streit von [[Qadesh|Qādésh]]“ (*Deuteronomium* 32:51), um die beiden nicht zu verwechseln. [[Yeḥezqeʾl|YəḥèzqÉʾl]] macht ihn zu einem Merkpunkt der Südgrenze (*Ezechiel* 47:19).
 
 Die *Psalmen* bewahren den Namen als Warnung: „*Verhärtet euren* **lév** *nicht wie in Məřīvāh*“ (*Psalmen* 95:8).
 
@@ -50,3 +50,5 @@ Die, die dort verurteilt werden: [[Mosheh|Moshèh]] und [[ʾAharon|ʾAhăřon]].
 ## Source
 
 4809 · מְרִיבָה
+
+Nature : lieu

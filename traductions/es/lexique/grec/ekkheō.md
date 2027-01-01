@@ -20,7 +20,7 @@ En su última cena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de la copa: «*Esto
 
 ### La Řūaḥ derramada
 
-El mismo verbo sirve para un don. [[Kefaʾ|Kéfāʾ]] cita a [[Yoʾel|Yōʾél]]: «ekkheō *de mi* **Řūaḥ** *sobre todo* **bāsāř**» (*Hechos de los Apóstoles* 2:17). También ahí el hebreo tiene *shāfakh* (*Joel* 3:1 (2:28)).
+El mismo verbo sirve para un don. [[Kefaʾ|Kéfāʾ]] cita a [[Yoʾel|YōʾÉl]]: «ekkheō *de mi* **Řūaḥ** *sobre todo* **bāsāř**» (*Hechos de los Apóstoles* 2:17). También ahí el hebreo tiene *shāfakh* (*Joel* 3:1 (2:28)).
 
 En el *Apocalipsis* son siete copas de ira las que se derraman sobre la tierra (*Apocalipsis* 16:1).
 

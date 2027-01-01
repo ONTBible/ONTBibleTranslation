@@ -19,7 +19,7 @@ Das Los gibt [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] das Südtor. Seinen Söhnen gibt
 
 Das Haus: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], der Vater.
 
-Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[Peʿulletay|Pəʿulləthay]].
+Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[Peʿulletay|Pəʿulləthay]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Fünf weitere Personen tragen ihn.
 — · יוֹאָח
 
 Mehrere Personen tragen diesen Namen; die Nummer 3098 gehört ihnen allen.
+
+Nature : personne

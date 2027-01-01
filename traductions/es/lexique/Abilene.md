@@ -28,3 +28,5 @@ Su príncipe: [[Lusanias|Lusanias]]. El que habla en el desierto ese año: [[Yo�
 G9 · Ἀβιληνή
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

@@ -32,3 +32,5 @@ Bəʾéřāh（伯埃喇¯°）是 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）
 ## Source
 
 880 · בְּאֵרָה
+
+Nature : personne

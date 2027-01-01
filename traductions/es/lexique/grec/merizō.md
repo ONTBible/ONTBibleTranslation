@@ -16,7 +16,7 @@ De ahí que diga también ==dar a cada uno lo que le toca==. [[ʾAvraham|ʾAvř�
 
 ### Hacer pedazos
 
-Una parte supone un todo que se cortó. Cuando ese todo debía quedar entero, el verbo dice una ruina: «*si un reino* meristhē *contra sí mismo, ese reino no puede mantenerse en pie*» (*Marcos* 3:24). Seis de los catorce usos están en esa respuesta, en [[Mattityahu|Mattithyāhū]] y en [[Markos|Mařqūs]].
+Una parte supone un todo que se cortó. Cuando ese todo debía quedar entero, el verbo dice una ruina: «*si un reino* meristhē *contra sí mismo, ese reino no puede mantenerse en pie*» (*Marcos* 3:24). Seis de los catorce usos están en esa respuesta, en [[Mattityahu|MattithYāhū]] y en [[Markos|Mařqūs]].
 
 En [[Korinthos]], uno se dice de [[Shaʾul-de-Tarsos|Shāʾūl]], otro de [[Apollos|Apollōs]], otro de [[Kefaʾ|Kéfāʾ]]. [[Shaʾul-de-Tarsos|Shāʾūl]] pregunta si han hecho pedazos al Ungido: «¿Memeristai *el Ungido? ¿Acaso fue* [[Shaʾul-de-Tarsos|Shāʾūl]] *el crucificado por ustedes?*» (*1 Corintios* 1:13).
 

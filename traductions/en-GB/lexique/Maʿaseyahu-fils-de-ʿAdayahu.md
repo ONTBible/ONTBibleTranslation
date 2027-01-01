@@ -1,4 +1,4 @@
-# Maʿăséyāhū, son of ʿĂdāyāhū
+# MaʿăséYāhū, son of ʿĂdāYāhū
 
 ## Pronunciation
 
@@ -11,27 +11,27 @@
 
 ## The **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of **YHWH**”.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) means “work of **YHWH**”.
 
 ## The day of the crown
 
-Maʿăséyāhū, son of [[ʿAdayahu|ʿĂdāyāhū]], commands a hundred soldiers. With four other officers, he binds himself to the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1). They want to make [[Yoʾash|Yōʾāsh]] reign, a seven-year-old boy hidden in the Temple.
+MaʿăséYāhū, son of [[ʿAdayahu|ʿĂdāYāhū]], commands a hundred soldiers. With four other officers, he binds himself to the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1). They want to make [[Yoʾash|Yōʾāsh]] reign, a seven-year-old boy hidden in the Temple.
 
 The child is brought out. The crown is put on him, oil is poured over him, and all cry: “*Long live the **mèlèkh**!*” (*2 Chronicles* 23:11). At the end, the commanders of a hundred go down with him from the Temple and seat him on the throne (*2 Chronicles* 23:20).
 
 ## See also
 
-House: [[ʿAdayahu|ʿĂdāyāhū]], the father.
+House: [[ʿAdayahu|ʿĂdāYāhū]], the father.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, leader of the city of Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, son of ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, son of Shallum the keeper of the threshold]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, harp player under Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officer of ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, leader of the city of Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, son of ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, son of Shallum the keeper of the threshold]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, harp player under Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officer of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Five other people bear it.
 — · מַעֲשֵׂיָהוּ
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

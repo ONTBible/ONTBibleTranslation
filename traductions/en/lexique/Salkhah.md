@@ -32,3 +32,5 @@ The land: [[Bashan|Bāshān]]. Its king: [[ʿOg|ʿŌg]]. His other city: [[ʾEdr
 ## Source
 
 5548 · סַלְכָה
+
+Nature : lieu

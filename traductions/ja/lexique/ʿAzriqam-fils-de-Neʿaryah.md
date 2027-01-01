@@ -1,4 +1,4 @@
-# ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子
+# ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、NəʿařYāh（ネ˘ʿアㇽヤー）の息子
 
 ## 発音
 
@@ -15,13 +15,13 @@
 
 ## 三人兄弟の最後
 
-[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）には、三人の息子がいます。ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）は三番目です（*歴代誌上* 3:23）。もう一人の[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちのすぐそばで生きた人です。王の家を取りしきり、戦いで殺されました（*歴代誌下* 28:7）。この一覧の人が生きたのは、ずっと後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にもう王がいない時代です。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（ネ˘ʿアㇽヤー）には、三人の息子がいます。ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）は三番目です（*歴代誌上* 3:23）。もう一人の[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちのすぐそばで生きた人です。王の家を取りしきり、戦いで殺されました（*歴代誌下* 28:7）。この一覧の人が生きたのは、ずっと後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にもう王がいない時代です。
 
 ## あわせて読む
 
-家：父[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）。
+家：父[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（ネ˘ʿアㇽヤー）。
 
-兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]（ʿヒㇲ゙ʿキッヤー）。
+兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]]（ʿヒㇲ゙ʿキッヤー）。
 
 ## 同じ名の人
 
@@ -29,7 +29,7 @@
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀḥāz（アーʿハーㇲ゙）の家の長]]
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · עַזְרִיקָם
 
 この名を持つ人は何人もいます。5840番は、その全員に共通の番号です。
+
+Nature : personne

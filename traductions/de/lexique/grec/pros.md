@@ -13,7 +13,7 @@
 
 Ein Bote geht zu jemandem, ein Brief richtet sich an jemanden, ein Gesicht wendet sich jemandem zu. (*Pros* / πρός) ist die kleine Präposition dieser Richtung. „*Das ganze Land* [[Yehudah|Yəhūdāh]] *ging* pros *ihm hinaus*“ (*Markus* 1:5): Die Leute gehen zu [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Menschen im [[Yarden|Yařdén]] untertaucht.
 
-Auch das gesprochene Wort nimmt diesen Weg. „*Der* **malʾākh** *sagte* pros *ihm: Hab keine Angst,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]“ (*Lukas* 1:13). Im Deutschen geht beides, „er sagte ihm“ und „er sagte zu ihm“. Das Griechische behält hier ==den Schwung der Stimme hin zu dem, der zuhört==.
+Auch das gesprochene Wort nimmt diesen Weg. „*Der* **malʾākh** *sagte* pros *ihm: Hab keine Angst,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]“ (*Lukas* 1:13). Im Deutschen geht beides, „er sagte ihm“ und „er sagte zu ihm“. Das Griechische behält hier ==den Schwung der Stimme hin zu dem, der zuhört==.
 
 ### Das hebräische ʾèl
 

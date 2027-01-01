@@ -36,3 +36,5 @@ Der Rat gefällt dem König, der „*nach dem Wort von Məmūkhān*“ handelt (
 ## Source
 
 4462 · מְמוּכָן
+
+Nature : personne

@@ -20,7 +20,7 @@ In Lustra blickt [[Shaʾul-de-Tarsos|Shāʾūl]] einen Mann mit gelähmten Füß
 
 ### Das Gesicht, dem kein Blick standhielt
 
-Die beiden letzten Stellen blicken zum [[Sinai|Sīnay]]. Die Söhne von [[Yisraʾel|Yisřāʾél]], schreibt [[Shaʾul-de-Tarsos|Shāʾūl]], „*konnten nicht fest in das Gesicht von* [[Mosheh|Moshèh]] *blicken wegen der* **kāvōd** *seines Gesichts*“ (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2. Korinther* 3:7.
+Die beiden letzten Stellen blicken zum [[Sinai|Sīnay]]. Die Söhne von [[Yisraʾel|YisřāʾÉl]], schreibt [[Shaʾul-de-Tarsos|Shāʾūl]], „*konnten nicht fest in das Gesicht von* [[Mosheh|Moshèh]] *blicken wegen der* **kāvōd** *seines Gesichts*“ (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2. Korinther* 3:7.
 
 Das Hebräische erzählt die Szene anders. [[Mosheh|Moshèh]] steigt vom Berg herab „*und wusste nicht, dass die Haut seines Gesichts strahlte*“ (*kī qāřan ʿōř pānāw* / כִּי קָרַן עוֹר פָּנָיו), *Exodus* 34:29. [[ʾAharon|ʾAhăřon]] und das ganze Volk sehen ihn, „*und sie fürchteten sich, ihm nahe zu kommen*“ (*wa-yīřəʾū mi-gèshèth ʾélāw* / וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו), Vers 30. Der Text sagt nicht, dass sie nicht hinsehen konnten: Er sagt, dass sie ==sich nicht herantrauten==. [[Shaʾul-de-Tarsos|Shāʾūl]] sagt etwas anderes: Der Blick hält nicht stand. Er ist nicht der Einzige, der es so erzählt: Philon, ein Jude aus Alexandria im selben Jahrhundert, schreibt, die Augen hätten den Glanz nicht ertragen, der von ihm ausging wie die Strahlen der Sonne. Und das Hebräische bewahrt ein Zeichen, das in diese Richtung weist: Am Ende ==legt Moshèh einen Schleier auf sein Gesicht== (*maswèh* / מַסְוֶה), *Exodus* 34:33.
 

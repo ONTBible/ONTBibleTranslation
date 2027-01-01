@@ -13,7 +13,7 @@
 
 ## Six men of ʿÉlām
 
-ʿAvdī is the fourth of the six men of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] who married women from other peoples (*Ezra* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] is here the name of a family of [[Yisraʾel|Yisřāʾél]]: 1,254 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:7). The two other men named ʿAvdī in the Bible are older. They are [[Lewi|Ləwiyyim]], in charge of the service at the sanctuary. [[ʿAvdi-fils-de-Mallukh|One]] is the ancestor of a singer (*1 Chronicles* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|the other]] is the father of [[Qish-fils-de-ʿAvdi|Qīsh]] (*2 Chronicles* 29:12).
+ʿAvdī is the fourth of the six men of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] who married women from other peoples (*Ezra* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] is here the name of a family of [[Yisraʾel|YisřāʾÉl]]: 1,254 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:7). The two other men named ʿAvdī in the Bible are older. They are [[Lewi|Ləwiyyim]], in charge of the service at the sanctuary. [[ʿAvdi-fils-de-Mallukh|One]] is the ancestor of a singer (*1 Chronicles* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|the other]] is the father of [[Qish-fils-de-ʿAvdi|Qīsh]] (*2 Chronicles* 29:12).
 
 ## The same name
 
@@ -33,3 +33,5 @@ Two other people bear it.
 — · עַבְדִּי
 
 Several people bear this name; the number 5660 belongs to all of them.
+
+Nature : personne

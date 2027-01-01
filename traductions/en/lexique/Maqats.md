@@ -30,3 +30,5 @@ Its steward: [[Ben-Deqer|bèn Dèqèř]]. Its **mèlèkh**: [[Shelomoh|Shəlomoh
 ## Source
 
 4739 · מָקַץ
+
+Nature : lieu

@@ -24,13 +24,13 @@
 
 家人：父亲 [[Naftali|Naftālī]]（纳夫塔¯利¯）。
 
-兄弟：[[Yaḥtseʾel|Yaḥtsəʾél]]（雅合策埃勒）、[[Yetser-fils-de-Naftali|Yétsèř]]（叶蔡尔）和 [[Shillem|Shillém]]（席勒莱姆）。
+兄弟：[[Yaḥtseʾel|YaḥtsəʾÉl]]（雅合策埃勒）、[[Yetser-fils-de-Naftali|Yétsèř]]（叶蔡尔）和 [[Shillem|Shillém]]（席勒莱姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Guni-pere-de-ʿAvdiʾel|Gūnī（古¯尼¯），ʿAvdīʾél（亚弗迪¯埃勒）的父亲]]
+- [[Guni-pere-de-ʿAvdiʾel|Gūnī（古¯尼¯），ʿAvdīʾÉl（亚弗迪¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · גּוּנִי
 
 叫这个名字的不止一个人；编号 1476 是他们共用的。
+
+Nature : personne

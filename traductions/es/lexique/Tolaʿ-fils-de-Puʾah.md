@@ -12,9 +12,9 @@
 
 ## Veintitrés años en dos versículos
 
-Después del reinado sangriento de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ «*se levantó para salvar a [[Yisraʾel|Yisřāʾél]]*» (*Jueces* 10:1). El texto no dice de qué enemigo. Es de la tribu de [[Yissakhar|Yissākhāř]], pero vive en [[Shamir-ville-d-ʾEfrayim|Shāmīř]], en la montaña de [[ʾEfrayim|ʾÈfřayim]].
+Después del reinado sangriento de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ «*se levantó para salvar a [[Yisraʾel|YisřāʾÉl]]*» (*Jueces* 10:1). El texto no dice de qué enemigo. Es de la tribu de [[Yissakhar|Yissākhāř]], pero vive en [[Shamir-ville-d-ʾEfrayim|Shāmīř]], en la montaña de [[ʾEfrayim|ʾÈfřayim]].
 
-==Juzga a [[Yisraʾel|Yisřāʾél]] veintitrés años==: decide los pleitos y conduce al pueblo. Muere y lo entierran en [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Jueces* 10:2). No se cuenta ninguna batalla ni ninguna palabra suya.
+==Juzga a [[Yisraʾel|YisřāʾÉl]] veintitrés años==: decide los pleitos y conduce al pueblo. Muere y lo entierran en [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Jueces* 10:2). No se cuenta ninguna batalla ni ninguna palabra suya.
 
 ## Ver también
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · תּוֹלָע
 
 Varias personas llevan este nombre; el número 8439 es el de todas ellas.
+
+Nature : personne

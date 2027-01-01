@@ -15,7 +15,7 @@
 
 [[Mosheh|Moshèh]] schickt zwölf Männer aus, um das Land [[Kenaʿan|Kənaʿan]] anzusehen. Sie steigen bis nach [[Ḥevron|Ḥèvřōn]] hinauf und kommen dann in dieses Tal. Es ist die Zeit der ersten Trauben.
 
-Sie schneiden eine Ranke mit einer einzigen Traube ab. ==Zwei Männer und eine Stange braucht es, um sie zu tragen.== Sie nehmen auch Granatäpfel und Feigen mit (*Numeri* 13:23). „*Man nannte diesen Ort das Tal von ʾÈshkōl, wegen der Traube, die die Söhne von [[Yisraʾel|Yisřāʾél]] dort abgeschnitten hatten*“ (*Numeri* 13:24).
+Sie schneiden eine Ranke mit einer einzigen Traube ab. ==Zwei Männer und eine Stange braucht es, um sie zu tragen.== Sie nehmen auch Granatäpfel und Feigen mit (*Numeri* 13:23). „*Man nannte diesen Ort das Tal von ʾÈshkōl, wegen der Traube, die die Söhne von [[Yisraʾel|YisřāʾÉl]] dort abgeschnitten hatten*“ (*Numeri* 13:24).
 
 Vierzig Tage nach ihrem Aufbruch zeigen sie dem Volk die Früchte (*Numeri* 13:25-26). Das Land ist gut. Aber sie erzählen auch von seinen befestigten Städten und seinen riesigen Männern, und das Volk will nicht mehr hingehen. Später wird [[Mosheh|Moshèh]] an dieses Tal erinnern, um zu sagen, wie der Mut gesunken ist (*Numeri* 32:9).
 
@@ -38,3 +38,5 @@ Die Nachbarstadt: [[Ḥevron|Ḥèvřōn]]. Der Mann mit demselben Namen: [[ʾEs
 — · אֶשְׁכּוֹל
 
 Die Nummer 812 dient auch für ʾÈshkol, den Nachbarn von ʾAvřām.
+
+Nature : lieu

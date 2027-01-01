@@ -21,7 +21,7 @@ Later, [[Sanḥeriv|Sanḥéřīv]] attacks it. That is where [[Ravshaqeh|Řavsh
 
 ## The mother of two kings
 
-[[Ḥamutal|Ḥămūtal]] is from Livnāh, the daughter of a [[Yirmeyahu-de-Livnah|Yiřməyāhū]] who is not the **nāvīʾ**. Two of her sons, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], reign in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 23:31 and 24:18).
+[[Ḥamutal|Ḥămūtal]] is from Livnāh, the daughter of a [[Yirmeyahu-de-Livnah|YiřməYāhū]] who is not the **nāvīʾ**. Two of her sons, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], reign in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 23:31 and 24:18).
 
 ## Where it is found
 
@@ -39,3 +39,5 @@ Another Livnāh is a stage in the desert (*Numbers* 33:20-21).
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

@@ -34,3 +34,5 @@ Vier weitere Personen tragen ihn.
 — · בִּנְיָמִן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1144 gehört ihnen allen.
+
+Nature : personne

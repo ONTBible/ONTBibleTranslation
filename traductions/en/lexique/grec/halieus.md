@@ -15,7 +15,7 @@ In the stories, they are always fishermen. [[Kefaʾ|Shimʿōn]] and his brother 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] keeps the name of their trade and changes the catch: “*Come behind me, and I will make you* halieis *of human beings*” (*Matthew* 4:19).
 
-The picture had been used before. In *Jeremiah* 16:16, **YHWH** sends many fishermen to fish for the sons of [[Yisraʾel|Yisřāʾél]], then hunters. The Septuagint, the Greek translation of the Hebrew Bible, has this word there, one of the three uses that could be compared.
+The picture had been used before. In *Jeremiah* 16:16, **YHWH** sends many fishermen to fish for the sons of [[Yisraʾel|YisřāʾÉl]], then hunters. The Septuagint, the Greek translation of the Hebrew Bible, has this word there, one of the three uses that could be compared.
 
 ## How we know this
 

@@ -20,7 +20,7 @@ Das Griechische wiederholt das Wort gern, wo wir „der eine … der andere“ s
 
 ### Hebräisch: „ein anderer“, oder „einer“ und „einer“
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 34 Stellen vergleichen. Die Hälfte gibt (*ʾaḥér* / אַחֵר | *allos* / ἄλλος) wieder, „ein anderer“. [[Shemuʾel|Shəmūʾél]] kündigt [[Shaʾul-fils-de-Qish|Shāʾūl]] an, dass die **Řūaḥ** von **YHWH** ihn ergreifen wird und dass er „*in einen* **ʾīsh** ʾaḥér“ verwandelt wird (*1. Samuel* 10:6).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 34 Stellen vergleichen. Die Hälfte gibt (*ʾaḥér* / אַחֵר | *allos* / ἄλλος) wieder, „ein anderer“. [[Shemuʾel|ShəmūʾÉl]] kündigt [[Shaʾul-fils-de-Qish|Shāʾūl]] an, dass die **Řūaḥ** von **YHWH** ihn ergreifen wird und dass er „*in einen* **ʾīsh** ʾaḥér“ verwandelt wird (*1. Samuel* 10:6).
 
 Neunmal steht im Hebräischen (**ʾèḥād** / אֶחָד | *allos* / ἄλλος), „einer“. ==Um „der eine und der andere“ zu sagen, kann das Hebräische „einer“ und noch einmal „einer“ sagen.== Wo zwei Stiere bereitstehen, schreibt es zweimal „*den Stier, den* **ʾèḥād**“ (*1. Könige* 18:23).
 

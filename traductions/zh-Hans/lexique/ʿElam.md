@@ -25,9 +25,9 @@
 
 然后是 *耶利米书* 49:34-39 的宣告。**YHWH** 在那里折断“*埃兰的弓，他们 **gəvūřāh**（葛武¯喇¯°）的精华*”，把这个民族分散到四方的风里。可是最后一节把一切翻了过来：“*日后，我要使埃兰被掳的人归回*”。
 
-==同样的许诺也给了 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）和 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）的子孙==（*耶利米书* 48:47 和 49:6）。先被分散，再被带回来：在这卷书里，这不是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）独有的。
+==同样的许诺也给了 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）和 [[ʿAmmon|ʿAmmōn]]（亚姆摩¯恩）的子孙==（*耶利米书* 48:47 和 49:6）。先被分散，再被带回来：在这卷书里，这不是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）独有的。
 
-最后一个画面是平静的。[[Daniyyeʾl|Dāniyyéʾl]]（达¯尼伊叶′勒）看见自己在 [[Shushan|Shūshan]]（舒¯沙恩），“*埃兰地的城堡*”，在一条河边（*但以理书* 8:2）。[[Shushan|Shūshan]]（舒¯沙恩）就是苏萨。
+最后一个画面是平静的。[[Daniyyeʾl|DāniyyÉʾl]]（达¯尼伊叶′勒）看见自己在 [[Shushan|Shūshan]]（舒¯沙恩），“*埃兰地的城堡*”，在一条河边（*但以理书* 8:2）。[[Shushan|Shūshan]]（舒¯沙恩）就是苏萨。
 
 ## 在希腊文里
 
@@ -48,8 +48,8 @@
 另有五个人也叫这个名字。
 
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（蔼拉¯姆），第一批回归者中一个家族的祖先]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām（蔼拉¯姆），Shāshāq（沙¯沙¯刻）的儿子]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（蔼拉¯姆），出席城墙庆典的人]]
 
@@ -65,3 +65,5 @@
 
 5867 a · עֵילָם
 G1639 · Ἐλαμίτης
+
+Nature : personne · peuple · lieu

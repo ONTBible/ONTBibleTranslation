@@ -1,4 +1,4 @@
-# Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）の父
+# MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）、PəthaḥYāh（ペ˘サ゚ʿㇵヤー）の父
 
 ## 発音
 
@@ -11,22 +11,22 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）に救い出された者」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）に救い出された者」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 王に仕える人の父
 
-息子の[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）は、[[Paras|Pāřas]]（パーラㇲ）の王のもとで、民にかかわることをすべて扱います（*ネヘミヤ記* 11:24）。家族は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の枝の人々です。同じころ、ほかに二人の男がこの名を持っています。一人は[[Meshezavʾel-grand-pere-de-Meshullam|城壁の働き手]]の祖父です（*ネヘミヤ記* 3:4）。もう一人は、民の[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|誓約に名を連ねます]]（*ネヘミヤ記* 10:22 (10:21)）。このうちの何人かは、同じ人かもしれません。
+息子の[[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]（ペ˘サ゚ʿㇵヤー）は、[[Paras|Pāřas]]（パーラㇲ）の王のもとで、民にかかわることをすべて扱います（*ネヘミヤ記* 11:24）。家族は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）の枝の人々です。同じころ、ほかに二人の男がこの名を持っています。一人は[[Meshezavʾel-grand-pere-de-Meshullam|城壁の働き手]]の祖父です（*ネヘミヤ記* 3:4）。もう一人は、民の[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|誓約に名を連ねます]]（*ネヘミヤ記* 10:22 (10:21)）。このうちの何人かは、同じ人かもしれません。
 
 ## あわせて読む
 
-息子：[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）。
+息子：[[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]（ペ˘サ゚ʿㇵヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · מְשֵׁיזַבְאֵל
 
 この名を持つ人は何人もいます。4898番は、その全員に共通の番号です。
+
+Nature : personne

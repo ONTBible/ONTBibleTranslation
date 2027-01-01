@@ -28,9 +28,9 @@ The boundary is immense. *Deuteronomy* 11:24 and *Joshua* 1:4 repeat it. And it 
 
 ## A stone in the middle of the water
 
-Much later, [[Yirmeyahu|Yiřməyāhū]] writes on a scroll all the disaster that will come upon [[Bāvèl]]. The man who takes it there must read it aloud. Then he is to tie a stone to it, and ==throw it into the middle of Pəřāth== (*Jeremiah* 51:63). That is how the city will sink.
+Much later, [[Yirmeyahu|YiřməYāhū]] writes on a scroll all the disaster that will come upon [[Bāvèl]]. The man who takes it there must read it aloud. Then he is to tie a stone to it, and ==throw it into the middle of Pəřāth== (*Jeremiah* 51:63). That is how the city will sink.
 
-It is the same name, Pəřāth, as in the garden (*Genesis* 2:14). ==The river of the beginning is also the one where a word about the end is drowned.== [[Yirmeyahu|Yiřməyāhū]] does not point this out. But he knows the first page: elsewhere, to speak of a ruined country, he takes up its words, *thohū wā-vohū* (*Jeremiah* 4:23).
+It is the same name, Pəřāth, as in the garden (*Genesis* 2:14). ==The river of the beginning is also the one where a word about the end is drowned.== [[Yirmeyahu|YiřməYāhū]] does not point this out. But he knows the first page: elsewhere, to speak of a ruined country, he takes up its words, *thohū wā-vohū* (*Jeremiah* 4:23).
 
 ## In Greek
 
@@ -60,3 +60,5 @@ Pəřāth
 
 6578 · פְּרָת
 G2166 · Εὐφράτης
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 ## 一位突然出现的父亲
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派的名单由父到子，一代一代往下写。忽然它说：“*ʿUllāʾ（伍勒拉¯′）的儿子：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）、[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]*（哩茨雅¯′）”（*历代志上* 7:39）。可是前面谁也没有提过 ʿUllāʾ（伍勒拉¯′）。
+[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派的名单由父到子，一代一代往下写。忽然它说：“*ʿUllāʾ（伍勒拉¯′）的儿子：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）、[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]*（哩茨雅¯′）”（*历代志上* 7:39）。可是前面谁也没有提过 ʿUllāʾ（伍勒拉¯′）。
 
 也许他的名字本来在前面，抄写时漏掉了。也许这是前面某个名字的另一种写法，比如 [[Shuʿal|Shūʿāl]]（舒¯亚¯勒；*历代志上* 7:36）。凭文本无法选定。
 
@@ -23,7 +23,7 @@
 
 ## 另见
 
-他的儿子：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）、[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]（哩茨雅¯′）。
+他的儿子：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）、[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]（哩茨雅¯′）。
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 ## Source
 
 5925 · עֻלָּא
+
+Nature : personne

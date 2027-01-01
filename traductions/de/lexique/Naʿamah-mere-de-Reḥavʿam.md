@@ -47,3 +47,5 @@ Eine weitere Person trägt ihn.
 — · נַעֲמָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5279 gehört ihnen allen.
+
+Nature : personne

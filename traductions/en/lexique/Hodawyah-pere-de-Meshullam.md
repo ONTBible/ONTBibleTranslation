@@ -1,4 +1,4 @@
-# Hōdawyāh, father of Məshullām
+# HōdawYāh, father of Məshullām
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). The name ends with *Yāh*, a short form of **YHWH**. The beginning brings to mind *hōd*, “brightness”, “majesty”.
+(*HōdawYāh* / הוֹדַוְיָה). The name ends with *Yāh*, a short form of **YHWH**. The beginning brings to mind *hōd*, “brightness”, “majesty”.
 
 ## The grandfather of Sallūʾ
 
-[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], of the tribe of [[Binyamin|Binyāmin]], lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. To introduce him, the text goes back to his father [[Meshullam-fils-de-Hodawyah|Məshullām]], then to Hōdawyāh, “*son of ha-Sənuʾāh*” (*1 Chronicles* 9:7). This last name is perhaps that of a group rather than of a man. [[Senaʾah|The sons of ha-Sənāʾāh]] build one of the gates of the city (*Nehemiah* 3:3), and the two names are very close.
+[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], of the tribe of [[Binyamin|Binyāmin]], lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. To introduce him, the text goes back to his father [[Meshullam-fils-de-Hodawyah|Məshullām]], then to HōdawYāh, “*son of ha-Sənuʾāh*” (*1 Chronicles* 9:7). This last name is perhaps that of a group rather than of a man. [[Senaʾah|The sons of ha-Sənāʾāh]] build one of the gates of the city (*Nehemiah* 3:3), and the two names are very close.
 
 ## See also
 
@@ -25,9 +25,9 @@ Son: [[Meshullam-fils-de-Hodawyah|Məshullām]].
 
 Three other people bear it.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh of the tribe of Mənashshèh]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, son of ʾÈlyōʿénay]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, the Léwī]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh of the tribe of Mənashshèh]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, son of ʾÈlYōʿénay]]
+- [[Hodawyah-le-Lewi|HōdawYāh, the Léwī]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · הוֹדַוְיָה
 
 Several people bear this name; the number 1938 belongs to all of them.
+
+Nature : personne

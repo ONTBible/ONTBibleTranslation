@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · יִשְׁוִי
 
 Plusieurs personnes portent ce nom ; le numéro 3440 est le leur à toutes.
+
+Nature : personne · peuple

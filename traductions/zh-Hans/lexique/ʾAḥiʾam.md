@@ -31,3 +31,5 @@
 ## Source
 
 279 · אֲחִיאָם
+
+Nature : personne

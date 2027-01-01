@@ -1,4 +1,4 @@
-# Yōḥānān, fils de ʿĂzařyāh
+# Yōḥānān, fils de ʿĂzařYāh
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 (*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**, et *ḥānan* veut dire se pencher vers quelqu'un avec bonté.
 
-## Entre deux ʿĂzařyāh
+## Entre deux ʿĂzařYāh
 
-Yōḥānān est de la famille des **kohănīm**. Son père s'appelle [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]. Il donne le même nom à [[ʿAzaryah-fils-de-Yoḥanan|son fils]] (*1 Chroniques* 5:35-36 (6:9-10)). L'enfant porte donc le nom de son grand-père.
+Yōḥānān est de la famille des **kohănīm**. Son père s'appelle [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]. Il donne le même nom à [[ʿAzaryah-fils-de-Yoḥanan|son fils]] (*1 Chroniques* 5:35-36 (6:9-10)). L'enfant porte donc le nom de son grand-père.
 
-Le temple de [[Shelomoh|Shəlomoh]] est encore neuf : le verset dit que l'un de ces ʿĂzařyāh y a servi. De Yōḥānān lui-même, il ne dit rien.
+Le temple de [[Shelomoh|Shəlomoh]] est encore neuf : le verset dit que l'un de ces ʿĂzařYāh y a servi. De Yōḥānān lui-même, il ne dit rien.
 
 ## Voir aussi
 
-Sa maison : [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]] son père.
+Sa maison : [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]] son père.
 
-Son fils : [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]].
+Son fils : [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]].
 
 ## Le même nom
 
@@ -32,11 +32,11 @@ Douze autres personnes le portent.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlyōʿénay]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlYōʿénay]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, huitième des chefs de Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]]
 
@@ -52,3 +52,5 @@ Douze autres personnes le portent.
 — · יוֹחָנָן
 
 Plusieurs personnes portent ce nom ; le numéro 3110 est le leur à toutes.
+
+Nature : personne

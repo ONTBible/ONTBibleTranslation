@@ -14,9 +14,9 @@
 
 ## Después de las serpientes
 
-[[Yisraʾel|Yisřāʾél]] rodea [[ʾEdom|ʾĔdōm]] por el desierto. El pueblo ya no puede más. Lo muerden serpientes, muchos mueren, y [[Mosheh|Moshèh]] levanta sobre una vara una serpiente de cobre: el que la mira vive (*Números* 21:6-9).
+[[Yisraʾel|YisřāʾÉl]] rodea [[ʾEdom|ʾĔdōm]] por el desierto. El pueblo ya no puede más. Lo muerden serpientes, muchos mueren, y [[Mosheh|Moshèh]] levanta sobre una vara una serpiente de cobre: el que la mira vive (*Números* 21:6-9).
 
-La frase siguiente es muy sencilla: «*Los hijos de [[Yisraʾel|Yisřāʾél]] partieron, y acamparon en ʾOvoth*» (*Números* 21:10). ==La marcha se reanuda.== La parada siguiente es [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], en el desierto, frente a [[Moʾav|Mōʾāv]], «*por el lado del sol naciente*» (*Números* 21:11).
+La frase siguiente es muy sencilla: «*Los hijos de [[Yisraʾel|YisřāʾÉl]] partieron, y acamparon en ʾOvoth*» (*Números* 21:10). ==La marcha se reanuda.== La parada siguiente es [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], en el desierto, frente a [[Moʾav|Mōʾāv]], «*por el lado del sol naciente*» (*Números* 21:11).
 
 La gran lista de las etapas coloca ʾOvoth en el mismo punto del camino, justo después de [[Punon|Pūnon]] (*Números* 33:43-44).
 
@@ -37,3 +37,5 @@ La etapa anterior: [[Punon|Pūnon]]. El país que se rodea: [[ʾEdom|ʾĔdōm]].
 ## Source
 
 88 · אֹבֹת
+
+Nature : lieu

@@ -17,7 +17,7 @@ El español tiene dos verbos donde otras lenguas tienen uno. *Sé quién es, per
 
 ## Un saber que toca
 
-La **daʿath** no siempre es tan íntima. Se puede matar a alguien «*sin* **daʿath**», sin haberlo querido, y entonces la ley abre una ciudad adonde huir (Deuteronomio 4:42). Es también ==un saber de las manos==. [[Betsalʾel|Bətsalʾél]] está lleno de ella para trabajar el oro, la madera y la piedra del santuario (Éxodo 31:3).
+La **daʿath** no siempre es tan íntima. Se puede matar a alguien «*sin* **daʿath**», sin haberlo querido, y entonces la ley abre una ciudad adonde huir (Deuteronomio 4:42). Es también ==un saber de las manos==. [[Betsalʾel|BətsalʾÉl]] está lleno de ella para trabajar el oro, la madera y la piedra del santuario (Éxodo 31:3).
 
 Pero siempre cambia al que la tiene. No son *conocimientos*, en plural, guardados como en un almacén. La palabra rara vez nombra un dato que uno se queda para sí. Nombra ==lo que uno ha encontrado, ha probado, ha aprendido a hacer==.
 

@@ -11,7 +11,7 @@
 
 En la mesa, los griegos rebajaban el vino con agua. El vino (*akratos* / ἄκρατος) es el que no se ha rebajado: *a-*, «sin», y el verbo «mezclar». Se sube pronto a la cabeza.
 
-El *Apocalipsis* habla del vino de la ira de **ʾĔlohīm**, «*mezclado* akratos *en la copa*» (*Apocalipsis* 14:10). ==«Mezclado sin mezcla»: las dos palabras griegas chocan.== Se entiende de ordinario que ese vino está preparado, servido, pero que ningún agua lo suaviza. La imagen es antigua. [[Yirmeyahu|Yiřməyāhū]] debe tomar de la mano de **YHWH** una copa de vino, la del furor, y dársela a beber a los **gōyim** (*Jeremías* 25:15). La Septuaginta, la traducción griega de la Biblia hebrea, ya pone ahí esta palabra: «*el vino* akratos».
+El *Apocalipsis* habla del vino de la ira de **ʾĔlohīm**, «*mezclado* akratos *en la copa*» (*Apocalipsis* 14:10). ==«Mezclado sin mezcla»: las dos palabras griegas chocan.== Se entiende de ordinario que ese vino está preparado, servido, pero que ningún agua lo suaviza. La imagen es antigua. [[Yirmeyahu|YiřməYāhū]] debe tomar de la mano de **YHWH** una copa de vino, la del furor, y dársela a beber a los **gōyim** (*Jeremías* 25:15). La Septuaginta, la traducción griega de la Biblia hebrea, ya pone ahí esta palabra: «*el vino* akratos».
 
 ## Cómo lo sabemos
 

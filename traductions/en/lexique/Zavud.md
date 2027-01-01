@@ -16,13 +16,13 @@
 
 Zāvūd, son of Nāthān, has two titles in the list of [[Shelomoh|Shəlomoh]]'s men: he is **kohén** and “*friend of the **mèlèkh***” (*1 Kings* 4:5). Friend of the king seems to be a real office, that of someone close whose advice is heard. [[Ḥushay|Ḥūshay]] had held it with [[Dawid|Dāwid]].
 
-[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], head of the stewards, also has a father named Nāthān. They are probably brothers. Their father is perhaps [[Natan-le-naviʾ|the nāvīʾ]] who had helped [[Shelomoh|Shəlomoh]] to become king. The text does not say.
+[[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū]], head of the stewards, also has a father named Nāthān. They are probably brothers. Their father is perhaps [[Natan-le-naviʾ|the nāvīʾ]] who had helped [[Shelomoh|Shəlomoh]] to become king. The text does not say.
 
 ## See also
 
 House: [[Natan-le-naviʾ|Nāthān]], the father.
 
-Brother: [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
+Brother: [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brother: [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
 ## Source
 
 2071 · זָבוּד
+
+Nature : personne

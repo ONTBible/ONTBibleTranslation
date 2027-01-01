@@ -1,4 +1,4 @@
-# ʾĂviyyāh, son of Yāřovʿām
+# ʾĂviYYāh, son of Yāřovʿām
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**.
 
 ## The sick child
 
-ʾĂviyyāh, still young, falls ill (*1 Kings* 14:1). His father [[Yarovʿam|Yāřovʿām]] sends his mother, in disguise, to question the **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] in [[Shiloh]]. The old man is blind, but he recognizes her by the sound of her steps.
+ʾĂviYYāh, still young, falls ill (*1 Kings* 14:1). His father [[Yarovʿam|Yāřovʿām]] sends his mother, in disguise, to question the **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] in [[Shiloh]]. The old man is blind, but he recognizes her by the sound of her steps.
 
-The child will die at the moment when she comes back into the city. He will be the only one of the family to receive a tomb, because “*there was found in him something **tōv** toward **YHWH***” (*1 Kings* 14:13). She crosses the threshold of the house, and the boy dies. All [[Yisraʾel|Yisřāʾél]] weeps for him.
+The child will die at the moment when she comes back into the city. He will be the only one of the family to receive a tomb, because “*there was found in him something **tōv** toward **YHWH***” (*1 Kings* 14:13). She crosses the threshold of the house, and the boy dies. All [[Yisraʾel|YisřāʾÉl]] weeps for him.
 
 ## See also
 
@@ -29,12 +29,12 @@ Brother: [[Nadav-fils-de-Yarovʿam|Nādāv]].
 
 Six other people bear it.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, wife of Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, son of Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, son of Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, son of Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén of the eighth division]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén returned from Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, wife of Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, son of Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, son of ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, son of Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén of the eighth division]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén returned from Bāvèl]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Six other people bear it.
 — · אֲבִיָּה
 
 Several people bear this name; the number 29 belongs to all of them.
+
+Nature : personne

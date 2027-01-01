@@ -15,7 +15,7 @@
 
 Imagina una llanura, y una montaña redonda puesta en el borde, ==sin nada alrededor==. Sube a casi seiscientos metros. Se la ve desde muy lejos. Tres tribus se tocan cerca de ella: [[Yissakhar|Yissākhāř]], [[Zevulun|Zəvūlun]] y [[Naftali|Naftālī]].
 
-Es tan fácil de reconocer que sirve de imagen. Para decir que un enemigo vendrá sin falta, [[Yirmeyahu|Yiřməyāhū]] dice: «*como* Tāvōř *entre las montañas*» (*Jeremías* 46:18). Un salmo la hace gritar de alegría con el [[Ḥermon|Ḥèřmōn]] (*Salmos* 89:13 (89:12)).
+Es tan fácil de reconocer que sirve de imagen. Para decir que un enemigo vendrá sin falta, [[Yirmeyahu|YiřməYāhū]] dice: «*como* Tāvōř *entre las montañas*» (*Jeremías* 46:18). Un salmo la hace gritar de alegría con el [[Ḥermon|Ḥèřmōn]] (*Salmos* 89:13 (89:12)).
 
 ## Diez mil hombres bajan
 
@@ -31,7 +31,7 @@ Dos reyes de [[Midyan|Midyān]] mataron a unos hombres en Tāvōř. [[Gidʿon|Gi
 
 Una ciudad del mismo nombre se les da a los [[Lewi|Léwī]] de la familia de [[Merari|Məřāřī]], en tierra de [[Zevulun|Zəvūlun]] (*1 Crónicas* 6:62 (6:77)). Estaba probablemente cerca de la montaña.
 
-Y [[Shemuʾel|Shəmūʾél]] le anuncia a [[Shaʾul-fils-de-Qish|Shāʾūl]] que encontrará a tres hombres en la «*encina de Tāvōř*» (*1 Samuel* 10:3). Suben a [[Bet-ʾEl|Béth-ʾÉl]]: esa encina está, pues, mucho más al mediodía.
+Y [[Shemuʾel|ShəmūʾÉl]] le anuncia a [[Shaʾul-fils-de-Qish|Shāʾūl]] que encontrará a tres hombres en la «*encina de Tāvōř*» (*1 Samuel* 10:3). Suben a [[Bet-ʾEl|Béth-ʾÉl]]: esa encina está, pues, mucho más al mediodía.
 
 ## Ver también
 
@@ -42,8 +42,10 @@ Los que suben allí: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]]. El que los esp
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí diez veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada תָּבוֹר, que separa la montaña, la ciudad y la encina.
 - [«Tabor, Mount», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tabor-mount.html), 1939: la forma de la montaña y su altura, 1 843 pies (562 metros).
-- [«Mount Tabor», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Mount_Tabor): su lugar, al final de la llanura de [[Yizreʿeʾl|Yizřəʿèʾl]], y su altura, que da en 575 metros.
+- [«Mount Tabor», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Mount_Tabor): su lugar, al final de la llanura de [[Yizreʿeʾl|YizřəʿÈʾl]], y su altura, que da en 575 metros.
 
 ## Source
 
 8396 · תָּבוֹר
+
+Nature : lieu

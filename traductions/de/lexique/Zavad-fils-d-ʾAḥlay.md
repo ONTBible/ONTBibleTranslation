@@ -13,7 +13,7 @@
 
 ## Nach dem letzten Namen
 
-Von der Liste der starken Männer von [[Dawid|Dāwid]] gibt es zwei Abschriften. Die von *2. Samuel* 23 endet mit [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] dem [[Ḥitti|Ḥittī]], dem Mann, den [[Dawid|Dāwid]] töten lassen wird, um dessen Frau zu nehmen. Die der *1. Chronik* geht weiter, und der erste hinzugefügte Name ist „*Zāvād, Sohn von [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*“ (*1. Chronik* 11:41).
+Von der Liste der starken Männer von [[Dawid|Dāwid]] gibt es zwei Abschriften. Die von *2. Samuel* 23 endet mit [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] dem [[Ḥitti|Ḥittī]], dem Mann, den [[Dawid|Dāwid]] töten lassen wird, um dessen Frau zu nehmen. Die der *1. Chronik* geht weiter, und der erste hinzugefügte Name ist „*Zāvād, Sohn von [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*“ (*1. Chronik* 11:41).
 
 Sechzehn Männer werden so genannt, von Zāvād bis zum Ende des Kapitels. Ohne die *1. Chronik* hätten wir ihre Namen nie neben dem von [[Dawid|Dāwid]] gelesen.
 
@@ -42,3 +42,5 @@ Fünf weitere Personen tragen ihn.
 — · זָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 2066 gehört ihnen allen.
+
+Nature : personne

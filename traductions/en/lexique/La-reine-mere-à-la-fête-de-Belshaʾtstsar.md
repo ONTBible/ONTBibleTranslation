@@ -10,7 +10,7 @@ It says “the queen”. But the king's wives are already at table with him, and
 
 She calms him first: “*Let your thoughts not frighten you*”. Then she tells him what he should have known: “*There is in your kingdom a man in whom is the **řūaḥ** of the holy **ʾĕlohīm***” (*Daniel* 5:11). The **řūaḥ** is the breath that gives life.
 
-King [[Nevukhadnettsar|Nəvūkhadnètstsař]] had put him at the head of all his wise men. He explains dreams and unties difficult things. She gives his name: “*So let [[Daniyyeʾl|Dāniyyéʾl]] be called*” (*Daniel* 5:12).
+King [[Nevukhadnettsar|Nəvūkhadnètstsař]] had put him at the head of all his wise men. He explains dreams and unties difficult things. She gives his name: “*So let [[Daniyyeʾl|DāniyyÉʾl]] be called*” (*Daniel* 5:12).
 
 The king has him brought, and he reads the writing. That same night, [[Belshaʾtstsar|Bélshaʾtstsař]] is killed (*Daniel* 5:30). Of her, we know nothing more.
 
@@ -21,3 +21,5 @@ The king has him brought, and he reads the writing. That same night, [[Belshaʾt
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

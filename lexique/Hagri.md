@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Hagřī* / הַגְרִי) est d'abord le nom d'un peuple. Au pluriel, on dit les Hagřīʾīm. Le nom rappelle celui de [[Hagar|Hāgāř]], la mère de [[Yishmaʿeʾl|Yishmāʿéʾl]]. On ne sait pas s'il en vient.
+(*Hagřī* / הַגְרִי) est d'abord le nom d'un peuple. Au pluriel, on dit les Hagřīʾīm. Le nom rappelle celui de [[Hagar|Hāgāř]], la mère de [[Yishmaʿeʾl|YishmāʿÉʾl]]. On ne sait pas s'il en vient.
 
 ## Des tentes à l'orient
 
@@ -19,7 +19,7 @@ Un autre récit décrit la bataille. En plein combat, les hommes de [[Reʾuven|�
 
 ## Ennemis, puis au service de Dāwid
 
-Un psaume range les Hagřīm parmi les peuples ligués contre [[Yisraʾel|Yisřāʾél]] (*Psaumes* 83:7 (83:6)). Pourtant, [[Yaziz|Yāzīz]] le Hagřī garde les moutons du roi [[Dawid|Dāwid]] (*1 Chroniques* 27:31). Qui mieux qu'un homme de ce peuple pouvait le faire ?
+Un psaume range les Hagřīm parmi les peuples ligués contre [[Yisraʾel|YisřāʾÉl]] (*Psaumes* 83:7 (83:6)). Pourtant, [[Yaziz|Yāzīz]] le Hagřī garde les moutons du roi [[Dawid|Dāwid]] (*1 Chroniques* 27:31). Qui mieux qu'un homme de ce peuple pouvait le faire ?
 
 Enfin, un combattant de [[Dawid|Dāwid]], [[Mivḥar|Mivḥāř]], est dit « *fils de Hagřī* » (*1 Chroniques* 11:38). Est-ce le nom de son père, ou celui de son peuple ? Les deux sont possibles.
 
@@ -35,3 +35,5 @@ Son fils : [[Mivḥar|Mivḥāř]].
 ## Source
 
 1905 · הַגְרִי
+
+Nature : personne · peuple

@@ -1,4 +1,4 @@
-# Yədaʿyāh, último de los veintidós jefes
+# YədaʿYāh, último de los veintidós jefes
 
 ## Pronunciación
 
@@ -10,21 +10,21 @@
 
 ## El **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה) viene de *yādaʿ*, conocer. Significa «Yāh ha conocido». *Yāh* es una forma corta de **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה) viene de *yādaʿ*, conocer. Significa «Yāh ha conocido». *Yāh* es una forma corta de **YHWH**.
 
-## El segundo Yədaʿyāh
+## El segundo YədaʿYāh
 
-Veintidós jefes de **kohănīm** volvieron de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. La lista contiene dos Yədaʿyāh. El [[Yedaʿyah-fils-de-Yoyariv|primero]] sigue a [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemías* 12:6). Este cierra la lista, un versículo más abajo (*Nehemías* 12:7).
+Veintidós jefes de **kohănīm** volvieron de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. La lista contiene dos YədaʿYāh. El [[Yedaʿyah-fils-de-Yoyariv|primero]] sigue a [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemías* 12:6). Este cierra la lista, un versículo más abajo (*Nehemías* 12:7).
 
-No es un error de copia, porque la lista de la generación siguiente también tiene dos. Al primero lo reemplaza [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], y al segundo [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemías* 12:19 y 21).
+No es un error de copia, porque la lista de la generación siguiente también tiene dos. Al primero lo reemplaza [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], y al segundo [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]] (*Nehemías* 12:19 y 21).
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, hijo de Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén del segundo turno]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, que da para las coronas]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, hijo de Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén del segundo turno]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, que da para las coronas]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · יְדַעְיָה
 
 Varias personas llevan este nombre; el número 3048 es el de todas ellas.
+
+Nature : personne

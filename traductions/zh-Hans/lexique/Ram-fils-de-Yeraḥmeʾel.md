@@ -1,4 +1,4 @@
-# Řām（喇¯姆），Yəřaḥməʾél（耶喇合默埃勒）的儿子
+# Řām（喇¯姆），YəřaḥməʾÉl（耶喇合默埃勒）的儿子
 
 ## 读音
 
@@ -13,15 +13,15 @@
 
 ## 长子的长子
 
-他的父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的头生子。他自己又是 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的头生子。这一节接连两次用了这个词（*历代志上* 2:25）。
+他的父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的头生子。他自己又是 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）的头生子。这一节接连两次用了这个词（*历代志上* 2:25）。
 
-他和叔伯同名，那是另一个 [[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆），[[Dawid|Dāwid]]（达¯威德）的祖先。不要把两个人弄混。[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的儿子 Řām（喇¯姆），有三个儿子：[[Maʿats]]（玛亚茨）、[[Yamin-fils-de-Ram|Yāmīn]]（雅¯米¯恩）和 [[ʿEqer|ʿÉqèř]]（蔼恺尔；*历代志上* 2:27）。在书里，他这一支到这里就没有下文了。
+他和叔伯同名，那是另一个 [[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆），[[Dawid|Dāwid]]（达¯威德）的祖先。不要把两个人弄混。[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）的儿子 Řām（喇¯姆），有三个儿子：[[Maʿats]]（玛亚茨）、[[Yamin-fils-de-Ram|Yāmīn]]（雅¯米¯恩）和 [[ʿEqer|ʿÉqèř]]（蔼恺尔；*历代志上* 2:27）。在书里，他这一支到这里就没有下文了。
 
 ## 另见
 
-家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）。
+家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）。
 
-兄弟：[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
+兄弟：[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
 儿女：[[Maʿats]]（玛亚茨）、[[Yamin-fils-de-Ram|Yāmīn]]（雅¯米¯恩）和 [[ʿEqer|ʿÉqèř]]（蔼恺尔）。
 
@@ -44,3 +44,5 @@
 — · רָם
 
 叫这个名字的不止一个人；编号 7410 是他们共用的。
+
+Nature : personne

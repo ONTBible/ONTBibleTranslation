@@ -15,7 +15,7 @@ También se puede agrandar a alguien con la palabra, diciendo su grandeza. [[Mir
 
 Unas líneas más abajo, el sujeto cambia de lado. Los vecinos de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] se enteran de «*que el Señor* emegalunen *su bondad con ella*» (*Lucas* 1:58).
 
-El hebreo tiene los dos sentidos en un solo verbo. En la Septuaginta, la traducción griega de la Biblia hebrea, 10 de los 11 usos comparados traducen (*gādal* / גָּדַל | *megalunō* / μεγαλύνω), «hacer grande». **YHWH** agranda así a [[Shelomoh|Shəlomoh]] a los ojos de todo [[Yisraʾel|Yisřāʾél]] (*1 Crónicas* 29:25). Y un salmo invita a hacer lo mismo con la palabra: «gaddəlū **YHWH** *conmigo*» (*Salmos* 34:4 (34:3)).
+El hebreo tiene los dos sentidos en un solo verbo. En la Septuaginta, la traducción griega de la Biblia hebrea, 10 de los 11 usos comparados traducen (*gādal* / גָּדַל | *megalunō* / μεγαλύνω), «hacer grande». **YHWH** agranda así a [[Shelomoh|Shəlomoh]] a los ojos de todo [[Yisraʾel|YisřāʾÉl]] (*1 Crónicas* 29:25). Y un salmo invita a hacer lo mismo con la palabra: «gaddəlū **YHWH** *conmigo*» (*Salmos* 34:4 (34:3)).
 
 ## Cómo lo sabemos
 

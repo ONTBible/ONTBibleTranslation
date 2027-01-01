@@ -18,7 +18,7 @@ Die Könige bauen dort. [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] arbeitet viel an 
 
 ## Das Viertel der Diener
 
-Nach dem Exil, als [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] die Stadt wieder aufbaut, wohnen dort die Diener des Tempels, gegenüber dem Wassertor (*Nehemia* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] und [[Gishpaʾ|Gishpāʾ]] sind für sie verantwortlich (*Nehemia* 11:21). Sie leben nur ein paar Schritte von ihrer Arbeit entfernt.
+Nach dem Exil, als [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] die Stadt wieder aufbaut, wohnen dort die Diener des Tempels, gegenüber dem Wassertor (*Nehemia* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] und [[Gishpaʾ|Gishpāʾ]] sind für sie verantwortlich (*Nehemia* 11:21). Sie leben nur ein paar Schritte von ihrer Arbeit entfernt.
 
 ## Andere ʿOfèl
 
@@ -37,3 +37,5 @@ Die Stadt: [[Yerushalayim|Yəřūshālayim]]. Die Verantwortlichen: [[Tsiḥaʾ-
 ## Source
 
 6077 · עֹפֶל
+
+Nature : lieu

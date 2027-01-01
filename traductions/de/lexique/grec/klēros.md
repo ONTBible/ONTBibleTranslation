@@ -17,7 +17,7 @@ Griechische Verse zeigen Männer, von denen jeder seinen Gegenstand kennzeichnet
 
 Die Soldaten teilen die Kleider von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] unter sich auf, „*indem sie den* klēros *werfen*“ (*Matthäus* 27:35). *Johannes* 19:24 liest darin einen Psalm, und dort steht im Hebräischen *gōřāl* (*Psalmen* 22:19).
 
-Später muss [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] im Kreis der Zwölf ersetzt werden. „*Und der* klēros *fiel auf* [[Mattityah-choisi-par-le-sort|Mattithyāh]]“ (*Apostelgeschichte* 1:26). Kurz davor sagte [[Kefaʾ|Kéfāʾ]] von [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], er habe „*den* klēros *dieses Dienstes*“ bekommen (*Apostelgeschichte* 1:17): Da ist es schon der Anteil.
+Später muss [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] im Kreis der Zwölf ersetzt werden. „*Und der* klēros *fiel auf* [[Mattityah-choisi-par-le-sort|MattithYāh]]“ (*Apostelgeschichte* 1:26). Kurz davor sagte [[Kefaʾ|Kéfāʾ]] von [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], er habe „*den* klēros *dieses Dienstes*“ bekommen (*Apostelgeschichte* 1:17): Da ist es schon der Anteil.
 
 ### Zwei hebräische Wörter
 

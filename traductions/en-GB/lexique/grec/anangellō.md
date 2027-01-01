@@ -22,7 +22,7 @@ The woman of [[Shomron|Shoməřōn]], at the well, is waiting for the Anointed O
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses this verb 145 times out of 191 for (*nāgad* / נָגַד | *anangellō* / ἀναγγέλλω), “to tell, to report”. The two verbs do the same work: someone knows, and he lets the other person know.
 
-In the verse of [[Yeshaʿyahu|Yəshaʿyāhū]] quoted by *Romans* 15:21, “*those to whom nothing was* anēngelē *about him will see*”, the Hebrew has another verb, *sāfař* (*Isaiah* 52:15).
+In the verse of [[Yeshaʿyahu|YəshaʿYāhū]] quoted by *Romans* 15:21, “*those to whom nothing was* anēngelē *about him will see*”, the Hebrew has another verb, *sāfař* (*Isaiah* 52:15).
 
 ## How we know this
 

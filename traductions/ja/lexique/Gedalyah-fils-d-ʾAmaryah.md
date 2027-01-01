@@ -1,4 +1,4 @@
-# Gədalyāh（ゲ˘ダㇽ゚ヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子
+# GədalYāh（ゲ˘ダㇽ゚ヤー）、ʾĂmařYāh（ア˘マㇽヤー）の息子
 
 ## 発音
 
@@ -10,17 +10,17 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Gədalyāh* / גְּדַלְיָה)（ゲ˘ダㇽ゚ヤー）。この名は「Yāhは大きい」という意味です。*Yāh*は**YHWH**の短い形です。
+(*GədalYāh* / גְּדַלְיָה)（ゲ˘ダㇽ゚ヤー）。この名は「Yāhは大きい」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 祖父
 
-Gədalyāh（ゲ˘ダㇽ゚ヤー）は[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）の祖父です。名が挙がるのは一度だけ、この書の最初の行で、息子の[[Kushi-fils-de-Gedalyah|Kūshī]]（クーシー）と父の[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（ア˘マㇽヤー）の間です（*ゼファニヤ書* 1:1）。
+GədalYāh（ゲ˘ダㇽ゚ヤー）は[[Tsefanyah|TsəfanYāh]]（ツェ˘ファンヤー）の祖父です。名が挙がるのは一度だけ、この書の最初の行で、息子の[[Kushi-fils-de-Gedalyah|Kūshī]]（クーシー）と父の[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]]（ア˘マㇽヤー）の間です（*ゼファニヤ書* 1:1）。
 
-[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）は[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の治世に語ります。ですから祖父は、おそらくその二代前の王、[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）の長い治世に生きていたのでしょう。これは計算です。本文は、彼について年代も、町も、仕事も示していません。
+[[Tsefanyah|TsəfanYāh]]（ツェ˘ファンヤー）は[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の治世に語ります。ですから祖父は、おそらくその二代前の王、[[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（メ˘ナッシェ）の長い治世に生きていたのでしょう。これは計算です。本文は、彼について年代も、町も、仕事も示していません。
 
 ## あわせて読む
 
-家：父[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（ア˘マㇽヤー）。
+家：父[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]]（ア˘マㇽヤー）。
 
 息子：[[Kushi-fils-de-Gedalyah|Kūshī]]（クーシー）。
 
@@ -28,7 +28,7 @@ Gədalyāh（ゲ˘ダㇽ゚ヤー）は[[Tsefanyah|Tsəfanyāh]]（ツェ˘フ�
 
 ほかに1人がこの名を持っています。
 
-- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh（ゲ˘ダㇽ゚ヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
+- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh（ゲ˘ダㇽ゚ヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Gədalyāh（ゲ˘ダㇽ゚ヤー）は[[Tsefanyah|Tsəfanyāh]]（ツェ˘フ�
 — · גְּדַלְיָה
 
 この名を持つ人は何人もいます。1436番は、その全員に共通の番号です。
+
+Nature : personne

@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · עֲמָשָׂא
 
 Varias personas llevan este nombre; el número 6021 es el de todas ellas.
+
+Nature : personne

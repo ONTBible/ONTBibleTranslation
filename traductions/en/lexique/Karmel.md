@@ -24,15 +24,15 @@ The second is ==a small town in the heights of [[Yehudah|Yəhūdāh]]== (*Joshua
 
 ## What the corpus does with it
 
-Three years without rain. [[ʾÉliyyāhū]] has all [[Yisřāʾél]] gathered on the Kařmèl, with four hundred and fifty **nəvīʾīm** of [[Baʿal]] and four hundred of the [[ʾAsherah|ʾĂshéřāh]] (*1 Kings* 18:19). He says to the people: “How long ==will you limp on two branches==? If **YHWH** is the **ʾĔlohīm**, follow him; if it is [[Baʿal]], follow him.” And the people ==do not answer him a word==.
+Three years without rain. [[ʾÉliYYāhū]] has all [[YisřāʾÉl]] gathered on the Kařmèl, with four hundred and fifty **nəvīʾīm** of [[Baʿal]] and four hundred of the [[ʾAsherah|ʾĂshéřāh]] (*1 Kings* 18:19). He says to the people: “How long ==will you limp on two branches==? If **YHWH** is the **ʾĔlohīm**, follow him; if it is [[Baʿal]], follow him.” And the people ==do not answer him a word==.
 
 The **nəvīʾīm** of [[Baʿal]] cry out from morning to noon: “[[Baʿal]], answer us!” ==No voice, no one who answers.== They ==limp== around their altar — the very verb, *pāsaḥ*, that told of the people limping on two branches. Noon passes. ==No voice, no one who answers, no one who listens.==
 
-There had already been an altar of **YHWH** on this mountain, ==and it had been torn down==. [[ʾEliyyahu|ʾÉliyyāhū]] raises it again with twelve stones, ==according to the number of the tribes of the sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, the one to whom the **dāvāř** had said: [[Yisraʾel|Yisřāʾél]] will be your **shém**. He has a trench dug, and pours the water three times.
+There had already been an altar of **YHWH** on this mountain, ==and it had been torn down==. [[ʾEliyyahu|ʾÉliYYāhū]] raises it again with twelve stones, ==according to the number of the tribes of the sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, the one to whom the **dāvāř** had said: [[Yisraʾel|YisřāʾÉl]] will be your **shém**. He has a trench dug, and pours the water three times.
 
 At the hour when the evening *minḥāh* goes up, he speaks. The fire of **YHWH** falls, and devours the **ʿolāh**, the wood, ==the stones, the dust==, and licks up the water in the trench. The people fall face to the ground: “*YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, he is the **ʾĔlohīm**==!” Twice.
 
-Then [[ʾEliyyahu|ʾÉliyyāhū]] goes back up to the top. He bends down to the earth, his face between his knees, and sends his servant to look ==toward the sea==. Seven times. At the seventh, a small cloud rises from the sea, ==as big as the palm of a hand==. The rain comes.
+Then [[ʾEliyyahu|ʾÉliYYāhū]] goes back up to the top. He bends down to the earth, his face between his knees, and sends his servant to look ==toward the sea==. Seven times. At the seventh, a small cloud rises from the sea, ==as big as the palm of a hand==. The rain comes.
 
 [[ʾĔlīshāʿ]] stays there afterward. It is to the Kařmèl that the woman of [[Shunem|Shūném]] comes to find him when her son has died (*2 Kings* 4:25).
 
@@ -42,9 +42,9 @@ Then [[ʾEliyyahu|ʾÉliyyāhū]] goes back up to the top. He bends down to the 
 
 ## See also
 
-The one who brings the fire down there: [[ʾÉliyyāhū]]. The one who stays there after him: [[ʾĔlīshāʿ]], and his servant [[Géḥăzī]]. The god who does not answer: [[Baʿal]]. The woman who had fed that god's **nəvīʾīm**: [[ʾĪzèvèl]].
+The one who brings the fire down there: [[ʾÉliYYāhū]]. The one who stays there after him: [[ʾĔlīshāʿ]], and his servant [[Géḥăzī]]. The god who does not answer: [[Baʿal]]. The woman who had fed that god's **nəvīʾīm**: [[ʾĪzèvèl]].
 
-Where [[ʾEliyyahu|ʾÉliyyāhū]] flees next: [[Ḥořév]].
+Where [[ʾEliyyahu|ʾÉliYYāhū]] flees next: [[Ḥořév]].
 
 ## How we know this
 
@@ -56,3 +56,5 @@ Where [[ʾEliyyahu|ʾÉliyyāhū]] flees next: [[Ḥořév]].
 ## Source
 
 3760 · כַּרְמֶל
+
+Nature : lieu

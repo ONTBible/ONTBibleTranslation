@@ -13,7 +13,7 @@
 
 ## A memory shared by two soldiers
 
-Bidqař is [[Yehuʾ|Yéhūʾ]]'s officer. [[Yehuʾ|Yéhūʾ]] has just killed [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], with an arrow, in his chariot. He asks Bidqař to take the body and throw it into the field of [[Navot|Nāvōth]], the man who had been killed so that his vineyard could be taken.
+Bidqař is [[Yehuʾ|Yéhūʾ]]'s officer. [[Yehuʾ|Yéhūʾ]] has just killed [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], with an arrow, in his chariot. He asks Bidqař to take the body and throw it into the field of [[Navot|Nāvōth]], the man who had been killed so that his vineyard could be taken.
 
 Then he reminds him of their past: “*Remember: you and I were riding side by side behind [[ʾAḥʾav|ʾAḥʾāv]], his father*” (*2 Kings* 9:25). That day, **YHWH** had announced that the blood of [[Navot|Nāvōth]] would be paid for in this very field. The text reports no answer from Bidqař.
 
@@ -26,3 +26,5 @@ Then he reminds him of their past: “*Remember: you and I were riding side by s
 ## Source
 
 920 · בִּדְקַר
+
+Nature : personne

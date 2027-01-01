@@ -16,3 +16,5 @@ El relato solo ha nombrado hasta ahora a cuatro personas: ʾĀdām, [[Ḥawwah|�
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

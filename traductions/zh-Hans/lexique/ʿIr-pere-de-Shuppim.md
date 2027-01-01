@@ -30,3 +30,5 @@
 ## Source
 
 5893 · עִיר
+
+Nature : personne

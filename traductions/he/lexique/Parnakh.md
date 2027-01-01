@@ -30,3 +30,5 @@
 ## Source
 
 6535 · פַּרְנָךְ
+
+Nature : personne

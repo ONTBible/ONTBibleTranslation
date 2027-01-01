@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · שַׁעַף
 
 Plusieurs personnes portent ce nom ; le numéro 8174 est le leur à toutes.
+
+Nature : personne

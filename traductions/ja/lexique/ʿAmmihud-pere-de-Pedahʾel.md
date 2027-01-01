@@ -1,4 +1,4 @@
-# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Pədahʾél（ペ˘ダㇵエーㇽ゚）の父
+# ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、PədahʾÉl（ペ˘ダㇵエーㇽ゚）の父
 
 ## 発音
 
@@ -16,13 +16,13 @@
 
 ## 一覧の最後の父
 
-[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）を分ける人々の一覧は、[[Naftali|Naftālī]]（ナㇷターリ゚ー）の部族で終わります。「*一人の長、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Pedahʾel|Pədahʾél]]*（ペ˘ダㇵエーㇽ゚）」（*民数記* 34:28）。
+[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）を分ける人々の一覧は、[[Naftali|Naftālī]]（ナㇷターリ゚ー）の部族で終わります。「*一人の長、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の子[[Pedahʾel|PədahʾÉl]]*（ペ˘ダㇵエーㇽ゚）」（*民数記* 34:28）。
 
-同じ名は、もっと前に、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族のところですでに出てきました。そちらの[[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）は、[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の父です。三人目は[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の人で、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）の父[[Nun|Nūn]]（ヌーン）の祖父です。つまりこの名は、この時代にはよくある名でした。
+同じ名は、もっと前に、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族のところですでに出てきました。そちらの[[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]]（ʿアㇺミーフーㇳ゙）は、[[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）の父です。三人目は[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）の人で、[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（イェ˘ホーシュァʿ）の父[[Nun|Nūn]]（ヌーン）の祖父です。つまりこの名は、この時代にはよくある名でした。
 
 ## あわせて読む
 
-息子：[[Pedahʾel|Pədahʾél]]（ペ˘ダㇵエーㇽ゚）。
+息子：[[Pedahʾel|PədahʾÉl]]（ペ˘ダㇵエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -30,7 +30,7 @@
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Laʿdān（ラ゚ʿァダーン）の息子]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ʿOmřī（ʿオㇺリー）の息子]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Shəmūʾél（シェ˘ムーエーㇽ゚）の父]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、ShəmūʾÉl（シェ˘ムーエーㇽ゚）の父]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（ʿアㇺミーフーㇳ゙）、Talmay（タㇽ゚マィ）の父]]
 
 ## どうして分かるのか
@@ -44,3 +44,5 @@
 — · עַמִּיהוּד
 
 この名を持つ人は何人もいます。5989番は、その全員に共通の番号です。
+
+Nature : personne

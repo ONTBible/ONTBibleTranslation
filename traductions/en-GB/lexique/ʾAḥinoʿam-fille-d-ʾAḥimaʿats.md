@@ -15,9 +15,9 @@
 
 ## The first wife of a mèlèkh
 
-ʾĂḥīnoʿam is the **ʾishshāh** of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 14:50). The verse before mentions three sons and two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]]. She is named right after them. So she is taken to be their mother, even if the text does not write it in so many words.
+ʾĂḥīnoʿam is the **ʾishshāh** of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 14:50). The verse before mentions three sons and two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]]. She is named right after them. So she is taken to be their mother, even if the text does not write it in so many words.
 
-We never see her act. Another [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], who came from Yizřəʿèʾl, will be the **ʾishshāh** of [[Dawid|Dāwid]].
+We never see her act. Another [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], who came from YizřəʿÈʾl, will be the **ʾishshāh** of [[Dawid|Dāwid]].
 
 ## See also
 
@@ -31,7 +31,7 @@ Children: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnād
 
 One other person bears it.
 
-- [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam of Yizřəʿèʾl]]
+- [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam of YizřəʿÈʾl]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ One other person bears it.
 — · אֲחִינֹעַם
 
 Several people bear this name; the number 293 belongs to all of them.
+
+Nature : personne

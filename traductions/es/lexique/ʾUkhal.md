@@ -14,7 +14,7 @@
 
 ## ¿Un nombre o un verbo?
 
-[[ʾAgur|ʾĀgūř]], un sabio de quien solo se conoce la página que dejó, se dirige a dos personas. Primero [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], a quien llama dos veces. Luego ʾUkhāl, una sola vez, el último (*Proverbios* 30:1). Son quizá sus discípulos.
+[[ʾAgur|ʾĀgūř]], un sabio de quien solo se conoce la página que dejó, se dirige a dos personas. Primero [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]], a quien llama dos veces. Luego ʾUkhāl, una sola vez, el último (*Proverbios* 30:1). Son quizá sus discípulos.
 
 El hebreo antiguo se escribía sin vocales. Con otras vocales, las letras de ʾUkhāl dan un verbo: «y estoy agotado». La frase no nombraría entonces a nadie. Las dos lecturas existen, y nada más en la Biblia permite elegir.
 
@@ -27,3 +27,5 @@ El hebreo antiguo se escribía sin vocales. Con otras vocales, las letras de ʾU
 ## Source
 
 401 · אֻכָל
+
+Nature : personne

@@ -20,9 +20,9 @@ Yōnāthān（ヨーナーサ゚ーン）は、大**kohén**（コヘーン）�
 ほかに6人がこの名を持っています。
 
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（ヨーナーサ゚ーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（ヨーナーサ゚ーン）、Yādāʿ（ヤーダーʿァ）の息子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾÉl（ʿア˘サーㇵエーㇽ゚）の息子]]
 - [[Yonatan-le-Harari|Yōnāthān（ヨーナーサ゚ーン）、Hăřāřī（ハ˘ラーリー）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（ヨーナーサ゚ーン）、ʿÈvèd（ʿエヴェㇳ゙）の父]]
 
@@ -37,3 +37,5 @@ Yōnāthān（ヨーナーサ゚ーン）は、大**kohén**（コヘーン）�
 — · יוֹנָתָן
 
 この名を持つ人は何人もいます。3129番は、その全員に共通の番号です。
+
+Nature : personne

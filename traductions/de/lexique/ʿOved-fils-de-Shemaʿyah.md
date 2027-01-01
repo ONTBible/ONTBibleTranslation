@@ -1,4 +1,4 @@
-# ʿŌvéd, Sohn von Shəmaʿyāh
+# ʿŌvéd, Sohn von ShəmaʿYāh
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Der Name des Großvaters
 
-Der Großvater heißt [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Der Enkel trägt die erste Hälfte dieses Namens. Er wird als dritter Sohn von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] genannt (*1. Chronik* 26:7). ʿŌvéd und seine Brüder sind keine einfachen Wächter: Der Vers davor sagt, dass die Söhne von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] das Haus ihres Vaters leiten (*1. Chronik* 26:6). Ihr Dienst ist es, die Tore des Hauses von **YHWH** zu bewachen.
+Der Großvater heißt [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Der Enkel trägt die erste Hälfte dieses Namens. Er wird als dritter Sohn von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] genannt (*1. Chronik* 26:7). ʿŌvéd und seine Brüder sind keine einfachen Wächter: Der Vers davor sagt, dass die Söhne von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] das Haus ihres Vaters leiten (*1. Chronik* 26:6). Ihr Dienst ist es, die Tore des Hauses von **YHWH** zu bewachen.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] und [[Semakhyahu|Səmakhyāhū]].
+Die Brüder: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] und [[Semakhyahu|SəmakhYāhū]].
 
 ## Derselbe Name
 
@@ -29,7 +29,7 @@ Vier weitere Personen tragen ihn.
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, Sohn von ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, Sohn von Boʿaz]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř von Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, Vater von ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Vier weitere Personen tragen ihn.
 — · עוֹבֵד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5744 gehört ihnen allen.
+
+Nature : personne

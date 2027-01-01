@@ -13,7 +13,7 @@
 
 ## El mèlèkh de Ḥèvřōn
 
-Hōhām reina en [[Ḥevron|Ḥèvřōn]]. Es el primero a quien [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] envía un mensaje: hay que golpear [[Givʿon|Givʿōn]], que ha hecho la paz con [[Yisraʾel|Yisřāʾél]] (*Josué* 10:3).
+Hōhām reina en [[Ḥevron|Ḥèvřōn]]. Es el primero a quien [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] envía un mensaje: hay que golpear [[Givʿon|Givʿōn]], que ha hecho la paz con [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:3).
 
 Termina como los otros cuatro, sacado de una cueva y matado en [[Maqqedah|Maqqédāh]]. Unos días más tarde, [[Ḥevron|Ḥèvřōn]] es tomada, y se mata allí otra vez a «*su mèlèkh*» (*Josué* 10:37). Es quizá un sucesor. El texto no lo explica.
 
@@ -26,3 +26,5 @@ Termina como los otros cuatro, sacado de una cueva y matado en [[Maqqedah|Maqqé
 ## Source
 
 1944 · הוֹהָם
+
+Nature : personne

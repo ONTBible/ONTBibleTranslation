@@ -39,3 +39,5 @@ The five kings: [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]], [[Hoham|Hōhām]], [[Pir�
 ## Source
 
 4719 · מַקֵּדָה
+
+Nature : lieu

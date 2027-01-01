@@ -24,3 +24,5 @@
 ## Source
 
 7861 · שִׁטְרַי
+
+Nature : personne

@@ -32,7 +32,7 @@
 
 ## 回到一个人那里
 
-**nəvīʾīm**（讷维¯以¯姆）拿这个走路用的动词，对一整群百姓说话。“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），*回来吧，回到 **YHWH** 你的 **ʾĔlohīm**（艾˘罗熙¯姆）这里*”（*何西阿书* 14:2 (14:1)）。在 *阿摩司书* 4，有一句责备像副歌一样，来了五次：“*你们却没有回到我这里来。*”
+**nəvīʾīm**（讷维¯以¯姆）拿这个走路用的动词，对一整群百姓说话。“[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），*回来吧，回到 **YHWH** 你的 **ʾĔlohīm**（艾˘罗熙¯姆）这里*”（*何西阿书* 14:2 (14:1)）。在 *阿摩司书* 4，有一句责备像副歌一样，来了五次：“*你们却没有回到我这里来。*”
 
 回来是两头的事：“*你们回到我这里来，我就回到你们那里去*”（*玛拉基书* 3:7）。
 
@@ -54,7 +54,7 @@
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 

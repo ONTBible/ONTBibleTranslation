@@ -65,3 +65,5 @@ G3136 · Μάρθα
 Langue : araméen
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

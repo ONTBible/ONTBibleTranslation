@@ -1,4 +1,4 @@
-# ʿĂzařyāh, son of Yéhūʾ
+# ʿĂzařYāh, son of Yéhūʾ
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
 
 ## In the middle of the line
 
-Starting from [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], the grandson of [[Sheshan|Shéshān]], the list counts thirteen names. ʿĂzařyāh is the seventh: right in the middle. His father is [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], his son [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Chronicles* 2:38-39).
+Starting from [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], the grandson of [[Sheshan|Shéshān]], the list counts thirteen names. ʿĂzařYāh is the seventh: right in the middle. His father is [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], his son [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Chronicles* 2:38-39).
 
-The name was much loved. A king of [[Yehudah|Yəhūdāh]], several **kohănīm** and a companion of [[Daniyyeʾl|Dāniyyéʾl]] had it. The same chapter already mentions [[ʿAzaryah-fils-d-ʾEtan|another]], son of [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Chronicles* 2:8).
+The name was much loved. A king of [[Yehudah|Yəhūdāh]], several **kohănīm** and a companion of [[Daniyyeʾl|DāniyyÉʾl]] had it. The same chapter already mentions [[ʿAzaryah-fils-d-ʾEtan|another]], son of [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Chronicles* 2:8).
 
 ## See also
 
@@ -28,16 +28,16 @@ Son: [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]].
 
 Ten other people bear it.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, companion of Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, son of ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, son of ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, son of Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, son of Yəhōshāfāt named first]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, son of Yəhōshāfāt named fourth]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, son of Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, who builds near his house]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, who explains the tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, who returns with Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, companion of DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, son of ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, son of ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, son of Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, son of Yəhōshāfāt named first]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, son of Yəhōshāfāt named fourth]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, son of ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, who builds near his house]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, who explains the tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, who returns with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -50,3 +50,5 @@ Ten other people bear it.
 — · עֲזַרְיָה
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

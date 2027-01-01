@@ -46,3 +46,5 @@ Eleven other people bear it.
 — · יְהוּדָה
 
 Several people bear this name; the number 3063 belongs to all of them.
+
+Nature : personne

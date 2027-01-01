@@ -17,14 +17,14 @@
 
 The first two leaders who leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] are **kohănīm**. The third, Ḥattūsh, is from the family of [[Dawid|Dāwid]], the **mèlèkh** (*Ezra* 8:2). There is no longer any question of a throne: the country obeys the king of [[Paras|Pāřas]], and Ḥattūsh comes back like the others.
 
-The list of the descendants of [[Dawid|Dāwid]] also contains a [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], of the family of a certain [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:22). Now this name [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] comes right after that of Ḥattūsh in the book of *Ezra*. Perhaps he is the same man.
+The list of the descendants of [[Dawid|Dāwid]] also contains a [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], of the family of a certain [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1 Chronicles* 3:22). Now this name [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]] comes right after that of Ḥattūsh in the book of *Ezra*. Perhaps he is the same man.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, son of Shəmaʿyāh]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, son of Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, son of ShəmaʿYāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, son of ḤăshavnəYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén, head of a family]]
 
 ## How we know this
@@ -39,3 +39,5 @@ Three other people bear it.
 — · חַטּוּשׁ
 
 Several people bear this name; the number 2407 belongs to all of them.
+
+Nature : personne

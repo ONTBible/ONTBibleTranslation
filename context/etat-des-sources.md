@@ -111,7 +111,9 @@ Tous les témoins y sont, vérifiés dans `scroll.tf` (997 rouleaux) :
 Texte consonantique, langue étiquetée (`lang=a` pour l'araméen), lacunes et
 reconstructions marquées, morphologie complète.
 
-**La clause NC est à négocier**, et ce projet l'a déjà fait deux fois. Écrire à
+**La clause NC est acceptée** : le 31 décembre 2026, au sélecteur, Gloire a dit oui
+pour l'app, l'essai et le dépôt public, tous gratuits. Le jour où l'un deviendrait
+payant, elle serait à négocier, et ce projet l'a déjà fait deux fois. Écrire à
 Willem van Peursen, directeur de l'ETCBC — adresse lue sous forme obfusquée sur
 `etcbc.nl/staff/`. Mentionner Jarod Jacobs et Dirk Roorda, qui ont mené la
 conversion. ==La levée dépend en dernier ressort de Martin Abegg== (émérite,
@@ -140,6 +142,10 @@ de correspondance. ==C'est mécanique, ce n'est pas de l'OCR.==
 numéro de version==, et le site de l'éditeur porte « Все права защищены ».
 Contradiction non résolue — à confirmer par écrit auprès de la rédaction des
 revues de la SPbDA.
+
+**Depuis le 31 décembre 2026, l'ONT a sa propre transcription** des deux recensions
+de Tikhonravov (1863, domaine public) : `context/chazon-avraham/slavon-de-tikhonravov/`.
+Kamchatnov et Milkov restent à consulter, non à redistribuer.
 
 **Rien ailleurs** : le Corpus Cyrillo-Methodianum n'a que sept textes canoniques,
 TOROT et PROIEL n'ont pas l'*Apocalypse*, Zenodo et GitHub sont vides.

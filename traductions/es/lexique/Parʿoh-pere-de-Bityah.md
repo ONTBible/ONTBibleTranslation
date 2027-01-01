@@ -1,4 +1,4 @@
-# Pařʿoh, padre de Bithyāh
+# Pařʿoh, padre de BithYāh
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## ¿Cuál de ellos?
 
-A este Pařʿoh solo se lo cita por su hija, [[Bityah|Bithyāh]], a quien [[Mered|Mèřèd]] tomó por **ʾishshāh** (*1 Crónicas* 4:18). No se da su nombre propio. Se ignora, pues, qué rey era, e incluso en qué siglo vivía.
+A este Pařʿoh solo se lo cita por su hija, [[Bityah|BithYāh]], a quien [[Mered|Mèřèd]] tomó por **ʾishshāh** (*1 Crónicas* 4:18). No se da su nombre propio. Se ignora, pues, qué rey era, e incluso en qué siglo vivía.
 
 La Biblia habla de otra boda con una hija de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], la del rey [[Shelomoh|Shəlomoh]] (*1 Reyes* 3:1). Pero [[Mered|Mèřèd]] no es un rey.
 
 ## Ver también
 
-Su hija: [[Bityah|Bithyāh]].
+Su hija: [[Bityah|BithYāh]].
 
 ## El mismo nombre
 
@@ -30,10 +30,10 @@ Otras ocho personas lo llevan.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, en tiempos de ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, en tiempos de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, en tiempos de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, el de la copa de vino]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, que arroja a los niños al río]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ Otras ocho personas lo llevan.
 — · פַּרְעֹה
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.
+
+Nature : personne

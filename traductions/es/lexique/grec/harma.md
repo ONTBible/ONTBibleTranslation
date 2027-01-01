@@ -11,7 +11,7 @@
 
 Un vehículo tirado por caballos: el (*harma* / ἅρμα) es el carro, sobre todo el de guerra, pero también el de las carreras y el de viaje.
 
-De viaje es como se lo encuentra: [[Le-ministre-venu-de-Kush|el ministro venido de Kūsh]] vuelve de [[Yerushalayim|Yəřūshālayim]], «*sentado en su* harmatos, *y leía al* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]» (*Hechos de los Apóstoles* 8:28). La **Řūaḥ** envía a [[Filippos-un-des-Sept|Filippos]] a alcanzar ese carro. Él sube, y más adelante el carro se detiene cerca del agua.
+De viaje es como se lo encuentra: [[Le-ministre-venu-de-Kush|el ministro venido de Kūsh]] vuelve de [[Yerushalayim|Yəřūshālayim]], «*sentado en su* harmatos, *y leía al* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]» (*Hechos de los Apóstoles* 8:28). La **Řūaḥ** envía a [[Filippos-un-des-Sept|Filippos]] a alcanzar ese carro. Él sube, y más adelante el carro se detiene cerca del agua.
 
 El otro carro hace la guerra, y solo se lo oye: las alas de las langostas hacen un ruido «*como un ruido* de harmatōn *de muchos caballos que corren al combate*» (*Apocalipsis* 9:9).
 

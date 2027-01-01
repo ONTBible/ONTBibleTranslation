@@ -77,7 +77,7 @@
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
+saʿir · we-saʿir · Saʿir
 
 ## Source
 

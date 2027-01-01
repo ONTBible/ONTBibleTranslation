@@ -23,3 +23,5 @@
 ## Source
 
 8547 · תָּמַח
+
+Nature : personne

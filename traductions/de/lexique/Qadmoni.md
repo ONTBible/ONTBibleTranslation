@@ -42,3 +42,5 @@ Die anderen Völker der Liste: [[Qénī]], der Qənizzī, [[Ḥittī]], [[Perizz
 6935 · קַדְמֹנִי
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „der“: הַקַּדְמֹנִי, zum Beispiel in *Genesis* 15:19. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie so.
+
+Nature : peuple

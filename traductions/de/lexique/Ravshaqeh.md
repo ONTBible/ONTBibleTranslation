@@ -18,7 +18,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** von [[ʾAssur|ʾAshshūř]], will, dass [[Yerushalayim|Yəřūshālayim]] sich ergibt. Er schickt ein Heer und drei Männer. Řavshāqéh ist der, der spricht.
 
-Drei Verantwortliche kommen aus der Stadt, um ihn anzuhören: [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] und [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. Er fragt sie: „*Was ist das für ein Vertrauen, das du hast?*“ (*2. Könige* 18:19). Die Frage gilt ihrem **mèlèkh**, [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Drei Verantwortliche kommen aus der Stadt, um ihn anzuhören: [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] und [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. Er fragt sie: „*Was ist das für ein Vertrauen, das du hast?*“ (*2. Könige* 18:19). Die Frage gilt ihrem **mèlèkh**, [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 Er nimmt jede Stütze auseinander. [[Mitsrayim|Mitsřayim]]? „*Ein geknicktes Rohr*“, das dem die Hand durchbohrt, der sich darauf stützt. Das Heer? Er bietet zweitausend Pferde an, wenn die Stadt genug Reiter für sie findet. **YHWH**? Er ist es, sagt er, der mich geschickt hat, dieses Land zu zerstören (*2. Könige* 18:25).
 
@@ -32,9 +32,9 @@ Er macht ihnen auch ein Angebot. Sie sollen herauskommen, und jeder wird von sei
 
 ## Niemand antwortet ihm
 
-Das Volk schweigt. [[Ḥizqiyyahu|Ḥizqiyyāhū]] hat es befohlen: „*Ihr sollt ihm nicht antworten*“ (*2. Könige* 18:36). Die drei Gesandten kehren zurück, mit zerrissenen Kleidern, und berichten dem **mèlèkh** seine Worte.
+Das Volk schweigt. [[Ḥizqiyyahu|ḤizqiYYāhū]] hat es befohlen: „*Ihr sollt ihm nicht antworten*“ (*2. Könige* 18:36). Die drei Gesandten kehren zurück, mit zerrissenen Kleidern, und berichten dem **mèlèkh** seine Worte.
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] lässt [[Yeshaʿyahu|Yəshaʿyāhū]] Bescheid geben. Vielleicht, sagt er, wird **YHWH** „*alle Worte von Řavshāqéh*“ hören, der geschickt wurde, um den lebendigen **ʾĔlohīm** zu verhöhnen (*2. Könige* 19:4). Der **nāvīʾ** antwortet, er solle keine Angst haben.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] lässt [[Yeshaʿyahu|YəshaʿYāhū]] Bescheid geben. Vielleicht, sagt er, wird **YHWH** „*alle Worte von Řavshāqéh*“ hören, der geschickt wurde, um den lebendigen **ʾĔlohīm** zu verhöhnen (*2. Könige* 19:4). Der **nāvīʾ** antwortet, er solle keine Angst haben.
 
 Řavshāqéh zieht wieder ab. Sein Herr hat [[Lakhish|Lākhīsh]] schon verlassen. Er trifft ihn, während der eine andere Stadt angreift, [[Livnah|Livnāh]] (*2. Könige* 19:8). Danach spricht der Text nicht mehr von ihm.
 
@@ -47,3 +47,5 @@ Das Volk schweigt. [[Ḥizqiyyahu|Ḥizqiyyāhū]] hat es befohlen: „*Ihr soll
 ## Source
 
 7262 · רַבְשָׁקֵה
+
+Nature : personne

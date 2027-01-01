@@ -25,3 +25,5 @@ These seven men have a question to settle: queen [[Washti|Washtī]] did not come
 ## Source
 
 4825 · מֶרֶס
+
+Nature : personne

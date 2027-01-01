@@ -14,23 +14,23 @@
 
 ## The firstborn
 
-Nəvāyōth is the “*firstborn of [[Yishmaʿeʾl|Yishmāʿéʾl]]*” (*Genesis* 25:13). His father, [[Yishmaʿeʾl|Yishmāʿéʾl]], is himself the first son of [[ʾAvraham|ʾAvřāhām]]. Eleven brothers follow in the list. Each is the head of a people.
+Nəvāyōth is the “*firstborn of [[Yishmaʿeʾl|YishmāʿÉʾl]]*” (*Genesis* 25:13). His father, [[Yishmaʿeʾl|YishmāʿÉʾl]], is himself the first son of [[ʾAvraham|ʾAvřāhām]]. Eleven brothers follow in the list. Each is the head of a people.
 
 ## The brother of the bride
 
-[[ʿEsaw|ʿÉsāw]] has understood that his wives from [[Kenaʿan|Kənaʿan]] displease his father [[Yitsḥaq|Yitsḥāq]]. So he goes to his uncle [[Yishmaʿeʾl|Yishmāʿéʾl]] and takes as **ʾishshāh** a daughter of the family: [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], “*the sister of Nəvāyōth*” (*Genesis* 28:9).
+[[ʿEsaw|ʿÉsāw]] has understood that his wives from [[Kenaʿan|Kənaʿan]] displease his father [[Yitsḥaq|Yitsḥāq]]. So he goes to his uncle [[Yishmaʿeʾl|YishmāʿÉʾl]] and takes as **ʾishshāh** a daughter of the family: [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], “*the sister of Nəvāyōth*” (*Genesis* 28:9).
 
-Further on, this daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]] is called [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], but she is still “*the sister of Nəvāyōth*” (*Genesis* 36:3). It is by her eldest brother that she is identified, alongside her father's name.
+Further on, this daughter of [[Yishmaʿeʾl|YishmāʿÉʾl]] is called [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], but she is still “*the sister of Nəvāyōth*” (*Genesis* 36:3). It is by her eldest brother that she is identified, alongside her father's name.
 
 ## Rams for the altar
 
-Nəvāyōth becomes the name of a tribe of herders. When [[Yeshaʿyahu|Yəshaʿyāhū]] speaks of the raising up of [[Yerushalayim|Yəřūshālayim]], he has the flocks of [[Qedar|Qédāř]] come there, then “*the rams of Nəvāyōth*” (*Isaiah* 60:7). They go up on the altar of **YHWH**, and they are accepted. The first two sons of [[Yishmaʿeʾl|Yishmāʿéʾl]] are still named together.
+Nəvāyōth becomes the name of a tribe of herders. When [[Yeshaʿyahu|YəshaʿYāhū]] speaks of the raising up of [[Yerushalayim|Yəřūshālayim]], he has the flocks of [[Qedar|Qédāř]] come there, then “*the rams of Nəvāyōth*” (*Isaiah* 60:7). They go up on the altar of **YHWH**, and they are accepted. The first two sons of [[Yishmaʿeʾl|YishmāʿÉʾl]] are still named together.
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Brothers and sisters: [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-
 ## Source
 
 5032 · נְבָיוֹת
+
+Nature : personne · peuple

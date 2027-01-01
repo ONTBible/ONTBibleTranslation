@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*ʾĀsāf* / אָסָף) — von *ʾāsāf*, ==sammeln, aufnehmen==: Der Name sagt ==er hat gesammelt== oder ==der, der sammelt==. So heißt auch der Sänger von [[Dawid|Dāwid]], [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von Bèřèkhyāhū]].
+(*ʾĀsāf* / אָסָף) — von *ʾāsāf*, ==sammeln, aufnehmen==: Der Name sagt ==er hat gesammelt== oder ==der, der sammelt==. So heißt auch der Sänger von [[Dawid|Dāwid]], [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von BèřèkhYāhū]].
 
 ## Das Holz der Tore
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ist Mundschenk des Königs von [[Pāřas]], in [[Shushan|Shūshan]]. Der König fragt ihn, was er will, und er erbittet Briefe: für die Statthalter jenseits des Flusses, dass sie ihn bis nach [[Yehudah|Yəhūdāh]] durchlassen; ==und einen Brief für ʾĀsāf, den Hüter des *pařdés* des Königs==, „*damit er mir Holz gibt, um die Balken zu machen für die Tore der Burg des Hauses, für die Mauer der Stadt und für das Haus, in das ich einziehen werde*“. „*Und der König gab sie mir, nach der* **tōv** *Hand meines* **ʾĔlohīm** *über mir*“ (*Nehemia* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ist Mundschenk des Königs von [[Pāřas]], in [[Shushan|Shūshan]]. Der König fragt ihn, was er will, und er erbittet Briefe: für die Statthalter jenseits des Flusses, dass sie ihn bis nach [[Yehudah|Yəhūdāh]] durchlassen; ==und einen Brief für ʾĀsāf, den Hüter des *pařdés* des Königs==, „*damit er mir Holz gibt, um die Balken zu machen für die Tore der Burg des Hauses, für die Mauer der Stadt und für das Haus, in das ich einziehen werde*“. „*Und der König gab sie mir, nach der* **tōv** *Hand meines* **ʾĔlohīm** *über mir*“ (*Nehemia* 2:7-8).
 
 Das ist alles. ʾĀsāf kommt sonst nirgends vor. Das nächste Kapitel setzt die Balken der Tore ein, eines nach dem anderen (*Nehemia* 3:3, 6); es sagt nicht, woher das Holz kommt.
 
@@ -29,16 +29,16 @@ Der Text sagt nicht, woher er kommt. Er hütet die Bäume eines Königs von [[Pa
 
 ## Siehe auch
 
-Derselbe **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von Bèřèkhyāhū]], der Sänger; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, Vater von Yōʾāḥ]], zur Zeit von [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Derselbe **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von BèřèkhYāhū]], der Sänger; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, Vater von Yōʾāḥ]], zur Zeit von [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
-Der, der ihm einen Brief bringt: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Der König, dem er dient: [[Pāřas]].
+Der, der ihm einen Brief bringt: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Der König, dem er dient: [[Pāřas]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, Vorfahr von Mattanyāh]]
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von Bèřèkhyāhū]]
+- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, Vorfahr von MattanYāh]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von BèřèkhYāhū]]
 - [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, Vater von Yōʾāḥ]]
 
 ## Woher wir das wissen
@@ -52,4 +52,6 @@ Drei weitere Personen tragen ihn.
 
 — · אָסָף
 
-Der Name ist derselbe wie der des Sängers, ʾĀsāf, Sohn von Bèřèkhyāhū; der Mann ist ein anderer.
+Der Name ist derselbe wie der des Sängers, ʾĀsāf, Sohn von BèřèkhYāhū; der Mann ist ein anderer.
+
+Nature : personne

@@ -40,3 +40,5 @@
 ## Source
 
 3096 · יַהְצָה
+
+Nature : lieu

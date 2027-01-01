@@ -20,13 +20,13 @@ Il est appelé *ʾallūf*, chef de clan (*Genèse* 36:15). Le même titre revien
 
 ## Un pays qui donne un mèlèkh
 
-[[ʾEdom|ʾĔdōm]] a eu des rois avant [[Yisraʾel|Yisřāʾél]]. Le troisième de la liste, [[Ḥusham|Ḥushām]], vient « *du pays du Témānī* », c'est-à-dire des gens de Témān (*Genèse* 36:34). À la mort de [[Yovav-fils-de-Zeraḥ|Yōvāv]], c'est lui qui devient **mèlèkh**, roi.
+[[ʾEdom|ʾĔdōm]] a eu des rois avant [[Yisraʾel|YisřāʾÉl]]. Le troisième de la liste, [[Ḥusham|Ḥushām]], vient « *du pays du Témānī* », c'est-à-dire des gens de Témān (*Genèse* 36:34). À la mort de [[Yovav-fils-de-Zeraḥ|Yōvāv]], c'est lui qui devient **mèlèkh**, roi.
 
 ## La réputation de Témān
 
-On connaissait ce pays pour ses conseillers. [[Yirmeyahu|Yiřməyāhū]] l'apostrophe ainsi, au nom de **YHWH** : « *N'y a-t-il plus de ḥokhmāh à Témān ?* » (*Jérémie* 49:7). La *ḥokhmāh*, c'est le savoir de celui qui sait faire aboutir les choses.
+On connaissait ce pays pour ses conseillers. [[Yirmeyahu|YiřməYāhū]] l'apostrophe ainsi, au nom de **YHWH** : « *N'y a-t-il plus de ḥokhmāh à Témān ?* » (*Jérémie* 49:7). La *ḥokhmāh*, c'est le savoir de celui qui sait faire aboutir les choses.
 
-On le connaissait aussi pour ses combattants. [[ʿOvadyah|ʿOvadyāh]] annonce un jour où même eux auront peur : « *Tes **gibbōřīm** seront épouvantés, Témān* » (*Abdias* 1:9).
+On le connaissait aussi pour ses combattants. [[ʿOvadyah|ʿOvadYāh]] annonce un jour où même eux auront peur : « *Tes **gibbōřīm** seront épouvantés, Témān* » (*Abdias* 1:9).
 
 ## L'homme de Témān qui parle à ʾIyyōv
 
@@ -53,3 +53,5 @@ Ses frères : [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]], [[Q
 ## Source
 
 8487 · תֵּימָן
+
+Nature : personne · peuple · lieu

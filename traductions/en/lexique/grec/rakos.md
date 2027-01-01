@@ -13,7 +13,7 @@ Clothing worn down to the thread, a rag, a strip of cloth, a scrap of lint: that
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is talking about a bad mending job. “*No one puts a patch of unfulled* rakous *on an old cloak*” (*Matthew* 9:16). New cloth has to be fulled: worked until it is supple and tight. The patch pulls on the cloak, and the tear gets worse. So in this verse, *rakos* is not a tattered old thing: ==it is the new piece that ruins the old one==. *Mark* 2:21 tells the same thing.
 
-The Septuagint, the Greek translation of the Hebrew Bible, keeps the meaning “rag”. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] takes old rags and lowers them to [[Yirmeyahu|Yiřməyāhū]], at the bottom of the cistern (*Jeremiah* 38:11).
+The Septuagint, the Greek translation of the Hebrew Bible, keeps the meaning “rag”. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] takes old rags and lowers them to [[Yirmeyahu|YiřməYāhū]], at the bottom of the cistern (*Jeremiah* 38:11).
 
 ## How we know this
 

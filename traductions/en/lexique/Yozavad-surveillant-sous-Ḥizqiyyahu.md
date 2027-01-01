@@ -1,4 +1,4 @@
-# Yōzāvād, overseer under Ḥizqiyyāhū
+# Yōzāvād, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## Guardian of the gifts
 
-Yōzāvād's name speaks of a gift, and it is gifts that he watches over: the grain, the wine and the oil that the people have brought to the Temple. He is the sixth of the ten men chosen for this under [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chronicles* 31:13). He answers to [[Konanyahu|Kōnanyāhū]], the head of the storerooms. About a hundred years later, another [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] will be a leader of the [[Lewi|Ləwiyyim]] (*2 Chronicles* 35:9).
+Yōzāvād's name speaks of a gift, and it is gifts that he watches over: the grain, the wine and the oil that the people have brought to the Temple. He is the sixth of the ten men chosen for this under [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Chronicles* 31:13). He answers to [[Konanyahu|KōnanYāhū]], the head of the storerooms. About a hundred years later, another [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] will be a leader of the [[Lewi|Ləwiyyim]] (*2 Chronicles* 35:9).
 
 ## The same name
 
@@ -22,7 +22,7 @@ Ten other people bear it.
 - [[Yozavad-de-Gederah|Yōzāvād of Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī married to a foreign woman]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, in charge of the outside work]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, leader of the Ləwiyyim under Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, leader of the Ləwiyyim under YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, son of Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, son of Yéshūaʿ]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén of the family of Pashḥūř]]
@@ -42,3 +42,5 @@ Ten other people bear it.
 — · יוֹזָבָד
 
 Several people bear this name; the number 3107 belongs to all of them.
+
+Nature : personne

@@ -22,7 +22,7 @@ Mit Pəʿulləthay endet die Liste der Söhne von [[ʿOved-ʾEdom|ʿOvéd ʾĔd�
 
 Das Haus: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], der Vater.
 
-Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]].
+Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils
 ## Source
 
 6469 · פְּעֻלְּתַי
+
+Nature : personne

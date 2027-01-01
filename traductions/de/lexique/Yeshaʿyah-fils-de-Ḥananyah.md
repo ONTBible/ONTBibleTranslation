@@ -1,4 +1,4 @@
-# Yəshaʿyāh, Sohn von Ḥănanyāh
+# YəshaʿYāh, Sohn von ḤănanYāh
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה). Der Name bedeutet „die Befreiung von Yāh“, die von ihm kommt. *Yāh* ist eine Kurzform von **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה). Der Name bedeutet „die Befreiung von Yāh“, die von ihm kommt. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Enkel des Anführers der Rückkehr
 
-Yəshaʿyāh trägt, in kürzerer Form, den Namen des großen **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], der lange vor der Gefangenschaft zu den Königen von [[Yehudah|Yəhūdāh]] sprach. Er selbst kommt danach. Sein Großvater [[Zerubbavel|Zəřubbāvèl]] hat Gefangene aus [[Bavel|Bāvèl]] zurückgeführt. Sein Vater ist [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], und sein Bruder [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] wird direkt vor ihm genannt (*1. Chronik* 3:21). Das ist alles, was man über sein Leben weiß.
+YəshaʿYāh trägt, in kürzerer Form, den Namen des großen **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], der lange vor der Gefangenschaft zu den Königen von [[Yehudah|Yəhūdāh]] sprach. Er selbst kommt danach. Sein Großvater [[Zerubbavel|Zəřubbāvèl]] hat Gefangene aus [[Bavel|Bāvèl]] zurückgeführt. Sein Vater ist [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], und sein Bruder [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] wird direkt vor ihm genannt (*1. Chronik* 3:21). Das ist alles, was man über sein Leben weiß.
 
 ## Siehe auch
 
-Das Haus: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], der Vater.
+Das Haus: [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], der Vater.
 
-Die Brüder: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] und [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Die Brüder: [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] und [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh aus der Familie von Məřāřī]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, Sohn von ʿĂthalyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, Vater von ʾĪthīʾél]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh aus der Familie von Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, Sohn von ʿĂthalYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, Vater von ʾĪthīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יְשַׁעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.
+
+Nature : personne

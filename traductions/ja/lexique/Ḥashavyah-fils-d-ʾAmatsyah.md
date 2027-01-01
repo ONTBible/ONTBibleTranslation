@@ -1,4 +1,4 @@
-# Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子
+# ḤăshavYāh（ʿハ˘シャヴヤー）、ʾĂmatsYāh（ア˘マツヤー）の息子
 
 ## 発音
 
@@ -11,15 +11,15 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）。この名は「Yāhは心にとめた」という意味です。Yāhは**YHWH**の短い形です。
+(*ḤăshavYāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）。この名は「Yāhは心にとめた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## Yāhの付く三つの名
 
-歌い手の一覧の中に、三つの名しかない節があります。Ḥăshavyāh（ʿハ˘シャヴヤー）、父の[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（ア˘マツヤー）、祖父の[[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）です（*歴代誌上* 6:30 (6:45)）。三つとも、Yāhで終わっています。つまり[[Lewi|Léwī]]（レ゚ーウィー）のこの一家は、三世代にわたって、息子の名の中に**YHWH**の名を入れたのです。
+歌い手の一覧の中に、三つの名しかない節があります。ḤăshavYāh（ʿハ˘シャヴヤー）、父の[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]]（ア˘マツヤー）、祖父の[[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]]（ʿヒㇽ゚ʿキッヤー）です（*歴代誌上* 6:30 (6:45)）。三つとも、Yāhで終わっています。つまり[[Lewi|Léwī]]（レ゚ーウィー）のこの一家は、三世代にわたって、息子の名の中に**YHWH**の名を入れたのです。
 
 ## あわせて読む
 
-家：父[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]]（ア˘マツヤー）。
+家：父[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]]（ア˘マツヤー）。
 
 息子：[[Mallukh-fils-de-Ḥashavyah|Mallūkh]]（マッル゚ーッㇷ）。
 
@@ -27,12 +27,12 @@
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh（ʿハ˘シャヴヤー）、ḤilqiYYāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh（ʿハ˘シャヴヤー）、MattanYāh（マッタンヤー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（ʿハ˘シャヴヤー）、QəmūʾÉl（ʿケ˘ムーエーㇽ゚）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 
@@ -46,3 +46,5 @@
 — · חֲשַׁבְיָה
 
 この名を持つ人は何人もいます。2811番は、その全員に共通の番号です。
+
+Nature : personne

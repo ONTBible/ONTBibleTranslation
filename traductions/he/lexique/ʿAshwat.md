@@ -32,3 +32,5 @@
 ## Source
 
 6220 · עַשְׁוָת
+
+Nature : personne

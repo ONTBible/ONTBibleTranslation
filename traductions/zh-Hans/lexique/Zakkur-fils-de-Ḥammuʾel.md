@@ -1,4 +1,4 @@
-# Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子
+# Zakkūř（扎克库¯尔），ḤammūʾÉl（海姆穆¯埃勒）的儿子
 
 ## 读音
 
@@ -12,13 +12,13 @@
 
 （*Zakkūř* / זַכּוּר）（扎克库¯尔）。这个名字来自动词 *zākhař*，记起。
 
-## 在 Ḥammūʾél（海姆穆¯埃勒）和 Shimʿī（席姆依¯）之间
+## 在 ḤammūʾÉl（海姆穆¯埃勒）和 Shimʿī（席姆依¯）之间
 
-Zakkūř（扎克库¯尔）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派，这个支派住在全地的最南边。他是 [[Ḥammuʾel|Ḥammūʾél]]（海姆穆¯埃勒）的儿子，[[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）的父亲；[[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）就是有十六个儿子、六个女儿的那个人（*历代志上* 4:26-27）。名单只写了他一个孩子，却提到 [[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）的“*兄弟们*”。如果这个词按严格的意思讲，Zakkūř（扎克库¯尔）就还有别的儿子。
+Zakkūř（扎克库¯尔）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派，这个支派住在全地的最南边。他是 [[Ḥammuʾel|ḤammūʾÉl]]（海姆穆¯埃勒）的儿子，[[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）的父亲；[[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）就是有十六个儿子、六个女儿的那个人（*历代志上* 4:26-27）。名单只写了他一个孩子，却提到 [[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）的“*兄弟们*”。如果这个词按严格的意思讲，Zakkūř（扎克库¯尔）就还有别的儿子。
 
 ## 另见
 
-家人：父亲 [[Ḥammuʾel|Ḥammūʾél]]（海姆穆¯埃勒）。
+家人：父亲 [[Ḥammuʾel|ḤammūʾÉl]]（海姆穆¯埃勒）。
 
 儿子：[[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）。
 
@@ -30,8 +30,8 @@ Zakkūř（扎克库¯尔）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），YaʿăziYYāhū（雅亚˘济伊雅¯胡¯）的儿子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
@@ -46,3 +46,5 @@ Zakkūř（扎克库¯尔）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席
 — · זַכּוּר
 
 叫这个名字的不止一个人；编号 2139 是他们共用的。
+
+Nature : personne

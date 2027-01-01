@@ -23,7 +23,7 @@ Fast alle Namen der Liste bestehen aus einem einzigen Wort. Dieser hier ist ein 
 
 Das Haus: [[Zerubbavel|Zəřubbāvèl]], der Vater.
 
-Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] und [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] und [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils
 ## Source
 
 3142 · יוּשַׁב חֶסֶד
+
+Nature : personne

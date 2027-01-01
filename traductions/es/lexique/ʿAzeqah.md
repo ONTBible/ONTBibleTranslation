@@ -48,3 +48,5 @@ La ciudad vecina: [[Sokho|Sōkhoh]]. La otra de las dos últimas: [[Lakhish|Lāk
 ## Source
 
 5825 · עֲזֵקָה
+
+Nature : lieu

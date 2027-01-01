@@ -1,4 +1,4 @@
-# ʿAzzūř, chef du peuple sous Nəḥèmyāh
+# ʿAzzūř, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -15,16 +15,16 @@
 
 ## Laisser la terre, laisser les dettes
 
-ʿAzzūř est le quatorzième des chefs du peuple, après [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]] (*Néhémie* 10:18 (10:17)). Aucune famille de ce nom n'est comptée parmi celles du premier retour.
+ʿAzzūř est le quatorzième des chefs du peuple, après [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh]] (*Néhémie* 10:18 (10:17)). Aucune famille de ce nom n'est comptée parmi celles du premier retour.
 
-Lui et les autres font une promesse qui coûte cher. Une année sur sept, ils ne cultiveront pas leurs champs, et ils ne réclameront pas ce qu'on leur doit (*Néhémie* 10:32 (10:31)). Deux autres ʿAzzūř sont connus, tous deux avant lui. [[ʿAzzur-pere-de-Ḥananyah|L'un]] est de [[Givʿon|Givʿōn]], et son fils [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] est un **nāvīʾ** (*Jérémie* 28:1).
+Lui et les autres font une promesse qui coûte cher. Une année sur sept, ils ne cultiveront pas leurs champs, et ils ne réclameront pas ce qu'on leur doit (*Néhémie* 10:32 (10:31)). Deux autres ʿAzzūř sont connus, tous deux avant lui. [[ʿAzzur-pere-de-Ḥananyah|L'un]] est de [[Givʿon|Givʿōn]], et son fils [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] est un **nāvīʾ** (*Jérémie* 28:1).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, père de Yaʾăzanyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, père de Ḥănanyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, père de YaʾăzanYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, père de ḤănanYāh]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · עַזּוּר
 
 Plusieurs personnes portent ce nom ; le numéro 5809 est le leur à toutes.
+
+Nature : personne

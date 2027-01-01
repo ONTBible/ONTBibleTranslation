@@ -13,7 +13,7 @@
 
 ## 選ばれそうだった人
 
-**YHWH**は[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）を[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）に送り、[[Yishai|Yishay]]（イィシャィ）の息子の一人、未来の**mèlèkh**（メレ゚ッㇸ）に油を注がせます。長子のʾĔlīʾāv（エ˘リ゚ーアーヴ）が最初に入って来ます。背が高い人です。[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）は、この人だと思います。
+**YHWH**は[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）を[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）に送り、[[Yishai|Yishay]]（イィシャィ）の息子の一人、未来の**mèlèkh**（メレ゚ッㇸ）に油を注がせます。長子のʾĔlīʾāv（エ˘リ゚ーアーヴ）が最初に入って来ます。背が高い人です。[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）は、この人だと思います。
 
 **YHWH**は彼を止めます。「*姿も背の高さも見るな。わたしは彼を退けた*」。人は目の前にあるものを見、**YHWH**は**lév**（レ゚ーヴ）、内側を見るのです（*サムエル記上* 16:7）。選ばれるのは、いちばん年下の息子です。
 
@@ -31,7 +31,7 @@
 
 家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 娘：[[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）。
 
@@ -55,3 +55,5 @@
 — · אֱלִיאָב
 
 この名を持つ人は何人もいます。446番は、その全員に共通の番号です。
+
+Nature : personne

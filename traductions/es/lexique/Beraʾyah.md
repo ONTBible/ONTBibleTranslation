@@ -1,4 +1,4 @@
-# Bəřāʾyāh
+# BəřāʾYāh
 
 ## Pronunciación
 
@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Bəřāʾyāh* / בְּרָאיָה). El nombre significa «Yāh ha creado». *Yāh* es una forma corta de **YHWH**.
+(*BəřāʾYāh* / בְּרָאיָה). El nombre significa «Yāh ha creado». *Yāh* es una forma corta de **YHWH**.
 
 ## El verbo del comienzo
 
@@ -23,7 +23,7 @@ El hombre mismo es casi desconocido. Es el octavo hijo de [[Shimʿi-pere-de-Yaqi
 
 Su casa: [[Shimʿi-pere-de-Yaqim|Shimʿī]], su padre.
 
-Sus hermanos: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]] y [[Shimrat|Shimřāth]].
+Sus hermanos: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]] y [[Shimrat|Shimřāth]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Sus hermanos: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhř
 ## Source
 
 1256 · בְּרָאיָה
+
+Nature : personne

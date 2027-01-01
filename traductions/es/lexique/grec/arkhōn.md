@@ -20,13 +20,13 @@ En Atenas, la palabra nombraba un cargo preciso. Cada año se sacaban por sorteo
 
 En la Septuaginta, esta palabra corresponde 514 veces a una palabra hebrea, y cubre sobre todo tres: **sař** 231 veces, *řoʾsh* 93 veces, *nāsīʾ* 90 veces. El **sař** es ==aquel a quien han puesto== sobre otros, un cargo. El *řoʾsh* es ==la cabeza==, el lugar en lo alto de una casa o de un clan. El *nāsīʾ* (נָשִׂיא) viene de *nāsāʾ*, llevar, levantar: ==aquel a quien han elevado==.
 
-El censo del desierto pone las tres maneras una al lado de la otra. «*Los* nəsiʾīm *de* [[Yisraʾel|Yisřāʾél]] *se acercaron, las cabezas de sus casas paternas — ellos son los* nəsiʾīm *de las tribus*» (*nəsīʾé Yisřāʾél řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Números* 7:2. El hebreo dice de qué modo está cada uno en lo alto. El griego escribe *arkhontes* para los tres, y la diferencia se borra.
+El censo del desierto pone las tres maneras una al lado de la otra. «*Los* nəsiʾīm *de* [[Yisraʾel|YisřāʾÉl]] *se acercaron, las cabezas de sus casas paternas — ellos son los* nəsiʾīm *de las tribus*» (*nəsīʾé YisřāʾÉl řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Números* 7:2. El hebreo dice de qué modo está cada uno en lo alto. El griego escribe *arkhontes* para los tres, y la diferencia se borra.
 
-### Los sāřīm de Dāniyyéʾl
+### Los sāřīm de DāniyyÉʾl
 
-En el capítulo 10 de [[Daniyyeʾl|Dāniyyéʾl]], la palabra **sař** designa a unas potencias. «*El* **sař** *de la* **malkhūth** *de* [[Paras|Pāřas]] *estuvo frente a mí veintiún días, y entonces* [[Mikhaʾel|Mīkhāʾél]], *uno de los primeros* **sāřīm**, *vino a ayudarme*» (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. Y en el versículo 21: *Mīkhāʾél sařkhèm*, «[[Mikhaʾel|Mīkhāʾél]], el **sař** de ustedes».
+En el capítulo 10 de [[Daniyyeʾl|DāniyyÉʾl]], la palabra **sař** designa a unas potencias. «*El* **sař** *de la* **malkhūth** *de* [[Paras|Pāřas]] *estuvo frente a mí veintiún días, y entonces* [[Mikhaʾel|MīkhāʾÉl]], *uno de los primeros* **sāřīm**, *vino a ayudarme*» (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. Y en el versículo 21: *MīkhāʾÉl sařkhèm*, «[[Mikhaʾel|MīkhāʾÉl]], el **sař** de ustedes».
 
-El hebreo emplea una sola palabra para el adversario y para [[Mikhaʾel|Mīkhāʾél]]. La versión griega más antigua del libro la parte en varias: *stratēgos*, el general, para el **sař** de [[Paras|Pāřas]], *arkhontes* para los primeros **sāřīm**, y *angelos*, el enviado, en el versículo 21. La otra versión griega, atribuida a Teodoción, escribe *arkhōn* de principio a fin.
+El hebreo emplea una sola palabra para el adversario y para [[Mikhaʾel|MīkhāʾÉl]]. La versión griega más antigua del libro la parte en varias: *stratēgos*, el general, para el **sař** de [[Paras|Pāřas]], *arkhontes* para los primeros **sāřīm**, y *angelos*, el enviado, en el versículo 21. La otra versión griega, atribuida a Teodoción, escribe *arkhōn* de principio a fin.
 
 ### De la aldea al kosmos
 

@@ -16,7 +16,7 @@
 
 Shōvéq is the thirty-fifth of the leaders of the people, after [[Pilḥaʾ|Pilḥāʾ]] (*Nehemiah* 10:25 (10:24)). No one else bears this name.
 
-The document he seals ends with these words: “*we will not abandon the house of our God*” (*Nehemiah* 10:40 (10:39)). The Hebrew verb is not the one in his name, and the text does not play on it. This promise does not hold for long. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] goes away, and on his return he asks: “*Why is the house of God abandoned?*” (*Nehemiah* 13:11).
+The document he seals ends with these words: “*we will not abandon the house of our God*” (*Nehemiah* 10:40 (10:39)). The Hebrew verb is not the one in his name, and the text does not play on it. This promise does not hold for long. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] goes away, and on his return he asks: “*Why is the house of God abandoned?*” (*Nehemiah* 13:11).
 
 ## How we know this
 
@@ -27,3 +27,5 @@ The document he seals ends with these words: “*we will not abandon the house o
 ## Source
 
 7733 · שׁוֹבֵק
+
+Nature : personne

@@ -24,7 +24,7 @@ Le roi de [[Sedom|Sədom]] reparaît sept versets plus loin, debout, à la renco
 
 Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et [[Le-roi-de-Belaʿ|le roi]] de [[Bèlaʿ]].
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ
 ## Source
 
 1306 · בִּרְשַׁע
+
+Nature : personne

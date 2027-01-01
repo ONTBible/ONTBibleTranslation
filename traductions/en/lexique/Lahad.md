@@ -30,3 +30,5 @@ Brother: [[ʾAḥumay|ʾĂḥūmay]].
 ## Source
 
 3855 · לָהַד
+
+Nature : personne

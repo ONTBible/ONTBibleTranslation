@@ -14,7 +14,7 @@
 
 ## The father of a man who is afraid
 
-His son [[Balaq|Bālāq]] is **mèlèkh** of [[Moʾav|Mōʾāv]]: he reigns over that country. He sees the people of [[Yisraʾel|Yisřāʾél]] camping close to his land, and he is afraid. This crowd, they say in [[Moʾav|Mōʾāv]], is going to graze everything around us bare, “*as the ox grazes the grass of the fields*” (*Numbers* 22:4).
+His son [[Balaq|Bālāq]] is **mèlèkh** of [[Moʾav|Mōʾāv]]: he reigns over that country. He sees the people of [[Yisraʾel|YisřāʾÉl]] camping close to his land, and he is afraid. This crowd, they say in [[Moʾav|Mōʾāv]], is going to graze everything around us bare, “*as the ox grazes the grass of the fields*” (*Numbers* 22:4).
 
 [[Balaq|Bālāq]] then sends far away for [[Bilʿam|Bilʿām]], to curse this people. His messengers speak in the name of “[[Balaq|Bālāq]]*, son of Tsippōř*” (*Numbers* 22:16).
 
@@ -38,3 +38,5 @@ Son: [[Balaq|Bālāq]].
 ## Source
 
 6834 · צִפּוֹר
+
+Nature : personne

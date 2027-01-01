@@ -56,7 +56,8 @@ The word cuts each life in two: before the son, after the son. The two numbers a
 
 ## Formes
 
-ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
+ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
 
 ## Source
 

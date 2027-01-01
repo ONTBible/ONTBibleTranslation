@@ -21,11 +21,11 @@ A woman built them, [[Sheʾerah|Shèʾĕřāh]], of the family of [[ʾEfrayim|ʾ
 
 ## Stones from the sky
 
-Five kings besiege [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marches all night, takes them by surprise and pursues them along this road. “*As they were fleeing before [[Yisraʾel|Yisřāʾél]], on the descent of Béth Ḥōřōn, **YHWH** threw down on them great stones from the sky*” (*Joshua* 10:11). The hail kills more of them than the sword does. This is the day when he asks the sun to stop over [[Givʿon|Givʿōn]], and the moon over the valley of [[ʾAyyalon|ʾAyyālōn]].
+Five kings besiege [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marches all night, takes them by surprise and pursues them along this road. “*As they were fleeing before [[Yisraʾel|YisřāʾÉl]], on the descent of Béth Ḥōřōn, **YHWH** threw down on them great stones from the sky*” (*Joshua* 10:11). The hail kills more of them than the sword does. This is the day when he asks the sun to stop over [[Givʿon|Givʿōn]], and the moon over the valley of [[ʾAyyalon|ʾAyyālōn]].
 
 ## The road of armies
 
-Others pass there afterwards. A band of [[Pelishtim|Pəlishtīm]] takes this road to go plundering (*1 Samuel* 13:18). [[Shelomoh|Shəlomoh]] fortifies the two villages, with walls, gates and bars (*2 Chronicles* 8:5). Later, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] sends home soldiers he had paid. Furious, they plunder the towns as far as Béth Ḥōřōn and kill three thousand people (*2 Chronicles* 25:13).
+Others pass there afterwards. A band of [[Pelishtim|Pəlishtīm]] takes this road to go plundering (*1 Samuel* 13:18). [[Shelomoh|Shəlomoh]] fortifies the two villages, with walls, gates and bars (*2 Chronicles* 8:5). Later, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] sends home soldiers he had paid. Furious, they plunder the towns as far as Béth Ḥōřōn and kill three thousand people (*2 Chronicles* 25:13).
 
 A piece of broken pottery, written on in the 8th or the 7th century BCE, records thirty shekels of gold from [[ʾOfir|ʾŌfīř]] “for Béth Ḥōřōn”. It may be this place.
 
@@ -43,3 +43,5 @@ They are two Arab villages, Beit Ur el-Foqa, “the upper”, and Beit Ur et-Tah
 ## Source
 
 1032 · בֵּית חוֹרֹן
+
+Nature : lieu

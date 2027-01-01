@@ -11,7 +11,7 @@
 
 Man leert die Truhen, hebt die Matten an, durchsucht jeden Winkel. Das Verb *exeraunaō* meint dieses Durchsuchen bis zum Letzten. Was (*anexeraunētos* / ἀνεξεραύνητος) ist, lässt sich nicht durchsuchen: Man bekommt keine vollständige Liste davon.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] hat gerade lange von [[Yisraʾel|Yisřāʾél]] und den **gōyim** gesprochen. Er hält inne und ruft: „*O Tiefe des Reichtums, der* **ḥokhmāh** *und der* **daʿath** *von* **ʾĔlohīm**! *Wie* anexeraunēta *sind seine Urteile*“ (*Römer* 11:33). Das Wort meint nicht, dass diese Urteile unsinnig wären. Es meint, dass unsere Hände nicht bis auf den Grund reichen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] hat gerade lange von [[Yisraʾel|YisřāʾÉl]] und den **gōyim** gesprochen. Er hält inne und ruft: „*O Tiefe des Reichtums, der* **ḥokhmāh** *und der* **daʿath** *von* **ʾĔlohīm**! *Wie* anexeraunēta *sind seine Urteile*“ (*Römer* 11:33). Das Wort meint nicht, dass diese Urteile unsinnig wären. Es meint, dass unsere Hände nicht bis auf den Grund reichen.
 
 ## Woher wir das wissen
 

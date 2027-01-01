@@ -16,13 +16,13 @@
 
 Nəvāt es un hombre de [[ʾEfrayim|ʾÈfřayim]]. Es de la ciudad de [[Tseredah|Tsəřédāh]], o al menos su hijo viene de allí. Cuando el relato lo nombra por primera vez, su mujer [[Tseruʿah|Tsəřūʿāh]] es viuda (*1 Reyes* 11:26). Está, pues, ya muerto. La Biblia no cuenta nada de él: ni un gesto, ni una palabra.
 
-Su hijo, [[Yarovʿam|Yāřovʿām]], trabaja en las obras de [[Shelomoh|Shəlomoh]]. Se alza contra él, y luego llega a ser **mèlèkh** de diez tribus de [[Yisraʾel|Yisřāʾél]].
+Su hijo, [[Yarovʿam|Yāřovʿām]], trabaja en las obras de [[Shelomoh|Shəlomoh]]. Se alza contra él, y luego llega a ser **mèlèkh** de diez tribus de [[Yisraʾel|YisřāʾÉl]].
 
 ## Un nombre en una frase que vuelve
 
 ==A Nəvāt se lo nombra en veinticinco versículos, y siempre de la misma manera: «[[Yarovʿam|Yāřovʿām]]*, hijo de Nəvāt*».==
 
-Su hijo hizo levantar dos becerros de oro, en [[Bet-ʾEl|Béth ʾÉl]] y en [[Dan|Dān]], para que el pueblo no fuera más a [[Yerushalayim|Yəřūshālayim]]. El relato ve en ello una desviación de la que el país ya no saldrá. Hace de eso una frase ya hecha: «[[Yarovʿam|Yāřovʿām]]*, hijo de Nəvāt, que hizo **ḥātāʾ** a [[Yisraʾel|Yisřāʾél]]*», que le hizo errar el blanco (*1 Reyes* 22:53 (22:52)).
+Su hijo hizo levantar dos becerros de oro, en [[Bet-ʾEl|Béth ʾÉl]] y en [[Dan|Dān]], para que el pueblo no fuera más a [[Yerushalayim|Yəřūshālayim]]. El relato ve en ello una desviación de la que el país ya no saldrá. Hace de eso una frase ya hecha: «[[Yarovʿam|Yāřovʿām]]*, hijo de Nəvāt, que hizo **ḥātāʾ** a [[Yisraʾel|YisřāʾÉl]]*», que le hizo errar el blanco (*1 Reyes* 22:53 (22:52)).
 
 Se la vuelve a leer reinado tras reinado. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] sigue ese camino (*1 Reyes* 16:26). A [[ʾAḥʾav|ʾAḥʾāv]] le parece todavía demasiado corto (*1 Reyes* 16:31). Incluso [[Yehuʾ|Yéhūʾ]], que destruye el culto de [[Baʿal]], conserva los becerros de oro (*2 Reyes* 10:29).
 
@@ -32,7 +32,7 @@ Era la costumbre: se llamaba a un hombre por su nombre y el de su padre. Aquí, 
 
 ## Hasta el final
 
-Cuando el país cae, el relato se remonta a la causa. Nombra otra vez al hijo de Nəvāt (*2 Reyes* 17:21). Un siglo después, [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], rompe el altar que [[Yarovʿam|Yāřovʿām]] había hecho en [[Bet-ʾEl|Béth ʾÉl]]. El nombre de Nəvāt está escrito también allí (*2 Reyes* 23:15).
+Cuando el país cae, el relato se remonta a la causa. Nombra otra vez al hijo de Nəvāt (*2 Reyes* 17:21). Un siglo después, [[Yoʾshiyyahu|YoʾshiYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], rompe el altar que [[Yarovʿam|Yāřovʿām]] había hecho en [[Bet-ʾEl|Béth ʾÉl]]. El nombre de Nəvāt está escrito también allí (*2 Reyes* 23:15).
 
 ## Ver también
 
@@ -49,3 +49,5 @@ Su hijo: [[Yarovʿam|Yāřovʿām]].
 ## Source
 
 5028 · נְבָט
+
+Nature : personne

@@ -14,10 +14,10 @@
 Le village ne nous est nommé qu'en grec, *Bēthania* (Βηθανία), que le français appelle Béthanie. *Béth* (בֵּית), c'est ==la maison de== — la forme que prend *bayith* devant un autre mot. Le reste est ==incertain==. Trois lectures sont possibles :
 
 - *ʿanyah* — ==la maison du courbé==, de la famille de **ʿānī**, celui que la vie a fait ployer ;
-- *Ḥănanyāh* — ==la maison de Ḥănanyāh==, un nom de personne ;
-- ou un écho de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], un bourg de [[Binyāmin]] que *Néhémie* 11:32 nomme dans ces parages.
+- *ḤănanYāh* — ==la maison de ḤănanYāh==, un nom de personne ;
+- ou un écho de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]], un bourg de [[Binyāmin]] que *Néhémie* 11:32 nomme dans ces parages.
 
-Le grec ne peut pas trancher : ==il ne note ni le ʿayin ni l'alef, et souvent pas le ḥéth== — Ḥănanyāh y devient *Ananias*. Les trois lectures y donneraient le même mot. L'ONT écrit *ʿAnyāh*, d'après la première ; c'est un choix, non une lettre qu'un texte hébreu aurait gardée.
+Le grec ne peut pas trancher : ==il ne note ni le ʿayin ni l'alef, et souvent pas le ḥéth== — ḤănanYāh y devient *Ananias*. Les trois lectures y donneraient le même mot. L'ONT écrit *ʿAnyāh*, d'après la première ; c'est un choix, non une lettre qu'un texte hébreu aurait gardée.
 
 ## Ce que le corpus en fait
 
@@ -33,7 +33,7 @@ On roule la pierre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crie d'une voix forte : =
 
 ### Le parfum
 
-Peu avant Pèsaḥ, on lui offre un repas à Béth-ʿAnyāh. *Marc* raconte qu'une femme brise un flacon de nard pur et le répand sur sa tête (*Marc* 14:3-9). *Jean* la nomme — c'est [[Miryam-de-Beit-Anyah|Miřyām]] — et dit qu'elle oint ses pieds et les essuie de ses cheveux. ==La maison se remplit de l'odeur du parfum== (*Jean* 12:1-8).
+Peu avant Pèsaḥ, on lui offre un repas à Béth-ʿAnyāh. *Marc* raconte qu'[[La-femme-au-nard-de-Beit-ʿAnyah|une femme]] brise un flacon de nard pur et le répand sur sa tête (*Marc* 14:3-9). *Jean* raconte un repas semblable et nomme la femme : c'est [[Miryam-de-Beit-Anyah|Miřyām]]. Il dit qu'elle oint ses pieds et les essuie de ses cheveux. ==La maison se remplit de l'odeur du parfum== (*Jean* 12:1-8).
 
 Et *Luc* fait finir sa *bəsōřāh* là (*Luc* 24:50) : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] conduit les siens ==« jusque vers Béth-ʿAnyāh »==, lève les mains, et se sépare d'eux.
 
@@ -60,3 +60,5 @@ Béth-ʿAnyāh
 G963 · Βηθανία
 
 Le village ne nous vient que du grec des Bəsōřōth, Βηθανία. Aucun livre hébreu ne le nomme, et ==aucune forme hébraïque ne peut être donnée sans choisir== entre les lectures ci-dessus.
+
+Nature : lieu

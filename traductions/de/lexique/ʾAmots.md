@@ -13,27 +13,27 @@
 
 ## Dreizehnmal jemandes Vater
 
-ʾĀmōts wird dreizehnmal genannt. ==Alle dreizehn Male steht er in den Worten „[[Yeshaʿyahu|Yəshaʿyāhū]]*, Sohn von ʾĀmōts*“.== Die Bibel sagt weder seinen Beruf noch seine Stadt noch seine Familie.
+ʾĀmōts wird dreizehnmal genannt. ==Alle dreizehn Male steht er in den Worten „[[Yeshaʿyahu|YəshaʿYāhū]]*, Sohn von ʾĀmōts*“.== Die Bibel sagt weder seinen Beruf noch seine Stadt noch seine Familie.
 
-Sein Sohn [[Yeshaʿyahu|Yəshaʿyāhū]] ist ein **nāvīʾ**: Er trägt das Wort von **YHWH**. Er redet zur Zeit von vier **məlākhīm**, vier Königen von [[Yehudah|Yəhūdāh]]: [[ʿUzziyyahu|ʿUzziyyāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾAḥaz|ʾĀḥāz]] und [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*Jesaja* 1:1). Das Buch *Jesaja* beginnt also mit dem Namen des Vaters, neben dem des Sohnes.
+Sein Sohn [[Yeshaʿyahu|YəshaʿYāhū]] ist ein **nāvīʾ**: Er trägt das Wort von **YHWH**. Er redet zur Zeit von vier **məlākhīm**, vier Königen von [[Yehudah|Yəhūdāh]]: [[ʿUzziyyahu|ʿUzziYYāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾAḥaz|ʾĀḥāz]] und [[Ḥizqiyyahu|ḤizqiYYāhū]] (*Jesaja* 1:1). Das Buch *Jesaja* beginnt also mit dem Namen des Vaters, neben dem des Sohnes.
 
 ## In den schweren Stunden
 
-Der Name von ʾĀmōts kehrt wieder, wenn die Stadt Angst hat. [[ʾAssur|ʾAshshūř]] steht vor den Toren. Der **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] schickt seine Männer, in Sacktuch gehüllt, „*zu [[Yeshaʿyahu|Yəshaʿyāhū]], dem **nāvīʾ**, dem Sohn von ʾĀmōts*“ (*2. Könige* 19:2).
+Der Name von ʾĀmōts kehrt wieder, wenn die Stadt Angst hat. [[ʾAssur|ʾAshshūř]] steht vor den Toren. Der **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] schickt seine Männer, in Sacktuch gehüllt, „*zu [[Yeshaʿyahu|YəshaʿYāhū]], dem **nāvīʾ**, dem Sohn von ʾĀmōts*“ (*2. Könige* 19:2).
 
-Die Antwort geht auf dieselbe Weise hinaus: [[Yeshaʿyahu|Yəshaʿyāhū]], Sohn von ʾĀmōts, lässt dem **mèlèkh** sagen, dass sein Gebet gehört worden ist (*2. Könige* 19:20).
+Die Antwort geht auf dieselbe Weise hinaus: [[Yeshaʿyahu|YəshaʿYāhū]], Sohn von ʾĀmōts, lässt dem **mèlèkh** sagen, dass sein Gebet gehört worden ist (*2. Könige* 19:20).
 
-Später ist [[Ḥizqiyyahu|Ḥizqiyyāhū]] todkrank. [[Yeshaʿyahu|Yəshaʿyāhū]], Sohn von ʾĀmōts, kommt herein und sagt ihm, er soll seine Angelegenheiten ordnen (*2. Könige* 20:1).
+Später ist [[Ḥizqiyyahu|ḤizqiYYāhū]] todkrank. [[Yeshaʿyahu|YəshaʿYāhū]], Sohn von ʾĀmōts, kommt herein und sagt ihm, er soll seine Angelegenheiten ordnen (*2. Könige* 20:1).
 
 ## Am Anfang der Texte
 
 Man liest diesen Namen auch wie eine Unterschrift. Er steht am Anfang der Worte über [[Yehudah|Yəhūdāh]] und [[Yerushalayim|Yəřūshālayim]] (*Jesaja* 2:1) und am Anfang derer über [[Bavel|Bāvèl]] (*Jesaja* 13:1).
 
-Das Buch der *Chronik* macht es genauso, wenn es seine Quellen anführt. Die Geschichte von [[ʿUzziyyahu|ʿUzziyyāhū]], sagt es, „*hat [[Yeshaʿyahu|Yəshaʿyāhū]], der Sohn von ʾĀmōts, der **nāvīʾ**, aufgeschrieben*“ (*2. Chronik* 26:22). Die von [[Ḥizqiyyahu|Ḥizqiyyāhū]] steht in seiner Vision (*2. Chronik* 32:32).
+Das Buch der *Chronik* macht es genauso, wenn es seine Quellen anführt. Die Geschichte von [[ʿUzziyyahu|ʿUzziYYāhū]], sagt es, „*hat [[Yeshaʿyahu|YəshaʿYāhū]], der Sohn von ʾĀmōts, der **nāvīʾ**, aufgeschrieben*“ (*2. Chronik* 26:22). Die von [[Ḥizqiyyahu|ḤizqiYYāhū]] steht in seiner Vision (*2. Chronik* 32:32).
 
 ## Siehe auch
 
-Der Sohn: [[Yeshaʿyahu|Yəshaʿyāhū]].
+Der Sohn: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Der Sohn: [[Yeshaʿyahu|Yəshaʿyāhū]].
 ## Source
 
 531 · אָמוֹץ
+
+Nature : personne

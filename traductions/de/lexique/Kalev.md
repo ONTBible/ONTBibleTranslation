@@ -41,7 +41,7 @@ Und *ʿéqèv*, „weil“, ist von der Wurzel der Ferse, der von [[Yaʿaqov-fil
 
 ## Fünfundvierzig Jahre danach
 
-[[Yisraʾel|Yisřāʾél]] ist in das Land eingezogen. Kālév kommt zu [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: „*Ich bin heute fünfundachtzig Jahre alt; meine Kraft ist heute, was sie an dem Tag war, als [[Mosheh|Moshèh]] mich aussandte*“ (*Josua* 14:10-11). Und er bittet ==um genau den Berg==, der Angst gemacht hatte: „*Gib mir diesen Berg; die [[ʿAnaqim|ʿĂnāqīm]] sind dort, und große und befestigte Städte; vielleicht wird* **YHWH** *mit mir sein*“ (14:12).
+[[Yisraʾel|YisřāʾÉl]] ist in das Land eingezogen. Kālév kommt zu [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: „*Ich bin heute fünfundachtzig Jahre alt; meine Kraft ist heute, was sie an dem Tag war, als [[Mosheh|Moshèh]] mich aussandte*“ (*Josua* 14:10-11). Und er bittet ==um genau den Berg==, der Angst gemacht hatte: „*Gib mir diesen Berg; die [[ʿAnaqim|ʿĂnāqīm]] sind dort, und große und befestigte Städte; vielleicht wird* **YHWH** *mit mir sein*“ (14:12).
 
 Er bekommt [[Ḥevron|Ḥèvřōn]]. Und er vertreibt daraus ==genau dieselben drei Namen==: [[Sheshay|Shéshay]], [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] und [[Talmay-fils-de-ʿAnaq|Talmay]], die Kinder von [[ʿAnaq|ʿĂnāq]] (*Josua* 15:14). Die Namen, die die Kundschafter fünfundvierzig Jahre zuvor aus [[Ḥevron|Ḥèvřōn]] mitgebracht hatten, sind die, die er von dort vertreibt.
 
@@ -78,3 +78,5 @@ Eine weitere Person trägt ihn.
 Mehrere Personen tragen diesen Namen; die Nummer 3612 gehört ihnen allen.
 
 Der hebräische Text zählt *kèlèv*, den Hund (Nummer 3611), und den Ort namens Kālév ʾÈfřāthāh in *1. Chronik* 2:24 (Nummer 3613) für sich.
+
+Nature : personne

@@ -16,7 +16,7 @@ Tiene noventa y nueve años cuando le cambian el nombre. «*Ya no te llamarán [
 
 El propio versículo explica el nombre (*ʾAvřāhām* / אַבְרָהָם) jugando con los sonidos: *ʾav*, el padre, y *hămōn*, ==la multitud==. *ʾAvřām* hablaba de un padre elevado. El nuevo nombre habla de los que vendrán. Los estudiosos discuten el origen exacto de la palabra; ==el sentido que le da el relato, en cambio, es claro==.
 
-Imagínalo al día siguiente. Lo llaman desde el otro extremo del campamento: «¡Padre de una multitud!» Y solo tiene un hijo, [[Yishmaʿeʾl|Yishmāʿéʾl]], nacido de [[Hāgāř]], la **shifḥāh**. ==Cada vez que lo nombran, dicen lo que todavía no está ahí.== [[Yitsḥaq|Yitsḥāq]] nacerá un año más tarde (*Génesis* 21:5).
+Imagínalo al día siguiente. Lo llaman desde el otro extremo del campamento: «¡Padre de una multitud!» Y solo tiene un hijo, [[Yishmaʿeʾl|YishmāʿÉʾl]], nacido de [[Hāgāř]], la **shifḥāh**. ==Cada vez que lo nombran, dicen lo que todavía no está ahí.== [[Yitsḥaq|Yitsḥāq]] nacerá un año más tarde (*Génesis* 21:5).
 
 El mismo día, [[Sarai|Sāřay]], su **ʾishshāh**, pasa a ser [[Sāřāh]].
 
@@ -50,7 +50,7 @@ El griego lo llama (*Abraam* / Ἀβραάμ). Frente al hebreo (*ʾAvřāhām* 
 
 Lo que era: [[ʾAvřām]].
 
-Su casa: [[Sāřāh]], su **ʾishshāh**; [[Hāgāř]], la **shifḥāh**; [[Yishmaʿeʾl|Yishmāʿéʾl]] y [[Yitsḥaq|Yitsḥāq]].
+Su casa: [[Sāřāh]], su **ʾishshāh**; [[Hāgāř]], la **shifḥāh**; [[Yishmaʿeʾl|YishmāʿÉʾl]] y [[Yitsḥaq|Yitsḥāq]].
 
 Su línea: desciende de [[Shem-fils-de-Noaḥ|Shém]] por [[ʿEver|ʿÉvèř]].
 
@@ -66,3 +66,5 @@ Lo que toca su **shém**: la **Bəřīth**, la **mīlāh**, **ʾÉl Shadday**, e
 
 85 · אַבְרָהָם
 G11 · Ἀβραάμ
+
+Nature : personne

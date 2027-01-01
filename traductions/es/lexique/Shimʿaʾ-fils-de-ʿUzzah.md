@@ -23,13 +23,13 @@ Otro [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] es de la misma tribu. Es el abue
 
 Su casa: [[ʿUzzah|ʿUzzāh]], su padre.
 
-Su hijo: [[Ḥaggiyyah|Ḥaggiyyāh]].
+Su hijo: [[Ḥaggiyyah|ḤaggiYYāh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, hijo de Mīkhāʾél]]
+- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, hijo de MīkhāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · שִׁמְעָא
 
 Varias personas llevan este nombre; el número 8092 es el de todas ellas.
+
+Nature : personne

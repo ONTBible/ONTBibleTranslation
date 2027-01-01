@@ -36,3 +36,5 @@ La ciudad por donde espera pasar: [[Rome|Rōmē]]. La ciudad adonde va primero: 
 ## Source
 
 G4681 · Σπανία
+
+Nature : lieu

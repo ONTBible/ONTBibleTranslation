@@ -46,3 +46,5 @@ Dos estudiosos, en 1918, propusieron reconocer en él el hebreo *ʾèvèn məř�
 El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. ==No se le puede atribuir ningún número de Strong==, y no se puede dar ninguna forma hebrea absoluta sin inventarla.
 
 Y el paso por el griego borró lo que querríamos saber: esa lengua ==no tiene ninguna faríngea==, así que la het y la khaf caen en un solo signo, cuando no desaparecen. [[Zucheus]] explica completa esta cadena.
+
+Nature : dieu

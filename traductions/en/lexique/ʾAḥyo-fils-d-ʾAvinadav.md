@@ -47,3 +47,5 @@ Two other people bear it.
 — · אַחְיוֹ
 
 Several people bear this name; the number 283 belongs to all of them.
+
+Nature : personne

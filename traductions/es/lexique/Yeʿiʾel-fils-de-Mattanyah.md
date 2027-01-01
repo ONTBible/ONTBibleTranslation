@@ -1,4 +1,4 @@
-# Yəʿīʾél, hijo de Mattanyāh
+# YəʿīʾÉl, hijo de MattanYāh
 
 ## Pronunciación
 
@@ -10,32 +10,32 @@
 
 ## El **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, Dios.
+(*YəʿīʾÉl* / יְעִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, Dios.
 
 ## Una familia de cantores
 
-Yəʿīʾél desciende de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor del tiempo de [[Dawid|Dāwid]]. Es el bisabuelo de [[Yaḥaziʾel|Yaḥăzīʾél]], el hombre sobre quien viene la **řūaḥ** de **YHWH**, su soplo, un día de gran peligro (*2 Crónicas* 20:14).
+YəʿīʾÉl desciende de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor del tiempo de [[Dawid|Dāwid]]. Es el bisabuelo de [[Yaḥaziʾel|YaḥăzīʾÉl]], el hombre sobre quien viene la **řūaḥ** de **YHWH**, su soplo, un día de gran peligro (*2 Crónicas* 20:14).
 
-[[Yaḥaziʾel|Yaḥăzīʾél]] anuncia que el pueblo no tendrá que combatir. Al día siguiente, unos cantores marchan delante de los soldados (*2 Crónicas* 20:21). El libro no dice si había entre ellos gente de la familia de Yəʿīʾél.
+[[Yaḥaziʾel|YaḥăzīʾÉl]] anuncia que el pueblo no tendrá que combatir. Al día siguiente, unos cantores marchan delante de los soldados (*2 Crónicas* 20:21). El libro no dice si había entre ellos gente de la familia de YəʿīʾÉl.
 
 ## Ver también
 
-Su casa: [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh]], su padre.
+Su casa: [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh]], su padre.
 
-Su hijo: [[Benayah-fils-de-Yeʿiʾel|Bənāyāh]].
+Su hijo: [[Benayah-fils-de-Yeʿiʾel|BənāYāh]].
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la familia de ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la familia de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, jefe en la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendiente de ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, hijo de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portero y tañedor de lira]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, escriba de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la familia de ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la familia de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, jefe en la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendiente de ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, hijo de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portero y tañedor de lira]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, escriba de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras ocho personas lo llevan.
 — · יְעִיאֵל
 
 Varias personas llevan este nombre; el número 3273 es el de todas ellas.
+
+Nature : personne

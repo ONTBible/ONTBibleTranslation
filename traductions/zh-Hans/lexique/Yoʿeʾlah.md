@@ -14,7 +14,7 @@
 
 ## 两兄弟中的头一个
 
-最先来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）的那批人，名单以 Yōʿéʾlāh（约¯蔼′拉¯°）和 [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]]（泽瓦德雅¯°）结尾（*历代志上* 12:8 (12:7)）。他们是 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）人，父亲叫 [[Yeroḥam-de-Gedor|Yəřoḥām]]（耶啰海¯姆）。
+最先来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）的那批人，名单以 Yōʿéʾlāh（约¯蔼′拉¯°）和 [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]]（泽瓦德雅¯°）结尾（*历代志上* 12:8 (12:7)）。他们是 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）人，父亲叫 [[Yeroḥam-de-Gedor|Yəřoḥām]]（耶啰海¯姆）。
 
 那时 [[Dawid|Dāwid]]（达¯威德）还只是个逃亡的人，没有宫殿，也没有王国可以给人。还是有兄弟成双成对地来投奔他。如果 Yōʿéʾlāh（约¯蔼′拉¯°）的名字真是一个心愿，那么这个心愿实现了。
 
@@ -22,7 +22,7 @@
 
 家人：父亲 [[Yeroḥam-de-Gedor|Yəřoḥām]]（耶啰海¯姆）。
 
-兄弟：[[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]]（泽瓦德雅¯°）。
+兄弟：[[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]]（泽瓦德雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 3132 · יוֹעֵאלָה
+
+Nature : personne

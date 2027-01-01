@@ -1,4 +1,4 @@
-# ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫
+# ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫
 
 ## 発音
 
@@ -10,30 +10,30 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿOvadyāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）。この名は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿOvadYāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）。この名は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 物語ではなく、家
 
-聖書には、この名の人が十二人ほどいます。その一人は**nāvīʾ**（ナーヴィーʾ）で、小さな書*オバデヤ書*が彼の名を持っています。こちらのʿOvadyāh（ʿオヴァㇳ゙ヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったあとの、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の人です。節は、彼のことを直接に語りさえしません。「*ʿOvadyāh（ʿオヴァㇳ゙ヤー）の子ら*」と言うだけで、その名も挙げません（*歴代誌上* 3:21）。彼は[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）の枝にいます。その息子なのか、もっと遠い身内なのかは分かりません。
+聖書には、この名の人が十二人ほどいます。その一人は**nāvīʾ**（ナーヴィーʾ）で、小さな書*オバデヤ書*が彼の名を持っています。こちらのʿOvadyāh（ʿオヴァㇳ゙ヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったあとの、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の人です。節は、彼のことを直接に語りさえしません。「*ʿOvadYāh（ʿオヴァㇳ゙ヤー）の子ら*」と言うだけで、その名も挙げません（*歴代誌上* 3:21）。彼は[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）の枝にいます。その息子なのか、もっと遠い身内なのかは分かりません。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）。
+家：父[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）、[[ʾArnan|ʾAřnān]]（アㇽナーン）、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|PəlatYāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]]（レ˘ファーヤー）、[[ʾArnan|ʾAřnān]]（アㇽナーン）、[[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（シェ˘ッハンヤー）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
-- [[ʿOvadyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[ʿOvadyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 
@@ -46,3 +46,5 @@
 — · עֹבַדְיָה
 
 この名を持つ人は何人もいます。5662番は、その全員に共通の番号です。
+
+Nature : personne

@@ -42,3 +42,5 @@ El hombre: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]. El valle: 
 G184 · Ἁκελδαμάχ
 
 Langue : araméen
+
+Nature : lieu

@@ -30,3 +30,5 @@ Die Nachbarstädte in der Liste: [[Shemaʿ-ville-de-Yehudah|Shəmaʿ]], [[Molada
 ## Source
 
 538 · אֲמָם
+
+Nature : lieu

@@ -22,7 +22,7 @@ Der Satz geht weiter: „*und er zeugte [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzz�
 
 Das Haus: [[ʾEḥud|ʾÉḥūd]], vielleicht der Vater.
 
-Die Brüder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] und [[ʾAḥiḥud|ʾĂḥīḥud]].
+Die Brüder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] und [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · גֵּרָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 1617 gehört ihnen allen.
+
+Nature : personne

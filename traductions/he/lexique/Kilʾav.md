@@ -34,3 +34,5 @@
 ## Source
 
 3609 · כִּלְאָב
+
+Nature : personne

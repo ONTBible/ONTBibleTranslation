@@ -20,7 +20,7 @@
 
 ## あわせて読む
 
-家：父[[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]]（ʿウッズィッヤー）。
+家：父[[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]]（ʿウッズィッヤー）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@
 ## Source
 
 6265 · עֲתָיָה
+
+Nature : personne

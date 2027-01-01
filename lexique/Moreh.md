@@ -17,7 +17,7 @@ Ce sont deux gestes différents, et l'hébreu nomme le second.
 
 **Mōřèh** (מוֹרֶה) vient de *yāřāh* (*yāřāh* / יָרָה) — et le premier sens de ce verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==. Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer (*Exode* 15:4). Rien d'un professeur.
 
-Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. [[Yehonatan|Yəhōnāthān]] envoie son garçon chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
+Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. [[Yehonatan|Yəhōnāthān]] envoie [[Le-garcon-aux-fleches-de-Yehonatan|son garçon]] chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
 
 La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des doigts== : *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), au livre des *Proverbes* (6:13). ==Il pointe==, et cela suffit à désigner.
 
@@ -31,7 +31,7 @@ Il y a un troisième emploi, et il déroute d'abord.
 
 **Mōřèh**, c'est aussi ==la pluie précoce== : celle qui tombe à l'automne, qui ramollit une terre devenue pierre et qui ==ouvre la saison des labours==. Sans elle on ne peut pas même entamer le sol. Tout le reste de l'année en dépend.
 
-*Yōʾél* la nomme dans un verset qui porte le mot deux fois (*Joël* 2:23). La seconde fois, il n'y a aucune ambiguïté — l'hébreu écrit *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ) : la pluie, celle du début et celle de la fin, les deux bornes de l'année agricole.
+*YōʾÉl* la nomme dans un verset qui porte le mot deux fois (*Joël* 2:23). La seconde fois, il n'y a aucune ambiguïté — l'hébreu écrit *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ) : la pluie, celle du début et celle de la fin, les deux bornes de l'année agricole.
 
 Regarde maintenant ce que la pluie fait. ==Elle est lancée d'en haut vers en bas.== C'est le geste de l'archer, tourné vers la terre. Le nom courant de cette pluie, *yōřèh* (*yōřèh* / יוֹרֶה), en *Deutéronome* 11:14, se forme sur le même verbe.
 
@@ -44,7 +44,7 @@ Le rapprochement, en tout cas, est ancien. Le Talmud explique le nom de la pluie
 
 ### Et la première moitié du verset ne se tranche pas
 
-La même phrase de *Yōʾél* commence par *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), et là ==l'hébreu laisse les deux lectures disponibles== :
+La même phrase de *YōʾÉl* commence par *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), et là ==l'hébreu laisse les deux lectures disponibles== :
 
 - ==il vous a donné la pluie précoce pour la **tsədāqāh**== — la pluie comme acte d'ajustement, ce qui remet le cycle des saisons à sa place ;
 - ==il vous a donné le **mōřèh** de la **tsədāqāh**== — celui qui montre où l'ordre juste passe.
@@ -65,15 +65,15 @@ Non pas « voici ce qui est interdit », mais ==« voici où regarder, voici par
 
 ## Celui qui enseigne
 
-Le mot désigne aussi une personne. Quand des colons étrangers peuplent la Samarie, on leur envoie un **kohén** déporté, et il est chez eux ==*mōřèh*== : il leur montre comment se tenir devant **YHWH** (*2 Rois* 17:28).
+Le mot désigne aussi une personne. Quand des colons étrangers peuplent la Samarie, on leur envoie [[Le-kohen-renvoye-a-Bet-ʾEl|un]] **kohén** déporté, et il est chez eux ==*mōřèh*== : il leur montre comment se tenir devant **YHWH** (*2 Rois* 17:28).
 
-Le plus beau passage est chez *Yəshaʿyāhū*. « *Tes yeux verront ton **mōřèh**, et tes oreilles entendront une parole derrière toi : voici le chemin, marchez-y* » (*Ésaïe* 30:20-21). Celui qui enseigne se tient d'abord devant, là où on le voit. Puis il passe derrière, et il ne reste que sa voix, qui dit ==par où==. L'enseignement est encore un chemin qu'on montre.
+Le plus beau passage est chez *YəshaʿYāhū*. « *Tes yeux verront ton **mōřèh**, et tes oreilles entendront une parole derrière toi : voici le chemin, marchez-y* » (*Ésaïe* 30:20-21). Celui qui enseigne se tient d'abord devant, là où on le voit. Puis il passe derrière, et il ne reste que sa voix, qui dit ==par où==. L'enseignement est encore un chemin qu'on montre.
 
 ## Ce que « docteur » a laissé tomber
 
 Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir rien vécu.
 
-L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *Yəshaʿyāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de [[Ḥawwah|Ḥawwāh]], son **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
+L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *YəshaʿYāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de [[Ḥawwah|Ḥawwāh]], sa **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
 
 Autrement dit :
 
@@ -116,7 +116,7 @@ Le nom revient deux fois, et jamais comme un simple point sur une carte.
 
 ## Sa place parmi les cinq
 
-[[Shemuʾel|Shəmūʾél]], au moment de céder la conduite du peuple à un roi, lui promet encore une chose : « *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
+[[Shemuʾel|ShəmūʾÉl]], au moment de céder la conduite du peuple à un roi, lui promet encore une chose : « *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
 
 L'ONT range donc l'enseignement parmi les cinq tâches qu'elle compte au **nāvīʾ**, et celle-ci est ==celle qui reste après lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le **řoʿèh** conduit. Le **mōřèh** ==construit ce qui durera== : des gens capables de recevoir, et donc de transmettre à leur tour.
 

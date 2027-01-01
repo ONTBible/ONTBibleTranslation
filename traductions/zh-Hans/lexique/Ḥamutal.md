@@ -13,11 +13,11 @@
 
 ## 两位王的母亲
 
-Ḥămūtal（海˘穆¯塔勒）是 [[Livnah|Livnāh]]（利弗纳¯°）人。她是 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的 **ʾishshāh**（以什沙¯°），她有两个儿子作了 **mèlèkh**（麦列赫）。头一个，[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹），作王三个月（*列王纪下* 23:31）。[[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王把他带走，他就死在那里。
+Ḥămūtal（海˘穆¯塔勒）是 [[Livnah|Livnāh]]（利弗纳¯°）人。她是 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的 **ʾishshāh**（以什沙¯°），她有两个儿子作了 **mèlèkh**（麦列赫）。头一个，[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹），作王三个月（*列王纪下* 23:31）。[[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王把他带走，他就死在那里。
 
-第二个，[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯），作王十一年（*列王纪下* 24:18）。他是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）最后一位 **mèlèkh**（麦列赫）。
+第二个，[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯），作王十一年（*列王纪下* 24:18）。他是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）最后一位 **mèlèkh**（麦列赫）。
 
-## Tsidqiyyāhū（齐德季伊雅¯胡¯）的结局
+## TsidqiYYāhū（齐德季伊雅¯胡¯）的结局
 
 他起来反抗 [[Bavel|Bāvèl]]（巴¯苇勒），被抓住了。人们当着他的面杀了他的儿子，然后剜去他的眼睛，用锁链锁住他（*列王纪下* 25:7）。Ḥămūtal（海˘穆¯塔勒）有没有活到那个时候，文本没有说。
 
@@ -25,11 +25,11 @@
 
 ## 另见
 
-家人：父亲 [[Yirmeyahu-de-Livnah|Yiřməyāhū]]（易尔默雅¯胡¯）。
+家人：父亲 [[Yirmeyahu-de-Livnah|YiřməYāhū]]（易尔默雅¯胡¯）。
 
-**ʾīsh**（以¯什）：[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
+**ʾīsh**（以¯什）：[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）。
 
-儿女：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）。
+儿女：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

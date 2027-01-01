@@ -26,7 +26,7 @@
 
 另有一个人也叫这个名字。
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ（萨勒鲁¯′），Hōdawyāh（荷¯达邬雅¯°）的孙子]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ（萨勒鲁¯′），HōdawYāh（荷¯达邬雅¯°）的孙子]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · סַלֻּא
 
 叫这个名字的不止一个人；编号 5543 是他们共用的。
+
+Nature : personne

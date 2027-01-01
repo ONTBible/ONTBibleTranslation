@@ -31,3 +31,5 @@ Die *Farisaioi*, denen es wichtig ist, die *tōřāh* in allen Einzelheiten einz
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -22,7 +22,7 @@ Es de [[Gad-fils-de-Yaʿaqov|Gād]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha
 
 Otra persona lo lleva.
 
-- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, hijo de Shəmaʿyāh]]
+- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, hijo de ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · אֶלְזָבָד
 
 Varias personas llevan este nombre; el número 443 es el de todas ellas.
+
+Nature : personne

@@ -13,7 +13,7 @@ Le vent force, et le marin réduit la voile. Un serpent se ramasse sur lui-même
 
 ### Un mort, et le temps
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] vient de tomber mort en entendant les paroles de [[Kefaʾ|Kéfāʾ]]. « *Les plus jeunes se levèrent et le* sunesteilan, *puis ils l'emportèrent et l'ensevelirent* » (*Actes* 5:6). On comprend d'ordinaire qu'ils enveloppent le corps, serré dans un tissu ; le verset ne nomme pas le tissu.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] vient de tomber mort en entendant les paroles de [[Kefaʾ|Kéfāʾ]]. « *Les plus jeunes se levèrent et le* sunesteilan, *puis ils l'emportèrent et l'ensevelirent* » (*Actes* 5:6). On comprend d'ordinaire qu'ils enveloppent le corps, serré dans un tissu ; le verset ne nomme pas le tissu.
 
 Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *le moment est* sunestalmenos » (*1 Corinthiens* 7:29). Le français dit « court ». Le grec fait voir ==un temps que l'on a resserré==, comme la voile.
 

@@ -20,7 +20,7 @@ Tomar a la mujer de otro: en griego, un hombre puede hacer este verbo, (*moikheu
 
 ### La piedra y la madera
 
-El hebreo dice lo mismo de un pueblo. En [[Yirmeyahu|Yiřməyāhū]], [[Yehudah|Yəhūdāh]] es una mujer infiel: cometió *nāʾaf* «*con la piedra y con la madera*» (*Jeremías* 3:9). Se refiere a los dioses que se tallan en ellas. El verbo griego recibió a su vez ese uso.
+El hebreo dice lo mismo de un pueblo. En [[Yirmeyahu|YiřməYāhū]], [[Yehudah|Yəhūdāh]] es una mujer infiel: cometió *nāʾaf* «*con la piedra y con la madera*» (*Jeremías* 3:9). Se refiere a los dioses que se tallan en ellas. El verbo griego recibió a su vez ese uso.
 
 ## Cómo lo sabemos
 

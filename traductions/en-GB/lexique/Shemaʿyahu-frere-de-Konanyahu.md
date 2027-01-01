@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, brother of Kōnanyāhū
+# ShəmaʿYāhū, brother of KōnanYāhū
 
 ## Pronunciation
 
@@ -12,20 +12,20 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. Yāhū is a short form of **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. Yāhū is a short form of **YHWH**.
 
 ## A gift from the leaders
 
-For the feast of *pèsaḥ* of [[Yoʾshiyyahu|Yoʾshiyyāhū]], everyone gives. The king gives to the people, the leaders of the Temple give to the **kohănīm**, the leaders of the [[Lewi|Ləwiyyim]] to the [[Lewi|Ləwiyyim]]. Shəmaʿyāhū is one of these last. He is named second, right after his brother [[Konanyahu|Kōnanyāhū]] and before [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chronicles* 35:9).
+For the feast of *pèsaḥ* of [[Yoʾshiyyahu|YoʾshiYYāhū]], everyone gives. The king gives to the people, the leaders of the Temple give to the **kohănīm**, the leaders of the [[Lewi|Ləwiyyim]] to the [[Lewi|Ləwiyyim]]. ShəmaʿYāhū is one of these last. He is named second, right after his brother [[Konanyahu|KōnanYāhū]] and before [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl]] (*2 Chronicles* 35:9).
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī sent by Yəhōshāfāt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributor in the towns of the kohănīm]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, father of ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, father of Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī sent by Yəhōshāfāt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributor in the towns of the kohănīm]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, father of ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, father of DəlāYāhū]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · שְׁמַעְיָהוּ
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

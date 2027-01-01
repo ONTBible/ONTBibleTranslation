@@ -1,4 +1,4 @@
-# ʿĂzařʾél, fils de Yəřoḥām
+# ʿĂzařʾÉl, fils de Yəřoḥām
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*ʿĂzařʾél* / עֲזַרְאֵל) veut dire « **ʾÉl** a aidé ». **ʾÉl** est le nom de Dieu au singulier.
+(*ʿĂzařʾÉl* / עֲזַרְאֵל) veut dire « **ʾÉl** a aidé ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## La dernière tribu de la liste
 
-ʿĂzařʾél, fils de [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], est le chef de la tribu de [[Dan|Dān]]. Avec lui, la liste s'arrête : « *voilà les **sāřīm** des tribus de [[Yisraʾel|Yisřāʾél]]* », leurs chefs (*1 Chroniques* 27:22). Pourtant, il manque du monde. On a lu le chef de [[Reʾuven|Řəʾūvén]], celui de [[Yehudah|Yəhūdāh]], celui de [[Binyamin|Binyāmin]]… mais ni celui de [[Gad-fils-de-Yaʿaqov|Gād]], ni celui d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Le texte ne dit pas pourquoi ces deux tribus sont absentes.
+ʿĂzařʾÉl, fils de [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], est le chef de la tribu de [[Dan|Dān]]. Avec lui, la liste s'arrête : « *voilà les **sāřīm** des tribus de [[Yisraʾel|YisřāʾÉl]]* », leurs chefs (*1 Chroniques* 27:22). Pourtant, il manque du monde. On a lu le chef de [[Reʾuven|Řəʾūvén]], celui de [[Yehudah|Yəhūdāh]], celui de [[Binyamin|Binyāmin]]… mais ni celui de [[Gad-fils-de-Yaʿaqov|Gād]], ni celui d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Le texte ne dit pas pourquoi ces deux tribus sont absentes.
 
 ## Voir aussi
 
@@ -24,9 +24,9 @@ Sa maison : [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]] son père.
 
 Trois autres personnes le portent.
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél de la seconde famille de Bānī]]
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél, Qořḥī venu à Tsīqəlag]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél, musicien à la fête du mur]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾÉl de la seconde famille de Bānī]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl, Qořḥī venu à Tsīqəlag]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl, musicien à la fête du mur]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Trois autres personnes le portent.
 — · עֲזַרְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5832 est le leur à toutes.
+
+Nature : personne

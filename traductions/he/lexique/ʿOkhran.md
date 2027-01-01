@@ -36,3 +36,5 @@
 ## Source
 
 5918 · עׇכְרָן
+
+Nature : personne

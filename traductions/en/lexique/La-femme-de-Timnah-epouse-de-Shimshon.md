@@ -31,3 +31,5 @@ At the wheat harvest, [[Shimshon|Shimshōn]] comes back with a young goat: “*I
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

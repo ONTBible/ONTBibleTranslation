@@ -37,7 +37,7 @@ Después de las aguas, **YHWH** habla en su **lév**, y habla de ella: «*Ya no 
 
 La otra palabra es **ʾèřèts**: el país, la tierra bajo el cielo. No dicen lo mismo, pero ==se tocan a menudo==.
 
-En los *Números*, [[Mosheh|Moshèh]] anuncia que la **ʾădāmāh** abrirá la boca (16:30). Dos versículos después, la que la abre es la **ʾèřèts** (16:32). «*Todas las familias de* la **ʾădāmāh**» (Génesis 12:3) se vuelven más tarde «*todos los* **gōyim** *de* la **ʾèřèts**» (18:18). Y [[Yeḥezqeʾl|Yəḥèzqéʾl]] dice diecisiete veces *ʾadmath [[Yisraʾel|Yisřāʾél]]*, para el país entero.
+En los *Números*, [[Mosheh|Moshèh]] anuncia que la **ʾădāmāh** abrirá la boca (16:30). Dos versículos después, la que la abre es la **ʾèřèts** (16:32). «*Todas las familias de* la **ʾădāmāh**» (Génesis 12:3) se vuelven más tarde «*todos los* **gōyim** *de* la **ʾèřèts**» (18:18). Y [[Yeḥezqeʾl|YəḥèzqÉʾl]] dice diecisiete veces *ʾadmath [[Yisraʾel|YisřāʾÉl]]*, para el país entero.
 
 Los traductores griegos hicieron como el español: casi siempre escribieron una sola palabra para las dos, *gē*, la tierra. La ONT conserva las dos hebreas, para que veas cuál eligió el texto.
 

@@ -39,3 +39,5 @@ Seit Josephus, im ersten Jahrhundert, zeigt man den Berg von [[ʾAharon|ʾAhăř
 ## Source
 
 2023 · הֹר הָהָר
+
+Nature : lieu

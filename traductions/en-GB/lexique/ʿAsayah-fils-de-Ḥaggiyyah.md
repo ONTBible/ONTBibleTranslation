@@ -1,4 +1,4 @@
-# ʿĂsāyāh, son of Ḥaggiyyāh
+# ʿĂsāYāh, son of ḤaggiYYāh
 
 ## Pronunciation
 
@@ -10,26 +10,26 @@
 
 ## The **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## Perhaps a man of Dāwid's time
 
-ʿĂsāyāh is the last in a list of seven men of the family of [[Merari|Məřāřī]], in the tribe of [[Lewi|Léwī]] (*1 Chronicles* 6:15 (6:30)). His father is [[Ḥaggiyyah|Ḥaggiyyāh]].
+ʿĂsāYāh is the last in a list of seven men of the family of [[Merari|Məřāřī]], in the tribe of [[Lewi|Léwī]] (*1 Chronicles* 6:15 (6:30)). His father is [[Ḥaggiyyah|ḤaggiYYāh]].
 
-When [[Dawid|Dāwid]] brings the ark of **YHWH** up to [[Yerushalayim|Yəřūshālayim]], the leader of the family of [[Merari|Məřāřī]] is called precisely [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Two hundred and twenty kinsmen go with him (*1 Chronicles* 15:6). The list perhaps stops with him because he is the same man. The text does not say so.
+When [[Dawid|Dāwid]] brings the ark of **YHWH** up to [[Yerushalayim|Yəřūshālayim]], the leader of the family of [[Merari|Məřāřī]] is called precisely [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]. Two hundred and twenty kinsmen go with him (*1 Chronicles* 15:6). The list perhaps stops with him because he is the same man. The text does not say so.
 
 ## See also
 
-House: [[Ḥaggiyyah|Ḥaggiyyāh]], the father.
+House: [[Ḥaggiyyah|ḤaggiYYāh]], the father.
 
 ## The same name
 
 Four other people bear it.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh of the tribe of Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, eldest of the Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, leader of the sons of Məřāřī]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, servant of Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh of the tribe of Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, eldest of the Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, leader of the sons of Məřāřī]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, servant of YoʾshiYYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Four other people bear it.
 — · עֲשָׂיָה
 
 Several people bear this name; the number 6222 belongs to all of them.
+
+Nature : personne

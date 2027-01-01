@@ -16,7 +16,7 @@ Im selben Buch stehen beide Verwendungen nebeneinander. Die Frau, die Blut verlo
 
 ### Was im Hebräischen darunterlag
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich nur 27 Stellen vergleichen. Am häufigsten steht im Hebräischen (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7-mal. Auch dieses Wort dient auf beiden Seiten. Männer holen nachts die *gəwiyyāh* von [[Shaʾul-fils-de-Qish|Shāʾūl]], dem ersten König, von der Mauer, an der sie zur Schau gestellt war (*1. Samuel* 31:12). Und der Mann, den [[Daniyyeʾl|Dāniyyéʾl]] sieht, hat eine *gəwiyyāh* und ist sehr lebendig (*Daniel* 10:6).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich nur 27 Stellen vergleichen. Am häufigsten steht im Hebräischen (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7-mal. Auch dieses Wort dient auf beiden Seiten. Männer holen nachts die *gəwiyyāh* von [[Shaʾul-fils-de-Qish|Shāʾūl]], dem ersten König, von der Mauer, an der sie zur Schau gestellt war (*1. Samuel* 31:12). Und der Mann, den [[Daniyyeʾl|DāniyyÉʾl]] sieht, hat eine *gəwiyyāh* und ist sehr lebendig (*Daniel* 10:6).
 
 ### Viele Glieder, ein einziger Körper
 

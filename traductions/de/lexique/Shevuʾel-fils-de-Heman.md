@@ -1,4 +1,4 @@
-# Shəvūʾél, Sohn von Hémān
+# ShəvūʾÉl, Sohn von Hémān
 
 ## Aussprache
 
@@ -12,23 +12,23 @@
 
 ## Der **Shém**
 
-(*Shəvūʾél* / שְׁבוּאֵל): Man weiß nicht, was dieser Name bedeutet. Man erkennt darin nur **ʾÉl**, Gott.
+(*ShəvūʾÉl* / שְׁבוּאֵל): Man weiß nicht, was dieser Name bedeutet. Man erkennt darin nur **ʾÉl**, Gott.
 
 ## Zwei Männer, zwei Schreibweisen
 
-Der vierte Sohn von [[Heman-le-chanteur|Hémān]] heißt in der Liste der Brüder Shəvūʾél (*1. Chronik* 25:4). In der dreizehnten Dienstabteilung der Sänger wird er zu [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]] (*1. Chronik* 25:20). Dasselbe geschieht einem anderen Mann aus [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], einem Nachkommen von [[Mosheh|Moshèh]]. Er wird in *1. Chronik* 23:16 auf die eine Weise geschrieben und in 24:20 auf die andere. Es waren also zwei Formen eines einzigen Namens.
+Der vierte Sohn von [[Heman-le-chanteur|Hémān]] heißt in der Liste der Brüder ShəvūʾÉl (*1. Chronik* 25:4). In der dreizehnten Dienstabteilung der Sänger wird er zu [[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]] (*1. Chronik* 25:20). Dasselbe geschieht einem anderen Mann aus [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], einem Nachkommen von [[Mosheh|Moshèh]]. Er wird in *1. Chronik* 23:16 auf die eine Weise geschrieben und in 24:20 auf die andere. Es waren also zwei Formen eines einzigen Namens.
 
 ## Siehe auch
 
 Das Haus: [[Heman-le-chanteur|Hémān]], der Vater.
 
-Die Brüder: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
+Die Brüder: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél, Sohn von Géřəshom]]
+- [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl, Sohn von Géřəshom]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · שְׁבוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7619 gehört ihnen allen.
+
+Nature : personne

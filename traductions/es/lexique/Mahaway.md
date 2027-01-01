@@ -44,3 +44,5 @@ Hacia quién: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]].
 Langue : araméen
 
 El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203, 4Q530). No aparece en ningún libro del texto hebreo: por eso no tiene número.
+
+Nature : personne

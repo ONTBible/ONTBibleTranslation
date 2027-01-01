@@ -1,4 +1,4 @@
-# Yiddō, Sohn von Zəkhařyāhū
+# Yiddō, Sohn von ZəkhařYāhū
 
 ## Aussprache
 
@@ -12,11 +12,11 @@
 
 ## Auf der anderen Seite des Flusses
 
-Der Stamm [[Menashsheh|Mənashshèh]] lebt an beiden Ufern des [[Yarden|Yařdén]]. Yiddō, Sohn von [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], ist das Oberhaupt der Hälfte, die „*in [[Gilʿad|Gilʿād]]*“ wohnt, im Osten (*1. Chronik* 27:21). Es ist ein Land der Herden. Zur Zeit von [[Mosheh|Moshèh]] hatten die Stämme, die viele Tiere besaßen, darum gebeten, sich dort niederlassen zu dürfen (*Numeri* 32:1). Yiddō führt ihre Nachkommen, unter [[Dawid|Dāwid]].
+Der Stamm [[Menashsheh|Mənashshèh]] lebt an beiden Ufern des [[Yarden|Yařdén]]. Yiddō, Sohn von [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]], ist das Oberhaupt der Hälfte, die „*in [[Gilʿad|Gilʿād]]*“ wohnt, im Osten (*1. Chronik* 27:21). Es ist ein Land der Herden. Zur Zeit von [[Mosheh|Moshèh]] hatten die Stämme, die viele Tiere besaßen, darum gebeten, sich dort niederlassen zu dürfen (*Numeri* 32:1). Yiddō führt ihre Nachkommen, unter [[Dawid|Dāwid]].
 
 ## Siehe auch
 
-Das Haus: [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], der Vater.
+Das Haus: [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]], der Vater.
 
 ## Derselbe Name
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · יִדּוֹ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3035 gehört ihnen allen.
+
+Nature : personne

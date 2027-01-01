@@ -1,4 +1,4 @@
-# Yəḥèzqéʾl, son of Būzī
+# YəḥèzqÉʾl, son of Būzī
 
 ## Pronunciation
 
@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Yəḥèzqéʾl* / יְחֶזְקֵאל) — a verb in the imperfect, and **ʾÉl**. The verb is *ḥāzaq* (חָזַק): ==to be firm, to hold fast, to harden==. So the name says ==**ʾÉl** makes firm==, or ==may **ʾÉl** make firm== — the Hebrew leaves both open.
+(*YəḥèzqÉʾl* / יְחֶזְקֵאל) — a verb in the imperfect, and **ʾÉl**. The verb is *ḥāzaq* (חָזַק): ==to be firm, to hold fast, to harden==. So the name says ==**ʾÉl** makes firm==, or ==may **ʾÉl** make firm== — the Hebrew leaves both open.
 
 And the book uses this very word ==at the exact moment when it sends him out==. The people he is going to have a **lév** that is *ḥāzaq*, hard, closed (*Ezekiel* 2:4). Then **YHWH** says: “*behold, I have made your face* ḥăzāqīm *against their faces, and your forehead* ḥāzaq *against their foreheads*” (*Ezekiel* 3:8). ==Against hardness, he sets something harder.==
 
@@ -31,7 +31,7 @@ He is almost always called by the same words: *bèn-ʾādām* (בֶּן־אָד�
 
 He eats a scroll, and it is sweet as honey (*Ezekiel* 3:3). His tongue sticks to the roof of his mouth, and he stays mute (*Ezekiel* 3:26). He engraves the city on a brick, then lies down in front of it: three hundred and ninety days on one side, forty on the other (*Ezekiel* 4:1-6).
 
-And on the day his wife dies — ==the joy of his eyes== —, he is forbidden to weep for her. The people ask why. The answer is the only place, with *Ezekiel* 1:3, where ==his name appears in his book==: “*Yəḥèzqéʾl will be a sign for you*” (*Ezekiel* 24:24).
+And on the day his wife dies — ==the joy of his eyes== —, he is forbidden to weep for her. The people ask why. The answer is the only place, with *Ezekiel* 1:3, where ==his name appears in his book==: “*YəḥèzqÉʾl will be a sign for you*” (*Ezekiel* 24:24).
 
 ## What he sees leave, and come back
 
@@ -43,7 +43,7 @@ The last word of his book is the name of a city: *YHWH shāmmāh* (יְהוָה 
 
 ## The book that bears this name
 
-*Yəḥèzqéʾl*, which the ONT places in the **Nəvīʾīm**. The ONT makes of it ==a door towards the Nistāřōth== — the vision of the first chapter, the cosmic house of chapters 40 to 48 —, and it stays in the **Nəvīʾīm**: a door is not a dwelling.
+*YəḥèzqÉʾl*, which the ONT places in the **Nəvīʾīm**. The ONT makes of it ==a door towards the Nistāřōth== — the vision of the first chapter, the cosmic house of chapters 40 to 48 —, and it stays in the **Nəvīʾīm**: a door is not a dwelling.
 
 One thing to know: ==the book never uses the word **mèřkāvāh**==. It is the word of *Chronicles* for the chariot of the **kəřuvīm** (*1 Chronicles* 28:18), and it is tradition that placed it on his vision. Ben Sira, who writes in Hebrew in the 2nd century BCE, sums up his life by what he saw: ==the chariot== (*Sirach* 49:8).
 
@@ -51,7 +51,7 @@ One thing to know: ==the book never uses the word **mèřkāvāh**==. It is the 
 
 The Hebrew text has this name three times. The third is ==another man==: the head of the twentieth of the divisions of **kohén**, in the time of [[Dāwid]] (*1 Chronicles* 24:16).
 
-The book also speaks of a just and wise [[Daniyyeʾl|Danʾel]], with [[Noaḥ]] and [[ʾIyyōv]] (*Ezekiel* 14:14; 28:3). Is it [[Dāniyyéʾl]], or an older sage? ==The ONT does not decide.==
+The book also speaks of a just and wise [[Daniyyeʾl|Danʾel]], with [[Noaḥ]] and [[ʾIyyōv]] (*Ezekiel* 14:14; 28:3). Is it [[DāniyyÉʾl]], or an older sage? ==The ONT does not decide.==
 
 ## See also
 
@@ -59,13 +59,13 @@ What he sees: **kāvōd**, **mèřkāvāh**, **řūaḥ**.
 
 Where he lives: [[Kevar|Kəvāř]], in [[Kasdīm]].
 
-The other **nəvīʾīm**: [[Yirmeyahu|Yiřməyāhū]], older than he is, who stayed at [[Yerushalayim|Yəřūshālayim]], and [[Yeshaʿyahu|Yəshaʿyāhū]], who also saw the throne.
+The other **nəvīʾīm**: [[Yirmeyahu|YiřməYāhū]], older than he is, who stayed at [[Yerushalayim|Yəřūshālayim]], and [[Yeshaʿyahu|YəshaʿYāhū]], who also saw the throne.
 
 ## The same name
 
 One other person bears it.
 
-- [[Yeḥezqeʾl-kohen-du-vingtieme-tour|Yəḥèzqéʾl, kohén of the twentieth division]]
+- [[Yeḥezqeʾl-kohen-du-vingtieme-tour|YəḥèzqÉʾl, kohén of the twentieth division]]
 
 ## How we know this
 
@@ -79,3 +79,5 @@ One other person bears it.
 — · יְחֶזְקֵאל
 
 Several people bear this name; the number 3168 belongs to all of them.
+
+Nature : personne

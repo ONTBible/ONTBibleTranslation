@@ -14,7 +14,7 @@ Man schließt sie, um mit dem Vater allein zu sein (*Matthäus* 6:6). Man schlie
 
 ### Mehr als eine Tür
 
-Das Verb bleibt nicht lange im Haus. In der Zeit von [[ʾEliyyahu|ʾÉliyyāhū]] „ekleisthē *der* **shāmayim** *drei Jahre und sechs Monate*“ (*Lukas* 4:25), und der Hunger kommt. Wer seinen Bruder in Not sieht und „*sein Inneres* kleisē“ (*1. Johannes* 3:17), verweigert ihm sein Mitgefühl.
+Das Verb bleibt nicht lange im Haus. In der Zeit von [[ʾEliyyahu|ʾÉliYYāhū]] „ekleisthē *der* **shāmayim** *drei Jahre und sechs Monate*“ (*Lukas* 4:25), und der Hunger kommt. Wer seinen Bruder in Not sieht und „*sein Inneres* kleisē“ (*1. Johannes* 3:17), verweigert ihm sein Mitgefühl.
 
 ### Der, der schließt
 

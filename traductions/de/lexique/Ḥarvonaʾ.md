@@ -29,3 +29,5 @@ Jahre später entdeckt der König, dass [[Haman|Hāmān]], sein Minister, den To
 ## Source
 
 2726 · חַרְבוֹנָא
+
+Nature : personne

@@ -20,7 +20,7 @@ Now another [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], in the same chapter, is the fat
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · שַׂלְמָא
 
 Several people bear this name; the number 8007 belongs to all of them.
+
+Nature : personne

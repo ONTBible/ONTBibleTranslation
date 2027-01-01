@@ -21,7 +21,7 @@ Both suit the story. ==That is exactly why neither can be proved by it.==
 
 An **ʾishshāh** from [[Mōʾāv]], widow of a son of [[ʾĔlīmèlèkh]]. Her mother-in-law [[Naʿomi|Noʿŏmī]] goes home to [[Beit-Leḥem|Béth Lèḥèm]] without an **ʾīsh** and without sons, and sends her two daughters-in-law back to their mothers. [[ʿOrpah|ʿOřpāh]] kisses her and leaves.
 
-==And Řūth **dāvaq** to her== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Ruth* 1:14. It is the verb of the **ʾīsh** who **dāvaq** to his **ʾishshāh**, and of [[Yisřāʾél]] who **dāvaq** to **YHWH**: the clinging that cannot be undone without tearing.
+==And Řūth **dāvaq** to her== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Ruth* 1:14. It is the verb of the **ʾīsh** who **dāvaq** to his **ʾishshāh**, and of [[YisřāʾÉl]] who **dāvaq** to **YHWH**: the clinging that cannot be undone without tearing.
 
 Then she says it, and it is an oath: “*where you go, I will go; where you spend the night, I will spend it; your people will be my people, and your **ʾĔlohīm** my **ʾĔlohīm**; where you die, I will die*” (1:16-17). She changes house, people and **ʾĔlohīm** ==in a single movement==, and the text goes on calling her ==the [[Moʾav|Mōʾăviyyāh]]==.
 
@@ -71,3 +71,5 @@ The people she comes from: [[Mōʾāv]]. What she does: **ḥèsèd**, **dāvaq*
 
 7327 · רוּת
 G4503 · Ῥούθ
+
+Nature : personne

@@ -27,7 +27,7 @@
 
 家人：父亲 [[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）。
 
-兄弟姐妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Ḥaref|Ḥāřéf]]（海¯嘞夫）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
+兄弟姐妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（乌¯哩¯）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（萨勒玛¯′）、[[Ḥaref|Ḥāřéf]]（海¯嘞夫）、[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）、[[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯）、[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（珀努¯埃勒）和 [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（蔼择尔）。
 
 儿子：[[ha-Roʾeh|hā-Řoʾèh]]（哈¯-啰艾°）。
 
@@ -49,3 +49,5 @@
 — · שׁוֹבָל
 
 叫这个名字的不止一个人；编号 7732 是他们共用的。
+
+Nature : personne

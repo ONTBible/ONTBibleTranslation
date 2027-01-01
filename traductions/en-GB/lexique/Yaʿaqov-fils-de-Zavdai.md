@@ -12,7 +12,7 @@
 
 The name is that of the patriarch, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב): the heel, and the one who follows on another's heels. The patriarch's entry tells the whole story of the name.
 
-The father, [[Zavday]], Ζεβεδαῖος in Greek, bears a name from the family of *zāvad* (זָבַד): ==to endow==. It is the verb used by [[Léʾāh]] at the birth of her sixth son: “**ʾĔlohīm** *has endowed me with a dowry that is* **tōv**” (Genesis 30:20) — the only use of the verb in the whole Hebrew text. We also read in it the name *Zavdī*, and the long form *Zəvadyāh* — ==**YHWH** has endowed==. [[Zavday|Zavday]] would be a short form of it.
+The father, [[Zavday]], Ζεβεδαῖος in Greek, bears a name from the family of *zāvad* (זָבַד): ==to endow==. It is the verb used by [[Léʾāh]] at the birth of her sixth son: “**ʾĔlohīm** *has endowed me with a dowry that is* **tōv**” (Genesis 30:20) — the only use of the verb in the whole Hebrew text. We also read in it the name *Zavdī*, and the long form *ZəvadYāh* — ==**YHWH** has endowed==. [[Zavday|Zavday]] would be a short form of it.
 
 This *Yaʿăqov* is not the brother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The texts know several of them; this one is recognized by his father, and by his brother [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
@@ -22,7 +22,7 @@ We meet him in a boat, on the sea of [[Gālīl]]. With his brother, he is mendin
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gives them a nickname, which Mark translates: ==“sons of thunder”== (Mark 3:17). The word that Mark writes down, Βοανηργές, cannot easily be traced back to Hebrew or Aramaic; but the meaning he gives for it is clear.
 
-And the nickname is well earned. When a village of [[Shomron|Shoməřōn]] refuses to receive them, the two brothers offer to bring fire down from the sky on it (Luke 9:54). The Byzantine Greek text adds: “*as [[ʾEliyyahu|ʾÉliyyāhū]] did*” — who had brought fire down on a king's men (2 Kings 1:10).
+And the nickname is well earned. When a village of [[Shomron|Shoməřōn]] refuses to receive them, the two brothers offer to bring fire down from the sky on it (Luke 9:54). The Byzantine Greek text adds: “*as [[ʾEliyyahu|ʾÉliYYāhū]] did*” — who had brought fire down on a king's men (2 Kings 1:10).
 
 With [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], he is one of those who are taken along alone: into the house of [[Yaʾir-chef-de-synagogue|Yāʾīř]], onto the high mountain, to [[Gat-Shemanim|Gath-Shəmānīm]] (Mark 5:37; 9:2; 14:33).
 
@@ -50,7 +50,7 @@ The [[Yaʿaqov-fils-de-Yitsḥaq|patriarch]], for his part, stays *Iakōb*, with
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the patriarch whose name he bears. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, brother of Yéshūaʿ]], another man with the name, not to be confused with him.
 
-[[ʾÉliyyāhū]], whose fire is called upon. [[Gālīl]], the lake. [[Léʾāh]], for the verb *zāvad*.
+[[ʾÉliYYāhū]], whose fire is called upon. [[Gālīl]], the lake. [[Léʾāh]], for the verb *zāvad*.
 
 ## The same name
 
@@ -63,8 +63,8 @@ Four other people bear it.
 
 ## How we know this
 
-- ==The Greek text== of the New Testament, edition of the Society of Biblical Literature (SBLGNT, 2010). Mark 1:19-20, 3:17, 5:37, 9:2, 10:35-39 and 14:33; Matthew 20:20 and 27:56; Luke 9:54; Acts of the Apostles 12:2. The sentence about ʾÉliyyāhū is in the Byzantine text of Luke 9:54, and not in this edition.
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Zāvad* appears in it only in Genesis 30:20. *Zavdī* is a man's name in it six times, *Zəvadyāh* nine times.
+- ==The Greek text== of the New Testament, edition of the Society of Biblical Literature (SBLGNT, 2010). Mark 1:19-20, 3:17, 5:37, 9:2, 10:35-39 and 14:33; Matthew 20:20 and 27:56; Luke 9:54; Acts of the Apostles 12:2. The sentence about ʾÉliYYāhū is in the Byzantine text of Luke 9:54, and not in this edition.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Zāvad* appears in it only in Genesis 30:20. *Zavdī* is a man's name in it six times, *ZəvadYāh* nine times.
 
 ## Source
 
@@ -74,3 +74,5 @@ G2385 · Ἰάκωβος
 In a Hebrew verse, יַעֲקֹב means the patriarch. This man comes to us only from the Greek, Ἰάκωβος.
 
 The father's name, Ζεβεδαῖος, has no attested Hebrew form either.
+
+Nature : personne

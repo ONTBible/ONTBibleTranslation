@@ -20,7 +20,7 @@ Le mot ne prend jamais l'article. On ne dit pas « le ==Shəʾōl== », mais =
 
 Le texte le décrit surtout par ce qui manque. On n'y loue plus **YHWH** (Psaumes 6:6 (6:5)). Il n'y a là « *ni œuvre, ni calcul, ni* **daʿath**, *ni* **ḥokhmāh** » (Ecclésiaste 9:10). C'est « *le pays de l'oubli* » (Psaumes 88:13 (88:12)). Ce n'est pas un lieu de tourments, c'est ==un lieu d'arrêt==.
 
-Il arrive pourtant qu'on y parle. Le roi de [[Bavel|Bāvèl]] arrive, et les ombres des rois se lèvent de leurs trônes : « *toi aussi, te voilà sans force comme nous* » (Ésaïe 14:9-10). C'est un chant de moquerie. [[Yeḥezqeʾl|Yəḥèzqéʾl]] en a un semblable (Ézéchiel 32:21). Là, les morts ne se taisent pas.
+Il arrive pourtant qu'on y parle. Le roi de [[Bavel|Bāvèl]] arrive, et les ombres des rois se lèvent de leurs trônes : « *toi aussi, te voilà sans force comme nous* » (Ésaïe 14:9-10). C'est un chant de moquerie. [[Yeḥezqeʾl|YəḥèzqÉʾl]] en a un semblable (Ézéchiel 32:21). Là, les morts ne se taisent pas.
 
 ## Pourquoi « l'enfer » égare
 

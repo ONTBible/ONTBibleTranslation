@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ, son of Yəqamyāh
+# ʾĔlīshāmāʿ, son of YəqamYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## The end of the list
 
-The long line of descent that began with the servant [[Yarḥaʿ|Yařḥāʿ]] stops here. ʾĔlīshāmāʿ, son of [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], is the thirteenth and last name (*1 Chronicles* 2:41).
+The long line of descent that began with the servant [[Yarḥaʿ|Yařḥāʿ]] stops here. ʾĔlīshāmāʿ, son of [[Yeqamyah-fils-de-Shallum|YəqamYāh]], is the thirteenth and last name (*1 Chronicles* 2:41).
 
 A list often stops at the moment when it was drawn up. ʾĔlīshāmāʿ, or his children, perhaps needed to show where they came from: from [[Yehudah|Yəhūdāh]], through the daughter of [[Sheshan|Shéshān]]. This is a guess. The book moves on at once to the sons of [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 ## See also
 
-House: [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], the father.
+House: [[Yeqamyah-fils-de-Shallum|YəqamYāh]], the father.
 
 ## The same name
 
@@ -30,7 +30,7 @@ Five other people bear it.
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, son of ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén under Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, the scribe of Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, father of Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, father of NəthanYāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · אֱלִישָׁמָע
 
 Several people bear this name; the number 476 belongs to all of them.
+
+Nature : personne

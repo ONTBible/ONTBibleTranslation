@@ -26,3 +26,5 @@ Jemand ist dort gestorben: „*Antipas, mein Zeuge, mein Treuer, der bei euch ge
 G493 · Ἀντιπᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀντίπας.
+
+Nature : personne

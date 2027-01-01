@@ -21,7 +21,7 @@ Las vocales hebreas son ==discutidas==. El nombre se decía *ʿAshtart* entre lo
 
 ==El hebreo del texto no tiene palabra para «diosa».== Cuando el texto nombra a ʿAshtořèth, la llama *ʾĕlohé [[Tsidon|Tsīdonīm]]*, el **ʾĕlohīm** de los [[Tsidon|Tsīdonīm]] (*1 Reyes* 11:5, 33) — la misma palabra, en masculino, que para cualquier dios. El femenino que los vecinos tenían para ella no se lee en ninguna parte del texto hebreo.
 
-El singular solo aparece tres veces, y siempre con [[Shelomoh|Shəlomoh]]: el rey, al envejecer, va tras ella (11:5), y [[Yoʾshiyyāhū]] vuelve impuro el lugar alto que [[Shelomoh|Shəlomoh]] le había construido, «*el horror de los [[Tsidon|Tsīdonīm]]*» (*2 Reyes* 23:13). En plural, las [[ʿAshtarot|ʿAshtāřōth]] van con los [[Baʿal|Bəʿālīm]]: abandonaron a **YHWH** y sirvieron al [[Baʿal]] y a las [[ʿAshtarot|ʿAshtāřōth]] (*Jueces* 2:13). [[Shemuʾel|Shəmūʾél]] pide que se aparten las [[ʿAshtarot|ʿAshtāřōth]] de en medio del pueblo (*1 Samuel* 7:3). Y cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] cae en el [[Gilboaʿ]], los [[Pelishtim|Pəlishtīm]] depositan sus armas ==en la casa de las [[ʿAshtarot|ʿAshtāřōth]]== (*1 Samuel* 31:10).
+El singular solo aparece tres veces, y siempre con [[Shelomoh|Shəlomoh]]: el rey, al envejecer, va tras ella (11:5), y [[YoʾshiYYāhū]] vuelve impuro el lugar alto que [[Shelomoh|Shəlomoh]] le había construido, «*el horror de los [[Tsidon|Tsīdonīm]]*» (*2 Reyes* 23:13). En plural, las [[ʿAshtarot|ʿAshtāřōth]] van con los [[Baʿal|Bəʿālīm]]: abandonaron a **YHWH** y sirvieron al [[Baʿal]] y a las [[ʿAshtarot|ʿAshtāřōth]] (*Jueces* 2:13). [[Shemuʾel|ShəmūʾÉl]] pide que se aparten las [[ʿAshtarot|ʿAshtāřōth]] de en medio del pueblo (*1 Samuel* 7:3). Y cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] cae en el [[Gilboaʿ]], los [[Pelishtim|Pəlishtīm]] depositan sus armas ==en la casa de las [[ʿAshtarot|ʿAshtāřōth]]== (*1 Samuel* 31:10).
 
 ### El nombre convertido en palabra de ganadero
 
@@ -52,3 +52,5 @@ Aquel a quien se servía con ella: [[Baʿal]].
 6253 · עַשְׁתֹּרֶת
 
 El plural lleva otro número, 6252, que es también el de la ciudad — véase [[ʿAshtarot|ʿAshtāřōth]]. Y *ʿashtəřoth*, las corderas, lleva un tercero, 6251.
+
+Nature : dieu

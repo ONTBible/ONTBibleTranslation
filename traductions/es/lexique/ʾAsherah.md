@@ -24,7 +24,7 @@ El sentido del nombre ==se discute==. Se lo relaciona a menudo con una raíz *ʾ
 
 La escena que mejor lo muestra es de noche. **YHWH** dice a [[Gidʿōn]]: derriba el altar del [[Baʿal]] que es de tu padre, ==corta la ʾăshéřāh que está encima==, construye un altar a **YHWH**, y ofrece el toro en **ʿolāh** ==con la madera de la ʾăshéřāh que habrás cortado== (Jueces 6:25-26). El objeto al que se servía acaba como leña bajo la ofrenda. Por la mañana, la ciudad quiere matar a [[Gidʿōn]], y su padre responde: si es un **ʾĕlohīm**, que pleitee por sí mismo (6:31).
 
-==Pero la diosa también está ahí.== Cuatrocientos **nəvīʾīm** de *hā-ʾĂshéřāh* comen a la mesa de [[ʾĪzèvèl]] (1 Reyes 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] coloca la imagen de *hā-ʾĂshéřāh* en la casa de **YHWH** (2 Reyes 21:7). Y [[Yoʾshiyyāhū]] la saca del Templo, la quema en el torrente del [[Qidron|Qidřōn]], ==la muele hasta hacerla polvo==, y derriba las casas donde unas mujeres tejían para ella (2 Reyes 23:6-7).
+==Pero la diosa también está ahí.== Cuatrocientos **nəvīʾīm** de *hā-ʾĂshéřāh* comen a la mesa de [[ʾĪzèvèl]] (1 Reyes 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] coloca la imagen de *hā-ʾĂshéřāh* en la casa de **YHWH** (2 Reyes 21:7). Y [[YoʾshiYYāhū]] la saca del Templo, la quema en el torrente del [[Qidron|Qidřōn]], ==la muele hasta hacerla polvo==, y derriba las casas donde unas mujeres tejían para ella (2 Reyes 23:6-7).
 
 El objeto había entrado en la casa misma de **YHWH**. El texto no lo oculta.
 
@@ -53,3 +53,5 @@ Aquel junto a quien la levantaban: [[Baʿal]].
 842 · אֲשֵׁרָה
 
 El texto emplea también dos plurales: *ʾăshéřīm*, los postes, y *ʾăshéřōth* (Jueces 3:7).
+
+Nature : dieu

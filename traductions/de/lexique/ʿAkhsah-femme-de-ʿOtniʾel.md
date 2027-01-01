@@ -1,4 +1,4 @@
-# ʿAkhsāh, Frau von ʿOthnīʾél
+# ʿAkhsāh, Frau von ʿOthnīʾÉl
 
 ## Aussprache
 
@@ -16,7 +16,7 @@
 
 [[Kalev|Kālév]] hat [[Ḥevron|Ḥèvřōn]] bekommen. Einnehmen muss er noch [[Devir-ville-de-Yehudah|Qiřyath Séfèř]], eine Stadt in den Hügeln. Er gibt ein Versprechen: „*Wer Qiřyath Séfèř schlägt und es einnimmt, dem gebe ich meine Tochter ʿAkhsāh zur Frau*“ (*Josua* 15:16).
 
-[[ʿOtniʾel|ʿOthnīʾél]] nimmt die Stadt ein. ʿAkhsāh wird seine **ʾishshāh**, seine Frau. Bis dahin hat sie nichts gesagt.
+[[ʿOtniʾel|ʿOthnīʾÉl]] nimmt die Stadt ein. ʿAkhsāh wird seine **ʾishshāh**, seine Frau. Bis dahin hat sie nichts gesagt.
 
 ## Sie steigt vom Esel
 
@@ -32,7 +32,7 @@ Das Haus: [[Kalev|Kālév]], der Vater.
 
 Die Brüder: [[ʿIru|ʿĪřū]], [[ʾElah-fils-de-Kalev|ʾÉlāh]] und [[Naʿam|Nāʿam]].
 
-Der **ʾīsh**: [[ʿOtniʾel|ʿOthnīʾél]].
+Der **ʾīsh**: [[ʿOtniʾel|ʿOthnīʾÉl]].
 
 ## Derselbe Name
 
@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 — · עַכְסָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5915 gehört ihnen allen.
+
+Nature : personne

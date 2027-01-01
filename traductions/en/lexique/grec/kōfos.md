@@ -16,7 +16,7 @@ An arrow whose point no longer pierces is (*kōfos* / κωφός), “blunted”
 
 Applied to a person, the word leaves a question. Is it the ear, or the mouth? English has to choose; Greek does not. The rest of the sentence decides. When the *daimonion* is driven out, “*the* kōfos *spoke*” (*Matthew* 9:33): he was mute. In the answer sent to [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], “*the* kōfoi *hear*” (*Luke* 7:22): they were deaf.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] comes out of the Temple unable to speak; he makes signs, “*and he remained* kōfos” (*Luke* 1:22). Further on, it is the others who make signs to him to ask him a question (*Luke* 1:62). So you may wonder whether he could hear.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] comes out of the Temple unable to speak; he makes signs, “*and he remained* kōfos” (*Luke* 1:22). Further on, it is the others who make signs to him to ask him a question (*Luke* 1:62). So you may wonder whether he could hear.
 
 ### On the Hebrew side
 

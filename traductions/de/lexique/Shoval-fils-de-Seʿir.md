@@ -25,7 +25,7 @@ Zwei dieser fünf Namen verändern sich ein wenig in *1. Chronik* 1:40. [[ʿAlwa
 
 ## Ein anderer Shōvāl
 
-Der Name taucht im Stamm [[Yehudah|Yəhūdāh]] wieder auf: [[Shoval-fils-de-Ḥur|Shōvāl]], Sohn von [[Ḥur-de-Yehudah|Ḥūř]], wird Vater von [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] genannt (*1. Chronik* 2:50). Er lebt in [[Yisraʾel|Yisřāʾél]], und nichts im Text verbindet ihn mit dem Oberhaupt der [[Ḥorim|Ḥořī]].
+Der Name taucht im Stamm [[Yehudah|Yəhūdāh]] wieder auf: [[Shoval-fils-de-Ḥur|Shōvāl]], Sohn von [[Ḥur-de-Yehudah|Ḥūř]], wird Vater von [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] genannt (*1. Chronik* 2:50). Er lebt in [[Yisraʾel|YisřāʾÉl]], und nichts im Text verbindet ihn mit dem Oberhaupt der [[Ḥorim|Ḥořī]].
 
 ## Siehe auch
 
@@ -53,3 +53,5 @@ Eine weitere Person trägt ihn.
 — · שׁוֹבָל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7732 gehört ihnen allen.
+
+Nature : personne

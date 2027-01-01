@@ -46,3 +46,5 @@ Dīshān（ディーシャーン）には、[[ʿUts-fils-de-Dishan|ʿŪts]]（ʿ
 ## Source
 
 1789 · דִּישָׁן
+
+Nature : personne

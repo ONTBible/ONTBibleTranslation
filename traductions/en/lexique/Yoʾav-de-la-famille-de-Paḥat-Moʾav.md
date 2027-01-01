@@ -25,8 +25,8 @@ Brother: [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]].
 
 Three other people bear it.
 
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, ancestor of ʿOvadyāh]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, son of Səřāyāh]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, ancestor of ʿOvadYāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, son of SəřāYāh]]
 - [[Yoʾav|Yōʾāv, son of Tsəřūyāh]]
 
 ## How we know this
@@ -40,3 +40,5 @@ Three other people bear it.
 — · יוֹאָב
 
 Several people bear this name; the number 3097 belongs to all of them.
+
+Nature : personne

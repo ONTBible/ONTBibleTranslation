@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · יִשְׁוִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 3440 gehört ihnen allen.
+
+Nature : personne · peuple

@@ -27,7 +27,7 @@
 
 另有一个人也叫这个名字。
 
-- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ（雅德杜¯娅鄂），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ（雅德杜¯娅鄂），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · יַדּוּעַ
 
 叫这个名字的不止一个人；编号 3037 是他们共用的。
+
+Nature : personne

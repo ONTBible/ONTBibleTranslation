@@ -38,3 +38,5 @@
 ## Source
 
 788 · אַשְׁבֵּל
+
+Nature : personne

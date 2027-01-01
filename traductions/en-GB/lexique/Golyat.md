@@ -16,7 +16,7 @@ The text does not introduce him first by his name, but by his place: “*the man
 
 He is from [[Gat|Gath]]. The Hebrew text gives him six cubits and a span; other ancient texts, a Hebrew manuscript from Qumran (4QSamᵃ), the Septuagint and the historian Josephus, count four cubits and a span. The story ==weighs him more than it measures him==: a coat of scale armour of five thousand shekels of bronze, a spear shaft like a weaver's beam, an iron point of six hundred shekels (*1 Samuel* 17:5-7).
 
-Forty days, morning and evening, he stands there and defies the ranks of [[Yisřāʾél]] (*1 Samuel* 17:16). Forty days is also how long the rain lasted in the time of [[Noaḥ]], and how long [[Mosheh|Moshèh]] stayed on the mountain.
+Forty days, morning and evening, he stands there and defies the ranks of [[YisřāʾÉl]] (*1 Samuel* 17:16). Forty days is also how long the rain lasted in the time of [[Noaḥ]], and how long [[Mosheh|Moshèh]] stayed on the mountain.
 
 The one who comes is not a soldier. He is the youngest son of [[Yishai|Yishay]], sent by his father to take bread to his brothers. He refuses the armour of [[Shaʾul-fils-de-Qish|Shāʾūl]], takes his staff, chooses five smooth stones from the stream bed and puts them in his shepherd's bag — his **kəlī** (*1 Samuel* 17:40).
 
@@ -43,3 +43,5 @@ His town: [[Gat|Gath]]. His people: [[Pelishtim|Pəlishtīm]]. The one who kills
 ## Source
 
 1555 · גָּלְיָת
+
+Nature : personne

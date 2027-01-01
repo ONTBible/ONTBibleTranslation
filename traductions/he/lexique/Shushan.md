@@ -56,3 +56,5 @@
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

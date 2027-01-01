@@ -1,4 +1,4 @@
-# Mattān（玛特塔¯恩），Shəfatyāh（舍法特雅¯°）的父亲
+# Mattān（玛特塔¯恩），ShəfatYāh（舍法特雅¯°）的父亲
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 四个父亲中的一个
 
-有四个人要求处死 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯），每个人都连父亲的名字一起写出。第一个是 [[Shefatyah-fils-de-Mattan|Shəfatyāh]]（舍法特雅¯°），“*Mattān（玛特塔¯恩）的儿子*”（*耶利米书* 38:1）。关于这位父亲，我们不知道别的。
+有四个人要求处死 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯），每个人都连父亲的名字一起写出。第一个是 [[Shefatyah-fils-de-Mattan|ShəfatYāh]]（舍法特雅¯°），“*Mattān（玛特塔¯恩）的儿子*”（*耶利米书* 38:1）。关于这位父亲，我们不知道别的。
 
 比这早得多，另有一个 [[Mattan-kohen-du-Baʿal|Mattān]]（玛特塔¯恩）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作 [[Baʿal]]（巴亚勒）的 **kohén**（科亥恩）；他是在自己的祭坛前被杀的（*列王纪下* 11:18）。
 
 ## 另见
 
-儿子：[[Shefatyah-fils-de-Mattan|Shəfatyāh]]（舍法特雅¯°）。
+儿子：[[Shefatyah-fils-de-Mattan|ShəfatYāh]]（舍法特雅¯°）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@
 — · מַתָּן
 
 叫这个名字的不止一个人；编号 4977 是他们共用的。
+
+Nature : personne

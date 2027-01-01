@@ -20,13 +20,13 @@ Il répond pièce pour pièce à l'hébreu (*mizbéaḥ* / מִזְבֵּחַ | 
 
 ### Dans la cour, dans le Temple, là-haut
 
-C'est l'autel de la cour, où l'on apporte son offrande. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de l'y laisser si un frère a quelque chose contre toi, et d'aller d'abord faire la paix avec lui (*Matthieu* 5:23-24). C'est aussi, à l'intérieur, l'autel de l'encens. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y voit un **malʾākh** « *debout à droite du* thusiastēriou » (*Luc* 1:11).
+C'est l'autel de la cour, où l'on apporte son offrande. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de l'y laisser si un frère a quelque chose contre toi, et d'aller d'abord faire la paix avec lui (*Matthieu* 5:23-24). C'est aussi, à l'intérieur, l'autel de l'encens. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y voit un **malʾākh** « *debout à droite du* thusiastēriou » (*Luc* 1:11).
 
 L'*Apocalypse* en voit un dans le **shāmayim**. Dessous, il y a les **nèfèsh** « *de ceux qu'on a égorgés à cause du* **dāvāř** d'**ʾĔlohīm** » (*Apocalypse* 6:9).
 
 ### Ceux d'autrefois
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] rappelle [[ʾAvraham|ʾAvřāhām]], qui fit monter « [[Yitsḥaq|Yitsḥāq]] *son fils sur le* thusiastērion » (*Jacques* 2:21). Et [[Shaʾul-de-Tarsos|Shāʾūl]] cite la plainte d'[[ʾEliyyahu|ʾÉliyyāhū]] : « *tes* thusiastēria, *ils les ont renversés, et moi, je suis resté seul* » (*Romains* 11:3).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] rappelle [[ʾAvraham|ʾAvřāhām]], qui fit monter « [[Yitsḥaq|Yitsḥāq]] *son fils sur le* thusiastērion » (*Jacques* 2:21). Et [[Shaʾul-de-Tarsos|Shāʾūl]] cite la plainte d'[[ʾEliyyahu|ʾÉliYYāhū]] : « *tes* thusiastēria, *ils les ont renversés, et moi, je suis resté seul* » (*Romains* 11:3).
 
 ## D'où nous le savons
 

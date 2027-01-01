@@ -18,7 +18,7 @@ Manche fragen sich sogar, ob es eine Stadt ist. Mit denselben Konsonanten und an
 
 ## Das andere Kalnéh
 
-Auch [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] nennt ein Kalnéh. Er ruft den Sorglosen in [[Yisraʾel|Yisřāʾél]] zu: „*Geht hinüber nach* Kalnéh *und seht*“ (Amos 6:2). ==Es ist wahrscheinlich nicht dieselbe Stadt.== Er stellt sie in eine Reihe mit [[Ḥamat|Ḥămāth]], weit im Norden, in Syrien.
+Auch [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] nennt ein Kalnéh. Er ruft den Sorglosen in [[Yisraʾel|YisřāʾÉl]] zu: „*Geht hinüber nach* Kalnéh *und seht*“ (Amos 6:2). ==Es ist wahrscheinlich nicht dieselbe Stadt.== Er stellt sie in eine Reihe mit [[Ḥamat|Ḥămāth]], weit im Norden, in Syrien.
 
 Jesaja nennt es *Kalnō*, neben [[ʾArpad|ʾAřpad]] und [[Ḥamat|Ḥămāth]] (Jesaja 10:9). Die assyrischen Texte kennen dort ein *Kullani*, das der König Tiglat-Pileser III. im Jahr 738 vor unserer Zeitrechnung einnahm. ==Eine mächtige Stadt, auf einen Schlag gefallen==: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] braucht nur mit dem Finger auf sie zu zeigen.
 
@@ -35,3 +35,5 @@ Sein Gebiet: [[Nimřod]], in [[Shinʿāř]], mit [[Bāvèl]], [[ʾÈřèkh]] und
 ## Source
 
 3641 a · כַּלְנֵה
+
+Nature : lieu

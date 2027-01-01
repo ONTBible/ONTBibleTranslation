@@ -1,4 +1,4 @@
-# Ḥannīʾél, Sohn von ʿUllāʾ
+# ḤannīʾÉl, Sohn von ʿUllāʾ
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Ḥannīʾél* / חַנִּיאֵל). Der Name bedeutet „Gunst von **ʾÉl**“, Gunst Gottes.
+(*ḤannīʾÉl* / חַנִּיאֵל). Der Name bedeutet „Gunst von **ʾÉl**“, Gunst Gottes.
 
 ## Ein Oberhaupt von ʾĀshéř
 
-Ḥannīʾél wird zwischen [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] und [[Ritsyaʾ|Řitsyāʾ]] genannt. Der Vers macht sie zu Söhnen von [[ʿUllaʾ|ʿUllāʾ]], der vielleicht [[Shuʿal|Shūʿāl]] ist (*1. Chronik* 7:39).
+ḤannīʾÉl wird zwischen [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] und [[Ritsyaʾ|Řitsyāʾ]] genannt. Der Vers macht sie zu Söhnen von [[ʿUllaʾ|ʿUllāʾ]], der vielleicht [[Shuʿal|Shūʿāl]] ist (*1. Chronik* 7:39).
 
-Zur Zeit der Verteilung des Landes vertritt ein [[Ḥanniʾel-fils-d-ʾEfod|anderer Ḥannīʾél]] den Stamm [[Menashsheh|Mənashshèh]]. Er hilft, jeder Familie ihren Teil des Landes zu geben (*Numeri* 34:23).
+Zur Zeit der Verteilung des Landes vertritt ein [[Ḥanniʾel-fils-d-ʾEfod|anderer ḤannīʾÉl]] den Stamm [[Menashsheh|Mənashshèh]]. Er hilft, jeder Familie ihren Teil des Landes zu geben (*Numeri* 34:23).
 
 ## Siehe auch
 
@@ -28,7 +28,7 @@ Die Brüder: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] und [[Ritsyaʾ|Řitsyāʾ]]
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél, Sohn von ʾÉfod]]
+- [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl, Sohn von ʾÉfod]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · חַנִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 2592 gehört ihnen allen.
+
+Nature : personne

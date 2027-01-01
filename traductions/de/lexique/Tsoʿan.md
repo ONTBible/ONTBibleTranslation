@@ -22,7 +22,7 @@ An ihr misst man das Alter einer anderen Stadt: „[[Ḥevron|Ḥèvřōn]] *wur
 
 Ein Psalm verlegt die Wunder des Auszugs aus [[Mitsrayim|Mitsřayim]] hierher. **YHWH** hat sie getan „*im Land [[Mitsrayim|Mitsřayim]], im Feld von Tsoʿan*“ (*Psalmen* 78:12).
 
-Für *Jesaja* ist sie die Stadt der schlechten Ratschläge: „*Die **sāřīm** von Tsoʿan sind nichts als Toren*“ (*Jesaja* 19:11). Die **sāřīm** sind die Männer, die ein Amt innehaben. [[Yeḥezqeʾl|Yəḥèzqéʾl]] kündigt an, dass sie brennen wird (*Ezechiel* 30:14).
+Für *Jesaja* ist sie die Stadt der schlechten Ratschläge: „*Die **sāřīm** von Tsoʿan sind nichts als Toren*“ (*Jesaja* 19:11). Die **sāřīm** sind die Männer, die ein Amt innehaben. [[Yeḥezqeʾl|YəḥèzqÉʾl]] kündigt an, dass sie brennen wird (*Ezechiel* 30:14).
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Der König, den ihre **sāřīm** beraten, ist wohl dieser: [[Parʿoh-au-temps-d
 ## Source
 
 6814 · צֹעַן
+
+Nature : lieu

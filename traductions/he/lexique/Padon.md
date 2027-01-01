@@ -22,3 +22,5 @@
 ## Source
 
 6303 · פָּדוֹן
+
+Nature : personne

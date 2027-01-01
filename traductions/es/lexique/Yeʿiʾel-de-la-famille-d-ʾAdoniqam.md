@@ -1,4 +1,4 @@
-# Yəʿīʾél de la familia de ʾĂdonīqām
+# YəʿīʾÉl de la familia de ʾĂdonīqām
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
+(*YəʿīʾÉl* / יְעִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
 
 ## Tres jefes para sesenta hombres
 
-Por lo general, la lista de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] da un solo jefe por familia. La de [[ʾAdoniqam|ʾĂdonīqām]] tiene tres, y el texto se cuida de anunciarlo: «*estos son sus nombres*» (*Esdras* 8:13). A Yəʿīʾél se lo nombra en medio, entre [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+Por lo general, la lista de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] da un solo jefe por familia. La de [[ʾAdoniqam|ʾĂdonīqām]] tiene tres, y el texto se cuida de anunciarlo: «*estos son sus nombres*» (*Esdras* 8:13). A YəʿīʾÉl se lo nombra en medio, entre [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 Su grupo es pequeño: sesenta hombres. No se indica el padre de ninguno de los tres.
 
@@ -22,14 +22,14 @@ Su grupo es pequeño: sesenta hombres. No se indica el padre de ninguno de los t
 
 Otras ocho personas lo llevan.
 
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la familia de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, jefe en la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendiente de ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, hijo de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, hijo de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portero y tañedor de lira]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, escriba de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la familia de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, jefe en la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendiente de ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, hijo de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, hijo de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portero y tañedor de lira]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, escriba de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras ocho personas lo llevan.
 — · יְעִיאֵל
 
 Varias personas llevan este nombre; el número 3273 es el de todas ellas.
+
+Nature : personne

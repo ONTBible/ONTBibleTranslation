@@ -38,3 +38,5 @@ Son fils n'ose pas frapper. Les prisonniers disent alors à [[Gidʿon|Gidʿōn]]
 ## Source
 
 6759 · צַלְמֻנָּע
+
+Nature : personne

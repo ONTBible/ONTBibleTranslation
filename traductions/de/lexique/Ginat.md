@@ -30,3 +30,5 @@ Der Sohn: [[Tivni|Tivnī]].
 ## Source
 
 1527 · גִּינַת
+
+Nature : personne

@@ -2,7 +2,7 @@
 
 ## He is warned
 
-[[Yeriḥo|Yəřīḥō]] is a city closed in by a wall, near the [[Yarden|Yařdén]]. Its **mèlèkh**, its king, hears the news on the very first evening: “*Look, some men have come here tonight, sons of [[Yisraʾel|Yisřāʾél]], to explore the land*” (*Joshua* 2:2). He even knows whose house they have entered.
+[[Yeriḥo|Yəřīḥō]] is a city closed in by a wall, near the [[Yarden|Yařdén]]. Its **mèlèkh**, its king, hears the news on the very first evening: “*Look, some men have come here tonight, sons of [[Yisraʾel|YisřāʾÉl]], to explore the land*” (*Joshua* 2:2). He even knows whose house they have entered.
 
 He sends word to [[Raḥav|Řāḥāv]]: “*Bring out the men who have come to your house*” (*Joshua* 2:3).
 
@@ -21,3 +21,5 @@ He sends word to [[Raḥav|Řāḥāv]]: “*Bring out the men who have come to 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

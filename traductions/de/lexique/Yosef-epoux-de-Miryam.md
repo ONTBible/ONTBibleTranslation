@@ -61,12 +61,12 @@ Der Sohn: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 Neun weitere Personen tragen ihn.
 
 - [[Yosef-de-Harimataia|Yōséf von Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf aus der Familie von Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf aus der Familie von ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf aus der zweiten Familie von Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, genannt Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, Sohn von ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, Sohn von Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, Sohn von Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, Sohn von MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, Sohn von Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, Vater von Yigʾāl]]
 
@@ -82,3 +82,5 @@ Neun weitere Personen tragen ihn.
 G2501 · Ἰωσήφ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

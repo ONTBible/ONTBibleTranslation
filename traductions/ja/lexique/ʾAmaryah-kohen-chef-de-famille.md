@@ -1,4 +1,4 @@
-# ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）
+# ʾĂmařYāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）
 
 ## 発音
 
@@ -10,15 +10,15 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」、文字どおりには「言った」という意味で、*ʾāmař*（アーマㇽ）、言う、から来ています。Yāhは**YHWH**の短い形です。
+(*ʾĂmařYāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」、文字どおりには「言った」という意味で、*ʾāmař*（アーマㇽ）、言う、から来ています。Yāhは**YHWH**の短い形です。
 
 ## 三つの一覧、一つの名
 
-ʾĂmařyāh（ア˘マㇽヤー）は、聖所に仕える人々である**kohănīm**（コハ˘ニーㇺ）の長の一人です。最初の帰還のときに、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来ます。その名は一覧の四番目で、後に[[Mallukh-kohen-chef-de-famille|Mallūkh]]（マッル゚ーッㇷ）と[[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（ʿハットゥーㇱ）が続きます（*ネヘミヤ記* 12:2）。
+ʾĂmařYāh（ア˘マㇽヤー）は、聖所に仕える人々である**kohănīm**（コハ˘ニーㇺ）の長の一人です。最初の帰還のときに、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来ます。その名は一覧の四番目で、後に[[Mallukh-kohen-chef-de-famille|Mallūkh]]（マッル゚ーッㇷ）と[[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（ʿハットゥーㇱ）が続きます（*ネヘミヤ記* 12:2）。
 
 次の世代には、彼の家の長は[[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）です（*ネヘミヤ記* 12:13）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代に、ʾĂmařyāh（ア˘マㇽヤー）という人が、[[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]]（パㇱʿフーㇽ）と[[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh]]（マㇽ゚キッヤー）のあいだで、民の誓約に印を押します（*ネヘミヤ記* 10:4 (10:3)）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代に、ʾĂmařYāh（ア˘マㇽヤー）という人が、[[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]]（パㇱʿフーㇽ）と[[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh]]（マㇽ゚キッヤー）のあいだで、民の誓約に印を押します（*ネヘミヤ記* 10:4 (10:3)）。
 
 ## 一人の人か、一つの家か
 
@@ -28,12 +28,12 @@
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh（ア˘マㇽヤー）、ShəfatYāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（ア˘マㇽヤー）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（ア˘マㇽヤー）、ḤizqiYYāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@
 — · אֲמַרְיָה
 
 この名を持つ人は何人もいます。568番は、その全員に共通の番号です。
+
+Nature : personne

@@ -37,3 +37,5 @@ A man with almost the same name: [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], fath
 ## Source
 
 1050 · בֵּית רְחוֹב
+
+Nature : lieu

@@ -26,3 +26,5 @@ Sōfèřèth（ソーフェレㇲ゚）は、「[[Shelomoh|Shəlomoh]]（シェ�
 ## Source
 
 5618 · סוֹפֶרֶת
+
+Nature : personne

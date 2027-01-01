@@ -59,3 +59,5 @@ The one who settles there: [[Lot|Lōt]]. The one who pleads: [[ʾAvraham|ʾAvř�
 
 5467 · סְדֹם
 G4670 · Σόδομα
+
+Nature : lieu

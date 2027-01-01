@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, son of Yəřoḥām
+# ʿĂzařYāhū, son of Yəřoḥām
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## A secret shared by five
 
-A woman, [[ʿAtalyah|ʿĂthalyāhū]], reigns in [[Yehudah|Yəhūdāh]] after having the heirs killed. Only one child escaped, and the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] is hiding him. To put him in his place, he needs soldiers he can trust.
+A woman, [[ʿAtalyah|ʿĂthalYāhū]], reigns in [[Yehudah|Yəhūdāh]] after having the heirs killed. Only one child escaped, and the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] is hiding him. To put him in his place, he needs soldiers he can trust.
 
-He chooses five commanders of a hundred men and makes with them a **bəřīth**, a commitment. ʿĂzařyāhū, son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], is the first named (*2 Chronicles* 23:1). Then they go through [[Yehudah|Yəhūdāh]] to gather the [[Lewi|Ləwiyyim]] and the heads of families in [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 23:2).
+He chooses five commanders of a hundred men and makes with them a **bəřīth**, a commitment. ʿĂzařYāhū, son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], is the first named (*2 Chronicles* 23:1). Then they go through [[Yehudah|Yəhūdāh]] to gather the [[Lewi|Ləwiyyim]] and the heads of families in [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 23:2).
 
 ## See also
 
@@ -27,14 +27,14 @@ House: [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], the father.
 
 Eight other people bear it.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, son of Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, son of Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, son of Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, son of ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, son of ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, head kohén under ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, head kohén under Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, father of Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, son of Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, son of YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, son of Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, son of ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, son of ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, head kohén under ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, head kohén under ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, father of YōʾÉl]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Eight other people bear it.
 — · עֲזַרְיָהוּ
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

@@ -17,7 +17,7 @@
 
 ʾÉḥūd ist aus dem Stamm [[Binyamin|Binyāmin]]. Seine Söhne sind die Oberhäupter der Familien, die in [[Gevaʿ|Gèvaʿ]] wohnen, nördlich von [[Yerushalayim|Yəřūshālayim]]. Man bringt sie nach [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1. Chronik* 8:6). Der Text sagt nicht, warum.
 
-Er nennt [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] und [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. Der letzte ist es anscheinend, der die Umsiedlung leitet (*1. Chronik* 8:7).
+Er nennt [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] und [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. Der letzte ist es anscheinend, der die Umsiedlung leitet (*1. Chronik* 8:7).
 
 ## Ist er der Linkshänder?
 
@@ -27,7 +27,7 @@ Im Hebräischen ändert sich ein einziger Buchstabe: ein *ḥ* beim einen, ein *
 
 ## Siehe auch
 
-Die Söhne: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] und [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
+Die Söhne: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] und [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Die Söhne: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|�
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

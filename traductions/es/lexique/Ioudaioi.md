@@ -41,7 +41,7 @@ Tiene palabras duras para unos Yəhūdīm que hicieron sufrir a los discípulos 
 
 ## Ver también
 
-El país: [[Yehudah|Yəhūdāh]]. Los otros nombres del mismo pueblo: [[Yisraʾel|Yisřāʾél]] y [[Hebraioi|ʿIvřīm]]. Los que se ponen enfrente: [[Hellenes|Hellēnes]].
+El país: [[Yehudah|Yəhūdāh]]. Los otros nombres del mismo pueblo: [[Yisraʾel|YisřāʾÉl]] y [[Hebraioi|ʿIvřīm]]. Los que se ponen enfrente: [[Hellenes|Hellēnes]].
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ El país: [[Yehudah|Yəhūdāh]]. Los otros nombres del mismo pueblo: [[Yisraʾe
 3064 · יְהוּדִים
 
 G2453 · Ἰουδαῖος
+
+Nature : peuple

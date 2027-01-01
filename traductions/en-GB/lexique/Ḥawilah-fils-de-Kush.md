@@ -41,3 +41,5 @@ One other person bears it.
 — · חֲוִילָה
 
 Several people bear this name; the number 2341 belongs to all of them.
+
+Nature : personne

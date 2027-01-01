@@ -1,4 +1,4 @@
-# ʾÉlōn, que juzga a Yisřāʾél
+# ʾÉlōn, que juzga a YisřāʾÉl
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## Diez años sin historia
 
-ʾÉlōn es de la tribu de [[Zevulun|Zəvūlun]]. Viene después de [[ʾIvtsan|ʾIvtsān]] y juzga a [[Yisraʾel|Yisřāʾél]] diez años (*Jueces* 12:11). El libro no cuenta nada de esos años: ni guerra, ni familia, ni palabra.
+ʾÉlōn es de la tribu de [[Zevulun|Zəvūlun]]. Viene después de [[ʾIvtsan|ʾIvtsān]] y juzga a [[Yisraʾel|YisřāʾÉl]] diez años (*Jueces* 12:11). El libro no cuenta nada de esos años: ni guerra, ni familia, ni palabra.
 
 Lo entierran en [[ʾAyyalon|ʾAyyālōn]], en el país de [[Zevulun|Zəvūlun]] (*Jueces* 12:12). En hebreo, su nombre y el de ese lugar pueden escribirse con las mismas letras. El antepasado [[Zevulun|Zəvūlun]] ya tenía un hijo llamado ʾÉlōn (*Génesis* 46:14): el nombre se quedó en la tribu.
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · אֵלוֹן
 
 Varias personas llevan este nombre; el número 356 es el de todas ellas.
+
+Nature : personne

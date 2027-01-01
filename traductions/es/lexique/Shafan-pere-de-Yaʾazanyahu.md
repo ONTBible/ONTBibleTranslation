@@ -1,4 +1,4 @@
-# Shāfān, padre de Yaʾăzanyāhū
+# Shāfān, padre de YaʾăzanYāhū
 
 ## Pronunciación
 
@@ -13,19 +13,19 @@
 
 ## El nombre de un padre en una visión
 
-Shāfān solo aparece aquí para decir de quién es hijo [[Yaʾazanyahu|Yaʾăzanyāhū]]. Este hijo quema incienso ante imágenes grabadas, en una habitación oscura del templo (*Ezequiel* 8:11).
+Shāfān solo aparece aquí para decir de quién es hijo [[Yaʾazanyahu|YaʾăzanYāhū]]. Este hijo quema incienso ante imágenes grabadas, en una habitación oscura del templo (*Ezequiel* 8:11).
 
-Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] muy conocido había vivido una generación antes: el secretario del **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], el que le había leído el libro de la *tōřāh* encontrado en el templo (*2 Reyes* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] es quizá su hijo. El texto no lo precisa.
+Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] muy conocido había vivido una generación antes: el secretario del **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], el que le había leído el libro de la *tōřāh* encontrado en el templo (*2 Reyes* 22:8-10). [[Yaʾazanyahu|YaʾăzanYāhū]] es quizá su hijo. El texto no lo precisa.
 
 ## Ver también
 
-Su hijo: [[Yaʾazanyahu|Yaʾăzanyāhū]].
+Su hijo: [[Yaʾazanyahu|YaʾăzanYāhū]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, hijo de ʾĂtsalyāhū]]
+- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, hijo de ʾĂtsalYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · שָׁפָן
 
 Varias personas llevan este nombre; el número 8227 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zèřaḥ, hijo de Řəʿūʾél
+# Zèřaḥ, hijo de ŘəʿūʾÉl
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## Dos primos del mismo nombre
 
-[[ʿEsaw|ʿÉsāw]] y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son gemelos. Por los dos lados, un nieto se llama Zèřaḥ. Por el de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el más conocido es [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], el hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Por el de [[ʿEsaw|ʿÉsāw]], es este, el segundo hijo de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Génesis* 36:13).
+[[ʿEsaw|ʿÉsāw]] y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son gemelos. Por los dos lados, un nieto se llama Zèřaḥ. Por el de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el más conocido es [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], el hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Por el de [[ʿEsaw|ʿÉsāw]], es este, el segundo hijo de [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] (*Génesis* 36:13).
 
 Llega a ser *ʾallūf*, jefe de clan, en el país de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:17). *1 Crónicas* 1:37 lo nombra también entre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] y [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 
@@ -23,7 +23,7 @@ Más abajo en el mismo capítulo, un **mèlèkh**, un rey de [[ʾEdom|ʾĔdōm]]
 
 ## Ver también
 
-Su casa: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], su padre.
+Su casa: [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], su padre.
 
 Sus hermanos: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] y [[Mizzah|Mizzāh]].
 
@@ -49,3 +49,5 @@ Otras cinco personas lo llevan.
 — · זֶרַח
 
 Varias personas llevan este nombre; el número 2226 es el de todas ellas.
+
+Nature : personne

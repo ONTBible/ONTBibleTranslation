@@ -13,7 +13,7 @@
 
 ## Eine Zeile im Reisetagebuch
 
-Auf dem Weg durch die Wüste kommt [[Yisraʾel|Yisřāʾél]] von [[Taḥat-etape-du-desert|Taḥath]] und lagert in Tāřaḥ. Dann „*brachen sie von Tāřaḥ auf, und sie lagerten in [[Mitqah|Mithqāh]]*“ (*Numeri* 33:28).
+Auf dem Weg durch die Wüste kommt [[Yisraʾel|YisřāʾÉl]] von [[Taḥat-etape-du-desert|Taḥath]] und lagert in Tāřaḥ. Dann „*brachen sie von Tāřaḥ auf, und sie lagerten in [[Mitqah|Mithqāh]]*“ (*Numeri* 33:28).
 
 Mehr steht da nicht. Das Buch sagt weder, wie viele Tage man dort blieb, noch, warum der Ort den Namen eines Mannes trägt. Nichts verbindet ihn mit dem Vater von [[ʾAvraham|ʾAvřāhām]]. Man hat den Ort nicht wiedergefunden.
 
@@ -31,3 +31,5 @@ Die Station davor: [[Taḥat-etape-du-desert|Taḥath]]. Der Mann mit demselben 
 — · תָּרַח
 
 Die Nummer 8646 gilt auch für [[Teraḥ|Tèřaḥ]], den Vater von [[ʾAvraham|ʾAvřāhām]].
+
+Nature : lieu

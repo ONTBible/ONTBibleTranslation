@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, de pie a la derecha de ʿÈzřāʾ
+# ḤilqiYYāh, de pie a la derecha de ʿÈzřāʾ
 
 ## Pronunciación
 
@@ -11,20 +11,20 @@
 
 ## El **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה) significa «mi parte es **YHWH**». La parte es lo que le toca a cada uno en un reparto. Yāh, al final, es una forma corta de **YHWH**.
+(*ḤilqiYYāh* / חִלְקִיָּה) significa «mi parte es **YHWH**». La parte es lo que le toca a cada uno en un reparto. Yāh, al final, es una forma corta de **YHWH**.
 
 ## «ʾĀmén, ʾāmén»
 
-Ḥilqiyyāh es el quinto de los seis hombres que están de pie a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:4). Antes de leer, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] bendice a **YHWH**. Todo el pueblo levanta las manos y responde dos veces «*ʾāmén*»: es seguro, es verdad. Luego todos se inclinan, con el rostro en tierra (*Nehemías* 8:6).
+ḤilqiYYāh es el quinto de los seis hombres que están de pie a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:4). Antes de leer, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] bendice a **YHWH**. Todo el pueblo levanta las manos y responde dos veces «*ʾāmén*»: es seguro, es verdad. Luego todos se inclinan, con el rostro en tierra (*Nehemías* 8:6).
 
-Otro [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] es jefe de **kohănīm** en tiempos de la primera vuelta. Nada dice de qué familia es este.
+Otro [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] es jefe de **kohănīm** en tiempos de la primera vuelta. Nada dice de qué familia es este.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh, hijo de ʾAmtsī]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh, que volvió con Zəřubbāvèl]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh, hijo de ʾAmtsī]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh, que volvió con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · חִלְקִיָּה
 
 Varias personas llevan este nombre; el número 2518 es el de todas ellas.
+
+Nature : personne

@@ -14,7 +14,7 @@ Vas de Ugarit, en la costa de Siria, hasta Babilonia. Cambian las lenguas, y la 
 
 En Ugarit llegó a ser también ==el nombre de alguien==. Las tablillas muestran a **ʾÉl** como un padre anciano de barba gris. Lo llaman «*padre de los dioses*» y «*creador de las criaturas*». Tiene una compañera, [[ʾAsherah|ʾAthirat]]. Preside el consejo de los dioses, y sin su consentimiento no reina otro.
 
-==La palabra puede, pues, nombrar una clase de ser, o a uno solo.== El español conoce ese doble uso: *un dios*, *Dios*. El hebreo también lo heredó. Dice *ʾÉl* del Dios de [[Yisraʾel|Yisřāʾél]], y lo dice de la estatua que un artesano acaba de fundir (Isaías 44:10).
+==La palabra puede, pues, nombrar una clase de ser, o a uno solo.== El español conoce ese doble uso: *un dios*, *Dios*. El hebreo también lo heredó. Dice *ʾÉl* del Dios de [[Yisraʾel|YisřāʾÉl]], y lo dice de la estatua que un artesano acaba de fundir (Isaías 44:10).
 
 De dónde viene la palabra, nadie lo sabe. Se ha propuesto «ser fuerte», «estar delante», «aquel hacia quien se tiende». Ninguna de estas lecturas se ha impuesto.
 
@@ -30,7 +30,7 @@ Un texto que se hubiera inventado un término propio no habría podido contar es
 
 ## **ʾĔlohīm**, y por qué no es lo mismo
 
-**ʾĔlohīm** tiene forma de plural, y el texto lo concuerda casi siempre en singular cuando habla del Dios de [[Yisraʾel|Yisřāʾél]]. Su singular es *ʾĕlōah*, y no *ʾÉl*. Las dos palabras se parecen; todavía se discute si salen de la misma raíz.
+**ʾĔlohīm** tiene forma de plural, y el texto lo concuerda casi siempre en singular cuando habla del Dios de [[Yisraʾel|YisřāʾÉl]]. Su singular es *ʾĕlōah*, y no *ʾÉl*. Las dos palabras se parecen; todavía se discute si salen de la misma raíz.
 
 No viven en los mismos sitios. *ʾÉl* aparece 245 veces, y le gusta la poesía: 77 veces en los *Salmos*, 56 en *Job*. En los relatos viene casi siempre acompañado de una palabra que lo precisa: **ʾÉl ʿÈlyōn**, **ʾÉl Shadday**, **ʾÉl Řŏʾī**. **ʾĔlohīm** es la palabra de todos los días.
 
@@ -40,9 +40,9 @@ Miguel. Rafael. Ismael. Seguramente conoces a alguno. ==Llevas toda la vida dici
 
 En hebreo, un nombre así es a menudo una frase corta:
 
-- [[Mīkhāʾél]], Miguel: ==¿quién es como **ʾÉl**?== Es una pregunta, y espera que respondas «nadie».
-- [[Řāfāʾél]], Rafael: ==**ʾÉl** cura==.
-- [[Yishmāʿéʾl]], Ismael: ==**ʾÉl** oye==. El relato de [[Hāgāř]] en el desierto lo prueba antes de que nazca el niño.
+- [[MīkhāʾÉl]], Miguel: ==¿quién es como **ʾÉl**?== Es una pregunta, y espera que respondas «nadie».
+- [[ŘāfāʾÉl]], Rafael: ==**ʾÉl** cura==.
+- [[YishmāʿÉʾl]], Ismael: ==**ʾÉl** oye==. El relato de [[Hāgāř]] en el desierto lo prueba antes de que nazca el niño.
 - [[Bařaqel]]: ==relámpago de **ʾÉl**==. Lo lleva un padre de **gibbarayaʾ**.
 - [[Bet-ʾEl|Béth-ʾÉl]]: ==casa de **ʾÉl**==. Es un lugar, no una persona.
 
@@ -50,7 +50,7 @@ Cada vez que alguien llama a alguien en estos relatos, ==dice una frase sobre **
 
 ## Las naderías
 
-Hay una palabra que se le parece, *ʾĕlīlīm*: naderías, cosas de nada. Así llama el texto a dioses que para él no cuentan. *Yəshaʿyāhū* la emplea diez veces. Al oído recuerda a *ʾÉl* y a **ʾĔlohīm**: «*porque todos los* **ʾĕlohīm** *de los pueblos son* ʾĕlīlīm» (Salmos 96:5). «Dioses» y «naderías» no suenan igual, y en español el juego se pierde.
+Hay una palabra que se le parece, *ʾĕlīlīm*: naderías, cosas de nada. Así llama el texto a dioses que para él no cuentan. *YəshaʿYāhū* la emplea diez veces. Al oído recuerda a *ʾÉl* y a **ʾĔlohīm**: «*porque todos los* **ʾĕlohīm** *de los pueblos son* ʾĕlīlīm» (Salmos 96:5). «Dioses» y «naderías» no suenan igual, y en español el juego se pierde.
 
 ## Ver también
 
@@ -58,7 +58,7 @@ Los compuestos, cada uno con su entrada: **ʾÉl ʿÈlyōn**, el de lo alto, que
 
 El plural: **ʾĔlohīm**, y la distancia que los separa.
 
-Los que lo llevan: [[Mīkhāʾél]], [[Řāfāʾél]], [[Yishmāʿéʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]], y todos aquellos cuyo nombre termina en esta sílaba.
+Los que lo llevan: [[MīkhāʾÉl]], [[ŘāfāʾÉl]], [[YishmāʿÉʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]], y todos aquellos cuyo nombre termina en esta sílaba.
 
 Lo que no es: *ʾĕlīlīm*, las naderías.
 
@@ -74,4 +74,4 @@ Lo que no es: *ʾĕlīlīm*, las naderías.
 
 410 · אֵל
 
-Nature : mot
+Nature : nom divin

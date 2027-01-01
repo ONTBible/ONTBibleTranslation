@@ -19,7 +19,7 @@
 
 ## Hijos kohănīm
 
-En tiempos de [[Shaʾul-fils-de-Qish|Shāʾūl]], un hijo de ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], lleva el *ʾéfōd*, la prenda del **kohén**, en el campamento (*1 Samuel* 14:3). Otro pasaje nombra a [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], «*hijo de ʾĂḥitūv*», **kohén** en [[Nov]] (*1 Samuel* 22:9). ¿Es el mismo hombre con dos nombres, o dos hermanos? El texto no decide.
+En tiempos de [[Shaʾul-fils-de-Qish|Shāʾūl]], un hijo de ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh]], lleva el *ʾéfōd*, la prenda del **kohén**, en el campamento (*1 Samuel* 14:3). Otro pasaje nombra a [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], «*hijo de ʾĂḥitūv*», **kohén** en [[Nov]] (*1 Samuel* 22:9). ¿Es el mismo hombre con dos nombres, o dos hermanos? El texto no decide.
 
 ## La casa de ʾĂḥitūv golpeada
 
@@ -33,7 +33,7 @@ Su casa: [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], su padre.
 
 Su hermano: [[ʾI-Khavod|ʾĪ-Khāvōd]].
 
-Sus hijos: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] y [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]].
+Sus hijos: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] y [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh]].
 
 ## El mismo nombre
 
@@ -53,3 +53,5 @@ Otras dos personas lo llevan.
 — · אֲחִטוּב
 
 Varias personas llevan este nombre; el número 285 es el de todas ellas.
+
+Nature : personne

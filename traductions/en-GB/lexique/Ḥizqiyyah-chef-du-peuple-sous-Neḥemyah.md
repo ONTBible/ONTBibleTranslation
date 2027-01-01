@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, leader of the people under Nəḥèmyāh
+# ḤizqiYYāh, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) means “**YHWH** has made strong”. Yāh, at the end, is a short form of **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) means “**YHWH** has made strong”. Yāh, at the end, is a short form of **YHWH**.
 
 ## Next to ʾĀtéř
 
-Ḥizqiyyāh is the thirteenth of the leaders of the people who seal the pledge. He comes after [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemiah* 10:18 (10:17)).
+ḤizqiYYāh is the thirteenth of the leaders of the people who seal the pledge. He comes after [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemiah* 10:18 (10:17)).
 
-In the list of the first return, one family is called exactly “*sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*” (*Ezra* 2:16). So the leader who signs here is perhaps a descendant, who bears the name of the ancestor. A **mèlèkh** of [[Yehudah|Yəhūdāh]] was also called [[Ḥizqiyyahu|Ḥizqiyyāhū]], much earlier.
+In the list of the first return, one family is called exactly “*sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*” (*Ezra* 2:16). So the leader who signs here is perhaps a descendant, who bears the name of the ancestor. A **mèlèkh** of [[Yehudah|Yəhūdāh]] was also called [[Ḥizqiyyahu|ḤizqiYYāhū]], much earlier.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh of the family of ʾĀtéř]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, son of Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, father of ʾĂmařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh of the family of ʾĀtéř]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, son of NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, father of ʾĂmařYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · חִזְקִיָּה
 
 Several people bear this name; the number 2396 belongs to all of them.
+
+Nature : personne

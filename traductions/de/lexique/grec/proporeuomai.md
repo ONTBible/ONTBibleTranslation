@@ -10,7 +10,7 @@
 
 Vor einer Truppe geht jemand an der Spitze. Das ist (*proporeuomai* / προπορεύομαι), von *pro*, „voran“, und *poreuomai*, „gehen“. Bei den Griechen sind „die Vorangehenden“ die Vorhut.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] spricht zu seinem Sohn, der gerade geboren ist: „*denn du* proporeusē *vor dem Herrn, um seine Wege zu bereiten*“ (*Lukas* 1:76). Das Kind ist [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] spricht zu seinem Sohn, der gerade geboren ist: „*denn du* proporeusē *vor dem Herrn, um seine Wege zu bereiten*“ (*Lukas* 1:76). Das Kind ist [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 Die andere Stelle ist eine Bitte an [[ʾAharon|ʾAhăřon]] in der Wüste, während [[Mosheh|Moshèh]] auf sich warten lässt: „*Mach uns* **ʾĕlohīm**, *die uns* proporeusontai“ (*Apostelgeschichte* 7:40). In *Exodus* 32:1 sagt das Hebräische „*die vor uns hergehen*“: *vor uns* heißt (*ləfānénū* / לְפָנֵינוּ), ein Wort, das auf dem Wort für das Gesicht aufbaut. Der Grund folgt: „*dieser* [[Mosheh|Moshèh]] […], *wir wissen nicht, was ihm zugestoßen ist*“.
 

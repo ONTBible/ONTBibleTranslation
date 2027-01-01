@@ -17,7 +17,7 @@
 
 Diese Berge erheben sich östlich des Toten Meeres, gegenüber von [[Yeriḥo|Yəřīḥō]]. Der Berg [[Nevo|Nəvō]] gehört dazu.
 
-[[Yisraʾel|Yisřāʾél]] lagert dort am Ende seines Weges, kurz bevor es in die Ebene des [[Yarden|Yařdén]] hinabsteigt (*Numeri* 33:47-48). **YHWH** sagt zu [[Mosheh|Moshèh]]: „*Steig auf diesen Berg der ʿĂvāřīm und sieh dir das Land an, das ich den Söhnen von [[Yisraʾel|Yisřāʾél]] gegeben habe*“ (*Numeri* 27:12). Er wird es sehen, und dann wird er sterben, wie sein Bruder [[ʾAharon|ʾAhăřon]] (*Numeri* 27:13).
+[[Yisraʾel|YisřāʾÉl]] lagert dort am Ende seines Weges, kurz bevor es in die Ebene des [[Yarden|Yařdén]] hinabsteigt (*Numeri* 33:47-48). **YHWH** sagt zu [[Mosheh|Moshèh]]: „*Steig auf diesen Berg der ʿĂvāřīm und sieh dir das Land an, das ich den Söhnen von [[Yisraʾel|YisřāʾÉl]] gegeben habe*“ (*Numeri* 27:12). Er wird es sehen, und dann wird er sterben, wie sein Bruder [[ʾAharon|ʾAhăřon]] (*Numeri* 27:13).
 
 „*Du wirst das Land vor dir sehen, aber du wirst nicht hineinkommen*“ (*Deuteronomium* 32:52).
 
@@ -36,3 +36,5 @@ Der Gipfel: [[Nevo|Nəvō]]. Der, der hinaufsteigt: [[Mosheh|Moshèh]]. Das Land
 ## Source
 
 5682 · עֲבָרִים
+
+Nature : lieu

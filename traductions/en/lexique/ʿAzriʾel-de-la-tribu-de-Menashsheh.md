@@ -1,4 +1,4 @@
-# ʿAzřīʾél of the tribe of Mənashshèh
+# ʿAzřīʾÉl of the tribe of Mənashshèh
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל). The name means “my help is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
+(*ʿAzřīʾÉl* / עַזְרִיאֵל). The name means “my help is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## Helped in battle
 
-ʿAzřīʾél is one of the seven leaders of the half of [[Menashsheh|Mənashshèh]] that lives east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24).
+ʿAzřīʾÉl is one of the seven leaders of the half of [[Menashsheh|Mənashshèh]] that lives east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24).
 
-A few verses earlier, this half-tribe makes war alongside [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]]. The men cry out to **ʾĔlohīm** in the middle of the battle, and they are “*helped*” (*1 Chronicles* 5:20). It is the same verb as in the name of ʿAzřīʾél. The text does not say whether he was there.
+A few verses earlier, this half-tribe makes war alongside [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]]. The men cry out to **ʾĔlohīm** in the middle of the battle, and they are “*helped*” (*1 Chronicles* 5:20). It is the same verb as in the name of ʿAzřīʾÉl. The text does not say whether he was there.
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél of the tribe of Naftālī]]
-- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél, father of Səřāyāhū]]
+- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl of the tribe of Naftālī]]
+- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl, father of SəřāYāhū]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · עַזְרִיאֵל
 
 Several people bear this name; the number 5837 belongs to all of them.
+
+Nature : personne

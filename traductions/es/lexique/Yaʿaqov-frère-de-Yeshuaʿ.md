@@ -32,7 +32,7 @@ En la asamblea de [[Yerushalayim|Yəřūshālayim]], es él quien habla el últi
 
 Josefo, un historiador judío de fines del siglo, cuenta su muerte. Hacia el año 62, entre la muerte de un gobernador romano y la llegada del siguiente, el **kohén gādōl** [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] hijo de [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] hace comparecer «*al hermano de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], al que llaman Khristos — Yaʿăqov era su nombre*», y lo hace lapidar. Unos habitantes de la ciudad, apegados a la *tōřāh*, se indignan por ello, y el **kohén gādōl** pierde su cargo.
 
-La memoria de las primeras generaciones lo llamó ==el Justo==; en griego, *ho dikaios*. Es la palabra con la que la Septuaginta traduce casi siempre **tsaddīq**, el que está ajustado al orden: así para [[Noaḥ]] (Génesis 6:9). Y Hegesipo lee su muerte en un versículo de [[Yeshaʿyahu|Yəshaʿyāhū]] donde el hebreo trae **tsaddīq** (Isaías 3:10). Ese mismo Hegesipo, en el siglo II, lo muestra tan a menudo de rodillas en el templo, pidiendo perdón por el pueblo, que las rodillas se le habían endurecido «*como las de un camello*». Cuenta también otra muerte: arrojado desde lo alto del templo, y luego rematado a palos.
+La memoria de las primeras generaciones lo llamó ==el Justo==; en griego, *ho dikaios*. Es la palabra con la que la Septuaginta traduce casi siempre **tsaddīq**, el que está ajustado al orden: así para [[Noaḥ]] (Génesis 6:9). Y Hegesipo lee su muerte en un versículo de [[Yeshaʿyahu|YəshaʿYāhū]] donde el hebreo trae **tsaddīq** (Isaías 3:10). Ese mismo Hegesipo, en el siglo II, lo muestra tan a menudo de rodillas en el templo, pidiendo perdón por el pueblo, que las rodillas se le habían endurecido «*como las de un camello*». Cuenta también otra muerte: arrojado desde lo alto del templo, y luego rematado a palos.
 
 Una de las *ʾIggəřōth* lleva el nombre de Yaʿăqov, y la tradición se la atribuye. Se dirige «*a las doce tribus que están en la dispersión*» (Santiago 1:1). Su fecha y su autor se discuten. La ONT la sitúa antes del *Ḥurban*, la ruina del templo.
 
@@ -74,3 +74,5 @@ Otras cuatro personas lo llevan.
 G2385 · Ἰάκωβος
 
 En un versículo hebreo, יַעֲקֹב designa al patriarca. Este hombre solo nos llega por el griego, Ἰάκωβος.
+
+Nature : personne

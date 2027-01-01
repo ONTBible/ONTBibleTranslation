@@ -1,4 +1,4 @@
-# Yizřaḥyāh, son of ʿUzzī
+# YizřaḥYāh, son of ʿUzzī
 
 ## Pronunciation
 
@@ -10,23 +10,23 @@
 
 ## The **Shém**
 
-(*Yizřaḥyāh* / יִזְרַחְיָה). The name means “Yāh will rise” or “Yāh will shine”, with the verb that is used for the sunrise. Yāh is a short form of **YHWH**.
+(*YizřaḥYāh* / יִזְרַחְיָה). The name means “Yāh will rise” or “Yāh will shine”, with the verb that is used for the sunrise. Yāh is a short form of **YHWH**.
 
 ## The only named son of ʿUzzī
 
-The verse begins with “*the sons of [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]*”, in the plural, and gives only one name: Yizřaḥyāh (*1 Chronicles* 7:3). It is through him that the family continues. He has four sons, and the text speaks of five leaders. Yizřaḥyāh is probably the fifth, counted with his children. They are of the tribe of [[Yissakhar|Yissākhāř]].
+The verse begins with “*the sons of [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]*”, in the plural, and gives only one name: YizřaḥYāh (*1 Chronicles* 7:3). It is through him that the family continues. He has four sons, and the text speaks of five leaders. YizřaḥYāh is probably the fifth, counted with his children. They are of the tribe of [[Yissakhar|Yissākhāř]].
 
 ## See also
 
 House: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], the father.
 
-Children: [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]], [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]] and [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]].
+Children: [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]], [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]] and [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yizraḥyah-chef-des-chanteurs|Yizřaḥyāh, leader of the singers]]
+- [[Yizraḥyah-chef-des-chanteurs|YizřaḥYāh, leader of the singers]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · יִזְרַחְיָה
 
 Several people bear this name; the number 3156 belongs to all of them.
+
+Nature : personne

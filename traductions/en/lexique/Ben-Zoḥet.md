@@ -31,3 +31,5 @@ Brother: [[Zoḥet|Zōḥéth]].
 ## Source
 
 1132 · בֶּן־זוֹחֵת
+
+Nature : personne

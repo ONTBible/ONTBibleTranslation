@@ -34,3 +34,5 @@ Shaḥăřayim（沙海˘喇易姆）属于 [[Binyamin|Binyāmin]]（比恩雅¯
 ## Source
 
 7842 · שַׁחֲרַיִם
+
+Nature : personne

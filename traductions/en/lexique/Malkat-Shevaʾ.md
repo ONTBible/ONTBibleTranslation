@@ -30,7 +30,7 @@ Then she speaks. So it was true, she says, what I had heard in my country. “*I
 
 ## What she says of YHWH
 
-This foreign queen also speaks of **YHWH**. She blesses him for having put [[Shelomoh|Shəlomoh]] on the throne of [[Yisraʾel|Yisřāʾél]]. She even says why he put him there: “*to do **mishpāt** and **tsədāqāh***”, to judge rightly and act with justice (*1 Kings* 10:9).
+This foreign queen also speaks of **YHWH**. She blesses him for having put [[Shelomoh|Shəlomoh]] on the throne of [[Yisraʾel|YisřāʾÉl]]. She even says why he put him there: “*to do **mishpāt** and **tsədāqāh***”, to judge rightly and act with justice (*1 Kings* 10:9).
 
 The text does not say whether she began to serve **YHWH**. She calls him “*your **ʾĔlohīm***”, speaking to [[Shelomoh|Shəlomoh]].
 
@@ -56,3 +56,5 @@ Many centuries later, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] holds her up as an exam
 — · מַלְכַּת־שְׁבָא
 
 The number 4436 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

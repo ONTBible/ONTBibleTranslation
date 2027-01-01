@@ -1,4 +1,4 @@
-# Řəfāyāh, hijo de Ḥūř
+# ŘəfāYāh, hijo de Ḥūř
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Řəfāyāh* / רְפָיָה) significa «Yāh ha curado», del verbo *řāfāʾ*, curar. Yāh es una forma corta de **YHWH**.
+(*ŘəfāYāh* / רְפָיָה) significa «Yāh ha curado», del verbo *řāfāʾ*, curar. Yāh es una forma corta de **YHWH**.
 
 ## Un sař en la obra
 
-Řəfāyāh es el **sař**, el jefe, de la mitad del distrito de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:9). La otra mitad tiene por jefe a [[Shallum-fils-de-Halloḥesh|Shallūm]], hijo de [[Halloḥesh|Hallōḥésh]]. Los dos están en la muralla, a tres versículos el uno del otro, y los dos reparan su parte (*Nehemías* 3:12). Řəfāyāh viene después del orfebre y del perfumista. Su nombre ya no vuelve después en el libro.
+ŘəfāYāh es el **sař**, el jefe, de la mitad del distrito de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:9). La otra mitad tiene por jefe a [[Shallum-fils-de-Halloḥesh|Shallūm]], hijo de [[Halloḥesh|Hallōḥésh]]. Los dos están en la muralla, a tres versículos el uno del otro, y los dos reparan su parte (*Nehemías* 3:12). ŘəfāYāh viene después del orfebre y del perfumista. Su nombre ya no vuelve después en el libro.
 
 ## Ver también
 
@@ -24,9 +24,9 @@ Su casa: [[Ḥur-pere-de-Refayah|Ḥūř]], su padre.
 
 Otras tres personas lo llevan.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendiente de Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, hijo de Tōlāʿ]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, hijo de Yishʿī]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendiente de Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, hijo de Tōlāʿ]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, hijo de Yishʿī]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · רְפָיָה
 
 Varias personas llevan este nombre; el número 7509 es el de todas ellas.
+
+Nature : personne

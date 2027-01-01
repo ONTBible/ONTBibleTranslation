@@ -1,4 +1,4 @@
-# Zəvadyāhū, Sohn von Yishmāʿéʾl
+# ZəvadYāhū, Sohn von YishmāʿÉʾl
 
 ## Aussprache
 
@@ -11,24 +11,24 @@
 
 ## Der **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) bedeutet „**YHWH** hat gegeben“.
+(*ZəvadYāhū* / זְבַדְיָהוּ) bedeutet „**YHWH** hat gegeben“.
 
 ## Für die Angelegenheiten des mèlèkh
 
-Zəvadyāhū ist das Oberhaupt des Hauses von [[Yehudah|Yəhūdāh]]. Als [[Yehoshafat|Yəhōshāfāt]] in [[Yerushalayim|Yəřūshālayim]] ein Gericht einrichtet, teilt er die Arbeit zwischen zwei Männern auf. Was **YHWH** betrifft, fällt [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]] zu, dem obersten **kohén**. Zəvadyāhū bekommt „*jeden **dāvāř** des **mèlèkh***“ (*2. Chronik* 19:11), das heißt die Angelegenheiten des Königreichs.
+ZəvadYāhū ist das Oberhaupt des Hauses von [[Yehudah|Yəhūdāh]]. Als [[Yehoshafat|Yəhōshāfāt]] in [[Yerushalayim|Yəřūshālayim]] ein Gericht einrichtet, teilt er die Arbeit zwischen zwei Männern auf. Was **YHWH** betrifft, fällt [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]] zu, dem obersten **kohén**. ZəvadYāhū bekommt „*jeden **dāvāř** des **mèlèkh***“ (*2. Chronik* 19:11), das heißt die Angelegenheiten des Königreichs.
 
 [[Lewi|Ləwiyyim]] helfen ihnen als Amtsleute. Der **mèlèkh** hat alle seine Richter gewarnt: **YHWH** duldet weder Unrecht noch Bevorzugung noch ein Geschenk, mit dem man eine Entscheidung kauft (*2. Chronik* 19:7).
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]], der Vater.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī, von Yəhōshāfāt gesandt]]
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, Sohn von Məshèlèmyāhū]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī, von Yəhōshāfāt gesandt]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, Sohn von MəshèlèmYāhū]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · זְבַדְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

@@ -31,3 +31,5 @@ Sus hermanos: [[Tsofaḥ|Tsōfaḥ]], [[Yimnaʿ|Yimnāʿ]] y [[Shelesh|Shélèsh
 ## Source
 
 6000 · עָמָל
+
+Nature : personne

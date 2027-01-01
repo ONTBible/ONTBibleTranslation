@@ -11,7 +11,7 @@
 
 Uno se topa con alguien a la vuelta de un camino: eso es (*entunkhanō* / ἐντυγχάνω), encontrarse. Después el verbo tomó un sentido más preciso, ==conseguir una entrevista para presentar un asunto==. Es lo que cuenta [[Festos|Fēstos]], el gobernador, señalando a [[Shaʾul-de-Tarsos|Shāʾūl]]: toda la multitud de los [[Ioudaioi|Yəhūdīm]] «*me* enetukhon *en* [[Yerushalayim|Yəřūshālayim]] *y aquí, gritando que no debe vivir más*» (*Hechos de los Apóstoles* 25:24).
 
-En otros lugares se traduce «interceder», que hace pensar en un favor. Pero también se puede abogar en contra. [[ʾEliyyahu|ʾÉliyyāhū]], escribe [[Shaʾul-de-Tarsos|Shāʾūl]], «entunkhanei *ante* **ʾĔlohīm** *contra* [[Yisraʾel|Yisřāʾél]]» (*Romanos* 11:2). La palabrita que viene después es la que da la dirección.
+En otros lugares se traduce «interceder», que hace pensar en un favor. Pero también se puede abogar en contra. [[ʾEliyyahu|ʾÉliYYāhū]], escribe [[Shaʾul-de-Tarsos|Shāʾūl]], «entunkhanei *ante* **ʾĔlohīm** *contra* [[Yisraʾel|YisřāʾÉl]]» (*Romanos* 11:2). La palabrita que viene después es la que da la dirección.
 
 Los otros tres usos dicen «por». La **Řūaḥ** aboga «*por unos* **qədōshīm**» (*Romanos* 8:27). El Ungido, a la derecha de **ʾĔlohīm**, «entunkhanei *por nosotros*» (*Romanos* 8:34). Y la carta a los Hebreos dice que siempre está vivo «*para* entunkhanein *en favor de ellos*» (*Hebreos* 7:25).
 

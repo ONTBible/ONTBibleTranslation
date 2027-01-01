@@ -20,7 +20,7 @@ Tōlāʿ（托¯拉¯鄂）是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易
 
 ==到 [[Dawid|Dāwid]]（达¯威德）的时代，出自 Tōlāʿ（托¯拉¯鄂）的男人有二万二千六百人。==他和 [[Dawid|Dāwid]]（达¯威德）相隔几百年：这里说的“儿子”，是所有自认出自他的人。
 
-另一个 [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]（托¯拉¯鄂）也属于这个支派，他带领 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）二十三年（*士师记* 10:1-2）。
+另一个 [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]（托¯拉¯鄂）也属于这个支派，他带领 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）二十三年（*士师记* 10:1-2）。
 
 ## 另见
 
@@ -28,7 +28,7 @@ Tōlāʿ（托¯拉¯鄂）是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易
 
 兄弟：[[Puwwah|Puwwāh]]（浦邬娃¯°）、[[Yashuv-fils-de-Yissakhar|Yāshūv]]（雅¯舒¯弗）和 [[Shimron|Shimřōn]]（席姆啰¯恩）。
 
-儿女：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（叻法¯雅¯°）、[[Yeriʾel|Yəřīʾél]]（耶哩¯埃勒）、[[Yaḥmay]]（雅合玛伊）、[[Yivsam|Yivsām]]（易弗萨¯姆）和 [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（舍穆¯埃勒）。
+儿女：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|ŘəfāYāh]]（叻法¯雅¯°）、[[Yeriʾel|YəřīʾÉl]]（耶哩¯埃勒）、[[Yaḥmay]]（雅合玛伊）、[[Yivsam|Yivsām]]（易弗萨¯姆）和 [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]]（舍穆¯埃勒）。
 
 ## 同名的人
 
@@ -48,3 +48,5 @@ Tōlāʿ（托¯拉¯鄂）是 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易
 — · תּוֹלָע
 
 叫这个名字的不止一个人；编号 8439 是他们共用的。
+
+Nature : personne

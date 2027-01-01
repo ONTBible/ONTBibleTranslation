@@ -70,3 +70,5 @@ Lo que toca su historia: la **kāvōd** y el *tsèlèm*.
 
 2332 · חַוָּה
 G2096 · Εὕα
+
+Nature : personne

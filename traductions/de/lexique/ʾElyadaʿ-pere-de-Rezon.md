@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · אֶלְיָדָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 450 gehört ihnen allen.
+
+Nature : personne

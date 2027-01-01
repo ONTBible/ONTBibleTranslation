@@ -23,3 +23,5 @@ El jefe de la sinagoga está enfadado. El Shabbāth es el día en que se deja el
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

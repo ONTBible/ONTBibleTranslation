@@ -66,3 +66,5 @@ Zwei weitere Personen tragen ihn.
 G2264 · Ἡρῴδης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρώδης.
+
+Nature : personne

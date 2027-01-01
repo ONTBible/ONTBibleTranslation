@@ -15,7 +15,7 @@ This is Yéshūaʿ of [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, the Anointed
 
 (*Yéshūaʿ* / יֵשׁוּעַ) is ==the same **shém**== as that of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the successor of [[Moshèh]], in the form given to it by the Hebrew of the Second Temple. The Hebrew text shows this itself, and in two ways.
 
-The **kohén gādōl** who comes home from exile with [[Zerubbavel|Zəřubbāvèl]] is called *Yəhōshuaʿ* by the **nəvīʾīm** [[Ḥaggai|Ḥaggay]] and [[Zekharyah-le-naviʾ|Zəkhařyāh]], and *Yéshūaʿ* in the story of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: he is [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ son of Yəhōtsādāq]]. ==One man, two ages of the language.==
+The **kohén gādōl** who comes home from exile with [[Zerubbavel|Zəřubbāvèl]] is called *Yəhōshuaʿ* by the **nəvīʾīm** [[Ḥaggai|Ḥaggay]] and [[Zekharyah-le-naviʾ|ZəkhařYāh]], and *Yéshūaʿ* in the story of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]: he is [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ son of Yəhōtsādāq]]. ==One man, two ages of the language.==
 
 And *Nehemiah* 8:17, to say how long it had been since the feast of huts was celebrated this way, goes back “*to the days of Yéshūaʿ bin [[Nun|Nūn]]*”: the son of [[Nūn]] himself, called by the short form.
 
@@ -33,7 +33,7 @@ Hence the way of pointing him out. People do not say only “Yéshūaʿ”: they
 
 ## A name given, and its reason
 
-The *Bəsōřōth* do not leave this name to the family's choice. In *Luke*, it is announced before the child is conceived (*Luke* 1:31), and given on the eighth day, at the **mīlāh**, just as [[Gavřīʾél]] had given it (*Luke* 2:21). In *Matthew*, the reason is stated (*Matthew* 1:21). “*You will call his* **shém** *Yéshūaʿ, for he is the one who will deliver his people from their failings*”. In Hebrew, the verb would be *yāshaʿ*, the one the name is made from. And the Greek word for these failings, *hamartia*, is the one that usually renders **ḥattāʾth** in the Septuagint.
+The *Bəsōřōth* do not leave this name to the family's choice. In *Luke*, it is announced before the child is conceived (*Luke* 1:31), and given on the eighth day, at the **mīlāh**, just as [[GavřīʾÉl]] had given it (*Luke* 2:21). In *Matthew*, the reason is stated (*Matthew* 1:21). “*You will call his* **shém** *Yéshūaʿ, for he is the one who will deliver his people from their failings*”. In Hebrew, the verb would be *yāshaʿ*, the one the name is made from. And the Greek word for these failings, *hamartia*, is the one that usually renders **ḥattāʾth** in the Septuagint.
 
 Greek keeps the meaning and loses the sound: *Iēsous* and *sōsei*, “he will deliver”, do not resemble each other. In Hebrew, *Yéshūaʿ* and *yōshīaʿ* ==answer each other==. The sentence explains the name only to someone who knows Hebrew.
 
@@ -76,3 +76,5 @@ Yéshūaʿ of Nātsəřath
 G2424 · Ἰησοῦς
 
 This man does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰησοῦς. The name itself is indeed in the Hebrew text, under the number 3442: twenty-nine times, ten of them for the **kohén gādōl** of the return, to whom this number goes. The long form, יְהוֹשֻׁעַ, has the number 3091; it goes to the son of Nūn.
+
+Nature : personne

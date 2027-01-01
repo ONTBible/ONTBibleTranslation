@@ -13,7 +13,7 @@
 
 ## Las ciudades del gran valle
 
-Baʿănāʾ es el quinto de los doce administradores de [[Shelomoh|Shəlomoh]]. Su territorio está descrito con cuidado: [[Taʿnakh]], [[Megiddo|Məgiddō]], todo [[Bet-Sheʾan|Béth Shəʾān]] por debajo de [[Yizreʿeʾl|Yizřəʿèʾl]], y todavía hasta [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Reyes* 4:12).
+Baʿănāʾ es el quinto de los doce administradores de [[Shelomoh|Shəlomoh]]. Su territorio está descrito con cuidado: [[Taʿnakh]], [[Megiddo|Məgiddō]], todo [[Bet-Sheʾan|Béth Shəʾān]] por debajo de [[Yizreʿeʾl|YizřəʿÈʾl]], y todavía hasta [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Reyes* 4:12).
 
 Su padre se llama [[ʾAḥilud|ʾĂḥīlūd]]. Unas líneas más arriba, otro hijo de [[ʾAḥilud|ʾĂḥīlūd]] tiene un cargo en la corte: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], el que lleva los anales (*1 Reyes* 4:3). Los dos hombres son, pues, probablemente hermanos.
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · בַּעֲנָא
 
 Varias personas llevan este nombre; el número 1195 es el de todas ellas.
+
+Nature : personne

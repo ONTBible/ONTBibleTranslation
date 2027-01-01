@@ -1,4 +1,4 @@
-# Bətsalʾél, son of ʾŪřī
+# BətsalʾÉl, son of ʾŪřī
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-Three pieces, and a sentence: *b-* (בְּ), ==in==; *tsél* (צֵל), ==shadow==; and **ʾÉl**. *Bətsalʾél*: ==in the shadow of **ʾÉl**==.
+Three pieces, and a sentence: *b-* (בְּ), ==in==; *tsél* (צֵל), ==shadow==; and **ʾÉl**. *BətsalʾÉl*: ==in the shadow of **ʾÉl**==.
 
 You have to stand in the desert to hear it. In the middle of the day, shade is not a lack of light: it is ==the place where you can live==. To stand in someone's shadow is to be in that person's care. “*He who dwells in the* **séthèř** *of ʿÈlyōn spends the night in the shadow of Shadday*” (*Psalms* 91:1); “**YHWH** *is your shadow, at your right hand*” (*Psalms* 121:5).
 
 ## Called by name
 
-**YHWH** says to [[Mosheh|Moshèh]]: “*see: I have called by his* **shém** *Bətsalʾél, son of [[ʾUri-fils-de-Ḥur|ʾŪřī]], son of [[Ḥur-de-Yehudah|Ḥūř]], of the tribe of [[Yehudah|Yəhūdāh]]*” (*Exodus* 31:2). He is not a **nāvīʾ**, nor a **kohén**, nor a leader. He is ==a craftsman==. And the formula is the one that *Isaiah* will use for [[Yisřāʾél]] (43:1) and for [[Kōřèsh]] (45:3-4): to call by the **shém** (*qāřāʾ və-shém*).
+**YHWH** says to [[Mosheh|Moshèh]]: “*see: I have called by his* **shém** *BətsalʾÉl, son of [[ʾUri-fils-de-Ḥur|ʾŪřī]], son of [[Ḥur-de-Yehudah|Ḥūř]], of the tribe of [[Yehudah|Yəhūdāh]]*” (*Exodus* 31:2). He is not a **nāvīʾ**, nor a **kohén**, nor a leader. He is ==a craftsman==. And the formula is the one that *Isaiah* will use for [[YisřāʾÉl]] (43:1) and for [[Kōřèsh]] (45:3-4): to call by the **shém** (*qāřāʾ və-shém*).
 
 “*I have filled him with the* **řūaḥ** of **ʾĔlohīm**, *with* **ḥokhmāh**, *with discernment, with* **daʿath** *and with every work*” (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Exodus* 31:3.
 
@@ -32,9 +32,9 @@ With his own hands he makes the ark of the **bəřīth**, of acacia wood, two an
 
 ## What remains of him
 
-Several centuries later, the bronze altar ==that Bətsalʾél had made== is still there, before the *Mishkān*, at [[Givʿōn]]. [[Shelomoh|Shəlomoh]] and all the **qāhāl** come to find it there (*2 Chronicles* 1:5). The text ==names the altar by the one who made it==: not the altar of [[Mosheh|Moshèh]], nor the altar of the desert, but the altar that Bətsalʾél made.
+Several centuries later, the bronze altar ==that BətsalʾÉl had made== is still there, before the *Mishkān*, at [[Givʿōn]]. [[Shelomoh|Shəlomoh]] and all the **qāhāl** come to find it there (*2 Chronicles* 1:5). The text ==names the altar by the one who made it==: not the altar of [[Mosheh|Moshèh]], nor the altar of the desert, but the altar that BətsalʾÉl made.
 
-Another [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] appears at the return from exile, in a list (*Ezra* 10:30).
+Another [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] appears at the return from exile, in a list (*Ezra* 10:30).
 
 ## See also
 
@@ -48,7 +48,7 @@ For what he is filled with: **ḥokhmāh**, **bīnāh** and **daʿath**. For wha
 
 One other person bears it.
 
-- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél of the family of Paḥath Mōʾāv]]
+- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl of the family of Paḥath Mōʾāv]]
 
 ## How we know this
 
@@ -60,3 +60,5 @@ One other person bears it.
 — · בְּצַלְאֵל
 
 Several people bear this name; the number 1212 belongs to all of them.
+
+Nature : personne

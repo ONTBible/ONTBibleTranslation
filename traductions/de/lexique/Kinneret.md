@@ -16,7 +16,7 @@
 
 Kinnèřèth ist zuerst eine befestigte Stadt des Stammes [[Naftali|Naftālī]] (*Josua* 19:35). Der See zu ihren Füßen hat ihren Namen angenommen: *yām Kinnèřèth*, „das Meer von Kinnèřèth“. ==Das Hebräische sagt „Meer“ auch zu Süßwasser.== Sein Ufer bildet die Grenze des Landes im Osten (*Numeri* 34:11).
 
-Der Name gilt auch für die ganze Gegend. Als [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] den Norden von [[Yisraʾel|Yisřāʾél]] angreift, schlägt er [[Dan|Dān]] und „*ganz Kinřōth*“ (*1. Könige* 15:20).
+Der Name gilt auch für die ganze Gegend. Als [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] den Norden von [[Yisraʾel|YisřāʾÉl]] angreift, schlägt er [[Dan|Dān]] und „*ganz Kinřōth*“ (*1. Könige* 15:20).
 
 ## Derselbe See, später
 
@@ -49,3 +49,5 @@ Man findet darin das *nn*, das *r* und das *t* von (*Kinnèřèth* / כִּנֶ�
 
 3672 · כִּנֶּרֶת
 G1082 · Γεννησαρέτ
+
+Nature : lieu

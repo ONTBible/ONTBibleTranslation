@@ -24,3 +24,5 @@ Yaʿlāh（雅鄂拉¯°）的子孙，祖上是王 [[Shelomoh|Shəlomoh]]（舍
 ## Source
 
 3279 · יַעְלָה
+
+Nature : personne

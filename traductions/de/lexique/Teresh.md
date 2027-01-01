@@ -26,3 +26,5 @@ Ein Mann, der am Tor sitzt, durchschaut sie: [[Mordekhai|Mořdŏkhay]]. Tèřès
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

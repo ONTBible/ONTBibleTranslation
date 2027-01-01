@@ -78,3 +78,5 @@
 
 7014 b · קַיִן
 G2535 · Κάϊν
+
+Nature : personne · peuple

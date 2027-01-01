@@ -27,3 +27,5 @@
 ## Source
 
 5902 · עִירָם
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Řəʿélāyāh
+# ŘəʿélāYāh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Řəʿélāyāh* / רְעֵלָיָה) significa quizá «Yāh ha hecho temblar». Yāh es una forma corta de **YHWH**.
+(*ŘəʿélāYāh* / רְעֵלָיָה) significa quizá «Yāh ha hecho temblar». Yāh es una forma corta de **YHWH**.
 
 ## Una letra de diferencia
 
-En *Esdras*, el quinto hombre del grupo que trae al pueblo de vuelta de [[Bavel|Bāvèl]] se llama Řəʿélāyāh (*Esdras* 2:2). *Nehemías* copia la misma lista, y en el mismo lugar se lee Řaʿamyāh (*Nehemías* 7:7). Una sola letra ha cambiado, una ל convertida en מ. Probablemente es el mismo hombre, y una de las dos copias se equivocó. El texto no permite saber cuál.
+En *Esdras*, el quinto hombre del grupo que trae al pueblo de vuelta de [[Bavel|Bāvèl]] se llama ŘəʿélāYāh (*Esdras* 2:2). *Nehemías* copia la misma lista, y en el mismo lugar se lee ŘaʿamYāh (*Nehemías* 7:7). Una sola letra ha cambiado, una ל convertida en מ. Probablemente es el mismo hombre, y una de las dos copias se equivocó. El texto no permite saber cuál.
 
 ## Cómo lo sabemos
 
@@ -26,3 +26,5 @@ En *Esdras*, el quinto hombre del grupo que trae al pueblo de vuelta de [[Bavel|
 ## Source
 
 7480 · רְעֵלָיָה
+
+Nature : personne

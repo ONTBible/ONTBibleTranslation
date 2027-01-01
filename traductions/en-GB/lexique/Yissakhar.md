@@ -24,9 +24,9 @@ It is first of all the name of a son of [[Léʾāh]], born of a bargain between 
 
 ==Those who come.== In the song of [[Devorah|Dəvōřāh]], “*the leaders of Yissākhāř were with [[Devorah|Dəvōřāh]]*” (*Judges* 5:15) — while [[Reʾuven|Řəʾūvén]], in the same verse, deliberates and stays between the pens.
 
-==The names of the first sons.== After [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], there rises to deliver [[Yisřāʾél]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] son of [[Puʾah-fils-de-Dodo|Pūʾāh]], ==a man of Yissākhāř==, who will be **shofét** for twenty-three years (*Judges* 10:1-2). Tōlāʿ and [[Puwwah|Puwwāh]] — written here [[Puʾah-fils-de-Dodo|Pūʾāh]] — are the names that *Genesis* 46:13 gives to the sons of Yissākhāř: centuries later, the tribe still names its children after its first fathers.
+==The names of the first sons.== After [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], there rises to deliver [[YisřāʾÉl]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] son of [[Puʾah-fils-de-Dodo|Pūʾāh]], ==a man of Yissākhāř==, who will be **shofét** for twenty-three years (*Judges* 10:1-2). Tōlāʿ and [[Puwwah|Puwwāh]] — written here [[Puʾah-fils-de-Dodo|Pūʾāh]] — are the names that *Genesis* 46:13 gives to the sons of Yissākhāř: centuries later, the tribe still names its children after its first fathers.
 
-==Those who know the times.== When the tribes come to make [[Dāwid]] king, *1 Chronicles* names “*the sons of Yissākhāř, who knew how to discern the times, to know what [[Yisřāʾél]] had to do*” (*yodəʿé vīnāh la-ʿittīm*, *1 Chronicles* 12:33 (12:32)). The word is **bīnāh**: ==to separate between==, here between the hours.
+==Those who know the times.== When the tribes come to make [[Dāwid]] king, *1 Chronicles* names “*the sons of Yissākhāř, who knew how to discern the times, to know what [[YisřāʾÉl]] had to do*” (*yodəʿé vīnāh la-ʿittīm*, *1 Chronicles* 12:33 (12:32)). The word is **bīnāh**: ==to separate between==, here between the hours.
 
 And it gives a king to the north: [[Baʿshaʾ|Baʿshāʾ]], ==of the house of Yissākhāř==, who conspires and takes the throne (*1 Kings* 15:27).
 
@@ -59,3 +59,5 @@ The word of its most quoted verse: **bīnāh**.
 G2466 · Ἰσσαχάρ
 
 This number also stands for the man, seven times, and for a gatekeeper of the house of ʿOved-ʾEdom (*1 Chronicles* 26:5); the Hebrew text names the tribe under it far more often, thirty-five times.
+
+Nature : personne · peuple

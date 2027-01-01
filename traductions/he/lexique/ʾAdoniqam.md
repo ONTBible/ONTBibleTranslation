@@ -28,3 +28,5 @@
 ## Source
 
 140 · אֲדֹנִיקָם
+
+Nature : personne

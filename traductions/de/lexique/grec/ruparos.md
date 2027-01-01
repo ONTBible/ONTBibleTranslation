@@ -14,7 +14,7 @@ Eine Wolle, die noch fettig ist, ein Weizen, von dem man die Spreu nicht getrenn
 
 Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] stellt sich zwei Männer vor, die in die Versammlung kommen. Der eine hat goldene Ringe und ein glänzendes Gewand. Der andere ist „*ein Armer, dessen Kleid* ruparos *ist*“ (*Jakobus* 2:2). Dem ersten bietet man einen guten Platz an. Zum anderen sagt man: „*Du, bleib stehen* […]“ (2:3). ==Der Schmutz ist am Kleid, und beurteilt wird der Mensch.==
 
-Die Septuaginta hat dieses Wort für die schmutzigen Kleider von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] verwendet, dem **kohén gādōl**, die man ihm in einer Vision von [[Zekharyah-le-naviʾ|Zəkhařyāh]] ausziehen lässt (*Sacharja* 3:4).
+Die Septuaginta hat dieses Wort für die schmutzigen Kleider von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] verwendet, dem **kohén gādōl**, die man ihm in einer Vision von [[Zekharyah-le-naviʾ|ZəkhařYāh]] ausziehen lässt (*Sacharja* 3:4).
 
 In der Offenbarung ist das Kleid verschwunden: „*Wer* ruparos *ist, soll sich weiter schmutzig machen*“ (*Offenbarung* 22:11). Das Wort beschreibt ein Leben.
 

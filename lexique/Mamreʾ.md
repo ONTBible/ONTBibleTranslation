@@ -48,3 +48,5 @@ Vers 325, l'empereur Constantin apprend que des gens de plusieurs cultes y sacri
 ## Source
 
 4471 · מַמְרֵא
+
+Nature : personne · lieu

@@ -22,19 +22,19 @@ Hay quien lleva en la piel un nombre o una fecha, para no olvidar a alguien. Se 
 
 ## Un oído tapado, un corazón cerrado
 
-La Biblia hebrea no se detiene en la carne. Lo que se quita se llama la **ʿořlāh**, lo que todavía está cubierto, y la palabra vale también para un corazón, unos labios o un fruto. Un oído *ʿăřélāh*, dice [[Yirmeyahu|Yiřməyāhū]], no puede escuchar (*Jeremías* 6:10). Nosotros decimos *hacer oídos sordos*, o *tener el corazón cerrado*. Rashi, en el siglo XI, saca de ahí el sentido de la palabra en todas partes: ==lo que está tapado==. La ==mīlāh== abre tanto como corta.
+La Biblia hebrea no se detiene en la carne. Lo que se quita se llama la **ʿořlāh**, lo que todavía está cubierto, y la palabra vale también para un corazón, unos labios o un fruto. Un oído *ʿăřélāh*, dice [[Yirmeyahu|YiřməYāhū]], no puede escuchar (*Jeremías* 6:10). Nosotros decimos *hacer oídos sordos*, o *tener el corazón cerrado*. Rashi, en el siglo XI, saca de ahí el sentido de la palabra en todas partes: ==lo que está tapado==. La ==mīlāh== abre tanto como corta.
 
-El texto mismo lleva a ello. [[Mosheh|Moshèh]] le pide al pueblo que circuncide la **ʿořlāh** de su **lév** (*Deuteronomio* 10:16). Siglos más tarde, *Yiřməyāhū* se lo pide otra vez a los hombres de [[Yehudah|Yəhūdāh]], que ya llevan la señal en la carne (*Jeremías* 4:4). Y la *Tōřāh* dice que **YHWH** lo hará con su propia mano (*Deuteronomio* 30:6).
+El texto mismo lleva a ello. [[Mosheh|Moshèh]] le pide al pueblo que circuncide la **ʿořlāh** de su **lév** (*Deuteronomio* 10:16). Siglos más tarde, *YiřməYāhū* se lo pide otra vez a los hombres de [[Yehudah|Yəhūdāh]], que ya llevan la señal en la carne (*Jeremías* 4:4). Y la *Tōřāh* dice que **YHWH** lo hará con su propia mano (*Deuteronomio* 30:6).
 
-## Yisřāʾél no era el único
+## YisřāʾÉl no era el único
 
-El gesto existía entre los vecinos. *Yiřməyāhū* da la lista: [[Mitsrayim|Mitsřayim]], [[ʾEdom|ʾĔdōm]], los hijos de [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]], y los del desierto (*Jeremías* 9:24-25 (9:25-26)). El griego Heródoto lo cuenta también de los [[Mitsrayim|Mitsřīm]], en el siglo V antes de nuestra era, y añade que los fenicios y los sirios de Palestina reconocen haberlo aprendido de ellos.
+El gesto existía entre los vecinos. *YiřməYāhū* da la lista: [[Mitsrayim|Mitsřayim]], [[ʾEdom|ʾĔdōm]], los hijos de [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]], y los del desierto (*Jeremías* 9:24-25 (9:25-26)). El griego Heródoto lo cuenta también de los [[Mitsrayim|Mitsřīm]], en el siglo V antes de nuestra era, y añade que los fenicios y los sirios de Palestina reconocen haberlo aprendido de ellos.
 
 ==Lo nuevo en *Génesis* 17 no es el gesto. Es lo que significa==: «*será la señal de la **bəřīth** entre ustedes y yo*» (17:11). Y la edad también sorprende: ocho días (17:12). El niño recibe la señal antes de haber podido prometer nada.
 
 Se hacía con una hoja de piedra. [[Tsipporah|Tsippořāh]] toma un pedernal para su hijo (*Éxodo* 4:25), y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] recibe la orden de tallar cuchillos de pedernal (*Josué* 5:2).
 
-Queda un detalle que casi nadie nota. [[ʾAvraham|ʾAvřāhām]] lo hace en sí mismo, en [[Yishmaʿeʾl|Yishmāʿéʾl]] y en todos los hombres de su casa ese mismo día (*Génesis* 17:23). No hay **kohén**, ni santuario, ni ley dada. La **Bəřīth** llega antes que la institución que se ocupará de ella.
+Queda un detalle que casi nadie nota. [[ʾAvraham|ʾAvřāhām]] lo hace en sí mismo, en [[Yishmaʿeʾl|YishmāʿÉʾl]] y en todos los hombres de su casa ese mismo día (*Génesis* 17:23). No hay **kohén**, ni santuario, ni ley dada. La **Bəřīth** llega antes que la institución que se ocupará de ella.
 
 ## Cómo lo sabemos
 

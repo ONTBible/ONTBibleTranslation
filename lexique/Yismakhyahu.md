@@ -1,4 +1,4 @@
-# Yismakhyāhū
+# YismakhYāhū
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yismakhyāhū* / יִסְמַכְיָהוּ) veut dire « **YHWH** soutient ». On y entend *sāmakh*, appuyer sa main, soutenir.
+(*YismakhYāhū* / יִסְמַכְיָהוּ) veut dire « **YHWH** soutient ». On y entend *sāmakh*, appuyer sa main, soutenir.
 
 ## Un nom unique
 
-Dans la liste des dix surveillants du Temple, presque tous les noms sont courants. Yismakhyāhū est le seul de la Bible à porter le sien. Il est le huitième, entre [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél]] et [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] (*2 Chroniques* 31:13). Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], ces hommes veillent sur les vivres que le peuple a donnés pour ceux qui servent au Temple.
+Dans la liste des dix surveillants du Temple, presque tous les noms sont courants. YismakhYāhū est le seul de la Bible à porter le sien. Il est le huitième, entre [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl]] et [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] (*2 Chroniques* 31:13). Sous [[Ḥizqiyyahu|ḤizqiYYāhū]], ces hommes veillent sur les vivres que le peuple a donnés pour ceux qui servent au Temple.
 
 ## D'où nous le savons
 
@@ -24,3 +24,5 @@ Dans la liste des dix surveillants du Temple, presque tous les noms sont courant
 ## Source
 
 3253 · יִסְמַכְיָהוּ
+
+Nature : personne

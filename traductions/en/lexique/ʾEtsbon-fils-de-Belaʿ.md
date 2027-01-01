@@ -22,7 +22,7 @@
 
 House: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the father.
 
-Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · אֶצְבּוֹן
 
 Several people bear this name; the number 675 belongs to all of them.
+
+Nature : personne

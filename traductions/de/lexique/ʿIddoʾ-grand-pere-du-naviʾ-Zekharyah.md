@@ -1,4 +1,4 @@
-# ʿIddōʾ, Großvater des nāvīʾ Zəkhařyāh
+# ʿIddōʾ, Großvater des nāvīʾ ZəkhařYāh
 
 ## Aussprache
 
@@ -14,21 +14,21 @@
 
 ## Vater oder Großvater
 
-Man kennt ʿIddōʾ nur durch einen anderen: [[Zekharyah-le-naviʾ|Zəkhařyāh]], den **nāvīʾ**, der das Wort von **YHWH** zu den Leuten trägt, die aus [[Bavel|Bāvèl]] zurückgekehrt sind.
+Man kennt ʿIddōʾ nur durch einen anderen: [[Zekharyah-le-naviʾ|ZəkhařYāh]], den **nāvīʾ**, der das Wort von **YHWH** zu den Leuten trägt, die aus [[Bavel|Bāvèl]] zurückgekehrt sind.
 
-Das Buch *Sacharja* nennt drei Generationen: [[Zekharyah-le-naviʾ|Zəkhařyāh]], Sohn von [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], Sohn von ʿIddōʾ (*Sacharja* 1:1). ʿIddōʾ ist also der Großvater. Das Buch *Esra* macht es kürzer und sagt nur „[[Zekharyah-le-naviʾ|Zəkhařyāh]]*, Sohn von ʿIddōʾ*“ (*Esra* 5:1). In der Bibel kann „Sohn“ Enkel oder Nachkomme bedeuten.
+Das Buch *Sacharja* nennt drei Generationen: [[Zekharyah-le-naviʾ|ZəkhařYāh]], Sohn von [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]], Sohn von ʿIddōʾ (*Sacharja* 1:1). ʿIddōʾ ist also der Großvater. Das Buch *Esra* macht es kürzer und sagt nur „[[Zekharyah-le-naviʾ|ZəkhařYāh]]*, Sohn von ʿIddōʾ*“ (*Esra* 5:1). In der Bibel kann „Sohn“ Enkel oder Nachkomme bedeuten.
 
 ## Welcher der beiden ist nāvīʾ?
 
-Im Hebräischen endet der Vers so: „*Sohn von ʿIddō, der **nāvīʾ***“ (*Sacharja* 1:1). Der Titel kommt direkt nach dem Namen des Großvaters. Er kann [[Zekharyah-le-naviʾ|Zəkhařyāh]] meinen oder ʿIddōʾ selbst. Der Satz lässt beides zu.
+Im Hebräischen endet der Vers so: „*Sohn von ʿIddō, der **nāvīʾ***“ (*Sacharja* 1:1). Der Titel kommt direkt nach dem Namen des Großvaters. Er kann [[Zekharyah-le-naviʾ|ZəkhařYāh]] meinen oder ʿIddōʾ selbst. Der Satz lässt beides zu.
 
 ## Vielleicht ein kohén
 
-Unter den Oberhäuptern der **kohănīm**, die mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurückgekehrt sind, gibt es einen [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] (*Nehemia* 12:4). Und später heißt das Oberhaupt dieser Familie [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]] (*Nehemia* 12:16). Es sind dieselben zwei Namen, in den Jahren der Rückkehr. Sind es dieselben Männer? Der Text sagt es nicht.
+Unter den Oberhäuptern der **kohănīm**, die mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurückgekehrt sind, gibt es einen [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] (*Nehemia* 12:4). Und später heißt das Oberhaupt dieser Familie [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh]] (*Nehemia* 12:16). Es sind dieselben zwei Namen, in den Jahren der Rückkehr. Sind es dieselben Männer? Der Text sagt es nicht.
 
 ## Siehe auch
 
-Der Sohn: [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]].
+Der Sohn: [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]].
 
 ## Derselbe Name
 
@@ -49,3 +49,5 @@ Zwei weitere Personen tragen ihn.
 — · עִדּוֹא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5714 gehört ihnen allen.
+
+Nature : personne

@@ -30,3 +30,5 @@
 ## Source
 
 538 · אֲמָם
+
+Nature : lieu

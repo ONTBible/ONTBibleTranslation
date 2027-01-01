@@ -14,7 +14,7 @@ Hier ist es vor allem ==das Verb dessen, der das Kommando hat==. [[Yosef-de-Hari
 
 ### Das Buch der Befehle
 
-Von 25 Stellen stehen 17 in der *Apostelgeschichte*. Befohlen wird dort vor dem Rat, in der Kaserne, auf einem Schiff. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] steht im Rat auf und „ekeleusen, *die Männer für einen Augenblick hinauszuführen*“ (*Apostelgeschichte* 5:34). Beim Schiffbruch „ekeleusen“ der Zenturio, dass die, die schwimmen können, als Erste ins Wasser springen (*Apostelgeschichte* 27:43).
+Von 25 Stellen stehen 17 in der *Apostelgeschichte*. Befohlen wird dort vor dem Rat, in der Kaserne, auf einem Schiff. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] steht im Rat auf und „ekeleusen, *die Männer für einen Augenblick hinauszuführen*“ (*Apostelgeschichte* 5:34). Beim Schiffbruch „ekeleusen“ der Zenturio, dass die, die schwimmen können, als Erste ins Wasser springen (*Apostelgeschichte* 27:43).
 
 ### Einfache Anweisungen
 

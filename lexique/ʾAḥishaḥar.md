@@ -31,3 +31,5 @@ Ses frères : [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Bi
 ## Source
 
 300 · אֲחִישָׁחַר
+
+Nature : personne

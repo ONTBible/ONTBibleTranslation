@@ -30,3 +30,5 @@ Son: [[Kosam|Kōsam]].
 G1678 · Ἐλμαδάμ
 
 This name comes to us only from the Greek of the New Testament: Ἐλμωδάμ.
+
+Nature : personne

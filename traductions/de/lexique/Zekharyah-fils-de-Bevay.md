@@ -1,4 +1,4 @@
-# Zəkhařyāh, Sohn von Bévay
+# ZəkhařYāh, Sohn von Bévay
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. Yāh ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. Yāh ist eine Kurzform von **YHWH**.
 
 ## Achtundzwanzig Männer
 
-Zəkhařyāh, Sohn von [[Bevay-pere-de-Zekharyah|Bévay]], kehrt mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] zurück. ==Er führt die kleinste Gruppe der Liste: achtundzwanzig Männer== (*Esra* 8:11). Dabei ist die Familie gar nicht klein. Bei der ersten Rückkehr zählte sie 623 Männer (*Esra* 2:11).
+ZəkhařYāh, Sohn von [[Bevay-pere-de-Zekharyah|Bévay]], kehrt mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] zurück. ==Er führt die kleinste Gruppe der Liste: achtundzwanzig Männer== (*Esra* 8:11). Dabei ist die Familie gar nicht klein. Bei der ersten Rückkehr zählte sie 623 Männer (*Esra* 2:11).
 
-Ein anderes Oberhaupt auf demselben Weg heißt ebenfalls [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]. Er führt hundertfünfzig an, aus der Familie von [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]].
+Ein anderes Oberhaupt auf demselben Weg heißt ebenfalls [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]]. Er führt hundertfünfzig an, aus der Familie von [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]].
 
 ## Siehe auch
 
@@ -27,23 +27,23 @@ Das Haus: [[Bevay-pere-de-Zekharyah|Bévay]], der Vater.
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -57,3 +57,5 @@ Das Haus: [[Bevay-pere-de-Zekharyah|Bévay]], der Vater.
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

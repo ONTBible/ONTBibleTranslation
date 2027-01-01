@@ -26,9 +26,9 @@
 
 家人：父亲 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
-兄弟：[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）、[[ʾAshbel|ʾAshbél]]（阿什贝勒）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（盖喇¯′）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（纳亚˘玛¯恩）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（啰′什）、[[Muppim|Muppīm]]（穆普皮¯姆）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（户普皮¯姆）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（阿尔德）、[[ʾAḥiram|ʾĂḥīřām]]（阿˘希¯喇¯姆）和 [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（耶迪¯亚˘埃勒）。
+兄弟：[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）、[[ʾAshbel|ʾAshbél]]（阿什贝勒）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（盖喇¯′）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（纳亚˘玛¯恩）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（啰′什）、[[Muppim|Muppīm]]（穆普皮¯姆）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（户普皮¯姆）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（阿尔德）、[[ʾAḥiram|ʾĂḥīřām]]（阿˘希¯喇¯姆）和 [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）。
 
-他的孩子：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
+他的孩子：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
@@ -49,3 +49,5 @@
 — · בֶּלַע
 
 叫这个名字的不止一个人；编号 1106 是他们共用的。
+
+Nature : personne

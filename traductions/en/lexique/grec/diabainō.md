@@ -8,7 +8,7 @@
 
 A ditch, a river, an arm of the sea: the point is to reach the other side. The verb (*diabainō* / διαβαίνω) first describes the long stride, legs apart, then the crossing.
 
-The Septuagint uses it 89 times out of 98 for (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), “to pass”. It is the verb for the river that was crossed: “*On dry ground* [[Yisraʾel|Yisřāʾél]] *passed over this* [[Yarden|Yařdén]]” (*Joshua* 4:22).
+The Septuagint uses it 89 times out of 98 for (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), “to pass”. It is the verb for the river that was crossed: “*On dry ground* [[Yisraʾel|YisřāʾÉl]] *passed over this* [[Yarden|Yařdén]]” (*Joshua* 4:22).
 
 The letter to the Hebrews keeps this verb for the other crossing: “*By trust, they* diebēsan *the Red Sea as if through dry land*” (*Hebrews* 11:29). In [[Troas|Trōas]], a man from [[Makedonia]] appears by night to [[Shaʾul-de-Tarsos|Shāʾūl]]: “Diabas *into* [[Makedonia]], *help us*” (*Acts of the Apostles* 16:9).
 

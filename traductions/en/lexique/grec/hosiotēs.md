@@ -11,7 +11,7 @@
 
 Respecting what is owed to the divine, and also to one's parents: the Greeks put both under the word (*hosiotēs* / ὁσιότης). It is the quality of someone who is *hosios*, faithful to divine law.
 
-In its two uses here, ==it walks alongside **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sings of the oath that lets us serve **ʾĔlohīm** without fear, “*in* hosiotēti *and* **tsədāqāh**, *before him, all our days*” (*Luke* 1:75).
+In its two uses here, ==it walks alongside **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sings of the oath that lets us serve **ʾĔlohīm** without fear, “*in* hosiotēti *and* **tsədāqāh**, *before him, all our days*” (*Luke* 1:75).
 
 *Ephesians* turns the order of the two words around. The new man is to be put on, “*created according to* **ʾĔlohīm** *in the* **tsədāqāh** *and* hosiotēti *of the truth*” (*Ephesians* 4:24). “Of the truth” may go with both qualities, or with the last one only.
 

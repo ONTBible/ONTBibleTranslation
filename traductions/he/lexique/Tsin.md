@@ -42,3 +42,5 @@
 ## Source
 
 6790 · צִן
+
+Nature : lieu

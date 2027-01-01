@@ -39,3 +39,5 @@
 ## Source
 
 3540 · כְּדָרְלָעֹמֶר
+
+Nature : personne

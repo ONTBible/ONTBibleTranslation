@@ -31,9 +31,9 @@ Zärtlich ist das Verb nicht von selbst. In [[Sedom|Sədom]] umstellen Männer e
 
 ## Kennen heißt auch wählen
 
-Über [[ʾAvraham|ʾAvřāhām]] sagt **YHWH**: „*Ich kenne ihn, damit er seinen Söhnen befiehlt… den Weg von **YHWH** zu bewahren*“ (Genesis 18:19). Und zu [[Yisraʾel|Yisřāʾél]]: „*Nur euch kenne ich, unter allen Familien der **ʾădāmāh***“ (Amos 3:2). Dass es die anderen gibt, weiß er natürlich auch. ==Mit diesen hier hat er sich verbunden.==
+Über [[ʾAvraham|ʾAvřāhām]] sagt **YHWH**: „*Ich kenne ihn, damit er seinen Söhnen befiehlt… den Weg von **YHWH** zu bewahren*“ (Genesis 18:19). Und zu [[Yisraʾel|YisřāʾÉl]]: „*Nur euch kenne ich, unter allen Familien der **ʾădāmāh***“ (Amos 3:2). Dass es die anderen gibt, weiß er natürlich auch. ==Mit diesen hier hat er sich verbunden.==
 
-Und bevor [[Yirmeyahu|Yiřməyāhū]] auf der Welt war: „*Bevor ich dich im Bauch formte, habe ich dich gekannt*“ (Jeremia 1:5).
+Und bevor [[Yirmeyahu|YiřməYāhū]] auf der Welt war: „*Bevor ich dich im Bauch formte, habe ich dich gekannt*“ (Jeremia 1:5).
 
 ## Und der Baum?
 
@@ -45,7 +45,7 @@ Kaum ist die Frucht gegessen, kommt das Verb wieder: „*Und sie wussten, dass s
 
 ## Die schönste Antwort
 
-Vor ihm liegt ein Tal voller Knochen. **YHWH** fragt [[Yeḥezqeʾl|Yəḥèzqéʾl]], ob diese Knochen wieder leben können. Er sagt nicht Ja und nicht Nein. Er sagt: „***ʾĂdonāy YHWH**, du, du weißt es*“ (Ezechiel 37:3).
+Vor ihm liegt ein Tal voller Knochen. **YHWH** fragt [[Yeḥezqeʾl|YəḥèzqÉʾl]], ob diese Knochen wieder leben können. Er sagt nicht Ja und nicht Nein. Er sagt: „***ʾĂdonāy YHWH**, du, du weißt es*“ (Ezechiel 37:3).
 
 ## Woher wir das wissen
 

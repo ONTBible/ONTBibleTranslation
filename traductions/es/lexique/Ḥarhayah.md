@@ -1,4 +1,4 @@
-# Ḥařhăyāh
+# ḤařhăYāh
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*Ḥařhăyāh* / חַרְהֲיָה) termina en Yāh, una forma corta de **YHWH**. No se sabe qué significa el comienzo.
+(*ḤařhăYāh* / חַרְהֲיָה) termina en Yāh, una forma corta de **YHWH**. No se sabe qué significa el comienzo.
 
 ## Una familia de orfebres
 
-Ḥařhăyāh es el padre de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], que repara una parte de la muralla de [[Yerushalayim|Yəřūshālayim]]. Justo después de sus dos nombres viene una palabra en plural: «*orfebres*» (*Nehemías* 3:8). Quizá, pues, el padre trabajaba el oro y la plata, como su hijo. El oficio pasaba a menudo de uno a otro. Este nombre solo se lee una vez en la Biblia.
+ḤařhăYāh es el padre de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl]], que repara una parte de la muralla de [[Yerushalayim|Yəřūshālayim]]. Justo después de sus dos nombres viene una palabra en plural: «*orfebres*» (*Nehemías* 3:8). Quizá, pues, el padre trabajaba el oro y la plata, como su hijo. El oficio pasaba a menudo de uno a otro. Este nombre solo se lee una vez en la Biblia.
 
 ## Ver también
 
-Su hijo: [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]].
+Su hijo: [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su hijo: [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]].
 ## Source
 
 2736 · חַרְהֲיָה
+
+Nature : personne

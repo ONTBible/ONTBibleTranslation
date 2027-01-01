@@ -12,7 +12,7 @@
 
 ### Lying to someone
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] has sold a piece of land and kept back part of the price. [[Kefaʾ|Kéfāʾ]] asks him why **ha-sātān** has filled his **lév**, “*so that you* pseusasthai *the* **Řūaḥ ha-Qodèsh**” (*Acts of the Apostles* 5:3). Here the Greek makes the **Řūaḥ** the direct object: to deceive someone, to take them in with a lie. In the next verse, the wording changes: “*It is not to men that you* epseusō, *but to* **ʾĔlohīm**” (*Acts of the Apostles* 5:4). The land was his, and so was the money, says [[Kefaʾ|Kéfāʾ]]. ==In the end, what he is blamed for is the lie.==
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] has sold a piece of land and kept back part of the price. [[Kefaʾ|Kéfāʾ]] asks him why **ha-sātān** has filled his **lév**, “*so that you* pseusasthai *the* **Řūaḥ ha-Qodèsh**” (*Acts of the Apostles* 5:3). Here the Greek makes the **Řūaḥ** the direct object: to deceive someone, to take them in with a lie. In the next verse, the wording changes: “*It is not to men that you* epseusō, *but to* **ʾĔlohīm**” (*Acts of the Apostles* 5:4). The land was his, and so was the money, says [[Kefaʾ|Kéfāʾ]]. ==In the end, what he is blamed for is the lie.==
 
 ### Among themselves, and against the truth
 

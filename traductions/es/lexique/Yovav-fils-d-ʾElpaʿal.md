@@ -18,7 +18,7 @@
 
 Su casa: [[ʾElpaʿal|ʾÈlpaʿal]], su padre.
 
-Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]] y [[Yizliʾah|Yizlīʾāh]].
+Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]] y [[Yizliʾah|Yizlīʾāh]].
 
 ## El mismo nombre
 
@@ -41,3 +41,5 @@ Otras cuatro personas lo llevan.
 — · יוֹבָב
 
 Varias personas llevan este nombre; el número 3103 es el de todas ellas.
+
+Nature : personne

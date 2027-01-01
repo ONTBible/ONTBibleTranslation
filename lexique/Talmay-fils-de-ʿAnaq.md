@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · תַּלְמַי
 
 Plusieurs personnes portent ce nom ; le numéro 8526 est le leur à toutes.
+
+Nature : personne

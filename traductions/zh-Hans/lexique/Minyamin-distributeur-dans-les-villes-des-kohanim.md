@@ -32,3 +32,5 @@ Minyāmin（米恩雅¯米恩）是 [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]]（廓¯�
 — · מִנְיָמִן
 
 叫这个名字的不止一个人；编号 4509 是他们共用的。
+
+Nature : personne

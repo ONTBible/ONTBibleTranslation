@@ -1,4 +1,4 @@
-# Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲
+# Pařʿoh（帕尔俄°），BithYāh（比思雅¯°）的父亲
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 是哪一个？
 
-提到这个 Pařʿoh（帕尔俄°），只是因为他的女儿 [[Bityah|Bithyāh]]（比思雅¯°），[[Mered|Mèřèd]]（麦咧德）娶了她作 **ʾishshāh**（以什沙¯°；*历代志上* 4:18）。他自己的名字没有写出来。所以我们不知道他是哪一位王，连他生活在哪个世纪也不知道。
+提到这个 Pařʿoh（帕尔俄°），只是因为他的女儿 [[Bityah|BithYāh]]（比思雅¯°），[[Mered|Mèřèd]]（麦咧德）娶了她作 **ʾishshāh**（以什沙¯°；*历代志上* 4:18）。他自己的名字没有写出来。所以我们不知道他是哪一位王，连他生活在哪个世纪也不知道。
 
 圣经还说到另一桩和 [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）女儿的婚事，那是 [[Shelomoh|Shəlomoh]]（舍罗摩°）王的（*列王纪上* 3:1）。但 [[Mered|Mèřèd]]（麦咧德）不是王。
 
 ## 另见
 
-女儿：[[Bityah|Bithyāh]]（比思雅¯°）。
+女儿：[[Bityah|BithYāh]]（比思雅¯°）。
 
 ## 同名的人
 
@@ -30,10 +30,10 @@
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），ḤizqiYYāhū（希兹季伊雅¯胡¯）时代的]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），TsidqiYYāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · פַּרְעֹה
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pədāyāh, hijo de Pařʿosh
+# PədāYāh, hijo de Pařʿosh
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Pədāyāh* / פְּדָיָה) significa «Yāh ha rescatado», liberado pagando el precio. Yāh es una forma corta de **YHWH**.
+(*PədāYāh* / פְּדָיָה) significa «Yāh ha rescatado», liberado pagando el precio. Yāh es una forma corta de **YHWH**.
 
 ## Una frase sin verbo
 
-El texto solo dice: «*después de él, Pədāyāh, hijo de [[Parʿosh-pere-de-Pedayah|Pařʿosh]]*» (*Nehemías* 3:25). No precisa qué trozo repara. El versículo siguiente habla del [[ʿOfel|ʿOfèl]], la ladera donde se alojan los servidores del Templo, hasta la Puerta de las Aguas. Su parte iba quizá hasta allí. Trabaja después de [[Palal-fils-de-ʾUzay|Pālāl]], cerca de la antigua casa del rey. El día en que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la Tōřāh, un [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] está de pie a su izquierda (*Nehemías* 8:4). Se ignora si es él.
+El texto solo dice: «*después de él, PədāYāh, hijo de [[Parʿosh-pere-de-Pedayah|Pařʿosh]]*» (*Nehemías* 3:25). No precisa qué trozo repara. El versículo siguiente habla del [[ʿOfel|ʿOfèl]], la ladera donde se alojan los servidores del Templo, hasta la Puerta de las Aguas. Su parte iba quizá hasta allí. Trabaja después de [[Palal-fils-de-ʾUzay|Pālāl]], cerca de la antigua casa del rey. El día en que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la Tōřāh, un [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh]] está de pie a su izquierda (*Nehemías* 8:4). Se ignora si es él.
 
 ## Ver también
 
@@ -23,11 +23,11 @@ Su casa: [[Parʿosh-pere-de-Pedayah|Pařʿosh]], su padre.
 
 Otras cinco personas lo llevan.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī guardián de los almacenes]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, de pie a la izquierda de ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, hijo de Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, padre de Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, padre de Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī guardián de los almacenes]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, hijo de QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, padre de Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, padre de Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras cinco personas lo llevan.
 — · פְּדָיָה
 
 Varias personas llevan este nombre; el número 6305 es el de todas ellas.
+
+Nature : personne

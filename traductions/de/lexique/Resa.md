@@ -33,3 +33,5 @@ Der Sohn: [[Yoḥanan-fils-de-Resa|Yōḥānān]].
 G4488 · Ῥησά
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Ῥησά.
+
+Nature : personne

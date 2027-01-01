@@ -20,7 +20,7 @@ Manchmal geht es auch um eine Wahl, für die man genau hinsehen muss. [[Yitro|Yi
 
 ## Drei Wörter in einem Vers
 
-Das Leben von [[Dawid|Dāwid]] geht zu Ende. Der Chronist nennt seine Quellen und gibt jedem Mann seinen Titel: „*die Worte von [[Shemuʾel|Shəmūʾél]] dem **řoʾèh**, die Worte von [[Natan-le-naviʾ|Nāthān]] dem **nāvīʾ**, die Worte von [[Gad-le-naviʾ|Gād]] dem **ḥozèh***“ (*1. Chronik* 29:29).
+Das Leben von [[Dawid|Dāwid]] geht zu Ende. Der Chronist nennt seine Quellen und gibt jedem Mann seinen Titel: „*die Worte von [[Shemuʾel|ShəmūʾÉl]] dem **řoʾèh**, die Worte von [[Natan-le-naviʾ|Nāthān]] dem **nāvīʾ**, die Worte von [[Gad-le-naviʾ|Gād]] dem **ḥozèh***“ (*1. Chronik* 29:29).
 
 Wer den Vers auf Deutsch liest, findet meistens nur noch zwei: Samuel ist „Seher“, Natan ist „Prophet“, und Gad ist wieder „Seher“. Die Elberfelder Bibel macht es anders und nennt Gad den „Schauenden“. ==Im Hebräischen stehen drei verschiedene Wörter nebeneinander.==
 
@@ -33,7 +33,7 @@ Darüber gibt es zwei Meinungen.
 - ==Vielleicht trennt sie nichts.== *Jesaja* 30:10 stellt sie nebeneinander wie zwei Nachbarn: „*Sie sagen zu den* řoʾīm*: Seht nicht; und zu den* ḥozīm*: Schaut für uns nicht, was gerade ist*“. Die modernen Wörterbücher halten sie für gleichbedeutend.
 - ==Vielleicht trennt sie der Blick.== Malbim geht im neunzehnten Jahrhundert von den beiden Verben aus. *Ḥāzāh* sagt man von dem, was man mit den inneren Augen sieht, und der **ḥozèh** schaut, was **YHWH** zeigt. Der **řoʾèh** sieht mit seinen leiblichen Augen, was zwischen den Leuten geschieht.
 
-Viele Verse sprechen für Malbim. Von *ḥāzāh* kommt *ḥāzōn*, die Vision, das erste Wort des Buches von [[Yeshaʿyahu|Yəshaʿyāhū]] (*Jesaja* 1:1). [[Bilʿam|Bilʿām]] schaut „*gefallen, mit enthüllten Augen*“ (*Numeri* 24:4). Zum **řoʾèh** dagegen geht man, wenn Eselinnen verloren gegangen sind (*1. Samuel* 9:6-11).
+Viele Verse sprechen für Malbim. Von *ḥāzāh* kommt *ḥāzōn*, die Vision, das erste Wort des Buches von [[Yeshaʿyahu|YəshaʿYāhū]] (*Jesaja* 1:1). [[Bilʿam|Bilʿām]] schaut „*gefallen, mit enthüllten Augen*“ (*Numeri* 24:4). Zum **řoʾèh** dagegen geht man, wenn Eselinnen verloren gegangen sind (*1. Samuel* 9:6-11).
 
 Auch dann steht der eine nicht über dem anderen. Sein Blick wäre ==anders tief==, sein Rang nicht höher.
 

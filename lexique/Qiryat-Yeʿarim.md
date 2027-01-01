@@ -27,13 +27,13 @@ Les [[Pelishtim|Pəlishtīm]] ont pris le coffre de **YHWH** à la guerre. Il le
 
 Les hommes de Qiřyath Yəʿāřīm viennent le chercher. Ils le posent chez [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], sur la hauteur, et son fils [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] est mis à part pour veiller dessus (*1 Samuel* 7:1). « *Et les jours se multiplièrent, et ce furent vingt ans* » (7:2).
 
-Puis [[Dawid|Dāwid]] monte avec tout [[Yisraʾel|Yisřāʾél]] pour l'emmener à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 13:6).
+Puis [[Dawid|Dāwid]] monte avec tout [[Yisraʾel|YisřāʾÉl]] pour l'emmener à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 13:6).
 
 ## Ses gens
 
 [[Shoval-fils-de-Ḥur|Shōvāl]] est le père de la ville (*1 Chroniques* 2:50). Ses familles, dont les Yithřī, sont nommées juste après.
 
-Le **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] en vient aussi. Il parle contre [[Yerushalayim|Yəřūshālayim]] et contre le pays, comme [[Yirmeyahu|Yiřməyāhū]]. Le roi [[Yehoyaqim|Yəhōyāqīm]] le fait ramener de [[Mitsrayim|Mitsřayim]] et tuer par l'épée (*Jérémie* 26:20-23).
+Le **nāvīʾ** [[ʾUriyyahu|ʾŪřiYYāhū]] en vient aussi. Il parle contre [[Yerushalayim|Yəřūshālayim]] et contre le pays, comme [[Yirmeyahu|YiřməYāhū]]. Le roi [[Yehoyaqim|Yəhōyāqīm]] le fait ramener de [[Mitsrayim|Mitsřayim]] et tuer par l'épée (*Jérémie* 26:20-23).
 
 Après l'exil, on compte ensemble les gens de trois villes voisines qui reviennent, Qiřyath Yəʿāřīm, [[Kefirah|Kəfīřāh]] et [[Beʾerot|Bəʾéřōth]] : 743 hommes (*Néhémie* 7:29).
 
@@ -43,7 +43,7 @@ On la cherche surtout à Deir el-Azar, une hauteur près d'Abu Ghosh, à une diz
 
 ## Voir aussi
 
-Ceux qui gardent le coffre : [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. Celui qui vient le prendre : [[Dawid|Dāwid]]. Le **nāvīʾ** tué : [[ʾUriyyahu|ʾŪřiyyāhū]].
+Ceux qui gardent le coffre : [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. Celui qui vient le prendre : [[Dawid|Dāwid]]. Le **nāvīʾ** tué : [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## D'où nous le savons
 
@@ -54,3 +54,5 @@ Ceux qui gardent le coffre : [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [
 ## Source
 
 7157 · קִרְיַת יְעָרִים
+
+Nature : lieu

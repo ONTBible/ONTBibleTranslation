@@ -55,3 +55,5 @@ Sus bordes: [[Yafo|Yāfō]], el [[Karmel|Kařmèl]]. Su gente: [[Shitray|Shitřa
 
 8289 · שָׁרוֹן
 G4565 · Σαρών
+
+Nature : lieu

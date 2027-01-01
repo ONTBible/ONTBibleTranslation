@@ -12,7 +12,7 @@ Die (*ptōsis* / πτῶσις) ist der Fall, vom Verb *piptō*, „fallen“. D
 
 Auf ein Haus, das auf Sand gebaut ist, treffen der Regen, die Sturzbäche und die Winde, „*und es fiel, und seine* ptōsis *war groß*“ (*Matthäus* 7:27).
 
-Der andere Fall trifft Menschen. Im Tempel sagt [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] zu [[Miryam-mère-de-Yeshuaʿ|Miřyām]] über das Kind: „*Dieser ist da zur* ptōsin *und zum Aufstehen vieler in* [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 2:34). Der Vers sagt nicht, ob dieselben fallen und aufstehen oder die einen und die anderen.
+Der andere Fall trifft Menschen. Im Tempel sagt [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] zu [[Miryam-mère-de-Yeshuaʿ|Miřyām]] über das Kind: „*Dieser ist da zur* ptōsin *und zum Aufstehen vieler in* [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 2:34). Der Vers sagt nicht, ob dieselben fallen und aufstehen oder die einen und die anderen.
 
 ## Woher wir das wissen
 

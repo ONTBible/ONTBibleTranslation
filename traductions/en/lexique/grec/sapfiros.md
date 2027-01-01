@@ -11,7 +11,7 @@
 
 A precious stone, and a blue one. Our word “sapphire” comes from (*sapfiros* / σάπφιρος), but the ancients were probably using the name for another stone, lapis lazuli. They knew two kinds of it, the blue and the golden.
 
-Hebrew has the same word, *sappīř*, and the Septuagint passes from one to the other. Under the feet of the **ʾĔlohīm** of [[Yisraʾel|Yisřāʾél]], [[Mosheh|Moshèh]] and those who went up with him see “*something like brickwork of* sappīř” (*Exodus* 24:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees a throne that looks like this stone (*Ezekiel* 1:26).
+Hebrew has the same word, *sappīř*, and the Septuagint passes from one to the other. Under the feet of the **ʾĔlohīm** of [[Yisraʾel|YisřāʾÉl]], [[Mosheh|Moshèh]] and those who went up with him see “*something like brickwork of* sappīř” (*Exodus* 24:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees a throne that looks like this stone (*Ezekiel* 1:26).
 
 In the city of Revelation, it is the second of the twelve foundations (*Revelation* 21:19).
 

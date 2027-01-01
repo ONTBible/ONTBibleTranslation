@@ -22,7 +22,7 @@ Manche lesen den Namen eines Mannes: die Wagen von ʿAmmīnādāv, einem Unbekan
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, Oberhaupt der Söhne von ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, Oberhaupt der Söhne von ʿUzzīʾÉl]]
 - [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv, Sohn von Řām]]
 
 ## Woher wir das wissen
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

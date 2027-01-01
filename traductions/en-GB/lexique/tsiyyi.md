@@ -29,7 +29,7 @@ The same picture comes back over [[ʾEdom|ʾĔdōm]]. Across the country is stre
 
 Three verses later, the **tsiyyīm** appear: “*the **tsiyyīm** will meet the* ʾiyyīm *there, and the **sāʿīř** will call its companion; right there, [[Lilit|Līlīth]] has settled, and has found herself a place of rest*” (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Isaiah* 34:14.
 
-[[Yirmeyahu|Yiřməyāhū]] uses the pair again about [[Bāvèl]]: “*that is why the **tsiyyīm** will live with the* ʾiyyīm” (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jeremiah* 50:39.
+[[Yirmeyahu|YiřməYāhū]] uses the pair again about [[Bāvèl]]: “*that is why the **tsiyyīm** will live with the* ʾiyyīm” (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jeremiah* 50:39.
 
 ### Before the king
 
@@ -66,7 +66,7 @@ In *Daniel* 11:30, its plural is written ==exactly like ours==, same letters and
 
 ## Formes
 
-tsiyyi · tsiyyim · le-tsiyyim
+tsiyyi
 
 ## Source
 

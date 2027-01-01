@@ -14,13 +14,13 @@ The bolt slides back and the door gives way. At night, a **malʾākh** of the Lo
 
 *Revelation* has the largest share of them, 27 uses out of 77. Seals and books are opened there, and a question brings the scene to a halt: “*Who is worthy to open the scroll?*” (*Revelation* 5:2).
 
-The **shāmayim** opens too. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] and the others: “*you will see the* **shāmayim** *open, and the* **malʾākhīm** *of* **ʾĔlohīm** *going up and coming down*” (*John* 1:51). The Greek form says that it is open and stays open.
+The **shāmayim** opens too. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] and the others: “*you will see the* **shāmayim** *open, and the* **malʾākhīm** *of* **ʾĔlohīm** *going up and coming down*” (*John* 1:51). The Greek form says that it is open and stays open.
 
 ### Opening the mouth
 
 The Septuagint, the Greek translation of the Hebrew Bible, almost always puts *anoigō* in the same place: in 73 of the 93 uses compared, the Hebrew has (*pātaḥ* / פָּתַח | *anoigō* / ἀνοίγω). The two verbs cover each other well, and along with the Hebrew the Greek took over one of its turns of phrase: ==to open the mouth is to begin to speak==. “*After this,* [[ʾIyyov|ʾIyyōv]] *opened his mouth*” (*Job* 3:1), and his speech follows.
 
-With [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who had been mute for months, the expression becomes fully literal again: “*his mouth was opened at once, and his tongue, and he was speaking, blessing* **ʾĔlohīm**” (*Luke* 1:64).
+With [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], who had been mute for months, the expression becomes fully literal again: “*his mouth was opened at once, and his tongue, and he was speaking, blessing* **ʾĔlohīm**” (*Luke* 1:64).
 
 What comes out of an open mouth is not always good to hear. [[Shaʾul-de-Tarsos|Shāʾūl]] takes up a psalm: “*their throat is an open tomb*” (*Romans* 3:13). The Hebrew has the same *pātaḥ* there, as a participle: *qèvèř pātūaḥ* (*Psalms* 5:10).
 

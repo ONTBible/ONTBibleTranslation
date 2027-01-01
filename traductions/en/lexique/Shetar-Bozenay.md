@@ -35,3 +35,5 @@ Anyone who changed this order would be fastened to a beam torn from his own hous
 ## Source
 
 8370 · שְׁתַר בּוֹזְנַי
+
+Nature : personne

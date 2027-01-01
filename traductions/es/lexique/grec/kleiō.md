@@ -14,7 +14,7 @@ Se cierra para estar a solas con el Padre (*Mateo* 6:6). Se cierra por miedo: lo
 
 ### Más allá de la puerta
 
-El verbo sale pronto de la casa. En tiempos de [[ʾEliyyahu|ʾÉliyyāhū]], «*los* **shāmayim** ekleisthē *tres años y seis meses*» (*Lucas* 4:25), y llega el hambre. El que ve a su hermano en necesidad y «kleisē *sus entrañas*» (*1 Juan* 3:17) le niega su compasión.
+El verbo sale pronto de la casa. En tiempos de [[ʾEliyyahu|ʾÉliYYāhū]], «*los* **shāmayim** ekleisthē *tres años y seis meses*» (*Lucas* 4:25), y llega el hambre. El que ve a su hermano en necesidad y «kleisē *sus entrañas*» (*1 Juan* 3:17) le niega su compasión.
 
 ### El que cierra
 

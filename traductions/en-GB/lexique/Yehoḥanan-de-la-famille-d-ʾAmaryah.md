@@ -1,4 +1,4 @@
-# Yəhōḥānān of the family of ʾĂmařyāh
+# Yəhōḥānān of the family of ʾĂmařYāh
 
 ## Pronunciation
 
@@ -15,7 +15,7 @@
 
 ## Head of a house of kohănīm
 
-[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] had come home from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. When his time is over, Yəhōḥānān becomes the head of the family (*Nehemiah* 12:13). He is a **kohén**: he serves in the sanctuary, when the turn of his family comes. The text does not say whether he was [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]]'s son or a more distant relative. A [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān]] is also present at the feast of the repaired wall (*Nehemiah* 12:42), but we do not know whether it is he.
+[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]] had come home from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. When his time is over, Yəhōḥānān becomes the head of the family (*Nehemiah* 12:13). He is a **kohén**: he serves in the sanctuary, when the turn of his family comes. The text does not say whether he was [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]]'s son or a more distant relative. A [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān]] is also present at the feast of the repaired wall (*Nehemiah* 12:42), but we do not know whether it is he.
 
 ## The same name
 
@@ -24,11 +24,11 @@ Eight other people bear it.
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, present at the celebration of the wall]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Eight other people bear it.
 — · יְהוֹחָנָן
 
 Several people bear this name; the number 3076 belongs to all of them.
+
+Nature : personne

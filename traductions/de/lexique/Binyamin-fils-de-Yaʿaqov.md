@@ -56,3 +56,5 @@ Vier weitere Personen tragen ihn.
 — · בִּנְיָמִין
 
 Die Wörterbücher führen diesen Namen unter der Nummer 1144, der von Binyāmin, dem Stamm: Der hebräische Text nennt damit den Stamm und sein Gebiet viel öfter als den Mann, von dem sie ihren Namen haben.
+
+Nature : personne · peuple · lieu

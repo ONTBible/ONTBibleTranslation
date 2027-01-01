@@ -30,3 +30,5 @@
 ## Source
 
 942 · בַּוַּי
+
+Nature : personne

@@ -25,3 +25,5 @@ Ein [[Qelitaʾ|Qəlītāʾ]] erklärt dem Volk später die Weisungen von [[Moshe
 ## Source
 
 7041 · קֵלָיָה
+
+Nature : personne

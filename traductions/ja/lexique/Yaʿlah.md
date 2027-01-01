@@ -24,3 +24,5 @@ Yaʿlāh（ヤʿァラ゚ー）の子孫は、王[[Shelomoh|Shəlomoh]]（シェ
 ## Source
 
 3279 · יַעְלָה
+
+Nature : personne

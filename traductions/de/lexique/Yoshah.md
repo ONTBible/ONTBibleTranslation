@@ -13,13 +13,13 @@
 
 ## Mit seinem Namen eingetragen
 
-Yōshāh, Sohn von [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], gehört zu denen, die der Text „*die, die mit ihren Namen gekommen sind, Oberhäupter in ihren Familien*“ nennt (*1. Chronik* 4:34 und 4:38). Es gab also ein Verzeichnis, und Yōshāh stand darin.
+Yōshāh, Sohn von [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh]], gehört zu denen, die der Text „*die, die mit ihren Namen gekommen sind, Oberhäupter in ihren Familien*“ nennt (*1. Chronik* 4:34 und 4:38). Es gab also ein Verzeichnis, und Yōshāh stand darin.
 
 Diese Oberhäupter von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] suchten Gras für ihre Herden. Sie haben mit Gewalt ein Tal bei [[Gedor-ville-de-Yehudah|Gədoř]] genommen und sich dort niedergelassen, „*denn es gab dort eine Weide für ihre Herde*“ (*1. Chronik* 4:41).
 
 ## Siehe auch
 
-Das Haus: [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], der Vater.
+Das Haus: [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh]], der Vater.
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Das Haus: [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], der Vater.
 ## Source
 
 3144 · יוֹשָׁה
+
+Nature : personne

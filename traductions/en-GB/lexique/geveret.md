@@ -28,7 +28,7 @@ A proverb lists the things that make the **ʾèřèts** tremble. The last one is
 
 And a psalm turns the pair into a prayer: “*As the eyes of a* **shifḥāh** *towards the hand of her* **gəvèřèth**, *so our eyes towards* **YHWH**” (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Psalms 123:2. She watches for the smallest movement of that hand. The psalm takes its attention from her.
 
-The seventh use is gentler. A little girl carried off from [[Yisraʾel|Yisřāʾél]] serves the wife of [[Naʿaman|Naʿămān]], a general who is ill. She says to her **gəvèřèth**: if only my master would go and see the **nāvīʾ** of [[Shomron|Shoməřōn]]! (2 Kings 5:3). The smallest person in the house opens the way to healing.
+The seventh use is gentler. A little girl carried off from [[Yisraʾel|YisřāʾÉl]] serves the wife of [[Naʿaman|Naʿămān]], a general who is ill. She says to her **gəvèřèth**: if only my master would go and see the **nāvīʾ** of [[Shomron|Shoməřōn]]! (2 Kings 5:3). The smallest person in the house opens the way to healing.
 
 ## When a city bears this name
 

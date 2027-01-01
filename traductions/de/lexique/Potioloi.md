@@ -33,3 +33,5 @@ Der Halt davor: [[Region|Rēgion]]. An der Straße nach [[Rome|Rōmē]]: [[Appio
 ## Source
 
 G4223 · Ποτίολοι
+
+Nature : lieu

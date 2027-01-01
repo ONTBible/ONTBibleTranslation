@@ -23,3 +23,5 @@ From this son come the people of [[ʿAmmon|ʿAmmōn]], east of the [[Yarden|Yař
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

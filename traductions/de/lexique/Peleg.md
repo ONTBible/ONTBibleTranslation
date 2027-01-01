@@ -55,3 +55,5 @@ Die Zerstreuung: [[Bāvèl]].
 
 6389 · פֶּלֶג
 G5317 · Φάλεκ
+
+Nature : personne

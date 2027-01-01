@@ -29,7 +29,7 @@ Then **YHWH** strikes men of the town, because they looked at the ark, or looked
 
 ## Two kings face to face
 
-Later, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], king of [[Yehudah|Yəhūdāh]], challenges [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[Yisraʾel|Yisřāʾél]]. They meet here. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] loses the battle, he is captured, and the victor goes and opens a breach in the wall of [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 14:11-13).
+Later, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], king of [[Yehudah|Yəhūdāh]], challenges [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[Yisraʾel|YisřāʾÉl]]. They meet here. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]] loses the battle, he is captured, and the victor goes and opens a breach in the wall of [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 14:11-13).
 
 Under King [[ʾAḥaz|ʾĀḥāz]], the [[Pelishtim|Pəlishtīm]] seize the town (*2 Chronicles* 28:18).
 
@@ -41,7 +41,7 @@ In the hills, about thirty kilometres west of [[Yerushalayim|Yəřūshālayim]].
 
 - One in the share of [[Naftali|Naftālī]], in the north. The tribe does not drive out the people of [[Kenaʿan|Kənaʿan]]: they stay there, put to forced labour (*Joshua* 19:38; *Judges* 1:33).
 - One on the border of [[Yissakhar|Yissākhāř]], near the [[Yarden|Yařdén]] (*Joshua* 19:22).
-- One in [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|Yiřməyāhū]] announces that its standing stones will be broken (*Jeremiah* 43:13). It is probably [[ʾOn-ville-de-Mitsrayim|ʾŌn]], the city of the sun.
+- One in [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|YiřməYāhū]] announces that its standing stones will be broken (*Jeremiah* 43:13). It is probably [[ʾOn-ville-de-Mitsrayim|ʾŌn]], the city of the sun.
 
 ## See also
 
@@ -57,3 +57,5 @@ The field where the cart stops: [[Yehoshuaʿ-de-Bet-Shemesh|Yəhōshuaʿ]]. The 
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

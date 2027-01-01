@@ -8,7 +8,7 @@
 
 ### Demander pour recevoir
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ne peut plus parler. Il demande une tablette, et il écrit (*Luc* 1:63). Un homme qui n'a jamais marché est posé chaque jour à la porte du Temple « *pour* demander *l'aumône* » (*Actes* 3:2). Un fils demande du pain à son père (*Matthieu* 7:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ne peut plus parler. Il demande une tablette, et il écrit (*Luc* 1:63). Un homme qui n'a jamais marché est posé chaque jour à la porte du Temple « *pour* demander *l'aumône* » (*Actes* 3:2). Un fils demande du pain à son père (*Matthieu* 7:9).
 
 C'est (*aiteō* / αἰτέω). On n'a pas la chose, un autre l'a, et l'on tend la main. Le français dit aussi « demander » pour poser une question. Ici, il s'agit d'==obtenir quelque chose==. Le grec a un autre verbe, *erōtaō*, pour interroger ; mais à cette époque les deux se rapprochent, et l'on trouve l'un pour l'autre.
 

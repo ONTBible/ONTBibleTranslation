@@ -1,4 +1,4 @@
-# Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲
+# Yəřoḥām（耶啰海¯姆），YivnəYāh（易弗讷雅¯°）的父亲
 
 ## 读音
 
@@ -15,13 +15,13 @@
 
 ## 因儿子而留名
 
-Yəřoḥām（耶啰海¯姆）是 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）的父亲。[[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的一位家族首领，从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 9:8）。后面写到的两个人，文本把祖先数得更远。写 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°），数到父亲就停了。
+Yəřoḥām（耶啰海¯姆）是 [[Yivneyah|YivnəYāh]]（易弗讷雅¯°）的父亲。[[Yivneyah|YivnəYāh]]（易弗讷雅¯°）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的一位家族首领，从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志上* 9:8）。后面写到的两个人，文本把祖先数得更远。写 [[Yivneyah|YivnəYāh]]（易弗讷雅¯°），数到父亲就停了。
 
-往上一章，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派还有[[Yeroḥam-pere-de-Shamsheray|另一个 Yəřoḥām（耶啰海¯姆）]]，他有六个儿子，住在同一座城里。没有一个叫 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）。
+往上一章，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派还有[[Yeroḥam-pere-de-Shamsheray|另一个 Yəřoḥām（耶啰海¯姆）]]，他有六个儿子，住在同一座城里。没有一个叫 [[Yivneyah|YivnəYāh]]（易弗讷雅¯°）。
 
 ## 另见
 
-儿子：[[Yivneyah|Yivnəyāh]]（易弗讷雅¯°）。
+儿子：[[Yivneyah|YivnəYāh]]（易弗讷雅¯°）。
 
 ## 同名的人
 
@@ -30,9 +30,9 @@ Yəřoḥām（耶啰海¯姆）是 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°�
 - [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），PəlalYāh（珀拉勒雅¯°）的儿子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Yəřoḥām（耶啰海¯姆）是 [[Yivneyah|Yivnəyāh]]（易弗讷雅¯°�
 — · יְרֹחָם
 
 叫这个名字的不止一个人；编号 3395 是他们共用的。
+
+Nature : personne

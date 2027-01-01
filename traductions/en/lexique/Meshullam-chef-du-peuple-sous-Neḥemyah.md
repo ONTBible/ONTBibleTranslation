@@ -1,4 +1,4 @@
-# Məshullām, leader of the people under Nəḥèmyāh
+# Məshullām, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -18,7 +18,7 @@
 
 Məshullām is the twenty-second of the chiefs of the people on the written pledge (*Nehemiah* 10:21 (10:20)). Higher up, [[Meshullam-kohen-qui-scelle-l-engagement|a Məshullām]] has already put his seal, among the **kohănīm**.
 
-Two men of this name worked on the wall: [[Meshullam-fils-de-Berekhyah|the son of Bèřèkhyāh]] and [[Meshullam-fils-de-Besodeyah|the son of Bəsōdəyāh]] (*Nehemiah* 3:4 and 3:6). Another stood beside [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] for the great reading (*Nehemiah* 8:4). The chief may be one of the three, or a fourth. The document gives only his name.
+Two men of this name worked on the wall: [[Meshullam-fils-de-Berekhyah|the son of BèřèkhYāh]] and [[Meshullam-fils-de-Besodeyah|the son of BəsōdəYāh]] (*Nehemiah* 3:4 and 3:6). Another stood beside [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] for the great reading (*Nehemiah* 8:4). The chief may be one of the three, or a fourth. The document gives only his name.
 
 ## The same name
 
@@ -31,11 +31,11 @@ Two men of this name worked on the wall: [[Meshullam-fils-de-Berekhyah|the son o
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -56,3 +56,5 @@ Two men of this name worked on the wall: [[Meshullam-fils-de-Berekhyah|the son o
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

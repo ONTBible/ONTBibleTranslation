@@ -13,7 +13,7 @@
 
 ## Zikhřī, Zavdī or Zakkūř
 
-Zikhřī is the grandfather of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of [[Lewi|Léwī]] who leads the praise after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:15 names him “*Zikhřī, son of [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*”. In the same place, *Nehemiah* 11:17 writes Zavdī. In Hebrew, the two names look very much alike: זכרי and זבדי. A copyist may have confused them.
+Zikhřī is the grandfather of [[Mattanyah-qui-entonne-la-louange|MattanYāh]], the man of [[Lewi|Léwī]] who leads the praise after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:15 names him “*Zikhřī, son of [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*”. In the same place, *Nehemiah* 11:17 writes Zavdī. In Hebrew, the two names look very much alike: זכרי and זבדי. A copyist may have confused them.
 
 A very similar line, in *Nehemiah* 12:35, has [[Zakkur-fils-d-ʾAsaf|Zakkūř]]. That name also comes from the verb “to remember”.
 
@@ -27,7 +27,7 @@ Son: [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]].
 
 Eleven other people bear it.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, son of Shimʿī]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī, son of Shāshāq]]
@@ -36,8 +36,8 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasYāh]]
 
 ## How we know this
 
@@ -51,3 +51,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

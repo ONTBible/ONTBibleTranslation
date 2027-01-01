@@ -14,7 +14,7 @@ Someone uncovers his head. The Nile draws back and leaves the earth bare, ready 
 
 ### Nakedness, the ear, the word
 
-In the Septuagint, 57 of the 66 uses compared stand for (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω), to uncover. The Hebrew keeps the movement of the body. The *Tōřāh* forbids uncovering the nakedness of a close relative (*Leviticus* 18:7). [[Yehonatan|Yəhōnāthān]] is sure that his father will do nothing without “uncovering his ear”, that is, without telling him (*1 Samuel* 20:2). And of young [[Shemuʾel|Shəmūʾél]] it is written that “*the* **dāvāř** *of* **YHWH** *had not yet been uncovered to him*” (*1 Samuel* 3:7).
+In the Septuagint, 57 of the 66 uses compared stand for (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω), to uncover. The Hebrew keeps the movement of the body. The *Tōřāh* forbids uncovering the nakedness of a close relative (*Leviticus* 18:7). [[Yehonatan|Yəhōnāthān]] is sure that his father will do nothing without “uncovering his ear”, that is, without telling him (*1 Samuel* 20:2). And of young [[Shemuʾel|ShəmūʾÉl]] it is written that “*the* **dāvāř** *of* **YHWH** *had not yet been uncovered to him*” (*1 Samuel* 3:7).
 
 ==One and the same verb for a garment taken off and for a word that **YHWH** gives.==
 

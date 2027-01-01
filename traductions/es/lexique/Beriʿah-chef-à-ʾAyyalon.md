@@ -23,9 +23,9 @@ Los hombres de [[Gat|Gath]] habían matado a unos hijos de [[ʾEfrayim-fils-de-Y
 
 Su casa: [[ʾElpaʿal|ʾÈlpaʿal]], su padre.
 
-Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
-Sus hijos: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] y [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Sus hijos: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] y [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## El mismo nombre
 
@@ -47,3 +47,5 @@ Otras tres personas lo llevan.
 — · בְּרִעָה
 
 Varias personas llevan este nombre; el número 1283 es el de todas ellas.
+
+Nature : personne

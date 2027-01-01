@@ -33,3 +33,5 @@ We do not know where this town was. It is looked for in the direction of the pla
 ## Source
 
 1036 · בֵּית לְעַפְרָה
+
+Nature : lieu

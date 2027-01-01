@@ -30,3 +30,5 @@ Pāřūaḥ（帕¯噜¯娅合）只在一节里出现。他的儿子 [[Yehoshaf
 ## Source
 
 6515 · פָּרוּחַ
+
+Nature : personne

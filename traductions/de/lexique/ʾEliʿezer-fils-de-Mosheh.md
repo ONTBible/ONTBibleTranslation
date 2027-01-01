@@ -20,7 +20,7 @@ Der Ältere trägt in seinem Namen die Erinnerung an das Exil. Der Zweite trägt
 
 ## Ein einziger Sohn, eine Menge Nachkommen
 
-ʾĔlīʿèzèř hat nur einen Sohn, [[Reḥavyah|Řəḥavyāh]]. Aber „*die Söhne von [[Reḥavyah|Řəḥavyāh]] waren sehr zahlreich*“ (*1. Chronik* 23:17).
+ʾĔlīʿèzèř hat nur einen Sohn, [[Reḥavyah|ŘəḥavYāh]]. Aber „*die Söhne von [[Reḥavyah|ŘəḥavYāh]] waren sehr zahlreich*“ (*1. Chronik* 23:17).
 
 Zur Zeit von [[Dawid|Dāwid]] hütet einer von ihnen, [[Shelomot-fils-de-Zikhri|Shəlomōth]], mit seinen Brüdern einen besonderen Schatz. Es ist die Kriegsbeute, die [[Dawid|Dāwid]] und seine Befehlshaber für das Haus von **YHWH** bestimmt haben (*1. Chronik* 26:25-27).
 
@@ -30,7 +30,7 @@ Die Eltern: [[Mosheh|Moshèh]], der Vater, und [[Tsipporah|Tsippořāh]], die Mu
 
 Der Bruder: [[Gereshom-fils-de-Mosheh|Géřəshom]].
 
-Der Sohn: [[Reḥavyah|Řəḥavyāh]].
+Der Sohn: [[Reḥavyah|ŘəḥavYāh]].
 
 ## Derselbe Name
 
@@ -58,3 +58,5 @@ Zehn weitere Personen tragen ihn.
 — · אֱלִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 461 gehört ihnen allen.
+
+Nature : personne

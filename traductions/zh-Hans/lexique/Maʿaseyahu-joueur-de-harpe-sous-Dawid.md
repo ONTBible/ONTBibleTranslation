@@ -1,4 +1,4 @@
-# Maʿăséyāhū（玛亚˘塞雅¯胡¯），Dāwid（达¯威德）时期的竖琴手
+# MaʿăséYāhū（玛亚˘塞雅¯胡¯），Dāwid（达¯威德）时期的竖琴手
 
 ## 读音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Maʿăséyāhū* / מַעֲשֵׂיָהוּ）（玛亚˘塞雅¯胡¯）的意思是“Yāhū 的作为”。Yāhū 是 **YHWH** 的简短形式。
+（*MaʿăséYāhū* / מַעֲשֵׂיָהוּ）（玛亚˘塞雅¯胡¯）的意思是“Yāhū 的作为”。Yāhū 是 **YHWH** 的简短形式。
 
 ## 只为了一天？
 
-Maʿăséyāhū（玛亚˘塞雅¯胡¯）是 [[Lewi|Léwī]]（莱威¯）族的人，[[Dawid|Dāwid]]（达¯威德）叫人运来 **YHWH** 的约柜时，他被选出来奏乐（*历代志上* 15:18）。他和另外七个人一起弹竖琴，旁边是 [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]]（伯纳¯雅¯胡¯；*历代志上* 15:20）。后来约柜到了，[[Dawid|Dāwid]]（达¯威德）指定以后在约柜前奏乐的人。别的竖琴手差不多都在里面。Maʿăséyāhū（玛亚˘塞雅¯胡¯）和 [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]]（伍恩尼¯）却不在（*历代志上* 16:5）。没有说明原因。
+MaʿăséYāhū（玛亚˘塞雅¯胡¯）是 [[Lewi|Léwī]]（莱威¯）族的人，[[Dawid|Dāwid]]（达¯威德）叫人运来 **YHWH** 的约柜时，他被选出来奏乐（*历代志上* 15:18）。他和另外七个人一起弹竖琴，旁边是 [[Benayahu-musicien-devant-le-coffre|BənāYāhū]]（伯纳¯雅¯胡¯；*历代志上* 15:20）。后来约柜到了，[[Dawid|Dāwid]]（达¯威德）指定以后在约柜前奏乐的人。别的竖琴手差不多都在里面。MaʿăséYāhū（玛亚˘塞雅¯胡¯）和 [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]]（伍恩尼¯）却不在（*历代志上* 16:5）。没有说明原因。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（玛亚˘塞雅¯胡¯），Yəřūshālayim（耶噜¯沙¯拉易姆）城的首领]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʾĀḥāz（阿¯海¯兹）的儿子]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（玛亚˘塞雅¯胡¯），看守门槛的 Shallum（沙勒鲁姆）的儿子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʿĂdāyāhū（亚˘达¯雅¯胡¯）的儿子]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的官员]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū（玛亚˘塞雅¯胡¯），Yəřūshālayim（耶噜¯沙¯拉易姆）城的首领]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū（玛亚˘塞雅¯胡¯），ʾĀḥāz（阿¯海¯兹）的儿子]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū（玛亚˘塞雅¯胡¯），看守门槛的 Shallum（沙勒鲁姆）的儿子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū（玛亚˘塞雅¯胡¯），ʿĂdāYāhū（亚˘达¯雅¯胡¯）的儿子]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū（玛亚˘塞雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的官员]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@ Maʿăséyāhū（玛亚˘塞雅¯胡¯）是 [[Lewi|Léwī]]（莱威¯）族�
 — · מַעֲשֵׂיָהוּ
 
 叫这个名字的不止一个人；编号 4641 是他们共用的。
+
+Nature : personne

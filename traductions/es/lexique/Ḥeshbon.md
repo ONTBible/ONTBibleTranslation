@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Ḥèshbōn* / חֶשְׁבּוֹן). La misma palabra significa «la cuenta, el cálculo». No se sabe por qué la ciudad se llama así. [[Yirmeyahu|Yiřməyāhū]] juega con ella: «*en Ḥèshbōn calcularon contra ella una desgracia*» (*Jeremías* 48:2). «Ella» es [[Moʾav|Mōʾāv]], a la que la ciudad pertenece entonces. En hebreo, la ciudad y el verbo suenan casi igual.
+(*Ḥèshbōn* / חֶשְׁבּוֹן). La misma palabra significa «la cuenta, el cálculo». No se sabe por qué la ciudad se llama así. [[Yirmeyahu|YiřməYāhū]] juega con ella: «*en Ḥèshbōn calcularon contra ella una desgracia*» (*Jeremías* 48:2). «Ella» es [[Moʾav|Mōʾāv]], a la que la ciudad pertenece entonces. En hebreo, la ciudad y el verbo suenan casi igual.
 
 ## La ciudad de Sīḥōn
 
 [[Siḥon|Sīḥōn]], rey de los [[ʾEmori|ʾĔmořī]], vive en ella. Se la ganó a [[Moʾav|Mōʾāv]]. Hicieron con ello una canción: «*Un fuego salió de Ḥèshbōn, una llama de la ciudad de [[Siḥon|Sīḥōn]]*» (*Números* 21:28).
 
-[[Mosheh|Moshèh]] pide cruzar el país. [[Siḥon|Sīḥōn]] se niega y viene a pelear. Pierde, y [[Yisraʾel|Yisřāʾél]] se instala en su ciudad (21:25). El pueblo no ha pasado todavía el [[Yarden|Yařdén]]. ==Al otro lado han oído, y tienen miedo== (*Josué* 2:10-11).
+[[Mosheh|Moshèh]] pide cruzar el país. [[Siḥon|Sīḥōn]] se niega y viene a pelear. Pierde, y [[Yisraʾel|YisřāʾÉl]] se instala en su ciudad (21:25). El pueblo no ha pasado todavía el [[Yarden|Yařdén]]. ==Al otro lado han oído, y tienen miedo== (*Josué* 2:10-11).
 
 ## Una ciudad que cambia de manos
 
-La gente de [[Reʾuven|Řəʾūvén]] la reconstruye (*Números* 32:37). Después se la dan a gente de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] le recuerda al rey de [[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|Yisřāʾél]] vive allí desde hace trescientos años (*Jueces* 11:26).
+La gente de [[Reʾuven|Řəʾūvén]] la reconstruye (*Números* 32:37). Después se la dan a gente de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] le recuerda al rey de [[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|YisřāʾÉl]] vive allí desde hace trescientos años (*Jueces* 11:26).
 
-Luego vuelve a ser una ciudad de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|Yəshaʿyāhū]] la oye gritar (*Isaías* 15:4), y sus campos están marchitos (16:8).
+Luego vuelve a ser una ciudad de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāhū]] la oye gritar (*Isaías* 15:4), y sus campos están marchitos (16:8).
 
 ## Los estanques
 
@@ -42,3 +42,5 @@ Es Tell Hesban, a unos veinte kilómetros al mediodía-occidente de Amán, en Jo
 ## Source
 
 2809 · חֶשְׁבּוֹן
+
+Nature : lieu

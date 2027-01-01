@@ -39,3 +39,5 @@ Its cities: [[Perge|Pergē]], [[Attaleia]]. Its neighbours: [[Pisidia]] to the n
 ## Source
 
 G3828 · Παμφυλία
+
+Nature : lieu

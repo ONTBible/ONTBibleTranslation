@@ -1,4 +1,4 @@
-# Maʿăséyāhū, fils d'ʾĀḥāz
+# MaʿăséYāhū, fils d'ʾĀḥāz
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Un fils du roi
 
-Le verset l'appelle « *le fils du **mèlèkh*** ». Le roi est alors [[ʾAḥaz|ʾĀḥāz]]. Des soldats du royaume du septentrion sont entrés en [[Yehudah|Yəhūdāh]], et [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], l'un de leurs combattants, le tue (*2 Chroniques* 28:7). Le texte ne donne pas son âge et ne dit pas s'il devait régner. C'est un autre fils, [[Ḥizqiyyahu|Ḥizqiyyāhū]], qui montera sur le trône après leur père.
+Le verset l'appelle « *le fils du **mèlèkh*** ». Le roi est alors [[ʾAḥaz|ʾĀḥāz]]. Des soldats du royaume du septentrion sont entrés en [[Yehudah|Yəhūdāh]], et [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], l'un de leurs combattants, le tue (*2 Chroniques* 28:7). Le texte ne donne pas son âge et ne dit pas s'il devait régner. C'est un autre fils, [[Ḥizqiyyahu|ḤizqiYYāhū]], qui montera sur le trône après leur père.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, chef de la ville de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, fils de Shallum le gardien du seuil]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, fils de ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, joueur de harpe sous Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officier de ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, chef de la ville de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, fils de Shallum le gardien du seuil]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, fils de ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, joueur de harpe sous Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officier de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Cinq autres personnes le portent.
 — · מַעֲשֵׂיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4641 est le leur à toutes.
+
+Nature : personne

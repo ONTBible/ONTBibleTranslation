@@ -39,3 +39,5 @@
 ## Source
 
 8134 · שִׁנְאָב
+
+Nature : personne

@@ -13,13 +13,13 @@
 
 ## 見張るべき宝
 
-Zéthām（ゼーサ゚ーㇺ）は、兄弟の[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（ヨーエーㇽ゚）とともに働きます。二人とも[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）で、[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）の一族の人です。**YHWH**の家の宝を預かっています（*歴代誌上* 26:22）。人々が捧げたものをしまっておくところです。金、銀、それに宝石もあり、宝石は[[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）が受けとります（*歴代誌上* 29:8）。家族の一覧では、Zéthām（ゼーサ゚ーㇺ）は[[Livni-fils-de-Gereshon|Laʿdān]]（ラ゚ʿァダーン）の三人の息子の二番目です（*歴代誌上* 23:8）。
+Zéthām（ゼーサ゚ーㇺ）は、兄弟の[[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]（ヨーエーㇽ゚）とともに働きます。二人とも[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）で、[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）の一族の人です。**YHWH**の家の宝を預かっています（*歴代誌上* 26:22）。人々が捧げたものをしまっておくところです。金、銀、それに宝石もあり、宝石は[[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）が受けとります（*歴代誌上* 29:8）。家族の一覧では、Zéthām（ゼーサ゚ーㇺ）は[[Livni-fils-de-Gereshon|Laʿdān]]（ラ゚ʿァダーン）の三人の息子の二番目です（*歴代誌上* 23:8）。
 
 ## あわせて読む
 
 家：父[[Livni-fils-de-Gereshon|Laʿdān]]（ラ゚ʿァダーン）。Laʿdān（ラ゚ʿァダーン）は、[[Livni-fils-de-Gereshon|Livnī]]（リ゚ヴニー）の別の名かもしれません。
 
-兄弟：[[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）、[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（ヨーエーㇽ゚）。
+兄弟：[[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）、[[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]（ヨーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -29,3 +29,5 @@ Zéthām（ゼーサ゚ーㇺ）は、兄弟の[[Yoʾel-gardien-des-tresors-avec
 ## Source
 
 2241 · זֵתָם
+
+Nature : personne

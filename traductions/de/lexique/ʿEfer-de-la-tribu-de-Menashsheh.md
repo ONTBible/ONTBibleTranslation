@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · עֵפֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6081 gehört ihnen allen.
+
+Nature : personne

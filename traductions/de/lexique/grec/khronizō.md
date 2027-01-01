@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Draußen wartet das Volk. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ist ins Heiligtum hineingegangen, und man wundert sich, „*dass er im Heiligtum* khronizein“ (*Lukas* 1:21). (*khronizō* / χρονίζω) kommt von *khronos*, der Zeit: Zeit brauchen, auf sich warten lassen. Die Griechen sagen es auch von einer Krankheit, die sich festsetzt, und von einem Wein, der altert.
+Draußen wartet das Volk. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ist ins Heiligtum hineingegangen, und man wundert sich, „*dass er im Heiligtum* khronizein“ (*Lukas* 1:21). (*khronizō* / χρονίζω) kommt von *khronos*, der Zeit: Zeit brauchen, auf sich warten lassen. Die Griechen sagen es auch von einer Krankheit, die sich festsetzt, und von einem Wein, der altert.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben neun von elf Stellen (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω) wieder, „zögern, ausbleiben“.
 

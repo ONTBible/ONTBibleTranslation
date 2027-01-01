@@ -34,3 +34,5 @@
 ## Source
 
 3160 · חֻבָּה
+
+Nature : personne

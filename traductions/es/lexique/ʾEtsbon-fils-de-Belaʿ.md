@@ -22,7 +22,7 @@
 
 Su casa: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], su padre.
 
-Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אֶצְבּוֹן
 
 Varias personas llevan este nombre; el número 675 es el de todas ellas.
+
+Nature : personne

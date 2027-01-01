@@ -31,3 +31,5 @@ Die Geschwister: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʾElah-fils-de-Ka
 ## Source
 
 5900 · עִירוּ
+
+Nature : personne

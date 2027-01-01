@@ -23,7 +23,7 @@ Acht weitere Personen tragen ihn.
 - [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv aus der Familie von Zattūʾ]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, Sänger, verheiratet mit einer Fremden]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, Sohn von Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén, zuständig für die Vorratskammern]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén der elften Dienstabteilung]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, Vater von Yəhōḥānān]]
@@ -40,3 +40,5 @@ Acht weitere Personen tragen ihn.
 — · אֶלְיָשִׁיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.
+
+Nature : personne

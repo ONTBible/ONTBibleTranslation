@@ -33,3 +33,5 @@ Brothers: [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[ʾEts
 ## Source
 
 720 · אֲרוֹד
+
+Nature : personne

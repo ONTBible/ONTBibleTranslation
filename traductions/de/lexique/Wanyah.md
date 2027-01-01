@@ -27,3 +27,5 @@ Der Mann ist der siebte aus der Familie von [[Bani-ancêtre-de-la-famille-de-Ma�
 ## Source
 
 2057 · וַנְיָה
+
+Nature : personne

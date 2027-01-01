@@ -10,7 +10,7 @@
 
 ### Le tout-petit
 
-« *Au huitième jour, ils vinrent circoncire le* paidion, *et ils l'appelaient du nom de son père,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] » (*Luc* 1:59). L'enfant a une semaine et n'a pas encore reçu son nom. Le mot (*paidion* / παιδίον) est un diminutif de *pais*, « enfant ». Un auteur grec le fait aller jusqu'à sept ans.
+« *Au huitième jour, ils vinrent circoncire le* paidion, *et ils l'appelaient du nom de son père,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] » (*Luc* 1:59). L'enfant a une semaine et n'a pas encore reçu son nom. Le mot (*paidion* / παιδίον) est un diminutif de *pais*, « enfant ». Un auteur grec le fait aller jusqu'à sept ans.
 
 La limite n'est pas stricte. La fille que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] relève a douze ans (*Marc* 5:42), et il dit d'elle : « *Le* paidion *n'est pas mort, il dort* » (*Marc* 5:39). En grec, le mot est neutre, ni masculin ni féminin. Il vaut pour une fille comme pour un garçon.
 
@@ -22,7 +22,7 @@ Le deuxième chapitre de *Matthieu* le répète neuf fois, toujours pour [[Yeshu
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *paidion* rend d'abord (*yèlèd* / יֶלֶד | *paidion* / παιδίον), l'enfant : 30 fois sur 72 emplois comparés. Puis vient *naʿař*, le jeune, 19 fois.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] disait : « *Me voici, moi et les* yəlādīm *que* **YHWH** *m'a donnés* » (*Ésaïe* 8:18). La lettre aux Hébreux met cette phrase dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Me voici, moi et les* paidia qu'**ʾĔlohīm** *m'a donnés* » (*Hébreux* 2:13). Les enfants, ce sont alors ceux qu'il appelle ses frères.
+[[Yeshaʿyahu|YəshaʿYāhū]] disait : « *Me voici, moi et les* yəlādīm *que* **YHWH** *m'a donnés* » (*Ésaïe* 8:18). La lettre aux Hébreux met cette phrase dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Me voici, moi et les* paidia qu'**ʾĔlohīm** *m'a donnés* » (*Hébreux* 2:13). Les enfants, ce sont alors ceux qu'il appelle ses frères.
 
 ### Appeler des adultes ainsi
 

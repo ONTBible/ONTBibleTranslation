@@ -15,7 +15,7 @@ Das Hebräische der Bibel aber verwendet dieses Wort nie für den Baum. Es sagt 
 
 ## Unter den Palmen
 
-Denk an einen Weg im Sand. Man geht, dann sieht man Palmen: Dort gibt es Wasser. So kommt [[Yisraʾel|Yisřāʾél]] in [[ʾElim|ʾÉlim]] an, wo zwölf Quellen und „*siebzig Palmen*“ warten (*Exodus* 15:27).
+Denk an einen Weg im Sand. Man geht, dann sieht man Palmen: Dort gibt es Wasser. So kommt [[Yisraʾel|YisřāʾÉl]] in [[ʾElim|ʾÉlim]] an, wo zwölf Quellen und „*siebzig Palmen*“ warten (*Exodus* 15:27).
 
 Ein Ort namens „Palme“ ist wohl ==eine Oase==. Welche? Man hat die von al-Dschauf vorgeschlagen, im Norden Arabiens. Andere bleiben vorsichtig: Der Ort ist unbekannt.
 
@@ -34,3 +34,5 @@ Das Haus: [[Yoqtān]], der Vater; [[ʿÉvèř]], der Großvater. Die Nachbarn in
 ## Source
 
 1853 · דִּקְלָה
+
+Nature : personne · lieu

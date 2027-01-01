@@ -13,7 +13,7 @@
 
 Un hombre agraviado llama a los dioses y a los hombres como testigos: ese es el uso griego de (*diamarturomai* / διαμαρτύρομαι). El verbo contiene la idea del testigo, *martus*. Habla de una palabra grave, pronunciada delante de alguien que podrá confirmarla.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 22 de los 30 usos corresponden a un solo verbo, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), atestiguar. [[Mosheh|Moshèh]] lo usa ante [[Yisraʾel|Yisřāʾél]]: «*Pongo hoy por testigos contra ustedes a los* **shāmayim** *y* a la **ʾèřèts**» (*Deuteronomio* 4:26). ==Es una advertencia, y compromete.==
+En la Septuaginta, la traducción griega de la Biblia hebrea, 22 de los 30 usos corresponden a un solo verbo, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), atestiguar. [[Mosheh|Moshèh]] lo usa ante [[Yisraʾel|YisřāʾÉl]]: «*Pongo hoy por testigos contra ustedes a los* **shāmayim** *y* a la **ʾèřèts**» (*Deuteronomio* 4:26). ==Es una advertencia, y compromete.==
 
 ### Advertir
 

@@ -1,4 +1,4 @@
-# Zəkhařyāh, standing to the left of ʿÈzřāʾ
+# ZəkhařYāh, standing to the left of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
 
 ## The next day, a forgotten feast
 
-Zəkhařyāh is the last but one of the seven men on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4).
+ZəkhařYāh is the last but one of the seven men on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4).
 
 On the day after this reading, the heads of families come back to study the book. They find in it that people must live in shelters made of branches, in that month. Everyone goes out to cut olive, myrtle and palm (*Nehemiah* 8:15). It had not been done like this since the time of [[Yehoshuaʿ-fils-de-Nun|Yéshūaʿ]], son of [[Nun|Nūn]], says the text (*Nehemiah* 8:17).
 
@@ -23,23 +23,23 @@ On the day after this reading, the heads of families come back to study the book
 
 17 other people bear it.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh of the family of ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh of the family of Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh of the family of ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, leader under Yəhōshāfāt]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, sent to ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, son of ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, son of Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, son of Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, son of Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, son of Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, son of the Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, trumpet player at the celebration]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, father of ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, overseer of the work on the Temple]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh of the family of ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh of the family of Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh of the family of ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, leader under Yəhōshāfāt]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, sent to ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, son of ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, son of Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, son of Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, son of Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, son of Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, son of Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, son of the Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, trumpet player at the celebration]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, the nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, father of ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, father of Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, overseer of the work on the Temple]]
 
 ## How we know this
 
@@ -53,3 +53,5 @@ On the day after this reading, the heads of families come back to study the book
 — · זְכַרְיָה
 
 Several people bear this name; the number 2148 belongs to all of them.
+
+Nature : personne

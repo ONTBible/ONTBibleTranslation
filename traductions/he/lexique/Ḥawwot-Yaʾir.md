@@ -36,3 +36,5 @@
 ## Source
 
 2334 · חַוֺּת יָאִיר
+
+Nature : lieu

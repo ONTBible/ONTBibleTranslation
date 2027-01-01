@@ -1,4 +1,4 @@
-# Bəřāʾyāh（ベ˘ラーʾヤー）
+# BəřāʾYāh（ベ˘ラーʾヤー）
 
 ## 発音
 
@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Bəřāʾyāh* / בְּרָאיָה)（ベ˘ラーʾヤー）。この名は「Yāhは創造した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*BəřāʾYāh* / בְּרָאיָה)（ベ˘ラーʾヤー）。この名は「Yāhは創造した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 初めの動詞
 
@@ -23,7 +23,7 @@
 
 家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（ʿア˘ダーヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 ## Source
 
 1256 · בְּרָאיָה
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 4821 · מִרְמָה
+
+Nature : personne

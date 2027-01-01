@@ -28,3 +28,5 @@ Did they bring this letter? Did they go back with the answer? It is possible, bu
 G5415 · Φορτουνᾶτος
 
 This name comes to us only from the Greek of the New Testament: Φορτουνᾶτος.
+
+Nature : personne

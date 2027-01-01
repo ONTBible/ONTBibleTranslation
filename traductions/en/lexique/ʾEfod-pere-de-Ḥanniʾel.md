@@ -11,15 +11,15 @@
 
 (*ʾÉfod* / אֵפֹד). It is the same word as the garment of linen and gold that the high **kohén** wears on his shoulders, the ephod (*Exodus* 28:6).
 
-## Father of Ḥannīʾél
+## Father of ḤannīʾÉl
 
-ʾÉfod is of [[Menashsheh|Mənashshèh]], one of the two tribes that came from [[Yosef-fils-de-Yaʿaqov|Yōséf]]. His son [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]] is chosen to divide up [[Kenaʿan|Kənaʿan]] with nine other leaders (*Numbers* 34:23).
+ʾÉfod is of [[Menashsheh|Mənashshèh]], one of the two tribes that came from [[Yosef-fils-de-Yaʿaqov|Yōséf]]. His son [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl]] is chosen to divide up [[Kenaʿan|Kənaʿan]] with nine other leaders (*Numbers* 34:23).
 
 Nothing ties the man to the garment, apart from the word. The text does not tell why he was called this, and it does not name him anywhere else.
 
 ## See also
 
-Son: [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
+Son: [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Son: [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
 ## Source
 
 641 · אֵפֹד
+
+Nature : personne

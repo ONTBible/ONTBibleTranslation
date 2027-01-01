@@ -32,3 +32,5 @@
 ## Source
 
 275 · אֲחֻזָּם
+
+Nature : personne

@@ -17,7 +17,7 @@ The (*ous* / οὖς) is the ear. The Greeks saw ears on jugs and cups too: thos
 
 ### Really hearing
 
-In the Septuagint, the Greek translation of the Hebrew Bible, it almost always stands for (*ʾozèn* / אֹזֶן | *ous* / οὖς), in 136 of the 143 uses compared. The ear can be there and not hear. [[Yirmeyahu|Yiřməyāhū]] says of his people: “*their* ʾozèn *is uncircumcised, they cannot pay attention*” (*Jeremiah* 6:10).
+In the Septuagint, the Greek translation of the Hebrew Bible, it almost always stands for (*ʾozèn* / אֹזֶן | *ous* / οὖς), in 136 of the 143 uses compared. The ear can be there and not hear. [[Yirmeyahu|YiřməYāhū]] says of his people: “*their* ʾozèn *is uncircumcised, they cannot pay attention*” (*Jeremiah* 6:10).
 
 [[Stefanos]] takes up the image in front of his judges: “*uncircumcised in* **lév** *and in* ōsin” (*Acts of the Apostles* 7:51). A few verses later, they stop their *ōta* (*Acts of the Apostles* 7:57).
 

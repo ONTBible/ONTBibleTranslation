@@ -22,7 +22,7 @@
 
 家：[[ʾEḥud|ʾÉḥūd]]（エーʿフーㇳ゙）、父かもしれません。
 
-兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（ʿウッザーʾ）、[[ʾAḥiḥud|ʾĂḥīḥud]]（ア˘ʿヒーʿフㇳ゙）。
+兄弟：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（ʿウッザーʾ）、[[ʾAḥiḥud|ʾĂḥīḥud]]（ア˘ʿヒーʿフㇳ゙）。
 
 ## 同じ名の人
 
@@ -44,3 +44,5 @@
 — · גֵּרָא
 
 この名を持つ人は何人もいます。1617番は、その全員に共通の番号です。
+
+Nature : personne

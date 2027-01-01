@@ -26,7 +26,7 @@ In *1 Chronicles* 7:13, the same list comes back, but the fourth son is named Sh
 
 House: [[Naftali|Naftālī]], the father.
 
-Brothers: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] and [[Yetser-fils-de-Naftali|Yétsèř]].
+Brothers: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]] and [[Yetser-fils-de-Naftali|Yétsèř]].
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Brothers: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] and [
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

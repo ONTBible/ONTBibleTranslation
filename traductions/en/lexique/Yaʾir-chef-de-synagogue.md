@@ -66,3 +66,5 @@ Three other people bear it.
 G2383 · Ἰάϊρος
 
 Dictionaries list this name under number 2971: six of its nine uses are Yāʾīř son of Mənashshèh. The leader of the synagogue does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰάϊρος. Identifying it with *Yāʾīř* is the usual reading, but Greek does not distinguish alef from ayin, and *Yāʿīř*, he will wake, remains possible.
+
+Nature : personne

@@ -18,7 +18,7 @@ Filón de Alejandría, en el siglo I, lo entendía como «el pueblo que lame». 
 
 Lo que se sabe tiene que ver con el país. Los exploradores enviados por [[Mosheh|Moshèh]] lo dicen en Números 13:29, «[[ʿAmaleq|ʿĂmāléq]] *habita en el país del mediodía*». Es ==el Néguev y el desierto que lo sigue==, entre [[Kenaʿan|Kənaʿan]] y [[Mitsřayim]].
 
-Son sobre todo gente de rebaños y de golpes de mano. Suben con sus camellos y sus tiendas cuando las cosechas de [[Yisraʾel|Yisřāʾél]] están maduras, y no dejan nada tras de sí (Jueces 6:3-5). Pero tienen también una ciudad, que el rey [[Shaʾul-fils-de-Qish|Shāʾūl]] viene a atacar (1 Samuel 15:5).
+Son sobre todo gente de rebaños y de golpes de mano. Suben con sus camellos y sus tiendas cuando las cosechas de [[Yisraʾel|YisřāʾÉl]] están maduras, y no dejan nada tras de sí (Jueces 6:3-5). Pero tienen también una ciudad, que el rey [[Shaʾul-fils-de-Qish|Shāʾūl]] viene a atacar (1 Samuel 15:5).
 
 ## Un nombre que llega demasiado pronto
 
@@ -32,7 +32,7 @@ Los antiguos lectores lo habían visto. Rashi, en el siglo XI, lo escribe en una
 
 En el Génesis son solo una etapa. Pero viven ==en el camino por donde se saldrá de [[Mitsrayim|Mitsřayim]]==.
 
-Cuando [[Yisraʾel|Yisřāʾél]] acaba de cruzar el mar, son los primeros en atacarlo, en [[Refidim|Řəfīdīm]] (Éxodo 17:8). El Deuteronomio dice cómo: cortaron ==la cola de la columna==, a los rezagados, «*cuando estabas agotado y sin fuerzas*» (Deuteronomio 25:18). El verbo está sacado de la palabra «cola».
+Cuando [[Yisraʾel|YisřāʾÉl]] acaba de cruzar el mar, son los primeros en atacarlo, en [[Refidim|Řəfīdīm]] (Éxodo 17:8). El Deuteronomio dice cómo: cortaron ==la cola de la columna==, a los rezagados, «*cuando estabas agotado y sin fuerzas*» (Deuteronomio 25:18). El verbo está sacado de la palabra «cola».
 
 ## Ver también
 
@@ -54,3 +54,5 @@ Los que los golpean: [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[�
 6003 · עֲמָלֵקִי
 
 Este nombre se lee en *Génesis* 14:7.
+
+Nature : peuple

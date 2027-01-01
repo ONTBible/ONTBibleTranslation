@@ -34,11 +34,11 @@
 另有九个人也叫这个名字。
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（海¯纳¯恩），圣殿仆役的祖先]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（海¯纳¯恩），名字排在 Pəlatyāh（珀拉特雅¯°）后面的首领]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（海¯纳¯恩），名字排在 PəlatYāh（珀拉特雅¯°）后面的首领]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（海¯纳¯恩），Maʿăkhāh（玛亚˘桦¯°）的孩子]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān（海¯纳¯恩），ʾĀtsél（阿¯采勒）的儿子]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān（海¯纳¯恩），Shāshāq（沙¯沙¯刻）的儿子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（海¯纳¯恩），Yigdalyāhū（易格达勒雅¯胡¯）的儿子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（海¯纳¯恩），YigdalYāhū（易格达勒雅¯胡¯）的儿子]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān（海¯纳¯恩），Zakkūř（扎克库¯尔）的儿子]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān（海¯纳¯恩），讲解 tōřāh（托¯喇¯°）的人]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（海¯纳¯恩），在 ʿĀnān（亚¯纳¯恩）前面签名的人]]
@@ -55,3 +55,5 @@
 G452 · Ἅννας
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

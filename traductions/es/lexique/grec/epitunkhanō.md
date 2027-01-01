@@ -13,7 +13,7 @@ Dar en el blanco al que se apuntaba: el griego dice (*epitunkhanō* / ἐπιτ�
 
 Dos veces, lo que se obtuvo estaba prometido. [[ʾAvraham|ʾAvřāhām]], «*después de tener paciencia,* epetukhen *la promesa*» (*Hebreos* 6:15). Otros, más adelante, «epetukhon *promesas*» por la confianza (*Hebreos* 11:33).
 
-El verbo sirve también para decir el fracaso. «*Lo que* [[Yisraʾel|Yisřāʾél]] *busca, eso no lo* epetukhen», escribe [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romanos* 11:7). Y la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les dice a los que codician y se pelean: «*ustedes no pueden* epitukhein» (*Santiago* 4:2).
+El verbo sirve también para decir el fracaso. «*Lo que* [[Yisraʾel|YisřāʾÉl]] *busca, eso no lo* epetukhen», escribe [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romanos* 11:7). Y la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] les dice a los que codician y se pelean: «*ustedes no pueden* epitukhein» (*Santiago* 4:2).
 
 ## Cómo lo sabemos
 

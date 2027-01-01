@@ -17,21 +17,21 @@
 
 ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）は、[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）の六人の息子のうち、最初に名が挙がる人です（*歴代誌上* 8:38と9:44）。王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の子孫の一覧は、この六人で終わります。
 
-同じ名のもう一人は[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|王の家の長]]で、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）と[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の戦いのときに殺されます（*歴代誌下* 28:7）。二人のつながりは知られていません。
+同じ名のもう一人は[[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|王の家の長]]で、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）と[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の戦いのときに殺されます（*歴代誌下* 28:7）。二人のつながりは知られていません。
 
 ## あわせて読む
 
 家：父[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）。
 
-兄弟：[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|Shəʿařyāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
+兄弟：[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|ShəʿařYāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀḥāz（アーʿハーㇲ゙）の家の長]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、NəʿařYāh（ネ˘ʿアㇽヤー）の息子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · עַזְרִיקָם
 
 この名を持つ人は何人もいます。5840番は、その全員に共通の番号です。
+
+Nature : personne

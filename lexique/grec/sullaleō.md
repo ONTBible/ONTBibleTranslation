@@ -11,7 +11,7 @@
 
 Parler seul ne suffit pas : il faut être au moins deux. (*Sullaleō* / συλλαλέω) est fait de *sun*, « avec », et de *laleō*, « parler ». On s'entretient, on échange.
 
-Sur la montagne, trois disciples voient [[Mosheh|Moshèh]] et [[ʾEliyyahu|ʾÉliyyāhū]] « sullalountes *avec lui* », avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 17:3). *Luc* est le seul à donner le sujet de l'entretien : son départ, qu'il allait accomplir à [[Yerushalayim|Yəřūshālayim]] (*Luc* 9:31).
+Sur la montagne, trois disciples voient [[Mosheh|Moshèh]] et [[ʾEliyyahu|ʾÉliYYāhū]] « sullalountes *avec lui* », avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 17:3). *Luc* est le seul à donner le sujet de l'entretien : son départ, qu'il allait accomplir à [[Yerushalayim|Yəřūshālayim]] (*Luc* 9:31).
 
 Dans la synagogue, après la sortie d'un *daimonion*, les gens stupéfaits « sunelaloun *les uns avec les autres* » (*Luc* 4:36).
 

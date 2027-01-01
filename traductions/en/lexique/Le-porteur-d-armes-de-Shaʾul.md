@@ -28,3 +28,5 @@ His master: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Another who was asked for the sa
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

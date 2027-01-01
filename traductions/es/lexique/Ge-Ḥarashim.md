@@ -17,7 +17,7 @@
 
 ## El nombre explicado
 
-A [[Yoʾav-fils-de-Serayah|Yōʾāv]], hijo de [[Serayah-fils-de-Qenaz|Səřāyāh]], se lo llama «*padre de Gé Ḥăřāshīm, porque eran artesanos*» (*1 Crónicas* 4:14). El «padre» de un lugar es probablemente el antepasado de la gente que vive en él. ==Todo un valle vive del mismo oficio, y el oficio se convierte en su nombre.==
+A [[Yoʾav-fils-de-Serayah|Yōʾāv]], hijo de [[Serayah-fils-de-Qenaz|SəřāYāh]], se lo llama «*padre de Gé Ḥăřāshīm, porque eran artesanos*» (*1 Crónicas* 4:14). El «padre» de un lugar es probablemente el antepasado de la gente que vive en él. ==Todo un valle vive del mismo oficio, y el oficio se convierte en su nombre.==
 
 Siglos más tarde, hay gente que vuelve de [[Bavel|Bāvèl]]. Los de [[Binyamin|Binyāmin]] se instalan en sus antiguas aldeas. La última de la lista es «[[Lod]] *y [[ʾOno|ʾŌnō]], el valle de los artesanos*» (*Nehemías* 11:35). [[Lod]] está en la llanura, entre [[Yerushalayim|Yəřūshālayim]] y el mar. El valle debe de estar por ese lado.
 
@@ -34,3 +34,5 @@ El que llaman su padre: [[Yoʾav-fils-de-Serayah|Yōʾāv]]. La aldea vecina: [[
 ## Source
 
 2798 · גֵּיא חֲרָשִׁים
+
+Nature : lieu

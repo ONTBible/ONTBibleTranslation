@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay（艾勒约¯蔼纳伊），Nəʿařyāh（讷亚尔雅¯°）的儿子
+# ʾÈlYōʿénay（艾勒约¯蔼纳伊），NəʿařYāh（讷亚尔雅¯°）的儿子
 
 ## 读音
 
@@ -9,31 +9,31 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）。这个名字的意思是“我的眼睛望着 **YHWH**”。
+（*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）。这个名字的意思是“我的眼睛望着 **YHWH**”。
 
 ## 七个儿子的父亲
 
 有一首诗歌说的和这个名字一样：仆人望着主人的手，“*我们的眼睛也这样望着 **YHWH***”（*诗篇* 123:2）。
 
-[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）有三个儿子，ʾÈlyōʿénay（艾勒约¯蔼纳伊）是长子，至少名单上他写在第一个（*历代志上* 3:23）。他自己有七个儿子，从 [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（荷¯达邬雅¯°）到 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯；*历代志上* 3:24）。==[[Dawid|Dāwid]]（达¯威德）后代的名单，到他们就结束了。==写*历代志*的人知道的，或者愿意写出来的，最后就是这几个。
+[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（讷亚尔雅¯°）有三个儿子，ʾÈlYōʿénay（艾勒约¯蔼纳伊）是长子，至少名单上他写在第一个（*历代志上* 3:23）。他自己有七个儿子，从 [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（荷¯达邬雅¯°）到 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯；*历代志上* 3:24）。==[[Dawid|Dāwid]]（达¯威德）后代的名单，到他们就结束了。==写*历代志*的人知道的，或者愿意写出来的，最后就是这几个。
 
 ## 另见
 
-家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）。
+家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（讷亚尔雅¯°）。
 
-兄弟：[[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]（希兹季伊雅¯°）和 [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]（亚兹哩¯喀¯姆）。
+兄弟：[[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]]（希兹季伊雅¯°）和 [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]]（亚兹哩¯喀¯姆）。
 
-儿女：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（珀拉¯雅¯°）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
+儿女：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（珀拉¯雅¯°）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlYōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlYōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@
 — · אֶלְיוֹעֵינַי
 
 叫这个名字的不止一个人；编号 454 是他们共用的。
+
+Nature : personne

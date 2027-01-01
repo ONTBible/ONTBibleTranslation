@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 G2195 · Ζακχαῖος
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

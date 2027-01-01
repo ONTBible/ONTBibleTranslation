@@ -33,6 +33,10 @@ Alors **YHWH** « *respira l'odeur apaisante* » (*Genèse* 8:21). Écoute l'h
 
 « *Prends ton fils, ton unique, celui que tu aimes, [[Yitsḥaq|Yitsḥāq]]… et fais-le monter là en ==**ʿolāh**==* » (*Genèse* 22:2). En hébreu, le verbe et le nom sont le même mot : *wə-haʿăléhū… lə-ʿolāh*. Ce jour-là, c'est un bélier qui monte à la place du fils (*Genèse* 22:13).
 
+## Le pluriel
+
+Au pluriel : **ʿolōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 287 fois, comptées une par une.
@@ -40,9 +44,6 @@ Alors **YHWH** « *respira l'odeur apaisante* » (*Genèse* 8:21). Écoute l'h
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *holokautōma*, « brûlé en entier », 158 fois sur les 165 emplois alignés.
 - [*Trésor de la langue française*, à l'entrée « holocauste »](https://www.cnrtl.fr/definition/holocauste), pour l'origine du mot français et son emploi au vingtième siècle.
 
-## Formes
-
-ʿoloth
 
 ## Source
 

@@ -21,7 +21,7 @@ El sol, en griego, es (*hēlios* / ἥλιος). El latín *sol*, que es tambié
 
 ### Cuando se apaga
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo pone para (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος) en 124 de los 133 usos comparados. Es la palabra que se encuentra en [[Yoʾel|Yōʾél]], a quien cita [[Kefaʾ|Kéfāʾ]]: «*el* hēlios *se cambiará en tiniebla y la luna en sangre*» (*Hechos de los Apóstoles* 2:20; *Joel* 3:4 (2:31)).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo pone para (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος) en 124 de los 133 usos comparados. Es la palabra que se encuentra en [[Yoʾel|YōʾÉl]], a quien cita [[Kefaʾ|Kéfāʾ]]: «*el* hēlios *se cambiará en tiniebla y la luna en sangre*» (*Hechos de los Apóstoles* 2:20; *Joel* 3:4 (2:31)).
 
 El *Apocalipsis*, que lo emplea trece veces, termina con una ciudad donde ya no hace falta. Ella «*no necesita del* hēliou *ni de la luna para que la alumbren, porque la* **Kāvōd** *de* **ʾĔlohīm** *la ha iluminado*» (*Apocalipsis* 21:23).
 

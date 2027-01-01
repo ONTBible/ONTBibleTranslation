@@ -37,3 +37,5 @@ La isla: [[Kupros]]. El otro extremo de la isla: [[Pafos]]. Los viajeros: [[Barn
 G4529 · Σαλαμίς
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

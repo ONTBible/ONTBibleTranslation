@@ -9,11 +9,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mattənay* / מַתְּנַי）（玛特忒纳伊）是 Mattanyāh（玛特塔恩雅¯°）的简短形式，意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+（*Mattənay* / מַתְּנַי）（玛特忒纳伊）是 MattanYāh（玛特塔恩雅¯°）的简短形式，意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
 
 ## 在一节的中间
 
-这里写了 [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族的三个人：[[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh]]（玛特塔恩雅¯°）、Mattənay（玛特忒纳伊）和 [[Yaʿaso|Yaʿăsō]]（雅亚˘索¯；*以斯拉记* 10:37）。Mattənay（玛特忒纳伊）是他家族里因为娶外族女人被登记的第十一个。往上四节，[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（海¯舒姆）家族里也有一个[[Mattenay-de-la-famille-de-Ḥashum|同名]]的人。要是没有家族的名字，就分不清他们。
+这里写了 [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族的三个人：[[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh]]（玛特塔恩雅¯°）、Mattənay（玛特忒纳伊）和 [[Yaʿaso|Yaʿăsō]]（雅亚˘索¯；*以斯拉记* 10:37）。Mattənay（玛特忒纳伊）是他家族里因为娶外族女人被登记的第十一个。往上四节，[[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（海¯舒姆）家族里也有一个[[Mattenay-de-la-famille-de-Ḥashum|同名]]的人。要是没有家族的名字，就分不清他们。
 
 ## 同名的人
 
@@ -34,3 +34,5 @@
 — · מַתְּנַי
 
 叫这个名字的不止一个人；编号 4982 是他们共用的。
+
+Nature : personne

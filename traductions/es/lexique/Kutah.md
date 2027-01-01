@@ -34,3 +34,5 @@ Es Tell Ibrahim, en Irak, a unos cuarenta kilómetros de [[Bavel|Bāvèl]], al s
 ## Source
 
 3575 · כּוּתָה
+
+Nature : lieu

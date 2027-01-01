@@ -12,7 +12,7 @@
 
 ## The **Shém**
 
-(*Yəřūshālayim* / יְרוּשָׁלַיִם), which English calls Jerusalem. The name is ==older than [[Yisraʾel|Yisřāʾél]]==. It can already be recognized, around the 19th century BCE, in texts from [[Mitsrayim|Mitsřayim]] that curse foreign cities and kings. In the 14th, its prince writes to the pharaoh, and his tablets say *Urusalim*.
+(*Yəřūshālayim* / יְרוּשָׁלַיִם), which English calls Jerusalem. The name is ==older than [[Yisraʾel|YisřāʾÉl]]==. It can already be recognized, around the 19th century BCE, in texts from [[Mitsrayim|Mitsřayim]] that curse foreign cities and kings. In the 14th, its prince writes to the pharaoh, and his tablets say *Urusalim*.
 
 Its meaning is debated, and the ONT does not decide. Most often people read in it *yāřāh* — ==to lay a foundation== — and *shālém*. But *shālém* can be two things: the word for what is whole, the one in **shālōm**, or the name of a god, [[Shalem]], whose birth is told on the tablets of Ugarit. ==The foundation of Shālém==, or ==the foundation of what is whole==: scholars favor the first reading, and the name can let us hear both.
 
@@ -24,7 +24,7 @@ One ==goes up== to it, says the Hebrew. The city stands on a ridge of the mounta
 
 ==The border between two tribes passes right under its walls.== Joshua 15:8 has it run along the bottom of the valley of [[Hinnom]], “*up to the shoulder of the* [[Yevousi|Yəvūsī]], *to the south — that is Yəřūshālayim*”. The city is counted with [[Binyāmin]] and touches [[Yehudah|Yəhūdāh]].
 
-Before it belongs to [[Yisraʾel|Yisřāʾél]], it belongs to others. *Judges* 19:10 still calls it [[Yevousi|Yəvūs]], the city of the [[Yevousi|Yəvūsī]]; a man of [[Lewi|Léwī]] passes in front of it in the evening and refuses to sleep there, ==because it is foreign==.
+Before it belongs to [[Yisraʾel|YisřāʾÉl]], it belongs to others. *Judges* 19:10 still calls it [[Yevousi|Yəvūs]], the city of the [[Yevousi|Yəvūsī]]; a man of [[Lewi|Léwī]] passes in front of it in the evening and refuses to sleep there, ==because it is foreign==.
 
 And the first time the text names it, its king is called [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] — ==“my lord is **tsèdèq**”== (Joshua 10:1). Genesis had already met, at [[Shālém]], a king named [[Malkī-Tsèdèq]]. ==The text does not connect the two names.== It lets them answer each other.
 
@@ -36,7 +36,7 @@ It is [[Dāwid]] who takes it from the [[Yevousi|Yəvūsī]] and makes it his ci
 
 And it is the object of a verb we did not expect. Isaiah 65:18 says: “*I* bōřéʾ *Yəřūshālayim as a rejoicing*” — the *bāřāʾ* of the first verse of the corpus, the one that has only **ʾĔlohīm** as its subject. ==The city is orchestrated as the **shāmayim** and the **ʾèřèts** were.==
 
-Exile does not make it forgotten: it makes people look toward it. [[Dāniyyéʾl]], in [[Bāvèl]], prays three times a day, his windows open “*toward Yəřūshālayim*” (Daniel 6:11 (6:10)). The Aramaic of this book writes its name *Yəřūshəlèm*.
+Exile does not make it forgotten: it makes people look toward it. [[DāniyyÉʾl]], in [[Bāvèl]], prays three times a day, his windows open “*toward Yəřūshālayim*” (Daniel 6:11 (6:10)). The Aramaic of this book writes its name *Yəřūshəlèm*.
 
 ## In the Bəsōřōth
 
@@ -80,3 +80,5 @@ Yeroushalayim · Yerushalaim
 3389 · יְרוּשָׁלַיִם
 G2419 · Ἰερουσαλήμ
 G2414 · Ἱεροσόλυμα
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 ## A name, a seal
 
-Řəḥōv is known only by his seal. He is the tenth of the [[Lewi|Ləwiyyim]] who pledge themselves in writing, between [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] and [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemiah* 10:12 (10:11)).
+Řəḥōv is known only by his seal. He is the tenth of the [[Lewi|Ləwiyyim]] who pledge themselves in writing, between [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] and [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] (*Nehemiah* 10:12 (10:11)).
 
 Long before, another [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] had as his son [[Hadadʿezer|Hădadʿèzèř]], a **mèlèkh** whom [[Dawid|Dāwid]] defeated (*2 Samuel* 8:3). The [[Lewi|Léwī]] and this man from the land of [[ʾAram|ʾĂřām]] have only the name in common.
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · רְחוֹב
 
 Several people bear this name; the number 7340 belongs to all of them.
+
+Nature : personne

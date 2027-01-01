@@ -30,3 +30,5 @@ Der Sohn: [[Ḥushim-fils-d-ʾAḥer|Ḥushim]].
 ## Source
 
 313 · אַחֵר
+
+Nature : personne

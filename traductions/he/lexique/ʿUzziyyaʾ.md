@@ -27,3 +27,5 @@
 ## Source
 
 5814 · עֻזִּיָּא
+
+Nature : personne

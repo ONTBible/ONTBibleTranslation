@@ -11,7 +11,7 @@
 
 Uno apoya una cosa contra otra, o hace que se incline el platillo de una balanza. Cuando son personas, se inclinan hacia alguien y se ponen de su lado: (*prosklinomai* / προσκλίνομαι).
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] aconseja prudencia a los que quieren matar a los **shəlīḥīm**. Les recuerda a [[Teudas|Theudas]], que decía ser alguien, «*a quien* proseklithē *un número de hombres, unos cuatrocientos*» (*Hechos de los Apóstoles* 5:36). A [[Teudas|Theudas]] lo mataron, y todos los que le hacían caso se dispersaron.
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] aconseja prudencia a los que quieren matar a los **shəlīḥīm**. Les recuerda a [[Teudas|Theudas]], que decía ser alguien, «*a quien* proseklithē *un número de hombres, unos cuatrocientos*» (*Hechos de los Apóstoles* 5:36). A [[Teudas|Theudas]] lo mataron, y todos los que le hacían caso se dispersaron.
 
 ## Cómo lo sabemos
 

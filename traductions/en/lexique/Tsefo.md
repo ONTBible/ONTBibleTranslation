@@ -37,3 +37,5 @@ Brothers: [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Gaʿtam|Gaʿtām]], [[Qenaz
 ## Source
 
 6825 · צְפוֹ
+
+Nature : personne

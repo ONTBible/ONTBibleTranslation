@@ -32,3 +32,5 @@ Sister: [[Givʿaʾ|Givʿāʾ]].
 ## Source
 
 4343 · מַכְבֵּנָה
+
+Nature : personne · lieu

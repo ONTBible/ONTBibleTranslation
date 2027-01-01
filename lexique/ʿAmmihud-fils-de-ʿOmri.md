@@ -31,8 +31,8 @@ Son fils : [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]].
 Quatre autres personnes le portent.
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd, fils de Laʿdān]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, père de Pədahʾél]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, père de Shəmūʾél]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, père de PədahʾÉl]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, père de ShəmūʾÉl]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd, père de Talmay]]
 
 ## D'où nous le savons
@@ -46,3 +46,5 @@ Quatre autres personnes le portent.
 — · עַמִּיהוּד
 
 Plusieurs personnes portent ce nom ; le numéro 5989 est le leur à toutes.
+
+Nature : personne

@@ -19,7 +19,7 @@ En tiempos de [[Dawid|Dāwid]], los **kohănīm**, los que sirven en el santuari
 
 ## Después de Bāvèl
 
-A la vuelta de [[Bavel|Bāvèl]], la primera familia de **kohănīm** contada es la de [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], «*de la casa de Yéshūaʿ*»: 973 hombres (*Esdras* 2:36; *Nehemías* 7:39). Esa casa es quizá la del noveno grupo. Pero también puede tener su nombre de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** que conduce la vuelta con [[Zerubbavel|Zəřubbāvèl]].
+A la vuelta de [[Bavel|Bāvèl]], la primera familia de **kohănīm** contada es la de [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]], «*de la casa de Yéshūaʿ*»: 973 hombres (*Esdras* 2:36; *Nehemías* 7:39). Esa casa es quizá la del noveno grupo. Pero también puede tener su nombre de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** que conduce la vuelta con [[Zerubbavel|Zəřubbāvèl]].
 
 La misma pregunta se plantea más tarde. Cuatro **kohănīm** se casaron con extranjeras, y el libro los llama «*de los hijos de Yéshūaʿ, hijo de [[Yehotsadaq|Yōtsādāq]]*» (*Esdras* 10:18). Ahora bien, el gran **kohén** de la vuelta tiene justamente un padre de ese nombre (*Esdras* 3:8). Así que el texto piensa probablemente en él. Los cuatro hombres prometen despedir a sus mujeres, y dan un carnero por su falta (*Esdras* 10:19).
 
@@ -29,9 +29,9 @@ Otras ocho personas lo llevan.
 
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ de la familia de Paḥath Mōʾāv]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, repartidor en las ciudades de los kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, hijo de ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, hijo de ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, hijo de ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, hijo de Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, hijo de QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, padre de Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, padre de ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]
@@ -47,3 +47,5 @@ Otras ocho personas lo llevan.
 — · יֵשׁוּעַ
 
 Varias personas llevan este nombre; el número 3442 es el de todas ellas.
+
+Nature : personne

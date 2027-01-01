@@ -19,7 +19,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea sobre todo 
 
 ### «Que tu **Shém** sea apartado»
 
-«*Padre nuestro que estás en los* **shāmayim**, hagiasthētō *tu* **Shém**» (*Mateo* 6:9). «Santificado sea tu nombre» se ha vuelto tan familiar que ya no se oye. Con eso nadie vuelve mejor el **Shém**: se pide que sea tratado como lo que está aparte. En el libro de [[Yeḥezqeʾl|Yəḥèzqéʾl]], **YHWH** dice que lo hará él mismo, con el verbo *qādash*, para su **Shém** profanado entre los **gōyim** (*Ezequiel* 36:23).
+«*Padre nuestro que estás en los* **shāmayim**, hagiasthētō *tu* **Shém**» (*Mateo* 6:9). «Santificado sea tu nombre» se ha vuelto tan familiar que ya no se oye. Con eso nadie vuelve mejor el **Shém**: se pide que sea tratado como lo que está aparte. En el libro de [[Yeḥezqeʾl|YəḥèzqÉʾl]], **YHWH** dice que lo hará él mismo, con el verbo *qādash*, para su **Shém** profanado entre los **gōyim** (*Ezequiel* 36:23).
 
 ### Apartado para ser enviado
 

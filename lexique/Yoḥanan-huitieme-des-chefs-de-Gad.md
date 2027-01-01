@@ -26,12 +26,12 @@ Douze autres personnes le portent.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařYāh]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]]
 
 ## D'où nous le savons
@@ -46,3 +46,5 @@ Douze autres personnes le portent.
 — · יוֹחָנָן
 
 Plusieurs personnes portent ce nom ; le numéro 3076 est le leur à toutes.
+
+Nature : personne

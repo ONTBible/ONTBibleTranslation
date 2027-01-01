@@ -1,4 +1,4 @@
-# Ḥézīř, leader of the people under Nəḥèmyāh
+# Ḥézīř, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · חֵזִיר
 
 Several people bear this name; the number 2387 belongs to all of them.
+
+Nature : personne

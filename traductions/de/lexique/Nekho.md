@@ -15,13 +15,13 @@
 
 Nəkhō verlässt sein Land mit einem Heer. Er zieht hinauf zum [[Prat|Pəřāth]], dem großen Fluss des Nordens, bis zur Stadt [[Karkemish|Kařkəmīsh]] (*2. Chronik* 35:20). *2. Könige* 23:29 sagt, dass er „*gegen*“ den König von [[ʾAssur|ʾAshshūř]] zieht oder „*zu*“ ihm: Das kleine hebräische Wort *ʿal* erlaubt beides. Die Urkunden aus [[Bavel|Bāvèl]] zeigen, dass [[Mitsrayim|Mitsřayim]] damals [[ʾAssur|ʾAshshūř]] unterstützte.
 
-Um dorthin zu kommen, muss er das Land durchqueren. [[Yoʾshiyyahu|Yoʾshiyyāhū]], der **mèlèkh** von [[Yehudah|Yəhūdāh]], zieht aus, um ihm den Weg zu versperren.
+Um dorthin zu kommen, muss er das Land durchqueren. [[Yoʾshiyyahu|YoʾshiYYāhū]], der **mèlèkh** von [[Yehudah|Yəhūdāh]], zieht aus, um ihm den Weg zu versperren.
 
 ## Eine Botschaft vor der Schlacht
 
-Nəkhō will diesen Kampf nicht. Er schickt Boten: „*Was ist zwischen dir und mir, **mèlèkh** von [[Yehudah|Yəhūdāh]]? Nicht gegen dich komme ich heute*“ (*2. Chronik* 35:21). Er fügt hinzu, dass **ʾĔlohīm** ihm gesagt hat, er soll sich beeilen, und dass [[Yoʾshiyyahu|Yoʾshiyyāhū]] sich dem nicht widersetzen darf.
+Nəkhō will diesen Kampf nicht. Er schickt Boten: „*Was ist zwischen dir und mir, **mèlèkh** von [[Yehudah|Yəhūdāh]]? Nicht gegen dich komme ich heute*“ (*2. Chronik* 35:21). Er fügt hinzu, dass **ʾĔlohīm** ihm gesagt hat, er soll sich beeilen, und dass [[Yoʾshiyyahu|YoʾshiYYāhū]] sich dem nicht widersetzen darf.
 
-==Das Buch gibt ihm recht==: Diese Worte kamen „*aus dem Mund von **ʾĔlohīm***“ (*2. Chronik* 35:22). Ein fremder König sagt also die Wahrheit, und der König von [[Yehudah|Yəhūdāh]] hört nicht auf ihn. [[Yoʾshiyyahu|Yoʾshiyyāhū]] verkleidet sich und kommt zum Kampf in die Ebene von [[Megiddo|Məgiddō]]. Bogenschützen treffen ihn. *2. Könige* 23:29 ist kürzer: Nəkhō „*tötete ihn in [[Megiddo|Məgiddō]], sobald er ihn sah*“.
+==Das Buch gibt ihm recht==: Diese Worte kamen „*aus dem Mund von **ʾĔlohīm***“ (*2. Chronik* 35:22). Ein fremder König sagt also die Wahrheit, und der König von [[Yehudah|Yəhūdāh]] hört nicht auf ihn. [[Yoʾshiyyahu|YoʾshiYYāhū]] verkleidet sich und kommt zum Kampf in die Ebene von [[Megiddo|Məgiddō]]. Bogenschützen treffen ihn. *2. Könige* 23:29 ist kürzer: Nəkhō „*tötete ihn in [[Megiddo|Məgiddō]], sobald er ihn sah*“.
 
 ## Er wählt den König von Yəhūdāh aus
 
@@ -33,7 +33,7 @@ An seiner Stelle setzt er einen anderen Sohn ein, ʾÈlyāqīm, und ändert sein
 
 Die Herrschaft von Nəkhō dauert nicht lange. Im vierten Jahr von [[Yehoyaqim|Yəhōyāqīm]] schlägt [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** von [[Bavel|Bāvèl]], sein Heer am Ufer des [[Prat|Pəřāth]], bei [[Karkemish|Kařkəmīsh]] (*Jeremia* 46:2).
 
-Der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] macht daraus ein Spottlied. Man ruft darin: „*Pařʿoh, **mèlèkh** von [[Mitsrayim|Mitsřayim]]: nur Lärm! Er hat den Augenblick verstreichen lassen*“ (*Jeremia* 46:17). Dieser Teil des Liedes sagt den Namen des Königs nicht. Er meint vielleicht Nəkhō, vielleicht einen von denen, die nach ihm kamen.
+Der **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] macht daraus ein Spottlied. Man ruft darin: „*Pařʿoh, **mèlèkh** von [[Mitsrayim|Mitsřayim]]: nur Lärm! Er hat den Augenblick verstreichen lassen*“ (*Jeremia* 46:17). Dieser Teil des Liedes sagt den Namen des Königs nicht. Er meint vielleicht Nəkhō, vielleicht einen von denen, die nach ihm kamen.
 
 *2. Könige* 24:7 erzählt das Ende der Geschichte. Der König von [[Mitsrayim|Mitsřayim]] zieht nicht mehr aus seinem Land aus, denn [[Bavel|Bāvèl]] hat ihm alles genommen, was er bis zum [[Prat|Pəřāth]] besaß.
 
@@ -48,3 +48,5 @@ Der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] macht daraus ein Spottlied. Man ruf
 ## Source
 
 5224 · נְכוֹ
+
+Nature : personne

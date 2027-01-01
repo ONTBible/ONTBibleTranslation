@@ -16,7 +16,7 @@
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*naḥălāh* / נַחֲלָה | *klēronomia* / κληρονομία), “the inheritance”, in 119 of the 141 uses compared. The *naḥălāh* is the share of land that each tribe receives, large or small according to the number of its people (*Numbers* 26:54).
 
-Hebrew also turns the image around. [[Shelomoh|Shəlomoh]] prays to **YHWH** for [[Yisraʾel|Yisřāʾél]]: “*They are your people and your* naḥălāh” (*1 Kings* 8:51). ==The people that receives a share is itself a share.==
+Hebrew also turns the image around. [[Shelomoh|Shəlomoh]] prays to **YHWH** for [[Yisraʾel|YisřāʾÉl]]: “*They are your people and your* naḥălāh” (*1 Kings* 8:51). ==The people that receives a share is itself a share.==
 
 ### Promised, not yet in hand
 

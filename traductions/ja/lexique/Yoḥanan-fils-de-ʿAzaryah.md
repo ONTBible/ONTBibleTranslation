@@ -1,4 +1,4 @@
-# Yōḥānān（ヨーʿハーナーン）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子
+# Yōḥānān（ヨーʿハーナーン）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子
 
 ## 発音
 
@@ -13,15 +13,15 @@
 
 ## 二人のʿĂzařyāh（ʿア˘ザㇽヤー）の間で
 
-Yōḥānān（ヨーʿハーナーン）は**kohănīm**（コハ˘ニーㇺ）の家族の人です。父は[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]（ʿア˘ザㇽヤー）といいます。彼は、同じ名を[[ʿAzaryah-fils-de-Yoḥanan|息子]]につけます（*歴代誌上* 5:35-36 (6:9-10)）。つまり、子どもは祖父の名をもらったのです。
+Yōḥānān（ヨーʿハーナーン）は**kohănīm**（コハ˘ニーㇺ）の家族の人です。父は[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]（ʿア˘ザㇽヤー）といいます。彼は、同じ名を[[ʿAzaryah-fils-de-Yoḥanan|息子]]につけます（*歴代誌上* 5:35-36 (6:9-10)）。つまり、子どもは祖父の名をもらったのです。
 
 [[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の神殿は、まだ新しいころです。節は、このʿĂzařyāh（ʿア˘ザㇽヤー）たちの一人がそこで仕えたと言います。Yōḥānān（ヨーʿハーナーン）自身については、何も言っていません。
 
 ## あわせて読む
 
-家：父[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]（ʿア˘ザㇽヤー）。
+家：父[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]（ʿア˘ザㇽヤー）。
 
-息子：[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（ʿア˘ザㇽヤー）。
+息子：[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]]（ʿア˘ザㇽヤー）。
 
 ## 同じ名の人
 
@@ -32,11 +32,11 @@ Yōḥānān（ヨーʿハーナーン）は**kohănīm**（コハ˘ニーㇺ）
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（ヨーʿハーナーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（ヨーʿハーナーン）、Rēsa（レーサ′）の息子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（ヨーʿハーナーン）、Yōyādāʿ（ヨーヤーダーʿァ）の息子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（ヨーʿハーナーン）、ha-Qātān（ハ＝ʿカーターン）の息子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（ヨーʿハーナーン）、Gād（ガーㇳ゙）の長たちの八番目]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（ヨーʿハーナーン）、Kéfāʾ（ケーファーʾ）の父]]
 
@@ -52,3 +52,5 @@ Yōḥānān（ヨーʿハーナーン）は**kohănīm**（コハ˘ニーㇺ）
 — · יוֹחָנָן
 
 この名を持つ人は何人もいます。3110番は、その全員に共通の番号です。
+
+Nature : personne

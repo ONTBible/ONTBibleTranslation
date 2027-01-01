@@ -50,3 +50,5 @@ Eine weitere Person trägt ihn.
 — · מַחְלָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4244 gehört ihnen allen.
+
+Nature : personne

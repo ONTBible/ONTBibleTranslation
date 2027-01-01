@@ -1,4 +1,4 @@
-# ʿAzzuř, Vater von Yaʾăzanyāh
+# ʿAzzuř, Vater von YaʾăzanYāh
 
 ## Aussprache
 
@@ -15,20 +15,20 @@
 
 ## Am Tor des Ostens
 
-Man kennt ʿAzzuř nur durch seinen Sohn. [[Yeḥezqeʾl|Yəḥèzqéʾl]], in einer Vision nach [[Yerushalayim|Yəřūshālayim]] getragen, sieht fünfundzwanzig Männer am Osttor des Tempels versammelt. Zwei von ihnen erkennt er und nennt sie mit ihrem Vater: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]], Sohn von ʿAzzuř, und [[Pelatyahu|Pəlatyāhū]], Sohn von [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ezechiel* 11:1).
+Man kennt ʿAzzuř nur durch seinen Sohn. [[Yeḥezqeʾl|YəḥèzqÉʾl]], in einer Vision nach [[Yerushalayim|Yəřūshālayim]] getragen, sieht fünfundzwanzig Männer am Osttor des Tempels versammelt. Zwei von ihnen erkennt er und nennt sie mit ihrem Vater: [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]], Sohn von ʿAzzuř, und [[Pelatyahu|PəlatYāhū]], Sohn von [[Benayahu-pere-de-Pelatyahu|BənāYāhū]] (*Ezechiel* 11:1).
 
 Diese Männer führen das Volk, und sie geben ihm schlechten Rat. Der Text sagt nicht, was ʿAzzuř selbst tat.
 
 ## Siehe auch
 
-Der Sohn: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]].
+Der Sohn: [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, Vater von Ḥănanyāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, Vater von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · עַזֻּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5809 gehört ihnen allen.
+
+Nature : personne

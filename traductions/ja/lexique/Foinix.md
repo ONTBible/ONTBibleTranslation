@@ -33,3 +33,5 @@ Foinix（フォイニㇰㇲ′）はふつう、[[Krete|Krētē]]（ㇰレーテ
 ## Source
 
 G5405 · Φοῖνιξ
+
+Nature : lieu

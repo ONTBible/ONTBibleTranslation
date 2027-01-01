@@ -12,13 +12,13 @@
 
 ## ¿Yiddō o Yadday?
 
-El texto hebreo escribe tres letras, ידו, que se pueden leer Yiddō. Una nota de los copistas pide leer Yadday, con una י al final en lugar de la ו. Estas dos letras se confunden fácilmente. El hombre es el quinto de los siete de [[Nevo|Nəvō]] que se casaron con extranjeras, entre [[Zevinaʾ|Zəvīnāʾ]] y [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] (*Esdras* 10:43). Un [[Yiddo-fils-de-Zekharyahu|Yiddō]] más antiguo era jefe de una mitad de tribu bajo [[Dawid|Dāwid]] (*1 Crónicas* 27:21).
+El texto hebreo escribe tres letras, ידו, que se pueden leer Yiddō. Una nota de los copistas pide leer Yadday, con una י al final en lugar de la ו. Estas dos letras se confunden fácilmente. El hombre es el quinto de los siete de [[Nevo|Nəvō]] que se casaron con extranjeras, entre [[Zevinaʾ|Zəvīnāʾ]] y [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl]] (*Esdras* 10:43). Un [[Yiddo-fils-de-Zekharyahu|Yiddō]] más antiguo era jefe de una mitad de tribu bajo [[Dawid|Dāwid]] (*1 Crónicas* 27:21).
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yiddo-fils-de-Zekharyahu|Yiddō, hijo de Zəkhařyāhū]]
+- [[Yiddo-fils-de-Zekharyahu|Yiddō, hijo de ZəkhařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · יִדּוֹ
 
 Varias personas llevan este nombre; el número 3035 es el de todas ellas.
+
+Nature : personne

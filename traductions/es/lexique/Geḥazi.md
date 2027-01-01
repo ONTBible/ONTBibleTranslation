@@ -42,3 +42,5 @@ Su señor: [[ʾĔlīshāʿ]]. Aquel a quien persigue: [[Naʿămān]]. El lugar a
 ## Source
 
 1522 · גֵּיחֲזִי
+
+Nature : personne

@@ -29,3 +29,5 @@ Son: [[Iosekh|Iōsēkh]].
 G2455 · Ἰωδά
 
 This name comes to us only from the Greek of the New Testament: Ἰωδά.
+
+Nature : personne

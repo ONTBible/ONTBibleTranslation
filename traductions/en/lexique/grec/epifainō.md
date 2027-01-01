@@ -10,7 +10,7 @@ At sea, in the middle of a storm, the sky is closed: “*neither sun nor stars* 
 
 The Greeks also use it for the enemy who suddenly comes into view, for a dream, for a god who lets himself be seen.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] announces a rising light come from above, “*to* epifanai *to those who are sitting in the darkness and the shadow of death*” (*Luke* 1:79). The letter to [[Titos|Titos]] keeps this verb of light for something that is not seen with the eyes: “Epefanē, *indeed, the favor* of **ʾĔlohīm**, *which delivers, for all humans*” (*Titus* 2:11).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] announces a rising light come from above, “*to* epifanai *to those who are sitting in the darkness and the shadow of death*” (*Luke* 1:79). The letter to [[Titos|Titos]] keeps this verb of light for something that is not seen with the eyes: “Epefanē, *indeed, the favor* of **ʾĔlohīm**, *which delivers, for all humans*” (*Titus* 2:11).
 
 ## How we know this
 

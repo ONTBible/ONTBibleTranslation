@@ -38,3 +38,5 @@ Surakousaiはシチリア島の東の海岸にあります。[[Korinthos]]（コ
 ## Source
 
 G4946 · Συράκουσαι
+
+Nature : lieu

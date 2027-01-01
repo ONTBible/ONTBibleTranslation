@@ -14,7 +14,7 @@
 
 Pīnon es *ʾallūf*, jefe de clan en [[ʾEdom|ʾĔdōm]], el sexto de una lista de once (*Génesis* 36:41; *1 Crónicas* 1:52).
 
-Mucho después, [[Yisraʾel|Yisřāʾél]] sale de [[Mitsrayim|Mitsřayim]] y rodea el país de [[ʾEdom|ʾĔdōm]]. Una de sus etapas se llama [[Punon|Pūnon]] (*Números* 33:42). En hebreo, los dos nombres se diferencian en una letra. El clan de Pīnon quizá dejó su nombre en ese lugar, o recibió el suyo de él.
+Mucho después, [[Yisraʾel|YisřāʾÉl]] sale de [[Mitsrayim|Mitsřayim]] y rodea el país de [[ʾEdom|ʾĔdōm]]. Una de sus etapas se llama [[Punon|Pūnon]] (*Números* 33:42). En hebreo, los dos nombres se diferencian en una letra. El clan de Pīnon quizá dejó su nombre en ese lugar, o recibió el suyo de él.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Mucho después, [[Yisraʾel|Yisřāʾél]] sale de [[Mitsrayim|Mitsřayim]] y ro
 ## Source
 
 6373 · פִּינֹן
+
+Nature : personne

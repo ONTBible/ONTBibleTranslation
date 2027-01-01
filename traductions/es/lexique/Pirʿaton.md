@@ -15,19 +15,19 @@
 
 ## La ciudad de ʿAvdōn
 
-Piřʿāthōn está en las montañas de [[ʾEfrayim|ʾÈfřayim]], en el centro del país. [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], hijo de [[Hillel|Hillél]], es de allí. Conduce a [[Yisraʾel|Yisřāʾél]] durante ocho años, en el tiempo en que todavía no hay rey. A su familia se la ve de lejos: cuarenta hijos y treinta nietos, «*montados en setenta asnillos*» (*Jueces* 12:14).
+Piřʿāthōn está en las montañas de [[ʾEfrayim|ʾÈfřayim]], en el centro del país. [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], hijo de [[Hillel|Hillél]], es de allí. Conduce a [[Yisraʾel|YisřāʾÉl]] durante ocho años, en el tiempo en que todavía no hay rey. A su familia se la ve de lejos: cuarenta hijos y treinta nietos, «*montados en setenta asnillos*» (*Jueces* 12:14).
 
 Lo entierran en su tierra, «*en Piřʿāthōn, en el país de [[ʾEfrayim|ʾÈfřayim]], en la montaña del [[ʿAmaleq|ʿĂmāléqī]]*» (*Jueces* 12:15). Este último nombre sorprende, porque [[ʿAmaleq|ʿĂmāléq]] es un pueblo del desierto, lejos al mediodía. Quizá gente de ese pueblo vivió allí en otro tiempo. El texto no lo explica.
 
-## La ciudad de Bənāyāh
+## La ciudad de BənāYāh
 
-Más tarde, otro hombre de Piřʿāthōn combate por [[Dawid|Dāwid]]: [[Benayah-de-Pirʿaton|Bənāyāh]], uno de los Treinta (*2 Samuel* 23:30).
+Más tarde, otro hombre de Piřʿāthōn combate por [[Dawid|Dāwid]]: [[Benayah-de-Pirʿaton|BənāYāh]], uno de los Treinta (*2 Samuel* 23:30).
 
 Se busca la ciudad en Farʿata, a unos diez kilómetros de [[Shekhem|Shəkhèm]], cuyo nombre se parece. Es probable, no seguro.
 
 ## Ver también
 
-Sus hombres: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] y [[Benayah-de-Pirʿaton|Bənāyāh]]. La tribu: [[ʾEfrayim|ʾÈfřayim]].
+Sus hombres: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] y [[Benayah-de-Pirʿaton|BənāYāh]]. La tribu: [[ʾEfrayim|ʾÈfřayim]].
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Sus hombres: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] y [[Benayah
 6552 · פִּרְעָתוֹן
 
 El nombre del habitante, *Piřʿāthōnī*, tiene su propio número: 6553.
+
+Nature : lieu

@@ -19,9 +19,9 @@ El hito puede ser también muy antiguo: «prin [[ʾAvraham|ʾAvřāhām]] *llega
 
 ### El «todavía no» del hebreo
 
-La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar veinticuatro usos de *prin*. La mitad corresponde a (*tèřèm* / טֶרֶם | *prin* / πρίν), «antes». Esta palabrita hebrea puede decir que una cosa todavía no ha ocurrido. Es la palabra que se emplea para [[Shemuʾel|Shəmūʾél]], al comienzo de su historia: todavía no conocía a **YHWH** (*1 Samuel* 3:7).
+La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar veinticuatro usos de *prin*. La mitad corresponde a (*tèřèm* / טֶרֶם | *prin* / πρίν), «antes». Esta palabrita hebrea puede decir que una cosa todavía no ha ocurrido. Es la palabra que se emplea para [[Shemuʾel|ShəmūʾÉl]], al comienzo de su historia: todavía no conocía a **YHWH** (*1 Samuel* 3:7).
 
-Cuando [[Kefaʾ|Kéfāʾ]] cita al **nāvīʾ** [[Yoʾel|Yōʾél]], el griego lleva «prin *venga el día de* **YHWH**» (*Hechos de los Apóstoles* 2:20). El hebreo dice ahí otra cosa, *lifné*, «ante la faz de» (*Joel* 3:4 (2:31)).
+Cuando [[Kefaʾ|Kéfāʾ]] cita al **nāvīʾ** [[Yoʾel|YōʾÉl]], el griego lleva «prin *venga el día de* **YHWH**» (*Hechos de los Apóstoles* 2:20). El hebreo dice ahí otra cosa, *lifné*, «ante la faz de» (*Joel* 3:4 (2:31)).
 
 ## Cómo lo sabemos
 

@@ -26,3 +26,5 @@ Nākhōn es quizá el dueño de esa era. También puede ser el nombre del lugar:
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

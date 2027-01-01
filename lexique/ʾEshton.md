@@ -33,3 +33,5 @@ Ses enfants : [[Bet-Rafaʾ|Béth Řāfāʾ]], [[Paseaḥ-fils-de-ʾEshton|Pāsé
 ## Source
 
 850 · אֶשְׁתּוֹן
+
+Nature : personne

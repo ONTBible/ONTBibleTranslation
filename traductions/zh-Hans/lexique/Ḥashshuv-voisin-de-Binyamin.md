@@ -22,7 +22,7 @@
 
 另有三个人也叫这个名字。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv（海什舒¯弗），Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的儿子]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（海什舒¯弗），ʿAzřīqām（亚兹哩¯喀¯姆）的儿子]]
 
@@ -37,3 +37,5 @@
 — · חַשּׁוּב
 
 叫这个名字的不止一个人；编号 2815 是他们共用的。
+
+Nature : personne

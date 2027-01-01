@@ -31,7 +31,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ, Oberhaupt in ʾAyyālōn]]
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ, steht rechts von ʿÈzřāʾ]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, Sohn von Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, Sohn von YōʾÉl]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Drei weitere Personen tragen ihn.
 — · שֶׁמַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 8087 gehört ihnen allen.
+
+Nature : personne

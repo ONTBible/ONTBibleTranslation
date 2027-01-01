@@ -31,3 +31,5 @@
 ## Source
 
 1953 · יְהוֹשָׁמָע
+
+Nature : personne

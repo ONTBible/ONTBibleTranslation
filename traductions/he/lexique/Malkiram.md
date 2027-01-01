@@ -31,3 +31,5 @@
 ## Source
 
 4443 · מַלְכִּירָם
+
+Nature : personne

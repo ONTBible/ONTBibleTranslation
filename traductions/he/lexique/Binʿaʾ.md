@@ -31,3 +31,5 @@
 ## Source
 
 1150 · בִּנְעָא
+
+Nature : personne

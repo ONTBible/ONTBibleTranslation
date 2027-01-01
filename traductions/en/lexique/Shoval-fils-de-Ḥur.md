@@ -27,7 +27,7 @@ Further on, the book places Shōvāl among the “*sons of [[Yehudah-fils-de-Ya�
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 Son: [[ha-Roʾeh|hā-Řoʾèh]].
 
@@ -49,3 +49,5 @@ One other person bears it.
 — · שׁוֹבָל
 
 Several people bear this name; the number 7732 belongs to all of them.
+
+Nature : personne

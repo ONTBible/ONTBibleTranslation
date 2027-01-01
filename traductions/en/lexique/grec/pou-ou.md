@@ -30,7 +30,7 @@ Ancient Greek had another word, *poi*, for direction: to what place? Here *pou* 
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *pou* mostly stands for a family of little words that all ask “where?”. The first is (*ʾayyéh* / אַיֵּה | *pou* / ποῦ), in 42 of the 87 uses compared. When the Hebrew has this word, the Greek almost always puts *pou*.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] calls it out on the bank of the [[Yarden|Yařdén]], with his master's cloak in his hand: “*Where is* **YHWH**, *the* **ʾĔlohīm** *of* [[ʾEliyyahu|ʾÉliyyāhū]] […] *?*” (*2 Kings* 2:14). He strikes the waters, and they part.
+[[ʾElishaʿ|ʾĔlīshāʿ]] calls it out on the bank of the [[Yarden|Yařdén]], with his master's cloak in his hand: “*Where is* **YHWH**, *the* **ʾĔlohīm** *of* [[ʾEliyyahu|ʾÉliYYāhū]] […] *?*” (*2 Kings* 2:14). He strikes the waters, and they part.
 
 ## How we know this
 

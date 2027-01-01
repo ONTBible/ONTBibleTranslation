@@ -28,3 +28,5 @@ Le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] leur commande d'aller chercher la
 ## Source
 
 968 · בִּזְּתָא
+
+Nature : personne

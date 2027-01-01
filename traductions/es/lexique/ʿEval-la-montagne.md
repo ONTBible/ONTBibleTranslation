@@ -43,3 +43,5 @@ La ciudad entre las dos montañas: [[Shekhem|Shəkhèm]]. La montaña de enfrent
 — · עֵיבָל
 
 El número 5858 sirve también para ʿÉvāl, un hijo de Shōvāl, y para una segunda forma del nombre de ʿŌvāl.
+
+Nature : lieu

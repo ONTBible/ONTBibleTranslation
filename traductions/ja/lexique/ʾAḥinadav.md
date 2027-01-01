@@ -30,3 +30,5 @@
 ## Source
 
 292 · אֲחִינָדָב
+
+Nature : personne

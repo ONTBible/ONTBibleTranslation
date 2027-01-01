@@ -1,4 +1,4 @@
-# Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督
+# Yōzāvād（ヨーザーヴァーㇳ゙）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督
 
 ## 発音
 
@@ -13,7 +13,7 @@
 
 ## 贈り物の番人
 
-Yōzāvād（ヨーザーヴァーㇳ゙）の名は贈り物を語っています。そして彼が見守るのも、贈り物です。民が神殿に携えて来た、穀物、ぶどう酒、油です。[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）のもとで、そのために選ばれた十人の六番目です（*歴代誌下* 31:13）。彼は、倉の長[[Konanyahu|Kōnanyāhū]]（コーナンヤーフー）に報告します。百年ほど後には、もう一人の[[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]]（ヨーザーヴァーㇳ゙）が[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長になります（*歴代誌下* 35:9）。
+Yōzāvād（ヨーザーヴァーㇳ゙）の名は贈り物を語っています。そして彼が見守るのも、贈り物です。民が神殿に携えて来た、穀物、ぶどう酒、油です。[[Ḥizqiyyahu|ḤizqiYYāhū]]（ʿヒㇲ゙ʿキッヤーフー）のもとで、そのために選ばれた十人の六番目です（*歴代誌下* 31:13）。彼は、倉の長[[Konanyahu|KōnanYāhū]]（コーナンヤーフー）に報告します。百年ほど後には、もう一人の[[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]]（ヨーザーヴァーㇳ゙）が[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長になります（*歴代誌下* 35:9）。
 
 ## 同じ名の人
 
@@ -22,7 +22,7 @@ Yōzāvād（ヨーザーヴァーㇳ゙）の名は贈り物を語っていま�
 - [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（ヨーザーヴァーㇳ゙）、外の仕事を受け持つ人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（ヨーザーヴァーㇳ゙）、Yéshūaʿ（イェーシューァʿ）の息子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（ヨーザーヴァーㇳ゙）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
@@ -42,3 +42,5 @@ Yōzāvād（ヨーザーヴァーㇳ゙）の名は贈り物を語っていま�
 — · יוֹזָבָד
 
 この名を持つ人は何人もいます。3107番は、その全員に共通の番号です。
+
+Nature : personne

@@ -31,3 +31,5 @@ Son fils : [[Yeshishay|Yəshīshay]].
 ## Source
 
 3163 · יַחְדּוֹ
+
+Nature : personne

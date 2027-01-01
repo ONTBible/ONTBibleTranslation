@@ -46,3 +46,5 @@ The landmark: [[ʿÉdèn]].
 ## Source
 
 5113 · נוֹד
+
+Nature : lieu

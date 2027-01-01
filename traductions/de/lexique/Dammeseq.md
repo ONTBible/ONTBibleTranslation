@@ -12,7 +12,7 @@
 
 (*Dammèsèq* / דַּמֶּשֶׂק), ==Damaskus==. Wenn das Wort an einer Pause im Satz steht, wird sein Vokal lang, und man sagt *Dammāsèq*. Woher kommt der Name? Man weiß es nicht: Er ist älter als die Texte, in denen er steht.
 
-Die Stadt ist in einer Oase gebaut, am Rand der Wüste. Zwei Flüsse erhalten sie am Leben, und ein aramäischer Heerführer ist so stolz auf sie, dass er sie allen Wassern von [[Yisraʾel|Yisřāʾél]] vorzieht (*2. Könige* 5:12). Ein König von [[Mitsrayim|Mitsřayim]], Thutmosis III., nennt sie schon im 15. Jahrhundert vor unserer Zeitrechnung.
+Die Stadt ist in einer Oase gebaut, am Rand der Wüste. Zwei Flüsse erhalten sie am Leben, und ein aramäischer Heerführer ist so stolz auf sie, dass er sie allen Wassern von [[Yisraʾel|YisřāʾÉl]] vorzieht (*2. Könige* 5:12). Ein König von [[Mitsrayim|Mitsřayim]], Thutmosis III., nennt sie schon im 15. Jahrhundert vor unserer Zeitrechnung.
 
 ## Zweimal in der Genesis
 
@@ -20,7 +20,7 @@ In diesem Buch kommt sie nur zweimal vor, und immer aus der Ferne.
 
 Das erste Mal ist es eine Entfernung: [[ʾAvřām]] verfolgt die Könige bis nach [[Ḥōvāh]], nördlich von Dammèsèq (*Genesis* 14:15). Das zweite Mal ist es ein Name in einer Klage: Der, der ihn beerben könnte, ist „*Dammèsèq [[ʾĔlīʿèzèř]]*“ (15:2).
 
-Später wird sie das Haupt eines Königreichs. „*Das Haupt von [[ʾĂřām]] ist Dammèsèq*“ (*Jesaja* 7:8). Ihre Könige führen Krieg gegen [[Yisraʾel|Yisřāʾél]], dann schließen sie Verträge mit ihm, und man sieht sogar einen Markt von [[Yisraʾel|Yisřāʾél]] in ihren Straßen (*1. Könige* 20:34).
+Später wird sie das Haupt eines Königreichs. „*Das Haupt von [[ʾĂřām]] ist Dammèsèq*“ (*Jesaja* 7:8). Ihre Könige führen Krieg gegen [[Yisraʾel|YisřāʾÉl]], dann schließen sie Verträge mit ihm, und man sieht sogar einen Markt von [[Yisraʾel|YisřāʾÉl]] in ihren Straßen (*1. Könige* 20:34).
 
 ## Auf Griechisch
 
@@ -51,3 +51,5 @@ Dammāsèq
 
 1834 · דַּמָּשֶׂק
 G1154 · Δαμασκός
+
+Nature : lieu

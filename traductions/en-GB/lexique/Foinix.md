@@ -33,3 +33,5 @@ The harbour they left: [[Kaloi-Limenes|Kaloi Limenes]]. The island the wind driv
 ## Source
 
 G5405 · Φοῖνιξ
+
+Nature : lieu

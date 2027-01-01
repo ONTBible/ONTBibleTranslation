@@ -15,7 +15,7 @@
 
 ## Un nombre escrito antes del nacimiento
 
-**YHWH** pide a [[Yeshaʿyahu|Yəshaʿyāhū]] que tome un gran panel y escriba en él estas cuatro palabras, en letras corrientes, que cualquiera puede leer. Dos hombres de confianza sirven de testigos.
+**YHWH** pide a [[Yeshaʿyahu|YəshaʿYāhū]] que tome un gran panel y escriba en él estas cuatro palabras, en letras corrientes, que cualquiera puede leer. Dos hombres de confianza sirven de testigos.
 
 Solo después es concebido y nace un hijo. **YHWH** dice: llámalo así. Antes de que el niño sepa decir «*mi padre*» y «*mi madre*», las riquezas de [[Dammeseq|Dammèsèq]] y el botín de [[Shomron|Shoməřōn]] serán llevados ante el **mèlèkh** de [[ʾAssur|ʾAshshūř]] (*Isaías* 8:4). Son las dos ciudades que amenazaban entonces a [[Yerushalayim|Yəřūshālayim]]. ==Basta con mirar crecer al niño para saber cuánto tiempo les queda.==
 
@@ -27,3 +27,5 @@ Solo después es concebido y nace un hijo. **YHWH** dice: llámalo así. Antes d
 ## Source
 
 4122 · מַהֵר שָׁלָל חָשׁ בַּז
+
+Nature : personne

@@ -44,3 +44,5 @@ One other person bears it.
 — · אוּלָם
 
 Several people bear this name; the number 198 belongs to all of them.
+
+Nature : personne

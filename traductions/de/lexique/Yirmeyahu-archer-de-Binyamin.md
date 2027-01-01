@@ -1,4 +1,4 @@
-# Yiřməyāhū, Bogenschütze aus Binyāmin
+# YiřməYāhū, Bogenschütze aus Binyāmin
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) bedeutet vielleicht „Yāhū löst“. *Yāhū* ist eine Kurzform von **YHWH**. Der Vers schreibt den Namen kürzer: Yiřməyāh.
+(*YiřməYāhū* / יִרְמְיָהוּ) bedeutet vielleicht „Yāhū löst“. *Yāhū* ist eine Kurzform von **YHWH**. Der Vers schreibt den Namen kürzer: YiřməYāh.
 
-## Drei Yiřməyāh für Dāwid
+## Drei YiřməYāh für Dāwid
 
 Drei Männer mit diesem Namen schließen sich [[Dawid|Dāwid]] während seiner Flucht an. Die beiden anderen sind Anführer aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]], der fünfte und der zehnte ihrer Liste. Dieser hier ist aus [[Binyamin|Binyāmin]] (*1. Chronik* 12:5 (12:4)).
 
-Er kommt mit [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] und anderen Bogenschützen nach [[Tsiqlag|Tsīqəlag]]. Keiner der drei ist der [[Yirmeyahu|Yiřməyāhū]] des Buches *Jeremia*, der viel später leben wird.
+Er kommt mit [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl]] und anderen Bogenschützen nach [[Tsiqlag|Tsīqəlag]]. Keiner der drei ist der [[Yirmeyahu|YiřməYāhū]] des Buches *Jeremia*, der viel später leben wird.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū von Livnāh]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, das zehnte der Oberhäupter von Gād]]
-- [[Yirmeyahu|Yiřməyāhū, Sohn von Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, Sohn von Ḥăvatstsinyāh]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū von Livnāh]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, das zehnte der Oberhäupter von Gād]]
+- [[Yirmeyahu|YiřməYāhū, Sohn von ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, Sohn von Ḥăvatstsinyāh]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · יִרְמְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.
+
+Nature : personne

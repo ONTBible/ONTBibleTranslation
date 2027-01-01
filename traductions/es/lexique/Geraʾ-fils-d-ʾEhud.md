@@ -22,7 +22,7 @@ La frase continúa: «*y él engendró a [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzz
 
 Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
-Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
+Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## El mismo nombre
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · גֵּרָא
 
 Varias personas llevan este nombre; el número 1617 es el de todas ellas.
+
+Nature : personne

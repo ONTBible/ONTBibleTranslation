@@ -1,4 +1,4 @@
-# Yaddūaʿ, jefe del pueblo bajo Nəḥèmyāh
+# Yaddūaʿ, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · יַדּוּעַ
 
 Varias personas llevan este nombre; el número 3037 es el de todas ellas.
+
+Nature : personne

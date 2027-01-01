@@ -33,3 +33,5 @@ Sus hermanos: [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[ʾAspat
 ## Source
 
 6334 · פּוֹרָתָא
+
+Nature : personne

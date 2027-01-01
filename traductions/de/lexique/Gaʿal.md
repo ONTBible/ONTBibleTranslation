@@ -41,3 +41,5 @@ Das Haus: [[ʿEved-pere-de-Gaʿal|ʿÈvèd]], der Vater.
 ## Source
 
 1603 · גַּעַל
+
+Nature : personne

@@ -25,3 +25,5 @@ Dabei liegt das Land von [[Reʾuven|Řəʾūvén]] auf der anderen Seite des [[Y
 ## Source
 
 932 · בֹּהַן
+
+Nature : personne

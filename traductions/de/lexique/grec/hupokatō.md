@@ -13,7 +13,7 @@
 
 Kleine Hunde fressen die Krümel „hupokatō *dem Tisch*“ (*Markus* 7:28). Das Wort (*hupokatō* / ὑποκάτω) verbindet *hupo*, „unter“, und *katō*, „unten“. Es bedeutet dasselbe wie *hupo*, wenn dieses „unter“ heißt. An keiner seiner elf Stellen bedeutet es „von“ oder „durch“.
 
-Die beiden Wörter lassen sich austauschen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] „hupo *dem Feigenbaum*“ gesehen (*Johannes* 1:48). Zwei Verse weiter heißt es „hupokatō *dem Feigenbaum*“ (*Johannes* 1:50).
+Die beiden Wörter lassen sich austauschen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] „hupo *dem Feigenbaum*“ gesehen (*Johannes* 1:48). Zwei Verse weiter heißt es „hupokatō *dem Feigenbaum*“ (*Johannes* 1:50).
 
 ### Unter den Füßen
 

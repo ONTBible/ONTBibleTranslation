@@ -21,7 +21,7 @@ Another passage tells of this marriage: [[ʿEsaw|ʿÉsāw]] is forty years old, 
 
 She gives [[ʿEsaw|ʿÉsāw]] his first son, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genesis* 36:4). Through him, her family becomes the largest. When the list comes to the leaders of the land of [[ʾEdom|ʾĔdōm]], it counts seven of them on this side, and ends with these words: “*these are the sons of ʿĀdāh*” (*Genesis* 36:16).
 
-Among her grandsons is [[ʿAmaleq|ʿĂmāléq]]. His name will be that of a people who will attack [[Yisraʾel|Yisřāʾél]] in the desert (*Exodus* 17:8).
+Among her grandsons is [[ʿAmaleq|ʿĂmāléq]]. His name will be that of a people who will attack [[Yisraʾel|YisřāʾÉl]] in the desert (*Exodus* 17:8).
 
 ## See also
 
@@ -49,3 +49,5 @@ One other person bears it.
 — · עָדָה
 
 Several people bear this name; the number 5711 belongs to all of them.
+
+Nature : personne

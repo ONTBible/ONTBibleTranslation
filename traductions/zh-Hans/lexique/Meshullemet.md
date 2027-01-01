@@ -37,3 +37,5 @@ Məshullèmèth（默舒勒列麦思）是 [[Menashsheh-fils-de-Ḥizqiyyahu|Mə
 ## Source
 
 4922 · מְשֻׁלֶּמֶת
+
+Nature : personne

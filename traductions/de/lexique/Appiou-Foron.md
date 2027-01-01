@@ -37,3 +37,5 @@ Der nächste Halt in Richtung [[Rome|Rōmē]]: [[Treis-Tabernai|Treis Tabernai]]
 ## Source
 
 G675 · Ἀππίου Φόρον
+
+Nature : lieu

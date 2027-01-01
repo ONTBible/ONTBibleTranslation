@@ -32,3 +32,5 @@
 ## Source
 
 420 · אֶלְדָּעָה
+
+Nature : personne

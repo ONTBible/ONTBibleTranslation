@@ -1,4 +1,4 @@
-# Shəfatyāhū, archer of Binyāmin
+# ShəfatYāhū, archer of Binyāmin
 
 ## Pronunciation
 
@@ -11,20 +11,20 @@
 
 ## The **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) means “Yāhū has judged”, he has given his decision. *Yāhū* is a short form of **YHWH**.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) means “Yāhū has judged”, he has given his decision. *Yāhū* is a short form of **YHWH**.
 
 ## A byname with two readings
 
 Of the five men of [[Binyamin|Binyāmin]] named in the verse, he alone has a byname (*1 Chronicles* 12:6 (12:5)). But it is written in one way and read in another: *Ḥařīfī* or *Ḥařūfī*. It is perhaps the name of a family. There are in fact “*sons of [[Ḥarif|Ḥāřīf]]*” at the return from [[Bavel|Bāvèl]] (*Nehemiah* 7:24).
 
-Shəfatyāhū arrives at [[Tsiqlag|Tsīqəlag]] with [[Shemaryahu|Shəmařyāhū]], mentioned just before him.
+ShəfatYāhū arrives at [[Tsiqlag|Tsīqəlag]] with [[Shemaryahu|ShəmařYāhū]], mentioned just before him.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū, son of Maʿăkhāh]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū, son of Yəhōshāfāt]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū, son of Maʿăkhāh]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū, son of Yəhōshāfāt]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · שְׁפַטְיָהוּ
 
 Several people bear this name; the number 8203 belongs to all of them.
+
+Nature : personne

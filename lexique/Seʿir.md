@@ -25,7 +25,7 @@ Puis naît [[ʿEsaw|ʿÉsāw]], le frère de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿă
 
 Où ira-t-il habiter ? « [[ʿEsaw|ʿÉsāw]] *habita dans la montagne de Séʿīř* » (36:8). *Séʿāř*, *sāʿiř*, *Séʿīř* : ==l'homme et sa montagne sonnent pareil==. Le texte ne le souligne pas. Il suffit de l'entendre à voix haute.
 
-Le pays s'appellera aussi [[ʾEdom|ʾĔdōm]]. *Deutéronome* raconte que les fils de [[ʿEsaw|ʿÉsāw]] en ont chassé les [[Ḥorim|Ḥořīm]] et s'y sont installés à leur place (2:12). Et il interdit à [[Yisraʾel|Yisřāʾél]] d'y toucher : ==c'est à [[ʿEsaw|ʿÉsāw]] qu'il a été donné== (2:5).
+Le pays s'appellera aussi [[ʾEdom|ʾĔdōm]]. *Deutéronome* raconte que les fils de [[ʿEsaw|ʿÉsāw]] en ont chassé les [[Ḥorim|Ḥořīm]] et s'y sont installés à leur place (2:12). Et il interdit à [[Yisraʾel|YisřāʾÉl]] d'y toucher : ==c'est à [[ʿEsaw|ʿÉsāw]] qu'il a été donné== (2:5).
 
 ## La montagne d'où l'on voit venir
 
@@ -43,3 +43,5 @@ Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Ya�
 ## Source
 
 8165 a · שֵׂעִיר
+
+Nature : personne · lieu

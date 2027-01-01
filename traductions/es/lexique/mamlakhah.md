@@ -26,13 +26,13 @@ Es que los reinos se cuentan. El texto dice a menudo «*todas las **mamlākhāh*
 
 ## Va con el **gōy**
 
-Veintidós versículos ponen la **mamlākhāh** al lado del **gōy**, un pueblo con su tierra y su rey. A [[Yirmeyahu|Yiřməyāhū]] lo ponen «*sobre los **gōyim** y sobre las **mamlākhāh**, para arrancar y para demoler, para edificar y para plantar*» (*Jeremías* 1:10). Un canto dice: «*rugieron los **gōyim**, se tambalearon las **mamlākhāh***» (*Salmos* 46:7 (46:6)).
+Veintidós versículos ponen la **mamlākhāh** al lado del **gōy**, un pueblo con su tierra y su rey. A [[Yirmeyahu|YiřməYāhū]] lo ponen «*sobre los **gōyim** y sobre las **mamlākhāh**, para arrancar y para demoler, para edificar y para plantar*» (*Jeremías* 1:10). Un canto dice: «*rugieron los **gōyim**, se tambalearon las **mamlākhāh***» (*Salmos* 46:7 (46:6)).
 
 Las dos palabras miran la misma realidad por dos lados. El **gōy** es la gente; la **mamlākhāh** es lo que su rey tiene en la mano. ==Juntas dibujan el mapa del mundo==, ese donde los países se levantan y caen.
 
 ## También es el reinado que se arranca
 
-Pero no la conviertas en un simple terreno. La palabra dice también la realeza misma, sobre todo en los libros de *Samuel* y de los *Reyes*. [[Shemuʾel|Shəmūʾél]] le anuncia a [[Shaʾul-fils-de-Qish|Shāʾūl]]: «*tu **mamlākhāh** no se mantendrá*» (*1 Samuel* 13:14). El territorio no se mueve; lo que se va es el reinado.
+Pero no la conviertas en un simple terreno. La palabra dice también la realeza misma, sobre todo en los libros de *Samuel* y de los *Reyes*. [[Shemuʾel|ShəmūʾÉl]] le anuncia a [[Shaʾul-fils-de-Qish|Shāʾūl]]: «*tu **mamlākhāh** no se mantendrá*» (*1 Samuel* 13:14). El territorio no se mueve; lo que se va es el reinado.
 
 Y **YHWH** le dice a [[Shelomoh|Shəlomoh]]: «*arrancar, te arrancaré la **mamlākhāh** de encima, y se la daré a tu servidor*» (*1 Reyes* 11:11). ==A un hombre no se le arranca un país de los hombros==: se le arranca el poder. El hebreo guarda las dos cosas en una palabra. El español hace lo mismo cuando dice de un rey que «perdió el reino».
 
@@ -60,7 +60,7 @@ Un **kohén** mantiene abierto el paso entre los hombres y **YHWH**. Lo normal e
 
 ## Formes
 
-mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha · mamlakhot · mamlekhot · ha-mamlakhot
+mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha
 
 ## Source
 

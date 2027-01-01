@@ -31,7 +31,7 @@ Still, the border between the words is not watertight. In the story of the **mab
 
 ## “Does a male give birth?”
 
-[[Yirmeyahu|Yiřməyāhū]] wants to describe the panic of a terrible day. He asks an absurd question: “*Ask, then, and see: does a* zākhāř *give birth?*” (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremiah 30:6. No, of course not. And yet all the men he sees are holding their loins with both hands, pale as a woman in labor.
+[[Yirmeyahu|YiřməYāhū]] wants to describe the panic of a terrible day. He asks an absurd question: “*Ask, then, and see: does a* zākhāř *give birth?*” (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremiah 30:6. No, of course not. And yet all the men he sees are holding their loins with both hands, pale as a woman in labor.
 
 ## A family likeness with memory
 

@@ -1,4 +1,4 @@
-# Shèlèmyāh, son of Ḥănanyāh
+# ShèlèmYāh, son of ḤănanYāh
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) joins *Yāh*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is debated.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) joins *Yāh*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is debated.
 
 ## Between a grandfather and a guard
 
-Shèlèmyāh is named when his son [[Yirʾiyyayh|Yiřʾiyyāyh]] is introduced, the officer on guard at the Gate of [[Binyamin|Binyāmin]] (*Jeremiah* 37:13). It is this son who takes [[Yirmeyahu|Yiřməyāhū]] for a traitor and arrests him.
+ShèlèmYāh is named when his son [[Yirʾiyyayh|Yiřʾiyyāyh]] is introduced, the officer on guard at the Gate of [[Binyamin|Binyāmin]] (*Jeremiah* 37:13). It is this son who takes [[Yirmeyahu|YiřməYāhū]] for a traitor and arrests him.
 
-[[Yerushalayim|Yəřūshālayim]] had several men of this name at the time. So the text adds the grandfather, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], so that we know which one it is speaking of.
+[[Yerushalayim|Yəřūshālayim]] had several men of this name at the time. So the text adds the grandfather, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]], so that we know which one it is speaking of.
 
 ## See also
 
-House: [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], the father.
+House: [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]], the father.
 
 Son: [[Yirʾiyyayh|Yiřʾiyyāyh]].
 
@@ -28,10 +28,10 @@ Son: [[Yirʾiyyayh|Yiřʾiyyāyh]].
 
 Four other people bear it.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh of the second family of Bānī]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, the kohén, keeper of the storerooms]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, father of Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, father of Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh of the second family of Bānī]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, the kohén, keeper of the storerooms]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, father of Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, father of ḤănanYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · שֶׁלֶמְיָה
 
 Several people bear this name; the number 8018 belongs to all of them.
+
+Nature : personne

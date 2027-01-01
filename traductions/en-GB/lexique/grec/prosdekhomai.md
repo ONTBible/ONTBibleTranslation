@@ -20,7 +20,7 @@ You can also receive what no one would want. The letter to the Hebrews reminds i
 
 The same verb means to wait. ==You are already prepared to receive what is not there yet.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wants his disciples, their lamps lit, “*like men* prosdekhomenois *their lord*”, so as to open to him as soon as he knocks (*Luke* 12:36).
 
-In [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is “**tsaddīq** *and devout*, prosdekhomenos *the consolation* of [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:25). [[Yosef-de-Harimataia|Yōséf of Harimathaia]] is waiting for the reign of **ʾĔlohīm** (*Mark* 15:43).
+In [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is “**tsaddīq** *and devout*, prosdekhomenos *the consolation* of [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:25). [[Yosef-de-Harimataia|Yōséf of Harimathaia]] is waiting for the reign of **ʾĔlohīm** (*Mark* 15:43).
 
 The waiting is not always a good one. More than forty men want to kill [[Shaʾul-de-Tarsos|Shāʾūl]]. His nephew warns the tribune: they are ready, “prosdekhomenoi *the promise that will come from you*” (*Acts of the Apostles* 23:21).
 

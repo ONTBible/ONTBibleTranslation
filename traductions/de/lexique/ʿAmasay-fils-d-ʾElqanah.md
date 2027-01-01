@@ -11,11 +11,11 @@
 
 (*ʿĂmāsay* / עֲמָשַׂי). Man weiß nicht, was dieser Name bedeutet. Man hat ihn mit einem Verb verglichen, das „eine Last aufladen“ bedeutet, ohne Gewissheit.
 
-## Ein Vorfahre von Shəmūʾél
+## Ein Vorfahre von ShəmūʾÉl
 
-ʿĂmāsay ist aus dem Stamm [[Lewi|Léwī]], Sohn von [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1. Chronik* 6:10 (6:25)). Seine Familie führt weiter zu [[Shemuʾel|Shəmūʾél]], dem **nāvīʾ**, und dann zu dessen Enkel, [[Heman-le-chanteur|Hémān]], dem Sänger (*1. Chronik* 6:18-20 (6:33-35)).
+ʿĂmāsay ist aus dem Stamm [[Lewi|Léwī]], Sohn von [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1. Chronik* 6:10 (6:25)). Seine Familie führt weiter zu [[Shemuʾel|ShəmūʾÉl]], dem **nāvīʾ**, und dann zu dessen Enkel, [[Heman-le-chanteur|Hémān]], dem Sänger (*1. Chronik* 6:18-20 (6:33-35)).
 
-Der Name kehrt unter dem **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] wieder, in derselben Familie. Ein gewisser [[Maḥat-fils-de-ʿAmasay|Maḥath]], „*Sohn von ʿĂmāsay*“, hilft damals, den Tempel zu reinigen (*2. Chronik* 29:12).
+Der Name kehrt unter dem **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] wieder, in derselben Familie. Ein gewisser [[Maḥat-fils-de-ʿAmasay|Maḥath]], „*Sohn von ʿĂmāsay*“, hilft damals, den Tempel zu reinigen (*2. Chronik* 29:12).
 
 ## Siehe auch
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · עֲמָשַׂי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6022 gehört ihnen allen.
+
+Nature : personne

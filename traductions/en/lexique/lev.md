@@ -54,7 +54,7 @@ The word has two forms, a short one, **lév**, and a long one, **lévāv** (לֵ
 - Exodus 14:5, “*the* **lévāv** *of [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] turned around*”;
 - Exodus 14:8, “**YHWH** *stiffened the* **lév** *of [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]*”.
 
-The long form is the one recited in the *Shəmaʿ*: to love **YHWH** “*with all your* **lévāv**” (Deuteronomy 6:5). And it is the long form again when **YHWH** turns down a tall, strong man whom [[Shemuʾel|Shəmūʾél]] took for the future king: “*man looks at the eyes, and* **YHWH** *looks at the* **lévāv**” (1 Samuel 16:7).
+The long form is the one recited in the *Shəmaʿ*: to love **YHWH** “*with all your* **lévāv**” (Deuteronomy 6:5). And it is the long form again when **YHWH** turns down a tall, strong man whom [[Shemuʾel|ShəmūʾÉl]] took for the future king: “*man looks at the eyes, and* **YHWH** *looks at the* **lévāv**” (1 Samuel 16:7).
 
 ## Two false friends
 

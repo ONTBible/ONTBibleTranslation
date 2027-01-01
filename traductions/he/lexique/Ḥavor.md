@@ -32,3 +32,5 @@
 ## Source
 
 2249 · חָבוֹר
+
+Nature : lieu

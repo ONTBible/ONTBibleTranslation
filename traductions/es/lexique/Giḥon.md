@@ -22,9 +22,9 @@ Esta lectura plantea un problema. El Nilo no sale del mismo lugar que el Tigris 
 
 ## La fuente de Yəřūshālayim
 
-Otro Gīḥōn, muy pequeño, cuenta mucho en la historia de [[Yisraʾel|Yisřāʾél]]. Es ==una fuente muy cerca de [[Yerushalayim|Yəřūshālayim]]==, en el valle.
+Otro Gīḥōn, muy pequeño, cuenta mucho en la historia de [[Yisraʾel|YisřāʾÉl]]. Es ==una fuente muy cerca de [[Yerushalayim|Yəřūshālayim]]==, en el valle.
 
-El rey [[Dawid|Dāwid]] es viejo. Hace montar a su hijo [[Shelomoh|Shəlomoh]] en su propia mula y dice: «*háganlo bajar a Gīḥōn*» (*1 Reyes* 1:33). Es allí donde [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén** lo unge como rey, y donde el pueblo grita su alegría. Más tarde, el rey [[Ḥizqiyyahu|Yəḥizqiyyāhū]] tapa la salida de las aguas del Gīḥōn y las conduce hacia la ciudad (*2 Crónicas* 32:30).
+El rey [[Dawid|Dāwid]] es viejo. Hace montar a su hijo [[Shelomoh|Shəlomoh]] en su propia mula y dice: «*háganlo bajar a Gīḥōn*» (*1 Reyes* 1:33). Es allí donde [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén** lo unge como rey, y donde el pueblo grita su alegría. Más tarde, el rey [[Ḥizqiyyahu|YəḥizqiYYāhū]] tapa la salida de las aguas del Gīḥōn y las conduce hacia la ciudad (*2 Crónicas* 32:30).
 
 El río del jardín y la fuente de la ciudad llevan el mismo nombre. El texto no los relaciona. El verbo «brotar» basta para explicar los dos.
 
@@ -45,3 +45,5 @@ El país que rodea: [[Koush|Kūsh]].
 ## Source
 
 1521 · גִּיחוֹן
+
+Nature : lieu

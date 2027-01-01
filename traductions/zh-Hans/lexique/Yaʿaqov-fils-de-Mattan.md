@@ -16,7 +16,7 @@
 
 *马太福音*写道：“*Yaʿăqov（雅亚˘廓弗）生了 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫），就是 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）的丈夫*”（*马太福音* 1:16）。*路加福音*却说 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）是 [[ʿEli-fils-de-Mattat|ʿÉlī]]（蔼利¯）的儿子（*路加福音* 3:23）。同一个人，两份名单给了两个父亲，哪一份也没有解释另一份。
 
-Yaʿăqov（雅亚˘廓弗）和他的儿子，两人的名字合起来，正好是很久以前一对父子的名字：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），得了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）这个名字的那一位；和 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫），被哥哥们卖到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的那一个。文本没有对这一点说什么。
+Yaʿăqov（雅亚˘廓弗）和他的儿子，两人的名字合起来，正好是很久以前一对父子的名字：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），得了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）这个名字的那一位；和 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫），被哥哥们卖到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的那一个。文本没有对这一点说什么。
 
 ## 在希腊文里
 
@@ -51,3 +51,5 @@ Yaʿăqov（雅亚˘廓弗）和他的儿子，两人的名字合起来，正好
 G2384 · Ἰακώβ
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

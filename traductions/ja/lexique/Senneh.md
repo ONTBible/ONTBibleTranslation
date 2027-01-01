@@ -36,3 +36,5 @@
 ## Source
 
 5573 · סֶנֶּה
+
+Nature : lieu

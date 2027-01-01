@@ -1,4 +1,4 @@
-# Yəhōʾāḥāz, fils de Yoʾshiyyāhū
+# Yəhōʾāḥāz, fils de YoʾshiYYāhū
 
 ## Prononciation
 
@@ -15,7 +15,7 @@
 
 ## Choisi par le peuple
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] vient d'être tué à [[Megiddo|Məgiddō]] par le roi de [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]]. On ramène son corps à [[Yerushalayim|Yəřūshālayim]]. Le peuple du pays prend alors Yəhōʾāḥāz, verse l'huile sur lui et le fait **mèlèkh** (*2 Rois* 23:30).
+[[Yoʾshiyyahu|YoʾshiYYāhū]] vient d'être tué à [[Megiddo|Məgiddō]] par le roi de [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]]. On ramène son corps à [[Yerushalayim|Yəřūshālayim]]. Le peuple du pays prend alors Yəhōʾāḥāz, verse l'huile sur lui et le fait **mèlèkh** (*2 Rois* 23:30).
 
 Il a vingt-trois ans. Son frère [[Yehoyaqim|Yəhōyāqīm]] en a deux de plus, mais ce n'est pas lui qu'on a choisi.
 
@@ -25,15 +25,15 @@ Il a vingt-trois ans. Son frère [[Yehoyaqim|Yəhōyāqīm]] en a deux de plus, 
 
 ## Celui qu'il faut pleurer
 
-Le livre de *Jérémie* parle d'un fils de [[Yoʾshiyyahu|Yoʾshiyyāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], qui a régné après son père et qu'on a emmené au loin. C'est sans doute lui, sous un autre nom. « *Pleurez celui qui s'en va, car il ne reviendra plus* » (*Jérémie* 22:10-11).
+Le livre de *Jérémie* parle d'un fils de [[Yoʾshiyyahu|YoʾshiYYāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], qui a régné après son père et qu'on a emmené au loin. C'est sans doute lui, sous un autre nom. « *Pleurez celui qui s'en va, car il ne reviendra plus* » (*Jérémie* 22:10-11).
 
 Une liste de la famille royale cite aussi un [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]], le quatrième des frères (*1 Chroniques* 3:15).
 
 ## Voir aussi
 
-Ses parents : [[Yoʾshiyyahu|Yoʾshiyyāhū]] son père et [[Ḥamutal|Ḥămūtal]] sa mère.
+Ses parents : [[Yoʾshiyyahu|YoʾshiYYāhū]] son père et [[Ḥamutal|Ḥămūtal]] sa mère.
 
-Ses frères : [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] et [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]].
+Ses frères : [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] et [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]].
 
 ## Le même nom
 
@@ -52,3 +52,5 @@ Une autre personne le porte.
 — · יְהוֹאָחָז
 
 Plusieurs personnes portent ce nom ; le numéro 3059 est le leur à toutes.
+
+Nature : personne

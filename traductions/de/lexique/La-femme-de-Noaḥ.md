@@ -22,3 +22,5 @@ Als die Erde trocken ist, sagt **ʾĔlohīm**, dass sie hinausgehen sollen. Dies
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

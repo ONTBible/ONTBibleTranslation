@@ -47,4 +47,4 @@
 
 410 + 7210 · אֵל רֳאִי
 
-Nature : mot
+Nature : nom divin

@@ -52,3 +52,5 @@ Ce que son histoire touche : Ur des [[Kasdīm]] et le culte de la lune, et le vo
 
 8646 · תֶּרַח
 G2291 · Θάρα
+
+Nature : personne

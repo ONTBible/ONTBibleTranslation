@@ -15,7 +15,7 @@ La Bible hébraïque ne l'emploie que trois fois, et deux fois pour raconter la 
 
 ## La flèche
 
-Un roi de [[Yisraʾel|Yisřāʾél]] part à la guerre. On lui a annoncé qu'il n'en reviendrait pas, alors il se déguise en simple soldat. « *Un homme tira de l'arc sans viser, et il frappa le roi de [[Yisraʾel|Yisřāʾél]] entre les* dəvāqīm *et la cuirasse* » (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Rois 22:34. Le même récit revient en 2 Chroniques 18:33.
+Un roi de [[Yisraʾel|YisřāʾÉl]] part à la guerre. On lui a annoncé qu'il n'en reviendrait pas, alors il se déguise en simple soldat. « [[L-archer-qui-tire-au-hasard|Un homme]] *tira de l'arc sans viser, et il frappa le roi de [[Yisraʾel|YisřāʾÉl]] entre les* dəvāqīm *et la cuirasse* » (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Rois 22:34. Le même récit revient en 2 Chroniques 18:33.
 
 Que sont ces *dəvāqīm* ? On ne le sait pas exactement. Ce sont sans doute les endroits où les pièces de l'armure se rejoignent, ou une pièce qui s'y attache.
 
@@ -39,6 +39,10 @@ Dans l'hébreu des rabbins, le mot a glissé de l'endroit vers le produit : **d�
 
 **Dāvaq**, le verbe dont il sort : une langue collée au palais, un couple, un peuple et **YHWH**.
 
+## Le pluriel
+
+Au pluriel : **dəvāqīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les trois emplois.
@@ -48,7 +52,7 @@ Dans l'hébreu des rabbins, le mot a glissé de l'endroit vers le produit : **d�
 
 ## Formes
 
-deveq · devaqim · ha-devaqim
+deveq
 
 ## Source
 

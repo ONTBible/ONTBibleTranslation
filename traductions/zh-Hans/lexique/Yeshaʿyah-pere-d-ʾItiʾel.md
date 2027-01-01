@@ -1,4 +1,4 @@
-# Yəshaʿyāh（耶沙鄂雅¯°），ʾĪthīʾél（以¯锡¯埃勒）的父亲
+# YəshaʿYāh（耶沙鄂雅¯°），ʾĪthīʾÉl（以¯锡¯埃勒）的父亲
 
 ## 读音
 
@@ -11,23 +11,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəshaʿyāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）的意思是“Yāh 的帮助”：Yāh 拯救。*Yāh* 是 **YHWH** 的简短形式。
+（*YəshaʿYāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）的意思是“Yāh 的帮助”：Yāh 拯救。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 在世系的最顶上
 
-[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（萨勒鲁¯′）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的人，介绍他时写了七位祖先。Yəshaʿyāh（耶沙鄂雅¯°）是第七位，最远的一位（*尼希米记* 11:7）。名单到他为止。他的名字是 **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）那个名字的简短形式，那一位在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）列王的时代传 **YHWH** 的话。这是两个人：那位 **nāvīʾ**（纳¯维¯′）是 [[ʾAmots|ʾĀmōts]]（阿¯摩¯茨）的儿子（*以赛亚书* 1:1）。
+[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（萨勒鲁¯′）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的人，介绍他时写了七位祖先。YəshaʿYāh（耶沙鄂雅¯°）是第七位，最远的一位（*尼希米记* 11:7）。名单到他为止。他的名字是 **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）那个名字的简短形式，那一位在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）列王的时代传 **YHWH** 的话。这是两个人：那位 **nāvīʾ**（纳¯维¯′）是 [[ʾAmots|ʾĀmōts]]（阿¯摩¯茨）的儿子（*以赛亚书* 1:1）。
 
 ## 另见
 
-儿子：[[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél]]（以¯锡¯埃勒）。
+儿子：[[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾÉl]]（以¯锡¯埃勒）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Məřāřī（默喇¯哩¯）家族的 Yəshaʿyāh（耶沙鄂雅¯°）]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh（耶沙鄂雅¯°），ʿĂthalyāh（亚˘撒勒雅¯°）的儿子]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh（耶沙鄂雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|Məřāřī（默喇¯哩¯）家族的 YəshaʿYāh（耶沙鄂雅¯°）]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh（耶沙鄂雅¯°），ʿĂthalYāh（亚˘撒勒雅¯°）的儿子]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh（耶沙鄂雅¯°），ḤănanYāh（海˘纳恩雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · יְשַׁעְיָה
 
 叫这个名字的不止一个人；编号 3470 是他们共用的。
+
+Nature : personne

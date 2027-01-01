@@ -4,7 +4,7 @@
 
 Elle vit à [[Shunem|Shūném]]. Le texte dit « *une grande femme* » (*2 Rois* 4:8), c'est-à-dire riche et respectée. Il ne donne pas son nom.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] passe souvent par là. Elle insiste pour qu'il mange chez elle. Puis elle propose à son mari de lui bâtir une petite chambre en haut : « *Mettons-y pour lui un lit, une table, une chaise et une lampe* » (*2 Rois* 4:10).
+[[ʾElishaʿ|ʾĔlīshāʿ]] passe souvent par là. Elle insiste pour qu'il mange chez elle. Puis elle propose à [[Le-mari-de-la-femme-de-Shunem|son mari]] de lui bâtir une petite chambre en haut : « *Mettons-y pour lui un lit, une table, une chaise et une lampe* » (*2 Rois* 4:10).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] veut la remercier. Faut-il parler pour toi au roi, ou au chef de l'armée ? Elle répond : « *J'habite au milieu de mon peuple* » (*2 Rois* 4:13). Elle a les siens, elle ne demande rien.
 
@@ -30,7 +30,7 @@ Le bâton ne fait rien. [[ʾElishaʿ|ʾĔlīshāʿ]] s'enferme avec l'enfant, et
 
 ## Sa maison et son champ
 
-Plus tard, [[ʾElishaʿ|ʾĔlīshāʿ]] l'avertit d'une famine. Elle part sept ans chez les [[Pelishtim|Pəlishtīm]] avec les siens. Au retour, elle doit réclamer au roi sa maison et son champ.
+Plus tard, [[ʾElishaʿ|ʾĔlīshāʿ]] l'avertit d'une famine. Elle part sept ans chez les [[Pelishtim|Pəlishtīm]] avec les siens. Au retour, elle doit réclamer au [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|roi]] sa maison et son champ.
 
 Or ce jour-là, [[Geḥazi|Géḥăzī]] est justement en train de raconter son histoire au roi. « *Voici la femme, et voici son fils* » (*2 Rois* 8:5). Le roi l'interroge, elle raconte. Il lui fait tout rendre, avec les récoltes des sept années.
 
@@ -41,3 +41,5 @@ Or ce jour-là, [[Geḥazi|Géḥăzī]] est justement en train de raconter son 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

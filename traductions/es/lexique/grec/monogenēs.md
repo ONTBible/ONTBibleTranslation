@@ -15,7 +15,7 @@ La tradición ha traducido a menudo «unigénito», único engendrado. El griego
 
 ### El único
 
-La carta a los Hebreos lo dice de [[Yitsḥaq|Yitsḥāq]], al que [[ʾAvraham|ʾAvřāhām]] ofrecía (*Hebreos* 11:17). Y eso que tenía un primer hijo, [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 16:15). En el *Génesis*, el hebreo llama a [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), el único (*Génesis* 22:2). La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí otra palabra, *agapētos*, «amado». Pero *yāḥīd* está debajo de los cuatro usos de *monogenēs* que se han podido comparar en esa traducción. Cuatro es poco.
+La carta a los Hebreos lo dice de [[Yitsḥaq|Yitsḥāq]], al que [[ʾAvraham|ʾAvřāhām]] ofrecía (*Hebreos* 11:17). Y eso que tenía un primer hijo, [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 16:15). En el *Génesis*, el hebreo llama a [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), el único (*Génesis* 22:2). La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí otra palabra, *agapētos*, «amado». Pero *yāḥīd* está debajo de los cuatro usos de *monogenēs* que se han podido comparar en esa traducción. Cuatro es poco.
 
 En los escritos de Juan, la palabra es para el Hijo: «**ʾĔlohīm** *envió a su hijo, el* monogenē, *al mundo, para que vivamos por él*» (*1 Juan* 4:9).
 

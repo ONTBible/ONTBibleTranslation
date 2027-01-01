@@ -39,3 +39,5 @@ Its coins often show a boat. From this, people have concluded that its lands rea
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

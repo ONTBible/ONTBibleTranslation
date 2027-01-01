@@ -24,17 +24,17 @@
 
 ## 最後に見たもの
 
-それから二十年ほどして、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が落ちます。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は夜のうちに逃げますが、[[Yeriḥo|Yəřīḥō]]（イェ˘リーʿホー）の近くで追いつかれ、Řivlāh（リヴラ゚ー）の[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）の前へ引いて行かれます。
+それから二十年ほどして、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が落ちます。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）は夜のうちに逃げますが、[[Yeriḥo|Yəřīḥō]]（イェ˘リーʿホー）の近くで追いつかれ、Řivlāh（リヴラ゚ー）の[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）の前へ引いて行かれます。
 
 目の前で、息子たちが殺されます。それから両目をつぶされ、鎖につながれて[[Bavel|Bāvèl]]（バーヴェㇽ゚）へ連れて行かれます（*列王記下* 25:7）。
 
-その後[[Nevuzarʾadan|Nəvūzařʾădān]]（ネ˘ヴゥーザㇽア˘ダーン）は、**kohănīm**（コハ˘ニーㇺ）の筆頭[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）と、次の位の[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）を、町のほかの男たちといっしょにここへ引いて来ます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）の王は、その人々をここで殺させます。「*こうして[[Yehudah|Yəhūdāh]]（イェ˘フーダー）は、自分の土地から遠くへ連れ去られた*」（25:21）。
+その後[[Nevuzarʾadan|Nəvūzařʾădān]]（ネ˘ヴゥーザㇽア˘ダーン）は、**kohănīm**（コハ˘ニーㇺ）の筆頭[[Serayah-fils-d-ʿAzaryah|SəřāYāh]]（セ˘ラーヤー）と、次の位の[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（ツェ˘ファンヤー）を、町のほかの男たちといっしょにここへ引いて来ます。[[Bavel|Bāvèl]]（バーヴェㇽ゚）の王は、その人々をここで殺させます。「*こうして[[Yehudah|Yəhūdāh]]（イェ˘フーダー）は、自分の土地から遠くへ連れ去られた*」（25:21）。
 
 *民数記* 34:11は、国の境にある別のŘivlāh（リヴラ゚ー）を挙げています。おそらく同じ場所ではありません。
 
 ## あわせて読む
 
-引き出された王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）。裁く王：[[Nekho|Nəkhō]]（ネ˘ッホー）、[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）。**kohănīm**（コハ˘ニーㇺ）：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（セ˘ラーヤー）、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）。
+引き出された王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）。裁く王：[[Nekho|Nəkhō]]（ネ˘ッホー）、[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）。**kohănīm**（コハ˘ニーㇺ）：[[Serayah-fils-d-ʿAzaryah|SəřāYāh]]（セ˘ラーヤー）、[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（ツェ˘ファンヤー）。
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Mit der Wache an der Reihe
 
-Die [[Lewi|Ləwiyyim]], die mit [[Zerubbavel|Zəřubbāvèl]] zurückgekehrt sind, sind für die Loblieder zuständig. ʿUnnī und [[Baqbuqyah|Baqbuqyāh]] stehen ihren Brüdern gegenüber, „*nach den Wachen*“ (*Nehemia* 12:9). Eine Wache, das ist die Dienstzeit einer Gruppe, bevor eine andere sie ablöst. Zur Zeit von [[Dawid|Dāwid]] spielte ein [[ʿUnni-joueur-de-harpe-sous-Dawid|anderer ʿUnnī]] Harfe vor der Lade Gottes (*1. Chronik* 15:20).
+Die [[Lewi|Ləwiyyim]], die mit [[Zerubbavel|Zəřubbāvèl]] zurückgekehrt sind, sind für die Loblieder zuständig. ʿUnnī und [[Baqbuqyah|BaqbuqYāh]] stehen ihren Brüdern gegenüber, „*nach den Wachen*“ (*Nehemia* 12:9). Eine Wache, das ist die Dienstzeit einer Gruppe, bevor eine andere sie ablöst. Zur Zeit von [[Dawid|Dāwid]] spielte ein [[ʿUnni-joueur-de-harpe-sous-Dawid|anderer ʿUnnī]] Harfe vor der Lade Gottes (*1. Chronik* 15:20).
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · עֻנִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6042 gehört ihnen allen.
+
+Nature : personne

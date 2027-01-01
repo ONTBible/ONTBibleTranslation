@@ -29,7 +29,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew underne
 
 ### Letting oneself be seen
 
-In the passive, *ōfthē* is said of someone who appears: he “was seen”, or “let himself be seen”. A **malʾākh** of the Lord *ōfthē* to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], standing near the altar (*Luke* 1:11). “*The* **ʾĔlohīm** *of the* **kāvōd** ōfthē *to our father* [[ʾAvraham|ʾAvřāhām]]”, says [[Stefanos]] (*Acts of the Apostles* 7:2).
+In the passive, *ōfthē* is said of someone who appears: he “was seen”, or “let himself be seen”. A **malʾākh** of the Lord *ōfthē* to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], standing near the altar (*Luke* 1:11). “*The* **ʾĔlohīm** *of the* **kāvōd** ōfthē *to our father* [[ʾAvraham|ʾAvřāhām]]”, says [[Stefanos]] (*Acts of the Apostles* 7:2).
 
 Hebrew does the same: in *Genesis* 12:7, **YHWH** *wa-yéřāʾ* to [[ʾAvraham|ʾAvřām]], from the same verb *řāʾāh*, turned toward the one who shows himself.
 

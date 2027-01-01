@@ -35,3 +35,5 @@ Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-pè
 1666 · גֶּתֶר
 
 On lit ce nom en *Genèse* 10:23.
+
+Nature : personne · peuple

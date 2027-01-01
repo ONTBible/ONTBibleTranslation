@@ -33,3 +33,5 @@ Der von dort kommt: [[Naḥum-le-naviʾ|Naḥūm]]. Die Stadt, von der er sprich
 ## Source
 
 512 · אֶלְקֹשִׁי
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Mattanyāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人
+# MattanYāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
@@ -10,25 +10,25 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mattanyāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
+(*MattanYāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 隣の人は、ほとんど同じ名
 
-「*Mattanyāh（マッタンヤー）、[[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]]*（マッテ˘ナィ）」。ヘブライ語の節では、二つの名が続いています（*エズラ記* 10:37）。[[Mattenay-de-la-seconde-famille-de-Bani|後のほう]]は、前のほうの短い形です。二人とも[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の一族です。近い身内だったのでしょうか。この書は何も語っていません。
+「*MattanYāh（マッタンヤー）、[[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]]*（マッテ˘ナィ）」。ヘブライ語の節では、二つの名が続いています（*エズラ記* 10:37）。[[Mattenay-de-la-seconde-famille-de-Bani|後のほう]]は、前のほうの短い形です。二人とも[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の一族です。近い身内だったのでしょうか。この書は何も語っていません。
 
-Mattanyāh（マッタンヤー）は、この一族の十番目です。また、よその国の女性と結婚した男たちの一覧では、この名の四人目です。
+MattanYāh（マッタンヤー）は、この一族の十番目です。また、よその国の女性と結婚した男たちの一覧では、この名の四人目です。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（マッタンヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の父]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（マッタンヤー）、賛美を歌い始める人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh（マッタンヤー）、YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）の父]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh（マッタンヤー）、賛美を歌い始める人]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@ Mattanyāh（マッタンヤー）は、この一族の十番目です。また�
 — · מַתַּנְיָה
 
 この名を持つ人は何人もいます。4983番は、その全員に共通の番号です。
+
+Nature : personne

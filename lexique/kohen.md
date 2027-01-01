@@ -17,13 +17,13 @@ Un fléau se répand dans le camp. Les gens tombent. [[Mosheh|Moshèh]] dit à s
 
 Nous disons « prêtre », et nous voyons un homme devant un autel. L'autel est bien là. Mais regarde l'ordre des mots, quand [[Mosheh|Moshèh]] bénit la tribu de [[Lewi|Léwī]] :
 
-« *Ils enseignent tes jugements à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et ta Tōřāh à [[Yisraʾel|Yisřāʾél]] ; ils mettent l'encens devant toi et l'offrande entière sur ton autel* » (Deutéronome 33:10).
+« *Ils enseignent tes jugements à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et ta Tōřāh à [[Yisraʾel|YisřāʾÉl]] ; ils mettent l'encens devant toi et l'offrande entière sur ton autel* » (Deutéronome 33:10).
 
 ==Enseigner vient d'abord.== Un **nāvīʾ** le redit : « *les lèvres du kohén gardent la **daʿath**, et c'est de sa bouche qu'on cherche la Tōřāh* » (Malachie 2:7). Il apprend au peuple à séparer ce qui est mis à part et ce qui est ordinaire (Lévitique 10:10-11). C'est un travail de **bīnāh**.
 
 ## Le premier
 
-Le premier kohén de la Bible n'est pas de [[Yisraʾel|Yisřāʾél]]. [[ʾAvram|ʾAvřām]] revient d'une bataille. Un roi vient à sa rencontre avec du pain et du vin : [[Malki-tsedeq|Malkī-Tsèdèq]], roi de [[Shalem|Shālém]], « *kohén d'**ʾÉl ʿÈlyōn*** » (Genèse 14:18). Il le bénit, et il sort du récit.
+Le premier kohén de la Bible n'est pas de [[Yisraʾel|YisřāʾÉl]]. [[ʾAvram|ʾAvřām]] revient d'une bataille. Un roi vient à sa rencontre avec du pain et du vin : [[Malki-tsedeq|Malkī-Tsèdèq]], roi de [[Shalem|Shālém]], « *kohén d'**ʾÉl ʿÈlyōn*** » (Genèse 14:18). Il le bénit, et il sort du récit.
 
 Il n'y a encore ni Temple, ni loi, ni tribu de [[Lewi|Léwī]]. ==La fonction est là avant l'institution.== D'autres peuples ont aussi leurs kohănīm : [[Yosef-fils-de-Yaʿaqov|Yōséf]] épouse la fille de celui de la ville d'[[ʾOn-ville-de-Mitsrayim|ʾŌn]] (Genèse 41:45), et le beau-père de [[Mosheh|Moshèh]] est kohén de [[Midyan|Midyān]] (Exode 3:1).
 
@@ -42,6 +42,10 @@ On n'en est pas sûr. On l'a rapproché d'un verbe qui veut dire « ==se tenir 
 Le français « prêtre », lui, vient d'un mot grec qui veut dire « ancien », *presbuteros*. Il ne dit rien de ce que fait un kohén.
 
 Au pluriel, on dit **kohănīm**. Le *kohén gādōl*, « grand kohén », est celui qui a la charge principale.
+
+## Le pluriel
+
+Au pluriel : **kohănīm**.
 
 ## D'où nous le savons
 

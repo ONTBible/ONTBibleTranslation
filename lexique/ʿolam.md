@@ -29,7 +29,7 @@ Des savants en tirent le nom : **ʿōlām**, ce serait le temps caché. D'autres
 
 La première image s'accorde bien avec les versets qu'on vient de lire. Rashi, au onzième siècle, l'entendait dans l'*Ecclésiaste* (3:11), où le mot est écrit sans vav : ce qui est caché, dit-il, parce que l'homme ne connaît pas le jour de sa mort. Ibn Ezra, un peu plus tard, n'est pas de cet avis. Pour lui, le mot ne dit jamais que le temps et la durée.
 
-On ajoute souvent à cette famille *ʿalmāh* (עַלְמָה), la jeune femme d'*Ésaïe* 7:14, et *ʿèlèm* (עֶלֶם), le jeune homme. Les dictionnaires les rangent ailleurs : une autre racine, ==être dans la force de l'âge==, que l'arabe garde dans *ghulām*, le garçon. Les lettres se ressemblent, l'histoire des mots n'est pas la même.
+On ajoute souvent à cette famille *ʿalmāh* (עַלְמָה), [[La-ʿalmah-de-Yeshaʿyahu|la jeune femme]] d'*Ésaïe* 7:14, et *ʿèlèm* (עֶלֶם), le jeune homme. Les dictionnaires les rangent ailleurs : une autre racine, ==être dans la force de l'âge==, que l'arabe garde dans *ghulām*, le garçon. Les lettres se ressemblent, l'histoire des mots n'est pas la même.
 
 ## La colline
 
@@ -72,6 +72,10 @@ Une *bəřīth-ʿōlām* n'est donc pas un « contrat éternel ». C'est ==un 
 ## Voir aussi
 
 **malʾākh**, qu'on ne reconnaît pas toujours. **nāvīʾ**, qui voit plus loin que les autres. **kāvōd**, pour qui les vieilles portes se lèvent. **bəřīth**, dont la durée se dit par ce mot.
+
+## Le pluriel
+
+Au pluriel : **ʿōlāmīm**.
 
 ## D'où nous le savons
 

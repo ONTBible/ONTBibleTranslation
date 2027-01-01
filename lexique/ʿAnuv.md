@@ -22,7 +22,7 @@ Son père s'appelle [[Qots|Qōts]], « épine ». Lui, son fils, a un nom proc
 
 Sa maison : [[Qots|Qōts]] son père.
 
-Ses frères : [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
+Son frère ou sa sœur : [[Tsovevah|Tsovévāh]]. Peut-être ses frères : [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Ses frères : [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbét
 ## Source
 
 6036 · עָנוּב
+
+Nature : personne

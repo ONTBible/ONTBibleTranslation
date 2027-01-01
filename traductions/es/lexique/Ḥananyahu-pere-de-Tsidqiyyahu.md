@@ -1,4 +1,4 @@
-# Ḥănanyāhū, padre de Tsidqiyyāhū
+# ḤănanYāhū, padre de TsidqiYYāhū
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*Ḥănanyāhū* / חֲנַנְיָהוּ) significa «**YHWH** ha mostrado su favor».
+(*ḤănanYāhū* / חֲנַנְיָהוּ) significa «**YHWH** ha mostrado su favor».
 
 ## Un hijo en el palacio
 
-En la sala del escriba, en el palacio, se sientan los **sāřīm**, los altos responsables del reino. El último al que se nombra es [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]], «*hijo de Ḥănanyāhū*» (*Jeremías* 36:12).
+En la sala del escriba, en el palacio, se sientan los **sāřīm**, los altos responsables del reino. El último al que se nombra es [[Tsidqiyyahu-fils-de-Ḥananyahu|TsidqiYYāhū]], «*hijo de ḤănanYāhū*» (*Jeremías* 36:12).
 
-Van a oír el rollo de [[Yirmeyahu|Yiřməyāhū]] y a temblar. Del propio Ḥănanyāhū, no se cuenta nada. Un hombre de nombre casi igual, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] de [[Givʿon|Givʿōn]], se opuso a [[Yirmeyahu|Yiřməyāhū]] unos años más tarde; el texto no lo relaciona con esta familia.
+Van a oír el rollo de [[Yirmeyahu|YiřməYāhū]] y a temblar. Del propio ḤănanYāhū, no se cuenta nada. Un hombre de nombre casi igual, [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] de [[Givʿon|Givʿōn]], se opuso a [[Yirmeyahu|YiřməYāhū]] unos años más tarde; el texto no lo relaciona con esta familia.
 
 ## Ver también
 
-Su hijo: [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]].
+Su hijo: [[Tsidqiyyahu-fils-de-Ḥananyahu|TsidqiYYāhū]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Ḥananyahu-sar-de-ʿUzziyyahu|Ḥănanyāhū, sař de ʿUzziyyāhū]]
+- [[Ḥananyahu-sar-de-ʿUzziyyahu|ḤănanYāhū, sař de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · חֲנַנְיָהוּ
 
 Varias personas llevan este nombre; el número 2608 es el de todas ellas.
+
+Nature : personne

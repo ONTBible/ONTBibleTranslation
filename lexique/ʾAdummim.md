@@ -35,3 +35,5 @@ Les deux bouts de la route : [[Yeriḥo|Yəřīḥō]] et [[Yerushalayim|Yəřū
 ## Source
 
 131 · אֲדֻמִּים
+
+Nature : lieu

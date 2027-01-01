@@ -1,4 +1,4 @@
-# ʾÉliyyāh, kohén de la famille de Ḥāřim
+# ʾÉliYYāh, kohén de la famille de Ḥāřim
 
 ## Prononciation
 
@@ -10,20 +10,20 @@
 
 ## Le **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». Yāh est une forme courte de **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». Yāh est une forme courte de **YHWH**.
 
 ## Le nom d'un nāvīʾ
 
-Quatre cents ans plus tôt, [[ʾEliyyahu|ʾÉliyyāhū]], un **nāvīʾ**, avait tenu tête à un **mèlèkh** marié à une étrangère (*1 Rois* 16:31). Le **kohén** qui porte ici son nom, dans une forme plus courte, a lui aussi épousé une étrangère. Il est de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Esdras* 10:21).
+Quatre cents ans plus tôt, [[ʾEliyyahu|ʾÉliYYāhū]], un **nāvīʾ**, avait tenu tête à un **mèlèkh** marié à une étrangère (*1 Rois* 16:31). Le **kohén** qui porte ici son nom, dans une forme plus courte, a lui aussi épousé une étrangère. Il est de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Esdras* 10:21).
 
-L'enquête menée par [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y trouve cinq hommes. ʾÉliyyāh est le deuxième, après [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]].
+L'enquête menée par [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y trouve cinq hommes. ʾÉliYYāh est le deuxième, après [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliyyāh de la famille de ʿÉlām]]
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh, fils de Yəřoḥām]]
+- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliYYāh de la famille de ʿÉlām]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh, fils de Yəřoḥām]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · אֵלִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 452 est le leur à toutes.
+
+Nature : personne

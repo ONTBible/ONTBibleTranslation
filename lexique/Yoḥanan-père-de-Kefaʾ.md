@@ -33,7 +33,7 @@ Chez *Jean*, son nom grec est (*Iōannēs* / Ἰωάννης), mais on ne le lit
 
 Son fils : [[Kéfāʾ]].
 
-Le même **shém**, porté par d'autres : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]].
+Le même **shém**, porté par d'autres : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de ZəkhařYāh]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]].
 
 Le **nāvīʾ** dont *Matthieu* lui donne le nom : [[Yōnāh]].
 
@@ -46,12 +46,12 @@ Douze autres personnes le portent.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, fils de ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, huitième des chefs de Gād]]
 
 ## D'où nous le savons
@@ -65,3 +65,5 @@ Douze autres personnes le portent.
 G2491 · Ἰωάννης
 
 Le nom existe en hébreu (3110), mais pour d'autres hommes, d'abord Yōḥānān fils de Qāřéaḥ. Celui-ci ne nous vient que du grec, Ἰωάννου.
+
+Nature : personne

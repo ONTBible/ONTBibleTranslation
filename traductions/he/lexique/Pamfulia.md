@@ -39,3 +39,5 @@
 ## Source
 
 G3828 · Παμφυλία
+
+Nature : lieu

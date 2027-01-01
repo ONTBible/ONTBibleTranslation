@@ -19,7 +19,7 @@ Mākhīř es el hijo primogénito de [[Menashsheh-fils-de-Yosef|Mənashshèh]], 
 
 ## El país de Gilʿād
 
-[[Yisraʾel|Yisřāʾél]] se queda muchísimo tiempo en [[Mitsrayim|Mitsřayim]]. Cuando el pueblo sale de allí, el nombre de Mākhīř designa a una gran familia, la de sus descendientes.
+[[Yisraʾel|YisřāʾÉl]] se queda muchísimo tiempo en [[Mitsrayim|Mitsřayim]]. Cuando el pueblo sale de allí, el nombre de Mākhīř designa a una gran familia, la de sus descendientes.
 
 Esta marcha hacia las alturas de [[Gilʿad|Gilʿād]], al oriente del [[Yarden|Yařdén]]. Las toma y echa de ellas a los [[ʾEmori|ʾĔmořī]]. ==Entonces [[Mosheh|Moshèh]] da [[Gilʿad|Gilʿād]] «*a Mākhīř, hijo de [[Menashsheh-fils-de-Yosef|Mənashshèh]]*»== (*Números* 32:40). El libro de *Josué* dice por qué: «*porque era hombre de guerra*» (*Josué* 17:1).
 
@@ -43,7 +43,7 @@ La **ʾishshāh** de Mākhīř se llama [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkh
 
 Sus padres: [[Menashsheh-fils-de-Yosef|Mənashshèh]], su padre, y [[ha-ʾArammiyyah-mere-de-Makhir|ha-ʾĂřammiyyāh]], su madre.
 
-Su hermano: [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]].
+Su hermano: [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]].
 
 Su **ʾishshāh**: [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
 
@@ -53,7 +53,7 @@ Sus hijos: [[Gilʿad-fils-de-Makhir|Gilʿād]], [[Peresh|Pèřèsh]], [[Sharesh|
 
 Otra persona lo lleva.
 
-- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř, hijo de ʿAmmīʾél]]
+- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř, hijo de ʿAmmīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -67,3 +67,5 @@ Otra persona lo lleva.
 — · מָכִיר
 
 Varias personas llevan este nombre; el número 4353 es el de todas ellas.
+
+Nature : personne · peuple

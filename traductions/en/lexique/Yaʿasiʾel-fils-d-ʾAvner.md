@@ -1,4 +1,4 @@
-# Yaʿăsīʾél, son of ʾAvnéř
+# YaʿăsīʾÉl, son of ʾAvnéř
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) joins the verb *ʿāsāh*, to make, and **ʾÉl**, God: “God makes”.
+(*YaʿăsīʾÉl* / יַעֲשִׂיאֵל) joins the verb *ʿāsāh*, to make, and **ʾÉl**, God: “God makes”.
 
 ## The son of the former enemy?
 
-Yaʿăsīʾél, “*son of [[ʾAvner|ʾAvnéř]]*”, is the leader of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 27:21). One thinks at once of the great [[ʾAvner|ʾAvnéř]]. He was from this tribe, and he commanded [[Shaʾul-fils-de-Qish|Shāʾūl]]'s army against [[Dawid|Dāwid]]. In the end he made peace with him, then [[Yoʾav|Yōʾāv]] killed him. If this is indeed his father, [[Dawid|Dāwid]] gave an office to the son of his former opponent. The verse does not say.
+YaʿăsīʾÉl, “*son of [[ʾAvner|ʾAvnéř]]*”, is the leader of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 27:21). One thinks at once of the great [[ʾAvner|ʾAvnéř]]. He was from this tribe, and he commanded [[Shaʾul-fils-de-Qish|Shāʾūl]]'s army against [[Dawid|Dāwid]]. In the end he made peace with him, then [[Yoʾav|Yōʾāv]] killed him. If this is indeed his father, [[Dawid|Dāwid]] gave an office to the son of his former opponent. The verse does not say.
 
 ## See also
 
@@ -24,7 +24,7 @@ House: [[ʾAvner|ʾAvnéř]], the father.
 
 One other person bears it.
 
-- [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél, the Mətsovāyāh]]
+- [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl, the Mətsovāyāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · יַעֲשִׂיאֵל
 
 Several people bear this name; the number 3300 belongs to all of them.
+
+Nature : personne

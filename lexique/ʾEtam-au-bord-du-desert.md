@@ -14,7 +14,7 @@
 
 ## Au bord du désert
 
-[[Yisraʾel|Yisřāʾél]] quitte [[Mitsrayim|Mitsřayim]]. Sa première étape est [[Sukkot|Sukkōth]]. La deuxième est ʾÉthām, « *au bord du désert* » (*Exode* 13:20). Après, il n'y a plus de villes ni de champs.
+[[Yisraʾel|YisřāʾÉl]] quitte [[Mitsrayim|Mitsřayim]]. Sa première étape est [[Sukkot|Sukkōth]]. La deuxième est ʾÉthām, « *au bord du désert* » (*Exode* 13:20). Après, il n'y a plus de villes ni de champs.
 
 C'est là que le texte parle pour la première fois de la colonne. **YHWH** marche devant eux, le jour dans une colonne de nuée, la nuit dans une colonne de feu, ==pour qu'ils puissent avancer jour et nuit== (*Exode* 13:21).
 
@@ -37,3 +37,5 @@ Le même désert : [[Shur|Shūř]]. L'étape qui suit la mer : [[Marah|Māřāh]
 ## Source
 
 864 · אֵתָם
+
+Nature : lieu

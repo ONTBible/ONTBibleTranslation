@@ -15,7 +15,7 @@
 
 Řāfāh never acts. The text speaks only of those who “*were born to Řāfāh, at [[Gat|Gath]]*” (*2 Samuel* 21:22). They are warriors of the [[Pelishtim|Pəlishtīm]], and [[Dawid|Dāwid]] finds them in front of him at the end of his wars.
 
-One carries a spear whose point weighs three hundred weights of bronze. [[Saf|Another]] falls under the blows of [[Sibbekhay|Sibbəkhay]]. A third, very tall, has six fingers on each hand and six toes on each foot, “*twenty-four in all*” (*2 Samuel* 21:20). He mocks [[Yisraʾel|Yisřāʾél]], and a nephew of [[Dawid|Dāwid]] kills him.
+One carries a spear whose point weighs three hundred weights of bronze. [[Saf|Another]] falls under the blows of [[Sibbekhay|Sibbəkhay]]. A third, very tall, has six fingers on each hand and six toes on each foot, “*twenty-four in all*” (*2 Samuel* 21:20). He mocks [[Yisraʾel|YisřāʾÉl]], and a nephew of [[Dawid|Dāwid]] kills him.
 
 The story counts them up: four men, all fallen by the hand of [[Dawid|Dāwid]] and his servants.
 
@@ -47,3 +47,5 @@ One other person bears it.
 — · רָפָה
 
 Several people bear this name; the number 7497 belongs to all of them.
+
+Nature : personne · peuple

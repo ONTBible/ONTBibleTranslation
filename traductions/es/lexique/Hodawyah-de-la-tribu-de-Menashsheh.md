@@ -1,4 +1,4 @@
-# Hōdawyāh de la tribu de Mənashshèh
+# HōdawYāh de la tribu de Mənashshèh
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). El nombre une probablemente *hōd*, «majestad», y *Yāh*, una forma corta de **YHWH**.
+(*HōdawYāh* / הוֹדַוְיָה). El nombre une probablemente *hōd*, «majestad», y *Yāh*, una forma corta de **YHWH**.
 
 ## Jefes, y luego el exilio
 
-Hōdawyāh es el sexto de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]]. Los llaman **gibbōřīm**, combatientes poderosos (*1 Crónicas* 5:24).
+HōdawYāh es el sexto de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]]. Los llaman **gibbōřīm**, combatientes poderosos (*1 Crónicas* 5:24).
 
 El versículo siguiente cambia de tono. Esas tribus abandonan al Dios de sus padres para seguir a «*los **ʾĕlohīm** de los pueblos del país*» (*1 Crónicas* 5:25). El **mèlèkh** de [[ʾAssur|ʾAshshūř]] se las lleva entonces lejos de su tierra. El texto no dice qué jefes vivían todavía ese día.
 
@@ -21,9 +21,9 @@ El versículo siguiente cambia de tono. Esas tribus abandonan al Dios de sus pad
 
 Otras tres personas lo llevan.
 
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, hijo de ʾÈlyōʿénay]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, el Léwī]]
-- [[Hodawyah-pere-de-Meshullam|Hōdawyāh, padre de Məshullām]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, hijo de ʾÈlYōʿénay]]
+- [[Hodawyah-le-Lewi|HōdawYāh, el Léwī]]
+- [[Hodawyah-pere-de-Meshullam|HōdawYāh, padre de Məshullām]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · הוֹדַוְיָה
 
 Varias personas llevan este nombre; el número 1938 es el de todas ellas.
+
+Nature : personne

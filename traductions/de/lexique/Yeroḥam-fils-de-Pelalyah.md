@@ -1,4 +1,4 @@
-# Yəřoḥām, Sohn von Pəlalyāh
+# Yəřoḥām, Sohn von PəlalYāh
 
 ## Aussprache
 
@@ -15,15 +15,15 @@
 
 ## Sein Vater hängt von der Seite ab
 
-In *1. Chronik* 9:12 ist Yəřoḥām „*Sohn von [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*“. In *Nehemia* 11:12 ist er „*Sohn von [[Pelalyah|Pəlalyāh]]*“, und [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] kommt erst drei Namen weiter oben. Die erste Liste hat wohl gekürzt: Sie ist vom Vater zu einem bekannten Vorfahren gesprungen.
+In *1. Chronik* 9:12 ist Yəřoḥām „*Sohn von [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*“. In *Nehemia* 11:12 ist er „*Sohn von [[Pelalyah|PəlalYāh]]*“, und [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] kommt erst drei Namen weiter oben. Die erste Liste hat wohl gekürzt: Sie ist vom Vater zu einem bekannten Vorfahren gesprungen.
 
-Sein Sohn [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] ist ein **kohén**, der sich nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] niederlässt. Von Yəřoḥām selbst erzählt die Bibel nichts.
+Sein Sohn [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] ist ein **kohén**, der sich nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] niederlässt. Von Yəřoḥām selbst erzählt die Bibel nichts.
 
 ## Siehe auch
 
-Das Haus: [[Pelalyah|Pəlalyāh]], der Vater.
+Das Haus: [[Pelalyah|PəlalYāh]], der Vater.
 
-Der Sohn: [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]].
+Der Sohn: [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]].
 
 ## Derselbe Name
 
@@ -33,8 +33,8 @@ Sechs weitere Personen tragen ihn.
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām aus dem Stamm Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, Sohn von ʾĔlīhūʾ]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, Vater von Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרֹחָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3395 gehört ihnen allen.
+
+Nature : personne

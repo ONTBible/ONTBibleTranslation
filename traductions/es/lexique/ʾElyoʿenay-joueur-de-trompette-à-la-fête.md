@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay, trompetista en la fiesta
+# ʾÈlYōʿénay, trompetista en la fiesta
 
 ## Pronunciación
 
@@ -9,21 +9,21 @@
 
 ## El **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos». Es una frase entera en un solo nombre.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos». Es una frase entera en un solo nombre.
 
 ## Soplar en la casa de Dios
 
-Las trompetas son cosa de los **kohănīm**: es a ellos a quienes la *tōřāh* las confía (*Números* 10:8). El día de la fiesta de la muralla, son siete los que las tocan, y ʾÈlyōʿénay es el quinto, entre [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]] y [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]] (*Nehemías* 12:41). Un [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén del mismo nombre]] se había casado con una extranjera en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:22). No se sabe si es él.
+Las trompetas son cosa de los **kohănīm**: es a ellos a quienes la *tōřāh* las confía (*Números* 10:8). El día de la fiesta de la muralla, son siete los que las tocan, y ʾÈlYōʿénay es el quinto, entre [[Mikhayah-joueur-de-trompette-à-la-fête|MīkhāYāh]] y [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh]] (*Nehemías* 12:41). Un [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén del mismo nombre]] se había casado con una extranjera en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:22). No se sabe si es él.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay de la familia de Zattūʾ]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay de la tribu de Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, hijo de Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, hijo de Nəʿařyāh]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén de la familia de Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay de la familia de Zattūʾ]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay de la tribu de Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, hijo de Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, hijo de NəʿařYāh]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén de la familia de Pashḥūř]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras cinco personas lo llevan.
 — · אֶלְיוֹעֵינַי
 
 Varias personas llevan este nombre; el número 454 es el de todas ellas.
+
+Nature : personne

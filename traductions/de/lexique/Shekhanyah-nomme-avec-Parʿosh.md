@@ -1,4 +1,4 @@
-# Shəkhanyāh, zusammen mit Pařʿosh genannt
+# ShəkhanYāh, zusammen mit Pařʿosh genannt
 
 ## Aussprache
 
@@ -12,22 +12,22 @@
 
 ## Der **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) bedeutet „Yāh hat seine Wohnung genommen“. Yāh ist eine Kurzform von **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) bedeutet „Yāh hat seine Wohnung genommen“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein Name, der allein geblieben ist
 
-In der Liste derer, die mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aufbrechen, folgt auf jede Familie der Name ihres Oberhaupts. Hier liest man „*von den Söhnen von Shəkhanyāh*“, und danach nichts. Der Text geht sofort zur Familie von [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] über (*Esra* 8:3).
+In der Liste derer, die mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aufbrechen, folgt auf jede Familie der Name ihres Oberhaupts. Hier liest man „*von den Söhnen von ShəkhanYāh*“, und danach nichts. Der Text geht sofort zur Familie von [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] über (*Esra* 8:3).
 
-Diese Wörter beenden vielleicht den Satz davor, der von [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] spricht, aus der Familie von [[Dawid|Dāwid]]. Denn ein [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], ein Nachkomme von [[Dawid|Dāwid]], hat eben einen [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] in seiner Familie (*1. Chronik* 3:22). Der Text erlaubt es nicht, sicher zu sein.
+Diese Wörter beenden vielleicht den Satz davor, der von [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] spricht, aus der Familie von [[Dawid|Dāwid]]. Denn ein [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]], ein Nachkomme von [[Dawid|Dāwid]], hat eben einen [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] in seiner Familie (*1. Chronik* 3:22). Der Text erlaubt es nicht, sicher zu sein.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, Nachkomme von Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, Sohn von ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, Sohn von Yaḥăzīʾél]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, Sohn von Yəḥīʾél]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, Nachkomme von Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, Sohn von ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, Sohn von YaḥăzīʾÉl]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, Sohn von YəḥīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁכַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7935 gehört ihnen allen.
+
+Nature : personne

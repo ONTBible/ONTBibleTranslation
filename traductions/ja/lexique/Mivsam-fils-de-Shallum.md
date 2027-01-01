@@ -13,9 +13,9 @@
 
 ## 荒れ野から来た二つの名か
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の[[Mivsam-fils-de-Yishmaʿeʾl|息子の一人]]はMivsām（ミヴサーㇺ）といい、その次の子は[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）といいます（*創世記* 25:13-14）。ところが[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族に、この二つの名がまたそろって出てきます。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）の子Mivsām（ミヴサーㇺ）と、その息子[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）です（*歴代誌上* 4:25）。
+[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の[[Mivsam-fils-de-Yishmaʿeʾl|息子の一人]]はMivsām（ミヴサーㇺ）といい、その次の子は[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（ミㇱマーʿァ）といいます（*創世記* 25:13-14）。ところが[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族に、この二つの名がまたそろって出てきます。[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）の子Mivsām（ミヴサーㇺ）と、その息子[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）です（*歴代誌上* 4:25）。
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）は南に、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の人々が行き来する荒れ野のふちに住んでいました。家族がまじり合ったのかもしれません。本文は語っていません。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）は南に、[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の人々が行き来する荒れ野のふちに住んでいました。家族がまじり合ったのかもしれません。本文は語っていません。
 
 ## あわせて読む
 
@@ -27,7 +27,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām（ミヴサーㇺ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām（ミヴサーㇺ）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · מִבְשָׂם
 
 この名を持つ人は何人もいます。4017番は、その全員に共通の番号です。
+
+Nature : personne

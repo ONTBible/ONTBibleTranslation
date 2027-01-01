@@ -1,4 +1,4 @@
-# Pədahʾél
+# PədahʾÉl
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Pədahʾél* / פְּדַהְאֵל). Der Name bedeutet „**ʾÉl** hat losgekauft“: Gott hat gezahlt, um zu befreien.
+(*PədahʾÉl* / פְּדַהְאֵל). Der Name bedeutet „**ʾÉl** hat losgekauft“: Gott hat gezahlt, um zu befreien.
 
 ## Die Liste schließt
 
-Pədahʾél, Sohn von [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], ist das letzte der zehn bestimmten Oberhäupter. Er vertritt [[Naftali|Naftālī]] (*Numeri* 34:28).
+PədahʾÉl, Sohn von [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], ist das letzte der zehn bestimmten Oberhäupter. Er vertritt [[Naftali|Naftālī]] (*Numeri* 34:28).
 
-Der nächste Vers fasst ihre Aufgabe zusammen: „*Das sind die, denen **YHWH** befohlen hat, den Söhnen von [[Yisraʾel|Yisřāʾél]] das Erbe zuzuteilen, im Land [[Kenaʿan|Kənaʿan]]*“ (*Numeri* 34:29). Beim Auslosen kommt der Anteil von [[Naftali|Naftālī]] auch erst gegen Ende heraus, als vorletzter (*Josua* 19:32).
+Der nächste Vers fasst ihre Aufgabe zusammen: „*Das sind die, denen **YHWH** befohlen hat, den Söhnen von [[Yisraʾel|YisřāʾÉl]] das Erbe zuzuteilen, im Land [[Kenaʿan|Kənaʿan]]*“ (*Numeri* 34:29). Beim Auslosen kommt der Anteil von [[Naftali|Naftālī]] auch erst gegen Ende heraus, als vorletzter (*Josua* 19:32).
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Das Haus: [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], der Vater.
 ## Source
 
 6300 · פְּדַהְאֵל
+
+Nature : personne

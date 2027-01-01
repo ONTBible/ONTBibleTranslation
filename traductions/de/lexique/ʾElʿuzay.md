@@ -14,7 +14,7 @@
 
 ## Namen, die einander antworten
 
-Fünf Männer aus [[Binyamin|Binyāmin]] werden in diesem Vers genannt, und ʾÈlʿūzay ist der erste (*1. Chronik* 12:6 (12:5)). Vier dieser Namen sprechen von Gott. Er ist meine Kraft, sagt dieser. Er ist Herr, sagt [[Beʿalyah|Bəʿalyāh]]. Er hat behütet, sagt [[Shemaryahu|Shəmařyāhū]]. Er hat gerichtet, sagt [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
+Fünf Männer aus [[Binyamin|Binyāmin]] werden in diesem Vers genannt, und ʾÈlʿūzay ist der erste (*1. Chronik* 12:6 (12:5)). Vier dieser Namen sprechen von Gott. Er ist meine Kraft, sagt dieser. Er ist Herr, sagt [[Beʿalyah|BəʿalYāh]]. Er hat behütet, sagt [[Shemaryahu|ShəmařYāhū]]. Er hat gerichtet, sagt [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū]].
 
 Diese Männer kommen nach [[Tsiqlag|Tsīqəlag]], um für [[Dawid|Dāwid]] zu kämpfen. Ihre Eltern hatten ihnen die Namen lange vorher gegeben, ohne zu wissen, auf welche Seite sie gehen würden.
 
@@ -26,3 +26,5 @@ Diese Männer kommen nach [[Tsiqlag|Tsīqəlag]], um für [[Dawid|Dāwid]] zu k�
 ## Source
 
 498 · אֶלְעוּזַי
+
+Nature : personne

@@ -35,3 +35,5 @@ Wer diesen Befehl änderte, der würde an einen Balken gehängt, den man aus sei
 ## Source
 
 8370 · שְׁתַר בּוֹזְנַי
+
+Nature : personne

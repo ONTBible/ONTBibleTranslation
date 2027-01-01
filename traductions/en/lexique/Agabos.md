@@ -27,3 +27,5 @@ Years later, at [[Kaisareia-au-bord-de-la-mer|Kaisareia]], he takes [[Shaʾul-de
 G13 · Ἅγαβος
 
 This name comes to us only from the Greek of the New Testament: Ἄγαβος.
+
+Nature : personne

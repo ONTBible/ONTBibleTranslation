@@ -24,7 +24,7 @@ The letter to the Ephesians asks its readers to take no part in the works of dar
 
 ### A judge's word
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), “reprove”: 11 of the 15 uses compared. In [[Yeshaʿyahu|Yəshaʿyāhū]], this verb goes hand in hand with “judge”. **YHWH** will judge between the **gōyim** “*and* hōkhīaḥ *for many peoples*”, and they will hammer their swords into ploughshares (*Isaiah* 2:4).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), “reprove”: 11 of the 15 uses compared. In [[Yeshaʿyahu|YəshaʿYāhū]], this verb goes hand in hand with “judge”. **YHWH** will judge between the **gōyim** “*and* hōkhīaḥ *for many peoples*”, and they will hammer their swords into ploughshares (*Isaiah* 2:4).
 
 ## How we know this
 

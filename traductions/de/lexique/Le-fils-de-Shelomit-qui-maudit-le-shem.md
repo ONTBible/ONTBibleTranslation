@@ -4,11 +4,11 @@
 
 Man kennt den Namen seiner Mutter, [[Shelomit-fille-de-Divri|Shəlomīth]], Tochter von [[Divri|Divřī]], aus dem Stamm [[Dan|Dān]]. Man weiß, dass sein Vater ein Mann aus [[Mitsrayim|Mitsřayim]] ist. Seinen eigenen Namen gibt der Text nicht an.
 
-Das Volk ist in der Wüste. Er geht hinaus mitten unter die Söhne von [[Yisraʾel|Yisřāʾél]] und kämpft im Lager mit einem Mann aus [[Yisraʾel|Yisřāʾél]] (*Levitikus* 24:10). Man weiß nicht, worum es bei dem Streit geht.
+Das Volk ist in der Wüste. Er geht hinaus mitten unter die Söhne von [[Yisraʾel|YisřāʾÉl]] und kämpft im Lager mit einem Mann aus [[Yisraʾel|YisřāʾÉl]] (*Levitikus* 24:10). Man weiß nicht, worum es bei dem Streit geht.
 
 ## Der **Shém**
 
-Mitten in der Schlägerei „*sprach der Sohn der Frau aus [[Yisraʾel|Yisřāʾél]] den **Shém** aus und verfluchte ihn*“ (*Levitikus* 24:11). Der **Shém**, das ist der Name von **YHWH**. Der Vers wiederholt seine Worte nicht.
+Mitten in der Schlägerei „*sprach der Sohn der Frau aus [[Yisraʾel|YisřāʾÉl]] den **Shém** aus und verfluchte ihn*“ (*Levitikus* 24:11). Der **Shém**, das ist der Name von **YHWH**. Der Vers wiederholt seine Worte nicht.
 
 Man bringt ihn zu [[Mosheh|Moshèh]] und sperrt ihn ein. Niemand weiß, was mit ihm zu tun ist: Man wartet, dass **YHWH** es sagt.
 
@@ -25,3 +25,5 @@ Man führt ihn aus dem Lager hinaus und tötet ihn mit Steinwürfen (*Levitikus*
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

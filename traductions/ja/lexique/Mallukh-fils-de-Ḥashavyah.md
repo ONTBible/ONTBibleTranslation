@@ -1,4 +1,4 @@
-# Mallūkh（マッル゚ーッㇷ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子
+# Mallūkh（マッル゚ーッㇷ）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子
 
 ## 発音
 
@@ -20,7 +20,7 @@ Mallūkh（マッル゚ーッㇷ）は、歌い手[[Yedutun|ʾÉthān]]（エー
 
 ## あわせて読む
 
-家：父[[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]]（ʿハ˘シャヴヤー）。
+家：父[[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh]]（ʿハ˘シャヴヤー）。
 
 息子：[[ʿAvdi-fils-de-Mallukh|ʿAvdī]]（ʿアヴディー）。
 
@@ -45,3 +45,5 @@ Mallūkh（マッル゚ーッㇷ）は、歌い手[[Yedutun|ʾÉthān]]（エー
 — · מַלּוּךְ
 
 この名を持つ人は何人もいます。4409番は、その全員に共通の番号です。
+
+Nature : personne

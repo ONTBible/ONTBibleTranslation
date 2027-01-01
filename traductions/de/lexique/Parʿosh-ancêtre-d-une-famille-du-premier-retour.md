@@ -18,15 +18,15 @@ Nach den Namen der Oberhäupter zählt die Liste der Rückkehr aus [[Bavel|Bāv�
 
 ## Was aus der Familie wird
 
-Nicht alle waren aufgebrochen. Später machen sich 150 weitere Männer von Pařʿosh mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] auf den Weg, geführt von [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]] (*Esra* 8:3). In [[Yerushalayim|Yəřūshālayim]] findet die Untersuchung über die Ehen mit fremden Frauen sieben Männer aus dieser Familie. [[Ramyah|Řamyāh]] wird als erster genannt (*Esra* 10:25). Ein Sohn von Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], hilft auch mit, die Mauer der Stadt wieder aufzurichten (*Nehemia* 3:25). Er ist vielleicht aus derselben Familie.
+Nicht alle waren aufgebrochen. Später machen sich 150 weitere Männer von Pařʿosh mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] auf den Weg, geführt von [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]] (*Esra* 8:3). In [[Yerushalayim|Yəřūshālayim]] findet die Untersuchung über die Ehen mit fremden Frauen sieben Männer aus dieser Familie. [[Ramyah|ŘamYāh]] wird als erster genannt (*Esra* 10:25). Ein Sohn von Pařʿosh, [[Pedayah-fils-de-Parʿosh|PədāYāh]], hilft auch mit, die Mauer der Stadt wieder aufzurichten (*Nehemia* 3:25). Er ist vielleicht aus derselben Familie.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, Vorfahr von Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, Vater von Pədāyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, Vorfahr von ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, Vater von PədāYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · פַּרְעֹשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6551 gehört ihnen allen.
+
+Nature : personne · peuple

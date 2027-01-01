@@ -15,7 +15,7 @@
 
 [[Yehoʿaddah|Yəhōʿaddāh]]（耶荷¯亚德达¯°）有三个儿子：[[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]]（亚¯列麦思）、[[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]]（亚兹玛¯伟思）和 Zimřī（济姆哩¯）。[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的家族在名单上是靠最后这一个接下去的，他的儿子是 [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（摩¯察¯′；*历代志上* 8:36 和 9:42）。
 
-有一个更出名的 Zimřī（济姆哩¯），用武力夺了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王座。[[Zimri-melekh-pendant-sept-jours|那个王]]只坐了七天（*列王纪上* 16:15）。他不是这一家的人。
+有一个更出名的 Zimřī（济姆哩¯），用武力夺了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王座。[[Zimri-melekh-pendant-sept-jours|那个王]]只坐了七天（*列王纪上* 16:15）。他不是这一家的人。
 
 ## 另见
 
@@ -44,3 +44,5 @@
 — · זִמְרִי
 
 叫这个名字的不止一个人；编号 2174 是他们共用的。
+
+Nature : personne

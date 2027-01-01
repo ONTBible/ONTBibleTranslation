@@ -1,4 +1,4 @@
-# Zəkhařyāh, son of Yāřovʿām
+# ZəkhařYāh, son of Yāřovʿām
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה). The name means “Yāh has remembered”. *Yāh* is a short form of **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה). The name means “Yāh has remembered”. *Yāh* is a short form of **YHWH**.
 
 ## Six months
 
-His father [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] reigned for forty-one years. Zəkhařyāh lasts only six months in [[Shomron|Shoməřōn]] (*2 Kings* 15:8). The book says that he does what is **řaʿ**, like his fathers.
+His father [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] reigned for forty-one years. ZəkhařYāh lasts only six months in [[Shomron|Shoməřōn]] (*2 Kings* 15:8). The book says that he does what is **řaʿ**, like his fathers.
 
 A man named [[Shallum-fils-de-Yavesh|Shallūm]] plots against him. ==He strikes him in front of the people, kills him and takes his place== (*2 Kings* 15:10).
 
 ## The fourth generation
 
-The text then stops at an old promise. **YHWH** had said to Zəkhařyāh's great-great-grandfather, [[Yehuʾ|Yéhūʾ]]: “*Sons of the fourth generation will sit for you on the throne of [[Yisraʾel|Yisřāʾél]]*” (*2 Kings* 15:12).
+The text then stops at an old promise. **YHWH** had said to ZəkhařYāh's great-great-grandfather, [[Yehuʾ|Yéhūʾ]]: “*Sons of the fourth generation will sit for you on the throne of [[Yisraʾel|YisřāʾÉl]]*” (*2 Kings* 15:12).
 
-The count is exact. After [[Yehuʾ|Yéhūʾ]] reigned [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] and Zəkhařyāh. No other member of the family will come to the throne.
+The count is exact. After [[Yehuʾ|Yéhūʾ]] reigned [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] and ZəkhařYāh. No other member of the family will come to the throne.
 
 ## See also
 
@@ -33,23 +33,23 @@ House: [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], the father.
 
 17 other people bear it.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh of the family of ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh of the family of Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh of the family of ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, leader under Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, standing to the left of ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, sent to ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, son of ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, son of Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, son of Pashḥūř]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, son of Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, son of the Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, trumpet player at the celebration]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, father of ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, overseer of the work on the Temple]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh of the family of ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh of the family of Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh of the family of ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, leader under Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, standing to the left of ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, sent to ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, son of ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, son of Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, son of Pashḥūř]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, son of Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, son of Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, son of the Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, trumpet player at the celebration]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, the nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, father of ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, father of Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, overseer of the work on the Temple]]
 
 ## How we know this
 
@@ -63,3 +63,5 @@ House: [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], the father.
 — · זְכַרְיָה
 
 Several people bear this name; the number 2148 belongs to all of them.
+
+Nature : personne

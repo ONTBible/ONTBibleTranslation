@@ -10,7 +10,7 @@
 
 ### Ein Beiname, der von einem Tun kommt
 
-Er taucht die Menschen ins Wasser des [[Yarden|Yařdén]]. Darum nennt man ihn (*baptistēs* / βαπτιστής), „der Eintaucher“. Mit der Endung *-tēs* benennt das Griechische einen Mann nach dem, was er tut. Alle zwölf Stellen meinen denselben: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], den Sohn von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+Er taucht die Menschen ins Wasser des [[Yarden|Yařdén]]. Darum nennt man ihn (*baptistēs* / βαπτιστής), „der Eintaucher“. Mit der Endung *-tēs* benennt das Griechische einen Mann nach dem, was er tut. Alle zwölf Stellen meinen denselben: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], den Sohn von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 „Der Täufer“ ist im Deutschen fast ein Eigenname geworden. ==Im Griechischen hört man, was der Mann tut.== *Matthäus* führt ihn so ein: „*In jenen Tagen kommt* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *der* baptistēs *und verkündet in der Wüste von* [[Yehudah|Yəhūdāh]]“ (*Matthäus* 3:1).
 

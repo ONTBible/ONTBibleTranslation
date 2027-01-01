@@ -21,7 +21,7 @@ Der Text zählt dann auf, was er gekauft hat: das Feld, die Höhle und alle Bäu
 
 ## Sechs Menschen
 
-[[Sarah|Sāřāh]] wird als Erste dort hineingelegt. [[ʾAvraham|ʾAvřāhām]] folgt ihr, begraben von seinen beiden Söhnen, [[Yitsḥaq|Yitsḥāq]] und [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:9). Dann kommen [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] und [[Leʾah|Léʾāh]] (*Genesis* 49:31).
+[[Sarah|Sāřāh]] wird als Erste dort hineingelegt. [[ʾAvraham|ʾAvřāhām]] folgt ihr, begraben von seinen beiden Söhnen, [[Yitsḥaq|Yitsḥāq]] und [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:9). Dann kommen [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] und [[Leʾah|Léʾāh]] (*Genesis* 49:31).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] stirbt in [[Mitsrayim|Mitsřayim]]. Vor seinem Tod sagt er seinen Söhnen noch einmal, wo die Höhle liegt und wer dort schläft (*Genesis* 49:29-32). Sie bringen ihn bis dorthin zurück (*Genesis* 50:13).
 
@@ -43,3 +43,5 @@ Der Verkäufer: [[ʿEfron|ʿÈfřōn]]. Der Ort gegenüber: [[Mamreʾ|Mamřéʾ]
 ## Source
 
 4375 · מַכְפֵּלָה
+
+Nature : lieu

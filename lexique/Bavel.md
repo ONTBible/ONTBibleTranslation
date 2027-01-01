@@ -54,3 +54,5 @@ Ce que son **shém** touche : le *bālal* et le **shém** que les hommes se font
 
 894 · בָּבֶל
 G897 · Βαβυλών
+
+Nature : lieu

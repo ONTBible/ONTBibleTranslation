@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · גָּזֵז
 
 Mehrere Personen tragen diesen Namen; die Nummer 1495 gehört ihnen allen.
+
+Nature : personne

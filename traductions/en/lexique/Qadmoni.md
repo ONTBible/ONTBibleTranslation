@@ -42,3 +42,5 @@ The other peoples in the list: [[Qénī]], the Qənizzī, [[Ḥittī]], [[Perizz
 6935 · קַדְמֹנִי
 
 In the Hebrew text, this name always has the article, “the”: הַקַּדְמֹנִי, in *Genesis* 15:19 for example. The form without the article, given here, is the one in the dictionary. No verse writes it that way.
+
+Nature : peuple

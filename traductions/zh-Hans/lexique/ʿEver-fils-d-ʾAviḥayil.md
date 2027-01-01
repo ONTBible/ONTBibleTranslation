@@ -22,7 +22,7 @@
 
 家人：父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Yaʿkan|Yaʿkān]]（雅鄂卡¯恩）和 [[Ziaʿ|Zīaʿ]]（济¯娅鄂）。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Yaʿkan|Yaʿkān]]（雅鄂卡¯恩）和 [[Ziaʿ|Zīaʿ]]（济¯娅鄂）。
 
 ## 同名的人
 
@@ -44,3 +44,5 @@
 — · עֵבֶר
 
 叫这个名字的不止一个人；编号 5677 是他们共用的。
+
+Nature : personne

@@ -35,3 +35,5 @@ The man they argue with: [[Stefanos]].
 ## Source
 
 G3032 · Λιβερτῖνος
+
+Nature : peuple

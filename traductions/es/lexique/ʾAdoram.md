@@ -16,13 +16,13 @@
 
 Bajo [[Dawid|Dāwid]], ʾĂdořām tiene un cargo temido: está «*sobre el trabajo forzado*» (*2 Samuel* 20:24). Manda a los hombres obligados a trabajar para el rey.
 
-Lo conserva bajo [[Shelomoh|Shəlomoh]], que construye mucho. Se reclutan treinta mil hombres en todo [[Yisraʾel|Yisřāʾél]]. Parten en grupos de diez mil al [[Levanon|Ləvānōn]], donde se talan los árboles: un mes allí, dos meses en casa (*1 Reyes* 5:28 (5:14)).
+Lo conserva bajo [[Shelomoh|Shəlomoh]], que construye mucho. Se reclutan treinta mil hombres en todo [[Yisraʾel|YisřāʾÉl]]. Parten en grupos de diez mil al [[Levanon|Ləvānōn]], donde se talan los árboles: un mes allí, dos meses en casa (*1 Reyes* 5:28 (5:14)).
 
 ## Las piedras
 
 [[Shelomoh|Shəlomoh]] muere. Las tribus piden a su hijo [[Reḥavʿam|Řəḥavʿām]] que aligere su carga. Él responde que la hará más pesada. Se separan de él.
 
-[[Reḥavʿam|Řəḥavʿām]] les envía entonces a ʾĂdořām, el hombre mismo de los trabajos forzados. El texto no dice con qué fin. ==Todo [[Yisraʾel|Yisřāʾél]] le arroja piedras, y muere.== El rey sube a toda prisa a su carro y huye a [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 12:18).
+[[Reḥavʿam|Řəḥavʿām]] les envía entonces a ʾĂdořām, el hombre mismo de los trabajos forzados. El texto no dice con qué fin. ==Todo [[Yisraʾel|YisřāʾÉl]] le arroja piedras, y muere.== El rey sube a toda prisa a su carro y huye a [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 12:18).
 
 ## Ver también
 
@@ -36,3 +36,5 @@ Su casa: [[ʿAvdaʾ|ʿAvdāʾ]], su padre.
 ## Source
 
 151 · אֲדֹרָם
+
+Nature : personne

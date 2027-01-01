@@ -13,7 +13,7 @@
 
 ## An einem Tag erobert
 
-ʿÈglōn ist eine Stadt im Hügelland, zwischen dem Gebirge von [[Yehudah|Yəhūdāh]] und dem Meer. Ihr König heißt [[Devir-melekh-de-ʿEglon|Dəvīř]]. Er tut sich mit vier anderen Königen zusammen, um [[Givʿon|Givʿōn]] zu bestrafen, das mit [[Yisraʾel|Yisřāʾél]] Frieden geschlossen hat (*Josua* 10:3-5).
+ʿÈglōn ist eine Stadt im Hügelland, zwischen dem Gebirge von [[Yehudah|Yəhūdāh]] und dem Meer. Ihr König heißt [[Devir-melekh-de-ʿEglon|Dəvīř]]. Er tut sich mit vier anderen Königen zusammen, um [[Givʿon|Givʿōn]] zu bestrafen, das mit [[Yisraʾel|YisřāʾÉl]] Frieden geschlossen hat (*Josua* 10:3-5).
 
 Die fünf Könige werden geschlagen. Sie verstecken sich in einer Höhle, bei [[Maqqedah|Maqqédāh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lässt sie herausholen und tötet sie (*Josua* 10:16-26).
 
@@ -40,3 +40,5 @@ Der König: [[Devir-melekh-de-ʿEglon|Dəvīř]]. Die mit ihr eroberten Städte:
 5700 · עֶגְלוֹן
 
 Die Nummer 5700 dient auch für den König von Mōʾāv.
+
+Nature : lieu

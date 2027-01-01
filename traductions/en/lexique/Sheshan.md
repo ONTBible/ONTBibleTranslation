@@ -13,7 +13,7 @@
 
 ## “No sons, only daughters”
 
-Shéshān is a descendant of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], in the tribe of [[Yehudah|Yəhūdāh]]. One sentence first gives him a child, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Chronicles* 2:31). Another is more precise: “*Shéshān had no sons, only daughters*” (*1 Chronicles* 2:34). So [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] is probably a daughter.
+Shéshān is a descendant of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], in the tribe of [[Yehudah|Yəhūdāh]]. One sentence first gives him a child, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Chronicles* 2:31). Another is more precise: “*Shéshān had no sons, only daughters*” (*1 Chronicles* 2:34). So [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] is probably a daughter.
 
 In this world, land and name pass through the sons. Without a boy, the family is in danger of disappearing.
 
@@ -38,3 +38,5 @@ Daughter: [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]].
 ## Source
 
 8348 · שֵׁשָׁן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shèlèmyāh（榭列姆雅¯°），Yəhūkhal（耶胡¯桦勒）的父亲
+# ShèlèmYāh（榭列姆雅¯°），Yəhūkhal（耶胡¯桦勒）的父亲
 
 ## 读音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shèlèmyāh* / שֶׁלֶמְיָה）（榭列姆雅¯°）把 *Yāh*（**YHWH** 的简短形式）和大概是 *shèlèm* 的词连在一起，*shèlèm* 就是献给 **YHWH** 的感恩餐。确切意思不能肯定。
+（*ShèlèmYāh* / שֶׁלֶמְיָה）（榭列姆雅¯°）把 *Yāh*（**YHWH** 的简短形式）和大概是 *shèlèm* 的词连在一起，*shèlèm* 就是献给 **YHWH** 的感恩餐。确切意思不能肯定。
 
-## 他的儿子和 Yiřməyāhū（易尔默雅¯胡¯）
+## 他的儿子和 YiřməYāhū（易尔默雅¯胡¯）
 
-Shèlèmyāh（榭列姆雅¯°）有一个儿子在 **mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）手下做事：[[Yehukhal|Yəhūkhal]]（耶胡¯桦勒）。起先，这个儿子奉命去请 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）为这座城祷告（*耶利米书* 37:3）。后来，他又出现在想把 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）弄死的人中间（*耶利米书* 38:1）。
+ShèlèmYāh（榭列姆雅¯°）有一个儿子在 **mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）手下做事：[[Yehukhal|Yəhūkhal]]（耶胡¯桦勒）。起先，这个儿子奉命去请 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）为这座城祷告（*耶利米书* 37:3）。后来，他又出现在想把 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）弄死的人中间（*耶利米书* 38:1）。
 
-在第 37 章，抓 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的那个长官，父亲也叫 [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（榭列姆雅¯°）。那个 [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]（榭列姆雅¯°）被介绍为 [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]]（海˘纳恩雅¯°）的儿子，文本没有说那是同一个人。
+在第 37 章，抓 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的那个长官，父亲也叫 [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]]（榭列姆雅¯°）。那个 [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]]（榭列姆雅¯°）被介绍为 [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]]（海˘纳恩雅¯°）的儿子，文本没有说那是同一个人。
 
 ## 另见
 
@@ -26,10 +26,10 @@ Shèlèmyāh（榭列姆雅¯°）有一个儿子在 **mèlèkh**（麦列赫）
 
 另有四个人也叫这个名字。
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shèlèmyāh（榭列姆雅¯°）]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh（榭列姆雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（榭列姆雅¯°），看守库房的 kohén（科亥恩）]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh（榭列姆雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的父亲]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ShèlèmYāh（榭列姆雅¯°）]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh（榭列姆雅¯°），ḤănanYāh（海˘纳恩雅¯°）的儿子]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh（榭列姆雅¯°），看守库房的 kohén（科亥恩）]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh（榭列姆雅¯°），ḤănanYāh（海˘纳恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@ Shèlèmyāh（榭列姆雅¯°）有一个儿子在 **mèlèkh**（麦列赫）
 — · שֶׁלֶמְיָה
 
 叫这个名字的不止一个人；编号 8018 是他们共用的。
+
+Nature : personne

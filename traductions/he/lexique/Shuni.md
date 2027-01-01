@@ -32,3 +32,5 @@
 ## Source
 
 7764 · שׁוּנִי
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Un hombre de Māřéshāh
 
-Su hijo es [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un hombre que reprocha al **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] que se haya aliado con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. El texto presenta a ese hijo por su padre y por su ciudad: «*hijo de Dodāwāhū, de [[Mareshah-ville-de-Yehudah|Māřéshāh]]*» (*2 Crónicas* 20:37).
+Su hijo es [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un hombre que reprocha al **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] que se haya aliado con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. El texto presenta a ese hijo por su padre y por su ciudad: «*hijo de Dodāwāhū, de [[Mareshah-ville-de-Yehudah|Māřéshāh]]*» (*2 Crónicas* 20:37).
 
 [[Mareshah-ville-de-Yehudah|Māřéshāh]] es una ciudad de [[Yehudah|Yəhūdāh]]. Dodāwāhū quizá vivía allí también. Ningún otro hombre de la Biblia lleva este nombre.
 
@@ -31,3 +31,5 @@ Su hijo: [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]].
 ## Source
 
 1735 · דֹּדָוָהוּ
+
+Nature : personne

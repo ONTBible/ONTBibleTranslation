@@ -15,19 +15,19 @@
 
 Le corpus la connaît d'abord comme ==alliée==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], roi de Tsoř, envoie à [[Dāwid]] du cèdre, des charpentiers et des tailleurs de pierre (*2 Samuel* 5:11). Puis à [[Shelomoh|Shəlomoh]] les bois du [[Levanon|Ləvānōn]] pour la maison de **YHWH**, et les deux rois concluent une **bəřīth** (*1 Rois* 5:26 (5:12)).
 
-Un autre [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'une veuve et d'un père de Tsoř, coule le bronze des colonnes de la maison (*1 Rois* 7:13-14). ==La maison de **YHWH** porte le travail de Tsoř.==
+Un autre [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'[[La-mere-de-Ḥiram-l-artisan|une veuve]] et d'[[Le-pere-de-Ḥiram-l-artisan|un père de Tsoř]], coule le bronze des colonnes de la maison (*1 Rois* 7:13-14). ==La maison de **YHWH** porte le travail de Tsoř.==
 
 [[Ḥiram-roi-de-Tsor|Ḥīřām]] appelle [[Shelomoh|Shəlomoh]] « *mon frère* » (*1 Rois* 9:13). Bien plus tard, *Amos* 1:9 reprochera à Tsoř de ne pas s'être souvenue de « *la* **bəřīth** *des frères* ».
 
 ## La ville qui se disait achevée
 
-Puis vient le jugement, et il est long : *Ésaïe* 23, et trois chapitres d'*Ézéchiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la peint en navire : un bordage de cyprès, un mât de cèdre du [[Levanon|Ləvānōn]], une voile de lin brodé venu de [[Mitsřayim]], des rameurs des villes voisines. Elle se dit : « *je suis* **kālīl** *de beauté* » — ==achevée==. Le navire sombre au cœur des mers (*Ézéchiel* 27).
+Puis vient le jugement, et il est long : *Ésaïe* 23, et trois chapitres d'*Ézéchiel*. [[Yeḥezqeʾl|YəḥèzqÉʾl]] la peint en navire : un bordage de cyprès, un mât de cèdre du [[Levanon|Ləvānōn]], une voile de lin brodé venu de [[Mitsřayim]], des rameurs des villes voisines. Elle se dit : « *je suis* **kālīl** *de beauté* » — ==achevée==. Le navire sombre au cœur des mers (*Ézéchiel* 27).
 
 La ville qui s'appelle « rocher » sera raclée jusqu'à n'être plus ==qu'un roc nu==, une place où l'on étend les filets (*Ézéchiel* 26:4-5). Et *Zacharie* 9:3 fait sonner son nom : Tsoř s'est bâti un *mātsōř*, ==un rempart==.
 
 ## Le prince de Tsoř
 
-*Ézéchiel* 28 s'adresse à celui qui la gouverne. Son **lév** s'est élevé, et il a dit : « *je suis* **ʾÉl** *; je siège au siège de* **ʾĔlohīm** *au cœur des mers* ». La réponse tient en une ligne : « *et toi, tu es* **ʾĀdām** *et non* **ʾÉl** » (*Ézéchiel* 28:2).
+*Ézéchiel* 28 s'adresse à [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|celui qui la gouverne]]. Son **lév** s'est élevé, et il a dit : « *je suis* **ʾÉl** *; je siège au siège de* **ʾĔlohīm** *au cœur des mers* ». La réponse tient en une ligne : « *et toi, tu es* **ʾādām** *et non* **ʾÉl** » (*Ézéchiel* 28:2).
 
 Puis la complainte sur le roi de Tsoř lui dit des choses qu'on ne dit pas d'un homme : qu'il était en [[ʿÉdèn]], le jardin d'**ʾĔlohīm**, et « *tu étais un* **kəřūv** » (*Ézéchiel* 28:13-14). Les consonnes de ce dernier verset peuvent aussi se lire « *avec le* **kəřūv** », et la Septante l'a lu ainsi : « *je t'ai placé avec le keroub* ».
 
@@ -35,7 +35,7 @@ Le texte parle au roi d'une ville réelle, et lui prête une histoire qui remont
 
 ## Au temps des Bəsōřōth
 
-La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens viennent de la région de Tsoř et de [[Tsidon|Tsīdon]] pour l'entendre (*Marc* 3:8). Il passe lui-même sur ce territoire, où une femme qui n'est pas de [[Yisřāʾél]] lui demande les miettes qui tombent de la table (*Marc* 7:24-30). Plus tard, un bateau décharge sa cargaison à Tsoř ; on y trouve des disciples, on reste sept jours, puis tous, ==femmes et enfants compris==, accompagnent les voyageurs hors de la ville et s'agenouillent sur le rivage pour prier (*Actes des apôtres* 21:3-6).
+La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens viennent de la région de Tsoř et de [[Tsidon|Tsīdon]] pour l'entendre (*Marc* 3:8). Il passe lui-même sur ce territoire, où une femme qui n'est pas de [[YisřāʾÉl]] lui demande les miettes qui tombent de la table (*Marc* 7:24-30). Plus tard, un bateau décharge sa cargaison à Tsoř ; on y trouve des disciples, on reste sept jours, puis tous, ==femmes et enfants compris==, accompagnent les voyageurs hors de la ville et s'agenouillent sur le rivage pour prier (*Actes des apôtres* 21:3-6).
 
 ## En grec
 
@@ -61,3 +61,5 @@ Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvān
 
 6865 · צֹר
 G5184 · Τύρος
+
+Nature : lieu

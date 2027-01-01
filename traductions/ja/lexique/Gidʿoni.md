@@ -34,3 +34,5 @@ Gidʿonī（ギㇳ゙ʿオニー）は[[Binyamin|Binyāmin]]（ビンヤーミ�
 ## Source
 
 1441 · גִּדְעֹנִי
+
+Nature : personne

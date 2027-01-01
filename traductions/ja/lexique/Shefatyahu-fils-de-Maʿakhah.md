@@ -1,4 +1,4 @@
-# Shəfatyāhū（シェ˘ファㇳヤーフー）、Maʿăkhāh（マʿア˘ッハー）の息子
+# ShəfatYāhū（シェ˘ファㇳヤーフー）、Maʿăkhāh（マʿア˘ッハー）の息子
 
 ## 発音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ)（シェ˘ファㇳヤーフー）は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
+(*ShəfatYāhū* / שְׁפַטְיָהוּ)（シェ˘ファㇳヤーフー）は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
 
 ## Shimʿōn（シㇺʿオーン）の長
 
-Shəfatyāhū（シェ˘ファㇳヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）族を率いています（*歴代誌上* 27:16）。一覧では、[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の長[[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）のすぐ次、二番目です。順番は、生まれた順です。[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の上の二人の息子なのです。一覧はこう終わります。「*これが[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の諸部族の**sāřīm**（サーリーㇺ）である*」。長たちのことです（*歴代誌上* 27:22）。
+ShəfatYāhū（シェ˘ファㇳヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）族を率いています（*歴代誌上* 27:16）。一覧では、[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェーン）の長[[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）のすぐ次、二番目です。順番は、生まれた順です。[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）と[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）は、[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の上の二人の息子なのです。一覧はこう終わります。「*これが[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の諸部族の**sāřīm**（サーリーㇺ）である*」。長たちのことです（*歴代誌上* 27:22）。
 
 ## あわせて読む
 
@@ -25,8 +25,8 @@ Shəfatyāhū（シェ˘ファㇳヤーフー）は、[[Dawid|Dāwid]]（ダー�
 
 ほかに2人がこの名を持っています。
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū（シェ˘ファㇳヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū（シェ˘ファㇳヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū（シェ˘ファㇳヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū（シェ˘ファㇳヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@ Shəfatyāhū（シェ˘ファㇳヤーフー）は、[[Dawid|Dāwid]]（ダー�
 — · שְׁפַטְיָהוּ
 
 この名を持つ人は何人もいます。8203番は、その全員に共通の番号です。
+
+Nature : personne

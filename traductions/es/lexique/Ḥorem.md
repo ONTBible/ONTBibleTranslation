@@ -33,3 +33,5 @@ Sus vecinas en la lista: [[Yirʾon|Yiřʾōn]], [[Migdal-ʾEl|Migdal-ʾÉl]], [[
 ## Source
 
 2765 · חֳרֵם
+
+Nature : lieu

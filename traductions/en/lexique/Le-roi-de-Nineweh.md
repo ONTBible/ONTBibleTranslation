@@ -23,3 +23,5 @@ He issues an order with his nobles. No one is to eat or drink, neither the peopl
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

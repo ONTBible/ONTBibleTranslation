@@ -29,7 +29,7 @@ The Septuagint puts two Greek words on this single Hebrew word: *arkhē* in *Gen
 
 ### A domain, and not an ability
 
-Hebrew does not put the thing in the same place. When [[Ḥizqiyyahu|Ḥizqiyyāhū]] opens his treasures to the envoys of [[Bavel|Bāvèl]], he hides nothing from them “*in his house and in all his* mèmshālāh” (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Kings* 20:13. And the psalm of the going out from [[Mitsrayim|Mitsřayim]] says it of a people: “[[Yisraʾel|Yisřāʾél]], *his* mèmshālōth” (*Yisřāʾél mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psalms* 114:2.
+Hebrew does not put the thing in the same place. When [[Ḥizqiyyahu|ḤizqiYYāhū]] opens his treasures to the envoys of [[Bavel|Bāvèl]], he hides nothing from them “*in his house and in all his* mèmshālāh” (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Kings* 20:13. And the psalm of the going out from [[Mitsrayim|Mitsřayim]] says it of a people: “[[Yisraʾel|YisřāʾÉl]], *his* mèmshālōth” (*YisřāʾÉl mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psalms* 114:2.
 
 The Hebrew word refers to ==what the authority extends over==: a house, a territory, a people. The Greek *exousia* refers first to ==what is held by the one who exercises it==. In passing from one to the other, the Greek reader received an ability where the Hebrew showed an expanse. One last verse, where the Septuagint also writes *exousia*, tells its limit: “*no one has* shiltōn *over the day of death*” (*wə-ʾén shiltōn bə-yōm ha-māwèth* / וְאֵין שִׁלְטוֹן בְּיוֹם הַמָּוֶת), *Ecclesiastes* 8:8.
 

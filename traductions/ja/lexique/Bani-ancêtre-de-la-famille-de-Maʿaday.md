@@ -20,9 +20,9 @@
 
 - [[Bani-de-la-seconde-famille-de-Bani|Bānī（バーニー）、Bānī（バーニー）の第二の一族の人]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（バーニー）、最初に帰還した一族の先祖]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Bani-fils-de-Shemer|Bānī（バーニー）、Shèmèř（シェメㇽ）の息子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子]]
 - [[Bani-le-Gadi|Bānī（バーニー）、Gādī（ガーディー）]]
 - [[Bani-pere-d-ʾImri|Bānī（バーニー）、ʾImřī（イㇺリー）の父]]
 - [[Bani-pere-de-Reḥum|Bānī（バーニー）、Řəḥūm（レ˘ʿフーㇺ）の父]]
@@ -41,3 +41,5 @@
 — · בָּנִי
 
 この名を持つ人は何人もいます。1137番は、その全員に共通の番号です。
+
+Nature : personne

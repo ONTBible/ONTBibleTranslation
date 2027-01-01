@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · אֶלְיָדָע
 
 Plusieurs personnes portent ce nom ; le numéro 450 est le leur à toutes.
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## 带领 Binyāmin（比恩雅¯米恩）的人
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）最小的儿子。他的支派是营里人数最少的几个之一：35400 人。ʾĂvīdān（阿˘维¯达¯恩）是他们的首领（*民数记* 1:11）。
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）最小的儿子。他的支派是营里人数最少的几个之一：35400 人。ʾĂvīdān（阿˘维¯达¯恩）是他们的首领（*民数记* 1:11）。
 
 他带他们在西边安营，和 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）、[[Menashsheh|Mənashshèh]]（默纳什榭°）在一起（*民数记* 2:22）。这三个支派出自同一根枝子：[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）和 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫），也就是另外两个支派的父亲，都是 [[Raḥel|Řāḥél]]（喇¯黑勒）的儿子。
 
@@ -38,3 +38,5 @@
 ## Source
 
 27 · אֲבִידָן
+
+Nature : personne

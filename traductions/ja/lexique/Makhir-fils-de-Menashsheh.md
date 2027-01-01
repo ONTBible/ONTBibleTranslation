@@ -19,7 +19,7 @@ Mākhīř（マーッヒーㇽ）は[[Menashsheh-fils-de-Yosef|Mənashshèh]]（
 
 ## Gilʿād（ギㇽ゚ʿアーㇳ゙）の地
 
-[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は、とても長いあいだ[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）にとどまります。民がそこを出るとき、Mākhīř（マーッヒーㇽ）の名は、大きな一族、その子孫たちを指すようになっています。
+[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）は、とても長いあいだ[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）にとどまります。民がそこを出るとき、Mākhīř（マーッヒーㇽ）の名は、大きな一族、その子孫たちを指すようになっています。
 
 一族は、[[Yarden|Yařdén]]（ヤㇽデーン）の東、[[Gilʿad|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の高地へ進みます。そこを取り、[[ʾEmori|ʾĔmořī]]（エ˘モリー）を追い出します。==そこで[[Mosheh|Moshèh]]（モシェ）は、[[Gilʿad|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）を「[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）*の息子Mākhīř（マーッヒーㇽ）に*」与えます==（*民数記* 32:40）。*ヨシュア記*はその理由を言います。「*彼は戦士だったからである*」（*ヨシュア記* 17:1）。
 
@@ -43,7 +43,7 @@ Mākhīř（マーッヒーㇽ）の**ʾishshāh**（イッシャー）は、[[M
 
 両親：父[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）、母[[ha-ʾArammiyyah-mere-de-Makhir|ha-ʾĂřammiyyāh]]（ハ＝ア˘ラㇺミッヤー）。
 
-兄弟：[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（アㇲリーエーㇽ゚）。
+兄弟：[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）。
 
 この人の**ʾishshāh**（イッシャー）：[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（マʿア˘ッハー）。
 
@@ -53,7 +53,7 @@ Mākhīř（マーッヒーㇽ）の**ʾishshāh**（イッシャー）は、[[M
 
 ほかに1人がこの名を持っています。
 
-- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř（マーッヒーㇽ）、ʿAmmīʾél（ʿアㇺミーエーㇽ゚）の息子]]
+- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř（マーッヒーㇽ）、ʿAmmīʾÉl（ʿアㇺミーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -67,3 +67,5 @@ Mākhīř（マーッヒーㇽ）の**ʾishshāh**（イッシャー）は、[[M
 — · מָכִיר
 
 この名を持つ人は何人もいます。4353番は、その全員に共通の番号です。
+
+Nature : personne · peuple

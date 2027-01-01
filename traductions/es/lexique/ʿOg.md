@@ -26,7 +26,7 @@ La palabra *ʿèřès* designa el lecho donde se duerme. Algunos ven en ella ==u
 
 ## La batalla, y el recuerdo
 
-ʿŌg sale con todo su pueblo al encuentro de [[Yisraʾel|Yisřāʾél]], en [[ʾÈdřèʿī]]. Y **YHWH** dice a [[Mosheh|Moshèh]]: «*no lo temas, porque lo he entregado en tu mano*» (*Números* 21:34). Lo golpean, a él, a sus hijos y a todo su pueblo, ==sin dejarle un sobreviviente==. Las sesenta ciudades de su **mamlākhāh**, de altas murallas, son tomadas (*Deuteronomio* 3:3-5).
+ʿŌg sale con todo su pueblo al encuentro de [[Yisraʾel|YisřāʾÉl]], en [[ʾÈdřèʿī]]. Y **YHWH** dice a [[Mosheh|Moshèh]]: «*no lo temas, porque lo he entregado en tu mano*» (*Números* 21:34). Lo golpean, a él, a sus hijos y a todo su pueblo, ==sin dejarle un sobreviviente==. Las sesenta ciudades de su **mamlākhāh**, de altas murallas, son tomadas (*Deuteronomio* 3:3-5).
 
 Luego el nombre se convierte en ==un estribillo==. [[Siḥon|Sīḥōn]] y ʿŌg, casi siempre juntos, se cuentan los dos entre los [[ʾĔmořī]]: [[Řāḥāv]] los cita en [[Yeriḥo|Yəřīḥō]] para decir lo que el país ha oído (*Josué* 2:10), los hombres de [[Givʿon|Givʿōn]] para explicar su miedo (*Josué* 9:10). Y la alabanza los guarda: «*y a ʿŌg,* **mèlèkh** *del [[Bashan|Bāshān]] — porque* **lə-ʿolām** *es su* **ḥèsèd**» (*Salmos* 136:20).
 
@@ -57,3 +57,5 @@ Quien se acuerda de él: [[Řāḥāv]]. El administrador que gobernará su anti
 ## Source
 
 5747 · עוֹג
+
+Nature : personne

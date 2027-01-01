@@ -13,7 +13,7 @@ Una hoja bien afilada es (*oxus* / ὀξύς): corta. La palabra se dice tambié
 
 El Apocalipsis la usa siete veces, siempre para una hoja: tres veces una espada, cuatro veces una hoz. La espada no se lleva en la mano. Sale de una boca: «*de su boca salía una espada de doble filo,* oxeia» (*Apocalipsis* 1:16).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] ya tenía esa imagen: «*hizo mi boca como una espada cortante*» (*Isaías* 49:2). El adjetivo hebreo es *ḥaddāh*, y la Septuaginta, la traducción griega de la Biblia hebrea, pone *oxus*. Lo hace en los tres usos comparados de ese adjetivo.
+[[Yeshaʿyahu|YəshaʿYāhū]] ya tenía esa imagen: «*hizo mi boca como una espada cortante*» (*Isaías* 49:2). El adjetivo hebreo es *ḥaddāh*, y la Septuaginta, la traducción griega de la Biblia hebrea, pone *oxus*. Lo hace en los tres usos comparados de ese adjetivo.
 
 La rapidez aparece una sola vez, en una serie de palabras de la Escritura que cita [[Shaʾul-de-Tarsos|Shāʾūl]]: «oxeis *son sus pies para derramar sangre*» (*Romanos* 3:15). En *Isaías* 59:7, esos pies corren y se apresuran.
 

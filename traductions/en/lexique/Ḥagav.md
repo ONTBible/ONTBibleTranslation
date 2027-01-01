@@ -24,3 +24,5 @@ The sons of Ḥāgāv are temple servants who came back from [[Bavel|Bāvèl]]. 
 ## Source
 
 2285 · חָגָב
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Unos muertos dejan un país por otro. Los padres de [[Yisraʾel|Yisřāʾél]] murieron en [[Mitsrayim|Mitsřayim]]; «metetethēsan *a* [[Shekhem|Shəkhèm]] *y fueron puestos en el sepulcro*» comprado por [[ʾAvraham|ʾAvřāhām]] (*Hechos de los Apóstoles* 7:16). *Tithēmi* es «poner». Con (*metatithēmi* / μετατίθημι), se pone en otra parte.
+Unos muertos dejan un país por otro. Los padres de [[Yisraʾel|YisřāʾÉl]] murieron en [[Mitsrayim|Mitsřayim]]; «metetethēsan *a* [[Shekhem|Shəkhèm]] *y fueron puestos en el sepulcro*» comprado por [[ʾAvraham|ʾAvřāhām]] (*Hechos de los Apóstoles* 7:16). *Tithēmi* es «poner». Con (*metatithēmi* / μετατίθημι), se pone en otra parte.
 
 El mismo verbo sirve para [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], que «metetethē *para no ver la muerte*» (*Hebreos* 11:5). La frase retoma el griego de *Génesis* 5:24. El hebreo dice ahí que **ʾĔlohīm** lo «tomó» (*lāqaḥ* / לָקַח).
 

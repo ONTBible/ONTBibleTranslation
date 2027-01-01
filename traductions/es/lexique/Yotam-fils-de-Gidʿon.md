@@ -38,7 +38,7 @@ Sus hermanos: [[Yeter-fils-de-Gidʿon|Yèthèř]] y [[ʾAvimelekh-fils-de-Gidʿo
 Otras dos personas lo llevan.
 
 - [[Yotam-fils-de-Yohday|Yōthām, hijo de Yohday]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, hijo de ʿUzziyyāhū]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, hijo de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras dos personas lo llevan.
 — · יוֹתָם
 
 Varias personas llevan este nombre; el número 3147 es el de todas ellas.
+
+Nature : personne

@@ -21,7 +21,7 @@ Die [[Pelishtim|Pəlishtīm]] ziehen herauf, um ihn zu holen. Da steigen dreitau
 
 Eine Stadt mit demselben Namen wird zwischen [[Beit-Leḥem|Béth Lèḥèm]] und [[Teqoaʿ|Təqōaʿ]] genannt. König [[Reḥavʿam|Řəḥavʿām]] befestigt sie (*2. Chronik* 11:6). Es gibt dort gute Quellen. Der Felsen von [[Shimshon|Shimshōn]] lag vielleicht ganz in der Nähe, vielleicht weiter im Westen: Man weiß es nicht.
 
-*1. Chronik* 4:3 spricht vom „*Vater von ʿÉtām*“: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] und ihre Schwester [[ha-Tslelponi|ha-Tslèlpōnī]] werden mit diesem Ort verbunden.
+*1. Chronik* 4:3 spricht vom „*Vater von ʿÉtām*“: [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] und ihre Schwester [[ha-Tslelponi|ha-Tslèlpōnī]] werden mit diesem Ort verbunden.
 
 Auch ein Dorf des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], weiter im Süden, heißt ʿÉtām (*1. Chronik* 4:32).
 
@@ -38,3 +38,5 @@ Der, der sich dort versteckt: [[Shimshon|Shimshōn]]. Der, der die Stadt befesti
 ## Source
 
 5862 · עֵיטָם
+
+Nature : lieu

@@ -27,3 +27,5 @@ Der Vater der beiden Brüder: [[Rimmon|Řimmōn]]. Die Stadt, die sie verlassen 
 ## Source
 
 1664 · גִּתַּיִם
+
+Nature : lieu

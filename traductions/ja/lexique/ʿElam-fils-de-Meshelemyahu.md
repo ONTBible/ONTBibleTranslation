@@ -1,4 +1,4 @@
-# ʿÉlām（ʿエーラ゚ーㇺ）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
+# ʿÉlām（ʿエーラ゚ーㇺ）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -13,13 +13,13 @@
 
 ## 門番であって、よその国の人ではない
 
-名はそうでも、この人はʿÉlām（ʿエーラ゚ーㇺ）の国の人ではありません。[[Lewi|Léwī]]（レ゚ーウィー）の部族の、聖所の門を守る[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の人です。父の[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）には七人の息子がいて、彼は五番目です（*歴代誌上* 26:3）。本文は一人ひとりの順番を挙げます。持ち場を任せる前に、男たちを並ばせるかのようです。なぜ遠い国の名をつけられたのかは、語っていません。
+名はそうでも、この人はʿÉlām（ʿエーラ゚ーㇺ）の国の人ではありません。[[Lewi|Léwī]]（レ゚ーウィー）の部族の、聖所の門を守る[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の人です。父の[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）には七人の息子がいて、彼は五番目です（*歴代誌上* 26:3）。本文は一人ひとりの順番を挙げます。持ち場を任せる前に、男たちを並ばせるかのようです。なぜ遠い国の名をつけられたのかは、語っていません。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
+家：父[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）、[[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）、[[Yatniʾel|YathnīʾÉl]]（ヤㇲ゚ニーエーㇽ゚）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
@@ -27,7 +27,7 @@
 
 - [[ʿElam|ʿÉlām]]（ʿエーラ゚ーㇺ）
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（ʿエーラ゚ーㇺ）、最初に帰還した一族の先祖]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（ʿエーラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（ʿエーラ゚ーㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām（ʿエーラ゚ーㇺ）、Shāshāq（シャーシャーʿㇰ）の息子]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（ʿエーラ゚ーㇺ）、城壁の祝いにいた人]]
 
@@ -43,3 +43,5 @@
 — · עֵילָם
 
 この名を持つ人は何人もいます。5867番は、その全員に共通の番号です。
+
+Nature : personne

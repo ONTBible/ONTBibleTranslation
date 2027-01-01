@@ -37,7 +37,7 @@ En el relato, la distinción es más vieja que el Sinaí. Antes de las aguas, [[
 
 ## El que aprende a distinguir
 
-Los **kohănīm** tienen el encargo de «*separar entre… el tāméʾ y el tāhōř*», y de enseñárselo al pueblo (Levítico 10:10-11). [[Yeḥezqeʾl|Yəḥèzqéʾl]] lo repite mucho más tarde (Ezequiel 44:23). Separar dos cosas que se tocan es el gesto mismo de la **bīnāh**.
+Los **kohănīm** tienen el encargo de «*separar entre… el tāméʾ y el tāhōř*», y de enseñárselo al pueblo (Levítico 10:10-11). [[Yeḥezqeʾl|YəḥèzqÉʾl]] lo repite mucho más tarde (Ezequiel 44:23). Separar dos cosas que se tocan es el gesto mismo de la **bīnāh**.
 
 ## Cómo lo sabemos
 
@@ -48,7 +48,7 @@ Los **kohănīm** tienen el encargo de «*separar entre… el tāméʾ y el tāh
 
 ## Formes
 
-tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
+tahor · tehorah · təhōřāh · təhořāh
 
 ## Source
 

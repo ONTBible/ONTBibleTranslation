@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ, fils de Yəqamyāh
+# ʾĔlīshāmāʿ, fils de YəqamYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Le bout de la liste
 
-La longue descente commencée avec le serviteur [[Yarḥaʿ|Yařḥāʿ]] s'arrête ici. ʾĔlīshāmāʿ, fils de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], est le treizième et dernier nom (*1 Chroniques* 2:41).
+La longue descente commencée avec le serviteur [[Yarḥaʿ|Yařḥāʿ]] s'arrête ici. ʾĔlīshāmāʿ, fils de [[Yeqamyah-fils-de-Shallum|YəqamYāh]], est le treizième et dernier nom (*1 Chroniques* 2:41).
 
 Une liste s'arrête souvent au moment où elle a été dressée. ʾĔlīshāmāʿ, ou ses enfants, avaient peut-être besoin de montrer d'où ils venaient : de [[Yehudah|Yəhūdāh]], par la fille de [[Sheshan|Shéshān]]. C'est une supposition. Le livre passe aussitôt aux fils de [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 ## Voir aussi
 
-Sa maison : [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] son père.
+Sa maison : [[Yeqamyah-fils-de-Shallum|YəqamYāh]] son père.
 
 ## Le même nom
 
@@ -30,7 +30,7 @@ Cinq autres personnes le portent.
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, fils de ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén sous Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, le scribe de Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, père de Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, père de NəthanYāh]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Cinq autres personnes le portent.
 — · אֱלִישָׁמָע
 
 Plusieurs personnes portent ce nom ; le numéro 476 est le leur à toutes.
+
+Nature : personne

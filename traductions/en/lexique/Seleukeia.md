@@ -35,3 +35,5 @@ The city whose port it is: [[Antiokheia-de-Syrie|Antiokheia]]. The island they a
 ## Source
 
 G4581 · Σελεύκεια
+
+Nature : lieu

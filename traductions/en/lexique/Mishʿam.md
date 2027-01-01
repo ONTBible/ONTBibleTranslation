@@ -20,7 +20,7 @@ Mishʿām is the second of the three sons of [[ʾElpaʿal|ʾÈlpaʿal]] who are 
 
 House: [[ʾElpaʿal|ʾÈlpaʿal]], the father.
 
-Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Shamed|Shāmèd]], [[Beriʿa
 ## Source
 
 4936 · מִשְׁעָם
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Baʿal, son of Řəʾāyāh
+# Baʿal, son of ŘəʾāYāh
 
 ## Pronunciation
 
@@ -12,13 +12,13 @@
 
 ## The father of the last leader
 
-Baʿal is of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). His father is called [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], “Yāh has seen”: a name turned towards **YHWH**. His own makes us think of the neighbours' god. But the word can also simply mean “master”, and the text does not say whom his parents had in mind.
+Baʿal is of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). His father is called [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]], “Yāh has seen”: a name turned towards **YHWH**. His own makes us think of the neighbours' god. But the word can also simply mean “master”, and the text does not say whom his parents had in mind.
 
 His son [[Beʾerah|Bəʾéřāh]] will be leader of the tribe, and will go into exile.
 
 ## See also
 
-House: [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], the father.
+House: [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]], the father.
 
 Son: [[Beʾerah|Bəʾéřāh]].
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · בַּעַל
 
 Several people bear this name; the number 1168 belongs to all of them.
+
+Nature : personne

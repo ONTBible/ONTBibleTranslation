@@ -10,7 +10,7 @@
 
 ## Zwei Generationen weiter oben
 
-Nach dem Tod von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] steht ein Mann auf, um [[Yisraʾel|Yisřāʾél]] zu retten. Das Buch *Richter* stellt ihn mit seinem Vater und seinem Großvater vor: „[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, Sohn von [[Puʾah-fils-de-Dodo|Pūʾāh]], Sohn von Dōdō*“ (*Richter* 10:1).
+Nach dem Tod von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] steht ein Mann auf, um [[Yisraʾel|YisřāʾÉl]] zu retten. Das Buch *Richter* stellt ihn mit seinem Vater und seinem Großvater vor: „[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, Sohn von [[Puʾah-fils-de-Dodo|Pūʾāh]], Sohn von Dōdō*“ (*Richter* 10:1).
 
 Dōdō ist dieser Großvater. Er ist aus dem Stamm [[Yissakhar|Yissākhāř]]. Der Vers sagt sonst nichts über ihn, und sein Name steht nur dort. Zwei Kämpfer aus der Zeit von [[Dawid|Dāwid]] haben einen Vater, der auch Dōdō heißt.
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · דּוֹדוֹ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1734 gehört ihnen allen.
+
+Nature : personne

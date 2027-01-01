@@ -39,3 +39,5 @@ Ses voisins : [[Dammeseq|Dammèsèq]] et le [[Bashan|Bāshān]].
 G5139 · Τραχωνῖτις
 
 Ce nom ne nous vient que du grec du Nouveau Testament.
+
+Nature : lieu

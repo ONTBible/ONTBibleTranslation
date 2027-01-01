@@ -11,7 +11,7 @@
 
 Poner una ley: (*nomothesia* / νομοθεσία) reúne *nomos*, la ley, y una raíz que significa «poner». La palabra designa el acto de dar leyes. Designa también el conjunto de las leyes dadas.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] enumera lo que les pertenece a los suyos, el pueblo de [[Yisraʾel|Yisřāʾél]]: «*de ellos son la adopción, y la* **kāvōd**, *y las* **bəřīth**, *y la* nomothesia, *y el servicio, y las promesas*» (*Romanos* 9:4). Habría podido escribir *nomos*. La palabra elegida puede dejar oír el don de la *Tōřāh*, y no solo su texto.
+[[Shaʾul-de-Tarsos|Shāʾūl]] enumera lo que les pertenece a los suyos, el pueblo de [[Yisraʾel|YisřāʾÉl]]: «*de ellos son la adopción, y la* **kāvōd**, *y las* **bəřīth**, *y la* nomothesia, *y el servicio, y las promesas*» (*Romanos* 9:4). Habría podido escribir *nomos*. La palabra elegida puede dejar oír el don de la *Tōřāh*, y no solo su texto.
 
 ## Cómo lo sabemos
 

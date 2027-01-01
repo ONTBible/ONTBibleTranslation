@@ -42,3 +42,5 @@ Die Schlucht: der [[ʾArnon|ʾAřnōn]]. Die dort leben: das Haus von [[Belaʿ-f
 ## Source
 
 6177 · עֲרֹעֵר
+
+Nature : lieu

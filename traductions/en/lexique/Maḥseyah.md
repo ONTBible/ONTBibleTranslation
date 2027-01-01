@@ -1,4 +1,4 @@
-# Maḥséyāh
+# MaḥséYāh
 
 ## Pronunciation
 
@@ -9,17 +9,17 @@
 
 ## The **Shém**
 
-(*Maḥséyāh* / מַחְסֵיָה) means “Yāh is a refuge”. *Yāh* is a short form of **YHWH**. A *maḥsèh* is the shelter you run to when the storm breaks.
+(*MaḥséYāh* / מַחְסֵיָה) means “Yāh is a refuge”. *Yāh* is a short form of **YHWH**. A *maḥsèh* is the shelter you run to when the storm breaks.
 
 ## The grandfather of two brothers
 
-Maḥséyāh is the father of [[Neriyyahu|Néřiyyāh]]. He has two grandsons close to [[Yirmeyahu|Yiřməyāhū]], and it is in connection with one, then with the other, that he is named.
+MaḥséYāh is the father of [[Neriyyahu|NéřiYYāh]]. He has two grandsons close to [[Yirmeyahu|YiřməYāhū]], and it is in connection with one, then with the other, that he is named.
 
-[[Barukh|Bāřūkh]] receives the deed of purchase for the field of [[ʿAnatot|ʿĂnāthōth]]. In front of witnesses, his full name is written, down to his grandfather (*Jeremiah* 32:12). [[Serayah-fils-de-Neriyyah|Səřāyāh]], for his part, goes with the **mèlèkh** to [[Bavel|Bāvèl]]. He carries a scroll that he must read there, then throw into the [[Prat|Pəřāth]] with a stone tied to it (*Jeremiah* 51:59-63).
+[[Barukh|Bāřūkh]] receives the deed of purchase for the field of [[ʿAnatot|ʿĂnāthōth]]. In front of witnesses, his full name is written, down to his grandfather (*Jeremiah* 32:12). [[Serayah-fils-de-Neriyyah|SəřāYāh]], for his part, goes with the **mèlèkh** to [[Bavel|Bāvèl]]. He carries a scroll that he must read there, then throw into the [[Prat|Pəřāth]] with a stone tied to it (*Jeremiah* 51:59-63).
 
 ## See also
 
-Son: [[Neriyyahu|Néřiyyāh]].
+Son: [[Neriyyahu|NéřiYYāh]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Son: [[Neriyyahu|Néřiyyāh]].
 ## Source
 
 4271 · מַחְסֵיָה
+
+Nature : personne

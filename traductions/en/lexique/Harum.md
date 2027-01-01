@@ -34,3 +34,5 @@ Son: [[ʾAḥarḥel|ʾĂḥařḥél]].
 ## Source
 
 2037 · הָרוּם
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bilhān, son of Yədīʿăʾél
+# Bilhān, son of YədīʿăʾÉl
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## An only son, seven grandsons
 
-Bilhān is the only named son of [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], in the tribe of [[Binyamin|Binyāmin]]. He himself has seven (*1 Chronicles* 7:10). So the whole family comes through him: 17,200 men able to go out to war (*1 Chronicles* 7:11).
+Bilhān is the only named son of [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]], in the tribe of [[Binyamin|Binyāmin]]. He himself has seven (*1 Chronicles* 7:10). So the whole family comes through him: 17,200 men able to go out to war (*1 Chronicles* 7:11).
 
 [[Bilhan-fils-de-ʾEtser|Another Bilhān]] is the son of [[ʾEtser|ʾÉtsèř]], in the mountains of [[Seʿir|Séʿīř]] (*Genesis* 36:27).
 
 ## See also
 
-House: [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], the father.
+House: [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]], the father.
 
 Children: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Binyāmin]], [[ʾEhud-fils-de-Bilhan|ʾÉhūd]], [[Kenaʿanah-fils-de-Bilhan|Kənaʿănāh]], [[Zetan|Zéthān]], [[Tarshish-fils-de-Bilhan|Tařshīsh]] and [[ʾAḥishaḥar|ʾĂḥīshāḥař]].
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · בִּלְהָן
 
 Several people bear this name; the number 1092 belongs to all of them.
+
+Nature : personne

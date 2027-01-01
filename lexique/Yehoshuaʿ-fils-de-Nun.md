@@ -84,3 +84,5 @@ Deux autres personnes le portent.
 G2424 · Ἰησοῦς
 
 Plusieurs personnes portent ce nom ; le numéro 3091 est le leur à toutes.
+
+Nature : personne

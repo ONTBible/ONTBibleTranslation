@@ -1,4 +1,4 @@
-# Yəhōḥānān, Sohn von Tōviyyāh
+# Yəhōḥānān, Sohn von TōviYYāh
 
 ## Aussprache
 
@@ -15,26 +15,26 @@
 
 ## Eine Heirat an der richtigen Stelle
 
-Sein Vater [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] wird „*der [[ʿAmmon|ʿAmmonī]]*“ genannt, aus dem Volk von [[ʿAmmon|ʿAmmōn]] (*Nehemia* 2:10). Er bekämpft die Arbeiten an der Mauer. Sein Sohn aber trägt einen Namen, der von **YHWH** spricht.
+Sein Vater [[Toviyyah-l-ʿAmmoni|TōviYYāh]] wird „*der [[ʿAmmon|ʿAmmonī]]*“ genannt, aus dem Volk von [[ʿAmmon|ʿAmmōn]] (*Nehemia* 2:10). Er bekämpft die Arbeiten an der Mauer. Sein Sohn aber trägt einen Namen, der von **YHWH** spricht.
 
-Yəhōḥānān hat die Tochter von [[Meshullam-fils-de-Berekhyah|Məshullām]] geheiratet, einem Mann, der zwei Stücke eben dieser Mauer ausgebessert hat (*Nehemia* 3:4 und 3:30). ==Die Familie des Feindes und die eines Bauenden sind nun eine einzige.== Durch solche Ehen sind viele Leute von [[Yehudah|Yəhūdāh]] mit [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] durch einen Schwur verbunden (*Nehemia* 6:18).
+Yəhōḥānān hat die Tochter von [[Meshullam-fils-de-Berekhyah|Məshullām]] geheiratet, einem Mann, der zwei Stücke eben dieser Mauer ausgebessert hat (*Nehemia* 3:4 und 3:30). ==Die Familie des Feindes und die eines Bauenden sind nun eine einzige.== Durch solche Ehen sind viele Leute von [[Yehudah|Yəhūdāh]] mit [[Toviyyah-l-ʿAmmoni|TōviYYāh]] durch einen Schwur verbunden (*Nehemia* 6:18).
 
 ## Siehe auch
 
-Das Haus: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], der Vater.
+Das Haus: [[Toviyyah-l-ʿAmmoni|TōviYYāh]], der Vater.
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān aus der Familie von Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, Heerführer von Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, Sohn von ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von Məshèlèmyāhū]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von MəshèlèmYāhū]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, dabei beim Fest der Mauer]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, Vater von Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, Vater von ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, Vater von YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Acht weitere Personen tragen ihn.
 — · יְהוֹחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3076 gehört ihnen allen.
+
+Nature : personne

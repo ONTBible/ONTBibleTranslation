@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · בֶּכֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 1071 gehört ihnen allen.
+
+Nature : personne

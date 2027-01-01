@@ -21,7 +21,7 @@ Männer von [[Gad-fils-de-Yaʿaqov|Gād]] ziehen eines Tages, zusammen mit denen
 
 Das Haus: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], der Vater.
 
-Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] und [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] und [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-
 ## Source
 
 2127 · זִיעַ
+
+Nature : personne

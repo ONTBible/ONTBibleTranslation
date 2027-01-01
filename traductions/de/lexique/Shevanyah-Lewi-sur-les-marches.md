@@ -1,4 +1,4 @@
-# Shəvanyāh, Léwī auf den Stufen
+# ShəvanYāh, Léwī auf den Stufen
 
 ## Aussprache
 
@@ -12,26 +12,26 @@
 
 ## Der **Shém**
 
-(*Shəvanyāh* / שְׁבַנְיָה). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf Yāh, eine Kurzform von **YHWH**.
+(*ShəvanYāh* / שְׁבַנְיָה). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf Yāh, eine Kurzform von **YHWH**.
 
 ## Schreien, dann preisen
 
-Shəvanyāh ist ein Mann aus [[Lewi|Léwī]], dem Stamm, der im Tempel dient. Er lebt in [[Yerushalayim|Yəřūshālayim]] zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Am vierundzwanzigsten Tag des siebten Monats fastet das Volk, in Sacktuch. Acht [[Lewi|Ləwiyyim]] steigen auf die Stufen und schreien zu **YHWH**. Shəvanyāh ist der vierte (*Nehemia* 9:4).
+ShəvanYāh ist ein Mann aus [[Lewi|Léwī]], dem Stamm, der im Tempel dient. Er lebt in [[Yerushalayim|Yəřūshālayim]] zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Am vierundzwanzigsten Tag des siebten Monats fastet das Volk, in Sacktuch. Acht [[Lewi|Ləwiyyim]] steigen auf die Stufen und schreien zu **YHWH**. ShəvanYāh ist der vierte (*Nehemia* 9:4).
 
-Gleich danach sagen acht [[Lewi|Ləwiyyim]] der Menge, sie soll aufstehen, um **YHWH** zu preisen. Es sind nicht alle dieselben. Shəvanyāh aber gehört zu beiden Gruppen, diesmal als vorletzter, vor [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Nehemia* 9:5).
+Gleich danach sagen acht [[Lewi|Ləwiyyim]] der Menge, sie soll aufstehen, um **YHWH** zu preisen. Es sind nicht alle dieselben. ShəvanYāh aber gehört zu beiden Gruppen, diesmal als vorletzter, vor [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh]] (*Nehemia* 9:5).
 
 ## Ein schriftliches Versprechen
 
-Am Ende des Gebets schreibt man eine Verpflichtung auf. Oberhäupter, [[Lewi|Ləwiyyim]] und **kohănīm** setzen ihr Siegel darauf, das als Unterschrift gilt. Der Name von Shəvanyāh kommt direkt nach den drei [[Lewi|Ləwiyyim]] des Anfangs, vor [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemia* 10:11 (10:10)).
+Am Ende des Gebets schreibt man eine Verpflichtung auf. Oberhäupter, [[Lewi|Ləwiyyim]] und **kohănīm** setzen ihr Siegel darauf, das als Unterschrift gilt. Der Name von ShəvanYāh kommt direkt nach den drei [[Lewi|Ləwiyyim]] des Anfangs, vor [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]] (*Nehemia* 10:11 (10:10)).
 
-Drei Männer mit Namen Shəvanyāh siegeln dieses Schriftstück: dieser hier, [[Shevanyah-Lewi-nomme-apres-Shereveyah|ein anderer Mann aus Léwī]] und [[Shevanyah-kohen-chef-de-famille|ein kohén]].
+Drei Männer mit Namen ShəvanYāh siegeln dieses Schriftstück: dieser hier, [[Shevanyah-Lewi-nomme-apres-Shereveyah|ein anderer Mann aus Léwī]] und [[Shevanyah-kohen-chef-de-famille|ein kohén]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh, Léwī, nach Shéřévəyāh genannt]]
-- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh, kohén und Familienoberhaupt]]
+- [[Shevanyah-Lewi-nomme-apres-Shereveyah|ShəvanYāh, Léwī, nach ShéřévəYāh genannt]]
+- [[Shevanyah-kohen-chef-de-famille|ShəvanYāh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁבַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7645 gehört ihnen allen.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 Die Spur, die ein Peitschenhieb hinterlässt, geschwollene, blau verfärbte Haut: Das ist ein (*mōlōps* / μώλωψ), eine Strieme. Das Wort nennt die Spur, nicht den Schlag.
 
-Der erste Brief von [[Kefaʾ|Kéfāʾ]] wendet sich hier an Knechte, von denen manche geschlagen werden, ohne es verdient zu haben. Er spricht zu ihnen vom Gesalbten: „*durch seinen* mōlōpi *seid ihr geheilt worden*“ (*1. Petrus* 2:24). Der Satz stammt aus [[Yeshaʿyahu|Yəshaʿyāhū]], wo im Hebräischen *ḥăvuřāthō* steht, seine Strieme (*Jesaja* 53:5). Dasselbe Wort, *ḥabbūřāh*, steht in der Regel „*Strieme für Strieme*“ (*Exodus* 21:25), und auch dort gibt es die Septuaginta, die griechische Übersetzung, mit *mōlōps* wieder. Das Hebräische sagte „wir“; der Brief sagt „ihr“.
+Der erste Brief von [[Kefaʾ|Kéfāʾ]] wendet sich hier an Knechte, von denen manche geschlagen werden, ohne es verdient zu haben. Er spricht zu ihnen vom Gesalbten: „*durch seinen* mōlōpi *seid ihr geheilt worden*“ (*1. Petrus* 2:24). Der Satz stammt aus [[Yeshaʿyahu|YəshaʿYāhū]], wo im Hebräischen *ḥăvuřāthō* steht, seine Strieme (*Jesaja* 53:5). Dasselbe Wort, *ḥabbūřāh*, steht in der Regel „*Strieme für Strieme*“ (*Exodus* 21:25), und auch dort gibt es die Septuaginta, die griechische Übersetzung, mit *mōlōps* wieder. Das Hebräische sagte „wir“; der Brief sagt „ihr“.
 
 ## Woher wir das wissen
 

@@ -36,3 +36,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater; [[Ḥām]], der Großvater; die Br�
 ## Source
 
 721 · הָאַרְוָדִי
+
+Nature : peuple

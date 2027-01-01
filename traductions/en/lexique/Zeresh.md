@@ -37,3 +37,5 @@ Zèřèsh and the advisers then change their tone. If [[Mordekhai|Mořdŏkhay]] 
 ## Source
 
 2238 · זֶרֶשׁ
+
+Nature : personne

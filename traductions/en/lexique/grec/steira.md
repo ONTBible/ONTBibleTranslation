@@ -19,7 +19,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the nine uses comp
 
 *Luke* opens his story in the same way: an old couple, without a child, “*because* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *was* steira” (*Luke* 1:7). Then a **malʾākh** announces to [[Miryam-mère-de-Yeshuaʿ|Miřyām]] that her relative is in her sixth month, “*she who is called* steira” (*Luke* 1:36).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Rejoice,* steira, *you who do not give birth*” (*Galatians* 4:27).
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Rejoice,* steira, *you who do not give birth*” (*Galatians* 4:27).
 
 ## How we know this
 

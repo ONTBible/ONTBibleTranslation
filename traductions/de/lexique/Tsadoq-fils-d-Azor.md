@@ -35,7 +35,7 @@ Der Sohn: [[Akheim]].
 
 Sieben weitere Personen tragen ihn.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, Sohn von Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, Sohn von ʾImméř]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, der kohén von Dāwid]]
@@ -55,3 +55,5 @@ Sieben weitere Personen tragen ihn.
 G4524 · Σαδώκ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

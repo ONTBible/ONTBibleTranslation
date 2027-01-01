@@ -1,4 +1,4 @@
-# Shəfatyāh, fils de Řəʿūʾél
+# ShəfatYāh, fils de ŘəʿūʾÉl
 
 ## Prononciation
 
@@ -10,15 +10,15 @@
 
 ## Le **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה). Le nom veut dire « Yāh a jugé », au sens de rendre justice à quelqu'un. *Yāh* est une forme courte de **YHWH**.
+(*ShəfatYāh* / שְׁפַטְיָה). Le nom veut dire « Yāh a jugé », au sens de rendre justice à quelqu'un. *Yāh* est une forme courte de **YHWH**.
 
 ## Un père dans la liste du retour
 
-Shəfatyāh est le père de [[Meshullam-fils-de-Shefatyah|Məshullām]], un chef de famille de [[Binyamin|Binyāmin]] à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 9:8). [[Dawid|Dāwid]] avait déjà donné ce nom à [[Shefatyah-fils-de-Dawid|un de ses fils]], né à [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:4). Dans la liste parallèle, une famille de [[Yehudah|Yəhūdāh]] compte aussi [[Shefatyah-fils-de-Mahalalʾel|un Shəfatyāh]] parmi ses ancêtres (*Néhémie* 11:4).
+ShəfatYāh est le père de [[Meshullam-fils-de-Shefatyah|Məshullām]], un chef de famille de [[Binyamin|Binyāmin]] à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 9:8). [[Dawid|Dāwid]] avait déjà donné ce nom à [[Shefatyah-fils-de-Dawid|un de ses fils]], né à [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:4). Dans la liste parallèle, une famille de [[Yehudah|Yəhūdāh]] compte aussi [[Shefatyah-fils-de-Mahalalʾel|un ShəfatYāh]] parmi ses ancêtres (*Néhémie* 11:4).
 
 ## Voir aussi
 
-Sa maison : [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]] son père.
+Sa maison : [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]] son père.
 
 Son fils : [[Meshullam-fils-de-Shefatyah|Məshullām]].
 
@@ -26,11 +26,11 @@ Son fils : [[Meshullam-fils-de-Shefatyah|Məshullām]].
 
 Cinq autres personnes le portent.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, ancêtre de 372 hommes revenus]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, ancêtre de serviteurs de Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, fils de Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, fils de Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, fils de Mattān]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, ancêtre de 372 hommes revenus]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, ancêtre de serviteurs de Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, fils de Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, fils de MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, fils de Mattān]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Cinq autres personnes le portent.
 — · שְׁפַטְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8203 est le leur à toutes.
+
+Nature : personne

@@ -27,3 +27,5 @@ Puřāh is [[Gidʿon|Gidʿōn]]'s young servant. The camp of [[Midyan|Midyān]] 
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

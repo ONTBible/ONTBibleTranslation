@@ -25,7 +25,7 @@ Otras cuatro personas lo llevan.
 
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, antepasado de ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, hijo de Shimʿī]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de ŘəʾāYāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, supervisor de las obras del Templo]]
 
 ## Cómo lo sabemos
@@ -40,3 +40,5 @@ Otras cuatro personas lo llevan.
 — · יַחַת
 
 Varias personas llevan este nombre; el número 3189 es el de todas ellas.
+
+Nature : personne

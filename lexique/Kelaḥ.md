@@ -33,3 +33,5 @@ Ce qu'elle complète : [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪ
 ## Source
 
 3625 · כֶּלַח
+
+Nature : lieu

@@ -10,7 +10,7 @@
 
 « Finir un travail », « finir un serment », « finir la journée » : (*teleutaō* / τελευτάω), c'est d'abord achever. Les Grecs disaient ainsi « finir sa vie ». Puis ils ont laissé tomber le mot « vie », et « finir » tout seul a voulu dire « mourir ». Le français fait de même avec « il s'est éteint » ou « sa fin est proche ».
 
-Un père vient trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Ma fille, à l'instant,* eteleutēsen » (*Matthieu* 9:18). [[Kefaʾ|Kéfāʾ]] dit de [[Dawid|Dāwid]] qu'il « eteleutēsen *et fut enseveli* », et que son tombeau est toujours là (*Actes* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]], « teleutōn », évoque la sortie des fils d'[[Yisraʾel|Yisřāʾél]], et donne des ordres pour ses os (*Hébreux* 11:22).
+Un père vient trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Ma fille, à l'instant,* eteleutēsen » (*Matthieu* 9:18). [[Kefaʾ|Kéfāʾ]] dit de [[Dawid|Dāwid]] qu'il « eteleutēsen *et fut enseveli* », et que son tombeau est toujours là (*Actes* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]], « teleutōn », évoque la sortie des fils d'[[Yisraʾel|YisřāʾÉl]], et donne des ordres pour ses os (*Hébreux* 11:22).
 
 ### L'hébreu dit « mourir »
 

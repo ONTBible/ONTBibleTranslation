@@ -42,3 +42,5 @@ Die Stadt: [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]. Das Volk: die [[Qeni|Qīnīm
 ## Source
 
 8654 + 8101 + 7756 · תִּרְעָתִים שִׁמְעָתִים שׂוּכָתִים
+
+Nature : peuple

@@ -31,7 +31,7 @@ Ganz streng trennt das Hebräische seine Wörter trotzdem nicht. In der Geschich
 
 ## „Kann ein Mann gebären?“
 
-[[Yirmeyahu|Yiřməyāhū]] will zeigen, wie die Panik an einem schrecklichen Tag aussieht. Dafür stellt er eine unsinnige Frage: „*Fragt doch nach und seht: Gebiert ein* zākhāř?“ (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremia 30:6. Und doch sieht er lauter Männer, die sich die Hände in die Seiten pressen, bleich wie bei einer Geburt.
+[[Yirmeyahu|YiřməYāhū]] will zeigen, wie die Panik an einem schrecklichen Tag aussieht. Dafür stellt er eine unsinnige Frage: „*Fragt doch nach und seht: Gebiert ein* zākhāř?“ (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremia 30:6. Und doch sieht er lauter Männer, die sich die Hände in die Seiten pressen, bleich wie bei einer Geburt.
 
 ## Hat das mit Erinnerung zu tun?
 

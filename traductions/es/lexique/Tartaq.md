@@ -32,3 +32,5 @@ El dios nombrado con él: [[Nivḥaz]]. Su gente: los de [[ʿAwwaʾ|ʿAwwāʾ]].
 ## Source
 
 8662 · תַּרְתָּק
+
+Nature : dieu

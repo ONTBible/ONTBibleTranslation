@@ -13,13 +13,13 @@
 
 ## Ein Vater im Stamm ʾÈfřayim
 
-Vor dem Einzug in [[Kenaʿan|Kənaʿan]] nennt **YHWH** [[Mosheh|Moshèh]] die Männer, die das Land verteilen werden. Die Liste geht Stamm für Stamm voran. Für [[ʾEfrayim|ʾÈfřayim]] nennt sie „*ein Oberhaupt: [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]], Sohn von Shiftān*“ (*Numeri* 34:24).
+Vor dem Einzug in [[Kenaʿan|Kənaʿan]] nennt **YHWH** [[Mosheh|Moshèh]] die Männer, die das Land verteilen werden. Die Liste geht Stamm für Stamm voran. Für [[ʾEfrayim|ʾÈfřayim]] nennt sie „*ein Oberhaupt: [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]], Sohn von Shiftān*“ (*Numeri* 34:24).
 
 Das ist das einzige Mal, dass Shiftān genannt wird. Man kennt weder sein Alter noch seine Familie noch das, was er getan hat. Der Text sagt auch nicht, ob er noch lebte.
 
 ## Siehe auch
 
-Der Sohn: [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]].
+Der Sohn: [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]].
 ## Source
 
 8204 · שִׁפְטָן
+
+Nature : personne

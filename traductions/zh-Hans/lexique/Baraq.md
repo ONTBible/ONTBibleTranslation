@@ -13,7 +13,7 @@
 
 ## 一道由女人传来的命令
 
-二十年来，[[Kenaʿan|Kənaʿan]]（柯纳亚恩）的 **mèlèkh**（麦列赫） [[Yavin-maître-de-Siseraʾ|Yāvīn]]（雅¯维¯恩）一直压迫 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙。他有九百辆铁车。[[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]（西¯瑟喇¯′）是他军队的 **sař**（萨尔），就是统领。
+二十年来，[[Kenaʿan|Kənaʿan]]（柯纳亚恩）的 **mèlèkh**（麦列赫） [[Yavin-maître-de-Siseraʾ|Yāvīn]]（雅¯维¯恩）一直压迫 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙。他有九百辆铁车。[[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]（西¯瑟喇¯′）是他军队的 **sař**（萨尔），就是统领。
 
 [[Devorah|Dəvōřāh]]（得沃¯喇¯°）传达 **YHWH** 的话，坐在一棵棕榈树下为百姓断事。她派人把 Bāřāq（巴¯喇¯刻）从 [[Naftali|Naftālī]]（纳夫塔¯利¯）支派的城 [[Qedesh-de-Naftali|Qèdèsh]]（恺戴什）叫来。**YHWH** 命令他带一万人上 [[Tavor|Tāvōř]]（塔¯沃¯尔）山。[[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]（西¯瑟喇¯′）会带着战车来到 [[Qishon|Qīshōn]]（季¯硕¯恩）溪谷，并且会被交在他手里（*士师记* 4:6-7）。
 
@@ -59,3 +59,5 @@ Bāřāq（巴¯喇¯刻）还在找那个统领。在一座帐篷前，一个�
 
 1301 · בָּרָק
 G913 · Βαράκ
+
+Nature : personne

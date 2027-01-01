@@ -31,3 +31,5 @@
 ## Source
 
 4936 · מִשְׁעָם
+
+Nature : personne

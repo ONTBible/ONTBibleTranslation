@@ -1,4 +1,4 @@
-# Yəshaʿyāh, hijo de Ḥănanyāh
+# YəshaʿYāh, hijo de ḤănanYāh
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה). El nombre significa «la liberación de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה). El nombre significa «la liberación de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El nieto del jefe de la vuelta
 
-Yəshaʿyāh lleva, más corto, el nombre del gran **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], que hablaba a los reyes de [[Yehudah|Yəhūdāh]] mucho antes del cautiverio. Él viene después. Su abuelo [[Zerubbavel|Zəřubbāvèl]] trajo de vuelta a unos cautivos de [[Bavel|Bāvèl]]. Su padre es [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], y a su hermano [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] se lo cita justo antes que a él (*1 Crónicas* 3:21). Es todo lo que se sabe de su vida.
+YəshaʿYāh lleva, más corto, el nombre del gran **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], que hablaba a los reyes de [[Yehudah|Yəhūdāh]] mucho antes del cautiverio. Él viene después. Su abuelo [[Zerubbavel|Zəřubbāvèl]] trajo de vuelta a unos cautivos de [[Bavel|Bāvèl]]. Su padre es [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], y a su hermano [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] se lo cita justo antes que a él (*1 Crónicas* 3:21). Es todo lo que se sabe de su vida.
 
 ## Ver también
 
-Su casa: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], su padre.
+Su casa: [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], su padre.
 
-Sus hermanos: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] y [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Sus hermanos: [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] y [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh de la familia de Məřāřī]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, hijo de ʿĂthalyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, padre de ʾĪthīʾél]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh de la familia de Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, hijo de ʿĂthalYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, padre de ʾĪthīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · יְשַׁעְיָה
 
 Varias personas llevan este nombre; el número 3470 es el de todas ellas.
+
+Nature : personne

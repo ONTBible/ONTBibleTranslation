@@ -16,13 +16,13 @@
 
 ## Tres veces en Binyāmin
 
-Məshullām es el segundo hijo de [[ʾElpaʿal|ʾÈlpaʿal]] en la segunda parte de la lista, después de [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]] (*1 Crónicas* 8:17). El nombre gustaba en su tribu. En el capítulo siguiente, entre la gente de [[Binyamin|Binyāmin]] que vive en [[Yerushalayim|Yəřūshālayim]], se encuentra todavía [[Meshullam-fils-de-Hodawyah|un Məshullām]], y luego [[Meshullam-fils-de-Shefatyah|otro]] (*1 Crónicas* 9:7-8). No son hijos suyos: el texto da el nombre de sus padres.
+Məshullām es el segundo hijo de [[ʾElpaʿal|ʾÈlpaʿal]] en la segunda parte de la lista, después de [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]] (*1 Crónicas* 8:17). El nombre gustaba en su tribu. En el capítulo siguiente, entre la gente de [[Binyamin|Binyāmin]] que vive en [[Yerushalayim|Yəřūshālayim]], se encuentra todavía [[Meshullam-fils-de-Hodawyah|un Məshullām]], y luego [[Meshullam-fils-de-Shefatyah|otro]] (*1 Crónicas* 9:7-8). No son hijos suyos: el texto da el nombre de sus padres.
 
 ## Ver también
 
 Su casa: [[ʾElpaʿal|ʾÈlpaʿal]], su padre.
 
-Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## El mismo nombre
 
@@ -31,15 +31,15 @@ Otras 19 personas lo llevan.
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la familia de ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la familia de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la familia de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, jefe del pueblo bajo NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, de pie a la izquierda de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, enviado a ʾIddō]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, hijo de ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, hijo de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, hijo de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, hijo de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, hijo de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, hijo de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, hijo de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, hijo de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, hijo de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, hijo de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, hijo de Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, hijo de Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, abuelo de Shāfān]]
@@ -60,3 +60,5 @@ Otras 19 personas lo llevan.
 — · מְשֻׁלָּם
 
 Varias personas llevan este nombre; el número 4918 es el de todas ellas.
+
+Nature : personne

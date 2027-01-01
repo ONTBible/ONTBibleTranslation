@@ -19,7 +19,7 @@ We never see him act. He is named three times, always to say whose daughter [[ʾ
 
 ## The grandfather of two tribes
 
-So Pōtī-Fèřaʿ becomes the father-in-law of [[Yosef-fils-de-Yaʿaqov|Yōséf]], a Hebrew who had still been in prison shortly before. His grandsons, [[Menashsheh-fils-de-Yosef|Mənashshèh]] and [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], will give their names to two tribes of [[Yisraʾel|Yisřāʾél]] (*Genesis* 46:20).
+So Pōtī-Fèřaʿ becomes the father-in-law of [[Yosef-fils-de-Yaʿaqov|Yōséf]], a Hebrew who had still been in prison shortly before. His grandsons, [[Menashsheh-fils-de-Yosef|Mənashshèh]] and [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], will give their names to two tribes of [[Yisraʾel|YisřāʾÉl]] (*Genesis* 46:20).
 
 Later, hunger forces the people of [[Mitsrayim|Mitsřayim]] to sell their fields to [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]. The **kohănīm** of the country keep theirs, for [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] feeds them (*Genesis* 47:22). The text does not say if Pōtī-Fèřaʿ was still alive.
 
@@ -36,3 +36,5 @@ Daughter: [[ʾAsenat|ʾĀsənath]].
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

@@ -26,3 +26,5 @@ Er ist „*der [[Beʾerot|Bəʾéřōthī]]*“, der Mann aus [[Beʾerot|Bəʾé
 ## Source
 
 5171 · נַחְרַי
+
+Nature : personne

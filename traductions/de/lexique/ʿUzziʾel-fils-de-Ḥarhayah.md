@@ -1,4 +1,4 @@
-# ʿUzzīʾél, Sohn von Ḥařhăyāh
+# ʿUzzīʾÉl, Sohn von ḤařhăYāh
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** bedeutet Gott.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** bedeutet Gott.
 
 ## Der Goldschmied
 
-ʿUzzīʾél schmilzt und bearbeitet edle Metalle. Auf der Baustelle der Mauer bessert er einen Abschnitt aus, zwischen den Männern von [[Givʿon|Givʿōn]] und [[Ḥananyah-le-parfumeur|Ḥănanyāh]], dem Salbenmischer (*Nehemia* 3:8). Er ist nicht der Einzige seines Berufs, der kommt: Andere Goldschmiede schließen den Ring um die Stadt, zusammen mit den Händlern, beim Schaftor (*Nehemia* 3:32). Sonst sagt das Buch nichts über ihn.
+ʿUzzīʾÉl schmilzt und bearbeitet edle Metalle. Auf der Baustelle der Mauer bessert er einen Abschnitt aus, zwischen den Männern von [[Givʿon|Givʿōn]] und [[Ḥananyah-le-parfumeur|ḤănanYāh]], dem Salbenmischer (*Nehemia* 3:8). Er ist nicht der Einzige seines Berufs, der kommt: Andere Goldschmiede schließen den Ring um die Stadt, zusammen mit den Händlern, beim Schaftor (*Nehemia* 3:32). Sonst sagt das Buch nichts über ihn.
 
 ## Siehe auch
 
-Das Haus: [[Ḥarhayah|Ḥařhăyāh]], der Vater.
+Das Haus: [[Ḥarhayah|ḤařhăYāh]], der Vater.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, Nachkomme von Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, Sohn von Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, Sohn von Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, Sohn von Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, Sohn von Yishʿī]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, Nachkomme von Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, Sohn von Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, Sohn von Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, Sohn von Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, Sohn von Yishʿī]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Fünf weitere Personen tragen ihn.
 — · עֻזִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5816 gehört ihnen allen.
+
+Nature : personne

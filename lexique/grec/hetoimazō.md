@@ -22,7 +22,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 54 emplois comp
 
 ### Le chemin
 
-Une voix crie dans le désert : « Hetoimasate *le chemin de* **YHWH** » (*Marc* 1:3). Ce verset vient d'[[Yeshaʿyahu|Yəshaʿyāhū]], et l'hébreu y emploie un autre verbe, *pannū* (*Ésaïe* 40:3).
+Une voix crie dans le désert : « Hetoimasate *le chemin de* **YHWH** » (*Marc* 1:3). Ce verset vient d'[[Yeshaʿyahu|YəshaʿYāhū]], et l'hébreu y emploie un autre verbe, *pannū* (*Ésaïe* 40:3).
 
 ## D'où nous le savons
 

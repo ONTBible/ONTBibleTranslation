@@ -17,14 +17,14 @@
 
 Die ersten beiden Oberhäupter, die [[Bavel|Bāvèl]] mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] verlassen, sind **kohănīm**. Der dritte, Ḥattūsh, ist aus der Familie von [[Dawid|Dāwid]], dem **mèlèkh** (*Esra* 8:2). Von einem Thron ist keine Rede mehr: Das Land gehorcht dem König von [[Paras|Pāřas]], und Ḥattūsh kehrt zurück wie die anderen.
 
-Auch die Liste der Nachkommen von [[Dawid|Dāwid]] enthält einen [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], aus der Familie eines gewissen [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1. Chronik* 3:22). Nun kommt dieser Name [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] im Buch *Esra* gleich nach dem von Ḥattūsh. Vielleicht ist es derselbe Mann.
+Auch die Liste der Nachkommen von [[Dawid|Dāwid]] enthält einen [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], aus der Familie eines gewissen [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1. Chronik* 3:22). Nun kommt dieser Name [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]] im Buch *Esra* gleich nach dem von Ḥattūsh. Vielleicht ist es derselbe Mann.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, Sohn von Shəmaʿyāh]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, Sohn von Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, Sohn von ShəmaʿYāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, Sohn von ḤăshavnəYāh]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · חַטּוּשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2407 gehört ihnen allen.
+
+Nature : personne

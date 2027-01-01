@@ -27,3 +27,5 @@ Ser amigo de un prisionero podía ser peligroso. Onēsiforos viene, sin embargo,
 G3683 · Ὀνησίφορος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ὀνησίφορος.
+
+Nature : personne

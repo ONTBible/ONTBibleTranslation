@@ -25,3 +25,5 @@ Als [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] zwei Männer schickt, um [[Yeriḥo|
 ## Source
 
 2792 · חֶרֶשׁ
+
+Nature : personne

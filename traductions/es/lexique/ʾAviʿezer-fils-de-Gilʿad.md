@@ -31,7 +31,7 @@ Después de la victoria, los hombres de [[ʾEfrayim|ʾÈfřayim]] están furioso
 
 Su casa: [[Gilʿad-fils-de-Makhir|Gilʿād]], su padre.
 
-Sus hermanos: [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] y [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Sus hermanos: [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] y [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## El mismo nombre
 
@@ -51,3 +51,5 @@ Otras dos personas lo llevan.
 — · אֲבִיעֶזֶר
 
 Varias personas llevan este nombre; el número 44 es el de todas ellas.
+
+Nature : personne · peuple

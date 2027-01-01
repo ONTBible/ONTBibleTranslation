@@ -30,3 +30,5 @@ Su hija: [[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvāh]].
 ## Source
 
 7977 · שִׁלְחִי
+
+Nature : personne

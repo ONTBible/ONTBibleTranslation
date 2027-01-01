@@ -12,11 +12,11 @@
 
 （*ʾÈlʿāzāř* / אֶלְעָזָר）（艾勒亚¯扎¯尔）的意思是“**ʾÉl**（埃勒）救助了”。**ʾÉl**（埃勒）是上帝的一个名字。
 
-## 在两个 Malkiyyāh（玛勒基伊雅¯°）中间
+## 在两个 MalkiYYāh（玛勒基伊雅¯°）中间
 
-ʾÈlʿāzāř（艾勒亚¯扎¯尔）是普通百姓，出自 [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（帕尔俄什）家族。他娶了外族女人。这一家在名单上有七个人，他是第五个。紧跟在他后面的是一个 [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]]（玛勒基伊雅¯°），往上两位又是[[Malkiyyah-premier-du-nom-chez-Parʿosh|一个]]（*以斯拉记* 10:25）。
+ʾÈlʿāzāř（艾勒亚¯扎¯尔）是普通百姓，出自 [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（帕尔俄什）家族。他娶了外族女人。这一家在名单上有七个人，他是第五个。紧跟在他后面的是一个 [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh]]（玛勒基伊雅¯°），往上两位又是[[Malkiyyah-premier-du-nom-chez-Parʿosh|一个]]（*以斯拉记* 10:25）。
 
-我们知道的第一个 [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的儿子，是 **kohén**（科亥恩）。这一个不是：他的家族归在“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）”名下，也就是其余的百姓。
+我们知道的第一个 [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的儿子，是 **kohén**（科亥恩）。这一个不是：他的家族归在“[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）”名下，也就是其余的百姓。
 
 ## 同名的人
 
@@ -43,3 +43,5 @@
 — · אֶלְעָזָר
 
 叫这个名字的不止一个人；编号 499 是他们共用的。
+
+Nature : personne

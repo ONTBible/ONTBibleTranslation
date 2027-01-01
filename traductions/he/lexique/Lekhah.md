@@ -28,3 +28,5 @@
 ## Source
 
 3922 · לֵכָה
+
+Nature : lieu

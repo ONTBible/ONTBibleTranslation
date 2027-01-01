@@ -10,7 +10,7 @@
 
 Delante de una tropa, alguien abre la marcha. Es (*proporeuomai* / προπορεύομαι), de *pro*, «delante», y *poreuomai*, «ir». Entre los griegos, «los que van delante» designa a la vanguardia.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] le habla a su hijo recién nacido: «*porque* proporeusē *delante del Señor, para preparar sus caminos*» (*Lucas* 1:76). El niño es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] le habla a su hijo recién nacido: «*porque* proporeusē *delante del Señor, para preparar sus caminos*» (*Lucas* 1:76). El niño es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 El otro uso es una petición hecha a [[ʾAharon|ʾAhăřon]] en el desierto, mientras [[Mosheh|Moshèh]] tarda: «*Haznos unos* **ʾĕlohīm** *que nos* proporeusontai» (*Hechos de los Apóstoles* 7:40). En *Éxodo* 32:1, el hebreo dice «*que irán delante de nosotros*»: *delante de nosotros* se dice (*ləfānénū* / לְפָנֵינוּ), una palabra construida sobre la de la cara. Sigue la razón: «*ese* [[Mosheh|Moshèh]] […], *no sabemos qué le ha pasado*».
 

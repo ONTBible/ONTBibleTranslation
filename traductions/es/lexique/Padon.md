@@ -22,3 +22,5 @@ La familia de Pādōn sirve en el templo. Está entre los [[Netinim|nəthīnīm]
 ## Source
 
 6303 · פָּדוֹן
+
+Nature : personne

@@ -36,3 +36,5 @@ Dónde vuelve el nombre: la palabra de [[Bilʿam|Bilʿām]], *Daniel*, y los rol
 ## Source
 
 3794 · כִּתִּים
+
+Nature : peuple · lieu

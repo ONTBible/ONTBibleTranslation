@@ -25,3 +25,5 @@ Tabbāʿōth（タッバーʿオーㇲ゚）の子らは[[Netinim|nəthīnīm]]�
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

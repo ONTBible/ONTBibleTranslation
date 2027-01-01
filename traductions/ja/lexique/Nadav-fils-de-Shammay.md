@@ -43,3 +43,5 @@ Nādāv（ナーダーヴ）は、[[Shammay-fils-d-ʾOnam|Shammay]]（シャㇺ�
 — · נָדָב
 
 この名を持つ人は何人もいます。5070番は、その全員に共通の番号です。
+
+Nature : personne

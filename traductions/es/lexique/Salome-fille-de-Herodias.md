@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · *(ningún testigo hebreo)*
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σαλώμη.
+
+Nature : personne

@@ -43,3 +43,5 @@ Her house: [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[ʿĀdāh]], and her childre
 ## Source
 
 6741 · צִלָּה
+
+Nature : personne

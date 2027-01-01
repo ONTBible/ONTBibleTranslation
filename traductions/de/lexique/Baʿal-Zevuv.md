@@ -22,9 +22,9 @@ Der Text sagt nicht, welche der beiden er meint. In [[ʿEqron|ʿÈqřōn]] selbs
 
 ## Was der Text daraus macht
 
-[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], König von [[Yisřāʾél]], ist durch das Gitter seines Obergemachs gestürzt, in [[Shomron|Shoməřōn]]. Er ist krank. Er schickt Boten: Geht und befragt Baʿal Zəvūv, den **ʾĕlohīm** von [[ʿÈqřōn]], ob ich dieses Leiden überleben werde (*2. Könige* 1:2). [[ʿÈqřōn]] ist eine Stadt der [[Pelishtim|Pəlishtīm]], im Südwesten, in der Küstenebene. Der König eines Volkes, das **YHWH** hat, lässt den Gott eines anderen Volkes befragen.
+[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], König von [[YisřāʾÉl]], ist durch das Gitter seines Obergemachs gestürzt, in [[Shomron|Shoməřōn]]. Er ist krank. Er schickt Boten: Geht und befragt Baʿal Zəvūv, den **ʾĕlohīm** von [[ʿÈqřōn]], ob ich dieses Leiden überleben werde (*2. Könige* 1:2). [[ʿÈqřōn]] ist eine Stadt der [[Pelishtim|Pəlishtīm]], im Südwesten, in der Küstenebene. Der König eines Volkes, das **YHWH** hat, lässt den Gott eines anderen Volkes befragen.
 
-Ein **malʾākh** von **YHWH** schickt [[ʾÉliyyāhū]] den Boten entgegen, mit einer Frage, die im Kapitel dreimal wiederkehrt: ==„Gibt es denn keinen **ʾĔlohīm** in [[Yisřāʾél]], dass ihr hingeht und Baʿal Zəvūv befragt, den **ʾĕlohīm** von [[ʿÈqřōn]]?“== (1:3, 6, 16). Der Vorwurf gilt nicht dem Wunsch, gesund zu werden. Er gilt ==der Adresse==: wen man fragt. Und das Urteil fällt über diese Wahl — der König wird nicht mehr von dem Bett herabsteigen, auf das er gestiegen ist (1:4). Er stirbt (1:17).
+Ein **malʾākh** von **YHWH** schickt [[ʾÉliYYāhū]] den Boten entgegen, mit einer Frage, die im Kapitel dreimal wiederkehrt: ==„Gibt es denn keinen **ʾĔlohīm** in [[YisřāʾÉl]], dass ihr hingeht und Baʿal Zəvūv befragt, den **ʾĕlohīm** von [[ʿÈqřōn]]?“== (1:3, 6, 16). Der Vorwurf gilt nicht dem Wunsch, gesund zu werden. Er gilt ==der Adresse==: wen man fragt. Und das Urteil fällt über diese Wahl — der König wird nicht mehr von dem Bett herabsteigen, auf das er gestiegen ist (1:4). Er stirbt (1:17).
 
 Noch etwas, das der Text nicht hervorhebt. Die Boten beschreiben den Mann, der sie aufgehalten hat: *ʾīsh baʿal séʿāř* (אִישׁ בַּעַל שֵׂעָר), ==ein Mann, Herr von Haar== — ein behaarter Mann oder einer, der ein Fell mit Haaren trägt: Das Hebräische lässt beides zu —, einen Ledergürtel um die Hüften (1:8). Das Kapitel verwendet *baʿal* viermal für den Gott und einmal für diesen **nāvīʾ**, den der König sofort erkennt. Man kann darin ein Spiel hören; der Text sagt es nicht.
 
@@ -45,3 +45,5 @@ Der Titel allein: [[Baʿal]].
 ## Source
 
 1176 · בַּעַל זְבוּב
+
+Nature : dieu

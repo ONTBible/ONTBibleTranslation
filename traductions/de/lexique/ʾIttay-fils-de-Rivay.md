@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · אִתַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 863 gehört ihnen allen.
+
+Nature : personne

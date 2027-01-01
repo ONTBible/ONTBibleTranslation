@@ -42,3 +42,5 @@ Su **ʾīsh**: [[Khouzas]].
 G2489 · Ἰωάννα
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

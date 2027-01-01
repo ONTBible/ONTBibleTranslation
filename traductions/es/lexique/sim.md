@@ -20,7 +20,7 @@ Es un gesto de la mano. La madre de [[Mosheh|Moshèh]] ==pone== al niño en una 
 
 Es también ==establecer==, fijar una cosa para que aguante. «*Puse la arena como límite al mar*», dice **YHWH** (*Jeremías* 5:22). Las olas se agitan, y no pasan.
 
-Y es también ==dar un cargo==. Los ancianos van a buscar a [[Shemuʾel|Shəmūʾél]]: «*Ponnos un rey*» (*1 Samuel* 8:5). En español hacemos lo mismo: *lo pusieron de encargado*. El mismo verbo va de la cuna al trono.
+Y es también ==dar un cargo==. Los ancianos van a buscar a [[Shemuʾel|ShəmūʾÉl]]: «*Ponnos un rey*» (*1 Samuel* 8:5). En español hacemos lo mismo: *lo pusieron de encargado*. El mismo verbo va de la cuna al trono.
 
 ## En el Jardín
 
@@ -37,8 +37,8 @@ Hasta aquí, *poner* sigue a *sīm* paso a paso. Y todavía da uno más: en hebr
 Hay una diferencia. En español se le pone nombre a cualquier recién nacido. En hebreo, esta manera de hablar se encuentra ==cuando un nombre reemplaza a otro, o cuando un amo da el suyo==.
 
 - **YHWH** le pone a [[ʾAvram|ʾAvřām]] el **shém** de [[ʾAvraham|ʾAvřāhām]] (*Nehemías* 9:7).
-- En Babilonia, un oficial les pone nombres nuevos a [[Daniyyeʾl|Dāniyyéʾl]] y a sus compañeros (*Daniel* 1:7).
-- Los **kohănīm** bendicen al pueblo, y **YHWH** dice: «*Pondrán mi **shém** sobre los hijos de [[Yisraʾel|Yisřāʾél]], y yo los bendeciré*» (*Números* 6:27).
+- En Babilonia, un oficial les pone nombres nuevos a [[Daniyyeʾl|DāniyyÉʾl]] y a sus compañeros (*Daniel* 1:7).
+- Los **kohănīm** bendicen al pueblo, y **YHWH** dice: «*Pondrán mi **shém** sobre los hijos de [[Yisraʾel|YisřāʾÉl]], y yo los bendeciré*» (*Números* 6:27).
 
 En una lengua vecina, el acadio, el verbo emparentado *šâmu* significa ==fijar un destino==: los dioses «decretan» lo que cada uno será. El hebreo no dice tanto. Pero también en él, ==ponerle un nombre a alguien es darle su lugar==.
 

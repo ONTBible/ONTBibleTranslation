@@ -23,7 +23,7 @@ Avec *pote*, « quand », il fait une question, « jusqu'à quand » : « h
 
 ### Le petit mot hébreu dessous
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le lien est très ferme : 1006 emplois comparés sur 1087 ont (*ʿad* / עַד | *heōs* / ἕως), « jusqu'à ». Lui aussi sert pour le lieu et pour le temps. [[Shemuʾel|Shəmūʾél]] dresse une pierre et dit : « ʿad *ici,* **YHWH** *nous a secourus* » (*1 Samuel* 7:12). On peut l'entendre de l'endroit comme du moment.
+Dans la Septante, la traduction grecque de la Bible hébraïque, le lien est très ferme : 1006 emplois comparés sur 1087 ont (*ʿad* / עַד | *heōs* / ἕως), « jusqu'à ». Lui aussi sert pour le lieu et pour le temps. [[Shemuʾel|ShəmūʾÉl]] dresse une pierre et dit : « ʿad *ici,* **YHWH** *nous a secourus* » (*1 Samuel* 7:12). On peut l'entendre de l'endroit comme du moment.
 
 ### Une mesure
 

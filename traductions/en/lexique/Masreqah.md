@@ -14,7 +14,7 @@
 
 ## The city of a king of ʾĔdōm
 
-[[ʾEdom|ʾĔdōm]] had kings before [[Yisraʾel|Yisřāʾél]] did. The list names eight of them, one after another. The throne does not pass from father to son, and several of them come from a different city. [[Samlah|Samlāh]] is from Masřéqāh (*Genesis* 36:36; *1 Chronicles* 1:47).
+[[ʾEdom|ʾĔdōm]] had kings before [[Yisraʾel|YisřāʾÉl]] did. The list names eight of them, one after another. The throne does not pass from father to son, and several of them come from a different city. [[Samlah|Samlāh]] is from Masřéqāh (*Genesis* 36:36; *1 Chronicles* 1:47).
 
 No other text speaks of this city. We do not know where to look for it.
 
@@ -31,3 +31,5 @@ Its **mèlèkh**: [[Samlah|Samlāh]]. The country: [[ʾEdom|ʾĔdōm]].
 ## Source
 
 4957 · מַשְׂרֵקָה
+
+Nature : lieu

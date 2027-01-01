@@ -17,7 +17,7 @@ Near the cross, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sees his mother and, “pares
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*ʿāmad* / עָמַד | *paristēmi* / παρίστημι), to stand: 27 of the 44 uses compared. In Hebrew, ==to stand before someone can mean to serve them==. So it is with the servants of [[Shelomoh|Shəlomoh]], who stand before him at all times and hear his **ḥokhmāh** (*1 Kings* 10:8).
 
-[[Gavriʾel|Gavřīʾél]] introduces himself in this way: “*I am* [[Gavriʾel|Gavřīʾél]], *the one* parestēkōs *before* **ʾĔlohīm**” (*Luke* 1:19). He tells his place before his message.
+[[Gavriʾel|GavřīʾÉl]] introduces himself in this way: “*I am* [[Gavriʾel|GavřīʾÉl]], *the one* parestēkōs *before* **ʾĔlohīm**” (*Luke* 1:19). He tells his place before his message.
 
 ### Putting at someone's disposal
 

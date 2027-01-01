@@ -32,3 +32,5 @@
 ## Source
 
 3275 · יַעְכָּן
+
+Nature : personne

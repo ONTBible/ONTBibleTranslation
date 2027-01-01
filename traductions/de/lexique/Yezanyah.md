@@ -1,4 +1,4 @@
-# Yəzanyāh
+# YəzanYāh
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Yəzanyāh* / יְזַנְיָה). Der Name bedeutet „Yāh hört“. *Yāh* am Ende ist eine Kurzform von **YHWH**. Man schreibt ihn auch *Yaʾăzanyāhū*.
+(*YəzanYāh* / יְזַנְיָה). Der Name bedeutet „Yāh hört“. *Yāh* am Ende ist eine Kurzform von **YHWH**. Man schreibt ihn auch *YaʾăzanYāhū*.
 
 ## Die Bewaffneten von Mitspāh
 
-[[Yerushalayim|Yəřūshālayim]] ist gefallen. Der **mèlèkh** von [[Bavel|Bāvèl]] hat [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] an die Spitze derer gestellt, die im Land bleiben. Yəzanyāh ist ein Truppenführer, der noch draußen im offenen Land steht. Er kommt mit seinen Männern nach [[Mitspah|Mitspāh]], und der Text nennt ihn „*den Sohn des [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*“ (*Jeremia* 40:8).
+[[Yerushalayim|Yəřūshālayim]] ist gefallen. Der **mèlèkh** von [[Bavel|Bāvèl]] hat [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] an die Spitze derer gestellt, die im Land bleiben. YəzanYāh ist ein Truppenführer, der noch draußen im offenen Land steht. Er kommt mit seinen Männern nach [[Mitspah|Mitspāh]], und der Text nennt ihn „*den Sohn des [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*“ (*Jeremia* 40:8).
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] schwört ihnen, dass sie nichts zu fürchten haben: Dient [[Bavel|Bāvèl]], erntet Wein, Früchte und Öl, wohnt in euren Städten. Im siebten Monat wird er bei Tisch von [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] ermordet.
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] schwört ihnen, dass sie nichts zu fürchten haben: Dient [[Bavel|Bāvèl]], erntet Wein, Früchte und Öl, wohnt in euren Städten. Im siebten Monat wird er bei Tisch von [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] ermordet.
 
 ## „Sei es tōv oder řaʿ“
 
-Ein Yəzanyāh, Sohn von [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]], kommt danach mit den anderen Befehlshabern und bittet [[Yirmeyahu|Yiřməyāhū]], für sie zu beten (*Jeremia* 42:1). Sie versprechen, auf **YHWH** zu hören, „*sei es **tōv** oder sei es **řaʿ***“, angenehm oder nicht (*Jeremia* 42:6).
+Ein YəzanYāh, Sohn von [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh]], kommt danach mit den anderen Befehlshabern und bittet [[Yirmeyahu|YiřməYāhū]], für sie zu beten (*Jeremia* 42:1). Sie versprechen, auf **YHWH** zu hören, „*sei es **tōv** oder sei es **řaʿ***“, angenehm oder nicht (*Jeremia* 42:6).
 
-==Die Antwort heißt: im Land bleiben, und sie brechen nach [[Mitsrayim|Mitsřayim]] auf.== Der Mann, der da „Lüge!“ ruft, heißt [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]], auch er ein Sohn von [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] (*Jeremia* 43:2). Ist er ein Bruder oder derselbe Mann unter einem anderen Namen? Der Text sagt es nicht. Er sagt auch nicht, ob der Sohn des [[Maʿakhah-royaume-arameen|Maʿăkhāthī]] und der Sohn von [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] ein und dieselbe Person sind.
+==Die Antwort heißt: im Land bleiben, und sie brechen nach [[Mitsrayim|Mitsřayim]] auf.== Der Mann, der da „Lüge!“ ruft, heißt [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařYāh]], auch er ein Sohn von [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh]] (*Jeremia* 43:2). Ist er ein Bruder oder derselbe Mann unter einem anderen Namen? Der Text sagt es nicht. Er sagt auch nicht, ob der Sohn des [[Maʿakhah-royaume-arameen|Maʿăkhāthī]] und der Sohn von [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh]] ein und dieselbe Person sind.
 
 ## Siehe auch
 
-Das Haus: [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]], der Vater.
+Das Haus: [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh]], der Vater.
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Das Haus: [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]], der Vater.
 ## Source
 
 3153 · יְזַנְיָה
+
+Nature : personne

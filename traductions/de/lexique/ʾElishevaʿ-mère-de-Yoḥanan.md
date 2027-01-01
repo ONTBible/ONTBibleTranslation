@@ -13,7 +13,7 @@
 
 Zwei Teile: *ʾÉlī* (אֵלִי), ==mein **ʾÉl**==, und *shèvaʿ* (שֶׁבַע) — ==sieben==, und es ist auch die Wurzel von ==schwören==. Meistens versteht man „mein **ʾÉl** ist ein Schwur“: der, bei dem man schwört. Der Text erklärt den Namen nicht.
 
-Das Griechische schreibt ihn *Elisabet* (Ἐλισάβετ), und ==es ist derselbe **shém**== wie der der Frau von [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. Die Septuaginta schrieb den der ersten fast genauso, *Elisabeth* (*Exodus* 6:23). *Lukas* 1:5 stellt die Mutter von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sorgfältig vor: Frau von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], einem **kohén** aus der Dienstabteilung von [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], ==und selbst „von den Töchtern von [[ʾAharon|ʾAhăřon]]“==. Sie trägt also den Namen der Frau von [[ʾAharon|ʾAhăřon]], und sie stammt von ihm ab.
+Das Griechische schreibt ihn *Elisabet* (Ἐλισάβετ), und ==es ist derselbe **shém**== wie der der Frau von [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. Die Septuaginta schrieb den der ersten fast genauso, *Elisabeth* (*Exodus* 6:23). *Lukas* 1:5 stellt die Mutter von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sorgfältig vor: Frau von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], einem **kohén** aus der Dienstabteilung von [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]], ==und selbst „von den Töchtern von [[ʾAharon|ʾAhăřon]]“==. Sie trägt also den Namen der Frau von [[ʾAharon|ʾAhăřon]], und sie stammt von ihm ab.
 
 ## Weit gekommen in ihren Tagen
 
@@ -23,7 +23,7 @@ Sie wird schwanger, und sie verbirgt sich fünf Monate (1:24). Dann kommt [[Miry
 
 ## Der Name des Kindes
 
-Nach der Geburt, am achten Tag, wollen die Angehörigen das Kind wie seinen Vater nennen. ==Sie lehnt ab==: „*Nein, er wird* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *heißen*“ (1:60). Man hält ihr entgegen, dass niemand in ihrer Verwandtschaft diesen Namen trägt. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der stumm ist, schreibt ihn auf eine Tafel, und sein Mund öffnet sich (1:61-64).
+Nach der Geburt, am achten Tag, wollen die Angehörigen das Kind wie seinen Vater nennen. ==Sie lehnt ab==: „*Nein, er wird* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *heißen*“ (1:60). Man hält ihr entgegen, dass niemand in ihrer Verwandtschaft diesen Namen trägt. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], der stumm ist, schreibt ihn auf eine Tafel, und sein Mund öffnet sich (1:61-64).
 
 ## Auf Griechisch
 
@@ -35,7 +35,7 @@ Daher kommt unser Name „Elisabeth“. In dieser Form hört man weder *shèvaʿ
 
 ## Siehe auch
 
-Ihr Haus: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ihr **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ihr Sohn; ihre Verwandte [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Sāřāh]], deren Alter bei ihr wiederkehrt.
+Ihr Haus: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], ihr **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ihr Sohn; ihre Verwandte [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Sāřāh]], deren Alter bei ihr wiederkehrt.
 
 Derselbe **shém**, von der getragen, von der sie abstammt: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], die Frau von [[ʾAhăřon]].
 
@@ -59,3 +59,5 @@ Eine weitere Person trägt ihn.
 G1665 · Ἐλισάβετ
 
 Sie kommt nur durch das Griechische der Bəsōřōth zu uns, Ἐλισάβετ. Im hebräischen Text hat dieser Name die Nummer 472, und er steht dort nur einmal, für die Frau von ʾAhăřon.
+
+Nature : personne

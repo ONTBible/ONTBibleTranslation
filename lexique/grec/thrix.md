@@ -19,7 +19,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 19 des 23 emplo
 
 Un cheveu, c'est presque rien. Les Grecs disent « à un cheveu près », comme nous. Pourtant, on ne peut même pas en changer la couleur : « *tu ne peux pas rendre un seul* trikha *blanc ou noir* » (*Matthieu* 5:36). Et ceux de notre tête sont tous comptés (*Matthieu* 10:30).
 
-En mer, avant le naufrage, [[Shaʾul-de-Tarsos|Shāʾūl]] encourage ses compagnons à manger : « *d'aucun de vous un* thrix *de la tête ne se perdra* » (*Actes* 27:34). La tournure est ancienne. [[Shelomoh|Shəlomoh]] promettait déjà la vie sauve à son frère [[ʾAdoniyyah|ʾĂdoniyyāh]], s'il se conduisait bien : pas un de ses cheveux ne tomberait à terre (*1 Rois* 1:52).
+En mer, avant le naufrage, [[Shaʾul-de-Tarsos|Shāʾūl]] encourage ses compagnons à manger : « *d'aucun de vous un* thrix *de la tête ne se perdra* » (*Actes* 27:34). La tournure est ancienne. [[Shelomoh|Shəlomoh]] promettait déjà la vie sauve à son frère [[ʾAdoniyyah|ʾĂdoniYYāh]], s'il se conduisait bien : pas un de ses cheveux ne tomberait à terre (*1 Rois* 1:52).
 
 ### Pour essuyer des pieds
 

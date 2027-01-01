@@ -13,7 +13,7 @@ Ir delante de alguien que no conoce el camino, o que no lo ve: eso es (*hodēge�
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 7 de las 10 veces por (*nāḥāh* / נָחָה | *hodēgeō* / ὁδηγέω), conducir. Después del mar, se le canta a **YHWH**: «*Condujiste con tu* **ḥèsèd** *a este pueblo que rescataste*» (*Éxodo* 15:13).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta: «*¿Puede un ciego* hodēgein *a un ciego? ¿No caerán los dos en un hoyo?*» (*Lucas* 6:39). [[Le-ministre-venu-de-Kush|El ministro venido de Kūsh]] lee a [[Yeshaʿyahu|Yəshaʿyāhū]] en el camino de vuelta. Le preguntan si entiende, y responde: «*¿Y cómo podría, si nadie me guía?*» (*Hechos de los Apóstoles* 8:31). La **Řūaḥ** de la verdad «*los guiará en toda la verdad*» (*Juan* 16:13). Y el Cordero conducirá a los suyos «*a fuentes de aguas de la vida*» (*Apocalipsis* 7:17).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta: «*¿Puede un ciego* hodēgein *a un ciego? ¿No caerán los dos en un hoyo?*» (*Lucas* 6:39). [[Le-ministre-venu-de-Kush|El ministro venido de Kūsh]] lee a [[Yeshaʿyahu|YəshaʿYāhū]] en el camino de vuelta. Le preguntan si entiende, y responde: «*¿Y cómo podría, si nadie me guía?*» (*Hechos de los Apóstoles* 8:31). La **Řūaḥ** de la verdad «*los guiará en toda la verdad*» (*Juan* 16:13). Y el Cordero conducirá a los suyos «*a fuentes de aguas de la vida*» (*Apocalipsis* 7:17).
 
 ## Cómo lo sabemos
 

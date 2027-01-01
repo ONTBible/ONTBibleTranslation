@@ -50,3 +50,5 @@ Wo das Korpus es wieder aufgreift: der Feldzug von [[Yehoshuaʿ-fils-de-Nun|Yəh
 ## Source
 
 5857 · עַי
+
+Nature : lieu

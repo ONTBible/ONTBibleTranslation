@@ -14,11 +14,11 @@
 
 ## Ein Dorf am Rand der Ebene
 
-Shūném gehört dem Stamm von [[Yissakhar|Yissākhāř]] und liegt neben [[Yizreʿeʾl|Yizřəʿèʾl]] (*Josua* 19:18). Man erkennt es im Dorf Sulam wieder, am Fuß eines Hügels, sieben oder acht Kilometer südlich vom Berg [[Tavor|Tāvōř]]. Von dort sieht man die ganze große Ebene, bis zum [[Karmel|Kařmèl]].
+Shūném gehört dem Stamm von [[Yissakhar|Yissākhāř]] und liegt neben [[Yizreʿeʾl|YizřəʿÈʾl]] (*Josua* 19:18). Man erkennt es im Dorf Sulam wieder, am Fuß eines Hügels, sieben oder acht Kilometer südlich vom Berg [[Tavor|Tāvōř]]. Von dort sieht man die ganze große Ebene, bis zum [[Karmel|Kařmèl]].
 
 ## Die Angst von Shāʾūl
 
-Die [[Pelishtim|Pəlishtīm]] kommen und lagern in Shūném. Gegenüber sammelt [[Shaʾul-fils-de-Qish|Shāʾūl]] [[Yisraʾel|Yisřāʾél]] auf dem Berg [[Gilboaʿ|Gilboaʿ]]. Jedes Heer sieht das andere. Vor ihrem Lager „*bekam er Angst, und sein* **lév** *zitterte sehr*“ (*1. Samuel* 28:5). Auf diesem Berg wird er sterben (*1. Samuel* 31:8).
+Die [[Pelishtim|Pəlishtīm]] kommen und lagern in Shūném. Gegenüber sammelt [[Shaʾul-fils-de-Qish|Shāʾūl]] [[Yisraʾel|YisřāʾÉl]] auf dem Berg [[Gilboaʿ|Gilboaʿ]]. Jedes Heer sieht das andere. Vor ihrem Lager „*bekam er Angst, und sein* **lév** *zitterte sehr*“ (*1. Samuel* 28:5). Auf diesem Berg wird er sterben (*1. Samuel* 31:8).
 
 ## Das junge Mädchen
 
@@ -44,3 +44,5 @@ Die von dort kommen: [[La-femme-de-Shunem|die Frau aus Shūném]], [[ʾAvishag|�
 ## Source
 
 7766 · שׁוּנֵם
+
+Nature : lieu

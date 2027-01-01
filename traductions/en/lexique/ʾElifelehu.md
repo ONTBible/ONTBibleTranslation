@@ -15,7 +15,7 @@
 
 ## Six lyres
 
-The musicians who go along with the ark of **YHWH** form two groups. Eight have a harp, six have a lyre. ʾĔlīfəléhū is in the second group, next to [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]] and [[Miqneyahu|Miqnéyāhū]] (*1 Chronicles* 15:21). The lyres are to “*lead*” the singing. They play “*on the eighth*”, a musical instruction whose meaning is lost. After the ark arrives, his name is no longer in the team that stays (*1 Chronicles* 16:5).
+The musicians who go along with the ark of **YHWH** form two groups. Eight have a harp, six have a lyre. ʾĔlīfəléhū is in the second group, next to [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]] and [[Miqneyahu|MiqnéYāhū]] (*1 Chronicles* 15:21). The lyres are to “*lead*” the singing. They play “*on the eighth*”, a musical instruction whose meaning is lost. After the ark arrives, his name is no longer in the team that stays (*1 Chronicles* 16:5).
 
 ## How we know this
 
@@ -25,3 +25,5 @@ The musicians who go along with the ark of **YHWH** form two groups. Eight have 
 ## Source
 
 466 · אֱלִיפְלֵהוּ
+
+Nature : personne

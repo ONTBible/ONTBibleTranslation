@@ -18,7 +18,7 @@ The two lists in *Chronicles* insert other brothers between them, among them [[N
 
 House: [[Dawid|Dāwid]], the father.
 
-Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] and [[ʾElishuaʿ|ʾĔlīshūaʿ]], and others.
+Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] and [[ʾElishuaʿ|ʾĔlīshūaʿ]], and others.
 
 ## The same name
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · נֶפֶג
 
 Several people bear this name; the number 5298 belongs to all of them.
+
+Nature : personne

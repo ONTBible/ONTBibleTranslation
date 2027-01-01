@@ -24,3 +24,5 @@ The sons of Yaʿlāh descend from a servant of King [[Shelomoh|Shəlomoh]]. They
 ## Source
 
 3279 · יַעְלָה
+
+Nature : personne

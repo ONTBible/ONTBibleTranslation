@@ -13,9 +13,9 @@
 
 ## 四人の最後
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）は[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の息子です。母の[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（バーセ˘マㇲ゚）は、[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の娘です（*創世記* 36:3）。ですからMizzāh（ミッザー）の曾祖父は、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の二人の息子です。[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の側では[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（バーセ˘マㇲ゚）の側では[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）です。
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）は[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の息子です。母の[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（バーセ˘マㇲ゚）は、[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の娘です（*創世記* 36:3）。ですからMizzāh（ミッザー）の曾祖父は、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の二人の息子です。[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の側では[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（バーセ˘マㇲ゚）の側では[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）です。
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）には四人の息子がいて、Mizzāh（ミッザー）は一覧の最後です（*創世記* 36:13）。
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）には四人の息子がいて、Mizzāh（ミッザー）は一覧の最後です（*創世記* 36:13）。
 
 ## ʾĔdōm（エ˘ドーㇺ）の地の長
 
@@ -25,7 +25,7 @@
 
 ## あわせて読む
 
-家：父[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）。
+家：父[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）。
 
 兄弟：[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（ナʿハㇲ゚）、[[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]]（ゼラʿㇵ）、[[Shammah-fils-de-Reʿuʾel|Shammāh]]（シャㇺマー）。
 
@@ -38,3 +38,5 @@
 ## Source
 
 4199 · מִזָּה
+
+Nature : personne

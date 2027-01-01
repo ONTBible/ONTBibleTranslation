@@ -41,11 +41,11 @@ La palabra vuelve en tiempos de los reyes. [[Yarovʿam|Yāřovʿām]] «*estable
 
 «Que había hecho»: ¿solo los becerros, o también los **səʿīřīm**? La frase permite las dos cosas. En un caso, los **səʿīřīm** son figuras fabricadas, como los becerros; en el otro, seres a los que se sirve. ==El texto no decide.==
 
-Varios estudiosos los encuentran también en [[Yerushalayim|Yəřūshālayim]]. El rey [[Yoʾshiyyahu|Yoʾshiyyāhū]] derriba allí «*los lugares altos de las puertas*» (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Reyes* 23:8. Con las mismas consonantes y otros puntos se leería *ha-səʿīřīm*, «los lugares altos de los velludos». Es una propuesta: el manuscrito lleva claramente los puntos de «puertas».
+Varios estudiosos los encuentran también en [[Yerushalayim|Yəřūshālayim]]. El rey [[Yoʾshiyyahu|YoʾshiYYāhū]] derriba allí «*los lugares altos de las puertas*» (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Reyes* 23:8. Con las mismas consonantes y otros puntos se leería *ha-səʿīřīm*, «los lugares altos de los velludos». Es una propuesta: el manuscrito lleva claramente los puntos de «puertas».
 
 ### En las ruinas
 
-Los dos últimos empleos están en [[Yeshaʿyahu|Yəshaʿyāhū]], y son escenas de ruinas. Sobre [[Bavel|Bāvèl]] derribada: «*y unos **səʿīřīm** danzarán allí*» (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Isaías* 13:21. Tienen por vecinos a los **tsiyyīm** y a unos animales cuyos nombres ya no se conocen bien.
+Los dos últimos empleos están en [[Yeshaʿyahu|YəshaʿYāhū]], y son escenas de ruinas. Sobre [[Bavel|Bāvèl]] derribada: «*y unos **səʿīřīm** danzarán allí*» (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Isaías* 13:21. Tienen por vecinos a los **tsiyyīm** y a unos animales cuyos nombres ya no se conocen bien.
 
 Sobre [[ʾEdom|ʾĔdōm]]: «*y un **sāʿīř** llamará a su compañero*» (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Isaías* 34:14. El mismo oráculo había empezado con un sacrificio: la sangre de los corderos y de los machos cabríos en [[Botsrah|Botsřāh]], en [[ʾEdom|ʾĔdōm]] (*Isaías* 34:6). Esos machos cabríos llevan otra palabra, *ʿattudīm*.
 
@@ -81,7 +81,7 @@ El hebreo mantiene junto lo que el español separa. Por eso la ONT traduce el ma
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
+saʿir · we-saʿir · Saʿir
 
 ## Source
 

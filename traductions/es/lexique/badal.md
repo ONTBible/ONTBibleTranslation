@@ -29,7 +29,7 @@ En español, *separarse* suena casi siempre a final: una pareja, unos amigos. Pe
 
 El verbo hebreo hace las dos cosas. Y cuando se trata de personas, a menudo es la segunda.
 
-> «*¿Les parece poco que el **ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]] los haya separado de la asamblea de [[Yisraʾel|Yisřāʾél]], para acercarlos a él?*»
+> «*¿Les parece poco que el **ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]] los haya separado de la asamblea de [[Yisraʾel|YisřāʾÉl]], para acercarlos a él?*»
 
 [[Moshèh]] les habla a unos hombres de [[Lewi|Léwī]] (*Números* 16:9). Los han apartado ==para algo==: el servicio de la Morada. Del mismo modo se apartan tres ciudades, para que pueda correr a ellas quien mató sin querer (*Deuteronomio* 19:2-7). Y el pueblo entero está apartado: «*los he separado de los pueblos, para que sean míos*» (*Levítico* 20:26).
 

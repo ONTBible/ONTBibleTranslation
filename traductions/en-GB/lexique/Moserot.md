@@ -39,3 +39,5 @@ The one who dies there: [[ʾAharon|ʾAhăřon]]. The mountain where the other st
 ## Source
 
 4149 · מֹסֵרוֹת
+
+Nature : lieu

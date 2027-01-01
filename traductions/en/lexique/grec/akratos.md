@@ -11,7 +11,7 @@
 
 At table, the Greeks cut their wine with water. Wine that is (*akratos* / ἄκρατος) has not been cut: *a-*, “without”, and the verb “to mix”. It goes to your head quickly.
 
-*Revelation* speaks of the wine of the anger of **ʾĔlohīm**, “*mixed* akratos *in the cup*” (*Revelation* 14:10). ==“Mixed without mixing”: the two Greek words collide.== It is usually understood that this wine is prepared, poured out, but that no water softens it. The image is old. [[Yirmeyahu|Yiřməyāhū]] has to take from the hand of **YHWH** a cup of wine, the cup of fury, and make the **gōyim** drink it (*Jeremiah* 25:15). The Septuagint, the Greek translation of the Hebrew Bible, already has this word there: “*the* akratos *wine*”.
+*Revelation* speaks of the wine of the anger of **ʾĔlohīm**, “*mixed* akratos *in the cup*” (*Revelation* 14:10). ==“Mixed without mixing”: the two Greek words collide.== It is usually understood that this wine is prepared, poured out, but that no water softens it. The image is old. [[Yirmeyahu|YiřməYāhū]] has to take from the hand of **YHWH** a cup of wine, the cup of fury, and make the **gōyim** drink it (*Jeremiah* 25:15). The Septuagint, the Greek translation of the Hebrew Bible, already has this word there: “*the* akratos *wine*”.
 
 ## How we know this
 

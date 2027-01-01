@@ -16,7 +16,7 @@
 
 Quand on remonte le Nil, Səwénéh est la dernière ville de [[Mitsrayim|Mitsřayim]]. Là, des rochers barrent le fleuve : c'est la première cataracte. Après commence [[Koush|Kūsh]].
 
-Le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] s'en sert pour dire « tout le pays ». [[Mitsrayim|Mitsřayim]] sera ruiné « *de [[Migdol]] à* Səwénéh, *et jusqu'à la frontière de* [[Koush|Kūsh]] » (*Ézéchiel* 29:10). [[Migdol]] est à l'autre bout, près de la mer. ==C'est comme dire : d'un bout à l'autre, sans rien oublier.== Il le redit un peu plus loin (*Ézéchiel* 30:6).
+Le **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]] s'en sert pour dire « tout le pays ». [[Mitsrayim|Mitsřayim]] sera ruiné « *de [[Migdol]] à* Səwénéh, *et jusqu'à la frontière de* [[Koush|Kūsh]] » (*Ézéchiel* 29:10). [[Migdol]] est à l'autre bout, près de la mer. ==C'est comme dire : d'un bout à l'autre, sans rien oublier.== Il le redit un peu plus loin (*Ézéchiel* 30:6).
 
 ## Des Yəhūdīm au bord de la cataracte
 
@@ -24,7 +24,7 @@ Une île, Éléphantine, est en face de la ville. On y a trouvé des papyrus. Il
 
 ## Voir aussi
 
-Le pays qui finit là : [[Mitsrayim|Mitsřayim]]. Celui qui commence : [[Koush|Kūsh]]. Celui qui la nomme : [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+Le pays qui finit là : [[Mitsrayim|Mitsřayim]]. Celui qui commence : [[Koush|Kūsh]]. Celui qui la nomme : [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Le pays qui finit là : [[Mitsrayim|Mitsřayim]]. Celui qui commence : [[Koush|K
 ## Source
 
 5482 · סְוֵנֵה
+
+Nature : lieu

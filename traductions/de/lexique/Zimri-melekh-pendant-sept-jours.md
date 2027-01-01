@@ -13,7 +13,7 @@
 
 ## Er tötet seinen Herrn
 
-Zimřī ist ein **sař**, ein Befehlshaber: Er befehligt die Hälfte der Wagen von [[Yisraʾel|Yisřāʾél]]. Eines Tages betrinkt sich [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], sein **mèlèkh**, bei [[ʾArtsaʾ|ʾAřtsāʾ]] in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī kommt herein und tötet ihn (*1. Könige* 16:10).
+Zimřī ist ein **sař**, ein Befehlshaber: Er befehligt die Hälfte der Wagen von [[Yisraʾel|YisřāʾÉl]]. Eines Tages betrinkt sich [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], sein **mèlèkh**, bei [[ʾArtsaʾ|ʾAřtsāʾ]] in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī kommt herein und tötet ihn (*1. Könige* 16:10).
 
 Kaum sitzt er auf dem Thron, lässt er das ganze Haus von [[Baʿshaʾ|Baʿshāʾ]], dem Vater von [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], töten und verschont weder die Verwandten noch die Freunde.
 
@@ -25,7 +25,7 @@ Zimřī sieht, dass die Stadt eingenommen ist. Er zieht sich in den befestigten 
 
 ## Sein Name wird zum Schimpfwort
 
-Etwa vierzig Jahre später hat ein anderer Offizier, [[Yehuʾ|Yéhūʾ]], gerade seinen **mèlèkh** getötet. Er kommt nach [[Yizreʿeʾl|Yizřəʿèʾl]]. Aus ihrem Fenster ruft ihm die alte Königin [[ʾIzevel|ʾĪzèvèl]] mit geschminkten Augen zu: „*Ist es Frieden, Zimřī, Mörder seines Herrn?*“ (*2. Könige* 9:31). Auch er hat gerade den getötet, dem er diente. Und Zimřī hatte sich nur sieben Tage gehalten.
+Etwa vierzig Jahre später hat ein anderer Offizier, [[Yehuʾ|Yéhūʾ]], gerade seinen **mèlèkh** getötet. Er kommt nach [[Yizreʿeʾl|YizřəʿÈʾl]]. Aus ihrem Fenster ruft ihm die alte Königin [[ʾIzevel|ʾĪzèvèl]] mit geschminkten Augen zu: „*Ist es Frieden, Zimřī, Mörder seines Herrn?*“ (*2. Könige* 9:31). Auch er hat gerade den getötet, dem er diente. Und Zimřī hatte sich nur sieben Tage gehalten.
 
 ## Derselbe Name
 
@@ -46,3 +46,5 @@ Zwei weitere Personen tragen ihn.
 — · זִמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2174 gehört ihnen allen.
+
+Nature : personne

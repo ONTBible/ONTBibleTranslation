@@ -13,7 +13,7 @@
 
 ## Der sechste Sohn
 
-Die Liste der Söhne von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] geht in Dreiergruppen voran. ʿÈdèř schließt die zweite Gruppe ab, nach [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]] und [[ʿArad|ʿĂřād]] (*1. Chronik* 8:15). Er gehört zum Stamm [[Binyamin|Binyāmin]].
+Die Liste der Söhne von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] geht in Dreiergruppen voran. ʿÈdèř schließt die zweite Gruppe ab, nach [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]] und [[ʿArad|ʿĂřād]] (*1. Chronik* 8:15). Er gehört zum Stamm [[Binyamin|Binyāmin]].
 
 [[ʿEder-fils-de-Mushi|Der andere Mann]] dieses Namens gehört zum Stamm [[Lewi|Léwī]]. Er ist einer der drei Söhne von [[Mushi|Mūshī]], und seine Familie trägt die Ausrüstung des Heiligtums (*1. Chronik* 23:23).
 
@@ -21,7 +21,7 @@ Die Liste der Söhne von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] geht in Drei
 
 Das Haus: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], der Vater.
 
-Die Brüder: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] und [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Die Brüder: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] und [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## Derselbe Name
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 5738 · עֶדֶר
+
+Nature : personne

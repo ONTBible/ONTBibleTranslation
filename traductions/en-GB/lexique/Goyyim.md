@@ -37,3 +37,5 @@ The five who rebelled: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|S
 ## Source
 
 1471 b · גּוֹיִם
+
+Nature : peuple · lieu

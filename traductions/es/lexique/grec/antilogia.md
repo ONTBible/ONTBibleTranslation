@@ -10,7 +10,7 @@
 
 Dos personas no están de acuerdo, y lo dicen en voz alta. La (*antilogia* / ἀντιλογία) va de la objeción a la pelea.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, se han comparado 17 usos. Siete veces, el hebreo tiene (*řīv* / רִיב | *antilogia* / ἀντιλογία), la disputa, también la que se lleva ante unos jueces. Seis veces tiene *məřīvāh*, de la misma familia. Es el nombre de las aguas donde [[Yisraʾel|Yisřāʾél]] le puso pleito a **YHWH** en el desierto (*Números* 20:13).
+En la Septuaginta, la traducción griega de la Biblia hebrea, se han comparado 17 usos. Siete veces, el hebreo tiene (*řīv* / רִיב | *antilogia* / ἀντιλογία), la disputa, también la que se lleva ante unos jueces. Seis veces tiene *məřīvāh*, de la misma familia. Es el nombre de las aguas donde [[Yisraʾel|YisřāʾÉl]] le puso pleito a **YHWH** en el desierto (*Números* 20:13).
 
 La carta a los Hebreos conoce el litigio: entre los hombres, el juramento pone fin «*a toda* antilogias» (*Hebreos* 6:16). «*Sin ninguna* antilogias» quiere decir «sin discusión posible» (*Hebreos* 7:7). Más adelante la palabra se endurece: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] soportó «*una* antilogian *tan grande*» de parte de los que yerran el blanco (*Hebreos* 12:3).
 

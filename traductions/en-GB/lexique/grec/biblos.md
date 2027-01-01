@@ -12,7 +12,7 @@
 
 Papyrus grows in [[Mitsrayim|Mitsřayim]]. Its fibres are made into something to write on. The plant, *bublos*, gave its name to the book: (*biblos* / βίβλος).
 
-The word is much rarer than its diminutive *biblion*: ten uses against thirty-four. Abbott-Smith hears a tone of respect in it. It is “*the* biblos *of* [[Mosheh|Moshèh]]” (*Mark* 12:26), that of the words of [[Yeshaʿyahu|Yəshaʿyāhū]] (*Luke* 3:4), that of the Psalms (*Acts of the Apostles* 1:20). But in [[Efesos]], people who practised magic bring their *bibloi* and burn them in front of everyone (*Acts of the Apostles* 19:19). So the word is not kept for revered books only.
+The word is much rarer than its diminutive *biblion*: ten uses against thirty-four. Abbott-Smith hears a tone of respect in it. It is “*the* biblos *of* [[Mosheh|Moshèh]]” (*Mark* 12:26), that of the words of [[Yeshaʿyahu|YəshaʿYāhū]] (*Luke* 3:4), that of the Psalms (*Acts of the Apostles* 1:20). But in [[Efesos]], people who practised magic bring their *bibloi* and burn them in front of everyone (*Acts of the Apostles* 19:19). So the word is not kept for revered books only.
 
 ### The first word of *Matthew*
 

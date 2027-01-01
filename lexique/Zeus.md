@@ -22,7 +22,7 @@ En Asie Mineure, la Turquie d'aujourd'hui, on a donné son nom à beaucoup de di
 
 Le texte explique le choix d'[[Hermes-dieu-des-Grecs|Hermēs]]. Il n'explique pas celui de Zeus.
 
-Zeus a son lieu devant la ville. Celui qui le sert apporte aux portes des taureaux et des couronnes. Avec la foule, il veut offrir un sacrifice (14:13).
+Zeus a son lieu devant la ville. [[Le-kohen-de-Zeus-de-Lustra|Celui qui le sert]] apporte aux portes des taureaux et des couronnes. Avec la foule, il veut offrir un sacrifice (14:13).
 
 [[Barnabas|Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] déchirent leurs vêtements et courent vers les gens. Ils leur parlent d'un **ʾĔlohīm** vivant, « *qui a fait le **shāmayim** et l'**ʾèřèts** et la mer* » (14:15). C'est lui, disent-ils, qui donne la pluie du ciel (14:17). ==Même après ces mots, ils ont du mal à retenir la foule== (14:18).
 
@@ -50,3 +50,5 @@ Celui qu'on nomme avec lui : [[Hermes-dieu-des-Grecs|Hermēs]]. Ses fils, sur un
 G2203 · Ζεύς
 
 Ce nom ne nous vient que du grec.
+
+Nature : dieu

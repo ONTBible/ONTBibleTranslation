@@ -24,7 +24,7 @@
 
 兄弟：[[Suaḥ|Sūaḥ]]（苏¯娅合）、[[Ḥarnefer|Ḥařnèfèř]]（海尔聂斐尔）、[[Beri|Béřī]]（贝哩¯）、[[Yimrah|Yimřāh]]（易姆喇¯°）、[[Betser|Bètsèř]]（别蔡尔）、[[Hod|Hōd]]（荷¯德）、[[Shammaʾ-fils-de-Tsofaḥ|Shammāʾ]]（沙姆玛¯′）、[[Shilshah|Shilshāh]]（席勒沙¯°）、[[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思喇¯恩）和 [[Beʾeraʾ|Bəʾéřāʾ]]（伯埃喇¯′）。
 
-也许是他的儿女：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）、[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]（哩茨雅¯′）。
+也许是他的儿女：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（阿¯喇合）、[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]（哩茨雅¯′）。
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 ## Source
 
 7777 · שׁוּעָל
+
+Nature : personne · lieu

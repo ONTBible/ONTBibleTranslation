@@ -15,15 +15,15 @@
 
 Yishbaḥ ist „*Vater von [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*“ (*1. Chronik* 4:17). [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]] ist eine Stadt im Bergland von [[Yehudah|Yəhūdāh]]. Er ist also ihr Gründer oder ihr Vorfahr. Sie wurde später den **kohănīm** gegeben, denen, die am Altar dienen (*Josua* 21:14). [[Dawid|Dāwid]] schickte ihr einen Teil seiner Beute (*1. Samuel* 30:28).
 
-Der Vers sagt „*sie wurde schwanger*“, ohne die Mutter zu nennen. Es ist wohl [[Bityah|Bithyāh]], die Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]], die der nächste Vers nennt.
+Der Vers sagt „*sie wurde schwanger*“, ohne die Mutter zu nennen. Es ist wohl [[Bityah|BithYāh]], die Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]], die der nächste Vers nennt.
 
 ## Siehe auch
 
-Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Bityah|Bithyāh]], die Mutter.
+Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Bityah|BithYāh]], die Mutter.
 
-Die Geschwister: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|Yəqūthīʾél]].
+Die Geschwister: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|YəqūthīʾÉl]].
 
-Die **ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Die **ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 Der Sohn: [[Garmi|Gařmī]].
 
@@ -36,3 +36,5 @@ Der Sohn: [[Garmi|Gařmī]].
 ## Source
 
 3431 · יִשְׁבַּח
+
+Nature : personne

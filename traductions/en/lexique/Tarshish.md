@@ -57,3 +57,5 @@ Two other people bear it.
 ## Source
 
 8659 · תַּרְשִׁישׁ
+
+Nature : personne · lieu

@@ -15,7 +15,7 @@
 
 [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]（雅¯维¯恩）是 [[Ḥatsor|Ḥātsōř]]（海¯措¯尔）的 **mèlèkh**（麦列赫），他把北方的众王召集起来。他们的军队“*多得像海边的沙*”，有许多马和战车（*约书亚记* 11:4）。他们一起在 Méřōm（梅啰¯姆）的水边扎营。
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）这一边，故事没有提到一辆战车。**YHWH** 叫 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）不要怕：明天这个时候，一切都结束了。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）突然赶到，扑向敌营。联军逃走，逃得很远，一直逃到 [[Tsidon|Tsīdon]]（齐¯多恩）那边。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）这一边，故事没有提到一辆战车。**YHWH** 叫 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）不要怕：明天这个时候，一切都结束了。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）突然赶到，扑向敌营。联军逃走，逃得很远，一直逃到 [[Tsidon|Tsīdon]]（齐¯多恩）那边。
 
 然后 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）砍断马的蹄筋，烧掉战车，照着 **YHWH** 所要求的（*约书亚记* 11:5-9）。==敌人最厉害的武器，他没有留给自己。==
 
@@ -36,3 +36,5 @@
 ## Source
 
 4792 · מֵרוֹם
+
+Nature : lieu

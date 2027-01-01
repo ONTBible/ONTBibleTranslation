@@ -27,3 +27,5 @@ At the end of the list, a certain [[Gever-fils-de-ʾUri|Gèvèř]] also has an o
 ## Source
 
 1127 · בֶּן־גֶּבֶר
+
+Nature : personne

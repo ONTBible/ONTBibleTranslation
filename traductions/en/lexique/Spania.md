@@ -36,3 +36,5 @@ The city where he hopes to stop: [[Rome|Rōmē]]. The city where he goes first: 
 ## Source
 
 G4681 · Σπανία
+
+Nature : lieu

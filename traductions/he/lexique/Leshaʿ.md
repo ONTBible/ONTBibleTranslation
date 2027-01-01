@@ -42,3 +42,5 @@
 ## Source
 
 3962 · לָשַׁע
+
+Nature : lieu

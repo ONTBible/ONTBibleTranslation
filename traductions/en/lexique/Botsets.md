@@ -35,3 +35,5 @@ The rock across from it: [[Senneh|Sènnèh]]. The place of the battle: [[Mikhmas
 ## Source
 
 949 · בּוֹצֵץ
+
+Nature : lieu

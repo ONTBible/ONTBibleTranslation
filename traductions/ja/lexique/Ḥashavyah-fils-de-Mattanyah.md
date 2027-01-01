@@ -1,4 +1,4 @@
-# Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子
+# ḤăshavYāh（ʿハ˘シャヴヤー）、MattanYāh（マッタンヤー）の息子
 
 ## 発音
 
@@ -11,17 +11,17 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ḤăshavYāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 責任者の祖父
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にふたたび人が住むようになると、[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）という[[Lewi|Léwī]]（レ゚ーウィー）の人が、町のほかの[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率います。Ḥăshavyāh（ʿハ˘シャヴヤー）はその祖父です（*ネヘミヤ記* 11:22）。この一家は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から歌ってきました。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。[[Ḥashavyah-fils-de-Bunni|別のḤăshavyāh（ʿハ˘シャヴヤー）]]が、七節前に、やはり[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に出てきます（*ネヘミヤ記* 11:15）。けれども、その父の名は[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）で、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）ではありません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にふたたび人が住むようになると、[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）という[[Lewi|Léwī]]（レ゚ーウィー）の人が、町のほかの[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率います。ḤăshavYāh（ʿハ˘シャヴヤー）はその祖父です（*ネヘミヤ記* 11:22）。この一家は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から歌ってきました。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。[[Ḥashavyah-fils-de-Bunni|別のḤăshavyāh（ʿハ˘シャヴヤー）]]が、七節前に、やはり[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に出てきます（*ネヘミヤ記* 11:15）。けれども、その父の名は[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）で、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（マッタンヤー）ではありません。
 
 ## あわせて読む
 
-家：父[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）。
+家：父[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（マッタンヤー）。
 
-兄弟：[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+兄弟：[[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
 息子：[[Bani-fils-de-Ḥashavyah|Bānī]]（バーニー）。
 
@@ -29,12 +29,12 @@
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh（ʿハ˘シャヴヤー）、ḤilqiYYāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh（ʿハ˘シャヴヤー）、ʾĂmatsYāh（ア˘マツヤー）の息子]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（ʿハ˘シャヴヤー）、QəmūʾÉl（ʿケ˘ムーエーㇽ゚）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@
 — · חֲשַׁבְיָה
 
 この名を持つ人は何人もいます。2811番は、その全員に共通の番号です。
+
+Nature : personne

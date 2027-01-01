@@ -1,4 +1,4 @@
-# Tsəfanyāh, padre de Yoʾshiyyāh
+# TsəfanYāh, padre de YoʾshiYYāh
 
 ## Pronunciación
 
@@ -11,24 +11,24 @@
 
 ## El **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה). El nombre significa «Yāh ha puesto a salvo», de *tsāfan*, esconder, poner a salvo. *Yāh* es una forma corta de **YHWH**.
+(*TsəfanYāh* / צְפַנְיָה). El nombre significa «Yāh ha puesto a salvo», de *tsāfan*, esconder, poner a salvo. *Yāh* es una forma corta de **YHWH**.
 
 ## Un padre y dos nombres de hijos
 
-Tsəfanyāh solo está ahí para decir de quién se habla. La primera vez es el padre de [[Yoʾshiyyah|Yoʾshiyyāh]], en cuya casa se recibe el oro llegado de [[Bavel|Bāvèl]] (*Zacarías* 6:10). La segunda vez es el padre de [[Yoʾshiyyah|Ḥén]], uno de los cuatro cuyo recuerdo guardará el templo (*Zacarías* 6:14).
+TsəfanYāh solo está ahí para decir de quién se habla. La primera vez es el padre de [[Yoʾshiyyah|YoʾshiYYāh]], en cuya casa se recibe el oro llegado de [[Bavel|Bāvèl]] (*Zacarías* 6:10). La segunda vez es el padre de [[Yoʾshiyyah|Ḥén]], uno de los cuatro cuyo recuerdo guardará el templo (*Zacarías* 6:14).
 
-[[Yoʾshiyyah|Yoʾshiyyāh]] y [[Yoʾshiyyah|Ḥén]] son quizá el mismo hombre. Si no, Tsəfanyāh tenía dos hijos en [[Yerushalayim|Yəřūshālayim]]. Nada dice si vivía todavía.
+[[Yoʾshiyyah|YoʾshiYYāh]] y [[Yoʾshiyyah|Ḥén]] son quizá el mismo hombre. Si no, TsəfanYāh tenía dos hijos en [[Yerushalayim|Yəřūshālayim]]. Nada dice si vivía todavía.
 
 ## Ver también
 
-Su hijo: [[Yoʾshiyyah|Yoʾshiyyāh]].
+Su hijo: [[Yoʾshiyyah|YoʾshiYYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Tsefanyah|Tsəfanyāh, hijo de Kūshī]]
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh, hijo de Maʿăséyāh]]
+- [[Tsefanyah|TsəfanYāh, hijo de Kūshī]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh, hijo de MaʿăséYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · צְפַנְיָה
 
 Varias personas llevan este nombre; el número 6846 es el de todas ellas.
+
+Nature : personne

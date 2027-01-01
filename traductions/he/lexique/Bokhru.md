@@ -33,3 +33,5 @@
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

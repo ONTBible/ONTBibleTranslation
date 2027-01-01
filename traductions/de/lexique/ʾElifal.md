@@ -28,3 +28,5 @@ Das Haus: [[ʾUr|ʾŪř]], der Vater.
 ## Source
 
 465 · אֱלִיפַל
+
+Nature : personne

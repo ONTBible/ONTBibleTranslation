@@ -18,7 +18,7 @@
 
 Bař-Talmay（巴尔-塔勒玛伊）是 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）选出的十二人之一，要他们和他在一起，也要差他们奉他的名去讲话。有三份名单把他排在 [[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）后面（*马太福音* 10:3；*马可福音* 3:18；*路加福音* 6:14）。
 
-第四份名单在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）升到天上以后。剩下的十一个门徒聚在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），在楼上的房间里。在那里，Bař-Talmay（巴尔-塔勒玛伊）和 [[Mattityahu|Mattithyāhū]]（玛特提思雅¯胡¯）写在一起（*使徒行传* 1:13）。没有哪一卷书记下他的一句话或一个动作。
+第四份名单在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）升到天上以后。剩下的十一个门徒聚在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），在楼上的房间里。在那里，Bař-Talmay（巴尔-塔勒玛伊）和 [[Mattityahu|MattithYāhū]]（玛特提思雅¯胡¯）写在一起（*使徒行传* 1:13）。没有哪一卷书记下他的一句话或一个动作。
 
 ## 在希腊文里
 
@@ -41,3 +41,5 @@ G918 · Βαρθολομαῖος
 Langue : araméen
 
 这里给出的希伯来字母，写的是它背后的那个阿拉米语名字。
+
+Nature : personne

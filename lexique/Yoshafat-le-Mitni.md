@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · יוֹשָׁפָט
 
 Plusieurs personnes portent ce nom ; le numéro 3146 est le leur à toutes.
+
+Nature : personne

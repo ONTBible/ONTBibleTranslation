@@ -36,3 +36,5 @@
 ## Source
 
 4792 · מֵרוֹם
+
+Nature : lieu

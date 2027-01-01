@@ -1,4 +1,4 @@
-# Qəmūʾél aus dem Stamm Léwī
+# QəmūʾÉl aus dem Stamm Léwī
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). Man weiß nicht, was dieser Name bedeutet. Man erkennt darin nur **ʾÉl**, Gott.
+(*QəmūʾÉl* / קְמוּאֵל). Man weiß nicht, was dieser Name bedeutet. Man erkennt darin nur **ʾÉl**, Gott.
 
-## Drei Qəmūʾél
+## Drei QəmūʾÉl
 
-Der erste ist ein Neffe von [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). [[Qemuʾel-fils-de-Shiftan|Der zweite]] wird zur Zeit von [[Mosheh|Moshèh]] ausgewählt, um bei der Aufteilung des Landes zu helfen (*Numeri* 34:24). Der dritte ist dieser hier. Er ist aus dem Stamm [[Lewi|Léwī]], der bei dieser Aufteilung keinen Anteil bekommen hat. Sein Sohn [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] ist unter [[Dawid|Dāwid]] dessen Oberhaupt (*1. Chronik* 27:17).
+Der erste ist ein Neffe von [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). [[Qemuʾel-fils-de-Shiftan|Der zweite]] wird zur Zeit von [[Mosheh|Moshèh]] ausgewählt, um bei der Aufteilung des Landes zu helfen (*Numeri* 34:24). Der dritte ist dieser hier. Er ist aus dem Stamm [[Lewi|Léwī]], der bei dieser Aufteilung keinen Anteil bekommen hat. Sein Sohn [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh]] ist unter [[Dawid|Dāwid]] dessen Oberhaupt (*1. Chronik* 27:17).
 
 ## Siehe auch
 
-Der Sohn: [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]].
+Der Sohn: [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Qemuʾel-fils-de-Naḥor|Qəmūʾél, Sohn von Nāḥōř]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél, Sohn von Shiftān]]
+- [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl, Sohn von Nāḥōř]]
+- [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl, Sohn von Shiftān]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · קְמוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7055 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yəhōḥānān, son of Tōviyyāh
+# Yəhōḥānān, son of TōviYYāh
 
 ## Pronunciation
 
@@ -15,26 +15,26 @@
 
 ## A well-placed marriage
 
-His father [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] is called “*the [[ʿAmmon|ʿAmmonī]]*”, from the people of [[ʿAmmon|ʿAmmōn]] (*Nehemiah* 2:10). He fights against the work on the wall. Yet his son bears a name that speaks of **YHWH**.
+His father [[Toviyyah-l-ʿAmmoni|TōviYYāh]] is called “*the [[ʿAmmon|ʿAmmonī]]*”, from the people of [[ʿAmmon|ʿAmmōn]] (*Nehemiah* 2:10). He fights against the work on the wall. Yet his son bears a name that speaks of **YHWH**.
 
-Yəhōḥānān married the daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]], a man who repaired two sections of this same wall (*Nehemiah* 3:4 and 3:30). ==The enemy's family and a builder's family are now one.== Through marriages like this, many people of [[Yehudah|Yəhūdāh]] are bound to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] by oath (*Nehemiah* 6:18).
+Yəhōḥānān married the daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]], a man who repaired two sections of this same wall (*Nehemiah* 3:4 and 3:30). ==The enemy's family and a builder's family are now one.== Through marriages like this, many people of [[Yehudah|Yəhūdāh]] are bound to [[Toviyyah-l-ʿAmmoni|TōviYYāh]] by oath (*Nehemiah* 6:18).
 
 ## See also
 
-House: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the father.
+House: [[Toviyyah-l-ʿAmmoni|TōviYYāh]], the father.
 
 ## The same name
 
 Eight other people bear it.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of MəshèlèmYāhū]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, present at the celebration of the wall]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Eight other people bear it.
 — · יְהוֹחָנָן
 
 Several people bear this name; the number 3076 belongs to all of them.
+
+Nature : personne

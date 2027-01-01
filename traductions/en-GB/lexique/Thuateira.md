@@ -41,3 +41,5 @@ The seller of purple: [[Ludia|Ludia]]. The name given to the woman who teaches: 
 G2363 · Θυάτειρα
 
 This name comes to us only from the Greek.
+
+Nature : lieu

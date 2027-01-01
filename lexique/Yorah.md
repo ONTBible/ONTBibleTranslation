@@ -24,3 +24,5 @@ Cent douze hommes de cette famille rentrent de [[Bavel|Bāvèl]]. *Esdras* les a
 ## Source
 
 3139 · יוֹרָה
+
+Nature : personne

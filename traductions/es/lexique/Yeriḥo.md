@@ -51,7 +51,7 @@ El nombre no ha recibido terminación y nunca cambia de forma. En nuestro «Jeri
 
 ## Ver también
 
-El [[Yařdén]], que se cruza para llegar a ella. [[ʿAi|ʿĀy]], la ciudad siguiente. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que la toma. [[ʾÉliyyāhū]], que pasa por ella el día de su partida.
+El [[Yařdén]], que se cruza para llegar a ella. [[ʿAi|ʿĀy]], la ciudad siguiente. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que la toma. [[ʾÉliYYāhū]], que pasa por ella el día de su partida.
 
 ## Cómo lo sabemos
 
@@ -65,3 +65,5 @@ El [[Yařdén]], que se cruza para llegar a ella. [[ʿAi|ʿĀy]], la ciudad sigu
 
 3405 · יְרִיחוֹ
 G2410 · Ἰεριχώ
+
+Nature : lieu

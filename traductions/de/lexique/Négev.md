@@ -40,3 +40,5 @@ Wer dort lagert: [[ʾAvřāhām]], [[Lōt]], [[Yitsḥāq]].
 ## Source
 
 5045 · נֶגֶב
+
+Nature : lieu

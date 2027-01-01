@@ -29,3 +29,5 @@ Der Sohn: [[Iosekh|Iōsēkh]].
 G2455 · Ἰωδά
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰωδά.
+
+Nature : personne

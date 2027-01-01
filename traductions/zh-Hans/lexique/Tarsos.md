@@ -17,7 +17,7 @@ Tarsos（塔洱索斯）是 [[Kilikia]]（基利基娅）的大城，在今天�
 
 ## 一个 Tarsos（塔洱索斯）人
 
-[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）就生在这里（*使徒行传* 22:3）。在 [[Dammeseq|Dammèsèq]]（达姆麦赛刻），门徒 [[Ḥananyah-de-Dammaseq|Ḥănanyāh]]（海˘纳恩雅¯°）要去找他。给他指的人是这样说的：“*去找一个名叫* [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）*的 Tarsos（塔洱索斯）人*”（*使徒行传* 9:11）。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）就生在这里（*使徒行传* 22:3）。在 [[Dammeseq|Dammèsèq]]（达姆麦赛刻），门徒 [[Ḥananyah-de-Dammaseq|ḤănanYāh]]（海˘纳恩雅¯°）要去找他。给他指的人是这样说的：“*去找一个名叫* [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）*的 Tarsos（塔洱索斯）人*”（*使徒行传* 9:11）。
 
 后来，士兵在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）抓住他，把他当成了另一个人。他回答：“*我是 [[Ioudaioi|Yəhūdī]]（耶胡¯迪¯），[[Kilikia]]（基利基娅）的 Tarsos（塔洱索斯）人，那座城不是无名小城，我是它的公民*”（*使徒行传* 21:39）。
 
@@ -39,3 +39,5 @@ Tarsos（塔洱索斯）是 [[Kilikia]]（基利基娅）的大城，在今天�
 ## Source
 
 G5019 · Ταρσός
+
+Nature : lieu

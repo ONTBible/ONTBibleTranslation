@@ -25,3 +25,5 @@
 ## Source
 
 4877 · מְשׁוֹבָב
+
+Nature : personne

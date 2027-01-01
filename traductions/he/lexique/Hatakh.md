@@ -35,3 +35,5 @@
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

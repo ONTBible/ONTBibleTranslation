@@ -23,3 +23,5 @@ Von ihr sagt man nichts mehr. Sie kann nicht mehr wahrsagen, und sie gehört die
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

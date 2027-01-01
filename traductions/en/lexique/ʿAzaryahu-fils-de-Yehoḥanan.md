@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, son of Yəhōḥānān
+# ʿĂzařYāhū, son of Yəhōḥānān
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## He stops his own soldiers
 
-ʿĂzařyāhū is a leader of the tribe of [[ʾEfrayim|ʾÈfřayim]]. His side has just won the war against [[Yehudah|Yəhūdāh]]. The army wants to bring its prisoners into [[Shomron|Shoməřōn]] to make slaves of them. The **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] has just said that this is a wrong. ʿĂzařyāhū is the first named of the four men who then stand up in front of the victors (*2 Chronicles* 28:12). They say: “*It is great, our wrong*” (*2 Chronicles* 28:13). The captives will be given back.
+ʿĂzařYāhū is a leader of the tribe of [[ʾEfrayim|ʾÈfřayim]]. His side has just won the war against [[Yehudah|Yəhūdāh]]. The army wants to bring its prisoners into [[Shomron|Shoməřōn]] to make slaves of them. The **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] has just said that this is a wrong. ʿĂzařYāhū is the first named of the four men who then stand up in front of the victors (*2 Chronicles* 28:12). They say: “*It is great, our wrong*” (*2 Chronicles* 28:13). The captives will be given back.
 
 ## See also
 
@@ -25,14 +25,14 @@ House: [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān]], the father.
 
 Eight other people bear it.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, son of Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, son of Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, son of Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, son of ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, son of ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, head kohén under ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, head kohén under Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, father of Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, son of Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, son of YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, son of Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, son of ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, son of ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, head kohén under ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, head kohén under ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, father of YōʾÉl]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Eight other people bear it.
 — · עֲזַרְיָהוּ
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

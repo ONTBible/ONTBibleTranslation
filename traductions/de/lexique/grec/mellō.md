@@ -20,7 +20,7 @@ Anderswo scheint die Sache festzustehen. Auf dem Weg nach [[Yerushalayim|Yəřū
 
 ### Zögern
 
-Wer immer nur kurz davor ist zu handeln, tut am Ende vielleicht gar nichts. Dann bedeutet das Verb warten, zögern. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] fragt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Und jetzt, was* melleis *du? Steh auf*“ (*Apostelgeschichte* 22:16).
+Wer immer nur kurz davor ist zu handeln, tut am Ende vielleicht gar nichts. Dann bedeutet das Verb warten, zögern. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] fragt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Und jetzt, was* melleis *du? Steh auf*“ (*Apostelgeschichte* 22:16).
 
 ### Was kommt
 

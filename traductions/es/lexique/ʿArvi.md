@@ -22,7 +22,7 @@ Su riqueza camina a cuatro patas. Al rey [[Yehoshafat|Yəhōshāfāt]] le traen 
 
 En tiempos de [[Yoram-fils-de-Yehoshafat|Yəhōřām]], el hijo de [[Yehoshafat|Yəhōshāfāt]], todo cambia. Suben a [[Yehudah|Yəhūdāh]] con los [[Pelishtim|Pəlishtīm]] y vacían la casa del rey. Se llevan a sus mujeres y a sus hijos, salvo al más joven (*2 Crónicas* 21:16-17).
 
-Cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] levanta de nuevo los muros de [[Yerushalayim|Yəřūshālayim]], uno de ellos, [[Geshem|Gèshèm]], se burla de él con [[Sanvallat|Sanvallat]] y [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemías* 2:19). Los muros suben, y la cólera también (*Nehemías* 4:1 (4:7)).
+Cuando [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] levanta de nuevo los muros de [[Yerushalayim|Yəřūshālayim]], uno de ellos, [[Geshem|Gèshèm]], se burla de él con [[Sanvallat|Sanvallat]] y [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Nehemías* 2:19). Los muros suben, y la cólera también (*Nehemías* 4:1 (4:7)).
 
 ## En griego
 
@@ -47,3 +47,5 @@ El hombre nombrado: [[Geshem|Gèshèm]]. El rey de los carneros: [[Yehoshafat|Y�
 
 6163 · עַרְבִי
 G688 · Ἀραβία
+
+Nature : peuple

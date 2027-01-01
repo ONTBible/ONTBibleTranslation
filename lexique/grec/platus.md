@@ -13,7 +13,7 @@ Large, étalé, plat : (*platus* / πλατύς) se dit en grec d'une route, d'
 
 Une seule fois ici, il décrit une chose, une porte : « plateia *est la porte et spacieux le chemin qui mène à la perte, et nombreux sont ceux qui entrent par elle* » (*Matthieu* 7:13). En face, la porte est étroite et le chemin resserré. ==La largeur se voit au nombre de ceux qui passent.==
 
-Partout ailleurs, le féminin est devenu un nom, « la large », c'est-à-dire la rue. Certains aiment prier debout « *aux coins des* plateiōn », pour être vus (*Matthieu* 6:5). À l'inverse, du serviteur annoncé par [[Yeshaʿyahu|Yəshaʿyāhū]], il est dit que « *personne n'entendra sa voix dans les* plateiais » (*Matthieu* 12:19).
+Partout ailleurs, le féminin est devenu un nom, « la large », c'est-à-dire la rue. Certains aiment prier debout « *aux coins des* plateiōn », pour être vus (*Matthieu* 6:5). À l'inverse, du serviteur annoncé par [[Yeshaʿyahu|YəshaʿYāhū]], il est dit que « *personne n'entendra sa voix dans les* plateiais » (*Matthieu* 12:19).
 
 ## D'où nous le savons
 

@@ -29,3 +29,5 @@ Brothers: [[Tsofaḥ|Tsōfaḥ]], [[Shelesh|Shélèsh]] and [[ʿAmal|ʿĀmāl]].
 ## Source
 
 3234 · יִמְנָע
+
+Nature : personne

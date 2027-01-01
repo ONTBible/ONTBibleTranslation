@@ -17,7 +17,7 @@ Im Deutschen heißt es Kana in Galiläa. Das Dorf ist uns nur aus dem Griechisch
 
 ## Das Dorf
 
-Ein Dorf in den Hügeln des unteren [[Gālīl]], nördlich von [[Natsrat|Nātsəřath]]. ==Zwei Orte streiten sich um seinen Namen==: Kafr Kanna, wo man seit Jahrhunderten die Kirche der Hochzeit zeigt, und Khirbet Qana, ein Hügel mit Ruinen weiter im Norden, wo man ein jüdisches Dorf aus der Römerzeit ausgegraben hat. Die ONT legt sich nicht fest. Es ist das Dorf von [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Johannes* 21:2), der fragte, ob aus [[Natsrat|Nātsəřath]] etwas Gutes kommen könne (*Johannes* 1:46).
+Ein Dorf in den Hügeln des unteren [[Gālīl]], nördlich von [[Natsrat|Nātsəřath]]. ==Zwei Orte streiten sich um seinen Namen==: Kafr Kanna, wo man seit Jahrhunderten die Kirche der Hochzeit zeigt, und Khirbet Qana, ein Hügel mit Ruinen weiter im Norden, wo man ein jüdisches Dorf aus der Römerzeit ausgegraben hat. Die ONT legt sich nicht fest. Es ist das Dorf von [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*Johannes* 21:2), der fragte, ob aus [[Natsrat|Nātsəřath]] etwas Gutes kommen könne (*Johannes* 1:46).
 
 ### Die Hochzeit
 
@@ -48,3 +48,5 @@ Die Gegend: [[Gālīl]]. Der Nachbarort: [[Natsrat|Nātsəřath]]. Die Stadt unt
 G2580 · Κανά
 
 Das Dorf ist uns nur aus dem Griechischen von *Johannes* bekannt, Κανὰ τῆς Γαλιλαίας. Der hebräische Text nennt zwar Orte, die Qānāh heißen, aber es sind andere Orte.
+
+Nature : lieu

@@ -10,19 +10,19 @@
 
 ## Zwischen dem Turm und dem Meer
 
-[[Yisraʾel|Yisřāʾél]] ist gerade aus [[Mitsrayim|Mitsřayim]] ausgezogen. **YHWH** sagt zu [[Mosheh|Moshèh]], sie sollen umkehren und „*zwischen Migdol und dem Meer*“ lagern (*Exodus* 14:2).
+[[Yisraʾel|YisřāʾÉl]] ist gerade aus [[Mitsrayim|Mitsřayim]] ausgezogen. **YHWH** sagt zu [[Mosheh|Moshèh]], sie sollen umkehren und „*zwischen Migdol und dem Meer*“ lagern (*Exodus* 14:2).
 
 Der Ort sieht aus wie eine Falle. [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] wird denken: „*Sie haben sich im Land verirrt, die Wüste hat sich um sie geschlossen*“ (*Exodus* 14:3). Er wird sie verfolgen. ==Von hier aus wird das Volk durch das Meer ziehen.==
 
 ## Das Tor zu Mitsřayim
 
-Jahrhunderte später ist [[Yerushalayim|Yəřūshālayim]] zerstört. Leute aus [[Yehudah|Yəhūdāh]] flüchten nach [[Mitsrayim|Mitsřayim]], und einige lassen sich in Migdol nieder. [[Yirmeyahu|Yiřməyāhū]] spricht zu ihnen (*Jeremia* 44:1).
+Jahrhunderte später ist [[Yerushalayim|Yəřūshālayim]] zerstört. Leute aus [[Yehudah|Yəhūdāh]] flüchten nach [[Mitsrayim|Mitsřayim]], und einige lassen sich in Migdol nieder. [[Yirmeyahu|YiřməYāhū]] spricht zu ihnen (*Jeremia* 44:1).
 
-Die Stadt liegt am Rand des Landes, auf der Seite, von der man aus [[Kenaʿan|Kənaʿan]] kommt. Wenn [[Yeḥezqeʾl|Yəḥèzqéʾl]] „ganz [[Mitsrayim|Mitsřayim]]“ meint, sagt er: von Migdol bis [[Seweneh|Səwénéh]] (*Ezechiel* 29:10 und 30:6).
+Die Stadt liegt am Rand des Landes, auf der Seite, von der man aus [[Kenaʿan|Kənaʿan]] kommt. Wenn [[Yeḥezqeʾl|YəḥèzqÉʾl]] „ganz [[Mitsrayim|Mitsřayim]]“ meint, sagt er: von Migdol bis [[Seweneh|Səwénéh]] (*Ezechiel* 29:10 und 30:6).
 
 ## Ein Turm oder zwei?
 
-Man weiß nicht, ob das Lager im *Exodus* und die Stadt bei [[Yirmeyahu|Yiřməyāhū]] derselbe Ort sind. Ein Land kann mehrere Türme haben. Texte aus [[Mitsrayim|Mitsřayim]] kennen eine Festung dieses Namens an der Küstenstraße, nahe beim heutigen Suezkanal.
+Man weiß nicht, ob das Lager im *Exodus* und die Stadt bei [[Yirmeyahu|YiřməYāhū]] derselbe Ort sind. Ein Land kann mehrere Türme haben. Texte aus [[Mitsrayim|Mitsřayim]] kennen eine Festung dieses Namens an der Küstenstraße, nahe beim heutigen Suezkanal.
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Der, der dort lagert: [[Mosheh|Moshèh]]. Die Nachbarstadt: [[Taḥpanḥes|Ta�
 ## Source
 
 4024 · מִגְדֹּל
+
+Nature : lieu

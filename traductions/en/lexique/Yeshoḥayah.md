@@ -27,3 +27,5 @@ Their territory is in the south, around [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], a
 ## Source
 
 3439 · יְשׁוֹחָיָה
+
+Nature : personne

@@ -43,3 +43,5 @@ Nādāv（纳¯达¯弗）是 [[Shammay-fils-d-ʾOnam|Shammay]]（沙姆玛伊�
 — · נָדָב
 
 叫这个名字的不止一个人；编号 5070 是他们共用的。
+
+Nature : personne

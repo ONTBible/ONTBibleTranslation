@@ -1,4 +1,4 @@
-# ʾĔlīʾél, overseer under Ḥizqiyyāhū
+# ʾĔlīʾÉl, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -8,23 +8,23 @@
 
 ## The **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is **ʾÉl**”.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is **ʾÉl**”.
 
 ## What has to be watched over
 
-The gifts have been stored safely in the rooms of the Temple. They are to feed the **kohănīm** and the [[Lewi|Ləwiyyim]], who did not receive a territory like the other tribes. So reliable men are needed to guard them. ʾĔlīʾél is the seventh of the ten who are chosen (*2 Chronicles* 31:13). His direct superior is [[Konanyahu|Kōnanyāhū]]. We know neither his father nor his family.
+The gifts have been stored safely in the rooms of the Temple. They are to feed the **kohănīm** and the [[Lewi|Ləwiyyim]], who did not receive a territory like the other tribes. So reliable men are needed to guard them. ʾĔlīʾÉl is the seventh of the ten who are chosen (*2 Chronicles* 31:13). His direct superior is [[Konanyahu|KōnanYāhū]]. We know neither his father nor his family.
 
 ## The same name
 
 Seven other people bear it.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél of the tribe of Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, leader of the sons of Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, son of Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, son of Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř named with ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, the Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, seventh of the leaders of Gād]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl of the tribe of Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, leader of the sons of Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, son of Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, son of Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř named with ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, the Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, seventh of the leaders of Gād]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Seven other people bear it.
 — · אֱלִיאֵל
 
 Several people bear this name; the number 447 belongs to all of them.
+
+Nature : personne

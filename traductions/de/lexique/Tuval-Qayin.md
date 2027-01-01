@@ -46,3 +46,5 @@ Der Vorfahr, dessen Namen er trägt: [[Qayin]]. Das Volk mit dem ähnlichen Name
 ## Source
 
 8423 · תּוּבַל קַיִן
+
+Nature : personne

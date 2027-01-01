@@ -35,3 +35,5 @@ The neighboring form in the other line: [[Mèshèkh]].
 4851 · מַשׁ
 
 This name is found in *Genesis* 10:23.
+
+Nature : peuple · lieu

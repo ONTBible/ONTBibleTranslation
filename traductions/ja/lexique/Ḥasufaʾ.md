@@ -26,3 +26,5 @@
 ## Source
 
 2817 · חֲשׂוּפָא
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子
+# ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子
 
 ## 発音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāh* / זְבַדְיָה)（ゼ˘ヴァㇳ゙ヤー）は「Yāhは与えた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ZəvadYāh* / זְבַדְיָה)（ゼ˘ヴァㇳ゙ヤー）は「Yāhは与えた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## Yōzāvād（ヨーザーヴァーㇳ゙）と同じ意味
 
-Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）と[[Yozavad-de-Gederah|Yōzāvād]]（ヨーザーヴァーㇳ゙）は、同じ一隊にいます。二人の名は、同じ二つの部分でできています。神の名と、動詞*zāvad*、「贈り物をする」です。一方は神の名を終わりに、もう一方は初めに置いています。
+ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）と[[Yozavad-de-Gederah|Yōzāvād]]（ヨーザーヴァーㇳ゙）は、同じ一隊にいます。二人の名は、同じ二つの部分でできています。神の名と、動詞*zāvad*、「贈り物をする」です。一方は神の名を終わりに、もう一方は初めに置いています。
 
-Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）は、兄弟の[[Yoʿeʾlah|Yōʿéʾlāh]]（ヨーʿエーʾラ゚ー）とともに[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）に来ました。二人は「[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）*の*」[[Yeroḥam-de-Gedor|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子です（*歴代誌上* 12:8 (12:7)）。彼の後、物語は場所を変え、荒れ野に移ります。
+ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）は、兄弟の[[Yoʿeʾlah|Yōʿéʾlāh]]（ヨーʿエーʾラ゚ー）とともに[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）に来ました。二人は「[[Gedor-ville-de-Yehudah|Gədōř]]（ゲ˘ドーㇽ）*の*」[[Yeroḥam-de-Gedor|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子です（*歴代誌上* 12:8 (12:7)）。彼の後、物語は場所を変え、荒れ野に移ります。
 
 ## あわせて読む
 
@@ -28,11 +28,11 @@ Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）は、兄弟の[[Yoʿeʾlah|Yōʿéʾlāh
 
 ほかに5人がこの名を持っています。
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Bəřiʿāh（ベ˘リʿアー）の息子]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʿĂsāhʾÉl（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）は、兄弟の[[Yoʿeʾlah|Yōʿéʾlāh
 — · זְבַדְיָה
 
 この名を持つ人は何人もいます。2069番は、その全員に共通の番号です。
+
+Nature : personne

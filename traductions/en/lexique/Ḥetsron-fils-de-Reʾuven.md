@@ -49,3 +49,5 @@ One other person bears it.
 — · חֶצְרוֹן
 
 Several people bear this name; the number 2696 belongs to all of them.
+
+Nature : personne

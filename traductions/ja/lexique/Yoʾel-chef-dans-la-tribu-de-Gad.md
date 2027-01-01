@@ -1,4 +1,4 @@
-# Yōʾél（ヨーエーㇽ゚）、Gād（ガーㇳ゙）の部族の長の一人
+# YōʾÉl（ヨーエーㇽ゚）、Gād（ガーㇳ゙）の部族の長の一人
 
 ## 発音
 
@@ -8,31 +8,31 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yōʾél* / יוֹאֵל)（ヨーエーㇽ゚）。この名は「**YHWH**は神」という意味です。*Yō*は**YHWH**の短い形です。
+(*YōʾÉl* / יוֹאֵל)（ヨーエーㇽ゚）。この名は「**YHWH**は神」という意味です。*Yō*は**YHWH**の短い形です。
 
 ## 長と、それに次ぐ人
 
-Yōʾél（ヨーエーㇽ゚）は、[[Bashan|Bāshān]]（バーシャーン）の地にいる[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の「*長*」です。[[Shafam|Shāfām]]（シャーファーㇺ）が「*それに次ぐ者*」です（*歴代誌上* 5:12）。
+YōʾÉl（ヨーエーㇽ゚）は、[[Bashan|Bāshān]]（バーシャーン）の地にいる[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の「*長*」です。[[Shafam|Shāfām]]（シャーファーㇺ）が「*それに次ぐ者*」です（*歴代誌上* 5:12）。
 
-彼らの家族は、数えられて名簿に載りました。それがいつだったか、本文は語っています。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）の時代と、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）の時代です（*歴代誌上* 5:17）。それからまもなく、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の**mèlèkh**（メレ゚ッㇸ）がこの部族を捕囚として連れ去りました（*歴代誌上* 5:26）。
+彼らの家族は、数えられて名簿に載りました。それがいつだったか、本文は語っています。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）の時代と、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）の時代です（*歴代誌上* 5:17）。それからまもなく、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の**mèlèkh**（メレ゚ッㇸ）がこの部族を捕囚として連れ去りました（*歴代誌上* 5:26）。
 
 ## 同じ名の人
 
 ほかに13人がこの名を持っています。
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél（ヨーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél（ヨーエーㇽ゚）、Shimʿōn（シㇺʿオーン）の部族の長の一人]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél（ヨーエーㇽ゚）、Géřəshōm（ゲーレ˘ショーㇺ）の子らの長]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél（ヨーエーㇽ゚）、Pədāyāhū（ペ˘ダーヤーフー）の息子]]
-- [[Yoʾel|Yōʾél（ヨーエーㇽ゚）、Pəthūʾél（ペ˘ス゚ーエーㇽ゚）の息子]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél（ヨーエーㇽ゚）、Shəmūʾél（シェ˘ムーエーㇽ゚）の息子]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél（ヨーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél（ヨーエーㇽ゚）、Zikhřī（ズィッㇶリー）の息子]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél（ヨーエーㇽ゚）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の息子]]
-- [[Yoʾel-frere-de-Natan|Yōʾél（ヨーエーㇽ゚）、Nāthān（ナーサ゚ーン）の兄弟]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél（ヨーエーㇽ゚）、Zéthām（ゼーサ゚ーㇺ）とともに宝物を守る人]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél（ヨーエーㇽ゚）、Shèmaʿ（シェマʿァ）の父]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél（ヨーエーㇽ゚）、Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl（ヨーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl（ヨーエーㇽ゚）、Shimʿōn（シㇺʿオーン）の部族の長の一人]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl（ヨーエーㇽ゚）、Géřəshōm（ゲーレ˘ショーㇺ）の子らの長]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl（ヨーエーㇽ゚）、PədāYāhū（ペ˘ダーヤーフー）の息子]]
+- [[Yoʾel|YōʾÉl（ヨーエーㇽ゚）、PəthūʾÉl（ペ˘ス゚ーエーㇽ゚）の息子]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl（ヨーエーㇽ゚）、ShəmūʾÉl（シェ˘ムーエーㇽ゚）の息子]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl（ヨーエーㇽ゚）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl（ヨーエーㇽ゚）、Zikhřī（ズィッㇶリー）の息子]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl（ヨーエーㇽ゚）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の息子]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl（ヨーエーㇽ゚）、Nāthān（ナーサ゚ーン）の兄弟]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl（ヨーエーㇽ゚）、Zéthām（ゼーサ゚ーㇺ）とともに宝物を守る人]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl（ヨーエーㇽ゚）、Shèmaʿ（シェマʿァ）の父]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl（ヨーエーㇽ゚）、ShəmaʿYāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Yōʾél（ヨーエーㇽ゚）は、[[Bashan|Bāshān]]（バーシャーン�
 — · יוֹאֵל
 
 この名を持つ人は何人もいます。3100番は、その全員に共通の番号です。
+
+Nature : personne

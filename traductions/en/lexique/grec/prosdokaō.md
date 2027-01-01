@@ -17,7 +17,7 @@ The waiting can be ==a hope or a fear==. On [[Melite|Melitē]], a viper fastens 
 
 ### Waiting for someone
 
-The people are waiting for [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and wonder why he is taking so long in the Temple (*Luke* 1:21). [[Kornelios|Kornēlios]] is waiting for [[Kefaʾ|Kéfāʾ]] and those with him, and he has already gathered his relatives and friends (*Acts of the Apostles* 10:24).
+The people are waiting for [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and wonder why he is taking so long in the Temple (*Luke* 1:21). [[Kornelios|Kornēlios]] is waiting for [[Kefaʾ|Kéfāʾ]] and those with him, and he has already gathered his relatives and friends (*Acts of the Apostles* 10:24).
 
 From his prison, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] has [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asked: “*Are you the one who is coming, or* prosdokōmen *another?*” (*Matthew* 11:3).
 

@@ -18,15 +18,15 @@ After the names of the leaders, the list of the return from [[Bavel|Bāvèl]] co
 
 ## What becomes of the family
 
-Not all of them had left. Later, 150 other men of Pařʿosh set out with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]] (*Ezra* 8:3). In [[Yerushalayim|Yəřūshālayim]], the inquiry into the marriages with foreign women finds seven men of this family. [[Ramyah|Řamyāh]] is the first one named (*Ezra* 10:25). A son of Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], also works to raise the wall of the city again (*Nehemiah* 3:25). He may be of the same family.
+Not all of them had left. Later, 150 other men of Pařʿosh set out with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]] (*Ezra* 8:3). In [[Yerushalayim|Yəřūshālayim]], the inquiry into the marriages with foreign women finds seven men of this family. [[Ramyah|ŘamYāh]] is the first one named (*Ezra* 10:25). A son of Pařʿosh, [[Pedayah-fils-de-Parʿosh|PədāYāh]], also works to raise the wall of the city again (*Nehemiah* 3:25). He may be of the same family.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancestor of Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, leader of the people under Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, father of Pədāyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancestor of ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, leader of the people under NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, father of PədāYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · פַּרְעֹשׁ
 
 Several people bear this name; the number 6551 belongs to all of them.
+
+Nature : personne · peuple

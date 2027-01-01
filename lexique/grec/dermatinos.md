@@ -13,7 +13,7 @@ Une tunique, une ceinture, les lanières qui tiennent les rames : quand la chose
 
 Les deux emplois décrivent la même ceinture, celle de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : il a un vêtement de poils de chameau « *et une ceinture* dermatinēn *autour des reins* » (*Matthieu* 3:4 ; de même *Marc* 1:6).
 
-Quelqu'un d'autre se reconnaissait à cela. Des messagers décrivent au roi l'homme qu'ils ont rencontré : du poil, et une ceinture de (*ʿōř* / עוֹר), de peau, serrée à ses reins. Le roi répond aussitôt : « *C'est* [[ʾEliyyahu|ʾÉliyyāhū]] » (*2 Rois* 1:8). La Septante, la traduction grecque de la Bible hébraïque, rend ce *ʿōř* par *dermatinos*. Matthieu et Marc décrivent donc [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] avec ==les mots du portrait d'[[ʾEliyyahu|ʾÉliyyāhū]]==, sans le dire à cet endroit.
+Quelqu'un d'autre se reconnaissait à cela. Des messagers décrivent au roi l'homme qu'ils ont rencontré : du poil, et une ceinture de (*ʿōř* / עוֹר), de peau, serrée à ses reins. Le roi répond aussitôt : « *C'est* [[ʾEliyyahu|ʾÉliYYāhū]] » (*2 Rois* 1:8). La Septante, la traduction grecque de la Bible hébraïque, rend ce *ʿōř* par *dermatinos*. Matthieu et Marc décrivent donc [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] avec ==les mots du portrait d'[[ʾEliyyahu|ʾÉliYYāhū]]==, sans le dire à cet endroit.
 
 ## D'où nous le savons
 

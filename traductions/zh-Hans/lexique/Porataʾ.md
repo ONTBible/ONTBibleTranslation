@@ -33,3 +33,5 @@ Pōřāthāʾ（波¯喇¯撒¯′）是 [[Haman|Hāmān]]（哈¯玛¯恩）十
 ## Source
 
 6334 · פּוֹרָתָא
+
+Nature : personne

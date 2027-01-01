@@ -1,4 +1,4 @@
-# Zəvadyāh, son of Bəřiʿāh
+# ZəvadYāh, son of Bəřiʿāh
 
 ## Pronunciation
 
@@ -10,27 +10,27 @@
 
 ## The **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה). The name means “Yāh has given a present”. *Yāh* is a short form of **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה). The name means “Yāh has given a present”. *Yāh* is a short form of **YHWH**.
 
 ## Two cousins or an uncle?
 
-Zəvadyāh is the fourth son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chronicles* 8:15). Two verses later, we read the same name again, among the sons of [[ʾElpaʿal|ʾÈlpaʿal]] (*1 Chronicles* 8:17). The two men are from the same tribe, [[Binyamin|Binyāmin]]. And if [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] is also a son of [[ʾElpaʿal|ʾÈlpaʿal]], as the list suggests, [[Zevadyah-fils-d-ʾElpaʿal|the other Zəvadyāh]] is this one's uncle.
+ZəvadYāh is the fourth son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chronicles* 8:15). Two verses later, we read the same name again, among the sons of [[ʾElpaʿal|ʾÈlpaʿal]] (*1 Chronicles* 8:17). The two men are from the same tribe, [[Binyamin|Binyāmin]]. And if [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] is also a son of [[ʾElpaʿal|ʾÈlpaʿal]], as the list suggests, [[Zevadyah-fils-d-ʾElpaʿal|the other ZəvadYāh]] is this one's uncle.
 
 ## See also
 
 House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
 
-Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, son of ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, son of Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, son of Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, son of ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén of the family of ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, son of ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, son of MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, son of Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, son of ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén of the family of ʾImméř]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · זְבַדְיָה
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

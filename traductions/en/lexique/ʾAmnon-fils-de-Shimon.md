@@ -41,3 +41,5 @@ One other person bears it.
 — · אַמְנוֹן
 
 Several people bear this name; the number 550 belongs to all of them.
+
+Nature : personne

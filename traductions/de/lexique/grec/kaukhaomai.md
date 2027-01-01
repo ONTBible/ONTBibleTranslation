@@ -16,7 +16,7 @@ Im Deutschen klingt „sich rühmen“ schnell nach Angeberei. Das griechische V
 
 ### Das Hebräische sagt auch „loben“
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur 13 Stellen vergleichen. An 8 davon hat das Hebräische (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), ein Verb, das auch das Loben meint. Bei [[Yirmeyahu|Yiřməyāhū]] soll der Weise sich nicht seiner Weisheit rühmen und der Reiche nicht seines Reichtums, sondern dessen, dass er **YHWH** kennt (*Jeremia* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] fasst es zusammen: „*Der* kaukhōmenos kaukhasthō *in* **YHWH**“ (*1. Korinther* 1:31), wer sich rühmt, der soll es in ihm tun.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur 13 Stellen vergleichen. An 8 davon hat das Hebräische (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), ein Verb, das auch das Loben meint. Bei [[Yirmeyahu|YiřməYāhū]] soll der Weise sich nicht seiner Weisheit rühmen und der Reiche nicht seines Reichtums, sondern dessen, dass er **YHWH** kennt (*Jeremia* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] fasst es zusammen: „*Der* kaukhōmenos kaukhasthō *in* **YHWH**“ (*1. Korinther* 1:31), wer sich rühmt, der soll es in ihm tun.
 
 ### Ein Verb der Briefe
 

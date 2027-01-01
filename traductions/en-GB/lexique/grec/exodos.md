@@ -16,19 +16,19 @@ The Greeks gave this name to the second book of the *Tōřāh*. Hebrew calls it 
 
 ### The Hebrew says: to go out
 
-When the Septuagint writes *exodos*, the Hebrew most often has *yātsāʾ*, to go out: seven times out of eleven. ==To speak of the event, Hebrew keeps the verb==, in the infinitive. “*In the third month of the going out of the sons of* [[Yisraʾel|Yisřāʾél]] *from the land of* [[Mitsrayim|Mitsřayim]]” (*ba-ḥodèsh ha-shəlīshī lə-tséʾth bəné Yisřāʾél mé-ʾèřèts Mitsřāyim* / בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם), *Exodus* 19:1.
+When the Septuagint writes *exodos*, the Hebrew most often has *yātsāʾ*, to go out: seven times out of eleven. ==To speak of the event, Hebrew keeps the verb==, in the infinitive. “*In the third month of the going out of the sons of* [[Yisraʾel|YisřāʾÉl]] *from the land of* [[Mitsrayim|Mitsřayim]]” (*ba-ḥodèsh ha-shəlīshī lə-tséʾth bəné YisřāʾÉl mé-ʾèřèts Mitsřāyim* / בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם), *Exodus* 19:1.
 
-The same infinitive gives the Temple its date: it is built “*in the four hundred and eightieth year of the going out of the sons of* [[Yisraʾel|Yisřāʾél]]”, *1 Kings* 6:1. The Greek writes *exodos* in both places, even though it counts four hundred and forty years instead of four hundred and eighty. It has made ==an event out of a movement== — a thing you date, you name, you tell. Hebrew still counts from an act: they went out.
+The same infinitive gives the Temple its date: it is built “*in the four hundred and eightieth year of the going out of the sons of* [[Yisraʾel|YisřāʾÉl]]”, *1 Kings* 6:1. The Greek writes *exodos* in both places, even though it counts four hundred and forty years instead of four hundred and eighty. It has made ==an event out of a movement== — a thing you date, you name, you tell. Hebrew still counts from an act: they went out.
 
 ### Yōséf and his bones
 
-The *ʾIggèřèth hā-ʿIvřīm* says that Yōséf, as he was dying, “*made mention of the* exodos *of the sons of* [[Yisraʾel|Yisřāʾél]]”, *Hebrews* 11:22. Yet the Hebrew of *Bə-řéʾshīth* does not have him say “to go out”. It has him say: “**ʾĔlohīm** *will visit you, he will visit you, and he will bring you up from this land*” (*pāqod yifqod ʾèthkhèm wə-hèʿĕlāh ʾèthkhèm min hā-ʾāřèts ha-zoʾth* / פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן הָאָרֶץ הַזֹּאת), *Genesis* 50:24.
+The *ʾIggèřèth hā-ʿIvřīm* says that Yōséf, as he was dying, “*made mention of the* exodos *of the sons of* [[Yisraʾel|YisřāʾÉl]]”, *Hebrews* 11:22. Yet the Hebrew of *Bə-řéʾshīth* does not have him say “to go out”. It has him say: “**ʾĔlohīm** *will visit you, he will visit you, and he will bring you up from this land*” (*pāqod yifqod ʾèthkhèm wə-hèʿĕlāh ʾèthkhèm min hā-ʾāřèts ha-zoʾth* / פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן הָאָרֶץ הַזֹּאת), *Genesis* 50:24.
 
 Yōséf does not speak of going out: he speaks of ==going up==, and of a visit. Then he makes them swear to bring his bones up from here (*wə-haʿălithèm ʾèth ʿatsmothay mi-zèh* / וְהַעֲלִתֶם אֶת עַצְמֹתַי מִזֶּה), verse 25. The Greek of the *ʾIggèřèth* put into his mouth the word that the Septuagint had settled on for the whole event.
 
 ### On the mountain
 
-The word comes back in a scene of *Lūqās*. On the mountain, [[Mosheh|Moshèh]] and [[ʾEliyyahu|ʾÉliyyāhū]] speak with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*of his* exodos, *which he was going to accomplish in* [[Yerushalayim|Yəřūshālayim]]” (*elegon tēn exodon autou hēn emellen plēroun* / ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἔμελλεν πληροῦν), *Luke* 9:31.
+The word comes back in a scene of *Lūqās*. On the mountain, [[Mosheh|Moshèh]] and [[ʾEliyyahu|ʾÉliYYāhū]] speak with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*of his* exodos, *which he was going to accomplish in* [[Yerushalayim|Yəřūshālayim]]” (*elegon tēn exodon autou hēn emellen plēroun* / ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἔμελλεν πληροῦν), *Luke* 9:31.
 
 ==One of those speaking is Moshèh==, the man of the first going out. And the word carries two Greek meanings at once: the road towards the outside, and the way out of life. Elsewhere, [[Kefaʾ|Kéfāʾ]] calls his own death *tēn emēn exodon*, *2 Peter* 1:15. The verse of *Lūqās* leaves both open, and the ONT does not choose.
 
@@ -47,3 +47,4 @@ exodon · exodou · exodō
 
 G1841 · ἔξοδος
 Thème : mouvement et geste
+

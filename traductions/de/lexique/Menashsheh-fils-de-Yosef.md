@@ -25,7 +25,7 @@ Man muss sehen, was ein solcher Name tut. ==Man wird ihn jeden Tag aussprechen==
 
 Der Vers sagt: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. Das *kī* kann man als ==denn== lesen — er musste die Hände kreuzen, weil der Erstgeborene rechts stand — oder als ==obwohl== — er kreuzte sie, obwohl Mənashshèh der Erstgeborene war. Der Text entscheidet es nicht.
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]] will die Bewegung berichtigen. Der Vater lehnt ab: „*ich weiß, mein Sohn, ich weiß; auch er wird ein Volk werden, und auch er wird groß sein; aber sein Bruder, der Kleinere, wird größer sein als er*“ (48:19). Dann stattet er sie aus, und die Ausstattung wird zu einer Formel: „*durch dich wird [[Yisraʾel|Yisřāʾél]] ausstatten und sagen: **ʾĔlohīm** mache dich wie [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] und wie Mənashshèh*“ — ==und er stellte [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] vor Mənashshèh== (48:20).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] will die Bewegung berichtigen. Der Vater lehnt ab: „*ich weiß, mein Sohn, ich weiß; auch er wird ein Volk werden, und auch er wird groß sein; aber sein Bruder, der Kleinere, wird größer sein als er*“ (48:19). Dann stattet er sie aus, und die Ausstattung wird zu einer Formel: „*durch dich wird [[Yisraʾel|YisřāʾÉl]] ausstatten und sagen: **ʾĔlohīm** mache dich wie [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] und wie Mənashshèh*“ — ==und er stellte [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] vor Mənashshèh== (48:20).
 
 ## Auf den Knien von Yōséf
 
@@ -37,7 +37,7 @@ Der Vers sagt: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. Das *kī*
 
 ## Siehe auch
 
-Der Stamm, der aus ihm hervorgeht: [[Menashsheh|Mənashshèh]]. Derselbe **shém**, getragen von einem König von [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von Ḥizqiyyāhū]].
+Der Stamm, der aus ihm hervorgeht: [[Menashsheh|Mənashshèh]]. Derselbe **shém**, getragen von einem König von [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von ḤizqiYYāhū]].
 
 Sein Bruder: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Der die Hände kreuzt: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Das Land, in dem er geboren wird: [[Mitsřayim]].
 
@@ -47,7 +47,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh aus der Familie von Paḥath Mōʾāv]]
 - [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh aus der Familie von Ḥāshum]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -59,3 +59,5 @@ Drei weitere Personen tragen ihn.
 — · מְנַשֶּׁה
 
 Die Wörterbücher führen diesen Namen unter der Nummer 4519, der des Stammes Mənashshèh: Von hundertsechsundvierzig Stellen meinen fast zwei Drittel den Stamm und sein Land, etwa ein Sechstel den Mann selbst.
+
+Nature : personne

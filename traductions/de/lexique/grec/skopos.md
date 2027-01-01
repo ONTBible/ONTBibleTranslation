@@ -10,7 +10,7 @@
 
 Ein Mann steht auf einer Anhöhe und überwacht das Land. Das ist der (*skopos* / σκοπός), der Wächter. Dasselbe Wort meint auch das, worauf das Auge gerichtet ist: die Marke, das Ziel.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, kennt vor allem den Mann. An 17 von 19 verglichenen Stellen hat das Hebräische (*tsāfāh* / צָפָה | *skopos* / σκοπός), Ausschau halten. So der Wächter, der in [[Yizreʿeʾl|Yizřəʿèʾl]] „*auf dem Turm steht*“ (*2. Könige* 9:17).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, kennt vor allem den Mann. An 17 von 19 verglichenen Stellen hat das Hebräische (*tsāfāh* / צָפָה | *skopos* / σκοπός), Ausschau halten. So der Wächter, der in [[Yizreʿeʾl|YizřəʿÈʾl]] „*auf dem Turm steht*“ (*2. Könige* 9:17).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt die andere Bedeutung. Er vergisst, was hinter ihm liegt, und streckt sich nach vorn: „*Ich laufe auf den* skopon *zu, hin zum Preis*“ (*Philipper* 3:14).
 

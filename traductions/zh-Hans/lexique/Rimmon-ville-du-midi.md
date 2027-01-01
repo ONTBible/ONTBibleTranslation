@@ -16,7 +16,7 @@
 
 这是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）南方的一座城，后来给了 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派（*约书亚记* 15:32；19:7）。名单上，它的名字跟在 ʿAyin（“水泉”）后面，两个名字最后合成了一个：ʿÉn Řimmōn（蔼恩·哩姆摩¯恩），“石榴泉”（*尼希米记* 11:29）。
 
-要说全地，[[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°）就从这一头说到那一头：“*从 [[Gevaʿ|Gèvaʿ]]（革瓦鄂）到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）南边的 Řimmōn*（哩姆摩¯恩）”（*撒迦利亚书* 14:10）。[[Gevaʿ|Gèvaʿ]]（革瓦鄂）在北边。
+要说全地，[[Zekharyah-le-naviʾ|ZəkhařYāh]]（泽桦尔雅¯°）就从这一头说到那一头：“*从 [[Gevaʿ|Gèvaʿ]]（革瓦鄂）到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）南边的 Řimmōn*（哩姆摩¯恩）”（*撒迦利亚书* 14:10）。[[Gevaʿ|Gèvaʿ]]（革瓦鄂）在北边。
 
 人们多半认为它在 Khirbet Umm er-Rumamin，[[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔·榭瓦鄂）北边大约十五公里。
 
@@ -38,3 +38,5 @@
 ## Source
 
 7417 c · רִמּוֹן
+
+Nature : lieu

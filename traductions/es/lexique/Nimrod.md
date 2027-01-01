@@ -32,7 +32,7 @@ Entre las dos, el texto cita un dicho: «*como* Nimřod, **gibbōř** *de caza a
 
 Reina primero en [[Shinʿāř]], sobre [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] y [[Kalneh|Kalnéh]]. Después, la frase tiene dos lecturas. «*De esa tierra salió* [[ʾAssur|ʾAshshūř]]»: ¿es [[ʾAssur|ʾAshshūř]] quien sale de ella, o es Nimřod quien sale hacia [[ʾAssur|ʾAshshūř]]? La mayoría de los lectores entienden lo segundo. Es entonces él quien construye [[Ninweh|Nīnəwéh]] y [[Kelaḥ|Kèlaḥ]].
 
-==[[Bavel|Bāvèl]] y [[ʾAssur|ʾAshshūř]] son las dos potencias que un día quebrarán a [[Yisraʾel|Yisřāʾél]] y a [[Yehudah|Yəhūdāh]].== La tabla de los pueblos las nombra aquí, en su fundación, sin una palabra contra ellas. Un **nāvīʾ** se acordará de ello: *Mīkhāh* llama a [[ʾAssur|ʾAshshūř]] «*la tierra de* Nimřod» (Miqueas 5:5 (5:6)).
+==[[Bavel|Bāvèl]] y [[ʾAssur|ʾAshshūř]] son las dos potencias que un día quebrarán a [[Yisraʾel|YisřāʾÉl]] y a [[Yehudah|Yəhūdāh]].== La tabla de los pueblos las nombra aquí, en su fundación, sin una palabra contra ellas. Un **nāvīʾ** se acordará de ello: *Mīkhāh* llama a [[ʾAssur|ʾAshshūř]] «*la tierra de* Nimřod» (Miqueas 5:5 (5:6)).
 
 ## Ver también
 
@@ -52,3 +52,5 @@ Lo que su **shém** toca: los **gibbořīm** y los **nəfīlīm** de antes del *
 ## Source
 
 5248 · נִמְרֹד
+
+Nature : personne

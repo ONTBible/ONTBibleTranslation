@@ -31,13 +31,13 @@ The **kohén** [[ʾEvyatar|ʾÈvyāthāř]] is there. [[Dawid|Dāwid]] puts his 
 
 ## After the exile
 
-When the wall of [[Yerushalayim|Yəřūshālayim]] is raised again, the district of Qəʿīlāh is divided into two halves. Their two leaders come to work on it, [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] and [[Bawway]] (*Nehemiah* 3:17-18).
+When the wall of [[Yerushalayim|Yəřūshālayim]] is raised again, the district of Qəʿīlāh is divided into two halves. Their two leaders come to work on it, [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]] and [[Bawway]] (*Nehemiah* 3:17-18).
 
 The town is placed at Khirbet Qeila, northwest of [[Ḥevron|Ḥèvřōn]].
 
 ## See also
 
-The one who saves it: [[Dawid|Dāwid]]. The one who looks for him there: [[Shaʾul-fils-de-Qish|Shāʾūl]]. The **kohén**: [[ʾEvyatar|ʾÈvyāthāř]]. Its leaders: [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], [[Bawway]].
+The one who saves it: [[Dawid|Dāwid]]. The one who looks for him there: [[Shaʾul-fils-de-Qish|Shāʾūl]]. The **kohén**: [[ʾEvyatar|ʾÈvyāthāř]]. Its leaders: [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]], [[Bawway]].
 
 ## How we know this
 
@@ -48,3 +48,5 @@ The one who saves it: [[Dawid|Dāwid]]. The one who looks for him there: [[Shaʾ
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

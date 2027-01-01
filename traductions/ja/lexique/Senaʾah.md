@@ -18,15 +18,15 @@
 
 ## 魚の門
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、Sənāʾāh（セ˘ナーアー）の子らは、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁で働きます。彼らは魚の門を建てます。梁を置き、それから扉、錠、かんぬきを取りつけます（*ネヘミヤ記* 3:3）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代、Sənāʾāh（セ˘ナーアー）の子らは、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁で働きます。彼らは魚の門を建てます。梁を置き、それから扉、錠、かんぬきを取りつけます（*ネヘミヤ記* 3:3）。
 
 ## Binyāmin（ビンヤーミン）の子らの中の名
 
-[[Binyamin|Binyāmin]]（ビンヤーミン）族の二人が、ほとんど同じ名Sənūʾāhと結びついています。一人は[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（ホーダゥヤー）です（*歴代誌上* 9:7）。もう一人の[[Yehudah-second-sur-la-ville|Yəhūdāh]]（イェ˘フーダー）は、町を治める二番目の責任者です（*ネヘミヤ記* 11:9）。Sənāʾāh（セ˘ナーアー）とSənūʾāhが同じ名なのかどうかは、分かっていません。
+[[Binyamin|Binyāmin]]（ビンヤーミン）族の二人が、ほとんど同じ名Sənūʾāhと結びついています。一人は[[Hodawyah-pere-de-Meshullam|HōdawYāh]]（ホーダゥヤー）です（*歴代誌上* 9:7）。もう一人の[[Yehudah-second-sur-la-ville|Yəhūdāh]]（イェ˘フーダー）は、町を治める二番目の責任者です（*ネヘミヤ記* 11:9）。Sənāʾāh（セ˘ナーアー）とSənūʾāhが同じ名なのかどうかは、分かっていません。
 
 ## あわせて読む
 
-子ども：[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（ホーダゥヤー）、[[Yehudah-second-sur-la-ville|Yəhūdāh]]（イェ˘フーダー）。
+子ども：[[Hodawyah-pere-de-Meshullam|HōdawYāh]]（ホーダゥヤー）、[[Yehudah-second-sur-la-ville|Yəhūdāh]]（イェ˘フーダー）。
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

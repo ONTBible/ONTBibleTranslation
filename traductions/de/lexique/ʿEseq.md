@@ -33,3 +33,5 @@ Der zweite Brunnen: [[Sitnah|Sitnāh]]. Der dritte, ohne Streit: [[Reḥovot|Ř�
 ## Source
 
 6230 · עֵשֶׂק
+
+Nature : lieu

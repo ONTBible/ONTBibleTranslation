@@ -25,9 +25,9 @@
 
 ## 让宴席散掉的消息
 
-多年以后，[[Dawid|Dāwid]]（达¯威德）老了。他的儿子 [[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）想作王，在 [[ʿEn-Rogel|ʿÉn-Řogél]]（蔼恩-啰盖勒）附近大摆宴席，就是 Yōnāthān（约¯纳¯撒¯恩）当年等候的那处水泉。[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）站在他那一边。
+多年以后，[[Dawid|Dāwid]]（达¯威德）老了。他的儿子 [[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）想作王，在 [[ʿEn-Rogel|ʿÉn-Řogél]]（蔼恩-啰盖勒）附近大摆宴席，就是 Yōnāthān（约¯纳¯撒¯恩）当年等候的那处水泉。[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）站在他那一边。
 
-宴席快完了。城里传来奇怪的响声。Yōnāthān（约¯纳¯撒¯恩）到了。[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）对他说：“*进来吧，你是个有本事的人，你报的是 **tōv***（托¯弗）”（*列王纪上* 1:42）。他等着听好消息。
+宴席快完了。城里传来奇怪的响声。Yōnāthān（约¯纳¯撒¯恩）到了。[[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）对他说：“*进来吧，你是个有本事的人，你报的是 **tōv***（托¯弗）”（*列王纪上* 1:42）。他等着听好消息。
 
 Yōnāthān（约¯纳¯撒¯恩）回答说，不是：“*我们的主* [[Dawid|Dāwid]]（达¯威德）*王已经立了* [[Shelomoh|Shəlomoh]]（舍罗摩°）*作王*”（1:43）。他把事情从头到尾讲了一遍：王的骡子，在 [[Giḥon-source-de-Yerushalayim|Giḥōn]]（吉豁¯恩）水泉边倒上的油，满城的欢呼，新王已经坐在宝座上。客人们发抖，站起来，各走各的路（1:44-49）。
 
@@ -42,20 +42,20 @@ Yōnāthān（约¯纳¯撒¯恩）回答说，不是：“*我们的主* [[Dawi
 另有十五个人也叫这个名字，有的用简短形式，有的用长形式。
 
 - [[Yehonatan|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shāʾūl（沙¯乌¯勒）的儿子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Shəmaʿyāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|ShəmaʿYāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（耶荷¯纳¯撒¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（耶荷¯纳¯撒¯恩），Géřəshom（盖叻硕姆）的儿子]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shimʿāh（席姆亚¯°）的儿子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的儿子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（耶荷¯纳¯撒¯恩），文士]]
 - [[Yonatan-de-la-famille-de-Mallukh|Mallūkh（玛勒鲁¯赫）家族的 Yōnāthān（约¯纳¯撒¯恩）]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（约¯纳¯撒¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（约¯纳¯撒¯恩），Yādāʿ（雅¯达¯鄂）的儿子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾÉl（亚˘萨¯贺埃勒）的儿子]]
 - [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
-- [[Yonatan|Yōnāthān ben ʿUzzīʾél]]（约¯纳¯撒¯恩·贝˘恩·伍兹济¯埃勒）
+- [[Yonatan|Yōnāthān ben ʿUzzīʾÉl]]（约¯纳¯撒¯恩·贝˘恩·伍兹济¯埃勒）
 
 ## 我们从哪里知道
 
@@ -67,3 +67,5 @@ Yōnāthān（约¯纳¯撒¯恩）回答说，不是：“*我们的主* [[Dawi
 — · יוֹנָתָן
 
 叫这个名字的不止一个人；编号 3129（简短形式）和 3083（长形式）是他们共用的。文本提到最多的是 [[Yehonatan|Yəhōnāthān，Shāʾūl 的儿子]]。
+
+Nature : personne

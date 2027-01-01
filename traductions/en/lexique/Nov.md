@@ -26,9 +26,9 @@ Eighty-five **kohănīm** die that day. Then the whole town is struck, “*from 
 
 ## Within sight of Yəřūshālayim
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] describes an army coming down from the north, village after village. Nov is its last stop. From there, the enemy shakes his hand at the mountain of [[Tsiyyon|Tsiyyōn]] (*Isaiah* 10:32). If this is indeed the town of the **kohănīm**, then it was very close, on a height from which you can see [[Yerushalayim|Yəřūshālayim]]. The spot has not been found with certainty.
+[[Yeshaʿyahu|YəshaʿYāhū]] describes an army coming down from the north, village after village. Nov is its last stop. From there, the enemy shakes his hand at the mountain of [[Tsiyyon|Tsiyyōn]] (*Isaiah* 10:32). If this is indeed the town of the **kohănīm**, then it was very close, on a height from which you can see [[Yerushalayim|Yəřūshālayim]]. The spot has not been found with certainty.
 
-After the exile, people of [[Binyamin|Binyāmin]] live there, between [[ʿAnatot|ʿĂnāthōth]] and [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]] (*Nehemiah* 11:32).
+After the exile, people of [[Binyamin|Binyāmin]] live there, between [[ʿAnatot|ʿĂnāthōth]] and [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]] (*Nehemiah* 11:32).
 
 ## See also
 
@@ -43,3 +43,5 @@ The one who welcomes: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]. The
 ## Source
 
 5011 · נֹב
+
+Nature : lieu

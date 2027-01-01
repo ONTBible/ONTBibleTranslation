@@ -33,3 +33,5 @@ Su **ʾīsh**: [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]].
 ## Source
 
 2955 · טָפַת
+
+Nature : personne

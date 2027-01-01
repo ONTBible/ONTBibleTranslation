@@ -1,4 +1,4 @@
-# Yəshaʿyāhū, Sohn von Yədūthūn
+# YəshaʿYāhū, Sohn von Yədūthūn
 
 ## Aussprache
 
@@ -12,23 +12,23 @@
 
 ## Der **Shém**
 
-(*Yəshaʿyāhū* / יְשַׁעְיָהוּ) bedeutet „Befreiung von Yāhū“, die von ihm kommt. *Yāhū* ist eine Kurzform von **YHWH**.
+(*YəshaʿYāhū* / יְשַׁעְיָהוּ) bedeutet „Befreiung von Yāhū“, die von ihm kommt. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Derselbe Name wie der große nāvīʾ
 
-Lange nach Dāwid wird auch ein **nāvīʾ**, ein Mann, der das Wort von **YHWH** trägt, [[Yeshaʿyahu|Yəshaʿyāhū]] heißen. Ein ganzes Buch trägt seinen Namen. Dieser hier ist Musiker. Er ist der dritte Sohn von [[Yedutun|Yədūthūn]], der die Leier spielt und seine Söhne leitet (*1. Chronik* 25:3). Das Los gibt ihm die achte Dienstabteilung des Gesangs. Er versieht sie mit elf anderen Männern seiner Familie (*1. Chronik* 25:15).
+Lange nach Dāwid wird auch ein **nāvīʾ**, ein Mann, der das Wort von **YHWH** trägt, [[Yeshaʿyahu|YəshaʿYāhū]] heißen. Ein ganzes Buch trägt seinen Namen. Dieser hier ist Musiker. Er ist der dritte Sohn von [[Yedutun|Yədūthūn]], der die Leier spielt und seine Söhne leitet (*1. Chronik* 25:3). Das Los gibt ihm die achte Dienstabteilung des Gesangs. Er versieht sie mit elf anderen Männern seiner Familie (*1. Chronik* 25:15).
 
 ## Siehe auch
 
 Das Haus: [[Yedutun|Yədūthūn]], der Vater.
 
-Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]] und [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]] und [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeshaʿyahu|Yəshaʿyāhū, Sohn von ʾĀmōts]]
+- [[Yeshaʿyahu|YəshaʿYāhū, Sohn von ʾĀmōts]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יְשַׁעְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.
+
+Nature : personne

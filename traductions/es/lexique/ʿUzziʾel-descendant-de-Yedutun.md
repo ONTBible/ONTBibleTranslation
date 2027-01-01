@@ -1,4 +1,4 @@
-# ʿUzzīʾél, descendiente de Yədūthūn
+# ʿUzzīʾÉl, descendiente de Yədūthūn
 
 ## Pronunciación
 
@@ -11,27 +11,27 @@
 
 ## El **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** es un nombre de Dios.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## El nombre número catorce
 
-La lista se detiene con él. ʿUzzīʾél desciende de [[Yedutun|Yədūthūn]], un maestro de canto de tiempos de [[Dawid|Dāwid]] (*2 Crónicas* 29:14). Los catorce hombres no trabajan solos: cada uno va primero a buscar a sus hermanos (*2 Crónicas* 29:15). Traen también los objetos que [[ʾAḥaz|ʾĀḥāz]] había desechado. Los vuelven a poner en buen estado y los colocan delante del altar de **YHWH** (*2 Crónicas* 29:19).
+La lista se detiene con él. ʿUzzīʾÉl desciende de [[Yedutun|Yədūthūn]], un maestro de canto de tiempos de [[Dawid|Dāwid]] (*2 Crónicas* 29:14). Los catorce hombres no trabajan solos: cada uno va primero a buscar a sus hermanos (*2 Crónicas* 29:15). Traen también los objetos que [[ʾAḥaz|ʾĀḥāz]] había desechado. Los vuelven a poner en buen estado y los colocan delante del altar de **YHWH** (*2 Crónicas* 29:19).
 
 ## Ver también
 
 Su casa: [[Yedutun|Yədūthūn]], su padre.
 
-Su hermano: [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh]].
+Su hermano: [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh]].
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, hijo de Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, hijo de Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, hijo de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, hijo de Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, hijo de Ḥařhăyāh]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, hijo de Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, hijo de Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, hijo de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, hijo de Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, hijo de ḤařhăYāh]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · עֻזִּיאֵל
 
 Varias personas llevan este nombre; el número 5816 es el de todas ellas.
+
+Nature : personne

@@ -21,7 +21,7 @@ Anderswo ist ein [[Naʿaman-fils-de-Belaʿ|Naʿămān]] Sohn von [[Belaʿ-fils-d
 
 Das Haus: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], der Vater.
 
-Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] und [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] und [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · נַעֲמָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5283 gehört ihnen allen.
+
+Nature : personne

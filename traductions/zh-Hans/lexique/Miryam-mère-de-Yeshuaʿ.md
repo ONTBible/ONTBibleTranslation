@@ -17,7 +17,7 @@
 
 ## 报信
 
-在 [[Gālīl]]（加¯利¯勒）的 [[Natsrat|Nātsəřath]]（纳¯策喇思），[[Gavřīʾél]]（加弗哩¯埃勒）来到一个年轻女子那里，她已经许配给一个叫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的人，==他出自 [[Dāwid]]（达¯威德）的家==（*路加福音* 1:26-27）。他告诉她会有一个儿子，还有他要叫的名字：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。几个月以前，[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）问过，他凭什么知道这件事（*路加福音* 1:18）。她问的是，这件事要怎样成就（*路加福音* 1:34）。然后她说自己是女仆，接受了这话（*路加福音* 1:38）。
+在 [[Gālīl]]（加¯利¯勒）的 [[Natsrat|Nātsəřath]]（纳¯策喇思），[[GavřīʾÉl]]（加弗哩¯埃勒）来到一个年轻女子那里，她已经许配给一个叫 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的人，==他出自 [[Dāwid]]（达¯威德）的家==（*路加福音* 1:26-27）。他告诉她会有一个儿子，还有他要叫的名字：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。几个月以前，[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）问过，他凭什么知道这件事（*路加福音* 1:18）。她问的是，这件事要怎样成就（*路加福音* 1:34）。然后她说自己是女仆，接受了这话（*路加福音* 1:38）。
 
 *马太福音* 从 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）这一边讲同一段等待：有一个梦告诉他，把她接到自己家里来（*马太福音* 1:18-25）。
 
@@ -51,7 +51,7 @@ Miřyām（米尔雅¯姆）用一首歌来回应（*路加福音* 1:46-55）。
 
 同一个 **shém**（谢姆），别人也用：[[Miryam-sœur-de-Mosheh|Miřyām（米尔雅¯姆），Moshèh（摩榭°）的姐妹]]，第一位；[[Miryam-de-Beit-Anyah|Béth-ʿAnyāh（贝思-亚恩雅¯°）的 Miřyām（米尔雅¯姆）]]；[[Miryam-de-Migdal|Migdāl（米格达¯勒）的 Miřyām（米尔雅¯姆）]]。
 
-她的儿子：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。她的亲戚：[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂），还有那个跳动的孩子 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）。对她说话的：[[Gavřīʾél]]（加弗哩¯埃勒）。村子：[[Natsrat|Nātsəřath]]（纳¯策喇思）。[[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）所出的家：[[Dāwid]]（达¯威德）。
+她的儿子：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。她的亲戚：[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂），还有那个跳动的孩子 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）。对她说话的：[[GavřīʾÉl]]（加弗哩¯埃勒）。村子：[[Natsrat|Nātsəřath]]（纳¯策喇思）。[[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）所出的家：[[Dāwid]]（达¯威德）。
 
 她接过了谁的歌：[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]（海恩纳¯°）。村里人和她一起点名的：[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（雅亚˘廓弗）、[[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]（耶胡¯达¯°）。
 
@@ -80,3 +80,5 @@ G3137 · Μαριάμ
 G3137 · Μαρία
 
 词典把这个名字放在编号 4813 下，就是 Moshèh 的姐妹 Miřyām 的编号。Yéshūaʿ 的母亲没有出现在任何一节希伯来文经文里：她只经由希腊文传到我们手里，Μαριάμ 或 Μαρία。这是同一个名字。
+
+Nature : personne

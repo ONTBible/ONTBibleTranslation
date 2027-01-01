@@ -16,11 +16,11 @@
 
 The Pəʿōř is in [[Moʾav|Mōʾāv]], east of the [[Yarden|Yařdén]]. Its summit “*looks toward the desert*” (*Numbers* 23:28).
 
-King [[Balaq|Bālāq]] takes [[Bilʿam|Bilʿām]] there, the man he is paying to curse [[Yisraʾel|Yisřāʾél]]. It is the third summit he tries. Seven altars are built. [[Bilʿam|Bilʿām]] looks down, sees the tents of [[Yisraʾel|Yisřāʾél]], and ==instead of cursing, he wishes them well== (*Numbers* 24:1-9).
+King [[Balaq|Bālāq]] takes [[Bilʿam|Bilʿām]] there, the man he is paying to curse [[Yisraʾel|YisřāʾÉl]]. It is the third summit he tries. Seven altars are built. [[Bilʿam|Bilʿām]] looks down, sees the tents of [[Yisraʾel|YisřāʾÉl]], and ==instead of cursing, he wishes them well== (*Numbers* 24:1-9).
 
 ## The god of the mountain
 
-What words could not do, a feast does. The people are camped at the foot of the mountains. Women of [[Moʾav|Mōʾāv]] invite them to eat in honor of their gods. “[[Yisraʾel|Yisřāʾél]] *attached himself to* [[Baʿal]] *Pəʿōř*” (*Numbers* 25:3), that is, to the master of the Pəʿōř. A plague kills twenty-four thousand people (*Numbers* 25:9).
+What words could not do, a feast does. The people are camped at the foot of the mountains. Women of [[Moʾav|Mōʾāv]] invite them to eat in honor of their gods. “[[Yisraʾel|YisřāʾÉl]] *attached himself to* [[Baʿal]] *Pəʿōř*” (*Numbers* 25:3), that is, to the master of the Pəʿōř. A plague kills twenty-four thousand people (*Numbers* 25:9).
 
 The name stays like a wound. Years later, people still speak of “*the fault of Pəʿōř, from which we have not been purified to this day*” (*Joshua* 22:17).
 
@@ -41,3 +41,5 @@ Those who go up to the summit: [[Balaq|Bālāq]] and [[Bilʿam|Bilʿām]]. The l
 ## Source
 
 6465 · פְּעוֹר
+
+Nature : lieu

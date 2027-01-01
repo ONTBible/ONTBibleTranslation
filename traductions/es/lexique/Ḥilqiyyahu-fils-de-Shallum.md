@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, hijo de Shallūm
+# ḤilqiYYāhū, hijo de Shallūm
 
 ## Pronunciación
 
@@ -12,47 +12,47 @@
 
 ## El **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ). El nombre significa «mi parte es Yāh». *Yāh* es una forma corta de **YHWH**.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ). El nombre significa «mi parte es Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El dinero de las obras
 
-Ḥilqiyyāhū es el *kohén gādōl*, el «gran **kohén**»: el primero de los que sirven en el templo. El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] manda reparar la casa de **YHWH**, que tiene brechas. Ḥilqiyyāhū debe contar el dinero recogido a la entrada y entregarlo a los carpinteros, los constructores y los albañiles (*2 Reyes* 22:4-6).
+ḤilqiYYāhū es el *kohén gādōl*, el «gran **kohén**»: el primero de los que sirven en el templo. El **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] manda reparar la casa de **YHWH**, que tiene brechas. ḤilqiYYāhū debe contar el dinero recogido a la entrada y entregarlo a los carpinteros, los constructores y los albañiles (*2 Reyes* 22:4-6).
 
 A esos obreros no se les piden cuentas. Trabajan con honradez, dice el texto.
 
 ## «He encontrado»
 
-Mientras sacan el dinero, Ḥilqiyyāhū da con un libro (*2 Crónicas* 34:14). Se lo anuncia al escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]: «*He encontrado el libro de la* tōřāh *en la casa de **YHWH***» (*2 Reyes* 22:8). La *tōřāh* es la enseñanza dada por **YHWH**.
+Mientras sacan el dinero, ḤilqiYYāhū da con un libro (*2 Crónicas* 34:14). Se lo anuncia al escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]: «*He encontrado el libro de la* tōřāh *en la casa de **YHWH***» (*2 Reyes* 22:8). La *tōřāh* es la enseñanza dada por **YHWH**.
 
 El texto no dice dónde estaba ese libro, ni desde cuándo se lo había perdido de vista. [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] se lo lee al **mèlèkh**, que se rasga las vestiduras.
 
-Ḥilqiyyāhū sale entonces con cuatro hombres para consultar a [[Ḥuldah|Ḥuldāh]], que lleva la palabra de **YHWH** (*2 Reyes* 22:14). Es, pues, una mujer de la ciudad quien le dice al gran **kohén** lo que **YHWH** piensa de todo eso.
+ḤilqiYYāhū sale entonces con cuatro hombres para consultar a [[Ḥuldah|Ḥuldāh]], que lleva la palabra de **YHWH** (*2 Reyes* 22:14). Es, pues, una mujer de la ciudad quien le dice al gran **kohén** lo que **YHWH** piensa de todo eso.
 
 ## Vacía el templo
 
 El **mèlèkh** le da una nueva orden: sacar del templo todos los objetos hechos para [[Baʿal]], para [[ʾAsherah|ʾĂshéřāh]] y para el ejército del cielo. [[Baʿal]] y [[ʾAsherah|ʾĂshéřāh]] son dioses del país, y el ejército del cielo son los astros. ==Esos objetos estaban en la casa misma de **YHWH**.== Los queman fuera de la ciudad, en los campos del [[Qidron|Qidřōn]] (*2 Reyes* 23:4).
 
-Luego se celebra una gran fiesta de Pèsaḥ. Ḥilqiyyāhū es nombrado junto con otros dos responsables de la casa de **ʾĔlohīm**. Entre los tres, dan a los **kohănīm** dos mil seiscientas reses de ganado menor y trescientos bueyes (*2 Crónicas* 35:8).
+Luego se celebra una gran fiesta de Pèsaḥ. ḤilqiYYāhū es nombrado junto con otros dos responsables de la casa de **ʾĔlohīm**. Entre los tres, dan a los **kohănīm** dos mil seiscientas reses de ganado menor y trescientos bueyes (*2 Crónicas* 35:8).
 
 ## Antes y después de él
 
 Su padre se llama [[Shallum-fils-de-Tsadoq|Shallūm]] en una lista (*1 Crónicas* 5:39 (6:13)), Məshullām en otra (*1 Crónicas* 9:11). Los dos nombres se parecen mucho en hebreo, y probablemente se trata del mismo hombre.
 
-Entre sus descendientes está [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el escriba que volverá de [[Bavel|Bāvèl]] con la *tōřāh* (*Esdras* 7:1). El nombre de Ḥilqiyyāhū figura en la lista de sus padres.
+Entre sus descendientes está [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el escriba que volverá de [[Bavel|Bāvèl]] con la *tōřāh* (*Esdras* 7:1). El nombre de ḤilqiYYāhū figura en la lista de sus padres.
 
 ## Ver también
 
 Su casa: [[Shallum-fils-de-Tsadoq|Shallūm]], su padre.
 
-Su hijo: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
+Su hijo: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū, hijo de Ḥosāh]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū, padre de ʾÈlyāqīm]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū, padre de Yiřməyāhū]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū, hijo de Ḥosāh]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū, padre de ʾÈlyāqīm]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū, padre de YiřməYāhū]]
 
 ## Cómo lo sabemos
 
@@ -65,3 +65,5 @@ Otras tres personas lo llevan.
 — · חִלְקִיָּהוּ
 
 Varias personas llevan este nombre; el número 2518 es el de todas ellas.
+
+Nature : personne

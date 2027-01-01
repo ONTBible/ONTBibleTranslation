@@ -10,7 +10,7 @@
 
 Ein Land wird eingenommen, dann wird es jemandes Anteil. In (*kataklēronomeō* / κατακληρονομέω) steckt *klēros*, das Los, der Anteil, der jedem zufällt. Das Verb geht in beide Richtungen. Es kann „als Erbe empfangen“ bedeuten, und es kann „als Erbe geben“ bedeuten.
 
-Die einzige Stelle geht in die zweite Richtung. [[Shaʾul-de-Tarsos|Shāʾūl]] erzählt, was **ʾĔlohīm** nach der Wüste für [[Yisraʾel|Yisřāʾél]] getan hat: „*Er schlug sieben* **gōyim** *in der* **ʾèřèts** *von* [[Kenaʿan|Kənaʿan]] *nieder und* kateklēronomēsen *ihre* **ʾèřèts**“ (*Apostelgeschichte* 13:19). An wen, wiederholt der Satz nicht. Die Erzählung spricht von Anfang an vom Volk.
+Die einzige Stelle geht in die zweite Richtung. [[Shaʾul-de-Tarsos|Shāʾūl]] erzählt, was **ʾĔlohīm** nach der Wüste für [[Yisraʾel|YisřāʾÉl]] getan hat: „*Er schlug sieben* **gōyim** *in der* **ʾèřèts** *von* [[Kenaʿan|Kənaʿan]] *nieder und* kateklēronomēsen *ihre* **ʾèřèts**“ (*Apostelgeschichte* 13:19). An wen, wiederholt der Satz nicht. Die Erzählung spricht von Anfang an vom Volk.
 
 ## Woher wir das wissen
 

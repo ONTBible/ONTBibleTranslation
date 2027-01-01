@@ -14,7 +14,7 @@
 
 ## En la puerta del oriente
 
-Qōřéʾ es portero. Guarda la puerta del Templo orientada al oriente, del lado por donde sale el sol. Bajo el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], le confían un cargo más. La gente ofrece libremente dones a **ʾĔlohīm**. ==Es él quien los reparte entre los que sirven en el Templo== (*2 Crónicas* 31:14). Seis hombres trabajan a sus órdenes en las ciudades donde viven los **kohănīm** (*2 Crónicas* 31:15). Un [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] más antiguo es también de una familia de porteros (*1 Crónicas* 9:19).
+Qōřéʾ es portero. Guarda la puerta del Templo orientada al oriente, del lado por donde sale el sol. Bajo el **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], le confían un cargo más. La gente ofrece libremente dones a **ʾĔlohīm**. ==Es él quien los reparte entre los que sirven en el Templo== (*2 Crónicas* 31:14). Seis hombres trabajan a sus órdenes en las ciudades donde viven los **kohănīm** (*2 Crónicas* 31:15). Un [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] más antiguo es también de una familia de porteros (*1 Crónicas* 9:19).
 
 ## Ver también
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · קוֹרֵא
 
 Varias personas llevan este nombre; el número 6981 es el de todas ellas.
+
+Nature : personne

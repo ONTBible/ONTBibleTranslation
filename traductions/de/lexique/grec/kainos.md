@@ -24,7 +24,7 @@ Das Wort neigt noch in eine andere Richtung: zum Unerhörten, manchmal zum Fremd
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es fast immer an dieselbe Stelle: An 34 von 36 verglichenen Stellen gibt es (*ḥādāsh* / חָדָשׁ | *kainos* / καινός) wieder, „neu“.
 
-[[Yirmeyahu|Yiřməyāhū]] kündigte eine *bəřīth ḥădāshāh* an (*Jeremia* 31:31). Diese Worte hört man hinter dem Becher: „*Dieser Becher ist die* kainē **bəřīth** *in meinem Blut*“ (*1. Korinther* 11:25).
+[[Yirmeyahu|YiřməYāhū]] kündigte eine *bəřīth ḥădāshāh* an (*Jeremia* 31:31). Diese Worte hört man hinter dem Becher: „*Dieser Becher ist die* kainē **bəřīth** *in meinem Blut*“ (*1. Korinther* 11:25).
 
 ## Woher wir das wissen
 

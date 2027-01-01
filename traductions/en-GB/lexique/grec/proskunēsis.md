@@ -12,7 +12,7 @@
 
 The body goes all the way down to the ground before someone greater. This gesture is the (*proskunēsis* / προσκύνησις). For Aristotle, it was a custom of barbarians. “Adoration” names the feeling and loses the gesture. The related verb shows it in this story: the **malʾākhīm** “*fell to the ground and bowed down*” (*Apocalypse of Moses*, chapter 27).
 
-The noun comes in the last sentence. [[Mikhaʾel|Mīkhāʾél]] goes back up towards the **shāmayim**, giving praise: “*To him belong* **Kāvōd**, *honour and* proskunēsis” (*Apocalypse of Moses*, chapter 43).
+The noun comes in the last sentence. [[Mikhaʾel|MīkhāʾÉl]] goes back up towards the **shāmayim**, giving praise: “*To him belong* **Kāvōd**, *honour and* proskunēsis” (*Apocalypse of Moses*, chapter 43).
 
 ## How we know this
 

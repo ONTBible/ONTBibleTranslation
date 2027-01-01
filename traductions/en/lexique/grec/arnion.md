@@ -25,7 +25,7 @@ The thirtieth use is in *John*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to [[Kef
 
 ### Another lamb
 
-When [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] points to the lamb of **ʾĔlohīm** (*John* 1:29), the Greek has a different word, *amnos*. The Septuagint, the Greek translation of the Hebrew Bible, uses *arnion* rather little, and for several Hebrew words. One of these passages is the one where [[Yirmeyahu|Yiřməyāhū]] compares himself to a tame lamb led to the slaughter (*Jeremiah* 11:19).
+When [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] points to the lamb of **ʾĔlohīm** (*John* 1:29), the Greek has a different word, *amnos*. The Septuagint, the Greek translation of the Hebrew Bible, uses *arnion* rather little, and for several Hebrew words. One of these passages is the one where [[Yirmeyahu|YiřməYāhū]] compares himself to a tame lamb led to the slaughter (*Jeremiah* 11:19).
 
 ## How we know this
 

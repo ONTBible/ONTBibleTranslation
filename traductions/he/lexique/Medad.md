@@ -27,3 +27,5 @@
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

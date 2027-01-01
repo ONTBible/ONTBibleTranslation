@@ -13,7 +13,7 @@
 
 ## La batalla contra Sīḥōn
 
-[[Yisraʾel|Yisřāʾél]] llega del desierto, al oriente del mar de la Sal. Pide a [[Siḥon|Sīḥōn]], **mèlèkh** del país, que lo deje atravesar por el camino. [[Siḥon|Sīḥōn]] se niega y sale con todo su pueblo. La batalla tiene lugar en Yāhtsāh. [[Siḥon|Sīḥōn]] es derrotado y pierde su tierra (*Números* 21:21-24). [[Mosheh|Moshèh]], y después [[Yiftaḥ|Yiftāḥ]], siguen contando ese día (*Deuteronomio* 2:32; *Jueces* 11:20).
+[[Yisraʾel|YisřāʾÉl]] llega del desierto, al oriente del mar de la Sal. Pide a [[Siḥon|Sīḥōn]], **mèlèkh** del país, que lo deje atravesar por el camino. [[Siḥon|Sīḥōn]] se niega y sale con todo su pueblo. La batalla tiene lugar en Yāhtsāh. [[Siḥon|Sīḥōn]] es derrotado y pierde su tierra (*Números* 21:21-24). [[Mosheh|Moshèh]], y después [[Yiftaḥ|Yiftāḥ]], siguen contando ese día (*Deuteronomio* 2:32; *Jueces* 11:20).
 
 La ciudad pasa a la tribu de [[Reʾuven|Řəʾūvén]], y luego a hombres de [[Lewi|Léwī]], la familia de [[Merari|Məřāřī]] (*Josué* 13:18; 21:36).
 
@@ -21,7 +21,7 @@ La ciudad pasa a la tribu de [[Reʾuven|Řəʾūvén]], y luego a hombres de [[L
 
 Más tarde, está en manos de [[Moʾav|Mōʾāv]]. *Isaías* y *Jeremías* oyen en ella los gritos de un país que cae (*Isaías* 15:4; *Jeremías* 48:34).
 
-Una piedra grabada cuenta ese cambio. En ella, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Moʾav|Mōʾāv]], dice que el rey de [[Yisraʾel|Yisřāʾél]] se había instalado en Yahats, y que él se la quitó.
+Una piedra grabada cuenta ese cambio. En ella, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Moʾav|Mōʾāv]], dice que el rey de [[Yisraʾel|YisřāʾÉl]] se había instalado en Yahats, y que él se la quitó.
 
 El lugar exacto no se conoce.
 
@@ -40,3 +40,5 @@ La tribu: [[Reʾuven|Řəʾūvén]]. El país: [[Moʾav|Mōʾāv]].
 ## Source
 
 3096 · יַהְצָה
+
+Nature : lieu

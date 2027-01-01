@@ -30,3 +30,5 @@
 ## Source
 
 3348 · יָקֶה
+
+Nature : personne

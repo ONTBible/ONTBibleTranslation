@@ -21,11 +21,11 @@ Quand le royaume se coupe en deux, [[Reḥavʿam|Řəḥavʿām]] n'a plus que l
 
 ## Un chef qui porte des pierres
 
-Après l'exil, la muraille de [[Yerushalayim|Yəřūshālayim]] est à terre. Chacun vient en refaire un morceau. Parmi eux, « [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], *fils de [[ʿAzbuq|ʿAzbūq]], **sař** de la moitié du district de Béth Tsūř* » (*Néhémie* 3:16). Il ne faut pas le prendre pour [[Neḥemyah-fils-de-Ḥakhalyah|l'autre Nəḥèmyāh]], qui dirige le chantier.
+Après l'exil, la muraille de [[Yerushalayim|Yəřūshālayim]] est à terre. Chacun vient en refaire un morceau. Parmi eux, « [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], *fils de [[ʿAzbuq|ʿAzbūq]], **sař** de la moitié du district de Béth Tsūř* » (*Néhémie* 3:16). Il ne faut pas le prendre pour [[Neḥemyah-fils-de-Ḥakhalyah|l'autre NəḥèmYāh]], qui dirige le chantier.
 
 ## Où elle se trouve
 
-Sur la colline de Khirbet et-Tubeiqa, à environ six kilomètres au septentrion de [[Ḥevron|Ḥèvřōn]]. On y a retrouvé des murs, et une monnaie au nom d'un gouverneur appelé Yəḥizqiyyāh.
+Sur la colline de Khirbet et-Tubeiqa, à environ six kilomètres au septentrion de [[Ḥevron|Ḥèvřōn]]. On y a retrouvé des murs, et une monnaie au nom d'un gouverneur appelé YəḥizqiYYāh.
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Sur la colline de Khirbet et-Tubeiqa, à environ six kilomètres au septentrion 
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

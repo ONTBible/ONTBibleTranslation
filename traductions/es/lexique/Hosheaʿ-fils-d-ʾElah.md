@@ -15,13 +15,13 @@
 
 ## Entre dos grandes reinos
 
-Hōshéaʿ toma el poder matando a [[Peqaḥ|Pèqaḥ]] (*2 Reyes* 15:30). Reina nueve años en [[Shomron|Shoməřōn]]. Hace lo que es **řaʿ**, «*solo que no como los reyes de [[Yisraʾel|Yisřāʾél]] que hubo antes de él*» (*2 Reyes* 17:2). El libro no explica esa diferencia.
+Hōshéaʿ toma el poder matando a [[Peqaḥ|Pèqaḥ]] (*2 Reyes* 15:30). Reina nueve años en [[Shomron|Shoməřōn]]. Hace lo que es **řaʿ**, «*solo que no como los reyes de [[Yisraʾel|YisřāʾÉl]] que hubo antes de él*» (*2 Reyes* 17:2). El libro no explica esa diferencia.
 
 [[Shalmanʾeser|Shalmanʾèsèř]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], marcha contra él. Hōshéaʿ se somete y le paga un tributo cada año. Luego cambia de bando. Envía mensajeros a [[Soʾ|Sōʾ]], **mèlèkh** de [[Mitsrayim|Mitsřayim]], y deja de pagar. [[Shalmanʾeser|Shalmanʾèsèř]] lo descubre, lo detiene y lo mete en la cárcel, atado (*2 Reyes* 17:4).
 
 ## La caída de Shoməřōn
 
-El ejército de [[ʾAssur|ʾAshshūř]] cubre todo el país y rodea la capital. La ciudad resiste tres años. ==El noveno año de Hōshéaʿ, cae, y no habrá ya **mèlèkh** en [[Yisraʾel|Yisřāʾél]].==
+El ejército de [[ʾAssur|ʾAshshūř]] cubre todo el país y rodea la capital. La ciudad resiste tres años. ==El noveno año de Hōshéaʿ, cae, y no habrá ya **mèlèkh** en [[Yisraʾel|YisřāʾÉl]].==
 
 A los habitantes se los llevan a [[Ḥalaḥ|Ḥălaḥ]], junto al [[Ḥavor|Ḥāvōř]], el río de [[Gozan|Gōzān]], y a las ciudades de [[Madai|Māday]] (*2 Reyes* 17:6). *2 Reyes* 18:9-11 repite estas fechas, vistas desde [[Yerushalayim|Yəřūshālayim]]. El texto no dice qué es de Hōshéaʿ después de su cárcel.
 
@@ -33,9 +33,9 @@ Su casa: [[ʾElah-pere-de-Hosheaʿ|ʾÉlāh]], su padre.
 
 Otras tres personas lo llevan.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, jefe del pueblo bajo NəḥèmYāh]]
 - [[Hosheaʿ|Hōshéaʿ, hijo de Bəʾéřī]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, hijo de ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, hijo de ʿĂzazYāhū]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras tres personas lo llevan.
 — · הוֹשֵׁעַ
 
 Varias personas llevan este nombre; el número 1954 es el de todas ellas.
+
+Nature : personne

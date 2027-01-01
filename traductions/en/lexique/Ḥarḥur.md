@@ -25,3 +25,5 @@
 ## Source
 
 2744 · חַרְחוּר
+
+Nature : personne

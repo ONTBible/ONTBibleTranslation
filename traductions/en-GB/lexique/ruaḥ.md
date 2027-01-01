@@ -33,7 +33,7 @@ The Greek translators had to cut as well, long before English did. Their languag
 
 ## The valley where the three meet
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] is set down in a valley full of bones (Ezekiel 37:1-14). The bones come together, the sinews appear, the flesh rises, the skin covers them. Everything is in place, and nothing is alive: “*and of řūaḥ, there was none in them*” (37:8).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] is set down in a valley full of bones (Ezekiel 37:1-14). The bones come together, the sinews appear, the flesh rises, the skin covers them. Everything is in place, and nothing is alive: “*and of řūaḥ, there was none in them*” (37:8).
 
 Then he is told to speak to the řūaḥ: “*from the four* řūḥōth *come, řūaḥ, and breathe into these slain, and they will live*” (37:9). From the four winds, let a wind come, and let it become breath. And at the end, **YHWH** says: “*I will put my Řūaḥ in you, and you will live*” (37:14).
 
@@ -62,7 +62,7 @@ This same ==Řūaḥ== comes to rest on the promised king and carries six capaci
 
 ## Formes
 
-ruaḥ · ruḥot · ruḥi
+ruaḥ · ruḥi
 
 ## Source
 

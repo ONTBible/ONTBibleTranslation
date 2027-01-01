@@ -16,7 +16,7 @@
 
 ʾĔlīshāmāʿ ist der Schreiber des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: Er führt die Schriften des Reiches. Die **sāřīm**, die hohen Beamten, versammeln sich in seinem Raum, im Palast.
 
-Dort sagt man ihnen, dass [[Barukh|Bāřūkh]] öffentlich eine Schriftrolle von [[Yirmeyahu|Yiřməyāhū]] vorliest. Man lässt ihn kommen, er liest, und alle bekommen Angst. Sie raten ihm, sich mit [[Yirmeyahu|Yiřməyāhū]] zu verstecken, und niemand soll wissen, wo (*Jeremia* 36:19).
+Dort sagt man ihnen, dass [[Barukh|Bāřūkh]] öffentlich eine Schriftrolle von [[Yirmeyahu|YiřməYāhū]] vorliest. Man lässt ihn kommen, er liest, und alle bekommen Angst. Sie raten ihm, sich mit [[Yirmeyahu|YiřməYāhū]] zu verstecken, und niemand soll wissen, wo (*Jeremia* 36:19).
 
 ## Die beiseitegelegte Schriftrolle
 
@@ -29,10 +29,10 @@ Bevor sie zum **mèlèkh** gehen, um mit ihm zu sprechen, lassen sie die Schrift
 Fünf weitere Personen tragen ihn.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, Sohn von Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, Sohn von Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, Sohn von YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, Sohn von ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén unter Yəhōshāfāt]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, Vater von Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, Vater von NəthanYāh]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · אֱלִישָׁמָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 476 gehört ihnen allen.
+
+Nature : personne

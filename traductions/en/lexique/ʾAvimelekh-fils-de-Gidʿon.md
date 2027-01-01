@@ -57,3 +57,5 @@ One other person bears it.
 — · אֲבִימֶלֶךְ
 
 Several people bear this name; the number 40 belongs to all of them.
+
+Nature : personne

@@ -12,7 +12,7 @@ Dos hombres construyen. Uno elige la roca, el otro pone su casa «*sobre la* amm
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, corresponde siempre a (*ḥōl* / חוֹל | *ammos* / ἄμμος): 18 de los 18 usos comparados. Y esa arena sirve sobre todo para ==decir lo que no se puede contar==. **YHWH** le promete a [[ʾAvraham|ʾAvřāhām]] un **zèřaʿ** «*como la arena que está a la orilla del mar*» (*Génesis* 22:17).
 
-La imagen vuelve en griego. La carta a los Hebreos la retoma para los hijos nacidos de un solo hombre (*Hebreos* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]], que le da la vuelta: aunque [[Yisraʾel|Yisřāʾél]] sea numeroso «*como la* ammos *del mar*», el que será salvado es solo un resto (*Romanos* 9:27). Y en el Apocalipsis, el que tiene ese número es un ejército enemigo (*Apocalipsis* 20:8).
+La imagen vuelve en griego. La carta a los Hebreos la retoma para los hijos nacidos de un solo hombre (*Hebreos* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]], que le da la vuelta: aunque [[Yisraʾel|YisřāʾÉl]] sea numeroso «*como la* ammos *del mar*», el que será salvado es solo un resto (*Romanos* 9:27). Y en el Apocalipsis, el que tiene ese número es un ejército enemigo (*Apocalipsis* 20:8).
 
 ## Cómo lo sabemos
 

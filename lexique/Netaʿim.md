@@ -35,3 +35,5 @@ L'autre village des potiers : [[Gederah|Gədéřāh]].
 ## Source
 
 5196 · נְטָעִים
+
+Nature : lieu

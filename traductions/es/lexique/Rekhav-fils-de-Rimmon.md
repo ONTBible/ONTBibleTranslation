@@ -34,7 +34,7 @@ Su hermano: [[Baʿanah-fils-de-Rimmon|Baʿănāh]].
 
 Otras dos personas lo llevan.
 
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv, padre de Malkiyyāh]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv, padre de MalkiYYāh]]
 - [[Rekhav-pere-de-Yehonadav|Řékhāv, padre de Yəhōnādāv]]
 
 ## Cómo lo sabemos
@@ -48,3 +48,5 @@ Otras dos personas lo llevan.
 — · רֵכָב
 
 Varias personas llevan este nombre; el número 7394 es el de todas ellas.
+
+Nature : personne

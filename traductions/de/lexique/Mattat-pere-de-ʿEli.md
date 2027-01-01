@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 G3158 · Μαθθάτ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥānān, son of Yigdalyāhū
+# Ḥānān, son of YigdalYāhū
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## The room of his sons
 
-The house of **YHWH** was surrounded by rooms. One of them was called “*the room of the sons of Ḥānān*” (*Jeremiah* 35:4). It is there that [[Yirmeyahu|Yiřməyāhū]] has the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] sit down and offers them wine, which they refuse.
+The house of **YHWH** was surrounded by rooms. One of them was called “*the room of the sons of Ḥānān*” (*Jeremiah* 35:4). It is there that [[Yirmeyahu|YiřməYāhū]] has the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] sit down and offers them wine, which they refuse.
 
 “Sons” can refer to his children, or to students gathered around him. In any case, a man had to be respected to have a room in that place, right next to that of the **sāřīm**, the high officials of the kingdom.
 
 ## See also
 
-House: [[Yigdalyahu|Yigdalyāhū]], the father.
+House: [[Yigdalyahu|YigdalYāhū]], the father.
 
 ## The same name
 
@@ -27,7 +27,7 @@ Nine other people bear it.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancestor of temple servants]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, father-in-law of Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, child of Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, son of ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, son of Shāshāq]]
@@ -46,3 +46,5 @@ Nine other people bear it.
 — · חָנָן
 
 Several people bear this name; the number 2605 belongs to all of them.
+
+Nature : personne

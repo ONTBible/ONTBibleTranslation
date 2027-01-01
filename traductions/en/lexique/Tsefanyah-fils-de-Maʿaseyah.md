@@ -1,4 +1,4 @@
-# Tsəfanyāh, son of Maʿăséyāh
+# TsəfanYāh, son of MaʿăséYāh
 
 ## Pronunciation
 
@@ -11,34 +11,34 @@
 
 ## The **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה). The name means “Yāh has put in a safe place”, from *tsāfan*, to hide, to put in a safe place. *Yāh* is a short form of **YHWH**.
+(*TsəfanYāh* / צְפַנְיָה). The name means “Yāh has put in a safe place”, from *tsāfan*, to hide, to put in a safe place. *Yāh* is a short form of **YHWH**.
 
 ## The mèlèkh's messenger
 
-Tsəfanyāh is the second-ranking **kohén**, in the temple of [[Yerushalayim|Yəřūshālayim]]. [[Bavel|Bāvèl]] is making war on the city. Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends him with another man to [[Yirmeyahu|Yiřməyāhū]].
+TsəfanYāh is the second-ranking **kohén**, in the temple of [[Yerushalayim|Yəřūshālayim]]. [[Bavel|Bāvèl]] is making war on the city. Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] sends him with another man to [[Yirmeyahu|YiřməYāhū]].
 
 The first time, he asks if **YHWH** will work a wonder (*Jeremiah* 21:1-2). The second time, he says: “*Please pray for us to **YHWH**, our **ʾĔlohīm***” (*Jeremiah* 37:3). The answers are bad: the city will be taken and burned.
 
 ## A letter that he reads aloud
 
-He is also in charge of order in the temple. From [[Bavel|Bāvèl]], a certain [[Shemaʿyah-le-Neḥelami|Shəmaʿyāhū]] writes to him: why have you not silenced [[Yirmeyahu|Yiřməyāhū]]? He should have been put in irons (*Jeremiah* 29:26-27).
+He is also in charge of order in the temple. From [[Bavel|Bāvèl]], a certain [[Shemaʿyah-le-Neḥelami|ShəmaʿYāhū]] writes to him: why have you not silenced [[Yirmeyahu|YiřməYāhū]]? He should have been put in irons (*Jeremiah* 29:26-27).
 
-Tsəfanyāh does not arrest him. He reads the letter in front of [[Yirmeyahu|Yiřməyāhū]] himself (*Jeremiah* 29:29). The text does not say whether this was to warn him or to frighten him.
+TsəfanYāh does not arrest him. He reads the letter in front of [[Yirmeyahu|YiřməYāhū]] himself (*Jeremiah* 29:29). The text does not say whether this was to warn him or to frighten him.
 
 ## At Řivlāh
 
-The city falls. [[Nevuzarʾadan|Nəvūzařʾădān]] takes him along with [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], the chief **kohén**. They are put to death at [[Rivlah|Řivlāh]], on the order of the **mèlèkh** of [[Bavel|Bāvèl]] (*2 Kings* 25:18-21).
+The city falls. [[Nevuzarʾadan|Nəvūzařʾădān]] takes him along with [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], the chief **kohén**. They are put to death at [[Rivlah|Řivlāh]], on the order of the **mèlèkh** of [[Bavel|Bāvèl]] (*2 Kings* 25:18-21).
 
 ## See also
 
-House: [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], the father.
+House: [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh]], the father.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Tsefanyah|Tsəfanyāh, son of Kūshī]]
-- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh, father of Yoʾshiyyāh]]
+- [[Tsefanyah|TsəfanYāh, son of Kūshī]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh, father of YoʾshiYYāh]]
 
 ## How we know this
 
@@ -51,3 +51,5 @@ Two other people bear it.
 — · צְפַנְיָה
 
 Several people bear this name; the number 6846 belongs to all of them.
+
+Nature : personne

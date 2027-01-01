@@ -26,7 +26,7 @@ Son: [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]].
 Two other people bear it.
 
 - [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv, ancestor of a family of the first return]]
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, leader of the people under Nəḥèmyāh]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · פַּחַת מוֹאָב
 
 Several people bear this name; the number 6355 belongs to all of them.
+
+Nature : personne · peuple

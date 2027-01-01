@@ -33,3 +33,5 @@ One other person bears it.
 — · בַּעַל חָנָן
 
 Several people bear this name; the number 1177 belongs to all of them.
+
+Nature : personne

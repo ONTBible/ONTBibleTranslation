@@ -34,3 +34,5 @@
 ## Source
 
 6690 · צוֹפַח
+
+Nature : personne

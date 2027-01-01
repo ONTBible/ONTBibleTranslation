@@ -1,4 +1,4 @@
-# Yathnīʾél
+# YathnīʾÉl
 
 ## Pronunciation
 
@@ -9,17 +9,17 @@
 
 ## The **Shém**
 
-(*Yathnīʾél* / יַתְנִיאֵל) means “**ʾÉl** takes into his service”, as you hire a worker. **ʾÉl** is the name of God in the singular.
+(*YathnīʾÉl* / יַתְנִיאֵל) means “**ʾÉl** takes into his service”, as you hire a worker. **ʾÉl** is the name of God in the singular.
 
 ## A family of gatekeepers
 
-The house of **YHWH** has gates, and men are needed to guard them. [[Meshelemyahu|Məshèlèmyāhū]] and his seven sons do this work. Yathnīʾél is the fourth, in the exact middle of the list (*1 Chronicles* 26:2). The lot gives his father the east gate (*1 Chronicles* 26:14). Six guards are posted there. On the north and on the south, there are four a day (*1 Chronicles* 26:17).
+The house of **YHWH** has gates, and men are needed to guard them. [[Meshelemyahu|MəshèlèmYāhū]] and his seven sons do this work. YathnīʾÉl is the fourth, in the exact middle of the list (*1 Chronicles* 26:2). The lot gives his father the east gate (*1 Chronicles* 26:14). Six guards are posted there. On the north and on the south, there are four a day (*1 Chronicles* 26:17).
 
 ## See also
 
-House: [[Meshelemyahu|Məshèlèmyāhū]], the father.
+House: [[Meshelemyahu|MəshèlèmYāhū]], the father.
 
-Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Brothers: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils
 ## Source
 
 3496 · יַתְנִיאֵל
+
+Nature : personne

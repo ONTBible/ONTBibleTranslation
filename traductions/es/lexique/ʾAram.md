@@ -18,7 +18,7 @@ Los arameos entran en los archivos a finales del segundo milenio antes de nuestr
 
 La Biblia los recuerda como parientes. ʾĂřām es un hijo de [[Shem-fils-de-Noaḥ|Shém]] (Génesis 10:22). Es en [[Paddan-ʾAram|Paddan-ʾĂřām]] donde toma mujer [[Yitsḥaq|Yitsḥāq]], y luego [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (Génesis 25:20 y 28:2).
 
-Y el hombre de [[Yisraʾel|Yisřāʾél]] que lleva al Templo sus primeros frutos debe decir: «*mi padre era* ==un arameo errante==» (Deuteronomio 26:5). La palabra hebrea *ʾovéd* significa también «que se pierde», «a punto de perecer», y los lectores dudan. El dueño de un campo recuerda ante **YHWH** que viene de gente sin campo.
+Y el hombre de [[Yisraʾel|YisřāʾÉl]] que lleva al Templo sus primeros frutos debe decir: «*mi padre era* ==un arameo errante==» (Deuteronomio 26:5). La palabra hebrea *ʾovéd* significa también «que se pierde», «a punto de perecer», y los lectores dudan. El dueño de un campo recuerda ante **YHWH** que viene de gente sin campo.
 
 ## La lengua que atraviesa los muros
 
@@ -46,7 +46,7 @@ Sus hijos: [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]], [[Mash]].
 
 Otras dos personas lo llevan.
 
-- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, hijo de Qəmūʾél]]
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, hijo de QəmūʾÉl]]
 - [[ʾAram-fils-de-Shomer|ʾĂřām, hijo de Shōméř]]
 
 ## Cómo lo sabemos
@@ -61,3 +61,5 @@ Otras dos personas lo llevan.
 
 758 · אֲרָם
 G4947 · Συρία
+
+Nature : personne · peuple

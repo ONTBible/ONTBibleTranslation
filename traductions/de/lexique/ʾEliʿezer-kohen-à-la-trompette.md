@@ -14,7 +14,7 @@
 
 ## Die letzte Trompete
 
-Die Lade von **ʾĔlohīm** verlässt das Haus von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], wo sie drei Monate geblieben ist. Einige **kohănīm** gehen voran und blasen die Trompete. Sie sind sieben, und ʾĔlīʿèzèř wird als letzter genannt, nach [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1. Chronik* 15:24). Mehr weiß man nicht von ihm. Seine Aufgabe ist es zu blasen, damit alle wissen, dass die Lade vorbeikommt.
+Die Lade von **ʾĔlohīm** verlässt das Haus von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], wo sie drei Monate geblieben ist. Einige **kohănīm** gehen voran und blasen die Trompete. Sie sind sieben, und ʾĔlīʿèzèř wird als letzter genannt, nach [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1. Chronik* 15:24). Mehr weiß man nicht von ihm. Seine Aufgabe ist es zu blasen, damit alle wissen, dass die Lade vorbeikommt.
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Zehn weitere Personen tragen ihn.
 — · אֱלִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 461 gehört ihnen allen.
+
+Nature : personne

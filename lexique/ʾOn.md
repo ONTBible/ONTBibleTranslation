@@ -29,3 +29,5 @@ Sa maison : [[Pelet-pere-de-ʾOn|Pèlèth]] son père.
 ## Source
 
 203 · אוֹן
+
+Nature : personne

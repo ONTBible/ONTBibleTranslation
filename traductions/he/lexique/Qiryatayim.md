@@ -45,3 +45,5 @@
 ## Source
 
 7156 · קִרְיָתַיִם
+
+Nature : lieu

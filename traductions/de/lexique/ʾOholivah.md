@@ -14,7 +14,7 @@
 
 ## Die Schwester, die alles gesehen hat
 
-In der Geschichte, die **YHWH** [[Yeḥezqeʾl|Yəḥèzqéʾl]] erzählt, ist ʾOhŏlīvāh die jüngere von zwei Schwestern. Die ältere, [[ʾOholah|ʾOhŏlāh]], steht für [[Shomron|Shoməřōn]]. Sie ist den Männern von [[ʾAssur|ʾAshshūř]] nachgelaufen, und sie haben sie getötet.
+In der Geschichte, die **YHWH** [[Yeḥezqeʾl|YəḥèzqÉʾl]] erzählt, ist ʾOhŏlīvāh die jüngere von zwei Schwestern. Die ältere, [[ʾOholah|ʾOhŏlāh]], steht für [[Shomron|Shoməřōn]]. Sie ist den Männern von [[ʾAssur|ʾAshshūř]] nachgelaufen, und sie haben sie getötet.
 
 ʾOhŏlīvāh hat alles gesehen. Sie treibt es schlimmer (*Ezechiel* 23:11).
 
@@ -36,3 +36,5 @@ Die Schwester: [[ʾOholah|ʾOhŏlāh]].
 ## Source
 
 172 · אׇהֳלִיבָה
+
+Nature : personne · lieu

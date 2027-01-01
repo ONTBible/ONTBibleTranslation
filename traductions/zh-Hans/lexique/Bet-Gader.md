@@ -28,3 +28,5 @@
 ## Source
 
 1013 · בֵּית גָּדֵר
+
+Nature : lieu

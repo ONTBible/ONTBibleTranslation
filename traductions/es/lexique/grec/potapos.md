@@ -10,7 +10,7 @@
 
 «¿De qué país vienes?» Eso preguntaba la forma antigua de esta palabra, *podapos*. Más tarde, (*potapos* / ποταπός) preguntó otra cosa: «¿de qué clase?». ==El origen se volvió cualidad.==
 
-La palabra suele venir con la sorpresa. El viento ha cesado, el mar se ha calmado, y los hombres dicen: «¿Potapos *es este, para que hasta los vientos y el mar le obedezcan?*» (*Mateo* 8:27). Un discípulo señala el Templo: «*Maestro, ¡mira* potapoi *piedras y* potapai *construcciones!*» (*Marcos* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]], saludada por [[Gavriʾel|Gavřīʾél]], se turba y se pregunta «potapos *podía ser aquel saludo*» (*Lucas* 1:29).
+La palabra suele venir con la sorpresa. El viento ha cesado, el mar se ha calmado, y los hombres dicen: «¿Potapos *es este, para que hasta los vientos y el mar le obedezcan?*» (*Mateo* 8:27). Un discípulo señala el Templo: «*Maestro, ¡mira* potapoi *piedras y* potapai *construcciones!*» (*Marcos* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]], saludada por [[Gavriʾel|GavřīʾÉl]], se turba y se pregunta «potapos *podía ser aquel saludo*» (*Lucas* 1:29).
 
 Una carta la usa para pedir una conducta: puesto que todo esto ha de deshacerse, «¡potapous *tienen que ser ustedes!*» (*2 Pedro* 3:11).
 

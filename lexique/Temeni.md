@@ -18,7 +18,7 @@ La famille de [[ʾAshḥur|ʾAshḥūř]] vit autour de [[Teqoaʿ|Təqōaʿ]], a
 
 Ses parents : [[ʾAshḥur|ʾAshḥūř]] son père et [[Naʿarah|Naʿăřāh]] sa mère.
 
-Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] et [[Qots|Qōts]].
+Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]] ; peut-être aussi [[Qots|Qōts]].
 
 ## D'où nous le savons
 
@@ -29,3 +29,5 @@ Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 8488 · תֵּימְנִי
+
+Nature : personne

@@ -50,3 +50,5 @@
 ## Source
 
 1650 · גְּשׁוּר
+
+Nature : peuple · lieu

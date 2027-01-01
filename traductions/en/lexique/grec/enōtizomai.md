@@ -8,7 +8,7 @@
 
 To give ear: English has almost the same image. In (*enōtizomai* / ἐνωτίζομαι) there is *en*, “in”, and *ous*, “the ear”. It is to let something into your ear.
 
-[[Kefaʾ|Kéfāʾ]] stands up and speaks to the crowd in [[Yerushalayim|Yəřūshālayim]]: “*let this be known to you, and* enōtisasthe *my words*” (*Acts of the Apostles* 2:14). A **nāvīʾ** had begun in the same way: *Joel* 1:2 says in Hebrew “listen” and then “give ear”. The Septuagint, the Greek translation of the Hebrew Bible, puts this verb there. A few sentences later, [[Kefaʾ|Kéfāʾ]] in fact quotes [[Yoʾel|Yōʾél]].
+[[Kefaʾ|Kéfāʾ]] stands up and speaks to the crowd in [[Yerushalayim|Yəřūshālayim]]: “*let this be known to you, and* enōtisasthe *my words*” (*Acts of the Apostles* 2:14). A **nāvīʾ** had begun in the same way: *Joel* 1:2 says in Hebrew “listen” and then “give ear”. The Septuagint, the Greek translation of the Hebrew Bible, puts this verb there. A few sentences later, [[Kefaʾ|Kéfāʾ]] in fact quotes [[Yoʾel|YōʾÉl]].
 
 ## How we know this
 

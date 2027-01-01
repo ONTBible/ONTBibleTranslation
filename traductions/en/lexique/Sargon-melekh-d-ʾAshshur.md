@@ -15,7 +15,7 @@
 
 He reigns over [[ʾAssur|ʾAshshūř]], the empire of the north. The book of *Isaiah* names him only once, to give a date: “*the year when the tařtān came to [[ʾAshdod|ʾAshdōd]], when Sařgōn, **mèlèkh** of [[ʾAssur|ʾAshshūř]], sent him*” (*Isaiah* 20:1). The *tařtān* is the commander of his army. [[ʾAshdod|ʾAshdōd]], a city by the sea, is attacked and taken.
 
-It is then that [[Yeshaʿyahu|Yəshaʿyāhū]] walks naked and barefoot, for three years. In this way he shows how other peoples will be led away in their turn (*Isaiah* 20:2-4).
+It is then that [[Yeshaʿyahu|YəshaʿYāhū]] walks naked and barefoot, for three years. In this way he shows how other peoples will be led away in their turn (*Isaiah* 20:2-4).
 
 ## What his own texts say
 
@@ -33,3 +33,5 @@ The book of *Kings* also tells of the end of [[Shomron|Shoməřōn]], but it say
 ## Source
 
 5623 · סַרְגוֹן
+
+Nature : personne

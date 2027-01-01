@@ -17,7 +17,7 @@
 
 士兵分了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的衣服，“*用* klēros（克莱¯喽斯）*来定*”（*马太福音* 27:35）。*约翰福音* 19:24 从中读出了一篇诗篇，希伯来文在那里是 *gōřāl*（*诗篇* 22:19）。
 
-后来，十二个人里要有人补上 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°）的位置。“klēros（克莱¯喽斯）*落在* [[Mattityah-choisi-par-le-sort|Mattithyāh]]（玛特提思雅¯°）*身上*”（*使徒行传* 1:26）。就在前面不远，[[Kefaʾ|Kéfāʾ]]（凯法¯′）说 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°）得过“*这项服事的* klēros（克莱¯喽斯）”（*使徒行传* 1:17）：那里说的已经是“份”了。
+后来，十二个人里要有人补上 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°）的位置。“klēros（克莱¯喽斯）*落在* [[Mattityah-choisi-par-le-sort|MattithYāh]]（玛特提思雅¯°）*身上*”（*使徒行传* 1:26）。就在前面不远，[[Kefaʾ|Kéfāʾ]]（凯法¯′）说 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°）得过“*这项服事的* klēros（克莱¯喽斯）”（*使徒行传* 1:17）：那里说的已经是“份”了。
 
 ### 两个希伯来词
 

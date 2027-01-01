@@ -71,3 +71,5 @@ G2455 · Ἰούδας
 G2280 · Θαδδαῖος
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

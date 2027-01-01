@@ -21,7 +21,7 @@ Yəřoḥām（耶啰海¯姆）有六个儿子写了名字，从 [[Shamsheray|S
 
 ## 另见
 
-儿女：[[Shamsheray|Shamshəřay]]（沙姆舍喇伊）、[[Sheḥaryah|Shəḥařyāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（亚˘撒勒雅¯°）、[[Yaʿareshyah|Yaʿăřèshyāh]]（雅亚˘咧什雅¯°）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（埃利伊雅¯°）和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）。
+儿女：[[Shamsheray|Shamshəřay]]（沙姆舍喇伊）、[[Sheḥaryah|ShəḥařYāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（亚˘撒勒雅¯°）、[[Yaʿareshyah|YaʿăřèshYāh]]（雅亚˘咧什雅¯°）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（埃利伊雅¯°）和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）。
 
 ## 同名的人
 
@@ -30,9 +30,9 @@ Yəřoḥām（耶啰海¯姆）有六个儿子写了名字，从 [[Shamsheray|S
 - [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），PəlalYāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），YivnəYāh（易弗讷雅¯°）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Yəřoḥām（耶啰海¯姆）有六个儿子写了名字，从 [[Shamsheray|S
 — · יְרֹחָם
 
 叫这个名字的不止一个人；编号 3395 是他们共用的。
+
+Nature : personne

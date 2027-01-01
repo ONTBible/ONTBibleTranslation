@@ -14,7 +14,7 @@ Schafe oder Ziegen, eine gehütete Herde ist ein (*poimnion* / ποίμνιον)
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen spricht zu den Ältesten von [[Efesos]], von denen er Abschied nimmt. Er warnt sie: Reißende Wölfe werden kommen, „*die den* poimnion *nicht verschonen*“ (*Apostelgeschichte* 20:29).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben dreizehn von fünfundzwanzig verglichenen Stellen (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον) wieder, die Herde, und elf (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), das Kleinvieh. Schon [[Yeshaʿyahu|Yəshaʿyāhū]] sagte von **YHWH**: „*Wie ein* **řoʿèh** *wird er seinen* ʿédèř *weiden*“ (*Jesaja* 40:11).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben dreizehn von fünfundzwanzig verglichenen Stellen (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον) wieder, die Herde, und elf (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), das Kleinvieh. Schon [[Yeshaʿyahu|YəshaʿYāhū]] sagte von **YHWH**: „*Wie ein* **řoʿèh** *wird er seinen* ʿédèř *weiden*“ (*Jesaja* 40:11).
 
 ## Woher wir das wissen
 

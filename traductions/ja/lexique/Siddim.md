@@ -40,3 +40,5 @@
 ## Source
 
 7708 · שִׂדִּים
+
+Nature : lieu

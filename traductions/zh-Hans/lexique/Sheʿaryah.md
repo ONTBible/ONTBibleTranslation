@@ -1,4 +1,4 @@
-# Shəʿařyāh（舍亚尔雅¯°）
+# ShəʿařYāh（舍亚尔雅¯°）
 
 ## 读音
 
@@ -12,17 +12,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəʿařyāh* / שְׁעַרְיָה）（舍亚尔雅¯°）。名字的结尾是 *Yāh*，**YHWH** 的一个简短形式。开头是什么意思，不能确定。
+（*ShəʿařYāh* / שְׁעַרְיָה）（舍亚尔雅¯°）。名字的结尾是 *Yāh*，**YHWH** 的一个简短形式。开头是什么意思，不能确定。
 
 ## 六兄弟中的第四个
 
-Shəʿařyāh（舍亚尔雅¯°）是 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的儿子，在 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代里。他排在 [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（易什玛¯蔼′勒）后面（*历代志上* 8:38）。这份名单在下一章又抄了一遍，他的名字写法一样（*历代志上* 9:44）。这一家别的名字，两次抄写有了出入；六兄弟的名字却一个也没有变。
+ShəʿařYāh（舍亚尔雅¯°）是 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的儿子，在 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代里。他排在 [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（易什玛¯蔼′勒）后面（*历代志上* 8:38）。这份名单在下一章又抄了一遍，他的名字写法一样（*历代志上* 9:44）。这一家别的名字，两次抄写有了出入；六兄弟的名字却一个也没有变。
 
 ## 另见
 
 家人：父亲 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）。
 
-兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
+兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@ Shəʿařyāh（舍亚尔雅¯°）是 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的
 ## Source
 
 8187 · שְׁעַרְיָה
+
+Nature : personne

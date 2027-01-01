@@ -1,4 +1,4 @@
-# Zattūʾ, leader of the people under Nəḥèmyāh
+# Zattūʾ, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · זַתּוּא
 
 Several people bear this name; the number 2240 belongs to all of them.
+
+Nature : personne

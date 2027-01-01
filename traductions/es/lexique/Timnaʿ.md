@@ -15,7 +15,7 @@
 
 Timnāʿ vive en el país de [[Seʿir|Séʿīř]], allí donde [[ʿEsaw|ʿÉsāw]] vino a instalarse. El hijo mayor de [[ʿEsaw|ʿÉsāw]], [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], la toma por concubina: una mujer de rango inferior en la casa.
 
-Ella le da un hijo, [[ʿAmaleq|ʿĂmāléq]] (*Génesis* 36:12). La lista se detiene expresamente para decirlo, cuando no habla de la madre de los otros hijos. Un pueblo llevará el nombre de ese niño, y ese pueblo hará la guerra a [[Yisraʾel|Yisřāʾél]] desde la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 17:8).
+Ella le da un hijo, [[ʿAmaleq|ʿĂmāléq]] (*Génesis* 36:12). La lista se detiene expresamente para decirlo, cuando no habla de la madre de los otros hijos. Un pueblo llevará el nombre de ese niño, y ese pueblo hará la guerra a [[Yisraʾel|YisřāʾÉl]] desde la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 17:8).
 
 ## La hermana de Lōtān
 
@@ -47,3 +47,5 @@ Su hijo: [[ʿAmaleq|ʿĂmāléq]].
 ## Source
 
 8555 · תִּמְנָע
+
+Nature : personne

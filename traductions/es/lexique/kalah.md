@@ -16,7 +16,7 @@ El versículo siguiente retoma el verbo para **ʾĔlohīm**: él **kālāh** su 
 
 ## La misma palabra en la tienda del desierto
 
-Mucho tiempo después, otra obra llega a su término: la tienda que los hijos de [[Yisraʾel|Yisřāʾél]] construyeron en el desierto. Pon las dos frases una debajo de la otra.
+Mucho tiempo después, otra obra llega a su término: la tienda que los hijos de [[Yisraʾel|YisřāʾÉl]] construyeron en el desierto. Pon las dos frases una debajo de la otra.
 
 - Génesis 2:2 — *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, «*y* **ʾĔlohīm** **kālāh** *… su obra*».
 - Éxodo 40:33 — *wa-yəkhal [[Mosheh|Moshèh]] ʾèth ha-məlāʾkhāh*, «*y* [[Mosheh|Moshèh]] **kālāh** *la obra*».
@@ -29,7 +29,7 @@ Un poco antes, [[Mosheh|Moshèh]] miró toda la obra, «*y ahí estaba*», y ben
 
 Hasta aquí, todo es luminoso. Pero dale la vuelta a la palabra, y está en el desierto, con una madre y su hijo: «*el agua del odre fue* **kālāh**» (Génesis 21:15). Se les acabó el agua. [[Hagar|Hāgāř]] pone al pequeño bajo un arbusto.
 
-El mismo verbo en casa de una viuda hambrienta, en tiempos de [[ʾEliyyahu|ʾÉliyyāhū]]: la tinaja de harina «*no será* **kālāh**» (1 Reyes 17:14). Y otra vez el mismo verbo cuando **YHWH**, encolerizado, dice de su pueblo: los voy a **kālāh** (Éxodo 32:10). Ahí hay que entender «acabar con ellos».
+El mismo verbo en casa de una viuda hambrienta, en tiempos de [[ʾEliyyahu|ʾÉliYYāhū]]: la tinaja de harina «*no será* **kālāh**» (1 Reyes 17:14). Y otra vez el mismo verbo cuando **YHWH**, encolerizado, dice de su pueblo: los voy a **kālāh** (Éxodo 32:10). Ahí hay que entender «acabar con ellos».
 
 ## Acabar, casi
 
@@ -41,7 +41,7 @@ Y *acabado*, dicho de un hombre, es alguien que ya no puede más. El séptimo d�
 
 ## El nombre, y una palabra vecina
 
-Existe también un nombre, *kālāh*, escrito de la misma manera. Dice el término alcanzado, y casi siempre una destrucción completa. [[Yirmeyahu|Yiřməyāhū]] lo niega para su pueblo: **YHWH** hará *kālāh* de todos los **gōyim**, «*pero de ti, no haré* kālāh» (Jeremías 30:11).
+Existe también un nombre, *kālāh*, escrito de la misma manera. Dice el término alcanzado, y casi siempre una destrucción completa. [[Yirmeyahu|YiřməYāhū]] lo niega para su pueblo: **YHWH** hará *kālāh* de todos los **gōyim**, «*pero de ti, no haré* kālāh» (Jeremías 30:11).
 
 Una palabra de la misma familia, *killāyōn*, dice el desgaste y la ruina: los ojos que se apagan de tanto esperar (Deuteronomio 28:65), el fin decidido (Isaías 10:22).
 

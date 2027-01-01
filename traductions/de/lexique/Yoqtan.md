@@ -31,7 +31,7 @@ Viel später haben die arabischen Gelehrten in Yoqtān ihren eigenen Qaḥtān e
 
 Das Haus: [[ʿÉvèř]], der Vater, [[Pèlèg]], der Bruder.
 
-Die Söhne: [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yèřaḥ]], [[Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlāh]], [[ʿŌvāl]], [[ʾĂvīmāʾél]], [[Shevaʾ|Shəvāʾ]], [[ʾŌfīř]], [[Ḥăwīlāh]], [[Yōvāv]].
+Die Söhne: [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yèřaḥ]], [[Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlāh]], [[ʿŌvāl]], [[ʾĂvīmāʾÉl]], [[Shevaʾ|Shəvāʾ]], [[ʾŌfīř]], [[Ḥăwīlāh]], [[Yōvāv]].
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Die Söhne: [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāw
 ## Source
 
 3355 · יָקְטָן
+
+Nature : personne

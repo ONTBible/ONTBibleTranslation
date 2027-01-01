@@ -13,7 +13,7 @@
 
 ## As far as the corner
 
-Binnūy repairs a second section of the wall. He starts from the house of [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] and goes as far as the corner, where the wall turns (*Nehemiah* 3:24).
+Binnūy repairs a second section of the wall. He starts from the house of [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]] and goes as far as the corner, where the wall turns (*Nehemiah* 3:24).
 
 A second section supposes a first, but the list gives none under this name. It mentions only [[Bawway]], who is also a son of [[Ḥenadad-pere-de-Bawway|Ḥénādād]] (*Nehemiah* 3:18). The two names may refer to one man. Later, a Binnūy “*of the sons of [[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]*” signs among the [[Lewi|Ləwiyyim]] (*Nehemiah* 10:10 (10:9)). It is very probably he.
 
@@ -27,7 +27,7 @@ Three other people bear it.
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy of the family of Paḥath Mōʾāv]]
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy of the second family of Bānī]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, father of Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, father of NōʿadYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · בִּנּוּי
 
 Several people bear this name; the number 1131 belongs to all of them.
+
+Nature : personne

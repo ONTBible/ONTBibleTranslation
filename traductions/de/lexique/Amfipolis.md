@@ -35,3 +35,5 @@ Die Stadt davor: [[Filippoi]]. Die Städte danach: [[Apollonia]] und [[Thessalon
 ## Source
 
 G295 · Ἀμφίπολις
+
+Nature : lieu

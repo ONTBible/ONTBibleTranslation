@@ -19,7 +19,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]] sale de la cárcel, explica los sueños de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]], y recibe el cargo de todo el país. [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] le da un nombre egipcio y una **ʾishshāh**: [[ʾAsenat|ʾĀsənath]], hija de [[Poti-Feraʿ|Pōtī-Fèřaʿ]], **kohén** de ʾŌn (*Génesis* 41:45).
 
-Así, un pastor hebreo, vendido por sus hermanos, entra en una de las grandes familias del país. ==Dos tribus de [[Yisraʾel|Yisřāʾél]] descienden de esta hija de ʾŌn==: [[Menashsheh-fils-de-Yosef|Mənashshèh]] y [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] (*Génesis* 46:20).
+Así, un pastor hebreo, vendido por sus hermanos, entra en una de las grandes familias del país. ==Dos tribus de [[Yisraʾel|YisřāʾÉl]] descienden de esta hija de ʾŌn==: [[Menashsheh-fils-de-Yosef|Mənashshèh]] y [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] (*Génesis* 46:20).
 
 ## Ver también
 
@@ -34,3 +34,5 @@ Los que vienen de allí: [[ʾAsenat|ʾĀsənath]] y [[Poti-Feraʿ|Pōtī-Fèřa�
 ## Source
 
 204 · אוֹן
+
+Nature : lieu

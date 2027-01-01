@@ -1,4 +1,4 @@
-# ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人
+# ʾĂmařYāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人
 
 ## 発音
 
@@ -10,22 +10,22 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味で、動詞*ʾāmař*（アーマㇽ）、言う、から来ています。Yāhは**YHWH**の短い形です。
+(*ʾĂmařYāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味で、動詞*ʾāmař*（アーマㇽ）、言う、から来ています。Yāhは**YHWH**の短い形です。
 
 ## Bānī（バーニー）の終わりから二番目
 
-[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の長い列は、三つの名で終わります。[[Shallum-de-la-seconde-famille-de-Bani|Shallūm]]（シャッル゚ーㇺ）、ʾĂmařyāh（ア˘マㇽヤー）、[[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]（ヨーセーㇷ）です（*エズラ記* 10:42）。ʾĂmařyāh（ア˘マㇽヤー）は二十六番目です。何人もの**kohănīm**（コハ˘ニーㇺ）がこの名を持ち、**nāvīʾ**（ナーヴィーʾ）の[[Tsefanyah|Tsəfanyāh]]（ツェ˘ファンヤー）の先祖の一人もこの名でした（*ゼファニヤ書* 1:1）。彼のほうは、一般の民の一人です。知られているのは、彼の家族と、よその国の女性と結婚したことだけです。
+[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の長い列は、三つの名で終わります。[[Shallum-de-la-seconde-famille-de-Bani|Shallūm]]（シャッル゚ーㇺ）、ʾĂmařYāh（ア˘マㇽヤー）、[[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]（ヨーセーㇷ）です（*エズラ記* 10:42）。ʾĂmařYāh（ア˘マㇽヤー）は二十六番目です。何人もの**kohănīm**（コハ˘ニーㇺ）がこの名を持ち、**nāvīʾ**（ナーヴィーʾ）の[[Tsefanyah|TsəfanYāh]]（ツェ˘ファンヤー）の先祖の一人もこの名でした（*ゼファニヤ書* 1:1）。彼のほうは、一般の民の一人です。知られているのは、彼の家族と、よその国の女性と結婚したことだけです。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh（ア˘マㇽヤー）、ShəfatYāh（シェ˘ファㇳヤー）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（ア˘マㇽヤー）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（ア˘マㇽヤー）、ḤizqiYYāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 — · אֲמַרְיָה
 
 この名を持つ人は何人もいます。568番は、その全員に共通の番号です。
+
+Nature : personne

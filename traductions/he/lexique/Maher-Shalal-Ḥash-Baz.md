@@ -27,3 +27,5 @@
 ## Source
 
 4122 · מַהֵר שָׁלָל חָשׁ בַּז
+
+Nature : personne

@@ -49,4 +49,4 @@
 
 410 + 5945 b · אֵל עֶלְיוֹן
 
-Nature : mot
+Nature : nom divin

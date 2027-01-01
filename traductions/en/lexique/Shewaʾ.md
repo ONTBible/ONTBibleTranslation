@@ -36,3 +36,5 @@ The text calls him the “father” of [[Makhbenah|Makhbénāh]] and of [[Givʿa
 ## Source
 
 7724 · שְׁוָא
+
+Nature : personne

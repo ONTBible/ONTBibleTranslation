@@ -17,7 +17,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] und [[Yehonatan|Yəhōnāthān]] sind tot. Es bleibt ein Enkel, [[Mefivoshet|Məfīvoshèth]], an beiden Füßen gelähmt. Wenn ein König den Thron besteigt, muss die Familie des früheren Königs alles fürchten. Er lebt also weit weg, in Lō Dəvāř, im Haus von [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]].
 
-[[Dawid|Dāwid]] fragt, ob aus diesem Haus noch jemand übrig ist. [[Tsivaʾ|Tsīvāʾ]] antwortet: „*Siehe, er ist im Haus von [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], dem Sohn von [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], in Lō Dəvāř*“ (*2. Samuel* 9:4). [[Dawid|Dāwid]] lässt ihn holen. ==Von dem Ort, der „nichts“ heißt, kommt er an den Tisch des Königs.==
+[[Dawid|Dāwid]] fragt, ob aus diesem Haus noch jemand übrig ist. [[Tsivaʾ|Tsīvāʾ]] antwortet: „*Siehe, er ist im Haus von [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], dem Sohn von [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], in Lō Dəvāř*“ (*2. Samuel* 9:4). [[Dawid|Dāwid]] lässt ihn holen. ==Von dem Ort, der „nichts“ heißt, kommt er an den Tisch des Königs.==
 
 ## Derselbe Mann öffnet seine Tür
 
@@ -39,3 +39,5 @@ Jahre später ist es [[Dawid|Dāwid]], der flieht. In [[Maḥanayim|Maḥănayim
 ## Source
 
 3810 · לֹא דְבָר
+
+Nature : lieu

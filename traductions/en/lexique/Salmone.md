@@ -33,3 +33,5 @@ The island: [[Krete|Krētē]]. The stop before: [[Knidos]]. The next stop: [[Kal
 ## Source
 
 G4534 · Σαλμώνη
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Ḥăshavyāh, jefe en Qəʿīlāh
+# ḤăshavYāh, jefe en Qəʿīlāh
 
 ## Pronunciación
 
@@ -11,22 +11,22 @@
 
 ## El **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta», como se tiene en cuenta a alguien. Yāh es una forma corta de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta», como se tiene en cuenta a alguien. Yāh es una forma corta de **YHWH**.
 
 ## En nombre de su distrito
 
-Ḥăshavyāh es el **sař**, el jefe, de la mitad del distrito de [[Qeʿilah|Qəʿīlāh]]. Repara la muralla «*por su distrito*» (*Nehemías* 3:17). [[Qeʿilah|Qəʿīlāh]] no está muy cerca: es una ciudad de las tierras bajas de [[Yehudah|Yəhūdāh]]. Siglos antes, [[Dawid|Dāwid]] la había librado de unos saqueadores que robaban el grano en las eras (*1 Samuel* 23:1-5). La otra mitad del distrito tiene también a su jefe en la obra, [[Bawway]]. Trabaja justo después.
+ḤăshavYāh es el **sař**, el jefe, de la mitad del distrito de [[Qeʿilah|Qəʿīlāh]]. Repara la muralla «*por su distrito*» (*Nehemías* 3:17). [[Qeʿilah|Qəʿīlāh]] no está muy cerca: es una ciudad de las tierras bajas de [[Yehudah|Yəhūdāh]]. Siglos antes, [[Dawid|Dāwid]] la había librado de unos saqueadores que robaban el grano en las eras (*1 Samuel* 23:1-5). La otra mitad del distrito tiene también a su jefe en la obra, [[Bawway]]. Trabaja justo después.
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la familia de Ḥilqiyyāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, hijo de ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, hijo de Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, hijo de Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, hijo de Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, venido de Kāsifyāʾ]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh de la familia de ḤilqiYYāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, hijo de ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, hijo de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, hijo de MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, hijo de QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, venido de Kāsifyāʾ]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras seis personas lo llevan.
 — · חֲשַׁבְיָה
 
 Varias personas llevan este nombre; el número 2811 es el de todas ellas.
+
+Nature : personne

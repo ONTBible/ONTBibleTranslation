@@ -19,9 +19,9 @@ Hāřūm n'est cité que pour dire qui est un autre : « [[ʾAḥarḥel|ʾĂ�
 
 ## Voir aussi
 
-Sa maison : [[Qots|Qōts]] son père.
+Son père, peut-être : [[Qots|Qōts]].
 
-Ses frères : [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] et [[Yaʿbets|Yaʿbéts]].
+Ses frères, peut-être : [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] et [[Yaʿbets|Yaʿbéts]].
 
 Son fils : [[ʾAḥarḥel|ʾĂḥařḥél]].
 
@@ -34,3 +34,5 @@ Son fils : [[ʾAḥarḥel|ʾĂḥařḥél]].
 ## Source
 
 2037 · הָרוּם
+
+Nature : personne

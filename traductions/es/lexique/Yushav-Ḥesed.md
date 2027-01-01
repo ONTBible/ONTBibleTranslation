@@ -23,7 +23,7 @@ Casi todos los nombres de la lista caben en una palabra. Este es una pequeña fr
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
 
-Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥanan
 ## Source
 
 3142 · יוּשַׁב חֶסֶד
+
+Nature : personne

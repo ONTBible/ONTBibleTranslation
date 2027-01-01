@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, sent by Yəhōshāfāt
+# ʿĂsāhʾÉl, sent by Yəhōshāfāt
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is the name of God in the singular.
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is the name of God in the singular.
 
 ## The fourth from Léwī
 
-With the officials of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], nine men of [[Lewi|Léwī]] set out. ʿĂsāhʾél is the fourth (*2 Chronicles* 17:8). Usually, these men sing, keep the gates or help at the sanctuary of [[Yerushalayim|Yəřūshālayim]]. This time, they take to the road and teach the people where they live. A better-known ʿĂsāhʾél, a nephew of [[Dawid|Dāwid]], ran as fast as a gazelle (*2 Samuel* 2:18). The two have only the name in common.
+With the officials of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], nine men of [[Lewi|Léwī]] set out. ʿĂsāhʾÉl is the fourth (*2 Chronicles* 17:8). Usually, these men sing, keep the gates or help at the sanctuary of [[Yerushalayim|Yəřūshālayim]]. This time, they take to the road and teach the people where they live. A better-known ʿĂsāhʾÉl, a nephew of [[Dawid|Dāwid]], ran as fast as a gazelle (*2 Samuel* 2:18). The two have only the name in common.
 
 ## The same name
 
 Three other people bear it.
 
-- [[ʿAsahʾel|ʿĂsāhʾél, son of Tsəřūyāh]]
-- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél, father of Yōnāthān]]
-- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél, overseer under Ḥizqiyyāhū]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, son of Tsəřūyāh]]
+- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl, father of Yōnāthān]]
+- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · עֲשָׂהאֵל
 
 Several people bear this name; the number 6214 belongs to all of them.
+
+Nature : personne

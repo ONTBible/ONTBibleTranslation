@@ -1,4 +1,4 @@
-# Yizziyyāh
+# YizziYYāh
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Yizziyyāh* / יִזִּיָּה) bedeutet „möge **YHWH** besprengen“: möge er das Wasser in Tropfen werfen, so wie man mit der Hand sprengt.
+(*YizziYYāh* / יִזִּיָּה) bedeutet „möge **YHWH** besprengen“: möge er das Wasser in Tropfen werfen, so wie man mit der Hand sprengt.
 
 ## Der Einzige mit diesem Namen
 
-Yizziyyāh gehört zur Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], einer der Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind. Er hat eine Frau aus einem anderen Volk geheiratet. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], ein **kohén**, der ebenfalls aus [[Bavel|Bāvèl]] gekommen ist, lässt alle Männer in dieser Lage suchen. Die Untersuchung dauert drei Monate (*Esra* 10:16-17). Danach gibt das Buch die Namen an, Familie für Familie. Yizziyyāh ist der zweite der sieben Männer von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] (*Esra* 10:25). Sein Name steht sonst nirgends in der Bibel.
+YizziYYāh gehört zur Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], einer der Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind. Er hat eine Frau aus einem anderen Volk geheiratet. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], ein **kohén**, der ebenfalls aus [[Bavel|Bāvèl]] gekommen ist, lässt alle Männer in dieser Lage suchen. Die Untersuchung dauert drei Monate (*Esra* 10:16-17). Danach gibt das Buch die Namen an, Familie für Familie. YizziYYāh ist der zweite der sieben Männer von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] (*Esra* 10:25). Sein Name steht sonst nirgends in der Bibel.
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Yizziyyāh gehört zur Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-
 ## Source
 
 3150 · יִזִּיָּה
+
+Nature : personne

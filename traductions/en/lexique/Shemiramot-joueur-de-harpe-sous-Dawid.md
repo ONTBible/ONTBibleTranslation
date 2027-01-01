@@ -21,7 +21,7 @@ Shəmīřāmōth is one of the [[Lewi|Ləwiyyim]] whom [[Dawid|Dāwid]] has chos
 
 ## He stays
 
-After the celebration, not all the musicians are kept. Shəmīřāmōth is. From then on he plays in front of the tent of the ark, in the team of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5). In all three lists, he is followed by the same man, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
+After the celebration, not all the musicians are kept. Shəmīřāmōth is. From then on he plays in front of the tent of the ark, in the team of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5). In all three lists, he is followed by the same man, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl]].
 
 More than a century later, [[Shemiramot-Lewi-envoye-par-Yehoshafat|another Léwī]] of the same name travels through the towns of [[Yehudah|Yəhūdāh]] to teach the people (*2 Chronicles* 17:8).
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · שְׁמִירָמוֹת
 
 Several people bear this name; the number 8070 belongs to all of them.
+
+Nature : personne

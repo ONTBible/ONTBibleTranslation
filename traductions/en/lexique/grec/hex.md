@@ -18,7 +18,7 @@ The man is repeating a commandment: “*Six days you will serve*” (*Exodus* 20
 
 In [[Qanah-de-Galil|Qānāh]], there are “hex *stone jars*” for the purification of the [[Ioudaioi|Yəhūdīm]], each holding two or three measures (*John* 2:6). In *Revelation*, the four living beings each have “hex *wings*” (*Revelation* 4:8). Six brothers go with [[Kefaʾ|Kéfāʾ]] to the house of a man of the **gōyim** (*Acts of the Apostles* 11:12).
 
-Two books give the same length to the time without rain in the days of [[ʾEliyyahu|ʾÉliyyāhū]]: “*three years and* hex *months*” (*Luke* 4:25; *James* 5:17).
+Two books give the same length to the time without rain in the days of [[ʾEliyyahu|ʾÉliYYāhū]]: “*three years and* hex *months*” (*Luke* 4:25; *James* 5:17).
 
 ### An exact date
 

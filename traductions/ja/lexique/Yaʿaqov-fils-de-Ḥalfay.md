@@ -36,7 +36,7 @@
 
 家：父[[Ḥalfay]]（ʿハㇽ゚ファィ）。母かもしれない[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]（ミㇽヤーㇺ）。
 
-兄弟かもしれない人：[[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]]（ヨーセー゠）と[[Mattityahu|Mattithyāhū]]（マッティㇲ゚ヤーフー）。
+兄弟かもしれない人：[[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]]（ヨーセー゠）と[[Mattityahu|MattithYāhū]]（マッティㇲ゚ヤーフー）。
 
 ## 同じ名の人
 
@@ -59,3 +59,5 @@
 G2385 · Ἰάκωβος
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

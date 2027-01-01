@@ -33,3 +33,5 @@
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

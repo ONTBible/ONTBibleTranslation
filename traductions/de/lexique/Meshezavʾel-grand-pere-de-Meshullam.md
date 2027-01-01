@@ -1,4 +1,4 @@
-# Məshézavʾél, Großvater von Məshullām
+# MəshézavʾÉl, Großvater von Məshullām
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) bedeutet „**ʾÉl** befreit“. **ʾÉl** bedeutet Gott. Der erste Teil des Namens kommt von einem Verb aus dem Aramäischen, der Sprache, die in [[Bavel|Bāvèl]] gesprochen wurde.
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) bedeutet „**ʾÉl** befreit“. **ʾÉl** bedeutet Gott. Der erste Teil des Namens kommt von einem Verb aus dem Aramäischen, der Sprache, die in [[Bavel|Bāvèl]] gesprochen wurde.
 
 ## Drei Generationen in einer Zeile
 
-Das Buch stellt einen Mann, der die Mauer ausbessert, so vor: „[[Meshullam-fils-de-Berekhyah|Məshullām]]*, Sohn von [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], Sohn von Məshézavʾél*“ (*Nehemia* 3:4). Məshézavʾél kommt nur hier vor. Er hat vielleicht in [[Bavel|Bāvèl]] gelebt, wie sein Name vermuten lässt, aber der Text sagt es nicht. Ein [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] unterschreibt später die Verpflichtung des Volkes, der Tōřāh zu folgen (*Nehemia* 10:22 (10:21)).
+Das Buch stellt einen Mann, der die Mauer ausbessert, so vor: „[[Meshullam-fils-de-Berekhyah|Məshullām]]*, Sohn von [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], Sohn von MəshézavʾÉl*“ (*Nehemia* 3:4). MəshézavʾÉl kommt nur hier vor. Er hat vielleicht in [[Bavel|Bāvèl]] gelebt, wie sein Name vermuten lässt, aber der Text sagt es nicht. Ein [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] unterschreibt später die Verpflichtung des Volkes, der Tōřāh zu folgen (*Nehemia* 10:22 (10:21)).
 
 ## Siehe auch
 
-Der Sohn: [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]].
+Der Sohn: [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, Vater von Pəthaḥyāh]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, Vater von PəthaḥYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · מְשֵׁיזַבְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4898 gehört ihnen allen.
+
+Nature : personne

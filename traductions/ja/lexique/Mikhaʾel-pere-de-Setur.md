@@ -1,4 +1,4 @@
-# Mīkhāʾél（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父
+# MīkhāʾÉl（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父
 
 ## 発音
 
@@ -9,7 +9,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mīkhāʾél* / מִיכָאֵל)（ミーッハーエーㇽ゚）。この名は「**ʾÉl**（エーㇽ゚）のような者は誰か」という問いです。もちろん、誰もいません。
+(*MīkhāʾÉl* / מִיכָאֵל)（ミーッハーエーㇽ゚）。この名は「**ʾÉl**（エーㇽ゚）のような者は誰か」という問いです。もちろん、誰もいません。
 
 ## この名を持つ最初の人
 
@@ -25,16 +25,16 @@
 
 ほかに10人がこの名を持っています。
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Baʿăséyāh（バʿア˘セーヤー）の息子]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
-- [[Mikhaʾel|Mīkhāʾél（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）の父]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、BaʿăséYāh（バʿア˘セーヤー）の息子]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
+- [[Mikhaʾel|MīkhāʾÉl（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）の父]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@
 — · מִיכָאֵל
 
 この名を持つ人は何人もいます。4317番は、その全員に共通の番号です。
+
+Nature : personne

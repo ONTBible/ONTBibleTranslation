@@ -11,7 +11,7 @@
 
 马拉的车：（*harma* / ἅρμα）（哈洱玛），多半是战车，也可以是赛车和赶路的车。
 
-我们遇见它，是在路上：[[Le-ministre-venu-de-Kush|从 Kūsh（库¯什）来的大臣]]从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）回去，“*坐在他的* harmatos *上，读着* **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）”（*使徒行传* 8:28）。**Řūaḥ**（噜¯娅合）叫 [[Filippos-un-des-Sept|Filippos]]（菲利普波斯）去赶上那辆车。他上了车；再往前走，车在有水的地方停了下来。
+我们遇见它，是在路上：[[Le-ministre-venu-de-Kush|从 Kūsh（库¯什）来的大臣]]从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）回去，“*坐在他的* harmatos *上，读着* **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）”（*使徒行传* 8:28）。**Řūaḥ**（噜¯娅合）叫 [[Filippos-un-des-Sept|Filippos]]（菲利普波斯）去赶上那辆车。他上了车；再往前走，车在有水的地方停了下来。
 
 另一种车是去打仗的，而且只听见声音：蝗虫的翅膀响起来，“*像许多马拉的* harmatōn *奔上战场的声音*”（*启示录* 9:9）。
 

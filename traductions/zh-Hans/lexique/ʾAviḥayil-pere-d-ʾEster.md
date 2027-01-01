@@ -29,7 +29,7 @@
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil（阿˘维¯海易勒），ʾĂvīshūř（阿˘维¯舒¯尔）的妻子]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil（阿˘维¯海易勒），ʾĔlīʾāv（艾˘利¯阿¯弗）的女儿]]
 - [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil（阿˘维¯海易勒），Ḥūřī（户¯哩¯）的儿子]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（阿˘维¯海易勒），Tsūřīʾél（楚¯哩¯埃勒）的父亲]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（阿˘维¯海易勒），TsūřīʾÉl（楚¯哩¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · אֲבִיחַיִל
 
 叫这个名字的不止一个人；编号 32 是他们共用的。
+
+Nature : personne

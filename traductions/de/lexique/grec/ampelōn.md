@@ -18,7 +18,7 @@ Man muss einzäunen, graben, bauen. Wer sich diese Mühe gemacht hat, rechnet mi
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht das Wort einem einzigen hebräischen: (*kèřèm* / כֶּרֶם | *ampelōn* / ἀμπελών), an allen 66 verglichenen Stellen.
 
-Ein *kèřèm* kann Familienbesitz sein. König [[ʾAḥʾav|ʾAḥʾāv]] will den von [[Navot|Nāvōth]] haben, um einen Gemüsegarten daraus zu machen (*1. Könige* 21:2). [[Navot|Nāvōth]] lehnt ab: Er hat ihn von seinen Vätern. Auch als Bild ist der Weinberg vertraut. [[Yeshaʿyahu|Yəshaʿyāhū]] singt von einem Freund, der seinen *kèřèm* pflegt, einen Turm darin baut, eine Kelter darin gräbt und doch nur schlechte Trauben erntet (*Jesaja* 5:2). Dann gibt er den Schlüssel dazu: „*Der* kèřèm *von* **YHWH** *der Heere, das ist das Haus* von [[Yisraʾel|Yisřāʾél]]“ (*Jesaja* 5:7).
+Ein *kèřèm* kann Familienbesitz sein. König [[ʾAḥʾav|ʾAḥʾāv]] will den von [[Navot|Nāvōth]] haben, um einen Gemüsegarten daraus zu machen (*1. Könige* 21:2). [[Navot|Nāvōth]] lehnt ab: Er hat ihn von seinen Vätern. Auch als Bild ist der Weinberg vertraut. [[Yeshaʿyahu|YəshaʿYāhū]] singt von einem Freund, der seinen *kèřèm* pflegt, einen Turm darin baut, eine Kelter darin gräbt und doch nur schlechte Trauben erntet (*Jesaja* 5:2). Dann gibt er den Schlüssel dazu: „*Der* kèřèm *von* **YHWH** *der Heere, das ist das Haus* von [[Yisraʾel|YisřāʾÉl]]“ (*Jesaja* 5:7).
 
 ### Die dort arbeiten
 

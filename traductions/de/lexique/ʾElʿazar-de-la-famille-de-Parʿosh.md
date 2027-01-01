@@ -12,11 +12,11 @@
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) bedeutet „**ʾÉl** hat geholfen“. **ʾÉl** ist ein Name Gottes.
 
-## Zwischen zwei Malkiyyāh
+## Zwischen zwei MalkiYYāh
 
-ʾÈlʿāzāř ist ein Mann aus dem Volk, aus der Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Er hat eine fremde Frau geheiratet. Auf der Liste ist er der fünfte der sieben Männer seiner Familie. Direkt nach ihm kommt ein [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]], und zwei Plätze weiter oben ein [[Malkiyyah-premier-du-nom-chez-Parʿosh|anderer]] (*Esra* 10:25).
+ʾÈlʿāzāř ist ein Mann aus dem Volk, aus der Familie von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Er hat eine fremde Frau geheiratet. Auf der Liste ist er der fünfte der sieben Männer seiner Familie. Direkt nach ihm kommt ein [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh]], und zwei Plätze weiter oben ein [[Malkiyyah-premier-du-nom-chez-Parʿosh|anderer]] (*Esra* 10:25).
 
-Der erste bekannte [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] war ein Sohn von [[ʾAharon|ʾAhăřon]] und ein **kohén**. Dieser hier ist keiner: Seine Familie ist unter „[[Yisraʾel|Yisřāʾél]]“ eingeordnet, dem übrigen Volk.
+Der erste bekannte [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] war ein Sohn von [[ʾAharon|ʾAhăřon]] und ein **kohén**. Dieser hier ist keiner: Seine Familie ist unter „[[Yisraʾel|YisřāʾÉl]]“ eingeordnet, dem übrigen Volk.
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Neun weitere Personen tragen ihn.
 — · אֶלְעָזָר
 
 Mehrere Personen tragen diesen Namen; die Nummer 499 gehört ihnen allen.
+
+Nature : personne

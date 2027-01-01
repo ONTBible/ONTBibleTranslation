@@ -27,3 +27,5 @@ Shamhūth es el **sař**, el jefe, de la tropa del quinto mes: 24 000 hombres (*
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

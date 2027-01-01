@@ -39,3 +39,5 @@ Its man: [[Apollos|Apollōs]]. Its country: [[Mitsrayim|Mitsřayim]]. Another ci
 ## Source
 
 G221 · Ἀλεξανδρεύς
+
+Nature : lieu

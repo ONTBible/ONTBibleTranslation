@@ -40,7 +40,7 @@ Los gramáticos hablan de un plural ==de plenitud==: no cuenta, reúne en uno so
 
 ## No siempre es un nombre propio
 
-En español, la mayúscula decide: *Dios* es uno, *un dios* es otra cosa. El hebreo no tiene mayúsculas, y la misma palabra sirve para otros. Son «*otros* ʾĕlohīm» los que prohíbe la primera Palabra (Éxodo 20:3). Y cuando la mujer de [[ʿEn-Dor|ʿÉn-Dōř]] ve subir a [[Shemuʾel|Shəmūʾél]] de entre los muertos, dice: «*veo unos* ʾĕlohīm *que suben de la tierra*» (1 Samuel 28:13).
+En español, la mayúscula decide: *Dios* es uno, *un dios* es otra cosa. El hebreo no tiene mayúsculas, y la misma palabra sirve para otros. Son «*otros* ʾĕlohīm» los que prohíbe la primera Palabra (Éxodo 20:3). Y cuando la mujer de [[ʿEn-Dor|ʿÉn-Dōř]] ve subir a [[Shemuʾel|ShəmūʾÉl]] de entre los muertos, dice: «*veo unos* ʾĕlohīm *que suben de la tierra*» (1 Samuel 28:13).
 
 La palabra nombra casi siempre ==lo que sobrepasa la condición humana==. El verbo y el relato dicen de quién se habla.
 
@@ -55,7 +55,7 @@ Allí donde el rey no estaba, la estatua decía: ==aquí manda él==. Así que t
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí unas 2600 veces. Todos los usos de *bāřāʾ* se han mirado uno por uno.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֱלֹהִים. Ponen ahí a los dioses de las naciones, a los seres celestes, a la sombra de Shəmūʾél y luego al Dios de Yisřāʾél.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֱלֹהִים. Ponen ahí a los dioses de las naciones, a los seres celestes, a la sombra de ShəmūʾÉl y luego al Dios de YisřāʾÉl.
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), párrafo 124, sobre este plural. Considera muy improbable que sea un resto de politeísmo. El párrafo 145 trata de los pocos verbos en plural.
 - John H. Walton, «Creation in Genesis 1:1–2:3 and the Ancient Near East», *Calvin Theological Journal* 43, 2008, páginas 48 a 63. Existir es tener una función: páginas 56-57. El descanso de los dioses en su templo: páginas 60-61.
 - [*Enūma eliš*, el poema babilónico de la creación](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), tablilla VI, versos 51 a 54, en la edición de la Electronic Babylonian Library.
@@ -65,4 +65,4 @@ Allí donde el rey no estaba, la estatua decía: ==aquí manda él==. Así que t
 
 430 · אֱלֹהִים
 
-Nature : mot
+Nature : nom divin

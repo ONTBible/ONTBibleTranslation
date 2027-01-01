@@ -34,3 +34,5 @@ Su casa: [[Gomer|Gomèř]], su padre; [[Yafet|Yèfèth]], su abuelo; sus hermano
 7384 b · רִיפַת
 
 Este nombre se lee en *Génesis* 10:3.
+
+Nature : personne · peuple

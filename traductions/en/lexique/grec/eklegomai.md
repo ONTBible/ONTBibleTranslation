@@ -14,7 +14,7 @@ At a meal, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] notices the guests, “*how they* 
 
 ### When ʾĔlohīm chooses
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it 101 times out of 104 for (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), “to choose”. It is the verb of *Deuteronomy* 7:7, where **YHWH** has chosen [[Yisraʾel|Yisřāʾél]], the smallest of all the peoples.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it 101 times out of 104 for (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), “to choose”. It is the verb of *Deuteronomy* 7:7, where **YHWH** has chosen [[Yisraʾel|YisřāʾÉl]], the smallest of all the peoples.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] writes along the same lines: “*what is weak in the world,* **ʾĔlohīm** exelexato *it, so as to put to shame what is strong*” (*1 Corinthians* 1:27).
 

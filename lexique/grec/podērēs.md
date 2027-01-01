@@ -13,7 +13,7 @@ Une robe qui tombe jusqu'aux pieds est (*podērēs* / ποδήρης), de *pous*
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] voit, au milieu de sept porte-lampes d'or, quelqu'un « *de semblable à un fils d'homme, vêtu d'un* podērē, *avec une ceinture d'or autour de la poitrine* » (*Apocalypse* 1:13).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'a que sept emplois comparés. Le mot y sert pour un vêtement d'[[ʾAharon|ʾAhăřon]], le **kohén** (*Exode* 29:5), et pour l'homme vêtu de lin que voit [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ézéchiel* 9:2).
+La Septante, la traduction grecque de la Bible hébraïque, n'a que sept emplois comparés. Le mot y sert pour un vêtement d'[[ʾAharon|ʾAhăřon]], le **kohén** (*Exode* 29:5), et pour l'homme vêtu de lin que voit [[Yeḥezqeʾl|YəḥèzqÉʾl]] (*Ézéchiel* 9:2).
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 Das Griechische nennt den Bittenden, der kommt und um Hilfe fleht, *hiketēs*. Seine Bitte ist die (*hikesia* / ἱκεσία). Auch eine ganze Stadt kann eine solche Bitte vorbringen, mit öffentlichen Flehgebeten.
 
-[[Shet|Shéth]] und seine Mutter [[Ḥawwah|Ḥawwāh]] weinen in der Nähe des Gartens. Sie bitten um das Öl des Baumes für den kranken [[ʾadam|ʾĀdām]]. [[Mikhaʾel|Mīkhāʾél]] kommt und antwortet ihnen: „*Mühe dich nicht ab, in dieser* hikesia *um den Baum zu beten, aus dem das Öl fließt*“ (*Apokalypse des Mose*, Kapitel 13).
+[[Shet|Shéth]] und seine Mutter [[Ḥawwah|Ḥawwāh]] weinen in der Nähe des Gartens. Sie bitten um das Öl des Baumes für den kranken [[ʾadam|ʾĀdām]]. [[Mikhaʾel|MīkhāʾÉl]] kommt und antwortet ihnen: „*Mühe dich nicht ab, in dieser* hikesia *um den Baum zu beten, aus dem das Öl fließt*“ (*Apokalypse des Mose*, Kapitel 13).
 
 Die Bitte wird für jetzt abgelehnt. Danach spricht er von den letzten Zeiten, in denen aller **bāsāř** aufstehen wird.
 

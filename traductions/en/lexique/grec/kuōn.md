@@ -19,7 +19,7 @@ The shepherds' dog, the one that guards the door, the one for hunting: Greek cal
 
 Elsewhere, the word is aimed mostly at people. “*Beware of the* kunas*, beware of the bad workers*” (*Philippians* 3:2). “*Do not give to the* kusin *what is* **qādōsh**” (*Matthew* 7:6): here, the animal and the image hold together.
 
-Hebrew has the same animal behind it. In the Septuagint, the Greek translation of the Hebrew Bible, *kuōn* stands for (*kèlèv* / כֶּלֶב | *kuōn* / κύων) 19 times out of 22. In the stories of the kings, dogs lick up the blood of [[Navot|Nāvōth]], a man who was killed (*1 Kings* 21:19). And [[Golyat|Golyāth]], who defies [[Yisraʾel|Yisřāʾél]], asks [[Dawid|Dāwid]]: “*Am I a* kèlèv*, that you come at me with sticks?*” (*1 Samuel* 17:43).
+Hebrew has the same animal behind it. In the Septuagint, the Greek translation of the Hebrew Bible, *kuōn* stands for (*kèlèv* / כֶּלֶב | *kuōn* / κύων) 19 times out of 22. In the stories of the kings, dogs lick up the blood of [[Navot|Nāvōth]], a man who was killed (*1 Kings* 21:19). And [[Golyat|Golyāth]], who defies [[Yisraʾel|YisřāʾÉl]], asks [[Dawid|Dāwid]]: “*Am I a* kèlèv*, that you come at me with sticks?*” (*1 Samuel* 17:43).
 
 ## How we know this
 

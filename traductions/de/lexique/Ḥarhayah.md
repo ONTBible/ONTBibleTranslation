@@ -1,4 +1,4 @@
-# Ḥařhăyāh
+# ḤařhăYāh
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*Ḥařhăyāh* / חַרְהֲיָה) endet auf Yāh, eine Kurzform von **YHWH**. Man weiß nicht, was der Anfang bedeutet.
+(*ḤařhăYāh* / חַרְהֲיָה) endet auf Yāh, eine Kurzform von **YHWH**. Man weiß nicht, was der Anfang bedeutet.
 
 ## Eine Familie von Goldschmieden
 
-Ḥařhăyāh ist der Vater von [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], der einen Teil der Mauer von [[Yerushalayim|Yəřūshālayim]] ausbessert. Gleich nach ihren beiden Namen kommt ein Wort im Plural: „*Goldschmiede*“ (*Nehemia* 3:8). Der Vater arbeitete also vielleicht mit Gold und Silber, wie sein Sohn. Das Handwerk ging oft vom einen auf den anderen über. Diesen Namen liest man in der Bibel nur einmal.
+ḤařhăYāh ist der Vater von [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl]], der einen Teil der Mauer von [[Yerushalayim|Yəřūshālayim]] ausbessert. Gleich nach ihren beiden Namen kommt ein Wort im Plural: „*Goldschmiede*“ (*Nehemia* 3:8). Der Vater arbeitete also vielleicht mit Gold und Silber, wie sein Sohn. Das Handwerk ging oft vom einen auf den anderen über. Diesen Namen liest man in der Bibel nur einmal.
 
 ## Siehe auch
 
-Der Sohn: [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]].
+Der Sohn: [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]].
 ## Source
 
 2736 · חַרְהֲיָה
+
+Nature : personne

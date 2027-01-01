@@ -25,3 +25,5 @@ Ver al rey no le está permitido a todo el mundo. Más adelante se sabe que cual
 ## Source
 
 133 · אַדְמָתָא
+
+Nature : personne

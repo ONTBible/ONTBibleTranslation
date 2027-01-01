@@ -1,4 +1,4 @@
-# Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の父
+# ShèlèmYāh（シェレ゚ㇺヤー）、ḤănanYāh（ʿハ˘ナンヤー）の父
 
 ## 発音
 
@@ -10,24 +10,24 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形Yāhと、おそらく*shèlèm*、神に感謝してささげる食事を含んでいます。全体の意味は確かではありません。
+(*ShèlèmYāh* / שֶׁלֶמְיָה)（シェレ゚ㇺヤー）は、**YHWH**の短い形Yāhと、おそらく*shèlèm*、神に感謝してささげる食事を含んでいます。全体の意味は確かではありません。
 
 ## よくある名
 
-Shèlèmyāh（シェレ゚ㇺヤー）には[[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]（ʿハ˘ナンヤー）という息子がいて、町をめぐる城壁の終わり近くを直します（*ネヘミヤ記* 3:30）。彼について分かるのは、それだけです。のちに[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、神殿の倉を、信頼できると見た何人かに任せます。その一人が、[[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]]（シェレ゚ㇺヤー）という名の**kohén**（コヘーン）です（*ネヘミヤ記* 13:13）。本文は二人を結びつけてはいません。
+ShèlèmYāh（シェレ゚ㇺヤー）には[[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]]（ʿハ˘ナンヤー）という息子がいて、町をめぐる城壁の終わり近くを直します（*ネヘミヤ記* 3:30）。彼について分かるのは、それだけです。のちに[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は、神殿の倉を、信頼できると見た何人かに任せます。その一人が、[[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh]]（シェレ゚ㇺヤー）という名の**kohén**（コヘーン）です（*ネヘミヤ記* 13:13）。本文は二人を結びつけてはいません。
 
 ## あわせて読む
 
-息子：[[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]（ʿハ˘ナンヤー）。
+息子：[[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]]（ʿハ˘ナンヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh（シェレ゚ㇺヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh（シェレ゚ㇺヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh（シェレ゚ㇺヤー）、ḤănanYāh（ʿハ˘ナンヤー）の息子]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh（シェレ゚ㇺヤー）、倉の番人であるkohén（コヘーン）]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh（シェレ゚ㇺヤー）、Yəhūkhal（イェ˘フーッハㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Shèlèmyāh（シェレ゚ㇺヤー）には[[Ḥananyah-fils-de-Shelemyah|Ḥ�
 — · שֶׁלֶמְיָה
 
 この名を持つ人は何人もいます。8018番は、その全員に共通の番号です。
+
+Nature : personne

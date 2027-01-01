@@ -13,7 +13,7 @@
 
 ## The last of the leading group
 
-People of [[Yehudah|Yəhūdāh]] taken by force to [[Bavel|Bāvèl]] can at last return. *Ezra* names eleven men at the head of the convoy. [[Zerubbavel|Zəřubbāvèl]] is the first, Baʿănāh the eleventh (*Ezra* 2:2). Right after his name begins the count of the people, family by family. Much later, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] finds this list in writing and copies it out. This time there are twelve names, and Baʿănāh is still the last (*Nehemiah* 7:7).
+People of [[Yehudah|Yəhūdāh]] taken by force to [[Bavel|Bāvèl]] can at last return. *Ezra* names eleven men at the head of the convoy. [[Zerubbavel|Zəřubbāvèl]] is the first, Baʿănāh the eleventh (*Ezra* 2:2). Right after his name begins the count of the people, family by family. Much later, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] finds this list in writing and copies it out. This time there are twelve names, and Baʿănāh is still the last (*Nehemiah* 7:7).
 
 ## The same name
 
@@ -35,3 +35,5 @@ Three other people bear it.
 — · בַּעֲנָה
 
 Several people bear this name; the number 1196 belongs to all of them.
+
+Nature : personne

@@ -16,7 +16,7 @@ En español, «jactarse» suena a defecto. El verbo griego todavía no juzga. ==
 
 ### El hebreo dice también «alabar»
 
-La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece 13 usos comparados. En 8 de ellos, el hebreo tiene (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), un verbo que dice también la alabanza. En [[Yirmeyahu|Yiřməyāhū]], el sabio no debe jactarse de su sabiduría, ni el rico de su riqueza, sino de conocer a **YHWH** (*Jeremías* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] lo resume: «*que el* kaukhōmenos kaukhasthō *en* **YHWH**» (*1 Corintios* 1:31), que el que se jacta lo haga en él.
+La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece 13 usos comparados. En 8 de ellos, el hebreo tiene (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), un verbo que dice también la alabanza. En [[Yirmeyahu|YiřməYāhū]], el sabio no debe jactarse de su sabiduría, ni el rico de su riqueza, sino de conocer a **YHWH** (*Jeremías* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] lo resume: «*que el* kaukhōmenos kaukhasthō *en* **YHWH**» (*1 Corintios* 1:31), que el que se jacta lo haga en él.
 
 ### Un verbo de cartas
 

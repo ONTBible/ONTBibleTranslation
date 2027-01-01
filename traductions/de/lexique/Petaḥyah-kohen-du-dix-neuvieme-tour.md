@@ -1,4 +1,4 @@
-# Pəthaḥyāh, kohén der neunzehnten Dienstabteilung
+# PəthaḥYāh, kohén der neunzehnten Dienstabteilung
 
 ## Aussprache
 
@@ -11,19 +11,19 @@
 
 ## Der **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“. Yāh ist eine Kurzform von **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Die neunzehnte Dienstabteilung
 
-Die Auslosung der **kohănīm** geht zu Ende. Der Name von Pəthaḥyāh wird als neunzehnter gezogen (*1. Chronik* 24:16). Weit hinten in der Liste zu stehen ändert nichts an der Arbeit: Jede Gruppe betritt das Haus von **YHWH**, wenn sie an der Reihe ist, und folgt derselben Regel, die von [[ʾAharon|ʾAhăřon]] kommt (*1. Chronik* 24:19). Nach dem Exil trägt auch ein [[Petaḥyah-Lewi-marie-à-une-etrangere|Mann aus Léwī]] diesen Namen (*Esra* 10:23). Er ist kein **kohén**.
+Die Auslosung der **kohănīm** geht zu Ende. Der Name von PəthaḥYāh wird als neunzehnter gezogen (*1. Chronik* 24:16). Weit hinten in der Liste zu stehen ändert nichts an der Arbeit: Jede Gruppe betritt das Haus von **YHWH**, wenn sie an der Reihe ist, und folgt derselben Regel, die von [[ʾAharon|ʾAhăřon]] kommt (*1. Chronik* 24:19). Nach dem Exil trägt auch ein [[Petaḥyah-Lewi-marie-à-une-etrangere|Mann aus Léwī]] diesen Namen (*Esra* 10:23). Er ist kein **kohén**.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī, verheiratet mit einer Fremden]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī, der zum Segnen aufruft]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, Sohn von Məshézavʾél]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī, verheiratet mit einer Fremden]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī, der zum Segnen aufruft]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, Sohn von MəshézavʾÉl]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · פְּתַחְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6611 gehört ihnen allen.
+
+Nature : personne

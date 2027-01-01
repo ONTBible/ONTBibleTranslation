@@ -14,7 +14,7 @@
 
 ## Un trono tomado durante un asedio
 
-Baʿshāʾ es hijo de [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu de [[Yissakhar|Yissākhāř]]. El ejército de [[Yisraʾel|Yisřāʾél]] rodea [[Gibbeton|Gibbəthōn]], una ciudad de los [[Pelishtim|Pəlishtīm]]. El **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[Nadav-fils-de-Yarovʿam|Nādāv]], está con él. Baʿshāʾ conspira, lo mata allí mismo y reina en su lugar (*1 Reyes* 15:27-28).
+Baʿshāʾ es hijo de [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]], de la tribu de [[Yissakhar|Yissākhāř]]. El ejército de [[Yisraʾel|YisřāʾÉl]] rodea [[Gibbeton|Gibbəthōn]], una ciudad de los [[Pelishtim|Pəlishtīm]]. El **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], [[Nadav-fils-de-Yarovʿam|Nādāv]], está con él. Baʿshāʾ conspira, lo mata allí mismo y reina en su lugar (*1 Reyes* 15:27-28).
 
 Luego hace morir a toda la familia de [[Yarovʿam|Yāřovʿām]], el padre de [[Nadav-fils-de-Yarovʿam|Nādāv]]. Un **nāvīʾ** había anunciado el fin de esa casa. Baʿshāʾ se instala en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] y reina veinticuatro años.
 
@@ -44,7 +44,7 @@ Queda también un agujero en la tierra. Por miedo a él, [[ʾAsaʾ|ʾĀsāʾ]] h
 
 ## Ver también
 
-Su casa: [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], su padre.
+Su casa: [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]], su padre.
 
 Su hijo: [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]].
 
@@ -57,3 +57,5 @@ Su hijo: [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]].
 ## Source
 
 1201 · בַּעְשָׁא
+
+Nature : personne

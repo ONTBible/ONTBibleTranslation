@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן). El nombre significa «[[Baʿal]] es favorable». [[Baʿal]], «el señor», es el nombre de un dios honrado por los pueblos vecinos de [[Yisraʾel|Yisřāʾél]].
+(*Baʿal Ḥānān* / בַּעַל חָנָן). El nombre significa «[[Baʿal]] es favorable». [[Baʿal]], «el señor», es el nombre de un dios honrado por los pueblos vecinos de [[Yisraʾel|YisřāʾÉl]].
 
 ## El séptimo mèlèkh
 
@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · בַּעַל חָנָן
 
 Varias personas llevan este nombre; el número 1177 es el de todas ellas.
+
+Nature : personne

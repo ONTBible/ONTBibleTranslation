@@ -1,4 +1,4 @@
-# Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲
+# Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲
 
 ## 读音
 
@@ -13,17 +13,17 @@
 
 ## 因为儿子才被提到
 
-Zikhřī（济赫哩¯）的儿子 [[Yoʾel-fils-de-Zikhri|Yōʾél]]（约¯埃勒），负责管理住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人（*尼希米记* 11:9）。Yōʾél（约¯埃勒）是个常见的名字，写出父亲，就知道讲的是哪一个。*历代志* 在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派里写了三个 Zikhřī（济赫哩¯；*历代志上* 8:19、23 和 27）。可见这个名字在那里很普遍。书里没有说其中哪一个有儿子叫 Yōʾél（约¯埃勒）。
+Zikhřī（济赫哩¯）的儿子 [[Yoʾel-fils-de-Zikhri|YōʾÉl]]（约¯埃勒），负责管理住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人（*尼希米记* 11:9）。YōʾÉl（约¯埃勒）是个常见的名字，写出父亲，就知道讲的是哪一个。*历代志* 在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派里写了三个 Zikhřī（济赫哩¯；*历代志上* 8:19、23 和 27）。可见这个名字在那里很普遍。书里没有说其中哪一个有儿子叫 YōʾÉl（约¯埃勒）。
 
 ## 另见
 
-儿子：[[Yoʾel-fils-de-Zikhri|Yōʾél]]（约¯埃勒）。
+儿子：[[Yoʾel-fils-de-Zikhri|YōʾÉl]]（约¯埃勒）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（济赫哩¯），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（济赫哩¯），Shimʿī（席姆依¯）的儿子]]
@@ -33,7 +33,7 @@ Zikhřī（济赫哩¯）的儿子 [[Yoʾel-fils-de-Zikhri|Yōʾél]]（约¯埃
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@ Zikhřī（济赫哩¯）的儿子 [[Yoʾel-fils-de-Zikhri|Yōʾél]]（约¯埃
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

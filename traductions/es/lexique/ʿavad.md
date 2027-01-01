@@ -36,7 +36,7 @@ Para [[Qayin]] es más duro todavía: «*cuando ==sirvas== a la **ʾădāmāh**,
 
 ## Cambiar de amo
 
-El libro del *Éxodo* gira entero alrededor de esta palabra. [[Mitsřayim]] hace servir a los hijos de [[Yisraʾel|Yisřāʾél]] «*con dureza*» (1:13). Y lo que [[Mosheh|Moshèh]] viene a pedirle a [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], una y otra vez, cabe en una frase: «*deja ir a mi pueblo, y que me ==sirvan== en el desierto*» (7:16).
+El libro del *Éxodo* gira entero alrededor de esta palabra. [[Mitsřayim]] hace servir a los hijos de [[Yisraʾel|YisřāʾÉl]] «*con dureza*» (1:13). Y lo que [[Mosheh|Moshèh]] viene a pedirle a [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], una y otra vez, cabe en una frase: «*deja ir a mi pueblo, y que me ==sirvan== en el desierto*» (7:16).
 
 A la orilla del mar, el pueblo tiene miedo y lo dice sin rodeos: «*déjanos, que ==sirvamos== a [[Mitsřayim]]*» (14:12). El relato no va, pues, de servir a no servir. ==Pregunta a quién se sirve.== **YHWH** lo había anunciado en la zarza: «*ustedes ==servirán== al **ʾĔlohīm** en esta montaña*» (3:12).
 

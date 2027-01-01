@@ -33,3 +33,5 @@
 ## Source
 
 6230 · עֵשֶׂק
+
+Nature : lieu

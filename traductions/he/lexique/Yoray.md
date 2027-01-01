@@ -30,3 +30,5 @@
 ## Source
 
 3140 · יוֹרַי
+
+Nature : personne

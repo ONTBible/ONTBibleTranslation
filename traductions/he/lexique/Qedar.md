@@ -49,3 +49,5 @@
 ## Source
 
 6938 · קֵדָר
+
+Nature : personne · peuple

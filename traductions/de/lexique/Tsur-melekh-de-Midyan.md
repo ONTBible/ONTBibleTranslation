@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · צוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6698 gehört ihnen allen.
+
+Nature : personne

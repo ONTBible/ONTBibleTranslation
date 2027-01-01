@@ -27,9 +27,9 @@ Yōnāthān（ヨーナーサ゚ーン）は、[[Dawid|Dāwid]]（ダーウィ�
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān（ヨーナーサ゚ーン）、Mallūkh（マッル゚ーッㇷ）の一族の人]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（ヨーナーサ゚ーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（ヨーナーサ゚ーン）、Yādāʿ（ヤーダーʿァ）の息子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾÉl（ʿア˘サーㇵエーㇽ゚）の息子]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（ヨーナーサ゚ーン）、ʿÈvèd（ʿエヴェㇳ゙）の父]]
 
 ## どうして分かるのか
@@ -43,3 +43,5 @@ Yōnāthān（ヨーナーサ゚ーン）は、[[Dawid|Dāwid]]（ダーウィ�
 — · יוֹנָתָן
 
 この名を持つ人は何人もいます。3083番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子
+# ShəfatYāh（シェ˘ファㇳヤー）、MahălalʾÉl（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
+(*ShəfatYāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」、誰かのために正しい裁きをした、という意味です。
 
 ## Pèřèts（ペレツ）の一つの枝
 
-Shəfatyāh（シェ˘ファㇳヤー）は、町に再び人が住むようになったとき[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みつく、[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）の先祖です（*ネヘミヤ記* 11:4）。二人の間には四世代あります。一族は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族と同じく、[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）から出ています。その[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子にも、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）という人がいました（*サムエル記下* 3:4）。けれども、この人ではありません。ここでは、父は[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）です。
+ShəfatYāh（シェ˘ファㇳヤー）は、町に再び人が住むようになったとき[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みつく、[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）の先祖です（*ネヘミヤ記* 11:4）。二人の間には四世代あります。一族は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族と同じく、[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）から出ています。その[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子にも、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（シェ˘ファㇳヤー）という人がいました（*サムエル記下* 3:4）。けれども、この人ではありません。ここでは、父は[[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]]（マハ˘ラ゚ㇽ゚エーㇽ゚）です。
 
 ## あわせて読む
 
-家：父[[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（マハ˘ラ゚ㇽ゚エーㇽ゚）。
+家：父[[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]]（マハ˘ラ゚ㇽ゚エーㇽ゚）。
 
-息子：[[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh]]（ア˘マㇽヤー）。
+息子：[[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh]]（ア˘マㇽヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh（シェ˘ファㇳヤー）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Shəfatyāh（シェ˘ファㇳヤー）は、町に再び人が住むように�
 — · שְׁפַטְיָה
 
 この名を持つ人は何人もいます。8203番は、その全員に共通の番号です。
+
+Nature : personne

@@ -19,7 +19,7 @@
 
 Yəhōshuaʿ is “*the **sař** of the city*”: he is in charge of it. A gate is called “*the gate of Yəhōshuaʿ*”. The verse does not name the city. One thinks of [[Yerushalayim|Yəřūshālayim]], where the whole story takes place.
 
-At the entrance of this gate, on the left, there were *bāmōth*, places where sacrifices were offered. The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has them torn down (*2 Kings* 23:8). The text does not say what Yəhōshuaʿ thought of it, nor even whether he was still alive.
+At the entrance of this gate, on the left, there were *bāmōth*, places where sacrifices were offered. The **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] has them torn down (*2 Kings* 23:8). The text does not say what Yəhōshuaʿ thought of it, nor even whether he was still alive.
 
 ## The same name
 
@@ -39,3 +39,5 @@ Two other people bear it.
 — · יְהוֹשֻׁעַ
 
 Several people bear this name; the number 3091 belongs to all of them.
+
+Nature : personne

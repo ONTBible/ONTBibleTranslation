@@ -8,7 +8,7 @@
 
 ### Von hier weggehen
 
-Eine ganze Stadt kommt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entgegen, und „*sie baten ihn dringend,* metabē *aus ihrem Gebiet*“ (*Matthäus* 8:34). Das Verb (*metabainō* / μεταβαίνω) verbindet *meta*, das hier den Wechsel anzeigt, mit der Vorstellung des Gehens: einen Ort verlassen, um an einen anderen zu kommen. [[Mattityahu|Mattithyāhū]] verwendet es sechsmal, das ist die Hälfte aller Stellen.
+Eine ganze Stadt kommt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entgegen, und „*sie baten ihn dringend,* metabē *aus ihrem Gebiet*“ (*Matthäus* 8:34). Das Verb (*metabainō* / μεταβαίνω) verbindet *meta*, das hier den Wechsel anzeigt, mit der Vorstellung des Gehens: einen Ort verlassen, um an einen anderen zu kommen. [[Mattityahu|MattithYāhū]] verwendet es sechsmal, das ist die Hälfte aller Stellen.
 
 Die Gesandten dagegen sollen nicht das Dach wechseln: „Metabainete *nicht von Haus zu Haus*“ (*Lukas* 10:7). Sogar ein Berg kann den Befehl bekommen: „Metaba *von hier nach dort, und er* metabēsetai“ (*Matthäus* 17:20).
 

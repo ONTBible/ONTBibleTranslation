@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 — · מַחְלִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 4249 gehört ihnen allen.
+
+Nature : personne

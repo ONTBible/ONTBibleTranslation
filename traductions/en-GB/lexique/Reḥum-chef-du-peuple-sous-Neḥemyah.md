@@ -1,4 +1,4 @@
-# Řəḥūm, leader of the people under Nəḥèmyāh
+# Řəḥūm, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · רְחוּם
 
 Several people bear this name; the number 7348 belongs to all of them.
+
+Nature : personne

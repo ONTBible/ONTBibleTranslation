@@ -36,3 +36,5 @@
 ## Source
 
 G3460 · Μύρα
+
+Nature : lieu

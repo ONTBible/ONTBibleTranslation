@@ -16,7 +16,7 @@ Il n'y a rien au-dessus : (*hupsistos* / ὕψιστος) est la forme extrême 
 
 ### Le nom hébreu
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 24 des 32 emplois comparés ont (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==Et cet hébreu-là devient toujours ce mot grec== dans les passages comparés. [[Malki-tsedeq|Malkī-Tsèdèq]] est « **kohén** pour **ʾÉl** *ʿÈlyōn* » (*Genèse* 14:18). La lettre aux Hébreux le dit en grec : « **kohén** d'**ʾĔlohīm** *le* hupsistou » (*Hébreux* 7:1).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 24 des 32 emplois comparés ont (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==Et cet hébreu-là devient toujours ce mot grec== dans les passages comparés. [[Malki-tsedeq|Malkī-Tsèdèq]] est « **kohén** pour **ʾÉl ʿÈlyōn** » (*Genèse* 14:18). La lettre aux Hébreux le dit en grec : « **kohén** d'**ʾĔlohīm** *le* hupsistou » (*Hébreux* 7:1).
 
 ### Dans quelles bouches
 

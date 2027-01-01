@@ -1,4 +1,4 @@
-# ʿĂsāyāh, Sohn von Ḥaggiyyāh
+# ʿĂsāYāh, Sohn von ḤaggiYYāh
 
 ## Aussprache
 
@@ -10,26 +10,26 @@
 
 ## Der **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Vielleicht ein Mann aus der Zeit von Dāwid
 
-ʿĂsāyāh ist der letzte in einer Liste von sieben Männern aus der Familie von [[Merari|Məřāřī]], im Stamm [[Lewi|Léwī]] (*1. Chronik* 6:15 (6:30)). Sein Vater ist [[Ḥaggiyyah|Ḥaggiyyāh]].
+ʿĂsāYāh ist der letzte in einer Liste von sieben Männern aus der Familie von [[Merari|Məřāřī]], im Stamm [[Lewi|Léwī]] (*1. Chronik* 6:15 (6:30)). Sein Vater ist [[Ḥaggiyyah|ḤaggiYYāh]].
 
-Als [[Dawid|Dāwid]] die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufbringen lässt, heißt das Oberhaupt der Familie von [[Merari|Məřāřī]] gerade [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Zweihundertzwanzig Verwandte begleiten ihn (*1. Chronik* 15:6). Die Liste endet vielleicht bei ihm, weil es derselbe Mann ist. Der Text sagt es nicht.
+Als [[Dawid|Dāwid]] die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufbringen lässt, heißt das Oberhaupt der Familie von [[Merari|Məřāřī]] gerade [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]. Zweihundertzwanzig Verwandte begleiten ihn (*1. Chronik* 15:6). Die Liste endet vielleicht bei ihm, weil es derselbe Mann ist. Der Text sagt es nicht.
 
 ## Siehe auch
 
-Das Haus: [[Ḥaggiyyah|Ḥaggiyyāh]], der Vater.
+Das Haus: [[Ḥaggiyyah|ḤaggiYYāh]], der Vater.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh aus dem Stamm Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, der Älteste der Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, Oberhaupt der Söhne von Məřāřī]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, Knecht von Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh aus dem Stamm Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, der Älteste der Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, Oberhaupt der Söhne von Məřāřī]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, Knecht von YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Vier weitere Personen tragen ihn.
 — · עֲשָׂיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6222 gehört ihnen allen.
+
+Nature : personne

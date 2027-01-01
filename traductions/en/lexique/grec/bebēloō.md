@@ -8,7 +8,7 @@
 
 A thing was set apart. Someone treats it like any other, and the boundary is erased. That is (*bebēloō* / βεβηλόω), “to profane”, to make something *bebēlos*, ordinary.
 
-In the Septuagint, the ancient Greek translation, the Hebrew beneath it is almost always the same: in 37 of the 42 uses compared, (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|Yəḥèzqéʾl]] reports this reproach: the **kohănīm** have profaned what is **qodèsh**, and “*between* **qodèsh** *and* ḥol *they have not separated*” (*Ezekiel* 22:26).
+In the Septuagint, the ancient Greek translation, the Hebrew beneath it is almost always the same: in 37 of the 42 uses compared, (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|YəḥèzqÉʾl]] reports this reproach: the **kohănīm** have profaned what is **qodèsh**, and “*between* **qodèsh** *and* ḥol *they have not separated*” (*Ezekiel* 22:26).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is accused of having wanted to do it: “*he even tried to* bebēlōsai *the Temple*” (*Acts of the Apostles* 24:6). The accuser is [[Tertullos]].
 

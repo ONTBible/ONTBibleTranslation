@@ -28,7 +28,7 @@ La segunda carta de [[Kefaʾ|Kéfāʾ]] se remonta a ese tiempo. Habla de una **
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a la mujer del pozo que podría darle «hudōr *vivo*» (*Juan* 4:10). Ella piensa en un agua que se saca: «*no tienes con qué sacarla, y el pozo es hondo*» (*Juan* 4:11). La expresión tiene, en efecto, un sentido corriente. Al cavar en un valle, los servidores de [[Yitsḥaq|Yitsḥāq]] encuentran «*un pozo de aguas vivas*», *mayim ḥayyīm* (*Génesis* 26:19).
 
-Tiene también un sentido más alto. En el libro de [[Yirmeyahu|Yiřməyāhū]], **YHWH** se llama a sí mismo «*fuente de aguas vivas*», que su pueblo abandonó por unas cisternas agrietadas (*Jeremías* 2:13). En *Juan*, el agua prometida se vuelve, en el que la bebe, «*una fuente de* hudatos *que brota para una vida de la era*» (*Juan* 4:14).
+Tiene también un sentido más alto. En el libro de [[Yirmeyahu|YiřməYāhū]], **YHWH** se llama a sí mismo «*fuente de aguas vivas*», que su pueblo abandonó por unas cisternas agrietadas (*Jeremías* 2:13). En *Juan*, el agua prometida se vuelve, en el que la bebe, «*una fuente de* hudatos *que brota para una vida de la era*» (*Juan* 4:14).
 
 ### El agua y la Řūaḥ
 

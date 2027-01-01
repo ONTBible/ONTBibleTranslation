@@ -10,7 +10,7 @@
 
 Man hat geprüft, und niemand fand etwas auszusetzen. *Memfomai* bedeutet „tadeln“; (*amemptos* / ἄμεμπτος) ist der, den man nicht tadelt. Das Wort steht ==auf der Seite dessen, der hinschaut==: Auch ein Essen kann *amemptos* sein, wenn man nichts daran auszusetzen findet.
 
-„Untadelig“ passt gut, solange du keine verborgene Vollkommenheit hineinlegst. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] gehen, *amemptoi*, in allen Geboten des Herrn (*Lukas* 1:6). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt es von seinem früheren Leben: „*nach der* **tsədāqāh**, *die in der* Tōřāh *ist,* amemptos *geworden*“ (*Philipper* 3:6). Im selben Satz erinnert er daran, dass er die Versammlung verfolgte.
+„Untadelig“ passt gut, solange du keine verborgene Vollkommenheit hineinlegst. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] gehen, *amemptoi*, in allen Geboten des Herrn (*Lukas* 1:6). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt es von seinem früheren Leben: „*nach der* **tsədāqāh**, *die in der* Tōřāh *ist,* amemptos *geworden*“ (*Philipper* 3:6). Im selben Satz erinnert er daran, dass er die Versammlung verfolgte.
 
 Der Brief an die Hebräer sagt es von einer **bəřīth**: „*Wäre jene erste* amemptos *gewesen, so hätte man keinen Platz für eine zweite gesucht*“ (*Hebräer* 8:7). Der nächste Vers nimmt das Verb *memfomai* wieder auf, und dort richtet sich der Tadel an Menschen.
 

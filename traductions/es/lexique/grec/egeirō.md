@@ -21,7 +21,7 @@ El verbo sigue el movimiento hasta el final. La suegra de [[Kefaʾ|Shimʿōn]] e
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *egeirō* traduce 13 de las 26 veces (*qūm* / קוּם | *egeirō* / ἐγείρω), levantarse, estar de pie. Con ese verbo, el hebreo dice que **YHWH** «hace levantarse» a unos **shofətīm** para su pueblo (*Jueces* 2:18).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] habla así en una sinagoga: **ʾĔlohīm** «*les* suscitó *a* [[Dawid|Dāwid]] *como rey*» (*Hechos de los Apóstoles* 13:22). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] canta que él «levantó *para nosotros un cuerno de liberación*» (*Lucas* 1:69).
+[[Shaʾul-de-Tarsos|Shāʾūl]] habla así en una sinagoga: **ʾĔlohīm** «*les* suscitó *a* [[Dawid|Dāwid]] *como rey*» (*Hechos de los Apóstoles* 13:22). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] canta que él «levantó *para nosotros un cuerno de liberación*» (*Lucas* 1:69).
 
 ### Levantar a los muertos
 

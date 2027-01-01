@@ -21,7 +21,7 @@ She is a **shifḥāh** — attached to the sphere of [[Sarai|Sāřay]], and it 
 
 The law of Babylon knows this case, and even what follows. One of Hammurabi's laws foresees that a wife may give her servant to her husband, that the servant may have children, then ==put herself on the same rank as her mistress==. The mistress will not be able to sell her, but she will be able to put her back among the servants.
 
-That is what happens here. She conceives, and the order is turned upside down: her mistress ==becomes light== in her eyes (16:4), she loses some of her **kāvōd**. [[Sarai|Sāřay]] bends her down (16:6), and the verb is **ʿānāh**, ==the very one that will tell of the oppression of [[Yisraʾel|Yisřāʾél]] in [[Mitsřayim]]== (15:13; Exodus 1:11-12). The echo is built in reverse: the [[Mitsrayim|Mitsřīth]] is bent down by the house of the promise before the house of the promise is bent down by [[Mitsrayim|Mitsřayim]].
+That is what happens here. She conceives, and the order is turned upside down: her mistress ==becomes light== in her eyes (16:4), she loses some of her **kāvōd**. [[Sarai|Sāřay]] bends her down (16:6), and the verb is **ʿānāh**, ==the very one that will tell of the oppression of [[Yisraʾel|YisřāʾÉl]] in [[Mitsřayim]]== (15:13; Exodus 1:11-12). The echo is built in reverse: the [[Mitsrayim|Mitsřīth]] is bent down by the house of the promise before the house of the promise is bent down by [[Mitsrayim|Mitsřayim]].
 
 And she runs away.
 
@@ -49,7 +49,7 @@ English “Hagar” has kept this breath. The French “Agar” has lost it.
 
 ## See also
 
-Her house: [[Sarai|Sāřay]], whose **shifḥāh** she is, [[ʾAvřāhām]], and [[Yishmaʿeʾl|Yishmāʿéʾl]] her son, whose **shém** says *ʾÉl hears*.
+Her house: [[Sarai|Sāřay]], whose **shifḥāh** she is, [[ʾAvřāhām]], and [[Yishmaʿeʾl|YishmāʿÉʾl]] her son, whose **shém** says *ʾÉl hears*.
 
 What her **shém** touches: **ʾÉl Řŏʾī**, whom she names, the **malʾākh** who finds her, the *géř* whose condition she bears, and [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], the well of the Living One who sees me.
 
@@ -65,3 +65,5 @@ What her **shém** touches: **ʾÉl Řŏʾī**, whom she names, the **malʾākh*
 
 1904 · הָגָר
 G28 · Ἁγάρ
+
+Nature : personne

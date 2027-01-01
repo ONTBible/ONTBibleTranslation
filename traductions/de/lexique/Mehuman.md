@@ -28,3 +28,5 @@ Məhūmān ist der erste der sieben Diener, die den Befehl erhalten: die Königi
 ## Source
 
 4104 · מְהוּמָן
+
+Nature : personne

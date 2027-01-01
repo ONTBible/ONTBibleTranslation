@@ -51,3 +51,5 @@ Einer von denen, die sich dort [[Dawid|Dāwid]] anschließen: [[Berakhah-archer-
 ## Source
 
 6860 · צִקְלַג
+
+Nature : lieu

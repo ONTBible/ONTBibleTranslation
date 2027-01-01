@@ -14,7 +14,7 @@ In the first century, Flavius Josephus saw in it the Scythians, horsemen of the 
 
 In the table of peoples, Māgōg is ==a name in a list==. He is the second son of [[Yafet|Yèfèth]] (*Genesis* 10:2), and nothing else is said of him, neither good nor bad.
 
-The name comes back in *Yəḥèzqéʾl*, and everything changes: “*turn your face towards [[Gog-du-pays-de-Magog|Gōg]], the land of the Māgōg*” (*Ezekiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] is a leader. He comes up from the far north against a land that lives in peace, with [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]] in his troops. Then the fire falls on Māgōg itself (*Ezekiel* 39:6).
+The name comes back in *YəḥèzqÉʾl*, and everything changes: “*turn your face towards [[Gog-du-pays-de-Magog|Gōg]], the land of the Māgōg*” (*Ezekiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] is a leader. He comes up from the far north against a land that lives in peace, with [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]] in his troops. Then the fire falls on Māgōg itself (*Ezekiel* 39:6).
 
 ==Do not read the list through the vision.== When the table of peoples names Māgōg, it is not yet speaking of war. It is introducing a family.
 
@@ -24,13 +24,13 @@ The name comes back in *Yəḥèzqéʾl*, and everything changes: “*turn your 
 
 *Revelation* 20:8 writes (*Magōg* / Μαγώγ). Greek has a letter for each sound of (*Māgōg* / מָגוֹג): the name passes over without losing anything, and with no ending added.
 
-The verse joins it to [[Gog-du-pays-de-Magog|Gōg]] with a simple “and”. In *Yəḥèzqéʾl*, it was the land Gōg came from.
+The verse joins it to [[Gog-du-pays-de-Magog|Gōg]] with a simple “and”. In *YəḥèzqÉʾl*, it was the land Gōg came from.
 
 ## See also
 
 House: [[Yafet|Yèfèth]], the father; the brothers [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] and [[Tiras|Tīřās]].
 
-With him in *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]].
+With him in *YəḥèzqÉʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]].
 
 ## How we know this
 
@@ -46,3 +46,5 @@ With him in *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer
 G3098 · Μαγώγ
 
 This name is found in *Genesis* 10:2.
+
+Nature : personne · peuple · lieu

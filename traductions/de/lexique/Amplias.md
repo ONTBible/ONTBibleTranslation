@@ -24,3 +24,5 @@ In der langen Reihe von Grüßen, die den Brief nach [[Rome|Rōmē]] schließt, 
 G291 · Ἀμπλιᾶτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀμπλίας.
+
+Nature : personne

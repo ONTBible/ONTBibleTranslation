@@ -32,3 +32,5 @@ Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř
 ## Source
 
 326 · אֲחַשְׁתָּרִי
+
+Nature : personne · peuple

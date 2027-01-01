@@ -25,3 +25,5 @@
 ## Source
 
 2792 · חֶרֶשׁ
+
+Nature : personne

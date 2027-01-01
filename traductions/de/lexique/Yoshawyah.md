@@ -1,4 +1,4 @@
-# Yōshawyāh
+# YōshawYāh
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Yōshawyāh* / יוֹשַׁוְיָה). Man weiß nicht, was dieser Name bedeutet. Er endet auf *Yāh*, eine Kurzform von **YHWH**.
+(*YōshawYāh* / יוֹשַׁוְיָה). Man weiß nicht, was dieser Name bedeutet. Er endet auf *Yāh*, eine Kurzform von **YHWH**.
 
 ## Der zweite Sohn von ʾÈlnāʿam
 
-Yōshawyāh ist mit seinem Bruder [[Yerivay|Yəřīvay]] gekommen, um für [[Dawid|Dāwid]] zu kämpfen. Ihr Vater heißt [[ʾElnaʿam|ʾÈlnāʿam]]. Die Liste der starken Männer stellt sie zwischen einen [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] mit einem seltsamen Beinamen und einen Mann aus [[Moʾav|Mōʾāv]] (*1. Chronik* 11:46).
+YōshawYāh ist mit seinem Bruder [[Yerivay|Yəřīvay]] gekommen, um für [[Dawid|Dāwid]] zu kämpfen. Ihr Vater heißt [[ʾElnaʿam|ʾÈlnāʿam]]. Die Liste der starken Männer stellt sie zwischen einen [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl]] mit einem seltsamen Beinamen und einen Mann aus [[Moʾav|Mōʾāv]] (*1. Chronik* 11:46).
 
-Den Namen von Yōshawyāh gibt es sonst nirgends. Seine Bedeutung ist verloren. Sein Dorf auch: Für die beiden Brüder gibt der Vers nur den Vater an.
+Den Namen von YōshawYāh gibt es sonst nirgends. Seine Bedeutung ist verloren. Sein Dorf auch: Für die beiden Brüder gibt der Vers nur den Vater an.
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Der Bruder: [[Yerivay|Yəřīvay]].
 ## Source
 
 3145 · יוֹשַׁוְיָה
+
+Nature : personne

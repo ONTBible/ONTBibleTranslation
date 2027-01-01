@@ -36,3 +36,5 @@ Two other people bear it.
 — · צוּר
 
 Several people bear this name; the number 6698 belongs to all of them.
+
+Nature : personne

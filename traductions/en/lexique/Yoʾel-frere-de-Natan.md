@@ -1,4 +1,4 @@
-# Yōʾél, brother of Nāthān
+# YōʾÉl, brother of Nāthān
 
 ## Pronunciation
 
@@ -8,13 +8,13 @@
 
 ## The **Shém**
 
-(*Yōʾél* / יוֹאֵל) means “**YHWH** is God”. *Yō* is a short form of **YHWH**.
+(*YōʾÉl* / יוֹאֵל) means “**YHWH** is God”. *Yō* is a short form of **YHWH**.
 
 ## A man introduced by his brother
 
-Usually, a fighter is named with his father or his village. Yōʾél is “*brother of [[Natan-de-Tsovah|Nāthān]]*” (*1 Chronicles* 11:38). [[Natan-de-Tsovah|Nāthān]] must have been better known than he was.
+Usually, a fighter is named with his father or his village. YōʾÉl is “*brother of [[Natan-de-Tsovah|Nāthān]]*” (*1 Chronicles* 11:38). [[Natan-de-Tsovah|Nāthān]] must have been better known than he was.
 
-The list in *2 Samuel* 23:36 says something else in this place: “[[Yigʾal-fils-de-Natan|Yigʾāl]]*, son of [[Natan-de-Tsovah|Nāthān]], of [[Tsovah|Tsovāh]]*”. [[Tsovah|Tsovāh]] is a foreign country, in the north. Yōʾél and [[Yigʾal-fils-de-Natan|Yigʾāl]] look alike in Hebrew: יואל and יגאל. Brother or son, he is probably the same man, one of [[Dawid|Dāwid]]'s strong men.
+The list in *2 Samuel* 23:36 says something else in this place: “[[Yigʾal-fils-de-Natan|Yigʾāl]]*, son of [[Natan-de-Tsovah|Nāthān]], of [[Tsovah|Tsovāh]]*”. [[Tsovah|Tsovāh]] is a foreign country, in the north. YōʾÉl and [[Yigʾal-fils-de-Natan|Yigʾāl]] look alike in Hebrew: יואל and יגאל. Brother or son, he is probably the same man, one of [[Dawid|Dāwid]]'s strong men.
 
 ## See also
 
@@ -24,19 +24,19 @@ Brother: [[Natan-de-Tsovah|Nāthān]].
 
 Thirteen other people bear it.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél of the family of Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, leader in the tribe of Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, leader in the tribe of Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, leader of the sons of Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, son of Pədāyāhū]]
-- [[Yoʾel|Yōʾél, son of Pəthūʾél]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, son of Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, son of Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, son of Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, son of ʿĂzařyāhū]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, keeper of the treasuries with Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, father of Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, father of Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl of the family of Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, leader in the tribe of Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, leader in the tribe of Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, leader of the sons of Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, son of PədāYāhū]]
+- [[Yoʾel|YōʾÉl, son of PəthūʾÉl]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, son of ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, son of YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, son of Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, son of ʿĂzařYāhū]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, keeper of the treasuries with Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, father of Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, father of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Thirteen other people bear it.
 — · יוֹאֵל
 
 Several people bear this name; the number 3100 belongs to all of them.
+
+Nature : personne

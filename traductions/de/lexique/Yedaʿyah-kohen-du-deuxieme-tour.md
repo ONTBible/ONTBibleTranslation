@@ -1,4 +1,4 @@
-# Yədaʿyāh, kohén der zweiten Dienstabteilung
+# YədaʿYāh, kohén der zweiten Dienstabteilung
 
 ## Aussprache
 
@@ -10,25 +10,25 @@
 
 ## Der **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה) bedeutet „Yāh hat gekannt“. Yāh ist eine Kurzform von **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה) bedeutet „Yāh hat gekannt“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Das zweite Los
 
-[[Dawid|Dāwid]] teilt die **kohănīm**, die am Altar dienen, in vierundzwanzig Gruppen. Jede kommt, wenn sie an der Reihe ist. Um die Reihenfolge festzulegen, wirft man das Los. Der erste gezogene Name ist [[Yehoyariv|Yəhōyāřīv]]. Yədaʿyāh ist der zweite (*1. Chronik* 24:7).
+[[Dawid|Dāwid]] teilt die **kohănīm**, die am Altar dienen, in vierundzwanzig Gruppen. Jede kommt, wenn sie an der Reihe ist. Um die Reihenfolge festzulegen, wirft man das Los. Der erste gezogene Name ist [[Yehoyariv|Yəhōyāřīv]]. YədaʿYāh ist der zweite (*1. Chronik* 24:7).
 
 ## Neunhundertdreiundsiebzig
 
-Jahrhunderte vergehen. Das Haus von **YHWH** wird verbrannt, und das Volk wird nach [[Bavel|Bāvèl]] geführt. Als ein Teil zurückkommt, zählt man die Familien. Der Name Yədaʿyāh ist immer noch da, an der Spitze der **kohănīm**: „*die Söhne von Yədaʿyāh, vom Haus von Yéshūaʿ: neunhundertdreiundsiebzig*“ (*Esra* 2:36).
+Jahrhunderte vergehen. Das Haus von **YHWH** wird verbrannt, und das Volk wird nach [[Bavel|Bāvèl]] geführt. Als ein Teil zurückkommt, zählt man die Familien. Der Name YədaʿYāh ist immer noch da, an der Spitze der **kohănīm**: „*die Söhne von YədaʿYāh, vom Haus von Yéshūaʿ: neunhundertdreiundsiebzig*“ (*Esra* 2:36).
 
-Dieselbe Zahl steht in einem zweiten Buch (*Nehemia* 7:39). Vier Familien von **kohănīm** werden an jenem Tag gezählt. Die von Yədaʿyāh ist die kleinste der vier.
+Dieselbe Zahl steht in einem zweiten Buch (*Nehemia* 7:39). Vier Familien von **kohănīm** werden an jenem Tag gezählt. Die von YədaʿYāh ist die kleinste der vier.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh, das letzte der zweiundzwanzig Oberhäupter]]
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, Sohn von Yōyāřīv]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, der für die Kronen gibt]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh, das letzte der zweiundzwanzig Oberhäupter]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, Sohn von Yōyāřīv]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, der für die Kronen gibt]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יְדַעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3048 gehört ihnen allen.
+
+Nature : personne

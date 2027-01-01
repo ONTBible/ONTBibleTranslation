@@ -15,7 +15,7 @@
 
 ## Damit man sich nicht im Mann irrt
 
-Ein junger **nāvīʾ** bricht heimlich nach [[Ramot-Gilʿad|Řāmoth Gilʿād]] auf, ein Fläschchen Öl in der Hand. Er soll es einem Befehlshaber des Heeres auf den Kopf gießen und ihn zum **mèlèkh** von [[Yisraʾel|Yisřāʾél]] machen. [[ʾElishaʿ|ʾĔlīshāʿ]] sagt ihm genau, wen er suchen soll: „[[Yehuʾ|Yéhūʾ]]*, Sohn von Yəhōshāfāt, Sohn von [[Nimshi|Nimshī]]*“ (*2. Könige* 9:2).
+Ein junger **nāvīʾ** bricht heimlich nach [[Ramot-Gilʿad|Řāmoth Gilʿād]] auf, ein Fläschchen Öl in der Hand. Er soll es einem Befehlshaber des Heeres auf den Kopf gießen und ihn zum **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] machen. [[ʾElishaʿ|ʾĔlīshāʿ]] sagt ihm genau, wen er suchen soll: „[[Yehuʾ|Yéhūʾ]]*, Sohn von Yəhōshāfāt, Sohn von [[Nimshi|Nimshī]]*“ (*2. Könige* 9:2).
 
 Der Name des Vaters kehrt wieder, als [[Yehuʾ|Yéhūʾ]] gegen seinen **mèlèkh** [[Yoram-fils-de-ʾAḥʾav|Yōřām]] zu den Waffen greift (*2. Könige* 9:14). An anderen Stellen überspringt das Buch eine Generation und sagt nur „[[Yehuʾ|Yéhūʾ]], Sohn von [[Nimshi|Nimshī]]“, wie in *2. Könige* 9:20. Yəhōshāfāt kommt nur in diesen beiden Versen vor.
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · יְהוֹשָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 3092 gehört ihnen allen.
+
+Nature : personne

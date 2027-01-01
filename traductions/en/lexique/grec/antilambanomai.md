@@ -10,7 +10,7 @@ You grab hold of a rope. You take a task in hand. The verb (*antilambanomai* / �
 
 The Septuagint, the Greek translation of the Hebrew Bible, sets it opposite several Hebrew verbs, none of which stands out. They mean “hold firm”, “grasp”, “support”, “carry”.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] says that **ʾĔlohīm** “antelabeto [[Yisraʾel|Yisřāʾél]], *his servant*” (*Luke* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] shows his hands to the elders of [[Efesos]]. They have worked for him and for his companions, and “*it is by toiling like this that one must* antilambanesthai *the weak*” (*Acts of the Apostles* 20:35).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] says that **ʾĔlohīm** “antelabeto [[Yisraʾel|YisřāʾÉl]], *his servant*” (*Luke* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] shows his hands to the elders of [[Efesos]]. They have worked for him and for his companions, and “*it is by toiling like this that one must* antilambanesthai *the weak*” (*Acts of the Apostles* 20:35).
 
 The third use can be understood in two ways. In *1 Timothy* 6:2, the masters who are *antilambanomenoi* of the good work may be those who benefit from it, or those who devote themselves to it.
 

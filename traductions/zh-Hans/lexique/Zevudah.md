@@ -13,17 +13,17 @@
 
 （*Zəvūdāh* / זְבוּדָה）（泽武¯达¯°）。这个名字大概来自动词 *zāvad*，送礼物。[[Leʾah|Léʾāh]]（莱阿¯°）生下一个儿子的时候用过这个词：“*ʾĔlohīm（艾˘罗熙¯姆）送了我一份好礼物*”（*创世记* 30:20）。
 
-## Yoʾshiyyāhū（约′席伊雅¯胡¯）的另一个妻子
+## YoʾshiYYāhū（约′席伊雅¯胡¯）的另一个妻子
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的儿子，至少出自两个女人。Zəvūdāh（泽武¯达¯°）是 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）的母亲（*列王纪下* 23:36）。另一个女人 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒），是 [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）的母亲。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的儿子，至少出自两个女人。Zəvūdāh（泽武¯达¯°）是 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）的母亲（*列王纪下* 23:36）。另一个女人 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒），是 [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）的母亲。
 
 父亲死后，百姓先选了 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒）的一个儿子。[[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王把他撤掉，立了 Zəvūdāh（泽武¯达¯°）的儿子。两位母亲心里怎么想，文本一个字也没有说。
 
 ## 另见
 
-家人：父亲 [[Pedayah-pere-de-Zevudah|Pədāyāh]]（珀达¯雅¯°）。
+家人：父亲 [[Pedayah-pere-de-Zevudah|PədāYāh]]（珀达¯雅¯°）。
 
-**ʾīsh**（以¯什）：[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
+**ʾīsh**（以¯什）：[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）。
 
 儿子：[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）。
 
@@ -36,3 +36,5 @@
 ## Source
 
 2080 · זְבוּדָה
+
+Nature : personne

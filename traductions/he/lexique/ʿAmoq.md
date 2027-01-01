@@ -26,3 +26,5 @@
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

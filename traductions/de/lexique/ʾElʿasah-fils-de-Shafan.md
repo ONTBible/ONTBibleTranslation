@@ -15,17 +15,17 @@
 
 ## Ein Brief im Gepäck
 
-Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] schickt ʾÈlʿāsāh mit [[Gemaryah|Gəmařyāh]] nach [[Bavel|Bāvèl]], zu [[Nevukhadnettsar|Nəvūkhadnètstsař]]. [[Yirmeyahu|Yiřməyāhū]] nutzt die Reise. Er gibt ihnen einen Brief mit für die Leute aus [[Yehudah|Yəhūdāh]], die man schon dorthin gebracht hat (*Jeremia* 29:3).
+Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] schickt ʾÈlʿāsāh mit [[Gemaryah|GəmařYāh]] nach [[Bavel|Bāvèl]], zu [[Nevukhadnettsar|Nəvūkhadnètstsař]]. [[Yirmeyahu|YiřməYāhū]] nutzt die Reise. Er gibt ihnen einen Brief mit für die Leute aus [[Yehudah|Yəhūdāh]], die man schon dorthin gebracht hat (*Jeremia* 29:3).
 
 Der Brief überrascht. Baut Häuser, pflanzt Gärten, verheiratet eure Kinder. Sucht den **shālōm** der Stadt, in der ihr seid, das heißt, dass ihr nichts fehlt.
 
-Der Vater von ʾÈlʿāsāh, wenn es wirklich der Schreiber [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] ist, hat mehrere Söhne am Hof, und auch zwei andere von ihnen verteidigen [[Yirmeyahu|Yiřməyāhū]] oder sein Buch.
+Der Vater von ʾÈlʿāsāh, wenn es wirklich der Schreiber [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] ist, hat mehrere Söhne am Hof, und auch zwei andere von ihnen verteidigen [[Yirmeyahu|YiřməYāhū]] oder sein Buch.
 
 ## Siehe auch
 
 Das Haus: [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], der Vater.
 
-Die Brüder: [[ʾAḥiqam|ʾĂḥīqām]] und [[Gemaryahu|Gəmařyāhū]].
+Die Brüder: [[ʾAḥiqam|ʾĂḥīqām]] und [[Gemaryahu|GəmařYāhū]].
 
 ## Derselbe Name
 
@@ -46,3 +46,5 @@ Drei weitere Personen tragen ihn.
 — · אֶלְעָשָׂה
 
 Mehrere Personen tragen diesen Namen; die Nummer 501 gehört ihnen allen.
+
+Nature : personne

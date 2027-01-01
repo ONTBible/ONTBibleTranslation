@@ -1,4 +1,4 @@
-# Zəkhařyāh, fils de Yōnāthān
+# ZəkhařYāh, fils de Yōnāthān
 
 ## Prononciation
 
@@ -11,41 +11,41 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Une trompette sur la muraille
 
-Le premier cortège marche en haut du mur. Des fils de **kohănīm** le suivent « *avec des trompettes* », et Zəkhařyāh est leur premier nom (*Néhémie* 12:35). Avec lui vont huit musiciens avec les instruments de [[Dawid|Dāwid]].
+Le premier cortège marche en haut du mur. Des fils de **kohănīm** le suivent « *avec des trompettes* », et ZəkhařYāh est leur premier nom (*Néhémie* 12:35). Avec lui vont huit musiciens avec les instruments de [[Dawid|Dāwid]].
 
-Ses ancêtres sont donnés sur six générations, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. C'est étonnant, car les fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sont des chanteurs et non des **kohănīm**. Il faut peut-être comprendre qu'il marchait à la suite des trompettes, en tête des musiciens. Dans la maison de Dieu, un [[Zekharyah-joueur-de-trompette-à-la-fête|second Zəkhařyāh]] sonnera à son tour (*Néhémie* 12:41).
+Ses ancêtres sont donnés sur six générations, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. C'est étonnant, car les fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sont des chanteurs et non des **kohănīm**. Il faut peut-être comprendre qu'il marchait à la suite des trompettes, en tête des musiciens. Dans la maison de Dieu, un [[Zekharyah-joueur-de-trompette-à-la-fête|second ZəkhařYāh]] sonnera à son tour (*Néhémie* 12:41).
 
 ## Voir aussi
 
 Sa maison : [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]] son père.
 
-Ses frères : [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] et [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Ses frères : [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] et [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Le même nom
 
 17 autres personnes le portent.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh de la famille d'ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la famille de Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh de la famille de ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, chef sous Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, envoyé vers ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, fils d'ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, fils de Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, fils de Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, fils de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, fils de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, fils du Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, joueur de trompette à la fête]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, le nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, père d'ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, père de Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, surveillant du chantier du Temple]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh de la famille d'ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la famille de Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh de la famille de ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, chef sous Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, envoyé vers ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, fils d'ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, fils de Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, fils de Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, fils de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, fils de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, fils du Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, joueur de trompette à la fête]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, le nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, père d'ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, père de Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, surveillant du chantier du Temple]]
 
 ## D'où nous le savons
 
@@ -59,3 +59,5 @@ Ses frères : [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzar�
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

@@ -47,3 +47,5 @@
 ## Source
 
 1537 · גִּלְגָּל
+
+Nature : lieu

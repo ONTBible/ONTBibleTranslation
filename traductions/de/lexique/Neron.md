@@ -28,3 +28,5 @@ G2541 · Καῖσαρ
 G4575 · Σεβαστός
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νέρων.
+
+Nature : personne

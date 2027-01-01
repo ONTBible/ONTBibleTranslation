@@ -69,4 +69,4 @@ Auch in der *Tōřāh* ist es gerade [[Bilʿam|Bilʿām]], der den Namen *Shadda
 
 410 + 7706 · אֵל שַׁדַּי
 
-Nature : mot
+Nature : nom divin

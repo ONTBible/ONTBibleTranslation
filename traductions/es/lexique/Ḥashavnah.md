@@ -15,7 +15,7 @@
 
 ## El primer nacido del rebaño
 
-Ḥăshavnāh es el trigésimo séptimo de los jefes del pueblo, entre [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] y [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh]] (*Nehemías* 10:26 (10:25)). Solo se lo nombra aquí.
+Ḥăshavnāh es el trigésimo séptimo de los jefes del pueblo, entre [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] y [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh]] (*Nehemías* 10:26 (10:25)). Solo se lo nombra aquí.
 
 Con los demás, se compromete por sus hijos y por sus animales. Los primeros nacidos, incluidos los de las vacas y las ovejas, serán presentados en la casa de Dios, a los **kohănīm** que sirven en ella (*Nehemías* 10:37 (10:36)).
 
@@ -28,3 +28,5 @@ Con los demás, se compromete por sus hijos y por sus animales. Los primeros nac
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

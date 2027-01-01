@@ -15,7 +15,7 @@
 
 ## 杀死巨人的侄子
 
-他的父亲 [[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）是 [[Dawid|Dāwid]]（达¯威德）的兄弟。在 [[Gat|Gath]]（加思），有[[L-homme-immense-de-Gat|一个身材极高大的人]]，每只手、每只脚都有六个指头，他辱骂 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）。打倒他的就是 Yəhōnāthān（耶荷¯纳¯撒¯恩；*撒母耳记下* 21:21；*历代志上* 20:7）。
+他的父亲 [[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）是 [[Dawid|Dāwid]]（达¯威德）的兄弟。在 [[Gat|Gath]]（加思），有[[L-homme-immense-de-Gat|一个身材极高大的人]]，每只手、每只脚都有六个指头，他辱骂 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）。打倒他的就是 Yəhōnāthān（耶荷¯纳¯撒¯恩；*撒母耳记下* 21:21；*历代志上* 20:7）。
 
 这一幕让人想起另一幕。他的叔叔 [[Dawid|Dāwid]]（达¯威德）年纪还很小的时候，也回应过 [[Gat|Gath]]（加思）另一个巨人的辱骂，那是 [[Golyat|Golyāth]]（戈勒雅¯思）。
 
@@ -36,10 +36,10 @@
 另有六个人也叫这个名字。
 
 - [[Yehonatan|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shāʾūl（沙¯乌¯勒）的儿子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Shəmaʿyāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|ShəmaʿYāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（耶荷¯纳¯撒¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（耶荷¯纳¯撒¯恩），Géřəshom（盖叻硕姆）的儿子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的儿子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（耶荷¯纳¯撒¯恩），文士]]
 
 ## 我们从哪里知道
@@ -54,3 +54,5 @@
 — · יְהוֹנָתָן
 
 叫这个名字的不止一个人；编号 3083 是他们共用的。
+
+Nature : personne

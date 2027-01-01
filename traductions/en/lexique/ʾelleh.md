@@ -21,7 +21,7 @@ In Hebrew, it begins with *ʾéllèh tōlədoth*, “these are the begettings of
 - the **shāmayim** and the **ʾèřèts** (2:4);
 - [[Noaḥ]] (6:9), then his sons (10:1);
 - [[Shem-fils-de-Noaḥ|Shém]] (11:10), then [[Tèřaḥ]] (11:27);
-- [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), then [[Yitsḥāq]] (25:19);
+- [[Yishmaʿeʾl|YishmāʿÉʾl]] (25:12), then [[Yitsḥāq]] (25:19);
 - [[ʿEsaw|ʿÉsāw]], twice (36:1 and 36:9);
 - [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 

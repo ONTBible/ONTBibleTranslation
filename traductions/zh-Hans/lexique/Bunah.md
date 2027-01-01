@@ -13,13 +13,13 @@
 
 ## 第二个儿子
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的长子。在他家里，Būnāh（布¯纳¯°）紧跟在长子 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）后面（*历代志上* 2:25）。[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）的孩子，两节以后就列出了名字。说到 Būnāh（布¯纳¯°），名单就停在他这里，没有说他有没有儿子。整本圣经里，他的名字只在这一处能读到。
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）是 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）的长子。在他家里，Būnāh（布¯纳¯°）紧跟在长子 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）后面（*历代志上* 2:25）。[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）的孩子，两节以后就列出了名字。说到 Būnāh（布¯纳¯°），名单就停在他这里，没有说他有没有儿子。整本圣经里，他的名字只在这一处能读到。
 
 ## 另见
 
-家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）。
+家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[ʾOren|ʾOřèn]]（奥咧恩）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@
 ## Source
 
 946 · בּוּנָה
+
+Nature : personne

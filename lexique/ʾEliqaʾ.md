@@ -26,3 +26,5 @@ L'autre liste de ces combattants, dans le premier livre des *Chroniques*, nomme 
 ## Source
 
 470 · אֱלִיקָא
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəfatyāhū, Bogenschütze aus Binyāmin
+# ShəfatYāhū, Bogenschütze aus Binyāmin
 
 ## Aussprache
 
@@ -11,20 +11,20 @@
 
 ## Der **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) bedeutet „Yāhū hat gerichtet“, er hat seine Entscheidung gefällt. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) bedeutet „Yāhū hat gerichtet“, er hat seine Entscheidung gefällt. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Ein Beiname, den man auf zwei Arten liest
 
 Von den fünf Männern aus [[Binyamin|Binyāmin]], die der Vers nennt, hat nur er einen Beinamen (*1. Chronik* 12:6 (12:5)). Aber er wird so geschrieben und anders gelesen: *Ḥařīfī* oder *Ḥařūfī*. Vielleicht ist es der Name einer Familie. Tatsächlich findet man „*Söhne von [[Ḥarif|Ḥāřīf]]*“ bei der Rückkehr aus [[Bavel|Bāvèl]] (*Nehemia* 7:24).
 
-Shəfatyāhū kommt mit [[Shemaryahu|Shəmařyāhū]], der direkt vor ihm genannt wird, nach [[Tsiqlag|Tsīqəlag]].
+ShəfatYāhū kommt mit [[Shemaryahu|ShəmařYāhū]], der direkt vor ihm genannt wird, nach [[Tsiqlag|Tsīqəlag]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū, Sohn von Maʿăkhāh]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū, Sohn von Yəhōshāfāt]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū, Sohn von Maʿăkhāh]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū, Sohn von Yəhōshāfāt]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁפַטְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

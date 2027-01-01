@@ -1,4 +1,4 @@
-# ʿĂsāyāh, servant of Yoʾshiyyāhū
+# ʿĂsāYāh, servant of YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -10,28 +10,28 @@
 
 ## The **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## The servant of the mèlèkh
 
-ʿĂsāyāh has no father in the text. He has a title: “*servant of the **mèlèkh***” (*2 Kings* 22:12). He is not necessarily a household servant. This title also names a trusted man, close to the king.
+ʿĂsāYāh has no father in the text. He has a title: “*servant of the **mèlèkh***” (*2 Kings* 22:12). He is not necessarily a household servant. This title also names a trusted man, close to the king.
 
-He is the last of the five men whom [[Yoʾshiyyahu|Yoʾshiyyāhū]] sends after the reading of the book that was found. The others are a **kohén**, a scribe, and two men introduced by their father's name.
+He is the last of the five men whom [[Yoʾshiyyahu|YoʾshiYYāhū]] sends after the reading of the book that was found. The others are a **kohén**, a scribe, and two men introduced by their father's name.
 
 ## In the second quarter
 
 The five go to find [[Ḥuldah|Ḥuldāh]] at her home, in the second quarter of [[Yerushalayim|Yəřūshālayim]], and speak to her (*2 Kings* 22:14). She gives them the answer of **YHWH**, and they carry it to the **mèlèkh**.
 
-*2 Chronicles* 34:20 gives the same list, with ʿĂsāyāh in the same place. He is not named after that day.
+*2 Chronicles* 34:20 gives the same list, with ʿĂsāYāh in the same place. He is not named after that day.
 
 ## The same name
 
 Four other people bear it.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh of the tribe of Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, eldest of the Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, leader of the sons of Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, son of Ḥaggiyyāh]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh of the tribe of Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, eldest of the Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, leader of the sons of Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, son of ḤaggiYYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · עֲשָׂיָה
 
 Several people bear this name; the number 6222 belongs to all of them.
+
+Nature : personne

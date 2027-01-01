@@ -1,4 +1,4 @@
-# Ḥăshavyāh, son of Qəmūʾél
+# ḤăshavYāh, son of QəmūʾÉl
 
 ## Pronunciation
 
@@ -11,26 +11,26 @@
 
 ## The **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
 
 ## Two leaders for Léwī
 
-Each tribe has its leader. The tribe of [[Lewi|Léwī]] has two. Ḥăshavyāh, son of [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], leads the tribe. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] leads separately the descendants of [[ʾAharon|ʾAhăřon]], the **kohănīm**, who serve at the altar (*1 Chronicles* 27:17). Another man of [[Lewi|Léwī]], with almost the same name, watches over the west of the [[Yarden|Yařdén]] in the same period (*1 Chronicles* 26:30). The text does not say whether he is the same.
+Each tribe has its leader. The tribe of [[Lewi|Léwī]] has two. ḤăshavYāh, son of [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl]], leads the tribe. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] leads separately the descendants of [[ʾAharon|ʾAhăřon]], the **kohănīm**, who serve at the altar (*1 Chronicles* 27:17). Another man of [[Lewi|Léwī]], with almost the same name, watches over the west of the [[Yarden|Yařdén]] in the same period (*1 Chronicles* 26:30). The text does not say whether he is the same.
 
 ## See also
 
-House: [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], the father.
+House: [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl]], the father.
 
 ## The same name
 
 Six other people bear it.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh of the family of Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, leader in Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, son of ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, son of Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, son of Mattanyāh]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, who came from Kāsifyāʾ]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh of the family of ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, leader in Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, son of ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, son of Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, son of MattanYāh]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, who came from Kāsifyāʾ]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Six other people bear it.
 — · חֲשַׁבְיָה
 
 Several people bear this name; the number 2811 belongs to all of them.
+
+Nature : personne

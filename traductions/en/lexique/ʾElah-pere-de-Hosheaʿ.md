@@ -13,13 +13,13 @@
 
 ## The father of the last king
 
-ʾÉlāh has a son, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. This son kills the **mèlèkh** [[Peqaḥ|Pèqaḥ]] and reigns over [[Yisraʾel|Yisřāʾél]] in his place (*2 Kings* 15:30). He will be the last to reign at [[Shomron|Shoməřōn]].
+ʾÉlāh has a son, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. This son kills the **mèlèkh** [[Peqaḥ|Pèqaḥ]] and reigns over [[Yisraʾel|YisřāʾÉl]] in his place (*2 Kings* 15:30). He will be the last to reign at [[Shomron|Shoməřōn]].
 
-The father's name goes with the son in the official dates. It opens the account of his reign (*2 Kings* 17:1). It is then used to date the reign of [[Ḥizqiyyahu|Ḥizqiyyāhū]], in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 18:1).
+The father's name goes with the son in the official dates. It opens the account of his reign (*2 Kings* 17:1). It is then used to date the reign of [[Ḥizqiyyahu|ḤizqiYYāhū]], in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 18:1).
 
 ## The last mention
 
-We read “[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], son of ʾÉlāh” one last time when the army of [[ʾAssur|ʾAshshūř]] goes up against [[Shomron|Shoməřōn]] and surrounds it (*2 Kings* 18:9). The siege lasts three years. Nothing is said of ʾÉlāh's life, or of his tribe. Another [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] had reigned over [[Yisraʾel|Yisřāʾél]], long before: the text makes no link between them.
+We read “[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], son of ʾÉlāh” one last time when the army of [[ʾAssur|ʾAshshūř]] goes up against [[Shomron|Shoməřōn]] and surrounds it (*2 Kings* 18:9). The siege lasts three years. Nothing is said of ʾÉlāh's life, or of his tribe. Another [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] had reigned over [[Yisraʾel|YisřāʾÉl]], long before: the text makes no link between them.
 
 ## See also
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · אֵלָה
 
 Several people bear this name; the number 425 belongs to all of them.
+
+Nature : personne

@@ -36,3 +36,5 @@ Der Felsen gegenüber: [[Botsets|Bōtséts]]. Der Ort des Kampfes: [[Mikhmas|Mik
 ## Source
 
 5573 · סֶנֶּה
+
+Nature : lieu

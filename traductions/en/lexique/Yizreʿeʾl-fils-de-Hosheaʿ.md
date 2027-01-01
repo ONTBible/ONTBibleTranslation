@@ -1,4 +1,4 @@
-# Yizřəʿèʾl, son of Hōshéaʿ
+# YizřəʿÈʾl, son of Hōshéaʿ
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. It is also that of a town and its valley.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. It is also that of a town and its valley.
 
 ## A name stained with blood, then with wheat
 
-[[Hosheaʿ|Hōshéaʿ]] has a first son, and **YHWH** chooses his name. At [[Yizreʿeʾl|Yizřəʿèʾl]], the army commander [[Yehuʾ|Yéhūʾ]] had killed the whole house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 10:11). That blood will be demanded from his descendants, who are still reigning (*Hosea* 1:4). The child bears the name of the place.
+[[Hosheaʿ|Hōshéaʿ]] has a first son, and **YHWH** chooses his name. At [[Yizreʿeʾl|YizřəʿÈʾl]], the army commander [[Yehuʾ|Yéhūʾ]] had killed the whole house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 10:11). That blood will be demanded from his descendants, who are still reigning (*Hosea* 1:4). The child bears the name of the place.
 
-Further on, the same name recovers its meaning of sowing. The earth will answer the wheat, the wine and the oil, “*and they shall answer Yizřəʿèʾl*”. Then **YHWH** promises: “*I will sow her for myself in the land*” (*Hosea* 2:24-25, that is, 2:22-23 in English Bibles).
+Further on, the same name recovers its meaning of sowing. The earth will answer the wheat, the wine and the oil, “*and they shall answer YizřəʿÈʾl*”. Then **YHWH** promises: “*I will sow her for myself in the land*” (*Hosea* 2:24-25, that is, 2:22-23 in English Bibles).
 
 ## See also
 
@@ -29,7 +29,7 @@ Brothers and sisters: [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] and [[Loʾ-ʿAmmi|Lo�
 
 One other person bears it.
 
-- [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl of ʿÉtām]]
+- [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl of ʿÉtām]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · יִזְרְעֶאל
 
 Several people bear this name; the number 3157 belongs to all of them.
+
+Nature : personne

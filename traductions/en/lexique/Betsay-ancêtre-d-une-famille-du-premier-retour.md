@@ -18,7 +18,7 @@ The family of Bétsāy returns from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubb
 
 One other person bears it.
 
-- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy, leader of the people under Nəḥèmyāh]]
+- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -32,3 +32,5 @@ One other person bears it.
 — · בֵּצָי
 
 Several people bear this name; the number 1209 belongs to all of them.
+
+Nature : personne

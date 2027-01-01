@@ -41,3 +41,5 @@ One other person bears it.
 — · רְחֹב
 
 Several people bear this name; the number 7340 belongs to all of them.
+
+Nature : personne

@@ -42,3 +42,5 @@ Tařshīsh（タㇽシーㇱ）は、[[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（�
 — · תַּרְשִׁישׁ
 
 この名を持つ人は何人もいます。8659番は、その全員に共通の番号です。
+
+Nature : personne

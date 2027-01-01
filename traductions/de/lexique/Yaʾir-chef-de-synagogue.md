@@ -66,3 +66,5 @@ Drei weitere Personen tragen ihn.
 G2383 · Ἰάϊρος
 
 Die Wörterbücher führen diesen Namen unter der Nummer 2971: Sechs seiner neun Stellen meinen Yāʾīř, Sohn von Mənashshèh. Der Synagogenvorsteher kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus dem Griechischen, Ἰάϊρος. Die Gleichsetzung mit *Yāʾīř* ist die übliche Lesung, aber das Griechische unterscheidet Alef und Ajin nicht, und *Yāʿīř*, er wird wecken, bleibt möglich.
+
+Nature : personne

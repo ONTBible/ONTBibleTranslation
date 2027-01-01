@@ -37,7 +37,7 @@ Mūshī（穆¯席¯）有个后代在 **YHWH** 的帐幕前唱歌：他就是 [
 
 家人：父亲 [[Merari|Məřāřī]]（默喇¯哩¯）。
 
-兄弟：[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）和 [[Yaʿaziyyahu|Yaʿăziyyāhū]]（雅亚˘济伊雅¯胡¯）。
+兄弟：[[Maḥli-fils-de-Merari|Maḥlī]]（玛合利¯）和 [[Yaʿaziyyahu|YaʿăziYYāhū]]（雅亚˘济伊雅¯胡¯）。
 
 儿女：[[Maḥli-fils-de-Mushi|Maḥlī]]（玛合利¯）、[[ʿEder-fils-de-Mushi|ʿÉdèř]]（蔼戴尔）和 [[Yerimot-fils-de-Mushi|Yəřīmōth]]（耶哩¯摩¯思）。
 
@@ -50,3 +50,5 @@ Mūshī（穆¯席¯）有个后代在 **YHWH** 的帐幕前唱歌：他就是 [
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

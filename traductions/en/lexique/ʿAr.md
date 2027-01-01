@@ -13,7 +13,7 @@
 
 ## A land not to be touched
 
-ʿĀř is in [[Moʾav|Mōʾāv]], east of the Dead Sea, near the torrent of the [[ʾArnon|ʾAřnōn]]. When [[Yisraʾel|Yisřāʾél]] draws near, at the end of the desert, **YHWH** tells [[Mosheh|Moshèh]] not to attack. This land already has a master: “*It is to the sons of [[Lot|Lōt]] that I have given ʿĀř*” (*Deuteronomy* 2:9). The people pass by without fighting.
+ʿĀř is in [[Moʾav|Mōʾāv]], east of the Dead Sea, near the torrent of the [[ʾArnon|ʾAřnōn]]. When [[Yisraʾel|YisřāʾÉl]] draws near, at the end of the desert, **YHWH** tells [[Mosheh|Moshèh]] not to attack. This land already has a master: “*It is to the sons of [[Lot|Lōt]] that I have given ʿĀř*” (*Deuteronomy* 2:9). The people pass by without fighting.
 
 ## What the songs say
 
@@ -39,3 +39,5 @@ The land: [[Moʾav|Mōʾāv]]. Its ancestor: [[Lot|Lōt]]. The torrent: the [[ʾ
 ## Source
 
 6144 · עָר
+
+Nature : lieu

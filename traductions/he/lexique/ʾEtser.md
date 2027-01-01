@@ -40,3 +40,5 @@
 ## Source
 
 687 · אֵצֶר
+
+Nature : personne

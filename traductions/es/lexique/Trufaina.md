@@ -27,3 +27,5 @@ La nombran junto con [[Trufosa|Trufōsa]], cuyo nombre viene de la misma palabra
 G5170 · Τρύφαινα
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Τρύφαινα.
+
+Nature : personne

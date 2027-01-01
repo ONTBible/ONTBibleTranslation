@@ -1,4 +1,4 @@
-# Bunnī, jefe del pueblo bajo Nəḥèmyāh
+# Bunnī, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -22,7 +22,7 @@ Un hombre de [[Lewi|Léwī]] llamado [[Bunni-Lewi-sur-les-marches|Bunnī]] vive 
 Otras dos personas lo llevan.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī en los escalones]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī, padre de Ḥăshavyāh]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī, padre de ḤăshavYāh]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · בֻּנִּי
 
 Varias personas llevan este nombre; el número 1138 es el de todas ellas.
+
+Nature : personne

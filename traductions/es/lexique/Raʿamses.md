@@ -14,7 +14,7 @@
 
 ## Ladrillos para el Pařʿoh
 
-Los hijos de [[Yisraʾel|Yisřāʾél]] se han vuelto numerosos en [[Mitsrayim|Mitsřayim]], y el [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] se inquieta. Les pone encima jefes de trabajos forzados, para aplastarlos bajo las cargas. El pueblo trabaja: «*Y construyó ciudades de almacenes para [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pitom]] y Řaʿamsés*» (*Éxodo* 1:11).
+Los hijos de [[Yisraʾel|YisřāʾÉl]] se han vuelto numerosos en [[Mitsrayim|Mitsřayim]], y el [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] se inquieta. Les pone encima jefes de trabajos forzados, para aplastarlos bajo las cargas. El pueblo trabaja: «*Y construyó ciudades de almacenes para [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pitom]] y Řaʿamsés*» (*Éxodo* 1:11).
 
 Una ciudad de almacenes sirve para guardar el grano y las provisiones.
 
@@ -39,3 +39,5 @@ El que la hace construir: [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]].
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

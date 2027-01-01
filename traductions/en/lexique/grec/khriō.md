@@ -13,7 +13,7 @@ A hand moves over a surface and spreads something on it: perfumed oil on the ski
 
 The Hebrew Bible gave the word a different weight. In the Septuagint, the Greek translation of the Hebrew Bible, 35 uses out of 40 stand for (*māshaḥ* / מָשַׁח | *khriō* / χρίω), “to anoint”. Oil is poured on a **mèlèkh**, a **kohén** or a **nāvīʾ** to establish him in his office. *Khristos*, “the Anointed One”, comes from there.
 
-In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*The* **Řūaḥ** *of* **YHWH** *is upon me, because he has* ekhrisen *me*” (*Luke* 4:18). No oil is mentioned. [[Kefaʾ|Kéfāʾ]] says it another way: **ʾĔlohīm** anointed him “*with* **Řūaḥ ha-Qodèsh** *and with power*” (*Acts of the Apostles* 10:38).
+In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|YəshaʿYāhū]]: “*The* **Řūaḥ** *of* **YHWH** *is upon me, because he has* ekhrisen *me*” (*Luke* 4:18). No oil is mentioned. [[Kefaʾ|Kéfāʾ]] says it another way: **ʾĔlohīm** anointed him “*with* **Řūaḥ ha-Qodèsh** *and with power*” (*Acts of the Apostles* 10:38).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] extends the gesture to others: **ʾĔlohīm** “*makes us firm with you in the Anointed One and has* khrisas *us*” (*2 Corinthians* 1:21).
 

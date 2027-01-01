@@ -1,4 +1,4 @@
-# Tsidqiyyāh de la casa de Yəhōyāqīm
+# TsidqiYYāh de la casa de Yəhōyāqīm
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) significa «**YHWH** es justicia»: lo que es recto viene de él.
+(*TsidqiYYāh* / צִדְקִיָּה) significa «**YHWH** es justicia»: lo que es recto viene de él.
 
 ## «Su hijo», pero ¿de quién?
 
-El versículo es muy corto: «*Los hijos de [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|Yəkhonyāh]] su hijo, Tsidqiyyāh su hijo*» (*1 Crónicas* 3:16). El segundo «su» puede referirse a [[Yehoyaqim|Yəhōyāqīm]], o a [[Yehoyakhin|Yəkhonyāh]], que es otro nombre del rey [[Yehoyakhin|Yəhōyākhīn]].
+El versículo es muy corto: «*Los hijos de [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|YəkhonYāh]] su hijo, TsidqiYYāh su hijo*» (*1 Crónicas* 3:16). El segundo «su» puede referirse a [[Yehoyaqim|Yəhōyāqīm]], o a [[Yehoyakhin|YəkhonYāh]], que es otro nombre del rey [[Yehoyakhin|Yəhōyākhīn]].
 
-El último rey de [[Yehudah|Yəhūdāh]] se llama también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un libro lo hace tío de [[Yehoyakhin|Yəhōyākhīn]] (*2 Reyes* 24:17), otro su hermano (*2 Crónicas* 36:10). Si «hermano» es exacto, podría ser él. Si no, es un príncipe del que no se sabe nada.
+El último rey de [[Yehudah|Yəhūdāh]] se llama también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Un libro lo hace tío de [[Yehoyakhin|Yəhōyākhīn]] (*2 Reyes* 24:17), otro su hermano (*2 Crónicas* 36:10). Si «hermano» es exacto, podría ser él. Si no, es un príncipe del que no se sabe nada.
 
 ## Ver también
 
 Su casa: [[Yehoyakhin|Yəhōyākhīn]], su padre.
 
-Su hermano: [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Su hermano: [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh, nombrado después de Nəḥèmyāh]]
+- [[Tsidqiyyah-nomme-apres-Neḥemyah|TsidqiYYāh, nombrado después de NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · צִדְקִיָּה
 
 Varias personas llevan este nombre; el número 6667 es el de todas ellas.
+
+Nature : personne

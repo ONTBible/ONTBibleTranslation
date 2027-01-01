@@ -34,7 +34,7 @@ Le grec n'ajoute pas de terminaison. « Celui qui console » ne s'entend plus.
 
 La racine de son nom : **nāḥam**, et [[Noaḥ]].
 
-Le même **shém**, porté par un autre : [[Menaḥem-fils-de-Gadi|Mənaḥém]], roi de [[Yisraʾel|Yisřāʾél]] à [[Shomron|Shoməřōn]].
+Le même **shém**, porté par un autre : [[Menaḥem-fils-de-Gadi|Mənaḥém]], roi de [[Yisraʾel|YisřāʾÉl]] à [[Shomron|Shoməřōn]].
 
 ## Le même nom
 
@@ -54,3 +54,5 @@ Une autre personne le porte.
 G3127 · Μαναήν
 
 Il ne nous vient que du grec des *Gevurot*, Μαναήν ; le nom hébreu qu'on y reconnaît est celui-ci. Les dictionnaires rangent ce nom sous le numéro 4505, celui de Mənaḥém fils de Gadi, le seul que le texte hébreu nomme.
+
+Nature : personne

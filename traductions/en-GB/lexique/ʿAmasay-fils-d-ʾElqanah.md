@@ -11,11 +11,11 @@
 
 (*ʿĂmāsay* / עֲמָשַׂי). We do not know what this name means. It has been compared with a verb that means “to load a burden”, without certainty.
 
-## An ancestor of Shəmūʾél
+## An ancestor of ShəmūʾÉl
 
-ʿĂmāsay is from the tribe of [[Lewi|Léwī]], a son of [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chronicles* 6:10 (6:25)). The rest of his family leads to [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, then to that man's grandson, [[Heman-le-chanteur|Hémān]] the singer (*1 Chronicles* 6:18-20 (6:33-35)).
+ʿĂmāsay is from the tribe of [[Lewi|Léwī]], a son of [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chronicles* 6:10 (6:25)). The rest of his family leads to [[Shemuʾel|ShəmūʾÉl]], the **nāvīʾ**, then to that man's grandson, [[Heman-le-chanteur|Hémān]] the singer (*1 Chronicles* 6:18-20 (6:33-35)).
 
-The name comes back under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], in the same family. A certain [[Maḥat-fils-de-ʿAmasay|Maḥath]], “*son of ʿĂmāsay*”, then helps to purify the temple (*2 Chronicles* 29:12).
+The name comes back under the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], in the same family. A certain [[Maḥat-fils-de-ʿAmasay|Maḥath]], “*son of ʿĂmāsay*”, then helps to purify the temple (*2 Chronicles* 29:12).
 
 ## See also
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · עֲמָשַׂי
 
 Several people bear this name; the number 6022 belongs to all of them.
+
+Nature : personne

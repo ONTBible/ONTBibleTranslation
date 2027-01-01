@@ -1,4 +1,4 @@
-# Yaʿăsīʾél, der Mətsovāyāh
+# YaʿăsīʾÉl, der Mətsovāyāh
 
 ## Aussprache
 
@@ -10,19 +10,19 @@
 
 ## Der **Shém**
 
-(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) bedeutet „**ʾÉl** macht“, Gott handelt. Es kommt vom Verb *ʿāsāh*, „machen“.
+(*YaʿăsīʾÉl* / יַעֲשִׂיאֵל) bedeutet „**ʾÉl** macht“, Gott handelt. Es kommt vom Verb *ʿāsāh*, „machen“.
 
 ## Der allerletzte Name
 
-Die Liste der starken Männer von [[Dawid|Dāwid]] beginnt mit [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] und seiner Lanze. Sie endet mit Yaʿăsīʾél (*1. Chronik* 11:47). Als Einziger der drei Männer in diesem Vers hat er einen Beinamen, „*ha-[[Metsovayah|Mətsovāyāh]]*“. Das Wort ist dunkel. Man hat darin den Namen von [[Tsovah|Tsovāh]] gesucht, einem Land im Norden. Nichts ist sicher.
+Die Liste der starken Männer von [[Dawid|Dāwid]] beginnt mit [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] und seiner Lanze. Sie endet mit YaʿăsīʾÉl (*1. Chronik* 11:47). Als Einziger der drei Männer in diesem Vers hat er einen Beinamen, „*ha-[[Metsovayah|Mətsovāyāh]]*“. Das Wort ist dunkel. Man hat darin den Namen von [[Tsovah|Tsovāh]] gesucht, einem Land im Norden. Nichts ist sicher.
 
-Später befehligt ein [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] den Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 27:21). Von diesem kennt man den Vater, [[ʾAvner|ʾAvnéř]].
+Später befehligt ein [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl]] den Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 27:21). Von diesem kennt man den Vater, [[ʾAvner|ʾAvnéř]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél, Sohn von ʾAvnéř]]
+- [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl, Sohn von ʾAvnéř]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · יַעֲשִׂיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3300 gehört ihnen allen.
+
+Nature : personne

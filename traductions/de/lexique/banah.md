@@ -45,7 +45,7 @@ Das Deutsche hat einen Schlüssel dazu, im Wort „Haus“. Beim Haus Habsburg d
 
 Vielleicht spielt auch der Klang mit. *Bānāh*, bauen; *bén*, der Sohn; *bath*, die Tochter; *bayith*, das Haus: Das hört sich zusammengehörig an. Ob die Wörter wirklich verwandt sind, wissen die Gelehrten nicht sicher. Die Leute von [[Beit-Leḥem|Béth Lèḥèm]] hatten jedenfalls ihre Freude daran. Am Stadttor segnen sie die Frau, die gerade angekommen ist:
 
-> „***YHWH** gebe der Frau, die in dein Haus kommt, dass sie wie [[Raḥel|Řāḥél]] und wie [[Leʾah|Léʾāh]] ist, die zu zweit das Haus von [[Yisraʾel|Yisřāʾél]] gebaut haben.*“
+> „***YHWH** gebe der Frau, die in dein Haus kommt, dass sie wie [[Raḥel|Řāḥél]] und wie [[Leʾah|Léʾāh]] ist, die zu zweit das Haus von [[Yisraʾel|YisřāʾÉl]] gebaut haben.*“
 
 Das steht in *Rut* 4:11. ==Zwei Schwestern, zwei Rivalinnen. Und man redet von ihnen wie von großen Baumeistern.==
 

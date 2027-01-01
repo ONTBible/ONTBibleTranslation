@@ -31,17 +31,17 @@ Una noche, el mensaje es urgente: [[Dawid|Dāwid]] tiene que cruzar el [[Yarden|
 
 ## El cuerno de aceite
 
-[[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] ya se ve **mèlèkh** y da un gran banquete. [[ʾEvyatar|ʾÈvyāthāř]] está de su parte. Tsādōq, no, y no está invitado (*1 Reyes* 1:8; *1 Reyes* 1:26).
+[[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāhū]] ya se ve **mèlèkh** y da un gran banquete. [[ʾEvyatar|ʾÈvyāthāř]] está de su parte. Tsādōq, no, y no está invitado (*1 Reyes* 1:8; *1 Reyes* 1:26).
 
-Entonces [[Dawid|Dāwid]] le da una orden. Con [[Natan-le-naviʾ|Nāthān]], el **nāvīʾ**, y [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], hace montar a [[Shelomoh|Shəlomoh]] en la mula de su padre. Bajan a la fuente de [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq toma el cuerno de aceite de la tienda y lo derrama sobre [[Shelomoh|Shəlomoh]]== (*1 Reyes* 1:39). Tocan el cuerno, y el pueblo grita tan fuerte que la tierra parece abrirse.
+Entonces [[Dawid|Dāwid]] le da una orden. Con [[Natan-le-naviʾ|Nāthān]], el **nāvīʾ**, y [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], hace montar a [[Shelomoh|Shəlomoh]] en la mula de su padre. Bajan a la fuente de [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq toma el cuerno de aceite de la tienda y lo derrama sobre [[Shelomoh|Shəlomoh]]== (*1 Reyes* 1:39). Tocan el cuerno, y el pueblo grita tan fuerte que la tierra parece abrirse.
 
 Una vez en el trono, [[Shelomoh|Shəlomoh]] despide a [[ʾEvyatar|ʾÈvyāthāř]] y pone a Tsādōq en su lugar (*1 Reyes* 2:35).
 
 ## «Los hijos de Tsādōq»
 
-Su nombre pasa a ser el de una familia entera. Bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], el primero de los **kohănīm** es todavía «*de la casa de Tsādōq*» (*2 Crónicas* 31:10).
+Su nombre pasa a ser el de una familia entera. Bajo [[Ḥizqiyyahu|ḤizqiYYāhū]], el primero de los **kohănīm** es todavía «*de la casa de Tsādōq*» (*2 Crónicas* 31:10).
 
-En el libro de *Ezequiel* se describe una nueva casa para **YHWH**. Solo «*los hijos de Tsādōq*» podrán acercarse a él para servirlo. Habían guardado su puesto cuando los hijos de [[Yisraʾel|Yisřāʾél]] se extraviaron (*Ezequiel* 44:15).
+En el libro de *Ezequiel* se describe una nueva casa para **YHWH**. Solo «*los hijos de Tsādōq*» podrán acercarse a él para servirlo. Habían guardado su puesto cuando los hijos de [[Yisraʾel|YisřāʾÉl]] se extraviaron (*Ezequiel* 44:15).
 
 ## Ver también
 
@@ -53,7 +53,7 @@ Su hijo: [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]].
 
 Otras siete personas lo llevan.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, hijo de Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, hijo de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, hijo de ʾImméř]]
@@ -72,3 +72,5 @@ Otras siete personas lo llevan.
 — · צָדוֹק
 
 Varias personas llevan este nombre; el número 6659 es el de todas ellas.
+
+Nature : personne

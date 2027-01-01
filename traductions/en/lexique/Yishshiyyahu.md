@@ -1,4 +1,4 @@
-# Yishshiyyāhū
+# YishshiYYāhū
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Yishshiyyāhū* / יִשִּׁיָּהוּ). We do not know what this name means. It ends with *Yāhū*, a short form of **YHWH**.
+(*YishshiYYāhū* / יִשִּׁיָּהוּ). We do not know what this name means. It ends with *Yāhū*, a short form of **YHWH**.
 
 ## On the way to Tsīqəlag
 
-Yishshiyyāhū is the second of the five [[Qoraḥ|Qořḥīm]] who come to [[Dawid|Dāwid]] (*1 Chronicles* 12:7 (12:6)). [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh]] is before him, [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] after. The text says of the whole band that it is counted “*among the **gibbōřīm***”, the strong men (*1 Chronicles* 12:1).
+YishshiYYāhū is the second of the five [[Qoraḥ|Qořḥīm]] who come to [[Dawid|Dāwid]] (*1 Chronicles* 12:7 (12:6)). [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh]] is before him, [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl]] after. The text says of the whole band that it is counted “*among the **gibbōřīm***”, the strong men (*1 Chronicles* 12:1).
 
-Several [[Lewi|Ləwiyyim]] are also called Yishshiyyāh, a slightly shorter form of the same name. The [[Qoraḥ|Qořḥīm]] of the sanctuary are [[Lewi|Ləwiyyim]]. That is not enough to say who he was.
+Several [[Lewi|Ləwiyyim]] are also called YishshiYYāh, a slightly shorter form of the same name. The [[Qoraḥ|Qořḥīm]] of the sanctuary are [[Lewi|Ləwiyyim]]. That is not enough to say who he was.
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Several [[Lewi|Ləwiyyim]] are also called Yishshiyyāh, a slightly shorter form
 — · יִשִּׁיָּהוּ
 
 Several people bear this name; the number 3449 belongs to all of them.
+
+Nature : personne

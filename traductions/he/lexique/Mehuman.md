@@ -28,3 +28,5 @@
 ## Source
 
 4104 · מְהוּמָן
+
+Nature : personne

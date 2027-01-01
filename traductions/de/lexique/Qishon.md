@@ -24,11 +24,11 @@ Das Lied, das auf die Schlacht folgt, erzählt vom Wasser: „*Der Bach Qīshōn
 
 ## Nach dem Feuer auf dem Kařmèl
 
-[[ʾEliyyahu|ʾÉliyyāhū]] hat die **nəvīʾīm** des [[Baʿal]] auf dem Berg herausgefordert. Das Feuer ist gefallen. Das Volk ergreift sie. [[ʾEliyyahu|ʾÉliyyāhū]] lässt sie zum Bach Qīshōn hinunterführen, und dort schlachtet er sie (*1. Könige* 18:40). Die Dürre dauerte schon seit Jahren. Am Abend kommt der Regen zurück.
+[[ʾEliyyahu|ʾÉliYYāhū]] hat die **nəvīʾīm** des [[Baʿal]] auf dem Berg herausgefordert. Das Feuer ist gefallen. Das Volk ergreift sie. [[ʾEliyyahu|ʾÉliYYāhū]] lässt sie zum Bach Qīshōn hinunterführen, und dort schlachtet er sie (*1. Könige* 18:40). Die Dürre dauerte schon seit Jahren. Am Abend kommt der Regen zurück.
 
 ## Siehe auch
 
-Die Schlacht: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]. Die Ebene: [[Megiddo|Məgiddō]]. Der Berg: [[Karmel|Kařmèl]], und [[ʾEliyyahu|ʾÉliyyāhū]].
+Die Schlacht: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]. Die Ebene: [[Megiddo|Məgiddō]]. Der Berg: [[Karmel|Kařmèl]], und [[ʾEliyyahu|ʾÉliYYāhū]].
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Die Schlacht: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-
 ## Source
 
 7028 · קִישׁוֹן
+
+Nature : lieu

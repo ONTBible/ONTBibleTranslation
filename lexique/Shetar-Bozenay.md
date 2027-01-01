@@ -35,3 +35,5 @@ Celui qui changerait cet ordre serait attaché à une poutre arrachée à sa pro
 ## Source
 
 8370 · שְׁתַר בּוֹזְנַי
+
+Nature : personne

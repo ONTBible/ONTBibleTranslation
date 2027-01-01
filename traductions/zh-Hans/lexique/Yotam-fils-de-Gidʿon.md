@@ -38,7 +38,7 @@ Yōthām（约¯撒¯姆）逃到 [[Beʾer|Bəʾéř]]（伯埃尔），因为�
 另有两个人也叫这个名字。
 
 - [[Yotam-fils-de-Yohday|Yōthām（约¯撒¯姆），Yohday（约贺达伊）的儿子]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām（约¯撒¯姆），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām（约¯撒¯姆），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 
@@ -51,3 +51,5 @@ Yōthām（约¯撒¯姆）逃到 [[Beʾer|Bəʾéř]]（伯埃尔），因为�
 — · יוֹתָם
 
 叫这个名字的不止一个人；编号 3147 是他们共用的。
+
+Nature : personne

@@ -12,7 +12,7 @@ This is the adverb of *asfalēs*, “sure”: (*asfalōs* / ἀσφαλῶς). I
 
 A man: “*Seize him and take him away* asfalōs”, the one who was handing over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] had said (*Mark* 14:44). Under close guard, then. In [[Filippoi]], the jailer is ordered to keep [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Silas]] *asfalōs* (*Acts of the Apostles* 16:23).
 
-A truth: [[Kefaʾ|Kéfāʾ]] ends his speech to the crowd with this word, and puts it first. “Asfalōs, *then, let the whole house* of [[Yisraʾel|Yisřāʾél]] *know it:* **ʾĔlohīm** *has made him Lord and Anointed One, this* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *whom you crucified*” (*Acts of the Apostles* 2:36).
+A truth: [[Kefaʾ|Kéfāʾ]] ends his speech to the crowd with this word, and puts it first. “Asfalōs, *then, let the whole house* of [[Yisraʾel|YisřāʾÉl]] *know it:* **ʾĔlohīm** *has made him Lord and Anointed One, this* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *whom you crucified*” (*Acts of the Apostles* 2:36).
 
 ## How we know this
 

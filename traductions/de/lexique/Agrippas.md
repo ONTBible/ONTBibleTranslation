@@ -26,7 +26,7 @@ Agrippas und [[Bernike|Bernikē]] betreten den Saal mit großem Prunk, umgeben v
 
 ## Eine Frage, auf die der König nicht antwortet
 
-[[Festos|Fēstos]] ruft, [[Shaʾul-de-Tarsos|Shāʾūl]] sei verrückt. [[Shaʾul-de-Tarsos|Shāʾūl]] wendet sich an Agrippas. Der König weiß das alles, sagt er, denn „*das ist nicht in einem Winkel geschehen*“ (*Apostelgeschichte* 26:26). Und er fragt ihn ins Gesicht: „*Stützt du dich, König Agrippas, auf die **nəvīʾīm**? Ich weiß, dass du dich auf sie stützt*“ (*Apostelgeschichte* 26:27). Die **nəvīʾīm** sind die, die das Wort von **YHWH** zu [[Yisraʾel|Yisřāʾél]] getragen haben.
+[[Festos|Fēstos]] ruft, [[Shaʾul-de-Tarsos|Shāʾūl]] sei verrückt. [[Shaʾul-de-Tarsos|Shāʾūl]] wendet sich an Agrippas. Der König weiß das alles, sagt er, denn „*das ist nicht in einem Winkel geschehen*“ (*Apostelgeschichte* 26:26). Und er fragt ihn ins Gesicht: „*Stützt du dich, König Agrippas, auf die **nəvīʾīm**? Ich weiß, dass du dich auf sie stützt*“ (*Apostelgeschichte* 26:27). Die **nəvīʾīm** sind die, die das Wort von **YHWH** zu [[Yisraʾel|YisřāʾÉl]] getragen haben.
 
 ==Agrippas sagt weder ja noch nein.== Er antwortet: „*Fast überredest du mich, den* khristianos *zu machen*“ (*Apostelgeschichte* 26:28). Dieses griechische Wort bezeichnet die, die dem Gesalbten folgen. Man kann Spott heraushören oder einen Mann, der berührt ist. Der Text entscheidet es nicht. [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet, er wünsche, dass alle, die ihm zuhören, so werden wie er, „*außer diesen Ketten*“ (*Apostelgeschichte* 26:29).
 
@@ -45,3 +45,5 @@ Der König steht auf und alle mit ihm. Abseits sagen sie zueinander, dass dieser
 G67 · Ἀγρίππας
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀγρίππας.
+
+Nature : personne

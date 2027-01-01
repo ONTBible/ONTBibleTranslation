@@ -15,7 +15,7 @@
 
 Řāfāh handelt nie. Man spricht nur von denen, die „*von Řāfāh abstammten, in [[Gat|Gath]]*“ (*2. Samuel* 21:22). Es sind Krieger der [[Pelishtim|Pəlishtīm]], und [[Dawid|Dāwid]] steht ihnen am Ende seiner Kriege gegenüber.
 
-Einer trägt eine Lanze, deren Spitze dreihundert Gewichte Bronze wiegt. [[Saf|Ein anderer]] fällt unter den Schlägen von [[Sibbekhay|Sibbəkhay]]. Ein dritter, sehr großer, hat sechs Finger an jeder Hand und sechs Zehen an jedem Fuß, „*vierundzwanzig insgesamt*“ (*2. Samuel* 21:20). Er verspottet [[Yisraʾel|Yisřāʾél]], und ein Neffe von [[Dawid|Dāwid]] tötet ihn.
+Einer trägt eine Lanze, deren Spitze dreihundert Gewichte Bronze wiegt. [[Saf|Ein anderer]] fällt unter den Schlägen von [[Sibbekhay|Sibbəkhay]]. Ein dritter, sehr großer, hat sechs Finger an jeder Hand und sechs Zehen an jedem Fuß, „*vierundzwanzig insgesamt*“ (*2. Samuel* 21:20). Er verspottet [[Yisraʾel|YisřāʾÉl]], und ein Neffe von [[Dawid|Dāwid]] tötet ihn.
 
 Die Erzählung zählt zusammen: vier Männer, alle gefallen durch die Hand von [[Dawid|Dāwid]] und seinen Knechten.
 
@@ -47,3 +47,5 @@ Eine weitere Person trägt ihn.
 — · רָפָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7497 gehört ihnen allen.
+
+Nature : personne · peuple

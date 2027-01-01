@@ -32,7 +32,7 @@ In the assembly of [[Yerushalayim|Yəřūshālayim]], it is he who speaks last (
 
 Josephus, a Jewish historian from the end of the century, tells of his death. Around the year 62, between the death of one Roman governor and the arrival of the next, the **kohén gādōl** [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] son of [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] brings to trial “*the brother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who is called Khristos — Yaʿăqov was his name*”, and has him stoned. Some people of the city, attached to the *tōřāh*, are outraged, and the **kohén gādōl** loses his office.
 
-The memory of the first generations called him ==the Just==; in Greek, *ho dikaios*. It is the word by which the Septuagint almost always renders **tsaddīq**, the one who is fitted to the order: so for [[Noaḥ]] (Genesis 6:9). And Hegesippus reads his death in a verse of [[Yeshaʿyahu|Yəshaʿyāhū]] where the Hebrew has **tsaddīq** (Isaiah 3:10). This same Hegesippus, in the second century, shows him so often on his knees in the temple, asking forgiveness for the people, that his knees had grown hard “*like those of a camel*”. He also tells of another death: thrown from the top of the temple, then finished off with a club.
+The memory of the first generations called him ==the Just==; in Greek, *ho dikaios*. It is the word by which the Septuagint almost always renders **tsaddīq**, the one who is fitted to the order: so for [[Noaḥ]] (Genesis 6:9). And Hegesippus reads his death in a verse of [[Yeshaʿyahu|YəshaʿYāhū]] where the Hebrew has **tsaddīq** (Isaiah 3:10). This same Hegesippus, in the second century, shows him so often on his knees in the temple, asking forgiveness for the people, that his knees had grown hard “*like those of a camel*”. He also tells of another death: thrown from the top of the temple, then finished off with a club.
 
 One of the *ʾIggəřōth* bears the name of Yaʿăqov, and tradition attributes it to him. It is addressed “*to the twelve tribes that are in the dispersion*” (James 1:1). Its date and its author are debated. The ONT places it before the *Ḥurban*, the ruin of the temple.
 
@@ -74,3 +74,5 @@ Four other people bear it.
 G2385 · Ἰάκωβος
 
 In a Hebrew verse, יַעֲקֹב means the patriarch. This man comes to us only from the Greek, Ἰάκωβος.
+
+Nature : personne

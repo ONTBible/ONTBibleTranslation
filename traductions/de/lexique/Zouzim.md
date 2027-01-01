@@ -11,7 +11,7 @@
 
 (*ha-zūzīm* / הַזּוּזִים). Könige aus dem Osten ziehen nach Süden hinab, östlich des [[Yarden|Yařdén]], und schlagen alles, was auf ihrem Weg liegt. Der Text zählt die Schläge: die **řəfāʾīm** in [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==die Zūzīm in [[Ham|Hām]]==, die [[ʾEmim|ʾÉmīm]] in [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], dann die [[Ḥorim|Ḥořīm]] im Gebirge (Genesis 14:5-6).
 
-Diese vier Namen haben etwas gemeinsam. Sie sind in der Erinnerung von [[Yisraʾel|Yisřāʾél]] ==die Bewohner von früher==: die, denen dieses Land gehörte, als [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] und [[ʾEdom|ʾĔdōm]] noch nicht da waren. Der Krieg der Könige durchquert eine Welt, die älter ist als die der Leser.
+Diese vier Namen haben etwas gemeinsam. Sie sind in der Erinnerung von [[Yisraʾel|YisřāʾÉl]] ==die Bewohner von früher==: die, denen dieses Land gehörte, als [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] und [[ʾEdom|ʾĔdōm]] noch nicht da waren. Der Krieg der Könige durchquert eine Welt, die älter ist als die der Leser.
 
 ## Ein einziger Vers und vielleicht ein anderer Name
 
@@ -43,3 +43,5 @@ Zūzīm
 2104 · זוּזִים
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „die“: הַזּוּזִים, zum Beispiel in *Genesis* 14:5. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie so.
+
+Nature : peuple

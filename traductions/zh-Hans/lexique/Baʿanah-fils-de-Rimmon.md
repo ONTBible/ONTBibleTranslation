@@ -53,3 +53,5 @@ Baʿănāh（巴亚˘纳¯°）和 [[Rekhav-fils-de-Rimmon|Řékhāv]]（嘞桦�
 — · בַּעֲנָה
 
 叫这个名字的不止一个人；编号 1196 是他们共用的。
+
+Nature : personne

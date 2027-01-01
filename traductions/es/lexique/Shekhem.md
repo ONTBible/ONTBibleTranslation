@@ -59,3 +59,5 @@ Quiénes se detienen allí: [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿ�
 
 7927 · שְׁכֶם
 G4966 · Συχέμ
+
+Nature : lieu

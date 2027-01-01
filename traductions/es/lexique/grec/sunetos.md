@@ -13,7 +13,7 @@ Un hombre capta enseguida de qué se trata: es (*sunetos* / συνετός). Los
 
 [[Sergios-Paulos|Sergios Paulos]], el gobernador de [[Kupros]], es «*un hombre* sunetō» (*Hechos de los Apóstoles* 13:7). Manda llamar a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]] y quiere oír el **dāvāř** de **ʾĔlohīm**. Aquí la palabra es un elogio.
 
-En los otros tres usos, a esa gente se le escapa lo que importa. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le habla a su padre: «*ocultaste esto a sabios y a* sunetōn, *y se lo desvelaste a niños pequeños*» (*Mateo* 11:25). *Lucas* 10:21 recoge las mismas palabras. Y [[Shaʾul-de-Tarsos|Shāʾūl]] cita un anuncio de [[Yeshaʿyahu|Yəshaʿyāhū]] contra la inteligencia de los *sunetoi* (*1 Corintios* 1:19).
+En los otros tres usos, a esa gente se le escapa lo que importa. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le habla a su padre: «*ocultaste esto a sabios y a* sunetōn, *y se lo desvelaste a niños pequeños*» (*Mateo* 11:25). *Lucas* 10:21 recoge las mismas palabras. Y [[Shaʾul-de-Tarsos|Shāʾūl]] cita un anuncio de [[Yeshaʿyahu|YəshaʿYāhū]] contra la inteligencia de los *sunetoi* (*1 Corintios* 1:19).
 
 ## Cómo lo sabemos
 

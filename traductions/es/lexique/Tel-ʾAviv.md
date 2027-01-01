@@ -15,7 +15,7 @@
 
 Es una aldea de exiliados. Gente de [[Yehudah|Yəhūdāh]], deportada a [[Bavel|Bāvèl]], vive allí, a orillas del [[Kevar|Kəvāř]].
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] acaba de ver abrirse los **shāmayim**. Lo envían a hablar a los suyos. Llega a donde están, y no abre la boca: «*Me senté allí siete días, aturdido, en medio de ellos*» (*Ezequiel* 3:15). ==Antes de hablarles, se queda sentado donde ellos están sentados.==
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] acaba de ver abrirse los **shāmayim**. Lo envían a hablar a los suyos. Llega a donde están, y no abre la boca: «*Me senté allí siete días, aturdido, en medio de ellos*» (*Ezequiel* 3:15). ==Antes de hablarles, se queda sentado donde ellos están sentados.==
 
 ## La ciudad de hoy
 
@@ -23,7 +23,7 @@ La gran ciudad a orillas del mar, al lado de [[Yafo|Yāfō]], lleva este nombre 
 
 ## Ver también
 
-El que se sienta allí: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. El agua que pasa por allí: el [[Kevar|Kəvāř]]. El país: [[Bavel|Bāvèl]].
+El que se sienta allí: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. El agua que pasa por allí: el [[Kevar|Kəvāř]]. El país: [[Bavel|Bāvèl]].
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ El que se sienta allí: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. El agua que pasa por a
 ## Source
 
 8512 · תֵּל אָבִיב
+
+Nature : lieu

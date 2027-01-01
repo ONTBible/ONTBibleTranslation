@@ -1,4 +1,4 @@
-# Yōḥānān（约¯海¯纳¯恩），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子
+# Yōḥānān（约¯海¯纳¯恩），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子
 
 ## 读音
 
@@ -11,17 +11,17 @@
 
 （*Yōḥānān* / יוֹחָנָן）（约¯海¯纳¯恩）。这个名字的意思是“**YHWH** 施了恩惠”。*Yō* 是 **YHWH** 的简短形式，*ḥānan*（海¯纳恩）的意思是带着善意俯身对待一个人。
 
-## 夹在两个 ʿĂzařyāh（亚˘扎尔雅¯°）中间
+## 夹在两个 ʿĂzařYāh（亚˘扎尔雅¯°）中间
 
-Yōḥānān（约¯海¯纳¯恩）是 **kohănīm**（科哈˘尼¯姆）家族的人。他的父亲叫 [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]（亚˘扎尔雅¯°）。他把同一个名字给了[[ʿAzaryah-fils-de-Yoḥanan|自己的儿子]]（*历代志上* 5:35-36 (6:9-10)）。所以孩子叫的是祖父的名字。
+Yōḥānān（约¯海¯纳¯恩）是 **kohănīm**（科哈˘尼¯姆）家族的人。他的父亲叫 [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]（亚˘扎尔雅¯°）。他把同一个名字给了[[ʿAzaryah-fils-de-Yoḥanan|自己的儿子]]（*历代志上* 5:35-36 (6:9-10)）。所以孩子叫的是祖父的名字。
 
-那时 [[Shelomoh|Shəlomoh]]（舍罗摩°）的圣殿还很新：这一节说，两个 ʿĂzařyāh（亚˘扎尔雅¯°）当中有一个在里面供职。至于 Yōḥānān（约¯海¯纳¯恩）本人，它什么也没说。
+那时 [[Shelomoh|Shəlomoh]]（舍罗摩°）的圣殿还很新：这一节说，两个 ʿĂzařYāh（亚˘扎尔雅¯°）当中有一个在里面供职。至于 Yōḥānān（约¯海¯纳¯恩）本人，它什么也没说。
 
 ## 另见
 
-家人：父亲 [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]（亚˘扎尔雅¯°）。
+家人：父亲 [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]（亚˘扎尔雅¯°）。
 
-儿子：[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]]（亚˘扎尔雅¯°）。
+儿子：[[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]]（亚˘扎尔雅¯°）。
 
 ## 同名的人
 
@@ -32,11 +32,11 @@ Yōḥānān（约¯海¯纳¯恩）是 **kohănīm**（科哈˘尼¯姆）家�
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（约¯海¯纳¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（约¯海¯纳¯恩），Rēsa（唻¯萨）的儿子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（约¯海¯纳¯恩），Yōyādāʿ（约¯雅¯达¯鄂）的儿子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（约¯海¯纳¯恩），Zavday（扎弗达伊）的儿子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（约¯海¯纳¯恩），ha-Qātān（哈-喀¯塔¯恩）的儿子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（约¯海¯纳¯恩），Gād（加¯德）的第八位首领]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（约¯海¯纳¯恩），Kéfāʾ（凯法¯′）的父亲]]
 
@@ -52,3 +52,5 @@ Yōḥānān（约¯海¯纳¯恩）是 **kohănīm**（科哈˘尼¯姆）家�
 — · יוֹחָנָן
 
 叫这个名字的不止一个人；编号 3110 是他们共用的。
+
+Nature : personne

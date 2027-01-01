@@ -33,9 +33,9 @@ Quizá la conozcas en la traducción de Reina y Valera: «*varón y hembra los c
 
 Mira ahora las dos palabritas que señalan al ser humano. La frase dice primero «*lo*», y luego «*los*». El **ʾĀdām** es uno, y es dos. ==El *tsèlèm* no se le da solo a uno==: la frase lo dice de los dos juntos, y el versículo siguiente les confía la Tierra a ambos.
 
-## Una frase extraña de Yiřməyāhū
+## Una frase extraña de YiřməYāhū
 
-Fuera de la *Tōřāh*, la palabra solo aparece una vez, y nadie está seguro de entenderla bien. [[Yirmeyahu|Yiřməyāhū]] le anuncia al pueblo su regreso, y añade: «**YHWH** *orquestó algo nuevo sobre la **ʾèřèts**: una nəqévāh rodeará a un **gèvèř***» (*Jeremías* 31:22).
+Fuera de la *Tōřāh*, la palabra solo aparece una vez, y nadie está seguro de entenderla bien. [[Yirmeyahu|YiřməYāhū]] le anuncia al pueblo su regreso, y añade: «**YHWH** *orquestó algo nuevo sobre la **ʾèřèts**: una nəqévāh rodeará a un **gèvèř***» (*Jeremías* 31:22).
 
 El verbo es *bāřāʾ*, el del primer capítulo. Frente a ella, el texto no pone *zākhāř*, el macho, sino **gèvèř**, el hombre fuerte. ==Ella rodea; él es el rodeado.== El texto no dice más.
 

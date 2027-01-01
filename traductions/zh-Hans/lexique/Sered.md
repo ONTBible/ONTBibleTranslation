@@ -21,7 +21,7 @@
 
 家人：父亲 [[Zevulun|Zəvūlun]]（泽武¯鲁恩）。
 
-兄弟：[[ʾElon-fils-de-Zevulun|ʾÉlōn]]（埃罗¯恩）和 [[Yaḥleʾel|Yaḥləʾél]]（雅合乐埃勒）。
+兄弟：[[ʾElon-fils-de-Zevulun|ʾÉlōn]]（埃罗¯恩）和 [[Yaḥleʾel|YaḥləʾÉl]]（雅合乐埃勒）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 5624 · סֶרֶד
+
+Nature : personne

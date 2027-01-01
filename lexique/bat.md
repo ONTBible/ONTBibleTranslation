@@ -33,7 +33,7 @@ Les générations de la *Genèse* reviennent sur une même phrase : « *et il e
 
 Un nom passe parfois. La dernière de la maison de [[Lamekh-fils-de-Metoushael|Lèmèkh]] s'appelle [[Naʿămāh]], « *la sœur de* [[Tuval-Qayin|Tūval-Qayin]] » (4:22). Le texte ne dit rien d'autre d'elle.
 
-Une autre n'a pas de nom, et l'on n'oublie pas ce qui lui arrive. [[Yiftaḥ|Yiftāḥ]] a fait un vœu trop vite. Elle sort de la maison à sa rencontre, avec des tambourins. « *Il n'avait qu'elle, ni fils ni* bath » (*Juges* 11:34). Chaque année, les filles de [[Yisraʾel|Yisřāʾél]] iront pleurer sur elle quatre jours (11:40).
+Une autre n'a pas de nom, et l'on n'oublie pas ce qui lui arrive. [[Yiftaḥ|Yiftāḥ]] a fait un vœu trop vite. Elle sort de la maison à sa rencontre, avec des tambourins. « *Il n'avait qu'elle, ni fils ni* bath » (*Juges* 11:34). Chaque année, les filles de [[Yisraʾel|YisřāʾÉl]] iront pleurer sur elle quatre jours (11:40).
 
 ## Cinq sœurs
 
@@ -61,6 +61,10 @@ Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*És
 
 *Bén*, le fils. *ʾāv*, le père. *shānāh*, l'année. *yèlèd*, l'enfant. **ʾishshāh**. *naḥălāh*, l'héritage.
 
+## Le pluriel
+
+Au pluriel : **bānōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 587 fois ; la mesure, 13 fois.
@@ -70,7 +74,7 @@ Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*És
 
 ## Formes
 
-bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+bat · bat-tishʿim shanah
 
 ## Source
 

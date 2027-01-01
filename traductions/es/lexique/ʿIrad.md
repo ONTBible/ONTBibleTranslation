@@ -16,7 +16,7 @@ El oído, en cambio, percibe algo. El nombre empieza como *ʿīř* (*ʿīř* / �
 
 ## Lo que se sabe
 
-Hijo de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], nieto de [[Qayin]], padre de [[Meḥouyaʾel|Məḥūyāʾél]]: todo cabe en un versículo (Génesis 4:18). No habla, no actúa, no se cuenta su muerte.
+Hijo de [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], nieto de [[Qayin]], padre de [[Meḥouyaʾel|MəḥūyāʾÉl]]: todo cabe en un versículo (Génesis 4:18). No habla, no actúa, no se cuenta su muerte.
 
 Es ==un eslabón==. El linaje pasa por él para llegar a [[Lamekh-fils-de-Metoushael|Lèmèkh]], cuyos hijos serán los últimos nombrados (Génesis 4:19-22).
 
@@ -26,7 +26,7 @@ Los traductores griegos escriben *Gaidad*. La *g* del principio representa la *�
 
 ## Ver también
 
-Su línea: [[Qayin]]; [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], su padre; [[Meḥouyaʾel|Məḥūyāʾél]], su hijo; luego [[Metoushaʾel|Məthūshāʾél]] y [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+Su línea: [[Qayin]]; [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], su padre; [[Meḥouyaʾel|MəḥūyāʾÉl]], su hijo; luego [[Metoushaʾel|MəthūshāʾÉl]] y [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Su línea: [[Qayin]]; [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], su padre; [[Meḥou
 ## Source
 
 5897 · עִירָד
+
+Nature : personne

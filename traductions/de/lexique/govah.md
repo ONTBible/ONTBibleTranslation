@@ -17,7 +17,7 @@ Bei [[Golyat|Golyāth]] hat sich die Zahl unterwegs übrigens verändert. Die gr
 
 ## Die Höhe des Felsens, in Yəřūshālayim
 
-Um 700 vor unserer Zeitrechnung graben Arbeiter einen Tunnel, der Wasser in die Stadt leiten soll. Wohl hat ihn der König [[Ḥizqiyyahu|Ḥizqiyyāhū]] bauen lassen, von dem *2. Könige* 20:20 spricht. Zwei Trupps beginnen an den beiden Enden und treffen sich in der Mitte. Danach ritzt jemand die Geschichte in die Wand.
+Um 700 vor unserer Zeitrechnung graben Arbeiter einen Tunnel, der Wasser in die Stadt leiten soll. Wohl hat ihn der König [[Ḥizqiyyahu|ḤizqiYYāhū]] bauen lassen, von dem *2. Könige* 20:20 spricht. Zwei Trupps beginnen an den beiden Enden und treffen sich in der Mitte. Danach ritzt jemand die Geschichte in die Wand.
 
 In der letzten Zeile steht: Hundert Ellen betrug ==die Höhe== des Felsens über den Köpfen der Steinhauer. Das Wort, das dort eingeritzt ist, ist unseres. ==Man kann es noch heute lesen, geschrieben von Händen jener Zeit: ein **govah** aus Fels.==
 
@@ -29,7 +29,7 @@ In der letzten Zeile steht: Hundert Ellen betrug ==die Höhe== des Felsens über
 
 Das ist *Sprichwörter* 16:18 (*govah řūaḥ* / גֹּבַהּ רוּחַ). Wie wird aus einem Maß der Name für einen Fehler? ==Durch das Wort, das dahinter steht.==
 
-„*Seine Höhe war wie die Höhe der Zedern*“ (*Amos* 2:9): Da geht es um ein hochgewachsenes Volk, den [[ʾEmori|ʾĔmořī]]. Aber es gibt auch die Höhe des **lév** von [[Ḥizqiyyahu|Ḥizqiyyāhū]], der am Ende wieder herunterkommt (*2. Chronik* 32:26). Und es gibt die Höhe der Nase beim **řāshāʿ**, der **ʾĔlohīm** nicht sucht (*Psalmen* 10:4).
+„*Seine Höhe war wie die Höhe der Zedern*“ (*Amos* 2:9): Da geht es um ein hochgewachsenes Volk, den [[ʾEmori|ʾĔmořī]]. Aber es gibt auch die Höhe des **lév** von [[Ḥizqiyyahu|ḤizqiYYāhū]], der am Ende wieder herunterkommt (*2. Chronik* 32:26). Und es gibt die Höhe der Nase beim **řāshāʿ**, der **ʾĔlohīm** nicht sucht (*Psalmen* 10:4).
 
 Das Deutsche hört hier gut mit. In „Hochmut“ steckt die Höhe noch drin, und wer andere von oben herab behandelt, heißt hochnäsig. Nur haben wir dafür eigene Wörter gebildet. Das Hebräische bleibt bei einem: ==Es misst, was man ihm zu messen gibt.== An siebzehn Stellen sind das vor allem Bäume, Gebäude und der Himmel. Fünf- oder sechsmal ist es der Hochmut.
 

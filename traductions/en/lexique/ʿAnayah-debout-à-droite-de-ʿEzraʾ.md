@@ -1,4 +1,4 @@
-# ʿĂnāyāh, standing to the right of ʿÈzřāʾ
+# ʿĂnāYāh, standing to the right of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*ʿĂnāyāh* / עֲנָיָה) means “Yāh has answered”, from *ʿānāh*, to answer. Yāh is a short form of **YHWH**.
+(*ʿĂnāYāh* / עֲנָיָה) means “Yāh has answered”, from *ʿānāh*, to answer. Yāh is a short form of **YHWH**.
 
 ## As one man
 
 On the first day of the seventh month, the whole people gathers “*as one man*” in the square, in front of the Water Gate, in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 8:1). It asks [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] to bring the book of the *tōřāh* of [[Mosheh|Moshèh]].
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up on a wooden platform. ʿĂnāyāh stands to his right, the third of six men (*Nehemiah* 8:4). The text says neither his trade nor his family. An [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]], a leader of the people, then seals the common pledge; perhaps it is he.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up on a wooden platform. ʿĂnāYāh stands to his right, the third of six men (*Nehemiah* 8:4). The text says neither his trade nor his family. An [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh]], a leader of the people, then seals the common pledge; perhaps it is he.
 
 ## The same name
 
 One other person bears it.
 
-- [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh, leader of the people under Nəḥèmyāh]]
+- [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · עֲנָיָה
 
 Several people bear this name; the number 6043 belongs to all of them.
+
+Nature : personne

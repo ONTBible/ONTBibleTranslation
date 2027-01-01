@@ -18,7 +18,7 @@ He does great signs among the people. Men from a synagogue argue with him, but t
 
 ## His face, then the stones
 
-They all look at him. His face seems to them “*like the face of a **malʾākh***”, an envoy of **ʾĔlohīm** (*Acts of the Apostles* 6:15). He tells at length the story of [[Yisraʾel|Yisřāʾél]] from [[ʾAvraham|ʾAvřāhām]] on. At the end, he accuses his judges: their fathers hunted down the **nəvīʾīm**, and they themselves have put to death the **tsaddīq**, the just one.
+They all look at him. His face seems to them “*like the face of a **malʾākh***”, an envoy of **ʾĔlohīm** (*Acts of the Apostles* 6:15). He tells at length the story of [[Yisraʾel|YisřāʾÉl]] from [[ʾAvraham|ʾAvřāhām]] on. At the end, he accuses his judges: their fathers hunted down the **nəvīʾīm**, and they themselves have put to death the **tsaddīq**, the just one.
 
 They grind their teeth. He looks at the sky and says that he sees it open, with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] standing at the right hand of **ʾĔlohīm**. They stop their ears, push him out of the city and throw stones at him.
 
@@ -40,3 +40,5 @@ Devout men bury Stefanos and weep for him. As for the disciples, they scatter. S
 G4736 · Στέφανος
 
 This name comes to us only from the Greek of the New Testament: Στέφανος.
+
+Nature : personne

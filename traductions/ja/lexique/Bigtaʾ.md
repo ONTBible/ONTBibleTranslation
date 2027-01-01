@@ -26,3 +26,5 @@ Bigthāʾ（ビㇰ゙サ゚ーʾ）は、王[[ʾAḥashwerosh|ʾĂḥashwéřōs
 ## Source
 
 903 · בִּגְתָא
+
+Nature : personne

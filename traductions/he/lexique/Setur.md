@@ -32,3 +32,5 @@
 ## Source
 
 5639 · סְתוּר
+
+Nature : personne

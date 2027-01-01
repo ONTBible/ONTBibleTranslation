@@ -35,3 +35,5 @@ We can guess a reason, though the text does not give it: [[Ḥannah-mère-de-She
 ## Source
 
 6444 · פְּנִנָּה
+
+Nature : personne

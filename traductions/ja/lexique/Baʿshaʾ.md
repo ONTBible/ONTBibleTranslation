@@ -14,7 +14,7 @@
 
 ## 包囲のさなかに奪われた王座
 
-Baʿshāʾ（バʿァシャーʾ）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）の息子です。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の軍勢が、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の町[[Gibbeton|Gibbəthōn]]（ギッベ˘ソ゚ーン）を取り囲んでいます。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）もそこにいます。Baʿshāʾ（バʿァシャーʾ）はひそかに企て、その場で彼を殺し、代わって王となります（*列王記上* 15:27-28）。
+Baʿshāʾ（バʿァシャーʾ）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）の息子です。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の軍勢が、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）の町[[Gibbeton|Gibbəthōn]]（ギッベ˘ソ゚ーン）を取り囲んでいます。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）もそこにいます。Baʿshāʾ（バʿァシャーʾ）はひそかに企て、その場で彼を殺し、代わって王となります（*列王記上* 15:27-28）。
 
 それから、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）の父[[Yarovʿam|Yāřovʿām]]（ヤーロヴʿアーㇺ）の一族を、残らず死なせます。ある**nāvīʾ**（ナーヴィーʾ）が、この家の終わりを告げていました。Baʿshāʾ（バʿァシャーʾ）は[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）に住まいを定め、二十四年治めます。
 
@@ -44,7 +44,7 @@ Baʿshāʾ（バʿァシャーʾ）は死に、[[Tirtsah-ville-de-Kenaʿan|Tiřt
 
 ## あわせて読む
 
-家：父[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）。
+家：父[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）。
 
 息子：[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]（エーラ゚ー）。
 
@@ -57,3 +57,5 @@ Baʿshāʾ（バʿァシャーʾ）は死に、[[Tirtsah-ville-de-Kenaʿan|Tiřt
 ## Source
 
 1201 · בַּעְשָׁא
+
+Nature : personne

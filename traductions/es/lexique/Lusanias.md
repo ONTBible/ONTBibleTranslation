@@ -27,3 +27,5 @@ Lusanias es el tercero. Tiene la [[Abilene|Abilēnē]] (*Lucas* 3:1), una regió
 G3078 · Λυσανίας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λυσανίας.
+
+Nature : personne

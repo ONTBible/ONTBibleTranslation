@@ -22,7 +22,7 @@
 ほかに2人がこの名を持っています。
 
 - [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv（ヨーヤーリーヴ）、kohănīm（コハ˘ニーㇺ）の一族の長]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv（ヨーヤーリーヴ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv（ヨーヤーリーヴ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@
 — · יוֹיָרִיב
 
 この名を持つ人は何人もいます。3114番は、その全員に共通の番号です。
+
+Nature : personne

@@ -37,3 +37,5 @@
 ## Source
 
 G2437 · Ἰλλυρικόν
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 Ein blauer Edelstein. Unser Wort „Saphir“ kommt von (*sapfiros* / σάπφιρος), doch in der Antike nannte man so wohl einen anderen Stein, den Lapislazuli. Man kannte zwei Arten davon, die blaue und die goldene.
 
-Das Hebräische hat dasselbe Wort, *sappīř*, und die Septuaginta geht vom einen zum anderen über. Unter den Füßen des **ʾĔlohīm** von [[Yisraʾel|Yisřāʾél]] sehen [[Mosheh|Moshèh]] und die, die mit ihm hinaufgestiegen sind, „*etwas wie eine Arbeit aus Ziegeln von* sappīř“ (*Exodus* 24:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht einen Thron, der wie dieser Stein aussieht (*Ezechiel* 1:26).
+Das Hebräische hat dasselbe Wort, *sappīř*, und die Septuaginta geht vom einen zum anderen über. Unter den Füßen des **ʾĔlohīm** von [[Yisraʾel|YisřāʾÉl]] sehen [[Mosheh|Moshèh]] und die, die mit ihm hinaufgestiegen sind, „*etwas wie eine Arbeit aus Ziegeln von* sappīř“ (*Exodus* 24:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht einen Thron, der wie dieser Stein aussieht (*Ezechiel* 1:26).
 
 In der Stadt der Offenbarung ist er der zweite der zwölf Grundsteine (*Offenbarung* 21:19).
 

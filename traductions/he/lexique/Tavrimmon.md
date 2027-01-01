@@ -31,3 +31,5 @@
 ## Source
 
 2886 · טַבְרִמֹּן
+
+Nature : personne

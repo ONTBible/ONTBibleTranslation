@@ -1,4 +1,4 @@
-# ʾÈlyāqīm, son of Ḥilqiyyāhū
+# ʾÈlyāqīm, son of ḤilqiYYāhū
 
 ## Pronunciation
 
@@ -14,8 +14,8 @@
 
 ## Several men under this name
 
-- ==the son of [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]==, who is *over the house* in the time of [[Ḥizqiyyāhū]] (Isaiah 22:20-25; 2 Kings 18-19) — he is the one the text speaks about most;
-- ==a son of [[Yoʾshiyyāhū]]==, whom [[Pařʿoh]] [[Nekho|Nəkhoh]] makes king while changing his name to [[Yehoyaqim|Yəhōyāqīm]] (2 Kings 23:34): the verb stays, and **ʾÉl** becomes *Yāh*;
+- ==the son of [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]==, who is *over the house* in the time of [[ḤizqiYYāhū]] (Isaiah 22:20-25; 2 Kings 18-19) — he is the one the text speaks about most;
+- ==a son of [[YoʾshiYYāhū]]==, whom [[Pařʿoh]] [[Nekho|Nəkhoh]] makes king while changing his name to [[Yehoyaqim|Yəhōyāqīm]] (2 Kings 23:34): the verb stays, and **ʾÉl** becomes *Yāh*;
 - a **kohén** who blows the trumpet at the dedication of the wall of [[Yerushalayim|Yəřūshālayim]] (Nehemiah 12:41).
 
 The two Greek genealogies of the Bəsōřōth also have this name, Ἐλιακίμ, among the ancestors of [[Yosef-epoux-de-Miryam|Yōséf]] (Matthew 1:13; Luke 3:30).
@@ -24,7 +24,7 @@ The two Greek genealogies of the Bəsōřōth also have this name, Ἐλιακί
 
 The office first belongs to another man, [[Shèvnāʾ]], who has a tomb cut for himself in the rock. A tomb of this kind has been found facing the city, at Silwān. The inscription on the lintel, which is damaged, names a man whose name ends in *-yāhū*, “*who is over the house*”. Many recognize [[Shevnaʾ|Shèvnāʾ]] in it, without being able to prove it.
 
-**YHWH** drives him out, then calls: “*on that day, I will call my servant ʾÈlyāqīm, son of [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]*” (Isaiah 22:20).
+**YHWH** drives him out, then calls: “*on that day, I will call my servant ʾÈlyāqīm, son of [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]*” (Isaiah 22:20).
 
 The scene is an investiture, made of gestures: “*I will clothe him with your tunic, I will bind him with your belt, I will put your power into his hand*”. ==And he will be a father== to the inhabitant of [[Yerushalayim|Yəřūshālayim]] and to the house of [[Yehudah|Yəhūdāh]] (22:21). Then the key: “*I will put on his shoulder the key of the house of* [[Dāwid]]; *he will open, and no one will shut; he will shut, and no one will open*” (22:22).
 
@@ -36,7 +36,7 @@ Then the last verse: “*on that day, the peg driven into a firm place will give
 
 ## On the wall
 
-When the army of [[ʾAssur|ʾAshshūř]] is below [[Yerushalayim|Yəřūshālayim]], it is ʾÈlyāqīm, ==who is over the house==, who goes out at the head of the king's three men, with [[Shevnaʾ|Shèvnāʾ]] the scribe and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] son of [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2 Kings 18:18). With the two others, he asks the officer: “*speak to your servants in Aramaic, we understand it; do not speak to us in the language of [[Yehudah|Yəhūdāh]] in the ears of the people who are on the wall*” (18:26). The officer refuses. They come back to the king, ==with their clothes torn== (18:37), and the king sends them to [[Yeshaʿyahu|Yəshaʿyāhū]] (19:2).
+When the army of [[ʾAssur|ʾAshshūř]] is below [[Yerushalayim|Yəřūshālayim]], it is ʾÈlyāqīm, ==who is over the house==, who goes out at the head of the king's three men, with [[Shevnaʾ|Shèvnāʾ]] the scribe and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] son of [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2 Kings 18:18). With the two others, he asks the officer: “*speak to your servants in Aramaic, we understand it; do not speak to us in the language of [[Yehudah|Yəhūdāh]] in the ears of the people who are on the wall*” (18:26). The officer refuses. They come back to the king, ==with their clothes torn== (18:37), and the king sends them to [[Yeshaʿyahu|YəshaʿYāhū]] (19:2).
 
 ## What becomes of the key
 
@@ -44,7 +44,7 @@ The key of Isaiah 22:22 comes back almost word for word in the vision of [[Yoḥ
 
 ## See also
 
-The one he replaces: [[Shèvnāʾ]]. His king: [[Ḥizqiyyāhū]]. The king who bore this name before receiving another: [[Yehoyaqim|Yəhōyāqīm]].
+The one he replaces: [[Shèvnāʾ]]. His king: [[ḤizqiYYāhū]]. The king who bore this name before receiving another: [[Yehoyaqim|Yəhōyāqīm]].
 
 What the name and the peg say: **qūm**, **māqōm**, **kāvōd**.
 
@@ -68,3 +68,5 @@ Three other people bear it.
 — · אֶלְיָקִים
 
 Several people bear this name; the number 471 belongs to all of them.
+
+Nature : personne

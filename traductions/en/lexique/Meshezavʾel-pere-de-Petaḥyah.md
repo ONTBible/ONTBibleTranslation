@@ -1,4 +1,4 @@
-# Məshézavʾél, father of Pəthaḥyāh
+# MəshézavʾÉl, father of PəthaḥYāh
 
 ## Pronunciation
 
@@ -11,22 +11,22 @@
 
 ## The **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) means “delivered by **ʾÉl**”. **ʾÉl** is a name of God.
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) means “delivered by **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## The father of a man of the king
 
-His son [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] handles, before the king of [[Paras|Pāřas]], everything that concerns the people (*Nehemiah* 11:24). The family is from the tribe of [[Yehudah|Yəhūdāh]], in the branch of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Two other men bear this name at the same time. One is the grandfather of a [[Meshezavʾel-grand-pere-de-Meshullam|worker on the wall]] (*Nehemiah* 3:4). The other [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|signs the pledge]] of the people (*Nehemiah* 10:22 (10:21)). In some of these places it may be the same man.
+His son [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]] handles, before the king of [[Paras|Pāřas]], everything that concerns the people (*Nehemiah* 11:24). The family is from the tribe of [[Yehudah|Yəhūdāh]], in the branch of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Two other men bear this name at the same time. One is the grandfather of a [[Meshezavʾel-grand-pere-de-Meshullam|worker on the wall]] (*Nehemiah* 3:4). The other [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|signs the pledge]] of the people (*Nehemiah* 10:22 (10:21)). In some of these places it may be the same man.
 
 ## See also
 
-Son: [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]].
+Son: [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél, leader of the people under Nəḥèmyāh]]
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél, grandfather of Məshullām]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl, leader of the people under NəḥèmYāh]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl, grandfather of Məshullām]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · מְשֵׁיזַבְאֵל
 
 Several people bear this name; the number 4898 belongs to all of them.
+
+Nature : personne

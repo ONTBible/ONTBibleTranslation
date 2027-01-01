@@ -18,11 +18,11 @@ The man of great possessions, who goes away sad, is a *neaniskos* (*Matthew* 19:
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*bāḥūř* / בָּחוּר | *neaniskos* / νεανίσκος), the young man, in 17 of the 31 uses compared. The *naʿař*, the boy, comes next, 8 times.
 
-[[Yoʾel|Yōʾél]] promised dreams to the elders and visions to the *baḥūřīm* (*Joel* 3:1). [[Kefaʾ|Kéfāʾ]] quotes this passage: “*your* neaniskoi *will see visions*” (*Acts of the Apostles* 2:17).
+[[Yoʾel|YōʾÉl]] promised dreams to the elders and visions to the *baḥūřīm* (*Joel* 3:1). [[Kefaʾ|Kéfāʾ]] quotes this passage: “*your* neaniskoi *will see visions*” (*Acts of the Apostles* 2:17).
 
 ### Those who serve
 
-The word also refers to the young man on duty. [[Shappiraʾ|Shappīřāʾ]] dies soon after [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], her **ʾīsh**; the *neaniskoi* come in, carry her out and bury her (*Acts of the Apostles* 5:10).
+The word also refers to the young man on duty. [[Shappiraʾ|Shappīřāʾ]] dies soon after [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], her **ʾīsh**; the *neaniskoi* come in, carry her out and bury her (*Acts of the Apostles* 5:10).
 
 In the empty tomb, the women see “*a* neaniskon *sitting on the right, dressed in a white robe*” (*Mark* 16:5). The story does not say who he is.
 

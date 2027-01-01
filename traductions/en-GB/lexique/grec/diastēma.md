@@ -10,7 +10,7 @@
 
 Between two fingers held apart there is a (*diastēma* / διάστημα). There is one between two musical notes too, and between the centre of a circle and its edge. ==It is the space that separates two points==, and Greek says it of time as well as of places.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] has just dropped dead, and he has been buried. “*There was a* diastēma *of about three hours, and his* **ʾishshāh**, *who did not know what had happened, came in*” (*Acts of the Apostles* 5:7). The story leaves that time empty. It says only that [[Shappiraʾ|Shappīřāʾ]] does not know.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] has just dropped dead, and he has been buried. “*There was a* diastēma *of about three hours, and his* **ʾishshāh**, *who did not know what had happened, came in*” (*Acts of the Apostles* 5:7). The story leaves that time empty. It says only that [[Shappiraʾ|Shappīřāʾ]] does not know.
 
 ## How we know this
 

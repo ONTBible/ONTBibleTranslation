@@ -10,7 +10,7 @@ A wall, a coat of lime, and you no longer see what is underneath: (*koniaō* / �
 
 Both uses are reproaches. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares some scribes and [[Farisaioi|Pəřūshīm]] “*to tombs* kekoniamenois”, beautiful on the outside and full of dead people's bones on the inside (*Matthew* 23:27).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] is brought before the council. The **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] orders that he be struck on the mouth. He answers: “**ʾĔlohīm** *is going to strike you, you* kekoniamene *wall!*” (*Acts of the Apostles* 23:3). This man, he adds, is sitting there to judge according to the *Tōřāh*, and he goes against it by giving the order to strike.
+[[Shaʾul-de-Tarsos|Shāʾūl]] is brought before the council. The **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] orders that he be struck on the mouth. He answers: “**ʾĔlohīm** *is going to strike you, you* kekoniamene *wall!*” (*Acts of the Apostles* 23:3). This man, he adds, is sitting there to judge according to the *Tōřāh*, and he goes against it by giving the order to strike.
 
 ## How we know this
 

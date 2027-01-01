@@ -26,3 +26,5 @@ Klēmēs est le seul de ces compagnons à être nommé. Des autres, [[Shaʾul-de
 G2815 · Κλήμης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κλήμης.
+
+Nature : personne

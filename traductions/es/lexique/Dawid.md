@@ -17,11 +17,11 @@ Es ==el único que lo lleva==. El texto hebreo escribe este nombre más de mil v
 
 ## El pastor
 
-[[Shemuʾel|Shəmūʾél]] llega a [[Beit-Leḥem|Béth Lèḥèm]] con un cuerno de aceite. [[Yishai|Yishay]] hace pasar a sus hijos delante de él, uno por uno. El primero es alto, y [[Shemuʾel|Shəmūʾél]] cree haberlo encontrado. **YHWH** lo detiene: no mires ni su apariencia ni lo **gāvoah** de su **qōmāh**, porque **hā-ʾĀdām** ve lo que está ante los ojos, ==y **YHWH** ve en el **lévāv**== (*1 Samuel* 16:7).
+[[Shemuʾel|ShəmūʾÉl]] llega a [[Beit-Leḥem|Béth Lèḥèm]] con un cuerno de aceite. [[Yishai|Yishay]] hace pasar a sus hijos delante de él, uno por uno. El primero es alto, y [[Shemuʾel|ShəmūʾÉl]] cree haberlo encontrado. **YHWH** lo detiene: no mires ni su apariencia ni lo **gāvoah** de su **qōmāh**, porque **hā-ʾĀdām** ve lo que está ante los ojos, ==y **YHWH** ve en el **lévāv**== (*1 Samuel* 16:7).
 
 Pasan siete hijos, y ninguno es el bueno. «*Queda todavía el pequeño — es **řoʿèh** con el ganado menor*» (16:11). No se sentarán hasta que él esté ahí.
 
-Lo hacen venir del campo. [[Shemuʾel|Shəmūʾél]] derrama el aceite sobre él ==en medio de sus hermanos==, y la **řūaḥ** de **YHWH** se lanza sobre él ==a partir de ese día== (16:13). Nadie dice nada. Él vuelve con los animales.
+Lo hacen venir del campo. [[Shemuʾel|ShəmūʾÉl]] derrama el aceite sobre él ==en medio de sus hermanos==, y la **řūaḥ** de **YHWH** se lanza sobre él ==a partir de ese día== (16:13). Nadie dice nada. Él vuelve con los animales.
 
 El pastor sigue estando en sus gestos. Ante [[Golyat|Golyāth]], elige cinco piedras lisas en el torrente y las pone ==en su **kəlī** de pastor== (*1 Samuel* 17:40). Ante [[Shaʾul-fils-de-Qish|Shāʾūl]] atormentado, toma el *kinnōř* y toca, y el tormento se va (16:23).
 
@@ -31,7 +31,7 @@ Aquel sobre quien se ha derramado el aceite se llama *māshīaḥ* (*māshīaḥ
 
 En una cueva entra [[Shaʾul-fils-de-Qish|Shāʾūl]], sin saber que Dāwid está escondido al fondo. Los hombres de Dāwid le dicen: es el día. Él corta solamente el borde del manto, y ==su **lév** lo golpea== enseguida. Dice a sus hombres que no extenderá la mano contra su señor, ==porque es el *māshīaḥ* de **YHWH**== (*1 Samuel* 24:7 (24:6)).
 
-Será ungido ==tres veces==: por [[Shemuʾel|Shəmūʾél]] en [[Beit-Leḥem|Béth Lèḥèm]], por los hombres de [[Yehudah|Yəhūdāh]] en [[Ḥèvřōn]] (*2 Samuel* 2:4), por los ancianos de [[Yisraʾel|Yisřāʾél]] otra vez en [[Ḥevron|Ḥèvřōn]] (5:3). Y las palabras que las tribus de [[Yisřāʾél]] le recuerdan ese día retoman su primer oficio: «*Tú apacentarás a mi pueblo*» (5:2). Tiene treinta años. Toma la fortaleza de [[Tsiyyōn]], que pasa a ser ==la ciudad de Dāwid== (5:7), y reina cuarenta años.
+Será ungido ==tres veces==: por [[Shemuʾel|ShəmūʾÉl]] en [[Beit-Leḥem|Béth Lèḥèm]], por los hombres de [[Yehudah|Yəhūdāh]] en [[Ḥèvřōn]] (*2 Samuel* 2:4), por los ancianos de [[Yisraʾel|YisřāʾÉl]] otra vez en [[Ḥevron|Ḥèvřōn]] (5:3). Y las palabras que las tribus de [[YisřāʾÉl]] le recuerdan ese día retoman su primer oficio: «*Tú apacentarás a mi pueblo*» (5:2). Tiene treinta años. Toma la fortaleza de [[Tsiyyōn]], que pasa a ser ==la ciudad de Dāwid== (5:7), y reina cuarenta años.
 
 ## La casa prometida
 
@@ -47,13 +47,13 @@ Luego le da la vuelta a la frase. No es Dāwid quien hará una casa a **YHWH**: 
 
 El pastor toma a la **ʾishshāh** de otro, [[Bat-Shevaʿ|Bath-Shèvaʿ]], y hace matar a su marido. [[Natan-le-naviʾ|Nāthān]] viene a contarle ==una historia de ovejas==: un pobre tenía una sola cordera, que comía de su pan y dormía contra él, y el rico se la quitó (*2 Samuel* 12:3). Dāwid se enfurece contra el rico. [[Natan-le-naviʾ|Nāthān]] le dice: «*El **ʾīsh** eres tú*» (12:7).
 
-Él no se defiende: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==he errado el blanco ante **YHWH**==, el verbo **ḥātāʾ** (12:13). El resto del libro es la historia de su casa que se desgarra — [[ʾAvshālōm]], después [[ʾĂdoniyyāh]]. Muere viejo, y es sepultado en la ciudad de Dāwid (*1 Reyes* 2:10). Su hijo [[Shelomoh|Shəlomoh]] construirá la casa que él no construyó.
+Él no se defiende: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==he errado el blanco ante **YHWH**==, el verbo **ḥātāʾ** (12:13). El resto del libro es la historia de su casa que se desgarra — [[ʾAvshālōm]], después [[ʾĂdoniYYāh]]. Muere viejo, y es sepultado en la ciudad de Dāwid (*1 Reyes* 2:10). Su hijo [[Shelomoh|Shəlomoh]] construirá la casa que él no construyó.
 
 ## Lo que los nəvīʾīm hacen con él
 
-Los **nəvīʾīm** escriben después de él, y conservan su nombre para decir lo que viene. «*Levantaré la choza de Dāwid que ha caído*» (*Amós* 9:11). Y [[Yeḥezqeʾl|Yəḥèzqéʾl]], casi cuatro siglos después de su muerte: «*Haré levantarse sobre ellas un solo **řoʿèh**, mi siervo Dāwid; él las apacentará*» (*Ezequiel* 34:23). El texto no dice si es el hombre que vuelve o un hijo de su casa que lleva su nombre. Dice ==un pastor==.
+Los **nəvīʾīm** escriben después de él, y conservan su nombre para decir lo que viene. «*Levantaré la choza de Dāwid que ha caído*» (*Amós* 9:11). Y [[Yeḥezqeʾl|YəḥèzqÉʾl]], casi cuatro siglos después de su muerte: «*Haré levantarse sobre ellas un solo **řoʿèh**, mi siervo Dāwid; él las apacentará*» (*Ezequiel* 34:23). El texto no dice si es el hombre que vuelve o un hijo de su casa que lleva su nombre. Dice ==un pastor==.
 
-Setenta y tres salmos llevan *lə-Dāwid* como título. La preposición puede significar ==de Dāwid, para Dāwid, a la manera de Dāwid== — el título no decide. Sus últimas palabras lo nombran a él mismo: el **gèvèř** que fue levantado en alto, ==el *māshīaḥ* del **ʾĔlohīm** de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, y luego *nəʿīm zəmiřōth [[Yisraʾel|Yisřāʾél]]* (*2 Samuel* 23:1). Estas últimas palabras se traducen ==el dulce cantor de [[Yisraʾel|Yisřāʾél]]==, o ==aquel a quien aman los cantos de [[Yisraʾel|Yisřāʾél]]==: el hebreo lleva las dos.
+Setenta y tres salmos llevan *lə-Dāwid* como título. La preposición puede significar ==de Dāwid, para Dāwid, a la manera de Dāwid== — el título no decide. Sus últimas palabras lo nombran a él mismo: el **gèvèř** que fue levantado en alto, ==el *māshīaḥ* del **ʾĔlohīm** de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, y luego *nəʿīm zəmiřōth [[Yisraʾel|YisřāʾÉl]]* (*2 Samuel* 23:1). Estas últimas palabras se traducen ==el dulce cantor de [[Yisraʾel|YisřāʾÉl]]==, o ==aquel a quien aman los cantos de [[Yisraʾel|YisřāʾÉl]]==: el hebreo lleva las dos.
 
 ## En las Bəsōřōth
 
@@ -77,9 +77,9 @@ El Nuevo Testamento lo llama (*Dauid* / Δαυίδ). Allí donde (*Dāwid* / ד�
 
 ## Ver también
 
-Su casa: [[Yishai|Yishay]], su padre; [[ʿŌvéd]] y [[Rut|Řūth]] antes que él; [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
+Su casa: [[Yishai|Yishay]], su padre; [[ʿŌvéd]] y [[Rut|Řūth]] antes que él; [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniYYāh]], [[Shelomoh|Shəlomoh]].
 
-A su alrededor: [[Shemuʾel|Shəmūʾél]], que lo unge; [[Shaʾul-fils-de-Qish|Shāʾūl]], que lo persigue; [[Yehonatan|Yəhōnāthān]], que lo ama; [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
+A su alrededor: [[Shemuʾel|ShəmūʾÉl]], que lo unge; [[Shaʾul-fils-de-Qish|Shāʾūl]], que lo persigue; [[Yehonatan|Yəhōnāthān]], que lo ama; [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
 
 Sus lugares: [[Beit-Leḥem|Béth Lèḥèm]], [[Ḥèvřōn]], [[Tsiyyōn]], [[Yerushalayim|Yəřūshālayim]].
 
@@ -96,3 +96,5 @@ Lo que él es: **řoʿèh**, **mèlèkh**. Los que cantan con él: [[ʾAsaf-fils
 
 1732 · דָּוִד
 G1138 · Δαυίδ
+
+Nature : personne

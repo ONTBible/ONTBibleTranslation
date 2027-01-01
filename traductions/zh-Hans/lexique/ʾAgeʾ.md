@@ -29,3 +29,5 @@
 ## Source
 
 89 · אָגֵא
+
+Nature : personne

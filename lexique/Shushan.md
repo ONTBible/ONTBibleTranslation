@@ -34,9 +34,9 @@ Le jour prévu pour les tuer, les [[Ioudaioi|Yəhūdīm]] se battent, et c'est e
 
 ## Deux autres hommes
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] y est au service du roi. C'est là que son frère [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]] lui dit que la muraille de [[Yerushalayim|Yəřūshālayim]] a des brèches et que ses portes sont brûlées (*Néhémie* 1:1-3).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] y est au service du roi. C'est là que son frère [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]] lui dit que la muraille de [[Yerushalayim|Yəřūshālayim]] a des brèches et que ses portes sont brûlées (*Néhémie* 1:1-3).
 
-[[Daniyyeʾl|Dāniyyéʾl]] s'y voit en vision, au bord de l'[[ʾUlay|ʾŪlāy]], devant un bélier à deux cornes (*Daniel* 8:2-3).
+[[Daniyyeʾl|DāniyyÉʾl]] s'y voit en vision, au bord de l'[[ʾUlay|ʾŪlāy]], devant un bélier à deux cornes (*Daniel* 8:2-3).
 
 ## Ce que la terre a rendu
 
@@ -44,7 +44,7 @@ Le roi Darius y a bâti un grand palais. Des archéologues français en ont retr
 
 ## Voir aussi
 
-Ceux qui y vivent : [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Le pays : [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
+Ceux qui y vivent : [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Le pays : [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
 
 ## D'où nous le savons
 
@@ -56,3 +56,5 @@ Ceux qui y vivent : [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|H
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

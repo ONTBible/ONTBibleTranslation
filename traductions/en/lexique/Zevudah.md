@@ -13,17 +13,17 @@
 
 (*Zəvūdāh* / זְבוּדָה). The name probably comes from the verb *zāvad*, to give a present. [[Leʾah|Léʾāh]] uses it at the birth of a son: “*ʾĔlohīm has given me a fine present*” (*Genesis* 30:20).
 
-## The other wife of Yoʾshiyyāhū
+## The other wife of YoʾshiYYāhū
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] had sons by at least two women. Zəvūdāh is the mother of [[Yehoyaqim|Yəhōyāqīm]] (*2 Kings* 23:36). The other woman, [[Ḥamutal|Ḥămūtal]], is the mother of [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
+[[Yoʾshiyyahu|YoʾshiYYāhū]] had sons by at least two women. Zəvūdāh is the mother of [[Yehoyaqim|Yəhōyāqīm]] (*2 Kings* 23:36). The other woman, [[Ḥamutal|Ḥămūtal]], is the mother of [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]].
 
 At the father's death, the people first choose a son of [[Ḥamutal|Ḥămūtal]]. The king of [[Mitsrayim|Mitsřayim]] removes him and puts Zəvūdāh's son in his place. The text says nothing of what the two mothers thought about it.
 
 ## See also
 
-House: [[Pedayah-pere-de-Zevudah|Pədāyāh]], the father.
+House: [[Pedayah-pere-de-Zevudah|PədāYāh]], the father.
 
-**ʾīsh**: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+**ʾīsh**: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 Son: [[Yehoyaqim|Yəhōyāqīm]].
 
@@ -36,3 +36,5 @@ Son: [[Yehoyaqim|Yəhōyāqīm]].
 ## Source
 
 2080 · זְבוּדָה
+
+Nature : personne

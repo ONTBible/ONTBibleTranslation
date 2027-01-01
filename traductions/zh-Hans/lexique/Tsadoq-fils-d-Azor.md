@@ -35,7 +35,7 @@
 
 另有七个人也叫这个名字。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（察¯多¯刻），Baʿănāʾ（巴亚˘纳¯′）的儿子]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq（察¯多¯刻），ʾImméř（以姆梅尔）的儿子]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq（察¯多¯刻），Dāwid（达¯威德）的 kohén（科亥恩）]]
@@ -55,3 +55,5 @@
 G4524 · Σαδώκ
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

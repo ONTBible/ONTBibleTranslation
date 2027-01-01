@@ -39,3 +39,5 @@
 ## Source
 
 5268 · נִסְרֹךְ
+
+Nature : dieu

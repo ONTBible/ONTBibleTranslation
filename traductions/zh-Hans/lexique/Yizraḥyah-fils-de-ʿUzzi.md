@@ -1,4 +1,4 @@
-# Yizřaḥyāh（易兹喇合雅¯°），ʿUzzī（伍兹济¯）的儿子
+# YizřaḥYāh（易兹喇合雅¯°），ʿUzzī（伍兹济¯）的儿子
 
 ## 读音
 
@@ -10,23 +10,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yizřaḥyāh* / יִזְרַחְיָה）（易兹喇合雅¯°）。这个名字的意思是“Yāh 将升起”，或者“Yāh 将发光”，用的是说太阳升起的那个动词。Yāh 是 **YHWH** 的简短形式。
+（*YizřaḥYāh* / יִזְרַחְיָה）（易兹喇合雅¯°）。这个名字的意思是“Yāh 将升起”，或者“Yāh 将发光”，用的是说太阳升起的那个动词。Yāh 是 **YHWH** 的简短形式。
 
 ## ʿUzzī（伍兹济¯）唯一写出名字的儿子
 
-这一节开头说“[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）*的儿子们*”，是复数，却只给了一个名字：Yizřaḥyāh（易兹喇合雅¯°；*历代志上* 7:3）。这家人是靠他传下去的。他有四个儿子，文本却说有五位首领。第五位大概就是 Yizřaḥyāh（易兹喇合雅¯°），和孩子们一起算。他们属于 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派。
+这一节开头说“[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）*的儿子们*”，是复数，却只给了一个名字：YizřaḥYāh（易兹喇合雅¯°；*历代志上* 7:3）。这家人是靠他传下去的。他有四个儿子，文本却说有五位首领。第五位大概就是 YizřaḥYāh（易兹喇合雅¯°），和孩子们一起算。他们属于 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派。
 
 ## 另见
 
 家人：父亲 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）。
 
-儿女：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]（米¯桦¯埃勒）、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]]（俄瓦德雅¯°）、[[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]（约¯埃勒）和 [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]]（易什席伊雅¯°）。
+儿女：[[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]]（米¯桦¯埃勒）、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]]（俄瓦德雅¯°）、[[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]]（约¯埃勒）和 [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]]（易什席伊雅¯°）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yizraḥyah-chef-des-chanteurs|Yizřaḥyāh（易兹喇合雅¯°），歌手的首领]]
+- [[Yizraḥyah-chef-des-chanteurs|YizřaḥYāh（易兹喇合雅¯°），歌手的首领]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 — · יִזְרַחְיָה
 
 叫这个名字的不止一个人；编号 3156 是他们共用的。
+
+Nature : personne

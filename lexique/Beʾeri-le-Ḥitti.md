@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · בְּאֵרִי
 
 Plusieurs personnes portent ce nom ; le numéro 882 est le leur à toutes.
+
+Nature : personne

@@ -17,7 +17,7 @@ Das Buch der *Richter* nennt die Stadt anders: Timnath Ḥèřès (*Timnath Ḥ�
 
 ## Der Letzte, der etwas bekommt
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hat [[Yisraʾel|Yisřāʾél]] ins Land geführt. Er verteilt den Boden unter die Stämme. ==Als alle ihren Anteil bekommen haben, gibt das Volk auch ihm einen== (*Josua* 19:49). **YHWH** hat es so angeordnet (*Josua* 19:50).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hat [[Yisraʾel|YisřāʾÉl]] ins Land geführt. Er verteilt den Boden unter die Stämme. ==Als alle ihren Anteil bekommen haben, gibt das Volk auch ihm einen== (*Josua* 19:49). **YHWH** hat es so angeordnet (*Josua* 19:50).
 
 Er wählt diese Stadt, im Bergland von [[ʾEfrayim|ʾÈfřayim]]. „*Er baute die Stadt und wohnte darin*“ (*Josua* 19:50).
 
@@ -25,7 +25,7 @@ Er wählt diese Stadt, im Bergland von [[ʾEfrayim|ʾÈfřayim]]. „*Er baute d
 
 Er stirbt mit hundertzehn Jahren. Man begräbt ihn auf seinem Land, in Timnath Sèřaḥ, „*nördlich vom Berg [[Gaʿash|Gāʿash]]*“ (*Josua* 24:29-30; *Richter* 2:8-9).
 
-Die alte griechische Übersetzung fügt eine Einzelheit hinzu. In Timnath Sèřaḥ hat man die Steinmesser niedergelegt, mit denen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] die Söhne von [[Yisraʾel|Yisřāʾél]] beschnitten hatte.
+Die alte griechische Übersetzung fügt eine Einzelheit hinzu. In Timnath Sèřaḥ hat man die Steinmesser niedergelegt, mit denen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] die Söhne von [[Yisraʾel|YisřāʾÉl]] beschnitten hatte.
 
 ## Wo sie zu finden ist
 
@@ -45,3 +45,5 @@ Der dort ruht: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Der Berg in der Nähe: [
 ## Source
 
 8556 · תִּמְנַת סֶרַח
+
+Nature : lieu

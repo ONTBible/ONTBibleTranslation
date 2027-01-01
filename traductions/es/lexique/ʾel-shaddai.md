@@ -60,4 +60,4 @@ Muchas Biblias en español dicen «el Dios Todopoderoso». La palabra viene del 
 
 410 + 7706 · אֵל שַׁדַּי
 
-Nature : mot
+Nature : nom divin

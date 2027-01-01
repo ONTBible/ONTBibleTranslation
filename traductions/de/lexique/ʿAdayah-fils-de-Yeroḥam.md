@@ -1,4 +1,4 @@
-# ʿĂdāyāh, Sohn von Yəřoḥām
+# ʿĂdāYāh, Sohn von Yəřoḥām
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) bedeutet „Yāh hat sich geschmückt“, wie man ein Schmuckstück anlegt. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿĂdāYāh* / עֲדָיָה) bedeutet „Yāh hat sich geschmückt“, wie man ein Schmuckstück anlegt. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Eine kurze und eine lange Ahnenreihe
 
-ʿĂdāyāh ist ein **kohén**. Er lässt sich nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] nieder. Zwei Listen geben seine Vorfahren an. Die erste nennt drei: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] und [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1. Chronik* 9:12). Die zweite schiebt zwischen [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] und [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] drei weitere Namen ein (*Nehemia* 11:12). Auf Hebräisch kann „Sohn von“ auch „Nachkomme von“ bedeuten. ʿĂdāyāh ist nicht allein gekommen: Seine Brüder, Familienoberhäupter, sind 242 (*Nehemia* 11:13).
+ʿĂdāYāh ist ein **kohén**. Er lässt sich nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] nieder. Zwei Listen geben seine Vorfahren an. Die erste nennt drei: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] und [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]] (*1. Chronik* 9:12). Die zweite schiebt zwischen [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] und [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] drei weitere Namen ein (*Nehemia* 11:12). Auf Hebräisch kann „Sohn von“ auch „Nachkomme von“ bedeuten. ʿĂdāYāh ist nicht allein gekommen: Seine Brüder, Familienoberhäupter, sind 242 (*Nehemia* 11:13).
 
 ## Siehe auch
 
@@ -23,11 +23,11 @@ Das Haus: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], der Vater.
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh aus der ersten Familie von Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh aus der zweiten Familie von Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, Sohn von Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, Sohn von Yōyāřīv]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, Vater von Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh aus der ersten Familie von Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh aus der zweiten Familie von Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, Sohn von Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, Sohn von Yōyāřīv]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, Vater von Yədīdāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Fünf weitere Personen tragen ihn.
 — · עֲדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5718 gehört ihnen allen.
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## The well they sing to
 
-[[Yisraʾel|Yisřāʾél]] is walking through the desert, east of the Salt Sea, a little beyond the stream of the [[ʾArnon|ʾAřnōn]]. This time, no one complains of thirst. **YHWH** says to [[Mosheh|Moshèh]]: “*Gather the people, so that I may give them water*” (*Numbers* 21:16). And the people sing. They speak to the well as if it were someone:
+[[Yisraʾel|YisřāʾÉl]] is walking through the desert, east of the Salt Sea, a little beyond the stream of the [[ʾArnon|ʾAřnōn]]. This time, no one complains of thirst. **YHWH** says to [[Mosheh|Moshèh]]: “*Gather the people, so that I may give them water*” (*Numbers* 21:16). And the people sing. They speak to the well as if it were someone:
 
 “*Rise up, well! Answer it!*” (21:17).
 
@@ -39,3 +39,5 @@ A man whose name comes from the same word: [[Beʾeraʾ|Bəʾéřāʾ]]. The well
 ## Source
 
 876 · בְּאֵר
+
+Nature : lieu

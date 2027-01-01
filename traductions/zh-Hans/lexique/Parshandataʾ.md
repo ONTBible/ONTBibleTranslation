@@ -35,3 +35,5 @@
 ## Source
 
 6577 · פַּרְשַׁנְדָּתָא
+
+Nature : personne

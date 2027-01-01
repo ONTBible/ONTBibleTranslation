@@ -26,3 +26,5 @@ En ese momento, la reina tiene sus propios invitados: ha convidado a las mujeres
 ## Source
 
 2242 · זֵתַר
+
+Nature : personne

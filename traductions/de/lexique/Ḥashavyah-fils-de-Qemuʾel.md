@@ -1,4 +1,4 @@
-# Ḥăshavyāh, Sohn von Qəmūʾél
+# ḤăshavYāh, Sohn von QəmūʾÉl
 
 ## Aussprache
 
@@ -11,26 +11,26 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) bedeutet „Yāh hat es angerechnet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) bedeutet „Yāh hat es angerechnet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Zwei Oberhäupter für Léwī
 
-Jeder Stamm hat sein Oberhaupt. Der von [[Lewi|Léwī]] hat zwei. Ḥăshavyāh, Sohn von [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], leitet den Stamm. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] leitet gesondert die Nachkommen von [[ʾAharon|ʾAhăřon]], die **kohănīm**, die am Altar dienen (*1. Chronik* 27:17). Ein anderer Mann aus [[Lewi|Léwī]] mit fast demselben Namen beaufsichtigt zur selben Zeit den Westen des [[Yarden|Yařdén]] (*1. Chronik* 26:30). Der Text sagt nicht, ob es derselbe ist.
+Jeder Stamm hat sein Oberhaupt. Der von [[Lewi|Léwī]] hat zwei. ḤăshavYāh, Sohn von [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl]], leitet den Stamm. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] leitet gesondert die Nachkommen von [[ʾAharon|ʾAhăřon]], die **kohănīm**, die am Altar dienen (*1. Chronik* 27:17). Ein anderer Mann aus [[Lewi|Léwī]] mit fast demselben Namen beaufsichtigt zur selben Zeit den Westen des [[Yarden|Yařdén]] (*1. Chronik* 26:30). Der Text sagt nicht, ob es derselbe ist.
 
 ## Siehe auch
 
-Das Haus: [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], der Vater.
+Das Haus: [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh aus der Familie von Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, Oberhaupt in Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, Sohn von ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, Sohn von Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, Sohn von Mattanyāh]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, aus Kāsifyāʾ gekommen]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh aus der Familie von ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, Oberhaupt in Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, Sohn von ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, Sohn von Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, Sohn von MattanYāh]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, aus Kāsifyāʾ gekommen]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Sechs weitere Personen tragen ihn.
 — · חֲשַׁבְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

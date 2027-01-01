@@ -1,4 +1,4 @@
-# Dəlāyāh, Vorfahr einer Familie von ungewisser Herkunft
+# DəlāYāh, Vorfahr einer Familie von ungewisser Herkunft
 
 ## Aussprache
 
@@ -9,18 +9,18 @@
 
 ## Der **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) bedeutet „Yāh hat geschöpft“, so wie man Wasser aus einem Brunnen zieht. Yāh ist eine Kurzform von **YHWH**.
+(*DəlāYāh* / דְּלָיָה) bedeutet „Yāh hat geschöpft“, so wie man Wasser aus einem Brunnen zieht. Yāh ist eine Kurzform von **YHWH**.
 
 ## Vom Salzhügel gekommen
 
-Reisende kommen aus fünf Orten im Land [[Bavel|Bāvèl]], etwa aus [[Tel-Melaḥ|Tél Mèlaḥ]], „dem Salzhügel“. Man fragt sie, aus welcher Familie sie stammen. Sie können nicht sagen, „*ob sie aus [[Yisraʾel|Yisřāʾél]] sind*“ (*Esra* 2:59). Die Söhne von Dəlāyāh werden als Erste genannt, vor denen von [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] und von [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Die drei Familien zählen 652 Personen (*Esra* 2:60) oder 642 (*Nehemia* 7:62). Sie kehren trotzdem mit den anderen heim.
+Reisende kommen aus fünf Orten im Land [[Bavel|Bāvèl]], etwa aus [[Tel-Melaḥ|Tél Mèlaḥ]], „dem Salzhügel“. Man fragt sie, aus welcher Familie sie stammen. Sie können nicht sagen, „*ob sie aus [[Yisraʾel|YisřāʾÉl]] sind*“ (*Esra* 2:59). Die Söhne von DəlāYāh werden als Erste genannt, vor denen von [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] und von [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Die drei Familien zählen 652 Personen (*Esra* 2:60) oder 642 (*Nehemia* 7:62). Sie kehren trotzdem mit den anderen heim.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, Sohn von ʾÈlyōʿénay]]
-- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh, Vater von Shəmaʿyāh]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, Sohn von ʾÈlYōʿénay]]
+- [[Delayah-pere-de-Shemaʿyah|DəlāYāh, Vater von ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · דְּלָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1806 gehört ihnen allen.
+
+Nature : personne

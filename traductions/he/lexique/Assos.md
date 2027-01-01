@@ -37,3 +37,5 @@
 ## Source
 
 G789 · Ἆσσος
+
+Nature : lieu

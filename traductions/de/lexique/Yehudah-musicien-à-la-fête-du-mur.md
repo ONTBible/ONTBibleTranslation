@@ -20,7 +20,7 @@ Im Namen Yəhūdāh hört man das Verb „loben“, „danken“. Aus derselben 
 
 Das Haus: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], der Vater.
 
-Die Brüder: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Die Brüder: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Derselbe Name
 
@@ -50,3 +50,5 @@ Elf weitere Personen tragen ihn.
 — · יְהוּדָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3063 gehört ihnen allen.
+
+Nature : personne

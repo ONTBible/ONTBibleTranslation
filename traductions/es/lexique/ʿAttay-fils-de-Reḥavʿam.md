@@ -13,13 +13,13 @@
 
 ## Hermano del próximo rey
 
-ʿAttay tiene la misma madre que [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], el futuro **mèlèkh** de [[Yehudah|Yəhūdāh]]. Es [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], la esposa a la que [[Reḥavʿam|Řəḥavʿām]] ama más. Tiene cuatro hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Crónicas* 11:20). El rey elige al primero para reinar. A ʿAttay, el segundo, no se lo vuelve a nombrar. Un combatiente de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], que vino a unirse a [[Dawid|Dāwid]], había llevado este nombre antes que él (*1 Crónicas* 12:12 (12:11)).
+ʿAttay tiene la misma madre que [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], el futuro **mèlèkh** de [[Yehudah|Yəhūdāh]]. Es [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], la esposa a la que [[Reḥavʿam|Řəḥavʿām]] ama más. Tiene cuatro hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Crónicas* 11:20). El rey elige al primero para reinar. A ʿAttay, el segundo, no se lo vuelve a nombrar. Un combatiente de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], que vino a unirse a [[Dawid|Dāwid]], había llevado este nombre antes que él (*1 Crónicas* 12:12 (12:11)).
 
 ## Ver también
 
 Sus padres: [[Reḥavʿam|Řəḥavʿām]], su padre, y [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], su madre.
 
-Sus hermanos y hermanas: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Sus hermanos y hermanas: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · עַתַּי
 
 Varias personas llevan este nombre; el número 6262 es el de todas ellas.
+
+Nature : personne

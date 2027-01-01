@@ -17,7 +17,7 @@ En español se llama Caná de Galilea. El pueblo solo nos es conocido por el gri
 
 ## El pueblo
 
-Una aldea de las colinas del bajo [[Gālīl]], al septentrión de [[Natsrat|Nātsəřath]]. ==Dos lugares se disputan su nombre==: Kafr Kanna, donde se muestra desde hace siglos la iglesia de las bodas, y Khirbet Qana, una colina en ruinas más lejos hacia el septentrión, donde se ha excavado una aldea judía del tiempo de los romanos. La ONT no decide. Es la aldea de [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Juan* 21:2), el que preguntaba si de [[Natsrat|Nātsəřath]] podía salir algo bueno (*Juan* 1:46).
+Una aldea de las colinas del bajo [[Gālīl]], al septentrión de [[Natsrat|Nātsəřath]]. ==Dos lugares se disputan su nombre==: Kafr Kanna, donde se muestra desde hace siglos la iglesia de las bodas, y Khirbet Qana, una colina en ruinas más lejos hacia el septentrión, donde se ha excavado una aldea judía del tiempo de los romanos. La ONT no decide. Es la aldea de [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*Juan* 21:2), el que preguntaba si de [[Natsrat|Nātsəřath]] podía salir algo bueno (*Juan* 1:46).
 
 ### Las bodas
 
@@ -48,3 +48,5 @@ Su región: [[Gālīl]]. Su vecina: [[Natsrat|Nātsəřath]]. La ciudad de abajo
 G2580 · Κανά
 
 El pueblo solo nos llega por el griego de *Juan*, Κανὰ τῆς Γαλιλαίας. El texto hebreo nombra, sí, unos lugares llamados Qānāh, pero son otros lugares.
+
+Nature : lieu

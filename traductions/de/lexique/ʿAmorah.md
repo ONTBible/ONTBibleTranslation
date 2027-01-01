@@ -51,3 +51,5 @@ Der König: [[Birshaʿ|Biřshaʿ]].
 
 6017 · עֲמֹרָה
 G1116 · Γόμορρα
+
+Nature : lieu

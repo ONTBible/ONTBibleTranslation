@@ -36,3 +36,5 @@ Der ihren Namen ruft: der [[Ravshaqeh|Řavshāqéh]]. Das Reich, das sie eingeno
 ## Source
 
 774 · אַרְפָּד
+
+Nature : lieu

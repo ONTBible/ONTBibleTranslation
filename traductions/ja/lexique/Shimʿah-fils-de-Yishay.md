@@ -15,7 +15,7 @@
 
 ## 三番目の息子
 
-[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）は、次の**mèlèkh**（メレ゚ッㇸ）を[[Yishai|Yishay]]（イィシャィ）の息子たちの中に探しに、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）へ来ました。息子たちは一人ずつ彼の前を通ります。三番目が進み出ます。「***YHWH**は、この者も選ばなかった*」（*サムエル記上* 16:9）。選ばれるのは末の子、[[Dawid|Dāwid]]（ダーウィㇳ゙）です。
+[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）は、次の**mèlèkh**（メレ゚ッㇸ）を[[Yishai|Yishay]]（イィシャィ）の息子たちの中に探しに、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）へ来ました。息子たちは一人ずつ彼の前を通ります。三番目が進み出ます。「***YHWH**は、この者も選ばなかった*」（*サムエル記上* 16:9）。選ばれるのは末の子、[[Dawid|Dāwid]]（ダーウィㇳ゙）です。
 
 その少し後、上の二人と彼は、[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）に従って[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）との戦いに出ます（*サムエル記上* 17:13）。[[Dawid|Dāwid]]（ダーウィㇳ゙）が[[Golyat|Golyāth]]（ゴㇽ゚ヤーㇲ゚）に立ち向かう日、パンを届けに来たのは、この三人のところです。
 
@@ -31,7 +31,7 @@
 
 家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 息子：[[Yonadav|Yōnādāv]]（ヨーナーダーヴ）。
 
@@ -44,3 +44,5 @@
 ## Source
 
 8093 · שִׁמְעָה
+
+Nature : personne

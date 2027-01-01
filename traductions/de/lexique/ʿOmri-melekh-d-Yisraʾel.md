@@ -1,4 +1,4 @@
-# ʿOmřī, mèlèkh von Yisřāʾél
+# ʿOmřī, mèlèkh von YisřāʾÉl
 
 ## Aussprache
 
@@ -14,7 +14,7 @@
 
 ## Von den Soldaten gewählt
 
-ʿOmřī ist der Befehlshaber des Heeres von [[Yisraʾel|Yisřāʾél]]. Er lagert mit seinen Männern vor [[Gibbeton|Gibbəthōn]], einer Stadt der [[Pelishtim|Pəlishtīm]]. Man erfährt, dass [[Zimri-melekh-pendant-sept-jours|Zimřī]], ein Offizier der Streitwagen, den **mèlèkh** in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] getötet hat. Noch am selben Tag, mitten im Lager, machen die Soldaten ʿOmřī zu ihrem **mèlèkh** (*1. Könige* 16:16).
+ʿOmřī ist der Befehlshaber des Heeres von [[Yisraʾel|YisřāʾÉl]]. Er lagert mit seinen Männern vor [[Gibbeton|Gibbəthōn]], einer Stadt der [[Pelishtim|Pəlishtīm]]. Man erfährt, dass [[Zimri-melekh-pendant-sept-jours|Zimřī]], ein Offizier der Streitwagen, den **mèlèkh** in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] getötet hat. Noch am selben Tag, mitten im Lager, machen die Soldaten ʿOmřī zu ihrem **mèlèkh** (*1. Könige* 16:16).
 
 Er hebt die Belagerung auf und zieht gegen [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Die Stadt fällt. [[Zimri-melekh-pendant-sept-jours|Zimřī]] verbrennt mit dem Palast.
 
@@ -28,7 +28,7 @@ Nach den Jahreszahlen dauerte diese Spaltung mehrere Jahre. [[Zimri-melekh-penda
 
 Sechs Jahre lang herrscht ʿOmřī in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Dann gibt er sich eine neue Hauptstadt.
 
-Er wählt einen Berg und kauft ihn seinem Besitzer ab, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], für zwei *kikkāř* Silber. Ein *kikkāř* wiegt mehr als dreißig Kilo. ==Er baut darauf eine Stadt und nennt sie [[Shomron|Shoməřōn]], nach dem Namen des Verkäufers== (*1. Könige* 16:24). Die **məlākhīm** von [[Yisraʾel|Yisřāʾél]] werden dort bis zum Ende des Landes herrschen, und dort begräbt man ihn.
+Er wählt einen Berg und kauft ihn seinem Besitzer ab, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], für zwei *kikkāř* Silber. Ein *kikkāř* wiegt mehr als dreißig Kilo. ==Er baut darauf eine Stadt und nennt sie [[Shomron|Shoməřōn]], nach dem Namen des Verkäufers== (*1. Könige* 16:24). Die **məlākhīm** von [[Yisraʾel|YisřāʾÉl]] werden dort bis zum Ende des Landes herrschen, und dort begräbt man ihn.
 
 ## Was das Buch davon behält
 
@@ -38,7 +38,7 @@ Sein Sohn [[ʾAḥʾav|ʾAḥʾāv]] folgt ihm nach. Der Text wird von ihm dasse
 
 ## Bis nach Yəřūshālayim
 
-Seine Familie kommt auch in das Haus von [[Dawid|Dāwid]]. [[ʿAtalyah|ʿĂthalyāhū]], die Mutter eines **mèlèkh** von [[Yehudah|Yəhūdāh]], wird „*Tochter von ʿOmřī*“ genannt (*2. Könige* 8:26). Ein anderer Vers sagt, dass ihr Mann eine Tochter von [[ʾAḥʾav|ʾAḥʾāv]] geheiratet hatte (*2. Könige* 8:18). Sie wäre dann die Enkelin von ʿOmřī: Im Hebräischen kann „Tochter“ auch das bedeuten.
+Seine Familie kommt auch in das Haus von [[Dawid|Dāwid]]. [[ʿAtalyah|ʿĂthalYāhū]], die Mutter eines **mèlèkh** von [[Yehudah|Yəhūdāh]], wird „*Tochter von ʿOmřī*“ genannt (*2. Könige* 8:26). Ein anderer Vers sagt, dass ihr Mann eine Tochter von [[ʾAḥʾav|ʾAḥʾāv]] geheiratet hatte (*2. Könige* 8:18). Sie wäre dann die Enkelin von ʿOmřī: Im Hebräischen kann „Tochter“ auch das bedeuten.
 
 Mehr als ein Jahrhundert nach seinem Tod spricht man noch von ihm. Der **nāvīʾ** [[Mikhah|Mīkhāh]] wirft den Leuten seiner Zeit vor, „*die Regeln von ʿOmřī*“ einzuhalten und es zu machen wie das Haus von [[ʾAḥʾav|ʾAḥʾāv]] (*Micha* 6:16).
 
@@ -52,7 +52,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, Sohn von ʾImřī]]
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, Sohn von Bèkhèř]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, Sohn von Mīkhāʾél]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, Sohn von MīkhāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -67,3 +67,5 @@ Drei weitere Personen tragen ihn.
 — · עׇמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6018 gehört ihnen allen.
+
+Nature : personne

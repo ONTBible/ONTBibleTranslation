@@ -50,3 +50,5 @@ Qayyāfāʾ
 G2533 · Καϊάφας
 
 El nombre solo nos llega por el griego, Καϊάφας, por Josefo y por el osario. No aparece en ningún versículo hebreo: no se puede dar ninguna forma con puntos vocálicos sin inventarla.
+
+Nature : personne

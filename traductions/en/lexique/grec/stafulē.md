@@ -11,7 +11,7 @@
 
 The vine bears clusters, and what you eat from them are the ripe grapes: (*stafulē* / σταφυλή). Greek has other words for the unripe grape and for the raisin. Doctors also give this name to the uvula, at the back of the throat, when it swells and hangs like a grape.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, six uses out of seven stand for (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή), the grape. In [[Hosheaʿ|Hōshéaʿ]], **YHWH** remembers: “*Like* ʿănāvīm *in the wilderness, I found* [[Yisraʾel|Yisřāʾél]]” (*Hosea* 9:10).
+In the Septuagint, the Greek translation of the Hebrew Bible, six uses out of seven stand for (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή), the grape. In [[Hosheaʿ|Hōshéaʿ]], **YHWH** remembers: “*Like* ʿănāvīm *in the wilderness, I found* [[Yisraʾel|YisřāʾÉl]]” (*Hosea* 9:10).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of those who can be recognized by their fruits: “*Do people gather* stafulas *from thorns, or figs from thistles?*” (*Matthew* 7:16).
 

@@ -64,3 +64,5 @@ Was an der Tür seines Bruders lauert: die **ḥattāʾth**.
 
 1893 · הֶבֶל
 G6 · Ἅβελ
+
+Nature : personne

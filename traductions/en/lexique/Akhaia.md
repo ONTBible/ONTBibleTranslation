@@ -38,3 +38,5 @@ Its city: [[Korinthos]]. Its people: [[Stefanas]], and [[Akhaikos]], who bears t
 ## Source
 
 G882 · Ἀχαΐα
+
+Nature : lieu

@@ -13,9 +13,9 @@
 
 ## ¿A quién se llevaron?
 
-Qīsh es el más antiguo de los tres padres que se nombran para [[Mordekhai|Mořdŏkhay]] (*Ester* 2:5). El versículo siguiente añade: «*que fue exiliado de [[Yerushalayim|Yəřūshālayim]]*», en tiempos del **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Ester* 2:6). La frase puede hablar de Qīsh. Puede hablar también de [[Mordekhai|Mořdŏkhay]], que sería entonces muy viejo.
+Qīsh es el más antiguo de los tres padres que se nombran para [[Mordekhai|Mořdŏkhay]] (*Ester* 2:5). El versículo siguiente añade: «*que fue exiliado de [[Yerushalayim|Yəřūshālayim]]*», en tiempos del **mèlèkh** [[Yehoyakhin|YəkhonYāh]] (*Ester* 2:6). La frase puede hablar de Qīsh. Puede hablar también de [[Mordekhai|Mořdŏkhay]], que sería entonces muy viejo.
 
-El primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], era también de [[Binyamin|Binyāmin]], y su padre se llamaba [[Qish|Qīsh]]. Nuestro Qīsh es quizá ese hombre, citado como antepasado lejano. El texto no lo dice.
+El primer **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]], era también de [[Binyamin|Binyāmin]], y su padre se llamaba [[Qish|Qīsh]]. Nuestro Qīsh es quizá ese hombre, citado como antepasado lejano. El texto no lo dice.
 
 ## Ver también
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · קִישׁ
 
 Varias personas llevan este nombre; el número 7027 es el de todas ellas.
+
+Nature : personne

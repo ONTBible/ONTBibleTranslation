@@ -1,4 +1,4 @@
-# Zəkhařyāhū, Sohn von Yishshiyyāh
+# ZəkhařYāhū, Sohn von YishshiYYāh
 
 ## Aussprache
 
@@ -12,30 +12,30 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“. Yāhū ist eine Kurzform von **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Zwei Cousins nacheinander
 
-Unter den Nachkommen von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] sind zwei Brüder, [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] und [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Jeder hat ein Haus. Das erste wird von [[Shamir|Shāmīř]] vertreten, das zweite von Zəkhařyāhū (*1. Chronik* 24:25). Sie losen mit den anderen [[Lewi|Ləwiyyim]], vor [[Dawid|Dāwid]]. Zəkhařyāhū ist einer der häufigsten Namen der Bibel. Mehrere andere [[Lewi|Ləwiyyim]] tragen ihn zur selben Zeit, darunter ein Musiker und ein Torhüter.
+Unter den Nachkommen von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] sind zwei Brüder, [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] und [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]. Jeder hat ein Haus. Das erste wird von [[Shamir|Shāmīř]] vertreten, das zweite von ZəkhařYāhū (*1. Chronik* 24:25). Sie losen mit den anderen [[Lewi|Ləwiyyim]], vor [[Dawid|Dāwid]]. ZəkhařYāhū ist einer der häufigsten Namen der Bibel. Mehrere andere [[Lewi|Ləwiyyim]] tragen ihn zur selben Zeit, darunter ein Musiker und ein Torhüter.
 
 ## Siehe auch
 
-Das Haus: [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]], der Vater.
+Das Haus: [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]], der Vater.
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū aus dem Stamm Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, zur Zeit von ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, Vorsteher des Tempels unter Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, Nachkomme von ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, Sohn von Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, Sohn von Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, Sohn von Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, Sohn von Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, Sohn von Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, Vater von Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū aus dem Stamm Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, zur Zeit von ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, Vorsteher des Tempels unter YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, Nachkomme von ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, Sohn von BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, Sohn von MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, Sohn von Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, Sohn von YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, Sohn von Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, Vater von Yiddō]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zehn weitere Personen tragen ihn.
 — · זְכַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ### Asking because something is missing
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and his wife have no child. A **malʾākh** says to him: “*Do not be afraid* […]*: your* deēsis *has been heard, and your wife* […] *will bear you a son*” (*Luke* 1:13). The (*deēsis* / δέησις) is the request of someone who lacks something. The noun comes from *deomai*, “to need”, then “to ask someone for”. Among the Greeks, it means both the need and the request, even a written one.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and his wife have no child. A **malʾākh** says to him: “*Do not be afraid* […]*: your* deēsis *has been heard, and your wife* […] *will bear you a son*” (*Luke* 1:13). The (*deēsis* / δέησις) is the request of someone who lacks something. The noun comes from *deomai*, “to need”, then “to ask someone for”. Among the Greeks, it means both the need and the request, even a written one.
 
 “Prayer” translates it without betraying it, but Greek has another, broader word, *proseukhē*, kept for the prayer that is addressed to **ʾĔlohīm**. The *deēsis* ==keeps the hollow it starts from==. One letter puts the two together: “*By every* proseukhēs *and* deēseōs, *praying at all times in* **Řūaḥ**” (*Ephesians* 6:18).
 
@@ -20,7 +20,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew word un
 
 ### For someone else
 
-It can also be made for others. [[Shaʾul-de-Tarsos|Shāʾūl]] writes about his own people, [[Yisraʾel|Yisřāʾél]]: “*the desire of my* **lév** *and my* deēsis *to* **ʾĔlohīm** *for them are aimed at deliverance*” (*Romans* 10:1). And he counts on the one made by the people of [[Korinthos]], who help him in this way (*2 Corinthians* 1:11).
+It can also be made for others. [[Shaʾul-de-Tarsos|Shāʾūl]] writes about his own people, [[Yisraʾel|YisřāʾÉl]]: “*the desire of my* **lév** *and my* deēsis *to* **ʾĔlohīm** *for them are aimed at deliverance*” (*Romans* 10:1). And he counts on the one made by the people of [[Korinthos]], who help him in this way (*2 Corinthians* 1:11).
 
 ## How we know this
 

@@ -1,4 +1,4 @@
-# Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）
+# ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）
 
 ## 発音
 
@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāh* / זְבַדְיָה)（ゼ˘ヴァㇳ゙ヤー）は「Yāhは贈り物をした」という意味です。Yāhは**YHWH**の短い形です。
+(*ZəvadYāh* / זְבַדְיָה)（ゼ˘ヴァㇳ゙ヤー）は「Yāhは贈り物をした」という意味です。Yāhは**YHWH**の短い形です。
 
 ## いちばん短い行
 
@@ -22,11 +22,11 @@
 
 ほかに5人がこの名を持っています。
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Bəřiʿāh（ベ˘リʿアー）の息子]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʿĂsāhʾÉl（ʿア˘サーㇵエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 — · זְבַדְיָה
 
 この名を持つ人は何人もいます。2069番は、その全員に共通の番号です。
+
+Nature : personne

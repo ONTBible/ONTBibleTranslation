@@ -37,3 +37,5 @@ Two other people bear it.
 — · עַבְדִּי
 
 Several people bear this name; the number 5660 belongs to all of them.
+
+Nature : personne

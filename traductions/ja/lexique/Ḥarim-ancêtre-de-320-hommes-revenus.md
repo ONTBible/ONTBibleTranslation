@@ -22,7 +22,7 @@
 
 - [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim（ʿハーリㇺ）、誓約に署名する民の長]]
 - [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim（ʿハーリㇺ）、第三の組のkohén（コヘーン）]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim（ʿハーリㇺ）、Malkiyyāh（マㇽ゚キッヤー）の父]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim（ʿハーリㇺ）、MalkiYYāh（マㇽ゚キッヤー）の父]]
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@
 — · חָרִם
 
 この名を持つ人は何人もいます。2766番は、その全員に共通の番号です。
+
+Nature : personne

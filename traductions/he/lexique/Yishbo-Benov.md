@@ -33,3 +33,5 @@
 ## Source
 
 3430 · יִשְׁבּוֹ בְּנֹב
+
+Nature : personne

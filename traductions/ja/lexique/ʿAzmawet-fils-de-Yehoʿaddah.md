@@ -29,8 +29,8 @@
 ほかに3人がこの名を持っています。
 
 - [[ʿAzmawet-de-Baḥurim|Baḥūřīm（バʿフーリーㇺ）のʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、ʿĂdīʾél（ʿア˘ディーエーㇽ゚）の息子]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、Yəzīʾél（イェ˘ズィーエーㇽ゚）の父]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、ʿĂdīʾÉl（ʿア˘ディーエーㇽ゚）の息子]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth（ʿアㇲ゙マーウェㇲ゚）、YəzīʾÉl（イェ˘ズィーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · עַזְמָוֶת
 
 この名を持つ人は何人もいます。5820番は、その全員に共通の番号です。
+
+Nature : personne

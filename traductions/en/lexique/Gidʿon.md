@@ -26,13 +26,13 @@ In the morning, the town wants him dead. His father answers: if [[Baʿal]] is a 
 
 That is the story's explanation. Several scholars think the name first meant something else: “*may [[Baʿal]] be great*”. In any case it existed in the time of the judges: it has been read, written in ink, on a small jug found near [[Lakhish|Lākhīsh]], which dates from about 1100 BCE. ==Nothing says that it is Gidʿōn's jug==; it is the same name, in the same period.
 
-When [[Midyan|Midyān]] and its allies cross over and camp in the valley of [[Yizreʿeʾl|Yizřəʿèʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — the verb for putting on clothes, with the **řūaḥ** as its subject. He blows the *shōfāř*, and the clan of [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] rises up behind him. The same turn of phrase comes back for [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Chronicles* 12:19 (12:18)) and for [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]] son of [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], the **kohén** (*2 Chronicles* 24:20), each time just before a man speaks or acts for others.
+When [[Midyan|Midyān]] and its allies cross over and camp in the valley of [[Yizreʿeʾl|YizřəʿÈʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — the verb for putting on clothes, with the **řūaḥ** as its subject. He blows the *shōfāř*, and the clan of [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] rises up behind him. The same turn of phrase comes back for [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Chronicles* 12:19 (12:18)) and for [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]] son of [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], the **kohén** (*2 Chronicles* 24:20), each time just before a man speaks or acts for others.
 
 ### What follows
 
 He asks for signs, and the corpus grants them to him: the fleece wet on the dry threshing floor, then dry on the wet floor — the **gizzāh** carries the scene.
 
-His army is cut from thirty-two thousand men to three hundred, so that [[Yisřāʾél]] will not say: *my hand has saved me*. At night, the three hundred break jugs in which torches are burning, and the camp of [[Midyan|Midyān]] turns against itself.
+His army is cut from thirty-two thousand men to three hundred, so that [[YisřāʾÉl]] will not say: *my hand has saved me*. At night, the three hundred break jugs in which torches are burning, and the camp of [[Midyan|Midyān]] turns against itself.
 
 When he is offered the kingship, he and his sons after him, he refuses in three steps: “I will not rule over you, and my son will not rule over you: **YHWH** will rule over you” (*Judges* 8:23). Then he makes himself an ephod from the gold of the plunder, and ==it becomes a trap for his house==. The corpus holds the two together, without making them agree.
 
@@ -61,3 +61,5 @@ The sign: **gizzāh**. The son with a king's **shém**: [[ʾĂvīmèlèkh]]. Wha
 
 1439 · גִּדְעוֹן
 G1066 · Γεδεών
+
+Nature : personne

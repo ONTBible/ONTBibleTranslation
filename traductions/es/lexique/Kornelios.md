@@ -13,7 +13,7 @@
 
 ## Un oficial romano que ora
 
-Kornēlios es centurión en [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un puerto a la orilla del mar. Manda a un centenar de soldados en una tropa llamada la Itálica. No es de [[Yisraʾel|Yisřāʾél]]. Sin embargo teme a **ʾĔlohīm**, con toda su casa. Da mucho a los pobres y ora sin cesar (*Hechos de los Apóstoles* 10:2).
+Kornēlios es centurión en [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un puerto a la orilla del mar. Manda a un centenar de soldados en una tropa llamada la Itálica. No es de [[Yisraʾel|YisřāʾÉl]]. Sin embargo teme a **ʾĔlohīm**, con toda su casa. Da mucho a los pobres y ora sin cesar (*Hechos de los Apóstoles* 10:2).
 
 Un día, hacia las tres de la tarde, ve con claridad a un **malʾākh**, un enviado de **ʾĔlohīm**, entrar en su casa y llamarlo por su nombre. Tiene miedo. El enviado lo tranquiliza: sus oraciones y sus dones han subido hasta **ʾĔlohīm**. Luego le da una orden: hacer venir de [[Yafo|Yāfō]] a un hombre llamado [[Kefaʾ|Shimʿōn]], al que apodan [[Kefaʾ|Kéfāʾ]].
 
@@ -49,3 +49,5 @@ En [[Yerushalayim|Yəřūshālayim]] le reprochan a [[Kefaʾ|Kéfāʾ]] haber en
 G2883 · Κορνήλιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κορνήλιος.
+
+Nature : personne

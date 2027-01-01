@@ -42,3 +42,5 @@ Das Kapitel ordnet die Völker also nicht so, wie unsere Gelehrten die Sprachen 
 390 · אַכַּד
 
 Man liest diesen Namen in *Genesis* 10:10.
+
+Nature : lieu

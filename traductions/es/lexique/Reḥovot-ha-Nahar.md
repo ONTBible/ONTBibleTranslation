@@ -17,7 +17,7 @@
 
 ## La ciudad de un rey venido de otra parte
 
-La Biblia guarda una lista de los reyes que reinaron en [[ʾEdom|ʾĔdōm]] antes de que hubiera un rey en [[Yisraʾel|Yisřāʾél]] (*Génesis* 36:31). El texto no dice de ninguno que sea hijo del anterior. De varios, solo se dice de dónde vienen.
+La Biblia guarda una lista de los reyes que reinaron en [[ʾEdom|ʾĔdōm]] antes de que hubiera un rey en [[Yisraʾel|YisřāʾÉl]] (*Génesis* 36:31). El texto no dice de ninguno que sea hijo del anterior. De varios, solo se dice de dónde vienen.
 
 El sexto se llama [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]]: «*Y murió [[Samlah|Samlāh]], y reinó en su lugar [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]], de Řəḥovōth ha-Nāhāř*» (*Génesis* 36:37). No se sabe nada más de su ciudad.
 
@@ -40,3 +40,5 @@ El rey: [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]]. Otros lugares del mismo nombre: e
 — · רְחֹבוֹת הַנָּהָר
 
 El número 7344 sirve también para [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] y para el pozo de [[Reḥovot|Řəḥovōth]].
+
+Nature : lieu

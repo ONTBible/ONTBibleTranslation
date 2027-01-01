@@ -1,4 +1,4 @@
-# ʿOvadyāh, Oberhaupt unter Yəhōshāfāt
+# ʿOvadYāh, Oberhaupt unter Yəhōshāfāt
 
 ## Aussprache
 
@@ -10,24 +10,24 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) bedeutet „Knecht von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) bedeutet „Knecht von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Sechzehn Männer für ein Buch
 
-ʿOvadyāh bricht mit einer Gruppe von sechzehn Männern auf: fünf Oberhäupter des Königs, von denen er der zweite ist, neun Männer von [[Lewi|Léwī]] und zwei **kohănīm**, die am Altar dienen (*2. Chronik* 17:7-8). Die Leute aus dem Palast und die aus dem Heiligtum reisen also zusammen. Der Befehl kommt vom **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], im dritten Jahr seiner Herrschaft. Sie haben das Buch der *tōřāh* bei sich, der Weisung von **YHWH**.
+ʿOvadYāh bricht mit einer Gruppe von sechzehn Männern auf: fünf Oberhäupter des Königs, von denen er der zweite ist, neun Männer von [[Lewi|Léwī]] und zwei **kohănīm**, die am Altar dienen (*2. Chronik* 17:7-8). Die Leute aus dem Palast und die aus dem Heiligtum reisen also zusammen. Der Befehl kommt vom **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], im dritten Jahr seiner Herrschaft. Sie haben das Buch der *tōřāh* bei sich, der Weisung von **YHWH**.
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, Nachkomme von Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, das zweite der Oberhäupter von Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, Sohn von ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, Sohn von Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, Sohn von Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, Sohn von Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén, der die Verpflichtung besiegelt]]
-- [[ʿOvadyah|ʿOvadyāh, der nāvīʾ]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, Nachkomme von Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, das zweite der Oberhäupter von Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, Sohn von ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, Sohn von ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, Sohn von YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, Sohn von YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén, der die Verpflichtung besiegelt]]
+- [[ʿOvadyah|ʿOvadYāh, der nāvīʾ]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Acht weitere Personen tragen ihn.
 — · עֹבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

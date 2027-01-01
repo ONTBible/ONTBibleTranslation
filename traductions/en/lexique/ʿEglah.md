@@ -32,3 +32,5 @@ Son: [[Yitreʿam|Yithřəʿām]].
 ## Source
 
 5698 · עֶגְלָה
+
+Nature : personne

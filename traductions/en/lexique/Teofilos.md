@@ -27,3 +27,5 @@ The author calls him “*most excellent*” (*Luke* 1:3). In *Acts*, governors a
 G2321 · Θεόφιλος
 
 This name comes to us only from the Greek of the New Testament: Θεόφιλος.
+
+Nature : personne

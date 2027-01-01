@@ -13,7 +13,7 @@
 
 ## Der Schwiegervater eines Königs
 
-Tsādōq hat eine Tochter, [[Yerushaʾ|Yəřūshāʾ]]. Sie heiratet den **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], und ihr gemeinsamer Sohn [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] herrscht sechzehn Jahre in [[Yerushalayim|Yəřūshālayim]] (*2. Könige* 15:33; *2. Chronik* 27:1).
+Tsādōq hat eine Tochter, [[Yerushaʾ|Yəřūshāʾ]]. Sie heiratet den **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]], und ihr gemeinsamer Sohn [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] herrscht sechzehn Jahre in [[Yerushalayim|Yəřūshālayim]] (*2. Könige* 15:33; *2. Chronik* 27:1).
 
 Auch ein berühmter **kohén** zur Zeit von [[Dawid|Dāwid]] hieß [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], und dieser Name blieb in seiner Familie. Der Vater von [[Yerushaʾ|Yəřūshāʾ]] kam vielleicht aus ihr. Der Text sagt es nicht: Er nennt seinen Namen, ohne Beruf und ohne Vorfahren.
 
@@ -25,7 +25,7 @@ Die Tochter: [[Yerushaʾ|Yəřūshāʾ]].
 
 Sieben weitere Personen tragen ihn.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, Sohn von Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, Sohn von Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, Sohn von ʾImméř]]
@@ -44,3 +44,5 @@ Sieben weitere Personen tragen ihn.
 — · צָדוֹק
 
 Mehrere Personen tragen diesen Namen; die Nummer 6659 gehört ihnen allen.
+
+Nature : personne

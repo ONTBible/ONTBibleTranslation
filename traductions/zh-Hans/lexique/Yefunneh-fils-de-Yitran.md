@@ -43,3 +43,5 @@ Yəfunnèh（耶富恩聂°）是 [[Yitran-fils-de-Tsofaḥ|Yithřān]]（易思
 — · יְפֻנֶּה
 
 叫这个名字的不止一个人；编号 3312 是他们共用的。
+
+Nature : personne

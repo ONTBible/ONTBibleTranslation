@@ -15,7 +15,7 @@
 
 ʾĂmittay is known only through his son, [[Yonah|Yōnāh]], the one the great fish swallows. The book of *Jonah* opens like this: “*The **dāvāř** of **YHWH** came to [[Yonah|Yōnāh]], son of ʾĂmittay*” (*Jonah* 1:1). The **dāvāř** is the word that is spoken.
 
-*2 Kings* 14:25 also names the father and the son. There [[Yonah|Yōnāh]] announces that [[Yisraʾel|Yisřāʾél]] will recover its borders, and the verse says where he comes from: [[Gat-ha-Ḥefer|Gath ha-Ḥéfèř]], a village in the north. So that is probably where the family lived. ʾĂmittay himself does not appear in any scene.
+*2 Kings* 14:25 also names the father and the son. There [[Yonah|Yōnāh]] announces that [[Yisraʾel|YisřāʾÉl]] will recover its borders, and the verse says where he comes from: [[Gat-ha-Ḥefer|Gath ha-Ḥéfèř]], a village in the north. So that is probably where the family lived. ʾĂmittay himself does not appear in any scene.
 
 ## See also
 
@@ -29,3 +29,5 @@ Son: [[Yonah|Yōnāh]].
 ## Source
 
 573 · אֲמִתַּי
+
+Nature : personne

@@ -10,13 +10,13 @@
 
 ## Ein Name, der furchtbar wurde
 
-Dieser Gōg ist ein Mann aus dem Stamm [[Reʾuven|Řəʾūvén]]. Er ist der Enkel von [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], und von seinem Leben weiß man nichts (*1. Chronik* 5:4).
+Dieser Gōg ist ein Mann aus dem Stamm [[Reʾuven|Řəʾūvén]]. Er ist der Enkel von [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]], und von seinem Leben weiß man nichts (*1. Chronik* 5:4).
 
-Sein Name aber ist wegen eines anderen berühmt geblieben. Im Buch *Ezechiel* ist [[Gog-du-pays-de-Magog|Gōg]], „*aus dem Land des [[Magog|Māgōg]]*“, ein Anführer, der aus dem Norden kommt. Er zieht mit einem riesigen Heer gegen [[Yisraʾel|Yisřāʾél]] (*Ezechiel* 38:2). Nichts verbindet die beiden außer dem Namen.
+Sein Name aber ist wegen eines anderen berühmt geblieben. Im Buch *Ezechiel* ist [[Gog-du-pays-de-Magog|Gōg]], „*aus dem Land des [[Magog|Māgōg]]*“, ein Anführer, der aus dem Norden kommt. Er zieht mit einem riesigen Heer gegen [[Yisraʾel|YisřāʾÉl]] (*Ezechiel* 38:2). Nichts verbindet die beiden außer dem Namen.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]], der Vater.
 
 Der Sohn: [[Shimʿi-fils-de-Gog|Shimʿī]].
 
@@ -30,3 +30,5 @@ Der Sohn: [[Shimʿi-fils-de-Gog|Shimʿī]].
 — · גּוֹג
 
 Die Nummer 1463 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

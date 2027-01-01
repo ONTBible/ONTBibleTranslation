@@ -27,3 +27,5 @@ They learn to fear **YHWH**, the god of the land, but go on serving their own (*
 ## Source
 
 6048 · עֲנַמֶּלֶךְ
+
+Nature : dieu

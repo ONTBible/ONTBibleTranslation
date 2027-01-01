@@ -21,10 +21,10 @@ In the group sent by the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], there are o
 Five other people bear it.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, son of Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, son of Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, son of YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, son of ʿAmmīhūd]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, the scribe of Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, father of Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, father of NəthanYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Five other people bear it.
 — · אֱלִישָׁמָע
 
 Several people bear this name; the number 476 belongs to all of them.
+
+Nature : personne

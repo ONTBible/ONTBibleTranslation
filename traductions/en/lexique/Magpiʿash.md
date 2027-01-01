@@ -26,3 +26,5 @@ In the list of the first return from [[Bavel|Bāvèl]], there are 156 “*sons o
 ## Source
 
 4047 · מַגְפִּיעָשׁ
+
+Nature : personne

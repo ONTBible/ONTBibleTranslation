@@ -29,7 +29,7 @@ A god who is replaced within the day, and whose job is to heat a meal. ==The fat
 
 ## The same wood
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] had told the same scene, without giving the god a name. A man cuts down a tree: “*he takes some of it and warms himself, he kindles it and bakes bread; he also makes an **ʾÉl** of it and bows down*” (*Isaiah* 44:15). Same tree, same afternoon. ==Half warms the soup, the other half receives the prayer.==
+[[Yeshaʿyahu|YəshaʿYāhū]] had told the same scene, without giving the god a name. A man cuts down a tree: “*he takes some of it and warms himself, he kindles it and bakes bread; he also makes an **ʾÉl** of it and bows down*” (*Isaiah* 44:15). Same tree, same afternoon. ==Half warms the soup, the other half receives the prayer.==
 
 ## See also
 
@@ -48,3 +48,5 @@ A god who is replaced within the day, and whose job is to heat a meal. ==The fat
 The name comes to us only from Church Slavonic, through a lost Greek text. ==No Strong's number can be assigned to it==, and no absolute Hebrew form can be given without inventing it.
 
 And passing through Greek has erased what we would like to know: that language ==has no pharyngeal sound==, none made deep in the throat, so the letters het and khaf fall together into a single sign there, when they do not disappear. [[Zucheus]] lays out this whole chain.
+
+Nature : dieu

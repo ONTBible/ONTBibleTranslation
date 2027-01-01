@@ -19,7 +19,7 @@ Yəhōzāvād ist ein Knecht des **mèlèkh** [[Yoʾash|Yōʾāsh]]. Mit [[Yozav
 
 *2. Chronik* 24:25-26 nennt den Grund. Der **mèlèkh** hatte den Sohn des **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] töten lassen, des Mannes, der ihn als Kind gerettet hatte. Im Krieg verwundet, liegt er im Bett. Seine beiden Knechte rächen dieses Blut und töten ihn auf seinem Bett.
 
-Der Sohn des **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], wartet, bis er die Macht fest in der Hand hat. Dann lässt er die Mörder töten, aber ihre Kinder lässt er leben (*2. Könige* 14:5-6). *2. Chronik* nennt Yəhōzāvād „*Sohn von [[Shimrit|Shimřīth]], der [[Moʾav|Mōʾāvīth]]*“, einer Frau aus [[Moʾav|Mōʾāv]].
+Der Sohn des **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], wartet, bis er die Macht fest in der Hand hat. Dann lässt er die Mörder töten, aber ihre Kinder lässt er leben (*2. Könige* 14:5-6). *2. Chronik* nennt Yəhōzāvād „*Sohn von [[Shimrit|Shimřīth]], der [[Moʾav|Mōʾāvīth]]*“, einer Frau aus [[Moʾav|Mōʾāv]].
 
 ## Siehe auch
 
@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · יְהוֹזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3075 gehört ihnen allen.
+
+Nature : personne

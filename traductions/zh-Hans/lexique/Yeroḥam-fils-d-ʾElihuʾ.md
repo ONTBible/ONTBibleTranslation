@@ -13,9 +13,9 @@
 
 （*Yəřoḥām* / יְרֹחָם）（耶啰海¯姆）。这个名字是一个愿望：“愿有人怜悯他”，愿有人心疼他。
 
-## Shəmūʾél（舍穆¯埃勒）的祖父
+## ShəmūʾÉl（舍穆¯埃勒）的祖父
 
-Yəřoḥām（耶啰海¯姆）是 [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]（艾勒喀¯纳¯°）的父亲。书的第一节就写了他的名字，为的是说明 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）山地的这一家是谁（*撒母耳记上* 1:1）。所以，他的孙子就是 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒），后来把油倒在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）头两位王头上的那个人。他活得够不够长，有没有见到这个孙子，故事没有说。
+Yəřoḥām（耶啰海¯姆）是 [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]（艾勒喀¯纳¯°）的父亲。书的第一节就写了他的名字，为的是说明 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）山地的这一家是谁（*撒母耳记上* 1:1）。所以，他的孙子就是 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒），后来把油倒在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）头两位王头上的那个人。他活得够不够长，有没有见到这个孙子，故事没有说。
 
 ## 唯一不变的名字
 
@@ -35,10 +35,10 @@ Yəřoḥām（耶啰海¯姆）是 [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]
 
 - [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），PəlalYāh（珀拉勒雅¯°）的儿子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），YivnəYāh（易弗讷雅¯°）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -51,3 +51,5 @@ Yəřoḥām（耶啰海¯姆）是 [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]
 — · יְרֹחָם
 
 叫这个名字的不止一个人；编号 3395 是他们共用的。
+
+Nature : personne

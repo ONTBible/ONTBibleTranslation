@@ -39,3 +39,5 @@ Der das Geschenk schickt: [[Dawid|Dāwid]]. Die Stadt, aus der es kommt: [[Tsiql
 ## Source
 
 3492 · יַתִּיר
+
+Nature : lieu

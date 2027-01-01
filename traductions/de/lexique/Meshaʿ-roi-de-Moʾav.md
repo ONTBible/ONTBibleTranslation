@@ -13,7 +13,7 @@
 
 ## Hunderttausend Lämmer
 
-Méshaʿ ist **mèlèkh** von [[Moʾav|Mōʾāv]], östlich vom Toten Meer, und er züchtet Schafe. Er ist vom **mèlèkh** von [[Yisraʾel|Yisřāʾél]] abhängig. Deshalb muss er ihm hunderttausend Lämmer liefern und die Wolle von hunderttausend Widdern (*2. Könige* 3:4).
+Méshaʿ ist **mèlèkh** von [[Moʾav|Mōʾāv]], östlich vom Toten Meer, und er züchtet Schafe. Er ist vom **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] abhängig. Deshalb muss er ihm hunderttausend Lämmer liefern und die Wolle von hunderttausend Widdern (*2. Könige* 3:4).
 
 Nach dem Tod von [[ʾAḥʾav|ʾAḥʾāv]] erhebt er sich. Drei Könige ziehen gegen ihn, zerstören seine Städte und verstopfen seine Quellen. Eingeschlossen in seiner letzten Stadt, versucht er mit siebenhundert Männern einen Ausbruch, und er scheitert. Da nimmt er seinen ältesten Sohn, der nach ihm herrschen sollte, und bringt ihn als **ʿolāh** dar, verbrannt auf der Mauer. Die Belagerer ziehen ab (*2. Könige* 3:27).
 
@@ -31,3 +31,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 4338 · מֵישַׁע
+
+Nature : personne

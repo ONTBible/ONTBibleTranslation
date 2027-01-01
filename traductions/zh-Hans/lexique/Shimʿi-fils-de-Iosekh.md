@@ -16,7 +16,7 @@
 
 圣经里还有十六个人叫 Shimʿī（席姆依¯）。其中有圣所里的人，有看守葡萄园的，还有一边骂 [[Dawid|Dāwid]]（达¯威德）一边朝他扔石头的那一个（*撒母耳记下* 16:5-6）。
 
-按 *路加福音* 的说法，这一个是 [[Dawid|Dāwid]]（达¯威德）的后代。他的父亲是 [[Iosekh|Iōsēkh]]（怡欧¯塞¯赫），儿子是 [[Mattityah-fils-de-Shimʿi|Mattithyāh]]（玛特提思雅¯°；*路加福音* 3:26）。
+按 *路加福音* 的说法，这一个是 [[Dawid|Dāwid]]（达¯威德）的后代。他的父亲是 [[Iosekh|Iōsēkh]]（怡欧¯塞¯赫），儿子是 [[Mattityah-fils-de-Shimʿi|MattithYāh]]（玛特提思雅¯°；*路加福音* 3:26）。
 
 ## 在希腊文里
 
@@ -30,7 +30,7 @@
 
 家人：父亲 [[Iosekh|Iōsēkh]]（怡欧¯塞¯赫）。
 
-儿子：[[Mattityah-fils-de-Shimʿi|Mattithyāh]]（玛特提思雅¯°）。
+儿子：[[Mattityah-fils-de-Shimʿi|MattithYāh]]（玛特提思雅¯°）。
 
 ## 同名的人
 
@@ -47,9 +47,9 @@
 - [[Shimʿi-fils-de-Gereshon|Shimʿī（席姆依¯），Géřəshōn（盖叻硕¯恩）的儿子]]
 - [[Shimʿi-fils-de-Gog|Shimʿī（席姆依¯），Gōg（戈¯格）的儿子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
@@ -66,3 +66,5 @@
 G4584 · Σεμεΐν
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 Zwei kleine Wörter sind verschmolzen: *kai*, „und, auch“, und *ekeise*, „dorthin“. Daraus wird (*kakeise* / κἀκεῖσε), „und dorthin“ oder „auch dort“. Das Zeichen auf dem Alpha zeigt die Nahtstelle.
 
-**ʾĔlohīm** übergibt den toten [[ʾadam|ʾĀdām]] an [[Mikhaʾel|Mīkhāʾél]]. Er sagt ihm, er soll ihn in den Garten bringen, bis zum dritten der **shāmayim**. „*Und lass ihn* kakeise *bis zu jenem großen und furchtbaren Tag*“ (*Apokalypse des Mose*, Kapitel 37).
+**ʾĔlohīm** übergibt den toten [[ʾadam|ʾĀdām]] an [[Mikhaʾel|MīkhāʾÉl]]. Er sagt ihm, er soll ihn in den Garten bringen, bis zum dritten der **shāmayim**. „*Und lass ihn* kakeise *bis zu jenem großen und furchtbaren Tag*“ (*Apokalypse des Mose*, Kapitel 37).
 
 *Ekeise* meint zuerst den Ort, zu dem man geht. Hier ist es auch ==der Ort, an dem man bleibt==.
 

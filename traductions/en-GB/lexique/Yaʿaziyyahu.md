@@ -1,4 +1,4 @@
-# Yaʿăziyyāhū
+# YaʿăziYYāhū
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yaʿăziyyāhū* / יַעֲזִיָּהוּ): we do not really know what this name means. The end, Yāhū, is a short form of **YHWH**.
+(*YaʿăziYYāhū* / יַעֲזִיָּהוּ): we do not really know what this name means. The end, Yāhū, is a short form of **YHWH**.
 
 ## An unexpected third son
 
-[[Merari|Məřāřī]] has two sons, [[Maḥli-fils-de-Merari|Maḥlī]] and [[Mushi|Mūshī]]. That is what *Exodus* 6:19 and *Numbers* 3:33 say. Yet when [[Dawid|Dāwid]] has lots drawn for the service of the [[Lewi|Ləwiyyim]], a third branch appears, that of Yaʿăziyyāhū (*1 Chronicles* 24:26). It even has several representatives: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] and [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Chronicles* 24:27). Yaʿăziyyāhū may be a more distant descendant of [[Merari|Məřāřī]]. The book explains nothing.
+[[Merari|Məřāřī]] has two sons, [[Maḥli-fils-de-Merari|Maḥlī]] and [[Mushi|Mūshī]]. That is what *Exodus* 6:19 and *Numbers* 3:33 say. Yet when [[Dawid|Dāwid]] has lots drawn for the service of the [[Lewi|Ləwiyyim]], a third branch appears, that of YaʿăziYYāhū (*1 Chronicles* 24:26). It even has several representatives: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] and [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Chronicles* 24:27). YaʿăziYYāhū may be a more distant descendant of [[Merari|Məřāřī]]. The book explains nothing.
 
 ## See also
 
@@ -34,3 +34,5 @@ Children: [[Beno|Bənō]], [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] 
 ## Source
 
 3269 · יַעֲזִיָּהוּ
+
+Nature : personne

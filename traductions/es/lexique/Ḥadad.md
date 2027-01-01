@@ -13,15 +13,15 @@
 
 ## El octavo de los doce
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]], el hijo que [[ʾAvraham|ʾAvřāhām]] tuvo de [[Hagar|Hāgāř]], tiene doce hijos. Ḥădad es el octavo (*Génesis* 25:15). Cada uno da su nombre a un grupo, con sus aldeas y sus campamentos: «*doce jefes, según sus pueblos*» (*Génesis* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]], el hijo que [[ʾAvraham|ʾAvřāhām]] tuvo de [[Hagar|Hāgāř]], tiene doce hijos. Ḥădad es el octavo (*Génesis* 25:15). Cada uno da su nombre a un grupo, con sus aldeas y sus campamentos: «*doce jefes, según sus pueblos*» (*Génesis* 25:16).
 
 La lista se detiene ahí para él. Está copiada en *1 Crónicas* 1:30. Cuidado con no confundirlo con los Hădad de [[ʾEdom|ʾĔdōm]]: en hebreo, la primera letra no es la misma.
 
 ## Ver también
 
-Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+Su casa: [[Yishmaʿeʾl|YishmāʿÉʾl]], su padre.
 
-Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾ
 ## Source
 
 2301 · חֲדַד
+
+Nature : personne · peuple

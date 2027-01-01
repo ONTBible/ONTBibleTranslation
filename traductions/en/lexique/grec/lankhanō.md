@@ -10,7 +10,7 @@
 
 Some soldiers have in front of them a tunic without a seam. “*Let us not tear it, but* lakhōmen *for it, to see whose it will be*” (*John* 19:24): let us draw lots for it. That is (*lankhanō* / λαγχάνω). Most often, the verb looks at the result: ==to receive by lot, to have as one's share==. The Greeks say it of a share of plunder.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is a **kohén**. Following the custom of the service, “elakhe *to burn the incense, going into the sanctuary of the Lord*” (*Luke* 1:9). The lot picked him out.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is a **kohén**. Following the custom of the service, “elakhe *to burn the incense, going into the sanctuary of the Lord*” (*Luke* 1:9). The lot picked him out.
 
 Two other uses show no drawing of lots. [[Kefaʾ|Kéfāʾ]] says of [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: “elakhen *the share of this service*” (*Acts of the Apostles* 1:17). And a letter is addressed “*to those who* lakhousin *a trust as precious as ours*” (*2 Peter* 1:1): there, trust too is received as a share.
 

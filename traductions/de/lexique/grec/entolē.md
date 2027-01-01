@@ -18,7 +18,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet 
 
 Es ist nicht dasselbe wie *nomos*, das griechische Wort für die *Tōřāh*. Die *Tōřāh* ist das Ganze, die *entolē* ist eine bestimmte Forderung: Vater und Mutter ehren, zum Beispiel (*Epheser* 6:2). Beide Wörter kommen zusammen in „*die* Tōřāh *der* entolōn“ (*Epheser* 2:15).
 
-Ein Schreiber fragt, welche von allen die erste ist. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet mit dem Ruf an [[Yisraʾel|Yisřāʾél]], „*Höre*“, und mit der Liebe zu **YHWH**. Dann fügt er eine zweite hinzu: „*Du sollst deinen Nächsten lieben wie dich selbst*“ (*Markus* 12:28-31).
+Ein Schreiber fragt, welche von allen die erste ist. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet mit dem Ruf an [[Yisraʾel|YisřāʾÉl]], „*Höre*“, und mit der Liebe zu **YHWH**. Dann fügt er eine zweite hinzu: „*Du sollst deinen Nächsten lieben wie dich selbst*“ (*Markus* 12:28-31).
 
 ### Wenn das Gebot weckt, was es verbietet
 

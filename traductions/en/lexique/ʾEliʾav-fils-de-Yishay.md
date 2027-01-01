@@ -13,7 +13,7 @@
 
 ## The one we would have chosen
 
-**YHWH** sends [[Shemuʾel|Shəmūʾél]] to [[Beit-Leḥem|Béth Lèḥèm]] to pour the oil on a son of [[Yishai|Yishay]], the future **mèlèkh**. ʾĔlīʾāv, the eldest, comes in first. He is tall. [[Shemuʾel|Shəmūʾél]] thinks that he is the one.
+**YHWH** sends [[Shemuʾel|ShəmūʾÉl]] to [[Beit-Leḥem|Béth Lèḥèm]] to pour the oil on a son of [[Yishai|Yishay]], the future **mèlèkh**. ʾĔlīʾāv, the eldest, comes in first. He is tall. [[Shemuʾel|ShəmūʾÉl]] thinks that he is the one.
 
 **YHWH** stops him: “*Do not look at his appearance or at his great height, for I have set him aside*”. A human being sees what is before his eyes, and **YHWH** sees the **lév**, the inside (*1 Samuel* 16:7). The choice will fall on the youngest.
 
@@ -31,7 +31,7 @@ Some time later, ʾĔlīʾāv is at war with [[Shaʾul-fils-de-Qish|Shāʾūl]],
 
 House: [[Yishai|Yishay]], the father.
 
-Brothers and sisters: [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] and [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Brothers and sisters: [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] and [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 Daughter: [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 
@@ -55,3 +55,5 @@ Four other people bear it.
 — · אֱלִיאָב
 
 Several people bear this name; the number 446 belongs to all of them.
+
+Nature : personne

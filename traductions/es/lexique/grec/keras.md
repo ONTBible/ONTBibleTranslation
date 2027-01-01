@@ -13,7 +13,7 @@
 
 Primero, el cuerno del buey. (*Keras* / κέρας) nombra también lo que se saca de él: el cuerno para beber, el cuerno que se sopla. Es además una imagen de la fuerza.
 
-El hebreo hace lo mismo. En la Septuaginta, la traducción griega de la Biblia hebrea, 51 de los 57 usos traducen (*qèřèn* / קֶרֶן | *keras* / κέρας), el cuerno. Un salmo llama a **YHWH** «*el cuerno de mi liberación*» (*Salmos* 18:3 (18:2)). Es la lengua en que habla [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], el padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: **ʾĔlohīm** «*ha levantado para nosotros un* keras *de liberación en la casa de* [[Dawid|Dāwid]]» (*Lucas* 1:69).
+El hebreo hace lo mismo. En la Septuaginta, la traducción griega de la Biblia hebrea, 51 de los 57 usos traducen (*qèřèn* / קֶרֶן | *keras* / κέρας), el cuerno. Un salmo llama a **YHWH** «*el cuerno de mi liberación*» (*Salmos* 18:3 (18:2)). Es la lengua en que habla [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], el padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: **ʾĔlohīm** «*ha levantado para nosotros un* keras *de liberación en la casa de* [[Dawid|Dāwid]]» (*Lucas* 1:69).
 
 ### Los cuernos del Apocalipsis
 
@@ -23,7 +23,7 @@ El cordero tiene siete (*Apocalipsis* 5:6). Otra bestia tiene dos, «*semejantes
 
 ### En las esquinas del altar
 
-El altar de la *Tōřāh* tiene cuatro cuernos, uno en cada esquina (*Éxodo* 27:2). El príncipe [[ʾAdoniyyah|ʾĂdoniyyāhū]], que le tiene miedo al rey, va a agarrarse a ellos (*1 Reyes* 1:50). En el Apocalipsis, una voz sale de los *kerata* del altar de oro (*Apocalipsis* 9:13).
+El altar de la *Tōřāh* tiene cuatro cuernos, uno en cada esquina (*Éxodo* 27:2). El príncipe [[ʾAdoniyyah|ʾĂdoniYYāhū]], que le tiene miedo al rey, va a agarrarse a ellos (*1 Reyes* 1:50). En el Apocalipsis, una voz sale de los *kerata* del altar de oro (*Apocalipsis* 9:13).
 
 ## Cómo lo sabemos
 

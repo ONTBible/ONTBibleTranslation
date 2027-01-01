@@ -39,9 +39,9 @@ Shimʿī（席姆依¯）活在什么时代，我们不知道。名单只写出�
 - [[Shimʿi-fils-de-Gereshon|Shimʿī（席姆依¯），Géřəshōn（盖叻硕¯恩）的儿子]]
 - [[Shimʿi-fils-de-Gog|Shimʿī（席姆依¯），Gōg（戈¯格）的儿子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
@@ -58,3 +58,5 @@ Shimʿī（席姆依¯）活在什么时代，我们不知道。名单只写出�
 — · שִׁמְעִי
 
 叫这个名字的不止一个人；编号 8096 是他们共用的。
+
+Nature : personne

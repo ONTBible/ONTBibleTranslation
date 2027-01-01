@@ -30,7 +30,7 @@ Der Bruder: [[Shimʿi-fils-de-Gereshon|Shimʿī]].
 
 Der Sohn: [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]].
 
-Und, wenn Laʿdān wirklich er ist: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], [[Zetam|Zéthām]] und [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
+Und, wenn Laʿdān wirklich er ist: [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]], [[Zetam|Zéthām]] und [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]].
 
 ## Derselbe Name
 
@@ -50,3 +50,5 @@ Eine weitere Person trägt ihn.
 — · לִבְנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 3845 gehört ihnen allen.
+
+Nature : personne

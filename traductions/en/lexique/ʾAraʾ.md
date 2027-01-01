@@ -30,3 +30,5 @@ Brothers: [[Yefunneh-fils-de-Yitran|Yəfunnèh]] and [[Pispah|Pispāh]].
 ## Source
 
 690 · אֲרָא
+
+Nature : personne

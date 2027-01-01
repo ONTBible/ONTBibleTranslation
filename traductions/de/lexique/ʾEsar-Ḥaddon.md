@@ -42,3 +42,5 @@ Die Brüder: [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] und [[Sarʾet
 ## Source
 
 634 · אֵסַר־חַדּוֹן
+
+Nature : personne

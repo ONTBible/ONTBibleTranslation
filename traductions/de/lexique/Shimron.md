@@ -40,3 +40,5 @@ Die Brüder: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Puwwah|Puwwāh]] und [[Yas
 — · שִׁמְרוֹן
 
 Die Nummer 8110 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

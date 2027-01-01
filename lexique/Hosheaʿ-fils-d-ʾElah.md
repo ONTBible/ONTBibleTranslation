@@ -15,13 +15,13 @@
 
 ## Entre deux grands royaumes
 
-Hōshéaʿ prend le pouvoir en tuant [[Peqaḥ|Pèqaḥ]] (*2 Rois* 15:30). Il règne neuf ans à [[Shomron|Shoməřōn]]. Il fait ce qui est **řaʿ**, « *seulement, pas comme les rois de [[Yisraʾel|Yisřāʾél]] qui étaient avant lui* » (*2 Rois* 17:2). Le livre n'explique pas cette différence.
+Hōshéaʿ prend le pouvoir en tuant [[Peqaḥ|Pèqaḥ]] (*2 Rois* 15:30). Il règne neuf ans à [[Shomron|Shoməřōn]]. Il fait ce qui est **řaʿ**, « *seulement, pas comme les rois de [[Yisraʾel|YisřāʾÉl]] qui étaient avant lui* » (*2 Rois* 17:2). Le livre n'explique pas cette différence.
 
 [[Shalmanʾeser|Shalmanʾèsèř]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], marche contre lui. Hōshéaʿ se soumet et lui paie un tribut chaque année. Puis il change de camp. Il envoie des messagers à [[Soʾ|Sōʾ]], **mèlèkh** de [[Mitsrayim|Mitsřayim]], et cesse de payer. [[Shalmanʾeser|Shalmanʾèsèř]] le découvre, l'arrête et le met en prison, attaché (*2 Rois* 17:4).
 
 ## La chute de Shoməřōn
 
-L'armée d'[[ʾAssur|ʾAshshūř]] couvre tout le pays et encercle la capitale. La ville tient trois ans. ==La neuvième année de Hōshéaʿ, elle tombe, et il n'y aura plus de **mèlèkh** en [[Yisraʾel|Yisřāʾél]].==
+L'armée d'[[ʾAssur|ʾAshshūř]] couvre tout le pays et encercle la capitale. La ville tient trois ans. ==La neuvième année de Hōshéaʿ, elle tombe, et il n'y aura plus de **mèlèkh** en [[Yisraʾel|YisřāʾÉl]].==
 
 Les habitants sont emmenés à [[Ḥalaḥ|Ḥălaḥ]], sur le [[Ḥavor|Ḥāvōř]], le fleuve de [[Gozan|Gōzān]], et dans les villes de [[Madai|Māday]] (*2 Rois* 17:6). *2 Rois* 18:9-11 répète ces dates, vues de [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit pas ce que devient Hōshéaʿ après sa prison.
 
@@ -33,9 +33,9 @@ Sa maison : [[ʾElah-pere-de-Hosheaʿ|ʾÉlāh]] son père.
 
 Trois autres personnes le portent.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, chef du peuple sous Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, chef du peuple sous NəḥèmYāh]]
 - [[Hosheaʿ|Hōshéaʿ, fils de Bəʾéřī]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, fils de ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, fils de ʿĂzazYāhū]]
 
 ## D'où nous le savons
 
@@ -48,3 +48,5 @@ Trois autres personnes le portent.
 — · הוֹשֵׁעַ
 
 Plusieurs personnes portent ce nom ; le numéro 1954 est le leur à toutes.
+
+Nature : personne

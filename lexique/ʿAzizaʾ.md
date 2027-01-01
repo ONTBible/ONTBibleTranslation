@@ -24,3 +24,5 @@ On est au neuvième mois, en pleine saison des pluies. Tous les hommes ont trois
 ## Source
 
 5819 · עֲזִיזָא
+
+Nature : personne

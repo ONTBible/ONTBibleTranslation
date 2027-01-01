@@ -1,4 +1,4 @@
-# ʿAzgād, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʿAzgād, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · עַזְגָּד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5803 gehört ihnen allen.
+
+Nature : personne

@@ -27,3 +27,5 @@ Kein anderer Mann in der Bibel heißt so. Aber es ist auch der Name einer Stadt,
 — · טֶלֶם
 
 Die Nummer 2928 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

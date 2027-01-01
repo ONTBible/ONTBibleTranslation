@@ -13,7 +13,7 @@
 
 ## Two names almost alike
 
-Yōʾāḥāz called his son [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. The two names begin with the same letters and do not say the same thing: in the son's, *ʾāḥ* means “brother”. The son works at the court of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], and he is sent to repair the Temple (*2 Chronicles* 34:8). The father is named only there. Three kings also bore this name, in one form or another.
+Yōʾāḥāz called his son [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. The two names begin with the same letters and do not say the same thing: in the son's, *ʾāḥ* means “brother”. The son works at the court of the **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], and he is sent to repair the Temple (*2 Chronicles* 34:8). The father is named only there. Three kings also bore this name, in one form or another.
 
 ## See also
 
@@ -29,3 +29,5 @@ Son: [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]].
 — · יוֹאָחָז
 
 The number 3099 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

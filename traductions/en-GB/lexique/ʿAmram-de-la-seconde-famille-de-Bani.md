@@ -34,3 +34,5 @@ One other person bears it.
 — · עַמְרָם
 
 Several people bear this name; the number 6019 belongs to all of them.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Zikhřī, Zavdī o Zakkūř
 
-Zikhřī es el abuelo de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], el hombre de [[Lewi|Léwī]] que entona la alabanza después de la vuelta de [[Bavel|Bāvèl]]. *1 Crónicas* 9:15 lo llama «*Zikhřī, hijo de [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*». En el mismo lugar, *Nehemías* 11:17 escribe Zavdī. En hebreo, los dos nombres se parecen mucho: זכרי y זבדי. Un copista pudo confundirlos.
+Zikhřī es el abuelo de [[Mattanyah-qui-entonne-la-louange|MattanYāh]], el hombre de [[Lewi|Léwī]] que entona la alabanza después de la vuelta de [[Bavel|Bāvèl]]. *1 Crónicas* 9:15 lo llama «*Zikhřī, hijo de [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*». En el mismo lugar, *Nehemías* 11:17 escribe Zavdī. En hebreo, los dos nombres se parecen mucho: זכרי y זבדי. Un copista pudo confundirlos.
 
 Un linaje muy cercano, en *Nehemías* 12:35, lleva [[Zakkur-fils-d-ʾAsaf|Zakkūř]]. Ese nombre viene también del verbo «acordarse».
 
@@ -27,7 +27,7 @@ Su hijo: [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]].
 
 Otras once personas lo llevan.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, hijo de Shimʿī]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī, hijo de Shāshāq]]
@@ -36,8 +36,8 @@ Otras once personas lo llevan.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, hijo de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř de ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, padre de ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasYāh]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras once personas lo llevan.
 — · זִכְרִי
 
 Varias personas llevan este nombre; el número 2147 es el de todas ellas.
+
+Nature : personne

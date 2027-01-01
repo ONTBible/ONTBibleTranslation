@@ -1,4 +1,4 @@
-# Ḥănanyāh, el kohén gādōl
+# ḤănanYāh, el kohén gādōl
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «Yāh ha mostrado su favor». *Yāh* es una forma corta de **YHWH**.
+(*ḤănanYāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «Yāh ha mostrado su favor». *Yāh* es una forma corta de **YHWH**.
 
 ## «Golpéenlo en la boca»
 
-Ḥănanyāh es **kohén gādōl**, el primero de los que sirven en el Templo. [[Shaʾul-de-Tarsos|Shāʾūl]] empieza a hablar ante el consejo. Ḥănanyāh ordena golpearlo en la boca. [[Shaʾul-de-Tarsos|Shāʾūl]] responde que **ʾĔlohīm** lo golpeará a él a su vez, y lo llama «*muro blanqueado*» (*Hechos de los Apóstoles* 23:3). Le reprochan que insulte al **kohén gādōl**. Él dice que no sabía que era él.
+ḤănanYāh es **kohén gādōl**, el primero de los que sirven en el Templo. [[Shaʾul-de-Tarsos|Shāʾūl]] empieza a hablar ante el consejo. ḤănanYāh ordena golpearlo en la boca. [[Shaʾul-de-Tarsos|Shāʾūl]] responde que **ʾĔlohīm** lo golpeará a él a su vez, y lo llama «*muro blanqueado*» (*Hechos de los Apóstoles* 23:3). Le reprochan que insulte al **kohén gādōl**. Él dice que no sabía que era él.
 
-Cinco días más tarde, Ḥănanyāh baja a [[Kaisareia-au-bord-de-la-mer|Kaisareia]] con unos ancianos y un abogado, [[Tertullos]]. Viene a acusar a [[Shaʾul-de-Tarsos|Shāʾūl]] ante el gobernador (*Hechos de los Apóstoles* 24:1).
+Cinco días más tarde, ḤănanYāh baja a [[Kaisareia-au-bord-de-la-mer|Kaisareia]] con unos ancianos y un abogado, [[Tertullos]]. Viene a acusar a [[Shaʾul-de-Tarsos|Shāʾūl]] ante el gobernador (*Hechos de los Apóstoles* 24:1).
 
 ## En griego
 
@@ -28,21 +28,21 @@ En *Hechos de los Apóstoles* se lo llama (*Hananias* / Ἁνανίας), en 23:
 
 Otras quince personas lo llevan.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, hijo de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, hijo de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, abuelo de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la familia de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compañero de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, hijo de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, hijo de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, hijo de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, abuelo de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -56,3 +56,5 @@ Otras quince personas lo llevan.
 G367 · Ἁνανίας
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

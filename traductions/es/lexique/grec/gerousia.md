@@ -13,7 +13,7 @@
 
 Unos hombres de edad se sientan juntos y deciden por todos. Los griegos llamaban a ese consejo la (*gerousia* / γερουσία), de *gerōn*, el hombre viejo. También le dieron ese nombre al senado de [[Rome|Rōmē]].
 
-En [[Yerushalayim|Yəřūshālayim]], el **kohén gādōl** y los suyos convocan «*al Sanedrín y a toda la* gerousian *de los hijos de* [[Yisraʾel|Yisřāʾél]]» y mandan a buscar a los **shəlīḥīm** a la cárcel (*Hechos de los Apóstoles* 5:21). El griego pone «y» entre los dos nombres, pero los diccionarios ven ahí una sola asamblea, dicha de dos maneras.
+En [[Yerushalayim|Yəřūshālayim]], el **kohén gādōl** y los suyos convocan «*al Sanedrín y a toda la* gerousian *de los hijos de* [[Yisraʾel|YisřāʾÉl]]» y mandan a buscar a los **shəlīḥīm** a la cárcel (*Hechos de los Apóstoles* 5:21). El griego pone «y» entre los dos nombres, pero los diccionarios ven ahí una sola asamblea, dicha de dos maneras.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, tiene a veces esta palabra para los *zəqénīm*, los ancianos del pueblo: cuatro usos comparados, es poco.
 

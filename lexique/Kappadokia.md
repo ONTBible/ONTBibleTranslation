@@ -35,3 +35,5 @@ Les quatre autres pays de la lettre : [[Pontos]], [[Galatia]], [[Asia]], [[Bithu
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

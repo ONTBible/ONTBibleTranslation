@@ -12,7 +12,7 @@ A man does not have the strength, he cannot manage it: the Greeks have a verb fo
 
 The first is addressed to disciples who have just failed. With **ʾĕmūnāh** the size of a mustard seed, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells them, “*nothing will be impossible for you*” (*Matthew* 17:20).
 
-The other is said to [[Miryam-mère-de-Yeshuaʿ|Miřyām]] by [[Gavriʾel|Gavřīʾél]], who tells her that old [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] is pregnant: “*no word that comes from* **ʾĔlohīm** *will be impossible*” (*Luke* 1:37). Another old woman had heard almost the same sentence. About [[Sarah|Sāřāh]], the Hebrew asks: “*Is a* **dāvāř** *too astonishing for* **YHWH**?” (*Genesis* 18:14). The **dāvāř** is the word and the thing; the Greek of *Luke*, *rhēma*, can also mean both. The Septuagint, the Greek translation of the Hebrew Bible, had already put the same verb there, and this same *rhēma*.
+The other is said to [[Miryam-mère-de-Yeshuaʿ|Miřyām]] by [[Gavriʾel|GavřīʾÉl]], who tells her that old [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] is pregnant: “*no word that comes from* **ʾĔlohīm** *will be impossible*” (*Luke* 1:37). Another old woman had heard almost the same sentence. About [[Sarah|Sāřāh]], the Hebrew asks: “*Is a* **dāvāř** *too astonishing for* **YHWH**?” (*Genesis* 18:14). The **dāvāř** is the word and the thing; the Greek of *Luke*, *rhēma*, can also mean both. The Septuagint, the Greek translation of the Hebrew Bible, had already put the same verb there, and this same *rhēma*.
 
 ## How we know this
 

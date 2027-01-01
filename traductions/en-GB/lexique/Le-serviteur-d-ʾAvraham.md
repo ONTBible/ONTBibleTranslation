@@ -35,3 +35,5 @@ He brings her back to [[Yitsḥaq|Yitsḥāq]] and tells him everything he has d
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

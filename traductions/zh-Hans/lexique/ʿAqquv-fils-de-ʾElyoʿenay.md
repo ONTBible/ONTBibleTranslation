@@ -1,4 +1,4 @@
-# ʿAqqūv（亚刻窟¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子
+# ʿAqqūv（亚刻窟¯弗），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子
 
 ## 读音
 
@@ -16,13 +16,13 @@
 
 ## 七个兄弟的正中间
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）有七个儿子。ʿAqqūv（亚刻窟¯弗）是第四个，正好在中间：前面三个，后面三个（*历代志上* 3:24）。他们属于 [[Dawid|Dāwid]]（达¯威德）家，生活在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后很久。那个时期，还有别的 ʿAqqūv（亚刻窟¯弗）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）供职。[[ʿAqquv-chef-d-une-famille-de-portiers|一个]]是守门人（*历代志上* 9:17），[[ʿAqquv-qui-explique-la-torah|另一个]]向百姓讲解律法（*尼希米记* 8:7）。
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）有七个儿子。ʿAqqūv（亚刻窟¯弗）是第四个，正好在中间：前面三个，后面三个（*历代志上* 3:24）。他们属于 [[Dawid|Dāwid]]（达¯威德）家，生活在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后很久。那个时期，还有别的 ʿAqqūv（亚刻窟¯弗）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）供职。[[ʿAqquv-chef-d-une-famille-de-portiers|一个]]是守门人（*历代志上* 9:17），[[ʿAqquv-qui-explique-la-torah|另一个]]向百姓讲解律法（*尼希米记* 8:7）。
 
 ## 另见
 
-家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）。
+家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（珀拉¯雅¯°）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（荷¯达邬雅¯°）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（艾勒雅¯席¯弗）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（珀拉¯雅¯°）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
 
 ## 同名的人
 
@@ -44,3 +44,5 @@
 — · עַקּוּב
 
 叫这个名字的不止一个人；编号 6126 是他们共用的。
+
+Nature : personne

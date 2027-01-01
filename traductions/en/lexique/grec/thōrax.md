@@ -11,7 +11,7 @@
 
 A bronze breastplate, a linen jacket, a coat of scales: whatever protects the fighter's upper body is the (*thōrax* / θώραξ). The name then passed to what it covers, the chest. Our “thorax” has kept only this second meaning.
 
-The letter to the Ephesians tells how to gear up in order to stay standing: “*having put on the* thōraka *of* **tsədāqāh**” (*Ephesians* 6:14). The picture comes from [[Yeshaʿyahu|Yəshaʿyāhū]], where it is **YHWH** who arms himself: “*he put on* **tsədāqāh** *like a breastplate*” (*Isaiah* 59:17). The Hebrew there says (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
+The letter to the Ephesians tells how to gear up in order to stay standing: “*having put on the* thōraka *of* **tsədāqāh**” (*Ephesians* 6:14). The picture comes from [[Yeshaʿyahu|YəshaʿYāhū]], where it is **YHWH** who arms himself: “*he put on* **tsədāqāh** *like a breastplate*” (*Isaiah* 59:17). The Hebrew there says (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cuts the piece differently for the Thessalonians: “*a* thōraka *of trust and love*” (*1 Thessalonians* 5:8).
 

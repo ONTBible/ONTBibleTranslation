@@ -1,4 +1,4 @@
-# Yədaʿyāh, der für die Kronen gibt
+# YədaʿYāh, der für die Kronen gibt
 
 ## Aussprache
 
@@ -10,21 +10,21 @@
 
 ## Der **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה). Der Name kommt von *yādaʿ*, kennen. Er bedeutet „Yāh hat gekannt“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה). Der Name kommt von *yādaʿ*, kennen. Er bedeutet „Yāh hat gekannt“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Kronen, im Tempel aufbewahrt
 
-Yədaʿyāh kommt aus [[Bavel|Bāvèl]] zurück. Mit [[Ḥelday|Ḥèlday]] und [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] bringt er einen Teil des Silbers und des Goldes, aus denen man die Kronen von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] machen wird (*Sacharja* 6:10-11).
+YədaʿYāh kommt aus [[Bavel|Bāvèl]] zurück. Mit [[Ḥelday|Ḥèlday]] und [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]] bringt er einen Teil des Silbers und des Goldes, aus denen man die Kronen von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] machen wird (*Sacharja* 6:10-11).
 
-Diese Kronen bleiben nicht auf seinem Kopf. Man wird sie im Tempel von **YHWH** niederlegen, damit man sich an die erinnert, die gegeben haben: vier Namen, darunter der von Yədaʿyāh (*Sacharja* 6:14). Eine Gruppe von **kohănīm** trägt denselben Namen. Der Text sagt nicht, ob er zu ihr gehörte.
+Diese Kronen bleiben nicht auf seinem Kopf. Man wird sie im Tempel von **YHWH** niederlegen, damit man sich an die erinnert, die gegeben haben: vier Namen, darunter der von YədaʿYāh (*Sacharja* 6:14). Eine Gruppe von **kohănīm** trägt denselben Namen. Der Text sagt nicht, ob er zu ihr gehörte.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh, das letzte der zweiundzwanzig Oberhäupter]]
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, Sohn von Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén der zweiten Dienstabteilung]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh, das letzte der zweiundzwanzig Oberhäupter]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, Sohn von Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén der zweiten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · יְדַעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3048 gehört ihnen allen.
+
+Nature : personne

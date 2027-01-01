@@ -23,7 +23,7 @@ Después de cada uno de estos nombres, el texto escribe «*su hijo*». Se puede 
 
 Justo después, la lista habla de «[[ʿEsheq|ʿÉshèq]] *su hermano*», el hermano de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:39). Si ʾÈlʿāsāh es realmente el padre de [[ʾAtsel|ʾĀtsél]], [[ʿEsheq|ʿÉshèq]] es también hijo suyo. Sería entonces el abuelo de [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], cuyos hijos son conocidos como arqueros.
 
-El mismo nombre lo lleva [[ʾElʿasah-fils-de-Shafan|un mensajero]]. Llevó a [[Bavel|Bāvèl]] la carta que [[Yirmeyahu|Yiřməyāhū]] escribía a los deportados (*Jeremías* 29:3).
+El mismo nombre lo lleva [[ʾElʿasah-fils-de-Shafan|un mensajero]]. Llevó a [[Bavel|Bāvèl]] la carta que [[Yirmeyahu|YiřməYāhū]] escribía a los deportados (*Jeremías* 29:3).
 
 ## Ver también
 
@@ -52,3 +52,5 @@ Otras tres personas lo llevan.
 — · אֶלְעָשָׂה
 
 Varias personas llevan este nombre; el número 501 es el de todas ellas.
+
+Nature : personne

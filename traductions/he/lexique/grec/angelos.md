@@ -49,3 +49,4 @@ angelos · angelou · angelō · angelon · angeloi · angelōn · angelois · a
 
 G32 · ἄγγελος
 Thème : Temple et offrande
+

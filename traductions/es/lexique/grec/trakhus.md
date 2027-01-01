@@ -13,7 +13,7 @@
 
 Una piedra llena de aristas, una costa rocosa, una lana que pica, una voz dura: todo eso es (*trakhus* / τραχύς), «áspero». Es lo que engancha en vez de deslizarse.
 
-En *Lucas* son caminos. A propósito de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el relato cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*los* trakheiai *se volverán caminos lisos*» (*Lucas* 3:5). En hebreo, *Isaías* 40:4 habla de un terreno escabroso que se vuelve valle.
+En *Lucas* son caminos. A propósito de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el relato cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*los* trakheiai *se volverán caminos lisos*» (*Lucas* 3:5). En hebreo, *Isaías* 40:4 habla de un terreno escabroso que se vuelve valle.
 
 En *Hechos de los Apóstoles* son probablemente rocas. Es de noche. Los marineros han echado la sonda, y el fondo está cada vez más cerca. «*Por miedo a que fuéramos a dar contra lugares* trakheis», echan cuatro anclas desde la popa y esperan el día (*Hechos de los Apóstoles* 27:29).
 

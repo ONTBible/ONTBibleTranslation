@@ -35,3 +35,5 @@ The four other countries in the letter: [[Pontos]], [[Galatia]], [[Asia]], [[Bit
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

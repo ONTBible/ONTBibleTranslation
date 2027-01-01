@@ -28,3 +28,5 @@ Die Frage ist einfach. Der erste Tempel ist im fünften Monat verbrannt (*2. Kö
 ## Source
 
 7278 · רֶגֶם מֶלֶךְ
+
+Nature : personne

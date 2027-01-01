@@ -22,7 +22,7 @@ Some read a man's name: the chariots of ʿAmmīnādāv, a stranger famous for hi
 
 Two other people bear it.
 
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, leader of the sons of ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, leader of the sons of ʿUzzīʾÉl]]
 - [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv, son of Řām]]
 
 ## How we know this
@@ -34,3 +34,5 @@ Two other people bear it.
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

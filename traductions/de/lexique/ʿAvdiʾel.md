@@ -1,4 +1,4 @@
-# ʿAvdīʾél
+# ʿAvdīʾÉl
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*ʿAvdīʾél* / עַבְדִּיאֵל). Der Name bedeutet „Knecht von **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʿAvdīʾÉl* / עַבְדִּיאֵל). Der Name bedeutet „Knecht von **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Der Vater eines Anführers von Gād
 
-Der Sohn von ʿAvdīʾél, [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]], ist „*Oberhaupt des Hauses ihrer Väter*“ im Stamm [[Gad-fils-de-Yaʿaqov|Gād]] (*1. Chronik* 5:15). Ein „Haus der Väter“ ist eine große Familie, mit allen, die vom selben Vorfahren abstammen.
+Der Sohn von ʿAvdīʾÉl, [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]], ist „*Oberhaupt des Hauses ihrer Väter*“ im Stamm [[Gad-fils-de-Yaʿaqov|Gād]] (*1. Chronik* 5:15). Ein „Haus der Väter“ ist eine große Familie, mit allen, die vom selben Vorfahren abstammen.
 
-Von ʿAvdīʾél kennt man also einen Vater, [[Guni-pere-de-ʿAvdiʾel|Gūnī]], und einen Sohn, der es zu etwas gebracht hat. Dabei belässt es der Text.
+Von ʿAvdīʾÉl kennt man also einen Vater, [[Guni-pere-de-ʿAvdiʾel|Gūnī]], und einen Sohn, der es zu etwas gebracht hat. Dabei belässt es der Text.
 
 ## Siehe auch
 
@@ -32,3 +32,5 @@ Der Sohn: [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]].
 ## Source
 
 5661 · עַבְדִּיאֵל
+
+Nature : personne

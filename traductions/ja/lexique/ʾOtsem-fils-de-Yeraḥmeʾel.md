@@ -1,4 +1,4 @@
-# ʾOtsèm（オツェㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
+# ʾOtsèm（オツェㇺ）、YəřaḥməʾÉl（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -14,15 +14,15 @@
 
 ## もう一人から十節あとに
 
-聖書でこの名を持つ人は二人だけで、二人とも同じ章にいます。一人目は[[ʾOtsem-fils-de-Yishay|Dāwid（ダーウィㇳ゙）の兄]]です（*歴代誌上* 2:15）。二人目がこの人で、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の四番目の息子です（*歴代誌上* 2:25）。
+聖書でこの名を持つ人は二人だけで、二人とも同じ章にいます。一人目は[[ʾOtsem-fils-de-Yishay|Dāwid（ダーウィㇳ゙）の兄]]です（*歴代誌上* 2:15）。二人目がこの人で、[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）の四番目の息子です（*歴代誌上* 2:25）。
 
 一覧では[[Dawid|Dāwid]]（ダーウィㇳ゙）の兄が先に来ます。けれども、生きたのはこの人のほうがずっと前です。[[Dawid|Dāwid]]（ダーウィㇳ゙）の遠い先祖[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の孫なのです。
 
 ## あわせて読む
 
-家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
+家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
 
 ## 同じ名の人
 
@@ -42,3 +42,5 @@
 — · אֹצֶם
 
 この名を持つ人は何人もいます。684番は、その全員に共通の番号です。
+
+Nature : personne

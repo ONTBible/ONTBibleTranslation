@@ -26,3 +26,5 @@ Aucun autre homme de la Bible ne s'appelle Pilḥāʾ. On ne connaît ni sa fami
 ## Source
 
 6401 · פִּלְחָא
+
+Nature : personne

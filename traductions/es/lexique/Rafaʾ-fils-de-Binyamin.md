@@ -33,3 +33,5 @@ Su casa: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], su padre.
 — · רָפָא
 
 Varias personas llevan este nombre; el número 7498 es el de todas ellas.
+
+Nature : personne

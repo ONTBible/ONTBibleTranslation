@@ -14,7 +14,7 @@
 
 ## 一个 Māřéshāh（玛¯嘞沙¯°）人
 
-他的儿子是 [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）。**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）和 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]]（阿˘海兹雅¯胡¯）结交，这个儿子为此责怪他。文本用父亲和家乡来介绍这个儿子：“[[Mareshah-ville-de-Yehudah|Māřéshāh]]（玛¯嘞沙¯°）*人 Dodāwāhū（多达¯娃¯胡¯）的儿子*”（*历代志下* 20:37）。
+他的儿子是 [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）。**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）和 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]]（阿˘海兹雅¯胡¯）结交，这个儿子为此责怪他。文本用父亲和家乡来介绍这个儿子：“[[Mareshah-ville-de-Yehudah|Māřéshāh]]（玛¯嘞沙¯°）*人 Dodāwāhū（多达¯娃¯胡¯）的儿子*”（*历代志下* 20:37）。
 
 [[Mareshah-ville-de-Yehudah|Māřéshāh]]（玛¯嘞沙¯°）是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一座城。Dodāwāhū（多达¯娃¯胡¯）也许也住在那里。圣经里没有别的人叫这个名字。
 
@@ -31,3 +31,5 @@
 ## Source
 
 1735 · דֹּדָוָהוּ
+
+Nature : personne

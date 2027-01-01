@@ -52,3 +52,5 @@ What his story touches: Ur of the [[Kasdīm]] and the worship of the moon, and t
 
 8646 · תֶּרַח
 G2291 · Θάρα
+
+Nature : personne

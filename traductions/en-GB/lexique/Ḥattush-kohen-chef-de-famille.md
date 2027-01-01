@@ -15,7 +15,7 @@
 
 ## Present, then absent
 
-Ḥattūsh is a leader of **kohănīm** who came up from [[Bavel|Bāvèl]] at the first return, the sixth in the list (*Nehemiah* 12:2). A Ḥattūsh also puts his seal on the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:5 (10:4)). Two generations separate the two lists: he is perhaps a descendant.
+Ḥattūsh is a leader of **kohănīm** who came up from [[Bavel|Bāvèl]] at the first return, the sixth in the list (*Nehemiah* 12:2). A Ḥattūsh also puts his seal on the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 10:5 (10:4)). Two generations separate the two lists: he is perhaps a descendant.
 
 A third list gives, family by family, the leaders of the next generation (*Nehemiah* 12:12-21). [[Mallukh-kohen-chef-de-famille|Mallūkh]], his neighbour, is in it. Ḥattūsh is not. The text does not say why.
 
@@ -23,8 +23,8 @@ A third list gives, family by family, the leaders of the next generation (*Nehem
 
 Three other people bear it.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, son of Shəmaʿyāh]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, son of Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, son of ShəmaʿYāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, son of ḤăshavnəYāh]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, who goes up with ʿÈzřāʾ]]
 
 ## How we know this
@@ -39,3 +39,5 @@ Three other people bear it.
 — · חַטּוּשׁ
 
 Several people bear this name; the number 2407 belongs to all of them.
+
+Nature : personne

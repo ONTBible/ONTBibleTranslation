@@ -53,3 +53,5 @@ Drei weitere Personen tragen ihn.
 — · בַּעֲנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1196 gehört ihnen allen.
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Der Fels öffnet sich, man kann hineingehen, darin schlafen, sich verstecken, einen Toten hineinlegen. Der (*spēlaion* / σπήλαιον) ist die Höhle. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dahinter meist (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον): an 22 von 29 verglichenen Stellen. [[ʾEliyyahu|ʾÉliyyāhū]] verbringt dort die Nacht, als man ihm nach dem Leben trachtet (*1. Könige* 19:9).
+Der Fels öffnet sich, man kann hineingehen, darin schlafen, sich verstecken, einen Toten hineinlegen. Der (*spēlaion* / σπήλαιον) ist die Höhle. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dahinter meist (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον): an 22 von 29 verglichenen Stellen. [[ʾEliyyahu|ʾÉliYYāhū]] verbringt dort die Nacht, als man ihm nach dem Leben trachtet (*1. Könige* 19:9).
 
 Der Brief an die Hebräer erinnert an Menschen, die umherirrten „*in Wüsten, auf Bergen, in* spēlaiois *und in den Löchern der* **ʾèřèts**“ (*Hebräer* 11:38). Auch das Grab von [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] ist eine solche Höhle: „*Es war ein* spēlaion, *und ein Stein lag darauf*“ (*Johannes* 11:38).
 

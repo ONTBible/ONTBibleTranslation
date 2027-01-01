@@ -38,7 +38,7 @@ The rest of the first chapter tells how that comes about. **ʾĔlohīm** separat
 
 ## When a country goes back to it
 
-The two words come back together in [[Yirmeyahu|Yiřməyāhū]], and it is terrible. “*I looked at the **ʾèřèts**, and see:* thohū wā-vohū; *and the **shāmayim**: their light was gone*” (*Jeremiah* 4:23).
+The two words come back together in [[Yirmeyahu|YiřməYāhū]], and it is terrible. “*I looked at the **ʾèřèts**, and see:* thohū wā-vohū; *and the **shāmayim**: their light was gone*” (*Jeremiah* 4:23).
 
 He goes on, and the first chapter of the Bible comes undone before his eyes. No more light. No more **ʾādām**. All the birds have fled. The orchard is a desert, and “*all its cities were torn down*” (*Jeremiah* 4:25-26). ==No one can live here any more.==
 

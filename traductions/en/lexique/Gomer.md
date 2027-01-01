@@ -16,7 +16,7 @@ Herodotus tells that the Scythians drove them from their country, to the north o
 
 ## What the corpus does with it
 
-He is the first son of [[Yafet|Yèfèth]] (Genesis 10:2). Much later, *Yəḥèzqéʾl* places him in [[Gog-du-pays-de-Magog|Gōg]]'s army: “*Gomèř and all his troops, the house of* [[Togařmāh]], *in the far north*” (Ezekiel 38:6). A few lines further on, he shows them all “*mounted on horses*” (Ezekiel 38:15). The people of the table has become a threat coming down from the north.
+He is the first son of [[Yafet|Yèfèth]] (Genesis 10:2). Much later, *YəḥèzqÉʾl* places him in [[Gog-du-pays-de-Magog|Gōg]]'s army: “*Gomèř and all his troops, the house of* [[Togařmāh]], *in the far north*” (Ezekiel 38:6). A few lines further on, he shows them all “*mounted on horses*” (Ezekiel 38:15). The people of the table has become a threat coming down from the north.
 
 The same **shém** is also that of an **ʾishshāh**: [[Gomer-fille-de-Divlayim|Gomèř]] daughter of [[Divlayim]], whom *Hōshéaʿ* takes (Hosea 1:3). Nothing connects her with the son of [[Yafet|Yèfèth]].
 
@@ -26,7 +26,7 @@ His house: [[Yafet|Yèfèth]] his father, [[Noaḥ]] his grandfather; his brothe
 
 His sons: [[ʾAshkenaz|ʾAshkənaz]], [[Rifat|Řīfath]], [[Togařmāh]].
 
-Where the corpus takes him up again: the gathering of [[Gog-du-pays-de-Magog|Gōg]] in *Yəḥèzqéʾl* 38.
+Where the corpus takes him up again: the gathering of [[Gog-du-pays-de-Magog|Gōg]] in *YəḥèzqÉʾl* 38.
 
 ## The same name
 
@@ -44,3 +44,5 @@ A man bears it too.
 ## Source
 
 1586 · גֹּמֶר
+
+Nature : personne · peuple

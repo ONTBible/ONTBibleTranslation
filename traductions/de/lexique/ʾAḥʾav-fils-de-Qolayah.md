@@ -1,4 +1,4 @@
-# ʾAḥʾāv, Sohn von Qōlāyāh
+# ʾAḥʾāv, Sohn von QōlāYāh
 
 ## Aussprache
 
@@ -14,19 +14,19 @@
 
 ## Ein Überbringer falscher Worte
 
-ʾAḥʾāv lebt in [[Bavel|Bāvèl]], unter den Leuten von [[Yehudah|Yəhūdāh]], die ins Exil geführt wurden. Er spricht zu ihnen im Namen von **YHWH**, zusammen mit einem anderen Mann, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv lebt in [[Bavel|Bāvèl]], unter den Leuten von [[Yehudah|Yəhūdāh]], die ins Exil geführt wurden. Er spricht zu ihnen im Namen von **YHWH**, zusammen mit einem anderen Mann, [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]].
 
-Aus [[Yerushalayim|Yəřūshālayim]] schreibt [[Yirmeyahu|Yiřməyāhū]], dass diese Worte falsch sind und dass **YHWH** sie nicht gesandt hat. Er fügt hinzu, dass die beiden Männer mit den Frauen ihrer Nachbarn geschlafen haben (*Jeremia* 29:23).
+Aus [[Yerushalayim|Yəřūshālayim]] schreibt [[Yirmeyahu|YiřməYāhū]], dass diese Worte falsch sind und dass **YHWH** sie nicht gesandt hat. Er fügt hinzu, dass die beiden Männer mit den Frauen ihrer Nachbarn geschlafen haben (*Jeremia* 29:23).
 
 ## Ein Fluch mit seinem Namen
 
-**YHWH** wird sie dem **mèlèkh** von [[Bavel|Bāvèl]] ausliefern, und der wird sie vor den Augen der Verbannten sterben lassen. Danach wird ihr Name dazu dienen, jemanden zu verfluchen: „*Möge **YHWH** dich machen wie [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] und wie ʾAḥʾāv, die der **mèlèkh** von [[Bavel|Bāvèl]] im Feuer geröstet hat*“ (*Jeremia* 29:22).
+**YHWH** wird sie dem **mèlèkh** von [[Bavel|Bāvèl]] ausliefern, und der wird sie vor den Augen der Verbannten sterben lassen. Danach wird ihr Name dazu dienen, jemanden zu verfluchen: „*Möge **YHWH** dich machen wie [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]] und wie ʾAḥʾāv, die der **mèlèkh** von [[Bavel|Bāvèl]] im Feuer geröstet hat*“ (*Jeremia* 29:22).
 
-Das Hebräische spielt mit den Klängen: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], der Vater, *qəlālāh*, „Fluch“, und *qālām*, „er hat sie geröstet“. Ein viel älterer **mèlèkh** von [[Yisraʾel|Yisřāʾél]] hieß ebenfalls [[ʾAḥʾav|ʾAḥʾāv]].
+Das Hebräische spielt mit den Klängen: [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], der Vater, *qəlālāh*, „Fluch“, und *qālām*, „er hat sie geröstet“. Ein viel älterer **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] hieß ebenfalls [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## Siehe auch
 
-Das Haus: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], der Vater.
+Das Haus: [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · אַחְאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 256 gehört ihnen allen.
+
+Nature : personne

@@ -24,7 +24,7 @@ Su nombre reúne dos palabras: *ʾāv*, el padre, y *hōd*, la majestad. Uno de 
 
 Su casa: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], su padre.
 
-Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 ## Source
 
 31 · אֲבִיהוּד
+
+Nature : personne

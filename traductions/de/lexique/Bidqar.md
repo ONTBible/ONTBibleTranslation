@@ -13,7 +13,7 @@
 
 ## Eine Erinnerung zweier Soldaten
 
-Bidqař ist Offizier von [[Yehuʾ|Yéhūʾ]]. Dieser hat gerade [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], den **mèlèkh** von [[Yisraʾel|Yisřāʾél]], in seinem Wagen mit einem Pfeil getötet. Er trägt Bidqař auf, die Leiche zu nehmen und sie auf das Feld von [[Navot|Nāvōth]] zu werfen, dem Mann, den man getötet hatte, um ihm seinen Weinberg zu nehmen.
+Bidqař ist Offizier von [[Yehuʾ|Yéhūʾ]]. Dieser hat gerade [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], den **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], in seinem Wagen mit einem Pfeil getötet. Er trägt Bidqař auf, die Leiche zu nehmen und sie auf das Feld von [[Navot|Nāvōth]] zu werfen, dem Mann, den man getötet hatte, um ihm seinen Weinberg zu nehmen.
 
 Dann erinnert er ihn an ihre gemeinsame Vergangenheit: „*Denk daran: Ich und du, wir fuhren Seite an Seite hinter [[ʾAḥʾav|ʾAḥʾāv]], seinem Vater*“ (*2. Könige* 9:25). An jenem Tag hatte **YHWH** angekündigt, dass das Blut von [[Navot|Nāvōth]] auf ebendiesem Feld vergolten werden würde. Der Text berichtet keine Antwort von Bidqař.
 
@@ -26,3 +26,5 @@ Dann erinnert er ihn an ihre gemeinsame Vergangenheit: „*Denk daran: Ich und d
 ## Source
 
 920 · בִּדְקַר
+
+Nature : personne

@@ -32,3 +32,5 @@ Dařdaʿ（ダㇽダʿァ）は、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）�
 ## Source
 
 1862 · דַּרְדַּע
+
+Nature : personne

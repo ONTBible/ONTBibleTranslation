@@ -1,4 +1,4 @@
-# Ḥăshavyāh, Oberhaupt in Qəʿīlāh
+# ḤăshavYāh, Oberhaupt in Qəʿīlāh
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) bedeutet „Yāh hat beachtet“, so wie man jemanden beachtet. Yāh ist eine Kurzform von **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) bedeutet „Yāh hat beachtet“, so wie man jemanden beachtet. Yāh ist eine Kurzform von **YHWH**.
 
 ## Im Namen seines Bezirks
 
-Ḥăshavyāh ist der **sař**, das Oberhaupt, des halben Bezirks von [[Qeʿilah|Qəʿīlāh]]. Er bessert die Mauer „*für seinen Bezirk*“ aus (*Nehemia* 3:17). [[Qeʿilah|Qəʿīlāh]] liegt nicht gerade nahe: Es ist eine Stadt im Tiefland von [[Yehudah|Yəhūdāh]]. Jahrhunderte zuvor hatte [[Dawid|Dāwid]] sie von Plünderern befreit, die das Korn von den Tennen stahlen (*1. Samuel* 23:1-5). Auch die andere Hälfte des Bezirks hat ihr Oberhaupt auf der Baustelle, [[Bawway]]. Er arbeitet gleich danach.
+ḤăshavYāh ist der **sař**, das Oberhaupt, des halben Bezirks von [[Qeʿilah|Qəʿīlāh]]. Er bessert die Mauer „*für seinen Bezirk*“ aus (*Nehemia* 3:17). [[Qeʿilah|Qəʿīlāh]] liegt nicht gerade nahe: Es ist eine Stadt im Tiefland von [[Yehudah|Yəhūdāh]]. Jahrhunderte zuvor hatte [[Dawid|Dāwid]] sie von Plünderern befreit, die das Korn von den Tennen stahlen (*1. Samuel* 23:1-5). Auch die andere Hälfte des Bezirks hat ihr Oberhaupt auf der Baustelle, [[Bawway]]. Er arbeitet gleich danach.
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh aus der Familie von Ḥilqiyyāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, Sohn von ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, Sohn von Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, Sohn von Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, Sohn von Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, aus Kāsifyāʾ gekommen]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh aus der Familie von ḤilqiYYāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, Sohn von ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, Sohn von Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, Sohn von MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, Sohn von QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, aus Kāsifyāʾ gekommen]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Sechs weitere Personen tragen ihn.
 — · חֲשַׁבְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

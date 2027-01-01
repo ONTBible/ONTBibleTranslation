@@ -27,7 +27,7 @@ Sein Sohn [[Yitsḥaq|Yitsḥāq]] findet am selben Ort wieder Wasser, und auch 
 
 ==Hier endet das Land, in dem man sät.== Dahinter kommt nur noch die Wüste, und mehrere gehen von hier aus allein hinein.
 
-[[Hagar|Hāgāř]] verirrt sich dort mit ihrem Sohn [[Yishmaʿeʾl|Yishmāʿéʾl]]. Sie trägt einen Wasserschlauch auf der Schulter, und der Schlauch wird leer (21:14-15). [[ʾEliyyahu|ʾÉliyyāhū]], von [[ʾIzevel|ʾĪzèvèl]] bedroht, lässt seinen Diener in Bəʾéř Shèvaʿ zurück und geht allein weiter, einen Tagesmarsch weit, um den Tod zu erbitten (*1. Könige* 19:3-4).
+[[Hagar|Hāgāř]] verirrt sich dort mit ihrem Sohn [[Yishmaʿeʾl|YishmāʿÉʾl]]. Sie trägt einen Wasserschlauch auf der Schulter, und der Schlauch wird leer (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], von [[ʾIzevel|ʾĪzèvèl]] bedroht, lässt seinen Diener in Bəʾéř Shèvaʿ zurück und geht allein weiter, einen Tagesmarsch weit, um den Tod zu erbitten (*1. Könige* 19:3-4).
 
 Auch [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] macht hier halt, schon alt, bevor er das Land verlässt. In der Nacht ruft ihn eine Stimme: „*Fürchte dich nicht, nach [[Mitsrayim|Mitsřayim]] hinabzuziehen*“ (*Genesis* 46:3).
 
@@ -35,7 +35,7 @@ Auch [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] macht hier halt, schon alt, bevor 
 
 Um „das ganze Land“ zu sagen, nennt man seine beiden Enden: [[Dan|Dān]] im Norden, Bəʾéř Shèvaʿ im Süden (*Richter* 20:1).
 
-Die Söhne von [[Shemuʾel|Shəmūʾél]], [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] und [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], sind dort Richter, und sie nehmen Geld, um den **mishpāt** zu verdrehen (*1. Samuel* 8:2-3). Eine Königin kommt von dort, [[Tsivyah|Tsivyāh]], die Mutter von [[Yoʾash|Yōʾāsh]]. Und [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] verlangt, dass man nicht mehr dorthin pilgert: „*Geht nicht hinüber nach Bəʾéř Shèvaʿ*“ (*Amos* 5:5).
+Die Söhne von [[Shemuʾel|ShəmūʾÉl]], [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] und [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]], sind dort Richter, und sie nehmen Geld, um den **mishpāt** zu verdrehen (*1. Samuel* 8:2-3). Eine Königin kommt von dort, [[Tsivyah|Tsivyāh]], die Mutter von [[Yoʾash|Yōʾāsh]]. Und [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] verlangt, dass man nicht mehr dorthin pilgert: „*Geht nicht hinüber nach Bəʾéř Shèvaʿ*“ (*Amos* 5:5).
 
 ## Was der Hügel freigegeben hat
 
@@ -55,3 +55,5 @@ Ein anderer Brunnen im Süden: [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]
 ## Source
 
 884 · בְּאֵר שֶׁבַע
+
+Nature : lieu

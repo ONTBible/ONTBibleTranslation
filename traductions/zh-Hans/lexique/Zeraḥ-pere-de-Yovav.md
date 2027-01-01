@@ -28,7 +28,7 @@ Zèřaḥ（择喇合）是 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）第二位 **m�
 - [[Zeraḥ-de-Kush|Kūsh（库¯什）的 Zèřaḥ（择喇合）]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ（择喇合），Shimʿōn（席姆俄¯恩）的儿子]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ（择喇合），Yəhūdāh（耶胡¯达¯°）的儿子]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（择喇合），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（择喇合），ŘəʿūʾÉl（叻伍¯埃勒）的儿子]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ（择喇合），ʿIddō（依德多¯）的儿子]]
 
 ## 我们从哪里知道
@@ -43,3 +43,5 @@ Zèřaḥ（择喇合）是 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）第二位 **m�
 — · זֶרַח
 
 叫这个名字的不止一个人；编号 2226 是他们共用的。
+
+Nature : personne

@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · דְּדָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1719 gehört ihnen allen.
+
+Nature : personne · peuple

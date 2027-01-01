@@ -26,13 +26,13 @@ Dann steigt sie auf das Dach und spricht.
 
 *Ich weiß, dass **YHWH** euch das Land gegeben hat.* Sie hat gehört, was am Schilfmeer geschehen ist und was den beiden Königen des [[ʾĔmořī]] widerfahren ist, [[Siḥon|Sīḥōn]] und [[ʿŌg]]. *Unser **lév** ist zerschmolzen*, sagt sie. Und sie schließt: „denn **YHWH**, euer **ʾĔlohīm**, er ist **ʾĔlohīm** in den **shāmayim** oben und auf der **ʾèřèts** unten“. ==Das ist genau die Formel, die *Deuteronomium* 4:39 [[Moshèh]] in den Mund legt==, hier gesprochen von einer Frau des Landes, das man einnehmen will.
 
-Und sie bittet um das, ==was sie gegeben hat==: *Ich habe an euch **ḥèsèd** getan; tut auch ihr **ḥèsèd** am Haus meines Vaters*. Eine *zōnāh* aus [[Kenaʿan|Kənaʿan]] spricht zu den Gesandten von [[Yisřāʾél]] ==in der Sprache der **bəřīth**==.
+Und sie bittet um das, ==was sie gegeben hat==: *Ich habe an euch **ḥèsèd** getan; tut auch ihr **ḥèsèd** am Haus meines Vaters*. Eine *zōnāh* aus [[Kenaʿan|Kənaʿan]] spricht zu den Gesandten von [[YisřāʾÉl]] ==in der Sprache der **bəřīth**==.
 
 ### Die Schnur
 
 Sie lässt sie durch das Fenster hinab, mit einem Seil, an der Mauer entlang. Sie lassen ihr ein Zeichen: *tiqwath ḥūt ha-shānī* (*tiqwath ḥūt ha-shānī* / תִּקְוַת חוּט הַשָּׁנִי), ==diese Schnur aus scharlachrotem Faden==, die sie ans Fenster binden soll. Das Wort für die Schnur, *tiqwāh*, ist anderswo das für ==die Erwartung, die sich nach dem ausstreckt, was kommt==.
 
-Als die Stadt fällt, lässt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sie herausholen, mit dem ganzen Haus ihres Vaters. „Sie wohnt mitten in [[Yisřāʾél]] bis zu diesem Tag“, sagt der Text, weil sie ==die **malʾākhīm**== versteckt hat — das Wort meint hier menschliche Gesandte, die, denen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] den Auftrag gegeben hatte.
+Als die Stadt fällt, lässt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sie herausholen, mit dem ganzen Haus ihres Vaters. „Sie wohnt mitten in [[YisřāʾÉl]] bis zu diesem Tag“, sagt der Text, weil sie ==die **malʾākhīm**== versteckt hat — das Wort meint hier menschliche Gesandte, die, denen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] den Auftrag gegeben hatte.
 
 ## Was die Bəsōřōth und die ʾIggəřōth daraus machen
 
@@ -52,7 +52,7 @@ Beide Formen enden mit einem *b*. Das Hebräische schreibt *b* und *v* mit demse
 
 ## Siehe auch
 
-Die Stadt: [[Yeriḥo|Yəřīḥō]]. Der, der sie verschont: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ihr Sohn nach *Mattithyāhū*: [[Boʿaz]].
+Die Stadt: [[Yeriḥo|Yəřīḥō]]. Der, der sie verschont: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Ihr Sohn nach *MattithYāhū*: [[Boʿaz]].
 
 Nicht zu verwechseln: *řahav*, das Ungeheuer der Wasser, mit einem He.
 
@@ -71,3 +71,5 @@ G4460 · Ῥαάβ
 G4477 · Ῥαχάβ
 
 Das Ungeheuer der Wasser ist ein anderes Wort, und die Wörterbücher geben ihm eine eigene Nummer (7294, und 7293 in *ʾIyyōv* und in *Jesaja* 30:7): ein He, kein Het.
+
+Nature : personne

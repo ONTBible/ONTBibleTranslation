@@ -19,7 +19,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]] kommt aus dem Gefängnis, erklärt die Träume von [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] und bekommt die Aufsicht über das ganze Land. [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] gibt ihm einen ägyptischen Namen und eine **ʾishshāh**: [[ʾAsenat|ʾĀsənath]], Tochter von [[Poti-Feraʿ|Pōtī-Fèřaʿ]], dem **kohén** von ʾŌn (*Genesis* 41:45).
 
-So kommt ein hebräischer Hirte, von seinen Brüdern verkauft, in eine der großen Familien des Landes. ==Zwei Stämme von [[Yisraʾel|Yisřāʾél]] stammen von dieser Tochter aus ʾŌn ab==: [[Menashsheh-fils-de-Yosef|Mənashshèh]] und [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] (*Genesis* 46:20).
+So kommt ein hebräischer Hirte, von seinen Brüdern verkauft, in eine der großen Familien des Landes. ==Zwei Stämme von [[Yisraʾel|YisřāʾÉl]] stammen von dieser Tochter aus ʾŌn ab==: [[Menashsheh-fils-de-Yosef|Mənashshèh]] und [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] (*Genesis* 46:20).
 
 ## Siehe auch
 
@@ -34,3 +34,5 @@ Die von dort kommen: [[ʾAsenat|ʾĀsənath]] und [[Poti-Feraʿ|Pōtī-Fèřaʿ]
 ## Source
 
 204 · אוֹן
+
+Nature : lieu

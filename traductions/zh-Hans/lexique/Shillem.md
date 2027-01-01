@@ -26,7 +26,7 @@ Shillém（席勒莱姆）排在 [[Naftali|Naftālī]]（纳夫塔¯利¯）儿�
 
 家人：父亲 [[Naftali|Naftālī]]（纳夫塔¯利¯）。
 
-兄弟：[[Yaḥtseʾel|Yaḥtsəʾél]]（雅合策埃勒）、[[Guni-fils-de-Naftali|Gūnī]]（古¯尼¯）和 [[Yetser-fils-de-Naftali|Yétsèř]]（叶蔡尔）。
+兄弟：[[Yaḥtseʾel|YaḥtsəʾÉl]]（雅合策埃勒）、[[Guni-fils-de-Naftali|Gūnī]]（古¯尼¯）和 [[Yetser-fils-de-Naftali|Yétsèř]]（叶蔡尔）。
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@ Shillém（席勒莱姆）排在 [[Naftali|Naftālī]]（纳夫塔¯利¯）儿�
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

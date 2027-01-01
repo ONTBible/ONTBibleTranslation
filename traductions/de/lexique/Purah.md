@@ -27,3 +27,5 @@ Puřāh ist der junge Knecht von [[Gidʿon|Gidʿōn]]. Das Lager von [[Midyan|Mi
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

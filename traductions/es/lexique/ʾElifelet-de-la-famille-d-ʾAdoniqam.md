@@ -15,7 +15,7 @@
 
 Para la familia de [[ʾAdoniqam|ʾĂdonīqām]], la lista añade una palabra: estos son «*los últimos*» (*Esdras* 8:13). Los demás, 666 hombres, habían salido de [[Bavel|Bāvèl]] en el primer regreso. Quedaba este grupo.
 
-ʾĔlīfèlèt es el primero de sus tres jefes. Conduce a sesenta hombres con [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+ʾĔlīfèlèt es el primero de sus tres jefes. Conduce a sesenta hombres con [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 ## El mismo nombre
 
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · אֱלִיפֶלֶט
 
 Varias personas llevan este nombre; el número 467 es el de todas ellas.
+
+Nature : personne

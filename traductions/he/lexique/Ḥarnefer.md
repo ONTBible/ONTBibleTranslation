@@ -30,3 +30,5 @@
 ## Source
 
 2774 · חַרְנֶפֶר
+
+Nature : personne

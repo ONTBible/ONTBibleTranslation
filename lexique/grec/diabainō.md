@@ -8,7 +8,7 @@
 
 Un fossé, un fleuve, un bras de mer : il s'agit d'arriver de l'autre côté. Le verbe (*diabainō* / διαβαίνω) dit d'abord la grande enjambée, les jambes écartées, puis la traversée.
 
-La Septante l'emploie 89 fois sur 98 pour (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), « passer ». C'est le verbe du fleuve franchi : « *À pied sec* [[Yisraʾel|Yisřāʾél]] *a passé ce* [[Yarden|Yařdén]] » (*Josué* 4:22).
+La Septante l'emploie 89 fois sur 98 pour (*ʿāvař* / עָבַר | *diabainō* / διαβαίνω), « passer ». C'est le verbe du fleuve franchi : « *À pied sec* [[Yisraʾel|YisřāʾÉl]] *a passé ce* [[Yarden|Yařdén]] » (*Josué* 4:22).
 
 La lettre aux Hébreux garde ce verbe pour l'autre traversée : « *Par confiance, ils* diebēsan *la mer Rouge comme à travers une terre sèche* » (*Hébreux* 11:29). À [[Troas|Trōas]], un homme de [[Makedonia]] apparaît la nuit à [[Shaʾul-de-Tarsos|Shāʾūl]] : « Diabas *en* [[Makedonia]], *secours-nous* » (*Actes* 16:9).
 

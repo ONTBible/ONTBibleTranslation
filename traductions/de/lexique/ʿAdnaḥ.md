@@ -29,3 +29,5 @@ Auf diesem Marsch gehen sieben Anführer von [[Menashsheh|Mənashshèh]] auf sei
 — · עַדְנַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 5734 gehört ihnen allen.
+
+Nature : personne

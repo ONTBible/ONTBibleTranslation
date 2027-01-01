@@ -25,3 +25,5 @@
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

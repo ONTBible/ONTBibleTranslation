@@ -41,3 +41,5 @@ One other person bears it.
 — · מָרֵשָׁה
 
 Several people bear this name; the number 4762 belongs to all of them.
+
+Nature : personne · lieu

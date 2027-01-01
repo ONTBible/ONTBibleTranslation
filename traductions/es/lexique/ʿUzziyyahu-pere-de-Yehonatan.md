@@ -1,4 +1,4 @@
-# ʿUzziyyāhū, padre de Yəhōnāthān
+# ʿUzziYYāhū, padre de Yəhōnāthān
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*ʿUzziyyāhū* / עֻזִּיָּהוּ) significa «mi fuerza es Yāhū». *Yāhū* es una forma corta de **YHWH**.
+(*ʿUzziYYāhū* / עֻזִּיָּהוּ) significa «mi fuerza es Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Antes del rey del mismo nombre
 
-A este ʿUzziyyāhū solo se lo nombra como padre. Su hijo [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] supervisa los almacenes de [[Dawid|Dāwid]] en los campos (*1 Crónicas* 27:25). No se conoce ni su tribu, ni su oficio. Mucho más tarde, un **mèlèkh** de [[Yehudah|Yəhūdāh]] llevará el mismo nombre: [[ʿUzziyyahu|ʿUzziyyāhū]]. También él tendrá muchas tierras, viñas y animales (*2 Crónicas* 26:10).
+A este ʿUzziYYāhū solo se lo nombra como padre. Su hijo [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] supervisa los almacenes de [[Dawid|Dāwid]] en los campos (*1 Crónicas* 27:25). No se conoce ni su tribu, ni su oficio. Mucho más tarde, un **mèlèkh** de [[Yehudah|Yəhūdāh]] llevará el mismo nombre: [[ʿUzziyyahu|ʿUzziYYāhū]]. También él tendrá muchas tierras, viñas y animales (*2 Crónicas* 26:10).
 
 ## Ver también
 
@@ -25,7 +25,7 @@ Su hijo: [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]].
 
 Otra persona lo lleva.
 
-- [[ʿUzziyyahu|ʿUzziyyāhū, hijo de ʾĂmatsyāhū]]
+- [[ʿUzziyyahu|ʿUzziYYāhū, hijo de ʾĂmatsYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · עֻזִּיָּהוּ
 
 Varias personas llevan este nombre; el número 5818 es el de todas ellas.
+
+Nature : personne

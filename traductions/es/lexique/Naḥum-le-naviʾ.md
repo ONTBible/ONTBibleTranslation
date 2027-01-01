@@ -32,3 +32,5 @@ Otra persona lo lleva.
 ## Source
 
 5151 · נַחוּם
+
+Nature : personne

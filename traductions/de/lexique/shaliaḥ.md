@@ -20,7 +20,7 @@ Die Rabbiner haben daraus einen Grundsatz gemacht: „*Der Gesandte eines Mensch
 
 ## Das Wort ist jünger als die Sache
 
-In der hebräischen Bibel kommt dieses Nomen nie vor. Das Verb steht dort 847-mal. Und einmal kommt sie dem Nomen ganz nah. Der **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] sagt zur Frau des Königs: „*Ich bin zu dir gesandt, und es ist hart*“ (1. Könige 14:6). *Shālūaḥ*, „gesandt“: beinahe unser Wort.
+In der hebräischen Bibel kommt dieses Nomen nie vor. Das Verb steht dort 847-mal. Und einmal kommt sie dem Nomen ganz nah. Der **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] sagt zur Frau des Königs: „*Ich bin zu dir gesandt, und es ist hart*“ (1. Könige 14:6). *Shālūaḥ*, „gesandt“: beinahe unser Wort.
 
 Für den Gesandten selbst nimmt sie gewöhnlich **malʾākh**. Dieses Wort hat eine andere Wurzel, und auch sie bedeutete ==senden==. Als Verb hat das Hebräische sie nicht behalten; in Ugarit und im Arabischen findet man sie wieder. Zwei Wörter für denselben Auftrag.
 

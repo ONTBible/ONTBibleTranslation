@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Die beiden Wörter liest man „Grube von [[Moʾav|Mōʾāv]]“. [[Moʾav|Mōʾāv]] ist ein Nachbarland von [[Yisraʾel|Yisřāʾél]], auf der anderen Seite des Toten Meeres. Der Text erklärt diesen seltsamen Namen nicht.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Die beiden Wörter liest man „Grube von [[Moʾav|Mōʾāv]]“. [[Moʾav|Mōʾāv]] ist ein Nachbarland von [[Yisraʾel|YisřāʾÉl]], auf der anderen Seite des Toten Meeres. Der Text erklärt diesen seltsamen Namen nicht.
 
 ## Eine der größten Familien
 
-Die Liste der Rückkehr aus [[Bavel|Bāvèl]] zählt 2.812 Männer bei den Söhnen von Paḥath Mōʾāv (*Esra* 2:6). *Nehemia* zählt sechs mehr, 2.818 (*Nehemia* 7:11). Die Familie hat zwei Zweige, den von [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] und den von [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Später führt [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] noch zweihundert ihrer Männer zurück, mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esra* 8:4).
+Die Liste der Rückkehr aus [[Bavel|Bāvèl]] zählt 2.812 Männer bei den Söhnen von Paḥath Mōʾāv (*Esra* 2:6). *Nehemia* zählt sechs mehr, 2.818 (*Nehemia* 7:11). Die Familie hat zwei Zweige, den von [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] und den von [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Später führt [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] noch zweihundert ihrer Männer zurück, mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esra* 8:4).
 
 ## Acht Ehen
 
@@ -29,7 +29,7 @@ Die Kinder: [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] und [[Yoʾav
 
 Zwei weitere Personen tragen ihn.
 
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv, Vater von Ḥashshūv]]
 
 ## Woher wir das wissen
@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · פַּחַת מוֹאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 6355 gehört ihnen allen.
+
+Nature : personne · peuple

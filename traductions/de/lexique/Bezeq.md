@@ -42,3 +42,5 @@ Der Besiegte: [[ʾAdoni-Vezeq|ʾĂdonī-Vèzèq]]. Der dort seine Männer zählt
 ## Source
 
 966 · בֶּזֶק
+
+Nature : lieu

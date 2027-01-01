@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Un agujero que el desgaste ha abierto en la materia: (*trumalia* / τρυμαλιά), de un verbo que significa «desgastar». Los griegos lo dijeron de la malla de una red y del ojo de la aguja. La Septuaginta, la traducción griega de la Biblia hebrea, usa la palabra para una hendidura de la roca, allí donde [[Yirmeyahu|Yiřməyāhū]] tiene que esconder un cinturón (*Jeremías* 13:4).
+Un agujero que el desgaste ha abierto en la materia: (*trumalia* / τρυμαλιά), de un verbo que significa «desgastar». Los griegos lo dijeron de la malla de una red y del ojo de la aguja. La Septuaginta, la traducción griega de la Biblia hebrea, usa la palabra para una hendidura de la roca, allí donde [[Yirmeyahu|YiřməYāhū]] tiene que esconder un cinturón (*Jeremías* 13:4).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les habla a sus discípulos: «*Es más fácil que un camello pase por la* trumalias *de la aguja que un rico entre en el reinado de* **ʾĔlohīm**» (*Marcos* 10:25). ==La misma palabra va del hueco de una roca al ojo de una aguja.==
 

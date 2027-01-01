@@ -22,7 +22,7 @@ Quinze emplois sur vingt et un se trouvent dans les lettres à [[Timoteos|Timoth
 
 Le mot ne paraît que quatre fois au pluriel. À chaque fois, ce sont les enseignements des hommes, ou ceux des *daimonia*.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite ainsi [[Yeshaʿyahu|Yəshaʿyāhū]] : « *C'est en vain qu'ils me révèrent, enseignant comme* didaskalias *des commandements d'hommes* » (*Matthieu* 15:9). L'hébreu parle de leur **yiřʾāh**, devenue un commandement d'**ʾănāshīm**, une chose apprise (*Ésaïe* 29:13).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite ainsi [[Yeshaʿyahu|YəshaʿYāhū]] : « *C'est en vain qu'ils me révèrent, enseignant comme* didaskalias *des commandements d'hommes* » (*Matthieu* 15:9). L'hébreu parle de leur **yiřʾāh**, devenue un commandement d'**ʾănāshīm**, une chose apprise (*Ésaïe* 29:13).
 
 ## D'où nous le savons
 

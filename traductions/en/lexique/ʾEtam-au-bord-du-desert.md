@@ -14,7 +14,7 @@
 
 ## At the edge of the desert
 
-[[Yisraʾel|Yisřāʾél]] leaves [[Mitsrayim|Mitsřayim]]. The first stage is [[Sukkot|Sukkōth]]. The second is ʾÉthām, “*at the edge of the desert*” (*Exodus* 13:20). After that, there are no more towns or fields.
+[[Yisraʾel|YisřāʾÉl]] leaves [[Mitsrayim|Mitsřayim]]. The first stage is [[Sukkot|Sukkōth]]. The second is ʾÉthām, “*at the edge of the desert*” (*Exodus* 13:20). After that, there are no more towns or fields.
 
 This is where the text speaks of the pillar for the first time. **YHWH** walks ahead of them, by day in a pillar of cloud, by night in a pillar of fire, ==so that they can move on day and night== (*Exodus* 13:21).
 
@@ -37,3 +37,5 @@ The same desert: [[Shur|Shūř]]. The stage that follows the sea: [[Marah|Māř�
 ## Source
 
 864 · אֵתָם
+
+Nature : lieu

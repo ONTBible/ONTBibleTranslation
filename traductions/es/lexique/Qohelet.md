@@ -26,7 +26,7 @@ Reúne a gente: «*Qohèlèth enseñó además la* **daʿath** *al pueblo*» (*E
 
 ## Lo que dice de sí mismo
 
-«*Palabras de Qohèlèth, hijo de [[Dāwid]], rey en [[Yerushalayim|Yəřūshālayim]]*» (*Eclesiastés* 1:1). Luego: «*yo, Qohèlèth, fui rey sobre [[Yisraʾel|Yisřāʾél]] en [[Yerushalayim|Yəřūshālayim]], y apliqué mi* **lév** *a buscar y a explorar por la* **ḥokhmāh**» (*Eclesiastés* 1:12-13). El texto se detiene ahí. La tradición reconoció en él a [[Shelomoh|Shəlomoh]]; ==el libro no pronuncia nunca ese nombre==.
+«*Palabras de Qohèlèth, hijo de [[Dāwid]], rey en [[Yerushalayim|Yəřūshālayim]]*» (*Eclesiastés* 1:1). Luego: «*yo, Qohèlèth, fui rey sobre [[Yisraʾel|YisřāʾÉl]] en [[Yerushalayim|Yəřūshālayim]], y apliqué mi* **lév** *a buscar y a explorar por la* **ḥokhmāh**» (*Eclesiastés* 1:12-13). El texto se detiene ahí. La tradición reconoció en él a [[Shelomoh|Shəlomoh]]; ==el libro no pronuncia nunca ese nombre==.
 
 ## La palabra que lo enmarca todo
 
@@ -45,3 +45,5 @@ La raíz: **qāhāl**. Lo que busca: **ḥokhmāh**, **daʿath**. Aquel a quien 
 ## Source
 
 6953 · קֹהֶלֶת
+
+Nature : personne

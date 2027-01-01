@@ -10,7 +10,7 @@ A woman is giving birth, and she cries out. This is the scene in Revelation: “
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] takes it for himself. He writes to the people of [[Galatia]]: “*my children, for whom once again I* ōdinō, *until the Anointed One is formed in you*” (*Galatians* 4:19). ==A man says that he is in labor==, and for the second time.
 
-A little further on, he quotes [[Yeshaʿyahu|Yəshaʿyāhū]], who is speaking to a woman who cannot have children: “*burst out and shout, you who do not* ōdinousa” (*Galatians* 4:27). The Hebrew of *Isaiah* 54:1 says there *loʾ ḥālāh*, “she has not been in labor”.
+A little further on, he quotes [[Yeshaʿyahu|YəshaʿYāhū]], who is speaking to a woman who cannot have children: “*burst out and shout, you who do not* ōdinousa” (*Galatians* 4:27). The Hebrew of *Isaiah* 54:1 says there *loʾ ḥālāh*, “she has not been in labor”.
 
 ## How we know this
 

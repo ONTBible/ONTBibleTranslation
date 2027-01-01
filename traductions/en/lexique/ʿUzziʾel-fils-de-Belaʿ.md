@@ -1,4 +1,4 @@
-# ʿUzzīʾél, son of Bèlaʿ
+# ʿUzzīʾÉl, son of Bèlaʿ
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל). The name means “My strength is **ʾÉl**”, my strength is God.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל). The name means “My strength is **ʾÉl**”, my strength is God.
 
 ## A leader in the tribe of Binyāmin
 
-ʿUzzīʾél is placed in the middle of the five sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 7:7). The verse calls them “*heads of a house of fathers*”: each one has his kin behind him, with their men of fighting age. All these people were written down on a list, family by family, and 22,034 men were found.
+ʿUzzīʾÉl is placed in the middle of the five sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 7:7). The verse calls them “*heads of a house of fathers*”: each one has his kin behind him, with their men of fighting age. All these people were written down on a list, family by family, and 22,034 men were found.
 
 ## See also
 
@@ -27,11 +27,11 @@ Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]
 
 Five other people bear it.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendant of Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, son of Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, son of Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, son of Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, son of Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendant of Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, son of Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, son of Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, son of Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, son of ḤařhăYāh]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Five other people bear it.
 — · עֻזִּיאֵל
 
 Several people bear this name; the number 5816 belongs to all of them.
+
+Nature : personne

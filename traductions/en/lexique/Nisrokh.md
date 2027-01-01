@@ -17,7 +17,7 @@
 
 There, two of his sons, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] and [[Sarʾetser|Sařʾètsèř]], strike him with the sword. They flee to the land of [[ʾArarat|ʾĂřāřāt]], and another son, [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]], reigns in his place (*2 Kings* 19:37; *Isaiah* 37:38).
 
-[[Sanḥeriv|Sanḥéřīv]] had sent word to [[Ḥizqiyyahu|Ḥizqiyyāhū]], who reigned in [[Yerushalayim|Yəřūshālayim]], not to trust in his god (*2 Kings* 19:10). ==He himself dies praying to his own.== The text sets down the two facts and adds nothing.
+[[Sanḥeriv|Sanḥéřīv]] had sent word to [[Ḥizqiyyahu|ḤizqiYYāhū]], who reigned in [[Yerushalayim|Yəřūshālayim]], not to trust in his god (*2 Kings* 19:10). ==He himself dies praying to his own.== The text sets down the two facts and adds nothing.
 
 ## Which god?
 
@@ -39,3 +39,5 @@ The one who prayed to him: [[Sanḥeriv|Sanḥéřīv]]. His city: [[Ninweh|Nīn
 ## Source
 
 5268 · נִסְרֹךְ
+
+Nature : dieu

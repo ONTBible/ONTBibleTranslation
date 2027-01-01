@@ -15,7 +15,7 @@
 
 ## Sechs Leiern
 
-Die Musiker, die die Lade von **YHWH** begleiten, bilden zwei Gruppen. Acht haben eine Harfe, sechs haben eine Leier. ʾĔlīfəléhū ist in der zweiten Gruppe, neben [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]] und [[Miqneyahu|Miqnéyāhū]] (*1. Chronik* 15:21). Die Leiern sollen den Gesang „*leiten*“. Sie spielen „*auf der achten*“, eine Musikangabe, deren Sinn verloren ist. Nach der Ankunft der Lade steht sein Name nicht mehr in der Gruppe, die bleibt (*1. Chronik* 16:5).
+Die Musiker, die die Lade von **YHWH** begleiten, bilden zwei Gruppen. Acht haben eine Harfe, sechs haben eine Leier. ʾĔlīfəléhū ist in der zweiten Gruppe, neben [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]] und [[Miqneyahu|MiqnéYāhū]] (*1. Chronik* 15:21). Die Leiern sollen den Gesang „*leiten*“. Sie spielen „*auf der achten*“, eine Musikangabe, deren Sinn verloren ist. Nach der Ankunft der Lade steht sein Name nicht mehr in der Gruppe, die bleibt (*1. Chronik* 16:5).
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Die Musiker, die die Lade von **YHWH** begleiten, bilden zwei Gruppen. Acht habe
 ## Source
 
 466 · אֱלִיפְלֵהוּ
+
+Nature : personne

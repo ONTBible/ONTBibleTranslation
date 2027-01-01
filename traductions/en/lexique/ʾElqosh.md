@@ -33,3 +33,5 @@ The one who comes from there: [[Naḥum-le-naviʾ|Naḥūm]]. The city he speaks
 ## Source
 
 512 · אֶלְקֹשִׁי
+
+Nature : lieu

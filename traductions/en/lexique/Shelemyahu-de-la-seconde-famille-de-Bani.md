@@ -1,4 +1,4 @@
-# Shèlèmyāhū of the second family of Bānī
+# ShèlèmYāhū of the second family of Bānī
 
 ## Pronunciation
 
@@ -11,18 +11,18 @@
 
 ## The **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contains Yāhū, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is not certain.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) contains Yāhū, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is not certain.
 
 ## The long form of the name
 
-Two verses earlier, a man of the same family is called [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Ezra* 10:39). It is the same name, only shorter. This one, with the long form, is the twenty-third of the men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] who married foreign women (*Ezra* 10:41). The same long form is found before the exile, in the time of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:14 and 36:26).
+Two verses earlier, a man of the same family is called [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh]] (*Ezra* 10:39). It is the same name, only shorter. This one, with the long form, is the twenty-third of the men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] who married foreign women (*Ezra* 10:41). The same long form is found before the exile, in the time of [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 36:14 and 36:26).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū, son of Kūshī]]
-- [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū, son of ʿAvdəʾél]]
+- [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū, son of Kūshī]]
+- [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū, son of ʿAvdəʾÉl]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · שֶׁלֶמְיָהוּ
 
 Several people bear this name; the number 8018 belongs to all of them.
+
+Nature : personne

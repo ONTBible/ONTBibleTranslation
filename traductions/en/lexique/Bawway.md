@@ -13,7 +13,7 @@
 
 ## The other half of Qəʿīlāh
 
-Bawway is the **sař**, the leader, of half of the district of [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] commands the other. The two halves repair the wall of [[Yerushalayim|Yəřūshālayim]] side by side (*Nehemiah* 3:17-18).
+Bawway is the **sař**, the leader, of half of the district of [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]] commands the other. The two halves repair the wall of [[Yerushalayim|Yəřūshālayim]] side by side (*Nehemiah* 3:17-18).
 
 Six verses further on, [[Binnuy-fils-de-Ḥenadad|Binnūy]], also a son of [[Ḥenadad-pere-de-Binnuy|Ḥénādād]], repairs “*a second section*” (*Nehemiah* 3:24). In Hebrew, the two names look alike. It may be the same man, whose name was miscopied, or two brothers.
 
@@ -30,3 +30,5 @@ House: [[Ḥenadad-pere-de-Bawway|Ḥénādād]], the father.
 ## Source
 
 942 · בַּוַּי
+
+Nature : personne

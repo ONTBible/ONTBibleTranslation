@@ -16,7 +16,7 @@
 
 Esta es la frase donde aparece, palabra por palabra: «*ʾÈlqānāh, hijo de ʾÈlqānāh, [[Tsuf|Tsōfay]] su hijo*» (*1 Crónicas* 6:11 (6:26)). La lectura sigue siendo discutida. El nombre está escrito dos veces seguidas, y no se ve bien quién es el padre de quién.
 
-La otra lista es más clara. Allí este ʾÈlqānāh es el hijo de Maḥath, quizá el mismo que [[ʾAḥimot|ʾĂḥīmōth]], y el padre de [[Tsuf|Tsūf]] (*1 Crónicas* 6:20 (6:35)). [[Tsuf|Tsūf]] es un antepasado de [[Shemuʾel|Shəmūʾél]].
+La otra lista es más clara. Allí este ʾÈlqānāh es el hijo de Maḥath, quizá el mismo que [[ʾAḥimot|ʾĂḥīmōth]], y el padre de [[Tsuf|Tsūf]] (*1 Crónicas* 6:20 (6:35)). [[Tsuf|Tsūf]] es un antepasado de [[Shemuʾel|ShəmūʾÉl]].
 
 ## Ver también
 
@@ -47,3 +47,5 @@ Otras siete personas lo llevan.
 — · אֶלְקָנָה
 
 Varias personas llevan este nombre; el número 511 es el de todas ellas.
+
+Nature : personne

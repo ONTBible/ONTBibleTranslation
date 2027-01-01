@@ -1,4 +1,4 @@
-# Qəmūʾél, Sohn von Nāḥōř
+# QəmūʾÉl, Sohn von Nāḥōř
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). Man weiß nicht, was dieser Name bedeutet.
+(*QəmūʾÉl* / קְמוּאֵל). Man weiß nicht, was dieser Name bedeutet.
 
 ## Der dritte der acht
 
-[[Milkah|Milkāh]] schenkt [[Naḥor-fils-de-Teraḥ|Nāḥōř]] acht Söhne. Bei sechs von ihnen erwähnt die Liste kein Kind. Qəmūʾél ist eine der beiden Ausnahmen: Er ist „*Vater von [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*“ (*Genesis* 22:21). Die andere ist [[Betuʾel|Bəthūʾél]], der Vater von [[Rivqah|Řivqāh]].
+[[Milkah|Milkāh]] schenkt [[Naḥor-fils-de-Teraḥ|Nāḥōř]] acht Söhne. Bei sechs von ihnen erwähnt die Liste kein Kind. QəmūʾÉl ist eine der beiden Ausnahmen: Er ist „*Vater von [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*“ (*Genesis* 22:21). Die andere ist [[Betuʾel|BəthūʾÉl]], der Vater von [[Rivqah|Řivqāh]].
 
 Mehr sagt die Bibel nicht über ihn. Zwei andere Männer tragen seinen Namen: einer aus dem Stamm [[ʾEfrayim|ʾÈfřayim]], der andere aus dem Stamm [[Lewi|Léwī]].
 
@@ -23,7 +23,7 @@ Mehr sagt die Bibel nicht über ihn. Zwei andere Männer tragen seinen Namen: ei
 
 Die Eltern: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], der Vater, und [[Milkah|Milkāh]], die Mutter.
 
-Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 Der Sohn: [[ʾAram-fils-de-Qemuʾel|ʾĂřām]].
 
@@ -31,8 +31,8 @@ Der Sohn: [[ʾAram-fils-de-Qemuʾel|ʾĂřām]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél aus dem Stamm Léwī]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél, Sohn von Shiftān]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl aus dem Stamm Léwī]]
+- [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl, Sohn von Shiftān]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Zwei weitere Personen tragen ihn.
 — · קְמוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7055 gehört ihnen allen.
+
+Nature : personne

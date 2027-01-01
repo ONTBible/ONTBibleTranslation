@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*Mīkhāʾ* / מִיכָא) ist wohl eine Kurzform von Mīkhāyāh, „wer ist wie Yāh?“. *Yāh* ist eine Kurzform von **YHWH**.
+(*Mīkhāʾ* / מִיכָא) ist wohl eine Kurzform von MīkhāYāh, „wer ist wie Yāh?“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Drei Arten, einen Namen zu schreiben
 
-Mīkhāʾ ist der Vater von [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], dem Mann aus [[Lewi|Léwī]], der in [[Yerushalayim|Yəřūshālayim]] nach der Rückkehr aus [[Bavel|Bāvèl]] den Lobgesang anstimmt. *1. Chronik* 9:15 schreibt ihn Mīkhāʾ, *Nehemia* 11:17 schreibt ihn Mīkhāh: Der letzte Buchstabe ist anders.
+Mīkhāʾ ist der Vater von [[Mattanyah-qui-entonne-la-louange|MattanYāh]], dem Mann aus [[Lewi|Léwī]], der in [[Yerushalayim|Yəřūshālayim]] nach der Rückkehr aus [[Bavel|Bāvèl]] den Lobgesang anstimmt. *1. Chronik* 9:15 schreibt ihn Mīkhāʾ, *Nehemia* 11:17 schreibt ihn Mīkhāh: Der letzte Buchstabe ist anders.
 
-Weiter hinten hat ein Trompeter als Vorfahren „[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*, Sohn von [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], Sohn von [[Zakkur-fils-d-ʾAsaf|Zakkūř]], Sohn von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*“ (*Nehemia* 12:35). Das ist wohl dieselbe Familie, mit dem vollständig geschriebenen Namen.
+Weiter hinten hat ein Trompeter als Vorfahren „[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]*, Sohn von [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]], Sohn von [[Zakkur-fils-d-ʾAsaf|Zakkūř]], Sohn von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*“ (*Nehemia* 12:35). Das ist wohl dieselbe Familie, mit dem vollständig geschriebenen Namen.
 
 ## Siehe auch
 
 Das Haus: [[Zikhri-fils-d-ʾAsaf|Zikhřī]], der Vater.
 
-Der Sohn: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]].
+Der Sohn: [[Mattanyah-qui-entonne-la-louange|MattanYāh]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · מִיכָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 4316 gehört ihnen allen.
+
+Nature : personne

@@ -25,11 +25,11 @@ El plural ya cambia el título. El texto no dice quiénes son esos *kosmokratore
 
 La Septuaginta no emplea esta palabra para ninguna palabra hebrea. Pero el texto hebreo conoce potencias que presiden un pueblo, y las llama (*sař* / שַׂר) — el **sař**, el que tiene un cargo sobre otros.
 
-Un mensajero le cuenta a [[Daniyyeʾl|Dāniyyéʾl]] que lo retuvo veintiún días el «*sař malkhūth Pāřas*», el **sař** del reino de [[Paras|Pāřas]], y que [[Mikhaʾel|Mīkhāʾél]], «*uno de los primeros* **sāřīm**», vino a ayudarlo (*Daniel* 10:13). Anuncia después al **sař** de [[Yawan|Yāwān]] (*Daniel* 10:20). Y [[Mikhaʾel|Mīkhāʾél]] es «*ha-sař ha-gādol*», el gran **sař**, el que está puesto sobre los hijos de su pueblo (*Daniel* 12:1).
+Un mensajero le cuenta a [[Daniyyeʾl|DāniyyÉʾl]] que lo retuvo veintiún días el «*sař malkhūth Pāřas*», el **sař** del reino de [[Paras|Pāřas]], y que [[Mikhaʾel|MīkhāʾÉl]], «*uno de los primeros* **sāřīm**», vino a ayudarlo (*Daniel* 10:13). Anuncia después al **sař** de [[Yawan|Yāwān]] (*Daniel* 10:20). Y [[Mikhaʾel|MīkhāʾÉl]] es «*ha-sař ha-gādol*», el gran **sař**, el que está puesto sobre los hijos de su pueblo (*Daniel* 12:1).
 
 ### Un cargo, y no el mundo
 
-La diferencia entre las dos palabras está en su alcance. El griego dice «dueño del mundo», un título que no conoce límites. El hebreo dice **sař** de un pueblo: ==un cargo sobre una parte==, y otros cargos le hacen frente: [[Mikhaʾel|Mīkhāʾél]] viene a ayudar contra el **sař** de [[Paras|Pāřas]].
+La diferencia entre las dos palabras está en su alcance. El griego dice «dueño del mundo», un título que no conoce límites. El hebreo dice **sař** de un pueblo: ==un cargo sobre una parte==, y otros cargos le hacen frente: [[Mikhaʾel|MīkhāʾÉl]] viene a ayudar contra el **sař** de [[Paras|Pāřas]].
 
 El plural de *Efesios* 6:12 acerca el griego al hebreo: donde hay varios dueños, ninguno tiene el todo en su mano.
 

@@ -39,3 +39,5 @@ One other person bears it.
 — · שֹׁמֵר
 
 Several people bear this name; the number 7763 belongs to all of them.
+
+Nature : personne

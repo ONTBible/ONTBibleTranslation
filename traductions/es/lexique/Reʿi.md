@@ -13,7 +13,7 @@
 
 ## Se mantuvo fiel
 
-[[Dawid|Dāwid]] es viejo y está en cama. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] ya se hace tratar como rey, sin preguntarle nada. El comandante del ejército lo sigue. El relato nombra entonces a los que se niegan: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī y los **gibbōřīm**, los combatientes de élite de [[Dawid|Dāwid]] (*1 Reyes* 1:8).
+[[Dawid|Dāwid]] es viejo y está en cama. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāhū]] ya se hace tratar como rey, sin preguntarle nada. El comandante del ejército lo sigue. El relato nombra entonces a los que se niegan: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī y los **gibbōřīm**, los combatientes de élite de [[Dawid|Dāwid]] (*1 Reyes* 1:8).
 
 Es todo lo que se sabe de Řéʿī. No se dice su cargo. Pero su nombre está puesto del lado que venció, el de [[Shelomoh|Shəlomoh]].
 
@@ -26,3 +26,5 @@ Es todo lo que se sabe de Řéʿī. No se dice su cargo. Pero su nombre está pu
 ## Source
 
 7472 · רֵעִי
+
+Nature : personne

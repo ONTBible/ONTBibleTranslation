@@ -13,7 +13,7 @@
 
 ## Una etapa en el país del cobre
 
-*Números* 33 da la lista de los campamentos de [[Yisraʾel|Yisřāʾél]], desde [[Mitsrayim|Mitsřayim]] hasta el [[Yarden|Yařdén]]. Pūnon es uno de ellos, hacia el final, cuando el pueblo rodea [[ʾEdom|ʾĔdōm]] (*Números* 33:42-43).
+*Números* 33 da la lista de los campamentos de [[Yisraʾel|YisřāʾÉl]], desde [[Mitsrayim|Mitsřayim]] hasta el [[Yarden|Yařdén]]. Pūnon es uno de ellos, hacia el final, cuando el pueblo rodea [[ʾEdom|ʾĔdōm]] (*Números* 33:42-43).
 
 De ordinario se lo reconoce en Faynan, en la actual Jordania, entre el mar Muerto y el mar Rojo. El nombre se ha conservado. ==Son las minas de cobre más grandes de la región==, explotadas desde hace miles de años.
 
@@ -37,3 +37,5 @@ El jefe con el nombre casi igual: [[Pinon|Pīnon]]. El país: [[ʾEdom|ʾĔdōm]
 ## Source
 
 6325 · פּוּנֹן
+
+Nature : lieu

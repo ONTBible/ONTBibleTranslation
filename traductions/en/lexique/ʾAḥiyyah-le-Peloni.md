@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, the Pəlonī
+# ʾĂḥiYYāh, the Pəlonī
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) means “brother of Yāh”. *Yāh* is a short form of **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) means “brother of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The Pəlonī
 
-ʾĂḥiyyāh fights for [[Dawid|Dāwid]]. He is in the list of the strong men who helped him become king. A single word goes with his name: “*the [[Peloni|Pəlonī]]*” (*1 Chronicles* 11:36). It is the name of a place or of a family, and we no longer know which.
+ʾĂḥiYYāh fights for [[Dawid|Dāwid]]. He is in the list of the strong men who helped him become king. A single word goes with his name: “*the [[Peloni|Pəlonī]]*” (*1 Chronicles* 11:36). It is the name of a place or of a family, and we no longer know which.
 
 Another man in the list, [[Ḥelets-le-Peloni|Ḥèlèts]], has the same byname (*1 Chronicles* 11:27). Perhaps the two came from the same place. In Hebrew, a very similar word means “so-and-so”, the one whose name is not said.
 
@@ -23,14 +23,14 @@ Another man in the list, [[Ḥelets-le-Peloni|Ḥèlèts]], has the same byname 
 
 Eight other people bear it.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh of Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, leader of the people under Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, son of ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, son of ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, son of Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, keeper of the treasuries]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, father of Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe of Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh of Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, leader of the people under NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, son of ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, son of ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, son of YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, keeper of the treasuries]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, father of Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe of Shəlomoh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Eight other people bear it.
 — · אֲחִיָּה
 
 Several people bear this name; the number 281 belongs to all of them.
+
+Nature : personne

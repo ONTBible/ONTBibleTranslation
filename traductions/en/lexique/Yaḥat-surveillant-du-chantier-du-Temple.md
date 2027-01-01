@@ -13,7 +13,7 @@
 
 ## A well-kept work site
 
-Under [[Yoʾshiyyahu|Yoʾshiyyāhū]], the Temple is in poor condition and workers are repairing it. “*These men did the work faithfully*”, says the book. Four [[Lewi|Ləwiyyim]] direct them. Yaḥath is the first. He is of the branch of [[Merari|Məřāřī]], like [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] (*2 Chronicles* 34:12). In the time of the desert, the sons of [[Merari|Məřāřī]] carried the boards and the pillars of the sanctuary (*Numbers* 3:36). Here again, they take care of the building.
+Under [[Yoʾshiyyahu|YoʾshiYYāhū]], the Temple is in poor condition and workers are repairing it. “*These men did the work faithfully*”, says the book. Four [[Lewi|Ləwiyyim]] direct them. Yaḥath is the first. He is of the branch of [[Merari|Məřāřī]], like [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū]] (*2 Chronicles* 34:12). In the time of the desert, the sons of [[Merari|Məřāřī]] carried the boards and the pillars of the sanctuary (*Numbers* 3:36). Here again, they take care of the building.
 
 ## The same name
 
@@ -22,7 +22,7 @@ Four other people bear it.
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancestor of ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, son of Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, son of Shəlomīth]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, son of Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, son of ŘəʾāYāh]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Four other people bear it.
 — · יַחַת
 
 Several people bear this name; the number 3189 belongs to all of them.
+
+Nature : personne

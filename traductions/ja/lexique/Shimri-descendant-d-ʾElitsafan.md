@@ -14,15 +14,15 @@
 
 ## 十四人の七番目
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）に応える[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）は、一族ごとに二人ずつ来ます。Shimřī（シㇺリー）と[[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）は、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）の子らを代表しています（*歴代誌下* 29:13）。Shimřī（シㇺリー）の名は一覧の七番目です。彼はほかの人たちとともに兄弟を集め、身を整え、それから**YHWH**の家を清めるために入ります（*歴代誌下* 29:15）。
+[[Ḥizqiyyahu|ḤizqiYYāhū]]（ʿヒㇲ゙ʿキッヤーフー）に応える[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）は、一族ごとに二人ずつ来ます。Shimřī（シㇺリー）と[[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）は、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）の子らを代表しています（*歴代誌下* 29:13）。Shimřī（シㇺリー）の名は一覧の七番目です。彼はほかの人たちとともに兄弟を集め、身を整え、それから**YHWH**の家を清めるために入ります（*歴代誌下* 29:15）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Shimri-fils-de-Shemaʿyah|Shimřī（シㇺリー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（シㇺリー）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 - [[Shimri-fils-de-Ḥosah|Shimřī（シㇺリー）、Ḥosāh（ʿホサー）の息子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）の父]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 — · שִׁמְרִי
 
 この名を持つ人は何人もいます。8113番は、その全員に共通の番号です。
+
+Nature : personne

@@ -32,3 +32,5 @@ The neighboring towns: [[ʾOno|ʾŌnō]], [[Tsevoʿim|Tsəvoʿīm]]. The one who
 ## Source
 
 2307 · חָדִיד
+
+Nature : lieu

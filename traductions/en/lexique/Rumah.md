@@ -14,13 +14,13 @@
 
 ## A mother's town
 
-The name appears only once. [[Yehoyaqim|Yəhōyāqīm]] becomes king of [[Yehudah|Yəhūdāh]] at twenty-five. The text then gives his mother's name: [[Zevudah|Zəvūdāh]], “*daughter of [[Pedayah-pere-de-Zevudah|Pədāyāh]], from Řūmāh*” (*2 Kings* 23:36).
+The name appears only once. [[Yehoyaqim|Yəhōyāqīm]] becomes king of [[Yehudah|Yəhūdāh]] at twenty-five. The text then gives his mother's name: [[Zevudah|Zəvūdāh]], “*daughter of [[Pedayah-pere-de-Zevudah|PədāYāh]], from Řūmāh*” (*2 Kings* 23:36).
 
 We do not know where it was. A place near [[Shekhem|Shəkhèm]] has been suggested, another in [[Galil|Gālīl]], or a town of [[Yehudah|Yəhūdāh]] with almost the same name, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]. The text does not decide.
 
 ## See also
 
-Its people: [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. The son: [[Yehoyaqim|Yəhōyāqīm]].
+Its people: [[Pedayah-pere-de-Zevudah|PədāYāh]], [[Zevudah|Zəvūdāh]]. The son: [[Yehoyaqim|Yəhōyāqīm]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Its people: [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. The 
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

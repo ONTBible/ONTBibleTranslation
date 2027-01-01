@@ -13,7 +13,7 @@
 
 A stone full of edges, a rocky coast, wool that scratches, a harsh voice: all of that is (*trakhus* / τραχύς), “rough”. It is whatever catches instead of sliding.
 
-In *Luke*, it is roads. Speaking of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the story quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*the* trakheiai *will become smooth roads*” (*Luke* 3:5). In Hebrew, *Isaiah* 40:4 speaks of rugged ground that becomes a valley.
+In *Luke*, it is roads. Speaking of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the story quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*the* trakheiai *will become smooth roads*” (*Luke* 3:5). In Hebrew, *Isaiah* 40:4 speaks of rugged ground that becomes a valley.
 
 In *Acts of the Apostles*, it is probably rocks. It is night. The sailors have dropped the sounding line, and the bottom is rising. “*Fearing that we might run onto* trakheis *places*”, they throw out four anchors from the stern and wait for daylight (*Acts of the Apostles* 27:29).
 

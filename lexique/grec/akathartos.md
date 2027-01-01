@@ -20,9 +20,9 @@ Une grande toile descend devant [[Kefaʾ|Kéfāʾ]], remplie d'animaux. On lui d
 
 ### Une **řūaḥ** qui n'est pas à sa place
 
-Dans *Matthieu*, *Marc* et *Luc*, *akathartos* ne qualifie jamais un aliment : il accompagne toujours une **řūaḥ**. « *Il y avait dans leur synagogue un homme pris par une* **řūaḥ** akathartos » (*Marc* 1:23). L'expression a un précédent en hébreu : [[Zekharyah-le-naviʾ|Zəkhařyāh]] annonce que **YHWH** fera passer hors du pays « *la* **řūaḥ** *de la* tumʾāh » (*Zacharie* 13:2), *tumʾāh* étant le nom de cet état.
+Dans *Matthieu*, *Marc* et *Luc*, *akathartos* ne qualifie jamais un aliment : il accompagne toujours une **řūaḥ**. « *Il y avait dans leur synagogue un homme pris par une* **řūaḥ** akathartos » (*Marc* 1:23). L'expression a un précédent en hébreu : [[Zekharyah-le-naviʾ|ZəkhařYāh]] annonce que **YHWH** fera passer hors du pays « *la* **řūaḥ** *de la* tumʾāh » (*Zacharie* 13:2), *tumʾāh* étant le nom de cet état.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite aussi [[Yeshaʿyahu|Yəshaʿyāhū]] : « *ne touchez pas à ce qui est* akathartos » (*2 Corinthiens* 6:17). L'hébreu a bien *tāméʾ* à cet endroit (*Ésaïe* 52:11). L'ordre s'adressait à ceux qui portent les objets de **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite aussi [[Yeshaʿyahu|YəshaʿYāhū]] : « *ne touchez pas à ce qui est* akathartos » (*2 Corinthiens* 6:17). L'hébreu a bien *tāméʾ* à cet endroit (*Ésaïe* 52:11). L'ordre s'adressait à ceux qui portent les objets de **YHWH**.
 
 ## D'où nous le savons
 

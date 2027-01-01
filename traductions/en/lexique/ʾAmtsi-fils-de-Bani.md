@@ -22,13 +22,13 @@ Only one other man bears this name: [[ʾAmtsi-fils-de-Zekharyah|a later ʾAmtsī
 
 House: [[Bani-fils-de-Shemer|Bānī]], the father.
 
-Son: [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]].
+Son: [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī, son of Zəkhařyāh]]
+- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī, son of ZəkhařYāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · אַמְצִי
 
 Several people bear this name; the number 557 belongs to all of them.
+
+Nature : personne

@@ -14,9 +14,9 @@
 
 ## A people too numerous
 
-A new **mèlèkh** reigns over [[Mitsrayim|Mitsřayim]]. He did not know [[Yosef-fils-de-Yaʿaqov|Yōséf]], the man who had saved the country from hunger. He sees only that the sons of [[Yisraʾel|Yisřāʾél]] are everywhere, and he is afraid: in case of war, they would take the enemy's side. “*Come, let us be clever with them*”, he says, speaking of this people (*Exodus* 1:10).
+A new **mèlèkh** reigns over [[Mitsrayim|Mitsřayim]]. He did not know [[Yosef-fils-de-Yaʿaqov|Yōséf]], the man who had saved the country from hunger. He sees only that the sons of [[Yisraʾel|YisřāʾÉl]] are everywhere, and he is afraid: in case of war, they would take the enemy's side. “*Come, let us be clever with them*”, he says, speaking of this people (*Exodus* 1:10).
 
-He sets over them **sāřīm**, heads of forced labor. The sons of [[Yisraʾel|Yisřāʾél]] build him two store cities, [[Pitom|Pithom]] and [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11). Their life is made bitter with clay and bricks. But the more they are crushed, the more they multiply.
+He sets over them **sāřīm**, heads of forced labor. The sons of [[Yisraʾel|YisřāʾÉl]] build him two store cities, [[Pitom|Pithom]] and [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11). Their life is made bitter with clay and bricks. But the more they are crushed, the more they multiply.
 
 ## The order given to the midwives
 
@@ -32,7 +32,7 @@ His own daughter goes down to wash in the river. She sees a box in the reeds, op
 
 When he has become a man, [[Mosheh|Moshèh]] kills a [[Mitsri|Mitsřī]] who was beating one of his brothers. Pařʿoh learns of it and wants to have him put to death. [[Mosheh|Moshèh]] runs away to the land of [[Midyan|Midyān]] (*Exodus* 2:15).
 
-The **mèlèkh** dies long afterward. The sons of [[Yisraʾel|Yisřāʾél]] are still slaves, and they cry out (*Exodus* 2:23).
+The **mèlèkh** dies long afterward. The sons of [[Yisraʾel|YisřāʾÉl]] are still slaves, and they cry out (*Exodus* 2:23).
 
 ## In Greek
 
@@ -50,10 +50,10 @@ Eight other people bear it.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, in the time of ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, in the time of Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, in the time of Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, the one of the cup of wine]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of Bithyāh]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of Tsidqiyyāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of BithYāh]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of TsidqiYYāhū]]
 
 ## How we know this
 
@@ -69,3 +69,5 @@ Eight other people bear it.
 G5328 · Φαραώ
 
 Several people bear this name; the number 6547 belongs to all of them.
+
+Nature : personne

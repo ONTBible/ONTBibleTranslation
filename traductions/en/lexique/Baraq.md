@@ -13,7 +13,7 @@
 
 ## An order from a woman
 
-For twenty years, [[Yavin-maître-de-Siseraʾ|Yāvīn]], the **mèlèkh** of [[Kenaʿan|Kənaʿan]], has been crushing the sons of [[Yisraʾel|Yisřāʾél]]. He has nine hundred iron chariots. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] is the **sař** of his army, its commander.
+For twenty years, [[Yavin-maître-de-Siseraʾ|Yāvīn]], the **mèlèkh** of [[Kenaʿan|Kənaʿan]], has been crushing the sons of [[Yisraʾel|YisřāʾÉl]]. He has nine hundred iron chariots. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] is the **sař** of his army, its commander.
 
 [[Devorah|Dəvōřāh]] carries the word of **YHWH** and settles the affairs of the people, sitting under a palm tree. She sends for Bāřāq of [[Qedesh-de-Naftali|Qèdèsh]], a town of the tribe of [[Naftali|Naftālī]]. **YHWH** commands him to take ten thousand men and go up on Mount [[Tavor|Tāvōř]]. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] will come to the torrent of [[Qishon|Qīshōn]] with his chariots, and he will be delivered into his hands (*Judges* 4:6-7).
 
@@ -59,3 +59,5 @@ House: [[ʾAvinoʿam|ʾĂvīnoʿam]], the father.
 
 1301 · בָּרָק
 G913 · Βαράκ
+
+Nature : personne

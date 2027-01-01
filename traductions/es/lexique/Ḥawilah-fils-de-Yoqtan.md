@@ -22,7 +22,7 @@ Esos dos nombres vecinos son también los de dos países del oro. El oro está e
 
 Su casa: [[Yoqtan|Yoqtān]], su padre.
 
-Sus hermanos: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] y [[Yovav|Yōvāv]].
+Sus hermanos: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾÉl]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] y [[Yovav|Yōvāv]].
 
 ## El mismo nombre
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · חֲוִילָה
 
 Varias personas llevan este nombre; el número 2341 es el de todas ellas.
+
+Nature : personne

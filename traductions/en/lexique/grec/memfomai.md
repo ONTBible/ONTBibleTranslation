@@ -10,7 +10,7 @@ You complain about a present, you blame another person for what he has done: the
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lends the word to someone who is arguing. If **ʾĔlohīm** hardens whom he wants, “*why then does he still* memfetai? *For who has resisted his purpose?*” (*Romans* 9:19).
 
-In the letter to the Hebrews, the reproach opens a quotation from [[Yirmeyahu|Yiřməyāhū]]: “*For,* memfomenos *them, he says: Look, days are coming, says* **YHWH**” (*Hebrews* 8:8). Who is the reproach for? The text followed here has “them”: the reproach is aimed at people. Other editions have “to them”, and the sentence can then be divided differently: he finds fault, and he says to them. In that case, the first **bəřīth** would be what he is criticizing.
+In the letter to the Hebrews, the reproach opens a quotation from [[Yirmeyahu|YiřməYāhū]]: “*For,* memfomenos *them, he says: Look, days are coming, says* **YHWH**” (*Hebrews* 8:8). Who is the reproach for? The text followed here has “them”: the reproach is aimed at people. Other editions have “to them”, and the sentence can then be divided differently: he finds fault, and he says to them. In that case, the first **bəřīth** would be what he is criticizing.
 
 ## How we know this
 

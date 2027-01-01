@@ -15,7 +15,7 @@
 
 ## 羊群里头生的
 
-Ḥăshavnāh（海˘沙弗纳¯°）是百姓首领里的第三十七个，排在 [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]]（叻户¯姆）和 [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh]]（玛亚˘塞雅¯°）中间（*尼希米记* 10:26 (10:25)）。他只在这里提到。
+Ḥăshavnāh（海˘沙弗纳¯°）是百姓首领里的第三十七个，排在 [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]]（叻户¯姆）和 [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh]]（玛亚˘塞雅¯°）中间（*尼希米记* 10:26 (10:25)）。他只在这里提到。
 
 他和别人一起，为儿子也为牲畜立了誓约。头生的，连牛羊头生的也在内，都要带到上帝的家里，交给在那里供职的 **kohănīm**（科哈˘尼¯姆；*尼希米记* 10:37 (10:36)）。
 
@@ -28,3 +28,5 @@
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

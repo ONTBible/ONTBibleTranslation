@@ -59,3 +59,5 @@ Qui s'y arrête : [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La
 
 7927 · שְׁכֶם
 G4966 · Συχέμ
+
+Nature : lieu

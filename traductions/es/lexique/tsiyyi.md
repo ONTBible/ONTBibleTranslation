@@ -29,7 +29,7 @@ El mismo cuadro vuelve con [[ʾEdom|ʾĔdōm]]. Se tiende sobre el país «*la c
 
 Y es ahí, tres versículos más adelante, donde aparecen los **tsiyyīm**: «*los **tsiyyīm** encontrarán allí a los* ʾiyyīm, *y el **sāʿīř** llamará a su compañero; allí mismo, [[Lilit|Līlīth]] se ha posado, y se ha encontrado un lugar de reposo*» (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Isaías* 34:14.
 
-[[Yirmeyahu|Yiřməyāhū]] repite la pareja al hablar de [[Bāvèl]]: «*por eso los **tsiyyīm** habitarán con los* ʾiyyīm» (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jeremías* 50:39.
+[[Yirmeyahu|YiřməYāhū]] repite la pareja al hablar de [[Bāvèl]]: «*por eso los **tsiyyīm** habitarán con los* ʾiyyīm» (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jeremías* 50:39.
 
 ### Ante el rey
 
@@ -69,7 +69,7 @@ En *Daniel* 11:30, su plural se escribe ==exactamente como el nuestro==, mismas 
 
 ## Formes
 
-tsiyyi · tsiyyim · le-tsiyyim
+tsiyyi
 
 ## Source
 

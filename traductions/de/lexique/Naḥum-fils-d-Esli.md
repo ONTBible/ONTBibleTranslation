@@ -50,3 +50,5 @@ Eine weitere Person trägt ihn.
 G3486 · Ναούμ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

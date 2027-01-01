@@ -29,3 +29,5 @@ Las dos mujeres temen a **ʾĔlohīm** más que a él. Dejan vivir a los niños 
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

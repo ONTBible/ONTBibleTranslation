@@ -29,9 +29,9 @@
 
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|第九班 kohănīm（科哈˘尼¯姆）的 Yéshūaʿ（叶舒¯娅鄂）]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（叶舒¯娅鄂），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanyāh（阿˘扎恩雅¯°）的儿子]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanYāh（阿˘扎恩雅¯°）的儿子]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（叶舒¯娅鄂），ʾĔlīʿèzèř（艾˘利¯爱择尔）的儿子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），Qadmīʾél（喀德米¯埃勒）的儿子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），QadmīʾÉl（喀德米¯埃勒）的儿子]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（叶舒¯娅鄂），Yōzāvād（约¯扎¯瓦¯德）的父亲]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（叶舒¯娅鄂），ʿÉzèř（蔼择尔）的父亲]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（耶荷¯舒娅鄂），Yəhōtsādāq（耶荷¯察¯达¯刻）的儿子]]
@@ -47,3 +47,5 @@
 — · יֵשׁוּעַ
 
 叫这个名字的不止一个人；编号 3442 是他们共用的。
+
+Nature : personne

@@ -37,3 +37,5 @@ Der **ʾīsh**: [[Haman|Hāmān]].
 ## Source
 
 2238 · זֶרֶשׁ
+
+Nature : personne

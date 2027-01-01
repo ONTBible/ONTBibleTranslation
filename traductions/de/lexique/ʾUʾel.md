@@ -1,4 +1,4 @@
-# ʾŪʾél
+# ʾŪʾÉl
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*ʾŪʾél* / אוּאֵל) bedeutet „Wille Gottes“. Das Ende des Namens ist **ʾÉl**, Gott.
+(*ʾŪʾÉl* / אוּאֵל) bedeutet „Wille Gottes“. Das Ende des Namens ist **ʾÉl**, Gott.
 
 ## Der Dritte bei Bānī
 
-ʾŪʾél wird ein einziges Mal genannt. Er kommt nach [[Maʿaday|Maʿăday]] und [[ʿAmram-de-la-seconde-famille-de-Bani|ʿAmřām]], in der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esra* 10:34). Er hat nach der Rückkehr aus [[Bavel|Bāvèl]] eine fremde Frau geheiratet. Die Untersuchung, die das zeigte, begann am ersten Tag des zehnten Monats und endete am ersten Tag des ersten Monats (*Esra* 10:16-17).
+ʾŪʾÉl wird ein einziges Mal genannt. Er kommt nach [[Maʿaday|Maʿăday]] und [[ʿAmram-de-la-seconde-famille-de-Bani|ʿAmřām]], in der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esra* 10:34). Er hat nach der Rückkehr aus [[Bavel|Bāvèl]] eine fremde Frau geheiratet. Die Untersuchung, die das zeigte, begann am ersten Tag des zehnten Monats und endete am ersten Tag des ersten Monats (*Esra* 10:16-17).
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@
 ## Source
 
 177 · אוּאֵל
+
+Nature : personne

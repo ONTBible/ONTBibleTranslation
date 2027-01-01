@@ -8,7 +8,7 @@
 
 «*No tomes, no pruebes, no toques*» (*Colosenses* 2:21): esa es la clase de consigna que la carta a los Colosenses pone entre «*los* entalmata *y las enseñanzas de los hombres*» (*Colosenses* 2:22). Un (*entalma* / ἔνταλμα) es lo que se ha ordenado. Un diccionario lo da simplemente como equivalente de *entolē*, la palabra corriente para un mandamiento.
 
-Una cosa llama la atención, sin embargo: sus tres usos están en plural, y cada vez ==esas órdenes vienen de los hombres==. Dos de ellos citan a [[Yeshaʿyahu|Yəshaʿyāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les reprocha a unos [[Farisaioi|Pəřūshīm]] y a unos escribas que rinden un culto vacío, «*enseñando como enseñanzas unos* entalmata *de hombres*» (*Mateo* 15:9; lo mismo en *Marcos* 7:7).
+Una cosa llama la atención, sin embargo: sus tres usos están en plural, y cada vez ==esas órdenes vienen de los hombres==. Dos de ellos citan a [[Yeshaʿyahu|YəshaʿYāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les reprocha a unos [[Farisaioi|Pəřūshīm]] y a unos escribas que rinden un culto vacío, «*enseñando como enseñanzas unos* entalmata *de hombres*» (*Mateo* 15:9; lo mismo en *Marcos* 7:7).
 
 El hebreo de ese pasaje habla de un temor de **YHWH** que ya no es más que una *mitswāh* de hombres, un mandamiento «aprendido» (*Isaías* 29:13). *Mitswāh* es también la palabra de los mandamientos de **ʾĔlohīm**: la diferencia está en quién ordena.
 

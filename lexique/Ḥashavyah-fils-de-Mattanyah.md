@@ -1,4 +1,4 @@
-# Ḥăshavyāh, fils de Mattanyāh
+# ḤăshavYāh, fils de MattanYāh
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père du responsable
 
-Quand [[Yerushalayim|Yəřūshālayim]] est repeuplée, un [[Lewi|Léwī]] nommé [[ʿUzzi-fils-de-Bani|ʿUzzī]] dirige les autres [[Lewi|Ləwiyyim]] de la ville. Ḥăshavyāh est son grand-père (*Néhémie* 11:22). La famille chante depuis le temps de [[Dawid|Dāwid]] : elle descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Un [[Ḥashavyah-fils-de-Bunni|autre Ḥăshavyāh]] paraît sept versets plus haut, chez les [[Lewi|Ləwiyyim]] lui aussi (*Néhémie* 11:15). Mais son père s'appelle [[Bunni-pere-de-Ḥashavyah|Būnnī]], et non [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]].
+Quand [[Yerushalayim|Yəřūshālayim]] est repeuplée, un [[Lewi|Léwī]] nommé [[ʿUzzi-fils-de-Bani|ʿUzzī]] dirige les autres [[Lewi|Ləwiyyim]] de la ville. ḤăshavYāh est son grand-père (*Néhémie* 11:22). La famille chante depuis le temps de [[Dawid|Dāwid]] : elle descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Un [[Ḥashavyah-fils-de-Bunni|autre ḤăshavYāh]] paraît sept versets plus haut, chez les [[Lewi|Ləwiyyim]] lui aussi (*Néhémie* 11:15). Mais son père s'appelle [[Bunni-pere-de-Ḥashavyah|Būnnī]], et non [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]].
 
 ## Voir aussi
 
-Sa maison : [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]] son père.
+Sa maison : [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]] son père.
 
-Son frère : [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]].
+Son frère : [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]].
 
 Son fils : [[Bani-fils-de-Ḥashavyah|Bānī]].
 
@@ -29,12 +29,12 @@ Son fils : [[Bani-fils-de-Ḥashavyah|Bānī]].
 
 Six autres personnes le portent.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la famille de Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, chef à Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, fils d'ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, fils de Būnnī]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, fils de Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, venu de Kāsifyāʾ]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh de la famille de ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, chef à Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, fils d'ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, fils de Būnnī]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, fils de QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, venu de Kāsifyāʾ]]
 
 ## D'où nous le savons
 
@@ -48,3 +48,5 @@ Six autres personnes le portent.
 — · חֲשַׁבְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2811 est le leur à toutes.
+
+Nature : personne

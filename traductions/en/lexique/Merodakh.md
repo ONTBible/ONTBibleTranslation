@@ -20,11 +20,11 @@ Kings bore his name: [[Merodakh-Balʾadan|Məřodakh Balʾădān]], [[ʾEwil-Mer
 
 ## When the city falls
 
-The Bible names him only to speak of the fall of [[Bavel|Bāvèl]]. When a city is taken, its god loses face too. [[Yirmeyahu|Yiřməyāhū]] has it cried out among the nations: “[[Bavel|Bāvèl]] *is taken. Bél is ashamed, Məřodākh is broken down*” (*Jeremiah* 50:2).
+The Bible names him only to speak of the fall of [[Bavel|Bāvèl]]. When a city is taken, its god loses face too. [[Yirmeyahu|YiřməYāhū]] has it cried out among the nations: “[[Bavel|Bāvèl]] *is taken. Bél is ashamed, Məřodākh is broken down*” (*Jeremiah* 50:2).
 
 Further on, **YHWH** says that he will come and find Bél in his city: “*I will bring out of his mouth what he has swallowed*” (*Jeremiah* 51:44). [[Bavel|Bāvèl]] had swallowed peoples. In Hebrew, “what he has swallowed” is *bilʿō*, and you can hear *Bél* in it.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] shows his statue loaded onto tired animals: “*Bél has bowed down*” (*Isaiah* 46:1).
+[[Yeshaʿyahu|YəshaʿYāhū]] shows his statue loaded onto tired animals: “*Bél has bowed down*” (*Isaiah* 46:1).
 
 ## See also
 
@@ -40,3 +40,5 @@ His city: [[Bavel|Bāvèl]]. The god named with him: [[Nevo-dieu-de-Bavel|Nəvō
 ## Source
 
 4781 + 1078 · מְרֹדָךְ
+
+Nature : dieu

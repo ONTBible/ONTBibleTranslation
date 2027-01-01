@@ -6,7 +6,7 @@ Su padre, [[Sanvallat]], se burla de los que reconstruyen [[Yerushalayim|Yəřū
 
 ## Su marido es expulsado
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], que gobierna, expulsa a ese hombre a causa de ese matrimonio: considera que el cargo de los **kohănīm** queda manchado por ello (*Nehemías* 13:28-29). ¿Se fue ella con él? El texto calla.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], que gobierna, expulsa a ese hombre a causa de ese matrimonio: considera que el cargo de los **kohănīm** queda manchado por ello (*Nehemías* 13:28-29). ¿Se fue ella con él? El texto calla.
 
 El historiador Josefo, en el siglo I, cuenta una historia parecida. La hija de [[Sanvallat]] se llama en ella Nikasō. Pero él la sitúa unos cien años más tarde, y no se sabe si se trata de la misma mujer.
 
@@ -18,3 +18,5 @@ El historiador Josefo, en el siglo I, cuenta una historia parecida. La hija de [
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -12,7 +12,7 @@ An animal that died of suffocation, and whose meat is going to be eaten: it is (
 
 It appears three times, always in the same list. Some **gōyim** are turning to **ʾĔlohīm**. What should be asked of them? [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] proposes writing to them to keep away “*from the defilements of idols, from* porneia, *from the* pniktou *and from blood*” (*Acts of the Apostles* 15:20). *Porneia* is a broad word: prostitution, and any sexual union held to be forbidden. The letter that is sent repeats these four points (15:29), and later [[Shaʾul-de-Tarsos|Shāʾūl]] is reminded of them (21:25).
 
-The *pnikton* stands next to blood. The *Tōřāh* asks anyone who catches an animal in the hunt to pour out its blood and cover it with dust, because “*the* **nèfèsh** *of all* **bāsāř** *is its blood*” (*Leviticus* 17:13-14). The rule also holds for the foreigner staying in [[Yisraʾel|Yisřāʾél]].
+The *pnikton* stands next to blood. The *Tōřāh* asks anyone who catches an animal in the hunt to pour out its blood and cover it with dust, because “*the* **nèfèsh** *of all* **bāsāř** *is its blood*” (*Leviticus* 17:13-14). The rule also holds for the foreigner staying in [[Yisraʾel|YisřāʾÉl]].
 
 ## How we know this
 

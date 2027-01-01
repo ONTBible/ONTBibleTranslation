@@ -10,15 +10,15 @@
 
 ## The army that comes like a cloud
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] is living in exile in [[Bavel|Bāvèl]]. He receives a vision. In it, Gōg commands [[Meshekh|Mèshèkh]] and [[Tuval|Tūvāl]], two faraway peoples. With him march [[Paras|Pāřas]], [[Koush|Kūsh]], [[Put|Pūt]], [[Gomer|Gomèř]] and [[Togarmah|the house of Togařmāh]], “*horses and horsemen*” (*Ezekiel* 38:4-6).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] is living in exile in [[Bavel|Bāvèl]]. He receives a vision. In it, Gōg commands [[Meshekh|Mèshèkh]] and [[Tuval|Tūvāl]], two faraway peoples. With him march [[Paras|Pāřas]], [[Koush|Kūsh]], [[Put|Pūt]], [[Gomer|Gomèř]] and [[Togarmah|the house of Togařmāh]], “*horses and horsemen*” (*Ezekiel* 38:4-6).
 
-He comes from the far north against [[Yisraʾel|Yisřāʾél]], a quiet people who live without walls, without bolts and without gates. He thinks they will be easy prey: “*You will come like a cloud to cover the land*” (*Ezekiel* 38:9-11).
+He comes from the far north against [[Yisraʾel|YisřāʾÉl]], a quiet people who live without walls, without bolts and without gates. He thinks they will be easy prey: “*You will come like a cloud to cover the land*” (*Ezekiel* 38:9-11).
 
 But **YHWH** says that he is the one who makes him come: “*I will put hooks in your jaws*” (*Ezekiel* 38:4). The earth shakes, hail and fire fall (*Ezekiel* 38:19-22).
 
 ## Seven years of firewood, seven months of graves
 
-Gōg falls on the mountains of [[Yisraʾel|Yisřāʾél]] (*Ezekiel* 39:4). Then the people come out of their towns and gather up the weapons. ==They heat their homes with them for seven years, without cutting down a single tree== (*Ezekiel* 39:9-10).
+Gōg falls on the mountains of [[Yisraʾel|YisřāʾÉl]] (*Ezekiel* 39:4). Then the people come out of their towns and gather up the weapons. ==They heat their homes with them for seven years, without cutting down a single tree== (*Ezekiel* 39:9-10).
 
 It takes seven months to bury the dead. The valley will be called *Gé Hămōn Gōg*, “the valley of the crowd of Gōg” (*Ezekiel* 39:11-12).
 
@@ -30,11 +30,11 @@ The vision gives no date. It speaks of “the end of the years” (*Ezekiel* 38:
 
 The New Testament calls him (*Gōg* / Γώγ), in *Revelation* 20:8. Greek has a letter for each sound of (*Gōg* / גּוֹג), and the name passes from one language to the other without changing.
 
-What changes is the sentence. In *Yəḥèzqéʾl*, Gōg is a leader and [[Magog|Māgōg]] a land. *Revelation* puts the two names side by side: “*Gōg and Māgōg*”.
+What changes is the sentence. In *YəḥèzqÉʾl*, Gōg is a leader and [[Magog|Māgōg]] a land. *Revelation* puts the two names side by side: “*Gōg and Māgōg*”.
 
 ## See also
 
-His country: [[Magog|Māgōg]]. The one who sees him: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+His country: [[Magog|Māgōg]]. The one who sees him: [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 Another man has this name: [[Gog|Gōg]], of the family of [[Reʾuven|Řəʾūvén]].
 
@@ -49,3 +49,5 @@ Another man has this name: [[Gog|Gōg]], of the family of [[Reʾuven|Řəʾūvé
 
 1463 · גּוֹג
 G1136 · Γώγ
+
+Nature : personne

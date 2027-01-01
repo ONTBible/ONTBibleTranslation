@@ -13,15 +13,15 @@
 
 ## Lo que el corpus hace con él
 
-«*Había un hombre de [[Binyāmin]], de nombre Qīsh, hijo de [[ʾAviʾel|ʾĂvīʾél]]*» (*1 Samuel* 9:1). El texto hace de él un **gibbōř**: un hombre que pesa, por sus bienes y su rango. Es el padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[Yisřāʾél]].
+«*Había un hombre de [[Binyāmin]], de nombre Qīsh, hijo de [[ʾAviʾel|ʾĂvīʾÉl]]*» (*1 Samuel* 9:1). El texto hace de él un **gibbōř**: un hombre que pesa, por sus bienes y su rango. Es el padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[YisřāʾÉl]].
 
-Su historia comienza por una pérdida. Sus asnas se han extraviado. Le dice a su hijo: «*Toma contigo a uno de los muchachos, levántate, ve a buscar las asnas*» (*1 Samuel* 9:3). [[Shaʾul-fils-de-Qish|Shāʾūl]] busca tres días, y la búsqueda lo lleva al **řoʾèh** [[Shemuʾel|Shəmūʾél]], que le dice primero: «*Por las asnas, no aflijas tu **lév**, ya se han encontrado*» (*1 Samuel* 9:20).
+Su historia comienza por una pérdida. Sus asnas se han extraviado. Le dice a su hijo: «*Toma contigo a uno de los muchachos, levántate, ve a buscar las asnas*» (*1 Samuel* 9:3). [[Shaʾul-fils-de-Qish|Shāʾūl]] busca tres días, y la búsqueda lo lleva al **řoʾèh** [[Shemuʾel|ShəmūʾÉl]], que le dice primero: «*Por las asnas, no aflijas tu **lév**, ya se han encontrado*» (*1 Samuel* 9:20).
 
 ==El hijo salió a buscar unos animales, y vuelve ungido.== El reino entra en el relato por la puerta de una granja.
 
 El nombre del padre vuelve entonces como una etiqueta. Cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] se pone a hablar entre los **nəvīʾīm**, los que lo conocen se dicen: «*¿Qué le ha pasado al hijo de Qīsh? ¿Está también [[Shaʾul-fils-de-Qish|Shāʾūl]] entre los **nəvīʾīm**?*» (*1 Samuel* 10:11). Los que hablan lo conocen «*de ayer y de anteayer*», precisa el versículo: ==lo remiten a su padre== porque saben de dónde viene.
 
-Las genealogías no concuerdan del todo. *1 Samuel* 9:1 hace de Qīsh el hijo de [[ʾAviʾel|ʾĂvīʾél]]; *1 Crónicas* 8:33 escribe: «[[Ner-fils-de-ʾAviʾel|Néř]] *engendró a Qīsh, y Qīsh engendró a [[Shaʾul-fils-de-Qish|Shāʾūl]]*». Entre los dos, *1 Samuel* 14:51 nombra a «*Qīsh, padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], y [[Ner-fils-de-ʾAviʾel|Néř]], padre de [[ʾAvner|ʾAvnéř]], hijo de [[ʾAviʾel|ʾĂvīʾél]]*»: [[Ner-fils-de-ʾAviʾel|Néř]] aparece ahí más bien como el hermano de Qīsh. El texto recibido conserva los tres versículos.
+Las genealogías no concuerdan del todo. *1 Samuel* 9:1 hace de Qīsh el hijo de [[ʾAviʾel|ʾĂvīʾÉl]]; *1 Crónicas* 8:33 escribe: «[[Ner-fils-de-ʾAviʾel|Néř]] *engendró a Qīsh, y Qīsh engendró a [[Shaʾul-fils-de-Qish|Shāʾūl]]*». Entre los dos, *1 Samuel* 14:51 nombra a «*Qīsh, padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], y [[Ner-fils-de-ʾAviʾel|Néř]], padre de [[ʾAvner|ʾAvnéř]], hijo de [[ʾAviʾel|ʾĂvīʾÉl]]*»: [[Ner-fils-de-ʾAviʾel|Néř]] aparece ahí más bien como el hermano de Qīsh. El texto recibido conserva los tres versículos.
 
 Al final, el linaje vuelve a él. Los huesos de [[Shaʾul-fils-de-Qish|Shāʾūl]] y de [[Yehonatan|Yəhōnāthān]] son enterrados en [[Binyamin|Binyāmin]], en [[Tselaʿ|Tsélāʿ]], ==en la tumba de Qīsh, su padre== — «*y después de eso, **ʾĔlohīm** se dejó ablandar en favor del país*» (*2 Samuel* 21:14).
 
@@ -41,7 +41,7 @@ El nombre no recibe terminación. En la frase «Saúl, hijo de Kis», nada al fi
 
 ## Ver también
 
-Su hijo: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su nieto: [[Yehonatan|Yəhōnāthān]]. Su tribu: [[Binyāmin]]. El **řoʾèh** que encuentra sus asnas: [[Shemuʾel|Shəmūʾél]]. El hombre de [[Shushan|Shūshan]] que cuenta un Qīsh entre sus padres: [[Mordekhai|Mořdŏkhay]].
+Su hijo: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su nieto: [[Yehonatan|Yəhōnāthān]]. Su tribu: [[Binyāmin]]. El **řoʾèh** que encuentra sus asnas: [[Shemuʾel|ShəmūʾÉl]]. El hombre de [[Shushan|Shūshan]] que cuenta un Qīsh entre sus padres: [[Mordekhai|Mořdŏkhay]].
 
 ## El mismo nombre
 
@@ -64,3 +64,5 @@ Otras tres personas lo llevan.
 G2797 · Κίς
 
 Varias personas llevan este nombre; el número 7027 es el de todas ellas.
+
+Nature : personne

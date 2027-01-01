@@ -35,3 +35,5 @@ Man weiß es nicht. Nach der Erzählung liegt der Ort recht nahe am [[Qishon|Qī
 ## Source
 
 2800 · חֲרֹשֶׁת הַגּוֹיִם
+
+Nature : lieu

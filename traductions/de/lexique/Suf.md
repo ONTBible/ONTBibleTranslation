@@ -12,11 +12,11 @@
 
 ## Eine Wiege in den Binsen
 
-Zuerst kommt das Wort ohne das Meer vor. Eine Mutter aus [[Yisraʾel|Yisřāʾél]] kann ihren Sohn nicht länger verstecken. Sie legt ihn in ein Kästchen und stellt es „*in die Binsen*“, *ba-sūf*, ans Ufer des Nils (*Exodus* 2:3). Das Kind ist [[Mosheh|Moshèh]]. ==Später wird er ein ganzes Volk durch das Meer führen, das dasselbe Wort trägt.==
+Zuerst kommt das Wort ohne das Meer vor. Eine Mutter aus [[Yisraʾel|YisřāʾÉl]] kann ihren Sohn nicht länger verstecken. Sie legt ihn in ein Kästchen und stellt es „*in die Binsen*“, *ba-sūf*, ans Ufer des Nils (*Exodus* 2:3). Das Kind ist [[Mosheh|Moshèh]]. ==Später wird er ein ganzes Volk durch das Meer führen, das dasselbe Wort trägt.==
 
 ## Das Meer, das sich öffnet
 
-[[Yisraʾel|Yisřāʾél]] verlässt [[Mitsrayim|Mitsřayim]], und **ʾĔlohīm** lässt es „*den Weg durch die Wüste, zum Meer von Sūf*“ nehmen (*Exodus* 13:18). Die Wagen von [[Parʿoh|Pařʿoh]] holen es ein. Das Volk ist zwischen ihnen und dem Wasser gefangen.
+[[Yisraʾel|YisřāʾÉl]] verlässt [[Mitsrayim|Mitsřayim]], und **ʾĔlohīm** lässt es „*den Weg durch die Wüste, zum Meer von Sūf*“ nehmen (*Exodus* 13:18). Die Wagen von [[Parʿoh|Pařʿoh]] holen es ein. Das Volk ist zwischen ihnen und dem Wasser gefangen.
 
 [[Mosheh|Moshèh]] streckt die Hand aus. **YHWH** drängt das Meer die ganze Nacht mit einem starken Ostwind zurück und legt es trocken. Man geht zwischen zwei Mauern aus Wasser hindurch (*Exodus* 14:21-22). Am Morgen kehrt das Wasser über die Wagen zurück (*Exodus* 14:27-28). Da singt man: „*Die Besten seiner Offiziere sind im Meer von Sūf versunken*“ (*Exodus* 15:4).
 
@@ -59,3 +59,5 @@ Der die Hand ausstreckt: [[Mosheh|Moshèh]]. Das Land, das man verlässt: [[Mits
 5488 · סוּף
 G2063 · Ἐρυθρός
 G2281 · Θάλασσα
+
+Nature : lieu

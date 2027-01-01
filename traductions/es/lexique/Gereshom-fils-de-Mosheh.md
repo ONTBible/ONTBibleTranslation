@@ -26,7 +26,7 @@ Pero Géřəshom es hijo de [[Mosheh|Moshèh]]. En hebreo, una sola letra separa
 
 ## Los guardianes de los tesoros
 
-En tiempos de [[Dawid|Dāwid]], otro descendiente, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], es responsable de los tesoros de la casa de **YHWH** (*1 Crónicas* 26:24). «Hijo de Géřəshom» quiere decir aquí que es de su familia, varias generaciones más tarde.
+En tiempos de [[Dawid|Dāwid]], otro descendiente, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], es responsable de los tesoros de la casa de **YHWH** (*1 Crónicas* 26:24). «Hijo de Géřəshom» quiere decir aquí que es de su familia, varias generaciones más tarde.
 
 ## Ver también
 
@@ -34,7 +34,7 @@ Sus padres: [[Mosheh|Moshèh]], su padre, y [[Tsipporah|Tsippořāh]], su madre.
 
 Su hermano: [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]].
 
-Sus hijos: [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] y [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]].
+Sus hijos: [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] y [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]].
 
 ## El mismo nombre
 
@@ -55,3 +55,5 @@ Otra persona lo lleva.
 — · גֵּרְשֹׁם
 
 Varias personas llevan este nombre; el número 1647 es el de todas ellas.
+
+Nature : personne

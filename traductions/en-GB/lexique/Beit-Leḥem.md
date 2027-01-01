@@ -24,7 +24,7 @@ The story comes here for deaths and for births:
 
 - [[Řāḥél]] dies in childbirth on the road, and is buried there; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sets up a stele over her tomb (*Genesis* 35:16-20);
 - a famine drives [[ʾĔlīmèlèkh]] and [[Naʿomi|Noʿŏmī]] out of ==the house of bread==; [[Naʿomi|Noʿŏmī]] comes back there empty, with [[Rut|Řūth]], at the beginning of the barley harvest (*Ruth* 1:1-22);
-- [[Shemuʾel|Shəmūʾél]] comes there to anoint the youngest of the sons of [[Yishai|Yishay]], the one who had been left with the animals: [[Dāwid]] (*1 Samuel* 16:1-13).
+- [[Shemuʾel|ShəmūʾÉl]] comes there to anoint the youngest of the sons of [[Yishai|Yishay]], the one who had been left with the animals: [[Dāwid]] (*1 Samuel* 16:1-13).
 
 ### The water of the gate
 
@@ -32,7 +32,7 @@ Years later, [[Dāwid]] is hiding in a cave, and a garrison of the [[Pelishtim|P
 
 ### The small one among the thousands
 
-*Micah* 5:1 (5:2) addresses her: “*and you, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], too small to be counted among the thousands of* [[Yehudah|Yəhūdāh]], *from you will come out for me the one who will govern* [[Yisřāʾél]] *— and his origins are from of old, from the days of* **ʿōlām**.” *Matthew* 2 cites this verse for the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Luke* 2:4 calls Béth Lèḥèm “*the city of* [[Dāwid]]”. And when the king has the children of the town killed, *Matthew* 2:18 goes back to *Jeremiah* 31:15, where ==[[Řāḥél]] weeps for her children== — she who is buried on this road.
+*Micah* 5:1 (5:2) addresses her: “*and you, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], too small to be counted among the thousands of* [[Yehudah|Yəhūdāh]], *from you will come out for me the one who will govern* [[YisřāʾÉl]] *— and his origins are from of old, from the days of* **ʿōlām**.” *Matthew* 2 cites this verse for the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Luke* 2:4 calls Béth Lèḥèm “*the city of* [[Dāwid]]”. And when the king has the children of the town killed, *Matthew* 2:18 goes back to *Jeremiah* 31:15, where ==[[Řāḥél]] weeps for her children== — she who is buried on this road.
 
 ## In Greek
 
@@ -66,3 +66,5 @@ Béth Lèḥèm
 
 1035 · בֵּית לֶחֶם
 G965 · Βηθλέεμ
+
+Nature : lieu

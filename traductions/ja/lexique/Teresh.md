@@ -26,3 +26,5 @@ Tèřèsh（テレㇱ）と[[Bigtan|Bigthān]]（ビㇰ゙サ゚ーン）は、[
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

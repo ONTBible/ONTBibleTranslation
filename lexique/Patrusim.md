@@ -37,3 +37,5 @@ Sa maison : [[Mitsřayim]] son père, [[Ḥām]] son grand-père. [[Naftuḥīm]
 ## Source
 
 6625 · פַּתְרֻסִים
+
+Nature : peuple

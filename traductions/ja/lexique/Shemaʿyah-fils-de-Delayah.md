@@ -1,4 +1,4 @@
-# Shəmaʿyāh（シェ˘マʿァヤー）、Dəlāyāh（デ˘ラ゚ーヤー）の息子
+# ShəmaʿYāh（シェ˘マʿァヤー）、DəlāYāh（デ˘ラ゚ーヤー）の息子
 
 ## 発音
 
@@ -11,42 +11,42 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）は「Yāhは聞いた」という意味です。Yāhは**YHWH**の短い形です。
+(*ShəmaʿYāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）は「Yāhは聞いた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 金で買われた警告
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁は、ほとんどできあがっています。総督[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、家に閉じこもっているShəmaʿyāh（シェ˘マʿァヤー）を訪ねます。なぜ閉じこもっているのか、本文は語っていません。Shəmaʿyāh（シェ˘マʿァヤー）は、二人で神殿の奥に隠れようと勧めます。「*夜、彼らはあなたを殺しに来る*」（*ネヘミヤ記* 6:10）。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁は、ほとんどできあがっています。総督[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は、家に閉じこもっているShəmaʿyāh（シェ˘マʿァヤー）を訪ねます。なぜ閉じこもっているのか、本文は語っていません。ShəmaʿYāh（シェ˘マʿァヤー）は、二人で神殿の奥に隠れようと勧めます。「*夜、彼らはあなたを殺しに来る*」（*ネヘミヤ記* 6:10）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は断ります。自分のような男は逃げないものだ、と。それから悟ります。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）がShəmaʿyāh（シェ˘マʿァヤー）を送ったのではない、と。==城壁に敵対する二人、[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）と[[Sanvallat]]（サンヴァッラ゚ㇳ）が、自分をおびえさせるために彼に金を払ったのです==（*ネヘミヤ記* 6:12-13）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は断ります。自分のような男は逃げないものだ、と。それから悟ります。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）がShəmaʿyāh（シェ˘マʿァヤー）を送ったのではない、と。==城壁に敵対する二人、[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）と[[Sanvallat]]（サンヴァッラ゚ㇳ）が、自分をおびえさせるために彼に金を払ったのです==（*ネヘミヤ記* 6:12-13）。
 
 ## あわせて読む
 
-家：父[[Delayah-pere-de-Shemaʿyah|Dəlāyāh]]（デ˘ラ゚ーヤー）。
+家：父[[Delayah-pere-de-Shemaʿyah|DəlāYāh]]（デ˘ラ゚ーヤー）。
 
 ## 同じ名の人
 
 ほかに20人がこの名を持っています。
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh（シェ˘マʿァヤー）、Mattanyāh（マッタンヤー）の息子]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh（シェ˘マʿァヤー）、Yōʾél（ヨーエーㇽ゚）の息子]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh（シェ˘マʿァヤー）、東の門の番人]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh（シェ˘マʿァヤー）、MattanYāh（マッタンヤー）の息子]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh（シェ˘マʿァヤー）、YōʾÉl（ヨーエーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh（シェ˘マʿァヤー）、東の門の番人]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
 
 ## どうして分かるのか
 
@@ -60,3 +60,5 @@
 — · שְׁמַעְיָה
 
 この名を持つ人は何人もいます。8098番は、その全員に共通の番号です。
+
+Nature : personne

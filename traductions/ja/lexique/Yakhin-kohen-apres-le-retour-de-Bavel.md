@@ -13,7 +13,7 @@
 
 ## Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）のkohén（コヘーン）
 
-**kohén**（コヘーン）は、民と神のあいだに立って、聖所で仕えます。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に最初に住んだ**kohănīm**（コハ˘ニーㇺ）の一覧は、三つの名で始まります：[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）、[[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]（イェ˘ホーヤーリーヴ）、そしてYākhīn（ヤーッヒーン；*歴代誌上* 9:10と*ネヘミヤ記* 11:10）。
+**kohén**（コヘーン）は、民と神のあいだに立って、聖所で仕えます。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に最初に住んだ**kohănīm**（コハ˘ニーㇺ）の一覧は、三つの名で始まります：[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（イェ˘ダʿァヤー）、[[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]（イェ˘ホーヤーリーヴ）、そしてYākhīn（ヤーッヒーン；*歴代誌上* 9:10と*ネヘミヤ記* 11:10）。
 
 [[Dawid|Dāwid]]（ダーウィㇳ゙）の時代には、[[Yakhin-kohen-du-vingt-et-unieme-tour|kohănīm（コハ˘ニーㇺ）の一つの組]]がすでにこの名でした（*歴代誌上* 24:17）。ですからここでのYākhīn（ヤーッヒーン）は、一人の人かもしれませんし、先祖の名で呼ばれる家族全体かもしれません。
 
@@ -35,3 +35,5 @@
 — · יָכִין
 
 この名を持つ人は何人もいます。3199番は、その全員に共通の番号です。
+
+Nature : personne

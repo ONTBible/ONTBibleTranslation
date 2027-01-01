@@ -22,7 +22,7 @@
 
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh（マッル゚ーッㇷ）、Bānī（バーニー）の一族の人]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh（マッル゚ーッㇷ）、誓約に署名する民の長]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（マッル゚ーッㇷ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh（マッル゚ーッㇷ）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子]]
 - [[Mallukh-kohen-chef-de-famille|Mallūkh（マッル゚ーッㇷ）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
@@ -37,3 +37,5 @@
 — · מַלּוּךְ
 
 この名を持つ人は何人もいます。4409番は、その全員に共通の番号です。
+
+Nature : personne

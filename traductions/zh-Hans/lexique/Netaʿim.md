@@ -35,3 +35,5 @@
 ## Source
 
 5196 · נְטָעִים
+
+Nature : lieu

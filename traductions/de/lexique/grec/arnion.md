@@ -25,7 +25,7 @@ Die dreißigste Stelle steht bei *Johannes*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 
 
 ### Ein anderes Lamm
 
-Wenn [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] auf das Lamm von **ʾĔlohīm** zeigt (*Johannes* 1:29), steht im Griechischen ein anderes Wort, *amnos*. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet *arnion* recht selten und für mehrere hebräische Wörter. An einer dieser Stellen vergleicht sich [[Yirmeyahu|Yiřməyāhū]] mit einem zahmen Lamm, das man zum Schlachten führt (*Jeremia* 11:19).
+Wenn [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] auf das Lamm von **ʾĔlohīm** zeigt (*Johannes* 1:29), steht im Griechischen ein anderes Wort, *amnos*. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet *arnion* recht selten und für mehrere hebräische Wörter. An einer dieser Stellen vergleicht sich [[Yirmeyahu|YiřməYāhū]] mit einem zahmen Lamm, das man zum Schlachten führt (*Jeremia* 11:19).
 
 ## Woher wir das wissen
 

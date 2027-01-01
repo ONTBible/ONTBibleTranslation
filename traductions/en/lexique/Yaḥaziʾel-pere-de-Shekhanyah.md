@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, father of Shəkhanyāh
+# YaḥăzīʾÉl, father of ShəkhanYāh
 
 ## Pronunciation
 
@@ -9,22 +9,22 @@
 
 ## The **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”. **ʾÉl** is a name of God.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) means “**ʾÉl** sees”. **ʾÉl** is a name of God.
 
 ## A leader's father, but which leader?
 
-Three hundred men leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], the son of Yaḥăzīʾél*” (*Ezra* 8:5). The sentence can be understood in two ways.
+Three hundred men leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], the son of YaḥăzīʾÉl*” (*Ezra* 8:5). The sentence can be understood in two ways.
 
-Yaḥăzīʾél may be the father of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], who gave his name to the family. He may also be the father of the leader of this group, whose name would then be missing. Everywhere else, or nearly, the list gives first the family, then the leader, then his father.
+YaḥăzīʾÉl may be the father of [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], who gave his name to the family. He may also be the father of the leader of this group, whose name would then be missing. Everywhere else, or nearly, the list gives first the family, then the leader, then his father.
 
 ## The same name
 
 Four other people bear it.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, archer of Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, son of Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, son of Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén with the trumpet]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, archer of Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, son of ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, son of Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén with the trumpet]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Four other people bear it.
 — · יַחֲזִיאֵל
 
 Several people bear this name; the number 3166 belongs to all of them.
+
+Nature : personne

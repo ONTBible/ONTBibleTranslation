@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · פָּסֵחַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6454 gehört ihnen allen.
+
+Nature : personne

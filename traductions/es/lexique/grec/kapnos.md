@@ -16,7 +16,7 @@ El humo, (*kapnos* / καπνός), es una palabra del *Apocalipsis*: 12 de los 
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra corresponde a (*ʿāshān* / עָשָׁן | *kapnos* / καπνός), «humo», 18 de las 19 veces.
 
-Y ese humo puede señalar una venida. En el [[Sinai|Sīnay]], **YHWH** baja en el fuego, y el humo sube «*como el humo del horno*» (*Éxodo* 19:18). Cuando [[Yeshaʿyahu|Yəshaʿyāhū]] oye las voces que gritan **qādōsh**, «*la Casa se llena de humo*» (*Isaías* 6:4).
+Y ese humo puede señalar una venida. En el [[Sinai|Sīnay]], **YHWH** baja en el fuego, y el humo sube «*como el humo del horno*» (*Éxodo* 19:18). Cuando [[Yeshaʿyahu|YəshaʿYāhū]] oye las voces que gritan **qādōsh**, «*la Casa se llena de humo*» (*Isaías* 6:4).
 
 El *Apocalipsis* retoma la imagen: «*el Templo se llenó de* kapnou, *que venía de la* **kāvōd** de **ʾĔlohīm** *y de su poder, y nadie podía entrar*» (*Apocalipsis* 15:8). ==El humo dice ahí una presencia.==
 

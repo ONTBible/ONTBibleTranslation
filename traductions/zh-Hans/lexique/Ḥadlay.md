@@ -27,3 +27,5 @@
 ## Source
 
 2311 · חַדְלָי
+
+Nature : personne

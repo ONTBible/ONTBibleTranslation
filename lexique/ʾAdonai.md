@@ -37,4 +37,4 @@ En lisant, on dit donc **ʾĂdonāy**. Quand les massorètes ajoutent les voyell
 
 136 · אֲדֹנָי
 
-Nature : mot
+Nature : nom divin

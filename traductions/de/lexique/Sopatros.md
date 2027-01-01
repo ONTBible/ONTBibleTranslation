@@ -32,3 +32,5 @@ G4986 · Σώπατρος
 G4989 · Σωσίπατρος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Σώπατρος.
+
+Nature : personne

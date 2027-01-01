@@ -35,3 +35,5 @@ La ville d'où part la route : [[Perge|Pergē]]. Celle où elle arrive : [[Antio
 G4099 · Πισιδία
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 ## Die Erinnerung an ein Massaker
 
-[[Hosheaʿ|Hōshéaʿ]] kündigt [[Yisraʾel|Yisřāʾél]] den Krieg an. Um zu sagen, wie er aussehen wird, nennt er einen Namen, den alle im Kopf haben: „*wie [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] Béth ʾAřvéʾl zerstört hat, am Tag des Krieges, als die Mutter über ihren Kindern zerschmettert wurde*“ (*Hosea* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] kündigt [[Yisraʾel|YisřāʾÉl]] den Krieg an. Um zu sagen, wie er aussehen wird, nennt er einen Namen, den alle im Kopf haben: „*wie [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] Béth ʾAřvéʾl zerstört hat, am Tag des Krieges, als die Mutter über ihren Kindern zerschmettert wurde*“ (*Hosea* 10:14).
 
 ==Er erklärt nichts, denn die ihm zuhören, wissen Bescheid.== Uns ist die Geschichte verloren gegangen. Man kennt weder das Jahr noch mit Sicherheit den Sieger. [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] ist vielleicht der König [[Shalmanʾeser|Shalmanʾèsèř]], unter einem verkürzten Namen.
 
@@ -32,3 +32,5 @@ Zwei Orte tragen noch heute einen ähnlichen Namen, Irbid: der eine in [[Galil|G
 ## Source
 
 1009 · בֵּית אַרְבֵאל
+
+Nature : lieu

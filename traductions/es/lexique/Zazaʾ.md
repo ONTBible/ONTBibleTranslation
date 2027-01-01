@@ -12,9 +12,9 @@
 
 ## El último antes de la conclusión
 
-Zāzāʾ es el segundo hijo de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]. Justo después de su nombre viene la frase que cierra la familia: «*Estos fueron los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]*» (*1 Crónicas* 2:33).
+Zāzāʾ es el segundo hijo de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]. Justo después de su nombre viene la frase que cierra la familia: «*Estos fueron los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]*» (*1 Crónicas* 2:33).
 
-Es, pues, el último nombrado de esta primera lista, y pertenece a la cuarta generación después de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. Su nombre no vuelve en ningún lugar de la Biblia.
+Es, pues, el último nombrado de esta primera lista, y pertenece a la cuarta generación después de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]. Su nombre no vuelve en ningún lugar de la Biblia.
 
 ## Ver también
 
@@ -31,3 +31,5 @@ Su hermano: [[Pelet-fils-de-Yonatan|Pèlèth]].
 ## Source
 
 2117 · זָזָא
+
+Nature : personne

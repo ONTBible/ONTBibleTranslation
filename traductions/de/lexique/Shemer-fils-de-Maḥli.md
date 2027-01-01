@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · שֶׁמֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 8106 gehört ihnen allen.
+
+Nature : personne

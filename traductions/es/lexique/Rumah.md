@@ -14,13 +14,13 @@
 
 ## La ciudad de una madre
 
-El nombre solo aparece una vez. [[Yehoyaqim|Yəhōyāqīm]] llega a ser rey de [[Yehudah|Yəhūdāh]] a los veinticinco años. El texto da entonces el nombre de su madre: [[Zevudah|Zəvūdāh]], «*hija de [[Pedayah-pere-de-Zevudah|Pədāyāh]], de Řūmāh*» (*2 Reyes* 23:36).
+El nombre solo aparece una vez. [[Yehoyaqim|Yəhōyāqīm]] llega a ser rey de [[Yehudah|Yəhūdāh]] a los veinticinco años. El texto da entonces el nombre de su madre: [[Zevudah|Zəvūdāh]], «*hija de [[Pedayah-pere-de-Zevudah|PədāYāh]], de Řūmāh*» (*2 Reyes* 23:36).
 
 No se sabe dónde estaba. Se ha propuesto un lugar cerca de [[Shekhem|Shəkhèm]], otro en [[Galil|Gālīl]], o una ciudad de [[Yehudah|Yəhūdāh]] de nombre casi igual, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]. El texto no decide.
 
 ## Ver también
 
-Su gente: [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. El hijo: [[Yehoyaqim|Yəhōyāqīm]].
+Su gente: [[Pedayah-pere-de-Zevudah|PədāYāh]], [[Zevudah|Zəvūdāh]]. El hijo: [[Yehoyaqim|Yəhōyāqīm]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Su gente: [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. El hij
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

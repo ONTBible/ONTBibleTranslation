@@ -40,7 +40,7 @@
 
 语法学家说，这是表示==充足完备==的复数：它不是在数数，而是把这个词所说的全部能力集中在一位身上。不过也有几节用了复数动词，比如在 [[Bet-ʾEl|Béth-ʾÉl]]（贝思-埃勒）：“*在那里，* ʾĔlohīm（艾˘罗熙¯姆）*曾向他显露*”，“显露”是复数（创世记 35:7）。这一点今天还在讨论。
 
-中文里，“神”说的是一类，“上帝”说的是一位。希伯来文这两样用的是同一个词。十句话的第一句所禁止的，是“*别的* ʾĕlohīm（艾˘罗熙¯姆）”（出埃及记 20:3）。[[ʿEn-Dor|ʿÉn-Dōř]]（蔼恩-多¯尔）的那个女人看见 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）从死人那里上来，她说：“*我看见* ʾĕlohīm（艾˘罗熙¯姆）*从地里上来*”（撒母耳记上 28:13）。这个词多半是指==超出凡人之上的==；到底说的是谁，要看动词和故事。
+中文里，“神”说的是一类，“上帝”说的是一位。希伯来文这两样用的是同一个词。十句话的第一句所禁止的，是“*别的* ʾĕlohīm（艾˘罗熙¯姆）”（出埃及记 20:3）。[[ʿEn-Dor|ʿÉn-Dōř]]（蔼恩-多¯尔）的那个女人看见 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）从死人那里上来，她说：“*我看见* ʾĕlohīm（艾˘罗熙¯姆）*从地里上来*”（撒母耳记上 28:13）。这个词多半是指==超出凡人之上的==；到底说的是谁，要看动词和故事。
 
 ## 远处的，近处的
 
@@ -53,7 +53,7 @@
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现大约 2600 次。*bāřāʾ*（巴¯喇¯′）的每一处用法都一一看过。
-- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֱלֹהִים 条。他们在里面列出各族的神、天上的存在、Shəmūʾél（舍穆¯埃勒）的影子，然后是 Yisřāʾél（易斯喇¯埃勒）的上帝。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֱלֹהִים 条。他们在里面列出各族的神、天上的存在、ShəmūʾÉl（舍穆¯埃勒）的影子，然后是 YisřāʾÉl（易斯喇¯埃勒）的上帝。
 - [Gesenius，*Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form)，第 124 节，讲这种复数。有人说它是多神信仰的残留，他认为很不可能。第 145 节讲那几处复数动词。
 - John H. Walton，“Creation in Genesis 1:1–2:3 and the Ancient Near East”，*Calvin Theological Journal* 43，2008 年，第 48 至 63 页。存在就是有一个功能：第 56 至 57 页。众神在殿里安歇：第 60 至 61 页。
 - [*Enūma eliš*，巴比伦的创世长诗](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI)，第六块泥板，第 51 至 54 行，采用 Electronic Babylonian Library 的版本。
@@ -64,4 +64,4 @@
 
 430 · אֱלֹהִים
 
-Nature : mot
+Nature : nom divin

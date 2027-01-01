@@ -13,7 +13,7 @@ Un rollo pequeño, que un hombre se va a comer: eso es el (*biblaridion* / βι�
 
 Un **malʾākh** poderoso baja del **shāmayim**. Tiene un pie sobre el mar, el otro sobre la **ʾèřèts**, y «*en la mano un* biblaridion *abierto*» (*Apocalipsis* 10:2). El que cuenta la visión se lo pide. El **malʾākh** responde: «*Toma, y devóralo. Te amargará el vientre, pero en la boca te será dulce como la miel*» (*Apocalipsis* 10:9). Se lo come, y así ocurre.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] había recibido una orden parecida: comer una *məgillāh* (מְגִלָּה), un rollo, antes de hablarle a la casa de [[Yisraʾel|Yisřāʾél]]. También en su boca fue dulce como la miel (*Ezequiel* 3:3). Ese versículo no habla de amargura.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] había recibido una orden parecida: comer una *məgillāh* (מְגִלָּה), un rollo, antes de hablarle a la casa de [[Yisraʾel|YisřāʾÉl]]. También en su boca fue dulce como la miel (*Ezequiel* 3:3). Ese versículo no habla de amargura.
 
 ## Cómo lo sabemos
 

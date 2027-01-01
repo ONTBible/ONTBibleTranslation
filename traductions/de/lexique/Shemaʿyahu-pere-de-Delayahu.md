@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Vater von Dəlāyāhū
+# ShəmaʿYāhū, Vater von DəlāYāhū
 
 ## Aussprache
 
@@ -12,26 +12,26 @@
 
 ## Der **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Der Vater eines hohen Beamten
 
-Shəmaʿyāhū hat einen Sohn im Palast, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. Dieser Sohn gehört zu den Männern, denen man berichtet, was [[Barukh|Bāřūkh]] vorgelesen hat (*Jeremia* 36:12), und er wird den **mèlèkh** bitten, die Schriftrolle nicht zu verbrennen.
+ShəmaʿYāhū hat einen Sohn im Palast, [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]]. Dieser Sohn gehört zu den Männern, denen man berichtet, was [[Barukh|Bāřūkh]] vorgelesen hat (*Jeremia* 36:12), und er wird den **mèlèkh** bitten, die Schriftrolle nicht zu verbrennen.
 
-Zur selben Zeit heißt auch der Vater von [[ʾUriyyahu|ʾŪřiyyāhū]], dem Mann, den derselbe **mèlèkh** töten ließ, [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]. Nichts sagt, dass es dieselbe Person ist.
+Zur selben Zeit heißt auch der Vater von [[ʾUriyyahu|ʾŪřiYYāhū]], dem Mann, den derselbe **mèlèkh** töten ließ, [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū]]. Nichts sagt, dass es dieselbe Person ist.
 
 ## Siehe auch
 
-Der Sohn: [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]].
+Der Sohn: [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī, von Yəhōshāfāt gesandt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, Verteiler in den Städten der kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, Bruder von Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, Vater von ʾŪřiyyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī, von Yəhōshāfāt gesandt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, Verteiler in den Städten der kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, Bruder von KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, Vater von ʾŪřiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁמַעְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8098 gehört ihnen allen.
+
+Nature : personne

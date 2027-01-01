@@ -26,3 +26,5 @@ Zéthař est le sixième des sept hommes qui servent en personne le roi [[ʾAḥ
 ## Source
 
 2242 · זֵתַר
+
+Nature : personne

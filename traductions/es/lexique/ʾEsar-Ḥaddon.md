@@ -42,3 +42,5 @@ Sus hermanos: [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] y [[Sarʾets
 ## Source
 
 634 · אֵסַר־חַדּוֹן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, kohén mit der Trompete
+# YaḥăzīʾÉl, kohén mit der Trompete
 
 ## Aussprache
 
@@ -9,20 +9,20 @@
 
 ## Der **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“. **ʾÉl** ist ein Name Gottes.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“. **ʾÉl** ist ein Name Gottes.
 
 ## Blasen ohne Unterlass
 
-Die Lade der **bəřīth**, der Verpflichtung von **ʾĔlohīm**, steht endlich in ihrem Zelt in [[Yerushalayim|Yəřūshālayim]]. Das Fest ist vorbei, aber [[Dawid|Dāwid]] will nicht, dass es wieder still wird. Er stellt eine Gruppe von Musikern vor die Lade. Zwei **kohănīm** mit Trompeten kommen dazu: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] und Yaḥăzīʾél. Ihre Aufgabe ist es, „*ohne Unterlass*“ zu blasen (*1. Chronik* 16:6). Yaḥăzīʾél war nicht unter den sieben Trompetern des Festzugs (*1. Chronik* 15:24). Man begegnet ihm hier zum ersten Mal.
+Die Lade der **bəřīth**, der Verpflichtung von **ʾĔlohīm**, steht endlich in ihrem Zelt in [[Yerushalayim|Yəřūshālayim]]. Das Fest ist vorbei, aber [[Dawid|Dāwid]] will nicht, dass es wieder still wird. Er stellt eine Gruppe von Musikern vor die Lade. Zwei **kohănīm** mit Trompeten kommen dazu: [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] und YaḥăzīʾÉl. Ihre Aufgabe ist es, „*ohne Unterlass*“ zu blasen (*1. Chronik* 16:6). YaḥăzīʾÉl war nicht unter den sieben Trompetern des Festzugs (*1. Chronik* 15:24). Man begegnet ihm hier zum ersten Mal.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, Bogenschütze aus Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, Sohn von Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, Sohn von Ḥèvřōn]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, Vater von Shəkhanyāh]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, Bogenschütze aus Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, Sohn von ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, Sohn von Ḥèvřōn]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, Vater von ShəkhanYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Vier weitere Personen tragen ihn.
 — · יַחֲזִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3166 gehört ihnen allen.
+
+Nature : personne

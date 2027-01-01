@@ -11,11 +11,11 @@
 
 （*Hémān* / הֵימָן）（亥玛¯恩）。这个名字的意思是“可靠”。它和 *ʾāmén* 这个词是一家。
 
-## Shəmūʾél（舍穆¯埃勒）的孙子
+## ShəmūʾÉl（舍穆¯埃勒）的孙子
 
-Hémān（亥玛¯恩）属于 [[Lewi|Léwī]]（莱威¯）支派。他的父亲叫 [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]（约¯埃勒），祖父就是 **nāvīʾ**（纳¯维¯′） [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒；*历代志上* 6:18 (6:33)）。[[Yoʾel-fils-de-Shemuʾel|Yōʾél]]（约¯埃勒）走了歪路：他在 [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔·榭瓦鄂）作审判的人，却收钱，判决不公（*撒母耳记上* 8:2-3）。
+Hémān（亥玛¯恩）属于 [[Lewi|Léwī]]（莱威¯）支派。他的父亲叫 [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]（约¯埃勒），祖父就是 **nāvīʾ**（纳¯维¯′） [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒；*历代志上* 6:18 (6:33)）。[[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]（约¯埃勒）走了歪路：他在 [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔·榭瓦鄂）作审判的人，却收钱，判决不公（*撒母耳记上* 8:2-3）。
 
-再往上的一位祖先是 [[Qoraḥ|Qořaḥ]]（廓喇合），他起来反对 [[Mosheh|Moshèh]]（摩榭°），被地吞了下去。这卷书就这样往上追溯了二十多个名字，从 Hémān（亥玛¯恩）一直到 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），十二支派的父亲。
+再往上的一位祖先是 [[Qoraḥ|Qořaḥ]]（廓喇合），他起来反对 [[Mosheh|Moshèh]]（摩榭°），被地吞了下去。这卷书就这样往上追溯了二十多个名字，从 Hémān（亥玛¯恩）一直到 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），十二支派的父亲。
 
 ## 铜钹
 
@@ -37,7 +37,7 @@ Hémān（亥玛¯恩）不只是唱歌。他被称为 **mèlèkh**（麦列赫�
 
 [[Shelomoh|Shəlomoh]]（舍罗摩°）的圣殿造好的时候，歌手们都在，Hémān（亥玛¯恩）也在，还有他的儿子和亲属。他们穿着细麻衣，站在祭坛的东边。一百二十个 **kohănīm**（科哈˘尼¯姆）吹号。到后来，大家发出的只像是一个声音，殿里就充满了云彩（*历代志下* 5:12-13）。
 
-将近三百年以后，**mèlèkh**（麦列赫） [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）在位时，他的两个后代帮着洁净这座圣殿（*历代志下* 29:14）。到了 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的时候，歌手们仍然照 Hémān（亥玛¯恩）和其他人定下的规矩站位（*历代志下* 35:15）。
+将近三百年以后，**mèlèkh**（麦列赫） [[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）在位时，他的两个后代帮着洁净这座圣殿（*历代志下* 29:14）。到了 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的时候，歌手们仍然照 Hémān（亥玛¯恩）和其他人定下的规矩站位（*历代志下* 35:15）。
 
 ## 那么诗篇第 88 篇呢？
 
@@ -45,9 +45,9 @@ Hémān（亥玛¯恩）不只是唱歌。他被称为 **mèlèkh**（麦列赫�
 
 ## 另见
 
-家人：父亲 [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]（约¯埃勒）。
+家人：父亲 [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]（约¯埃勒）。
 
-他的孩子：[[Buqqiyyahu|Buqqiyyāhū]]（布刻季伊雅¯胡¯）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（玛特塔恩雅¯胡¯）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（舍武¯埃勒）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（耶哩¯摩¯思）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（海˘纳¯尼¯）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（艾˘利¯阿¯撒¯°）、[[Giddalti|Giddaltī]]（吉德达勒提¯）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（啰玛姆提¯·爱择尔）、[[Yoshbeqashah|Yoshbəqāshāh]]（约什伯喀¯沙¯°）、[[Malloti|Mallōthī]]（玛勒罗¯锡¯）、[[Hotir|Hōthīř]]（荷¯锡¯尔）和 [[Maḥaziʾot|Maḥăzīʾōth]]（玛海˘济¯奥¯思），还有别的孩子。
+他的孩子：[[Buqqiyyahu|BuqqiYYāhū]]（布刻季伊雅¯胡¯）、[[Mattanyahu-fils-de-Heman|MattanYāhū]]（玛特塔恩雅¯胡¯）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]]（伍兹济¯埃勒）、[[Shevuʾel-fils-de-Heman|ShəvūʾÉl]]（舍武¯埃勒）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（耶哩¯摩¯思）、[[Ḥananyah-fils-de-Heman|ḤănanYāh]]（海˘纳恩雅¯°）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（海˘纳¯尼¯）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（艾˘利¯阿¯撒¯°）、[[Giddalti|Giddaltī]]（吉德达勒提¯）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（啰玛姆提¯·爱择尔）、[[Yoshbeqashah|Yoshbəqāshāh]]（约什伯喀¯沙¯°）、[[Malloti|Mallōthī]]（玛勒罗¯锡¯）、[[Hotir|Hōthīř]]（荷¯锡¯尔）和 [[Maḥaziʾot|Maḥăzīʾōth]]（玛海˘济¯奥¯思），还有别的孩子。
 
 ## 同名的人
 
@@ -67,3 +67,5 @@ Hémān（亥玛¯恩）不只是唱歌。他被称为 **mèlèkh**（麦列赫�
 — · הֵימָן
 
 叫这个名字的不止一个人；编号 1968 是他们共用的。
+
+Nature : personne

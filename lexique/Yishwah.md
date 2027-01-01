@@ -33,3 +33,5 @@ Ses frères et sœurs : [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwi-fils-d-ʾAsh
 ## Source
 
 3438 · יִשְׁוָה
+
+Nature : personne

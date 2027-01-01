@@ -35,3 +35,5 @@ Das Haus: [[ʾĂřām]], der Vater; [[Shem-fils-de-Noaḥ|Shém]], der Großvate
 1666 · גֶּתֶר
 
 Man liest diesen Namen in *Genesis* 10:23.
+
+Nature : personne · peuple

@@ -23,9 +23,9 @@ In the letters, the word keeps company with “hide”, “unveil”, “make kn
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] announces one in the same way: “*Look, I tell you a* mustērion: *we will not all fall asleep, but we will all be changed*” (*1 Corinthians* 15:51). He states it at once.
 
-### The *řāz* of [[Daniyyeʾl|Dāniyyéʾl]]
+### The *řāz* of [[Daniyyeʾl|DāniyyÉʾl]]
 
-In Aramaic, the book of [[Daniyyeʾl|Dāniyyéʾl]] calls the secret of the king's dream *řāz*. The Greek puts *mustērion* there. The wise men of [[Bavel|Bāvèl]] cannot tell it, “*but there is in the* **shāmayim** *an* **ʾĔlohīm** *who reveals the* řāzīn” (*Daniel* 2:28).
+In Aramaic, the book of [[Daniyyeʾl|DāniyyÉʾl]] calls the secret of the king's dream *řāz*. The Greek puts *mustērion* there. The wise men of [[Bavel|Bāvèl]] cannot tell it, “*but there is in the* **shāmayim** *an* **ʾĔlohīm** *who reveals the* řāzīn” (*Daniel* 2:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to his disciples: “*To you the* mustērion *of the reign of* **ʾĔlohīm** *has been given*” (*Mark* 4:11).
 

@@ -26,3 +26,5 @@ Between *Ezra* and *Nehemiah*, many names in the list of the return are written 
 ## Source
 
 2709 · חֲקוּפָא
+
+Nature : personne

@@ -25,7 +25,7 @@ Die Söhne von Ḥāshum verlassen [[Bavel|Bāvèl]] mit dem ersten Zug, dem von
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum, steht links von ʿÈzřāʾ]]
 
 ## Woher wir das wissen
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · חָשֻׁם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2828 gehört ihnen allen.
+
+Nature : personne

@@ -14,7 +14,7 @@ Grain falls on it, the crowd sits down on it, a people lives in it. Greek needs 
 
 It is first of all what you have under your feet. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has the crowd sit down “*on the* gēs” before he shares out the loaves (*Mark* 8:6). It is also the soil you sow: some seeds fall “*into the* gēn, *the good one, and they were giving fruit*” (*Mark* 4:8).
 
-It is the shore, facing the water: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] teaches from a boat, and the crowd is “*on the* gēs” (*Mark* 4:1). It is also a country that has a name, “*the* gēn *of* [[Yisraʾel|Yisřāʾél]]” (*Matthew* 2:20).
+It is the shore, facing the water: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] teaches from a boat, and the crowd is “*on the* gēs” (*Mark* 4:1). It is also a country that has a name, “*the* gēn *of* [[Yisraʾel|YisřāʾÉl]]” (*Matthew* 2:20).
 
 ### Two Hebrew words under one
 

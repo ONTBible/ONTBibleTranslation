@@ -33,3 +33,5 @@ Brothers: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿāl
 — · בֶּצֶר
 
 The number 1221 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

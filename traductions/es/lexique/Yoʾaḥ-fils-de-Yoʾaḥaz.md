@@ -13,7 +13,7 @@
 
 ## El que recuerda
 
-Yōʾāḥ tiene el título de *mazkīř*, «el que recuerda»: probablemente lleva los archivos del rey. El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lo envía, con [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] y [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], a hacer reparar el Templo (*2 Crónicas* 34:8). Durante esas obras se encuentra el libro de la *tōřāh* (*2 Crónicas* 34:14). Unos noventa años antes, bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], otro [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] ya tenía exactamente este título (*2 Reyes* 18:18).
+Yōʾāḥ tiene el título de *mazkīř*, «el que recuerda»: probablemente lleva los archivos del rey. El **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] lo envía, con [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] y [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū]], a hacer reparar el Templo (*2 Crónicas* 34:8). Durante esas obras se encuentra el libro de la *tōřāh* (*2 Crónicas* 34:14). Unos noventa años antes, bajo [[Ḥizqiyyahu|ḤizqiYYāhū]], otro [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] ya tenía exactamente este título (*2 Reyes* 18:18).
 
 ## Ver también
 
@@ -40,3 +40,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָח
 
 Varias personas llevan este nombre; el número 3098 es el de todas ellas.
+
+Nature : personne

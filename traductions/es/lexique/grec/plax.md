@@ -10,7 +10,7 @@ Todo lo que es plano y ancho puede ser una (*plax* / πλάξ): una llanura, lo 
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, los diez usos comparados traducen todos (*lūaḥ* / לוּחַ | *plax* / πλάξ), la tabla. Las más conocidas son «*unas* luḥoth *de piedra, escritas por el dedo de* **ʾĔlohīm**» (*Éxodo* 31:18). La carta a los Hebreos las sitúa en el arca cubierta de oro: «*las* plakes *de la* **bəřīth**» (*Hebreos* 9:4).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cambia la materia. Los corintios son una carta escrita «*no en* plaxin *de piedra, sino en* plaxin *que son* **lév** *de* **bāsāř**» (*2 Corintios* 3:3). [[Yeḥezqeʾl|Yəḥèzqéʾl]] había anunciado un **lév** de piedra que se quita, y un **lév** de **bāsāř** que se da (*Ezequiel* 36:26).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cambia la materia. Los corintios son una carta escrita «*no en* plaxin *de piedra, sino en* plaxin *que son* **lév** *de* **bāsāř**» (*2 Corintios* 3:3). [[Yeḥezqeʾl|YəḥèzqÉʾl]] había anunciado un **lév** de piedra que se quita, y un **lév** de **bāsāř** que se da (*Ezequiel* 36:26).
 
 ## Cómo lo sabemos
 

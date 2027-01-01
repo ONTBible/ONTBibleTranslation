@@ -37,3 +37,5 @@ Ein Mann mit fast demselben Namen: [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], Va
 ## Source
 
 1050 · בֵּית רְחוֹב
+
+Nature : lieu

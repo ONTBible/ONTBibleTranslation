@@ -33,9 +33,9 @@ And yet the first chapter chooses this word, the one for births and stables: “
 
 Look at the two small words that end each part. First the sentence says “*him*”, and then “*them*”. The **ʾĀdām** is one, and he is two. ==The *tsèlèm* is not given to only one of the two==. The sentence says it of both together, and the next verse puts the Earth in the care of both.
 
-## A strange sentence of Yiřməyāhū
+## A strange sentence of YiřməYāhū
 
-Outside the *Tōřāh*, the word appears only once, and no one is sure of understanding it well. [[Yirmeyahu|Yiřməyāhū]] tells the people that they will come home, and he adds: “**YHWH** *has orchestrated something new on the **ʾèřèts**: a nəqévāh will surround a **gèvèř***” (*Jeremiah* 31:22).
+Outside the *Tōřāh*, the word appears only once, and no one is sure of understanding it well. [[Yirmeyahu|YiřməYāhū]] tells the people that they will come home, and he adds: “**YHWH** *has orchestrated something new on the **ʾèřèts**: a nəqévāh will surround a **gèvèř***” (*Jeremiah* 31:22).
 
 The verb is *bāřāʾ*, the one from the first chapter. And the text does not set *zākhāř*, the male, across from her. It sets **gèvèř**, the strong man. ==She is the one who surrounds, and he is the one who is surrounded.== The text says no more than that.
 

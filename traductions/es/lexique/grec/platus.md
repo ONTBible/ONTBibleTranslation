@@ -13,7 +13,7 @@ Ancho, extendido, llano: (*platus* / πλατύς) se dice en griego de un camin
 
 Una sola vez aquí describe una cosa, una puerta: «plateia *es la puerta y espacioso el camino que lleva a la ruina, y son muchos los que entran por ella*» (*Mateo* 7:13). Enfrente, la puerta es estrecha y el camino, angosto. ==La anchura se ve en el número de los que pasan.==
 
-En todos los demás lugares, el femenino se ha convertido en nombre, «la ancha», es decir, la calle. A algunos les gusta orar de pie «*en las esquinas de las* plateiōn», para que los vean (*Mateo* 6:5). Al revés, del servidor anunciado por [[Yeshaʿyahu|Yəshaʿyāhū]] se dice que «*nadie oirá su voz en las* plateiais» (*Mateo* 12:19).
+En todos los demás lugares, el femenino se ha convertido en nombre, «la ancha», es decir, la calle. A algunos les gusta orar de pie «*en las esquinas de las* plateiōn», para que los vean (*Mateo* 6:5). Al revés, del servidor anunciado por [[Yeshaʿyahu|YəshaʿYāhū]] se dice que «*nadie oirá su voz en las* plateiais» (*Mateo* 12:19).
 
 ## Cómo lo sabemos
 

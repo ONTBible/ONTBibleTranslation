@@ -50,6 +50,10 @@ L'ONT compte ses unités à la manière du scribe. Une **pāřāshāh** se ferme
 
 Le renvoi habituel reste affiché à côté, pour que tu retrouves « Genèse 9 » quand tu le cherches.
 
+## Le pluriel
+
+Au pluriel : **pāřāshiyyōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Ses blancs y sont relevés un par un : 1 181 ouverts et 1 981 fermés.
@@ -59,9 +63,6 @@ Le renvoi habituel reste affiché à côté, pour que tu retrouves « Genèse 9
 - [*Mishnah*, *Megillah* 4:4](https://www.sefaria.org/Mishnah_Megillah.4.4), pour les versets déjà comptés. Pour Langton, la [*Catholic Encyclopedia*, 1913](https://en.wikisource.org/wiki/Catholic_Encyclopedia_%281913%29/Stephen_Langton) ; pour Estienne et son Nouveau Testament de 1551, l'[*Encyclopædia Britannica*, 1911](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Estienne).
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée פָּרָשָׁה, pour les deux mots distincts. ==Klein==, *Etymological Dictionary*, rapproche au contraire les deux racines.
 
-## Formes
-
-parashiyyot · pāřāshiyyōth
 
 ## Source
 

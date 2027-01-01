@@ -8,7 +8,7 @@
 
 Krieg führen oder einen Kampf austragen: (*polemeō* / πολεμέω). Im Griechischen kann *polemein* auch einfach heißen, mit jemandem Streit zu haben.
 
-Dieses Verb gehört vor allem zur *Offenbarung*: sechs von sieben Stellen. Im **shāmayim** kämpfen [[Mikhaʾel|Mīkhāʾél]] und seine **malʾākhīm** gegen den Drachen (*Offenbarung* 12:7). Vor dem Tier fragt man: „*Wer kann gegen es* polemēsai?“ (*Offenbarung* 13:4). Und der Reiter auf dem weißen Pferd „*richtet und* polemei“ mit **tsədāqāh** (*Offenbarung* 19:11).
+Dieses Verb gehört vor allem zur *Offenbarung*: sechs von sieben Stellen. Im **shāmayim** kämpfen [[Mikhaʾel|MīkhāʾÉl]] und seine **malʾākhīm** gegen den Drachen (*Offenbarung* 12:7). Vor dem Tier fragt man: „*Wer kann gegen es* polemēsai?“ (*Offenbarung* 13:4). Und der Reiter auf dem weißen Pferd „*richtet und* polemei“ mit **tsədāqāh** (*Offenbarung* 19:11).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 34 von 41 verglichenen Stellen für (*lāḥam* / לָחַם | *polemeō* / πολεμέω), kämpfen. Am Meer spricht [[Mosheh|Moshèh]] mit diesem hebräischen Verb: „**YHWH** *wird für euch kämpfen*“ (*Exodus* 14:14).
 

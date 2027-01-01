@@ -50,3 +50,5 @@ Children: [[Dishon|Dīshōn]] and [[ʾOholivamah|ʾOhŏlīvāmāh]].
 ## Source
 
 6034 · עֲנָה
+
+Nature : personne

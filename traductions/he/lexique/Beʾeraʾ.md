@@ -31,3 +31,5 @@
 ## Source
 
 878 · בְּאֵרָא
+
+Nature : personne

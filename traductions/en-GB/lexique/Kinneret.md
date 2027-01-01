@@ -16,7 +16,7 @@
 
 Kinnèřèth is first of all a fortified town of the tribe of [[Naftali|Naftālī]] (*Joshua* 19:35). The lake at its feet took its name: *yām Kinnèřèth*, “the sea of Kinnèřèth”. ==Hebrew says “sea” even for fresh water.== Its shore marks the border of the land on the east side (*Numbers* 34:11).
 
-The name also spreads to the whole region. When [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] attacks the north of [[Yisraʾel|Yisřāʾél]], he strikes [[Dan|Dān]] and “*all Kinřōth*” (*1 Kings* 15:20).
+The name also spreads to the whole region. When [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] attacks the north of [[Yisraʾel|YisřāʾÉl]], he strikes [[Dan|Dān]] and “*all Kinřōth*” (*1 Kings* 15:20).
 
 ## The same lake, later on
 
@@ -49,3 +49,5 @@ In it you can still recognize the *nn*, the *r* and the *t* of (*Kinnèřèth* /
 
 3672 · כִּנֶּרֶת
 G1082 · Γεννησαρέτ
+
+Nature : lieu

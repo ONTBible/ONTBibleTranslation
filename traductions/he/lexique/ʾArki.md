@@ -30,3 +30,5 @@
 ## Source
 
 757 · אַרְכִּי
+
+Nature : peuple

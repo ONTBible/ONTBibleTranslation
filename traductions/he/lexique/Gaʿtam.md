@@ -38,3 +38,5 @@
 ## Source
 
 1609 · גַּעְתָּם
+
+Nature : personne

@@ -12,15 +12,15 @@
 
 ## Woher kommst du?
 
-Bei der Rückkehr aus [[Bavel|Bāvèl]] stellt man die Liste der Heimkehrer auf. Am Ende kommen Leute, die von Tél Mèlaḥ und vier anderen Orten aufgebrochen sind. Sie können nicht sagen, aus welcher Familie sie stammen, und auch nicht, „*ob sie aus* [[Yisraʾel|Yisřāʾél]] *sind*“ (*Esra* 2:59).
+Bei der Rückkehr aus [[Bavel|Bāvèl]] stellt man die Liste der Heimkehrer auf. Am Ende kommen Leute, die von Tél Mèlaḥ und vier anderen Orten aufgebrochen sind. Sie können nicht sagen, aus welcher Familie sie stammen, und auch nicht, „*ob sie aus* [[Yisraʾel|YisřāʾÉl]] *sind*“ (*Esra* 2:59).
 
-Drei Familien werden genannt: die von [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], von [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] und von [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Der Text sagt nicht, warum sie es nicht mehr wissen. Sie machen die Reise trotzdem mit den anderen.
+Drei Familien werden genannt: die von [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], von [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] und von [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Der Text sagt nicht, warum sie es nicht mehr wissen. Sie machen die Reise trotzdem mit den anderen.
 
 Man weiß nicht, wo Tél Mèlaḥ lag. Vorgeschlagen hat man das salzige Land nahe am Persischen Golf.
 
 ## Siehe auch
 
-Der andere Hügel: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Die Familien: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]].
+Der andere Hügel: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Die Familien: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der andere Hügel: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Die Familien: [[Delayah
 ## Source
 
 8528 · תֵּל מֶלַח
+
+Nature : lieu

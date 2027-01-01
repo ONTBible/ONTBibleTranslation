@@ -27,3 +27,5 @@ Hořām（荷喇¯姆）是 [[Gezer|Gèzèř]]（革择尔）的 **mèlèkh**（
 ## Source
 
 2036 · הֹרָם
+
+Nature : personne

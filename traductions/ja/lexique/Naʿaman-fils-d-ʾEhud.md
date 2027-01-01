@@ -21,7 +21,7 @@
 
 家：[[ʾEḥud|ʾÉḥūd]]（エーʿフーㇳ゙）、父かもしれません。
 
-兄弟：[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（ʿウッザーʾ）、[[ʾAḥiḥud|ʾĂḥīḥud]]（ア˘ʿヒーʿフㇳ゙）。
+兄弟：[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）、[[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]]（ʿウッザーʾ）、[[ʾAḥiḥud|ʾĂḥīḥud]]（ア˘ʿヒーʿフㇳ゙）。
 
 ## 同じ名の人
 
@@ -43,3 +43,5 @@
 — · נַעֲמָן
 
 この名を持つ人は何人もいます。5283番は、その全員に共通の番号です。
+
+Nature : personne

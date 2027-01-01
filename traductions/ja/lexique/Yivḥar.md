@@ -22,7 +22,7 @@
 
 家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、[[Nefeg-fils-de-Dawid|Nèfèg]]（ネフェㇰ゙）、ほか。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 ## Source
 
 2984 · יִבְחָר
+
+Nature : personne

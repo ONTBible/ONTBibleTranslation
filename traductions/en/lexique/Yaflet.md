@@ -39,3 +39,5 @@ Children: [[Pasakh|Pāsakh]], [[Bimhal|Bimhāl]] and [[ʿAshwat|ʿAshwāth]].
 ## Source
 
 3310 · יַפְלֵט
+
+Nature : personne

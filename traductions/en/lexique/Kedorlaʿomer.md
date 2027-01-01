@@ -39,3 +39,5 @@ The towns he ruled: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|
 ## Source
 
 3540 · כְּדָרְלָעֹמֶר
+
+Nature : personne

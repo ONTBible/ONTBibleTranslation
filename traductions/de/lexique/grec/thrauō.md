@@ -11,7 +11,7 @@
 
 Ein Stein, der zersplittert, ein gebrochener Vogelflügel: (*thrauō* / θραύω) heißt in Stücke brechen. Die Griechen sagen es auch von der Hoffnung oder vom Mut.
 
-In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]], dass er gesandt ist, „*die* tethrausmenous *in die Freiheit zu entlassen*“ (*Lukas* 4:18), also die, die man zerbrochen hat. Diese Worte kommen aus *Jesaja* 58:6. Im Hebräischen steht dort *řətsūtsīm*, „die Zerschlagenen“, und der Vers spricht davon, Fesseln zu lösen und das Joch zu zerbrechen.
+In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Rolle von [[Yeshaʿyahu|YəshaʿYāhū]], dass er gesandt ist, „*die* tethrausmenous *in die Freiheit zu entlassen*“ (*Lukas* 4:18), also die, die man zerbrochen hat. Diese Worte kommen aus *Jesaja* 58:6. Im Hebräischen steht dort *řətsūtsīm*, „die Zerschlagenen“, und der Vers spricht davon, Fesseln zu lösen und das Joch zu zerbrechen.
 
 ## Woher wir das wissen
 

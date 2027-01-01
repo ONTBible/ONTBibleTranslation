@@ -39,3 +39,5 @@ Two other people bear it.
 — · בֶּלַע
 
 Several people bear this name; the number 1106 belongs to all of them.
+
+Nature : personne

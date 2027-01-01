@@ -18,7 +18,7 @@ La mejor manera de saber lo que dice ==řādāh== (*řādāh* / רָדָה) es m
 
 ## Un verbo de amo y de rey
 
-Es una palabra fuerte, y no hay que suavizarla. [[Shelomoh|Shəlomoh]] *řādāh* sobre todos los reyes de un lado del Río (*1 Reyes* 5:4 (4:24)). Tres mil trescientos capataces *řādāh* al pueblo que labra las piedras del Templo (*1 Reyes* 5:30 (5:16)). Cuando [[Yisraʾel|Yisřāʾél]] se extravía, son sus enemigos los que lo *řādāh* (*Levítico* 26:17).
+Es una palabra fuerte, y no hay que suavizarla. [[Shelomoh|Shəlomoh]] *řādāh* sobre todos los reyes de un lado del Río (*1 Reyes* 5:4 (4:24)). Tres mil trescientos capataces *řādāh* al pueblo que labra las piedras del Templo (*1 Reyes* 5:30 (5:16)). Cuando [[Yisraʾel|YisřāʾÉl]] se extravía, son sus enemigos los que lo *řādāh* (*Levítico* 26:17).
 
 La palabra dice, pues, ==una autoridad de verdad, que se hace obedecer==. Todavía no dice si es buena.
 
@@ -26,7 +26,7 @@ La palabra dice, pues, ==una autoridad de verdad, que se hace obedecer==. Todav�
 
 Al verbo lo juzga la frase que lo rodea. Un hermano ha caído en la miseria y se vende a ti. Va a trabajar a tus órdenes. Pero: «*no lo ==řādāh== con brutalidad, temerás a tu* **ʾĔlohīm**» (*Levítico* 25:43). La misma prohibición vuelve tres veces en el capítulo.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] retoma esas palabras contra los pastores de [[Yisraʾel|Yisřāʾél]], es decir, sus jefes. A la oveja débil no la fortalecieron; a la enferma no la cuidaron; a la perdida no la buscaron. «*Ustedes las ==řādāh== por la fuerza y con brutalidad*» (*Ezequiel* 34:4).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] retoma esas palabras contra los pastores de [[Yisraʾel|YisřāʾÉl]], es decir, sus jefes. A la oveja débil no la fortalecieron; a la enferma no la cuidaron; a la perdida no la buscaron. «*Ustedes las ==řādāh== por la fuerza y con brutalidad*» (*Ezequiel* 34:4).
 
 El Salmo 72 muestra la otra cara. Le desea al rey que *řādāh* «*de un mar al otro*», y dice por qué: ==«*porque libra al pobre que grita*»== (*Salmos* 72:8, 12).
 

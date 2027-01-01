@@ -18,13 +18,13 @@ La palabra no dice lo grande que es el dominio. En la misma frase, [[Malki-tsede
 
 ### El **mèlèkh**
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo usa más de dos mil veces, y casi siempre para (**mèlèkh** / מֶלֶךְ | *basileus* / βασιλεύς): 2144 de los 2213 usos comparados. ==Pocas palabras se corresponden tan bien de una lengua a otra.== Quien leía *basileus* en esos rollos encontraba allí a [[Dawid|Dāwid]], pero también a **YHWH**. [[Yeshaʿyahu|Yəshaʿyāhū]] exclama: «*mis ojos han visto al* **mèlèkh**, **YHWH**» de los ejércitos (*Isaías* 6:5).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo usa más de dos mil veces, y casi siempre para (**mèlèkh** / מֶלֶךְ | *basileus* / βασιλεύς): 2144 de los 2213 usos comparados. ==Pocas palabras se corresponden tan bien de una lengua a otra.== Quien leía *basileus* en esos rollos encontraba allí a [[Dawid|Dāwid]], pero también a **YHWH**. [[Yeshaʿyahu|YəshaʿYāhū]] exclama: «*mis ojos han visto al* **mèlèkh**, **YHWH**» de los ejércitos (*Isaías* 6:5).
 
 Los dos usos pasan a los escritos griegos. [[Yerushalayim|Yəřūshālayim]] es «*la ciudad del gran* basileōs» (*Mateo* 5:35).
 
 ### El título en la cruz
 
-[[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] le dice a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*tú eres* basileus *de* [[Yisraʾel|Yisřāʾél]]» (*Juan* 1:49). El mismo título vuelve ante [[Pilatos]], que pregunta: «*¿Eres tú el* basileus *de los* [[Ioudaioi|Yəhūdīm]]*?*» Él responde: «*Tú lo dices*» (*Mateo* 27:11).
+[[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] le dice a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*tú eres* basileus *de* [[Yisraʾel|YisřāʾÉl]]» (*Juan* 1:49). El mismo título vuelve ante [[Pilatos]], que pregunta: «*¿Eres tú el* basileus *de los* [[Ioudaioi|Yəhūdīm]]*?*» Él responde: «*Tú lo dices*» (*Mateo* 27:11).
 
 Cuando [[Pilatos]] pregunta si debe crucificar al rey de ellos, los jefes de los **kohănīm** responden: «*No tenemos más* basilea *que* Kaisar» (*Juan* 19:15). [[Pilatos]] manda poner en la cruz un letrero: «[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *el Nazoreo, el* basileus *de los* [[Ioudaioi|Yəhūdīm]]» (*Juan* 19:19).
 

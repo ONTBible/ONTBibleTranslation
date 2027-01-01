@@ -49,3 +49,5 @@ La otra asamblea sin reproche: [[Filadelfeia]]. La ciudad anterior en la lista: 
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

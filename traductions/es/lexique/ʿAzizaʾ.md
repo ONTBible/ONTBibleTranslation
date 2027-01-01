@@ -24,3 +24,5 @@ Es el noveno mes, en plena estación de las lluvias. Todos los hombres tienen tr
 ## Source
 
 5819 · עֲזִיזָא
+
+Nature : personne

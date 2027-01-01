@@ -30,7 +30,7 @@ Trotzdem nennt ihn *Matthäus* gleich nach ihm, in der Liste, die von [[ʾAvraha
 
 Das Haus: [[Zerubbavel|Zəřubbāvèl]], der Vater.
 
-Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] und [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
+Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] und [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
 
 Der Sohn: [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]].
 
@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 G10 · Ἀβιούδ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

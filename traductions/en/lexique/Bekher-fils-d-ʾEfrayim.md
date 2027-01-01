@@ -40,3 +40,5 @@ One other person bears it.
 — · בֶּכֶר
 
 Several people bear this name; the number 1071 belongs to all of them.
+
+Nature : personne

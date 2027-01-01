@@ -26,7 +26,7 @@ Das Wort *ʿèřès* nennt das Lager, auf dem man schläft. Manche sehen darin =
 
 ## Die Schlacht und die Erinnerung
 
-ʿŌg zieht mit seinem ganzen Volk [[Yisraʾel|Yisřāʾél]] entgegen, nach [[ʾÈdřèʿī]]. Und **YHWH** sagt zu [[Mosheh|Moshèh]]: „*fürchte ihn nicht, denn ich habe ihn in deine Hand gegeben*“ (*Numeri* 21:34). Man schlägt ihn, seine Söhne und sein ganzes Volk, ==ohne ihm einen Überlebenden zu lassen==. Die sechzig Städte seiner **mamlākhāh**, mit hohen Mauern, werden eingenommen (*Deuteronomium* 3:3-5).
+ʿŌg zieht mit seinem ganzen Volk [[Yisraʾel|YisřāʾÉl]] entgegen, nach [[ʾÈdřèʿī]]. Und **YHWH** sagt zu [[Mosheh|Moshèh]]: „*fürchte ihn nicht, denn ich habe ihn in deine Hand gegeben*“ (*Numeri* 21:34). Man schlägt ihn, seine Söhne und sein ganzes Volk, ==ohne ihm einen Überlebenden zu lassen==. Die sechzig Städte seiner **mamlākhāh**, mit hohen Mauern, werden eingenommen (*Deuteronomium* 3:3-5).
 
 Dann wird der Name zu ==einem Kehrreim==. [[Siḥon|Sīḥōn]] und ʿŌg, fast immer zusammen, werden beide zu den [[ʾĔmořī]] gezählt: [[Řāḥāv]] nennt sie in [[Yeriḥo|Yəřīḥō]], um zu sagen, was das Land gehört hat (*Josua* 2:10), die Leute von [[Givʿon|Givʿōn]], um ihre Angst zu erklären (*Josua* 9:10). Und das Loblied bewahrt sie: „*und ʿŌg,* **mèlèkh** *des [[Bashan|Bāshān]] — denn* **lə-ʿolām** *währt sein* **ḥèsèd**“ (*Psalmen* 136:20).
 
@@ -57,3 +57,5 @@ Die sich an ihn erinnern: [[Řāḥāv]]. Der Verwalter, der sein früheres Land
 ## Source
 
 5747 · עוֹג
+
+Nature : personne

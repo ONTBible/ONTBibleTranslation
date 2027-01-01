@@ -30,3 +30,5 @@ Son fils : [[ʾAḥiʾam|ʾĂḥīʾām]].
 ## Source
 
 8325 · שָׁרָר
+
+Nature : personne

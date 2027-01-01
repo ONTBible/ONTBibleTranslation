@@ -31,3 +31,5 @@
 ## Source
 
 3040 · יְדִידָה
+
+Nature : personne

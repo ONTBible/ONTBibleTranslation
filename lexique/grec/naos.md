@@ -10,9 +10,9 @@
 
 ### La maison dans l'enceinte
 
-Le temple de [[Yerushalayim|Yəřūshālayim]] avait des cours où la foule circulait : tout cet ensemble est l'*hieron*. Au milieu se dressait le bâtiment lui-même, le (*naos* / ναός). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y entre pour brûler l'encens. Dehors, « *le peuple attendait* […] *et l'on s'étonnait qu'il tarde dans le* naō » (*Luc* 1:21).
+Le temple de [[Yerushalayim|Yəřūshālayim]] avait des cours où la foule circulait : tout cet ensemble est l'*hieron*. Au milieu se dressait le bâtiment lui-même, le (*naos* / ναός). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y entre pour brûler l'encens. Dehors, « *le peuple attendait* […] *et l'on s'étonnait qu'il tarde dans le* naō » (*Luc* 1:21).
 
-Le français dit « temple » dans les deux cas. On rattache *naos* à *naiō*, « habiter » : ce serait la demeure du dieu. Chez les Grecs, c'est là que se trouve son image. Le mot peut être minuscule. À [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des *naous* d'[[Artemis|Artémis]] en argent (*Actes* 19:24).
+Le français dit « temple » dans les deux cas. On rattache *naos* à *naiō*, « habiter » : ce serait la demeure du dieu. Chez les Grecs, c'est là que se trouve son image. Le mot peut être minuscule. À [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des *naous* d'[[Artemis|Artemis]] en argent (*Actes* 19:24).
 
 ### Le *hékhāl*
 

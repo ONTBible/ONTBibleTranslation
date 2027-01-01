@@ -21,7 +21,7 @@ Los [[Pelishtim|Pəlishtīm]] suben a buscarlo. Entonces tres mil hombres de [[Y
 
 Una ciudad del mismo nombre se nombra entre [[Beit-Leḥem|Béth Lèḥèm]] y [[Teqoaʿ|Təqōaʿ]]. El rey [[Reḥavʿam|Řəḥavʿām]] la fortifica (*2 Crónicas* 11:6). Hay allí buenos manantiales. La peña de [[Shimshon|Shimshōn]] estaba quizá muy cerca, quizá más a occidente: no se sabe.
 
-*1 Crónicas* 4:3 habla del «*padre de ʿÉtām*»: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] y su hermana [[ha-Tslelponi|ha-Tslèlpōnī]] están vinculados a este lugar.
+*1 Crónicas* 4:3 habla del «*padre de ʿÉtām*»: [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] y su hermana [[ha-Tslelponi|ha-Tslèlpōnī]] están vinculados a este lugar.
 
 Una aldea de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], más al mediodía, se llama también ʿÉtām (*1 Crónicas* 4:32).
 
@@ -38,3 +38,5 @@ El que se esconde allí: [[Shimshon|Shimshōn]]. El que la fortifica: [[Reḥav�
 ## Source
 
 5862 · עֵיטָם
+
+Nature : lieu

@@ -17,7 +17,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] et [[Yehonatan|Yəhōnāthān]] sont morts. Il reste un petit-fils, [[Mefivoshet|Məfīvoshèth]], infirme des deux pieds. Quand un roi prend le trône, la famille de l'ancien roi a tout à craindre. Il vit donc loin, à Lō Dəvāř, dans la maison de [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]].
 
-[[Dawid|Dāwid]] demande s'il reste quelqu'un de cette maison. [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], à Lō Dəvāř* » (*2 Samuel* 9:4). [[Dawid|Dāwid]] l'envoie chercher. ==Du lieu qui s'appelle « rien », il passe à la table du roi.==
+[[Dawid|Dāwid]] demande s'il reste quelqu'un de cette maison. [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], à Lō Dəvāř* » (*2 Samuel* 9:4). [[Dawid|Dāwid]] l'envoie chercher. ==Du lieu qui s'appelle « rien », il passe à la table du roi.==
 
 ## Le même homme ouvre sa porte
 
@@ -39,3 +39,5 @@ Des années après, c'est [[Dawid|Dāwid]] qui fuit. À [[Maḥanayim|Maḥănay
 ## Source
 
 3810 · לֹא דְבָר
+
+Nature : lieu

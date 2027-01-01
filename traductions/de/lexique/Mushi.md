@@ -37,7 +37,7 @@ Einer der Nachkommen von Mūshī singt vor dem Zelt von **YHWH**: [[ʾEtan-fils-
 
 Das Haus: [[Merari|Məřāřī]], der Vater.
 
-Die Brüder: [[Maḥli-fils-de-Merari|Maḥlī]] und [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Die Brüder: [[Maḥli-fils-de-Merari|Maḥlī]] und [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Die Kinder: [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř]] und [[Yerimot-fils-de-Mushi|Yəřīmōth]].
 
@@ -50,3 +50,5 @@ Die Kinder: [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

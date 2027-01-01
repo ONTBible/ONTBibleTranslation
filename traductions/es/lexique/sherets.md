@@ -36,7 +36,7 @@ Sigue el verbo, que va lejos.
 
 - El río de [[Mitsrayim|Mitsřayim]] «*pululará de ranas*», hasta en la cama de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Éxodo* 7:28 (8:3)).
 - Después de las aguas, **ʾĔlohīm** se lo dice a unos hombres, a [[Noaḥ]] y a sus hijos: «*pululen sobre la **ʾèřèts***» (*Génesis* 9:7).
-- Y con él se abre el *Éxodo*. Los hijos de [[Yisraʾel|Yisřāʾél]] «*fructificaron, pulularon, se hicieron numerosos*», tanto que «*la **ʾèřèts** se llenó de ellos*» (*Éxodo* 1:7).
+- Y con él se abre el *Éxodo*. Los hijos de [[Yisraʾel|YisřāʾÉl]] «*fructificaron, pulularon, se hicieron numerosos*», tanto que «*la **ʾèřèts** se llenó de ellos*» (*Éxodo* 1:7).
 
 En español, decir que la gente pulula suena a desprecio. Aquí no. Fructificar, hacerse numerosos, llenar: son las palabras del quinto día. ==Un pueblo se pone a crecer como las aguas del comienzo.==
 

@@ -11,7 +11,7 @@
 
 (*Heineken* / εἵνεκεν) es otra forma de *heneken*, «a causa de», «con vistas a». El sentido no cambia. Esta forma más larga viene del jonio, un habla griega, y de los poetas. La palabra se coloca a menudo después de lo que rige, como si se dijera «de eso a causa».
 
-En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*La* **Řūaḥ** *de* **YHWH** *está sobre mí,* hou heineken *me ungió*» (*Lucas* 4:18). Palabra por palabra: «a causa de lo cual». El hebreo tiene *yaʿan* (יַעַן), «porque» (*Isaías* 61:1). Se puede entender, pues: la **Řūaḥ** está sobre mí, porque me ungió.
+En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|YəshaʿYāhū]]: «*La* **Řūaḥ** *de* **YHWH** *está sobre mí,* hou heineken *me ungió*» (*Lucas* 4:18). Palabra por palabra: «a causa de lo cual». El hebreo tiene *yaʿan* (יַעַן), «porque» (*Isaías* 61:1). Se puede entender, pues: la **Řūaḥ** está sobre mí, porque me ungió.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] la usa una vez, a propósito de dos **kāvōd**. Lo que tenía la primera ya no la tiene, en ese aspecto, «heineken *de la* **kāvōd** *que sobrepasa*» (*2 Corintios* 3:10).
 

@@ -27,3 +27,5 @@ Einen Vater gibt man ihm nicht. In *1. Chronik* 1:51 ist sein Name mit den Buchs
 ## Source
 
 5933 · עַלְוָה
+
+Nature : personne

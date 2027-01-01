@@ -1,4 +1,4 @@
-# ʾĂḥī, hijo de ʿAvdīʾél
+# ʾĂḥī, hijo de ʿAvdīʾÉl
 
 ## Pronunciación
 
@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*ʾĂḥī* / אֲחִי). El nombre viene de *ʾāḥ*, «hermano». Quizá sea una forma corta de ʾĂḥiyyāh, «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂḥī* / אֲחִי). El nombre viene de *ʾāḥ*, «hermano». Quizá sea una forma corta de ʾĂḥiYYāh, «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Jefe de familia
 
@@ -19,7 +19,7 @@ Conduce, pues, una gran familia. No se sabe si es la de [[ʾAviḥayil-fils-de-�
 
 ## Ver también
 
-Su casa: [[ʿAvdiʾel|ʿAvdīʾél]], su padre.
+Su casa: [[ʿAvdiʾel|ʿAvdīʾÉl]], su padre.
 
 ## El mismo nombre
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · אֲחִי
 
 Varias personas llevan este nombre; el número 277 es el de todas ellas.
+
+Nature : personne

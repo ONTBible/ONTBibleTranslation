@@ -13,7 +13,7 @@
 
 *Luc* ouvre son livre en parlant des « pragmata *accomplis parmi nous* » (*Luc* 1:1). Le (*pragma* / πρᾶγμα) vient du verbe *prassō*, « faire » : c'est la chose faite, puis toute chose, toute affaire dont on s'occupe. Les Grecs l'opposaient au mot : d'un côté le nom, de l'autre la chose réelle.
 
-[[Kefaʾ|Kéfāʾ]] demande à [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], qui a gardé pour lui une part du prix de son champ : « *pourquoi as-tu mis dans ton* **lév** *ce* pragma *?* » (*Actes* 5:4).
+[[Kefaʾ|Kéfāʾ]] demande à [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], qui a gardé pour lui une part du prix de son champ : « *pourquoi as-tu mis dans ton* **lév** *ce* pragma *?* » (*Actes* 5:4).
 
 ### Le mot et la chose
 

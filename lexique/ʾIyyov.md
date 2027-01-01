@@ -18,7 +18,7 @@
 
 L'ONT ne choisit pas.
 
-## Un homme qui n'est pas de Yisřāʾél
+## Un homme qui n'est pas de YisřāʾÉl
 
 « *Il y avait un **ʾīsh** au pays d'[[ʿOuts|ʿŪts]] ; son **shém** était ʾIyyōv* » (*Job* 1:1). Pas de généalogie, pas de tribu : un homme de l'orient, dans une terre que le corpus rattache à la maison de [[Shem-fils-de-Noaḥ|Shém]] par [[ʾĂřām]]. Le verset le dit ==intègre et droit==, se tenant dans la **yiřʾāh** d'**ʾĔlohīm**, et se détournant du **řaʿ**.
 
@@ -26,7 +26,7 @@ L'ONT ne choisit pas.
 
 Le livre ouvre sur le conseil d'en haut. **ha-sātān** y pose une question, et ce n'est pas *pourquoi souffre-t-il ?* — c'est : « *est-ce pour rien qu'ʾIyyōv se tient dans la **yiřʾāh** d'**ʾĔlohīm** ?* » (*ha-ḥinnām yāřéʾ ʾIyyōv ʾĔlohīm*, *Job* 1:9). ==Est-ce gratuit ?==
 
-Tout ce qu'il a lui est ôté : les troupeaux, les serviteurs, les fils, puis son propre **bāsāř**, couvert d'ulcères de la plante des pieds au sommet de la tête. Trois amis viennent, s'assoient à terre avec lui, et se taisent sept jours. Puis ils parlent — et pendant des chapitres, ils lui expliquent pourquoi il souffre. ʾIyyōv ne se tait pas. Il refuse leurs explications, et ==il veut plaider devant **ʾÉl** lui-même== : « *c'est à Shadday que je veux parler* » (*Job* 13:3).
+Tout ce qu'il a lui est ôté : les troupeaux, les serviteurs, les fils, puis son propre **bāsāř**, couvert d'ulcères de la plante des pieds au sommet de la tête. Trois amis viennent, s'assoient à terre avec lui, et se taisent sept jours. Puis ils parlent — et pendant des chapitres, ils lui expliquent pourquoi il souffre. ʾIyyōv ne se tait pas. Il refuse leurs explications, et ==il veut plaider devant **ʾÉl** lui-même== : « *c'est à* **Shadday** *que je veux parler* » (*Job* 13:3).
 
 ## La réponse
 
@@ -34,7 +34,7 @@ Tout ce qu'il a lui est ôté : les troupeaux, les serviteurs, les fils, puis so
 
 ## Ce que les autres livres en gardent
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] le nomme avec [[Noaḥ]] et [[Daniyyeʾl|Danʾel]] — trois hommes qui, au milieu d'un pays condamné, ne sauveraient qu'eux-mêmes par leur **tsədāqāh** (*Ézéchiel* 14:14, 20). Le second est écrit sans *yod* (דנאל) : le texte ne dit pas si c'est le [[Dāniyyéʾl]] de l'exil.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] le nomme avec [[Noaḥ]] et [[Daniyyeʾl|Danʾel]] — trois hommes qui, au milieu d'un pays condamné, ne sauveraient qu'eux-mêmes par leur **tsədāqāh** (*Ézéchiel* 14:14, 20). Le second est écrit sans *yod* (דנאל) : le texte ne dit pas si c'est le [[DāniyyÉʾl]] de l'exil.
 
 *Jacques* 5:11 rappelle ==l'endurance d'ʾIyyōv== — en grec *hupomonē* (ὑπομονή), le fait de ==demeurer dessous==.
 
@@ -68,3 +68,5 @@ Ce que son livre touche : **ha-sātān**, la **yiřʾāh**, la **tsədāqāh**.
 
 347 · אִיּוֹב
 G2492 · Ἰώβ
+
+Nature : personne

@@ -25,7 +25,7 @@ La seconde est celle des *Juges*. Elle ==siège sous un palmier== — le palmier
 
 ## Ce que le texte en fait
 
-Le verset qui la présente empile ses titres : *ʾishshāh nəvīʾāh*, une **ʾishshāh** qui est **nāvīʾ** — le mot porte ici sa forme féminine ; *ʾéshèth* [[Lappidot|Lappīdōth]] ; ==elle exerce la fonction de **shofét**== sur [[Yisřāʾél]] en ce temps-là. Et les fils de [[Yisřāʾél]] ==montent vers elle pour le **mishpāt**== (*Juges* 4:4-5).
+Le verset qui la présente empile ses titres : *ʾishshāh nəvīʾāh*, une **ʾishshāh** qui est **nāvīʾ** — le mot porte ici sa forme féminine ; *ʾéshèth* [[Lappidot|Lappīdōth]] ; ==elle exerce la fonction de **shofét**== sur [[YisřāʾÉl]] en ce temps-là. Et les fils de [[YisřāʾÉl]] ==montent vers elle pour le **mishpāt**== (*Juges* 4:4-5).
 
 Elle ne combat pas. Elle ==convoque== : elle envoie chercher [[Baraq|Bāřāq]] et lui transmet l'ordre de **YHWH**. Il répond : si tu viens avec moi, j'irai. Elle vient — et elle lui annonce que l'honneur de la route ne sera pas pour lui, ==car **YHWH** vendra Sisera dans la main d'une **ʾishshāh**== (*Juges* 4:8-9).
 
@@ -35,7 +35,7 @@ On croirait qu'elle parle d'elle-même. Ce sera [[Yaʿel|Yāʿél]], sous une te
 
 *Juges* 5 est le chant qu'elle chante avec [[Baraq|Bāřāq]]. Les rois de [[Kenaʿan|Kənaʿan]] y combattent à [[Taʿnakh]], ==près des eaux de [[Megiddo|Məgiddō]]== ; les étoiles combattent de leurs chemins ; le torrent de [[Qishon|Qīshōn]] balaie l'ennemi.
 
-Le chant la nomme : *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|Yisřāʾél]]* — le verbe est **qūm**, se lever, tenir debout. La forme en *-tī* est d'ordinaire la première personne : ==je me suis levée, moi, Dəvōřāh, mère en [[Yisřāʾél]]==. Rashi la lit ainsi. Mais l'hébreu garde parfois un vieux *-tī* pour dire « tu » à une femme : ==tu t'es levée==, dirait alors le chant à celle qu'il vient d'appeler. La Septante, elle, dit « elle s'est levée ». Le verset (5:7) se lit des deux façons.
+Le chant la nomme : *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|YisřāʾÉl]]* — le verbe est **qūm**, se lever, tenir debout. La forme en *-tī* est d'ordinaire la première personne : ==je me suis levée, moi, Dəvōřāh, mère en [[YisřāʾÉl]]==. Rashi la lit ainsi. Mais l'hébreu garde parfois un vieux *-tī* pour dire « tu » à une femme : ==tu t'es levée==, dirait alors le chant à celle qu'il vient d'appeler. La Septante, elle, dit « elle s'est levée ». Le verset (5:7) se lit des deux façons.
 
 Puis le pays demeure en repos quarante ans (*Juges* 5:31).
 
@@ -63,3 +63,5 @@ Une autre personne le porte.
 — · דְּבוֹרָה
 
 Plusieurs personnes portent ce nom ; le numéro 1683 est le leur à toutes.
+
+Nature : personne

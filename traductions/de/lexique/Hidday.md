@@ -26,3 +26,5 @@ Die andere Liste schreibt *Ḥūřay* statt Hidday (*1. Chronik* 11:32). Der Ort
 ## Source
 
 1914 · הִדַּי
+
+Nature : personne

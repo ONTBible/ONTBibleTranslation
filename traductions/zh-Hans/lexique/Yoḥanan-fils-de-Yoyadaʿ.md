@@ -37,12 +37,12 @@
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|kohén gādōl（科亥恩·加¯多¯勒）家族的 Yōḥānān（约¯海¯纳¯恩）]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（约¯海¯纳¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（约¯海¯纳¯恩），Rēsa（唻¯萨）的儿子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（约¯海¯纳¯恩），Zavday（扎弗达伊）的儿子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（约¯海¯纳¯恩），ha-Qātān（哈-喀¯塔¯恩）的儿子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（约¯海¯纳¯恩），Gād（加¯德）的第八位首领]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（约¯海¯纳¯恩），Kéfāʾ（凯法¯′）的父亲]]
 
@@ -58,3 +58,5 @@
 — · יוֹחָנָן
 
 叫这个名字的不止一个人；编号 3110 是他们共用的。
+
+Nature : personne

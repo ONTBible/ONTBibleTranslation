@@ -14,7 +14,7 @@ One and ten, *hen* and *deka*: (*hendeka* / ἕνδεκα), eleven. Greek welds 
 
 In the *Bəřīth Ḥădāshāh*, this number counts only one thing: the disciples, once [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] is gone. There used to be twelve of them. Now “*the* hendeka *disciples*” go to [[Galil|Gālīl]] (*Matthew* 28:16). People even say “the Eleven” and nothing more: the women back from the tomb tell everything “*to the* hendeka *and to all the others*” (*Luke* 24:9).
 
-The gap is filled soon after. The lot falls on [[Mattityah-choisi-par-le-sort|Mattithyāh]], “*and he was counted with the* hendeka **shəlīḥīm**” (*Acts of the Apostles* 1:26).
+The gap is filled soon after. The lot falls on [[Mattityah-choisi-par-le-sort|MattithYāh]], “*and he was counted with the* hendeka **shəlīḥīm**” (*Acts of the Apostles* 1:26).
 
 In [[Athenai|Athēnai]] too, “the Eleven” was a title: it belonged to the magistrates in charge of policing.
 

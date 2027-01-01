@@ -39,3 +39,5 @@ Sein Sohn in der Liste: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]. Der Mann der
 — · Ἀδμίν
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : personne

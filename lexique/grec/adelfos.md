@@ -18,13 +18,13 @@ Le pluriel *adelfoi* peut couvrir un frère et une sœur. Quand une lettre s'adr
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque uniquement pour (*ʾāḥ* / אָח | *adelfos* / ἀδελφός) : 565 fois sur 587 emplois comparés. Or le mot hébreu porte loin. Il dit le fils de la même mère, puis le parent, puis tout homme du même peuple.
 
-*Deutéronome* 15:3 le montre : on peut réclamer sa dette à l'étranger, on la remet à son *ʾāḥ*. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de la même façon quand il pense à [[Yisraʾel|Yisřāʾél]] : « *mes* adelfoi, *mes parents selon le* **bāsāř** » (*Romains* 9:3).
+*Deutéronome* 15:3 le montre : on peut réclamer sa dette à l'étranger, on la remet à son *ʾāḥ*. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de la même façon quand il pense à [[Yisraʾel|YisřāʾÉl]] : « *mes* adelfoi, *mes parents selon le* **bāsāř** » (*Romains* 9:3).
 
 ### Ceux qui n'ont pas la même mère
 
 Les disciples s'appellent ainsi entre eux. L'usage n'est pas à eux seuls : des Grecs le disaient aussi entre membres d'un même culte, d'un même collège.
 
-Le mot peut coûter cher à dire. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] entre chez l'homme qui venait arrêter les siens, pose les mains sur lui et commence : « [[Shaʾul-de-Tarsos|Shāʾūl]], *frère* » (*Actes* 9:17). Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] renvoie [[Onesimos|Onēsimos]] à son maître, « *non plus comme un esclave, mais mieux qu'un esclave, un* adelfos *bien-aimé* » (*Philémon* 1:16).
+Le mot peut coûter cher à dire. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] entre chez l'homme qui venait arrêter les siens, pose les mains sur lui et commence : « [[Shaʾul-de-Tarsos|Shāʾūl]], *frère* » (*Actes* 9:17). Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] renvoie [[Onesimos|Onēsimos]] à son maître, « *non plus comme un esclave, mais mieux qu'un esclave, un* adelfos *bien-aimé* » (*Philémon* 1:16).
 
 ### Frères ou cousins ?
 

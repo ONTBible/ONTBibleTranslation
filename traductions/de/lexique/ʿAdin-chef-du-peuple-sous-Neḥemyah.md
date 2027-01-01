@@ -1,4 +1,4 @@
-# ʿĀdīn, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʿĀdīn, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · עָדִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 5720 gehört ihnen allen.
+
+Nature : personne

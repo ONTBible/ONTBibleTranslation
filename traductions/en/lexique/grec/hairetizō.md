@@ -11,7 +11,7 @@
 
 To choose someone, and take him as your own: (*hairetizō* / αἱρετίζω) is a close relative of *haireomai*, “choose”.
 
-*Matthew* 12:18 is its only use here. The story quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Look, my servant, whom I* hēretisa, *my beloved, in whom my* **nèfèsh** *has taken pleasure*”. The Hebrew of *Isaiah* 42:1 says first “*I hold him*”, then “*my chosen one*”.
+*Matthew* 12:18 is its only use here. The story quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Look, my servant, whom I* hēretisa, *my beloved, in whom my* **nèfèsh** *has taken pleasure*”. The Hebrew of *Isaiah* 42:1 says first “*I hold him*”, then “*my chosen one*”.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the verb most often stands for (*bāḥař* / בָּחַר | *hairetizō* / αἱρετίζω), “choose”: in 11 of the 17 uses compared. The “chosen one” of *Isaiah* belongs to that family.
 

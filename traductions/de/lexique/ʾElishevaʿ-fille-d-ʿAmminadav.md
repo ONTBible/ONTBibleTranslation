@@ -26,7 +26,7 @@ Sie hat ==nur einen Vers== im ganzen hebräischen Text (*Exodus* 6:23). Aber die
 
 ## Eine andere Frau eines kohén, und derselbe Name
 
-Derselbe **shém** erscheint in den Bəsōřōth wieder, und er erscheint ==bei einer ihrer Töchter==. *Lukas* 1:5 stellt die Frau von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], einem **kohén**, so vor, dass sie selbst „*von den Töchtern von [[ʾAharon|ʾAhăřon]]*“ ist — und sie heißt ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==Die erste Frau eines **kohén** und die Mutter von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] tragen denselben Namen==, und die zweite stammt von der ersten ab. Auch auf Griechisch ist es ein einziger Name: Die Septuaginta schreibt *Elisabeth* für die erste und [[Loukas|Lūqās]] *Elisabet* für die zweite.
+Derselbe **shém** erscheint in den Bəsōřōth wieder, und er erscheint ==bei einer ihrer Töchter==. *Lukas* 1:5 stellt die Frau von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], einem **kohén**, so vor, dass sie selbst „*von den Töchtern von [[ʾAharon|ʾAhăřon]]*“ ist — und sie heißt ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==Die erste Frau eines **kohén** und die Mutter von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] tragen denselben Namen==, und die zweite stammt von der ersten ab. Auch auf Griechisch ist es ein einziger Name: Die Septuaginta schreibt *Elisabeth* für die erste und [[Loukas|Lūqās]] *Elisabet* für die zweite.
 
 Zwischen den beiden nennt *2. Könige* 11:2 [[Yehoshevaʿ|Yəhōshèvaʿ]] — ==**YHWH** ist Schwur== —, und *2. Chronik* 22:11, das ihren Namen [[Yehoshevaʿ|Yəhōshavʿath]] schreibt, nennt sie die Frau eines anderen **kohén**, [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]. Sie ist es, die das Kind [[Yoʾash|Yōʾāsh]] versteckt, als man die königliche Nachkommenschaft umbringt. ==Wieder eine Frau eines **kohén**, und wieder ein Kind, das sie behütet.== Der Text verbindet diese Frauen nicht; er gibt ihnen ähnliche Namen.
 
@@ -55,3 +55,5 @@ Eine weitere Person trägt ihn.
 — · אֱלִישֶׁבַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 472 gehört ihnen allen.
+
+Nature : personne

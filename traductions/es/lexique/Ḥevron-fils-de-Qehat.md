@@ -17,17 +17,17 @@
 
 Ḥèvřōn es el tercer hijo de [[Qehat|Qəhāth]] (*Éxodo* 6:18). El libro del *Éxodo* cita después a los hijos de sus tres hermanos. Para él, nada.
 
-Sin embargo, tiene descendientes. En el desierto, «*la familia del Ḥèvřōnī*» es una de las cuatro que llevan los objetos más preciosos de la tienda de **YHWH** (*Números* 3:27-31). Y en una lista del tiempo de [[Dawid|Dāwid]] se le dan por fin cuatro nombres como hijos, el primero de ellos [[Yeriyyahu|Yəřiyyāhū]] (*1 Crónicas* 23:19). Visto el número de años, son más bien descendientes lejanos.
+Sin embargo, tiene descendientes. En el desierto, «*la familia del Ḥèvřōnī*» es una de las cuatro que llevan los objetos más preciosos de la tienda de **YHWH** (*Números* 3:27-31). Y en una lista del tiempo de [[Dawid|Dāwid]] se le dan por fin cuatro nombres como hijos, el primero de ellos [[Yeriyyahu|YəřiYYāhū]] (*1 Crónicas* 23:19). Visto el número de años, son más bien descendientes lejanos.
 
 ## Llevar el arca a Yəřūshālayim
 
 [[Dawid|Dāwid]] quiere hacer subir a su casa el arca de **YHWH**. Una primera vez la habían transportado mal, y aquello había terminado con un muerto. Esta vez llama a aquellos cuyo trabajo es ese.
 
-La familia de Ḥèvřōn envía a [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél]], su **sař**, su jefe, con ochenta hombres (*1 Crónicas* 15:9). Forman parte de los que se preparan para llevar el arca sobre los hombros, con barras.
+La familia de Ḥèvřōn envía a [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl]], su **sař**, su jefe, con ochenta hombres (*1 Crónicas* 15:9). Forman parte de los que se preparan para llevar el arca sobre los hombros, con barras.
 
 ## A los dos lados del Yařdén
 
-Bajo [[Dawid|Dāwid]], esta familia recibe un gran poder. [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū]] y 1 700 hombres vigilan el país al occidente del río, para el trabajo de **YHWH** y para el servicio del **mèlèkh** (*1 Crónicas* 26:30).
+Bajo [[Dawid|Dāwid]], esta familia recibe un gran poder. [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū]] y 1 700 hombres vigilan el país al occidente del río, para el trabajo de **YHWH** y para el servicio del **mèlèkh** (*1 Crónicas* 26:30).
 
 El último año de su reinado, el cuadragésimo, [[Dawid|Dāwid]] manda buscar a más gente de Ḥèvřōn. Los encuentran en [[Yaʿzer|Yaʿzéř]], en el país de [[Gilʿad|Gilʿād]]. Coloca a 2 700 de ellos al oriente del río, para los asuntos de **ʾĔlohīm** y los del **mèlèkh** (*1 Crónicas* 26:31-32).
 
@@ -35,9 +35,9 @@ El último año de su reinado, el cuadragésimo, [[Dawid|Dāwid]] manda buscar a
 
 Su casa: [[Qehat|Qəhāth]], su padre.
 
-Sus hermanos: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]] y [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Sus hermanos: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]] y [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
-Sus hijos: [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] y [[Yeqamʿam|Yəqamʿām]].
+Sus hijos: [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]], [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]] y [[Yeqamʿam|Yəqamʿām]].
 
 ## El mismo nombre
 
@@ -56,3 +56,5 @@ Otra persona lo lleva.
 — · חֶבְרוֹן
 
 Varias personas llevan este nombre; el número 2275 es el de todas ellas.
+
+Nature : personne

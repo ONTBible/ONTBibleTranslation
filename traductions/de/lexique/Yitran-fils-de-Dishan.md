@@ -16,7 +16,7 @@
 
 Die [[Ḥorim|Ḥořī]] waren ein Volk der Berge, in sieben Sippen aufgeteilt. [[Dishan-pere-de-Ḥemdan|Dīshān]] führte eine davon. Yithřān ist der dritte seiner vier Söhne (*Genesis* 36:26; *1. Chronik* 1:41).
 
-Ein anderer [[Yitran-fils-de-Tsofaḥ|Yithřān]] findet sich in [[Yisraʾel|Yisřāʾél]], im Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1. Chronik* 7:37). Die beiden Männer haben nur den Namen gemeinsam.
+Ein anderer [[Yitran-fils-de-Tsofaḥ|Yithřān]] findet sich in [[Yisraʾel|YisřāʾÉl]], im Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1. Chronik* 7:37). Die beiden Männer haben nur den Namen gemeinsam.
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · יִתְרָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3506 gehört ihnen allen.
+
+Nature : personne

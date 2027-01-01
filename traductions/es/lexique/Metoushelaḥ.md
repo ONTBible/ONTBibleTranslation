@@ -22,7 +22,7 @@ Se propone también: ==cuando él muera, eso vendrá==, oyendo *mūth*, morir, y
 
 Novecientos sesenta y nueve años (*Génesis* 5:27). Ninguna de las edades que da la Biblia hebrea es mayor.
 
-Y esa duración no es una curiosidad: es ==un lugar en una cuenta==. Nace de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], de quien el texto no dice «*y murió*»: «*ya no estuvo, porque **ʾĔlohīm** se lo había llevado*» (*Génesis* 5:24). Solo [[ʾEliyyahu|ʾÉliyyāhū]], mucho más tarde, partirá como él, llevado vivo (*2 Reyes* 2:11). Al padre se lo llevan sin morir; el hijo es el que vive más tiempo antes de morir.
+Y esa duración no es una curiosidad: es ==un lugar en una cuenta==. Nace de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], de quien el texto no dice «*y murió*»: «*ya no estuvo, porque **ʾĔlohīm** se lo había llevado*» (*Génesis* 5:24). Solo [[ʾEliyyahu|ʾÉliYYāhū]], mucho más tarde, partirá como él, llevado vivo (*2 Reyes* 2:11). Al padre se lo llevan sin morir; el hijo es el que vive más tiempo antes de morir.
 
 Engendra a [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], que engendra a [[Noaḥ]]. Cuenta los años: 187 años hasta [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], 182 más hasta [[Noaḥ]], 600 más hasta las aguas (*Génesis* 5:25, 5:28 y 7:6). Eso suma 969. Muere ==el mismo año del **mabbūl**==. El texto no lo subraya; da los números y deja contar.
 
@@ -40,7 +40,7 @@ No se añade ninguna terminación. Nuestro «Matusalén» conserva casi entera e
 
 Su casa: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], su padre; [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], su hijo; [[Noaḥ]], su nieto.
 
-El **shém** vecino que no hay que confundir: [[Metoushaʾel|Məthūshāʾél]], de la línea de [[Qayin]] — un nombre cercano, otro linaje.
+El **shém** vecino que no hay que confundir: [[Metoushaʾel|MəthūshāʾÉl]], de la línea de [[Qayin]] — un nombre cercano, otro linaje.
 
 Lo que toca su **shém**: el **mabbūl**, cuya fecha el capítulo deja calcular, y la muerte de la que su padre escapó.
 
@@ -59,3 +59,5 @@ Məthūshèlaḥ
 
 4968 · מְתוּשֶׁלַח
 G3103 · Μαθουσαλά
+
+Nature : personne

@@ -20,7 +20,7 @@ Was gelegt ist, kann auch standhalten: „*Niemand kann ein anderes Fundament le
 
 ### Jemand auf seinem Posten
 
-Schließlich sagt man das Verb von einem Menschen, der für eine Aufgabe an seinen Platz gestellt ist. [[Shaʾul-de-Tarsos|Shāʾūl]] ist im Gefängnis und schreibt: „*Ich* keimai *zur Verteidigung der guten Nachricht*“ (*Philipper* 1:16). Und [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] sagt von dem Kind: „*Er* keitai *zum Fallen und zum Aufstehen vieler in* [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 2:34).
+Schließlich sagt man das Verb von einem Menschen, der für eine Aufgabe an seinen Platz gestellt ist. [[Shaʾul-de-Tarsos|Shāʾūl]] ist im Gefängnis und schreibt: „*Ich* keimai *zur Verteidigung der guten Nachricht*“ (*Philipper* 1:16). Und [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] sagt von dem Kind: „*Er* keitai *zum Fallen und zum Aufstehen vieler in* [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 2:34).
 
 ## Woher wir das wissen
 

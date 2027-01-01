@@ -37,3 +37,5 @@ Los que están frente a ellos: [[Hebraioi|ʿIvřīm]]. El pueblo del que sale su
 ## Source
 
 G1675 · Ἑλληνιστής
+
+Nature : peuple

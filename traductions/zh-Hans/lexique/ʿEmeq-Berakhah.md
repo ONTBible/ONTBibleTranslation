@@ -42,3 +42,5 @@
 1294 · בְּרָכָה
 
 编号 1294 也用于[[Berakhah-archer-de-Binyamin|那个弓箭手]]。
+
+Nature : lieu

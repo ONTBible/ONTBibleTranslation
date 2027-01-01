@@ -28,3 +28,5 @@ Der Gesalbte ist [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Das griechische Wort, das h
 G3773 · Οὐρβανός
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Οὐρβανός.
+
+Nature : personne

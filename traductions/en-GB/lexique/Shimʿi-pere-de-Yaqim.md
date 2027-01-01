@@ -20,7 +20,7 @@ A little higher up, it named [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], a leader of
 
 ## See also
 
-Children: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]].
+Children: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]].
 
 ## The same name
 
@@ -38,9 +38,9 @@ Children: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]]
 - [[Shimʿi-fils-de-Gog|Shimʿī, son of Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, son of Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, son of Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, son of Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, son of PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, son of Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, brother of Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, brother of KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, keeper of the vineyards of Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grandfather of Mořdŏkhay]]
 
@@ -56,3 +56,5 @@ Children: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]]
 — · שִׁמְעִי
 
 Several people bear this name; the number 8096 belongs to all of them.
+
+Nature : personne

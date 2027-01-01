@@ -35,7 +35,7 @@ El relato no cuenta su muerte. La dice una sola vez, en boca de [[Yaʿaqov-fils-
 
 ==La que él no había elegido descansa a su lado.== [[Řāḥél]] se quedó al borde del camino.
 
-De ella salen [[Lewi-fils-de-Yaʿaqov|Léwī]], de donde vendrán los **kohănīm**, y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], de donde vendrán los reyes. Los ancianos de [[Beit-Leḥem|Béth Lèḥèm]] la nombran con su hermana: «[[Raḥel|Řāḥél]] *y Léʾāh, que edificaron las dos la casa de [[Yisřāʾél]]*» (*Rut* 4:11).
+De ella salen [[Lewi-fils-de-Yaʿaqov|Léwī]], de donde vendrán los **kohănīm**, y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], de donde vendrán los reyes. Los ancianos de [[Beit-Leḥem|Béth Lèḥèm]] la nombran con su hermana: «[[Raḥel|Řāḥél]] *y Léʾāh, que edificaron las dos la casa de [[YisřāʾÉl]]*» (*Rut* 4:11).
 
 ## Ver también
 
@@ -51,3 +51,5 @@ Sus hijos: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Lewi-fils-de-Yaʿaqov|L
 ## Source
 
 3812 · לֵאָה
+
+Nature : personne

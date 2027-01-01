@@ -25,3 +25,5 @@
 ## Source
 
 3622 · כְּלוּהוּ
+
+Nature : personne

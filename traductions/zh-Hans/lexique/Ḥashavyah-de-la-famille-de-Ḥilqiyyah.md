@@ -1,4 +1,4 @@
-# Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）
+# ḤilqiYYāh（希勒季伊雅¯°）家族的 ḤăshavYāh（海˘沙弗雅¯°）
 
 ## 读音
 
@@ -11,22 +11,22 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ḤăshavYāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 快到名单末尾
 
-在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）手下，在圣所供职的每个家族都有自己的首领。[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（海˘沙弗雅¯°）带领 [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（希勒季伊雅¯°）家（*尼希米记* 12:21）。他是倒数第二个。他后面是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]（讷撒恩埃勒），名单就到这里。再过三节，又写到[[Ḥashavyah-venu-de-Kasifyaʾ|另一个 Ḥăshavyāh（海˘沙弗雅¯°）]]，不过那是 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领（*尼希米记* 12:24）。
+在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）手下，在圣所供职的每个家族都有自己的首领。[[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（海˘沙弗雅¯°）带领 [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]]（希勒季伊雅¯°）家（*尼希米记* 12:21）。他是倒数第二个。他后面是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]]（讷撒恩埃勒），名单就到这里。再过三节，又写到[[Ḥashavyah-venu-de-Kasifyaʾ|另一个 ḤăshavYāh（海˘沙弗雅¯°）]]，不过那是 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领（*尼希米记* 12:24）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh（海˘沙弗雅¯°），ʾĂmatsYāh（阿˘玛茨雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh（海˘沙弗雅¯°），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（海˘沙弗雅¯°），QəmūʾÉl（客穆¯埃勒）的儿子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · חֲשַׁבְיָה
 
 叫这个名字的不止一个人；编号 2811 是他们共用的。
+
+Nature : personne

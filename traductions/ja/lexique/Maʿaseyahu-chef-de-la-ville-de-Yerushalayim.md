@@ -1,4 +1,4 @@
-# Maʿăséyāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長
+# MaʿăséYāhū（マʿア˘セーヤーフー）、Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の町の長
 
 ## 発音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ)（マʿア˘セーヤーフー）は「Yāhūのわざ」という意味です。Yāhūは**YHWH**の短い形です。
 
 ## 銀とともに遣わされる
 
-Maʿăséyāhū（マʿア˘セーヤーフー）は「町の**sař**（サㇽ）」、つまり[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の長です。[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）は、治めて十八年目に、神殿を直そうと考えます。彼は信頼する三人の男を遣わします。書記の[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（シャーファーン）と、町の長と、記録を受け持つ[[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]（ヨーアーʿㇵ）です（*歴代誌下* 34:8）。三人は**kohén**（コヘーン）の[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）のところへ行きます。すると、民の差し出した銀は働き手たちに渡り、彼らは切り石と材木を買います（*歴代誌下* 34:9-11）。
+MaʿăséYāhū（マʿア˘セーヤーフー）は「町の**sař**（サㇽ）」、つまり[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の長です。[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）は、治めて十八年目に、神殿を直そうと考えます。彼は信頼する三人の男を遣わします。書記の[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（シャーファーン）と、町の長と、記録を受け持つ[[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]（ヨーアーʿㇵ）です（*歴代誌下* 34:8）。三人は**kohén**（コヘーン）の[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）のところへ行きます。すると、民の差し出した銀は働き手たちに渡り、彼らは切り石と材木を買います（*歴代誌下* 34:9-11）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿĂdāyāhū（ʿア˘ダーヤーフー）の息子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū（マʿア˘セーヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の役人]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū（マʿア˘セーヤーフー）、ʾĀḥāz（アーʿハーㇲ゙）の息子]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū（マʿア˘セーヤーフー）、敷居の番人Shallum（シャッル゚ㇺ）の息子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū（マʿア˘セーヤーフー）、ʿĂdāYāhū（ʿア˘ダーヤーフー）の息子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū（マʿア˘セーヤーフー）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū（マʿア˘セーヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の役人]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@ Maʿăséyāhū（マʿア˘セーヤーフー）は「町の**sař**（サㇽ�
 — · מַעֲשֵׂיָהוּ
 
 この名を持つ人は何人もいます。4641番は、その全員に共通の番号です。
+
+Nature : personne

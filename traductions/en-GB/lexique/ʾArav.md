@@ -33,3 +33,5 @@ The warrior: [[Paʿaray|Paʿăřay]]. The large neighbouring city: [[Ḥevron|�
 ## Source
 
 694 · אֲרַב
+
+Nature : lieu

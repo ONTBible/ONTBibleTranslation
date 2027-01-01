@@ -18,7 +18,7 @@ Unos enviados de [[Yerushalayim|Yəřūshālayim]] llegan ante [[Yoḥanan-fils-
 
 *Ti* hace a menudo algo más que preguntar «qué». Basta para preguntar ==por qué==. A los hombres que se han quedado mirando hacia arriba les dicen: «¿Ti *hacen ahí de pie, mirando hacia el* **shāmayim**?» (*Hechos de los Apóstoles* 1:11).
 
-Con una preposición, la pregunta se afina. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] pregunta *kata ti*, «según qué»: «*¿Según qué sabré esto? Porque yo soy viejo*» (*Lucas* 1:18).
+Con una preposición, la pregunta se afina. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] pregunta *kata ti*, «según qué»: «*¿Según qué sabré esto? Porque yo soy viejo*» (*Lucas* 1:18).
 
 ### Dos palabras hebreas
 

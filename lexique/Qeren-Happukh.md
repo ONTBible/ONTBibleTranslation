@@ -36,3 +36,5 @@ Ses sœurs : [[Yemimah|Yəmīmāh]] et [[Qetsiʿah|Qətsīʿāh]].
 ## Source
 
 7163 · קֶרֶן הַפּוּךְ
+
+Nature : personne

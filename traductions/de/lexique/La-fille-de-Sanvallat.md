@@ -6,7 +6,7 @@ Ihr Vater, [[Sanvallat]], verspottet vor dem Heer von [[Shomron|Shoməřōn]] di
 
 ## Ihr Mann wird verjagt
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der regiert, verjagt diesen Mann wegen dieser Ehe: Er meint, dass das Amt der **kohănīm** dadurch beschmutzt ist (*Nehemia* 13:28-29). Ist sie mit ihm fortgegangen? Der Text schweigt.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der regiert, verjagt diesen Mann wegen dieser Ehe: Er meint, dass das Amt der **kohănīm** dadurch beschmutzt ist (*Nehemia* 13:28-29). Ist sie mit ihm fortgegangen? Der Text schweigt.
 
 Der Historiker Josephus erzählt im ersten Jahrhundert eine ähnliche Geschichte. Die Tochter von [[Sanvallat]] heißt dort Nikasō. Aber er setzt sie etwa hundert Jahre später an, und man weiß nicht, ob es sich um dieselbe Frau handelt.
 
@@ -18,3 +18,5 @@ Der Historiker Josephus erzählt im ersten Jahrhundert eine ähnliche Geschichte
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

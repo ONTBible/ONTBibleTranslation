@@ -19,7 +19,7 @@ Mīkhāh le robó mil cien piezas de plata a su madre. Ella maldijo al ladrón d
 
 ## Un santuario en casa
 
-Mīkhāh tiene una casa de **ʾĕlohīm**, un lugar de culto propio. Fabrica un *ʾéfōd*, un objeto que sirve para consultar a Dios, y unos *tərāfīm*, figuras que se guardan en casa. Toma a uno de sus hijos como **kohén** (*Jueces* 17:5). El relato comenta: «*En aquellos días no había **mèlèkh** en [[Yisraʾel|Yisřāʾél]]; cada uno hacía lo que era recto a sus ojos*» (*Jueces* 17:6).
+Mīkhāh tiene una casa de **ʾĕlohīm**, un lugar de culto propio. Fabrica un *ʾéfōd*, un objeto que sirve para consultar a Dios, y unos *tərāfīm*, figuras que se guardan en casa. Toma a uno de sus hijos como **kohén** (*Jueces* 17:5). El relato comenta: «*En aquellos días no había **mèlèkh** en [[Yisraʾel|YisřāʾÉl]]; cada uno hacía lo que era recto a sus ojos*» (*Jueces* 17:6).
 
 Un joven de [[Lewi|Léwī]], de [[Beit-Leḥem|Béth Lèḥèm]], pasa por allí. Busca dónde instalarse. Mīkhāh le ofrece diez piezas de plata al año, ropa y comida. Está encantado: «*Ahora sé que **YHWH** me hará bien, ya que tengo al hombre de [[Lewi|Léwī]] por **kohén***» (*Jueces* 17:13).
 
@@ -44,7 +44,7 @@ Otras cuatro personas lo llevan.
 - [[Mikhah|Mīkhāh de Mōřèshèth]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh, hijo de Məfīvoshèth]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh, hijo de Shimʿī]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, hijo de ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, hijo de ʿUzzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -57,3 +57,5 @@ Otras cuatro personas lo llevan.
 — · מִיכָה
 
 Varias personas llevan este nombre; el número 4318 es el de todas ellas.
+
+Nature : personne

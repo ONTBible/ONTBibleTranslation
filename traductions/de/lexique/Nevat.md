@@ -16,13 +16,13 @@
 
 Nəvāt ist ein Mann aus [[ʾEfrayim|ʾÈfřayim]]. Er ist aus der Stadt [[Tseredah|Tsəřédāh]], oder zumindest kommt sein Sohn von dort. Als die Erzählung ihn zum ersten Mal nennt, ist seine Frau [[Tseruʿah|Tsəřūʿāh]] Witwe (*1. Könige* 11:26). Er ist also schon tot. Die Bibel erzählt nichts von ihm: keine Tat und kein Wort.
 
-Sein Sohn, [[Yarovʿam|Yāřovʿām]], arbeitet auf den Baustellen von [[Shelomoh|Shəlomoh]]. Er erhebt sich gegen ihn, dann wird er **mèlèkh** von zehn Stämmen von [[Yisraʾel|Yisřāʾél]].
+Sein Sohn, [[Yarovʿam|Yāřovʿām]], arbeitet auf den Baustellen von [[Shelomoh|Shəlomoh]]. Er erhebt sich gegen ihn, dann wird er **mèlèkh** von zehn Stämmen von [[Yisraʾel|YisřāʾÉl]].
 
 ## Ein Name in einem Satz, der wiederkehrt
 
 ==Nəvāt wird in fünfundzwanzig Versen genannt, und immer auf dieselbe Weise: „[[Yarovʿam|Yāřovʿām]]*, Sohn von Nəvāt*“.==
 
-Sein Sohn ließ zwei goldene Kälber aufstellen, in [[Bet-ʾEl|Béth ʾÉl]] und in [[Dan|Dān]], damit das Volk nicht mehr nach [[Yerushalayim|Yəřūshālayim]] ging. Die Erzählung sieht darin ein Abweichen, aus dem das Land nicht mehr herauskommen wird. Sie macht daraus einen festen Satz: „[[Yarovʿam|Yāřovʿām]]*, Sohn von Nəvāt, der [[Yisraʾel|Yisřāʾél]] **ḥātāʾ** ließ*“, der es sein Ziel verfehlen ließ (*1. Könige* 22:53 (22:52)).
+Sein Sohn ließ zwei goldene Kälber aufstellen, in [[Bet-ʾEl|Béth ʾÉl]] und in [[Dan|Dān]], damit das Volk nicht mehr nach [[Yerushalayim|Yəřūshālayim]] ging. Die Erzählung sieht darin ein Abweichen, aus dem das Land nicht mehr herauskommen wird. Sie macht daraus einen festen Satz: „[[Yarovʿam|Yāřovʿām]]*, Sohn von Nəvāt, der [[Yisraʾel|YisřāʾÉl]] **ḥātāʾ** ließ*“, der es sein Ziel verfehlen ließ (*1. Könige* 22:53 (22:52)).
 
 Man liest ihn Herrschaft für Herrschaft wieder. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] folgt diesem Weg (*1. Könige* 16:26). [[ʾAḥʾav|ʾAḥʾāv]] findet ihn noch zu kurz (*1. Könige* 16:31). Sogar [[Yehuʾ|Yéhūʾ]], der den Kult von [[Baʿal]] zerstört, behält die goldenen Kälber (*2. Könige* 10:29).
 
@@ -32,7 +32,7 @@ Das war üblich: Man rief einen Mann mit seinem Namen und dem seines Vaters. Hie
 
 ## Bis zum Ende
 
-Als das Land fällt, geht die Erzählung zur Ursache zurück. Sie nennt noch einmal den Sohn von Nəvāt (*2. Könige* 17:21). Ein Jahrhundert später zerschlägt [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** von [[Yehudah|Yəhūdāh]], den Altar, den [[Yarovʿam|Yāřovʿām]] in [[Bet-ʾEl|Béth ʾÉl]] gemacht hatte. Auch dort steht der Name von Nəvāt (*2. Könige* 23:15).
+Als das Land fällt, geht die Erzählung zur Ursache zurück. Sie nennt noch einmal den Sohn von Nəvāt (*2. Könige* 17:21). Ein Jahrhundert später zerschlägt [[Yoʾshiyyahu|YoʾshiYYāhū]], **mèlèkh** von [[Yehudah|Yəhūdāh]], den Altar, den [[Yarovʿam|Yāřovʿām]] in [[Bet-ʾEl|Béth ʾÉl]] gemacht hatte. Auch dort steht der Name von Nəvāt (*2. Könige* 23:15).
 
 ## Siehe auch
 
@@ -49,3 +49,5 @@ Der Sohn: [[Yarovʿam|Yāřovʿām]].
 ## Source
 
 5028 · נְבָט
+
+Nature : personne

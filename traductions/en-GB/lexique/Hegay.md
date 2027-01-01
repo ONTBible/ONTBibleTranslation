@@ -31,3 +31,5 @@ When her turn comes to go to the king, each young woman may take with her whatev
 ## Source
 
 1896 · הֵגַי
+
+Nature : personne

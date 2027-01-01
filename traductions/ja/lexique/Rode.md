@@ -26,3 +26,5 @@ Rodē（ロデー′）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルー�
 G4498 · Ῥόδη
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Ῥόδη。
+
+Nature : personne

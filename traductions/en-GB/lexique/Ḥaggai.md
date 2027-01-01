@@ -33,17 +33,17 @@ The word allows it, because it speaks first of ==a mission==. But the ONT makes 
 
 Those who saw the first house see nothing in the second (Haggai 2:3). He answers them: “*great will be the* **kāvōd** *of this house, the last one, more than that of the first… and in this* **māqōm** *I will give* **shālōm**” (Haggai 2:9).
 
-And he says to [[Zerubbavel|Zəřubbāvèl]], grandson of the deported king: “*I will take you, and I will set you like a seal*” (Haggai 2:23). The seal is the image by which [[Yirmeyahu|Yiřməyāhū]] had rejected the grandfather, the king [[Yehoyakhin|Konyāhū]]: “*even if he were a seal on my right hand, I would tear him off*” (Jeremiah 22:24). The text does not quote the oracle of [[Yirmeyahu|Yiřməyāhū]]. ==The word is the same.==
+And he says to [[Zerubbavel|Zəřubbāvèl]], grandson of the deported king: “*I will take you, and I will set you like a seal*” (Haggai 2:23). The seal is the image by which [[Yirmeyahu|YiřməYāhū]] had rejected the grandfather, the king [[Yehoyakhin|KonYāhū]]: “*even if he were a seal on my right hand, I would tear him off*” (Jeremiah 22:24). The text does not quote the oracle of [[Yirmeyahu|YiřməYāhū]]. ==The word is the same.==
 
 ## The book that bears this name
 
-*Ḥaggay*, which the ONT places in the **Nəvīʾīm**, among the Twelve, ==before [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, who speaks in the same year. The two are named together when the work succeeds: ==the elders were building and prospering through the word of Ḥaggay and of [[Zekharyah-le-naviʾ|Zəkhařyāh]]== (Ezra 6:14).
+*Ḥaggay*, which the ONT places in the **Nəvīʾīm**, among the Twelve, ==before [[Zekharyah-le-naviʾ|ZəkhařYāh]]==, who speaks in the same year. The two are named together when the work succeeds: ==the elders were building and prospering through the word of Ḥaggay and of [[Zekharyah-le-naviʾ|ZəkhařYāh]]== (Ezra 6:14).
 
 The *ʾIggèřèth hā-ʿIvřīm* takes up his “*once more, I will shake the* **shāmayim** *and* the **ʾèřèts**” (Hebrews 12:26; Haggai 2:6).
 
 ## See also
 
-His companion: [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Those to whom he speaks: [[Zerubbavel|Zəřubbāvèl]], and the **kohén gādōl**.
+His companion: [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Those to whom he speaks: [[Zerubbavel|Zəřubbāvèl]], and the **kohén gādōl**.
 
 The king of his date: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
@@ -64,3 +64,5 @@ The one whose name is the word for the messenger: [[Malʾākhī]].
 2292 a · חַגַּי
 
 The name also appears in two Aramaic verses of Ezra (5:1 and 6:14).
+
+Nature : personne

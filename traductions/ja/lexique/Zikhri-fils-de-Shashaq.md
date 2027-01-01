@@ -19,13 +19,13 @@ Zikhřī（ズィッㇶリー）は[[Shashaq|Shāshāq]]（シャーシャーʿ�
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviYYāh（ア˘ヴィッヤー）の一族の人]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī（ズィッㇶリー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（ズィッㇶリー）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（ズィッㇶリー）、Shimʿī（シㇺʿイー）の息子]]
@@ -34,8 +34,8 @@ Zikhřī（ズィッㇶリー）は[[Shashaq|Shāshāq]]（シャーシャーʿ�
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（ズィッㇶリー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（ズィッㇶリー）、ʾĔlīshāfāt（エ˘リ゚ーシャーファーㇳ）の父]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、YōʾÉl（ヨーエーㇽ゚）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasYāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 
@@ -49,3 +49,5 @@ Zikhřī（ズィッㇶリー）は[[Shashaq|Shāshāq]]（シャーシャーʿ�
 — · זִכְרִי
 
 この名を持つ人は何人もいます。2147番は、その全員に共通の番号です。
+
+Nature : personne

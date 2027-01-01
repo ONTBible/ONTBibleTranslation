@@ -34,3 +34,5 @@ Those who fight there: [[Dawid|Dāwid]], [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzā�
 6450 · פַּס דַּמִּים
 
 The form *ʾÈfès Dammīm* has its own number: 658.
+
+Nature : lieu

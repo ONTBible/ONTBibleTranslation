@@ -1,4 +1,4 @@
-# ʾĂmařyāh（ア˘マㇽヤー）、Shəfatyāh（シェ˘ファㇳヤー）の息子
+# ʾĂmařYāh（ア˘マㇽヤー）、ShəfatYāh（シェ˘ファㇳヤー）の息子
 
 ## 発音
 
@@ -10,28 +10,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾĂmařyāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʾĂmařYāh* / אֲמַרְיָה)（ア˘マㇽヤー）は「Yāhは約束した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## ʿĂthāyāh（ʿア˘サ゚ーヤー）の家系の真ん中
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁は立て直されましたが、町はほとんど空っぽです。そこで、十人に一人を町に住まわせるために、くじが引かれます。書は、町に落ち着いた長たちの名を、父から父へとさかのぼりながら挙げます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）については、五人の先祖が数えられています。ʾĂmařyāh（ア˘マㇽヤー）はその真ん中、曽祖父です（*ネヘミヤ記* 11:4）。彼については、ほかに何も書かれていません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁は立て直されましたが、町はほとんど空っぽです。そこで、十人に一人を町に住まわせるために、くじが引かれます。書は、町に落ち着いた長たちの名を、父から父へとさかのぼりながら挙げます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）については、五人の先祖が数えられています。ʾĂmařYāh（ア˘マㇽヤー）はその真ん中、曽祖父です（*ネヘミヤ記* 11:4）。彼については、ほかに何も書かれていません。
 
 ## あわせて読む
 
-家：父[[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]]（シェ˘ファㇳヤー）。
+家：父[[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh]]（シェ˘ファㇳヤー）。
 
-息子：[[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
+息子：[[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]]（ゼ˘ッハㇽヤー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（ア˘マㇽヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（ア˘マㇽヤー）、Ḥizqiyyāh（ʿヒㇲ゙ʿキッヤー）の息子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh（ア˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（ア˘マㇽヤー）、Məřāyōth（メ˘ラーヨーㇲ゚）の息子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（ア˘マㇽヤー）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（ア˘マㇽヤー）、ḤizqiYYāh（ʿヒㇲ゙ʿキッヤー）の息子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh（ア˘マㇽヤー）、Ḥèvřōn（ʿヘヴローン）の息子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh（ア˘マㇽヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · אֲמַרְיָה
 
 この名を持つ人は何人もいます。568番は、その全員に共通の番号です。
+
+Nature : personne

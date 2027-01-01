@@ -36,12 +36,12 @@ Le grec écrit (*Iōsēf* / Ἰωσήφ) et n'ajoute rien à la fin. Le nom gard
 
 Neuf autres personnes le portent.
 
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la seconde famille de Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, appelé Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, fils d'ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, fils de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, fils de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, fils de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, fils de Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, père de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, époux de Miřyām]]
@@ -58,3 +58,5 @@ Neuf autres personnes le portent.
 G2501 · Ἰωσήφ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

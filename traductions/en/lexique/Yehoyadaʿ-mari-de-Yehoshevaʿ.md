@@ -14,7 +14,7 @@
 
 ## The seventh year
 
-Yəhōyādāʿ is a **kohén** in [[Yerushalayim|Yəřūshālayim]]. He serves in the house of **YHWH**. A child has been hidden there for six years: [[Yoʾash|Yōʾāsh]], the only son of the **mèlèkh** to have escaped the massacre. [[ʿAtalyah|ʿĂthalyāhū]], his grandmother, reigns over the country and knows nothing.
+Yəhōyādāʿ is a **kohén** in [[Yerushalayim|Yəřūshālayim]]. He serves in the house of **YHWH**. A child has been hidden there for six years: [[Yoʾash|Yōʾāsh]], the only son of the **mèlèkh** to have escaped the massacre. [[ʿAtalyah|ʿĂthalYāhū]], his grandmother, reigns over the country and knows nothing.
 
 In the seventh year, Yəhōyādāʿ sends for the commanders of the guard. He makes a **bəřīth**, a commitment, with them, and has them swear an oath. Only then does he show them the child (*2 Kings* 11:4).
 
@@ -24,7 +24,7 @@ He chooses a *shabbāth* day, when one troop of guards takes over from the other
 
 The child is brought out. The crown is placed on his head, the oil is poured on him, people clap their hands and shout: “*Long live the **mèlèkh**!*” (*2 Kings* 11:12).
 
-[[ʿAtalyah|ʿĂthalyāhū]] hears the noise and comes running. She tears her clothes. Yəhōyādāʿ orders her to be led outside, for he does not want anyone killed in the house of **YHWH**. She dies at the horses' entrance of the palace.
+[[ʿAtalyah|ʿĂthalYāhū]] hears the noise and comes running. She tears her clothes. Yəhōyādāʿ orders her to be led outside, for he does not want anyone killed in the house of **YHWH**. She dies at the horses' entrance of the palace.
 
 Then he makes a **bəřīth** between **YHWH**, the **mèlèkh** and the people. The crowd goes and tears down the house of the [[Baʿal]] (*2 Kings* 11:17-18).
 
@@ -38,9 +38,9 @@ When he has grown up, [[Yoʾash|Yōʾāsh]] wants to repair the house of **YHWH*
 
 ## A hundred and thirty years
 
-Yəhōyādāʿ dies at a hundred and thirty years old. He is buried in the city of [[Dawid|Dāwid]], with the kings, “*for he had done good in [[Yisraʾel|Yisřāʾél]]*” (*2 Chronicles* 24:15-16).
+Yəhōyādāʿ dies at a hundred and thirty years old. He is buried in the city of [[Dawid|Dāwid]], with the kings, “*for he had done good in [[Yisraʾel|YisřāʾÉl]]*” (*2 Chronicles* 24:15-16).
 
-After him, everything changes. [[Yoʾash|Yōʾāsh]] listens to the **sāřīm** of [[Yehudah|Yəhūdāh]], its great men, and the people abandons the house of **YHWH**. [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]], son of Yəhōyādāʿ, stands up to reproach them for it. The **mèlèkh** has him stoned to death, in the courtyard of the house of **YHWH**.
+After him, everything changes. [[Yoʾash|Yōʾāsh]] listens to the **sāřīm** of [[Yehudah|Yəhūdāh]], its great men, and the people abandons the house of **YHWH**. [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]], son of Yəhōyādāʿ, stands up to reproach them for it. The **mèlèkh** has him stoned to death, in the courtyard of the house of **YHWH**.
 
 The text then says that [[Yoʾash|Yōʾāsh]] “*did not remember the **ḥèsèd***” of Yəhōyādāʿ, his faithful kindness toward him (*2 Chronicles* 24:22). Shortly after, two servants kill [[Yoʾash|Yōʾāsh]] in his bed, because of the blood of the sons of the **kohén**.
 
@@ -48,15 +48,15 @@ The text then says that [[Yoʾash|Yōʾāsh]] “*did not remember the **ḥès�
 
 **ʾishshāh**: [[Yehoshevaʿ|Yəhōshèvaʿ]].
 
-Son: [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]].
+Son: [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]].
 
 ## The same name
 
 Three other people bear it.
 
 - [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ, adviser of Dāwid]]
-- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén before Tsəfanyāh]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, father of Bənāyāhū]]
+- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén before TsəfanYāh]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, father of BənāYāhū]]
 
 ## How we know this
 
@@ -69,3 +69,5 @@ Three other people bear it.
 — · יְהוֹיָדָע
 
 Several people bear this name; the number 3077 belongs to all of them.
+
+Nature : personne

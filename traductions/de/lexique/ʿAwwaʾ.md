@@ -21,7 +21,7 @@ Jede Gruppe macht sich in ihrer neuen Stadt wieder ihre eigenen Götter (*2. Kö
 
 ## Ein Name, vor der Mauer gerufen
 
-Später bedroht das Heer von [[ʾAssur|ʾAshshūř]] die Stadt [[Yerushalayim|Yəřūshālayim]]. Sein Abgesandter ruft vor der Mauer: Haben die Götter der anderen Städte sie etwa gerettet? „*Wo sind die **ʾĕlohīm** von [[Sefarwayim|Səfařwayim]], von Hénaʿ und von ʿIwwāh?*“ (*2. Könige* 18:34). Ein Brief an [[Ḥizqiyyahu|Ḥizqiyyāhū]] wiederholt die Drohung und fragt diesmal, wo ihre Könige sind (*2. Könige* 19:13; *Jesaja* 37:13).
+Später bedroht das Heer von [[ʾAssur|ʾAshshūř]] die Stadt [[Yerushalayim|Yəřūshālayim]]. Sein Abgesandter ruft vor der Mauer: Haben die Götter der anderen Städte sie etwa gerettet? „*Wo sind die **ʾĕlohīm** von [[Sefarwayim|Səfařwayim]], von Hénaʿ und von ʿIwwāh?*“ (*2. Könige* 18:34). Ein Brief an [[Ḥizqiyyahu|ḤizqiYYāhū]] wiederholt die Drohung und fragt diesmal, wo ihre Könige sind (*2. Könige* 19:13; *Jesaja* 37:13).
 
 ==Der Name der Stadt dient nur noch dazu, Angst zu machen.==
 
@@ -42,3 +42,5 @@ Ein anderes Volk mit ähnlichem Namen: die [[ʿAwwim|ʿAwwīm]] an der Küste. D
 ## Source
 
 5755 · עַוָּא
+
+Nature : lieu

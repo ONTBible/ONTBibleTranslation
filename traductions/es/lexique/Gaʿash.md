@@ -32,3 +32,5 @@ El que descansa muy cerca: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. El que viene
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

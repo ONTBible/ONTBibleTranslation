@@ -1,4 +1,4 @@
-# Yismakhyāhū（易斯玛赫雅¯胡¯）
+# YismakhYāhū（易斯玛赫雅¯胡¯）
 
 ## 读音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yismakhyāhū* / יִסְמַכְיָהוּ）（易斯玛赫雅¯胡¯）的意思是“**YHWH** 扶持”。里面听得见 *sāmakh*，把手按上去，扶持。
+（*YismakhYāhū* / יִסְמַכְיָהוּ）（易斯玛赫雅¯胡¯）的意思是“**YHWH** 扶持”。里面听得见 *sāmakh*，把手按上去，扶持。
 
 ## 独一无二的名字
 
-圣殿的十个监管人里，几乎人人的名字都很常见。Yismakhyāhū（易斯玛赫雅¯胡¯）这个名字，圣经里却只有他一个人叫。他排第八，在 [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél]]（艾˘利¯埃勒）和 [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]]（玛海思）中间（*历代志下* 31:13）。[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）作王时，百姓为在圣殿供职的人献上粮食，就由这些人看管。
+圣殿的十个监管人里，几乎人人的名字都很常见。YismakhYāhū（易斯玛赫雅¯胡¯）这个名字，圣经里却只有他一个人叫。他排第八，在 [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl]]（艾˘利¯埃勒）和 [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]]（玛海思）中间（*历代志下* 31:13）。[[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）作王时，百姓为在圣殿供职的人献上粮食，就由这些人看管。
 
 ## 我们从哪里知道
 
@@ -24,3 +24,5 @@
 ## Source
 
 3253 · יִסְמַכְיָהוּ
+
+Nature : personne

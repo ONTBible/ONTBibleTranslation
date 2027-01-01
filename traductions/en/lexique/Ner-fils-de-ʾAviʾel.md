@@ -8,13 +8,13 @@
 
 ## The **Shém**
 
-(*Néř* / נֵר). The name means “lamp”. [[Dawid|Dāwid]]'s men use this word for him: they do not want “*the lamp of [[Yisraʾel|Yisřāʾél]]*” to be put out (*2 Samuel* 21:17).
+(*Néř* / נֵר). The name means “lamp”. [[Dawid|Dāwid]]'s men use this word for him: they do not want “*the lamp of [[Yisraʾel|YisřāʾÉl]]*” to be put out (*2 Samuel* 21:17).
 
 ## Brother of Qīsh, or his father?
 
 Néř belongs to the family of the first **mèlèkh**, [[Shaʾul-fils-de-Qish|Shāʾūl]]. His exact place is hard to settle, because the books do not say the same thing.
 
-In *1 Samuel* 14:51, [[Qish|Qīsh]] is the father of [[Shaʾul-fils-de-Qish|Shāʾūl]], and Néř the father of [[ʾAvner|ʾAvnéř]]. Both seem to be sons of [[ʾAviʾel|ʾĂvīʾél]]. Néř is then the uncle of [[Shaʾul-fils-de-Qish|Shāʾūl]].
+In *1 Samuel* 14:51, [[Qish|Qīsh]] is the father of [[Shaʾul-fils-de-Qish|Shāʾūl]], and Néř the father of [[ʾAvner|ʾAvnéř]]. Both seem to be sons of [[ʾAviʾel|ʾĂvīʾÉl]]. Néř is then the uncle of [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 But we read in *1 Chronicles* 8:33 that “*Néř fathered [[Qish|Qīsh]], and [[Qish|Qīsh]] fathered [[Shaʾul-fils-de-Qish|Shāʾūl]]*”. This time, Néř is the grandfather. Yet another list places a Néř and a Qīsh among the sons of one same man, at [[Givʿon|Givʿōn]] (*1 Chronicles* 9:36). There may have been two Néřs in the family. The text does not decide.
 
@@ -34,7 +34,7 @@ The name of Néř can also be read in the accounts of the sanctuary. [[ʾAvner|�
 
 ## See also
 
-His house: [[ʾAviʾel|ʾĂvīʾél]] his father; [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], perhaps his mother.
+His house: [[ʾAviʾel|ʾĂvīʾÉl]] his father; [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], perhaps his mother.
 
 Brother: [[Qish|Qīsh]].
 
@@ -53,3 +53,5 @@ Son: [[ʾAvner|ʾAvnéř]].
 — · נֵר
 
 The number 5369 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

@@ -22,13 +22,13 @@ Es primero ==una frontera==. La de [[Yehudah|Yəhūdāh]] y [[Binyāmin]] pasa p
 
 ### El valle donde se quema
 
-Luego el valle se convierte en ==el lugar del [[Tofet|Tofèth]]== — el hogar donde se hacía pasar a niños por el fuego. El rey [[ʾĀḥāz]] quema allí a sus hijos (*2 Crónicas* 28:3), y el rey [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] después de él (*2 Crónicas* 33:6). [[Yoʾshiyyāhū]] vuelve impropio el lugar, para que nadie haga ya pasar allí a su hijo o a su hija por el fuego para [[Molèkh]] (*2 Reyes* 23:10).
+Luego el valle se convierte en ==el lugar del [[Tofet|Tofèth]]== — el hogar donde se hacía pasar a niños por el fuego. El rey [[ʾĀḥāz]] quema allí a sus hijos (*2 Crónicas* 28:3), y el rey [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] después de él (*2 Crónicas* 33:6). [[YoʾshiYYāhū]] vuelve impropio el lugar, para que nadie haga ya pasar allí a su hijo o a su hija por el fuego para [[Molèkh]] (*2 Reyes* 23:10).
 
-[[Yirmeyahu|Yiřməyāhū]] baja allí, por la puerta de los tiestos, con un cántaro de alfarero en la mano. Lo rompe ante los ancianos: «*así romperé a este pueblo y a esta ciudad*» (*Jeremías* 19:1-11). Y anuncia que el valle cambiará de nombre: ya no se dirá [[Tofet|Tofèth]] ni valle de Bèn-Hinnom, sino ==valle de la matanza==, y se enterrará en el [[Tofet|Tofèth]] por falta de sitio (*Jeremías* 7:31-32).
+[[Yirmeyahu|YiřməYāhū]] baja allí, por la puerta de los tiestos, con un cántaro de alfarero en la mano. Lo rompe ante los ancianos: «*así romperé a este pueblo y a esta ciudad*» (*Jeremías* 19:1-11). Y anuncia que el valle cambiará de nombre: ya no se dirá [[Tofet|Tofèth]] ni valle de Bèn-Hinnom, sino ==valle de la matanza==, y se enterrará en el [[Tofet|Tofèth]] por falta de sitio (*Jeremías* 7:31-32).
 
 ### El nombre que pasa a las Bəsōřōth
 
-Al final de su libro, [[Yeshaʿyahu|Yəshaʿyāhū]] muestra a los que salen de la ciudad y miran ==los cadáveres== de los hombres que se rebelaron: «*su gusano no morirá, su fuego no se apagará*» (*Isaías* 66:24). El versículo no nombra el valle; está fuera de los muros, y ==allí se mira a muertos==.
+Al final de su libro, [[Yeshaʿyahu|YəshaʿYāhū]] muestra a los que salen de la ciudad y miran ==los cadáveres== de los hombres que se rebelaron: «*su gusano no morirá, su fuego no se apagará*» (*Isaías* 66:24). El versículo no nombra el valle; está fuera de los muros, y ==allí se mira a muertos==.
 
 En las Bəsōřōth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma ese versículo, y le da el nombre del valle: «*la* geenna, *donde su gusano no muere y donde el fuego no se apaga*» (*Marcos* 9:47-48). El nombre vuelve doce veces, once en su boca; la duodécima está en la carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Santiago* 3:6).
 
@@ -42,7 +42,7 @@ El **Shəʾōl** está ==abajo==, bajo la tierra: todo muerto desciende a él, y
 
 El lugar del fuego en el valle: [[Tofet|Tofèth]]. El dios para quien se hacía pasar allí a los niños: [[Molèkh]].
 
-La ciudad que envuelve: [[Yerushalayim|Yəřūshālayim]]. El **nāvīʾ** que le cambia el nombre: [[Yirmeyahu|Yiřməyāhū]].
+La ciudad que envuelve: [[Yerushalayim|Yəřūshālayim]]. El **nāvīʾ** que le cambia el nombre: [[Yirmeyahu|YiřməYāhū]].
 
 Lo que no es: el **Shəʾōl**.
 
@@ -61,3 +61,5 @@ Ben-Hinnom
 ## Source
 
 2011 · הִנֹּם
+
+Nature : personne · lieu

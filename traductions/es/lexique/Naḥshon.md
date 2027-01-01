@@ -61,3 +61,5 @@ Su hijo: [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]].
 
 5177 · נַחְשׁוֹן
 G3476 · Ναασσών
+
+Nature : personne

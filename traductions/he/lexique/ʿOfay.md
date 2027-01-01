@@ -25,3 +25,5 @@
 ## Source
 
 5778 · עוֹפַי
+
+Nature : personne

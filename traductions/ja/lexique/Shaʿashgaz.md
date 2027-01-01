@@ -26,3 +26,5 @@
 ## Source
 
 8190 · שַׁעֲשְׁגַז
+
+Nature : personne

@@ -29,3 +29,5 @@
 ## Source
 
 4597 · מָעַי
+
+Nature : personne

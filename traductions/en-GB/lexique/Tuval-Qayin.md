@@ -46,3 +46,5 @@ The ancestor whose name he bears: [[Qayin]]. The people with a similar name: [[T
 ## Source
 
 8423 · תּוּבַל קַיִן
+
+Nature : personne

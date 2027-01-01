@@ -34,11 +34,11 @@ Le Nouveau Testament l'appelle (*Hannas* / Ἅννας). Le grec n'a pas le *ḥ
 Neuf autres personnes le portent.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancêtre de serviteurs du temple]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, chef nommé après Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, chef nommé après PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, enfant de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, fils d'ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, fils de Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, fils de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, fils de YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, fils de Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, qui explique la tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, qui signe avant ʿĀnān]]
@@ -55,3 +55,5 @@ Neuf autres personnes le portent.
 G452 · Ἅννας
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 ## 名单上的第二个 Məshullām（默舒勒拉¯姆）
 
-在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，Məshullām（默舒勒拉¯姆）是 [[Ginneton|Ginnəthōn]]（吉恩讷梭¯恩）家的首领（*尼希米记* 12:16）。这个 **kohănīm**（科哈˘尼¯姆）家族，第一批人回来的时候就在（*尼希米记* 12:4）。在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）时代签的誓约下面，又能看到 [[Ginneton|Ginnəthōn]]（吉恩讷梭¯恩）这个名字，隔一个名字，就是一个 [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（默舒勒拉¯姆；*尼希米记* 10:7-8 (10:6-7)）。人换了，这些家族还在。
+在大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，Məshullām（默舒勒拉¯姆）是 [[Ginneton|Ginnəthōn]]（吉恩讷梭¯恩）家的首领（*尼希米记* 12:16）。这个 **kohănīm**（科哈˘尼¯姆）家族，第一批人回来的时候就在（*尼希米记* 12:4）。在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）时代签的誓约下面，又能看到 [[Ginneton|Ginnəthōn]]（吉恩讷梭¯恩）这个名字，隔一个名字，就是一个 [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（默舒勒拉¯姆；*尼希米记* 10:7-8 (10:6-7)）。人换了，这些家族还在。
 
 ## 同名的人
 
@@ -24,16 +24,16 @@
 
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|ʿÈzřāʾ（爱兹喇¯′）家族的 Məshullām（默舒勒拉¯姆）]]
 - [[Meshullam-de-la-famille-de-Bani|Bānī（巴¯尼¯）家族的 Məshullām（默舒勒拉¯姆）]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（默舒勒拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（默舒勒拉¯姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（默舒勒拉¯姆），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām（默舒勒拉¯姆），被差到 ʾIddō（以德多¯）那里的人]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām（默舒勒拉¯姆），ʾÈlpaʿal（艾勒帕亚勒）的儿子]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām（默舒勒拉¯姆），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），Bèřèkhyāh（别咧赫雅¯°）的儿子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），Bəsōdəyāh（伯索¯得雅¯°）的儿子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），Hōdawyāh（荷¯达邬雅¯°）的儿子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（默舒勒拉¯姆），BèřèkhYāh（别咧赫雅¯°）的儿子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（默舒勒拉¯姆），BəsōdəYāh（伯索¯得雅¯°）的儿子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（默舒勒拉¯姆），HōdawYāh（荷¯达邬雅¯°）的儿子]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām（默舒勒拉¯姆），Məshillémīth（默席勒莱米¯思）的儿子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），Shəfatyāh（舍法特雅¯°）的儿子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（默舒勒拉¯姆），ShəfatYāh（舍法特雅¯°）的儿子]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām（默舒勒拉¯姆），Yōʿéd（约¯蔼德）的儿子]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām（默舒勒拉¯姆），Zəřubbāvèl（泽噜卜巴¯苇勒）的儿子]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām（默舒勒拉¯姆），Shāfān（沙¯法¯恩）的祖父]]
@@ -54,3 +54,5 @@
 — · מְשֻׁלָּם
 
 叫这个名字的不止一个人；编号 4918 是他们共用的。
+
+Nature : personne

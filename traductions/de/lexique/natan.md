@@ -23,7 +23,7 @@ Mit diesem Verb wird jemand auch zu etwas gemacht, was er vorher nicht war. Im D
 
 - Zu [[ʾAvřāhām]]: „*Ich habe dich ==eingesetzt== zum Vater einer Menge von **gōyim***“ (*Genesis* 17:5).
 - Zu [[Mosheh|Moshèh]]: „*Sieh, ich habe dich ==eingesetzt== als **ʾĕlohīm** für [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]*“ (*Exodus* 7:1).
-- Zu [[Yirmeyahu|Yiřməyāhū]]: „*Ich habe dich ==eingesetzt== als **nāvīʾ** für die **gōyim***“ (*Jeremia* 1:5).
+- Zu [[Yirmeyahu|YiřməYāhū]]: „*Ich habe dich ==eingesetzt== als **nāvīʾ** für die **gōyim***“ (*Jeremia* 1:5).
 
 Der Mensch bleibt derselbe, ==aber er steht jetzt an einem anderen Platz==.
 

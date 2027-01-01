@@ -23,3 +23,5 @@ Er zeigt ihnen einen großen Raum im Obergeschoss, ausgestattet und bereit (*Mar
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

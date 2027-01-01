@@ -1,4 +1,4 @@
-# Shəfatyāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖
+# ShəfatYāh（シェ˘ファㇳヤー）、Shəlomoh（シェ˘ロ゚モ）のしもべたちの先祖
 
 ## 発音
 
@@ -10,21 +10,21 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəfatyāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」という意味です。誰かのために正しい裁きをした、ということです。
+(*ShəfatYāh* / שְׁפַטְיָה)（シェ˘ファㇳヤー）は「**YHWH**は裁いた」という意味です。誰かのために正しい裁きをした、ということです。
 
 ## 並びの中で、ただ一つ分かりやすい名
 
-帰還の一覧の初めには、[[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]（シェ˘ファㇳヤー）の大きな一族372人が数えられています（*エズラ記* 2:4）。こちらは別の一族です。王[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）のしもべたちの子孫で、ずっと下のほう、[[Ḥattil|Ḥattīl]]（ʿハッティーㇽ゚）の一族の前に出てきます（*エズラ記* 2:57、*ネヘミヤ記* 7:59）。まわりにあるのは、めずらしい名やよその国の名です。彼の名は、**YHWH**の名を含んでいます。
+帰還の一覧の初めには、[[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]]（シェ˘ファㇳヤー）の大きな一族372人が数えられています（*エズラ記* 2:4）。こちらは別の一族です。王[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）のしもべたちの子孫で、ずっと下のほう、[[Ḥattil|Ḥattīl]]（ʿハッティーㇽ゚）の一族の前に出てきます（*エズラ記* 2:57、*ネヘミヤ記* 7:59）。まわりにあるのは、めずらしい名やよその国の名です。彼の名は、**YHWH**の名を含んでいます。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（シェ˘ファㇳヤー）、Mahălalʾél（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（シェ˘ファㇳヤー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh（シェ˘ファㇳヤー）、帰還した372人の先祖]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh（シェ˘ファㇳヤー）、Dāwid（ダーウィㇳ゙）の息子]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh（シェ˘ファㇳヤー）、MahălalʾÉl（マハ˘ラ゚ㇽ゚エーㇽ゚）の息子]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh（シェ˘ファㇳヤー）、Mattān（マッターン）の息子]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh（シェ˘ファㇳヤー）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@
 — · שְׁפַטְיָה
 
 この名を持つ人は何人もいます。8203番は、その全員に共通の番号です。
+
+Nature : personne

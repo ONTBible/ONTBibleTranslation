@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 G223 · Ἀλέξανδρος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀλέξανδρος.
+
+Nature : personne

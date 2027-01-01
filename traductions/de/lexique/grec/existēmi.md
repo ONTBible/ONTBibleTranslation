@@ -20,7 +20,7 @@ So steht es hier am häufigsten. Ein Gelähmter nimmt seine Matte und geht vor a
 
 ### Zittern
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 9 von 27 Stellen für (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), „zittern“. Die Gäste von [[ʾAdoniyyah|ʾĂdoniyyāh]] zittern, stehen auf und gehen, jeder in seine Richtung (*1. Könige* 1:49). Das Hebräische sieht den Körper, der bebt; das Griechische sieht den Menschen, der außer sich ist.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 9 von 27 Stellen für (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), „zittern“. Die Gäste von [[ʾAdoniyyah|ʾĂdoniYYāh]] zittern, stehen auf und gehen, jeder in seine Richtung (*1. Könige* 1:49). Das Hebräische sieht den Körper, der bebt; das Griechische sieht den Menschen, der außer sich ist.
 
 ### Verrückt?
 

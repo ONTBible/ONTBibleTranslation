@@ -12,7 +12,7 @@
 
 ### Mentirle a alguien
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] vendió un terreno y se quedó con una parte del precio. [[Kefaʾ|Kéfāʾ]] le pregunta por qué **ha-sātān** le ha llenado el **lév**, «*para que* pseusasthai *a la* **Řūaḥ ha-Qodèsh**» (*Hechos de los Apóstoles* 5:3). El griego pone aquí a la **Řūaḥ** como complemento directo: engañar a alguien, burlarlo con una mentira. En el versículo siguiente, el giro cambia: «*No es a hombres a quienes* epseusō, *sino a* **ʾĔlohīm**» (*Hechos de los Apóstoles* 5:4). El terreno era suyo, el dinero también, dice [[Kefaʾ|Kéfāʾ]]. ==El reproche termina en la mentira.==
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] vendió un terreno y se quedó con una parte del precio. [[Kefaʾ|Kéfāʾ]] le pregunta por qué **ha-sātān** le ha llenado el **lév**, «*para que* pseusasthai *a la* **Řūaḥ ha-Qodèsh**» (*Hechos de los Apóstoles* 5:3). El griego pone aquí a la **Řūaḥ** como complemento directo: engañar a alguien, burlarlo con una mentira. En el versículo siguiente, el giro cambia: «*No es a hombres a quienes* epseusō, *sino a* **ʾĔlohīm**» (*Hechos de los Apóstoles* 5:4). El terreno era suyo, el dinero también, dice [[Kefaʾ|Kéfāʾ]]. ==El reproche termina en la mentira.==
 
 ### Entre unos y otros, y contra la verdad
 

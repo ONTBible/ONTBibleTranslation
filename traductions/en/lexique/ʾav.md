@@ -61,7 +61,7 @@ Origin: “*Is he not your father? It is he who made you*” (Deuteronomy 32:6).
 
 ## Formes
 
-ʾav · ʾavi · ʾavot · ʾavotekha · ʾav hamon goyim
+ʾav · ʾavi · ʾav hamon goyim
 
 ## Source
 

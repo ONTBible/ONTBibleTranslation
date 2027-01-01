@@ -15,13 +15,13 @@
 
 [[Yerushalayim|Yəřūshālayim]] hat keinen Hafen im Süden. Wer das Gold und die Duftstoffe ferner Länder holen will, muss durch die Wüste bis zur Spitze des Roten Meers. Dort liegt ʾÉlath, im Land [[ʾEdom|ʾĔdōm]], neben [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]].
 
-[[Yisraʾel|Yisřāʾél]] ist hier ein erstes Mal zu Fuß vorbeigekommen, aus der Wüste (*Deuteronomium* 2:8). [[Shelomoh|Shəlomoh]] kommt als König her, und von dieser Küste laufen Schiffe aus (*1. Könige* 9:26).
+[[Yisraʾel|YisřāʾÉl]] ist hier ein erstes Mal zu Fuß vorbeigekommen, aus der Wüste (*Deuteronomium* 2:8). [[Shelomoh|Shəlomoh]] kommt als König her, und von dieser Küste laufen Schiffe aus (*1. Könige* 9:26).
 
 ## Genommen und zurückgenommen
 
 Wer ʾÉlath hat, hat die Straße. Also streitet man sich darum.
 
-[[ʿUzziyyahu|ʿUzziyyāhū]] baut es wieder auf und gibt es [[Yehudah|Yəhūdāh]] zurück (*2. Könige* 14:22).
+[[ʿUzziyyahu|ʿUzziYYāhū]] baut es wieder auf und gibt es [[Yehudah|Yəhūdāh]] zurück (*2. Könige* 14:22).
 
 Zur Zeit seines Enkels [[ʾAḥaz|ʾĀḥāz]] nimmt [[Retsin-roi-d-ʾAram|Řətsīn]], der König von [[ʾAram|ʾĂřām]], die Stadt wieder ein und vertreibt die Leute aus [[Yehudah|Yəhūdāh]]. Andere lassen sich dort nieder: Leute aus [[ʾEdom|ʾĔdōm]] oder Leute aus [[ʾAram|ʾĂřām]], denn das Wort wird anders geschrieben als gelesen. Sie bleiben dort „*bis auf diesen Tag*“ (*2. Könige* 16:6). ==Das Königreich [[Yehudah|Yəhūdāh]] hat keinen Hafen mehr an diesem Meer.==
 
@@ -29,7 +29,7 @@ Die Stadt lag an der Spitze des Golfs von Akaba. Das heutige Eilat hat diesen Na
 
 ## Siehe auch
 
-Der Nachbarhafen: [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]]. Der sie wieder aufbaut: [[ʿUzziyyahu|ʿUzziyyāhū]]. Der sie einnimmt: [[Retsin-roi-d-ʾAram|Řətsīn]].
+Der Nachbarhafen: [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]]. Der sie wieder aufbaut: [[ʿUzziyyahu|ʿUzziYYāhū]]. Der sie einnimmt: [[Retsin-roi-d-ʾAram|Řətsīn]].
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Der Nachbarhafen: [[ʿEtsyon-Gever|ʿÈtsyōn Gèvèř]]. Der sie wieder aufbaut
 ## Source
 
 359 · אֵילַת
+
+Nature : lieu

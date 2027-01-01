@@ -36,3 +36,5 @@ Yishʿī（易什依¯）管理 [[Menashsheh|Mənashshèh]]（默纳什榭°）�
 — · יִשְׁעִי
 
 叫这个名字的不止一个人；编号 3469 是他们共用的。
+
+Nature : personne

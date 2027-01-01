@@ -24,7 +24,7 @@ Das Gold ist dort **tōv**: Das ist das Wort aus dem ersten Kapitel der *Genesis
 
 Der Name kommt in der Völkertafel wieder, und zwar ==zweimal==: einmal unter den Söhnen von [[Koush|Kūsh]] (*Genesis* 10:7), einmal unter den Söhnen von [[Yoqtān]] (*Genesis* 10:29). [[Koush|Kūsh]] stammt von [[Ḥām]] ab und [[Yoqtān]] von [[Shem-fils-de-Noaḥ|Shém]]. Derselbe Name findet sich also in zwei Familien.
 
-Er dient auch als Grenzpunkt auf der Karte. Die Söhne von [[Yishmaʿeʾl|Yishmāʿéʾl]] wohnen „*von Ḥăwīlāh bis [[Shūř]]*“, gegenüber von [[Mitsřayim]] (*Genesis* 25:18). König [[Shaʾul-fils-de-Qish|Shāʾūl]] schlägt [[ʿAmaleq|ʿĂmāléq]] auf derselben Strecke (*1. Samuel* 15:7).
+Er dient auch als Grenzpunkt auf der Karte. Die Söhne von [[Yishmaʿeʾl|YishmāʿÉʾl]] wohnen „*von Ḥăwīlāh bis [[Shūř]]*“, gegenüber von [[Mitsřayim]] (*Genesis* 25:18). König [[Shaʾul-fils-de-Qish|Shāʾūl]] schlägt [[ʿAmaleq|ʿĂmāléq]] auf derselben Strecke (*1. Samuel* 15:7).
 
 Ist es immer derselbe Ort? Der Text sagt es nicht. Die Forscher haben Arabien vorgeschlagen, die syrische Wüste oder die Küste Afrikas, und die Frage bleibt offen. ==Die ONT behält den Namen, wie er ist, ohne sich zu entscheiden==.
 
@@ -50,3 +50,5 @@ Zwei weitere Personen tragen ihn.
 ## Source
 
 2341 · חֲוִילָה
+
+Nature : lieu

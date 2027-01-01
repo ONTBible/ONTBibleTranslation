@@ -36,3 +36,5 @@ Die Brüder: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]] und [[Ḥo
 — · שׁוּעָא
 
 Die Nummer 7774 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

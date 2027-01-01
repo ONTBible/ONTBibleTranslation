@@ -13,7 +13,7 @@
 
 ## 一个有名村子的名字
 
-[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）有九个儿子，ʿĂnāthōth（亚˘纳¯梭¯思）是第八个（*历代志上* 7:8）。同名的城就在他支派 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的地方。几百年以后，**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）会在那里出生，他要传达 **YHWH** 的话（*耶利米书* 1:1）。
+[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）有九个儿子，ʿĂnāthōth（亚˘纳¯梭¯思）是第八个（*历代志上* 7:8）。同名的城就在他支派 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的地方。几百年以后，**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）会在那里出生，他要传达 **YHWH** 的话（*耶利米书* 1:1）。
 
 是城用了这个人的名字，还是他的家族用了城的名字？文本没有解释。
 
@@ -21,13 +21,13 @@
 
 家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）。
 
-兄弟：[[Zemirah|Zəmīřāh]]（泽米¯喇¯°）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（阿˘维伊雅¯°）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
+兄弟：[[Zemirah|Zəmīřāh]]（泽米¯喇¯°）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]]（阿˘维伊雅¯°）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth（亚˘纳¯梭¯思），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth（亚˘纳¯梭¯思），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · עֲנָתוֹת
 
 叫这个名字的不止一个人；编号 6068 是他们共用的。
+
+Nature : personne

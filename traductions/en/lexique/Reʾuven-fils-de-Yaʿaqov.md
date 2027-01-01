@@ -21,7 +21,7 @@ The name says *see*; the reason says ==**YHWH** has seen==. The look she waits f
 
 ==The mandrakes.== His first gesture is that of a child for his mother: at the time of the wheat harvest, he brings her mandrakes from the fields (*Genesis* 30:14). Everything that follows between the two sisters starts from there — up to the birth of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
-==His father's bed.== A very short verse says that he went and lay with [[Bilhah|Bilhāh]], his father's concubine — the one who had been the **shifḥāh** of [[Řāḥél]] —, “*and [[Yisraʾel|Yisřāʾél]] heard of it*” (*Genesis* 35:22). The text says nothing more — at that moment.
+==His father's bed.== A very short verse says that he went and lay with [[Bilhah|Bilhāh]], his father's concubine — the one who had been the **shifḥāh** of [[Řāḥél]] —, “*and [[Yisraʾel|YisřāʾÉl]] heard of it*” (*Genesis* 35:22). The text says nothing more — at that moment.
 
 ==The cistern.== At [[Dotan|Dothān]], when the brothers want to kill [[Yosef-fils-de-Yaʿaqov|Yōséf]], it is he who says: no blood, throw him into this cistern — ==with the idea of coming back to take him out==. He comes back: the cistern is empty. He tears his clothes: “*the child is no more; and I, where am I to go?*” (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genesis* 37:29-30). Years later, in [[Mitsřayim]], when misfortune falls on the brothers, he reminds them of it: “*did I not tell you: do not commit **ḥātāʾ** against the child? And you did not listen*” (*Genesis* 42:22).
 
@@ -55,3 +55,5 @@ The other *ʾōnī*: [[Bèn-ʾŌnī]].
 — · רְאוּבֵן
 
 The dictionaries file this name under number 7205, that of Řəʾūvén, the tribe: the Hebrew text names the tribe there more often than the man from whom it has its name.
+
+Nature : personne

@@ -16,7 +16,7 @@ Der Rauch, (*kapnos* / καπνός), ist ein Wort der *Offenbarung*: 12 von 13 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht dem Wort in 18 von 19 Fällen (*ʿāshān* / עָשָׁן | *kapnos* / καπνός), „Rauch“.
 
-Dieser Rauch aber kann ein Kommen anzeigen. Am [[Sinai|Sīnay]] steigt **YHWH** im Feuer herab, und der Rauch steigt auf „*wie der Rauch des Schmelzofens*“ (*Exodus* 19:18). Als [[Yeshaʿyahu|Yəshaʿyāhū]] die Stimmen hört, die **qādōsh** rufen, „*füllte sich das Haus mit Rauch*“ (*Jesaja* 6:4).
+Dieser Rauch aber kann ein Kommen anzeigen. Am [[Sinai|Sīnay]] steigt **YHWH** im Feuer herab, und der Rauch steigt auf „*wie der Rauch des Schmelzofens*“ (*Exodus* 19:18). Als [[Yeshaʿyahu|YəshaʿYāhū]] die Stimmen hört, die **qādōsh** rufen, „*füllte sich das Haus mit Rauch*“ (*Jesaja* 6:4).
 
 Die *Offenbarung* nimmt das Bild auf: „*Der Tempel wurde erfüllt von* kapnou, *der von der* **kāvōd** von **ʾĔlohīm** *und von seiner Macht kam, und niemand konnte hineingehen*“ (*Offenbarung* 15:8). ==Der Rauch zeigt dort eine Gegenwart an.==
 

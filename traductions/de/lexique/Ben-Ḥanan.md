@@ -31,3 +31,5 @@ Die Brüder: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]] und [[Tilo
 ## Source
 
 1135 · בֶּן־חָנָן
+
+Nature : personne

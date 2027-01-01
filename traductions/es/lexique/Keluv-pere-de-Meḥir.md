@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · כְּלוּב
 
 Varias personas llevan este nombre; el número 3620 es el de todas ellas.
+
+Nature : personne

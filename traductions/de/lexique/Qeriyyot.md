@@ -40,3 +40,5 @@ Der Mann, dessen Name daran erinnert: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh
 ## Source
 
 7152 · קְרִיּוֹת
+
+Nature : lieu

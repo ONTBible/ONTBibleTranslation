@@ -14,13 +14,13 @@
 
 ## The name of a tribe, borne by a gatekeeper
 
-The first Yissākhāř gave his name to one of the tribes of [[Yisraʾel|Yisřāʾél]]. This one is not from that tribe. He is counted with the people of [[Lewi|Léwī]], who serve at the sanctuary. The seventh son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], he guards the gates with his father and his seven brothers (*1 Chronicles* 26:5).
+The first Yissākhāř gave his name to one of the tribes of [[Yisraʾel|YisřāʾÉl]]. This one is not from that tribe. He is counted with the people of [[Lewi|Léwī]], who serve at the sanctuary. The seventh son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], he guards the gates with his father and his seven brothers (*1 Chronicles* 26:5).
 
 ## See also
 
 House: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], the father.
 
-Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]] and [[Peʿulletay|Pəʿulləthay]].
+Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]] and [[Peʿulletay|Pəʿulləthay]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · יִשָּׂשכָר
 
 Several people bear this name; the number 3485 belongs to all of them.
+
+Nature : personne

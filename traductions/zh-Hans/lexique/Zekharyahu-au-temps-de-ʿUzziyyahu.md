@@ -1,4 +1,4 @@
-# Zəkhařyāhū（泽桦尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时代的
+# ZəkhařYāhū（泽桦尔雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）时代的
 
 ## 读音
 
@@ -12,28 +12,28 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Zəkhařyāhū* / זְכַרְיָהוּ）（泽桦尔雅¯胡¯）的意思是“Yāhū 记起了”，来自 *zākhař*，记起。Yāhū 是 **YHWH** 的简短形式。
+（*ZəkhařYāhū* / זְכַרְיָהוּ）（泽桦尔雅¯胡¯）的意思是“Yāhū 记起了”，来自 *zākhař*，记起。Yāhū 是 **YHWH** 的简短形式。
 
 ## 只要他还在
 
-[[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）十六岁当上 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫）。起初他寻求 **ʾĔlohīm**（艾˘罗熙¯姆），“*在 Zəkhařyāhū（泽桦尔雅¯胡¯）的日子*”（*历代志下* 26:5）。这个人懂得从 **ʾĔlohīm**（艾˘罗熙¯姆）来的异象。也可以译成：他教别人懂得这些异象。那时候，**mèlèkh**（麦列赫）做什么都顺利。
+[[ʿUzziyyahu|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）十六岁当上 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫）。起初他寻求 **ʾĔlohīm**（艾˘罗熙¯姆），“*在 ZəkhařYāhū（泽桦尔雅¯胡¯）的日子*”（*历代志下* 26:5）。这个人懂得从 **ʾĔlohīm**（艾˘罗熙¯姆）来的异象。也可以译成：他教别人懂得这些异象。那时候，**mèlèkh**（麦列赫）做什么都顺利。
 
-看得出 Zəkhařyāhū（泽桦尔雅¯胡¯）是给他出主意的人，可是书里没有讲他们任何一次见面。后来 [[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）以为自己什么都可以做，就进圣殿去亲手烧香（*历代志下* 26:16）。
+看得出 ZəkhařYāhū（泽桦尔雅¯胡¯）是给他出主意的人，可是书里没有讲他们任何一次见面。后来 [[ʿUzziyyahu|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）以为自己什么都可以做，就进圣殿去亲手烧香（*历代志下* 26:16）。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zəkhařyāhū（泽桦尔雅¯胡¯）]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（泽桦尔雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（泽桦尔雅¯胡¯），Bənāyāh（伯纳¯雅¯°）的儿子]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（泽桦尔雅¯胡¯），Yishshiyyāh（易什席伊雅¯°）的儿子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯）的儿子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（泽桦尔雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（泽桦尔雅¯胡¯），Yiddō（易德多¯）的父亲]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 ZəkhařYāhū（泽桦尔雅¯胡¯）]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），YoʾshiYYāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū（泽桦尔雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū（泽桦尔雅¯胡¯），BənāYāh（伯纳¯雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū（泽桦尔雅¯胡¯），YishshiYYāh（易什席伊雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū（泽桦尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），YəvèřèkhYāhū（耶苇咧赫雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū（泽桦尔雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū（泽桦尔雅¯胡¯），Yiddō（易德多¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · זְכַרְיָהוּ
 
 叫这个名字的不止一个人；编号 2148 是他们共用的。
+
+Nature : personne

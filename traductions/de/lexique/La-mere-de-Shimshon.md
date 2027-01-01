@@ -4,7 +4,7 @@
 
 Sie lebt in [[Tsorʿah|Tsořʿāh]]. Ihr Mann heißt [[Manoaḥ|Mānōaḥ]]. Von ihr gibt der Text den Namen nicht an. Er sagt, dass sie keine Kinder bekommen kann.
 
-Der **malʾākh** von **YHWH**, sein Gesandter, zeigt sich ihr, und nur ihr allein: „*Du wirst schwanger werden und einen Sohn zur Welt bringen*“ (*Richter* 13:3). Er gibt ihr genaue Anweisungen. Kein Wein, nichts Verbotenes zu essen. Und das Schermesser wird nicht über den Kopf des Jungen gehen, denn er wird vom Mutterleib an für **ʾĔlohīm** abgesondert sein. Er wird anfangen, [[Yisraʾel|Yisřāʾél]] aus der Hand der [[Pelishtim|Pəlishtīm]] zu befreien.
+Der **malʾākh** von **YHWH**, sein Gesandter, zeigt sich ihr, und nur ihr allein: „*Du wirst schwanger werden und einen Sohn zur Welt bringen*“ (*Richter* 13:3). Er gibt ihr genaue Anweisungen. Kein Wein, nichts Verbotenes zu essen. Und das Schermesser wird nicht über den Kopf des Jungen gehen, denn er wird vom Mutterleib an für **ʾĔlohīm** abgesondert sein. Er wird anfangen, [[Yisraʾel|YisřāʾÉl]] aus der Hand der [[Pelishtim|Pəlishtīm]] zu befreien.
 
 Sie geht und erzählt ihrem Mann alles. Sie sagt auch deutlich, was sie nicht weiß: „*Ich habe ihn nicht gefragt, woher er war, und er hat mir seinen Namen nicht gesagt*“ (*Richter* 13:6). Sie fügt sogar etwas hinzu, was der Gesandte nicht gesagt hatte: Der Junge wird abgesondert sein „*bis zum Tag seines Todes*“ (*Richter* 13:7).
 
@@ -33,3 +33,5 @@ Als er groß ist, will er [[La-femme-de-Timnah-epouse-de-Shimshon|eine Frau aus 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

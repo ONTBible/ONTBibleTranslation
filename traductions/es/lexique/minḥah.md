@@ -10,7 +10,7 @@
 
 ## No llegar con las manos vacías
 
-[[Yisraʾel|Yisřāʾél]] está sometido al rey de [[Moʾav|Mōʾāv]]. Unos hombres llegan ante él, cargados, con [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] al frente. Dejan en el suelo lo que traen, y los despiden (Jueces 3:15-18). Lo que traían se llama ==minḥāh== (*minḥāh* / מִנְחָה).
+[[Yisraʾel|YisřāʾÉl]] está sometido al rey de [[Moʾav|Mōʾāv]]. Unos hombres llegan ante él, cargados, con [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] al frente. Dejan en el suelo lo que traen, y los despiden (Jueces 3:15-18). Lo que traían se llama ==minḥāh== (*minḥāh* / מִנְחָה).
 
 A casa de un amigo tampoco se llega con las manos vacías. Pero allí se está entre iguales. ==Una minḥāh es lo que el pequeño le lleva al grande.== Dice: reconozco tu rango. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le manda una a su hermano, a quien engañó y a quien ahora teme (Génesis 32:14 (32:13)). Unos vencidos se la llevan a [[Dawid|Dāwid]] (2 Samuel 8:2).
 

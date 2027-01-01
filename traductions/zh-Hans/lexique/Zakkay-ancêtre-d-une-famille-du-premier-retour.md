@@ -29,3 +29,5 @@ Zakkay（扎克卡伊）的子孙，是从 [[Bavel|Bāvèl]]（巴¯苇勒）归
 ## Source
 
 2140 · זַכַּי
+
+Nature : personne

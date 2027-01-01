@@ -13,7 +13,7 @@
 
 ## An den Häusern entlang
 
-Auf der Ostseite, beim Pferdetor, stehen die Häuser nah an der Mauer. Jeder richtet auf, was er von zu Hause aus sieht. Tsādōq bessert „*gegenüber seinem Haus*“ aus (*Nehemia* 3:29). Er kommt nach den **kohănīm** und vor [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], dem Wächter eines Tores. Er ist also wahrscheinlich selbst **kohén**. Ein anderer [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], Sohn von [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], baut in der Nähe des Fischtors (*Nehemia* 3:4).
+Auf der Ostseite, beim Pferdetor, stehen die Häuser nah an der Mauer. Jeder richtet auf, was er von zu Hause aus sieht. Tsādōq bessert „*gegenüber seinem Haus*“ aus (*Nehemia* 3:29). Er kommt nach den **kohănīm** und vor [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]], dem Wächter eines Tores. Er ist also wahrscheinlich selbst **kohén**. Ein anderer [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], Sohn von [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], baut in der Nähe des Fischtors (*Nehemia* 3:4).
 
 ## Siehe auch
 
@@ -23,7 +23,7 @@ Das Haus: [[ʾImmer-pere-de-Tsadoq|ʾImméř]], der Vater.
 
 Sieben weitere Personen tragen ihn.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, Sohn von Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, Sohn von Baʿănāʾ]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, der kohén von Dāwid]]
@@ -42,3 +42,5 @@ Sieben weitere Personen tragen ihn.
 — · צָדוֹק
 
 Mehrere Personen tragen diesen Namen; die Nummer 6659 gehört ihnen allen.
+
+Nature : personne

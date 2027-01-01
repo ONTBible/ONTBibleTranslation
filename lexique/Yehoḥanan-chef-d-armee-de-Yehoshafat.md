@@ -23,14 +23,14 @@ Lui aussi est appelé « *le **sař*** », le chef. Le texte n'ajoute ce mot q
 
 Huit autres personnes le portent.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, présent à la fête du mur]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, père de YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Huit autres personnes le portent.
 — · יְהוֹחָנָן
 
 Plusieurs personnes portent ce nom ; le numéro 3076 est le leur à toutes.
+
+Nature : personne

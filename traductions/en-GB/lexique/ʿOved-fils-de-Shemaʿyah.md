@@ -1,4 +1,4 @@
-# ʿŌvéd, son of Shəmaʿyāh
+# ʿŌvéd, son of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## The grandfather's name
 
-The grandfather is called [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The grandson bears the first half of that name. He is the third son named of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). ʿŌvéd and his brothers are not simple guards: the verse before says that the sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] lead their father's house (*1 Chronicles* 26:6). Their service is to guard the gates of the house of **YHWH**.
+The grandfather is called [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The grandson bears the first half of that name. He is the third son named of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1 Chronicles* 26:7). ʿŌvéd and his brothers are not simple guards: the verse before says that the sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] lead their father's house (*1 Chronicles* 26:6). Their service is to guard the gates of the house of **YHWH**.
 
 ## See also
 
-House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], the father.
 
-Brothers: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|Səmakhyāhū]].
+Brothers: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|SəmakhYāhū]].
 
 ## The same name
 
@@ -29,7 +29,7 @@ Four other people bear it.
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, son of ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, son of Boʿaz]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř of Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Four other people bear it.
 — · עוֹבֵד
 
 Several people bear this name; the number 5744 belongs to all of them.
+
+Nature : personne

@@ -38,3 +38,5 @@ Der Sohn: [[ʿAnaq|ʿĂnāq]].
 ## Source
 
 704 · אַרְבַּע
+
+Nature : personne

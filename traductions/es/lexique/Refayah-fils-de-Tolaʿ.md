@@ -1,4 +1,4 @@
-# Řəfāyāh, hijo de Tōlāʿ
+# ŘəfāYāh, hijo de Tōlāʿ
 
 ## Pronunciación
 
@@ -10,25 +10,25 @@
 
 ## El **Shém**
 
-(*Řəfāyāh* / רְפָיָה). El nombre significa «Yāh ha curado», del verbo *řāfāʾ*, curar. Yāh es una forma corta de **YHWH**.
+(*ŘəfāYāh* / רְפָיָה). El nombre significa «Yāh ha curado», del verbo *řāfāʾ*, curar. Yāh es una forma corta de **YHWH**.
 
 ## El segundo de los seis hermanos
 
-A Řəfāyāh se lo nombra en segundo lugar entre los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], justo después de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Crónicas* 7:2). La lista da después los hijos y los nietos de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. De los de Řəfāyāh no dice nada. Es jefe de su casa, en la tribu de [[Yissakhar|Yissākhāř]].
+A ŘəfāYāh se lo nombra en segundo lugar entre los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], justo después de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Crónicas* 7:2). La lista da después los hijos y los nietos de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. De los de ŘəfāYāh no dice nada. Es jefe de su casa, en la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Ver también
 
 Su casa: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], su padre.
 
-Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]], [[Yivsam|Yivsām]] y [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]], [[Yivsam|Yivsām]] y [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendiente de Zəřubbāvèl]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, hijo de Yishʿī]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, hijo de Ḥūř]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendiente de Zəřubbāvèl]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, hijo de Yishʿī]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, hijo de Ḥūř]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · רְפָיָה
 
 Varias personas llevan este nombre; el número 7509 es el de todas ellas.
+
+Nature : personne

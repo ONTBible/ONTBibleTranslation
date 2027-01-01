@@ -1,4 +1,4 @@
-# Řékhāv（嘞桦¯弗），Malkiyyāh（玛勒基伊雅¯°）的父亲
+# Řékhāv（嘞桦¯弗），MalkiYYāh（玛勒基伊雅¯°）的父亲
 
 ## 读音
 
@@ -14,11 +14,11 @@
 
 ## 住帐篷的人？
 
-Řékhāv（嘞桦¯弗）的儿子 [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）重建了粪门（*尼希米记* 3:14）。更早有一个 [[Rekhav-pere-de-Yehonadav|Řékhāv]]（嘞桦¯弗），一个有名的家族就用他的名字。他的后代不喝酒，不盖房子，住在帐篷里（*耶利米书* 35:6-10）。如果 [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）出自这一家，那他现在就成了盖房子的人，还作了一个区的长官，那个区偏偏叫“葡萄园之家”。是不是这样，文本没有说。
+Řékhāv（嘞桦¯弗）的儿子 [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]]（玛勒基伊雅¯°）重建了粪门（*尼希米记* 3:14）。更早有一个 [[Rekhav-pere-de-Yehonadav|Řékhāv]]（嘞桦¯弗），一个有名的家族就用他的名字。他的后代不喝酒，不盖房子，住在帐篷里（*耶利米书* 35:6-10）。如果 [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]]（玛勒基伊雅¯°）出自这一家，那他现在就成了盖房子的人，还作了一个区的长官，那个区偏偏叫“葡萄园之家”。是不是这样，文本没有说。
 
 ## 另见
 
-儿子：[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）。
+儿子：[[Malkiyyah-fils-de-Rekhav|MalkiYYāh]]（玛勒基伊雅¯°）。
 
 ## 同名的人
 
@@ -38,3 +38,5 @@
 — · רֵכָב
 
 叫这个名字的不止一个人；编号 7394 是他们共用的。
+
+Nature : personne

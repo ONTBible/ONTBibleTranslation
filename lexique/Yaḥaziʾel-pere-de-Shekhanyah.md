@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, père de Shəkhanyāh
+# YaḥăzīʾÉl, père de ShəkhanYāh
 
 ## Prononciation
 
@@ -9,22 +9,22 @@
 
 ## Le **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) veut dire « **ʾÉl** voit ». **ʾÉl** est un nom de Dieu.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) veut dire « **ʾÉl** voit ». **ʾÉl** est un nom de Dieu.
 
 ## Le père d'un chef, mais lequel ?
 
-Trois cents hommes quittent [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], « *des fils de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], le fils de Yaḥăzīʾél* » (*Esdras* 8:5). La phrase se comprend de deux façons.
+Trois cents hommes quittent [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], « *des fils de [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], le fils de YaḥăzīʾÉl* » (*Esdras* 8:5). La phrase se comprend de deux façons.
 
-Yaḥăzīʾél peut être le père de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], qui a donné son nom à la famille. Il peut aussi être le père du chef de ce groupe, dont le nom manquerait. Partout ailleurs ou presque, la liste donne d'abord la famille, puis le chef, puis son père.
+YaḥăzīʾÉl peut être le père de [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], qui a donné son nom à la famille. Il peut aussi être le père du chef de ce groupe, dont le nom manquerait. Partout ailleurs ou presque, la liste donne d'abord la famille, puis le chef, puis son père.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, archer de Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, fils de Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, fils de Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén à la trompette]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, archer de Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, fils de ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, fils de Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén à la trompette]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Quatre autres personnes le portent.
 — · יַחֲזִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3166 est le leur à toutes.
+
+Nature : personne

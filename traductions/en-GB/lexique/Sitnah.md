@@ -35,3 +35,5 @@ The well before: [[ʿEseq|ʿÉsèq]]. The well after: [[Reḥovot|Řəḥovōth]
 ## Source
 
 7856 · שִׂטְנָה
+
+Nature : lieu

@@ -31,3 +31,5 @@
 ## Source
 
 507 · אֶלֶף
+
+Nature : lieu

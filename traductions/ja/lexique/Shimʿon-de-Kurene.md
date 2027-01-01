@@ -65,3 +65,5 @@ Shimʿōn（シㇺʿオーン）は、[[Mitsrayim|Mitsřayim]]（ミツライィ
 G4613 · Σίμων
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

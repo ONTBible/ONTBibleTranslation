@@ -13,7 +13,7 @@
 
 ## El primer padre de la lista
 
-Catorce [[Lewi|Ləwiyyim]] se levantan para limpiar el Templo al principio del reinado de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. El primero es [[Maḥat-fils-de-ʿAmasay|Maḥath]], «*hijo de ʿĂmāsay*» (*2 Crónicas* 29:12). La genealogía de [[Heman-le-chanteur|Hémān]], el cantor del tiempo de [[Dawid|Dāwid]], contiene ya un Maḥath hijo de un ʿĂmāsay (*1 Crónicas* 6:20 (6:35)). Son antepasados mucho más antiguos, de la misma rama de [[Qehat|Qəhāth]]. En ella se retomaban, pues, los nombres de antaño.
+Catorce [[Lewi|Ləwiyyim]] se levantan para limpiar el Templo al principio del reinado de [[Ḥizqiyyahu|ḤizqiYYāhū]]. El primero es [[Maḥat-fils-de-ʿAmasay|Maḥath]], «*hijo de ʿĂmāsay*» (*2 Crónicas* 29:12). La genealogía de [[Heman-le-chanteur|Hémān]], el cantor del tiempo de [[Dawid|Dāwid]], contiene ya un Maḥath hijo de un ʿĂmāsay (*1 Crónicas* 6:20 (6:35)). Son antepasados mucho más antiguos, de la misma rama de [[Qehat|Qəhāth]]. En ella se retomaban, pues, los nombres de antaño.
 
 ## Ver también
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · עֲמָשַׂי
 
 Varias personas llevan este nombre; el número 6022 es el de todas ellas.
+
+Nature : personne

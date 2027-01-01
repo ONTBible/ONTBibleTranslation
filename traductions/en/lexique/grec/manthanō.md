@@ -14,7 +14,7 @@
 
 ### Learning to do
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for (*lāmad* / לָמַד | *manthanō* / μανθάνω), to learn, in 7 of the 10 uses compared. ==You can learn a skill there as well as a lesson.== A young lion “*learned to tear its prey*” (*Ezekiel* 19:3). And in [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** commands: “*Learn to do good*” (*Isaiah* 1:17).
+The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for (*lāmad* / לָמַד | *manthanō* / μανθάνω), to learn, in 7 of the 10 uses compared. ==You can learn a skill there as well as a lesson.== A young lion “*learned to tear its prey*” (*Ezekiel* 19:3). And in [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** commands: “*Learn to do good*” (*Isaiah* 1:17).
 
 In the same way, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sends off those who find fault with the company at his table: “*Go*, mathete *what this means:* **ḥèsèd** *is what I want, and not sacrifice*” (*Matthew* 9:13). The sentence is from [[Hosheaʿ|Hōshéaʿ]] (*Hosea* 6:6).
 

@@ -22,7 +22,7 @@ Certains lisent un nom d'homme : les chars de ʿAmmīnādāv, un inconnu célèb
 
 Deux autres personnes le portent.
 
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, chef des fils de ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, chef des fils de ʿUzzīʾÉl]]
 - [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv, fils de Řām]]
 
 ## D'où nous le savons
@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

@@ -33,6 +33,10 @@ L'arbre du jardin est celui de la **daʿath** du **tōv** et du **řaʿ** (Genè
 
 Plus tard, le roi [[Shelomoh|Shəlomoh]] demandera à **YHWH** de savoir « *distinguer* **tōv** *de* **řaʿ** », pour juger son peuple (1 Rois 3:9). Lui, il le demande.
 
+## Le pluriel
+
+Au pluriel : **řāʿīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad. Le mot et le féminin *řāʿāh*, « malheur, méfait », y font ensemble 664 emplois.

@@ -38,3 +38,5 @@ Die Stadt: [[Korinthos]]. Die Leute: [[Stefanas]], [[Akhaikos]], der den Namen d
 ## Source
 
 G882 · Ἀχαΐα
+
+Nature : lieu

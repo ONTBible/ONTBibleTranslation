@@ -26,3 +26,5 @@ Nākhōn ist vielleicht der Besitzer dieser Tenne. Es kann auch der Name des Ort
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

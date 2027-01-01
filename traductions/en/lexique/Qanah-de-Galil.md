@@ -17,7 +17,7 @@ English calls it Cana of Galilee. The village is known to us only through the Gr
 
 ## The village
 
-A village in the hills of lower [[Gālīl]], north of [[Natsrat|Nātsəřath]]. ==Two places compete for its name==: Kafr Kanna, where visitors have been shown the church of the wedding for centuries, and Khirbet Qana, a ruined hill farther north, where a Jewish village from Roman times has been excavated. The ONT does not decide. It is the village of [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*John* 21:2), the one who asked whether anything good could come out of [[Natsrat|Nātsəřath]] (*John* 1:46).
+A village in the hills of lower [[Gālīl]], north of [[Natsrat|Nātsəřath]]. ==Two places compete for its name==: Kafr Kanna, where visitors have been shown the church of the wedding for centuries, and Khirbet Qana, a ruined hill farther north, where a Jewish village from Roman times has been excavated. The ONT does not decide. It is the village of [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*John* 21:2), the one who asked whether anything good could come out of [[Natsrat|Nātsəřath]] (*John* 1:46).
 
 ### The wedding
 
@@ -48,3 +48,5 @@ Its region: [[Gālīl]]. Its neighbor: [[Natsrat|Nātsəřath]]. The town below:
 G2580 · Κανά
 
 The village comes to us only from the Greek of *John*, Κανὰ τῆς Γαλιλαίας. The Hebrew text does name places called Qānāh, but they are other places.
+
+Nature : lieu

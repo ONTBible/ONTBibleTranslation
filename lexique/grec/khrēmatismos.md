@@ -12,7 +12,7 @@
 
 Un roi répond à une requête, un juge rend sa décision, un dieu répond à qui l'interroge : les trois réponses s'appellent (*khrēmatismos* / χρηματισμός). C'est une parole officielle, attendue, qui règle une affaire.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle la plainte d'[[ʾEliyyahu|ʾÉliyyāhū]] : on a tué les **nəvīʾīm**, et il est resté seul. « *Mais que lui dit le* khrēmatismos ? *Je me suis gardé sept mille hommes, qui n'ont pas plié le genou devant* [[Baʿal]] » (*Romains* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] ne nomme pas celui qui parle. Dans *1 Rois* 19:18, c'est **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle la plainte d'[[ʾEliyyahu|ʾÉliYYāhū]] : on a tué les **nəvīʾīm**, et il est resté seul. « *Mais que lui dit le* khrēmatismos ? *Je me suis gardé sept mille hommes, qui n'ont pas plié le genou devant* [[Baʿal]] » (*Romains* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] ne nomme pas celui qui parle. Dans *1 Rois* 19:18, c'est **YHWH**.
 
 ## D'où nous le savons
 

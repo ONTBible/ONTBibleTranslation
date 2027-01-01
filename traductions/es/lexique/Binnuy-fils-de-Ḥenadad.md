@@ -13,7 +13,7 @@
 
 ## Hasta la esquina
 
-Binnūy repara un segundo tramo de la muralla. Parte de la casa de [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] y llega hasta la esquina, allí donde el muro gira (*Nehemías* 3:24).
+Binnūy repara un segundo tramo de la muralla. Parte de la casa de [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]] y llega hasta la esquina, allí donde el muro gira (*Nehemías* 3:24).
 
 Un segundo tramo supone uno primero, pero la lista no da ninguno con este nombre. Solo cita a [[Bawway]], que es también hijo de [[Ḥenadad-pere-de-Bawway|Ḥénādād]] (*Nehemías* 3:18). Los dos nombres designan quizá a un solo hombre. Más tarde, un Binnūy «*de los hijos de [[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]*» firma entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:10 (10:9)). Es muy probablemente él.
 
@@ -27,7 +27,7 @@ Otras tres personas lo llevan.
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy de la familia de Paḥath Mōʾāv]]
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy de la segunda familia de Bānī]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, padre de Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, padre de NōʿadYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · בִּנּוּי
 
 Varias personas llevan este nombre; el número 1131 es el de todas ellas.
+
+Nature : personne

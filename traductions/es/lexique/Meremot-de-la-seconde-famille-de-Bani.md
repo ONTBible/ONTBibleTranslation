@@ -20,7 +20,7 @@ Al mismo tiempo vive un [[Meremot-fils-d-ʾUriyyah|Məřémōth]] más conocido,
 
 Otra persona lo lleva.
 
-- [[Meremot-fils-d-ʾUriyyah|Məřémōth, hijo de ʾŪřiyyāh]]
+- [[Meremot-fils-d-ʾUriyyah|Məřémōth, hijo de ʾŪřiYYāh]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · מְרֵמוֹת
 
 Varias personas llevan este nombre; el número 4822 es el de todas ellas.
+
+Nature : personne

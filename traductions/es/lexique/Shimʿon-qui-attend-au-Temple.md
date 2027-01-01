@@ -15,7 +15,7 @@
 
 ## Una promesa para él solo
 
-Shimʿōn vive en [[Yerushalayim|Yəřūshālayim]]. *Lucas* no da ni su padre, ni su oficio, ni su edad. Dice que es justo, y atento a **ʾĔlohīm**. Espera «*la consolación*» de su pueblo, [[Yisraʾel|Yisřāʾél]] (*Lucas* 2:25): el día en que será levantado de nuevo.
+Shimʿōn vive en [[Yerushalayim|Yəřūshālayim]]. *Lucas* no da ni su padre, ni su oficio, ni su edad. Dice que es justo, y atento a **ʾĔlohīm**. Espera «*la consolación*» de su pueblo, [[Yisraʾel|YisřāʾÉl]] (*Lucas* 2:25): el día en que será levantado de nuevo.
 
 La **Řūaḥ ha-Qodèsh**, el soplo de **ʾĔlohīm**, reposa sobre él. Ella le ha hecho saber una cosa: no verá la muerte antes de haber visto al Ungido de **YHWH**, en griego el *Khristos* (*Lucas* 2:26). Un ungido es un hombre elegido, sobre quien se ha derramado aceite.
 
@@ -74,3 +74,5 @@ Otras trece personas lo llevan, sin contar a [[Kefaʾ|Kéfāʾ]], que primero se
 G4826 · Συμεών
 
 Este hombre solo nos llega por el griego de *Lucas*, Συμεών. El hebreo dado aquí es el nombre que está detrás.
+
+Nature : personne

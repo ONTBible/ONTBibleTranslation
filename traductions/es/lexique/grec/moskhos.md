@@ -17,7 +17,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, le dio animales adult
 
 El *pař* es el animal que [[ʾAharon|ʾAhăřon]] lleva para entrar en el **qodèsh** (*Levítico* 16:3). La carta a los Hebreos piensa en ello: el Ungido entró «*no por la sangre de machos cabríos y de* moskhōn, *sino por su propia sangre*» (*Hebreos* 9:12).
 
-Cerca del trono, el segundo ser viviente es «*semejante a un* moskhō» (*Apocalipsis* 4:7). En [[Yeḥezqeʾl|Yəḥèzqéʾl]], una de las cuatro caras es la de un *shōř* (*Ezequiel* 1:10).
+Cerca del trono, el segundo ser viviente es «*semejante a un* moskhō» (*Apocalipsis* 4:7). En [[Yeḥezqeʾl|YəḥèzqÉʾl]], una de las cuatro caras es la de un *shōř* (*Ezequiel* 1:10).
 
 ## Cómo lo sabemos
 

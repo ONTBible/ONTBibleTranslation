@@ -21,7 +21,7 @@ Naʿămān is the second son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], after [[ʾA
 
 House: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the father.
 
-Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## The same name
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · נַעֲמָן
 
 Several people bear this name; the number 5283 belongs to all of them.
+
+Nature : personne

@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · אֲחִימַן
 
 Mehrere Personen tragen diesen Namen; die Nummer 289 gehört ihnen allen.
+
+Nature : personne

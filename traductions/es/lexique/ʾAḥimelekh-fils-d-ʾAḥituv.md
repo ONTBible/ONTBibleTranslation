@@ -38,7 +38,7 @@ Un solo hijo de ʾĂḥīmèlèkh se salva: [[ʾEvyatar|ʾÈvyāthāř]]. Corre 
 
 ## ¿Un segundo nombre?
 
-Otro **kohén**, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], «*hijo de [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]*», acompaña ya a [[Shaʾul-fils-de-Qish|Shāʾūl]] a la guerra antes en el relato (*1 Samuel* 14:3). Tiene el mismo padre. ¿Es ʾĂḥīmèlèkh con otro nombre, o su hermano? El texto no lo precisa.
+Otro **kohén**, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh]], «*hijo de [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]*», acompaña ya a [[Shaʾul-fils-de-Qish|Shāʾūl]] a la guerra antes en el relato (*1 Samuel* 14:3). Tiene el mismo padre. ¿Es ʾĂḥīmèlèkh con otro nombre, o su hermano? El texto no lo precisa.
 
 ## Ver también
 
@@ -64,3 +64,5 @@ Otras dos personas lo llevan.
 — · אֲחִימֶלֶךְ
 
 Varias personas llevan este nombre; el número 288 es el de todas ellas.
+
+Nature : personne

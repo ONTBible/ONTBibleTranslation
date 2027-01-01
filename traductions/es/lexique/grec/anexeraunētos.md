@@ -11,7 +11,7 @@
 
 Vacían los cofres, levantan las esteras, registran cada rincón. El verbo *exeraunaō* dice ese registro llevado hasta el final. Lo que es (*anexeraunētos* / ἀνεξεραύνητος) no se deja registrar: nadie hace su inventario.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de hablar largamente de [[Yisraʾel|Yisřāʾél]] y de los **gōyim**. Se detiene y exclama: «¡*Oh profundidad de la riqueza, de la* **ḥokhmāh** *y de la* **daʿath** *de* **ʾĔlohīm**! *¡Qué* anexeraunēta *son sus juicios!*» (*Romanos* 11:33). La palabra no dice que esos juicios sean absurdos. Dice que nuestras manos no les tocan el fondo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de hablar largamente de [[Yisraʾel|YisřāʾÉl]] y de los **gōyim**. Se detiene y exclama: «¡*Oh profundidad de la riqueza, de la* **ḥokhmāh** *y de la* **daʿath** *de* **ʾĔlohīm**! *¡Qué* anexeraunēta *son sus juicios!*» (*Romanos* 11:33). La palabra no dice que esos juicios sean absurdos. Dice que nuestras manos no les tocan el fondo.
 
 ## Cómo lo sabemos
 

@@ -14,11 +14,11 @@
 
 ## En el linaje de los kohănīm
 
-Məřāyōth es hijo de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] y padre de [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] (*1 Crónicas* 5:32-33 (6:6-7)). Desciende de [[ʾAharon|ʾAhăřon]], el primer **kohén**. Entre sus bisnietos está [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], el **kohén** de [[Dawid|Dāwid]].
+Məřāyōth es hijo de [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] y padre de [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] (*1 Crónicas* 5:32-33 (6:6-7)). Desciende de [[ʾAharon|ʾAhăřon]], el primer **kohén**. Entre sus bisnietos está [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], el **kohén** de [[Dawid|Dāwid]].
 
 ## Seis nombres saltados
 
-El libro de *Esdras* da también este linaje, remontándose desde [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Allí se lee: «*hijo de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], hijo de Məřāyōth*» (*Esdras* 7:3). En las *Crónicas*, seis hombres se colocan entre esos dos.
+El libro de *Esdras* da también este linaje, remontándose desde [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Allí se lee: «*hijo de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], hijo de Məřāyōth*» (*Esdras* 7:3). En las *Crónicas*, seis hombres se colocan entre esos dos.
 
 En hebreo, «hijo» puede significar «descendiente». La lista de *Esdras* es más corta, y no por ello es necesariamente falsa. También es posible que un copista se saltara una línea, porque varios nombres se repiten.
 
@@ -30,9 +30,9 @@ Después de la vuelta de [[Bavel|Bāvèl]], una familia de **kohănīm** lleva t
 
 ## Ver también
 
-Su casa: [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]], su padre.
+Su casa: [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]], su padre.
 
-Su hijo: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
+Su hijo: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]].
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Su hijo: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
 — · מְרָיוֹת
 
 El número 4812 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

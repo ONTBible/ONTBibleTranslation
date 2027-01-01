@@ -19,13 +19,13 @@ Der Erzähler verurteilt nicht, er entschuldigt nicht. ==Er erzählt, und er nen
 
 ## Der Nachbar gegenüber
 
-Das Kind wird zu einem Volk, das östlich vom Salzmeer wohnt. Mit [[Yisraʾel|Yisřāʾél]] ist die Geschichte wechselhaft:
+Das Kind wird zu einem Volk, das östlich vom Salzmeer wohnt. Mit [[Yisraʾel|YisřāʾÉl]] ist die Geschichte wechselhaft:
 
 - **YHWH** verbietet, es anzugreifen, denn er hat dieses Land „*den Söhnen von [[Lōt]]*“ gegeben (*Deuteronomium* 2:9);
-- ein König von Mōʾāv beherrscht [[Yisraʾel|Yisřāʾél]] achtzehn Jahre lang (*Richter* 3:14);
+- ein König von Mōʾāv beherrscht [[Yisraʾel|YisřāʾÉl]] achtzehn Jahre lang (*Richter* 3:14);
 - [[Dawid|Dāwid]] vertraut auf der Flucht seinen Vater und seine Mutter dem König von Mōʾāv an (*1. Samuel* 22:3).
 
-Mōʾāv hat auch selbst gesprochen, mit seiner eigenen Stimme. ==Ein großer Stein, beschriftet von seinem König [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]==, erzählt, wie er seine Städte von [[Yisraʾel|Yisřāʾél]] zurückgenommen hat, im neunten Jahrhundert vor unserer Zeitrechnung. Er steht im Louvre. Seine Sprache ist eine nahe Verwandte des Hebräischen.
+Mōʾāv hat auch selbst gesprochen, mit seiner eigenen Stimme. ==Ein großer Stein, beschriftet von seinem König [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]==, erzählt, wie er seine Städte von [[Yisraʾel|YisřāʾÉl]] zurückgenommen hat, im neunten Jahrhundert vor unserer Zeitrechnung. Er steht im Louvre. Seine Sprache ist eine nahe Verwandte des Hebräischen.
 
 Und dann gibt es [[Rut|Řūth]]. Sie kommt aus Mōʾāv, sie folgt ihrer Schwiegermutter bis nach [[Beit-Leḥem|Béth Lèḥèm]], und ihr Sohn wird ==der Großvater von [[Dawid|Dāwid]]== sein (*Rut* 4:17).
 
@@ -46,3 +46,5 @@ Die vor ihm dort wohnten: die [[ʾÉmīm]].
 ## Source
 
 4124 · מוֹאָב
+
+Nature : personne · peuple · lieu

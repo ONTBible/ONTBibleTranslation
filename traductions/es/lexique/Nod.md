@@ -46,3 +46,5 @@ El punto de referencia: [[ʿÉdèn]].
 ## Source
 
 5113 · נוֹד
+
+Nature : lieu

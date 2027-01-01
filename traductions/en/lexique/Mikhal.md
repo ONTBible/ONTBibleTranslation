@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*Mīkhal* / מִיכַל) — Michal in our Bibles. It is usually read as a short form of [[Mīkhāʾél]] — “==who is like **ʾÉl**?==” —, the question without its end. The etymology is not certain, and the ONT does not present it as established.
+(*Mīkhal* / מִיכַל) — Michal in our Bibles. It is usually read as a short form of [[MīkhāʾÉl]] — “==who is like **ʾÉl**?==” —, the question without its end. The etymology is not certain, and the ONT does not present it as established.
 
 ## What the text does with it
 
@@ -22,22 +22,24 @@ The first window. The men of [[Shaʾul-fils-de-Qish|Shāʾūl]] are guarding the
 
 The second window. The ark of **YHWH** enters the city of [[Dawid|Dāwid]], and [[Dawid|Dāwid]] leaps and whirls before **YHWH**. “*Mīkhal, daughter of [[Shaʾul-fils-de-Qish|Shāʾūl]], was looking through the window*” — the text does not say “wife of [[Dawid|Dāwid]]” — “*and she despised him in her **lév***” (*2 Samuel* 6:16).
 
-She goes out to meet him, and her words are about **kāvōd**: “*What **kāvōd** he has given himself today, the **mèlèkh** of [[Yisřāʾél]], uncovering himself in front of the servant women of his servants!*” [[Dawid|Dāwid]] answers her with the same word: with those very servant women, ==that is where he will have weight== (*2 Samuel* 6:20-22). The quarrel is about what has weight.
+She goes out to meet him, and her words are about **kāvōd**: “*What **kāvōd** he has given himself today, the **mèlèkh** of [[YisřāʾÉl]], uncovering himself in front of the servant women of his servants!*” [[Dawid|Dāwid]] answers her with the same word: with those very servant women, ==that is where he will have weight== (*2 Samuel* 6:20-22). The quarrel is about what has weight.
 
 The chapter ends on one sentence: “*And Mīkhal, daughter of [[Shaʾul-fils-de-Qish|Shāʾūl]], had no child until the day of her death*” (*2 Samuel* 6:23). The text sets it down next, ==without saying what it follows from==.
 
-One last verse names her again, and it is a difficult one. *2 Samuel* 21:8 speaks of the five sons “*whom Mīkhal, daughter of [[Shaʾul-fils-de-Qish|Shāʾūl]], bore to [[ʿAdriʾel|ʿAdřīʾél]]*”. But [[ʿAdriʾel|ʿAdřīʾél]] was the husband of her sister [[Merav|Méřav]] (*1 Samuel* 18:19), and some of the ancient translations, Greek and Syriac, read “[[Merav|Méřav]]” here. The received text does not resolve the discrepancy.
+One last verse names her again, and it is a difficult one. *2 Samuel* 21:8 speaks of the five sons “*whom Mīkhal, daughter of [[Shaʾul-fils-de-Qish|Shāʾūl]], bore to [[ʿAdriʾel|ʿAdřīʾÉl]]*”. But [[ʿAdriʾel|ʿAdřīʾÉl]] was the husband of her sister [[Merav|Méřav]] (*1 Samuel* 18:19), and some of the ancient translations, Greek and Syriac, read “[[Merav|Méřav]]” here. The received text does not resolve the discrepancy.
 
 ## See also
 
-Her father: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Her brother: [[Yehonatan|Yəhōnāthān]]. Her husband: [[Dāwid]]. The name of which hers would be the short form: [[Mīkhāʾél]].
+Her father: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Her brother: [[Yehonatan|Yəhōnāthān]]. Her husband: [[Dāwid]]. The name of which hers would be the short form: [[MīkhāʾÉl]].
 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 18 times, in 17 verses: ten times in *1 Samuel*, seven in *2 Samuel*, one in *1 Chronicles* (15:29), which takes up the window scene again. The count of the uses of the verb *ʾāhav*, “to love”, with a woman as subject was made on the same text.
-- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכַל: perhaps a contraction of Mīkhāʾél. They hold Mīkhal, in *2 Samuel* 21:8, to be a mistake in place of Méřav.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכַל: perhaps a contraction of MīkhāʾÉl. They hold Mīkhal, in *2 Samuel* 21:8, to be a mistake in place of Méřav.
 - [“Michal”, *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/michal), for the ancient translations of *2 Samuel* 21:8 and for the reference to the Talmud (*Sanhedrin* 19b), which discusses the discrepancy.
 
 ## Source
 
 4324 · מִיכַל
+
+Nature : personne

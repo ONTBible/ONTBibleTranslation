@@ -31,3 +31,5 @@ Sākhəyāh（サーッヘ˘ヤー）の名は、[[Yeʿuts|Yəʿūts]]（イェ�
 ## Source
 
 7634 · שָׂכְיָה
+
+Nature : personne

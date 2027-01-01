@@ -27,3 +27,5 @@ Akhaikos es nombrado en último lugar. Quizá pertenecía a la casa de [[Stefana
 G883 · Ἀχαϊκός
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀχαϊκός.
+
+Nature : personne

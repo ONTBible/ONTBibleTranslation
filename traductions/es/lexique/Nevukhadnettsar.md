@@ -27,7 +27,7 @@ Es el rey que toma [[Yerushalayim|Yəřūshālayim]]. Una crónica de Babilonia,
 
 El relato hebreo cuenta lo que sigue. Asedia la ciudad, se lleva al rey y a los artesanos, y luego, el decimonoveno año de su reinado, su jefe de la guardia quema la casa de **YHWH** (2 Reyes 25:8). El texto fecha la ruina por los años del rey que la causa.
 
-Y es de él de quien **YHWH** dice, por [[Yirmeyahu|Yiřməyāhū]]: ==«*mi siervo*»== (Jeremías 25:9; 27:6). Le da los países, y hasta los animales de los campos. El destructor es ==un instrumento nombrado==, y no lo sabe.
+Y es de él de quien **YHWH** dice, por [[Yirmeyahu|YiřməYāhū]]: ==«*mi siervo*»== (Jeremías 25:9; 27:6). Le da los países, y hasta los animales de los campos. El destructor es ==un instrumento nombrado==, y no lo sabe.
 
 El corpus le lleva incluso las cuentas. Su ejército se desgasta contra [[Tsoř]] — ==cada cabeza rapada, cada hombro desollado== — y no recibe ningún salario. Entonces **YHWH** le da [[Mitsřayim]] en pago, ==«*porque han trabajado para mí*»== (Ezequiel 29:18-20).
 
@@ -41,7 +41,7 @@ Al final, ==levanta los ojos hacia los **shāmayim**, y la inteligencia vuelve a
 
 ## Ver también
 
-Su imperio: [[Bāvèl]], los [[Kasdīm]]. Los que se cruzan con él: [[Dāniyyéʾl]], [[Yirmeyahu|Yiřməyāhū]], [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Lo que asedia: [[Yerushalayim|Yəřūshālayim]] y [[Tsoř]]. El que devuelve los **kélīm** que él tomó: [[Kōřèsh]].
+Su imperio: [[Bāvèl]], los [[Kasdīm]]. Los que se cruzan con él: [[DāniyyÉʾl]], [[Yirmeyahu|YiřməYāhū]], [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Lo que asedia: [[Yerushalayim|Yəřūshālayim]] y [[Tsoř]]. El que devuelve los **kélīm** que él tomó: [[Kōřèsh]].
 
 ## Cómo lo sabemos
 
@@ -58,3 +58,5 @@ Nevukhadneʾttsar · Nevukhadreʾttsar · Nevukhadnetsar
 ## Source
 
 5019 + 5020 · נְבוּכַדְנֶאצַּר
+
+Nature : personne

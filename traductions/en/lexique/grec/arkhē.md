@@ -27,7 +27,7 @@ That is the meaning that comes back in *Jude*: the **malʾākhīm** “*who did 
 
 ### One Greek word, several Hebrew words
 
-In the plural, the *arkhai* go in a pair with the *exousiai*: “*whether* arkhai *or* exousiai”, *Colossians* 1:16; “*against the* arkhai, *against the* exousiai”, *Ephesians* 6:12. Greek also hears in it the neighboring word *arkhōn*, the leader, the word that **sař** becomes seventy-nine times out of a hundred in the Septuagint. In *Daniel* 10:13, [[Mikhaʾel|Mīkhāʾél]], “*one of the first* **sāřīm**”, is an *arkhōn* there.
+In the plural, the *arkhai* go in a pair with the *exousiai*: “*whether* arkhai *or* exousiai”, *Colossians* 1:16; “*against the* arkhai, *against the* exousiai”, *Ephesians* 6:12. Greek also hears in it the neighboring word *arkhōn*, the leader, the word that **sař** becomes seventy-nine times out of a hundred in the Septuagint. In *Daniel* 10:13, [[Mikhaʾel|MīkhāʾÉl]], “*one of the first* **sāřīm**”, is an *arkhōn* there.
 
 This is where you can measure what the Greek gains and loses. It holds in a single family — *arkhē*, *arkhō*, *arkhōn* — what Hebrew shares out among *řoʾsh*, *řéʾshīth*, *təḥillāh*, *qèdèm*, *mèmshālāh* and **sař**. Beginning and commanding touch there so closely that you no longer know which one you are hearing. Hebrew keeps them in separate words, and ==it is the reader who makes the link==: the head, the first share, the leader.
 

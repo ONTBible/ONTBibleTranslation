@@ -19,7 +19,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, los nueve usos com
 
 *Lucas* abre su relato de la misma manera: una pareja de edad, sin hijos, «*porque* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] *era* steira» (*Lucas* 1:7). Luego un **malʾākh** anuncia a [[Miryam-mère-de-Yeshuaʿ|Miřyām]] que su parienta está en el sexto mes, «*ella a la que llaman* steira» (*Lucas* 1:36).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Alégrate,* steira, *tú que no das a luz*» (*Gálatas* 4:27).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Alégrate,* steira, *tú que no das a luz*» (*Gálatas* 4:27).
 
 ## Cómo lo sabemos
 

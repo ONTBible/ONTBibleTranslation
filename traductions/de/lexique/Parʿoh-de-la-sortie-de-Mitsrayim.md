@@ -44,7 +44,7 @@ Pařʿoh steht auf und lässt [[Mosheh|Moshèh]] und [[ʾAharon|ʾAhăřon]] im 
 
 Das Volk ist unterwegs, und Pařʿoh bereut es: „*Was haben wir getan?*“ (*Exodus* 14:5). Seine Sklaven sind weg. Er spannt seinen Wagen an, sammelt sechshundert ausgewählte Wagen und holt das Volk ein, das am Ufer des Meeres lagert.
 
-Das Meer öffnet sich, [[Yisraʾel|Yisřāʾél]] zieht trockenen Fußes hindurch. Die Wagen fahren hinter ihm hinein. Am Morgen kommt das Wasser zurück. Vom Heer von Pařʿoh „*blieb kein einziger übrig*“ (*Exodus* 14:28).
+Das Meer öffnet sich, [[Yisraʾel|YisřāʾÉl]] zieht trockenen Fußes hindurch. Die Wagen fahren hinter ihm hinein. Am Morgen kommt das Wasser zurück. Vom Heer von Pařʿoh „*blieb kein einziger übrig*“ (*Exodus* 14:28).
 
 Und er? Die Erzählung spricht von seinen Pferden, seinen Wagen, seinen Reitern. Sie sagt nicht klar, dass der **mèlèkh** mit ihnen gestorben ist. Ein Psalm singt, dass **YHWH** „*Pařʿoh und sein Heer ins Meer schüttelte*“ (*Psalmen* 136:15).
 
@@ -63,11 +63,11 @@ Acht weitere Personen tragen ihn.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, zur Zeit von ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, zur Zeit von Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, zur Zeit von Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, der mit dem Weinbecher]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, der die Jungen in den Fluss wirft]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von TsidqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -83,3 +83,5 @@ Acht weitere Personen tragen ihn.
 G5328 · Φαραώ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6547 gehört ihnen allen.
+
+Nature : personne

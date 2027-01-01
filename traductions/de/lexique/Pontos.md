@@ -37,3 +37,5 @@ Der von dort kommt: [[Akulas|Akulas]]. Der an die Menschen dort schreibt: [[Kefa
 G4195 · Πόντος
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

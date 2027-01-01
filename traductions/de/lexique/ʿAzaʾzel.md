@@ -23,7 +23,7 @@ Die ONT legt sich nicht fest.
 
 Die späteren Erzählungen haben gewählt: Es ist jemand. Bei [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ist ʿĂzāʾzél einer der **ʿīřīn**, die ihren Wachposten verlassen haben. Er lehrt die Menschen, Schwerter und Schilde zu machen, und auch Armreife und Augenschminke (*1. Henoch* 8:1).
 
-Seine Strafe ähnelt dem Ritus. [[Rafaʾel|Řāfāʾél]] erhält den Befehl, ihm Hände und Füße zu binden und ihn in eine Öffnung in der Wüste zu werfen, unter raue Steine. „*Schreibe ihm die ganze* **ḥattāʾth** *zu*“ (*1. Henoch* 10:4-8). ==Die Wüste, und die Last aller auf einem Einzigen.== Viele Gelehrte meinen, dass diese Erzählung den Bock aus *Levitikus* neu liest. Sie selbst sagt es nicht.
+Seine Strafe ähnelt dem Ritus. [[Rafaʾel|ŘāfāʾÉl]] erhält den Befehl, ihm Hände und Füße zu binden und ihn in eine Öffnung in der Wüste zu werfen, unter raue Steine. „*Schreibe ihm die ganze* **ḥattāʾth** *zu*“ (*1. Henoch* 10:4-8). ==Die Wüste, und die Last aller auf einem Einzigen.== Viele Gelehrte meinen, dass diese Erzählung den Bock aus *Levitikus* neu liest. Sie selbst sagt es nicht.
 
 Im *Ḥăzōn ʾAvřāhām* erscheint er als unreiner Vogel und kommt, um mit [[ʾAvraham|ʾAvřāhām]] zu sprechen, während dieser opfert.
 
@@ -36,7 +36,7 @@ Wo der **shém** wiederkehrt: *Wa-yiqřāʾ* 16, der Bock, der in die Wüste ges
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort viermal, immer in Levitikus 16 (Verse 8, 10 und 26).
-- [Babylonischer Talmud, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), für den harten Felsen. Dieselbe Stelle überliefert eine andere Lesart: Der Bock macht die Schuld zweier gefallener Wesen wieder gut, ʿUzzāʾ und ʿĂzāʾél.
+- [Babylonischer Talmud, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), für den harten Felsen. Dieselbe Stelle überliefert eine andere Lesart: Der Bock macht die Schuld zweier gefallener Wesen wieder gut, ʿUzzāʾ und ʿĂzāʾÉl.
 - ==Klein==, etymologisches Wörterbuch des Hebräischen, und ==Ben-Yehuda==, *Thesaurus*, unter dem Stichwort עֲזָאזֵל, für die anderen Lesarten. Ben-Yehuda merkt an, dass die Herkunft nicht geklärt ist.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917, Kapitel 8 und 10.
 - [Andrei Orlov, *Azazel as the Celestial Scapegoat*](https://www.marquette.edu/maqom/azazelscapegoat.html), 2009, für die Verbindung zwischen dem Bock und dem gefallenen Wesen und für den Vogel des *Ḥăzōn ʾAvřāhām*.
@@ -46,3 +46,5 @@ Wo der **shém** wiederkehrt: *Wa-yiqřāʾ* 16, der Bock, der in die Wüste ges
 5799 · עֲזָאזֵל
 
 Man liest diesen Namen in *Levitikus* 16:8.
+
+Nature : messager

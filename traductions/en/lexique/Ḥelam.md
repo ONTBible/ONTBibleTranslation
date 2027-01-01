@@ -15,7 +15,7 @@
 
 [[Hadadʿezer|Hădadʿèzèř]] has already lost once. He calls on the [[ʾAram|ʾĂřām]] who live beyond the great river, the [[Prat|Pəřāth]]. They arrive at Ḥélām, with [[Shovakh|Shōvakh]], the commander of the army, at their head (*2 Samuel* 10:16).
 
-[[Dawid|Dāwid]] hears of it. He gathers all [[Yisraʾel|Yisřāʾél]], crosses the [[Yarden|Yařdén]] and comes to Ḥélām. The [[ʾAram|ʾĂřām]] flee. [[Shovakh|Shōvakh]] is struck down, “*and he died there*” (10:18). ==The kings who served [[Hadadʿezer|Hădadʿèzèř]] make peace with [[Yisraʾel|Yisřāʾél]].==
+[[Dawid|Dāwid]] hears of it. He gathers all [[Yisraʾel|YisřāʾÉl]], crosses the [[Yarden|Yařdén]] and comes to Ḥélām. The [[ʾAram|ʾĂřām]] flee. [[Shovakh|Shōvakh]] is struck down, “*and he died there*” (10:18). ==The kings who served [[Hadadʿezer|Hădadʿèzèř]] make peace with [[Yisraʾel|YisřāʾÉl]].==
 
 *1 Chronicles* 19:17 tells of the same battle without naming the place.
 
@@ -30,3 +30,5 @@ We do not know where it was, only that it is to the east of the [[Yarden|Yařdé
 ## Source
 
 2431 · חֵילָם
+
+Nature : lieu

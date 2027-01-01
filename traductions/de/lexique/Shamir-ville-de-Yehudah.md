@@ -31,3 +31,5 @@ Die Gegend: [[Yehudah|Yəhūdāh]]. Derselbe Name: [[Shamir-ville-d-ʾEfrayim|Sh
 — · שָׁמִיר
 
 Die Nummer 8069 dient auch für [[Shamir-ville-d-ʾEfrayim|Shāmīř, Stadt von ʾÈfřayim]].
+
+Nature : lieu

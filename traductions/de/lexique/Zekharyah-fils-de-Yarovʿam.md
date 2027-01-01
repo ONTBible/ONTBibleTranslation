@@ -1,4 +1,4 @@
-# Zəkhařyāh, Sohn von Yāřovʿām
+# ZəkhařYāh, Sohn von Yāřovʿām
 
 ## Aussprache
 
@@ -11,19 +11,19 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה). Der Name bedeutet „Yāh hat sich erinnert“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה). Der Name bedeutet „Yāh hat sich erinnert“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Sechs Monate
 
-Sein Vater [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] hat einundvierzig Jahre geherrscht. Zəkhařyāh dagegen hält sich in [[Shomron|Shoməřōn]] nur sechs Monate (*2. Könige* 15:8). Das Buch sagt, dass er tut, was **řaʿ** ist, wie seine Väter.
+Sein Vater [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] hat einundvierzig Jahre geherrscht. ZəkhařYāh dagegen hält sich in [[Shomron|Shoməřōn]] nur sechs Monate (*2. Könige* 15:8). Das Buch sagt, dass er tut, was **řaʿ** ist, wie seine Väter.
 
 Ein Mann namens [[Shallum-fils-de-Yavesh|Shallūm]] verschwört sich gegen ihn. ==Er schlägt ihn vor dem Volk, tötet ihn und nimmt seinen Platz ein== (*2. Könige* 15:10).
 
 ## Die vierte Generation
 
-Der Text hält dann bei einem alten Versprechen inne. **YHWH** hatte zum Ururgroßvater von Zəkhařyāh, [[Yehuʾ|Yéhūʾ]], gesagt: „*Söhne der vierten Generation werden für dich auf dem Thron von [[Yisraʾel|Yisřāʾél]] sitzen*“ (*2. Könige* 15:12).
+Der Text hält dann bei einem alten Versprechen inne. **YHWH** hatte zum Ururgroßvater von ZəkhařYāh, [[Yehuʾ|Yéhūʾ]], gesagt: „*Söhne der vierten Generation werden für dich auf dem Thron von [[Yisraʾel|YisřāʾÉl]] sitzen*“ (*2. Könige* 15:12).
 
-Die Rechnung stimmt genau. Nach [[Yehuʾ|Yéhūʾ]] haben [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] und Zəkhařyāh geherrscht. Kein anderer aus der Familie wird den Thron besteigen.
+Die Rechnung stimmt genau. Nach [[Yehuʾ|Yéhūʾ]] haben [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] und ZəkhařYāh geherrscht. Kein anderer aus der Familie wird den Thron besteigen.
 
 ## Siehe auch
 
@@ -33,23 +33,23 @@ Das Haus: [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], der Vater.
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -63,3 +63,5 @@ Das Haus: [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], der Vater.
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

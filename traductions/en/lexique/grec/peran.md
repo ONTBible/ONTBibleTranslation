@@ -21,7 +21,7 @@ The other side depends on where you are. When the boat comes back, the same word
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it almost always for (*ʿévèř* / עֵבֶר | *peran* / πέραν), in 65 of the 69 uses compared. The Hebrew means the side, the edge across from you.
 
-*Matthew* quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*land of* [[Zevulun|Zəvūlun]] *and land of* [[Naftali|Naftālī]], *way of the sea,* peran *the* [[Yarden|Yařdén]], [[Galil|Gālīl]] *of the* **gōyim**” (*Matthew* 4:15). In the Hebrew, *Isaiah* 8:23 (9:1), *ʿévèř* does stand before the name of the [[Yarden|Yařdén]].
+*Matthew* quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*land of* [[Zevulun|Zəvūlun]] *and land of* [[Naftali|Naftālī]], *way of the sea,* peran *the* [[Yarden|Yařdén]], [[Galil|Gālīl]] *of the* **gōyim**” (*Matthew* 4:15). In the Hebrew, *Isaiah* 8:23 (9:1), *ʿévèř* does stand before the name of the [[Yarden|Yařdén]].
 
 Crowds also come from that country, alongside those from the [[Galil|Gālīl]] and from [[Yerushalayim|Yəřūshālayim]] (*Matthew* 4:25). “The other side of the [[Yarden|Yařdén]]” serves there as the name of a region.
 

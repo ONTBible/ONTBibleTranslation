@@ -34,7 +34,7 @@ Beim nächsten Mal antwortet er. Als [[Gidʿon|Gidʿōn]] seine Boten ausschickt
 
 ## Einige kommen trotzdem
 
-Viel später lädt der **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] ganz [[Yisraʾel|Yisřāʾél]] ein, in [[Yerushalayim|Yəřūshālayim]] Pèsaḥ zu feiern. Seine Läufer gehen von Stadt zu Stadt, und fast überall macht man sich über sie lustig. Doch Männer aus ʾĀshéř sind bereit, sich zu erniedrigen, und machen sich auf den Weg (*2. Chronik* 30:10-11).
+Viel später lädt der **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] ganz [[Yisraʾel|YisřāʾÉl]] ein, in [[Yerushalayim|Yəřūshālayim]] Pèsaḥ zu feiern. Seine Läufer gehen von Stadt zu Stadt, und fast überall macht man sich über sie lustig. Doch Männer aus ʾĀshéř sind bereit, sich zu erniedrigen, und machen sich auf den Weg (*2. Chronik* 30:10-11).
 
 Das Evangelium nach *Lukas* kennt noch eine Frau aus diesem Stamm: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], eine sehr alte Witwe, die den Tempel nicht verlässt (*Lukas* 2:36-37).
 
@@ -48,7 +48,7 @@ Im Hebräischen klingt im Namen das Glück an. Das Griechische behält nur den K
 
 ## Siehe auch
 
-Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], der Vater, und [[Zilpah|Zilpāh]], die Mutter.
+Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], der Vater, und [[Zilpah|Zilpāh]], die Mutter.
 
 Die Geschwister: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] und [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -64,3 +64,5 @@ Die Kinder: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fi
 
 836 · אָשֵׁר
 G768 · Ἀσήρ
+
+Nature : personne · peuple

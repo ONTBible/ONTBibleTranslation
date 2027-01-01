@@ -1,4 +1,4 @@
-# Yōʾāv, antepasado de ʿOvadyāh
+# Yōʾāv, antepasado de ʿOvadYāh
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## Una familia contada aparte
 
-Yōʾāv es el antepasado que da su nombre a una familia. Doscientos dieciocho de sus hombres vuelven de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], guiados por [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Esdras* 8:9). Es el segundo grupo del viaje por el número.
+Yōʾāv es el antepasado que da su nombre a una familia. Doscientos dieciocho de sus hombres vuelven de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], guiados por [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]] (*Esdras* 8:9). Es el segundo grupo del viaje por el número.
 
 En la primera vuelta, una familia [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] se contaba con otra más grande, la de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 2:6). Es probablemente la misma. Esta vez tiene su propia línea.
 
@@ -22,7 +22,7 @@ En la primera vuelta, una familia [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾ
 Otras tres personas lo llevan.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv de la familia de Paḥath Mōʾāv]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, hijo de Səřāyāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, hijo de SəřāYāh]]
 - [[Yoʾav|Yōʾāv, hijo de Tsəřūyāh]]
 
 ## Cómo lo sabemos
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · יוֹאָב
 
 Varias personas llevan este nombre; el número 3097 es el de todas ellas.
+
+Nature : personne

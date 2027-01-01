@@ -37,3 +37,5 @@ Otras cinco personas lo llevan.
 — · נָתָן
 
 Varias personas llevan este nombre; el número 5416 es el de todas ellas.
+
+Nature : personne

@@ -45,3 +45,5 @@ The one who gives the town its name: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. T
 ## Source
 
 5523 · סֻכּוֹת
+
+Nature : lieu

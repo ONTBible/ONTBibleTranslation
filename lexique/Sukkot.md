@@ -18,7 +18,7 @@
 
 Les chefs de la ville se moquent : tiens-tu déjà [[Zevaḥ|Zèvaḥ]] et [[Tsalmunnaʿ|Tsalmunnāʿ]] dans ta main, pour qu'on nourrisse ton armée ? (*Juges* 8:6). Ils ne veulent pas aider celui qui peut encore perdre.
 
-Il gagne. Au retour, il arrête un jeune homme de la ville. ==Le garçon lui écrit les noms : soixante-dix-sept chefs et anciens== (*Juges* 8:14). [[Gidʿon|Gidʿōn]] leur montre les deux rois prisonniers. Puis il les punit avec des épines et des chardons du désert, comme il l'avait dit (*Juges* 8:7, 16).
+Il gagne. Au retour, il arrête [[Le-garcon-de-Sukkot-qui-ecrit-les-noms|un jeune homme de la ville]]. ==Le garçon lui écrit les noms : soixante-dix-sept chefs et anciens== (*Juges* 8:14). [[Gidʿon|Gidʿōn]] leur montre les deux rois prisonniers. Puis il les punit avec des épines et des chardons du désert, comme il l'avait dit (*Juges* 8:7, 16).
 
 ## Le bronze du Temple
 
@@ -45,3 +45,5 @@ Celui qui lui donne son nom : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Celui à
 ## Source
 
 5523 · סֻכּוֹת
+
+Nature : lieu

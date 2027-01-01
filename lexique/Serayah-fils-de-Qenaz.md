@@ -1,4 +1,4 @@
-# Səřāyāh, fils de Qənaz
+# SəřāYāh, fils de Qənaz
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
+(*SəřāYāh* / שְׂרָיָה). Le nom veut dire « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
 
-## Le frère de ʿOthnīʾél
+## Le frère de ʿOthnīʾÉl
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] a deux fils (*1 Chroniques* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] prend une ville et délivre son peuple. Səřāyāh n'a pas de récit de guerre. Mais il est le père de [[Yoʾav-fils-de-Serayah|Yōʾāv]], l'ancêtre de la vallée des Artisans, « *car ils étaient artisans* » (*1 Chroniques* 4:14). Dans la même famille, un frère a laissé un nom de combattant, et l'autre des gens de métier.
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] a deux fils (*1 Chroniques* 4:13). [[ʿOtniʾel|ʿOthnīʾÉl]] prend une ville et délivre son peuple. SəřāYāh n'a pas de récit de guerre. Mais il est le père de [[Yoʾav-fils-de-Serayah|Yōʾāv]], l'ancêtre de la vallée des Artisans, « *car ils étaient artisans* » (*1 Chroniques* 4:14). Dans la même famille, un frère a laissé un nom de combattant, et l'autre des gens de métier.
 
 ## Voir aussi
 
 Sa maison : [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] son père.
 
-Son frère : [[ʿOtniʾel|ʿOthnīʾél]].
+Son frère : [[ʿOtniʾel|ʿOthnīʾÉl]].
 
 Son fils : [[Yoʾav-fils-de-Serayah|Yōʾāv]].
 
@@ -28,12 +28,12 @@ Son fils : [[Yoʾav-fils-de-Serayah|Yōʾāv]].
 
 Six autres personnes le portent.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, fils d'ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, fils de Néřiyyāh]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, fils de Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, fils de ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, le secrétaire de Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, revenu avec Zəřubbāvèl]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, fils d'ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, fils de NéřiYYāh]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, fils de Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, fils de ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, le secrétaire de Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, revenu avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 
@@ -46,3 +46,5 @@ Six autres personnes le portent.
 — · שְׂרָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8304 est le leur à toutes.
+
+Nature : personne

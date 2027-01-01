@@ -37,3 +37,5 @@ Die Brüder: [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Gaʿtam|Gaʿtām]], [[Qe
 ## Source
 
 6825 · צְפוֹ
+
+Nature : personne

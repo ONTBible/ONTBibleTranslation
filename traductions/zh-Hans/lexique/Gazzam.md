@@ -24,3 +24,5 @@ Gazzām（加兹扎¯姆）的子孙在圣殿里当差。他们和别的仆役�
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

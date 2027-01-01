@@ -17,7 +17,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]] ist nach [[Ninweh|Nīnəwéh]] zurückgekehrt, nachdem er vor [[Yerushalayim|Yəřūshālayim]] gescheitert ist. Er liegt niedergeworfen im Haus von [[Nisrokh|Nisřokh]], seinem Gott. ʾAdřammèlèkh und sein Bruder [[Sarʾetser|Sařʾètsèř]] „*schlugen ihn mit dem Schwert*“ (*2. Könige* 19:37).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] hatte es angekündigt: Dieser Mann werde in seinem eigenen Land durch das Schwert fallen (*2. Könige* 19:7). Die beiden Söhne entkommen in das Land [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh wird nicht **mèlèkh**: Ein anderer Bruder herrscht.
+[[Yeshaʿyahu|YəshaʿYāhū]] hatte es angekündigt: Dieser Mann werde in seinem eigenen Land durch das Schwert fallen (*2. Könige* 19:7). Die beiden Söhne entkommen in das Land [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh wird nicht **mèlèkh**: Ein anderer Bruder herrscht.
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אַדְרַמֶּלֶךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 152 gehört ihnen allen.
+
+Nature : personne

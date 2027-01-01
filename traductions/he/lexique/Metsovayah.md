@@ -31,3 +31,5 @@
 ## Source
 
 4677 · מְצֹבָיָה
+
+Nature : personne

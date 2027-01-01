@@ -8,7 +8,7 @@
 
 The mark left by the stroke of a whip, the skin swollen and turning blue: that is a (*mōlōps* / μώλωψ). The word names the mark, not the blow.
 
-The first letter of [[Kefaʾ|Kéfāʾ]] is speaking there to servants, some of whom are beaten without having deserved it. It speaks to them of the Anointed One: “*by his* mōlōpi *you were healed*” (*1 Peter* 2:24). The sentence comes from [[Yeshaʿyahu|Yəshaʿyāhū]], where the Hebrew says *ḥăvuřāthō*, his bruise (*Isaiah* 53:5). The same word, *ḥabbūřāh*, is in the rule “*bruise for bruise*” (*Exodus* 21:25), for which the Septuagint, the Greek translation, also uses *mōlōps*. The Hebrew said “we”; the letter says “you”.
+The first letter of [[Kefaʾ|Kéfāʾ]] is speaking there to servants, some of whom are beaten without having deserved it. It speaks to them of the Anointed One: “*by his* mōlōpi *you were healed*” (*1 Peter* 2:24). The sentence comes from [[Yeshaʿyahu|YəshaʿYāhū]], where the Hebrew says *ḥăvuřāthō*, his bruise (*Isaiah* 53:5). The same word, *ḥabbūřāh*, is in the rule “*bruise for bruise*” (*Exodus* 21:25), for which the Septuagint, the Greek translation, also uses *mōlōps*. The Hebrew said “we”; the letter says “you”.
 
 ## How we know this
 

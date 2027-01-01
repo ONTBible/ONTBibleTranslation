@@ -12,16 +12,16 @@
 
 ## Deux hommes sur une grande famille
 
-La famille d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] est une famille de **kohănīm**. Au premier retour de [[Bavel|Bāvèl]], elle comptait 1 052 hommes (*Esdras* 2:37). Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] enquête sur les mariages avec des étrangères, on n'y trouve que deux noms : Ḥănānī et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esdras* 10:20).
+La famille d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] est une famille de **kohănīm**. Au premier retour de [[Bavel|Bāvèl]], elle comptait 1 052 hommes (*Esdras* 2:37). Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] enquête sur les mariages avec des étrangères, on n'y trouve que deux noms : Ḥănānī et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh]] (*Esdras* 10:20).
 
-Quelques années plus tard, un autre [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], frère de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], lui apporte de mauvaises nouvelles de [[Yerushalayim|Yəřūshālayim]].
+Quelques années plus tard, un autre [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], frère de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], lui apporte de mauvaises nouvelles de [[Yerushalayim|Yəřūshālayim]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
 - [[Ḥanani-fils-de-Heman|Ḥănānī, fils de Hémān]]
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, frère de Nəḥèmyāh]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, frère de NəḥèmYāh]]
 - [[Ḥanani|Ḥănānī, le voyant]]
 - [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī, musicien à la fête du mur]]
 
@@ -37,3 +37,5 @@ Quatre autres personnes le portent.
 — · חֲנָנִי
 
 Plusieurs personnes portent ce nom ; le numéro 2607 est le leur à toutes.
+
+Nature : personne

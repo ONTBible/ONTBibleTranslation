@@ -29,7 +29,7 @@ Das Gegenteil macht es noch deutlicher. *Qālal* bedeutet leicht sein, und in de
 
 ## Die Kāvōd von YHWH
 
-Auch **YHWH** hat eine, und die kann man ==sehen==. Am Sinai ist sie „*wie ein Feuer, das verzehrt, auf dem Gipfel des Berges*“ (Exodus 24:17). In der Vision von [[Yeḥezqeʾl|Yəḥèzqéʾl]] „*wurde die Erde hell von seiner **Kāvōd***“ (Ezechiel 43:2). Gewicht und Glanz gehören hier zusammen. Dafür reicht unser nüchternes „Gewicht“ nicht mehr aus.
+Auch **YHWH** hat eine, und die kann man ==sehen==. Am Sinai ist sie „*wie ein Feuer, das verzehrt, auf dem Gipfel des Berges*“ (Exodus 24:17). In der Vision von [[Yeḥezqeʾl|YəḥèzqÉʾl]] „*wurde die Erde hell von seiner **Kāvōd***“ (Ezechiel 43:2). Gewicht und Glanz gehören hier zusammen. Dafür reicht unser nüchternes „Gewicht“ nicht mehr aus.
 
 [[Mosheh|Moshèh]] bittet: „*Lass mich deine **Kāvōd** sehen*.“ **YHWH** erfüllt die Bitte nur halb. Er stellt ihn in eine Felsspalte und hält die Hand über ihn, während er vorübergeht (Exodus 33:18-22). ==Für einen Menschen ist es zu viel.==
 

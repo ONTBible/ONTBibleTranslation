@@ -20,7 +20,7 @@
 
 ## あわせて読む
 
-子ども：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
+子ども：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（ザヴディー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（ʿア˘ダーヤー）、[[Beraʾyah|BəřāʾYāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
@@ -38,9 +38,9 @@
 - [[Shimʿi-fils-de-Gog|Shimʿī（シㇺʿイー）、Gōg（ゴーㇰ゙）の息子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（シㇺʿイー）、Iōsēkh（イオーセーッㇸ′）の息子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（シㇺʿイー）、Livnī（リ゚ヴニー）の息子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、Pədāyāh（ペ˘ダーヤー）の息子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、PədāYāh（ペ˘ダーヤー）の息子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（シㇺʿイー）、Zakkūř（ザックーㇽ）の息子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（シㇺʿイー）、Dāwid（ダーウィㇳ゙）のぶどう畑の番人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（シㇺʿイー）、Mořdŏkhay（モㇽド˘ッハィ）の祖父]]
 
@@ -56,3 +56,5 @@
 — · שִׁמְעִי
 
 この名を持つ人は何人もいます。8096番は、その全員に共通の番号です。
+
+Nature : personne

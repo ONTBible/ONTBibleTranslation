@@ -16,7 +16,7 @@
 
 Shōvéq est le trente-cinquième des chefs du peuple, après [[Pilḥaʾ|Pilḥāʾ]] (*Néhémie* 10:25 (10:24)). Personne d'autre ne porte ce nom.
 
-Le document qu'il scelle se termine par ces mots : « *nous n'abandonnerons pas la maison de notre Dieu* » (*Néhémie* 10:40 (10:39)). Le verbe hébreu n'est pas celui de son nom, et le texte ne joue pas avec. Cette promesse ne tient pas longtemps. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'absente, et à son retour il demande : « *Pourquoi la maison de Dieu est-elle abandonnée ?* » (*Néhémie* 13:11).
+Le document qu'il scelle se termine par ces mots : « *nous n'abandonnerons pas la maison de notre Dieu* » (*Néhémie* 10:40 (10:39)). Le verbe hébreu n'est pas celui de son nom, et le texte ne joue pas avec. Cette promesse ne tient pas longtemps. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] s'absente, et à son retour il demande : « *Pourquoi la maison de Dieu est-elle abandonnée ?* » (*Néhémie* 13:11).
 
 ## D'où nous le savons
 
@@ -27,3 +27,5 @@ Le document qu'il scelle se termine par ces mots : « *nous n'abandonnerons pas
 ## Source
 
 7733 · שׁוֹבֵק
+
+Nature : personne

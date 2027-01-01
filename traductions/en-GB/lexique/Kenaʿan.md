@@ -62,3 +62,5 @@ One of the peoples of the land: the [[ʾEmori|ʾĔmořī]].
 
 3667 a · כְּנָעַן
 G5477 · Χανάαν
+
+Nature : personne · peuple · lieu

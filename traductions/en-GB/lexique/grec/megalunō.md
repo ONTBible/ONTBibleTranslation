@@ -15,7 +15,7 @@ You can also make someone larger with words, by telling how great he is. [[Mirya
 
 A few lines further down, the subject changes sides. The neighbours of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] learn “*that the Lord* emegalunen *his kindness towards her*” (*Luke* 1:58).
 
-Hebrew holds both meanings in a single verb. In the Septuagint, the Greek translation of the Hebrew Bible, 10 of the 11 uses compared stand for (*gādal* / גָּדַל | *megalunō* / μεγαλύνω), “to make great”. So **YHWH** makes [[Shelomoh|Shəlomoh]] great in the eyes of all [[Yisraʾel|Yisřāʾél]] (*1 Chronicles* 29:25). And a psalm invites people to do the same with words: “gaddəlū **YHWH** *with me*” (*Psalms* 34:4 (34:3)).
+Hebrew holds both meanings in a single verb. In the Septuagint, the Greek translation of the Hebrew Bible, 10 of the 11 uses compared stand for (*gādal* / גָּדַל | *megalunō* / μεγαλύνω), “to make great”. So **YHWH** makes [[Shelomoh|Shəlomoh]] great in the eyes of all [[Yisraʾel|YisřāʾÉl]] (*1 Chronicles* 29:25). And a psalm invites people to do the same with words: “gaddəlū **YHWH** *with me*” (*Psalms* 34:4 (34:3)).
 
 ## How we know this
 

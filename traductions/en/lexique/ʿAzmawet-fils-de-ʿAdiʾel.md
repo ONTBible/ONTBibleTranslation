@@ -1,4 +1,4 @@
-# ʿAzmāwèth, son of ʿĂdīʾél
+# ʿAzmāwèth, son of ʿĂdīʾÉl
 
 ## Pronunciation
 
@@ -14,11 +14,11 @@
 
 ## The key to the treasures
 
-ʿAzmāwèth, son of [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], is the first of the twelve men who manage [[Dawid|Dāwid]]'s goods. He is in charge of the “*treasures of the **mèlèkh***” (*1 Chronicles* 27:25). A second keeper, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], looks after the storerooms that are outside the capital, in the fields, the towns, the villages and the towers. So ʿAzmāwèth probably keeps those of [[Yerushalayim|Yəřūshālayim]].
+ʿAzmāwèth, son of [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], is the first of the twelve men who manage [[Dawid|Dāwid]]'s goods. He is in charge of the “*treasures of the **mèlèkh***” (*1 Chronicles* 27:25). A second keeper, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], looks after the storerooms that are outside the capital, in the fields, the towns, the villages and the towers. So ʿAzmāwèth probably keeps those of [[Yerushalayim|Yəřūshālayim]].
 
 ## See also
 
-House: [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], the father.
+House: [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], the father.
 
 ## The same name
 
@@ -26,7 +26,7 @@ Three other people bear it.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth of Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, son of Yəhōʿaddāh]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, father of Yəzīʾél]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, father of YəzīʾÉl]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · עַזְמָוֶת
 
 Several people bear this name; the number 5820 belongs to all of them.
+
+Nature : personne

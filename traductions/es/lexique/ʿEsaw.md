@@ -30,13 +30,13 @@ Veinte años más tarde, viene al encuentro de su hermano con cuatrocientos homb
 
 ==En los manuscritos hebreos, el verbo «lo besó» lleva un punto encima de cada una de sus letras.== Los escribas marcaron así diez lugares de la *Tōřāh*, sin decir por qué. Los rabinos ya lo discutían: para uno, ʿÉsāw lo besó ==con todo su **lév**==; para el otro, quería ==morderlo==. Los puntos están en el manuscrito; ==su sentido no está allí==, y la ONT no lo fija.
 
-ʿÉsāw rechaza primero los regalos: «*tengo mucho, hermano mío; que lo que es tuyo siga siendo tuyo*» (33:9). Y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que sale de la noche de [[Peniʾel|Pənīʾél]], le responde: «*he visto tu rostro como se ve el rostro de **ʾĔlohīm**, y me has acogido*» (33:10).
+ʿÉsāw rechaza primero los regalos: «*tengo mucho, hermano mío; que lo que es tuyo siga siendo tuyo*» (33:9). Y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que sale de la noche de [[Peniʾel|PənīʾÉl]], le responde: «*he visto tu rostro como se ve el rostro de **ʾĔlohīm**, y me has acogido*» (33:10).
 
 Los dos hermanos enterrarán juntos a su padre (*Génesis* 35:29).
 
 ### La casa que sale de él
 
-*Génesis* 36 le da sus propios engendramientos: «*ʿÉsāw es [[ʾĔdōm]]*» (36:1). Se establece en la montaña de [[Séʿīř]]. De él vienen [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] y, por él, [[ʿĂmāléq]]; y unos reyes reinan en [[ʾĔdōm]] antes de que ningún rey reine sobre [[Yisřāʾél]] (36:31).
+*Génesis* 36 le da sus propios engendramientos: «*ʿÉsāw es [[ʾĔdōm]]*» (36:1). Se establece en la montaña de [[Séʿīř]]. De él vienen [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] y, por él, [[ʿĂmāléq]]; y unos reyes reinan en [[ʾĔdōm]] antes de que ningún rey reine sobre [[YisřāʾÉl]] (36:31).
 
 Mucho más tarde, [[Malʾākhī]] retoma la pareja de los dos hermanos: «*amé a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y a ʿÉsāw lo odié*» (*Malaquías* 1:2-3). Los dos verbos son los que *Génesis* 29:30-31 emplea para ==la esposa preferida y la otra==: dicen una elección dentro de una casa, y el texto no los comenta más. *Romanos* 9:13 cita el versículo, y *Hebreos* 12:16-17 recuerda la primogenitura vendida por un plato.
 
@@ -65,3 +65,5 @@ Lo que su retrato nombró: [[ʾĔdōm]], el rojizo; [[Séʿīř]], el velludo.
 
 6215 · עֵשָׂו
 G2269 · Ἠσαῦ
+
+Nature : personne

@@ -25,3 +25,5 @@ Just before, he had warned against scribes, educated and respected men, who “*
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

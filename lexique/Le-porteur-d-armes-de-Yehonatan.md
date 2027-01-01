@@ -30,3 +30,5 @@ Son maître : [[Yehonatan|Yəhōnāthān]]. Deux autres qui ont porté les armes
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

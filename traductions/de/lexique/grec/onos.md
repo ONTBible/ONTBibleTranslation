@@ -12,7 +12,7 @@ Der Esel oder die Eselin: Das Griechische hat für beide (*onos* / ὄνος), n
 
 Das Hebräische hat dafür zwei Wörter. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht *onos* an dreißig von fünfunddreißig Stellen dem (*ḥămōř* / חֲמוֹר | *onos* / ὄνος), dem Esel, und an fünf Stellen der *ʾāthōn*, der Eselin, wie der von [[Bilʿam|Bilʿām]] (*Numeri* 22:23).
 
-Es ist ein Tier für jeden Tag. Man bindet es von der Krippe los und führt es zur Tränke, sogar am *shabbāth* (*Lukas* 13:15). Es ist auch ==das Reittier des Königs, der kommt==, bei [[Zekharyah-le-naviʾ|Zəkhařyāh]], und *Matthäus* zitiert ihn: „*Sieh, dein König kommt zu dir, sanft, und er reitet auf einem* onon“ (*Matthäus* 21:5).
+Es ist ein Tier für jeden Tag. Man bindet es von der Krippe los und führt es zur Tränke, sogar am *shabbāth* (*Lukas* 13:15). Es ist auch ==das Reittier des Königs, der kommt==, bei [[Zekharyah-le-naviʾ|ZəkhařYāh]], und *Matthäus* zitiert ihn: „*Sieh, dein König kommt zu dir, sanft, und er reitet auf einem* onon“ (*Matthäus* 21:5).
 
 ## Woher wir das wissen
 

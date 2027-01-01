@@ -44,3 +44,5 @@ Otra persona lo lleva.
 — · חוֹתָם
 
 Varias personas llevan este nombre; el número 2369 es el de todas ellas.
+
+Nature : personne

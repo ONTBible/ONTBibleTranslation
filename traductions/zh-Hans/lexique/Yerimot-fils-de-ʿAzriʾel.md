@@ -1,4 +1,4 @@
-# Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾél（亚兹哩¯埃勒）的儿子
+# Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾÉl（亚兹哩¯埃勒）的儿子
 
 ## 读音
 
@@ -14,11 +14,11 @@
 
 ## Naftālī（纳夫塔¯利¯）的首领
 
-[[Dawid|Dāwid]]（达¯威德）作全 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王，各支派仍然有自己的首领。[[Naftali|Naftālī]]（纳夫塔¯利¯）的首领是 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]（亚兹哩¯埃勒）的儿子 Yəřīmōth（耶哩¯摩¯思；*历代志上* 27:19）。同一卷书还写了另外四个 Yəřīmōth（耶哩¯摩¯思），其中有 [[Yerimot-fils-de-Heman|Hémān（亥玛¯恩）的一个儿子]]，同一个时期在圣所唱歌（*历代志上* 25:4）。一个是歌手，一个带领北边的支派。
+[[Dawid|Dāwid]]（达¯威德）作全 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王，各支派仍然有自己的首领。[[Naftali|Naftālī]]（纳夫塔¯利¯）的首领是 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl]]（亚兹哩¯埃勒）的儿子 Yəřīmōth（耶哩¯摩¯思；*历代志上* 27:19）。同一卷书还写了另外四个 Yəřīmōth（耶哩¯摩¯思），其中有 [[Yerimot-fils-de-Heman|Hémān（亥玛¯恩）的一个儿子]]，同一个时期在圣所唱歌（*历代志上* 25:4）。一个是歌手，一个带领北边的支派。
 
 ## 另见
 
-家人：父亲 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]]（亚兹哩¯埃勒）。
+家人：父亲 [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl]]（亚兹哩¯埃勒）。
 
 ## 同名的人
 
@@ -29,7 +29,7 @@
 - [[Yerimot-fils-de-Dawid|Yəřīmōth（耶哩¯摩¯思），Dāwid（达¯威德）的儿子]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth（耶哩¯摩¯思），Hémān（亥玛¯恩）的儿子]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth（耶哩¯摩¯思），Mūshī（穆¯席¯）的儿子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · יְרִימוֹת
 
 叫这个名字的不止一个人；编号 3406 是他们共用的。
+
+Nature : personne

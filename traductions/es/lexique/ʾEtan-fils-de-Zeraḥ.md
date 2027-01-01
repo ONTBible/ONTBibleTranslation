@@ -16,7 +16,7 @@
 
 ʾÉthān es el nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Su padre [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] es uno de los dos gemelos de [[Tamar-belle-fille-de-Yehudah|Tāmāř]] (*1 Crónicas* 2:4-6).
 
-Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] quedó célebre por su sabiduría. Lo llaman hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Reyes* 5:11 (4:31)). En hebreo, en ese sobrenombre se encuentran las tres letras de Zèřaḥ. Eso es lo que hace pensar en el mismo hombre, o en un hombre de su familia. El texto no establece él mismo la relación. De este, solo dice una cosa más: tiene un hijo, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Crónicas* 2:8).
+Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] quedó célebre por su sabiduría. Lo llaman hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Reyes* 5:11 (4:31)). En hebreo, en ese sobrenombre se encuentran las tres letras de Zèřaḥ. Eso es lo que hace pensar en el mismo hombre, o en un hombre de su familia. El texto no establece él mismo la relación. De este, solo dice una cosa más: tiene un hijo, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh]] (*1 Crónicas* 2:8).
 
 ## Ver también
 
@@ -24,7 +24,7 @@ Su casa: [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], su padre.
 
 Sus hermanos: [[Zavdi-fils-de-Zeraḥ|Zavdī]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] y [[Daraʿ|Dāřaʿ]].
 
-Su hijo: [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]].
+Su hijo: [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh]].
 
 ## El mismo nombre
 
@@ -45,3 +45,5 @@ Otras dos personas lo llevan.
 — · אֵיתָן
 
 Varias personas llevan este nombre; el número 387 es el de todas ellas.
+
+Nature : personne

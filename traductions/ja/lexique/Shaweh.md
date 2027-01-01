@@ -48,3 +48,5 @@
 ## Source
 
 7740 · שָׁוֵה
+
+Nature : lieu

@@ -26,13 +26,13 @@ La casa de [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] se detiene ahí. Un cap
 
 Pasan más siglos. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lleva a un grupo de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]]. Acampa a la orilla del río [[ʾAhawaʾ|ʾAhăwāʾ]], cuenta a su gente, y se da cuenta de que no tiene a nadie de la tribu de [[Lewi|Léwī]] para servir en la casa de **ʾĔlohīm**.
 
-Manda a buscar gente. Le traen «*un hombre sensato, de los hijos de Maḥlī*»: [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], con sus hijos y sus hermanos, dieciocho personas (*Esdras* 8:18). ==El nombre de Maḥlī sirve todavía, después del exilio, para decir de dónde viene un hombre.==
+Manda a buscar gente. Le traen «*un hombre sensato, de los hijos de Maḥlī*»: [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], con sus hijos y sus hermanos, dieciocho personas (*Esdras* 8:18). ==El nombre de Maḥlī sirve todavía, después del exilio, para decir de dónde viene un hombre.==
 
 ## Ver también
 
 Su casa: [[Merari|Məřāřī]], su padre.
 
-Sus hermanos: [[Mushi|Mūshī]] y [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Sus hermanos: [[Mushi|Mūshī]] y [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Sus hijos: [[Livni-fils-de-Maḥli|Livnī]], [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] y [[Qish-fils-de-Maḥli|Qīsh]].
 
@@ -54,3 +54,5 @@ Otra persona lo lleva.
 — · מַחְלִי
 
 Varias personas llevan este nombre; el número 4249 es el de todas ellas.
+
+Nature : personne

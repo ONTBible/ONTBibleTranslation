@@ -25,7 +25,7 @@ The second is the one in *Judges*. She ==sits under a palm tree== — the palm t
 
 ## What the text does with it
 
-The verse that introduces her piles up her titles: *ʾishshāh nəvīʾāh*, an **ʾishshāh** who is a **nāvīʾ** — here the word has its feminine form; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==she holds the function of **shofét**== over [[Yisřāʾél]] at that time. And the sons of [[Yisřāʾél]] ==go up to her for **mishpāt**== (*Judges* 4:4-5).
+The verse that introduces her piles up her titles: *ʾishshāh nəvīʾāh*, an **ʾishshāh** who is a **nāvīʾ** — here the word has its feminine form; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==she holds the function of **shofét**== over [[YisřāʾÉl]] at that time. And the sons of [[YisřāʾÉl]] ==go up to her for **mishpāt**== (*Judges* 4:4-5).
 
 She does not fight. She ==summons==: she sends for [[Baraq|Bāřāq]] and passes on to him the order of **YHWH**. He answers: if you come with me, I will go. She comes — and she announces to him that the honour of the road will not be his, ==for **YHWH** will sell Sisera into the hand of an **ʾishshāh**== (*Judges* 4:8-9).
 
@@ -35,7 +35,7 @@ One would think that she is speaking of herself. It will be [[Yaʿel|Yāʿél]],
 
 *Judges* 5 is the song she sings with [[Baraq|Bāřāq]]. In it the kings of [[Kenaʿan|Kənaʿan]] fight at [[Taʿnakh]], ==near the waters of [[Megiddo|Məgiddō]]==; the stars fight from their paths; the stream of [[Qishon|Qīshōn]] sweeps the enemy away.
 
-The song names her: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|Yisřāʾél]]* — the verb is **qūm**, to rise, to stand. The form in *-tī* is usually the first person: ==I rose, I, Dəvōřāh, a mother in [[Yisřāʾél]]==. Rashi reads it this way. But Hebrew sometimes keeps an old *-tī* to say “you” to a woman: ==you rose==, the song would then say to the one it has just called. The Septuagint, for its part, says “she rose”. The verse (5:7) can be read both ways.
+The song names her: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|YisřāʾÉl]]* — the verb is **qūm**, to rise, to stand. The form in *-tī* is usually the first person: ==I rose, I, Dəvōřāh, a mother in [[YisřāʾÉl]]==. Rashi reads it this way. But Hebrew sometimes keeps an old *-tī* to say “you” to a woman: ==you rose==, the song would then say to the one it has just called. The Septuagint, for its part, says “she rose”. The verse (5:7) can be read both ways.
 
 Then the land stays at rest for forty years (*Judges* 5:31).
 
@@ -63,3 +63,5 @@ One other person bears it.
 — · דְּבוֹרָה
 
 Several people bear this name; the number 1683 belongs to all of them.
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Pīnəḥās* / פִּינְחָס) — ==el texto no lo explica==. Lo más frecuente es reconocer en él ==un nombre venido de [[Mitsřayim]]==: *pꜣ-nḥsy*, «el nubio», el hombre del país del mediodía. Su madre es ==una de las hijas de [[Putiʾel|Pūtīʾél]]== (*Éxodo* 6:25), y la lista que lo nombra se sitúa antes de la salida de [[Mitsrayim|Mitsřayim]]. La explicación por el egipcio es la de los diccionarios; el texto, por su parte, no dice nada de ello.
+(*Pīnəḥās* / פִּינְחָס) — ==el texto no lo explica==. Lo más frecuente es reconocer en él ==un nombre venido de [[Mitsřayim]]==: *pꜣ-nḥsy*, «el nubio», el hombre del país del mediodía. Su madre es ==una de las hijas de [[Putiʾel|PūtīʾÉl]]== (*Éxodo* 6:25), y la lista que lo nombra se sitúa antes de la salida de [[Mitsrayim|Mitsřayim]]. La explicación por el egipcio es la de los diccionarios; el texto, por su parte, no dice nada de ello.
 
 ## Tres hombres llevan este nombre
 
@@ -17,11 +17,11 @@ Los dos más conocidos son **kohănīm**, y hacen del mismo cargo dos usos opues
 
 ## El hijo de ʾÈlʿāzāř
 
-Es el hijo de [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y el nieto de [[ʾAhăřon]]. En Shittim, frente a [[Yeriḥo|Yəřīḥō]], el pueblo se ha unido al [[Baʿal]] de [[Peʿor|Pəʿōř]]. Una plaga golpea el campamento. La ʿédāh llora a la entrada de la tienda. Y ante sus ojos, un **ʾīsh** de [[Yisraʾel|Yisřāʾél]] trae a una mujer de [[Midyan|Midyān]] hacia los suyos (*Números* 25:6).
+Es el hijo de [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y el nieto de [[ʾAhăřon]]. En Shittim, frente a [[Yeriḥo|Yəřīḥō]], el pueblo se ha unido al [[Baʿal]] de [[Peʿor|Pəʿōř]]. Una plaga golpea el campamento. La ʿédāh llora a la entrada de la tienda. Y ante sus ojos, un **ʾīsh** de [[Yisraʾel|YisřāʾÉl]] trae a una mujer de [[Midyan|Midyān]] hacia los suyos (*Números* 25:6).
 
 ==Pīnəḥās ve.== Se levanta de en medio de la ʿédāh, toma una lanza, entra detrás del hombre en la alcoba, y los traspasa a los dos. La plaga se detiene (*Números* 25:7-8).
 
-**YHWH** dice lo que ese gesto ha hecho: «*ha apartado mi ardor de encima de los hijos de [[Yisraʾel|Yisřāʾél]]*». Y le da «*mi* **bəřīth** *de* **shālōm**» (25:12) — y luego una **bəřīth** de cargo de **kohén** para el **ʿōlām**, a él y a su semilla (25:13). La palabra pesa. La raíz de **shālōm** dice ==estar entero==, y una de sus formas, *shillém*, dice devolver lo que faltaba. Ahora bien, el versículo siguiente explica el don por un acto de reparación: él ha «*cubierto*», *wa-yəkhappéř*, a los hijos de [[Yisraʾel|Yisřāʾél]] (25:13). El texto no da este **shālōm** a un hombre apacible: se lo da a quien acaba de herir.
+**YHWH** dice lo que ese gesto ha hecho: «*ha apartado mi ardor de encima de los hijos de [[Yisraʾel|YisřāʾÉl]]*». Y le da «*mi* **bəřīth** *de* **shālōm**» (25:12) — y luego una **bəřīth** de cargo de **kohén** para el **ʿōlām**, a él y a su semilla (25:13). La palabra pesa. La raíz de **shālōm** dice ==estar entero==, y una de sus formas, *shillém*, dice devolver lo que faltaba. Ahora bien, el versículo siguiente explica el don por un acto de reparación: él ha «*cubierto*», *wa-yəkhappéř*, a los hijos de [[Yisraʾel|YisřāʾÉl]] (25:13). El texto no da este **shālōm** a un hombre apacible: se lo da a quien acaba de herir.
 
 ## Lo que guarda de ello el Salmo
 
@@ -45,7 +45,7 @@ Un tercer Pīnəḥās aparece a la vuelta del exilio, en una lista (*Esdras* 8:
 
 El otro [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] sirve en [[Shiloh]], con su hermano [[Ḥofni|Ḥofnī]]. El texto los juzga en una línea: «*los hijos de [[ʿEli-kohen-à-Shiloh|ʿÉlī]] eran unos canallas, no conocían a* **YHWH**» (*1 Samuel* 2:12).
 
-Llevan el arca al combate contra los [[Pelishtim|Pəlishtīm]]. El arca es capturada, y mueren los dos (*1 Samuel* 4:11). La mujer de Pīnəḥās da a luz al oír la noticia y llama al niño [[ʾI-Khavod|ʾĪ-Khāvōd]] — «*¿dónde está la* **kāvōd***?*», o «*ya no hay* **kāvōd**»: la palabrita *ʾi* puede decir lo uno o lo otro. Porque, dice ella, ==la **kāvōd** se ha exiliado de [[Yisraʾel|Yisřāʾél]]== (4:21).
+Llevan el arca al combate contra los [[Pelishtim|Pəlishtīm]]. El arca es capturada, y mueren los dos (*1 Samuel* 4:11). La mujer de Pīnəḥās da a luz al oír la noticia y llama al niño [[ʾI-Khavod|ʾĪ-Khāvōd]] — «*¿dónde está la* **kāvōd***?*», o «*ya no hay* **kāvōd**»: la palabrita *ʾi* puede decir lo uno o lo otro. Porque, dice ella, ==la **kāvōd** se ha exiliado de [[Yisraʾel|YisřāʾÉl]]== (4:21).
 
 Dos hombres, un solo nombre, un solo cargo. ==Uno detiene la plaga; el otro pierde el arca.==
 
@@ -80,3 +80,5 @@ Pīnəḥās
 — · פִּינְחָס
 
 Varias personas llevan este nombre; el número 6372 es el de todas ellas.
+
+Nature : personne

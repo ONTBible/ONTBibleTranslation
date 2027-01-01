@@ -22,7 +22,7 @@ Géřāʾ（ゲーラーʾ）は[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚�
 
 家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
@@ -44,3 +44,5 @@ Géřāʾ（ゲーラーʾ）は[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚�
 — · גֵּרָא
 
 この名を持つ人は何人もいます。1617番は、その全員に共通の番号です。
+
+Nature : personne

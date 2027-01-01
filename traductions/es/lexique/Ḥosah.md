@@ -26,7 +26,7 @@ El arca de **YHWH** está en [[Yerushalayim|Yəřūshālayim]], pero su casa tod
 
 ## Ver también
 
-Sus hijos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]], [[Tevalyahu|Təvalyāhū]] y [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Sus hijos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]], [[Tevalyahu|TəvalYāhū]] y [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Sus hijos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|�
 — · חֹסָה
 
 El número 2621 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

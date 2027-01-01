@@ -16,14 +16,14 @@ Bévay（ベーヴァィ）の子らは、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘�
 
 ## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）とともに二十八人
 
-二度目の出発では、一族が送るのは二十八人だけです。人数の挙げられている組の中で、いちばん小さい組です。その長は[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]（ゼ˘ッハㇽヤー）で、その父も先祖と同じく[[Bevay-pere-de-Zekharyah|Bévay]]（ベーヴァィ）という名です（*エズラ記* 8:11）。ですから、一族の中ではまだこの名がつけられていたのです。後に、Bévay（ベーヴァィ）の四人の男が、よその国の女性をめとったために名を挙げられます。その最初が[[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]]（イェ˘ホーʿハーナーン）です（*エズラ記* 10:28）。
+二度目の出発では、一族が送るのは二十八人だけです。人数の挙げられている組の中で、いちばん小さい組です。その長は[[Zekharyah-fils-de-Bevay|ZəkhařYāh]]（ゼ˘ッハㇽヤー）で、その父も先祖と同じく[[Bevay-pere-de-Zekharyah|Bévay]]（ベーヴァィ）という名です（*エズラ記* 8:11）。ですから、一族の中ではまだこの名がつけられていたのです。後に、Bévay（ベーヴァィ）の四人の男が、よその国の女性をめとったために名を挙げられます。その最初が[[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]]（イェ˘ホーʿハーナーン）です（*エズラ記* 10:28）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（ベーヴァィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Bevay-pere-de-Zekharyah|Bévay（ベーヴァィ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の父]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（ベーヴァィ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bevay-pere-de-Zekharyah|Bévay（ベーヴァィ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の父]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@ Bévay（ベーヴァィ）の子らは、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘�
 — · בֵּבַי
 
 この名を持つ人は何人もいます。893番は、その全員に共通の番号です。
+
+Nature : personne

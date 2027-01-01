@@ -33,7 +33,7 @@ Su hijo: [[Shallum-fils-de-Tsadoq|Shallūm]].
 
 Otras siete personas lo llevan.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, hijo de Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, hijo de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, hijo de ʾImméř]]
@@ -52,3 +52,5 @@ Otras siete personas lo llevan.
 — · צָדוֹק
 
 Varias personas llevan este nombre; el número 6659 es el de todas ellas.
+
+Nature : personne

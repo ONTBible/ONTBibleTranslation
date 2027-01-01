@@ -1,4 +1,4 @@
-# Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長
+# ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代の神殿の長
 
 ## 発音
 
@@ -12,26 +12,26 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ)（ゼ˘ッハㇽヤーフー）は「Yāhūは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhūは**YHWH**の短い形です。
+(*ZəkhařYāhū* / זְכַרְיָהוּ)（ゼ˘ッハㇽヤーフー）は「Yāhūは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhūは**YHWH**の短い形です。
 
-## Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）とともに
+## ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）とともに
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）は、神殿で*tōřāh*（トーラー）の書を見つけたばかりの**kohén**（コヘーン）です。Zəkhařyāhū（ゼ˘ッハㇽヤーフー）は、彼と[[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）とともに、家を取りしきっています。*pèsaḥ*の大きな祭りのために、三人は**kohănīm**（コハ˘ニーㇺ）に家畜を贈ります（*歴代誌下* 35:8）。==[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の時代からこのかた、このような*pèsaḥ*が行われたことはなかった==、とこの書は言います（*歴代誌下* 35:18）。
+[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）は、神殿で*tōřāh*（トーラー）の書を見つけたばかりの**kohén**（コヘーン）です。ZəkhařYāhū（ゼ˘ッハㇽヤーフー）は、彼と[[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）とともに、家を取りしきっています。*pèsaḥ*の大きな祭りのために、三人は**kohănīm**（コハ˘ニーㇺ）に家畜を贈ります（*歴代誌下* 35:8）。==[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）の時代からこのかた、このような*pèsaḥ*が行われたことはなかった==、とこの書は言います（*歴代誌下* 35:18）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代の人]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Bənāyāh（ベ˘ナーヤー）の息子]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yishshiyyāh（イィッシッヤー）の息子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəvèřèkhyāhū（イェ˘ヴェレッㇸヤーフー）の息子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Ḥosāh（ʿホサー）の息子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yiddō（イィッドー）の父]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の時代の人]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、BənāYāh（ベ˘ナーヤー）の息子]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、YishshiYYāh（イィッシッヤー）の息子]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、YəvèřèkhYāhū（イェ˘ヴェレッㇸヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Ḥosāh（ʿホサー）の息子]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Yiddō（イィッドー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · זְכַרְיָהוּ
 
 この名を持つ人は何人もいます。2148番は、その全員に共通の番号です。
+
+Nature : personne

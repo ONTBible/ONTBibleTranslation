@@ -38,3 +38,5 @@ Viel später siedelt der König von [[ʾAssur|ʾAshshūř]] in den Städten von 
 5761 · עַוִּים
 
 Die Nummer 5757 dient für die Leute aus ʿAwwā und auch für die aus *Josua* 13:3.
+
+Nature : peuple

@@ -37,3 +37,5 @@ He recovers. [[Shaʾul-de-Tarsos|Shāʾūl]] sends him home sooner than planned,
 G1891 · Ἐπαφρόδιτος
 
 This name comes to us only from the Greek of the New Testament: Ἐπαφρόδιτος.
+
+Nature : personne

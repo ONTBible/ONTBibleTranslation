@@ -1,4 +1,4 @@
-# Zikhřī, padre de ʿĂmasyāh
+# Zikhřī, padre de ʿĂmasYāh
 
 ## Pronunciación
 
@@ -13,19 +13,19 @@
 
 ## El único padre nombrado
 
-El libro de las *Crónicas* enumera a los cinco comandantes del ejército de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. De cuatro de ellos no dice de quién son hijos. El tercero es la excepción: es [[ʿAmasyah|ʿĂmasyāh]], «*hijo de Zikhřī*» (*2 Crónicas* 17:16).
+El libro de las *Crónicas* enumera a los cinco comandantes del ejército de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. De cuatro de ellos no dice de quién son hijos. El tercero es la excepción: es [[ʿAmasyah|ʿĂmasYāh]], «*hijo de Zikhřī*» (*2 Crónicas* 17:16).
 
 A Zikhřī solo se lo conoce por esta línea. Una generación más tarde, más o menos, otro jefe de tropa tiene también un padre llamado [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Crónicas* 23:1). El texto no establece ningún vínculo entre los dos.
 
 ## Ver también
 
-Su hijo: [[ʿAmasyah|ʿĂmasyāh]].
+Su hijo: [[ʿAmasyah|ʿĂmasYāh]].
 
 ## El mismo nombre
 
 Otras once personas lo llevan.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, hijo de ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, hijo de Shimʿī]]
@@ -35,7 +35,7 @@ Otras once personas lo llevan.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, hijo de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř de ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, padre de ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de Yōʾél]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de YōʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras once personas lo llevan.
 — · זִכְרִי
 
 Varias personas llevan este nombre; el número 2147 es el de todas ellas.
+
+Nature : personne

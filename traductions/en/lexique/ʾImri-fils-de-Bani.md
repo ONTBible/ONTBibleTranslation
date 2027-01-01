@@ -41,3 +41,5 @@ One other person bears it.
 — · אִמְרִי
 
 Several people bear this name; the number 566 belongs to all of them.
+
+Nature : personne

@@ -64,3 +64,5 @@ Adónde iban: [[Kenaʿan|Kənaʿan]].
 ## Source
 
 218 b + 3778 · אוּר כַּשְׂדִּים
+
+Nature : lieu

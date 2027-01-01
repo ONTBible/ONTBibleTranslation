@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、祝いでラッパを吹く人
+# ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）、祝いでラッパを吹く人
 
 ## 発音
 
@@ -9,21 +9,21 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי)（エㇽ゚ヨーʿエーナィ）は「わたしの目は**YHWH**に向かう」という意味です。一つの名の中に、まるごと一つの文が入っています。
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי)（エㇽ゚ヨーʿエーナィ）は「わたしの目は**YHWH**に向かう」という意味です。一つの名の中に、まるごと一つの文が入っています。
 
 ## 神の家で吹き鳴らす
 
-ラッパは**kohănīm**（コハ˘ニーㇺ）の仕事です。*tōřāh*（トーラー）がそれをまかせるのは彼らです（*民数記* 10:8）。城壁の祝いの日、ラッパを吹くのは七人で、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）は[[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]]（ミーッハーヤー）と[[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の間、五番目です（*ネヘミヤ記* 12:41）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代に、[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|同じ名のkohén（コヘーン）]]がよその国の女性をめとっていました（*エズラ記* 10:22）。それが彼なのかどうかは、分かっていません。
+ラッパは**kohănīm**（コハ˘ニーㇺ）の仕事です。*tōřāh*（トーラー）がそれをまかせるのは彼らです（*民数記* 10:8）。城壁の祝いの日、ラッパを吹くのは七人で、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）は[[Mikhayah-joueur-de-trompette-à-la-fête|MīkhāYāh]]（ミーッハーヤー）と[[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の間、五番目です（*ネヘミヤ記* 12:41）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代に、[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|同じ名のkohén（コヘーン）]]がよその国の女性をめとっていました（*エズラ記* 10:22）。それが彼なのかどうかは、分かっていません。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Zattūʾ（ザットゥーʾ）の一族の人]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Shimʿōn（シㇺʿオーン）の部族の人]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Bèkhèř（ベッヘㇽ）の息子]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）、Shimʿōn（シㇺʿオーン）の部族の人]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）、Bèkhèř（ベッヘㇽ）の息子]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）、NəʿařYāh（ネ˘ʿアㇽヤー）の息子]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 — · אֶלְיוֹעֵינַי
 
 この名を持つ人は何人もいます。454番は、その全員に共通の番号です。
+
+Nature : personne

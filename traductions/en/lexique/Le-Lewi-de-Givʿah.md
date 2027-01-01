@@ -2,7 +2,7 @@
 
 ## To speak to her heart
 
-He is a man of the tribe of [[Lewi|Léwī]], settled deep in the mountains of [[ʾEfrayim|ʾÈfřayim]]. There is not yet a king in [[Yisraʾel|Yisřāʾél]]. This chapter gives no one's name, not even his.
+He is a man of the tribe of [[Lewi|Léwī]], settled deep in the mountains of [[ʾEfrayim|ʾÈfřayim]]. There is not yet a king in [[Yisraʾel|YisřāʾÉl]]. This chapter gives no one's name, not even his.
 
 He took [[La-femme-du-Lewi|a wife of second rank]], from [[Beit-Leḥem|Béth Lèḥèm]]. She left him and went back to her father's house. Four months later, he sets out to find her, “*to speak to her **lév***” (*Judges* 19:3). The **lév**, the heart, is the place where one decides. He wants to persuade her to come back.
 
@@ -18,7 +18,7 @@ There, no one lets them in. At last [[Le-vieil-homme-de-Givʿah|an old man]] tak
 
 In the morning, he opens the door “*to go on his way*” (*Judges* 19:27). She has fallen there, her hands on the threshold. He says to her: “*Get up, and let us go*” (*Judges* 19:28). No one answers. He loads her onto the donkey.
 
-At home, he takes the knife. He cuts her body into twelve pieces and sends them throughout the land of [[Yisraʾel|Yisřāʾél]]. All those who see it say that such a thing has never happened.
+At home, he takes the knife. He cuts her body into twelve pieces and sends them throughout the land of [[Yisraʾel|YisřāʾÉl]]. All those who see it say that such a thing has never happened.
 
 ## What he tells, what he keeps silent
 
@@ -33,3 +33,5 @@ All the people gather and question him. He answers: “*I am the one they wanted
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

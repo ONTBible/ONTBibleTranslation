@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · עֵיפָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5891 gehört ihnen allen.
+
+Nature : personne

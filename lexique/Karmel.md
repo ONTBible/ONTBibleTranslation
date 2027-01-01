@@ -24,15 +24,15 @@ Le second est ==une petite ville des hauteurs de [[Yehudah|Yəhūdāh]]== (*Josu
 
 ## Ce que le corpus en fait
 
-Trois ans sans pluie. [[ʾÉliyyāhū]] fait rassembler tout [[Yisřāʾél]] sur le Kařmèl, avec quatre cent cinquante **nəvīʾīm** de [[Baʿal]] et quatre cents de l'[[ʾAsherah|ʾĂshéřāh]] (*1 Rois* 18:19). Il dit au peuple : « Jusqu'à quand ==boiterez-vous sur deux branches== ? Si **YHWH** est l'**ʾĔlohīm**, suivez-le ; si c'est [[Baʿal]], suivez-le. » Et le peuple ==ne lui répond pas un mot==.
+Trois ans sans pluie. [[ʾÉliYYāhū]] fait rassembler tout [[YisřāʾÉl]] sur le Kařmèl, avec quatre cent cinquante **nəvīʾīm** de [[Baʿal]] et quatre cents de l'[[ʾAsherah|ʾĂshéřāh]] (*1 Rois* 18:19). Il dit au peuple : « Jusqu'à quand ==boiterez-vous sur deux branches== ? Si **YHWH** est l'**ʾĔlohīm**, suivez-le ; si c'est [[Baʿal]], suivez-le. » Et le peuple ==ne lui répond pas un mot==.
 
 Les **nəvīʾīm** de [[Baʿal]] crient du matin à midi : « [[Baʿal]], réponds-nous ! » ==Pas de voix, personne qui réponde.== Ils ==boitent== autour de leur autel — le verbe même, *pāsaḥ*, qui disait le peuple boitant sur deux branches. Midi passe. ==Pas de voix, personne qui réponde, personne qui écoute.==
 
-Un autel de **YHWH** se trouvait déjà sur cette montagne, ==et il avait été abattu==. [[ʾEliyyahu|ʾÉliyyāhū]] le relève avec douze pierres, ==selon le nombre des tribus des fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, celui à qui le **dāvāř** avait dit : [[Yisraʾel|Yisřāʾél]] sera ton **shém**. Il fait creuser une rigole, verse l'eau trois fois.
+Un autel de **YHWH** se trouvait déjà sur cette montagne, ==et il avait été abattu==. [[ʾEliyyahu|ʾÉliYYāhū]] le relève avec douze pierres, ==selon le nombre des tribus des fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, celui à qui le **dāvāř** avait dit : [[Yisraʾel|YisřāʾÉl]] sera ton **shém**. Il fait creuser une rigole, verse l'eau trois fois.
 
 À l'heure où monte la *minḥāh* du soir, il parle. Le feu de **YHWH** tombe, et dévore l'**ʿolāh**, le bois, ==les pierres, la poussière==, et lèche l'eau de la rigole. Le peuple tombe face contre terre : « *YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, c'est lui l'**ʾĔlohīm**== ! » Deux fois.
 
-Puis [[ʾEliyyahu|ʾÉliyyāhū]] remonte au sommet. Il se courbe vers la terre, le visage entre les genoux, et envoie son serviteur regarder ==du côté de la mer==. Sept fois. À la septième, un petit nuage monte de la mer, ==grand comme la paume d'une main==. La pluie vient.
+Puis [[ʾEliyyahu|ʾÉliYYāhū]] remonte au sommet. Il se courbe vers la terre, le visage entre les genoux, et envoie [[Le-serviteur-d-ʾEliyyahu|son serviteur]] regarder ==du côté de la mer==. Sept fois. À la septième, un petit nuage monte de la mer, ==grand comme la paume d'une main==. La pluie vient.
 
 [[ʾĔlīshāʿ]] s'y tient ensuite. C'est au Kařmèl que la femme de [[Shunem|Shūném]] vient le chercher quand son fils est mort (*2 Rois* 4:25).
 
@@ -42,9 +42,9 @@ Puis [[ʾEliyyahu|ʾÉliyyāhū]] remonte au sommet. Il se courbe vers la terre,
 
 ## Voir aussi
 
-Celui qui y fait descendre le feu : [[ʾÉliyyāhū]]. Celui qui y demeure après lui : [[ʾĔlīshāʿ]], et son serviteur [[Géḥăzī]]. Le dieu qui ne répond pas : [[Baʿal]]. Celle qui avait nourri ses **nəvīʾīm** : [[ʾĪzèvèl]].
+Celui qui y fait descendre le feu : [[ʾÉliYYāhū]]. Celui qui y demeure après lui : [[ʾĔlīshāʿ]], et son serviteur [[Géḥăzī]]. Le dieu qui ne répond pas : [[Baʿal]]. Celle qui avait nourri ses **nəvīʾīm** : [[ʾĪzèvèl]].
 
-Où [[ʾEliyyahu|ʾÉliyyāhū]] fuit ensuite : [[Ḥořév]].
+Où [[ʾEliyyahu|ʾÉliYYāhū]] fuit ensuite : [[Ḥořév]].
 
 ## D'où nous le savons
 
@@ -56,3 +56,5 @@ Où [[ʾEliyyahu|ʾÉliyyāhū]] fuit ensuite : [[Ḥořév]].
 ## Source
 
 3760 · כַּרְמֶל
+
+Nature : lieu

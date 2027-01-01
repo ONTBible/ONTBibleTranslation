@@ -10,7 +10,7 @@
 
 Das Segel öffnet sich, der Vogel spannt die Flügel auf, der Fischer breitet sein Netz aus. Für all das sagt das Griechische (*ekpetannumi* / ἐκπετάννυμι): weit ausbreiten, was gefaltet war.
 
-Hier sind es Hände. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]] und hört in dessen Worten, wie **YHWH** zu [[Yisraʾel|Yisřāʾél]] spricht: „*Den ganzen Tag habe ich meine Hände* exepetasa *zu einem Volk, das nicht gehorcht und widerspricht*“ (*Römer* 10:21). Im Hebräischen von *Jesaja* 65:2 steht *pāřas*, „ausbreiten“, und die Rede ist von „*einem widerspenstigen Volk*“.
+Hier sind es Hände. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]] und hört in dessen Worten, wie **YHWH** zu [[Yisraʾel|YisřāʾÉl]] spricht: „*Den ganzen Tag habe ich meine Hände* exepetasa *zu einem Volk, das nicht gehorcht und widerspricht*“ (*Römer* 10:21). Im Hebräischen von *Jesaja* 65:2 steht *pāřas*, „ausbreiten“, und die Rede ist von „*einem widerspenstigen Volk*“.
 
 ## Woher wir das wissen
 

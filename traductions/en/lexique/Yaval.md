@@ -44,3 +44,5 @@ Their half-brother and half-sister: [[Tūval-Qayin]] and [[Naʿămāh]].
 ## Source
 
 2989 · יָבָל
+
+Nature : personne

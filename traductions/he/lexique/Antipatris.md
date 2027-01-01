@@ -36,3 +36,5 @@
 ## Source
 
 G494 · Ἀντιπατρίς
+
+Nature : lieu

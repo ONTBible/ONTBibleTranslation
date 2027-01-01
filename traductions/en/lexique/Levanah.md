@@ -27,3 +27,5 @@ In both copies of the list, Ləvānāh is followed by [[Ḥagavah|Ḥăgāvāh]]
 ## Source
 
 3838 · לְבָנָה
+
+Nature : personne

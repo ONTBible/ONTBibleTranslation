@@ -32,3 +32,5 @@ Su ciudad: [[Tarsos]]. Su hombre: [[Shaʾul-de-Tarsos|Shāʾūl]]. La gran ciuda
 ## Source
 
 G2791 · Κιλικία
+
+Nature : lieu

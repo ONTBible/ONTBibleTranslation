@@ -13,7 +13,7 @@ Eine Dienerin aus [[Mitsrayim|Mitsřayim]], schwanger, auf der Flucht. Ihre Herr
 
 Was zählt sie in dieser Erzählung? Sie heißt **shifḥāh**, Dienerin von [[Sarai|Sāřay]]. Ein paar Kapitel vorher stehen die Dienerinnen in der Liste dessen, was [[ʾAvram|ʾAvřām]] besitzt: zwischen den Eseln und den Eselinnen (Genesis 12:16).
 
-Diese Frau findet der **malʾākh** von **YHWH**. Er ruft sie bei ihrem Namen: „[[Hagar|Hāgāř]], *woher kommst du?*“ (Genesis 16:8). Er verspricht ihr Nachkommen, die niemand zählen kann, und einen Sohn, [[Yishmaʿeʾl|Yishmāʿéʾl]]: „**ʾÉl** *hört*“.
+Diese Frau findet der **malʾākh** von **YHWH**. Er ruft sie bei ihrem Namen: „[[Hagar|Hāgāř]], *woher kommst du?*“ (Genesis 16:8). Er verspricht ihr Nachkommen, die niemand zählen kann, und einen Sohn, [[Yishmaʿeʾl|YishmāʿÉʾl]]: „**ʾÉl** *hört*“.
 
 ## Sie gibt ihm einen Namen
 
@@ -50,4 +50,4 @@ Der Brunnen heißt danach [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]], �
 
 410 + 7210 · אֵל רֳאִי
 
-Nature : mot
+Nature : nom divin

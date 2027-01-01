@@ -13,7 +13,7 @@
 
 ## Aquel a quien se habría elegido
 
-**YHWH** envía a [[Shemuʾel|Shəmūʾél]] a [[Beit-Leḥem|Béth Lèḥèm]] para derramar el aceite sobre un hijo de [[Yishai|Yishay]], el futuro **mèlèkh**. ʾĔlīʾāv, el mayor, entra primero. Es alto. [[Shemuʾel|Shəmūʾél]] piensa que es él.
+**YHWH** envía a [[Shemuʾel|ShəmūʾÉl]] a [[Beit-Leḥem|Béth Lèḥèm]] para derramar el aceite sobre un hijo de [[Yishai|Yishay]], el futuro **mèlèkh**. ʾĔlīʾāv, el mayor, entra primero. Es alto. [[Shemuʾel|ShəmūʾÉl]] piensa que es él.
 
 **YHWH** lo detiene: «*No mires su apariencia ni su gran estatura, porque lo he descartado*». El hombre ve lo que está ante sus ojos, y **YHWH** ve el **lév**, el interior (*1 Samuel* 16:7). La elección caerá sobre el más joven.
 
@@ -31,7 +31,7 @@ Algún tiempo después, ʾĔlīʾāv está en la guerra con [[Shaʾul-fils-de-Qi
 
 Su casa: [[Yishai|Yishay]], su padre.
 
-Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 Su hija: [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 
@@ -55,3 +55,5 @@ Otras cuatro personas lo llevan.
 — · אֱלִיאָב
 
 Varias personas llevan este nombre; el número 446 es el de todas ellas.
+
+Nature : personne

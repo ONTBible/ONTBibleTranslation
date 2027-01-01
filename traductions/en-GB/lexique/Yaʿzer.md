@@ -13,7 +13,7 @@
 
 ## A land for livestock
 
-Yaʿzéř is east of the [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] sends spies there. [[Yisraʾel|Yisřāʾél]] then takes the villages that depend on it and drives out the [[ʾEmori|ʾĔmořī]] (*Numbers* 21:32).
+Yaʿzéř is east of the [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] sends spies there. [[Yisraʾel|YisřāʾÉl]] then takes the villages that depend on it and drives out the [[ʾEmori|ʾĔmořī]] (*Numbers* 21:32).
 
 Two tribes, [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]], have a great many animals. They look at the pastures of Yaʿzéř and of the [[Gilʿad|Gilʿād]]: “*the place was a place for livestock*” (*Numbers* 32:1). They ask to stay there, without crossing the river. [[Mosheh|Moshèh]] gets angry, then agrees, if their men first help the others conquer their land. [[Gad-fils-de-Yaʿaqov|Gād]] rebuilds the town (*Numbers* 32:35).
 
@@ -29,7 +29,7 @@ The tribe: [[Gad-fils-de-Yaʿaqov|Gād]]. Those who lived there before: the [[ʾ
 
 The men of [[Lewi|Léwī]] who receive it: the family of [[Merari|Məřāřī]] (*Joshua* 21:39).
 
-The leader whose men are found at Yaʿzéř, under [[Dawid|Dāwid]]: [[Yeriyyah|Yəřiyyāh]] (*1 Chronicles* 26:31).
+The leader whose men are found at Yaʿzéř, under [[Dawid|Dāwid]]: [[Yeriyyah|YəřiYYāh]] (*1 Chronicles* 26:31).
 
 ## How we know this
 
@@ -42,3 +42,5 @@ The leader whose men are found at Yaʿzéř, under [[Dawid|Dāwid]]: [[Yeriyyah|
 ## Source
 
 3270 · יַעְזֵר
+
+Nature : lieu

@@ -28,17 +28,17 @@
 
 家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、ほか。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəqamyāh（イェ˘ʿカㇺヤー）の息子]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、YəqamYāh（イェ˘ʿカㇺヤー）の息子]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の息子]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代のkohén（コヘーン）]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の書記]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Nəthanyāh（ネ˘サ゚ンヤー）の父]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、NəthanYāh（ネ˘サ゚ンヤー）の父]]
 
 ## どうして分かるのか
 
@@ -51,3 +51,5 @@
 — · אֱלִישָׁמָע
 
 この名を持つ人は何人もいます。476番は、その全員に共通の番号です。
+
+Nature : personne

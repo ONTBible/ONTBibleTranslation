@@ -14,7 +14,7 @@
 
 ## Weit weg, nahe am Fluss
 
-Bəʿōř ist der Vater von [[Bilʿam|Bilʿām]], dem Mann, den [[Balaq|Bālāq]] kommen lässt, damit er [[Yisraʾel|Yisřāʾél]] verflucht. Die Familie wohnt in [[Petor|Pəthōř]], am Ufer des großen Flusses, in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]] (*Numeri* 22:5; *Deuteronomium* 23:5 (23:4)). Bis nach [[Moʾav|Mōʾāv]] ist es eine lange Reise.
+Bəʿōř ist der Vater von [[Bilʿam|Bilʿām]], dem Mann, den [[Balaq|Bālāq]] kommen lässt, damit er [[Yisraʾel|YisřāʾÉl]] verflucht. Die Familie wohnt in [[Petor|Pəthōř]], am Ufer des großen Flusses, in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]] (*Numeri* 22:5; *Deuteronomium* 23:5 (23:4)). Bis nach [[Moʾav|Mōʾāv]] ist es eine lange Reise.
 
 Der Vater handelt in der Erzählung nie. Man weiß nicht, ob er denselben Beruf hatte wie sein Sohn.
 
@@ -57,3 +57,5 @@ Eine weitere Person trägt ihn.
 G1007 · Βοσόρ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1160 gehört ihnen allen.
+
+Nature : personne

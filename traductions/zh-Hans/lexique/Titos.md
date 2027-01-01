@@ -12,7 +12,7 @@
 
 ## Yəřūshālayim（耶噜¯沙¯拉易姆）的一个希腊人
 
-[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）和 [[Barnabas]]（巴洱纳巴斯）一起上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），也带着 Titos（提托斯；*加拉太书* 2:1）。Titos（提托斯）是希腊人。他没有受过 **mīlāh**（米¯拉¯°），就是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的男人割在肉上的记号。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）和 [[Barnabas]]（巴洱纳巴斯）一起上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），也带着 Titos（提托斯；*加拉太书* 2:1）。Titos（提托斯）是希腊人。他没有受过 **mīlāh**（米¯拉¯°），就是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的男人割在肉上的记号。
 
 有些人想逼他受。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）不肯让步，“*一刻也没有*”（*加拉太书* 2:5）。==没有人能强迫 Titos（提托斯）受它。== 在 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）看来，这就证明了 **gōyim**（戈¯易姆）的人，别的民族的人，不经过这一步，也可以跟从 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。
 
@@ -46,3 +46,5 @@
 G5103 · Τίτος
 
 这个名字只从新约的希腊文传到我们这里：Τίτος。
+
+Nature : personne

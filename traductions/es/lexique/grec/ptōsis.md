@@ -12,7 +12,7 @@ La (*ptōsis* / πτῶσις) es la caída, del verbo *piptō*, «caer». Los g
 
 Una casa construida sobre arena recibe la lluvia, los torrentes y los vientos, «*y cayó, y su* ptōsis *fue grande*» (*Mateo* 7:27).
 
-La otra caída toca a personas. En el Templo, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] le dice a [[Miryam-mère-de-Yeshuaʿ|Miřyām]], a propósito del niño: «*este está puesto para la* ptōsin *y el levantamiento de muchos en* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:34). El versículo no dice si son los mismos los que caen y se levantan, o unos y otros.
+La otra caída toca a personas. En el Templo, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] le dice a [[Miryam-mère-de-Yeshuaʿ|Miřyām]], a propósito del niño: «*este está puesto para la* ptōsin *y el levantamiento de muchos en* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:34). El versículo no dice si son los mismos los que caen y se levantan, o unos y otros.
 
 ## Cómo lo sabemos
 

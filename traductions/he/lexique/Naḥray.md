@@ -26,3 +26,5 @@
 ## Source
 
 5171 · נַחְרַי
+
+Nature : personne

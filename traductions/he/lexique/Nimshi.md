@@ -36,3 +36,5 @@
 ## Source
 
 5250 · נִמְשִׁי
+
+Nature : personne

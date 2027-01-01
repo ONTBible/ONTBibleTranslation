@@ -52,7 +52,7 @@ Ein verlorenes Buch trug ihre beiden Namen. Der *Hirte* des Hermas, eine griechi
 
 Der, von dem **YHWH** die **řūaḥ** nimmt: [[Moshèh]]. Der, der sich Sorgen macht: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nūn]].
 
-Der, der den erfüllten Wunsch ankündigt: [[Yōʾél]].
+Der, der den erfüllten Wunsch ankündigt: [[YōʾÉl]].
 
 **nāvīʾ** und **řūaḥ**, für das, was sich auf sie legt.
 
@@ -67,3 +67,5 @@ Der, der den erfüllten Wunsch ankündigt: [[Yōʾél]].
 ## Source
 
 419 · אֶלְדָּד
+
+Nature : personne

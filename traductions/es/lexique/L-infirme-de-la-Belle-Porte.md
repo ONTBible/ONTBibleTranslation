@@ -29,3 +29,5 @@ El hombre también está allí. ==«*Viendo de pie con ellos al hombre curado, n
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

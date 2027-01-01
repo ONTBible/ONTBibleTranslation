@@ -21,7 +21,7 @@ In den Erzählungen kann das Verb ein Wort oder einen Auftrag vorbereiten. [[Yes
 
 An drei Stellen der *Apostelgeschichte* ist **ʾĔlohīm** oder seine **Řūaḥ** das Subjekt dieses Verbs. Die **Řūaḥ ha-Qodèsh** verlangt, dass man [[Barnabas]] und [[Shaʾul-de-Tarsos|Shāʾūl]] absondert „*für das Werk, zu dem ich sie* proskeklēmai“ (*Apostelgeschichte* 13:2). Später schließt die Gruppe aus einer Vision, dass sie nach [[Makedonia]] gerufen ist (*Apostelgeschichte* 16:10).
 
-In [[Yerushalayim|Yəřūshālayim]] sagt [[Kefaʾ|Kéfāʾ]] zur Menge, dass das Versprechen auch denen in der Ferne gilt, „*allen, die der Herr, unser* **ʾĔlohīm**, proskalesētai“ (*Apostelgeschichte* 2:39). Gerade hatte er [[Yoʾel|Yōʾél]] zitiert. Sein Zitat bricht vor dem Ende des Verses ab, und dieses Ende spricht von „*denen, die* **YHWH** *ruft*“ (*Joel* 3:5 (2:32)). Das Hebräische hat dort *qāřāʾ*, das gewöhnliche Verb für „rufen“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt an dieser Stelle schon *proskaleomai*.
+In [[Yerushalayim|Yəřūshālayim]] sagt [[Kefaʾ|Kéfāʾ]] zur Menge, dass das Versprechen auch denen in der Ferne gilt, „*allen, die der Herr, unser* **ʾĔlohīm**, proskalesētai“ (*Apostelgeschichte* 2:39). Gerade hatte er [[Yoʾel|YōʾÉl]] zitiert. Sein Zitat bricht vor dem Ende des Verses ab, und dieses Ende spricht von „*denen, die* **YHWH** *ruft*“ (*Joel* 3:5 (2:32)). Das Hebräische hat dort *qāřāʾ*, das gewöhnliche Verb für „rufen“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt an dieser Stelle schon *proskaleomai*.
 
 ## Woher wir das wissen
 

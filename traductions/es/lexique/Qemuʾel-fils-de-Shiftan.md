@@ -1,4 +1,4 @@
-# Qəmūʾél, hijo de Shiftān
+# QəmūʾÉl, hijo de Shiftān
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). El nombre une probablemente el verbo *qūm*, levantarse, y **ʾÉl**, Dios.
+(*QəmūʾÉl* / קְמוּאֵל). El nombre une probablemente el verbo *qūm*, levantarse, y **ʾÉl**, Dios.
 
 ## El jefe de ʾÈfřayim
 
-A Qəmūʾél lo designan para [[ʾEfrayim|ʾÈfřayim]], en el sexto lugar de los diez hombres que repartirán [[Kenaʿan|Kənaʿan]] (*Números* 34:24). En su tribu ya hay alguien más conocido: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que conducirá a todo el pueblo. Tendrán que trabajar juntos, porque [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y el **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] presiden el reparto (*Números* 34:17).
+A QəmūʾÉl lo designan para [[ʾEfrayim|ʾÈfřayim]], en el sexto lugar de los diez hombres que repartirán [[Kenaʿan|Kənaʿan]] (*Números* 34:24). En su tribu ya hay alguien más conocido: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que conducirá a todo el pueblo. Tendrán que trabajar juntos, porque [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y el **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] presiden el reparto (*Números* 34:17).
 
-Un [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] más antiguo era sobrino de [[ʾAvraham|ʾAvřāhām]].
+Un [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]] más antiguo era sobrino de [[ʾAvraham|ʾAvřāhām]].
 
 ## Ver también
 
@@ -27,8 +27,8 @@ Su casa: [[Shiftan|Shiftān]], su padre.
 
 Otras dos personas lo llevan.
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél de la tribu de Léwī]]
-- [[Qemuʾel-fils-de-Naḥor|Qəmūʾél, hijo de Nāḥōř]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl de la tribu de Léwī]]
+- [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl, hijo de Nāḥōř]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · קְמוּאֵל
 
 Varias personas llevan este nombre; el número 7055 es el de todas ellas.
+
+Nature : personne

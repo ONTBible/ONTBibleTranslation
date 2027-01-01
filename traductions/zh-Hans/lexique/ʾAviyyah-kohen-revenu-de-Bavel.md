@@ -1,4 +1,4 @@
-# ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）
+# ʾĂviYYāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）
 
 ## 读音
 
@@ -11,28 +11,28 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂviYYāh* / אֲבִיָּה）（阿˘维伊雅¯°）的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
 
 ## 一个长久的家族
 
-在 [[Dawid|Dāwid]]（达¯威德）手下，**kohănīm**（科哈˘尼¯姆）分成二十四组，轮流供职。第八组用的是一个 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（阿˘维伊雅¯°）的名字（*历代志上* 24:10）。
+在 [[Dawid|Dāwid]]（达¯威德）手下，**kohănīm**（科哈˘尼¯姆）分成二十四组，轮流供职。第八组用的是一个 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]（阿˘维伊雅¯°）的名字（*历代志上* 24:10）。
 
-几百年后，第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）上来，**kohănīm**（科哈˘尼¯姆）的首领当中有一个 ʾĂviyyāh（阿˘维伊雅¯°），排第十二（*尼希米记* 12:4）。他是不是前面那一位的后代，文本没有说。在他以后，由 [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（济赫哩¯）带领这个家族（*尼希米记* 12:17）。
+几百年后，第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）上来，**kohănīm**（科哈˘尼¯姆）的首领当中有一个 ʾĂviYYāh（阿˘维伊雅¯°），排第十二（*尼希米记* 12:4）。他是不是前面那一位的后代，文本没有说。在他以后，由 [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（济赫哩¯）带领这个家族（*尼希米记* 12:17）。
 
 ## 在百姓的誓约上
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，百姓把自己的许诺写成文书，有一个 ʾĂviyyāh（阿˘维伊雅¯°）在上面盖印。他排在 [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（默舒勒拉¯姆）和 [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（米伊雅¯米恩）中间（*尼希米记* 10:8 (10:7)）。在归来的名单上，[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（米伊雅¯米恩）也是紧跟着他。可见各家族的次序没有怎么变，尽管人大概已经换了。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时代，百姓把自己的许诺写成文书，有一个 ʾĂviYYāh（阿˘维伊雅¯°）在上面盖印。他排在 [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（默舒勒拉¯姆）和 [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（米伊雅¯米恩）中间（*尼希米记* 10:8 (10:7)）。在归来的名单上，[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（米伊雅¯米恩）也是紧跟着他。可见各家族的次序没有怎么变，尽管人大概已经换了。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh（阿˘维伊雅¯°），ShəmūʾÉl（舍穆¯埃勒）的儿子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@
 — · אֲבִיָּה
 
 叫这个名字的不止一个人；编号 29 是他们共用的。
+
+Nature : personne

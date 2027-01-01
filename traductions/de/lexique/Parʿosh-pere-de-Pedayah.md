@@ -1,4 +1,4 @@
-# Pařʿosh, Vater von Pədāyāh
+# Pařʿosh, Vater von PədāYāh
 
 ## Aussprache
 
@@ -14,19 +14,19 @@
 
 ## Ein kleines Tier, eine große Familie
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]], einer der Männer, die an der Mauer bauen, ist „*Sohn von Pařʿosh*“ (*Nehemia* 3:25). Das ist vielleicht sein Vater. Es ist vielleicht auch der Vorfahr seiner Familie: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|die Söhne von Pařʿosh]] stehen als erste auf der Liste der Leute, die aus [[Bavel|Bāvèl]] zurückgekommen sind, und sie sind zweitausendeinhundertzweiundsiebzig (*Esra* 2:3). Eine der größten Familien trug also den Namen des kleinsten Insekts.
+[[Pedayah-fils-de-Parʿosh|PədāYāh]], einer der Männer, die an der Mauer bauen, ist „*Sohn von Pařʿosh*“ (*Nehemia* 3:25). Das ist vielleicht sein Vater. Es ist vielleicht auch der Vorfahr seiner Familie: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|die Söhne von Pařʿosh]] stehen als erste auf der Liste der Leute, die aus [[Bavel|Bāvèl]] zurückgekommen sind, und sie sind zweitausendeinhundertzweiundsiebzig (*Esra* 2:3). Eine der größten Familien trug also den Namen des kleinsten Insekts.
 
 ## Siehe auch
 
-Der Sohn: [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Der Sohn: [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, Vorfahr einer Familie der ersten Rückkehr]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, Vorfahr von Zəkhařyāh]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, Vorfahr von ZəkhařYāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · פַּרְעֹשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6551 gehört ihnen allen.
+
+Nature : personne · peuple

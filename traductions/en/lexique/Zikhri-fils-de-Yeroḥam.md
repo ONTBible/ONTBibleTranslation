@@ -19,13 +19,13 @@ Zikhřī is the sixth and last son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥā
 
 House: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], the father.
 
-Brothers: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]] and [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]].
+Brothers: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|ShəḥařYāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]] and [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]].
 
 ## The same name
 
 Eleven other people bear it.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, son of ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, son of Shimʿī]]
@@ -34,8 +34,8 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yoram|Zikhřī, son of Yořām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasYāh]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

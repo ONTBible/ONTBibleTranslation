@@ -1,4 +1,4 @@
-# Malkiyyāh, Vater des von Tsidqiyyāhū gesandten Pashḥūř
+# MalkiYYāh, Vater des von TsidqiYYāhū gesandten Pashḥūř
 
 ## Aussprache
 
@@ -9,17 +9,17 @@
 
 ## Der **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) bedeutet „Yāh ist mein König“. *Yāh* ist eine Kurzform von **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) bedeutet „Yāh ist mein König“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Vater von Pashḥūř
 
-Malkiyyāh wird hinter seinem Sohn [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] genannt, einem der Vertrauten des **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Dieser Sohn geht den **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] befragen, während [[Bavel|Bāvèl]] die Stadt angreift (*Jeremia* 21:1). Später gehört er zu denen, die seinen Tod fordern (*Jeremia* 38:1).
+MalkiYYāh wird hinter seinem Sohn [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] genannt, einem der Vertrauten des **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Dieser Sohn geht den **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] befragen, während [[Bavel|Bāvèl]] die Stadt angreift (*Jeremia* 21:1). Später gehört er zu denen, die seinen Tod fordern (*Jeremia* 38:1).
 
-## Die Zisterne von Malkiyyāhū
+## Die Zisterne von MalkiYYāhū
 
-Man wirft [[Yirmeyahu|Yiřməyāhū]] dann „*in die Zisterne von [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]], dem Sohn des **mèlèkh***“ (*Jeremia* 38:6). Sie liegt im Hof der Wache. Auf dem Grund ist kein Wasser mehr, nur Schlamm, und [[Yirmeyahu|Yiřməyāhū]] sinkt darin ein.
+Man wirft [[Yirmeyahu|YiřməYāhū]] dann „*in die Zisterne von [[Malkiyyahu-fils-du-melekh|MalkiYYāhū]], dem Sohn des **mèlèkh***“ (*Jeremia* 38:6). Sie liegt im Hof der Wache. Auf dem Grund ist kein Wasser mehr, nur Schlamm, und [[Yirmeyahu|YiřməYāhū]] sinkt darin ein.
 
-Ist dieser [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]] der Vater von [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]? Der Name ist derselbe, bis auf einen kleinen Unterschied in der Schreibung, und die beiden kommen im Abstand von fünf Versen vor. Der Text sagt nicht, dass es derselbe Mann ist. „Sohn des **mèlèkh**“ kann bedeuten, dass er zur königlichen Familie gehörte oder dass er im Palast diente.
+Ist dieser [[Malkiyyahu-fils-du-melekh|MalkiYYāhū]] der Vater von [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]? Der Name ist derselbe, bis auf einen kleinen Unterschied in der Schreibung, und die beiden kommen im Abstand von fünf Versen vor. Der Text sagt nicht, dass es derselbe Mann ist. „Sohn des **mèlèkh**“ kann bedeuten, dass er zur königlichen Familie gehörte oder dass er im Palast diente.
 
 ## Siehe auch
 
@@ -29,18 +29,18 @@ Der Sohn: [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]].
 
 Zwölf weitere Personen tragen ihn.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, Vorfahr von ʾĀsāf]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, Vorfahr von ʿĂdāyāh]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, steht links von ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, Sohn von Řékhāv]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, Sohn von Ḥāřim]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén der fünften Dienstabteilung]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh, kohén, der die Verpflichtung besiegelt]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, der Goldschmied]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, Mann einer Fremden bei Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, der erste dieses Namens bei Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, dabei beim Fest der Mauer]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, der zweite dieses Namens bei Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, Vorfahr von ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh, Vorfahr von ʿĂdāYāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, steht links von ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh, Sohn von Řékhāv]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh, Sohn von Ḥāřim]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh, kohén der fünften Dienstabteilung]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh, kohén, der die Verpflichtung besiegelt]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, der Goldschmied]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, Mann einer Fremden bei Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, der erste dieses Namens bei Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, dabei beim Fest der Mauer]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, der zweite dieses Namens bei Pařʿosh]]
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Zwölf weitere Personen tragen ihn.
 — · מַלְכִּיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4441 gehört ihnen allen.
+
+Nature : personne

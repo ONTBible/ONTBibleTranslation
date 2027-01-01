@@ -19,7 +19,7 @@ En las montañas de [[Yehudah|Yəhūdāh]], a unos ocho kilómetros al mediodía
 
 ## Lo que el texto hace con él
 
-==Es la aldea de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== El libro se abre así: *palabras de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], que estaba entre los noqədīm de Təqōaʿ* (*Amós* 1:1). La palabra *noqéd* solo aparece dos veces en la Biblia hebrea: aquí, y para [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Mōʾāv]], que pagaba al rey de [[Yisraʾel|Yisřāʾél]] cien mil corderos (*2 Reyes* 3:4). Dice el criador de ganado, quizá el dueño de rebaños; el texto no lo precisa. El acadio tiene la misma palabra, *nāqidu*: el pastor que guarda el ganado de un propietario, y que se encuentra también, en Ugarit, en una lista de oficios.
+==Es la aldea de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== El libro se abre así: *palabras de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], que estaba entre los noqədīm de Təqōaʿ* (*Amós* 1:1). La palabra *noqéd* solo aparece dos veces en la Biblia hebrea: aquí, y para [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Mōʾāv]], que pagaba al rey de [[Yisraʾel|YisřāʾÉl]] cien mil corderos (*2 Reyes* 3:4). Dice el criador de ganado, quizá el dueño de rebaños; el texto no lo precisa. El acadio tiene la misma palabra, *nāqidu*: el pastor que guarda el ganado de un propietario, y que se encuentra también, en Ugarit, en una lista de oficios.
 
 Cuando expulsan a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de [[Bet-ʾEl|Béth-ʾÉl]], es hacia ese país hacia donde lo mandan de vuelta, y es de allí de donde dice haber sido tomado: ==**YHWH** me tomó de detrás del rebaño== (*Amós* 7:15).
 
@@ -35,13 +35,13 @@ El rey promete su protección. Entonces ella vuelve la historia hacia él: ==¿p
 
 ### El apoyo en el desierto
 
-Una coalición sube contra [[Yehoshafat|Yəhōshāfāt]]. Por la mañana, el ejército sale hacia ==el desierto de Təqōaʿ==, y el rey se pone de pie: *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==apóyense en **YHWH**, y serán sostenidos con firmeza== (*2 Crónicas* 20:20). Es el juego de palabras que [[Yeshaʿyahu|Yəshaʿyāhū]] había dirigido a [[ʾĀḥāz]], de la raíz de **ʾĕmūnāh**. Luego pone cantores a la cabeza del ejército, que dicen: ==celebren a **YHWH**, porque su **ḥèsèd** es para el **ʿōlām**== (20:21).
+Una coalición sube contra [[Yehoshafat|Yəhōshāfāt]]. Por la mañana, el ejército sale hacia ==el desierto de Təqōaʿ==, y el rey se pone de pie: *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==apóyense en **YHWH**, y serán sostenidos con firmeza== (*2 Crónicas* 20:20). Es el juego de palabras que [[Yeshaʿyahu|YəshaʿYāhū]] había dirigido a [[ʾĀḥāz]], de la raíz de **ʾĕmūnāh**. Luego pone cantores a la cabeza del ejército, que dicen: ==celebren a **YHWH**, porque su **ḥèsèd** es para el **ʿōlām**== (20:21).
 
 ## Ver también
 
 Los que vienen de allí: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], y la mujer de *2 Samuel* 14. Los que pasan por allí: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-Los lugares vecinos: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]], de donde a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lo expulsa [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
+Los lugares vecinos: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]], de donde a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lo expulsa [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh]].
 
 El mismo gesto, *tāqaʿ*: la estaca de [[ʾÈlyāqīm]].
 
@@ -57,3 +57,5 @@ El mismo gesto, *tāqaʿ*: la estaca de [[ʾÈlyāqīm]].
 8620 · תְּקוֹעַ
 
 La gente de Təqōaʿ tiene su propio número, 8621: *ha-Təqōʿī*, el tecoíta.
+
+Nature : lieu

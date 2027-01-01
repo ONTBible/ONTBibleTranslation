@@ -1,4 +1,4 @@
-# ʿAmmīʾél, Sohn von ʿOvéd ʾĔdōm
+# ʿAmmīʾÉl, Sohn von ʿOvéd ʾĔdōm
 
 ## Aussprache
 
@@ -10,24 +10,24 @@
 
 ## Der **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל) bedeutet „Gott gehört zu meiner Verwandtschaft“.
+(*ʿAmmīʾÉl* / עַמִּיאֵל) bedeutet „Gott gehört zu meiner Verwandtschaft“.
 
 ## Ein sechster Sohn
 
-Das Buch zählt die Söhne von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], wie man an den Fingern abzählt: der Erstgeborene, der Zweite, der Dritte … Der Sechste ist ʿAmmīʾél (*1. Chronik* 26:5). Nach ihm kommen noch zwei. Alle werden an den Toren des Hauses von **YHWH** dienen, auf der Südseite und vor den Vorratskammern. Die Bibel spricht von diesem ʿAmmīʾél nur in diesem Vers.
+Das Buch zählt die Söhne von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], wie man an den Fingern abzählt: der Erstgeborene, der Zweite, der Dritte … Der Sechste ist ʿAmmīʾÉl (*1. Chronik* 26:5). Nach ihm kommen noch zwei. Alle werden an den Toren des Hauses von **YHWH** dienen, auf der Südseite und vor den Vorratskammern. Die Bibel spricht von diesem ʿAmmīʾÉl nur in diesem Vers.
 
 ## Siehe auch
 
 Das Haus: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], der Vater.
 
-Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[Peʿulletay|Pəʿulləthay]].
+Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] und [[Peʿulletay|Pəʿulləthay]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél, Sohn von Gəmallī]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél, Vater von Mākhīř]]
+- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl, Sohn von Gəmallī]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl, Vater von Mākhīř]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · עַמִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5988 gehört ihnen allen.
+
+Nature : personne

@@ -51,10 +51,6 @@
 - [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7)、創世記についての昔の師たちの言葉を集めた大きな書。ラビ・Aḥaの言葉について。[Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4)が11世紀にそれを取り上げています。
 - コトバンク[「襲名」](https://kotobank.jp/word/%E8%A5%B2%E5%90%8D-162211)と[「名」](https://kotobank.jp/word/%E5%90%8D-586865)、国語辞典の項：名を継ぐこと、そして評判という意味の「名」について。
 
-## Formes
-
-shémōth
-
 ## Source
 
 8034 · שֵׁם

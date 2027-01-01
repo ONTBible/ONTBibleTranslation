@@ -31,7 +31,7 @@ El Apocalipsis saluda de parte de «*el que es, y que era, y* ho erkhomenos» (*
 
 ### El tiempo también viene
 
-Los días y las horas caminan hacia nosotros. «*Miren, unos días* erkhontai», se lee en la carta a los hebreos (*Hebreos* 8:8). Cita a [[Yirmeyahu|Yiřməyāhū]], y el hebreo emplea ahí, en efecto, *bōʾ*: *hinnéh yāmīm bāʾīm* (*Jeremías* 31:31).
+Los días y las horas caminan hacia nosotros. «*Miren, unos días* erkhontai», se lee en la carta a los hebreos (*Hebreos* 8:8). Cita a [[Yirmeyahu|YiřməYāhū]], y el hebreo emplea ahí, en efecto, *bōʾ*: *hinnéh yāmīm bāʾīm* (*Jeremías* 31:31).
 
 Un reinado puede venir de la misma manera: «Elthetō *tu reinado*» (*Mateo* 6:10). En las últimas líneas del Apocalipsis, el que da testimonio de estas cosas promete: «erkhomai *pronto*». Se le responde con el mismo verbo: «*Amén,* erkhou, *Señor* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]» (*Apocalipsis* 22:20).
 

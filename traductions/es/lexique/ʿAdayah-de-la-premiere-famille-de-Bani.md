@@ -1,4 +1,4 @@
-# ʿĂdāyāh de la primera familia de Bānī
+# ʿĂdāYāh de la primera familia de Bānī
 
 ## Pronunciación
 
@@ -9,21 +9,21 @@
 
 ## El **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) significa «**YHWH** se ha adornado», como quien se pone una joya.
+(*ʿĂdāYāh* / עֲדָיָה) significa «**YHWH** se ha adornado», como quien se pone una joya.
 
-## Dos familias de Bānī, dos ʿĂdāyāh
+## Dos familias de Bānī, dos ʿĂdāYāh
 
-La lista de los hombres casados con extranjeras nombra dos veces una familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], a cinco versículos de distancia (*Esdras* 10:29 y 10:34). En cada una hay un ʿĂdāyāh. Este es de la primera, donde se cita a seis hombres. Es el tercero. El otro [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh]] viene diez versículos más adelante (*Esdras* 10:39). El libro no dice qué vínculo había entre las dos familias.
+La lista de los hombres casados con extranjeras nombra dos veces una familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], a cinco versículos de distancia (*Esdras* 10:29 y 10:34). En cada una hay un ʿĂdāYāh. Este es de la primera, donde se cita a seis hombres. Es el tercero. El otro [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh]] viene diez versículos más adelante (*Esdras* 10:39). El libro no dice qué vínculo había entre las dos familias.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh de la segunda familia de Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, hijo de Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, hijo de Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, hijo de Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, padre de Yədīdāh]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh de la segunda familia de Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, hijo de Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, hijo de Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, hijo de Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, padre de Yədīdāh]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras cinco personas lo llevan.
 — · עֲדָיָה
 
 Varias personas llevan este nombre; el número 5718 es el de todas ellas.
+
+Nature : personne

@@ -20,7 +20,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, *anemos* almost al
 
 ### The four winds
 
-The winds also serve to name the sides of the world. The chosen will be gathered “*from the four* anemoi, *from one end of the* **shāmayim** *to the other*” (*Matthew* 24:31). Hebrew counts the same way: [[Zekharyah-le-naviʾ|Zəkhařyāh]] speaks of the four *řūḥōth* of the **shāmayim** (*Zechariah* 2:10 (2:6)).
+The winds also serve to name the sides of the world. The chosen will be gathered “*from the four* anemoi, *from one end of the* **shāmayim** *to the other*” (*Matthew* 24:31). Hebrew counts the same way: [[Zekharyah-le-naviʾ|ZəkhařYāh]] speaks of the four *řūḥōth* of the **shāmayim** (*Zechariah* 2:10 (2:6)).
 
 ## How we know this
 

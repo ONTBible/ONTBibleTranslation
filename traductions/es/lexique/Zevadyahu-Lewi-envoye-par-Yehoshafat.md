@@ -1,4 +1,4 @@
-# Zəvadyāhū, Léwī enviado por Yəhōshāfāt
+# ZəvadYāhū, Léwī enviado por Yəhōshāfāt
 
 ## Pronunciación
 
@@ -11,20 +11,20 @@
 
 ## El **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) significa «**YHWH** ha dado».
+(*ZəvadYāhū* / זְבַדְיָהוּ) significa «**YHWH** ha dado».
 
 ## El tercero de los nueve
 
-Zəvadyāhū es un hombre de [[Lewi|Léwī]], de la tribu que sirve en el santuario. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] lo envía con otros quince a enseñar al pueblo en las ciudades de [[Yehudah|Yəhūdāh]]. Se lo nombra en tercer lugar entre los [[Lewi|Ləwiyyim]], después de [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] y [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2 Crónicas* 17:8).
+ZəvadYāhū es un hombre de [[Lewi|Léwī]], de la tribu que sirve en el santuario. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] lo envía con otros quince a enseñar al pueblo en las ciudades de [[Yehudah|Yəhūdāh]]. Se lo nombra en tercer lugar entre los [[Lewi|Ləwiyyim]], después de [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū]] y [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū]] (*2 Crónicas* 17:8).
 
-El mismo **mèlèkh** tiene también un alto responsable llamado [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], hijo de [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], encargado de los asuntos del reino (*2 Crónicas* 19:11). Nada indica que se trate del mismo hombre.
+El mismo **mèlèkh** tiene también un alto responsable llamado [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], hijo de [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]], encargado de los asuntos del reino (*2 Crónicas* 19:11). Nada indica que se trate del mismo hombre.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, hijo de Məshèlèmyāhū]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, hijo de Yishmāʿéʾl]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, hijo de MəshèlèmYāhū]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, hijo de YishmāʿÉʾl]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · זְבַדְיָהוּ
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

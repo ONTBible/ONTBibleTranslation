@@ -15,7 +15,7 @@
 
 Esa es la verdadera pregunta, y ==la ONT no la decide==.
 
-El libro se abre así: «*carga de la palabra de* **YHWH** *a* [[Yisřāʾél]], *por mano de Malʾākhī*» (*Malaquías* 1:1). Nada más — ni padre, ni ciudad, ni rey. Y en el tercer capítulo, **YHWH** dice: «*mira, yo envío a* malʾākhī» — ==mi enviado, la misma palabra, las mismas letras== (*Malaquías* 3:1).
+El libro se abre así: «*carga de la palabra de* **YHWH** *a* [[YisřāʾÉl]], *por mano de Malʾākhī*» (*Malaquías* 1:1). Nada más — ni padre, ni ciudad, ni rey. Y en el tercer capítulo, **YHWH** dice: «*mira, yo envío a* malʾākhī» — ==mi enviado, la misma palabra, las mismas letras== (*Malaquías* 3:1).
 
 Entonces se ha leído el título de dos maneras. ==Un hombre que se llamaba así==. O ==un libro anónimo que tomó por nombre la palabra de su tercer capítulo==.
 
@@ -29,11 +29,11 @@ Luego el anuncio: un enviado que prepara el camino, y de pronto vendrá a su *h�
 
 ## La última página de los Nəvīʾīm
 
-En el orden de la ONT, su libro cierra los **Nəvīʾīm**, y sus últimas palabras se abren hacia delante: «*miren, yo les envío a* [[ʾÉliyyāhū]] *el* **nāvīʾ**, *antes de que venga el día de* **YHWH**», y él hará volver ==el **lév** de los padres hacia los hijos, y el **lév** de los hijos hacia sus padres== (*Malaquías* 3:23-24 (4:5-6)).
+En el orden de la ONT, su libro cierra los **Nəvīʾīm**, y sus últimas palabras se abren hacia delante: «*miren, yo les envío a* [[ʾÉliYYāhū]] *el* **nāvīʾ**, *antes de que venga el día de* **YHWH**», y él hará volver ==el **lév** de los padres hacia los hijos, y el **lév** de los hijos hacia sus padres== (*Malaquías* 3:23-24 (4:5-6)).
 
-Es exactamente lo que [[Gavřīʾél]] dice a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] del hijo que le va a nacer: irá ==en la **řūaḥ** y el poder de [[ʾÉliyyāhū]]==, para hacer volver el **lév** de los padres hacia los hijos (*Lucas* 1:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo dirá de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: ==de él está escrito== «*mira, yo envío a mi enviado delante de tu rostro*» (*Mateo* 11:10).
+Es exactamente lo que [[GavřīʾÉl]] dice a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] del hijo que le va a nacer: irá ==en la **řūaḥ** y el poder de [[ʾÉliYYāhū]]==, para hacer volver el **lév** de los padres hacia los hijos (*Lucas* 1:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo dirá de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: ==de él está escrito== «*mira, yo envío a mi enviado delante de tu rostro*» (*Mateo* 11:10).
 
-Y ==los manuscritos griegos divergen== sobre la atribución de este versículo en *Marcos* 1:2 — unos lo introducen con «*como está escrito en* [[Yeshaʿyahu|Yəshaʿyāhū]] *el* **nāvīʾ**», los otros con «*en los* **nəvīʾīm**». El texto citado en primer lugar es sin embargo el de Malʾākhī.
+Y ==los manuscritos griegos divergen== sobre la atribución de este versículo en *Marcos* 1:2 — unos lo introducen con «*como está escrito en* [[Yeshaʿyahu|YəshaʿYāhū]] *el* **nāvīʾ**», los otros con «*en los* **nəvīʾīm**». El texto citado en primer lugar es sin embargo el de Malʾākhī.
 
 ## El libro que lleva su nombre
 
@@ -43,7 +43,7 @@ Y ==los manuscritos griegos divergen== sobre la atribución de este versículo e
 
 La palabra de su nombre: **malʾākh**. Y lo que separa a un **malʾākh** de un **nāvīʾ**: [[Ḥaggai|Ḥaggay]], a quien un versículo llama ==*malʾākh* **YHWH**==.
 
-Aquel a quien anuncia: [[ʾÉliyyāhū]]. Aquel en quien las Bəsōřōth lo ven venir: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+Aquel a quien anuncia: [[ʾÉliYYāhū]]. Aquel en quien las Bəsōřōth lo ven venir: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 ## Cómo lo sabemos
 
@@ -56,3 +56,5 @@ Aquel a quien anuncia: [[ʾÉliyyāhū]]. Aquel en quien las Bəsōřōth lo ven
 ## Source
 
 4401 · מַלְאָכִי
+
+Nature : personne

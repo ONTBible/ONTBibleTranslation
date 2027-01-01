@@ -26,11 +26,11 @@ This is *1 Kings* 3:21, and the verb is again from the same root (*wā-ʾèthbō
 
 ## To know one thing from another
 
-English Bibles usually say “understanding”. That is not wrong. You need **bīnāh** to grasp what words say (*Proverbs* 1:2). A people whose language you cannot follow is, to your ears, “without **bīnāh**” (*Isaiah* 33:19). And [[Daniyyeʾl|Dāniyyéʾl]] looks for it when he faces a vision that he does not understand (*Daniel* 8:15).
+English Bibles usually say “understanding”. That is not wrong. You need **bīnāh** to grasp what words say (*Proverbs* 1:2). A people whose language you cannot follow is, to your ears, “without **bīnāh**” (*Isaiah* 33:19). And [[Daniyyeʾl|DāniyyÉʾl]] looks for it when he faces a vision that he does not understand (*Daniel* 8:15).
 
 But “an understanding friend” is a kind friend, and that is another matter. A small English word comes closer: *from*. We say that someone *knows right from wrong*, or can *tell one twin from the other*. That little *from* draws a line, and drawing the line is the work of **bīnāh**.
 
-You do not have to be a scholar to have it. It is given to a craftsman who works in gold and bronze (*2 Chronicles* 2:12-13 (2:13-14)). It is given to the sons of [[Yissakhar|Yissāshkhāř]], who know how to recognize the right moments, “*to know what [[Yisraʾel|Yisřāʾél]] must do*” (*1 Chronicles* 12:33 (12:32)). And the falcon, when it spreads its wings towards the south: does it fly by your **bīnāh** (*Job* 39:26)?
+You do not have to be a scholar to have it. It is given to a craftsman who works in gold and bronze (*2 Chronicles* 2:12-13 (2:13-14)). It is given to the sons of [[Yissakhar|Yissāshkhāř]], who know how to recognize the right moments, “*to know what [[Yisraʾel|YisřāʾÉl]] must do*” (*1 Chronicles* 12:33 (12:32)). And the falcon, when it spreads its wings towards the south: does it fly by your **bīnāh** (*Job* 39:26)?
 
 When the Greeks translated this word, they most often chose *sunesis*. In Homer, that is the meeting of two rivers: to understand, in Greek, is ==to put together==. Hebrew starts from the other bank: ==it understands by telling apart==.
 

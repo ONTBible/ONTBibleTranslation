@@ -31,7 +31,7 @@ Dāthān（达¯撒¯恩）不来，[[Mosheh|Moshèh]]（摩榭°）就往他那
 
 家人：父亲 [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]（艾˘利¯阿¯弗）。
 
-兄弟：[[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]（阿˘维¯喇¯姆）和 [[Nemuʾel|Nəmūʾél]]（讷穆¯埃勒）。
+兄弟：[[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]（阿˘维¯喇¯姆）和 [[Nemuʾel|NəmūʾÉl]]（讷穆¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@ Dāthān（达¯撒¯恩）不来，[[Mosheh|Moshèh]]（摩榭°）就往他那
 ## Source
 
 1885 · דָּתָן
+
+Nature : personne

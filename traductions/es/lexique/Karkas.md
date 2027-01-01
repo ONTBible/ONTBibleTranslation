@@ -25,3 +25,5 @@ A Kařkas solo se lo nombra aquí. Con los otros seis, debe traer a [[Washti|Was
 ## Source
 
 3752 · כַּרְכַּס
+
+Nature : personne

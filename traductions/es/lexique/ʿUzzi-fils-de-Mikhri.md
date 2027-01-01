@@ -28,7 +28,7 @@ Su hijo: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]].
 
 Otras seis personas lo llevan.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la familia de Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la familia de YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, hijo de Buqqī]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, hijo de Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, hijo de Bānī]]
@@ -47,3 +47,5 @@ Otras seis personas lo llevan.
 — · עֻזִּי
 
 Varias personas llevan este nombre; el número 5813 es el de todas ellas.
+
+Nature : personne

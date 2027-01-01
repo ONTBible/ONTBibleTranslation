@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, Bogenschütze aus Binyāmin
+# YaḥăzīʾÉl, Bogenschütze aus Binyāmin
 
 ## Aussprache
 
@@ -9,22 +9,22 @@
 
 ## Der **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“.
 
 ## Ein Schütze mit beiden Händen
 
-Yaḥăzīʾél gehört zu der Truppe aus [[Binyamin|Binyāmin]], die in [[Tsiqlag|Tsīqəlag]] angekommen ist (*1. Chronik* 12:5 (12:4)). Diese Männer haben den Bogen, die Schleuder und die Pfeile. Sie gebrauchen sie „*mit der Rechten und mit der Linken*“ (*1. Chronik* 12:2).
+YaḥăzīʾÉl gehört zu der Truppe aus [[Binyamin|Binyāmin]], die in [[Tsiqlag|Tsīqəlag]] angekommen ist (*1. Chronik* 12:5 (12:4)). Diese Männer haben den Bogen, die Schleuder und die Pfeile. Sie gebrauchen sie „*mit der Rechten und mit der Linken*“ (*1. Chronik* 12:2).
 
-Darauf versteht sich ihr Stamm besonders. Früher konnten siebenhundert Männer aus [[Binyamin|Binyāmin]] einen Stein auf ein Haar schleudern, ohne es zu verfehlen (*Richter* 20:16). Sein Name steht zwischen dem von [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] und dem von [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
+Darauf versteht sich ihr Stamm besonders. Früher konnten siebenhundert Männer aus [[Binyamin|Binyāmin]] einen Stein auf ein Haar schleudern, ohne es zu verfehlen (*Richter* 20:16). Sein Name steht zwischen dem von [[Yirmeyahu-archer-de-Binyamin|YiřməYāh]] und dem von [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yaḥaziʾel|Yaḥăzīʾél, Sohn von Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, Sohn von Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén mit der Trompete]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, Vater von Shəkhanyāh]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, Sohn von ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, Sohn von Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén mit der Trompete]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, Vater von ShəkhanYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · יַחֲזִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3166 gehört ihnen allen.
+
+Nature : personne

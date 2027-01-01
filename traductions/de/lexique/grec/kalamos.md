@@ -20,9 +20,9 @@ Das sieht man auch hier. Soldaten geben [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zum S
 
 ### Der qānèh
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 8 von 10 verglichenen Stellen für (*qānèh* / קָנֶה | *kalamos* / κάλαμος). Dieses hebräische Wort ist ebenso beweglich: der Halm und die Messlatte. [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht einen Mann im Tor stehen, „*das Messrohr*“ in der Hand (*Ezechiel* 40:3).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 8 von 10 verglichenen Stellen für (*qānèh* / קָנֶה | *kalamos* / κάλαμος). Dieses hebräische Wort ist ebenso beweglich: der Halm und die Messlatte. [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht einen Mann im Tor stehen, „*das Messrohr*“ in der Hand (*Ezechiel* 40:3).
 
-Es ist auch das Schilfrohr von [[Yeshaʿyahu|Yəshaʿyāhū]], den *Matthäus* zitiert: „*Einen geknickten* kalamon *wird er nicht zerbrechen*“ (*Matthäus* 12:20).
+Es ist auch das Schilfrohr von [[Yeshaʿyahu|YəshaʿYāhū]], den *Matthäus* zitiert: „*Einen geknickten* kalamon *wird er nicht zerbrechen*“ (*Matthäus* 12:20).
 
 ## Woher wir das wissen
 

@@ -16,7 +16,7 @@
 
 [[ʾAvshalom|ʾAvshālōm]] ha muerto y [[Dawid|Dāwid]] vuelve. Las tribus ya discuten a su alrededor. Shèvaʿ, un hombre de [[Binyamin|Binyāmin]] a quien el texto trata de canalla, toca el cuerno: «*No tenemos parte con [[Dawid|Dāwid]]*». Y llama a cada uno a volver a su casa, «*a sus tiendas*» (*2 Samuel* 20:1).
 
-Los hombres de [[Yisraʾel|Yisřāʾél]] lo siguen. Solo los de [[Yehudah|Yəhūdāh]] permanecen apegados a su rey.
+Los hombres de [[Yisraʾel|YisřāʾÉl]] lo siguen. Solo los de [[Yehudah|Yəhūdāh]] permanecen apegados a su rey.
 
 ## La persecución
 
@@ -52,3 +52,5 @@ Otra persona lo lleva.
 — · שֶׁבַע
 
 Varias personas llevan este nombre; el número 7652 es el de todas ellas.
+
+Nature : personne

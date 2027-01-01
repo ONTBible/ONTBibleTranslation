@@ -22,15 +22,15 @@ Im Deutschen „wirft man sich jemandem zu Füßen“ oder „wirft sich nieder�
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *piptō* vor allem für (*nāfal* / נָפַל | *piptō* / πίπτω), „fallen“: an 183 von 207 verglichenen Stellen. Das Hebräische meint damit ebenso den Sturz, den Tod im Kampf und das Los, das jemandem zufällt.
 
-Als man auslost, wer den leer gebliebenen Platz unter den Zwölf einnehmen soll, „epesen *das Los auf* [[Mattityah-choisi-par-le-sort|Mattithyāh]]“ (*Apostelgeschichte* 1:26).
+Als man auslost, wer den leer gebliebenen Platz unter den Zwölf einnehmen soll, „epesen *das Los auf* [[Mattityah-choisi-par-le-sort|MattithYāh]]“ (*Apostelgeschichte* 1:26).
 
-Auch eine Stadt fällt. [[Yeshaʿyahu|Yəshaʿyāhū]] hört rufen: „*Gefallen ist sie, gefallen,* [[Bavel|Bāvèl]]“ (*Jesaja* 21:9), und das Hebräische wiederholt *nāfəlāh*. Die *Offenbarung* nimmt den Ruf auf, ebenfalls zweimal: „Epesen, epesen [[Bavel|Bāvèl]] *die Große*“ (*Offenbarung* 18:2).
+Auch eine Stadt fällt. [[Yeshaʿyahu|YəshaʿYāhū]] hört rufen: „*Gefallen ist sie, gefallen,* [[Bavel|Bāvèl]]“ (*Jesaja* 21:9), und das Hebräische wiederholt *nāfəlāh*. Die *Offenbarung* nimmt den Ruf auf, ebenfalls zweimal: „Epesen, epesen [[Bavel|Bāvèl]] *die Große*“ (*Offenbarung* 18:2).
 
 ### Das Gegenteil von Stehenbleiben
 
 „*Wer meint, er stehe, der gebe acht, dass er nicht* pesē“ (*1. Korinther* 10:12). [[Shaʾul-de-Tarsos|Shāʾūl]] hat gerade an die Toten in der Wüste erinnert, „*dreiundzwanzigtausend*“ an einem Tag (*1. Korinther* 10:8).
 
-Und doch unterscheidet er zwischen Stolpern und Fallen. Ein Teil von [[Yisraʾel|Yisřāʾél]] ist hart geworden, und er fragt: „*Sind sie gestolpert, damit sie* pesōsin? *Das soll nicht geschehen!*“ (*Römer* 11:11).
+Und doch unterscheidet er zwischen Stolpern und Fallen. Ein Teil von [[Yisraʾel|YisřāʾÉl]] ist hart geworden, und er fragt: „*Sind sie gestolpert, damit sie* pesōsin? *Das soll nicht geschehen!*“ (*Römer* 11:11).
 
 Und von einer einzigen Sache schreibt er, dass sie „*niemals* piptei“: von der Liebe (*1. Korinther* 13:8).
 

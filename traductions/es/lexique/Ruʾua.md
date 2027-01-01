@@ -32,3 +32,5 @@ El antepasado: [[Reʿu|Řəʿū]]. El gran pueblo: [[ʾAram|ʾĂřām]]. El paí
 ## Source
 
 — · Ruʾua
+
+Nature : peuple

@@ -42,8 +42,8 @@ Junto a una fuente del desierto, el **malʾākh** le hace ver a [[Hagar|Hāgāř
 
 - [[ʾAvraham|ʾAvřāhām]] lo dice tres veces el día de la atadura: a **ʾĔlohīm**, a su hijo, y luego al **malʾākh** (Génesis 22:1, 22:7 y 22:11).
 - [[Mosheh|Moshèh]] lo dice ante la zarza que arde (Éxodo 3:4).
-- El pequeño [[Shemuʾel|Shəmūʾél]] lo dice en la noche, y corre hacia la persona equivocada (1 Samuel 3:4-5).
-- [[Yeshaʿyahu|Yəshaʿyāhū]] lo dice cuando se busca a un enviado: «*Aquí estoy, envíame*» (Isaías 6:8).
+- El pequeño [[Shemuʾel|ShəmūʾÉl]] lo dice en la noche, y corre hacia la persona equivocada (1 Samuel 3:4-5).
+- [[Yeshaʿyahu|YəshaʿYāhū]] lo dice cuando se busca a un enviado: «*Aquí estoy, envíame*» (Isaías 6:8).
 
 Y un día, la respuesta viene del otro lado. «*Llamarás, y* **YHWH** *responderá. Gritarás, y él dirá: aquí estoy*» (Isaías 58:9). ==La palabra del hombre que escucha se vuelve la de **YHWH**.==
 

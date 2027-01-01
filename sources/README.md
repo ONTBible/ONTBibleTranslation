@@ -9,7 +9,7 @@ de l'ONT se lit **contre** un texte qu'elle n'a pas choisi.
 
 ---
 
-## Les six témoins
+## Les sept témoins
 
 | dossier | témoin | texte | analyse |
 |---|---|---|---|
@@ -19,6 +19,7 @@ de l'ONT se lit **contre** un texte qu'elle n'a pas choisi.
 | `gez-dillmann/` | Dillmann 1851 — guèze | domaine public | *(aucune)* |
 | `lat-vulgata/` | Vulgate clémentine 1592 — latin | domaine public | *(aucune)* |
 | `syr-ocp/` | Codex Ambrosianus — syriaque, saisie de l'OCP | CC BY 4.0, avec permission | *(aucune)* |
+| `grc-tischendorf/` | Tischendorf 1866 — l'*Apocalypse de Moïse*, saisie de l'OCP | CC BY 4.0, avec permission | *(aucune)* |
 
 Le guèze, le latin et le syriaque ne sont pas des langues du corpus : voir plus bas.
 
@@ -123,6 +124,45 @@ en **un seul endroit déclaratif** que l'auteur peut corriger sans toucher aux
 L'ONT réunit ce que les éditions séparent — *Shemuel*, *Melakhim*,
 *Ezra-Nehemyah*, *Divrei Hayamim* — d'où plusieurs livres-sources sur un même
 numéro. Les références restent distinctes (`1Sam.1.1` et `2Sam.1.1`).
+
+## Les lettres que le scribe a écrites autrement — 30 décembre 2026
+
+Le codex écrit certaines lettres plus grandes, plus petites ou suspendues
+au-dessus de la ligne, et il retourne neuf nun entre deux versets. Le
+Westminster Leningrad Codex les marque, et `he-wlc/` les garde :
+
+    {"t":"שְׁמַ֖ע","lettres":[{"forme":"grande","debut":6,"fin":7}],"oshb":{…}}
+    {"ref":"Num.10.34",…,"nun_inverse":true}
+
+- `lettres` est sur le mot, à côté de `t` et **hors de l'îlot `oshb`** : c'est
+  une marque du codex, non une analyse d'OSHB ;
+- `debut` et `fin` comptent des **points de code** dans `t`, la fin exclue —
+  `t[debut:fin]` rend la lettre avec ses points et ses accents (`עִ֣`) ;
+- `forme` vaut `grande`, `petite` ou `suspendue` ;
+- `nun_inverse` est sur le verset **après lequel** le nun est écrit, comme
+  OSHB le place. Il est absent ailleurs.
+
+Il y en a vingt en tout : quatre grandes (les deux de *Dəvāřīm* 6:4, *Wa-yiqřāʾ*
+11:42, *Bə-midbař* 27:5), trois petites, quatre suspendues (dont le נ de
+*Shofətīm* 18:30) et neuf nun inversés (*Bə-midbař* 10, *Təhillīm* 107). Le
+WLC n'en marque pas davantage : d'autres listes en comptent plus, et ce
+dossier ne garde que ce que son témoin écrit.
+
+Ces champs sont facultatifs : un lecteur qui les ignore lit le même texte
+qu'avant. `scripts/eprouver-les-sources.py` refuse une lettre placée hors de
+son mot, et un `apres` qui n'est ni `maqqef` ni `paseq`.
+
+**Le maqqef et le paseq** — depuis le 30 décembre 2026 aussi. Le maqqef (`־`)
+lie deux mots en une seule unité d'accent ; le paseq (`׀`) marque une courte
+pause. Le signe va sur le mot **qu'il suit**, et `t` ne change pas :
+
+    {"t":"עַל","apres":"maqqef",…}
+
+`apres` vaut `maqqef` ou `paseq`, jamais les deux : 42 570 maqqef et 2 273
+paseq, chacun après un mot du même verset. Le maqqef se colle aux deux mots,
+sans espace (`עַל־גָּחוֹן`) ; le paseq s'écrit entre deux espaces (`יְהוָה ׀ אֶחָד`).
+Les douze qui sont à l'intérieur d'une lecture *qere* restent dans la chaîne
+`oshb.qere`, qui appartient à OSHB.
 
 ## Ce que le byzantin a demandé de coudre
 
@@ -264,21 +304,87 @@ latin.
 (`Temoins.swift` range `syr` avec l'hébreu). Il lui faut une police qui porte
 l'alphabet syriaque : c'est à l'app de la fournir, et elle est prévenue.
 
+## Le grec de l'*Apocalypse de Moïse*, un témoin sans versets
+
+**Décision de Gloire du 24 décembre 2026**, au sélecteur : « Oui, avec
+l'avertissement ». *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36) montre le grec que
+Tischendorf a édité en 1866, saisi par l'OCP (`AdamEve.xml`, la même permission
+de Ken Penner que pour Baruch). ==La phrase de `corpus-order.md` reste affichée
+au-dessus== : aucun manuscrit antique ne porte ce livre, et le grec ne nous vient
+que par des copies médiévales. Le livre a donc, seul de son espèce, une cause
+*et* un témoin.
+
+**Le grec n'a pas de versets.** Chacun de ses 43 chapitres est un seul bloc, et
+notre texte est une restitution, pas une traduction suivie : aucune plage
+biblique ne relie nos versets aux siens. Deux pièces le règlent :
+
+- `grc-tischendorf/ToledotAdam.jsonl` porte une ligne par chapitre,
+  `{"ref":"ToledotAdam.12.0","c":12,"v":0,…}` ; `v: 0` veut dire « bloc sans
+  verset », et le prologue est le chapitre 0 ;
+- `vis-a-vis/grc-tischendorf/toledot-adam-ve-chavah.json` dit, verset ONT par
+  verset ONT, quel chapitre raconte la même chose — ou rien. ==Mieux vaut rien
+  qu'un mauvais vis-à-vis.== La justification de chaque ligne est dans
+  `context/toledot-adam-ve-chavah/vis-a-vis-du-grec.md`.
+
+==L'existence de la table suffit à dire que le témoin s'accroche par blocs== :
+le manifeste n'a pas de drapeau pour cela, qui serait une seconde source de
+vérité. La liseuse écrit « chapitre N du grec » au-dessus du texte, pour que le
+lecteur ne croie pas lire le grec exact de son verset.
+
+`eprouver-les-sources.py` refuse une valeur de la table qui ne désigne aucun
+chapitre du témoin. Le compte des versets d'une unité, lui, ne se vérifie qu'au
+pipeline, qui sait les compter.
+
+## Le latin de la Vie d'Adam — le second témoin de Tōlədōth
+
+`lat-meyer/VitaAdae.jsonl` porte les 51 chapitres de la *Vita Adae et Evae*,
+éd. W. Meyer (1878, domaine public), pris dans le même fichier de l'OCP que le
+grec, sous la même permission. Quatre unités du livre (1, 2, 7 et 10) suivent
+le latin et non le grec. Même forme : une ligne par chapitre, `v: 0`, et une
+table dans `vis-a-vis/lat-meyer/`.
+
+## L'araméen de Qumrân — le Sefar Gibbaraya
+
+`arc-abegg/SefarGibbaraya.jsonl` porte les fragments du Livre des Géants : 1Q23,
+1Q24, 2Q26, 4Q203, 4Q530 à 4Q533 et 6Q8, d'après la transcription de M. Abegg,
+J. Bowley et E. Cook (`ETCBC/dss`, ==CC BY-NC 4.0==).
+
+- ==La clause non commerciale est tenue== : ce texte ne paraît que dans l'app et
+  sur le site, qui sont gratuits, et l'imprimé n'a pas de texte source (décision
+  de Gloire du 31 août 2026). Le jour où l'un des deux deviendrait payant, cette
+  source serait à retirer ou à renégocier.
+- ==Les restitutions des éditeurs modernes ne sont pas reprises.== « […] » marque
+  ce que le cuir a perdu. Le lecteur ne voit que des lettres écrites par un scribe.
+- Un bloc est un fragment, ou une scène d'un fragment. `label` dit où le lire :
+  « 4Q530, fragments 2 ii + 6-12, lignes 6 à 12 ». Un fragment qui garde moins de
+  douze lettres sûres n'est pas repris.
+
+## Le slavon — le Ḥazon Avraham
+
+Ce livre ne survit qu'en slavon d'église, et personne n'en avait mis le texte en
+ligne sous une licence claire. L'ONT l'a transcrit de l'édition de Tikhonravov
+(1863, domaine public), qui publie deux manuscrits :
+
+- `cu-silvestre/` : le recueil de Sylvestre, XIVᵉ siècle, le plus ancien. Il
+  s'arrête au chapitre 31, et le chapitre 0 est son titre ;
+- `cu-volokolamsk/` : une *Palaea* du XVᵉ siècle, retouchée, mais complète.
+
+La transcription, page par page avec les notes de l'éditeur, est dans
+`context/chazon-avraham/slavon-de-tikhonravov/`. Sa notice dit comment elle a été
+contrôlée, et sa limite : ==aucun slaviste ne l'a relue==. Le JSONL garde le texte
+du manuscrit, non les corrections proposées en note.
+
 ## Ce que cette couche ne couvre pas
 
-**65 livres ONT sur 70.** Les cinq qui restent sont le corpus étendu — ceux dont
-aucun témoin exploitable et librement réutilisable n'a encore été obtenu :
+**68 livres ONT sur 70.** Les deux qui restent sont du corpus étendu :
 
-    06  Yovelim                    39  Ḥazon Avraham
-    36  Toledot Adam ve-Ḥawwah     40  Tsavaʾat Levi
-    37  Sefar Gibbaraya
+    06  Yovelim                    40  Tsavaʾat Levi
 
 Ils survivent en guèze, en slavon, en grec et en latin médiévaux ou par
 fragments araméens. *Ḥazon Barukh* a quitté cette liste le 24 décembre 2026,
-avec son syriaque. Pour
-le *Ḥazon Avraham*, ==il n'existe aucune édition slavonne ouverte et lisible
-par machine== : un appui long sur un de ses versets n'aura rien à montrer, et
-c'est précisément le livre en cours d'écriture.
+avec son syriaque, et *Tōlədōth* le même jour, avec le grec de
+l'*Apocalypse de Moïse* — sa phrase de transmission restant affichée. *Sefar
+Gibbaraya* et le *Ḥazon Avraham* l'ont quittée le 31 décembre 2026.
 
 Ce n'est pas un manque de l'import : c'est l'état du corpus. Le dire ici vaut
 mieux que de le laisser découvrir à l'usage.
@@ -516,6 +622,7 @@ reprise — seulement le lemme.
     ./scripts/importer-le-latin-de-ḥazon-ezra.py
     ./scripts/importer-l-apparat-du-sblgnt.py
     ./scripts/importer-le-syriaque-de-l-ambrosianus.py
+    ./scripts/importer-le-grec-de-l-apocalypse-de-moise.py
     ./scripts/eprouver-les-sources.py
 
 Les trois premiers écrivent chacun leur part de `MANIFEST.json` **sans toucher à

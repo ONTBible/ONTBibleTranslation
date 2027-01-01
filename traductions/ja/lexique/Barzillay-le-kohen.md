@@ -22,7 +22,7 @@
 ほかに2人がこの名を持っています。
 
 - [[Barzillay-de-Rogelim-en-Gilʿad|Gilʿād（ギㇽ゚ʿアーㇳ゙）のŘogəlīm（ロゲ˘リ゚ーㇺ）のBařzillay（バㇽズィッラ゚ィ）]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay（バㇽズィッラ゚ィ）、ʿAdřīʾél（ʿアㇳ゙リーエーㇽ゚）の父]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay（バㇽズィッラ゚ィ）、ʿAdřīʾÉl（ʿアㇳ゙リーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@
 — · בַּרְזִלַּי
 
 この名を持つ人は何人もいます。1271番は、その全員に共通の番号です。
+
+Nature : personne

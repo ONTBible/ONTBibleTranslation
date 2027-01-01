@@ -1,4 +1,4 @@
-# Shəfatyāh（舍法特雅¯°），Mattān（玛特塔¯恩）的儿子
+# ShəfatYāh（舍法特雅¯°），Mattān（玛特塔¯恩）的儿子
 
 ## 读音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəfatyāh* / שְׁפַטְיָה）（舍法特雅¯°）的意思是“**YHWH** 审判了”。
+（*ShəfatYāh* / שְׁפַטְיָה）（舍法特雅¯°）的意思是“**YHWH** 审判了”。
 
 ## 四个人来到 mèlèkh（麦列赫）面前
 
-有四位高官听见 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）对百姓讲话，Shəfatyāh（舍法特雅¯°）是第一个（*耶利米书* 38:1）。照他们说，他使士兵灰心，一心只要这座城遭难。他们要求把他处死。
+有四位高官听见 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）对百姓讲话，ShəfatYāh（舍法特雅¯°）是第一个（*耶利米书* 38:1）。照他们说，他使士兵灰心，一心只要这座城遭难。他们要求把他处死。
 
-**mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）回答他们：“*他在这里，就在你们手里*”（*耶利米书* 38:5）。他们没有亲手杀他，而是把他丢在一口没有水的水窖里，他就陷进了淤泥中。
+**mèlèkh**（麦列赫） [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）回答他们：“*他在这里，就在你们手里*”（*耶利米书* 38:5）。他们没有亲手杀他，而是把他丢在一口没有水的水窖里，他就陷进了淤泥中。
 
 ## 另见
 
@@ -26,11 +26,11 @@
 
 另有五个人也叫这个名字。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（舍法特雅¯°），回归的 372 个男人的祖先]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（舍法特雅¯°），Shəlomoh（舍罗摩°）仆役的祖先]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh（舍法特雅¯°），Dāwid（达¯威德）的儿子]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（舍法特雅¯°），Mahălalʾél（玛哈˘拉勒埃勒）的儿子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（舍法特雅¯°），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh（舍法特雅¯°），回归的 372 个男人的祖先]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh（舍法特雅¯°），Shəlomoh（舍罗摩°）仆役的祖先]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh（舍法特雅¯°），Dāwid（达¯威德）的儿子]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh（舍法特雅¯°），MahălalʾÉl（玛哈˘拉勒埃勒）的儿子]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh（舍法特雅¯°），ŘəʿūʾÉl（叻伍¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · שְׁפַטְיָה
 
 叫这个名字的不止一个人；编号 8203 是他们共用的。
+
+Nature : personne

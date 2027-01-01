@@ -53,3 +53,5 @@ Seven other people bear it.
 G3137 · Μαρία
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

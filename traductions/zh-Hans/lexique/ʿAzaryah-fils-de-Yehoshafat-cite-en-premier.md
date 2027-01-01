@@ -1,4 +1,4 @@
-# ʿĂzařyāh（亚˘扎尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子，名单里的第一个
+# ʿĂzařYāh（亚˘扎尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子，名单里的第一个
 
 ## 读音
 
@@ -10,34 +10,34 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂzařyāh* / עֲזַרְיָה）（亚˘扎尔雅¯°）的意思是“**YHWH** 帮助了”。
+（*ʿĂzařYāh* / עֲזַרְיָה）（亚˘扎尔雅¯°）的意思是“**YHWH** 帮助了”。
 
 ## 礼物和城
 
-**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）有七个儿子。长子 [[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）得到王国。另外六个得到银子、金子、珍贵的器物，还有 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）设防的城。六个人里，第一个写出名字的是 ʿĂzařyāh（亚˘扎尔雅¯°；*历代志下* 21:2-3）。
+**mèlèkh**（麦列赫） [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）有七个儿子。长子 [[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）得到王国。另外六个得到银子、金子、珍贵的器物，还有 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）设防的城。六个人里，第一个写出名字的是 ʿĂzařYāh（亚˘扎尔雅¯°；*历代志下* 21:2-3）。
 
-他们的父亲死了。==[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）一坐稳，就用剑杀了他所有的兄弟==（*历代志下* 21:4）。文本没有说为什么。关于 ʿĂzařyāh（亚˘扎尔雅¯°）的死，我们没有别的细节。
+他们的父亲死了。==[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）一坐稳，就用剑杀了他所有的兄弟==（*历代志下* 21:4）。文本没有说为什么。关于 ʿĂzařYāh（亚˘扎尔雅¯°）的死，我们没有别的细节。
 
 ## 另见
 
 家人：父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）。
 
-兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）、[[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]]（耶希¯埃勒）、[[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]]（亚˘扎尔雅¯°）、[[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]]（米¯桦¯埃勒）和 [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]]（舍法特雅¯胡¯）。
+兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）、[[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]]（耶希¯埃勒）、[[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]]（泽桦尔雅¯胡¯）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]]（亚˘扎尔雅¯°）、[[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]]（米¯桦¯埃勒）和 [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]]（舍法特雅¯胡¯）。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（亚˘扎尔雅¯°），Dāniyyéʾl（达¯尼伊叶′勒）的同伴]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（亚˘扎尔雅¯°），ʾÉthān（埃撒¯恩）的儿子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（亚˘扎尔雅¯°），ʾĂḥīmaʿats（阿˘希¯玛亚茨）的儿子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（亚˘扎尔雅¯°），Yéhūʾ（叶胡¯′）的儿子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（亚˘扎尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的儿子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（亚˘扎尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子，名单里的第四个]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（亚˘扎尔雅¯°），Ḥilqiyyāhū（希勒季伊雅¯胡¯）的儿子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（亚˘扎尔雅¯°），在自己家旁边修墙的人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（亚˘扎尔雅¯°），讲解 tōřāh（托¯喇¯°）的人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（亚˘扎尔雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh（亚˘扎尔雅¯°），DāniyyÉʾl（达¯尼伊叶′勒）的同伴]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh（亚˘扎尔雅¯°），ʾÉthān（埃撒¯恩）的儿子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh（亚˘扎尔雅¯°），ʾĂḥīmaʿats（阿˘希¯玛亚茨）的儿子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh（亚˘扎尔雅¯°），Yéhūʾ（叶胡¯′）的儿子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh（亚˘扎尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的儿子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh（亚˘扎尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子，名单里的第四个]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh（亚˘扎尔雅¯°），ḤilqiYYāhū（希勒季伊雅¯胡¯）的儿子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh（亚˘扎尔雅¯°），在自己家旁边修墙的人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh（亚˘扎尔雅¯°），讲解 tōřāh（托¯喇¯°）的人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh（亚˘扎尔雅¯°），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
 
@@ -50,3 +50,5 @@
 — · עֲזַרְיָה
 
 叫这个名字的不止一个人；编号 5838 是他们共用的。
+
+Nature : personne

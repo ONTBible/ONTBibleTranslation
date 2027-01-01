@@ -13,7 +13,7 @@
 
 ## A wise man known to all
 
-Hémān is the second of the four wise men with whom [[Shelomoh|Shəlomoh]] is compared (*1 Kings* 5:11 (4:31)). His neighbor in the list is [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. A [[Heman-le-chanteur|Hémān]] is also a singer in [[Dawid|Dāwid]]'s time, but his father is called [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Hémān is the second of the four wise men with whom [[Shelomoh|Shəlomoh]] is compared (*1 Kings* 5:11 (4:31)). His neighbor in the list is [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. A [[Heman-le-chanteur|Hémān]] is also a singer in [[Dawid|Dāwid]]'s time, but his father is called [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## The psalm of the night
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · הֵימָן
 
 Several people bear this name; the number 1968 belongs to all of them.
+
+Nature : personne

@@ -18,7 +18,7 @@ Elle sert à chercher. Quelle femme, demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]],
 
 ### *Néř*
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 24 emplois comparés sur 29 rendent (*néř* / נֵר | *lukhnos* / λύχνος), la lampe. C'est elle qui n'est pas encore éteinte quand [[Shemuʾel|Shəmūʾél]] est couché dans le Temple, là où est l'arche (*1 Samuel* 3:3).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 24 emplois comparés sur 29 rendent (*néř* / נֵר | *lukhnos* / λύχνος), la lampe. C'est elle qui n'est pas encore éteinte quand [[Shemuʾel|ShəmūʾÉl]] est couché dans le Temple, là où est l'arche (*1 Samuel* 3:3).
 
 ### Des lampes qui sont quelqu'un
 

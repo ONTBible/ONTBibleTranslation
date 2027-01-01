@@ -34,3 +34,5 @@
 ## Source
 
 3229 · יִמְלָה
+
+Nature : personne

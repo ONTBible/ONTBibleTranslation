@@ -32,3 +32,5 @@ Die Geschwister: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʿIru|ʿĪřū]] 
 ## Source
 
 5277 · נָעַם
+
+Nature : personne

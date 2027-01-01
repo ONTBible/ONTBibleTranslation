@@ -50,3 +50,5 @@ La escena donde aparece: la disputa entre los pastores de [[ʾAvřām]] y de [[L
 6522 · פְּרִזִּי
 
 En el texto hebreo, este nombre lleva siempre el artículo, «el»: הַפְּרִזִּי, en *Génesis* 13:7 por ejemplo. La forma sin artículo, dada aquí, es la del diccionario. Ningún versículo la escribe tal cual.
+
+Nature : peuple

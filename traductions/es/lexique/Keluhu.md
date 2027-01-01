@@ -14,7 +14,7 @@
 
 ## Un nombre que los copistas corrigieron
 
-En el texto hebreo, las letras de su nombre son כלהי. Una nota de los copistas pide leer de otra manera: Kəlūhū. La última letra cambia, y otra se añade en medio. ==Así que no es seguro el nombre de este hombre.== Es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], el sexto de veintisiete, después de [[Bedeyah|Bédəyāh]] (*Esdras* 10:35). Se había casado con una mujer de otro pueblo.
+En el texto hebreo, las letras de su nombre son כלהי. Una nota de los copistas pide leer de otra manera: Kəlūhū. La última letra cambia, y otra se añade en medio. ==Así que no es seguro el nombre de este hombre.== Es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], el sexto de veintisiete, después de [[Bedeyah|BédəYāh]] (*Esdras* 10:35). Se había casado con una mujer de otro pueblo.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ En el texto hebreo, las letras de su nombre son כלהי. Una nota de los copist
 ## Source
 
 3622 · כְּלוּהוּ
+
+Nature : personne

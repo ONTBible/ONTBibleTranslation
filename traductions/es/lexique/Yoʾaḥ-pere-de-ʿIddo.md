@@ -15,7 +15,7 @@
 
 Yōʾāḥ es de la tribu de [[Lewi|Léwī]], hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Crónicas* 6:6 (6:21)). En la lista que remonta desde el cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]] se llama [[ʾEtan-fils-de-Zimmah|ʾÉthān]] (*1 Crónicas* 6:27 (6:42)). No se sabe si es el mismo hombre.
 
-Mucho más tarde, bajo el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], [[Yoʾaḥ-fils-de-Zimmah|otro Yōʾāḥ]] es también «*hijo de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*». Ayuda a limpiar el templo (*2 Crónicas* 29:12). Los nombres volvían en la familia.
+Mucho más tarde, bajo el **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], [[Yoʾaḥ-fils-de-Zimmah|otro Yōʾāḥ]] es también «*hijo de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*». Ayuda a limpiar el templo (*2 Crónicas* 29:12). Los nombres volvían en la familia.
 
 ## Ver también
 
@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָח
 
 Varias personas llevan este nombre; el número 3098 es el de todas ellas.
+
+Nature : personne

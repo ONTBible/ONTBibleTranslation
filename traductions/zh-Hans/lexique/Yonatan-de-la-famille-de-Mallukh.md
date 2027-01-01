@@ -20,9 +20,9 @@
 另有六个人也叫这个名字。
 
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（约¯纳¯撒¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（约¯纳¯撒¯恩），Yādāʿ（雅¯达¯鄂）的儿子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾÉl（亚˘萨¯贺埃勒）的儿子]]
 - [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
 
@@ -37,3 +37,5 @@
 — · יוֹנָתָן
 
 叫这个名字的不止一个人；编号 3129 是他们共用的。
+
+Nature : personne

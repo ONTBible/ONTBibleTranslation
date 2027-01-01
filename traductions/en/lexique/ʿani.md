@@ -38,7 +38,7 @@ One of these verses is often quoted in praise of humility: “*Better a low brea
 
 Why this wavering? The two letters are easily confused, and the two words are almost the same.
 
-Above all, they share their verb, and that verb goes both ways. You can bend down someone else, the widow or the orphan (*Exodus* 22:21 (22:22)). And you can bend yourself down: “*bend yourself down under her hand*”, says the **malʾākh** to [[Hagar|Hāgāř]] (*Genesis* 16:9), and [[Daniyyeʾl|Dāniyyéʾl]] wanted “*to bend himself down before*” his **ʾĔlohīm** (*Daniel* 10:12).
+Above all, they share their verb, and that verb goes both ways. You can bend down someone else, the widow or the orphan (*Exodus* 22:21 (22:22)). And you can bend yourself down: “*bend yourself down under her hand*”, says the **malʾākh** to [[Hagar|Hāgāř]] (*Genesis* 16:9), and [[Daniyyeʾl|DāniyyÉʾl]] wanted “*to bend himself down before*” his **ʾĔlohīm** (*Daniel* 10:12).
 
 English keeps the poverty that happens to you well apart from the humility that you choose. ==Hebrew says both with a bent back.==
 
@@ -64,7 +64,7 @@ And the king they are waiting for? *Zechariah* 9:9 shows him entering the city: 
 
 ## Formes
 
-ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
+ʿani · ʿaniyyah · he-ʿani · le-ʿani · me-ʿani · we-ʿani
 
 ## Source
 

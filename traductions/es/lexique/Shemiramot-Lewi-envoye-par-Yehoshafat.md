@@ -37,3 +37,5 @@ Otra persona lo lleva.
 — · שְׁמִירָמוֹת
 
 Varias personas llevan este nombre; el número 8070 es el de todas ellas.
+
+Nature : personne

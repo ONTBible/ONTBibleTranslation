@@ -1,4 +1,4 @@
-# Yəřiyyāhū
+# YəřiYYāhū
 
 ## Pronunciación
 
@@ -12,17 +12,17 @@
 
 ## El **Shém**
 
-(*Yəřiyyāhū* / יְרִיָּהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
+(*YəřiYYāhū* / יְרִיָּהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
 
 ## Encontrados en Gilʿād
 
-Yəřiyyāhū es «*el jefe*» de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], unos [[Lewi|Ləwiyyim]] (*1 Crónicas* 23:19). Otro pasaje habla probablemente de él, con el nombre de [[Yeriyyah|Yəřiyyāh]]. El cuadragésimo año de su reinado, [[Dawid|Dāwid]] hace buscar a la gente de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. Se encuentran entre ellos unos **gibbōřīm**, hombres poderosos, en [[Yaʿzer|Yaʿzéř]], en [[Gilʿad|Gilʿād]]. [[Yeriyyah|Yəřiyyāh]] es su jefe. [[Dawid|Dāwid]] confía a sus hermanos, dos mil setecientos hombres, dos tribus y media del otro lado del [[Yarden|Yařdén]] (*1 Crónicas* 26:31-32).
+YəřiYYāhū es «*el jefe*» de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], unos [[Lewi|Ləwiyyim]] (*1 Crónicas* 23:19). Otro pasaje habla probablemente de él, con el nombre de [[Yeriyyah|YəřiYYāh]]. El cuadragésimo año de su reinado, [[Dawid|Dāwid]] hace buscar a la gente de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. Se encuentran entre ellos unos **gibbōřīm**, hombres poderosos, en [[Yaʿzer|Yaʿzéř]], en [[Gilʿad|Gilʿād]]. [[Yeriyyah|YəřiYYāh]] es su jefe. [[Dawid|Dāwid]] confía a sus hermanos, dos mil setecientos hombres, dos tribus y media del otro lado del [[Yarden|Yařdén]] (*1 Crónicas* 26:31-32).
 
 ## Ver también
 
 Su casa: [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], su padre.
 
-Sus hermanos: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] y [[Yeqamʿam|Yəqamʿām]].
+Sus hermanos: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]], [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]] y [[Yeqamʿam|Yəqamʿām]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Sus hermanos: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-d
 — · יְרִיָּהוּ
 
 Varias personas llevan este nombre; el número 3404 es el de todas ellas.
+
+Nature : personne

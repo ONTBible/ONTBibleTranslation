@@ -45,3 +45,5 @@ Les autres étapes : [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], [[Hām]], 
 7740 + 7156 · שָׁוֵה קִרְיָתַיִם
 
 Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : שָׁוֵה (7740), puis קִרְיָתַיִם (7156) (*Genèse* 14:5).
+
+Nature : lieu

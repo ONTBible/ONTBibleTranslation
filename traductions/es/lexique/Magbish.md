@@ -31,3 +31,5 @@ Un nombre que se le parece: [[Magpiʿash|Magpīʿāsh]], un jefe del pueblo. Hay
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

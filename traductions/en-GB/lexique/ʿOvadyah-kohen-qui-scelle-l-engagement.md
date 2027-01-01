@@ -1,4 +1,4 @@
-# ʿOvadyāh, kohén who seals the pledge
+# ʿOvadYāh, kohén who seals the pledge
 
 ## Pronunciation
 
@@ -10,26 +10,26 @@
 
 ## The **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. Yāh is a short form of **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) means “servant of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The wood for the fire
 
-ʿOvadyāh is the twelfth of the twenty-one **kohănīm** who put their seal on the people's pledge. He comes after [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemiah* 10:6 (10:5)).
+ʿOvadYāh is the twelfth of the twenty-one **kohănīm** who put their seal on the people's pledge. He comes after [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemiah* 10:6 (10:5)).
 
-One of the promises closely concerns the **kohănīm**. Wood is needed, all year long, for the fire of the altar. So lots are drawn, among the **kohănīm**, the [[Lewi|Ləwiyyim]] and the people, to decide who will bring it and when (*Nehemiah* 10:35 (10:34)). The Bible says nothing else about this ʿOvadyāh.
+One of the promises closely concerns the **kohănīm**. Wood is needed, all year long, for the fire of the altar. So lots are drawn, among the **kohănīm**, the [[Lewi|Ləwiyyim]] and the people, to decide who will bring it and when (*Nehemiah* 10:35 (10:34)). The Bible says nothing else about this ʿOvadYāh.
 
 ## The same name
 
 Eight other people bear it.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, leader under Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant of Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, second of the leaders of Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, son of ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, son of Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, son of Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, son of Yəḥīʾél]]
-- [[ʿOvadyah|ʿOvadyāh, the nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, leader under Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant of Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, second of the leaders of Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, son of ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, son of ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, son of YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, son of YəḥīʾÉl]]
+- [[ʿOvadyah|ʿOvadYāh, the nāvīʾ]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Eight other people bear it.
 — · עֹבַדְיָה
 
 Several people bear this name; the number 5662 belongs to all of them.
+
+Nature : personne

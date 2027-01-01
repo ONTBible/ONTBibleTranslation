@@ -1,4 +1,4 @@
-# ʾĀřaḥ, padre de Shəkhanyāh
+# ʾĀřaḥ, padre de ShəkhanYāh
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## El abuelo de una recién casada
 
-ʾĀřaḥ es nombrado para decir de quién es hijo [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]. La hija de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] se casó con [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], el hombre que intenta detener la muralla de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 6:18).
+ʾĀřaḥ es nombrado para decir de quién es hijo [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]]. La hija de [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] se casó con [[Toviyyah-l-ʿAmmoni|TōviYYāh]], el hombre que intenta detener la muralla de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 6:18).
 
-Una gran familia vuelta de [[Bavel|Bāvèl]] se llama también [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemías* 7:10 cuenta en ella 652 hombres, *Esdras* 2:5 cuenta 775. [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] formaba quizá parte de ella. «Hijo de ʾĀřaḥ» significaría entonces «de la familia de ʾĀřaḥ». El texto no decide.
+Una gran familia vuelta de [[Bavel|Bāvèl]] se llama también [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemías* 7:10 cuenta en ella 652 hombres, *Esdras* 2:5 cuenta 775. [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] formaba quizá parte de ella. «Hijo de ʾĀřaḥ» significaría entonces «de la familia de ʾĀřaḥ». El texto no decide.
 
 ## Ver también
 
-Su hijo: [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]].
+Su hijo: [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · אָרַח
 
 Varias personas llevan este nombre; el número 733 es el de todas ellas.
+
+Nature : personne

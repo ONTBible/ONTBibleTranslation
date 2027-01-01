@@ -31,3 +31,5 @@
 ## Source
 
 2507 · חֵלֶק
+
+Nature : personne

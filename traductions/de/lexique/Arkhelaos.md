@@ -32,3 +32,5 @@ Das Haus: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], der Vater.
 G745 · Ἀρχέλαος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀρχέλαος.
+
+Nature : personne

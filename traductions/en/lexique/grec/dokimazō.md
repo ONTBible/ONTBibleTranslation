@@ -16,7 +16,7 @@ The verb has two moments, and Greek holds them together: ==to put to the test, t
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it eleven times out of thirteen for (*bāḥan* / בָּחַן | *dokimazō* / δοκιμάζω), to put to the test. The picture of the metal is already there: “*You have put us to the test,* **ʾĔlohīm**, *you have melted us as silver is melted*” (*Psalms* 66:10).
 
-In [[Yirmeyahu|Yiřməyāhū]], it is **YHWH** who tests, and what he tests are the kidneys and the **lév** (*Jeremiah* 11:20). [[Shaʾul-de-Tarsos|Shāʾūl]] speaks in the same way of **ʾĔlohīm** “*who* dokimazonti *our* **lév**” (*1 Thessalonians* 2:4). At the beginning of the same sentence, he says that he himself was put to the test, and so judged worthy to receive the good news.
+In [[Yirmeyahu|YiřməYāhū]], it is **YHWH** who tests, and what he tests are the kidneys and the **lév** (*Jeremiah* 11:20). [[Shaʾul-de-Tarsos|Shāʾūl]] speaks in the same way of **ʾĔlohīm** “*who* dokimazonti *our* **lév**” (*1 Thessalonians* 2:4). At the beginning of the same sentence, he says that he himself was put to the test, and so judged worthy to receive the good news.
 
 ### Each one has to do it
 

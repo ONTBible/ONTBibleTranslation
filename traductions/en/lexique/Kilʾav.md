@@ -15,7 +15,7 @@
 
 Kilʾāv is the second son of [[Dawid|Dāwid]], born in [[Ḥevron|Ḥèvřōn]]. His mother is [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. The verse recalls that she had first been the **ʾishshāh** of [[Naval|Nāvāl]], a rich herdsman who died before she married [[Dawid|Dāwid]] (*2 Samuel* 3:3).
 
-The other list of [[Dawid|Dāwid]]'s sons gives another name in this place: “*the second, Dāniyyéʾl, of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*” (*1 Chronicles* 3:1). Same rank, same mother: it is probably the same son.
+The other list of [[Dawid|Dāwid]]'s sons gives another name in this place: “*the second, DāniyyÉʾl, of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*” (*1 Chronicles* 3:1). Same rank, same mother: it is probably the same son.
 
 He is not named in any story, even when his brothers fight over the throne.
 
@@ -23,7 +23,7 @@ He is not named in any story, even when his brothers fight over the throne.
 
 Parents: [[Dawid|Dāwid]], the father, and [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], the mother.
 
-Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
+Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[ʾAvshalom|ʾAvshāl
 ## Source
 
 3609 · כִּלְאָב
+
+Nature : personne

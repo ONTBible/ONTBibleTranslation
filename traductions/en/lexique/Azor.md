@@ -32,3 +32,5 @@ Son: [[Tsadoq-fils-d-Azor|Tsādōq]].
 G107 · Ἀζώρ
 
 This name comes to us only from the Greek of the New Testament: Ἀζώρ.
+
+Nature : personne

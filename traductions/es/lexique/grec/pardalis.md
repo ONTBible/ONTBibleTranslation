@@ -11,7 +11,7 @@
 
 La (*pardalis* / πάρδαλις) es una fiera: la pantera, o el leopardo. En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce *nāméř*, el leopardo. [[Hosheaʿ|Hōshéaʿ]] oye así a **YHWH** compararse con el león, y luego con el leopardo que acecha en el camino (*Oseas* 13:7).
 
-Aquí, una bestia sube del mar: «*era semejante a una* pardalei, *y sus pies como los de un oso, y su boca como boca de león*» (*Apocalipsis* 13:2). ==Tres fieras en un solo cuerpo.== [[Daniyyeʾl|Dāniyyéʾl]] había visto salir del mar cuatro bestias, distintas unas de otras; una de ellas era «*como un leopardo*» (*Daniel* 7:6).
+Aquí, una bestia sube del mar: «*era semejante a una* pardalei, *y sus pies como los de un oso, y su boca como boca de león*» (*Apocalipsis* 13:2). ==Tres fieras en un solo cuerpo.== [[Daniyyeʾl|DāniyyÉʾl]] había visto salir del mar cuatro bestias, distintas unas de otras; una de ellas era «*como un leopardo*» (*Daniel* 7:6).
 
 ## Cómo lo sabemos
 

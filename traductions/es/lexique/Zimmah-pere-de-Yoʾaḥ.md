@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · זִמָּה
 
 Varias personas llevan este nombre; el número 2155 es el de todas ellas.
+
+Nature : personne

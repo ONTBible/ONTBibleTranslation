@@ -31,3 +31,5 @@ Los *Farisaioi*, empeñados en guardar la *tōřāh* en todos sus detalles, sale
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

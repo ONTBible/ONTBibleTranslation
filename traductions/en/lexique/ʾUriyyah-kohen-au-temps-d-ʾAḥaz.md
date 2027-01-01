@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, kohén in the time of ʾĀḥāz
+# ʾŪřiYYāh, kohén in the time of ʾĀḥāz
 
 ## Pronunciation
 
@@ -12,19 +12,19 @@
 
 ## The **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה). The name means “flame of Yāh”, or else “my light is Yāh”. *Yāh* is a short form of **YHWH**.
+(*ʾŪřiYYāh* / אוּרִיָּה). The name means “flame of Yāh”, or else “my light is Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The design of an altar
 
-ʾŪřiyyāh is **kohén** in [[Yerushalayim|Yəřūshālayim]]. His **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], has gone to [[Dammeseq|Dammèsèq]] to greet [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], the conqueror of the city. There, he sees an altar that he likes. He sends its model to ʾŪřiyyāh, with all the measurements.
+ʾŪřiYYāh is **kohén** in [[Yerushalayim|Yəřūshālayim]]. His **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], has gone to [[Dammeseq|Dammèsèq]] to greet [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], the conqueror of the city. There, he sees an altar that he likes. He sends its model to ʾŪřiYYāh, with all the measurements.
 
 ==When [[ʾAḥaz|ʾĀḥāz]] comes home, the altar is already built== (*2 Kings* 16:11). He goes up to it and offers his offerings there himself. The old bronze altar is pushed to the side, to the north of the new one.
 
-[[ʾAḥaz|ʾĀḥāz]] then orders that everything be burned from now on upon the great altar. “*And ʾŪřiyyāh the **kohén** did all that the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] had ordered*” (*2 Kings* 16:16). The text does not say what he thought of it.
+[[ʾAḥaz|ʾĀḥāz]] then orders that everything be burned from now on upon the great altar. “*And ʾŪřiYYāh the **kohén** did all that the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] had ordered*” (*2 Kings* 16:16). The text does not say what he thought of it.
 
 ## A reliable witness
 
-In the same period, [[Yeshaʿyahu|Yəshaʿyāhū]], the **nāvīʾ**, has to write a strange name on a large tablet, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], “quick to the spoil, in haste to the plunder”. He needs two witnesses who can be trusted. He takes ʾŪřiyyāh the **kohén** and [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Isaiah* 8:2).
+In the same period, [[Yeshaʿyahu|YəshaʿYāhū]], the **nāvīʾ**, has to write a strange name on a large tablet, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], “quick to the spoil, in haste to the plunder”. He needs two witnesses who can be trusted. He takes ʾŪřiYYāh the **kohén** and [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]] (*Isaiah* 8:2).
 
 It is very probably the same man: same name, same charge, same reign.
 
@@ -32,9 +32,9 @@ It is very probably the same man: same name, same charge, same reign.
 
 Three other people bear it.
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, standing to the right of ʿÈzřāʾ]]
-- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, son of ha-Qōts]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, the Ḥittī]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiYYāh, standing to the right of ʿÈzřāʾ]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh, son of ha-Qōts]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh, the Ḥittī]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Three other people bear it.
 — · אוּרִיָּה
 
 Several people bear this name; the number 223 belongs to all of them.
+
+Nature : personne

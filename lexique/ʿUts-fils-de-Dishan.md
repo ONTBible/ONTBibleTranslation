@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · עוּץ
 
 Plusieurs personnes portent ce nom ; le numéro 5780 est le leur à toutes.
+
+Nature : personne

@@ -17,6 +17,8 @@ import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 
+from theophoric import capitalize_proper_noun
+
 # Holam : ō seulement s'il est écrit avec un ו (holam male) ; o sinon.
 # Mettre False pour rendre tout holam par ō.
 HOLAM_SELON_ECRIT = True
@@ -577,6 +579,8 @@ def _transliterate_segmented(word: str, prefix_lens: list[int], accented: bool,
                 break
 
     text = "".join(t for t, _ in tokens)
+    if proper:
+        text = capitalize_proper_noun(text, stem_lemma)
     return Analysis(text, doubts, tokens)
 
 

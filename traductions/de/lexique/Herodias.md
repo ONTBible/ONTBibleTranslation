@@ -40,3 +40,5 @@ Die Tochter: [[Salome-fille-de-Herodias|Salōmē]].
 G2266 · Ἡρῳδιάς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρωδιάς.
+
+Nature : personne

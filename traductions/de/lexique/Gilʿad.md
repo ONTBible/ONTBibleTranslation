@@ -25,15 +25,15 @@ Als das Korpus den Berg von Gilʿād zum ersten Mal nennt (*Genesis* 31:21), ste
 
 ## Der Balsam
 
-Gilʿād ist auch ==das Land des Balsams==, des *tsŏřī* (*tsŏřī* / צֳרִי), eines Harzes, das heilt. Die Händler, die [[Yosef-fils-de-Yaʿaqov|Yōséf]] kaufen werden, kommen aus Gilʿād, ihre Kamele mit *tsŏřī* beladen, und ziehen nach [[Mitsřayim]] hinab (*Genesis* 37:25). Daher die Frage von [[Yirmeyahu|Yiřməyāhū]] vor der Wunde seines Volkes: „Gibt es kein *tsŏřī* in Gilʿād? Gibt es dort keinen Arzt?“ (*Jeremia* 8:22). Der Vers geht weiter: Warum nur ==steigt die Heilung nicht auf==?
+Gilʿād ist auch ==das Land des Balsams==, des *tsŏřī* (*tsŏřī* / צֳרִי), eines Harzes, das heilt. Die Händler, die [[Yosef-fils-de-Yaʿaqov|Yōséf]] kaufen werden, kommen aus Gilʿād, ihre Kamele mit *tsŏřī* beladen, und ziehen nach [[Mitsřayim]] hinab (*Genesis* 37:25). Daher die Frage von [[Yirmeyahu|YiřməYāhū]] vor der Wunde seines Volkes: „Gibt es kein *tsŏřī* in Gilʿād? Gibt es dort keinen Arzt?“ (*Jeremia* 8:22). Der Vers geht weiter: Warum nur ==steigt die Heilung nicht auf==?
 
 ## Wer von dort kommt
 
-Mindestens drei Männer kommen aus diesem Land jenseits des Flusses. [[Yiftaḥ|Yiftāḥ]], der Gilʿādī, Sohn einer *zōnāh*, von seinen Brüdern vertrieben und von den Ältesten von Gilʿād zurückgerufen (*Richter* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] aus Gilʿād, der das Amt des **shofét** ausübt (*Richter* 10:3). Und [[ʾÉliyyāhū]], der [[Tishbi|Tishbī]], ==einer von denen, die sich in Gilʿād aufhalten== — *toshāv*, einer, der an einem Ort wohnt, ohne dort Land zu haben —, der sich vor [[ʾAḥʾāv]] aufrichtet, ohne dass die Erzählung ihn vorgestellt hätte (*1. Könige* 17:1).
+Mindestens drei Männer kommen aus diesem Land jenseits des Flusses. [[Yiftaḥ|Yiftāḥ]], der Gilʿādī, Sohn einer *zōnāh*, von seinen Brüdern vertrieben und von den Ältesten von Gilʿād zurückgerufen (*Richter* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] aus Gilʿād, der das Amt des **shofét** ausübt (*Richter* 10:3). Und [[ʾÉliYYāhū]], der [[Tishbi|Tishbī]], ==einer von denen, die sich in Gilʿād aufhalten== — *toshāv*, einer, der an einem Ort wohnt, ohne dort Land zu haben —, der sich vor [[ʾAḥʾāv]] aufrichtet, ohne dass die Erzählung ihn vorgestellt hätte (*1. Könige* 17:1).
 
 ## Siehe auch
 
-Wer sich dort gegenübersteht: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Lāvān]]. Wer von dort kommt: [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliyyāhū]]. Das Nachbarland: [[Bāshān]].
+Wer sich dort gegenübersteht: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Lāvān]]. Wer von dort kommt: [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliYYāhū]]. Das Nachbarland: [[Bāshān]].
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Wer sich dort gegenübersteht: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[L�
 1568 · גִּלְעָד
 
 Der Haufen als Zeuge in *Genesis* 31, *Galʿéd*, trägt eine andere Nummer (1567): Es ist ein anderer Name, auch wenn die Erzählung die beiden zusammenbringt.
+
+Nature : lieu

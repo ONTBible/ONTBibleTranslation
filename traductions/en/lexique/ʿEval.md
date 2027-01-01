@@ -33,3 +33,5 @@ Brothers: [[ʿAlwan|ʿAlwān]], [[Manaḥat|Mānaḥath]], [[Shefo|Shəfō]] and
 — · עֵיבָל
 
 The number 5858 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

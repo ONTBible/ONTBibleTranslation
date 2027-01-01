@@ -32,3 +32,5 @@ The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿom
 ## Source
 
 1298 · בֶּרַע
+
+Nature : personne

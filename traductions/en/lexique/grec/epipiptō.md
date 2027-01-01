@@ -14,7 +14,7 @@ In Greek authors, it is also the verb for an attack, a storm, an illness and gri
 
 ### Fear and the **Řūaḥ**
 
-Fear, too, falls on people. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sees a **malʾākh**, “*and fear* epepesen *on him*” (*Luke* 1:12). The **Řūaḥ ha-Qodèsh** does the same: it falls on all those who are listening to [[Kefaʾ|Kéfāʾ]], while he is still speaking (*Acts of the Apostles* 10:44). ==In these sentences, fear or the **Řūaḥ** acts, and the person receives.==
+Fear, too, falls on people. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sees a **malʾākh**, “*and fear* epepesen *on him*” (*Luke* 1:12). The **Řūaḥ ha-Qodèsh** does the same: it falls on all those who are listening to [[Kefaʾ|Kéfāʾ]], while he is still speaking (*Acts of the Apostles* 10:44). ==In these sentences, fear or the **Řūaḥ** acts, and the person receives.==
 
 ### The Hebrew verb
 

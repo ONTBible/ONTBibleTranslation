@@ -1,4 +1,4 @@
-# Məḥūyāʾél
+# MəḥūyāʾÉl
 
 ## Pronunciación
 
@@ -22,19 +22,19 @@ Los dos sentidos son casi contrarios. No se sabe cuál es el bueno.
 
 El propio texto hebreo vacila. En un solo versículo escribe el nombre de dos maneras:
 
-> «[[ʿĪřād]] *engendró a Məḥūyāʾél, y Məḥiyyāʾél engendró a [[Metoushaʾel|Məthūshāʾél]].*» (*Génesis* 4:18)
+> «[[ʿĪřād]] *engendró a MəḥūyāʾÉl, y MəḥiyyāʾÉl engendró a [[Metoushaʾel|MəthūshāʾÉl]].*» (*Génesis* 4:18)
 
 Cambia una sola letra: una *waw* (ו) se convierte en una *yod* (י). Las dos letras se parecen mucho, y la diferencia depende de un trazo. ==El mismo hombre, en la misma frase, está escrito de dos maneras==, y los copistas conservaron las dos.
 
 ## En la casa de Qayin
 
-Məḥūyāʾél es el cuarto del linaje, contando a [[Qayin]]. El texto no cuenta nada de él.
+MəḥūyāʾÉl es el cuarto del linaje, contando a [[Qayin]]. El texto no cuenta nada de él.
 
 Si la primera lectura es la buena, su nombre anuncia una palabra terrible. El verbo *māḥāh* volverá cuando **YHWH** diga: «*borraré al **ʾādām** que he creado*» (*Génesis* 6:7), y dirá lo que hace el **mabbūl** (*Génesis* 7:23). Es ==un eco que la ONT hace oír==. El texto no lo comenta.
 
 ## Ver también
 
-Su línea: [[ʿĪřād]], su padre; [[Metoushaʾel|Məthūshāʾél]], su hijo; luego [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+Su línea: [[ʿĪřād]], su padre; [[Metoushaʾel|MəthūshāʾÉl]], su hijo; luego [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 Lo que quizá anuncia su **shém**: el **mabbūl**.
 
@@ -47,8 +47,10 @@ Lo que quizá anuncia su **shém**: el **mabbūl**.
 
 ## Formes
 
-Məḥūyāʾél
+MəḥūyāʾÉl
 
 ## Source
 
 4232 · מְחוּיָאֵל
+
+Nature : personne

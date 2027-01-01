@@ -1,4 +1,4 @@
-# Kənanyāhū
+# KənanYāhū
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Kənanyāhū* / כְּנַנְיָהוּ) bedeutet „**YHWH** ist fest“, er hält sicher. Der Name endet auf Yāhū, eine Kurzform von **YHWH**.
+(*KənanYāhū* / כְּנַנְיָהוּ) bedeutet „**YHWH** ist fest“, er hält sicher. Der Name endet auf Yāhū, eine Kurzform von **YHWH**.
 
 ## „Denn er versteht sich darauf“
 
-Kənanyāhū ist ein **sař**, ein Oberer, der [[Lewi|Ləwiyyim]]. An dem Tag, an dem die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, leitet er den *massāʾ*, „*denn er versteht sich darauf*“ (*1. Chronik* 15:22).
+KənanYāhū ist ein **sař**, ein Oberer, der [[Lewi|Ləwiyyim]]. An dem Tag, an dem die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, leitet er den *massāʾ*, „*denn er versteht sich darauf*“ (*1. Chronik* 15:22).
 
-Was genau leitet er? *Massāʾ* kommt vom Verb „heben“. Es kann die Last meinen, die man hebt: Dann würde Kənanyāhū die Träger befehligen. Es kann die Stimme meinen, die man erhebt: Dann wäre er der Meister des Gesangs. Der Vers davor spricht von den Musikern, der danach von den Torhütern. Der Text lässt beides möglich.
+Was genau leitet er? *Massāʾ* kommt vom Verb „heben“. Es kann die Last meinen, die man hebt: Dann würde KənanYāhū die Träger befehligen. Es kann die Stimme meinen, die man erhebt: Dann wäre er der Meister des Gesangs. Der Vers davor spricht von den Musikern, der danach von den Torhütern. Der Text lässt beides möglich.
 
 ## In Leinen gekleidet
 
-Im Zug trägt [[Dawid|Dāwid]] einen Mantel aus feinem Leinen. Die Träger auch, die Sänger auch, und Kənanyāh mit ihnen (*1. Chronik* 15:27). Er ist außer [[Dawid|Dāwid]] der Einzige, dessen Namen der Vers nennt.
+Im Zug trägt [[Dawid|Dāwid]] einen Mantel aus feinem Leinen. Die Träger auch, die Sänger auch, und KənanYāh mit ihnen (*1. Chronik* 15:27). Er ist außer [[Dawid|Dāwid]] der Einzige, dessen Namen der Vers nennt.
 
 ## Außerhalb des Heiligtums
 
-Später bekommt ein Kənanyāhū aus der Familie von [[Yitshar|Yitshāř]] mit seinen Söhnen „*die Arbeit draußen*“. Sie sind Beamte und Richter in [[Yisraʾel|Yisřāʾél]] (*1. Chronik* 26:29). Vielleicht ist es derselbe Mann. Nichts beweist es.
+Später bekommt ein KənanYāhū aus der Familie von [[Yitshar|Yitshāř]] mit seinen Söhnen „*die Arbeit draußen*“. Sie sind Beamte und Richter in [[Yisraʾel|YisřāʾÉl]] (*1. Chronik* 26:29). Vielleicht ist es derselbe Mann. Nichts beweist es.
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Später bekommt ein Kənanyāhū aus der Familie von [[Yitshar|Yitshāř]] mit s
 ## Source
 
 3663 · כְּנַנְיָהוּ
+
+Nature : personne

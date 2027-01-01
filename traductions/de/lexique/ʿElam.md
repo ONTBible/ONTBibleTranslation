@@ -25,9 +25,9 @@ Schon in *Genesis* 14:1 führt ein König von Elam, [[Kedorlaʿomer|Kədořlāʿ
 
 Dann kommt der Spruch in *Jeremia* 49:34-39. **YHWH** zerbricht darin „*den Bogen von Elam, das Beste ihrer **gəvūřāh***“. Er zerstreut das Volk in alle vier Winde. Und der letzte Vers kehrt alles um: „*in der Folge der Tage werde ich die Gefangenen von Elam zurückkehren lassen*“.
 
-==Dieselbe Verheißung ergeht an [[Moʾav|Mōʾāv]] und an die Söhne von [[ʿAmmon|ʿAmmōn]]== (*Jeremia* 48:47 und 49:6). Zerstreut und dann zurückgebracht werden: In diesem Buch ist das nicht [[Yisraʾel|Yisřāʾél]] vorbehalten.
+==Dieselbe Verheißung ergeht an [[Moʾav|Mōʾāv]] und an die Söhne von [[ʿAmmon|ʿAmmōn]]== (*Jeremia* 48:47 und 49:6). Zerstreut und dann zurückgebracht werden: In diesem Buch ist das nicht [[Yisraʾel|YisřāʾÉl]] vorbehalten.
 
-Das letzte Bild ist ruhig. [[Daniyyeʾl|Dāniyyéʾl]] sieht sich in [[Shushan|Shūshan]], „*der Burg, die im Land Elam liegt*“, am Ufer eines Flusses (*Daniel* 8:2). [[Shushan|Shūshan]], das ist Susa.
+Das letzte Bild ist ruhig. [[Daniyyeʾl|DāniyyÉʾl]] sieht sich in [[Shushan|Shūshan]], „*der Burg, die im Land Elam liegt*“, am Ufer eines Flusses (*Daniel* 8:2). [[Shushan|Shūshan]], das ist Susa.
 
 ## Auf Griechisch
 
@@ -48,8 +48,8 @@ Der König: [[Kedorlaʿomer|Kədořlāʿomèř]].
 Fünf weitere Personen tragen ihn.
 
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, Vorfahr einer Familie der ersten Rückkehr]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, Sohn von Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, Sohn von MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, Sohn von Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, dabei beim Fest der Mauer]]
 
@@ -65,3 +65,5 @@ Fünf weitere Personen tragen ihn.
 
 5867 a · עֵילָם
 G1639 · Ἐλαμίτης
+
+Nature : personne · peuple · lieu

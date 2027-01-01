@@ -42,3 +42,5 @@ The one who was not there: [[Titos]].
 G5174 · Τρῳάς
 
 This name comes to us only from the Greek of the New Testament.
+
+Nature : lieu

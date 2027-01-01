@@ -25,3 +25,5 @@ Shalmay（シャㇽ゚マィ）は、[[Netinim|Nəthīnīm]]（ネ˘ス゚ィー
 ## Source
 
 8014 · שַׁלְמָי
+
+Nature : personne

@@ -23,7 +23,7 @@ Un solo versículo los nombra, y ==no habla primero de ellos, sino de quién los
 
 ### Tres veces la misma frase
 
-El versículo forma parte de un pasaje que ==repite tres veces el mismo gesto==, para tres pueblos vecinos de [[Yisřāʾél]]:
+El versículo forma parte de un pasaje que ==repite tres veces el mismo gesto==, para tres pueblos vecinos de [[YisřāʾÉl]]:
 
 - [[Mōʾāv]] tomó el país de los [[ʾÉmīm]], a quienes los [[Moʾav|Mōʾāvīm]] llamaban así;
 - los hijos de [[ʿAmmōn]] tomaron el de los Zamzummīm;
@@ -50,3 +50,5 @@ Los que les dan nombre: los hijos de [[ʿAmmōn]]. Lo que eran: unos **řəfāʾ
 2157 · זַמְזֻמִּים
 
 El nombre aparece una sola vez en todo el texto hebreo, en *Deuteronomio* 2:20, y en plural.
+
+Nature : peuple

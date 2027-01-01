@@ -15,9 +15,9 @@ Unter den Boten einer, der an der Spitze steht. Das Wort (*arkhangelos* / ἀρ�
 
 Es steht zweimal da. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt, dass der Herr von den **shāmayim** herabsteigen wird „*bei der Stimme eines* arkhangelos *und bei der Trompete von* **ʾĔlohīm**“ (*1. Thessalonicher* 4:16). Ein Name fällt nicht.
 
-Der Brief von [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] nennt einen, den *arkhangelos* [[Mikhaʾel|Mīkhāʾél]]. Er stritt mit dem *diabolos* um den Leichnam von [[Mosheh|Moshèh]]. Er wagte es nicht, ein beleidigendes Urteil gegen ihn auszusprechen. Er sagte: „*Der Herr weise dich zurecht*“ (*Judas* 1:9). Das sind fast die Worte, die **YHWH** in *Sacharja* 3:2 an **ha-sātān** richtet.
+Der Brief von [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] nennt einen, den *arkhangelos* [[Mikhaʾel|MīkhāʾÉl]]. Er stritt mit dem *diabolos* um den Leichnam von [[Mosheh|Moshèh]]. Er wagte es nicht, ein beleidigendes Urteil gegen ihn auszusprechen. Er sagte: „*Der Herr weise dich zurecht*“ (*Judas* 1:9). Das sind fast die Worte, die **YHWH** in *Sacharja* 3:2 an **ha-sātān** richtet.
 
-Schon das Buch von [[Daniyyeʾl|Dāniyyéʾl]] nannte [[Mikhaʾel|Mīkhāʾél]] „*eines der ersten Oberhäupter*“ (*Daniel* 10:13).
+Schon das Buch von [[Daniyyeʾl|DāniyyÉʾl]] nannte [[Mikhaʾel|MīkhāʾÉl]] „*eines der ersten Oberhäupter*“ (*Daniel* 10:13).
 
 ## Woher wir das wissen
 

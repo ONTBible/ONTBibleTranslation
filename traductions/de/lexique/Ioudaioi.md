@@ -41,7 +41,7 @@ Er hat harte Worte für Yəhūdīm, die den Jüngern Leid zugefügt haben (*1. T
 
 ## Siehe auch
 
-Das Land: [[Yehudah|Yəhūdāh]]. Die anderen Namen desselben Volkes: [[Yisraʾel|Yisřāʾél]] und [[Hebraioi|ʿIvřīm]]. Die man ihnen gegenüberstellt: [[Hellenes|Hellēnes]].
+Das Land: [[Yehudah|Yəhūdāh]]. Die anderen Namen desselben Volkes: [[Yisraʾel|YisřāʾÉl]] und [[Hebraioi|ʿIvřīm]]. Die man ihnen gegenüberstellt: [[Hellenes|Hellēnes]].
 
 ## Woher wir das wissen
 
@@ -55,3 +55,5 @@ Das Land: [[Yehudah|Yəhūdāh]]. Die anderen Namen desselben Volkes: [[Yisraʾe
 3064 · יְהוּדִים
 
 G2453 · Ἰουδαῖος
+
+Nature : peuple

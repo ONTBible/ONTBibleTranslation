@@ -1,4 +1,4 @@
-# ʾĔlīʾél, Sohn von Shāshāq
+# ʾĔlīʾÉl, Sohn von Shāshāq
 
 ## Aussprache
 
@@ -8,29 +8,29 @@
 
 ## Der **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל). Der Name bedeutet „mein Gott ist **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
+(*ʾĔlīʾÉl* / אֱלִיאֵל). Der Name bedeutet „mein Gott ist **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
 
 ## Derselbe Name, zwei Verse später
 
-Die Söhne von Shimʿī sind gerade aufgezählt worden, und [[ʾEliʾel-fils-de-Shimʿi|einer von ihnen]] hieß ʾĔlīʾél (*1. Chronik* 8:20). Die Liste geht zur Familie von [[Shashaq|Shāshāq]] über. Dessen dritter Sohn trägt wieder diesen Namen (*1. Chronik* 8:22). Beide Männer sind aus [[Binyamin|Binyāmin]], und ihre Familien wohnen in derselben Stadt, Yəřūshālayim. Nur der Name ihres Vaters unterscheidet sie.
+Die Söhne von Shimʿī sind gerade aufgezählt worden, und [[ʾEliʾel-fils-de-Shimʿi|einer von ihnen]] hieß ʾĔlīʾÉl (*1. Chronik* 8:20). Die Liste geht zur Familie von [[Shashaq|Shāshāq]] über. Dessen dritter Sohn trägt wieder diesen Namen (*1. Chronik* 8:22). Beide Männer sind aus [[Binyamin|Binyāmin]], und ihre Familien wohnen in derselben Stadt, Yəřūshālayim. Nur der Name ihres Vaters unterscheidet sie.
 
 ## Siehe auch
 
 Das Haus: [[Shashaq|Shāshāq]], der Vater.
 
-Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] und [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] und [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## Derselbe Name
 
 Sieben weitere Personen tragen ihn.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél aus dem Stamm Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, Oberhaupt der Söhne von Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, Sohn von Shimʿī]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř, zusammen mit ʿŌvéd genannt]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, der Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, das siebte der Oberhäupter von Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, Aufseher unter Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl aus dem Stamm Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, Oberhaupt der Söhne von Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, Sohn von Shimʿī]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř, zusammen mit ʿŌvéd genannt]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, der Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, das siebte der Oberhäupter von Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Sieben weitere Personen tragen ihn.
 — · אֱלִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 447 gehört ihnen allen.
+
+Nature : personne

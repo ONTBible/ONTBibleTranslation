@@ -47,3 +47,5 @@ Die Stadt: [[Efesos]]. Der von ihr lebt: [[Demetrios-l-orfevre-d-Efesos|Dēmētr
 G735 · Ἄρτεμις
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : dieu

@@ -21,7 +21,7 @@ Sèřèd（セレㇳ゙）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）
 
 家：父[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）。
 
-兄弟：[[ʾElon-fils-de-Zevulun|ʾÉlōn]]（エーロ゚ーン）、[[Yaḥleʾel|Yaḥləʾél]]（ヤʿㇵレ゚˘エーㇽ゚）。
+兄弟：[[ʾElon-fils-de-Zevulun|ʾÉlōn]]（エーロ゚ーン）、[[Yaḥleʾel|YaḥləʾÉl]]（ヤʿㇵレ゚˘エーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Sèřèd（セレㇳ゙）は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）
 ## Source
 
 5624 · סֶרֶד
+
+Nature : personne

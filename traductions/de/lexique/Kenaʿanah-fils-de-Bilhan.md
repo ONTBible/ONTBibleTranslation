@@ -16,7 +16,7 @@
 
 Kənaʿănāh ist der vierte der sieben Söhne von [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 7:10).
 
-Der [[Kenaʿanah-pere-de-Tsidqiyyahu|andere Kənaʿănāh]] ist nur durch seinen Sohn bekannt, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. Dieser macht sich eines Tages Hörner aus Eisen, um dem **mèlèkh** von [[Yisraʾel|Yisřāʾél]], dem König, anzukündigen, dass er den Krieg gewinnen wird (*1. Könige* 22:11).
+Der [[Kenaʿanah-pere-de-Tsidqiyyahu|andere Kənaʿănāh]] ist nur durch seinen Sohn bekannt, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāh]]. Dieser macht sich eines Tages Hörner aus Eisen, um dem **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], dem König, anzukündigen, dass er den Krieg gewinnen wird (*1. Könige* 22:11).
 
 ## Siehe auch
 
@@ -28,7 +28,7 @@ Die Brüder: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Bin
 
 Eine weitere Person trägt ihn.
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, Vater von Tsidqiyyāhū]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, Vater von TsidqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · כְּנַעֲנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3668 gehört ihnen allen.
+
+Nature : personne

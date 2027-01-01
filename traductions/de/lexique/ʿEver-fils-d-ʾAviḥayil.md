@@ -22,7 +22,7 @@ Für jemanden aus [[Yerushalayim|Yəřūshālayim]] trägt dieser ʿÉvèř sein
 
 Das Haus: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], der Vater.
 
-Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] und [[Ziaʿ|Zīaʿ]].
+Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] und [[Ziaʿ|Zīaʿ]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Vier weitere Personen tragen ihn.
 — · עֵבֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5677 gehört ihnen allen.
+
+Nature : personne

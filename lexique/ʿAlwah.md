@@ -27,3 +27,5 @@ On ne lui donne pas de père. Dans *1 Chroniques* 1:51, son nom est écrit avec 
 ## Source
 
 5933 · עַלְוָה
+
+Nature : personne

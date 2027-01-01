@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, son of Qīsh
+# YəřaḥməʾÉl, son of Qīsh
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) means “may **ʾÉl** have tenderness”. **ʾÉl** is the name of God in the singular.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) means “may **ʾÉl** have tenderness”. **ʾÉl** is the name of God in the singular.
 
 ## The house next door had only daughters
 
-His father [[Qish-fils-de-Maḥli|Qīsh]] had a brother, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. This brother died without sons, with only daughters. The sons of [[Qish-fils-de-Maḥli|Qīsh]], their cousins, took them as wives (*1 Chronicles* 23:22). Yəřaḥməʾél is the only son of [[Qish-fils-de-Maḥli|Qīsh]] whose name we know. He is mentioned when [[Dawid|Dāwid]] divides the men of [[Lewi|Léwī]] by families, and when lots are drawn for their divisions of service (*1 Chronicles* 24:29-31).
+His father [[Qish-fils-de-Maḥli|Qīsh]] had a brother, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. This brother died without sons, with only daughters. The sons of [[Qish-fils-de-Maḥli|Qīsh]], their cousins, took them as wives (*1 Chronicles* 23:22). YəřaḥməʾÉl is the only son of [[Qish-fils-de-Maḥli|Qīsh]] whose name we know. He is mentioned when [[Dawid|Dāwid]] divides the men of [[Lewi|Léwī]] by families, and when lots are drawn for their divisions of service (*1 Chronicles* 24:29-31).
 
 ## See also
 
@@ -25,8 +25,8 @@ House: [[Qish-fils-de-Maḥli|Qīsh]], the father.
 
 Two other people bear it.
 
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, son of Ḥètsřōn]]
-- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél, son of the mèlèkh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, son of Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-du-melekh|YəřaḥməʾÉl, son of the mèlèkh]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Two other people bear it.
 — · יְרַחְמְאֵל
 
 Several people bear this name; the number 3396 belongs to all of them.
+
+Nature : personne

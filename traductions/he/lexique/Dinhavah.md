@@ -33,3 +33,5 @@
 ## Source
 
 1838 · דִּנְהָבָה
+
+Nature : lieu

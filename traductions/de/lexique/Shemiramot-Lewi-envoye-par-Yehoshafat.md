@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · שְׁמִירָמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 8070 gehört ihnen allen.
+
+Nature : personne

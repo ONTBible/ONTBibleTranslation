@@ -32,3 +32,5 @@
 ## Source
 
 1554 · גַּלִּים
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 ## A father who turns up without warning
 
-The list of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] moves from father to son. All at once it says: “*and the sons of ʿUllāʾ: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] and [[Ritsyaʾ|Řitsyāʾ]]*” (*1 Chronicles* 7:39). But no one has mentioned ʿUllāʾ until now.
+The list of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] moves from father to son. All at once it says: “*and the sons of ʿUllāʾ: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] and [[Ritsyaʾ|Řitsyāʾ]]*” (*1 Chronicles* 7:39). But no one has mentioned ʿUllāʾ until now.
 
 Perhaps his name dropped out higher up, when the list was being copied. Or perhaps it is another way of writing a name already given, for example [[Shuʿal|Shūʿāl]] (*1 Chronicles* 7:36). The text does not let us choose.
 
@@ -23,7 +23,7 @@ The next verse speaks of all these men together: heads of families, strong in ba
 
 ## See also
 
-His sons: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] and [[Ritsyaʾ|Řitsyāʾ]].
+His sons: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] and [[Ritsyaʾ|Řitsyāʾ]].
 
 ## How we know this
 
@@ -35,3 +35,5 @@ His sons: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal
 ## Source
 
 5925 · עֻלָּא
+
+Nature : personne

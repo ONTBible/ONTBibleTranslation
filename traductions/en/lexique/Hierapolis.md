@@ -35,3 +35,5 @@ The one who works hard for it: [[Epafras|Epafras]].
 G2404 · Ἱεράπολις
 
 This name comes to us only from the Greek.
+
+Nature : lieu

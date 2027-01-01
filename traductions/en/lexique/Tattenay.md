@@ -34,3 +34,5 @@ The scroll is discovered at [[ʾAḥmetaʾ|ʾAḥməthāʾ]], in the land of [[M
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

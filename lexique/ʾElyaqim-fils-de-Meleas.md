@@ -16,7 +16,7 @@
 
 ʾÈlyāqīm est le fils de [[Meleas]] et le père d'[[Ionan|Iōnan]] (*Luc* 3:30-31). Il est à cinq générations de [[Dawid|Dāwid]].
 
-Bien plus tard, un fils du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] porte le même nom. Quand Pařʿoh [[Nekho|Nəkhoh]] fait de lui le **mèlèkh**, il le change en [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:34). *Matthieu* a aussi un [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] dans sa liste, mais c'est un homme du temps de la Perse.
+Bien plus tard, un fils du **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] porte le même nom. Quand Pařʿoh [[Nekho|Nəkhoh]] fait de lui le **mèlèkh**, il le change en [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:34). *Matthieu* a aussi un [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] dans sa liste, mais c'est un homme du temps de la Perse.
 
 ## En grec
 
@@ -35,7 +35,7 @@ Son fils : [[Ionan|Iōnan]].
 Trois autres personnes le portent.
 
 - [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm, fils d'ʾĂvīhūd]]
-- [[ʾElyaqim|ʾÈlyāqīm, fils de Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, fils de ḤilqiYYāhū]]
 - [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm, joueur de trompette à la fête]]
 
 ## D'où nous le savons
@@ -50,3 +50,5 @@ Trois autres personnes le portent.
 G1662 · Ἐλιακίμ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

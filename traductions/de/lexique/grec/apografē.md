@@ -15,7 +15,7 @@ Bei „Volkszählung“ denkt man an Menschen, die gezählt werden. Das Griechis
 
 So wird eine Geburt datiert: „*Das war die erste* apografē, *als* [[Kurenios|Kurēnios]] *Syrien regierte*“ (*Lukas* 2:2).
 
-In der *Apostelgeschichte* erinnert [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] den Rat daran, dass sich „*in den Tagen der* apografē“ [[Yehudah-de-Galil|Yəhūdāh von Gālīl]] erhob und Leute mit sich zog. Er kam um, und seine Anhänger wurden zerstreut (*Apostelgeschichte* 5:37).
+In der *Apostelgeschichte* erinnert [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] den Rat daran, dass sich „*in den Tagen der* apografē“ [[Yehudah-de-Galil|Yəhūdāh von Gālīl]] erhob und Leute mit sich zog. Er kam um, und seine Anhänger wurden zerstreut (*Apostelgeschichte* 5:37).
 
 ## Woher wir das wissen
 

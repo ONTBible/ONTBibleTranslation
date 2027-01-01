@@ -18,7 +18,7 @@ Manchmal schwankt man. Führende Männer fragen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 ### Das Hebräische fragt „wo?“
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben fünfzehn von neunzehn verglichenen Stellen (*ʾay* / אַי | *poios* / ποῖος) wieder, „wo?“. Folgt darauf *zèh*, „dieser“, wird daraus *ʾé zèh*, „wo denn“, und von da aus „welcher“. ==Um eines unter mehreren zu bestimmen, kann das Hebräische fragen, wo es ist.== Am Tor einer Stadt fragt [[Shaʾul-fils-de-Qish|Shāʾūl]] [[Shemuʾel|Shəmūʾél]]: „*Wo ist denn das Haus des Sehers?*“ (*1. Samuel* 9:18).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben fünfzehn von neunzehn verglichenen Stellen (*ʾay* / אַי | *poios* / ποῖος) wieder, „wo?“. Folgt darauf *zèh*, „dieser“, wird daraus *ʾé zèh*, „wo denn“, und von da aus „welcher“. ==Um eines unter mehreren zu bestimmen, kann das Hebräische fragen, wo es ist.== Am Tor einer Stadt fragt [[Shaʾul-fils-de-Qish|Shāʾūl]] [[Shemuʾel|ShəmūʾÉl]]: „*Wo ist denn das Haus des Sehers?*“ (*1. Samuel* 9:18).
 
 ### Auf welchem Weg
 

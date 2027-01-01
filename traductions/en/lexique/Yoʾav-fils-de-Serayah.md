@@ -1,4 +1,4 @@
-# Yōʾāv, son of Səřāyāh
+# Yōʾāv, son of SəřāYāh
 
 ## Pronunciation
 
@@ -13,20 +13,20 @@
 
 ## The valley of the Craftsmen
 
-This Yōʾāv is not [[Dawid|Dāwid]]'s [[Yoʾav|army commander]]. He is older. His father is [[Serayah-fils-de-Qenaz|Səřāyāh]], of the family of [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+This Yōʾāv is not [[Dawid|Dāwid]]'s [[Yoʾav|army commander]]. He is older. His father is [[Serayah-fils-de-Qenaz|SəřāYāh]], of the family of [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 He is called “*father of [[Ge-Ḥarashim|Gé Ḥăřāshīm]]*”, the valley of the Craftsmen, and the text explains this name at once: “*for they were craftsmen*” (*1 Chronicles* 4:14). The word refers to those who work wood, stone or metal. A valley with the same name is mentioned again after the return from [[Bavel|Bāvèl]], near [[Lod]] and [[ʾOno|ʾŌnō]] (*Nehemiah* 11:35).
 
 ## See also
 
-House: [[Serayah-fils-de-Qenaz|Səřāyāh]], the father.
+House: [[Serayah-fils-de-Qenaz|SəřāYāh]], the father.
 
 ## The same name
 
 Three other people bear it.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv of the family of Paḥath Mōʾāv]]
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, ancestor of ʿOvadyāh]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, ancestor of ʿOvadYāh]]
 - [[Yoʾav|Yōʾāv, son of Tsəřūyāh]]
 
 ## How we know this
@@ -40,3 +40,5 @@ Three other people bear it.
 — · יוֹאָב
 
 Several people bear this name; the number 3097 belongs to all of them.
+
+Nature : personne

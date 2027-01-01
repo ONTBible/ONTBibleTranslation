@@ -29,3 +29,5 @@ Hōd（ホーㇳ゙）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシ
 ## Source
 
 1936 · הוֹד
+
+Nature : personne

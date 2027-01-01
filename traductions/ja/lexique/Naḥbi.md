@@ -29,3 +29,5 @@ Naḥbī（ナʿㇵビー）は、[[Kenaʿan|Kənaʿan]]（ケ˘ナʿアン）�
 ## Source
 
 5147 · נַחְבִּי
+
+Nature : personne

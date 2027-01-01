@@ -53,3 +53,5 @@
 ## Source
 
 771 · אׇרְנָן
+
+Nature : personne

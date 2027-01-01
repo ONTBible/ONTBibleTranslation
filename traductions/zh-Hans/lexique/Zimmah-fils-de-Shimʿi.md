@@ -21,7 +21,7 @@
 
 家人：父亲 [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]（席姆依¯）。
 
-也许是他的兄弟：[[Shelomot-fils-de-Shimʿi|Shəlomōth]]（舍罗摩¯思）、[[Ḥaziʾel|Ḥăzīʾél]]（海˘济¯埃勒）和 [[Haran-fils-de-Shimʿi|Hāřān]]（哈¯喇¯恩）。
+也许是他的兄弟：[[Shelomot-fils-de-Shimʿi|Shəlomōth]]（舍罗摩¯思）、[[Ḥaziʾel|ḤăzīʾÉl]]（海˘济¯埃勒）和 [[Haran-fils-de-Shimʿi|Hāřān]]（哈¯喇¯恩）。
 
 儿子：[[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]]（约¯阿¯合）。
 
@@ -42,3 +42,5 @@
 — · זִמָּה
 
 叫这个名字的不止一个人；编号 2155 是他们共用的。
+
+Nature : personne

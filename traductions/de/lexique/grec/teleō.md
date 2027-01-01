@@ -18,7 +18,7 @@ Der *telos* ist das Ende einer Sache: ihr Schluss, ihr Ziel, das, worauf sie zul
 
 ### Hinter dem Griechischen: kālāh
 
-In der Septuaginta, Wort für Wort neben das Hebräische gelegt, hat *teleō* nur sechs Entsprechungen, und viermal ist es **kālāh**. Eine dieser Stellen sagt von einem **dāvāř**, was die Szene am Kreuz von der Schrift sagt: [[Koresh|Kōřèsh]] erlässt seinen Aufruf, „*damit sich der **dāvāř** von **YHWH** aus dem Mund von Yiřməyāh erfüllt*“ (*li-khlōth dəvař YHWH mi-pī Yiřməyāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esra* 1:1. ==Ein dāvāř hat ein Ziel==, und er erreicht es.
+In der Septuaginta, Wort für Wort neben das Hebräische gelegt, hat *teleō* nur sechs Entsprechungen, und viermal ist es **kālāh**. Eine dieser Stellen sagt von einem **dāvāř**, was die Szene am Kreuz von der Schrift sagt: [[Koresh|Kōřèsh]] erlässt seinen Aufruf, „*damit sich der **dāvāř** von **YHWH** aus dem Mund von YiřməYāh erfüllt*“ (*li-khlōth dəvař YHWH mi-pī YiřməYāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esra* 1:1. ==Ein dāvāř hat ein Ziel==, und er erreicht es.
 
 Eine andere ist ganz alltäglich. [[Rut|Řūth]] erzählt, was [[Boʿaz]] ihr aufgetragen hat: bei seinen Schnittern zu bleiben, „*bis sie meine ganze Ernte* **kālāh** *haben*“ (*ʿad ʾim killū ʾéth kol ha-qātsīř* / עַד אִם כִּלּוּ אֵת כָּל הַקָּצִיר), *Rut* 2:21. Und die wichtigste Stelle des Verbs steht ganz am Anfang: „*Am siebten Tag* **kālāh** **ʾĔlohīm** *sein Werk*“ (*wa-yəkhal ʾĔlohīm ba-yōm ha-shəvīʿī məlaʾkhtō* / וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ), *Genesis* 2:2. Dort setzt die Septuaginta eine Zusammensetzung, *sunteleō*.
 

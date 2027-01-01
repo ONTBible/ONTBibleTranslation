@@ -34,3 +34,5 @@ One other person bears it.
 — · יוֹשָׁפָט
 
 Several people bear this name; the number 3146 belongs to all of them.
+
+Nature : personne

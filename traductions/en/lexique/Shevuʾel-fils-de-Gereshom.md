@@ -1,4 +1,4 @@
-# Shəvūʾél, son of Géřəshom
+# ShəvūʾÉl, son of Géřəshom
 
 ## Pronunciation
 
@@ -12,15 +12,15 @@
 
 ## The **Shém**
 
-(*Shəvūʾél* / שְׁבוּאֵל): it is not clear what this name means. It ends with **ʾÉl**, a name of God. It is also written Shūvāʾél (*1 Chronicles* 24:20).
+(*ShəvūʾÉl* / שְׁבוּאֵל): it is not clear what this name means. It ends with **ʾÉl**, a name of God. It is also written ShūvāʾÉl (*1 Chronicles* 24:20).
 
 ## The family of Moshèh
 
-[[Mosheh|Moshèh]] has two sons, [[Gereshom-fils-de-Mosheh|Géřəshom]] and [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. The sons of his brother [[ʾAharon|ʾAhăřon]] are **kohănīm**: they serve at the altar. Those of [[Mosheh|Moshèh]] are not. They are counted with the other [[Lewi|Ləwiyyim]] (*1 Chronicles* 23:14). Shəvūʾél is “*the leader*” of the sons of [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1 Chronicles* 23:16).
+[[Mosheh|Moshèh]] has two sons, [[Gereshom-fils-de-Mosheh|Géřəshom]] and [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. The sons of his brother [[ʾAharon|ʾAhăřon]] are **kohănīm**: they serve at the altar. Those of [[Mosheh|Moshèh]] are not. They are counted with the other [[Lewi|Ləwiyyim]] (*1 Chronicles* 23:14). ShəvūʾÉl is “*the leader*” of the sons of [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1 Chronicles* 23:16).
 
 ## In charge of the treasuries
 
-[[Dawid|Dāwid]] has guards set over the treasuries of the house of **YHWH** and everything that has been given to it. Shəvūʾél is placed above the guards (*1 Chronicles* 26:24). The verse recalls where he comes from: “*son of [[Gereshom-fils-de-Mosheh|Géřəshom]], son of [[Mosheh|Moshèh]]*”.
+[[Dawid|Dāwid]] has guards set over the treasuries of the house of **YHWH** and everything that has been given to it. ShəvūʾÉl is placed above the guards (*1 Chronicles* 26:24). The verse recalls where he comes from: “*son of [[Gereshom-fils-de-Mosheh|Géřəshom]], son of [[Mosheh|Moshèh]]*”.
 
 Yet centuries separate [[Mosheh|Moshèh]] from [[Dawid|Dāwid]]. “Son” can mean “descendant” here. It may also be that the name is that of the whole family. The text does not say.
 
@@ -28,13 +28,13 @@ Yet centuries separate [[Mosheh|Moshèh]] from [[Dawid|Dāwid]]. “Son” can m
 
 House: [[Gereshom-fils-de-Mosheh|Géřəshom]], the father.
 
-Son: [[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū]].
+Son: [[Yeḥdeyahu-fils-de-Shevuʾel|YèḥdəYāhū]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Shevuʾel-fils-de-Heman|Shəvūʾél, son of Hémān]]
+- [[Shevuʾel-fils-de-Heman|ShəvūʾÉl, son of Hémān]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · שְׁבוּאֵל
 
 Several people bear this name; the number 7619 belongs to all of them.
+
+Nature : personne

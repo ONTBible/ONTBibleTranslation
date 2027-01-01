@@ -47,7 +47,7 @@ Qəhāth（ʿケ˘ハーㇲ゚）は[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ー
 
 兄弟姉妹：[[Gereshon|Géřəshōn]]（ゲーレ˘ショーン）、[[Merari|Məřāřī]]（メ˘ラーリー）、[[Yokheved|Yōkhèvèd]]（ヨーッヘヴェㇳ゙）。
 
-子ども：[[ʿAmram-fils-de-Qehat|ʿAmřām]]（ʿアㇺラーㇺ）、[[Yitshar|Yitshāř]]（イィツハーㇽ）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）、[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
+子ども：[[ʿAmram-fils-de-Qehat|ʿAmřām]]（ʿアㇺラーㇺ）、[[Yitshar|Yitshāř]]（イィツハーㇽ）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（ʿヘヴローン）、[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -58,3 +58,5 @@ Qəhāth（ʿケ˘ハーㇲ゚）は[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ー
 ## Source
 
 6955 · קְהָת
+
+Nature : personne

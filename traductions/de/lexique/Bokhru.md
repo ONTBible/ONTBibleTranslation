@@ -22,7 +22,7 @@ Mit anderen Vokalen könnte man „[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], se
 
 Das Haus: [[ʾAtsel|ʾĀtsél]], der Vater.
 
-Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾ
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

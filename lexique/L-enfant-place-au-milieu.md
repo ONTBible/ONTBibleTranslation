@@ -29,3 +29,5 @@ Aucun récit ne lui prête une parole ni un geste de refus. On ne le voit pas re
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -16,7 +16,7 @@ Ein Pfeil, dessen Spitze nicht mehr eindringt, ist (*kōfos* / κωφός), „s
 
 Sagt man das Wort von einem Menschen, bleibt eine Frage. Ist es das Ohr oder der Mund? Das Deutsche muss sich entscheiden, das Griechische nicht. Die Fortsetzung des Satzes gibt den Ausschlag. Als der *daimonion* ausgetrieben ist, „*redete der* kōfos“ (*Matthäus* 9:33): Er war stumm. In der Antwort an [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] heißt es: „*Die* kōfoi *hören*“ (*Lukas* 7:22): Sie waren taub.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kommt aus dem Tempel und kann nicht sprechen; er macht Zeichen, „*und er blieb* kōfos“ (*Lukas* 1:22). Später sind es die anderen, die ihm Zeichen machen, um ihn zu fragen (*Lukas* 1:62). Man kann sich also fragen, ob er hörte.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kommt aus dem Tempel und kann nicht sprechen; er macht Zeichen, „*und er blieb* kōfos“ (*Lukas* 1:22). Später sind es die anderen, die ihm Zeichen machen, um ihn zu fragen (*Lukas* 1:62). Man kann sich also fragen, ob er hörte.
 
 ### Im Hebräischen
 

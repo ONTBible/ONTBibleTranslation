@@ -31,7 +31,7 @@
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の子]]
 - [[Shelomit-fille-de-Divri|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Divřī（ディヴリー）の娘]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の娘]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、Yōsifyāh（ヨースィㇷヤー）の息子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、YōsifYāh（ヨースィㇷヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · שְׁלֹמִית
 
 この名を持つ人は何人もいます。8019番は、その全員に共通の番号です。
+
+Nature : personne

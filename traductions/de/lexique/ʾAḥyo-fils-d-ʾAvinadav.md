@@ -47,3 +47,5 @@ Zwei weitere Personen tragen ihn.
 — · אַחְיוֹ
 
 Mehrere Personen tragen diesen Namen; die Nummer 283 gehört ihnen allen.
+
+Nature : personne

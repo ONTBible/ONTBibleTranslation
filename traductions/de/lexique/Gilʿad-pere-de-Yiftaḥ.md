@@ -27,7 +27,7 @@ Der Sohn: [[Yiftaḥ|Yiftāḥ]].
 Zwei weitere Personen tragen ihn.
 
 - [[Gilʿad-fils-de-Makhir|Gilʿād, Sohn von Mākhīř]]
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, Sohn von Mīkhāʾél]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, Sohn von MīkhāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · גִּלְעָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1568 gehört ihnen allen.
+
+Nature : personne

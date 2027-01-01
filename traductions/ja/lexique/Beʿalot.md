@@ -31,3 +31,5 @@
 ## Source
 
 1175 · בְּעָלוֹת
+
+Nature : lieu

@@ -34,3 +34,5 @@
 ## Source
 
 2367 · חֻשָׁם
+
+Nature : personne

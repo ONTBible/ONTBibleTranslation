@@ -1,4 +1,4 @@
-# Gədalyāh, kohén de la familia de Yéshūaʿ
+# GədalYāh, kohén de la familia de Yéshūaʿ
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה) significa «Yāh es grande». Yāh es una forma corta de **YHWH**.
+(*GədalYāh* / גְּדַלְיָה) significa «Yāh es grande». Yāh es una forma corta de **YHWH**.
 
 ## El cuarto de la casa
 
-Gədalyāh es un **kohén** de tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], en la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Se casó con una mujer extranjera. La investigación encuentra a cuatro hombres en esa casa, y a él se lo nombra el último, después de [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esdras* 10:18).
+GədalYāh es un **kohén** de tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], en la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Se casó con una mujer extranjera. La investigación encuentra a cuatro hombres en esa casa, y a él se lo nombra el último, después de [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esdras* 10:18).
 
-Prometen despedir a sus mujeres y dan un carnero de su rebaño. Otro [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāh]], mucho más conocido, había gobernado el país justo después de la caída de [[Yerushalayim|Yəřūshālayim]], y fue asesinado (*2 Reyes* 25:22-25).
+Prometen despedir a sus mujeres y dan un carnero de su rebaño. Otro [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāh]], mucho más conocido, había gobernado el país justo después de la caída de [[Yerushalayim|Yəřūshālayim]], y fue asesinado (*2 Reyes* 25:22-25).
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh, hijo de ʾĂmařyāh]]
+- [[Gedalyah-fils-d-ʾAmaryah|GədalYāh, hijo de ʾĂmařYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · גְּדַלְיָה
 
 Varias personas llevan este nombre; el número 1436 es el de todas ellas.
+
+Nature : personne

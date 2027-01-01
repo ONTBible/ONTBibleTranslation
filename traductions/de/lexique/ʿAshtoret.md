@@ -21,7 +21,7 @@ Die hebräischen Vokale sind ==umstritten==. Der Name lautete bei den Nachbarn *
 
 ==Das Hebräische des Textes hat kein Wort für „Göttin“.== Wenn der Text ʿAshtořèth nennt, nennt er sie *ʾĕlohé [[Tsidon|Tsīdonīm]]*, der **ʾĕlohīm** der [[Tsidon|Tsīdonīm]] (*1. Könige* 11:5, 33) — dasselbe Wort, männlich, wie für jeden beliebigen Gott. Die weibliche Form, die die Nachbarn für sie hatten, liest man nirgends im hebräischen Text.
 
-Die Einzahl steht nur dreimal, und immer bei [[Shelomoh|Shəlomoh]]: Der alternde König läuft ihr nach (11:5), und [[Yoʾshiyyāhū]] entweiht die Kulthöhe, die [[Shelomoh|Shəlomoh]] ihr gebaut hatte, „*dem Gräuel der [[Tsidon|Tsīdonīm]]*“ (*2. Könige* 23:13). In der Mehrzahl gehören die [[ʿAshtarot|ʿAshtāřōth]] mit den [[Baʿal|Bəʿālīm]] zusammen: Sie verließen **YHWH** und dienten dem [[Baʿal]] und den [[ʿAshtarot|ʿAshtāřōth]] (*Richter* 2:13). [[Shemuʾel|Shəmūʾél]] verlangt, die [[ʿAshtarot|ʿAshtāřōth]] aus der Mitte des Volkes zu entfernen (*1. Samuel* 7:3). Und als [[Shaʾul-fils-de-Qish|Shāʾūl]] auf dem [[Gilboaʿ]] fällt, legen die [[Pelishtim|Pəlishtīm]] seine Waffen ==im Haus der [[ʿAshtarot|ʿAshtāřōth]]== nieder (*1. Samuel* 31:10).
+Die Einzahl steht nur dreimal, und immer bei [[Shelomoh|Shəlomoh]]: Der alternde König läuft ihr nach (11:5), und [[YoʾshiYYāhū]] entweiht die Kulthöhe, die [[Shelomoh|Shəlomoh]] ihr gebaut hatte, „*dem Gräuel der [[Tsidon|Tsīdonīm]]*“ (*2. Könige* 23:13). In der Mehrzahl gehören die [[ʿAshtarot|ʿAshtāřōth]] mit den [[Baʿal|Bəʿālīm]] zusammen: Sie verließen **YHWH** und dienten dem [[Baʿal]] und den [[ʿAshtarot|ʿAshtāřōth]] (*Richter* 2:13). [[Shemuʾel|ShəmūʾÉl]] verlangt, die [[ʿAshtarot|ʿAshtāřōth]] aus der Mitte des Volkes zu entfernen (*1. Samuel* 7:3). Und als [[Shaʾul-fils-de-Qish|Shāʾūl]] auf dem [[Gilboaʿ]] fällt, legen die [[Pelishtim|Pəlishtīm]] seine Waffen ==im Haus der [[ʿAshtarot|ʿAshtāřōth]]== nieder (*1. Samuel* 31:10).
 
 ### Der Name, der zu einem Wort der Viehzüchter geworden ist
 
@@ -52,3 +52,5 @@ Der, dem man zusammen mit ihr diente: [[Baʿal]].
 6253 · עַשְׁתֹּרֶת
 
 Die Mehrzahl hat eine andere Nummer, 6252, die auch die der Stadt ist — siehe [[ʿAshtarot|ʿAshtāřōth]]. Und *ʿashtəřoth*, die Lämmer, hat eine dritte, 6251.
+
+Nature : dieu

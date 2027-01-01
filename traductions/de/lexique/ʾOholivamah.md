@@ -14,7 +14,7 @@
 
 ## Eine Frau aus dem Gebirge
 
-ʾOhŏlīvāmāh ist die Tochter von [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. Ihre Familie lebt im Gebirge von [[Seʿir|Séʿīř]]. [[ʿEsaw|ʿÉsāw]] nimmt sie zur **ʾishshāh**, zusammen mit [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] und der Tochter von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:2-3).
+ʾOhŏlīvāmāh ist die Tochter von [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. Ihre Familie lebt im Gebirge von [[Seʿir|Séʿīř]]. [[ʿEsaw|ʿÉsāw]] nimmt sie zur **ʾishshāh**, zusammen mit [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] und der Tochter von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 36:2-3).
 
 Als das Buch die ersten Ehen von [[ʿEsaw|ʿÉsāw]] erzählte, sprach es nicht von ihr. Es nannte eine gewisse [[Yehudit|Yəhūdīth]] (*Genesis* 26:34). Ist das eine andere Frau oder dieselbe unter einem anderen Namen? Man weiß es nicht.
 
@@ -46,3 +46,5 @@ Die Kinder: [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]], [[Yaʿlam|Yaʿlām]] und [[Qor
 ## Source
 
 173 · אׇהֳלִיבָמָה
+
+Nature : personne

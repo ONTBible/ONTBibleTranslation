@@ -14,7 +14,7 @@
 
 ## Hüten, was man nicht berührt
 
-Die Lade von **YHWH** reist mitten im Volk. Auf der ersten Reise hatte ein Mann die Hand ausgestreckt, um sie festzuhalten, und er war gestorben (*1. Chronik* 13:9-10). Diesmal stellt man Torhüter neben sie. ʾÈlqānāh ist einer von ihnen, mit Bèřèkhyāh (*1. Chronik* 15:23). Der nächste Vers fügt zwei weitere hinzu: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] und [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]. ʾÈlqānāh ist bei den [[Lewi|Ləwiyyim]] ein häufiger Name. Bei diesem hier werden weder Vater noch Familie angegeben.
+Die Lade von **YHWH** reist mitten im Volk. Auf der ersten Reise hatte ein Mann die Hand ausgestreckt, um sie festzuhalten, und er war gestorben (*1. Chronik* 13:9-10). Diesmal stellt man Torhüter neben sie. ʾÈlqānāh ist einer von ihnen, mit BèřèkhYāh (*1. Chronik* 15:23). Der nächste Vers fügt zwei weitere hinzu: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] und [[Yeʿiʾel-portier-et-joueur-de-lyre|YəḥiYYāh]]. ʾÈlqānāh ist bei den [[Lewi|Ləwiyyim]] ein häufiger Name. Bei diesem hier werden weder Vater noch Familie angegeben.
 
 ## Derselbe Name
 
@@ -39,3 +39,5 @@ Sieben weitere Personen tragen ihn.
 — · אֶלְקָנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 511 gehört ihnen allen.
+
+Nature : personne

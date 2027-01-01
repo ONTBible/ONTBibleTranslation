@@ -1,4 +1,4 @@
-# ʾÉliyyāh of the family of ʿÉlām
+# ʾÉliYYāh of the family of ʿÉlām
 
 ## Pronunciation
 
@@ -10,18 +10,18 @@
 
 ## The **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) means “Yāh is God”. Yāh is a short form of **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) means “Yāh is God”. Yāh is a short form of **YHWH**.
 
 ## The same name as the nāvīʾ
 
-Centuries earlier lived ʾÉliyyāhū, whose name is a long form of the same name. He was a **nāvīʾ**: he carried the word of **YHWH**. Ravens fed him near a torrent (*1 Kings* 17:6). The one here lives after the return from Bāvèl. He is of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], and he married a foreign woman. His name closes the line of his family, in sixth place (*Ezra* 10:26). A **kohén** also named [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] is caught up in the same inquiry (*Ezra* 10:21).
+Centuries earlier lived ʾÉliYYāhū, whose name is a long form of the same name. He was a **nāvīʾ**: he carried the word of **YHWH**. Ravens fed him near a torrent (*1 Kings* 17:6). The one here lives after the return from Bāvèl. He is of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], and he married a foreign woman. His name closes the line of his family, in sixth place (*Ezra* 10:26). A **kohén** also named [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]] is caught up in the same inquiry (*Ezra* 10:21).
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh, son of Yəřoḥām]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh, kohén of the family of Ḥāřim]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh, son of Yəřoḥām]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh, kohén of the family of Ḥāřim]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · אֵלִיָּה
 
 Several people bear this name; the number 452 belongs to all of them.
+
+Nature : personne

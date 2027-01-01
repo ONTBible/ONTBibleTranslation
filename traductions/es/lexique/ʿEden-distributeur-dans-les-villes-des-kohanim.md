@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · עֵדֶן
 
 Varias personas llevan este nombre; el número 5731 es el de todas ellas.
+
+Nature : personne

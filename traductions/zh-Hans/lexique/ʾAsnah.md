@@ -23,3 +23,5 @@
 ## Source
 
 619 · אַסְנָה
+
+Nature : personne

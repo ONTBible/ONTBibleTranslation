@@ -16,7 +16,7 @@
 
 ## Woher er kommt
 
-Er ist aus dem Haus von [[Dāwid]]: Enkel von [[Yehoyakhin|Yəkhonyāh]], dem König, der ins Exil geführt wurde (*1. Chronik* 3:17-19). Zwei Stammbäume sagen nicht ganz dasselbe. *Esra* und *Haggai* nennen ihn ==Sohn von [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Esra* 3:2; *Haggai* 1:1); *1. Chronik* 3:19 nennt ihn ==Sohn von [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, dem Bruder von [[Sheʾaltiʾel|Shəʾaltīʾél]]. Der Text behält beide und gleicht sie nicht an.
+Er ist aus dem Haus von [[Dāwid]]: Enkel von [[Yehoyakhin|YəkhonYāh]], dem König, der ins Exil geführt wurde (*1. Chronik* 3:17-19). Zwei Stammbäume sagen nicht ganz dasselbe. *Esra* und *Haggai* nennen ihn ==Sohn von [[Sheʾaltiʾel|ShəʾaltīʾÉl]]== (*Esra* 3:2; *Haggai* 1:1); *1. Chronik* 3:19 nennt ihn ==Sohn von [[Pedayah-pere-de-Zerubbavel|PədāYāh]]==, dem Bruder von [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Der Text behält beide und gleicht sie nicht an.
 
 *Haggai* gibt ihm einen Titel: ==*paḥath [[Yehudah|Yəhūdāh]]*, Statthalter von [[Yehudah|Yəhūdāh]]== (1:1). Das Wort *pèḥāh* kommt aus dem Akkadischen; die Bücher der Perserzeit gebrauchen es für die Statthalter des Königs.
 
@@ -32,7 +32,7 @@ Dann stehen die Arbeiten still, jahrelang (4:24).
 
 [[Ḥaggai|Ḥaggay]] stellt die Frage, der alle ausweichen: „*Wer unter euch hat dieses Haus in seiner ersten* **kāvōd** *gesehen? Und wie seht ihr es jetzt? Ist es nicht wie nichts in euren Augen?*“ (*Haggai* 2:3). Und gleich darauf: „*Sei stark, Zəřubbāvèl… und arbeitet, denn ich bin mit euch*“ (2:4).
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] empfängt ein Wort für ihn: „*Nicht durch Macht und nicht durch Kraft, sondern durch meine* **Řūaḥ**“ (*Sacharja* 4:6). Die Hände von Zəřubbāvèl haben dieses Haus gegründet, ==und seine Hände werden es vollenden== (4:9).
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] empfängt ein Wort für ihn: „*Nicht durch Macht und nicht durch Kraft, sondern durch meine* **Řūaḥ**“ (*Sacharja* 4:6). Die Hände von Zəřubbāvèl haben dieses Haus gegründet, ==und seine Hände werden es vollenden== (4:9).
 
 Dann eine Frage: ==Wer hat denn den Tag der kleinen Dinge verachtet?== Man wird sich freuen, wenn man in der Hand von Zəřubbāvèl *hā-ʾèvèn ha-bədīl* sieht, wörtlich „den Stein aus Zinn“. Gewöhnlich versteht man darunter ein Senkblei; und diese sieben sind ==die Augen von **YHWH**, die über die ganze **ʾèřèts** hin und her gehen== (4:10) — fast der Satz, den [[Ḥănānī]] zum König [[ʾĀsāʾ]] gesagt hatte (*2. Chronik* 16:9).
 
@@ -40,7 +40,7 @@ Dann eine Frage: ==Wer hat denn den Tag der kleinen Dinge verachtet?== Man wird 
 
 [[Ḥaggai|Ḥaggay]] endet mit ihm: „*An jenem Tag werde ich dich nehmen, Zəřubbāvèl… mein Knecht, und ich werde dich wie ein Siegel machen, denn dich habe ich erwählt*“ (*Haggai* 2:23). *Ich werde dich nehmen*: Das Verb ist **lāqaḥ**.
 
-Das Wort *Siegel* hat in seiner Familie eine Geschichte. Zu seinem Großvater [[Yehoyakhin|Konyāhū]] hatte **YHWH** gesagt: „*Selbst wenn du das Siegel an meiner rechten Hand wärst, würde ich dich davon abreißen*“ (*Jeremia* 22:24). Das Siegel, das dem Großvater genommen wurde, wird dem Enkel aufgesetzt. *Haggai* zitiert *Jeremia* nicht; es ist dasselbe Wort.
+Das Wort *Siegel* hat in seiner Familie eine Geschichte. Zu seinem Großvater [[Yehoyakhin|KonYāhū]] hatte **YHWH** gesagt: „*Selbst wenn du das Siegel an meiner rechten Hand wärst, würde ich dich davon abreißen*“ (*Jeremia* 22:24). Das Siegel, das dem Großvater genommen wurde, wird dem Enkel aufgesetzt. *Haggai* zitiert *Jeremia* nicht; es ist dasselbe Wort.
 
 Und dann schweigt der Text. Als das Haus vollendet ist, im sechsten Jahr von [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Esra* 6:15), ==ist sein Name nicht mehr da==. Die Erzählung hat ihn zum letzten Mal in *Esra* 5:2 genannt. Man weiß nicht, was aus ihm wird.
 
@@ -56,9 +56,9 @@ Im Hebräischen hört man darin [[Bavel|Bāvèl]]. Aber *Matthäus* 1:12 nennt d
 
 ## Siehe auch
 
-Die zu ihm sprechen: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Die ihn ziehen lassen: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
+Die zu ihm sprechen: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Die ihn ziehen lassen: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
-Die Linie: [[Dāwid]] und [[Yehoyaqim|Yəhōyāqīm]], der Urgroßvater. Die mit ihm zurückkehren: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], ein Namensvetter des Statthalters (*Esra* 2:2).
+Die Linie: [[Dāwid]] und [[Yehoyaqim|Yəhōyāqīm]], der Urgroßvater. Die mit ihm zurückkehren: [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], ein Namensvetter des Statthalters (*Esra* 2:2).
 
 Was ihm versprochen wird: **lāqaḥ**, **řūaḥ**.
 
@@ -73,3 +73,5 @@ Was ihm versprochen wird: **lāqaḥ**, **řūaḥ**.
 
 2216 · זְרֻבָּבֶל
 G2216 · Ζοροβαβέλ
+
+Nature : personne

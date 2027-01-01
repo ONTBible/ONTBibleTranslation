@@ -39,3 +39,5 @@
 ## Source
 
 5874 · עֵין דּוֹר
+
+Nature : lieu

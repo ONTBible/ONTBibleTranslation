@@ -20,7 +20,7 @@ Eine Stadt im [[Bāshān]], der Hochebene aus Basalt ==östlich des [[Yařdén]]
 
 ## Die Schlacht
 
-Als [[Yisřāʾél]] auf dem Weg zum [[Bāshān]] hinaufzieht, kommt [[ʿŌg]] ihm entgegen, er und sein ganzes Volk, ==zur Schlacht bei ʾÈdřèʿī== (*Numeri* 21:33). Und **YHWH** sagt zu [[Moshèh]]: „*Fürchte ihn nicht, denn ich habe ihn in deine Hände gegeben, ihn, sein ganzes Volk und sein Land*“ (21:34). [[ʿŌg]] wird dort geschlagen, und sechzig befestigte Städte werden eingenommen (*Deuteronomium* 3:4-5).
+Als [[YisřāʾÉl]] auf dem Weg zum [[Bāshān]] hinaufzieht, kommt [[ʿŌg]] ihm entgegen, er und sein ganzes Volk, ==zur Schlacht bei ʾÈdřèʿī== (*Numeri* 21:33). Und **YHWH** sagt zu [[Moshèh]]: „*Fürchte ihn nicht, denn ich habe ihn in deine Hände gegeben, ihn, sein ganzes Volk und sein Land*“ (21:34). [[ʿŌg]] wird dort geschlagen, und sechzig befestigte Städte werden eingenommen (*Deuteronomium* 3:4-5).
 
 Der Text sagt, warum dieser König Gewicht hatte: „*Nur* [[ʿŌg]]*, König von* [[Bāshān]]*, war übrig vom Rest der* **řəfāʾīm**“. In [[Rabbah|Řabbāh]], bei den Söhnen von [[ʿAmmōn]], zeigte man noch sein eisernes Bett: neun Ellen lang (*Deuteronomium* 3:11). ==ʾÈdřèʿī ist der Ort, an dem der letzte König fällt, der von den **řəfāʾīm** stammt.==
 
@@ -44,3 +44,5 @@ Was [[ʿŌg]] war: der letzte König, der von den **řəfāʾīm** stammte.
 ## Source
 
 154 · אֶדְרֶעִי
+
+Nature : lieu

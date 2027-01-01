@@ -60,7 +60,7 @@
 
 ## Formes
 
-ruaḥ · ruḥot · ruḥi
+ruaḥ · ruḥi
 
 ## Source
 

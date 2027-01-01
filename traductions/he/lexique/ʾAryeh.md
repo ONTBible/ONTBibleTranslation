@@ -27,3 +27,5 @@
 ## Source
 
 745 · אַרְיֵה
+
+Nature : personne

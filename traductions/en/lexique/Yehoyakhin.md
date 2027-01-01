@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Yəhōyākhīn* / יְהוֹיָכִין). The name means “**YHWH** establishes, makes solid”. He is also called Yəkhonyāh, or Konyāhū. These are the same elements, in another order.
+(*Yəhōyākhīn* / יְהוֹיָכִין). The name means “**YHWH** establishes, makes solid”. He is also called YəkhonYāh, or KonYāhū. These are the same elements, in another order.
 
 ## He comes out of the city
 
@@ -23,13 +23,13 @@ The city is not burned that time. But the victor takes the treasures of the temp
 
 ## The ring torn off
 
-[[Yirmeyahu|Yiřməyāhū]], the **nāvīʾ**, had foretold this end. A king wears on his hand an engraved ring that serves as his signature. **YHWH** declares: even if Konyāhū were “*a seal on my right hand*”, I would tear you off from there (*Jeremiah* 22:24). He will die in a country where he was not born.
+[[Yirmeyahu|YiřməYāhū]], the **nāvīʾ**, had foretold this end. A king wears on his hand an engraved ring that serves as his signature. **YHWH** declares: even if KonYāhū were “*a seal on my right hand*”, I would tear you off from there (*Jeremiah* 22:24). He will die in a country where he was not born.
 
-In [[Yerushalayim|Yəřūshālayim]], some still hope. A man named [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] promises his return within two years (*Jeremiah* 28:3-4). [[Yirmeyahu|Yiřməyāhū]] says that this is false. Yəhōyākhīn does not come back.
+In [[Yerushalayim|Yəřūshālayim]], some still hope. A man named [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] promises his return within two years (*Jeremiah* 28:3-4). [[Yirmeyahu|YiřməYāhū]] says that this is false. Yəhōyākhīn does not come back.
 
 ## The years are counted from him
 
-The people of [[Yehudah|Yəhūdāh]] who were taken away to [[Bavel|Bāvèl]] use his departure as a point of reference. [[Yeḥezqeʾl|Yəḥèzqéʾl]] dates his first vision to “*the fifth year of the exile of the **mèlèkh** Yōyākhīn*” (*Ezekiel* 1:2). In *Esther* 2:6, those who left with him are still remembered.
+The people of [[Yehudah|Yəhūdāh]] who were taken away to [[Bavel|Bāvèl]] use his departure as a point of reference. [[Yeḥezqeʾl|YəḥèzqÉʾl]] dates his first vision to “*the fifth year of the exile of the **mèlèkh** Yōyākhīn*” (*Ezekiel* 1:2). In *Esther* 2:6, those who left with him are still remembered.
 
 ## The door opens
 
@@ -39,15 +39,15 @@ Thirty-seven years after his departure, a new **mèlèkh** reigns in [[Bavel|Bā
 
 ## His descendants
 
-His son [[Sheʾaltiʾel|Shəʾaltīʾél]] was born in this family in exile (*1 Chronicles* 3:17). Later, [[Zerubbavel|Zəřubbāvèl]], son of [[Sheʾaltiʾel|Shəʾaltīʾél]], governs [[Yehudah|Yəhūdāh]] after the return. **YHWH** says to him: “*I will make you like a seal*” (*Haggai* 2:23). It is the very word that had been spoken against Yəhōyākhīn.
+His son [[Sheʾaltiʾel|ShəʾaltīʾÉl]] was born in this family in exile (*1 Chronicles* 3:17). Later, [[Zerubbavel|Zəřubbāvèl]], son of [[Sheʾaltiʾel|ShəʾaltīʾÉl]], governs [[Yehudah|Yəhūdāh]] after the return. **YHWH** says to him: “*I will make you like a seal*” (*Haggai* 2:23). It is the very word that had been spoken against Yəhōyākhīn.
 
-The Gospel of *Matthew* names Yəkhonyāh among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:11-12).
+The Gospel of *Matthew* names YəkhonYāh among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:11-12).
 
 ## In Greek
 
 *ee-ay-khoh-NEE-ahs* — the stress is on *NEE*.
 
-*Matthew* calls him (*Iekhonias* / Ἰεχονίας). What you recognize in it is not *Yəhōyākhīn* but his other name, *Yəkhonyāh*. The sounds are in the same order: *Ie-khon-ia*.
+*Matthew* calls him (*Iekhonias* / Ἰεχονίας). What you recognize in it is not *Yəhōyākhīn* but his other name, *YəkhonYāh*. The sounds are in the same order: *Ie-khon-ia*.
 
 The *h* at the end is not written. An *s* finishes the name, and it can change with the role of the name in the sentence: *Iekhonian* in *Matthew* 1:11, *Iekhonias* in the next verse.
 
@@ -55,7 +55,7 @@ The *h* at the end is not written. An *s* finishes the name, and it can change w
 
 Parents: [[Yehoyaqim|Yəhōyāqīm]], the father, and [[Neḥushtaʾ|Nəḥushtāʾ]], the mother.
 
-Children: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] and [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Children: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh]] and [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## How we know this
 
@@ -67,3 +67,5 @@ Children: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] and [[Sheʾaltiʾ
 
 3078 · יְהוֹיָכִין
 G2423 · Ἰεχονίας
+
+Nature : personne

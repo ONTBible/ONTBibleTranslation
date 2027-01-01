@@ -16,19 +16,19 @@ Die Griechen gaben dem zweiten Buch der *Tōřāh* diesen Namen. Im Hebräischen
 
 ### Das Hebräische sagt: hinausgehen
 
-Wo die Septuaginta *exodos* schreibt, steht im Hebräischen meistens *yātsāʾ*, hinausgehen: an sieben von elf Stellen. ==Um das Ereignis zu nennen, bleibt das Hebräische beim Verb==, im Infinitiv. „*Im dritten Monat nach dem Auszug der Söhne von* [[Yisraʾel|Yisřāʾél]] *aus dem Land* [[Mitsrayim|Mitsřayim]]“ (*ba-ḥodèsh ha-shəlīshī lə-tséʾth bəné Yisřāʾél mé-ʾèřèts Mitsřāyim* / בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם), *Exodus* 19:1.
+Wo die Septuaginta *exodos* schreibt, steht im Hebräischen meistens *yātsāʾ*, hinausgehen: an sieben von elf Stellen. ==Um das Ereignis zu nennen, bleibt das Hebräische beim Verb==, im Infinitiv. „*Im dritten Monat nach dem Auszug der Söhne von* [[Yisraʾel|YisřāʾÉl]] *aus dem Land* [[Mitsrayim|Mitsřayim]]“ (*ba-ḥodèsh ha-shəlīshī lə-tséʾth bəné YisřāʾÉl mé-ʾèřèts Mitsřāyim* / בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם), *Exodus* 19:1.
 
-Mit demselben Infinitiv zählt man die Jahre bis zum Tempel: Er wird gebaut „*im vierhundertachtzigsten Jahr nach dem Auszug der Söhne von* [[Yisraʾel|Yisřāʾél]]“, *1. Könige* 6:1. Das Griechische schreibt an beiden Stellen *exodos*, auch wenn es vierhundertvierzig Jahre zählt statt vierhundertachtzig. Es hat ==aus einer Bewegung ein Ereignis== gemacht — etwas, das man datiert, benennt, erzählt. Das Hebräische zählt noch von dem Augenblick an, in dem Menschen losgingen: Man ist ausgezogen.
+Mit demselben Infinitiv zählt man die Jahre bis zum Tempel: Er wird gebaut „*im vierhundertachtzigsten Jahr nach dem Auszug der Söhne von* [[Yisraʾel|YisřāʾÉl]]“, *1. Könige* 6:1. Das Griechische schreibt an beiden Stellen *exodos*, auch wenn es vierhundertvierzig Jahre zählt statt vierhundertachtzig. Es hat ==aus einer Bewegung ein Ereignis== gemacht — etwas, das man datiert, benennt, erzählt. Das Hebräische zählt noch von dem Augenblick an, in dem Menschen losgingen: Man ist ausgezogen.
 
 ### Yōséf und seine Knochen
 
-Die *ʾIggèřèth hā-ʿIvřīm* sagt, dass Yōséf im Sterben „*die* exodos *der Söhne von* [[Yisraʾel|Yisřāʾél]] *erwähnte*“, *Hebräer* 11:22. Im Hebräischen von *Bə-řéʾshīth* spricht er aber nicht vom „Hinausgehen“. Dort sagt er: „**ʾĔlohīm** *wird euch besuchen, er wird euch besuchen, und er wird euch hinaufziehen lassen aus diesem Land*“ (*pāqod yifqod ʾèthkhèm wə-hèʿĕlāh ʾèthkhèm min hā-ʾāřèts ha-zoʾth* / פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן הָאָרֶץ הַזֹּאת), *Genesis* 50:24.
+Die *ʾIggèřèth hā-ʿIvřīm* sagt, dass Yōséf im Sterben „*die* exodos *der Söhne von* [[Yisraʾel|YisřāʾÉl]] *erwähnte*“, *Hebräer* 11:22. Im Hebräischen von *Bə-řéʾshīth* spricht er aber nicht vom „Hinausgehen“. Dort sagt er: „**ʾĔlohīm** *wird euch besuchen, er wird euch besuchen, und er wird euch hinaufziehen lassen aus diesem Land*“ (*pāqod yifqod ʾèthkhèm wə-hèʿĕlāh ʾèthkhèm min hā-ʾāřèts ha-zoʾth* / פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן הָאָרֶץ הַזֹּאת), *Genesis* 50:24.
 
 Yōséf spricht nicht von einem Auszug: Er spricht vom ==Hinaufziehen== und von einem Besuch. Dann lässt er sie schwören, dass sie seine Knochen von hier hinaufbringen (*wə-haʿălithèm ʾèth ʿatsmothay mi-zèh* / וְהַעֲלִתֶם אֶת עַצְמֹתַי מִזֶּה), Vers 25. Das Griechische der *ʾIggèřèth* hat ihm das Wort in den Mund gelegt, das die Septuaginta für das ganze Ereignis festgelegt hatte.
 
 ### Auf dem Berg
 
-Das Wort kehrt in einer Szene von *Lūqās* wieder. Auf dem Berg sprechen [[Mosheh|Moshèh]] und [[ʾEliyyahu|ʾÉliyyāhū]] mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*über seine* exodos, *die er in* [[Yerushalayim|Yəřūshālayim]] *vollenden sollte*“ (*elegon tēn exodon autou hēn emellen plēroun* / ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἔμελλεν πληροῦν), *Lukas* 9:31.
+Das Wort kehrt in einer Szene von *Lūqās* wieder. Auf dem Berg sprechen [[Mosheh|Moshèh]] und [[ʾEliyyahu|ʾÉliYYāhū]] mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*über seine* exodos, *die er in* [[Yerushalayim|Yəřūshālayim]] *vollenden sollte*“ (*elegon tēn exodon autou hēn emellen plēroun* / ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἔμελλεν πληροῦν), *Lukas* 9:31.
 
 ==Einer von denen, die da sprechen, ist Moshèh==, der Mann des ersten Auszugs. Und das Wort trägt zwei griechische Bedeutungen zugleich: den Weg nach draußen und den Weg aus dem Leben hinaus. An anderer Stelle nennt [[Kefaʾ|Kéfāʾ]] seinen eigenen Tod *tēn emēn exodon*, *2. Petrus* 1:15. Der Vers von *Lūqās* lässt beides offen, und die ONT legt sich nicht fest.
 
@@ -47,3 +47,4 @@ exodon · exodou · exodō
 
 G1841 · ἔξοδος
 Thème : mouvement et geste
+

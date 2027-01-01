@@ -33,3 +33,5 @@
 ## Source
 
 5114 · נוֹדָב
+
+Nature : peuple

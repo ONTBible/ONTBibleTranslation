@@ -37,3 +37,5 @@ Die Brüder: [[ʿĀnéř]] und [[Mamřéʾ]].
 ## Source
 
 812 · אֶשְׁכֹּל
+
+Nature : personne · lieu

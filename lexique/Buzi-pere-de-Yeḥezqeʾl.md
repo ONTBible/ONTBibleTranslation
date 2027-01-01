@@ -1,4 +1,4 @@
-# Būzī, père de Yəḥèzqéʾl
+# Būzī, père de YəḥèzqÉʾl
 
 ## Prononciation
 
@@ -12,13 +12,13 @@
 
 ## Un père resté dans l'ombre du fils
 
-Būzī n'est nommé qu'une fois, à la première page du livre de [[Yeḥezqeʾl|Yəḥèzqéʾl]]. La parole de **YHWH** arrive au fils loin de chez lui, au pays des [[Kasdim|Kasdīm]], au bord du fleuve [[Kevar|Kəvāř]] (*Ézéchiel* 1:3).
+Būzī n'est nommé qu'une fois, à la première page du livre de [[Yeḥezqeʾl|YəḥèzqÉʾl]]. La parole de **YHWH** arrive au fils loin de chez lui, au pays des [[Kasdim|Kasdīm]], au bord du fleuve [[Kevar|Kəvāř]] (*Ézéchiel* 1:3).
 
-Le verset dit : « [[Yeḥezqeʾl|Yəḥèzqéʾl]]*, fils de Būzī, le **kohén*** ». En hébreu, le dernier mot peut désigner le père aussi bien que le fils. De toute façon, on est **kohén** de père en fils : celui qui sert au sanctuaire tient cette charge de sa famille.
+Le verset dit : « [[Yeḥezqeʾl|YəḥèzqÉʾl]]*, fils de Būzī, le **kohén*** ». En hébreu, le dernier mot peut désigner le père aussi bien que le fils. De toute façon, on est **kohén** de père en fils : celui qui sert au sanctuaire tient cette charge de sa famille.
 
 ## Voir aussi
 
-Son fils : [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+Son fils : [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## D'où nous le savons
 
@@ -29,3 +29,5 @@ Son fils : [[Yeḥezqeʾl|Yəḥèzqéʾl]].
 ## Source
 
 941 · בּוּזִי
+
+Nature : personne

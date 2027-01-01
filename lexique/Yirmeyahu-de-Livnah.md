@@ -1,4 +1,4 @@
-# Yiřməyāhū de Livnāh
+# YiřməYāhū de Livnāh
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ). Le sens est discuté. Le nom veut peut-être dire « Yāh délie, relâche ». *Yāhū*, à la fin, est une forme de **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ). Le sens est discuté. Le nom veut peut-être dire « Yāh délie, relâche ». *Yāhū*, à la fin, est une forme de **YHWH**.
 
 ## Le même nom que le nāvīʾ
 
-Cet homme n'est pas le célèbre **nāvīʾ**, celui qui parle dans le livre de *Jérémie*. L'autre est de ʿĂnāthōth. Lui est de Livnāh, une ville de Yəhūdāh que l'armée d'ʾAshshūř avait attaquée du temps de Ḥizqiyyāhū (*2 Rois* 19:8). Les deux hommes ont pu se croiser : ils appartiennent à la même époque.
+Cet homme n'est pas le célèbre **nāvīʾ**, celui qui parle dans le livre de *Jérémie*. L'autre est de ʿĂnāthōth. Lui est de Livnāh, une ville de Yəhūdāh que l'armée d'ʾAshshūř avait attaquée du temps de ḤizqiYYāhū (*2 Rois* 19:8). Les deux hommes ont pu se croiser : ils appartiennent à la même époque.
 
 ## Deux petits-fils sur le trône
 
-Sa fille [[Ḥamutal|Ḥămūtal]] a épousé le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Par elle, il est le grand-père de deux rois : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], qui règne trois mois (*2 Rois* 23:31), et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], qui règne onze ans (*2 Rois* 24:18).
+Sa fille [[Ḥamutal|Ḥămūtal]] a épousé le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]]. Par elle, il est le grand-père de deux rois : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], qui règne trois mois (*2 Rois* 23:31), et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], qui règne onze ans (*2 Rois* 24:18).
 
-Chaque fois, le texte redit la même phrase : « [[Ḥamutal|Ḥămūtal]]*, fille de Yiřməyāhū, de [[Livnah|Livnāh]]* ». C'est tout ce qu'il raconte de lui.
+Chaque fois, le texte redit la même phrase : « [[Ḥamutal|Ḥămūtal]]*, fille de YiřməYāhū, de [[Livnah|Livnāh]]* ». C'est tout ce qu'il raconte de lui.
 
 ## Voir aussi
 
@@ -31,10 +31,10 @@ Sa fille : [[Ḥamutal|Ḥămūtal]].
 
 Quatre autres personnes le portent.
 
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, archer de Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, dixième des chefs de Gād]]
-- [[Yirmeyahu|Yiřməyāhū, fils de Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, fils de Ḥăvatstsinyāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, archer de Binyāmin]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, dixième des chefs de Gād]]
+- [[Yirmeyahu|YiřməYāhū, fils de ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, fils de Ḥăvatstsinyāh]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Quatre autres personnes le portent.
 — · יִרְמְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3414 est le leur à toutes.
+
+Nature : personne

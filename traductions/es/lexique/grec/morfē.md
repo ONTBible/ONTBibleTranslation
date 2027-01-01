@@ -10,7 +10,7 @@
 
 La silueta de una planta, el color de un rostro, las figuras que pasan en un sueño: los griegos dicen (*morfē* / μορφή) para el aspecto con el que una cosa se muestra. La usan de buen grado para hablar de la belleza.
 
-Un artesano, en [[Yeshaʿyahu|Yəshaʿyāhū]], talla la madera «*según la* tavnīth *de un* **ʾīsh**» (*Isaías* 44:13). La Septuaginta, la traducción griega, pone ahí *morfē*. La palabra es rara en ella.
+Un artesano, en [[Yeshaʿyahu|YəshaʿYāhū]], talla la madera «*según la* tavnīth *de un* **ʾīsh**» (*Isaías* 44:13). La Septuaginta, la traducción griega, pone ahí *morfē*. La palabra es rara en ella.
 
 ### Dos formas en una frase
 

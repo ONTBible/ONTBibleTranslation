@@ -38,3 +38,5 @@ Sus hijos: [[ʾAḥban|ʾAḥbān]] y [[Molid|Mōlīd]].
 ## Source
 
 51 · אֲבִישׁוּר
+
+Nature : personne

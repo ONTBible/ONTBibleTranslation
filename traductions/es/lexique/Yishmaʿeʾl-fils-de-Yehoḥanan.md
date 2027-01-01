@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, hijo de Yəhōḥānān
+# YishmāʿÉʾl, hijo de Yəhōḥānān
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es el nombre de Dios en singular.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es el nombre de Dios en singular.
 
 ## El compromiso antes de la acción
 
-Hijo de [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], Yishmāʿéʾl es oficial: tiene cien soldados a sus órdenes. Es el segundo de los cinco a quienes el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] hace entrar «*con él en la **bəřīth***», el compromiso (*2 Crónicas* 23:1).
+Hijo de [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], YishmāʿÉʾl es oficial: tiene cien soldados a sus órdenes. Es el segundo de los cinco a quienes el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] hace entrar «*con él en la **bəřīth***», el compromiso (*2 Crónicas* 23:1).
 
-El asunto es peligroso. [[ʿAtalyah|ʿĂthalyāhū]] reina, y ellos quieren poner en su lugar a un niño escondido, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] divide a los guardias en tres grupos: uno en las puertas del Templo, uno en la casa del **mèlèkh**, uno en otra puerta (*2 Crónicas* 23:4-5).
+El asunto es peligroso. [[ʿAtalyah|ʿĂthalYāhū]] reina, y ellos quieren poner en su lugar a un niño escondido, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] divide a los guardias en tres grupos: uno en las puertas del Templo, uno en la casa del **mèlèkh**, uno en otra puerta (*2 Crónicas* 23:4-5).
 
 ## Ver también
 
@@ -26,11 +26,11 @@ Su casa: [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], su padre.
 
 Otras cinco personas lo llevan.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, hijo de ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, hijo de ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, hijo de Nəthanyāh]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la familia de Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, padre de Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, hijo de ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, hijo de ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, hijo de NəthanYāh]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén de la familia de Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, padre de ZəvadYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras cinco personas lo llevan.
 — · יִשְׁמָעֵאל
 
 Varias personas llevan este nombre; el número 3458 es el de todas ellas.
+
+Nature : personne

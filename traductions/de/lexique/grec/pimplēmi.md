@@ -16,7 +16,7 @@ Von 24 Stellen stehen 22 bei *Lukas* und in der *Apostelgeschichte*. Und meisten
 
 Man wird von Zorn erfüllt (*Lukas* 4:28), von Furcht (*Lukas* 5:26), von Eifersucht (*Apostelgeschichte* 5:17). Man wird auch von **Řūaḥ** erfüllt. So geht es [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], als sie den Gruß von [[Miryam-mère-de-Yeshuaʿ|Miřyām]] hört (*Lukas* 1:41). In [[Yerushalayim|Yəřūshālayim]] „eplēsthēsan *sie alle von* **Řūaḥ ha-Qodèsh** *und begannen, in anderen Sprachen zu sprechen*“ (*Apostelgeschichte* 2:4).
 
-So spricht auch das Hebräische. **ʾĔlohīm** sagt über den Handwerker [[Betsalʾel|Bətsalʾél]]: Ich habe ihn mit **Řūaḥ** erfüllt (*Exodus* 31:3). Das Verb ist (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *pimplēmi* es an 40 von 64 verglichenen Stellen wieder.
+So spricht auch das Hebräische. **ʾĔlohīm** sagt über den Handwerker [[Betsalʾel|BətsalʾÉl]]: Ich habe ihn mit **Řūaḥ** erfüllt (*Exodus* 31:3). Das Verb ist (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *pimplēmi* es an 40 von 64 verglichenen Stellen wieder.
 
 ### Volle Tage
 

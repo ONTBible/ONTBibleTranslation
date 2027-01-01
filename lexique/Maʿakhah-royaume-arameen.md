@@ -16,11 +16,11 @@
 
 C'est un petit royaume d'[[ʾAram|ʾĂřām]], au pied du [[Ḥermon|Ḥèřmōn]], à l'orient du [[Yarden|Yařdén]]. Ses frontières exactes ne sont pas connues.
 
-[[Ḥanun-fils-de-Naḥash|Ḥānūn]], **mèlèkh** de [[ʿAmmon|ʿAmmōn]], a humilié les envoyés de [[Dawid|Dāwid]]. Il sait que la guerre vient, et il paie des soldats. Les autres royaumes en envoient bien plus. ==Le **mèlèkh** de Maʿăkhāh vient avec mille hommes== (*2 Samuel* 10:6). Ils se rangent dans la campagne, pendant que ceux de [[ʿAmmon|ʿAmmōn]] gardent la porte de la ville (*2 Samuel* 10:8). [[Yoʾav|Yōʾāv]] se trouve pris entre les deux. Il attaque d'abord ceux d'[[ʾAram|ʾĂřām]], et ils s'enfuient (*2 Samuel* 10:13).
+[[Ḥanun-fils-de-Naḥash|Ḥānūn]], **mèlèkh** de [[ʿAmmon|ʿAmmōn]], a humilié les envoyés de [[Dawid|Dāwid]]. Il sait que la guerre vient, et il paie des soldats. Les autres royaumes en envoient bien plus. ==Le **mèlèkh** [[Le-roi-de-Maʿakhah|de Maʿăkhāh]] vient avec mille hommes== (*2 Samuel* 10:6). Ils se rangent dans la campagne, pendant que ceux de [[ʿAmmon|ʿAmmōn]] gardent la porte de la ville (*2 Samuel* 10:8). [[Yoʾav|Yōʾāv]] se trouve pris entre les deux. Il attaque d'abord ceux d'[[ʾAram|ʾĂřām]], et ils s'enfuient (*2 Samuel* 10:13).
 
 ## Un royaume resté au milieu
 
-Bien avant, [[Yisraʾel|Yisřāʾél]] avait pris les terres autour de Maʿăkhāh. Mais il n'en avait pas chassé les gens. Le royaume de [[Geshur|Gəshūř]] et celui de Maʿăkhāh, dit le texte, habitent « *au milieu de* [[Yisraʾel|Yisřāʾél]] *jusqu'à ce jour* » (*Josué* 13:13).
+Bien avant, [[Yisraʾel|YisřāʾÉl]] avait pris les terres autour de Maʿăkhāh. Mais il n'en avait pas chassé les gens. Le royaume de [[Geshur|Gəshūř]] et celui de Maʿăkhāh, dit le texte, habitent « *au milieu de* [[Yisraʾel|YisřāʾÉl]] *jusqu'à ce jour* » (*Josué* 13:13).
 
 Un homme de Maʿăkhāh est appelé « le Maʿăkhāthī ». Un des guerriers de [[Dawid|Dāwid]] vient d'une famille de là-bas (*2 Samuel* 23:34).
 
@@ -39,3 +39,5 @@ Le peuple : [[ʾAram|ʾĂřām]]. Le royaume voisin : [[Geshur|Gəshūř]]. La m
 — · מַעֲכָה
 
 Le numéro 4601 sert aussi aux personnes qui portent ce nom.
+
+Nature : lieu

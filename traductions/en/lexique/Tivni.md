@@ -12,7 +12,7 @@
 
 ## Half of a people
 
-[[Zimri-melekh-pendant-sept-jours|Zimřī]] has died in the burning of the palace. The army has already chosen [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]. But [[Yisraʾel|Yisřāʾél]] splits in two: “*half of the people followed Tivnī, son of [[Ginat|Gīnath]], to make him reign*” (*1 Kings* 16:21).
+[[Zimri-melekh-pendant-sept-jours|Zimřī]] has died in the burning of the palace. The army has already chosen [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]. But [[Yisraʾel|YisřāʾÉl]] splits in two: “*half of the people followed Tivnī, son of [[Ginat|Gīnath]], to make him reign*” (*1 Kings* 16:21).
 
 [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]'s party is the stronger one in the end. “*Tivnī died, and [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] reigned*” (*1 Kings* 16:22). The text does not say how he died. It does not count him among the **məlākhīm**.
 
@@ -29,3 +29,5 @@ House: [[Ginat|Gīnath]], the father.
 ## Source
 
 8402 · תִּבְנִי
+
+Nature : personne

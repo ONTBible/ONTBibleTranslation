@@ -15,7 +15,7 @@
 
 [[Binyamin|Binyāmin]]（ビンヤーミン）の一覧は、[[Givʿon|Givʿōn]]（ギヴʿオーン）を開いた人の息子たちの名を挙げ、それからこう続けます。「*そしてMiqlōth（ミʿㇰロ゚ーㇲ゚）は[[Shimʾah-fils-de-Miqlot|Shimʾāh]]（シㇺアー）をもうけた*」（*歴代誌上* 8:32）。このMiqlōth（ミʿㇰロ゚ーㇲ゚）がどこから出てきたのかは分かりません。それまで紹介されていないからです。
 
-次の章が、同じ一覧をもう一度取り上げます。そこでは彼の名は、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の息子たちの終わり、[[Zekher|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の後に、ちゃんとあります（*歴代誌上* 9:37）。おそらく写し手が、一つ目の箇所で飛ばしたのでしょう。
+次の章が、同じ一覧をもう一度取り上げます。そこでは彼の名は、[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の息子たちの終わり、[[Zekher|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の後に、ちゃんとあります（*歴代誌上* 9:37）。おそらく写し手が、一つ目の箇所で飛ばしたのでしょう。
 
 ## Givʿōn（ギヴʿオーン）とYəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）の間で
 
@@ -25,7 +25,7 @@ Miqlōth（ミʿㇰロ゚ーㇲ゚）の息子で知られているのは一人�
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）。
 
 兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）。
 
@@ -49,3 +49,5 @@ Miqlōth（ミʿㇰロ゚ーㇲ゚）の息子で知られているのは一人�
 — · מִקְלוֹת
 
 この名を持つ人は何人もいます。4732番は、その全員に共通の番号です。
+
+Nature : personne

@@ -24,3 +24,5 @@
 ## Source
 
 7630 · שֹׁבָי
+
+Nature : personne

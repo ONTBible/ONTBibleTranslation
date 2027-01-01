@@ -1,4 +1,4 @@
-# ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子
+# ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂzařyāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
+（*ʿĂzařYāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
 
 ## Dāwid（达¯威德）的长矛
 
-帮助 [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）的五个首领里，有两个都叫 ʿĂzařyāhū（亚˘扎尔雅¯胡¯）。要靠父亲来分：[[ʿAzaryahu-fils-de-Yeroḥam|前一个]]是 [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]（耶啰海¯姆）的儿子，这一个是 [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]]（俄¯韦德）的儿子（*历代志下* 23:1）。
+帮助 [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）的五个首领里，有两个都叫 ʿĂzařYāhū（亚˘扎尔雅¯胡¯）。要靠父亲来分：[[ʿAzaryahu-fils-de-Yeroḥam|前一个]]是 [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]（耶啰海¯姆）的儿子，这一个是 [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]]（俄¯韦德）的儿子（*历代志下* 23:1）。
 
 到了那一天，**kohén**（科亥恩） [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）把存放在圣殿里的兵器交给这些首领：长矛和盾牌，“***mèlèkh**（麦列赫） [[Dawid|Dāwid]]（达¯威德）的*”（*历代志下* 23:9）。七岁的男孩 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）被立为 **mèlèkh**（麦列赫）的时候，保护他的就是这些兵器。
 
@@ -27,14 +27,14 @@
 
 另有八个人也叫这个名字。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhallèlʾél（耶哈勒列勒埃勒）的儿子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yōʾél（约¯埃勒）的父亲]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），YəhallèlʾÉl（耶哈勒列勒埃勒）的儿子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），YōʾÉl（约¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · עֲזַרְיָהוּ
 
 叫这个名字的不止一个人；编号 5838 是他们共用的。
+
+Nature : personne

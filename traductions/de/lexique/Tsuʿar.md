@@ -21,13 +21,13 @@ Für Tsūʿāř gibt die Bibel keine Erklärung.
 
 ## Zusammen mit seinem Sohn genannt
 
-Er ist aus dem Stamm [[Yissakhar|Yissākhāř]]. Sein Name kommt in *Numeri* fünfmal vor, und jedes Mal hinter dem von [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], seinem Sohn: als man die Männer zählt, als man das Lager ordnet, zweimal am Tag der Gabe, dann beim Aufbruch vom [[Sinai|Sīnay]].
+Er ist aus dem Stamm [[Yissakhar|Yissākhāř]]. Sein Name kommt in *Numeri* fünfmal vor, und jedes Mal hinter dem von [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl]], seinem Sohn: als man die Männer zählt, als man das Lager ordnet, zweimal am Tag der Gabe, dann beim Aufbruch vom [[Sinai|Sīnay]].
 
-Rund zehn Männer in der Bibel heißen Nəthanʾél. „*Sohn von Tsūʿāř*“ genügt, um zu sagen, von welchem die Rede ist.
+Rund zehn Männer in der Bibel heißen NəthanʾÉl. „*Sohn von Tsūʿāř*“ genügt, um zu sagen, von welchem die Rede ist.
 
 ## Siehe auch
 
-Der Sohn: [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
+Der Sohn: [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl]].
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Der Sohn: [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
 ## Source
 
 6686 · צוּעָר
+
+Nature : personne

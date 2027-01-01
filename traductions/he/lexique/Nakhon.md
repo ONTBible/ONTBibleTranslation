@@ -26,3 +26,5 @@
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

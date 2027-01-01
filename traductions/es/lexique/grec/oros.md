@@ -29,7 +29,7 @@ Otras veces no se da ningún nombre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «*sube 
 
 Un monte es lo que nadie mueve de su sitio. Por eso la imagen sirve para lo imposible. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*Si tengo toda la confianza, hasta el punto de mover* orē, *pero no tengo amor, no soy nada*» (*1 Corintios* 13:2).
 
-En [[Yeshaʿyahu|Yəshaʿyāhū]], son los montes los que se inclinan. [[Loukas|Lūqās]] lo cita a propósito de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: «*todo* oros *y toda colina serán rebajados*» (*Lucas* 3:5), para abrirle un camino a **YHWH**.
+En [[Yeshaʿyahu|YəshaʿYāhū]], son los montes los que se inclinan. [[Loukas|Lūqās]] lo cita a propósito de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: «*todo* oros *y toda colina serán rebajados*» (*Lucas* 3:5), para abrirle un camino a **YHWH**.
 
 ## Cómo lo sabemos
 

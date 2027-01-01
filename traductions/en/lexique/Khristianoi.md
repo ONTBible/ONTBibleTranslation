@@ -45,3 +45,5 @@ The one whose name they bear: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The city: [[An
 ## Source
 
 G5546 · Χριστιανός
+
+Nature : peuple

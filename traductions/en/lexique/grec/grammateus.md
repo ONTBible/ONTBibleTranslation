@@ -14,13 +14,13 @@ In [[Efesos]], the crowd has been shouting for two hours. A man calms it and beg
 
 ### The soféř and the shotéř
 
-Almost everywhere else here, the *grammateus* is a man of [[Yisraʾel|Yisřāʾél]], and the usual translation is “scribe”. The Septuagint, the Greek translation of the Hebrew Bible, had prepared this meaning. It uses the word 24 times out of 42 for (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), the secretary. The *soféř* may serve a king. He may also serve a text: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is “*a* soféř *skilled in the* Tōřāh *of* [[Mosheh|Moshèh]]” (*Ezra* 7:6).
+Almost everywhere else here, the *grammateus* is a man of [[Yisraʾel|YisřāʾÉl]], and the usual translation is “scribe”. The Septuagint, the Greek translation of the Hebrew Bible, had prepared this meaning. It uses the word 24 times out of 42 for (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), the secretary. The *soféř* may serve a king. He may also serve a text: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is “*a* soféř *skilled in the* Tōřāh *of* [[Mosheh|Moshèh]]” (*Ezra* 7:6).
 
 Eleven other times, the Hebrew has *shotéř*, an official over the people. Before a battle, these are the ones who speak to the men and send home the one who has just built his house (*Deuteronomy* 20:5). ==So beneath the Greek scribe there are two Hebrew trades.==
 
 ### The ones people consult
 
-[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] wants to know where the Anointed One is to be born: he gathers the chief **kohănīm** and the *grammateis* of the people (*Matthew* 2:4). The disciples cite what the *grammateis* say about the coming of [[ʾEliyyahu|ʾÉliyyāhū]] (*Mark* 9:11). The word “scribe” makes you think of a copyist. These men are above all experts in the *Tōřāh*, and they teach.
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] wants to know where the Anointed One is to be born: he gathers the chief **kohănīm** and the *grammateis* of the people (*Matthew* 2:4). The disciples cite what the *grammateis* say about the coming of [[ʾEliyyahu|ʾÉliYYāhū]] (*Mark* 9:11). The word “scribe” makes you think of a copyist. These men are above all experts in the *Tōřāh*, and they teach.
 
 The crowd compares. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] teaches “*as one who has authority, and not like the* grammateis” (*Mark* 1:22).
 

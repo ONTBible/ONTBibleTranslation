@@ -35,3 +35,5 @@ We do not know. The story needs it to be fairly near the [[Qishon|Qīshōn]]. Tw
 ## Source
 
 2800 · חֲרֹשֶׁת הַגּוֹיִם
+
+Nature : lieu

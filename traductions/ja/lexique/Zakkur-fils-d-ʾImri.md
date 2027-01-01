@@ -27,9 +27,9 @@
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、MattanYāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、YaʿăziYYāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、ḤammūʾÉl（ʿハㇺムーエーㇽ゚）の息子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
@@ -44,3 +44,5 @@
 — · זַכּוּר
 
 この名を持つ人は何人もいます。2139番は、その全員に共通の番号です。
+
+Nature : personne

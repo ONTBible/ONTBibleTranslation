@@ -17,7 +17,7 @@ El adjetivo lo mide todo: el tamaño, la cantidad, la importancia. Mide también
 
 ### El pequeño de la familia
 
-La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra para *qātān* y su forma vecina *qāton* 32 de las 46 veces: (*qātān* / קָטָן | *mikros* / μικρός). El hebreo llama así al pequeño, y también ==al más joven==. Cuando [[Shemuʾel|Shəmūʾél]] le pregunta a [[Yishai|Yishay]] si están todos sus hijos, el padre responde: «*Todavía queda el* qātān, *y mira, está pastoreando el rebaño*» (*1 Samuel* 16:11). Es [[Dawid|Dāwid]].
+La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra para *qātān* y su forma vecina *qāton* 32 de las 46 veces: (*qātān* / קָטָן | *mikros* / μικρός). El hebreo llama así al pequeño, y también ==al más joven==. Cuando [[Shemuʾel|ShəmūʾÉl]] le pregunta a [[Yishai|Yishay]] si están todos sus hijos, el padre responde: «*Todavía queda el* qātān, *y mira, está pastoreando el rebaño*» (*1 Samuel* 16:11). Es [[Dawid|Dāwid]].
 
 ### Esos pequeños
 

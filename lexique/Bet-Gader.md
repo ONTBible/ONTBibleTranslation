@@ -17,7 +17,7 @@ Une liste de [[Yehudah|Yəhūdāh]] range des villages comme des enfants. [[Shov
 
 Père veut sans doute dire ici : celui dont viennent les habitants, ou celui qui a fondé le lieu.
 
-On ne sait pas où était Béth Gādéř. On a pensé à [[Geder|Gèdèř]], dont le roi est nommé parmi ceux que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a battus (*Josué* 12:13). Rien ne le prouve.
+On ne sait pas où était Béth Gādéř. On a pensé à [[Geder|Gèdèř]], dont [[Le-roi-de-Geder|le roi]] est nommé parmi ceux que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a battus (*Josué* 12:13). Rien ne le prouve.
 
 ## D'où nous le savons
 
@@ -28,3 +28,5 @@ On ne sait pas où était Béth Gādéř. On a pensé à [[Geder|Gèdèř]], don
 ## Source
 
 1013 · בֵּית גָּדֵר
+
+Nature : lieu

@@ -35,3 +35,5 @@ Der König: [[ʾAryokh|ʾAřyōkh]]. Seine Verbündeten kommen aus [[Shinʿar|Sh
 ## Source
 
 495 · אֶלָּסָר
+
+Nature : lieu

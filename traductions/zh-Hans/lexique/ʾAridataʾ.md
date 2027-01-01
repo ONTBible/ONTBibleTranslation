@@ -33,3 +33,5 @@
 ## Source
 
 743 · אֲרִידָתָא
+
+Nature : personne

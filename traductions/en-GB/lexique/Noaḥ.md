@@ -79,3 +79,5 @@ Where the *tévāh* settles: [[ʾĂřāřāt]].
 
 5146 · נֹחַ
 G3575 · Νῶε
+
+Nature : personne

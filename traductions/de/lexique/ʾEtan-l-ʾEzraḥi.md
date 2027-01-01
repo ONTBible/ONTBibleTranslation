@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · אֵיתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 387 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿAmmīʾél（ʿアㇺミーエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子
+# ʿAmmīʾÉl（ʿアㇺミーエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子
 
 ## 発音
 
@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿAmmīʾél* / עַמִּיאֵל)（ʿアㇺミーエーㇽ゚）は「神はわたしの身内である」という意味です。
+(*ʿAmmīʾÉl* / עַמִּיאֵל)（ʿアㇺミーエーㇽ゚）は「神はわたしの身内である」という意味です。
 
 ## 六番目の息子
 
@@ -20,14 +20,14 @@
 
 家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél（ʿアㇺミーエーㇽ゚）、Gəmallī（ゲ˘マッリ゚ー）の息子]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél（ʿアㇺミーエーㇽ゚）、Mākhīř（マーッヒーㇽ）の父]]
+- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl（ʿアㇺミーエーㇽ゚）、Gəmallī（ゲ˘マッリ゚ー）の息子]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl（ʿアㇺミーエーㇽ゚）、Mākhīř（マーッヒーㇽ）の父]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · עַמִּיאֵל
 
 この名を持つ人は何人もいます。5988番は、その全員に共通の番号です。
+
+Nature : personne

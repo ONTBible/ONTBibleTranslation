@@ -32,3 +32,5 @@ Une autre personne le porte.
 ## Source
 
 5151 · נַחוּם
+
+Nature : personne

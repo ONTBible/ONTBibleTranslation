@@ -30,3 +30,5 @@ Die Brüder: [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]] u
 ## Source
 
 593 · אֲנִיעָם
+
+Nature : personne

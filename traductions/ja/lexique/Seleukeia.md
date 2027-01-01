@@ -35,3 +35,5 @@ Seleukeiaは[[Antiokheia-de-Syrie|Antiokheia]]（アンティオッヘイア′�
 ## Source
 
 G4581 · Σελεύκεια
+
+Nature : lieu

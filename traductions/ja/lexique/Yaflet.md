@@ -39,3 +39,5 @@ Yaflét（ヤㇷレ゚ーㇳ）は、[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（�
 ## Source
 
 3310 · יַפְלֵט
+
+Nature : personne

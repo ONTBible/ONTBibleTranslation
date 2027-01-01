@@ -13,7 +13,7 @@
 
 ## «No hijos, sino hijas»
 
-Shéshān desciende de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], en la tribu de [[Yehudah|Yəhūdāh]]. Una primera frase le da un descendiente, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Crónicas* 2:31). Otra precisa: «*Shéshān no tuvo hijos, sino hijas*» (*1 Crónicas* 2:34). [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] es, pues, probablemente una hija.
+Shéshān desciende de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], en la tribu de [[Yehudah|Yəhūdāh]]. Una primera frase le da un descendiente, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Crónicas* 2:31). Otra precisa: «*Shéshān no tuvo hijos, sino hijas*» (*1 Crónicas* 2:34). [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] es, pues, probablemente una hija.
 
 En ese mundo, la tierra y el nombre pasan por los hijos varones. Sin varón, la familia corre el riesgo de desaparecer.
 
@@ -38,3 +38,5 @@ Su hija: [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]].
 ## Source
 
 8348 · שֵׁשָׁן
+
+Nature : personne

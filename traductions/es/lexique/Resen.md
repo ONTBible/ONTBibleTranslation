@@ -39,3 +39,5 @@ El constructor, en una de las dos lecturas: [[Nimrod|Nimřod]].
 ## Source
 
 7449 · רֶסֶן
+
+Nature : lieu

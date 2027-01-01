@@ -13,9 +13,9 @@
 
 (*Yəřoḥām* / יְרֹחָם). El nombre es un deseo: «que tengan piedad de él», que encuentre ternura.
 
-## El abuelo de Shəmūʾél
+## El abuelo de ShəmūʾÉl
 
-Yəřoḥām es el padre de [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. El primer versículo del libro lo nombra para situar a esta familia de la montaña de [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). Tiene, pues, por nieto a [[Shemuʾel|Shəmūʾél]], el hombre que derramará el aceite sobre la cabeza de los dos primeros reyes de [[Yisraʾel|Yisřāʾél]]. El relato no dice si vivió lo bastante para conocerlo.
+Yəřoḥām es el padre de [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. El primer versículo del libro lo nombra para situar a esta familia de la montaña de [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). Tiene, pues, por nieto a [[Shemuʾel|ShəmūʾÉl]], el hombre que derramará el aceite sobre la cabeza de los dos primeros reyes de [[Yisraʾel|YisřāʾÉl]]. El relato no dice si vivió lo bastante para conocerlo.
 
 ## El único nombre que no se mueve
 
@@ -35,10 +35,10 @@ Otras seis personas lo llevan.
 
 - [[Yeroḥam-de-Gedor|Yəřoḥām de Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, hijo de Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, hijo de PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, padre de Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, padre de Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, padre de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, padre de YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras seis personas lo llevan.
 — · יְרֹחָם
 
 Varias personas llevan este nombre; el número 3395 es el de todas ellas.
+
+Nature : personne

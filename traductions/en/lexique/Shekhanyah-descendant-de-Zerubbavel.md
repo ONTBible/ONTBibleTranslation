@@ -1,4 +1,4 @@
-# Shəkhanyāh, descendant of Zəřubbāvèl
+# ShəkhanYāh, descendant of Zəřubbāvèl
 
 ## Pronunciation
 
@@ -12,30 +12,30 @@
 
 ## The **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה). The name means “**YHWH** has taken up his dwelling”, he has come to live there. It ends with *Yāh*, a short form of **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה). The name means “**YHWH** has taken up his dwelling”, he has come to live there. It ends with *Yāh*, a short form of **YHWH**.
 
 ## Through him, the list goes on
 
-The chapter has mentioned four families in a single verse. Three stop there. That of Shəkhanyāh is the only one that is followed: his son [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], then the sons of that son (*1 Chronicles* 3:21-22).
+The chapter has mentioned four families in a single verse. Three stop there. That of ShəkhanYāh is the only one that is followed: his son [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], then the sons of that son (*1 Chronicles* 3:21-22).
 
-When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up from [[Bavel|Bāvèl]], a [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] of the house of [[Dawid|Dāwid]] goes with him. The words “*of the sons of Shəkhanyāh*” come right after his name (*Ezra* 8:2-3). Now our Shəkhanyāh has a grandson called [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]. It may be the same family.
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up from [[Bavel|Bāvèl]], a [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] of the house of [[Dawid|Dāwid]] goes with him. The words “*of the sons of ShəkhanYāh*” come right after his name (*Ezra* 8:2-3). Now our ShəkhanYāh has a grandson called [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]. It may be the same family.
 
 ## See also
 
-House: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], the father.
+House: [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], the father.
 
-Brothers: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]] and [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]].
+Brothers: [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]] and [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]].
 
-Son: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]].
+Son: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, son of ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, son of Yaḥăzīʾél]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, son of Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, named with Pařʿosh]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, son of ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, son of YaḥăzīʾÉl]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, son of YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, named with Pařʿosh]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Four other people bear it.
 — · שְׁכַנְיָה
 
 Several people bear this name; the number 7935 belongs to all of them.
+
+Nature : personne

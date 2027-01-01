@@ -28,3 +28,5 @@
 ## Source
 
 5562 · סַמְגַּר נְבוֹ
+
+Nature : personne

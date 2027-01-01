@@ -16,7 +16,7 @@
 
 ## The stolen child
 
-[[ʿAtalyah|ʿĂthalyāhū]] learns of the death of her son, the **mèlèkh** of [[Yehudah|Yəhūdāh]]. She has the whole royal family killed and takes power.
+[[ʿAtalyah|ʿĂthalYāhū]] learns of the death of her son, the **mèlèkh** of [[Yehudah|Yəhūdāh]]. She has the whole royal family killed and takes power.
 
 Yəhōshèvaʿ is the sister of the dead **mèlèkh**. In the middle of the massacre, she takes a little boy, [[Yoʾash|Yōʾāsh]], and hides him with his nurse in the bedchamber (*2 Kings* 11:2). ==The child stays hidden for six years in the house of **YHWH**.==
 
@@ -24,9 +24,9 @@ Yəhōshèvaʿ is the sister of the dead **mèlèkh**. In the middle of the mass
 
 ## See also
 
-Parents: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], the father, and [[ʿAtalyah|ʿĂthalyāhū]], the mother.
+Parents: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], the father, and [[ʿAtalyah|ʿĂthalYāhū]], the mother.
 
-Brother: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāhū]].
+Brother: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāhū]].
 
 **ʾīsh**: [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 
@@ -38,3 +38,5 @@ Brother: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāhū]].
 ## Source
 
 3089 · יְהוֹשֶׁבַע
+
+Nature : personne

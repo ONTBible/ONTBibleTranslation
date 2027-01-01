@@ -1,4 +1,4 @@
-# Bévay, chef du peuple sous Nəḥèmyāh
+# Bévay, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -21,7 +21,7 @@ La famille [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] était rent
 Deux autres personnes le portent.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, ancêtre d'une famille du premier retour]]
-- [[Bevay-pere-de-Zekharyah|Bévay, père de Zəkhařyāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, père de ZəkhařYāh]]
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · בֵּבַי
 
 Plusieurs personnes portent ce nom ; le numéro 893 est le leur à toutes.
+
+Nature : personne

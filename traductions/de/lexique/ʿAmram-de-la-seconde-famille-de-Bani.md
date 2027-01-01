@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · עַמְרָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 6019 gehört ihnen allen.
+
+Nature : personne

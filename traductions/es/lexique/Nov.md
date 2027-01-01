@@ -26,9 +26,9 @@ Ochenta y cinco **kohănīm** mueren ese día. Luego la ciudad entera es pasada 
 
 ## A la vista de Yəřūshālayim
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] describe un ejército que baja del septentrión, aldea tras aldea. Nov es su último alto. Desde allí, el enemigo agita la mano contra la montaña de [[Tsiyyon|Tsiyyōn]] (*Isaías* 10:32). Si es de verdad la ciudad de los **kohănīm**, estaba, pues, muy cerca, en una altura desde la que se ve [[Yerushalayim|Yəřūshālayim]]. No se ha encontrado el lugar con certeza.
+[[Yeshaʿyahu|YəshaʿYāhū]] describe un ejército que baja del septentrión, aldea tras aldea. Nov es su último alto. Desde allí, el enemigo agita la mano contra la montaña de [[Tsiyyon|Tsiyyōn]] (*Isaías* 10:32). Si es de verdad la ciudad de los **kohănīm**, estaba, pues, muy cerca, en una altura desde la que se ve [[Yerushalayim|Yəřūshālayim]]. No se ha encontrado el lugar con certeza.
 
-Después del exilio, gente de [[Binyamin|Binyāmin]] vive allí, entre [[ʿAnatot|ʿĂnāthōth]] y [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]] (*Nehemías* 11:32).
+Después del exilio, gente de [[Binyamin|Binyāmin]] vive allí, entre [[ʿAnatot|ʿĂnāthōth]] y [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]] (*Nehemías* 11:32).
 
 ## Ver también
 
@@ -43,3 +43,5 @@ El que acoge: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]. El que denu
 ## Source
 
 5011 · נֹב
+
+Nature : lieu

@@ -28,3 +28,5 @@ Le roi leur demande ce que dit la loi (*Esther* 1:15). On attendrait la réponse
 ## Source
 
 3771 · כַּרְשְׁנָא
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 (*kathoti* / καθότι) comes from *kath' ho ti*, “according to what”. At first it gave a measure: “to the extent that, as much as”. The first disciples sell their goods and share them among all, “kathoti *anyone had need*” (*Acts of the Apostles* 2:45).
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly where the Hebrew has *ʾăshèř*, 41 times out of 52. You read it of the sons of [[Yisraʾel|Yisřāʾél]] in [[Mitsrayim|Mitsřayim]]: the more they were oppressed, the more numerous they became (*Exodus* 1:12).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly where the Hebrew has *ʾăshèř*, 41 times out of 52. You read it of the sons of [[Yisraʾel|YisřāʾÉl]] in [[Mitsrayim|Mitsřayim]]: the more they were oppressed, the more numerous they became (*Exodus* 1:12).
 
 ### Because
 

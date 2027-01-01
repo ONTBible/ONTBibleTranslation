@@ -34,3 +34,5 @@ L'intendant : [[Ben-Deqer|Bèn-Dèqèř]]. Les autres villes : [[Maqats|Māqats]
 ## Source
 
 358 · אֵילוֹן בֵּית חָנָן
+
+Nature : lieu

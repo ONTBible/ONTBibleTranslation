@@ -13,7 +13,7 @@
 
 ## 名高い村の名
 
-ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）は、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の九人の息子の八番目です（*歴代誌上* 7:8）。同じ名の町が、彼の部族[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。何百年も後、そこに**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が生まれ、**YHWH**の言葉を運びます（*エレミヤ書* 1:1）。
+ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）は、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）の九人の息子の八番目です（*歴代誌上* 7:8）。同じ名の町が、彼の部族[[Binyamin|Binyāmin]]（ビンヤーミン）の地にあります。何百年も後、そこに**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）が生まれ、**YHWH**の言葉を運びます（*エレミヤ書* 1:1）。
 
 町がこの人の名を取ったのでしょうか。それとも、彼の家族が町の名を取ったのでしょうか。本文は説明していません。
 
@@ -21,13 +21,13 @@
 
 家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
+兄弟：[[Zemirah|Zəmīřāh]]（ゼ˘ミーラー）、[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · עֲנָתוֹת
 
 この名を持つ人は何人もいます。6068番は、その全員に共通の番号です。
+
+Nature : personne

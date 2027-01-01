@@ -44,3 +44,5 @@
 ## Source
 
 1586 · גֹּמֶר
+
+Nature : personne · peuple

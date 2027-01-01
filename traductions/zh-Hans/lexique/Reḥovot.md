@@ -44,3 +44,5 @@
 — · רְחֹבוֹת
 
 编号 7344 也用于 [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]]。
+
+Nature : lieu

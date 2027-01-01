@@ -1,4 +1,4 @@
-# Yəsīmiʾél
+# YəsīmiʾÉl
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Yəsīmiʾél* / יְשִׂימִאֵל). The name means “**ʾÉl** establishes”, **ʾÉl** sets in place. **ʾÉl** is the name of God in the singular.
+(*YəsīmiʾÉl* / יְשִׂימִאֵל). The name means “**ʾÉl** establishes”, **ʾÉl** sets in place. **ʾÉl** is the name of God in the singular.
 
 ## In the valley of Gədoř
 
-Yəsīmiʾél is the next to last of the seven leaders of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] named in *1 Chronicles* 4:36. He is among those who leave their lands with their flocks and settle near [[Gedor-ville-de-Yehudah|Gədoř]].
+YəsīmiʾÉl is the next to last of the seven leaders of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] named in *1 Chronicles* 4:36. He is among those who leave their lands with their flocks and settle near [[Gedor-ville-de-Yehudah|Gədoř]].
 
 The people who lived there before them were of the family of [[Ḥam|Ḥām]], one of the sons of [[Noaḥ]] (*1 Chronicles* 4:40). The text says plainly that they were wiped out. The clans of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lived there in their place, “*because there was pasture there for their sheep and goats*” (*1 Chronicles* 4:41).
 
@@ -26,3 +26,5 @@ The people who lived there before them were of the family of [[Ḥam|Ḥām]], o
 ## Source
 
 3450 · יְשִׂימִאֵל
+
+Nature : personne

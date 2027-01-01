@@ -37,3 +37,5 @@
 ## Source
 
 8026 · שָׁלֶף
+
+Nature : personne · peuple

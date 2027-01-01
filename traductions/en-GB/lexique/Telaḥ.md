@@ -31,3 +31,5 @@ Son: [[Taḥan-fils-de-Telaḥ|Taḥan]].
 ## Source
 
 8520 · תֶּלַח
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Un verbo poco frecuente, (*kharitoō* / χαριτόω), está construido sobre *kharis*, el favor: ==poner a alguien en el favor==, colmarlo de él.
 
-El **malʾākh** [[Gavriʾel|Gavřīʾél]] lo convierte casi en un nombre. Entra donde está [[Miryam-mère-de-Yeshuaʿ|Miřyām]] y le dice: «*Alégrate,* kekharitōmenē, *el Señor está contigo*» (*Lucas* 1:28). La forma indica una cosa ya hecha y que dura: «tú que has recibido el favor». Se dice a menudo «llena de gracia». El griego no habla de estar llena: dice que otro ha actuado para con ella. Las dos primeras palabras se responden al oído, *khaire*, *kekharitōmenē*, y son de la misma familia.
+El **malʾākh** [[Gavriʾel|GavřīʾÉl]] lo convierte casi en un nombre. Entra donde está [[Miryam-mère-de-Yeshuaʿ|Miřyām]] y le dice: «*Alégrate,* kekharitōmenē, *el Señor está contigo*» (*Lucas* 1:28). La forma indica una cosa ya hecha y que dura: «tú que has recibido el favor». Se dice a menudo «llena de gracia». El griego no habla de estar llena: dice que otro ha actuado para con ella. Las dos primeras palabras se responden al oído, *khaire*, *kekharitōmenē*, y son de la misma familia.
 
 El otro uso habla de «nosotros». La carta a los Efesios alaba el favor de **ʾĔlohīm**, «*con que nos* ekharitōsen *en el amado*» (*Efesios* 1:6). El griego pone uno al lado del otro el nombre y el verbo, como si se dijera «el favor con que nos ha favorecido».
 

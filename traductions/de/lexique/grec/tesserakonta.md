@@ -13,7 +13,7 @@
 
 „*Als er* tesserakonta *Tage und* tesserakonta *Nächte gefastet hatte, bekam er Hunger*“ (*Matthäus* 4:2). Die Zahl heißt (*tesserakonta* / τεσσεράκοντα), „vierzig“. *Markus* und *Lukas* zählen für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Wüste dieselben Tage (*Markus* 1:13, *Lukas* 4:2). Nachdem er gelitten hat, zeigt er sich seinen **shəlīḥīm** lebend, „tesserakonta *Tage lang*“ (*Apostelgeschichte* 1:3).
 
-Wer die *Tōřāh* kennt, ist dieser Zahl schon begegnet. Der Regen des **mabbūl** fällt vierzig Tage und vierzig Nächte (*Genesis* 7:12). [[Mosheh|Moshèh]] bleibt ebenso lange auf dem Berg (*Exodus* 24:18), und [[ʾEliyyahu|ʾÉliyyāhū]] wandert ebenso lange bis zum [[Ḥorev|Ḥořév]] (*1. Könige* 19:8). Im Hebräischen steht dort *ʾařbāʿīm* (אַרְבָּעִים). Keine dieser Erzählungen erklärt die Zahl.
+Wer die *Tōřāh* kennt, ist dieser Zahl schon begegnet. Der Regen des **mabbūl** fällt vierzig Tage und vierzig Nächte (*Genesis* 7:12). [[Mosheh|Moshèh]] bleibt ebenso lange auf dem Berg (*Exodus* 24:18), und [[ʾEliyyahu|ʾÉliYYāhū]] wandert ebenso lange bis zum [[Ḥorev|Ḥořév]] (*1. Könige* 19:8). Im Hebräischen steht dort *ʾařbāʿīm* (אַרְבָּעִים). Keine dieser Erzählungen erklärt die Zahl.
 
 ### Vierzig Jahre
 

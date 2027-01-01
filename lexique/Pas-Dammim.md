@@ -34,3 +34,5 @@ Ceux qui s'y battent : [[Dawid|Dāwid]], [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzā�
 6450 · פַּס דַּמִּים
 
 La forme *ʾÈfès Dammīm* a son propre numéro : 658.
+
+Nature : lieu

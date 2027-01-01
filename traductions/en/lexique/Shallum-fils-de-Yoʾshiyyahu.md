@@ -1,4 +1,4 @@
-# Shallūm, son of Yoʾshiyyāhū
+# Shallūm, son of YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -15,17 +15,17 @@
 
 ## The king who will not come back
 
-King [[Yoʾshiyyahu|Yoʾshiyyāhū]] has four sons. Shallūm is the last on the list (*1 Chronicles* 3:15).
+King [[Yoʾshiyyahu|YoʾshiYYāhū]] has four sons. Shallūm is the last on the list (*1 Chronicles* 3:15).
 
-[[Yirmeyahu|Yiřməyāhū]] speaks of him: Shallūm reigned after his father, then he was taken far from the country. “*Weep for the one who goes away, for he will not come back again*” (*Jeremiah* 22:10).
+[[Yirmeyahu|YiřməYāhū]] speaks of him: Shallūm reigned after his father, then he was taken far from the country. “*Weep for the one who goes away, for he will not come back again*” (*Jeremiah* 22:10).
 
 The book of *Kings* tells the same thing about a son called [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. He reigns three months, the king of [[Mitsrayim|Mitsřayim]] takes him away, and he dies there (*2 Kings* 23:31-34). It is probably the same man, under two names. No text says so in so many words.
 
 ## See also
 
-House: [[Yoʾshiyyahu|Yoʾshiyyāhū]], the father.
+House: [[Yoʾshiyyahu|YoʾshiYYāhū]], the father.
 
-Brothers: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Yehoyaqim|Yəhōyāqīm]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
+Brothers: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Yehoyaqim|Yəhōyāqīm]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]].
 
 ## The same name
 
@@ -33,10 +33,10 @@ Twelve other people bear it.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, son of Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, son of Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, gatekeeper married to a foreign woman]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, father of Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, father of MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm of the second family of Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, son of Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, son of Qōřéʾ]]
@@ -55,3 +55,5 @@ Twelve other people bear it.
 — · שַׁלּוּם
 
 Several people bear this name; the number 7967 belongs to all of them.
+
+Nature : personne

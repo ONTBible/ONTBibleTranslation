@@ -1,4 +1,4 @@
-# Nədavyāh
+# NədavYāh
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Nədavyāh* / נְדַבְיָה). The name means “the one whom Yāh moves to act”. *Yāh* is a short form of **YHWH**.
+(*NədavYāh* / נְדַבְיָה). The name means “the one whom Yāh moves to act”. *Yāh* is a short form of **YHWH**.
 
 ## The same verb as for the gifts
 
 The verb hidden in this name, *nādav*, tells of the impulse of someone who gives without being forced. In the desert, it is used for the people whose **řūaḥ** moved them to bring what was needed to make the tent of **YHWH** (*Exodus* 35:21).
 
-Nədavyāh is the last of the six names given after [[Sheʾaltiʾel|Shəʾaltīʾél]], in the house of [[Dawid|Dāwid]], in the time of [[Bavel|Bāvèl]] (*1 Chronicles* 3:18). The list gives him no child, and the Bible does not name him again.
+NədavYāh is the last of the six names given after [[Sheʾaltiʾel|ShəʾaltīʾÉl]], in the house of [[Dawid|Dāwid]], in the time of [[Bavel|Bāvèl]] (*1 Chronicles* 3:18). The list gives him no child, and the Bible does not name him again.
 
 ## See also
 
-House: [[Sheʾaltiʾel|Shəʾaltīʾél]], the father.
+House: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], the father.
 
-Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]] and [[Yehoshamaʿ|Yəhōshāmāʿ]].
+Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]] and [[Yehoshamaʿ|Yəhōshāmāʿ]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [
 ## Source
 
 5072 · נְדַבְיָה
+
+Nature : personne

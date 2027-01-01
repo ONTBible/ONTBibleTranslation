@@ -25,3 +25,5 @@ Am Ende hat [[ʾIyyov|ʾIyyōv]] wieder sieben Söhne und drei Töchter (*Ijob* 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

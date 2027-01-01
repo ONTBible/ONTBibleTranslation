@@ -31,3 +31,5 @@ Sibbəkhay（西卜伯桦伊）是 [[Dawid|Dāwid]]（达¯威德）的 **gibbō
 ## Source
 
 5444 · סִבְּכַי
+
+Nature : personne

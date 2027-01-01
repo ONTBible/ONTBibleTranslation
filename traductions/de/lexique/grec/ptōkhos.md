@@ -19,7 +19,7 @@ Das Griechische hat ein anderes Wort, *penēs*, für den, der arbeitet und von w
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dieses Wort für mehrere hebräische Wörter genommen. Das erste ist (*ʿānī* / עָנִי | *ptōkhos* / πτωχός), der Gebeugte, an 26 von 66 verglichenen Stellen. Dann kommen *dal*, der Arme, 16-mal, und *ʾèvyōn*, der Bedürftige, 10-mal. Das Hebräische macht also Unterschiede, die das Griechische zusammenfasst.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liest aus der Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]] vor. Wer dort spricht, wurde gesalbt, um „*den* ptōkhois *eine gute Nachricht zu verkünden*“ (*Lukas* 4:18). Im Hebräischen steht dort der Plural von **ʿānāw** (*Jesaja* 61:1).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] liest aus der Rolle von [[Yeshaʿyahu|YəshaʿYāhū]] vor. Wer dort spricht, wurde gesalbt, um „*den* ptōkhois *eine gute Nachricht zu verkünden*“ (*Lukas* 4:18). Im Hebräischen steht dort der Plural von **ʿānāw** (*Jesaja* 61:1).
 
 ### Arm durch die řūaḥ
 

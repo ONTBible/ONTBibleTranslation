@@ -34,3 +34,5 @@ Laʿdāh（拉鄂达¯°）是 [[Shelah|Shélāh]]（谢拉¯°）的儿子，[[
 ## Source
 
 3935 · לַעְדָּה
+
+Nature : personne

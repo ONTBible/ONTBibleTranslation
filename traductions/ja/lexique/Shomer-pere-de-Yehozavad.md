@@ -39,3 +39,5 @@ Shoméř（ショメーㇽ）は、[[Yehozavad-fils-de-Shomer|Yəhōzāvād]]（
 — · שֹׁמֵר
 
 この名を持つ人は何人もいます。7763番は、その全員に共通の番号です。
+
+Nature : personne

@@ -49,3 +49,5 @@ Une ville proche : [[ʾAyyalon|ʾAyyālōn]].
 ## Source
 
 6881 · צָרְעָה
+
+Nature : lieu

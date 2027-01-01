@@ -26,3 +26,5 @@ Yəthéth is the third of the eleven chiefs of [[ʾEdom|ʾĔdōm]] named at the 
 ## Source
 
 3509 · יְתֵת
+
+Nature : personne

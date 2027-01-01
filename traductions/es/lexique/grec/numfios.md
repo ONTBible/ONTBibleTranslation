@@ -17,7 +17,7 @@ En una boda, el encargado del banquete prueba el agua hecha vino y manda llamar 
 
 En griego, la palabra también puede designar al yerno. El hebreo *ḥāthān* tiene las mismas dos caras, y la Septuaginta, la traducción griega de la Biblia hebrea, lo muestra: (*ḥāthān* / חָתָן | *numfios* / νυμφίος), en los diez usos comparados, sin excepción.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] hace de ello una imagen. La alegría del *ḥāthān* por la novia es la que **ʾĔlohīm** tendrá por [[Yerushalayim|Yəřūshālayim]] (*Isaías* 62:5).
+[[Yeshaʿyahu|YəshaʿYāhū]] hace de ello una imagen. La alegría del *ḥāthān* por la novia es la que **ʾĔlohīm** tendrá por [[Yerushalayim|Yəřūshālayim]] (*Isaías* 62:5).
 
 ### Aquel a quien esperan
 

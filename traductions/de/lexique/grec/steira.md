@@ -19,7 +19,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 *Lukas* beginnt seine Erzählung auf dieselbe Weise: ein altes Paar ohne Kind, „*weil* [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] steira *war*“ (*Lukas* 1:7). Dann kündigt ein **malʾākh** [[Miryam-mère-de-Yeshuaʿ|Miřyām]] an, dass ihre Verwandte im sechsten Monat ist, „*sie, die man* steira *nennt*“ (*Lukas* 1:36).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] führt [[Yeshaʿyahu|Yəshaʿyāhū]] an: „*Freu dich,* steira, *die du nicht gebierst*“ (*Galater* 4:27).
+[[Shaʾul-de-Tarsos|Shāʾūl]] führt [[Yeshaʿyahu|YəshaʿYāhū]] an: „*Freu dich,* steira, *die du nicht gebierst*“ (*Galater* 4:27).
 
 ## Woher wir das wissen
 

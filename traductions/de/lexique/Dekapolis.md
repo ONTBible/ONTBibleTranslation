@@ -37,3 +37,5 @@ Die, denen er dort begegnet: [[L-homme-des-tombes-de-Gerasa|der Mann aus den Gr�
 G1179 · Δεκάπολις
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

@@ -17,7 +17,7 @@ L'(*ous* / οὖς) est l'oreille. Les Grecs voyaient aussi des oreilles aux cru
 
 ### Entendre pour de bon
 
-La Septante, la traduction grecque de la Bible hébraïque, y met presque toujours (*ʾozèn* / אֹזֶן | *ous* / οὖς) : 136 fois sur 143 emplois comparés. L'oreille peut être là et ne pas entendre. [[Yirmeyahu|Yiřməyāhū]] dit de son peuple : « *leur* ʾozèn *est incirconcise, ils ne peuvent prêter attention* » (*Jérémie* 6:10).
+La Septante, la traduction grecque de la Bible hébraïque, y met presque toujours (*ʾozèn* / אֹזֶן | *ous* / οὖς) : 136 fois sur 143 emplois comparés. L'oreille peut être là et ne pas entendre. [[Yirmeyahu|YiřməYāhū]] dit de son peuple : « *leur* ʾozèn *est incirconcise, ils ne peuvent prêter attention* » (*Jérémie* 6:10).
 
 [[Stefanos]] reprend l'image devant ses juges : « *incirconcis de* **lév** *et d'*ōsin » (*Actes* 7:51). Quelques versets plus loin, ils se bouchent les *ōta* (*Actes* 7:57).
 

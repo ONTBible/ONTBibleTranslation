@@ -23,7 +23,7 @@
 
 家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（别咧赫雅¯°）、[[Ḥasadyah|Ḥăsadyāh]]（海˘萨德雅¯°）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
+兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（别咧赫雅¯°）、[[Ḥasadyah|ḤăsadYāh]]（海˘萨德雅¯°）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 3142 · יוּשַׁב חֶסֶד
+
+Nature : personne

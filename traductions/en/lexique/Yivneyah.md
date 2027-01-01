@@ -1,4 +1,4 @@
-# Yivnəyāh
+# YivnəYāh
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Yivnəyāh* / יִבְנְיָה). The name means “Yāh builds”. *Yāh* is a short form of **YHWH**.
+(*YivnəYāh* / יִבְנְיָה). The name means “Yāh builds”. *Yāh* is a short form of **YHWH**.
 
 ## A name that suits the moment
 
-Yivnəyāh lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. It is the time when the walls and the houses are being raised again. By chance, his name speaks of building. He is the head of a family in the tribe of [[Binyamin|Binyāmin]], and his father is [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Chronicles* 9:8).
+YivnəYāh lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. It is the time when the walls and the houses are being raised again. By chance, his name speaks of building. He is the head of a family in the tribe of [[Binyamin|Binyāmin]], and his father is [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Chronicles* 9:8).
 
-At the end of the same verse, an almost identical name, [[Yivniyyah|Yivniyyāh]], is that of an ancestor of another family.
+At the end of the same verse, an almost identical name, [[Yivniyyah|YivniYYāh]], is that of an ancestor of another family.
 
 ## See also
 
@@ -30,3 +30,5 @@ House: [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]], the father.
 ## Source
 
 2997 · יִבְנְיָה
+
+Nature : personne

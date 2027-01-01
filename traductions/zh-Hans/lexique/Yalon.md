@@ -29,3 +29,5 @@
 ## Source
 
 3210 · יָלוֹן
+
+Nature : personne

@@ -22,7 +22,7 @@ Eine Frau, die ein Kind bekommt, hat Schmerzen. Ist das Kind geboren, „mnēmon
 
 ### Sich erinnern oder erwähnen
 
-Das Verb bedeutet auch „erwähnen“. Als [[Yosef-fils-de-Yaʿaqov|Yōséf]] im Sterben lag, „emnēmoneusen *er den Auszug der Söhne von* [[Yisraʾel|Yisřāʾél]]“ (*Hebräer* 11:22). Er sprach davon, denn geschehen war dieser Auszug noch nicht.
+Das Verb bedeutet auch „erwähnen“. Als [[Yosef-fils-de-Yaʿaqov|Yōséf]] im Sterben lag, „emnēmoneusen *er den Auszug der Söhne von* [[Yisraʾel|YisřāʾÉl]]“ (*Hebräer* 11:22). Er sprach davon, denn geschehen war dieser Auszug noch nicht.
 
 ## Woher wir das wissen
 

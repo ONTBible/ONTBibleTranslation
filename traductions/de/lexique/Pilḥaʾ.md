@@ -26,3 +26,5 @@ Kein anderer Mann der Bibel heißt Pilḥāʾ. Man kennt weder seine Familie noc
 ## Source
 
 6401 · פִּלְחָא
+
+Nature : personne

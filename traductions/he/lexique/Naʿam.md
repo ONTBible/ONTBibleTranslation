@@ -32,3 +32,5 @@
 ## Source
 
 5277 · נָעַם
+
+Nature : personne

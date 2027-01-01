@@ -46,9 +46,9 @@ Das Korpus erinnert noch zweimal an sie: „*Erinnere dich an das, was* **YHWH**
 
 Derselbe **shém**, von anderen getragen: [[Miryam-mère-de-Yeshuaʿ|Miřyām, Mutter von Yéshūaʿ]], [[Miryam-de-Beit-Anyah|Miřyām von Béth-ʿAnyāh]], [[Miryam-de-Migdal|Miřyām von Migdāl]]. Die *Bəsōřōth* nennen noch weitere — die Mutter von Yaʿăqov und Yose (*Markus* 15:40), eine Miřyām am Ort der Hinrichtung (*Johannes* 19:25), die Mutter von [[Markos|Yōḥānān]], den man [[Markos|Mařqūs]] nennt (*Apostelgeschichte* 12:12) —, eine Miřyām wird von [[Shaʾul-de-Tarsos|Shāʾūl]] gegrüßt (*Römer* 16:6), und eine andere steht in einem Stammbaum von [[Yehudah|Yəhūdāh]] (*1. Chronik* 4:17), in einem Vers, der zu dunkel ist, um zu sagen, ob es ein Mann oder eine Frau ist.
 
-Das Haus: [[Moshèh]] und [[ʾAhăřon]], ihre Brüder. [[Ḥur-de-Yehudah|Ḥūř]], den *Yōséf bén Mattithyāhū* (Josephus) zu ihrem Mann macht. Der Ort ihres Todes: [[Qādésh]]. Die bittere Quelle: [[Māřāh]].
+Das Haus: [[Moshèh]] und [[ʾAhăřon]], ihre Brüder. [[Ḥur-de-Yehudah|Ḥūř]], den *Yōséf bén MattithYāhū* (Josephus) zu ihrem Mann macht. Der Ort ihres Todes: [[Qādésh]]. Die bittere Quelle: [[Māřāh]].
 
-Die anderen Frauen, die der hebräische Text *nəvīʾāh* nennt: [[Devorah|Dəvōřāh]] (*Richter* 4:4), [[Ḥuldāh]] (*2. Könige* 22:14), die Frau von [[Yeshaʿyahu|Yəshaʿyāhū]] (*Jesaja* 8:3) und [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]] (*Nehemia* 6:14). **nāvīʾ**, für das, was man sie nennt.
+Die anderen Frauen, die der hebräische Text *nəvīʾāh* nennt: [[Devorah|Dəvōřāh]] (*Richter* 4:4), [[Ḥuldāh]] (*2. Könige* 22:14), die Frau von [[Yeshaʿyahu|YəshaʿYāhū]] (*Jesaja* 8:3) und [[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh]] (*Nehemia* 6:14). **nāvīʾ**, für das, was man sie nennt.
 
 ## Derselbe Name
 
@@ -77,3 +77,5 @@ Sieben weitere Personen tragen ihn.
 Mehrere Personen tragen diesen Namen; die Nummer 4813 gehört ihnen allen.
 
 Von den dreizehn Versen, in denen der hebräische Text diesen Namen schreibt, gehören zwölf ihr; der dreizehnte ist die Miřyām im Stammbaum von Yəhūdāh (*1. Chronik* 4:17). Alle Miřyām teilen sich diese Nummer.
+
+Nature : personne

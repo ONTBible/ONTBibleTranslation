@@ -17,9 +17,9 @@
 
 Die Məʿūnīm leben südlich von [[Kenaʿan|Kənaʿan]], wohl in Zelten. Man sieht sie vor allem dann, wenn man sie angreift.
 
-Zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] suchen Familien von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] Gras für ihre Schafe. Sie finden ein weites, ruhiges Tal. Dort leben Məʿūnīm. Die Leute von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] schlagen die Zelte des Ortes und die Məʿūnīm, die sich dort befinden. Sie lassen sie verschwinden, „*und sie wohnten an ihrer Stelle, denn dort gab es Weide für ihre Schafe*“ (*1. Chronik* 4:41).
+Zur Zeit des **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] suchen Familien von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] Gras für ihre Schafe. Sie finden ein weites, ruhiges Tal. Dort leben Məʿūnīm. Die Leute von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] schlagen die Zelte des Ortes und die Məʿūnīm, die sich dort befinden. Sie lassen sie verschwinden, „*und sie wohnten an ihrer Stelle, denn dort gab es Weide für ihre Schafe*“ (*1. Chronik* 4:41).
 
-Schon vorher hatte der **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]] gegen sie gekämpft, ebenso gegen die [[Pelishtim|Pəlishtīm]] und gegen Araber (*2. Chronik* 26:7).
+Schon vorher hatte der **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]] gegen sie gekämpft, ebenso gegen die [[Pelishtim|Pəlishtīm]] und gegen Araber (*2. Chronik* 26:7).
 
 ## Im Dienst des Tempels
 
@@ -29,7 +29,7 @@ Man hat vorgeschlagen, dass sie von Gefangenen aus diesen Kriegen abstammen, die
 
 ## Siehe auch
 
-Die, die gegen sie kämpfen: [[ʿUzziyyahu|ʿUzziyyāhū]] und [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Die Familie, die bei der Rückkehr unmittelbar vor ihnen genannt wird: [[ʾAsnah|ʾAsnāh]].
+Die, die gegen sie kämpfen: [[ʿUzziyyahu|ʿUzziYYāhū]] und [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Die Familie, die bei der Rückkehr unmittelbar vor ihnen genannt wird: [[ʾAsnah|ʾAsnāh]].
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Die, die gegen sie kämpfen: [[ʿUzziyyahu|ʿUzziyyāhū]] und [[Shimʿon-fils-d
 ## Source
 
 4586 · מְעוּנִים
+
+Nature : peuple

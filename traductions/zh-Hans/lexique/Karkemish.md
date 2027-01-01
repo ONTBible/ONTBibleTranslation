@@ -20,7 +20,7 @@
 
 ## 一位王，死在一场和他无关的仗里
 
-[[Mitsrayim|Mitsřayim]]（米茨喇易姆）王 [[Nekho|Nəkhō]]（讷霍¯）上到 Kařkəmīsh（卡尔柯米¯什）去打仗。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）王 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）拦住他的路。[[Nekho|Nəkhō]]（讷霍¯）派人告诉他，自己不是来打他的。[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）不听。在 [[Megiddo|Məgiddō]]（默吉德多¯），弓箭手射中了他。人们把他送回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），他就死了（*历代志下* 35:20-24）。
+[[Mitsrayim|Mitsřayim]]（米茨喇易姆）王 [[Nekho|Nəkhō]]（讷霍¯）上到 Kařkəmīsh（卡尔柯米¯什）去打仗。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）王 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）拦住他的路。[[Nekho|Nəkhō]]（讷霍¯）派人告诉他，自己不是来打他的。[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）不听。在 [[Megiddo|Məgiddō]]（默吉德多¯），弓箭手射中了他。人们把他送回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），他就死了（*历代志下* 35:20-24）。
 
 过了几年，[[Nekho|Nəkhō]]（讷霍¯）的军队还在大河边上。[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）第四年，[[Nevukhadnettsar|Nəvūkhadřèʾtstsař]]（讷武¯桦德咧′茨察尔）“*在 Kařkəmīsh*（卡尔柯米¯什）”把它击溃（*耶利米书* 46:2）。==那一天，这片土地换了主人。== 不久，[[Bavel|Bāvèl]]（巴¯苇勒）的军队就要来到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城下。
 
@@ -38,3 +38,5 @@
 ## Source
 
 3751 · כַּרְכְּמִישׁ
+
+Nature : lieu

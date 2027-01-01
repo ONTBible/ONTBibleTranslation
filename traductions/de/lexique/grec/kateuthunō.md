@@ -11,7 +11,7 @@
 
 Kühe ziehen einen Wagen, und sie gehen geradeaus auf der Straße nach [[Bet-Shemesh|Béth Shèmèsh]], ohne nach rechts oder links abzubiegen. Das ist die Szene von *1. Samuel* 6:12, und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort unser Verb: (*kateuthunō* / κατευθύνω), geradeaus gehen, gerade machen, lenken. Man hört darin *euthus*, „gerade“. Die Griechen sagen es von einem Schiff, das man steuert.
 
-Im Neuen Testament hält immer ein anderer das Steuer. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] besingt das Licht, das kommt, „*um unsere Füße auf einen Weg des* **shālōm** *zu lenken*“ (*Lukas* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] möchte die Thessalonicher wiedersehen, und er bittet darum, dass **ʾĔlohīm** und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*unseren Weg zu euch lenken*“ (*1. Thessalonicher* 3:11).
+Im Neuen Testament hält immer ein anderer das Steuer. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] besingt das Licht, das kommt, „*um unsere Füße auf einen Weg des* **shālōm** *zu lenken*“ (*Lukas* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] möchte die Thessalonicher wiedersehen, und er bittet darum, dass **ʾĔlohīm** und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*unseren Weg zu euch lenken*“ (*1. Thessalonicher* 3:11).
 
 Beim dritten Mal sind es keine Füße mehr: „*Der Herr lenke eure* **lév** *zur Liebe* von **ʾĔlohīm**“ (*2. Thessalonicher* 3:5).
 

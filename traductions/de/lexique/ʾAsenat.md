@@ -23,7 +23,7 @@ Sie kommt aus einem bedeutenden Haus: Ihr Vater ist **kohén** der Stadt [[ʾOn-
 
 ʾĀsənath bringt zwei Jungen zur Welt, „*bevor das Jahr der Hungersnot kommt*“ (*Genesis* 41:50). [[Yosef-fils-de-Yaʿaqov|Yōséf]] ist es, der ihre Namen wählt. Der ältere, [[Menashsheh-fils-de-Yosef|Mənashshèh]], hat ihn seinen Kummer vergessen lassen. Der zweite, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], sagt, dass er im Land seines Unglücks Frucht getragen hat.
 
-==So stammen zwei Stämme von [[Yisraʾel|Yisřāʾél]] von einer Frau aus [[Mitsrayim|Mitsřayim]] ab.== Als auch die Familie von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ankommt, nennt die Liste noch einmal ʾĀsənath und ihren Vater (*Genesis* 46:20).
+==So stammen zwei Stämme von [[Yisraʾel|YisřāʾÉl]] von einer Frau aus [[Mitsrayim|Mitsřayim]] ab.== Als auch die Familie von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ankommt, nennt die Liste noch einmal ʾĀsənath und ihren Vater (*Genesis* 46:20).
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Die Kinder: [[Menashsheh-fils-de-Yosef|Mənashshèh]] und [[ʾEfrayim-fils-de-Yo
 ## Source
 
 621 · אָסְנַת
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mīkhāyāhū
+# MīkhāYāhū
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Mīkhāyāhū* / מִיכָיָהוּ) ist eine Frage: „wer ist wie Yāhū?“ *Yāhū* ist eine Kurzform von **YHWH**.
+(*MīkhāYāhū* / מִיכָיָהוּ) ist eine Frage: „wer ist wie Yāhū?“ *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Der fünfte Gesandte
 
-Mīkhāyāhū ist der letzte der fünf **sāřīm**, der Vorsteher, die [[Yehoshafat|Yəhōshāfāt]] zum Lehren in die Städte schickt (*2. Chronik* 17:7). Derselbe König wird später einem anderen [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] begegnen, einem **nāvīʾ**, der ein Unglück ankündigt, das der König von [[Yisraʾel|Yisřāʾél]] nicht hören wollte (*1. Könige* 22:17). Die beiden Namen sind fast gleich, aber es sind nicht dieselben Männer. Dieser hier dient dem König in dessen eigenem Reich.
+MīkhāYāhū ist der letzte der fünf **sāřīm**, der Vorsteher, die [[Yehoshafat|Yəhōshāfāt]] zum Lehren in die Städte schickt (*2. Chronik* 17:7). Derselbe König wird später einem anderen [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] begegnen, einem **nāvīʾ**, der ein Unglück ankündigt, das der König von [[Yisraʾel|YisřāʾÉl]] nicht hören wollte (*1. Könige* 22:17). Die beiden Namen sind fast gleich, aber es sind nicht dieselben Männer. Dieser hier dient dem König in dessen eigenem Reich.
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Mīkhāyāhū ist der letzte der fünf **sāřīm**, der Vorsteher, die [[Yehosh
 — · מִיכָיָהוּ
 
 Die Nummer 4322 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

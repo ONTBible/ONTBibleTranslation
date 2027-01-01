@@ -14,22 +14,22 @@
 
 ## Le même nom qu'un roi
 
-[[Yehuʾ|Un roi de Yisřāʾél]] s'appelle Yéhūʾ. Il est connu pour conduire son char comme un fou (*2 Rois* 9:20). Celui-ci n'a pas de char et pas d'histoire.
+[[Yehuʾ|Un roi de YisřāʾÉl]] s'appelle Yéhūʾ. Il est connu pour conduire son char comme un fou (*2 Rois* 9:20). Celui-ci n'a pas de char et pas d'histoire.
 
-Il est le fils d'[[ʿOved-fils-d-ʾEflal|ʿŌvéd]] et le père d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], dans une famille de Yəhūdāh (*1 Chroniques* 2:38). Son nom et celui de son fils parlent tous deux de **YHWH**. Jusque-là, aucun nom de cette lignée ne le faisait depuis ʿAttay.
+Il est le fils d'[[ʿOved-fils-d-ʾEflal|ʿŌvéd]] et le père d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]], dans une famille de Yəhūdāh (*1 Chroniques* 2:38). Son nom et celui de son fils parlent tous deux de **YHWH**. Jusque-là, aucun nom de cette lignée ne le faisait depuis ʿAttay.
 
 ## Voir aussi
 
 Sa maison : [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] son père.
 
-Son fils : [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]].
+Son fils : [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ de ʿĂnāthōth]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, fils de Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, fils de YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, fils de Yəhōshāfāt]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ fils de Ḥănānī]]
 
@@ -45,3 +45,5 @@ Quatre autres personnes le portent.
 — · יֵהוּא
 
 Plusieurs personnes portent ce nom ; le numéro 3058 est le leur à toutes.
+
+Nature : personne

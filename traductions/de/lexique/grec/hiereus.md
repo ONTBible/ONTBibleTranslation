@@ -18,7 +18,7 @@ Jemand bringt die Gabe der anderen vor den, den sie verehren: Das ist der (*hier
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, hat das Wort eine einzige große Aufgabe. Von 682 verglichenen Stellen geben 668 (**kohén** / כֹּהֵן | *hiereus* / ἱερεύς) wieder. Ihn liest man hinter fast allen *hiereis* des Neuen Testaments.
 
-Man sieht ihn bei der Arbeit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu einem geheilten Aussätzigen: „*Geh, zeig dich dem* hierei *und bring für deine Reinigung dar, was* [[Mosheh|Moshèh]] *vorgeschrieben hat*“ (*Markus* 1:44). Der **kohén** sieht sich den Mann an, und die Gabe geht durch seine Hände. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ist einer von ihnen, und er gehört zu einer Dienstabteilung, die an die Reihe kommt (*Lukas* 1:5).
+Man sieht ihn bei der Arbeit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu einem geheilten Aussätzigen: „*Geh, zeig dich dem* hierei *und bring für deine Reinigung dar, was* [[Mosheh|Moshèh]] *vorgeschrieben hat*“ (*Markus* 1:44). Der **kohén** sieht sich den Mann an, und die Gabe geht durch seine Hände. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ist einer von ihnen, und er gehört zu einer Dienstabteilung, die an die Reihe kommt (*Lukas* 1:5).
 
 ### Eine andere Ordnung
 

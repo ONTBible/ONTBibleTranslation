@@ -15,15 +15,15 @@
 
 ## Two kings at the same time
 
-He is king of [[Yehudah|Yəhūdāh]], in [[Yerushalayim|Yəřūshālayim]]: son of [[Yehoshafat|Yəhōshāfāt]], eight years on the throne. And ==during that time, another [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reigns in [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], king of [[Yisřāʾél]]. They are brothers-in-law: the king of [[Yehudah|Yəhūdāh]] has married [[ʿAtalyah|ʿĂthalyāh]], a daughter of the house of [[ʾAḥʾav|ʾAḥʾāv]] — “*daughter of [[ʾAḥʾav|ʾAḥʾāv]]*” in *2 Kings* 8:18, “*daughter of [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*”, the father of [[ʾAḥʾav|ʾAḥʾāv]], in 8:26. The text names them ==in the same verse==: in the fifth year of [[Yoram-fils-de-ʾAḥʾav|Yōřām]] son of [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|Yisřāʾél]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] son of [[Yehoshafat|Yəhōshāfāt]] becomes king of [[Yehudah|Yəhūdāh]] (*2 Kings* 8:16). The reader has only the fathers to keep them apart.
+He is king of [[Yehudah|Yəhūdāh]], in [[Yerushalayim|Yəřūshālayim]]: son of [[Yehoshafat|Yəhōshāfāt]], eight years on the throne. And ==during that time, another [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reigns in [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], king of [[YisřāʾÉl]]. They are brothers-in-law: the king of [[Yehudah|Yəhūdāh]] has married [[ʿAtalyah|ʿĂthalYāh]], a daughter of the house of [[ʾAḥʾav|ʾAḥʾāv]] — “*daughter of [[ʾAḥʾav|ʾAḥʾāv]]*” in *2 Kings* 8:18, “*daughter of [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*”, the father of [[ʾAḥʾav|ʾAḥʾāv]], in 8:26. The text names them ==in the same verse==: in the fifth year of [[Yoram-fils-de-ʾAḥʾav|Yōřām]] son of [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] son of [[Yehoshafat|Yəhōshāfāt]] becomes king of [[Yehudah|Yəhūdāh]] (*2 Kings* 8:16). The reader has only the fathers to keep them apart.
 
 ## The king of Yəřūshālayim
 
-When he grows strong over the **mamlākhāh** of his father, he kills ==all his brothers== with the sword, and some chiefs of [[Yisraʾel|Yisřāʾél]] with them (*2 Chronicles* 21:4). He walks in the way of the kings of [[Yisraʾel|Yisřāʾél]], ==like the house of [[ʾAḥʾav|ʾAḥʾāv]]==, “*for the daughter of [[ʾAḥʾav|ʾAḥʾāv]] was his wife*”. And yet **YHWH** does not want to destroy the house of [[Dāwid]], ==because of the **bəřīth**==: he promised to leave him a lamp, to him and to his sons, forever (21:7).
+When he grows strong over the **mamlākhāh** of his father, he kills ==all his brothers== with the sword, and some chiefs of [[Yisraʾel|YisřāʾÉl]] with them (*2 Chronicles* 21:4). He walks in the way of the kings of [[Yisraʾel|YisřāʾÉl]], ==like the house of [[ʾAḥʾav|ʾAḥʾāv]]==, “*for the daughter of [[ʾAḥʾav|ʾAḥʾāv]] was his wife*”. And yet **YHWH** does not want to destroy the house of [[Dāwid]], ==because of the **bəřīth**==: he promised to leave him a lamp, to him and to his sons, forever (21:7).
 
-Then a writing reaches him — ==a writing from [[ʾÉliyyāhū]] the **nāvīʾ**==. You have killed your brothers, the house of your father, ==who were better than you==; your people will be struck, and you with a disease of the bowels, ==until your bowels come out==. In the *Məlākhīm*, the story of the taking up of [[ʾEliyyahu|ʾÉliyyāhū]] comes ==before== that of this reign (*2 Kings* 2; 8:16). The text does not say when the writing was set down, nor how it came, and the ONT does not fill that silence.
+Then a writing reaches him — ==a writing from [[ʾÉliYYāhū]] the **nāvīʾ**==. You have killed your brothers, the house of your father, ==who were better than you==; your people will be struck, and you with a disease of the bowels, ==until your bowels come out==. In the *Məlākhīm*, the story of the taking up of [[ʾEliyyahu|ʾÉliYYāhū]] comes ==before== that of this reign (*2 Kings* 2; 8:16). The text does not say when the writing was set down, nor how it came, and the ONT does not fill that silence.
 
-**YHWH** stirs up against him the **řūaḥ** of the [[Pelishtim|Pəlishtīm]] and of the Arabs (21:16). They come up, plunder the king's house, take away his sons and his wives; he is left only with the youngest, whom the text here names [[ʾAḥazyah-fils-de-Yoram|Yəhōʾāḥāz]]: he is [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], under another form of his name. Then **YHWH** strikes him in the bowels, with a disease that has no cure. At the end of two years, they come out, and he dies in sufferings that the text calls **řāʿīm**.
+**YHWH** stirs up against him the **řūaḥ** of the [[Pelishtim|Pəlishtīm]] and of the Arabs (21:16). They come up, plunder the king's house, take away his sons and his wives; he is left only with the youngest, whom the text here names [[ʾAḥazyah-fils-de-Yoram|Yəhōʾāḥāz]]: he is [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], under another form of his name. Then **YHWH** strikes him in the bowels, with a disease that has no cure. At the end of two years, they come out, and he dies in sufferings that the text calls **řāʿīm**.
 
 No fire is made for him, as one had been made for his fathers. ==He departs without being missed== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Chronicles* 21:20 buries him in the city of [[Dawid|Dāwid]], but not in the tombs of the kings; *2 Kings* 8:24 says that he was buried “*with his fathers, in the city of [[Dawid|Dāwid]]*”. Both accounts are kept.
 
@@ -35,9 +35,9 @@ No fire is made for him, as one had been made for his fathers. ==He departs with
 
 ## See also
 
-His house: [[Yehoshafat|Yəhōshāfāt]] his father, [[ʿAtalyah|ʿĂthalyāh]] his wife, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] his son. The one who writes to him: [[ʾÉliyyāhū]].
+His house: [[Yehoshafat|Yəhōshāfāt]] his father, [[ʿAtalyah|ʿĂthalYāh]] his wife, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]] his son. The one who writes to him: [[ʾÉliYYāhū]].
 
-The same **shém**, borne by another, and in the same years: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], king of [[Yisraʾel|Yisřāʾél]], his brother-in-law.
+The same **shém**, borne by another, and in the same years: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], king of [[Yisraʾel|YisřāʾÉl]], his brother-in-law.
 
 ## The same name
 
@@ -65,3 +65,5 @@ G2496 · Ἰωράμ
 Several people bear this name; the number 3088 belongs to all of them.
 
 It is under this long form that the text names him most often, fifteen times. The brief form, *Yōřām*, more often means the other king, the son of ʾAḥʾāv: thirteen times against five for this one.
+
+Nature : personne

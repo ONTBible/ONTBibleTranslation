@@ -8,7 +8,7 @@
 
 ## What the word says
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner in [[Rome|Rōmē]], receives the leading [[Ioudaioi|Yəhūdīm]] of the city. “*It is because of the hope* of [[Yisraʾel|Yisřāʾél]] *that I* perikeimai *this chain*” (*Acts of the Apostles* 28:20): I have it around me.
+[[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner in [[Rome|Rōmē]], receives the leading [[Ioudaioi|Yəhūdīm]] of the city. “*It is because of the hope* of [[Yisraʾel|YisřāʾÉl]] *that I* perikeimai *this chain*” (*Acts of the Apostles* 28:20): I have it around me.
 
 The verb (*perikeimai* / περίκειμαι) is said of a thing set all around, or of the person who wears it. *Keimai* is “to be lying, to be set down”. A millstone can go around a neck in this way. Better that, and the sea, than to make one of these little ones stumble (*Mark* 9:42).
 

@@ -2,7 +2,7 @@
 
 ## Hablarle al corazón
 
-Es un hombre de la tribu de [[Lewi|Léwī]], instalado al fondo de la montaña de [[ʾEfrayim|ʾÈfřayim]]. Todavía no hay rey en [[Yisraʾel|Yisřāʾél]]. Este capítulo no da el nombre de nadie, ni siquiera el suyo.
+Es un hombre de la tribu de [[Lewi|Léwī]], instalado al fondo de la montaña de [[ʾEfrayim|ʾÈfřayim]]. Todavía no hay rey en [[Yisraʾel|YisřāʾÉl]]. Este capítulo no da el nombre de nadie, ni siquiera el suyo.
 
 Ha tomado a [[La-femme-du-Lewi|una mujer de segundo rango]], de [[Beit-Leḥem|Béth Lèḥèm]]. Ella lo dejó para volver a casa de su padre. Cuatro meses más tarde, él va a buscarla, «*para hablarle a su **lév***» (*Jueces* 19:3). El **lév**, el corazón, es el lugar donde se decide. Quiere convencerla de que vuelva.
 
@@ -18,7 +18,7 @@ Allí, nadie los hace entrar. [[Le-vieil-homme-de-Givʿah|Un anciano]] los acoge
 
 Por la mañana, abre la puerta «*para seguir su camino*» (*Jueces* 19:27). Ella está caída allí, con las manos en el umbral. Él le dice: «*Levántate, y vámonos*» (*Jueces* 19:28). Nadie responde. La carga sobre el asno.
 
-En su casa, toma el cuchillo. Corta el cuerpo de ella en doce pedazos y los envía por todo el país de [[Yisraʾel|Yisřāʾél]]. Todos los que ven eso dicen que una cosa semejante no ha ocurrido nunca.
+En su casa, toma el cuchillo. Corta el cuerpo de ella en doce pedazos y los envía por todo el país de [[Yisraʾel|YisřāʾÉl]]. Todos los que ven eso dicen que una cosa semejante no ha ocurrido nunca.
 
 ## Lo que cuenta, lo que calla
 
@@ -33,3 +33,5 @@ Todo el pueblo se reúne y lo interroga. Él responde: «*Era a mí a quien quer
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -27,3 +27,5 @@
 ## Source
 
 6048 · עֲנַמֶּלֶךְ
+
+Nature : dieu

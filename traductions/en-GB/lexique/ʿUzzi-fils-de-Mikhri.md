@@ -28,7 +28,7 @@ Son: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]].
 
 Six other people bear it.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī of the family of Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī of the family of YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, son of Buqqī]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, son of Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, son of Bānī]]
@@ -47,3 +47,5 @@ Six other people bear it.
 — · עֻזִּי
 
 Several people bear this name; the number 5813 belongs to all of them.
+
+Nature : personne

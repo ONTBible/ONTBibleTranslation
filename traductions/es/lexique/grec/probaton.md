@@ -23,7 +23,7 @@ Cuando falta el pastor, todo se deshace. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ve u
 
 ### Hacia el matadero
 
-El animal es también el que se mata. [[Shaʾul-de-Tarsos|Shāʾūl]] cita un salmo: «*hemos sido contados como* probata *de matadero*» (*Romanos* 8:36). Y un alto funcionario lee en [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Como un* probaton, *fue llevado al matadero*» (*Hechos de los Apóstoles* 8:32). El hebreo tiene ahí *sèh*, un animal solo (*Isaías* 53:7).
+El animal es también el que se mata. [[Shaʾul-de-Tarsos|Shāʾūl]] cita un salmo: «*hemos sido contados como* probata *de matadero*» (*Romanos* 8:36). Y un alto funcionario lee en [[Yeshaʿyahu|YəshaʿYāhū]]: «*Como un* probaton, *fue llevado al matadero*» (*Hechos de los Apóstoles* 8:32). El hebreo tiene ahí *sèh*, un animal solo (*Isaías* 53:7).
 
 ## Cómo lo sabemos
 

@@ -20,13 +20,13 @@ On the list of the twelve leaders who help [[Mosheh|Moshèh]], three names conta
 
 A rock, in the desert, gives shade and shelter. Families from several tribes chose this word to speak of their God.
 
-## The father of Gamlīʾél
+## The father of GamlīʾÉl
 
-Pədāh-Tsūř himself does nothing in the story. He is mentioned five times, because his son [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]] is the leader of the tribe. The Hebrew writes his name sometimes as one word (*Numbers* 1:10; 2:20), sometimes as two (*Numbers* 7:54; 10:23).
+Pədāh-Tsūř himself does nothing in the story. He is mentioned five times, because his son [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]] is the leader of the tribe. The Hebrew writes his name sometimes as one word (*Numbers* 1:10; 2:20), sometimes as two (*Numbers* 7:54; 10:23).
 
 ## See also
 
-Son: [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
+Son: [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Son: [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
 ## Source
 
 6301 · פְּדָה־צוּר
+
+Nature : personne

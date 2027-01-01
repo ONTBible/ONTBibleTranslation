@@ -16,15 +16,15 @@
 
 ## Die Einladung
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ist mit der Mauer von [[Yerushalayim|Yəřūshālayim]] fast fertig. Nur die Tore fehlen noch. Seine Feinde, [[Sanvallat]] und [[Geshem|Gèshèm]], schicken ihm eine freundliche Botschaft: Komm, treffen wir uns in der Ebene von ʾŌnō.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ist mit der Mauer von [[Yerushalayim|Yəřūshālayim]] fast fertig. Nur die Tore fehlen noch. Seine Feinde, [[Sanvallat]] und [[Geshem|Gèshèm]], schicken ihm eine freundliche Botschaft: Komm, treffen wir uns in der Ebene von ʾŌnō.
 
-Das ist weit weg von der Stadt, weit weg von seinen Männern. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] durchschaut es: „*Sie hatten vor, mir Böses anzutun*“ (*Nehemia* 6:2). Er klagt sie nicht an. Er antwortet: „*Ich habe eine große Arbeit zu tun, und ich kann nicht hinabkommen*“ (*Nehemia* 6:3).
+Das ist weit weg von der Stadt, weit weg von seinen Männern. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] durchschaut es: „*Sie hatten vor, mir Böses anzutun*“ (*Nehemia* 6:2). Er klagt sie nicht an. Er antwortet: „*Ich habe eine große Arbeit zu tun, und ich kann nicht hinabkommen*“ (*Nehemia* 6:3).
 
 ==Viermal schicken sie diese Botschaft. Viermal gibt er dieselbe Antwort== (*Nehemia* 6:4).
 
 ## Siehe auch
 
-Der nicht hingeht: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Die ihn einladen: [[Sanvallat]] und [[Geshem|Gèshèm]]. Die Familie, die sie gebaut hat: [[ʾElpaʿal|ʾÈlpaʿal]].
+Der nicht hingeht: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Die ihn einladen: [[Sanvallat]] und [[Geshem|Gèshèm]]. Die Familie, die sie gebaut hat: [[ʾElpaʿal|ʾÈlpaʿal]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Der nicht hingeht: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Die ihn ein
 ## Source
 
 207 · אוֹנוֹ
+
+Nature : lieu

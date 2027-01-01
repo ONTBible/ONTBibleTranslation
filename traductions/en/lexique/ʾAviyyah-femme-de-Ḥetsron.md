@@ -1,4 +1,4 @@
-# ʾĂviyyāh, wife of Ḥètsřōn
+# ʾĂviYYāh, wife of Ḥètsřōn
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**. Both men and women bore it.
+(*ʾĂviYYāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**. Both men and women bore it.
 
 ## A child after the father's death
 
-ʾĂviyyāh is the **ʾishshāh** of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. The verse begins with the death of her husband, at Kālév [[ʾEfratah|ʾÈfřāthāh]]. This place is not named anywhere else.
+ʾĂviYYāh is the **ʾishshāh** of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. The verse begins with the death of her husband, at Kālév [[ʾEfratah|ʾÈfřāthāh]]. This place is not named anywhere else.
 
 Then it adds: “*she bore him [[ʾAshḥur|ʾAshḥūř]], father of [[Teqoaʿ|Təqōaʿ]]*” (*1 Chronicles* 2:24). So the child seems to be born when [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] is no longer there. He is counted as his son all the same. The Hebrew sentence is rough, and some translators have understood it differently.
 
@@ -29,12 +29,12 @@ Son: [[ʾAshḥur|ʾAshḥūř]].
 
 Six other people bear it.
 
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, son of Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, son of Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, son of Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, son of Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén of the eighth division]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén returned from Bāvèl]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, son of Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, son of ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, son of Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, son of Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén of the eighth division]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén returned from Bāvèl]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Six other people bear it.
 — · אֲבִיָּה
 
 Several people bear this name; the number 29 belongs to all of them.
+
+Nature : personne

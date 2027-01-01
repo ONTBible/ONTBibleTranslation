@@ -15,13 +15,13 @@
 
 ## Ein Bündnis gegen Yəřūshālayim
 
-Řətsīn herrscht in [[Dammeseq|Dammèsèq]]. Mit [[Peqaḥ|Pèqaḥ]], dem **mèlèkh** von [[Yisraʾel|Yisřāʾél]], beginnt er unter [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[Yehudah|Yəhūdāh]] anzugreifen (*2. Könige* 15:37). Unter [[ʾAḥaz|ʾĀḥāz]] macht er weiter. Die beiden Könige schließen [[Yerushalayim|Yəřūshālayim]] ein, aber sie können es nicht einnehmen (*2. Könige* 16:5).
+Řətsīn herrscht in [[Dammeseq|Dammèsèq]]. Mit [[Peqaḥ|Pèqaḥ]], dem **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], beginnt er unter [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[Yehudah|Yəhūdāh]] anzugreifen (*2. Könige* 15:37). Unter [[ʾAḥaz|ʾĀḥāz]] macht er weiter. Die beiden Könige schließen [[Yerushalayim|Yəřūshālayim]] ein, aber sie können es nicht einnehmen (*2. Könige* 16:5).
 
 Weiter im Süden hat er Erfolg. Er erobert [[ʾElat|ʾÉlath]], einen Hafen am Roten Meer, und vertreibt die Leute von [[Yehudah|Yəhūdāh]] daraus (*2. Könige* 16:6).
 
 ## Ein rauchendes Holzscheit
 
-Der **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] beruhigt [[ʾAḥaz|ʾĀḥāz]]. Diese beiden Feinde sind nur fast verbrannte Holzstücke (*Jesaja* 7:4). „*Das Haupt von [[ʾAram|ʾĂřām]] ist [[Dammeseq|Dammèsèq]], und das Haupt von [[Dammeseq|Dammèsèq]] ist Řətsīn*“ (*Jesaja* 7:8). Es ist also nur ein Mensch.
+Der **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] beruhigt [[ʾAḥaz|ʾĀḥāz]]. Diese beiden Feinde sind nur fast verbrannte Holzstücke (*Jesaja* 7:4). „*Das Haupt von [[ʾAram|ʾĂřām]] ist [[Dammeseq|Dammèsèq]], und das Haupt von [[Dammeseq|Dammèsèq]] ist Řətsīn*“ (*Jesaja* 7:8). Es ist also nur ein Mensch.
 
 ## Der Tod von Řətsīn
 
@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · רְצִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 7526 gehört ihnen allen.
+
+Nature : personne

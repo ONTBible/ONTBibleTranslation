@@ -40,3 +40,5 @@ Maḥlāh（玛合拉¯°）是 [[ha-Molekhet|ha-Molèkhèth]]（哈-摩列淮�
 — · מַחְלָה
 
 叫这个名字的不止一个人；编号 4244 是他们共用的。
+
+Nature : personne

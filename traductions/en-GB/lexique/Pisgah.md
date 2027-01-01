@@ -20,7 +20,7 @@ He goes up. **YHWH** shows him the whole land, from [[Gilʿad|Gilʿād]] as far 
 
 ## Another gaze, earlier
 
-Before him, another man looked out from this summit. King [[Balaq|Bālāq]] brought [[Bilʿam|Bilʿām]] there, to the “field of the watchers”. He wanted him to curse [[Yisraʾel|Yisřāʾél]], camped below. [[Balaq|Bālāq]] builds seven altars there (*Numbers* 23:14). But [[Bilʿam|Bilʿām]] answers that he has received the opposite order: to speak to this people words that give them strength and life. He will change nothing in it (*Numbers* 23:20).
+Before him, another man looked out from this summit. King [[Balaq|Bālāq]] brought [[Bilʿam|Bilʿām]] there, to the “field of the watchers”. He wanted him to curse [[Yisraʾel|YisřāʾÉl]], camped below. [[Balaq|Bālāq]] builds seven altars there (*Numbers* 23:14). But [[Bilʿam|Bilʿām]] answers that he has received the opposite order: to speak to this people words that give them strength and life. He will change nothing in it (*Numbers* 23:20).
 
 ## The Pisgāh and the Nəvō
 
@@ -39,3 +39,5 @@ The one who goes up it: [[Mosheh|Moshèh]]. The summit: [[Nevo|Nəvō]]. Those o
 ## Source
 
 6449 · פִּסְגָּה
+
+Nature : lieu

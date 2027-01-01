@@ -1,4 +1,4 @@
-# Mivsām, Sohn von Yishmāʿéʾl
+# Mivsām, Sohn von YishmāʿÉʾl
 
 ## Aussprache
 
@@ -13,15 +13,15 @@
 
 ## Zwei Namen, die man zusammen wiederfindet
 
-Mivsām ist der vierte Sohn von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:13). Der fünfte, im nächsten Vers, ist [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
+Mivsām ist der vierte Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:13). Der fünfte, im nächsten Vers, ist [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
 
 Viel später heißt im Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] auch ein Mann [[Mivsam-fils-de-Shallum|Mivsām]], und sein Sohn heißt [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1. Chronik* 4:25). Dieselben beiden Namen, nebeneinander, in zwei verschiedenen Völkern. Der Text sagt nicht, ob es eine Verbindung zwischen den beiden Familien gibt.
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · מִבְשָׂם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4017 gehört ihnen allen.
+
+Nature : personne

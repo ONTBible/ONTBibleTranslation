@@ -20,7 +20,7 @@ Prendre la femme d'un autre : en grec, un homme peut faire ce verbe, (*moikheuō
 
 ### La pierre et le bois
 
-L'hébreu dit la même chose d'un peuple. Chez [[Yirmeyahu|Yiřməyāhū]], [[Yehudah|Yəhūdāh]] est une femme infidèle : elle a commis *nāʾaf* « *avec la pierre et avec le bois* » (*Jérémie* 3:9). Il s'agit des dieux qu'on y taille. Le verbe grec a reçu cet emploi à son tour.
+L'hébreu dit la même chose d'un peuple. Chez [[Yirmeyahu|YiřməYāhū]], [[Yehudah|Yəhūdāh]] est une femme infidèle : elle a commis *nāʾaf* « *avec la pierre et avec le bois* » (*Jérémie* 3:9). Il s'agit des dieux qu'on y taille. Le verbe grec a reçu cet emploi à son tour.
 
 ## D'où nous le savons
 

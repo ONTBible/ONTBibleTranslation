@@ -27,7 +27,7 @@ Am Ufer des [[Yarden|Yařdén]] findet man an dieser Stelle [[Muppim|Shəfūfām
 
 Das Haus: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], der Vater.
 
-Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] und [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] und [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## Derselbe Name
 
@@ -47,3 +47,5 @@ Eine weitere Person trägt ihn.
 — · חֻפִּים
 
 Mehrere Personen tragen diesen Namen; die Nummer 2650 gehört ihnen allen.
+
+Nature : personne

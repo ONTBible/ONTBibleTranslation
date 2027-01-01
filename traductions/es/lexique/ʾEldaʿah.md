@@ -32,3 +32,5 @@ Sus hermanos: [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉf�
 ## Source
 
 420 · אֶלְדָּעָה
+
+Nature : personne

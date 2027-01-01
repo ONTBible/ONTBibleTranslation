@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-„*Verstehst du denn, was du liest?*“ (*Apostelgeschichte* 8:30). [[Filippos-un-des-Sept|Filippos]] ist zum Wagen gelaufen, er hat gehört, wie der Mann [[Yeshaʿyahu|Yəshaʿyāhū]] liest, und stellt seine Frage. Im Griechischen beginnt sie mit (*ara* / ἆρα), einem kleinen Wort, das nur eine Aufgabe hat: ==ankündigen, dass jetzt gefragt wird==. Das Deutsche hat dafür kein eigenes Wort, es stellt das Verb an den Anfang.
+„*Verstehst du denn, was du liest?*“ (*Apostelgeschichte* 8:30). [[Filippos-un-des-Sept|Filippos]] ist zum Wagen gelaufen, er hat gehört, wie der Mann [[Yeshaʿyahu|YəshaʿYāhū]] liest, und stellt seine Frage. Im Griechischen beginnt sie mit (*ara* / ἆρα), einem kleinen Wort, das nur eine Aufgabe hat: ==ankündigen, dass jetzt gefragt wird==. Das Deutsche hat dafür kein eigenes Wort, es stellt das Verb an den Anfang.
 
 In der Schrift unterscheidet es nur der Akzent von ἄρα, „also“. Und es ist selten: drei Stellen.
 

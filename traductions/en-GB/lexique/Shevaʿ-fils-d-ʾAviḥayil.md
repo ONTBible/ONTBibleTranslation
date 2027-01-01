@@ -22,7 +22,7 @@ Another [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] is remembered in the stories. That o
 
 House: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], the father.
 
-Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] and [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] and [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · שֶׁבַע
 
 Several people bear this name; the number 7652 belongs to all of them.
+
+Nature : personne

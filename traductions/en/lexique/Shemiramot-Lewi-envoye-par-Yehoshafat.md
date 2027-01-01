@@ -37,3 +37,5 @@ One other person bears it.
 — · שְׁמִירָמוֹת
 
 Several people bear this name; the number 8070 belongs to all of them.
+
+Nature : personne

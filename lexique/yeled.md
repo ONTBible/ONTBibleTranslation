@@ -48,9 +48,9 @@ Un dernier appui, qui se vérifie en tournant les pages. *Nombres* et *1 Chroniq
 
 Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui se vante.
 
-[[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **ʾishshāh** — [[ʿĀdāh]] et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la première.
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **nāshīm** — [[ʿĀdāh]] et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la première.
 
-> « *J'ai tué un* **ʾīsh** *pour ma blessure,*
+> « *J'ai tué* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure,*
 > *et un* yèlèd *pour ma meurtrissure.* »
 
 La seconde ligne doit renchérir, et le mot par lequel elle renchérit est celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est lui qui l'y met.
@@ -69,6 +69,10 @@ Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==les enfantés
 
 *Yālad*, le verbe dont ce mot sort. Les *tōlədoth*, qui viennent de la même racine.
 
+## Le pluriel
+
+Au pluriel : **yəlādīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 89 fois, dont 19 dans la *Genèse*, et aucune dans *Nombres* ni dans *1 Chroniques*.
@@ -78,7 +82,7 @@ Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==les enfantés
 
 ## Formes
 
-yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
+yeled · ha-yeled
 
 ## Source
 

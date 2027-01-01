@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · תַּרְשִׁישׁ
 
 Varias personas llevan este nombre; el número 8659 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yəqamyāh of the house of Dāwid
+# YəqamYāh of the house of Dāwid
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*Yəqamyāh* / יְקַמְיָה). The name means “Yāh will rise”. It comes from *qūm*, to rise, to stand upright. *Yāh* is a short form of **YHWH**.
+(*YəqamYāh* / יְקַמְיָה). The name means “Yāh will rise”. It comes from *qūm*, to rise, to stand upright. *Yāh* is a short form of **YHWH**.
 
 ## Son or grandson of the captive king
 
-Yəqamyāh is listed between [[Shenʾatstsar|Shènʾatstsař]] and [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chronicles* 3:18). The list does not write “son of” before him. So he can be read as a son of [[Yehoyakhin|Yəkhonyāh]], the last young king taken away to [[Bavel|Bāvèl]], or as a son of [[Sheʾaltiʾel|Shəʾaltīʾél]]. Another [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] appears in the previous chapter, in another branch of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:41).
+YəqamYāh is listed between [[Shenʾatstsar|Shènʾatstsař]] and [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chronicles* 3:18). The list does not write “son of” before him. So he can be read as a son of [[Yehoyakhin|YəkhonYāh]], the last young king taken away to [[Bavel|Bāvèl]], or as a son of [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Another [[Yeqamyah-fils-de-Shallum|YəqamYāh]] appears in the previous chapter, in another branch of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:41).
 
 ## See also
 
-House: [[Sheʾaltiʾel|Shəʾaltīʾél]], the father.
+House: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], the father.
 
-Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|Nədavyāh]].
+Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|NədavYāh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yeqamyah-fils-de-Shallum|Yəqamyāh, son of Shallūm]]
+- [[Yeqamyah-fils-de-Shallum|YəqamYāh, son of Shallūm]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · יְקַמְיָה
 
 Several people bear this name; the number 3359 belongs to all of them.
+
+Nature : personne

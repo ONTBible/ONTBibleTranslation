@@ -13,7 +13,7 @@
 
 ## Zwei Arten, denselben Mann zu schreiben
 
-Der Sänger [[Yedutun|ʾÉthān]] wird zweimal mit dem Namen seines Vaters vorgestellt. Beim ersten Mal ist er „*Sohn von Qīshī*“ (*1. Chronik* 6:29 (6:44)). Beim zweiten Mal „*Sohn von Qūshāyāhū*“ (*1. Chronik* 15:17).
+Der Sänger [[Yedutun|ʾÉthān]] wird zweimal mit dem Namen seines Vaters vorgestellt. Beim ersten Mal ist er „*Sohn von Qīshī*“ (*1. Chronik* 6:29 (6:44)). Beim zweiten Mal „*Sohn von QūshāYāhū*“ (*1. Chronik* 15:17).
 
 Es handelt sich um denselben Vater. Die lange Form endet auf *Yāhū*, eine Form von **YHWH**; die kurze Form hat sie verloren. Die Familie stammt von [[Merari|Məřāřī]] ab, dem dritten Sohn von [[Lewi-fils-de-Yaʿaqov|Léwī]]. An dem Tag, an dem die Lade von **YHWH** in [[Yerushalayim|Yəřūshālayim]] einzieht, schlägt der Sohn von Qīshī die bronzenen Zimbeln, mit [[Heman-le-chanteur|Hémān]] und [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1. Chronik* 15:19).
 
@@ -32,3 +32,5 @@ Die Kinder: [[Yedutun|Yədūthūn]] und [[ʾEtan-fils-de-Qishi|ʾÉthān]].
 ## Source
 
 7029 · קִישִׁי
+
+Nature : personne

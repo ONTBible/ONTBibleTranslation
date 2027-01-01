@@ -19,7 +19,7 @@ Un **shālōm** peut revenir. Si la maison n'en est pas digne, « *que votre* *
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est 230 fois sur 284 (*shūv* / שׁוּב | *epistrefō* / ἐπιστρέφω), « revenir ». C'est la racine de la **təshūvāh**, le retour. Quand *Marc* 4:12 reprend *Ésaïe* 6:10, « *de peur qu'ils n'*epistrepsōsin », l'hébreu a ce verbe-là.
 
-==Revenir suppose qu'on était parti.== Le **malʾākh** annonce ainsi de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *il* epistrepsei *beaucoup des fils* d'[[Yisraʾel|Yisřāʾél]] *vers le Seigneur leur* **ʾĔlohīm** » (*Luc* 1:16).
+==Revenir suppose qu'on était parti.== Le **malʾākh** annonce ainsi de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *il* epistrepsei *beaucoup des fils* d'[[Yisraʾel|YisřāʾÉl]] *vers le Seigneur leur* **ʾĔlohīm** » (*Luc* 1:16).
 
 ### La direction reste à dire
 

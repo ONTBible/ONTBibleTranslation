@@ -37,3 +37,5 @@ Tsəfō（ツェ˘フォー）は、[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）�
 ## Source
 
 6825 · צְפוֹ
+
+Nature : personne

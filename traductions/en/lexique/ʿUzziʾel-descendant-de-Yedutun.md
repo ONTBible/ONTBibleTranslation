@@ -1,4 +1,4 @@
-# ʿUzzīʾél, descendant of Yədūthūn
+# ʿUzzīʾÉl, descendant of Yədūthūn
 
 ## Pronunciation
 
@@ -11,27 +11,27 @@
 
 ## The **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) means “my strength is **ʾÉl**”. **ʾÉl** is a name of God.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) means “my strength is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## The fourteenth name
 
-The list stops with him. ʿUzzīʾél descends from [[Yedutun|Yədūthūn]], a master of song in the time of [[Dawid|Dāwid]] (*2 Chronicles* 29:14). The fourteen men do not work alone: each one first goes to fetch his brothers (*2 Chronicles* 29:15). They also bring back the objects that [[ʾAḥaz|ʾĀḥāz]] had thrown aside. They put them back in order and set them before the altar of **YHWH** (*2 Chronicles* 29:19).
+The list stops with him. ʿUzzīʾÉl descends from [[Yedutun|Yədūthūn]], a master of song in the time of [[Dawid|Dāwid]] (*2 Chronicles* 29:14). The fourteen men do not work alone: each one first goes to fetch his brothers (*2 Chronicles* 29:15). They also bring back the objects that [[ʾAḥaz|ʾĀḥāz]] had thrown aside. They put them back in order and set them before the altar of **YHWH** (*2 Chronicles* 29:19).
 
 ## See also
 
 House: [[Yedutun|Yədūthūn]], the father.
 
-Brother: [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh]].
+Brother: [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, son of Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, son of Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, son of Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, son of Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, son of Ḥařhăyāh]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, son of Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, son of Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, son of Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, son of Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, son of ḤařhăYāh]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Five other people bear it.
 — · עֻזִּיאֵל
 
 Several people bear this name; the number 5816 belongs to all of them.
+
+Nature : personne

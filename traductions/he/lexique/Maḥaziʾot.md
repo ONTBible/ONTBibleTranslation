@@ -30,3 +30,5 @@
 ## Source
 
 4238 · מַחֲזִיאוֹת
+
+Nature : personne

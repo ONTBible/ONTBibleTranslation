@@ -25,9 +25,9 @@
 
 ## 宴の席を空にする知らせ
 
-何年もたって、[[Dawid|Dāwid]]（ダーウィㇳ゙）は年老いています。息子の[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）は、王になろうとしています。かつてYōnāthān（ヨーナーサ゚ーン）が待っていた泉、[[ʿEn-Rogel|ʿÉn-Řogél]]（ʿエーン＝ロゲーㇽ゚）のそばで、大きな宴を開きます。[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）は彼の側についています。
+何年もたって、[[Dawid|Dāwid]]（ダーウィㇳ゙）は年老いています。息子の[[ʾAdoniyyah|ʾĂdoniYYāhū]]（ア˘ドニッヤーフー）は、王になろうとしています。かつてYōnāthān（ヨーナーサ゚ーン）が待っていた泉、[[ʿEn-Rogel|ʿÉn-Řogél]]（ʿエーン＝ロゲーㇽ゚）のそばで、大きな宴を開きます。[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）は彼の側についています。
 
-食事が終わるころです。町から、ただならぬ物音がします。Yōnāthān（ヨーナーサ゚ーン）が来ます。「*入れ。おまえは立派な男だ、**tōv**（トーヴ）を知らせに来たのだろう*」と[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）が言います（*列王記上* 1:42）。よい知らせを待っているのです。
+食事が終わるころです。町から、ただならぬ物音がします。Yōnāthān（ヨーナーサ゚ーン）が来ます。「*入れ。おまえは立派な男だ、**tōv**（トーヴ）を知らせに来たのだろう*」と[[ʾAdoniyyah|ʾĂdoniYYāhū]]（ア˘ドニッヤーフー）が言います（*列王記上* 1:42）。よい知らせを待っているのです。
 
 いいえ、と彼は答えます。「*わたしたちの主君、王[[Dawid|Dāwid]]（ダーウィㇳ゙）は、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）を王にしました*」（1:43）。そして、すべてを語ります。王のらば、[[Giḥon-source-de-Yerushalayim|Giḥōn]]（ギʿホーン）の泉で注がれた油、喜びにわく町、もう王座に座っている新しい王。招かれた人々は震えます。立ち上がり、めいめい自分の道へ去って行きます（1:44-49）。
 
@@ -42,20 +42,20 @@
 ほかに15人が、短い形か長い形で、この名を持っています。
 
 - [[Yehonatan|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shāʾūl（シャーウーㇽ゚）の息子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の一族の人]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の一族の人]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされた人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shimʿāh（シㇺʿアー）の息子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziYYāhū（ʿウッズィッヤーフー）の息子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、書記]]
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān（ヨーナーサ゚ーン）、Mallūkh（マッル゚ーッㇷ）の一族の人]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（ヨーナーサ゚ーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（ヨーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（ヨーナーサ゚ーン）、Yādāʿ（ヤーダーʿァ）の息子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（ヨーナーサ゚ーン）、ʿĂsāhʾÉl（ʿア˘サーㇵエーㇽ゚）の息子]]
 - [[Yonatan-le-Harari|Yōnāthān（ヨーナーサ゚ーン）、Hăřāřī（ハ˘ラーリー）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（ヨーナーサ゚ーン）、ʿÈvèd（ʿエヴェㇳ゙）の父]]
-- [[Yonatan|Yōnāthān ben ʿUzzīʾél]]（ヨーナーサ゚ーン・ベン′・ʿウッズィーエーㇽ゚）
+- [[Yonatan|Yōnāthān ben ʿUzzīʾÉl]]（ヨーナーサ゚ーン・ベン′・ʿウッズィーエーㇽ゚）
 
 ## どうして分かるのか
 
@@ -67,3 +67,5 @@
 — · יוֹנָתָן
 
 この名を持つ人は何人もいます。3129番（短い形）と3083番（長い形）は、その全員に共通の番号です。本文がいちばん多く名を挙げるのは、[[Yehonatan|Yəhōnāthān、Shāʾūlの息子]]です。
+
+Nature : personne

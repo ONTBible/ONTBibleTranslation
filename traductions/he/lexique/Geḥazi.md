@@ -42,3 +42,5 @@
 ## Source
 
 1522 · גֵּיחֲזִי
+
+Nature : personne

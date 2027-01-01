@@ -57,3 +57,5 @@
 ## Source
 
 1648 · גֵּרְשׁוֹן
+
+Nature : personne

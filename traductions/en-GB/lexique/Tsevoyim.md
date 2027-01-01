@@ -57,3 +57,5 @@ Tsevoʾyim
 6636 · צְבֹיִים
 
 The name is written with its vowels only once in *Genesis*, in 10:19: וּצְבֹיִם. In 14:2 and 14:8, we have only its consonants, צביים. *Hosea* 11:8 writes it with one more *ʾālèf*: כִּצְבֹאיִם.
+
+Nature : lieu

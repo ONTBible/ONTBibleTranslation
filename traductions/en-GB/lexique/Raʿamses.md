@@ -14,7 +14,7 @@
 
 ## Bricks for the Pařʿoh
 
-The sons of [[Yisraʾel|Yisřāʾél]] have become many in [[Mitsrayim|Mitsřayim]], and the [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] is worried. He sets heads of forced labour over them, to crush them under heavy loads. The people work: “*And they built store cities for [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pithom]] and Řaʿamsés*” (*Exodus* 1:11).
+The sons of [[Yisraʾel|YisřāʾÉl]] have become many in [[Mitsrayim|Mitsřayim]], and the [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] is worried. He sets heads of forced labour over them, to crush them under heavy loads. The people work: “*And they built store cities for [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pithom]] and Řaʿamsés*” (*Exodus* 1:11).
 
 A store city is for keeping grain and supplies.
 
@@ -39,3 +39,5 @@ The one who has it built: [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]].
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

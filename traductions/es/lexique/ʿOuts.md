@@ -20,9 +20,9 @@ Es allí donde vive [[ʾIyyov|ʾIyyōv]].
 
 El libro que lleva su **shém** se abre así: *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** había en el país de ʿŪts== (*Job* 1:1). Cuatro palabras en hebreo, y el libro está abierto.
 
-Este detalle geográfico no es un detalle. La pregunta más dura del corpus — la del **ʾīsh** **tsaddīq** que sufre sin razón, y que pide cuentas — ==no se plantea desde [[Yisraʾel|Yisřāʾél]]==. Se plantea ==desde el interior del mundo semítico==, en un hombre del que el libro dice que era «*más grande que todos los hijos de oriente*» (*Job* 1:3).
+Este detalle geográfico no es un detalle. La pregunta más dura del corpus — la del **ʾīsh** **tsaddīq** que sufre sin razón, y que pide cuentas — ==no se plantea desde [[Yisraʾel|YisřāʾÉl]]==. Se plantea ==desde el interior del mundo semítico==, en un hombre del que el libro dice que era «*más grande que todos los hijos de oriente*» (*Job* 1:3).
 
-La tabla de los pueblos había colocado a un ʿŪts con [[Shem-fils-de-Noaḥ|Shém]], mucho antes. La ONT relaciona los dos: ==el sufrimiento del **tsaddīq** es una pregunta más amplia que [[Yisraʾel|Yisřāʾél]].==
+La tabla de los pueblos había colocado a un ʿŪts con [[Shem-fils-de-Noaḥ|Shém]], mucho antes. La ONT relaciona los dos: ==el sufrimiento del **tsaddīq** es una pregunta más amplia que [[Yisraʾel|YisřāʾÉl]].==
 
 ## Ver también
 
@@ -50,3 +50,5 @@ Otras dos personas lo llevan.
 ## Source
 
 5780 · עוּץ
+
+Nature : personne · lieu

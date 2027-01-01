@@ -23,7 +23,7 @@
 
 兄弟姉妹：[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]（ʿアッㇵサー）、[[ʿIru|ʿĪřū]]（ʿイールー）、[[Naʿam|Nāʿam]]（ナーʿアㇺ）。
 
-子：[[Qenaz-fils-de-ʾElah|Qənaz]]（ʿケ˘ナㇲ゙）、そしてもしかすると[[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]]（イェ˘ハッレ゚ㇽ゚エーㇽ゚）。
+子：[[Qenaz-fils-de-ʾElah|Qənaz]]（ʿケ˘ナㇲ゙）、そしてもしかすると[[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]]（イェ˘ハッレ゚ㇽ゚エーㇽ゚）。
 
 ## 同じ名の人
 
@@ -45,3 +45,5 @@
 — · אֵלָה
 
 この名を持つ人は何人もいます。425番は、その全員に共通の番号です。
+
+Nature : personne

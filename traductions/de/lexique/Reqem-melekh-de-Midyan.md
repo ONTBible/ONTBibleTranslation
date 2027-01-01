@@ -14,7 +14,7 @@
 
 ## Mit vier anderen getötet
 
-Řèqèm wird als zweiter der fünf **məlākhīm** genannt, der Könige, die [[Yisraʾel|Yisřāʾél]] in [[Midyan|Midyān]] tötet (*Numeri* 31:8). Das Heer war nicht allein ausgezogen. [[Pinḥas|Pīnəḥās]], der Sohn des **kohén**, ging mit ihm und trug die Trompeten (*Numeri* 31:6).
+Řèqèm wird als zweiter der fünf **məlākhīm** genannt, der Könige, die [[Yisraʾel|YisřāʾÉl]] in [[Midyan|Midyān]] tötet (*Numeri* 31:8). Das Heer war nicht allein ausgezogen. [[Pinḥas|Pīnəḥās]], der Sohn des **kohén**, ging mit ihm und trug die Trompeten (*Numeri* 31:6).
 
 Nach ihrem Tod verbrennt man ihre Städte und ihre Lager. Das Land, in dem diese Oberhäupter lebten, geht an den Stamm [[Reʾuven|Řəʾūvén]] über (*Josua* 13:21).
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · רֶקֶם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7552 gehört ihnen allen.
+
+Nature : personne

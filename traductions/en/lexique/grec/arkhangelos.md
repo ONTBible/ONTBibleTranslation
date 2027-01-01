@@ -15,9 +15,9 @@ Among the messengers, a chief. The word (*arkhangelos* / ἀρχάγγελος) 
 
 It appears twice. [[Shaʾul-de-Tarsos|Shāʾūl]] writes that the Lord will come down from the **shāmayim** “*at the voice of an* arkhangelos *and at the trumpet* of **ʾĔlohīm**” (*1 Thessalonians* 4:16). No name is given.
 
-The letter of [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] names one, the *arkhangelos* [[Mikhaʾel|Mīkhāʾél]]. He was arguing with the *diabolos* about the body of [[Mosheh|Moshèh]]. He did not dare to bring an insulting judgment against him. He said: “*May the Lord rebuke you*” (*Jude* 1:9). These are almost the words that **YHWH** speaks to **ha-sātān** in *Zechariah* 3:2.
+The letter of [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] names one, the *arkhangelos* [[Mikhaʾel|MīkhāʾÉl]]. He was arguing with the *diabolos* about the body of [[Mosheh|Moshèh]]. He did not dare to bring an insulting judgment against him. He said: “*May the Lord rebuke you*” (*Jude* 1:9). These are almost the words that **YHWH** speaks to **ha-sātān** in *Zechariah* 3:2.
 
-The book of [[Daniyyeʾl|Dāniyyéʾl]] already called [[Mikhaʾel|Mīkhāʾél]] “*one of the first leaders*” (*Daniel* 10:13).
+The book of [[Daniyyeʾl|DāniyyÉʾl]] already called [[Mikhaʾel|MīkhāʾÉl]] “*one of the first leaders*” (*Daniel* 10:13).
 
 ## How we know this
 

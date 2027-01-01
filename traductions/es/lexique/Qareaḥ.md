@@ -21,13 +21,13 @@ En hebreo, el nombre del padre ayuda a saber de quién se habla. Muchos hombres 
 
 ## Dos hijos jefes de tropas
 
-Después de la caída de [[Yerushalayim|Yəřūshālayim]], unos jefes van a [[Mitspah|Mitspāh]] a ver a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador nombrado por [[Bavel|Bāvèl]]. *Jeremías* 40:8 cuenta entre ellos a dos hijos de Qāřéaḥ, [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] y [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]. *2 Reyes* 25:23 cuenta la misma visita y solo nombra al primero.
+Después de la caída de [[Yerushalayim|Yəřūshālayim]], unos jefes van a [[Mitspah|Mitspāh]] a ver a [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], el gobernador nombrado por [[Bavel|Bāvèl]]. *Jeremías* 40:8 cuenta entre ellos a dos hijos de Qāřéaḥ, [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] y [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]. *2 Reyes* 25:23 cuenta la misma visita y solo nombra al primero.
 
 De [[Yonatan-fils-de-Qareaḥ|Yōnāthān]] no se vuelve a oír hablar. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], en cambio, se pone al frente de los que quedan. Advierte al gobernador de que quieren matarlo. Libera a los cautivos llevados de [[Mitspah|Mitspāh]] (*Jeremías* 41:13-14).
 
 ## El último viaje
 
-Luego se niega a escuchar al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], que pide al pueblo que se quede en el país. Es la última vez que se lee el nombre de Qāřéaḥ: su hijo reúne todo lo que queda de [[Yehudah|Yəhūdāh]] y se lo lleva a [[Mitsrayim|Mitsřayim]] (*Jeremías* 43:5).
+Luego se niega a escuchar al **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], que pide al pueblo que se quede en el país. Es la última vez que se lee el nombre de Qāřéaḥ: su hijo reúne todo lo que queda de [[Yehudah|Yəhūdāh]] y se lo lleva a [[Mitsrayim|Mitsřayim]] (*Jeremías* 43:5).
 
 ## Ver también
 
@@ -41,3 +41,5 @@ Sus hijos: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] y [[Yonatan-fils-de-Qarea
 ## Source
 
 7143 · קָרֵחַ
+
+Nature : personne

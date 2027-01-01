@@ -16,7 +16,7 @@ Los dos usos conviven en el mismo libro. La mujer que perdía sangre queda curad
 
 ### Lo que el hebreo tenía debajo
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, solo se han podido comparar 27 usos. La palabra hebrea más frecuente es (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7 veces. También ella sirve en los dos casos. Unos hombres van de noche a recuperar la *gəwiyyāh* de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer rey, del muro donde estaba expuesta (*1 Samuel* 31:12). Y el hombre que ve [[Daniyyeʾl|Dāniyyéʾl]] tiene una *gəwiyyāh*, y está bien vivo (*Daniel* 10:6).
+En la Septuaginta, la traducción griega de la Biblia hebrea, solo se han podido comparar 27 usos. La palabra hebrea más frecuente es (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7 veces. También ella sirve en los dos casos. Unos hombres van de noche a recuperar la *gəwiyyāh* de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer rey, del muro donde estaba expuesta (*1 Samuel* 31:12). Y el hombre que ve [[Daniyyeʾl|DāniyyÉʾl]] tiene una *gəwiyyāh*, y está bien vivo (*Daniel* 10:6).
 
 ### Miembros, un solo cuerpo
 

@@ -41,3 +41,5 @@
 ## Source
 
 3370 · יׇקְשָׁן
+
+Nature : personne

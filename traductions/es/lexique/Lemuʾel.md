@@ -1,4 +1,4 @@
-# Ləmūʾél
+# LəmūʾÉl
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Ləmūʾél* / לְמוּאֵל). El nombre significa «a **ʾÉl**», el que pertenece a Dios.
+(*LəmūʾÉl* / לְמוּאֵל). El nombre significa «a **ʾÉl**», el que pertenece a Dios.
 
 ## Lo que su madre le enseña
 
-Ləmūʾél es **mèlèkh**. Las palabras que llevan su nombre vienen sin embargo de su madre: ella «*lo instruyó*» (*Proverbios* 31:1). ¿De qué país es rey? La palabra *massāʾ*, escrita justo después, es quizá una tribu de Arabia. También puede significar simplemente «palabra pronunciada».
+LəmūʾÉl es **mèlèkh**. Las palabras que llevan su nombre vienen sin embargo de su madre: ella «*lo instruyó*» (*Proverbios* 31:1). ¿De qué país es rey? La palabra *massāʾ*, escrita justo después, es quizá una tribu de Arabia. También puede significar simplemente «palabra pronunciada».
 
 Ella le desaconseja el vino. Un rey que bebe olvida la ley y tuerce el derecho de los desdichados (*Proverbios* 31:4-5). Le dice sobre todo para qué sirve su voz: «*Abre tu boca por el mudo*» (*Proverbios* 31:8).
 
@@ -27,3 +27,5 @@ Ella le desaconseja el vino. Un rey que bebe olvida la ley y tuerce el derecho d
 ## Source
 
 3927 · לְמוּאֵל
+
+Nature : personne

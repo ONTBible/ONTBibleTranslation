@@ -16,7 +16,7 @@ Está lejos del mar, en una meseta alta, en el corazón de la Turquía de hoy. [
 
 ## Dos sábados
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] y [[Barnabas]] suben desde [[Perge|Pergē]]. El sábado, se sientan en la sinagoga. Los invitan a hablar. [[Shaʾul-de-Tarsos|Shāʾūl]] se levanta y cuenta la historia de [[Yisraʾel|Yisřāʾél]], hasta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hechos de los Apóstoles* 13:14-41). Les piden que vuelvan a hablar de ello el sábado siguiente (*Hechos de los Apóstoles* 13:42).
+[[Shaʾul-de-Tarsos|Shāʾūl]] y [[Barnabas]] suben desde [[Perge|Pergē]]. El sábado, se sientan en la sinagoga. Los invitan a hablar. [[Shaʾul-de-Tarsos|Shāʾūl]] se levanta y cuenta la historia de [[Yisraʾel|YisřāʾÉl]], hasta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hechos de los Apóstoles* 13:14-41). Les piden que vuelvan a hablar de ello el sábado siguiente (*Hechos de los Apóstoles* 13:42).
 
 ==Ese día, casi toda la ciudad viene a escuchar== (*Hechos de los Apóstoles* 13:44). Tanta gente pone celosos a una parte de los [[Ioudaioi|Yəhūdīm]]. Contradicen a [[Shaʾul-de-Tarsos|Shāʾūl]]. Él responde que se vuelve hacia los **gōyim**, los otros pueblos. Sus adversarios ponen contra él a mujeres y hombres importantes de la ciudad, y lo echan junto con [[Barnabas]]. Los dos hombres se sacuden el polvo de los pies y se van (*Hechos de los Apóstoles* 13:50-51).
 
@@ -34,3 +34,5 @@ El país vecino: [[Pisidia]]. La otra ciudad del mismo nombre: [[Antiokheia-de-S
 ## Source
 
 G490 · Ἀντιόχεια
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 Ḥānān（ʿハーナーン）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の広場で民に*tōřāh*（トーラー）を分からせる十三人の、終わりから二番目です（*ネヘミヤ記* 8:7）。
 
-同じ月に、民は誓約を書き記します。この*tōřāh*（トーラー）に従うと約束するのです。そこに印を押す[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に、Ḥānān（ʿハーナーン）という人がいます（*ネヘミヤ記* 10:11 (10:10)）。おそらく彼です。並んでいる三人、[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]（ホーディッヤー）、[[Qelitaʾ|Qəlītāʾ]]（ʿケ˘リ゚ーターʾ）、[[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]]（ペ˘ラ゚ーʾヤー）も、両方の一覧に出てくるからです。
+同じ月に、民は誓約を書き記します。この*tōřāh*（トーラー）に従うと約束するのです。そこに印を押す[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に、Ḥānān（ʿハーナーン）という人がいます（*ネヘミヤ記* 10:11 (10:10)）。おそらく彼です。並んでいる三人、[[Hodiyyah-qui-explique-la-torah|HōdiYYāh]]（ホーディッヤー）、[[Qelitaʾ|Qəlītāʾ]]（ʿケ˘リ゚ーターʾ）、[[Pelaʾyah-qui-explique-la-torah|PəlāʾYāh]]（ペ˘ラ゚ーʾヤー）も、両方の一覧に出てくるからです。
 
 ## 同じ名の人
 
@@ -23,11 +23,11 @@
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、PəlatYāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、YigdalYāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人]]
 
@@ -42,3 +42,5 @@
 — · חָנָן
 
 この名を持つ人は何人もいます。2605番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mīkhāʾél, Anführer von tausend aus Mənashshèh
+# MīkhāʾÉl, Anführer von tausend aus Mənashshèh
 
 ## Aussprache
 
@@ -9,26 +9,26 @@
 
 ## Der **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“ **ʾÉl** ist ein Name Gottes.
+(*MīkhāʾÉl* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“ **ʾÉl** ist ein Name Gottes.
 
 ## Gegen die Bande
 
-Mīkhāʾél befehligt tausend Männer aus dem Stamm [[Menashsheh|Mənashshèh]]. Er schließt sich [[Dawid|Dāwid]] an, der nach [[Tsiqlag|Tsīqəlag]] heimkehrt (*1. Chronik* 12:21 (12:20)). Er kommt zur rechten Zeit. Er und seine sechs Gefährten helfen [[Dawid|Dāwid]] „*gegen die Bande*“ (*1. Chronik* 12:22 (12:21)). Gemeint sind wohl die Plünderer der [[ʿAmaleq|ʿĂmāléqī]]. Sie haben gerade [[Tsiqlag|Tsīqəlag]] verbrannt und die Frauen und Kinder weggeführt (*1. Samuel* 30:1-2). Danach werden die sieben Anführer **sāřīm**, Befehlshaber, im Heer von [[Dawid|Dāwid]].
+MīkhāʾÉl befehligt tausend Männer aus dem Stamm [[Menashsheh|Mənashshèh]]. Er schließt sich [[Dawid|Dāwid]] an, der nach [[Tsiqlag|Tsīqəlag]] heimkehrt (*1. Chronik* 12:21 (12:20)). Er kommt zur rechten Zeit. Er und seine sechs Gefährten helfen [[Dawid|Dāwid]] „*gegen die Bande*“ (*1. Chronik* 12:22 (12:21)). Gemeint sind wohl die Plünderer der [[ʿAmaleq|ʿĂmāléqī]]. Sie haben gerade [[Tsiqlag|Tsīqəlag]] verbrannt und die Frauen und Kinder weggeführt (*1. Samuel* 30:1-2). Danach werden die sieben Anführer **sāřīm**, Befehlshaber, im Heer von [[Dawid|Dāwid]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, Sohn von ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, Sohn von Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, Sohn von Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, Sohn von Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, Sohn von Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, Sohn von Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, der malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, Vater von Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, Vater von Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, Vater von ʿOmřī]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, Sohn von ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, Sohn von BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, Sohn von Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, Sohn von YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, Sohn von Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, Sohn von Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, der malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, Vater von Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, Vater von ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, Vater von ʿOmřī]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zehn weitere Personen tragen ihn.
 — · מִיכָאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4317 gehört ihnen allen.
+
+Nature : personne

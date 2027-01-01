@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, son of ʾĂḥitūv
+# ʾĂḥiYYāh, son of ʾĂḥitūv
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). The name means “Yāh is my brother”. Yāh is a short form of **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). The name means “Yāh is my brother”. Yāh is a short form of **YHWH**.
 
 ## The kohén in the camp
 
-The war is here, and [[Shaʾul-fils-de-Qish|Shāʾūl]] is waiting under a tree with six hundred men. ʾĂḥiyyāh is near him. He is wearing the *ʾéfōd*, the garment used to ask **YHWH** a question (*1 Samuel* 14:3).
+The war is here, and [[Shaʾul-fils-de-Qish|Shāʾūl]] is waiting under a tree with six hundred men. ʾĂḥiYYāh is near him. He is wearing the *ʾéfōd*, the garment used to ask **YHWH** a question (*1 Samuel* 14:3).
 
 He comes from a wounded family. His great-grandfather is [[ʿEli-kohen-à-Shiloh|ʿÉlī]], the old **kohén** of [[Shiloh]]. His grandfather [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] died on the day the ark of **YHWH** was lost.
 
@@ -35,14 +35,14 @@ House: [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]], the father.
 
 Eight other people bear it.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh of Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, leader of the people under Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, son of ʾÉhūd]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, son of Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, keeper of the treasuries]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, the Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, father of Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe of Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh of Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, leader of the people under NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, son of ʾÉhūd]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, son of YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, keeper of the treasuries]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, the Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, father of Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe of Shəlomoh]]
 
 ## How we know this
 
@@ -55,3 +55,5 @@ Eight other people bear it.
 — · אֲחִיָּה
 
 Several people bear this name; the number 281 belongs to all of them.
+
+Nature : personne

@@ -34,3 +34,5 @@ El hombre del mismo nombre: [[ʿAner|ʿĀnéř]]. La ciudad que se da con ella: 
 — · עָנֵר
 
 El número 6063 sirve también para [[ʿAner|ʿĀnéř]], el hombre.
+
+Nature : lieu

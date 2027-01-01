@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay of the family of Zattūʾ
+# ʾÈlYōʿénay of the family of Zattūʾ
 
 ## Pronunciation
 
@@ -9,21 +9,21 @@
 
 ## The **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) means “towards **YHWH** are my eyes”.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי) means “towards **YHWH** are my eyes”.
 
 ## At the head of his people
 
-The family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] counted 945 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:8). Six of them are listed later because they married foreign women. ʾÈlyōʿénay is named first (*Ezra* 10:27). A few lines earlier, another [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] is in the same situation. That one is a **kohén**, a man who serves in the sanctuary (*Ezra* 10:22). Nothing connects the two men, except their name and their marriage.
+The family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] counted 945 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:8). Six of them are listed later because they married foreign women. ʾÈlYōʿénay is named first (*Ezra* 10:27). A few lines earlier, another [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]] is in the same situation. That one is a **kohén**, a man who serves in the sanctuary (*Ezra* 10:22). Nothing connects the two men, except their name and their marriage.
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay of the tribe of Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, son of Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, son of Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, trumpet player at the celebration]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén of the family of Pashḥūř]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay of the tribe of Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, son of Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, son of NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, trumpet player at the celebration]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén of the family of Pashḥūř]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Five other people bear it.
 — · אֶלְיוֹעֵינַי
 
 Several people bear this name; the number 454 belongs to all of them.
+
+Nature : personne

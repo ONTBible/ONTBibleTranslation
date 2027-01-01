@@ -1,4 +1,4 @@
-# ʿAzzūř, leader of the people under Nəḥèmyāh
+# ʿAzzūř, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -15,16 +15,16 @@
 
 ## Leaving the land, leaving the debts
 
-ʿAzzūř is the fourteenth of the leaders of the people, after [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]] (*Nehemiah* 10:18 (10:17)). No family with this name is counted among those of the first return.
+ʿAzzūř is the fourteenth of the leaders of the people, after [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh]] (*Nehemiah* 10:18 (10:17)). No family with this name is counted among those of the first return.
 
-He and the others make a promise that costs a great deal. One year out of seven, they will not farm their fields, and they will not claim what is owed to them (*Nehemiah* 10:32 (10:31)). Two other men named ʿAzzūř are known, both before him. [[ʿAzzur-pere-de-Ḥananyah|One]] is from [[Givʿon|Givʿōn]], and his son [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] is a **nāvīʾ** (*Jeremiah* 28:1).
+He and the others make a promise that costs a great deal. One year out of seven, they will not farm their fields, and they will not claim what is owed to them (*Nehemiah* 10:32 (10:31)). Two other men named ʿAzzūř are known, both before him. [[ʿAzzur-pere-de-Ḥananyah|One]] is from [[Givʿon|Givʿōn]], and his son [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] is a **nāvīʾ** (*Jeremiah* 28:1).
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, father of Yaʾăzanyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, father of Ḥănanyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, father of YaʾăzanYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, father of ḤănanYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · עַזּוּר
 
 Several people bear this name; the number 5809 belongs to all of them.
+
+Nature : personne

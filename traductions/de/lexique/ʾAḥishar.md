@@ -27,3 +27,5 @@ In der Liste haben fast alle Männer den Namen ihres Vaters bei sich. ʾĂḥīs
 ## Source
 
 301 · אֲחִישָׁר
+
+Nature : personne

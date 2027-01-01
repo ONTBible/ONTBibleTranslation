@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · עוּתַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 5793 gehört ihnen allen.
+
+Nature : personne

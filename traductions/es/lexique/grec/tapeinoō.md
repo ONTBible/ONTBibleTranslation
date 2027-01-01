@@ -14,7 +14,7 @@ Aplicado a alguien, significa humillar, rebajar. Se dice también del ayuno, en 
 
 ### Lo que el hebreo ponía ahí
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo usa ante todo para (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), «afligir»: 21 de los 55 usos comparados. El verbo hebreo es duro. Es el que dice lo que los jefes de los trabajos forzados le hacen a [[Yisraʾel|Yisřāʾél]] en [[Mitsrayim|Mitsřayim]] (*Éxodo* 1:11). Ahí es otro quien te doblega.
+La Septuaginta, la traducción griega de la Biblia hebrea, lo usa ante todo para (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), «afligir»: 21 de los 55 usos comparados. El verbo hebreo es duro. Es el que dice lo que los jefes de los trabajos forzados le hacen a [[Yisraʾel|YisřāʾÉl]] en [[Mitsrayim|Mitsřayim]] (*Éxodo* 1:11). Ahí es otro quien te doblega.
 
 ### Rebajarse uno mismo
 

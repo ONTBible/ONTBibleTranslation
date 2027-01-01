@@ -18,7 +18,7 @@ Eine Stadt in [[Yehudah|Yəhūdāh]] heißt [[Gedor-ville-de-Yehudah|Gədōř]],
 
 ## Siehe auch
 
-Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], der Vater.
+Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], der Vater.
 
 Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] und [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -32,3 +32,5 @@ Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aî
 — · גְּדוֹר
 
 Die Nummer 1446 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

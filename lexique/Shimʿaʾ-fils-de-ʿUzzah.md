@@ -23,13 +23,13 @@ Un autre [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] est de la même tribu. C'est
 
 Sa maison : [[ʿUzzah|ʿUzzāh]] son père.
 
-Son fils : [[Ḥaggiyyah|Ḥaggiyyāh]].
+Son fils : [[Ḥaggiyyah|ḤaggiYYāh]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, fils de Mīkhāʾél]]
+- [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ, fils de MīkhāʾÉl]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · שִׁמְעָא
 
 Plusieurs personnes portent ce nom ; le numéro 8092 est le leur à toutes.
+
+Nature : personne

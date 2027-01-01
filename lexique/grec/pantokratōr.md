@@ -14,11 +14,11 @@ Le nom est bâti sur *pas*, « tout », et sur *krateō*, « dominer, tenir e
 
 ### Les armées
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup : 136 emplois comparés. Dans 117 d'entre eux, l'hébreu a *tsāvāʾ*, « l'armée », surtout dans la formule « **YHWH** *des armées* », (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Quinze autres fois, c'est le nom *Shadday*. L'hébreu fait voir des troupes rangées. Le grec ne garde que celui qui les commande.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup : 136 emplois comparés. Dans 117 d'entre eux, l'hébreu a *tsāvāʾ*, « l'armée », surtout dans la formule « **YHWH** *des armées* », (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Quinze autres fois, c'est le nom **Shadday**. L'hébreu fait voir des troupes rangées. Le grec ne garde que celui qui les commande.
 
 ### Dans l'Apocalypse
 
-Neuf des dix emplois sont dans l'*Apocalypse*. Quatre vivants disent sans repos : « **Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *le* pantokratōr » (*Apocalypse* 4:8). C'est le cri entendu par [[Yeshaʿyahu|Yəshaʿyāhū]], où l'hébreu dit « **YHWH** *tsəvāʾōth* » (*Ésaïe* 6:3).
+Neuf des dix emplois sont dans l'*Apocalypse*. Quatre vivants disent sans repos : « **Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *le* pantokratōr » (*Apocalypse* 4:8). C'est le cri entendu par [[Yeshaʿyahu|YəshaʿYāhū]], où l'hébreu dit « **YHWH** *tsəvāʾōth* » (*Ésaïe* 6:3).
 
 À la fin du livre, la ville n'a pas de Temple, « *car le Seigneur* **ʾĔlohīm**, *le* pantokratōr, *est son Temple, et l'agneau* » (*Apocalypse* 21:22).
 

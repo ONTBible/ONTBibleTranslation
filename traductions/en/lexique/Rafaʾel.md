@@ -1,4 +1,4 @@
-# Řāfāʾél
+# ŘāfāʾÉl
 
 ## Pronunciation
 
@@ -17,21 +17,21 @@ He appears in the *Sefar Gibbaraya*, and there his charge is double: ==judgment 
 
 The book of *Ḥănōkh* says the same thing in two orders, given in a single breath: “*Bind [[ʿAzaʾzel|ʿĂzāʾzél]] hand and foot, and throw him into the darkness*”, then “*heal the **ʾèřèts** that the **malʾākhīm** have corrupted, and announce the healing of the **ʾèřèts***” (*Ḥănōkh* 10:4-7). ==To bind, then to heal: the same hand, the same mission.==
 
-In this book, there are ==four== of them looking down from above at the blood that is shed: [[Mikhaʾel|Mīkhāʾél]], ʾŪřīʾél, Řāfāʾél and [[Gavriʾel|Gavřīʾél]] (9:1). Another list counts seven of them, and there Řāfāʾél watches over the spirit of human beings (20:3).
+In this book, there are ==four== of them looking down from above at the blood that is shed: [[Mikhaʾel|MīkhāʾÉl]], ʾŪřīʾÉl, ŘāfāʾÉl and [[Gavriʾel|GavřīʾÉl]] (9:1). Another list counts seven of them, and there ŘāfāʾÉl watches over the spirit of human beings (20:3).
 
-The book of *Tobit* tells of the same charge in a house. A blind old man and a young woman in torment pray at the same hour, and Řāfāʾél is sent “*to heal them both*” (*Tobit* 3:16-17).
+The book of *Tobit* tells of the same charge in a house. A blind old man and a young woman in torment pray at the same hour, and ŘāfāʾÉl is sent “*to heal them both*” (*Tobit* 3:16-17).
 
 ## See also
 
-The other envoys who are named: [[Mīkhāʾél]], [[Yahōʾél]].
+The other envoys who are named: [[MīkhāʾÉl]], [[YahōʾÉl]].
 
 Where he appears: the letter of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] to [[Shemiḥazah]].
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it only once. There it reads *Řəfāʾél*.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it only once. There it reads *ŘəfāʾÉl*.
 - [*The Book of Enoch*, translated by R. H. Charles](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10), chapters 9, 10 and 20.
-- [“The Book of Giants”, translated by Michael Wise, Martin Abegg and Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996. In it, the letter of Ḥănōkh announces destruction for the day when Řāfāʾél comes.
+- [“The Book of Giants”, translated by Michael Wise, Martin Abegg and Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996. In it, the letter of Ḥănōkh announces destruction for the day when ŘāfāʾÉl comes.
 - [*Tobit* 3:16-17](https://www.biblegateway.com/passage/?search=Tobit%203%3A16-17&version=NRSVUE), in the NRSVue, an English translation.
 
 ## Source
@@ -39,3 +39,5 @@ Where he appears: the letter of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]
 7501 · רָפָאֵל
 
 This name is found in *1 Chronicles* 26:7.
+
+Nature : messager

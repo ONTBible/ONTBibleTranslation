@@ -37,3 +37,5 @@
 ## Source
 
 6825 · צְפוֹ
+
+Nature : personne

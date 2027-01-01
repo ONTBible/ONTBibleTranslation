@@ -14,7 +14,7 @@
 
 ## 第四个
 
-关于 Mishmannāh（米什玛恩纳¯°），我们知道他的支派和他的名次：到 [[Dawid|Dāwid]]（达¯威德）那里去的 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）人首领当中，他是“*第四个*”（*历代志上* 12:11 (12:10)）。[[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]]（艾˘利¯阿¯弗）是第三个，[[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]（易尔默雅¯°）是第五个。
+关于 Mishmannāh（米什玛恩纳¯°），我们知道他的支派和他的名次：到 [[Dawid|Dāwid]]（达¯威德）那里去的 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）人首领当中，他是“*第四个*”（*历代志上* 12:11 (12:10)）。[[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]]（艾˘利¯阿¯弗）是第三个，[[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]]（易尔默雅¯°）是第五个。
 
 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派在 [[Yarden|Yařdén]]（雅尔代恩）东边有好牧场，牲畜很多（*民数记* 32:1）。这些人丢下牛羊，进了荒漠，到 [[Dawid|Dāwid]]（达¯威德）藏身的地方去。
 
@@ -27,3 +27,5 @@
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

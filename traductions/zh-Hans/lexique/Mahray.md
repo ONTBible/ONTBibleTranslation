@@ -30,3 +30,5 @@ Mahřay（玛贺喇伊）是三十勇士中的一个，那是 [[Dawid|Dāwid]]�
 ## Source
 
 4121 · מַהְרַי
+
+Nature : personne

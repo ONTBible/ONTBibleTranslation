@@ -28,7 +28,7 @@ Die Brüder: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōq�
 Fünf weitere Personen tragen ihn.
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh, Sohn von ʾAḥʾāv]]
-- [[Yoʾash|Yōʾāsh, Sohn von ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, Sohn von ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh, Sohn von Shəmāʿāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, Sohn von Yəhōʾāḥāz]]
 - [[Yoʾash-pere-de-Gidʿon|Yōʾāsh, Vater von Gidʿōn]]
@@ -44,3 +44,5 @@ Fünf weitere Personen tragen ihn.
 — · יוֹאָשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3101 gehört ihnen allen.
+
+Nature : personne

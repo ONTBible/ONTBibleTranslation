@@ -1,4 +1,4 @@
-# Yéshūaʿ, son of Qadmīʾél
+# Yéshūaʿ, son of QadmīʾÉl
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## Group facing group, to sing
 
-Yéshūaʿ is one of the leaders of the [[Lewi|Ləwiyyim]], with [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] and [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Their brothers stand facing them, “*guard facing guard*”, to praise and thank God (*Nehemiah* 12:24). It was [[Dawid|Dāwid]] who had ordered it so, centuries earlier.
+Yéshūaʿ is one of the leaders of the [[Lewi|Ləwiyyim]], with [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] and [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]. Their brothers stand facing them, “*guard facing guard*”, to praise and thank God (*Nehemiah* 12:24). It was [[Dawid|Dāwid]] who had ordered it so, centuries earlier.
 
-In other lists, a [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] and a [[Qadmiʾel|Qadmīʾél]] are side by side, without being father and son (*Ezra* 2:40). The word “son” perhaps comes from a copying mistake.
+In other lists, a [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] and a [[Qadmiʾel|QadmīʾÉl]] are side by side, without being father and son (*Ezra* 2:40). The word “son” perhaps comes from a copying mistake.
 
 ## See also
 
-House: [[Qadmiʾel|Qadmīʾél]], the father.
+House: [[Qadmiʾel|QadmīʾÉl]], the father.
 
 ## The same name
 
@@ -30,7 +30,7 @@ Eight other people bear it.
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ of the family of Paḥath Mōʾāv]]
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ of the ninth group of kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, distributor in the towns of the kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, son of ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, son of ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, son of ʾĔlīʿèzèř]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, father of Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, father of ʿÉzèř]]
@@ -47,3 +47,5 @@ Eight other people bear it.
 — · יֵשׁוּעַ
 
 Several people bear this name; the number 3442 belongs to all of them.
+
+Nature : personne

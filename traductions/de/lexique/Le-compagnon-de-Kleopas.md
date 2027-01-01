@@ -10,7 +10,7 @@ Beim Gehen sprechen sie noch einmal über alles, was gerade geschehen ist. Ein U
 
 Der Unbekannte fragt, wovon sie sprechen. Sie bleiben stehen, mit finsterem Gesicht. [[Kleopas]] antwortet zuerst. Danach lässt *Lukas* beide zusammen sprechen. Sie erzählen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus [[Natsrat|Nātsəřath]], „*einem **nāvīʾ**, mächtig in Taten und in Worten*“, den die Oberen ausgeliefert haben und der gekreuzigt wurde (*Lukas* 24:19-20).
 
-„*Und wir, wir hofften, dass er es war, der [[Yisraʾel|Yisřāʾél]] befreien würde*“ (*Lukas* 24:21). Sie sprechen in der Vergangenheit. Dabei wissen sie, dass Frauen an eben diesem Morgen das Grab leer gefunden haben und dass man ihnen gesagt hat, dass er lebt. Andere sind hingegangen und haben nachgesehen. „*Aber ihn, ihn haben sie nicht gesehen*“ (*Lukas* 24:24).
+„*Und wir, wir hofften, dass er es war, der [[Yisraʾel|YisřāʾÉl]] befreien würde*“ (*Lukas* 24:21). Sie sprechen in der Vergangenheit. Dabei wissen sie, dass Frauen an eben diesem Morgen das Grab leer gefunden haben und dass man ihnen gesagt hat, dass er lebt. Andere sind hingegangen und haben nachgesehen. „*Aber ihn, ihn haben sie nicht gesehen*“ (*Lukas* 24:24).
 
 Der Unbekannte findet, dass sie sehr langsam sind, sich auf das zu stützen, was die **nəvīʾīm** gesagt haben. Er beginnt mit [[Mosheh|Moshèh]] und erklärt ihnen, Buch für Buch, was ihn betrifft.
 
@@ -35,3 +35,5 @@ Nun erzählen auch sie von dem Weg und davon, wie sie ihn erkannt haben, als er 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

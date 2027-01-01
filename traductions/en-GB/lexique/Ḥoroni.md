@@ -13,9 +13,9 @@
 
 ## A label stuck on one man only
 
-The word is used only for [[Sanvallat]], the man who does not want to see [[Yerushalayim|Yəřūshālayim]] rise again. When [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arrives with the king's letters, “[[Sanvallat]] *the Ḥořonī*” hears of it and takes it very badly (*Nehemiah* 2:10). Then he mocks (2:19).
+The word is used only for [[Sanvallat]], the man who does not want to see [[Yerushalayim|Yəřūshālayim]] rise again. When [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] arrives with the king's letters, “[[Sanvallat]] *the Ḥořonī*” hears of it and takes it very badly (*Nehemiah* 2:10). Then he mocks (2:19).
 
-The third time, at the end of the book, the word hurts: a grandson of the high **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] has become “*son-in-law of [[Sanvallat]] the Ḥořonī*”. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] drives him out (13:28).
+The third time, at the end of the book, the word hurts: a grandson of the high **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] has become “*son-in-law of [[Sanvallat]] the Ḥořonī*”. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] drives him out (13:28).
 
 ## Where does he come from?
 
@@ -31,3 +31,5 @@ Two places are possible. Some think of [[Bet-Ḥoron|Béth Ḥōřōn]], two vil
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

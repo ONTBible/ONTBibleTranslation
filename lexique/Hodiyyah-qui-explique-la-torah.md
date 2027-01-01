@@ -1,4 +1,4 @@
-# Hōdiyyāh, qui explique la tōřāh
+# HōdiYYāh, qui explique la tōřāh
 
 ## Prononciation
 
@@ -9,27 +9,27 @@
 
 ## Le **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le septième de treize
 
-Hōdiyyāh est un [[Lewi|Léwī]], de la tribu qui sert au temple. Au premier jour du septième mois, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la *tōřāh* à tout le peuple, à [[Yerushalayim|Yəřūshālayim]]. Hōdiyyāh fait partie des hommes qui l'expliquent aux gens. Son nom est juste au milieu de la liste, le septième sur treize (*Néhémie* 8:7).
+HōdiYYāh est un [[Lewi|Léwī]], de la tribu qui sert au temple. Au premier jour du septième mois, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la *tōřāh* à tout le peuple, à [[Yerushalayim|Yəřūshālayim]]. HōdiYYāh fait partie des hommes qui l'expliquent aux gens. Son nom est juste au milieu de la liste, le septième sur treize (*Néhémie* 8:7).
 
 ## « Levez-vous »
 
-Trois semaines plus tard, l'ambiance a changé. Le peuple jeûne, vêtu de toile de sac. Pendant un quart du jour on lit le livre, pendant un autre quart on avoue ses fautes. Alors huit [[Lewi|Ləwiyyim]] prennent la parole, et Hōdiyyāh est l'un d'eux : « *Levez-vous, bénissez **YHWH** votre Dieu, de l'**ʿōlām** jusqu'à l'**ʿōlām*** » (*Néhémie* 9:5). D'aussi loin qu'on puisse remonter, et aussi loin qu'on puisse aller.
+Trois semaines plus tard, l'ambiance a changé. Le peuple jeûne, vêtu de toile de sac. Pendant un quart du jour on lit le livre, pendant un autre quart on avoue ses fautes. Alors huit [[Lewi|Ləwiyyim]] prennent la parole, et HōdiYYāh est l'un d'eux : « *Levez-vous, bénissez **YHWH** votre Dieu, de l'**ʿōlām** jusqu'à l'**ʿōlām*** » (*Néhémie* 9:5). D'aussi loin qu'on puisse remonter, et aussi loin qu'on puisse aller.
 
 ## Son nom sous le sceau
 
-Le peuple écrit ensuite ce qu'il promet. Hōdiyyāh est parmi les [[Lewi|Ləwiyyim]] qui scellent le document, entre [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] et [[Qelitaʾ|Qəlītāʾ]] (*Néhémie* 10:11 (10:10)). Un [[Hodiyyah-Lewi-nomme-avec-Beninu|deuxième Léwī]] du même nom scelle aussi, quelques lignes plus bas.
+Le peuple écrit ensuite ce qu'il promet. HōdiYYāh est parmi les [[Lewi|Ləwiyyim]] qui scellent le document, entre [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh]] et [[Qelitaʾ|Qəlītāʾ]] (*Néhémie* 10:11 (10:10)). Un [[Hodiyyah-Lewi-nomme-avec-Beninu|deuxième Léwī]] du même nom scelle aussi, quelques lignes plus bas.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī nommé avec Bənīnū]]
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, sœur de Naḥam]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī nommé avec Bənīnū]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, sœur de Naḥam]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · הוֹדִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 1941 est le leur à toutes.
+
+Nature : personne

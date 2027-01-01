@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yəhōʾāḥāz* / יְהוֹאָחָז). Der Name bedeutet „**YHWH** hat ergriffen“. Es ist derselbe Name wie ʾĂḥazyāhū, mit seinen beiden Hälften in anderer Reihenfolge. *2. Könige* 14:1 schreibt ihn kürzer: *Yōʾāḥāz*.
+(*Yəhōʾāḥāz* / יְהוֹאָחָז). Der Name bedeutet „**YHWH** hat ergriffen“. Es ist derselbe Name wie ʾĂḥazYāhū, mit seinen beiden Hälften in anderer Reihenfolge. *2. Könige* 14:1 schreibt ihn kürzer: *Yōʾāḥāz*.
 
 ## Ein Heer, zu Staub geworden
 
-Yəhōʾāḥāz folgt seinem Vater [[Yehuʾ|Yéhūʾ]] nach und herrscht siebzehn Jahre über [[Yisraʾel|Yisřāʾél]], in [[Shomron|Shoməřōn]] (*2. Könige* 13:1). Das Buch beurteilt ihn schlecht: Er tut, „*was in den Augen von **YHWH** **řaʿ** ist*“, und geht auf dem Weg des ersten [[Yarovʿam|Yāřovʿām]] weiter, der die goldenen Kälber aufgestellt hatte.
+Yəhōʾāḥāz folgt seinem Vater [[Yehuʾ|Yéhūʾ]] nach und herrscht siebzehn Jahre über [[Yisraʾel|YisřāʾÉl]], in [[Shomron|Shoməřōn]] (*2. Könige* 13:1). Das Buch beurteilt ihn schlecht: Er tut, „*was in den Augen von **YHWH** **řaʿ** ist*“, und geht auf dem Weg des ersten [[Yarovʿam|Yāřovʿām]] weiter, der die goldenen Kälber aufgestellt hatte.
 
-Während seiner ganzen Herrschaft unterdrückt [[Ḥazaʾel|Ḥăzāʾél]], der **mèlèkh** von [[ʾAram|ʾĂřām]], das Land. Er nimmt ihm Städte weg. Am Ende ist das Heer schnell gezählt: fünfzig Reiter, zehn Wagen, zehntausend Mann zu Fuß. ==Der **mèlèkh** von [[ʾAram|ʾĂřām]] hatte sie „*wie den Staub, den man zertritt*“ gemacht== (*2. Könige* 13:7).
+Während seiner ganzen Herrschaft unterdrückt [[Ḥazaʾel|ḤăzāʾÉl]], der **mèlèkh** von [[ʾAram|ʾĂřām]], das Land. Er nimmt ihm Städte weg. Am Ende ist das Heer schnell gezählt: fünfzig Reiter, zehn Wagen, zehntausend Mann zu Fuß. ==Der **mèlèkh** von [[ʾAram|ʾĂřām]] hatte sie „*wie den Staub, den man zertritt*“ gemacht== (*2. Könige* 13:7).
 
 ## Ein Retter ohne Namen
 
-Mitten in diesem Unglück fleht Yəhōʾāḥāz zu **YHWH**, und **YHWH** hört ihn, „*denn er sah die Unterdrückung von [[Yisraʾel|Yisřāʾél]]*“ (*2. Könige* 13:4). Er gibt dem Land einen Retter. Die Leute können wieder in ihren Zelten wohnen wie zuvor.
+Mitten in diesem Unglück fleht Yəhōʾāḥāz zu **YHWH**, und **YHWH** hört ihn, „*denn er sah die Unterdrückung von [[Yisraʾel|YisřāʾÉl]]*“ (*2. Könige* 13:4). Er gibt dem Land einen Retter. Die Leute können wieder in ihren Zelten wohnen wie zuvor.
 
 Wer ist dieser Retter? Der Vers nennt ihn nicht. Er fügt hinzu, dass sich deshalb am Verhalten des Volkes nichts ändert. Ein heiliger Pfahl, eine [[ʾAsherah|ʾĂshéřāh]], bleibt in [[Shomron|Shoməřōn]] stehen (*2. Könige* 13:6).
 
@@ -29,9 +29,9 @@ Wer ist dieser Retter? Der Vers nennt ihn nicht. Er fügt hinzu, dass sich desha
 
 Yəhōʾāḥāz stirbt und wird in [[Shomron|Shoməřōn]] begraben. Sein Sohn [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] wird **mèlèkh** (*2. Könige* 13:9).
 
-Auf der anderen Seite stirbt auch [[Ḥazaʾel|Ḥăzāʾél]], und [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] folgt ihm nach. Dreimal schlägt ihn [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]. Er holt die Städte zurück, die sein Vater verloren hatte (*2. Könige* 13:25).
+Auf der anderen Seite stirbt auch [[Ḥazaʾel|ḤăzāʾÉl]], und [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] folgt ihm nach. Dreimal schlägt ihn [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]. Er holt die Städte zurück, die sein Vater verloren hatte (*2. Könige* 13:25).
 
-In den folgenden Erzählungen dient der Name von Yəhōʾāḥāz nur noch dazu, diesen Sohn vorzustellen. Als [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], der **mèlèkh** von [[Yehudah|Yəhūdāh]], ihn zum Kampf herausfordert, wendet er sich an „[[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]*, Sohn von Yəhōʾāḥāz, Sohn von [[Yehuʾ|Yéhūʾ]]*“ (*2. Chronik* 25:17).
+In den folgenden Erzählungen dient der Name von Yəhōʾāḥāz nur noch dazu, diesen Sohn vorzustellen. Als [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], der **mèlèkh** von [[Yehudah|Yəhūdāh]], ihn zum Kampf herausfordert, wendet er sich an „[[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]*, Sohn von Yəhōʾāḥāz, Sohn von [[Yehuʾ|Yéhūʾ]]*“ (*2. Chronik* 25:17).
 
 ## Siehe auch
 
@@ -43,7 +43,7 @@ Der Sohn: [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]].
 
 Eine weitere Person trägt ihn.
 
-- [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz, Sohn von Yoʾshiyyāhū]]
+- [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz, Sohn von YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -56,3 +56,5 @@ Eine weitere Person trägt ihn.
 — · יְהוֹאָחָז
 
 Mehrere Personen tragen diesen Namen; die Nummer 3059 gehört ihnen allen.
+
+Nature : personne

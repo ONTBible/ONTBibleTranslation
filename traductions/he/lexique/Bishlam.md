@@ -25,3 +25,5 @@
 ## Source
 
 1312 · בִּשְׁלָם
+
+Nature : personne

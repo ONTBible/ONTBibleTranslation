@@ -23,7 +23,7 @@ So Greek had two words where Hebrew has only one. The **bāsāř** is the flesh 
 
 ### What Hebrew puts into this word
 
-“*All* **bāsāř** *is grass*” (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), a voice cries out in the book of [[Yeshaʿyahu|Yəshaʿyāhū]], and two verses later: “*and the* **Dāvāř** *of our* **ʾĔlohīm** *stands* **lə-ʿōlām**” (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Isaiah* 40:6 and 40:8. Nothing there says that **bāsāř** is bad; it is fragile, and it passes.
+“*All* **bāsāř** *is grass*” (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), a voice cries out in the book of [[Yeshaʿyahu|YəshaʿYāhū]], and two verses later: “*and the* **Dāvāř** *of our* **ʾĔlohīm** *stands* **lə-ʿōlām**” (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Isaiah* 40:6 and 40:8. Nothing there says that **bāsāř** is bad; it is fragile, and it passes.
 
 Elsewhere, the same book sets **bāsāř** against something other than itself: “*their horses are* **bāsāř**, *and not* **řūaḥ**” (*wə-sūséhèm bāsāř wə-loʾ řūaḥ* / וְסוּסֵיהֶם בָּשָׂר וְלֹא רוּחַ), *Isaiah* 31:3. The same verse had just said: “[[Mitsrayim|Mitsřayim]] *is* **ʾādām**, *and not* **ʾÉl**”. ==What stands opposite **bāsāř** is not a soul lodged inside it: it is whatever is on the side of **ʾÉl**.==
 

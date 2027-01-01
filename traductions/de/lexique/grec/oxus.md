@@ -13,7 +13,7 @@ Eine gut geschliffene Klinge ist (*oxus* / ὀξύς): Sie schneidet. Das Wort b
 
 Die Offenbarung setzt es siebenmal, immer für eine Klinge: dreimal für ein Schwert, viermal für eine Sichel. Das Schwert hält niemand in der Hand. Es kommt aus einem Mund: „*Aus seinem Mund kam ein zweischneidiges Schwert,* oxeia“ (*Offenbarung* 1:16).
 
-Dieses Bild hatte schon [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Er hat meinen Mund wie ein scharfes Schwert gemacht*“ (*Jesaja* 49:2). Das hebräische Adjektiv ist *ḥaddāh*, und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dafür *oxus*. So macht sie es an allen drei verglichenen Stellen dieses Adjektivs.
+Dieses Bild hatte schon [[Yeshaʿyahu|YəshaʿYāhū]]: „*Er hat meinen Mund wie ein scharfes Schwert gemacht*“ (*Jesaja* 49:2). Das hebräische Adjektiv ist *ḥaddāh*, und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dafür *oxus*. So macht sie es an allen drei verglichenen Stellen dieses Adjektivs.
 
 Um Schnelligkeit geht es nur ein einziges Mal, in einer Reihe von Worten der Schrift, die [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert: „oxeis *sind ihre Füße, Blut zu vergießen*“ (*Römer* 3:15). In *Jesaja* 59:7 laufen und eilen diese Füße.
 

@@ -42,3 +42,5 @@
 ## Source
 
 634 · אֵסַר־חַדּוֹן
+
+Nature : personne

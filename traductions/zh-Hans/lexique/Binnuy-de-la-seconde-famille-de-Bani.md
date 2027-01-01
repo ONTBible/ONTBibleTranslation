@@ -21,7 +21,7 @@
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Binnūy（比恩努¯伊）]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy（比恩努¯伊），Ḥénādād（黑纳¯达¯德）的儿子]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy（比恩努¯伊），Nōʿadyāh（诺¯亚德雅¯°）的父亲]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（比恩努¯伊），NōʿadYāh（诺¯亚德雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · בִּנּוּי
 
 叫这个名字的不止一个人；编号 1131 是他们共用的。
+
+Nature : personne

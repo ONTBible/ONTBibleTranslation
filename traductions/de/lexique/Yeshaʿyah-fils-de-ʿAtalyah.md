@@ -1,4 +1,4 @@
-# Yəshaʿyāh, Sohn von ʿĂthalyāh
+# YəshaʿYāh, Sohn von ʿĂthalYāh
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) bedeutet „die Befreiung von Yāh“, die von ihm kommt. Yāh ist eine Kurzform von **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) bedeutet „die Befreiung von Yāh“, die von ihm kommt. Yāh ist eine Kurzform von **YHWH**.
 
 ## Siebzig Männer von ʿÉlām
 
-Yəshaʿyāh, Sohn von [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], führt die Männer der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] an, die [[Bavel|Bāvèl]] mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] verlassen. Es sind siebzig (*Esra* 8:7). Bei der ersten Rückkehr, lange vor ihnen, waren 1.254 Männer dieser Familie aufgebrochen.
+YəshaʿYāh, Sohn von [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]], führt die Männer der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] an, die [[Bavel|Bāvèl]] mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] verlassen. Es sind siebzig (*Esra* 8:7). Bei der ersten Rückkehr, lange vor ihnen, waren 1.254 Männer dieser Familie aufgebrochen.
 
-Der **nāvīʾ**, dessen Namen ein Buch der Bibel trägt, heißt [[Yeshaʿyahu|Yəshaʿyāhū]]: Es ist derselbe Name, in einer längeren Form. Ein anderer [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] schließt sich der Reise unterwegs an.
+Der **nāvīʾ**, dessen Namen ein Buch der Bibel trägt, heißt [[Yeshaʿyahu|YəshaʿYāhū]]: Es ist derselbe Name, in einer längeren Form. Ein anderer [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] schließt sich der Reise unterwegs an.
 
 ## Siehe auch
 
-Das Haus: [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], der Vater.
+Das Haus: [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh aus der Familie von Məřāřī]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, Sohn von Ḥănanyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, Vater von ʾĪthīʾél]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh aus der Familie von Məřāřī]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, Sohn von ḤănanYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, Vater von ʾĪthīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יְשַׁעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.
+
+Nature : personne

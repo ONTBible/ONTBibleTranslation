@@ -13,9 +13,9 @@
 
 ## Una etiqueta pegada a un solo hombre
 
-La palabra solo se usa para [[Sanvallat]], el hombre que no quiere ver a [[Yerushalayim|Yəřūshālayim]] levantarse de nuevo. Cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] llega con las cartas del rey, «[[Sanvallat]] *el Ḥořonī*» se entera y le sienta muy mal (*Nehemías* 2:10). Después se burla (2:19).
+La palabra solo se usa para [[Sanvallat]], el hombre que no quiere ver a [[Yerushalayim|Yəřūshālayim]] levantarse de nuevo. Cuando [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] llega con las cartas del rey, «[[Sanvallat]] *el Ḥořonī*» se entera y le sienta muy mal (*Nehemías* 2:10). Después se burla (2:19).
 
-La tercera vez, al final del libro, la palabra duele: un nieto del gran **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] se ha convertido en «*yerno de [[Sanvallat]] el Ḥořonī*». [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lo expulsa (13:28).
+La tercera vez, al final del libro, la palabra duele: un nieto del gran **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] se ha convertido en «*yerno de [[Sanvallat]] el Ḥořonī*». [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lo expulsa (13:28).
 
 ## ¿De dónde viene?
 
@@ -31,3 +31,5 @@ Se duda entre dos lugares. Unos piensan en [[Bet-Ḥoron|Béth Ḥōřōn]], dos
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

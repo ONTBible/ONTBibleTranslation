@@ -15,7 +15,7 @@
 
 ## 第三个儿子
 
-[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）来到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），要在 [[Yishai|Yishay]]（易沙伊）的儿子当中找一位将来的 **mèlèkh**（麦列赫）。他们一个一个从他面前走过。第三个走上前来。“*这一个，**YHWH** 也没有拣选*”（*撒母耳记上* 16:9）。选中的是最小的那个，[[Dawid|Dāwid]]（达¯威德）。
+[[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）来到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），要在 [[Yishai|Yishay]]（易沙伊）的儿子当中找一位将来的 **mèlèkh**（麦列赫）。他们一个一个从他面前走过。第三个走上前来。“*这一个，**YHWH** 也没有拣选*”（*撒母耳记上* 16:9）。选中的是最小的那个，[[Dawid|Dāwid]]（达¯威德）。
 
 不久以后，他和两个哥哥跟着 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）去同 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）打仗（*撒母耳记上* 17:13）。[[Dawid|Dāwid]]（达¯威德）迎战 [[Golyat|Golyāth]]（戈勒雅¯思）的那一天，正是来给他们送饼的。
 
@@ -31,7 +31,7 @@
 
 家人：父亲 [[Yishai|Yishay]]（易沙伊）。
 
-兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
 
 儿子：[[Yonadav|Yōnādāv]]（约¯纳¯达¯弗）。
 
@@ -44,3 +44,5 @@
 ## Source
 
 8093 · שִׁמְעָה
+
+Nature : personne

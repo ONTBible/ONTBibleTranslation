@@ -28,7 +28,7 @@
 
 両親：父[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）、母[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Midyan|Midyān]]（ミㇳ゙ヤーン）、[[Yishbaq|Yishbāq]]（イィㇱバーʿㇰ）、[[Shuaḥ|Shūaḥ]]（シューァʿㇵ）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Midyan|Midyān]]（ミㇳ゙ヤーン）、[[Yishbaq|Yishbāq]]（イィㇱバーʿㇰ）、[[Shuaḥ|Shūaḥ]]（シューァʿㇵ）。
 
 子ども：[[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]]（シェ˘ヴァーʾ）、[[Dedan-fils-de-Yoqshan|Dədān]]（デ˘ダーン）。
 
@@ -41,3 +41,5 @@
 ## Source
 
 3370 · יׇקְשָׁן
+
+Nature : personne

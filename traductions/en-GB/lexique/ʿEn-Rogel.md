@@ -21,7 +21,7 @@ The spring is just outside [[Yerushalayim|Yəřūshālayim]], at the foot of the
 
 ## The feast cut short
 
-Years later, [[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] wants to reign. He invites a crowd near the spring, at the stone of [[Zoḥelet|Zoḥèlèth]], and slaughters sheep, oxen and fattened calves (*1 Kings* 1:9).
+Years later, [[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniYYāhū]] wants to reign. He invites a crowd near the spring, at the stone of [[Zoḥelet|Zoḥèlèth]], and slaughters sheep, oxen and fattened calves (*1 Kings* 1:9).
 
 They are finishing their meal when they hear noise in the city (*1 Kings* 1:41). ==[[Shelomoh|Shəlomoh]] has just been made king, at another spring, [[Giḥon-source-de-Yerushalayim|Giḥōn]].== The guests get up, trembling, and each goes his own way (*1 Kings* 1:49).
 
@@ -31,7 +31,7 @@ It is often recognized in the well of Bir Ayyub, to the south of the old city, i
 
 ## See also
 
-The one who passes on the news: [[La-servante-de-ʿEn-Rogel|the servant girl]]. The one who holds his feast there: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+The one who passes on the news: [[La-servante-de-ʿEn-Rogel|the servant girl]]. The one who holds his feast there: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## How we know this
 
@@ -43,3 +43,5 @@ The one who passes on the news: [[La-servante-de-ʿEn-Rogel|the servant girl]]. 
 ## Source
 
 5883 · עֵין רֹגֵל
+
+Nature : lieu

@@ -20,7 +20,7 @@ This brings to mind **təshūvāh**, the return towards **ʾĔlohīm**, which is
 
 ### Led there, and given it
 
-People do not always come to it alone. “*The goodness* of **ʾĔlohīm** *leads you to* metanoia” (*Romans* 2:4). Elsewhere, it is given to [[Yisraʾel|Yisřāʾél]] (*Acts of the Apostles* 5:31).
+People do not always come to it alone. “*The goodness* of **ʾĔlohīm** *leads you to* metanoia” (*Romans* 2:4). Elsewhere, it is given to [[Yisraʾel|YisřāʾÉl]] (*Acts of the Apostles* 5:31).
 
 ## How we know this
 

@@ -1,4 +1,4 @@
-# Yishmaʿyāh
+# YishmaʿYāh
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yishmaʿyāh* / יִשְׁמַעְיָה) significa «Yāh oye». *Yāh* es una forma corta de **YHWH**.
+(*YishmaʿYāh* / יִשְׁמַעְיָה) significa «Yāh oye». *Yāh* es una forma corta de **YHWH**.
 
 ## Un hombre de Givʿōn
 
-Yishmaʿyāh es «*el [[Givʿon|Givʿōnī]], **gibbōř** entre los Treinta y a la cabeza de los Treinta*» (*1 Crónicas* 12:4). Un **gibbōř** es un hombre cuyo peso está en su fuerza. Los Treinta son una tropa escogida de [[Dawid|Dāwid]].
+YishmaʿYāh es «*el [[Givʿon|Givʿōnī]], **gibbōř** entre los Treinta y a la cabeza de los Treinta*» (*1 Crónicas* 12:4). Un **gibbōř** es un hombre cuyo peso está en su fuerza. Los Treinta son una tropa escogida de [[Dawid|Dāwid]].
 
 Su ciudad tiene una larga historia. En tiempos de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], sus habitantes habían logrado con astucia que los dejaran con vida (*Josué* 9:15). [[Shaʾul-fils-de-Qish|Shāʾūl]], más tarde, quiso hacerlos desaparecer (*2 Samuel* 21:2). Se entiende que un hombre de [[Givʿon|Givʿōn]] haya podido elegir a [[Dawid|Dāwid]]. El versículo, en cambio, no da ninguna razón.
 
@@ -29,3 +29,5 @@ Su ciudad tiene una larga historia. En tiempos de [[Yehoshuaʿ-fils-de-Nun|Yəh�
 — · יִשְׁמַעְיָה
 
 Varias personas llevan este nombre; el número 3460 es el de todas ellas.
+
+Nature : personne

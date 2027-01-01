@@ -18,15 +18,15 @@ Die Liste der Rückkehr aus [[Bavel|Bāvèl]] zählt „*die Söhne von Sənāʾ
 
 ## Das Fischtor
 
-Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arbeiten die Söhne von Sənāʾāh an der Mauer von [[Yerushalayim|Yəřūshālayim]]. Sie bauen das Fischtor. Sie setzen die Balken ein, dann die Torflügel, die Schlösser und die Riegel (*Nehemia* 3:3).
+Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] arbeiten die Söhne von Sənāʾāh an der Mauer von [[Yerushalayim|Yəřūshālayim]]. Sie bauen das Fischtor. Sie setzen die Balken ein, dann die Torflügel, die Schlösser und die Riegel (*Nehemia* 3:3).
 
 ## Ein Name bei den Söhnen von Binyāmin
 
-Zwei Männer aus dem Stamm [[Binyamin|Binyāmin]] sind mit einem fast gleichen Namen verbunden, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] ist einer von ihnen (*1. Chronik* 9:7). Der andere, [[Yehudah-second-sur-la-ville|Yəhūdāh]], ist der zweite Verantwortliche der Stadt (*Nehemia* 11:9). Man weiß nicht, ob Sənāʾāh und Sənūʾāh derselbe Name sind.
+Zwei Männer aus dem Stamm [[Binyamin|Binyāmin]] sind mit einem fast gleichen Namen verbunden, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|HōdawYāh]] ist einer von ihnen (*1. Chronik* 9:7). Der andere, [[Yehudah-second-sur-la-ville|Yəhūdāh]], ist der zweite Verantwortliche der Stadt (*Nehemia* 11:9). Man weiß nicht, ob Sənāʾāh und Sənūʾāh derselbe Name sind.
 
 ## Siehe auch
 
-Die Kinder: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] und [[Yehudah-second-sur-la-ville|Yəhūdāh]].
+Die Kinder: [[Hodawyah-pere-de-Meshullam|HōdawYāh]] und [[Yehudah-second-sur-la-ville|Yəhūdāh]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Die Kinder: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] und [[Yehudah-second-sur-l
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

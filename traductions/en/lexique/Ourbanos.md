@@ -28,3 +28,5 @@ The Anointed One is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The Greek word used here
 G3773 · Οὐρβανός
 
 This name comes to us only from the Greek of the New Testament: Οὐρβανός.
+
+Nature : personne

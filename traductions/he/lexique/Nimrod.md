@@ -52,3 +52,5 @@
 ## Source
 
 5248 · נִמְרֹד
+
+Nature : personne

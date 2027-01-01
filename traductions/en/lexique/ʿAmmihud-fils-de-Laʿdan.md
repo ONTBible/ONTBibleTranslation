@@ -37,8 +37,8 @@ Son: [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]].
 Four other people bear it.
 
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd, son of ʿOmřī]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, father of Pədahʾél]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, father of Shəmūʾél]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, father of PədahʾÉl]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, father of ShəmūʾÉl]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd, father of Talmay]]
 
 ## How we know this
@@ -52,3 +52,5 @@ Four other people bear it.
 — · עַמִּיהוּד
 
 Several people bear this name; the number 5989 belongs to all of them.
+
+Nature : personne

@@ -31,3 +31,5 @@
 ## Source
 
 4235 · מָחוֹל
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## 喪の日
 
-第七の月の二十四日です。人々は断食し、粗布をまとい、土をかぶってやって来ます。どれも喪のしるしです（*ネヘミヤ記* 9:1）。Bunnī（ブンニー）は、段の上に上り、みなの前で**YHWH**に向かって叫ぶ八人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一人です。五人目で、[[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]]（シェ˘ヴァンヤー）と[[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（シェーレーヴェ˘ヤー）の間にいます（*ネヘミヤ記* 9:4）。
+第七の月の二十四日です。人々は断食し、粗布をまとい、土をかぶってやって来ます。どれも喪のしるしです（*ネヘミヤ記* 9:1）。Bunnī（ブンニー）は、段の上に上り、みなの前で**YHWH**に向かって叫ぶ八人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一人です。五人目で、[[Shevanyah-Lewi-sur-les-marches|ShəvanYāh]]（シェ˘ヴァンヤー）と[[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]（シェーレーヴェ˘ヤー）の間にいます（*ネヘミヤ記* 9:4）。
 
 同じ節に二人の[[Bani-qui-explique-la-torah|Bānī]]（バーニー）がいるので、八つの名のうち三つがほとんど同じ名ということになります。
 
@@ -21,8 +21,8 @@
 
 ほかに2人がこの名を持っています。
 
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī（ブンニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī（ブーンニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の父]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī（ブンニー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī（ブーンニー）、ḤăshavYāh（ʿハ˘シャヴヤー）の父]]
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 — · בֻּנִּי
 
 この名を持つ人は何人もいます。1138番は、その全員に共通の番号です。
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ## What the word says
 
-[[ʾEliyyahu|ʾÉliyyāhū]] thinks he is the only one left. The answer he gets is a number: “*I have kept for myself* heptakiskhilious *men, who have not bent the knee before* [[Baʿal]]” (*Romans* 11:4). The word (*heptakiskhilioi* / ἑπτακισχίλιοι) means seven thousand. Greek builds it like a multiplication: *heptakis*, “seven times”, and *khilioi*, “thousand”.
+[[ʾEliyyahu|ʾÉliYYāhū]] thinks he is the only one left. The answer he gets is a number: “*I have kept for myself* heptakiskhilious *men, who have not bent the knee before* [[Baʿal]]” (*Romans* 11:4). The word (*heptakiskhilioi* / ἑπτακισχίλιοι) means seven thousand. Greek builds it like a multiplication: *heptakis*, “seven times”, and *khilioi*, “thousand”.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is quoting the book of Kings, where the Hebrew says it in two words, *shivʿath ʾălāfīm*, “seven thousands” (*1 Kings* 19:18).
 

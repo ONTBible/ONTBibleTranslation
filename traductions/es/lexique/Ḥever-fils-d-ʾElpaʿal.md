@@ -14,7 +14,7 @@
 
 ## Cuatro nombres en un versículo
 
-El versículo cabe en cuatro nombres: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] y Ḥèvèř (*1 Crónicas* 8:17). Son hijos de [[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]], una familia instalada en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
+El versículo cabe en cuatro nombres: [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] y Ḥèvèř (*1 Crónicas* 8:17). Son hijos de [[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]], una familia instalada en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
 
 Más conocido es [[Ḥever-le-Qeni|otro Ḥèvèř]]. Fue en la tienda de su **ʾishshāh**, [[Yaʿel|Yāʿél]], donde vino a esconderse el comandante enemigo [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] (*Jueces* 4:17).
 
@@ -22,7 +22,7 @@ Más conocido es [[Ḥever-le-Qeni|otro Ḥèvèř]]. Fue en la tienda de su **�
 
 Su casa: [[ʾElpaʿal|ʾÈlpaʿal]], su padre.
 
-Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## El mismo nombre
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · חֶבֶר
 
 Varias personas llevan este nombre; el número 2268 es el de todas ellas.
+
+Nature : personne

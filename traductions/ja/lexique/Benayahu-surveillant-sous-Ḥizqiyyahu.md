@@ -1,4 +1,4 @@
-# Bənāyāhū（ベ˘ナーヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督
+# BənāYāhū（ベ˘ナーヤーフー）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督
 
 ## 発音
 
@@ -10,20 +10,20 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Bənāyāhū* / בְּנָיָהוּ)（ベ˘ナーヤーフー）は「Yāhūは建てた」という意味です。Yāhūは**YHWH**の短い形です。
+(*BənāYāhū* / בְּנָיָהוּ)（ベ˘ナーヤーフー）は「Yāhūは建てた」という意味です。Yāhūは**YHWH**の短い形です。
 
 ## 十人の最後
 
-Bənāyāhū（ベ˘ナーヤーフー）は、神殿の監督者の一覧を閉じます。その名のすぐ後で、節は彼らの務めを説明します。彼らは**mèlèkh**（メレ゚ッㇸ）の命令により、[[Konanyahu|Kōnanyāhū]]（コーナンヤーフー）と[[Shimʿi-frere-de-Konanyahu|Shimʿī]]（シㇺʿイー）の権限のもとに置かれています（*歴代誌下* 31:13）。いちばんよく知られた[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]（ベ˘ナーヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の護衛を率いていました。こちらは、蓄えを守っています。
+BənāYāhū（ベ˘ナーヤーフー）は、神殿の監督者の一覧を閉じます。その名のすぐ後で、節は彼らの務めを説明します。彼らは**mèlèkh**（メレ゚ッㇸ）の命令により、[[Konanyahu|KōnanYāhū]]（コーナンヤーフー）と[[Shimʿi-frere-de-Konanyahu|Shimʿī]]（シㇺʿイー）の権限のもとに置かれています（*歴代誌下* 31:13）。いちばんよく知られた[[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]（ベ˘ナーヤーフー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の護衛を率いていました。こちらは、蓄えを守っています。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū（ベ˘ナーヤーフー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū（ベ˘ナーヤーフー）、箱の前の奏者]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū（ベ˘ナーヤーフー）、Pəlatyāhū（ペ˘ラ゚ㇳヤーフー）の父]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū（ベ˘ナーヤーフー）、助言者Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の父]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū（ベ˘ナーヤーフー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū（ベ˘ナーヤーフー）、箱の前の奏者]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū（ベ˘ナーヤーフー）、PəlatYāhū（ペ˘ラ゚ㇳヤーフー）の父]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū（ベ˘ナーヤーフー）、助言者Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の父]]
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@ Bənāyāhū（ベ˘ナーヤーフー）は、神殿の監督者の一覧を閉
 — · בְּנָיָהוּ
 
 この名を持つ人は何人もいます。1141番は、その全員に共通の番号です。
+
+Nature : personne

@@ -27,9 +27,9 @@ Die Arche empfängt ihre Ruhe. Die Menschen der Ebene machen sich die ihre.
 
 Von dort geht die Zerstreuung aus, und dort bekommt [[Bavel|Bāvèl]] seinen Namen von *bālal*, der Verwirrung. Die Leute der Stadt hörten ihn ganz anders: *bāb-ili*, „das Tor des Gottes“. Die Erzählung kehrt ihren Stolz um.
 
-Der Name kehrt danach wieder, und oft mit einer Drohung. Ein König von Shinʿāř zieht mit dem Bündnis von *Genesis* 14. Bei der Einnahme von [[Yeriḥo|Yəřīḥō]] versteckt ein Mann unter seinem Zelt „*einen schönen Mantel aus Shinʿāř*“, und er stirbt daran (*Josua* 7:21). Dann kommt das Reich: Der König von [[Bavel|Bāvèl]] bringt die **kélīm** des Bayith „*ins Land Shinʿāř*“ (*Daniel* 1:2). *Zəkhařyāh* wiederum sieht, wie die, die man *ha-řishʿāh* nennt, „das Schiefe“, eingeschlossen in ein Kornmaß nach Shinʿāř fortgebracht wird, und man baut ihr dort ein Haus (*Sacharja* 5:8-11).
+Der Name kehrt danach wieder, und oft mit einer Drohung. Ein König von Shinʿāř zieht mit dem Bündnis von *Genesis* 14. Bei der Einnahme von [[Yeriḥo|Yəřīḥō]] versteckt ein Mann unter seinem Zelt „*einen schönen Mantel aus Shinʿāř*“, und er stirbt daran (*Josua* 7:21). Dann kommt das Reich: Der König von [[Bavel|Bāvèl]] bringt die **kélīm** des Bayith „*ins Land Shinʿāř*“ (*Daniel* 1:2). *ZəkhařYāh* wiederum sieht, wie die, die man *ha-řishʿāh* nennt, „das Schiefe“, eingeschlossen in ein Kornmaß nach Shinʿāř fortgebracht wird, und man baut ihr dort ein Haus (*Sacharja* 5:8-11).
 
-==Der Turm und dieses Haus werden in derselben Ebene gebaut.== Aber *Yəshaʿyāhū* zählt auch Shinʿāř zu den Ländern, aus denen **YHWH** sein Volk zurückbringen wird (*Jesaja* 11:11).
+==Der Turm und dieses Haus werden in derselben Ebene gebaut.== Aber *YəshaʿYāhū* zählt auch Shinʿāř zu den Ländern, aus denen **YHWH** sein Volk zurückbringen wird (*Jesaja* 11:11).
 
 ## Siehe auch
 
@@ -46,3 +46,5 @@ Was die Ebene trägt: die Stadt und den Turm, den **shém**, den die Menschen si
 ## Source
 
 8152 · שִׁנְעָר
+
+Nature : lieu

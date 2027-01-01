@@ -20,11 +20,11 @@
 
 Kūshan is the **mèlèkh**, the king, of [[ʾAram-Naharayim|ʾĂřam Nahăřāyim]], “[[ʾAram|ʾĂřām]] of the two rivers”. It is the country between the great rivers, far to the north of [[Kenaʿan|Kənaʿan]].
 
-[[Yisraʾel|Yisřāʾél]] has begun to serve other gods. **YHWH** hands it over to this king, and the people serves him for eight years (*Judges* 3:8).
+[[Yisraʾel|YisřāʾÉl]] has begun to serve other gods. **YHWH** hands it over to this king, and the people serves him for eight years (*Judges* 3:8).
 
 ## Eight years, then a man stands up
 
-The people cries out to **YHWH**. A man of [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], goes out to fight, and Kūshan Řishʿāthayim is delivered into his hands (*Judges* 3:10).
+The people cries out to **YHWH**. A man of [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾÉl]], goes out to fight, and Kūshan Řishʿāthayim is delivered into his hands (*Judges* 3:10).
 
 The story is very short. It does not say where they fought, or what became of the king. But it repeats his full name four times in three verses, with the “double wickedness”.
 
@@ -37,3 +37,5 @@ The story is very short. It does not say where they fought, or what became of th
 ## Source
 
 3573 · כּוּשַׁן רִשְׁעָתַיִם
+
+Nature : personne

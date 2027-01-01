@@ -47,3 +47,5 @@ Nine other people bear it.
 — · אֶלְעָזָר
 
 Several people bear this name; the number 499 belongs to all of them.
+
+Nature : personne

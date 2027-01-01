@@ -25,7 +25,7 @@ There, he becomes one of the leaders of [[ʾEdom|ʾĔdōm]], like [[Yeʿush-fils
 
 Parents: [[ʿEsaw|ʿÉsāw]], the father, and [[ʾOholivamah|ʾOhŏlīvāmāh]], the mother.
 
-Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
+Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řə
 ## Source
 
 3281 · יַעְלָם
+
+Nature : personne

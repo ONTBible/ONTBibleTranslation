@@ -39,3 +39,5 @@ The neighboring town: [[Tsorʿah|Tsořʿāh]]. Its people: [[Shimshon|Shimshōn]
 ## Source
 
 847 · אֶשְׁתָּאֹל
+
+Nature : lieu

@@ -26,13 +26,13 @@ Am Morgen will die Stadt seinen Tod. Sein Vater antwortet: Wenn [[Baʿal]] ein G
 
 Das ist die Erklärung der Erzählung. Mehrere Gelehrte meinen, dass der Name zuerst etwas anderes bedeutete: „[[Baʿal]] *sei groß*“. Zur Zeit der Richter gab es ihn jedenfalls: Man hat ihn gelesen, mit Tinte geschrieben, auf einem kleinen Krug, der bei [[Lakhish|Lākhīsh]] gefunden wurde und aus der Zeit um 1100 vor unserer Zeitrechnung stammt. ==Nichts sagt, dass es der Krug von Gidʿōn ist==; es ist derselbe Name, zur selben Zeit.
 
-Als [[Midyan|Midyān]] und seine Verbündeten herüberkommen und im Tal von [[Yizreʿeʾl|Yizřəʿèʾl]] lagern, *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — das Verb für das Anziehen von Kleidern, mit der **řūaḥ** als Subjekt. Er bläst das *shōfāř*, und die Sippe von [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] steht hinter ihm auf. Dieselbe Wendung kehrt wieder bei [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1. Chronik* 12:19 (12:18)) und bei [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]], Sohn von [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], dem **kohén** (*2. Chronik* 24:20), jedes Mal kurz bevor ein Mensch für die anderen spricht oder handelt.
+Als [[Midyan|Midyān]] und seine Verbündeten herüberkommen und im Tal von [[Yizreʿeʾl|YizřəʿÈʾl]] lagern, *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — das Verb für das Anziehen von Kleidern, mit der **řūaḥ** als Subjekt. Er bläst das *shōfāř*, und die Sippe von [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] steht hinter ihm auf. Dieselbe Wendung kehrt wieder bei [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1. Chronik* 12:19 (12:18)) und bei [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]], Sohn von [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], dem **kohén** (*2. Chronik* 24:20), jedes Mal kurz bevor ein Mensch für die anderen spricht oder handelt.
 
 ### Was folgt
 
 Er bittet um Zeichen, und das Korpus gewährt sie ihm: das nasse Vlies auf der trockenen Tenne, dann das trockene auf der nassen Tenne — die **gizzāh** trägt die Szene.
 
-Sein Heer wird von zweiunddreißigtausend Mann auf dreihundert verkleinert, damit [[Yisřāʾél]] nicht sagt: *Meine Hand hat mich gerettet*. In der Nacht zerbrechen die dreihundert Krüge, in denen Fackeln brennen, und das Lager von [[Midyan|Midyān]] wendet sich gegen sich selbst.
+Sein Heer wird von zweiunddreißigtausend Mann auf dreihundert verkleinert, damit [[YisřāʾÉl]] nicht sagt: *Meine Hand hat mich gerettet*. In der Nacht zerbrechen die dreihundert Krüge, in denen Fackeln brennen, und das Lager von [[Midyan|Midyān]] wendet sich gegen sich selbst.
 
 Als man ihm die Herrschaft anbietet, ihm und seinen Söhnen nach ihm, lehnt er in drei Schritten ab: „Ich werde nicht über euch herrschen, und mein Sohn wird nicht über euch herrschen: **YHWH** wird über euch herrschen“ (*Richter* 8:23). Dann macht er sich aus dem Gold der Beute ein Efod, und ==das wird zu einer Falle für sein Haus==. Das Korpus hält beides zusammen, ohne es in Einklang zu bringen.
 
@@ -61,3 +61,5 @@ Das Zeichen: **gizzāh**. Der Sohn mit dem **shém** eines Königs: [[ʾĂvīmè
 
 1439 · גִּדְעוֹן
 G1066 · Γεδεών
+
+Nature : personne

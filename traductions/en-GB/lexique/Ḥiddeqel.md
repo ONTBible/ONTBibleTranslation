@@ -24,7 +24,7 @@ It is here that the story touches a land its readers knew. The first river surro
 
 ## The vision beside the water
 
-The name comes back only ==once==, much later. [[Daniyyeʾl|Dāniyyéʾl]] is far from his country, in the empire of the Persians. He has been in mourning for three weeks, without meat and without wine.
+The name comes back only ==once==, much later. [[Daniyyeʾl|DāniyyÉʾl]] is far from his country, in the empire of the Persians. He has been in mourning for three weeks, without meat and without wine.
 
 > “*I was beside the great river, it is the Ḥiddèqèl. I lifted up my eyes and I saw: an **ʾīsh** clothed in linen.*” (*Daniel* 10:4-5)
 
@@ -46,3 +46,5 @@ The land they flow out of: [[ʿÉdèn]].
 ## Source
 
 2313 · חִדֶּקֶל
+
+Nature : lieu

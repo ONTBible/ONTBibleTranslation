@@ -29,3 +29,5 @@ Shifřāh（シㇷラー）は、[[Puʿah-l-accoucheuse|Pūʿāh]]（プーʿア
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

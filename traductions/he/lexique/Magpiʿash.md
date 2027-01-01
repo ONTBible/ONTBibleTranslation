@@ -26,3 +26,5 @@
 ## Source
 
 4047 · מַגְפִּיעָשׁ
+
+Nature : personne

@@ -37,3 +37,5 @@ La otra escuela: [[Stoikoi]]. Dos personas que siguen a [[Shaʾul-de-Tarsos|Shā
 ## Source
 
 G1946 · Ἐπικούρειος
+
+Nature : peuple

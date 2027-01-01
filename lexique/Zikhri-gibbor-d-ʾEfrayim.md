@@ -13,13 +13,13 @@
 
 ## Trois morts autour du trône
 
-Zikhřī est un **gibbōř**, un combattant puissant, de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Il se bat dans l'armée du septentrion contre [[Yehudah|Yəhūdāh]]. ==Il tue trois hommes de la cour d'[[ʾAḥaz|ʾĀḥāz]]== : [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], fils du **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], chef du palais, et [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], le second du royaume (*2 Chroniques* 28:7). Le texte ne dit pas où, ni si c'était le même jour. Zikhřī ne revient plus ensuite dans le récit.
+Zikhřī est un **gibbōř**, un combattant puissant, de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Il se bat dans l'armée du septentrion contre [[Yehudah|Yəhūdāh]]. ==Il tue trois hommes de la cour d'[[ʾAḥaz|ʾĀḥāz]]== : [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū]], fils du **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], chef du palais, et [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], le second du royaume (*2 Chroniques* 28:7). Le texte ne dit pas où, ni si c'était le même jour. Zikhřī ne revient plus ensuite dans le récit.
 
 ## Le même nom
 
 Onze autres personnes le portent.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, fils d'ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, fils de Shimʿī]]
@@ -28,8 +28,8 @@ Onze autres personnes le portent.
 - [[Zikhri-fils-de-Yoram|Zikhřī, fils de Yořām]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, fils de Yəřoḥām]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, père d'ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasYāh]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Onze autres personnes le portent.
 — · זִכְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2147 est le leur à toutes.
+
+Nature : personne

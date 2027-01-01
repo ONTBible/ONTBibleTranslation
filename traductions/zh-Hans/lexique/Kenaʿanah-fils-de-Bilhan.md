@@ -16,7 +16,7 @@
 
 Kənaʿănāh（柯纳亚˘纳¯°）在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派里，是 [[Bilhan-fils-de-Yediʿaʾel|Bilhān]]（比勒哈¯恩）七个儿子中的第四个（*历代志上* 7:10）。
 
-[[Kenaʿanah-pere-de-Tsidqiyyahu|另一个 Kənaʿănāh（柯纳亚˘纳¯°）]]，我们只是从他的儿子 [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]（齐德季伊雅¯°）知道他。这个儿子有一天给自己做了几个铁角，向 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫），就是王，宣告他会打胜仗（*列王纪上* 22:11）。
+[[Kenaʿanah-pere-de-Tsidqiyyahu|另一个 Kənaʿănāh（柯纳亚˘纳¯°）]]，我们只是从他的儿子 [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāh]]（齐德季伊雅¯°）知道他。这个儿子有一天给自己做了几个铁角，向 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫），就是王，宣告他会打胜仗（*列王纪上* 22:11）。
 
 ## 另见
 
@@ -28,7 +28,7 @@ Kənaʿănāh（柯纳亚˘纳¯°）在 [[Binyamin|Binyāmin]]（比恩雅¯米
 
 另有一个人也叫这个名字。
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh（柯纳亚˘纳¯°），Tsidqiyyāhū（齐德季伊雅¯胡¯）的父亲]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh（柯纳亚˘纳¯°），TsidqiYYāhū（齐德季伊雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@ Kənaʿănāh（柯纳亚˘纳¯°）在 [[Binyamin|Binyāmin]]（比恩雅¯米
 — · כְּנַעֲנָה
 
 叫这个名字的不止一个人；编号 3668 是他们共用的。
+
+Nature : personne

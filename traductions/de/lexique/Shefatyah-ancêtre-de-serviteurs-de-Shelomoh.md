@@ -1,4 +1,4 @@
-# Shəfatyāh, Vorfahr von Dienern von Shəlomoh
+# ShəfatYāh, Vorfahr von Dienern von Shəlomoh
 
 ## Aussprache
 
@@ -10,21 +10,21 @@
 
 ## Der **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“: Er hat jemandem Recht verschafft.
+(*ShəfatYāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“: Er hat jemandem Recht verschafft.
 
 ## Der einzige klare Name in seiner Zeile
 
-Eine große Familie von [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 Männer, wird am Anfang der Liste der Rückkehr gezählt (*Esra* 2:4). Diese hier ist eine andere. Sie stammt von den Knechten des Königs [[Shelomoh|Shəlomoh]] ab und kommt viel weiter unten, vor der von [[Ḥattil|Ḥattīl]] (*Esra* 2:57; *Nehemia* 7:59). Um sie herum sind die Namen selten oder fremd. Ihrer trägt den Namen von **YHWH**.
+Eine große Familie von [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]], 372 Männer, wird am Anfang der Liste der Rückkehr gezählt (*Esra* 2:4). Diese hier ist eine andere. Sie stammt von den Knechten des Königs [[Shelomoh|Shəlomoh]] ab und kommt viel weiter unten, vor der von [[Ḥattil|Ḥattīl]] (*Esra* 2:57; *Nehemia* 7:59). Um sie herum sind die Namen selten oder fremd. Ihrer trägt den Namen von **YHWH**.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, Vorfahr von 372 zurückgekehrten Männern]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, Sohn von Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, Sohn von Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, Sohn von Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, Sohn von Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, Vorfahr von 372 zurückgekehrten Männern]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, Sohn von Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, Sohn von MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, Sohn von Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, Sohn von ŘəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Fünf weitere Personen tragen ihn.
 — · שְׁפַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

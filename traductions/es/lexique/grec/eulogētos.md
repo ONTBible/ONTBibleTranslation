@@ -13,7 +13,7 @@ El **kohén gādōl** interroga a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y no pronun
 
 La palabra viene de *eulogeō*, bendecir. En la Septuaginta, la traducción griega de la Biblia hebrea, traduce casi siempre una forma de (*bāřakh* / בָּרַךְ | *eulogētos* / εὐλογητός), 40 de los 42 usos comparados. Con ella empiezan oraciones: «bāřūkh **YHWH**», dice ya [[Noaḥ]] (*Génesis* 9:26).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] abre así la suya: «Eulogētos *el Señor*, *el* **ʾĔlohīm** *de* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] hace lo mismo al comienzo de una carta (*2 Corintios* 1:3). También la desliza en medio de una frase, en cuanto ha nombrado al creador: aquel «*que es* eulogētos *para las eras,* amēn» (*Romanos* 1:25).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] abre así la suya: «Eulogētos *el Señor*, *el* **ʾĔlohīm** *de* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] hace lo mismo al comienzo de una carta (*2 Corintios* 1:3). También la desliza en medio de una frase, en cuanto ha nombrado al creador: aquel «*que es* eulogētos *para las eras,* amēn» (*Romanos* 1:25).
 
 De un hombre se dice que es *eulogēmenos*, «que ha recibido la bendición». ==El Nuevo Testamento reserva *eulogētos* para **ʾĔlohīm**.== Un solo versículo se discute, *Romanos* 9:5, donde, según la puntuación, la palabra se refiere a **ʾĔlohīm** o al Ungido.
 

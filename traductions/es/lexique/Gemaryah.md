@@ -1,4 +1,4 @@
-# Gəmařyāh
+# GəmařYāh
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Gəmařyāh* / גְּמַרְיָה) significa «Yāh ha llevado a término». *Yāh* es una forma corta de **YHWH**.
+(*GəmařYāh* / גְּמַרְיָה) significa «Yāh ha llevado a término». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos enviados a Bāvèl
 
-Gəmařyāh viaja con [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Su **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], los envía ante [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Llevan al mismo tiempo una carta de [[Yirmeyahu|Yiřməyāhū]] a los exiliados (*Jeremías* 29:3). Dice que el exilio durará setenta años, y que hay que instalarse.
+GəmařYāh viaja con [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Su **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], los envía ante [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Llevan al mismo tiempo una carta de [[Yirmeyahu|YiřməYāhū]] a los exiliados (*Jeremías* 29:3). Dice que el exilio durará setenta años, y que hay que instalarse.
 
-Su padre se llama [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]. Era el nombre del **kohén gādōl**, el primero de los **kohănīm**, que había encontrado el libro en la casa de **YHWH** unos treinta años antes. Es también el nombre del padre de [[Yirmeyahu|Yiřməyāhū]]. El texto no dice de qué Ḥilqiyyāh se trata.
+Su padre se llama [[Ḥilqiyyah-pere-de-Gemaryah|ḤilqiYYāh]]. Era el nombre del **kohén gādōl**, el primero de los **kohănīm**, que había encontrado el libro en la casa de **YHWH** unos treinta años antes. Es también el nombre del padre de [[Yirmeyahu|YiřməYāhū]]. El texto no dice de qué ḤilqiYYāh se trata.
 
 ## Ver también
 
-Su casa: [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]], su padre.
+Su casa: [[Ḥilqiyyah-pere-de-Gemaryah|ḤilqiYYāh]], su padre.
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su casa: [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]], su padre.
 — · גְּמַרְיָה
 
 Varias personas llevan este nombre; el número 1587 es el de todas ellas.
+
+Nature : personne

@@ -16,7 +16,7 @@ Le bateau qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] prisonnier longe [[Krete|K
 
 Le temps passe. « *Le Jeûne était déjà passé* » (27:9) : c'est sans doute celui du Jour des Expiations, en automne. La mer devient dangereuse. [[Shaʾul-de-Tarsos|Shāʾūl]] prévient : si l'on repart, il y aura de grandes pertes. Il nomme la charge, le bateau, et aussi les vies de tous (27:10).
 
-Le centurion, [[Ioulios]], croit plutôt le pilote et le patron du bateau. Malgré son nom, le port n'est pas commode pour l'hiver. ==La plupart sont d'avis de repartir==, pour gagner [[Foinix]] (27:10-12). La tempête les prend en route.
+Le centurion, [[Ioulios]], croit plutôt [[Le-pilote-du-bateau-de-Shaʾul|le pilote]] et le [[Le-patron-du-bateau-de-Shaʾul|patron du bateau]]. Malgré son nom, le port n'est pas commode pour l'hiver. ==La plupart sont d'avis de repartir==, pour gagner [[Foinix]] (27:10-12). La tempête les prend en route.
 
 ## Où cela se trouve
 
@@ -36,3 +36,5 @@ La ville voisine : [[Lasaia]]. Le port qu'on voulait atteindre : [[Foinix]]. L'�
 ## Source
 
 G2568 · Καλοὶ Λιμένες
+
+Nature : lieu

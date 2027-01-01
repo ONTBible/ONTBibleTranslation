@@ -13,13 +13,13 @@
 
 (*Məfīvoshèth* / מְפִיבֹשֶׁת) — El final es claro: *boshèth* (בֹּשֶׁת), ==la vergüenza==. El principio se discute, y la ONT no decide.
 
-Las Crónicas le dan otro nombre: *Məřīv Baʿal* (מְרִיב בַּעַל, *1 Crónicas* 8:34; 9:40). Se ha entendido como «*Baʿal es mi defensor*», o como «*el héroe de [[Baʿal]]*»; nada es seguro. El mismo cambio toca a su tío, *ʾĪsh-boshèth* en *Shəmūʾél*, [[ʾIsh-Boshet|ʾÈshbāʿal]] en las Crónicas (*1 Crónicas* 8:33), y a [[Gidʿōn]], cuyo sobrenombre [[Gidʿon|Yəřubbaʿal]] se convierte en [[Gidʿon|Yəřubbèshèth]] (*2 Samuel* 11:21).
+Las Crónicas le dan otro nombre: *Məřīv Baʿal* (מְרִיב בַּעַל, *1 Crónicas* 8:34; 9:40). Se ha entendido como «*Baʿal es mi defensor*», o como «*el héroe de [[Baʿal]]*»; nada es seguro. El mismo cambio toca a su tío, *ʾĪsh-boshèth* en *ShəmūʾÉl*, [[ʾIsh-Boshet|ʾÈshbāʿal]] en las Crónicas (*1 Crónicas* 8:33), y a [[Gidʿōn]], cuyo sobrenombre [[Gidʿon|Yəřubbaʿal]] se convierte en [[Gidʿon|Yəřubbèshèth]] (*2 Samuel* 11:21).
 
-En todas partes el mismo gesto: ==allí donde el nombre llevaba *baʿal*, el texto de *Shəmūʾél* escribe *boshèth*==. *Baʿal* significa «señor», y pudo nombrar al propio **YHWH** antes de quedar reservado al dios de los vecinos — *Oseas* 2:18 (2:16) anuncia el día en que ya no se dirá *baʿlī*. El nombre de este hombre lleva, pues, muy probablemente, ==la huella de una corrección==: se sustituyó una palabra que se había vuelto molesta por «vergüenza».
+En todas partes el mismo gesto: ==allí donde el nombre llevaba *baʿal*, el texto de *ShəmūʾÉl* escribe *boshèth*==. *Baʿal* significa «señor», y pudo nombrar al propio **YHWH** antes de quedar reservado al dios de los vecinos — *Oseas* 2:18 (2:16) anuncia el día en que ya no se dirá *baʿlī*. El nombre de este hombre lleva, pues, muy probablemente, ==la huella de una corrección==: se sustituyó una palabra que se había vuelto molesta por «vergüenza».
 
 ## Lo que el corpus hace con él
 
-Tiene cinco años cuando llega la noticia de [[Yizreʿeʾl|Yizřəʿèʾl]]: [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]] han muerto. Su nodriza lo toma y huye. Con la prisa, él cae, y queda cojo (*2 Samuel* 4:4). El verbo es *pāsaḥ* (פָּסַח), cojear, que tiene las mismas letras que *pèsaḥ*. El texto pone estas tres líneas en medio de otro relato, como un paréntesis: el último heredero de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] ya no podrá caminar.
+Tiene cinco años cuando llega la noticia de [[Yizreʿeʾl|YizřəʿÈʾl]]: [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]] han muerto. Su nodriza lo toma y huye. Con la prisa, él cae, y queda cojo (*2 Samuel* 4:4). El verbo es *pāsaḥ* (פָּסַח), cojear, que tiene las mismas letras que *pèsaḥ*. El texto pone estas tres líneas en medio de otro relato, como un paréntesis: el último heredero de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] ya no podrá caminar.
 
 Años más tarde, [[Dāwid]] pregunta: «*¿Queda todavía alguien de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], para que yo haga con él **ḥèsèd**, a causa de [[Yehonatan|Yəhōnāthān]]?*» (*2 Samuel* 9:1). Es la respuesta a lo que [[Yehonatan|Yəhōnāthān]] le había pedido: ==no cortar su **ḥèsèd** de su casa== (*1 Samuel* 20:15).
 
@@ -52,3 +52,5 @@ Otra persona lo lleva.
 — · מְפִיבֹשֶׁת
 
 Varias personas llevan este nombre; el número 4648 es el de todas ellas.
+
+Nature : personne

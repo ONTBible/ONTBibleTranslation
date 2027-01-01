@@ -43,3 +43,5 @@ Se busca Bəʾéřōth al septentrión de [[Yerushalayim|Yəřūshālayim]]. Dur
 ## Source
 
 881 · בְּאֵרוֹת
+
+Nature : lieu

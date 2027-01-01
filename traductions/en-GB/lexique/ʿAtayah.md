@@ -20,7 +20,7 @@
 
 ## See also
 
-House: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]], the father.
+House: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]], the father.
 
 ## How we know this
 
@@ -30,3 +30,5 @@ House: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]], the father.
 ## Source
 
 6265 · עֲתָיָה
+
+Nature : personne

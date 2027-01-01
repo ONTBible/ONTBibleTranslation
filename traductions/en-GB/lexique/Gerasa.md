@@ -41,3 +41,5 @@ But it is about thirty kilometres from the [[Yarden|Yařdén]], and even farther
 ## Source
 
 G1086 · Γερασηνός
+
+Nature : lieu

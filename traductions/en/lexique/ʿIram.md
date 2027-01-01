@@ -27,3 +27,5 @@ The next chapter moves on to the house of his twin, [[Yaʿaqov-fils-de-Yitsḥaq
 ## Source
 
 5902 · עִירָם
+
+Nature : personne

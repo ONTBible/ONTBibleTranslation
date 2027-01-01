@@ -20,19 +20,19 @@ When the lot falls for it, its share comes out ==between the sons of [[Yehudah|Y
 
 The text comes back three times to one trait of this tribe: its men use their left hand.
 
-When [[Yisřāʾél]] cries out under [[Mōʾāv]], **YHWH** raises up [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] son of [[Geraʾ-fils-de-Binyamin|Géřāʾ]], ==*bèn ha-yəmīnī*==, “*a man bound in his right hand*” (*ʾīsh ʾittéř yad-yəmīnō* / אִישׁ אִטֵּר יַד־יְמִינוֹ), *Judges* 3:15. It is usually understood as ==a left-handed man==. The Septuagint translated differently, *amfoterodexios*, “skilled with both hands”. In both cases, the text says it of a man from the tribe that carries the right in its name.
+When [[YisřāʾÉl]] cries out under [[Mōʾāv]], **YHWH** raises up [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] son of [[Geraʾ-fils-de-Binyamin|Géřāʾ]], ==*bèn ha-yəmīnī*==, “*a man bound in his right hand*” (*ʾīsh ʾittéř yad-yəmīnō* / אִישׁ אִטֵּר יַד־יְמִינוֹ), *Judges* 3:15. It is usually understood as ==a left-handed man==. The Septuagint translated differently, *amfoterodexios*, “skilled with both hands”. In both cases, the text says it of a man from the tribe that carries the right in its name.
 
 And when the whole tribe gathers for war, the text counts ==seven hundred picked men==, they too called *ʾittéř yad-yəmīnō*: “*each one could sling a stone at a hair, and not miss*” — *wə-loʾ yaḥătiʾ* (וְלֹא יַחֲטִא), *Judges* 20:16. The verb is **ḥātāʾ**, to miss the target, ==taken here in its most concrete sense==: the stone that does not go wide. *1 Chronicles* 12:2 says it in other words, of its archers who came to [[Dāwid]]: they used ==the right and the left==.
 
 ## A tribe cut off, then the first king
 
-That war, the one in the last chapters of *Judges* (20-21), is waged against it by all the other tribes. Six hundred men are left, who take refuge for four months at the rock of [[Rimmon-le-rocher|Řimmōn]] (*Judges* 20:47). Then the text writes that the sons of [[Yisraʾel|Yisřāʾél]] **nāḥam**ed ==towards Binyāmin their brother== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), and that they said: “*a tribe is cut off today from [[Yisraʾel|Yisřāʾél]]*” (*Judges* 21:6). The verb is the one that seizes a person deep inside and makes them reconsider.
+That war, the one in the last chapters of *Judges* (20-21), is waged against it by all the other tribes. Six hundred men are left, who take refuge for four months at the rock of [[Rimmon-le-rocher|Řimmōn]] (*Judges* 20:47). Then the text writes that the sons of [[Yisraʾel|YisřāʾÉl]] **nāḥam**ed ==towards Binyāmin their brother== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), and that they said: “*a tribe is cut off today from [[Yisraʾel|YisřāʾÉl]]*” (*Judges* 21:6). The verb is the one that seizes a person deep inside and makes them reconsider.
 
-Yet it gives ==the first king==: [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qīsh]], a man of Binyāmin (*1 Samuel* 9:1-2). And he says so himself before [[Shemuʾel|Shəmūʾél]]: “*am I not a* bèn-yəmīnī, *from one of the smallest tribes of [[Yisraʾel|Yisřāʾél]]?*” (*1 Samuel* 9:21).
+Yet it gives ==the first king==: [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qīsh]], a man of Binyāmin (*1 Samuel* 9:1-2). And he says so himself before [[Shemuʾel|ShəmūʾÉl]]: “*am I not a* bèn-yəmīnī, *from one of the smallest tribes of [[Yisraʾel|YisřāʾÉl]]?*” (*1 Samuel* 9:21).
 
 ## With Yəhūdāh, until after the exile
 
-When the country splits in two, Binyāmin stays with [[Yehudah|Yəhūdāh]]: [[Reḥavʿam|Řəḥavʿām]] gathers ==the whole house of [[Yehudah|Yəhūdāh]] and the tribe of Binyāmin== (*1 Kings* 12:21). It is in its territory that [[Yirmeyahu|Yiřməyāhū]] is born, “*of the* **kohănīm** *who were at [[ʿAnatot|ʿĂnāthōth]], in the land of Binyāmin*” (*Jeremiah* 1:1) — and it is at the gate that bears its name that he is arrested (*Jeremiah* 37:13). And this is how, after the exile, [[Mordekhai|Mořdŏkhay]] can be called both *yəhūdī* and “*an **ʾīsh** yəmīnī*” — a man of Binyāmin (*Esther* 2:5).
+When the country splits in two, Binyāmin stays with [[Yehudah|Yəhūdāh]]: [[Reḥavʿam|Řəḥavʿām]] gathers ==the whole house of [[Yehudah|Yəhūdāh]] and the tribe of Binyāmin== (*1 Kings* 12:21). It is in its territory that [[Yirmeyahu|YiřməYāhū]] is born, “*of the* **kohănīm** *who were at [[ʿAnatot|ʿĂnāthōth]], in the land of Binyāmin*” (*Jeremiah* 1:1) — and it is at the gate that bears its name that he is arrested (*Jeremiah* 37:13). And this is how, after the exile, [[Mordekhai|Mořdŏkhay]] can be called both *yəhūdī* and “*an **ʾīsh** yəmīnī*” — a man of Binyāmin (*Esther* 2:5).
 
 Another [[Shaʾul-de-Tarsos|Shāʾūl]] will bear the king's name and say that he is from the same tribe: [[Shaʾul-de-Tarsos|Shāʾūl]], “*of the tribe of Binyāmin*” (*Romans* 11:1; *Philippians* 3:5).
 
@@ -64,3 +64,5 @@ Those who come from it: [[Shaʾul-fils-de-Qish|Shāʾūl, son of Qīsh]], the fi
 G958 · Βενιαμίν
 
 The dictionaries put three uses of the name under this number. Most often, more than one hundred and thirty times, it names the tribe and its territory; about twenty times, the man; sometimes, the gate of Binyāmin in Yəřūshālayim.
+
+Nature : personne · peuple · lieu

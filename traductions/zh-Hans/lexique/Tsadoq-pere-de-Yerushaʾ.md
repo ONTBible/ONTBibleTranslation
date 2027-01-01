@@ -13,7 +13,7 @@
 
 ## 一位王的岳父
 
-Tsādōq（察¯多¯刻）有一个女儿，叫 [[Yerushaʾ|Yəřūshāʾ]]（耶噜¯沙¯′）。她嫁给了 **mèlèkh**（麦列赫） [[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯），他们的儿子 [[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（约¯撒¯姆）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王十六年（*列王纪下* 15:33；*历代志下* 27:1）。
+Tsādōq（察¯多¯刻）有一个女儿，叫 [[Yerushaʾ|Yəřūshāʾ]]（耶噜¯沙¯′）。她嫁给了 **mèlèkh**（麦列赫） [[ʿUzziyyahu|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯），他们的儿子 [[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（约¯撒¯姆）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王十六年（*列王纪下* 15:33；*历代志下* 27:1）。
 
 [[Dawid|Dāwid]]（达¯威德）时代有一位出名的 **kohén**（科亥恩）也叫 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻），这个名字在他的家族里传了下来。[[Yerushaʾ|Yəřūshāʾ]]（耶噜¯沙¯′）的父亲也许就出自那一家。文本没有这样说：它只给出他的名字，没有职业，也没有祖先。
 
@@ -25,7 +25,7 @@ Tsādōq（察¯多¯刻）有一个女儿，叫 [[Yerushaʾ|Yəřūshāʾ]]（�
 
 另有七个人也叫这个名字。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Tsadoq-fils-d-Azor|Tsādōq（察¯多¯刻），Azōr（娅佐¯洱）的儿子]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（察¯多¯刻），Baʿănāʾ（巴亚˘纳¯′）的儿子]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq（察¯多¯刻），ʾImméř（以姆梅尔）的儿子]]
@@ -44,3 +44,5 @@ Tsādōq（察¯多¯刻）有一个女儿，叫 [[Yerushaʾ|Yəřūshāʾ]]（�
 — · צָדוֹק
 
 叫这个名字的不止一个人；编号 6659 是他们共用的。
+
+Nature : personne

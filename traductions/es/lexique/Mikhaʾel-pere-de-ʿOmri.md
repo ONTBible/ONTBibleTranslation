@@ -1,4 +1,4 @@
-# Mīkhāʾél, padre de ʿOmřī
+# MīkhāʾÉl, padre de ʿOmřī
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) es una pregunta: «¿quién es como Dios?»
+(*MīkhāʾÉl* / מִיכָאֵל) es una pregunta: «¿quién es como Dios?»
 
 ## De la tribu de Yissākhāř
 
-Mīkhāʾél es el padre de [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], jefe de la tribu de [[Yissakhar|Yissākhāř]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:18). Llevan su nombre once personas en la Biblia. El más conocido no es un hombre: en el libro de *Daniel*, [[Mikhaʾel|Mīkhāʾél]] es un **sař**, un jefe, que combate por el pueblo de [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:13). Otro [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]] es también de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Nada vincula a los dos.
+MīkhāʾÉl es el padre de [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], jefe de la tribu de [[Yissakhar|Yissākhāř]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:18). Llevan su nombre once personas en la Biblia. El más conocido no es un hombre: en el libro de *Daniel*, [[Mikhaʾel|MīkhāʾÉl]] es un **sař**, un jefe, que combate por el pueblo de [[Daniyyeʾl|DāniyyÉʾl]] (*Daniel* 10:13). Otro [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]] es también de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Nada vincula a los dos.
 
 ## Ver también
 
@@ -23,16 +23,16 @@ Su hijo: [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]].
 
 Otras diez personas lo llevan.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, jefe de mil de Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, hijo de ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, hijo de Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, hijo de Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, hijo de Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, hijo de Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, hijo de Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, el malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, padre de Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, padre de Zəvadyāh]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, jefe de mil de Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, hijo de ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, hijo de BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, hijo de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, hijo de YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, hijo de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, hijo de Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, el malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, padre de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, padre de ZəvadYāh]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras diez personas lo llevan.
 — · מִיכָאֵל
 
 Varias personas llevan este nombre; el número 4317 es el de todas ellas.
+
+Nature : personne

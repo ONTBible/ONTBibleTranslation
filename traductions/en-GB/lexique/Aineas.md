@@ -26,3 +26,5 @@ Aineas lives in [[Lod]], a town between [[Yerushalayim|Yəřūshālayim]] and th
 G132 · Αἰνέας
 
 This name comes to us only from the Greek of the New Testament: Αἰνέας.
+
+Nature : personne

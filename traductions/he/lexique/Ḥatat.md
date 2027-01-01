@@ -31,3 +31,5 @@
 ## Source
 
 2867 · חֲתַת
+
+Nature : personne

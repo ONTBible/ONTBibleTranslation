@@ -15,7 +15,7 @@
 
 ## The first name drawn
 
-Twenty-four families of **kohănīm** are waiting. They will all serve in the house of **YHWH**, but an order is needed. So that no one is favoured, lots are drawn. “*The first lot came out for Yəhōyāřīv*” (*1 Chronicles* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] writes it at the top of his list. After the return from [[Bavel|Bāvèl]], the same name, a little shortened to [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], is still borne by a family of **kohănīm** (*Nehemiah* 12:19).
+Twenty-four families of **kohănīm** are waiting. They will all serve in the house of **YHWH**, but an order is needed. So that no one is favoured, lots are drawn. “*The first lot came out for Yəhōyāřīv*” (*1 Chronicles* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] writes it at the top of his list. After the return from [[Bavel|Bāvèl]], the same name, a little shortened to [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], is still borne by a family of **kohănīm** (*Nehemiah* 12:19).
 
 ## How we know this
 
@@ -27,3 +27,5 @@ Twenty-four families of **kohănīm** are waiting. They will all serve in the ho
 — · יְהוֹיָרִיב
 
 The number 3080 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

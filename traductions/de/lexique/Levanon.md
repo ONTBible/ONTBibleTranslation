@@ -12,7 +12,7 @@
 
 Ləvānōn (*Ləvānōn* / לְבָנוֹן), das ist ==der Libanon==. Man hört darin *lāvān*, ==weiß==, und das ist wohl die Bedeutung des Namens. Weiß wovon? Das Korpus sagt es nicht.
 
-Vielleicht von seinen hellen Felswänden. Vielleicht von seinem Schnee: „*Verlässt der Schnee des Ləvānōn den Felsen?*“, fragt [[Yirmeyahu|Yiřməyāhū]] (*Jeremia* 18:14). In beiden Fällen ==hat man ihn von unten benannt==, mit dem Blick aus der Ferne.
+Vielleicht von seinen hellen Felswänden. Vielleicht von seinem Schnee: „*Verlässt der Schnee des Ləvānōn den Felsen?*“, fragt [[Yirmeyahu|YiřməYāhū]] (*Jeremia* 18:14). In beiden Fällen ==hat man ihn von unten benannt==, mit dem Blick aus der Ferne.
 
 Auch [[Moshèh]] sieht ihn aus der Ferne. Am Ende seines Lebens fleht er, man möge ihn hinüberlassen, damit er „*dieses gute Gebirge und den Ləvānōn*“ sieht (*Deuteronomium* 3:25). Er wird nicht hinüberkommen.
 
@@ -28,7 +28,7 @@ Der ganze Orient wollte sie haben. Schiffe brachten sie nach [[Mitsrayim|Mitsřa
 
 ## Der Höchste, gefällt
 
-Wenn man „groß“ sagen wollte, sagte man Zeder des Ləvānōn. [[Yeḥezqeʾl|Yəḥèzqéʾl]] nimmt das Bild und treibt es bis zum Äußersten. [[ʾAssur|ʾAshshūř]] war eine Zeder des Ləvānōn, höher als alle Bäume. Die Vögel nisteten in ihren Zweigen, die Tiere warfen ihre Jungen darunter, und ganze Völker lebten in ihrem Schatten (*Ezechiel* 31:3-6).
+Wenn man „groß“ sagen wollte, sagte man Zeder des Ləvānōn. [[Yeḥezqeʾl|YəḥèzqÉʾl]] nimmt das Bild und treibt es bis zum Äußersten. [[ʾAssur|ʾAshshūř]] war eine Zeder des Ləvānōn, höher als alle Bäume. Die Vögel nisteten in ihren Zweigen, die Tiere warfen ihre Jungen darunter, und ganze Völker lebten in ihrem Schatten (*Ezechiel* 31:3-6).
 
 „*Sein **lév** hat sich mit seiner Höhe erhoben*“ (*Ezechiel* 31:10). Da fällt man ihn. Seine Zweige stürzen in die Täler, und ==die in seinem Schatten lebten, gehen fort== (31:12).
 
@@ -36,7 +36,7 @@ Der Psalm behält nicht dieselbe Lehre. Der **tsaddīq**, sagt er, „*wird wach
 
 ## Im Buch der Giganten
 
-Im *Sefar Gibbaraya* träumt einer der **gibbarayaʾ** von Bäumen, die in die Höhe wachsen, und wacht außer Atem auf. Wer [[Yeḥezqeʾl|Yəḥèzqéʾl]] gelesen hat, versteht seine Angst: ==Er weiß, wie Bäume enden, die zu hoch sind==.
+Im *Sefar Gibbaraya* träumt einer der **gibbarayaʾ** von Bäumen, die in die Höhe wachsen, und wacht außer Atem auf. Wer [[Yeḥezqeʾl|YəḥèzqÉʾl]] gelesen hat, versteht seine Angst: ==Er weiß, wie Bäume enden, die zu hoch sind==.
 
 ## Siehe auch
 
@@ -58,3 +58,5 @@ Im *Sefar Gibbaraya* träumt einer der **gibbarayaʾ** von Bäumen, die in die H
 ## Source
 
 3844 · לְבָנוֹן
+
+Nature : lieu

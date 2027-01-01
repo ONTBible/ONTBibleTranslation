@@ -33,7 +33,7 @@ Zurück in [[Kenaʿan|Kənaʿan]] zählt der Vater ihn zu seinen Verlusten, mit 
 
 ## Das Wort des Vaters
 
-Am Ende stellt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ihn und [[Lewi-fils-de-Yaʿaqov|Léwī]] zusammen: „*Shimʿōn und [[Lewi-fils-de-Yaʿaqov|Léwī]], Brüder*“ — und was sie in der Hand halten, nennt er **kélīm** der Gewalt (*Genesis* 49:5). Er will nicht, dass seine **kāvōd** sich mit ihrem **qāhāl** verbindet, und er schließt: „*Ich werde sie in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] verteilen, ich werde sie in [[Yisraʾel|Yisřāʾél]] zerstreuen*“ (49:6-7).
+Am Ende stellt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ihn und [[Lewi-fils-de-Yaʿaqov|Léwī]] zusammen: „*Shimʿōn und [[Lewi-fils-de-Yaʿaqov|Léwī]], Brüder*“ — und was sie in der Hand halten, nennt er **kélīm** der Gewalt (*Genesis* 49:5). Er will nicht, dass seine **kāvōd** sich mit ihrem **qāhāl** verbindet, und er schließt: „*Ich werde sie in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] verteilen, ich werde sie in [[Yisraʾel|YisřāʾÉl]] zerstreuen*“ (49:6-7).
 
 ## Der zerstreute Stamm
 
@@ -41,7 +41,7 @@ Sieh, was aus dem Stamm wird, der von ihm kommt. Er erhält seinen Anteil ==inne
 
 Die Zahlen gehen in dieselbe Richtung. Bei der ersten Zählung in der Wüste hat der Stamm neunundfünfzigtausenddreihundert Mann (*Numeri* 1:23); bei der zweiten zweiundzwanzigtausendzweihundert (26:14). Dazwischen liegt [[Peʿor|Pəʿōř]], und der Mann, der eine Midyaniterin ins Lager bringt, ist das Oberhaupt eines Hauses von Shimʿōn (25:14). Der Text verbindet diese Zahl nicht mit diesem Mann.
 
-Als [[Moshèh]] vor seinem Tod die Stämme ausstattet, ==nennt er Shimʿōn nicht== (*Deuteronomium* 33) — er, der ihn einige Kapitel vorher unter die gestellt hatte, die auf dem Berg [[Gerizim|Gəřizīm]] stehen sollten, um das Volk auszustatten (27:12). Und der **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] gibt ihm in dem Land, das er neu unter die Stämme verteilt sieht, ==einen ganzen Streifen== zurück, von Osten nach Westen, und ein Tor, das seinen Namen trägt, im Süden der Stadt (*Ezechiel* 48:24-25, 33).
+Als [[Moshèh]] vor seinem Tod die Stämme ausstattet, ==nennt er Shimʿōn nicht== (*Deuteronomium* 33) — er, der ihn einige Kapitel vorher unter die gestellt hatte, die auf dem Berg [[Gerizim|Gəřizīm]] stehen sollten, um das Volk auszustatten (27:12). Und der **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]] gibt ihm in dem Land, das er neu unter die Stämme verteilt sieht, ==einen ganzen Streifen== zurück, von Osten nach Westen, und ein Tor, das seinen Namen trägt, im Süden der Stadt (*Ezechiel* 48:24-25, 33).
 
 ## Auf Griechisch
 
@@ -89,3 +89,5 @@ Elf weitere Personen tragen ihn.
 G4826 · Συμεών
 
 Mehrere Personen tragen diesen Namen; die Nummer 8095 gehört ihnen allen.
+
+Nature : personne · peuple

@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · גָּזֵז
 
 Varias personas llevan este nombre; el número 1495 es el de todas ellas.
+
+Nature : personne

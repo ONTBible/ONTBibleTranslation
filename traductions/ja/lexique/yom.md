@@ -57,7 +57,7 @@
 
 ## Formes
 
-yom · be-yom · yamim · yāmīm
+yom · be-yom
 
 ## Source
 

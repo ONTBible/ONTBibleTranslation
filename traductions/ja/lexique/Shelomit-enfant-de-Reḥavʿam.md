@@ -20,7 +20,7 @@ Shəlomīth（シェ˘ロ゚ミーㇲ゚）は、[[Maʿakhah-mere-d-ʾAviyyah|Ma
 
 両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）。
+兄弟：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）。
 
 ## 同じ名の人
 
@@ -29,7 +29,7 @@ Shəlomīth（シェ˘ロ゚ミーㇲ゚）は、[[Maʿakhah-mere-d-ʾAviyyah|Ma
 - [[Shelomit-fille-de-Divri|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Divřī（ディヴリー）の娘]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の娘]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Yitshāř（イィツハーㇽ）の息子]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、Yōsifyāh（ヨースィㇷヤー）の息子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、YōsifYāh（ヨースィㇷヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@ Shəlomīth（シェ˘ロ゚ミーㇲ゚）は、[[Maʿakhah-mere-d-ʾAviyyah|Ma
 — · שְׁלֹמִית
 
 この名を持つ人は何人もいます。8019番は、その全員に共通の番号です。
+
+Nature : personne

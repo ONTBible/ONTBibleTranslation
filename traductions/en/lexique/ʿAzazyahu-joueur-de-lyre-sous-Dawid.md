@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, lyre player under Dāwid
+# ʿĂzazYāhū, lyre player under Dāwid
 
 ## Pronunciation
 
@@ -10,18 +10,18 @@
 
 ## The **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”. It ends with Yāhū, a short form of **YHWH**.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”. It ends with Yāhū, a short form of **YHWH**.
 
 ## The name that was missing
 
-Fourteen musicians of the second rank are chosen for the ark of **YHWH** (*1 Chronicles* 15:18). ʿĂzazyāhū is not in that list. Three verses further on, the instruments are given out: eight harps and six lyres, so again fourteen men. This time, ʿĂzazyāhū is there, the last of the lyre players (*1 Chronicles* 15:21). It is [[Ben-musicien-du-coffre|Bén]] who has disappeared. Does one replace the other? The text does not say.
+Fourteen musicians of the second rank are chosen for the ark of **YHWH** (*1 Chronicles* 15:18). ʿĂzazYāhū is not in that list. Three verses further on, the instruments are given out: eight harps and six lyres, so again fourteen men. This time, ʿĂzazYāhū is there, the last of the lyre players (*1 Chronicles* 15:21). It is [[Ben-musicien-du-coffre|Bén]] who has disappeared. Does one replace the other? The text does not say.
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, father of Hōshéaʿ]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, overseer under Ḥizqiyyāhū]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, father of Hōshéaʿ]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · עֲזַזְיָהוּ
 
 Several people bear this name; the number 5812 belongs to all of them.
+
+Nature : personne

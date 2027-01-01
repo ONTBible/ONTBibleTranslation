@@ -1,4 +1,4 @@
-# Yivniyyāh
+# YivniYYāh
 
 ## Pronunciation
 
@@ -10,15 +10,15 @@
 
 ## The **Shém**
 
-(*Yivniyyāh* / יִבְנִיָּה). The name means “Yāh builds”. *Yāh* is a short form of **YHWH**.
+(*YivniYYāh* / יִבְנִיָּה). The name means “Yāh builds”. *Yāh* is a short form of **YHWH**.
 
 ## The end of the chain
 
-An inhabitant of [[Yerushalayim|Yəřūshālayim]], [[Meshullam-fils-de-Shefatyah|Məshullām]], is introduced with three ancestors: his father [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], his grandfather [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], and Yivniyyāh, his great-grandfather (*1 Chronicles* 9:8). This last man probably lived before the return, perhaps in [[Bavel|Bāvèl]]. The text does not say. It names him to show that the family is indeed from [[Binyamin|Binyāmin]].
+An inhabitant of [[Yerushalayim|Yəřūshālayim]], [[Meshullam-fils-de-Shefatyah|Məshullām]], is introduced with three ancestors: his father [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]], his grandfather [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]], and YivniYYāh, his great-grandfather (*1 Chronicles* 9:8). This last man probably lived before the return, perhaps in [[Bavel|Bāvèl]]. The text does not say. It names him to show that the family is indeed from [[Binyamin|Binyāmin]].
 
 ## See also
 
-Son: [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]].
+Son: [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Son: [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]].
 ## Source
 
 2998 · יִבְנִיָּה
+
+Nature : personne

@@ -31,3 +31,5 @@
 ## Source
 
 5477 · סוּחַ
+
+Nature : personne

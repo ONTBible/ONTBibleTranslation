@@ -20,7 +20,7 @@ Cerca de un río, en [[Filippoi]], el Señor abre el **lév** de [[Ludia]] «*pa
 
 La Septuaginta, la traducción griega de la Biblia hebrea, usa este verbo para (*shāmař* / שָׁמַר | *prosekhō* / προσέχω), «guardar», en 16 de los 50 usos comparados. El hebreo dice: «*guárdate*», (*hishshāmèř ləkhā* / הִשָּׁמֶר לְךָ), «*no sea que olvides*» (*Deuteronomio* 4:9).
 
-El mismo giro vuelve en griego en boca de [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], ante sus colegas furiosos: «prosekhete *a ustedes mismos*» (*Hechos de los Apóstoles* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo usa contra la levadura de los [[Farisaioi|Pəřūshīm]], que es la hipocresía (*Lucas* 12:1).
+El mismo giro vuelve en griego en boca de [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], ante sus colegas furiosos: «prosekhete *a ustedes mismos*» (*Hechos de los Apóstoles* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo usa contra la levadura de los [[Farisaioi|Pəřūshīm]], que es la hipocresía (*Lucas* 12:1).
 
 ### Apegarse
 

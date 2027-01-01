@@ -39,3 +39,5 @@ Su casa: [[ʾĂřām]], su padre; [[Shem-fils-de-Noaḥ|Shém]], su abuelo; sus 
 ## Source
 
 2343 · חוּל
+
+Nature : personne

@@ -13,7 +13,7 @@ Anything that belongs to the mountains can be called (*oreinos* / ὀρεινό�
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] goes there after the visit of the **malʾākh**: she “*went into the* oreinēn, *in haste, to a town of* [[Yehudah|Yəhūdāh]]” (*Luke* 1:39). The town is not named. That is where [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] lives.
 
-Later, when the tongue of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is loosened, the news runs “*through the whole* oreinē *of* [[Yehudah|Yəhūdāh]]” (*Luke* 1:65).
+Later, when the tongue of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is loosened, the news runs “*through the whole* oreinē *of* [[Yehudah|Yəhūdāh]]” (*Luke* 1:65).
 
 The Septuagint, the Greek translation of the Hebrew Bible, has only five uses to compare. Three stand for *hař*, which means the mountain and also the hill country (*Joshua* 11:16).
 

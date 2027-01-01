@@ -51,7 +51,7 @@ Bei [[Sedom|Sədom]] und [[ʿAmorah|ʿĂmořāh]] steht wieder die gewöhnliche 
 
 ## Formes
 
-ḥattāʾāh · ḥattāʾth
+ḥattāʾāh · ḥattāʾth · ḥattaʾim
 
 ## Source
 

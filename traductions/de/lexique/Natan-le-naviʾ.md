@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Nāthān* / נָתָן) — ==er hat gegeben==. Das Verb *nāthan* (נָתַן), in der Vergangenheit, ohne Subjekt. Die volle Form würde sagen, wer gibt: *Nəthanyāh*, ==**YHWH** hat gegeben==, oder *Nəthanʾél*. Der kurze Name behält die Handlung und verschweigt den Geber.
+(*Nāthān* / נָתָן) — ==er hat gegeben==. Das Verb *nāthan* (נָתַן), in der Vergangenheit, ohne Subjekt. Die volle Form würde sagen, wer gibt: *NəthanYāh*, ==**YHWH** hat gegeben==, oder *NəthanʾÉl*. Der kurze Name behält die Handlung und verschweigt den Geber.
 
 ## Was der Text daraus macht
 
@@ -25,7 +25,7 @@ Nāthān geht zurück und sagt dem König alles. ==Der **nāvīʾ** hatte von si
 
 ### Du bist der ʾīsh
 
-Die zweite Szene ist die bekannteste. [[Dāwid]] hat [[Bat-Shevaʿ|Bath-Shèvaʿ]] genommen, die **ʾishshāh** von [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], und [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] töten lassen. **YHWH** ==sendet== Nāthān — das Verb *shālaḥ*, das des **shālīaḥ** (*2. Samuel* 12:1).
+Die zweite Szene ist die bekannteste. [[Dāwid]] hat [[Bat-Shevaʿ|Bath-Shèvaʿ]] genommen, die **ʾishshāh** von [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], und [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] töten lassen. **YHWH** ==sendet== Nāthān — das Verb *shālaḥ*, das des **shālīaḥ** (*2. Samuel* 12:1).
 
 Nāthān beginnt nicht mit der Anklage. Er erzählt ==eine Geschichte von Tieren==: ein Reicher mit riesigen Herden, ein Armer, der nur ein kleines Lamm hatte, das er mit seinem Brot fütterte und das an ihn geschmiegt schlief. Ein Reisender kommt; der Reiche nimmt das Lamm des Armen.
 
@@ -35,11 +35,11 @@ Nāthān beginnt nicht mit der Anklage. Er erzählt ==eine Geschichte von Tieren
 
 ### Der einen Namen gibt und der einen König macht
 
-Als [[Shelomoh|Shəlomoh]] geboren wird, wird Nāthān wieder gesandt, und durch seine Hand ==bekommt das Kind einen zweiten Namen==: [[Shelomoh|Yədīdəyāh]], ==der Geliebte von *Yāh*== (*2. Samuel* 12:25). Am Ende ist der König alt, und [[ʾĂdoniyyāh]] lässt sich schon zujubeln. Es ist Nāthān, der mit [[Bat-Shevaʿ|Bath-Shèvaʿ]] den Plan entwirft, der im richtigen Augenblick beim König eintritt und der ==[[Shelomoh|Shəlomoh]] zusammen mit [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], dem **kohén**, salbt==, an der Quelle [[Gīḥōn]] (*1. Könige* 1:11-45). Der **nāvīʾ**, der zu einem Haus aus Stein nein gesagt hatte, ==macht den König, der es bauen wird==.
+Als [[Shelomoh|Shəlomoh]] geboren wird, wird Nāthān wieder gesandt, und durch seine Hand ==bekommt das Kind einen zweiten Namen==: [[Shelomoh|YədīdəYāh]], ==der Geliebte von *Yāh*== (*2. Samuel* 12:25). Am Ende ist der König alt, und [[ʾĂdoniYYāh]] lässt sich schon zujubeln. Es ist Nāthān, der mit [[Bat-Shevaʿ|Bath-Shèvaʿ]] den Plan entwirft, der im richtigen Augenblick beim König eintritt und der ==[[Shelomoh|Shəlomoh]] zusammen mit [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], dem **kohén**, salbt==, an der Quelle [[Gīḥōn]] (*1. Könige* 1:11-45). Der **nāvīʾ**, der zu einem Haus aus Stein nein gesagt hatte, ==macht den König, der es bauen wird==.
 
 ## Drei Titel in einem Vers
 
-Die *Chronik* sagt, wo die Taten von [[Dāwid]] geschrieben stehen: in den Worten von [[Shemuʾel|Shəmūʾél]], dem **řoʾèh**, in den Worten von Nāthān, dem **nāvīʾ**, in den Worten von Gad, dem **ḥozèh** (*1. Chronik* 29:29). ==Drei Männer, drei Titel, eine einzige Herrschaft.== Das Buch von Nāthān ist uns nicht erhalten.
+Die *Chronik* sagt, wo die Taten von [[Dāwid]] geschrieben stehen: in den Worten von [[Shemuʾel|ShəmūʾÉl]], dem **řoʾèh**, in den Worten von Nāthān, dem **nāvīʾ**, in den Worten von Gad, dem **ḥozèh** (*1. Chronik* 29:29). ==Drei Männer, drei Titel, eine einzige Herrschaft.== Das Buch von Nāthān ist uns nicht erhalten.
 
 Die Überschrift von *Psalm* 51 nennt ihn noch einmal: ==als Nāthān, der **nāvīʾ**, zu ihm kam==, nachdem [[Dāwid]] zu [[Bat-Shevaʿ|Bath-Shèvaʿ]] gekommen war (*Psalmen* 51:2). Dasselbe Verb, *bōʾ*, „kommen“, steht für beides.
 
@@ -74,3 +74,5 @@ Fünf weitere Personen tragen ihn.
 — · נָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5416 gehört ihnen allen.
+
+Nature : personne

@@ -22,7 +22,7 @@ El lazo no garantiza nada. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice que a un **n�
 
 ### Todo un pueblo
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ensancha la palabra hasta abarcar a [[Yisraʾel|Yisřāʾél]] entero. Quisiera ser él mismo separado del Ungido «*por mis hermanos, mis* sungenōn *según el* **bāsāř**» (*Romanos* 9:3). En los saludos de la misma carta llama así a [[Herodion|Hērōdiōn]] y a algunos más (*Romanos* 16:11). ¿Primos, o gente de su pueblo? La palabra permite las dos cosas, y un diccionario se queda aquí con el parentesco de pueblo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] ensancha la palabra hasta abarcar a [[Yisraʾel|YisřāʾÉl]] entero. Quisiera ser él mismo separado del Ungido «*por mis hermanos, mis* sungenōn *según el* **bāsāř**» (*Romanos* 9:3). En los saludos de la misma carta llama así a [[Herodion|Hērōdiōn]] y a algunos más (*Romanos* 16:11). ¿Primos, o gente de su pueblo? La palabra permite las dos cosas, y un diccionario se queda aquí con el parentesco de pueblo.
 
 ## Cómo lo sabemos
 

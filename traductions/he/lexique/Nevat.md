@@ -49,3 +49,5 @@
 ## Source
 
 5028 · נְבָט
+
+Nature : personne

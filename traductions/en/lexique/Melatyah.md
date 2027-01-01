@@ -1,4 +1,4 @@
-# Məlatyāh
+# MəlatYāh
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Məlatyāh* / מְלַטְיָה) means “**YHWH** has delivered”.
+(*MəlatYāh* / מְלַטְיָה) means “**YHWH** has delivered”.
 
 ## A man of Givʿōn
 
-Məlatyāh is “*the [[Givʿon|Givʿōnī]]*”, the man of [[Givʿon|Givʿōn]]. In the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the people of that city were foreigners. They had saved their lives by a trick, with dry bread and worn-out clothes (*Joshua* 9:3-15). Many centuries later, a [[Givʿon|Givʿōnī]] comes to help rebuild the wall of [[Yerushalayim|Yəřūshālayim]]. He works beside [[Yadon|Yādōn]], with men from his city and from [[Mitspah|Mitspāh]] (*Nehemiah* 3:7).
+MəlatYāh is “*the [[Givʿon|Givʿōnī]]*”, the man of [[Givʿon|Givʿōn]]. In the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the people of that city were foreigners. They had saved their lives by a trick, with dry bread and worn-out clothes (*Joshua* 9:3-15). Many centuries later, a [[Givʿon|Givʿōnī]] comes to help rebuild the wall of [[Yerushalayim|Yəřūshālayim]]. He works beside [[Yadon|Yādōn]], with men from his city and from [[Mitspah|Mitspāh]] (*Nehemiah* 3:7).
 
 ## How we know this
 
@@ -23,3 +23,5 @@ Məlatyāh is “*the [[Givʿon|Givʿōnī]]*”, the man of [[Givʿon|Givʿōn]
 ## Source
 
 4424 · מְלַטְיָה
+
+Nature : personne

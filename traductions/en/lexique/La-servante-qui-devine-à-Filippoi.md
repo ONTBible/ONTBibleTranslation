@@ -23,3 +23,5 @@ Of her, nothing more is said. She can no longer tell the future, and she still b
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

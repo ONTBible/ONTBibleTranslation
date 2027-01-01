@@ -10,7 +10,7 @@
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el vínculo es firme: 38 de los 41 usos comparados traducen (*dəvash* / דְּבַשׁ | *meli* / μέλι). Es la miel del país prometido, «*una* **ʾèřèts** *que mana leche y* dəvash» (*Deuteronomio* 6:3).
 
-El *Apocalipsis* hace comer un librito: «*fue en mi boca dulce como* meli», y después amargo en el vientre (*Apocalipsis* 10:10). [[Yeḥezqeʾl|Yəḥèzqéʾl]] también había comido un rollo, y lo había encontrado dulce «*como* dəvash» (*Ezequiel* 3:3).
+El *Apocalipsis* hace comer un librito: «*fue en mi boca dulce como* meli», y después amargo en el vientre (*Apocalipsis* 10:10). [[Yeḥezqeʾl|YəḥèzqÉʾl]] también había comido un rollo, y lo había encontrado dulce «*como* dəvash» (*Ezequiel* 3:3).
 
 ## Cómo lo sabemos
 

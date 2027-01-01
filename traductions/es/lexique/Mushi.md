@@ -37,7 +37,7 @@ Uno de los descendientes de Mūshī canta ante la tienda de **YHWH**: es [[ʾEta
 
 Su casa: [[Merari|Məřāřī]], su padre.
 
-Sus hermanos: [[Maḥli-fils-de-Merari|Maḥlī]] y [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Sus hermanos: [[Maḥli-fils-de-Merari|Maḥlī]] y [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Sus hijos: [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř]] y [[Yerimot-fils-de-Mushi|Yəřīmōth]].
 
@@ -50,3 +50,5 @@ Sus hijos: [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř]
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

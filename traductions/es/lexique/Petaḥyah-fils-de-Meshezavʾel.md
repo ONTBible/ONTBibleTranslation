@@ -1,4 +1,4 @@
-# Pəthaḥyāh, hijo de Məshézavʾél
+# PəthaḥYāh, hijo de MəshézavʾÉl
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) significa «Yāh ha abierto». *Yāh* es una forma corta de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) significa «Yāh ha abierto». *Yāh* es una forma corta de **YHWH**.
 
 ## La voz del pueblo ante el rey
 
-Después de la vuelta de [[Bavel|Bāvèl]], ya no hay rey en [[Yerushalayim|Yəřūshālayim]]. El país obedece al **mèlèkh** de [[Paras|Pāřas]], que vive muy lejos. Pəthaḥyāh hace de enlace. Está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). «A la mano», en hebreo, quiere decir a su lado, a su servicio. El texto no dice si vivía en la corte o en [[Yerushalayim|Yəřūshālayim]].
+Después de la vuelta de [[Bavel|Bāvèl]], ya no hay rey en [[Yerushalayim|Yəřūshālayim]]. El país obedece al **mèlèkh** de [[Paras|Pāřas]], que vive muy lejos. PəthaḥYāh hace de enlace. Está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). «A la mano», en hebreo, quiere decir a su lado, a su servicio. El texto no dice si vivía en la corte o en [[Yerushalayim|Yəřūshālayim]].
 
 Es de la tribu de [[Yehudah|Yəhūdāh]], por [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## Ver también
 
-Su casa: [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]], su padre.
+Su casa: [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī casado con una extranjera]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī que llama a bendecir]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén del decimonoveno turno]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī casado con una extranjera]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī que llama a bendecir]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén del decimonoveno turno]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · פְּתַחְיָה
 
 Varias personas llevan este nombre; el número 6611 es el de todas ellas.
+
+Nature : personne

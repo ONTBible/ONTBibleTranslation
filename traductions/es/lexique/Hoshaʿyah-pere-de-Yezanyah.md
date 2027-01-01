@@ -1,4 +1,4 @@
-# Hōshaʿyāh, padre de Yəzanyāh
+# HōshaʿYāh, padre de YəzanYāh
 
 ## Pronunciación
 
@@ -10,23 +10,23 @@
 
 ## El **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) significa «Yāh ha salvado». *Yāh* es una forma corta de **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) significa «Yāh ha salvado». *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Un hijo, o dos?
 
-El gobernador de [[Yehudah|Yəhūdāh]] acaba de ser asesinado. Los jefes y el pueblo van a preguntar a [[Yirmeyahu|Yiřməyāhū]] si hay que irse. [[Yezanyah|Yəzanyāh]], «*hijo de Hōshaʿyāh*», es uno de los dos jefes a los que se nombra (*Jeremías* 42:1).
+El gobernador de [[Yehudah|Yəhūdāh]] acaba de ser asesinado. Los jefes y el pueblo van a preguntar a [[Yirmeyahu|YiřməYāhū]] si hay que irse. [[Yezanyah|YəzanYāh]], «*hijo de HōshaʿYāh*», es uno de los dos jefes a los que se nombra (*Jeremías* 42:1).
 
-La respuesta no gusta. El que acusa entonces a [[Yirmeyahu|Yiřməyāhū]] de mentir es «[[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]] *hijo de Hōshaʿyāh*» (*Jeremías* 43:2). ¿Es el mismo hombre, con otro nombre, o un hermano? El texto no decide. No cuenta nada del propio Hōshaʿyāh.
+La respuesta no gusta. El que acusa entonces a [[Yirmeyahu|YiřməYāhū]] de mentir es «[[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařYāh]] *hijo de HōshaʿYāh*» (*Jeremías* 43:2). ¿Es el mismo hombre, con otro nombre, o un hermano? El texto no decide. No cuenta nada del propio HōshaʿYāh.
 
 ## Ver también
 
-Su hijo: [[Yezanyah|Yəzanyāh]].
+Su hijo: [[Yezanyah|YəzanYāh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Hoshaʿyah-chef-à-la-fête-du-mur|Hōshaʿyāh, jefe en la fiesta de la muralla]]
+- [[Hoshaʿyah-chef-à-la-fête-du-mur|HōshaʿYāh, jefe en la fiesta de la muralla]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · הוֹשַׁעְיָה
 
 Varias personas llevan este nombre; el número 1955 es el de todas ellas.
+
+Nature : personne

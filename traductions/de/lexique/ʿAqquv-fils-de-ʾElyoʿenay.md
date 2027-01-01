@@ -1,4 +1,4 @@
-# ʿAqqūv, Sohn von ʾÈlyōʿénay
+# ʿAqqūv, Sohn von ʾÈlYōʿénay
 
 ## Aussprache
 
@@ -16,13 +16,13 @@
 
 ## In der Mitte von sieben Brüdern
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] hat sieben Söhne. ʿAqqūv ist der vierte, also der in der Mitte: drei vor ihm, drei nach ihm (*1. Chronik* 3:24). Sie sind aus dem Haus von [[Dawid|Dāwid]], lange nach der Rückkehr aus [[Bavel|Bāvèl]]. Zu dieser Zeit dienen andere ʿAqqūv in [[Yerushalayim|Yəřūshālayim]]. [[ʿAqquv-chef-d-une-famille-de-portiers|Der eine]] ist Torhüter (*1. Chronik* 9:17), [[ʿAqquv-qui-explique-la-torah|ein anderer]] erklärt dem Volk das Gesetz (*Nehemia* 8:7).
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] hat sieben Söhne. ʿAqqūv ist der vierte, also der in der Mitte: drei vor ihm, drei nach ihm (*1. Chronik* 3:24). Sie sind aus dem Haus von [[Dawid|Dāwid]], lange nach der Rückkehr aus [[Bavel|Bāvèl]]. Zu dieser Zeit dienen andere ʿAqqūv in [[Yerushalayim|Yəřūshālayim]]. [[ʿAqquv-chef-d-une-famille-de-portiers|Der eine]] ist Torhüter (*1. Chronik* 9:17), [[ʿAqquv-qui-explique-la-torah|ein anderer]] erklärt dem Volk das Gesetz (*Nehemia* 8:7).
 
 ## Siehe auch
 
-Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], der Vater.
+Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], der Vater.
 
-Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] und [[ʿAnani|ʿĂnānī]].
+Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] und [[ʿAnani|ʿĂnānī]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · עַקּוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 6126 gehört ihnen allen.
+
+Nature : personne

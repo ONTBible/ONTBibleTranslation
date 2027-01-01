@@ -14,7 +14,7 @@ In [[Lustra]] bringt man Stiere und Kränze herbei. Die Menge hält [[Barnabas]]
 
 Das Wort (*homoiopathēs* / ὁμοιοπαθής) verbindet *homoios*, „gleich“, mit der Familie von *paskhō*, „erleiden, erleben“. Es meint ==einen, dem dasselbe widerfährt wie den anderen==. „Von gleicher Natur“ wäre abstrakter als das Griechische, das von dem spricht, was man fühlt und was man durchmacht.
 
-Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] verwendet es für einen **nāvīʾ**: „[[ʾEliyyahu|ʾÉliyyāhū]] *war ein Mensch,* homoiopathēs *wie wir*“ (*Jakobus* 5:17). Er betete, dass es nicht regnen möge, und es regnete auf der **ʾèřèts** drei Jahre und sechs Monate nicht.
+Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] verwendet es für einen **nāvīʾ**: „[[ʾEliyyahu|ʾÉliYYāhū]] *war ein Mensch,* homoiopathēs *wie wir*“ (*Jakobus* 5:17). Er betete, dass es nicht regnen möge, und es regnete auf der **ʾèřèts** drei Jahre und sechs Monate nicht.
 
 ## Woher wir das wissen
 

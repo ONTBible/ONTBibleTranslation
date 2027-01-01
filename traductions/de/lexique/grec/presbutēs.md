@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-„*Ich bin ein* presbutēs, *und meine Frau ist in ihren Tagen vorangeschritten*“ (*Lukas* 1:18). So antwortet [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] dem **malʾākh**, der ihm einen Sohn ankündigt. Der (*presbutēs* / πρεσβύτης) ist der alte Mann.
+„*Ich bin ein* presbutēs, *und meine Frau ist in ihren Tagen vorangeschritten*“ (*Lukas* 1:18). So antwortet [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] dem **malʾākh**, der ihm einen Sohn ankündigt. Der (*presbutēs* / πρεσβύτης) ist der alte Mann.
 
 ### Das Wort für den Greis
 

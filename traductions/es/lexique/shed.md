@@ -11,7 +11,7 @@
 
 ### Dos versículos, dos altares
 
-[[Mosheh|Moshèh]] está al borde del país donde no va a entrar (*Deuteronomio* 32:52). Pronuncia un cántico «*a los oídos de todo el **qāhāl** de [[Yisraʾel|Yisřāʾél]]*», *Deuteronomio* 31:30. Cuenta la historia de un pueblo tan bien alimentado que se puso pesado y empezó a dar coces: «*abandonó a* ʾĔlōah *que lo había hecho*», *Deuteronomio* 32:15.
+[[Mosheh|Moshèh]] está al borde del país donde no va a entrar (*Deuteronomio* 32:52). Pronuncia un cántico «*a los oídos de todo el **qāhāl** de [[Yisraʾel|YisřāʾÉl]]*», *Deuteronomio* 31:30. Cuenta la historia de un pueblo tan bien alimentado que se puso pesado y empezó a dar coces: «*abandonó a* ʾĔlōah *que lo había hecho*», *Deuteronomio* 32:15.
 
 Luego viene el versículo de la palabra: «*sacrifican a los **shédīm**, a lo que no es* ʾĕlōah*; a unos **ʾĕlohīm** que no conocían, nuevos, venidos de cerca*» (*yizbəḥū la-shédīm loʾ ʾĕlōah, ʾĕlohīm loʾ yədāʿūm* / יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ אֱלֹהִים לֹא יְדָעוּם), *Deuteronomio* 32:17.
 
@@ -68,7 +68,7 @@ Allí, el *šēdu* es un poder vinculado a alguien o a un lugar. Se le pide que 
 
 ## Formes
 
-shed · shedim · la-shedim · Shed
+shed · Shed
 
 ## Source
 

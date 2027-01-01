@@ -18,7 +18,7 @@ Sale el sol sobre un brote, lo quema, y «*como no tenía* riza, *se secó*» (*
 
 El hebreo que hay debajo es casi siempre (*shořèsh* / שֹׁרֶשׁ | *riza* / ῥίζα), «raíz»: 12 de los 15 usos comparados en la Septuaginta.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] anuncia el *shořèsh* de [[Yishai|Yishay]], alzado como una señal para los pueblos (*Isaías* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] lo cita: «*Estará la* riza *de* [[Yishai|Yishay]]» (*Romanos* 15:12). [[Yishai|Yishay]] es el padre de [[Dawid|Dāwid]]. ==Aquí la raíz es lo que sale de la cepa==, un retoño.
+[[Yeshaʿyahu|YəshaʿYāhū]] anuncia el *shořèsh* de [[Yishai|Yishay]], alzado como una señal para los pueblos (*Isaías* 11:10). [[Shaʾul-de-Tarsos|Shāʾūl]] lo cita: «*Estará la* riza *de* [[Yishai|Yishay]]» (*Romanos* 15:12). [[Yishai|Yishay]] es el padre de [[Dawid|Dāwid]]. ==Aquí la raíz es lo que sale de la cepa==, un retoño.
 
 El Apocalipsis guarda la imagen y la duplica. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice ahí: «*Yo soy la* riza *y la descendencia de* [[Dawid|Dāwid]]» (*Apocalipsis* 22:16).
 

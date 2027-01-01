@@ -14,7 +14,7 @@ Ovejas o cabras, un rebaño que alguien cuida es un (*poimnion* / ποίμνιο
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], por su parte, habla a los ancianos de [[Efesos]], de quienes se despide. Les advierte que vendrán lobos crueles, «*que no perdonarán al* poimnion» (*Hechos de los Apóstoles* 20:29).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, trece de los veinticinco usos comparados traducen (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον), el rebaño, y once (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), el ganado menor. [[Yeshaʿyahu|Yəshaʿyāhū]] ya decía de **YHWH**: «*como un* **řoʿèh**, *llevará a pastar su* ʿédèř» (*Isaías* 40:11).
+En la Septuaginta, la traducción griega de la Biblia hebrea, trece de los veinticinco usos comparados traducen (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον), el rebaño, y once (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), el ganado menor. [[Yeshaʿyahu|YəshaʿYāhū]] ya decía de **YHWH**: «*como un* **řoʿèh**, *llevará a pastar su* ʿédèř» (*Isaías* 40:11).
 
 ## Cómo lo sabemos
 

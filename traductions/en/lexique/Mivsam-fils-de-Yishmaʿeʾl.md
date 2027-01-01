@@ -1,4 +1,4 @@
-# Mivsām, son of Yishmāʿéʾl
+# Mivsām, son of YishmāʿÉʾl
 
 ## Pronunciation
 
@@ -13,15 +13,15 @@
 
 ## Two names found together again
 
-Mivsām is the fourth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:13). The fifth, in the next verse, is [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
+Mivsām is the fourth son of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:13). The fifth, in the next verse, is [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
 
 Much later, in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], a man is also called [[Mivsam-fils-de-Shallum|Mivsām]], and his son is called [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chronicles* 4:25). The same two names, side by side, in two different peoples. The text does not say whether there is a link between the two families.
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## The same name
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · מִבְשָׂם
 
 Several people bear this name; the number 4017 belongs to all of them.
+
+Nature : personne

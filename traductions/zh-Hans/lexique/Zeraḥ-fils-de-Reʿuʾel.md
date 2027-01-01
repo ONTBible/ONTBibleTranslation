@@ -1,4 +1,4 @@
-# Zèřaḥ（择喇合），Řəʿūʾél（叻伍¯埃勒）的儿子
+# Zèřaḥ（择喇合），ŘəʿūʾÉl（叻伍¯埃勒）的儿子
 
 ## 读音
 
@@ -13,7 +13,7 @@
 
 ## 两个同名的堂兄弟
 
-[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）是双胞胎。两边各有一个孙子叫 Zèřaḥ（择喇合）。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）这边，更有名的是 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合），[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子。[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）那边就是这一位，[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）的第二个儿子（*创世记* 36:13）。
+[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）是双胞胎。两边各有一个孙子叫 Zèřaḥ（择喇合）。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）这边，更有名的是 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合），[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子。[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）那边就是这一位，[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）的第二个儿子（*创世记* 36:13）。
 
 他在 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）地当了 *ʾallūf*，族长（*创世记* 36:17）。*历代志上* 1:37 又写到他，在 [[Naḥat-fils-de-Reʿuʾel|Naḥath]]（纳海思）和 [[Shammah-fils-de-Reʿuʾel|Shammāh]]（沙姆玛¯°）之间。
 
@@ -23,7 +23,7 @@
 
 ## 另见
 
-家人：父亲 [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）。
+家人：父亲 [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）。
 
 兄弟：[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（纳海思）、[[Shammah-fils-de-Reʿuʾel|Shammāh]]（沙姆玛¯°）和 [[Mizzah|Mizzāh]]（米兹扎¯°）。
 
@@ -49,3 +49,5 @@
 — · זֶרַח
 
 叫这个名字的不止一个人；编号 2226 是他们共用的。
+
+Nature : personne

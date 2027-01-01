@@ -1,4 +1,4 @@
-# Malkiyyāh, Sohn von Řékhāv
+# MalkiYYāh, Sohn von Řékhāv
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) bedeutet „Yāh ist mein König“. Yāh ist eine Kurzform von **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) bedeutet „Yāh ist mein König“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein Oberhaupt am Misttor
 
-Durch dieses Tor schaffte man aus der Stadt, was man wegwarf. Der, der es wieder aufbaut, ist trotzdem ein **sař**, ein Oberhaupt. Malkiyyāh leitet den Bezirk von [[Bet-ha-Kerem|Béth ha-Kāřèm]], dessen Name „Haus des Weinbergs“ bedeutet. Der Vers zeigt ihn bei der Arbeit: „*er baut es, er setzt seine Flügel, seine Schlösser und seine Riegel ein*“ (*Nehemia* 3:14). Zur Zeit von [[Yirmeyahu|Yiřməyāhū]] zündete man in [[Bet-ha-Kerem|Béth ha-Kāřèm]] ein Feuer an, um vor Gefahr zu warnen (*Jeremia* 6:1).
+Durch dieses Tor schaffte man aus der Stadt, was man wegwarf. Der, der es wieder aufbaut, ist trotzdem ein **sař**, ein Oberhaupt. MalkiYYāh leitet den Bezirk von [[Bet-ha-Kerem|Béth ha-Kāřèm]], dessen Name „Haus des Weinbergs“ bedeutet. Der Vers zeigt ihn bei der Arbeit: „*er baut es, er setzt seine Flügel, seine Schlösser und seine Riegel ein*“ (*Nehemia* 3:14). Zur Zeit von [[Yirmeyahu|YiřməYāhū]] zündete man in [[Bet-ha-Kerem|Béth ha-Kāřèm]] ein Feuer an, um vor Gefahr zu warnen (*Jeremia* 6:1).
 
 ## Siehe auch
 
@@ -23,18 +23,18 @@ Das Haus: [[Rekhav-pere-de-Malkiyyah|Řékhāv]], der Vater.
 
 Zwölf weitere Personen tragen ihn.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, Vorfahr von ʾĀsāf]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, Vorfahr von ʿĂdāyāh]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, steht links von ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, Sohn von Ḥāřim]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén der fünften Dienstabteilung]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh, kohén, der die Verpflichtung besiegelt]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, der Goldschmied]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, Mann einer Fremden bei Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, der erste dieses Namens bei Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, dabei beim Fest der Mauer]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh, Vater des von Tsidqiyyāhū gesandten Pashḥūř]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, der zweite dieses Namens bei Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, Vorfahr von ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh, Vorfahr von ʿĂdāYāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, steht links von ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh, Sohn von Ḥāřim]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh, kohén der fünften Dienstabteilung]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh, kohén, der die Verpflichtung besiegelt]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, der Goldschmied]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, Mann einer Fremden bei Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, der erste dieses Namens bei Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, dabei beim Fest der Mauer]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh, Vater des von TsidqiYYāhū gesandten Pashḥūř]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, der zweite dieses Namens bei Pařʿosh]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Zwölf weitere Personen tragen ihn.
 — · מַלְכִּיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4441 gehört ihnen allen.
+
+Nature : personne

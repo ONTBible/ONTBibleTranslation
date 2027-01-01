@@ -21,7 +21,7 @@
 
 ## 二人の王の母
 
-[[Ḥamutal|Ḥămūtal]]（ʿハ˘ムータㇽ゚）はLivnāh（リ゚ヴナー）の人です。父の名は[[Yirmeyahu-de-Livnah|Yiřməyāhū]]（イィㇽメ˘ヤーフー）ですが、**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu-de-Livnah|Yiřməyāhū]]（イィㇽメ˘ヤーフー）とは別人です。彼女の息子のうち二人、[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）と[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で治めます（*列王記下* 23:31と24:18）。
+[[Ḥamutal|Ḥămūtal]]（ʿハ˘ムータㇽ゚）はLivnāh（リ゚ヴナー）の人です。父の名は[[Yirmeyahu-de-Livnah|YiřməYāhū]]（イィㇽメ˘ヤーフー）ですが、**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu-de-Livnah|YiřməYāhū]]（イィㇽメ˘ヤーフー）とは別人です。彼女の息子のうち二人、[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）と[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で治めます（*列王記下* 23:31と24:18）。
 
 ## どこにあるのか
 
@@ -39,3 +39,5 @@
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

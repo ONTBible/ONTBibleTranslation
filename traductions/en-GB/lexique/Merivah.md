@@ -17,7 +17,7 @@ Two stories give this name to a place. In both, the people are thirsty and water
 
 ## The first thirst
 
-[[Yisraʾel|Yisřāʾél]] has just left [[Mitsrayim|Mitsřayim]]. It camps at [[Refidim|Řəfīdīm]], and there is no water. The people turn on [[Mosheh|Moshèh]]: “*Why then did you bring us up from [[Mitsrayim|Mitsřayim]]? To make me die of thirst, me, my sons and my animals?*” (*Exodus* 17:3).
+[[Yisraʾel|YisřāʾÉl]] has just left [[Mitsrayim|Mitsřayim]]. It camps at [[Refidim|Řəfīdīm]], and there is no water. The people turn on [[Mosheh|Moshèh]]: “*Why then did you bring us up from [[Mitsrayim|Mitsřayim]]? To make me die of thirst, me, my sons and my animals?*” (*Exodus* 17:3).
 
 [[Mosheh|Moshèh]] is afraid of being stoned to death. **YHWH** tells him to strike the rock, at [[Ḥorev|Ḥořév]], with his staff. The water comes out, and the people drink.
 
@@ -33,7 +33,7 @@ But the sentence falls on the two brothers: “*You did not lean on me*”. They
 
 ## One place or two?
 
-The first story is near [[Ḥorev|Ḥořév]], at the start of the road. The second is at [[Qadesh|Qādésh]], towards the end. That one is also called *Məřīvath [[Qadesh|Qādésh]]*, “the quarrel of [[Qadesh|Qādésh]]” (*Deuteronomy* 32:51), so that the two are not confused. [[Yeḥezqeʾl|Yəḥèzqéʾl]] makes it a landmark on the southern border (*Ezekiel* 47:19).
+The first story is near [[Ḥorev|Ḥořév]], at the start of the road. The second is at [[Qadesh|Qādésh]], towards the end. That one is also called *Məřīvath [[Qadesh|Qādésh]]*, “the quarrel of [[Qadesh|Qādésh]]” (*Deuteronomy* 32:51), so that the two are not confused. [[Yeḥezqeʾl|YəḥèzqÉʾl]] makes it a landmark on the southern border (*Ezekiel* 47:19).
 
 The *Psalms* keep the name as a warning: “*Do not harden your* **lév** *as at Məřīvāh*” (*Psalms* 95:8).
 
@@ -50,3 +50,5 @@ Those who are judged there: [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]]. The 
 ## Source
 
 4809 · מְרִיבָה
+
+Nature : lieu

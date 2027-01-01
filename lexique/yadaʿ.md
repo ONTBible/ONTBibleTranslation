@@ -25,9 +25,9 @@ Le verbe n'est pas tendre par lui-même. À [[Sedom|Sədom]], les hommes qui ent
 
 ## Connaître, c'est aussi choisir
 
-**YHWH** dit d'[[ʾAvraham|ʾAvřāhām]] : « *je l'ai connu, afin qu'il ordonne à ses fils… de garder le chemin de **YHWH*** » (Genèse 18:19). Il dit à [[Yisraʾel|Yisřāʾél]] : « *vous seuls, je vous ai connus, parmi toutes les familles de l'**ʾădāmāh*** » (Amos 3:2). Il ne découvre pas leur existence. ==Il s'est lié à eux.==
+**YHWH** dit d'[[ʾAvraham|ʾAvřāhām]] : « *je l'ai connu, afin qu'il ordonne à ses fils… de garder le chemin de **YHWH*** » (Genèse 18:19). Il dit à [[Yisraʾel|YisřāʾÉl]] : « *vous seuls, je vous ai connus, parmi toutes les familles de l'**ʾădāmāh*** » (Amos 3:2). Il ne découvre pas leur existence. ==Il s'est lié à eux.==
 
-Et avant que [[Yirmeyahu|Yiřməyāhū]] soit né : « *avant de te façonner dans le ventre, je t'ai connu* » (Jérémie 1:5).
+Et avant que [[Yirmeyahu|YiřməYāhū]] soit né : « *avant de te façonner dans le ventre, je t'ai connu* » (Jérémie 1:5).
 
 ## Et l'arbre ?
 
@@ -37,7 +37,7 @@ Dès que le fruit est mangé, le verbe revient : « *et ils connurent qu'ils é
 
 ## La plus belle réponse
 
-Devant la vallée pleine d'os, **YHWH** demande à [[Yeḥezqeʾl|Yəḥèzqéʾl]] si ces os peuvent revivre. Il ne dit ni oui ni non. Il dit : « ***ʾĂdonāy YHWH**, toi, tu connais* » (Ézéchiel 37:3).
+Devant la vallée pleine d'os, **YHWH** demande à [[Yeḥezqeʾl|YəḥèzqÉʾl]] si ces os peuvent revivre. Il ne dit ni oui ni non. Il dit : « ***ʾĂdonāy YHWH**, toi, tu connais* » (Ézéchiel 37:3).
 
 ## D'où nous le savons
 

@@ -33,3 +33,5 @@
 ## Source
 
 2083 · זְבֻל
+
+Nature : personne

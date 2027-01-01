@@ -10,7 +10,7 @@
 
 Das ist die Sorgfalt dessen, der es bis ins Kleinste genau nimmt. Die (*akribeia* / ἀκρίβεια) ist die Genauigkeit und auch die Strenge: die einer gut geführten Flotte, die eines streng angewandten Gesetzes. Beim Geld ist sie die Sparsamkeit, manchmal der Geiz. Im Deutschen lebt sie in der „Akribie“ weiter.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] stellt sich der Menge in [[Yerushalayim|Yəřūshālayim]] vor. Geboren ist er in [[Tarsos]], aufgewachsen ist er hier, „*zu Füßen von* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], *unterwiesen nach der* akribeia *der* Tōřāh *der Väter*“ (*Apostelgeschichte* 22:3). Das Wort ist für ihn ein Ehrentitel. Es kann die Genauigkeit des Unterrichts meinen, den er bekam, oder die Strenge der *Tōřāh* selbst.
+[[Shaʾul-de-Tarsos|Shāʾūl]] stellt sich der Menge in [[Yerushalayim|Yəřūshālayim]] vor. Geboren ist er in [[Tarsos]], aufgewachsen ist er hier, „*zu Füßen von* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], *unterwiesen nach der* akribeia *der* Tōřāh *der Väter*“ (*Apostelgeschichte* 22:3). Das Wort ist für ihn ein Ehrentitel. Es kann die Genauigkeit des Unterrichts meinen, den er bekam, oder die Strenge der *Tōřāh* selbst.
 
 ## Woher wir das wissen
 

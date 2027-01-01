@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · הַקּוֹץ
 
 Varias personas llevan este nombre; el número 6976 es el de todas ellas.
+
+Nature : personne · peuple

@@ -35,3 +35,5 @@ The neighboring harbor: [[Kaloi-Limenes|Kaloi Limenes]]. The island: [[Krete|Kr�
 ## Source
 
 G2996 · Λασαία
+
+Nature : lieu

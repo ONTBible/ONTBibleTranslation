@@ -42,3 +42,5 @@ One other person bears it.
 — · אַסִּיר
 
 Several people bear this name; the number 617 belongs to all of them.
+
+Nature : personne

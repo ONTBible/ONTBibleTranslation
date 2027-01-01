@@ -59,11 +59,11 @@ Pařʿoh（帕尔俄°）听说 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim（米茨喇易姆）时的 Pařʿoh（帕尔俄°）]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），ḤizqiYYāhū（希兹季伊雅¯胡¯）时代的]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），BithYāh（比思雅¯°）的父亲]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），TsidqiYYāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 
@@ -79,3 +79,5 @@ Pařʿoh（帕尔俄°）听说 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫
 G5328 · Φαραώ
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。
+
+Nature : personne

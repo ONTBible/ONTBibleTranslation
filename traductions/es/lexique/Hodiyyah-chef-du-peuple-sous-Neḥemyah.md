@@ -1,4 +1,4 @@
-# Hōdiyyāh, jefe del pueblo bajo Nəḥèmyāh
+# HōdiYYāh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -9,21 +9,21 @@
 
 ## El **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) significa «mi esplendor es Yāh». Yāh es una forma corta de **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) significa «mi esplendor es Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Fuera de los Ləwiyyim
 
-Dos [[Lewi|Ləwiyyim]] llamados Hōdiyyāh han sellado ya el compromiso cuando se llega a los jefes del pueblo. Este es el decimoquinto de esos jefes, delante de [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemías* 10:19 (10:18)).
+Dos [[Lewi|Ləwiyyim]] llamados HōdiYYāh han sellado ya el compromiso cuando se llega a los jefes del pueblo. Este es el decimoquinto de esos jefes, delante de [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemías* 10:19 (10:18)).
 
-Sus dos vecinos llevan nombres de familias que volvieron de [[Bavel|Bāvèl]]. Él no: ninguna familia Hōdiyyāh se cuenta entre el pueblo en el primer regreso. Así que probablemente es su propio nombre.
+Sus dos vecinos llevan nombres de familias que volvieron de [[Bavel|Bāvèl]]. Él no: ninguna familia HōdiYYāh se cuenta entre el pueblo en el primer regreso. Así que probablemente es su propio nombre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī nombrado con Bənīnū]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, que explica la tōřāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, hermana de Naḥam]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī nombrado con Bənīnū]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, que explica la tōřāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, hermana de Naḥam]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · הוֹדִיָּה
 
 Varias personas llevan este nombre; el número 1941 es el de todas ellas.
+
+Nature : personne

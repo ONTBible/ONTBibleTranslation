@@ -25,7 +25,7 @@
 
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath（ヤʿハㇲ゚）、ʾĀsāf（アーサーㇷ）の先祖]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath（ヤʿハㇲ゚）、Shimʿī（シㇺʿイー）の息子]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath（ヤʿハㇲ゚）、Řəʾāyāh（レ˘アーヤー）の息子]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath（ヤʿハㇲ゚）、ŘəʾāYāh（レ˘アーヤー）の息子]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath（ヤʿハㇲ゚）、神殿の工事の監督]]
 
 ## どうして分かるのか
@@ -40,3 +40,5 @@
 — · יַחַת
 
 この名を持つ人は何人もいます。3189番は、その全員に共通の番号です。
+
+Nature : personne

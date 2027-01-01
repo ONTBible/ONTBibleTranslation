@@ -29,3 +29,5 @@ Se detienen cerca del canal del estanque de arriba, en el camino del campo donde
 — · רַב־סָרִיס
 
 Varias personas llevan este nombre; el número 7249 es el de todas ellas.
+
+Nature : personne

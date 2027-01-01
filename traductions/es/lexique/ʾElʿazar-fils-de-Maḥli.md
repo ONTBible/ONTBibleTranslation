@@ -16,7 +16,7 @@
 
 ʾÈlʿāzāř es un hombre de [[Lewi|Léwī]], de la familia de [[Merari|Məřāřī]]. [[Maḥli-fils-de-Merari|Maḥlī]], su padre, tiene dos hijos: él y [[Qish-fils-de-Maḥli|Qīsh]] (*1 Crónicas* 23:21). «*ʾÈlʿāzāř murió, y no tuvo hijos varones, sino hijas*» (*1 Crónicas* 23:22).
 
-En [[Yisraʾel|Yisřāʾél]], el nombre y la parte de un hombre pasan por sus hijos varones. Sin ellos, su casa puede extinguirse.
+En [[Yisraʾel|YisřāʾÉl]], el nombre y la parte de un hombre pasan por sus hijos varones. Sin ellos, su casa puede extinguirse.
 
 ## Los primos
 
@@ -24,7 +24,7 @@ Las hijas de ʾÈlʿāzāř se casan con sus primos, los hijos de [[Qish-fils-de
 
 ## Una casa sin jefe
 
-Cuando se reparte el servicio entre los [[Lewi|Ləwiyyim]], la rama de ʾÈlʿāzāř no tiene a nadie que presentar. La lista lo anota en pocas palabras: «*No tenía hijos varones*» (*1 Crónicas* 24:28). Pasa luego a [[Qish-fils-de-Maḥli|Qīsh]], cuyo hijo se llama [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Crónicas* 24:29).
+Cuando se reparte el servicio entre los [[Lewi|Ləwiyyim]], la rama de ʾÈlʿāzāř no tiene a nadie que presentar. La lista lo anota en pocas palabras: «*No tenía hijos varones*» (*1 Crónicas* 24:28). Pasa luego a [[Qish-fils-de-Maḥli|Qīsh]], cuyo hijo se llama [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]] (*1 Crónicas* 24:29).
 
 ## Ver también
 
@@ -57,3 +57,5 @@ Otras nueve personas lo llevan.
 — · אֶלְעָזָר
 
 Varias personas llevan este nombre; el número 499 es el de todas ellas.
+
+Nature : personne

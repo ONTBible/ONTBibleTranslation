@@ -42,3 +42,5 @@ Leur ville : [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]. Leur peuple : les [[Qeni|Q
 ## Source
 
 8654 + 8101 + 7756 · תִּרְעָתִים שִׁמְעָתִים שׂוּכָתִים
+
+Nature : peuple

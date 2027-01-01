@@ -37,3 +37,5 @@ The other name of the province: [[Dalmatia]]. The neighboring land: [[Makedonia]
 ## Source
 
 G2437 · Ἰλλυρικόν
+
+Nature : lieu

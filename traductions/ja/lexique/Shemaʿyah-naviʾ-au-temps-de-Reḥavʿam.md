@@ -1,4 +1,4 @@
-# Shəmaʿyāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）
+# ShəmaʿYāh（シェ˘マʿァヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の時代のnāvīʾ（ナーヴィーʾ）
 
 ## 発音
 
@@ -11,13 +11,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）。この名は「Yāhは聞いた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ShəmaʿYāh* / שְׁמַעְיָה)（シェ˘マʿァヤー）。この名は「Yāhは聞いた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 引き返す軍
 
 十の部族が、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）のもとを離れたところです。彼は、力ずくで連れ戻そうと、十八万の男を集めます。
 
-そのとき「***ʾĔlohīm**（エ˘ロ゚ヒーㇺ）の人*」Shəmaʿyāh（シェ˘マʿァヤー）が、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）と全軍への言葉を受けます。「*あなたたちは上って行ってはならない。兄弟たちと戦ってはならない*」。それぞれ家に帰れ、「*このことはわたしから出たのだから*」（*列王記上* 12:22-24）。人々は聞き入れ、引き返します。戦争は起こりません。
+そのとき「***ʾĔlohīm**（エ˘ロ゚ヒーㇺ）の人*」ShəmaʿYāh（シェ˘マʿァヤー）が、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）と全軍への言葉を受けます。「*あなたたちは上って行ってはならない。兄弟たちと戦ってはならない*」。それぞれ家に帰れ、「*このことはわたしから出たのだから*」（*列王記上* 12:22-24）。人々は聞き入れ、引き返します。戦争は起こりません。
 
 ## Shīshaq（シーシャʿㇰ）を前にして
 
@@ -33,26 +33,26 @@
 
 ほかに20人がこの名を持っています。
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh（シェ˘マʿァヤー）、Dəlāyāh（デ˘ラ゚ーヤー）の息子]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh（シェ˘マʿァヤー）、Mattanyāh（マッタンヤー）の息子]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh（シェ˘マʿァヤー）、Yōʾél（ヨーエーㇽ゚）の息子]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh（シェ˘マʿァヤー）、東の門の番人]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh（シェ˘マʿァヤー）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の第二の一族の人]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh（シェ˘マʿァヤー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子らの長]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh（シェ˘マʿァヤー）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh（シェ˘マʿァヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh（シェ˘マʿァヤー）、DəlāYāh（デ˘ラ゚ーヤー）の息子]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh（シェ˘マʿァヤー）、Gālāl（ガーラ゚ーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh（シェ˘マʿァヤー）、MattanYāh（マッタンヤー）の息子]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh（シェ˘マʿァヤー）、YōʾÉl（ヨーエーㇽ゚）の息子]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh（シェ˘マʿァヤー）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥashshūv（ʿハッシューヴ）の息子]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh（シェ˘マʿァヤー）、東の門の番人]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh（シェ˘マʿァヤー）、Bāvèl（バーヴェㇽ゚）から帰ったkohén（コヘーン）]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh（シェ˘マʿァヤー）、Nèḥĕlāmī（ネʿヘ˘ラ゚ーミー）]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh（シェ˘マʿァヤー）、二十四の組を書きとめた書記]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh（シェ˘マʿァヤー）、城壁の祝いの奏者]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh（シェ˘マʿァヤー）、城壁の祝いにいた人]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh（シェ˘マʿァヤー）、Shimřī（シㇺリー）の父]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh（シェ˘マʿァヤー）、Ḥattūsh（ʿハットゥーㇱ）の父]]
 
 ## どうして分かるのか
 
@@ -66,3 +66,5 @@
 — · שְׁמַעְיָה
 
 この名を持つ人は何人もいます。8098番は、その全員に共通の番号です。
+
+Nature : personne

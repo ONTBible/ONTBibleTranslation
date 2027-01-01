@@ -1,4 +1,4 @@
-# Řəfāyāh, Sohn von Ḥūř
+# ŘəfāYāh, Sohn von Ḥūř
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Řəfāyāh* / רְפָיָה) bedeutet „Yāh hat geheilt“, vom Verb *řāfāʾ*, heilen. Yāh ist eine Kurzform von **YHWH**.
+(*ŘəfāYāh* / רְפָיָה) bedeutet „Yāh hat geheilt“, vom Verb *řāfāʾ*, heilen. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein sař auf der Baustelle
 
-Řəfāyāh ist der **sař**, der Vorsteher, der Hälfte des Bezirks von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 3:9). Die andere Hälfte hat als Vorsteher [[Shallum-fils-de-Halloḥesh|Shallūm]], den Sohn von [[Halloḥesh|Hallōḥésh]]. Beide sind an der Mauer, drei Verse voneinander entfernt, und beide bessern ihren Abschnitt aus (*Nehemia* 3:12). Řəfāyāh kommt nach dem Goldschmied und dem Salbenmischer. Sein Name kehrt danach in dem Buch nicht wieder.
+ŘəfāYāh ist der **sař**, der Vorsteher, der Hälfte des Bezirks von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 3:9). Die andere Hälfte hat als Vorsteher [[Shallum-fils-de-Halloḥesh|Shallūm]], den Sohn von [[Halloḥesh|Hallōḥésh]]. Beide sind an der Mauer, drei Verse voneinander entfernt, und beide bessern ihren Abschnitt aus (*Nehemia* 3:12). ŘəfāYāh kommt nach dem Goldschmied und dem Salbenmischer. Sein Name kehrt danach in dem Buch nicht wieder.
 
 ## Siehe auch
 
@@ -24,9 +24,9 @@ Das Haus: [[Ḥur-pere-de-Refayah|Ḥūř]], der Vater.
 
 Drei weitere Personen tragen ihn.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, Nachkomme von Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, Sohn von Tōlāʿ]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, Sohn von Yishʿī]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, Nachkomme von Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, Sohn von Tōlāʿ]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, Sohn von Yishʿī]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · רְפָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7509 gehört ihnen allen.
+
+Nature : personne

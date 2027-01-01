@@ -17,7 +17,7 @@
 
 ## Das Haus von Yiftāḥ
 
-Viel später dringen die Leute von [[ʿAmmon|ʿAmmōn]] in [[Gilʿad|Gilʿād]] ein. [[Yisraʾel|Yisřāʾél]] lagert in Mitspāh und sucht ein Oberhaupt (*Richter* 10:17). Man holt [[Yiftaḥ|Yiftāḥ]], den seine Brüder vertrieben hatten. In Mitspāh wiederholt er alle seine Worte vor **YHWH** (*Richter* 11:11).
+Viel später dringen die Leute von [[ʿAmmon|ʿAmmōn]] in [[Gilʿad|Gilʿād]] ein. [[Yisraʾel|YisřāʾÉl]] lagert in Mitspāh und sucht ein Oberhaupt (*Richter* 10:17). Man holt [[Yiftaḥ|Yiftāḥ]], den seine Brüder vertrieben hatten. In Mitspāh wiederholt er alle seine Worte vor **YHWH** (*Richter* 11:11).
 
 Dort steht sein Haus. Vor dem Krieg hat er versprochen, darzubringen, was bei seiner Rückkehr aus seiner Tür herauskommt. Er siegt, er kehrt heim, und [[La-fille-de-Yiftaḥ|seine Tochter]] kommt tanzend heraus, mit Handtrommeln. Sie ist sein einziges Kind (*Richter* 11:34).
 
@@ -42,3 +42,5 @@ Die, die sich dort trennen: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Lavan
 — · מִצְפָּה
 
 Die Nummer 4709 steht auch für das Mitspāh von Binyāmin.
+
+Nature : lieu

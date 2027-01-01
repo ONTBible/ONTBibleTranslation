@@ -28,3 +28,5 @@
 G2161 · Εὔτυχος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Εὔτυχος.
+
+Nature : personne

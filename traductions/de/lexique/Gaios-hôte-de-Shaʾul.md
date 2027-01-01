@@ -36,3 +36,5 @@ Drei weitere Personen tragen ihn.
 G1050 · Γάϊος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Γάϊος.
+
+Nature : personne

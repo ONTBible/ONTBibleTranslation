@@ -14,7 +14,7 @@ Near the women's apartments, in palaces, a man keeps watch. The word (*eunoukhos
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος), 9 of the 10 uses compared. The *sāřīs* is a man of the court. [[Potifar|Pōtīfař]], who has an **ʾishshāh**, is a *sāřīs* of [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Genesis* 39:1): so people wonder whether all of them were castrated.
 
-The one in *Acts of the Apostles* comes from [[Koush|Kūsh]]. He is in charge of all the treasure of the queen, [[Kandake|Kandakē]], and he is on his way home from [[Yerushalayim|Yəřūshālayim]], reading [[Yeshaʿyahu|Yəshaʿyāhū]] in his chariot. [[Filippos-un-des-Sept|Filippos]] joins him. Farther on, “*the* eunoukhos *says: here is water; what prevents me from being immersed?*” (*Acts of the Apostles* 8:36).
+The one in *Acts of the Apostles* comes from [[Koush|Kūsh]]. He is in charge of all the treasure of the queen, [[Kandake|Kandakē]], and he is on his way home from [[Yerushalayim|Yəřūshālayim]], reading [[Yeshaʿyahu|YəshaʿYāhū]] in his chariot. [[Filippos-un-des-Sept|Filippos]] joins him. Farther on, “*the* eunoukhos *says: here is water; what prevents me from being immersed?*” (*Acts of the Apostles* 8:36).
 
 ## How we know this
 

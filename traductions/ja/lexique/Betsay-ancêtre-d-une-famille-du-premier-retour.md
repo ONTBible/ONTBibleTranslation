@@ -18,7 +18,7 @@ Bétsāy（ベーツァーィ）の一族は、[[Zerubbavel|Zəřubbāvèl]]（�
 
 ほかに1人がこの名を持っています。
 
-- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy（ベーツァーィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy（ベーツァーィ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Bétsāy（ベーツァーィ）の一族は、[[Zerubbavel|Zəřubbāvèl]]（�
 — · בֵּצָי
 
 この名を持つ人は何人もいます。1209番は、その全員に共通の番号です。
+
+Nature : personne

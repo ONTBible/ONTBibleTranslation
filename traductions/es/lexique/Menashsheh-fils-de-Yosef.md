@@ -25,7 +25,7 @@ Hay que ver lo que hace un nombre así. ==Lo pronunciarán cada día== — y cad
 
 El versículo dice: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. El *kī* se puede leer ==porque== — había que cruzar las manos, ya que el primogénito estaba puesto a la derecha — o ==aunque== — las cruzó, a pesar de que Mənashshèh era el primogénito. El texto no decide.
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]] quiere corregir el gesto. El padre se niega: «*lo sé, hijo mío, lo sé; también él llegará a ser un pueblo, y también él será grande; pero su hermano, el más pequeño, será más grande que él*» (48:19). Luego los dota, y la dotación se convierte en una fórmula: «*por ti dotará [[Yisraʾel|Yisřāʾél]], diciendo: que **ʾĔlohīm** te ponga como a [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] y como a Mənashshèh*» — ==y puso a [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] delante de Mənashshèh== (48:20).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] quiere corregir el gesto. El padre se niega: «*lo sé, hijo mío, lo sé; también él llegará a ser un pueblo, y también él será grande; pero su hermano, el más pequeño, será más grande que él*» (48:19). Luego los dota, y la dotación se convierte en una fórmula: «*por ti dotará [[Yisraʾel|YisřāʾÉl]], diciendo: que **ʾĔlohīm** te ponga como a [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] y como a Mənashshèh*» — ==y puso a [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] delante de Mənashshèh== (48:20).
 
 ## Sobre las rodillas de Yōséf
 
@@ -37,7 +37,7 @@ El versículo dice: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. El *
 
 ## Ver también
 
-La tribu que sale de él: [[Menashsheh|Mənashshèh]]. El mismo **shém**, llevado por un rey de [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]].
+La tribu que sale de él: [[Menashsheh|Mənashshèh]]. El mismo **shém**, llevado por un rey de [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de ḤizqiYYāhū]].
 
 Su hermano: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. El que cruza las manos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. El país donde nace: [[Mitsřayim]].
 
@@ -47,7 +47,7 @@ Otras tres personas lo llevan.
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh de la familia de Paḥath Mōʾāv]]
 - [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh de la familia de Ḥāshum]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -59,3 +59,5 @@ Otras tres personas lo llevan.
 — · מְנַשֶּׁה
 
 Los diccionarios clasifican este nombre bajo el número 4519, el de la tribu, Mənashshèh: de ciento cuarenta y seis empleos, la tribu y su país tienen casi dos tercios, y el hombre mismo alrededor de un sexto.
+
+Nature : personne

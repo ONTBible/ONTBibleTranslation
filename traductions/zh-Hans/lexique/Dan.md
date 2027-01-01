@@ -37,3 +37,5 @@
 ## Source
 
 1835 · דָּן
+
+Nature : personne · peuple · lieu

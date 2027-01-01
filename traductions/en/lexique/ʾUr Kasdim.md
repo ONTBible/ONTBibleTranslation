@@ -64,3 +64,5 @@ Where they were going: [[Kenaʿan|Kənaʿan]].
 ## Source
 
 218 b + 3778 · אוּר כַּשְׂדִּים
+
+Nature : lieu

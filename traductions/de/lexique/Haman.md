@@ -46,3 +46,5 @@ Der sich nicht verneigt: [[Mordekhai|Mořdŏkhay]]. Die ihn nennt: [[ʾÈstéř]
 ## Source
 
 2001 · הָמָן
+
+Nature : personne

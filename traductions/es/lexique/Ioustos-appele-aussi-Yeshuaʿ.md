@@ -13,9 +13,9 @@
 
 ## Otro Yéshūaʿ
 
-«*Yéshūaʿ, al que llaman Ioustos*» (*Colosenses* 4:11): este hombre tiene dos nombres, uno hebreo y uno latino. Yéshūaʿ era entonces un nombre corriente en [[Yisraʾel|Yisřāʾél]]. El segundo nombre evitaba probablemente confundirlo con otro.
+«*Yéshūaʿ, al que llaman Ioustos*» (*Colosenses* 4:11): este hombre tiene dos nombres, uno hebreo y uno latino. Yéshūaʿ era entonces un nombre corriente en [[Yisraʾel|YisřāʾÉl]]. El segundo nombre evitaba probablemente confundirlo con otro.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] está en la cárcel. Entre los que llevan la **mīlāh**, es decir, los hombres de [[Yisraʾel|Yisřāʾél]], solo tres trabajan con él: [[Aristarkhos]], [[Markos]] e Ioustos. Dice de ellos: «*Han sido para mí un consuelo.*» Otro [[Ioustos-de-Korintos|Ioustos]] vive en [[Korinthos]], al lado de la sinagoga.
+[[Shaʾul-de-Tarsos|Shāʾūl]] está en la cárcel. Entre los que llevan la **mīlāh**, es decir, los hombres de [[Yisraʾel|YisřāʾÉl]], solo tres trabajan con él: [[Aristarkhos]], [[Markos]] e Ioustos. Dice de ellos: «*Han sido para mí un consuelo.*» Otro [[Ioustos-de-Korintos|Ioustos]] vive en [[Korinthos]], al lado de la sinagoga.
 
 ## El mismo nombre
 
@@ -35,3 +35,5 @@ G2424 · Ἰησοῦς
 G2459 · Ἰοῦστος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰοῦστος.
+
+Nature : personne

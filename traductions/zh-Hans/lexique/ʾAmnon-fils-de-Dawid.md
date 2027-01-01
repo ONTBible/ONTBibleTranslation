@@ -14,7 +14,7 @@
 
 ## 头生子
 
-ʾAmnōn（阿姆诺¯恩）是 [[Dawid|Dāwid]]（达¯威德）的长子。他生在 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩），那时他父亲还没有作全 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王。他的母亲是 Yizřəʿèʾl（易兹叻爱′勒）人 [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]]（阿˘希¯诺亚姆；*撒母耳记下* 3:2）。
+ʾAmnōn（阿姆诺¯恩）是 [[Dawid|Dāwid]]（达¯威德）的长子。他生在 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩），那时他父亲还没有作全 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王。他的母亲是 YizřəʿÈʾl（易兹叻爱′勒）人 [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]]（阿˘希¯诺亚姆；*撒母耳记下* 3:2）。
 
 ## 装病
 
@@ -24,7 +24,7 @@
 
 ## 罪行
 
-他抓住了她。她苦苦求他：“*不，哥哥，不要强迫我。在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）没有人这样做*”（*撒母耳记下* 13:12）。她叫他不如去跟 **mèlèkh**（麦列赫）说。==他不肯听她的，强奸了她。==
+他抓住了她。她苦苦求他：“*不，哥哥，不要强迫我。在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）没有人这样做*”（*撒母耳记下* 13:12）。她叫他不如去跟 **mèlèkh**（麦列赫）说。==他不肯听她的，强奸了她。==
 
 事情一完，他就恨起她来，恨得比先前爱她还要厉害。他对她说：“*起来，走开*”（*撒母耳记下* 13:15）。她回答说，把她赶走，比刚才的事更坏。他叫来仆人，把她推到外面，又叫人在她背后把门闩上。
 
@@ -42,7 +42,7 @@
 
 父母：父亲 [[Dawid|Dāwid]]（达¯威德），母亲 [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]]（阿˘希¯诺亚姆）。
 
-兄弟姐妹：[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂）、[[Nefeg-fils-de-Dawid|Nèfèg]]（聂斐格），还有其他人。
+兄弟姐妹：[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂）、[[Nefeg-fils-de-Dawid|Nèfèg]]（聂斐格），还有其他人。
 
 ## 同名的人
 
@@ -61,3 +61,5 @@
 — · אַמְנוֹן
 
 叫这个名字的不止一个人；编号 550 是他们共用的。
+
+Nature : personne

@@ -20,7 +20,7 @@ Es de noche. Los trescientos hombres de [[Gidʿon|Gidʿōn]] tocan el *shōfāř
 
 ## La ciudad de ʾĔlīshāʿ
 
-**YHWH** envía a [[ʾEliyyahu|ʾÉliyyāhū]] a ungir a un **nāvīʾ** en su lugar: «[[ʾElishaʿ|ʾĔlīshāʿ]], *hijo de [[Shafat-pere-d-ʾElishaʿ|Shāfāt]], de ʾĀvél Məḥōlāh*» (*1 Reyes* 19:16). ==[[ʾElishaʿ|ʾĔlīshāʿ]] viene de allí.== Cuando [[ʾEliyyahu|ʾÉliyyāhū]] lo encuentra, está arando, con doce yuntas de bueyes (19:19).
+**YHWH** envía a [[ʾEliyyahu|ʾÉliYYāhū]] a ungir a un **nāvīʾ** en su lugar: «[[ʾElishaʿ|ʾĔlīshāʿ]], *hijo de [[Shafat-pere-d-ʾElishaʿ|Shāfāt]], de ʾĀvél Məḥōlāh*» (*1 Reyes* 19:16). ==[[ʾElishaʿ|ʾĔlīshāʿ]] viene de allí.== Cuando [[ʾEliyyahu|ʾÉliYYāhū]] lo encuentra, está arando, con doce yuntas de bueyes (19:19).
 
 En tiempos de [[Shelomoh|Shəlomoh]], la ciudad marca un extremo del distrito de [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], con [[Megiddo|Məgiddō]] y [[Bet-Sheʾan|Béth Shəʾān]] (*1 Reyes* 4:12).
 
@@ -30,15 +30,17 @@ En el valle del [[Yarden|Yařdén]], al mediodía de [[Bet-Sheʾan|Béth Shəʾ�
 
 ## Ver también
 
-Un hombre al que llaman «el Məḥolāthī», probablemente de aquí: [[ʿAdriʾel|ʿAdřīʾél]], a quien [[Shaʾul-fils-de-Qish|Shāʾūl]] dio a su hija.
+Un hombre al que llaman «el Məḥolāthī», probablemente de aquí: [[ʿAdriʾel|ʿAdřīʾÉl]], a quien [[Shaʾul-fils-de-Qish|Shāʾūl]] dio a su hija.
 
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre está escrito allí tres veces, y se han releído los tres versículos.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָבֵל: «pradera de la danza».
-- [«Abel-meholah», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html): la distancia que dan Eusebio y Jerónimo, y el vínculo probable con ʿAdřīʾél.
+- [«Abel-meholah», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html): la distancia que dan Eusebio y Jerónimo, y el vínculo probable con ʿAdřīʾÉl.
 - [«Abel-meholah», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Abel-meholah): Tell Abu Sus, y el hecho de que el sitio no es seguro.
 
 ## Source
 
 65 · אָבֵל מְחוֹלָה
+
+Nature : lieu

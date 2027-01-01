@@ -24,8 +24,8 @@
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd（俄¯韦德），ʾÈflāl（艾夫拉¯勒）的儿子]]
 - [[ʿOved|ʿŌvéd（俄¯韦德），Boʿaz（博亚兹）的儿子]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd（俄¯韦德），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（俄¯韦德），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd（俄¯韦德），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（俄¯韦德），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · עוֹבֵד
 
 叫这个名字的不止一个人；编号 5744 是他们共用的。
+
+Nature : personne

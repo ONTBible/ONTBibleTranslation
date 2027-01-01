@@ -19,7 +19,7 @@ The army of the north is coming home to [[Shomron|Shoməřōn]], its capital. It
 
 One other person bears it.
 
-- [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd, father of ʿĂzařyāhū]]
+- [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -32,3 +32,5 @@ One other person bears it.
 — · עֹדֵד
 
 Several people bear this name; the number 5752 belongs to all of them.
+
+Nature : personne

@@ -10,7 +10,7 @@ Il dit « la reine ». Mais les femmes du roi sont déjà à table avec lui, e
 
 Elle le calme d'abord : « *Que tes pensées ne t'effraient pas* ». Puis elle lui apprend ce qu'il aurait dû savoir : « *Il y a dans ton royaume un homme en qui est la **řūaḥ** des **ʾĕlohīm** saints* » (*Daniel* 5:11). La **řūaḥ**, c'est le souffle qui anime.
 
-Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] l'avait mis à la tête de tous ses savants. Il explique les rêves et dénoue les choses difficiles. Elle donne son nom : « *Qu'on appelle donc [[Daniyyeʾl|Dāniyyéʾl]]* » (*Daniel* 5:12).
+Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] l'avait mis à la tête de tous ses savants. Il explique les rêves et dénoue les choses difficiles. Elle donne son nom : « *Qu'on appelle donc [[Daniyyeʾl|DāniyyÉʾl]]* » (*Daniel* 5:12).
 
 Le roi le fait venir, et il lit l'écriture. Cette même nuit, [[Belshaʾtstsar|Bélshaʾtstsař]] est tué (*Daniel* 5:30). D'elle, on ne sait rien de plus.
 
@@ -21,3 +21,5 @@ Le roi le fait venir, et il lit l'écriture. Cette même nuit, [[Belshaʾtstsar|
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

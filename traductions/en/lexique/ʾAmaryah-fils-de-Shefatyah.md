@@ -1,4 +1,4 @@
-# ʾĂmařyāh, son of Shəfatyāh
+# ʾĂmařYāh, son of ShəfatYāh
 
 ## Pronunciation
 
@@ -10,28 +10,28 @@
 
 ## The **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה) means “Yāh has promised”. *Yāh* is a short form of **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה) means “Yāh has promised”. *Yāh* is a short form of **YHWH**.
 
 ## In the middle of the line of ʿĂthāyāh
 
-The walls of [[Yerushalayim|Yəřūshālayim]] have been raised again, but the city is almost empty. Lots are cast to bring one inhabitant out of ten to live there. The book then names the leaders settled in the city, going back from father to father. For [[ʿAtayah|ʿĂthāyāh]], of the tribe of [[Yehudah|Yəhūdāh]], the list counts five ancestors. ʾĂmařyāh is the one in the middle, the great-grandfather (*Nehemiah* 11:4). Nothing else is written about him.
+The walls of [[Yerushalayim|Yəřūshālayim]] have been raised again, but the city is almost empty. Lots are cast to bring one inhabitant out of ten to live there. The book then names the leaders settled in the city, going back from father to father. For [[ʿAtayah|ʿĂthāyāh]], of the tribe of [[Yehudah|Yəhūdāh]], the list counts five ancestors. ʾĂmařYāh is the one in the middle, the great-grandfather (*Nehemiah* 11:4). Nothing else is written about him.
 
 ## See also
 
-House: [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh]], the father.
+House: [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh]], the father.
 
-Son: [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]].
+Son: [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh of the second family of Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, son of Məřāyōth]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, son of ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, son of Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, son of Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén, head of a family]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh of the second family of Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, son of Məřāyōth]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, son of ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, son of ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, son of Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén, head of a family]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Six other people bear it.
 — · אֲמַרְיָה
 
 Several people bear this name; the number 568 belongs to all of them.
+
+Nature : personne

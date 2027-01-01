@@ -18,7 +18,7 @@ Ne le confonds pas avec [[Shevaʾ|Shəvāʾ]]. En hébreu, la première lettre c
 
 Ce verset est *Psaumes* 72:10. Il parle d'un roi juste, qui sauve le pauvre : « *les rois de* [[Shevaʾ|Shəvāʾ]] *et de Səvāʾ présenteront un don* ». Ils viennent les mains pleines.
 
-*Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à [[Yisraʾel|Yisřāʾél]] : « *j'ai donné [[Mitsrayim|Mitsřayim]] pour ta rançon, [[Koush|Kūsh]] et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
+*Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à [[Yisraʾel|YisřāʾÉl]] : « *j'ai donné [[Mitsrayim|Mitsřayim]] pour ta rançon, [[Koush|Kūsh]] et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
 
 ==Chez *Ésaïe*, les deux fois, [[Mitsrayim|Mitsřayim]] et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
 
@@ -37,3 +37,5 @@ Le nom qui lui ressemble : [[Shevaʾ|Shəvāʾ]].
 ## Source
 
 5434 · סְבָא
+
+Nature : personne · peuple

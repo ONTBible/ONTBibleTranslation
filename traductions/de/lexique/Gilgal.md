@@ -18,9 +18,9 @@ Das Lager bleibt lange dort. Dorthin kommen auch die Leute von [[Givʿon|Givʿō
 
 ## Ein **mèlèkh**, gemacht und gestürzt
 
-[[Shemuʾel|Shəmūʾél]] kommt jedes Jahr nach Gilgāl, um die Streitfälle des Volkes zu richten (*1. Samuel* 7:16). Hier macht man [[Shaʾul-fils-de-Qish|Shāʾūl]] zum **mèlèkh**, voller Freude (*1. Samuel* 11:15).
+[[Shemuʾel|ShəmūʾÉl]] kommt jedes Jahr nach Gilgāl, um die Streitfälle des Volkes zu richten (*1. Samuel* 7:16). Hier macht man [[Shaʾul-fils-de-Qish|Shāʾūl]] zum **mèlèkh**, voller Freude (*1. Samuel* 11:15).
 
-Hier zerbricht auch alles. [[Shaʾul-fils-de-Qish|Shāʾūl]] wartet sieben Tage auf [[Shemuʾel|Shəmūʾél]]. Das Heer läuft auseinander. Er bringt selbst die **ʿolāh** dar, und gleich danach trifft [[Shemuʾel|Shəmūʾél]] ein (*1. Samuel* 13:8-10). Später tötet [[Shemuʾel|Shəmūʾél]] hier [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], den König, den [[Shaʾul-fils-de-Qish|Shāʾūl]] verschont hatte (*1. Samuel* 15:33).
+Hier zerbricht auch alles. [[Shaʾul-fils-de-Qish|Shāʾūl]] wartet sieben Tage auf [[Shemuʾel|ShəmūʾÉl]]. Das Heer läuft auseinander. Er bringt selbst die **ʿolāh** dar, und gleich danach trifft [[Shemuʾel|ShəmūʾÉl]] ein (*1. Samuel* 13:8-10). Später tötet [[Shemuʾel|ShəmūʾÉl]] hier [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], den König, den [[Shaʾul-fils-de-Qish|Shāʾūl]] verschont hatte (*1. Samuel* 15:33).
 
 Als [[Dawid|Dāwid]] nach dem Aufstand seines Sohnes heimkehrt, kommen ihm die Leute von [[Yehudah|Yəhūdāh]] bis Gilgāl entgegen (*2. Samuel* 19:16 (19:15)).
 
@@ -30,13 +30,13 @@ Noch viel später brachte man dort Opfer dar. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿ
 
 ## Mehrere Gilgāl
 
-Mehrere Orte trugen diesen Namen. [[ʾEliyyahu|ʾÉliyyāhū]] und [[ʾElishaʿ|ʾĔlīshāʿ]] brechen von einem Gilgāl auf und gehen nach [[Bet-ʾEl|Béth-ʾÉl]] *hinab* (*2. Könige* 2:1-2): Das ist wohl nicht das Gilgāl am [[Yarden|Yařdén]], das viel tiefer liegt. *Josua* 12:23 spricht von einem „*König von gōyim, in Gilgāl*“. Vielleicht ist das ein dritter Ort.
+Mehrere Orte trugen diesen Namen. [[ʾEliyyahu|ʾÉliYYāhū]] und [[ʾElishaʿ|ʾĔlīshāʿ]] brechen von einem Gilgāl auf und gehen nach [[Bet-ʾEl|Béth-ʾÉl]] *hinab* (*2. Könige* 2:1-2): Das ist wohl nicht das Gilgāl am [[Yarden|Yařdén]], das viel tiefer liegt. *Josua* 12:23 spricht von einem „*König von gōyim, in Gilgāl*“. Vielleicht ist das ein dritter Ort.
 
 Für das Gilgāl am [[Yarden|Yařdén]] hat man eine Stelle etwa fünf Kilometer vom alten [[Yeriḥo|Yəřīḥō]] vorgeschlagen, bei einem Wasserbecken mit einem ähnlichen Namen, Jiljuliyeh. Bewiesen ist das nicht.
 
 ## Siehe auch
 
-Die dorthin kommen: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Shemuʾel|Shəmūʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Dawid|Dāwid]], [[Kimham|Kimhām]], [[ʾElishaʿ|ʾĔlīshāʿ]]. Die Stadt nebenan: [[Yeriḥo|Yəřīḥō]]. Der König des anderen Gilgāl: [[Goyyim|Gōyim]].
+Die dorthin kommen: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Shemuʾel|ShəmūʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Dawid|Dāwid]], [[Kimham|Kimhām]], [[ʾElishaʿ|ʾĔlīshāʿ]]. Die Stadt nebenan: [[Yeriḥo|Yəřīḥō]]. Der König des anderen Gilgāl: [[Goyyim|Gōyim]].
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Die dorthin kommen: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Shemuʾel|Shəmū
 ## Source
 
 1537 · גִּלְגָּל
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿOvadyāh, son of Yəḥīʾél
+# ʿOvadYāh, son of YəḥīʾÉl
 
 ## Pronunciation
 
@@ -10,30 +10,30 @@
 
 ## The **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. Yāh is a short form of **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) means “servant of Yāh”. Yāh is a short form of **YHWH**.
 
 ## At the head of two hundred and eighteen men
 
-ʿOvadyāh, son of [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], is one of the heads of families whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gathers at [[Bavel|Bāvèl]] to go back up to [[Yerushalayim|Yəřūshālayim]]. He leads the family of [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]: two hundred and eighteen men (*Ezra* 8:9).
+ʿOvadYāh, son of [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl]], is one of the heads of families whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gathers at [[Bavel|Bāvèl]] to go back up to [[Yerushalayim|Yəřūshālayim]]. He leads the family of [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]: two hundred and eighteen men (*Ezra* 8:9).
 
-Only one group is larger than his, that of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], which counts three hundred. Between them, they make up more than a third of the men in the list.
+Only one group is larger than his, that of [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], which counts three hundred. Between them, they make up more than a third of the men in the list.
 
 ## See also
 
-House: [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], the father.
+House: [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl]], the father.
 
 ## The same name
 
 Eight other people bear it.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, leader under Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant of Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, second of the leaders of Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, son of ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, son of Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, son of Yizřaḥyāh]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén who seals the pledge]]
-- [[ʿOvadyah|ʿOvadyāh, the nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, leader under Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant of Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, second of the leaders of Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, son of ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, son of ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, son of YizřaḥYāh]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén who seals the pledge]]
+- [[ʿOvadyah|ʿOvadYāh, the nāvīʾ]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Eight other people bear it.
 — · עֹבַדְיָה
 
 Several people bear this name; the number 5662 belongs to all of them.
+
+Nature : personne

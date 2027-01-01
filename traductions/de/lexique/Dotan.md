@@ -13,7 +13,7 @@
 
 ## Der Ort
 
-Eine Stadt im Norden, etwa zwanzig Kilometer hinter [[Shekhem|Shəkhèm]], nahe bei einem der Übergänge, die durch die Höhen des [[Kařmèl]] führen. Im vierten Jahrhundert nennt Eusebius sie noch, zwölf Meilen nördlich von Samaria. Man erkennt sie in Tell Dothan wieder, wo Ausgrabungen große Mauern freigelegt haben, die viel älter sind als die Könige von [[Yisřāʾél]].
+Eine Stadt im Norden, etwa zwanzig Kilometer hinter [[Shekhem|Shəkhèm]], nahe bei einem der Übergänge, die durch die Höhen des [[Kařmèl]] führen. Im vierten Jahrhundert nennt Eusebius sie noch, zwölf Meilen nördlich von Samaria. Man erkennt sie in Tell Dothan wieder, wo Ausgrabungen große Mauern freigelegt haben, die viel älter sind als die Könige von [[YisřāʾÉl]].
 
 ==Die Karawanen ziehen hier vorbei== — und genau das entscheidet über die erste Szene.
 
@@ -49,3 +49,5 @@ Dotaynah
 ## Source
 
 1886 · דֹּתָן
+
+Nature : lieu

@@ -16,13 +16,13 @@
 
 ʿOfřāh belongs to the family of [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], of the tribe of [[Menashsheh|Mənashshèh]]. We no longer know where it was.
 
-In those days, the people of [[Midyan|Midyān]] plunder all the harvests. So [[Gidʿon|Gidʿōn]] beats his wheat in a winepress, a hollow where grapes are usually trodden, so that no one will see it. A **malʾākh** of **YHWH**, his envoy, comes and sits under the great tree of ʿOfřāh. He calls this man in hiding “*valiant* **gibbōř**” and sends him to save [[Yisraʾel|Yisřāʾél]] (*Judges* 6:11-14).
+In those days, the people of [[Midyan|Midyān]] plunder all the harvests. So [[Gidʿon|Gidʿōn]] beats his wheat in a winepress, a hollow where grapes are usually trodden, so that no one will see it. A **malʾākh** of **YHWH**, his envoy, comes and sits under the great tree of ʿOfřāh. He calls this man in hiding “*valiant* **gibbōř**” and sends him to save [[Yisraʾel|YisřāʾÉl]] (*Judges* 6:11-14).
 
 [[Gidʿon|Gidʿōn]] builds an altar there. He names it “**YHWH** **shālōm**” (*Judges* 6:24).
 
 ## The gold of the victory
 
-[[Gidʿon|Gidʿōn]] wins the war and refuses to become king. But he asks for the gold rings taken from the enemy. He makes them into an *ʾéfōd*, a sacred object, and sets it up at ʿOfřāh. All [[Yisraʾel|Yisřāʾél]] comes and turns toward this object, and it becomes “*a trap for [[Gidʿon|Gidʿōn]] and for his house*” (*Judges* 8:27).
+[[Gidʿon|Gidʿōn]] wins the war and refuses to become king. But he asks for the gold rings taken from the enemy. He makes them into an *ʾéfōd*, a sacred object, and sets it up at ʿOfřāh. All [[Yisraʾel|YisřāʾÉl]] comes and turns toward this object, and it becomes “*a trap for [[Gidʿon|Gidʿōn]] and for his house*” (*Judges* 8:27).
 
 He dies old, and he is buried at ʿOfřāh, in the tomb of his father [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]].
 
@@ -43,3 +43,5 @@ His house: [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]], [[Gidʿon|Gidʿōn]], [[ʾAvim
 ## Source
 
 6084 · עָפְרָה
+
+Nature : lieu

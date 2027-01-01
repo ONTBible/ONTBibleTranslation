@@ -14,13 +14,13 @@
 
 ## Ein Mann, der den Namen einer Stadt trägt
 
-Als [[Yisraʾel|Yisřāʾél]] aus der Wüste kam, griff der König der Stadt ʿĂřād es an und machte Gefangene (*Numeri* 21:1). Jahrhunderte später trägt ein Sohn von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] diesen Namen. Er ist der fünfte von neun Brüdern, im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:15). Nichts sagt, dass seine Familie mit dieser Stadt zu tun hatte. Er ist der einzige Mann der Bibel, der so heißt.
+Als [[Yisraʾel|YisřāʾÉl]] aus der Wüste kam, griff der König der Stadt ʿĂřād es an und machte Gefangene (*Numeri* 21:1). Jahrhunderte später trägt ein Sohn von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] diesen Namen. Er ist der fünfte von neun Brüdern, im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:15). Nichts sagt, dass seine Familie mit dieser Stadt zu tun hatte. Er ist der einzige Mann der Bibel, der so heißt.
 
 ## Siehe auch
 
 Das Haus: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], der Vater.
 
-Die Brüder: [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] und [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Die Brüder: [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] und [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Y
 — · עֲרָד
 
 Die Nummer 6166 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

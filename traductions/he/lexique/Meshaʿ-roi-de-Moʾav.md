@@ -31,3 +31,5 @@
 ## Source
 
 4338 · מֵישַׁע
+
+Nature : personne

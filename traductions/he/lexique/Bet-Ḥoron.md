@@ -43,3 +43,5 @@
 ## Source
 
 1032 · בֵּית חוֹרֹן
+
+Nature : lieu

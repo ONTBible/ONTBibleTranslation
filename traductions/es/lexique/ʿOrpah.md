@@ -31,3 +31,5 @@ Su **ʾīsh**: [[Kilyon|Kilyōn]].
 ## Source
 
 6204 · עׇרְפָּה
+
+Nature : personne

@@ -24,17 +24,17 @@ Die großen Könige schlagen hier ihr Lager auf, und die von [[Yehudah|Yəhūdā
 
 ## Das Letzte, was er gesehen hat
 
-Etwa zwanzig Jahre später fällt [[Yerushalayim|Yəřūshālayim]]. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] flieht in der Nacht. Man holt ihn bei [[Yeriḥo|Yəřīḥō]] ein und führt ihn hinauf nach Řivlāh, vor [[Nevukhadnettsar|Nəvūkhadnètstsař]].
+Etwa zwanzig Jahre später fällt [[Yerushalayim|Yəřūshālayim]]. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] flieht in der Nacht. Man holt ihn bei [[Yeriḥo|Yəřīḥō]] ein und führt ihn hinauf nach Řivlāh, vor [[Nevukhadnettsar|Nəvūkhadnètstsař]].
 
 Man schlachtet seine Söhne vor seinen Augen. Dann sticht man ihm die Augen aus und bringt ihn in Ketten nach [[Bavel|Bāvèl]] (*2. Könige* 25:7).
 
-Danach führt [[Nevuzarʾadan|Nəvūzařʾădān]] [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] dorthin, den Ersten der **kohănīm**, und [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], den Zweiten, mit anderen Männern der Stadt. Der König von [[Bavel|Bāvèl]] lässt sie dort töten. „*Und [[Yehudah|Yəhūdāh]] wurde von seinem Boden fortgeführt*“ (25:21).
+Danach führt [[Nevuzarʾadan|Nəvūzařʾădān]] [[Serayah-fils-d-ʿAzaryah|SəřāYāh]] dorthin, den Ersten der **kohănīm**, und [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], den Zweiten, mit anderen Männern der Stadt. Der König von [[Bavel|Bāvèl]] lässt sie dort töten. „*Und [[Yehudah|Yəhūdāh]] wurde von seinem Boden fortgeführt*“ (25:21).
 
 *Numeri* 34:11 nennt eine andere Řivlāh, an der Grenze des Landes. Es ist wohl nicht derselbe Ort.
 
 ## Siehe auch
 
-Die Könige, die man hinbringt: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Die über sie urteilen: [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Die **kohănīm**: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+Die Könige, die man hinbringt: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Die über sie urteilen: [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Die **kohănīm**: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]].
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Die Könige, die man hinbringt: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾā�
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

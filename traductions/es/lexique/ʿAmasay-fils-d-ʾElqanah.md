@@ -11,11 +11,11 @@
 
 (*ʿĂmāsay* / עֲמָשַׂי). No se sabe qué significa este nombre. Se lo ha relacionado con un verbo que significa «cargar un fardo», sin certeza.
 
-## Un antepasado de Shəmūʾél
+## Un antepasado de ShəmūʾÉl
 
-ʿĂmāsay es de la tribu de [[Lewi|Léwī]], hijo de [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Crónicas* 6:10 (6:25)). La continuación de su familia lleva a [[Shemuʾel|Shəmūʾél]], el **nāvīʾ**, y luego al nieto de este, [[Heman-le-chanteur|Hémān]] el cantor (*1 Crónicas* 6:18-20 (6:33-35)).
+ʿĂmāsay es de la tribu de [[Lewi|Léwī]], hijo de [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Crónicas* 6:10 (6:25)). La continuación de su familia lleva a [[Shemuʾel|ShəmūʾÉl]], el **nāvīʾ**, y luego al nieto de este, [[Heman-le-chanteur|Hémān]] el cantor (*1 Crónicas* 6:18-20 (6:33-35)).
 
-El nombre vuelve bajo el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], en la misma familia. Un tal [[Maḥat-fils-de-ʿAmasay|Maḥath]], «*hijo de ʿĂmāsay*», ayuda entonces a purificar el templo (*2 Crónicas* 29:12).
+El nombre vuelve bajo el **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], en la misma familia. Un tal [[Maḥat-fils-de-ʿAmasay|Maḥath]], «*hijo de ʿĂmāsay*», ayuda entonces a purificar el templo (*2 Crónicas* 29:12).
 
 ## Ver también
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · עֲמָשַׂי
 
 Varias personas llevan este nombre; el número 6022 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾÈlyāshīv, hijo de ʾÈlyōʿénay
+# ʾÈlyāshīv, hijo de ʾÈlYōʿénay
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## En una familia sin trono
 
-ʾÈlyāshīv es el segundo de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24). Sus antepasados reinaron en [[Yerushalayim|Yəřūshālayim]] hasta la cautividad. Él nace bajo los reyes de [[Paras|Pāřas]]. El nombre gustaba en aquel tiempo. Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es entonces el gran **kohén**, el primero de los que sirven en el santuario. Es él quien empieza a levantar de nuevo la muralla, en la Puerta de las Ovejas (*Nehemías* 3:1).
+ʾÈlyāshīv es el segundo de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1 Crónicas* 3:24). Sus antepasados reinaron en [[Yerushalayim|Yəřūshālayim]] hasta la cautividad. Él nace bajo los reyes de [[Paras|Pāřas]]. El nombre gustaba en aquel tiempo. Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es entonces el gran **kohén**, el primero de los que sirven en el santuario. Es él quien empieza a levantar de nuevo la muralla, en la Puerta de las Ovejas (*Nehemías* 3:1).
 
 ## Ver también
 
-Su casa: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], su padre.
+Su casa: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], su padre.
 
-Sus hermanos: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] y [[ʿAnani|ʿĂnānī]].
+Sus hermanos: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] y [[ʿAnani|ʿĂnānī]].
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otras ocho personas lo llevan.
 — · אֶלְיָשִׁיב
 
 Varias personas llevan este nombre; el número 475 es el de todas ellas.
+
+Nature : personne

@@ -42,3 +42,5 @@ La garganta: el [[ʾArnon|ʾAřnōn]]. Los que viven en ella: la casa de [[Bela�
 ## Source
 
 6177 · עֲרֹעֵר
+
+Nature : lieu

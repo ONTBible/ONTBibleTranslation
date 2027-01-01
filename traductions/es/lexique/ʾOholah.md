@@ -13,7 +13,7 @@
 
 ## Una ciudad con los rasgos de una mujer
 
-ʾOhŏlāh no existió. Es un personaje de una historia que **YHWH** cuenta a [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Dos hermanas crecen en [[Mitsrayim|Mitsřayim]]. La mayor se llama ʾOhŏlāh; la menor, [[ʾOholivah|ʾOhŏlīvāh]]. «*Fueron mías*», dice **YHWH**, y tuvieron hijos e hijas.
+ʾOhŏlāh no existió. Es un personaje de una historia que **YHWH** cuenta a [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Dos hermanas crecen en [[Mitsrayim|Mitsřayim]]. La mayor se llama ʾOhŏlāh; la menor, [[ʾOholivah|ʾOhŏlīvāh]]. «*Fueron mías*», dice **YHWH**, y tuvieron hijos e hijas.
 
 El propio relato da la clave: ʾOhŏlāh es [[Shomron|Shoməřōn]], la capital del reino del septentrión (*Ezequiel* 23:4).
 
@@ -37,3 +37,5 @@ Su hermana: [[ʾOholivah|ʾOhŏlīvāh]].
 ## Source
 
 170 · אׇהֳלָה
+
+Nature : personne · lieu

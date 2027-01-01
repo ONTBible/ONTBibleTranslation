@@ -1,4 +1,4 @@
-# Bənāyāhū, père de Pəlatyāhū
+# BənāYāhū, père de PəlatYāhū
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ). Le nom veut dire « Yāh a bâti ». *Yāhū* et *Yāh* sont des formes courtes de **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ). Le nom veut dire « Yāh a bâti ». *Yāhū* et *Yāh* sont des formes courtes de **YHWH**.
 
 ## Nommé deux fois avec son fils
 
-Bənāyāhū est le père de [[Pelatyahu|Pəlatyāhū]], un des chefs du peuple à [[Yerushalayim|Yəřūshālayim]]. Son nom ouvre et ferme la même scène. La première fois, son fils est debout à la porte du temple, avec vingt-quatre autres hommes (*Ézéchiel* 11:1). La seconde fois, son fils tombe mort (*Ézéchiel* 11:13).
+BənāYāhū est le père de [[Pelatyahu|PəlatYāhū]], un des chefs du peuple à [[Yerushalayim|Yəřūshālayim]]. Son nom ouvre et ferme la même scène. La première fois, son fils est debout à la porte du temple, avec vingt-quatre autres hommes (*Ézéchiel* 11:1). La seconde fois, son fils tombe mort (*Ézéchiel* 11:13).
 
-Dans ce second verset, le nom est écrit plus court : *Bənāyāh*. De Bənāyāhū lui-même, rien n'est raconté.
+Dans ce second verset, le nom est écrit plus court : *BənāYāh*. De BənāYāhū lui-même, rien n'est raconté.
 
 ## Voir aussi
 
-Son fils : [[Pelatyahu|Pəlatyāhū]].
+Son fils : [[Pelatyahu|PəlatYāhū]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, fils de Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, musicien devant le coffre]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, père du conseiller Yəhōyādāʿ]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū, surveillant sous Ḥizqiyyāhū]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, fils de Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, musicien devant le coffre]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, père du conseiller Yəhōyādāʿ]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|BənāYāhū, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Quatre autres personnes le portent.
 — · בְּנָיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 1141 est le leur à toutes.
+
+Nature : personne

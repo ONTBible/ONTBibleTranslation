@@ -25,7 +25,7 @@ Der Text erklärt es nicht. Er erzählt, was mit dem Licht geschieht. **ʾĔloh�
 
 Trennen, dann benennen: ==Hier dient *ʾōř* dazu, zu unterscheiden==. Mit ihm gibt es einen Tag und eine Nacht, einen Abend und einen Morgen. Die Zeit kann beginnen. In einem alten jüdischen Kommentar sagt **ʾĔlohīm** zu ihm, als er ihm seinen Namen gibt: „*Der Tag wird dein Bereich sein*“. Und Ijob spricht von einem Rand, der auf die Wasser gezeichnet ist, „*bis zur Grenze des Lichts und des* ḥoshèkh“ (Ijob 26:10).
 
-Auch das Gegenteil zeigt es. Von einer „ägyptischen Finsternis“ spricht man im Deutschen, wenn man die Hand vor Augen nicht sieht. Der Ausdruck kommt aus dieser Szene: Der *ḥoshèkh* fällt auf [[Mitsrayim|Mitsřayim]], und „*sie sahen einander nicht mehr*“. Bei den Söhnen von [[Yisraʾel|Yisřāʾél]] aber gab es *ʾōř* (Exodus 10:23).
+Auch das Gegenteil zeigt es. Von einer „ägyptischen Finsternis“ spricht man im Deutschen, wenn man die Hand vor Augen nicht sieht. Der Ausdruck kommt aus dieser Szene: Der *ḥoshèkh* fällt auf [[Mitsrayim|Mitsřayim]], und „*sie sahen einander nicht mehr*“. Bei den Söhnen von [[Yisraʾel|YisřāʾÉl]] aber gab es *ʾōř* (Exodus 10:23).
 
 So weit die Szene. Das Wort selbst ist ganz einfach.
 

@@ -39,3 +39,5 @@
 ## Source
 
 4852 · מֵשָׁא
+
+Nature : lieu

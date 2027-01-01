@@ -29,3 +29,5 @@
 ## Source
 
 2726 · חַרְבוֹנָא
+
+Nature : personne

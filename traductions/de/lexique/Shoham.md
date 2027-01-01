@@ -14,11 +14,11 @@
 
 ## Ein Mann aus Léwī mit dem Namen eines Steins
 
-Zwei *shoham*-Steine waren an den Schultern des Hohen **kohén** befestigt. Man hatte die Namen der zwölf Söhne von [[Yisraʾel|Yisřāʾél]] hineingeritzt (*Exodus* 28:9-12). Ein Mann aus [[Lewi|Léwī]] namens Shoham, das ist also kein beliebiger Name: Der Stein gehört zur Welt des Heiligtums. Er selbst ist aus der Familie von [[Merari|Məřāřī]], aus dem Haus von [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1. Chronik* 24:27). Er ist für die Auslosung des Dienstes eingetragen. Mehr sagt die Bibel nicht.
+Zwei *shoham*-Steine waren an den Schultern des Hohen **kohén** befestigt. Man hatte die Namen der zwölf Söhne von [[Yisraʾel|YisřāʾÉl]] hineingeritzt (*Exodus* 28:9-12). Ein Mann aus [[Lewi|Léwī]] namens Shoham, das ist also kein beliebiger Name: Der Stein gehört zur Welt des Heiligtums. Er selbst ist aus der Familie von [[Merari|Məřāřī]], aus dem Haus von [[Yaʿaziyyahu|YaʿăziYYāhū]] (*1. Chronik* 24:27). Er ist für die Auslosung des Dienstes eingetragen. Mehr sagt die Bibel nicht.
 
 ## Siehe auch
 
-Das Haus: [[Yaʿaziyyahu|Yaʿăziyyāhū]], der Vater.
+Das Haus: [[Yaʿaziyyahu|YaʿăziYYāhū]], der Vater.
 
 Die Brüder: [[Beno|Bənō]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] und [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -31,3 +31,5 @@ Die Brüder: [[Beno|Bənō]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] und [[ʿI
 ## Source
 
 7719 · שֹׁהַם
+
+Nature : personne

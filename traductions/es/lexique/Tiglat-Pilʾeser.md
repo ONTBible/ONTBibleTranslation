@@ -15,7 +15,7 @@
 
 ## Pagar para que se vaya
 
-[[ʾAssur|ʾAshshūř]] es un gran reino, lejos al septentrión y a oriente. Uno de sus reyes, al que el texto llama Pūl, entra en [[Yisraʾel|Yisřāʾél]]. [[Menaḥem-fils-de-Gadi|Mənaḥém]], el **mèlèkh**, le da mil talentos de plata, y cada hombre rico paga cincuenta piezas. Pūl se va (*2 Reyes* 15:19-20).
+[[ʾAssur|ʾAshshūř]] es un gran reino, lejos al septentrión y a oriente. Uno de sus reyes, al que el texto llama Pūl, entra en [[Yisraʾel|YisřāʾÉl]]. [[Menaḥem-fils-de-Gadi|Mənaḥém]], el **mèlèkh**, le da mil talentos de plata, y cada hombre rico paga cincuenta piezas. Pūl se va (*2 Reyes* 15:19-20).
 
 Se piensa de ordinario que Pūl es otro nombre de Tiglath Pilʾèsèř. *1 Crónicas* 5:26 nombra a los dos en la misma frase. Se pueden leer allí dos reyes, o uno solo.
 
@@ -40,3 +40,5 @@ Tiglath Pilʾèsèř acepta. Toma [[Dammeseq|Dammèsèq]] y mata a su **mèlèkh
 ## Source
 
 8407 · תִּגְלַת פִּלְאֶסֶר
+
+Nature : personne

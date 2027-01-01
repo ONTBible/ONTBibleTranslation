@@ -1,4 +1,4 @@
-# Shèlèmyāhū, Sohn von ʿAvdəʾél
+# ShèlèmYāhū, Sohn von ʿAvdəʾÉl
 
 ## Aussprache
 
@@ -11,24 +11,24 @@
 
 ## Der **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) vereint *Yāhū*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Die genaue Bedeutung bleibt unsicher.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) vereint *Yāhū*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Die genaue Bedeutung bleibt unsicher.
 
 ## Der dritte Mann
 
-Drei Männer brechen auf Befehl des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] auf: der Sohn des **mèlèkh**, der Sohn von [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]] und Shèlèmyāhū, Sohn von [[ʿAvdeʾel|ʿAvdəʾél]]. Sie sollen den Schreiber [[Barukh|Bāřūkh]] und den **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] herbeibringen (*Jeremia* 36:26).
+Drei Männer brechen auf Befehl des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] auf: der Sohn des **mèlèkh**, der Sohn von [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]] und ShèlèmYāhū, Sohn von [[ʿAvdeʾel|ʿAvdəʾÉl]]. Sie sollen den Schreiber [[Barukh|Bāřūkh]] und den **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] herbeibringen (*Jeremia* 36:26).
 
-Sie kommen mit niemandem zurück. Im Versteck diktiert [[Yirmeyahu|Yiřməyāhū]] die ganze Schriftrolle von Neuem, und [[Barukh|Bāřūkh]] schreibt sie ein zweites Mal (*Jeremia* 36:32).
+Sie kommen mit niemandem zurück. Im Versteck diktiert [[Yirmeyahu|YiřməYāhū]] die ganze Schriftrolle von Neuem, und [[Barukh|Bāřūkh]] schreibt sie ein zweites Mal (*Jeremia* 36:32).
 
 ## Siehe auch
 
-Das Haus: [[ʿAvdeʾel|ʿAvdəʾél]], der Vater.
+Das Haus: [[ʿAvdeʾel|ʿAvdəʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū aus der zweiten Familie von Bānī]]
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū, Sohn von Kūshī]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū aus der zweiten Familie von Bānī]]
+- [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū, Sohn von Kūshī]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · שֶׁלֶמְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8018 gehört ihnen allen.
+
+Nature : personne

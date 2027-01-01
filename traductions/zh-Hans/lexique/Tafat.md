@@ -33,3 +33,5 @@ Tāfath（塔¯法思）是 [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]]（别恩-阿�
 ## Source
 
 2955 · טָפַת
+
+Nature : personne

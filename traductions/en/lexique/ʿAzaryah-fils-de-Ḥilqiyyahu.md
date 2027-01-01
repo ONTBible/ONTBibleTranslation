@@ -1,4 +1,4 @@
-# ʿĂzařyāh, son of Ḥilqiyyāhū
+# ʿĂzařYāh, son of ḤilqiYYāhū
 
 ## Pronunciation
 
@@ -10,40 +10,40 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**.
 
 ## Between a find and a disaster
 
-His father is [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], the high **kohén** who finds the forgotten book in the temple (*2 Kings* 22:8). His son is [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** at the time when the armies of [[Bavel|Bāvèl]] burn this temple (*2 Kings* 25:18). He himself stands between the two (*1 Chronicles* 5:39-40 (6:13-14)).
+His father is [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]], the high **kohén** who finds the forgotten book in the temple (*2 Kings* 22:8). His son is [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], **kohén** at the time when the armies of [[Bavel|Bāvèl]] burn this temple (*2 Kings* 25:18). He himself stands between the two (*1 Chronicles* 5:39-40 (6:13-14)).
 
-==The text tells about the father, it tells about the son, and of ʿĂzařyāh it says only his name.== Some thirty years, more or less, separate the two events.
+==The text tells about the father, it tells about the son, and of ʿĂzařYāh it says only his name.== Some thirty years, more or less, separate the two events.
 
 ## One name in place of another
 
-Two registers give the **kohănīm** of [[Yerushalayim|Yəřūshālayim]]. They are alike almost word for word. One begins with “*ʿĂzařyāh, son of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*” (*1 Chronicles* 9:11). The other writes “*Səřāyāh, son of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*” (*Nehemiah* 11:11). Is it the father in one and the son in the other? Or a name badly copied? We do not know.
+Two registers give the **kohănīm** of [[Yerushalayim|Yəřūshālayim]]. They are alike almost word for word. One begins with “*ʿĂzařYāh, son of [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]*” (*1 Chronicles* 9:11). The other writes “*SəřāYāh, son of [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]*” (*Nehemiah* 11:11). Is it the father in one and the son in the other? Or a name badly copied? We do not know.
 
-Finally, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descends from this family: “*son of [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], son of ʿĂzařyāh, son of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*” (*Ezra* 7:1).
+Finally, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descends from this family: “*son of [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], son of ʿĂzařYāh, son of [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]*” (*Ezra* 7:1).
 
 ## See also
 
-House: [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], the father.
+House: [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]], the father.
 
-Son: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]].
+Son: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]].
 
 ## The same name
 
 Ten other people bear it.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, companion of Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, son of ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, son of ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, son of Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, son of Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, son of Yəhōshāfāt named first]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, son of Yəhōshāfāt named fourth]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, who builds near his house]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, who explains the tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, who returns with Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, companion of DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, son of ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, son of ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, son of Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, son of Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, son of Yəhōshāfāt named first]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, son of Yəhōshāfāt named fourth]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, who builds near his house]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, who explains the tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, who returns with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -56,3 +56,5 @@ Ten other people bear it.
 — · עֲזַרְיָה
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

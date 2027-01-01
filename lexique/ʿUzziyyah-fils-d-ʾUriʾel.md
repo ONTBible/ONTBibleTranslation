@@ -1,4 +1,4 @@
-# ʿUzziyyāh, fils d'ʾŪřīʾél
+# ʿUzziYYāh, fils d'ʾŪřīʾÉl
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה). Le nom veut dire « ma force est Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*ʿUzziYYāh* / עֻזִּיָּה). Le nom veut dire « ma force est Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux noms, comme le mèlèkh
 
-ʿUzziyyāh est de la tribu de [[Lewi|Léwī]], fils d'[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] et père de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chroniques* 6:9 (6:24)). Dans la liste qui remonte depuis [[Heman-le-chanteur|Hémān]], l'homme placé là s'appelle ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)).
+ʿUzziYYāh est de la tribu de [[Lewi|Léwī]], fils d'[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]] et père de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chroniques* 6:9 (6:24)). Dans la liste qui remonte depuis [[Heman-le-chanteur|Hémān]], l'homme placé là s'appelle ʿĂzařYāh (*1 Chroniques* 6:21 (6:36)).
 
-Il y a un cas semblable, et il est sûr. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] est nommé tantôt [[ʿUzziyyahu|ʿUzziyyāh]], tantôt [[ʿUzziyyahu|ʿĂzařyāh]]. Les deux noms se ressemblent et ont pu servir pour une seule personne.
+Il y a un cas semblable, et il est sûr. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] est nommé tantôt [[ʿUzziyyahu|ʿUzziYYāh]], tantôt [[ʿUzziyyahu|ʿĂzařYāh]]. Les deux noms se ressemblent et ont pu servir pour une seule personne.
 
 ## Voir aussi
 
-Sa maison : [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] son père.
+Sa maison : [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]] son père.
 
 Son fils : [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
@@ -29,8 +29,8 @@ Son fils : [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
 Deux autres personnes le portent.
 
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh, fils de Zəkhařyāh]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh, kohén de la famille de Ḥāřim]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh, fils de ZəkhařYāh]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh, kohén de la famille de Ḥāřim]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Deux autres personnes le portent.
 — · עֻזִּיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 5818 est le leur à toutes.
+
+Nature : personne

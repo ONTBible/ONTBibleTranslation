@@ -49,3 +49,5 @@ Drei weitere Personen tragen ihn.
 — · בְּרִיעָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1283 gehört ihnen allen.
+
+Nature : personne

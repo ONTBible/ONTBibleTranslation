@@ -16,7 +16,7 @@ Milălay（ミラ゚˘ラ゚ィ）は、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚
 
 家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
+兄弟：[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]]（ʿア˘ザㇽエーㇽ゚）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## どうして分かるのか
 
@@ -27,3 +27,5 @@ Milălay（ミラ゚˘ラ゚ィ）は、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚
 ## Source
 
 4450 · מִלֲלַי
+
+Nature : personne

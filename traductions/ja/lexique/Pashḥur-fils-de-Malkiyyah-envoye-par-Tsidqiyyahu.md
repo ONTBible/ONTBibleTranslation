@@ -1,4 +1,4 @@
-# Pashḥūř（パㇱʿフーㇽ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、Malkiyyāh（マㇽ゚キッヤー）の息子
+# Pashḥūř（パㇱʿフーㇽ）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、MalkiYYāh（マㇽ゚キッヤー）の息子
 
 ## 発音
 
@@ -15,19 +15,19 @@
 
 ## 彼はたずねる
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を攻めています。**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）のもとへ二人の男を送ります。Pashḥūř（パㇱʿフーㇽ）と、**kohén**（コヘーン）の[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（ツェ˘ファンヤー）です。もしかすると**YHWH**が、昔のように驚くべきことをして、敵は去るかもしれない、と（*エレミヤ書* 21:2）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を攻めています。**mèlèkh**（メレ゚ッㇸ）の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）のもとへ二人の男を送ります。Pashḥūř（パㇱʿフーㇽ）と、**kohén**（コヘーン）の[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（ツェ˘ファンヤー）です。もしかすると**YHWH**が、昔のように驚くべきことをして、敵は去るかもしれない、と（*エレミヤ書* 21:2）。
 
 答えは厳しいものです。**YHWH**自身が、この町に向かって戦う。町に残る者は死ぬ。出て行って、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の人々である[[Kasdim|Kasdīm]]（カㇲディーㇺ）に降伏する者は、命が助かる。
 
 ## 彼は死を求める
 
-のちにPashḥūř（パㇱʿフーㇽ）は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）がすべての民に同じことをくり返すのを聞きます。ほかの三人とともに、**mèlèkh**（メレ゚ッㇸ）のところへ行きます。「*この男を死なせてください*」（*エレミヤ書* 38:4）。彼らに言わせれば、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）は残っている兵士たちの腕を萎えさせているのです。
+のちにPashḥūř（パㇱʿフーㇽ）は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）がすべての民に同じことをくり返すのを聞きます。ほかの三人とともに、**mèlèkh**（メレ゚ッㇸ）のところへ行きます。「*この男を死なせてください*」（*エレミヤ書* 38:4）。彼らに言わせれば、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は残っている兵士たちの腕を萎えさせているのです。
 
-[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は折れます。彼らは[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）を、泥のたまった水ためへ綱で下ろします。**YHWH**の言葉を求めに来た人が、今は、その言葉を伝える人を黙らせようとしているのです。
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）は折れます。彼らは[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）を、泥のたまった水ためへ綱で下ろします。**YHWH**の言葉を求めに来た人が、今は、その言葉を伝える人を黙らせようとしているのです。
 
 ## あわせて読む
 
-家：父[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（マㇽ゚キッヤー）。
+家：父[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]（マㇽ゚キッヤー）。
 
 ## 同じ名の人
 
@@ -36,7 +36,7 @@
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（パㇱʿフーㇽ）、kohănīm（コハ˘ニーㇺ）の一族の先祖]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř（パㇱʿフーㇽ）、ʾImméř（イㇺメーㇽ）の息子]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（パㇱʿフーㇽ）、誓約に印を押したkohén（コヘーン）]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（パㇱʿフーㇽ）、Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）の父]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（パㇱʿフーㇽ）、GədalYāhū（ゲ˘ダㇽ゚ヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -50,3 +50,5 @@
 — · פַּשְׁחוּר
 
 この名を持つ人は何人もいます。6583番は、その全員に共通の番号です。
+
+Nature : personne

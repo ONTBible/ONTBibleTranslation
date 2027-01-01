@@ -53,3 +53,5 @@ La reine : [[ʾIzevel|ʾĪzèvèl]]. La ville : [[Thuateira|Thuateira]]. Une aut
 G2403 · Ἰεζάβελ
 
 Le numéro hébreu du nom, 348, est celui de la reine.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Neben der Waage
 
-Das Gold und das Silber aus [[Bavel|Bāvèl]] waren bei der Abreise **kohănīm** und [[Lewi|Ləwiyyim]] anvertraut worden. Bei der Ankunft ist es genauso. Der **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] und [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] nehmen die Last entgegen, und zwei [[Lewi|Ləwiyyim]] sind bei ihnen: Yōzāvād, Sohn von [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], und [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esra* 8:33).
+Das Gold und das Silber aus [[Bavel|Bāvèl]] waren bei der Abreise **kohănīm** und [[Lewi|Ləwiyyim]] anvertraut worden. Bei der Ankunft ist es genauso. Der **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] und [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] nehmen die Last entgegen, und zwei [[Lewi|Ləwiyyim]] sind bei ihnen: Yōzāvād, Sohn von [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], und [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]] (*Esra* 8:33).
 
 Ein [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] aus [[Lewi|Léwī]] wird kurz danach unter den Männern genannt, die mit fremden Frauen verheiratet sind (*Esra* 10:23). Es ist vielleicht derselbe.
 
@@ -28,13 +28,13 @@ Zehn weitere Personen tragen ihn.
 - [[Yozavad-de-Gederah|Yōzāvād von Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī, verheiratet mit einer Fremden]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, zuständig für die Arbeiten draußen]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, Sohn von Shimʿāth]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén aus der Familie von Pashḥūř]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, der erste dieses Namens bei Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, der die tōřāh erklärt]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, der zweite dieses Namens bei Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, Aufseher unter Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Zehn weitere Personen tragen ihn.
 — · יוֹזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3107 gehört ihnen allen.
+
+Nature : personne

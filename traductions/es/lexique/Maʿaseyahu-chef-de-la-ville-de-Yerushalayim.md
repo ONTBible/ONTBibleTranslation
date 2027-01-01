@@ -1,4 +1,4 @@
-# Maʿăséyāhū, jefe de la ciudad de Yəřūshālayim
+# MaʿăséYāhū, jefe de la ciudad de Yəřūshālayim
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## Enviado con el dinero
 
-Maʿăséyāhū es «*el **sař** de la ciudad*», el jefe de [[Yerushalayim|Yəřūshālayim]]. En el año dieciocho de su reinado, [[Yoʾshiyyahu|Yoʾshiyyāhū]] quiere reparar el Templo. Envía a tres hombres de confianza: el escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], el jefe de la ciudad, y [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], el hombre de los archivos (*2 Crónicas* 34:8). Van a ver al **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. El dinero dado por el pueblo pasa entonces a los obreros, que compran piedras talladas y madera (*2 Crónicas* 34:9-11).
+MaʿăséYāhū es «*el **sař** de la ciudad*», el jefe de [[Yerushalayim|Yəřūshālayim]]. En el año dieciocho de su reinado, [[Yoʾshiyyahu|YoʾshiYYāhū]] quiere reparar el Templo. Envía a tres hombres de confianza: el escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], el jefe de la ciudad, y [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], el hombre de los archivos (*2 Crónicas* 34:8). Van a ver al **kohén** [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]. El dinero dado por el pueblo pasa entonces a los obreros, que compran piedras talladas y madera (*2 Crónicas* 34:9-11).
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, hijo de ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, hijo de Shallum el guardián del umbral]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, hijo de ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, arpista bajo Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, oficial de ʿUzziyyāhū]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, hijo de ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, hijo de Shallum el guardián del umbral]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, hijo de ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, arpista bajo Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, oficial de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras cinco personas lo llevan.
 — · מַעֲשֵׂיָהוּ
 
 Varias personas llevan este nombre; el número 4641 es el de todas ellas.
+
+Nature : personne

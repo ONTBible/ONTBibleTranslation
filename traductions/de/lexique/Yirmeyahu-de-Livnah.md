@@ -1,4 +1,4 @@
-# Yiřməyāhū von Livnāh
+# YiřməYāhū von Livnāh
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ). Die Bedeutung ist umstritten. Der Name bedeutet vielleicht „Yāh löst, lässt los“. *Yāhū* am Ende ist eine Form von **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ). Die Bedeutung ist umstritten. Der Name bedeutet vielleicht „Yāh löst, lässt los“. *Yāhū* am Ende ist eine Form von **YHWH**.
 
 ## Derselbe Name wie der nāvīʾ
 
-Dieser Mann ist nicht der berühmte **nāvīʾ**, der im Buch *Jeremia* spricht. Der andere ist aus [[ʿAnatot|ʿĂnāthōth]]. Dieser ist aus Livnāh, einer Stadt in [[Yehudah|Yəhūdāh]], die das Heer von ʾAshshūř zur Zeit von Ḥizqiyyāhū angegriffen hatte (*2. Könige* 19:8). Die beiden Männer können sich begegnet sein: Sie gehören in dieselbe Zeit.
+Dieser Mann ist nicht der berühmte **nāvīʾ**, der im Buch *Jeremia* spricht. Der andere ist aus [[ʿAnatot|ʿĂnāthōth]]. Dieser ist aus Livnāh, einer Stadt in [[Yehudah|Yəhūdāh]], die das Heer von ʾAshshūř zur Zeit von ḤizqiYYāhū angegriffen hatte (*2. Könige* 19:8). Die beiden Männer können sich begegnet sein: Sie gehören in dieselbe Zeit.
 
 ## Zwei Enkel auf dem Thron
 
-Seine Tochter [[Ḥamutal|Ḥămūtal]] hat den **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] geheiratet. Durch sie ist er der Großvater zweier Könige: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], der drei Monate herrscht (*2. Könige* 23:31), und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], der elf Jahre herrscht (*2. Könige* 24:18).
+Seine Tochter [[Ḥamutal|Ḥămūtal]] hat den **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] geheiratet. Durch sie ist er der Großvater zweier Könige: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], der drei Monate herrscht (*2. Könige* 23:31), und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], der elf Jahre herrscht (*2. Könige* 24:18).
 
-Jedes Mal wiederholt der Text denselben Satz: „[[Ḥamutal|Ḥămūtal]]*, Tochter von Yiřməyāhū, aus [[Livnah|Livnāh]]*“. Das ist alles, was er über ihn erzählt.
+Jedes Mal wiederholt der Text denselben Satz: „[[Ḥamutal|Ḥămūtal]]*, Tochter von YiřməYāhū, aus [[Livnah|Livnāh]]*“. Das ist alles, was er über ihn erzählt.
 
 ## Siehe auch
 
@@ -31,10 +31,10 @@ Die Tochter: [[Ḥamutal|Ḥămūtal]].
 
 Vier weitere Personen tragen ihn.
 
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, Bogenschütze aus Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, das zehnte der Oberhäupter von Gād]]
-- [[Yirmeyahu|Yiřməyāhū, Sohn von Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, Sohn von Ḥăvatstsinyāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, Bogenschütze aus Binyāmin]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, das zehnte der Oberhäupter von Gād]]
+- [[Yirmeyahu|YiřməYāhū, Sohn von ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, Sohn von Ḥăvatstsinyāh]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Vier weitere Personen tragen ihn.
 — · יִרְמְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.
+
+Nature : personne

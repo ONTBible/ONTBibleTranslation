@@ -44,3 +44,5 @@ Der sie baut: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Die dort leben
 ## Source
 
 G2542 · Καισάρεια
+
+Nature : lieu

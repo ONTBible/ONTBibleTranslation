@@ -31,3 +31,5 @@
 ## Source
 
 1896 · הֵגַי
+
+Nature : personne

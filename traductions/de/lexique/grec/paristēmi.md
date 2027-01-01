@@ -17,7 +17,7 @@ Beim Kreuz sieht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seine Mutter und, „parest�
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*ʿāmad* / עָמַד | *paristēmi* / παρίστημι), stehen: an 27 von 44 verglichenen Stellen. Im Hebräischen ==kann „vor jemandem stehen“ heißen, ihm zu dienen==. So die Diener von [[Shelomoh|Shəlomoh]], die ständig vor ihm stehen und seine **ḥokhmāh** hören (*1. Könige* 10:8).
 
-Auf diese Weise stellt sich [[Gavriʾel|Gavřīʾél]] vor: „*Ich bin* [[Gavriʾel|Gavřīʾél]], *der vor* **ʾĔlohīm** parestēkōs“ (*Lukas* 1:19). Er nennt seinen Platz, bevor er seine Botschaft sagt.
+Auf diese Weise stellt sich [[Gavriʾel|GavřīʾÉl]] vor: „*Ich bin* [[Gavriʾel|GavřīʾÉl]], *der vor* **ʾĔlohīm** parestēkōs“ (*Lukas* 1:19). Er nennt seinen Platz, bevor er seine Botschaft sagt.
 
 ### Zur Verfügung stellen
 

@@ -10,7 +10,7 @@
 
 Man flicht einen Zopf und löst ihn wieder auf. Man beendet eine Versammlung, und alle gehen nach Hause. Man wrackt ein altes Schiff ab. Für all das dient das Verb (*dialuō* / διαλύω): ==auflösen, was zusammenhielt==.
 
-Vor dem Rat erinnert [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] an einen gewissen [[Teudas|Theudas]], der sich für etwas Besonderes ausgab. Etwa vierhundert Männer hatten sich ihm angeschlossen. „*Er wurde getötet, und alle, die ihm gehorchten,* dieluthēsan *und wurden zu nichts*“ (*Apostelgeschichte* 5:36).
+Vor dem Rat erinnert [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] an einen gewissen [[Teudas|Theudas]], der sich für etwas Besonderes ausgab. Etwa vierhundert Männer hatten sich ihm angeschlossen. „*Er wurde getötet, und alle, die ihm gehorchten,* dieluthēsan *und wurden zu nichts*“ (*Apostelgeschichte* 5:36).
 
 ## Woher wir das wissen
 

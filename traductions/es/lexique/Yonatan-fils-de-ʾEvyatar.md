@@ -25,9 +25,9 @@ Un muchacho los ha visto. Corren hasta [[Baḥurim|Baḥūřīm]] y bajan al poz
 
 ## La noticia que vacía la mesa
 
-Años más tarde, [[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] quiere reinar. Da un gran banquete cerca de [[ʿEn-Rogel|ʿÉn-Řogél]], la fuente donde Yōnāthān había esperado. [[ʾEvyatar|ʾÈvyāthāř]] está de su lado.
+Años más tarde, [[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāhū]] quiere reinar. Da un gran banquete cerca de [[ʿEn-Rogel|ʿÉn-Řogél]], la fuente donde Yōnāthān había esperado. [[ʾEvyatar|ʾÈvyāthāř]] está de su lado.
 
-Están acabando de comer. De la ciudad llega un ruido extraño. Llega Yōnāthān. «*Entra, eres un hombre de valor, anuncias algo **tōv***», le dice [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*1 Reyes* 1:42). Espera una buena noticia.
+Están acabando de comer. De la ciudad llega un ruido extraño. Llega Yōnāthān. «*Entra, eres un hombre de valor, anuncias algo **tōv***», le dice [[ʾAdoniyyah|ʾĂdoniYYāhū]] (*1 Reyes* 1:42). Espera una buena noticia.
 
 Él responde que no: «*Nuestro señor el rey* [[Dawid|Dāwid]] *ha hecho rey a* [[Shelomoh|Shəlomoh]]» (1:43). Y lo cuenta todo: la mula del rey, el aceite derramado en la fuente de [[Giḥon-source-de-Yerushalayim|Giḥōn]], la ciudad en fiesta, el nuevo rey ya sentado en el trono. Los invitados tiemblan. Se levantan, y cada uno se va por su lado (1:44-49).
 
@@ -42,20 +42,20 @@ Su padre: [[ʾEvyatar|ʾÈvyāthāř]]. Otro hijo de [[ʾEvyatar|ʾÈvyāthāř]
 Otras quince personas lo llevan, en su forma corta o en su forma larga.
 
 - [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān, hijo de Shimʿāh]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, el escriba]]
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la familia de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, hijo de Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, hijo de Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, hijo de ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, hijo de Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, hijo de ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, hijo de ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, el Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, padre de ʿÈvèd]]
-- [[Yonatan|Yōnāthān ben ʿUzzīʾél]]
+- [[Yonatan|Yōnāthān ben ʿUzzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -67,3 +67,5 @@ Otras quince personas lo llevan, en su forma corta o en su forma larga.
 — · יוֹנָתָן
 
 Varias personas llevan este nombre; los números 3129 (forma corta) y 3083 (forma larga) son los de todas ellas. A quien más nombra el texto es a [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]].
+
+Nature : personne

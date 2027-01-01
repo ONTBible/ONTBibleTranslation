@@ -28,7 +28,7 @@ Der zweite Brief von [[Kefaʾ|Kéfāʾ]] geht in diese Zeit zurück. Er spricht 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt der Frau am Brunnen, er könnte ihr „*lebendigen* hudōr“ geben (*Johannes* 4:10). Sie denkt an Wasser, das man schöpft: „*Du hast nichts zum Schöpfen, und der Brunnen ist tief*“ (*Johannes* 4:11). Der Ausdruck hat ja auch eine ganz alltägliche Bedeutung. Beim Graben in einem Tal stoßen die Knechte von [[Yitsḥaq|Yitsḥāq]] auf „*einen Brunnen mit lebendigem Wasser*“, *mayim ḥayyīm* (*Genesis* 26:19).
 
-Er hat auch eine höhere Bedeutung. Bei [[Yirmeyahu|Yiřməyāhū]] nennt **YHWH** sich selbst „*eine Quelle lebendigen Wassers*“, die sein Volk verlassen hat, für Zisternen mit Rissen (*Jeremia* 2:13). Bei *Johannes* wird das versprochene Wasser in dem, der es trinkt, zu „*einer Quelle* von hudatos, *die sprudelt für ein Leben des Zeitalters*“ (*Johannes* 4:14).
+Er hat auch eine höhere Bedeutung. Bei [[Yirmeyahu|YiřməYāhū]] nennt **YHWH** sich selbst „*eine Quelle lebendigen Wassers*“, die sein Volk verlassen hat, für Zisternen mit Rissen (*Jeremia* 2:13). Bei *Johannes* wird das versprochene Wasser in dem, der es trinkt, zu „*einer Quelle* von hudatos, *die sprudelt für ein Leben des Zeitalters*“ (*Johannes* 4:14).
 
 ### Das Wasser und die Řūaḥ
 

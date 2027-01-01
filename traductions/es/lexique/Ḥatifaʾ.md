@@ -24,3 +24,5 @@ A los [[Netinim|nəthīnīm]], los servidores «dados» al templo, se los cuenta
 ## Source
 
 2412 · חֲטִיפָא
+
+Nature : personne

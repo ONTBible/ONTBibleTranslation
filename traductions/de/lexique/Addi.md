@@ -10,7 +10,7 @@
 
 ## Vor dem Exil in Bāvèl
 
-Addi steht drei Generationen vor [[Sheʾaltiʾel|Shəʾaltīʾél]]. Er hätte also am Ende des Königreichs [[Yehudah|Yəhūdāh]] gelebt, bevor das Volk nach [[Bavel|Bāvèl]] weggeführt wurde.
+Addi steht drei Generationen vor [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Er hätte also am Ende des Königreichs [[Yehudah|Yəhūdāh]] gelebt, bevor das Volk nach [[Bavel|Bāvèl]] weggeführt wurde.
 
 Sein Vater ist [[Kosam|Kōsam]], sein Sohn [[Malki-fils-d-Addi|Malkī]] (*Lukas* 3:28). Aus dieser Zeit erzählt die Bibel vor allem das Leben der Könige. Über diesen anderen Zweig der Familie von [[Dawid|Dāwid]] sagt sie nichts.
 
@@ -30,3 +30,5 @@ Der Sohn: [[Malki-fils-d-Addi|Malkī]].
 G78 · Ἀδδί
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀδδί.
+
+Nature : personne

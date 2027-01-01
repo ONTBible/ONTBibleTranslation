@@ -62,3 +62,5 @@ Pèřèts（派咧茨）有两个儿子，[[Ḥetsron-fils-de-Perets|Ḥètsřō
 
 6557 · פֶּרֶץ
 G5329 · Φαρές
+
+Nature : personne

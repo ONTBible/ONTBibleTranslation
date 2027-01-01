@@ -35,3 +35,5 @@
 ## Source
 
 3641 a · כַּלְנֵה
+
+Nature : lieu

@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · יִמְנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3232 gehört ihnen allen.
+
+Nature : personne · peuple

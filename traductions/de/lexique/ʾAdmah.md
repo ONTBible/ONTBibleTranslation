@@ -21,7 +21,7 @@ Die Stadt mit dem Namen des Bodens ist ein toter Boden geworden.
 
 ## Das Herz, das sich umdreht
 
-Im Buch von [[Hosheaʿ|Hōshéaʿ]] spricht **YHWH** von [[Yisraʾel|Yisřāʾél]] wie von einem Kind, dem er das Laufen beigebracht hat und das weggegangen ist. Alles ist bereit für das Urteil. Und er hält inne: „*Wie sollte ich aus dir ein ʾAdmāh machen? Wie sollte ich dich gleich machen wie* [[Tsevoyim|Tsəvoyīm]]*? Mein **lév** dreht sich in mir um*“ (*Hosea* 11:8).
+Im Buch von [[Hosheaʿ|Hōshéaʿ]] spricht **YHWH** von [[Yisraʾel|YisřāʾÉl]] wie von einem Kind, dem er das Laufen beigebracht hat und das weggegangen ist. Alles ist bereit für das Urteil. Und er hält inne: „*Wie sollte ich aus dir ein ʾAdmāh machen? Wie sollte ich dich gleich machen wie* [[Tsevoyim|Tsəvoyīm]]*? Mein **lév** dreht sich in mir um*“ (*Hosea* 11:8).
 
 Schau dir das Verb an. „Dreht sich um“, das ist *nèhpakh*. Und bei den Städten ist „umwälzte“ *hāfakh*. ==Es ist dasselbe.==
 
@@ -42,3 +42,5 @@ Ihr König: [[Shinʾav|Shinʾāv]]. Das Wort, das man in ihrem Namen hört: **ʾ
 ## Source
 
 126 · אַדְמָה
+
+Nature : lieu

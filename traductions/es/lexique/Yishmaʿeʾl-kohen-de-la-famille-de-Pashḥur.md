@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, kohén de la familia de Pashḥūř
+# YishmāʿÉʾl, kohén de la familia de Pashḥūř
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es un nombre de Dios.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es un nombre de Dios.
 
 ## El nombre del hijo de una extranjera
 
-El primer [[Yishmaʿeʾl|Yishmāʿéʾl]] era el hijo de [[ʾAvraham|ʾAvřāhām]] y de [[Hagar|Hāgāř]], una mujer de [[Mitsrayim|Mitsřayim]]. Un día, a su madre y a él los despidieron, con pan y un odre de agua (*Génesis* 21:14).
+El primer [[Yishmaʿeʾl|YishmāʿÉʾl]] era el hijo de [[ʾAvraham|ʾAvřāhām]] y de [[Hagar|Hāgāř]], una mujer de [[Mitsrayim|Mitsřayim]]. Un día, a su madre y a él los despidieron, con pan y un odre de agua (*Génesis* 21:14).
 
 En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un **kohén** de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] lleva este nombre. Se ha casado con una extranjera, y le piden que la despida. Es el tercero de su familia en la lista (*Esdras* 10:22). El libro no hace la comparación.
 
@@ -22,11 +22,11 @@ En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un **kohén** de la fami
 
 Otras cinco personas lo llevan.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, hijo de ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, hijo de ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, hijo de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, hijo de Yəhōḥānān]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, padre de Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, hijo de ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, hijo de ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, hijo de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, hijo de Yəhōḥānān]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, padre de ZəvadYāhū]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras cinco personas lo llevan.
 — · יִשְׁמָעֵאל
 
 Varias personas llevan este nombre; el número 3458 es el de todas ellas.
+
+Nature : personne

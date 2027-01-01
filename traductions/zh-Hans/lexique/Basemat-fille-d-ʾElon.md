@@ -20,7 +20,7 @@
 
 ## 两份对不上的名单
 
-十章以后，[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）的妻子又列了一遍名字。这时 [[ʾElon-le-Ḥitti|ʾÉlon]]（埃罗恩）的女儿叫 [[ʿAdah-fille-d-ʾElon|ʿĀdāh]]（亚¯达¯°；*创世记* 36:2）。倒是有一位 [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思），但她是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的女儿（*创世记* 36:3）。而这一位，另一段又叫她 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思；*创世记* 28:9）。
+十章以后，[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）的妻子又列了一遍名字。这时 [[ʾElon-le-Ḥitti|ʾÉlon]]（埃罗恩）的女儿叫 [[ʿAdah-fille-d-ʾElon|ʿĀdāh]]（亚¯达¯°；*创世记* 36:2）。倒是有一位 [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思），但她是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的女儿（*创世记* 36:3）。而这一位，另一段又叫她 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思；*创世记* 28:9）。
 
 也许 [[ʾElon-le-Ḥitti|ʾÉlon]]（埃罗恩）的女儿有两个名字。也许 [[ʾElon-le-Ḥitti|ʾÉlon]]（埃罗恩）有两个女儿。也许同一个家庭留下了两种记忆，并排保存了下来。文本就让它们这样放着，没有去调和。
 
@@ -48,3 +48,5 @@
 — · בָּשְׂמַת
 
 叫这个名字的不止一个人；编号 1315 是他们共用的。
+
+Nature : personne

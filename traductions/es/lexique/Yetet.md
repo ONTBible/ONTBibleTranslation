@@ -26,3 +26,5 @@ Yəthéth es el tercero de los once jefes de [[ʾEdom|ʾĔdōm]] nombrados al fi
 ## Source
 
 3509 · יְתֵת
+
+Nature : personne

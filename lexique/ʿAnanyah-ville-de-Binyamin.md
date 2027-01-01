@@ -1,4 +1,4 @@
-# ʿĂnānəyāh, ville de Binyāmin
+# ʿĂnānəYāh, ville de Binyāmin
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*ʿĂnānəyāh* / עֲנָנְיָה). La fin du nom, *yāh*, est une forme courte de **YHWH**. Le début a les lettres de *ʿānān*, « nuage ». On propose « Yāh a couvert », comme un nuage couvre.
+(*ʿĂnānəYāh* / עֲנָנְיָה). La fin du nom, *yāh*, est une forme courte de **YHWH**. Le début a les lettres de *ʿānān*, « nuage ». On propose « Yāh a couvert », comme un nuage couvre.
 
 ## Un nom dans une liste
 
-Après le retour de [[Bavel|Bāvèl]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] écrit où chacun s'est installé. Pour les fils de [[Binyamin|Binyāmin]], il aligne des villages : « [[ʿAnatot|ʿĂnāthōth]], [[Nov]]*, ʿĂnānəyāh* » (*Néhémie* 11:32). C'est la seule fois qu'on entend parler de celui-ci.
+Après le retour de [[Bavel|Bāvèl]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] écrit où chacun s'est installé. Pour les fils de [[Binyamin|Binyāmin]], il aligne des villages : « [[ʿAnatot|ʿĂnāthōth]], [[Nov]]*, ʿĂnānəYāh* » (*Néhémie* 11:32). C'est la seule fois qu'on entend parler de celui-ci.
 
 Les deux premiers sont tout près de [[Yerushalayim|Yəřūshālayim]]. Le troisième l'était sans doute aussi. On pense souvent à [[Beit-Anyah|Béth-ʿAnyāh]], sur la pente du mont des Oliviers, dont le nom viendrait de lui. D'autres proposent Beit Hanina, de l'autre côté de la ville. Le texte ne permet pas de choisir.
 
 ## Voir aussi
 
-Les villages voisins : [[ʿAnatot|ʿĂnāthōth]] et peut-être [[Beit-Anyah|Béth-ʿAnyāh]]. Un homme porte presque le même nom : [[ʿAnanyah|ʿĂnanyāh]].
+Les villages voisins : [[ʿAnatot|ʿĂnāthōth]] et peut-être [[Beit-Anyah|Béth-ʿAnyāh]]. Un homme porte presque le même nom : [[ʿAnanyah|ʿĂnanYāh]].
 
 ## D'où nous le savons
 
@@ -33,4 +33,6 @@ Les villages voisins : [[ʿAnatot|ʿĂnāthōth]] et peut-être [[Beit-Anyah|Bé
 
 — · עֲנָנְיָה
 
-Le numéro 6055 sert aussi à un homme, ʿĂnanyāh, en *Néhémie* 3:23.
+Le numéro 6055 sert aussi à un homme, ʿĂnanYāh, en *Néhémie* 3:23.
+
+Nature : lieu

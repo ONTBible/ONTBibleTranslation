@@ -1,4 +1,4 @@
-# Maʿăséyāh（玛亚˘塞雅¯°），讲解 tōřāh（托¯喇¯°）的人
+# MaʿăséYāh（玛亚˘塞雅¯°），讲解 tōřāh（托¯喇¯°）的人
 
 ## 读音
 
@@ -10,31 +10,31 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Maʿăséyāh* / מַעֲשֵׂיָה）（玛亚˘塞雅¯°）的意思是“**YHWH** 的作为”。词尾的 Yāh 是 **YHWH** 的简短形式。
+（*MaʿăséYāh* / מַעֲשֵׂיָה）（玛亚˘塞雅¯°）的意思是“**YHWH** 的作为”。词尾的 Yāh 是 **YHWH** 的简短形式。
 
 ## 让哭声停下来
 
-讲解 *tōřāh*（托¯喇¯°）的人里，Maʿăséyāh（玛亚˘塞雅¯°）是第八个（*尼希米记* 8:7）。可是百姓听懂了，就哭了。于是 [[Lewi|Ləwiyyim]]（乐威伊易姆）在他们中间走动，安抚他们：“*安静！因为这一天是分别出来的。不要忧愁*”（*尼希米记* 8:11）。
+讲解 *tōřāh*（托¯喇¯°）的人里，MaʿăséYāh（玛亚˘塞雅¯°）是第八个（*尼希米记* 8:7）。可是百姓听懂了，就哭了。于是 [[Lewi|Ləwiyyim]]（乐威伊易姆）在他们中间走动，安抚他们：“*安静！因为这一天是分别出来的。不要忧愁*”（*尼希米记* 8:11）。
 
-同一时刻，另一个 [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]]（玛亚˘塞雅¯°）站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）旁边，在他右手边（*尼希米记* 8:4）。这两组人是分开的，所以大概是两个人。
+同一时刻，另一个 [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh]]（玛亚˘塞雅¯°）站在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）旁边，在他右手边（*尼希米记* 8:4）。这两组人是分开的，所以大概是两个人。
 
 ## 同名的人
 
 另有十三个人也叫这个名字。
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Maʿăséyāh（玛亚˘塞雅¯°）]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh（玛亚˘塞雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh（玛亚˘塞雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh（玛亚˘塞雅¯°），ʾĪthīʾél（以¯锡¯埃勒）的儿子]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh（玛亚˘塞雅¯°），Bāřūkh（巴¯噜¯赫）的儿子]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh（玛亚˘塞雅¯°），ʿĂnanyāh（亚˘纳恩雅¯°）的儿子]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh（玛亚˘塞雅¯°），庆典上的吹号人]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh（玛亚˘塞雅¯°），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh（玛亚˘塞雅¯°），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh（玛亚˘塞雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh（玛亚˘塞雅¯°），出席城墙庆典的人]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh（玛亚˘塞雅¯°），Tsəfanyāh（策法恩雅¯°）的父亲]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh（玛亚˘塞雅¯°），流放到 Bāvèl（巴¯苇勒）的那个 Tsidqiyyāhū（齐德季伊雅¯胡¯）的父亲]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 MaʿăséYāh（玛亚˘塞雅¯°）]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh（玛亚˘塞雅¯°），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh（玛亚˘塞雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh（玛亚˘塞雅¯°），ʾĪthīʾÉl（以¯锡¯埃勒）的儿子]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh（玛亚˘塞雅¯°），Bāřūkh（巴¯噜¯赫）的儿子]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh（玛亚˘塞雅¯°），ʿĂnanYāh（亚˘纳恩雅¯°）的儿子]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh（玛亚˘塞雅¯°），庆典上的吹号人]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh（玛亚˘塞雅¯°），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh（玛亚˘塞雅¯°），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh（玛亚˘塞雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（玛亚˘塞雅¯°），出席城墙庆典的人]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh（玛亚˘塞雅¯°），TsəfanYāh（策法恩雅¯°）的父亲]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（玛亚˘塞雅¯°），流放到 Bāvèl（巴¯苇勒）的那个 TsidqiYYāhū（齐德季伊雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · מַעֲשֵׂיָה
 
 叫这个名字的不止一个人；编号 4641 是他们共用的。
+
+Nature : personne

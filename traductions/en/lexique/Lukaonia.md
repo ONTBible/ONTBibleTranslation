@@ -30,3 +30,5 @@ Its towns: [[Lustra|Lustra]] and [[Derbe|Derbē]]. The man who walks: [[L-infirm
 G3071 · Λυκαονία
 
 This name comes to us only from the Greek.
+
+Nature : lieu

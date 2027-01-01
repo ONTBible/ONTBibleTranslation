@@ -23,7 +23,7 @@
 
 父母：父亲 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆），母亲 [[Qeturah|Qətūřāh]]（客图¯喇¯°）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Zimran|Zimřān]]（济姆喇¯恩）、[[Yoqshan|Yoqshān]]（约刻沙¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Midyan|Midyān]]（米德雅¯恩）和 [[Yishbaq|Yishbāq]]（易什巴¯刻）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Zimran|Zimřān]]（济姆喇¯恩）、[[Yoqshan|Yoqshān]]（约刻沙¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Midyan|Midyān]]（米德雅¯恩）和 [[Yishbaq|Yishbāq]]（易什巴¯刻）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 7744 · שׁוּחַ
+
+Nature : personne

@@ -29,7 +29,7 @@ Puis **YHWH** frappe des hommes de la ville, parce qu'ils ont regardé le coffre
 
 ## Deux rois face à face
 
-Plus tard, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], roi de [[Yehudah|Yəhūdāh]], défie [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisraʾel|Yisřāʾél]]. Ils se rencontrent ici. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] perd la bataille, il est pris, et le vainqueur va ouvrir une brèche dans la muraille de [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 14:11-13).
+Plus tard, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], roi de [[Yehudah|Yəhūdāh]], défie [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisraʾel|YisřāʾÉl]]. Ils se rencontrent ici. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]] perd la bataille, il est pris, et le vainqueur va ouvrir une brèche dans la muraille de [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 14:11-13).
 
 Sous le roi [[ʾAḥaz|ʾĀḥāz]], les [[Pelishtim|Pəlishtīm]] s'emparent de la ville (*2 Chroniques* 28:18).
 
@@ -41,7 +41,7 @@ Dans les collines, à une trentaine de kilomètres de [[Yerushalayim|Yəřūshā
 
 - Une dans la part de [[Naftali|Naftālī]], au septentrion. La tribu n'en chasse pas les gens de [[Kenaʿan|Kənaʿan]] : ils y restent, soumis au travail forcé (*Josué* 19:38 ; *Juges* 1:33).
 - Une à la limite d'[[Yissakhar|Yissākhāř]], près du [[Yarden|Yařdén]] (*Josué* 19:22).
-- Une en [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|Yiřməyāhū]] annonce que ses pierres dressées seront brisées (*Jérémie* 43:13). C'est sans doute [[ʾOn-ville-de-Mitsrayim|ʾŌn]], la ville du soleil.
+- Une en [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|YiřməYāhū]] annonce que ses pierres dressées seront brisées (*Jérémie* 43:13). C'est sans doute [[ʾOn-ville-de-Mitsrayim|ʾŌn]], la ville du soleil.
 
 ## Voir aussi
 
@@ -57,3 +57,5 @@ Le champ où le chariot s'arrête : [[Yehoshuaʿ-de-Bet-Shemesh|Yəhōshuaʿ]]. 
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

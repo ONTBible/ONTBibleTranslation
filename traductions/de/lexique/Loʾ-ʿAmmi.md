@@ -14,13 +14,13 @@
 
 ## Zwei Wörter, die brechen
 
-Das dritte Kind von [[Hosheaʿ|Hōshéaʿ]] wird geboren, als seine Schwester abgestillt ist. **YHWH** lässt es so nennen: „*Denn ihr seid nicht mein Volk, und ich werde nicht für euch da sein*“ (*Hosea* 1:9). Er spricht nicht mehr vom Säugling: Er sagt „ihr“ zu ganz [[Yisraʾel|Yisřāʾél]].
+Das dritte Kind von [[Hosheaʿ|Hōshéaʿ]] wird geboren, als seine Schwester abgestillt ist. **YHWH** lässt es so nennen: „*Denn ihr seid nicht mein Volk, und ich werde nicht für euch da sein*“ (*Hosea* 1:9). Er spricht nicht mehr vom Säugling: Er sagt „ihr“ zu ganz [[Yisraʾel|YisřāʾÉl]].
 
 Das Blatt wendet sich sofort. Dort, wo man ihnen sagte „nicht mein Volk“, wird man sie „*Söhne des lebendigen **ʾÉl***“ nennen (*Hosea* 2:1, in manchen Bibeln 1:10). Und **YHWH** wird zu Loʾ ʿAmmī sagen: „*Du bist mein Volk*“ (*Hosea* 2:25, in manchen Bibeln 2:23).
 
 ## Siehe auch
 
-Die Geschwister: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] und [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
+Die Geschwister: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] und [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Geschwister: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] und [[Loʾ-Ru�
 ## Source
 
 3818 · לֹא עַמִּי
+
+Nature : personne

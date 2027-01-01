@@ -23,7 +23,7 @@ Wer ist also der Vater von ʾĂḥīḥud? [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], w
 
 Das Haus: [[ʾEḥud|ʾÉḥūd]], vielleicht der Vater.
 
-Die Brüder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] und [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
+Die Brüder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] und [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Brüder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|
 ## Source
 
 284 · אֲחִיחֻד
+
+Nature : personne

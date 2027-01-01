@@ -25,3 +25,5 @@ Les fils de Ḥăgāvāh reviennent de [[Bavel|Bāvèl]] avec les autres servite
 ## Source
 
 2286 · חֲגָבָה
+
+Nature : personne

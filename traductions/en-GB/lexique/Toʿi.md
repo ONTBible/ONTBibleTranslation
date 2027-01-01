@@ -12,7 +12,7 @@
 
 ## His enemy's enemy
 
-Toʿī is **mèlèkh** of [[Ḥamat|Ḥămāth]], a city north of [[Yisraʾel|Yisřāʾél]]. His neighbour is [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of [[Tsovah|Tsōvāh]], with whom he is constantly at war. One day, he learns that [[Dawid|Dāwid]] has crushed this neighbour's whole army (*2 Samuel* 8:9).
+Toʿī is **mèlèkh** of [[Ḥamat|Ḥămāth]], a city north of [[Yisraʾel|YisřāʾÉl]]. His neighbour is [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of [[Tsovah|Tsōvāh]], with whom he is constantly at war. One day, he learns that [[Dawid|Dāwid]] has crushed this neighbour's whole army (*2 Samuel* 8:9).
 
 [[Dawid|Dāwid]] has done him a favour without knowing it. Toʿī reacts at once.
 
@@ -35,3 +35,5 @@ Son: [[Yoram-fils-de-Toʿi|Yōřām]].
 ## Source
 
 8583 · תֹּעִי
+
+Nature : personne

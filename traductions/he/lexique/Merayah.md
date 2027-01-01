@@ -25,3 +25,5 @@
 ## Source
 
 4811 · מְרָיָה
+
+Nature : personne

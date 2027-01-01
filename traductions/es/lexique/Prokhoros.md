@@ -28,3 +28,5 @@ Son todos los discípulos juntos quienes hacen esta elección. Presentan a los s
 G4402 · Πρόχορος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πρόχορος.
+
+Nature : personne

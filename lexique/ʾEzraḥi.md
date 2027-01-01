@@ -35,3 +35,5 @@ Ceux qui le portent : [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] et [[Heman-fils-de-Maḥ
 ## Source
 
 250 · אֶזְרָחִי
+
+Nature : peuple

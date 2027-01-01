@@ -24,7 +24,7 @@ This **lév** is not mainly the place of feelings. It is where you think, where 
 
 Some scribes are sitting, “*reasoning in their* kardiais” (*Mark* 2:6). They have just heard [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] release failings, and they wonder who can do that, if not **ʾĔlohīm** (*Mark* 2:7). It is a debate, held on the inside.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]], quoted by [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], puts together the eyes that see and the *kardia* that understands (*John* 12:40). In [[Shaʾul-de-Tarsos|Shāʾūl]], it can lack understanding: “*their* kardia, *without understanding, was darkened*” (*Romans* 1:21).
+[[Yeshaʿyahu|YəshaʿYāhū]], quoted by [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], puts together the eyes that see and the *kardia* that understands (*John* 12:40). In [[Shaʾul-de-Tarsos|Shāʾūl]], it can lack understanding: “*their* kardia, *without understanding, was darkened*” (*Romans* 1:21).
 
 ### You keep things there, you rejoice there
 

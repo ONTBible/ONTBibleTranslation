@@ -16,7 +16,7 @@ Una piedra grabada, montada en un anillo, se hunde en una materia blanda. El gri
 
 ### Un nombre grabado en la piedra
 
-La Septuaginta, la traducción griega de la Biblia hebrea, tiene pocos usos comparados: seis. Cinco veces, el hebreo tiene (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), el sello. En las piedras de la vestidura del **kohén**, los nombres de los hijos de [[Yisraʾel|Yisřāʾél]] están grabados como se graba un sello (*Éxodo* 28:21). ==El sello lleva un **shém**.==
+La Septuaginta, la traducción griega de la Biblia hebrea, tiene pocos usos comparados: seis. Cinco veces, el hebreo tiene (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), el sello. En las piedras de la vestidura del **kohén**, los nombres de los hijos de [[Yisraʾel|YisřāʾÉl]] están grabados como se graba un sello (*Éxodo* 28:21). ==El sello lleva un **shém**.==
 
 El Apocalipsis muestra a un **malʾākh** que tiene «*la* sfragis del **ʾĔlohīm** *vivo*» (*Apocalipsis* 7:2). La marca se pone después en unas frentes.
 

@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, hermano de Kōnanyāhū
+# ShəmaʿYāhū, hermano de KōnanYāhū
 
 ## Pronunciación
 
@@ -12,20 +12,20 @@
 
 ## El **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. Yāhū es una forma corta de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. Yāhū es una forma corta de **YHWH**.
 
 ## Un don venido de los jefes
 
-Para la fiesta de *pèsaḥ* de [[Yoʾshiyyahu|Yoʾshiyyāhū]], todo el mundo da. El rey da al pueblo, los jefes del Templo dan a los **kohănīm**, los jefes de los [[Lewi|Ləwiyyim]] a los [[Lewi|Ləwiyyim]]. Shəmaʿyāhū es de estos últimos. Es nombrado el segundo, justo después de su hermano [[Konanyahu|Kōnanyāhū]] y antes de [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Crónicas* 35:9).
+Para la fiesta de *pèsaḥ* de [[Yoʾshiyyahu|YoʾshiYYāhū]], todo el mundo da. El rey da al pueblo, los jefes del Templo dan a los **kohănīm**, los jefes de los [[Lewi|Ləwiyyim]] a los [[Lewi|Ləwiyyim]]. ShəmaʿYāhū es de estos últimos. Es nombrado el segundo, justo después de su hermano [[Konanyahu|KōnanYāhū]] y antes de [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl]] (*2 Crónicas* 35:9).
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī enviado por Yəhōshāfāt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, repartidor en las ciudades de los kohănīm]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, padre de ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, padre de Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī enviado por Yəhōshāfāt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, repartidor en las ciudades de los kohănīm]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, padre de ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, padre de DəlāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras cuatro personas lo llevan.
 — · שְׁמַעְיָהוּ
 
 Varias personas llevan este nombre; el número 8098 es el de todas ellas.
+
+Nature : personne

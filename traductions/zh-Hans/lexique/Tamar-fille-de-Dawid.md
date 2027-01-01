@@ -18,7 +18,7 @@ Tāmāř（塔¯玛¯尔）是 [[Dawid|Dāwid]]（达¯威德）的女儿，[[ʾ
 
 ## 她说的话
 
-她不肯，而且话说得很清楚。“*不，哥哥，不要强迫我，在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）没有人这样做*”（*撒母耳记下* 13:12）。她问，自己带着这羞耻能到哪里去。她叫他去对父亲，对 **mèlèkh**（麦列赫）说。[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）不肯听。==他力气比她大，就强暴了她==（*撒母耳记下* 13:14）。
+她不肯，而且话说得很清楚。“*不，哥哥，不要强迫我，在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）没有人这样做*”（*撒母耳记下* 13:12）。她问，自己带着这羞耻能到哪里去。她叫他去对父亲，对 **mèlèkh**（麦列赫）说。[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）不肯听。==他力气比她大，就强暴了她==（*撒母耳记下* 13:14）。
 
 事情刚完，他就恨起她来，叫她走。她又争辩：赶她走，比刚才做的事更坏（*撒母耳记下* 13:16）。他叫人把她扔到外面，仆人随后把门锁上。
 
@@ -38,7 +38,7 @@ Tāmāř（塔¯玛¯尔）穿着 **mèlèkh**（麦列赫）女儿们穿的长�
 
 家人：父亲 [[Dawid|Dāwid]]（达¯威德）。
 
-兄弟：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂），还有其他人。
+兄弟：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（沙姆穆¯娅鄂）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂），还有其他人。
 
 ## 同名的人
 
@@ -59,3 +59,5 @@ Tāmāř（塔¯玛¯尔）穿着 **mèlèkh**（麦列赫）女儿们穿的长�
 — · תָּמָר
 
 叫这个名字的不止一个人；编号 8559 是他们共用的。
+
+Nature : personne

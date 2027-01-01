@@ -28,3 +28,5 @@ Filēmōn's slave, [[Onesimos|Onēsimos]], is with him. [[Shaʾul-de-Tarsos|Shā
 G5371 · Φιλήμων
 
 This name comes to us only from the Greek of the New Testament: Φιλήμων.
+
+Nature : personne

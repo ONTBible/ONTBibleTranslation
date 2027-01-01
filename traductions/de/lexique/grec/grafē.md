@@ -13,7 +13,7 @@ Ein Strich, den man zieht: Die (*grafē* / γραφή) ist zuerst eine Zeichnung
 
 ### Die Schriften
 
-Hier ist die Bedeutung enger geworden. Alle 49 Stellen meinen Schriften, die Autorität haben. In der Mehrzahl sind es die Schriften von [[Yisraʾel|Yisřāʾél]] insgesamt. In der Einzahl ist es meistens eine bestimmte Stelle. In [[Natsrat|Nātsəřath]] hat [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gerade aus [[Yeshaʿyahu|Yəshaʿyāhū]] vorgelesen, und er sagt: „*Heute hat sich diese* grafē *vor euren Ohren erfüllt*“ (*Lukas* 4:21).
+Hier ist die Bedeutung enger geworden. Alle 49 Stellen meinen Schriften, die Autorität haben. In der Mehrzahl sind es die Schriften von [[Yisraʾel|YisřāʾÉl]] insgesamt. In der Einzahl ist es meistens eine bestimmte Stelle. In [[Natsrat|Nātsəřath]] hat [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gerade aus [[Yeshaʿyahu|YəshaʿYāhū]] vorgelesen, und er sagt: „*Heute hat sich diese* grafē *vor euren Ohren erfüllt*“ (*Lukas* 4:21).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt mit diesem Wort an fünf von zwölf verglichenen Stellen (*kəthāv* / כְּתָב | *grafē* / γραφή) wieder, das Geschriebene, und an dreien das Verb *kāthav*, schreiben. Feierlich ist an diesen Wörtern nichts: Sie meinen das, was geschrieben ist.
 

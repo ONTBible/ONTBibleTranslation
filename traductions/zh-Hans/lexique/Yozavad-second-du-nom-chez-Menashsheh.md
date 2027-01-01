@@ -13,7 +13,7 @@
 
 ## 七个人里的第五个
 
-在去 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）的路上，[[Menashsheh|Mənashshèh]]（默纳什榭°）有七位首领来投奔 [[Dawid|Dāwid]]（达¯威德）。这个 Yōzāvād（约¯扎¯瓦¯德）是第五个，在 [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]]（米¯桦¯埃勒）和 [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]]（艾˘利¯胡¯′）中间（*历代志上* 12:21 (12:20)）。[[Yozavad-premier-du-nom-chez-Menashsheh|第一个 Yōzāvād（约¯扎¯瓦¯德）]] 已经在第二位写过了。也许有人会以为是抄错了，把名字写了两遍。但是希伯来文本确实把两个都算在内，而且称他们全都是“*千人之首*”：每个人手下有一千人。
+在去 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）的路上，[[Menashsheh|Mənashshèh]]（默纳什榭°）有七位首领来投奔 [[Dawid|Dāwid]]（达¯威德）。这个 Yōzāvād（约¯扎¯瓦¯德）是第五个，在 [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl]]（米¯桦¯埃勒）和 [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]]（艾˘利¯胡¯′）中间（*历代志上* 12:21 (12:20)）。[[Yozavad-premier-du-nom-chez-Menashsheh|第一个 Yōzāvād（约¯扎¯瓦¯德）]] 已经在第二位写过了。也许有人会以为是抄错了，把名字写了两遍。但是希伯来文本确实把两个都算在内，而且称他们全都是“*千人之首*”：每个人手下有一千人。
 
 ## 同名的人
 
@@ -22,13 +22,13 @@
 - [[Yozavad-de-Gederah|Gədéřāh（葛代喇¯°）的 Yōzāvād（约¯扎¯瓦¯德）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（约¯扎¯瓦¯德），娶了外族女人的 Léwī（莱威¯）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（约¯扎¯瓦¯德），负责外面工作的人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（约¯扎¯瓦¯德），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（约¯扎¯瓦¯德），YoʾshiYYāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（约¯扎¯瓦¯德），Shimʿāth（席姆亚¯思）的儿子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（约¯扎¯瓦¯德），Yéshūaʿ（叶舒¯娅鄂）的儿子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（约¯扎¯瓦¯德），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（约¯扎¯瓦¯德），Mənashshèh（默纳什榭°）那里第一个叫这个名字的人]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（约¯扎¯瓦¯德），讲解 tōřāh（托¯喇¯°）的人]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（约¯扎¯瓦¯德），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（约¯扎¯瓦¯德），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · יוֹזָבָד
 
 叫这个名字的不止一个人；编号 3107 是他们共用的。
+
+Nature : personne

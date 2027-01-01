@@ -20,7 +20,7 @@ Après des jours sans manger, [[Shaʾul-de-Tarsos|Shāʾūl]] se lève : « *Ho
 
 ## Titos reste dans l'île
 
-Dans une lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle à [[Titos]] qu'il l'a laissé à Krētē. [[Titos]] doit finir ce qui manque et nommer des anciens dans chaque ville (*Tite* 1:5). La tâche est rude. La lettre cite un homme de l'île : « *Les gens de Krētē sont toujours menteurs, mauvaises bêtes, ventres paresseux* » (1:12).
+Dans une lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle à [[Titos]] qu'il l'a laissé à Krētē. [[Titos]] doit finir ce qui manque et nommer des anciens dans chaque ville (*Tite* 1:5). La tâche est rude. La lettre cite [[L-homme-de-Krete-que-cite-Shaʾul|un homme de l'île]] : « *Les gens de Krētē sont toujours menteurs, mauvaises bêtes, ventres paresseux* » (1:12).
 
 Des gens de Krētē étaient aussi à [[Yerushalayim|Yəřūshālayim]], le jour où chacun entendit parler sa propre langue (*Actes* 2:11).
 
@@ -37,3 +37,5 @@ C'est la Crète, la plus grande des îles grecques, longue de 260 kilomètres. D
 ## Source
 
 G2914 · Κρήτη
+
+Nature : lieu

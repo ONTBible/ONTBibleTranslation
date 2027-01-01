@@ -16,7 +16,7 @@
 
 ## El niño robado
 
-[[ʿAtalyah|ʿĂthalyāhū]] se entera de la muerte de su hijo, el **mèlèkh** de [[Yehudah|Yəhūdāh]]. Hace matar a toda la familia real y toma el poder.
+[[ʿAtalyah|ʿĂthalYāhū]] se entera de la muerte de su hijo, el **mèlèkh** de [[Yehudah|Yəhūdāh]]. Hace matar a toda la familia real y toma el poder.
 
 Yəhōshèvaʿ es la hermana del **mèlèkh** muerto. En medio de la matanza, toma a un niño pequeño, [[Yoʾash|Yōʾāsh]], y lo esconde con su nodriza en la habitación de las camas (*2 Reyes* 11:2). ==El niño permanece escondido seis años en la casa de **YHWH**.==
 
@@ -24,9 +24,9 @@ Yəhōshèvaʿ es la hermana del **mèlèkh** muerto. En medio de la matanza, to
 
 ## Ver también
 
-Sus padres: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], su padre, y [[ʿAtalyah|ʿĂthalyāhū]], su madre.
+Sus padres: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], su padre, y [[ʿAtalyah|ʿĂthalYāhū]], su madre.
 
-Su hermano: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāhū]].
+Su hermano: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāhū]].
 
 Su **ʾīsh**: [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 
@@ -38,3 +38,5 @@ Su **ʾīsh**: [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 ## Source
 
 3089 · יְהוֹשֶׁבַע
+
+Nature : personne

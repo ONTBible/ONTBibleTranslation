@@ -20,7 +20,7 @@ Ein Mann lebt zwischen den Gräbern, und „*selbst mit einer* halusei *konnte i
 
 ### Die Kette von [[Shaʾul-de-Tarsos|Shāʾūl]]
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] trägt eine in [[Rome|Rōmē]], und er spricht davon zu den [[Ioudaioi|Yəhūdīm]], die ihn besuchen: „*Wegen der Hoffnung von* [[Yisraʾel|Yisřāʾél]] *trage ich diese* halusin“ (*Apostelgeschichte* 28:20). Der Epheserbrief sagt, er sei „*Botschafter in einer* halusei“ (*Epheser* 6:20). Der zweite Brief an [[Timoteos|Timotheos]] bittet um Erbarmen für das Haus von [[Onesiforos|Onēsiforos]]: „*Er hat sich meiner* halusin *nicht geschämt*“ (*2. Timotheus* 1:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] trägt eine in [[Rome|Rōmē]], und er spricht davon zu den [[Ioudaioi|Yəhūdīm]], die ihn besuchen: „*Wegen der Hoffnung von* [[Yisraʾel|YisřāʾÉl]] *trage ich diese* halusin“ (*Apostelgeschichte* 28:20). Der Epheserbrief sagt, er sei „*Botschafter in einer* halusei“ (*Epheser* 6:20). Der zweite Brief an [[Timoteos|Timotheos]] bittet um Erbarmen für das Haus von [[Onesiforos|Onēsiforos]]: „*Er hat sich meiner* halusin *nicht geschämt*“ (*2. Timotheus* 1:16).
 
 ### Die Kette des Drachen
 

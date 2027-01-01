@@ -14,15 +14,15 @@
 
 ## Schreiber des Königs
 
-ʾĔlīḥořèf und sein Bruder [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] sind die beiden Schreiber von [[Shelomoh|Shəlomoh]] (*1. Könige* 4:3). [[Dawid|Dāwid]] hatte nur einen. Das Reich war gewachsen, und es gab wohl mehr zu schreiben.
+ʾĔlīḥořèf und sein Bruder [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]] sind die beiden Schreiber von [[Shelomoh|Shəlomoh]] (*1. Könige* 4:3). [[Dawid|Dāwid]] hatte nur einen. Das Reich war gewachsen, und es gab wohl mehr zu schreiben.
 
-Sie sind „*Söhne von [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*“. Das ist wahrscheinlich ein anderer Name für [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], den Schreiber von [[Dawid|Dāwid]]. Der Vers nennt neben ihnen [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], der die Erinnerung an die Angelegenheiten des Königs bewahren soll. Er diente schon unter [[Dawid|Dāwid]].
+Sie sind „*Söhne von [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*“. Das ist wahrscheinlich ein anderer Name für [[Serayah-le-secretaire-de-Dawid|SəřāYāh]], den Schreiber von [[Dawid|Dāwid]]. Der Vers nennt neben ihnen [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], der die Erinnerung an die Angelegenheiten des Königs bewahren soll. Er diente schon unter [[Dawid|Dāwid]].
 
 ## Siehe auch
 
-Das Haus: [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], der Vater.
+Das Haus: [[Serayah-le-secretaire-de-Dawid|SəřāYāh]], der Vater.
 
-Der Bruder: [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
+Der Bruder: [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Der Bruder: [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

@@ -23,9 +23,9 @@ En las cartas, la palabra anda cerca de «esconder», «desvelar», «dar a cono
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] anuncia del mismo modo: «*Miren, les digo un* mustērion: *no todos nos dormiremos, pero todos seremos cambiados*» (*1 Corintios* 15:51). Lo dice, y ahí mismo lo cuenta.
 
-### El *řāz* de [[Daniyyeʾl|Dāniyyéʾl]]
+### El *řāz* de [[Daniyyeʾl|DāniyyÉʾl]]
 
-En arameo, el libro de [[Daniyyeʾl|Dāniyyéʾl]] llama *řāz* al secreto del sueño del rey. El griego pone ahí *mustērion*. Los sabios de [[Bavel|Bāvèl]] no pueden decirlo, «*pero hay en los* **shāmayim** *un* **ʾĔlohīm** *que revela los* řāzīn» (*Daniel* 2:28).
+En arameo, el libro de [[Daniyyeʾl|DāniyyÉʾl]] llama *řāz* al secreto del sueño del rey. El griego pone ahí *mustērion*. Los sabios de [[Bavel|Bāvèl]] no pueden decirlo, «*pero hay en los* **shāmayim** *un* **ʾĔlohīm** *que revela los* řāzīn» (*Daniel* 2:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice a sus discípulos: «*A ustedes se les ha dado el* mustērion *del reinado de* **ʾĔlohīm**» (*Marcos* 4:11).
 

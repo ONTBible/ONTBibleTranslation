@@ -18,7 +18,7 @@
 
 The Septuagint, the Greek translation of the Hebrew Bible, gave this verb to (*pālal* / פָּלַל | *proseukhomai* / προσεύχομαι), “to pray”, in 34 of the 39 uses compared. It is the verb of [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], who has no child: “*bitter of* **nèfèsh**, *she prayed to* **YHWH**, *and to weep, she wept*” (*1 Samuel* 1:10).
 
-From the same verb Hebrew draws the noun for prayer, *təfillāh*. Greek does the same with *proseukhē*. The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] puts the two together to speak of [[ʾEliyyahu|ʾÉliyyāhū]]: “proseukhē prosēuxato”, word for word “*with a prayer he prayed*” (*James* 5:17). To double a verb with its noun like this is ==a Hebrew way of adding weight==.
+From the same verb Hebrew draws the noun for prayer, *təfillāh*. Greek does the same with *proseukhē*. The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] puts the two together to speak of [[ʾEliyyahu|ʾÉliYYāhū]]: “proseukhē prosēuxato”, word for word “*with a prayer he prayed*” (*James* 5:17). To double a verb with its noun like this is ==a Hebrew way of adding weight==.
 
 ### Standing, kneeling, face to the ground
 

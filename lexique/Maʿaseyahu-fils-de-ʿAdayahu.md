@@ -1,4 +1,4 @@
-# Maʿăséyāhū, fils de ʿĂdāyāhū
+# MaʿăséYāhū, fils de ʿĂdāYāhū
 
 ## Prononciation
 
@@ -11,27 +11,27 @@
 
 ## Le **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de **YHWH** ».
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de **YHWH** ».
 
 ## Le jour de la couronne
 
-Maʿăséyāhū, fils de [[ʿAdayahu|ʿĂdāyāhū]], commande cent soldats. Avec quatre autres officiers, il se lie au **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1). Ils veulent faire régner [[Yoʾash|Yōʾāsh]], un garçon de sept ans caché au Temple.
+MaʿăséYāhū, fils de [[ʿAdayahu|ʿĂdāYāhū]], commande cent soldats. Avec quatre autres officiers, il se lie au **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1). Ils veulent faire régner [[Yoʾash|Yōʾāsh]], un garçon de sept ans caché au Temple.
 
 On fait sortir l'enfant. On lui met la couronne, on verse l'huile sur lui, et tous crient : « *Vive le **mèlèkh** !* » (*2 Chroniques* 23:11). À la fin, les chefs de cent descendent avec lui du Temple et l'installent sur le trône (*2 Chroniques* 23:20).
 
 ## Voir aussi
 
-Sa maison : [[ʿAdayahu|ʿĂdāyāhū]] son père.
+Sa maison : [[ʿAdayahu|ʿĂdāYāhū]] son père.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, chef de la ville de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, fils d'ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, fils de Shallum le gardien du seuil]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, joueur de harpe sous Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officier de ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, chef de la ville de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, fils d'ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, fils de Shallum le gardien du seuil]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, joueur de harpe sous Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officier de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Cinq autres personnes le portent.
 — · מַעֲשֵׂיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4641 est le leur à toutes.
+
+Nature : personne

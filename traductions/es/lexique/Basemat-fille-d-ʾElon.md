@@ -20,7 +20,7 @@ El versículo siguiente dice lo que eso causa en la casa: son «*una amargura*»
 
 ## Dos listas que no casan
 
-Diez capítulos más adelante, se nombra de nuevo a las mujeres de [[ʿEsaw|ʿÉsāw]]. La hija de [[ʾElon-le-Ḥitti|ʾÉlon]] se llama entonces [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Génesis* 36:2). Hay, sí, una [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], pero es hija de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 36:3). Y a esa, otro pasaje la llama [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Génesis* 28:9).
+Diez capítulos más adelante, se nombra de nuevo a las mujeres de [[ʿEsaw|ʿÉsāw]]. La hija de [[ʾElon-le-Ḥitti|ʾÉlon]] se llama entonces [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Génesis* 36:2). Hay, sí, una [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], pero es hija de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 36:3). Y a esa, otro pasaje la llama [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Génesis* 28:9).
 
 Quizá la hija de [[ʾElon-le-Ḥitti|ʾÉlon]] llevaba dos nombres. O bien [[ʾElon-le-Ḥitti|ʾÉlon]] tenía dos hijas. O bien se guardaron uno al lado del otro dos recuerdos de la misma familia. El texto los deja así, sin hacerlos concordar.
 
@@ -48,3 +48,5 @@ Otra persona lo lleva.
 — · בָּשְׂמַת
 
 Varias personas llevan este nombre; el número 1315 es el de todas ellas.
+
+Nature : personne

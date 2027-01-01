@@ -13,7 +13,7 @@
 
 ## 人们本来会选的那一个
 
-**YHWH** 差 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）去，把油倒在 [[Yishai|Yishay]]（易沙伊）一个儿子的头上，那就是未来的 **mèlèkh**（麦列赫）。长子 ʾĔlīʾāv（艾˘利¯阿¯弗）头一个进来。他身材高大。[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）心想，就是他了。
+**YHWH** 差 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）去，把油倒在 [[Yishai|Yishay]]（易沙伊）一个儿子的头上，那就是未来的 **mèlèkh**（麦列赫）。长子 ʾĔlīʾāv（艾˘利¯阿¯弗）头一个进来。他身材高大。[[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）心想，就是他了。
 
 **YHWH** 拦住他：“*不要看他的外貌，也不要看他身材高，因为我没有选他*”。人看眼前的，**YHWH** 看 **lév**（莱弗），里面的（*撒母耳记上* 16:7）。最后选中的，是最小的那个。
 
@@ -31,7 +31,7 @@
 
 家人：父亲 [[Yishai|Yishay]]（易沙伊）。
 
-兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
 
 女儿：[[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]]（阿˘维¯海易勒）。
 
@@ -55,3 +55,5 @@
 — · אֱלִיאָב
 
 叫这个名字的不止一个人；编号 446 是他们共用的。
+
+Nature : personne

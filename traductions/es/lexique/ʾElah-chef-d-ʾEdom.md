@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · אֵלָה
 
 Varias personas llevan este nombre; el número 425 es el de todas ellas.
+
+Nature : personne

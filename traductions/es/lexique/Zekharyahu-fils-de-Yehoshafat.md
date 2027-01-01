@@ -1,4 +1,4 @@
-# Zəkhařyāhū, hijo de Yəhōshāfāt
+# ZəkhařYāhū, hijo de Yəhōshāfāt
 
 ## Pronunciación
 
@@ -12,34 +12,34 @@
 
 ## El **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de **YHWH**.
 
 ## El tercero de los seis hermanos
 
-Zəkhařyāhū es hijo de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Es el tercero en la lista de los que no reinarán (*2 Crónicas* 21:2). Su padre le da, como a los demás, regalos y ciudades rodeadas de muros.
+ZəkhařYāhū es hijo de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Es el tercero en la lista de los que no reinarán (*2 Crónicas* 21:2). Su padre le da, como a los demás, regalos y ciudades rodeadas de muros.
 
-[[Yoram-fils-de-Yehoshafat|Yəhōřām]], el primogénito, ya tiene el reino. Aun así hace matar a Zəkhařyāhū y a todos sus hermanos (*2 Crónicas* 21:4). ¿Tenía miedo de esos hermanos que tenían ciudades fuertes? El texto no da ninguna razón.
+[[Yoram-fils-de-Yehoshafat|Yəhōřām]], el primogénito, ya tiene el reino. Aun así hace matar a ZəkhařYāhū y a todos sus hermanos (*2 Crónicas* 21:4). ¿Tenía miedo de esos hermanos que tenían ciudades fuertes? El texto no da ninguna razón.
 
 ## Ver también
 
 Su casa: [[Yehoshafat|Yəhōshāfāt]], su padre.
 
-Sus hermanos: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]], [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]] y [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Sus hermanos: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]], [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]] y [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## El mismo nombre
 
 Otras diez personas lo llevan.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, en tiempos de ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, jefe del Templo bajo Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendiente de ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, hijo de Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, hijo de Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, hijo de Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, hijo de Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, hijo de Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, padre de Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, en tiempos de ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, jefe del Templo bajo YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendiente de ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, hijo de BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, hijo de MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, hijo de YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, hijo de YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, hijo de Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, padre de Yiddō]]
 
 ## Cómo lo sabemos
 
@@ -53,3 +53,5 @@ Otras diez personas lo llevan.
 — · זְכַרְיָהוּ
 
 Varias personas llevan este nombre; el número 2148 es el de todas ellas.
+
+Nature : personne

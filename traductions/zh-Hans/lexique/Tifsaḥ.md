@@ -35,3 +35,5 @@
 ## Source
 
 8607 · תִּפְסַח
+
+Nature : lieu

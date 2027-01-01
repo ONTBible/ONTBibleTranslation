@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-This **nāvīʾ** bears the name of the first **mèlèkh** of [[Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]] son of [[Qīsh]] (*Shāʾūl* / שָׁאוּל): the passive participle of (*shāʾal* / שָׁאַל), to ask — ==the one asked for==.
+This **nāvīʾ** bears the name of the first **mèlèkh** of [[YisřāʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]] son of [[Qīsh]] (*Shāʾūl* / שָׁאוּל): the passive participle of (*shāʾal* / שָׁאַל), to ask — ==the one asked for==.
 
 And it is ==the same **shém**==, in the same tribe. He says twice that he is from the tribe of [[Binyāmin]] (*Romans* 11:1; *Philippians* 3:5), and the second time he adds: “*a Hebrew born of Hebrews*”. ==He bears the name of the **mèlèkh**, in the tribe of the **mèlèkh**.==
 
@@ -20,7 +20,7 @@ The letters שאול, without their vowels, are also those of **Shəʾōl**. Onl
 
 ## The man from Tarsos
 
-He is born at [[Tarsos|Tarsos]] (Tarsus), in [[Kilikia|Kilikia]] (Cilicia), and grows up in [[Yerushalayim|Yəřūshālayim]], “*at the feet of* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]” (*Acts of the Apostles* 22:3). Arrested in the Temple, he says where he comes from: “*I am a man who is* yəhūdī, *from* [[Tarsos]] *in* [[Kilikia]], *citizen of a city that is not without renown*” (*Acts of the Apostles* 21:39).
+He is born at [[Tarsos|Tarsos]] (Tarsus), in [[Kilikia|Kilikia]] (Cilicia), and grows up in [[Yerushalayim|Yəřūshālayim]], “*at the feet of* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]” (*Acts of the Apostles* 22:3). Arrested in the Temple, he says where he comes from: “*I am a man who is* yəhūdī, *from* [[Tarsos]] *in* [[Kilikia]], *citizen of a city that is not without renown*” (*Acts of the Apostles* 21:39).
 
 The story brings him in silently. Men are stoning [[Stefanos|Stefanos]] (Stephen) outside the city, and the witnesses lay their clothes “*at the feet of a young man called* Saulos” (*Acts of the Apostles* 7:58). Then he goes into the houses and drags out those of the **qāhāl**, men and women (*Acts of the Apostles* 8:3).
 
@@ -30,9 +30,9 @@ He asks the **kohén gādōl** for letters to the synagogues of [[Dammeseq|Damm�
 
 He gets up with his eyes open, and sees nothing. He is led by the hand to the city, where he stays three days without seeing, without eating or drinking (*Acts of the Apostles* 9:8-9).
 
-In the city, a man named [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] is ordered to go and find him. He hesitates: he knows what this man has come to do. The voice answers: “*go, for he is for me a chosen **kəlī***” (*Acts of the Apostles* 9:15) — (*kəlī* / כְּלִי | *skeuos* / σκεῦος), the word by which the Septuagint renders **kəlī** nine times out of ten. He is chosen to carry this name before the **gōyim**, before kings, and before the sons of [[Yisraʾel|Yisřāʾél]].
+In the city, a man named [[Ḥananyah-de-Dammaseq|ḤănanYāh]] is ordered to go and find him. He hesitates: he knows what this man has come to do. The voice answers: “*go, for he is for me a chosen **kəlī***” (*Acts of the Apostles* 9:15) — (*kəlī* / כְּלִי | *skeuos* / σκεῦος), the word by which the Septuagint renders **kəlī** nine times out of ten. He is chosen to carry this name before the **gōyim**, before kings, and before the sons of [[Yisraʾel|YisřāʾÉl]].
 
-[[Ḥananyah-de-Dammaseq|Ḥănanyāh]] goes in, lays his hands on him, and he too calls him by the Hebrew form: “*Shāʾūl, brother*” (*Acts of the Apostles* 9:17). ==The first two mouths that speak to him say his name in Hebrew.==
+[[Ḥananyah-de-Dammaseq|ḤănanYāh]] goes in, lays his hands on him, and he too calls him by the Hebrew form: “*Shāʾūl, brother*” (*Acts of the Apostles* 9:17). ==The first two mouths that speak to him say his name in Hebrew.==
 
 ## Saulos, who is also Paulos
 
@@ -46,19 +46,19 @@ From then on, the story calls him *Paulos* (Paul), and that is how he signs his 
 
 The verb is *aforizein* (ἀφορίζειν): to separate, to set apart for an office. He uses it himself to say what he is — “*set apart for the* bəsōřāh” (*Romans* 1:1) — and to say when it began: “*the one who set me apart from my mother's womb, and called me*” (*Galatians* 1:15).
 
-These words are not new. *Ek koilias mētros mou*, “from my mother's womb”, and the verb *kalein*, to call: it is the Greek of the Septuagint, word for word, when the servant speaks whom **YHWH** “*called from the womb*” (*Isaiah* 49:1). This servant is made “*light of the* **gōyim**” (49:6), and Shāʾūl takes this verse for himself and for [[Barnabas|Barnabas]] (*Acts of the Apostles* 13:47). Another call resembles it, that of [[Yirmeyahu|Yiřməyāhū]]: “*before you came out of the womb, I consecrated you;* **nāvīʾ** *for the* **gōyim**, *I set you*” (*Jeremiah* 1:5). The call in *Galatians* goes toward the same people: he is called to carry the news ==among the **gōyim**== (*Galatians* 1:16), and the Greek verb is that of the **məvasséř**.
+These words are not new. *Ek koilias mētros mou*, “from my mother's womb”, and the verb *kalein*, to call: it is the Greek of the Septuagint, word for word, when the servant speaks whom **YHWH** “*called from the womb*” (*Isaiah* 49:1). This servant is made “*light of the* **gōyim**” (49:6), and Shāʾūl takes this verse for himself and for [[Barnabas|Barnabas]] (*Acts of the Apostles* 13:47). Another call resembles it, that of [[Yirmeyahu|YiřməYāhū]]: “*before you came out of the womb, I consecrated you;* **nāvīʾ** *for the* **gōyim**, *I set you*” (*Jeremiah* 1:5). The call in *Galatians* goes toward the same people: he is called to carry the news ==among the **gōyim**== (*Galatians* 1:16), and the Greek verb is that of the **məvasséř**.
 
-The story tells of this call three times. The third time, the voice speaks as it spoke to the **nəvīʾīm** (*Acts of the Apostles* 26:16-18). “*Get up, and stand on your feet*”: that is what [[Yeḥezqeʾl|Yəḥèzqéʾl]] hears (*Ezekiel* 2:1). “*I will deliver you… to them I send you*”: that is the promise made to [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 1:7-8). “*To open their eyes*”: that is the servant's task (*Isaiah* 42:7).
+The story tells of this call three times. The third time, the voice speaks as it spoke to the **nəvīʾīm** (*Acts of the Apostles* 26:16-18). “*Get up, and stand on your feet*”: that is what [[Yeḥezqeʾl|YəḥèzqÉʾl]] hears (*Ezekiel* 2:1). “*I will deliver you… to them I send you*”: that is the promise made to [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 1:7-8). “*To open their eyes*”: that is the servant's task (*Isaiah* 42:7).
 
 And the first scene the story tells of his sending is a **mishpāt**. On [[Kupros|Kupros]], filled with the **Řūaḥ ha-Qodèsh**, he turns to a magician whom the text calls (*pseudoprofētēs* / ψευδοπροφήτης), a false **nāvīʾ**, and tells him: “*the hand of the Lord is upon you*”. The man goes blind, and looks around him for someone to lead him by the hand (*Acts of the Apostles* 13:6-11). The Greek uses the same word as for him, on the road to [[Dammeseq|Dammèsèq]] (*Acts of the Apostles* 9:8). The text does not comment.
 
-The story also gives him visions at night (*Acts of the Apostles* 16:9; 18:9), and in one of them the voice tells him what it told [[Yirmeyahu|Yiřməyāhū]]: “*do not be afraid… for I am with you*” (*Acts of the Apostles* 18:9-10; *Jeremiah* 1:8). He himself speaks of “*visions and unveilings of the Lord*” (*2 Corinthians* 12:1).
+The story also gives him visions at night (*Acts of the Apostles* 16:9; 18:9), and in one of them the voice tells him what it told [[Yirmeyahu|YiřməYāhū]]: “*do not be afraid… for I am with you*” (*Acts of the Apostles* 18:9-10; *Jeremiah* 1:8). He himself speaks of “*visions and unveilings of the Lord*” (*2 Corinthians* 12:1).
 
-==The shālīaḥ is one of the faces of this office, not another office.== At the head of his letters he calls himself “*called* apostolos” (*Romans* 1:1), and the ONT renders the word as (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος). It never writes “apostle”: the Hebrew word says nothing about the rank of the one who bears it, only that he was sent, and by whom. The Greek lists those who are sent, then the **nəvīʾīm**, as two charges (*1 Corinthians* 12:28). Hebrew calls the **nəvīʾīm** with the verb of sending, *shālaḥ*: “*whom shall I send?*” (*Isaiah* 6:8). The **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] says of himself that he is *shālūaḥ*, “sent” (*1 Kings* 14:6), and an ancient manuscript of the Septuagint writes *apostolos* there. Shāʾūl is counted among the **nəvīʾīm**, then sent, in the same scene (*Acts of the Apostles* 13:1-4). In this man, several of its faces can be seen at once: the one who is sent, the **ḥozèh** who sees, the **məvasséř** who carries the news, the **mōřèh** who teaches — a whole year, at [[Antiokheia-de-Syrie|Antiokheia]] (*Acts of the Apostles* 11:26).
+==The shālīaḥ is one of the faces of this office, not another office.== At the head of his letters he calls himself “*called* apostolos” (*Romans* 1:1), and the ONT renders the word as (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος). It never writes “apostle”: the Hebrew word says nothing about the rank of the one who bears it, only that he was sent, and by whom. The Greek lists those who are sent, then the **nəvīʾīm**, as two charges (*1 Corinthians* 12:28). Hebrew calls the **nəvīʾīm** with the verb of sending, *shālaḥ*: “*whom shall I send?*” (*Isaiah* 6:8). The **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] says of himself that he is *shālūaḥ*, “sent” (*1 Kings* 14:6), and an ancient manuscript of the Septuagint writes *apostolos* there. Shāʾūl is counted among the **nəvīʾīm**, then sent, in the same scene (*Acts of the Apostles* 13:1-4). In this man, several of its faces can be seen at once: the one who is sent, the **ḥozèh** who sees, the **məvasséř** who carries the news, the **mōřèh** who teaches — a whole year, at [[Antiokheia-de-Syrie|Antiokheia]] (*Acts of the Apostles* 11:26).
 
 ## The man who names the mèlèkh
 
-It is in his mouth, and nowhere else in the Greek of the Bəřīth Ḥădāshāh, that the other [[Shaʾul-fils-de-Qish|Shāʾūl]] reappears. In a synagogue at [[Antiokheia-de-Pisidia|Antiokheia]] of [[Pisidia|Pisidia]], he tells the history of [[Yisřāʾél]], comes to the time when the people asked for a **mèlèkh**, and names him in full: “[[Shaʾul-fils-de-Qish|Shāʾūl]]*, son of [[Qish|Qīsh]], a man of the tribe of [[Binyamin|Binyāmin]]*”, forty years (*Acts of the Apostles* 13:21).
+It is in his mouth, and nowhere else in the Greek of the Bəřīth Ḥădāshāh, that the other [[Shaʾul-fils-de-Qish|Shāʾūl]] reappears. In a synagogue at [[Antiokheia-de-Pisidia|Antiokheia]] of [[Pisidia|Pisidia]], he tells the history of [[YisřāʾÉl]], comes to the time when the people asked for a **mèlèkh**, and names him in full: “[[Shaʾul-fils-de-Qish|Shāʾūl]]*, son of [[Qish|Qīsh]], a man of the tribe of [[Binyamin|Binyāmin]]*”, forty years (*Acts of the Apostles* 13:21).
 
 ==The man who bears the name of the **mèlèkh** names the **mèlèkh**.==
 
@@ -82,7 +82,7 @@ In (*Saoul* / Σαούλ) as in (*Saulos* / Σαῦλος), the Hebrew *sh* has 
 
 ## See also
 
-The same **shém**, in the same tribe: [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisřāʾél]], from [[Binyāmin]] like him — the one he names at [[Antiokheia-de-Pisidia|Antiokheia]].
+The same **shém**, in the same tribe: [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[YisřāʾÉl]], from [[Binyāmin]] like him — the one he names at [[Antiokheia-de-Pisidia|Antiokheia]].
 
 [[Dammeseq|Dammèsèq]], where he is stopped. [[Yerushalayim|Yəřūshālayim]], where he grew up. [[Kéfāʾ]] and [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], whom he goes to see in [[Yerushalayim|Yəřūshālayim]]. [[Shimʿon-appelé-Niger|Shimʿōn]] called Niger and [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], with whom he is counted at [[Antiokheia-de-Syrie|Antiokheia]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], whose voice stops him.
 
@@ -94,7 +94,7 @@ Four other people bear it.
 
 - [[Shaʾul-fils-de-Qish|Shāʾūl, son of Qīsh]]
 - [[Shaʾul-fils-de-Shimʿon|Shāʾūl, son of Shimʿōn]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, son of ʿUzziyyāh]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, son of ʿUzziYYāh]]
 - [[Shaʾul-melekh-d-ʾEdom|Shāʾūl, mèlèkh of ʾĔdōm]]
 
 ## How we know this
@@ -113,3 +113,5 @@ G4569 · Σαῦλος
 G4549 · Σαούλ
 
 The Hebrew name has the number 7586, that of Shāʾūl, son of Qīsh. The man from Tarsos does not appear in any Hebrew verse; he comes to us only from the Greek, Σαῦλος and Σαούλ.
+
+Nature : personne

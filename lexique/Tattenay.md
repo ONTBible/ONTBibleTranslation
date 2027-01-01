@@ -34,3 +34,5 @@ Le rouleau est découvert à [[ʾAḥmetaʾ|ʾAḥməthāʾ]], au pays de [[Mada
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

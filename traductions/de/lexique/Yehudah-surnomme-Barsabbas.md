@@ -61,3 +61,5 @@ G2455 · Ἰούδας
 G923 · Βαρσαββᾶς
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

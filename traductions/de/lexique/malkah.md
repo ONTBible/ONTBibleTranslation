@@ -32,7 +32,7 @@ Im Hohelied steht das Wort in der Mehrzahl: „*Sechzig sind die* **məlākhōth
 
 ## Die Herrscherin, die nicht so genannt wird
 
-Eine Frau hat ganz allein auf dem Thron von [[Yehudah|Yəhūdāh]] gesessen: [[ʿAtalyah|ʿĂthalyāhū]]. Ihr Sohn ist tot. Sie lässt die königliche Familie umbringen, und sechs Jahre lang ist sie „molèkhèth, *herrschend, über das Land*“ (2. Könige 11:1-3).
+Eine Frau hat ganz allein auf dem Thron von [[Yehudah|Yəhūdāh]] gesessen: [[ʿAtalyah|ʿĂthalYāhū]]. Ihr Sohn ist tot. Sie lässt die königliche Familie umbringen, und sechs Jahre lang ist sie „molèkhèth, *herrschend, über das Land*“ (2. Könige 11:1-3).
 
 Fünfzehnmal fällt ihr Name in den Erzählungen. ==**Malkāh** heißt sie dort kein einziges Mal.== Das Verb bekommt sie, den Titel nicht. Warum, sagt der Text nicht. Vielleicht galt sie ihm nicht als rechtmäßig.
 
@@ -56,13 +56,13 @@ Die *gəvīřāh* hat einen richtigen Rang. König [[ʾAsaʾ|ʾĀsāʾ]] nimmt i
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 35-mal: achtmal für Shəvāʾ, fünfundzwanzigmal in Ester, zweimal im Hohelied, keinmal in der *Tōřāh*. Der Name von ʿĂthalyāhū wurde im zweiten Buch der Könige und in der zweiten Chronik verfolgt.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 35-mal: achtmal für Shəvāʾ, fünfundzwanzigmal in Ester, zweimal im Hohelied, keinmal in der *Tōřāh*. Der Name von ʿĂthalYāhū wurde im zweiten Buch der Könige und in der zweiten Chronik verfolgt.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern מַלְכָּה, גְּבֶרֶת und גְּבִירָה: die herrschende Königin und die königliche Ehefrau; die Herrin; die hohe Frau und die Mutter des Königs.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort מַלְכָּה: die weibliche Form von *mèlèkh*.
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

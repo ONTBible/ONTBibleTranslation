@@ -44,3 +44,5 @@ Zāvād（扎¯瓦¯德）是 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫�
 — · זָבָד
 
 叫这个名字的不止一个人；编号 2066 是他们共用的。
+
+Nature : personne

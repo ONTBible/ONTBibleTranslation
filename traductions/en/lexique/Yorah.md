@@ -24,3 +24,5 @@ One hundred and twelve men of this family come back from [[Bavel|Bāvèl]]. *Ezr
 ## Source
 
 3139 · יוֹרָה
+
+Nature : personne

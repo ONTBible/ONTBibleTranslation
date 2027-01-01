@@ -1,4 +1,4 @@
-# Dāniyyéʾl, nach Bāvèl verbannt
+# DāniyyÉʾl, nach Bāvèl verbannt
 
 ## Aussprache
 
@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Dāniyyéʾl* / דָּנִיֵּאל) — *dīn* (דִּין), ==richten, Recht verschaffen==, und **ʾÉl**. Zwei Lesarten, und das Hebräische entscheidet nicht zwischen ihnen. Das *-i-* in der Mitte kann „mein“ bedeuten: ==**ʾÉl** ist mein Richter==. Es kann auch nur ein Bindevokal sein: ==**ʾÉl** hat gerichtet==.
+(*DāniyyÉʾl* / דָּנִיֵּאל) — *dīn* (דִּין), ==richten, Recht verschaffen==, und **ʾÉl**. Zwei Lesarten, und das Hebräische entscheidet nicht zwischen ihnen. Das *-i-* in der Mitte kann „mein“ bedeuten: ==**ʾÉl** ist mein Richter==. Es kann auch nur ein Bindevokal sein: ==**ʾÉl** hat gerichtet==.
 
 Es ist die Wurzel von [[Dan-fils-de-Yaʿaqov|Dān]], den [[Řāḥél]] so nennt und dabei sagt: *dānannī ʾĔlohīm* — „**ʾĔlohīm** hat mir Recht verschafft“ (*Genesis* 30:6). Dasselbe Verb, ==mit dem Namen dessen, der richtet==, am Ende.
 
@@ -17,7 +17,7 @@ Es ist die Wurzel von [[Dan-fils-de-Yaʿaqov|Dān]], den [[Řāḥél]] so nennt
 
 Er ist aus [[Yehudah|Yəhūdāh]], ==aus dem Samen der **məlūkhāh**== oder der großen Häuser, und wird noch jung nach [[Bāvèl]] gebracht (*Daniel* 1:3-6). Das Oberhaupt der Eunuchen gibt ihm sofort einen anderen Namen: *Bélətshaʾttsař* (בֵּלְטְשַׁאצַּר), einen babylonischen Namen (*Daniel* 1:7). Sein Anteil ist ihm schon zugewiesen: Brot und Wein vom Tisch des Königs (1:5). ==Das Reich ernährt ihn, und es gibt ihm den Namen.==
 
-Und da fällt er seine erste Entscheidung, in seinem **lév** — ==dem Ort, an dem man entscheidet==: *wa-yāsèm Dāniyyéʾl ʿal-libbō*, „er legte es auf seinen **lév**, sich nicht unrein zu machen“ (*Daniel* 1:8). Seinen Namen hat man geändert. Seinen Tisch wird man nicht ändern.
+Und da fällt er seine erste Entscheidung, in seinem **lév** — ==dem Ort, an dem man entscheidet==: *wa-yāsèm DāniyyÉʾl ʿal-libbō*, „er legte es auf seinen **lév**, sich nicht unrein zu machen“ (*Daniel* 1:8). Seinen Namen hat man geändert. Seinen Tisch wird man nicht ändern.
 
 ## Der verstand, und der nicht mehr versteht
 
@@ -27,37 +27,37 @@ Am Ende, am Ufer des Flusses, hört er die letzten Worte und sagt: *shāmaʿtī 
 
 ## Was er sieht
 
-Er liest in den Büchern von den ==siebzig Jahren==, die [[Yirmeyahu|Yiřməyāhū]] angekündigt hat, und er betet (*Daniel* 9:2). Dreimal am Tag, die Fenster offen in Richtung [[Yerushalayim|Yəřūshālayim]] (*Daniel* 6:11 (6:10)). Er verbringt eine Nacht in der Löwengrube.
+Er liest in den Büchern von den ==siebzig Jahren==, die [[Yirmeyahu|YiřməYāhū]] angekündigt hat, und er betet (*Daniel* 9:2). Dreimal am Tag, die Fenster offen in Richtung [[Yerushalayim|Yəřūshālayim]] (*Daniel* 6:11 (6:10)). Er verbringt eine Nacht in der Löwengrube.
 
-Und die Gesandten kommen mit ihrem Namen zu ihm. [[Gavřīʾél]] erklärt ihm die Vision (*Daniel* 8:16), dann kommt er wieder, ==zur Stunde der **minḥāh** des Abends==, während er noch betet (*Daniel* 9:21). Ein anderer spricht zu ihm von ==[[Mīkhāʾél]], einem der ersten **sāřīm**==, und vom **sař** von [[Pāřas]], der ihm einundzwanzig Tage lang widerstanden hat (*Daniel* 10:13).
+Und die Gesandten kommen mit ihrem Namen zu ihm. [[GavřīʾÉl]] erklärt ihm die Vision (*Daniel* 8:16), dann kommt er wieder, ==zur Stunde der **minḥāh** des Abends==, während er noch betet (*Daniel* 9:21). Ein anderer spricht zu ihm von ==[[MīkhāʾÉl]], einem der ersten **sāřīm**==, und vom **sař** von [[Pāřas]], der ihm einundzwanzig Tage lang widerstanden hat (*Daniel* 10:13).
 
 ## Das Buch, das seinen Namen trägt
 
-*Dāniyyéʾl*, das die ONT zu den **Nistāřōth** zählt: was von seinem Aufbau her verhüllt ist. Ein erzählendes Tor — die Kapitel 1 bis 6, der Hof, die Löwen —, dann die Visionen. Ein Teil des Buches ist auf Aramäisch geschrieben. Die Bəsōřōth nennen ihn ==den **nāvīʾ**==: „*Dāniyyéʾl, der* **nāvīʾ**“ (*Matthäus* 24:15). Auch der Geschichtsschreiber Josephus zählt ihn zu den **nəvīʾīm**. Der Talmud wird später sagen, dass er ein Weiser war und kein **nāvīʾ**.
+*DāniyyÉʾl*, das die ONT zu den **Nistāřōth** zählt: was von seinem Aufbau her verhüllt ist. Ein erzählendes Tor — die Kapitel 1 bis 6, der Hof, die Löwen —, dann die Visionen. Ein Teil des Buches ist auf Aramäisch geschrieben. Die Bəsōřōth nennen ihn ==den **nāvīʾ**==: „*DāniyyÉʾl, der* **nāvīʾ**“ (*Matthäus* 24:15). Auch der Geschichtsschreiber Josephus zählt ihn zu den **nəvīʾīm**. Der Talmud wird später sagen, dass er ein Weiser war und kein **nāvīʾ**.
 
 ## Vielleicht ein anderer Danʾel
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] nennt drei Gerechte: [[Noaḥ]], *Danʾel* und [[ʾIyyōv]] (*Ezechiel* 14:14). Und zum König von [[Tsoř]] sagt er, dieser sei ==weiser als Danʾel== (*Ezechiel* 28:3). Der hebräische Text schreibt ihn ohne das Jod: דנאל.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] nennt drei Gerechte: [[Noaḥ]], *Danʾel* und [[ʾIyyōv]] (*Ezechiel* 14:14). Und zum König von [[Tsoř]] sagt er, dieser sei ==weiser als Danʾel== (*Ezechiel* 28:3). Der hebräische Text schreibt ihn ohne das Jod: דנאל.
 
-Zwei Lesarten. ==Es ist unser Dāniyyéʾl==, ein Zeitgenosse von [[Yeḥezqeʾl|Yəḥèzqéʾl]], im Exil schon bekannt. Oder ==es ist ein älterer Gerechter==, eingereiht neben zwei Männer aus der Zeit vor [[Yisřāʾél]]: Die Tafeln von Ugarit erzählen von einem *Dnil*, der der Witwe und dem Waisenkind Recht verschafft; und das *Yōvəlīm* macht einen Danʾel zum Schwiegervater von [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubiläen* 4:20). ==Die ONT legt sich nicht fest.== Der Text tut es auch nicht.
+Zwei Lesarten. ==Es ist unser DāniyyÉʾl==, ein Zeitgenosse von [[Yeḥezqeʾl|YəḥèzqÉʾl]], im Exil schon bekannt. Oder ==es ist ein älterer Gerechter==, eingereiht neben zwei Männer aus der Zeit vor [[YisřāʾÉl]]: Die Tafeln von Ugarit erzählen von einem *Dnil*, der der Witwe und dem Waisenkind Recht verschafft; und das *Yōvəlīm* macht einen Danʾel zum Schwiegervater von [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubiläen* 4:20). ==Die ONT legt sich nicht fest.== Der Text tut es auch nicht.
 
 ## Weitere Namensträger
 
-Ein Sohn von [[Dāwid]], geboren von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1. Chronik* 3:1). Ein **kohén** aus dem Haus von [[ʾItamar|ʾĪthāmāř]], mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus dem Exil zurückgekehrt (*Esra* 8:2); auch zu den **kohănīm**, die die Verpflichtung besiegeln, zählt ein Dāniyyéʾl (*Nehemia* 10:7 (10:6)).
+Ein Sohn von [[Dāwid]], geboren von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1. Chronik* 3:1). Ein **kohén** aus dem Haus von [[ʾItamar|ʾĪthāmāř]], mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus dem Exil zurückgekehrt (*Esra* 8:2); auch zu den **kohănīm**, die die Verpflichtung besiegeln, zählt ein DāniyyÉʾl (*Nehemia* 10:7 (10:6)).
 
 ## Auf Griechisch
 
 *da-ni-ÄL* — betont wird *ÄL*.
 
-*Matthäus* 24:15 nennt ihn (*Daniēl* / Δανιήλ). Das *iyy* von (*Dāniyyéʾl* / דָּנִיֵּאל) schrumpft zu einem *i*. Das *ʾ*, das man schon vorher nicht hörte, wird nicht mehr geschrieben. Das Griechische fügt keine Endung an: Der Name endet noch immer auf *-l*. Aber **ʾÉl** und den Gedanken an das Richten hört man darin nicht mehr.
+*Matthäus* 24:15 nennt ihn (*Daniēl* / Δανιήλ). Das *iyy* von (*DāniyyÉʾl* / דָּנִיֵּאל) schrumpft zu einem *i*. Das *ʾ*, das man schon vorher nicht hörte, wird nicht mehr geschrieben. Das Griechische fügt keine Endung an: Der Name endet noch immer auf *-l*. Aber **ʾÉl** und den Gedanken an das Richten hört man darin nicht mehr.
 
 ## Siehe auch
 
-Die Gesandten, die zu ihm sprechen: [[Gavřīʾél]], [[Mīkhāʾél]].
+Die Gesandten, die zu ihm sprechen: [[GavřīʾÉl]], [[MīkhāʾÉl]].
 
 Die Reiche seiner Zeit: [[Bāvèl]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], [[Pāřas]], [[Dareyawesh-le-Madi|Dāřəyāwèsh]], [[Kōřèsh]].
 
-Seine Gefährten aus [[Yehudah|Yəhūdāh]]: [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] und die beiden anderen, die mit ihm neue Namen bekommen.
+Seine Gefährten aus [[Yehudah|Yəhūdāh]]: [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]] und die beiden anderen, die mit ihm neue Namen bekommen.
 
 Dieselbe Wurzel: [[Dan-fils-de-Yaʿaqov|Dān]].
 
@@ -65,7 +65,7 @@ Dieselbe Wurzel: [[Dan-fils-de-Yaʿaqov|Dān]].
 
 Eine weitere Person trägt ihn.
 
-- [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl aus der Familie von ʾĪthāmāř]]
+- [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl aus der Familie von ʾĪthāmāř]]
 
 ## Woher wir das wissen
 
@@ -83,3 +83,5 @@ G1158 · Δανιήλ
 Mehrere Personen tragen diesen Namen; die Nummer 1840 gehört ihnen allen.
 
 Die aramäischen Kapitel schreiben denselben Namen, und die Wörterbücher führen ihn unter der Nummer des Aramäischen, `1841`.
+
+Nature : personne

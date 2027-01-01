@@ -10,7 +10,7 @@
 
 En una moneda, una figura está acuñada en el metal. En un escudo, el escultor Feidias había tallado, según se cuenta, su propio rostro. El verbo (*entupoō* / ἐντυπόω) sirve para esos dos gestos: marcar una forma en una materia.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lo emplea para las tablas de [[Mosheh|Moshèh]]. Habla de un servicio «*de la muerte, en letras*, entetupōmenē *en piedras*», que sin embargo vino con tal **kāvōd** que los hijos de [[Yisraʾel|Yisřāʾél]] no podían fijar la vista en el rostro de [[Mosheh|Moshèh]] (*2 Corintios* 3:7). La frase anterior opone la letra, que mata, a la **Řūaḥ**, que hace vivir.
+[[Shaʾul-de-Tarsos|Shāʾūl]] lo emplea para las tablas de [[Mosheh|Moshèh]]. Habla de un servicio «*de la muerte, en letras*, entetupōmenē *en piedras*», que sin embargo vino con tal **kāvōd** que los hijos de [[Yisraʾel|YisřāʾÉl]] no podían fijar la vista en el rostro de [[Mosheh|Moshèh]] (*2 Corintios* 3:7). La frase anterior opone la letra, que mata, a la **Řūaḥ**, que hace vivir.
 
 ## Cómo lo sabemos
 

@@ -40,7 +40,7 @@ En tiempos de [[Dawid|Dāwid]], los ordenan en grupos para servir por turnos. La
 
 El jefe de esta rama, en tiempos de [[Dawid|Dāwid]], es [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]], hijo de [[ʾEvyatar|ʾÈvyāthāř]]. Cuando [[Shelomoh|Shəlomoh]] llega a ser **mèlèkh**, expulsa a [[ʾEvyatar|ʾÈvyāthāř]], que había apoyado a otro pretendiente (*1 Reyes* 2:27). La otra rama conserva entonces el primer lugar.
 
-La familia no desaparece. Siglos más tarde, cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trae de vuelta a un grupo de [[Bavel|Bāvèl]], un tal [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]] hace el camino con él. Está inscrito entre «*los hijos de ʾĪthāmāř*» (*Esdras* 8:2).
+La familia no desaparece. Siglos más tarde, cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trae de vuelta a un grupo de [[Bavel|Bāvèl]], un tal [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]] hace el camino con él. Está inscrito entre «*los hijos de ʾĪthāmāř*» (*Esdras* 8:2).
 
 ## Ver también
 
@@ -57,3 +57,5 @@ Sus hermanos: [[Nadav|Nādāv]], [[ʾAvihuʾ|ʾĂvīhūʾ]] y [[ʾElʿazar-fils-
 ## Source
 
 385 · אִיתָמָר
+
+Nature : personne

@@ -23,3 +23,5 @@ El texto no recoge ninguna respuesta de [[Yonah|Yōnāh]]. Después de eso, al c
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

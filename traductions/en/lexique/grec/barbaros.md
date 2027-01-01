@@ -17,7 +17,7 @@ So English “barbarian” misleads us, above all on [[Melite|Melitē]]. The *ba
 
 Elsewhere, “*To* [[Hellenes|Hellēnes]] *and to* barbarois” means to everyone (*Romans* 1:14).
 
-The Septuagint, the Greek translation of the Hebrew Bible, offers only two uses compared. In one of them, the Hebrew has *loʿéz*, a verb that means to mumble: this is the foreign people that [[Yisraʾel|Yisřāʾél]] comes out from (*Psalms* 114:1).
+The Septuagint, the Greek translation of the Hebrew Bible, offers only two uses compared. In one of them, the Hebrew has *loʿéz*, a verb that means to mumble: this is the foreign people that [[Yisraʾel|YisřāʾÉl]] comes out from (*Psalms* 114:1).
 
 ## How we know this
 

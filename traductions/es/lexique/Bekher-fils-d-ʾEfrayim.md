@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · בֶּכֶר
 
 Varias personas llevan este nombre; el número 1071 es el de todas ellas.
+
+Nature : personne

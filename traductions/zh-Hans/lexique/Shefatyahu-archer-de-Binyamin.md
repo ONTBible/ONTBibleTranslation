@@ -1,4 +1,4 @@
-# Shəfatyāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手
+# ShəfatYāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手
 
 ## 读音
 
@@ -11,20 +11,20 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəfatyāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“Yāhū 审判了”，他作出了裁决。*Yāhū* 是 **YHWH** 的简短形式。
+（*ShəfatYāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“Yāhū 审判了”，他作出了裁决。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 一个称号，两种读法
 
 这一节提到五个 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人，只有他带着称号（*历代志上* 12:6 (12:5)）。可是这个称号写是一个样，读是另一个样：*Ḥařīfī* 或 *Ḥařūfī*。这也许是一个家族的名字。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的人里，确实有“[[Ḥarif|Ḥāřīf]]（海¯哩¯夫）*的子孙*”（*尼希米记* 7:24）。
 
-Shəfatyāhū（舍法特雅¯胡¯）来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），同来的有 [[Shemaryahu|Shəmařyāhū]]（舍玛尔雅¯胡¯），名字就写在他前面。
+ShəfatYāhū（舍法特雅¯胡¯）来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），同来的有 [[Shemaryahu|ShəmařYāhū]]（舍玛尔雅¯胡¯），名字就写在他前面。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@ Shəfatyāhū（舍法特雅¯胡¯）来到 [[Tsiqlag|Tsīqəlag]]（齐¯客�
 — · שְׁפַטְיָהוּ
 
 叫这个名字的不止一个人；编号 8203 是他们共用的。
+
+Nature : personne

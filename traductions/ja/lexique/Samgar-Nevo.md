@@ -28,3 +28,5 @@ Samgař Nəvō（サㇺガㇽ・ネ˘ヴォー）は、打ち負かされた[[Ye
 ## Source
 
 5562 · סַמְגַּר נְבוֹ
+
+Nature : personne

@@ -36,3 +36,5 @@ El lugar vecino: [[Saleim]]. El que sumerge: [[Yoḥanan-fils-de-Zekharyah|Yō�
 ## Source
 
 G137 · Αἰνών
+
+Nature : lieu

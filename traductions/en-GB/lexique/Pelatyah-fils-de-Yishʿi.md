@@ -1,4 +1,4 @@
-# Pəlatyāh, son of Yishʿī
+# PəlatYāh, son of Yishʿī
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה). The name means “Yāh has delivered”, he has let someone escape from danger. *Yāh* is a short form of **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה). The name means “Yāh has delivered”, he has let someone escape from danger. *Yāh* is a short form of **YHWH**.
 
 ## The first of the four brothers
 
-Pəlatyāh is named first of the four sons of [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] who lead five hundred men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] towards the mountain of [[Seʿir|Séʿīř]] (*1 Chronicles* 4:42).
+PəlatYāh is named first of the four sons of [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] who lead five hundred men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] towards the mountain of [[Seʿir|Séʿīř]] (*1 Chronicles* 4:42).
 
 The next verse contains a word from the same family as his name. The troop strikes “*the rest of those of [[ʿAmaleq|ʿĂmāléq]] who had escaped*” (*1 Chronicles* 4:43). *Pəlétāh*, in Hebrew, is those who got away. This time, they do not escape.
 
@@ -21,14 +21,14 @@ The next verse contains a word from the same family as his name. The troop strik
 
 House: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], the father.
 
-Brothers: [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Brothers: [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh, leader of the people under Nəḥèmyāh]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh, son of Ḥănanyāh]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh, leader of the people under NəḥèmYāh]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh, son of ḤănanYāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · פְּלַטְיָה
 
 Several people bear this name; the number 6410 belongs to all of them.
+
+Nature : personne

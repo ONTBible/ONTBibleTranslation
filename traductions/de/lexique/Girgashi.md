@@ -44,3 +44,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater, [[Ḥām]], der Großvater. Die and
 1622 · גִּרְגָּשִׁי
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „der“: הַגִּרְגָּשִׁי, zum Beispiel in *Genesis* 10:16. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie genau so.
+
+Nature : peuple

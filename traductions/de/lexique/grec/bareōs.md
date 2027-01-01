@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Man kann Ohren haben und trotzdem nur mühsam hören. Das Adverb (*bareōs* / βαρέως) kommt von *barus*, „schwer“: schwerfällig, mit Mühe. Es steht zweimal, im selben Satz von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Denn der* **lév** *dieses Volkes ist dick geworden, und mit ihren Ohren haben sie* bareōs *gehört*“ (*Matthäus* 13:15).
+Man kann Ohren haben und trotzdem nur mühsam hören. Das Adverb (*bareōs* / βαρέως) kommt von *barus*, „schwer“: schwerfällig, mit Mühe. Es steht zweimal, im selben Satz von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Denn der* **lév** *dieses Volkes ist dick geworden, und mit ihren Ohren haben sie* bareōs *gehört*“ (*Matthäus* 13:15).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert ihn vor seinen Jüngern, die ihn fragen, warum er in Gleichnissen spricht. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert ihn in [[Rome|Rōmē]] vor [[Ioudaioi|Yəhūdīm]], die auseinandergehen, ohne sich einig zu sein (*Apostelgeschichte* 28:27).
 

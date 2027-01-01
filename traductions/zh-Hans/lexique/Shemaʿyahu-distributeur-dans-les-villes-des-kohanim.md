@@ -1,4 +1,4 @@
-# Shəmaʿyāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人
+# ShəmaʿYāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人
 
 ## 读音
 
@@ -12,20 +12,20 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”，来自 *shāmaʿ*，听见。Yāhū 是 **YHWH** 的简短形式。
+（*ShəmaʿYāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”，来自 *shāmaʿ*，听见。Yāhū 是 **YHWH** 的简短形式。
 
 ## 第四个名字
 
-在 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的时代，礼物一座城一座城地安排分发。负责的有六个人，Shəmaʿyāhū（舍玛鄂雅¯胡¯）是第四个，前面是 [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]]（蔼戴恩）、[[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]]（米恩雅¯米恩）和 [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]]（叶舒¯娅鄂；*历代志下* 31:15）。领东西的人，这一节称为“*他们的兄弟*”。所以他们自己大概也是 **kohănīm**（科哈˘尼¯姆）或 [[Lewi|Ləwiyyim]]（乐威伊易姆）。
+在 [[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）的时代，礼物一座城一座城地安排分发。负责的有六个人，ShəmaʿYāhū（舍玛鄂雅¯胡¯）是第四个，前面是 [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]]（蔼戴恩）、[[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]]（米恩雅¯米恩）和 [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]]（叶舒¯娅鄂；*历代志下* 31:15）。领东西的人，这一节称为“*他们的兄弟*”。所以他们自己大概也是 **kohănīm**（科哈˘尼¯姆）或 [[Lewi|Ləwiyyim]]（乐威伊易姆）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），ʾŪřiyyāhū（乌¯哩伊雅¯胡¯）的父亲]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Dəlāyāhū（得拉¯雅¯胡¯）的父亲]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），ʾŪřiYYāhū（乌¯哩伊雅¯胡¯）的父亲]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），DəlāYāhū（得拉¯雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 — · שְׁמַעְיָהוּ
 
 叫这个名字的不止一个人；编号 8098 是他们共用的。
+
+Nature : personne

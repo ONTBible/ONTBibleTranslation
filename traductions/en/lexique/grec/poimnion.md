@@ -14,7 +14,7 @@ Sheep or goats, a flock with someone to guard it is a (*poimnion* / ποίμνι
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] is speaking to the elders of [[Efesos]], whom he is leaving. He warns them that cruel wolves will come, “*who will not spare the* poimnion” (*Acts of the Apostles* 20:29).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, thirteen of the twenty-five uses compared stand for (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον), the flock, and eleven stand for (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), sheep and goats. [[Yeshaʿyahu|Yəshaʿyāhū]] already said of **YHWH**: “*like a* **řoʿèh**, *he will pasture his* ʿédèř” (*Isaiah* 40:11).
+In the Septuagint, the Greek translation of the Hebrew Bible, thirteen of the twenty-five uses compared stand for (*ʿédèř* / עֵדֶר | *poimnion* / ποίμνιον), the flock, and eleven stand for (*tsoʾn* / צֹאן | *poimnion* / ποίμνιον), sheep and goats. [[Yeshaʿyahu|YəshaʿYāhū]] already said of **YHWH**: “*like a* **řoʿèh**, *he will pasture his* ʿédèř” (*Isaiah* 40:11).
 
 ## How we know this
 

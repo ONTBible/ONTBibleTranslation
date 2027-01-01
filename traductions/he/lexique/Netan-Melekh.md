@@ -28,3 +28,5 @@
 ## Source
 
 5419 · נְתַן־מֶלֶךְ
+
+Nature : personne

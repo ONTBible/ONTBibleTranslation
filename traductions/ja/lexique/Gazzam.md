@@ -24,3 +24,5 @@ Gazzām（ガッザーㇺ）の子らは神殿で仕えます。[[Neqodaʾ-ancê
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

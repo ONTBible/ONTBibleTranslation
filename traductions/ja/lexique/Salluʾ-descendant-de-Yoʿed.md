@@ -26,7 +26,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ（サッル゚ーʾ）、Hōdawyāh（ホーダゥヤー）の孫]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ（サッル゚ーʾ）、HōdawYāh（ホーダゥヤー）の孫]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · סַלֻּא
 
 この名を持つ人は何人もいます。5543番は、その全員に共通の番号です。
+
+Nature : personne

@@ -29,7 +29,7 @@ L'ONT garde cette image. Celui qui se tient courbé ==ne se dresse pas pour déf
 - « *Les **ʿănāwīm** ajouteront en **YHWH** de la joie* » (*Ésaïe* 29:19).
 - « **YHWH** *m'a oint pour porter l'annonce aux **ʿănāwīm*** » (*Ésaïe* 61:1).
 
-Ce sont ceux que les puissants écartent du chemin (*Amos* 2:7). Et le roi qui vient, dit [[Yeshaʿyahu|Yəshaʿyāhū]], « *décidera avec droiture pour les **ʿănāwīm** de la terre* » (*Ésaïe* 11:4).
+Ce sont ceux que les puissants écartent du chemin (*Amos* 2:7). Et le roi qui vient, dit [[Yeshaʿyahu|YəshaʿYāhū]], « *décidera avec droiture pour les **ʿănāwīm** de la terre* » (*Ésaïe* 11:4).
 
 ## Pauvre ou humble ?
 
@@ -43,6 +43,10 @@ Le français choisit : d'un côté une misère, de l'autre une vertu. L'hébreu 
 
 **ʿānāh**, le verbe : courber. **ʿānī**, celui que l'on a courbé. **ʿŏnī**, la charge qui courbe. **ʿănāwāh**, cette manière de se tenir. **gāvah**, s'élever, le mouvement contraire.
 
+## Le pluriel
+
+Au pluriel : **ʿănāwīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 20 emplois, dont 11 dans les *Psaumes*. En *Nombres* 12:3, les consonnes sont ענו, et la marge demande de lire עָנָיו : la même prononciation, avec une lettre de plus.
@@ -52,7 +56,7 @@ Le français choisit : d'un côté une misère, de l'autre une vertu. L'hébreu 
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+ʿanaw · ʿanayw
 
 ## Source
 

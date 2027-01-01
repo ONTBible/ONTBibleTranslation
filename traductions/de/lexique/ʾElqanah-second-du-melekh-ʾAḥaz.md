@@ -39,3 +39,5 @@ Sieben weitere Personen tragen ihn.
 — · אֶלְקָנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 511 gehört ihnen allen.
+
+Nature : personne

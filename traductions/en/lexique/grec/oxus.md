@@ -13,7 +13,7 @@ A well-honed blade is (*oxus* / ὀξύς): it cuts. The word is also used of a 
 
 The book of Revelation uses it seven times, always for a blade: three times a sword, four times a sickle. The sword is not held in a hand. It comes out of a mouth: “*out of his mouth came a two-edged sword,* oxeia” (*Revelation* 1:16).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] already had this image: “*he made my mouth like a sharp sword*” (*Isaiah* 49:2). The Hebrew adjective is *ḥaddāh*, and the Septuagint, the Greek translation of the Hebrew Bible, puts *oxus* there. It does so in all three uses compared of this adjective.
+[[Yeshaʿyahu|YəshaʿYāhū]] already had this image: “*he made my mouth like a sharp sword*” (*Isaiah* 49:2). The Hebrew adjective is *ḥaddāh*, and the Septuagint, the Greek translation of the Hebrew Bible, puts *oxus* there. It does so in all three uses compared of this adjective.
 
 Speed appears only once, in a string of words from Scripture quoted by [[Shaʾul-de-Tarsos|Shāʾūl]]: “oxeis *are their feet to shed blood*” (*Romans* 3:15). In *Isaiah* 59:7, those feet run and hurry.
 

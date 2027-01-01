@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · מִיָּמִן
 
 Varias personas llevan este nombre; el número 4326 es el de todas ellas.
+
+Nature : personne

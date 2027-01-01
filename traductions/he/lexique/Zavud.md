@@ -32,3 +32,5 @@
 ## Source
 
 2071 · זָבוּד
+
+Nature : personne

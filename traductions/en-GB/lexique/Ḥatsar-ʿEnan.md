@@ -18,7 +18,7 @@
 
 **YHWH** describes to [[Mosheh|Moshèh]] the edges of the land of [[Kenaʿan|Kənaʿan]]. The northern line starts from the great sea and ends at Ḥătsař ʿÉnān. There it turns. The eastern line starts from the same point and goes down towards [[Shefam|Shəfām]] (*Numbers* 34:9-10). ==This place is the corner of the land.==
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]], in exile, sees this outline again in a vision. He puts the place on the border of [[Dammeseq|Dammèsèq]], on the side of [[Ḥamat|Ḥămāth]] (*Ezekiel* 48:1). Once, he writes the name a little differently, Ḥătsař ʿÉnōn (47:17).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]], in exile, sees this outline again in a vision. He puts the place on the border of [[Dammeseq|Dammèsèq]], on the side of [[Ḥamat|Ḥămāth]] (*Ezekiel* 48:1). Once, he writes the name a little differently, Ḥătsař ʿÉnōn (47:17).
 
 We do not know where it was.
 
@@ -30,3 +30,5 @@ We do not know where it was.
 ## Source
 
 2704 · חֲצַר עֵינָן
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 ## A morning on their feet
 
-Ḥashbaddānāh is one of the thirteen men placed around [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] when he reads the *tōřāh* to the people. He is on the left side, between [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] and [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh]] (*Nehemiah* 8:4).
+Ḥashbaddānāh is one of the thirteen men placed around [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] when he reads the *tōřāh* to the people. He is on the left side, between [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] and [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh]] (*Nehemiah* 8:4).
 
 The reading lasts a long time: “*from the light until the middle of the day*” (*Nehemiah* 8:3). Men and women listen. The thirteen stand near the reader, on the platform or beside it. The text does not say what they had to do.
 
@@ -28,3 +28,5 @@ The reading lasts a long time: “*from the light until the middle of the day*�
 ## Source
 
 2806 · חַשְׁבַּדָּנָה
+
+Nature : personne

@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אַסִּיר
 
 Mehrere Personen tragen diesen Namen; die Nummer 617 gehört ihnen allen.
+
+Nature : personne

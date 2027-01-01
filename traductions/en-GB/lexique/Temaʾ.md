@@ -12,15 +12,15 @@
 
 ## Water for the thirsty
 
-Témāʾ is the ninth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). His descendants live on the caravan route. [[ʾIyyov|ʾIyyōv]] speaks of travellers from Témāʾ who look for a torrent, and find it dry (*Job* 6:19).
+Témāʾ is the ninth son of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:15). His descendants live on the caravan route. [[ʾIyyov|ʾIyyōv]] speaks of travellers from Témāʾ who look for a torrent, and find it dry (*Job* 6:19).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] speaks to the “*inhabitants of the land of Témāʾ*”. People are fleeing from the sword. They are thirsty, and Témāʾ comes to meet them with water and bread (*Isaiah* 21:14-15).
+[[Yeshaʿyahu|YəshaʿYāhū]] speaks to the “*inhabitants of the land of Témāʾ*”. People are fleeing from the sword. They are thirsty, and Témāʾ comes to meet them with water and bread (*Isaiah* 21:14-15).
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|
 — · תֵּימָא
 
 The number 8485 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

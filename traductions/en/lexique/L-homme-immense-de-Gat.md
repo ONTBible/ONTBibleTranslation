@@ -8,7 +8,7 @@ He is a descendant of [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], the an
 
 ## He mocks, and he falls
 
-“*He insulted [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 21:21). The story says no more about him. His words are not reported.
+“*He insulted [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 21:21). The story says no more about him. His words are not reported.
 
 The man who kills him is called [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]], son of [[Shimʿah-fils-de-Yishay|Shimʿāh]], a brother of [[Dawid|Dāwid]]. So he is a nephew of the king. Years earlier, [[Dawid|Dāwid]] had faced [[Golyat|Golyāth]], who was also from [[Gat|Gath]].
 
@@ -21,3 +21,5 @@ The chapter ends with a count: these four “*fell by the hand of [[Dawid|Dāwid
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

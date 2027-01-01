@@ -13,7 +13,7 @@
 
 ## Celui qui sait compter et écrire
 
-Dans les réserves de la maison de Dieu arrivent du blé, du vin nouveau et de l'huile. Il faut les ranger, puis en donner à chacun sa part. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] met trois hommes à la tête de ce travail : un **kohén**, un scribe et un [[Lewi|Léwī]] (*Néhémie* 13:13).
+Dans les réserves de la maison de Dieu arrivent du blé, du vin nouveau et de l'huile. Il faut les ranger, puis en donner à chacun sa part. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] met trois hommes à la tête de ce travail : un **kohén**, un scribe et un [[Lewi|Léwī]] (*Néhémie* 13:13).
 
 Tsādōq est le scribe, l'homme de l'écriture. Le verset ne détaille pas sa tâche. Il dit seulement que tous ces gardiens étaient jugés dignes de confiance. Plusieurs autres Tsādōq vivent à la même époque. Rien ne dit s'il est l'un d'eux.
 
@@ -21,7 +21,7 @@ Tsādōq est le scribe, l'homme de l'écriture. Le verset ne détaille pas sa t�
 
 Sept autres personnes le portent.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, fils d'Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, fils de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, fils de ʾImméř]]
@@ -40,3 +40,5 @@ Sept autres personnes le portent.
 — · צָדוֹק
 
 Plusieurs personnes portent ce nom ; le numéro 6659 est le leur à toutes.
+
+Nature : personne

@@ -21,7 +21,7 @@ Dieser hier steht an der Spitze der drei Männer, die mit dem Weggang von [[Geva
 
 Das Haus: [[ʾEḥud|ʾÉḥūd]], vielleicht der Vater.
 
-Die Brüder: [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] und [[ʾAḥiḥud|ʾĂḥīḥud]].
+Die Brüder: [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] und [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · נַעֲמָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5283 gehört ihnen allen.
+
+Nature : personne

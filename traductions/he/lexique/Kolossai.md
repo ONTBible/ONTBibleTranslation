@@ -34,3 +34,5 @@
 ## Source
 
 G2857 · Κολοσσαί
+
+Nature : lieu

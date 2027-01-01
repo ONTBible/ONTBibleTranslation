@@ -30,3 +30,5 @@ Le premier roi était à [[Dinhavah|Dinhāvāh]], le deuxième de [[Botsrah|Bots
 ## Source
 
 8072 · שַׂמְלָה
+
+Nature : personne

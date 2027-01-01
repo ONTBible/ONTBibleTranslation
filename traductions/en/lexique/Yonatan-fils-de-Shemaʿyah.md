@@ -1,4 +1,4 @@
-# Yōnāthān, son of Shəmaʿyāh
+# Yōnāthān, son of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -13,15 +13,15 @@
 
 ## The father of the trumpet player
 
-On the day when the wall of [[Yerushalayim|Yəřūshālayim]] is celebrated, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], son of Yōnāthān, blows a trumpet. To introduce him, the text goes back six ancestors, to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the great singer of the time of [[Dawid|Dāwid]] (*Nehemiah* 12:35). Yōnāthān is the first.
+On the day when the wall of [[Yerushalayim|Yəřūshālayim]] is celebrated, [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], son of Yōnāthān, blows a trumpet. To introduce him, the text goes back six ancestors, to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the great singer of the time of [[Dawid|Dāwid]] (*Nehemiah* 12:35). Yōnāthān is the first.
 
 The next verse names eight musicians, “*his brothers*” (*Nehemiah* 12:36). If the word is taken in the strict sense, they too are sons of Yōnāthān. But “brothers” may mean here companions in service.
 
 ## See also
 
-House: [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]], the father.
 
-Children: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Children: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## The same name
 
@@ -30,7 +30,7 @@ Six other people bear it.
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān of the family of Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, son of Qāřéaḥ]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, son of Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, son of ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, son of ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, the Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, father of ʿÈvèd]]
 
@@ -45,3 +45,5 @@ Six other people bear it.
 — · יוֹנָתָן
 
 Several people bear this name; the number 3129 belongs to all of them.
+
+Nature : personne

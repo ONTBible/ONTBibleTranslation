@@ -17,7 +17,7 @@ En la Septuaginta, de 38 usos comparados, 34 traducen la misma raíz hebrea, la 
 
 Así se puede medir algo distinto de un camino. A un escriba que respondió bien, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «*No estás* makran *del reinado* de **ʾĔlohīm**» (*Marcos* 12:34).
 
-La palabra acaba designando a personas. A los efesios se les escribe: «*ustedes, que antes estaban* makran, *se han hecho cercanos*» (*Efesios* 2:13). Detrás de estas palabras se puede oír a [[Yeshaʿyahu|Yəshaʿyāhū]]: «**Shālōm**, **shālōm** *al lejano y al cercano*» (*Isaías* 57:19).
+La palabra acaba designando a personas. A los efesios se les escribe: «*ustedes, que antes estaban* makran, *se han hecho cercanos*» (*Efesios* 2:13). Detrás de estas palabras se puede oír a [[Yeshaʿyahu|YəshaʿYāhū]]: «**Shālōm**, **shālōm** *al lejano y al cercano*» (*Isaías* 57:19).
 
 ## Cómo lo sabemos
 

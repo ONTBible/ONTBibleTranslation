@@ -1,4 +1,4 @@
-# Maʿăséyāh, standing to the right of ʿÈzřāʾ
+# MaʿăséYāh, standing to the right of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -10,9 +10,9 @@
 
 ## The **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”. Yāh, at the end, is a short form of **YHWH**.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) means “work of **YHWH**”. Yāh, at the end, is a short form of **YHWH**.
 
-## Two men named Maʿăséyāh on the same day
+## Two men named MaʿăséYāh on the same day
 
 On the square of the Water Gate, two men bear this name. The first stands on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], the last in a row of six (*Nehemiah* 8:4). [[Maʿaseyah-qui-explique-la-torah|The second]] is with those who explain the *tōřāh* to the people (*Nehemiah* 8:7).
 
@@ -22,19 +22,19 @@ The text names them three verses apart, in two separate groups. So they are take
 
 Thirteen other people bear it.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh of the family of Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, leader of the people under Nəḥèmyāh]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, son of ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh, son of Bāřūkh]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, son of ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, trumpet player at the celebration]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh, kohén of the family of Pashḥūř]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén of the family of Yéshūaʿ]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh, kohén of the family of Ḥāřim]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh, present at the celebration of the wall]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh, father of Tsəfanyāh]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh, father of the Tsidqiyyāhū exiled to Bāvèl]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, who explains the tōřāh]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh of the family of Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, leader of the people under NəḥèmYāh]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, son of ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh, son of Bāřūkh]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, son of ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, trumpet player at the celebration]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh, kohén of the family of Pashḥūř]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén of the family of Yéshūaʿ]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh, kohén of the family of Ḥāřim]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh, present at the celebration of the wall]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh, father of TsəfanYāh]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh, father of the TsidqiYYāhū exiled to Bāvèl]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, who explains the tōřāh]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Thirteen other people bear it.
 — · מַעֲשֵׂיָה
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

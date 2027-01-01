@@ -1,4 +1,4 @@
-# Hōshaʿyāh, jefe en la fiesta de la muralla
+# HōshaʿYāh, jefe en la fiesta de la muralla
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) significa «Yāh ha salvado». *Yāh* es una forma corta de **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) significa «Yāh ha salvado». *Yāh* es una forma corta de **YHWH**.
 
 ## Detrás del primer coro
 
-El muro de [[Yerushalayim|Yəřūshālayim]] está reparado, y lo van a celebrar. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] hace subir a todo el mundo a lo alto de la muralla. Forma dos grandes coros, que parten cada uno por su lado. Los cantores del primero avanzan hacia la Puerta de la Basura. Hōshaʿyāh camina justo detrás de ellos, con «*la mitad de los **sāřīm** de [[Yehudah|Yəhūdāh]]*», los jefes del país (*Nehemías* 12:32). ==En el otro cortejo, ese lugar es el del propio [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]== (*Nehemías* 12:38).
+El muro de [[Yerushalayim|Yəřūshālayim]] está reparado, y lo van a celebrar. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] hace subir a todo el mundo a lo alto de la muralla. Forma dos grandes coros, que parten cada uno por su lado. Los cantores del primero avanzan hacia la Puerta de la Basura. HōshaʿYāh camina justo detrás de ellos, con «*la mitad de los **sāřīm** de [[Yehudah|Yəhūdāh]]*», los jefes del país (*Nehemías* 12:32). ==En el otro cortejo, ese lugar es el del propio [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]== (*Nehemías* 12:38).
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh, padre de Yəzanyāh]]
+- [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh, padre de YəzanYāh]]
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · הוֹשַׁעְיָה
 
 Varias personas llevan este nombre; el número 1955 es el de todas ellas.
+
+Nature : personne

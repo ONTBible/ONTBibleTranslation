@@ -12,7 +12,7 @@
 
 ## 一个不再作王的家族，一个叫“王”的名字
 
-Mèlèkh（麦列赫）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是第一个 **mèlèkh**（麦列赫），[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一个王。两人中间有 [[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、[[Mefivoshet|Məfīvoshèth]]（默菲¯沃榭思）和他的父亲 [[Mikhah-fils-de-Mefivoshet|Mīkhāh]]（米¯桦¯°；*历代志上* 8:34-35）。他出生的时候，王位早已归了 [[Dawid|Dāwid]]（达¯威德）家。父母却还是给他起名叫“王”。他们想的是祖先，还是上帝？文本没有解释。第二份名单里又提到他（*历代志上* 9:41）。
+Mèlèkh（麦列赫）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是第一个 **mèlèkh**（麦列赫），[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的第一个王。两人中间有 [[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、[[Mefivoshet|Məfīvoshèth]]（默菲¯沃榭思）和他的父亲 [[Mikhah-fils-de-Mefivoshet|Mīkhāh]]（米¯桦¯°；*历代志上* 8:34-35）。他出生的时候，王位早已归了 [[Dawid|Dāwid]]（达¯威德）家。父母却还是给他起名叫“王”。他们想的是祖先，还是上帝？文本没有解释。第二份名单里又提到他（*历代志上* 9:41）。
 
 ## 另见
 
@@ -31,3 +31,5 @@ Mèlèkh（麦列赫）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）
 — · מֶלֶךְ
 
 编号 4429 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

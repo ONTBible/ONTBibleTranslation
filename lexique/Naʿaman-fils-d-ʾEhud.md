@@ -21,7 +21,7 @@ Celui-ci vient en tête des trois hommes liés au départ de [[Gevaʿ|Gèvaʿ]] 
 
 Sa maison : [[ʾEḥud|ʾÉḥūd]], peut-être son père.
 
-Ses frères : [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
+Ses frères : [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Le même nom
 
@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · נַעֲמָן
 
 Plusieurs personnes portent ce nom ; le numéro 5283 est le leur à toutes.
+
+Nature : personne

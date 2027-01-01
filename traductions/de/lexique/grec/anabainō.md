@@ -26,7 +26,7 @@ So macht sich [[Mosheh|Moshèh]] mit vierzig Jahren auf den Weg: Es „*stieg ih
 
 ### Hinauf und hinab
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte im Traum **malʾākhīm** gesehen, die hinauf- und hinabstiegen (*Genesis* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt diese beiden Verben vor [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] wieder auf, in derselben Reihenfolge (*Johannes* 1:51).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte im Traum **malʾākhīm** gesehen, die hinauf- und hinabstiegen (*Genesis* 28:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt diese beiden Verben vor [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] wieder auf, in derselben Reihenfolge (*Johannes* 1:51).
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] hält sie bis zum Schluss zusammen: Niemand ist zum **shāmayim** hinaufgestiegen außer dem, der von dort herabgestiegen ist (*Johannes* 3:13). Und an dem Morgen, an dem [[Miryam-de-Migdal|Miřyām von Migdāl]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wiederfindet, sagt er zu ihr: „*Ich* steige hinauf *zu meinem Vater und eurem Vater*“ (*Johannes* 20:17).
 

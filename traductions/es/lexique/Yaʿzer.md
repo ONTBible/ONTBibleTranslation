@@ -13,7 +13,7 @@
 
 ## Un país para los rebaños
 
-Yaʿzéř está al oriente del [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] envía allí espías. [[Yisraʾel|Yisřāʾél]] toma después las aldeas que dependen de ella y expulsa a los [[ʾEmori|ʾĔmořī]] (*Números* 21:32).
+Yaʿzéř está al oriente del [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] envía allí espías. [[Yisraʾel|YisřāʾÉl]] toma después las aldeas que dependen de ella y expulsa a los [[ʾEmori|ʾĔmořī]] (*Números* 21:32).
 
 Dos tribus, [[Reʾuven|Řəʾūvén]] y [[Gad-fils-de-Yaʿaqov|Gād]], tienen muchos animales. Miran los prados de Yaʿzéř y del [[Gilʿad|Gilʿād]]: «*el lugar era un lugar para los rebaños*» (*Números* 32:1). Piden quedarse allí, sin pasar el río. [[Mosheh|Moshèh]] se enoja, y luego acepta, si sus hombres ayudan primero a los demás a conquistar su tierra. [[Gad-fils-de-Yaʿaqov|Gād]] reconstruye la ciudad (*Números* 32:35).
 
@@ -29,7 +29,7 @@ La tribu: [[Gad-fils-de-Yaʿaqov|Gād]]. Los que vivían allí antes: los [[ʾEm
 
 Los hombres de [[Lewi|Léwī]] que la reciben: la familia de [[Merari|Məřāřī]] (*Josué* 21:39).
 
-El jefe cuyos hombres se encuentran en Yaʿzéř, en tiempos de [[Dawid|Dāwid]]: [[Yeriyyah|Yəřiyyāh]] (*1 Crónicas* 26:31).
+El jefe cuyos hombres se encuentran en Yaʿzéř, en tiempos de [[Dawid|Dāwid]]: [[Yeriyyah|YəřiYYāh]] (*1 Crónicas* 26:31).
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ El jefe cuyos hombres se encuentran en Yaʿzéř, en tiempos de [[Dawid|Dāwid]]
 ## Source
 
 3270 · יַעְזֵר
+
+Nature : lieu

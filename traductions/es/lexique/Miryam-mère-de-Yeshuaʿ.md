@@ -17,7 +17,7 @@ En [[Yehudah|Yəhūdāh]], hacia el siglo I, es ==uno de los dos nombres de muje
 
 ## El anuncio
 
-En [[Natsrat|Nātsəřath]], en [[Gālīl]], [[Gavřīʾél]] viene hacia una joven prometida a un hombre llamado [[Yosef-epoux-de-Miryam|Yōséf]], ==de la casa de [[Dāwid]]== (*Lucas* 1:26-27). Le anuncia un hijo, y el nombre que llevará: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], unos meses antes, había preguntado en qué conocería la cosa (*Lucas* 1:18). Ella pregunta cómo se hará (*Lucas* 1:34). Luego se llama sierva, y consiente a la palabra (*Lucas* 1:38).
+En [[Natsrat|Nātsəřath]], en [[Gālīl]], [[GavřīʾÉl]] viene hacia una joven prometida a un hombre llamado [[Yosef-epoux-de-Miryam|Yōséf]], ==de la casa de [[Dāwid]]== (*Lucas* 1:26-27). Le anuncia un hijo, y el nombre que llevará: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], unos meses antes, había preguntado en qué conocería la cosa (*Lucas* 1:18). Ella pregunta cómo se hará (*Lucas* 1:34). Luego se llama sierva, y consiente a la palabra (*Lucas* 1:38).
 
 *Mateo* cuenta la misma espera desde el lado de [[Yosef-epoux-de-Miryam|Yōséf]], a quien un sueño le dice que la reciba en su casa (*Mateo* 1:18-25).
 
@@ -51,7 +51,7 @@ El comienzo de *Mateo* escribe *Maria*; los *Hechos de los Apóstoles* escriben 
 
 El mismo **shém**, llevado por otras personas: [[Miryam-sœur-de-Mosheh|Miřyām, hermana de Moshèh]], la primera; [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]]; [[Miryam-de-Migdal|Miřyām de Migdāl]].
 
-Su hijo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Su parienta: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], y el niño que se estremece, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. El que le habla: [[Gavřīʾél]]. El pueblo: [[Natsrat|Nātsəřath]]. La casa de [[Yosef-epoux-de-Miryam|Yōséf]]: [[Dāwid]].
+Su hijo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Su parienta: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], y el niño que se estremece, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. El que le habla: [[GavřīʾÉl]]. El pueblo: [[Natsrat|Nātsəřath]]. La casa de [[Yosef-epoux-de-Miryam|Yōséf]]: [[Dāwid]].
 
 Aquella cuyo canto retoma: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Los que el pueblo nombra con ella: [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
 
@@ -80,3 +80,5 @@ G3137 · Μαριάμ
 G3137 · Μαρία
 
 Los diccionarios ponen este nombre bajo el número 4813, el de Miřyām, hermana de Moshèh. La madre de Yéshūaʿ no aparece en ningún versículo hebreo: solo nos llega por el griego, Μαριάμ o Μαρία. Es el mismo nombre.
+
+Nature : personne

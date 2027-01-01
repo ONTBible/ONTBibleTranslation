@@ -1,4 +1,4 @@
-# Yəřiyyāhū
+# YəřiYYāhū
 
 ## Aussprache
 
@@ -12,17 +12,17 @@
 
 ## Der **Shém**
 
-(*Yəřiyyāhū* / יְרִיָּהוּ): Man weiß nicht genau, was dieser Name bedeutet. Das Ende, Yāhū, ist eine Kurzform von **YHWH**.
+(*YəřiYYāhū* / יְרִיָּהוּ): Man weiß nicht genau, was dieser Name bedeutet. Das Ende, Yāhū, ist eine Kurzform von **YHWH**.
 
 ## In Gilʿād wiedergefunden
 
-Yəřiyyāhū ist „*das Oberhaupt*“ der Söhne von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], der [[Lewi|Ləwiyyim]] (*1. Chronik* 23:19). Eine andere Stelle spricht wohl von ihm, unter dem Namen [[Yeriyyah|Yəřiyyāh]]. Im vierzigsten Jahr seiner Regierung lässt [[Dawid|Dāwid]] die Leute von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] suchen. Man findet unter ihnen **gibbōřīm**, mächtige Männer, in [[Yaʿzer|Yaʿzéř]] in [[Gilʿad|Gilʿād]]. [[Yeriyyah|Yəřiyyāh]] ist ihr Oberhaupt. [[Dawid|Dāwid]] vertraut seinen Brüdern, zweitausendsiebenhundert Männern, zweieinhalb Stämme auf der anderen Seite des [[Yarden|Yařdén]] an (*1. Chronik* 26:31-32).
+YəřiYYāhū ist „*das Oberhaupt*“ der Söhne von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], der [[Lewi|Ləwiyyim]] (*1. Chronik* 23:19). Eine andere Stelle spricht wohl von ihm, unter dem Namen [[Yeriyyah|YəřiYYāh]]. Im vierzigsten Jahr seiner Regierung lässt [[Dawid|Dāwid]] die Leute von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] suchen. Man findet unter ihnen **gibbōřīm**, mächtige Männer, in [[Yaʿzer|Yaʿzéř]] in [[Gilʿad|Gilʿād]]. [[Yeriyyah|YəřiYYāh]] ist ihr Oberhaupt. [[Dawid|Dāwid]] vertraut seinen Brüdern, zweitausendsiebenhundert Männern, zweieinhalb Stämme auf der anderen Seite des [[Yarden|Yařdén]] an (*1. Chronik* 26:31-32).
 
 ## Siehe auch
 
 Das Haus: [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], der Vater.
 
-Die Brüder: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] und [[Yeqamʿam|Yəqamʿām]].
+Die Brüder: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]], [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]] und [[Yeqamʿam|Yəqamʿām]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Die Brüder: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de
 — · יְרִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3404 gehört ihnen allen.
+
+Nature : personne

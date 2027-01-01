@@ -18,7 +18,7 @@ A veces se duda. Unos jefes le preguntan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: �
 
 ### El hebreo pregunta «¿dónde?»
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, quince de los diecinueve usos comparados traducen (*ʾay* / אַי | *poios* / ποῖος), «¿dónde?». Seguido de *zèh*, «este», se vuelve *ʾé zèh*, «¿dónde, pues?», y de ahí «cuál». ==Para señalar una cosa entre otras, el hebreo puede preguntar dónde se encuentra.== A la puerta de una ciudad, [[Shaʾul-fils-de-Qish|Shāʾūl]] le pregunta a [[Shemuʾel|Shəmūʾél]]: «*¿dónde está la casa del vidente?*» (*1 Samuel* 9:18).
+En la Septuaginta, la traducción griega de la Biblia hebrea, quince de los diecinueve usos comparados traducen (*ʾay* / אַי | *poios* / ποῖος), «¿dónde?». Seguido de *zèh*, «este», se vuelve *ʾé zèh*, «¿dónde, pues?», y de ahí «cuál». ==Para señalar una cosa entre otras, el hebreo puede preguntar dónde se encuentra.== A la puerta de una ciudad, [[Shaʾul-fils-de-Qish|Shāʾūl]] le pregunta a [[Shemuʾel|ShəmūʾÉl]]: «*¿dónde está la casa del vidente?*» (*1 Samuel* 9:18).
 
 ### Por dónde pasar
 

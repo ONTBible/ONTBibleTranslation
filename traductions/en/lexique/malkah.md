@@ -32,7 +32,7 @@ The Song of Songs puts the word in the plural: “*sixty are the* **məlākhōth
 
 ## The one who reigned without the word
 
-One woman held the throne of [[Yehudah|Yəhūdāh]] alone. Her name is [[ʿAtalyah|ʿĂthalyāhū]]. When her son dies, she has the royal family killed, and for six years she is “molèkhèth, *reigning, over the land*” (2 Kings 11:1-3).
+One woman held the throne of [[Yehudah|Yəhūdāh]] alone. Her name is [[ʿAtalyah|ʿĂthalYāhū]]. When her son dies, she has the royal family killed, and for six years she is “molèkhèth, *reigning, over the land*” (2 Kings 11:1-3).
 
 The stories name her fifteen times. ==Not once do they call her **malkāh**.== They use the verb and hold back the noun. The text does not say why. Perhaps it did not see her as legitimate.
 
@@ -56,14 +56,14 @@ The *gəvīřāh* holds a real rank. King [[ʾAsaʾ|ʾĀsāʾ]] takes it away fr
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 35 times: eight for Shəvāʾ, twenty-five in Esther, two in the Song of Songs, none in the *Tōřāh*. The name of ʿĂthalyāhū was followed through 2 Kings and 2 Chronicles.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 35 times: eight for Shəvāʾ, twenty-five in Esther, two in the Song of Songs, none in the *Tōřāh*. The name of ʿĂthalYāhū was followed through 2 Kings and 2 Chronicles.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַלְכָּה, גְּבֶרֶת and גְּבִירָה: the reigning queen and the royal wife; the mistress; the great lady and the king's mother.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under מַלְכָּה: the feminine of *mèlèkh*.
 - For the English words: *The American Heritage Dictionary*, 5th edition, under [“queen”](https://www.ahdictionary.com/word/search.html?q=queen), the wife of a king or a female sovereign, and under [“mistress”](https://www.ahdictionary.com/word/search.html?q=mistress); and [the King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), 1611, which writes “mistress” in Genesis 16:4 and “queen” in 1 Kings 15:13.
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

@@ -25,3 +25,5 @@ Dreizehn Oberhäupter aus [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] werden hintere
 ## Source
 
 4877 · מְשׁוֹבָב
+
+Nature : personne

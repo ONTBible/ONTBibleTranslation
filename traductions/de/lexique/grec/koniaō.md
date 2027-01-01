@@ -10,7 +10,7 @@ Eine Mauer, eine Schicht Kalk, und schon sieht man nicht mehr, was darunter ist:
 
 Beide Stellen sind Vorwürfe. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vergleicht Schreiber und [[Farisaioi|Pəřūshīm]] „*mit* kekoniamenois *Gräbern*“, außen schön und innen voller Totenknochen (*Matthäus* 23:27).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] steht vor dem Rat. Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] befiehlt, ihn auf den Mund zu schlagen. Er antwortet: „**ʾĔlohīm** *wird dich schlagen, du* kekoniamene *Mauer!*“ (*Apostelgeschichte* 23:3). Dieser Mann, fügt er hinzu, sitzt da, um nach der *Tōřāh* zu richten, und lässt ihn schlagen, was gegen sie verstößt.
+[[Shaʾul-de-Tarsos|Shāʾūl]] steht vor dem Rat. Der **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] befiehlt, ihn auf den Mund zu schlagen. Er antwortet: „**ʾĔlohīm** *wird dich schlagen, du* kekoniamene *Mauer!*“ (*Apostelgeschichte* 23:3). Dieser Mann, fügt er hinzu, sitzt da, um nach der *Tōřāh* zu richten, und lässt ihn schlagen, was gegen sie verstößt.
 
 ## Woher wir das wissen
 

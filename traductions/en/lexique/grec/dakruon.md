@@ -22,7 +22,7 @@ In the house of [[Shimʿon-le-Farisaios|Shimʿōn]], a woman stands weeping behi
 
 ### Those that are wiped away
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 16 of the 18 uses compared stand for (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον), tears. [[Yeshaʿyahu|Yəshaʿyāhū]] announces that **ʾĂdonāy** **YHWH** will wipe the *dimʿāh* from every face (*Isaiah* 25:8).
+In the Septuagint, the Greek translation of the Hebrew Bible, 16 of the 18 uses compared stand for (*dimʿāh* / דִּמְעָה | *dakruon* / δάκρυον), tears. [[Yeshaʿyahu|YəshaʿYāhū]] announces that **ʾĂdonāy** **YHWH** will wipe the *dimʿāh* from every face (*Isaiah* 25:8).
 
 *Revelation* takes up the image twice: “*and* **ʾĔlohīm** *will wipe away every* dakruon *from their eyes*” (*Revelation* 7:17, and likewise 21:4). The word there is singular: every *dakruon*, each one.
 

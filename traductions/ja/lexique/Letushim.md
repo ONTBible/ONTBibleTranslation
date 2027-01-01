@@ -32,3 +32,5 @@
 ## Source
 
 3912 · לְטוּשִׁים
+
+Nature : peuple

@@ -50,3 +50,5 @@ Dónde la retoma el corpus: la campaña de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ
 ## Source
 
 5857 · עַי
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Nəʿařyāh, son of Yishʿī
+# NəʿařYāh, son of Yishʿī
 
 ## Pronunciation
 
@@ -11,25 +11,25 @@
 
 ## The **Shém**
 
-(*Nəʿařyāh* / נְעַרְיָה). The name means “servant of Yāh”. It joins *naʿař*, young man or servant, and *Yāh*, a short form of **YHWH**.
+(*NəʿařYāh* / נְעַרְיָה). The name means “servant of Yāh”. It joins *naʿař*, young man or servant, and *Yāh*, a short form of **YHWH**.
 
 ## Towards the mountain of Séʿīř
 
-Nəʿařyāh and his three brothers lead five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. They march on [[Seʿir|Séʿīř]], a range of mountains east of their desert, in the land of [[ʾEdom|ʾĔdōm]] (*1 Chronicles* 4:42).
+NəʿařYāh and his three brothers lead five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. They march on [[Seʿir|Séʿīř]], a range of mountains east of their desert, in the land of [[ʾEdom|ʾĔdōm]] (*1 Chronicles* 4:42).
 
-People of [[ʿAmaleq|ʿĂmāléq]] live there, survivors of older wars. [[ʿAmaleq|ʿĂmāléq]] was an old enemy: it had attacked [[Yisraʾel|Yisřāʾél]] on the way out of [[Mitsrayim|Mitsřayim]] (*Exodus* 17:8). Nəʿařyāh's troop strikes them and takes their place.
+People of [[ʿAmaleq|ʿĂmāléq]] live there, survivors of older wars. [[ʿAmaleq|ʿĂmāléq]] was an old enemy: it had attacked [[Yisraʾel|YisřāʾÉl]] on the way out of [[Mitsrayim|Mitsřayim]] (*Exodus* 17:8). NəʿařYāh's troop strikes them and takes their place.
 
 ## See also
 
 House: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], the father.
 
-Brothers: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Brothers: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh, son of Shəmaʿyāh]]
+- [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh, son of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · נְעַרְיָה
 
 Several people bear this name; the number 5294 belongs to all of them.
+
+Nature : personne

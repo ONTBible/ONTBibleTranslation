@@ -30,3 +30,5 @@
 ## Source
 
 6515 · פָּרוּחַ
+
+Nature : personne

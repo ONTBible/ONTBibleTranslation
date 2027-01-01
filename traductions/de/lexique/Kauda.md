@@ -33,3 +33,5 @@ Die große Nachbarinsel: [[Krete|Krētē]]. Die gefürchtete Gefahr: [[Surtis]].
 ## Source
 
 G2802 · Καῦδα
+
+Nature : lieu

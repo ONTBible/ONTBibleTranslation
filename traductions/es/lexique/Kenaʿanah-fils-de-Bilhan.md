@@ -16,7 +16,7 @@
 
 Kənaʿănāh es el cuarto de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:10).
 
-Al [[Kenaʿanah-pere-de-Tsidqiyyahu|otro Kənaʿănāh]] solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. Este se fabrica un día unos cuernos de hierro, para anunciar al **mèlèkh** de [[Yisraʾel|Yisřāʾél]], el rey, que va a ganar la guerra (*1 Reyes* 22:11).
+Al [[Kenaʿanah-pere-de-Tsidqiyyahu|otro Kənaʿănāh]] solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāh]]. Este se fabrica un día unos cuernos de hierro, para anunciar al **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], el rey, que va a ganar la guerra (*1 Reyes* 22:11).
 
 ## Ver también
 
@@ -28,7 +28,7 @@ Sus hermanos: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Bi
 
 Otra persona lo lleva.
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, padre de Tsidqiyyāhū]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, padre de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · כְּנַעֲנָה
 
 Varias personas llevan este nombre; el número 3668 es el de todas ellas.
+
+Nature : personne

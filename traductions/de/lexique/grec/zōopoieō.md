@@ -14,7 +14,7 @@ Das Verb ist durchsichtig: (*zōopoieō* / ζῳοποιέω), aus *zōos*, „l
 
 ### Wer das kann
 
-Ein König von [[Yisraʾel|Yisřāʾél]] bekommt einen Brief, in dem er gebeten wird, [[Naʿaman|Naʿămān]] zu heilen. Er zerreißt seine Kleider: „*Bin ich* **ʾĔlohīm**, *dass ich töten und lebendig machen könnte?*“ (*2. Könige* 5:7). Das Hebräische hat eine Form des Verbs *ḥāyāh*, „leben“, die allein schon „lebendig machen“ heißt. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort *zōopoieō*.
+Ein König von [[Yisraʾel|YisřāʾÉl]] bekommt einen Brief, in dem er gebeten wird, [[Naʿaman|Naʿămān]] zu heilen. Er zerreißt seine Kleider: „*Bin ich* **ʾĔlohīm**, *dass ich töten und lebendig machen könnte?*“ (*2. Könige* 5:7). Das Hebräische hat eine Form des Verbs *ḥāyāh*, „leben“, die allein schon „lebendig machen“ heißt. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort *zōopoieō*.
 
 Die Frage des Königs wirft Licht auf einen Satz von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wie der Vater die Toten aufrichtet und* zōopoiei, *so* zōopoiei *auch der Sohn die, die er will*“ (*Johannes* 5:21).
 

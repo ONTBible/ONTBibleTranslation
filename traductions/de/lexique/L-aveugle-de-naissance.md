@@ -35,3 +35,5 @@ Da erteilt der Bettler ihnen eine Lektion. Das ist aber erstaunlich, sagt er: Ih
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

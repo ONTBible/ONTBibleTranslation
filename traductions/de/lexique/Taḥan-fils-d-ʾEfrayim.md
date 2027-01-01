@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · תַּחַן
 
 Mehrere Personen tragen diesen Namen; die Nummer 8465 gehört ihnen allen.
+
+Nature : personne

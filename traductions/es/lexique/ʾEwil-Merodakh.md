@@ -32,3 +32,5 @@ El texto no dice por qué. *Jeremías* 52:31 cuenta la misma escena, con dos dí
 ## Source
 
 192 · אֱוִיל מְרֹדַךְ
+
+Nature : personne

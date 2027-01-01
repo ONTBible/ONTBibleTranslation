@@ -15,7 +15,7 @@
 
 ## 先在，后来不在
 
-Ḥattūsh（海特图¯什）是 **kohănīm**（科哈˘尼¯姆）的首领，随第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）上来，在名单上是第六个（*尼希米记* 12:2）。在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，百姓的誓约上也有一个 Ḥattūsh（海特图¯什）盖了印（*尼希米记* 10:5 (10:4)）。两份名单隔了两代：这也许是他的后代。
+Ḥattūsh（海特图¯什）是 **kohănīm**（科哈˘尼¯姆）的首领，随第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）上来，在名单上是第六个（*尼希米记* 12:2）。在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时代，百姓的誓约上也有一个 Ḥattūsh（海特图¯什）盖了印（*尼希米记* 10:5 (10:4)）。两份名单隔了两代：这也许是他的后代。
 
 还有第三份名单，一家一家地写出下一代的首领（*尼希米记* 12:12-21）。排在他旁边的 [[Mallukh-kohen-chef-de-famille|Mallūkh]]（玛勒鲁¯赫）在上面。Ḥattūsh（海特图¯什）却不在。为什么，文本没有说。
 
@@ -23,8 +23,8 @@
 
 另有三个人也叫这个名字。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（海特图¯什），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（海特图¯什），Ḥăshavnəyāh（海˘沙弗讷雅¯°）的儿子]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（海特图¯什），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（海特图¯什），ḤăshavnəYāh（海˘沙弗讷雅¯°）的儿子]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（海特图¯什），和 ʿÈzřāʾ（爱兹喇¯′）一起上去的人]]
 
 ## 我们从哪里知道
@@ -39,3 +39,5 @@
 — · חַטּוּשׁ
 
 叫这个名字的不止一个人；编号 2407 是他们共用的。
+
+Nature : personne

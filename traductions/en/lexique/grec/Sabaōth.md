@@ -11,7 +11,7 @@
 
 The Greek translators had a Hebrew word in front of them, *tsəvāʾōth*, “armies”. ==Sometimes they copied it just as it was, sound for sound==: (*tsəvāʾōth* / צְבָאוֹת | *Sabaōth* / Σαβαώθ). The Septuagint does this 52 times, mostly in *Isaiah*. Elsewhere it translates, with “all-powerful” or with “Lord of the powers”.
 
-[[Dawid|Dāwid]] tells [[Golyat|Golyāth]] what he puts into this title: “*in the* **Shém** *of* **YHWH** *of armies*, **ʾĔlohīm** *of the lines of* [[Yisraʾel|Yisřāʾél]]” (*1 Samuel* 17:45).
+[[Dawid|Dāwid]] tells [[Golyat|Golyāth]] what he puts into this title: “*in the* **Shém** *of* **YHWH** *of armies*, **ʾĔlohīm** *of the lines of* [[Yisraʾel|YisřāʾÉl]]” (*1 Samuel* 17:45).
 
 The two uses in the New Testament keep the Hebrew word. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes *Isaiah* 1:9, “*if* **YHWH** Sabaōth *had not left us a seed* […]” (*Romans* 9:29). And the letter of *James* denounces wages held back: the cries of the harvesters “*have entered the ears of the Lord* Sabaōth” (*James* 5:4).
 

@@ -46,3 +46,5 @@ Die Städte, die nicht verschont wurden: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾ
 ## Source
 
 6820 · צוֹעַר
+
+Nature : lieu

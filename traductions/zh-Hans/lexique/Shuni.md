@@ -32,3 +32,5 @@ Shūnī（舒¯尼¯）是 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）的第三�
 ## Source
 
 7764 · שׁוּנִי
+
+Nature : personne

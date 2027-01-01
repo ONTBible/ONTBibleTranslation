@@ -39,3 +39,5 @@
 ## Source
 
 7024 b · קִיר
+
+Nature : lieu

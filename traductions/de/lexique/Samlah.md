@@ -30,3 +30,5 @@ Nach seinem Tod regiert [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] (*Genesis* 36:37; 
 ## Source
 
 8072 · שַׂמְלָה
+
+Nature : personne

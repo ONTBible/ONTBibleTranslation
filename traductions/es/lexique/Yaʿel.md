@@ -39,3 +39,5 @@ Su **ʾīsh**: [[Ḥever-le-Qeni|Ḥèvèř]].
 ## Source
 
 3278 · יָעֵל
+
+Nature : personne

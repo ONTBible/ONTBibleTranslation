@@ -12,7 +12,7 @@ Es el adverbio de *asfalēs*, «seguro»: (*asfalōs* / ἀσφαλῶς). Dice 
 
 Un hombre: «*Agárrenlo y llévenselo* asfalōs», había dicho el que entregaba a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marcos* 14:44). Es decir, bien custodiado. En [[Filippoi]], el carcelero recibe la orden de guardar *asfalōs* a [[Shaʾul-de-Tarsos|Shāʾūl]] y a [[Silas]] (*Hechos de los Apóstoles* 16:23).
 
-Una verdad: [[Kefaʾ|Kéfāʾ]] concluye su discurso a la multitud con esta palabra, puesta al comienzo. «Asfalōs, *pues, que lo sepa toda la casa* de [[Yisraʾel|Yisřāʾél]]: **ʾĔlohīm** *lo hizo Señor y Ungido, a ese* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *que ustedes crucificaron*» (*Hechos de los Apóstoles* 2:36).
+Una verdad: [[Kefaʾ|Kéfāʾ]] concluye su discurso a la multitud con esta palabra, puesta al comienzo. «Asfalōs, *pues, que lo sepa toda la casa* de [[Yisraʾel|YisřāʾÉl]]: **ʾĔlohīm** *lo hizo Señor y Ungido, a ese* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *que ustedes crucificaron*» (*Hechos de los Apóstoles* 2:36).
 
 ## Cómo lo sabemos
 

@@ -53,3 +53,5 @@ Two other people bear it.
 — · חָנוּן
 
 Several people bear this name; the number 2586 belongs to all of them.
+
+Nature : personne

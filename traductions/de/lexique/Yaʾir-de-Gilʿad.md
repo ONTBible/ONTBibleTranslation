@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Yāʾīř* / יָאִיר) — von *ʾōř* (*ʾōř* / אוֹר), ==das Licht==. Die Form ist die eines Verbs: ==er lässt leuchten== oder ==er wird erhellen==. Der **shém** ist alt in [[Yisřāʾél]], und er gehört vor allem in ==den Osten des [[Yařdén]]==. Der Text nennt diesen hier nach seinem Land: *Yāʾīř ha-[[Gilʿad|Gilʿādī]]*, Yāʾīř der [[Gilʿad|Gilʿādī]] (*Richter* 10:3) — so wie die Hebräer einen Mann von einem anderen mit demselben Namen unterschieden.
+(*Yāʾīř* / יָאִיר) — von *ʾōř* (*ʾōř* / אוֹר), ==das Licht==. Die Form ist die eines Verbs: ==er lässt leuchten== oder ==er wird erhellen==. Der **shém** ist alt in [[YisřāʾÉl]], und er gehört vor allem in ==den Osten des [[Yařdén]]==. Der Text nennt diesen hier nach seinem Land: *Yāʾīř ha-[[Gilʿad|Gilʿādī]]*, Yāʾīř der [[Gilʿad|Gilʿādī]] (*Richter* 10:3) — so wie die Hebräer einen Mann von einem anderen mit demselben Namen unterschieden.
 
 ==Es ist derselbe **shém**== wie der des Synagogenvorstehers der *Bəsōřōth*, [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Im Deutschen schreibt man „Jaïr“ oder „Jair“ für den einen und „Jaïrus“ für den anderen; es ist ein einziger Name.
 
 ## Zweiundzwanzig Jahre
 
-Nach [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] ==stand Yāʾīř der [[Gilʿad|Gilʿādī]] auf==, und er übte zweiundzwanzig Jahre lang das Amt des **shofét** in [[Yisraʾel|Yisřāʾél]] aus (*Richter* 10:3). Der Text schreibt ihm weder Krieg noch Befreiung noch ein Wort zu. Er sagt, was er hatte:
+Nach [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] ==stand Yāʾīř der [[Gilʿad|Gilʿādī]] auf==, und er übte zweiundzwanzig Jahre lang das Amt des **shofét** in [[Yisraʾel|YisřāʾÉl]] aus (*Richter* 10:3). Der Text schreibt ihm weder Krieg noch Befreiung noch ein Wort zu. Er sagt, was er hatte:
 
 „*Er hatte dreißig Söhne, die auf dreißig jungen Eseln ritten, und sie hatten dreißig Städte*“ (*Richter* 10:4).
 
@@ -27,7 +27,7 @@ Die Städte ==tragen seinen Namen bis heute==: (*Ḥawwoth Yāʾīř* / חַוֺ
 
 ## Derselbe Name für Dörfer, zweimal
 
-Die *Ḥawwoth Yāʾīř* bekamen ihren Namen lange vor ihm. *Numeri* 32:41 und *Deuteronomium* 3:14 schreiben sie einem Yāʾīř zu, ==Sohn von [[Menashsheh-fils-de-Yosef|Mənashshèh]]==. Er nimmt die Lager ein, als Yisřāʾél sich östlich des Yařdén niederlässt, und gibt ihnen seinen Namen. *1. Chronik* 2:22 spricht von einem Yāʾīř, Sohn von [[Seguv-fils-de-Ḥetsron|Səgūv]], der dreiundzwanzig Städte im Land Gilʿād hatte. Und *Richter* 10:4 gibt den Städten des **shofét** denselben Namen.
+Die *Ḥawwoth Yāʾīř* bekamen ihren Namen lange vor ihm. *Numeri* 32:41 und *Deuteronomium* 3:14 schreiben sie einem Yāʾīř zu, ==Sohn von [[Menashsheh-fils-de-Yosef|Mənashshèh]]==. Er nimmt die Lager ein, als YisřāʾÉl sich östlich des Yařdén niederlässt, und gibt ihnen seinen Namen. *1. Chronik* 2:22 spricht von einem Yāʾīř, Sohn von [[Seguv-fils-de-Ḥetsron|Səgūv]], der dreiundzwanzig Städte im Land Gilʿād hatte. Und *Richter* 10:4 gibt den Städten des **shofét** denselben Namen.
 
 Der Text sagt nicht, wie die beiden zusammenhängen: zwei Männer mit demselben **shém** auf demselben Boden, wobei der zweite den Namen des ersten aufnimmt; oder zwei Erzählungen zu ein und demselben Ortsnamen. ==Die ONT legt sich nicht fest.==
 
@@ -49,3 +49,5 @@ Sein Land: [[Gilʿād]], und [[Bāshān]] im Norden. **shofét**, für das Amt, 
 — · יָאִיר
 
 Dieser Name hat die Nummer 2971. Von seinen neun Stellen gehören sechs zu Yāʾīř, Sohn von Mənashshèh oder Sohn von Səgūv, eine zum Vater von Mořdŏkhay und nur zwei zum **shofét** (*Richter* 10:3, 5).
+
+Nature : personne

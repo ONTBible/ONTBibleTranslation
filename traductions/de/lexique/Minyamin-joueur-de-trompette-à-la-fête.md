@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · מִנְיָמִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 4509 gehört ihnen allen.
+
+Nature : personne

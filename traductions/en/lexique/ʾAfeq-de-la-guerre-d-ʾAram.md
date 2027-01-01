@@ -15,7 +15,7 @@
 
 [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], king of [[ʾAram|ʾĂřām]], has just been beaten in the mountains. His advisers have an explanation: the one their enemies serve is “*an **ʾĕlohīm** of mountains*”, a god who is strong only up there (*1 Kings* 20:23). They will only have to fight on level ground.
 
-So the next year, he goes up to ʾĂféq. Facing him, the sons of [[Yisraʾel|Yisřāʾél]] camp “*like two little flocks of goats*”, and [[ʾAram|ʾĂřām]] fills the land (*1 Kings* 20:27). The two camps stay face to face for seven days. On the seventh, the battle begins, and [[ʾAram|ʾĂřām]] loses it (*1 Kings* 20:29).
+So the next year, he goes up to ʾĂféq. Facing him, the sons of [[Yisraʾel|YisřāʾÉl]] camp “*like two little flocks of goats*”, and [[ʾAram|ʾĂřām]] fills the land (*1 Kings* 20:27). The two camps stay face to face for seven days. On the seventh, the battle begins, and [[ʾAram|ʾĂřām]] loses it (*1 Kings* 20:29).
 
 Those who are left flee into the city. The wall falls on twenty-seven thousand men. [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] hides, going from room to room (*1 Kings* 20:30). In the end he begs King [[ʾAḥʾav|ʾAḥʾāv]] for his life, and the king spares him (*1 Kings* 20:32-34).
 
@@ -40,3 +40,5 @@ The two kings: [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] and [[ʾAḥʾav|ʾA�
 ## Source
 
 663 · אֲפֵק
+
+Nature : lieu

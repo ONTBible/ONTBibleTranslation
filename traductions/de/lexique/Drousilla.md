@@ -14,7 +14,7 @@
 
 ## An der Seite des Statthalters
 
-Drousilla ist die **ʾishshāh** des Statthalters [[Felix|Fēlix]]. Er ist Römer. Sie ist Yəhūdīth, aus dem Volk [[Yisraʾel|Yisřāʾél]] und aus der Familie der Hērōdēs. Sie kommt mit ihm, um [[Shaʾul-de-Tarsos|Shāʾūl]], den Gefangenen, von der **ʾĕmūnāh** an den Gesalbten, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], reden zu hören: wie man sich auf ihn stützt (*Apostelgeschichte* 24:24).
+Drousilla ist die **ʾishshāh** des Statthalters [[Felix|Fēlix]]. Er ist Römer. Sie ist Yəhūdīth, aus dem Volk [[Yisraʾel|YisřāʾÉl]] und aus der Familie der Hērōdēs. Sie kommt mit ihm, um [[Shaʾul-de-Tarsos|Shāʾūl]], den Gefangenen, von der **ʾĕmūnāh** an den Gesalbten, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], reden zu hören: wie man sich auf ihn stützt (*Apostelgeschichte* 24:24).
 
 [[Felix|Fēlix]] bekommt Angst und bricht ab. Von Drousilla sagt der Text nichts: kein Wort, keine Geste. Er nennt sie nur hier.
 
@@ -33,3 +33,5 @@ Der **ʾīsh**: [[Felix|Fēlix]].
 G1409 · Δρούσιλλα
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Δρούσιλλα.
+
+Nature : personne

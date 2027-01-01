@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Paḥath Mōʾāv* / פַּחַת מוֹאָב）（帕海思·摩¯阿¯弗）。这两个词读作“[[Moʾav|Mōʾāv]]（摩¯阿¯弗）的坑”。[[Moʾav|Mōʾāv]]（摩¯阿¯弗）是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的邻国，在死海的另一边。这个奇怪的名字，文本没有解释。
+（*Paḥath Mōʾāv* / פַּחַת מוֹאָב）（帕海思·摩¯阿¯弗）。这两个词读作“[[Moʾav|Mōʾāv]]（摩¯阿¯弗）的坑”。[[Moʾav|Mōʾāv]]（摩¯阿¯弗）是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的邻国，在死海的另一边。这个奇怪的名字，文本没有解释。
 
 ## 最大的家族之一
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的名单，数出 Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的子孙有 2812 人（*以斯拉记* 2:6）。*尼希米记* 数的多六个，2818（*尼希米记* 7:11）。这个家族有两支，[[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]]（叶舒¯娅鄂）一支和 [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]（约¯阿¯弗）一支。后来，[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）又带着两百个男子，和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起回来（*以斯拉记* 8:4）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的名单，数出 Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的子孙有 2812 人（*以斯拉记* 2:6）。*尼希米记* 数的多六个，2818（*尼希米记* 7:11）。这个家族有两支，[[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]]（叶舒¯娅鄂）一支和 [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]（约¯阿¯弗）一支。后来，[[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]]（艾勒耶荷¯蔼纳伊）又带着两百个男子，和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起回来（*以斯拉记* 8:4）。
 
 ## 八桩婚事
 
@@ -29,7 +29,7 @@
 
 另有两个人也叫这个名字。
 
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv（帕海思·摩¯阿¯弗），Ḥashshūv（海什舒¯弗）的父亲]]
 
 ## 我们从哪里知道
@@ -44,3 +44,5 @@
 — · פַּחַת מוֹאָב
 
 叫这个名字的不止一个人；编号 6355 是他们共用的。
+
+Nature : personne · peuple

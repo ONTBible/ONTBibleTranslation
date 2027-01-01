@@ -34,7 +34,7 @@ El niño al que apuntaba ya no está allí. [[Yosef-epoux-de-Miryam|Yōséf]], a
 
 ## Un nombre que sirve de fecha
 
-También *Lucas* empieza su relato «*en los días de Hērōdēs, rey de [[Yehudah|Yəhūdāh]]*» (*Lucas* 1:5). Es el tiempo en que [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén**, sirve en el Templo.
+También *Lucas* empieza su relato «*en los días de Hērōdēs, rey de [[Yehudah|Yəhūdāh]]*» (*Lucas* 1:5). Es el tiempo en que [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], un **kohén**, sirve en el Templo.
 
 Unos sesenta años después de su muerte, un edificio lleva todavía su nombre: el pretorio de Hērōdēs, en [[Kaisareia-au-bord-de-la-mer|Kaisareia]], a la orilla del mar. [[Shaʾul-de-Tarsos|Shāʾūl]] está custodiado allí mientras espera que el gobernador lo escuche (*Hechos de los Apóstoles* 23:35).
 
@@ -60,3 +60,5 @@ Otras dos personas lo llevan.
 G2264 · Ἡρῴδης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἡρώδης.
+
+Nature : personne

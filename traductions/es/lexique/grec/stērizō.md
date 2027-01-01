@@ -17,7 +17,7 @@ Lo que se fija así ya no se mueve. En la historia del rico y de [[ʾElʿazar-le
 
 ### Poner la cara
 
-La Septuaginta, la traducción griega de la Biblia hebrea, pone *stērizō* diez de las quince veces para (*sīm* / שִׂים | *stērizō* / στηρίζω), un verbo hebreo muy corriente: poner, colocar. Se lee cuando **YHWH** le dice a [[Yeḥezqeʾl|Yəḥèzqéʾl]] que ponga la cara hacia las montañas de [[Yisraʾel|Yisřāʾél]] (*Ezequiel* 6:2).
+La Septuaginta, la traducción griega de la Biblia hebrea, pone *stērizō* diez de las quince veces para (*sīm* / שִׂים | *stērizō* / στηρίζω), un verbo hebreo muy corriente: poner, colocar. Se lee cuando **YHWH** le dice a [[Yeḥezqeʾl|YəḥèzqÉʾl]] que ponga la cara hacia las montañas de [[Yisraʾel|YisřāʾÉl]] (*Ezequiel* 6:2).
 
 *Lucas* tiene el mismo giro: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «fijó *la cara para ir a* [[Yerushalayim|Yəřūshālayim]]» (*Lucas* 9:51). En español, la Reina-Valera lo conserva: «afirmó su rostro». Otras Biblias escriben más bien que tomó una decisión. ==El griego dice la cara.==
 

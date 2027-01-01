@@ -25,7 +25,7 @@ Three forms are found as early as *Genesis*:
 
 Where does she come from? Four chapters earlier, [[Pařʿoh]] had showered [[ʾAvřām]] with animals, servants and **shəfāḥōth** (*Genesis* 12:16). She was perhaps among them. The text does not say; it lets the reader remember it.
 
-Listen to the verb too. [[Sarai|Sāřay]] bends her down, **ʿānāh** (*Genesis* 16:6). One chapter before, the same verb announced what the descendants of [[ʾAvřām]] would suffer in a foreign land (*Genesis* 15:13). And it will return when [[Mitsřayim]] bends [[Yisraʾel|Yisřāʾél]] down (*Exodus* 1:11-12). ==The first one bent down is a [[Mitsrayim|Mitsřīth]], in the tent of [[ʾAvřām]].==
+Listen to the verb too. [[Sarai|Sāřay]] bends her down, **ʿānāh** (*Genesis* 16:6). One chapter before, the same verb announced what the descendants of [[ʾAvřām]] would suffer in a foreign land (*Genesis* 15:13). And it will return when [[Mitsřayim]] bends [[Yisraʾel|YisřāʾÉl]] down (*Exodus* 1:11-12). ==The first one bent down is a [[Mitsrayim|Mitsřīth]], in the tent of [[ʾAvřām]].==
 
 ## When the land means the people
 
@@ -70,3 +70,5 @@ Mitsri · Mitsrit · Mitsrim
 
 4713 · מִצְרִי
 G124 · Αἰγύπτιος
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Yəḥèzqéʾl, kohén der zwanzigsten Dienstabteilung
+# YəḥèzqÉʾl, kohén der zwanzigsten Dienstabteilung
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yəḥèzqéʾl* / יְחֶזְקֵאל) bedeutet „Gott stärkt“, er macht stark.
+(*YəḥèzqÉʾl* / יְחֶזְקֵאל) bedeutet „Gott stärkt“, er macht stark.
 
 ## Der Name eines nāvīʾ
 
-Dieser **kohén** trägt denselben Namen wie [[Yeḥezqeʾl|Yəḥèzqéʾl]], der **nāvīʾ**, der den Verbannten in [[Bavel|Bāvèl]] die Worte von **YHWH** bringt. Auch der **nāvīʾ** ist aus einer Familie von **kohănīm** (*Ezechiel* 1:3). Aber ungefähr vier Jahrhunderte trennen die beiden. Dieser hier lebt zur Zeit von [[Dawid|Dāwid]]. Das Los gibt ihm die zwanzigste Dienstabteilung, nach [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1. Chronik* 24:16). Man weiß nicht, ob sie aus derselben Familie sind.
+Dieser **kohén** trägt denselben Namen wie [[Yeḥezqeʾl|YəḥèzqÉʾl]], der **nāvīʾ**, der den Verbannten in [[Bavel|Bāvèl]] die Worte von **YHWH** bringt. Auch der **nāvīʾ** ist aus einer Familie von **kohănīm** (*Ezechiel* 1:3). Aber ungefähr vier Jahrhunderte trennen die beiden. Dieser hier lebt zur Zeit von [[Dawid|Dāwid]]. Das Los gibt ihm die zwanzigste Dienstabteilung, nach [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh]] (*1. Chronik* 24:16). Man weiß nicht, ob sie aus derselben Familie sind.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeḥezqeʾl|Yəḥèzqéʾl, Sohn von Būzī]]
+- [[Yeḥezqeʾl|YəḥèzqÉʾl, Sohn von Būzī]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · יְחֶזְקֵאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3168 gehört ihnen allen.
+
+Nature : personne

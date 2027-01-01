@@ -12,7 +12,7 @@
 
 ## Ein Name, den man schon in der Wüste gelesen hat
 
-Pèlèth ist der ältere der beiden Söhne von [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], in der Familie von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1. Chronik* 2:33).
+Pèlèth ist der ältere der beiden Söhne von [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], in der Familie von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1. Chronik* 2:33).
 
 Ein anderer [[Pelet-pere-de-ʾOn|Pèlèth]] wird im Buch *Numeri* erwähnt. Er ist aus dem Stamm [[Reʾuven|Řəʾūvén]], und sein Sohn [[ʾOn|ʾŌn]] erhebt sich mit [[Qoraḥ|Qořaḥ]] gegen [[Mosheh|Moshèh]] (*Numeri* 16:1). Die beiden Männer haben nur den Namen gemeinsam. Von diesem hier erzählt die Liste nichts.
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · פֶּלֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 6431 gehört ihnen allen.
+
+Nature : personne

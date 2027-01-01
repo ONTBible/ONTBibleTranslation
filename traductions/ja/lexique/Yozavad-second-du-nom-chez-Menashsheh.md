@@ -13,7 +13,7 @@
 
 ## 七人の五番目
 
-[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の七人の長が、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）への道で[[Dawid|Dāwid]]（ダーウィㇳ゙）に加わります。このYōzāvād（ヨーザーヴァーㇳ゙）は五番目で、[[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]]（ミーッハーエーㇽ゚）と[[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]]（エ˘リ゚ーフーʾ）の間にいます（*歴代誌上* 12:21 (12:20)）。[[Yozavad-premier-du-nom-chez-Menashsheh|最初のYōzāvād（ヨーザーヴァーㇳ゙）]]は、もう二番目に挙げられています。書き写す人が、同じ名をうっかり二度書いたのだと思えるかもしれません。けれどもヘブライ語本文は、確かに二人とも数え、全員を「*千人の頭*」と呼んでいます。それぞれが千人を従えているのです。
+[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）の七人の長が、[[Tsiqlag|Tsīqəlag]]（ツィーʿケ˘ラ゚ㇰ゙）への道で[[Dawid|Dāwid]]（ダーウィㇳ゙）に加わります。このYōzāvād（ヨーザーヴァーㇳ゙）は五番目で、[[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl]]（ミーッハーエーㇽ゚）と[[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]]（エ˘リ゚ーフーʾ）の間にいます（*歴代誌上* 12:21 (12:20)）。[[Yozavad-premier-du-nom-chez-Menashsheh|最初のYōzāvād（ヨーザーヴァーㇳ゙）]]は、もう二番目に挙げられています。書き写す人が、同じ名をうっかり二度書いたのだと思えるかもしれません。けれどもヘブライ語本文は、確かに二人とも数え、全員を「*千人の頭*」と呼んでいます。それぞれが千人を従えているのです。
 
 ## 同じ名の人
 
@@ -22,13 +22,13 @@
 - [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（ヨーザーヴァーㇳ゙）、外の仕事を受け持つ人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（ヨーザーヴァーㇳ゙）、Yéshūaʿ（イェーシューァʿ）の息子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（ヨーザーヴァーㇳ゙）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · יוֹזָבָד
 
 この名を持つ人は何人もいます。3107番は、その全員に共通の番号です。
+
+Nature : personne

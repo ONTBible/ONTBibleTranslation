@@ -20,9 +20,9 @@ The other twenty uses are in *Revelation*, and they are always the same beings. 
 
 “Animals” brings them down, and “beasts”, the word of the King James Version, is misleading, because the beast that comes up out of the sea has another name, *thērion* (*Revelation* 13:1). ==It is better to say: the four living beings.==
 
-### Those of [[Yeḥezqeʾl|Yəḥèzqéʾl]]
+### Those of [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] had seen, in the middle of a fire, “*the likeness of four* ḥayyōth” (*Ezekiel* 1:5). This is the plural of (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), the living being. In the Septuagint, the Greek translation of the Hebrew Bible, *zōon* stands for this word in 10 of the 14 uses compared. In his vision, each one has all four faces at once: man, lion, bull, eagle (*Ezekiel* 1:10).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] had seen, in the middle of a fire, “*the likeness of four* ḥayyōth” (*Ezekiel* 1:5). This is the plural of (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), the living being. In the Septuagint, the Greek translation of the Hebrew Bible, *zōon* stands for this word in 10 of the 14 uses compared. In his vision, each one has all four faces at once: man, lion, bull, eagle (*Ezekiel* 1:10).
 
 ## How we know this
 

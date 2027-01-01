@@ -31,7 +31,7 @@ Manchmal hat niemand gerufen. Noch am Fuß des [[Sinai|Sīnay]] rottet sich das 
 
 ## Ob es gut ausgeht, sagt das Wort nicht
 
-Mit Gottesdienst hat ein ==qāhāl== nicht immer zu tun. Es kann eine Menge sein, die heranrückt. [[Moʾav|Mōʾāv]] sieht [[Yisraʾel|Yisřāʾél]] kommen und sagt: „*Jetzt frisst dieser ==qāhāl== alles um uns herum ab, wie das Rind das Gras auf dem Feld*“ (Numeri 22:4). Es gibt den „*==qāhāl== der Übeltäter*“ (Psalmen 26:5) und sogar den der **řəfāʾīm**, der Toten (Sprichwörter 21:16).
+Mit Gottesdienst hat ein ==qāhāl== nicht immer zu tun. Es kann eine Menge sein, die heranrückt. [[Moʾav|Mōʾāv]] sieht [[Yisraʾel|YisřāʾÉl]] kommen und sagt: „*Jetzt frisst dieser ==qāhāl== alles um uns herum ab, wie das Rind das Gras auf dem Feld*“ (Numeri 22:4). Es gibt den „*==qāhāl== der Übeltäter*“ (Psalmen 26:5) und sogar den der **řəfāʾīm**, der Toten (Sprichwörter 21:16).
 
 ==Was eine solche Versammlung wert ist, hängt davon ab, wem sie gehört.== Deshalb heißt es auch *qəhal YHWH*, der ==qāhāl== von **YHWH** (Numeri 16:3).
 

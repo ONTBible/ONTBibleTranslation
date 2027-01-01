@@ -41,3 +41,5 @@ Celui qui écrit : [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Quatre des sept vi
 G3963 · Πάτμος
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

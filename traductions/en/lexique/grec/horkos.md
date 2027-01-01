@@ -20,7 +20,7 @@ For the ancient Greeks, the (*horkos* / ὅρκος) is first of all the thing b
 
 The Septuagint, the Greek translation of the Hebrew Bible, almost always puts it for (*shəvūʿāh* / שְׁבוּעָה | *horkos* / ὅρκος), the oath: 20 of the 24 uses compared. In Hebrew, the noun looks like its verb, *nishbaʿ*, “to swear”. Greek takes two different words.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] recalls in this way “*the* horkon *that he swore to* [[ʾAvraham|ʾAvřāhām]] *our father*” (*Luke* 1:73).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] recalls in this way “*the* horkon *that he swore to* [[ʾAvraham|ʾAvřāhām]] *our father*” (*Luke* 1:73).
 
 ### A king held to his word
 

@@ -1,4 +1,4 @@
-# Bəsōdəyāh
+# BəsōdəYāh
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Bəsōdəyāh* / בְּסוֹדְיָה) significa quizá «en el secreto de Yāh», en el pequeño círculo de aquellos en quienes él confía. Yāh es una forma corta de **YHWH**.
+(*BəsōdəYāh* / בְּסוֹדְיָה) significa quizá «en el secreto de Yāh», en el pequeño círculo de aquellos en quienes él confía. Yāh es una forma corta de **YHWH**.
 
 ## Su hijo en la puerta vieja
 
-Una puerta de [[Yerushalayim|Yəřūshālayim]] se llamaba la puerta de la Yəshānāh, «la vieja». Dos hombres la reparan juntos: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] y [[Meshullam-fils-de-Besodeyah|Məshullām]], hijo de Bəsōdəyāh (*Nehemías* 3:6). El nombre de Bəsōdəyāh solo está escrito en este versículo. Nadie más lo lleva en la Biblia.
+Una puerta de [[Yerushalayim|Yəřūshālayim]] se llamaba la puerta de la Yəshānāh, «la vieja». Dos hombres la reparan juntos: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] y [[Meshullam-fils-de-Besodeyah|Məshullām]], hijo de BəsōdəYāh (*Nehemías* 3:6). El nombre de BəsōdəYāh solo está escrito en este versículo. Nadie más lo lleva en la Biblia.
 
 ## Ver también
 
@@ -28,3 +28,5 @@ Su hijo: [[Meshullam-fils-de-Besodeyah|Məshullām]].
 ## Source
 
 1152 · בְּסוֹדְיָה
+
+Nature : personne

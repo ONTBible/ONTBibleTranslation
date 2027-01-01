@@ -1,4 +1,4 @@
-# ʾŌnām, Sohn von Yəřaḥməʾél
+# ʾŌnām, Sohn von YəřaḥməʾÉl
 
 ## Aussprache
 
@@ -13,15 +13,15 @@
 
 ## Der längste Zweig
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] hat sechs Söhne. Bei vieren von ihnen liest man nur den Namen. ʾŌnām, der Sohn der zweiten Frau, bekommt fast alles, was folgt.
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] hat sechs Söhne. Bei vieren von ihnen liest man nur den Namen. ʾŌnām, der Sohn der zweiten Frau, bekommt fast alles, was folgt.
 
 Er hat zwei Söhne, [[Shammay-fils-d-ʾOnam|Shammay]] und [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1. Chronik* 2:28). Die Linie von [[Shammay-fils-d-ʾOnam|Shammay]] geht über Generationen weiter, bis ans Ende der Liste (*1. Chronik* 2:41). Die von [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] endet früher.
 
 ## Siehe auch
 
-Die Eltern: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], der Vater, und [[ʿAtarah|ʿĂtāřāh]], die Mutter.
+Die Eltern: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], der Vater, und [[ʿAtarah|ʿĂtāřāh]], die Mutter.
 
-Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] und [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]].
+Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] und [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]].
 
 Die Kinder: [[Shammay-fils-d-ʾOnam|Shammay]] und [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]].
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אוֹנָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 208 gehört ihnen allen.
+
+Nature : personne

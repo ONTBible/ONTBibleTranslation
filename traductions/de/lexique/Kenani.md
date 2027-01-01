@@ -25,3 +25,5 @@ Im nächsten Vers rufen acht [[Lewi|Ləwiyyim]] die Menge auf, sich zu erheben. 
 ## Source
 
 3662 · כְּנָנִי
+
+Nature : personne

@@ -26,7 +26,7 @@ Die kleine Stadt as-Samuʿ, etwa zwölf Kilometer südlich von [[Ḥevron|Ḥèv
 
 ## Siehe auch
 
-Der ihr Vater genannt wird: [[Yishbaḥ|Yishbāḥ]]. Die, deren Familie zu ihr gehört: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Der ihr Vater genannt wird: [[Yishbaḥ|Yishbāḥ]]. Die, deren Familie zu ihr gehört: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Der ihr Vater genannt wird: [[Yishbaḥ|Yishbāḥ]]. Die, deren Familie zu ihr 
 ## Source
 
 851 · אֶשְׁתְּמֹעַ
+
+Nature : lieu

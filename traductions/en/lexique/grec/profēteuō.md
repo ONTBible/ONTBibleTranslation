@@ -16,7 +16,7 @@ The English word “prophesy” makes us think of the future. The verb can go th
 
 ### The verb of the nāvīʾ
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 64 of the 67 uses compared stand for (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω), the verb of the **nāvīʾ**. In the wilderness, the **Řūaḥ** comes to rest on seventy elders, and they begin to act as **nəvīʾīm** (*Numbers* 11:25). ==The **Řūaḥ** comes first, and the words follow.== The announcement made by [[Yoʾel|Yōʾél]] keeps this order: “*I will pour out some of my* **Řūaḥ** *on all* **bāsāř**, *and your sons and your daughters* profēteusousin” (*Acts of the Apostles* 2:17).
+In the Septuagint, the Greek translation of the Hebrew Bible, 64 of the 67 uses compared stand for (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω), the verb of the **nāvīʾ**. In the wilderness, the **Řūaḥ** comes to rest on seventy elders, and they begin to act as **nəvīʾīm** (*Numbers* 11:25). ==The **Řūaḥ** comes first, and the words follow.== The announcement made by [[Yoʾel|YōʾÉl]] keeps this order: “*I will pour out some of my* **Řūaḥ** *on all* **bāsāř**, *and your sons and your daughters* profēteusousin” (*Acts of the Apostles* 2:17).
 
 ### Without knowing it, or in mockery
 

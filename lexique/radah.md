@@ -15,7 +15,7 @@ Le meilleur moyen de savoir ce que dit ==řādāh== (*řādāh* / רָדָה), c
 
 ## Un verbe de maître et de roi
 
-C'est un mot fort. Il ne faut pas l'adoucir. [[Shelomoh|Shəlomoh]] *řādāh* sur tous les rois d'un côté du Fleuve (*1 Rois* 5:4 (4:24)). Trois mille trois cents contremaîtres *řādāh* le peuple qui taille les pierres du Temple (*1 Rois* 5:30 (5:16)). Quand [[Yisraʾel|Yisřāʾél]] s'égare, ce sont ses ennemis qui le *řādāh* (*Lévitique* 26:17).
+C'est un mot fort. Il ne faut pas l'adoucir. [[Shelomoh|Shəlomoh]] *řādāh* sur tous les rois d'un côté du Fleuve (*1 Rois* 5:4 (4:24)). Trois mille trois cents contremaîtres *řādāh* le peuple qui taille les pierres du Temple (*1 Rois* 5:30 (5:16)). Quand [[Yisraʾel|YisřāʾÉl]] s'égare, ce sont ses ennemis qui le *řādāh* (*Lévitique* 26:17).
 
 Le mot dit donc ==une autorité réelle, qui se fait obéir==. Il ne dit pas encore si elle est bonne.
 
@@ -23,7 +23,7 @@ Le mot dit donc ==une autorité réelle, qui se fait obéir==. Il ne dit pas enc
 
 C'est la phrase autour du verbe qui le juge. Un frère tombé dans la misère se vend à toi. Il travaillera sous tes ordres. Mais : « *tu ne le ==řādāh== pas avec brutalité, tu craindras ton* **ʾĔlohīm** » (*Lévitique* 25:43). La même défense revient trois fois dans le chapitre.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] reprend ces mots contre les bergers de [[Yisraʾel|Yisřāʾél]], c'est-à-dire ses chefs. La bête faible, vous ne l'avez pas fortifiée ; la malade, vous ne l'avez pas soignée ; la perdue, vous ne l'avez pas cherchée. « *Vous les avez ==řādāh== par la force et avec brutalité* » (*Ézéchiel* 34:4).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] reprend ces mots contre les bergers de [[Yisraʾel|YisřāʾÉl]], c'est-à-dire ses chefs. La bête faible, vous ne l'avez pas fortifiée ; la malade, vous ne l'avez pas soignée ; la perdue, vous ne l'avez pas cherchée. « *Vous les avez ==řādāh== par la force et avec brutalité* » (*Ézéchiel* 34:4).
 
 Le Psaume 72 montre l'autre visage. Il souhaite au roi de *řādāh* « *d'une mer à l'autre* », et il dit pourquoi : ==« *car il délivre le pauvre qui crie* »== (*Psaumes* 72:8, 12).
 

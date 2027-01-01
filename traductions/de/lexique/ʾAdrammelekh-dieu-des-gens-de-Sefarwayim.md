@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · אַדְרַמֶּלֶךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 152 gehört ihnen allen.
+
+Nature : dieu

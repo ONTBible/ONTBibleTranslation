@@ -31,3 +31,5 @@ Su casa: [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]], su padre.
 ## Source
 
 1136 · בֶּן־חֶסֶד
+
+Nature : personne

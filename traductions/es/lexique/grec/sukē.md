@@ -23,7 +23,7 @@ Un hombre tenía una *sukē* plantada en su viña. «*Vino a buscar fruto en ell
 
 Cuando la rama se le pone tierna y le brotan las hojas, «*ustedes saben que el verano está cerca*» (*Marcos* 13:28).
 
-Bajo una *sukē*, por último, un hombre fue visto antes de ser llamado. «*Cuando estabas debajo de la* sukēn, *te vi*», le dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Juan* 1:48). El relato no dice qué hacía allí.
+Bajo una *sukē*, por último, un hombre fue visto antes de ser llamado. «*Cuando estabas debajo de la* sukēn, *te vi*», le dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*Juan* 1:48). El relato no dice qué hacía allí.
 
 ## Cómo lo sabemos
 

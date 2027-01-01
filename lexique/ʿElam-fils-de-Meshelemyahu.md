@@ -1,4 +1,4 @@
-# ʿÉlām, fils de Məshèlèmyāhū
+# ʿÉlām, fils de MəshèlèmYāhū
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Portier, pas étranger
 
-Malgré son nom, cet homme n'est pas du pays de ʿÉlām. Il est de [[Lewi|Léwī]], dans la famille de [[Qoraḥ|Qořaḥ]], qui garde les portes du sanctuaire. Son père [[Meshelemyahu|Məshèlèmyāhū]] a sept fils, et il est le cinquième (*1 Chroniques* 26:3). Le texte donne le rang de chacun, comme on range des hommes avant de leur confier un poste. Il ne dit pas pourquoi on lui a donné le nom d'un pays lointain.
+Malgré son nom, cet homme n'est pas du pays de ʿÉlām. Il est de [[Lewi|Léwī]], dans la famille de [[Qoraḥ|Qořaḥ]], qui garde les portes du sanctuaire. Son père [[Meshelemyahu|MəshèlèmYāhū]] a sept fils, et il est le cinquième (*1 Chroniques* 26:3). Le texte donne le rang de chacun, comme on range des hommes avant de leur confier un poste. Il ne dit pas pourquoi on lui a donné le nom d'un pays lointain.
 
 ## Voir aussi
 
-Sa maison : [[Meshelemyahu|Məshèlèmyāhū]] son père.
+Sa maison : [[Meshelemyahu|MəshèlèmYāhū]] son père.
 
-Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Le même nom
 
@@ -27,7 +27,7 @@ Cinq autres personnes le portent.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancêtre d'une famille du premier retour]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, chef du peuple sous Nəḥèmyāh]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, chef du peuple sous NəḥèmYāh]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, fils de Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, présent à la fête du mur]]
 
@@ -43,3 +43,5 @@ Cinq autres personnes le portent.
 — · עֵילָם
 
 Plusieurs personnes portent ce nom ; le numéro 5867 est le leur à toutes.
+
+Nature : personne

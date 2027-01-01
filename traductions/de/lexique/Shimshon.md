@@ -14,11 +14,11 @@
 
 ## Was der Text daraus macht
 
-Er wird angekündigt, bevor er gezeugt ist. Ein **malʾākh** von **YHWH** kommt zur **ʾishshāh** von [[Mānōaḥ]], die keine Kinder bekam, und sagt ihr, dass das Kind *nāzīř* von **ʾĔlohīm** sein wird, ==vom Mutterleib an==: abgesondert, und kein Schermesser wird auf seinen Kopf kommen. Dann ein seltsamer Satz: Er wird ==anfangen==, [[Yisřāʾél]] aus der Hand der [[Pelishtim|Pəlishtīm]] zu befreien. Anfangen, nicht vollenden.
+Er wird angekündigt, bevor er gezeugt ist. Ein **malʾākh** von **YHWH** kommt zur **ʾishshāh** von [[Mānōaḥ]], die keine Kinder bekam, und sagt ihr, dass das Kind *nāzīř* von **ʾĔlohīm** sein wird, ==vom Mutterleib an==: abgesondert, und kein Schermesser wird auf seinen Kopf kommen. Dann ein seltsamer Satz: Er wird ==anfangen==, [[YisřāʾÉl]] aus der Hand der [[Pelishtim|Pəlishtīm]] zu befreien. Anfangen, nicht vollenden.
 
 Die **řūaḥ** von **YHWH** beginnt ihn zwischen [[Tsorʿah|Tsořʿāh]] und [[ʾEshtaʾol|ʾÈshtāʾol]] anzutreiben. Später ==stürzt sie auf ihn herab== — das Verb ist *tsālaḥ*, das, was losspringt und durchdringt, dasselbe, das *Amos* 5:6 für ein Feuer verwendet —, und ein Löwe zerreißt unter seinen Händen wie ein Zicklein. Die Kraft wird nie seine eigene genannt: ==Sie kommt über ihn==.
 
-Der Rest ist eine Reihe von Taten, die er allein vollbringt. Ein Rätsel über Honig, den er in einem Kadaver gefunden hat, dreihundert Füchse, mit Fackeln in die Kornfelder losgelassen, ein Eselskiefer, die Tore von [[ʿAzzāh]], ausgerissen und auf den Schultern getragen, bis auf den Gipfel des Berges, der [[Ḥevron|Ḥèvřōn]] gegenüberliegt (*Richter* 16:3). Er richtet [[Yisřāʾél]] zwanzig Jahre lang, und er führt nie jemanden an.
+Der Rest ist eine Reihe von Taten, die er allein vollbringt. Ein Rätsel über Honig, den er in einem Kadaver gefunden hat, dreihundert Füchse, mit Fackeln in die Kornfelder losgelassen, ein Eselskiefer, die Tore von [[ʿAzzāh]], ausgerissen und auf den Schultern getragen, bis auf den Gipfel des Berges, der [[Ḥevron|Ḥèvřōn]] gegenüberliegt (*Richter* 16:3). Er richtet [[YisřāʾÉl]] zwanzig Jahre lang, und er führt nie jemanden an.
 
 ### Die letzte Szene
 
@@ -51,3 +51,5 @@ Das Haus: [[Mānōaḥ]], sein Vater. Die ihn ausliefert: [[Delilah|Dəlīlāh]]
 
 8123 · שִׁמְשׁוֹן
 G4546 · Σαμψών
+
+Nature : personne

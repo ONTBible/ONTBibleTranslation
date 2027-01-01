@@ -23,7 +23,7 @@ De ahí, la palabra pasa a las personas. Las ovejas no seguirán a un *allotrios
 
 ### Tres palabras hebreas debajo
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra es frecuente. De 110 usos comparados, traduce 31 veces (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος), «extranjero», 31 veces *zāř*, el que no es de dentro, y 24 veces *nékhāř*, también «extranjero». El *nokhřī* de *1 Reyes* 8:41 es el hombre que no es de [[Yisraʾel|Yisřāʾél]] y que viene de un país lejano.
+En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra es frecuente. De 110 usos comparados, traduce 31 veces (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος), «extranjero», 31 veces *zāř*, el que no es de dentro, y 24 veces *nékhāř*, también «extranjero». El *nokhřī* de *1 Reyes* 8:41 es el hombre que no es de [[Yisraʾel|YisřāʾÉl]] y que viene de un país lejano.
 
 *Hechos de los Apóstoles* 7:6 recuerda la palabra dicha a [[ʾAvraham|ʾAvřāhām]]: su **zèřaʿ** vivirá de paso «*en una* **ʾèřèts** allotria». El hebreo de *Génesis* 15:13 lo dice con toda sencillez: «*en una* **ʾèřèts** *que no es de ellos*».
 

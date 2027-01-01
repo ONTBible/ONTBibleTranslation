@@ -27,3 +27,5 @@ Dann öffnet [[Shaʾul-de-Tarsos|Shāʾūl]] den Kreis: „*Grüßt einander*“
 G3652 · Ὀλυμπᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ὀλυμπᾶς.
+
+Nature : personne

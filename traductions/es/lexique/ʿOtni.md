@@ -13,13 +13,13 @@
 
 ## El primero de los nietos
 
-[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] es el primogénito de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], un portero de la casa de **YHWH**. Él mismo tiene hijos, y a ʿOthnī se lo nombra a la cabeza (*1 Crónicas* 26:7). La frase que los presenta dice dos cosas. Dirigen la casa de su padre, y son **gibbōřīm** de valor, hombres fuertes (*1 Crónicas* 26:6). Guardar una puerta pide, pues, tanta fuerza como confianza. El nombre de ʿOthnī no se lee en ningún otro lugar.
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] es el primogénito de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], un portero de la casa de **YHWH**. Él mismo tiene hijos, y a ʿOthnī se lo nombra a la cabeza (*1 Crónicas* 26:7). La frase que los presenta dice dos cosas. Dirigen la casa de su padre, y son **gibbōřīm** de valor, hombres fuertes (*1 Crónicas* 26:6). Guardar una puerta pide, pues, tanta fuerza como confianza. El nombre de ʿOthnī no se lee en ningún otro lugar.
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], su padre.
 
-Sus hermanos: [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] y [[Semakhyahu|Səmakhyāhū]].
+Sus hermanos: [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] y [[Semakhyahu|SəmakhYāhū]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos: [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]],
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

@@ -21,13 +21,13 @@ For Tsūʿāř, the Bible gives no explanation.
 
 ## Named with his son
 
-He is from the tribe of [[Yissakhar|Yissākhāř]]. His name comes back five times in *Numbers*, and each time behind that of [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], his son: when the men are counted, when the camp is arranged, twice on the day of the offering, then at the departure from the [[Sinai|Sīnay]].
+He is from the tribe of [[Yissakhar|Yissākhāř]]. His name comes back five times in *Numbers*, and each time behind that of [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl]], his son: when the men are counted, when the camp is arranged, twice on the day of the offering, then at the departure from the [[Sinai|Sīnay]].
 
-About ten men in the Bible are called Nəthanʾél. “*Son of Tsūʿāř*” is enough to say which one is meant.
+About ten men in the Bible are called NəthanʾÉl. “*Son of Tsūʿāř*” is enough to say which one is meant.
 
 ## See also
 
-Son: [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
+Son: [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl]].
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Son: [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]].
 ## Source
 
 6686 · צוּעָר
+
+Nature : personne

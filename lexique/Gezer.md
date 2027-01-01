@@ -27,7 +27,7 @@ Dans *1 Chroniques* 20:4, c'est là que [[Sibbekhay|Sibbəkhay]] tue un guerrier
 
 ## Ce que la terre a gardé
 
-Un roi de [[Mitsrayim|Mitsřayim]], Merneptah, se vante déjà sur une pierre d'avoir pris Gèzèř. La même pierre nomme [[Yisraʾel|Yisřāʾél]].
+Un roi de [[Mitsrayim|Mitsřayim]], Merneptah, se vante déjà sur une pierre d'avoir pris Gèzèř. La même pierre nomme [[Yisraʾel|YisřāʾÉl]].
 
 Près de la butte, on a trouvé des rochers où quelqu'un a gravé « *limite de Gèzèř* ». C'est ainsi qu'on est sûr de l'endroit.
 
@@ -47,3 +47,5 @@ Son roi : [[Horam|Hořām]]. Celui qui la rebâtit : [[Shelomoh|Shəlomoh]]. Les
 ## Source
 
 1507 · גֶּזֶר
+
+Nature : lieu

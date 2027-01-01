@@ -10,7 +10,7 @@
 
 Se toma una tierra, y luego pasa a ser la parte de alguien. (*kataklēronomeō* / κατακληρονομέω) contiene *klēros*, el lote, la parte que le toca a cada uno. El verbo va en los dos sentidos. Puede decir «recibir en herencia», y puede decir «dar en herencia».
 
-El único uso va en el segundo sentido. [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta lo que **ʾĔlohīm** hizo por [[Yisraʾel|Yisřāʾél]] después del desierto: «*tras derribar a siete* **gōyim** *en la* **ʾèřèts** *de* [[Kenaʿan|Kənaʿan]], kateklēronomēsen *su* **ʾèřèts**» (*Hechos de los Apóstoles* 13:19). La frase no repite a quién. El relato habla del pueblo desde el comienzo.
+El único uso va en el segundo sentido. [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta lo que **ʾĔlohīm** hizo por [[Yisraʾel|YisřāʾÉl]] después del desierto: «*tras derribar a siete* **gōyim** *en la* **ʾèřèts** *de* [[Kenaʿan|Kənaʿan]], kateklēronomēsen *su* **ʾèřèts**» (*Hechos de los Apóstoles* 13:19). La frase no repite a quién. El relato habla del pueblo desde el comienzo.
 
 ## Cómo lo sabemos
 

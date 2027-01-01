@@ -1,4 +1,4 @@
-# Tsādōq, Oberhaupt des Volkes unter Nəḥèmyāh
+# Tsādōq, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -13,9 +13,9 @@
 
 ## Am selben Platz wie auf der Mauer?
 
-Tsādōq ist der fünfundzwanzigste der Oberhäupter des Volkes. Sein Nachbar ist [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemia* 10:22 (10:21)).
+Tsādōq ist der fünfundzwanzigste der Oberhäupter des Volkes. Sein Nachbar ist [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] (*Nehemia* 10:22 (10:21)).
 
-An der Mauer arbeitete ein [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], Sohn von [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], direkt neben dem Enkel eines [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]] (*Nehemia* 3:4). Die beiden Familien waren also vielleicht Nachbarn, und dann wäre es derselbe Tsādōq. Aber ein anderer hat die Mauer vor seinem Haus ausgebessert, und ein dritter ist Schreiber (*Nehemia* 3:29 und 13:13). Man kann es nicht entscheiden.
+An der Mauer arbeitete ein [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], Sohn von [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], direkt neben dem Enkel eines [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]] (*Nehemia* 3:4). Die beiden Familien waren also vielleicht Nachbarn, und dann wäre es derselbe Tsādōq. Aber ein anderer hat die Mauer vor seinem Haus ausgebessert, und ein dritter ist Schreiber (*Nehemia* 3:29 und 13:13). Man kann es nicht entscheiden.
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Sieben weitere Personen tragen ihn.
 — · צָדוֹק
 
 Mehrere Personen tragen diesen Namen; die Nummer 6659 gehört ihnen allen.
+
+Nature : personne

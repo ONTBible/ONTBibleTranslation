@@ -11,11 +11,11 @@
 
 (*Hémān* / הֵימָן). The name means “faithful”. It is from the family of the word *ʾāmén*.
 
-## The grandson of Shəmūʾél
+## The grandson of ShəmūʾÉl
 
-Hémān is from the tribe of [[Lewi|Léwī]]. His father is called [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], and his grandfather is [[Shemuʾel|Shəmūʾél]], the **nāvīʾ** (*1 Chronicles* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] had turned out badly: a judge in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], he took money to twist his judgments (*1 Samuel* 8:2-3).
+Hémān is from the tribe of [[Lewi|Léwī]]. His father is called [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]], and his grandfather is [[Shemuʾel|ShəmūʾÉl]], the **nāvīʾ** (*1 Chronicles* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] had turned out badly: a judge in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], he took money to twist his judgments (*1 Samuel* 8:2-3).
 
-A more distant ancestor is [[Qoraḥ|Qořaḥ]], swallowed by the earth for having risen up against [[Mosheh|Moshèh]]. The book goes back in this way through more than twenty names, from Hémān to [[Yisraʾel|Yisřāʾél]], the father of the twelve tribes.
+A more distant ancestor is [[Qoraḥ|Qořaḥ]], swallowed by the earth for having risen up against [[Mosheh|Moshèh]]. The book goes back in this way through more than twenty names, from Hémān to [[Yisraʾel|YisřāʾÉl]], the father of the twelve tribes.
 
 ## Cymbals of bronze
 
@@ -37,7 +37,7 @@ Hémān does more than sing. He is called *ḥozéh* of the **mèlèkh**: a seer
 
 When [[Shelomoh|Shəlomoh]]'s temple is ready, the singers are there, Hémān with them, his sons and his relatives. They wear fine linen. They stand to the east of the altar. A hundred and twenty **kohănīm** blow trumpets. In the end they all make a single voice heard, and the house fills with a cloud (*2 Chronicles* 5:12-13).
 
-Nearly three centuries later, two of his descendants help to purify this temple, under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chronicles* 29:14). Under [[Yoʾshiyyahu|Yoʾshiyyāhū]] still, the singers take their places as Hémān and the others had ordered (*2 Chronicles* 35:15).
+Nearly three centuries later, two of his descendants help to purify this temple, under the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Chronicles* 29:14). Under [[Yoʾshiyyahu|YoʾshiYYāhū]] still, the singers take their places as Hémān and the others had ordered (*2 Chronicles* 35:15).
 
 ## And psalm 88?
 
@@ -45,9 +45,9 @@ This psalm is attributed to “*Hémān the [[ʾEzraḥi|ʾÈzřāḥī]]*” (*
 
 ## See also
 
-House: [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], the father.
+House: [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]], the father.
 
-His children: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] and [[Maḥaziʾot|Maḥăzīʾōth]], and others.
+His children: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] and [[Maḥaziʾot|Maḥăzīʾōth]], and others.
 
 ## The same name
 
@@ -67,3 +67,5 @@ Two other people bear it.
 — · הֵימָן
 
 Several people bear this name; the number 1968 belongs to all of them.
+
+Nature : personne

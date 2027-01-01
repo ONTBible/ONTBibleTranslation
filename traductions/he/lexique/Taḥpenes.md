@@ -30,3 +30,5 @@
 ## Source
 
 8472 · תַּחְפְּנֵיס
+
+Nature : personne

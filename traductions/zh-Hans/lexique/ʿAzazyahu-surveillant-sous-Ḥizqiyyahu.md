@@ -1,4 +1,4 @@
-# ʿĂzazyāhū（亚˘扎兹雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督
+# ʿĂzazYāhū（亚˘扎兹雅¯胡¯），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督
 
 ## 读音
 
@@ -10,18 +10,18 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂzazyāhū* / עֲזַזְיָהוּ）（亚˘扎兹雅¯胡¯）的意思是“**YHWH** 是有力量的”。
+（*ʿĂzazYāhū* / עֲזַזְיָהוּ）（亚˘扎兹雅¯胡¯）的意思是“**YHWH** 是有力量的”。
 
 ## 十个人里的第二个
 
-为了看管百姓送来的东西，[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）王和圣殿的主管指派了十个人。ʿĂzazyāhū（亚˘扎兹雅¯胡¯）是第二个，排在 [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]]（耶希¯埃勒）后面（*历代志下* 31:13）。不要把他和更早的一个 [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]]（亚˘扎兹雅¯胡¯）弄混，那一个在 [[Dawid|Dāwid]]（达¯威德）的时代，在 **YHWH** 的约柜前面弹里拉琴（*历代志上* 15:21）。
+为了看管百姓送来的东西，[[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）王和圣殿的主管指派了十个人。ʿĂzazYāhū（亚˘扎兹雅¯胡¯）是第二个，排在 [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl]]（耶希¯埃勒）后面（*历代志下* 31:13）。不要把他和更早的一个 [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]]（亚˘扎兹雅¯胡¯）弄混，那一个在 [[Dawid|Dāwid]]（达¯威德）的时代，在 **YHWH** 的约柜前面弹里拉琴（*历代志上* 15:21）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū（亚˘扎兹雅¯胡¯），Dāwid（达¯威德）时期弹琴的人]]
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū（亚˘扎兹雅¯胡¯），Hōshéaʿ（荷¯谢娅鄂）的父亲]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū（亚˘扎兹雅¯胡¯），Dāwid（达¯威德）时期弹琴的人]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū（亚˘扎兹雅¯胡¯），Hōshéaʿ（荷¯谢娅鄂）的父亲]]
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 — · עֲזַזְיָהוּ
 
 叫这个名字的不止一个人；编号 5812 是他们共用的。
+
+Nature : personne

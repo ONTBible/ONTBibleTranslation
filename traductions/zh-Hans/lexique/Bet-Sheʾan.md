@@ -24,7 +24,7 @@
 
 ## 没有人攻得下的城
 
-它守着 [[Yarden|Yařdén]]（雅尔代恩）河谷和 [[Yizreʿeʾl|Yizřəʿèʾl]]（易兹叻爱′勒）山谷之间的通道。它分给了 [[Menashsheh|Mənashshèh]]（默纳什榭°）。但城里的居民是 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）人，有包铁的战车（*约书亚记* 17:16），[[Menashsheh|Mənashshèh]]（默纳什榭°）没有把他们赶走（*士师记* 1:27）。到了 [[Shelomoh|Shəlomoh]]（舍罗摩°）的时候，它属于王国，归在 [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]]（巴亚˘纳¯′）管的区里（*列王纪上* 4:12）。
+它守着 [[Yarden|Yařdén]]（雅尔代恩）河谷和 [[Yizreʿeʾl|YizřəʿÈʾl]]（易兹叻爱′勒）山谷之间的通道。它分给了 [[Menashsheh|Mənashshèh]]（默纳什榭°）。但城里的居民是 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）人，有包铁的战车（*约书亚记* 17:16），[[Menashsheh|Mənashshèh]]（默纳什榭°）没有把他们赶走（*士师记* 1:27）。到了 [[Shelomoh|Shəlomoh]]（舍罗摩°）的时候，它属于王国，归在 [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]]（巴亚˘纳¯′）管的区里（*列王纪上* 4:12）。
 
 ## 山丘里挖出了什么
 
@@ -44,3 +44,5 @@
 ## Source
 
 1052 · בֵּית שְׁאָן
+
+Nature : lieu

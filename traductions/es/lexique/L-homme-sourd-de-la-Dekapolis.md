@@ -21,3 +21,5 @@ La [[Dekapolis]], «las diez ciudades», es una región al oriente del lago de [
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -16,13 +16,13 @@
 
 ## Dreimal in Binyāmin
 
-Məshullām ist der zweite Sohn von [[ʾElpaʿal|ʾÈlpaʿal]] im zweiten Teil der Liste, nach [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]] (*1. Chronik* 8:17). Der Name gefiel in seinem Stamm. Im nächsten Kapitel findet man unter den Leuten aus [[Binyamin|Binyāmin]], die in [[Yerushalayim|Yəřūshālayim]] leben, noch [[Meshullam-fils-de-Hodawyah|einen Məshullām]], dann [[Meshullam-fils-de-Shefatyah|einen weiteren]] (*1. Chronik* 9:7-8). Es sind nicht seine Söhne: Der Text nennt ihre Väter.
+Məshullām ist der zweite Sohn von [[ʾElpaʿal|ʾÈlpaʿal]] im zweiten Teil der Liste, nach [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]] (*1. Chronik* 8:17). Der Name gefiel in seinem Stamm. Im nächsten Kapitel findet man unter den Leuten aus [[Binyamin|Binyāmin]], die in [[Yerushalayim|Yəřūshālayim]] leben, noch [[Meshullam-fils-de-Hodawyah|einen Məshullām]], dann [[Meshullam-fils-de-Shefatyah|einen weiteren]] (*1. Chronik* 9:7-8). Es sind nicht seine Söhne: Der Text nennt ihre Väter.
 
 ## Siehe auch
 
 Das Haus: [[ʾElpaʿal|ʾÈlpaʿal]], der Vater.
 
-Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Derselbe Name
 
@@ -31,15 +31,15 @@ Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[S
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām aus der Familie von Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -60,3 +60,5 @@ Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[S
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

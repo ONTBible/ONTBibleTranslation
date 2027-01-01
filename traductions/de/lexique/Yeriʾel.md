@@ -1,4 +1,4 @@
-# Yəřīʾél
+# YəřīʾÉl
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Yəřīʾél* / יְרִיאֵל). Der Name endet mit **ʾÉl**, Gott. Der Anfang kommt vielleicht vom Verb *yāřāh*, werfen. Die Bedeutung ist nicht sicher.
+(*YəřīʾÉl* / יְרִיאֵל). Der Name endet mit **ʾÉl**, Gott. Der Anfang kommt vielleicht vom Verb *yāřāh*, werfen. Die Bedeutung ist nicht sicher.
 
 ## Der dritte Sohn von Tōlāʿ
 
-Yəřīʾél ist ein Enkel von [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] durch seinen Vater [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Das Buch zählt ihn zu den sechs Oberhäuptern dieser Familie (*1. Chronik* 7:2).
+YəřīʾÉl ist ein Enkel von [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] durch seinen Vater [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Das Buch zählt ihn zu den sechs Oberhäuptern dieser Familie (*1. Chronik* 7:2).
 
 Der Text sagt „Söhne“, aber er zählt ihre Leute zur Zeit von [[Dawid|Dāwid]], sehr lange nach [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Jeder dieser sechs Namen bezeichnet also wohl auch den Zweig, der von ihm abstammt.
 
@@ -22,7 +22,7 @@ Der Text sagt „Söhne“, aber er zählt ihre Leute zur Zeit von [[Dawid|Dāwi
 
 Das Haus: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], der Vater.
 
-Die Brüder: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yaḥmay]], [[Yivsam|Yivsām]] und [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Die Brüder: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yaḥmay]], [[Yivsam|Yivsām]] und [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfā
 ## Source
 
 3400 · יְרִיאֵל
+
+Nature : personne

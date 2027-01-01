@@ -18,7 +18,7 @@
 
 To the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], six men. To the left, seven. Məshullām is the seventh, and his name closes the list (*Nehemiah* 8:4).
 
-There are men called Məshullām everywhere around [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. [[Meshullam-envoye-vers-ʾIddo|One]] helps find [[Lewi|Ləwiyyim]] for the journey (*Ezra* 8:16). [[Meshullam-fils-de-Berekhyah|Another]] repairs the wall (*Nehemiah* 3:4). This one could be one of them. The text does not give his father's name, and the question stays open.
+There are men called Məshullām everywhere around [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. [[Meshullam-envoye-vers-ʾIddo|One]] helps find [[Lewi|Ləwiyyim]] for the journey (*Ezra* 8:16). [[Meshullam-fils-de-Berekhyah|Another]] repairs the wall (*Nehemiah* 3:4). This one could be one of them. The text does not give his father's name, and the question stays open.
 
 ## The same name
 
@@ -27,15 +27,15 @@ There are men called Məshullām everywhere around [[ʿEzraʾ-fils-de-Serayah|ʿ
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -56,3 +56,5 @@ There are men called Məshullām everywhere around [[ʿEzraʾ-fils-de-Serayah|ʿ
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

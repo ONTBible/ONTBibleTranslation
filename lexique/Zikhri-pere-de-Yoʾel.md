@@ -1,4 +1,4 @@
-# Zikhřī, père de Yōʾél
+# Zikhřī, père de YōʾÉl
 
 ## Prononciation
 
@@ -13,17 +13,17 @@
 
 ## Nommé pour son fils
 
-Le fils de Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], est responsable des hommes de [[Binyamin|Binyāmin]] qui habitent [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:9). Yōʾél est un nom répandu, et celui du père dit duquel on parle. Le livre des *Chroniques* cite trois Zikhřī dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:19, 23 et 27). Le nom y était donc courant. Aucun d'eux n'est donné comme le père d'un Yōʾél.
+Le fils de Zikhřī, [[Yoʾel-fils-de-Zikhri|YōʾÉl]], est responsable des hommes de [[Binyamin|Binyāmin]] qui habitent [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:9). YōʾÉl est un nom répandu, et celui du père dit duquel on parle. Le livre des *Chroniques* cite trois Zikhřī dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:19, 23 et 27). Le nom y était donc courant. Aucun d'eux n'est donné comme le père d'un YōʾÉl.
 
 ## Voir aussi
 
-Son fils : [[Yoʾel-fils-de-Zikhri|Yōʾél]].
+Son fils : [[Yoʾel-fils-de-Zikhri|YōʾÉl]].
 
 ## Le même nom
 
 Onze autres personnes le portent.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, fils d'ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, fils de Shimʿī]]
@@ -33,7 +33,7 @@ Onze autres personnes le portent.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, fils de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř d'ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, père d'ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasyāh]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasYāh]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Onze autres personnes le portent.
 — · זִכְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2147 est le leur à toutes.
+
+Nature : personne

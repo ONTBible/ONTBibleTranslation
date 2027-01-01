@@ -13,13 +13,13 @@
 
 ## Le père de celui qu'on ne veut pas entendre
 
-Yimlāh n'est connu que par son fils, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Deux rois veulent partir en guerre ensemble : [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], et [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Avant de partir, ils cherchent la parole de **YHWH**.
+Yimlāh n'est connu que par son fils, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Deux rois veulent partir en guerre ensemble : [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], et [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Avant de partir, ils cherchent la parole de **YHWH**.
 
 [[ʾAḥʾav|ʾAḥʾāv]] connaît un homme capable de la donner. Mais il l'avoue sans détour : « *Moi, je le hais, car il n'annonce pas sur moi du **tōv**, mais du **řaʿ*** » (*1 Rois* 22:8). Il parle du bien et du malheur. Le nom qu'il donne ensuite est « [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], fils de Yimlāh ».
 
 ## « Vite, Mīkhāyhū fils de Yimlāh »
 
-[[ʾAḥʾav|ʾAḥʾāv]] envoie quand même un serviteur du palais le chercher, et vite (*1 Rois* 22:9). *2 Chroniques* 18:7-8 raconte la même scène. Chaque fois, le nom du père sert à dire de quel [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] il s'agit. La Bible ne donne ni la ville de Yimlāh, ni son métier.
+[[ʾAḥʾav|ʾAḥʾāv]] envoie quand même [[Le-saris-envoye-chercher-Mikhayehu|un serviteur du palais]] le chercher, et vite (*1 Rois* 22:9). *2 Chroniques* 18:7-8 raconte la même scène. Chaque fois, le nom du père sert à dire de quel [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] il s'agit. La Bible ne donne ni la ville de Yimlāh, ni son métier.
 
 ## Voir aussi
 
@@ -34,3 +34,5 @@ Son fils : [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]].
 ## Source
 
 3229 · יִמְלָה
+
+Nature : personne

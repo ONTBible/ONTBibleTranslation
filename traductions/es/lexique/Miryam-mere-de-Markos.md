@@ -53,3 +53,5 @@ Otras siete personas lo llevan.
 G3137 · Μαρία
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

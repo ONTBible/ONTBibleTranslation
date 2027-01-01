@@ -1,4 +1,4 @@
-# Yishmāʿéʾl（易什玛¯蔼′勒），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子
+# YishmāʿÉʾl（易什玛¯蔼′勒），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子
 
 ## 读音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yishmāʿéʾl* / יִשְׁמָעֵאל）（易什玛¯蔼′勒）的意思是“**ʾÉl**（埃勒）听见”。**ʾÉl**（埃勒）是上帝的名字，单数形式。
+（*YishmāʿÉʾl* / יִשְׁמָעֵאל）（易什玛¯蔼′勒）的意思是“**ʾÉl**（埃勒）听见”。**ʾÉl**（埃勒）是上帝的名字，单数形式。
 
 ## 先立约，后动手
 
-Yishmāʿéʾl（易什玛¯蔼′勒）是 [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]]（耶荷¯海¯纳¯恩）的儿子，一个军官，手下有一百个士兵。**kohén**（科亥恩） [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）让五个人“*和他一起进入 **bəřīth***（伯哩¯思）”，就是约定（*历代志下* 23:1），他是第二个。
+YishmāʿÉʾl（易什玛¯蔼′勒）是 [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]]（耶荷¯海¯纳¯恩）的儿子，一个军官，手下有一百个士兵。**kohén**（科亥恩） [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）让五个人“*和他一起进入 **bəřīth***（伯哩¯思）”，就是约定（*历代志下* 23:1），他是第二个。
 
-这件事很危险。当时作王的是 [[ʿAtalyah|ʿĂthalyāhū]]（亚˘撒勒雅¯胡¯），他们想换上一个藏起来的孩子 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）。[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）把守卫分成三队：一队在圣殿的门口，一队在 **mèlèkh**（麦列赫）的宫里，一队在另一道门（*历代志下* 23:4-5）。
+这件事很危险。当时作王的是 [[ʿAtalyah|ʿĂthalYāhū]]（亚˘撒勒雅¯胡¯），他们想换上一个藏起来的孩子 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）。[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）把守卫分成三队：一队在圣殿的门口，一队在 **mèlèkh**（麦列赫）的宫里，一队在另一道门（*历代志下* 23:4-5）。
 
 ## 另见
 
@@ -26,11 +26,11 @@ Yishmāʿéʾl（易什玛¯蔼′勒）是 [[Yehoḥanan-pere-de-Yishmaʿeʾl|Y
 
 另有五个人也叫这个名字。
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl（易什玛¯蔼′勒），ʾAvřāhām（阿弗喇¯哈¯姆）的儿子]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl（易什玛¯蔼′勒），ʾĀtsél（阿¯采勒）的儿子]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl（易什玛¯蔼′勒），Nəthanyāh（讷撒恩雅¯°）的儿子]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl（易什玛¯蔼′勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl（易什玛¯蔼′勒），Zəvadyāhū（泽瓦德雅¯胡¯）的父亲]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl（易什玛¯蔼′勒），ʾAvřāhām（阿弗喇¯哈¯姆）的儿子]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl（易什玛¯蔼′勒），ʾĀtsél（阿¯采勒）的儿子]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl（易什玛¯蔼′勒），NəthanYāh（讷撒恩雅¯°）的儿子]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl（易什玛¯蔼′勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl（易什玛¯蔼′勒），ZəvadYāhū（泽瓦德雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@ Yishmāʿéʾl（易什玛¯蔼′勒）是 [[Yehoḥanan-pere-de-Yishmaʿeʾl|Y
 — · יִשְׁמָעֵאל
 
 叫这个名字的不止一个人；编号 3458 是他们共用的。
+
+Nature : personne

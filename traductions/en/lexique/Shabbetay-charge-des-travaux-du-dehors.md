@@ -38,3 +38,5 @@ Two other people bear it.
 — · שַׁבְּתַי
 
 Several people bear this name; the number 7678 belongs to all of them.
+
+Nature : personne

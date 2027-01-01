@@ -19,7 +19,7 @@ Tsin is south of [[Kenaʿan|Kənaʿan]], on the side of [[ʾEdom|ʾĔdōm]]. It 
 
 ## A death and a thirst
 
-[[Yisraʾel|Yisřāʾél]] comes back there, and the people settle at [[Qadesh|Qādésh]]. [[Miryam-sœur-de-Mosheh|Miřyām]] “*died there, and she was buried there*” (*Numbers* 20:1).
+[[Yisraʾel|YisřāʾÉl]] comes back there, and the people settle at [[Qadesh|Qādésh]]. [[Miryam-sœur-de-Mosheh|Miřyām]] “*died there, and she was buried there*” (*Numbers* 20:1).
 
 Right after that, the water runs out. The people turn on [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]]. Water will come out of the rock, but the two brothers will have acted otherwise than **YHWH** had asked. He will remind [[Mosheh|Moshèh]] of it: “*You resisted my mouth in the desert of Tsin*” (*Numbers* 27:14). To resist his mouth is not to do what he said.
 
@@ -42,3 +42,5 @@ The long halt: [[Qadesh|Qādésh]]. The waters of the quarrel: [[Merivah|Məřī
 ## Source
 
 6790 · צִן
+
+Nature : lieu

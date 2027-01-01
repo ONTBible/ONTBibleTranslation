@@ -26,7 +26,7 @@ Das Haus: [[Meshullam-fils-de-Yoʿed|Məshullām]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, Enkel von Hōdawyāh]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, Enkel von HōdawYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · סַלֻּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5543 gehört ihnen allen.
+
+Nature : personne

@@ -12,13 +12,13 @@
 
 ## Tres letras en una lista
 
-El nombre de Māʿay es uno de los más cortos de la fiesta del muro: tres letras en hebreo. Está en medio de los músicos, entre [[Gilalay|Gilălay]] y [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] (*Nehemías* 12:36). Para ese día habían ido a buscar a los [[Lewi|Ləwiyyim]] por todas partes donde vivían. Muchos cantores habitaban en aldeas alrededor de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 12:27-29). Māʿay venía quizá de una de ellas.
+El nombre de Māʿay es uno de los más cortos de la fiesta del muro: tres letras en hebreo. Está en medio de los músicos, entre [[Gilalay|Gilălay]] y [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] (*Nehemías* 12:36). Para ese día habían ido a buscar a los [[Lewi|Ləwiyyim]] por todas partes donde vivían. Muchos cantores habitaban en aldeas alrededor de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 12:27-29). Māʿay venía quizá de una de ellas.
 
 ## Ver también
 
 Su casa: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], su padre.
 
-Sus hermanos: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] y [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Sus hermanos: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] y [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Sus hermanos: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-
 ## Source
 
 4597 · מָעַי
+
+Nature : personne

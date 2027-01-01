@@ -16,9 +16,9 @@ This people may have named him itself. An engraved stone, found in the 1960s on 
 
 He enters the text through [[Shelomoh|Shəlomoh]]. The king is growing old, his wives from the nations turn his **lév**, and he goes ==after [[ʿAshtoret|ʿAshtořèth]], the **ʾĕlohīm** of the [[Tsidon|Tsīdonīm]], and after Milkom, the horror of the [[ʿAmmon|ʿAmmōnīm]]== (*1 Kings* 11:5).
 
-The narrator chooses his word: *shiqquts* (שִׁקֻּץ), ==what one turns away from in disgust==. He does not refute the god; he gives him a label. Further on, in the word of **YHWH** that [[ʾĂḥiyyāh]] carries, the same god is called *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, the **ʾĕlohīm** of the sons of [[ʿAmmōn]] (11:33) — the text knows both words, and it uses them both.
+The narrator chooses his word: *shiqquts* (שִׁקֻּץ), ==what one turns away from in disgust==. He does not refute the god; he gives him a label. Further on, in the word of **YHWH** that [[ʾĂḥiYYāh]] carries, the same god is called *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, the **ʾĕlohīm** of the sons of [[ʿAmmōn]] (11:33) — the text knows both words, and it uses them both.
 
-The high place that [[Shelomoh|Shəlomoh]] built for him lasts about three centuries, facing [[Yerushalayim|Yəřūshālayim]], to the right of a height the text calls *hař ha-mashḥīth*, ==the mountain of ruin==. There, the word changes again: Milkom is *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, the abomination of the sons of [[ʿAmmōn]]. [[Yoʾshiyyāhū]] makes the place impure (*2 Kings* 23:13).
+The high place that [[Shelomoh|Shəlomoh]] built for him lasts about three centuries, facing [[Yerushalayim|Yəřūshālayim]], to the right of a height the text calls *hař ha-mashḥīth*, ==the mountain of ruin==. There, the word changes again: Milkom is *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, the abomination of the sons of [[ʿAmmōn]]. [[YoʾshiYYāhū]] makes the place impure (*2 Kings* 23:13).
 
 ## One vowel between the god and the king
 
@@ -48,3 +48,5 @@ The other gods of [[Shelomoh|Shəlomoh]] in his old age: [[ʿAshtoret|ʿAshtoř�
 4445 b · מִלְכֹּם
 
 The dictionaries separate a word spelled the same, *4445 a*: *Malkām*, a man of [[Binyāmin]] (*1 Chronicles* 8:9). They place *Zephaniah* 1:5 under the god; elsewhere, *malkām* is placed under *mèlèkh* (4428).
+
+Nature : dieu

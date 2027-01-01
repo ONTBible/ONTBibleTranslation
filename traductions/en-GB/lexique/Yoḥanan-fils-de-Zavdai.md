@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Yōḥānān* / יוֹחָנָן) — *Yo-*, the short form of the divine Name, and *ḥānan* (חָנַן), ==to lean towards== someone, to show him favour: ==**YHWH** has leaned down==. ==It is the same **shém**== as that of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān who immerses]], and the same that the Hebrew text gives to **kohănīm** and to a troop commander in the time of [[Yirmeyahu|Yiřməyāhū]]. English translations have made different names of it; Hebrew has only one. So the texts have to say which Yōḥānān they are speaking of — and for this one, they do it through his father and his brother.
+(*Yōḥānān* / יוֹחָנָן) — *Yo-*, the short form of the divine Name, and *ḥānan* (חָנַן), ==to lean towards== someone, to show him favour: ==**YHWH** has leaned down==. ==It is the same **shém**== as that of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān who immerses]], and the same that the Hebrew text gives to **kohănīm** and to a troop commander in the time of [[Yirmeyahu|YiřməYāhū]]. English translations have made different names of it; Hebrew has only one. So the texts have to say which Yōḥānān they are speaking of — and for this one, they do it through his father and his brother.
 
 The father, [[Zavday]], Ζεβεδαῖος in Greek, bears a name of the family of *zāvad* (זָבַד), ==to endow==. He is also the father of [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
 
@@ -17,7 +17,7 @@ The father, [[Zavday]], Ζεβεδαῖος in Greek, bears a name of the family
 
 We meet him in a boat, with his brother, mending the nets. They are called, and they leave their father [[Zavday]] in the boat with the workers (*Mark* 1:19-20). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nicknames them ==“sons of thunder”== (*Mark* 3:17).
 
-The nickname is well earned. When a village of [[Shomron|Shoməřōn]] refuses to receive them, the two brothers propose to make fire come down from the sky on it (*Luke* 9:54) — and the Byzantine manuscripts add: “*as [[ʾEliyyahu|ʾÉliyyāhū]] did*”.
+The nickname is well earned. When a village of [[Shomron|Shoməřōn]] refuses to receive them, the two brothers propose to make fire come down from the sky on it (*Luke* 9:54) — and the Byzantine manuscripts add: “*as [[ʾEliyyahu|ʾÉliYYāhū]] did*”.
 
 With [[Kéfāʾ]] and his brother, he is one of those who are taken along alone: into the house of [[Yaʾir-chef-de-synagogue|Yāʾīř]], onto the high mountain, to [[Gat-Shemanim|Gath-Shəmānīm]] (*Mark* 5:37; 9:2; 14:33). Again with his brother, he asks to sit on the right and on the left, when the reign comes, and the answer is a cup to drink (*Mark* 10:35-40).
 
@@ -47,11 +47,11 @@ In Hebrew, the name is a sentence, “**YHWH** has leaned down”. Greek keeps o
 
 ## See also
 
-The same **shém**, borne by others: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]], the one who immerses; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]], whom *John* gives as father to his companion.
+The same **shém**, borne by others: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of ZəkhařYāh]], the one who immerses; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]], whom *John* gives as father to his companion.
 
 His house: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, son of Zavday]], his brother. His companions: [[Kéfāʾ]], the most constant; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, brother of Yéshūaʿ]], with whom [[Shaʾul-de-Tarsos|Shāʾūl]] counts him among the pillars.
 
-The places where we see him: [[Gālīl]], the lake; the house of [[Yaʾir-chef-de-synagogue|Yāʾīř]]; [[Gat-Shemanim|Gath-Shəmānīm]]; [[Shomron|Shoməřōn]]. [[ʾÉliyyāhū]], whose fire is called upon.
+The places where we see him: [[Gālīl]], the lake; the house of [[Yaʾir-chef-de-synagogue|Yāʾīř]]; [[Gat-Shemanim|Gath-Shəmānīm]]; [[Shomron|Shoməřōn]]. [[ʾÉliYYāhū]], whose fire is called upon.
 
 ## The same name
 
@@ -62,17 +62,17 @@ Twelve other people bear it.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of YoʾshiYYāhū]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, son of ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, son of ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, eighth of the leaders of Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]]
 
 ## How we know this
 
-- ==The Greek text== of the *Bəřīth Ḥădāshāh*, in the [SBLGNT](https://sblgnt.com/) edition, 2010: *Mark* 1:19-20; 3:17; 10:35-40; *Luke* 9:54, without the words about ʾÉliyyāhū; *Acts of the Apostles* 4:13; *Galatians* 2:9; *John* 21:24; *Revelation* 1:1, 9.
+- ==The Greek text== of the *Bəřīth Ḥădāshāh*, in the [SBLGNT](https://sblgnt.com/) edition, 2010: *Mark* 1:19-20; 3:17; 10:35-40; *Luke* 9:54, without the words about ʾÉliYYāhū; *Acts of the Apostles* 4:13; *Galatians* 2:9; *John* 21:24; *Revelation* 1:1, 9.
 - Irenaeus of Lyon, [*Against Heresies*](https://www.newadvent.org/fathers/0103301.htm) III, 1, 1, about 180: Yōḥānān, “who had leaned on his breast”, publishes the fourth *bəsōřāh* in Ephesus.
 - Eusebius of Caesarea, [*Church History*](https://www.newadvent.org/fathers/250103.htm) III, 39, 4-6, 4th century: the words of Papias, and the reading as two men, with two tombs in Ephesus.
 - Francis Brown and others, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְהוֹחָנָן: the meaning of the name, “**YHWH** has shown favour”.
@@ -85,3 +85,5 @@ G2491 · Ἰωάννης
 The Hebrew text lists this name under 3110: fifteen of its twenty-two uses are Yōḥānān son of Qāřéaḥ, a troop commander. The son of Zavday appears in no Hebrew verse. He comes to us only from the Greek, Ἰωάννης.
 
 The father's name, Ζεβεδαῖος, is not written in Hebrew either. Its root is: *zāvad* (2064).
+
+Nature : personne

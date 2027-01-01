@@ -13,7 +13,7 @@ La mano pasa sobre una superficie y extiende algo en ella: aceite perfumado sobr
 
 La Biblia hebrea le dio a la palabra otro peso. En la Septuaginta, la traducción griega de la Biblia hebrea, 35 de los 40 usos traducen (*māshaḥ* / מָשַׁח | *khriō* / χρίω), «ungir». Se derrama aceite sobre un **mèlèkh**, un **kohén** o un **nāvīʾ** para establecerlo en su cargo. *Khristos*, «el Ungido», viene de ahí.
 
-En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*La* **Řūaḥ** *de* **YHWH** *está sobre mí, porque me* ekhrisen» (*Lucas* 4:18). No se nombra ningún aceite. [[Kefaʾ|Kéfāʾ]] lo dice de otra manera: **ʾĔlohīm** lo ungió «*con* **Řūaḥ ha-Qodèsh** *y con poder*» (*Hechos de los Apóstoles* 10:38).
+En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|YəshaʿYāhū]]: «*La* **Řūaḥ** *de* **YHWH** *está sobre mí, porque me* ekhrisen» (*Lucas* 4:18). No se nombra ningún aceite. [[Kefaʾ|Kéfāʾ]] lo dice de otra manera: **ʾĔlohīm** lo ungió «*con* **Řūaḥ ha-Qodèsh** *y con poder*» (*Hechos de los Apóstoles* 10:38).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] extiende el gesto a otros: **ʾĔlohīm** «*nos afirma con ustedes en el Ungido y nos* khrisas» (*2 Corintios* 1:21).
 

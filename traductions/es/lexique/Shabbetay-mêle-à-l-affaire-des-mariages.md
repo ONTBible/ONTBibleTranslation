@@ -15,7 +15,7 @@
 
 ## «El Léwī»
 
-De los cuatro hombres nombrados en este versículo, Shabbəthay es el único del que se da la tribu: es «*el [[Lewi|Léwī]]*». Con [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], apoya a [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] y a [[Yaḥzeyah|Yaḥzəyāh]] en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). No se sabe si era para oponerse a él o para dirigirlo.
+De los cuatro hombres nombrados en este versículo, Shabbəthay es el único del que se da la tribu: es «*el [[Lewi|Léwī]]*». Con [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], apoya a [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] y a [[Yaḥzeyah|YaḥzəYāh]] en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). No se sabe si era para oponerse a él o para dirigirlo.
 
 Un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explica más tarde las instrucciones de [[Mosheh|Moshèh]] al pueblo (*Nehemías* 8:7). El nombre es raro. Quizá sea él.
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · שַׁבְּתַי
 
 Varias personas llevan este nombre; el número 7678 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂmařyāh, kohén, head of a family
+# ʾĂmařYāh, kohén, head of a family
 
 ## Pronunciation
 
@@ -10,30 +10,30 @@
 
 ## The **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה) means “Yāh has promised”, literally “has said”, from *ʾāmař*, to say. Yāh is a short form of **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה) means “Yāh has promised”, literally “has said”, from *ʾāmař*, to say. Yāh is a short form of **YHWH**.
 
 ## Three lists, one name
 
-ʾĂmařyāh is a leader of **kohănīm**, those who serve at the sanctuary. He comes up from [[Bavel|Bāvèl]] at the first return. His name is the fourth on the list, followed by [[Mallukh-kohen-chef-de-famille|Mallūkh]] and [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemiah* 12:2).
+ʾĂmařYāh is a leader of **kohănīm**, those who serve at the sanctuary. He comes up from [[Bavel|Bāvèl]] at the first return. His name is the fourth on the list, followed by [[Mallukh-kohen-chef-de-famille|Mallūkh]] and [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemiah* 12:2).
 
 In the next generation, the head of his family is [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] (*Nehemiah* 12:13).
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], an ʾĂmařyāh puts his seal on the people's pledge, between [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]] and [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh]] (*Nehemiah* 10:4 (10:3)).
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], an ʾĂmařYāh puts his seal on the people's pledge, between [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]] and [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh]] (*Nehemiah* 10:4 (10:3)).
 
 ## A man or a house?
 
-The first return and the pledge are separated by two generations. So ʾĂmařyāh, on the document, may be a descendant who bears the ancestor's name. Or else the whole family makes its pledge under that name. The text does not explain it. What the **kohănīm** promise with the others is held in one sentence, at the end: “*we will not abandon the house of our God*” (*Nehemiah* 10:40 (10:39)).
+The first return and the pledge are separated by two generations. So ʾĂmařYāh, on the document, may be a descendant who bears the ancestor's name. Or else the whole family makes its pledge under that name. The text does not explain it. What the **kohănīm** promise with the others is held in one sentence, at the end: “*we will not abandon the house of our God*” (*Nehemiah* 10:40 (10:39)).
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh of the second family of Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, son of Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, son of Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, son of ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, son of Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, son of Ḥèvřōn]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh of the second family of Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, son of Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, son of ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, son of ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, son of ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, son of Ḥèvřōn]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Six other people bear it.
 — · אֲמַרְיָה
 
 Several people bear this name; the number 568 belongs to all of them.
+
+Nature : personne

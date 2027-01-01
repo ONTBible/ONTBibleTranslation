@@ -30,3 +30,5 @@ Der **ʾīsh**: [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]].
 ## Source
 
 8472 · תַּחְפְּנֵיס
+
+Nature : personne

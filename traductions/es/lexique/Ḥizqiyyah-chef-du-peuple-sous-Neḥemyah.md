@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, jefe del pueblo bajo Nəḥèmyāh
+# ḤizqiYYāh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) significa «**YHWH** ha hecho fuerte». Yāh, al final, es una forma corta de **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) significa «**YHWH** ha hecho fuerte». Yāh, al final, es una forma corta de **YHWH**.
 
 ## Al lado de ʾĀtéř
 
-Ḥizqiyyāh es el decimotercero de los jefes del pueblo que sellan el compromiso. Va después de [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemías* 10:18 (10:17)).
+ḤizqiYYāh es el decimotercero de los jefes del pueblo que sellan el compromiso. Va después de [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemías* 10:18 (10:17)).
 
-En la lista de la primera vuelta, una familia se llama precisamente «*hijos de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*» (*Esdras* 2:16). El jefe que firma aquí es quizá, pues, un descendiente que lleva el nombre del antepasado. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] se llamaba también [[Ḥizqiyyahu|Ḥizqiyyāhū]], mucho antes.
+En la lista de la primera vuelta, una familia se llama precisamente «*hijos de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*» (*Esdras* 2:16). El jefe que firma aquí es quizá, pues, un descendiente que lleva el nombre del antepasado. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] se llamaba también [[Ḥizqiyyahu|ḤizqiYYāhū]], mucho antes.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh de la familia de ʾĀtéř]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, hijo de Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, padre de ʾĂmařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh de la familia de ʾĀtéř]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, hijo de NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, padre de ʾĂmařYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · חִזְקִיָּה
 
 Varias personas llevan este nombre; el número 2396 es el de todas ellas.
+
+Nature : personne

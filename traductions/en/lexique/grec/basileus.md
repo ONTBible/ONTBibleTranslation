@@ -18,13 +18,13 @@ The word does not say how large the domain is. In one and the same sentence, [[M
 
 ### The **mèlèkh**
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it more than two thousand times, and almost always for (**mèlèkh** / מֶלֶךְ | *basileus* / βασιλεύς): 2,144 of the 2,213 uses compared. ==Few words match so well from one language to another.== Anyone who read *basileus* in those scrolls found [[Dawid|Dāwid]] there, but also **YHWH**. [[Yeshaʿyahu|Yəshaʿyāhū]] cries out: “*my eyes have seen the* **mèlèkh**, **YHWH**” of armies (*Isaiah* 6:5).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it more than two thousand times, and almost always for (**mèlèkh** / מֶלֶךְ | *basileus* / βασιλεύς): 2,144 of the 2,213 uses compared. ==Few words match so well from one language to another.== Anyone who read *basileus* in those scrolls found [[Dawid|Dāwid]] there, but also **YHWH**. [[Yeshaʿyahu|YəshaʿYāhū]] cries out: “*my eyes have seen the* **mèlèkh**, **YHWH**” of armies (*Isaiah* 6:5).
 
 Both uses pass into the Greek writings. [[Yerushalayim|Yəřūshālayim]] is “*the city of the great* basileōs” (*Matthew* 5:35).
 
 ### The title on the cross
 
-[[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] says to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*you are* basileus *of* [[Yisraʾel|Yisřāʾél]]” (*John* 1:49). The same title comes back in front of [[Pilatos]], who asks: “*Are you the* basileus *of the* [[Ioudaioi|Yəhūdīm]]?” He answers: “*You say it*” (*Matthew* 27:11).
+[[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] says to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*you are* basileus *of* [[Yisraʾel|YisřāʾÉl]]” (*John* 1:49). The same title comes back in front of [[Pilatos]], who asks: “*Are you the* basileus *of the* [[Ioudaioi|Yəhūdīm]]?” He answers: “*You say it*” (*Matthew* 27:11).
 
 When [[Pilatos]] asks whether he should crucify their king, the chief **kohănīm** answer: “*We have no* basilea *except* Kaisar” (*John* 19:15). [[Pilatos]] has a sign put on the cross: “[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *the Nazorean, the* basileus *of the* [[Ioudaioi|Yəhūdīm]]” (*John* 19:19).
 

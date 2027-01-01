@@ -29,7 +29,7 @@ Un salmo habla de una piedra que los constructores apartaron y que llegó a ser 
 
 La primera carta de [[Kefaʾ|Kéfāʾ]] va más lejos. Llama al Ungido «lithon *viva*» (*1 Pedro* 2:4), y luego les dice a sus destinatarios: «*ustedes mismos, como* lithoi *vivas, son edificados como casa de* **řūaḥ**» (*1 Pedro* 2:5). ==Una piedra no vive, y sin embargo la carta pone juntas las dos palabras.==
 
-En la misma carta, esa piedra también hace tropezar (*1 Pedro* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] lo dice de [[Yisraʾel|Yisřāʾél]]: «*chocaron con la* lithō *de tropiezo*» (*Romanos* 9:32).
+En la misma carta, esa piedra también hace tropezar (*1 Pedro* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] lo dice de [[Yisraʾel|YisřāʾÉl]]: «*chocaron con la* lithō *de tropiezo*» (*Romanos* 9:32).
 
 ### Grabada, preciosa
 

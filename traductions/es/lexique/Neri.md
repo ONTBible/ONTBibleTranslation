@@ -8,13 +8,13 @@
 
 ## El **Shém**
 
-(*Néřī* / נֵרִי | *Nēri* / Νηρί). El texto griego transcribe un nombre hebreo hecho con *néř*, la lámpara. Significa «mi lámpara», o bien es una forma corta de [[Neriyyahu|Néřiyyāh]], «lámpara de Yāh». Yāh es una forma corta de **YHWH**.
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). El texto griego transcribe un nombre hebreo hecho con *néř*, la lámpara. Significa «mi lámpara», o bien es una forma corta de [[Neriyyahu|NéřiYYāh]], «lámpara de Yāh». Yāh es una forma corta de **YHWH**.
 
-## El padre que Lucas da a Shəʾaltīʾél
+## El padre que Lucas da a ShəʾaltīʾÉl
 
-¿Quién era el padre de [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1 Crónicas* 3:17 lo pone entre los hijos del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], el rey llevado a [[Bavel|Bāvèl]]. *Mateo* 1:12 dice lo mismo.
+¿Quién era el padre de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]? *1 Crónicas* 3:17 lo pone entre los hijos del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], el rey llevado a [[Bavel|Bāvèl]]. *Mateo* 1:12 dice lo mismo.
 
-*Lucas* escribe: «*de [[Sheʾaltiʾel|Shəʾaltīʾél]], de Néřī*» (*Lucas* 3:27). Según él, la familia no pasa, pues, por los reyes de [[Yehudah|Yəhūdāh]]. El texto no explica esta diferencia.
+*Lucas* escribe: «*de [[Sheʾaltiʾel|ShəʾaltīʾÉl]], de Néřī*» (*Lucas* 3:27). Según él, la familia no pasa, pues, por los reyes de [[Yehudah|Yəhūdāh]]. El texto no explica esta diferencia.
 
 ## En griego
 
@@ -28,7 +28,7 @@ El griego no añade terminación. Es la palabrita *tou*, «de», puesta delante,
 
 Su casa: [[Malki-fils-d-Addi|Malkī]], su padre.
 
-Su hijo: [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Su hijo: [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Su hijo: [[Sheʾaltiʾel|Shəʾaltīʾél]].
 G3518 · Νηρί
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

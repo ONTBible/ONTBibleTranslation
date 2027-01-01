@@ -22,13 +22,13 @@ It is first of all ==a border==. The one between [[Yehudah|Yəhūdāh]] and [[Bi
 
 ### The valley of burning
 
-Then the valley becomes ==the place of the [[Tofet|Tofèth]]== — the hearth where children were made to pass through the fire. King [[ʾĀḥāz]] burns his sons there (*2 Chronicles* 28:3), and King [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] after him (*2 Chronicles* 33:6). [[Yoʾshiyyāhū]] makes the place unfit, so that no one may ever again make his son or his daughter pass through the fire there for [[Molèkh]] (*2 Kings* 23:10).
+Then the valley becomes ==the place of the [[Tofet|Tofèth]]== — the hearth where children were made to pass through the fire. King [[ʾĀḥāz]] burns his sons there (*2 Chronicles* 28:3), and King [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] after him (*2 Chronicles* 33:6). [[YoʾshiYYāhū]] makes the place unfit, so that no one may ever again make his son or his daughter pass through the fire there for [[Molèkh]] (*2 Kings* 23:10).
 
-[[Yirmeyahu|Yiřməyāhū]] goes down there, by the gate of the potsherds, a potter's jug in his hand. He breaks it in front of the elders: “*this is how I will break this people and this city*” (*Jeremiah* 19:1-11). And he announces that the valley will change its name: people will no longer say [[Tofet|Tofèth]] or valley of Bèn-Hinnom, but ==valley of the slaughter==, and they will bury at the [[Tofet|Tofèth]] for lack of space (*Jeremiah* 7:31-32).
+[[Yirmeyahu|YiřməYāhū]] goes down there, by the gate of the potsherds, a potter's jug in his hand. He breaks it in front of the elders: “*this is how I will break this people and this city*” (*Jeremiah* 19:1-11). And he announces that the valley will change its name: people will no longer say [[Tofet|Tofèth]] or valley of Bèn-Hinnom, but ==valley of the slaughter==, and they will bury at the [[Tofet|Tofèth]] for lack of space (*Jeremiah* 7:31-32).
 
 ### The name that passes into the Bəsōřōth
 
-At the end of his book, [[Yeshaʿyahu|Yəshaʿyāhū]] shows those who go out of the city and look at ==the corpses== of the men who rebelled: “*their worm will not die, their fire will not go out*” (*Isaiah* 66:24). The verse does not name the valley; it is outside the walls, and ==people look at the dead there==.
+At the end of his book, [[Yeshaʿyahu|YəshaʿYāhū]] shows those who go out of the city and look at ==the corpses== of the men who rebelled: “*their worm will not die, their fire will not go out*” (*Isaiah* 66:24). The verse does not name the valley; it is outside the walls, and ==people look at the dead there==.
 
 In the Bəsōřōth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up this verse, and he gives it the name of the valley: “*the* geenna, *where their worm does not die and where the fire does not go out*” (*Mark* 9:47-48). The name comes back twelve times, eleven of them in his mouth; the twelfth is in the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*James* 3:6).
 
@@ -42,7 +42,7 @@ Between the two, *1 Enoch* also shows ==a cursed valley== at the foot of a mount
 
 The place of the fire in the valley: [[Tofet|Tofèth]]. The god for whom children were made to pass through it: [[Molèkh]].
 
-The city it wraps around: [[Yerushalayim|Yəřūshālayim]]. The **nāvīʾ** who gives it a new name: [[Yirmeyahu|Yiřməyāhū]].
+The city it wraps around: [[Yerushalayim|Yəřūshālayim]]. The **nāvīʾ** who gives it a new name: [[Yirmeyahu|YiřməYāhū]].
 
 What it is not: **Shəʾōl**.
 
@@ -61,3 +61,5 @@ Ben-Hinnom
 ## Source
 
 2011 · הִנֹּם
+
+Nature : personne · lieu

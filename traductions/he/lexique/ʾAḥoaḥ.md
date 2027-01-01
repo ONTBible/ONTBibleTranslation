@@ -45,3 +45,5 @@
 ## Source
 
 265 · אֲחוֹחַ
+
+Nature : personne

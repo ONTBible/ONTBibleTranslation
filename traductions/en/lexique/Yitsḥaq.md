@@ -28,7 +28,7 @@ Later, the word plays again. A king looks out of the window and sees [[Yitsḥā
 
 His life is quieter than his father's. He does not leave the country. He sows in [[Gerar|Gəřāř]] during a famine, and harvests a hundred times what he sowed (26:12). He reopens the wells his father had dug, which had been stopped up (26:18). ==He gives water back to what was left to him.==
 
-And when [[ʾAvřāhām]] dies, he buries him at [[Makhpelah|Makhpélāh]], with [[Yishmāʿéʾl]] (25:9). That day, the two brothers are together.
+And when [[ʾAvřāhām]] dies, he buries him at [[Makhpelah|Makhpélāh]], with [[YishmāʿÉʾl]] (25:9). That day, the two brothers are together.
 
 ## In Greek
 
@@ -40,7 +40,7 @@ The Hebrew says “he laughs”. In *Isaak*, the laughter is no longer heard.
 
 ## See also
 
-His house: [[ʾAvřāhām]] his father, [[Sāřāh]] his mother, [[Yishmāʿéʾl]] his brother. His son: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+His house: [[ʾAvřāhām]] his father, [[Sāřāh]] his mother, [[YishmāʿÉʾl]] his brother. His son: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## How we know this
 
@@ -53,3 +53,5 @@ His house: [[ʾAvřāhām]] his father, [[Sāřāh]] his mother, [[Yishmāʿéʾ
 
 3327 · יִצְחָק
 G2464 · Ἰσαάκ
+
+Nature : personne

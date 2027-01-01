@@ -13,7 +13,7 @@
 
 ## One night, or more
 
-[[Yisraʾel|Yisřāʾél]] walks through the desert, from [[Mitsrayim|Mitsřayim]] to the plains of [[Moʾav|Mōʾāv]]. The book of *Numbers* keeps the list of the stops. Each one takes a single line: “*They set out from* [[Maqhelot|Maqhéloth]] *and camped at* Taḥath. *They set out from* Taḥath *and camped at* [[Teraḥ-etape-du-desert|Tāřaḥ]]” (*Numbers* 33:26-27).
+[[Yisraʾel|YisřāʾÉl]] walks through the desert, from [[Mitsrayim|Mitsřayim]] to the plains of [[Moʾav|Mōʾāv]]. The book of *Numbers* keeps the list of the stops. Each one takes a single line: “*They set out from* [[Maqhelot|Maqhéloth]] *and camped at* Taḥath. *They set out from* Taḥath *and camped at* [[Teraḥ-etape-du-desert|Tāřaḥ]]” (*Numbers* 33:26-27).
 
 ==Nothing more is known==: not how long they stayed there, nor what happened there, nor where it was.
 
@@ -29,3 +29,5 @@ Some men bear the same name: [[Taḥat-fils-d-ʾAssir|a son of ʾAssīř]], and 
 — · תַּחַת
 
 The number 8480 is also used for the men who bear this name.
+
+Nature : lieu

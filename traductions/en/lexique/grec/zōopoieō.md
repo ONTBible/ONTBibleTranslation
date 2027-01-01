@@ -14,7 +14,7 @@ You can see right through the verb: (*zōopoieō* / ζῳοποιέω), from *z�
 
 ### Who can do it
 
-A king of [[Yisraʾel|Yisřāʾél]] receives a letter asking him to heal [[Naʿaman|Naʿămān]]. He tears his clothes: “*Am I* **ʾĔlohīm**, *to put to death and to make alive?*” (*2 Kings* 5:7). Hebrew has a form of the verb *ḥāyāh*, “to live”, that is enough by itself to say “to make alive”. The Septuagint, the Greek translation of the Hebrew Bible, puts *zōopoieō* there.
+A king of [[Yisraʾel|YisřāʾÉl]] receives a letter asking him to heal [[Naʿaman|Naʿămān]]. He tears his clothes: “*Am I* **ʾĔlohīm**, *to put to death and to make alive?*” (*2 Kings* 5:7). Hebrew has a form of the verb *ḥāyāh*, “to live”, that is enough by itself to say “to make alive”. The Septuagint, the Greek translation of the Hebrew Bible, puts *zōopoieō* there.
 
 The king's question sheds light on something [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*as the father raises the dead and* zōopoiei, *so also the son* zōopoiei *those he wishes*” (*John* 5:21).
 

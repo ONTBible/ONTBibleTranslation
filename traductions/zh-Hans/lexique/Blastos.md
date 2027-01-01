@@ -26,3 +26,5 @@ Blastos（卜拉斯托斯）掌管 **mèlèkh**（麦列赫） [[Herodes-roi-qui
 G986 · Βλάστος
 
 这个名字只在新约的希腊文里传给我们：Βλάστος。
+
+Nature : personne

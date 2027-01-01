@@ -25,3 +25,5 @@
 ## Source
 
 4240 · מְחִידָא
+
+Nature : personne

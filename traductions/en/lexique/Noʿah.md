@@ -35,3 +35,5 @@ Sisters: [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Ḥoglah|Ḥoglāh]], [[
 ## Source
 
 5270 · נֹעָה
+
+Nature : personne

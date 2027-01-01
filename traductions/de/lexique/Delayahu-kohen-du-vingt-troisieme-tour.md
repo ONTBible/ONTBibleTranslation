@@ -1,4 +1,4 @@
-# Dəlāyāhū, kohén der dreiundzwanzigsten Dienstabteilung
+# DəlāYāhū, kohén der dreiundzwanzigsten Dienstabteilung
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) bedeutet „Yāhū hat geschöpft“, so wie man einen Eimer aus dem Brunnen heraufzieht. Yāhū ist eine Kurzform von **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) bedeutet „Yāhū hat geschöpft“, so wie man einen Eimer aus dem Brunnen heraufzieht. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Der Vorletzte
 
-Es sind nur noch zwei Namen übrig, als der von Dəlāyāhū gezogen wird. Er bekommt die dreiundzwanzigste Dienstabteilung der **kohănīm**, und [[Maʿazyahu|Maʿazyāhū]] die letzte (*1. Chronik* 24:18). Das Verb, das in seinem Namen steckt, ist das der Töchter von [[Midyan|Midyān]]. Sie erzählen, dass ein Unbekannter für sie und für ihre Tiere Wasser geschöpft hat (*Exodus* 2:19). Der Unbekannte war [[Mosheh|Moshèh]].
+Es sind nur noch zwei Namen übrig, als der von DəlāYāhū gezogen wird. Er bekommt die dreiundzwanzigste Dienstabteilung der **kohănīm**, und [[Maʿazyahu|MaʿazYāhū]] die letzte (*1. Chronik* 24:18). Das Verb, das in seinem Namen steckt, ist das der Töchter von [[Midyan|Midyān]]. Sie erzählen, dass ein Unbekannter für sie und für ihre Tiere Wasser geschöpft hat (*Exodus* 2:19). Der Unbekannte war [[Mosheh|Moshèh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū, Sohn von Shəmaʿyāhū]]
+- [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū, Sohn von ShəmaʿYāhū]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · דְּלָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1806 gehört ihnen allen.
+
+Nature : personne

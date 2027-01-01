@@ -20,7 +20,7 @@ Der Erstgeborene bekam gewöhnlich einen doppelten Anteil und nach seinem Vater 
 
 ## Siehe auch
 
-Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], der Vater.
+Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], der Vater.
 
 Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] und [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · עַבְדּוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5658 gehört ihnen allen.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 The text says *naḥal Sořéq*: a *naḥal* is a valley where water runs after the rain. This one comes down from the mountains near [[Yerushalayim|Yəřūshālayim]] and goes all the way to the sea.
 
-[[Yisraʾel|Yisřāʾél]] lives in the hills, the [[Pelishtim|Pəlishtīm]] in the plain. The valley leads from one to the other. [[Tsorʿah|Tsořʿāh]], the village of [[Shimshon|Shimshōn]], is on its edge; [[Bet-Shemesh|Béth Shèmèsh]] and [[Timnah|Timnāh]] are not far away.
+[[Yisraʾel|YisřāʾÉl]] lives in the hills, the [[Pelishtim|Pəlishtīm]] in the plain. The valley leads from one to the other. [[Tsorʿah|Tsořʿāh]], the village of [[Shimshon|Shimshōn]], is on its edge; [[Bet-Shemesh|Béth Shèmèsh]] and [[Timnah|Timnāh]] are not far away.
 
 ## Dəlīlāh
 
@@ -37,3 +37,5 @@ The woman who lives there: [[Delilah|Dəlīlāh]]. The man who goes down there: 
 ## Source
 
 7796 · שֹׂרֵק
+
+Nature : lieu

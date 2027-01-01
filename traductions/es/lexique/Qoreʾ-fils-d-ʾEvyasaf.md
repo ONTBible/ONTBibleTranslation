@@ -16,7 +16,7 @@
 
 Qōřéʾ es de la familia de [[Qoraḥ|Qořaḥ]], el hombre que se había alzado contra [[Mosheh|Moshèh]] en el desierto. La tierra se había abierto bajo sus pies. Sus hijos, en cambio, habían sobrevivido (*Números* 26:11), y sus descendientes guardan las puertas del santuario.
 
-La Biblia da dos hijos a Qōřéʾ, en dos listas. Uno es [[Shallum-fils-de-Qoreʾ|Shallūm]], jefe de los porteros (*1 Crónicas* 9:19). El otro es [[Meshelemyahu|Məshèlèmyāhū]], portero en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 26:1). Los dos nombres se parecen. Algunos piensan que es un solo hombre, o una sola familia.
+La Biblia da dos hijos a Qōřéʾ, en dos listas. Uno es [[Shallum-fils-de-Qoreʾ|Shallūm]], jefe de los porteros (*1 Crónicas* 9:19). El otro es [[Meshelemyahu|MəshèlèmYāhū]], portero en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 26:1). Los dos nombres se parecen. Algunos piensan que es un solo hombre, o una sola familia.
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · קוֹרֵא
 
 Varias personas llevan este nombre; el número 6981 es el de todas ellas.
+
+Nature : personne

@@ -31,7 +31,7 @@ Devant un nombre, il dit « environ » : le troupeau de porcs en compte « h�
 
 La Septante, la traduction grecque de la Bible hébraïque, permet de comparer 1227 emplois. Dans 1033 d'entre eux, l'hébreu a (*kə-* / כְּ | *hōs* / ὡς). ==C'est une lettre collée au mot qui suit==, et elle suffit pour dire « comme ».
 
-Elle aussi dit « environ » devant un nombre. Le roi d'[[Yisraʾel|Yisřāʾél]] réunit des **nəvīʾīm**, « kə-*quatre cents hommes* » (*1 Rois* 22:6).
+Elle aussi dit « environ » devant un nombre. Le roi d'[[Yisraʾel|YisřāʾÉl]] réunit des **nəvīʾīm**, « kə-*quatre cents hommes* » (*1 Rois* 22:6).
 
 ## D'où nous le savons
 

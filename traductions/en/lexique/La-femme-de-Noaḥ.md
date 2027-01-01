@@ -22,3 +22,5 @@ When the earth is dry, **ʾĔlohīm** tells them to come out. This time, he spea
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

@@ -33,7 +33,7 @@ Los traductores griegos fueron los primeros en sentir el problema, porque tuvier
 
 ## El valle donde los tres se juntan
 
-A [[Yeḥezqeʾl|Yəḥèzqéʾl]] lo ponen en un valle lleno de huesos (Ezequiel 37:1-14). Los huesos se acercan, llegan los tendones, sube la carne, la piel lo cubre todo. Cada cosa está en su sitio, y nada vive: «*y řūaḥ, no la había en ellos*» (37:8).
+A [[Yeḥezqeʾl|YəḥèzqÉʾl]] lo ponen en un valle lleno de huesos (Ezequiel 37:1-14). Los huesos se acercan, llegan los tendones, sube la carne, la piel lo cubre todo. Cada cosa está en su sitio, y nada vive: «*y řūaḥ, no la había en ellos*» (37:8).
 
 Entonces le dicen que le hable a la řūaḥ: «*de las cuatro* řūḥōth *ven, řūaḥ, y sopla en estos a los que mataron, y vivirán*» (37:9). De los cuatro vientos, que venga un viento, y que se vuelva aliento. Y al final, **YHWH** dice: «*pondré mi Řūaḥ en ustedes, y vivirán*» (37:14).
 
@@ -64,7 +64,7 @@ Esta misma ==Řūaḥ== se posa sobre el rey prometido y trae consigo seis capac
 
 ## Formes
 
-ruaḥ · ruḥot · ruḥi
+ruaḥ · ruḥi
 
 ## Source
 

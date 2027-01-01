@@ -23,7 +23,7 @@ Das Buch *Johannes* verwendet es fünfmal: einmal für eine Schlange, viermal f�
 
 ### Die hebräischen Verben
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich 74 Stellen vergleichen: An 30 steht im Hebräischen (*řūm* / רוּם | *hupsoō* / ὑψόω), sich erheben, und an 14 *gāvah*, hoch sein. [[Yeshaʿyahu|Yəshaʿyāhū]] stellt diese beiden Verben nebeneinander, zusammen mit einem dritten, für den Knecht von **YHWH** (*Jesaja* 52:13).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich 74 Stellen vergleichen: An 30 steht im Hebräischen (*řūm* / רוּם | *hupsoō* / ὑψόω), sich erheben, und an 14 *gāvah*, hoch sein. [[Yeshaʿyahu|YəshaʿYāhū]] stellt diese beiden Verben nebeneinander, zusammen mit einem dritten, für den Knecht von **YHWH** (*Jesaja* 52:13).
 
 ## Woher wir das wissen
 

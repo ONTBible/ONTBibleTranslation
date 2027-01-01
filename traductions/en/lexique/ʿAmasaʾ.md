@@ -14,7 +14,7 @@
 
 ## What the corpus does with it
 
-He is the son of [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]], the sister of [[Tseruyah|Tsəřūyāh]]: the cousin of [[Yōʾāv]], the nephew of [[Dāwid]]. His father is called [[Yeter-pere-d-ʿAmasaʾ|Yithřāʾ]], “*the [[Yisraʾel|Yisřəʾélī]]*”, in *2 Samuel* 17:25, and [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]], “*the [[Yishmaʿeʾl|Yishməʿéʾlī]]*”, in *1 Chronicles* 2:17. The two texts do not agree, and the ONT does not decide.
+He is the son of [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]], the sister of [[Tseruyah|Tsəřūyāh]]: the cousin of [[Yōʾāv]], the nephew of [[Dāwid]]. His father is called [[Yeter-pere-d-ʿAmasaʾ|Yithřāʾ]], “*the [[Yisraʾel|YisřəʾÉlī]]*”, in *2 Samuel* 17:25, and [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]], “*the [[Yishmaʿeʾl|YishməʿÉʾlī]]*”, in *1 Chronicles* 2:17. The two texts do not agree, and the ONT does not decide.
 
 When [[ʾAvshālōm]] revolts, he makes ʿĂmāsāʾ the commander of his army, in place of [[Yoʾav|Yōʾāv]] (*2 Samuel* 17:25). The revolt is crushed.
 
@@ -22,7 +22,7 @@ When [[ʾAvshālōm]] revolts, he makes ʿĂmāsāʾ the commander of his army, 
 
 Near the great stone of [[Givʿōn]], [[Yoʾav|Yōʾāv]] comes to meet him. His sword, fastened to his belt, slips and falls as he steps forward. He asks: “*Are you in **shālōm**, my brother?*”, and with his right hand he takes ʿĂmāsāʾ's beard to kiss him. ʿĂmāsāʾ ==is not on his guard against the sword== that [[Yoʾav|Yōʾāv]] is holding. A single blow (*2 Samuel* 20:8-10).
 
-He lies rolling in his blood, in the middle of the road, and everyone who passes stops. A man pulls him off the road, into the field, and throws a garment over him; then the people go by (*2 Samuel* 20:12). ==It is the same verb as at the death of [[ʿĂsāhʾél]]==: those who came up would stop (*2 Samuel* 2:23). The story marks the same halt twice around a dead man, and [[Yoʾav|Yōʾāv]] is at the end of both: he avenges the first, he kills the second.
+He lies rolling in his blood, in the middle of the road, and everyone who passes stops. A man pulls him off the road, into the field, and throws a garment over him; then the people go by (*2 Samuel* 20:12). ==It is the same verb as at the death of [[ʿĂsāhʾÉl]]==: those who came up would stop (*2 Samuel* 2:23). The story marks the same halt twice around a dead man, and [[Yoʾav|Yōʾāv]] is at the end of both: he avenges the first, he kills the second.
 
 [[Dawid|Dāwid]] remembers it at the end. [[Yoʾav|Yōʾāv]] killed [[ʾAvner|ʾAvnéř]] and ʿĂmāsāʾ, “*and he put the blood of war into **shālōm***” (*1 Kings* 2:5).
 
@@ -30,7 +30,7 @@ Another [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]], one of the leaders of [[ʾE
 
 ## See also
 
-The one who kills him: [[Yōʾāv]]. The one he served: [[ʾAvshālōm]]. The place of his death: [[Givʿōn]]. The other dead man who makes the passersby stop: [[ʿĂsāhʾél]].
+The one who kills him: [[Yōʾāv]]. The one he served: [[ʾAvshālōm]]. The place of his death: [[Givʿōn]]. The other dead man who makes the passersby stop: [[ʿĂsāhʾÉl]].
 
 ## The same name
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · עֲמָשָׂא
 
 Several people bear this name; the number 6021 belongs to all of them.
+
+Nature : personne

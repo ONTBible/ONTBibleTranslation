@@ -1,4 +1,4 @@
-# ʿĂzařyāh, der die tōřāh erklärt
+# ʿĂzařYāh, der die tōřāh erklärt
 
 ## Aussprache
 
@@ -10,28 +10,28 @@
 
 ## Der **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) bedeutet „**YHWH** hat geholfen“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה) bedeutet „**YHWH** hat geholfen“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
 ## Den Sinn angeben
 
-ʿĂzařyāh ist der zehnte der dreizehn Männer, die dem Volk helfen, die *tōřāh* zu verstehen (*Nehemia* 8:7), zwischen [[Qelitaʾ|Qəlītāʾ]] und [[Yozavad-qui-explique-la-torah|Yōzāvād]]. Ihre Arbeit wird im nächsten Vers beschrieben: Sie lesen „*deutlich*“ aus dem Buch vor und geben den Sinn an, „*und man verstand, was gelesen wurde*“ (*Nehemia* 8:8).
+ʿĂzařYāh ist der zehnte der dreizehn Männer, die dem Volk helfen, die *tōřāh* zu verstehen (*Nehemia* 8:7), zwischen [[Qelitaʾ|Qəlītāʾ]] und [[Yozavad-qui-explique-la-torah|Yōzāvād]]. Ihre Arbeit wird im nächsten Vers beschrieben: Sie lesen „*deutlich*“ aus dem Buch vor und geben den Sinn an, „*und man verstand, was gelesen wurde*“ (*Nehemia* 8:8).
 
-Ein ʿĂzařyāh, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|Sohn von Maʿăséyāh]], hat die Mauer bei seinem Haus ausgebessert (*Nehemia* 3:23). Nichts weist darauf hin, dass er es ist.
+Ein ʿĂzařYāh, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|Sohn von MaʿăséYāh]], hat die Mauer bei seinem Haus ausgebessert (*Nehemia* 3:23). Nichts weist darauf hin, dass er es ist.
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, Gefährte von Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, Sohn von ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, Sohn von ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, Sohn von Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, Sohn von Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, Sohn von Yəhōshāfāt, als Erster genannt]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, Sohn von Yəhōshāfāt, als Vierter genannt]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, Sohn von Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, der neben seinem Haus baut]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, der mit Zəřubbāvèl zurückkehrt]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, Gefährte von DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, Sohn von ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, Sohn von ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, Sohn von Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, Sohn von Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, Sohn von Yəhōshāfāt, als Erster genannt]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, Sohn von Yəhōshāfāt, als Vierter genannt]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, Sohn von ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, der neben seinem Haus baut]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, der mit Zəřubbāvèl zurückkehrt]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Zehn weitere Personen tragen ihn.
 — · עֲזַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5838 gehört ihnen allen.
+
+Nature : personne

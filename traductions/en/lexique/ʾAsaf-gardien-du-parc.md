@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*ʾĀsāf* / אָסָף) — from *ʾāsāf*, ==to gather, to collect==: the name says ==he has gathered==, or ==the one who gathers==. It is also the name of [[Dawid|Dāwid]]'s singer, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]].
+(*ʾĀsāf* / אָסָף) — from *ʾāsāf*, ==to gather, to collect==: the name says ==he has gathered==, or ==the one who gathers==. It is also the name of [[Dawid|Dāwid]]'s singer, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of BèřèkhYāhū]].
 
 ## The wood for the gates
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is cupbearer to the king of [[Pāřas]], in [[Shushan|Shūshan]]. The king asks him what he wants, and he asks for letters: for the governors beyond the river, so that they let him pass as far as [[Yehudah|Yəhūdāh]]; ==and a letter for ʾĀsāf, the keeper of the king's *pařdés*==, “*so that he may give me wood, to make the timberwork of the gates of the citadel of the house, for the wall of the city, and for the house I will enter*”. “*And the king gave them to me, according to the hand* **tōv** *of my* **ʾĔlohīm** *upon me*” (*Nehemiah* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] is cupbearer to the king of [[Pāřas]], in [[Shushan|Shūshan]]. The king asks him what he wants, and he asks for letters: for the governors beyond the river, so that they let him pass as far as [[Yehudah|Yəhūdāh]]; ==and a letter for ʾĀsāf, the keeper of the king's *pařdés*==, “*so that he may give me wood, to make the timberwork of the gates of the citadel of the house, for the wall of the city, and for the house I will enter*”. “*And the king gave them to me, according to the hand* **tōv** *of my* **ʾĔlohīm** *upon me*” (*Nehemiah* 2:7-8).
 
 That is all. ʾĀsāf does not appear anywhere else. The next chapter sets up the timberwork of the gates, one by one (*Nehemiah* 3:3, 6); it does not say where the wood comes from.
 
@@ -29,16 +29,16 @@ The text does not say where he comes from. He keeps the trees of a king of [[Par
 
 ## See also
 
-The same **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]], the singer; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, father of Yōʾāḥ]], in the time of [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+The same **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of BèřèkhYāhū]], the singer; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, father of Yōʾāḥ]], in the time of [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
-The one who writes to him: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. The king he serves: [[Pāřas]].
+The one who writes to him: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. The king he serves: [[Pāřas]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, ancestor of Mattanyāh]]
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]]
+- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, ancestor of MattanYāh]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of BèřèkhYāhū]]
 - [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, father of Yōʾāḥ]]
 
 ## How we know this
@@ -52,4 +52,6 @@ Three other people bear it.
 
 — · אָסָף
 
-The name is the same as that of the singer, ʾĀsāf son of Bèřèkhyāhū; the man is another.
+The name is the same as that of the singer, ʾĀsāf son of BèřèkhYāhū; the man is another.
+
+Nature : personne

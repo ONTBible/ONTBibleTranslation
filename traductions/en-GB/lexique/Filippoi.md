@@ -40,3 +40,5 @@ Its people: [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|the keeper of the p
 ## Source
 
 G5375 · Φίλιπποι
+
+Nature : lieu

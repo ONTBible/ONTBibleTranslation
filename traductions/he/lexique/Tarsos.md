@@ -39,3 +39,5 @@
 ## Source
 
 G5019 · Ταρσός
+
+Nature : lieu

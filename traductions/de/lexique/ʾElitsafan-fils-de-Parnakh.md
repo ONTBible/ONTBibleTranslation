@@ -28,7 +28,7 @@ Das Haus: [[Parnakh|Pařnākh]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān, Sohn von ʿUzzīʾél]]
+- [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān, Sohn von ʿUzzīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · אֱלִיצָפָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 469 gehört ihnen allen.
+
+Nature : personne

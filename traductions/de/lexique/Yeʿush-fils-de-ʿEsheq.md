@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · יְעוּשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3266 gehört ihnen allen.
+
+Nature : personne

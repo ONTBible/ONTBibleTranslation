@@ -1,4 +1,4 @@
-# Mattithyāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子
+# MattithYāh（玛特提思雅¯°），Shallūm（沙勒鲁¯姆）的儿子
 
 ## 读音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mattithyāh* / מַתִּתְיָה）（玛特提思雅¯°）的意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
+（*MattithYāh* / מַתִּתְיָה）（玛特提思雅¯°）的意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 烤饼的人
 
-他的父亲 [[Shallum-fils-de-Qoreʾ|Shallūm]]（沙勒鲁¯姆）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）守门人的首领。Mattithyāh（玛特提思雅¯°）是长子，他的差事却不在门口：交给他的是“*铁板上烤饼的活*”（*历代志上* 9:31）。这样看来，圣所旁边有一个热乎乎的地方，满是面粉和油的气味。
+他的父亲 [[Shallum-fils-de-Qoreʾ|Shallūm]]（沙勒鲁¯姆）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）守门人的首领。MattithYāh（玛特提思雅¯°）是长子，他的差事却不在门口：交给他的是“*铁板上烤饼的活*”（*历代志上* 9:31）。这样看来，圣所旁边有一个热乎乎的地方，满是面粉和油的气味。
 
 说到他，这一节用了 *ʾĕmūnāh*（艾˘穆¯纳¯°）这个词：稳固的，可以倚靠的。人们把这份职责交给他，是因为他靠得住。
 
@@ -26,11 +26,11 @@
 
 另有五个人也叫这个名字。
 
-- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 Mattithyāh（玛特提思雅¯°）]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh（玛特提思雅¯°），抽签选出的人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子]]
+- [[Mattityah-de-la-famille-de-Nevo|Nəvō（讷沃¯）家族的 MattithYāh（玛特提思雅¯°）]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh（玛特提思雅¯°），抽签选出的人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh（玛特提思雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh（玛特提思雅¯°），Shimʿī（席姆依¯）的儿子]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh（玛特提思雅¯°），ʿĀmōs（亚¯摩¯斯）的儿子]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · מַתִּתְיָה
 
 叫这个名字的不止一个人；编号 4993 是他们共用的。
+
+Nature : personne

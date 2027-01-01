@@ -1,4 +1,4 @@
-# Yōnāthān, fils de ʿĂsāhʾél
+# Yōnāthān, fils de ʿĂsāhʾÉl
 
 ## Prononciation
 
@@ -13,13 +13,13 @@
 
 ## Une seule phrase sur lui
 
-Tous les hommes de [[Yehudah|Yəhūdāh]] et de [[Binyamin|Binyāmin]] sont réunis devant la maison de Dieu. D'une voix forte, ils promettent de se séparer de leurs femmes étrangères. Le récit nomme alors Yōnāthān, fils de [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]], et [[Yaḥzeyah|Yaḥzəyāh]] (*Esdras* 10:15).
+Tous les hommes de [[Yehudah|Yəhūdāh]] et de [[Binyamin|Binyāmin]] sont réunis devant la maison de Dieu. D'une voix forte, ils promettent de se séparer de leurs femmes étrangères. Le récit nomme alors Yōnāthān, fils de [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl]], et [[Yaḥzeyah|YaḥzəYāh]] (*Esdras* 10:15).
 
 S'opposent-ils au renvoi des femmes, ou dirigent-ils l'enquête ? Les mots hébreux permettent les deux. S'ils ont dit non, ils sont presque les seuls. Leurs raisons ne sont pas rapportées.
 
 ## Voir aussi
 
-Sa maison : [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]] son père.
+Sa maison : [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl]] son père.
 
 ## Le même nom
 
@@ -27,7 +27,7 @@ Six autres personnes le portent.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān de la famille de Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, fils de Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, fils de ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, fils de Yādāʿ]]
 - [[Yonatan-le-Harari|Yōnāthān, le Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, père de ʿÈvèd]]
@@ -43,3 +43,5 @@ Six autres personnes le portent.
 — · יוֹנָתָן
 
 Plusieurs personnes portent ce nom ; le numéro 3129 est le leur à toutes.
+
+Nature : personne

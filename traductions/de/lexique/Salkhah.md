@@ -32,3 +32,5 @@ Das Land: [[Bashan|Bāshān]]. Der König: [[ʿOg|ʿŌg]]. Seine andere Stadt: [
 ## Source
 
 5548 · סַלְכָה
+
+Nature : lieu

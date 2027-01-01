@@ -22,15 +22,15 @@ The table of nations attaches them to the house of [[Mitsřayim]]: it names the 
 
 ## Neighbours who cannot be avoided
 
-They run through the whole story, from [[Shimshon|Shimshōn]] to [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Dawid|Dāwid]]. More than half of their mentions are in the first book of Samuel, at the time when [[Yisraʾel|Yisřāʾél]] is looking for a king.
+They run through the whole story, from [[Shimshon|Shimshōn]] to [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Dawid|Dāwid]]. More than half of their mentions are in the first book of Samuel, at the time when [[Yisraʾel|YisřāʾÉl]] is looking for a king.
 
 People think of them as always enemies, and that is not accurate. Their king [[ʾAvimelekh|ʾĂvīmèlèkh]] concludes a **bəřīth** with [[ʾAvraham|ʾAvřāhām]], then with [[Yitsḥaq|Yitsḥāq]] (Genesis 21:32; 26:28). And when [[Dawid|Dāwid]] runs away from [[Shaʾul-fils-de-Qish|Shāʾūl]], it is with [[ʾAkhish|ʾĀkhīsh]], king of [[Gat|Gath]], that he finds refuge with his six hundred men (1 Samuel 27:2).
 
 ## ʿĀmōs's sentence
 
-“*Did I not bring [[Yisraʾel|Yisřāʾél]] up from the land of [[Mitsřayim]], and the Pəlishtīm from [[Kaftorim|Kaftōř]], and [[ʾAram|ʾĂřām]] from [[Qir|Qīř]]?*” (Amos 9:7).
+“*Did I not bring [[Yisraʾel|YisřāʾÉl]] up from the land of [[Mitsřayim]], and the Pəlishtīm from [[Kaftorim|Kaftōř]], and [[ʾAram|ʾĂřām]] from [[Qir|Qīř]]?*” (Amos 9:7).
 
-**YHWH** is speaking of himself, and he puts ==three departures on the same line==. The one who led [[Yisraʾel|Yisřāʾél]] also led its enemies. The verse is addressed to [[Yisraʾel|Yisřāʾél]], and it begins with another comparison: “*Are you not to me like the sons of [[Koush|Kūsh]]?*”
+**YHWH** is speaking of himself, and he puts ==three departures on the same line==. The one who led [[Yisraʾel|YisřāʾÉl]] also led its enemies. The verse is addressed to [[Yisraʾel|YisřāʾÉl]], and it begins with another comparison: “*Are you not to me like the sons of [[Koush|Kūsh]]?*”
 
 ## See also
 
@@ -47,3 +47,5 @@ Where the corpus takes them up again: *Amos* 9, and the whole cycle of the judge
 ## Source
 
 6430 · פְּלִשְׁתִּים
+
+Nature : peuple

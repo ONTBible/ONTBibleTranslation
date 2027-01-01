@@ -13,7 +13,7 @@
 
 ## Dos años en Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] muere, y lo entierran en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la ciudad desde donde gobernaba. Su hijo ʾÉlāh llega a ser **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Reyes* 16:6). Reina dos años, y el relato solo guarda uno de sus días: el último.
+[[Baʿshaʾ|Baʿshāʾ]] muere, y lo entierran en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la ciudad desde donde gobernaba. Su hijo ʾÉlāh llega a ser **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*1 Reyes* 16:6). Reina dos años, y el relato solo guarda uno de sus días: el último.
 
 ## Ebrio en casa del administrador
 
@@ -23,7 +23,7 @@ El ejército está lejos: asedia [[Gibbeton|Gibbəthōn]], una ciudad de los [[P
 
 ## La misma historia
 
-Veinticuatro años antes, su padre había hecho lo mismo. Había matado a su **mèlèkh**, al cabo de dos años de reinado, durante un asedio a la misma ciudad. El relato, por cierto, pone al padre y al hijo en la misma frase: los dos hicieron desviarse a [[Yisraʾel|Yisřāʾél]] (*1 Reyes* 16:13).
+Veinticuatro años antes, su padre había hecho lo mismo. Había matado a su **mèlèkh**, al cabo de dos años de reinado, durante un asedio a la misma ciudad. El relato, por cierto, pone al padre y al hijo en la misma frase: los dos hicieron desviarse a [[Yisraʾel|YisřāʾÉl]] (*1 Reyes* 16:13).
 
 ## Ver también
 
@@ -49,3 +49,5 @@ Otras cuatro personas lo llevan.
 — · אֵלָה
 
 Varias personas llevan este nombre; el número 425 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pařʿosh, jefe del pueblo bajo Nəḥèmyāh
+# Pařʿosh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Siempre a la cabeza
 
-Cuando se cuentan las familias vueltas de [[Bavel|Bāvèl]], [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] es la primera: 2 172 hombres (*Esdras* 2:3). Cuando los jefes del pueblo sellan el compromiso, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Pařʿosh es otra vez el primero (*Nehemías* 10:15 (10:14)).
+Cuando se cuentan las familias vueltas de [[Bavel|Bāvèl]], [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] es la primera: 2 172 hombres (*Esdras* 2:3). Cuando los jefes del pueblo sellan el compromiso, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], Pařʿosh es otra vez el primero (*Nehemías* 10:15 (10:14)).
 
 Entre las dos cosas han pasado varias generaciones. El jefe que pone su sello lleva quizá el nombre del antepasado, o bien firma en nombre de la familia. El texto no dice nada de ello.
 
@@ -23,8 +23,8 @@ Entre las dos cosas han pasado varias generaciones. El jefe que pone su sello ll
 Otras tres personas lo llevan.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, antepasado de una familia del primer regreso]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, antepasado de Zəkhařyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, padre de Pədāyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, antepasado de ZəkhařYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, padre de PədāYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · פַּרְעֹשׁ
 
 Varias personas llevan este nombre; el número 6551 es el de todas ellas.
+
+Nature : personne · peuple

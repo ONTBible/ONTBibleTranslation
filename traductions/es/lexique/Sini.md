@@ -18,7 +18,7 @@ Otros han pensado en Sin, una ciudad en ruinas que Jerónimo conocía cerca de A
 
 ## Un nombre, y eso es todo
 
-En el siglo IX, un rey de *Siannu* luchó contra Asiria al lado de [[ʾAḥʾav|ʾAḥʾāv]] de [[Yisraʾel|Yisřāʾél]]. Si de verdad es él, este pequeño pueblo contó un día entre «doce reyes». El Génesis guarda su nombre, ==en su lugar, entre sus vecinos==.
+En el siglo IX, un rey de *Siannu* luchó contra Asiria al lado de [[ʾAḥʾav|ʾAḥʾāv]] de [[Yisraʾel|YisřāʾÉl]]. Si de verdad es él, este pequeño pueblo contó un día entre «doce reyes». El Génesis guarda su nombre, ==en su lugar, entre sus vecinos==.
 
 ## Ver también
 
@@ -36,3 +36,5 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo; sus hermanos [
 5513 · סִינִי
 
 En el texto hebreo, este nombre lleva siempre el artículo, «el»: הַסִּינִי, en *Génesis* 10:17 por ejemplo. La forma sin artículo, que se da aquí, es la del diccionario. Ningún versículo la escribe tal cual.
+
+Nature : peuple

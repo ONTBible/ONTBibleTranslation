@@ -38,7 +38,7 @@ Auf dem Rückweg ist er allein am Ufer einer Furt. Ein Mann ringt mit ihm bis zu
 
 Was ist dein Name?, fragt der andere. Er muss ihn sagen: *Yaʿăqov*. ==Der, der verdrängt.==
 
-„*Man wird deinen Namen nicht mehr Yaʿăqov sagen, sondern* [[Yisraʾel|Yisřāʾél]]*, denn du hast mit **ʾĔlohīm** und mit Menschen gerungen, und du hast standgehalten*“ (*Genesis* 32:29 (32:28)).
+„*Man wird deinen Namen nicht mehr Yaʿăqov sagen, sondern* [[Yisraʾel|YisřāʾÉl]]*, denn du hast mit **ʾĔlohīm** und mit Menschen gerungen, und du hast standgehalten*“ (*Genesis* 32:29 (32:28)).
 
 Er fragt den anderen nach seinem und bekommt nur eine Frage: „*warum fragst du nach meinem Namen?*“ Ein **malʾākh** von **YHWH** wird dem Vater von [[Shimshon|Shimshōn]] dasselbe antworten, Wort für Wort (*Richter* 13:18). Wer war es? Die *Genesis* sagt „ein Mann“. *Hosea* wird „ein **malʾākh**“ sagen (12:5 (12:4)).
 
@@ -48,7 +48,7 @@ Als die Sonne aufgeht, ==hinkt er==.
 
 Als [[ʾAvram|ʾAvřām]] zu [[ʾAvřāhām]] wird, nennt die *Genesis* ihn nie mehr anders. Bei Yaʿăqov nicht. Viel später, in der Nacht, ruft **ʾĔlohīm** ihn noch „*Yaʿăqov, Yaʿăqov*“ (*Genesis* 46:2).
 
-==[[Yisraʾel|Yisřāʾél]] ist ein Volk geworden. Und der Mann mit der Ferse ist darunter geblieben.==
+==[[Yisraʾel|YisřāʾÉl]] ist ein Volk geworden. Und der Mann mit der Ferse ist darunter geblieben.==
 
 ## Auf Griechisch
 
@@ -76,3 +76,5 @@ Seine Stationen: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]]
 
 3290 · יַעֲקֹב
 G2384 · Ἰακώβ
+
+Nature : personne

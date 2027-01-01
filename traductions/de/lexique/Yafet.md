@@ -55,3 +55,5 @@ Yèfèth
 ## Source
 
 3315 · יָפֶת
+
+Nature : personne

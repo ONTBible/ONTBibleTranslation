@@ -28,3 +28,5 @@ The other list gives in the same place “*ʿĪlay the [[ʾAḥoaḥ|ʾĂḥō�
 — · צַלְמוֹן
 
 The number 6756 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

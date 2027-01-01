@@ -24,3 +24,5 @@
 ## Source
 
 2412 · חֲטִיפָא
+
+Nature : personne

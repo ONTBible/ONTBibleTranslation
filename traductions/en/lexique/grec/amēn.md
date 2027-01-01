@@ -32,7 +32,7 @@ In the stories about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the word changes places
 
 ### A name
 
-Once, *amēn* refers to someone. The letter to the assembly of [[Laodikeia]] begins: “*This is what the* Amēn *says, the faithful and true witness*” (*Revelation* 3:14). [[Yeshaʿyahu|Yəshaʿyāhū]] already spoke of the **ʾĔlohīm** of the *ʾāmén* (*Isaiah* 65:16), the one people swear by because he holds.
+Once, *amēn* refers to someone. The letter to the assembly of [[Laodikeia]] begins: “*This is what the* Amēn *says, the faithful and true witness*” (*Revelation* 3:14). [[Yeshaʿyahu|YəshaʿYāhū]] already spoke of the **ʾĔlohīm** of the *ʾāmén* (*Isaiah* 65:16), the one people swear by because he holds.
 
 ## How we know this
 

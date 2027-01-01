@@ -20,7 +20,7 @@ Der nächste Vers sagt, was das im Haus anrichtet: Sie sind „*eine Bitterkeit*
 
 ## Zwei Listen, die nicht zusammenpassen
 
-Zehn Kapitel weiter werden die Frauen von [[ʿEsaw|ʿÉsāw]] noch einmal genannt. Die Tochter von [[ʾElon-le-Ḥitti|ʾÉlon]] heißt nun [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Genesis* 36:2). Es gibt zwar eine [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], aber sie ist die Tochter von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:3). Und diese heißt an einer anderen Stelle [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Genesis* 28:9).
+Zehn Kapitel weiter werden die Frauen von [[ʿEsaw|ʿÉsāw]] noch einmal genannt. Die Tochter von [[ʾElon-le-Ḥitti|ʾÉlon]] heißt nun [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Genesis* 36:2). Es gibt zwar eine [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], aber sie ist die Tochter von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 36:3). Und diese heißt an einer anderen Stelle [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Genesis* 28:9).
 
 Vielleicht trug die Tochter von [[ʾElon-le-Ḥitti|ʾÉlon]] zwei Namen. Oder [[ʾElon-le-Ḥitti|ʾÉlon]] hatte zwei Töchter. Oder zwei Erinnerungen an dieselbe Familie wurden nebeneinander bewahrt. Der Text lässt sie so stehen, ohne sie in Einklang zu bringen.
 
@@ -48,3 +48,5 @@ Eine weitere Person trägt ihn.
 — · בָּשְׂמַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 1315 gehört ihnen allen.
+
+Nature : personne

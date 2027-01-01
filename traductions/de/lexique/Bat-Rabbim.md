@@ -33,3 +33,5 @@ Die Stadt der Teiche: [[Ḥeshbon|Ḥèshbōn]].
 ## Source
 
 1337 · בַּת רַבִּים
+
+Nature : lieu

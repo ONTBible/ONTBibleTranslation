@@ -12,11 +12,11 @@
 
 ## Ein Name oder zwei Wörter?
 
-Die Familie von [[Merari|Məřāřī]] hat einen wenig bekannten Zweig, den von [[Yaʿaziyyahu|Yaʿăziyyāhū]]. Der Text schreibt: „*die Söhne von [[Yaʿaziyyahu|Yaʿăziyyāhū]]: Bənō*“ (*1. Chronik* 24:26). Man kann Bənō als Männernamen lesen. Man kann auch „[[Yaʿaziyyahu|Yaʿăziyyāhū]], sein Sohn“ übersetzen, das heißt der Sohn von [[Merari|Məřāřī]]. Der folgende Vers nimmt dasselbe Wort wieder auf, gefolgt von drei Namen (*1. Chronik* 24:27). ==Bənō ist vielleicht keine Person.== Der Text erlaubt es nicht, das zu entscheiden.
+Die Familie von [[Merari|Məřāřī]] hat einen wenig bekannten Zweig, den von [[Yaʿaziyyahu|YaʿăziYYāhū]]. Der Text schreibt: „*die Söhne von [[Yaʿaziyyahu|YaʿăziYYāhū]]: Bənō*“ (*1. Chronik* 24:26). Man kann Bənō als Männernamen lesen. Man kann auch „[[Yaʿaziyyahu|YaʿăziYYāhū]], sein Sohn“ übersetzen, das heißt der Sohn von [[Merari|Məřāřī]]. Der folgende Vers nimmt dasselbe Wort wieder auf, gefolgt von drei Namen (*1. Chronik* 24:27). ==Bənō ist vielleicht keine Person.== Der Text erlaubt es nicht, das zu entscheiden.
 
 ## Siehe auch
 
-Das Haus: [[Yaʿaziyyahu|Yaʿăziyyāhū]], der Vater.
+Das Haus: [[Yaʿaziyyahu|YaʿăziYYāhū]], der Vater.
 
 Die Brüder: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] und [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -30,3 +30,5 @@ Die Brüder: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] und [[ʿIvri-f
 — · בְּנוֹ
 
 Die Nummer 1121 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

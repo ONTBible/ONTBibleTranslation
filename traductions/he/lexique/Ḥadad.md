@@ -32,3 +32,5 @@
 ## Source
 
 2301 · חֲדַד
+
+Nature : personne · peuple

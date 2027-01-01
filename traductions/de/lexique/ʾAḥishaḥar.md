@@ -31,3 +31,5 @@ Die Brüder: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Bin
 ## Source
 
 300 · אֲחִישָׁחַר
+
+Nature : personne

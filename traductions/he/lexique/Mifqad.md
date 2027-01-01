@@ -32,3 +32,5 @@
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

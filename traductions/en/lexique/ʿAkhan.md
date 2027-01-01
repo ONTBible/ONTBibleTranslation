@@ -12,7 +12,7 @@
 
 (*ʿĀkhān* / עָכָן) — ==the etymology is not known==, and the ONT does not give it one.
 
-But the name has ==a second form==. *1 Chronicles* 2:7 does not call him ʿĀkhān, it calls him *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|Yisřāʾél]]*, ==the one who troubled [[Yisřāʾél]]==. From one form to the other, a single letter changes, and the **shém** says what the man did.
+But the name has ==a second form==. *1 Chronicles* 2:7 does not call him ʿĀkhān, it calls him *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|YisřāʾÉl]]*, ==the one who troubled [[YisřāʾÉl]]==. From one form to the other, a single letter changes, and the **shém** says what the man did.
 
 Which of the two is the first? We do not know. The Greek of *Joshua* already calls him *Akhar*, where the Hebrew writes ʿĀkhān.
 
@@ -20,7 +20,7 @@ Which of the two is the first? We do not know. The Greek of *Joshua* already cal
 
 [[Yeriḥo|Yəřīḥō]] has just fallen. Everything it contained was *ḥéřèm* (*ḥéřèm* / חֵרֶם): ==withdrawn from all human use and handed over to **YHWH**==, the silver and the gold for the treasury, the rest for destruction. Nothing was to leave it and end up in a tent.
 
-The text does not begin with the man. It begins with ==the people==: “the sons of [[Yisřāʾél]] committed an unfaithful act in the *ḥéřèm*”. Then it names the one through whom it happened: ʿĀkhān, son of [[Karmi-fils-de-Zavdi|Kařmī]], son of [[Zavdi-fils-de-Zeraḥ|Zavdī]], son of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], of the tribe of [[Yehudah|Yəhūdāh]] — ==four generations==, so that no one may doubt who is meant.
+The text does not begin with the man. It begins with ==the people==: “the sons of [[YisřāʾÉl]] committed an unfaithful act in the *ḥéřèm*”. Then it names the one through whom it happened: ʿĀkhān, son of [[Karmi-fils-de-Zavdi|Kařmī]], son of [[Zavdi-fils-de-Zeraḥ|Zavdī]], son of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], of the tribe of [[Yehudah|Yəhūdāh]] — ==four generations==, so that no one may doubt who is meant.
 
 The next assault, against [[ʿAi|ʿAy]], fails. Thirty-six men fall, and the **lév** of the people ==melts and becomes water==.
 
@@ -57,3 +57,5 @@ The city the plunder comes from: [[Yeriḥo|Yəřīḥō]]. The city where they 
 5912 · עָכָן
 
 The other form, ʿĀkhāř, has the number 5917, and it is the same man. The verb *ʿākhāř*, to trouble, is 5916.
+
+Nature : personne

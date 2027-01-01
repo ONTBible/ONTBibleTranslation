@@ -13,9 +13,9 @@ Zahlen, damit ein Gefangener freikommt, ein Pfand zurückholen: Das Verb (*lutro
 
 ### Zwei hebräische Verben
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist es häufig: 51 verglichene Stellen. Zwanzig geben *pādāh* wieder, gegen einen Preis loskaufen. Fünfundzwanzig geben *gāʾal* wieder, das Verb des *goʾél*, des Verwandten, der die Seinen auslöst. ==Da geht es nicht mehr nur um Geld, da geht es um ein Familienband.== **YHWH** sagt es zu [[Yisraʾel|Yisřāʾél]] in der Sklaverei: „*Ich werde euch auslösen mit ausgestrecktem Arm*“ (*Exodus* 6:6). Ein Preis wird nicht genannt.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist es häufig: 51 verglichene Stellen. Zwanzig geben *pādāh* wieder, gegen einen Preis loskaufen. Fünfundzwanzig geben *gāʾal* wieder, das Verb des *goʾél*, des Verwandten, der die Seinen auslöst. ==Da geht es nicht mehr nur um Geld, da geht es um ein Familienband.== **YHWH** sagt es zu [[Yisraʾel|YisřāʾÉl]] in der Sklaverei: „*Ich werde euch auslösen mit ausgestrecktem Arm*“ (*Exodus* 6:6). Ein Preis wird nicht genannt.
 
-Unterwegs sprechen zwei enttäuschte Jünger mit genau dieser Hoffnung über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wir hofften, dass er es ist, der* [[Yisraʾel|Yisřāʾél]] lutrousthai *würde*“ (*Lukas* 24:21).
+Unterwegs sprechen zwei enttäuschte Jünger mit genau dieser Hoffnung über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wir hofften, dass er es ist, der* [[Yisraʾel|YisřāʾÉl]] lutrousthai *würde*“ (*Lukas* 24:21).
 
 [[Kefaʾ|Kéfāʾ]] behält das Bild der Zahlung bei, aber er wechselt die Währung: „*Nicht mit vergänglichen Dingen, mit Silber oder Gold,* elutrōthēte *ihr*“ (*1. Petrus* 1:18). Danach nennt er das Blut des Gesalbten.
 

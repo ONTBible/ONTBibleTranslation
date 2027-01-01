@@ -1,4 +1,4 @@
-# Ḥăshavyāh de la famille de Ḥilqiyyāh
+# ḤăshavYāh de la famille de ḤilqiYYāh
 
 ## Prononciation
 
@@ -11,22 +11,22 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
 
 ## Vers la fin de la liste
 
-Sous le grand **kohén** [[Yoyaqim|Yōyāqīm]], chaque famille qui sert au sanctuaire a son chef. Ḥăshavyāh conduit celle de [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Néhémie* 12:21). Il est l'avant-dernier nommé. Après lui vient [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], et la liste s'arrête. Trois versets plus loin, un autre [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] est cité, mais il est chef chez les [[Lewi|Ləwiyyim]] (*Néhémie* 12:24).
+Sous le grand **kohén** [[Yoyaqim|Yōyāqīm]], chaque famille qui sert au sanctuaire a son chef. ḤăshavYāh conduit celle de [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] (*Néhémie* 12:21). Il est l'avant-dernier nommé. Après lui vient [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]], et la liste s'arrête. Trois versets plus loin, un autre [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] est cité, mais il est chef chez les [[Lewi|Ləwiyyim]] (*Néhémie* 12:24).
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, chef à Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, fils d'ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, fils de Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, fils de Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, fils de Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, venu de Kāsifyāʾ]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, chef à Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, fils d'ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, fils de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, fils de MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, fils de QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, venu de Kāsifyāʾ]]
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Six autres personnes le portent.
 — · חֲשַׁבְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2811 est le leur à toutes.
+
+Nature : personne

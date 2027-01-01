@@ -16,11 +16,11 @@
 
 El Pəʿōř está en [[Moʾav|Mōʾāv]], al oriente del [[Yarden|Yařdén]]. Su cima «*mira hacia el desierto*» (*Números* 23:28).
 
-El rey [[Balaq|Bālāq]] lleva allí a [[Bilʿam|Bilʿām]], el hombre al que paga para maldecir a [[Yisraʾel|Yisřāʾél]]. Es la tercera cima que prueba. Se construyen siete altares. [[Bilʿam|Bilʿām]] mira hacia abajo, ve las tiendas de [[Yisraʾel|Yisřāʾél]], y ==en lugar de maldecir, desea el bien== (*Números* 24:1-9).
+El rey [[Balaq|Bālāq]] lleva allí a [[Bilʿam|Bilʿām]], el hombre al que paga para maldecir a [[Yisraʾel|YisřāʾÉl]]. Es la tercera cima que prueba. Se construyen siete altares. [[Bilʿam|Bilʿām]] mira hacia abajo, ve las tiendas de [[Yisraʾel|YisřāʾÉl]], y ==en lugar de maldecir, desea el bien== (*Números* 24:1-9).
 
 ## El dios de la montaña
 
-Lo que la palabra no pudo hacer, lo hace una fiesta. El pueblo acampa al pie de las montañas. Unas mujeres de [[Moʾav|Mōʾāv]] lo invitan a comer para sus dioses. «[[Yisraʾel|Yisřāʾél]] *se apegó a* [[Baʿal]] *Pəʿōř*» (*Números* 25:3), es decir, al amo del Pəʿōř. Una enfermedad mata a veinticuatro mil personas (*Números* 25:9).
+Lo que la palabra no pudo hacer, lo hace una fiesta. El pueblo acampa al pie de las montañas. Unas mujeres de [[Moʾav|Mōʾāv]] lo invitan a comer para sus dioses. «[[Yisraʾel|YisřāʾÉl]] *se apegó a* [[Baʿal]] *Pəʿōř*» (*Números* 25:3), es decir, al amo del Pəʿōř. Una enfermedad mata a veinticuatro mil personas (*Números* 25:9).
 
 El nombre queda como una herida. Años después, se dice todavía «*la falta de Pəʿōř, de la que no estamos purificados hasta el día de hoy*» (*Josué* 22:17).
 
@@ -41,3 +41,5 @@ Los que suben a la cima: [[Balaq|Bālāq]] y [[Bilʿam|Bilʿām]]. El país: [[M
 ## Source
 
 6465 · פְּעוֹר
+
+Nature : lieu

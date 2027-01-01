@@ -1,4 +1,4 @@
-# Yəḥīʾél（耶希¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督
+# YəḥīʾÉl（耶希¯埃勒），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督
 
 ## 读音
 
@@ -10,26 +10,26 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəḥīʾél* / יְחִיאֵל）（耶希¯埃勒）的意思是“愿 **ʾÉl**（埃勒）活着”。**ʾÉl**（埃勒）是上帝的一个名字。
+（*YəḥīʾÉl* / יְחִיאֵל）（耶希¯埃勒）的意思是“愿 **ʾÉl**（埃勒）活着”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## 监管人里的第一个
 
-有十个人监管圣殿的库房，[[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]]（耶希¯埃勒）是第一个写出名字的（*历代志下* 31:13）。同一位王在位初期，[[Heman-le-chanteur|Hémān]]（亥玛¯恩）的后代[[Yeḥiʾel-descendant-de-Heman|有一个 Yəḥīʾél（耶希¯埃勒）]]，帮忙洁净过圣殿（*历代志下* 29:14）。也许就是他，不过这个名字很常见，这一节也没有写父亲是谁。他的工作归库房总管 [[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）管。
+有十个人监管圣殿的库房，[[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]]（耶希¯埃勒）是第一个写出名字的（*历代志下* 31:13）。同一位王在位初期，[[Heman-le-chanteur|Hémān]]（亥玛¯恩）的后代[[Yeḥiʾel-descendant-de-Heman|有一个 YəḥīʾÉl（耶希¯埃勒）]]，帮忙洁净过圣殿（*历代志下* 29:14）。也许就是他，不过这个名字很常见，这一节也没有写父亲是谁。他的工作归库房总管 [[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）管。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（耶希¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（耶希¯埃勒），看守宝库的人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（耶希¯埃勒），Shəkhanyāh（舍桦恩雅¯°）的父亲]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（耶希¯埃勒），ʿOvadyāh（俄瓦德雅¯°）的父亲]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl（耶希¯埃勒），YoʾshiYYāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl（耶希¯埃勒），看守宝库的人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl（耶希¯埃勒），ShəkhanYāh（舍桦恩雅¯°）的父亲]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl（耶希¯埃勒），ʿOvadYāh（俄瓦德雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · יְחִיאֵל
 
 叫这个名字的不止一个人；编号 3171 是他们共用的。
+
+Nature : personne

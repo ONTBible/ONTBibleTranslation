@@ -22,7 +22,7 @@ Bokhřū（博赫噜¯）是 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的第二个�
 
 家人：父亲 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）。
 
-兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|Shəʿařyāh]]（舍亚尔雅¯°）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
+兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|ShəʿařYāh]]（舍亚尔雅¯°）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@ Bokhřū（博赫噜¯）是 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的第二个�
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

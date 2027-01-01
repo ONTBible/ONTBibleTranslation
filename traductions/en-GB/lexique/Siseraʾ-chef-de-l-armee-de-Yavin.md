@@ -15,7 +15,7 @@
 
 ## Nine hundred chariots
 
-Sīsəřāʾ is the **sař**, the commander, of the army of [[Yavin-maître-de-Siseraʾ|Yāvīn]], who reigns at [[Ḥatsor|Ḥātsōř]]. He lives in [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. He commands nine hundred iron chariots, and [[Yisraʾel|Yisřāʾél]] has nothing like that. The oppression has lasted for twenty years (*Judges* 4:3).
+Sīsəřāʾ is the **sař**, the commander, of the army of [[Yavin-maître-de-Siseraʾ|Yāvīn]], who reigns at [[Ḥatsor|Ḥātsōř]]. He lives in [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. He commands nine hundred iron chariots, and [[Yisraʾel|YisřāʾÉl]] has nothing like that. The oppression has lasted for twenty years (*Judges* 4:3).
 
 A woman, [[Devorah|Dəvōřāh]], gives judgment under a palm tree. She sends for [[Baraq|Bāřāq]] and tells him to gather ten thousand men on Mount [[Tavor|Tāvōř]]. He does not want to go there without her. She will go, she answers, but the honour will not be his: “*It is by the hand of a woman that **YHWH** will hand over Sīsəřāʾ*” (*Judges* 4:9).
 
@@ -43,7 +43,7 @@ The ladies around her reassure her, and she repeats it to herself. They are divi
 
 ## A name that is not forgotten
 
-[[Shemuʾel|Shəmūʾél]] mentions him again in his last great speech to the people (*1 Samuel* 12:9). A psalm asks **ʾĔlohīm** to treat other enemies as he treated him (*Psalms* 83:10 (83:9)).
+[[Shemuʾel|ShəmūʾÉl]] mentions him again in his last great speech to the people (*1 Samuel* 12:9). A psalm asks **ʾĔlohīm** to treat other enemies as he treated him (*Psalms* 83:10 (83:9)).
 
 ## The same name
 
@@ -63,3 +63,5 @@ One other person bears it.
 — · סִיסְרָא
 
 Several people bear this name; the number 5516 belongs to all of them.
+
+Nature : personne

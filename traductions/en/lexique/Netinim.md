@@ -43,3 +43,5 @@ Those they help: the [[Lewi|Ləwiyyim]]. Their quarter: [[ʿOfel|ʿOfèl]]. The 
 ## Source
 
 5411 · נְתִינִים
+
+Nature : peuple

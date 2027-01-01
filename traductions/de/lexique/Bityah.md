@@ -1,4 +1,4 @@
-# Bithyāh
+# BithYāh
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Bithyāh* / בִּתְיָה). Der Name bedeutet vielleicht „die, die Yāh dient“. Man hört darin *bath*, die Tochter. *Yāh* ist eine Kurzform von **YHWH**.
+(*BithYāh* / בִּתְיָה). Der Name bedeutet vielleicht „die, die Yāh dient“. Man hört darin *bath*, die Tochter. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Eine Königstochter bei Yəhūdāh
 
-„*Dies sind die Söhne von Bithyāh, der Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]], die [[Mered|Mèřèd]] genommen hatte*“ (*1. Chronik* 4:18). [[Parʿoh|Pařʿoh]] ist der Titel der Könige von [[Mitsrayim|Mitsřayim]]. Trotzdem trägt ihre Tochter hier einen hebräischen Namen, und der Name von **YHWH** steckt darin. Hat sie ihn bekommen, als sie in die Familie von [[Mered|Mèřèd]] kam? Der Text erklärt es nicht.
+„*Dies sind die Söhne von BithYāh, der Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]], die [[Mered|Mèřèd]] genommen hatte*“ (*1. Chronik* 4:18). [[Parʿoh|Pařʿoh]] ist der Titel der Könige von [[Mitsrayim|Mitsřayim]]. Trotzdem trägt ihre Tochter hier einen hebräischen Namen, und der Name von **YHWH** steckt darin. Hat sie ihn bekommen, als sie in die Familie von [[Mered|Mèřèd]] kam? Der Text erklärt es nicht.
 
 Ihre Kinder sind wohl [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] und [[Yishbaḥ]], die kurz davor genannt werden.
 
@@ -35,3 +35,5 @@ Die Kinder: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de
 ## Source
 
 1332 · בִּתְיָה
+
+Nature : personne

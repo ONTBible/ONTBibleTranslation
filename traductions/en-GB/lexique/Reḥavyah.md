@@ -1,4 +1,4 @@
-# Řəḥavyāh
+# ŘəḥavYāh
 
 ## Pronunciation
 
@@ -12,23 +12,23 @@
 
 ## The **Shém**
 
-(*Řəḥavyāh* / רְחַבְיָה) means “Yāh has made wide”, he has given room. Yāh is a short form of **YHWH**.
+(*ŘəḥavYāh* / רְחַבְיָה) means “Yāh has made wide”, he has given room. Yāh is a short form of **YHWH**.
 
 ## An only son
 
-[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], the second son of [[Mosheh|Moshèh]], has only one son: Řəḥavyāh. The book insists: “[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]] *had no other sons, but the sons of Řəḥavyāh were very numerous*” (*1 Chronicles* 23:17). ==A whole branch of the family of [[Mosheh|Moshèh]] passes through a single child.==
+[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], the second son of [[Mosheh|Moshèh]], has only one son: ŘəḥavYāh. The book insists: “[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]] *had no other sons, but the sons of ŘəḥavYāh were very numerous*” (*1 Chronicles* 23:17). ==A whole branch of the family of [[Mosheh|Moshèh]] passes through a single child.==
 
 ## Those who come after him
 
-When the service is shared out among the [[Lewi|Ləwiyyim]], the leader of the sons of Řəḥavyāh is called [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chronicles* 24:21).
+When the service is shared out among the [[Lewi|Ləwiyyim]], the leader of the sons of ŘəḥavYāh is called [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]] (*1 Chronicles* 24:21).
 
-Another list follows his descendants down to the time of [[Dawid|Dāwid]]: Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], then [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chronicles* 26:25). This last man looks after the valuable objects taken in war and given to **YHWH** by [[Dawid|Dāwid]] and his commanders (*1 Chronicles* 26:26-27).
+Another list follows his descendants down to the time of [[Dawid|Dāwid]]: YəshaʿYāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], then [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chronicles* 26:25). This last man looks after the valuable objects taken in war and given to **YHWH** by [[Dawid|Dāwid]] and his commanders (*1 Chronicles* 26:26-27).
 
 ## See also
 
 House: [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], the father.
 
-Son: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]].
+Son: [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]].
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Son: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]].
 ## Source
 
 7345 · רְחַבְיָה
+
+Nature : personne

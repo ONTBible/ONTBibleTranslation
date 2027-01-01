@@ -14,7 +14,7 @@
 
 ## 在 ʿOfèl（俄斐勒）山冈上
 
-圣所里有一些仆役，叫作 [[Netinim|nəthīnīm]]（讷锡¯尼¯姆），“被给出去的人”：[[Dawid|Dāwid]]（达¯威德）和他的 **sāřīm**（萨¯哩¯姆），就是他手下的高官，把他们给了 [[Lewi|Ləwiyyim]]（乐威伊易姆），帮他们做事（*以斯拉记* 8:20）。在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，他们住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[ʿOfel|ʿOfèl]]（俄斐勒）一带。带领他们的有两个人，[[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]]（齐¯海¯′）和 Gishpāʾ（吉什帕¯′；*尼希米记* 11:21）。
+圣所里有一些仆役，叫作 [[Netinim|nəthīnīm]]（讷锡¯尼¯姆），“被给出去的人”：[[Dawid|Dāwid]]（达¯威德）和他的 **sāřīm**（萨¯哩¯姆），就是他手下的高官，把他们给了 [[Lewi|Ləwiyyim]]（乐威伊易姆），帮他们做事（*以斯拉记* 8:20）。在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时代，他们住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 [[ʿOfel|ʿOfèl]]（俄斐勒）一带。带领他们的有两个人，[[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]]（齐¯海¯′）和 Gishpāʾ（吉什帕¯′；*尼希米记* 11:21）。
 
 ## 我们从哪里知道
 
@@ -25,3 +25,5 @@
 ## Source
 
 1658 · גִּשְׁפָּא
+
+Nature : personne

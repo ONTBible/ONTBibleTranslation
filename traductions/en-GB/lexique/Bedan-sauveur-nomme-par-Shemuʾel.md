@@ -1,4 +1,4 @@
-# Bədān, deliverer named by Shəmūʾél
+# Bədān, deliverer named by ShəmūʾÉl
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## A saviour no one tells us about
 
-[[Shemuʾel|Shəmūʾél]] is old. He reminds the people of all those whom **YHWH** sent to pull them out of the hands of their enemies: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]], and himself (*1 Samuel* 12:11).
+[[Shemuʾel|ShəmūʾÉl]] is old. He reminds the people of all those whom **YHWH** sent to pull them out of the hands of their enemies: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]], and himself (*1 Samuel* 12:11).
 
 The other three are known. He is not. The book of *Judges*, which tells of this period, speaks of no Bədān.
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · בְּדָן
 
 Several people bear this name; the number 917 belongs to all of them.
+
+Nature : personne

@@ -38,3 +38,5 @@ One other person bears it.
 — · *(no Hebrew text has it)*
 
 This name comes to us only from the Greek of the New Testament: Σαλώμη.
+
+Nature : personne

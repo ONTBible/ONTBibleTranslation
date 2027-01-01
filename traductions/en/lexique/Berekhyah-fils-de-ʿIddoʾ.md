@@ -1,4 +1,4 @@
-# Bèřèkhyāh, son of ʿIddōʾ
+# BèřèkhYāh, son of ʿIddōʾ
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה). The name means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה). The name means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
 
 ## Sometimes named, sometimes skipped
 
-Bèřèkhyāh is the father of [[Zekharyah-le-naviʾ|Zəkhařyāh]]. The book of his son names him twice, in the second year of the reign of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], when the exiles had come back from [[Bavel|Bāvèl]] (*Zechariah* 1:1 and 1:7).
+BèřèkhYāh is the father of [[Zekharyah-le-naviʾ|ZəkhařYāh]]. The book of his son names him twice, in the second year of the reign of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], when the exiles had come back from [[Bavel|Bāvèl]] (*Zechariah* 1:1 and 1:7).
 
-*Ezra* 5:1 presents the same [[Zekharyah-le-naviʾ|Zəkhařyāh]] differently: “*son of [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*”. Bèřèkhyāh is not there. In Hebrew, “son” can mean grandson, and [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] is the grandfather. The text does not explain why the father is missing.
+*Ezra* 5:1 presents the same [[Zekharyah-le-naviʾ|ZəkhařYāh]] differently: “*son of [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*”. BèřèkhYāh is not there. In Hebrew, “son” can mean grandson, and [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] is the grandfather. The text does not explain why the father is missing.
 
 ## In Greek
 
 *bah-rah-KHEE-ahs* — the stress is on *KHEE*.
 
-*Matthew* 23:35 writes *Barakhiou* (Βαραχίου), “of Barakhias”. The name is (*Barakhias* / Βαραχίας). The *kh* of (*Bèřèkhyāh* / בֶּרֶכְיָה) has stayed, but the first two vowels have both become *a*.
+*Matthew* 23:35 writes *Barakhiou* (Βαραχίου), “of Barakhias”. The name is (*Barakhias* / Βαραχίας). The *kh* of (*BèřèkhYāh* / בֶּרֶכְיָה) has stayed, but the first two vowels have both become *a*.
 
 The ending *-yāh* has become *-ias*, a Greek ending. *Yāh*, the short form of **YHWH**, can no longer be recognized in it.
 
@@ -30,15 +30,15 @@ The ending *-yāh* has become *-ias*, a Greek ending. *Yāh*, the short form of 
 
 House: [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]], the father.
 
-Son: [[Zekharyah-le-naviʾ|Zəkhařyāh]].
+Son: [[Zekharyah-le-naviʾ|ZəkhařYāh]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, son of ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, son of Məshézavʾél]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, son of Zəřubbāvèl]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, son of ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, son of MəshézavʾÉl]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, son of Zəřubbāvèl]]
 
 ## How we know this
 
@@ -53,3 +53,5 @@ Three other people bear it.
 G914 · Βαραχίας
 
 Several people bear this name; the number 1296 belongs to all of them.
+
+Nature : personne

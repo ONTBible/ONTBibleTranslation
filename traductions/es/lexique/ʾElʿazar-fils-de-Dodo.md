@@ -14,7 +14,7 @@
 
 ## La mano pegada a la espada
 
-ʾÈlʿāzāř, hijo de [[Dodo-pere-d-ʾElʿazar|Dōdō]], es uno de los tres mayores combatientes de [[Dawid|Dāwid]]. Un día, frente a los [[Pelishtim|Pəlishtīm]], los hombres de [[Yisraʾel|Yisřāʾél]] retroceden. Él se queda. Golpea «*hasta que su mano se cansó, y su mano quedó pegada a la espada*» (*2 Samuel* 23:10).
+ʾÈlʿāzāř, hijo de [[Dodo-pere-d-ʾElʿazar|Dōdō]], es uno de los tres mayores combatientes de [[Dawid|Dāwid]]. Un día, frente a los [[Pelishtim|Pəlishtīm]], los hombres de [[Yisraʾel|YisřāʾÉl]] retroceden. Él se queda. Golpea «*hasta que su mano se cansó, y su mano quedó pegada a la espada*» (*2 Samuel* 23:10).
 
 **YHWH** dio aquel día una gran victoria, dice el relato. La tropa volvió detrás de él, solo para recoger el botín.
 
@@ -49,3 +49,5 @@ Otras nueve personas lo llevan.
 — · אֶלְעָזָר
 
 Varias personas llevan este nombre; el número 499 es el de todas ellas.
+
+Nature : personne

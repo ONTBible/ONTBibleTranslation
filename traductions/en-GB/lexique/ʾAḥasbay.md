@@ -15,7 +15,7 @@
 
 ʾĂḥasbay is named once, as the father of [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]], one of [[Dawid|Dāwid]]'s Thirty. The verse adds “*son of the [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*” (*2 Samuel* 23:34).
 
-This byname means “from [[Maʿakhah-royaume-arameen|Maʿăkhāh]]”. There was a small kingdom of that name in the north of the land. Its king had sent a thousand men against [[Dawid|Dāwid]] (*2 Samuel* 10:6). But a town of [[Yisraʾel|Yisřāʾél]] was also called [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. We do not know where the family came from.
+This byname means “from [[Maʿakhah-royaume-arameen|Maʿăkhāh]]”. There was a small kingdom of that name in the north of the land. Its king had sent a thousand men against [[Dawid|Dāwid]] (*2 Samuel* 10:6). But a town of [[Yisraʾel|YisřāʾÉl]] was also called [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. We do not know where the family came from.
 
 ## See also
 
@@ -30,3 +30,5 @@ Son: [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]].
 ## Source
 
 308 · אֲחַסְבַּי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Dəlāyāh, father of Shəmaʿyāh
+# DəlāYāh, father of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -9,24 +9,24 @@
 
 ## The **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) means “Yāh has drawn”, as one pulls a bucket up from the well. Yāh is a short form of **YHWH**.
+(*DəlāYāh* / דְּלָיָה) means “Yāh has drawn”, as one pulls a bucket up from the well. Yāh is a short form of **YHWH**.
 
 ## The father of the man who was paid
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] tells how one day he went into the house of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], son of Dəlāyāh. [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] advises him to hide in the Temple, because people were going to come and kill him at night (*Nehemiah* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] understands that his enemies have paid him to speak this way (*Nehemiah* 6:12). Dəlāyāh is named only to say whose son [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] is. Nothing shows that he knew of the matter.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] tells how one day he went into the house of [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]], son of DəlāYāh. [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] advises him to hide in the Temple, because people were going to come and kill him at night (*Nehemiah* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] understands that his enemies have paid him to speak this way (*Nehemiah* 6:12). DəlāYāh is named only to say whose son [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] is. Nothing shows that he knew of the matter.
 
 ## See also
 
-House: [[Mehetavʾel-pere-de-Delayah|Məhétavʾél]], the father.
+House: [[Mehetavʾel-pere-de-Delayah|MəhétavʾÉl]], the father.
 
-Son: [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]].
+Son: [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh, ancestor of a family of uncertain origin]]
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, son of ʾÈlyōʿénay]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh, ancestor of a family of uncertain origin]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, son of ʾÈlYōʿénay]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · דְּלָיָה
 
 Several people bear this name; the number 1806 belongs to all of them.
+
+Nature : personne

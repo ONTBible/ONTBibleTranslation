@@ -30,3 +30,5 @@ Bimhāl（ビㇺハーㇽ゚）は[[Yaflet|Yaflét]]（ヤㇷレ゚ーㇳ）の�
 ## Source
 
 1118 · בִּמְהָל
+
+Nature : personne

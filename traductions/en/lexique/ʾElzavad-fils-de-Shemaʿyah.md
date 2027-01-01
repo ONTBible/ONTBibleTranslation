@@ -1,4 +1,4 @@
-# ʾÈlzāvād, son of Shəmaʿyāh
+# ʾÈlzāvād, son of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## Almost his uncle's name
 
-ʾÈlzāvād is the fourth son named of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). His uncle is called [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], “**YHWH** has made a gift”. It is the same verb, and the name of God changes: **ʾÉl** for the nephew, a form of **YHWH** for the uncle. Both are gatekeepers of the house of **YHWH**. The Bible knows another [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]], a fighter who came to join [[Dawid|Dāwid]] (*1 Chronicles* 12:13 (12:12)).
+ʾÈlzāvād is the fourth son named of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1 Chronicles* 26:7). His uncle is called [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], “**YHWH** has made a gift”. It is the same verb, and the name of God changes: **ʾÉl** for the nephew, a form of **YHWH** for the uncle. Both are gatekeepers of the house of **YHWH**. The Bible knows another [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]], a fighter who came to join [[Dawid|Dāwid]] (*1 Chronicles* 12:13 (12:12)).
 
 ## See also
 
-House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], the father.
 
-Brothers: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|Səmakhyāhū]].
+Brothers: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|SəmakhYāhū]].
 
 ## The same name
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · אֶלְזָבָד
 
 Several people bear this name; the number 443 belongs to all of them.
+
+Nature : personne

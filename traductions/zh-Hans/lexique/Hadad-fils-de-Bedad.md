@@ -34,7 +34,7 @@ Hădad（哈˘达德）死了，[[Samlah|Samlāh]]（萨姆拉¯°）接替他�
 另有两个人也叫这个名字。
 
 - [[Hadad-adversaire-de-Shelomoh|Hădad（哈˘达德），Shəlomoh（舍罗摩°）的对手]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad（哈˘达德），Məhétavʾél（默亥塔弗埃勒）的丈夫]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad（哈˘达德），MəhétavʾÉl（默亥塔弗埃勒）的丈夫]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@ Hădad（哈˘达德）死了，[[Samlah|Samlāh]]（萨姆拉¯°）接替他�
 — · הֲדַד
 
 叫这个名字的不止一个人；编号 1908 是他们共用的。
+
+Nature : personne

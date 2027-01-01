@@ -21,9 +21,9 @@ The text does not point it out. But the rabbis of the Talmud had an ear for this
 
 A battle in the desert. [[Moshèh]] is on the hill, the staff in his hand.
 
-> “*When [[Moshèh]] raised his hand, [[Yisraʾel|Yisřāʾél]] prevailed; and when he rested his hand, [[ʿAmaleq|ʿĂmāléq]] prevailed.*”
+> “*When [[Moshèh]] raised his hand, [[Yisraʾel|YisřāʾÉl]] prevailed; and when he rested his hand, [[ʿAmaleq|ʿĂmāléq]] prevailed.*”
 
-This is *Exodus* 17:11, and both sides get the same verb (*wə-gāvař [[Yisraʾel|Yisřāʾél]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==It says who has the upper hand at that moment==, the way you watch one pan of the scales go down while the other goes up.
+This is *Exodus* 17:11, and both sides get the same verb (*wə-gāvař [[Yisraʾel|YisřāʾÉl]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==It says who has the upper hand at that moment==, the way you watch one pan of the scales go down while the other goes up.
 
 Then [[Moshèh]]'s hands grow heavy. Someone slides a stone under him, and two men hold up his arms, one on each side, until sunset. That day, everything hung on a pair of tired arms, and on the people who held them.
 

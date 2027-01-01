@@ -13,7 +13,7 @@
 
 ## Die Nummer zwei des Stammes
 
-Der Stamm [[Gad-fils-de-Yaʿaqov|Gād]] hat ein Oberhaupt, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām kommt direkt nach ihm. Das Hebräische nennt ihn „*den Zweiten*“, *ha-mishnèh* (*1. Chronik* 5:12). Anderswo bezeichnet dasselbe Wort den, der eine hohe Person vertritt oder ihr in ihrem Amt hilft.
+Der Stamm [[Gad-fils-de-Yaʿaqov|Gād]] hat ein Oberhaupt, [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl]]. Shāfām kommt direkt nach ihm. Das Hebräische nennt ihn „*den Zweiten*“, *ha-mishnèh* (*1. Chronik* 5:12). Anderswo bezeichnet dasselbe Wort den, der eine hohe Person vertritt oder ihr in ihrem Amt hilft.
 
 Er lebt im Land [[Bashan|Bāshān]], im Norden der Gebiete von [[Reʾuven|Řəʾūvén]]. Kein anderer Mann in der Bibel heißt Shāfām.
 
@@ -26,3 +26,5 @@ Er lebt im Land [[Bashan|Bāshān]], im Norden der Gebiete von [[Reʾuven|Řəʾ
 ## Source
 
 8223 · שָׁפָם
+
+Nature : personne

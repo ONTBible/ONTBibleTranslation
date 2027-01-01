@@ -17,13 +17,13 @@
 
 Ein Kapitel vorher begann die Liste der Männer von [[Dawid|Dāwid]] mit einem [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], der seine Lanze gegen dreihundert Feinde geschwungen hat. Dieser hier beschließt eine Gruppe von fünf [[Qoraḥ|Qořḥīm]] (*1. Chronik* 12:7 (12:6)).
 
-Könnte es derselbe Mann sein? Der andere ist Sohn von [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]], aus dem Stamm [[Yehudah|Yəhūdāh]]. Dieser hier wird mit [[Yoʿezer|Yōʿèzèř]] und den Leuten aus [[Binyamin|Binyāmin]] gezählt. Man hält sie also für zwei Personen.
+Könnte es derselbe Mann sein? Der andere ist Sohn von [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl]], aus dem Stamm [[Yehudah|Yəhūdāh]]. Dieser hier wird mit [[Yoʿezer|Yōʿèzèř]] und den Leuten aus [[Binyamin|Binyāmin]] gezählt. Man hält sie also für zwei Personen.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām, Sohn von Zavdīʾél]]
+- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām, Sohn von ZavdīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · יָשׇׁבְעָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3434 gehört ihnen allen.
+
+Nature : personne

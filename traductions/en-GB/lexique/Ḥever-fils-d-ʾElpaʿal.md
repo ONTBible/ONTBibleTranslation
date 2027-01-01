@@ -14,7 +14,7 @@
 
 ## Four names in one verse
 
-The verse holds four names: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] and Ḥèvèř (*1 Chronicles* 8:17). They are sons of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of [[Binyamin|Binyāmin]], a family settled in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
+The verse holds four names: [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] and Ḥèvèř (*1 Chronicles* 8:17). They are sons of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of [[Binyamin|Binyāmin]], a family settled in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
 [[Ḥever-le-Qeni|Another Ḥèvèř]] is better known. It is in the tent of his **ʾishshāh**, [[Yaʿel|Yāʿél]], that the enemy commander [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] came to hide (*Judges* 4:17).
 
@@ -22,7 +22,7 @@ The verse holds four names: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshull
 
 House: [[ʾElpaʿal|ʾÈlpaʿal]], the father.
 
-Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## The same name
 
@@ -44,3 +44,5 @@ Three other people bear it.
 — · חֶבֶר
 
 Several people bear this name; the number 2268 belongs to all of them.
+
+Nature : personne

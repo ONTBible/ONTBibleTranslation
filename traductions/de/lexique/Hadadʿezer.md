@@ -14,7 +14,7 @@
 
 ## Am Fluss geschlagen
 
-Hădadʿèzèř, Sohn von [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], ist **mèlèkh** von [[Tsovah|Tsōvāh]], einem Land von [[ʾAram|ʾĂřām]], nördlich von [[Yisraʾel|Yisřāʾél]]. [[Dawid|Dāwid]] schlägt ihn in dem Augenblick, als einer der beiden auszieht, um seine Macht zum großen Fluss hin auszudehnen (*2. Samuel* 8:3). Der Satz sagt nicht klar, welcher.
+Hădadʿèzèř, Sohn von [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], ist **mèlèkh** von [[Tsovah|Tsōvāh]], einem Land von [[ʾAram|ʾĂřām]], nördlich von [[Yisraʾel|YisřāʾÉl]]. [[Dawid|Dāwid]] schlägt ihn in dem Augenblick, als einer der beiden auszieht, um seine Macht zum großen Fluss hin auszudehnen (*2. Samuel* 8:3). Der Satz sagt nicht klar, welcher.
 
 [[Dawid|Dāwid]] nimmt ihm tausendsiebenhundert Reiter und zwanzigtausend Mann zu Fuß ab. Er lähmt die Wagenpferde und behält nur so viele, wie hundert Wagen brauchen (*2. Samuel* 8:4).
 
@@ -36,11 +36,11 @@ Eine andere Erzählung schildert einen neuen Krieg. Männer aus [[Tsovah|Tsōvā
 
 [[Dawid|Dāwid]] überquert den [[Yarden|Yařdén]] und trifft bei [[Ḥelam|Ḥélām]] auf sie. Die [[ʾAram|ʾĂřām]] fliehen, und [[Shovakh|Shōvakh]] stirbt.
 
-Die anderen Könige, die Hădadʿèzèř dienten, begreifen, dass er verloren hat. Sie schließen Frieden mit [[Yisraʾel|Yisřāʾél]] und wechseln den Herrn (*2. Samuel* 10:19).
+Die anderen Könige, die Hădadʿèzèř dienten, begreifen, dass er verloren hat. Sie schließen Frieden mit [[Yisraʾel|YisřāʾÉl]] und wechseln den Herrn (*2. Samuel* 10:19).
 
 ## Der Knecht auf der Flucht
 
-Zur Zeit von [[Shelomoh|Shəlomoh]] ist noch einmal von Hădadʿèzèř die Rede. Einer seiner Männer, [[Rezon|Řəzōn]], war ihm davongelaufen (*1. Könige* 11:23). Er hat eine Bande gesammelt, sich in [[Dammeseq|Dammèsèq]] niedergelassen und herrscht dort. Er wird der Gegner von [[Yisraʾel|Yisřāʾél]], solange [[Shelomoh|Shəlomoh]] lebt. Über das Ende von Hădadʿèzèř selbst sagt der Text nichts.
+Zur Zeit von [[Shelomoh|Shəlomoh]] ist noch einmal von Hădadʿèzèř die Rede. Einer seiner Männer, [[Rezon|Řəzōn]], war ihm davongelaufen (*1. Könige* 11:23). Er hat eine Bande gesammelt, sich in [[Dammeseq|Dammèsèq]] niedergelassen und herrscht dort. Er wird der Gegner von [[Yisraʾel|YisřāʾÉl]], solange [[Shelomoh|Shəlomoh]] lebt. Über das Ende von Hădadʿèzèř selbst sagt der Text nichts.
 
 ## Siehe auch
 
@@ -55,3 +55,5 @@ Das Haus: [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], der Vater.
 ## Source
 
 1909 · הֲדַדְעֶזֶר
+
+Nature : personne

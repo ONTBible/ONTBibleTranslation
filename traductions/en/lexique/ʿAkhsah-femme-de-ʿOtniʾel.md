@@ -1,4 +1,4 @@
-# ʿAkhsāh, wife of ʿOthnīʾél
+# ʿAkhsāh, wife of ʿOthnīʾÉl
 
 ## Pronunciation
 
@@ -16,7 +16,7 @@
 
 [[Kalev|Kālév]] has received [[Ḥevron|Ḥèvřōn]]. He still has to take [[Devir-ville-de-Yehudah|Qiřyath Séfèř]], a town in the hills. He makes a promise: “*The one who strikes Qiřyath Séfèř and takes it, I will give him my daughter ʿAkhsāh as his wife*” (*Joshua* 15:16).
 
-[[ʿOtniʾel|ʿOthnīʾél]] takes the town. ʿAkhsāh becomes his **ʾishshāh**, his wife. Until then, she has said nothing.
+[[ʿOtniʾel|ʿOthnīʾÉl]] takes the town. ʿAkhsāh becomes his **ʾishshāh**, his wife. Until then, she has said nothing.
 
 ## She gets down from the donkey
 
@@ -32,7 +32,7 @@ House: [[Kalev|Kālév]], the father.
 
 Brothers: [[ʿIru|ʿĪřū]], [[ʾElah-fils-de-Kalev|ʾÉlāh]] and [[Naʿam|Nāʿam]].
 
-**ʾīsh**: [[ʿOtniʾel|ʿOthnīʾél]].
+**ʾīsh**: [[ʿOtniʾel|ʿOthnīʾÉl]].
 
 ## The same name
 
@@ -52,3 +52,5 @@ One other person bears it.
 — · עַכְסָה
 
 Several people bear this name; the number 5915 belongs to all of them.
+
+Nature : personne

@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · יוֹעָשׁ
 
 Varias personas llevan este nombre; el número 3135 es el de todas ellas.
+
+Nature : personne

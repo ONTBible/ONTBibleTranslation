@@ -27,7 +27,7 @@ Actuar «por la mano» de alguien es pasar por él. **YHWH** había hablado «*b
 
 Puede acompañar. La gente se pregunta qué será del niño [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], «*porque la* kheir *del Señor estaba con él*» (*Lucas* 1:66). Puede golpear: «*la* kheir *del Señor está sobre ti, y quedarás ciego*» (*Hechos de los Apóstoles* 13:11), le dice [[Shaʾul-de-Tarsos|Shāʾūl]] a un hombre que le hace frente.
 
-Puede extenderse. [[Shaʾul-de-Tarsos|Shāʾūl]] retoma unas palabras de [[Yeshaʿyahu|Yəshaʿyāhū]] donde el hebreo tiene, en efecto, *yād* (*Isaías* 65:2): «*Todo el día tendí mis* kheiras *hacia un pueblo que se niega y contradice*» (*Romanos* 10:21).
+Puede extenderse. [[Shaʾul-de-Tarsos|Shāʾūl]] retoma unas palabras de [[Yeshaʿyahu|YəshaʿYāhū]] donde el hebreo tiene, en efecto, *yād* (*Isaías* 65:2): «*Todo el día tendí mis* kheiras *hacia un pueblo que se niega y contradice*» (*Romanos* 10:21).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla por último de la suya y de la del Padre, a propósito de sus ovejas: «*nadie las arrancará de mi* kheiros» (*Juan* 10:28).
 

@@ -1,4 +1,4 @@
-# Təvalyāhū
+# TəvalYāhū
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Təvalyāhū* / טְבַלְיָהוּ) bedeutet „**YHWH** hat ins Wasser getaucht“, das heißt gewaschen, gereinigt.
+(*TəvalYāhū* / טְבַלְיָהוּ) bedeutet „**YHWH** hat ins Wasser getaucht“, das heißt gewaschen, gereinigt.
 
 ## Dritter Sohn von Ḥosāh
 
-Diesen Namen liest man nur einmal in der Bibel. Er steht mitten in einer kurzen Liste: die Söhne von [[Ḥosah|Ḥosāh]], Torhüter aus der Familie von [[Merari|Məřāřī]]. Təvalyāhū ist der dritte (*1. Chronik* 26:11). Das Los hat diesem Haus das Tor im Westen gegeben, bei dem Weg, der hinaufführt (*1. Chronik* 26:16). Vier Wächter stehen an dieser Straße und zwei an einer Stelle namens [[Parbar|Pařbāř]], von der man nicht mehr weiß, wo sie war (*1. Chronik* 26:18).
+Diesen Namen liest man nur einmal in der Bibel. Er steht mitten in einer kurzen Liste: die Söhne von [[Ḥosah|Ḥosāh]], Torhüter aus der Familie von [[Merari|Məřāřī]]. TəvalYāhū ist der dritte (*1. Chronik* 26:11). Das Los hat diesem Haus das Tor im Westen gegeben, bei dem Weg, der hinaufführt (*1. Chronik* 26:16). Vier Wächter stehen an dieser Straße und zwei an einer Stelle namens [[Parbar|Pařbāř]], von der man nicht mehr weiß, wo sie war (*1. Chronik* 26:18).
 
 ## Siehe auch
 
 Das Haus: [[Ḥosah|Ḥosāh]], der Vater.
 
-Die Brüder: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]] und [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Die Brüder: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]] und [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah
 ## Source
 
 2882 · טְבַלְיָהוּ
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Ḥéfèř* / חֵפֶר). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi : son **mèlèkh**, son roi, est vaincu par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:17).
+(*Ḥéfèř* / חֵפֶר). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi : son **mèlèkh**, [[Le-roi-de-Ḥefer|son roi]], est vaincu par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:17).
 
 ## Un fils, cinq petites-filles
 
@@ -27,7 +27,7 @@ La tribu reçoit dix lots de ce côté du [[Yarden|Yařdén]] (*Josué* 17:5). O
 
 Sa maison : [[Gilʿad-fils-de-Makhir|Gilʿād]] son père.
 
-Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] et [[Shemidaʿ|Shəmīdāʿ]].
+Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] et [[Shemidaʿ|Shəmīdāʿ]].
 
 Son fils : [[Tselofḥad|Tsəlofḥād]].
 
@@ -50,3 +50,5 @@ Deux autres personnes le portent.
 — · חֵפֶר
 
 Plusieurs personnes portent ce nom ; le numéro 2660 est le leur à toutes.
+
+Nature : personne

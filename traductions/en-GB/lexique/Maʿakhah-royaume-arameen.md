@@ -20,7 +20,7 @@ It is a small kingdom of [[ʾAram|ʾĂřām]], at the foot of [[Ḥermon|Ḥèř
 
 ## A kingdom left in the middle
 
-Long before, [[Yisraʾel|Yisřāʾél]] had taken the lands around Maʿăkhāh. But it had not driven out the people. The kingdom of [[Geshur|Gəshūř]] and that of Maʿăkhāh, says the text, live “*in the midst of* [[Yisraʾel|Yisřāʾél]] *to this day*” (*Joshua* 13:13).
+Long before, [[Yisraʾel|YisřāʾÉl]] had taken the lands around Maʿăkhāh. But it had not driven out the people. The kingdom of [[Geshur|Gəshūř]] and that of Maʿăkhāh, says the text, live “*in the midst of* [[Yisraʾel|YisřāʾÉl]] *to this day*” (*Joshua* 13:13).
 
 A man from Maʿăkhāh is called “the Maʿăkhāthī”. One of the warriors of [[Dawid|Dāwid]] comes from a family from there (*2 Samuel* 23:34).
 
@@ -39,3 +39,5 @@ The people: [[ʾAram|ʾĂřām]]. The neighbouring kingdom: [[Geshur|Gəshūř]]
 — · מַעֲכָה
 
 The number 4601 also serves for the people who bear this name.
+
+Nature : lieu

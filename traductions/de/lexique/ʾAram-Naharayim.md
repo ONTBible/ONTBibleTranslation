@@ -24,9 +24,9 @@ Es ist die Hochebene rund um den großen Bogen des [[Prat|Pəřāth]], des Euphr
 
 ## Feinde, die von dort kommen
 
-[[Bilʿam|Bilʿām]] stammt aus diesem Land. [[Moʾav|Mōʾāv]] hat ihn bezahlt, damit er [[Yisraʾel|Yisřāʾél]] verflucht (*Deuteronomium* 23:5 (23:4)).
+[[Bilʿam|Bilʿām]] stammt aus diesem Land. [[Moʾav|Mōʾāv]] hat ihn bezahlt, damit er [[Yisraʾel|YisřāʾÉl]] verflucht (*Deuteronomium* 23:5 (23:4)).
 
-Einer seiner Könige, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], hält [[Yisraʾel|Yisřāʾél]] acht Jahre lang in der Hand, bis [[ʿOtniʾel|ʿOthnīʾél]] ihn schlägt (*Richter* 3:8-10).
+Einer seiner Könige, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], hält [[Yisraʾel|YisřāʾÉl]] acht Jahre lang in der Hand, bis [[ʿOtniʾel|ʿOthnīʾÉl]] ihn schlägt (*Richter* 3:8-10).
 
 Und als [[Ḥanun-fils-de-Naḥash|Ḥānūn]], König von [[ʿAmmon|ʿAmmōn]], sich mit [[Dawid|Dāwid]] überwirft, schickt er tausend Talente Silber dorthin, dazu nach [[Maʿakhah-royaume-arameen|Maʿăkhāh]] und nach [[Tsovah|Tsōvāh]], um Wagen und Reiter anzuwerben (*1. Chronik* 19:6).
 
@@ -51,3 +51,5 @@ Das Volk: [[ʾAram|ʾĂřām]]. Die für immer von dort fortgeht: [[Rivqah|Řivq
 
 763 · אֲרַם נַהֲרַיִם
 G3318 · Μεσοποταμία
+
+Nature : lieu

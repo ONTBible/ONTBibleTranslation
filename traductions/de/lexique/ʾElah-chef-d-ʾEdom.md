@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · אֵלָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 425 gehört ihnen allen.
+
+Nature : personne

@@ -31,13 +31,13 @@ Qəʿīlāh（ʿケ˘ʿイーラ゚ー）は[[Yehudah|Yəhūdāh]]（イェ˘フ
 
 ## 捕囚の後
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁が建て直されるとき、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の地区は半分ずつ二つに分かれています。それぞれの長、[[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]（ʿハ˘シャヴヤー）と[[Bawway]]（バッワィ）が、工事に来ます（*ネヘミヤ記* 3:17-18）。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁が建て直されるとき、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の地区は半分ずつ二つに分かれています。それぞれの長、[[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]]（ʿハ˘シャヴヤー）と[[Bawway]]（バッワィ）が、工事に来ます（*ネヘミヤ記* 3:17-18）。
 
 町は、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）の北西のKhirbet Qeilaにあったとされています。
 
 ## あわせて読む
 
-町を救う人：[[Dawid|Dāwid]]（ダーウィㇳ゙）。彼をここで探す人：[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）。**kohén**（コヘーン）：[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）。長たち：[[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]（ʿハ˘シャヴヤー）、[[Bawway]]（バッワィ）。
+町を救う人：[[Dawid|Dāwid]]（ダーウィㇳ゙）。彼をここで探す人：[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）。**kohén**（コヘーン）：[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）。長たち：[[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]]（ʿハ˘シャヴヤー）、[[Bawway]]（バッワィ）。
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@ Qəʿīlāh（ʿケ˘ʿイーラ゚ー）は[[Yehudah|Yəhūdāh]]（イェ˘フ
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

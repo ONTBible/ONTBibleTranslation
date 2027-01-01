@@ -15,7 +15,7 @@
 
 ʾĔlīʾāv is of the tribe of [[Reʾuven|Řəʾūvén]], the eldest of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s sons. His father is [[Palluʾ|Pallūʾ]], and he is the only son the list gives him (*Numbers* 26:8).
 
-He himself has three sons: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Numbers* 26:9).
+He himself has three sons: [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Numbers* 26:9).
 
 ## The name the rebels carry
 
@@ -29,7 +29,7 @@ At the same time, another [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], son of [[�
 
 House: [[Palluʾ|Pallūʾ]], the father.
 
-Children: [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] and [[Nemuʾel|Nəmūʾél]].
+Children: [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] and [[Nemuʾel|NəmūʾÉl]].
 
 ## The same name
 
@@ -51,3 +51,5 @@ Four other people bear it.
 — · אֱלִיאָב
 
 Several people bear this name; the number 446 belongs to all of them.
+
+Nature : personne

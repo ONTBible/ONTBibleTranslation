@@ -21,7 +21,7 @@ Die Frage selbst ist alltäglich. Man stellt sie dem, der ankommt, und dem, der 
 
 ## Der **shālōm** des Krieges
 
-„Shalom heißt Frieden“: Das hast du vielleicht schon gehört. Dann lies diesen Vers. [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] kommt von der Front zurück, und [[Dawid|Dāwid]] fragt ihn nach „*dem **shālōm** von [[Yoʾav|Yōʾāv]], dem **shālōm** des Volkes und dem **shālōm** des Krieges*“ (*2. Samuel* 11:7).
+„Shalom heißt Frieden“: Das hast du vielleicht schon gehört. Dann lies diesen Vers. [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] kommt von der Front zurück, und [[Dawid|Dāwid]] fragt ihn nach „*dem **shālōm** von [[Yoʾav|Yōʾāv]], dem **shālōm** des Volkes und dem **shālōm** des Krieges*“ (*2. Samuel* 11:7).
 
 „Der Frieden des Krieges“ ergibt keinen Sinn. [[Dawid|Dāwid]] will wissen, ==wie es um den Krieg steht==, ob alles so läuft, wie es soll. Das Wort meint den Zustand einer Sache, und diese Sache kann sogar ein Kampf sein.
 

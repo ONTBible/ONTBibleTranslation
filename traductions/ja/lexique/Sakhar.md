@@ -19,7 +19,7 @@ Sākhāř（サーッハーㇽ）は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿ�
 
 家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（ʿアㇺミーエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Sākhāř（サーッハーㇽ）は、[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿ�
 — · שָׂכָר
 
 7940番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne

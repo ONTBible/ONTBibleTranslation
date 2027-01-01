@@ -1,4 +1,4 @@
-# Kol-Ḥozèh, son of Ḥăzāyāh
+# Kol-Ḥozèh, son of ḤăzāYāh
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## Seeing, from father to son
 
-His father's name, [[Ḥazayah|Ḥăzāyāh]], comes from the same verb, *ḥāzāh*, to see. ==The father is called “Yāh has seen”, and the son “all-seeing”.== The text does not say whether anyone in the family held this office. It names Kol-Ḥozèh because his grandson, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], lives in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:5).
+His father's name, [[Ḥazayah|ḤăzāYāh]], comes from the same verb, *ḥāzāh*, to see. ==The father is called “Yāh has seen”, and the son “all-seeing”.== The text does not say whether anyone in the family held this office. It names Kol-Ḥozèh because his grandson, [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], lives in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:5).
 
 A [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]] is also the father of [[Shallun|Shallūn]], who repaired a gate of the city (*Nehemiah* 3:15). It may be the same man.
 
 ## See also
 
-House: [[Ḥazayah|Ḥăzāyāh]], the father.
+House: [[Ḥazayah|ḤăzāYāh]], the father.
 
 Son: [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh]].
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · כׇּל־חֹזֶה
 
 Several people bear this name; the number 3626 belongs to all of them.
+
+Nature : personne

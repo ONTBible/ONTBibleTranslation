@@ -40,3 +40,5 @@ Those whose country it marks: the sons of [[Yoqtān]]. The other end: [[Meshaʾ|
 ## Source
 
 5611 · סְפָר
+
+Nature : lieu

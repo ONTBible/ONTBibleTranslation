@@ -15,7 +15,7 @@
 
 ## 一个名字，一个印
 
-我们知道 Řəḥōv（叻豁¯弗），只是因为他盖了印。在签了誓约的 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，他是第十个，排在 [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]]（米¯桦¯′）和 [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（海˘沙弗雅¯°）中间（*尼希米记* 10:12 (10:11)）。
+我们知道 Řəḥōv（叻豁¯弗），只是因为他盖了印。在签了誓约的 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，他是第十个，排在 [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]]（米¯桦¯′）和 [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（海˘沙弗雅¯°）中间（*尼希米记* 10:12 (10:11)）。
 
 很久以前，另一个 [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]]（叻豁¯弗）的儿子是 [[Hadadʿezer|Hădadʿèzèř]]（哈˘达德爱择尔），被 [[Dawid|Dāwid]]（达¯威德）打败的一位 **mèlèkh**（麦列赫；*撒母耳记下* 8:3）。这个 [[Lewi|Léwī]]（莱威¯）族的人和那个 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）地的人，除了名字，没有别的相同。
 
@@ -37,3 +37,5 @@
 — · רְחוֹב
 
 叫这个名字的不止一个人；编号 7340 是他们共用的。
+
+Nature : personne

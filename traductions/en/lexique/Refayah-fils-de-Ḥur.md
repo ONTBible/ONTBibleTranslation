@@ -1,4 +1,4 @@
-# Řəfāyāh, son of Ḥūř
+# ŘəfāYāh, son of Ḥūř
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Řəfāyāh* / רְפָיָה) means “Yāh has healed”, from the verb *řāfāʾ*, to heal. Yāh is a short form of **YHWH**.
+(*ŘəfāYāh* / רְפָיָה) means “Yāh has healed”, from the verb *řāfāʾ*, to heal. Yāh is a short form of **YHWH**.
 
 ## A sař on the building site
 
-Řəfāyāh is the **sař**, the chief, of half the district of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:9). The other half has as its chief [[Shallum-fils-de-Halloḥesh|Shallūm]], son of [[Halloḥesh|Hallōḥésh]]. Both are on the wall, three verses apart, and both repair their part (*Nehemiah* 3:12). Řəfāyāh comes after the goldsmith and the perfumer. His name does not come back later in the book.
+ŘəfāYāh is the **sař**, the chief, of half the district of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:9). The other half has as its chief [[Shallum-fils-de-Halloḥesh|Shallūm]], son of [[Halloḥesh|Hallōḥésh]]. Both are on the wall, three verses apart, and both repair their part (*Nehemiah* 3:12). ŘəfāYāh comes after the goldsmith and the perfumer. His name does not come back later in the book.
 
 ## See also
 
@@ -24,9 +24,9 @@ House: [[Ḥur-pere-de-Refayah|Ḥūř]], the father.
 
 Three other people bear it.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendant of Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, son of Tōlāʿ]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, son of Yishʿī]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendant of Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, son of Tōlāʿ]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, son of Yishʿī]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · רְפָיָה
 
 Several people bear this name; the number 7509 belongs to all of them.
+
+Nature : personne

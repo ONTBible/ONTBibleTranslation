@@ -13,7 +13,7 @@
 
 ## Four hundred men
 
-We know Theudas only through a speech by [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], a teacher of the *tōřāh*. The great council of [[Yerushalayim|Yəřūshālayim]] wants to kill the envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] advises them to wait, and he gives this example.
+We know Theudas only through a speech by [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], a teacher of the *tōřāh*. The great council of [[Yerushalayim|Yəřūshālayim]] wants to kill the envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] advises them to wait, and he gives this example.
 
 Theudas rose up saying “*that he was somebody*” (*Acts of the Apostles* 5:36). About four hundred men followed him. He was killed, his followers scattered, and nothing was left of it. The text does not say where he came from, or what he wanted, or who killed him.
 
@@ -27,3 +27,5 @@ Theudas rose up saying “*that he was somebody*” (*Acts of the Apostles* 5:36
 G2333 · Θευδᾶς
 
 This name comes to us only from the Greek of the New Testament: Θευδᾶς.
+
+Nature : personne

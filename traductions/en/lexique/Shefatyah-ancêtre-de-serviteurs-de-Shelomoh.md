@@ -1,4 +1,4 @@
-# Shəfatyāh, ancestor of servants of Shəlomoh
+# ShəfatYāh, ancestor of servants of Shəlomoh
 
 ## Pronunciation
 
@@ -10,21 +10,21 @@
 
 ## The **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) means “**YHWH** has judged”: he has given someone justice.
+(*ShəfatYāh* / שְׁפַטְיָה) means “**YHWH** has judged”: he has given someone justice.
 
 ## The only clear name on its line
 
-A large family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 men, is counted at the beginning of the list of the return (*Ezra* 2:4). This one is different. It descends from the servants of king [[Shelomoh|Shəlomoh]], and it comes much further down, before that of [[Ḥattil|Ḥattīl]] (*Ezra* 2:57; *Nehemiah* 7:59). Around it, the names are rare or foreign. Its own carries that of **YHWH**.
+A large family of [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]], 372 men, is counted at the beginning of the list of the return (*Ezra* 2:4). This one is different. It descends from the servants of king [[Shelomoh|Shəlomoh]], and it comes much further down, before that of [[Ḥattil|Ḥattīl]] (*Ezra* 2:57; *Nehemiah* 7:59). Around it, the names are rare or foreign. Its own carries that of **YHWH**.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, ancestor of 372 men who returned]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, son of Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, son of Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, son of Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, son of Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, ancestor of 372 men who returned]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, son of Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, son of MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, son of Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, son of ŘəʿūʾÉl]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Five other people bear it.
 — · שְׁפַטְיָה
 
 Several people bear this name; the number 8203 belongs to all of them.
+
+Nature : personne

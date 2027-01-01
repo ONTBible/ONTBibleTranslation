@@ -1,4 +1,4 @@
-# Ḥăkhalyāh
+# ḤăkhalYāh
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Ḥăkhalyāh* / חֲכַלְיָה). Über die Bedeutung dieses Namens wird gestritten. Vielleicht bedeutet er „warte auf **YHWH**“. Das Ende des Namens, Yāh, ist eine Kurzform von **YHWH**.
+(*ḤăkhalYāh* / חֲכַלְיָה). Über die Bedeutung dieses Namens wird gestritten. Vielleicht bedeutet er „warte auf **YHWH**“. Das Ende des Namens, Yāh, ist eine Kurzform von **YHWH**.
 
-## Der Vater von Nəḥèmyāh
+## Der Vater von NəḥèmYāh
 
-Seinen Namen liest man schon im ersten Satz eines Buches: „*Worte von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Sohn von Ḥăkhalyāh*“ (*Nehemia* 1:1). Sein Sohn [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] schenkt damals dem **mèlèkh** von [[Paras|Pāřas]], dem König, in der Festung [[Shushan|Shūshan]] den Wein ein. Er bekommt von ihm die Erlaubnis, [[Yerushalayim|Yəřūshālayim]] wieder aufzubauen.
+Seinen Namen liest man schon im ersten Satz eines Buches: „*Worte von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], Sohn von ḤăkhalYāh*“ (*Nehemia* 1:1). Sein Sohn [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] schenkt damals dem **mèlèkh** von [[Paras|Pāřas]], dem König, in der Festung [[Shushan|Shūshan]] den Wein ein. Er bekommt von ihm die Erlaubnis, [[Yerushalayim|Yəřūshālayim]] wieder aufzubauen.
 
-Später verpflichtet sich [[Yisraʾel|Yisřāʾél]] schriftlich, der Tōřāh zu folgen. Die erste Unterschrift ist die von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], und auch dort steht der Name von Ḥăkhalyāh (*Nehemia* 10:2 (10:1)). Von Ḥăkhalyāh selbst erzählt die Bibel nichts.
+Später verpflichtet sich [[Yisraʾel|YisřāʾÉl]] schriftlich, der Tōřāh zu folgen. Die erste Unterschrift ist die von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], und auch dort steht der Name von ḤăkhalYāh (*Nehemia* 10:2 (10:1)). Von ḤăkhalYāh selbst erzählt die Bibel nichts.
 
 ## Siehe auch
 
-Die Kinder: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] und [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]].
+Die Kinder: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] und [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Kinder: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] und [[Ḥanani-frer
 ## Source
 
 2446 · חֲכַלְיָה
+
+Nature : personne

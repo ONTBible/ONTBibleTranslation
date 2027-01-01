@@ -30,3 +30,5 @@ Su casa: [[Kislon|Kislōn]], su padre.
 ## Source
 
 449 · אֱלִידָד
+
+Nature : personne

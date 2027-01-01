@@ -43,3 +43,5 @@
 ## Source
 
 5011 · נֹב
+
+Nature : lieu

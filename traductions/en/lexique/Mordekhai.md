@@ -11,11 +11,11 @@
 
 (*Mořdŏkhay* / מָרְדֳּכַי) — the Mordecai of English translations. The name is not Hebrew: people usually recognize in it ==[[Merodakh|Marduk]], the god of [[Bāvèl]]==. The form *Marduka* was a man's name at that time: a tablet from the time of Darius I or of Xerxes gives this name to a Persian official. Some have wanted to see this Mořdŏkhay in him; nothing proves it.
 
-A son of the exile would then bear the name of the god of the empire that deported his people. This is not an isolated case: [[Dāniyyéʾl]] too receives a new name in [[Bavel|Bāvèl]] (*Daniel* 1:7) — “*according to the name of my god*”, the king will say (*Daniel* 4:5 (4:8)). ==The exile reaches even into the names.==
+A son of the exile would then bear the name of the god of the empire that deported his people. This is not an isolated case: [[DāniyyÉʾl]] too receives a new name in [[Bavel|Bāvèl]] (*Daniel* 1:7) — “*according to the name of my god*”, the king will say (*Daniel* 4:5 (4:8)). ==The exile reaches even into the names.==
 
 ## What the text does with it
 
-“*There was in [[Shushan|Shūshan]], the citadel, a Yəhūdī; his name was Mořdŏkhay, son of [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], son of [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], son of [[Qish-ancêtre-de-Mordokhay|Qīsh]], a [[Binyamin|Yəmīnī]]*” (*Esther* 2:5) — that is, a man of [[Binyamin|Binyāmin]]. The next verse goes on: “*who had been exiled from* [[Yerushalayim|Yəřūshālayim]] *with [[Yehoyakhin|Yəkhonyāh]]*”, in the time of [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Esther* 2:6). The Hebrew sentence can attach this “who” to Mořdŏkhay or to his ancestor [[Qish-ancêtre-de-Mordokhay|Qīsh]]. The grammar allows both. The dates point rather to [[Qish-ancêtre-de-Mordokhay|Qīsh]]: the exile of [[Yehoyakhin|Yəkhonyāh]] is from 597, and the king of *Esther* is usually recognized as Xerxes, who reigns from 486 on.
+“*There was in [[Shushan|Shūshan]], the citadel, a Yəhūdī; his name was Mořdŏkhay, son of [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], son of [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], son of [[Qish-ancêtre-de-Mordokhay|Qīsh]], a [[Binyamin|Yəmīnī]]*” (*Esther* 2:5) — that is, a man of [[Binyamin|Binyāmin]]. The next verse goes on: “*who had been exiled from* [[Yerushalayim|Yəřūshālayim]] *with [[Yehoyakhin|YəkhonYāh]]*”, in the time of [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Esther* 2:6). The Hebrew sentence can attach this “who” to Mořdŏkhay or to his ancestor [[Qish-ancêtre-de-Mordokhay|Qīsh]]. The grammar allows both. The dates point rather to [[Qish-ancêtre-de-Mordokhay|Qīsh]]: the exile of [[Yehoyakhin|YəkhonYāh]] is from 597, and the king of *Esther* is usually recognized as Xerxes, who reigns from 486 on.
 
 He brings up [[ʾÈstéř]], his uncle's daughter, left without father or mother, and takes her as his daughter.
 
@@ -69,3 +69,5 @@ Mořdŏkhay
 — · מָרְדֳּכַי
 
 Several people bear this name; the number 4782 belongs to all of them.
+
+Nature : personne

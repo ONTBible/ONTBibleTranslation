@@ -34,7 +34,7 @@ They guard the threshold, and they carry the one who is behind it. Either way, =
 
 ## What do they look like?
 
-The text does not give the same figure everywhere. They have wings. On the walls of the house that [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees, they have ==two faces== (Ezekiel 41:18). In his great vision, they have ==four== (Ezekiel 10:14), and it takes him time to understand what he is looking at: “*and I knew that they were* **kəřuvīm**” (Ezekiel 10:20).
+The text does not give the same figure everywhere. They have wings. On the walls of the house that [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees, they have ==two faces== (Ezekiel 41:18). In his great vision, they have ==four== (Ezekiel 10:14), and it takes him time to understand what he is looking at: “*and I knew that they were* **kəřuvīm**” (Ezekiel 10:20).
 
 The neighboring peoples knew similar beings, made of several living creatures at once, and posted them at the gates of their temples.
 
@@ -56,7 +56,7 @@ The word appears only once, in the plural: (*Kheroubin* / Χερουβίν), in 
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 91 times, 31 of them in Yəḥèzqéʾl.
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 91 times, 31 of them in YəḥèzqÉʾl.
 - [Alice Wood, “כְּרוּב”](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revised in 2026. She holds the origin to be uncertain, the link with *kurību* to be possible, and the guarding of consecrated space to be their first function.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, under *kurību*: “figure of a protective spirit, with non-human features”. The inscriptions of Esarhaddon are cited there.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כְּרוּב, for the classification of the uses.
@@ -65,7 +65,7 @@ The word appears only once, in the plural: (*Kheroubin* / Χερουβίν), in 
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

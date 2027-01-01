@@ -29,7 +29,7 @@ Man kennt sie zuerst durch ihre Arbeit. Bei den Griechen spricht Homer von reich
 
 Von derselben Küste kommt noch etwas anderes. Der alte [[Shelomoh|Shəlomoh]] geht [[ʿAshtoret|ʿAshtořèth]] nach, dem **ʾĕlohīm** der Tsīdonīm (*1. Könige* 11:5). [[ʾAḥʾav|ʾAḥʾāv]] heiratet [[ʾIzevel|ʾĪzèvèl]] und dient dem [[Baʿal]] (*1. Könige* 16:31). *Ezechiel* 28:22 empfängt ein Wort gegen die Stadt: „*Hier bin ich, gegen dich, Tsīdon*“.
 
-Und doch: Als der Hunger das Land bedeckt, schickt **YHWH** [[ʾEliyyahu|ʾÉliyyāhū]] gerade dorthin, zu einer Witwe in [[Tsarefat|Tsāřəfath]], „*das zu Tsīdon gehört*“ (*1. Könige* 17:9). Sie ist es, die ihn ernährt.
+Und doch: Als der Hunger das Land bedeckt, schickt **YHWH** [[ʾEliyyahu|ʾÉliYYāhū]] gerade dorthin, zu einer Witwe in [[Tsarefat|Tsāřəfath]], „*das zu Tsīdon gehört*“ (*1. Könige* 17:9). Sie ist es, die ihn ernährt.
 
 ==Der Text bewahrt das alles zusammen==: das Holz des Tempels, die Götter, die man dort hineinbringt, und das Brot der Witwe.
 
@@ -57,3 +57,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater, [[Ḥām]], der Großvater, [[Ḥet
 
 6721 · צִידֹן
 G4605 · Σιδών
+
+Nature : lieu

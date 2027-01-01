@@ -16,7 +16,7 @@ You may have met this fleece without the story. In English, “putting out a fle
 
 ## The scene
 
-[[Gidʿon|Gidʿōn]] is afraid. When we meet him, he is threshing his wheat hidden in a wine press, so that the raiders from [[Midyan|Midyān]] will not see it (Judges 6:11). And this is the man **YHWH** sends to deliver [[Yisraʾel|Yisřāʾél]]. He asks for a sign.
+[[Gidʿon|Gidʿōn]] is afraid. When we meet him, he is threshing his wheat hidden in a wine press, so that the raiders from [[Midyan|Midyān]] will not see it (Judges 6:11). And this is the man **YHWH** sends to deliver [[Yisraʾel|YisřāʾÉl]]. He asks for a sign.
 
 This time, he chooses an open place: the threshing floor, where the grain is beaten in the full wind. He lays a fleece there for the night. “*If there is dew on the* **gizzāh** *alone, and all the ground stays dry, I will know*” (Judges 6:37).
 

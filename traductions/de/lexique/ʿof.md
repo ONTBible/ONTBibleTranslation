@@ -34,7 +34,7 @@ Warum gehören Fische und Vögel zum selben Tag? Der Aufbau des Kapitels erklär
 
 Als [[Noaḥ]] aus der *tévāh* steigt, nimmt er „*von jedem Tier, das **təhōřāh** ist, und von jedem ʿōf, der **tāhōř** ist*“, und lässt **ʿolōth** auf dem Altar aufsteigen (*Genesis* 8:20). Der *ʿōf* ist mit ihm durch das Wasser gekommen, und er gehört zur ersten **ʿolāh** der Erzählung.
 
-Viel später sieht [[Yirmeyahu|Yiřməyāhū]] sein verwüstetes Land. Es kommt ihm vor, als würde die Welt wieder aufgelöst. Die Erde ist wieder *thohū wā-vohū*, der Himmel hat kein Licht mehr. Und dann: „*Ich schaute, und siehe, kein **ʾādām** mehr, und der ganze ʿōf der **shāmayim** war geflohen*“ (*Jeremia* 4:25). ==Ein Himmel, in dem nichts mehr fliegt. Der fünfte Tag ist ausgelöscht.==
+Viel später sieht [[Yirmeyahu|YiřməYāhū]] sein verwüstetes Land. Es kommt ihm vor, als würde die Welt wieder aufgelöst. Die Erde ist wieder *thohū wā-vohū*, der Himmel hat kein Licht mehr. Und dann: „*Ich schaute, und siehe, kein **ʾādām** mehr, und der ganze ʿōf der **shāmayim** war geflohen*“ (*Jeremia* 4:25). ==Ein Himmel, in dem nichts mehr fliegt. Der fünfte Tag ist ausgelöscht.==
 
 ## Siehe auch
 

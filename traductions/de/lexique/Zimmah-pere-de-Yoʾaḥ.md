@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · זִמָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2155 gehört ihnen allen.
+
+Nature : personne

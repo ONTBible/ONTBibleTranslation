@@ -22,13 +22,13 @@ Otro libro cuenta de otra manera. [[Yishai|Yishay]] tiene allí ocho hijos, y [[
 
 Su casa: [[Yishai|Yishay]], su padre.
 
-Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm, hijo de Yəřaḥməʾél]]
+- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm, hijo de YəřaḥməʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אֹצֶם
 
 Varias personas llevan este nombre; el número 684 es el de todas ellas.
+
+Nature : personne

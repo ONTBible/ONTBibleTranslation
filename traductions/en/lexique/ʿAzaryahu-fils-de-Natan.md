@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, son of Nāthān
+# ʿĂzařYāhū, son of Nāthān
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ). The name means “*Yāhū* has helped”. *Yāhū* is a short form of **YHWH**.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ). The name means “*Yāhū* has helped”. *Yāhū* is a short form of **YHWH**.
 
 ## The head of the stewards
 
-[[Shelomoh|Shəlomoh]] has twelve stewards, one for each region. Each one feeds the king's house for one month of the year (*1 Kings* 4:7). ʿĂzařyāhū is “*over the stewards*” (*1 Kings* 4:5). So the king's table depends on him.
+[[Shelomoh|Shəlomoh]] has twelve stewards, one for each region. Each one feeds the king's house for one month of the year (*1 Kings* 4:7). ʿĂzařYāhū is “*over the stewards*” (*1 Kings* 4:5). So the king's table depends on him.
 
 His father is called Nāthān, like the father of [[Zavud|Zāvūd]], who is named with him. Is it [[Natan-le-naviʾ|Nāthān the nāvīʾ]], who spoke to [[Dawid|Dāwid]] in the name of **YHWH** and who helped [[Shelomoh|Shəlomoh]] to become king? People often think so. But a son of [[Dawid|Dāwid]] was also called [[Natan-fils-de-Dawid|Nāthān]], and the verse does not say which.
 
@@ -29,14 +29,14 @@ Brother: [[Zavud|Zāvūd]].
 
 Eight other people bear it.
 
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, son of Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, son of Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, son of Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, son of ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, son of ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, head kohén under ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, head kohén under Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, father of Yōʾél]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, son of YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, son of Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, son of Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, son of ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, son of ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, head kohén under ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, head kohén under ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, father of YōʾÉl]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eight other people bear it.
 — · עֲזַרְיָהוּ
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

@@ -13,7 +13,7 @@ Un hombre tiene una mano seca. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice que la
 
 En la Septuaginta, 18 de los 27 usos comparados traducen (*shūv* / שׁוּב | *apokathistēmi* / ἀποκαθίστημι), volver. También ahí hay una mano: la de [[Mosheh|Moshèh]], enferma, «*como la nieve*», que él vuelve a ponerse contra el pecho, y que «*había vuelto a ser como su* **bāsāř**» (*Éxodo* 4:7). El griego usa ahí *apokathistēmi*. ==Para el hebreo, sanar puede ser una vuelta.==
 
-Un pueblo también puede esperar eso. Los discípulos preguntan: «*Señor,* ¿*es en este tiempo cuando* apokathistaneis *el reinado a* [[Yisraʾel|Yisřāʾél]]?» (*Hechos de los Apóstoles* 1:6).
+Un pueblo también puede esperar eso. Los discípulos preguntan: «*Señor,* ¿*es en este tiempo cuando* apokathistaneis *el reinado a* [[Yisraʾel|YisřāʾÉl]]?» (*Hechos de los Apóstoles* 1:6).
 
 ## Cómo lo sabemos
 

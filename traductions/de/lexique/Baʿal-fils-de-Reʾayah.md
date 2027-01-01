@@ -1,4 +1,4 @@
-# Baʿal, Sohn von Řəʾāyāh
+# Baʿal, Sohn von ŘəʾāYāh
 
 ## Aussprache
 
@@ -12,13 +12,13 @@
 
 ## Der Vater des letzten Oberhaupts
 
-Baʿal gehört zum Stamm [[Reʾuven|Řəʾūvén]] (*1. Chronik* 5:5). Sein Vater heißt [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], „Yāh hat gesehen“: ein Name, der sich **YHWH** zuwendet. Der seine lässt an den Gott der Nachbarn denken. Aber das Wort kann auch einfach „Herr“ bedeuten, und der Text sagt nicht, an wen seine Eltern dachten.
+Baʿal gehört zum Stamm [[Reʾuven|Řəʾūvén]] (*1. Chronik* 5:5). Sein Vater heißt [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]], „Yāh hat gesehen“: ein Name, der sich **YHWH** zuwendet. Der seine lässt an den Gott der Nachbarn denken. Aber das Wort kann auch einfach „Herr“ bedeuten, und der Text sagt nicht, an wen seine Eltern dachten.
 
 Sein Sohn [[Beʾerah|Bəʾéřāh]] wird Oberhaupt des Stammes sein und ins Exil gehen.
 
 ## Siehe auch
 
-Das Haus: [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], der Vater.
+Das Haus: [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]], der Vater.
 
 Der Sohn: [[Beʾerah|Bəʾéřāh]].
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · בַּעַל
 
 Mehrere Personen tragen diesen Namen; die Nummer 1168 gehört ihnen allen.
+
+Nature : personne

@@ -17,19 +17,19 @@
 
 Se queda solo. «*Y un hombre luchó con él hasta que subió el alba*» (*Génesis* 32:25 (32:24)).
 
-«Luchó» se dice *wa-yéʾāvéq*. ==El torrente, la lucha y el hombre se responden al oído: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== Por la mañana, cojea, y tiene un nombre nuevo: [[Yisraʾel|Yisřāʾél]].
+«Luchó» se dice *wa-yéʾāvéq*. ==El torrente, la lucha y el hombre se responden al oído: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== Por la mañana, cojea, y tiene un nombre nuevo: [[Yisraʾel|YisřāʾÉl]].
 
 ## Una frontera
 
 El Yabboq corre al oriente del [[Yarden|Yařdén]]. Nace cerca de [[Rabbah|Řabbāh]], la ciudad de los hijos de [[ʿAmmon|ʿAmmōn]]. Da un gran rodeo, y luego baja hacia el [[Yarden|Yařdén]] por una garganta profunda, que corta en dos el país de [[Gilʿad|Gilʿād]].
 
-Sirve, pues, de límite. [[Yisraʾel|Yisřāʾél]] derrota al rey [[Siḥon|Sīḥōn]] y toma su país, «*desde el [[ʾArnon|ʾAřnōn]] hasta el Yabboq*» (*Números* 21:24). Más tarde, el rey de [[ʿAmmon|ʿAmmōn]] reclama esa misma tierra a [[Yiftaḥ|Yiftāḥ]] (*Jueces* 11:13).
+Sirve, pues, de límite. [[Yisraʾel|YisřāʾÉl]] derrota al rey [[Siḥon|Sīḥōn]] y toma su país, «*desde el [[ʾArnon|ʾAřnōn]] hasta el Yabboq*» (*Números* 21:24). Más tarde, el rey de [[ʿAmmon|ʿAmmōn]] reclama esa misma tierra a [[Yiftaḥ|Yiftāḥ]] (*Jueces* 11:13).
 
 Hoy se lo llama Zarqa, «el azul». No se sabe por qué vado pasó [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Ver también
 
-El que lo pasa: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. El lugar de la lucha: [[Peniʾel|Pənīʾél]]. El otro torrente: [[ʾArnon|ʾAřnōn]].
+El que lo pasa: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. El lugar de la lucha: [[Peniʾel|PənīʾÉl]]. El otro torrente: [[ʾArnon|ʾAřnōn]].
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ El que lo pasa: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. El lugar de la lucha: 
 ## Source
 
 2999 · יַבֹּק
+
+Nature : lieu

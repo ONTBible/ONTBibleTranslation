@@ -10,11 +10,11 @@ Not to be confused with **ʿānī**: *ʿoh-NEE* is what is carried, *ʿah-NEE* t
 
 ## Near a spring
 
-A woman is sitting by a spring, in the desert, on the road to [[Shur|Shūř]]. She is pregnant, and she has run away. [[Sarai|Sāřay]], who owns her, has bent her down. A **malʾākh** finds her there and says: “*you will give birth to a son, and you will call his **shém** [[Yishmaʿeʾl|Yishmāʿéʾl]], for **YHWH** has heard your **ʿŏnī***” (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Genesis* 16:11).
+A woman is sitting by a spring, in the desert, on the road to [[Shur|Shūř]]. She is pregnant, and she has run away. [[Sarai|Sāřay]], who owns her, has bent her down. A **malʾākh** finds her there and says: “*you will give birth to a son, and you will call his **shém** [[Yishmaʿeʾl|YishmāʿÉʾl]], for **YHWH** has heard your **ʿŏnī***” (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Genesis* 16:11).
 
 The word comes from the verb **ʿānāh**, to bend someone down. It stood five verses earlier, for what [[Sarai|Sāřay]] did to her. **ʿŎnī** (עֳנִי) is ==what you bend under==: the load, the oppression, the misery.
 
-Now look at the other verb. A bent back is something you *see*. **YHWH** ==heard== it. The text has not told us of any cry from [[Hagar|Hāgāř]]. In the whole Hebrew Bible, this is the only time that someone *hears* an **ʿŏnī**. And the child will carry that verb in his name: [[Yishmaʿeʾl|Yishmāʿéʾl]], “**ʾÉl** hears”.
+Now look at the other verb. A bent back is something you *see*. **YHWH** ==heard== it. The text has not told us of any cry from [[Hagar|Hāgāř]]. In the whole Hebrew Bible, this is the only time that someone *hears* an **ʿŏnī**. And the child will carry that verb in his name: [[Yishmaʿeʾl|YishmāʿÉʾl]], “**ʾÉl** hears”.
 
 ## Always someone's
 

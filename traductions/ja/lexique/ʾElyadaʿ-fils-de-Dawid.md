@@ -27,7 +27,7 @@
 
 家：父[[Dawid|Dāwid]]（ダーウィㇳ゙）。
 
-兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、ほか。
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（アㇺノーン）、[[Kilʾav|Kilʾāv]]（キㇽ゚アーヴ）、[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（ア˘ドニッヤーフー）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（シェ˘ファㇳヤー）、[[Yitreʿam|Yithřəʿām]]（イィㇲ゚レ˘ʿアーㇺ）、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]（シャㇺムーァʿ）、[[Shovav-fils-de-Dawid|Shōvāv]]（ショーヴァーヴ）、[[Natan-fils-de-Dawid|Nāthān]]（ナーサ゚ーン）、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）、[[Yivḥar|Yivḥāř]]（イィヴʿハーㇽ）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（エ˘リ゚ーシューァʿ）、ほか。
 
 ## 同じ名の人
 
@@ -47,3 +47,5 @@
 — · אֶלְיָדָע
 
 この名を持つ人は何人もいます。450番は、その全員に共通の番号です。
+
+Nature : personne

@@ -23,7 +23,7 @@ His role fits in one short and heavy scene.
 
 After the **mabbūl**, [[Noaḥ]] plants a vineyard, drinks, and uncovers himself in the middle of his tent. ==Ḥām== ==sees== his father's nakedness and tells his two brothers, outside (Genesis 9:22). They take a cloak, walk backward, and cover him without looking.
 
-Did he do something else? The text does not say. It says that he ==saw== and that he ==told==. Many have wanted to fill this silence. In the Talmud, Rav and Shəmūʾél discuss it: one says that he castrated his father, the other that he lay with him. One word may support them: when he wakes up, [[Noaḥ]] knows “*what his son had* ==done== *to him*” (Genesis 9:24). Another detail points the other way: to put things right, it is enough for the two brothers not to see, “*and their father's nakedness, they did not see it*” (9:23). The text leaves the question open, and the ONT leaves it open with him.
+Did he do something else? The text does not say. It says that he ==saw== and that he ==told==. Many have wanted to fill this silence. In the Talmud, Rav and ShəmūʾÉl discuss it: one says that he castrated his father, the other that he lay with him. One word may support them: when he wakes up, [[Noaḥ]] knows “*what his son had* ==done== *to him*” (Genesis 9:24). Another detail points the other way: to put things right, it is enough for the two brothers not to see, “*and their father's nakedness, they did not see it*” (9:23). The text leaves the question open, and the ONT leaves it open with him.
 
 Then comes the surprising part: the *ʾāřūř* that [[Noaḥ]] pronounces does not fall on him, but ==on [[Kenaʿan|Kənaʿan]], his son== (Genesis 9:25). The text writes it this way, without explaining it.
 
@@ -42,8 +42,10 @@ In the songs, his name ends up referring to only one of these lands. [[Yaʿaqov-
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The name appears in it 16 times: nine in *Genesis*, three in *Chronicles*, four in the *Psalms*, and always for Mitsřayim in these last ones.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חָם. They refer to the attempts at an etymology without keeping any of them.
 - [The review of David Goldenberg's book, *The Curse of Ham*](https://bmcr.brynmawr.edu/2004/2004.02.53/), 2003, in the *Bryn Mawr Classical Review*, 2004. It summarizes chapter 10, on the name, and chapter 11, on the history of this “curse”. We have read the review, not the book.
-- [Babylonian Talmud, *Sanhedrin* 70a](https://www.sefaria.org/Sanhedrin.70a), for the discussion between Rav and Shəmūʾél.
+- [Babylonian Talmud, *Sanhedrin* 70a](https://www.sefaria.org/Sanhedrin.70a), for the discussion between Rav and ShəmūʾÉl.
 
 ## Source
 
 2526 · חָם
+
+Nature : personne · lieu

@@ -32,3 +32,5 @@
 — · קֶדֶשׁ
 
 המספר 6943 משמש גם את [[Qedesh-de-Naftali|קדש]] של [[Naftali|נפתלי]].
+
+Nature : lieu

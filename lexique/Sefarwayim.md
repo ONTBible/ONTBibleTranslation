@@ -21,7 +21,7 @@ Chacun apporte ses dieux. Les Səfařwīm en ont deux, [[ʾAdrammelekh-dieu-des-
 
 ## Une menace
 
-Plus tard, [[ʾAssur|ʾAshshūř]] assiège [[Yerushalayim|Yəřūshālayim]]. Son envoyé crie au peuple, sous la muraille : « *Où sont les dieux de* Səfařwayim ? » (*2 Rois* 18:34). Il veut dire : aucun dieu n'a sauvé sa ville, le vôtre ne fera pas mieux. Une lettre demande ensuite où est le roi de Səfařwayim (*2 Rois* 19:13). La ville est donc déjà tombée.
+Plus tard, [[ʾAssur|ʾAshshūř]] assiège [[Yerushalayim|Yəřūshālayim]]. Son envoyé crie au peuple, sous la muraille : « *Où sont les dieux de* Səfařwayim ? » (*2 Rois* 18:34). Il veut dire : aucun dieu n'a sauvé sa ville, le vôtre ne fera pas mieux. Une lettre demande ensuite où est [[Le-roi-de-Sefarwayim|le roi de Səfařwayim]] (*2 Rois* 19:13). La ville est donc déjà tombée.
 
 ## Où c'est
 
@@ -40,3 +40,5 @@ Ses dieux : [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]], [[ʿ
 ## Source
 
 5617 · סְפַרְוַיִם
+
+Nature : lieu

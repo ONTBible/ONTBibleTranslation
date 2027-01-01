@@ -17,7 +17,7 @@ Los filósofos construyeron sobre eso. Para Aristóteles, el hombre es el único
 
 ### Nueve veces de cada diez, un dāvāř
 
-Cuando se compara la Septuaginta con el hebreo, *logos* está 738 veces frente a una palabra hebrea, y 668 veces es **dāvāř**: ==nueve veces de cada diez==. Cuando [[Yirmeyahu|Yiřməyāhū]] cuenta su llamado, «*vino el* **dāvāř** *de* **YHWH** *a mí*» (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jeremías* 1:4, el griego escribe *logos kuriou*.
+Cuando se compara la Septuaginta con el hebreo, *logos* está 738 veces frente a una palabra hebrea, y 668 veces es **dāvāř**: ==nueve veces de cada diez==. Cuando [[Yirmeyahu|YiřməYāhū]] cuenta su llamado, «*vino el* **dāvāř** *de* **YHWH** *a mí*» (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jeremías* 1:4, el griego escribe *logos kuriou*.
 
 [[Mikhah|Mīkhāh]] la usa junto a la *tōřāh*, en un paralelo perfecto: «*de* [[Tsiyyon|Tsiyyōn]] *saldrá la* torah *y el* **dāvāř** *de* **YHWH** *de* [[Yerushalayim|Yəřūshālayim]]» (*kī mi-Tsiyyōn tétséʾ thōřāh ū-dəvař YHWH mīřūshālayim* / כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר יְהוָה מִירוּשָׁלִָם), *Miqueas* 4:2. El griego pone ahí *nomos* y *logos*.
 

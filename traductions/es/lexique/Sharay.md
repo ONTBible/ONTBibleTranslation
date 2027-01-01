@@ -24,3 +24,5 @@ Escrito sin sus puntos, este nombre tiene las mismas letras que el de [[Sarai|S�
 ## Source
 
 8298 · שָׁרָי
+
+Nature : personne

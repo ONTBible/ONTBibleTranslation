@@ -49,3 +49,5 @@ Otra persona lo lleva.
 — · שׁוּתֶלַח
 
 Varias personas llevan este nombre; el número 7803 es el de todas ellas.
+
+Nature : personne

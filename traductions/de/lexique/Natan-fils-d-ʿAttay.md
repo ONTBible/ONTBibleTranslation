@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · נָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5416 gehört ihnen allen.
+
+Nature : personne

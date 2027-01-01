@@ -44,3 +44,5 @@ Tsəlofḥād（ツェ˘ロ゚ㇷʿハーㇳ゙）は、[[Menashsheh|Mənashshè
 ## Source
 
 6765 · צְלׇפְחָד
+
+Nature : personne

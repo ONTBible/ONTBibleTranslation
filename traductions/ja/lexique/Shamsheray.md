@@ -15,13 +15,13 @@
 
 ## 六人兄弟の最初の人
 
-一覧のこの部分の最後の家族は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の家族です。息子は六人で、Shamshəřay（シャㇺシェ˘ラィ）がその先頭です（*歴代誌上* 8:26）。次の人は[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）といい、夜明けを思わせる名です。ですから、この二人は光にちなんだ名をもらったのかもしれません。けれども、それは推測にとどまります。
+一覧のこの部分の最後の家族は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の家族です。息子は六人で、Shamshəřay（シャㇺシェ˘ラィ）がその先頭です（*歴代誌上* 8:26）。次の人は[[Sheḥaryah|ShəḥařYāh]]（シェ˘ʿハㇽヤー）といい、夜明けを思わせる名です。ですから、この二人は光にちなんだ名をもらったのかもしれません。けれども、それは推測にとどまります。
 
 ## あわせて読む
 
 家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
+兄弟：[[Sheḥaryah|ShəḥařYāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|YaʿăřèshYāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@
 ## Source
 
 8125 · שַׁמְשְׁרַי
+
+Nature : personne

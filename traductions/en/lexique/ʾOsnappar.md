@@ -27,3 +27,5 @@ They speak with respect of the king who tore them away from their country. They 
 ## Source
 
 620 · אָסְנַפַּר
+
+Nature : personne

@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 — · שׁוּתֶלַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 7803 gehört ihnen allen.
+
+Nature : personne

@@ -40,3 +40,5 @@
 ## Source
 
 663 · אֲפֵק
+
+Nature : lieu

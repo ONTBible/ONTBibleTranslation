@@ -17,7 +17,7 @@
 
 ## La ville d'un roi venu d'ailleurs
 
-La Bible garde une liste des rois qui régnèrent en [[ʾEdom|ʾĔdōm]] avant qu'il y ait un roi en [[Yisraʾel|Yisřāʾél]] (*Genèse* 36:31). Le texte ne dit d'aucun qu'il est le fils du précédent. Pour plusieurs, on dit seulement d'où ils viennent.
+La Bible garde une liste des rois qui régnèrent en [[ʾEdom|ʾĔdōm]] avant qu'il y ait un roi en [[Yisraʾel|YisřāʾÉl]] (*Genèse* 36:31). Le texte ne dit d'aucun qu'il est le fils du précédent. Pour plusieurs, on dit seulement d'où ils viennent.
 
 Le sixième s'appelle [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] : « *Et [[Samlah|Samlāh]] mourut, et régna à sa place [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]], de Řəḥovōth ha-Nāhāř* » (*Genèse* 36:37). On ne sait rien d'autre de sa ville.
 
@@ -40,3 +40,5 @@ Le roi : [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]]. D'autres lieux au même nom : le
 — · רְחֹבוֹת הַנָּהָר
 
 Le numéro 7344 sert aussi à [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] et au puits de [[Reḥovot|Řəḥovōth]].
+
+Nature : lieu

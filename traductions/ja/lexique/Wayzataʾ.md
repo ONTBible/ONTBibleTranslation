@@ -33,3 +33,5 @@ Wayzāthāʾ（ワィザーサ゚ーʾ）は、[[Haman|Hāmān]]（ハーマー�
 ## Source
 
 2055 · וַיְזָתָא
+
+Nature : personne

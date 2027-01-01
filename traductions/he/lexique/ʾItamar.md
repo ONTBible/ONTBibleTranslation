@@ -57,3 +57,5 @@
 ## Source
 
 385 · אִיתָמָר
+
+Nature : personne

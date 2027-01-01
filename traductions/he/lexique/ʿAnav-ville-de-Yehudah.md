@@ -33,3 +33,5 @@
 ## Source
 
 6024 · עֲנָב
+
+Nature : lieu

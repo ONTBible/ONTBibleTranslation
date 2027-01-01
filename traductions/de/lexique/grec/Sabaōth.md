@@ -11,7 +11,7 @@
 
 Die griechischen Übersetzer hatten ein hebräisches Wort vor sich, *tsəvāʾōth*, „Heere“. ==Manchmal haben sie es einfach abgeschrieben, Laut für Laut==: (*tsəvāʾōth* / צְבָאוֹת | *Sabaōth* / Σαβαώθ). Die Septuaginta tut das 52-mal, vor allem in *Jesaja*. Sonst übersetzt sie, mit „Allherrscher“ oder mit „Herr der Mächte“.
 
-[[Dawid|Dāwid]] sagt zu [[Golyat|Golyāth]], was er unter diesem Titel versteht: „*im* **Shém** *von* **YHWH** *der Heere*, **ʾĔlohīm** *der Schlachtreihen von* [[Yisraʾel|Yisřāʾél]]“ (*1. Samuel* 17:45).
+[[Dawid|Dāwid]] sagt zu [[Golyat|Golyāth]], was er unter diesem Titel versteht: „*im* **Shém** *von* **YHWH** *der Heere*, **ʾĔlohīm** *der Schlachtreihen von* [[Yisraʾel|YisřāʾÉl]]“ (*1. Samuel* 17:45).
 
 Die beiden Stellen im Neuen Testament behalten das hebräische Wort. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert *Jesaja* 1:9, „*wenn* **YHWH** Sabaōth *uns nicht einen Samen übrig gelassen hätte* […]“ (*Römer* 9:29). Und der Brief von *Jakobus* prangert an, dass Lohn zurückgehalten wird: Die Schreie der Erntearbeiter „*sind an die Ohren des Herrn* Sabaōth *gedrungen*“ (*Jakobus* 5:4).
 

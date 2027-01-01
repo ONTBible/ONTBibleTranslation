@@ -1,4 +1,4 @@
-# Yəḥīʾél, supervisor bajo Ḥizqiyyāhū
+# YəḥīʾÉl, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -10,26 +10,26 @@
 
 ## El **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
+(*YəḥīʾÉl* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
 
 ## El primero de los vigilantes
 
-Yəḥīʾél es el primer nombrado de los diez hombres que vigilan los almacenes del Templo (*2 Crónicas* 31:13). Un [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descendiente de [[Heman-le-chanteur|Hémān]] ayudó a purificar la casa, al principio del mismo reinado (*2 Crónicas* 29:14). Quizá es él, pero el nombre es frecuente y el versículo no da ningún padre. Su trabajo depende de [[Konanyahu|Kōnanyāhū]], el jefe de los almacenes.
+YəḥīʾÉl es el primer nombrado de los diez hombres que vigilan los almacenes del Templo (*2 Crónicas* 31:13). Un [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]] descendiente de [[Heman-le-chanteur|Hémān]] ayudó a purificar la casa, al principio del mismo reinado (*2 Crónicas* 29:14). Quizá es él, pero el nombre es frecuente y el versículo no da ningún padre. Su trabajo depende de [[Konanyahu|KōnanYāhū]], el jefe de los almacenes.
 
 ## El mismo nombre
 
 Otras diez personas lo llevan.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, jefe del Templo bajo Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendiente de Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, hijo de Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, hijo de Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, arpista bajo Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén de la familia de Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, el guardián del tesoro]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, marido de una extranjera, entre los de ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, padre de Shəkhanyāh]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, padre de ʿOvadyāh]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, jefe del Templo bajo YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendiente de Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, hijo de Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, hijo de Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, arpista bajo Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén de la familia de Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, el guardián del tesoro]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, marido de una extranjera, entre los de ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, padre de ShəkhanYāh]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, padre de ʿOvadYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras diez personas lo llevan.
 — · יְחִיאֵל
 
 Varias personas llevan este nombre; el número 3171 es el de todas ellas.
+
+Nature : personne

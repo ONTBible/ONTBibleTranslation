@@ -47,3 +47,5 @@
 ## Source
 
 7508 · רְפִידִים
+
+Nature : lieu

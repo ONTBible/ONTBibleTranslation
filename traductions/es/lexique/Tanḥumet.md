@@ -15,13 +15,13 @@
 
 ## De Nətofāh, o quizá no
 
-Tanḥumèth es el padre o la madre de [[Serayah-fils-de-Tanḥumet|Səřāyāh]], uno de los jefes que se presentan en [[Mitspah|Mitspāh]] ante el gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
+Tanḥumèth es el padre o la madre de [[Serayah-fils-de-Tanḥumet|SəřāYāh]], uno de los jefes que se presentan en [[Mitspah|Mitspāh]] ante el gobernador [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]].
 
-Dos libros dan la lista de esos jefes, y no dicen exactamente lo mismo. En *2 Reyes* 25:23 se lee «[[Serayah-fils-de-Tanḥumet|Səřāyāh]] *hijo de Tanḥumèth, el [[Netofah|Nətofāthī]]*»: el hombre de la ciudad de [[Netofah|Nətofāh]]. En *Jeremías* 40:8, otras palabras se deslizan entre los dos, «*y los hijos de [[ʿOfay|ʿŌfay]]*». Entonces es [[ʿOfay|ʿŌfay]] quien viene de [[Netofah|Nətofāh]]. No se sabe, pues, de dónde venía la familia de Tanḥumèth.
+Dos libros dan la lista de esos jefes, y no dicen exactamente lo mismo. En *2 Reyes* 25:23 se lee «[[Serayah-fils-de-Tanḥumet|SəřāYāh]] *hijo de Tanḥumèth, el [[Netofah|Nətofāthī]]*»: el hombre de la ciudad de [[Netofah|Nətofāh]]. En *Jeremías* 40:8, otras palabras se deslizan entre los dos, «*y los hijos de [[ʿOfay|ʿŌfay]]*». Entonces es [[ʿOfay|ʿŌfay]] quien viene de [[Netofah|Nətofāh]]. No se sabe, pues, de dónde venía la familia de Tanḥumèth.
 
 ## Ver también
 
-Su hijo: [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
+Su hijo: [[Serayah-fils-de-Tanḥumet|SəřāYāh]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Su hijo: [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

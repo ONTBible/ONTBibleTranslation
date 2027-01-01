@@ -11,7 +11,7 @@
 
 Almost everything is taken away, and something remains: that is the (*hupoleimma* / ὑπόλειμμα), the remnant, from the verb *hupoleipō*, “to leave”.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: even if the sons of [[Yisraʾel|Yisřāʾél]] are like the sand of the sea, “*the* hupoleimma *will be saved*” (*Romans* 9:27). The Hebrew verse says (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), “a remnant”, and this remnant “will return” (*Isaiah* 10:22). The Greek speaks of being saved where the Hebrew speaks of coming back.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: even if the sons of [[Yisraʾel|YisřāʾÉl]] are like the sand of the sea, “*the* hupoleimma *will be saved*” (*Romans* 9:27). The Hebrew verse says (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), “a remnant”, and this remnant “will return” (*Isaiah* 10:22). The Greek speaks of being saved where the Hebrew speaks of coming back.
 
 The sentence can be heard in two ways: only a remnant, or a remnant at least.
 

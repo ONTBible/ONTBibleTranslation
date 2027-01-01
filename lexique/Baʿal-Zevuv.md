@@ -22,9 +22,9 @@ Le texte ne dit pas laquelle il entend. À [[ʿEqron|ʿÈqřōn]] même, on a re
 
 ## Ce que le texte en fait
 
-[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], roi de [[Yisřāʾél]], est tombé par le treillis de sa chambre haute, à [[Shomron|Shoməřōn]]. Il est malade. Il envoie des messagers : allez consulter Baʿal Zəvūv, l'**ʾĕlohīm** d'[[ʿÈqřōn]], pour savoir si je survivrai à ce mal (*2 Rois* 1:2). [[ʿÈqřōn]] est une ville des [[Pelishtim|Pəlishtīm]], vers le midi-occident, dans la plaine côtière. Le roi d'un peuple qui a **YHWH** envoie interroger le dieu d'un autre peuple.
+[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], roi de [[YisřāʾÉl]], est tombé par le treillis de sa chambre haute, à [[Shomron|Shoməřōn]]. Il est malade. Il envoie des messagers : allez consulter Baʿal Zəvūv, l'**ʾĕlohīm** d'[[ʿÈqřōn]], pour savoir si je survivrai à ce mal (*2 Rois* 1:2). [[ʿÈqřōn]] est une ville des [[Pelishtim|Pəlishtīm]], vers le midi-occident, dans la plaine côtière. Le roi d'un peuple qui a **YHWH** envoie interroger le dieu d'un autre peuple.
 
-Un **malʾākh** de **YHWH** envoie [[ʾÉliyyāhū]] au-devant des messagers, avec une question qui revient trois fois dans le chapitre : ==« Est-ce parce qu'il n'y a pas d'**ʾĔlohīm** en [[Yisřāʾél]] que vous allez consulter Baʿal Zəvūv, l'**ʾĕlohīm** d'[[ʿÈqřōn]] ? »== (1:3, 6, 16). Le reproche ne porte pas sur le désir de guérir. Il porte sur ==l'adresse== : à qui l'on demande. Et le verdict tombe sur ce choix — le roi ne descendra pas du lit où il est monté (1:4). Il meurt (1:17).
+Un **malʾākh** de **YHWH** envoie [[ʾÉliYYāhū]] au-devant des messagers, avec une question qui revient trois fois dans le chapitre : ==« Est-ce parce qu'il n'y a pas d'**ʾĔlohīm** en [[YisřāʾÉl]] que vous allez consulter Baʿal Zəvūv, l'**ʾĕlohīm** d'[[ʿÈqřōn]] ? »== (1:3, 6, 16). Le reproche ne porte pas sur le désir de guérir. Il porte sur ==l'adresse== : à qui l'on demande. Et le verdict tombe sur ce choix — le roi ne descendra pas du lit où il est monté (1:4). Il meurt (1:17).
 
 Une chose encore, que le texte ne souligne pas. Les messagers décrivent l'homme qui les a arrêtés : *ʾīsh baʿal séʿāř* (אִישׁ בַּעַל שֵׂעָר), ==un homme maître de poil== — un homme velu, ou vêtu d'une peau à poils : l'hébreu permet les deux —, une ceinture de cuir aux reins (1:8). Le chapitre emploie *baʿal* quatre fois pour le dieu, et une fois pour ce **nāvīʾ** que le roi reconnaît aussitôt. On peut y entendre un jeu ; le texte ne le dit pas.
 
@@ -45,3 +45,5 @@ Le titre seul : [[Baʿal]].
 ## Source
 
 1176 · בַּעַל זְבוּב
+
+Nature : dieu

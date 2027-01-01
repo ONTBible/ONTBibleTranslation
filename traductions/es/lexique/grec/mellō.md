@@ -20,7 +20,7 @@ En otro lugar, la cosa parece decidida. En el camino de [[Yerushalayim|Yəřūsh
 
 ### Tardar
 
-A fuerza de estar a punto de actuar, se puede no hacer nada. El verbo toma entonces el sentido de esperar, de tardar. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] pregunta a [[Shaʾul-de-Tarsos|Shāʾūl]]: «*Y ahora, ¿qué* melleis*? Levántate*» (*Hechos de los Apóstoles* 22:16).
+A fuerza de estar a punto de actuar, se puede no hacer nada. El verbo toma entonces el sentido de esperar, de tardar. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] pregunta a [[Shaʾul-de-Tarsos|Shāʾūl]]: «*Y ahora, ¿qué* melleis*? Levántate*» (*Hechos de los Apóstoles* 22:16).
 
 ### Lo que viene
 

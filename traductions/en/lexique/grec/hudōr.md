@@ -28,7 +28,7 @@ The second letter of [[Kefaʾ|Kéfāʾ]] goes back to that time. It speaks of an
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to the woman at the well that he could give her “*living* hudōr” (*John* 4:10). She is thinking of water that you draw: “*you have nothing to draw with, and the well is deep*” (*John* 4:11). The expression does have an ordinary meaning. Digging in a valley, the servants of [[Yitsḥaq|Yitsḥāq]] find “*a well of living waters*”, *mayim ḥayyīm* (*Genesis* 26:19).
 
-It also has a higher meaning. In [[Yirmeyahu|Yiřməyāhū]], **YHWH** calls himself “*a spring of living waters*”, which his people have left for cracked cisterns (*Jeremiah* 2:13). In *John*, the promised water becomes, in the one who drinks it, “*a spring* of hudatos *gushing up for a life of the age*” (*John* 4:14).
+It also has a higher meaning. In [[Yirmeyahu|YiřməYāhū]], **YHWH** calls himself “*a spring of living waters*”, which his people have left for cracked cisterns (*Jeremiah* 2:13). In *John*, the promised water becomes, in the one who drinks it, “*a spring* of hudatos *gushing up for a life of the age*” (*John* 4:14).
 
 ### Water and the Řūaḥ
 

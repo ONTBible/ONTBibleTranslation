@@ -58,3 +58,5 @@
 ## Source
 
 3844 · לְבָנוֹן
+
+Nature : lieu

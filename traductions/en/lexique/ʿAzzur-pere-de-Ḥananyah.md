@@ -1,4 +1,4 @@
-# ʿAzzūř, father of Ḥănanyāh
+# ʿAzzūř, father of ḤănanYāh
 
 ## Pronunciation
 
@@ -15,20 +15,20 @@
 
 ## A man of Givʿōn
 
-ʿAzzūř is the father of [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], from the town of [[Givʿon|Givʿōn]] (*Jeremiah* 28:1). This son announces, in the name of **YHWH**, that the yoke of [[Bavel|Bāvèl]] is broken and that the exiles will come back in two years.
+ʿAzzūř is the father of [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]], from the town of [[Givʿon|Givʿōn]] (*Jeremiah* 28:1). This son announces, in the name of **YHWH**, that the yoke of [[Bavel|Bāvèl]] is broken and that the exiles will come back in two years.
 
-[[Yirmeyahu|Yiřməyāhū]] was wearing a wooden yoke on his neck. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] tears it off him and breaks it in front of everyone. [[Yirmeyahu|Yiřməyāhū]] answers him that **YHWH** has not sent him, and [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] dies the same year. Of the father, we know only the name.
+[[Yirmeyahu|YiřməYāhū]] was wearing a wooden yoke on his neck. [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] tears it off him and breaks it in front of everyone. [[Yirmeyahu|YiřməYāhū]] answers him that **YHWH** has not sent him, and [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] dies the same year. Of the father, we know only the name.
 
 ## See also
 
-Son: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]].
+Son: [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, father of Yaʾăzanyāh]]
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, leader of the people under Nəḥèmyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, father of YaʾăzanYāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · עַזּוּר
 
 Several people bear this name; the number 5809 belongs to all of them.
+
+Nature : personne

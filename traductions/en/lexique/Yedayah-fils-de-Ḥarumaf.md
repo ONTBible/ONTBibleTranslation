@@ -1,4 +1,4 @@
-# Yədāyāh, son of Ḥăřūmaf
+# YədāYāh, son of Ḥăřūmaf
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Yədāyāh* / יְדָיָה). The name may mean “Yāh is praised”. Yāh is a short form of **YHWH**.
+(*YədāYāh* / יְדָיָה). The name may mean “Yāh is praised”. Yāh is a short form of **YHWH**.
 
 ## The wall in front of his door
 
-Yədāyāh repairs the wall “*in front of his house*” (*Nehemiah* 3:10). He is the first on the work site of whom this is said. Others will do the same farther on, on the east side (*Nehemiah* 3:23 and 3:28-30). The man who builds in front of his own home protects his family first: if the enemy comes through there, he enters his house. Yədāyāh works between [[Refayah-fils-de-Ḥur|Řəfāyāh]], a leader of the city, and [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
+YədāYāh repairs the wall “*in front of his house*” (*Nehemiah* 3:10). He is the first on the work site of whom this is said. Others will do the same farther on, on the east side (*Nehemiah* 3:23 and 3:28-30). The man who builds in front of his own home protects his family first: if the enemy comes through there, he enters his house. YədāYāh works between [[Refayah-fils-de-Ḥur|ŘəfāYāh]], a leader of the city, and [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 ## See also
 
@@ -23,7 +23,7 @@ House: [[Ḥarumaf|Ḥăřūmaf]], the father.
 
 One other person bears it.
 
-- [[Yedayah-fils-de-Shimri|Yədāyāh, son of Shimřī]]
+- [[Yedayah-fils-de-Shimri|YədāYāh, son of Shimřī]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · יְדָיָה
 
 Several people bear this name; the number 3042 belongs to all of them.
+
+Nature : personne

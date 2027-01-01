@@ -40,3 +40,5 @@ Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèm�
 8038 · שֶׁמְאֵבֶר
 
 Este nombre se lee en *Génesis* 14:2.
+
+Nature : personne

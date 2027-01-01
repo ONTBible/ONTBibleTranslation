@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁבָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 7614 gehört ihnen allen.
+
+Nature : personne · peuple

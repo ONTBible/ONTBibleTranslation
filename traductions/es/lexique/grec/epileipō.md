@@ -8,7 +8,7 @@
 
 Las lluvias ya no llegan, y los ríos bajan. Se va la esperanza, y los hombres se quedan sin nada. El griego dice entonces que la lluvia o la esperanza los (*epileipō* / ἐπιλείπω): ==a alguien le falta algo==. *Leipō*, dentro de este verbo, es «dejar».
 
-La carta a los Hebreos lo dice del tiempo. Acaba de contar varias vidas de confianza, y quedan demasiadas: «*porque me* epileipsei *el tiempo si cuento de* [[Gidʿon|Gidʿōn]], *de* [[Baraq|Bāřāq]], *de* [[Shimshon|Shimshōn]], *de* [[Yiftaḥ|Yiftāḥ]], *de* [[Dawid|Dāwid]] *y de* [[Shemuʾel|Shəmūʾél]], *y de los* **nəvīʾīm**» (*Hebreos* 11:32).
+La carta a los Hebreos lo dice del tiempo. Acaba de contar varias vidas de confianza, y quedan demasiadas: «*porque me* epileipsei *el tiempo si cuento de* [[Gidʿon|Gidʿōn]], *de* [[Baraq|Bāřāq]], *de* [[Shimshon|Shimshōn]], *de* [[Yiftaḥ|Yiftāḥ]], *de* [[Dawid|Dāwid]] *y de* [[Shemuʾel|ShəmūʾÉl]], *y de los* **nəvīʾīm**» (*Hebreos* 11:32).
 
 ## Cómo lo sabemos
 

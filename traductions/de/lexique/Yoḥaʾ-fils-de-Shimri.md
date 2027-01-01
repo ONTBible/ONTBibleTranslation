@@ -13,7 +13,7 @@
 
 ## Der Tītsī
 
-Yoḥāʾ kommt als zweiter, nach seinem Bruder [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. Er ist also wohl der jüngere der beiden. An seinen Namen hängt der Vers den Beinamen der Familie: „*der Tītsī*“ (*1. Chronik* 11:45).
+Yoḥāʾ kommt als zweiter, nach seinem Bruder [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]. Er ist also wohl der jüngere der beiden. An seinen Namen hängt der Vers den Beinamen der Familie: „*der Tītsī*“ (*1. Chronik* 11:45).
 
 Tītsī bezeichnet einen Ort oder eine Sippe. Man liest das Wort nur einmal, und man kann es auf keiner Karte einordnen. Brüder, die gemeinsam aufbrechen, um sich [[Dawid|Dāwid]] anzuschließen, gibt es in dieser Liste mehrere: Auch in den Krieg zog man als Familie.
 
@@ -21,7 +21,7 @@ Tītsī bezeichnet einen Ort oder eine Sippe. Man liest das Wort nur einmal, und
 
 Das Haus: [[Shimri-pere-de-Yediʿaʾel|Shimřī]], der Vater.
 
-Der Bruder: [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]].
+Der Bruder: [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יֹחָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 3109 gehört ihnen allen.
+
+Nature : personne

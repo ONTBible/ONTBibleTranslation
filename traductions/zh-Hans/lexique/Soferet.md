@@ -26,3 +26,5 @@ Sōfèřèth（索¯斐咧思）是一个家族的祖先，这家列在“[[Shel
 ## Source
 
 5618 · סוֹפֶרֶת
+
+Nature : personne

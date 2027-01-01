@@ -30,7 +30,7 @@ Das Hebräische darunter ist zuerst (*sīm* / שִׂים | *tithēmi* / τίθη
 
 ==Wer jemanden an einen Platz stellt, gibt ihm seinen Rang.== [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert das Versprechen an [[ʾAvraham|ʾAvřāhām]]: „*Zum Vater vieler* **gōyim** tetheika *ich dich*“ (*Römer* 4:17). Im Hebräischen steht in *Genesis* 17:5 dafür *nāthān*, „ich habe dich gegeben“, als Vater.
 
-Sogar die Zeiten haben ihren zugewiesenen Platz. Die Jünger fragen, wann [[Yisraʾel|Yisřāʾél]] die Königsherrschaft zurückbekommt. Die Antwort spricht von den Zeitpunkten, „*die der Vater in seiner eigenen Vollmacht* etheto“ (*Apostelgeschichte* 1:7).
+Sogar die Zeiten haben ihren zugewiesenen Platz. Die Jünger fragen, wann [[Yisraʾel|YisřāʾÉl]] die Königsherrschaft zurückbekommt. Die Antwort spricht von den Zeitpunkten, „*die der Vater in seiner eigenen Vollmacht* etheto“ (*Apostelgeschichte* 1:7).
 
 ## Woher wir das wissen
 

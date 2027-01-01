@@ -30,7 +30,7 @@ El hebreo tiene también una palabra para «señor», (*ʾādōn* / אָדוֹן
 
 [[Toma]] tiene delante al que volvió de la muerte, y le dice: «*Mi* kurios *y mi* **ʾĔlohīm**» (*Juan* 20:28). [[Shaʾul-de-Tarsos|Shāʾūl]] habla de «*muchos* kurioi», y luego añade: para nosotros, «*un solo* kurios, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *el Ungido*» (*1 Corintios* 8:5 y 8:6).
 
-En una misma página a los romanos, hay que decir con la boca que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es *kurios* (*Romanos* 10:9); y todo el que invoque «*el* **shém** *del* kuriou» será librado (*Romanos* 10:13). Esta segunda frase viene de [[Yoʾel|Yōʾél]], donde el hebreo lleva **YHWH** (*Joel* 3:5 (2:32)).
+En una misma página a los romanos, hay que decir con la boca que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es *kurios* (*Romanos* 10:9); y todo el que invoque «*el* **shém** *del* kuriou» será librado (*Romanos* 10:13). Esta segunda frase viene de [[Yoʾel|YōʾÉl]], donde el hebreo lleva **YHWH** (*Joel* 3:5 (2:32)).
 
 ## Cómo lo sabemos
 

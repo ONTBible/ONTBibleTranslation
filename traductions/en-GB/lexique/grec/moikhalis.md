@@ -13,7 +13,7 @@
 
 ### A whole generation
 
-Some scribes and some [[Farisaioi|Pəřūshīm]] ask for a sign. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*An evil and* moikhalis *generation demands a sign*” (*Matthew* 12:39). He is not talking about their marriages. In the **nəvīʾīm**, the people are bound to **YHWH** ==like a wife to her husband==, and running after other **ʾĕlohīm** is cheating on him. [[Hosheaʿ|Hōshéaʿ]] is ordered to love an adulterous woman, “*as* **YHWH** *loves the sons of* [[Yisraʾel|Yisřāʾél]], *while they turn to other* **ʾĕlohīm**” (*Hosea* 3:1).
+Some scribes and some [[Farisaioi|Pəřūshīm]] ask for a sign. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*An evil and* moikhalis *generation demands a sign*” (*Matthew* 12:39). He is not talking about their marriages. In the **nəvīʾīm**, the people are bound to **YHWH** ==like a wife to her husband==, and running after other **ʾĕlohīm** is cheating on him. [[Hosheaʿ|Hōshéaʿ]] is ordered to love an adulterous woman, “*as* **YHWH** *loves the sons of* [[Yisraʾel|YisřāʾÉl]], *while they turn to other* **ʾĕlohīm**” (*Hosea* 3:1).
 
 The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] speaks the same language. “Moikhalides, *do you not know that friendship with the world is hostility towards* **ʾĔlohīm**?” (*James* 4:4). The feminine is surprising, since the letter speaks to the whole community; the image of the unfaithful wife explains it.
 

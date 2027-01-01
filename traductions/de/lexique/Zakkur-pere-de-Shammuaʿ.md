@@ -30,9 +30,9 @@ Sieben weitere Personen tragen ihn.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī, der die Verpflichtung besiegelt]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, Sohn von ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, Sohn von ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von ḤammūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Sieben weitere Personen tragen ihn.
 — · זַכּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2139 gehört ihnen allen.
+
+Nature : personne

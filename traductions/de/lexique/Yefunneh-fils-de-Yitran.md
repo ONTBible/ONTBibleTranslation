@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · יְפֻנֶּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3312 gehört ihnen allen.
+
+Nature : personne

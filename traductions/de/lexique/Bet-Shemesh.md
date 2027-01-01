@@ -29,7 +29,7 @@ Dann schlägt **YHWH** Männer aus der Stadt, weil sie die Lade angesehen haben 
 
 ## Zwei Könige von Angesicht zu Angesicht
 
-Später fordert [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], König von [[Yehudah|Yəhūdāh]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] heraus, den König von [[Yisraʾel|Yisřāʾél]]. Hier treffen sie aufeinander. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] verliert die Schlacht und wird gefangen, und der Sieger zieht weiter und reißt eine Bresche in die Mauer von [[Yerushalayim|Yəřūshālayim]] (*2. Könige* 14:11-13).
+Später fordert [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], König von [[Yehudah|Yəhūdāh]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] heraus, den König von [[Yisraʾel|YisřāʾÉl]]. Hier treffen sie aufeinander. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]] verliert die Schlacht und wird gefangen, und der Sieger zieht weiter und reißt eine Bresche in die Mauer von [[Yerushalayim|Yəřūshālayim]] (*2. Könige* 14:11-13).
 
 Unter König [[ʾAḥaz|ʾĀḥāz]] nehmen die [[Pelishtim|Pəlishtīm]] die Stadt ein (*2. Chronik* 28:18).
 
@@ -41,7 +41,7 @@ Im Hügelland, etwa dreißig Kilometer westlich von [[Yerushalayim|Yəřūshāla
 
 - Eine im Anteil von [[Naftali|Naftālī]], im Norden. Der Stamm vertreibt die Leute von [[Kenaʿan|Kənaʿan]] nicht daraus: Sie bleiben dort und müssen Zwangsarbeit leisten (*Josua* 19:38; *Richter* 1:33).
 - Eine an der Grenze von [[Yissakhar|Yissākhāř]], in der Nähe des [[Yarden|Yařdén]] (*Josua* 19:22).
-- Eine in [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|Yiřməyāhū]] kündigt an, dass ihre aufgerichteten Steine zerbrochen werden (*Jeremia* 43:13). Das ist wohl [[ʾOn-ville-de-Mitsrayim|ʾŌn]], die Stadt der Sonne.
+- Eine in [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|YiřməYāhū]] kündigt an, dass ihre aufgerichteten Steine zerbrochen werden (*Jeremia* 43:13). Das ist wohl [[ʾOn-ville-de-Mitsrayim|ʾŌn]], die Stadt der Sonne.
 
 ## Siehe auch
 
@@ -57,3 +57,5 @@ Das Feld, auf dem der Wagen stehen bleibt: [[Yehoshuaʿ-de-Bet-Shemesh|Yəhōshu
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

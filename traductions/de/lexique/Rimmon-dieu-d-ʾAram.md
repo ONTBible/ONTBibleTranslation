@@ -35,3 +35,5 @@ Der bittet: [[Naʿaman|Naʿămān]]. Der antwortet: [[ʾElishaʿ|ʾĔlīshāʿ]]
 ## Source
 
 7417 a · רִמּוֹן
+
+Nature : dieu

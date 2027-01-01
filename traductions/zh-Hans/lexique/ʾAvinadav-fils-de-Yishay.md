@@ -13,7 +13,7 @@
 
 ## 第二个走过来的
 
-[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）来到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），要在 [[Yishai|Yishay]]（易沙伊）的儿子中间找出将来的 **mèlèkh**（麦列赫）。长子刚刚落选。[[Yishai|Yishay]]（易沙伊）就叫来 ʾĂvīnādāv（阿˘维¯纳¯达¯弗），让他从 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）面前走过。“*这一个，**YHWH** 也没有选中*”（*撒母耳记上* 16:8）。轮到下一个兄弟时，这句话还要再说一遍。
+[[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）来到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），要在 [[Yishai|Yishay]]（易沙伊）的儿子中间找出将来的 **mèlèkh**（麦列赫）。长子刚刚落选。[[Yishai|Yishay]]（易沙伊）就叫来 ʾĂvīnādāv（阿˘维¯纳¯达¯弗），让他从 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）面前走过。“*这一个，**YHWH** 也没有选中*”（*撒母耳记上* 16:8）。轮到下一个兄弟时，这句话还要再说一遍。
 
 ## Shāʾūl（沙¯乌¯勒）的士兵
 
@@ -25,7 +25,7 @@
 
 家人：父亲 [[Yishai|Yishay]]（易沙伊）。
 
-兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）。
 
 ## 同名的人
 
@@ -46,3 +46,5 @@
 — · אֲבִינָדָב
 
 叫这个名字的不止一个人；编号 41 是他们共用的。
+
+Nature : personne

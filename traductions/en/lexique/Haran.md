@@ -69,3 +69,5 @@ One other person bears it.
 — · הָרָן
 
 Several people bear this name; the number 2039 belongs to all of them.
+
+Nature : personne

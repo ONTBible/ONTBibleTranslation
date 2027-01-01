@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · קִישׁ
 
 Varias personas llevan este nombre; el número 7027 es el de todas ellas.
+
+Nature : personne

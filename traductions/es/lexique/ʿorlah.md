@@ -36,7 +36,7 @@ Una boca, un oído, un **lév**: ==está ahí, entero, y todavía no hace lo suy
 
 La palabra puede herir. Los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dicen que darle su hermana a un hombre que tiene su ==**ʿořlāh**== sería para ellos «*una vergüenza*» (*Génesis* 34:14). Y [[Dawid|Dāwid]], hablando de [[Golyat|Golyāth]], dice: «*ese [[Pelishtim|Pəlishtī]], ese* **ʿāřél**» (*1 Samuel* 17:26). ==Es una frontera entre pueblos, y se nota.==
 
-Pero [[Yirmeyahu|Yiřməyāhū]] vuelve el insulto contra los suyos. Nombra a [[Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] y [[Moʾav|Mōʾāv]], todos en la misma frase, y concluye: «*toda la casa de [[Yisraʾel|Yisřāʾél]] es **ʿāřél** de* **lév**» (*Jeremías* 9:25 (9:26)). Llevar la señal en la carne no basta. ==Falta la marca de más adentro, allí donde uno decide.==
+Pero [[Yirmeyahu|YiřməYāhū]] vuelve el insulto contra los suyos. Nombra a [[Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] y [[Moʾav|Mōʾāv]], todos en la misma frase, y concluye: «*toda la casa de [[Yisraʾel|YisřāʾÉl]] es **ʿāřél** de* **lév**» (*Jeremías* 9:25 (9:26)). Llevar la señal en la carne no basta. ==Falta la marca de más adentro, allí donde uno decide.==
 
 ## Cómo lo sabemos
 

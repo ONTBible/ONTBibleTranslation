@@ -1,4 +1,4 @@
-# ʿÉlām（ʿエーラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
+# ʿÉlām（ʿエーラ゚ーㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -23,7 +23,7 @@
 
 - [[ʿElam|ʿÉlām]]（ʿエーラ゚ーㇺ）
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（ʿエーラ゚ーㇺ）、最初に帰還した一族の先祖]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（ʿエーラ゚ーㇺ）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（ʿエーラ゚ーㇺ）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām（ʿエーラ゚ーㇺ）、Shāshāq（シャーシャーʿㇰ）の息子]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（ʿエーラ゚ーㇺ）、城壁の祝いにいた人]]
 
@@ -39,3 +39,5 @@
 — · עֵילָם
 
 この名を持つ人は何人もいます。5867番は、その全員に共通の番号です。
+
+Nature : personne

@@ -40,3 +40,5 @@ Celui qui a donné l'ordre : [[Koresh|Kōřèsh]]. Celui qui le fait chercher : 
 307 · אַחְמְתָא
 
 Langue : araméen
+
+Nature : lieu

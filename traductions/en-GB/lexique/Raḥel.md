@@ -25,13 +25,13 @@
 
 ### The tomb, located twice
 
-The text places it on the road to [[ʾEfratah|ʾÈfřāth]], “*which is [[Beit-Leḥem|Béth Lèḥèm]]*” (*Genesis* 35:19; 48:7). *1 Samuel* 10:2 places it “*in the territory of [[Binyāmin]]*”, at [[Tseltsaḥ|Tsèltsaḥ]]. ==The text gives both==, and each has its support. For the south, there are these two verses of *Genesis*, which name the town. For the north, there is [[Yirmeyahu|Yiřməyāhū]], who hears Řāḥél weeping at [[Ramah|Řāmāh]] (*Jeremiah* 31:15); and [[Ramah|Řāmāh]] is a town of [[Binyamin|Binyāmin]] (*Joshua* 18:25).
+The text places it on the road to [[ʾEfratah|ʾÈfřāth]], “*which is [[Beit-Leḥem|Béth Lèḥèm]]*” (*Genesis* 35:19; 48:7). *1 Samuel* 10:2 places it “*in the territory of [[Binyāmin]]*”, at [[Tseltsaḥ|Tsèltsaḥ]]. ==The text gives both==, and each has its support. For the south, there are these two verses of *Genesis*, which name the town. For the north, there is [[Yirmeyahu|YiřməYāhū]], who hears Řāḥél weeping at [[Ramah|Řāmāh]] (*Jeremiah* 31:15); and [[Ramah|Řāmāh]] is a town of [[Binyamin|Binyāmin]] (*Joshua* 18:25).
 
 ## The one who weeps for her sons
 
-Centuries later, when the sons are led away into exile, [[Yirmeyahu|Yiřməyāhū]] still hears her: “*a voice is heard at [[Ramah|Řāmāh]] ... Řāḥél weeps over her sons, she refuses to be comforted, for they are no more*” (*Jeremiah* 31:15). *Matthew* 2:18 takes up the verse at [[Beit-Leḥem|Béth Lèḥèm]].
+Centuries later, when the sons are led away into exile, [[Yirmeyahu|YiřməYāhū]] still hears her: “*a voice is heard at [[Ramah|Řāmāh]] ... Řāḥél weeps over her sons, she refuses to be comforted, for they are no more*” (*Jeremiah* 31:15). *Matthew* 2:18 takes up the verse at [[Beit-Leḥem|Béth Lèḥèm]].
 
-And when, at the gate of [[Beit-Leḥem|Béth Lèḥèm]], the elders make their wish for the house of [[Boʿaz]] and [[Rut|Řūth]], they name the two sisters together: “*like Řāḥél and like [[Leʾah|Léʾāh]], who both built the house of [[Yisřāʾél]]*” (*Ruth* 4:11).
+And when, at the gate of [[Beit-Leḥem|Béth Lèḥèm]], the elders make their wish for the house of [[Boʿaz]] and [[Rut|Řūth]], they name the two sisters together: “*like Řāḥél and like [[Leʾah|Léʾāh]], who both built the house of [[YisřāʾÉl]]*” (*Ruth* 4:11).
 
 ## In Greek
 
@@ -59,3 +59,5 @@ The verb of those who shear the ewes: **gāzaz**.
 
 7354 · רָחֵל
 G4478 · Ῥαχήλ
+
+Nature : personne

@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · אֵהוּד
 
 Varias personas llevan este nombre; el número 164 es el de todas ellas.
+
+Nature : personne

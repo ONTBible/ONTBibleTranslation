@@ -54,3 +54,5 @@ Otras dos personas lo llevan.
 — · עֵר
 
 Varias personas llevan este nombre; el número 6147 es el de todas ellas.
+
+Nature : personne

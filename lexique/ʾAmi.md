@@ -23,3 +23,5 @@ La famille de ʾĀmī descend des serviteurs du roi [[Shelomoh|Shəlomoh]]. Elle
 ## Source
 
 532 · אָמִי
+
+Nature : personne

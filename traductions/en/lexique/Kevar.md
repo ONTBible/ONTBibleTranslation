@@ -16,13 +16,13 @@
 
 It is ==there that the **shāmayim** open==.
 
-“*I was among the exiles, on the bank of the river Kəvāř; the* **shāmayim** *opened, and I saw visions of* **ʾĔlohīm**” (*Ezekiel* 1:1). The **dāvāř** of **YHWH** comes to [[Yeḥezqeʾl|Yəḥèzqéʾl]], son of [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], the **kohén** — the sentence can give the title to the father as well as to the son —, and ==the hand of **YHWH** was upon him, there== (*Ezekiel* 1:3).
+“*I was among the exiles, on the bank of the river Kəvāř; the* **shāmayim** *opened, and I saw visions of* **ʾĔlohīm**” (*Ezekiel* 1:1). The **dāvāř** of **YHWH** comes to [[Yeḥezqeʾl|YəḥèzqÉʾl]], son of [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], the **kohén** — the sentence can give the title to the father as well as to the son —, and ==the hand of **YHWH** was upon him, there== (*Ezekiel* 1:3).
 
 We have to take the measure of where we are. A man from a family of **kohănīm**, with no house to serve in, far from [[Yerushalayim|Yəřūshālayim]], in a flat country, beside a canal, among deported people. ==And it is there, outside the land, that the **kāvōd** shows itself== — the living ones with four faces, the wheels, the throne above the vault.
 
 ### The place that becomes a measure
 
-After this vision, Kəvāř never leaves the book. It becomes ==the point of comparison== for everything [[Yeḥezqeʾl|Yəḥèzqéʾl]] will see afterward. In the plain, he sees the **kāvōd** “*like the* **kāvōd** *that I had seen at the river Kəvāř*” (*Ezekiel* 3:23). Carried in a vision into the house of [[Yerushalayim|Yəřūshālayim]], he recognizes the **kəřuvīm** there: “*it is the living one that I had seen at the river Kəvāř*” (*Ezekiel* 10:15, 20, 22). And when the **kāvōd** comes back to the rebuilt house, ==the vision is still “*like the one I had seen at the river Kəvāř*”== (*Ezekiel* 43:3).
+After this vision, Kəvāř never leaves the book. It becomes ==the point of comparison== for everything [[Yeḥezqeʾl|YəḥèzqÉʾl]] will see afterward. In the plain, he sees the **kāvōd** “*like the* **kāvōd** *that I had seen at the river Kəvāř*” (*Ezekiel* 3:23). Carried in a vision into the house of [[Yerushalayim|Yəřūshālayim]], he recognizes the **kəřuvīm** there: “*it is the living one that I had seen at the river Kəvāř*” (*Ezekiel* 10:15, 20, 22). And when the **kāvōd** comes back to the rebuilt house, ==the vision is still “*like the one I had seen at the river Kəvāř*”== (*Ezekiel* 43:3).
 
 The place of exile has become the standard: ==the house is measured by what was seen beside a canal==.
 
@@ -30,11 +30,11 @@ The place of exile has become the standard: ==the house is measured by what was 
 
 The exiles live on the Kəvāř, at a place the text calls [[Tel-ʾAviv|Tél ʾĀvīv]] (*Ezekiel* 3:15). A *tél* is a hill made of the ruins of an ancient town; *ʾāvīv*, in Hebrew, is the ear of barley while it is still tender. The name is often compared with an Akkadian expression, *til abūbi*, ==“the hill of the flood”==: a heap of ruins, such as the flood might have left behind. The kings of [[ʾAssur|ʾAshshūř]] use it for the towns they have leveled. The comparison is possible, not proven.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] stays there ==seven days, sitting among them, struck dumb==.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] stays there ==seven days, sitting among them, struck dumb==.
 
 ## See also
 
-The one who sees there: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. The land: [[Bāvèl]], the [[Kasdīm]]. What shows itself there: **kāvōd**, **kəřūv**, **mèřkāvāh**.
+The one who sees there: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. The land: [[Bāvèl]], the [[Kasdīm]]. What shows itself there: **kāvōd**, **kəřūv**, **mèřkāvāh**.
 
 Not to be confused: in *Ecclesiastes*, the same letters, כְּבָר, make an adverb — ==“already”==. Another word, with no connection to the river.
 
@@ -48,3 +48,5 @@ Not to be confused: in *Ecclesiastes*, the same letters, כְּבָר, make an a
 ## Source
 
 3529 · כְּבָר
+
+Nature : lieu

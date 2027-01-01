@@ -15,21 +15,21 @@
 
 ## Il prend les villes
 
-Sanḥéřīv est **mèlèkh** d'[[ʾAssur|ʾAshshūř]], la grande puissance du temps. Sa ville est [[Ninweh|Nīnəwéh]]. La quatorzième année de [[Ḥizqiyyahu|Ḥizqiyyāhū]], il monte contre les villes fortes de [[Yehudah|Yəhūdāh]] et s'en empare (*2 Rois* 18:13).
+Sanḥéřīv est **mèlèkh** d'[[ʾAssur|ʾAshshūř]], la grande puissance du temps. Sa ville est [[Ninweh|Nīnəwéh]]. La quatorzième année de [[Ḥizqiyyahu|ḤizqiYYāhū]], il monte contre les villes fortes de [[Yehudah|Yəhūdāh]] et s'en empare (*2 Rois* 18:13).
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] lui fait dire : « *Ce que tu m'imposeras, je le porterai* » (*2 Rois* 18:14). Sanḥéřīv réclame trois cents kikkař d'argent et trente d'or. Le kikkař est la plus grosse unité de poids. Pour payer, [[Ḥizqiyyahu|Ḥizqiyyāhū]] vide les trésors et arrache le métal des portes du temple.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] lui fait dire : « *Ce que tu m'imposeras, je le porterai* » (*2 Rois* 18:14). Sanḥéřīv réclame trois cents kikkař d'argent et trente d'or. Le kikkař est la plus grosse unité de poids. Pour payer, [[Ḥizqiyyahu|ḤizqiYYāhū]] vide les trésors et arrache le métal des portes du temple.
 
 ## Il écrit une lettre
 
 L'argent est versé. Sanḥéřīv envoie quand même une armée devant [[Yerushalayim|Yəřūshālayim]]. Lui reste devant une autre ville, [[Lakhish|Lākhīsh]], avec le gros de ses forces (*2 Chroniques* 32:9). Ses hommes crient au peuple de ne pas compter sur **YHWH** : aucun dieu des autres pays n'a su arrêter [[ʾAssur|ʾAshshūř]].
 
-Puis il apprend que [[Tirhaqah|Tiřhāqāh]], **mèlèkh** de [[Koush|Kūsh]], marche contre lui. Il fait porter une lettre à [[Ḥizqiyyahu|Ḥizqiyyāhū]] : « *Que ton **ʾĔlohīm**, en qui tu te confies, ne te trompe pas* » (*2 Rois* 19:10).
+Puis il apprend que [[Tirhaqah|Tiřhāqāh]], **mèlèkh** de [[Koush|Kūsh]], marche contre lui. Il fait porter une lettre à [[Ḥizqiyyahu|ḤizqiYYāhū]] : « *Que ton **ʾĔlohīm**, en qui tu te confies, ne te trompe pas* » (*2 Rois* 19:10).
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] monte au temple et déplie la lettre devant **YHWH**. « *Écoute les paroles de Sanḥéřīv* », lui demande-t-il (*2 Rois* 19:16).
+[[Ḥizqiyyahu|ḤizqiYYāhū]] monte au temple et déplie la lettre devant **YHWH**. « *Écoute les paroles de Sanḥéřīv* », lui demande-t-il (*2 Rois* 19:16).
 
 ## Il rentre chez lui
 
-La réponse arrive par [[Yeshaʿyahu|Yəshaʿyāhū]]. **YHWH** parle à Sanḥéřīv comme à une bête qu'on mène : « *Je mettrai mon crochet à ton nez* », et tu repartiras par le chemin d'où tu es venu (*2 Rois* 19:28). Il n'entrera pas dans la ville. Il n'y tirera pas une flèche.
+La réponse arrive par [[Yeshaʿyahu|YəshaʿYāhū]]. **YHWH** parle à Sanḥéřīv comme à une bête qu'on mène : « *Je mettrai mon crochet à ton nez* », et tu repartiras par le chemin d'où tu es venu (*2 Rois* 19:28). Il n'entrera pas dans la ville. Il n'y tirera pas une flèche.
 
 La même nuit, le **malʾākh** de **YHWH**, son envoyé, frappe le camp d'[[ʾAssur|ʾAshshūř]]. ==Au matin, cent quatre-vingt-cinq mille hommes sont morts== (*2 Rois* 19:35). Sanḥéřīv lève le camp et retourne habiter à [[Ninweh|Nīnəwéh]].
 
@@ -51,3 +51,5 @@ Ses enfants : [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]], [[Sarʾetse
 ## Source
 
 5576 · סַנְחֵרִיב
+
+Nature : personne

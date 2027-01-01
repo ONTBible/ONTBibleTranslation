@@ -1,4 +1,4 @@
-# ʿAvdəʾél
+# ʿAvdəʾÉl
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*ʿAvdəʾél* / עַבְדְּאֵל) means “servant of **ʾÉl**”.
+(*ʿAvdəʾÉl* / עַבְדְּאֵל) means “servant of **ʾÉl**”.
 
 ## The father of a man sent to make an arrest
 
-The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has just burned the scroll of [[Yirmeyahu|Yiřməyāhū]]. Now he wants the men who wrote it. He gives the order to three men, and the third is [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], “*son of ʿAvdəʾél*” (*Jeremiah* 36:26).
+The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has just burned the scroll of [[Yirmeyahu|YiřməYāhū]]. Now he wants the men who wrote it. He gives the order to three men, and the third is [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū]], “*son of ʿAvdəʾÉl*” (*Jeremiah* 36:26).
 
-ʿAvdəʾél is named only there. No other man has this name in the Hebrew books.
+ʿAvdəʾÉl is named only there. No other man has this name in the Hebrew books.
 
 ## See also
 
-Son: [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
+Son: [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Son: [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
 ## Source
 
 5655 · עַבְדְּאֵל
+
+Nature : personne

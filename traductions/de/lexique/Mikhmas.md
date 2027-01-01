@@ -24,7 +24,7 @@ Zwischen den beiden Lagern liegt eine Schlucht. Zwei Felszacken säumen sie. Jed
 
 ## Später
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] sieht einen Eroberer nach [[Yerushalayim|Yəřūshālayim]] herabziehen, Dorf um Dorf. In Mikhmās lässt er sein Gepäck zurück (*Jesaja* 10:28). Nach dem Exil kehren 122 Männer aus Mikhmās von [[Bavel|Bāvèl]] zurück (*Esra* 2:27).
+[[Yeshaʿyahu|YəshaʿYāhū]] sieht einen Eroberer nach [[Yerushalayim|Yəřūshālayim]] herabziehen, Dorf um Dorf. In Mikhmās lässt er sein Gepäck zurück (*Jesaja* 10:28). Nach dem Exil kehren 122 Männer aus Mikhmās von [[Bavel|Bāvèl]] zurück (*Esra* 2:27).
 
 ## Wo es liegt
 
@@ -44,3 +44,5 @@ Die Menschen der Erzählung: [[Yehonatan|Yōnāthān]], [[Shaʾul-fils-de-Qish|S
 ## Source
 
 4363 · מִכְמָשׂ
+
+Nature : lieu

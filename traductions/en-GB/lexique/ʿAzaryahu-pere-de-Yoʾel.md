@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, father of Yōʾél
+# ʿĂzařYāhū, father of YōʾÉl
 
 ## Pronunciation
 
@@ -11,28 +11,28 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Two ʿĂzařyāhūs a few words apart
 
-This one is the father of [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], a man of [[Lewi|Léwī]] from the branch of [[Qehat|Qəhāth]]. [[ʿAzaryahu-fils-de-Yehallelʾel|The other]] is from the branch of [[Merari|Məřāřī]], and he takes part in the work himself (*2 Chronicles* 29:12). Of the first, the verse says only that he is the father. His son goes into the Temple with thirteen other men to take out of it everything that has no place there.
+This one is the father of [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]], a man of [[Lewi|Léwī]] from the branch of [[Qehat|Qəhāth]]. [[ʿAzaryahu-fils-de-Yehallelʾel|The other]] is from the branch of [[Merari|Məřāřī]], and he takes part in the work himself (*2 Chronicles* 29:12). Of the first, the verse says only that he is the father. His son goes into the Temple with thirteen other men to take out of it everything that has no place there.
 
 ## See also
 
-Son: [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]].
+Son: [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]].
 
 ## The same name
 
 Eight other people bear it.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, son of Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, son of Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, son of Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, son of Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, son of ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, son of ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, head kohén under ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, head kohén under Ḥizqiyyāhū]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, son of Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, son of YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, son of Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, son of Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, son of ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, son of ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, head kohén under ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, head kohén under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Eight other people bear it.
 — · עֲזַרְיָהוּ
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

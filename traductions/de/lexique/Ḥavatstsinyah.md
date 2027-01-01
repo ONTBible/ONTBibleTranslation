@@ -19,11 +19,11 @@
 
 Ḥăvatstsinyāh gehört zur Sippe der [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Sie stammen von [[Rekhav-pere-de-Yehonadav|Řékhāv]] ab, und ihr Vorfahr [[Yehonadav|Yōnādāv]] hat ihnen eine Regel hinterlassen: kein Wein, keine Häuser, keine Felder und keine Weinberge. Sie wohnen in Zelten.
 
-Das Heer von [[Bavel|Bāvèl]] hat sie gezwungen, in [[Yerushalayim|Yəřūshālayim]] Zuflucht zu suchen. Sein Enkel [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] ist da der Mann, den [[Yirmeyahu|Yiřməyāhū]] holen geht, mit der ganzen Familie (*Jeremia* 35:3).
+Das Heer von [[Bavel|Bāvèl]] hat sie gezwungen, in [[Yerushalayim|Yəřūshālayim]] Zuflucht zu suchen. Sein Enkel [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] ist da der Mann, den [[Yirmeyahu|YiřməYāhū]] holen geht, mit der ganzen Familie (*Jeremia* 35:3).
 
 ## Siehe auch
 
-Der Sohn: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]].
+Der Sohn: [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Der Sohn: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]].
 ## Source
 
 2262 · חֲבַצִּנְיָה
+
+Nature : personne

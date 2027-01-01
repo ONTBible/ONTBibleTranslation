@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay de la tribu de Shimʿōn
+# ʾÈlYōʿénay de la tribu de Shimʿōn
 
 ## Prononciation
 
@@ -9,23 +9,23 @@
 
 ## Le **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). Le nom est une petite phrase : « vers **YHWH** sont mes yeux ». *Yō*, au milieu, est une forme courte de **YHWH**.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי). Le nom est une petite phrase : « vers **YHWH** sont mes yeux ». *Yō*, au milieu, est une forme courte de **YHWH**.
 
 ## Des bergers à l'étroit
 
-ʾÈlyōʿénay ouvre une ligne de sept noms, dans la liste des chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:36). Ces hommes vivent de leurs troupeaux, dans le midi du pays.
+ʾÈlYōʿénay ouvre une ligne de sept noms, dans la liste des chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:36). Ces hommes vivent de leurs troupeaux, dans le midi du pays.
 
-Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlYōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay de la famille de Zattūʾ]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, fils de Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, fils de Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, joueur de trompette à la fête]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén de la famille de Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay de la famille de Zattūʾ]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, fils de Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, fils de NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, joueur de trompette à la fête]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén de la famille de Pashḥūř]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Cinq autres personnes le portent.
 — · אֶלְיוֹעֵינַי
 
 Plusieurs personnes portent ce nom ; le numéro 454 est le leur à toutes.
+
+Nature : personne

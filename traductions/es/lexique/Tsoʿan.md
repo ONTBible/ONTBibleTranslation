@@ -22,7 +22,7 @@ Sirve para decir la edad de otra ciudad: «[[Ḥevron|Ḥèvřōn]] *fue edifica
 
 Un salmo sitúa allí los prodigios de la salida de [[Mitsrayim|Mitsřayim]]. **YHWH** los hizo «*en el país de [[Mitsrayim|Mitsřayim]], en el campo de Tsoʿan*» (*Salmos* 78:12).
 
-Para *Isaías*, es la ciudad de los malos consejos: «*Los **sāřīm** de Tsoʿan no son más que necios*» (*Isaías* 19:11). Los **sāřīm** son los hombres con un cargo. [[Yeḥezqeʾl|Yəḥèzqéʾl]] anuncia que arderá (*Ezequiel* 30:14).
+Para *Isaías*, es la ciudad de los malos consejos: «*Los **sāřīm** de Tsoʿan no son más que necios*» (*Isaías* 19:11). Los **sāřīm** son los hombres con un cargo. [[Yeḥezqeʾl|YəḥèzqÉʾl]] anuncia que arderá (*Ezequiel* 30:14).
 
 ## Ver también
 
@@ -42,3 +42,5 @@ El rey a quien aconsejan sus **sāřīm**, probablemente: [[Parʿoh-au-temps-de-
 ## Source
 
 6814 · צֹעַן
+
+Nature : lieu

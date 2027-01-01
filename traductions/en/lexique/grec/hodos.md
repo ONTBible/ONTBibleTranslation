@@ -23,7 +23,7 @@ Greek already knew the image: there, a *hodos* can be a way of doing things, a m
 
 ### Preparing someone's road
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] answers with the words of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*I am the voice of one crying out in the wilderness: make straight the* hodon *of* **YHWH**” (*John* 1:23). There the Hebrew has *dèřèkh*, then *məsillāh*, the highway (*Isaiah* 40:3).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] answers with the words of [[Yeshaʿyahu|YəshaʿYāhū]]: “*I am the voice of one crying out in the wilderness: make straight the* hodon *of* **YHWH**” (*John* 1:23). There the Hebrew has *dèřèkh*, then *məsillāh*, the highway (*Isaiah* 40:3).
 
 ### The Way
 

@@ -14,13 +14,13 @@ In [[Efesos]] schreit die Menge seit zwei Stunden. Ein Mann beruhigt sie und erg
 
 ### Der soféř und der shotéř
 
-Fast überall sonst ist der *grammateus* hier ein Mann aus [[Yisraʾel|Yisřāʾél]], und man übersetzt mit „Schreiber“ oder „Schriftgelehrter“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte diese Bedeutung vorbereitet. Sie verwendet das Wort an 24 von 42 verglichenen Stellen für (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), den Schreiber. Der *soféř* kann einem König dienen. Er kann auch einem Text dienen: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ist „*ein* soféř, *geübt in der* Tōřāh *von* [[Mosheh|Moshèh]]“ (*Esra* 7:6).
+Fast überall sonst ist der *grammateus* hier ein Mann aus [[Yisraʾel|YisřāʾÉl]], und man übersetzt mit „Schreiber“ oder „Schriftgelehrter“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte diese Bedeutung vorbereitet. Sie verwendet das Wort an 24 von 42 verglichenen Stellen für (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), den Schreiber. Der *soféř* kann einem König dienen. Er kann auch einem Text dienen: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ist „*ein* soféř, *geübt in der* Tōřāh *von* [[Mosheh|Moshèh]]“ (*Esra* 7:6).
 
 An elf weiteren Stellen steht im Hebräischen *shotéř*, einer, der im Volk Verantwortung trägt. Vor einer Schlacht sind es diese Männer, die zu den Leuten sprechen und den nach Hause schicken, der gerade sein Haus gebaut hat (*Deuteronomium* 20:5). ==Hinter dem griechischen Schreiber stehen also zwei hebräische Berufe.==
 
 ### Die man um Rat fragt
 
-[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] will wissen, wo der Gesalbte geboren werden soll: Er ruft die Oberhäupter der **kohănīm** und die *grammateis* des Volkes zusammen (*Matthäus* 2:4). Die Jünger führen an, was die *grammateis* über das Kommen von [[ʾEliyyahu|ʾÉliyyāhū]] sagen (*Markus* 9:11). Beim Wort „Schreiber“ denkt man an jemanden, der abschreibt. Diese Männer kennen vor allem die *Tōřāh*, und sie lehren.
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] will wissen, wo der Gesalbte geboren werden soll: Er ruft die Oberhäupter der **kohănīm** und die *grammateis* des Volkes zusammen (*Matthäus* 2:4). Die Jünger führen an, was die *grammateis* über das Kommen von [[ʾEliyyahu|ʾÉliYYāhū]] sagen (*Markus* 9:11). Beim Wort „Schreiber“ denkt man an jemanden, der abschreibt. Diese Männer kennen vor allem die *Tōřāh*, und sie lehren.
 
 Die Menge vergleicht. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lehrt „*wie einer, der Vollmacht hat, und nicht wie die* grammateis“ (*Markus* 1:22).
 

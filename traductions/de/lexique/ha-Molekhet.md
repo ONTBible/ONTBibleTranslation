@@ -34,3 +34,5 @@ Die Kinder: [[ʾIshehod|ʾĪshəhōd]], [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂv�
 ## Source
 
 4447 · הַמֹּלֶכֶת
+
+Nature : personne

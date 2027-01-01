@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'a pris pour (*bā�
 
 Il descend. **ʾĔlohīm** a envoyé son serviteur « eulogounta *vous, en détournant chacun de vos méchancetés* » (*Actes* 3:26).
 
-Il monte aussi. La bouche de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] s'ouvre, et il parle « eulogōn **ʾĔlohīm** » (*Luc* 1:64). Devant cinq pains et deux poissons, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lève les yeux vers le **shāmayim**, puis « eulogēsen, *et, ayant rompu les pains, il les donna aux disciples* » (*Matthieu* 14:19).
+Il monte aussi. La bouche de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] s'ouvre, et il parle « eulogōn **ʾĔlohīm** » (*Luc* 1:64). Devant cinq pains et deux poissons, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lève les yeux vers le **shāmayim**, puis « eulogēsen, *et, ayant rompu les pains, il les donna aux disciples* » (*Matthieu* 14:19).
 
 Il va enfin d'une personne à l'autre. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] crie à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « eulogēmenē *es-tu parmi les* **nāshīm** » (*Luc* 1:42). Et [[Shaʾul-de-Tarsos|Shāʾūl]] étend la chose à ceux qui font du mal : « eulogeite *ceux qui persécutent,* eulogeite *et ne maudissez pas* » (*Romains* 12:14).
 

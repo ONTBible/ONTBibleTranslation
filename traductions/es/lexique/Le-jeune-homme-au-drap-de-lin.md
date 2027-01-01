@@ -15,3 +15,5 @@ Es la noche en que detienen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Todos los disc
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -33,3 +33,5 @@ Am Ende wird **YHWH** zornig auf die drei Freunde. Sie haben nicht so von ihm ge
 ## Source
 
 1085 · בִּלְדַּד
+
+Nature : personne

@@ -18,7 +18,7 @@ Die Familie von Bétsāy kehrt mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bā
 
 Eine weitere Person trägt ihn.
 
-- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · בֵּצָי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1209 gehört ihnen allen.
+
+Nature : personne

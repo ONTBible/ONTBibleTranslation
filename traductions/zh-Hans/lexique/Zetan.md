@@ -29,3 +29,5 @@ Zéthān（载撒¯恩）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派
 ## Source
 
 2133 · זֵיתָן
+
+Nature : personne

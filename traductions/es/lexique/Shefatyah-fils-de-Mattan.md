@@ -1,4 +1,4 @@
-# Shəfatyāh, hijo de Mattān
+# ShəfatYāh, hijo de Mattān
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado».
+(*ShəfatYāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado».
 
 ## Cuatro hombres ante el mèlèkh
 
-Shəfatyāh es el primero de los cuatro altos responsables que oyen a [[Yirmeyahu|Yiřməyāhū]] hablar al pueblo (*Jeremías* 38:1). Según ellos, desanima a los soldados y solo busca la desgracia de la ciudad. Piden su muerte.
+ShəfatYāh es el primero de los cuatro altos responsables que oyen a [[Yirmeyahu|YiřməYāhū]] hablar al pueblo (*Jeremías* 38:1). Según ellos, desanima a los soldados y solo busca la desgracia de la ciudad. Piden su muerte.
 
-El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] les responde: «*Aquí está, en sus manos*» (*Jeremías* 38:5). No lo matan con sus propias manos: lo dejan en una cisterna sin agua, donde se hunde en el barro.
+El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] les responde: «*Aquí está, en sus manos*» (*Jeremías* 38:5). No lo matan con sus propias manos: lo dejan en una cisterna sin agua, donde se hunde en el barro.
 
 ## Ver también
 
@@ -26,11 +26,11 @@ Su casa: [[Mattan-pere-de-Shefatyah|Mattān]], su padre.
 
 Otras cinco personas lo llevan.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, antepasado de 372 hombres que volvieron]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, antepasado de servidores de Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, hijo de Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, hijo de Mahălalʾél]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, hijo de Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, antepasado de 372 hombres que volvieron]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, antepasado de servidores de Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, hijo de Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, hijo de MahălalʾÉl]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, hijo de ŘəʿūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras cinco personas lo llevan.
 — · שְׁפַטְיָה
 
 Varias personas llevan este nombre; el número 8203 es el de todas ellas.
+
+Nature : personne

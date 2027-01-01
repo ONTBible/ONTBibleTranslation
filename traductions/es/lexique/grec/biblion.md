@@ -10,7 +10,7 @@
 
 ### Una hoja, un rollo
 
-En la sinagoga le dan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el (*biblion* / βιβλίον) del **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]. Lo desenrolla y encuentra el pasaje (*Lucas* 4:17). Luego lo enrolla y lo devuelve (*Lucas* 4:20). ==No hay páginas que pasar.== El *Apocalipsis* saca de ahí una imagen: el **shāmayim** se retira «*como un* biblion *que se enrolla*» (*Apocalipsis* 6:14).
+En la sinagoga le dan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el (*biblion* / βιβλίον) del **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]. Lo desenrolla y encuentra el pasaje (*Lucas* 4:17). Luego lo enrolla y lo devuelve (*Lucas* 4:20). ==No hay páginas que pasar.== El *Apocalipsis* saca de ahí una imagen: el **shāmayim** se retira «*como un* biblion *que se enrolla*» (*Apocalipsis* 6:14).
 
 La palabra es un diminutivo de *biblos*. Designa primero un trozo de papiro, y por eso también un simple papel: una solicitud, un acta. Unos [[Farisaioi|Pəřūshīm]] preguntan por qué [[Mosheh|Moshèh]] mandó «*dar un* biblion *de despido*» a la mujer que se repudia (*Mateo* 19:7).
 

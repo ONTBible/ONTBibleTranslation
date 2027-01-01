@@ -18,7 +18,7 @@ Les rois y bâtissent. [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] travaille beaucoup
 
 ## Le quartier des serviteurs
 
-Après l'exil, quand [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] rebâtit la ville, ce sont les serviteurs du temple qui habitent là, face à la porte des Eaux (*Néhémie* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] et [[Gishpaʾ|Gishpāʾ]] sont leurs responsables (*Néhémie* 11:21). Ils vivent à deux pas de leur travail.
+Après l'exil, quand [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] rebâtit la ville, ce sont les serviteurs du temple qui habitent là, face à la porte des Eaux (*Néhémie* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] et [[Gishpaʾ|Gishpāʾ]] sont leurs responsables (*Néhémie* 11:21). Ils vivent à deux pas de leur travail.
 
 ## D'autres ʿOfèl
 
@@ -37,3 +37,5 @@ La ville : [[Yerushalayim|Yəřūshālayim]]. Ceux qui en sont responsables : [[
 ## Source
 
 6077 · עֹפֶל
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿUzziyyāhū, Vater von Yəhōnāthān
+# ʿUzziYYāhū, Vater von Yəhōnāthān
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʿUzziyyāhū* / עֻזִּיָּהוּ) bedeutet „meine Kraft ist Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ʿUzziYYāhū* / עֻזִּיָּהוּ) bedeutet „meine Kraft ist Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Vor dem König mit demselben Namen
 
-Dieser ʿUzziyyāhū wird nur als Vater genannt. Sein Sohn [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] beaufsichtigt die Vorratskammern von [[Dawid|Dāwid]] auf dem Land (*1. Chronik* 27:25). Man kennt weder seinen Stamm noch seinen Beruf. Viel später wird ein **mèlèkh** von [[Yehudah|Yəhūdāh]] denselben Namen tragen: [[ʿUzziyyahu|ʿUzziyyāhū]]. Auch er wird viel Land, viele Weinberge und viele Tiere haben (*2. Chronik* 26:10).
+Dieser ʿUzziYYāhū wird nur als Vater genannt. Sein Sohn [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] beaufsichtigt die Vorratskammern von [[Dawid|Dāwid]] auf dem Land (*1. Chronik* 27:25). Man kennt weder seinen Stamm noch seinen Beruf. Viel später wird ein **mèlèkh** von [[Yehudah|Yəhūdāh]] denselben Namen tragen: [[ʿUzziyyahu|ʿUzziYYāhū]]. Auch er wird viel Land, viele Weinberge und viele Tiere haben (*2. Chronik* 26:10).
 
 ## Siehe auch
 
@@ -25,7 +25,7 @@ Der Sohn: [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]].
 
 Eine weitere Person trägt ihn.
 
-- [[ʿUzziyyahu|ʿUzziyyāhū, Sohn von ʾĂmatsyāhū]]
+- [[ʿUzziyyahu|ʿUzziYYāhū, Sohn von ʾĂmatsYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · עֻזִּיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5818 gehört ihnen allen.
+
+Nature : personne

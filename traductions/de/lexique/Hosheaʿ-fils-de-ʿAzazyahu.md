@@ -1,4 +1,4 @@
-# Hōshéaʿ, Sohn von ʿĂzazyāhū
+# Hōshéaʿ, Sohn von ʿĂzazYāhū
 
 ## Aussprache
 
@@ -19,13 +19,13 @@ Hōshéaʿ leitet zur Zeit von [[Dawid|Dāwid]] den Stamm [[ʾEfrayim|ʾÈfřayi
 
 ## Siehe auch
 
-Das Haus: [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū]], der Vater.
+Das Haus: [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, Sohn von ʾÉlāh]]
 - [[Hosheaʿ|Hōshéaʿ, Sohn von Bəʾéřī]]
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · הוֹשֵׁעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1954 gehört ihnen allen.
+
+Nature : personne

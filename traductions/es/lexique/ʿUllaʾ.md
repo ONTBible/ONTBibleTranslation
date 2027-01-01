@@ -15,7 +15,7 @@
 
 ## Un padre que llega sin avisar
 
-La lista de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] avanza de padre a hijo. De pronto dice: «*y los hijos de ʿUllāʾ: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] y [[Ritsyaʾ|Řitsyāʾ]]*» (*1 Crónicas* 7:39). Pero nadie ha hablado todavía de ʿUllāʾ.
+La lista de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] avanza de padre a hijo. De pronto dice: «*y los hijos de ʿUllāʾ: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] y [[Ritsyaʾ|Řitsyāʾ]]*» (*1 Crónicas* 7:39). Pero nadie ha hablado todavía de ʿUllāʾ.
 
 Quizá su nombre se cayó más arriba, al copiar. Quizá sea también otra manera de escribir un nombre ya dado, por ejemplo [[Shuʿal|Shūʿāl]] (*1 Crónicas* 7:36). El texto no permite elegir.
 
@@ -23,7 +23,7 @@ El versículo siguiente habla de todos esos hombres juntos: jefes de familia, fu
 
 ## Ver también
 
-Sus hijos: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] y [[Ritsyaʾ|Řitsyāʾ]].
+Sus hijos: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] y [[Ritsyaʾ|Řitsyāʾ]].
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Sus hijos: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿa
 ## Source
 
 5925 · עֻלָּא
+
+Nature : personne

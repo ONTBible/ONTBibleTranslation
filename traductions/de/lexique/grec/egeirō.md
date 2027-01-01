@@ -21,7 +21,7 @@ Das Verb folgt der Bewegung bis zum Ende. Die Schwiegermutter von [[Kefaʾ|Shim�
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *egeirō* an 13 von 26 Stellen (*qūm* / קוּם | *egeirō* / ἐγείρω) wieder, aufstehen, aufrecht stehen. Mit diesem Verb sagt das Hebräische, dass **YHWH** für sein Volk **shofətīm** „aufstehen lässt“ (*Richter* 2:18).
 
-So spricht auch [[Shaʾul-de-Tarsos|Shāʾūl]] in einer Synagoge: **ʾĔlohīm** „ließ *ihnen* [[Dawid|Dāwid]] *als König* erstehen“ (*Apostelgeschichte* 13:22). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] singt, dass er „*uns ein Horn der Befreiung* aufgerichtet hat“ (*Lukas* 1:69).
+So spricht auch [[Shaʾul-de-Tarsos|Shāʾūl]] in einer Synagoge: **ʾĔlohīm** „ließ *ihnen* [[Dawid|Dāwid]] *als König* erstehen“ (*Apostelgeschichte* 13:22). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] singt, dass er „*uns ein Horn der Befreiung* aufgerichtet hat“ (*Lukas* 1:69).
 
 ### Die Toten aufrichten
 

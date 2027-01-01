@@ -52,3 +52,5 @@ La ciudad vecina: [[Ḥāřān]].
 
 8286 · שְׂרוּג
 G4562 · Σερούχ
+
+Nature : personne · lieu

@@ -39,3 +39,5 @@ House: [[ʾĂřām]], the father; [[Shem-fils-de-Noaḥ|Shém]], the grandfather
 ## Source
 
 2343 · חוּל
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Nəmūʾél
+# NəmūʾÉl
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Nəmūʾél* / נְמוּאֵל). No se sabe qué significa este nombre.
+(*NəmūʾÉl* / נְמוּאֵל). No se sabe qué significa este nombre.
 
 ## El hermano a quien no se ve
 
 [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de [[Reʾuven|Řəʾūvén]], tiene tres hijos. Dos de ellos, [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], son célebres: se rebelaron contra [[Mosheh|Moshèh]], y la tierra se los tragó.
 
-El relato de la rebelión no habla nunca del tercero. A Nəmūʾél se lo descubre más tarde, cuando se cuenta al pueblo en las llanuras de [[Moʾav|Mōʾāv]]. Incluso se lo nombra antes que a sus hermanos (*Números* 26:9). Nada dice que haya tomado parte en su rebelión.
+El relato de la rebelión no habla nunca del tercero. A NəmūʾÉl se lo descubre más tarde, cuando se cuenta al pueblo en las llanuras de [[Moʾav|Mōʾāv]]. Incluso se lo nombra antes que a sus hermanos (*Números* 26:9). Nada dice que haya tomado parte en su rebelión.
 
 ## Ver también
 
@@ -34,3 +34,5 @@ Sus hermanos: [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]].
 — · נְמוּאֵל
 
 El número 5241 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

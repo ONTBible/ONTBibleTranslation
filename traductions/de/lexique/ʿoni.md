@@ -10,11 +10,11 @@ Nicht zu verwechseln mit **ʿānī**: *ʿo-NI* ist die Last, *ʿa-NI* ist der Me
 
 ## An einer Quelle
 
-Eine Frau sitzt in der Wüste an einer Quelle, am Weg nach [[Shur|Shūř]]. Sie ist schwanger, und sie ist weggelaufen. [[Sarai|Sāřay]], ihre Herrin, hat sie gebeugt. Ein **malʾākh** findet sie und sagt: „*Du wirst einen Sohn gebären und seinen **shém** [[Yishmaʿeʾl|Yishmāʿéʾl]] nennen, denn **YHWH** hat deinen **ʿŏnī** gehört*“ (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Genesis* 16:11).
+Eine Frau sitzt in der Wüste an einer Quelle, am Weg nach [[Shur|Shūř]]. Sie ist schwanger, und sie ist weggelaufen. [[Sarai|Sāřay]], ihre Herrin, hat sie gebeugt. Ein **malʾākh** findet sie und sagt: „*Du wirst einen Sohn gebären und seinen **shém** [[Yishmaʿeʾl|YishmāʿÉʾl]] nennen, denn **YHWH** hat deinen **ʿŏnī** gehört*“ (*ʾèl ʿonyékh* / אֶל־עָנְיֵךְ, *Genesis* 16:11).
 
 Das Wort kommt vom Verb **ʿānāh**, beugen, das fünf Verse vorher steht. **ʿŎnī** (עֳנִי) ist ==das, worunter jemand sich biegt==: die Last, die Unterdrückung, das Elend.
 
-Achte jetzt auf das andere Verb. Einen gebeugten Rücken *sieht* man. **YHWH** aber hat ihn ==gehört==. Dabei hat der Text von keinem Schrei von [[Hagar|Hāgāř]] erzählt. In der ganzen hebräischen Bibel wird nur hier ein **ʿŏnī** *gehört*. Das Kind trägt dieses Hören in seinem Namen: [[Yishmaʿeʾl|Yishmāʿéʾl]], „**ʾÉl** hört“.
+Achte jetzt auf das andere Verb. Einen gebeugten Rücken *sieht* man. **YHWH** aber hat ihn ==gehört==. Dabei hat der Text von keinem Schrei von [[Hagar|Hāgāř]] erzählt. In der ganzen hebräischen Bibel wird nur hier ein **ʿŏnī** *gehört*. Das Kind trägt dieses Hören in seinem Namen: [[Yishmaʿeʾl|YishmāʿÉʾl]], „**ʾÉl** hört“.
 
 ## Meistens gehört er jemandem
 

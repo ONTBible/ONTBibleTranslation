@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · יָאִיר
 
 Plusieurs personnes portent ce nom ; le numéro 2971 est le leur à toutes.
+
+Nature : personne

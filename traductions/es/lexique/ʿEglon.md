@@ -13,9 +13,9 @@
 
 ## Dieciocho años de tributo
 
-ʿÈglōn es **mèlèkh**, rey, de [[Moʾav|Mōʾāv]], al oriente del mar de la Sal. [[Yisraʾel|Yisřāʾél]] vuelve a hacer lo que es **řaʿ**, malo, a los ojos de **YHWH**, y **YHWH** hace a este rey más fuerte que él. ʿÈglōn se alía con [[ʿAmmon|ʿAmmōn]] y con [[ʿAmaleq|ʿĂmāléq]]. Toma «*la ciudad de las palmeras*», cerca del [[Yarden|Yařdén]] (*Jueces* 3:13).
+ʿÈglōn es **mèlèkh**, rey, de [[Moʾav|Mōʾāv]], al oriente del mar de la Sal. [[Yisraʾel|YisřāʾÉl]] vuelve a hacer lo que es **řaʿ**, malo, a los ojos de **YHWH**, y **YHWH** hace a este rey más fuerte que él. ʿÈglōn se alía con [[ʿAmmon|ʿAmmōn]] y con [[ʿAmaleq|ʿĂmāléq]]. Toma «*la ciudad de las palmeras*», cerca del [[Yarden|Yařdén]] (*Jueces* 3:13).
 
-Durante dieciocho años, [[Yisraʾel|Yisřāʾél]] le lleva un tributo. El texto anota de paso que ʿÈglōn era un hombre muy gordo (*Jueces* 3:17).
+Durante dieciocho años, [[Yisraʾel|YisřāʾÉl]] le lleva un tributo. El texto anota de paso que ʿÈglōn era un hombre muy gordo (*Jueces* 3:17).
 
 ## La habitación fresca
 
@@ -36,3 +36,5 @@ Los sirvientes encuentran las puertas cerradas. Creen que su señor está en el 
 — · עֶגְלוֹן
 
 El número 5700 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

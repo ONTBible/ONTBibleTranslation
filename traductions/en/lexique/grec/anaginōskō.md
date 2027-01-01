@@ -15,7 +15,7 @@ A man sees signs on a scroll. He recognizes them, and the words come back. Greek
 
 ### Out loud
 
-“Read” makes us think of a silent eye. Here, reading can be heard. [[Filippos-un-des-Sept|Filippos]] runs beside a chariot, he hears the man reading [[Yeshaʿyahu|Yəshaʿyāhū]], and he plays on the two verbs: “*Do you* ginōskeis *what you* anaginōskeis?” (*Acts of the Apostles* 8:30), do you understand what you are reading?
+“Read” makes us think of a silent eye. Here, reading can be heard. [[Filippos-un-des-Sept|Filippos]] runs beside a chariot, he hears the man reading [[Yeshaʿyahu|YəshaʿYāhū]], and he plays on the two verbs: “*Do you* ginōskeis *what you* anaginōskeis?” (*Acts of the Apostles* 8:30), do you understand what you are reading?
 
 In [[Natsrat|Nātsəřath]], on a *shabbāth* day, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] goes into the synagogue “*and stood up to read*” (*Luke* 4:16). The letters of [[Shaʾul-de-Tarsos|Shāʾūl]] are made for this too. The letter to the Colossians, once it has been read among them, must also be read among their neighbors (*Colossians* 4:16).
 

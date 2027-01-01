@@ -13,7 +13,7 @@
 
 *Luke* opens his book by speaking of the “pragmata *accomplished among us*” (*Luke* 1:1). The (*pragma* / πρᾶγμα) comes from the verb *prassō*, “to do”: it is the thing done, then anything at all, any matter you have to deal with. The Greeks set it against the word: on one side the name, on the other the real thing.
 
-[[Kefaʾ|Kéfāʾ]] asks [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], who has kept back for himself part of the price of his field: “*why did you put in your* **lév** *this* pragma?” (*Acts of the Apostles* 5:4).
+[[Kefaʾ|Kéfāʾ]] asks [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], who has kept back for himself part of the price of his field: “*why did you put in your* **lév** *this* pragma?” (*Acts of the Apostles* 5:4).
 
 ### The word and the thing
 

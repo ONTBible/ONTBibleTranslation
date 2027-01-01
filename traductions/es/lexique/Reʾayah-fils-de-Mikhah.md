@@ -1,4 +1,4 @@
-# Řəʾāyāh, hijo de Mīkhāh
+# ŘəʾāYāh, hijo de Mīkhāh
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Řəʾāyāh* / רְאָיָה). El nombre significa «Yāh ha visto». *Yāh* es una forma corta de **YHWH**.
+(*ŘəʾāYāh* / רְאָיָה). El nombre significa «Yāh ha visto». *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo verbo que Řəʾūvén
 
-Řəʾāyāh es de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Crónicas* 5:5). Su nombre empieza como el del antepasado, por el verbo *řāʾāh*, ver. Al nacer [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], su madre [[Leʾah|Léʾāh]] había dicho: «*Sí, **YHWH** ha visto mi pena*» (*Génesis* 29:32).
+ŘəʾāYāh es de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Crónicas* 5:5). Su nombre empieza como el del antepasado, por el verbo *řāʾāh*, ver. Al nacer [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], su madre [[Leʾah|Léʾāh]] había dicho: «*Sí, **YHWH** ha visto mi pena*» (*Génesis* 29:32).
 
-Řəʾāyāh es el abuelo de [[Beʾerah|Bəʾéřāh]], el jefe al que el **mèlèkh** de [[ʾAssur|ʾAshshūř]] se llevará lejos del país.
+ŘəʾāYāh es el abuelo de [[Beʾerah|Bəʾéřāh]], el jefe al que el **mèlèkh** de [[ʾAssur|ʾAshshūř]] se llevará lejos del país.
 
 ## Ver también
 
@@ -29,7 +29,7 @@ Su hijo: [[Baʿal-fils-de-Reʾayah|Baʿal]].
 
 Otra persona lo lleva.
 
-- [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh, antepasado de servidores del templo]]
+- [[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh, antepasado de servidores del templo]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · רְאָיָה
 
 Varias personas llevan este nombre; el número 7211 es el de todas ellas.
+
+Nature : personne

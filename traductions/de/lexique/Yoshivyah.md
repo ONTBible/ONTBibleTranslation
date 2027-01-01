@@ -1,4 +1,4 @@
-# Yōshivyāh
+# YōshivYāh
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Yōshivyāh* / יוֹשִׁבְיָה). Der Name bedeutet „Yāh lässt wohnen“, Yāh siedelt jemanden irgendwo an. *Yāh* ist eine Kurzform von **YHWH**.
+(*YōshivYāh* / יוֹשִׁבְיָה). Der Name bedeutet „Yāh lässt wohnen“, Yāh siedelt jemanden irgendwo an. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Vater eines Oberhaupts von Shimʿōn
 
-Dreizehn Oberhäupter des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] werden nacheinander genannt, zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Bei fast allen führt der Text keinen Verwandten an. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] ist eine der Ausnahmen: Bei ihm geht man bis zu seinem Urgroßvater zurück. Yōshivyāh ist sein Vater (*1. Chronik* 4:35).
+Dreizehn Oberhäupter des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] werden nacheinander genannt, zur Zeit des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]]. Bei fast allen führt der Text keinen Verwandten an. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] ist eine der Ausnahmen: Bei ihm geht man bis zu seinem Urgroßvater zurück. YōshivYāh ist sein Vater (*1. Chronik* 4:35).
 
-Diese Oberhäupter suchten Gras für ihre Herden. Sie haben sich in einem weiten und ruhigen Tal niedergelassen (*1. Chronik* 4:39-41). Für die Familie von Yōshivyāh passt der Name gut.
+Diese Oberhäupter suchten Gras für ihre Herden. Sie haben sich in einem weiten und ruhigen Tal niedergelassen (*1. Chronik* 4:39-41). Für die Familie von YōshivYāh passt der Name gut.
 
 ## Siehe auch
 
-Das Haus: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], der Vater.
+Das Haus: [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]], der Vater.
 
 Der Sohn: [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 
@@ -32,3 +32,5 @@ Der Sohn: [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 ## Source
 
 3143 · יוֹשִׁבְיָה
+
+Nature : personne

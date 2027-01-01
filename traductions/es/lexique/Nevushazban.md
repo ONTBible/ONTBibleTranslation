@@ -16,9 +16,9 @@
 
 ## Libera a un prisionero
 
-Nəvūshazbān es *řav-sāřīs*, jefe de los hombres de confianza del palacio. [[Yerushalayim|Yəřūshālayim]] arde, y se clasifica a los cautivos. Con [[Nevuzarʾadan|Nəvūzařʾădān]] y otros jefes, envía a buscar a [[Yirmeyahu|Yiřməyāhū]] al patio de la guardia (*Jeremías* 39:13-14).
+Nəvūshazbān es *řav-sāřīs*, jefe de los hombres de confianza del palacio. [[Yerushalayim|Yəřūshālayim]] arde, y se clasifica a los cautivos. Con [[Nevuzarʾadan|Nəvūzařʾădān]] y otros jefes, envía a buscar a [[Yirmeyahu|YiřməYāhū]] al patio de la guardia (*Jeremías* 39:13-14).
 
-Lo confían a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], para que vuelva a su casa. [[Yirmeyahu|Yiřməyāhū]], a quien los suyos habían encerrado, es liberado por los vencedores.
+Lo confían a [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], para que vuelva a su casa. [[Yirmeyahu|YiřməYāhū]], a quien los suyos habían encerrado, es liberado por los vencedores.
 
 ## Cómo lo sabemos
 
@@ -28,3 +28,5 @@ Lo confían a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], para que vuelva a su
 ## Source
 
 5021 · נְבוּשַׁזְבָּן
+
+Nature : personne

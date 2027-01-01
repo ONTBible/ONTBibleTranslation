@@ -14,9 +14,9 @@
 
 ## Un peuple trop nombreux
 
-Un nouveau **mèlèkh** règne sur [[Mitsrayim|Mitsřayim]]. Il n'a pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]], l'homme qui avait sauvé le pays de la faim. Il voit seulement que les fils de [[Yisraʾel|Yisřāʾél]] sont partout, et il a peur : en cas de guerre, ils se mettraient du côté de l'ennemi. « *Allons, soyons habiles avec lui* », dit-il en parlant de ce peuple (*Exode* 1:10).
+Un nouveau **mèlèkh** règne sur [[Mitsrayim|Mitsřayim]]. Il n'a pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]], l'homme qui avait sauvé le pays de la faim. Il voit seulement que les fils de [[Yisraʾel|YisřāʾÉl]] sont partout, et il a peur : en cas de guerre, ils se mettraient du côté de l'ennemi. « *Allons, soyons habiles avec lui* », dit-il en parlant de ce peuple (*Exode* 1:10).
 
-Il place sur eux des **sāřīm**, des chefs de corvée. Les fils de [[Yisraʾel|Yisřāʾél]] lui bâtissent deux villes de réserves, [[Pitom|Pithom]] et [[Raʿamses|Řaʿamsés]] (*Exode* 1:11). On leur rend la vie amère avec l'argile et les briques. Mais plus on les écrase, plus ils se multiplient.
+Il place sur eux des **sāřīm**, des chefs de corvée. Les fils de [[Yisraʾel|YisřāʾÉl]] lui bâtissent deux villes de réserves, [[Pitom|Pithom]] et [[Raʿamses|Řaʿamsés]] (*Exode* 1:11). On leur rend la vie amère avec l'argile et les briques. Mais plus on les écrase, plus ils se multiplient.
 
 ## L'ordre donné aux accoucheuses
 
@@ -30,9 +30,9 @@ Sa propre fille descend se laver au fleuve. Elle voit une caisse dans les roseau
 
 ==L'enfant que l'ordre de Pařʿoh condamnait grandit ainsi comme le fils de sa fille.==
 
-Devenu homme, [[Mosheh|Moshèh]] tue un [[Mitsri|Mitsřī]] qui frappait un de ses frères. Pařʿoh l'apprend et veut le faire mourir. [[Mosheh|Moshèh]] s'enfuit au pays de [[Midyan|Midyān]] (*Exode* 2:15).
+Devenu homme, [[Mosheh|Moshèh]] tue [[Le-Mitsri-tue-par-Mosheh|un]] [[Mitsri|Mitsřī]] qui frappait [[L-ʿIvri-frappe-par-le-Mitsri|un de ses frères]]. Pařʿoh l'apprend et veut le faire mourir. [[Mosheh|Moshèh]] s'enfuit au pays de [[Midyan|Midyān]] (*Exode* 2:15).
 
-Le **mèlèkh** meurt longtemps après. Les fils de [[Yisraʾel|Yisřāʾél]], eux, sont toujours esclaves, et ils crient (*Exode* 2:23).
+Le **mèlèkh** meurt longtemps après. Les fils de [[Yisraʾel|YisřāʾÉl]], eux, sont toujours esclaves, et ils crient (*Exode* 2:23).
 
 ## En grec
 
@@ -50,10 +50,10 @@ Huit autres personnes le portent.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, au temps d'ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, au temps de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, au temps de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, celui de la coupe de vin]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de Bithyāh]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de Tsidqiyyāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de BithYāh]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de TsidqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -69,3 +69,5 @@ Huit autres personnes le portent.
 G5328 · Φαραώ
 
 Plusieurs personnes portent ce nom ; le numéro 6547 est le leur à toutes.
+
+Nature : personne

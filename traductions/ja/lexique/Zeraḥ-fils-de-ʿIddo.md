@@ -30,7 +30,7 @@
 - [[Zeraḥ-de-Kush|Kūsh（クーㇱ）のZèřaḥ（ゼラʿㇵ）]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ（ゼラʿㇵ）、Shimʿōn（シㇺʿオーン）の息子]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ（ゼラʿㇵ）、Yəhūdāh（イェ˘フーダー）の息子]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（ゼラʿㇵ）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（ゼラʿㇵ）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ（ゼラʿㇵ）、Yōvāv（ヨーヴァーヴ）の父]]
 
 ## どうして分かるのか
@@ -45,3 +45,5 @@
 — · זֶרַח
 
 この名を持つ人は何人もいます。2226番は、その全員に共通の番号です。
+
+Nature : personne

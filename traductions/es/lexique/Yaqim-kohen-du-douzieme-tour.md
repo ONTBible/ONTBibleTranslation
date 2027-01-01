@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · יָקִים
 
 Varias personas llevan este nombre; el número 3356 es el de todas ellas.
+
+Nature : personne

@@ -32,3 +32,5 @@ Brothers: [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾA
 ## Source
 
 275 · אֲחֻזָּם
+
+Nature : personne

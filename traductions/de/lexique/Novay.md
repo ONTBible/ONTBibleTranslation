@@ -14,7 +14,7 @@
 
 Im hebräischen Text sagen die Konsonanten Nōvāy. Die Lesetradition dagegen verlangt, den ersten Vokal zu ändern. Man hat also beide Formen behalten. Der Mann ist der zwanzigste der Oberhäupter des Volkes auf der schriftlichen Verpflichtung (*Nehemia* 10:20 (10:19)).
 
-Sein Nachbar heißt [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], wie eine Stadt. Ganz in ihrer Nähe gab es eine Stadt namens [[Nov]]: „[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]]“ (*Nehemia* 11:32). Der Name von Nōvāy kommt vielleicht daher.
+Sein Nachbar heißt [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], wie eine Stadt. Ganz in ihrer Nähe gab es eine Stadt namens [[Nov]]: „[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]]“ (*Nehemia* 11:32). Der Name von Nōvāy kommt vielleicht daher.
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Sein Nachbar heißt [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], w
 ## Source
 
 5109 · נוֹבָי
+
+Nature : personne

@@ -31,3 +31,5 @@
 ## Source
 
 8436 · תִּילוֹן
+
+Nature : personne

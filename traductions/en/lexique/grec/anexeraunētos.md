@@ -11,7 +11,7 @@
 
 You empty the chests, you lift the mats, you search every corner. The verb *exeraunaō* is that search, carried through to the end. What is (*anexeraunētos* / ἀνεξεραύνητος) does not let itself be searched: no one can take stock of it.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] has just spoken at length about [[Yisraʾel|Yisřāʾél]] and the **gōyim**. He stops and cries out: “*O depth of the riches, of the* **ḥokhmāh** *and of the* **daʿath** *of* **ʾĔlohīm**! *How* anexeraunēta *his judgments are*” (*Romans* 11:33). The word does not say that these judgments are absurd. It says that our hands do not touch the bottom of them.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has just spoken at length about [[Yisraʾel|YisřāʾÉl]] and the **gōyim**. He stops and cries out: “*O depth of the riches, of the* **ḥokhmāh** *and of the* **daʿath** *of* **ʾĔlohīm**! *How* anexeraunēta *his judgments are*” (*Romans* 11:33). The word does not say that these judgments are absurd. It says that our hands do not touch the bottom of them.
 
 ## How we know this
 

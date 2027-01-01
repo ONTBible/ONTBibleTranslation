@@ -20,7 +20,7 @@ El mismo libro da los nombres de los hijos de [[Dawid|Dāwid]], y Yəřīmōth n
 
 Su casa: [[Dawid|Dāwid]], su padre.
 
-Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] y [[ʾElishuaʿ|ʾĔlīshūaʿ]], y otros.
+Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] y [[ʾElishuaʿ|ʾĔlīshūaʿ]], y otros.
 
 Su **ʾishshāh**: [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 
@@ -34,8 +34,8 @@ Otras seis personas lo llevan.
 - [[Yerimot-fils-de-Belaʿ|Yəřīmōth, hijo de Bèlaʿ]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, hijo de Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, hijo de Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, hijo de ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, supervisor bajo Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, hijo de ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras seis personas lo llevan.
 — · יְרִימוֹת
 
 Varias personas llevan este nombre; el número 3406 es el de todas ellas.
+
+Nature : personne

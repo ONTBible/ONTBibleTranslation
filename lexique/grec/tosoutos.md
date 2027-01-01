@@ -21,7 +21,7 @@ Un prix : [[Kefaʾ|Kéfāʾ]] demande à [[Shappiraʾ|Shappīřāʾ]] si le cham
 
 Un temps : « tosoutō *temps je suis avec vous, et tu ne me connais pas,* [[Filippos-l-un-des-Douze|Filippos]] *?* » (*Jean* 14:9). Le fils aîné compte de même devant son père : « *voilà* tosauta *années que je te sers* » (*Luc* 15:29).
 
-Une confiance : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'étonne d'un centurion. « *Chez personne en* [[Yisraʾel|Yisřāʾél]] *je n'ai trouvé* tosautēn *confiance* » (*Matthieu* 8:10).
+Une confiance : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'étonne d'un centurion. « *Chez personne en* [[Yisraʾel|YisřāʾÉl]] *je n'ai trouvé* tosautēn *confiance* » (*Matthieu* 8:10).
 
 ### D'autant plus
 

@@ -65,3 +65,5 @@ G2581 · Καναναῖος
 G2208 · Ζηλωτής
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

@@ -43,7 +43,7 @@ Hay otras lecturas. Ramban, en el siglo XIII, ve aquí la voluntad: el poder de 
 
 ## Cuando a las palabras se les da la vuelta
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] denuncia más tarde a «*los que le dicen al řaʿ: tōv, y al tōv: řaʿ, los que hacen del* ḥoshèkh *una* ʾōř» (Isaías 5:20): de la oscuridad, luz. Cuando cada uno se sienta en el lugar del juez, las dos palabras pueden cambiar de lado.
+[[Yeshaʿyahu|YəshaʿYāhū]] denuncia más tarde a «*los que le dicen al řaʿ: tōv, y al tōv: řaʿ, los que hacen del* ḥoshèkh *una* ʾōř» (Isaías 5:20): de la oscuridad, luz. Cuando cada uno se sienta en el lugar del juez, las dos palabras pueden cambiar de lado.
 
 ## Cómo lo sabemos
 

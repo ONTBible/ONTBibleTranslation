@@ -32,7 +32,7 @@ Jahrhunderte später trägt eine Familie von **kohănīm** seinen Namen. [[Barzi
 Zwei weitere Personen tragen ihn.
 
 - [[Barzillay-le-kohen|Bařzillay, der kohén]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, Vater von ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, Vater von ʿAdřīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · בַּרְזִלַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1271 gehört ihnen allen.
+
+Nature : personne

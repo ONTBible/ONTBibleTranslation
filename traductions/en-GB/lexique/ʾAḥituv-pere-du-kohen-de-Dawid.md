@@ -17,17 +17,17 @@
 
 ʾĂḥītūv has a famous son, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** in the time of [[Dawid|Dāwid]]. It is to introduce this son that his name appears in the list of the men of the court (*2 Samuel* 8:17).
 
-Of the man himself, we know only his place in the family. It goes back to [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of [[ʾAharon|ʾAhăřon]], the first **kohén**. ʾĂḥītūv is the son of [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] and the grandson of [[Merayot|Məřāyōth]] (*1 Chronicles* 5:33 (6:7)). A second list gives the same names in the same order (*1 Chronicles* 6:37 (6:52)).
+Of the man himself, we know only his place in the family. It goes back to [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of [[ʾAharon|ʾAhăřon]], the first **kohén**. ʾĂḥītūv is the son of [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] and the grandson of [[Merayot|Məřāyōth]] (*1 Chronicles* 5:33 (6:7)). A second list gives the same names in the same order (*1 Chronicles* 6:37 (6:52)).
 
 ## Names that repeat themselves
 
 He must not be confused with another [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]], grandson of [[ʿEli-kohen-à-Shiloh|ʿÉlī]], who belongs to the family of the **kohănīm** of [[Shiloh]] (*1 Samuel* 14:3).
 
-Further on in the list of *1 Chronicles*, the same series comes back: an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], son of an [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], is the father of a [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)). In this family, a child was often given the name of an ancestor.
+Further on in the list of *1 Chronicles*, the same series comes back: an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], son of an [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], is the father of a [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)). In this family, a child was often given the name of an ancestor.
 
 ## See also
 
-House: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]], the father.
+House: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]], the father.
 
 Son: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]].
 
@@ -49,3 +49,5 @@ Two other people bear it.
 — · אֲחִיטוּב
 
 Several people bear this name; the number 285 belongs to all of them.
+
+Nature : personne

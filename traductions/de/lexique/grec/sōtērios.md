@@ -13,7 +13,7 @@
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat ihm eine überraschende Verwendung gegeben. An 47 von 70 verglichenen Stellen gibt es (*shèlèm* / שֶׁלֶם | *sōtērios* / σωτήριος) wieder, eine der Gaben; in deutschen Bibeln heißt sie zum Beispiel „Friedensopfer“ oder „Dankopfer“. Die Griechen hatten einen ähnlichen Brauch: *Ta sōtēria*, in der Mehrzahl, waren die Gaben, mit denen man für eine Befreiung dankte.
 
-Sonst gibt das Wort neunmal *yəshūʿāh* wieder, „Befreiung“. Der Brief an die Epheser sagt: „*Nehmt den Helm des* sōtēriou“ (*Epheser* 6:17). Bei [[Yeshaʿyahu|Yəshaʿyāhū]] ist es **YHWH**, der einen Helm der *yəshūʿāh* auf dem Kopf trägt (*Jesaja* 59:17).
+Sonst gibt das Wort neunmal *yəshūʿāh* wieder, „Befreiung“. Der Brief an die Epheser sagt: „*Nehmt den Helm des* sōtēriou“ (*Epheser* 6:17). Bei [[Yeshaʿyahu|YəshaʿYāhū]] ist es **YHWH**, der einen Helm der *yəshūʿāh* auf dem Kopf trägt (*Jesaja* 59:17).
 
 ## Woher wir das wissen
 

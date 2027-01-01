@@ -29,3 +29,5 @@ Aus dieser Menge nennt er nur zwei Namen, [[Fugellos]] und Hermogenēs. Warum ge
 G2061 · Ἑρμογένης
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἑρμογένης.
+
+Nature : personne

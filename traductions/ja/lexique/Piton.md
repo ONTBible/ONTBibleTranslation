@@ -30,3 +30,5 @@ Pīthōn（ピーソ゚ーン）は、[[Mikhah-fils-de-Mefivoshet|Mīkhāh]]（�
 ## Source
 
 6377 · פִּיתוֹן
+
+Nature : personne

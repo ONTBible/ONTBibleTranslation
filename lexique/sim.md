@@ -20,11 +20,11 @@ C'est un geste de la main. La mère de [[Mosheh|Moshèh]] ==met== l'enfant dans 
 
 C'est aussi ==établir==, fixer une chose pour qu'elle tienne. « *J'ai mis le sable pour limite à la mer* », dit **YHWH** (*Jérémie* 5:22). Les vagues s'agitent, et elles ne passent pas.
 
-C'est encore ==nommer à une charge==. Les anciens viennent trouver [[Shemuʾel|Shəmūʾél]] : « *Mets-nous un roi* » (*1 Samuel* 8:5). Le même verbe va du berceau jusqu'au trône.
+C'est encore ==nommer à une charge==. Les anciens viennent trouver [[Shemuʾel|ShəmūʾÉl]] : « *Mets-nous un roi* » (*1 Samuel* 8:5). Le même verbe va du berceau jusqu'au trône.
 
 ## Au Jardin
 
-**YHWH** **ʾĔlohīm** plante un jardin, « *et il y mit l'* **ʾādām** *qu'il avait façonné* » (*Genèse* 2:8). L'homme n'a pas poussé là. ==On l'y a mis.==
+**YHWH** **ʾĔlohīm** plante un jardin, « *et il y mit* l'**ʾādām** *qu'il avait façonné* » (*Genèse* 2:8). L'homme n'a pas poussé là. ==On l'y a mis.==
 
 Au chapitre 4, [[Qayin]] a tué et il a peur. **YHWH** « *mit à* [[Qayin]] *un signe* », pour que personne ne le frappe (4:15). La même main, le même verbe.
 
@@ -35,8 +35,8 @@ L'hébreu a un verbe proche, *nāthān*, donner. Il sert parfois lui aussi à pl
 L'hébreu dit aussi « mettre un **shém** ». On le trouve quand un nom en remplace un autre, ou quand un maître donne le sien.
 
 - **YHWH** met à [[ʾAvram|ʾAvřām]] le **shém** d'[[ʾAvraham|ʾAvřāhām]] (*Néhémie* 9:7).
-- À Babylone, un officier met de nouveaux noms à [[Daniyyeʾl|Dāniyyéʾl]] et à ses compagnons (*Daniel* 1:7).
-- Les **kohănīm** bénissent le peuple, et **YHWH** dit : « *Ils mettront mon **shém** sur les fils de [[Yisraʾel|Yisřāʾél]], et moi je les bénirai* » (*Nombres* 6:27).
+- À Babylone, un officier met de nouveaux noms à [[Daniyyeʾl|DāniyyÉʾl]] et à ses compagnons (*Daniel* 1:7).
+- Les **kohănīm** bénissent le peuple, et **YHWH** dit : « *Ils mettront mon **shém** sur les fils de [[Yisraʾel|YisřāʾÉl]], et moi je les bénirai* » (*Nombres* 6:27).
 
 Dans une langue voisine, l'akkadien, le verbe parent *šâmu* veut dire ==fixer un destin== : les dieux « décrètent » ce que chacun sera. L'hébreu n'en dit pas autant. Mais là aussi, ==mettre un nom sur quelqu'un, c'est lui donner sa place==.
 

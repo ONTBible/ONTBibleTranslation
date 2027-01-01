@@ -27,7 +27,7 @@ Unterwegs haben die Jünger darüber geredet, wer von ihnen der Größte ist. [[
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *eskhatos* vor allem für zwei verwandte Wörter. Das eine ist (*ʾaḥăřīth* / אַחֲרִית | *eskhatos* / ἔσχατος), das Ende, an 29 von 86 Stellen. Das andere ist *ʾaḥăřōn*, der Letzte, 27-mal.
 
-Das erste gehört zu einem bekannten hebräischen Ausdruck: *bə-ʾaḥăřīth ha-yāmīm*, „am Ende der Tage“. Dann, sagt [[Yeshaʿyahu|Yəshaʿyāhū]], wird der Berg des Hauses von **YHWH** fest an der Spitze der Berge stehen (*Jesaja* 2:2).
+Das erste gehört zu einem bekannten hebräischen Ausdruck: *bə-ʾaḥăřīth ha-yāmīm*, „am Ende der Tage“. Dann, sagt [[Yeshaʿyahu|YəshaʿYāhū]], wird der Berg des Hauses von **YHWH** fest an der Spitze der Berge stehen (*Jesaja* 2:2).
 
 Die Briefe übernehmen diese Sprache, und manchmal für ihre eigene Zeit. **ʾĔlohīm** „*hat zu uns gesprochen, am* eskhatou *dieser Tage, durch einen Sohn*“ (*Hebräer* 1:2). Bei *Johannes* heißt es eher „*der letzte Tag*“, in der Einzahl: der Tag, an dem man aufgerichtet wird (*Johannes* 6:39). Derselbe Ausdruck bezeichnet dort aber auch ganz einfach den letzten Tag eines Festes (*Johannes* 7:37).
 

@@ -37,3 +37,5 @@ Five other people bear it.
 — · נָתָן
 
 Several people bear this name; the number 5416 belongs to all of them.
+
+Nature : personne

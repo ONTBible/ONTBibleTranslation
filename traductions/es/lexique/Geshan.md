@@ -33,3 +33,5 @@ Sus hermanos: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Pelet-fil
 ## Source
 
 1529 · גֵּישָׁן
+
+Nature : personne

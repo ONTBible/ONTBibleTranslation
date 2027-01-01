@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʾŪřī* / אוּרִי) bedeutet „feurig“. Oder es ist eine Kurzform von ʾŪřiyyāh, „Flamme von Yāh“.
+(*ʾŪřī* / אוּרִי) bedeutet „feurig“. Oder es ist eine Kurzform von ʾŪřiYYāh, „Flamme von Yāh“.
 
 ## Der dritte Torhüter
 
-Der Name ʾŪřī ist alt. Schon in der Wüste hieß der Vater von [[Betsalʾel|Bətsalʾél]], dem Handwerker des Heiligtums aus Zeltbahnen, [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exodus* 31:2).
+Der Name ʾŪřī ist alt. Schon in der Wüste hieß der Vater von [[Betsalʾel|BətsalʾÉl]], dem Handwerker des Heiligtums aus Zeltbahnen, [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exodus* 31:2).
 
 Dieser hier bewacht die Tore des Heiligtums in [[Yerushalayim|Yəřūshālayim]]. Die Untersuchung über die Ehen mit fremden Frauen nennt ihn nach [[Telem|Tèlèm]] (*Esra* 10:24). Mit ihm schließt die Liste der Leute des Heiligtums. Der folgende Vers geht zum Rest des Volkes über.
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · אוּרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 221 gehört ihnen allen.
+
+Nature : personne

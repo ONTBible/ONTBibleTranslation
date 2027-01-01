@@ -23,7 +23,7 @@ Eight other people bear it.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv of the second family of Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, singer married to a foreign woman]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, son of Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén in charge of the storerooms]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén of the eleventh division]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, father of Yəhōḥānān]]
@@ -40,3 +40,5 @@ Eight other people bear it.
 — · אֶלְיָשִׁיב
 
 Several people bear this name; the number 475 belongs to all of them.
+
+Nature : personne

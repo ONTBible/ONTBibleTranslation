@@ -24,3 +24,5 @@ Los hijos de Ḥāgāv son servidores del templo que volvieron de [[Bavel|Bāvè
 ## Source
 
 2285 · חָגָב
+
+Nature : personne

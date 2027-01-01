@@ -41,3 +41,5 @@ Otras siete personas lo llevan.
 — · אֶלְקָנָה
 
 Varias personas llevan este nombre; el número 511 es el de todas ellas.
+
+Nature : personne

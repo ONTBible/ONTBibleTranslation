@@ -26,7 +26,7 @@ Acércate a la tienda del desierto y mira. El hombre degüella el animal ante **
 
 La regla dada en el [[Sinai|Sīnay]] sorprende por lo sencilla: de tierra. O de piedras, pero sin labrar, «*porque si alzaste tu cincel sobre ella, la profanaste*» (Éxodo 20:24-25).
 
-La tienda, que viaja, lleva el suyo: un cajón de madera de acacia cubierto de bronce, con un cuerno en cada esquina (Éxodo 27:1-2). Esos cuernos salvaron vidas, al menos por un tiempo. Cuando [[ʾAdoniyyah|ʾĂdoniyyāhū]] le tiene miedo a su hermano [[Shelomoh|Shəlomoh]], corre a agarrarse de ellos (1 Reyes 1:50).
+La tienda, que viaja, lleva el suyo: un cajón de madera de acacia cubierto de bronce, con un cuerno en cada esquina (Éxodo 27:1-2). Esos cuernos salvaron vidas, al menos por un tiempo. Cuando [[ʾAdoniyyah|ʾĂdoniYYāhū]] le tiene miedo a su hermano [[Shelomoh|Shəlomoh]], corre a agarrarse de ellos (1 Reyes 1:50).
 
 ## ¿Se le da de comer a un dios?
 

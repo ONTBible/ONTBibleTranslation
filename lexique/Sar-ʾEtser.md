@@ -30,3 +30,5 @@ La phrase hébraïque commence par « *Et envoya Béth ʾÉl Sař-ʾÈtsèř* 
 — · שַׂר־אֶצֶר
 
 Plusieurs personnes portent ce nom ; le numéro 8272 est le leur à toutes.
+
+Nature : personne

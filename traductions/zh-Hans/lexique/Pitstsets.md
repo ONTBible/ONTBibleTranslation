@@ -24,3 +24,5 @@ Pitstséts（皮茨采茨）带领一个 **kohănīm**（科哈˘尼¯姆）家�
 ## Source
 
 6483 · פִּצֵּץ
+
+Nature : personne

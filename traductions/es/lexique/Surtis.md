@@ -38,3 +38,5 @@ La isla desde donde van a la deriva: [[Kauda]]. El mar por donde son arrastrados
 ## Source
 
 G4950 · Σύρτις
+
+Nature : lieu

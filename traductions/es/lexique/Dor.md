@@ -39,3 +39,5 @@ El que la tiene a su cargo: [[Ben-ʾAvinadav|Ben-ʾĂvīnādāv]]. Las ciudades 
 ## Source
 
 1756 · דּוֹר
+
+Nature : lieu

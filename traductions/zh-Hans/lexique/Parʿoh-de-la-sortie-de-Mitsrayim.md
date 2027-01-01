@@ -44,7 +44,7 @@ Pařʿoh（帕尔俄°）起来，在黑夜里叫人把 [[Mosheh|Moshèh]]（摩
 
 百姓已经上路了，Pařʿoh（帕尔俄°）却后悔起来：“*我们做的是什么事？*”（*出埃及记* 14:5）他的奴隶走了。他套上战车，召集六百辆精锐的战车，追上了在海边扎营的百姓。
 
-海裂开了，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）脚不沾水地走了过去。战车也跟在后面进去。到了早晨，水回来了。Pařʿoh（帕尔俄°）的军队，“*一个也没有剩下*”（*出埃及记* 14:28）。
+海裂开了，[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）脚不沾水地走了过去。战车也跟在后面进去。到了早晨，水回来了。Pařʿoh（帕尔俄°）的军队，“*一个也没有剩下*”（*出埃及记* 14:28）。
 
 他自己呢？故事说到他的马、他的战车、他的骑兵。它没有明说 **mèlèkh**（麦列赫）和他们一起死了。有一首诗篇唱道，**YHWH** “*把 Pařʿoh（帕尔俄°）和他的军队抖落在海里*”（*诗篇* 136:15）。
 
@@ -63,11 +63,11 @@ Pařʿoh（帕尔俄°）起来，在黑夜里叫人把 [[Mosheh|Moshèh]]（摩
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），ḤizqiYYāhū（希兹季伊雅¯胡¯）时代的]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），BithYāh（比思雅¯°）的父亲]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），TsidqiYYāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 
@@ -83,3 +83,5 @@ Pařʿoh（帕尔俄°）起来，在黑夜里叫人把 [[Mosheh|Moshèh]]（摩
 G5328 · Φαραώ
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。
+
+Nature : personne

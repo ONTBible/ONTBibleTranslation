@@ -36,3 +36,5 @@
 — · גִּבְעָה
 
 המספר 1390 משמש גם את [[Givʿah-de-Binyamin|גבעה]], העיר של [[Binyamin|בנימין]].
+
+Nature : lieu

@@ -30,3 +30,5 @@
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

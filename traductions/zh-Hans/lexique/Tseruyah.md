@@ -16,15 +16,15 @@
 
 ## 写父亲的地方，写了母亲
 
-平常介绍一个人，说的是他父亲是谁。Tsəřūyāh（策噜¯雅¯°）的三个儿子，却总是用母亲来介绍：“[[Yoʾav|Yōʾāv]]（约¯阿¯弗）*，Tsəřūyāh（策噜¯雅¯°）的儿子*”。他们的父亲叫什么，哪里都没有写。我们只知道他在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）有一座坟，[[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）就葬在那里（*撒母耳记下* 2:32）。
+平常介绍一个人，说的是他父亲是谁。Tsəřūyāh（策噜¯雅¯°）的三个儿子，却总是用母亲来介绍：“[[Yoʾav|Yōʾāv]]（约¯阿¯弗）*，Tsəřūyāh（策噜¯雅¯°）的儿子*”。他们的父亲叫什么，哪里都没有写。我们只知道他在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）有一座坟，[[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）就葬在那里（*撒母耳记下* 2:32）。
 
 原因也许在这个家族里：Tsəřūyāh（策噜¯雅¯°）被算作 [[Dawid|Dāwid]]（达¯威德）的姐妹（*历代志上* 2:16）。所以她的儿子是 **mèlèkh**（麦列赫）的外甥。另有一节把事情弄复杂了。它说她的姐妹 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]（阿˘维¯加勒）是“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）*的女儿*”，不是 [[Yishai|Yishay]]（易沙伊）的（*撒母耳记下* 17:25）。也许这两个女人是她们母亲头一次婚姻生的，但文本没有解释。
 
 ## 三个当兵的
 
-她的儿子是 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）、[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）和 [[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒），[[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）跑得最快（*撒母耳记下* 2:18）。==三个人都为 [[Dawid|Dāwid]]（达¯威德）打仗，头一个还统领他的军队。==
+她的儿子是 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）、[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）和 [[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒），[[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）跑得最快（*撒母耳记下* 2:18）。==三个人都为 [[Dawid|Dāwid]]（达¯威德）打仗，头一个还统领他的军队。==
 
-[[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）死得早，是被 [[ʾAvner|ʾAvnéř]]（阿弗内尔）杀死的。他的兄弟为他报了仇。[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）在战场上救过 [[Dawid|Dāwid]]（达¯威德）的命。[[Yoʾav|Yōʾāv]]（约¯阿¯弗）为 **mèlèkh**（麦列赫）效力，一直到老。
+[[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）死得早，是被 [[ʾAvner|ʾAvnéř]]（阿弗内尔）杀死的。他的兄弟为他报了仇。[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）在战场上救过 [[Dawid|Dāwid]]（达¯威德）的命。[[Yoʾav|Yōʾāv]]（约¯阿¯弗）为 **mèlèkh**（麦列赫）效力，一直到老。
 
 ## “Tsəřūyāh（策噜¯雅¯°）的儿子”
 
@@ -40,9 +40,9 @@
 
 父母：父亲 [[Yishai|Yishay]]（易沙伊），母亲 [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）。
 
-兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）和 [[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）和 [[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）。
 
-儿女：[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）、[[Yoʾav|Yōʾāv]]（约¯阿¯弗）和 [[ʿAsahʾel|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）。
+儿女：[[ʾAvishay|ʾĂvīshay]]（阿˘维¯沙伊）、[[Yoʾav|Yōʾāv]]（约¯阿¯弗）和 [[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）。
 
 ## 我们从哪里知道
 
@@ -53,3 +53,5 @@
 ## Source
 
 6870 · צְרוּיָה
+
+Nature : personne

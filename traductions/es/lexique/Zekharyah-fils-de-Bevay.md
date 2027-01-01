@@ -1,4 +1,4 @@
-# Zəkhařyāh, hijo de Bévay
+# ZəkhařYāh, hijo de Bévay
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
 
 ## Veintiocho hombres
 
-Zəkhařyāh, hijo de [[Bevay-pere-de-Zekharyah|Bévay]], vuelve de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. ==Conduce el grupo más pequeño de la lista: veintiocho hombres== (*Esdras* 8:11). Sin embargo, la familia no es pequeña. En el primer regreso contaba con 623 hombres (*Esdras* 2:11).
+ZəkhařYāh, hijo de [[Bevay-pere-de-Zekharyah|Bévay]], vuelve de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. ==Conduce el grupo más pequeño de la lista: veintiocho hombres== (*Esdras* 8:11). Sin embargo, la familia no es pequeña. En el primer regreso contaba con 623 hombres (*Esdras* 2:11).
 
-Otro jefe del mismo camino se llama también [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]. Él conduce a ciento cincuenta, de la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]].
+Otro jefe del mismo camino se llama también [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]]. Él conduce a ciento cincuenta, de la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]].
 
 ## Ver también
 
@@ -27,23 +27,23 @@ Su casa: [[Bevay-pere-de-Zekharyah|Bévay]], su padre.
 
 Otras 17 personas lo llevan.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh de la familia de ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la familia de Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh de la familia de ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, jefe bajo Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, de pie a la izquierda de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, enviado a ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, hijo de ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, hijo de Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, hijo de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, hijo de Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, hijo de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, hijo del Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, trompetista en la fiesta]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, padre de ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, supervisor de las obras del Templo]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh de la familia de ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la familia de Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh de la familia de ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, jefe bajo Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, enviado a ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, hijo de ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, hijo de Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, hijo de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, hijo de Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, hijo de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, hijo del Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, trompetista en la fiesta]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, el nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, padre de ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, padre de Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, supervisor de las obras del Templo]]
 
 ## Cómo lo sabemos
 
@@ -57,3 +57,5 @@ Otras 17 personas lo llevan.
 — · זְכַרְיָה
 
 Varias personas llevan este nombre; el número 2148 es el de todas ellas.
+
+Nature : personne

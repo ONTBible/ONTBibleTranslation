@@ -32,7 +32,7 @@ Damit wird das Verbot verständlich. ==Das Fleisch eines Tieres darf man essen, 
 
 In der Redensart von eben passt es. Meistens aber lässt „Seele“ an einen Teil ohne Körper denken, für manche an einen unsterblichen. „Mit Leib und Seele“: Das sind schon zwei Stücke. Die **nèfèsh** dagegen hat Durst, sie hat Hunger, sie ist müde. Einmal steht da sogar „*eine tote nèfèsh*“, und gemeint ist eine Leiche, der man nicht nahe kommen darf (*Numeri* 6:6).
 
-Ein bloßes Wort für den Körper ist sie trotzdem nicht. Als [[Raḥel|Řāḥél]] bei der Geburt stirbt, „*ging ihre **nèfèsh** hinaus*“ (*Genesis* 35:18). Und [[ʾEliyyahu|ʾÉliyyāhū]] legt sich über ein totes Kind und schreit: „*Die **nèfèsh** dieses Kindes soll in sein Inneres zurückkehren*“ (*1. Könige* 17:21). Viele Gelehrte verstehen dort „das Leben“. Andere meinen, die alten Hebräer hätten sich wie ihre Nachbarn ==eine **nèfèsh** vorgestellt, die weggehen kann==. Die Frage ist offen.
+Ein bloßes Wort für den Körper ist sie trotzdem nicht. Als [[Raḥel|Řāḥél]] bei der Geburt stirbt, „*ging ihre **nèfèsh** hinaus*“ (*Genesis* 35:18). Und [[ʾEliyyahu|ʾÉliYYāhū]] legt sich über ein totes Kind und schreit: „*Die **nèfèsh** dieses Kindes soll in sein Inneres zurückkehren*“ (*1. Könige* 17:21). Viele Gelehrte verstehen dort „das Leben“. Andere meinen, die alten Hebräer hätten sich wie ihre Nachbarn ==eine **nèfèsh** vorgestellt, die weggehen kann==. Die Frage ist offen.
 
 ## Mit deiner ganzen **nèfèsh**
 

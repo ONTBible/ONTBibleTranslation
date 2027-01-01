@@ -46,3 +46,5 @@ Otra persona lo lleva.
 — · כַּרְמִי
 
 Varias personas llevan este nombre; el número 3756 es el de todas ellas.
+
+Nature : personne

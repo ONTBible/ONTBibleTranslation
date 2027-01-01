@@ -1,4 +1,4 @@
-# ʿĂsīʾél
+# ʿĂsīʾÉl
 
 ## Pronunciation
 
@@ -10,15 +10,15 @@
 
 ## The **Shém**
 
-(*ʿĂsīʾél* / עֲשִׂיאֵל). The name means “made by **ʾÉl**”, by God.
+(*ʿĂsīʾÉl* / עֲשִׂיאֵל). The name means “made by **ʾÉl**”, by God.
 
 ## Three generations before Yéhūʾ
 
-For [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], a leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the list is not content with the father. It goes further back: “*son of [[Yoshivyah|Yōshivyāh]], son of [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], son of ʿĂsīʾél*” (*1 Chronicles* 4:35). ʿĂsīʾél is the great-grandfather, and it is with him that the list stops. This family probably cared about its ancestor. He lived several decades before the leaders set out for the pastures of [[Gedor-ville-de-Yehudah|Gədoř]].
+For [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], a leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the list is not content with the father. It goes further back: “*son of [[Yoshivyah|YōshivYāh]], son of [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]], son of ʿĂsīʾÉl*” (*1 Chronicles* 4:35). ʿĂsīʾÉl is the great-grandfather, and it is with him that the list stops. This family probably cared about its ancestor. He lived several decades before the leaders set out for the pastures of [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## See also
 
-Son: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
+Son: [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Son: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
 ## Source
 
 6221 · עֲשִׂיאֵל
+
+Nature : personne

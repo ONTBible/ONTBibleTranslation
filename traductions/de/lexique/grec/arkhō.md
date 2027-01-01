@@ -19,7 +19,7 @@ Die Form des Verbs hilft bei der Wahl. Im Aktiv, *arkhō*, heißt es hier regier
 
 Nur zwei Verse haben diesen Sinn. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von „*denen, die als Herrscher der* **gōyim** *gelten*“ (*Markus* 10:42), und er fügt sofort hinzu, dass es unter seinen Jüngern nicht so ist.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: Die Wurzel von [[Yishai|Yishay]] ist „*der, der aufsteht, um die* **gōyim** *zu* arkhein; *auf ihn werden die* **gōyim** *hoffen*“ (*Römer* 15:12). Das Hebräische von *Jesaja* 11:10 zeigt diese Wurzel, aufgerichtet wie ein Feldzeichen für die Völker.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: Die Wurzel von [[Yishai|Yishay]] ist „*der, der aufsteht, um die* **gōyim** *zu* arkhein; *auf ihn werden die* **gōyim** *hoffen*“ (*Römer* 15:12). Das Hebräische von *Jesaja* 11:10 zeigt diese Wurzel, aufgerichtet wie ein Feldzeichen für die Völker.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht das Aktiv zuerst (*māshal* / מָשַׁל | *arkhō* / ἄρχω), „regieren“, an 9 von 26 verglichenen Stellen. Es ist das Verb der Lichter, die eingesetzt sind, „*um den Tag und die Nacht zu regieren*“ (*Genesis* 1:18).
 

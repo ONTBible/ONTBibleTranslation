@@ -1,4 +1,4 @@
-# Yiřməyāh, fifth of the leaders of Gād
+# YiřməYāh, fifth of the leaders of Gād
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה) perhaps means “Yāh unties”. *Yāh* is a short form of **YHWH**.
+(*YiřməYāh* / יִרְמְיָה) perhaps means “Yāh unties”. *Yāh* is a short form of **YHWH**.
 
 ## The river in flood
 
-Yiřməyāh is “*the fifth*” of the eleven leaders of [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chronicles* 12:11 (12:10)). To come, his troop crossed the [[Yarden|Yařdén]] in the first month of the year. It is spring: the snow is melting, and the river “*fills all its banks*” (*1 Chronicles* 12:16 (12:15)). In that season, crossing is dangerous. They crossed.
+YiřməYāh is “*the fifth*” of the eleven leaders of [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chronicles* 12:11 (12:10)). To come, his troop crossed the [[Yarden|Yařdén]] in the first month of the year. It is spring: the snow is melting, and the river “*fills all its banks*” (*1 Chronicles* 12:16 (12:15)). In that season, crossing is dangerous. They crossed.
 
-The tenth leader has almost the same name, with one more syllable: [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. It is the number that tells them apart.
+The tenth leader has almost the same name, with one more syllable: [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū]]. It is the number that tells them apart.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Yirmeyah-de-la-tribu-de-Menashsheh|Yiřməyāh of the tribe of Mənashshèh]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén, head of a family]]
+- [[Yirmeyah-de-la-tribu-de-Menashsheh|YiřməYāh of the tribe of Mənashshèh]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén, head of a family]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · יִרְמְיָה
 
 Several people bear this name; the number 3414 belongs to all of them.
+
+Nature : personne

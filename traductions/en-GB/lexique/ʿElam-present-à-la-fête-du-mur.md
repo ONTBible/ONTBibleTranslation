@@ -13,7 +13,7 @@
 
 ## The name of a distant land
 
-ʿÉlām is also a land, east of [[Bavel|Bāvèl]]. Its city, [[Shushan|Shūshan]], is the one where [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] served the king before coming to repair the wall (*Nehemiah* 1:1). A man with this name now stands in the house of God, in [[Yerushalayim|Yəřūshālayim]], on the day of the celebration. He is the seventh on a list of eight, which follows the list of the trumpet players (*Nehemiah* 12:42). Nothing says that his family came from there.
+ʿÉlām is also a land, east of [[Bavel|Bāvèl]]. Its city, [[Shushan|Shūshan]], is the one where [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] served the king before coming to repair the wall (*Nehemiah* 1:1). A man with this name now stands in the house of God, in [[Yerushalayim|Yəřūshālayim]], on the day of the celebration. He is the seventh on a list of eight, which follows the list of the trumpet players (*Nehemiah* 12:42). Nothing says that his family came from there.
 
 ## The same name
 
@@ -21,8 +21,8 @@ Five other people bear it.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancestor of a family of the first return]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, son of Shāshāq]]
 
 ## How we know this
@@ -37,3 +37,5 @@ Five other people bear it.
 — · עֵילָם
 
 Several people bear this name; the number 5867 belongs to all of them.
+
+Nature : personne

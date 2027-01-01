@@ -32,3 +32,5 @@ Celui qui en vient : [[Palti-fils-de-Layish|Paltī]]. Le village voisin : [[ʿAn
 ## Source
 
 1554 · גַּלִּים
+
+Nature : lieu

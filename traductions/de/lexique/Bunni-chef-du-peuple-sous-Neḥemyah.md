@@ -1,4 +1,4 @@
-# Bunnī, Oberhaupt des Volkes unter Nəḥèmyāh
+# Bunnī, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -22,7 +22,7 @@ Ein Mann aus [[Lewi|Léwī]] namens [[Bunni-Lewi-sur-les-marches|Bunnī]] lebt z
 Zwei weitere Personen tragen ihn.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī auf den Stufen]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī, Vater von Ḥăshavyāh]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī, Vater von ḤăshavYāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · בֻּנִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1138 gehört ihnen allen.
+
+Nature : personne

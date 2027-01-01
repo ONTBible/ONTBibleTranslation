@@ -12,7 +12,7 @@ The shepherd has found his lost animal. “*When he has found it, he puts it on 
 
 This is where people carry things. The other use shows it too: scribes and [[Farisaioi|Pəřūshīm]] tie up heavy loads “*and put them on people's* ōmous, *but they themselves are not willing to move them with a finger*” (*Matthew* 23:4).
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it first of all for (*kāthéf* / כָּתֵף | *ōmos* / ὦμος), “shoulder”: in 14 of the 22 uses compared. In *Exodus* 28:12, [[ʾAharon|ʾAhăřon]] must carry before **YHWH**, on his two shoulders, two stones with the names of the sons of [[Yisraʾel|Yisřāʾél]].
+The Septuagint, the Greek translation of the Hebrew Bible, uses it first of all for (*kāthéf* / כָּתֵף | *ōmos* / ὦμος), “shoulder”: in 14 of the 22 uses compared. In *Exodus* 28:12, [[ʾAharon|ʾAhăřon]] must carry before **YHWH**, on his two shoulders, two stones with the names of the sons of [[Yisraʾel|YisřāʾÉl]].
 
 ## How we know this
 

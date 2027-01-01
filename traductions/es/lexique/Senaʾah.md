@@ -18,15 +18,15 @@ La lista del regreso de [[Bavel|Bāvèl]] cuenta a «*los hijos de Sənāʾāh*�
 
 ## La Puerta del Pescado
 
-En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], los hijos de Sənāʾāh trabajan en la muralla de [[Yerushalayim|Yəřūshālayim]]. Construyen la Puerta del Pescado. Colocan las vigas, luego las hojas, los cerrojos y las barras (*Nehemías* 3:3).
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], los hijos de Sənāʾāh trabajan en la muralla de [[Yerushalayim|Yəřūshālayim]]. Construyen la Puerta del Pescado. Colocan las vigas, luego las hojas, los cerrojos y las barras (*Nehemías* 3:3).
 
 ## Un nombre entre los hijos de Binyāmin
 
-Dos hombres de la tribu de [[Binyamin|Binyāmin]] están ligados a un nombre casi igual, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] es uno de ellos (*1 Crónicas* 9:7). El otro, [[Yehudah-second-sur-la-ville|Yəhūdāh]], es el segundo responsable de la ciudad (*Nehemías* 11:9). No se sabe si Sənāʾāh y Sənūʾāh son el mismo nombre.
+Dos hombres de la tribu de [[Binyamin|Binyāmin]] están ligados a un nombre casi igual, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|HōdawYāh]] es uno de ellos (*1 Crónicas* 9:7). El otro, [[Yehudah-second-sur-la-ville|Yəhūdāh]], es el segundo responsable de la ciudad (*Nehemías* 11:9). No se sabe si Sənāʾāh y Sənūʾāh son el mismo nombre.
 
 ## Ver también
 
-Sus hijos: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] y [[Yehudah-second-sur-la-ville|Yəhūdāh]].
+Sus hijos: [[Hodawyah-pere-de-Meshullam|HōdawYāh]] y [[Yehudah-second-sur-la-ville|Yəhūdāh]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Sus hijos: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] y [[Yehudah-second-sur-la-v
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

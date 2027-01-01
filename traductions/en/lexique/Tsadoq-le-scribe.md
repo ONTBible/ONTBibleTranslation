@@ -13,7 +13,7 @@
 
 ## The one who can count and write
 
-Wheat, new wine and oil arrive in the storerooms of the house of God. They must be put away, and then each person must be given his share. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] puts three men in charge of this work: a **kohén**, a scribe and a [[Lewi|Léwī]] (*Nehemiah* 13:13).
+Wheat, new wine and oil arrive in the storerooms of the house of God. They must be put away, and then each person must be given his share. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] puts three men in charge of this work: a **kohén**, a scribe and a [[Lewi|Léwī]] (*Nehemiah* 13:13).
 
 Tsādōq is the scribe, the man of writing. The verse does not describe his task in detail. It says only that all these keepers were judged trustworthy. Several other men named Tsādōq live at the same time. Nothing says whether he is one of them.
 
@@ -21,7 +21,7 @@ Tsādōq is the scribe, the man of writing. The verse does not describe his task
 
 Seven other people bear it.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, leader of the people under Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, leader of the people under NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, son of Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, son of Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, son of ʾImméř]]
@@ -40,3 +40,5 @@ Seven other people bear it.
 — · צָדוֹק
 
 Several people bear this name; the number 6659 belongs to all of them.
+
+Nature : personne

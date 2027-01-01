@@ -33,3 +33,5 @@
 ## Source
 
 G2802 · Καῦδα
+
+Nature : lieu

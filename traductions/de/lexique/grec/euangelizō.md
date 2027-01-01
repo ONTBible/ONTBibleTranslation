@@ -16,7 +16,7 @@
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 12 der 13 verglichenen Stellen ein einziges Verb wieder, (*bāsař* / בָּשַׂר | *euangelizō* / εὐαγγελίζω), „eine Nachricht bringen“. Die Bindung ist in beide Richtungen eng: Aus diesem hebräischen Verb wird fast immer *euangelizō*.
 
-Wer das tut, heißt **məvasséř**. [[Yeshaʿyahu|Yəshaʿyāhū]] schaut auf seine Füße auf den Bergen: Er lässt den **shālōm** hören, und er sagt zu [[Tsiyyon|Tsiyyōn]]: „*Dein* **ʾĔlohīm** *herrscht als König*“ (*Jesaja* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert diesen Vers im Plural: „*Wie schön sind die Füße derer, die Gutes* euangelizomenōn!“ (*Römer* 10:15).
+Wer das tut, heißt **məvasséř**. [[Yeshaʿyahu|YəshaʿYāhū]] schaut auf seine Füße auf den Bergen: Er lässt den **shālōm** hören, und er sagt zu [[Tsiyyon|Tsiyyōn]]: „*Dein* **ʾĔlohīm** *herrscht als König*“ (*Jesaja* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert diesen Vers im Plural: „*Wie schön sind die Füße derer, die Gutes* euangelizomenōn!“ (*Römer* 10:15).
 
 ### Den Armen
 

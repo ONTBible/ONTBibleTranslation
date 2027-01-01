@@ -22,7 +22,7 @@ Zəmīřāh（ゼ˘ミーラー）は、[[Bekher-fils-de-Binyamin|Bèkhèř]]（
 
 家：父[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）。
 
-兄弟：[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
+兄弟：[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（ヨーʿアーㇱ）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（ʿオㇺリー）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）、[[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（ʿアーレ゚メㇲ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@ Zəmīřāh（ゼ˘ミーラー）は、[[Bekher-fils-de-Binyamin|Bèkhèř]]（
 ## Source
 
 2160 · זְמִירָה
+
+Nature : personne

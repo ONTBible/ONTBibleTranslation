@@ -23,3 +23,5 @@
 ## Source
 
 3636 · כְּלָל
+
+Nature : personne

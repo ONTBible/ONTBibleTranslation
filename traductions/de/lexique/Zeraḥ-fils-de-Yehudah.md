@@ -37,9 +37,9 @@ Sind es dieselben Männer? *1. Könige* spricht auch von „*Söhnen von [[Maḥ
 
 ## Eine Sippe, die bestehen bleibt
 
-In der Wüste bilden die Nachkommen von Zèřaḥ eine der Sippen von [[Yehudah|Yəhūdāh]] (*Numeri* 26:20). Nach der Rückkehr aus [[Bavel|Bāvèl]] wohnen sechshundertneunzig von ihnen in [[Yerushalayim|Yəřūshālayim]], zusammen mit [[Yeʿuʾel|Yəʿūʾél]] (*1. Chronik* 9:6).
+In der Wüste bilden die Nachkommen von Zèřaḥ eine der Sippen von [[Yehudah|Yəhūdāh]] (*Numeri* 26:20). Nach der Rückkehr aus [[Bavel|Bāvèl]] wohnen sechshundertneunzig von ihnen in [[Yerushalayim|Yəřūshālayim]], zusammen mit [[Yeʿuʾel|YəʿūʾÉl]] (*1. Chronik* 9:6).
 
-Ein anderer, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], steht „*dem **mèlèkh** zur Hand, für jede Sache des Volkes*“ (*Nehemia* 11:24). Er kümmert sich beim König von [[Paras|Pāřas]] um das, was die Seinen betrifft.
+Ein anderer, [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]], steht „*dem **mèlèkh** zur Hand, für jede Sache des Volkes*“ (*Nehemia* 11:24). Er kümmert sich beim König von [[Paras|Pāřas]] um das, was die Seinen betrifft.
 
 ## Auf Griechisch
 
@@ -63,7 +63,7 @@ Fünf weitere Personen tragen ihn.
 
 - [[Zeraḥ-de-Kush|Zèřaḥ von Kūsh]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, Sohn von Shimʿōn]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, Sohn von Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, Sohn von ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, Sohn von ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, Vater von Yōvāv]]
 
@@ -81,3 +81,5 @@ Fünf weitere Personen tragen ihn.
 G2196 · Ζάρα
 
 Mehrere Personen tragen diesen Namen; die Nummer 2226 gehört ihnen allen.
+
+Nature : personne

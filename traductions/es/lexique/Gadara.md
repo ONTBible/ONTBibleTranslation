@@ -39,3 +39,5 @@ Sus monedas llevan a menudo un barco. De ahí se ha concluido que sus tierras ll
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

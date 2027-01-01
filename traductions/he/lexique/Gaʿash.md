@@ -32,3 +32,5 @@
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

@@ -30,3 +30,5 @@ Mivḥāř（米弗海¯尔）是 [[Dawid|Dāwid]]（达¯威德）手下的一�
 ## Source
 
 4006 · מִבְחָר
+
+Nature : personne

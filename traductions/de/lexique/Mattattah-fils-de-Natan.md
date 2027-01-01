@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). Das Griechische gibt einen hebräischen Namen wieder, wohl eine Kurzform von Mattithyāh, „Gabe von Yāh“. Yāh ist selbst eine Kurzform von **YHWH**.
+(*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). Das Griechische gibt einen hebräischen Namen wieder, wohl eine Kurzform von MattithYāh, „Gabe von Yāh“. Yāh ist selbst eine Kurzform von **YHWH**.
 
 ## Der Enkel von Dāwid
 
@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 G3160 · Ματταθά
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

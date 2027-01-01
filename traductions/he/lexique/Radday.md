@@ -32,3 +32,5 @@
 ## Source
 
 7288 · רַדַּי
+
+Nature : personne

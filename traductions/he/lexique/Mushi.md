@@ -50,3 +50,5 @@
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

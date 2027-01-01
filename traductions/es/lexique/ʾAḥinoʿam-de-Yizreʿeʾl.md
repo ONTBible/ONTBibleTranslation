@@ -1,4 +1,4 @@
-# ʾĂḥīnoʿam de Yizřəʿèʾl
+# ʾĂḥīnoʿam de YizřəʿÈʾl
 
 ## Pronunciación
 
@@ -13,9 +13,9 @@
 
 (*ʾĂḥīnoʿam* / אֲחִינֹעַם) Este nombre significa «mi hermano es delicia». La mujer de [[Shaʾul-fils-de-Qish|Shāʾūl]] también lo llevaba.
 
-## Una mujer de Yizřəʿèʾl
+## Una mujer de YizřəʿÈʾl
 
-[[Dawid|Dāwid]] se casa con ella cuando todavía vive en el desierto, perseguido por [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un solo versículo lo cuenta, justo después de su matrimonio con [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). No se conoce ni a su padre ni a su familia, solo su ciudad. Varios lugares se llaman Yizřəʿèʾl. Uno de ellos está en las montañas de [[Yehudah|Yəhūdāh]], en la misma lista que [[Karmel|Kařmèl]], la ciudad de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josué* 15:55-56). Quizá sea el suyo.
+[[Dawid|Dāwid]] se casa con ella cuando todavía vive en el desierto, perseguido por [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un solo versículo lo cuenta, justo después de su matrimonio con [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). No se conoce ni a su padre ni a su familia, solo su ciudad. Varios lugares se llaman YizřəʿÈʾl. Uno de ellos está en las montañas de [[Yehudah|Yəhūdāh]], en la misma lista que [[Karmel|Kařmèl]], la ciudad de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josué* 15:55-56). Quizá sea el suyo.
 
 ## Llevada, luego recuperada
 
@@ -48,3 +48,5 @@ Otra persona lo lleva.
 — · אֲחִינֹעַם
 
 Varias personas llevan este nombre; el número 293 es el de todas ellas.
+
+Nature : personne

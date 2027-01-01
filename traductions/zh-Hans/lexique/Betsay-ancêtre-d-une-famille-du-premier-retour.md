@@ -18,7 +18,7 @@ Bétsāy（贝察¯伊）的家族和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜�
 
 另有一个人也叫这个名字。
 
-- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy（贝察¯伊），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy（贝察¯伊），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@ Bétsāy（贝察¯伊）的家族和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜�
 — · בֵּצָי
 
 叫这个名字的不止一个人；编号 1209 是他们共用的。
+
+Nature : personne

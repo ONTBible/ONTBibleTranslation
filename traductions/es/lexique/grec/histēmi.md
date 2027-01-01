@@ -19,7 +19,7 @@ Una forma frecuente, *hestēka*, lleva las dos juntas: me puse de pie, y aquí e
 
 La Septuaginta, la traducción griega de la Biblia hebrea, usa *histēmi* 294 de las 453 veces por (*ʿāmad* / עָמַד | *histēmi* / ἵστημι), estar de pie. Mucho más rara vez, 62 veces, es (*qūm* / קוּם | *histēmi* / ἵστημι), levantarse.
 
-*ʿĀmad* dice también un servicio. [[ʾEliyyahu|ʾÉliyyāhū]] jura por «**YHWH** […] *ante quien estoy de pie*» (*1 Reyes* 17:1). A los hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]] los apartan «*para estar de pie ante* **YHWH** *para servirle*» (*Deuteronomio* 10:8). Cuando [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ve «*a un* **malʾākh** *del Señor de pie a la derecha del altar del incienso*» (*Lucas* 1:11), se puede reconocer ahí esa postura, en el lugar del servicio.
+*ʿĀmad* dice también un servicio. [[ʾEliyyahu|ʾÉliYYāhū]] jura por «**YHWH** […] *ante quien estoy de pie*» (*1 Reyes* 17:1). A los hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]] los apartan «*para estar de pie ante* **YHWH** *para servirle*» (*Deuteronomio* 10:8). Cuando [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ve «*a un* **malʾākh** *del Señor de pie a la derecha del altar del incienso*» (*Lucas* 1:11), se puede reconocer ahí esa postura, en el lugar del servicio.
 
 ### Sostenerse, no caer
 
@@ -29,7 +29,7 @@ Lo dice también de la *Tōřāh*. ¿La anulamos con la confianza? «*¡Que eso 
 
 ### Treinta monedas
 
-Para pesar, se pone el metal en la balanza, y sirve el mismo verbo. Los jefes de los **kohănīm** tratan con [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: «*le* estēsan *treinta monedas de plata*» (*Mateo* 26:15). Se puede entender «le pesaron», o «le fijaron». En [[Zekharyah-le-naviʾ|Zəkhařyāh]], el hebreo sí lo dice: «*pesaron mi salario, treinta de plata*» (*Zacarías* 11:12), y la Septuaginta ya escribe ahí *estēsan*.
+Para pesar, se pone el metal en la balanza, y sirve el mismo verbo. Los jefes de los **kohănīm** tratan con [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: «*le* estēsan *treinta monedas de plata*» (*Mateo* 26:15). Se puede entender «le pesaron», o «le fijaron». En [[Zekharyah-le-naviʾ|ZəkhařYāh]], el hebreo sí lo dice: «*pesaron mi salario, treinta de plata*» (*Zacarías* 11:12), y la Septuaginta ya escribe ahí *estēsan*.
 
 ## Cómo lo sabemos
 

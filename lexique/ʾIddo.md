@@ -15,7 +15,7 @@
 
 ʾIddō dirige un lieu nommé [[Kasifyaʾ|Kāsifyāʾ]], qu'on ne sait plus situer. Des serviteurs du sanctuaire y vivent. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], en route pour [[Yerushalayim|Yəřūshālayim]], a besoin d'eux. Il lui envoie onze hommes, et met « *des paroles dans leur bouche* » : il leur dicte le message (*Esdras* 8:17).
 
-ʾIddō a dû accepter. Les envoyés reviennent avec [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], un homme avisé, et ses dix-huit parents, puis vingt autres hommes de [[Lewi|Léwī]] et deux cent vingt serviteurs (*Esdras* 8:18-20).
+ʾIddō a dû accepter. Les envoyés reviennent avec [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], un homme avisé, et ses dix-huit parents, puis vingt autres hommes de [[Lewi|Léwī]] et deux cent vingt serviteurs (*Esdras* 8:18-20).
 
 ## D'où nous le savons
 
@@ -26,3 +26,5 @@
 ## Source
 
 112 · אִדּוֹ
+
+Nature : personne

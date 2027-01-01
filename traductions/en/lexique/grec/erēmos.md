@@ -17,7 +17,7 @@ What counts is ==that no one is there==. Grass can grow in it: in a place called
 
 ### The midbāř
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew has (*midbāř* / מִדְבָּר | *erēmos* / ἔρημος) 230 times out of 296. And *midbāř* almost always becomes *erēmos*. It is the country that [[Yisraʾel|Yisřāʾél]] crossed on the way out of [[Mitsrayim|Mitsřayim]]. “*Our fathers ate the manna in the* erēmō” (*John* 6:31); most of them fell there (*1 Corinthians* 10:5).
+In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew has (*midbāř* / מִדְבָּר | *erēmos* / ἔρημος) 230 times out of 296. And *midbāř* almost always becomes *erēmos*. It is the country that [[Yisraʾel|YisřāʾÉl]] crossed on the way out of [[Mitsrayim|Mitsřayim]]. “*Our fathers ate the manna in the* erēmō” (*John* 6:31); most of them fell there (*1 Corinthians* 10:5).
 
 There you hear “*the voice of someone crying out in the* erēmō” (*Mark* 1:3). The Hebrew of *Isaiah* 40:3 can be divided differently: a voice cries out, and it is in the *midbāř* that the road must be cleared.
 

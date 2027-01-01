@@ -17,7 +17,7 @@ The book of *Judges* calls it something else: Timnath Ḥèřès (*Timnath Ḥè
 
 ## The last to be served
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has led [[Yisraʾel|Yisřāʾél]] into the land. He divides the ground among the tribes. ==When everyone has received a share, the people give him one of his own== (*Joshua* 19:49). **YHWH** ordered it so (*Joshua* 19:50).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has led [[Yisraʾel|YisřāʾÉl]] into the land. He divides the ground among the tribes. ==When everyone has received a share, the people give him one of his own== (*Joshua* 19:49). **YHWH** ordered it so (*Joshua* 19:50).
 
 He chooses this town, in the mountains of [[ʾEfrayim|ʾÈfřayim]]. “*He built the town and lived in it*” (*Joshua* 19:50).
 
@@ -25,7 +25,7 @@ He chooses this town, in the mountains of [[ʾEfrayim|ʾÈfřayim]]. “*He buil
 
 He dies at a hundred and ten. He is buried on his own land, at Timnath Sèřaḥ, “*north of Mount [[Gaʿash|Gāʿash]]*” (*Joshua* 24:29-30; *Judges* 2:8-9).
 
-The old Greek translation adds a detail. At Timnath Sèřaḥ were laid the stone knives with which [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had circumcised the sons of [[Yisraʾel|Yisřāʾél]].
+The old Greek translation adds a detail. At Timnath Sèřaḥ were laid the stone knives with which [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had circumcised the sons of [[Yisraʾel|YisřāʾÉl]].
 
 ## Where it is found
 
@@ -45,3 +45,5 @@ The one who rests there: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. The mountain n
 ## Source
 
 8556 · תִּמְנַת סֶרַח
+
+Nature : lieu

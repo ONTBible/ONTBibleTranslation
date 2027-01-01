@@ -1,4 +1,4 @@
-# ʾĔlīhūʾ, son of Bařakhʾél
+# ʾĔlīhūʾ, son of BařakhʾÉl
 
 ## Pronunciation
 
@@ -28,7 +28,7 @@ He speaks for six chapters, stopping several times to catch his breath (*Job* 34
 
 ## See also
 
-House: [[Barakhʾel|Bařakhʾél]], the father.
+House: [[Barakhʾel|BařakhʾÉl]], the father.
 
 ## The same name
 
@@ -49,3 +49,5 @@ Two other people bear it.
 — · אֱלִיהוּא
 
 Several people bear this name; the number 453 belongs to all of them.
+
+Nature : personne

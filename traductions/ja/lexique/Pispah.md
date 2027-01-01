@@ -29,3 +29,5 @@ Pispāh（ピㇲパー）の名は、[[Yitran-fils-de-Tsofaḥ|Yithřān]]（イ
 ## Source
 
 6462 · פִּסְפָּה
+
+Nature : personne

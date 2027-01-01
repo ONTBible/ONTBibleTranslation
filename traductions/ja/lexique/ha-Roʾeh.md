@@ -33,3 +33,5 @@ hā-Řoʾèh（ハー＝ロエ）は、[[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]
 ## Source
 
 7204 · הָרֹאֶה
+
+Nature : personne

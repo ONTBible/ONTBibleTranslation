@@ -12,7 +12,7 @@
 
 （*Yəřémōth* / יְרֵמוֹת）（耶嘞摩¯思）：我们不知道这个名字是什么意思。
 
-## 在 ʿAvdī（亚弗迪¯）和 ʾÉliyyāh（埃利伊雅¯°）之间
+## 在 ʿAvdī（亚弗迪¯）和 ʾÉliYYāh（埃利伊雅¯°）之间
 
 [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（蔼拉¯姆）家有六个人娶了外族女人，Yəřémōth（耶嘞摩¯思）是倒数第二个（*以斯拉记* 10:26）。他的父亲是谁，他是哪座城的人，他妻子是哪一族的，我们都不知道。下一节，另一家，就是 [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）家，又有一个 [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]]（耶嘞摩¯思）。[[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]（巴¯尼¯）家还有[[Yeremot-de-la-famille-de-Bani|第三个]]。这是三个不同的人，都是从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，在同一次调查里登记下来的。
 
@@ -37,3 +37,5 @@
 — · יְרֵמוֹת
 
 叫这个名字的不止一个人；编号 3406 是他们共用的。
+
+Nature : personne

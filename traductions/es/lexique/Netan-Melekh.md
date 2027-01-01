@@ -17,7 +17,7 @@
 
 Unos reyes de [[Yehudah|Yəhūdāh]] habían ofrecido caballos y carros al sol, como a un dios. Los caballos estaban en la entrada misma del templo de **YHWH**, cerca de la sala de Nəthan-Mèlèkh. Él es un *sāřīs*, un hombre al servicio del palacio.
 
-El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] hace quitar los caballos. «*Los carros del sol, los quemó en el fuego*» (*2 Reyes* 23:11). ¿Se ocupaba Nəthan-Mèlèkh de esos caballos? El versículo no lo dice. Su nombre solo sirve para situar el lugar.
+El **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] hace quitar los caballos. «*Los carros del sol, los quemó en el fuego*» (*2 Reyes* 23:11). ¿Se ocupaba Nəthan-Mèlèkh de esos caballos? El versículo no lo dice. Su nombre solo sirve para situar el lugar.
 
 ## Cómo lo sabemos
 
@@ -28,3 +28,5 @@ El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] hace quitar los caballos. «*Los
 ## Source
 
 5419 · נְתַן־מֶלֶךְ
+
+Nature : personne

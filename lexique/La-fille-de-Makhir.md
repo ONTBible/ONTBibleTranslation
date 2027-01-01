@@ -19,3 +19,5 @@ Le livre ne dit pas comment elle s'appelle. Il la nomme par son père, « *la f
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -29,3 +29,5 @@ Son: [[ʾElidad|ʾĔlīdād]].
 ## Source
 
 3692 · כִּסְלוֹן
+
+Nature : personne

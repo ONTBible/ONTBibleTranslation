@@ -12,7 +12,7 @@
 
 The (*sfagion* / σφάγιον) is the animal whose throat is cut as an offering, the victim. Greek uses it mostly in the plural, *sfagia*. It was also said of human beings, given as victims for their country.
 
-Before his judges, [[Stefanos]] quotes the **nəvīʾīm**: “*Did you bring me* sfagia *and sacrifices, for forty years in the wilderness, house* of [[Yisraʾel|Yisřāʾél]]*?*” (*Acts of the Apostles* 7:42). The way the Greek is phrased expects the answer “no”. In the Hebrew of *Amos* 5:25, the word is *zəvāḥīm*, sacrifices.
+Before his judges, [[Stefanos]] quotes the **nəvīʾīm**: “*Did you bring me* sfagia *and sacrifices, for forty years in the wilderness, house* of [[Yisraʾel|YisřāʾÉl]]*?*” (*Acts of the Apostles* 7:42). The way the Greek is phrased expects the answer “no”. In the Hebrew of *Amos* 5:25, the word is *zəvāḥīm*, sacrifices.
 
 ## How we know this
 

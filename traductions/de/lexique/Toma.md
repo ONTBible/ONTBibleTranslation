@@ -16,7 +16,7 @@ Die Texte sagen nie, ==wessen Zwilling er ist==. Der Name bezeichnet ein Band, d
 
 ## Was die Bəsōřōth daraus machen
 
-Er steht in den vier Listen der Zwölf (*Matthäus* 10:3; *Markus* 3:18; *Lukas* 6:15; *Apostelgeschichte* 1:13), und in den ersten drei direkt neben [[Mattityahu|Mattithyāhū]]. Sonst lässt nur *Johannes* ihn sprechen — dreimal, und jedes Mal, ==um etwas Einfaches laut auszusprechen==.
+Er steht in den vier Listen der Zwölf (*Matthäus* 10:3; *Markus* 3:18; *Lukas* 6:15; *Apostelgeschichte* 1:13), und in den ersten drei direkt neben [[Mattityahu|MattithYāhū]]. Sonst lässt nur *Johannes* ihn sprechen — dreimal, und jedes Mal, ==um etwas Einfaches laut auszusprechen==.
 
 Beim ersten Mal beschließt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], nach [[Yehudah|Yəhūdāh]] zurückzugehen, wo man ihn kurz zuvor steinigen wollte. Die anderen erinnern ihn an die Gefahr. Toma sagt: „*Gehen auch wir, um mit ihm zu sterben*“ (*Johannes* 11:16).
 
@@ -30,7 +30,7 @@ Ein letztes Mal begegnet man ihm am Ufer des Sees, unter denen, die mit [[Kéfā
 
 ## Siehe auch
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Řivqāh]], für die ersten Zwillinge des Korpus. [[Mattityahu|Mattithyāhū]], mit dem ihn die Listen zu einem Paar verbinden. [[Kéfāʾ]], mit dem er wieder fischen geht. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] und [[Řivqāh]], für die ersten Zwillinge des Korpus. [[Mattityahu|MattithYāhū]], mit dem ihn die Listen zu einem Paar verbinden. [[Kéfāʾ]], mit dem er wieder fischen geht. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Langue : araméen
 Der Name ist uns nur aus dem Griechischen der *Bəsōřōth* bekannt, Θωμᾶς, das ein aramäisches Wort umschreibt — und *Johannes* übersetzt es sofort ins Griechische, Δίδυμος. ==Keine hebräische Nummer kann ihm zugeordnet werden==, und der genaue Vokal des Aramäischen lässt sich nicht angeben, ohne ihn zu erfinden.
 
 Wurzel: 8380 · *təʾōm*, der Zwilling, der im hebräischen Text viermal steht: zweimal in der *Genesis* (25:24; 38:27), zweimal im *Hohelied*, für die Zwillingskitze einer Gazelle.
+
+Nature : personne

@@ -49,3 +49,5 @@ The city people have recognized in it: [[Yerushalayim|Yəřūshālayim]], and it
 ## Source
 
 4179 · מֹרִיָּה
+
+Nature : lieu

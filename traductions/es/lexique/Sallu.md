@@ -27,3 +27,5 @@ Sallū vuelve de [[Bavel|Bāvèl]] con los primeros exiliados. Es jefe de una fa
 — · סַלּוּ
 
 Varias personas llevan este nombre; el número 5543 es el de todas ellas.
+
+Nature : personne

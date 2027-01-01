@@ -18,7 +18,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** of [[ʾAssur|ʾAshshūř]], wants [[Yerushalayim|Yəřūshālayim]] to surrender. He sends an army and three men. Řavshāqéh is the one who speaks.
 
-Three officials come out of the city to listen to him: [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. He asks them: “*What is this trust that you have?*” (*2 Kings* 18:19). The question is for their **mèlèkh**, [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Three officials come out of the city to listen to him: [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. He asks them: “*What is this trust that you have?*” (*2 Kings* 18:19). The question is for their **mèlèkh**, [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 He takes apart each support. [[Mitsrayim|Mitsřayim]]? “*A broken reed*” that pierces the hand of anyone who leans on it. The army? He offers two thousand horses, if the city can find enough riders to mount them. **YHWH**? It is he, he says, who sent me to destroy this land (*2 Kings* 18:25).
 
@@ -32,9 +32,9 @@ He also makes them an offer. Let them come out, and each will eat from his own v
 
 ## No one answers him
 
-The people are silent. [[Ḥizqiyyahu|Ḥizqiyyāhū]] has ordered it: “*You shall not answer him*” (*2 Kings* 18:36). The three envoys go back in, their clothes torn, and report his words to the **mèlèkh**.
+The people are silent. [[Ḥizqiyyahu|ḤizqiYYāhū]] has ordered it: “*You shall not answer him*” (*2 Kings* 18:36). The three envoys go back in, their clothes torn, and report his words to the **mèlèkh**.
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] sends word to [[Yeshaʿyahu|Yəshaʿyāhū]]. Perhaps, he says, **YHWH** will hear “*all the words of Řavshāqéh*”, sent to insult the living **ʾĔlohīm** (*2 Kings* 19:4). The **nāvīʾ** answers that they must not be afraid.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] sends word to [[Yeshaʿyahu|YəshaʿYāhū]]. Perhaps, he says, **YHWH** will hear “*all the words of Řavshāqéh*”, sent to insult the living **ʾĔlohīm** (*2 Kings* 19:4). The **nāvīʾ** answers that they must not be afraid.
 
 Řavshāqéh leaves again. His master has already left [[Lakhish|Lākhīsh]]. He finds him attacking another town, [[Livnah|Livnāh]] (*2 Kings* 19:8). After that, the text no longer speaks of him.
 
@@ -47,3 +47,5 @@ The people are silent. [[Ḥizqiyyahu|Ḥizqiyyāhū]] has ordered it: “*You s
 ## Source
 
 7262 · רַבְשָׁקֵה
+
+Nature : personne

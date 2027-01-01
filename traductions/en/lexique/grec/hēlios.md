@@ -21,7 +21,7 @@ It sets the rhythm of life. In [[Kefar-Naḥum|Kəfař-Naḥūm]], when evening 
 
 ### When it goes out
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος), in 124 of the 133 uses compared. This is the word found in [[Yoʾel|Yōʾél]], whom [[Kefaʾ|Kéfāʾ]] quotes: “*the* hēlios *will be changed into darkness and the moon into blood*” (*Acts of the Apostles* 2:20; *Joel* 3:4 (2:31)).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*shèmèsh* / שֶׁמֶשׁ | *hēlios* / ἥλιος), in 124 of the 133 uses compared. This is the word found in [[Yoʾel|YōʾÉl]], whom [[Kefaʾ|Kéfāʾ]] quotes: “*the* hēlios *will be changed into darkness and the moon into blood*” (*Acts of the Apostles* 2:20; *Joel* 3:4 (2:31)).
 
 *Revelation*, which uses it thirteen times, ends with a city where it is no longer of use. The city “*has no need of the* hēliou *or of the moon to give it light, for the* **Kāvōd** *of* **ʾĔlohīm** *has lit it up*” (*Revelation* 21:23).
 

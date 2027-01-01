@@ -33,3 +33,5 @@
 ## Source
 
 2765 · חֳרֵם
+
+Nature : lieu

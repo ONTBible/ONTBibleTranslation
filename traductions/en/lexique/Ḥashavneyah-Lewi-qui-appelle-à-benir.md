@@ -1,4 +1,4 @@
-# Ḥăshavnəyāh, Léwī who calls people to bless
+# ḤăshavnəYāh, Léwī who calls people to bless
 
 ## Pronunciation
 
@@ -12,19 +12,19 @@
 
 ## The **Shém**
 
-(*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) may mean “thought of Yāh”, from *ḥāshav*, to think, to count. Yāh is a short form of **YHWH**.
+(*ḤăshavnəYāh* / חֲשַׁבְנְיָה) may mean “thought of Yāh”, from *ḥāshav*, to think, to count. Yāh is a short form of **YHWH**.
 
 ## A long prayer
 
-Ḥăshavnəyāh is the fourth of the eight [[Lewi|Ləwiyyim]] who say to the people: “*Stand up, bless **YHWH** your God*” (*Nehemiah* 9:5). The prayer that follows fills all the rest of the chapter. It starts from the sky and the earth, passes through [[ʾAvraham|ʾAvřāhām]] and the going out from [[Mitsrayim|Mitsřayim]], and ends in the present: “*here we are today, servants*” (*Nehemiah* 9:36).
+ḤăshavnəYāh is the fourth of the eight [[Lewi|Ləwiyyim]] who say to the people: “*Stand up, bless **YHWH** your God*” (*Nehemiah* 9:5). The prayer that follows fills all the rest of the chapter. It starts from the sky and the earth, passes through [[ʾAvraham|ʾAvřāhām]] and the going out from [[Mitsrayim|Mitsřayim]], and ends in the present: “*here we are today, servants*” (*Nehemiah* 9:36).
 
-We do not know which of the eight speaks it, nor whether they say it together. The other [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] is the father of a man who repaired the wall.
+We do not know which of the eight speaks it, nor whether they say it together. The other [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]] is the father of a man who repaired the wall.
 
 ## The same name
 
 One other person bears it.
 
-- [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh, father of Ḥattūsh]]
+- [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh, father of Ḥattūsh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · חֲשַׁבְנְיָה
 
 Several people bear this name; the number 2813 belongs to all of them.
+
+Nature : personne

@@ -18,18 +18,18 @@ Il y a vingt-quatre groupes de chanteurs, et chacun aura son tour. Pour fixer l'
 
 Sa maison : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] son père.
 
-Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]] et [[ʾAsarʾelah|ʾĂsařʾélāh]].
+Ses frères : [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Netanyah-fils-d-ʾAsaf|NəthanYāh]] et [[ʾAsarʾelah|ʾĂsařʾélāh]].
 
 ## Le même nom
 
 Neuf autres personnes le portent.
 
 - [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la seconde famille de Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, appelé Barsabbas]]
 - [[Yosef-fils-de-Ionan|Yōséf, fils de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, fils de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, fils de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, fils de Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, père de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, époux de Miřyām]]
@@ -45,3 +45,5 @@ Neuf autres personnes le portent.
 — · יוֹסֵף
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.
+
+Nature : personne

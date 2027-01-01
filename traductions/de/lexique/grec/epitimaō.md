@@ -22,7 +22,7 @@ Auch die Jünger tun es, und zwar zu Unrecht: gegenüber Leuten, die Kinder brin
 
 ### Den Tadel dem Herrn überlassen
 
-Vor dem *diabolos*, dem Ankläger, wagt [[Mikhaʾel|Mīkhāʾél]] kein beleidigendes Urteil. Er sagt nur: „*Der Herr* epitimēsai *dich*“ (*Judas* 1:9). Der Satz ähnelt sehr dem in *Sacharja* 3:2, der sich an **ha-sātān** richtet, und dort steht im Hebräischen *gāʿař*.
+Vor dem *diabolos*, dem Ankläger, wagt [[Mikhaʾel|MīkhāʾÉl]] kein beleidigendes Urteil. Er sagt nur: „*Der Herr* epitimēsai *dich*“ (*Judas* 1:9). Der Satz ähnelt sehr dem in *Sacharja* 3:2, der sich an **ha-sātān** richtet, und dort steht im Hebräischen *gāʿař*.
 
 ## Woher wir das wissen
 

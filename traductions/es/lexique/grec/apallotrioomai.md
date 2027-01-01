@@ -10,7 +10,7 @@
 
 *Allotrios* es «lo que es de otro». El verbo (*apallotrioomai* / ἀπαλλοτριόομαι) dice que uno se ha vuelto ese otro: ==ajeno a aquello de lo que podría formar parte==. Los griegos lo usaban también para un bien que pasa a otras manos.
 
-En los tres versículos donde aparece, describe a los **gōyim**, o lo que uno era antes. A los efesios la carta les recuerda: ustedes estaban «apēllotriōmenoi *de la comunidad* de [[Yisraʾel|Yisřāʾél]] *y eran extraños a las* **bəřīthōth** *de la promesa*» (*Efesios* 2:12). A los colosenses: «*ustedes, que eran antes* apēllotriōmenous *y enemigos por el pensamiento*» (*Colosenses* 1:21). Las dos veces, un «*pero ahora*» viene enseguida. El tercer uso habla de los **gōyim** separados de la vida de **ʾĔlohīm** (*Efesios* 4:18).
+En los tres versículos donde aparece, describe a los **gōyim**, o lo que uno era antes. A los efesios la carta les recuerda: ustedes estaban «apēllotriōmenoi *de la comunidad* de [[Yisraʾel|YisřāʾÉl]] *y eran extraños a las* **bəřīthōth** *de la promesa*» (*Efesios* 2:12). A los colosenses: «*ustedes, que eran antes* apēllotriōmenous *y enemigos por el pensamiento*» (*Colosenses* 1:21). Las dos veces, un «*pero ahora*» viene enseguida. El tercer uso habla de los **gōyim** separados de la vida de **ʾĔlohīm** (*Efesios* 4:18).
 
 La Septuaginta lo usa poco. Se lo encuentra en un salmo, donde un hombre se queja: «*me he vuelto un extraño para mis hermanos*» (*Salmos* 69:9 (69:8)).
 

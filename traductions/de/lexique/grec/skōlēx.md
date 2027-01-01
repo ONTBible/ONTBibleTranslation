@@ -12,7 +12,7 @@ Der Regenwurm, die Larve eines Insekts, was im Holz oder im Mist wimmelt: All da
 
 An fünf von sechs verglichenen Stellen setzt die Septuaginta, die griechische Übersetzung der hebräischen Bibel, dieses Wort dort, wo das Hebräische (*tōlaʿath* / תּוֹלַעַת | *skōlēx* / σκώληξ) hat, den Wurm, oder die verwandte Form *tōléʿāh*.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von der Gehenna, „*wo ihr* skōlēx *nicht stirbt und das Feuer nicht erlischt*“ (*Markus* 9:48). Der Satz stammt vom Ende des Buches [[Yeshaʿyahu|Yəshaʿyāhū]] (*Jesaja* 66:24). Dort geht man hinaus und sieht Leichen, die der Menschen, die sich gegen **YHWH** aufgelehnt haben.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von der Gehenna, „*wo ihr* skōlēx *nicht stirbt und das Feuer nicht erlischt*“ (*Markus* 9:48). Der Satz stammt vom Ende des Buches [[Yeshaʿyahu|YəshaʿYāhū]] (*Jesaja* 66:24). Dort geht man hinaus und sieht Leichen, die der Menschen, die sich gegen **YHWH** aufgelehnt haben.
 
 ## Woher wir das wissen
 

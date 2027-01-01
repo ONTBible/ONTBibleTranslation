@@ -31,13 +31,13 @@ Una de esas ciudades se llama Béth Lāḥèm. Es otra, no la de [[Dawid|Dāwid]
 
 Cuando [[Baraq|Bāřāq]] va a luchar contra los carros de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], llama a dos tribus: Zəvūlun y [[Naftali|Naftālī]] (*Jueces* 4:10). Diez mil hombres lo siguen a pie. El canto de victoria habla de ellos con respeto: «*Zəvūlun es un pueblo que despreció su **nèfèsh** hasta morir*» (*Jueces* 5:18). Aquí, la **nèfèsh** es la vida misma.
 
-Un hombre de esta tribu, [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], juzgó a [[Yisraʾel|Yisřāʾél]] durante diez años (*Jueces* 12:11). Y cincuenta mil vienen a [[Ḥevron|Ḥèvřōn]] para hacer de [[Dawid|Dāwid]] su **mèlèkh**. El hebreo dice con belleza que vienen «*sin un **lév** y un **lév***» (*1 Crónicas* 12:34 (12:33)): el **lév** es el lugar donde se decide, y estos hombres solo tienen uno.
+Un hombre de esta tribu, [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], juzgó a [[Yisraʾel|YisřāʾÉl]] durante diez años (*Jueces* 12:11). Y cincuenta mil vienen a [[Ḥevron|Ḥèvřōn]] para hacer de [[Dawid|Dāwid]] su **mèlèkh**. El hebreo dice con belleza que vienen «*sin un **lév** y un **lév***» (*1 Crónicas* 12:34 (12:33)): el **lév** es el lugar donde se decide, y estos hombres solo tienen uno.
 
 ## Humillada, y luego levantada
 
 En tiempos de [[ʾAssur|ʾAshshūř]], este país es uno de los primeros aplastados. El libro de *Isaías* lo nombra con [[Naftali|Naftālī]], y anuncia que su abatimiento no durará (*Isaías* 8:23 (9:1)).
 
-Un poco más tarde, los corredores de [[Ḥizqiyyahu|Yəḥizqiyyāhū]] llegan hasta Zəvūlun para invitar a la gente a la fiesta de Pèsaḥ. Se ríen de ellos. Aun así, algunos vienen a [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 30:10-11).
+Un poco más tarde, los corredores de [[Ḥizqiyyahu|YəḥizqiYYāhū]] llegan hasta Zəvūlun para invitar a la gente a la fiesta de Pèsaḥ. Se ríen de ellos. Aun así, algunos vienen a [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 30:10-11).
 
 ## En griego
 
@@ -47,11 +47,11 @@ El griego lo llama (*Zaboulōn* / Ζαβουλών). Frente al hebreo (*Zəvūlu
 
 ## Ver también
 
-Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Leʾah|Léʾāh]], su madre.
+Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], su padre, y [[Leʾah|Léʾāh]], su madre.
 
 Sus hermanos y hermanas: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Sus hijos: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] y [[Yaḥleʾel|Yaḥləʾél]].
+Sus hijos: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] y [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -64,3 +64,5 @@ Sus hijos: [[Sered|Sèřèd]], [[ʾElon-fils-de-Zevulun|ʾÉlōn]] y [[Yaḥleʾ
 
 2074 · זְבוּלֻן
 G2194 · Ζαβουλών
+
+Nature : personne · peuple · lieu

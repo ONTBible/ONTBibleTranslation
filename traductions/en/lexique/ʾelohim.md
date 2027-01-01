@@ -42,7 +42,7 @@ Grammarians speak of a plural ==of fullness==: it does not count, it gathers int
 
 English must choose: *God* with a capital, or *a god* without. Hebrew has no capitals. It writes the same word and lets the sentence tell you.
 
-For the word is used for others too. The first Word forbids “*other* ʾĕlohīm” (Exodus 20:3). And when the woman of [[ʿEn-Dor|ʿÉn-Dōř]] sees [[Shemuʾel|Shəmūʾél]] coming up from among the dead, she says: “*I see* ʾĕlohīm *coming up from the earth*” (1 Samuel 28:13). Most often the word names ==what goes beyond the condition of humans==; the verb and the story say who is being spoken of.
+For the word is used for others too. The first Word forbids “*other* ʾĕlohīm” (Exodus 20:3). And when the woman of [[ʿEn-Dor|ʿÉn-Dōř]] sees [[Shemuʾel|ShəmūʾÉl]] coming up from among the dead, she says: “*I see* ʾĕlohīm *coming up from the earth*” (1 Samuel 28:13). Most often the word names ==what goes beyond the condition of humans==; the verb and the story say who is being spoken of.
 
 ## The far and the near
 
@@ -55,7 +55,7 @@ The statue said, where the king was not: ==here, it is he who reigns==. So you c
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, around 1008. The word appears in it about 2,600 times. All the uses of *bāřāʾ* in it have been looked at one by one.
-- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֱלֹהִים. There they list the gods of the nations, the heavenly beings, the shade of Shəmūʾél, then the God of Yisřāʾél.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֱלֹהִים. There they list the gods of the nations, the heavenly beings, the shade of ShəmūʾÉl, then the God of YisřāʾÉl.
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), paragraph 124, on this plural. He considers it very unlikely that it is a remnant of polytheism. Paragraph 145 deals with the few verbs in the plural.
 - John H. Walton, “Creation in Genesis 1:1–2:3 and the Ancient Near East”, *Calvin Theological Journal* 43, 2008, pages 48 to 63. To exist is to have a function: pages 56-57. The rest of the gods in their temple: pages 60-61.
 - [*Enūma eliš*, the Babylonian poem of creation](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), tablet VI, lines 51 to 54, in the edition of the Electronic Babylonian Library.
@@ -66,4 +66,4 @@ The statue said, where the king was not: ==here, it is he who reigns==. So you c
 
 430 · אֱלֹהִים
 
-Nature : mot
+Nature : nom divin

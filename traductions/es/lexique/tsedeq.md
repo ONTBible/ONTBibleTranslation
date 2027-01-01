@@ -31,7 +31,7 @@ El juez tiene la misma obligación que el vendedor: «*Con **tsèdèq** juzgará
 
 La palabra va a menudo con el **mishpāt**, la decisión del juez: treinta versículos las tienen juntas. Mira cómo encajan. Se dicta «*un* **mishpāt** *de* **tsèdèq**» (*Deuteronomio* 16:18). Y el versículo siguiente avisa de que el **mishpāt** sí puede torcerse: «*no torcerás el* **mishpāt**» (16:19). Un salmo espera el movimiento inverso: «*hasta el* **tsèdèq** *volverá el* **mishpāt**» (*Salmos* 94:15). ==El **tsèdèq** es la medida; el **mishpāt**, la decisión que se pesa con ella.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] mira [[Yerushalayim|Yəřūshālayim]] y recuerda: «*El **tsèdèq** pasaba allí la noche, ¡y ahora asesinos!*» (*Isaías* 1:21) Habla de él como de un vecino que se fue de la casa. Un día, dice, la llamarán de nuevo «*ciudad del* **tsèdèq**» (*Isaías* 1:26).
+[[Yeshaʿyahu|YəshaʿYāhū]] mira [[Yerushalayim|Yəřūshālayim]] y recuerda: «*El **tsèdèq** pasaba allí la noche, ¡y ahora asesinos!*» (*Isaías* 1:21) Habla de él como de un vecino que se fue de la casa. Un día, dice, la llamarán de nuevo «*ciudad del* **tsèdèq**» (*Isaías* 1:26).
 
 ## Un rey que lleva ese nombre
 

@@ -1,4 +1,4 @@
-# Səřāyāh, le secrétaire de Dāwid
+# SəřāYāh, le secrétaire de Dāwid
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « **YHWH** persiste », « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
+(*SəřāYāh* / שְׂרָיָה). Le nom veut dire « **YHWH** persiste », « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
 
 ## Celui qui écrit
 
-[[Dawid|Dāwid]] règne sur tout [[Yisraʾel|Yisřāʾél]]. Le texte énumère ses hommes : un chef d'armée, un homme chargé de rappeler les affaires, deux **kohănīm**, et « *Səřāyāh, secrétaire* » (*2 Samuel* 8:17).
+[[Dawid|Dāwid]] règne sur tout [[Yisraʾel|YisřāʾÉl]]. Le texte énumère ses hommes : un chef d'armée, un homme chargé de rappeler les affaires, deux **kohănīm**, et « *SəřāYāh, secrétaire* » (*2 Samuel* 8:17).
 
 Le mot hébreu, *sōféř*, désigne celui qui écrit et qui compte. À la cour, les lettres et les listes passent par ses mains. La Bible ne rapporte pourtant aucun texte écrit par lui.
 
@@ -22,22 +22,22 @@ Le mot hébreu, *sōféř*, désigne celui qui écrit et qui compte. À la cour,
 
 Les autres listes placent au même poste un nom chaque fois différent. *1 Chroniques* 18:16 écrit Shawshāʾ. *2 Samuel* 20:25 en donne une troisième forme, que les copistes eux-mêmes ont corrigée. Il s'agit sans doute du même homme, peut-être un étranger dont le nom était difficile à écrire en hébreu.
 
-Sous [[Shelomoh|Shəlomoh]], deux frères sont secrétaires à leur tour : [[ʾEliḥoref|ʾĔlīḥořèf]] et [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]], « *fils de Shīshāʾ* » (*1 Rois* 4:3). Si Shīshāʾ est encore une forme de ce nom, ==les fils ont repris le métier de leur père==.
+Sous [[Shelomoh|Shəlomoh]], deux frères sont secrétaires à leur tour : [[ʾEliḥoref|ʾĔlīḥořèf]] et [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]], « *fils de Shīshāʾ* » (*1 Rois* 4:3). Si Shīshāʾ est encore une forme de ce nom, ==les fils ont repris le métier de leur père==.
 
 ## Voir aussi
 
-Ses enfants : [[ʾEliḥoref|ʾĔlīḥořèf]] et [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
+Ses enfants : [[ʾEliḥoref|ʾĔlīḥořèf]] et [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, fils d'ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, fils de Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, fils de Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, fils de Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, fils de ʿĂsīʾél]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, revenu avec Zəřubbāvèl]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, fils d'ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, fils de NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, fils de Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, fils de Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, fils de ʿĂsīʾÉl]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, revenu avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 
@@ -50,3 +50,5 @@ Six autres personnes le portent.
 — · שְׂרָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8304 est le leur à toutes.
+
+Nature : personne

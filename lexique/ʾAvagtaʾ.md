@@ -26,3 +26,5 @@ Le mot hébreu pour ces hommes est *sāřīsīm* : des serviteurs du palais, sou
 ## Source
 
 5 · אֲבַגְתָא
+
+Nature : personne

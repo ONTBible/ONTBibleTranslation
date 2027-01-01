@@ -49,10 +49,6 @@ The English name has another story. The book tells the king to have “*a copy o
 - [The Septuagint, *Deuteronomy* 17](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=17), where verse 18 has τὸ δευτερονόμιον τοῦτο.
 - For sentences that do what they say: [Mitchell Green, “Speech Acts”, *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/speech-acts/), 2020. For “word” as a promise in English: [*The American Heritage Dictionary*, *word*](https://www.ahdictionary.com/word/search.html?q=word).
 
-## Formes
-
-dəvāřīm
-
 ## Source
 
 1697 · דָּבָר

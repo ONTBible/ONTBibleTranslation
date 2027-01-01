@@ -13,7 +13,7 @@
 
 ## Delante de todo el mundo
 
-En el campamento de [[Shittim|Shittīm]], unos hombres de [[Yisraʾel|Yisřāʾél]] se han apegado al dios [[Peʿor|Baʿal Pəʿōř]]. Una plaga mata a miles de personas. El pueblo llora ante la tienda de **YHWH**.
+En el campamento de [[Shittim|Shittīm]], unos hombres de [[Yisraʾel|YisřāʾÉl]] se han apegado al dios [[Peʿor|Baʿal Pəʿōř]]. Una plaga mata a miles de personas. El pueblo llora ante la tienda de **YHWH**.
 
 En ese momento, Zimřī, un jefe de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], pasa ante sus ojos con [[Kozbi|Kozbī]], una mujer de [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], el nieto de [[ʾAharon|ʾAhăřon]], toma una lanza, los sigue y los mata a los dos. ==La plaga se detiene== (*Números* 25:6-8).
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · זִמְרִי
 
 Varias personas llevan este nombre; el número 2174 es el de todas ellas.
+
+Nature : personne

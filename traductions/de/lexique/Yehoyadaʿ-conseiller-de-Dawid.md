@@ -14,19 +14,19 @@
 
 ## Nach ʾĂḥīthofèl
 
-Der Ratgeber, auf den [[Dawid|Dāwid]] am meisten hörte, war [[ʾAḥitofel|ʾĂḥīthofèl]]. Er verriet ihn, um [[ʾAvshalom|ʾAvshālōm]] zu folgen, dem aufständischen Sohn. Als er dann sah, dass man nicht mehr auf seinen Rat hörte, erhängte er sich (*2. Samuel* 17:23). Man musste ihn ersetzen. „*Nach [[ʾAḥitofel|ʾĂḥīthofèl]] Yəhōyādāʿ, Sohn von [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], und [[ʾEvyatar|ʾÈvyāthāř]]*“ (*1. Chronik* 27:34). Zu zweit nehmen sie also seinen Platz ein. [[ʾEvyatar|ʾÈvyāthāř]] ist ein **kohén**, ein Mann, der am Altar dient. Von Yəhōyādāʿ kennt man nur den Namen und den Vater.
+Der Ratgeber, auf den [[Dawid|Dāwid]] am meisten hörte, war [[ʾAḥitofel|ʾĂḥīthofèl]]. Er verriet ihn, um [[ʾAvshalom|ʾAvshālōm]] zu folgen, dem aufständischen Sohn. Als er dann sah, dass man nicht mehr auf seinen Rat hörte, erhängte er sich (*2. Samuel* 17:23). Man musste ihn ersetzen. „*Nach [[ʾAḥitofel|ʾĂḥīthofèl]] Yəhōyādāʿ, Sohn von [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], und [[ʾEvyatar|ʾÈvyāthāř]]*“ (*1. Chronik* 27:34). Zu zweit nehmen sie also seinen Platz ein. [[ʾEvyatar|ʾÈvyāthāř]] ist ein **kohén**, ein Mann, der am Altar dient. Von Yəhōyādāʿ kennt man nur den Namen und den Vater.
 
 ## Siehe auch
 
-Das Haus: [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], der Vater.
+Das Haus: [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén vor Tsəfanyāh]]
+- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén vor TsəfanYāh]]
 - [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ, Mann von Yəhōshèvaʿ]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, Vater von Bənāyāhū]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, Vater von BənāYāhū]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · יְהוֹיָדָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 3077 gehört ihnen allen.
+
+Nature : personne

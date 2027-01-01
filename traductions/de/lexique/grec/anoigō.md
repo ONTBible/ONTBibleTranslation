@@ -14,13 +14,13 @@ Der Riegel geht zurück, und die Tür gibt nach. Bei Nacht „*öffnete*“ ein 
 
 Am häufigsten steht es in der *Offenbarung*, an 27 von 77 Stellen. Dort werden Siegel und Bücher geöffnet, und eine Frage lässt alles stillstehen: „*Wer ist würdig, die Schriftrolle zu öffnen?*“ (*Offenbarung* 5:2).
 
-Auch der **shāmayim** öffnet sich. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] und den anderen: „*Ihr werdet den* **shāmayim** *offen sehen und die* **malʾākhīm** *von* **ʾĔlohīm**, *wie sie hinauf- und herabsteigen*“ (*Johannes* 1:51). Die griechische Form sagt, dass er offen ist und offen bleibt.
+Auch der **shāmayim** öffnet sich. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] und den anderen: „*Ihr werdet den* **shāmayim** *offen sehen und die* **malʾākhīm** *von* **ʾĔlohīm**, *wie sie hinauf- und herabsteigen*“ (*Johannes* 1:51). Die griechische Form sagt, dass er offen ist und offen bleibt.
 
 ### Den Mund öffnen
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *anoigō* fast immer an derselben Stelle ein: An 73 von 93 verglichenen Stellen hat das Hebräische (*pātaḥ* / פָּתַח | *anoigō* / ἀνοίγω). Die beiden Verben decken sich gut, und mit dem hebräischen Wort hat das Griechische auch eine Wendung übernommen: ==Den Mund öffnen heißt anfangen zu reden==. „*Danach öffnete* [[ʾIyyov|ʾIyyōv]] *seinen Mund*“ (*Ijob* 3:1), und seine Rede folgt.
 
-Bei [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der monatelang stumm war, wird der Ausdruck wieder ganz wörtlich: „*Sein Mund wurde im selben Augenblick geöffnet und seine Zunge, und er redete und segnete* **ʾĔlohīm**“ (*Lukas* 1:64).
+Bei [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], der monatelang stumm war, wird der Ausdruck wieder ganz wörtlich: „*Sein Mund wurde im selben Augenblick geöffnet und seine Zunge, und er redete und segnete* **ʾĔlohīm**“ (*Lukas* 1:64).
 
 Nicht immer hört man gern, was aus einem offenen Mund kommt. [[Shaʾul-de-Tarsos|Shāʾūl]] greift einen Psalm auf: „*Ihre Kehle ist ein offenes Grab*“ (*Römer* 3:13). Im Hebräischen steht dort dasselbe *pātaḥ*, als Partizip: *qèvèř pātūaḥ* (*Psalmen* 5:10).
 

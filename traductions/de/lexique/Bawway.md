@@ -13,7 +13,7 @@
 
 ## Die andere Hälfte von Qəʿīlāh
 
-Bawway ist der **sař**, das Oberhaupt, einer Hälfte des Bezirks [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] leitet die andere. Die beiden Hälften bessern Seite an Seite die Mauer von [[Yerushalayim|Yəřūshālayim]] aus (*Nehemia* 3:17-18).
+Bawway ist der **sař**, das Oberhaupt, einer Hälfte des Bezirks [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]] leitet die andere. Die beiden Hälften bessern Seite an Seite die Mauer von [[Yerushalayim|Yəřūshālayim]] aus (*Nehemia* 3:17-18).
 
 Sechs Verse weiter bessert [[Binnuy-fils-de-Ḥenadad|Binnūy]], ebenfalls Sohn von [[Ḥenadad-pere-de-Binnuy|Ḥénādād]], „*einen zweiten Abschnitt*“ aus (*Nehemia* 3:24). Im Hebräischen sehen sich die beiden Namen ähnlich. Vielleicht ist es derselbe Mann, dessen Name falsch abgeschrieben wurde, oder es sind zwei Brüder.
 
@@ -30,3 +30,5 @@ Das Haus: [[Ḥenadad-pere-de-Bawway|Ḥénādād]], der Vater.
 ## Source
 
 942 · בַּוַּי
+
+Nature : personne

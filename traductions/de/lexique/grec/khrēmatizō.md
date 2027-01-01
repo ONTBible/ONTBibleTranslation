@@ -11,7 +11,7 @@
 
 Am Anfang gehört (*khrēmatizō* / χρηματίζω) zu den Geschäften: verhandeln, in einer Versammlung eine Frage behandeln. Dann sagt man es vom Beamten oder vom König, der seine Antwort gibt, und vom Gott, der dem antwortet, der ihn befragt.
 
-Hier sprechen sieben von neun Stellen von einer Weisung oder Warnung, die von Gott kommt. Die Magier kehren auf einem anderen Weg heim, „*im Traum* khrēmatisthentes, *nicht zu* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] *zurückzukehren*“ (*Matthäus* 2:12). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben fünf von acht Stellen (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω) wieder, „sprechen“. Man liest es im Buch von [[Yirmeyahu|Yiřməyāhū]], wenn **YHWH** zu ihm spricht (*Jeremia* 30:2) oder wenn er dem Volk sagen soll, was **YHWH** befohlen hat (*Jeremia* 26:2).
+Hier sprechen sieben von neun Stellen von einer Weisung oder Warnung, die von Gott kommt. Die Magier kehren auf einem anderen Weg heim, „*im Traum* khrēmatisthentes, *nicht zu* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] *zurückzukehren*“ (*Matthäus* 2:12). In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben fünf von acht Stellen (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω) wieder, „sprechen“. Man liest es im Buch von [[Yirmeyahu|YiřməYāhū]], wenn **YHWH** zu ihm spricht (*Jeremia* 30:2) oder wenn er dem Volk sagen soll, was **YHWH** befohlen hat (*Jeremia* 26:2).
 
 Die beiden anderen Stellen überraschen: Dort bedeutet das Verb „einen Namen tragen“, vielleicht den Namen, unter dem man seine Geschäfte macht. In [[Antiokheia-de-Syrie|Antiokheia]] trugen die Jünger zum ersten Mal den Namen [[Khristianoi]] (*Apostelgeschichte* 11:26).
 

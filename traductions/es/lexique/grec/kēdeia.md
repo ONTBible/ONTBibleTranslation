@@ -8,7 +8,7 @@
 
 Alguien muere, y los suyos se ocupan de él. Ese cuidado que se le da al muerto, y los funerales, es la (*kēdeia* / κηδεία). El mismo nombre se dice también del duelo. Tiene otro uso, más sorprendente: ==el lazo que un matrimonio crea entre dos familias==.
 
-[[ʾadam|ʾĀdām]] ha muerto. [[Mikhaʾel|Mīkhāʾél]] le ruega a **ʾĔlohīm** «*acerca de la* kēdeia *de los restos*» (*Apocalipsis de Moisés*, capítulo 38). **ʾĔlohīm** ordena entonces que todos los **malʾākhīm** se reúnan, cada uno en su rango. Unos llevan incensarios, otros trompetas, y van a buscar el cuerpo.
+[[ʾadam|ʾĀdām]] ha muerto. [[Mikhaʾel|MīkhāʾÉl]] le ruega a **ʾĔlohīm** «*acerca de la* kēdeia *de los restos*» (*Apocalipsis de Moisés*, capítulo 38). **ʾĔlohīm** ordena entonces que todos los **malʾākhīm** se reúnan, cada uno en su rango. Unos llevan incensarios, otros trompetas, y van a buscar el cuerpo.
 
 ## Cómo lo sabemos
 

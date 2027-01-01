@@ -16,7 +16,7 @@ The waters of the **mabbūl** are rising. They lift the ark, they cover the grou
 
 ## What is high
 
-Look at the company this word keeps. Walls, like those of the cities of [[Bashan|Bāshān]] (*Deuteronomy* 3:5). Gates, towers, hills. A post fifty cubits high, set up to hang a man (*Esther* 5:14). The wooden altar that [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees, “*three cubits high*” (*Ezekiel* 41:22).
+Look at the company this word keeps. Walls, like those of the cities of [[Bashan|Bāshān]] (*Deuteronomy* 3:5). Gates, towers, hills. A post fifty cubits high, set up to hang a man (*Esther* 5:14). The wooden altar that [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees, “*three cubits high*” (*Ezekiel* 41:22).
 
 And this verse, in a song that goes all around the world and gives each creature its place:
 
@@ -32,9 +32,9 @@ The word is also used for people, and then its tone changes. “*Do not multiply
 
 When the pride is on the inside, Hebrew adds the place: “*high of **lév***” (*gəvah lév* / גְּבַהּ לֵב), *Proverbs* 16:5. Or the eyes, or the **řūaḥ**: “*better a patient **řūaḥ** than a high **řūaḥ***” (*Ecclesiastes* 7:8).
 
-## Shəmūʾél's mistake
+## ShəmūʾÉl's mistake
 
-[[Shemuʾel|Shəmūʾél]] comes to [[Yishai|Yishay]]'s house to choose a king. The eldest son walks in, tall and solid, and [[Shemuʾel|Shəmūʾél]] says to himself: this is the one. **YHWH** stops him:
+[[Shemuʾel|ShəmūʾÉl]] comes to [[Yishai|Yishay]]'s house to choose a king. The eldest son walks in, tall and solid, and [[Shemuʾel|ShəmūʾÉl]] says to himself: this is the one. **YHWH** stops him:
 
 > “*Do not look at his appearance, nor at his high **qōmāh**, for I have set him aside. The **ʾādām** sees what is before the eyes, and **YHWH** sees the **lévāv**.*”
 

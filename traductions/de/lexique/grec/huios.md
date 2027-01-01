@@ -24,7 +24,7 @@ Das Hebräische nennt „Sohn von“, was zu einer Gruppe, einem Zustand oder ei
 
 ### Der Menschensohn
 
-Im Hebräischen bedeutet *ben ʾādām* ein menschliches Wesen. So hört sich [[Yeḥezqeʾl|Yəḥèzqéʾl]] angeredet (*Ezechiel* 2:1). Auf Aramäisch sieht [[Daniyyeʾl|Dāniyyéʾl]] jemanden mit den Wolken kommen, „*wie einen Menschensohn*“ (*Daniel* 7:13).
+Im Hebräischen bedeutet *ben ʾādām* ein menschliches Wesen. So hört sich [[Yeḥezqeʾl|YəḥèzqÉʾl]] angeredet (*Ezechiel* 2:1). Auf Aramäisch sieht [[Daniyyeʾl|DāniyyÉʾl]] jemanden mit den Wolken kommen, „*wie einen Menschensohn*“ (*Daniel* 7:13).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von sich selbst und sagt dabei „*der* huios *des Menschen*“ (*Markus* 2:10). Fast niemand sonst nennt ihn so; [[Stefanos]] tut es, als er stirbt (*Apostelgeschichte* 7:56). In dem Ausdruck kann beides mitklingen: das menschliche Wesen und der aus der Vision.
 

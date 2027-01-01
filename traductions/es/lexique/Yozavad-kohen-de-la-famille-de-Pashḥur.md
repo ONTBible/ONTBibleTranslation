@@ -13,7 +13,7 @@
 
 ## Dos versículos, dos Yōzāvād
 
-Yōzāvād es un **kohén** de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. La investigación sobre los matrimonios con extranjeras recoge su nombre, el quinto de seis, después de [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]] (*Esdras* 10:22).
+Yōzāvād es un **kohén** de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. La investigación sobre los matrimonios con extranjeras recoge su nombre, el quinto de seis, después de [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl]] (*Esdras* 10:22).
 
 En el versículo siguiente empieza la lista de los [[Lewi|Ləwiyyim]], los hombres de [[Lewi|Léwī]] que ayudan a los **kohănīm**. Se abre con otro [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). El texto los coloca claramente en dos grupos distintos.
 
@@ -24,13 +24,13 @@ Otras diez personas lo llevan.
 - [[Yozavad-de-Gederah|Yōzāvād de Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī casado con una extranjera]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, encargado de los trabajos de afuera]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, hijo de Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, hijo de Yéshūaʿ]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, primero de ese nombre entre los de Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, que explica la tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, segundo de ese nombre entre los de Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, supervisor bajo Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras diez personas lo llevan.
 — · יוֹזָבָד
 
 Varias personas llevan este nombre; el número 3107 es el de todas ellas.
+
+Nature : personne

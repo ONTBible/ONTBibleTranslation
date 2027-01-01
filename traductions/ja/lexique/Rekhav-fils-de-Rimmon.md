@@ -34,7 +34,7 @@
 
 ほかに2人がこの名を持っています。
 
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv（レーッハーヴ）、Malkiyyāh（マㇽ゚キッヤー）の父]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv（レーッハーヴ）、MalkiYYāh（マㇽ゚キッヤー）の父]]
 - [[Rekhav-pere-de-Yehonadav|Řékhāv（レーッハーヴ）、Yəhōnādāv（イェ˘ホーナーダーヴ）の父]]
 
 ## どうして分かるのか
@@ -48,3 +48,5 @@
 — · רֵכָב
 
 この名を持つ人は何人もいます。7394番は、その全員に共通の番号です。
+
+Nature : personne

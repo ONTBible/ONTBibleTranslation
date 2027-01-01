@@ -20,11 +20,11 @@
 
 ## 拿一座城作礼物
 
-Pařʿoh（帕尔俄°）带兵上来攻打 [[Gezer|Gèzèř]]（革择尔），这座城里原来的居民，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）一直没有赶走。==他攻下它，烧了它，杀了住在里面的人，然后把它送给女儿作嫁妆==（*列王纪上* 9:16）。[[Shelomoh|Shəlomoh]]（舍罗摩°）只要重建它就行了。
+Pařʿoh（帕尔俄°）带兵上来攻打 [[Gezer|Gèzèř]]（革择尔），这座城里原来的居民，[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）一直没有赶走。==他攻下它，烧了它，杀了住在里面的人，然后把它送给女儿作嫁妆==（*列王纪上* 9:16）。[[Shelomoh|Shəlomoh]]（舍罗摩°）只要重建它就行了。
 
 ## 逃难来的孩子
 
-同一卷书还讲了另一件事，是从 [[Dawid|Dāwid]]（达¯威德）的时候开始的。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的军队杀了 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的男人。王族里有一个小男孩 [[Hadad-adversaire-de-Shelomoh|Hădad]]（哈˘达德），和他父亲的几个仆人一起逃走，来到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。
+同一卷书还讲了另一件事，是从 [[Dawid|Dāwid]]（达¯威德）的时候开始的。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的军队杀了 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的男人。王族里有一个小男孩 [[Hadad-adversaire-de-Shelomoh|Hădad]]（哈˘达德），和他父亲的几个仆人一起逃走，来到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。
 
 Pařʿoh（帕尔俄°）给他房子、粮食和一块地（*列王纪上* 11:18）。他喜欢这个孩子，后来把王后 [[Taḥpenes|Taḥpənés]]（塔合珀内斯）的姐妹嫁给他。他们生的孩子 [[Genuvat|Gənuvath]]（葛努瓦思）在王宫里长大，和 Pařʿoh（帕尔俄°）的儿子们在一起。
 
@@ -47,11 +47,11 @@ Pařʿoh（帕尔俄°）给他房子、粮食和一块地（*列王纪上* 11:1
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|离开 Mitsřayim（米茨喇易姆）时的 Pařʿoh（帕尔俄°）]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），ḤizqiYYāhū（希兹季伊雅¯胡¯）时代的]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），BithYāh（比思雅¯°）的父亲]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（帕尔俄°），把男孩扔进河里的那一位]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），TsidqiYYāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 
@@ -65,3 +65,5 @@ Pařʿoh（帕尔俄°）给他房子、粮食和一块地（*列王纪上* 11:1
 — · פַּרְעֹה
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。
+
+Nature : personne

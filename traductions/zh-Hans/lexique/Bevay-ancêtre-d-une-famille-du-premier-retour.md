@@ -16,14 +16,14 @@ Bévay（贝瓦伊）的子孙和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯
 
 ## 二十八个人跟着 ʿÈzřāʾ（爱兹喇¯′）
 
-第二次动身时，这一家只派了二十八个男人。在写了人数的各组里，这是最小的一组。他们的首领是 [[Zekharyah-fils-de-Bevay|Zəkhařyāh]]（泽桦尔雅¯°），他的父亲也叫 [[Bevay-pere-de-Zekharyah|Bévay]]（贝瓦伊），和祖先同名（*以斯拉记* 8:11）。可见这一家仍然在用这个名字。后来提到 Bévay（贝瓦伊）家的四个人，因为他们娶了外族女人。第一个是 [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]]（耶荷¯海¯纳¯恩；*以斯拉记* 10:28）。
+第二次动身时，这一家只派了二十八个男人。在写了人数的各组里，这是最小的一组。他们的首领是 [[Zekharyah-fils-de-Bevay|ZəkhařYāh]]（泽桦尔雅¯°），他的父亲也叫 [[Bevay-pere-de-Zekharyah|Bévay]]（贝瓦伊），和祖先同名（*以斯拉记* 8:11）。可见这一家仍然在用这个名字。后来提到 Bévay（贝瓦伊）家的四个人，因为他们娶了外族女人。第一个是 [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]]（耶荷¯海¯纳¯恩；*以斯拉记* 10:28）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（贝瓦伊），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[Bevay-pere-de-Zekharyah|Bévay（贝瓦伊），Zəkhařyāh（泽桦尔雅¯°）的父亲]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（贝瓦伊），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bevay-pere-de-Zekharyah|Bévay（贝瓦伊），ZəkhařYāh（泽桦尔雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@ Bévay（贝瓦伊）的子孙和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯
 — · בֵּבַי
 
 叫这个名字的不止一个人；编号 893 是他们共用的。
+
+Nature : personne

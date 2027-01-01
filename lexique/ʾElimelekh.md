@@ -17,7 +17,7 @@ Il ouvre le livre de *Řūth*, et il en sort au troisième verset.
 
 « *Aux jours où les **shofətīm** jugeaient, il y eut une famine dans le pays.* » Un **ʾīsh** part de [[Beit-Leḥem|Béth Lèḥèm]] — ==la maison du pain== — parce qu'il n'y a plus de pain, et va séjourner dans les champs de [[Mōʾāv]] avec sa **ʾishshāh** [[Naʿomi|Noʿŏmī]] et ses deux fils. Il meurt là-bas. Le texte ne dit ni comment, ni pourquoi.
 
-Le temps où il vit est celui que *Juges* 21:25 résume en dernier mot : ==il n'y avait pas de **mèlèkh** en [[Yisřāʾél]]==. Un homme dont le **shém** dit « mon **ʾÉl** est **mèlèkh** » vit dans ce temps-là. Le texte ne rapproche pas les deux. Les sages d'Israël, eux, se sont arrêtés sur ce nom. Dans *Ruth Rabbah* (2:5), ils le changent d'une voyelle : non plus *ʾélī*, « mon **ʾÉl** », mais *ʾélay*, « à moi ». « *C'est à moi que viendra la royauté* », disait cet homme. Et le livre finit bien sur un **mèlèkh** : son dernier mot est [[Dāwid]] (*Ruth* 4:22).
+Le temps où il vit est celui que *Juges* 21:25 résume en dernier mot : ==il n'y avait pas de **mèlèkh** en [[YisřāʾÉl]]==. Un homme dont le **shém** dit « mon **ʾÉl** est **mèlèkh** » vit dans ce temps-là. Le texte ne rapproche pas les deux. Les sages d'Israël, eux, se sont arrêtés sur ce nom. Dans *Ruth Rabbah* (2:5), ils le changent d'une voyelle : non plus *ʾélī*, « mon **ʾÉl** », mais *ʾélay*, « à moi ». « *C'est à moi que viendra la royauté* », disait cet homme. Et le livre finit bien sur un **mèlèkh** : son dernier mot est [[Dāwid]] (*Ruth* 4:22).
 
 ### Ce qui reste de lui
 
@@ -40,3 +40,5 @@ Ce que porte son **shém** : **ʾÉl**, **mèlèkh**.
 ## Source
 
 458 · אֱלִימֶלֶךְ
+
+Nature : personne

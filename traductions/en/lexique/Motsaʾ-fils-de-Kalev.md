@@ -41,3 +41,5 @@ One other person bears it.
 — · מוֹצָא
 
 Several people bear this name; the number 4162 belongs to all of them.
+
+Nature : personne

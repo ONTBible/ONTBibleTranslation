@@ -26,3 +26,5 @@ Yoglī（ヨㇰ゙リ゚ー）は[[Dan|Dān]]（ダーン）の部族の人で�
 ## Source
 
 3020 · יׇגְלִי
+
+Nature : personne

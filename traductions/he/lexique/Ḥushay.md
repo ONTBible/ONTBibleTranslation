@@ -53,3 +53,5 @@
 ## Source
 
 2365 · חוּשַׁי
+
+Nature : personne

@@ -12,7 +12,7 @@ To make blind: (*tufloō* / τυφλόω), from *tuflos*, “blind”. The Greek
 
 In the three uses, no one loses the sight of the body. But ==it is never the same one who does the blinding==.
 
-In *John* 12:40, the words come from [[Yeshaʿyahu|Yəshaʿyāhū]]: “*He* tetuflōken *their eyes and he has hardened their* **lév**.” The Hebrew speaks of eyes smeared over (*Isaiah* 6:10). In [[Shaʾul-de-Tarsos|Shāʾūl]], “the **ʾĕlohīm** *of this age* etuflōsen *the thoughts of those who do not trust*” (*2 Corinthians* 4:4). In the letter of [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], whoever hates his brother does not know where he is going, “*because the darkness* etuflōsen *his eyes*” (*1 John* 2:11).
+In *John* 12:40, the words come from [[Yeshaʿyahu|YəshaʿYāhū]]: “*He* tetuflōken *their eyes and he has hardened their* **lév**.” The Hebrew speaks of eyes smeared over (*Isaiah* 6:10). In [[Shaʾul-de-Tarsos|Shāʾūl]], “the **ʾĕlohīm** *of this age* etuflōsen *the thoughts of those who do not trust*” (*2 Corinthians* 4:4). In the letter of [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], whoever hates his brother does not know where he is going, “*because the darkness* etuflōsen *his eyes*” (*1 John* 2:11).
 
 ## How we know this
 

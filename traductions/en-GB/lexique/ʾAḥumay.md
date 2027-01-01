@@ -33,3 +33,5 @@ Brother: [[Lahad|Lāhad]].
 ## Source
 
 267 · אֲחוּמַי
+
+Nature : personne

@@ -31,3 +31,5 @@ Su casa: [[Meʿonotay|Məʿōnothay]], su padre.
 — · עׇפְרָה
 
 El número 6084 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yōzāvād, supervisor bajo Ḥizqiyyāhū
+# Yōzāvād, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## Guardián de los dones
 
-El nombre de Yōzāvād habla de don, y son dones lo que vigila: el grano, el vino y el aceite que el pueblo ha traído al Templo. Es el sexto de los diez hombres elegidos para eso bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Crónicas* 31:13). Rinde cuentas a [[Konanyahu|Kōnanyāhū]], el jefe de los almacenes. Unos cien años más tarde, otro [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] será jefe de los [[Lewi|Ləwiyyim]] (*2 Crónicas* 35:9).
+El nombre de Yōzāvād habla de don, y son dones lo que vigila: el grano, el vino y el aceite que el pueblo ha traído al Templo. Es el sexto de los diez hombres elegidos para eso bajo [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Crónicas* 31:13). Rinde cuentas a [[Konanyahu|KōnanYāhū]], el jefe de los almacenes. Unos cien años más tarde, otro [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] será jefe de los [[Lewi|Ləwiyyim]] (*2 Crónicas* 35:9).
 
 ## El mismo nombre
 
@@ -22,7 +22,7 @@ Otras diez personas lo llevan.
 - [[Yozavad-de-Gederah|Yōzāvād de Gədéřāh]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād, Léwī casado con una extranjera]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, encargado de los trabajos de afuera]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, hijo de Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, hijo de Yéshūaʿ]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén de la familia de Pashḥūř]]
@@ -42,3 +42,5 @@ Otras diez personas lo llevan.
 — · יוֹזָבָד
 
 Varias personas llevan este nombre; el número 3107 es el de todas ellas.
+
+Nature : personne

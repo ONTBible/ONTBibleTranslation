@@ -36,3 +36,5 @@ One verse speaks of potters, “*the inhabitants of [[Netaʿim|Nətāʿīm]] and
 ## Source
 
 1449 · גְּדֵרָה
+
+Nature : lieu

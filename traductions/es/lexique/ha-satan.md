@@ -38,7 +38,7 @@ El hebreo está más cerca de lo segundo. *Ha-sātān* es «==el== adversario»,
 
 ## Cuando la palabra se vuelve un nombre
 
-Una vez, el artículo desaparece también en hebreo. «*Sātān se alzó contra [[Yisraʾel|Yisřāʾél]], y empujó a [[Dawid|Dāwid]] a censar a [[Yisraʾel|Yisřāʾél]]*» (*1 Crónicas* 21:1). Los gramáticos ven ahí el momento en que el título se volvió un nombre.
+Una vez, el artículo desaparece también en hebreo. «*Sātān se alzó contra [[Yisraʾel|YisřāʾÉl]], y empujó a [[Dawid|Dāwid]] a censar a [[Yisraʾel|YisřāʾÉl]]*» (*1 Crónicas* 21:1). Los gramáticos ven ahí el momento en que el título se volvió un nombre.
 
 Compara con el relato más antiguo del mismo asunto. Allí es «*la cólera de **YHWH***» la que empuja a [[Dawid|Dāwid]] a contar al pueblo (*2 Samuel* 24:1). ==Los dos textos cuentan el mismo acto, y no ponen detrás la misma figura.==
 

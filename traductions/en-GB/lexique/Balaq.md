@@ -14,7 +14,7 @@ His father is called [[Tsippor|Tsippōř]] — ==the bird==.
 
 ## A king who is afraid
 
-He is the **mèlèkh** of [[Mōʾāv]] “*at that time*” (*Numbers* 22:4). [[Yisřāʾél]] is camped in the plains, opposite [[Yeriḥo|Yəřīḥō]]. [[Moʾav|Mōʾāv]] has seen what happened to the [[ʾĔmořī]], and the text says it with two verbs of fear: [[Moʾav|Mōʾāv]] ==is terrified==, [[Moʾav|Mōʾāv]] ==is nauseated== before this people (22:3). And the image comes from [[Moʾav|Mōʾāv]] himself, who says to the elders of [[Midyan|Midyān]]: “*now this* **qāhāl** *will graze on everything around us, as the ox grazes on the grass of the fields*” (22:4).
+He is the **mèlèkh** of [[Mōʾāv]] “*at that time*” (*Numbers* 22:4). [[YisřāʾÉl]] is camped in the plains, opposite [[Yeriḥo|Yəřīḥō]]. [[Moʾav|Mōʾāv]] has seen what happened to the [[ʾĔmořī]], and the text says it with two verbs of fear: [[Moʾav|Mōʾāv]] ==is terrified==, [[Moʾav|Mōʾāv]] ==is nauseated== before this people (22:3). And the image comes from [[Moʾav|Mōʾāv]] himself, who says to the elders of [[Midyan|Midyān]]: “*now this* **qāhāl** *will graze on everything around us, as the ox grazes on the grass of the fields*” (22:4).
 
 Bālāq does not begin by raising an army. ==He goes looking for a word.==
 
@@ -22,7 +22,7 @@ Bālāq does not begin by raising an army. ==He goes looking for a word.==
 
 He sends for [[Bilʿām]] far away, and he means to pay him — “*he hired [[Bilʿam|Bilʿām]] against you*”, says *Deuteronomy* 23:5 (23:4). His message is short: “*come, strike this people for me, for it is stronger than I*” (22:6). And when [[Bilʿam|Bilʿām]] delays, he is astonished: “*can I not honour you, then?*” (22:37). The verb is *kabbéd* — ==to give weight==, from the same root as **kāvōd**.
 
-He leads him to three heights, from which the camp can be seen: Bamot-[[Baʿal]], then the field of the watchers ==at the top of the [[Pisgah]]==, then the summit of [[Peʿor|Pəʿōř]]. On each, seven altars, a bull and a ram on each altar (*Numbers* 22:41; 23:14, 28). *Deuteronomy* 34:1 names the same summit: the [[Nevo|Nəvō]], “*at the top of the [[Pisgah]]*”. ==From there, where Bālāq wanted to have [[Yisraʾel|Yisřāʾél]] defeated, [[Mosheh|Moshèh]] will see the land given to [[Yisraʾel|Yisřāʾél]].==
+He leads him to three heights, from which the camp can be seen: Bamot-[[Baʿal]], then the field of the watchers ==at the top of the [[Pisgah]]==, then the summit of [[Peʿor|Pəʿōř]]. On each, seven altars, a bull and a ram on each altar (*Numbers* 22:41; 23:14, 28). *Deuteronomy* 34:1 names the same summit: the [[Nevo|Nəvō]], “*at the top of the [[Pisgah]]*”. ==From there, where Bālāq wanted to have [[Yisraʾel|YisřāʾÉl]] defeated, [[Mosheh|Moshèh]] will see the land given to [[Yisraʾel|YisřāʾÉl]].==
 
 ## What he obtains
 
@@ -32,9 +32,9 @@ Three times, [[Bilʿam|Bilʿām]] endows instead of striking. Bālāq flies into
 
 ## How the corpus remembers him
 
-*Joshua* 24:9 says that he “*rose and made war on [[Yisraʾel|Yisřāʾél]]*” — through [[Bilʿam|Bilʿām]]. *Judges* 11:25 asks the opposite, through the mouth of [[Yiftaḥ|Yiftāḥ]]: “*did he ever fight [[Yisraʾel|Yisřāʾél]]?*” ==The two memories stay side by side==, and the text does not reconcile them.
+*Joshua* 24:9 says that he “*rose and made war on [[Yisraʾel|YisřāʾÉl]]*” — through [[Bilʿam|Bilʿām]]. *Judges* 11:25 asks the opposite, through the mouth of [[Yiftaḥ|Yiftāḥ]]: “*did he ever fight [[Yisraʾel|YisřāʾÉl]]?*” ==The two memories stay side by side==, and the text does not reconcile them.
 
-In *Micah* 6:5, we read: “*my people, remember what Bālāq, the **mèlèkh** of [[Moʾav|Mōʾāv]], had resolved, and what [[Bilʿam|Bilʿām]] answered him*”. The verb, *yāʿats*, is that of the **ʿétsāh**, the settled plan. And *Revelation* 2:14 remembers the teaching of [[Bilʿam|Bilʿām]], “*who taught Bālāq to throw a stumbling block before the sons of [[Yisraʾel|Yisřāʾél]]*”.
+In *Micah* 6:5, we read: “*my people, remember what Bālāq, the **mèlèkh** of [[Moʾav|Mōʾāv]], had resolved, and what [[Bilʿam|Bilʿām]] answered him*”. The verb, *yāʿats*, is that of the **ʿétsāh**, the settled plan. And *Revelation* 2:14 remembers the teaching of [[Bilʿam|Bilʿām]], “*who taught Bālāq to throw a stumbling block before the sons of [[Yisraʾel|YisřāʾÉl]]*”.
 
 ## In Greek
 
@@ -44,7 +44,7 @@ The New Testament calls him (*Balak* / Βαλάκ), only once, in *Revelation* 2
 
 ## See also
 
-The one he pays: [[Bilʿām]]. Those he wants to have defeated: [[Yisřāʾél]]. His country: [[Mōʾāv]].
+The one he pays: [[Bilʿām]]. Those he wants to have defeated: [[YisřāʾÉl]]. His country: [[Mōʾāv]].
 
 The shared summit: [[Nevo|Nəvō]].
 
@@ -61,3 +61,5 @@ The shared summit: [[Nevo|Nəvō]].
 
 1111 · בָּלָק
 G904 · Βαλάκ
+
+Nature : personne

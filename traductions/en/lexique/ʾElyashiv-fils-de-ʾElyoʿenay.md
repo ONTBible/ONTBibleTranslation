@@ -1,4 +1,4 @@
-# ʾÈlyāshīv, son of ʾÈlyōʿénay
+# ʾÈlyāshīv, son of ʾÈlYōʿénay
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## In a family without a throne
 
-ʾÈlyāshīv is the second of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chronicles* 3:24). His ancestors reigned in [[Yerushalayim|Yəřūshālayim]] until the captivity. He is born under the kings of [[Paras|Pāřas]]. The name was well liked at that time. Another [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] is then the high **kohén**, the first of those who serve in the sanctuary. It is he who begins to rebuild the wall, at the Sheep Gate (*Nehemiah* 3:1).
+ʾÈlyāshīv is the second of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1 Chronicles* 3:24). His ancestors reigned in [[Yerushalayim|Yəřūshālayim]] until the captivity. He is born under the kings of [[Paras|Pāřas]]. The name was well liked at that time. Another [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] is then the high **kohén**, the first of those who serve in the sanctuary. It is he who begins to rebuild the wall, at the Sheep Gate (*Nehemiah* 3:1).
 
 ## See also
 
-House: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], the father.
+House: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], the father.
 
-Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] and [[ʿAnani|ʿĂnānī]].
+Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] and [[ʿAnani|ʿĂnānī]].
 
 ## The same name
 
@@ -46,3 +46,5 @@ Eight other people bear it.
 — · אֶלְיָשִׁיב
 
 Several people bear this name; the number 475 belongs to all of them.
+
+Nature : personne

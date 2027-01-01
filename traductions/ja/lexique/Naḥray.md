@@ -26,3 +26,5 @@ Naḥřay（ナʿㇵラィ）は[[Dawid|Dāwid]]（ダーウィㇳ゙）の三�
 ## Source
 
 5171 · נַחְרַי
+
+Nature : personne

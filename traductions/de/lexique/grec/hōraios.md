@@ -12,7 +12,7 @@
 
 Eine Feige, die im richtigen Augenblick gepflückt wird, ist (*hōraios* / ὡραῖος). Das Wort kommt von *hōra*, der Jahreszeit. Man sagt es von reifen Früchten, vom einjährigen Lamm, vom Fisch, der zur rechten Zeit gesalzen wurde. Von dort ging es auf die Schönheit über: ==Schön ist, was zu seiner Zeit da ist.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] gebraucht es, als er [[Yeshaʿyahu|Yəshaʿyāhū]] zitiert: „*Wie* hōraioi *sind die Füße derer, die gute Dinge verkünden!*“ (*Römer* 10:15). Das Hebräische sagt, dass diese Füße auf den Bergen schön sind (*Jesaja* 52:7). Im Griechischen kann mitklingen, dass sie rechtzeitig kommen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] gebraucht es, als er [[Yeshaʿyahu|YəshaʿYāhū]] zitiert: „*Wie* hōraioi *sind die Füße derer, die gute Dinge verkünden!*“ (*Römer* 10:15). Das Hebräische sagt, dass diese Füße auf den Bergen schön sind (*Jesaja* 52:7). Im Griechischen kann mitklingen, dass sie rechtzeitig kommen.
 
 Auch ein Tor des Tempels trägt diesen Namen, *Hōraia*, „das Schöne“. Jeden Tag setzt man davor einen Mann ab, der von Geburt an nicht gehen kann, damit er um Almosen bittet (*Apostelgeschichte* 3:2).
 

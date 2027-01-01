@@ -16,7 +16,7 @@ De los 24 usos, 22 están en *Lucas* y en *Hechos de los Apóstoles*. Y la mayor
 
 Uno se llena de ira (*Lucas* 4:28), de temor (*Lucas* 5:26), de celos (*Hechos de los Apóstoles* 5:17). Uno se llena también de **Řūaḥ**. A [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] le ocurre cuando oye el saludo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Lucas* 1:41). En [[Yerushalayim|Yəřūshālayim]], «eplēsthēsan *todos de* **Řūaḥ ha-Qodèsh**, *y se pusieron a hablar en otras lenguas*» (*Hechos de los Apóstoles* 2:4).
 
-El hebreo habla así. **ʾĔlohīm** dice del artesano [[Betsalʾel|Bətsalʾél]]: lo he llenado de **Řūaḥ** (*Éxodo* 31:3). El verbo es (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). En la Septuaginta, la traducción griega de la Biblia hebrea, *pimplēmi* lo traduce en 40 de los 64 usos comparados.
+El hebreo habla así. **ʾĔlohīm** dice del artesano [[Betsalʾel|BətsalʾÉl]]: lo he llenado de **Řūaḥ** (*Éxodo* 31:3). El verbo es (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). En la Septuaginta, la traducción griega de la Biblia hebrea, *pimplēmi* lo traduce en 40 de los 64 usos comparados.
 
 ### Días cumplidos
 

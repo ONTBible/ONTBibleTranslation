@@ -30,7 +30,7 @@ Hebrew also has a word for “lord”, (*ʾādōn* / אָדוֹן | *kurios* / �
 
 [[Toma]] has in front of him the one who has come back from death, and says to him: “*My* kurios *and my* **ʾĔlohīm**” (*John* 20:28). [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of “*many* kurioi”, then adds: for us, “*one single* kurios, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *the Anointed One*” (*1 Corinthians* 8:5 and 8:6).
 
-On one and the same page to the Romans, you are to say with your mouth that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is *kurios* (*Romans* 10:9); and whoever calls on “*the* **shém** *of the* kuriou” will be delivered (*Romans* 10:13). This second sentence comes from [[Yoʾel|Yōʾél]], where the Hebrew has **YHWH** (*Joel* 3:5 (2:32)).
+On one and the same page to the Romans, you are to say with your mouth that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is *kurios* (*Romans* 10:9); and whoever calls on “*the* **shém** *of the* kuriou” will be delivered (*Romans* 10:13). This second sentence comes from [[Yoʾel|YōʾÉl]], where the Hebrew has **YHWH** (*Joel* 3:5 (2:32)).
 
 ## How we know this
 

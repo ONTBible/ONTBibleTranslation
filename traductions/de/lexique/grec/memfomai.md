@@ -10,7 +10,7 @@ Man beklagt sich über ein Geschenk, man wirft einem anderen vor, was er getan h
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] legt das Wort jemandem in den Mund, der widerspricht. Wenn **ʾĔlohīm** verhärtet, wen er will, „*warum* memfetai *er dann noch? Denn wer hat seinem Vorhaben widerstanden?*“ (*Römer* 9:19).
 
-Im Brief an die Hebräer leitet der Vorwurf ein Zitat von [[Yirmeyahu|Yiřməyāhū]] ein: „*Denn sie* memfomenos, *sagt er: Seht, es kommen Tage, sagt* **YHWH**“ (*Hebräer* 8:8). Wem gilt der Vorwurf? Der hier zugrunde gelegte Text hat „sie“, als Objekt: Der Vorwurf trifft Menschen. Andere Ausgaben haben „ihnen“, und dann lässt sich der Satz anders teilen: Er macht einen Vorwurf, und er sagt zu ihnen. In diesem Fall wäre es die erste **bəřīth**, an der er etwas auszusetzen hat.
+Im Brief an die Hebräer leitet der Vorwurf ein Zitat von [[Yirmeyahu|YiřməYāhū]] ein: „*Denn sie* memfomenos, *sagt er: Seht, es kommen Tage, sagt* **YHWH**“ (*Hebräer* 8:8). Wem gilt der Vorwurf? Der hier zugrunde gelegte Text hat „sie“, als Objekt: Der Vorwurf trifft Menschen. Andere Ausgaben haben „ihnen“, und dann lässt sich der Satz anders teilen: Er macht einen Vorwurf, und er sagt zu ihnen. In diesem Fall wäre es die erste **bəřīth**, an der er etwas auszusetzen hat.
 
 ## Woher wir das wissen
 

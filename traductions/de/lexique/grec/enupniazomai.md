@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-[[Kefaʾ|Kéfāʾ]] erklärt mit Worten des **nāvīʾ** [[Yoʾel|Yōʾél]], was in [[Yerushalayim|Yəřūshālayim]] geschieht: „*Eure jungen Leute werden Visionen sehen, und eure Alten* enupniasthēsontai enupniois“ (*Apostelgeschichte* 2:17). Das Verb (*enupniazomai* / ἐνυπνιάζομαι) bedeutet träumen. Verb und Nomen haben dieselbe Wurzel: Sie werden „Träume träumen“.
+[[Kefaʾ|Kéfāʾ]] erklärt mit Worten des **nāvīʾ** [[Yoʾel|YōʾÉl]], was in [[Yerushalayim|Yəřūshālayim]] geschieht: „*Eure jungen Leute werden Visionen sehen, und eure Alten* enupniasthēsontai enupniois“ (*Apostelgeschichte* 2:17). Das Verb (*enupniazomai* / ἐνυπνιάζομαι) bedeutet träumen. Verb und Nomen haben dieselbe Wurzel: Sie werden „Träume träumen“.
 
 ==Diese Verdopplung steht schon im Hebräischen==: *ḥălomōth yaḥălomūn*, „Träume werden sie träumen“ (*Joel* 3:1 (2:28)). Das Hebräische stellt das Nomen neben sein Verb, und das Griechische ist ihm gefolgt.
 

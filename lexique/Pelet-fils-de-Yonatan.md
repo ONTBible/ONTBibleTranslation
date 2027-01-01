@@ -12,7 +12,7 @@
 
 ## Un nom déjà lu dans le désert
 
-Pèlèth est l'aîné des deux fils de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], dans la famille de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chroniques* 2:33).
+Pèlèth est l'aîné des deux fils de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], dans la famille de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Chroniques* 2:33).
 
 Un autre [[Pelet-pere-de-ʾOn|Pèlèth]] est cité dans les *Nombres*. Il est de la tribu de [[Reʾuven|Řəʾūvén]], et son fils [[ʾOn|ʾŌn]] se dresse contre [[Mosheh|Moshèh]] avec [[Qoraḥ|Qořaḥ]] (*Nombres* 16:1). Les deux hommes n'ont que le nom en commun. Pour celui-ci, la liste ne raconte rien.
 
@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · פֶּלֶת
 
 Plusieurs personnes portent ce nom ; le numéro 6431 est le leur à toutes.
+
+Nature : personne

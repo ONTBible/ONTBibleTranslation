@@ -40,3 +40,5 @@
 ## Source
 
 5617 · סְפַרְוַיִם
+
+Nature : lieu

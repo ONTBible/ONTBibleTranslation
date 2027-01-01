@@ -40,3 +40,5 @@ Two other people bear it.
 — · חֵפֶר
 
 Several people bear this name; the number 2660 belongs to all of them.
+
+Nature : personne

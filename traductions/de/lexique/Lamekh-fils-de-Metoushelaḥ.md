@@ -10,7 +10,7 @@
 
 Der Name schreibt sich (*Lèmèkh* / לֶמֶךְ), und seine Herkunft entzieht sich — die vorgeschlagenen Wurzeln bleiben Vermutungen. Es ist derselbe **shém**, den [[Lamekh-fils-de-Metoushael|Lèmèkh]] in der anderen Linie trägt. Der Text sagt nichts zu diesem Zusammentreffen.
 
-Aber es ist nicht das einzige. Die beiden Listen haben auch jede einen Ḥănōkh (*Genesis* 4:17 und 5:18). Und andere Namen ähneln sich darin: [[Qayin]] und [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] und [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] und [[Metoushelaḥ|Məthūshèlaḥ]]. ==Die Linie von [[Shet|Shéth]] hat keine Namen für sich allein: Mehrere klingen wie die der anderen.==
+Aber es ist nicht das einzige. Die beiden Listen haben auch jede einen Ḥănōkh (*Genesis* 4:17 und 5:18). Und andere Namen ähneln sich darin: [[Qayin]] und [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] und [[Yered|Yèřèd]], [[Metoushaʾel|MəthūshāʾÉl]] und [[Metoushelaḥ|Məthūshèlaḥ]]. ==Die Linie von [[Shet|Shéth]] hat keine Namen für sich allein: Mehrere klingen wie die der anderen.==
 
 ## Der, der die Ruhe nennt
 
@@ -48,7 +48,7 @@ Was sein Wort berührt: der **nāḥam**, der hier zum ersten Mal im Korpus vork
 
 Eine weitere Person trägt ihn.
 
-- [[Lamekh-fils-de-Metoushael|Lèmèkh, Sohn von Məthūshāʾél]]
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, Sohn von MəthūshāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -63,3 +63,5 @@ Eine weitere Person trägt ihn.
 G2984 · Λάμεχ
 
 Die Wörterbücher geben diesem Namen nur eine einzige Nummer, 3929, und zwei Männer tragen ihn in der *Genesis*. Keine der beiden Seiten gibt sie an, weil sie den einen ebenso bezeichnet wie den anderen.
+
+Nature : personne

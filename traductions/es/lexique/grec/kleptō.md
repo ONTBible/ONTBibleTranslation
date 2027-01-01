@@ -14,7 +14,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo pone sobre todo pa
 
 ### Robar a un hombre
 
-El hebreo dice también «robar» de una persona a la que se llevan: los hombres de [[Yisraʾel|Yisřāʾél]] preguntan por qué los de [[Yehudah|Yəhūdāh]] han «robado» al rey (*2 Samuel* 19:42).
+El hebreo dice también «robar» de una persona a la que se llevan: los hombres de [[Yisraʾel|YisřāʾÉl]] preguntan por qué los de [[Yehudah|Yəhūdāh]] han «robado» al rey (*2 Samuel* 19:42).
 
 En *Mateo*, lo que se puede robar es un muerto. Unos jefes de los **kohănīm** y unos [[Farisaioi|Pəřūshīm]] temen que los discípulos vengan a *kleptein* el cuerpo (*Mateo* 27:64). Después, los jefes de los **kohănīm** les pagan a unos soldados para que cuenten que así pasó, de noche, mientras dormían (*Mateo* 28:13).
 

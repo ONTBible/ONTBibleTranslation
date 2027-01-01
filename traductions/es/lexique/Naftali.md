@@ -26,7 +26,7 @@ En [[Qedesh-de-Naftali|Qèdèsh]] es donde vive [[Baraq|Bāřāq]]. [[Devorah|D�
 
 Suben juntos al monte [[Tavor|Tāvōř]], y ganan. En el canto de victoria, Naftālī está «*sobre las alturas del campo*» (*Jueces* 5:18), allí donde uno arriesga la vida.
 
-Más tarde, hombres de Naftālī responden también a la llamada de [[Gidʿon|Gidʿōn]] (*Jueces* 6:35). Y el día en que hacen a [[Dawid|Dāwid]] **mèlèkh** de todo [[Yisraʾel|Yisřāʾél]], los de Naftālī llegan con asnos, camellos y mulos cargados de harina, higos y vino (*1 Crónicas* 12:41 (12:40)).
+Más tarde, hombres de Naftālī responden también a la llamada de [[Gidʿon|Gidʿōn]] (*Jueces* 6:35). Y el día en que hacen a [[Dawid|Dāwid]] **mèlèkh** de todo [[Yisraʾel|YisřāʾÉl]], los de Naftālī llegan con asnos, camellos y mulos cargados de harina, higos y vino (*1 Crónicas* 12:41 (12:40)).
 
 ## El primer país que cae
 
@@ -44,11 +44,11 @@ La forma no cambia nunca, se trate del país (*Mateo* 4:15) o de la tribu (*Apoc
 
 ## Ver también
 
-Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Bilhah|Bilhāh]], su madre.
+Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], su padre, y [[Bilhah|Bilhāh]], su madre.
 
 Sus hermanos y hermanas: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Sus hijos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] y [[Shillem|Shillém]].
+Sus hijos: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] y [[Shillem|Shillém]].
 
 ## Cómo lo sabemos
 
@@ -61,3 +61,5 @@ Sus hijos: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Y
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

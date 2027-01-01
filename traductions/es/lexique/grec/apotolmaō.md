@@ -8,7 +8,7 @@
 
 Atreverse, en griego, es *tolmaō*. Con *apo* delante, (*apotolmaō* / ἀποτολμάω) dice que uno se atreve del todo, que se lanza.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] hace hablar a dos testigos, uno tras otro. Primero [[Mosheh|Moshèh]]. Luego: «[[Yeshaʿyahu|Yəshaʿyāhū]] *se atreve, y dice: Me hallaron los que no me buscaban*» (*Romanos* 10:20). La frase viene de *Isaías* 65:1, donde el hebreo habla después de un **gōy** que no era llamado por el **shém** del que habla.
+[[Shaʾul-de-Tarsos|Shāʾūl]] hace hablar a dos testigos, uno tras otro. Primero [[Mosheh|Moshèh]]. Luego: «[[Yeshaʿyahu|YəshaʿYāhū]] *se atreve, y dice: Me hallaron los que no me buscaban*» (*Romanos* 10:20). La frase viene de *Isaías* 65:1, donde el hebreo habla después de un **gōy** que no era llamado por el **shém** del que habla.
 
 ## Cómo lo sabemos
 

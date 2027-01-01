@@ -16,7 +16,7 @@ Smoke, (*kapnos* / καπνός), is a word of *Revelation*: 12 uses out of 13 a
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*ʿāshān* / עָשָׁן | *kapnos* / καπνός), “smoke”, 18 times out of 19.
 
-Now that smoke can signal a coming. At [[Sinai|Sīnay]], **YHWH** comes down in the fire, and the smoke rises “*like the smoke of the furnace*” (*Exodus* 19:18). When [[Yeshaʿyahu|Yəshaʿyāhū]] hears the voices crying **qādōsh**, “*the House fills with smoke*” (*Isaiah* 6:4).
+Now that smoke can signal a coming. At [[Sinai|Sīnay]], **YHWH** comes down in the fire, and the smoke rises “*like the smoke of the furnace*” (*Exodus* 19:18). When [[Yeshaʿyahu|YəshaʿYāhū]] hears the voices crying **qādōsh**, “*the House fills with smoke*” (*Isaiah* 6:4).
 
 *Revelation* takes up the image: “*the Temple was filled with* kapnou, *coming from the* **kāvōd** *of* **ʾĔlohīm** *and from his power, and no one could go in*” (*Revelation* 15:8). ==There, the smoke tells of a presence.==
 

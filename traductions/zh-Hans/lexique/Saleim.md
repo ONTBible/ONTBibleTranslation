@@ -35,3 +35,5 @@
 ## Source
 
 G4530 · Σαλείμ
+
+Nature : lieu

@@ -22,7 +22,7 @@ A [[Gat-Shemanim|Gath-Shəmānīm]] también se lo llama *khōrion*, en *Mateo* 
 
 Siete de los diez usos están en *Hechos de los Apóstoles*, y el dinero suele andar cerca. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], que entregó a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*adquirió un* khōrion *con el salario de la injusticia*» (*Hechos de los Apóstoles* 1:18). Cae, su cuerpo revienta, y los habitantes de [[Yerushalayim|Yəřūshālayim]] llaman al lugar «Khōrion *de Sangre*» (*Hechos de los Apóstoles* 1:19).
 
-Más adelante, los que poseen *khōria* los venden y traen el dinero para los que no tienen (*Hechos de los Apóstoles* 4:34). [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] vende también, pero se guarda una parte del dinero. [[Kefaʾ|Kéfāʾ]] le pregunta por qué ha «*desviado una parte del precio del* khōriou» (*Hechos de los Apóstoles* 5:3).
+Más adelante, los que poseen *khōria* los venden y traen el dinero para los que no tienen (*Hechos de los Apóstoles* 4:34). [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] vende también, pero se guarda una parte del dinero. [[Kefaʾ|Kéfāʾ]] le pregunta por qué ha «*desviado una parte del precio del* khōriou» (*Hechos de los Apóstoles* 5:3).
 
 ## Cómo lo sabemos
 

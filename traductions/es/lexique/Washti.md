@@ -47,3 +47,5 @@ Su **ʾīsh**: [[ʾAḥashwerosh|ʾĂḥashwéřōsh]].
 ## Source
 
 2060 · וַשְׁתִּי
+
+Nature : personne

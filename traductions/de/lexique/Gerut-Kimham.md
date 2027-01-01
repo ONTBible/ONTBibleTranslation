@@ -17,7 +17,7 @@
 
 ## Die letzte Rast
 
-[[Yerushalayim|Yəřūshālayim]] ist zerstört. [[Bavel|Bāvèl]] hat einen Statthalter eingesetzt, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], und [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] hat ihn gerade ermordet. Die Übriggebliebenen haben Angst vor der Strafe. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] führt sie fort: Soldaten, Frauen, Kinder.
+[[Yerushalayim|Yəřūshālayim]] ist zerstört. [[Bavel|Bāvèl]] hat einen Statthalter eingesetzt, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], und [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] hat ihn gerade ermordet. Die Übriggebliebenen haben Angst vor der Strafe. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] führt sie fort: Soldaten, Frauen, Kinder.
 
 „*Sie gingen und machten halt in Géřūth Kimhām, das neben [[Beit-Leḥem|Béth Lèḥèm]] liegt, um nach [[Mitsrayim|Mitsřayim]] zu ziehen*“ (*Jeremia* 41:17). Vielleicht ist es ein Gasthaus am Weg.
 
@@ -36,3 +36,5 @@ Der, dessen Namen sie trägt: [[Kimham|Kimhām]]. Die Nachbarstadt: [[Beit-Leḥ
 ## Source
 
 1628 · גֵּרוּת כִּמְהָם
+
+Nature : lieu

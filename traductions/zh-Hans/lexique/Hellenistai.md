@@ -37,3 +37,5 @@
 ## Source
 
 G1675 · Ἑλληνιστής
+
+Nature : peuple

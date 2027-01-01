@@ -17,7 +17,7 @@ A pilot keeps his ship on course, a driver his chariot, a shepherd his flock. Th
 
 You can also straighten what is not straight. When people ask him who he is, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] answers: “*I am the voice of someone crying out in the wilderness:* euthunate *the way of* **YHWH**” (*John* 1:23).
 
-He is quoting [[Yeshaʿyahu|Yəshaʿyāhū]]. In the Hebrew of *Isaiah* 40:3, two commands follow each other, one for the way, one for the road. The second, *yashshərū* (יַשְּׁרוּ), asks people to level it. The quotation keeps only one.
+He is quoting [[Yeshaʿyahu|YəshaʿYāhū]]. In the Hebrew of *Isaiah* 40:3, two commands follow each other, one for the way, one for the road. The second, *yashshərū* (יַשְּׁרוּ), asks people to level it. The quotation keeps only one.
 
 ## How we know this
 

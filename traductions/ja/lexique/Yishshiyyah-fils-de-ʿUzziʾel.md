@@ -1,4 +1,4 @@
-# Yishshiyyāh（イィッシッヤー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子
+# YishshiYYāh（イィッシッヤー）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yishshiyyāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
+(*YishshiYYāh* / יִשִּׁיָּה)（イィッシッヤー）は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 「Mīkhāh（ミーッハー）の兄弟」
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）は[[Mosheh|Moshèh]]（モシェ）のおじです。その家には、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に二人の長がいます。第一が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、第二がYishshiyyāh（イィッシッヤー）です（*歴代誌上* 23:20）。次の一覧では、彼は兄によって紹介されます。「[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）*の兄弟、Yishshiyyāh*（イィッシッヤー）」。その後に、息子として[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）が挙げられています（*歴代誌上* 24:25）。同じ所に、[[Yishshiyyah-fils-de-Reḥavyah|もう一人のYishshiyyāh（イィッシッヤー）]]がいます。[[Mosheh|Moshèh]]（モシェ）の血を引く家の長です（*歴代誌上* 24:21）。
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）は[[Mosheh|Moshèh]]（モシェ）のおじです。その家には、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に二人の長がいます。第一が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、第二がYishshiyyāh（イィッシッヤー）です（*歴代誌上* 23:20）。次の一覧では、彼は兄によって紹介されます。「[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）*の兄弟、YishshiYYāh*（イィッシッヤー）」。その後に、息子として[[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）が挙げられています（*歴代誌上* 24:25）。同じ所に、[[Yishshiyyah-fils-de-Reḥavyah|もう一人のYishshiyyāh（イィッシッヤー）]]がいます。[[Mosheh|Moshèh]]（モシェ）の血を引く家の長です（*歴代誌上* 24:21）。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）。
 
-息子：[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）。
+息子：[[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh（イィッシッヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh（イィッシッヤー）、Řəḥavyāh（レ˘ʿハヴヤー）の息子]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh（イィッシッヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh（イィッシッヤー）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh（イィッシッヤー）、ŘəḥavYāh（レ˘ʿハヴヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · יִשִּׁיָּה
 
 この名を持つ人は何人もいます。3449番は、その全員に共通の番号です。
+
+Nature : personne

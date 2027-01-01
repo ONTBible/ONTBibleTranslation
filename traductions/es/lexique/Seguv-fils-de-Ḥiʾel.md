@@ -1,4 +1,4 @@
-# Səgūv, hijo de Ḥīʾél
+# Səgūv, hijo de ḤīʾÉl
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## El día de las puertas
 
-Səgūv es el hijo menor de [[Ḥiʾel|Ḥīʾél]], el hombre que reconstruye [[Yeriḥo|Yəřīḥoh]]. Su hermano mayor murió cuando se pusieron los cimientos. Él muere al final, cuando el padre levanta las puertas de la ciudad (*1 Reyes* 16:34).
+Səgūv es el hijo menor de [[Ḥiʾel|ḤīʾÉl]], el hombre que reconstruye [[Yeriḥo|Yəřīḥoh]]. Su hermano mayor murió cuando se pusieron los cimientos. Él muere al final, cuando el padre levanta las puertas de la ciudad (*1 Reyes* 16:34).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lo había anunciado mucho tiempo antes (*Josué* 6:26). Entre las dos muertes, la obra continuó. El relato no da ninguna explicación.
 
 ## Ver también
 
-Su casa: [[Ḥiʾel|Ḥīʾél]], su padre.
+Su casa: [[Ḥiʾel|ḤīʾÉl]], su padre.
 
 Su hermano: [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]].
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · שְׂגוּב
 
 Varias personas llevan este nombre; el número 7687 es el de todas ellas.
+
+Nature : personne

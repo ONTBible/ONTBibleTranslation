@@ -15,7 +15,7 @@
 
 ## El sobrino que mata a un gigante
 
-Su padre [[Shimʿah-fils-de-Yishay|Shimʿāh]] es hermano de [[Dawid|Dāwid]]. En [[Gat|Gath]], [[L-homme-immense-de-Gat|un hombre de enorme estatura]], con seis dedos en cada mano y en cada pie, insulta a [[Yisraʾel|Yisřāʾél]]. Es Yəhōnāthān quien lo derriba (*2 Samuel* 21:21; *1 Crónicas* 20:7).
+Su padre [[Shimʿah-fils-de-Yishay|Shimʿāh]] es hermano de [[Dawid|Dāwid]]. En [[Gat|Gath]], [[L-homme-immense-de-Gat|un hombre de enorme estatura]], con seis dedos en cada mano y en cada pie, insulta a [[Yisraʾel|YisřāʾÉl]]. Es Yəhōnāthān quien lo derriba (*2 Samuel* 21:21; *1 Crónicas* 20:7).
 
 La escena recuerda otra. Su tío [[Dawid|Dāwid]], muy joven, había respondido a los insultos de otro gigante de [[Gat|Gath]], [[Golyat|Golyāth]].
 
@@ -36,10 +36,10 @@ Su hermano: [[Yonadav|Yōnādāv]].
 Otras seis personas lo llevan.
 
 - [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, el escriba]]
 
 ## Cómo lo sabemos
@@ -54,3 +54,5 @@ Otras seis personas lo llevan.
 — · יְהוֹנָתָן
 
 Varias personas llevan este nombre; el número 3083 es el de todas ellas.
+
+Nature : personne

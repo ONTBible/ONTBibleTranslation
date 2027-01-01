@@ -18,7 +18,7 @@ This sheds light on what is said about those who sound the trumpet when they giv
 
 ### Being far away
 
-The same verb measures a distance. The son is coming back, and “*while he* apekhontos *still far off, his father saw him*” (*Luke* 15:20). In a verse of [[Yeshaʿyahu|Yəshaʿyāhū]] that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes, the **lév** is what is far away: “*this people honors me with their lips, but their* **lév** apekhei *far from me*” (*Mark* 7:6). The Hebrew has the verb “to move away” there (*Isaiah* 29:13).
+The same verb measures a distance. The son is coming back, and “*while he* apekhontos *still far off, his father saw him*” (*Luke* 15:20). In a verse of [[Yeshaʿyahu|YəshaʿYāhū]] that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes, the **lév** is what is far away: “*this people honors me with their lips, but their* **lév** apekhei *far from me*” (*Mark* 7:6). The Hebrew has the verb “to move away” there (*Isaiah* 29:13).
 
 ### Keeping away
 

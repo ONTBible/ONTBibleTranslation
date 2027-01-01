@@ -31,3 +31,5 @@ Der Sohn: [[Sopatros|Sōpatros]].
 G4450 · Πύρρος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Πύρρος.
+
+Nature : personne

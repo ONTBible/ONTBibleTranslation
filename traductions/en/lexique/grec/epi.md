@@ -14,7 +14,7 @@ Before a vowel, it loses its ending: *ep'*. Before an *h*, it becomes *ef'*.
 
 ### What comes upon someone
 
-A fear, a force, a misfortune can also fall on a man. In front of the **malʾākh**, “*fear fell* ep' *him*”, says Luke of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Luke* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] tells how he saw the **Řūaḥ** come down like a dove, “*and it remained* ep' *him*” (*John* 1:32).
+A fear, a force, a misfortune can also fall on a man. In front of the **malʾākh**, “*fear fell* ep' *him*”, says Luke of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Luke* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] tells how he saw the **Řūaḥ** come down like a dove, “*and it remained* ep' *him*” (*John* 1:32).
 
 From “on”, we move to “against”: a divided house, “*three* epi *two and two* epi *three*” (*Luke* 12:52). We also move to “on top of”: “*sorrow* epi *sorrow*” (*Philippians* 2:27).
 
@@ -22,7 +22,7 @@ From “on”, we move to “against”: a divided house, “*three* epi *two an
 
 A feeling rests on its cause. Those who are listening to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] are struck “epi *his teaching*” (*Mark* 1:22): English says “at” or “because of”.
 
-Time is expressed in the same way. *Epi* followed by a man's name is “in the time of”: there were many lepers in [[Yisraʾel|Yisřāʾél]] “ep' [[ʾElishaʿ|ʾĔlīshāʿ]] *the* **nāvīʾ**” (*Luke* 4:27).
+Time is expressed in the same way. *Epi* followed by a man's name is “in the time of”: there were many lepers in [[Yisraʾel|YisřāʾÉl]] “ep' [[ʾElishaʿ|ʾĔlīshāʿ]] *the* **nāvīʾ**” (*Luke* 4:27).
 
 ### The Hebrew ʿal
 

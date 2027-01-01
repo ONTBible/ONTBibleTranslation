@@ -14,13 +14,13 @@
 
 ## In Vers zwölf
 
-Gəmallī ist aus dem Stamm [[Dan|Dān]]. Die Bibel nennt ihn ein einziges Mal, als [[Mosheh|Moshèh]] zwölf Männer auswählt, um [[Kenaʿan|Kənaʿan]] zu erkunden. Sein Sohn [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]] ist einer von ihnen (*Numeri* 13:12).
+Gəmallī ist aus dem Stamm [[Dan|Dān]]. Die Bibel nennt ihn ein einziges Mal, als [[Mosheh|Moshèh]] zwölf Männer auswählt, um [[Kenaʿan|Kənaʿan]] zu erkunden. Sein Sohn [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl]] ist einer von ihnen (*Numeri* 13:12).
 
 [[Dan|Dān]] ist damals der größte Stamm nach dem von [[Yehudah|Yəhūdāh]]. Vater des Mannes zu sein, den er schickt, heißt, zu einer seiner wichtigen Familien zu gehören: Jeder der zwölf sollte ein Oberhaupt sein (*Numeri* 13:2).
 
 ## Siehe auch
 
-Der Sohn: [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]].
+Der Sohn: [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Sohn: [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]].
 ## Source
 
 1582 · גְּמַלִּי
+
+Nature : personne

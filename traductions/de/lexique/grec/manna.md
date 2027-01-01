@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Eines Morgens ist in der Wüste der Boden mit etwas Feinem bedeckt. Die Söhne von [[Yisraʾel|Yisřāʾél]] fragen einander: „*mān hūʾ*“, „was ist das?“, denn „*sie wussten nicht, was es war*“ (*Exodus* 16:15). Sie nennen es (*mān* / מָן | *manna* / μάννα). Das Griechische hat das Wort behalten, ohne es zu übersetzen.
+Eines Morgens ist in der Wüste der Boden mit etwas Feinem bedeckt. Die Söhne von [[Yisraʾel|YisřāʾÉl]] fragen einander: „*mān hūʾ*“, „was ist das?“, denn „*sie wussten nicht, was es war*“ (*Exodus* 16:15). Sie nennen es (*mān* / מָן | *manna* / μάννα). Das Griechische hat das Wort behalten, ohne es zu übersetzen.
 
 Es hatte schon ein eigenes *manna*: das Pulver, die kleinen Körner des Weihrauchs. Die beiden Wörter gleichen sich, aber das aus der Wüste kommt aus dem Hebräischen.
 

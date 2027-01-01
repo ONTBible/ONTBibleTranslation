@@ -18,7 +18,7 @@ The guilty man is sought by lot: the tribe, then the clan, then the house. The h
 
 ## A name changed by one letter
 
-*1 Chronicles* 2:7 calls the son [[ʿAkhan|ʿĀkhāř]], “*the one who troubled [[Yisraʾel|Yisřāʾél]]*”: the name resembles the verb *ʿākhař*, to trouble. The verse names Kařmī without saying whose son he is.
+*1 Chronicles* 2:7 calls the son [[ʿAkhan|ʿĀkhāř]], “*the one who troubled [[Yisraʾel|YisřāʾÉl]]*”: the name resembles the verb *ʿākhař*, to trouble. The verse names Kařmī without saying whose son he is.
 
 ## See also
 
@@ -44,3 +44,5 @@ One other person bears it.
 — · כַּרְמִי
 
 Several people bear this name; the number 3756 belongs to all of them.
+
+Nature : personne

@@ -37,3 +37,5 @@ Seine Stadt: [[Kutah|Kūthāh]]. Die, die seinen Namen tragen: [[Nergal-Sharʾet
 ## Source
 
 5370 · נֵרְגַל
+
+Nature : dieu

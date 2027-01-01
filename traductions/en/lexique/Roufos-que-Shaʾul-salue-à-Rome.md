@@ -35,3 +35,5 @@ One other person bears it.
 G4504 · Ῥοῦφος
 
 This name comes to us only from the Greek of the New Testament: Ῥοῦφος.
+
+Nature : personne

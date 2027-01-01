@@ -13,11 +13,11 @@
 
 ## Mother of two kings
 
-Ḥămūtal comes from [[Livnah|Livnāh]]. She is the **ʾishshāh** of [[Yoʾshiyyahu|Yoʾshiyyāhū]], and two of her sons become **mèlèkh**. The first, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], reigns three months (*2 Kings* 23:31). The king of [[Mitsrayim|Mitsřayim]] takes him away, and he dies there.
+Ḥămūtal comes from [[Livnah|Livnāh]]. She is the **ʾishshāh** of [[Yoʾshiyyahu|YoʾshiYYāhū]], and two of her sons become **mèlèkh**. The first, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], reigns three months (*2 Kings* 23:31). The king of [[Mitsrayim|Mitsřayim]] takes him away, and he dies there.
 
-The second, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], reigns eleven years (*2 Kings* 24:18). He is the last **mèlèkh** of [[Yehudah|Yəhūdāh]].
+The second, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], reigns eleven years (*2 Kings* 24:18). He is the last **mèlèkh** of [[Yehudah|Yəhūdāh]].
 
-## The end of Tsidqiyyāhū
+## The end of TsidqiYYāhū
 
 He rebels against [[Bavel|Bāvèl]] and he is captured. His sons are killed before him, then his eyes are put out and he is put in chains (*2 Kings* 25:7). The text does not say whether Ḥămūtal lived until then.
 
@@ -25,11 +25,11 @@ He rebels against [[Bavel|Bāvèl]] and he is captured. His sons are killed befo
 
 ## See also
 
-House: [[Yirmeyahu-de-Livnah|Yiřməyāhū]], the father.
+House: [[Yirmeyahu-de-Livnah|YiřməYāhū]], the father.
 
-**ʾīsh**: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+**ʾīsh**: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-Children: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
+Children: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]].
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Children: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyya
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

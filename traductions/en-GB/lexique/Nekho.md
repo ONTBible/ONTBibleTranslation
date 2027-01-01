@@ -15,13 +15,13 @@
 
 Nəkhō leaves his country with an army. He goes up towards the [[Prat|Pəřāth]], the great river of the north, as far as the city of [[Karkemish|Kařkəmīsh]] (*2 Chronicles* 35:20). *2 Kings* 23:29 says that he is going “*against*” the king of [[ʾAssur|ʾAshshūř]], or else “*to*” him: the little Hebrew word *ʿal* allows both. The documents of [[Bavel|Bāvèl]] show that [[Mitsrayim|Mitsřayim]] was supporting [[ʾAssur|ʾAshshūř]] at the time.
 
-To get there, he has to cross the land. [[Yoʾshiyyahu|Yoʾshiyyāhū]], the **mèlèkh** of [[Yehudah|Yəhūdāh]], comes out to block his way.
+To get there, he has to cross the land. [[Yoʾshiyyahu|YoʾshiYYāhū]], the **mèlèkh** of [[Yehudah|Yəhūdāh]], comes out to block his way.
 
 ## A message before the battle
 
-Nəkhō does not want this fight. He sends messengers: “*What is there between you and me, **mèlèkh** of [[Yehudah|Yəhūdāh]]? It is not against you that I come today*” (*2 Chronicles* 35:21). He adds that **ʾĔlohīm** has told him to hurry, and that [[Yoʾshiyyahu|Yoʾshiyyāhū]] must not stand in the way.
+Nəkhō does not want this fight. He sends messengers: “*What is there between you and me, **mèlèkh** of [[Yehudah|Yəhūdāh]]? It is not against you that I come today*” (*2 Chronicles* 35:21). He adds that **ʾĔlohīm** has told him to hurry, and that [[Yoʾshiyyahu|YoʾshiYYāhū]] must not stand in the way.
 
-==The book says he is right==: these words came “*from the mouth of **ʾĔlohīm***” (*2 Chronicles* 35:22). So a foreign king is telling the truth, and the king of [[Yehudah|Yəhūdāh]] does not listen to him. [[Yoʾshiyyahu|Yoʾshiyyāhū]] disguises himself and comes to fight in the plain of [[Megiddo|Məgiddō]]. Archers hit him. *2 Kings* 23:29 is shorter: Nəkhō “*put him to death at [[Megiddo|Məgiddō]] as soon as he saw him*”.
+==The book says he is right==: these words came “*from the mouth of **ʾĔlohīm***” (*2 Chronicles* 35:22). So a foreign king is telling the truth, and the king of [[Yehudah|Yəhūdāh]] does not listen to him. [[Yoʾshiyyahu|YoʾshiYYāhū]] disguises himself and comes to fight in the plain of [[Megiddo|Məgiddō]]. Archers hit him. *2 Kings* 23:29 is shorter: Nəkhō “*put him to death at [[Megiddo|Məgiddō]] as soon as he saw him*”.
 
 ## He chooses the king of Yəhūdāh
 
@@ -33,7 +33,7 @@ In his place, he sets up another son, ʾÈlyāqīm, and changes his name: he wil
 
 Nəkhō's domination does not last long. In the fourth year of [[Yehoyaqim|Yəhōyāqīm]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of [[Bavel|Bāvèl]], defeats his army on the bank of the [[Prat|Pəřāth]], at [[Karkemish|Kařkəmīsh]] (*Jeremiah* 46:2).
 
-The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] makes a mocking song of it. In it they shout: “*Pařʿoh, **mèlèkh** of [[Mitsrayim|Mitsřayim]]: noise! He let the moment pass*” (*Jeremiah* 46:17). This part of the song does not give the king's name. It may be aimed at Nəkhō, or perhaps at one of those who came after him.
+The **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] makes a mocking song of it. In it they shout: “*Pařʿoh, **mèlèkh** of [[Mitsrayim|Mitsřayim]]: noise! He let the moment pass*” (*Jeremiah* 46:17). This part of the song does not give the king's name. It may be aimed at Nəkhō, or perhaps at one of those who came after him.
 
 *2 Kings* 24:7 gives the end of the story. The king of [[Mitsrayim|Mitsřayim]] no longer comes out of his country, for [[Bavel|Bāvèl]] has taken from him all that he held as far as the [[Prat|Pəřāth]].
 
@@ -48,3 +48,5 @@ The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] makes a mocking song of it. In it t
 ## Source
 
 5224 · נְכוֹ
+
+Nature : personne

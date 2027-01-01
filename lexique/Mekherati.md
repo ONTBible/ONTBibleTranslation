@@ -32,3 +32,5 @@ L'homme qui porte ce surnom : [[Ḥefer-le-Mekherati|Ḥéfèř]]. Celui de l'au
 ## Source
 
 4382 · מְכֵרָתִי
+
+Nature : peuple

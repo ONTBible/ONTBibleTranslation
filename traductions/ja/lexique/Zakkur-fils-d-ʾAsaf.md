@@ -18,13 +18,13 @@
 
 ## 何世紀も後、城壁の上で
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は滅ぼされ、それから建て直されました。新しい城壁を祝う日、二つの大きな歌い手の列がその上を歩きます。一つ目の列の中を、[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）が進みます。本文は彼の父たちの一覧をさかのぼります。[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（マッタンヤー）、[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（ミーッハーヤー）、そして「*Zakkūř（ザックーㇽ）の息子、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の息子*」（*ネヘミヤ記* 12:35）。Zakkūř（ザックーㇽ）の家族は、このときもまだ**YHWH**のために音楽を奏でているのです。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は滅ぼされ、それから建て直されました。新しい城壁を祝う日、二つの大きな歌い手の列がその上を歩きます。一つ目の列の中を、[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）が進みます。本文は彼の父たちの一覧をさかのぼります。[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）、[[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（マッタンヤー）、[[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]]（ミーッハーヤー）、そして「*Zakkūř（ザックーㇽ）の息子、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の息子*」（*ネヘミヤ記* 12:35）。Zakkūř（ザックーㇽ）の家族は、このときもまだ**YHWH**のために音楽を奏でているのです。
 
 ## あわせて読む
 
 家：父[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）。
 
-兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（ネ˘サ゚ンヤー）、[[ʾAsarʾelah|ʾĂsařʾélāh]]（ア˘サㇽエーラ゚ー）。
+兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）、[[Netanyah-fils-d-ʾAsaf|NəthanYāh]]（ネ˘サ゚ンヤー）、[[ʾAsarʾelah|ʾĂsařʾélāh]]（ア˘サㇽエーラ゚ー）。
 
 ## 同じ名の人
 
@@ -33,9 +33,9 @@
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř（ザックーㇽ）、Bigway（ビㇰ゙ワィ）の一族の人]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、MattanYāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、YaʿăziYYāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、ḤammūʾÉl（ʿハㇺムーエーㇽ゚）の息子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
@@ -50,3 +50,5 @@
 — · זַכּוּר
 
 この名を持つ人は何人もいます。2139番は、その全員に共通の番号です。
+
+Nature : personne

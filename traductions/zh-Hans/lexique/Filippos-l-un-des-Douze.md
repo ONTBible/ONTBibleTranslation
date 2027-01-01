@@ -14,7 +14,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）要动身往 [[Galil|Gālīl]]（加¯利¯勒）去。他遇见 Filippos（菲利普波斯），只对他说：“*跟我来*”（*约翰福音* 1:43）。Filippos（菲利普波斯）是 [[Beit-Tsaida|Bēthsaida]]（贝¯思萨怡达）人，和 [[Andreas]]（娅恩德唻˘娅斯）、[[Kefaʾ|Kéfāʾ]]（凯法¯′）同城。
 
-他立刻去找 [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]（讷撒恩埃勒），说：[[Mosheh|Moshèh]]（摩榭°）和 **nəvīʾīm**（讷维¯以¯姆）所写的那一位，我们找到了，就是 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的儿子，[[Natsrat|Nātsəřath]]（纳¯策喇思）人 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。[[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]（讷撒恩埃勒）问，[[Natsrat|Nātsəřath]]（纳¯策喇思）还能出什么好的吗。Filippos（菲利普波斯）不和他争辩：“*你来看*”（*约翰福音* 1:46）。
+他立刻去找 [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]（讷撒恩埃勒），说：[[Mosheh|Moshèh]]（摩榭°）和 **nəvīʾīm**（讷维¯以¯姆）所写的那一位，我们找到了，就是 [[Yosef-epoux-de-Miryam|Yōséf]]（约¯塞夫）的儿子，[[Natsrat|Nātsəřath]]（纳¯策喇思）人 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。[[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]（讷撒恩埃勒）问，[[Natsrat|Nātsəřath]]（纳¯策喇思）还能出什么好的吗。Filippos（菲利普波斯）不和他争辩：“*你来看*”（*约翰福音* 1:46）。
 
 ## 饼的价钱
 
@@ -57,3 +57,5 @@ Filippos（菲利普波斯）算了一笔账。“*就算每人只得一点点�
 G5376 · Φίλιππος
 
 这个名字只经由新约的希腊文传到我们手里：Φίλιππος。
+
+Nature : personne

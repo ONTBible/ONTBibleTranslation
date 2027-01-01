@@ -46,3 +46,5 @@ Otras once personas lo llevan.
 — · יְהוּדָה
 
 Varias personas llevan este nombre; el número 3063 es el de todas ellas.
+
+Nature : personne

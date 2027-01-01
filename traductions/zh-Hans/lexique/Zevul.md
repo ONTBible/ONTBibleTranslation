@@ -33,3 +33,5 @@ Zəvul（泽武勒）是 [[Shekhem|Shəkhèm]]（舍淮姆）城的 **sař**（�
 ## Source
 
 2083 · זְבֻל
+
+Nature : personne

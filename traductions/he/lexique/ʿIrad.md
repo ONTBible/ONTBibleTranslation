@@ -37,3 +37,5 @@
 ## Source
 
 5897 · עִירָד
+
+Nature : personne

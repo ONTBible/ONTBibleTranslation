@@ -1,4 +1,4 @@
-# ʾĪthīʾél, to whom ʾĀgūř speaks
+# ʾĪthīʾÉl, to whom ʾĀgūř speaks
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*ʾĪthīʾél* / אִיתִיאֵל). It is not certain what this name means. It ends with **ʾÉl**, God.
+(*ʾĪthīʾÉl* / אִיתִיאֵל). It is not certain what this name means. It ends with **ʾÉl**, God.
 
 ## Called twice
 
-[[ʾAgur|ʾĀgūř]] speaks in *Proverbs*. He addresses “*ʾĪthīʾél, ʾĪthīʾél and [[ʾUkhal|ʾUkhāl]]*” (*Proverbs* 30:1). The first name is said twice. People think of a son or a pupil.
+[[ʾAgur|ʾĀgūř]] speaks in *Proverbs*. He addresses “*ʾĪthīʾÉl, ʾĪthīʾÉl and [[ʾUkhal|ʾUkhāl]]*” (*Proverbs* 30:1). The first name is said twice. People think of a son or a pupil.
 
 What he hears is surprising from a teacher: “*I am too stupid for a man*”, and I have not learned wisdom (*Proverbs* 30:2-3). But some people divide the letters differently and no longer read a name. It would be a complaint, “I am tired, O God”. The verse is obscure.
 
@@ -21,7 +21,7 @@ What he hears is surprising from a teacher: “*I am too stupid for a man*”, a
 
 One other person bears it.
 
-- [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél, son of Yəshaʿyāh]]
+- [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾÉl, son of YəshaʿYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · אִיתִיאֵל
 
 Several people bear this name; the number 384 belongs to all of them.
+
+Nature : personne

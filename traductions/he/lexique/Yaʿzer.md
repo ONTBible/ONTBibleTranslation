@@ -42,3 +42,5 @@
 ## Source
 
 3270 · יַעְזֵר
+
+Nature : lieu

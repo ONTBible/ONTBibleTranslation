@@ -15,7 +15,7 @@
 
 Eleven men of [[Gad-fils-de-Yaʿaqov|Gād]] come to [[Dawid|Dāwid]] in the desert. ʿÉzèř walks at their head: “*ʿÉzèř, the leader*” (*1 Chronicles* 12:10 (12:9)). The ten others are counted after him, from the second to the eleventh.
 
-His name comes at the right time. [[Dawid|Dāwid]] is being hunted, he needs help, and the first man to enter his refuge is called “Help”. With him come trained soldiers, who know how to handle the shield and the spear. His second is called [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
+His name comes at the right time. [[Dawid|Dāwid]] is being hunted, he needs help, and the first man to enter his refuge is called “Help”. With him come trained soldiers, who know how to handle the shield and the spear. His second is called [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh]].
 
 ## The same name
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · עֵזֶר
 
 Several people bear this name; the number 5829 belongs to all of them.
+
+Nature : personne

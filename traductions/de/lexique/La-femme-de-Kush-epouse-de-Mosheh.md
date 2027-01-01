@@ -19,3 +19,5 @@ Der Vers sagt es zweimal: „*denn er hatte eine Frau aus [[Koush|Kūsh]] genomm
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

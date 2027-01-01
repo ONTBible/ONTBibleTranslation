@@ -32,3 +32,5 @@ House: [[ʾAvinadav-pere-du-gendre-de-Shelomoh|ʾĂvīnādāv]], the father.
 ## Source
 
 1125 · בֶּן־אֲבִינָדָב
+
+Nature : personne

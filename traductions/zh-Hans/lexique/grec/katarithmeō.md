@@ -11,7 +11,7 @@
 
 给一群人点数，有个人在里面。（*katarithmeō* / καταριθμέω）（卡塔喱思梅˘欧¯）来自 *arithmos*（娅喱思摩斯），“数目”：就是算在其中，列入数内。
 
-[[Kefaʾ|Kéfāʾ]]（凯法¯′）用它说 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°），就是给来抓 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的人带路的那个：“*他* katērithmēmenos *在我们中间，也得了这份差事里他的一份*”（*使徒行传* 1:17）。过了几节，[[Mattityah-choisi-par-le-sort|Mattithyāh]]（玛特提思雅¯°）抽签被选出来，和十一个人算在一起；希腊文在那里用的是另一个动词（*使徒行传* 1:26）。
+[[Kefaʾ|Kéfāʾ]]（凯法¯′）用它说 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°），就是给来抓 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的人带路的那个：“*他* katērithmēmenos *在我们中间，也得了这份差事里他的一份*”（*使徒行传* 1:17）。过了几节，[[Mattityah-choisi-par-le-sort|MattithYāh]]（玛特提思雅¯°）抽签被选出来，和十一个人算在一起；希腊文在那里用的是另一个动词（*使徒行传* 1:26）。
 
 ## 我们从哪里知道
 

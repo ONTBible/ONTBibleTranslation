@@ -13,7 +13,7 @@
 
 ## Two years at Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] dies, and he is buried at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], the city he ruled from. His son ʾÉlāh becomes **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*1 Kings* 16:6). He reigns two years, and the story keeps only one of his days: the last.
+[[Baʿshaʾ|Baʿshāʾ]] dies, and he is buried at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], the city he ruled from. His son ʾÉlāh becomes **mèlèkh** of [[Yisraʾel|YisřāʾÉl]] (*1 Kings* 16:6). He reigns two years, and the story keeps only one of his days: the last.
 
 ## Drunk at the steward's house
 
@@ -23,7 +23,7 @@ The army is far away: it is besieging [[Gibbeton|Gibbəthōn]], a town of the [[
 
 ## The same scenario
 
-Twenty-four years earlier, his father had done the same. He had killed his **mèlèkh**, after two years of reign, during a siege of the same town. In fact the story puts the father and the son in the same sentence: both of them made [[Yisraʾel|Yisřāʾél]] go astray (*1 Kings* 16:13).
+Twenty-four years earlier, his father had done the same. He had killed his **mèlèkh**, after two years of reign, during a siege of the same town. In fact the story puts the father and the son in the same sentence: both of them made [[Yisraʾel|YisřāʾÉl]] go astray (*1 Kings* 16:13).
 
 ## See also
 
@@ -49,3 +49,5 @@ Four other people bear it.
 — · אֵלָה
 
 Several people bear this name; the number 425 belongs to all of them.
+
+Nature : personne

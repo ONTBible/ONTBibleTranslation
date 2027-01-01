@@ -10,7 +10,7 @@
 
 Man schält eine Zwiebel, man pellt ein Ei, man schuppt einen Fisch: Was sich dabei ablöst, ist eine (*lepis* / λεπίς). Das Wort kommt von *lepō*, „schälen“. Das Griechische sagt es sogar von den Splittern, die unter dem Hammer vom Kupfer abspringen.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] sah seit drei Tagen nichts mehr. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] legt ihm die Hände auf, „*und sofort fiel es ihm wie* lepides *von den Augen, und er konnte wieder sehen*“ (*Apostelgeschichte* 9:18). Daher kommt die deutsche Redewendung, dass es jemandem wie Schuppen von den Augen fällt. In der Erzählung steht „wie“: Sie vergleicht, sie beschreibt keinen Stoff.
+[[Shaʾul-de-Tarsos|Shāʾūl]] sah seit drei Tagen nichts mehr. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] legt ihm die Hände auf, „*und sofort fiel es ihm wie* lepides *von den Augen, und er konnte wieder sehen*“ (*Apostelgeschichte* 9:18). Daher kommt die deutsche Redewendung, dass es jemandem wie Schuppen von den Augen fällt. In der Erzählung steht „wie“: Sie vergleicht, sie beschreibt keinen Stoff.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, übersetzt das Wort an allen fünf Stellen (*qasqèsèth* / קַשְׂקֶשֶׂת | *lepis* / λεπίς), die Schuppe. Zusammen mit der Flosse entscheidet sie, ob ein Tier aus dem Wasser gegessen werden darf (*Levitikus* 11:9).
 

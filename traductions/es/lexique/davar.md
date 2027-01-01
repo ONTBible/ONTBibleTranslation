@@ -47,10 +47,6 @@ El nombre español tiene otra historia. El libro le manda al rey que se haga esc
 - [La Septuaginta, *Deuteronomio* 17](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=17), donde el versículo 18 lleva τὸ δευτερονόμιον τοῦτο.
 - [Fray Luis de León, *De los nombres de Cristo*](https://www.textos.info/fray-luis-de-leon/de-los-nombres-de-cristo/pdf), siglo XVI, en las páginas sobre el nombre *Dabar*. Su lectura es teológica y habla de Cristo; aquí solo se toman los sentidos que da a la palabra.
 
-## Formes
-
-dəvāřīm
-
 ## Source
 
 1697 · דָּבָר

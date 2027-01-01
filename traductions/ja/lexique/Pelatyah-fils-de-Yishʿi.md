@@ -1,4 +1,4 @@
-# Pəlatyāh（ペ˘ラ゚ㇳヤー）、Yishʿī（イィㇱʿイー）の息子
+# PəlatYāh（ペ˘ラ゚ㇳヤー）、Yishʿī（イィㇱʿイー）の息子
 
 ## 発音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Pəlatyāh* / פְּלַטְיָה)（ペ˘ラ゚ㇳヤー）。この名は「Yāhは救い出した」、誰かを危険から逃れさせた、という意味です。*Yāh*は**YHWH**の短い形です。
+(*PəlatYāh* / פְּלַטְיָה)（ペ˘ラ゚ㇳヤー）。この名は「Yāhは救い出した」、誰かを危険から逃れさせた、という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 四人兄弟の最初の人
 
-[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）の四人の息子は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の五百人を率いて[[Seʿir|Séʿīř]]（セーʿイーㇽ）の山地へ向かいます。Pəlatyāh（ペ˘ラ゚ㇳヤー）は、その四人の先頭に名が挙がっています（*歴代誌上* 4:42）。
+[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）の四人の息子は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の五百人を率いて[[Seʿir|Séʿīř]]（セーʿイーㇽ）の山地へ向かいます。PəlatYāh（ペ˘ラ゚ㇳヤー）は、その四人の先頭に名が挙がっています（*歴代誌上* 4:42）。
 
 次の節には、彼の名と同じ仲間の語が出てきます。一行は「[[ʿAmaleq|ʿĂmāléq]]（ʿア˘マーレ゚ーʿㇰ）*の逃れた者の残り*」を打つのです（*歴代誌上* 4:43）。ヘブライ語の*Pəlétāh*は、難を逃れた人々のことです。こんどは、彼らは逃れられません。
 
@@ -21,14 +21,14 @@
 
 家：父[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）。
 
-兄弟：[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（レ˘ファーヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
+兄弟：[[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|ŘəfāYāh]]（レ˘ファーヤー）、[[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh（ペ˘ラ゚ㇳヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh（ペ˘ラ゚ㇳヤー）、Ḥănanyāh（ʿハ˘ナンヤー）の息子]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh（ペ˘ラ゚ㇳヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh（ペ˘ラ゚ㇳヤー）、ḤănanYāh（ʿハ˘ナンヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · פְּלַטְיָה
 
 この名を持つ人は何人もいます。6410番は、その全員に共通の番号です。
+
+Nature : personne

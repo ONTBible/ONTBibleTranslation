@@ -1,4 +1,4 @@
-# Shəlōmīth, fils de Yōsifyāh
+# Shəlōmīth, fils de YōsifYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Un nom de famille
 
-Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]], cent soixante hommes partent sous le nom de Shəlōmīth, « *fils de [[Yosifyah|Yōsifyāh]]* » (*Esdras* 8:10). L'hébreu dit bien « fils » : ici, Shəlōmīth serait donc un homme.
+Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]], cent soixante hommes partent sous le nom de Shəlōmīth, « *fils de [[Yosifyah|YōsifYāh]]* » (*Esdras* 8:10). L'hébreu dit bien « fils » : ici, Shəlōmīth serait donc un homme.
 
-Les autres lignes de la liste donnent la famille, puis le chef, puis son père. Il manque peut-être un nom à celle-ci. Dans ce cas, Shəlōmīth serait seulement la famille, et le fils de [[Yosifyah|Yōsifyāh]] un chef qu'on ne connaît plus.
+Les autres lignes de la liste donnent la famille, puis le chef, puis son père. Il manque peut-être un nom à celle-ci. Dans ce cas, Shəlōmīth serait seulement la famille, et le fils de [[Yosifyah|YōsifYāh]] un chef qu'on ne connaît plus.
 
 ## Voir aussi
 
-Sa maison : [[Yosifyah|Yōsifyāh]] son père.
+Sa maison : [[Yosifyah|YōsifYāh]] son père.
 
 ## Le même nom
 
@@ -42,3 +42,5 @@ Quatre autres personnes le portent.
 — · שְׁלוֹמִית
 
 Plusieurs personnes portent ce nom ; le numéro 8019 est le leur à toutes.
+
+Nature : personne

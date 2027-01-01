@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The people are waiting outside. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] has gone into the sanctuary, and they are surprised “*that he should* khronizein *in the sanctuary*” (*Luke* 1:21). (*khronizō* / χρονίζω) comes from *khronos*, time: to take time, to be slow in coming. The Greeks also say it of an illness that settles in, of a wine that ages.
+The people are waiting outside. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] has gone into the sanctuary, and they are surprised “*that he should* khronizein *in the sanctuary*” (*Luke* 1:21). (*khronizō* / χρονίζω) comes from *khronos*, time: to take time, to be slow in coming. The Greeks also say it of an illness that settles in, of a wine that ages.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, nine uses out of eleven stand for (*ʾāḥař* / אָחַר | *khronizō* / χρονίζω), “to delay”.
 

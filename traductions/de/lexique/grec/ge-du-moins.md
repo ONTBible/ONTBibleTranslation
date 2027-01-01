@@ -18,7 +18,7 @@ Ein Mann geht mitten in der Nacht zu seinem Freund und bittet um Brot. Der wird 
 
 Es hängt sich gern an andere kleine Wörter. *Ei de mē ge* bedeutet „sonst“: „*Sonst habt ihr keinen Lohn*“ (*Matthäus* 6:1). *Ara ge* eröffnet eine Frage: „Ara ge *verstehst du, was du liest?*“ (*Apostelgeschichte* 8:30). Mit einem anderen Akzent zieht es einen Schluss, „also“ (*Matthäus* 7:20).
 
-*Kai ge* bedeutet „und sogar“, „und auch“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat *ge* an 125 von 130 verglichenen Stellen für (*gam* / גַּם | *ge* / γέ), „auch“, gesetzt. So zitiert [[Kefaʾ|Kéfāʾ]] [[Yoʾel|Yōʾél]]: „*Und,* ge, *auf meine Knechte und auf meine Dienerinnen werde ich in jenen Tagen von meiner* **Řūaḥ** *ausgießen*“ (*Apostelgeschichte* 2:18). Das Hebräische hat *wə-gam*, „und auch“ (*Joel* 3:2 (2:29)).
+*Kai ge* bedeutet „und sogar“, „und auch“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat *ge* an 125 von 130 verglichenen Stellen für (*gam* / גַּם | *ge* / γέ), „auch“, gesetzt. So zitiert [[Kefaʾ|Kéfāʾ]] [[Yoʾel|YōʾÉl]]: „*Und,* ge, *auf meine Knechte und auf meine Dienerinnen werde ich in jenen Tagen von meiner* **Řūaḥ** *ausgießen*“ (*Apostelgeschichte* 2:18). Das Hebräische hat *wə-gam*, „und auch“ (*Joel* 3:2 (2:29)).
 
 ## Woher wir das wissen
 

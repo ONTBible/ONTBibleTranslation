@@ -17,7 +17,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]] han muerto. Queda un nieto, [[Mefivoshet|Məfīvoshèth]], lisiado de los dos pies. Cuando un rey sube al trono, la familia del rey anterior tiene mucho que temer. Por eso vive lejos, en Lō Dəvāř, en la casa de [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]].
 
-[[Dawid|Dāwid]] pregunta si queda alguien de esa casa. [[Tsivaʾ|Tsīvāʾ]] responde: «*Está en la casa de [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], hijo de [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], en Lō Dəvāř*» (*2 Samuel* 9:4). [[Dawid|Dāwid]] manda buscarlo. ==Del lugar que se llama «nada», pasa a la mesa del rey.==
+[[Dawid|Dāwid]] pregunta si queda alguien de esa casa. [[Tsivaʾ|Tsīvāʾ]] responde: «*Está en la casa de [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], hijo de [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], en Lō Dəvāř*» (*2 Samuel* 9:4). [[Dawid|Dāwid]] manda buscarlo. ==Del lugar que se llama «nada», pasa a la mesa del rey.==
 
 ## El mismo hombre abre su puerta
 
@@ -39,3 +39,5 @@ Al oriente del [[Yarden|Yařdén]], en el [[Gilʿad|Gilʿād]]. Se han propuesto
 ## Source
 
 3810 · לֹא דְבָר
+
+Nature : lieu

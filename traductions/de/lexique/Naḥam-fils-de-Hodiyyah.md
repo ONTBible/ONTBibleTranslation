@@ -19,7 +19,7 @@ Um eine Frau einzuordnen, sagt der Text von ihr, dass sie „*Schwester von Na�
 
 ## Siehe auch
 
-Die Schwester: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Die Schwester: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Die Schwester: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

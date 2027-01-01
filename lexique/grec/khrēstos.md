@@ -16,7 +16,7 @@ Celui qui a bu du vin vieux n'en veut pas de nouveau : « *Le vieux est* khrēs
 
 D'une personne, le mot dit la bonté qui fait du bien. Le Très-Haut « *est* khrēstos *envers les ingrats et les mauvais* » (*Luc* 6:35).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois sur 24 rendent (**tōv** / טוֹב | *khrēstos* / χρηστός), « bon, agréable ». [[Yirmeyahu|Yiřməyāhū]] voit ainsi un panier de figues très bonnes, et un autre qu'on ne peut pas manger (*Jérémie* 24:2).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois sur 24 rendent (**tōv** / טוֹב | *khrēstos* / χρηστός), « bon, agréable ». [[Yirmeyahu|YiřməYāhū]] voit ainsi un panier de figues très bonnes, et un autre qu'on ne peut pas manger (*Jérémie* 24:2).
 
 ## D'où nous le savons
 

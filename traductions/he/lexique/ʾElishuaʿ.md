@@ -34,3 +34,5 @@
 ## Source
 
 474 · אֱלִישׁוּעַ
+
+Nature : personne

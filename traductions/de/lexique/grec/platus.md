@@ -13,7 +13,7 @@ Breit, ausgedehnt, flach: (*platus* / πλατύς) sagt man im Griechischen von
 
 Ein einziges Mal beschreibt es hier ein Ding, ein Tor: „Plateia *ist das Tor und geräumig der Weg, der ins Verderben führt, und viele sind es, die durch es hineingehen*“ (*Matthäus* 7:13). Gegenüber ist das Tor schmal und der Weg eng. ==Wie breit es ist, sieht man an der Zahl derer, die hindurchgehen.==
 
-Überall sonst ist die weibliche Form zu einem Nomen geworden, „die Breite“, das heißt die Straße. Manche beten gern im Stehen „*an den Ecken der* plateiōn“, um gesehen zu werden (*Matthäus* 6:5). Von dem Knecht dagegen, den [[Yeshaʿyahu|Yəshaʿyāhū]] angekündigt hat, heißt es: „*Niemand wird seine Stimme auf den* plateiais *hören*“ (*Matthäus* 12:19).
+Überall sonst ist die weibliche Form zu einem Nomen geworden, „die Breite“, das heißt die Straße. Manche beten gern im Stehen „*an den Ecken der* plateiōn“, um gesehen zu werden (*Matthäus* 6:5). Von dem Knecht dagegen, den [[Yeshaʿyahu|YəshaʿYāhū]] angekündigt hat, heißt es: „*Niemand wird seine Stimme auf den* plateiais *hören*“ (*Matthäus* 12:19).
 
 ## Woher wir das wissen
 

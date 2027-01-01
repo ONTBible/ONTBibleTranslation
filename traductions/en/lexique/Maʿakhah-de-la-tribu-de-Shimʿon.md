@@ -14,11 +14,11 @@
 
 ## A father, or a mother?
 
-The chief of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] is called [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], “*son of Maʿăkhāh*” (*1 Chronicles* 27:16). In this list, each chief is named with his father. So Maʿăkhāh is thought to be a man. But several women have this name, among them a wife of [[Dawid|Dāwid]], the mother of [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). The verse gives no other detail.
+The chief of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] is called [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]], “*son of Maʿăkhāh*” (*1 Chronicles* 27:16). In this list, each chief is named with his father. So Maʿăkhāh is thought to be a man. But several women have this name, among them a wife of [[Dawid|Dāwid]], the mother of [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). The verse gives no other detail.
 
 ## See also
 
-Son: [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]].
+Son: [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]].
 
 ## The same name
 
@@ -28,7 +28,7 @@ Seven other people bear it.
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh, child of Nāḥōř]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh, wife of the father of Givʿōn]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, daughter of Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mother of ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mother of ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, relative of Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh of Mākhīř]]
 
@@ -44,3 +44,5 @@ Seven other people bear it.
 — · מַעֲכָה
 
 Several people bear this name; the number 4601 belongs to all of them.
+
+Nature : personne

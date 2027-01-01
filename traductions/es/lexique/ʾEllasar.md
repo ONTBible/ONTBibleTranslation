@@ -35,3 +35,5 @@ Su rey: [[ʾAryokh|ʾAřyōkh]]. Sus aliados vienen de [[Shinʿar|Shinʿāř]] y
 ## Source
 
 495 · אֶלָּסָר
+
+Nature : lieu

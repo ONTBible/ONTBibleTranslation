@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū（希勒季伊雅¯胡¯），Ḥosāh（豁萨¯°）的儿子
+# ḤilqiYYāhū（希勒季伊雅¯胡¯），Ḥosāh（豁萨¯°）的儿子
 
 ## 读音
 
@@ -12,25 +12,25 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥilqiyyāhū* / חִלְקִיָּהוּ）（希勒季伊雅¯胡¯）的意思是“我的那一份是 Yāhū”。*Yāhū* 是 **YHWH** 的简短形式。
+（*ḤilqiYYāhū* / חִלְקִיָּהוּ）（希勒季伊雅¯胡¯）的意思是“我的那一份是 Yāhū”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 老二，排在 Shimřī（席姆哩¯）后面
 
-Ḥilqiyyāhū（希勒季伊雅¯胡¯）是 [[Ḥosah|Ḥosāh]]（豁萨¯°）的第二个儿子（*历代志上* 26:11）。他的兄弟 [[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）排在他前面，因为父亲是这样定的。这一家有十三个男人，是守门人家族里最小的一家，看守西边（*历代志上* 26:16）。叫这个名字的人，还有更出名的，比如几百年后找到律法书的那位 **kohănīm**（科哈˘尼¯姆）之首（*列王纪下* 22:8）。
+ḤilqiYYāhū（希勒季伊雅¯胡¯）是 [[Ḥosah|Ḥosāh]]（豁萨¯°）的第二个儿子（*历代志上* 26:11）。他的兄弟 [[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）排在他前面，因为父亲是这样定的。这一家有十三个男人，是守门人家族里最小的一家，看守西边（*历代志上* 26:16）。叫这个名字的人，还有更出名的，比如几百年后找到律法书的那位 **kohănīm**（科哈˘尼¯姆）之首（*列王纪下* 22:8）。
 
 ## 另见
 
 家人：父亲 [[Ḥosah|Ḥosāh]]（豁萨¯°）。
 
-兄弟：[[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）、[[Tevalyahu|Təvalyāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
+兄弟：[[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）、[[Tevalyahu|TəvalYāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū（希勒季伊雅¯胡¯），Shallūm（沙勒鲁¯姆）的儿子]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū（希勒季伊雅¯胡¯），ʾÈlyāqīm（艾勒雅¯季¯姆）的父亲]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū（希勒季伊雅¯胡¯），Yiřməyāhū（易尔默雅¯胡¯）的父亲]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū（希勒季伊雅¯胡¯），Shallūm（沙勒鲁¯姆）的儿子]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū（希勒季伊雅¯胡¯），ʾÈlyāqīm（艾勒雅¯季¯姆）的父亲]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū（希勒季伊雅¯胡¯），YiřməYāhū（易尔默雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · חִלְקִיָּהוּ
 
 叫这个名字的不止一个人；编号 2518 是他们共用的。
+
+Nature : personne

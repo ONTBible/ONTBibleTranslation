@@ -37,3 +37,5 @@ Celle qui puise : [[La-Samaritaine|la femme du puits]]. La grande ville voisine 
 G4965 · Συχάρ
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

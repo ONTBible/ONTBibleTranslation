@@ -47,3 +47,5 @@ Zwei weitere Personen tragen ihn.
 G3017 · Λευί
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

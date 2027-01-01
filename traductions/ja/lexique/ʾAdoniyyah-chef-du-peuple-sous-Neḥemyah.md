@@ -1,4 +1,4 @@
-# ʾĂdoniyyāh（ア˘ドニッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
+# ʾĂdoniYYāh（ア˘ドニッヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾĂdoniyyāh* / אֲדֹנִיָּה)（ア˘ドニッヤー）は「わたしの主人は**YHWH**」という意味です。終わりのYāhは、**YHWH**の短い形です。
+(*ʾĂdoniYYāh* / אֲדֹנִיָּה)（ア˘ドニッヤー）は「わたしの主人は**YHWH**」という意味です。終わりのYāhは、**YHWH**の短い形です。
 
-## ʾĂdoniyyāh（ア˘ドニッヤー）か、ʾĂdonīqām（ア˘ドニーʿカーㇺ）か
+## ʾĂdoniYYāh（ア˘ドニッヤー）か、ʾĂdonīqām（ア˘ドニーʿカーㇺ）か
 
-ʾĂdoniyyāh（ア˘ドニッヤー）は民の長たちの九番目で、[[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]]（ビㇰ゙ワィ）と[[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（ʿアーディーン）のすぐ前にいます（*ネヘミヤ記* 10:17 (10:16)）。
+ʾĂdoniYYāh（ア˘ドニッヤー）は民の長たちの九番目で、[[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]]（ビㇰ゙ワィ）と[[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（ʿアーディーン）のすぐ前にいます（*ネヘミヤ記* 10:17 (10:16)）。
 
-最初の帰還の一覧では、[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（ビㇰ゙ワィ）と[[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（ʿアーディーン）のすぐ前に置かれた家族は[[ʾAdoniqam|ʾĂdonīqām]]（ア˘ドニーʿカーㇺ）といい、666人です（*エズラ記* 2:13-15）。二つの名は出だしが同じで、同じ場所を占めています。同じ家族なのかもしれません。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）に代わって**mèlèkh**（メレ゚ッㇸ）になろうとした[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子も、[[ʾAdoniyyah|ʾĂdoniyyāh]]（ア˘ドニッヤー）という名でした（*列王記上* 1:5）。
+最初の帰還の一覧では、[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]（ビㇰ゙ワィ）と[[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]]（ʿアーディーン）のすぐ前に置かれた家族は[[ʾAdoniqam|ʾĂdonīqām]]（ア˘ドニーʿカーㇺ）といい、666人です（*エズラ記* 2:13-15）。二つの名は出だしが同じで、同じ場所を占めています。同じ家族なのかもしれません。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）に代わって**mèlèkh**（メレ゚ッㇸ）になろうとした[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子も、[[ʾAdoniyyah|ʾĂdoniYYāh]]（ア˘ドニッヤー）という名でした（*列王記上* 1:5）。
 
 ## どうして分かるのか
 
@@ -29,3 +29,5 @@
 — · אֲדֹנִיָּה
 
 この名を持つ人は何人もいます。138番は、その全員に共通の番号です。
+
+Nature : personne

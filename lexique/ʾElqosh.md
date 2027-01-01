@@ -33,3 +33,5 @@ Celui qui en vient : [[Naḥum-le-naviʾ|Naḥūm]]. La ville dont il parle : [[
 ## Source
 
 512 · אֶלְקֹשִׁי
+
+Nature : lieu

@@ -28,3 +28,5 @@ Sein Herr: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ein anderer, von dem man dasselbe
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

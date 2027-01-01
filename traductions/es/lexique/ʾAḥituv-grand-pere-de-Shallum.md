@@ -15,7 +15,7 @@
 
 ## Los mismos tres nombres, dos veces
 
-En la lista de los **kohănīm** se lee primero: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]], [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Crónicas* 5:33-34 (6:7-8)). Ese [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] sirve bajo [[Dawid|Dāwid]]. Cuatro versículos más adelante, los mismos tres nombres vuelven, en el mismo orden: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Crónicas* 5:37-38 (6:11-12)). Aquí se trata del segundo ʾĂḥītūv.
+En la lista de los **kohănīm** se lee primero: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]], [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Crónicas* 5:33-34 (6:7-8)). Ese [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] sirve bajo [[Dawid|Dāwid]]. Cuatro versículos más adelante, los mismos tres nombres vuelven, en el mismo orden: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Crónicas* 5:37-38 (6:11-12)). Aquí se trata del segundo ʾĂḥītūv.
 
 En una familia donde se repetían los nombres de los antepasados, es posible. También pudo un copista escribir dos veces la misma serie. El texto no permite elegir.
 
@@ -25,7 +25,7 @@ El linaje de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el escriba que volvió de
 
 ## Ver también
 
-Su casa: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], su padre.
+Su casa: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], su padre.
 
 Su hijo: [[Tsadoq-pere-de-Shallum|Tsādōq]].
 
@@ -47,3 +47,5 @@ Otras dos personas lo llevan.
 — · אֲחִיטוּב
 
 Varias personas llevan este nombre; el número 285 es el de todas ellas.
+
+Nature : personne

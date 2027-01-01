@@ -16,13 +16,13 @@
 
 这个词在圣经里还出现过一次，说的就是树。有个人要木头，好给自己做一个神：“*他栽下一棵 ʾořèn，雨水使它长大*”（*以赛亚书* 44:14）。
 
-叫这个名字的人，是 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的第三个儿子，属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派（*历代志上* 2:25）。他这一生怎样，我们一点也不知道。
+叫这个名字的人，是 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）的第三个儿子，属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派（*历代志上* 2:25）。他这一生怎样，我们一点也不知道。
 
 ## 另见
 
-家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）。
+家人：父亲 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）、[[Bunah|Būnāh]]（布¯纳¯°）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（奥蔡姆）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（阿˘希伊雅¯°）和 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

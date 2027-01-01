@@ -12,7 +12,7 @@
 
 En este relato, el hebreo tiene (*maswèh* / מַסְוֶה | *kalumma* / κάλυμμα), un velo, y la Septuaginta, la traducción griega, lo traduce así tres veces (*Éxodo* 34:33-35). [[Mosheh|Moshèh]] se lo quitaba para entrar ante **YHWH**.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parte de ahí. Les escribe a los corintios que [[Mosheh|Moshèh]] se ponía un *kalumma* sobre el rostro. Luego cambia la tela de sitio: entre los hijos de [[Yisraʾel|Yisřāʾél]], cuando se lee a [[Mosheh|Moshèh]], «*un* kalumma *está puesto sobre su* **lév**» (*2 Corintios* 3:15). ==Del rostro del que habla, el velo ha pasado a los que escuchan.== Y retoma el gesto del relato antiguo, el de quitárselo: «*cuando uno se vuelve hacia el Señor, el* kalumma *se quita*» (*2 Corintios* 3:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parte de ahí. Les escribe a los corintios que [[Mosheh|Moshèh]] se ponía un *kalumma* sobre el rostro. Luego cambia la tela de sitio: entre los hijos de [[Yisraʾel|YisřāʾÉl]], cuando se lee a [[Mosheh|Moshèh]], «*un* kalumma *está puesto sobre su* **lév**» (*2 Corintios* 3:15). ==Del rostro del que habla, el velo ha pasado a los que escuchan.== Y retoma el gesto del relato antiguo, el de quitárselo: «*cuando uno se vuelve hacia el Señor, el* kalumma *se quita*» (*2 Corintios* 3:16).
 
 ## Cómo lo sabemos
 

@@ -1,4 +1,4 @@
-# ʿÉlām, Sohn von Məshèlèmyāhū
+# ʿÉlām, Sohn von MəshèlèmYāhū
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Torhüter, kein Fremder
 
-Trotz seines Namens stammt dieser Mann nicht aus dem Land ʿÉlām. Er ist aus [[Lewi|Léwī]], aus der Familie von [[Qoraḥ|Qořaḥ]], die die Tore des Heiligtums bewacht. Sein Vater [[Meshelemyahu|Məshèlèmyāhū]] hat sieben Söhne, und er ist der fünfte (*1. Chronik* 26:3). Der Text nennt den Rang eines jeden, so wie man Männer aufstellt, bevor man ihnen einen Posten anvertraut. Er sagt nicht, warum man ihm den Namen eines fernen Landes gegeben hat.
+Trotz seines Namens stammt dieser Mann nicht aus dem Land ʿÉlām. Er ist aus [[Lewi|Léwī]], aus der Familie von [[Qoraḥ|Qořaḥ]], die die Tore des Heiligtums bewacht. Sein Vater [[Meshelemyahu|MəshèlèmYāhū]] hat sieben Söhne, und er ist der fünfte (*1. Chronik* 26:3). Der Text nennt den Rang eines jeden, so wie man Männer aufstellt, bevor man ihnen einen Posten anvertraut. Er sagt nicht, warum man ihm den Namen eines fernen Landes gegeben hat.
 
 ## Siehe auch
 
-Das Haus: [[Meshelemyahu|Məshèlèmyāhū]], der Vater.
+Das Haus: [[Meshelemyahu|MəshèlèmYāhū]], der Vater.
 
-Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Derselbe Name
 
@@ -27,7 +27,7 @@ Fünf weitere Personen tragen ihn.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, Vorfahr einer Familie der ersten Rückkehr]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, Sohn von Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, dabei beim Fest der Mauer]]
 
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · עֵילָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 5867 gehört ihnen allen.
+
+Nature : personne

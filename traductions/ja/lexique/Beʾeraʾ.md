@@ -31,3 +31,5 @@ Bəʾéřāʾ（ベ˘エーラーʾ）は、[[Tsofaḥ|Tsōfaḥ]]（ツォー�
 ## Source
 
 878 · בְּאֵרָא
+
+Nature : personne

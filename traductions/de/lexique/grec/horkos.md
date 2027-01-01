@@ -20,7 +20,7 @@ Bei den alten Griechen ist der (*horkos* / ὅρκος) zuerst das, wobei man sc
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht darunter fast immer (*shəvūʿāh* / שְׁבוּעָה | *horkos* / ὅρκος), der Schwur: an 20 von 24 verglichenen Stellen. Im Hebräischen klingt das Nomen wie sein Verb *nishbaʿ*, „schwören“. Das Griechische nimmt zwei verschiedene Wörter.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] erinnert so an „den horkon, *den er unserem Vater* [[ʾAvraham|ʾAvřāhām]] *geschworen hat*“ (*Lukas* 1:73).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] erinnert so an „den horkon, *den er unserem Vater* [[ʾAvraham|ʾAvřāhām]] *geschworen hat*“ (*Lukas* 1:73).
 
 ### Ein König wird beim Wort genommen
 

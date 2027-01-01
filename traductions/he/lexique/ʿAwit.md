@@ -31,3 +31,5 @@
 ## Source
 
 5762 · עֲוִית
+
+Nature : lieu

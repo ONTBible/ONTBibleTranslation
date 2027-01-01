@@ -21,9 +21,9 @@ Le dégagement reçoit un auteur. Et le texte, une fois encore, l'appellera de l
 
 ## Ceux qui l'ont porté après lui
 
-==Le dernier roi de [[Yisřāʾél]]== s'appelle ainsi : [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] fils d'ʾĔlāh, qui prend le trône par un meurtre et sous qui [[Shomron|Shoməřōn]] tombe devant [[ʾAssur|ʾAshshūř]] (*2 Rois* 15:30 ; 17:1-6). Le royaume du septentrion finit sous un roi nommé « dégagement ». Le texte ne le relève pas.
+==Le dernier roi de [[YisřāʾÉl]]== s'appelle ainsi : [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] fils d'ʾĔlāh, qui prend le trône par un meurtre et sous qui [[Shomron|Shoməřōn]] tombe devant [[ʾAssur|ʾAshshūř]] (*2 Rois* 15:30 ; 17:1-6). Le royaume du septentrion finit sous un roi nommé « dégagement ». Le texte ne le relève pas.
 
-Et ==le **nāvīʾ**==, fils de [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], qui parle à ce même royaume dans ses dernières décennies, au temps de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisřāʾél]] (*Osée* 1:1). C'est lui qu'on suit ici.
+Et ==le **nāvīʾ**==, fils de [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], qui parle à ce même royaume dans ses dernières décennies, au temps de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[YisřāʾÉl]] (*Osée* 1:1). C'est lui qu'on suit ici.
 
 Deux autres hommes portent ce nom sans qu'on raconte rien d'eux : un chef d'[[ʾÈfřayim]] au temps de [[Dāwid]] (*1 Chroniques* 27:20), et un signataire de l'engagement au temps de Néhémie (*Néhémie* 10:24 (10:23)).
 
@@ -31,7 +31,7 @@ Deux autres hommes portent ce nom sans qu'on raconte rien d'eux : un chef d'[[ʾ
 
 La première parole qu'il reçoit ne lui demande pas de parler. Elle lui demande ==de prendre une **ʾishshāh**== — une femme de prostitutions, [[Gomer-fille-de-Divlayim|Gomèř]] fille de [[Divlayim]] (*Osée* 1:2-3). Ce n'est pas [[Gomèř]] fils de [[Yafet|Yèfèth]] : un autre **shém**, une autre personne.
 
-Trois enfants naissent, et **YHWH** les nomme. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** sème==, le nom d'une vallée où le sang a coulé. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==celle dont on ne se prend pas aux entrailles==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==pas mon peuple== (*Osée* 1:4-9).
+Trois enfants naissent, et **YHWH** les nomme. [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] — ==**ʾÉl** sème==, le nom d'une vallée où le sang a coulé. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==celle dont on ne se prend pas aux entrailles==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==pas mon peuple== (*Osée* 1:4-9).
 
 Puis les noms se retournent. « *Je dirai à [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] : tu es mon peuple. Et lui dira : mon* **ʾĔlohīm** » (*Osée* 2:25 (2:23)). L'enfant ne change pas. ==C'est la parole sur lui qui change.==
 
@@ -55,19 +55,19 @@ On y puisera longtemps. « *De* [[Mitsřayim]] *j'ai appelé mon fils* » (*Os
 
 ## Voir aussi
 
-La même racine : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui le portait d'abord ; [[Yeshaʿyahu|Yəshaʿyāhū]] ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+La même racine : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui le portait d'abord ; [[Yeshaʿyahu|YəshaʿYāhū]] ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 Les villes qu'il nomme pour dire ce que **YHWH** ne fera pas : [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
 
-Le royaume qu'il regarde finir : [[Yisřāʾél]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
+Le royaume qu'il regarde finir : [[YisřāʾÉl]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, chef du peuple sous Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, chef du peuple sous NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, fils d'ʾÉlāh]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, fils de ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, fils de ʿĂzazYāhū]]
 
 ## D'où nous le savons
 
@@ -81,3 +81,5 @@ Trois autres personnes le portent.
 G5617 · Ὡσηέ
 
 Plusieurs personnes portent ce nom ; le numéro 1954 est le leur à toutes.
+
+Nature : personne

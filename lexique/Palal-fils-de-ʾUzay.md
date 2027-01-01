@@ -10,7 +10,7 @@
 
 ## Au pied de la tour du roi
 
-Pālāl travaille à un endroit chargé d'histoire. Il répare le mur en face de l'angle et de la tour « *qui sort de la maison du roi, celle d'en haut* », près de la cour de la garde (*Néhémie* 3:25). Il n'y a plus de roi à [[Yerushalayim|Yəřūshālayim]] depuis longtemps, mais le lieu garde son nom. C'est dans la cour de la garde qu'on avait enfermé [[Yirmeyahu|Yiřməyāhū]], le **nāvīʾ**, qui portait la parole de **YHWH**, pendant que l'armée de [[Bavel|Bāvèl]] entourait la ville (*Jérémie* 32:2). Après Pālāl vient [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Pālāl travaille à un endroit chargé d'histoire. Il répare le mur en face de l'angle et de la tour « *qui sort de la maison du roi, celle d'en haut* », près de la cour de la garde (*Néhémie* 3:25). Il n'y a plus de roi à [[Yerushalayim|Yəřūshālayim]] depuis longtemps, mais le lieu garde son nom. C'est dans la cour de la garde qu'on avait enfermé [[Yirmeyahu|YiřməYāhū]], le **nāvīʾ**, qui portait la parole de **YHWH**, pendant que l'armée de [[Bavel|Bāvèl]] entourait la ville (*Jérémie* 32:2). Après Pālāl vient [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## Voir aussi
 
@@ -25,3 +25,5 @@ Sa maison : [[ʾUzay|ʾŪzay]] son père.
 ## Source
 
 6420 · פָּלָל
+
+Nature : personne

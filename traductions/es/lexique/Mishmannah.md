@@ -14,7 +14,7 @@
 
 ## El cuarto
 
-De Mishmannāh se conocen la tribu y el rango: es «*el cuarto*» de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]] que vinieron a [[Dawid|Dāwid]] (*1 Crónicas* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] es el tercero, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] el quinto.
+De Mishmannāh se conocen la tribu y el rango: es «*el cuarto*» de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]] que vinieron a [[Dawid|Dāwid]] (*1 Crónicas* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] es el tercero, [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]] el quinto.
 
 La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] tiene buenos pastos, al oriente del [[Yarden|Yařdén]], y mucho ganado (*Números* 32:1). Estos hombres dejaron sus animales por el desierto, allí donde se esconde [[Dawid|Dāwid]].
 
@@ -27,3 +27,5 @@ La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] tiene buenos pastos, al oriente del [[
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

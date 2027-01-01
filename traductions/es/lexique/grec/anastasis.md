@@ -14,7 +14,7 @@ Alguien estaba sentado, acostado o caído, y ahora está de pie. Eso es (*anasta
 
 La Septuaginta, la traducción griega de la Biblia hebrea, apenas la tiene: tres usos comparados. Uno de ellos traduce *qīmāh*, el hecho de levantarse (*Lamentaciones* 3:63).
 
-[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] conserva ese sentido sencillo. Ha tomado en brazos al niño [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y dice: «*Este está puesto para la caída y la* anastasis *de muchos en* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:34). ¿Caen los mismos antes de volver a levantarse, o son dos grupos? La frase no lo dice.
+[[Shimʿon-qui-attend-au-Temple|Shimʿōn]] conserva ese sentido sencillo. Ha tomado en brazos al niño [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y dice: «*Este está puesto para la caída y la* anastasis *de muchos en* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:34). ¿Caen los mismos antes de volver a levantarse, o son dos grupos? La frase no lo dice.
 
 ### Levantarse de entre los muertos
 

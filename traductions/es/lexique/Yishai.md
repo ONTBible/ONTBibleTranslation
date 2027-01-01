@@ -14,7 +14,7 @@
 
 Es de [[Beit-Leḥem|Béth Lèḥèm]], hijo de [[ʿŌvéd]], nieto de [[Boʿaz]] y de [[Rut|Řūth]], venida de [[Mōʾāv]] (*Rut* 4:17, 22). Es el padre de [[Dāwid]].
 
-[[Shemuʾel|Shəmūʾél]] va a su casa para ungir a uno de sus hijos. Siete pasan ante él, y ninguno es el bueno. «*¿Son estos todos los muchachos?*» — «*Todavía queda el más pequeño; apacienta el rebaño*» (*1 Samuel* 16:11). El padre ==no lo había llamado==. El más joven está fuera, **řoʿèh**, con los animales.
+[[Shemuʾel|ShəmūʾÉl]] va a su casa para ungir a uno de sus hijos. Siete pasan ante él, y ninguno es el bueno. «*¿Son estos todos los muchachos?*» — «*Todavía queda el más pequeño; apacienta el rebaño*» (*1 Samuel* 16:11). El padre ==no lo había llamado==. El más joven está fuera, **řoʿèh**, con los animales.
 
 Es Yishay quien lo envía, cada vez. A [[Shaʾul-fils-de-Qish|Shāʾūl]], con un asno cargado de pan, un odre de vino y un cabrito (*1 Samuel* 16:20). Luego al campamento, con grano tostado y diez panes para sus hermanos, y diez quesos para el oficial: «*y visitarás a tus hermanos para el **shālōm***» (*1 Samuel* 17:17-18). Un padre envía a su hijo a ver si a los mayores no les falta nada — y así es como [[Dawid|Dāwid]] llega al valle donde está [[Golyat|Golyāth]].
 
@@ -22,7 +22,7 @@ Cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] persigue a [[Dawid|Dāwid]], [[Dawid|D
 
 Luego su nombre se convierte, en boca de los adversarios, en ==una manera de rebajar a su hijo==. Cuando le sube la cólera, [[Shaʾul-fils-de-Qish|Shāʾūl]] dice «*el hijo de Yishay*» (*1 Samuel* 20:27, 30-31; 22:7-8). [[Naval|Nāvāl]] responde a los mensajeros: «*¿Quién es [[Dawid|Dāwid]], quién es el hijo de Yishay?*» (*1 Samuel* 25:10). Y el grito de la revuelta es: «*No tenemos parte en el hijo de Yishay*» (*2 Samuel* 20:1), el mismo que romperá el reino (*1 Reyes* 12:16). El giro no es un insulto por sí mismo: «[[Dawid|Dāwid]]*, hijo de Yishay*» abre sus últimas palabras (*2 Samuel* 23:1). Lo que hiere es quitar «[[Dawid|Dāwid]]» y dejar solo al padre.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] retoma precisamente ese nombre. «*Una rama saldrá del tocón de Yishay*» (*Isaías* 11:1): la *gèzaʿ*, lo que queda de un árbol talado. El **nāvīʾ** no dice «el tocón de [[Dawid|Dāwid]]». Se remonta ==hasta el hombre de [[Beit-Leḥem|Béth Lèḥèm]]==, el de antes de la realeza, y es de ahí de donde hace brotar otra vez el retoño. Más adelante, «*la raíz de Yishay*» se alza como un estandarte para los pueblos (*Isaías* 11:10) — un versículo que *Romanos* 15:12 cita.
+[[Yeshaʿyahu|YəshaʿYāhū]] retoma precisamente ese nombre. «*Una rama saldrá del tocón de Yishay*» (*Isaías* 11:1): la *gèzaʿ*, lo que queda de un árbol talado. El **nāvīʾ** no dice «el tocón de [[Dawid|Dāwid]]». Se remonta ==hasta el hombre de [[Beit-Leḥem|Béth Lèḥèm]]==, el de antes de la realeza, y es de ahí de donde hace brotar otra vez el retoño. Más adelante, «*la raíz de Yishay*» se alza como un estandarte para los pueblos (*Isaías* 11:10) — un versículo que *Romanos* 15:12 cita.
 
 ## En griego
 
@@ -34,7 +34,7 @@ El final, *-ay*, todavía se oye. El nombre no tiene terminación griega: conser
 
 ## Ver también
 
-Su hijo: [[Dāwid]]. Su línea: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Su ciudad: [[Beit-Leḥem|Béth Lèḥèm]]. El que va a su casa: [[Shemuʾel|Shəmūʾél]]. El **nāvīʾ** del tocón: [[Yeshaʿyahu|Yəshaʿyāhū]].
+Su hijo: [[Dāwid]]. Su línea: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Su ciudad: [[Beit-Leḥem|Béth Lèḥèm]]. El que va a su casa: [[Shemuʾel|ShəmūʾÉl]]. El **nāvīʾ** del tocón: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Cómo lo sabemos
 
@@ -50,3 +50,5 @@ Su hijo: [[Dāwid]]. Su línea: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. Su ciu
 
 3448 · יִשַׁי
 G2421 · Ἰεσσαί
+
+Nature : personne

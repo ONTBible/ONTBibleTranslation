@@ -41,7 +41,7 @@ The King James Version says here that “it repented the LORD”, and readers st
 
 The Hebrew speaks of ==something turning inside==, and it says this of **YHWH** without softening it.
 
-One chapter faces the question directly. **YHWH** says: “*I **nāḥam** at having made [[Shaʾul-fils-de-Qish|Shāʾūl]] king*” (*1 Samuel* 15:11). Then [[Shemuʾel|Shəmūʾél]] tells the king that the Glory of [[Yisraʾel|Yisřāʾél]] “*does not **nāḥam**, for he is not an **ʾādām**, that he should **nāḥam***” (15:29). And the chapter ends: “*and **YHWH** **nāḥam**ed at having made [[Shaʾul-fils-de-Qish|Shāʾūl]] king*” (15:35). ==The text puts down both, and does not decide.==
+One chapter faces the question directly. **YHWH** says: “*I **nāḥam** at having made [[Shaʾul-fils-de-Qish|Shāʾūl]] king*” (*1 Samuel* 15:11). Then [[Shemuʾel|ShəmūʾÉl]] tells the king that the Glory of [[Yisraʾel|YisřāʾÉl]] “*does not **nāḥam**, for he is not an **ʾādām**, that he should **nāḥam***” (15:29). And the chapter ends: “*and **YHWH** **nāḥam**ed at having made [[Shaʾul-fils-de-Qish|Shāʾūl]] king*” (15:35). ==The text puts down both, and does not decide.==
 
 Other stories show what the word is for. In [[Ninweh|Nīnəwéh]], the people turn back from their evil way, “*and the **ʾĔlohīm** **nāḥam**ed of the **řaʿ** that he had said he would do to them, and he did not do it*” (*Jonah* 3:10). ==When they turn, he turns.==
 

@@ -10,7 +10,7 @@
 
 „Eine Arbeit beenden“, „einen Schwur beenden“, „den Tag beenden“: (*teleutaō* / τελευτάω) heißt zuerst zu Ende bringen. So sagten die Griechen auch „das Leben beenden“. Dann ließen sie das Wort „Leben“ weg, und „enden“ allein bedeutete „sterben“. Im Deutschen ist es ähnlich, wenn man sagt: „Es geht mit ihm zu Ende.“
 
-Ein Vater kommt zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Meine Tochter* eteleutēsen *gerade eben*“ (*Matthäus* 9:18). [[Kefaʾ|Kéfāʾ]] sagt von [[Dawid|Dāwid]]: „*Er* eteleutēsen *und wurde begraben*“, und sein Grab ist noch immer da (*Apostelgeschichte* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]] spricht „teleutōn“ vom Auszug der Söhne von [[Yisraʾel|Yisřāʾél]] und gibt Anweisungen für seine Gebeine (*Hebräer* 11:22).
+Ein Vater kommt zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Meine Tochter* eteleutēsen *gerade eben*“ (*Matthäus* 9:18). [[Kefaʾ|Kéfāʾ]] sagt von [[Dawid|Dāwid]]: „*Er* eteleutēsen *und wurde begraben*“, und sein Grab ist noch immer da (*Apostelgeschichte* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]] spricht „teleutōn“ vom Auszug der Söhne von [[Yisraʾel|YisřāʾÉl]] und gibt Anweisungen für seine Gebeine (*Hebräer* 11:22).
 
 ### Im Hebräischen heißt es „sterben“
 

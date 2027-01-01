@@ -24,13 +24,13 @@ Gūnī（グーニー）は[[Naftali|Naftālī]]（ナㇷターリ゚ー）の�
 
 家：父[[Naftali|Naftālī]]（ナㇷターリ゚ー）。
 
-兄弟：[[Yaḥtseʾel|Yaḥtsəʾél]]（ヤʿㇵツェ˘エーㇽ゚）、[[Yetser-fils-de-Naftali|Yétsèř]]（イェーツェㇽ）、[[Shillem|Shillém]]（シッレ゚ーㇺ）。
+兄弟：[[Yaḥtseʾel|YaḥtsəʾÉl]]（ヤʿㇵツェ˘エーㇽ゚）、[[Yetser-fils-de-Naftali|Yétsèř]]（イェーツェㇽ）、[[Shillem|Shillém]]（シッレ゚ーㇺ）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Guni-pere-de-ʿAvdiʾel|Gūnī（グーニー）、ʿAvdīʾél（ʿアヴディーエーㇽ゚）の父]]
+- [[Guni-pere-de-ʿAvdiʾel|Gūnī（グーニー）、ʿAvdīʾÉl（ʿアヴディーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@ Gūnī（グーニー）は[[Naftali|Naftālī]]（ナㇷターリ゚ー）の�
 — · גּוּנִי
 
 この名を持つ人は何人もいます。1476番は、その全員に共通の番号です。
+
+Nature : personne

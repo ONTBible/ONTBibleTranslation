@@ -46,3 +46,5 @@ Das Land: [[ʾAram|ʾĂřām]]. Die Nachbarstadt: [[Dammeseq|Dammèsèq]].
 ## Source
 
 6678 · צוֹבָה
+
+Nature : lieu

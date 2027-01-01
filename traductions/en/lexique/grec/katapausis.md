@@ -12,7 +12,7 @@ It can name the stopping itself, or the place where you stop: (*katapausis* / κ
 
 ### A rest you enter
 
-In the letter to the Hebrews, you “enter” the *katapausis*. The author starts from a psalm in which **YHWH** speaks of the wilderness generation: “*they will not enter my* katapausis” (*Hebrews* 3:11). The Hebrew of *Psalms* 95:11 says (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), rest. *Deuteronomy* 12:9 uses this word for the land where [[Yisraʾel|Yisřāʾél]] has not yet arrived.
+In the letter to the Hebrews, you “enter” the *katapausis*. The author starts from a psalm in which **YHWH** speaks of the wilderness generation: “*they will not enter my* katapausis” (*Hebrews* 3:11). The Hebrew of *Psalms* 95:11 says (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), rest. *Deuteronomy* 12:9 uses this word for the land where [[Yisraʾel|YisřāʾÉl]] has not yet arrived.
 
 The letter concludes from this that the promise of entering it still stands (*Hebrews* 4:1).
 

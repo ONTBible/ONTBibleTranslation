@@ -1,4 +1,4 @@
-# Pəlāʾyāh
+# PəlāʾYāh
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Pəlāʾyāh* / פְּלָאיָה) comes from the verb *pālāʾ*, which speaks of what is set apart, astonishing. The name says that “Yāh has singled out” someone. Yāh is a short form of **YHWH**.
+(*PəlāʾYāh* / פְּלָאיָה) comes from the verb *pālāʾ*, which speaks of what is set apart, astonishing. The name says that “Yāh has singled out” someone. Yāh is a short form of **YHWH**.
 
 ## The last of the thirteen
 
-Thirteen men are named for having made the people understand the *tōřāh*. Pəlāʾyāh is the thirteenth, just after [[Ḥanan-qui-explique-la-torah|Ḥānān]] (*Nehemiah* 8:7). That day, the crowd goes home to eat and drink with great joy, “*for they had understood the words*” (*Nehemiah* 8:12).
+Thirteen men are named for having made the people understand the *tōřāh*. PəlāʾYāh is the thirteenth, just after [[Ḥanan-qui-explique-la-torah|Ḥānān]] (*Nehemiah* 8:7). That day, the crowd goes home to eat and drink with great joy, “*for they had understood the words*” (*Nehemiah* 8:12).
 
-He is also among the [[Lewi|Ləwiyyim]] who seal the pledge of the people. [[Ḥanan-qui-explique-la-torah|Ḥānān]] is his neighbor again, but this time Pəlāʾyāh comes first (*Nehemiah* 10:11 (10:10)).
+He is also among the [[Lewi|Ləwiyyim]] who seal the pledge of the people. [[Ḥanan-qui-explique-la-torah|Ḥānān]] is his neighbor again, but this time PəlāʾYāh comes first (*Nehemiah* 10:11 (10:10)).
 
 ## How we know this
 
@@ -29,3 +29,5 @@ He is also among the [[Lewi|Ləwiyyim]] who seal the pledge of the people. [[Ḥ
 — · פְּלָאיָה
 
 Several people bear this name; the number 6411 belongs to all of them.
+
+Nature : personne

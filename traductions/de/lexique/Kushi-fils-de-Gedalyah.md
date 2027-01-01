@@ -1,4 +1,4 @@
-# Kūshī, Sohn von Gədalyāh
+# Kūshī, Sohn von GədalYāh
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 (*Kūshī* / כּוּשִׁי). Der Name bedeutet „der aus [[Koush|Kūsh]]“. [[Koush|Kūsh]] ist das Land südlich von [[Mitsrayim|Mitsřayim]], am Nil entlang.
 
-## Der Vater von Tsəfanyāh
+## Der Vater von TsəfanYāh
 
-Kūshī ist der Vater von [[Tsefanyah|Tsəfanyāh]], der zur Zeit des **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] das Wort von **YHWH** trägt (*Zefanja* 1:1).
+Kūshī ist der Vater von [[Tsefanyah|TsəfanYāh]], der zur Zeit des **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] das Wort von **YHWH** trägt (*Zefanja* 1:1).
 
 Sein Name kann an eine fremde Herkunft denken lassen. Doch sein Vater und sein Großvater tragen ganz hebräische Namen, die auf *Yāh* enden. Kam er durch seine Mutter aus [[Koush|Kūsh]], oder ist es nur ein Name, den man gern gab? Der Vers sagt nichts darüber. Weiter hinten spricht dasselbe Buch von den Leuten aus [[Koush|Kūsh]] (*Zefanja* 2:12).
 
 ## Siehe auch
 
-Das Haus: [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], der Vater.
+Das Haus: [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], der Vater.
 
-Der Sohn: [[Tsefanyah|Tsəfanyāh]].
+Der Sohn: [[Tsefanyah|TsəfanYāh]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · כּוּשִׁי
 
 Die Nummer 3569 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

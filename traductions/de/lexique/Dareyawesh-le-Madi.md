@@ -18,25 +18,25 @@ Der Text nennt ihn ==nach seinem Volk==: *Dāřəyāwèsh ha-[[Madai|Mādī]]* (
 
 Die Szene von *Daniel* 6 hängt ganz an einem Gesetz.
 
-Der König hat über sein Reich hundertzwanzig Satrapen gesetzt, und über sie drei Oberhäupter, darunter [[Dāniyyéʾl]]. Dieser übertrifft alle, ==weil eine überragende **řūaḥ** in ihm ist==, und der König denkt daran, ihn über das ganze Reich zu setzen (*Daniel* 6:2-4 (6:1-3)).
+Der König hat über sein Reich hundertzwanzig Satrapen gesetzt, und über sie drei Oberhäupter, darunter [[DāniyyÉʾl]]. Dieser übertrifft alle, ==weil eine überragende **řūaḥ** in ihm ist==, und der König denkt daran, ihn über das ganze Reich zu setzen (*Daniel* 6:2-4 (6:1-3)).
 
 Die Großen des Reiches kommen gemeinsam und lassen ihn ein Verbot unterschreiben: Dreißig Tage lang soll jeder, der ein Gebet an einen Gott oder einen Menschen richtet außer an dich, o König, in die Löwengrube geworfen werden. ==Ein Gesetz von [[Madai|Māday]] und [[Paras|Pāřas]], eines von denen, die nicht geändert werden== (6:7-10 (6:6-9)).
 
-[[Dāniyyéʾl]] weiß es. Er geht nach Hause; in seinem Obergemach stehen die Fenster in Richtung [[Yerushalayim|Yəřūshālayim]] offen, und dreimal am Tag kniet er nieder, ==wie er es vorher getan hatte== (6:11 (6:10)).
+[[DāniyyÉʾl]] weiß es. Er geht nach Hause; in seinem Obergemach stehen die Fenster in Richtung [[Yerushalayim|Yəřūshālayim]] offen, und dreimal am Tag kniet er nieder, ==wie er es vorher getan hatte== (6:11 (6:10)).
 
-Der König aber sitzt in der Falle. Als er davon erfährt, ist er sehr betrübt; bis Sonnenuntergang sucht er nach einem Weg, ihn zu befreien (6:15 (6:14)). Er kann es nicht: ==Seine eigene Unterschrift bindet ihn==. Er sagt zu [[Daniyyeʾl|Dāniyyéʾl]]: „*Dein ʾĔlāh, dem du ohne Unterlass dienst, er wird dich befreien*“ (6:17 (6:16)).
+Der König aber sitzt in der Falle. Als er davon erfährt, ist er sehr betrübt; bis Sonnenuntergang sucht er nach einem Weg, ihn zu befreien (6:15 (6:14)). Er kann es nicht: ==Seine eigene Unterschrift bindet ihn==. Er sagt zu [[Daniyyeʾl|DāniyyÉʾl]]: „*Dein ʾĔlāh, dem du ohne Unterlass dienst, er wird dich befreien*“ (6:17 (6:16)).
 
-Er versiegelt mit seinem Ring den Stein, der auf der Grube liegt, kehrt in seinen Palast zurück, verbringt die Nacht, ohne zu essen, und der Schlaf flieht ihn (6:18-19 (6:17-18)). Im Morgengrauen läuft er zur Grube und ruft [[Daniyyeʾl|Dāniyyéʾl]] ==mit trauriger Stimme==: „[[Daniyyeʾl|Dāniyyéʾl]]*, Knecht des lebendigen ʾĔlāh, hat dein ʾĔlāh dich von den Löwen befreien können?*“ (6:20-21 (6:19-20)). „*Mein ʾĔlāh hat seinen* **malʾākh** *gesandt, und er hat das Maul der Löwen verschlossen*“ (6:23 (6:22)).
+Er versiegelt mit seinem Ring den Stein, der auf der Grube liegt, kehrt in seinen Palast zurück, verbringt die Nacht, ohne zu essen, und der Schlaf flieht ihn (6:18-19 (6:17-18)). Im Morgengrauen läuft er zur Grube und ruft [[Daniyyeʾl|DāniyyÉʾl]] ==mit trauriger Stimme==: „[[Daniyyeʾl|DāniyyÉʾl]]*, Knecht des lebendigen ʾĔlāh, hat dein ʾĔlāh dich von den Löwen befreien können?*“ (6:20-21 (6:19-20)). „*Mein ʾĔlāh hat seinen* **malʾākh** *gesandt, und er hat das Maul der Löwen verschlossen*“ (6:23 (6:22)).
 
-Da schreibt der König an alle Völker, an alle Nationen und an alle Sprachen: ==Euer **shālōm** soll wachsen== — und man soll zittern vor dem ʾĔlāh von [[Daniyyeʾl|Dāniyyéʾl]], ==dem Lebendigen, der für immer bleibt== (6:26-27 (6:25-26)).
+Da schreibt der König an alle Völker, an alle Nationen und an alle Sprachen: ==Euer **shālōm** soll wachsen== — und man soll zittern vor dem ʾĔlāh von [[Daniyyeʾl|DāniyyÉʾl]], ==dem Lebendigen, der für immer bleibt== (6:26-27 (6:25-26)).
 
 Das Buch von [[ʾÈstéř]] kennt dasselbe Gesetz — ==was im Namen des Königs geschrieben und mit seinem Ring versiegelt ist, kehrt nicht um== (*Ester* 8:8). Zwei Bücher, zwei Könige, dieselbe Falle.
 
 ## Das erste Jahr
 
-Im ersten Jahr seiner Herrschaft versteht [[Dāniyyéʾl]] in den Büchern die Zahl der siebzig Jahre, die der **Dāvāř** von **YHWH** an [[Yirmeyahu|Yiřməyāhū]] angekündigt hat (*Daniel* 9:1-2).
+Im ersten Jahr seiner Herrschaft versteht [[DāniyyÉʾl]] in den Büchern die Zahl der siebzig Jahre, die der **Dāvāř** von **YHWH** an [[Yirmeyahu|YiřməYāhū]] angekündigt hat (*Daniel* 9:1-2).
 
-Und dasselbe Jahr nennt auch der in Leinen gekleidete **ʾīsh**, der zu [[Daniyyeʾl|Dāniyyéʾl]] spricht (*Daniel* 10:5): „*Und ich, im ersten Jahr von Dāřəyāwèsh dem [[Madai|Mādī]], stand da, um ihn zu festigen und zu stärken*“ (11:1). *Lō*, „ihn“: Der Vers davor hat gerade [[Mīkhāʾél]] genannt, den Einzigen, der zusammen mit dem in Leinen gekleideten Mann standhält (10:21), und das Verb ist dasselbe, *ḥāzaq*. Dieses „ihn“ kann also [[Mikhaʾel|Mīkhāʾél]] sein oder der König: ==Der Text entscheidet es nicht==.
+Und dasselbe Jahr nennt auch der in Leinen gekleidete **ʾīsh**, der zu [[Daniyyeʾl|DāniyyÉʾl]] spricht (*Daniel* 10:5): „*Und ich, im ersten Jahr von Dāřəyāwèsh dem [[Madai|Mādī]], stand da, um ihn zu festigen und zu stärken*“ (11:1). *Lō*, „ihn“: Der Vers davor hat gerade [[MīkhāʾÉl]] genannt, den Einzigen, der zusammen mit dem in Leinen gekleideten Mann standhält (10:21), und das Verb ist dasselbe, *ḥāzaq*. Dieses „ihn“ kann also [[Mikhaʾel|MīkhāʾÉl]] sein oder der König: ==Der Text entscheidet es nicht==.
 
 ## Was der Text nicht sagt
 
@@ -46,9 +46,9 @@ Er gibt ihn auch nicht als den König von [[Paras|Pāřas]] aus, unter dem das H
 
 ## Siehe auch
 
-Derselbe **shém**, von einem anderen getragen: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — der König, unter dem [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|Zəkhařyāh]] sprechen und unter dem das Haus vollendet wird. Beide Könige dieses Namens stellen eine Schrift auf, die niemand ändern darf, und der Text verwendet ==dasselbe aramäische Verb==, *shénāʾ*, ändern (*Daniel* 6:9 (6:8); *Esra* 6:11-12). Der eine verfängt sich darin; der andere schützt damit ein Haus.
+Derselbe **shém**, von einem anderen getragen: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — der König, unter dem [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|ZəkhařYāh]] sprechen und unter dem das Haus vollendet wird. Beide Könige dieses Namens stellen eine Schrift auf, die niemand ändern darf, und der Text verwendet ==dasselbe aramäische Verb==, *shénāʾ*, ändern (*Daniel* 6:9 (6:8); *Esra* 6:11-12). Der eine verfängt sich darin; der andere schützt damit ein Haus.
 
-Der, den er nicht retten kann und der gerettet wird: [[Dāniyyéʾl]]. Sein Volk: [[Madai|Māday]], verbunden mit [[Pāřas]]. Das Reich, das er erhält: das der [[Kasdīm]], nach [[Bāvèl]]. Der, den der letzte Vers mit ihm nennt: [[Kōřèsh]]. Dasselbe Gesetz, an einem anderen Hof: [[ʾÈstéř]].
+Der, den er nicht retten kann und der gerettet wird: [[DāniyyÉʾl]]. Sein Volk: [[Madai|Māday]], verbunden mit [[Pāřas]]. Das Reich, das er erhält: das der [[Kasdīm]], nach [[Bāvèl]]. Der, den der letzte Vers mit ihm nennt: [[Kōřèsh]]. Dasselbe Gesetz, an einem anderen Hof: [[ʾÈstéř]].
 
 ## Derselbe Name
 
@@ -69,3 +69,5 @@ Zwei weitere Personen tragen ihn.
 — · דָּרְיָוֶשׁ
 
 Der hebräische Text führt diesen Namen auf Hebräisch unter 1867 (*Daniel* 9:1; 11:1) und auf Aramäisch unter 1868 (*Daniel* 6). Beide Nummern sind Dāřəyāwèsh, mèlèkh von Pāřas, gegeben, den der Text unter der einen wie unter der anderen häufiger nennt: zwei Stellen gegen sieben unter 1867, sechs gegen neun unter 1868.
+
+Nature : personne

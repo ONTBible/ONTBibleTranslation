@@ -20,7 +20,7 @@ Leute, die vorübergehen, schütteln den Kopf vor dem gekreuzigten [[Yeshuaʿ-de
 
 ### Der verachtete **Shém**
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert die Schrift: „*Der* **Shém** von **ʾĔlohīm** blasfēmeitai *euretwegen unter den* **gōyim**“ (*Römer* 2:24). Bei [[Yeshaʿyahu|Yəshaʿyāhū]] sagt **YHWH**, dass sein **Shém** *minnoʾāts* (מִנֹּאָץ) ist, mit Verachtung behandelt, den ganzen Tag (*Jesaja* 52:5). Dort ist das Volk für nichts verschleppt worden. Die Worte „unter den **gōyim**“ stammen aus der Septuaginta, der griechischen Übersetzung der hebräischen Bibel; im Hebräischen stehen sie nicht. Im Brief trifft der Vorwurf den, der sich der *Tōřāh* rühmt und sie übertritt.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert die Schrift: „*Der* **Shém** von **ʾĔlohīm** blasfēmeitai *euretwegen unter den* **gōyim**“ (*Römer* 2:24). Bei [[Yeshaʿyahu|YəshaʿYāhū]] sagt **YHWH**, dass sein **Shém** *minnoʾāts* (מִנֹּאָץ) ist, mit Verachtung behandelt, den ganzen Tag (*Jesaja* 52:5). Dort ist das Volk für nichts verschleppt worden. Die Worte „unter den **gōyim**“ stammen aus der Septuaginta, der griechischen Übersetzung der hebräischen Bibel; im Hebräischen stehen sie nicht. Im Brief trifft der Vorwurf den, der sich der *Tōřāh* rühmt und sie übertritt.
 
 ## Woher wir das wissen
 

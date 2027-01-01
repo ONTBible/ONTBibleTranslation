@@ -13,7 +13,7 @@ A tunic, a belt, the straps that hold the oars: when a thing is made of skin, Gr
 
 The two uses describe the same belt, the one worn by [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: he has a garment of camel's hair “*and a* dermatinēn *belt around his waist*” (*Matthew* 3:4; likewise *Mark* 1:6).
 
-Someone else could be recognized by this. Messengers describe to the king the man they have met: hair, and a belt of (*ʿōř* / עוֹר), of skin, tight around his waist. The king answers at once: “*It is* [[ʾEliyyahu|ʾÉliyyāhū]]” (*2 Kings* 1:8). The Septuagint, the Greek translation of the Hebrew Bible, uses *dermatinos* for this *ʿōř*. So Matthew and Mark describe [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] with ==the words of the portrait of [[ʾEliyyahu|ʾÉliyyāhū]]==, without saying so at that point.
+Someone else could be recognized by this. Messengers describe to the king the man they have met: hair, and a belt of (*ʿōř* / עוֹר), of skin, tight around his waist. The king answers at once: “*It is* [[ʾEliyyahu|ʾÉliYYāhū]]” (*2 Kings* 1:8). The Septuagint, the Greek translation of the Hebrew Bible, uses *dermatinos* for this *ʿōř*. So Matthew and Mark describe [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] with ==the words of the portrait of [[ʾEliyyahu|ʾÉliYYāhū]]==, without saying so at that point.
 
 ## How we know this
 

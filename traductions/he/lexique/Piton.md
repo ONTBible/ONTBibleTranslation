@@ -30,3 +30,5 @@
 ## Source
 
 6377 · פִּיתוֹן
+
+Nature : personne

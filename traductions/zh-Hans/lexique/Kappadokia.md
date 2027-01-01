@@ -35,3 +35,5 @@ Kappadokia 在今天土耳其的中部。那是一片一千多米高的高原，
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

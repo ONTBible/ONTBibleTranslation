@@ -16,17 +16,17 @@
 
 ## El país de la familia
 
-Es la región de [[Ḥaran|Ḥāřān]], lejos al septentrión de [[Kenaʿan|Kənaʿan]], más allá del gran río, el Éufrates. La familia de [[ʾAvraham|ʾAvřāhām]] se quedó allí cuando él se fue. [[Rivqah|Řivqāh]] viene de allí. [[Betuʾel|Bəthūʾél]], su padre, y [[Lavan|Lāvān]], su hermano, viven allí (*Génesis* 25:20).
+Es la región de [[Ḥaran|Ḥāřān]], lejos al septentrión de [[Kenaʿan|Kənaʿan]], más allá del gran río, el Éufrates. La familia de [[ʾAvraham|ʾAvřāhām]] se quedó allí cuando él se fue. [[Rivqah|Řivqāh]] viene de allí. [[Betuʾel|BəthūʾÉl]], su padre, y [[Lavan|Lāvān]], su hermano, viven allí (*Génesis* 25:20).
 
 ## Irse solo, volver con muchos
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tomó con astucia lo que su padre [[Yitsḥaq|Yitsḥāq]] reservaba a [[ʿEsaw|ʿÉsāw]]. Su hermano quiere matarlo. Entonces [[Yitsḥaq|Yitsḥāq]] lo envía a Paddan ʾĂřām: «*Levántate, ve a Paddan ʾĂřām, a la casa de [[Betuʾel|Bəthūʾél]], el padre de tu madre, y toma para ti allí una* **ʾishshāh**» (*Génesis* 28:2).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tomó con astucia lo que su padre [[Yitsḥaq|Yitsḥāq]] reservaba a [[ʿEsaw|ʿÉsāw]]. Su hermano quiere matarlo. Entonces [[Yitsḥaq|Yitsḥāq]] lo envía a Paddan ʾĂřām: «*Levántate, ve a Paddan ʾĂřām, a la casa de [[Betuʾel|BəthūʾÉl]], el padre de tu madre, y toma para ti allí una* **ʾishshāh**» (*Génesis* 28:2).
 
-Se queda allí veinte años, al servicio de [[Lavan|Lāvān]]. Se marcha con [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]], las sirvientas de ambas, [[Bilhah|Bilhāh]] y [[Zilpah|Zilpāh]], unos hijos y grandes rebaños (*Génesis* 31:18). ==Casi todas las tribus de [[Yisraʾel|Yisřāʾél]] tienen un antepasado nacido allí==, en tierra extranjera. Uno solo de los doce nace en el camino, en el país de [[Kenaʿan|Kənaʿan]]: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Aun así, el texto lo cuenta con los demás, «*nacidos en Paddan ʾĂřām*» (*Génesis* 35:26).
+Se queda allí veinte años, al servicio de [[Lavan|Lāvān]]. Se marcha con [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]], las sirvientas de ambas, [[Bilhah|Bilhāh]] y [[Zilpah|Zilpāh]], unos hijos y grandes rebaños (*Génesis* 31:18). ==Casi todas las tribus de [[Yisraʾel|YisřāʾÉl]] tienen un antepasado nacido allí==, en tierra extranjera. Uno solo de los doce nace en el camino, en el país de [[Kenaʿan|Kənaʿan]]: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Aun así, el texto lo cuenta con los demás, «*nacidos en Paddan ʾĂřām*» (*Génesis* 35:26).
 
 ## Ver también
 
-Los que viven allí: [[Betuʾel|Bəthūʾél]], [[Lavan|Lāvān]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]]. La ciudad: [[Ḥaran|Ḥāřān]]. El país: [[ʾAram|ʾĂřām]].
+Los que viven allí: [[Betuʾel|BəthūʾÉl]], [[Lavan|Lāvān]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]], [[Raḥel|Řāḥél]]. La ciudad: [[Ḥaran|Ḥāřān]]. El país: [[ʾAram|ʾĂřām]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Los que viven allí: [[Betuʾel|Bəthūʾél]], [[Lavan|Lāvān]], [[Rivqah|Řiv
 ## Source
 
 6307 · פַּדַּן אֲרָם
+
+Nature : lieu

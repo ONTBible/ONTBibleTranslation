@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mīkhāh* / מִיכָה). C'est une forme courte de Mīkhāyāh, « qui est comme Yāh ? ». *Yāh* est une forme courte de **YHWH**. Un des deux livres qui parlent de lui l'écrit avec une autre lettre à la fin, sans que le son change.
+(*Mīkhāh* / מִיכָה). C'est une forme courte de MīkhāYāh, « qui est comme Yāh ? ». *Yāh* est une forme courte de **YHWH**. Un des deux livres qui parlent de lui l'écrit avec une autre lettre à la fin, sans que le son change.
 
 ## Un petit garçon à la cour de Dāwid
 
@@ -34,7 +34,7 @@ Quatre autres personnes le portent.
 - [[Mikhah|Mīkhāh de Mōřèshèth]]
 - [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh de la montagne d'ʾÈfřayim]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh, fils de Shimʿī]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Quatre autres personnes le portent.
 — · מִיכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4318 est le leur à toutes.
+
+Nature : personne

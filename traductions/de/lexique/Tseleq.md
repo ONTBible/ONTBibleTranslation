@@ -15,7 +15,7 @@
 
 Tsèlèq ist einer der Dreißig, der Elitetruppe von [[Dawid|Dāwid]], und er ist „*der [[ʿAmmon|ʿAmmōnī]]*“ (*2. Samuel* 23:37; *1. Chronik* 11:39). [[ʿAmmon|ʿAmmōn]] ist das Nachbarvolk östlich des [[Yarden|Yařdén]]. [[Dawid|Dāwid]] hat lange gegen dieses Volk Krieg geführt und seine Hauptstadt eingenommen.
 
-Wie ist dieser Mann dorthin gekommen? Der Text erklärt es nicht. Er ist nicht der einzige Fremde in der Truppe: Die erste Liste endet mit [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] dem [[Ḥitti|Ḥittī]] (*2. Samuel* 23:39).
+Wie ist dieser Mann dorthin gekommen? Der Text erklärt es nicht. Er ist nicht der einzige Fremde in der Truppe: Die erste Liste endet mit [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] dem [[Ḥitti|Ḥittī]] (*2. Samuel* 23:39).
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Wie ist dieser Mann dorthin gekommen? Der Text erklärt es nicht. Er ist nicht d
 ## Source
 
 6768 · צֶלֶק
+
+Nature : personne

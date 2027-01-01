@@ -30,3 +30,5 @@ His master: [[Yehonatan|Yəhōnāthān]]. Two others who carried a commander's w
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

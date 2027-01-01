@@ -41,3 +41,5 @@
 ## Source
 
 G1086 · Γερασηνός
+
+Nature : lieu

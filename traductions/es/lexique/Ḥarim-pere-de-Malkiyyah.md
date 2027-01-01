@@ -1,4 +1,4 @@
-# Ḥāřim, padre de Malkiyyāh
+# Ḥāřim, padre de MalkiYYāh
 
 ## Pronunciación
 
@@ -14,11 +14,11 @@
 
 ## Un padre, o un antepasado
 
-Cerca de la torre de los Hornos, uno de los constructores es [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], hijo de Ḥāřim (*Nehemías* 3:11). Ḥāřim puede ser su padre. Pero es también el nombre de [[Ḥarim-ancêtre-de-320-hommes-revenus|una familia]] que volvió de [[Bavel|Bāvèl]], de trescientas veinte personas (*Esdras* 2:32). «Hijo de Ḥāřim» querría decir entonces «de la familia de Ḥāřim». El hebreo emplea la misma palabra en los dos casos, y el versículo no dice más.
+Cerca de la torre de los Hornos, uno de los constructores es [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]], hijo de Ḥāřim (*Nehemías* 3:11). Ḥāřim puede ser su padre. Pero es también el nombre de [[Ḥarim-ancêtre-de-320-hommes-revenus|una familia]] que volvió de [[Bavel|Bāvèl]], de trescientas veinte personas (*Esdras* 2:32). «Hijo de Ḥāřim» querría decir entonces «de la familia de Ḥāřim». El hebreo emplea la misma palabra en los dos casos, y el versículo no dice más.
 
 ## Ver también
 
-Su hijo: [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]].
+Su hijo: [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]].
 
 ## El mismo nombre
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · חָרִם
 
 Varias personas llevan este nombre; el número 2766 es el de todas ellas.
+
+Nature : personne

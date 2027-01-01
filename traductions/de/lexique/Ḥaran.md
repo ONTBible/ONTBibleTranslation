@@ -63,3 +63,5 @@ Woher sie kamen: [[ʾŪř Kasdīm]]. Wohin sie gingen: [[Kenaʿan|Kənaʿan]]. N
 
 2771 a · חָרָן
 G5488 · Χαρράν
+
+Nature : lieu

@@ -39,3 +39,5 @@ La población vecina: [[Tsorʿah|Tsořʿāh]]. Su gente: [[Shimshon|Shimshōn]] 
 ## Source
 
 847 · אֶשְׁתָּאֹל
+
+Nature : lieu

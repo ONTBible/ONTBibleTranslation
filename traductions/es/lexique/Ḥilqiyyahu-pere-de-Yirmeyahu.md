@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, padre de Yiřməyāhū
+# ḤilqiYYāhū, padre de YiřməYāhū
 
 ## Pronunciación
 
@@ -12,25 +12,25 @@
 
 ## El **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ) significa «mi parte es **YHWH**». Una parte es el lote de tierra o de bienes que le toca a cada uno.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ) significa «mi parte es **YHWH**». Una parte es el lote de tierra o de bienes que le toca a cada uno.
 
 ## Un pueblo de kohănīm
 
-El libro de *Jeremías* se abre con su nombre: «*Palabras de [[Yirmeyahu|Yiřməyāhū]] hijo de Ḥilqiyyāhū, de los **kohănīm** que estaban en [[ʿAnatot|ʿĂnāthōth]]*» (*Jeremías* 1:1). Los **kohănīm** sirven en el santuario. Su pueblo está en la tierra de [[Binyamin|Binyāmin]].
+El libro de *Jeremías* se abre con su nombre: «*Palabras de [[Yirmeyahu|YiřməYāhū]] hijo de ḤilqiYYāhū, de los **kohănīm** que estaban en [[ʿAnatot|ʿĂnāthōth]]*» (*Jeremías* 1:1). Los **kohănīm** sirven en el santuario. Su pueblo está en la tierra de [[Binyamin|Binyāmin]].
 
-En la misma época, otro [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] es **kohén gādōl**, el primero de los **kohănīm**, en [[Yerushalayim|Yəřūshālayim]]. Lleva el mismo nombre, pero nada dice que sea el mismo hombre. Al padre de [[Yirmeyahu|Yiřməyāhū]] se lo presenta como un hombre de [[ʿAnatot|ʿĂnāthōth]], sin otro título.
+En la misma época, otro [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]] es **kohén gādōl**, el primero de los **kohănīm**, en [[Yerushalayim|Yəřūshālayim]]. Lleva el mismo nombre, pero nada dice que sea el mismo hombre. Al padre de [[Yirmeyahu|YiřməYāhū]] se lo presenta como un hombre de [[ʿAnatot|ʿĂnāthōth]], sin otro título.
 
 ## Ver también
 
-Su hijo: [[Yirmeyahu|Yiřməyāhū]].
+Su hijo: [[Yirmeyahu|YiřməYāhū]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, hijo de Shallūm]]
-- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū, hijo de Ḥosāh]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū, padre de ʾÈlyāqīm]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū, hijo de Shallūm]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū, hijo de Ḥosāh]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū, padre de ʾÈlyāqīm]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · חִלְקִיָּהוּ
 
 Varias personas llevan este nombre; el número 2518 es el de todas ellas.
+
+Nature : personne

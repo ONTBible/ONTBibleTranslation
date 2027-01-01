@@ -21,7 +21,7 @@ The city with the name of soil has become dead soil.
 
 ## The heart that turns over
 
-In the book of [[Hosheaʿ|Hōshéaʿ]], **YHWH** speaks of [[Yisraʾel|Yisřāʾél]] as of a child whom he taught to walk, and who went away. Everything is ready for the sentence. And he stops: “*how could I make you an ʾAdmāh? how could I make you like* [[Tsevoyim|Tsəvoyīm]]*? My **lév** turns over within me*” (*Hosea* 11:8).
+In the book of [[Hosheaʿ|Hōshéaʿ]], **YHWH** speaks of [[Yisraʾel|YisřāʾÉl]] as of a child whom he taught to walk, and who went away. Everything is ready for the sentence. And he stops: “*how could I make you an ʾAdmāh? how could I make you like* [[Tsevoyim|Tsəvoyīm]]*? My **lév** turns over within me*” (*Hosea* 11:8).
 
 Look at the verb. “Turns over” is *nèhpakh*. And for the cities, “overturned” is *hāfakh*. ==It is the same one.==
 
@@ -42,3 +42,5 @@ Its king: [[Shinʾav|Shinʾāv]]. The word heard in its name: **ʾădāmāh**.
 ## Source
 
 126 · אַדְמָה
+
+Nature : lieu

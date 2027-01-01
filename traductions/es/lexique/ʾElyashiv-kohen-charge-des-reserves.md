@@ -12,13 +12,13 @@
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», Dios vuelve a poner en su lugar.
 
-## Una sala prestada a Tōviyyāh
+## Una sala prestada a TōviYYāh
 
-En la casa de Dios, unas salas sirven para guardar el grano, el vino nuevo, el aceite y el incienso. El **kohén** ʾÈlyāshīv es su responsable. Pero es allegado de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], un adversario de la reparación de la muralla. Le acondiciona una sala grande, en el lugar mismo de los almacenes (*Nehemías* 13:4-5).
+En la casa de Dios, unas salas sirven para guardar el grano, el vino nuevo, el aceite y el incienso. El **kohén** ʾÈlyāshīv es su responsable. Pero es allegado de [[Toviyyah-l-ʿAmmoni|TōviYYāh]], un adversario de la reparación de la muralla. Le acondiciona una sala grande, en el lugar mismo de los almacenes (*Nehemías* 13:4-5).
 
 ## Los muebles afuera
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] no está allí: ha vuelto junto al rey. Cuando regresa, comprende lo que ha hecho ʾÈlyāshīv (*Nehemías* 13:7). «*Arrojé todos los objetos de la casa de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] afuera, fuera de la sala*» (*Nehemías* 13:8). Luego manda poner allí de nuevo las ofrendas y el incienso.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] no está allí: ha vuelto junto al rey. Cuando regresa, comprende lo que ha hecho ʾÈlyāshīv (*Nehemías* 13:7). «*Arrojé todos los objetos de la casa de [[Toviyyah-l-ʿAmmoni|TōviYYāh]] afuera, fuera de la sala*» (*Nehemías* 13:8). Luego manda poner allí de nuevo las ofrendas y el incienso.
 
 El [[ʾElyashiv-fils-de-Yoyaqim|gran kohén]] de esa época también se llama [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. ¿Es él? El libro dice aquí solo «*el **kohén***», y no decide.
 
@@ -30,7 +30,7 @@ Otras ocho personas lo llevan.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la segunda familia de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, cantor casado con una extranjera]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, hijo de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén del undécimo turno]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, padre de Yəhōḥānān]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, que construye la puerta de las Ovejas]]
@@ -46,3 +46,5 @@ Otras ocho personas lo llevan.
 — · אֶלְיָשִׁיב
 
 Varias personas llevan este nombre; el número 475 es el de todas ellas.
+
+Nature : personne

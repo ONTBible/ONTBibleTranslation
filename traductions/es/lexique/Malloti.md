@@ -19,7 +19,7 @@ Mallōthī es el duodécimo hijo de [[Heman-le-chanteur|Hémān]] (*1 Crónicas*
 
 Su casa: [[Heman-le-chanteur|Hémān]], su padre.
 
-Sus hermanos: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]] y [[Hotir|Hōthīř]], y otros.
+Sus hermanos: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]] y [[Hotir|Hōthīř]], y otros.
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Sus hermanos: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāh
 ## Source
 
 4413 · מַלּוֹתִי
+
+Nature : personne

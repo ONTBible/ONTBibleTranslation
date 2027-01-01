@@ -35,3 +35,5 @@ La roca de enfrente: [[Senneh|Sènnèh]]. El lugar del combate: [[Mikhmas|Mikhm�
 ## Source
 
 949 · בּוֹצֵץ
+
+Nature : lieu

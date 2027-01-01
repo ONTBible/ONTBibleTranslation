@@ -27,7 +27,7 @@ Das Haus: [[Zabbay-pere-de-Barukh|Zabbay]], der Vater.
 Drei weitere Personen tragen ihn.
 
 - [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh, Sohn von Kol-Ḥozèh]]
-- [[Barukh|Bāřūkh, Sohn von Néřiyyāhū]]
+- [[Barukh|Bāřūkh, Sohn von NéřiYYāhū]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh, kohén, der die Verpflichtung besiegelt]]
 
 ## Woher wir das wissen
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · בָּרוּךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1263 gehört ihnen allen.
+
+Nature : personne

@@ -46,3 +46,5 @@ Die vier Könige des Bündnisses: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 ## Source
 
 569 · אַמְרָפֶל
+
+Nature : personne

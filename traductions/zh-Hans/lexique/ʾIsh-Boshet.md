@@ -14,7 +14,7 @@
 
 ## 别人把他扶上王位
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）和三个儿子战死了。军队的统领 [[ʾAvner|ʾAvnéř]]（阿弗内尔）带着 ʾĪsh-Boshèth（以¯什-博榭思）过了 [[Yarden|Yařdén]]（雅尔代恩）河，到 [[Maḥanayim|Maḥănayim]]（玛海˘纳易姆），立他作 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫）。他四十岁。他在位两年（*撒母耳记下* 2:10）。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）和三个儿子战死了。军队的统领 [[ʾAvner|ʾAvnéř]]（阿弗内尔）带着 ʾĪsh-Boshèth（以¯什-博榭思）过了 [[Yarden|Yařdén]]（雅尔代恩）河，到 [[Maḥanayim|Maḥănayim]]（玛海˘纳易姆），立他作 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫）。他四十岁。他在位两年（*撒母耳记下* 2:10）。
 
 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派不认他。他们跟从 [[Dawid|Dāwid]]（达¯威德），[[Dawid|Dāwid]]（达¯威德）在 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）作王。两家之间打了很久的仗。
 
@@ -49,3 +49,5 @@
 ## Source
 
 378 · אִישׁ־בֹּשֶׁת
+
+Nature : personne

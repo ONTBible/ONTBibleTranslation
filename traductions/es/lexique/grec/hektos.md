@@ -21,7 +21,7 @@ El día en que matan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*cuando llegó la h
 
 ### Un mes, un sello
 
-«*En el mes* hektō», [[Gavriʾel|Gavřīʾél]] es enviado a [[Natsrat|Nātsəřath]] (*Lucas* 1:26). Es el sexto mes del embarazo de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] (*Lucas* 1:36).
+«*En el mes* hektō», [[Gavriʾel|GavřīʾÉl]] es enviado a [[Natsrat|Nātsəřath]] (*Lucas* 1:26). Es el sexto mes del embarazo de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] (*Lucas* 1:36).
 
 En el *Apocalipsis*, se abre el *hektos* sello y la tierra tiembla; el sol se vuelve negro «*como un saco de crin*» (*Apocalipsis* 6:12).
 

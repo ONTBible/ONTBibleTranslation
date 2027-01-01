@@ -31,3 +31,5 @@ Son **mèlèkh** : [[Yovav-melekh-de-Madon|Yōvāv]]. Celui qui l'appelle : [[Ya
 ## Source
 
 4068 · מָדוֹן
+
+Nature : lieu

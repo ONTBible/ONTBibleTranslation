@@ -14,9 +14,9 @@
 
 ## Un nombre de familia, o casi
 
-Cuatro hombres se llaman ʾÈlqānāh en este linaje de la tribu de [[Lewi|Léwī]]. El primero es un [[ʾElqanah-fils-de-Qoraḥ|hijo de Qořaḥ]]. El más conocido, el último, es el padre de [[Shemuʾel|Shəmūʾél]]. Este viene entre ellos.
+Cuatro hombres se llaman ʾÈlqānāh en este linaje de la tribu de [[Lewi|Léwī]]. El primero es un [[ʾElqanah-fils-de-Qoraḥ|hijo de Qořaḥ]]. El más conocido, el último, es el padre de [[Shemuʾel|ShəmūʾÉl]]. Este viene entre ellos.
 
-Tiene por hijo a [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] (*1 Crónicas* 6:10 (6:25)). Su padre es [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] en una lista, [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]] en la otra (*1 Crónicas* 6:21 (6:36)). Es probablemente el mismo hombre con dos nombres, pero nada lo prueba.
+Tiene por hijo a [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] (*1 Crónicas* 6:10 (6:25)). Su padre es [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] en una lista, [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]] en la otra (*1 Crónicas* 6:21 (6:36)). Es probablemente el mismo hombre con dos nombres, pero nada lo prueba.
 
 ## Ver también
 
@@ -47,3 +47,5 @@ Otras siete personas lo llevan.
 — · אֶלְקָנָה
 
 Varias personas llevan este nombre; el número 511 es el de todas ellas.
+
+Nature : personne

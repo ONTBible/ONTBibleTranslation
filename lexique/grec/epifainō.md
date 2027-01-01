@@ -10,7 +10,7 @@ Sur la mer, en pleine tempête, le ciel est fermé : « *ni soleil ni étoiles*
 
 Les Grecs l'emploient aussi pour l'ennemi qui surgit, pour un rêve, pour un dieu qui se fait voir.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] annonce un lever venu d'en haut, « *pour* epifanai *à ceux qui sont assis dans l'obscurité et l'ombre de la mort* » (*Luc* 1:79). La lettre à [[Titos|Titos]] garde ce verbe de lumière pour une chose qu'on ne voit pas avec les yeux : « Epefanē, *en effet, la faveur* d'**ʾĔlohīm**, *qui délivre, pour tous les humains* » (*Tite* 2:11).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] annonce un lever venu d'en haut, « *pour* epifanai *à ceux qui sont assis dans l'obscurité et l'ombre de la mort* » (*Luc* 1:79). La lettre à [[Titos|Titos]] garde ce verbe de lumière pour une chose qu'on ne voit pas avec les yeux : « Epefanē, *en effet, la faveur* d'**ʾĔlohīm**, *qui délivre, pour tous les humains* » (*Tite* 2:11).
 
 ## D'où nous le savons
 

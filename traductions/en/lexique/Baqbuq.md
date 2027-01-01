@@ -13,7 +13,7 @@
 
 ## A famous jug
 
-**YHWH** one day sends [[Yirmeyahu|Yiřməyāhū]] to buy a *baqbuq* of baked clay from the potter. He is to break it before the elders (*Jeremiah* 19:1 and 19:10). Baqbūq, on the other hand, is a man. His family serves at the temple and comes back from [[Bavel|Bāvèl]]. The list names it just before that of [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Ezra* 2:51; *Nehemiah* 7:53). Why was he called “jug”? The text does not say.
+**YHWH** one day sends [[Yirmeyahu|YiřməYāhū]] to buy a *baqbuq* of baked clay from the potter. He is to break it before the elders (*Jeremiah* 19:1 and 19:10). Baqbūq, on the other hand, is a man. His family serves at the temple and comes back from [[Bavel|Bāvèl]]. The list names it just before that of [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Ezra* 2:51; *Nehemiah* 7:53). Why was he called “jug”? The text does not say.
 
 ## How we know this
 
@@ -24,3 +24,5 @@
 ## Source
 
 1227 · בַּקְבּוּק
+
+Nature : personne

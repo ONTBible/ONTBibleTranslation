@@ -32,3 +32,5 @@ Der Vorfahr: [[Reʿu|Řəʿū]]. Das große Volk: [[ʾAram|ʾĂřām]]. Das Land
 ## Source
 
 — · Ruʾua
+
+Nature : peuple

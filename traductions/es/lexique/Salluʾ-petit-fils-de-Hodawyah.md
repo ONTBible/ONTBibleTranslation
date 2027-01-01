@@ -1,4 +1,4 @@
-# Sallūʾ, nieto de Hōdawyāh
+# Sallūʾ, nieto de HōdawYāh
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## El primero de Binyāmin
 
-Cuando [[Yerushalayim|Yəřūshālayim]] vuelve a poblarse, tras el regreso de [[Bavel|Bāvèl]], la lista cita primero a gente de [[Yehudah|Yəhūdāh]], luego a los de [[Binyamin|Binyāmin]]. Sallūʾ abre este segundo grupo, con los nombres de su padre, [[Meshullam-fils-de-Hodawyah|Məshullām]], y de su abuelo, [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Crónicas* 9:7).
+Cuando [[Yerushalayim|Yəřūshālayim]] vuelve a poblarse, tras el regreso de [[Bavel|Bāvèl]], la lista cita primero a gente de [[Yehudah|Yəhūdāh]], luego a los de [[Binyamin|Binyāmin]]. Sallūʾ abre este segundo grupo, con los nombres de su padre, [[Meshullam-fils-de-Hodawyah|Məshullām]], y de su abuelo, [[Hodawyah-pere-de-Meshullam|HōdawYāh]] (*1 Crónicas* 9:7).
 
 En total, los de su tribu son 956 en la ciudad (*1 Crónicas* 9:9). *Nehemías* 11:7 también empieza el grupo de [[Binyamin|Binyāmin]] por [[Salluʾ-descendant-de-Yoʿed|un Sallūʾ]], probablemente el mismo.
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · סַלּוּא
 
 Varias personas llevan este nombre; el número 5543 es el de todas ellas.
+
+Nature : personne

@@ -18,7 +18,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], quiere que [[Yerushalayim|Yəřūshālayim]] se rinda. Envía un ejército y a tres hombres. Řavshāqéh es el que habla.
 
-Tres responsables salen de la ciudad para escucharlo: [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] y [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. Él les pregunta: «*¿Qué confianza es esa que tienes?*» (*2 Reyes* 18:19). La pregunta es para el **mèlèkh** de ellos, [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Tres responsables salen de la ciudad para escucharlo: [[ʾElyaqim|ʾÈlyāqīm]], [[Shevnaʾ|Shèvnāʾ]] y [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]. Él les pregunta: «*¿Qué confianza es esa que tienes?*» (*2 Reyes* 18:19). La pregunta es para el **mèlèkh** de ellos, [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 Desmonta cada apoyo. ¿[[Mitsrayim|Mitsřayim]]? «*Una caña rota*» que atraviesa la mano de quien se apoya en ella. ¿El ejército? Ofrece dos mil caballos, si la ciudad encuentra bastantes jinetes para montarlos. ¿**YHWH**? Es él, dice, quien me ha enviado a destruir este país (*2 Reyes* 18:25).
 
@@ -32,9 +32,9 @@ Les hace también una oferta. Que salgan, y cada uno comerá de su viña y de su
 
 ## Nadie le responde
 
-El pueblo calla. [[Ḥizqiyyahu|Ḥizqiyyāhū]] lo ha ordenado: «*No le responderán*» (*2 Reyes* 18:36). Los tres enviados vuelven, con las vestiduras rasgadas, y cuentan sus palabras al **mèlèkh**.
+El pueblo calla. [[Ḥizqiyyahu|ḤizqiYYāhū]] lo ha ordenado: «*No le responderán*» (*2 Reyes* 18:36). Los tres enviados vuelven, con las vestiduras rasgadas, y cuentan sus palabras al **mèlèkh**.
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] manda avisar a [[Yeshaʿyahu|Yəshaʿyāhū]]. Quizá, dice, **YHWH** oirá «*todas las palabras de Řavshāqéh*», enviado para insultar al **ʾĔlohīm** vivo (*2 Reyes* 19:4). El **nāvīʾ** responde que no tengan miedo.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] manda avisar a [[Yeshaʿyahu|YəshaʿYāhū]]. Quizá, dice, **YHWH** oirá «*todas las palabras de Řavshāqéh*», enviado para insultar al **ʾĔlohīm** vivo (*2 Reyes* 19:4). El **nāvīʾ** responde que no tengan miedo.
 
 Řavshāqéh se marcha. Su señor ya ha dejado [[Lakhish|Lākhīsh]]. Lo encuentra atacando otra ciudad, [[Livnah|Livnāh]] (*2 Reyes* 19:8). Después, el texto no vuelve a hablar de él.
 
@@ -47,3 +47,5 @@ El pueblo calla. [[Ḥizqiyyahu|Ḥizqiyyāhū]] lo ha ordenado: «*No le respon
 ## Source
 
 7262 · רַבְשָׁקֵה
+
+Nature : personne

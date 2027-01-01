@@ -19,11 +19,11 @@ Juste après vient l'histoire de [[Yaʿbets|Yaʿbéts]], « *plus honoré que s
 
 ## Voir aussi
 
-Ses parents : [[ʾAshḥur|ʾAshḥūř]] son père et [[Ḥelʾah|Ḥèlʾāh]] sa mère.
+Ses parents, peut-être : [[ʾAshḥur|ʾAshḥūř]] son père et [[Ḥelʾah|Ḥèlʾāh]] sa mère.
 
-Ses frères : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]].
+Ses frères, peut-être : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]].
 
-Ses enfants : [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
+Ses enfants : [[ʿAnuv|ʿĀnūv]] et [[Tsovevah|Tsovévāh]] ; peut-être aussi [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Ses enfants : [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] e
 — · קוֹץ
 
 Plusieurs personnes portent ce nom ; le numéro 6976 est le leur à toutes.
+
+Nature : personne

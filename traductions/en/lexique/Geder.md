@@ -32,3 +32,5 @@ The city named just before: [[Devir-ville-de-Yehudah|Dəvīř]]. The one who may
 ## Source
 
 1445 · גֶּדֶר
+
+Nature : lieu

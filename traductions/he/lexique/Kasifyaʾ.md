@@ -30,3 +30,5 @@
 ## Source
 
 3703 · כָּסִפְיָא
+
+Nature : lieu

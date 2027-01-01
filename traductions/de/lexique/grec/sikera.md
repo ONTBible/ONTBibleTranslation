@@ -11,7 +11,7 @@
 
 Das ist ein vergorenes Getränk, das betrunken macht; es wird neben dem Wein genannt und ist nicht dasselbe. (*Sikera* / σίκερα) ist ursprünglich kein griechisches Wort: Es ist das hebräische *shékhāř* (שֵׁכָר), das wohl über das Aramäische kam. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte es schon so übernommen.
 
-Ein **malʾākh** kündigt [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] einen Sohn an: „*Wein und* sikera *wird er nicht trinken*“ (*Lukas* 1:15). Wein und *shékhāř* gehören zusammen in der Regel für den *nāzīř*, der sich für **YHWH** absondert (*Numeri* 6:3).
+Ein **malʾākh** kündigt [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] einen Sohn an: „*Wein und* sikera *wird er nicht trinken*“ (*Lukas* 1:15). Wein und *shékhāř* gehören zusammen in der Regel für den *nāzīř*, der sich für **YHWH** absondert (*Numeri* 6:3).
 
 ## Woher wir das wissen
 

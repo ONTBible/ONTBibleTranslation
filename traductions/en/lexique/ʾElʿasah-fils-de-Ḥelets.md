@@ -17,7 +17,7 @@
 
 ʾÈlʿāsāh is the son of [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] and the father of [[Sismay]] (*1 Chronicles* 2:39-40).
 
-Three other men bear this name. [[ʾElʿasah-descendant-de-Shaʾul|One]] descends from king [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[ʾElʿasah-fils-de-Shafan|Another]] carries a letter from [[Yirmeyahu|Yiřməyāhū]] to [[Bavel|Bāvèl]] (*Jeremiah* 29:3). [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|The last]] is a **kohén** of the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. This one descends from [[Yarḥaʿ|Yařḥāʿ]], the servant who came from [[Mitsrayim|Mitsřayim]], and he belongs to the tribe of [[Yehudah|Yəhūdāh]].
+Three other men bear this name. [[ʾElʿasah-descendant-de-Shaʾul|One]] descends from king [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[ʾElʿasah-fils-de-Shafan|Another]] carries a letter from [[Yirmeyahu|YiřməYāhū]] to [[Bavel|Bāvèl]] (*Jeremiah* 29:3). [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|The last]] is a **kohén** of the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. This one descends from [[Yarḥaʿ|Yařḥāʿ]], the servant who came from [[Mitsrayim|Mitsřayim]], and he belongs to the tribe of [[Yehudah|Yəhūdāh]].
 
 ## See also
 
@@ -44,3 +44,5 @@ Three other people bear it.
 — · אֶלְעָשָׂה
 
 Several people bear this name; the number 501 belongs to all of them.
+
+Nature : personne

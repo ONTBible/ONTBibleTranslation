@@ -73,4 +73,4 @@
 
 410 + 7706 · אֵל שַׁדַּי
 
-Nature : mot
+Nature : nom divin

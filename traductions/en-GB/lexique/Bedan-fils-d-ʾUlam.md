@@ -15,7 +15,7 @@
 
 Bədān is the son of [[ʾUlam-fils-de-Sharesh|ʾŪlām]], in the tribe of [[Menashsheh|Mənashshèh]]. The list of the people of [[Gilʿad|Gilʿād]] ends with him (*1 Chronicles* 7:17).
 
-A Bədān appears in a speech of [[Shemuʾel|Shəmūʾél]]. He reminds the people of those whom **YHWH** sent to deliver them from their enemies: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]] (*1 Samuel* 12:11). No other book tells what this saviour did. Is it the same man? The text does not say.
+A Bədān appears in a speech of [[Shemuʾel|ShəmūʾÉl]]. He reminds the people of those whom **YHWH** sent to deliver them from their enemies: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]] (*1 Samuel* 12:11). No other book tells what this saviour did. Is it the same man? The text does not say.
 
 ## See also
 
@@ -25,7 +25,7 @@ House: [[ʾUlam-fils-de-Sharesh|ʾŪlām]], the father.
 
 One other person bears it.
 
-- [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān, deliverer named by Shəmūʾél]]
+- [[Bedan-sauveur-nomme-par-Shemuʾel|Bədān, deliverer named by ShəmūʾÉl]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · בְּדָן
 
 Several people bear this name; the number 917 belongs to all of them.
+
+Nature : personne

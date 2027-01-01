@@ -1,4 +1,4 @@
-# ʾAmtsī（アㇺツィー）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子
+# ʾAmtsī（アㇺツィー）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子
 
 ## 発音
 
@@ -14,13 +14,13 @@
 
 ## あるkohén（コヘーン）の家族の中に
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（ʿア˘ダーヤー）は、聖所に仕える人々である**kohănīm**（コハ˘ニーㇺ）の一人です。家族の男242人とともに、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます（*ネヘミヤ記* 11:13）。*ネヘミヤ記*は彼の先祖を六人挙げ、ʾAmtsī（アㇺツィー）はその三番目です（*ネヘミヤ記* 11:12）。*歴代誌*は、同じ[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（ʿア˘ダーヤー）をいくつかの名を飛ばして紹介します。[[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]]（イェ˘ロʿハーㇺ）から[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）へ移るのです（*歴代誌上* 9:12）。ʾAmtsī（アㇺツィー）は、抜かされた一人です。
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）は、聖所に仕える人々である**kohănīm**（コハ˘ニーㇺ）の一人です。家族の男242人とともに、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます（*ネヘミヤ記* 11:13）。*ネヘミヤ記*は彼の先祖を六人挙げ、ʾAmtsī（アㇺツィー）はその三番目です（*ネヘミヤ記* 11:12）。*歴代誌*は、同じ[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）をいくつかの名を飛ばして紹介します。[[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]]（イェ˘ロʿハーㇺ）から[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）へ移るのです（*歴代誌上* 9:12）。ʾAmtsī（アㇺツィー）は、抜かされた一人です。
 
 ## あわせて読む
 
-家：父[[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
+家：父[[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]]（ゼ˘ッハㇽヤー）。
 
-息子：[[Pelalyah|Pəlalyāh]]（ペ˘ラ゚ㇽ゚ヤー）。
+息子：[[Pelalyah|PəlalYāh]]（ペ˘ラ゚ㇽ゚ヤー）。
 
 ## 同じ名の人
 
@@ -40,3 +40,5 @@
 — · אַמְצִי
 
 この名を持つ人は何人もいます。557番は、その全員に共通の番号です。
+
+Nature : personne

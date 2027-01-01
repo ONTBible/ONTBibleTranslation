@@ -12,7 +12,7 @@
 
 “*A voice in* [[Ramah|Řāmāh]] *was heard, weeping and great* odurmos: [[Raḥel|Řāḥél]] *weeping for her children*” (*Matthew* 2:18). The (*odurmos* / ὀδυρμός) is lamentation, the cry of grief that others can hear. The verb it comes from means “to lament”.
 
-The verse quotes [[Yirmeyahu|Yiřməyāhū]]. There the Hebrew says “*a lament, weeping of bitterness*” (*Jeremiah* 31:15). *Matthew* puts the weeping first, then the lament, and does not keep the bitterness.
+The verse quotes [[Yirmeyahu|YiřməYāhū]]. There the Hebrew says “*a lament, weeping of bitterness*” (*Jeremiah* 31:15). *Matthew* puts the weeping first, then the lament, and does not keep the bitterness.
 
 The other use is not about any death. [[Titos]] comes back from [[Korinthos]] and tells [[Shaʾul-de-Tarsos|Shāʾūl]] what he saw among the people there: “*your longing, your* odurmos, *your zeal for me*” (*2 Corinthians* 7:7). A letter from [[Shaʾul-de-Tarsos|Shāʾūl]] had saddened them, says the next verse. When he hears the account [[Titos]] gives, he is glad.
 

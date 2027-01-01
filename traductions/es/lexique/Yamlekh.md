@@ -15,7 +15,7 @@
 
 Yamlékh es un jefe de familia de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], nombrado después de [[Meshovav|Məshōvāv]] (*1 Crónicas* 4:34). Las familias habían crecido, y había que alimentar a los animales. Los jefes fueron hasta la entrada de [[Gedor-ville-de-Yehudah|Gədoř]]. Allí «*encontraron un pasto graso y bueno*», en un país ancho y tranquilo (*1 Crónicas* 4:40).
 
-Otros vivían ya allí. La gente de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] los atacó y tomó su lugar, en tiempos del rey [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*1 Crónicas* 4:41).
+Otros vivían ya allí. La gente de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] los atacó y tomó su lugar, en tiempos del rey [[Ḥizqiyyahu|ḤizqiYYāhū]] (*1 Crónicas* 4:41).
 
 ## Cómo lo sabemos
 
@@ -26,3 +26,5 @@ Otros vivían ya allí. La gente de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] los 
 ## Source
 
 3230 · יַמְלֵךְ
+
+Nature : personne

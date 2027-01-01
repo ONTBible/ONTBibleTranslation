@@ -35,3 +35,5 @@ Los otros cuatro países de la carta: [[Pontos]], [[Galatia]], [[Asia]], [[Bithu
 ## Source
 
 G2587 · Καππαδοκία
+
+Nature : lieu

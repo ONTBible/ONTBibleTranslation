@@ -45,3 +45,5 @@ The man who leaps up: [[L-infirme-de-Lustra|the crippled man of Lustra]]. The on
 G3082 · Λύστρα
 
 This name comes to us only from the Greek.
+
+Nature : lieu

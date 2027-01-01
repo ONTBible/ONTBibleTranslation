@@ -13,7 +13,7 @@
 
 ## The neighbor of Məgiddō
 
-Taʿnakh stands on a mound, at the edge of the great plain of [[Yizreʿeʾl|Yizřəʿèʾl]]. [[Megiddo|Məgiddō]] is eight kilometers away. The text almost always names the two cities together. The road of merchants and armies ran between them.
+Taʿnakh stands on a mound, at the edge of the great plain of [[Yizreʿeʾl|YizřəʿÈʾl]]. [[Megiddo|Məgiddō]] is eight kilometers away. The text almost always names the two cities together. The road of merchants and armies ran between them.
 
 ## A king defeated, a city that stays
 
@@ -45,3 +45,5 @@ The neighboring city: [[Megiddo|Məgiddō]]. The woman who sings of it: [[Devora
 ## Source
 
 8590 · תַּעְנַךְ
+
+Nature : lieu

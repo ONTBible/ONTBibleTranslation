@@ -17,7 +17,7 @@
 
 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] significa «hijo de la mano derecha». ʾÉhūd es de esa tribu, y su mano derecha está atada, dice el texto: se sirve de la izquierda (*Jueces* 3:15).
 
-[[Yisraʾel|Yisřāʾél]] paga un tributo a [[ʿEglon|ʿÈglōn]], el rey de [[Moʾav|Mōʾāv]], desde hace dieciocho años. Es a ʾÉhūd a quien encargan llevarlo. Se fabrica una espada corta, de dos filos, y la esconde bajo la ropa, en el muslo derecho. Un diestro lleva la suya del otro lado.
+[[Yisraʾel|YisřāʾÉl]] paga un tributo a [[ʿEglon|ʿÈglōn]], el rey de [[Moʾav|Mōʾāv]], desde hace dieciocho años. Es a ʾÉhūd a quien encargan llevarlo. Se fabrica una espada corta, de dos filos, y la esconde bajo la ropa, en el muslo derecho. Un diestro lleva la suya del otro lado.
 
 ## «Tengo una palabra secreta»
 
@@ -33,7 +33,7 @@ En la montaña de [[ʾEfrayim|ʾÈfřayim]], toca el shofar. Los hombres bajan d
 
 Su casa: [[Geraʾ-fils-de-Binyamin|Géřāʾ]], su padre o su antepasado.
 
-Quizá sus hijos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
+Quizá sus hijos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## El mismo nombre
 
@@ -53,3 +53,5 @@ Otra persona lo lleva.
 — · אֵהוּד
 
 Varias personas llevan este nombre; el número 164 es el de todas ellas.
+
+Nature : personne

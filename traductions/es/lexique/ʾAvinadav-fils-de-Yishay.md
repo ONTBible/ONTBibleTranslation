@@ -13,7 +13,7 @@
 
 ## El segundo en pasar
 
-[[Shemuʾel|Shəmūʾél]] ha venido a [[Beit-Leḥem|Béth Lèḥèm]] a buscar al futuro **mèlèkh** entre los hijos de [[Yishai|Yishay]]. El mayor acaba de ser descartado. [[Yishai|Yishay]] llama entonces a ʾĂvīnādāv y lo hace pasar ante él. «*A este tampoco **YHWH** lo ha elegido*» (*1 Samuel* 16:8). La frase se repetirá para el hermano siguiente.
+[[Shemuʾel|ShəmūʾÉl]] ha venido a [[Beit-Leḥem|Béth Lèḥèm]] a buscar al futuro **mèlèkh** entre los hijos de [[Yishai|Yishay]]. El mayor acaba de ser descartado. [[Yishai|Yishay]] llama entonces a ʾĂvīnādāv y lo hace pasar ante él. «*A este tampoco **YHWH** lo ha elegido*» (*1 Samuel* 16:8). La frase se repetirá para el hermano siguiente.
 
 ## Soldado de Shāʾūl
 
@@ -25,7 +25,7 @@ Los tres hijos mayores de [[Yishai|Yishay]] van a la guerra con [[Shaʾul-fils-d
 
 Su casa: [[Yishai|Yishay]], su padre.
 
-Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otras tres personas lo llevan.
 — · אֲבִינָדָב
 
 Varias personas llevan este nombre; el número 41 es el de todas ellas.
+
+Nature : personne

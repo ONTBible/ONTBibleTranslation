@@ -18,7 +18,7 @@
 
 **YHWH** beschreibt [[Mosheh|Moshèh]] die Ränder des Landes [[Kenaʿan|Kənaʿan]]. Die nördliche Linie beginnt am großen Meer und endet in Ḥătsař ʿÉnān. Dort biegt sie ab. Die östliche Linie beginnt am selben Punkt und läuft hinab nach [[Shefam|Shəfām]] (*Numeri* 34:9-10). ==Dieser Ort ist die Ecke des Landes.==
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht im Exil diese Linie in einer Vision wieder. Er setzt den Ort an die Grenze von [[Dammeseq|Dammèsèq]], auf der Seite von [[Ḥamat|Ḥămāth]] (*Ezechiel* 48:1). Einmal schreibt er den Namen ein wenig anders, Ḥătsař ʿÉnōn (47:17).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht im Exil diese Linie in einer Vision wieder. Er setzt den Ort an die Grenze von [[Dammeseq|Dammèsèq]], auf der Seite von [[Ḥamat|Ḥămāth]] (*Ezechiel* 48:1). Einmal schreibt er den Namen ein wenig anders, Ḥătsař ʿÉnōn (47:17).
 
 Man weiß nicht, wo er lag.
 
@@ -30,3 +30,5 @@ Man weiß nicht, wo er lag.
 ## Source
 
 2704 · חֲצַר עֵינָן
+
+Nature : lieu

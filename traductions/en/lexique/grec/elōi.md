@@ -10,7 +10,7 @@ It is a cry, and it is not Greek. At the ninth hour, [[Yeshuaʿ-de-Natsrat|Yésh
 
 (*elōi* / ἐλωΐ) writes in Greek letters the Aramaic for “my **ʾĔlohīm**”. The sentence is from a psalm, which in Hebrew begins *ʾélī ʾélī* (*Psalms* 22:2). In *Matthew*, the cry is written *ēli*, closer to that Hebrew (*Matthew* 27:46).
 
-Some of those standing there hear something else: “*Look, he is calling* [[ʾEliyyahu|ʾÉliyyāhū]]” (*Mark* 15:35).
+Some of those standing there hear something else: “*Look, he is calling* [[ʾEliyyahu|ʾÉliYYāhū]]” (*Mark* 15:35).
 
 ## How we know this
 

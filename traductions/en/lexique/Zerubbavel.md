@@ -16,7 +16,7 @@
 
 ## Where he comes from
 
-He is of the house of [[Dāwid]]: grandson of [[Yehoyakhin|Yəkhonyāh]], the king taken into exile (*1 Chronicles* 3:17-19). Two genealogies do not say quite the same thing. *Ezra* and *Haggai* call him ==son of [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Ezra* 3:2; *Haggai* 1:1); *1 Chronicles* 3:19 calls him ==son of [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, [[Sheʾaltiʾel|Shəʾaltīʾél]]'s brother. The text keeps both, and does not make them agree.
+He is of the house of [[Dāwid]]: grandson of [[Yehoyakhin|YəkhonYāh]], the king taken into exile (*1 Chronicles* 3:17-19). Two genealogies do not say quite the same thing. *Ezra* and *Haggai* call him ==son of [[Sheʾaltiʾel|ShəʾaltīʾÉl]]== (*Ezra* 3:2; *Haggai* 1:1); *1 Chronicles* 3:19 calls him ==son of [[Pedayah-pere-de-Zerubbavel|PədāYāh]]==, [[Sheʾaltiʾel|ShəʾaltīʾÉl]]'s brother. The text keeps both, and does not make them agree.
 
 *Haggai* gives him a title: ==*paḥath [[Yehudah|Yəhūdāh]]*, governor of [[Yehudah|Yəhūdāh]]== (1:1). The word *pèḥāh* comes from Akkadian; the books of the Persian period use it for the king's governors.
 
@@ -32,7 +32,7 @@ Then the work stops, for years (4:24).
 
 [[Ḥaggai|Ḥaggay]] comes and asks the question that everyone avoids: “*who among you saw this house in its first* **kāvōd**? *And how do you see it now? Is it not like nothing in your eyes?*” (*Haggai* 2:3). And at once: “*be strong, Zəřubbāvèl… and work, for I am with you*” (2:4).
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] receives a word for him: “*not by might, nor by strength, but by my* **Řūaḥ**” (*Zechariah* 4:6). The hands of Zəřubbāvèl founded this house, ==and his hands will finish it== (4:9).
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] receives a word for him: “*not by might, nor by strength, but by my* **Řūaḥ**” (*Zechariah* 4:6). The hands of Zəřubbāvèl founded this house, ==and his hands will finish it== (4:9).
 
 Then a question: ==who then has despised the day of small things?== People will rejoice when they see in Zəřubbāvèl's hand *hā-ʾèvèn ha-bədīl*, word for word “the stone of tin”. It is usually taken to be a plumb line; and these seven are ==the eyes of **YHWH** that range over the whole **ʾèřèts**== (4:10) — almost the sentence that [[Ḥănānī]] had said to king [[ʾĀsāʾ]] (*2 Chronicles* 16:9).
 
@@ -40,7 +40,7 @@ Then a question: ==who then has despised the day of small things?== People will 
 
 [[Ḥaggai|Ḥaggay]] ends with him: “*on that day, I will take you, Zəřubbāvèl… my servant, and I will make you like a seal, for I have chosen you*” (*Haggai* 2:23). *I will take you*: the verb is **lāqaḥ**.
 
-The word *seal* has a history in his family. To his grandfather [[Yehoyakhin|Konyāhū]], **YHWH** had said: “*even if you were the seal of my right hand, I would tear you from it*” (*Jeremiah* 22:24). The seal taken from the grandfather is placed on the grandson. *Haggai* does not quote *Jeremiah*; it is the same word.
+The word *seal* has a history in his family. To his grandfather [[Yehoyakhin|KonYāhū]], **YHWH** had said: “*even if you were the seal of my right hand, I would tear you from it*” (*Jeremiah* 22:24). The seal taken from the grandfather is placed on the grandson. *Haggai* does not quote *Jeremiah*; it is the same word.
 
 And then the text falls silent. When the house is finished, in the sixth year of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Ezra* 6:15), ==his name is no longer there==. The story named him for the last time in *Ezra* 5:2. We do not know what becomes of him.
 
@@ -56,9 +56,9 @@ In the Hebrew, you hear [[Bavel|Bāvèl]]. But *Matthew* 1:12 calls that place *
 
 ## See also
 
-Those who speak to him: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Those who let him leave: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
+Those who speak to him: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Those who let him leave: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
-His line: [[Dāwid]], and [[Yehoyaqim|Yəhōyāqīm]], the great-grandfather. Those who come home with him: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], who has the same name as the governor (*Ezra* 2:2).
+His line: [[Dāwid]], and [[Yehoyaqim|Yəhōyāqīm]], the great-grandfather. Those who come home with him: [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], who has the same name as the governor (*Ezra* 2:2).
 
 What is promised to him: **lāqaḥ**, **řūaḥ**.
 
@@ -73,3 +73,5 @@ What is promised to him: **lāqaḥ**, **řūaḥ**.
 
 2216 · זְרֻבָּבֶל
 G2216 · Ζοροβαβέλ
+
+Nature : personne

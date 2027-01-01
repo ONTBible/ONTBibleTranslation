@@ -38,3 +38,5 @@ The tribe: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The men with the same name:
 ## Source
 
 7340 · רְחֹב
+
+Nature : lieu

@@ -43,3 +43,5 @@ The city between the two mountains: [[Shekhem|Shəkhèm]]. The mountain across f
 — · עֵיבָל
 
 The number 5858 also serves for ʿÉvāl, a son of Shōvāl, and for a second form of the name of ʿŌvāl.
+
+Nature : lieu

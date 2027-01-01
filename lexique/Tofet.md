@@ -24,9 +24,9 @@ Et il fait parler **YHWH** juste après : « *ce que je n'avais pas commandé, 
 
 ### Ce que les rois et le nāvīʾ en font
 
-[[Yoʾshiyyāhū]] ==rend le Tofèth impropre==, pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]] (*2 Rois* 23:10). Il ne le détruit pas : il le rend inutilisable pour ce qu'on y faisait.
+[[YoʾshiYYāhū]] ==rend le Tofèth impropre==, pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]] (*2 Rois* 23:10). Il ne le détruit pas : il le rend inutilisable pour ce qu'on y faisait.
 
-[[Yirmeyahu|Yiřməyāhū]] fait du nom ==une mesure de ce qui attend la ville==. Les morts y seront si nombreux qu'on y enterrera faute de place (*Jérémie* 7:32). Puis cette ville sera rendue ==comme le Tofèth==, et ses maisons seront impropres « *comme le lieu du Tofèth* » (*Jérémie* 19:12-13). Il revient de là pour parler dans la cour du Bayith (*Jérémie* 19:14).
+[[Yirmeyahu|YiřməYāhū]] fait du nom ==une mesure de ce qui attend la ville==. Les morts y seront si nombreux qu'on y enterrera faute de place (*Jérémie* 7:32). Puis cette ville sera rendue ==comme le Tofèth==, et ses maisons seront impropres « *comme le lieu du Tofèth* » (*Jérémie* 19:12-13). Il revient de là pour parler dans la cour du Bayith (*Jérémie* 19:14).
 
 *Ésaïe* 30:33 emploie une forme voisine, *toftèh* — ==un foyer préparé d'avance, profond et large==, que la **nəshāmāh** de **YHWH** allume ==comme un torrent de soufre==. Les dictionnaires la comptent comme un autre mot, ou comme le même, mal copié.
 
@@ -34,7 +34,7 @@ Et il fait parler **YHWH** juste après : « *ce que je n'avais pas commandé, 
 
 La vallée qui le contient : [[Hinnom]]. Le dieu à qui l'on y faisait passer les enfants : [[Molèkh]], et [[Baʿal]], que *Jérémie* 19:5 nomme aussi.
 
-Le roi qui le souilla : [[Yoʾshiyyāhū]]. Le **nāvīʾ** qui en fit une sentence : [[Yirmeyahu|Yiřməyāhū]].
+Le roi qui le souilla : [[YoʾshiYYāhū]]. Le **nāvīʾ** qui en fit une sentence : [[Yirmeyahu|YiřməYāhū]].
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Le roi qui le souilla : [[Yoʾshiyyāhū]]. Le **nāvīʾ** qui en fit une sente
 ## Source
 
 8612 · תֹּפֶת
+
+Nature : lieu

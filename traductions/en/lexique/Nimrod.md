@@ -32,7 +32,7 @@ Between the two, the text quotes a saying: “*like* Nimřod, **gibbōř** *of t
 
 He reigns first in [[Shinʿāř]], over [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] and [[Kalneh|Kalnéh]]. After that, the sentence has two readings. “*From that land went out* [[ʾAssur|ʾAshshūř]]”: is it [[ʾAssur|ʾAshshūř]] who goes out from it, or is it Nimřod who goes out to [[ʾAssur|ʾAshshūř]]? Most readers understand the second. It is then he who builds [[Ninweh|Nīnəwéh]] and [[Kelaḥ|Kèlaḥ]].
 
-==[[Bavel|Bāvèl]] and [[ʾAssur|ʾAshshūř]] are the two powers that will one day break [[Yisraʾel|Yisřāʾél]] and [[Yehudah|Yəhūdāh]].== The table of peoples names them here, at their founding, without a word against them. A **nāvīʾ** will remember it: *Mīkhāh* calls [[ʾAssur|ʾAshshūř]] “*the land of* Nimřod” (Micah 5:5 (5:6)).
+==[[Bavel|Bāvèl]] and [[ʾAssur|ʾAshshūř]] are the two powers that will one day break [[Yisraʾel|YisřāʾÉl]] and [[Yehudah|Yəhūdāh]].== The table of peoples names them here, at their founding, without a word against them. A **nāvīʾ** will remember it: *Mīkhāh* calls [[ʾAssur|ʾAshshūř]] “*the land of* Nimřod” (Micah 5:5 (5:6)).
 
 ## See also
 
@@ -52,3 +52,5 @@ What his **shém** touches: the **gibbořīm** and the **nəfīlīm** from befor
 ## Source
 
 5248 · נִמְרֹד
+
+Nature : personne

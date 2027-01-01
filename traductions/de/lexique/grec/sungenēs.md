@@ -22,7 +22,7 @@ Das Band garantiert nichts. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt, ein **nāv�
 
 ### Ein ganzes Volk
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] weitet das Wort auf ganz [[Yisraʾel|Yisřāʾél]] aus. Er selbst wäre gern vom Gesalbten getrennt, „*für meine Brüder, meine* sungenōn *nach dem* **bāsāř**“ (*Römer* 9:3). In den Grüßen desselben Briefes nennt er [[Herodion|Hērōdiōn]] und einige andere so (*Römer* 16:11). Vettern oder Leute aus seinem Volk? Das Wort lässt beides zu, und ein Wörterbuch entscheidet sich hier für die Zugehörigkeit zum selben Volk.
+[[Shaʾul-de-Tarsos|Shāʾūl]] weitet das Wort auf ganz [[Yisraʾel|YisřāʾÉl]] aus. Er selbst wäre gern vom Gesalbten getrennt, „*für meine Brüder, meine* sungenōn *nach dem* **bāsāř**“ (*Römer* 9:3). In den Grüßen desselben Briefes nennt er [[Herodion|Hērōdiōn]] und einige andere so (*Römer* 16:11). Vettern oder Leute aus seinem Volk? Das Wort lässt beides zu, und ein Wörterbuch entscheidet sich hier für die Zugehörigkeit zum selben Volk.
 
 ## Woher wir das wissen
 

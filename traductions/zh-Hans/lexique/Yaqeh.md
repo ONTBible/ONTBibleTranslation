@@ -30,3 +30,5 @@ Yāqèh（雅¯恺°）是 [[ʾAgur|ʾĀgūř]]（阿¯古¯尔）的父亲，*�
 ## Source
 
 3348 · יָקֶה
+
+Nature : personne

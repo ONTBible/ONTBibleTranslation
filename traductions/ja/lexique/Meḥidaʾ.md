@@ -25,3 +25,5 @@ Məḥīdāʾ（メ˘ʿヒーダーʾ）は、[[Netinim|nəthīnīm]]（ネ˘ス
 ## Source
 
 4240 · מְחִידָא
+
+Nature : personne

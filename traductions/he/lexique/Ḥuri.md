@@ -33,3 +33,5 @@
 ## Source
 
 2359 · חוּרִי
+
+Nature : personne

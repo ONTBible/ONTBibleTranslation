@@ -32,3 +32,5 @@
 ## Source
 
 326 · אֲחַשְׁתָּרִי
+
+Nature : personne · peuple

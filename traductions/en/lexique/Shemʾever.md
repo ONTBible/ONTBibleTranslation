@@ -40,3 +40,5 @@ The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ�
 8038 · שֶׁמְאֵבֶר
 
 This name is found in *Genesis* 14:2.
+
+Nature : personne

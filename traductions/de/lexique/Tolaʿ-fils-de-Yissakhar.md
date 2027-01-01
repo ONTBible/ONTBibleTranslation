@@ -20,7 +20,7 @@ Tōlāʿ ist der älteste Sohn von [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. 
 
 ==Zur Zeit von [[Dawid|Dāwid]] zählt man zweiundzwanzigtausendsechshundert Männer, die von Tōlāʿ abstammen.== Jahrhunderte trennen ihn von [[Dawid|Dāwid]]: Seine „Söhne“ sind hier alle, die sich auf ihn berufen.
 
-Ein anderer [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] aus demselben Stamm hat [[Yisraʾel|Yisřāʾél]] dreiundzwanzig Jahre lang geführt (*Richter* 10:1-2).
+Ein anderer [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] aus demselben Stamm hat [[Yisraʾel|YisřāʾÉl]] dreiundzwanzig Jahre lang geführt (*Richter* 10:1-2).
 
 ## Siehe auch
 
@@ -28,7 +28,7 @@ Das Haus: [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], der Vater.
 
 Die Brüder: [[Puwwah|Puwwāh]], [[Yashuv-fils-de-Yissakhar|Yāshūv]] und [[Shimron|Shimřōn]].
 
-Die Kinder: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]], [[Yivsam|Yivsām]] und [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Die Kinder: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]], [[Yivsam|Yivsām]] und [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## Derselbe Name
 
@@ -48,3 +48,5 @@ Eine weitere Person trägt ihn.
 — · תּוֹלָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 8439 gehört ihnen allen.
+
+Nature : personne

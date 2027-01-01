@@ -13,7 +13,7 @@
 
 ## 六番目の息子
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の息子たちの一覧は、名を三つずつ並べて進みます。ʿÈdèř（ʿエデㇽ）は、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）と[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）に続いて、二つ目の組を閉じます（*歴代誌上* 8:15）。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の息子たちの一覧は、名を三つずつ並べて進みます。ʿÈdèř（ʿエデㇽ）は、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）と[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）に続いて、二つ目の組を閉じます（*歴代誌上* 8:15）。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。
 
 同じ名の[[ʿEder-fils-de-Mushi|もう一人]]は、[[Lewi|Léwī]]（レ゚ーウィー）の部族の人です。[[Mushi|Mūshī]]（ムーシー）の三人の息子の一人で、その一族は聖所の用具を運びます（*歴代誌上* 23:23）。
 
@@ -21,7 +21,7 @@
 
 家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）。
 
-兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
+兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
 
 ## 同じ名の人
 
@@ -38,3 +38,5 @@
 ## Source
 
 5738 · עֶדֶר
+
+Nature : personne

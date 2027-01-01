@@ -37,10 +37,10 @@
 另有五个人也叫这个名字。
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Dāwid（达¯威德）的儿子]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəqamyāh（耶喀姆雅¯°）的儿子]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），YəqamYāh（耶喀姆雅¯°）的儿子]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的 kohén（科亥恩）]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəhōyāqīm（耶荷¯雅¯季¯姆）的文士]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Nəthanyāh（讷撒恩雅¯°）的父亲]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），NəthanYāh（讷撒恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -53,3 +53,5 @@
 — · אֱלִישָׁמָע
 
 叫这个名字的不止一个人；编号 476 是他们共用的。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Léwī envoyé par Yəhōshāfāt
+# ShəmaʿYāhū, Léwī envoyé par Yəhōshāfāt
 
 ## Prononciation
 
@@ -12,11 +12,11 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. *Yāhū* est une forme courte de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. *Yāhū* est une forme courte de **YHWH**.
 
 ## Enseigner de ville en ville
 
-[[Yehoshafat|Yəhōshāfāt]] est **mèlèkh** de [[Yehudah|Yəhūdāh]] depuis trois ans. Il envoie seize hommes enseigner dans ses villes : cinq **sāřīm**, ses chefs, puis neuf [[Lewi|Ləwiyyim]] et deux **kohănīm**, qui servent au sanctuaire. Shəmaʿyāhū est le premier des neuf [[Lewi|Ləwiyyim]] (*2 Chroniques* 17:8).
+[[Yehoshafat|Yəhōshāfāt]] est **mèlèkh** de [[Yehudah|Yəhūdāh]] depuis trois ans. Il envoie seize hommes enseigner dans ses villes : cinq **sāřīm**, ses chefs, puis neuf [[Lewi|Ləwiyyim]] et deux **kohănīm**, qui servent au sanctuaire. ShəmaʿYāhū est le premier des neuf [[Lewi|Ləwiyyim]] (*2 Chroniques* 17:8).
 
 Ils n'arrivent pas les mains vides. Ils ont avec eux « *le livre de la tōřāh de **YHWH*** » (*2 Chroniques* 17:9), son enseignement mis par écrit. Ils font le tour de toutes les villes, et ils enseignent le peuple.
 
@@ -24,10 +24,10 @@ Ils n'arrivent pas les mains vides. Ils ont avec eux « *le livre de la tōřā
 
 Quatre autres personnes le portent.
 
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributeur dans les villes des kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, frère de Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, père d'ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, père de Dəlāyāhū]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributeur dans les villes des kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, frère de KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, père d'ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, père de DəlāYāhū]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Quatre autres personnes le portent.
 — · שְׁמַעְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

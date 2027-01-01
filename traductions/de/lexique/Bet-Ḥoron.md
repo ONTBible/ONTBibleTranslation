@@ -21,11 +21,11 @@ Eine Frau hat sie gebaut, [[Sheʾerah|Shèʾĕřāh]], aus der Familie von [[ʾE
 
 ## Die Steine vom Himmel
 
-Fünf Könige belagern [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marschiert die ganze Nacht, überrascht sie und verfolgt sie auf dieser Straße. „*Als sie vor [[Yisraʾel|Yisřāʾél]] flohen, am Abstieg von Béth Ḥōřōn, warf **YHWH** große Steine vom Himmel auf sie*“ (*Josua* 10:11). Der Hagel tötet mehr von ihnen als das Schwert. An diesem Tag bittet er die Sonne, über [[Givʿon|Givʿōn]] stehen zu bleiben, und den Mond über dem Tal von [[ʾAyyalon|ʾAyyālōn]].
+Fünf Könige belagern [[Givʿon|Givʿōn]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marschiert die ganze Nacht, überrascht sie und verfolgt sie auf dieser Straße. „*Als sie vor [[Yisraʾel|YisřāʾÉl]] flohen, am Abstieg von Béth Ḥōřōn, warf **YHWH** große Steine vom Himmel auf sie*“ (*Josua* 10:11). Der Hagel tötet mehr von ihnen als das Schwert. An diesem Tag bittet er die Sonne, über [[Givʿon|Givʿōn]] stehen zu bleiben, und den Mond über dem Tal von [[ʾAyyalon|ʾAyyālōn]].
 
 ## Die Straße der Heere
 
-Andere ziehen später dort entlang. Eine Schar der [[Pelishtim|Pəlishtīm]] nimmt diesen Weg, um zu plündern (*1. Samuel* 13:18). [[Shelomoh|Shəlomoh]] befestigt die beiden Dörfer mit Mauern, Toren und Riegeln (*2. Chronik* 8:5). Später schickt [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] Soldaten nach Hause, die er bezahlt hatte. Wütend plündern sie die Städte bis nach Béth Ḥōřōn und töten dreitausend Menschen (*2. Chronik* 25:13).
+Andere ziehen später dort entlang. Eine Schar der [[Pelishtim|Pəlishtīm]] nimmt diesen Weg, um zu plündern (*1. Samuel* 13:18). [[Shelomoh|Shəlomoh]] befestigt die beiden Dörfer mit Mauern, Toren und Riegeln (*2. Chronik* 8:5). Später schickt [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] Soldaten nach Hause, die er bezahlt hatte. Wütend plündern sie die Städte bis nach Béth Ḥōřōn und töten dreitausend Menschen (*2. Chronik* 25:13).
 
 Eine Tonscherbe, beschrieben im 8. oder 7. Jahrhundert vor unserer Zeitrechnung, verzeichnet dreißig Schekel Gold aus [[ʾOfir|ʾŌfīř]] „für Béth Ḥōřōn“. Vielleicht ist dieser Ort hier gemeint.
 
@@ -43,3 +43,5 @@ Es sind zwei arabische Dörfer, Beit Ur el-Foqa, „das obere“, und Beit Ur et
 ## Source
 
 1032 · בֵּית חוֹרֹן
+
+Nature : lieu

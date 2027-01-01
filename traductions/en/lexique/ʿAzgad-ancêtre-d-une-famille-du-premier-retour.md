@@ -23,7 +23,7 @@ Part of the family had stayed in [[Bavel|Bāvèl]]. One hundred and ten men leav
 
 One other person bears it.
 
-- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, leader of the people under Nəḥèmyāh]]
+- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · עַזְגָּד
 
 Several people bear this name; the number 5803 belongs to all of them.
+
+Nature : personne

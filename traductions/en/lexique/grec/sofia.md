@@ -12,7 +12,7 @@ The carpenter who knows the whole of his trade has (*sofia* / σοφία). So do
 
 ### The **ḥokhmāh**
 
-Hebrew holds the two together. The Septuagint, the Greek translation of the Hebrew Bible, uses *sofia* consistently: in 116 of the 132 uses compared, the Hebrew has (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). [[Betsalʾel|Bətsalʾél]] is filled with **ḥokhmāh** to work gold, silver and bronze (*Exodus* 31:3).
+Hebrew holds the two together. The Septuagint, the Greek translation of the Hebrew Bible, uses *sofia* consistently: in 116 of the 132 uses compared, the Hebrew has (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). [[Betsalʾel|BətsalʾÉl]] is filled with **ḥokhmāh** to work gold, silver and bronze (*Exodus* 31:3).
 
 A scene in *Mark* also brings *sofia* and the trade together. In the synagogue, people listen to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and are astonished: “*what is the* sofia *given to this man?*” (*Mark* 6:2). The next question is: is this not the craftsman, the son of [[Miryam-mère-de-Yeshuaʿ|Miřyām]]?
 

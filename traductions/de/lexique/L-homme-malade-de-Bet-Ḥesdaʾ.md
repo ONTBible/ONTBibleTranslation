@@ -29,3 +29,5 @@ Der Mann geht weg und sagt den [[Ioudaioi|Yəhūdīm]], dass es [[Yeshuaʿ-de-Na
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

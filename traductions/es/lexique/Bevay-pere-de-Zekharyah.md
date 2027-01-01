@@ -1,4 +1,4 @@
-# Bévay, padre de Zəkhařyāh
+# Bévay, padre de ZəkhařYāh
 
 ## Pronunciación
 
@@ -12,20 +12,20 @@
 
 ## El mismo nombre que su familia
 
-«*De los hijos de Bévay: Zəkhařyāh, hijo de Bévay*» (*Esdras* 8:11). El nombre vuelve dos veces en la frase. La primera vez, es [[Bevay-ancêtre-d-une-famille-du-premier-retour|el antepasado]] de toda la familia. La segunda, es el padre del jefe, [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+«*De los hijos de Bévay: ZəkhařYāh, hijo de Bévay*» (*Esdras* 8:11). El nombre vuelve dos veces en la frase. La primera vez, es [[Bevay-ancêtre-d-une-famille-du-premier-retour|el antepasado]] de toda la familia. La segunda, es el padre del jefe, [[Zekharyah-fils-de-Bevay|ZəkhařYāh]].
 
 El padre llevaba quizá el nombre del antepasado. O bien «hijo de Bévay» significa dos veces lo mismo: descendiente de Bévay. El texto no decide.
 
 ## Ver también
 
-Su hijo: [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+Su hijo: [[Zekharyah-fils-de-Bevay|ZəkhařYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, antepasado de una familia del primer regreso]]
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · בֵּבַי
 
 Varias personas llevan este nombre; el número 893 es el de todas ellas.
+
+Nature : personne

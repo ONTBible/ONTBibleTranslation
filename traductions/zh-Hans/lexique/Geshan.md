@@ -33,3 +33,5 @@
 ## Source
 
 1529 · גֵּישָׁן
+
+Nature : personne

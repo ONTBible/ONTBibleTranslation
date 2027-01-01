@@ -14,7 +14,7 @@ Die ganze Traube, so wie man sie vom Weinstock schneidet: (*botrus* / βότρυ
 
 Ein **malʾākh** ruft dem zu, der die Sichel hält: „*Ernte die* botruas *vom Weinstock der* **ʾèřèts**, *denn seine Beeren sind reif*“ (*Offenbarung* 14:18).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 7 von 12 Stellen (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς) wieder, „Traube“. Eine Traube, die die Gesandten von [[Yisraʾel|Yisřāʾél]] abgeschnitten hatten, wurde zu zweit an einer Stange getragen (*Numeri* 13:23).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 7 von 12 Stellen (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς) wieder, „Traube“. Eine Traube, die die Gesandten von [[Yisraʾel|YisřāʾÉl]] abgeschnitten hatten, wurde zu zweit an einer Stange getragen (*Numeri* 13:23).
 
 ## Woher wir das wissen
 

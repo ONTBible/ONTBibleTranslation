@@ -13,7 +13,7 @@
 
 The horn of the ox, to begin with. (*Keras* / κέρας) also names what is made from it: the drinking horn, the horn that is blown. It is also an image of strength.
 
-Hebrew does the same. In the Septuagint, the Greek translation of the Hebrew Bible, 51 uses out of 57 stand for (*qèřèn* / קֶרֶן | *keras* / κέρας), the horn. A psalm calls **YHWH** “*the horn of my deliverance*” (*Psalms* 18:3 (18:2)). This is the language spoken by [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: **ʾĔlohīm** “*has raised up for us a* keras *of deliverance in the house of* [[Dawid|Dāwid]]” (*Luke* 1:69).
+Hebrew does the same. In the Septuagint, the Greek translation of the Hebrew Bible, 51 uses out of 57 stand for (*qèřèn* / קֶרֶן | *keras* / κέρας), the horn. A psalm calls **YHWH** “*the horn of my deliverance*” (*Psalms* 18:3 (18:2)). This is the language spoken by [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: **ʾĔlohīm** “*has raised up for us a* keras *of deliverance in the house of* [[Dawid|Dāwid]]” (*Luke* 1:69).
 
 ### The horns of Revelation
 
@@ -23,7 +23,7 @@ The lamb has seven (*Revelation* 5:6). Another beast has two, “*like a lamb*�
 
 ### At the corners of the altar
 
-The altar of the *Tōřāh* has four horns, one at each corner (*Exodus* 27:2). The prince [[ʾAdoniyyah|ʾĂdoniyyāhū]], who is afraid of the king, goes and takes hold of them (*1 Kings* 1:50). In Revelation, a voice comes from the *kerata* of the golden altar (*Revelation* 9:13).
+The altar of the *Tōřāh* has four horns, one at each corner (*Exodus* 27:2). The prince [[ʾAdoniyyah|ʾĂdoniYYāhū]], who is afraid of the king, goes and takes hold of them (*1 Kings* 1:50). In Revelation, a voice comes from the *kerata* of the golden altar (*Revelation* 9:13).
 
 ## How we know this
 

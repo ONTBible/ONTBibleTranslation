@@ -1,4 +1,4 @@
-# ʾĂvīmāʾél
+# ʾĂvīmāʾÉl
 
 ## Prononciation
 
@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʾĂvīmāʾél* / אֲבִימָאֵל). C'est une petite phrase, et on peut l'ouvrir. *ʾĂvī*, le père. **ʾÉl**, tout au bout. Au milieu, une syllabe, *mā*, comme on en trouve dans les noms du midi de l'Arabie. ==« **ʾÉl** est un père. »==
+(*ʾĂvīmāʾÉl* / אֲבִימָאֵל). C'est une petite phrase, et on peut l'ouvrir. *ʾĂvī*, le père. **ʾÉl**, tout au bout. Au milieu, une syllabe, *mā*, comme on en trouve dans les noms du midi de l'Arabie. ==« **ʾÉl** est un père. »==
 
 La même phrase existe, avec un autre dieu. Une inscription de Saba porte le nom *Abmi-ʿAthtar* : « ʿAthtar est un père ». ==Le nom est donc bien de là-bas.== Il n'a pas été inventé par un scribe hébreu.
 
@@ -36,3 +36,5 @@ Le nom qu'il porte : **ʾÉl**.
 ## Source
 
 39 · אֲבִימָאֵל
+
+Nature : personne

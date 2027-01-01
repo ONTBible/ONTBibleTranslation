@@ -20,7 +20,7 @@
 
 家人：父亲 [[Yedutun|Yədūthūn]]（耶杜¯素¯恩）。
 
-兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]（玛特提思雅¯胡¯）、[[Gedalyahu-fils-de-Yedutun|Gədalyāhū]]（葛达勒雅¯胡¯）、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）和 [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]（海˘沙弗雅¯胡¯）。
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）、[[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]]（玛特提思雅¯胡¯）、[[Gedalyahu-fils-de-Yedutun|GədalYāhū]]（葛达勒雅¯胡¯）、[[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）和 [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]]（海˘沙弗雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 6874 · צְרִי
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## The word that comes back everywhere
 
-*ʿÉzèř*, “help”, “aid”: the whole chapter is built on this word. Those who come to [[Tsiqlag|Tsīqəlag]] “*help in battle*” (*1 Chronicles* 12:1). Their leader is called [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], “my brother is help”. [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] carries the same verb. And soon, a man will say to [[Dawid|Dāwid]]: “*your God helps you*” (*1 Chronicles* 12:19 (12:18)).
+*ʿÉzèř*, “help”, “aid”: the whole chapter is built on this word. Those who come to [[Tsiqlag|Tsīqəlag]] “*help in battle*” (*1 Chronicles* 12:1). Their leader is called [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], “my brother is help”. [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl]] carries the same verb. And soon, a man will say to [[Dawid|Dāwid]]: “*your God helps you*” (*1 Chronicles* 12:19 (12:18)).
 
 Yōʿèzèř is one of the five [[Qoraḥ|Qořḥīm]] in the troop (*1 Chronicles* 12:7 (12:6)). His name says where help comes from.
 
@@ -25,3 +25,5 @@ Yōʿèzèř is one of the five [[Qoraḥ|Qořḥīm]] in the troop (*1 Chronicl
 ## Source
 
 3134 · יוֹעֶזֶר
+
+Nature : personne

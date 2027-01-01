@@ -20,7 +20,7 @@ Lo que está puesto puede también resistir: «*Nadie puede poner otro cimiento 
 
 ### Alguien en su puesto
 
-El verbo se dice, en fin, de una persona colocada ahí para una tarea. [[Shaʾul-de-Tarsos|Shāʾūl]] está en la cárcel y escribe: «keimai *para la defensa de la buena noticia*» (*Filipenses* 1:16). Y [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] dice del niño que «keitai *para la caída y el levantamiento de muchos en* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:34).
+El verbo se dice, en fin, de una persona colocada ahí para una tarea. [[Shaʾul-de-Tarsos|Shāʾūl]] está en la cárcel y escribe: «keimai *para la defensa de la buena noticia*» (*Filipenses* 1:16). Y [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] dice del niño que «keitai *para la caída y el levantamiento de muchos en* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:34).
 
 ## Cómo lo sabemos
 

@@ -22,7 +22,7 @@ Si on les lit à leur place, [[Givʿon|Givʿōn]] à l'orient et ʾAyyālōn à 
 
 La vallée reste disputée. Les [[ʾĔmořī]] s'obstinent à y demeurer, jusqu'à ce que la maison de [[Yosef-fils-de-Yaʿaqov|Yōséf]] les soumette au travail forcé (*Juges* 1:35). Le partage la donne à [[Dan|Dān]] (*Josué* 19:42), puis aux *ləwiyyīm* (*Josué* 21:24).
 
-Le jour de [[Mikhmas|Mikhmās]], celui où [[Yehonatan|Yəhōnāthān]] a gravi le rocher, [[Yisraʾel|Yisřāʾél]] frappe les [[Pelishtim|Pəlishtīm]] « *depuis [[Mikhmas|Mikhmās]] jusqu'à ʾAyyālōn* », et le peuple est ==à bout de forces== : il se jette sur le butin et mange la viande avec le sang (*1 Samuel* 14:31-32). Plus tard, [[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:10), et les [[Pelishtim|Pəlishtīm]] la reprennent au temps d'[[ʾĀḥāz]] (*2 Chroniques* 28:18). Celui qui tient ʾAyyālōn tient la route.
+Le jour de [[Mikhmas|Mikhmās]], celui où [[Yehonatan|Yəhōnāthān]] a gravi le rocher, [[Yisraʾel|YisřāʾÉl]] frappe les [[Pelishtim|Pəlishtīm]] « *depuis [[Mikhmas|Mikhmās]] jusqu'à ʾAyyālōn* », et le peuple est ==à bout de forces== : il se jette sur le butin et mange la viande avec le sang (*1 Samuel* 14:31-32). Plus tard, [[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:10), et les [[Pelishtim|Pəlishtīm]] la reprennent au temps d'[[ʾĀḥāz]] (*2 Chroniques* 28:18). Celui qui tient ʾAyyālōn tient la route.
 
 Un autre ʾAyyālōn, au pays de [[Zevulun|Zəvūlun]], est le lieu où l'on enterre [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], le **shofét** (*Juges* 12:12).
 
@@ -43,3 +43,5 @@ Ayalon
 ## Source
 
 357 · אַיָּלוֹן
+
+Nature : lieu

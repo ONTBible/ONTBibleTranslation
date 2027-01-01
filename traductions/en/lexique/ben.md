@@ -73,7 +73,7 @@ People have compared it with the verb *bānāh*, to build: the son would be the 
 
 ## Formes
 
-ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
+ben · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
 
 ## Source
 

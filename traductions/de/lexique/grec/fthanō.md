@@ -12,7 +12,7 @@ Zwei Menschen gehen zum selben Ort, und einer ist vor dem anderen da. Das meint 
 
 Im Neuen Testament gibt es beides. [[Shaʾul-de-Tarsos|Shāʾūl]] beruhigt die Thessalonicher wegen ihrer Toten: „*Wir, die Lebenden, die bis zur Ankunft des Herrn übrig bleiben, wir* fthasōmen *denen nicht, die eingeschlafen sind*“ (*1. Thessalonicher* 4:15).
 
-Anderswo geht es ums Erreichen. [[Yisraʾel|Yisřāʾél]] jagte einer *Tōřāh* der **tsədāqāh** nach und „*ist nicht bis zur* Tōřāh *gelangt*“ (*Römer* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen ist mit der guten Nachricht bis zu den Korinthern gelangt (*2. Korinther* 10:14).
+Anderswo geht es ums Erreichen. [[Yisraʾel|YisřāʾÉl]] jagte einer *Tōřāh* der **tsədāqāh** nach und „*ist nicht bis zur* Tōřāh *gelangt*“ (*Römer* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen ist mit der guten Nachricht bis zu den Korinthern gelangt (*2. Korinther* 10:14).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verwendet es für die Königsherrschaft. „*Wenn ich durch die* **Řūaḥ** *von* **ʾĔlohīm** *die* daimonia *austreibe, dann* efthasen *die Königsherrschaft von* **ʾĔlohīm** *zu euch*“ (*Matthäus* 12:28). Das Verb steht in der Vergangenheit: Es ist geschehen.
 

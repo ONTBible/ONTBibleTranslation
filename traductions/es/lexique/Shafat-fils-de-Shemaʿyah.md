@@ -1,4 +1,4 @@
-# Shāfāt, hijo de Shəmaʿyāh
+# Shāfāt, hijo de ShəmaʿYāh
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## Cinco nombres para seis
 
-Shāfāt cierra la lista de los hijos de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], en la casa de [[Dawid|Dāwid]]. Justo después de él, el versículo hace la cuenta: «*seis*» (*1 Crónicas* 3:22). Pero si se vuelve a contar, se encuentran cinco nombres: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] y Shāfāt. Quizá se perdió un nombre al copiar. O bien el número cuenta también a su padre, [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]. El más conocido de los Shāfāt es [[Shafat-pere-d-ʾElishaʿ|el padre]] del **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1 Reyes* 19:16).
+Shāfāt cierra la lista de los hijos de [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], en la casa de [[Dawid|Dāwid]]. Justo después de él, el versículo hace la cuenta: «*seis*» (*1 Crónicas* 3:22). Pero si se vuelve a contar, se encuentran cinco nombres: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] y Shāfāt. Quizá se perdió un nombre al copiar. O bien el número cuenta también a su padre, [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]. El más conocido de los Shāfāt es [[Shafat-pere-d-ʾElishaʿ|el padre]] del **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1 Reyes* 19:16).
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], su padre.
 
-Sus hermanos: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] y [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+Sus hermanos: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] y [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]].
 
 ## El mismo nombre
 
@@ -41,3 +41,5 @@ Otras cuatro personas lo llevan.
 — · שָׁפָט
 
 Varias personas llevan este nombre; el número 8202 es el de todas ellas.
+
+Nature : personne

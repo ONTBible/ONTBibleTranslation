@@ -20,8 +20,8 @@
 Wenn ein **mèlèkh** stirbt, sagt das Buch oft, wo man den Rest seiner Geschichte lesen kann. Dreimal verweist es auf ʿIddō:
 
 - für das Ende von [[Shelomoh|Shəlomoh]] auf seine Visionen „*über [[Yarovʿam|Yāřovʿām]], Sohn von [[Nevat|Nəvāt]]*“ (*2. Chronik* 9:29);
-- für [[Reḥavʿam|Řəḥavʿām]] auf eine Schrift, in der er zusammen mit dem **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] genannt wird (*2. Chronik* 12:15);
-- für [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] auf seinen *midřāsh*, eine Erzählung, die sucht und erklärt (*2. Chronik* 13:22).
+- für [[Reḥavʿam|Řəḥavʿām]] auf eine Schrift, in der er zusammen mit dem **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]] genannt wird (*2. Chronik* 12:15);
+- für [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] auf seinen *midřāsh*, eine Erzählung, die sucht und erklärt (*2. Chronik* 13:22).
 
 Keiner dieser Texte ist zu uns gelangt.
 
@@ -47,3 +47,5 @@ Eine weitere Person trägt ihn.
 — · עִדּוֹ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5714 gehört ihnen allen.
+
+Nature : personne

@@ -20,7 +20,7 @@ And the name does shift from one book to another: Bəʿon (*Numbers* 32:3), Bét
 
 ## The stone of Méshaʿ
 
-In the 9th century BCE, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** of [[Moʾav|Mōʾāv]], takes the plateau back. He has his works engraved on a stone, and ==the city is named there among those he built==. Much later, when [[Yeḥezqeʾl|Yəḥèzqéʾl]] and [[Yirmeyahu|Yiřməyāhū]] speak of it, it still belongs to [[Moʾav|Mōʾāv]]. [[Yeḥezqeʾl|Yəḥèzqéʾl]] counts it in “*the splendour of the land*” (*Ezekiel* 25:9).
+In the 9th century BCE, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** of [[Moʾav|Mōʾāv]], takes the plateau back. He has his works engraved on a stone, and ==the city is named there among those he built==. Much later, when [[Yeḥezqeʾl|YəḥèzqÉʾl]] and [[Yirmeyahu|YiřməYāhū]] speak of it, it still belongs to [[Moʾav|Mōʾāv]]. [[Yeḥezqeʾl|YəḥèzqÉʾl]] counts it in “*the splendour of the land*” (*Ezekiel* 25:9).
 
 ## Where it is found
 
@@ -36,3 +36,5 @@ It is recognized in the ruins of Maʿin, about six kilometres southwest of Madab
 ## Source
 
 1186 · בַּעַל מְעוֹן
+
+Nature : lieu

@@ -35,7 +35,7 @@ The story does not tell of her death. It speaks of it only once, in the mouth of
 
 ==The one he had not chosen rests beside him.== [[Řāḥél]] stayed by the side of the road.
 
-From her come [[Lewi-fils-de-Yaʿaqov|Léwī]], from whom the **kohănīm** will come, and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], from whom the kings will come. The elders of [[Beit-Leḥem|Béth Lèḥèm]] name her with her sister: “[[Raḥel|Řāḥél]] *and Léʾāh, who both built the house of [[Yisřāʾél]]*” (*Ruth* 4:11).
+From her come [[Lewi-fils-de-Yaʿaqov|Léwī]], from whom the **kohănīm** will come, and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], from whom the kings will come. The elders of [[Beit-Leḥem|Béth Lèḥèm]] name her with her sister: “[[Raḥel|Řāḥél]] *and Léʾāh, who both built the house of [[YisřāʾÉl]]*” (*Ruth* 4:11).
 
 ## See also
 
@@ -51,3 +51,5 @@ Her sons: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Lewi-fils-de-Yaʿaqov|L�
 ## Source
 
 3812 · לֵאָה
+
+Nature : personne

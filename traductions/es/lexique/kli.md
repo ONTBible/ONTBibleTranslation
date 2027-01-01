@@ -8,7 +8,7 @@
 
 ## El alfarero y la pieza que salió mal
 
-Entra en el taller de un alfarero. [[Yirmeyahu|Yiřməyāhū]] acaba de bajar, y mira girar las dos piedras.
+Entra en el taller de un alfarero. [[Yirmeyahu|YiřməYāhū]] acaba de bajar, y mira girar las dos piedras.
 
 > «*Y el* **kəlī** *que hacía con la arcilla se le echó a perder en la mano al alfarero. Y volvió a empezar, e hizo con ella otro* **kəlī**, *como al alfarero le pareció bien hacerlo.*» (Jeremías 18:4)
 

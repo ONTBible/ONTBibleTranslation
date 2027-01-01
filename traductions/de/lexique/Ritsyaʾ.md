@@ -20,7 +20,7 @@
 
 Das Haus: [[ʿUllaʾ|ʿUllāʾ]], der Vater, vielleicht [[Shuʿal|Shūʿāl]].
 
-Die Brüder: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] und [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]].
+Die Brüder: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] und [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] und [[Ḥanniʾel-fils-de-S
 ## Source
 
 7525 · רִצְיָא
+
+Nature : personne

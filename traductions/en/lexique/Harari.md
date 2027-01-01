@@ -32,3 +32,5 @@ The **mèlèkh** they serve: [[Dawid|Dāwid]]. A byname that looks like it: [[�
 ## Source
 
 2043 · הֲרָרִי
+
+Nature : peuple

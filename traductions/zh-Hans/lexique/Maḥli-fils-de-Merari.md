@@ -26,13 +26,13 @@ Maḥlī（玛合利¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的�
 
 又过了几百年。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）带一群人从 [[Bavel|Bāvèl]]（巴¯苇勒）回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。他在 [[ʾAhawaʾ|ʾAhăwāʾ]]（阿哈˘娃¯′）河边扎营，清点人数，发现没有一个 [[Lewi|Léwī]]（莱威¯）支派的人可以在 **ʾĔlohīm**（艾˘罗熙¯姆）的家里供职。
 
-他派人去找。人们给他带来“*一个明白人，出自 Maḥlī（玛合利¯）的子孙*”：[[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°），还有他的儿子和弟兄，一共十八人（*以斯拉记* 8:18）。==流放归来以后，Maḥlī（玛合利¯）的名字仍然用来说明一个人出自哪里。==
+他派人去找。人们给他带来“*一个明白人，出自 Maḥlī（玛合利¯）的子孙*”：[[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]（谢嘞伏雅¯°），还有他的儿子和弟兄，一共十八人（*以斯拉记* 8:18）。==流放归来以后，Maḥlī（玛合利¯）的名字仍然用来说明一个人出自哪里。==
 
 ## 另见
 
 家人：父亲 [[Merari|Məřāřī]]（默喇¯哩¯）。
 
-兄弟：[[Mushi|Mūshī]]（穆¯席¯）和 [[Yaʿaziyyahu|Yaʿăziyyāhū]]（雅亚˘济伊雅¯胡¯）。
+兄弟：[[Mushi|Mūshī]]（穆¯席¯）和 [[Yaʿaziyyahu|YaʿăziYYāhū]]（雅亚˘济伊雅¯胡¯）。
 
 儿女：[[Livni-fils-de-Maḥli|Livnī]]（利弗尼¯）、[[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）和 [[Qish-fils-de-Maḥli|Qīsh]]（季¯什）。
 
@@ -54,3 +54,5 @@ Maḥlī（玛合利¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的�
 — · מַחְלִי
 
 叫这个名字的不止一个人；编号 4249 是他们共用的。
+
+Nature : personne

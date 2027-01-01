@@ -13,15 +13,15 @@
 
 ## Two men from there
 
-The first is called [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]. He is in charge of the donkeys of [[Dawid|Dāwid]] (*1 Chronicles* 27:30).
+The first is called [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]. He is in charge of the donkeys of [[Dawid|Dāwid]] (*1 Chronicles* 27:30).
 
-The second lives centuries later. [[Yadon|Yādōn]] repairs the wall of [[Yerushalayim|Yəřūshālayim]], beside [[Melatyah|Məlatyāh]] and men from [[Givʿon|Givʿōn]] and [[Mitspah|Mitspāh]] (*Nehemiah* 3:7).
+The second lives centuries later. [[Yadon|Yādōn]] repairs the wall of [[Yerushalayim|Yəřūshālayim]], beside [[Melatyah|MəlatYāh]] and men from [[Givʿon|Givʿōn]] and [[Mitspah|Mitspāh]] (*Nehemiah* 3:7).
 
 These two towns are close to each other, in the land of [[Binyamin|Binyāmin]]. Méřonoth was perhaps not far away. Its location has not been found.
 
 ## See also
 
-Its two men: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] and [[Yadon|Yādōn]].
+Its two men: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]] and [[Yadon|Yādōn]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Its two men: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] and [
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

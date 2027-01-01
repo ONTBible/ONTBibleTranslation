@@ -11,7 +11,7 @@
 
 A group is being counted, and someone is in it. (*katarithmeō* / καταριθμέω) comes from *arithmos*, number: it is to count among, to enter in the number of.
 
-[[Kefaʾ|Kéfāʾ]] says it of [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who guided the men who came to arrest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*he was* katērithmēmenos *among us, and he had received his share in this service*” (*Acts of the Apostles* 1:17). A few verses later, [[Mattityah-choisi-par-le-sort|Mattithyāh]] is chosen by lot and counted with the eleven; there the Greek takes a different verb (*Acts of the Apostles* 1:26).
+[[Kefaʾ|Kéfāʾ]] says it of [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who guided the men who came to arrest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*he was* katērithmēmenos *among us, and he had received his share in this service*” (*Acts of the Apostles* 1:17). A few verses later, [[Mattityah-choisi-par-le-sort|MattithYāh]] is chosen by lot and counted with the eleven; there the Greek takes a different verb (*Acts of the Apostles* 1:26).
 
 ## How we know this
 

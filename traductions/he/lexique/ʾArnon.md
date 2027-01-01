@@ -46,3 +46,5 @@
 ## Source
 
 769 · אַרְנוֹן
+
+Nature : lieu

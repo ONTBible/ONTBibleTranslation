@@ -13,7 +13,7 @@
 
 ## In the noise of the feast
 
-Yōshāfāt is a **kohén**: he serves in the sanctuary. On the day [[Dawid|Dāwid]] has the ark of **ʾĔlohīm** brought up, he is the second of the seven trumpets, between [[Shevanyahu|Shəvanyāhū]] and [[Netanʾel-kohen-à-la-trompette|Nəthanʾél]] (*1 Chronicles* 15:24). He is not alone in making noise. There are also the shouts of the people, the horn, the cymbals, the harps and the lyres (*1 Chronicles* 15:28). It is the only day of his life that we know.
+Yōshāfāt is a **kohén**: he serves in the sanctuary. On the day [[Dawid|Dāwid]] has the ark of **ʾĔlohīm** brought up, he is the second of the seven trumpets, between [[Shevanyahu|ShəvanYāhū]] and [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl]] (*1 Chronicles* 15:24). He is not alone in making noise. There are also the shouts of the people, the horn, the cymbals, the harps and the lyres (*1 Chronicles* 15:28). It is the only day of his life that we know.
 
 ## The same name
 
@@ -32,3 +32,5 @@ One other person bears it.
 — · יוֹשָׁפָט
 
 Several people bear this name; the number 3146 belongs to all of them.
+
+Nature : personne

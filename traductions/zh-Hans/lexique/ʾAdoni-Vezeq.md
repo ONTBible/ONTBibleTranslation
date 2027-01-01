@@ -34,3 +34,5 @@
 ## Source
 
 137 · אֲדֹנִי־בֶזֶק
+
+Nature : personne

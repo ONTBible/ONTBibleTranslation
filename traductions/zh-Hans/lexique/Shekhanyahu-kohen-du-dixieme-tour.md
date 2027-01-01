@@ -1,4 +1,4 @@
-# Shəkhanyāhū（舍桦恩雅¯胡¯），第十班的 kohén（科亥恩）
+# ShəkhanYāhū（舍桦恩雅¯胡¯），第十班的 kohén（科亥恩）
 
 ## 读音
 
@@ -13,17 +13,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəkhanyāhū* / שְׁכַנְיָהוּ）（舍桦恩雅¯胡¯）的意思是“**YHWH** 立定了自己的居所”。名字的结尾是 Yāhū，**YHWH** 的简短形式。
+（*ShəkhanYāhū* / שְׁכַנְיָהוּ）（舍桦恩雅¯胡¯）的意思是“**YHWH** 立定了自己的居所”。名字的结尾是 Yāhū，**YHWH** 的简短形式。
 
 ## 第十个班次
 
-二十四个 **kohănīm**（科哈˘尼¯姆）家族抽签排定。[[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]]（叶舒¯娅鄂）是第九个班次，Shəkhanyāhū（舍桦恩雅¯胡¯）是第十个（*历代志上* 24:11）。他的名字和当时的情形很相配。[[Dawid|Dāwid]]（达¯威德）正在筹备 **YHWH** 将要居住的殿，这些家族以后要轮流在那里供职。后来从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的 **kohănīm**（科哈˘尼¯姆）首领里，提到一个 Shəkhanyāh（舍桦恩雅¯°；*尼希米记* 12:3）。他也许出自同一家。
+二十四个 **kohănīm**（科哈˘尼¯姆）家族抽签排定。[[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]]（叶舒¯娅鄂）是第九个班次，ShəkhanYāhū（舍桦恩雅¯胡¯）是第十个（*历代志上* 24:11）。他的名字和当时的情形很相配。[[Dawid|Dāwid]]（达¯威德）正在筹备 **YHWH** 将要居住的殿，这些家族以后要轮流在那里供职。后来从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的 **kohănīm**（科哈˘尼¯姆）首领里，提到一个 ShəkhanYāh（舍桦恩雅¯°；*尼希米记* 12:3）。他也许出自同一家。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Shekhanyahu-distributeur-dans-les-villes-des-kohanim|Shəkhanyāhū（舍桦恩雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Shekhanyahu-distributeur-dans-les-villes-des-kohanim|ShəkhanYāhū（舍桦恩雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · שְׁכַנְיָהוּ
 
 叫这个名字的不止一个人；编号 7935 是他们共用的。
+
+Nature : personne

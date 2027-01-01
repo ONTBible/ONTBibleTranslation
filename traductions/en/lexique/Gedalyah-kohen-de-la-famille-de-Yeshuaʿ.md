@@ -1,4 +1,4 @@
-# Gədalyāh, kohén of the family of Yéshūaʿ
+# GədalYāh, kohén of the family of Yéshūaʿ
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה) means “Yāh is great”. Yāh is a short form of **YHWH**.
+(*GədalYāh* / גְּדַלְיָה) means “Yāh is great”. Yāh is a short form of **YHWH**.
 
 ## The fourth of the house
 
-Gədalyāh is a **kohén** of the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], in the family of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. He has married a foreign woman. The inquiry finds four men in this house, and he is named last, after [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Ezra* 10:18).
+GədalYāh is a **kohén** of the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], in the family of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. He has married a foreign woman. The inquiry finds four men in this house, and he is named last, after [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Ezra* 10:18).
 
-They promise to send their wives away and give a ram from their flock. Another [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāh]], much better known, had governed the land just after the fall of [[Yerushalayim|Yəřūshālayim]], and was assassinated (*2 Kings* 25:22-25).
+They promise to send their wives away and give a ram from their flock. Another [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāh]], much better known, had governed the land just after the fall of [[Yerushalayim|Yəřūshālayim]], and was assassinated (*2 Kings* 25:22-25).
 
 ## The same name
 
 One other person bears it.
 
-- [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh, son of ʾĂmařyāh]]
+- [[Gedalyah-fils-d-ʾAmaryah|GədalYāh, son of ʾĂmařYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · גְּדַלְיָה
 
 Several people bear this name; the number 1436 belongs to all of them.
+
+Nature : personne

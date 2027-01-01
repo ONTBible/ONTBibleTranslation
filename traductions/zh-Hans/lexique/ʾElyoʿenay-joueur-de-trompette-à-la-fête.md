@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人
+# ʾÈlYōʿénay（艾勒约¯蔼纳伊），庆典上的吹号人
 
 ## 读音
 
@@ -9,21 +9,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）的意思是“我的眼睛望着 **YHWH**”。一个名字，就是一整句话。
+（*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי）（艾勒约¯蔼纳伊）的意思是“我的眼睛望着 **YHWH**”。一个名字，就是一整句话。
 
 ## 在上帝的家里吹号
 
-吹号是 **kohănīm**（科哈˘尼¯姆）的事：*tōřāh*（托¯喇¯°）把号交给了他们（*民数记* 10:8）。庆祝城墙的那一天，有七个人吹号，ʾÈlyōʿénay（艾勒约¯蔼纳伊）是第五个，在 [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]]（米¯桦¯雅¯°）和 [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]]（泽桦尔雅¯°）之间（*尼希米记* 12:41）。在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，有一位[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|同名的 kohén（科亥恩）]] 娶过外族女人（*以斯拉记* 10:22）。是不是他，我们不知道。
+吹号是 **kohănīm**（科哈˘尼¯姆）的事：*tōřāh*（托¯喇¯°）把号交给了他们（*民数记* 10:8）。庆祝城墙的那一天，有七个人吹号，ʾÈlYōʿénay（艾勒约¯蔼纳伊）是第五个，在 [[Mikhayah-joueur-de-trompette-à-la-fête|MīkhāYāh]]（米¯桦¯雅¯°）和 [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh]]（泽桦尔雅¯°）之间（*尼希米记* 12:41）。在 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）的时代，有一位[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|同名的 kohén（科亥恩）]] 娶过外族女人（*以斯拉记* 10:22）。是不是他，我们不知道。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlyōʿénay（艾勒约¯蔼纳伊）]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Nəʿařyāh（讷亚尔雅¯°）的儿子]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlYōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʾÈlYōʿénay（艾勒约¯蔼纳伊）]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay（艾勒约¯蔼纳伊），Bèkhèř（别淮尔）的儿子]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay（艾勒约¯蔼纳伊），NəʿařYāh（讷亚尔雅¯°）的儿子]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay（艾勒约¯蔼纳伊），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · אֶלְיוֹעֵינַי
 
 叫这个名字的不止一个人；编号 454 是他们共用的。
+
+Nature : personne

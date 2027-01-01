@@ -14,7 +14,7 @@
 
 ## The town of the king's mother
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] becomes king at the age of eight. The text gives his mother's name at once, and where she is from: “[[Yedidah|Yədīdāh]], *daughter of* [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], *from Botsqath*” (*2 Kings* 22:1). ==Without her, the town would be only a name in a list.==
+[[Yoʾshiyyahu|YoʾshiYYāhū]] becomes king at the age of eight. The text gives his mother's name at once, and where she is from: “[[Yedidah|Yədīdāh]], *daughter of* [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], *from Botsqath*” (*2 Kings* 22:1). ==Without her, the town would be only a name in a list.==
 
 It is in the low hills of [[Yehudah|Yəhūdāh]], on the side of the [[Pelishtim|Pəlishtīm]]. The list of towns places it between [[Lakhish|Lākhīsh]] and [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Joshua* 15:39).
 
@@ -22,7 +22,7 @@ It has not been found.
 
 ## See also
 
-Its people: [[Yedidah|Yədīdāh]] and her father [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]]. The child king: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Its people: [[Yedidah|Yədīdāh]] and her father [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]]. The child king: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Its people: [[Yedidah|Yədīdāh]] and her father [[ʿAdayah-pere-de-Yedidah|ʿ�
 ## Source
 
 1218 · בָּצְקַת
+
+Nature : lieu

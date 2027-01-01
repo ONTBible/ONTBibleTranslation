@@ -19,7 +19,7 @@ Older English Bibles often say “judgment” here, and newer ones often say “
 
 There is a better way in. We say that someone has good judgment: she looks carefully, and she sees what is what. **Mishpāt** begins there, and it does not stay in her head. ==It is given==, in one particular matter, by someone who has looked. When it is over, a person walks home with her case settled.
 
-Two women are fighting over a child before King [[Shelomoh|Shəlomoh]]. He listens, he tests them, he says: “*give her the living child, she is his mother*”. And the story ends: “*all [[Yisraʾel|Yisřāʾél]] heard the **mishpāt** that the king had given*” (*1 Kings* 3:27-28). That one sentence is the **mishpāt**.
+Two women are fighting over a child before King [[Shelomoh|Shəlomoh]]. He listens, he tests them, he says: “*give her the living child, she is his mother*”. And the story ends: “*all [[Yisraʾel|YisřāʾÉl]] heard the **mishpāt** that the king had given*” (*1 Kings* 3:27-28). That one sentence is the **mishpāt**.
 
 From there the word spreads, and it helps to know this as you read:
 

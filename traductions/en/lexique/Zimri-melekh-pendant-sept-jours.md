@@ -13,7 +13,7 @@
 
 ## He kills his master
 
-Zimřī is a **sař**, a commander: he leads half of the chariots of [[Yisraʾel|Yisřāʾél]]. One day, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], his **mèlèkh**, is getting drunk at the house of [[ʾArtsaʾ|ʾAřtsāʾ]], in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī comes in and kills him (*1 Kings* 16:10).
+Zimřī is a **sař**, a commander: he leads half of the chariots of [[Yisraʾel|YisřāʾÉl]]. One day, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], his **mèlèkh**, is getting drunk at the house of [[ʾArtsaʾ|ʾAřtsāʾ]], in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī comes in and kills him (*1 Kings* 16:10).
 
 As soon as he sits on the throne, he puts to death the whole house of [[Baʿshaʾ|Baʿshāʾ]], [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]'s father, sparing neither relatives nor friends.
 
@@ -25,7 +25,7 @@ Zimřī sees that the city is taken. He withdraws into the fortified part of the
 
 ## His name becomes an insult
 
-Some forty years later, another officer, [[Yehuʾ|Yéhūʾ]], has just killed his **mèlèkh**. He enters [[Yizreʿeʾl|Yizřəʿèʾl]]. From her window, the old queen [[ʾIzevel|ʾĪzèvèl]], her eyes painted, calls out to him: “*Is it peace, Zimřī, murderer of his master?*” (*2 Kings* 9:31). He too has just killed the man he served. And Zimřī had lasted only seven days.
+Some forty years later, another officer, [[Yehuʾ|Yéhūʾ]], has just killed his **mèlèkh**. He enters [[Yizreʿeʾl|YizřəʿÈʾl]]. From her window, the old queen [[ʾIzevel|ʾĪzèvèl]], her eyes painted, calls out to him: “*Is it peace, Zimřī, murderer of his master?*” (*2 Kings* 9:31). He too has just killed the man he served. And Zimřī had lasted only seven days.
 
 ## The same name
 
@@ -46,3 +46,5 @@ Two other people bear it.
 — · זִמְרִי
 
 Several people bear this name; the number 2174 belongs to all of them.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 With ʾŌnām ends the list of the sons of [[Shoval-fils-de-Seʿir|Shōvāl]], who is a clan leader among the [[Ḥorim|Ḥořī]] (*Genesis* 36:23). In *1 Chronicles* 1:40, two of his brothers have one letter changed in their names; his has remained intact.
 
-We know another [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]], of the tribe of [[Yehudah|Yəhūdāh]], son of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:26). About that one we know a little more: his own children are named. For the [[Ḥorim|Ḥořī]], the list stops with him.
+We know another [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]], of the tribe of [[Yehudah|Yəhūdāh]], son of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Chronicles* 2:26). About that one we know a little more: his own children are named. For the [[Ḥorim|Ḥořī]], the list stops with him.
 
 ## See also
 
@@ -27,7 +27,7 @@ Brothers: [[ʿAlwan|ʿAlwān]], [[Manaḥat|Mānaḥath]], [[ʿEval|ʿÉvāl]] a
 
 One other person bears it.
 
-- [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām, son of Yəřaḥməʾél]]
+- [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām, son of YəřaḥməʾÉl]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · אוֹנָם
 
 Several people bear this name; the number 208 belongs to all of them.
+
+Nature : personne

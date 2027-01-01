@@ -21,7 +21,7 @@ Der einzige andere [[Yaqim-kohen-du-douzieme-tour|Yāqīm]] der Bibel ist [[Yaqi
 
 Das Haus: [[Shimʿi-pere-de-Yaqim|Shimʿī]], der Vater.
 
-Die Brüder: [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] und [[Shimrat|Shimřāth]].
+Die Brüder: [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] und [[Shimrat|Shimřāth]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · יָקִים
 
 Mehrere Personen tragen diesen Namen; die Nummer 3356 gehört ihnen allen.
+
+Nature : personne

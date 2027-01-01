@@ -41,3 +41,5 @@ Ihre Kriegsgefährten: [[Put|Pūt]].
 ## Source
 
 3853 · לְהָבִים
+
+Nature : peuple

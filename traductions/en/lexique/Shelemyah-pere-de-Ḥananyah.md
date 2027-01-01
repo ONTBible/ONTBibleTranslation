@@ -1,4 +1,4 @@
-# Shèlèmyāh, father of Ḥănanyāh
+# ShèlèmYāh, father of ḤănanYāh
 
 ## Pronunciation
 
@@ -10,24 +10,24 @@
 
 ## The **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) contains Yāh, a short form of **YHWH**, and probably *shèlèm*, the meal offered to God to thank him. The meaning of the whole is not certain.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) contains Yāh, a short form of **YHWH**, and probably *shèlèm*, the meal offered to God to thank him. The meaning of the whole is not certain.
 
 ## A frequent name
 
-Shèlèmyāh has a son, [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], who repairs the wall toward the end of the circuit of the city (*Nehemiah* 3:30). That is all we learn about him. Later, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] entrusts the storerooms of the Temple to a few men judged reliable. One of them is a **kohén** named [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] (*Nehemiah* 13:13). The text makes no link between the two.
+ShèlèmYāh has a son, [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]], who repairs the wall toward the end of the circuit of the city (*Nehemiah* 3:30). That is all we learn about him. Later, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] entrusts the storerooms of the Temple to a few men judged reliable. One of them is a **kohén** named [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh]] (*Nehemiah* 13:13). The text makes no link between the two.
 
 ## See also
 
-Son: [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]].
+Son: [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh of the second family of Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, son of Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, the kohén, keeper of the storerooms]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, father of Yəhūkhal]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh of the second family of Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, son of ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, the kohén, keeper of the storerooms]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, father of Yəhūkhal]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Four other people bear it.
 — · שֶׁלֶמְיָה
 
 Several people bear this name; the number 8018 belongs to all of them.
+
+Nature : personne

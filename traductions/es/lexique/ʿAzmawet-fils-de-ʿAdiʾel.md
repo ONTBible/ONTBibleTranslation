@@ -1,4 +1,4 @@
-# ʿAzmāwèth, hijo de ʿĂdīʾél
+# ʿAzmāwèth, hijo de ʿĂdīʾÉl
 
 ## Pronunciación
 
@@ -14,11 +14,11 @@
 
 ## La llave de los tesoros
 
-ʿAzmāwèth, hijo de [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], es el primero de los doce hombres que administran los bienes de [[Dawid|Dāwid]]. Tiene a su cargo los «*tesoros del **mèlèkh***» (*1 Crónicas* 27:25). Un segundo guardián, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], se ocupa de las reservas que están fuera de la capital, en los campos, las ciudades, los pueblos y las torres. Así que ʿAzmāwèth guarda probablemente las de [[Yerushalayim|Yəřūshālayim]].
+ʿAzmāwèth, hijo de [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], es el primero de los doce hombres que administran los bienes de [[Dawid|Dāwid]]. Tiene a su cargo los «*tesoros del **mèlèkh***» (*1 Crónicas* 27:25). Un segundo guardián, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], se ocupa de las reservas que están fuera de la capital, en los campos, las ciudades, los pueblos y las torres. Así que ʿAzmāwèth guarda probablemente las de [[Yerushalayim|Yəřūshālayim]].
 
 ## Ver también
 
-Su casa: [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], su padre.
+Su casa: [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], su padre.
 
 ## El mismo nombre
 
@@ -26,7 +26,7 @@ Otras tres personas lo llevan.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth de Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, hijo de Yəhōʿaddāh]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, padre de Yəzīʾél]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, padre de YəzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · עַזְמָוֶת
 
 Varias personas llevan este nombre; el número 5820 es el de todas ellas.
+
+Nature : personne

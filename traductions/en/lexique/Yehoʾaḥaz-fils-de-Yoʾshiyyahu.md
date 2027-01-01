@@ -1,4 +1,4 @@
-# Yəhōʾāḥāz, son of Yoʾshiyyāhū
+# Yəhōʾāḥāz, son of YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -15,7 +15,7 @@
 
 ## Chosen by the people
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] has just been killed at [[Megiddo|Məgiddō]] by the king of [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]]. His body is brought back to [[Yerushalayim|Yəřūshālayim]]. The people of the land then takes Yəhōʾāḥāz, pours the oil on him and makes him **mèlèkh** (*2 Kings* 23:30).
+[[Yoʾshiyyahu|YoʾshiYYāhū]] has just been killed at [[Megiddo|Məgiddō]] by the king of [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]]. His body is brought back to [[Yerushalayim|Yəřūshālayim]]. The people of the land then takes Yəhōʾāḥāz, pours the oil on him and makes him **mèlèkh** (*2 Kings* 23:30).
 
 He is twenty-three years old. His brother [[Yehoyaqim|Yəhōyāqīm]] is two years older, but he is not the one who was chosen.
 
@@ -25,15 +25,15 @@ He is twenty-three years old. His brother [[Yehoyaqim|Yəhōyāqīm]] is two yea
 
 ## The one to weep for
 
-The book of *Jeremiah* speaks of a son of [[Yoʾshiyyahu|Yoʾshiyyāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], who reigned after his father and who was taken far away. It is probably he, under another name. “*Weep for the one who goes away, for he will not come back*” (*Jeremiah* 22:10-11).
+The book of *Jeremiah* speaks of a son of [[Yoʾshiyyahu|YoʾshiYYāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], who reigned after his father and who was taken far away. It is probably he, under another name. “*Weep for the one who goes away, for he will not come back*” (*Jeremiah* 22:10-11).
 
 A list of the royal family also mentions a [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]], the fourth of the brothers (*1 Chronicles* 3:15).
 
 ## See also
 
-Parents: [[Yoʾshiyyahu|Yoʾshiyyāhū]], the father, and [[Ḥamutal|Ḥămūtal]], the mother.
+Parents: [[Yoʾshiyyahu|YoʾshiYYāhū]], the father, and [[Ḥamutal|Ḥămūtal]], the mother.
 
-Brothers: [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] and [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]].
+Brothers: [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] and [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]].
 
 ## The same name
 
@@ -52,3 +52,5 @@ One other person bears it.
 — · יְהוֹאָחָז
 
 Several people bear this name; the number 3059 belongs to all of them.
+
+Nature : personne

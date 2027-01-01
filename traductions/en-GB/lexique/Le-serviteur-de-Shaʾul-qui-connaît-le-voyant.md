@@ -16,15 +16,15 @@ It is the servant who has an idea: “*There is a man of **ʾĔlohīm** in this 
 
 The servant has an answer again: “*There is in my hand a quarter of a shèqèl of silver. I will give it to the man of **ʾĔlohīm**, and he will tell us our way*” (*1 Samuel* 9:8). The shèqèl is a weight. A quarter is about three grams. He offers to give it himself, for his master's donkeys.
 
-“*Your word is **tōv**, come, let us go*”, says [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 9:10). Tōv: it fits, it is just what is needed. ==Without this servant, [[Shaʾul-fils-de-Qish|Shāʾūl]] would have gone home.== Now the man in the town is [[Shemuʾel|Shəmūʾél]], and the day before, **YHWH** told him that he would send him the one he must anoint as leader of [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 9:15-16).
+“*Your word is **tōv**, come, let us go*”, says [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 9:10). Tōv: it fits, it is just what is needed. ==Without this servant, [[Shaʾul-fils-de-Qish|Shāʾūl]] would have gone home.== Now the man in the town is [[Shemuʾel|ShəmūʾÉl]], and the day before, **YHWH** told him that he would send him the one he must anoint as leader of [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 9:15-16).
 
 ## In the place of honour
 
-[[Shemuʾel|Shəmūʾél]] tells them that the donkeys have been found. Then he brings both of them into the room where the meal is served. About thirty guests are there. He gives [[Shaʾul-fils-de-Qish|Shāʾūl]] and his servant the place at the head (*1 Samuel* 9:22). That day, the servant sits above the people of the town.
+[[Shemuʾel|ShəmūʾÉl]] tells them that the donkeys have been found. Then he brings both of them into the room where the meal is served. About thirty guests are there. He gives [[Shaʾul-fils-de-Qish|Shāʾūl]] and his servant the place at the head (*1 Samuel* 9:22). That day, the servant sits above the people of the town.
 
 ## Sent on ahead
 
-The next day at dawn, they go down towards the edge of the town. [[Shemuʾel|Shəmūʾél]] asks [[Shaʾul-fils-de-Qish|Shāʾūl]]: “*Tell the servant to go on ahead of us*” (*1 Samuel* 9:27). He goes on ahead. Behind him, [[Shemuʾel|Shəmūʾél]] pours the oil on [[Shaʾul-fils-de-Qish|Shāʾūl]]'s head. So the servant does not see what he has made possible.
+The next day at dawn, they go down towards the edge of the town. [[Shemuʾel|ShəmūʾÉl]] asks [[Shaʾul-fils-de-Qish|Shāʾūl]]: “*Tell the servant to go on ahead of us*” (*1 Samuel* 9:27). He goes on ahead. Behind him, [[Shemuʾel|ShəmūʾÉl]] pours the oil on [[Shaʾul-fils-de-Qish|Shāʾūl]]'s head. So the servant does not see what he has made possible.
 
 On their return, an uncle questions them both. It is [[Shaʾul-fils-de-Qish|Shāʾūl]] who answers. He speaks of the donkeys, and says nothing about the kingship (*1 Samuel* 10:14-16). The text does not say whether the servant ever learned the rest. He does not appear again.
 
@@ -35,3 +35,5 @@ On their return, an uncle questions them both. It is [[Shaʾul-fils-de-Qish|Shā
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

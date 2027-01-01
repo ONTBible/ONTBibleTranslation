@@ -20,7 +20,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet 17 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] steigt aus dem Wasser, und eine Stimme kommt aus den **shāmayim**: „*Du bist mein Sohn, der geliebte; an dir* eudokēsa“ (*Markus* 1:11). Das Verb steht in der Vergangenheit: Ich habe Gefallen gefunden, ich habe dich angenommen.
 
-*Matthäus* wiederum zitiert [[Yeshaʿyahu|Yəshaʿyāhū]] mit demselben Verb: „*mein Geliebter, an dem meine* **Nèfèsh** eudokēsen“ (*Matthäus* 12:18). Im Hebräischen steht in diesem Vers *řātsāh*, und er spricht vom Knecht (*Jesaja* 42:1).
+*Matthäus* wiederum zitiert [[Yeshaʿyahu|YəshaʿYāhū]] mit demselben Verb: „*mein Geliebter, an dem meine* **Nèfèsh** eudokēsen“ (*Matthäus* 12:18). Im Hebräischen steht in diesem Vers *řātsāh*, und er spricht vom Knecht (*Jesaja* 42:1).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lässt auf dieses Verb Mühsames folgen: „Eudokō *an Schwächen, an Misshandlungen* […] *für den Gesalbten*“ (*2. Korinther* 12:10).
 

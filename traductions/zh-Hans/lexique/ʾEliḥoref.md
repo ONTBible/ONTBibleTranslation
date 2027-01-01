@@ -14,15 +14,15 @@
 
 ## 王的书记
 
-ʾĔlīḥořèf（艾˘利¯豁咧夫）和他的兄弟 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（阿˘希伊雅¯°）是 [[Shelomoh|Shəlomoh]]（舍罗摩°）的两位文士（*列王纪上* 4:3）。[[Dawid|Dāwid]]（达¯威德）只有一位。王国变大了，要写的东西大概也多了。
+ʾĔlīḥořèf（艾˘利¯豁咧夫）和他的兄弟 [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]]（阿˘希伊雅¯°）是 [[Shelomoh|Shəlomoh]]（舍罗摩°）的两位文士（*列王纪上* 4:3）。[[Dawid|Dāwid]]（达¯威德）只有一位。王国变大了，要写的东西大概也多了。
 
-他们是“[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（席¯沙¯′）*的儿子*”。这很可能是 [[Dawid|Dāwid]]（达¯威德）的书记 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（瑟喇¯雅¯°）的另一个名字。这一节在他们旁边还写了 [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]]（耶荷¯沙¯法¯特），他负责记录王的大事，在 [[Dawid|Dāwid]]（达¯威德）手下就已经供职了。
+他们是“[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（席¯沙¯′）*的儿子*”。这很可能是 [[Dawid|Dāwid]]（达¯威德）的书记 [[Serayah-le-secretaire-de-Dawid|SəřāYāh]]（瑟喇¯雅¯°）的另一个名字。这一节在他们旁边还写了 [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]]（耶荷¯沙¯法¯特），他负责记录王的大事，在 [[Dawid|Dāwid]]（达¯威德）手下就已经供职了。
 
 ## 另见
 
-家人：父亲 [[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（瑟喇¯雅¯°）。
+家人：父亲 [[Serayah-le-secretaire-de-Dawid|SəřāYāh]]（瑟喇¯雅¯°）。
 
-兄弟：[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（阿˘希伊雅¯°）。
+兄弟：[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]]（阿˘希伊雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

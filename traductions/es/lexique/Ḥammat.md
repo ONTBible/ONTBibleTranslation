@@ -34,3 +34,5 @@ Su hijo: [[Rekhav-pere-de-Yehonadav|Řékhāv]].
 — · חַמַּת
 
 El número 2575 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne · lieu

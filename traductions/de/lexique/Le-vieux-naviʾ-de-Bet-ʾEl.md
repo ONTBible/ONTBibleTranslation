@@ -33,3 +33,5 @@ Jahrhunderte später öffnet ein König die Gräber von [[Bet-ʾEl|Béth-ʾÉl]]
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

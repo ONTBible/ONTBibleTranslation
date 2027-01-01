@@ -16,7 +16,7 @@
 
 ## The last of the chiefs
 
-Məshullām closes the list of the nine chiefs whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends to look for [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]] (*Ezra* 8:16). He comes after [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
+Məshullām closes the list of the nine chiefs whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends to look for [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]] (*Ezra* 8:16). He comes after [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh]].
 
 A few months later, in [[Yerushalayim|Yəřūshālayim]], a [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] steps into the matter of the marriages with foreign women (*Ezra* 10:15). Is he the same man? The time and the city fit, but the name is too common to be sure of it.
 
@@ -27,15 +27,15 @@ A few months later, in [[Yerushalayim|Yəřūshālayim]], a [[Meshullam-mêle-à
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -56,3 +56,5 @@ A few months later, in [[Yerushalayim|Yəřūshālayim]], a [[Meshullam-mêle-à
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

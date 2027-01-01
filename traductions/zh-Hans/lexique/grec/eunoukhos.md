@@ -14,7 +14,7 @@
 
 七十士译本，就是希伯来圣经的希腊文译本，用它来译（*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος）：比较了 10 处用例，有 9 处。*sāřīs* 是宫廷里的人。[[Potifar|Pōtīfař]]（波¯提¯法尔）有 **ʾishshāh**（以什沙¯°），却是 [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°）的 *sāřīs*（*创世记* 39:1）：所以人们怀疑他们是不是个个都被阉过。
 
-《使徒行传》里的那一位来自 [[Koush|Kūsh]]（库¯什）。他掌管女王 [[Kandake|Kandakē]]（卡恩达凯¯）的全部库银，正从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）回去，在车上念 [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）。[[Filippos-un-des-Sept|Filippos]]（菲利普波斯）赶上了他。后来，“eunoukhos（皑˘吾诺吾霍斯）*说：这里有水；有什么拦着我浸入水中呢？*”（*使徒行传* 8:36）
+《使徒行传》里的那一位来自 [[Koush|Kūsh]]（库¯什）。他掌管女王 [[Kandake|Kandakē]]（卡恩达凯¯）的全部库银，正从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）回去，在车上念 [[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）。[[Filippos-un-des-Sept|Filippos]]（菲利普波斯）赶上了他。后来，“eunoukhos（皑˘吾诺吾霍斯）*说：这里有水；有什么拦着我浸入水中呢？*”（*使徒行传* 8:36）
 
 ## 我们从哪里知道
 

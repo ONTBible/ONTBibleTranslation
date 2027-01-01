@@ -33,3 +33,5 @@ Der Hafen, den man verlässt: [[Kaloi-Limenes|Kaloi Limenes]]. Die Insel, zu der
 ## Source
 
 G5405 · Φοῖνιξ
+
+Nature : lieu

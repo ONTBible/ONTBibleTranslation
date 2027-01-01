@@ -46,3 +46,5 @@
 ## Source
 
 G4554 · Σάρδεις
+
+Nature : lieu

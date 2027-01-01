@@ -52,3 +52,5 @@ Was er in der Flamme aufsteigen sieht: den **malʾākh** und die **ʿolāh**.
 4495 · מָנוֹחַ
 
 Die Wörterbücher trennen den **shém** vom gewöhnlichen Wort: *mānōaḥ*, der Ort, an dem man sich niederlässt, trägt die Nummer 4494 (*Genesis* 8:9, *Rut* 3:1). Dieselben Buchstaben, dieselben Vokale; nur die Nummer unterscheidet sie.
+
+Nature : personne

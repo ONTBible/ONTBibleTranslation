@@ -64,7 +64,9 @@ Sometimes you will see *nāʾ*, and sometimes *nnāʾ*, with a dot in the letter
 
 ## Formes
 
-naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ · ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ · ʾimmaletah naʾ · ʾéřədāh-nāʾ
+naʾ · nnaʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ ·
+ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ ·
+ʾimmaletah naʾ · ʾéřədāh-nāʾ
 
 ## Source
 

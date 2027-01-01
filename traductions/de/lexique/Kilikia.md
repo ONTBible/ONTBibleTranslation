@@ -32,3 +32,5 @@ Seine Stadt: [[Tarsos]]. Der Mann von dort: [[Shaʾul-de-Tarsos|Shāʾūl]]. Die
 ## Source
 
 G2791 · Κιλικία
+
+Nature : lieu

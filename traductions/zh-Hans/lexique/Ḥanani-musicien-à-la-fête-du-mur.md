@@ -14,20 +14,20 @@
 
 第一支队伍里写出名字的乐手有八个，Ḥănānī（海˘纳¯尼¯）是最后一个（*尼希米记* 12:36）。他们走的不是平路。过了泉门，他们登上 [[Dawid|Dāwid]]（达¯威德）城的台阶，直到东边的水门（*尼希米记* 12:37）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）有一个[[Ḥanani-frere-de-Neḥemyah|名叫 Ḥănānī（海˘纳¯尼¯）的兄弟]]。城墙被毁的消息，就是那个人带来的（*尼希米记* 1:2-3）。从文本写的家族来看，这位乐手是另一个人。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）有一个[[Ḥanani-frere-de-Neḥemyah|名叫 Ḥănānī（海˘纳¯尼¯）的兄弟]]。城墙被毁的消息，就是那个人带来的（*尼希米记* 1:2-3）。从文本写的家族来看，这位乐手是另一个人。
 
 ## 另见
 
 家人：父亲 [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（约¯纳¯撒¯恩）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（亚˘扎尔埃勒）、[[Milalay|Milălay]]（米拉˘拉伊）、[[Gilalay|Gilălay]]（吉拉˘拉伊）、[[Maʿay|Māʿay]]（玛¯亚伊）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（讷撒恩埃勒）和 [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（耶胡¯达¯°）。
+兄弟：[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（泽桦尔雅¯°）、[[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]]（舍玛鄂雅¯°）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]]（亚˘扎尔埃勒）、[[Milalay|Milălay]]（米拉˘拉伊）、[[Gilalay|Gilălay]]（吉拉˘拉伊）、[[Maʿay|Māʿay]]（玛¯亚伊）、[[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]]（讷撒恩埃勒）和 [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（耶胡¯达¯°）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
 - [[Ḥanani-fils-de-Heman|Ḥănānī（海˘纳¯尼¯），Hémān（亥玛¯恩）的儿子]]
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī（海˘纳¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）的兄弟]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī（海˘纳¯尼¯），NəḥèmYāh（讷鹤姆雅¯°）的兄弟]]
 - [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī（海˘纳¯尼¯），ʾImméř（以姆梅尔）家族的 kohén（科亥恩）]]
 - [[Ḥanani|Ḥănānī（海˘纳¯尼¯），看见异象的人]]
 
@@ -43,3 +43,5 @@
 — · חֲנָנִי
 
 叫这个名字的不止一个人；编号 2607 是他们共用的。
+
+Nature : personne

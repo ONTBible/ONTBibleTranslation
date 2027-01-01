@@ -1,4 +1,4 @@
-# Yəhallèlʾél, padre de ʿĂzařyāhū
+# YəhallèlʾÉl, padre de ʿĂzařYāhū
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל) significa «alabará a Dios». Se oye en él *hallél*, alabar, el verbo de *haləlū-Yāh*.
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל) significa «alabará a Dios». Se oye en él *hallél*, alabar, el verbo de *haləlū-Yāh*.
 
 ## Un nombre que canta
 
-Yəhallèlʾél es de la rama de [[Merari|Məřāřī]]. Su hijo [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] ayuda a purificar la casa de **YHWH** (*2 Crónicas* 29:12). Cuando el trabajo está terminado, el rey pide a los [[Lewi|Ləwiyyim]] que «*alaben a **YHWH***» con las palabras de [[Dawid|Dāwid]]. El texto emplea entonces el verbo *hallél* dos veces (*2 Crónicas* 29:30). No se sabe si Yəhallèlʾél vivía aún para oírlo.
+YəhallèlʾÉl es de la rama de [[Merari|Məřāřī]]. Su hijo [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]] ayuda a purificar la casa de **YHWH** (*2 Crónicas* 29:12). Cuando el trabajo está terminado, el rey pide a los [[Lewi|Ləwiyyim]] que «*alaben a **YHWH***» con las palabras de [[Dawid|Dāwid]]. El texto emplea entonces el verbo *hallél* dos veces (*2 Crónicas* 29:30). No se sabe si YəhallèlʾÉl vivía aún para oírlo.
 
 ## Ver también
 
-Su hijo: [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]].
+Su hijo: [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél, padre de Zīf]]
+- [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl, padre de Zīf]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · יְהַלֶּלְאֵל
 
 Varias personas llevan este nombre; el número 3094 es el de todas ellas.
+
+Nature : personne

@@ -20,7 +20,7 @@ También se puede recibir lo que nadie querría. La carta a los Hebreos les recu
 
 El mismo verbo significa esperar. ==Uno ya está listo para recibir lo que todavía no está ahí.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quiere a sus discípulos con las lámparas encendidas, «*semejantes a hombres* prosdekhomenois *a su señor*», para abrirle en cuanto llame (*Lucas* 12:36).
 
-En [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] es «**tsaddīq** *y devoto*, prosdekhomenos *la consolación de* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:25). [[Yosef-de-Harimataia|Yōséf de Harimathaia]] espera el reinado de **ʾĔlohīm** (*Marcos* 15:43).
+En [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] es «**tsaddīq** *y devoto*, prosdekhomenos *la consolación de* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:25). [[Yosef-de-Harimataia|Yōséf de Harimathaia]] espera el reinado de **ʾĔlohīm** (*Marcos* 15:43).
 
 La espera no siempre es buena. Más de cuarenta hombres quieren matar a [[Shaʾul-de-Tarsos|Shāʾūl]]. Su sobrino avisa al tribuno: están listos, «prosdekhomenoi *la promesa que vendrá de ti*» (*Hechos de los Apóstoles* 23:21).
 

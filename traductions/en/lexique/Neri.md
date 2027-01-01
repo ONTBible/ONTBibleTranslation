@@ -8,13 +8,13 @@
 
 ## The **Shém**
 
-(*Néřī* / נֵרִי | *Nēri* / Νηρί). The Greek text renders a Hebrew name made with *néř*, the lamp. It means “my lamp”, or else it is a short form of [[Neriyyahu|Néřiyyāh]], “lamp of Yāh”. Yāh is a short form of **YHWH**.
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). The Greek text renders a Hebrew name made with *néř*, the lamp. It means “my lamp”, or else it is a short form of [[Neriyyahu|NéřiYYāh]], “lamp of Yāh”. Yāh is a short form of **YHWH**.
 
-## The father Luke gives to Shəʾaltīʾél
+## The father Luke gives to ShəʾaltīʾÉl
 
-Who was the father of [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1 Chronicles* 3:17 places him among the sons of the **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], the king taken to [[Bavel|Bāvèl]]. *Matthew* 1:12 says the same thing.
+Who was the father of [[Sheʾaltiʾel|ShəʾaltīʾÉl]]? *1 Chronicles* 3:17 places him among the sons of the **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], the king taken to [[Bavel|Bāvèl]]. *Matthew* 1:12 says the same thing.
 
-*Luke* writes: “*of [[Sheʾaltiʾel|Shəʾaltīʾél]], of Néřī*” (*Luke* 3:27). So according to him, the family does not pass through the kings of [[Yehudah|Yəhūdāh]]. The text does not explain this difference.
+*Luke* writes: “*of [[Sheʾaltiʾel|ShəʾaltīʾÉl]], of Néřī*” (*Luke* 3:27). So according to him, the family does not pass through the kings of [[Yehudah|Yəhūdāh]]. The text does not explain this difference.
 
 ## In Greek
 
@@ -28,7 +28,7 @@ The Greek adds no ending. A small word placed in front, *tou*, “of”, links t
 
 House: [[Malki-fils-d-Addi|Malkī]], the father.
 
-Son: [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Son: [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Son: [[Sheʾaltiʾel|Shəʾaltīʾél]].
 G3518 · Νηρί
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

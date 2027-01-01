@@ -1,4 +1,4 @@
-# Maḥath, Aufseher unter Ḥizqiyyāhū
+# Maḥath, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · מַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4287 gehört ihnen allen.
+
+Nature : personne

@@ -27,7 +27,7 @@ Ainsi, ==celui à qui tout le pays est promis n'y achète qu'un tombeau==. C'est
 
 [[ʿEsaw|ʿÉsāw]], lui, se marie chez eux (*Genèse* 26:34). Sa mère n'en peut plus : « *je suis dégoûtée de vivre, à cause des filles de Ḥéth* » (*Genèse* 27:46). Le chapitre suivant les appelle « *filles de [[Kenaʿan|Kənaʿan]]* » (*Genèse* 28:1). Pour le récit, c'est tout un.
 
-On retrouvera des [[Ḥitti|Ḥittī]] jusque dans l'armée de [[Dawid|Dāwid]] : [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], le mari de Bath-shèvaʿ, en est un (*2 Samuel* 11:3).
+On retrouvera des [[Ḥitti|Ḥittī]] jusque dans l'armée de [[Dawid|Dāwid]] : [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], le mari de Bath-shèvaʿ, en est un (*2 Samuel* 11:3).
 
 ## Voir aussi
 
@@ -42,3 +42,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Tsid
 ## Source
 
 2845 · חֵת
+
+Nature : personne

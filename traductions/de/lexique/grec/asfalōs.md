@@ -12,7 +12,7 @@ Das ist das Adverb zu *asfalēs*, „sicher“: (*asfalōs* / ἀσφαλῶς).
 
 Einen Menschen: „*Ergreift ihn und führt ihn* asfalōs *ab*“, hatte der gesagt, der [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auslieferte (*Markus* 14:44). Also gut bewacht. In [[Filippoi]] erhält der Gefängniswärter den Befehl, [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Silas]] *asfalōs* zu verwahren (*Apostelgeschichte* 16:23).
 
-Eine Wahrheit: [[Kefaʾ|Kéfāʾ]] beschließt seine Rede an die Menge mit diesem Wort und stellt es an den Anfang. „Asfalōs *also soll das ganze Haus von* [[Yisraʾel|Yisřāʾél]] *wissen:* **ʾĔlohīm** *hat ihn zum Herrn und zum Gesalbten gemacht, diesen* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *den ihr gekreuzigt habt*“ (*Apostelgeschichte* 2:36).
+Eine Wahrheit: [[Kefaʾ|Kéfāʾ]] beschließt seine Rede an die Menge mit diesem Wort und stellt es an den Anfang. „Asfalōs *also soll das ganze Haus von* [[Yisraʾel|YisřāʾÉl]] *wissen:* **ʾĔlohīm** *hat ihn zum Herrn und zum Gesalbten gemacht, diesen* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *den ihr gekreuzigt habt*“ (*Apostelgeschichte* 2:36).
 
 ## Woher wir das wissen
 

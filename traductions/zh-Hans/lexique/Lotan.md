@@ -41,3 +41,5 @@ Lōtān（罗¯塔¯恩）有两个儿子，[[Ḥorim|Ḥořī]]（豁哩¯）�
 ## Source
 
 3877 · לוֹטָן
+
+Nature : personne

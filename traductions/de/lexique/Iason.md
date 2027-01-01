@@ -33,3 +33,5 @@ Ein Iasōn grüßt die Jünger von [[Rome|Rōmē]] am Ende eines Briefes von [[S
 G2394 · Ἰάσων
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰάσων.
+
+Nature : personne

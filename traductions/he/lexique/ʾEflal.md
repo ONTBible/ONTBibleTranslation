@@ -31,3 +31,5 @@
 ## Source
 
 654 · אֶפְלָל
+
+Nature : personne

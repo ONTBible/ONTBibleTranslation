@@ -23,8 +23,8 @@ It was from there that [[Shimʿi-fils-de-Geraʾ|Shimʿī]] came out, on the day 
 Three other people bear it.
 
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, son of Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, son of ʿĂdīʾél]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, father of Yəzīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, son of ʿĂdīʾÉl]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, father of YəzīʾÉl]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · עַזְמָוֶת
 
 Several people bear this name; the number 5820 belongs to all of them.
+
+Nature : personne

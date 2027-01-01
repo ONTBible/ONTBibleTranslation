@@ -30,7 +30,7 @@ Laʿdān（ラ゚ʿァダーン）は、Livnī（リ゚ヴニー）の別の名�
 
 息子：[[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]]（ヤʿハㇲ゚）。
 
-そして、Laʿdān（ラ゚ʿァダーン）が本当にこの人なら：[[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）、[[Zetam|Zéthām]]（ゼーサ゚ーㇺ）、[[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]（ヨーエーㇽ゚）。
+そして、Laʿdān（ラ゚ʿァダーン）が本当にこの人なら：[[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）、[[Zetam|Zéthām]]（ゼーサ゚ーㇺ）、[[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]（ヨーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -50,3 +50,5 @@ Laʿdān（ラ゚ʿァダーン）は、Livnī（リ゚ヴニー）の別の名�
 — · לִבְנִי
 
 この名を持つ人は何人もいます。3845番は、その全員に共通の番号です。
+
+Nature : personne

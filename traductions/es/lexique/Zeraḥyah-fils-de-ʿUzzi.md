@@ -1,4 +1,4 @@
-# Zəřaḥyāh, hijo de ʿUzzī
+# ZəřaḥYāh, hijo de ʿUzzī
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Zəřaḥyāh* / זְרַחְיָה). El nombre significa «Yāh ha salido», como el sol sale y brilla. *Yāh* es una forma corta de **YHWH**.
+(*ZəřaḥYāh* / זְרַחְיָה). El nombre significa «Yāh ha salido», como el sol sale y brilla. *Yāh* es una forma corta de **YHWH**.
 
 ## El séptimo
 
-Zəřaḥyāh es de la familia de los **kohănīm**, los que sirven en el santuario. Contando desde [[ʾAharon|ʾAhăřon]], es el séptimo. Su padre es [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], su hijo [[Merayot|Məřāyōth]] (*1 Crónicas* 5:32 (6:6)).
+ZəřaḥYāh es de la familia de los **kohănīm**, los que sirven en el santuario. Contando desde [[ʾAharon|ʾAhăřon]], es el séptimo. Su padre es [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], su hijo [[Merayot|Məřāyōth]] (*1 Crónicas* 5:32 (6:6)).
 
 La lista se vuelve a dar en el capítulo siguiente, justo después de una frase sobre el trabajo de la familia: [[ʾAharon|ʾAhăřon]] y sus hijos hacen humear las ofrendas en el altar de la **ʿolāh** y en el del perfume (*1 Crónicas* 6:34-36 (6:49-51)). Se sabe, pues, cuál era su oficio, sin saber nada de su vida.
 
 ## En la familia de ʿÈzřāʾ
 
-El libro de *Esdras* lo cita entre los antepasados de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). En el capítulo siguiente se encuentra a un segundo [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. A aquel no se lo nombra entre los **kohănīm**. Su hijo trae de vuelta a doscientos hombres desde [[Bavel|Bāvèl]] (*Esdras* 8:4).
+El libro de *Esdras* lo cita entre los antepasados de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). En el capítulo siguiente se encuentra a un segundo [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]]. A aquel no se lo nombra entre los **kohănīm**. Su hijo trae de vuelta a doscientos hombres desde [[Bavel|Bāvèl]] (*Esdras* 8:4).
 
 ## Ver también
 
@@ -33,7 +33,7 @@ Su hijo: [[Merayot|Məřāyōth]].
 
 Otra persona lo lleva.
 
-- [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh, padre de ʾÈlyəhōʿénay]]
+- [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh, padre de ʾÈlYəhōʿénay]]
 
 ## Cómo lo sabemos
 
@@ -46,3 +46,5 @@ Otra persona lo lleva.
 — · זְרַחְיָה
 
 Varias personas llevan este nombre; el número 2228 es el de todas ellas.
+
+Nature : personne

@@ -27,3 +27,5 @@ Sallū rentre de [[Bavel|Bāvèl]] avec les premiers exilés. Il est chef d'une 
 — · סַלּוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5543 est le leur à toutes.
+
+Nature : personne

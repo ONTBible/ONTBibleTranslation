@@ -1,4 +1,4 @@
-# ʿAkhbōř, son of Mīkhāyāh
+# ʿAkhbōř, son of MīkhāYāh
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## One of the five envoys
 
-The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has just heard the book found in the temple, and he is afraid. He chooses five men to go and consult **YHWH**. ʿAkhbōř is one of them, with a **kohén** and a scribe. They go to [[Ḥuldah|Ḥuldāh]] (*2 Kings* 22:12-14).
+The **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] has just heard the book found in the temple, and he is afraid. He chooses five men to go and consult **YHWH**. ʿAkhbōř is one of them, with a **kohén** and a scribe. They go to [[Ḥuldah|Ḥuldāh]] (*2 Kings* 22:12-14).
 
 *2 Chronicles* 34:20 tells of the same scene, but writes “*ʿAvdōn, son of [[Mikhayah-pere-d-ʿAkhbor|Mīkhāh]]*”. He is surely the same man. We do not know where the difference comes from.
 
@@ -22,11 +22,11 @@ The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has just heard the book found i
 
 A few years later, [[Yehoyaqim|Yəhōyāqīm]] is **mèlèkh** in his turn. In his service we find a son of ʿAkhbōř, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. [[Yehoyaqim|Yəhōyāqīm]] sends him to [[Mitsrayim|Mitsřayim]] to fetch a **nāvīʾ** who has taken refuge there. The man is brought back and killed (*Jeremiah* 26:22-23).
 
-Another time, the same [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] begs the **mèlèkh** not to burn the scroll of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:25). The king does not listen.
+Another time, the same [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] begs the **mèlèkh** not to burn the scroll of [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 36:25). The king does not listen.
 
 ## See also
 
-House: [[Mikhayah-pere-d-ʿAkhbor|Mīkhāyāh]], the father.
+House: [[Mikhayah-pere-d-ʿAkhbor|MīkhāYāh]], the father.
 
 Son: [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]].
 
@@ -47,3 +47,5 @@ One other person bears it.
 — · עַכְבּוֹר
 
 Several people bear this name; the number 5907 belongs to all of them.
+
+Nature : personne

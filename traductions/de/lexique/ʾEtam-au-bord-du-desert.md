@@ -14,7 +14,7 @@
 
 ## Am Rand der Wüste
 
-[[Yisraʾel|Yisřāʾél]] verlässt [[Mitsrayim|Mitsřayim]]. Seine erste Station ist [[Sukkot|Sukkōth]]. Die zweite ist ʾÉthām, „*am Rand der Wüste*“ (*Exodus* 13:20). Danach gibt es keine Städte und keine Felder mehr.
+[[Yisraʾel|YisřāʾÉl]] verlässt [[Mitsrayim|Mitsřayim]]. Seine erste Station ist [[Sukkot|Sukkōth]]. Die zweite ist ʾÉthām, „*am Rand der Wüste*“ (*Exodus* 13:20). Danach gibt es keine Städte und keine Felder mehr.
 
 Hier spricht der Text zum ersten Mal von der Säule. **YHWH** geht vor ihnen her, am Tag in einer Wolkensäule, in der Nacht in einer Feuersäule, ==damit sie Tag und Nacht vorankommen können== (*Exodus* 13:21).
 
@@ -37,3 +37,5 @@ Dieselbe Wüste: [[Shur|Shūř]]. Die Station nach dem Meer: [[Marah|Māřāh]].
 ## Source
 
 864 · אֵתָם
+
+Nature : lieu

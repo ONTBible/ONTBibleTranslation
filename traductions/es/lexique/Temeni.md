@@ -29,3 +29,5 @@ Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 8488 · תֵּימְנִי
+
+Nature : personne

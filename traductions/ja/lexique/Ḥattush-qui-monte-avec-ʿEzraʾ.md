@@ -17,14 +17,14 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を出る長たちのうち、初めの二人は**kohănīm**（コハ˘ニーㇺ）です。三人目のḤattūsh（ʿハットゥーㇱ）は、**mèlèkh**（メレ゚ッㇸ）の[[Dawid|Dāwid]]（ダーウィㇳ゙）の一族の人です（*エズラ記* 8:2）。もう王座の話ではありません。この地は[[Paras|Pāřas]]（パーラㇲ）の王に従っていて、Ḥattūsh（ʿハットゥーㇱ）はほかの人たちと同じように帰って行きます。
 
-[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫の一覧にも、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）という人の一家に[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）がいます（*歴代誌上* 3:22）。ところで*エズラ記*では、この[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]（シェ˘ッハンヤー）という名が、Ḥattūsh（ʿハットゥーㇱ）の名のすぐ後に来ます。同じ人かもしれません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫の一覧にも、[[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（シェ˘ッハンヤー）という人の一家に[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）がいます（*歴代誌上* 3:22）。ところで*エズラ記*では、この[[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]]（シェ˘ッハンヤー）という名が、Ḥattūsh（ʿハットゥーㇱ）の名のすぐ後に来ます。同じ人かもしれません。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（ʿハットゥーㇱ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（ʿハットゥーㇱ）、Ḥăshavnəyāh（ʿハ˘シャヴネ˘ヤー）の息子]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（ʿハットゥーㇱ）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh（ʿハットゥーㇱ）、ḤăshavnəYāh（ʿハ˘シャヴネ˘ヤー）の息子]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（ʿハットゥーㇱ）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
@@ -39,3 +39,5 @@
 — · חַטּוּשׁ
 
 この名を持つ人は何人もいます。2407番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yōḥānān, son of ʿĂzařyāh
+# Yōḥānān, son of ʿĂzařYāh
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 (*Yōḥānān* / יוֹחָנָן). The name means “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**, and *ḥānan* means to lean toward someone with kindness.
 
-## Between two ʿĂzařyāh
+## Between two ʿĂzařYāh
 
-Yōḥānān is of the family of the **kohănīm**. His father is called [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]. He gives the same name to [[ʿAzaryah-fils-de-Yoḥanan|his son]] (*1 Chronicles* 5:35-36 (6:9-10)). So the child bears his grandfather's name.
+Yōḥānān is of the family of the **kohănīm**. His father is called [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]. He gives the same name to [[ʿAzaryah-fils-de-Yoḥanan|his son]] (*1 Chronicles* 5:35-36 (6:9-10)). So the child bears his grandfather's name.
 
-[[Shelomoh|Shəlomoh]]'s temple is still new: the verse says that one of these ʿĂzařyāh served in it. Of Yōḥānān himself, it says nothing.
+[[Shelomoh|Shəlomoh]]'s temple is still new: the verse says that one of these ʿĂzařYāh served in it. Of Yōḥānān himself, it says nothing.
 
 ## See also
 
-House: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], the father.
+House: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]], the father.
 
-Son: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]].
+Son: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]].
 
 ## The same name
 
@@ -32,11 +32,11 @@ Twelve other people bear it.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlyōʿénay]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlYōʿénay]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, eighth of the leaders of Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]]
 
@@ -52,3 +52,5 @@ Twelve other people bear it.
 — · יוֹחָנָן
 
 Several people bear this name; the number 3110 belongs to all of them.
+
+Nature : personne

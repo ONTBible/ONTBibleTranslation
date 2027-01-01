@@ -38,3 +38,5 @@ Sein Sohn wagt nicht zuzuschlagen. Da sagen die Gefangenen zu [[Gidʿon|Gidʿōn
 ## Source
 
 6759 · צַלְמֻנָּע
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yiřməyāh aus dem Stamm Mənashshèh
+# YiřməYāh aus dem Stamm Mənashshèh
 
 ## Aussprache
 
@@ -10,20 +10,20 @@
 
 ## Der **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה). Der Name bedeutet vielleicht „Yāh lockert“, so wie man etwas aufmacht, das verknotet war. *Yāh* ist eine Kurzform von **YHWH**.
+(*YiřməYāh* / יִרְמְיָה). Der Name bedeutet vielleicht „Yāh lockert“, so wie man etwas aufmacht, das verknotet war. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Derselbe Name wie der nāvīʾ
 
-Dieser Yiřməyāh ist nicht der des Buches *Jeremia*. Der **nāvīʾ**, der die Worte von **YHWH** überbringt, ist aus [[ʿAnatot|ʿĂnāthōth]] bei Yəřūshālayim. Dieser hier lebt weit im Norden, östlich des Yařdén, und früher.
+Dieser YiřməYāh ist nicht der des Buches *Jeremia*. Der **nāvīʾ**, der die Worte von **YHWH** überbringt, ist aus [[ʿAnatot|ʿĂnāthōth]] bei Yəřūshālayim. Dieser hier lebt weit im Norden, östlich des Yařdén, und früher.
 
-Er ist der fünfte der sieben Oberhäupter des halben Stammes [[Menashsheh|Mənashshèh]], zwischen [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] und [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1. Chronik* 5:24).
+Er ist der fünfte der sieben Oberhäupter des halben Stammes [[Menashsheh|Mənashshèh]], zwischen [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl]] und [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh]] (*1. Chronik* 5:24).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh, das fünfte der Oberhäupter von Gād]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén und Familienoberhaupt]]
+- [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh, das fünfte der Oberhäupter von Gād]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · יִרְמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.
+
+Nature : personne

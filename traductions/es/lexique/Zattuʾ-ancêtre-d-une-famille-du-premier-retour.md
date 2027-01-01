@@ -14,17 +14,17 @@
 
 ## Cien hombres de diferencia
 
-Los hijos de Zattūʾ vuelven de [[Bavel|Bāvèl]] con la primera caravana. *Esdras* cuenta 945 (*Esdras* 2:8), *Nehemías* cuenta 845 (*Nehemías* 7:13). La diferencia es de cien justos. Una copia debió de escribir «novecientos» donde la otra escribe «ochocientos». Más tarde se señala a seis hombres de la familia porque se casaron con extranjeras. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] es el primero (*Esdras* 10:27).
+Los hijos de Zattūʾ vuelven de [[Bavel|Bāvèl]] con la primera caravana. *Esdras* cuenta 945 (*Esdras* 2:8), *Nehemías* cuenta 845 (*Nehemías* 7:13). La diferencia es de cien justos. Una copia debió de escribir «novecientos» donde la otra escribe «ochocientos». Más tarde se señala a seis hombres de la familia porque se casaron con extranjeras. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]] es el primero (*Esdras* 10:27).
 
 ## Un nombre quizá caído
 
-La lista de los compañeros de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sigue un modelo regular: el nombre de la familia, luego el del hombre que la conduce, luego el de su padre. Una línea solo tiene dos nombres de tres: «*de los hijos de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], hijo de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]*», con trescientos hombres (*Esdras* 8:5). Falta un nombre. Algunos piensan que era Zattūʾ. El hebreo, en cambio, no lo lleva.
+La lista de los compañeros de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sigue un modelo regular: el nombre de la familia, luego el del hombre que la conduce, luego el de su padre. Una línea solo tiene dos nombres de tres: «*de los hijos de [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], hijo de [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]*», con trescientos hombres (*Esdras* 8:5). Falta un nombre. Algunos piensan que era Zattūʾ. El hebreo, en cambio, no lo lleva.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Zattuʾ-chef-du-peuple-sous-Neḥemyah|Zattūʾ, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Zattuʾ-chef-du-peuple-sous-Neḥemyah|Zattūʾ, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · זַתּוּא
 
 Varias personas llevan este nombre; el número 2240 es el de todas ellas.
+
+Nature : personne

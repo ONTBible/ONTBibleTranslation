@@ -21,7 +21,7 @@ Taḥath is of the tribe of [[Lewi|Léwī]]. He descends from [[Qoraḥ|Qořaḥ
 
 House: [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]], the father.
 
-Son: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]].
+Son: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · תַּחַת
 
 Several people bear this name; the number 8480 belongs to all of them.
+
+Nature : personne

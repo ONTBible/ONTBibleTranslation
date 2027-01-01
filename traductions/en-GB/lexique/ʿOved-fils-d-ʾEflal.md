@@ -16,7 +16,7 @@
 
 [[ʿOved|Another ʿŌvéd]], the son of Řūth and Boʿaz, is the grandfather of Dāwid. He too is from the tribe of [[Yehudah|Yəhūdāh]], and he is named in the same chapter (*1 Chronicles* 2:12).
 
-This one belongs to another branch, that of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. He descends from Yařḥāʿ, a man who was in service in the house of his father-in-law. The word “serve” is the same in Hebrew. His father is [[ʾEflal|ʾÈflāl]], his son [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chronicles* 2:37-38).
+This one belongs to another branch, that of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]. He descends from Yařḥāʿ, a man who was in service in the house of his father-in-law. The word “serve” is the same in Hebrew. His father is [[ʾEflal|ʾÈflāl]], his son [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chronicles* 2:37-38).
 
 ## See also
 
@@ -29,9 +29,9 @@ Son: [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]].
 Four other people bear it.
 
 - [[ʿOved|ʿŌvéd, son of Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř of Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Four other people bear it.
 — · עוֹבֵד
 
 Several people bear this name; the number 5744 belongs to all of them.
+
+Nature : personne

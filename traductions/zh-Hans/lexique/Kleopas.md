@@ -26,3 +26,5 @@ Kleopas（克莱˘欧帕斯）回答：“*在 [[Yerushalayim|Yəřūshālayim]]
 G2810 · Κλεοπᾶς
 
 这个名字只经由新约的希腊文传到我们手里：Κλεόπας。
+
+Nature : personne

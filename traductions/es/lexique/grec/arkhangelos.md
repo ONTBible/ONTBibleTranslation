@@ -15,9 +15,9 @@ Entre los mensajeros, un jefe. La palabra (*arkhangelos* / ἀρχάγγελος
 
 Aparece dos veces. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe que el Señor bajará de los **shāmayim** «*a la voz de un* arkhangelos *y a la trompeta de* **ʾĔlohīm**» (*1 Tesalonicenses* 4:16). No se da ningún nombre.
 
-La carta de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] nombra a uno, el *arkhangelos* [[Mikhaʾel|Mīkhāʾél]]. Discutía con el *diabolos* a propósito del cuerpo de [[Mosheh|Moshèh]]. No se atrevió a lanzar contra él un juicio insultante. Dijo: «*Que el Señor te reprenda*» (*Judas* 1:9). Son casi las palabras que **YHWH** dirige a **ha-sātān** en *Zacarías* 3:2.
+La carta de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] nombra a uno, el *arkhangelos* [[Mikhaʾel|MīkhāʾÉl]]. Discutía con el *diabolos* a propósito del cuerpo de [[Mosheh|Moshèh]]. No se atrevió a lanzar contra él un juicio insultante. Dijo: «*Que el Señor te reprenda*» (*Judas* 1:9). Son casi las palabras que **YHWH** dirige a **ha-sātān** en *Zacarías* 3:2.
 
-El libro de [[Daniyyeʾl|Dāniyyéʾl]] ya llamaba a [[Mikhaʾel|Mīkhāʾél]] «*uno de los primeros jefes*» (*Daniel* 10:13).
+El libro de [[Daniyyeʾl|DāniyyÉʾl]] ya llamaba a [[Mikhaʾel|MīkhāʾÉl]] «*uno de los primeros jefes*» (*Daniel* 10:13).
 
 ## Cómo lo sabemos
 

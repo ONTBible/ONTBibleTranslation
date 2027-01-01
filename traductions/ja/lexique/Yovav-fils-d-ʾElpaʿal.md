@@ -18,7 +18,7 @@
 
 家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）。
 
 ## 同じ名の人
 
@@ -41,3 +41,5 @@
 — · יוֹבָב
 
 この名を持つ人は何人もいます。3103番は、その全員に共通の番号です。
+
+Nature : personne

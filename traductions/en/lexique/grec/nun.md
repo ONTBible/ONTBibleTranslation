@@ -31,7 +31,7 @@ Sometimes *nun* sets ==what is against what could have been==. [[Yeshuaʿ-de-Nat
 
 ### A day that is here
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes a saying of [[Yeshaʿyahu|Yəshaʿyāhū]] about a favorable time and a day of deliverance, then applies it to those who are reading him: “*Look,* nun *is the welcome time; look,* nun *is the day of deliverance*” (*2 Corinthians* 6:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes a saying of [[Yeshaʿyahu|YəshaʿYāhū]] about a favorable time and a day of deliverance, then applies it to those who are reading him: “*Look,* nun *is the welcome time; look,* nun *is the day of deliverance*” (*2 Corinthians* 6:2).
 
 ## How we know this
 

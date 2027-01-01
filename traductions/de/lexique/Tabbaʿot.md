@@ -25,3 +25,5 @@ Die Söhne von Tabbāʿōth sind [[Netinim|nəthīnīm]], „Gegebene“: Famili
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

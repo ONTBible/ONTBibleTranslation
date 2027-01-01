@@ -12,7 +12,7 @@
 
 ## Ein Platz in den Ruinen
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] beschreibt das Land [[ʾEdom|ʾĔdōm]] nach seinem Untergang. Die Paläste sind voller Dornen. Wilde Tiere lassen sich dort nieder. Der **sāʿīř**, der Behaarte, ruft seinen Gefährten. Und mitten unter ihnen: „*Auch Līlīth hat sich dort niedergelassen, sie hat für sich einen Ort zum Ausruhen gefunden*“ (*Jesaja* 34:14).
+[[Yeshaʿyahu|YəshaʿYāhū]] beschreibt das Land [[ʾEdom|ʾĔdōm]] nach seinem Untergang. Die Paläste sind voller Dornen. Wilde Tiere lassen sich dort nieder. Der **sāʿīř**, der Behaarte, ruft seinen Gefährten. Und mitten unter ihnen: „*Auch Līlīth hat sich dort niedergelassen, sie hat für sich einen Ort zum Ausruhen gefunden*“ (*Jesaja* 34:14).
 
 ==Mehr sagt die Bibel nicht über sie.== Keine Beschreibung, keine Geschichte.
 
@@ -24,7 +24,7 @@ In [[Bavel|Bāvèl]] fürchtete man Wesen, die *lilû* und *lilītu* hießen: To
 
 Eine sehr alte Schriftrolle, die beim Salzmeer gefunden wurde, schreibt das Wort in der Mehrzahl: *līliyyōth*. Es war also nicht unbedingt der Name einer Einzigen.
 
-Manchmal wird erzählt, Līlīth sei die erste Frau von **ʾĀdām** gewesen. ==Diese Geschichte steht nicht in der Bibel.== Sie wurde mehr als tausend Jahre nach [[Yeshaʿyahu|Yəshaʿyāhū]] aufgeschrieben.
+Manchmal wird erzählt, Līlīth sei die erste Frau von **ʾĀdām** gewesen. ==Diese Geschichte steht nicht in der Bibel.== Sie wurde mehr als tausend Jahre nach [[Yeshaʿyahu|YəshaʿYāhū]] aufgeschrieben.
 
 ## Siehe auch
 

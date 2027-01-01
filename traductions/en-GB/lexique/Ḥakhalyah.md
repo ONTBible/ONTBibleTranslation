@@ -1,4 +1,4 @@
-# Ḥăkhalyāh
+# ḤăkhalYāh
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Ḥăkhalyāh* / חֲכַלְיָה). The meaning of this name is debated. It perhaps means “wait for **YHWH**”. The end of the name, Yāh, is a short form of **YHWH**.
+(*ḤăkhalYāh* / חֲכַלְיָה). The meaning of this name is debated. It perhaps means “wait for **YHWH**”. The end of the name, Yāh, is a short form of **YHWH**.
 
-## The father of Nəḥèmyāh
+## The father of NəḥèmYāh
 
-His name is read in the very first sentence of a book: “*Words of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], son of Ḥăkhalyāh*” (*Nehemiah* 1:1). His son [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is then serving drink to the **mèlèkh** of [[Paras|Pāřas]], the king, in the fortress of [[Shushan|Shūshan]]. He obtains from him permission to go and rebuild [[Yerushalayim|Yəřūshālayim]].
+His name is read in the very first sentence of a book: “*Words of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], son of ḤăkhalYāh*” (*Nehemiah* 1:1). His son [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] is then serving drink to the **mèlèkh** of [[Paras|Pāřas]], the king, in the fortress of [[Shushan|Shūshan]]. He obtains from him permission to go and rebuild [[Yerushalayim|Yəřūshālayim]].
 
-Later, [[Yisraʾel|Yisřāʾél]] commits itself in writing to follow the Tōřāh. The first signature is that of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], and the name of Ḥăkhalyāh is there again (*Nehemiah* 10:2 (10:1)). Of Ḥăkhalyāh himself, the Bible tells nothing.
+Later, [[Yisraʾel|YisřāʾÉl]] commits itself in writing to follow the Tōřāh. The first signature is that of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], and the name of ḤăkhalYāh is there again (*Nehemiah* 10:2 (10:1)). Of ḤăkhalYāh himself, the Bible tells nothing.
 
 ## See also
 
-Children: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] and [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]].
+Children: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] and [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Children: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] and [[Ḥanani-frere-
 ## Source
 
 2446 · חֲכַלְיָה
+
+Nature : personne

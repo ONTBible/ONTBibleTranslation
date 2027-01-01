@@ -22,11 +22,11 @@ Cuando **YHWH** promete el país a [[ʾAvřām]], nombra diez pueblos que lo hab
 
 ## Unos vecinos fieles
 
-Los encontramos siempre muy cerca de [[Yisraʾel|Yisřāʾél]], y casi nunca mezclados con él:
+Los encontramos siempre muy cerca de [[Yisraʾel|YisřāʾÉl]], y casi nunca mezclados con él:
 
 - a la familia del suegro de [[Mosheh|Moshèh]] la llaman *Qénī* (*Jueces* 1:16);
 - [[Yaʿel|Yāʿél]], la **ʾishshāh** de [[Ḥever-le-Qeni|Ḥèvèř]] el Qénī, recibe en su tienda a un comandante enemigo que huye, y lo mata con una estaca (*Jueces* 4:17-21);
-- [[Shaʾul-fils-de-Qish|Shāʾūl]], antes de atacar a los vecinos de ellos, les dice que se alejen: «*tú actuaste con **ḥèsèd** con todos los hijos de [[Yisraʾel|Yisřāʾél]], cuando subían de [[Mitsřayim]]*» (*1 Samuel* 15:6).
+- [[Shaʾul-fils-de-Qish|Shāʾūl]], antes de atacar a los vecinos de ellos, les dice que se alejen: «*tú actuaste con **ḥèsèd** con todos los hijos de [[Yisraʾel|YisřāʾÉl]], cuando subían de [[Mitsřayim]]*» (*1 Samuel* 15:6).
 
 Un pueblo de la lista, y sin embargo un amigo. ==Se recuerda lo que hicieron en el camino.==
 
@@ -46,3 +46,5 @@ El nombre vecino: [[Qayin]], y [[Tūval-Qayin]], que trabaja el bronce y el hier
 ## Source
 
 7017 · קֵינִי
+
+Nature : peuple

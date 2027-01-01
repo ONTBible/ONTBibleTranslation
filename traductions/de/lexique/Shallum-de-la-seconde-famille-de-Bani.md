@@ -15,7 +15,7 @@
 
 ## Ein Torhüter und er
 
-Zwei Shallūm werden aufgeschrieben, weil sie fremde Frauen geheiratet haben. [[Shallum-portier-marie-à-une-etrangere|Der eine]] bewacht die Tore des Tempels (*Esra* 10:24). Der andere ist dieser hier, der fünfundzwanzigste aus der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esra* 10:42). Der Name ist einer der häufigsten der Bibel: Dreizehn Männer tragen ihn, darunter [[Shallum-fils-de-Yavesh|Shallūm]], ein **mèlèkh** von [[Yisraʾel|Yisřāʾél]], ein König, der nur einen Monat regiert hat (*2. Könige* 15:13).
+Zwei Shallūm werden aufgeschrieben, weil sie fremde Frauen geheiratet haben. [[Shallum-portier-marie-à-une-etrangere|Der eine]] bewacht die Tore des Tempels (*Esra* 10:24). Der andere ist dieser hier, der fünfundzwanzigste aus der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esra* 10:42). Der Name ist einer der häufigsten der Bibel: Dreizehn Männer tragen ihn, darunter [[Shallum-fils-de-Yavesh|Shallūm]], ein **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], ein König, der nur einen Monat regiert hat (*2. Könige* 15:13).
 
 ## Derselbe Name
 
@@ -23,15 +23,15 @@ Zwölf weitere Personen tragen ihn.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, Sohn von Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, Sohn von Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, Onkel von Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, Onkel von YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, Torhüter, verheiratet mit einer Fremden]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, Vater von Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, Vater von Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, Vater von MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, Vater von YəḥizqiYYāhū]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, Sohn von Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, Sohn von Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, Sohn von Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, Sohn von Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, Sohn von Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, Sohn von YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, Sohn von Yāvésh]]
 
 ## Woher wir das wissen
@@ -45,3 +45,5 @@ Zwölf weitere Personen tragen ihn.
 — · שַׁלּוּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7967 gehört ihnen allen.
+
+Nature : personne

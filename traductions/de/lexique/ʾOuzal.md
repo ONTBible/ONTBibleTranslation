@@ -41,3 +41,5 @@ Das Haus: [[Yoqtān]], der Vater; [[ʿÉvèř]], der Großvater. Die Nachbarn in
 ## Source
 
 187 · אוּזָל
+
+Nature : personne · lieu

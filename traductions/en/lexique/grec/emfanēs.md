@@ -12,7 +12,7 @@ A thing was there, no one saw it, and now it is right before your eyes. It is (*
 
 [[Kefaʾ|Kéfāʾ]] says of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] that **ʾĔlohīm** raised him up on the third day “*and granted him to become* emfanēs” (*Acts of the Apostles* 10:40). ==Not to all the people==, he adds at once, but to witnesses who ate and drank with him.
 
-The other use quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*I became* emfanēs *to those who were not asking about me*” (*Romans* 10:20). Here the Hebrew has *nidřashtī*, from the verb “seek”: I let myself be sought (*Isaiah* 65:1). The Greek moves from seeking to seeing.
+The other use quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*I became* emfanēs *to those who were not asking about me*” (*Romans* 10:20). Here the Hebrew has *nidřashtī*, from the verb “seek”: I let myself be sought (*Isaiah* 65:1). The Greek moves from seeking to seeing.
 
 ## How we know this
 

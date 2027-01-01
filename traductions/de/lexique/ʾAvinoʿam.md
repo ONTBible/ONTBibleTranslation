@@ -37,3 +37,5 @@ Der Sohn: [[Baraq|Bāřāq]].
 ## Source
 
 42 · אֲבִינֹעַם
+
+Nature : personne

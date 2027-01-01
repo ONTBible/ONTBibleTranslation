@@ -10,7 +10,7 @@ Uno se agarra a una cuerda. Uno toma una tarea en sus manos. El verbo (*antilamb
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo pone frente a varios verbos hebreos, sin que ninguno domine. Dicen «sujetar con firmeza», «empuñar», «apoyar», «cargar».
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] dice que **ʾĔlohīm** «antelabeto de [[Yisraʾel|Yisřāʾél]], *su siervo*» (*Lucas* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] les muestra las manos a los ancianos de [[Efesos]]. Han trabajado para él y para sus compañeros, y «*es así, con ese esfuerzo, como hay que* antilambanesthai *de los débiles*» (*Hechos de los Apóstoles* 20:35).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] dice que **ʾĔlohīm** «antelabeto de [[Yisraʾel|YisřāʾÉl]], *su siervo*» (*Lucas* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] les muestra las manos a los ancianos de [[Efesos]]. Han trabajado para él y para sus compañeros, y «*es así, con ese esfuerzo, como hay que* antilambanesthai *de los débiles*» (*Hechos de los Apóstoles* 20:35).
 
 El tercer uso se entiende de dos maneras. En *1 Timoteo* 6:2, los amos *antilambanomenoi* del beneficio pueden ser los que lo aprovechan, o los que se dedican a él.
 

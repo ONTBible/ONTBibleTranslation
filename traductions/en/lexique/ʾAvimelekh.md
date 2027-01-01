@@ -30,7 +30,7 @@ And if he does not give her back: *mōth tāmūth*, ==die, you will die==.
 
 ʾĂvīmèlèkh gets up early, gives back [[Sāřāh]], and ==demands an explanation== from [[ʾAvřāhām]]: “*what did you see, to do this thing?*” It is the **gōy** who reproaches, and the man of the promise who explains himself.
 
-Then [[ʾAvřāhām]] prays, and **ʾĔlohīm** ==heals== ʾĂvīmèlèkh, his **ʾishshāh** and his servant women — the verb is *řāfāʾ*, the one heard in the **shém** of [[Řāfāʾél]]. For **YHWH** had closed every womb in his house.
+Then [[ʾAvřāhām]] prays, and **ʾĔlohīm** ==heals== ʾĂvīmèlèkh, his **ʾishshāh** and his servant women — the verb is *řāfāʾ*, the one heard in the **shém** of [[ŘāfāʾÉl]]. For **YHWH** had closed every womb in his house.
 
 ## What follows
 
@@ -38,7 +38,7 @@ Later, ʾĂvīmèlèkh comes back with [[Pikhol|Pīkhol]], the commander of his 
 
 ## The other ʾĂvīmèlèkh
 
-The **shém** comes back in the book of Judges, borne by ==a son of [[Gidʿōn]]==. His father, who had refused to reign over [[Yisraʾel|Yisřāʾél]] (Judges 8:23), nevertheless gave him this name: “my father is **mèlèkh**” (Judges 8:31). He kills his seventy brothers on a single stone and makes himself king in [[Shekhem|Shəkhèm]]. He dies after an **ʾishshāh** throws a millstone down on him from the top of a tower (Judges 9). He is not the same man.
+The **shém** comes back in the book of Judges, borne by ==a son of [[Gidʿōn]]==. His father, who had refused to reign over [[Yisraʾel|YisřāʾÉl]] (Judges 8:23), nevertheless gave him this name: “my father is **mèlèkh**” (Judges 8:31). He kills his seventy brothers on a single stone and makes himself king in [[Shekhem|Shəkhèm]]. He dies after an **ʾishshāh** throws a millstone down on him from the top of a tower (Judges 9). He is not the same man.
 
 ## See also
 
@@ -62,3 +62,5 @@ One other person bears it.
 — · אֲבִימֶלֶךְ
 
 Several people bear this name; the number 40 belongs to all of them.
+
+Nature : personne

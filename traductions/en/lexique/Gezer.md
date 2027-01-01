@@ -27,7 +27,7 @@ In *1 Chronicles* 20:4, this is where [[Sibbekhay|Sibbəkhay]] kills a huge warr
 
 ## What the ground has kept
 
-A king of [[Mitsrayim|Mitsřayim]], Merneptah, already boasts on a stone of having taken Gèzèř. The same stone names [[Yisraʾel|Yisřāʾél]].
+A king of [[Mitsrayim|Mitsřayim]], Merneptah, already boasts on a stone of having taken Gèzèř. The same stone names [[Yisraʾel|YisřāʾÉl]].
 
 Near the mound, rocks were found on which someone had carved “*boundary of Gèzèř*”. That is how we can be sure of the place.
 
@@ -47,3 +47,5 @@ Its king: [[Horam|Hořām]]. The one who rebuilds it: [[Shelomoh|Shəlomoh]]. Th
 ## Source
 
 1507 · גֶּזֶר
+
+Nature : lieu

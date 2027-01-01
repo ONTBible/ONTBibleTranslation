@@ -27,3 +27,5 @@ Shamhūth（シャㇺフーㇲ゚）は、第五の月の部隊24000人の**sař
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

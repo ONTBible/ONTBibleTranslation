@@ -14,11 +14,11 @@ En pleno mediodía, «*hubo* skotos *sobre toda la* **ʾèřèts** *hasta la hor
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea con gran constancia. De los 87 usos comparados, 68 tienen (*ḥoshèkh* / חֹשֶׁךְ | *skotos* / σκότος). ==Es la oscuridad tendida sobre el abismo antes de la primera palabra== (*Génesis* 1:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parece pensar en esa escena cuando habla de **ʾĔlohīm** «*que dijo: del* skotous *brillará la luz*» (*2 Corintios* 4:6). También es *ḥoshèkh* lo que lleva el hebreo de [[Yoʾel|Yōʾél]], citado por [[Kefaʾ|Kéfāʾ]]: «*el sol se convertirá en* skotos» (*Hechos de los Apóstoles* 2:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parece pensar en esa escena cuando habla de **ʾĔlohīm** «*que dijo: del* skotous *brillará la luz*» (*2 Corintios* 4:6). También es *ḥoshèkh* lo que lleva el hebreo de [[Yoʾel|YōʾÉl]], citado por [[Kefaʾ|Kéfāʾ]]: «*el sol se convertirá en* skotos» (*Hechos de los Apóstoles* 2:20).
 
 ### Una oscuridad donde se vive
 
-La palabra dice también una situación. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] anuncia una luz venida de lo alto, «*para brillar sobre los que están sentados en el* skotei *y la sombra de la muerte*» (*Lucas* 1:79). En otro lugar, es algo que se elige: «*los hombres amaron el* skotos *más que la luz*» (*Juan* 3:19).
+La palabra dice también una situación. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] anuncia una luz venida de lo alto, «*para brillar sobre los que están sentados en el* skotei *y la sombra de la muerte*» (*Lucas* 1:79). En otro lugar, es algo que se elige: «*los hombres amaron el* skotos *más que la luz*» (*Juan* 3:19).
 
 La carta a los Efesios ya ni siquiera dice «en»: «*antes ustedes eran* skotos, *y ahora son luz en el Señor*» (*Efesios* 5:8).
 

@@ -20,7 +20,7 @@
 
 Luego [[Yosef-fils-de-Yaʿaqov|Yōséf]] los lleva ante él: el mayor, [[Menashsheh-fils-de-Yosef|Mənashshèh]], hacia la mano derecha del anciano; el menor, ʾÈfřayim, hacia su izquierda. El anciano ==cruza las manos== (*sikkél ʾèth-yādāw*). Pone la derecha sobre la cabeza de ʾÈfřayim, «*que era el más joven*», y la izquierda sobre [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Génesis 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] quiere corregir el gesto. El padre se niega: «*lo sé, hijo mío, lo sé*» (Génesis 48:19).
 
-Y los dota: «*por ti dotará [[Yisraʾel|Yisřāʾél]], diciendo: que **ʾĔlohīm** te ponga como a ʾÈfřayim y como a [[Menashsheh-fils-de-Yosef|Mənashshèh]]*» (Génesis 48:20). ==Pone a ʾÈfřayim delante.== Es otra vez el menor quien pasa — como [[Yitsḥāq]] delante de [[Yishmaʿeʾl|Yishmāʿéʾl]], como [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] delante de [[ʿÉsāw]].
+Y los dota: «*por ti dotará [[Yisraʾel|YisřāʾÉl]], diciendo: que **ʾĔlohīm** te ponga como a ʾÈfřayim y como a [[Menashsheh-fils-de-Yosef|Mənashshèh]]*» (Génesis 48:20). ==Pone a ʾÈfřayim delante.== Es otra vez el menor quien pasa — como [[Yitsḥāq]] delante de [[Yishmaʿeʾl|YishmāʿÉʾl]], como [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] delante de [[ʿÉsāw]].
 
 ## Un padre de luto
 
@@ -32,7 +32,7 @@ Luego va a su mujer, nace un hijo, y lo llama [[Beriʿah-fils-d-ʾEfrayim|Bəř�
 
 Su hermano mayor: [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-El que cruza las manos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], a quien el relato llama aquí [[Yisraʾel|Yisřāʾél]].
+El que cruza las manos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], a quien el relato llama aquí [[Yisraʾel|YisřāʾÉl]].
 
 Lo que llegará a ser su nombre: [[ʾÈfřayim]], la tribu, luego el reino del septentrión.
 
@@ -48,3 +48,5 @@ La palabra que lleva su **shém**: **ʿŏnī**, el doblegamiento del país donde
 — · אֶפְרַיִם
 
 El nombre designa mucho más a menudo a la tribu y al reino que al hombre del que lo tienen.
+
+Nature : personne · peuple

@@ -14,7 +14,7 @@
 
 ## The city of kings
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] first defeats the king of this city (*Joshua* 12:24). Much later, the kingdom of [[Yisraʾel|Yisřāʾél]] breaks away from [[Yehudah|Yəhūdāh]]. Its first **mèlèkh**, its king, is [[Yarovʿam|Yāřovʿām]]. One of his sons is sick. The **ʾishshāh** of [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|his wife]], goes to consult the **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] to find out whether the boy will live. She comes home to Tiřtsāh. At the moment she crosses the threshold of the house, the child dies (*1 Kings* 14:17).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] first defeats the king of this city (*Joshua* 12:24). Much later, the kingdom of [[Yisraʾel|YisřāʾÉl]] breaks away from [[Yehudah|Yəhūdāh]]. Its first **mèlèkh**, its king, is [[Yarovʿam|Yāřovʿām]]. One of his sons is sick. The **ʾishshāh** of [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|his wife]], goes to consult the **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] to find out whether the boy will live. She comes home to Tiřtsāh. At the moment she crosses the threshold of the house, the child dies (*1 Kings* 14:17).
 
 [[Baʿshaʾ|Baʿshāʾ]] reigns there for twenty-four years and is buried there (*1 Kings* 15:33; 16:6). His son [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] drinks there until he is drunk, in the house of [[ʾArtsaʾ|ʾAřtsāʾ]], the steward of the palace. [[Zimri-melekh-pendant-sept-jours|Zimřī]], who commands half of the chariots, comes in and kills him (*1 Kings* 16:9-10).
 
@@ -52,3 +52,5 @@ The woman with the same name: [[Tirtsah|Tiřtsāh]], daughter of [[Tselofḥad|T
 ## Source
 
 8656 · תִּרְצָה
+
+Nature : lieu

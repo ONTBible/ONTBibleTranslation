@@ -35,7 +35,7 @@ Son fils : [[Akheim]].
 
 Sept autres personnes le portent.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous NəḥèmYāh]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, fils de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, fils de ʾImméř]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, le kohén de Dāwid]]
@@ -55,3 +55,5 @@ Sept autres personnes le portent.
 G4524 · Σαδώκ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

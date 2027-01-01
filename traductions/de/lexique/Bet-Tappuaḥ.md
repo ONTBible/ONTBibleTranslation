@@ -36,3 +36,5 @@ Ein Mann aus [[Yehudah|Yəhūdāh]], der den Namen der Frucht trägt: [[Tappua�
 ## Source
 
 1054 · בֵּית תַּפּוּחַ
+
+Nature : lieu

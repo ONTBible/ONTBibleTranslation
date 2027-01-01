@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · שַׁמָּא
 
 Plusieurs personnes portent ce nom ; le numéro 8037 est le leur à toutes.
+
+Nature : personne

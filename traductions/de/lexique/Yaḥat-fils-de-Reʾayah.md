@@ -1,4 +1,4 @@
-# Yaḥath, Sohn von Řəʾāyāh
+# Yaḥath, Sohn von ŘəʾāYāh
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Ein Vorfahr der Leute von Tsořʿāh
 
-Die ersten Kapitel von *1. Chronik* ordnen jeden Stamm nach Familien, und oft jede Familie nach Dörfern. Yaḥath gehört zum Stamm [[Yehudah|Yəhūdāh]]. Sein Vater [[ha-Roʾeh|Řəʾāyāh]] ist ein Sohn von [[Shoval-fils-de-Ḥur|Shōvāl]]. Er selbst hat zwei Söhne, [[ʾAḥumay|ʾĂḥūmay]] und [[Lahad|Lāhad]]. Aus ihnen gehen „*die Familien des [[Tsorʿah|Tsāřəʿāthī]]*“ hervor, die Leute von [[Tsorʿah|Tsořʿāh]] (*1. Chronik* 4:2). Die anderen Yaḥath der Bibel gehören zum Stamm [[Lewi|Léwī]].
+Die ersten Kapitel von *1. Chronik* ordnen jeden Stamm nach Familien, und oft jede Familie nach Dörfern. Yaḥath gehört zum Stamm [[Yehudah|Yəhūdāh]]. Sein Vater [[ha-Roʾeh|ŘəʾāYāh]] ist ein Sohn von [[Shoval-fils-de-Ḥur|Shōvāl]]. Er selbst hat zwei Söhne, [[ʾAḥumay|ʾĂḥūmay]] und [[Lahad|Lāhad]]. Aus ihnen gehen „*die Familien des [[Tsorʿah|Tsāřəʿāthī]]*“ hervor, die Leute von [[Tsorʿah|Tsořʿāh]] (*1. Chronik* 4:2). Die anderen Yaḥath der Bibel gehören zum Stamm [[Lewi|Léwī]].
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Vier weitere Personen tragen ihn.
 — · יַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3189 gehört ihnen allen.
+
+Nature : personne

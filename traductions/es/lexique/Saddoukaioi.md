@@ -46,3 +46,5 @@ El otro partido: [[Farisaioi|Pəřūshīm]]. El **kohén gādōl** de aquel tiem
 ## Source
 
 G4523 · Σαδδουκαῖος
+
+Nature : peuple

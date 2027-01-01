@@ -13,7 +13,7 @@
 
 ## One feast too many
 
-[[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] does not wait: he is already saying, “*I am the one who will reign*” (*1 Kings* 1:5). He chooses a stone, outside the city, beside the spring of [[ʿEn-Rogel|ʿÉn-Řogél]]. There he slaughters sheep, oxen and fattened animals. He invites his brothers and the men of [[Yehudah|Yəhūdāh]] who serve the **mèlèkh** (*1 Kings* 1:9).
+[[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniYYāhū]] does not wait: he is already saying, “*I am the one who will reign*” (*1 Kings* 1:5). He chooses a stone, outside the city, beside the spring of [[ʿEn-Rogel|ʿÉn-Řogél]]. There he slaughters sheep, oxen and fattened animals. He invites his brothers and the men of [[Yehudah|Yəhūdāh]] who serve the **mèlèkh** (*1 Kings* 1:9).
 
 He leaves a few people out on purpose, among them his brother [[Shelomoh|Shəlomoh]] (*1 Kings* 1:10). ==When the meal ends, it is [[Shelomoh|Shəlomoh]] who is already king== (*1 Kings* 1:39-41).
 
@@ -23,7 +23,7 @@ At the foot of [[Yerushalayim|Yəřūshālayim]], near the spring. The stone has
 
 ## See also
 
-The spring close by: [[ʿEn-Rogel|ʿÉn-Řogél]]. The one who invites: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+The spring close by: [[ʿEn-Rogel|ʿÉn-Řogél]]. The one who invites: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ The spring close by: [[ʿEn-Rogel|ʿÉn-Řogél]]. The one who invites: [[ʾAdon
 ## Source
 
 2120 · זֹחֶלֶת
+
+Nature : lieu

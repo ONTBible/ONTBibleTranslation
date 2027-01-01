@@ -14,7 +14,7 @@
 
 ## Die Hand darauf
 
-Nach drei Monaten Untersuchung ist die Liste der Männer, die mit fremden Frauen verheiratet sind, fertig. Die **kohănīm** stehen am Anfang. ʾĔlīʿèzèř ist der zweite, nach [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Esra* 10:18). Er ist aus der Familie von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], dem Hohen **kohén** der ersten Rückkehr.
+Nach drei Monaten Untersuchung ist die Liste der Männer, die mit fremden Frauen verheiratet sind, fertig. Die **kohănīm** stehen am Anfang. ʾĔlīʿèzèř ist der zweite, nach [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh]] (*Esra* 10:18). Er ist aus der Familie von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], dem Hohen **kohén** der ersten Rückkehr.
 
 Er und die Seinen „*gaben ihre Hand*“: Sie verpflichten sich, ihre Frauen wegzuschicken. Sie bringen einen Widder für ihre Schuld dar (*Esra* 10:19). Was aus diesen Frauen geworden ist, erzählt das Buch nicht.
 
@@ -44,3 +44,5 @@ Zehn weitere Personen tragen ihn.
 — · אֱלִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 461 gehört ihnen allen.
+
+Nature : personne

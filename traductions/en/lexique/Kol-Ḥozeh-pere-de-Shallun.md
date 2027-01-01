@@ -23,7 +23,7 @@ Son: [[Shallun|Shallūn]].
 
 One other person bears it.
 
-- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh, son of Ḥăzāyāh]]
+- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh, son of ḤăzāYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · כׇּל־חֹזֶה
 
 Several people bear this name; the number 3626 belongs to all of them.
+
+Nature : personne

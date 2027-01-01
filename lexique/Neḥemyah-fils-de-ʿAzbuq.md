@@ -1,4 +1,4 @@
-# Nəḥèmyāh, fils de ʿAzbūq
+# NəḥèmYāh, fils de ʿAzbūq
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) veut dire « Yāh console ». Yāh est une forme courte de **YHWH**.
+(*NəḥèmYāh* / נְחֶמְיָה) veut dire « Yāh console ». Yāh est une forme courte de **YHWH**.
 
 ## Près des tombeaux
 
-Ce Nəḥèmyāh n'est pas [[Neḥemyah-fils-de-Ḥakhalyah|celui qui dirige le chantier]]. Il est le **sař**, le chef, de la moitié du district de [[Bet-Tsur|Béth Tsūř]], une ville des montagnes de [[Yehudah|Yəhūdāh]]. Sa part de muraille passe dans un quartier ancien. Elle va jusqu'en face des tombeaux de la famille de [[Dawid|Dāwid]], puis jusqu'au « *bassin qu'on a fait* », et jusqu'à la « *maison des **gibbōřīm*** », les guerriers (*Néhémie* 3:16). Le livre n'explique pas ce qu'était cette maison.
+Ce NəḥèmYāh n'est pas [[Neḥemyah-fils-de-Ḥakhalyah|celui qui dirige le chantier]]. Il est le **sař**, le chef, de la moitié du district de [[Bet-Tsur|Béth Tsūř]], une ville des montagnes de [[Yehudah|Yəhūdāh]]. Sa part de muraille passe dans un quartier ancien. Elle va jusqu'en face des tombeaux de la famille de [[Dawid|Dāwid]], puis jusqu'au « *bassin qu'on a fait* », et jusqu'à la « *maison des **gibbōřīm*** », les guerriers (*Néhémie* 3:16). Le livre n'explique pas ce qu'était cette maison.
 
 ## Voir aussi
 
@@ -25,8 +25,8 @@ Sa maison : [[ʿAzbuq|ʿAzbūq]] son père.
 
 Deux autres personnes le portent.
 
-- [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh, fils de Ḥăkhalyāh]]
-- [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh, venu avec Zəřubbāvèl]]
+- [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh, fils de ḤăkhalYāh]]
+- [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh, venu avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Deux autres personnes le portent.
 — · נְחֶמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5166 est le leur à toutes.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥānān, jefe nombrado después de Pəlatyāh
+# Ḥānān, jefe nombrado después de PəlatYāh
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## Tres Ḥānān en un documento
 
-Ḥānān está escrito tres veces entre los que sellan el compromiso. [[Ḥanan-qui-explique-la-torah|El primero]] es un hombre de [[Lewi|Léwī]] (*Nehemías* 10:11 (10:10)). Los otros dos son jefes del pueblo. Este está entre [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] y [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemías* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|El otro]] viene cuatro versículos más adelante.
+Ḥānān está escrito tres veces entre los que sellan el compromiso. [[Ḥanan-qui-explique-la-torah|El primero]] es un hombre de [[Lewi|Léwī]] (*Nehemías* 10:11 (10:10)). Los otros dos son jefes del pueblo. Este está entre [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh]] y [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh]] (*Nehemías* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|El otro]] viene cuatro versículos más adelante.
 
 No se sabe ni de quién es hijo ni qué familia dirige.
 
@@ -26,7 +26,7 @@ Otras nueve personas lo llevan.
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, hijo o hija de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, hijo de ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, hijo de Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, hijo de Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, que explica la tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, que firma antes que ʿĀnān]]
@@ -42,3 +42,5 @@ Otras nueve personas lo llevan.
 — · חָנָן
 
 Varias personas llevan este nombre; el número 2605 es el de todas ellas.
+
+Nature : personne

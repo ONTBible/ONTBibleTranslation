@@ -16,7 +16,7 @@ The texts never say ==whose twin he is==. The name points to a bond whose other 
 
 ## What the Bəsōřōth do with it
 
-He appears in the four lists of the Twelve (*Matthew* 10:3; *Mark* 3:18; *Luke* 6:15; *Acts of the Apostles* 1:13), and in the first three, right next to [[Mattityahu|Mattithyāhū]]. For the rest, *John* alone has him speak — three times, and each time ==to say something simple, out loud==.
+He appears in the four lists of the Twelve (*Matthew* 10:3; *Mark* 3:18; *Luke* 6:15; *Acts of the Apostles* 1:13), and in the first three, right next to [[Mattityahu|MattithYāhū]]. For the rest, *John* alone has him speak — three times, and each time ==to say something simple, out loud==.
 
 The first time, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] decides to go back to [[Yehudah|Yəhūdāh]], where people tried to stone him shortly before. The others remind him of the danger. Toma says: “*let us go too, to die with him*” (*John* 11:16).
 
@@ -30,7 +30,7 @@ We find him one last time by the lake, among those who have gone back to fishing
 
 ## See also
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Řivqāh]], for the first twins of the corpus. [[Mattityahu|Mattithyāhū]], with whom the lists pair him. [[Kéfāʾ]], with whom he goes back to fishing. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Řivqāh]], for the first twins of the corpus. [[Mattityahu|MattithYāhū]], with whom the lists pair him. [[Kéfāʾ]], with whom he goes back to fishing. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## How we know this
 
@@ -52,3 +52,5 @@ Langue : araméen
 The name comes to us only from the Greek of the *Bəsōřōth*, Θωμᾶς, which transcribes an Aramaic word — and *John* translates it into Greek at once, Δίδυμος. ==No Hebrew number can be given to it==, and the exact vowel of the Aramaic cannot be given without inventing it.
 
 Root: 8380 · *təʾōm*, the twin, which the Hebrew text has four times: twice in *Genesis* (25:24; 38:27), twice in the *Song of Songs*, for the twin young of a gazelle.
+
+Nature : personne

@@ -19,13 +19,13 @@ El relato dice lo que [[Shaʾul-fils-de-Qish|Shāʾūl]] tiene en mente. Espera 
 
 ## Dada a otro
 
-[[Dawid|Dāwid]] responde que él es muy poca cosa para convertirse en yerno del **mèlèkh**. Llegado el momento, Méřav es entregada a [[ʿAdriʾel|ʿAdřīʾél]] (*1 Samuel* 18:19). Nadie explica por qué, y no se sabe qué piensa ella. Es con su hermana [[Mikhal|Mīkhal]] con quien se casa [[Dawid|Dāwid]].
+[[Dawid|Dāwid]] responde que él es muy poca cosa para convertirse en yerno del **mèlèkh**. Llegado el momento, Méřav es entregada a [[ʿAdriʾel|ʿAdřīʾÉl]] (*1 Samuel* 18:19). Nadie explica por qué, y no se sabe qué piensa ella. Es con su hermana [[Mikhal|Mīkhal]] con quien se casa [[Dawid|Dāwid]].
 
 ## Cinco hijos condenados a muerte
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] había hecho morir a gente de [[Givʿon|Givʿōn]]. Años después, ellos reclaman a siete hombres de su familia. [[Dawid|Dāwid]] les entrega a dos hijos de [[Shaʾul-fils-de-Qish|Shāʾūl]] y a cinco de sus nietos, hijos de [[ʿAdriʾel|ʿAdřīʾél]] (*2 Samuel* 21:8).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] había hecho morir a gente de [[Givʿon|Givʿōn]]. Años después, ellos reclaman a siete hombres de su familia. [[Dawid|Dāwid]] les entrega a dos hijos de [[Shaʾul-fils-de-Qish|Shāʾūl]] y a cinco de sus nietos, hijos de [[ʿAdriʾel|ʿAdřīʾÉl]] (*2 Samuel* 21:8).
 
-El hebreo dice que su madre es [[Mikhal|Mīkhal]]. Pero [[Mikhal|Mīkhal]] no tuvo hijos (*2 Samuel* 6:23), y [[ʿAdriʾel|ʿAdřīʾél]] es el marido de Méřav. Por eso varias traducciones escriben aquí «Méřav».
+El hebreo dice que su madre es [[Mikhal|Mīkhal]]. Pero [[Mikhal|Mīkhal]] no tuvo hijos (*2 Samuel* 6:23), y [[ʿAdriʾel|ʿAdřīʾÉl]] es el marido de Méřav. Por eso varias traducciones escriben aquí «Méřav».
 
 ## Ver también
 
@@ -33,7 +33,7 @@ Sus padres: [[Shaʾul-fils-de-Qish|Shāʾūl]], su padre, y [[ʾAḥinoʿam-fill
 
 Sus hermanos y hermanas: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]], [[Malki-Shuaʿ|Malkī-Shūaʿ]], [[Mikhal|Mīkhal]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]], [[ʾArmoni|ʾAřmonī]] y [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]].
 
-Su **ʾīsh**: [[ʿAdriʾel|ʿAdřīʾél]].
+Su **ʾīsh**: [[ʿAdriʾel|ʿAdřīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Su **ʾīsh**: [[ʿAdriʾel|ʿAdřīʾél]].
 ## Source
 
 4764 · מֵרַב
+
+Nature : personne

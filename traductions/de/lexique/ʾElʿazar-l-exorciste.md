@@ -14,7 +14,7 @@
 
 ## Außerhalb des Korpus
 
-Dieser Mann ==steht in keinem Buch des Korpus==. Man kennt ihn nur durch einen jüdischen Historiker vom Ende des ersten Jahrhunderts, *Yōséf bén Mattithyāhū* (Josephus), der auf Griechisch schreibt und von ihm erzählt als von ==etwas, das er gesehen hat== (*Ioudaikē arkhaiologia*, VIII, 46-48).
+Dieser Mann ==steht in keinem Buch des Korpus==. Man kennt ihn nur durch einen jüdischen Historiker vom Ende des ersten Jahrhunderts, *Yōséf bén MattithYāhū* (Josephus), der auf Griechisch schreibt und von ihm erzählt als von ==etwas, das er gesehen hat== (*Ioudaikē arkhaiologia*, VIII, 46-48).
 
 ## Die Szene
 
@@ -22,7 +22,7 @@ Es geschieht vor *Vespasianus* (Vespasian), seinen Söhnen, seinen Offizieren un
 
 Die Handlung ist genau beschrieben. Er hält dem Besessenen ==einen Ring, der unter seiner Fassung eine Wurzel birgt==, an die Nase — eine von denen, die [[Shelomoh|Shəlomoh]] angegeben hatte, sagt der Historiker —, und er zieht das Ding durch die Nasenlöcher heraus. Der Mann fällt um. ʾÈlʿāzāř beschwört das Ding, nie mehr in ihn zurückzukehren, wobei er [[Shelomoh|Shəlomoh]] nennt und die Beschwörungen spricht, die [[Shelomoh|Shəlomoh]] nach den Worten des Historikers verfasst hatte.
 
-Dann will er, dass die Zeugen etwas sehen. Er stellt in der Nähe ==einen Becher oder ein Becken voll Wasser== auf und befiehlt dem Ding, es beim Ausfahren umzustoßen. *Yōséf bén Mattithyāhū* schreibt, dass es geschah.
+Dann will er, dass die Zeugen etwas sehen. Er stellt in der Nähe ==einen Becher oder ein Becken voll Wasser== auf und befiehlt dem Ding, es beim Ausfahren umzustoßen. *Yōséf bén MattithYāhū* schreibt, dass es geschah.
 
 ## Was der Historiker zeigen will
 
@@ -44,4 +44,6 @@ Der, dessen Namen er anruft: [[Shelomoh|Shəlomoh]].
 
 — · אֶלְעָזָר
 
-Sein Name kommt zu uns nur aus dem Griechischen von *Yōséf bén Mattithyāhū*, Ἐλεάζαρος. Die Wörterbücher geben dem hebräischen Namen die Nummer 499.
+Sein Name kommt zu uns nur aus dem Griechischen von *Yōséf bén MattithYāhū*, Ἐλεάζαρος. Die Wörterbücher geben dem hebräischen Namen die Nummer 499.
+
+Nature : personne

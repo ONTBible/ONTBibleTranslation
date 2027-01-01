@@ -31,3 +31,5 @@
 ## Source
 
 7719 · שֹׁהַם
+
+Nature : personne

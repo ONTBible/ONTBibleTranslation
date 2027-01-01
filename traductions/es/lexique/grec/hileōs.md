@@ -11,7 +11,7 @@
 
 Un dios se inclina a favor de alguien, está bien dispuesto: es (*hileōs* / ἵλεως), «favorable». Los griegos lo decían sobre todo de los dioses, a veces de los hombres.
 
-La carta a los Hebreos cita una promesa de [[Yirmeyahu|Yiřməyāhū]]: «*seré* hileōs *con sus injusticias, y de sus* **ḥattāʾth** *no me acordaré más*» (*Hebreos* 8:12). El hebreo tiene aquí *ʾèslaḥ*, «perdonaré» (*Jeremías* 31:34).
+La carta a los Hebreos cita una promesa de [[Yirmeyahu|YiřməYāhū]]: «*seré* hileōs *con sus injusticias, y de sus* **ḥattāʾth** *no me acordaré más*» (*Hebreos* 8:12). El hebreo tiene aquí *ʾèslaḥ*, «perdonaré» (*Jeremías* 31:34).
 
 El otro uso sorprende. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] anuncia que tiene que sufrir y que lo van a matar. [[Kefaʾ|Kéfāʾ]] se lo lleva aparte: «¡Hileōs *contigo, Señor*! *No, eso no te pasará*» (*Mateo* 16:22). Se sobrentiende «que **ʾĔlohīm** te sea favorable». Es una exclamación: «¡lejos de ti tal cosa!». La Septuaginta, la traducción griega, traduce así varias veces el hebreo *ḥālīlāh*, el grito de quien rechaza una idea, como en *2 Samuel* 20:20.
 

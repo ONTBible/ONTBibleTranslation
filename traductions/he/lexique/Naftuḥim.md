@@ -33,3 +33,5 @@
 ## Source
 
 5320 · נַפְתֻּחִים
+
+Nature : peuple

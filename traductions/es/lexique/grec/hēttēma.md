@@ -12,7 +12,7 @@ Cuando a uno lo han vencido, queda un resultado: una derrota, una pérdida. Es e
 
 Unos miembros del **qāhāl** de [[Korinthos]] se llevan unos a otros ante los jueces. [[Shaʾul-de-Tarsos|Shāʾūl]] les escribe: «*Ya es del todo un* hēttēma *para ustedes tener pleitos los unos con los otros*» (*1 Corintios* 6:7). Y enseguida pregunta: «*¿Por qué no dejar más bien que les hagan una injusticia?*»
 
-A los romanos les habla de los de [[Yisraʾel|Yisřāʾél]] que tropezaron: «*si su paso en falso es la riqueza del mundo, y su* hēttēma *la riqueza de los* **gōyim**» (*Romanos* 11:12). «*Cuánto más*», continúa, su *plērōma*, su plenitud. Por esa palabra, algunos entienden aquí «disminución»; otros mantienen «derrota».
+A los romanos les habla de los de [[Yisraʾel|YisřāʾÉl]] que tropezaron: «*si su paso en falso es la riqueza del mundo, y su* hēttēma *la riqueza de los* **gōyim**» (*Romanos* 11:12). «*Cuánto más*», continúa, su *plērōma*, su plenitud. Por esa palabra, algunos entienden aquí «disminución»; otros mantienen «derrota».
 
 ## Cómo lo sabemos
 

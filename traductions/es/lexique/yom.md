@@ -54,7 +54,7 @@ En plural, *yāmīm*, la palabra dice lo que dura una vida: «*todos los días d
 
 ## Formes
 
-yom · be-yom · yamim · yāmīm
+yom · be-yom
 
 ## Source
 

@@ -17,7 +17,7 @@
 
 ## 最后一站
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）毁了。[[Bavel|Bāvèl]]（巴¯苇勒）任命了一位总督，[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯），而 [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]（易什玛¯蔼′勒）刚刚把他刺杀了。剩下的人害怕受罚。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）带着他们走：有士兵，有女人，有孩子。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）毁了。[[Bavel|Bāvèl]]（巴¯苇勒）任命了一位总督，[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯），而 [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]]（易什玛¯蔼′勒）刚刚把他刺杀了。剩下的人害怕受罚。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）带着他们走：有士兵，有女人，有孩子。
 
 “*他们去了，停在 Géřūth Kimhām（盖噜¯思·基姆哈¯姆），在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）旁边，要往 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去*”（*耶利米书* 41:17）。这也许是路边的一家客店。
 
@@ -36,3 +36,5 @@
 ## Source
 
 1628 · גֵּרוּת כִּמְהָם
+
+Nature : lieu

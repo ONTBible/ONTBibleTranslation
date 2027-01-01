@@ -23,7 +23,7 @@
 
 兄弟姐妹：[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]（亚赫萨¯°）、[[ʿIru|ʿĪřū]]（依¯噜¯）和 [[Naʿam|Nāʿam]]（纳¯亚姆）。
 
-他的孩子：[[Qenaz-fils-de-ʾElah|Qənaz]]（客纳兹），也许还有 [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]]（耶哈勒列勒埃勒）。
+他的孩子：[[Qenaz-fils-de-ʾElah|Qənaz]]（客纳兹），也许还有 [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]]（耶哈勒列勒埃勒）。
 
 ## 同名的人
 
@@ -45,3 +45,5 @@
 — · אֵלָה
 
 叫这个名字的不止一个人；编号 425 是他们共用的。
+
+Nature : personne

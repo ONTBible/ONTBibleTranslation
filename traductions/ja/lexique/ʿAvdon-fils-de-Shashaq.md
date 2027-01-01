@@ -16,13 +16,13 @@
 
 ʿAvdōn（ʿアヴドーン）は[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の四番目の息子です（*歴代誌上* 8:23）。七節先では、[[ʿAvdon-fils-aîne-de-Maʿakhah|別のʿAvdōn（ʿアヴドーン）]]が[[Givʿon|Givʿōn]]（ギヴʿオーン）の家族の長子です。こちらも[[Binyamin|Binyāmin]]（ビンヤーミン）の部族です（*歴代誌上* 8:30）。
 
-[[ʿAvdon-fils-de-Hillel|いちばん知られている人]]は、八年のあいだ[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）を導きました。四十人の息子と三十人の孫が、七十頭のろばに乗っていたと語られています（*士師記* 12:14）。
+[[ʿAvdon-fils-de-Hillel|いちばん知られている人]]は、八年のあいだ[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）を導きました。四十人の息子と三十人の孫が、七十頭のろばに乗っていたと語られています（*士師記* 12:14）。
 
 ## あわせて読む
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -43,3 +43,5 @@
 — · עַבְדּוֹן
 
 この名を持つ人は何人もいます。5658番は、その全員に共通の番号です。
+
+Nature : personne

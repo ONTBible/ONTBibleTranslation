@@ -27,3 +27,5 @@ Des années plus tard, à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], il prend la
 G13 · Ἅγαβος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἄγαβος.
+
+Nature : personne

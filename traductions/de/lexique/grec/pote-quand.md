@@ -14,7 +14,7 @@ Auch die Jünger stellen die Frage: „*Sag uns,* pote *das geschehen wird*“ (
 
 ### Bis wann
 
-Mit *heōs*, „bis“, wird aus der Frage eine Klage. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht hinter *pote* meistens (*mātay* / מָתַי | *pote* / πότε), an 28 von 39 verglichenen Stellen. Das Hebräische hat dieselbe Wendung: *ʿad mātay*, „bis wann“. [[ʾEliyyahu|ʾÉliyyāhū]] ruft sie dem Volk zu, das zwischen zwei Seiten hin und her hinkt (*1. Könige* 18:21).
+Mit *heōs*, „bis“, wird aus der Frage eine Klage. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht hinter *pote* meistens (*mātay* / מָתַי | *pote* / πότε), an 28 von 39 verglichenen Stellen. Das Hebräische hat dieselbe Wendung: *ʿad mātay*, „bis wann“. [[ʾEliyyahu|ʾÉliYYāhū]] ruft sie dem Volk zu, das zwischen zwei Seiten hin und her hinkt (*1. Könige* 18:21).
 
 Auch [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt: „*O Generation ohne Vertrauen,* heōs pote *werde ich bei euch sein?*“ (*Markus* 9:19). Und die, die man hingeschlachtet hat, schreien: „Heōs pote, *Herrscher,* **qādōsh** *und wahrhaftig, richtest du nicht* […] *?*“ (*Offenbarung* 6:10).
 

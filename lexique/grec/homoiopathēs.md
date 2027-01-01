@@ -14,7 +14,7 @@
 
 Le mot (*homoiopathēs* / ὁμοιοπαθής) joint *homoios*, « pareil », et la famille de *paskhō*, « subir, éprouver ». Il dit ==celui à qui il arrive la même chose qu'aux autres==. « De même nature » est plus abstrait que le grec, qui parle de ce que l'on ressent et de ce que l'on endure.
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'emploie à propos d'un **nāvīʾ** : « [[ʾEliyyahu|ʾÉliyyāhū]] *était un homme* homoiopathēs *à nous* » (*Jacques* 5:17). Il pria pour qu'il ne pleuve pas, et il ne plut pas sur l'**ʾèřèts** pendant trois ans et six mois.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'emploie à propos d'un **nāvīʾ** : « [[ʾEliyyahu|ʾÉliYYāhū]] *était un homme* homoiopathēs *à nous* » (*Jacques* 5:17). Il pria pour qu'il ne pleuve pas, et il ne plut pas sur l'**ʾèřèts** pendant trois ans et six mois.
 
 ## D'où nous le savons
 

@@ -26,3 +26,5 @@ Der Name ähnelt dem von [[Kleopas]], dem Wanderer von [[Emmaous]]. Der eine wir
 G2832 · Κλωπᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κλωπᾶς.
+
+Nature : personne

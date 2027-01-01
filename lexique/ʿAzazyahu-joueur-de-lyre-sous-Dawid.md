@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, joueur de lyre sous Dāwid
+# ʿĂzazYāhū, joueur de lyre sous Dāwid
 
 ## Prononciation
 
@@ -10,18 +10,18 @@
 
 ## Le **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) veut dire « **YHWH** est fort ». Il finit par Yāhū, une forme courte de **YHWH**.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) veut dire « **YHWH** est fort ». Il finit par Yāhū, une forme courte de **YHWH**.
 
 ## Le nom qui manquait
 
-Quatorze musiciens du second rang sont choisis pour le coffre de **YHWH** (*1 Chroniques* 15:18). ʿĂzazyāhū n'est pas dans cette liste. Trois versets plus loin, on distribue les instruments : huit harpes et six lyres, donc encore quatorze hommes. Cette fois, ʿĂzazyāhū est là, le dernier des joueurs de lyre (*1 Chroniques* 15:21). C'est [[Ben-musicien-du-coffre|Bén]] qui a disparu. L'un remplace-t-il l'autre ? Le texte ne le dit pas.
+Quatorze musiciens du second rang sont choisis pour le coffre de **YHWH** (*1 Chroniques* 15:18). ʿĂzazYāhū n'est pas dans cette liste. Trois versets plus loin, on distribue les instruments : huit harpes et six lyres, donc encore quatorze hommes. Cette fois, ʿĂzazYāhū est là, le dernier des joueurs de lyre (*1 Chroniques* 15:21). C'est [[Ben-musicien-du-coffre|Bén]] qui a disparu. L'un remplace-t-il l'autre ? Le texte ne le dit pas.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, père de Hōshéaʿ]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, surveillant sous Ḥizqiyyāhū]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, père de Hōshéaʿ]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 — · עֲזַזְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5812 est le leur à toutes.
+
+Nature : personne

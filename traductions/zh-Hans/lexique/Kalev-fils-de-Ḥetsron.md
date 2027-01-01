@@ -12,7 +12,7 @@
 
 ## Yəhūdāh（耶胡¯达¯°）的曾孙
 
-*历代志上* 的长名单，从 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）家开始。他的一个儿子 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨），生了 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）有三个儿子：长子 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒），后来会出 [[Dawid|Dāwid]]（达¯威德）的 [[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆），还有 Kālév（卡¯莱弗）。
+*历代志上* 的长名单，从 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）家开始。他的一个儿子 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨），生了 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）有三个儿子：长子 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒），后来会出 [[Dawid|Dāwid]]（达¯威德）的 [[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆），还有 Kālév（卡¯莱弗）。
 
 关于他，没有讲过打仗，也没有讲过远行。但是三兄弟里，没有谁的名字像他那样，连着这么多妻子、孩子和村子。
 
@@ -20,7 +20,7 @@
 
 第一位提到名字的 **ʾishshāh**（以什沙¯°）是 [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（亚˘祖¯瓦¯°）。她死了。Kālév（卡¯莱弗）就娶了 [[ʾEfratah|ʾÈfřāth]]（艾夫喇¯思），她给他生了 [[Ḥur-de-Yehudah|Ḥūř]]（户¯尔；*历代志上* 2:19）。
 
-==[[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）是 [[Betsalʾel|Bətsalʾél]]（伯察勒埃勒）的祖父==，[[Betsalʾel|Bətsalʾél]]（伯察勒埃勒）就是后来在荒漠里用金、银、宝石和木头制作 **YHWH** 的帐幕的那位匠人（*出埃及记* 35:30-33）。
+==[[Ḥur-de-Yehudah|Ḥūř]]（户¯尔）是 [[Betsalʾel|BətsalʾÉl]]（伯察勒埃勒）的祖父==，[[Betsalʾel|BətsalʾÉl]]（伯察勒埃勒）就是后来在荒漠里用金、银、宝石和木头制作 **YHWH** 的帐幕的那位匠人（*出埃及记* 35:30-33）。
 
 Kālév（卡¯莱弗）又和两个妾生了孩子。妾也是和他结合的女人，只是地位低一些：[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（蔼法¯°）和 [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（玛亚˘桦¯°；*历代志上* 2:46-48）。
 
@@ -36,13 +36,13 @@ Kālév（卡¯莱弗）又和两个妾生了孩子。妾也是和他结合的�
 
 两个人很像。两个都属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°），两个都和 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）有关。而且名单以这句话结束：“*Kālév（卡¯莱弗）的女儿是 [[ʿAkhsah-fille-de-Kalev-fils-de-Ḥetsron|ʿAkhsāh]]*（亚赫萨¯°）”（*历代志上* 2:49）。可是 [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]（亚赫萨¯°）也是 *约书亚记* 15:16 那个 [[Kalev|Kālév]]（卡¯莱弗）的女儿。
 
-然而，两人的父亲不同；而且 [[Betsalʾel|Bətsalʾél]]（伯察勒埃勒）的曾祖父不大可能就是那个探子，因为探子和 [[Betsalʾel|Bətsalʾél]]（伯察勒埃勒）是同时代的人。书里也许把两个同名的家族放到了一起。它没有解释。
+然而，两人的父亲不同；而且 [[Betsalʾel|BətsalʾÉl]]（伯察勒埃勒）的曾祖父不大可能就是那个探子，因为探子和 [[Betsalʾel|BətsalʾÉl]]（伯察勒埃勒）是同时代的人。书里也许把两个同名的家族放到了一起。它没有解释。
 
 ## 另见
 
 家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
 他的妻子：[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（亚˘祖¯瓦¯°）、[[Yeriʿot|Yəřīʿōth]]（耶哩¯俄¯思）、[[ʾEfratah|ʾÈfřāthāh]]（艾夫喇¯撒¯°）、[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（蔼法¯°）、[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（玛亚˘桦¯°），也许还有 [[Yohday]]（约贺达伊）。
 
@@ -66,3 +66,5 @@ Kālév（卡¯莱弗）又和两个妾生了孩子。妾也是和他结合的�
 — · כָּלֵב
 
 叫这个名字的不止一个人；编号 3612 是他们共用的。
+
+Nature : personne

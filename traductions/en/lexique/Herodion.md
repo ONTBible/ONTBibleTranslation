@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*Greet Hērōdiōn, my kinsman*” (*Romans* 16:11). In the same list, he also gives this title to [[Andronikos]] and to [[Iounia]] (*Romans* 16:7).
 
-The Greek word can mean someone from the family. It can also mean someone from the same people: earlier in the letter, [[Shaʾul-de-Tarsos|Shāʾūl]] calls all those of [[Yisraʾel|Yisřāʾél]] “*my kinsmen*” (*Romans* 9:3-4). So Hērōdiōn, in spite of his Greek name, was probably from [[Yisraʾel|Yisřāʾél]].
+The Greek word can mean someone from the family. It can also mean someone from the same people: earlier in the letter, [[Shaʾul-de-Tarsos|Shāʾūl]] calls all those of [[Yisraʾel|YisřāʾÉl]] “*my kinsmen*” (*Romans* 9:3-4). So Hērōdiōn, in spite of his Greek name, was probably from [[Yisraʾel|YisřāʾÉl]].
 
 ## How we know this
 
@@ -28,3 +28,5 @@ The Greek word can mean someone from the family. It can also mean someone from t
 G2267 · Ἡρῳδίων
 
 This name comes to us only from the Greek of the New Testament: Ἡρωδίων.
+
+Nature : personne

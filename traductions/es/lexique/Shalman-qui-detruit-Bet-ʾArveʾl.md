@@ -13,7 +13,7 @@
 
 ## Un recuerdo de guerra
 
-[[Hosheaʿ|Hōshéaʿ]] anuncia la ruina a [[Yisraʾel|Yisřāʾél]]. Para que se entienda, recuerda un horror que sus oyentes conocen: todas las fortalezas caerán, «*como Shalman destruyó [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], el día de la guerra, cuando la madre fue aplastada sobre sus hijos*» (*Oseas* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] anuncia la ruina a [[Yisraʾel|YisřāʾÉl]]. Para que se entienda, recuerda un horror que sus oyentes conocen: todas las fortalezas caerán, «*como Shalman destruyó [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], el día de la guerra, cuando la madre fue aplastada sobre sus hijos*» (*Oseas* 10:14).
 
 ## ¿Quién era?
 
@@ -29,3 +29,5 @@ Bastaba entonces con decir su nombre. Hoy ya nadie lo sabe. Se ha pensado en [[S
 ## Source
 
 8020 · שַׁלְמָן
+
+Nature : personne

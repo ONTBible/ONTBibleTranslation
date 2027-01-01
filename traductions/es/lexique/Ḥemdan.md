@@ -33,3 +33,5 @@ Sus hermanos: [[ʾEshban|ʾÈshbān]], [[Yitran-fils-de-Dishan|Yithřān]] y [[K
 ## Source
 
 2533 · חֶמְדָּן
+
+Nature : personne

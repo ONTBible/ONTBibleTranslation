@@ -1,4 +1,4 @@
-# ʿAmmīʾél, hijo de ʿOvéd ʾĔdōm
+# ʿAmmīʾÉl, hijo de ʿOvéd ʾĔdōm
 
 ## Pronunciación
 
@@ -10,24 +10,24 @@
 
 ## El **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל) significa «Dios es de mi parentela».
+(*ʿAmmīʾÉl* / עַמִּיאֵל) significa «Dios es de mi parentela».
 
 ## Un sexto hijo
 
-El libro cuenta a los hijos de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] como se cuenta con los dedos: el primogénito, el segundo, el tercero… En el sexto está ʿAmmīʾél (*1 Crónicas* 26:5). Otros dos vienen todavía después de él. Todos servirán en las puertas de la casa de **YHWH**, del lado del mediodía y delante de los almacenes. La Biblia solo habla de este ʿAmmīʾél en ese versículo.
+El libro cuenta a los hijos de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] como se cuenta con los dedos: el primogénito, el segundo, el tercero… En el sexto está ʿAmmīʾÉl (*1 Crónicas* 26:5). Otros dos vienen todavía después de él. Todos servirán en las puertas de la casa de **YHWH**, del lado del mediodía y delante de los almacenes. La Biblia solo habla de este ʿAmmīʾÉl en ese versículo.
 
 ## Ver también
 
 Su casa: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], su padre.
 
-Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
+Sus hermanos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél, hijo de Gəmallī]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél, padre de Mākhīř]]
+- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl, hijo de Gəmallī]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl, padre de Mākhīř]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · עַמִּיאֵל
 
 Varias personas llevan este nombre; el número 5988 es el de todas ellas.
+
+Nature : personne

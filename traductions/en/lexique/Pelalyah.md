@@ -1,4 +1,4 @@
-# Pəlalyāh
+# PəlalYāh
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Pəlalyāh* / פְּלַלְיָה) means “**YHWH** has stepped in”: he has come between two sides. No one else bears this name in the Bible.
+(*PəlalYāh* / פְּלַלְיָה) means “**YHWH** has stepped in”: he has come between two sides. No one else bears this name in the Bible.
 
-## Grandfather of ʿĂdāyāh
+## Grandfather of ʿĂdāYāh
 
-Pəlalyāh descends from a [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. This is also the name of one of the four families of **kohănīm** who came back from [[Bavel|Bāvèl]] with the first exiles: 1,247 men (*Ezra* 2:38). His grandson [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] serves at the sanctuary of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:12). It is the only verse where we meet Pəlalyāh. The similar list in the book of *Chronicles* does not mention him (*1 Chronicles* 9:12).
+PəlalYāh descends from a [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. This is also the name of one of the four families of **kohănīm** who came back from [[Bavel|Bāvèl]] with the first exiles: 1,247 men (*Ezra* 2:38). His grandson [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] serves at the sanctuary of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:12). It is the only verse where we meet PəlalYāh. The similar list in the book of *Chronicles* does not mention him (*1 Chronicles* 9:12).
 
 ## See also
 
@@ -29,3 +29,5 @@ Son: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]].
 ## Source
 
 6421 · פְּלַלְיָה
+
+Nature : personne

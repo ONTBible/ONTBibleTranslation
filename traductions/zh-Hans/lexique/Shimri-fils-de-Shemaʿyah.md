@@ -1,4 +1,4 @@
-# Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
+# Shimřī（席姆哩¯），ShəmaʿYāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -20,9 +20,9 @@ Shimřī（席姆哩¯）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-儿子：[[Yedayah-fils-de-Shimri|Yədāyāh]]（耶达¯雅¯°）。
+儿子：[[Yedayah-fils-de-Shimri|YədāYāh]]（耶达¯雅¯°）。
 
 ## 同名的人
 
@@ -30,7 +30,7 @@ Shimřī（席姆哩¯）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī（席姆哩¯），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
 - [[Shimri-fils-de-Ḥosah|Shimřī（席姆哩¯），Ḥosāh（豁萨¯°）的儿子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），YədīʿăʾÉl（耶迪¯亚˘埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@ Shimřī（席姆哩¯）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆
 — · שִׁמְרִי
 
 叫这个名字的不止一个人；编号 8113 是他们共用的。
+
+Nature : personne

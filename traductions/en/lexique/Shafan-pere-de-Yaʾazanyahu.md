@@ -1,4 +1,4 @@
-# Shāfān, father of Yaʾăzanyāhū
+# Shāfān, father of YaʾăzanYāhū
 
 ## Pronunciation
 
@@ -13,19 +13,19 @@
 
 ## A father's name in a vision
 
-Shāfān appears here only to say whose son [[Yaʾazanyahu|Yaʾăzanyāhū]] is. This son is burning incense before carved images, in a dark room of the temple (*Ezekiel* 8:11).
+Shāfān appears here only to say whose son [[Yaʾazanyahu|YaʾăzanYāhū]] is. This son is burning incense before carved images, in a dark room of the temple (*Ezekiel* 8:11).
 
-A well-known [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] had lived one generation earlier: the secretary of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], the man who had read to him the book of the *tōřāh* found in the temple (*2 Kings* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] may be his son. The text does not say.
+A well-known [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] had lived one generation earlier: the secretary of the **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], the man who had read to him the book of the *tōřāh* found in the temple (*2 Kings* 22:8-10). [[Yaʾazanyahu|YaʾăzanYāhū]] may be his son. The text does not say.
 
 ## See also
 
-Son: [[Yaʾazanyahu|Yaʾăzanyāhū]].
+Son: [[Yaʾazanyahu|YaʾăzanYāhū]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, son of ʾĂtsalyāhū]]
+- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, son of ʾĂtsalYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · שָׁפָן
 
 Several people bear this name; the number 8227 belongs to all of them.
+
+Nature : personne

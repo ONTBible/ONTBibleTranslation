@@ -14,9 +14,9 @@
 
 ## Les bateaux brisés
 
-[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Ils font construire des bateaux au port de [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], pour aller jusqu'à [[Tarshish|Tařshīsh]], très loin par la mer.
+[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Ils font construire des bateaux au port de [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], pour aller jusqu'à [[Tarshish|Tařshīsh]], très loin par la mer.
 
-ʾĔlīʿèzèř vient de la ville de [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Il porte à [[Yehoshafat|Yəhōshāfāt]] une parole de reproche : « *Parce que tu t'es lié avec ʾĂḥazyāhū, **YHWH** a brisé ce que tu as fait* » (*2 Chroniques* 20:37). ==Les bateaux se cassent, et aucun ne part pour [[Tarshish|Tařshīsh]].== Le livre ne parle plus ensuite d'ʾĔlīʿèzèř.
+ʾĔlīʿèzèř vient de la ville de [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Il porte à [[Yehoshafat|Yəhōshāfāt]] une parole de reproche : « *Parce que tu t'es lié avec ʾĂḥazYāhū, **YHWH** a brisé ce que tu as fait* » (*2 Chroniques* 20:37). ==Les bateaux se cassent, et aucun ne part pour [[Tarshish|Tařshīsh]].== Le livre ne parle plus ensuite d'ʾĔlīʿèzèř.
 
 ## Voir aussi
 
@@ -48,3 +48,5 @@ Dix autres personnes le portent.
 — · אֱלִיעֶזֶר
 
 Plusieurs personnes portent ce nom ; le numéro 461 est le leur à toutes.
+
+Nature : personne

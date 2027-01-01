@@ -1,9 +1,9 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 8. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 8. Empreinte de la section : `150dfd829ce28063`. Régénérer : `python3 knowledge/decouper.py`.*
 
-malkhut     91    4 % de pluriels ·  48 % de suffixes possessifs
-      mamlakhah  117   31 %             ·  11 %
+malkhut     91    1 % de pluriels ·  48 % de suffixes possessifs
+      mamlakhah  117   42 %             ·  11 %
       melukhah    24    0 %             ·   0 %
 
   La **malkhut** est ==la charge== : près d'un emploi sur deux la rattache à

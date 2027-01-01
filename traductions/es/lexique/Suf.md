@@ -12,11 +12,11 @@
 
 ## Una cuna entre los juncos
 
-La palabra aparece primero sin el mar. Una madre de [[Yisraʾel|Yisřāʾél]] ya no puede esconder a su hijo. Lo mete en una cesta y la deja «*entre los juncos*», *ba-sūf*, a la orilla del Nilo (*Éxodo* 2:3). El niño es [[Mosheh|Moshèh]]. ==Más tarde llevará a todo un pueblo a través del mar que lleva la misma palabra.==
+La palabra aparece primero sin el mar. Una madre de [[Yisraʾel|YisřāʾÉl]] ya no puede esconder a su hijo. Lo mete en una cesta y la deja «*entre los juncos*», *ba-sūf*, a la orilla del Nilo (*Éxodo* 2:3). El niño es [[Mosheh|Moshèh]]. ==Más tarde llevará a todo un pueblo a través del mar que lleva la misma palabra.==
 
 ## El mar que se abre
 
-[[Yisraʾel|Yisřāʾél]] deja [[Mitsrayim|Mitsřayim]], y **ʾĔlohīm** lo hace pasar «*por el camino del desierto, hacia el mar de Sūf*» (*Éxodo* 13:18). Los carros de [[Parʿoh|Pařʿoh]] lo alcanzan. El pueblo queda atrapado entre ellos y el agua.
+[[Yisraʾel|YisřāʾÉl]] deja [[Mitsrayim|Mitsřayim]], y **ʾĔlohīm** lo hace pasar «*por el camino del desierto, hacia el mar de Sūf*» (*Éxodo* 13:18). Los carros de [[Parʿoh|Pařʿoh]] lo alcanzan. El pueblo queda atrapado entre ellos y el agua.
 
 [[Mosheh|Moshèh]] extiende la mano. **YHWH** empuja el mar con un fuerte viento de oriente, toda la noche, y lo deja seco. Se pasa entre dos muros de agua (*Éxodo* 14:21-22). Por la mañana, el agua vuelve sobre los carros (*Éxodo* 14:27-28). Entonces cantan: «*lo mejor de sus oficiales se hundió en el mar de Sūf*» (*Éxodo* 15:4).
 
@@ -59,3 +59,5 @@ El que extiende la mano: [[Mosheh|Moshèh]]. El país que se deja: [[Mitsrayim|M
 5488 · סוּף
 G2063 · Ἐρυθρός
 G2281 · Θάλασσα
+
+Nature : lieu

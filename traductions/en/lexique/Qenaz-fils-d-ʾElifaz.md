@@ -21,7 +21,7 @@ At the end of the chapter, there is a second list of chiefs, arranged “*accord
 
 Is it the same man? Or people and a place that bore his name, long after him? The list does not say.
 
-The name also traveled outside [[ʾEdom|ʾĔdōm]]. In the tribe of [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], who will deliver [[Yisraʾel|Yisřāʾél]], is called “*son of Qənaz*” (*Judges* 1:13). That is another [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+The name also traveled outside [[ʾEdom|ʾĔdōm]]. In the tribe of [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾÉl]], who will deliver [[Yisraʾel|YisřāʾÉl]], is called “*son of Qənaz*” (*Judges* 1:13). That is another [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 ## See also
 
@@ -34,7 +34,7 @@ Brothers: [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|
 Two other people bear it.
 
 - [[Qenaz-fils-de-ʾElah|Qənaz, son of ʾÉlāh]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, father of ʿOthnīʾél]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, father of ʿOthnīʾÉl]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Two other people bear it.
 — · קְנַז
 
 Several people bear this name; the number 7073 belongs to all of them.
+
+Nature : personne

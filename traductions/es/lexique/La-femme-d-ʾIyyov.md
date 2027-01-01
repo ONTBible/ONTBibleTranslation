@@ -25,3 +25,5 @@ Al final, [[ʾIyyov|ʾIyyōv]] tiene de nuevo siete hijos y tres hijas (*Job* 42
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

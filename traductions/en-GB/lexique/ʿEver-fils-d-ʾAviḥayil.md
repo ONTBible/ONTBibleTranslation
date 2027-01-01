@@ -22,7 +22,7 @@ For someone from [[Yerushalayim|Yəřūshālayim]], this ʿÉvèř is well named
 
 House: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], the father.
 
-Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] and [[Ziaʿ|Zīaʿ]].
+Brothers: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] and [[Ziaʿ|Zīaʿ]].
 
 ## The same name
 
@@ -44,3 +44,5 @@ Four other people bear it.
 — · עֵבֶר
 
 Several people bear this name; the number 5677 belongs to all of them.
+
+Nature : personne

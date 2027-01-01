@@ -49,3 +49,5 @@
 ## Source
 
 4179 · מֹרִיָּה
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Səřāyāh, Sohn von ʿĂzařyāh
+# SəřāYāh, Sohn von ʿĂzařYāh
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Der Name bedeutet „Yāh hält stand“. *Yāh* ist eine Kurzform von **YHWH**.
+(*SəřāYāh* / שְׂרָיָה). Der Name bedeutet „Yāh hält stand“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der letzte vor dem Brand
 
-Səřāyāh ist „*oberster **kohén***“: der erste unter denen, die im Tempel von [[Yerushalayim|Yəřūshālayim]] dienen. Als [[Bavel|Bāvèl]] die Stadt einnimmt, brennt der Tempel. [[Nevuzarʾadan|Nəvūzařʾădān]], der Befehlshaber der Wache, nimmt Səřāyāh fest, dazu den zweiten **kohén** und drei Wächter des Eingangs (*2. Könige* 25:18).
+SəřāYāh ist „*oberster **kohén***“: der erste unter denen, die im Tempel von [[Yerushalayim|Yəřūshālayim]] dienen. Als [[Bavel|Bāvèl]] die Stadt einnimmt, brennt der Tempel. [[Nevuzarʾadan|Nəvūzařʾădān]], der Befehlshaber der Wache, nimmt SəřāYāh fest, dazu den zweiten **kohén** und drei Wächter des Eingangs (*2. Könige* 25:18).
 
 Man führt sie nach [[Rivlah|Řivlāh]], vor den **mèlèkh** von [[Bavel|Bāvèl]]. ==Er lässt sie töten== (*2. Könige* 25:21).
 
@@ -22,13 +22,13 @@ Man führt sie nach [[Rivlah|Řivlāh]], vor den **mèlèkh** von [[Bavel|Bāvè
 
 Sein Sohn [[Yehotsadaq|Yəhōtsādāq]] geht ins Exil (*1. Chronik* 5:40-41 (6:14-15)). Sein Enkel [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] wird der Hohe **kohén** der Rückkehr sein, wenn man den Tempel wieder aufbaut (*Haggai* 1:1).
 
-Auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stellt sich als „*Sohn von Səřāyāh*“ vor (*Esra* 7:1). Er lebt viel später: „Sohn“ bedeutet hier wohl „Nachkomme“.
+Auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stellt sich als „*Sohn von SəřāYāh*“ vor (*Esra* 7:1). Er lebt viel später: „Sohn“ bedeutet hier wohl „Nachkomme“.
 
-In einer Liste der Rückkehr wohnt ein Səřāyāh in [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:11). Seine Vorfahren tragen fast dieselben Namen wie die von diesem hier. Der Text sagt nicht, ob man an ihn erinnert oder an einen anderen aus der Familie.
+In einer Liste der Rückkehr wohnt ein SəřāYāh in [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:11). Seine Vorfahren tragen fast dieselben Namen wie die von diesem hier. Der Text sagt nicht, ob man an ihn erinnert oder an einen anderen aus der Familie.
 
 ## Siehe auch
 
-Das Haus: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]], der Vater.
+Das Haus: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh]], der Vater.
 
 Die Kinder: [[Yehotsadaq|Yəhōtsādāq]] und [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]].
 
@@ -36,12 +36,12 @@ Die Kinder: [[Yehotsadaq|Yəhōtsādāq]] und [[ʿEzraʾ-fils-de-Serayah|ʿÈzř
 
 Sechs weitere Personen tragen ihn.
 
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, Sohn von Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, Sohn von Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, Sohn von Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, Sohn von ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, der Sekretär von Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, mit Zəřubbāvèl zurückgekehrt]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, Sohn von NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, Sohn von Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, Sohn von Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, Sohn von ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, der Sekretär von Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -54,3 +54,5 @@ Sechs weitere Personen tragen ihn.
 — · שְׂרָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8304 gehört ihnen allen.
+
+Nature : personne

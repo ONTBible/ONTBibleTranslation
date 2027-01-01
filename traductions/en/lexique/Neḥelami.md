@@ -12,15 +12,15 @@
 
 ## A word in which you hear “dream”
 
-It is the byname of [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]], an exile in [[Bavel|Bāvèl]] who speaks in the name of **YHWH** without having been sent (*Jeremiah* 29:31). The chapter repeats it three times.
+It is the byname of [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]], an exile in [[Bavel|Bāvèl]] who speaks in the name of **YHWH** without having been sent (*Jeremiah* 29:31). The chapter repeats it three times.
 
-Now, in this word, a Hebrew ear hears *ḥālam*, “to dream”. And the letter of [[Yirmeyahu|Yiřməyāhū]], a little earlier, was warning the exiles about exactly that: “*Do not listen to the dreams that you dream*” (*Jeremiah* 29:8).
+Now, in this word, a Hebrew ear hears *ḥālam*, “to dream”. And the letter of [[Yirmeyahu|YiřməYāhū]], a little earlier, was warning the exiles about exactly that: “*Do not listen to the dreams that you dream*” (*Jeremiah* 29:8).
 
-Is it a play on words, as if one said “[[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]] the dreamer”? Or a real place name, since forgotten? The text does not say.
+Is it a play on words, as if one said “[[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]] the dreamer”? Or a real place name, since forgotten? The text does not say.
 
 ## See also
 
-The man who bears this byname: [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]]. The one he wants to silence: [[Yirmeyahu|Yiřməyāhū]].
+The man who bears this byname: [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]]. The one he wants to silence: [[Yirmeyahu|YiřməYāhū]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ The man who bears this byname: [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]]. The on
 ## Source
 
 5161 · נֶחֱלָמִי
+
+Nature : personne

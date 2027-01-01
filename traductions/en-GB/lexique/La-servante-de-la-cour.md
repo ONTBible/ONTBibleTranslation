@@ -23,3 +23,5 @@ Is it the same woman? In *Matthew* 26:71, there are two of them who recognize hi
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

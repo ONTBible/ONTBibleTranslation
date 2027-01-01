@@ -24,3 +24,5 @@ La famille de Shovāy ferme la courte liste des portiers rentrés de [[Bavel|Bā
 ## Source
 
 7630 · שֹׁבָי
+
+Nature : personne

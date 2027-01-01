@@ -22,7 +22,7 @@ He tells her to get up. She does not answer. The verse does not say at what mome
 
 ## Twelve pieces
 
-He cuts up her body into twelve pieces and sends them throughout [[Yisraʾel|Yisřāʾél]]. She has no tomb in the story.
+He cuts up her body into twelve pieces and sends them throughout [[Yisraʾel|YisřāʾÉl]]. She has no tomb in the story.
 
 Those who see it say: “*Think of her, take counsel and speak*” (*Judges* 19:30). Further on, the narrator calls her “*the murdered woman*” (*Judges* 20:4).
 
@@ -33,3 +33,5 @@ Those who see it say: “*Think of her, take counsel and speak*” (*Judges* 19:
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

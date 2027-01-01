@@ -23,7 +23,7 @@ Das Haus: [[Kalev|Kālév]], der Vater.
 
 Die Geschwister: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʿIru|ʿĪřū]] und [[Naʿam|Nāʿam]].
 
-Die Kinder: [[Qenaz-fils-de-ʾElah|Qənaz]] und vielleicht [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Die Kinder: [[Qenaz-fils-de-ʾElah|Qənaz]] und vielleicht [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]].
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · אֵלָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 425 gehört ihnen allen.
+
+Nature : personne

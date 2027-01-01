@@ -46,9 +46,9 @@ Le corpus se souvient d'elle deux fois encore : « *souviens-toi de ce que* **Y
 
 Le même **shém**, porté par d'autres : [[Miryam-mère-de-Yeshuaʿ|Miřyām, mère de Yéshūaʿ]], [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]], [[Miryam-de-Migdal|Miřyām de Migdāl]]. Les *Bəsōřōth* en nomment d'autres encore — la mère de Yaʿăqov et de Yose (*Marc* 15:40), une Miřyām au pied de l'exécution (*Jean* 19:25), la mère de [[Markos|Yōḥānān]] qu'on appelle [[Markos|Mařqūs]] (*Actes des apôtres* 12:12) —, une Miřyām est saluée par [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romains* 16:6), et une autre paraît dans une généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:17), dans un verset trop obscur pour dire si c'est un homme ou une femme.
 
-Sa maison : [[Moshèh]] et [[ʾAhăřon]], ses frères. [[Ḥur-de-Yehudah|Ḥūř]], dont *Yōséf bén Mattithyāhū* (Josèphe) fait son mari. Le lieu de sa mort : [[Qādésh]]. La source amère : [[Māřāh]].
+Sa maison : [[Moshèh]] et [[ʾAhăřon]], ses frères. [[Ḥur-de-Yehudah|Ḥūř]], dont *Yōséf bén MattithYāhū* (Josèphe) fait son mari. Le lieu de sa mort : [[Qādésh]]. La source amère : [[Māřāh]].
 
-Les autres femmes que le texte hébreu appelle *nəvīʾāh* : [[Devorah|Dəvōřāh]] (*Juges* 4:4), [[Ḥuldāh]] (*2 Rois* 22:14), la femme de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Ésaïe* 8:3) et [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]] (*Néhémie* 6:14). **nāvīʾ**, pour ce qu'elle est appelée.
+Les autres femmes que le texte hébreu appelle *nəvīʾāh* : [[Devorah|Dəvōřāh]] (*Juges* 4:4), [[Ḥuldāh]] (*2 Rois* 22:14), la femme de [[Yeshaʿyahu|YəshaʿYāhū]] (*Ésaïe* 8:3) et [[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh]] (*Néhémie* 6:14). **nāvīʾ**, pour ce qu'elle est appelée.
 
 ## Le même nom
 
@@ -77,3 +77,5 @@ Sept autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 4813 est le leur à toutes.
 
 Douze des treize versets où le texte hébreu écrit ce nom sont les siens ; le treizième est la Miřyām de la généalogie de Yəhūdāh (*1 Chroniques* 4:17). Toutes les Miřyām partagent ce numéro.
+
+Nature : personne

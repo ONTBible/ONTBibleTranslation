@@ -28,3 +28,5 @@ Drei Männer kommen aus [[Gerar|Gəřāř]] zu [[Yitsḥaq|Yitsḥāq]]: [[ʾAvi
 ## Source
 
 276 · אֲחֻזַּת
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥăkhalyāh
+# ḤăkhalYāh
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Ḥăkhalyāh* / חֲכַלְיָה). El sentido de este nombre se discute. Quizá significa «espera a **YHWH**». El final del nombre, Yāh, es una forma corta de **YHWH**.
+(*ḤăkhalYāh* / חֲכַלְיָה). El sentido de este nombre se discute. Quizá significa «espera a **YHWH**». El final del nombre, Yāh, es una forma corta de **YHWH**.
 
-## El padre de Nəḥèmyāh
+## El padre de NəḥèmYāh
 
-Su nombre se lee desde la primera frase de un libro: «*Palabras de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], hijo de Ḥăkhalyāh*» (*Nehemías* 1:1). Su hijo [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sirve entonces la bebida al **mèlèkh** de [[Paras|Pāřas]], el rey, en la fortaleza de [[Shushan|Shūshan]]. Obtiene de él permiso para ir a reedificar [[Yerushalayim|Yəřūshālayim]].
+Su nombre se lee desde la primera frase de un libro: «*Palabras de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], hijo de ḤăkhalYāh*» (*Nehemías* 1:1). Su hijo [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] sirve entonces la bebida al **mèlèkh** de [[Paras|Pāřas]], el rey, en la fortaleza de [[Shushan|Shūshan]]. Obtiene de él permiso para ir a reedificar [[Yerushalayim|Yəřūshālayim]].
 
-Más tarde, [[Yisraʾel|Yisřāʾél]] se compromete por escrito a seguir la Tōřāh. La primera firma es la de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], y el nombre de Ḥăkhalyāh está ahí otra vez (*Nehemías* 10:2 (10:1)). Del propio Ḥăkhalyāh, la Biblia no cuenta nada.
+Más tarde, [[Yisraʾel|YisřāʾÉl]] se compromete por escrito a seguir la Tōřāh. La primera firma es la de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], y el nombre de ḤăkhalYāh está ahí otra vez (*Nehemías* 10:2 (10:1)). Del propio ḤăkhalYāh, la Biblia no cuenta nada.
 
 ## Ver también
 
-Sus hijos: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] y [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]].
+Sus hijos: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] y [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hijos: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] y [[Ḥanani-frere-d
 ## Source
 
 2446 · חֲכַלְיָה
+
+Nature : personne

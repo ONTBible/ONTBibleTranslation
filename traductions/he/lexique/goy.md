@@ -51,7 +51,7 @@
 
 ## Formes
 
-goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · bə-gōyéhèm · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
+goy · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
 
 ## Source
 

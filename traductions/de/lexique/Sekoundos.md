@@ -27,3 +27,5 @@ Sekoundos ist aus [[Thessalonike|Thessalonikē]], einem großen Hafen in [[Maked
 G4580 · Σεκοῦνδος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Σεκοῦνδος.
+
+Nature : personne

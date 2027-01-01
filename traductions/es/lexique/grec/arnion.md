@@ -25,7 +25,7 @@ El trigésimo uso está en *Juan*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice a 
 
 ### Otro cordero
 
-Cuando [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] señala al cordero de **ʾĔlohīm** (*Juan* 1:29), el griego tiene otra palabra, *amnos*. La Septuaginta, la traducción griega de la Biblia hebrea, emplea *arnion* bastante poco, y para varias palabras hebreas. Uno de esos pasajes es aquel en que [[Yirmeyahu|Yiřməyāhū]] se compara con un cordero manso que llevan al matadero (*Jeremías* 11:19).
+Cuando [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] señala al cordero de **ʾĔlohīm** (*Juan* 1:29), el griego tiene otra palabra, *amnos*. La Septuaginta, la traducción griega de la Biblia hebrea, emplea *arnion* bastante poco, y para varias palabras hebreas. Uno de esos pasajes es aquel en que [[Yirmeyahu|YiřməYāhū]] se compara con un cordero manso que llevan al matadero (*Jeremías* 11:19).
 
 ## Cómo lo sabemos
 

@@ -27,14 +27,14 @@ Das Haus: [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]], der Vater.
 
 Acht weitere Personen tragen ihn.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān aus der Familie von Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, Heerführer von Yəhōshāfāt]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, Sohn von Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, Sohn von TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, dabei beim Fest der Mauer]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, Vater von Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, Vater von ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, Vater von YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Acht weitere Personen tragen ihn.
 — · יְהוֹחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3076 gehört ihnen allen.
+
+Nature : personne

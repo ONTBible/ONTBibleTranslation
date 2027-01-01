@@ -17,7 +17,7 @@
 
 他派了几个人，“*到* [[ʾIddo|ʾIddō]]（以德多¯）*那里去，他是 Kāsifyāʾ（卡¯西夫雅¯′）那地方的首领*”。该说什么话，他都教给他们：给我们带些能服事的人来（8:17）。
 
-他们回来的时候，带来了 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°）和他家里的十八个人，又有 [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（海˘沙弗雅¯°）、[[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]]（耶沙鄂雅¯°）和另外二十个人，还有二百二十名圣殿的仆役。==要是没有这个地方，队伍就只能缺了他们上路。==
+他们回来的时候，带来了 [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]（谢嘞伏雅¯°）和他家里的十八个人，又有 [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（海˘沙弗雅¯°）、[[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]]（耶沙鄂雅¯°）和另外二十个人，还有二百二十名圣殿的仆役。==要是没有这个地方，队伍就只能缺了他们上路。==
 
 文本两次说“*那地方*”。那里也许是人们聚会的场所。文本没有解释。Kāsifyāʾ（卡¯西夫雅¯′）在 [[Bavel|Bāvèl]]（巴¯苇勒）一带，具体在哪里，我们不知道。
 
@@ -30,3 +30,5 @@
 ## Source
 
 3703 · כָּסִפְיָא
+
+Nature : lieu

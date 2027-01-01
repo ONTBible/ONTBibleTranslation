@@ -15,7 +15,7 @@
 
 ## Der Schwiegervater des mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] ist gerade **mèlèkh** geworden, und die Erzählung stellt die Menschen um ihn vor. Seine **ʾishshāh** ist „[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, Tochter von ʾĂḥīmaʿats*“ (*1. Samuel* 14:50). Mehr weiß man nicht über diesen Mann: Seine Tochter hat den ersten **mèlèkh** von [[Yisraʾel|Yisřāʾél]] geheiratet. Seine Stadt und sein Stamm werden nicht angegeben.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] ist gerade **mèlèkh** geworden, und die Erzählung stellt die Menschen um ihn vor. Seine **ʾishshāh** ist „[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, Tochter von ʾĂḥīmaʿats*“ (*1. Samuel* 14:50). Mehr weiß man nicht über diesen Mann: Seine Tochter hat den ersten **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] geheiratet. Seine Stadt und sein Stamm werden nicht angegeben.
 
 Ein anderer [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] ist bekannter. Er ist der Sohn des **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], ein schneller Läufer im Dienst von [[Dawid|Dāwid]].
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲחִימַעַץ
 
 Mehrere Personen tragen diesen Namen; die Nummer 290 gehört ihnen allen.
+
+Nature : personne

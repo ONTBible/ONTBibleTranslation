@@ -1,4 +1,4 @@
-# Yizřəʿèʾl, hijo de Hōshéaʿ
+# YizřəʿÈʾl, hijo de Hōshéaʿ
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». Es también el de una ciudad y de su valle.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». Es también el de una ciudad y de su valle.
 
 ## Un nombre manchado de sangre, luego de trigo
 
-[[Hosheaʿ|Hōshéaʿ]] tiene un primer hijo, y **YHWH** elige su nombre. En [[Yizreʿeʾl|Yizřəʿèʾl]], el jefe de guerra [[Yehuʾ|Yéhūʾ]] había matado a toda la casa del **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Reyes* 10:11). Esa sangre se les reclamará a sus descendientes, que todavía reinan (*Oseas* 1:4). El niño lleva el nombre del lugar.
+[[Hosheaʿ|Hōshéaʿ]] tiene un primer hijo, y **YHWH** elige su nombre. En [[Yizreʿeʾl|YizřəʿÈʾl]], el jefe de guerra [[Yehuʾ|Yéhūʾ]] había matado a toda la casa del **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Reyes* 10:11). Esa sangre se les reclamará a sus descendientes, que todavía reinan (*Oseas* 1:4). El niño lleva el nombre del lugar.
 
-Más adelante, el mismo nombre recupera su sentido de siembra. La tierra responderá al trigo, al vino y al aceite, «*y ellos responderán a Yizřəʿèʾl*». Luego **YHWH** promete: «*La sembraré para mí en el país*» (*Oseas* 2:24-25, es decir 2:22-23 en las Biblias en español).
+Más adelante, el mismo nombre recupera su sentido de siembra. La tierra responderá al trigo, al vino y al aceite, «*y ellos responderán a YizřəʿÈʾl*». Luego **YHWH** promete: «*La sembraré para mí en el país*» (*Oseas* 2:24-25, es decir 2:22-23 en las Biblias en español).
 
 ## Ver también
 
@@ -29,7 +29,7 @@ Sus hermanos y hermanas: [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] y [[Loʾ-ʿAmmi|Lo
 
 Otra persona lo lleva.
 
-- [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl de ʿÉtām]]
+- [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl de ʿÉtām]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · יִזְרְעֶאל
 
 Varias personas llevan este nombre; el número 3157 es el de todas ellas.
+
+Nature : personne

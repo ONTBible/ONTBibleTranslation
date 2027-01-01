@@ -25,7 +25,7 @@ The sons of Ḥāshum leave [[Bavel|Bāvèl]] with the first convoy, that of [[Z
 
 Two other people bear it.
 
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, leader of the people under Nəḥèmyāh]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, leader of the people under NəḥèmYāh]]
 - [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum, standing to the left of ʿÈzřāʾ]]
 
 ## How we know this
@@ -40,3 +40,5 @@ Two other people bear it.
 — · חָשֻׁם
 
 Several people bear this name; the number 2828 belongs to all of them.
+
+Nature : personne

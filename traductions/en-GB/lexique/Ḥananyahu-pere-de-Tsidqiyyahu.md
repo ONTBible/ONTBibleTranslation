@@ -1,4 +1,4 @@
-# Ḥănanyāhū, father of Tsidqiyyāhū
+# ḤănanYāhū, father of TsidqiYYāhū
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*Ḥănanyāhū* / חֲנַנְיָהוּ) means “**YHWH** has shown his favour”.
+(*ḤănanYāhū* / חֲנַנְיָהוּ) means “**YHWH** has shown his favour”.
 
 ## A son in the palace
 
-In the scribe's room, in the palace, sit the **sāřīm**, the high officials of the kingdom. The last one named is [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]], “*son of Ḥănanyāhū*” (*Jeremiah* 36:12).
+In the scribe's room, in the palace, sit the **sāřīm**, the high officials of the kingdom. The last one named is [[Tsidqiyyahu-fils-de-Ḥananyahu|TsidqiYYāhū]], “*son of ḤănanYāhū*” (*Jeremiah* 36:12).
 
-They are about to hear the scroll of [[Yirmeyahu|Yiřməyāhū]] and tremble. About Ḥănanyāhū himself, nothing is told. A man with almost the same name, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] from [[Givʿon|Givʿōn]], opposed [[Yirmeyahu|Yiřməyāhū]] a few years later; the text does not connect him with this family.
+They are about to hear the scroll of [[Yirmeyahu|YiřməYāhū]] and tremble. About ḤănanYāhū himself, nothing is told. A man with almost the same name, [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] from [[Givʿon|Givʿōn]], opposed [[Yirmeyahu|YiřməYāhū]] a few years later; the text does not connect him with this family.
 
 ## See also
 
-Son: [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]].
+Son: [[Tsidqiyyahu-fils-de-Ḥananyahu|TsidqiYYāhū]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Ḥananyahu-sar-de-ʿUzziyyahu|Ḥănanyāhū, sař of ʿUzziyyāhū]]
+- [[Ḥananyahu-sar-de-ʿUzziyyahu|ḤănanYāhū, sař of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · חֲנַנְיָהוּ
 
 Several people bear this name; the number 2608 belongs to all of them.
+
+Nature : personne

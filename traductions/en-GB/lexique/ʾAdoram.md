@@ -16,13 +16,13 @@
 
 Under [[Dawid|Dāwid]], ʾĂdořām has a dreaded office: he is “*over the forced labour*” (*2 Samuel* 20:24). He commands the men who are made to work for the king.
 
-He keeps it under [[Shelomoh|Shəlomoh]], who builds a great deal. Thirty thousand men are raised in all [[Yisraʾel|Yisřāʾél]]. They leave in groups of ten thousand for the [[Levanon|Ləvānōn]], where the trees are cut: one month there, two months at home (*1 Kings* 5:28 (5:14)).
+He keeps it under [[Shelomoh|Shəlomoh]], who builds a great deal. Thirty thousand men are raised in all [[Yisraʾel|YisřāʾÉl]]. They leave in groups of ten thousand for the [[Levanon|Ləvānōn]], where the trees are cut: one month there, two months at home (*1 Kings* 5:28 (5:14)).
 
 ## The stones
 
 [[Shelomoh|Shəlomoh]] dies. The tribes ask his son [[Reḥavʿam|Řəḥavʿām]] to lighten their load. He answers that he will make it heavier. They separate from him.
 
-[[Reḥavʿam|Řəḥavʿām]] then sends them ʾĂdořām, the very man of the forced labour. The text does not say for what purpose. ==All [[Yisraʾel|Yisřāʾél]] throws stones at him, and he dies.== The king climbs into his chariot in haste and flees to [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 12:18).
+[[Reḥavʿam|Řəḥavʿām]] then sends them ʾĂdořām, the very man of the forced labour. The text does not say for what purpose. ==All [[Yisraʾel|YisřāʾÉl]] throws stones at him, and he dies.== The king climbs into his chariot in haste and flees to [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 12:18).
 
 ## See also
 
@@ -36,3 +36,5 @@ House: [[ʿAvdaʾ|ʿAvdāʾ]], the father.
 ## Source
 
 151 · אֲדֹרָם
+
+Nature : personne

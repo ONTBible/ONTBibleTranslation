@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · מָרֵשָׁה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4762 gehört ihnen allen.
+
+Nature : personne · lieu

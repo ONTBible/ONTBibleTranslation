@@ -28,7 +28,7 @@ Plus tard, le mot joue encore. Un roi regarde par la fenêtre et voit [[Yitsḥ�
 
 Sa vie est plus calme que celle de son père. Il ne quitte pas le pays. Il sème à [[Gerar|Gəřāř]] pendant une famine, et récolte cent fois ce qu'il a semé (26:12). Il rouvre les puits que son père avait creusés, et qu'on avait bouchés (26:18). ==Il redonne de l'eau à ce qu'on lui a laissé.==
 
-Et quand [[ʾAvřāhām]] meurt, il l'enterre à [[Makhpelah|Makhpélāh]], avec [[Yishmāʿéʾl]] (25:9). Ce jour-là, les deux frères sont ensemble.
+Et quand [[ʾAvřāhām]] meurt, il l'enterre à [[Makhpelah|Makhpélāh]], avec [[YishmāʿÉʾl]] (25:9). Ce jour-là, les deux frères sont ensemble.
 
 ## En grec
 
@@ -40,7 +40,7 @@ L'hébreu dit « il rit ». Dans *Isaak*, le rire ne s'entend plus.
 
 ## Voir aussi
 
-Sa maison : [[ʾAvřāhām]] son père, [[Sāřāh]] sa mère, [[Yishmāʿéʾl]] son frère. Son fils : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+Sa maison : [[ʾAvřāhām]] son père, [[Sāřāh]] sa mère, [[YishmāʿÉʾl]] son frère. Son fils : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## D'où nous le savons
 
@@ -53,3 +53,5 @@ Sa maison : [[ʾAvřāhām]] son père, [[Sāřāh]] sa mère, [[Yishmāʿéʾl]
 
 3327 · יִצְחָק
 G2464 · Ἰσαάκ
+
+Nature : personne

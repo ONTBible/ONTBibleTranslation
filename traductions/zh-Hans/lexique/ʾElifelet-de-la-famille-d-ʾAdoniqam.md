@@ -15,7 +15,7 @@
 
 写到 [[ʾAdoniqam|ʾĂdonīqām]]（阿˘多尼¯喀¯姆）家族，名单多加了一个词：这些是“*最后的*”（*以斯拉记* 8:13）。其余的 666 个人，第一批归来时就离开 [[Bavel|Bāvèl]]（巴¯苇勒）了。只剩下这一群。
 
-他们有三个带头的，ʾĔlīfèlèt（艾˘利¯斐列特）是第一个。他和 [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]]（耶依¯埃勒）、[[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]]（舍玛鄂雅¯°）一起带着六十个人。
+他们有三个带头的，ʾĔlīfèlèt（艾˘利¯斐列特）是第一个。他和 [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]]（耶依¯埃勒）、[[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]]（舍玛鄂雅¯°）一起带着六十个人。
 
 ## 同名的人
 
@@ -36,3 +36,5 @@
 — · אֱלִיפֶלֶט
 
 叫这个名字的不止一个人；编号 467 是他们共用的。
+
+Nature : personne

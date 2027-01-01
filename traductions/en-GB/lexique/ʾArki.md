@@ -30,3 +30,5 @@ The man of this clan: [[Ḥushay|Ḥūshay]]. The neighbouring city: [[Bet-ʾEl|
 ## Source
 
 757 · אַרְכִּי
+
+Nature : peuple

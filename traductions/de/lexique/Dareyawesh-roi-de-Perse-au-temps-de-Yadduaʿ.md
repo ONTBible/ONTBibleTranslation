@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · דָּרְיָוֶשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1867 gehört ihnen allen.
+
+Nature : personne

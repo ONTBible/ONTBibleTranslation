@@ -47,3 +47,5 @@ El país que rodea: [[Ḥăwīlāh]].
 ## Source
 
 6376 · פִּישׁוֹן
+
+Nature : lieu

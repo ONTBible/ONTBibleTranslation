@@ -15,7 +15,7 @@
 
 ## Ein Rastplatz, zwei Zeilen
 
-[[Mosheh|Moshèh]] schreibt die Stationen von [[Yisraʾel|Yisřāʾél]] seit dem Auszug aus [[Mitsrayim|Mitsřayim]] auf (*Numeri* 33:1-2). Für Qəhélāthāh reichen zwei Zeilen: Das Volk lagert dort, dann bricht es auf und lagert an einem Berg (33:22-23).
+[[Mosheh|Moshèh]] schreibt die Stationen von [[Yisraʾel|YisřāʾÉl]] seit dem Auszug aus [[Mitsrayim|Mitsřayim]] auf (*Numeri* 33:1-2). Für Qəhélāthāh reichen zwei Zeilen: Das Volk lagert dort, dann bricht es auf und lagert an einem Berg (33:22-23).
 
 ==Drei Stationen weiter trägt ein anderes Lager fast denselben Namen==: [[Maqhelot|Maqhéloth]], „die Zusammenkünfte“ (33:25). Ob ein Ereignis zu diesen Namen geführt hat, sagt der Text nicht.
 
@@ -34,3 +34,5 @@ Das andere Lager mit ähnlichem Namen: [[Maqhelot|Maqhéloth]]. Der die Liste sc
 ## Source
 
 6954 · קְהֵלָתָה
+
+Nature : lieu

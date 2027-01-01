@@ -24,7 +24,7 @@ House: [[ʿAdlay|ʿAdlāy]], the father.
 Four other people bear it.
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt of the tribe of Gād]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, son of Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, son of ShəmaʿYāh]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, son of Ḥōřī]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt, father of ʾĔlīshāʿ]]
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · שָׁפָט
 
 Several people bear this name; the number 8202 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəfatyāhū, Sohn von Yəhōshāfāt
+# ShəfatYāhū, Sohn von Yəhōshāfāt
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) bedeutet „**YHWH** hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) bedeutet „**YHWH** hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft.
 
 ## Der Letztgenannte
 
-Shəfatyāhū beschließt die Liste der sechs Brüder von [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2. Chronik* 21:2). Ihr Vater, [[Yehoshafat|Yəhōshāfāt]], hatte für jeden einen Anteil vorgesehen: das Königreich für den Erstgeborenen, Reichtümer und befestigte Städte für die Jüngeren.
+ShəfatYāhū beschließt die Liste der sechs Brüder von [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2. Chronik* 21:2). Ihr Vater, [[Yehoshafat|Yəhōshāfāt]], hatte für jeden einen Anteil vorgesehen: das Königreich für den Erstgeborenen, Reichtümer und befestigte Städte für die Jüngeren.
 
 Diese Teilung schützt sie nicht. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] lässt sie alle töten, sobald seine Macht gesichert ist (*2. Chronik* 21:4). Er regiert nur acht Jahre, und er stirbt an einer Krankheit des Bauches (*2. Chronik* 21:18-20).
 
@@ -23,14 +23,14 @@ Diese Teilung schützt sie nicht. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] läss
 
 Das Haus: [[Yehoshafat|Yəhōshāfāt]], der Vater.
 
-Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]] und [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]].
+Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]] und [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū, Bogenschütze aus Binyāmin]]
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū, Sohn von Maʿăkhāh]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū, Bogenschütze aus Binyāmin]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū, Sohn von Maʿăkhāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁפַטְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

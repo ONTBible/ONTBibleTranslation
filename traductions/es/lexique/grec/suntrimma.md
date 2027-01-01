@@ -14,7 +14,7 @@ Un hueso roto, una piel desollada: el (*suntrimma* / σύντριμμα) es lo q
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, traduce sobre todo (*shèvèř* / שֶׁבֶר | *suntrimma* / σύντριμμα), la rotura: 10 de los 16 usos comparados.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] enlaza palabras de la Escritura sobre gente cuyos pies corren a derramar sangre: «Suntrimma *y miseria en sus caminos*» (*Romanos* 3:16). La frase viene de [[Yeshaʿyahu|Yəshaʿyāhū]], donde el hebreo pone lado a lado la violencia y la rotura (*Isaías* 59:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] enlaza palabras de la Escritura sobre gente cuyos pies corren a derramar sangre: «Suntrimma *y miseria en sus caminos*» (*Romanos* 3:16). La frase viene de [[Yeshaʿyahu|YəshaʿYāhū]], donde el hebreo pone lado a lado la violencia y la rotura (*Isaías* 59:7).
 
 ## Cómo lo sabemos
 

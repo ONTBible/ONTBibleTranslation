@@ -30,7 +30,7 @@ Beim zweiten Mal, in Vers 22, ist ʾAshshūř ==ein Sohn von [[Shem-fils-de-Noa�
 
 ## Was aus ihm werden wird
 
-Mehr sagt die *Genesis* nicht. Der Rest kommt viel später, und er wird hart sein. In *2. Könige* 17:6 nimmt der **mèlèkh** von ʾAshshūř [[Shomron|Shoməřōn]] ein und ==führt [[Yisraʾel|Yisřāʾél]] fort, weit weg von seinem Land==.
+Mehr sagt die *Genesis* nicht. Der Rest kommt viel später, und er wird hart sein. In *2. Könige* 17:6 nimmt der **mèlèkh** von ʾAshshūř [[Shomron|Shoməřōn]] ein und ==führt [[Yisraʾel|YisřāʾÉl]] fort, weit weg von seinem Land==.
 
 *Jesaja* 10:5 gibt ihm trotzdem einen seltsamen Namen: „*ʾAshshūř, Stock meines Zorns*“ (*shévèt ʾappī* / שֵׁבֶט אַפִּי). Das Reich glaubt, für sich selbst zu marschieren. Im Mund von **YHWH** ist es nur ein Stock in einer Hand.
 
@@ -54,3 +54,5 @@ Die Städte: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[K�
 ## Source
 
 804 · אַשּׁוּר
+
+Nature : personne · peuple · lieu

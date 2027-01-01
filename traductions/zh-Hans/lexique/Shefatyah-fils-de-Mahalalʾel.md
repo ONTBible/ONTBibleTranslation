@@ -1,4 +1,4 @@
-# Shəfatyāh（舍法特雅¯°），Mahălalʾél（玛哈˘拉勒埃勒）的儿子
+# ShəfatYāh（舍法特雅¯°），MahălalʾÉl（玛哈˘拉勒埃勒）的儿子
 
 ## 读音
 
@@ -10,27 +10,27 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəfatyāh* / שְׁפַטְיָה）（舍法特雅¯°）的意思是“**YHWH** 审判了”，说的是为某个人主持公道。
+（*ShəfatYāh* / שְׁפַטְיָה）（舍法特雅¯°）的意思是“**YHWH** 审判了”，说的是为某个人主持公道。
 
 ## Pèřèts（派咧茨）的一支
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住进人的时候，[[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°）搬进城里，Shəfatyāh（舍法特雅¯°）是他的一位祖先（*尼希米记* 11:4）。两人相隔四代。这一家出自 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨），和 [[Dawid|Dāwid]]（达¯威德）家一样。[[Dawid|Dāwid]]（达¯威德）也有一个儿子叫 [[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°；*撒母耳记下* 3:4），但不是他：这里的父亲是 [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（玛哈˘拉勒埃勒）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住进人的时候，[[ʿAtayah|ʿĂthāyāh]]（亚˘撒¯雅¯°）搬进城里，ShəfatYāh（舍法特雅¯°）是他的一位祖先（*尼希米记* 11:4）。两人相隔四代。这一家出自 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨），和 [[Dawid|Dāwid]]（达¯威德）家一样。[[Dawid|Dāwid]]（达¯威德）也有一个儿子叫 [[Shefatyah-fils-de-Dawid|ShəfatYāh]]（舍法特雅¯°；*撒母耳记下* 3:4），但不是他：这里的父亲是 [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]]（玛哈˘拉勒埃勒）。
 
 ## 另见
 
-家人：父亲 [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]]（玛哈˘拉勒埃勒）。
+家人：父亲 [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]]（玛哈˘拉勒埃勒）。
 
-儿子：[[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh]]（阿˘玛尔雅¯°）。
+儿子：[[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh]]（阿˘玛尔雅¯°）。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（舍法特雅¯°），回归的 372 个男人的祖先]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh（舍法特雅¯°），Shəlomoh（舍罗摩°）仆役的祖先]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh（舍法特雅¯°），Dāwid（达¯威德）的儿子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh（舍法特雅¯°），Mattān（玛特塔¯恩）的儿子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（舍法特雅¯°），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh（舍法特雅¯°），回归的 372 个男人的祖先]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh（舍法特雅¯°），Shəlomoh（舍罗摩°）仆役的祖先]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh（舍法特雅¯°），Dāwid（达¯威德）的儿子]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh（舍法特雅¯°），Mattān（玛特塔¯恩）的儿子]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh（舍法特雅¯°），ŘəʿūʾÉl（叻伍¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · שְׁפַטְיָה
 
 叫这个名字的不止一个人；编号 8203 是他们共用的。
+
+Nature : personne

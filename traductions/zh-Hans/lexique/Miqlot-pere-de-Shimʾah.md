@@ -15,7 +15,7 @@
 
 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的名单写完 [[Givʿon|Givʿōn]]（吉弗俄¯恩）创建者的儿子们，接着说：“*Miqlōth（米刻罗¯思）生了 [[Shimʾah-fils-de-Miqlot|Shimʾāh]]*（席姆阿¯°）”（*历代志上* 8:32）。这个 Miqlōth（米刻罗¯思）是从哪里来的，我们不知道，因为前面没有介绍过他。
 
-下一章又写了同一份名单。在那里，他的名字好好地在自己的位置上，在 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）的儿子们末尾，[[Zekher|Zəkhařyāh]]（泽桦尔雅¯°）后面（*历代志上* 9:37）。大概是抄写的人在前一处把他漏掉了。
+下一章又写了同一份名单。在那里，他的名字好好地在自己的位置上，在 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）的儿子们末尾，[[Zekher|ZəkhařYāh]]（泽桦尔雅¯°）后面（*历代志上* 9:37）。大概是抄写的人在前一处把他漏掉了。
 
 ## 在 Givʿōn（吉弗俄¯恩）和 Yəřūshālayim（耶噜¯沙¯拉易姆）之间
 
@@ -25,7 +25,7 @@ Miqlōth（米刻罗¯思）的儿子，我们只知道一个，[[Shimʾah-fils-
 
 ## 另见
 
-他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（耶依¯埃勒）。
+他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（耶依¯埃勒）。
 
 兄弟：[[Qish|Qīsh]]（季¯什）、[[Ner-fils-de-ʾAviʾel|Néř]]（内尔）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（亚弗多¯恩）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（楚¯尔）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（巴亚勒）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（纳¯达¯弗）、[[Gedor|Gədōř]]（葛多¯尔）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（阿合约¯）和 [[Zekher|Zèkhèř]]（择淮尔）。
 
@@ -49,3 +49,5 @@ Miqlōth（米刻罗¯思）的儿子，我们只知道一个，[[Shimʾah-fils-
 — · מִקְלוֹת
 
 叫这个名字的不止一个人；编号 4732 是他们共用的。
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## 动身时已经作了父亲
 
-Bəřīʿāh（伯哩¯亚¯°）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）的第四个儿子。全家动身去 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的时候，他已经有了两个男孩，[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（鹤苇尔）和 [[Malkiʾel|Malkīʾél]]（玛勒基¯埃勒）。名单把他们和他写在一起（*创世记* 46:17）。这很少见：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）所有的孙子里，那里写了孩子的只有 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）和 Bəřīʿāh（伯哩¯亚¯°）。
+Bəřīʿāh（伯哩¯亚¯°）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）的第四个儿子。全家动身去 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的时候，他已经有了两个男孩，[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（鹤苇尔）和 [[Malkiʾel|MalkīʾÉl]]（玛勒基¯埃勒）。名单把他们和他写在一起（*创世记* 46:17）。这很少见：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）所有的孙子里，那里写了孩子的只有 [[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）和 Bəřīʿāh（伯哩¯亚¯°）。
 
 ## 一家出了三个宗族
 
@@ -29,7 +29,7 @@ Bəřīʿāh（伯哩¯亚¯°）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（
 
 兄弟姐妹：[[Yimnah-fils-d-ʾAsher|Yimnāh]]（易姆纳¯°）、[[Yishwah|Yishwāh]]（易什娃¯°）、[[Yishwi-fils-d-ʾAsher|Yishwī]]（易什威¯）和 [[Seraḥ|Sèřaḥ]]（赛喇合）。
 
-儿女：[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（鹤苇尔）和 [[Malkiʾel|Malkīʾél]]（玛勒基¯埃勒）。
+儿女：[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（鹤苇尔）和 [[Malkiʾel|MalkīʾÉl]]（玛勒基¯埃勒）。
 
 ## 同名的人
 
@@ -51,3 +51,5 @@ Bəřīʿāh（伯哩¯亚¯°）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（
 — · בְּרִיעָה
 
 叫这个名字的不止一个人；编号 1283 是他们共用的。
+
+Nature : personne

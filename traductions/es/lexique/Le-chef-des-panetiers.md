@@ -31,3 +31,5 @@ El tercer día, [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] da un banquete para sus s
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

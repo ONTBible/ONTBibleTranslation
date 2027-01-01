@@ -18,9 +18,9 @@ La maison porte son nom : il est « fils d'un tel ». La terre qu'il travaille
 
 Et voilà ce que dit *Genèse* 2:24 :
 
-> « *C'est pourquoi un **ʾīsh** laisse son père et sa mère, il **dāvaq** à son **ʾishshāh**, et ils deviennent un **bāsāř ʾèḥād**.* »
+> « *C'est pourquoi un **ʾīsh** quitte son père et sa mère, et **dāvaq** à sa **ʾishshāh**, et ils deviennent un **bāsāř ʾèḥād**.* »
 
-Le premier verbe est fort : *ʿāzav*, laisser, abandonner. ==Il s'en va vraiment.== C'est aussi le mot de [[Boʿaz]] devant [[Rut|Řūth]], l'étrangère : « *tu as laissé ton père et ta mère et la terre où tu es née* » (*Ruth* 2:11).
+Le premier verbe est fort : *ʿāzav*, laisser, abandonner. ==Il s'en va vraiment.== C'est aussi le mot de [[Boʿaz]] devant [[Rut|Řūth]], l'étrangère : « *tu as laissé* [[Le-pere-de-Rut|ton père]] *et* [[La-mere-de-Rut|ta mère]] *et la terre où tu es née* » (*Ruth* 2:11).
 
 ## « Tu es mon os et mon bāsāř »
 

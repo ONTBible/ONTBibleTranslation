@@ -45,3 +45,5 @@ Celui qui l'élève : [[Mordekhai|Mořdŏkhay]]. Celui qu'elle nomme : [[Hāmān
 ## Source
 
 635 · אֶסְתֵּר
+
+Nature : personne

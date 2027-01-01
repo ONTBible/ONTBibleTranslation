@@ -20,7 +20,7 @@ Was man ihnen vorwirft, ahnt man aus einer Antwort von [[Yoḥanan-fils-de-Zekha
 
 ### Am selben Tisch
 
-Viele von ihnen essen mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und seinen Jüngern, „*denn sie waren zahlreich und folgten ihm*“ (*Markus* 2:15). Einer der Zwölf trägt den Titel neben seinem Namen: „[[Mattityahu|Mattithyāhū]] *der* telōnēs“ (*Matthäus* 10:3).
+Viele von ihnen essen mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und seinen Jüngern, „*denn sie waren zahlreich und folgten ihm*“ (*Markus* 2:15). Einer der Zwölf trägt den Titel neben seinem Namen: „[[Mattityahu|MattithYāhū]] *der* telōnēs“ (*Matthäus* 10:3).
 
 ## Woher wir das wissen
 

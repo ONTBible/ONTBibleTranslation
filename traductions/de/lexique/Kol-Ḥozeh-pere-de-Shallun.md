@@ -23,7 +23,7 @@ Der Sohn: [[Shallun|Shallūn]].
 
 Eine weitere Person trägt ihn.
 
-- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh, Sohn von Ḥăzāyāh]]
+- [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh, Sohn von ḤăzāYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · כׇּל־חֹזֶה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3626 gehört ihnen allen.
+
+Nature : personne

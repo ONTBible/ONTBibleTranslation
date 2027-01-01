@@ -1,4 +1,4 @@
-# ʿĂsāyāh, eldest of the Shīlōnī
+# ʿĂsāYāh, eldest of the Shīlōnī
 
 ## Pronunciation
 
@@ -10,22 +10,22 @@
 
 ## The **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## Who are the Shīlōnī?
 
-Among the inhabitants of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]], we find “*of the [[Shiloh|Shīlōnī]], ʿĂsāyāh, the firstborn, and his sons*” (*1 Chronicles* 9:5).
+Among the inhabitants of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]], we find “*of the [[Shiloh|Shīlōnī]], ʿĂsāYāh, the firstborn, and his sons*” (*1 Chronicles* 9:5).
 
-Usually, a [[Shiloh|Shīlōnī]] is a man from the town of [[Shiloh]]. But the names around this one are those of families of [[Yehudah|Yəhūdāh]]. So these are perhaps the descendants of [[Shelah|Shélāh]], a son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. In Hebrew, the two words look alike. *Nehemiah* 11:5 names in the same place a certain [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], perhaps the same man.
+Usually, a [[Shiloh|Shīlōnī]] is a man from the town of [[Shiloh]]. But the names around this one are those of families of [[Yehudah|Yəhūdāh]]. So these are perhaps the descendants of [[Shelah|Shélāh]], a son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. In Hebrew, the two words look alike. *Nehemiah* 11:5 names in the same place a certain [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], perhaps the same man.
 
 ## The same name
 
 Four other people bear it.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh of the tribe of Shimʿōn]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, leader of the sons of Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, son of Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, servant of Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh of the tribe of Shimʿōn]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, leader of the sons of Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, son of ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, servant of YoʾshiYYāhū]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · עֲשָׂיָה
 
 Several people bear this name; the number 6222 belongs to all of them.
+
+Nature : personne

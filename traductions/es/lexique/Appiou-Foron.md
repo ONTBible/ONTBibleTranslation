@@ -37,3 +37,5 @@ La parada siguiente hacia [[Rome|Rōmē]]: [[Treis-Tabernai|Treis Tabernai]]. El
 ## Source
 
 G675 · Ἀππίου Φόρον
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Yəhōḥānān, Vater von ʿĂzařyāhū
+# Yəhōḥānān, Vater von ʿĂzařYāhū
 
 ## Aussprache
 
@@ -15,24 +15,24 @@
 
 ## Ein Vater in ʾÈfřayim
 
-Sein Sohn [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] zählt zu den Oberhäuptern des Stammes [[ʾEfrayim|ʾÈfřayim]]. Dieser Sohn wagt es, nein zu einem siegreichen Heer zu sagen, das mit seinen Gefangenen heimkehrt (*2. Chronik* 28:12). Yəhōḥānān ist nur da, um zu sagen, wessen Sohn [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] ist. Das Königreich des Nordens hat seit Langem mit [[Yerushalayim|Yəřūshālayim]] gebrochen, und noch immer gibt man dort seinen Kindern einen Namen, in dem man den von **YHWH** hört.
+Sein Sohn [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]] zählt zu den Oberhäuptern des Stammes [[ʾEfrayim|ʾÈfřayim]]. Dieser Sohn wagt es, nein zu einem siegreichen Heer zu sagen, das mit seinen Gefangenen heimkehrt (*2. Chronik* 28:12). Yəhōḥānān ist nur da, um zu sagen, wessen Sohn [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]] ist. Das Königreich des Nordens hat seit Langem mit [[Yerushalayim|Yəřūshālayim]] gebrochen, und noch immer gibt man dort seinen Kindern einen Namen, in dem man den von **YHWH** hört.
 
 ## Siehe auch
 
-Der Sohn: [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]].
+Der Sohn: [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]].
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān aus der Familie von Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, Heerführer von Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, Sohn von ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, Sohn von Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, Sohn von TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, dabei beim Fest der Mauer]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, Vater von Yishmāʿéʾl]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, Vater von YishmāʿÉʾl]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Acht weitere Personen tragen ihn.
 — · יְהוֹחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3076 gehört ihnen allen.
+
+Nature : personne

@@ -22,9 +22,9 @@ This reading raises a problem. The Nile does not come from the same place as the
 
 ## The spring of Yəřūshālayim
 
-Another Gīḥōn, a very small one, matters a great deal in the history of [[Yisraʾel|Yisřāʾél]]. It is ==a spring right beside [[Yerushalayim|Yəřūshālayim]]==, in the valley.
+Another Gīḥōn, a very small one, matters a great deal in the history of [[Yisraʾel|YisřāʾÉl]]. It is ==a spring right beside [[Yerushalayim|Yəřūshālayim]]==, in the valley.
 
-King [[Dawid|Dāwid]] is old. He has his son [[Shelomoh|Shəlomoh]] ride on his own mule and says: “*take him down to Gīḥōn*” (*1 Kings* 1:33). It is there that [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] the **kohén** anoints him as king, and that the people shout for joy. Later, king [[Ḥizqiyyahu|Yəḥizqiyyāhū]] blocks the outlet of the waters of the Gīḥōn and leads them towards the city (*2 Chronicles* 32:30).
+King [[Dawid|Dāwid]] is old. He has his son [[Shelomoh|Shəlomoh]] ride on his own mule and says: “*take him down to Gīḥōn*” (*1 Kings* 1:33). It is there that [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] the **kohén** anoints him as king, and that the people shout for joy. Later, king [[Ḥizqiyyahu|YəḥizqiYYāhū]] blocks the outlet of the waters of the Gīḥōn and leads them towards the city (*2 Chronicles* 32:30).
 
 The river of the garden and the spring of the city bear the same name. The text does not connect them. The verb “to gush out” is enough to explain both.
 
@@ -45,3 +45,5 @@ The land it goes around: [[Koush|Kūsh]].
 ## Source
 
 1521 · גִּיחוֹן
+
+Nature : lieu

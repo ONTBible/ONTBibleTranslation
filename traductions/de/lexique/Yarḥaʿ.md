@@ -16,7 +16,7 @@
 
 [[Sheshan|Shéshān]], ein Mann aus [[Yehudah|Yəhūdāh]], hat einen Knecht, der aus [[Mitsrayim|Mitsřayim]] stammt: Yařḥāʿ. Er hat keinen Sohn, dem er sein Haus hinterlassen kann. Da gibt er seine Tochter Yařḥāʿ zur **ʾishshāh**, zur Frau (*1. Chronik* 2:34-35).
 
-==Das Volk [[Yisraʾel|Yisřāʾél]] war in [[Mitsrayim|Mitsřayim]] Sklave gewesen; hier steht der Mann aus [[Mitsrayim|Mitsřayim]] im Dienst eines Sohnes von [[Yisraʾel|Yisřāʾél]].== Er wird sein Schwiegersohn. Der Sohn, der geboren wird, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], kommt in die Liste von [[Yehudah|Yəhūdāh]], und dreizehn Generationen sind dort von ihm an aufgeschrieben.
+==Das Volk [[Yisraʾel|YisřāʾÉl]] war in [[Mitsrayim|Mitsřayim]] Sklave gewesen; hier steht der Mann aus [[Mitsrayim|Mitsřayim]] im Dienst eines Sohnes von [[Yisraʾel|YisřāʾÉl]].== Er wird sein Schwiegersohn. Der Sohn, der geboren wird, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], kommt in die Liste von [[Yehudah|Yəhūdāh]], und dreizehn Generationen sind dort von ihm an aufgeschrieben.
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Der Sohn: [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 ## Source
 
 3398 · יַרְחָע
+
+Nature : personne

@@ -13,7 +13,7 @@ Ein Mann dreht seine Scheibe und formt den Ton. Der (*kerameus* / κεραμεύ
 
 ### Der, der formt
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an allen neun verglichenen Stellen dasselbe hebräische Wort dahinter: (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), „der, der formt“. Es ist das Partizip von *yātsař*, und aus diesem Verb macht [[Yirmeyahu|Yiřməyāhū]] seine Szene. Er geht zum *yōtséř* hinunter; das Gefäß misslingt dem Mann unter der Hand; er macht ein anderes daraus. Da sagt **YHWH** zum Haus von [[Yisraʾel|Yisřāʾél]], dass es in seiner Hand ist wie der Ton (*Jeremia* 18:2-6).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an allen neun verglichenen Stellen dasselbe hebräische Wort dahinter: (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), „der, der formt“. Es ist das Partizip von *yātsař*, und aus diesem Verb macht [[Yirmeyahu|YiřməYāhū]] seine Szene. Er geht zum *yōtséř* hinunter; das Gefäß misslingt dem Mann unter der Hand; er macht ein anderes daraus. Da sagt **YHWH** zum Haus von [[Yisraʾel|YisřāʾÉl]], dass es in seiner Hand ist wie der Ton (*Jeremia* 18:2-6).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] greift zum selben Bild: „*Hat der* kerameus *nicht Macht über den Ton, aus derselben Masse ein Gefäß zur Ehre und ein anderes zur Unehre zu machen?*“ (*Römer* 9:21).
 

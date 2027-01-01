@@ -15,7 +15,7 @@
 
 ## The starting point
 
-Exiles are leaving [[Bavel|Bāvèl]] to go home to [[Yerushalayim|Yəřūshālayim]]. They are counted, family by family. One group comes from five places, among them [[Tel-Melaḥ|Tél Mèlaḥ]] and Tél Ḥařshāʾ. And these people have a problem: “*they could not tell the house of their fathers*” (*Ezra* 2:59). Nothing proves that they are of [[Yisraʾel|Yisřāʾél]].
+Exiles are leaving [[Bavel|Bāvèl]] to go home to [[Yerushalayim|Yəřūshālayim]]. They are counted, family by family. One group comes from five places, among them [[Tel-Melaḥ|Tél Mèlaḥ]] and Tél Ḥařshāʾ. And these people have a problem: “*they could not tell the house of their fathers*” (*Ezra* 2:59). Nothing proves that they are of [[Yisraʾel|YisřāʾÉl]].
 
 ==They are written down all the same.== There are six hundred fifty-two of them (*Ezra* 2:60). *Nehemiah* 7:61-62 copies the list and counts six hundred forty-two.
 
@@ -23,7 +23,7 @@ The place is in Babylonia. It has not been found.
 
 ## See also
 
-The other mound: [[Tel-Melaḥ|Tél Mèlaḥ]]. The families: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. A man with the same name: [[Ḥarshaʾ|Ḥařshāʾ]].
+The other mound: [[Tel-Melaḥ|Tél Mèlaḥ]]. The families: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. A man with the same name: [[Ḥarshaʾ|Ḥařshāʾ]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ The other mound: [[Tel-Melaḥ|Tél Mèlaḥ]]. The families: [[Delayah-ancêtre
 ## Source
 
 8521 · תֵּל חַרְשָׁא
+
+Nature : lieu

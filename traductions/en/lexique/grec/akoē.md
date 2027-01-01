@@ -14,7 +14,7 @@
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 33 of the 36 uses compared stand for words from the family of “hear”: *shāmaʿ*, the verb, *shémaʿ*, the rumor going around, and (*shəmūʿāh* / שְׁמוּעָה | *akoē* / ἀκοή), the news.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] asks: “*Who has trusted our* shəmūʿāh?” (*Isaiah* 53:1). The sentence is taken up twice in Greek with *akoē* (*John* 12:38, *Romans* 10:16). Is it the news we received, or the news we carry? “Our” leaves both open.
+[[Yeshaʿyahu|YəshaʿYāhū]] asks: “*Who has trusted our* shəmūʿāh?” (*Isaiah* 53:1). The sentence is taken up twice in Greek with *akoē* (*John* 12:38, *Romans* 10:16). Is it the news we received, or the news we carry? “Our” leaves both open.
 
 ### What is born of hearing
 

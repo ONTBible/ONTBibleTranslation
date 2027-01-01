@@ -29,3 +29,5 @@ Años más tarde, el rey descubre que [[Haman|Hāmān]], su ministro, ha querido
 ## Source
 
 2726 · חַרְבוֹנָא
+
+Nature : personne

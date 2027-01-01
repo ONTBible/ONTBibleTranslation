@@ -36,3 +36,5 @@ Its inhabitants: the [[Qeni|Qīnīm]]. The house mentioned with them: [[Rekhav-p
 — · יַעְבֵּץ
 
 The number 3258 also serves for the man of the same name: it does not belong to this town alone.
+
+Nature : lieu

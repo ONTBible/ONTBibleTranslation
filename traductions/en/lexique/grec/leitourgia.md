@@ -12,7 +12,7 @@
 
 In [[Athenai|Athēnai]], a rich citizen pays a public expense out of his own pocket. That duty is called (*leitourgia* / λειτουργία). The word widened to any public service, then to the service of the gods. It has come down to us as “liturgy”, where only the worship is left.
 
-The Hebrew underneath is almost always (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), work, service: 17 times out of 18 in the Septuagint, the Greek translation of the Hebrew Bible. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén**, goes back home “*when the days of his* leitourgias *were completed*” (*Luke* 1:23). ==This is a turn of duty, with a beginning and an end.==
+The Hebrew underneath is almost always (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), work, service: 17 times out of 18 in the Septuagint, the Greek translation of the Hebrew Bible. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], a **kohén**, goes back home “*when the days of his* leitourgias *were completed*” (*Luke* 1:23). ==This is a turn of duty, with a beginning and an end.==
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] gives this name to a collection for the **qədōshīm** in need (*2 Corinthians* 9:12). He also foresees that he himself may be poured out, like a drink offering, “*on the offering and the* leitourgia *of your trust*” (*Philippians* 2:17).
 

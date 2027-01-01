@@ -14,7 +14,7 @@
 
 ## פסוק שקשה לקרוא
 
-הפסוק *דברי הימים א׳* 3:21 מתחיל פשוט: בנו של [[Ḥananyah-fils-de-Zerubbavel|חנניה]] הוא [[Pelatyah-fils-de-Ḥananyah|פלטיה]], ו[[Yeshaʿyah-fils-de-Ḥananyah|ישעיה]]. ואז המשפט משתנה: "*בְּנֵי [[Refayah-descendant-de-Zerubbavel|רְפָיָה]] בְּנֵי אַרְנָן בְּנֵי [[ʿOvadyah-descendant-de-Zerubbavel|עֹבַדְיָה]] בְּנֵי [[Shekhanyah-descendant-de-Zerubbavel|שְׁכַנְיָה]]*". אפשר להבין שאלה ארבעה בתים נוספים שיצאו מ[[Ḥananyah-fils-de-Zerubbavel|חנניה]]. אפשר גם לראות בהם משפחות מבית [[Dawid|דוד]], בלי קשר מדויק. ארנן הוא אפוא צאצא של [[Dawid|דוד]], ראש משפחה שאיש ממנה לא נזכר בשמו.
+הפסוק *דברי הימים א׳* 3:21 מתחיל פשוט: בנו של [[Ḥananyah-fils-de-Zerubbavel|חנניה]] הוא [[Pelatyah-fils-de-Ḥananyah|פלטיה]], ו[[Yeshaʿyah-fils-de-Ḥananyah|ישעיה]]. ואז המשפט משתנה: "*בְּנֵי [[Refayah-descendant-de-Zerubbavel|רְפָיָה]] בְּנֵי אַרְנָן בְּנֵי [[ʿOvadyah-descendant-de-Zerubbavel|עֹבַדְיָה]] בְּנֵי [[Shekhanyah-descendant-de-Zerubbavel|שְׁכַנְיָה]]*". אפשר להבין שאלה ארבעה בתים נוספים שיצאו מ[[Ḥananyah-fils-de-Zerubbavel|חנניה]]. אפשר גם לראות בהם משפחות מבית [[Dawid|דוד]], בלי קשר מדויק. ארנן הוא אפוא צאצא של [[Dawid|דוד]], ראש משפחה שאיש ממנה לא נזכר בשמו.
 
 ## ראו גם
 
@@ -31,3 +31,5 @@
 ## Source
 
 770 · אַרְנָן
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 Eine Menge, die jubelt, Wind und Wellen, die heulen, ein Mensch, der um Hilfe ruft: Für sie alle sagt das Griechische (*boaō* / βοάω), laut schreien, laut rufen. Ein anderes Verb, *krazō*, geht eher zum heiseren Schrei oder zum Schrei ohne Worte. *Boaō* trägt ein Gefühl, Furcht oder Freude, und oft auch Worte.
 
-„*Stimme von einem, der in der Wüste ruft: Bereitet den Weg von* **YHWH**“ (*Matthäus* 3:3). Vier der zwölf Stellen sind genau dieser Satz von [[Yeshaʿyahu|Yəshaʿyāhū]]. In *Johannes* 1:23 bezieht [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ihn auf sich selbst: Er ist die Stimme.
+„*Stimme von einem, der in der Wüste ruft: Bereitet den Weg von* **YHWH**“ (*Matthäus* 3:3). Vier der zwölf Stellen sind genau dieser Satz von [[Yeshaʿyahu|YəshaʿYāhū]]. In *Johannes* 1:23 bezieht [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ihn auf sich selbst: Er ist die Stimme.
 
 ### Was das Hebräische rief
 

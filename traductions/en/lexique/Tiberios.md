@@ -46,3 +46,5 @@ G2541 · Καῖσαρ
 G5086 · Τιβέριος
 
 This name comes to us only from the Greek of the New Testament: Τιβέριος.
+
+Nature : personne

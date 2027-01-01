@@ -1,4 +1,4 @@
-# Nōʿadyāh, hijo de Binnūy
+# NōʿadYāh, hijo de Binnūy
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*Nōʿadyāh* / נוֹעַדְיָה) significa «encuentro con Yāh». Yāh es una forma corta de **YHWH**.
+(*NōʿadYāh* / נוֹעַדְיָה) significa «encuentro con Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Cuatro testigos para el oro
 
-El viaje de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ha terminado. Al cuarto día, en [[Yerushalayim|Yəřūshālayim]], se pesan la plata, el oro y los objetos traídos de [[Bavel|Bāvèl]]. Cuatro hombres están allí para recibirlos. A Nōʿadyāh, hijo de [[Binnuy-pere-de-Noʿadyah|Binnūy]], se lo nombra el último. Es de la tribu de [[Lewi|Léwī]], como [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] (*Esdras* 8:33).
+El viaje de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ha terminado. Al cuarto día, en [[Yerushalayim|Yəřūshālayim]], se pesan la plata, el oro y los objetos traídos de [[Bavel|Bāvèl]]. Cuatro hombres están allí para recibirlos. A NōʿadYāh, hijo de [[Binnuy-pere-de-Noʿadyah|Binnūy]], se lo nombra el último. Es de la tribu de [[Lewi|Léwī]], como [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] (*Esdras* 8:33).
 
-Una mujer lleva también este nombre: [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]], que habla en nombre de Dios y trata de asustar a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 6:14).
+Una mujer lleva también este nombre: [[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh]], que habla en nombre de Dios y trata de asustar a [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 6:14).
 
 ## Ver también
 
@@ -25,7 +25,7 @@ Su casa: [[Binnuy-pere-de-Noʿadyah|Binnūy]], su padre.
 
 Otra persona lo lleva.
 
-- [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh, que quiere asustar a Nəḥèmyāh]]
+- [[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh, que quiere asustar a NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · נוֹעַדְיָה
 
 Varias personas llevan este nombre; el número 5129 es el de todas ellas.
+
+Nature : personne

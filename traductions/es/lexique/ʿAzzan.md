@@ -14,13 +14,13 @@
 
 ## Padre del jefe de Yissākhāř
 
-ʿAzzān pertenece a la tribu de [[Yissakhar|Yissākhāř]]. Cuando se designa a los hombres que repartirán [[Kenaʿan|Kənaʿan]], su hijo [[Paltiʾel|Paltīʾél]] es uno de ellos (*Números* 34:26).
+ʿAzzān pertenece a la tribu de [[Yissakhar|Yissākhāř]]. Cuando se designa a los hombres que repartirán [[Kenaʿan|Kənaʿan]], su hijo [[Paltiʾel|PaltīʾÉl]] es uno de ellos (*Números* 34:26).
 
 La tribu es una de las más grandes: sesenta y cuatro mil trescientos hombres en el último recuento (*Números* 26:25). El jefe que la representa debe de venir, pues, de una familia destacada. Sobre el propio ʿAzzān, el texto no dice nada.
 
 ## Ver también
 
-Su hijo: [[Paltiʾel|Paltīʾél]].
+Su hijo: [[Paltiʾel|PaltīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Su hijo: [[Paltiʾel|Paltīʾél]].
 ## Source
 
 5821 · עַזָּן
+
+Nature : personne

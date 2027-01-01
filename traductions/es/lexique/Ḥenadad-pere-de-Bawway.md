@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · חֵנָדָד
 
 Varias personas llevan este nombre; el número 2582 es el de todas ellas.
+
+Nature : personne

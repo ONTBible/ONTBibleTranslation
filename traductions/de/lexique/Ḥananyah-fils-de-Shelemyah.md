@@ -1,4 +1,4 @@
-# Ḥănanyāh, Sohn von Shèlèmyāh
+# ḤănanYāh, Sohn von ShèlèmYāh
 
 ## Aussprache
 
@@ -10,35 +10,35 @@
 
 ## Der **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) bedeutet „**YHWH** hat seine Gunst gezeigt“.
+(*ḤănanYāh* / חֲנַנְיָה) bedeutet „**YHWH** hat seine Gunst gezeigt“.
 
 ## Gegen Ende der Runde
 
-Die Liste der Bauleute ist fast ganz um [[Yerushalayim|Yəřūshālayim]] herumgegangen. Es bleiben nur noch wenige Abschnitte bis zum Schaftor, von dem sie ausgegangen war. Einen davon bessert Ḥănanyāh mit [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] aus (*Nehemia* 3:30). Ihr Nachbar ist [[Meshullam-fils-de-Berekhyah|Məshullām]], der vor seinem Raum arbeitet. Der Text sagt „*einen zweiten Abschnitt*“. Ḥănanyāh hatte also vielleicht schon anderswo gearbeitet. Ein [[Ḥananyah-le-parfumeur|Ḥănanyāh]] steht viel weiter oben in der Liste, aber er wird als Salbenmacher vorgestellt, ohne den Namen eines Vaters.
+Die Liste der Bauleute ist fast ganz um [[Yerushalayim|Yəřūshālayim]] herumgegangen. Es bleiben nur noch wenige Abschnitte bis zum Schaftor, von dem sie ausgegangen war. Einen davon bessert ḤănanYāh mit [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] aus (*Nehemia* 3:30). Ihr Nachbar ist [[Meshullam-fils-de-Berekhyah|Məshullām]], der vor seinem Raum arbeitet. Der Text sagt „*einen zweiten Abschnitt*“. ḤănanYāh hatte also vielleicht schon anderswo gearbeitet. Ein [[Ḥananyah-le-parfumeur|ḤănanYāh]] steht viel weiter oben in der Liste, aber er wird als Salbenmacher vorgestellt, ohne den Namen eines Vaters.
 
 ## Siehe auch
 
-Das Haus: [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]], der Vater.
+Das Haus: [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh]], der Vater.
 
 ## Derselbe Name
 
 Fünfzehn weitere Personen tragen ihn.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh von Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh aus der Familie von Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh aus der Familie von Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, Gefährte von Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, Sohn von Hémān]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, Sohn von Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, Sohn von Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, Sohn von ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, Großvater von Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, Trompeter beim Fest]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, der kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, der Salbenmacher]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař der Festung]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh von Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh von Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh aus der Familie von Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh aus der Familie von YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, Gefährte von DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, Sohn von Hémān]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, Sohn von Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, Sohn von Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, Sohn von ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, Großvater von Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, Trompeter beim Fest]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, der kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, der Salbenmacher]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař der Festung]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh von Shappīřāʾ]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Fünfzehn weitere Personen tragen ihn.
 — · חֲנַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2608 gehört ihnen allen.
+
+Nature : personne

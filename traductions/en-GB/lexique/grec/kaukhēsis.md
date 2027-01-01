@@ -19,7 +19,7 @@ First, a refusal. [[Shaʾul-de-Tarsos|Shāʾūl]] has just said that those who t
 
 “*Of this kind*” leaves room for another. Of the 11 uses, 6 are in the second letter to the Corinthians. There [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of his own: “*For our* kaukhēsis *is this: the testimony of our conscience*” (*2 Corinthians* 1:12).
 
-It also comes to him from people. He asks the Thessalonians: “*For who is our hope, or our joy, or our crown of* kaukhēseōs? *Is it not you too* […]?” (*1 Thessalonians* 2:19). [[Yeḥezqeʾl|Yəḥèzqéʾl]] already spoke of a crown of splendour placed on a head (*Ezekiel* 16:12), and the Septuagint, the Greek translation of the Hebrew Bible, uses this same word there.
+It also comes to him from people. He asks the Thessalonians: “*For who is our hope, or our joy, or our crown of* kaukhēseōs? *Is it not you too* […]?” (*1 Thessalonians* 2:19). [[Yeḥezqeʾl|YəḥèzqÉʾl]] already spoke of a crown of splendour placed on a head (*Ezekiel* 16:12), and the Septuagint, the Greek translation of the Hebrew Bible, uses this same word there.
 
 ## How we know this
 

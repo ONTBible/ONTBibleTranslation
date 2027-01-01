@@ -34,3 +34,5 @@ Die Station davor: [[Mitulene|Mitulēnē]]. Die Station danach: [[Samos]].
 ## Source
 
 G5508 · Χίος
+
+Nature : lieu

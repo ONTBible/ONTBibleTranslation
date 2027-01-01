@@ -1,4 +1,4 @@
-# Bèřèkhyāh, hijo de Məshézavʾél
+# BèřèkhYāh, hijo de MəshézavʾÉl
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) significa «Yāh bendice». Yāh es una forma corta de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) significa «Yāh bendice». Yāh es una forma corta de **YHWH**.
 
 ## Nombrado tres veces, siempre por su hijo
 
-El nombre de Bèřèkhyāh solo se lee al lado del de su hijo, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Cuando [[Meshullam-fils-de-Berekhyah|Məshullām]] repara la muralla de [[Yerushalayim|Yəřūshālayim]] cerca de la Puerta del Pescado, es «*hijo de Bèřèkhyāh, hijo de [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]*» (*Nehemías* 3:4). Cuando repara otra parte, delante de su propia sala, es de nuevo «*hijo de Bèřèkhyāh*» (*Nehemías* 3:30).
+El nombre de BèřèkhYāh solo se lee al lado del de su hijo, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Cuando [[Meshullam-fils-de-Berekhyah|Məshullām]] repara la muralla de [[Yerushalayim|Yəřūshālayim]] cerca de la Puerta del Pescado, es «*hijo de BèřèkhYāh, hijo de [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]*» (*Nehemías* 3:4). Cuando repara otra parte, delante de su propia sala, es de nuevo «*hijo de BèřèkhYāh*» (*Nehemías* 3:30).
 
 ## Una nieta casada en casa del adversario
 
-La tercera vez se trata de un matrimonio. La hija de [[Meshullam-fils-de-Berekhyah|Məshullām]] se casó con [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], el hijo de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemías* 6:18). Pero [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] intenta detener la obra. La nieta de Bèřèkhyāh vive, pues, en la familia de un hombre a quien su padre, en la muralla, tiene en contra. El libro no dice si Bèřèkhyāh vivía todavía en ese momento.
+La tercera vez se trata de un matrimonio. La hija de [[Meshullam-fils-de-Berekhyah|Məshullām]] se casó con [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], el hijo de [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Nehemías* 6:18). Pero [[Toviyyah-l-ʿAmmoni|TōviYYāh]] intenta detener la obra. La nieta de BèřèkhYāh vive, pues, en la familia de un hombre a quien su padre, en la muralla, tiene en contra. El libro no dice si BèřèkhYāh vivía todavía en ese momento.
 
 ## Ver también
 
-Su casa: [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]], su padre.
+Su casa: [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]], su padre.
 
 Su hijo: [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
@@ -30,9 +30,9 @@ Su hijo: [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
 Otras tres personas lo llevan.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, hijo de ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, hijo de Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, hijo de ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, hijo de ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, hijo de Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, hijo de ʿIddōʾ]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras tres personas lo llevan.
 — · בֶּרֶכְיָה
 
 Varias personas llevan este nombre; el número 1296 es el de todas ellas.
+
+Nature : personne

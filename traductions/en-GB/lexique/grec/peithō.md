@@ -24,7 +24,7 @@ From being convinced to following is only one step, and Greek keeps the same wor
 
 A third form, *pepoitha*, speaks of the state you are in afterwards: you count on someone, or on something. A strong man guards his courtyard. A stronger one comes, defeats him, and takes from him “*the armour on which he* epepoithei” (*Luke* 11:22).
 
-This is where the Hebrew makes itself heard. In the Septuagint, the Greek translation of the Hebrew Bible, 60 of the 85 cases compared have the verb (*bātaḥ* / בָּטַח | *peithō* / πείθω), “to rely on”, or the noun of the same family, *bètaḥ*, safety. So a man sent by the king of [[ʾAssur|ʾAshshūř]] has this question put to King [[Ḥizqiyyahu|Ḥizqiyyāhū]]: “*What is this assurance on which you rely?*” (*2 Kings* 18:19).
+This is where the Hebrew makes itself heard. In the Septuagint, the Greek translation of the Hebrew Bible, 60 of the 85 cases compared have the verb (*bātaḥ* / בָּטַח | *peithō* / πείθω), “to rely on”, or the noun of the same family, *bètaḥ*, safety. So a man sent by the king of [[ʾAssur|ʾAshshūř]] has this question put to King [[Ḥizqiyyahu|ḤizqiYYāhū]]: “*What is this assurance on which you rely?*” (*2 Kings* 18:19).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] tells of a distress so heavy that he no longer expected to live. He says what it was for: “*so that we should not be* pepoithotes *in ourselves, but in* the **ʾĔlohīm** *who raises the dead*” (*2 Corinthians* 1:9).
 

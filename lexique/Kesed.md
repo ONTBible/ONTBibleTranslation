@@ -21,7 +21,7 @@ On sait donc seulement qu'il est né de [[Milkah|Milkāh]] et qu'[[ʾAvraham|ʾA
 
 Ses parents : [[Naḥor-fils-de-Teraḥ|Nāḥōř]] son père et [[Milkah|Milkāh]] sa mère.
 
-Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] et [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] et [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Ses frères : [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[
 ## Source
 
 3777 · כֶּשֶׂד
+
+Nature : personne

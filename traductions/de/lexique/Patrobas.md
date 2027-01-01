@@ -27,3 +27,5 @@ Sie waren mit anderen Brüdern zusammen, die der Brief grüßt, ohne sie zu nenn
 G3969 · Πατροβᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Πατροβᾶς.
+
+Nature : personne

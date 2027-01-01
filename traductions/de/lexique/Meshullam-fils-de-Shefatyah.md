@@ -1,4 +1,4 @@
-# Məshullām, Sohn von Shəfatyāh
+# Məshullām, Sohn von ShəfatYāh
 
 ## Aussprache
 
@@ -16,13 +16,13 @@
 
 ## Eine Familie, die ihre Vorfahren zählt
 
-Dieser Məshullām wohnt in [[Yerushalayim|Yəřūshālayim]]. Er ist eines der Familienoberhäupter von [[Binyamin|Binyāmin]], und im ganzen Vers hat er die längste Reihe von Vorfahren: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1. Chronik* 9:8).
+Dieser Məshullām wohnt in [[Yerushalayim|Yəřūshālayim]]. Er ist eines der Familienoberhäupter von [[Binyamin|Binyāmin]], und im ganzen Vers hat er die längste Reihe von Vorfahren: [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]], [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]], [[Yivniyyah|YivniYYāh]] (*1. Chronik* 9:8).
 
 Der Vers davor nannte [[Meshullam-fils-de-Hodawyah|einen anderen Məshullām]], den Vater von [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]. Zwei benachbarte Familien im selben Stamm hatten also jede ihren eigenen.
 
 ## Siehe auch
 
-Das Haus: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], der Vater.
+Das Haus: [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -31,14 +31,14 @@ Das Haus: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], der Vater.
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām aus der Familie von Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
@@ -60,3 +60,5 @@ Das Haus: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], der Vater.
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

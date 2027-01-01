@@ -14,7 +14,7 @@
 
 ## Dos hombres para una obra
 
-El pueblo está en el desierto. **YHWH** quiere una tienda donde morar en medio de él. Elige primero a [[Betsalʾel|Bətsalʾél]], de la tribu de [[Yehudah|Yəhūdāh]], y luego añade: «*Mira, he puesto con él a ʾOhŏlīʾāv, hijo de [[ʾAḥisamakh|ʾĂḥīsāmākh]]*» (*Éxodo* 31:6).
+El pueblo está en el desierto. **YHWH** quiere una tienda donde morar en medio de él. Elige primero a [[Betsalʾel|BətsalʾÉl]], de la tribu de [[Yehudah|Yəhūdāh]], y luego añade: «*Mira, he puesto con él a ʾOhŏlīʾāv, hijo de [[ʾAḥisamakh|ʾĂḥīsāmākh]]*» (*Éxodo* 31:6).
 
 ʾOhŏlīʾāv es de la tribu de [[Dan|Dān]]. Sabe grabar, tejer dibujos y bordar, con hilos violetas, púrpuras y rojos y con lino fino (*Éxodo* 38:23).
 
@@ -38,3 +38,5 @@ Su casa: [[ʾAḥisamakh|ʾĂḥīsāmākh]], su padre.
 ## Source
 
 171 · אׇהֳלִיאָב
+
+Nature : personne

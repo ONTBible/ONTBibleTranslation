@@ -32,3 +32,5 @@
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

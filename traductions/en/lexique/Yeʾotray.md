@@ -23,7 +23,7 @@ The list of the ancestors of the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] g
 
 House: [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]], the father.
 
-Son: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
+Son: [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Son: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

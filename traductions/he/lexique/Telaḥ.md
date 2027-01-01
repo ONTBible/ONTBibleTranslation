@@ -31,3 +31,5 @@
 ## Source
 
 8520 · תֶּלַח
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Une famille de 36 000 hommes
 
-ʿUzzī est le premier nommé des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], dans la tribu de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 7:2). C'est le seul dont la liste donne la suite : son fils [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], puis quatre petits-fils (*1 Chroniques* 7:3).
+ʿUzzī est le premier nommé des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], dans la tribu de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 7:2). C'est le seul dont la liste donne la suite : son fils [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], puis quatre petits-fils (*1 Chroniques* 7:3).
 
 ==Leurs troupes de guerre comptent 36 000 hommes.== Le livre en donne la raison : « *ils avaient beaucoup de femmes et de fils* » (*1 Chroniques* 7:4).
 
@@ -22,15 +22,15 @@
 
 Sa maison : [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] son père.
 
-Ses frères : [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]], [[Yivsam|Yivsām]] et [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Ses frères : [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]], [[Yivsam|Yivsām]] et [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
-Son fils : [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]].
+Son fils : [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī de la famille de YədaʿYāh]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī, fils de Buqqī]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, fils de Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, fils de Bānī]]
@@ -49,3 +49,5 @@ Six autres personnes le portent.
 — · עֻזִּי
 
 Plusieurs personnes portent ce nom ; le numéro 5813 est le leur à toutes.
+
+Nature : personne

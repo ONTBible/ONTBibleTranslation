@@ -35,3 +35,5 @@
 ## Source
 
 G2972 · Κώς
+
+Nature : lieu

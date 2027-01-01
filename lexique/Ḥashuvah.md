@@ -16,13 +16,13 @@
 
 ## Il ouvre le second groupe
 
-[[Zerubbavel|Zəřubbāvèl]] a conduit le retour de [[Bavel|Bāvèl]]. La liste de ses enfants cite d'abord [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] et leur sœur. Au verset suivant, elle repart avec Ḥăshuvāh et quatre autres, et elle s'arrête pour compter : « *cinq* » (*1 Chroniques* 3:20). Ḥăshuvāh est le premier de ces cinq. Il ne paraît que là. On ne sait ni s'il est né à [[Bavel|Bāvèl]] ou à [[Yerushalayim|Yəřūshālayim]], ni ce qu'il est devenu.
+[[Zerubbavel|Zəřubbāvèl]] a conduit le retour de [[Bavel|Bāvèl]]. La liste de ses enfants cite d'abord [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]] et leur sœur. Au verset suivant, elle repart avec Ḥăshuvāh et quatre autres, et elle s'arrête pour compter : « *cinq* » (*1 Chroniques* 3:20). Ḥăshuvāh est le premier de ces cinq. Il ne paraît que là. On ne sait ni s'il est né à [[Bavel|Bāvèl]] ou à [[Yerushalayim|Yəřūshālayim]], ni ce qu'il est devenu.
 
 ## Voir aussi
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥanany
 ## Source
 
 2807 · חֲשֻׁבָה
+
+Nature : personne

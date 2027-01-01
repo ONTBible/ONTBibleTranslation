@@ -10,7 +10,7 @@
 
 A bird lets its wings drop along its body, a thread hangs down to the ground. The verb (*pariēmi* / παρίημι) tells of this movement: ==letting something fall at the side==. From there, to leave aside, to neglect.
 
-The letter to the Hebrews speaks of hands that have been left to drop, with no strength left: “*straighten the* pareimenas *hands and the failing knees*” (*Hebrews* 12:12). The picture is already in [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Strengthen the weak hands*” (*Isaiah* 35:3).
+The letter to the Hebrews speaks of hands that have been left to drop, with no strength left: “*straighten the* pareimenas *hands and the failing knees*” (*Hebrews* 12:12). The picture is already in [[Yeshaʿyahu|YəshaʿYāhū]]: “*Strengthen the weak hands*” (*Isaiah* 35:3).
 
 The other meaning can be read in *Luke*. This had to be done “*without* pareinai *that*” (*Luke* 11:42), without leaving it out. This form is spelled like the one from the verb *pareimi*, “to be there”; only the sentence tells them apart.
 

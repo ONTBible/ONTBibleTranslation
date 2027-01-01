@@ -21,3 +21,5 @@
 ## Source
 
 5479 · סֹטַי
+
+Nature : personne

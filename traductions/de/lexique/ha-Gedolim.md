@@ -15,11 +15,11 @@
 
 ## Ein Mann oder die Großen?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] leitet 128 **kohănīm** in [[Yerushalayim|Yəřūshālayim]]. Der Vers nennt ihn „*Sohn von ha-Gədōlīm*“ (*Nehemia* 11:14). Man kann darin den Namen seines Vaters sehen. Man kann auch „Sohn der Großen“ übersetzen: ein Mann, der in einer angesehenen Familie geboren ist. Das Hebräische schreibt sich in beiden Fällen gleich, und der Text gibt keine weitere Einzelheit.
+[[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]] leitet 128 **kohănīm** in [[Yerushalayim|Yəřūshālayim]]. Der Vers nennt ihn „*Sohn von ha-Gədōlīm*“ (*Nehemia* 11:14). Man kann darin den Namen seines Vaters sehen. Man kann auch „Sohn der Großen“ übersetzen: ein Mann, der in einer angesehenen Familie geboren ist. Das Hebräische schreibt sich in beiden Fällen gleich, und der Text gibt keine weitere Einzelheit.
 
 ## Siehe auch
 
-Der Sohn: [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
+Der Sohn: [[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Sohn: [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
 — · הַגְּדוֹלִים
 
 Die Nummer 1419 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

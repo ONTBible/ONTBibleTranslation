@@ -29,3 +29,5 @@ Des années plus tard, le roi découvre que [[Haman|Hāmān]], son ministre, a v
 ## Source
 
 2726 · חַרְבוֹנָא
+
+Nature : personne

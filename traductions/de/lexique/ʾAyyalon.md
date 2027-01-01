@@ -22,7 +22,7 @@ Liest man sie an ihrem Platz, [[Givʿon|Givʿōn]] im Osten und ʾAyyālōn im W
 
 Das Tal bleibt umkämpft. Die [[ʾĔmořī]] bleiben hartnäckig dort wohnen, bis das Haus von [[Yosef-fils-de-Yaʿaqov|Yōséf]] sie zur Zwangsarbeit unterwirft (*Richter* 1:35). Bei der Verteilung fällt es an [[Dan|Dān]] (*Josua* 19:42), dann an die *ləwiyyīm* (*Josua* 21:24).
 
-Am Tag von [[Mikhmas|Mikhmās]], dem Tag, an dem [[Yehonatan|Yəhōnāthān]] den Felsen erklommen hat, schlägt [[Yisraʾel|Yisřāʾél]] die [[Pelishtim|Pəlishtīm]] „*von [[Mikhmas|Mikhmās]] bis ʾAyyālōn*“, und das Volk ist ==am Ende seiner Kräfte==: Es stürzt sich auf die Beute und isst das Fleisch mit dem Blut (*1. Samuel* 14:31-32). Später befestigt [[Reḥavʿam|Řəḥavʿām]] den Ort (*2. Chronik* 11:10), und die [[Pelishtim|Pəlishtīm]] nehmen ihn zur Zeit von [[ʾĀḥāz]] wieder ein (*2. Chronik* 28:18). Wer ʾAyyālōn hält, hält die Straße.
+Am Tag von [[Mikhmas|Mikhmās]], dem Tag, an dem [[Yehonatan|Yəhōnāthān]] den Felsen erklommen hat, schlägt [[Yisraʾel|YisřāʾÉl]] die [[Pelishtim|Pəlishtīm]] „*von [[Mikhmas|Mikhmās]] bis ʾAyyālōn*“, und das Volk ist ==am Ende seiner Kräfte==: Es stürzt sich auf die Beute und isst das Fleisch mit dem Blut (*1. Samuel* 14:31-32). Später befestigt [[Reḥavʿam|Řəḥavʿām]] den Ort (*2. Chronik* 11:10), und die [[Pelishtim|Pəlishtīm]] nehmen ihn zur Zeit von [[ʾĀḥāz]] wieder ein (*2. Chronik* 28:18). Wer ʾAyyālōn hält, hält die Straße.
 
 Ein anderes ʾAyyālōn, im Land von [[Zevulun|Zəvūlun]], ist der Ort, an dem man [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]] begräbt, den **shofét** (*Richter* 12:12).
 
@@ -43,3 +43,5 @@ Ayalon
 ## Source
 
 357 · אַיָּלוֹן
+
+Nature : lieu

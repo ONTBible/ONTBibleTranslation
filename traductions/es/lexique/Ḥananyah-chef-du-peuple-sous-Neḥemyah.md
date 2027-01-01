@@ -1,4 +1,4 @@
-# Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh
+# ḤănanYāh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -10,33 +10,33 @@
 
 ## El **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor». Yāh, al final, es una forma corta de **YHWH**.
+(*ḤănanYāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor». Yāh, al final, es una forma corta de **YHWH**.
 
 ## Tres candidatos
 
-Ḥănanyāh es el trigésimo primero de los jefes del pueblo, después de [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]] (*Nehemías* 10:24 (10:23)). El documento solo da su nombre, y ese nombre es corriente.
+ḤănanYāh es el trigésimo primero de los jefes del pueblo, después de [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]] (*Nehemías* 10:24 (10:23)). El documento solo da su nombre, y ese nombre es corriente.
 
-Se conoce a [[Ḥananyah-sar-de-la-forteresse|un Ḥănanyāh]] que manda la fortaleza de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 7:2). Un [[Ḥananyah-le-parfumeur|segundo]], del oficio de los perfumistas, y un [[Ḥananyah-fils-de-Shelemyah|tercero]], hijo de [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]], repararon la muralla (*Nehemías* 3:8 y 3:30). El jefe que sella puede ser uno de ellos.
+Se conoce a [[Ḥananyah-sar-de-la-forteresse|un ḤănanYāh]] que manda la fortaleza de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 7:2). Un [[Ḥananyah-le-parfumeur|segundo]], del oficio de los perfumistas, y un [[Ḥananyah-fils-de-Shelemyah|tercero]], hijo de [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh]], repararon la muralla (*Nehemías* 3:8 y 3:30). El jefe que sella puede ser uno de ellos.
 
 ## El mismo nombre
 
 Otras quince personas lo llevan.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, hijo de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, hijo de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, abuelo de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, el kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la familia de YiřməYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compañero de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, hijo de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, hijo de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, hijo de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, abuelo de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, el kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras quince personas lo llevan.
 — · חֲנַנְיָה
 
 Varias personas llevan este nombre; el número 2608 es el de todas ellas.
+
+Nature : personne

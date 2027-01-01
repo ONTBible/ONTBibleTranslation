@@ -20,7 +20,7 @@
 
 家：父[[ʿUllaʾ|ʿUllāʾ]]（ʿウッラ゚ーʾ）。[[Shuʿal|Shūʿāl]]（シューʿアーㇽ゚）のことかもしれません。
 
-兄弟：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（アーラʿㇵ）、[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（ʿハンニーエーㇽ゚）。
+兄弟：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（アーラʿㇵ）、[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（ʿハンニーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -31,3 +31,5 @@
 ## Source
 
 7525 · רִצְיָא
+
+Nature : personne

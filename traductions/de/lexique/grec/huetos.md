@@ -14,7 +14,7 @@ Das Griechische hat mehrere Wörter für den Regen. *Psekas* ist der Nieselregen
 
 ### Der Regen wird gegeben und zurückgehalten
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *huetos* zwei hebräische Wörter für den Regen wieder: (*mātāř* / מָטָר | *huetos* / ὑετός) an 27 von 49 verglichenen Stellen und *gèshèm* an 18. Das erste gebraucht [[ʾEliyyahu|ʾÉliyyāhū]] vor König [[ʾAḥʾav|ʾAḥʾāv]]: weder Tau noch *mātāř*, außer auf sein Wort hin (*1. Könige* 17:1).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *huetos* zwei hebräische Wörter für den Regen wieder: (*mātāř* / מָטָר | *huetos* / ὑετός) an 27 von 49 verglichenen Stellen und *gèshèm* an 18. Das erste gebraucht [[ʾEliyyahu|ʾÉliYYāhū]] vor König [[ʾAḥʾav|ʾAḥʾāv]]: weder Tau noch *mātāř*, außer auf sein Wort hin (*1. Könige* 17:1).
 
 Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] erinnert an diese Geschichte: „*Er betete wieder, und der* **shāmayim** *gab* hueton, *und* die **ʾèřèts** *ließ ihre Frucht sprießen*“ (*Jakobus* 5:18).
 

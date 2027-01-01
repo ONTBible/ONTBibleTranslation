@@ -1,4 +1,4 @@
-# Tiqwāh, Vater von Yaḥzəyāh
+# Tiqwāh, Vater von YaḥzəYāh
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Das Wort der Stunde
 
-Einige Verse weiter oben sagt ein Mann zu [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dass es für [[Yisraʾel|Yisřāʾél]] noch eine Hoffnung gibt. Er verwendet ein sehr ähnliches Wort, *miqwèh*, aus demselben Verb: warten (*Esra* 10:2).
+Einige Verse weiter oben sagt ein Mann zu [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dass es für [[Yisraʾel|YisřāʾÉl]] noch eine Hoffnung gibt. Er verwendet ein sehr ähnliches Wort, *miqwèh*, aus demselben Verb: warten (*Esra* 10:2).
 
-Tiqwāh dagegen ist nur der Name eines Vaters. Sein Sohn [[Yaḥzeyah|Yaḥzəyāh]] bezieht Stellung in der Sache der Ehen mit fremden Frauen (*Esra* 10:15). Vor dem Exil war ein anderer [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] der Schwiegervater von [[Ḥuldah|Ḥuldāh]], die in [[Yerushalayim|Yəřūshālayim]] im Namen Gottes sprach.
+Tiqwāh dagegen ist nur der Name eines Vaters. Sein Sohn [[Yaḥzeyah|YaḥzəYāh]] bezieht Stellung in der Sache der Ehen mit fremden Frauen (*Esra* 10:15). Vor dem Exil war ein anderer [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] der Schwiegervater von [[Ḥuldah|Ḥuldāh]], die in [[Yerushalayim|Yəřūshālayim]] im Namen Gottes sprach.
 
 ## Siehe auch
 
-Der Sohn: [[Yaḥzeyah|Yaḥzəyāh]].
+Der Sohn: [[Yaḥzeyah|YaḥzəYāh]].
 
 ## Derselbe Name
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · תִּקְוָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8616 gehört ihnen allen.
+
+Nature : personne

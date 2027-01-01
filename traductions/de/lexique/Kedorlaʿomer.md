@@ -39,3 +39,5 @@ Die Städte, die er beherrschte: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]]
 ## Source
 
 3540 · כְּדָרְלָעֹמֶר
+
+Nature : personne

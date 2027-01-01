@@ -47,3 +47,5 @@
 ## Source
 
 7237 · רַבָּה
+
+Nature : lieu

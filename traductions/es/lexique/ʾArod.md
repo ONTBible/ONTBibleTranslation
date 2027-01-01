@@ -33,3 +33,5 @@ Sus hermanos: [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[Shuni|Shūnī]], [[�
 ## Source
 
 720 · אֲרוֹד
+
+Nature : personne

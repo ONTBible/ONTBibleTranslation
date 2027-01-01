@@ -30,3 +30,5 @@ Sus ciudades: [[Lustra|Lustra]] y [[Derbe|Derbē]]. El hombre que camina: [[L-in
 G3071 · Λυκαονία
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

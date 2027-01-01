@@ -13,7 +13,7 @@
 
 Un mensajero sale hacia alguien, una carta se dirige a alguien, una cara se vuelve. (*Pros* / πρός) es la pequeña preposición de esa dirección. «*Todo el país de* [[Yehudah|Yəhūdāh]] *salía* pros *él*» (*Marcos* 1:5): la gente va hacia [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], que sumerge en el [[Yarden|Yařdén]].
 
-La palabra dicha toma el mismo camino. «*El* **malʾākh** *dijo* pros *él: No tengas miedo,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]» (*Lucas* 1:13). En español decimos «le dijo». El griego conserva ==el impulso de la voz hacia el que escucha==.
+La palabra dicha toma el mismo camino. «*El* **malʾākh** *dijo* pros *él: No tengas miedo,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]» (*Lucas* 1:13). En español decimos «le dijo». El griego conserva ==el impulso de la voz hacia el que escucha==.
 
 ### El hebreo ʾèl
 

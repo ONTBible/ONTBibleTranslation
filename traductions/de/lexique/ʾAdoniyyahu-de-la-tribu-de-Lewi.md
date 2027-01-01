@@ -1,4 +1,4 @@
-# ʾĂdoniyyāhū aus dem Stamm Léwī
+# ʾĂdoniYYāhū aus dem Stamm Léwī
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ) bedeutet „**YHWH** ist mein Herr“.
+(*ʾĂdoniYYāhū* / אֲדֹנִיָּהוּ) bedeutet „**YHWH** ist mein Herr“.
 
 ## Drei Namen, die sich ähneln
 
-ʾĂdoniyyāhū ist einer der neun Männer aus [[Lewi|Léwī]], die ausgeschickt werden, um in den Städten von [[Yehudah|Yəhūdāh]] zu lehren. Direkt nach ihm kommen [[Toviyyahu|Tōviyyāhū]] und dann [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2. Chronik* 17:8). Der dritte Name scheint aus den beiden ersten gemacht zu sein. Manche fragen sich deshalb, ob er nicht aus einem Abschreibfehler stammt. ʾĂdoniyyāhū selbst trägt den Namen eines Sohnes von [[Dawid|Dāwid]], der den Platz von [[Shelomoh|Shəlomoh]] hatte einnehmen wollen (*1. Könige* 1:5).
+ʾĂdoniYYāhū ist einer der neun Männer aus [[Lewi|Léwī]], die ausgeschickt werden, um in den Städten von [[Yehudah|Yəhūdāh]] zu lehren. Direkt nach ihm kommen [[Toviyyahu|TōviYYāhū]] und dann [[Tov-ʾAdoniyyah|Tōv ʾĂdoniYYāh]] (*2. Chronik* 17:8). Der dritte Name scheint aus den beiden ersten gemacht zu sein. Manche fragen sich deshalb, ob er nicht aus einem Abschreibfehler stammt. ʾĂdoniYYāhū selbst trägt den Namen eines Sohnes von [[Dawid|Dāwid]], der den Platz von [[Shelomoh|Shəlomoh]] hatte einnehmen wollen (*1. Könige* 1:5).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾAdoniyyah|ʾĂdoniyyāh, Sohn von Dāwid]]
+- [[ʾAdoniyyah|ʾĂdoniYYāh, Sohn von Dāwid]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · אֲדֹנִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 138 gehört ihnen allen.
+
+Nature : personne

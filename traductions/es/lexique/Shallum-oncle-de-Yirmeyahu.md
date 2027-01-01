@@ -1,4 +1,4 @@
-# Shallum, tío de Yiřməyāhū
+# Shallum, tío de YiřməYāhū
 
 ## Pronunciación
 
@@ -15,13 +15,13 @@
 
 ## La familia de ʿĂnāthōth
 
-«*He aquí que [[Ḥanamʾel|Ḥănamʾél]], hijo de tu tío Shallum, viene hacia ti*» (*Jeremías* 32:7). Así anuncia **YHWH** una visita a [[Yirmeyahu|Yiřməyāhū]]. Shallum es, pues, hermano de su padre [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]].
+«*He aquí que [[Ḥanamʾel|ḤănamʾÉl]], hijo de tu tío Shallum, viene hacia ti*» (*Jeremías* 32:7). Así anuncia **YHWH** una visita a [[Yirmeyahu|YiřməYāhū]]. Shallum es, pues, hermano de su padre [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū]].
 
-Su hijo [[Ḥanamʾel|Ḥănamʾél]] viene a vender un campo en [[ʿAnatot|ʿĂnāthōth]]. No se habla de un reparto con Shallum. Quizá ya estaba muerto.
+Su hijo [[Ḥanamʾel|ḤănamʾÉl]] viene a vender un campo en [[ʿAnatot|ʿĂnāthōth]]. No se habla de un reparto con Shallum. Quizá ya estaba muerto.
 
 ## Ver también
 
-Su hijo: [[Ḥanamʾel|Ḥănamʾél]].
+Su hijo: [[Ḥanamʾel|ḤănamʾÉl]].
 
 ## El mismo nombre
 
@@ -30,14 +30,14 @@ Otras doce personas lo llevan.
 - [[Shallum-fils-de-Shaʾul|Shallum, hijo de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, hijo de Tiqwāh]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portero casado con una extranjera]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la segunda familia de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, hijo de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, hijo de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, hijo de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, hijo de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, hijo de Yāvésh]]
 
 ## Cómo lo sabemos
@@ -51,3 +51,5 @@ Otras doce personas lo llevan.
 — · שַׁלֻּם
 
 Varias personas llevan este nombre; el número 7967 es el de todas ellas.
+
+Nature : personne

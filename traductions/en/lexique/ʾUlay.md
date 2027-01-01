@@ -13,9 +13,9 @@
 
 ## A vision beside the water
 
-[[Daniyyeʾl|Dāniyyéʾl]] sees himself in [[Shushan|Shūshan]], the fortified city of the land of [[ʿElam|ʿÉlām]], far to the east of [[Bavel|Bāvèl]]. He is beside the ʾŪlāy (*Daniel* 8:2). A ram with two horns stands in front of the water. A male goat comes from the west, so fast that it does not touch the ground, and knocks it down (*Daniel* 8:3-7).
+[[Daniyyeʾl|DāniyyÉʾl]] sees himself in [[Shushan|Shūshan]], the fortified city of the land of [[ʿElam|ʿÉlām]], far to the east of [[Bavel|Bāvèl]]. He is beside the ʾŪlāy (*Daniel* 8:2). A ram with two horns stands in front of the water. A male goat comes from the west, so fast that it does not touch the ground, and knocks it down (*Daniel* 8:3-7).
 
-[[Daniyyeʾl|Dāniyyéʾl]] does not understand. Then a man's voice calls out from between the two banks: “[[Gavriʾel|Gavřīʾél]], *explain the vision to this man*” (*Daniel* 8:16). The ram is the kings of [[Madai|Māday]], the Medes, and of [[Paras|Pāřas]], Persia; the goat is the king of [[Yawan|Yāwān]], Greece (*Daniel* 8:20-21).
+[[Daniyyeʾl|DāniyyÉʾl]] does not understand. Then a man's voice calls out from between the two banks: “[[Gavriʾel|GavřīʾÉl]], *explain the vision to this man*” (*Daniel* 8:16). The ram is the kings of [[Madai|Māday]], the Medes, and of [[Paras|Pāřas]], Persia; the goat is the king of [[Yawan|Yāwān]], Greece (*Daniel* 8:20-21).
 
 ## Where it is
 
@@ -23,7 +23,7 @@ The Greeks called it *Eulaios*. Several rivers pass near [[Shushan|Shūshan]], i
 
 ## See also
 
-The one who sees: [[Daniyyeʾl|Dāniyyéʾl]]. The one who explains: [[Gavriʾel|Gavřīʾél]].
+The one who sees: [[Daniyyeʾl|DāniyyÉʾl]]. The one who explains: [[Gavriʾel|GavřīʾÉl]].
 
 The land: [[ʿElam|ʿÉlām]].
 
@@ -37,3 +37,5 @@ The land: [[ʿElam|ʿÉlām]].
 ## Source
 
 195 · אוּלַי
+
+Nature : lieu

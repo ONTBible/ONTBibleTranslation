@@ -12,7 +12,7 @@ Two men are building. One chooses the rock, the other sets his house “*on the*
 
 In the Septuagint, the Greek translation of the Hebrew Bible, it always stands for (*ḥōl* / חוֹל | *ammos* / ἄμμος): 18 uses compared, 18 times. And that sand serves above all to ==speak of what cannot be counted==. **YHWH** promises [[ʾAvraham|ʾAvřāhām]] a **zèřaʿ** “*like the sand that is on the shore of the sea*” (*Genesis* 22:17).
 
-The image comes back in Greek. The letter to the Hebrews takes it up for the children born from one single man (*Hebrews* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]], who turns it around: even if [[Yisraʾel|Yisřāʾél]] is as many “*as the* ammos *of the sea*”, it is a remnant that will be saved (*Romans* 9:27). And in the Apocalypse, it is an enemy army that has this number (*Revelation* 20:8).
+The image comes back in Greek. The letter to the Hebrews takes it up for the children born from one single man (*Hebrews* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]], who turns it around: even if [[Yisraʾel|YisřāʾÉl]] is as many “*as the* ammos *of the sea*”, it is a remnant that will be saved (*Romans* 9:27). And in the Apocalypse, it is an enemy army that has this number (*Revelation* 20:8).
 
 ## How we know this
 

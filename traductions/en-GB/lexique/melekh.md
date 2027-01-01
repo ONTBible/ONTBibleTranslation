@@ -27,7 +27,7 @@ The *mèlèkh* is not there for himself. When the people demand one, they say wh
 
 The neighbours expected the same. A text of Cyrus tells how the god of Babylon searched every land for “*an upright king*”. The Akkadian word there is *malku*, the same word.
 
-One man has it in his name. The king of [[Shālém]] is called [[Malkī-Tsèdèq]]: “my king is **tsèdèq**”, the just order. He is *mèlèkh* ==and== **kohén** in one person. Later, when King [[ʿUzziyyahu|ʿUzziyyāhū]] walks into the Temple to burn incense, the **kohănīm** make him leave, because it is not his office (2 Chronicles 26:18). Yet a psalm will say to the king: “*you are* **kohén**, *in the manner of* [[Malki-tsedeq|Malkī-Tsèdèq]]” (Psalms 110:4).
+One man has it in his name. The king of [[Shālém]] is called [[Malkī-Tsèdèq]]: “my king is **tsèdèq**”, the just order. He is *mèlèkh* ==and== **kohén** in one person. Later, when King [[ʿUzziyyahu|ʿUzziYYāhū]] walks into the Temple to burn incense, the **kohănīm** make him leave, because it is not his office (2 Chronicles 26:18). Yet a psalm will say to the king: “*you are* **kohén**, *in the manner of* [[Malki-tsedeq|Malkī-Tsèdèq]]” (Psalms 110:4).
 
 ## A kingdom told as a list of cities
 
@@ -41,7 +41,7 @@ So the promise does not describe what is there. ==It sets in place what will be.
 
 ## The day the people want one
 
-The elders come to [[Shemuʾel|Shəmūʾél]]: “*Set over us a king to judge us, like all the* **gōyim**” (1 Samuel 8:5). He warns them what it will cost: their sons for his chariots, their daughters for his kitchens, a tenth of their grain.
+The elders come to [[Shemuʾel|ShəmūʾÉl]]: “*Set over us a king to judge us, like all the* **gōyim**” (1 Samuel 8:5). He warns them what it will cost: their sons for his chariots, their daughters for his kitchens, a tenth of their grain.
 
 Deuteronomy had already drawn the line. The *mèlèkh* will be ==a brother among his brothers==. He will not have too many horses, or too many wives, or too much silver, and he will read the *Tōřāh* every day of his life (Deuteronomy 17:14-20).
 
@@ -58,7 +58,7 @@ Deuteronomy had already drawn the line. The *mèlèkh* will be ==a brother among
 
 ## Formes
 
-melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

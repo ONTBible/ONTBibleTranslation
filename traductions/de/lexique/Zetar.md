@@ -26,3 +26,5 @@ Zur selben Zeit hat auch die Königin Gäste: Sie hat die Frauen eingeladen. Die
 ## Source
 
 2242 · זֵתַר
+
+Nature : personne

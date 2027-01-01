@@ -53,7 +53,7 @@ Gilt sie immer ohne Bedingung? Nein. Bei [[ʾAvřāhām]] heißt es vom Unbeschn
 
 Die eine ist geschenkt, die andere will gehütet werden. ==Den Anfang aber macht beide Male **YHWH**.==
 
-Und wenn sie gebrochen ist, geht **YHWH** nicht weg. Er kündigt eine andere an: „*Es kommen Tage […], da werde ich mit dem Haus von [[Yisraʾel|Yisřāʾél]] und mit dem Haus von [[Yehudah|Yəhūdāh]] eine neue **bəřīth** schneiden*“. Wo wird sie geschrieben sein? „*Auf ihren **lév***“ (*Jeremia* 31:31, 33).
+Und wenn sie gebrochen ist, geht **YHWH** nicht weg. Er kündigt eine andere an: „*Es kommen Tage […], da werde ich mit dem Haus von [[Yisraʾel|YisřāʾÉl]] und mit dem Haus von [[Yehudah|Yəhūdāh]] eine neue **bəřīth** schneiden*“. Wo wird sie geschrieben sein? „*Auf ihren **lév***“ (*Jeremia* 31:31, 33).
 
 Ein anderer hat es mit Bergen gesagt: „*Die Berge können weichen, […] meine **bəřīth** von **shālōm** wird nicht wanken*“ (*Jesaja* 54:10).
 

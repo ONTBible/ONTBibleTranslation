@@ -12,7 +12,7 @@
 
 Zehn aussätzige Männer kommen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] am Eingang eines Dorfes entgegen. Sie „*blieben* porrōthen *stehen*“ (*Lukas* 17:12), und von dort aus rufen sie laut (*Lukas* 17:13). (*porrōthen* / πόρρωθεν) besteht aus *porrō*, „weit“, und einer Endung, die den Ausgangspunkt angibt: ==„von Weitem“==.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, haben 8 von 14 verglichenen Stellen (*řāḥōq* / רָחוֹק | *porrōthen* / πόρρωθεν), „fern“. So sagt [[Ḥizqiyyahu|Ḥizqiyyāhū]] von seinen Besuchern, sie kämen „*aus einem fernen Land*“ (*2. Könige* 20:14).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, haben 8 von 14 verglichenen Stellen (*řāḥōq* / רָחוֹק | *porrōthen* / πόρρωθεν), „fern“. So sagt [[Ḥizqiyyahu|ḤizqiYYāhū]] von seinen Besuchern, sie kämen „*aus einem fernen Land*“ (*2. Könige* 20:14).
 
 Der Brief an die Hebräer verwendet es für einen Blick. [[ʾAvraham|ʾAvřāhām]] und die Seinen starben, ohne die Versprechen empfangen zu haben, „*aber sie hatten sie* porrōthen *gesehen und gegrüßt*“ (*Hebräer* 11:13).
 

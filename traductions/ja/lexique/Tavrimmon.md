@@ -31,3 +31,5 @@ Tavřimmon（タヴリㇺモン）は、[[Dammeseq|Dammèsèq]]（ダㇺメセʿ
 ## Source
 
 2886 · טַבְרִמֹּן
+
+Nature : personne

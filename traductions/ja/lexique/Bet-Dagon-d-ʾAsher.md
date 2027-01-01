@@ -36,3 +36,5 @@
 — · בֵּית דָּגֹן
 
 1016番は、[[Bet-Dagon-de-Yehudah|Yəhūdāhの町Béth Dāgōn]]にも使われます。
+
+Nature : lieu

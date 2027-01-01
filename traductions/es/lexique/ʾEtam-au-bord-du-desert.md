@@ -14,7 +14,7 @@
 
 ## Al borde del desierto
 
-[[Yisraʾel|Yisřāʾél]] sale de [[Mitsrayim|Mitsřayim]]. Su primera etapa es [[Sukkot|Sukkōth]]. La segunda es ʾÉthām, «*al borde del desierto*» (*Éxodo* 13:20). Después ya no hay ciudades ni campos.
+[[Yisraʾel|YisřāʾÉl]] sale de [[Mitsrayim|Mitsřayim]]. Su primera etapa es [[Sukkot|Sukkōth]]. La segunda es ʾÉthām, «*al borde del desierto*» (*Éxodo* 13:20). Después ya no hay ciudades ni campos.
 
 Es allí donde el texto habla por primera vez de la columna. **YHWH** camina delante de ellos, de día en una columna de nube, de noche en una columna de fuego, ==para que puedan avanzar de día y de noche== (*Éxodo* 13:21).
 
@@ -37,3 +37,5 @@ El mismo desierto: [[Shur|Shūř]]. La etapa que sigue al mar: [[Marah|Māřāh]
 ## Source
 
 864 · אֵתָם
+
+Nature : lieu

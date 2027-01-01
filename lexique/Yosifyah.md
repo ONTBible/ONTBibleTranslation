@@ -1,4 +1,4 @@
-# Yōsifyāh
+# YōsifYāh
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Yōsifyāh* / יוֹסִפְיָה) veut dire « Yāh ajoute ». Yāh est une forme courte de **YHWH**. C'est le même verbe que dans [[Yosef-fils-de-Yaʿaqov|Yōséf]], le fils de [[Raḥel|Řāḥél]] : « *Que **YHWH** m'ajoute un autre fils* », dit sa mère en le nommant (*Genèse* 30:24).
+(*YōsifYāh* / יוֹסִפְיָה) veut dire « Yāh ajoute ». Yāh est une forme courte de **YHWH**. C'est le même verbe que dans [[Yosef-fils-de-Yaʿaqov|Yōséf]], le fils de [[Raḥel|Řāḥél]] : « *Que **YHWH** m'ajoute un autre fils* », dit sa mère en le nommant (*Genèse* 30:24).
 
 ## Un nom unique
 
-Aucun autre homme de la Bible ne s'appelle Yōsifyāh. Il est cité comme père, dans la famille de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. Cent soixante hommes de cette famille reviennent de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:10).
+Aucun autre homme de la Bible ne s'appelle YōsifYāh. Il est cité comme père, dans la famille de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. Cent soixante hommes de cette famille reviennent de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:10).
 
 Est-il le père de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], ou celui du chef du groupe, dont le nom manquerait ? La phrase laisse les deux possibles.
 
@@ -29,3 +29,5 @@ Sa fille : [[Shelomit-fils-de-Yosifyah|Shəlōmīth]].
 ## Source
 
 3131 · יוֹסִפְיָה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂzařʾél, son of Yəřoḥām
+# ʿĂzařʾÉl, son of Yəřoḥām
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʿĂzařʾél* / עֲזַרְאֵל) means “**ʾÉl** has helped”. **ʾÉl** is the name of God in the singular.
+(*ʿĂzařʾÉl* / עֲזַרְאֵל) means “**ʾÉl** has helped”. **ʾÉl** is the name of God in the singular.
 
 ## The last tribe on the list
 
-ʿĂzařʾél, son of [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], is the leader of the tribe of [[Dan|Dān]]. With him, the list stops: “*these are the **sāřīm** of the tribes of [[Yisraʾel|Yisřāʾél]]*”, their leaders (*1 Chronicles* 27:22). Yet some are missing. We have read the leader of [[Reʾuven|Řəʾūvén]], that of [[Yehudah|Yəhūdāh]], that of [[Binyamin|Binyāmin]]… but neither that of [[Gad-fils-de-Yaʿaqov|Gād]] nor that of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The text does not say why these two tribes are absent.
+ʿĂzařʾÉl, son of [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], is the leader of the tribe of [[Dan|Dān]]. With him, the list stops: “*these are the **sāřīm** of the tribes of [[Yisraʾel|YisřāʾÉl]]*”, their leaders (*1 Chronicles* 27:22). Yet some are missing. We have read the leader of [[Reʾuven|Řəʾūvén]], that of [[Yehudah|Yəhūdāh]], that of [[Binyamin|Binyāmin]]… but neither that of [[Gad-fils-de-Yaʿaqov|Gād]] nor that of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The text does not say why these two tribes are absent.
 
 ## See also
 
@@ -24,9 +24,9 @@ House: [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], the father.
 
 Three other people bear it.
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél of the second family of Bānī]]
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél, Qořḥī who came to Tsīqəlag]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél, musician at the celebration of the wall]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾÉl of the second family of Bānī]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl, Qořḥī who came to Tsīqəlag]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl, musician at the celebration of the wall]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · עֲזַרְאֵל
 
 Several people bear this name; the number 5832 belongs to all of them.
+
+Nature : personne

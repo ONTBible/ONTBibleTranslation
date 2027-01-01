@@ -25,9 +25,9 @@ A boy has seen them. They run to [[Baḥurim|Baḥūřīm]] and climb down into 
 
 ## The news that empties the table
 
-Years later, [[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] wants to reign. He gives a great feast near [[ʿEn-Rogel|ʿÉn-Řogél]], the spring where Yōnāthān had waited. [[ʾEvyatar|ʾÈvyāthāř]] is on his side.
+Years later, [[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniYYāhū]] wants to reign. He gives a great feast near [[ʿEn-Rogel|ʿÉn-Řogél]], the spring where Yōnāthān had waited. [[ʾEvyatar|ʾÈvyāthāř]] is on his side.
 
-The meal is ending. A strange noise rises from the city. Yōnāthān arrives. “*Come in, you are a man of worth, you announce something **tōv***”, [[ʾAdoniyyah|ʾĂdoniyyāhū]] tells him (*1 Kings* 1:42). He is expecting good news.
+The meal is ending. A strange noise rises from the city. Yōnāthān arrives. “*Come in, you are a man of worth, you announce something **tōv***”, [[ʾAdoniyyah|ʾĂdoniYYāhū]] tells him (*1 Kings* 1:42). He is expecting good news.
 
 The answer is no: “*Our lord the king* [[Dawid|Dāwid]] *has made* [[Shelomoh|Shəlomoh]] *king*” (1:43). And he tells everything: the king's mule, the oil poured at the spring of [[Giḥon-source-de-Yerushalayim|Giḥōn]], the city rejoicing, the new king already seated on the throne. The guests tremble. They get up, and each one goes his own way (1:44-49).
 
@@ -42,20 +42,20 @@ His father: [[ʾEvyatar|ʾÈvyāthāř]]. Another son of [[ʾEvyatar|ʾÈvyāth�
 Fifteen other people bear it, in its short form or its long form.
 
 - [[Yehonatan|Yəhōnāthān, son of Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān, son of Shimʿāh]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, the scribe]]
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān of the family of Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, son of Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, son of Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, son of ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, son of Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, son of ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, son of ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, the Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, father of ʿÈvèd]]
-- [[Yonatan|Yōnāthān ben ʿUzzīʾél]]
+- [[Yonatan|Yōnāthān ben ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -67,3 +67,5 @@ Fifteen other people bear it, in its short form or its long form.
 — · יוֹנָתָן
 
 Several people bear this name; the numbers 3129 (short form) and 3083 (long form) belong to all of them. The one the text names most often is [[Yehonatan|Yəhōnāthān, son of Shāʾūl]].
+
+Nature : personne

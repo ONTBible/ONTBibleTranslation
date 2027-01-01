@@ -1,4 +1,4 @@
-# ʾĀtéř, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʾĀtéř, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Zwei Namen, die aneinanderkleben
 
-Bei der ersten Rückkehr aus [[Bavel|Bāvèl]] zählte man 98 „*Söhne von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], von [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*“ (*Nehemia* 7:21). ==Auf der Verpflichtung des Volkes folgen dieselben beiden Namen wieder aufeinander: ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Nehemia* 10:18 (10:17)).
+Bei der ersten Rückkehr aus [[Bavel|Bāvèl]] zählte man 98 „*Söhne von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], von [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*“ (*Nehemia* 7:21). ==Auf der Verpflichtung des Volkes folgen dieselben beiden Namen wieder aufeinander: ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh]]== (*Nehemia* 10:18 (10:17)).
 
 Ist das Zufall? Vielleicht sind es zwei Oberhäupter derselben Familie. Oder es ist ein einziger Doppelname, den man beim Abschreiben der Liste als zwei gezählt hat. Der Text erlaubt keine Wahl.
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · אָטֵר
 
 Mehrere Personen tragen diesen Namen; die Nummer 333 gehört ihnen allen.
+
+Nature : personne

@@ -34,3 +34,5 @@ It is Tell Ibrahim, in Iraq, about forty kilometres northeast of [[Bavel|Bāvèl
 ## Source
 
 3575 · כּוּתָה
+
+Nature : lieu

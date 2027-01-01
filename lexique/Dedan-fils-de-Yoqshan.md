@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · דְּדָן
 
 Plusieurs personnes portent ce nom ; le numéro 1719 est le leur à toutes.
+
+Nature : personne · peuple

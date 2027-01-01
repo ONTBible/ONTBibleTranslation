@@ -31,7 +31,7 @@ A veces *nun* opone ==lo que es a lo que habría podido ser==. [[Yeshuaʿ-de-Nat
 
 ### Un día presente
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita una palabra de [[Yeshaʿyahu|Yəshaʿyāhū]] sobre un tiempo favorable y un día de liberación, y después la aplica a los que lo leen: «*Aquí está* nun *el tiempo bien acogido, aquí está* nun *el día de la liberación*» (*2 Corintios* 6:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita una palabra de [[Yeshaʿyahu|YəshaʿYāhū]] sobre un tiempo favorable y un día de liberación, y después la aplica a los que lo leen: «*Aquí está* nun *el tiempo bien acogido, aquí está* nun *el día de la liberación*» (*2 Corintios* 6:2).
 
 ## Cómo lo sabemos
 

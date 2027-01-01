@@ -17,11 +17,11 @@
 
 La source est juste en dehors de [[Yerushalayim|Yəřūshālayim]], au pied de la ville. La frontière entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]] passe là (*Josué* 15:7 et 18:16).
 
-[[ʾAvshalom|ʾAvshālōm]] a pris la ville à son père [[Dawid|Dāwid]]. Deux fils de **kohănīm** sont restés fidèles à [[Dawid|Dāwid]] : Yəhōnāthān, fils d'[[ʾEvyatar|ʾÈvyāthāř]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Ils se tiennent à ʿÉn-Řogél. Ils ne doivent pas être vus en ville. [[La-servante-de-ʿEn-Rogel|Une servante]] vient leur dire la nouvelle, et ils courent la porter à [[Dawid|Dāwid]] (*2 Samuel* 17:17). Une femme qui va à la source n'étonne personne. Mais un garçon aperçoit les deux messagers (*2 Samuel* 17:18).
+[[ʾAvshalom|ʾAvshālōm]] a pris la ville à son père [[Dawid|Dāwid]]. Deux fils de **kohănīm** sont restés fidèles à [[Dawid|Dāwid]] : Yəhōnāthān, fils d'[[ʾEvyatar|ʾÈvyāthāř]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Ils se tiennent à ʿÉn-Řogél. Ils ne doivent pas être vus en ville. [[La-servante-de-ʿEn-Rogel|Une servante]] vient leur dire la nouvelle, et ils courent la porter à [[Dawid|Dāwid]] (*2 Samuel* 17:17). Une femme qui va à la source n'étonne personne. Mais [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|un garçon]] aperçoit les deux messagers (*2 Samuel* 17:18).
 
 ## La fête interrompue
 
-Des années plus tard, [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] veut régner. Il invite du monde près de la source, à la pierre de [[Zoḥelet|Zoḥèlèth]], et tue des moutons, des bœufs et des veaux gras (*1 Rois* 1:9).
+Des années plus tard, [[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] veut régner. Il invite du monde près de la source, à la pierre de [[Zoḥelet|Zoḥèlèth]], et tue des moutons, des bœufs et des veaux gras (*1 Rois* 1:9).
 
 Ils finissent de manger quand ils entendent du bruit dans la ville (*1 Rois* 1:41). ==On vient de faire roi [[Shelomoh|Shəlomoh]], à une autre source, [[Giḥon-source-de-Yerushalayim|Giḥōn]].== Les invités se lèvent, tremblants, et chacun s'en va de son côté (*1 Rois* 1:49).
 
@@ -31,7 +31,7 @@ On la reconnaît souvent dans le puits de Bir Ayyub, au midi de la vieille ville
 
 ## Voir aussi
 
-Celle qui passe la nouvelle : [[La-servante-de-ʿEn-Rogel|la servante]]. Celui qui y fait la fête : [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+Celle qui passe la nouvelle : [[La-servante-de-ʿEn-Rogel|la servante]]. Celui qui y fait la fête : [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Celle qui passe la nouvelle : [[La-servante-de-ʿEn-Rogel|la servante]]. Celui q
 ## Source
 
 5883 · עֵין רֹגֵל
+
+Nature : lieu

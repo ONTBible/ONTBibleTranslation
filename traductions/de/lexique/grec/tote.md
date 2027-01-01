@@ -24,7 +24,7 @@ Mit *apo*, „von … an“, markiert es einen Wendepunkt. „*Von* tote *an beg
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *tote* an 103 von 119 verglichenen Stellen (*ʾāz* / אָז | *tote* / τότε) wieder. In der anderen Richtung wird *ʾāz* in acht von zehn Fällen zu *tote*.
 
-Auch *ʾāz* kann einen großen Augenblick eröffnen. Das Meer hat sich geschlossen: „ʾāz *sang* [[Mosheh|Moshèh]] *mit den Söhnen* von [[Yisraʾel|Yisřāʾél]] *dieses Lied für* **YHWH**“ (*Exodus* 15:1). Ein Psalm erinnert sich an die Rückkehr nach [[Tsiyyon|Tsiyyōn]]: „ʾāz *füllte sich unser Mund mit Lachen*“ (*Psalmen* 126:2).
+Auch *ʾāz* kann einen großen Augenblick eröffnen. Das Meer hat sich geschlossen: „ʾāz *sang* [[Mosheh|Moshèh]] *mit den Söhnen* von [[Yisraʾel|YisřāʾÉl]] *dieses Lied für* **YHWH**“ (*Exodus* 15:1). Ein Psalm erinnert sich an die Rückkehr nach [[Tsiyyon|Tsiyyōn]]: „ʾāz *füllte sich unser Mund mit Lachen*“ (*Psalmen* 126:2).
 
 ### Wenn, dann
 

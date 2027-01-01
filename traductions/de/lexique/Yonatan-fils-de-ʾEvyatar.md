@@ -25,9 +25,9 @@ Ein Junge hat sie gesehen. Sie laufen bis nach [[Baḥurim|Baḥūřīm]] und st
 
 ## Die Nachricht, die die Tafel leert
 
-Jahre später ist [[Dawid|Dāwid]] alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniyyāhū]] will herrschen. Er gibt ein großes Festmahl bei [[ʿEn-Rogel|ʿÉn-Řogél]], der Quelle, an der Yōnāthān gewartet hatte. [[ʾEvyatar|ʾÈvyāthāř]] steht auf seiner Seite.
+Jahre später ist [[Dawid|Dāwid]] alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniYYāhū]] will herrschen. Er gibt ein großes Festmahl bei [[ʿEn-Rogel|ʿÉn-Řogél]], der Quelle, an der Yōnāthān gewartet hatte. [[ʾEvyatar|ʾÈvyāthāř]] steht auf seiner Seite.
 
-Das Mahl geht zu Ende. Aus der Stadt kommt ein seltsamer Lärm. Yōnāthān trifft ein. „*Komm herein, du bist ein tüchtiger Mann, du bringst Nachricht von **tōv***“, sagt [[ʾAdoniyyah|ʾĂdoniyyāhū]] zu ihm (*1. Könige* 1:42). Er rechnet mit einer guten Nachricht.
+Das Mahl geht zu Ende. Aus der Stadt kommt ein seltsamer Lärm. Yōnāthān trifft ein. „*Komm herein, du bist ein tüchtiger Mann, du bringst Nachricht von **tōv***“, sagt [[ʾAdoniyyah|ʾĂdoniYYāhū]] zu ihm (*1. Könige* 1:42). Er rechnet mit einer guten Nachricht.
 
 Er antwortet, nein: „*Unser Herr, der König* [[Dawid|Dāwid]], *hat* [[Shelomoh|Shəlomoh]] *zum König gemacht*“ (1:43). Und er erzählt alles: das Maultier des Königs, das Öl, das an der Quelle [[Giḥon-source-de-Yerushalayim|Giḥōn]] ausgegossen wurde, die Freude in der Stadt, den neuen König, der schon auf dem Thron sitzt. Die Gäste zittern. Sie stehen auf, und jeder geht seiner Wege (1:44-49).
 
@@ -42,20 +42,20 @@ Der Vater: [[ʾEvyatar|ʾÈvyāthāř]]. Ein anderer Sohn von [[ʾEvyatar|ʾÈvy
 Fünfzehn weitere Personen tragen ihn, in der Kurzform oder in der Langform.
 
 - [[Yehonatan|Yəhōnāthān, Sohn von Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, von Yəhōshāfāt gesandt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, Sohn von Géřəshom]]
 - [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān, Sohn von Shimʿāh]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, der Schreiber]]
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān aus der Familie von Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, Sohn von Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, Sohn von Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, der Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, Vater von ʿÈvèd]]
-- [[Yonatan|Yōnāthān ben ʿUzzīʾél]]
+- [[Yonatan|Yōnāthān ben ʿUzzīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -67,3 +67,5 @@ Fünfzehn weitere Personen tragen ihn, in der Kurzform oder in der Langform.
 — · יוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummern 3129 (Kurzform) und 3083 (Langform) gehören ihnen allen. Am häufigsten nennt der Text [[Yehonatan|Yəhōnāthān, Sohn von Shāʾūl]].
+
+Nature : personne

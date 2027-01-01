@@ -37,3 +37,5 @@ Die dort ruht: [[Devorah-nourrice-de-Rivqah|Dəvōřāh]]. Die sie gestillt hatt
 ## Source
 
 439 · אַלּוֹן בָּכוּת
+
+Nature : lieu

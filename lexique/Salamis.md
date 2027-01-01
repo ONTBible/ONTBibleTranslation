@@ -37,3 +37,5 @@ L'île : [[Kupros]]. L'autre bout de l'île : [[Pafos]]. Les voyageurs : [[Barna
 G4529 · Σαλαμίς
 
 Ce nom ne nous vient que du grec.
+
+Nature : lieu

@@ -32,3 +32,5 @@ Su hijo: [[Meleas]].
 G3104 · Μεννά
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Μαϊνάν.
+
+Nature : personne

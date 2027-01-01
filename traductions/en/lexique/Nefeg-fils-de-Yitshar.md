@@ -38,3 +38,5 @@ One other person bears it.
 — · נֶפֶג
 
 Several people bear this name; the number 5298 belongs to all of them.
+
+Nature : personne

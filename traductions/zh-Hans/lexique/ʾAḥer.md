@@ -30,3 +30,5 @@
 ## Source
 
 313 · אַחֵר
+
+Nature : personne

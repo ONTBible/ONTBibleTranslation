@@ -34,3 +34,5 @@
 ## Source
 
 3575 · כּוּתָה
+
+Nature : lieu

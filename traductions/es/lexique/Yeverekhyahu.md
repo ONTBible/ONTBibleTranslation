@@ -1,4 +1,4 @@
-# Yəvèřèkhyāhū
+# YəvèřèkhYāhū
 
 ## Pronunciación
 
@@ -13,17 +13,17 @@
 
 ## El **Shém**
 
-(*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ) significa «Yāhū bendice», o más exactamente: da con qué vivir y dar fruto. *Yāhū* es una forma corta de **YHWH**.
+(*YəvèřèkhYāhū* / יְבֶרֶכְיָהוּ) significa «Yāhū bendice», o más exactamente: da con qué vivir y dar fruto. *Yāhū* es una forma corta de **YHWH**.
 
 ## El nombre entero de un padre
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] debe escribir un mensaje en un gran tablero, y necesita dos testigos de confianza. Uno es [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], el **kohén**. El otro es [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], «*hijo de Yəvèřèkhyāhū*» (*Isaías* 8:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] debe escribir un mensaje en un gran tablero, y necesita dos testigos de confianza. Uno es [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]], el **kohén**. El otro es [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]], «*hijo de YəvèřèkhYāhū*» (*Isaías* 8:2).
 
-Es todo lo que se sabe de Yəvèřèkhyāhū. En otros lugares, este nombre se escribe casi siempre sin su primera sílaba: Bèřèkhyāh.
+Es todo lo que se sabe de YəvèřèkhYāhū. En otros lugares, este nombre se escribe casi siempre sin su primera sílaba: BèřèkhYāh.
 
 ## Ver también
 
-Su hijo: [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
+Su hijo: [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Su hijo: [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
 ## Source
 
 3000 · יְבֶרֶכְיָהוּ
+
+Nature : personne

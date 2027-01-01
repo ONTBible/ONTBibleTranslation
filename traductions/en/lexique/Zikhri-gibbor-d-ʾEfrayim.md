@@ -13,13 +13,13 @@
 
 ## Three deaths around the throne
 
-Zikhřī is a **gibbōř**, a powerful fighter, from the tribe of [[ʾEfrayim|ʾÈfřayim]]. He fights in the army of the north against [[Yehudah|Yəhūdāh]]. ==He kills three men of the court of [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], son of the **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], head of the palace, and [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], the second man in the kingdom (*2 Chronicles* 28:7). The text does not say where, nor whether it was on the same day. Zikhřī does not come back in the story after that.
+Zikhřī is a **gibbōř**, a powerful fighter, from the tribe of [[ʾEfrayim|ʾÈfřayim]]. He fights in the army of the north against [[Yehudah|Yəhūdāh]]. ==He kills three men of the court of [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū]], son of the **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], head of the palace, and [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], the second man in the kingdom (*2 Chronicles* 28:7). The text does not say where, nor whether it was on the same day. Zikhřī does not come back in the story after that.
 
 ## The same name
 
 Eleven other people bear it.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, son of ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, son of Shimʿī]]
@@ -28,8 +28,8 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yoram|Zikhřī, son of Yořām]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasYāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

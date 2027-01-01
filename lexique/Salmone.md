@@ -33,3 +33,5 @@ L'île : [[Krete|Krētē]]. L'étape d'avant : [[Knidos]]. L'étape d'après : [
 ## Source
 
 G4534 · Σαλμώνη
+
+Nature : lieu

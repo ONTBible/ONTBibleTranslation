@@ -10,7 +10,7 @@
 
 In Athen ist der Weg, der zur Akropolis ansteigt, eine (*anodos* / ἄνοδος): *hodos*, „der Weg“, und *ana*, „hinauf“. Das Wort steht auch für eine Reise ins Landesinnere und für einen Stern, der aufgeht. Platon verwendet es für die **nèfèsh**, die zu dem aufsteigt, was nur das Denken sehen kann.
 
-[[Mikhaʾel|Mīkhāʾél]] sagt [[Shet|Shéth]] voraus, dass sein Vater nur noch drei Tage zu leben hat. „*Wenn seine* **nèfèsh** *hinausgeht, wirst du ihre* anodos *schauen, und sie ist furchterregend*“ (*Apokalypse des Mose*, Kapitel 13).
+[[Mikhaʾel|MīkhāʾÉl]] sagt [[Shet|Shéth]] voraus, dass sein Vater nur noch drei Tage zu leben hat. „*Wenn seine* **nèfèsh** *hinausgeht, wirst du ihre* anodos *schauen, und sie ist furchterregend*“ (*Apokalypse des Mose*, Kapitel 13).
 
 ## Woher wir das wissen
 

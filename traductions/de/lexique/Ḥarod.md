@@ -40,3 +40,5 @@ Der, der dort lagert: [[Gidʿon|Gidʿōn]]. Der Hügel gegenüber: [[Moreh|Mōř
 ## Source
 
 5878 · עֵין חֲרֹד
+
+Nature : lieu

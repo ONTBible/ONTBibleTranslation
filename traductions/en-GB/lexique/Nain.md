@@ -35,3 +35,5 @@ The land: the [[Galil|Gālīl]]. The town [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is 
 ## Source
 
 G3484 · Ναΐν
+
+Nature : lieu

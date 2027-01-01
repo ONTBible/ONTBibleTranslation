@@ -62,4 +62,4 @@
 
 136 · אֲדֹנָי
 
-Nature : mot
+Nature : nom divin

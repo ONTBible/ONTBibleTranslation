@@ -17,7 +17,7 @@
 
 ### Das Wort dessen, der erkennt
 
-Oft kommt es aus dem Mund von jemandem, der gerade begriffen hat, wer vor ihm steht. Im Boot, nach dem Sturm: „Alēthōs, *du bist Sohn* von **ʾĔlohīm**“ (*Matthäus* 14:33). Als [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] näher kommt, ist es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], der es von ihm sagt: „*Seht,* alēthōs *ein Mann* aus [[Yisraʾel|Yisřāʾél]], *in dem keine List ist*“ (*Johannes* 1:47).
+Oft kommt es aus dem Mund von jemandem, der gerade begriffen hat, wer vor ihm steht. Im Boot, nach dem Sturm: „Alēthōs, *du bist Sohn* von **ʾĔlohīm**“ (*Matthäus* 14:33). Als [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] näher kommt, ist es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], der es von ihm sagt: „*Seht,* alēthōs *ein Mann* aus [[Yisraʾel|YisřāʾÉl]], *in dem keine List ist*“ (*Johannes* 1:47).
 
 Es kann auch anklagen. Im Hof, in der Nacht der Festnahme, sagt man zu [[Kefaʾ|Kéfāʾ]]: „Alēthōs, *du bist einer von ihnen*“ (*Markus* 14:70). Seine Sprechweise hat ihn verraten. Die Ankläger haben recht, und er ist es, der lügt.
 

@@ -33,3 +33,5 @@ Su hermano: [[Lahad|Lāhad]].
 ## Source
 
 267 · אֲחוּמַי
+
+Nature : personne

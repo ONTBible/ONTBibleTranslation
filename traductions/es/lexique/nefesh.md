@@ -34,7 +34,7 @@ Ahora se entiende la prohibición. ==La carne del animal se puede comer; su vida
 
 En «dos mil almas», la palabra sirve. En casi todo lo demás engaña. Un alma en pena, las almas de los difuntos, salvar el alma: en español pensamos en lo que queda cuando el cuerpo ya no está. La **nèfèsh** tiene sed, hambre y sueño. El texto habla incluso de una «*nèfèsh muerta*» para un cadáver al que no hay que acercarse (*Números* 6:6).
 
-Pero tampoco la reduzcas a una palabra para el cuerpo. Cuando [[Raḥel|Řāḥél]] muere de parto, «*su **nèfèsh** salía*» (*Génesis* 35:18). Y [[ʾEliyyahu|ʾÉliyyāhū]], tendido sobre un niño muerto, grita: «*que la **nèfèsh** de este niño vuelva dentro de él*» (*1 Reyes* 17:21).
+Pero tampoco la reduzcas a una palabra para el cuerpo. Cuando [[Raḥel|Řāḥél]] muere de parto, «*su **nèfèsh** salía*» (*Génesis* 35:18). Y [[ʾEliyyahu|ʾÉliYYāhū]], tendido sobre un niño muerto, grita: «*que la **nèfèsh** de este niño vuelva dentro de él*» (*1 Reyes* 17:21).
 
 Muchos estudiosos entienden ahí «la vida». Otros piensan que los antiguos hebreos, como sus vecinos, imaginaban ==una **nèfèsh** capaz de irse==. La cuestión sigue abierta.
 

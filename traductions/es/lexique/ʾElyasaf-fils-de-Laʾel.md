@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, hijo de Lāʾél
+# ʾÈlyāsāf, hijo de LāʾÉl
 
 ## Pronunciación
 
@@ -19,13 +19,13 @@ Tienen a su cargo todo lo que es tejido y cuero: las telas, las cubiertas, el ve
 
 ## Ver también
 
-Su casa: [[Laʾel|Lāʾél]], su padre.
+Su casa: [[Laʾel|LāʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, hijo de Dəʿūʾél]]
+- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, hijo de DəʿūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · אֶלְיָסָף
 
 Varias personas llevan este nombre; el número 460 es el de todas ellas.
+
+Nature : personne

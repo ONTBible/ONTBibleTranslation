@@ -21,7 +21,7 @@ Sie ist **shifḥāh** — sie gehört zum Bereich von [[Sarai|Sāřay]], und di
 
 Das Recht von Babylon kennt diesen Fall und sogar das, was darauf folgt. Ein Gesetz von Hammurabi sieht vor, dass eine Ehefrau ihrem Mann ihre Dienerin gibt, dass diese Kinder bekommt und ==sich dann ihrer Herrin gleichstellt==. Die Herrin darf sie nicht verkaufen, aber sie darf sie wieder unter die Dienerinnen einreihen.
 
-Genau das geschieht hier. Sie wird schwanger, und die Rangordnung kehrt sich um: Ihre Herrin ==wird leicht== in ihren Augen (16:4), sie verliert an **kāvōd**. [[Sarai|Sāřay]] beugt sie (16:6), und das Verb ist **ʿānāh**, ==dasselbe, das später die Unterdrückung von [[Yisraʾel|Yisřāʾél]] in [[Mitsřayim]] benennt== (15:13; Exodus 1:11-12). Das Echo ist umgekehrt gebaut: Die [[Mitsrayim|Mitsřīth]] wird vom Haus der Verheißung gebeugt, bevor das Haus der Verheißung von [[Mitsrayim|Mitsřayim]] gebeugt wird.
+Genau das geschieht hier. Sie wird schwanger, und die Rangordnung kehrt sich um: Ihre Herrin ==wird leicht== in ihren Augen (16:4), sie verliert an **kāvōd**. [[Sarai|Sāřay]] beugt sie (16:6), und das Verb ist **ʿānāh**, ==dasselbe, das später die Unterdrückung von [[Yisraʾel|YisřāʾÉl]] in [[Mitsřayim]] benennt== (15:13; Exodus 1:11-12). Das Echo ist umgekehrt gebaut: Die [[Mitsrayim|Mitsřīth]] wird vom Haus der Verheißung gebeugt, bevor das Haus der Verheißung von [[Mitsrayim|Mitsřayim]] gebeugt wird.
 
 Und sie flieht.
 
@@ -49,7 +49,7 @@ Das deutsche „Hagar“ hat diesen Hauch behalten.
 
 ## Siehe auch
 
-Das Haus: [[Sarai|Sāřay]], deren **shifḥāh** sie ist, [[ʾAvřāhām]] und [[Yishmaʿeʾl|Yishmāʿéʾl]], ihr Sohn, dessen **shém** sagt: *ʾÉl hört*.
+Das Haus: [[Sarai|Sāřay]], deren **shifḥāh** sie ist, [[ʾAvřāhām]] und [[Yishmaʿeʾl|YishmāʿÉʾl]], ihr Sohn, dessen **shém** sagt: *ʾÉl hört*.
 
 Was ihr **shém** berührt: **ʾÉl Řŏʾī**, dem sie den Namen gibt, der **malʾākh**, der sie findet, der *géř*, dessen Los sie trägt, und [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], der Brunnen des Lebendigen, der mich sieht.
 
@@ -65,3 +65,5 @@ Was ihr **shém** berührt: **ʾÉl Řŏʾī**, dem sie den Namen gibt, der **ma
 
 1904 · הָגָר
 G28 · Ἁγάρ
+
+Nature : personne

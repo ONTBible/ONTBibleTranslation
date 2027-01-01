@@ -44,3 +44,5 @@ Five other people bear it.
 — · זָבָד
 
 Several people bear this name; the number 2066 belongs to all of them.
+
+Nature : personne

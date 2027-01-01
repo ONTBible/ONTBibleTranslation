@@ -27,3 +27,5 @@ For once, the two lists of [[Dawid|Dāwid]]'s strong men agree: “*Ḥètsřō,
 ## Source
 
 2695 · חֶצְרוֹ
+
+Nature : personne

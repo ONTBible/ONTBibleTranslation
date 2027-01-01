@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子
+# ʾĂḥiYYāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂḥiyyāh* / אֲחִיָּה）（阿˘希伊雅¯°）。这个名字的意思是“Yāh 是我的兄弟”。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂḥiYYāh* / אֲחִיָּה）（阿˘希伊雅¯°）。这个名字的意思是“Yāh 是我的兄弟”。Yāh 是 **YHWH** 的简短形式。
 
 ## 军营里的 kohén（科亥恩）
 
-仗已经打起来了，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）带着六百人在一棵树下等着。ʾĂḥiyyāh（阿˘希伊雅¯°）在他身边。他穿着 *ʾéfōd*，那是用来求问 **YHWH** 的衣服（*撒母耳记上* 14:3）。
+仗已经打起来了，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）带着六百人在一棵树下等着。ʾĂḥiYYāh（阿˘希伊雅¯°）在他身边。他穿着 *ʾéfōd*，那是用来求问 **YHWH** 的衣服（*撒母耳记上* 14:3）。
 
 他出自一个带着伤痛的家族。他的曾祖父是 [[ʿEli-kohen-à-Shiloh|ʿÉlī]]（蔼利¯），[[Shiloh]]（席罗°）年老的 **kohén**（科亥恩）。他的祖父 [[Pineḥas-fils-de-ʿEli|Pīnəḥās]]（皮¯讷海¯斯），死在丢失 **YHWH** 约柜的那一天。
 
@@ -35,14 +35,14 @@
 
 另有八个人也叫这个名字。
 
-- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiyyāh（阿˘希伊雅¯°）]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（阿˘希伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（阿˘希伊雅¯°），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（阿˘希伊雅¯°），看守宝库的人]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
+- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiYYāh（阿˘希伊雅¯°）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh（阿˘希伊雅¯°），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh（阿˘希伊雅¯°），YəřaḥməʾÉl（耶喇合默埃勒）的儿子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh（阿˘希伊雅¯°），看守宝库的人]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
 
 ## 我们从哪里知道
 
@@ -55,3 +55,5 @@
 — · אֲחִיָּה
 
 叫这个名字的不止一个人；编号 281 是他们共用的。
+
+Nature : personne

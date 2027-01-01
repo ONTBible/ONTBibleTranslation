@@ -1,4 +1,4 @@
-# ʿOvadyāhū de la tribu de Zəvūlun
+# ʿOvadYāhū de la tribu de Zəvūlun
 
 ## Pronunciación
 
@@ -11,22 +11,22 @@
 
 ## El **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». *Yāhū* es una forma corta de **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Padre de un jefe
 
-ʿOvadyāhū es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[Yishmaʿyahu|Yishmaʿyāhū]] la dirige en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:19). Al padre solo se lo nombra para decir de quién es hijo el jefe. Más tarde, otro [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] se ocupará de la casa del **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]], y esconderá a cien **nəvīʾīm** en cuevas para salvarles la vida (*1 Reyes* 18:4).
+ʿOvadYāhū es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[Yishmaʿyahu|YishmaʿYāhū]] la dirige en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:19). Al padre solo se lo nombra para decir de quién es hijo el jefe. Más tarde, otro [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] se ocupará de la casa del **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]], y esconderá a cien **nəvīʾīm** en cuevas para salvarles la vida (*1 Reyes* 18:4).
 
 ## Ver también
 
-Su hijo: [[Yishmaʿyahu|Yishmaʿyāhū]].
+Su hijo: [[Yishmaʿyahu|YishmaʿYāhū]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū, intendente de ʾAḥʾāv]]
-- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū, supervisor de las obras del Templo]]
+- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū, intendente de ʾAḥʾāv]]
+- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū, supervisor de las obras del Templo]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · עֹבַדְיָהוּ
 
 Varias personas llevan este nombre; el número 5662 es el de todas ellas.
+
+Nature : personne

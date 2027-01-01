@@ -1,4 +1,4 @@
-# Shəmaʿyāh, Wächter des Osttors
+# ShəmaʿYāh, Wächter des Osttors
 
 ## Aussprache
 
@@ -11,40 +11,40 @@
 
 ## Der **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) bedeutet „Yāh hat gehört“. Yāh ist eine Kurzform von **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה) bedeutet „Yāh hat gehört“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Torhüter bessert aus
 
-Shəmaʿyāh hütet das Osttor, das zur aufgehenden Sonne blickt (*Nehemia* 3:29). Es ist wohl ein Tor des Tempels. Ein Torhüter öffnet am Morgen, schließt am Abend und achtet darauf, wer hindurchgeht. Während der Arbeiten bessert er zusätzlich ein Stück der Mauer aus, im Anschluss an [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Sein Vater heißt [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Ein anderer [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] lässt sich zur selben Zeit bezahlen, um [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] Angst zu machen (*Nehemia* 6:10-12).
+ShəmaʿYāh hütet das Osttor, das zur aufgehenden Sonne blickt (*Nehemia* 3:29). Es ist wohl ein Tor des Tempels. Ein Torhüter öffnet am Morgen, schließt am Abend und achtet darauf, wer hindurchgeht. Während der Arbeiten bessert er zusätzlich ein Stück der Mauer aus, im Anschluss an [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Sein Vater heißt [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]]. Ein anderer [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] lässt sich zur selben Zeit bezahlen, um [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] Angst zu machen (*Nehemia* 6:10-12).
 
 ## Siehe auch
 
-Das Haus: [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], der Vater.
+Das Haus: [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]], der Vater.
 
 ## Derselbe Name
 
 20 weitere Personen tragen ihn.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh aus der Familie von ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh aus der zweiten Familie von Ḥāřim]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh, Oberhaupt der Söhne von ʾĔlītsāfān]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh, Nachkomme von Yədūthūn]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, zu ʾIddō gesandt]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh, Sohn von Dəlāyāh]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, Sohn von Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, Sohn von Mattanyāh]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh, Sohn von Yōʾél]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, Sohn von ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, Sohn von Ḥashshūv]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén aus der Familie von Ḥāřim]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh, kohén, aus Bāvèl zurückgekehrt]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, der Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh, der Schreiber der vierundzwanzig Dienstabteilungn]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, Musiker beim Fest der Mauer]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ zur Zeit von Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, dabei beim Fest der Mauer]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, Vater von Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, Vater von Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh aus der Familie von ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh aus der zweiten Familie von Ḥāřim]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh, Oberhaupt der Söhne von ʾĔlītsāfān]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh, Nachkomme von Yədūthūn]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, zu ʾIddō gesandt]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh, Sohn von DəlāYāh]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, Sohn von Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, Sohn von MattanYāh]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh, Sohn von YōʾÉl]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, Sohn von ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, Sohn von Ḥashshūv]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén aus der Familie von Ḥāřim]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh, kohén, aus Bāvèl zurückgekehrt]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, der Nèḥĕlāmī]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh, der Schreiber der vierundzwanzig Dienstabteilungn]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, Musiker beim Fest der Mauer]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ zur Zeit von Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, dabei beim Fest der Mauer]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, Vater von Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, Vater von Ḥattūsh]]
 
 ## Woher wir das wissen
 
@@ -58,3 +58,5 @@ Das Haus: [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], der Vater.
 — · שְׁמַעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8098 gehört ihnen allen.
+
+Nature : personne

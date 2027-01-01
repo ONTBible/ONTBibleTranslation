@@ -18,7 +18,7 @@ Zīzāʾ（ズィーザーʾ）は、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]�
 
 両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（マʿア˘ッハー）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
@@ -38,3 +38,5 @@ Zīzāʾ（ズィーザーʾ）は、[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]�
 — · זִיזָא
 
 この名を持つ人は何人もいます。2124番は、その全員に共通の番号です。
+
+Nature : personne

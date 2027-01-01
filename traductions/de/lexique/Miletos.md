@@ -35,3 +35,5 @@ Der, den man dort krank zurücklässt: [[Trofimos|Trofimos]]. Der, der Abschied 
 ## Source
 
 G3399 · Μίλητος
+
+Nature : lieu

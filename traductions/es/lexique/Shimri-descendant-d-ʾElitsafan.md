@@ -14,15 +14,15 @@
 
 ## El séptimo de los catorce
 
-Los [[Lewi|Ləwiyyim]] que responden a [[Ḥizqiyyahu|Ḥizqiyyāhū]] vienen de dos en dos, familia por familia. Shimřī y [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] representan a los hijos de [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Crónicas* 29:13). Shimřī es el séptimo nombre de la lista. Con los demás, reúne a sus hermanos, se prepara, y luego entra para purificar la casa de **YHWH** (*2 Crónicas* 29:15).
+Los [[Lewi|Ləwiyyim]] que responden a [[Ḥizqiyyahu|ḤizqiYYāhū]] vienen de dos en dos, familia por familia. Shimřī y [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl]] representan a los hijos de [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Crónicas* 29:13). Shimřī es el séptimo nombre de la lista. Con los demás, reúne a sus hermanos, se prepara, y luego entra para purificar la casa de **YHWH** (*2 Crónicas* 29:15).
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Shimri-fils-de-Shemaʿyah|Shimřī, hijo de Shəmaʿyāh]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī, hijo de ShəmaʿYāh]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, hijo de Ḥosāh]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī, padre de Yədīʿăʾél]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī, padre de YədīʿăʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · שִׁמְרִי
 
 Varias personas llevan este nombre; el número 8113 es el de todas ellas.
+
+Nature : personne

@@ -47,7 +47,7 @@
 另有两个人也叫这个名字。
 
 - [[ʿAmminadav-aux-chars-dans-le-Cantique|ʿAmmīnādāv（亚姆米¯纳¯达¯弗），雅歌里和战车在一起的那一位]]
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（亚姆米¯纳¯达¯弗），ʿUzzīʾél（伍兹济¯埃勒）子孙的首领]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（亚姆米¯纳¯达¯弗），ʿUzzīʾÉl（伍兹济¯埃勒）子孙的首领]]
 
 ## 我们从哪里知道
 
@@ -62,3 +62,5 @@
 G284 · Ἀμιναδάβ
 
 叫这个名字的不止一个人；编号 5992 是他们共用的。
+
+Nature : personne

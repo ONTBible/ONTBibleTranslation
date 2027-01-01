@@ -24,3 +24,5 @@ Pide que la reciban y que la ayuden en todo lo que necesite. Ella misma ha prote
 G5402 · Φοίβη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φοίβη.
+
+Nature : personne

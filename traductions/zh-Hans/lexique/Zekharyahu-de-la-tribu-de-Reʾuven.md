@@ -1,4 +1,4 @@
-# Řəʾūvén（叻乌¯韦恩）支派的 Zəkhařyāhū（泽桦尔雅¯胡¯）
+# Řəʾūvén（叻乌¯韦恩）支派的 ZəkhařYāhū（泽桦尔雅¯胡¯）
 
 ## 读音
 
@@ -12,28 +12,28 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Zəkhařyāhū* / זְכַרְיָהוּ）（泽桦尔雅¯胡¯）。这个名字的意思是“Yāh 记起了”，来自动词 *zākhař*，记起。*Yāh* 是 **YHWH** 的简短形式。
+（*ZəkhařYāhū* / זְכַרְיָהוּ）（泽桦尔雅¯胡¯）。这个名字的意思是“Yāh 记起了”，来自动词 *zākhař*，记起。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 名册上的第二个
 
-[[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）的宗族一家一家登记在名册上。[[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]]（耶依¯埃勒）是首领。Zəkhařyāhū（泽桦尔雅¯胡¯）紧接在他后面（*历代志上* 5:7）。
+[[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）的宗族一家一家登记在名册上。[[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl]]（耶依¯埃勒）是首领。ZəkhařYāhū（泽桦尔雅¯胡¯）紧接在他后面（*历代志上* 5:7）。
 
-这一节没有写他的父亲，也没有写他的城。下一节讲的是第三个人 [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]（别拉鄂）的土地。关于 Zəkhařyāhū（泽桦尔雅¯胡¯），我们只有名字和位置。
+这一节没有写他的父亲，也没有写他的城。下一节讲的是第三个人 [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]（别拉鄂）的土地。关于 ZəkhařYāhū（泽桦尔雅¯胡¯），我们只有名字和位置。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时代的]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（泽桦尔雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（泽桦尔雅¯胡¯），Bənāyāh（伯纳¯雅¯°）的儿子]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（泽桦尔雅¯胡¯），Yishshiyyāh（易什席伊雅¯°）的儿子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（泽桦尔雅¯胡¯），Yəvèřèkhyāhū（耶苇咧赫雅¯胡¯）的儿子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（泽桦尔雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（泽桦尔雅¯胡¯），Yiddō（易德多¯）的父亲]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）时代的]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），YoʾshiYYāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū（泽桦尔雅¯胡¯），ʾĀsāf（阿¯萨¯夫）的后代]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū（泽桦尔雅¯胡¯），BənāYāh（伯纳¯雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū（泽桦尔雅¯胡¯），YishshiYYāh（易什席伊雅¯°）的儿子]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū（泽桦尔雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū（泽桦尔雅¯胡¯），YəvèřèkhYāhū（耶苇咧赫雅¯胡¯）的儿子]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū（泽桦尔雅¯胡¯），Ḥosāh（豁萨¯°）的儿子]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū（泽桦尔雅¯胡¯），Yiddō（易德多¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · זְכַרְיָהוּ
 
 叫这个名字的不止一个人；编号 2148 是他们共用的。
+
+Nature : personne

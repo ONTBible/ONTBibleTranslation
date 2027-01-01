@@ -1,4 +1,4 @@
-# ʿŌvéd, hijo de Shəmaʿyāh
+# ʿŌvéd, hijo de ShəmaʿYāh
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## El nombre del abuelo
 
-El abuelo se llama [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. El nieto lleva la primera mitad de ese nombre. Es el tercer hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Crónicas* 26:7). ʿŌvéd y sus hermanos no son simples guardias: el versículo anterior dice que los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] dirigen la casa de su padre (*1 Crónicas* 26:6). Su servicio es guardar las puertas de la casa de **YHWH**.
+El abuelo se llama [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. El nieto lleva la primera mitad de ese nombre. Es el tercer hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1 Crónicas* 26:7). ʿŌvéd y sus hermanos no son simples guardias: el versículo anterior dice que los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] dirigen la casa de su padre (*1 Crónicas* 26:6). Su servicio es guardar las puertas de la casa de **YHWH**.
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], su padre.
 
-Sus hermanos: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] y [[Semakhyahu|Səmakhyāhū]].
+Sus hermanos: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] y [[Semakhyahu|SəmakhYāhū]].
 
 ## El mismo nombre
 
@@ -29,7 +29,7 @@ Otras cuatro personas lo llevan.
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, hijo de ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, hijo de Boʿaz]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř de Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, padre de ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras cuatro personas lo llevan.
 — · עוֹבֵד
 
 Varias personas llevan este nombre; el número 5744 es el de todas ellas.
+
+Nature : personne

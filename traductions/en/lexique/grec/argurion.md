@@ -19,7 +19,7 @@
 
 Hebrew already had this double meaning. In the Septuagint, the Greek translation of the Hebrew Bible, the word almost always stands for (*kèsèf* / כֶּסֶף | *argurion* / ἀργύριον): 273 of the 285 uses compared. *Kèsèf* is silver, metal and price at once, and ==it is weighed==.
 
-In [[Zekharyah-le-naviʾ|Zəkhařyāh]], some men settle a wage: “*they weighed out my wages, thirty* kèsèf” (*Zechariah* 11:12). When [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] asks what he will be given for handing over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the figure comes back: “*they set for him thirty* arguria” (*Matthew* 26:15). The Greek verb, *estēsan*, can mean “set” or “weigh”, and the Septuagint has the same one in *Zechariah*.
+In [[Zekharyah-le-naviʾ|ZəkhařYāh]], some men settle a wage: “*they weighed out my wages, thirty* kèsèf” (*Zechariah* 11:12). When [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] asks what he will be given for handing over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the figure comes back: “*they set for him thirty* arguria” (*Matthew* 26:15). The Greek verb, *estēsan*, can mean “set” or “weigh”, and the Septuagint has the same one in *Zechariah*.
 
 ### What it does not buy
 

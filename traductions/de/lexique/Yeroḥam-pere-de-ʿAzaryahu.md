@@ -1,4 +1,4 @@
-# Yəřoḥām, Vater von ʿĂzařyāhū
+# Yəřoḥām, Vater von ʿĂzařYāhū
 
 ## Aussprache
 
@@ -15,13 +15,13 @@
 
 ## Der erste Vater der Liste
 
-Fünf Offiziere verpflichten sich mit dem **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] gegen [[ʿAtalyah|ʿĂthalyāhū]], die in [[Yerushalayim|Yəřūshālayim]] regiert. Jeder wird mit seinem Vater genannt. Die Liste beginnt mit „[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]]*, Sohn von Yəřoḥām*“ (*2. Chronik* 23:1).
+Fünf Offiziere verpflichten sich mit dem **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] gegen [[ʿAtalyah|ʿĂthalYāhū]], die in [[Yerushalayim|Yəřūshālayim]] regiert. Jeder wird mit seinem Vater genannt. Die Liste beginnt mit „[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū]]*, Sohn von Yəřoḥām*“ (*2. Chronik* 23:1).
 
-Dieser Vater ist für die Erzählung nützlich: Ein [[ʿAzaryahu-fils-de-ʿOved|zweiter ʿĂzařyāhū]] gehört zu den fünf. Ohne den Namen von Yəřoḥām wüsste man nicht, von wem die Rede ist.
+Dieser Vater ist für die Erzählung nützlich: Ein [[ʿAzaryahu-fils-de-ʿOved|zweiter ʿĂzařYāhū]] gehört zu den fünf. Ohne den Namen von Yəřoḥām wüsste man nicht, von wem die Rede ist.
 
 ## Siehe auch
 
-Der Sohn: [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]].
+Der Sohn: [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū]].
 
 ## Derselbe Name
 
@@ -30,9 +30,9 @@ Sechs weitere Personen tragen ihn.
 - [[Yeroḥam-de-Gedor|Yəřoḥām von Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām aus dem Stamm Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, Sohn von ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, Vater von Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von Yivnəyāh]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von YivnəYāh]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרֹחָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3395 gehört ihnen allen.
+
+Nature : personne

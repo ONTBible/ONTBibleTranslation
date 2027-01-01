@@ -28,7 +28,7 @@ Rashi bemerkte diesen Unterschied schon im elften Jahrhundert. Die Ältere spric
 
 „*Er ist der Vater der Söhne von [[ʿAmmon|ʿAmmōn]], bis auf diesen Tag*“ (*Genesis* 19:38). Der Name des Kindes wird zum Namen eines Volkes, das auf der anderen Seite des [[Yařdén]] leben wird. Es wird ein Nachbar sein und oft ein Feind.
 
-Doch als [[Yisraʾel|Yisřāʾél]] nahe bei ihnen vorbeizieht, hält **YHWH** es zurück. Greif sie nicht an, sagt er, ich werde dir nichts von ihrem Land geben: „*Den Söhnen von* [[Lōt]] *habe ich es zum Besitz gegeben*“ (*Deuteronomium* 2:19).
+Doch als [[Yisraʾel|YisřāʾÉl]] nahe bei ihnen vorbeizieht, hält **YHWH** es zurück. Greif sie nicht an, sagt er, ich werde dir nichts von ihrem Land geben: „*Den Söhnen von* [[Lōt]] *habe ich es zum Besitz gegeben*“ (*Deuteronomium* 2:19).
 
 ==Was in einer Höhle begonnen hat, hat ein Land bekommen, und niemand hat das Recht, es ihnen zu nehmen.==
 
@@ -48,3 +48,5 @@ Das Haus: [[Lōt]] und [[Mōʾāv]], sein Halbbruder. Die Stadt, aus der sie gef
 1151 · בֶּן־עַמִּי
 
 Die Wörterbücher zählen diesen Namen als einen einzigen, unter der Nummer 1151, auch wenn er in zwei Wörtern geschrieben wird: בֶּן, „Sohn von“, dann עַמִּי, „mein Volk“ (*Genesis* 19:38).
+
+Nature : personne · peuple

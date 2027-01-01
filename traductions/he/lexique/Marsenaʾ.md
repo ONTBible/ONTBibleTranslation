@@ -27,3 +27,5 @@
 ## Source
 
 4826 · מַרְסְנָא
+
+Nature : personne

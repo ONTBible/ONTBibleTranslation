@@ -35,3 +35,5 @@
 ## Source
 
 G295 · Ἀμφίπολις
+
+Nature : lieu

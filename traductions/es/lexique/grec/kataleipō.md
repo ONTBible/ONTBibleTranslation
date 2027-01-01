@@ -16,7 +16,7 @@ El recaudador de impuestos, llamado por [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], se l
 
 El hebreo tiene dos verbos donde el griego puede poner uno solo. En la Septuaginta, la traducción griega de la Biblia hebrea, se han comparado 66 usos. Lo más frecuente, 28 veces, es (*shāʾař* / שָׁאַר | *kataleipō* / καταλείπω), «quedar». Y 17 veces es (*ʿāzav* / עָזַב), «dejar, abandonar».
 
-El Nuevo Testamento cita los dos. «*El hombre* kataleipsei *a su padre y a su madre*» (*Marcos* 10:7) viene de *Génesis* 2:24, donde el hebreo tiene *ʿāzav*. «*Me* katelipon *siete mil* **ʾănāshīm**» (*Romanos* 11:4) viene de *1 Reyes* 19:18, donde tiene *shāʾař*. [[ʾEliyyahu|ʾÉliyyāhū]] se creía solo. Se entera de ==lo que queda==.
+El Nuevo Testamento cita los dos. «*El hombre* kataleipsei *a su padre y a su madre*» (*Marcos* 10:7) viene de *Génesis* 2:24, donde el hebreo tiene *ʿāzav*. «*Me* katelipon *siete mil* **ʾănāshīm**» (*Romanos* 11:4) viene de *1 Reyes* 19:18, donde tiene *shāʾař*. [[ʾEliyyahu|ʾÉliYYāhū]] se creía solo. Se entera de ==lo que queda==.
 
 ## Cómo lo sabemos
 

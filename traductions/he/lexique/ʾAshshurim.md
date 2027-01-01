@@ -35,3 +35,5 @@
 ## Source
 
 805 · אַשּׁוּרִם
+
+Nature : peuple

@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Qèdèsh* / קֶדֶשׁ). The name comes from the same root as **qodèsh**, “set apart”. It was probably a place set apart for a god, even before the arrival of [[Yisraʾel|Yisřāʾél]].
+(*Qèdèsh* / קֶדֶשׁ). The name comes from the same root as **qodèsh**, “set apart”. It was probably a place set apart for a god, even before the arrival of [[Yisraʾel|YisřāʾÉl]].
 
 ## A city where you are safe
 
@@ -27,7 +27,7 @@ She gets up and goes with him to Qèdèsh. That is where he gathers his men (*Ju
 
 ## The end
 
-In the time of [[Peqaḥ|Pèqaḥ]], king of [[Yisraʾel|Yisřāʾél]], [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], king of [[ʾAssur|ʾAshshūř]], takes Qèdèsh along with all the land of [[Naftali|Naftālī]]. He carries the people off to his own country (*2 Kings* 15:29).
+In the time of [[Peqaḥ|Pèqaḥ]], king of [[Yisraʾel|YisřāʾÉl]], [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], king of [[ʾAssur|ʾAshshūř]], takes Qèdèsh along with all the land of [[Naftali|Naftālī]]. He carries the people off to his own country (*2 Kings* 15:29).
 
 It is identified with Tel Kedesh, a mound very near the border of Lebanon. Excavations there have uncovered a very large building, much more recent than these stories.
 
@@ -45,3 +45,5 @@ The one who lives there: [[Baraq|Bāřāq]]. The woman who calls him: [[Devorah|
 ## Source
 
 6943 · קֶדֶשׁ
+
+Nature : lieu

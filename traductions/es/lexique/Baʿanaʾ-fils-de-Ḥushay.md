@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · בַּעֲנָא
 
 Varias personas llevan este nombre; el número 1195 es el de todas ellas.
+
+Nature : personne

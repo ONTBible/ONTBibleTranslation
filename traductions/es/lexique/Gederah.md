@@ -36,3 +36,5 @@ Un versículo habla de alfareros, «*los habitantes de [[Netaʿim|Nətāʿīm]] 
 ## Source
 
 1449 · גְּדֵרָה
+
+Nature : lieu

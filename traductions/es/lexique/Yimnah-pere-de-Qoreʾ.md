@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · יִמְנָה
 
 Varias personas llevan este nombre; el número 3232 es el de todas ellas.
+
+Nature : personne

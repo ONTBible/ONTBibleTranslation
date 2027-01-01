@@ -15,7 +15,7 @@
 
 ## Una parada, dos líneas
 
-[[Mosheh|Moshèh]] pone por escrito las etapas de [[Yisraʾel|Yisřāʾél]] desde la salida de [[Mitsrayim|Mitsřayim]] (*Números* 33:1-2). Qəhélāthāh ocupa allí dos líneas: el pueblo acampa en ella, y luego sale para acampar cerca de una montaña (33:22-23).
+[[Mosheh|Moshèh]] pone por escrito las etapas de [[Yisraʾel|YisřāʾÉl]] desde la salida de [[Mitsrayim|Mitsřayim]] (*Números* 33:1-2). Qəhélāthāh ocupa allí dos líneas: el pueblo acampa en ella, y luego sale para acampar cerca de una montaña (33:22-23).
 
 ==Tres etapas más adelante, otro campamento lleva casi el mismo nombre==: [[Maqhelot|Maqhéloth]], «las reuniones» (33:25). El texto no dice si algún suceso dio estos nombres.
 
@@ -34,3 +34,5 @@ El otro campamento de nombre parecido: [[Maqhelot|Maqhéloth]]. El que escribe l
 ## Source
 
 6954 · קְהֵלָתָה
+
+Nature : lieu

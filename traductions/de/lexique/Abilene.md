@@ -28,3 +28,5 @@ Der Fürst: [[Lusanias|Lusanias]]. Der in jenem Jahr in der Wüste spricht: [[Yo
 G9 · Ἀβιληνή
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

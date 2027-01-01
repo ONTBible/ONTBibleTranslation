@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · יְהוֹרָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3088 gehört ihnen allen.
+
+Nature : personne

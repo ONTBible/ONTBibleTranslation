@@ -14,11 +14,11 @@
 
 ## Le père de celui qui bâtit chez lui
 
-Ḥăřūmaf a un fils, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], qui répare la muraille de [[Yerushalayim|Yəřūshālayim]]. Il le fait « *en face de sa maison* » (*Néhémie* 3:10). La famille habitait donc contre le mur, ou tout près. Le livre ne dit pas si Ḥăřūmaf y vivait encore. Son nom ne se trouve dans aucun autre passage.
+Ḥăřūmaf a un fils, [[Yedayah-fils-de-Ḥarumaf|YədāYāh]], qui répare la muraille de [[Yerushalayim|Yəřūshālayim]]. Il le fait « *en face de sa maison* » (*Néhémie* 3:10). La famille habitait donc contre le mur, ou tout près. Le livre ne dit pas si Ḥăřūmaf y vivait encore. Son nom ne se trouve dans aucun autre passage.
 
 ## Voir aussi
 
-Son fils : [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
+Son fils : [[Yedayah-fils-de-Ḥarumaf|YədāYāh]].
 
 ## D'où nous le savons
 
@@ -29,3 +29,5 @@ Son fils : [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]].
 ## Source
 
 2739 · חֲרוּמַף
+
+Nature : personne

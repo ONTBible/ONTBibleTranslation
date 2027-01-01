@@ -8,7 +8,7 @@
 
 Prestar oído: el español tiene casi la misma imagen. En (*enōtizomai* / ἐνωτίζομαι) están *en*, «en», y *ous*, «el oído». Es hacer entrar en el oído.
 
-[[Kefaʾ|Kéfāʾ]] se pone de pie y le habla a la multitud de [[Yerushalayim|Yəřūshālayim]]: «*que esto les sea conocido, y* enōtisasthe *mis palabras*» (*Hechos de los Apóstoles* 2:14). Un **nāvīʾ** había empezado de la misma manera: *Joel* 1:2 dice en hebreo «escuchen» y luego «presten oído». La Septuaginta, la traducción griega de la Biblia hebrea, pone allí este verbo. Unas frases más adelante, [[Kefaʾ|Kéfāʾ]] cita precisamente a [[Yoʾel|Yōʾél]].
+[[Kefaʾ|Kéfāʾ]] se pone de pie y le habla a la multitud de [[Yerushalayim|Yəřūshālayim]]: «*que esto les sea conocido, y* enōtisasthe *mis palabras*» (*Hechos de los Apóstoles* 2:14). Un **nāvīʾ** había empezado de la misma manera: *Joel* 1:2 dice en hebreo «escuchen» y luego «presten oído». La Septuaginta, la traducción griega de la Biblia hebrea, pone allí este verbo. Unas frases más adelante, [[Kefaʾ|Kéfāʾ]] cita precisamente a [[Yoʾel|YōʾÉl]].
 
 ## Cómo lo sabemos
 

@@ -13,7 +13,7 @@
 
 ## A city in the form of a woman
 
-ʾOhŏlāh never lived. She is a character in a story that **YHWH** tells [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Two sisters grow up in [[Mitsrayim|Mitsřayim]]. The elder is called ʾOhŏlāh, the younger [[ʾOholivah|ʾOhŏlīvāh]]. “*They were mine*”, says **YHWH**, and they had sons and daughters.
+ʾOhŏlāh never lived. She is a character in a story that **YHWH** tells [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Two sisters grow up in [[Mitsrayim|Mitsřayim]]. The elder is called ʾOhŏlāh, the younger [[ʾOholivah|ʾOhŏlīvāh]]. “*They were mine*”, says **YHWH**, and they had sons and daughters.
 
 The story itself gives the key: ʾOhŏlāh is [[Shomron|Shoməřōn]], the capital city of the northern kingdom (*Ezekiel* 23:4).
 
@@ -37,3 +37,5 @@ Sister: [[ʾOholivah|ʾOhŏlīvāh]].
 ## Source
 
 170 · אׇהֳלָה
+
+Nature : personne · lieu

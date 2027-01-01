@@ -30,3 +30,5 @@
 ## Source
 
 3855 · לָהַד
+
+Nature : personne

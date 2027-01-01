@@ -29,3 +29,5 @@ Die Brüder: [[Golyat|Golyath]], [[Yishbo-Benov|Yishbō Bənov]] und [[Laḥmi|L
 ## Source
 
 5593 · סַף
+
+Nature : personne

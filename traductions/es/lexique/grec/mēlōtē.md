@@ -8,7 +8,7 @@
 
 Una piel de oveja, áspera, con su lana: eso es la (*mēlōtē* / μηλωτή), de *mēlon*, la oveja o la cabra. La carta a los Hebreos recuerda a los de otros tiempos que «*iban de un lado a otro en* mēlōtais, *en pieles de cabra, privados de todo*» (*Hebreos* 11:37).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra solo tiene cinco usos. ==Todos designan el manto de [[ʾEliyyahu|ʾÉliyyāhū]]==, en hebreo (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] lo recoge cuando cae, y con él golpea las aguas (*2 Reyes* 2:13-14).
+En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra solo tiene cinco usos. ==Todos designan el manto de [[ʾEliyyahu|ʾÉliYYāhū]]==, en hebreo (*ʾaddèřèth* / אַדֶּרֶת | *mēlōtē* / μηλωτή). [[ʾElishaʿ|ʾĔlīshāʿ]] lo recoge cuando cae, y con él golpea las aguas (*2 Reyes* 2:13-14).
 
 ## Cómo lo sabemos
 

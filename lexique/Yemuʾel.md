@@ -1,4 +1,4 @@
-# Yəmūʾél
+# YəmūʾÉl
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Yəmūʾél* / יְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement la fin, **ʾÉl**, « Dieu ».
+(*YəmūʾÉl* / יְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement la fin, **ʾÉl**, « Dieu ».
 
 ## Un homme, deux noms
 
-Yəmūʾél est le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il s'appelle ainsi dans la liste de ceux qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:10), puis dans la liste des familles (*Exode* 6:15).
+YəmūʾÉl est le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il s'appelle ainsi dans la liste de ceux qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:10), puis dans la liste des familles (*Exode* 6:15).
 
-Dans les deux autres listes, le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle Nəmūʾél (*Nombres* 26:12 ; *1 Chroniques* 4:24). Une seule lettre change, au début. Tout indique qu'il s'agit du même homme, mais le texte ne dit pas quelle forme est la première.
+Dans les deux autres listes, le premier fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle NəmūʾÉl (*Nombres* 26:12 ; *1 Chroniques* 4:24). Une seule lettre change, au début. Tout indique qu'il s'agit du même homme, mais le texte ne dit pas quelle forme est la première.
 
 ## Le clan de l'aîné
 
-Quand on compte les hommes au bord du [[Yarden|Yařdén]], sa famille porte la seconde forme : « *à Nəmūʾél, le clan du Nəmūʾélī* » (*Nombres* 26:12). Un homme de la tribu de [[Reʾuven|Řəʾūvén]] s'appelle aussi [[Nemuʾel|Nəmūʾél]] (*Nombres* 26:9). C'est le frère de [[Datan|Dāthān]] et d'[[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], les révoltés que la terre avala.
+Quand on compte les hommes au bord du [[Yarden|Yařdén]], sa famille porte la seconde forme : « *à NəmūʾÉl, le clan du NəmūʾÉlī* » (*Nombres* 26:12). Un homme de la tribu de [[Reʾuven|Řəʾūvén]] s'appelle aussi [[Nemuʾel|NəmūʾÉl]] (*Nombres* 26:9). C'est le frère de [[Datan|Dāthān]] et d'[[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], les révoltés que la terre avala.
 
 ## Voir aussi
 
@@ -37,3 +37,5 @@ Ses frères : [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-S
 ## Source
 
 3223 · יְמוּאֵל
+
+Nature : personne

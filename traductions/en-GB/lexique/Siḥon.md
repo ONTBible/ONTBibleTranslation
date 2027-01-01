@@ -19,7 +19,7 @@ He did not receive it from his fathers. He made war on a **mèlèkh** of [[Moʾa
 
 ## “Let me pass”
 
-After years in the desert, [[Yisraʾel|Yisřāʾél]] arrives at his border. [[Mosheh|Moshèh]] sends him messengers with “*words of **shālōm***”, words of peace (*Deuteronomy* 2:26).
+After years in the desert, [[Yisraʾel|YisřāʾÉl]] arrives at his border. [[Mosheh|Moshèh]] sends him messengers with “*words of **shālōm***”, words of peace (*Deuteronomy* 2:26).
 
 The request is modest. The people will stay on the main road. They will not go into the fields or into the vineyards. They will pay for what they eat, and even for the water they drink (*Deuteronomy* 2:27-28).
 
@@ -52,3 +52,5 @@ A psalm also sings of this victory. Every line in it ends with the same refrain:
 ## Source
 
 5511 · סִיחוֹן
+
+Nature : personne

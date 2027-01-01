@@ -21,7 +21,7 @@ La Septuaginta ==no la usa nunca==. La palabra no viene, pues, del paso del hebr
 
 ### Un trono y doce tribus
 
-La primera está en *Mattithyāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a los que lo han seguido que «*en la* palingenesia» (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), cuando el hijo del hombre se siente en el trono de su **kāvōd**, ellos se sentarán también en doce tronos, juzgando a las doce tribus de [[Yisraʾel|Yisřāʾél]], *Mateo* 19:28.
+La primera está en *MattithYāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a los que lo han seguido que «*en la* palingenesia» (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), cuando el hijo del hombre se siente en el trono de su **kāvōd**, ellos se sentarán también en doce tronos, juzgando a las doce tribus de [[Yisraʾel|YisřāʾÉl]], *Mateo* 19:28.
 
 El versículo ata la palabra a un trono, a un juicio y a las tribus de un pueblo. ==Nada habla allí de un ciclo.== No se sabe qué palabra hebrea o aramea está detrás de ese griego.
 

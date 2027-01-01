@@ -1,4 +1,4 @@
-# Pəlatyāh, Oberhaupt des Volkes unter Nəḥèmyāh
+# PəlatYāh, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -9,20 +9,20 @@
 
 ## Der **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה) bedeutet „Yāh hat entkommen lassen“, von *pālat*, entkommen. Yāh ist eine Kurzform von **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה) bedeutet „Yāh hat entkommen lassen“, von *pālat*, entkommen. Yāh ist eine Kurzform von **YHWH**.
 
 ## Vielleicht aus dem Haus von Dāwid
 
-Pəlatyāh ist der siebenundzwanzigste der Oberhäupter des Volkes, die die Verpflichtung besiegeln, vor [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemia* 10:23 (10:22)).
+PəlatYāh ist der siebenundzwanzigste der Oberhäupter des Volkes, die die Verpflichtung besiegeln, vor [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemia* 10:23 (10:22)).
 
-Ein anderer [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] stammt von [[Dawid|Dāwid]] ab: Er ist ein Enkel von [[Zerubbavel|Zəřubbāvèl]], dem Mann der ersten Rückkehr (*1. Chronik* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lebt ungefähr zwei Generationen nach dieser Rückkehr. Die Zeit kann also passen. Aber das Dokument nennt den Vater dieses Oberhaupts nicht, und nichts bestätigt, dass er es ist.
+Ein anderer [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] stammt von [[Dawid|Dāwid]] ab: Er ist ein Enkel von [[Zerubbavel|Zəřubbāvèl]], dem Mann der ersten Rückkehr (*1. Chronik* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lebt ungefähr zwei Generationen nach dieser Rückkehr. Die Zeit kann also passen. Aber das Dokument nennt den Vater dieses Oberhaupts nicht, und nichts bestätigt, dass er es ist.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh, Sohn von Yishʿī]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh, Sohn von Ḥănanyāh]]
+- [[Pelatyah-fils-de-Yishʿi|PəlatYāh, Sohn von Yishʿī]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh, Sohn von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · פְּלַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6410 gehört ihnen allen.
+
+Nature : personne

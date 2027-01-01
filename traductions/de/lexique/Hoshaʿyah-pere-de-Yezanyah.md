@@ -1,4 +1,4 @@
-# Hōshaʿyāh, Vater von Yəzanyāh
+# HōshaʿYāh, Vater von YəzanYāh
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) bedeutet „Yāh hat gerettet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) bedeutet „Yāh hat gerettet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein Sohn oder zwei?
 
-Der Statthalter von [[Yehudah|Yəhūdāh]] ist eben ermordet worden. Die Anführer und das Volk gehen zu [[Yirmeyahu|Yiřməyāhū]] und fragen, ob sie fortgehen sollen. [[Yezanyah|Yəzanyāh]], „*Sohn von Hōshaʿyāh*“, ist einer der beiden Anführer, die genannt werden (*Jeremia* 42:1).
+Der Statthalter von [[Yehudah|Yəhūdāh]] ist eben ermordet worden. Die Anführer und das Volk gehen zu [[Yirmeyahu|YiřməYāhū]] und fragen, ob sie fortgehen sollen. [[Yezanyah|YəzanYāh]], „*Sohn von HōshaʿYāh*“, ist einer der beiden Anführer, die genannt werden (*Jeremia* 42:1).
 
-Die Antwort gefällt nicht. Der dann [[Yirmeyahu|Yiřməyāhū]] beschuldigt zu lügen, ist „[[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]]*, Sohn von Hōshaʿyāh*“ (*Jeremia* 43:2). Ist es derselbe Mann mit einem anderen Namen oder ein Bruder? Der Text entscheidet es nicht. Von Hōshaʿyāh selbst erzählt er nichts.
+Die Antwort gefällt nicht. Der dann [[Yirmeyahu|YiřməYāhū]] beschuldigt zu lügen, ist „[[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařYāh]]*, Sohn von HōshaʿYāh*“ (*Jeremia* 43:2). Ist es derselbe Mann mit einem anderen Namen oder ein Bruder? Der Text entscheidet es nicht. Von HōshaʿYāh selbst erzählt er nichts.
 
 ## Siehe auch
 
-Der Sohn: [[Yezanyah|Yəzanyāh]].
+Der Sohn: [[Yezanyah|YəzanYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Hoshaʿyah-chef-à-la-fête-du-mur|Hōshaʿyāh, Oberhaupt beim Fest der Mauer]]
+- [[Hoshaʿyah-chef-à-la-fête-du-mur|HōshaʿYāh, Oberhaupt beim Fest der Mauer]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · הוֹשַׁעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1955 gehört ihnen allen.
+
+Nature : personne

@@ -12,11 +12,11 @@
 
 ## A cradle in the rushes
 
-The word first appears without the sea. A mother of [[Yisraʾel|Yisřāʾél]] can no longer hide her son. She puts him in a box and sets it “*in the rushes*”, *ba-sūf*, at the edge of the Nile (*Exodus* 2:3). The child is [[Mosheh|Moshèh]]. ==Later, he will lead a whole people through the sea that bears the same word.==
+The word first appears without the sea. A mother of [[Yisraʾel|YisřāʾÉl]] can no longer hide her son. She puts him in a box and sets it “*in the rushes*”, *ba-sūf*, at the edge of the Nile (*Exodus* 2:3). The child is [[Mosheh|Moshèh]]. ==Later, he will lead a whole people through the sea that bears the same word.==
 
 ## The sea that opens
 
-[[Yisraʾel|Yisřāʾél]] leaves [[Mitsrayim|Mitsřayim]], and **ʾĔlohīm** takes them “*by the way of the desert, towards the sea of Sūf*” (*Exodus* 13:18). The chariots of [[Parʿoh|Pařʿoh]] catch up with them. The people are trapped between the chariots and the water.
+[[Yisraʾel|YisřāʾÉl]] leaves [[Mitsrayim|Mitsřayim]], and **ʾĔlohīm** takes them “*by the way of the desert, towards the sea of Sūf*” (*Exodus* 13:18). The chariots of [[Parʿoh|Pařʿoh]] catch up with them. The people are trapped between the chariots and the water.
 
 [[Mosheh|Moshèh]] stretches out his hand. **YHWH** drives the sea back with a strong east wind, all night long, and turns it into dry ground. They pass between two walls of water (*Exodus* 14:21-22). In the morning, the water comes back over the chariots (*Exodus* 14:27-28). Then they sing: “*the best of his officers have sunk in the sea of Sūf*” (*Exodus* 15:4).
 
@@ -59,3 +59,5 @@ The one who stretches out his hand: [[Mosheh|Moshèh]]. The land they leave: [[M
 5488 · סוּף
 G2063 · Ἐρυθρός
 G2281 · Θάλασσα
+
+Nature : lieu

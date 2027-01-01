@@ -32,3 +32,5 @@ Shūnī（シューニー）は[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）�
 ## Source
 
 7764 · שׁוּנִי
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Un Yəvūsī dans la ville de Dāwid
 
-ʾOřnān n'est pas de [[Yisraʾel|Yisřāʾél]]. Il est [[Yevousi|Yəvūsī]], du peuple qui tenait [[Yerushalayim|Yəřūshālayim]] avant que [[Dawid|Dāwid]] ne la prenne. Il vit toujours là. Il a quatre fils, des bœufs et une aire : un sol plat et dur où l'on bat le blé pour séparer le grain de la paille.
+ʾOřnān n'est pas de [[Yisraʾel|YisřāʾÉl]]. Il est [[Yevousi|Yəvūsī]], du peuple qui tenait [[Yerushalayim|Yəřūshālayim]] avant que [[Dawid|Dāwid]] ne la prenne. Il vit toujours là. Il a quatre fils, des bœufs et une aire : un sol plat et dur où l'on bat le blé pour séparer le grain de la paille.
 
 ## L'épée au-dessus de l'aire
 
@@ -42,7 +42,7 @@ Dans ce second récit, une phrase étonne : « *Tout cela, ʾĂřawnāh le **m�
 
 [[Dawid|Dāwid]] bâtit l'autel. Le feu descend du ciel sur l'offrande, et l'envoyé remet son épée au fourreau (*1 Chroniques* 21:26-27). [[Dawid|Dāwid]] décide alors que la maison de **YHWH** sera là (*1 Chroniques* 22:1).
 
-C'est son fils [[Shelomoh|Shəlomoh]] qui la construit, « *sur l'aire d'ʾOřnān le [[Yevousi|Yəvūsī]]* », au mont [[Moriyyah|Mořiyyāh]] (*2 Chroniques* 3:1). Le grand sanctuaire de [[Yisraʾel|Yisřāʾél]] se dresse à l'endroit où un étranger battait son blé.
+C'est son fils [[Shelomoh|Shəlomoh]] qui la construit, « *sur l'aire d'ʾOřnān le [[Yevousi|Yəvūsī]]* », au mont [[Moriyyah|Mořiyyāh]] (*2 Chroniques* 3:1). Le grand sanctuaire de [[Yisraʾel|YisřāʾÉl]] se dresse à l'endroit où un étranger battait son blé.
 
 ## D'où nous le savons
 
@@ -53,3 +53,5 @@ C'est son fils [[Shelomoh|Shəlomoh]] qui la construit, « *sur l'aire d'ʾOřn
 ## Source
 
 771 · אׇרְנָן
+
+Nature : personne

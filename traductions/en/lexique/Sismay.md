@@ -29,3 +29,5 @@ Son: [[Shallum-fils-de-Sismay|Shallūm]].
 ## Source
 
 5581 · סִסְמַי
+
+Nature : personne

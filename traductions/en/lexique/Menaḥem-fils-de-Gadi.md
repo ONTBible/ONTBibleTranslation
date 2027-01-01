@@ -14,9 +14,9 @@
 
 ## The king of Shoməřōn
 
-He is king of [[Yisřāʾél]], at the time when the northern kingdom is coming apart. Mənaḥém son of [[Gadi|Gādī]] comes up from [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], strikes down in [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], who has reigned only a month, and takes his place (*2 Kings* 15:14). A city, [[Tifsaḥ]], does not open its gates to him: he strikes it, ==and rips open the bellies of its pregnant women== (15:16). He reigns ten years, and does the **řaʿ**; the text says that he does not turn away from the failings of [[Yarovʿam|Yāřovʿām]], ==all his days== (15:18).
+He is king of [[YisřāʾÉl]], at the time when the northern kingdom is coming apart. Mənaḥém son of [[Gadi|Gādī]] comes up from [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], strikes down in [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], who has reigned only a month, and takes his place (*2 Kings* 15:14). A city, [[Tifsaḥ]], does not open its gates to him: he strikes it, ==and rips open the bellies of its pregnant women== (15:16). He reigns ten years, and does the **řaʿ**; the text says that he does not turn away from the failings of [[Yarovʿam|Yāřovʿām]], ==all his days== (15:18).
 
-[[Tiglat-Pilʾeser|Pūl]], king of [[ʾAssur|ʾAshshūř]], enters the land. Mənaḥém gives him a thousand talents of silver, ==so that his hand will help him hold the **mamlākhāh**==, and he raises them from the leading men of [[Yisraʾel|Yisřāʾél]], fifty shekels a head (15:19-20). [[Tiglat-Pilʾeser|Pūl]] is the other name of Tiglath-Pileser III, who reigns from 745 to 727. His annals also name ==*Menihimmu* of *Samerina*== among the kings who pay tribute. We do not know if it is the same payment.
+[[Tiglat-Pilʾeser|Pūl]], king of [[ʾAssur|ʾAshshūř]], enters the land. Mənaḥém gives him a thousand talents of silver, ==so that his hand will help him hold the **mamlākhāh**==, and he raises them from the leading men of [[Yisraʾel|YisřāʾÉl]], fifty shekels a head (15:19-20). [[Tiglat-Pilʾeser|Pūl]] is the other name of Tiglath-Pileser III, who reigns from 745 to 727. His annals also name ==*Menihimmu* of *Samerina*== among the kings who pay tribute. We do not know if it is the same payment.
 
 The name says ==the one who consoles==. The story tells nothing that consoles, and does not comment on the gap.
 
@@ -45,3 +45,5 @@ One other person bears it.
 Several people bear this name; the number 4505 belongs to all of them.
 
 The Hebrew text has only this king, eight times, all of them in *2 Kings* 15.
+
+Nature : personne

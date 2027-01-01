@@ -16,7 +16,7 @@ Luego, un detalle que la traducción borra. Para [[Reʾuven-fils-de-Yaʿaqov|Ř�
 
 El corpus lo muestra primero ==en la violencia==. A su hermana [[Dinah|Dīnāh]] la ha tomado el hijo del príncipe de [[Shekhem|Shəkhèm]]. Los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] exigen que todos los hombres de la ciudad reciban la **mīlāh**; al tercer día, cuando están con dolores, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y Léwī entran espada en mano y matan a todos los varones (*Génesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] les dice que lo han hecho odioso para los habitantes del país (*Génesis* 34:30). Ellos responden con una sola pregunta: «*¿había que tratar a nuestra hermana como a una prostituta?*» (34:31).
 
-En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] no lo ha olvidado: «[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *y Léwī son hermanos; sus armas son instrumentos de violencia*» (*kəlé ḥāmās*). Y pronuncia: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|Yisřāʾél]]*» (*Génesis* 49:5-7). Esa dispersión se convertirá en un encargo: el de la tribu, [[Léwī]].
+En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] no lo ha olvidado: «[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *y Léwī son hermanos; sus armas son instrumentos de violencia*» (*kəlé ḥāmās*). Y pronuncia: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|YisřāʾÉl]]*» (*Génesis* 49:5-7). Esa dispersión se convertirá en un encargo: el de la tribu, [[Léwī]].
 
 El texto cuenta sus años, cosa que no hace con todos sus hermanos: ==ciento treinta y siete años== (*Éxodo* 6:16). Y nombra a una hija, [[Yokheved|Yōkhèvèd]], ==nacida a Léwī en [[Mitsřayim]]==, que será la madre de [[ʾAhăřon]], de [[Moshèh]] y de [[Miryam-sœur-de-Mosheh|Miřyām]] (*Números* 26:59).
 
@@ -58,3 +58,5 @@ Otras dos personas lo llevan.
 G3017 · Λευί
 
 Los diccionarios colocan este nombre bajo el número 3878, el de Léwī, la tribu: el texto hebreo nombra bajo él a la tribu más a menudo que al hombre de quien ella recibe su nombre.
+
+Nature : personne

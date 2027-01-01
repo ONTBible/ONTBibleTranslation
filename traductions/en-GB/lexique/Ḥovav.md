@@ -28,3 +28,5 @@ Was he [[Mosheh|Moshèh]]'s father-in-law, or the brother of his **ʾishshāh**?
 ## Source
 
 2246 · חֹבָב
+
+Nature : personne

@@ -35,3 +35,5 @@ Der Hafen davor: [[Miletos|Milētos]]. Die Insel danach: [[Rodos]].
 ## Source
 
 G2972 · Κώς
+
+Nature : lieu

@@ -10,13 +10,13 @@
 
 ## 確かな先祖
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む人々の二つの一覧は、同じ一人の[[Lewi|Léwī]]（レ゚ーウィー）の人を、少し違う名で挙げています。*歴代誌上* 9:16は、[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）と言います。*ネヘミヤ記* 11:17は、[[Shemaʿyah-fils-de-Galal|Shammūaʿ]]（シャㇺムーァʿ）の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]]（ʿアヴダーʾ）と言います。けれどもその先は、一語一語が一致します。「[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）*の息子Gālāl（ガーラ゚ーㇽ゚）の息子*」。つまりGālāl（ガーラ゚ーㇽ゚）は、この家系の中で、二つの一覧が同じように書く最初の名なのです。彼は[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）の息子です。[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）は、音楽家の一族の名でもあります。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む人々の二つの一覧は、同じ一人の[[Lewi|Léwī]]（レ゚ーウィー）の人を、少し違う名で挙げています。*歴代誌上* 9:16は、[[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]]（シェ˘マʿァヤー）の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）と言います。*ネヘミヤ記* 11:17は、[[Shemaʿyah-fils-de-Galal|Shammūaʿ]]（シャㇺムーァʿ）の息子[[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]]（ʿアヴダーʾ）と言います。けれどもその先は、一語一語が一致します。「[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）*の息子Gālāl（ガーラ゚ーㇽ゚）の息子*」。つまりGālāl（ガーラ゚ーㇽ゚）は、この家系の中で、二つの一覧が同じように書く最初の名なのです。彼は[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）の息子です。[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）は、音楽家の一族の名でもあります。
 
 ## あわせて読む
 
 家：父[[Yedutun-pere-de-Galal|Yədūthūn]]（イェ˘ドゥース゚ーン）。
 
-息子：[[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+息子：[[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
@@ -36,3 +36,5 @@
 — · גָּלָל
 
 この名を持つ人は何人もいます。1559番は、その全員に共通の番号です。
+
+Nature : personne

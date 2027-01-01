@@ -35,3 +35,5 @@ Pařshandāthāʾ（パㇽシャンダーサ゚ーʾ）は、[[Haman|Hāmān]]�
 ## Source
 
 6577 · פַּרְשַׁנְדָּתָא
+
+Nature : personne

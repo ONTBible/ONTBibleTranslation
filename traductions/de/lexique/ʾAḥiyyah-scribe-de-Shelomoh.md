@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, Schreiber von Shəlomoh
+# ʾĂḥiYYāh, Schreiber von Shəlomoh
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). Der Name bedeutet „Bruder von *Yāh*“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). Der Name bedeutet „Bruder von *Yāh*“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Zwei Brüder, die schreiben
 
-In der Liste der wichtigen Männer um [[Shelomoh|Shəlomoh]] kommen zwei Schreiber: [[ʾEliḥoref|ʾĔlīḥořèf]] und ʾĂḥiyyāh, „*Söhne von [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*“ (*1. Könige* 4:3). Ein Schreiber schreibt die Briefe des Königs und führt seine Rechnungen.
+In der Liste der wichtigen Männer um [[Shelomoh|Shəlomoh]] kommen zwei Schreiber: [[ʾEliḥoref|ʾĔlīḥořèf]] und ʾĂḥiYYāh, „*Söhne von [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*“ (*1. Könige* 4:3). Ein Schreiber schreibt die Briefe des Königs und führt seine Rechnungen.
 
-Ihr Vater übte diesen Beruf wohl schon aus. Der Schreiber von [[Dawid|Dāwid]] heißt in einer Liste [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] und in einer anderen [[Serayah-le-secretaire-de-Dawid|Shawshāʾ]] (*1. Chronik* 18:16). [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] ist sehr wahrscheinlich eine andere Form davon. Der König hat gewechselt, und die Familie hat das Amt behalten.
+Ihr Vater übte diesen Beruf wohl schon aus. Der Schreiber von [[Dawid|Dāwid]] heißt in einer Liste [[Serayah-le-secretaire-de-Dawid|SəřāYāh]] und in einer anderen [[Serayah-le-secretaire-de-Dawid|Shawshāʾ]] (*1. Chronik* 18:16). [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] ist sehr wahrscheinlich eine andere Form davon. Der König hat gewechselt, und die Familie hat das Amt behalten.
 
 ## Siehe auch
 
-Das Haus: [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], der Vater.
+Das Haus: [[Serayah-le-secretaire-de-Dawid|SəřāYāh]], der Vater.
 
 Der Bruder: [[ʾEliḥoref|ʾĔlīḥořèf]].
 
@@ -29,14 +29,14 @@ Der Bruder: [[ʾEliḥoref|ʾĔlīḥořèf]].
 
 Acht weitere Personen tragen ihn.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh von Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, Sohn von ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, Sohn von ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, Sohn von Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, Hüter der Schätze]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, der Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, Vater von Baʿshāʾ]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh von Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, Sohn von ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, Sohn von ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, Sohn von YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, Hüter der Schätze]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, der Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, Vater von Baʿshāʾ]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Acht weitere Personen tragen ihn.
 — · אֲחִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 281 gehört ihnen allen.
+
+Nature : personne

@@ -20,7 +20,7 @@ Una línea así existió. En un viejo cuento egipcio, Sinuhé huye y llega a los
 
 Le hace dos preguntas: «*¿de dónde vienes, y adónde vas?*» Ella solo responde a la primera: «*huyo de [[Sarai|Sāřay]], mi señora*» (16:8). ==Sabe lo que deja. No dice adónde va.==
 
-Más tarde, [[ʾAvřāhām]] acampará «*entre [[Qādésh]] y Shūř*» (20:1), y los hijos de [[Yishmāʿéʾl]] se extenderán hasta allí (25:18). Cuando el pueblo salga de [[Mitsřayim]], será en ese desierto donde entre primero: ==tres días de marcha, sin encontrar agua== (*Éxodo* 15:22).
+Más tarde, [[ʾAvřāhām]] acampará «*entre [[Qādésh]] y Shūř*» (20:1), y los hijos de [[YishmāʿÉʾl]] se extenderán hasta allí (25:18). Cuando el pueblo salga de [[Mitsřayim]], será en ese desierto donde entre primero: ==tres días de marcha, sin encontrar agua== (*Éxodo* 15:22).
 
 ## Ver también
 
@@ -38,3 +38,5 @@ El pozo de este camino: [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]].
 ## Source
 
 7793 · שׁוּר
+
+Nature : lieu

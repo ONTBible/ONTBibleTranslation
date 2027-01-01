@@ -13,7 +13,7 @@
 
 ## 民の長たちの中の二人のḤānān（ʿハーナーン）
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、民は固い誓約を書き記します。神の*tōřāh*（トーラー）に従って生きる、というのです。責任ある人々がそこに印を押します。民の長は四十四人の名が挙がり、Ḥānān（ʿハーナーン）は四十番目です。[[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）と、彼とほとんど同じ響きの名を持つ[[ʿAnan-chef-du-peuple|ʿĀnān]]（ʿアーナーン）の間にいます（*ネヘミヤ記* 10:27 (10:26)）。[[Ḥanan-chef-nomme-apres-Pelatyah|もう一人のḤānān（ʿハーナーン）]]が、十二人前ですでに署名しています。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代、民は固い誓約を書き記します。神の*tōřāh*（トーラー）に従って生きる、というのです。責任ある人々がそこに印を押します。民の長は四十四人の名が挙がり、Ḥānān（ʿハーナーン）は四十番目です。[[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）と、彼とほとんど同じ響きの名を持つ[[ʿAnan-chef-du-peuple|ʿĀnān]]（ʿアーナーン）の間にいます（*ネヘミヤ記* 10:27 (10:26)）。[[Ḥanan-chef-nomme-apres-Pelatyah|もう一人のḤānān（ʿハーナーン）]]が、十二人前ですでに署名しています。
 
 ## 同じ名の人
 
@@ -21,11 +21,11 @@
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、PəlatYāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān（ʿハーナーン）、Maʿăkhāh（マʿア˘ッハー）の子]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、YigdalYāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
 
@@ -40,3 +40,5 @@
 — · חָנָן
 
 この名を持つ人は何人もいます。2605番は、その全員に共通の番号です。
+
+Nature : personne

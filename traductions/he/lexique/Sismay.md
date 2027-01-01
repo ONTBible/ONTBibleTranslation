@@ -29,3 +29,5 @@
 ## Source
 
 5581 · סִסְמַי
+
+Nature : personne

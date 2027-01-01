@@ -21,7 +21,7 @@ Ein anderer [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], Sohn einer Witwe und ein
 
 ## Die Stadt, die sich vollendet nannte
 
-Dann kommt das Urteil, und es ist lang: *Jesaja* 23 und drei Kapitel aus *Ezechiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] malt sie als Schiff: Planken aus Zypressenholz, ein Mast aus Zeder vom [[Levanon|Ləvānōn]], ein Segel aus besticktem Leinen aus [[Mitsřayim]], Ruderer aus den Nachbarstädten. Sie sagt von sich: „*Ich bin* **kālīl** *an Schönheit*“ — ==vollendet==. Das Schiff sinkt im Herzen der Meere (*Ezechiel* 27).
+Dann kommt das Urteil, und es ist lang: *Jesaja* 23 und drei Kapitel aus *Ezechiel*. [[Yeḥezqeʾl|YəḥèzqÉʾl]] malt sie als Schiff: Planken aus Zypressenholz, ein Mast aus Zeder vom [[Levanon|Ləvānōn]], ein Segel aus besticktem Leinen aus [[Mitsřayim]], Ruderer aus den Nachbarstädten. Sie sagt von sich: „*Ich bin* **kālīl** *an Schönheit*“ — ==vollendet==. Das Schiff sinkt im Herzen der Meere (*Ezechiel* 27).
 
 Die Stadt, die „Fels“ heißt, wird abgeschabt werden, bis sie ==nur noch nackter Fels== ist, ein Platz, an dem man Netze ausbreitet (*Ezechiel* 26:4-5). Und *Sacharja* 9:3 lässt ihren Namen anklingen: Tsoř hat sich einen *mātsōř* gebaut, ==ein Bollwerk==.
 
@@ -35,7 +35,7 @@ Der Text spricht zum König einer wirklichen Stadt und schreibt ihm eine Geschic
 
 ## Zur Zeit der Bəsōřōth
 
-Zur Zeit von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist die Stadt immer noch da. Leute kommen aus der Gegend von Tsoř und [[Tsidon|Tsīdon]], um ihn zu hören (*Markus* 3:8). Er selbst kommt durch dieses Gebiet, und eine Frau, die nicht aus [[Yisřāʾél]] ist, bittet ihn dort um die Krümel, die vom Tisch fallen (*Markus* 7:24-30). Später löscht ein Schiff seine Ladung in Tsoř; man findet dort Jünger, man bleibt sieben Tage, dann begleiten alle, ==auch Frauen und Kinder==, die Reisenden aus der Stadt hinaus und knien am Ufer nieder, um zu beten (*Apostelgeschichte* 21:3-6).
+Zur Zeit von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist die Stadt immer noch da. Leute kommen aus der Gegend von Tsoř und [[Tsidon|Tsīdon]], um ihn zu hören (*Markus* 3:8). Er selbst kommt durch dieses Gebiet, und eine Frau, die nicht aus [[YisřāʾÉl]] ist, bittet ihn dort um die Krümel, die vom Tisch fallen (*Markus* 7:24-30). Später löscht ein Schiff seine Ladung in Tsoř; man findet dort Jünger, man bleibt sieben Tage, dann begleiten alle, ==auch Frauen und Kinder==, die Reisenden aus der Stadt hinaus und knien am Ufer nieder, um zu beten (*Apostelgeschichte* 21:3-6).
 
 ## Auf Griechisch
 
@@ -61,3 +61,5 @@ Ihre Nachbarin: [[Tsīdon]]. Was sie geliefert hat: die Zedern des [[Levanon|Lə
 
 6865 · צֹר
 G5184 · Τύρος
+
+Nature : lieu

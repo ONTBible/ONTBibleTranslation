@@ -45,3 +45,5 @@
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

@@ -10,7 +10,7 @@
 
 Entre dos dedos separados hay un (*diastēma* / διάστημα). También entre dos notas de música, y entre el centro de un círculo y su borde. ==Es el espacio que separa dos puntos==, y el griego lo dice del tiempo igual que de los lugares.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] acaba de caer muerto, y lo han enterrado. «*Hubo como un* diastēma *de tres horas, y entró su* **ʾishshāh**, *que no sabía lo que había pasado*» (*Hechos de los Apóstoles* 5:7). El relato deja vacío ese tiempo. Solo dice que [[Shappiraʾ|Shappīřāʾ]] no está enterada.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] acaba de caer muerto, y lo han enterrado. «*Hubo como un* diastēma *de tres horas, y entró su* **ʾishshāh**, *que no sabía lo que había pasado*» (*Hechos de los Apóstoles* 5:7). El relato deja vacío ese tiempo. Solo dice que [[Shappiraʾ|Shappīřāʾ]] no está enterada.
 
 ## Cómo lo sabemos
 

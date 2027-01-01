@@ -43,3 +43,5 @@
 ## Source
 
 4375 · מַכְפֵּלָה
+
+Nature : lieu

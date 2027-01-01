@@ -31,3 +31,5 @@ Ses frères : [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[
 — · מַלְכָּם
 
 Le numéro 4445 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zavdīʾél, son of ha-Gədōlīm
+# ZavdīʾÉl, son of ha-Gədōlīm
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Zavdīʾél* / זַבְדִּיאֵל) means “my present is **ʾÉl**”. **ʾÉl** is a name of God.
+(*ZavdīʾÉl* / זַבְדִּיאֵל) means “my present is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## At the head of a hundred and twenty-eight men
 
-Zavdīʾél is in charge of a group of **kohănīm**, those who serve in the sanctuary of [[Yerushalayim|Yəřūshālayim]]. There are 128 of them, and the text calls them “***gibbōřīm** of worth*” (*Nehemiah* 11:14). The word often refers to fighters. Here, it means solid men, capable of hard work: the book of *Chronicles* says it of **kohănīm** employed for “*the work of the service of the house of God*” (*1 Chronicles* 9:13).
+ZavdīʾÉl is in charge of a group of **kohănīm**, those who serve in the sanctuary of [[Yerushalayim|Yəřūshālayim]]. There are 128 of them, and the text calls them “***gibbōřīm** of worth*” (*Nehemiah* 11:14). The word often refers to fighters. Here, it means solid men, capable of hard work: the book of *Chronicles* says it of **kohănīm** employed for “*the work of the service of the house of God*” (*1 Chronicles* 9:13).
 
 ## See also
 
@@ -23,7 +23,7 @@ House: [[ha-Gedolim|ha-Gədōlīm]], the father.
 
 One other person bears it.
 
-- [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél, father of Yāshovʿām]]
+- [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl, father of Yāshovʿām]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · זַבְדִּיאֵל
 
 Several people bear this name; the number 2068 belongs to all of them.
+
+Nature : personne

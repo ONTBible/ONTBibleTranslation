@@ -36,3 +36,5 @@ The neighbouring town: [[Lasaia]]. The harbour they wanted to reach: [[Foinix]].
 ## Source
 
 G2568 · Καλοὶ Λιμένες
+
+Nature : lieu

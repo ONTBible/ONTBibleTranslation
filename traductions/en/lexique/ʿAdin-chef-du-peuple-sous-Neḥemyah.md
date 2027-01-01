@@ -1,4 +1,4 @@
-# ʿĀdīn, leader of the people under Nəḥèmyāh
+# ʿĀdīn, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · עָדִין
 
 Several people bear this name; the number 5720 belongs to all of them.
+
+Nature : personne

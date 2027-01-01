@@ -9,11 +9,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mattənay* / מַתְּנַי）（玛特忒纳伊）是 *Mattanyāh*（玛特塔恩雅¯°）的简短形式，意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
+（*Mattənay* / מַתְּנַי）（玛特忒纳伊）是 *MattanYāh*（玛特塔恩雅¯°）的简短形式，意思是“Yāh 的礼物”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 接在 Yōyāřīv（约¯雅¯哩¯弗）后面
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]（约¯雅¯哩¯弗）是和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起回来的 **kohănīm**（科哈˘尼¯姆）首领之一。到大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，带领他家族的是 Mattənay（玛特忒纳伊；*尼希米记* 12:19）。这一家地位尊贵：[[Dawid|Dāwid]]（达¯威德）的时代抽签决定供职的次序，最先抽出的就是它的名字（*历代志上* 24:7）。下一个家族是 [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（耶达鄂雅¯°）家族，当时的首领是 [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]（伍兹济¯）。
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]（约¯雅¯哩¯弗）是和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起回来的 **kohănīm**（科哈˘尼¯姆）首领之一。到大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，带领他家族的是 Mattənay（玛特忒纳伊；*尼希米记* 12:19）。这一家地位尊贵：[[Dawid|Dāwid]]（达¯威德）的时代抽签决定供职的次序，最先抽出的就是它的名字（*历代志上* 24:7）。下一个家族是 [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（耶达鄂雅¯°）家族，当时的首领是 [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]（伍兹济¯）。
 
 ## 同名的人
 
@@ -34,3 +34,5 @@
 — · מַתְּנַי
 
 叫这个名字的不止一个人；编号 4982 是他们共用的。
+
+Nature : personne

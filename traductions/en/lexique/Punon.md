@@ -13,7 +13,7 @@
 
 ## A stop in copper country
 
-*Numbers* 33 gives the list of the camps of [[Yisraʾel|Yisřāʾél]], from [[Mitsrayim|Mitsřayim]] to the [[Yarden|Yařdén]]. Pūnon is one of them, toward the end, when the people go around [[ʾEdom|ʾĔdōm]] (*Numbers* 33:42-43).
+*Numbers* 33 gives the list of the camps of [[Yisraʾel|YisřāʾÉl]], from [[Mitsrayim|Mitsřayim]] to the [[Yarden|Yařdén]]. Pūnon is one of them, toward the end, when the people go around [[ʾEdom|ʾĔdōm]] (*Numbers* 33:42-43).
 
 It is usually identified with Faynan, in present-day Jordan, between the Dead Sea and the Red Sea. The name has survived. ==These are the largest copper mines in the region==, worked for thousands of years.
 
@@ -37,3 +37,5 @@ The chief with almost the same name: [[Pinon|Pīnon]]. The land: [[ʾEdom|ʾĔd�
 ## Source
 
 6325 · פּוּנֹן
+
+Nature : lieu

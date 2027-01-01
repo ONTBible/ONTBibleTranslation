@@ -1,4 +1,4 @@
-# Yōzāvād（约¯扎¯瓦¯德），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领
+# Yōzāvād（约¯扎¯瓦¯德），YoʾshiYYāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领
 
 ## 读音
 
@@ -13,7 +13,7 @@
 
 ## 第六个捐献的人
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）第十八年过 *pèsaḥ*，有几位首领给 [[Lewi|Ləwiyyim]]（乐威伊易姆）送牲畜，名单上最后一个就是 [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（约¯扎¯瓦¯德；*历代志下* 35:9）。大约一百年前，圣殿的一份名单里，已经有[[Yozavad-surveillant-sous-Ḥizqiyyahu|一个 Yōzāvād（约¯扎¯瓦¯德）]] 和一个 [[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）在一起（*历代志下* 31:13）。所以那是另外的人。在 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，同样的名字一用再用。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）第十八年过 *pèsaḥ*，有几位首领给 [[Lewi|Ləwiyyim]]（乐威伊易姆）送牲畜，名单上最后一个就是 [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（约¯扎¯瓦¯德；*历代志下* 35:9）。大约一百年前，圣殿的一份名单里，已经有[[Yozavad-surveillant-sous-Ḥizqiyyahu|一个 Yōzāvād（约¯扎¯瓦¯德）]] 和一个 [[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）在一起（*历代志下* 31:13）。所以那是另外的人。在 [[Lewi|Ləwiyyim]]（乐威伊易姆）里，同样的名字一用再用。
 
 ## 同名的人
 
@@ -28,7 +28,7 @@
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（约¯扎¯瓦¯德），Mənashshèh（默纳什榭°）那里第一个叫这个名字的人]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（约¯扎¯瓦¯德），讲解 tōřāh（托¯喇¯°）的人]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（约¯扎¯瓦¯德），Mənashshèh（默纳什榭°）那里第二个叫这个名字的人]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（约¯扎¯瓦¯德），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（约¯扎¯瓦¯德），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · יוֹזָבָד
 
 叫这个名字的不止一个人；编号 3107 是他们共用的。
+
+Nature : personne

@@ -32,3 +32,5 @@ One other person bears it.
 — · עֵדֶן
 
 Several people bear this name; the number 5731 belongs to all of them.
+
+Nature : personne

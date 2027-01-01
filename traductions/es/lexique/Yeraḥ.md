@@ -35,3 +35,5 @@ Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo. Sus vecinos en la list
 ## Source
 
 3392 · יֶרַח
+
+Nature : personne · peuple

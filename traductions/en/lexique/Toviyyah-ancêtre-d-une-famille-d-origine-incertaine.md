@@ -1,4 +1,4 @@
-# Tōviyyāh, ancestor of a family of uncertain origin
+# TōviYYāh, ancestor of a family of uncertain origin
 
 ## Pronunciation
 
@@ -10,18 +10,18 @@
 
 ## The **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה) means “Yāh is my good”. You can hear in it the word **tōv**, good. Yāh is a short form of **YHWH**.
+(*TōviYYāh* / טוֹבִיָּה) means “Yāh is my good”. You can hear in it the word **tōv**, good. Yāh is a short form of **YHWH**.
 
-## A name from Yisřāʾél, an origin without proof
+## A name from YisřāʾÉl, an origin without proof
 
-The name of Tōviyyāh speaks of **YHWH**. Yet his descendants, back from [[Bavel|Bāvèl]], cannot show that their family is from [[Yisraʾel|Yisřāʾél]] (*Ezra* 2:59-60; *Nehemiah* 7:62). Another [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], linked to the people of [[ʿAmmon|ʿAmmōn]], will later oppose [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 2:10). It has been asked whether he came from this family. The text does not say.
+The name of TōviYYāh speaks of **YHWH**. Yet his descendants, back from [[Bavel|Bāvèl]], cannot show that their family is from [[Yisraʾel|YisřāʾÉl]] (*Ezra* 2:59-60; *Nehemiah* 7:62). Another [[Toviyyah-l-ʿAmmoni|TōviYYāh]], linked to the people of [[ʿAmmon|ʿAmmōn]], will later oppose [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 2:10). It has been asked whether he came from this family. The text does not say.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh, the ʿAmmonī]]
-- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh, who came from Bāvèl with Ḥèlday]]
+- [[Toviyyah-l-ʿAmmoni|TōviYYāh, the ʿAmmonī]]
+- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh, who came from Bāvèl with Ḥèlday]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · טוֹבִיָּה
 
 Several people bear this name; the number 2900 belongs to all of them.
+
+Nature : personne

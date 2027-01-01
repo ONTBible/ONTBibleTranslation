@@ -1,4 +1,4 @@
-# Ḥănanʾél
+# ḤănanʾÉl
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Ḥănanʾél* / חֲנַנְאֵל) bedeutet „**ʾÉl** hat seine Gunst gezeigt“. Es ist wohl der Name eines Mannes, aber man weiß nichts über den, nach dem der Turm heißt.
+(*ḤănanʾÉl* / חֲנַנְאֵל) bedeutet „**ʾÉl** hat seine Gunst gezeigt“. Es ist wohl der Name eines Mannes, aber man weiß nichts über den, nach dem der Turm heißt.
 
 ## Ein Turm in der Mauer
 
-Der Turm Ḥănanʾél steht auf der Mauer von [[Yerushalayim|Yəřūshālayim]], auf der Nordseite.
+Der Turm ḤănanʾÉl steht auf der Mauer von [[Yerushalayim|Yəřūshālayim]], auf der Nordseite.
 
-Seit dem Krieg liegt die Mauer in Trümmern. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lässt sie wieder aufrichten. [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], der Hohe **kohén**, macht sich als Erster an die Arbeit, mit seinen Brüdern. Sie bauen das Schaftor, dann die Mauer, „*bis zum Turm Ḥănanʾél*“ (*Nehemia* 3:1).
+Seit dem Krieg liegt die Mauer in Trümmern. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lässt sie wieder aufrichten. [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], der Hohe **kohén**, macht sich als Erster an die Arbeit, mit seinen Brüdern. Sie bauen das Schaftor, dann die Mauer, „*bis zum Turm ḤănanʾÉl*“ (*Nehemia* 3:1).
 
 Als alles fertig ist, ziehen zwei Chöre oben auf der Mauer entlang. Einer der beiden kommt singend am Turm vorbei (*Nehemia* 12:38-39).
 
 ## Ein Wegzeichen für die künftige Stadt
 
-[[Yirmeyahu|Yiřməyāhū]] hatte angekündigt, dass die Stadt wieder aufgebaut wird, „*vom Turm Ḥănanʾél bis zum Ecktor*“ (*Jeremia* 31:38). Auch [[Zekharyah-le-naviʾ|Zəkhařyāh]] nennt ihn (*Sacharja* 14:10).
+[[Yirmeyahu|YiřməYāhū]] hatte angekündigt, dass die Stadt wieder aufgebaut wird, „*vom Turm ḤănanʾÉl bis zum Ecktor*“ (*Jeremia* 31:38). Auch [[Zekharyah-le-naviʾ|ZəkhařYāh]] nennt ihn (*Sacharja* 14:10).
 
 ## Siehe auch
 
-Die, die bauen: [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ein Mann mit ähnlichem Namen: [[Ḥanamʾel|Ḥănamʾél]].
+Die, die bauen: [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Ein Mann mit ähnlichem Namen: [[Ḥanamʾel|ḤănamʾÉl]].
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Die, die bauen: [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[N
 ## Source
 
 2606 · חֲנַנְאֵל
+
+Nature : lieu

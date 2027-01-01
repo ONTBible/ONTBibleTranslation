@@ -17,7 +17,7 @@ En [[Yerushalayim|Yəřūshālayim]], el niño [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar 54 usos. En 26 de ellos, el hebreo tiene una palabra de una misma familia: *təvūnāh*, (**bīnāh** / בִּינָה | *sunesis* / σύνεσις) o el verbo *bīn*, «comprender». Diez veces es *maskīl*, una palabra puesta a la cabeza de ciertos salmos.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*la* sunesin *de los que comprenden, la rechazaré*» (*1 Corintios* 1:19). El hebreo de *Isaías* 29:14 trae, en efecto, **bīnāh**, pero dice que ella «*se esconderá*».
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*la* sunesin *de los que comprenden, la rechazaré*» (*1 Corintios* 1:19). El hebreo de *Isaías* 29:14 trae, en efecto, **bīnāh**, pero dice que ella «*se esconderá*».
 
 ## Cómo lo sabemos
 

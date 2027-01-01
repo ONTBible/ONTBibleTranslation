@@ -13,9 +13,9 @@
 
 ## Ein Hof in ʾĀvél Məḥōlāh
 
-Shāfāt ist der Vater von [[ʾElishaʿ|ʾĔlīshāʿ]]. Die Familie lebt in [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Sie hat Land und Tiere: Als [[ʾEliyyahu|ʾÉliyyāhū]] kommt, pflügen zwölf Gespanne Rinder, und der Sohn führt das letzte (*1. Könige* 19:19).
+Shāfāt ist der Vater von [[ʾElishaʿ|ʾĔlīshāʿ]]. Die Familie lebt in [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Sie hat Land und Tiere: Als [[ʾEliyyahu|ʾÉliYYāhū]] kommt, pflügen zwölf Gespanne Rinder, und der Sohn führt das letzte (*1. Könige* 19:19).
 
-[[ʾEliyyahu|ʾÉliyyāhū]] wirft seinen Mantel über den jungen Mann. Das ist ein Ruf, ihm zu folgen. [[ʾElishaʿ|ʾĔlīshāʿ]] bittet nur um eines: „*Lass mich meinen Vater und meine Mutter küssen, dann gehe ich hinter dir her*“ (*1. Könige* 19:20). Dann schlachtet er sein Gespann Rinder, macht den Leuten ein Mahl und geht.
+[[ʾEliyyahu|ʾÉliYYāhū]] wirft seinen Mantel über den jungen Mann. Das ist ein Ruf, ihm zu folgen. [[ʾElishaʿ|ʾĔlīshāʿ]] bittet nur um eines: „*Lass mich meinen Vater und meine Mutter küssen, dann gehe ich hinter dir her*“ (*1. Könige* 19:20). Dann schlachtet er sein Gespann Rinder, macht den Leuten ein Mahl und geht.
 
 ## „Sohn von Shāfāt“
 
@@ -32,7 +32,7 @@ Der Sohn: [[ʾElishaʿ|ʾĔlīshāʿ]].
 Vier weitere Personen tragen ihn.
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt aus dem Stamm Gād]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, Sohn von Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, Sohn von ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, Sohn von ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, Sohn von Ḥōřī]]
 
@@ -47,3 +47,5 @@ Vier weitere Personen tragen ihn.
 — · שָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 8202 gehört ihnen allen.
+
+Nature : personne

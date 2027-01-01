@@ -22,7 +22,7 @@ No one else is called Zəmīřāh in the Bible. In spite of his name, we are not
 
 House: [[Bekher-fils-de-Binyamin|Bèkhèř]], the father.
 
-Brothers: [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Brothers: [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brothers: [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾ�
 ## Source
 
 2160 · זְמִירָה
+
+Nature : personne

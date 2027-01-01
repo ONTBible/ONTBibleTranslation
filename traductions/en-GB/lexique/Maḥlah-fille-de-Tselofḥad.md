@@ -50,3 +50,5 @@ One other person bears it.
 — · מַחְלָה
 
 Several people bear this name; the number 4244 belongs to all of them.
+
+Nature : personne

@@ -24,7 +24,7 @@ La carta a los Efesios pide no tomar parte en las obras de las tinieblas: «*má
 
 ### Una palabra de juez
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea sobre todo para (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), «reprender»: 11 de los 15 usos comparados. En [[Yeshaʿyahu|Yəshaʿyāhū]], ese verbo va junto a «juzgar». **YHWH** juzgará entre los **gōyim** «*y* hōkhīaḥ *para pueblos numerosos*», y de sus espadas forjarán rejas de arado (*Isaías* 2:4).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea sobre todo para (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), «reprender»: 11 de los 15 usos comparados. En [[Yeshaʿyahu|YəshaʿYāhū]], ese verbo va junto a «juzgar». **YHWH** juzgará entre los **gōyim** «*y* hōkhīaḥ *para pueblos numerosos*», y de sus espadas forjarán rejas de arado (*Isaías* 2:4).
 
 ## Cómo lo sabemos
 

@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · מִלְכָּה
 
 Varias personas llevan este nombre; el número 4435 es el de todas ellas.
+
+Nature : personne

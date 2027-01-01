@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · חֵנָדָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 2582 gehört ihnen allen.
+
+Nature : personne

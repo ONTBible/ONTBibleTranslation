@@ -43,3 +43,5 @@ Los que son de allí: [[Aristarkhos]], [[Sekoundos]]. El que abre su casa: [[Ias
 ## Source
 
 G2332 · Θεσσαλονίκη
+
+Nature : personne · lieu

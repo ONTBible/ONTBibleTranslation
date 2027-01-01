@@ -1,4 +1,4 @@
-# Yiddō, fils de Zəkhařyāhū
+# Yiddō, fils de ZəkhařYāhū
 
 ## Prononciation
 
@@ -12,11 +12,11 @@
 
 ## De l'autre côté du fleuve
 
-La tribu de [[Menashsheh|Mənashshèh]] vit sur les deux rives du [[Yarden|Yařdén]]. Yiddō, fils de [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], est le chef de la moitié qui habite « *en [[Gilʿad|Gilʿād]]* », à l'orient (*1 Chroniques* 27:21). C'est un pays de troupeaux. Au temps de [[Mosheh|Moshèh]], les tribus qui avaient beaucoup de bêtes avaient demandé à s'y installer (*Nombres* 32:1). Yiddō dirige leurs descendants, sous [[Dawid|Dāwid]].
+La tribu de [[Menashsheh|Mənashshèh]] vit sur les deux rives du [[Yarden|Yařdén]]. Yiddō, fils de [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]], est le chef de la moitié qui habite « *en [[Gilʿad|Gilʿād]]* », à l'orient (*1 Chroniques* 27:21). C'est un pays de troupeaux. Au temps de [[Mosheh|Moshèh]], les tribus qui avaient beaucoup de bêtes avaient demandé à s'y installer (*Nombres* 32:1). Yiddō dirige leurs descendants, sous [[Dawid|Dāwid]].
 
 ## Voir aussi
 
-Sa maison : [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]] son père.
+Sa maison : [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]] son père.
 
 ## Le même nom
 
@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · יִדּוֹ
 
 Plusieurs personnes portent ce nom ; le numéro 3035 est le leur à toutes.
+
+Nature : personne

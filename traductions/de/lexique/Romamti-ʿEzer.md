@@ -20,7 +20,7 @@ Sein Name besteht aus zwei Wörtern. Das gibt es unter den Söhnen von [[Heman-l
 
 Das Haus: [[Heman-le-chanteur|Hémān]], der Vater.
 
-Die Brüder: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
+Die Brüder: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Brüder: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāh�
 ## Source
 
 7320 · רֹמַמְתִּי עֶזֶר
+
+Nature : personne

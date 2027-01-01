@@ -41,7 +41,7 @@ Und in ihr kann eine Ernte liegen, mit der niemand gerechnet hat. [[Yitsḥaq|Yi
 
 ## Formes
 
-meʾah · meʾot · meʾat · maʾtayim
+meʾah · meʾat
 
 ## Source
 

@@ -22,7 +22,7 @@ Das Wort für Wohnstätte ist *mōshāv* (מוֹשָׁב), ==der Ort, an dem man
 Der andere Grenzpunkt, [[Sefar|Səfāř]], ist vielleicht Zafar, im Süden von Arabien. Méshāʾ läge dann eher ==auf der Nordseite==. Man hat zwei Lösungen vorgeschlagen:
 
 - die *Mesene*, an der Mündung von Euphrat und Tigris;
-- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], ein Stamm der Wüste, der von [[Yishmaʿeʾl|Yishmāʿéʾl]] abstammt (*Genesis* 25:14). Die Konsonanten sind dieselben, man ändert nur die Vokale.
+- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], ein Stamm der Wüste, der von [[Yishmaʿeʾl|YishmāʿÉʾl]] abstammt (*Genesis* 25:14). Die Konsonanten sind dieselben, man ändert nur die Vokale.
 
 Keine ist bewiesen. ==Wir kennen den Satz, und wir haben die beiden Enden der Linie verloren.==
 
@@ -39,3 +39,5 @@ Der andere Grenzpunkt: [[Sefar|Səfāř]]. Die zwischen den beiden wohnen: die S
 ## Source
 
 4852 · מֵשָׁא
+
+Nature : lieu

@@ -47,3 +47,5 @@ Yūvāl
 ## Source
 
 3106 · יוּבָל
+
+Nature : personne

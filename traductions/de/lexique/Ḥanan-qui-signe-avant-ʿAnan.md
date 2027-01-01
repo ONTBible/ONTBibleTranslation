@@ -13,7 +13,7 @@
 
 ## Zwei Ḥānān unter den Oberhäuptern des Volkes
 
-Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] hält das Volk eine feste Verpflichtung schriftlich fest: nach der *tōřāh* Gottes zu leben. Die Verantwortlichen setzen ihr Siegel darunter. Vierundvierzig Oberhäupter des Volkes werden genannt, und Ḥānān ist der vierzigste. Er steht zwischen [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] und [[ʿAnan-chef-du-peuple|ʿĀnān]], dessen Name fast wie seiner klingt (*Nehemia* 10:27 (10:26)). Ein [[Ḥanan-chef-nomme-apres-Pelatyah|anderer Ḥānān]] hat schon unterschrieben, zwölf Namen weiter oben.
+Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] hält das Volk eine feste Verpflichtung schriftlich fest: nach der *tōřāh* Gottes zu leben. Die Verantwortlichen setzen ihr Siegel darunter. Vierundvierzig Oberhäupter des Volkes werden genannt, und Ḥānān ist der vierzigste. Er steht zwischen [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh]] und [[ʿAnan-chef-du-peuple|ʿĀnān]], dessen Name fast wie seiner klingt (*Nehemia* 10:27 (10:26)). Ein [[Ḥanan-chef-nomme-apres-Pelatyah|anderer Ḥānān]] hat schon unterschrieben, zwölf Namen weiter oben.
 
 ## Derselbe Name
 
@@ -21,11 +21,11 @@ Neun weitere Personen tragen ihn.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, Vorfahr von Dienern des Tempels]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, Schwiegervater von Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, Oberhaupt, nach Pəlatyāh genannt]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, Oberhaupt, nach PəlatYāh genannt]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, Kind von Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, Sohn von ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, Sohn von Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, Sohn von Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, Sohn von YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, Sohn von Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, der die tōřāh erklärt]]
 
@@ -40,3 +40,5 @@ Neun weitere Personen tragen ihn.
 — · חָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2605 gehört ihnen allen.
+
+Nature : personne

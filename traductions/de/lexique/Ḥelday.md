@@ -12,7 +12,7 @@
 
 ## Der Erste, der gibt
 
-Männer kommen mit Silber und Gold aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]]. **YHWH** sagt zu [[Zekharyah-le-naviʾ|Zəkhařyāh]], er soll noch am selben Tag von Ḥèlday, von [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] und von [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]] etwas davon annehmen (*Sacharja* 6:10). Aus diesem Metall soll er Kronen machen und sie [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] aufsetzen, dem **kohén gādōl**, dem Ersten unter denen, die im Tempel dienen.
+Männer kommen mit Silber und Gold aus [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]]. **YHWH** sagt zu [[Zekharyah-le-naviʾ|ZəkhařYāh]], er soll noch am selben Tag von Ḥèlday, von [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]] und von [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh]] etwas davon annehmen (*Sacharja* 6:10). Aus diesem Metall soll er Kronen machen und sie [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] aufsetzen, dem **kohén gādōl**, dem Ersten unter denen, die im Tempel dienen.
 
 Vier Verse weiter kommt die Liste der Spender wieder. An der Stelle von Ḥèlday liest man *Ḥélèm* (*Sacharja* 6:14). Das ist wohl derselbe Mann, anders geschrieben.
 
@@ -25,3 +25,5 @@ Vier Verse weiter kommt die Liste der Spender wieder. An der Stelle von Ḥèlda
 ## Source
 
 2469 · חֶלְדַּי
+
+Nature : personne

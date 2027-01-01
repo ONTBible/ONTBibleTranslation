@@ -39,3 +39,5 @@ Die benachbarten Stationen: [[Séʿīř]] davor, [[ʿÉn Mishpāt]] danach.
 ## Source
 
 364 · אֵיל פָּארָן
+
+Nature : lieu

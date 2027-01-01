@@ -16,7 +16,7 @@ Das Griechische übersetzt sofort: „*Mein* **ʾĔlohīm**, *mein* **ʾĔlohīm
 
 Dieser Schrei ist der Anfang eines Psalms: „*Mein* **ʾÉl**, *mein* **ʾÉl**, *warum hast du mich verlassen?*“ (*Psalmen* 22:2 (22:1)). Im Hebräischen steht dort *ʿăzavtānī*. ==[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] schreit also nicht das Wort der Schriftrolle, sondern das aramäische Wort dafür.==
 
-Manche, die dabeistehen, hören einen Namen: „*Er ruft* [[ʾEliyyahu|ʾÉliyyāhū]]“ (*Matthäus* 27:47).
+Manche, die dabeistehen, hören einen Namen: „*Er ruft* [[ʾEliyyahu|ʾÉliYYāhū]]“ (*Matthäus* 27:47).
 
 ## Woher wir das wissen
 

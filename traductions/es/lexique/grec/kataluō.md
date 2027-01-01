@@ -18,7 +18,7 @@ Lo contrario es edificar. [[Shaʾul-de-Tarsos|Shāʾūl]] opone los dos verbos: 
 
 El verbo se dice también de una ley a la que se le quita su fuerza. «*No piensen que he venido a* katalusai *la* Tōřāh *o los* **nəvīʾīm**» (*Mateo* 5:17). La misma frase pone enfrente otro verbo: llenar.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] aplica el verbo a la obra de los discípulos. Si viene de los hombres, dice, será deshecha. Si viene de **ʾĔlohīm**, «*no podrán* katalusai *a esa gente*» (*Hechos de los Apóstoles* 5:38-39).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] aplica el verbo a la obra de los discípulos. Si viene de los hombres, dice, será deshecha. Si viene de **ʾĔlohīm**, «*no podrán* katalusai *a esa gente*» (*Hechos de los Apóstoles* 5:38-39).
 
 ### Desatar los animales
 

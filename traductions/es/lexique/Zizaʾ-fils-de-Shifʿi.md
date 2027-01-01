@@ -14,7 +14,7 @@
 
 Zīzāʾ es el último de los trece jefes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Es también aquel a quien el texto presenta con más cuidado: detrás de su nombre se leen los de cinco antepasados (*1 Crónicas* 4:37).
 
-En tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], estos trece hombres llevan a sus clanes hacia la entrada de [[Gedor-ville-de-Yehudah|Gədoř]]. Encuentran allí una hierba abundante, derrotan a los habitantes y se quedan en el lugar (*1 Crónicas* 4:39-41).
+En tiempos del **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], estos trece hombres llevan a sus clanes hacia la entrada de [[Gedor-ville-de-Yehudah|Gədoř]]. Encuentran allí una hierba abundante, derrotan a los habitantes y se quedan en el lugar (*1 Crónicas* 4:39-41).
 
 ## Ver también
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · זִיזָא
 
 Varias personas llevan este nombre; el número 2124 es el de todas ellas.
+
+Nature : personne

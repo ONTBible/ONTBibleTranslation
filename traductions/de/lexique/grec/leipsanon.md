@@ -10,7 +10,7 @@
 
 Was zurückbleibt: (*leipsanon* / λείψανον) kommt von *leipō*, „lassen“. Ein Wrackteil, ein Stück Land, die Spur eines Lächelns können so heißen. Bei einem Toten macht es das Griechische wie das Deutsche, das von den „sterblichen Überresten“ spricht.
 
-[[ʾadam|ʾĀdām]] ist aufgerichtet und in den Garten gebracht worden. Sein Körper liegt noch dort, wo er gestorben ist. Da betet [[Mikhaʾel|Mīkhāʾél]], das Oberhaupt der **malʾākhīm**, „*wegen der Bestattung des* leipsanon“ (*Apokalypse des Mose*, Kapitel 38). **ʾĔlohīm** befiehlt allen **malʾākhīm**, sich zu versammeln, und sie gehen den Körper holen.
+[[ʾadam|ʾĀdām]] ist aufgerichtet und in den Garten gebracht worden. Sein Körper liegt noch dort, wo er gestorben ist. Da betet [[Mikhaʾel|MīkhāʾÉl]], das Oberhaupt der **malʾākhīm**, „*wegen der Bestattung des* leipsanon“ (*Apokalypse des Mose*, Kapitel 38). **ʾĔlohīm** befiehlt allen **malʾākhīm**, sich zu versammeln, und sie gehen den Körper holen.
 
 ## Woher wir das wissen
 

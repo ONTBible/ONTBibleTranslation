@@ -18,11 +18,11 @@ Le contexte tranche, ou ne tranche pas. [[Herodes-melekh-quand-naît-Yeshuaʿ|H�
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le serviteur l'emporte de loin. *Pais* y rend (*ʿèvèd* / עֶבֶד | *pais* / παῖς), « serviteur, esclave », 166 fois sur 193 emplois comparés.
 
-Cet hébreu passe dans les chants de *Luc* : **ʾĔlohīm** « *a secouru* [[Yisraʾel|Yisřāʾél]] *son* paidos » (*Luc* 1:54), et il a relevé une corne de délivrance « *dans la maison de* [[Dawid|Dāwid]] *son* paidos » (*Luc* 1:69).
+Cet hébreu passe dans les chants de *Luc* : **ʾĔlohīm** « *a secouru* [[Yisraʾel|YisřāʾÉl]] *son* paidos » (*Luc* 1:54), et il a relevé une corne de délivrance « *dans la maison de* [[Dawid|Dāwid]] *son* paidos » (*Luc* 1:69).
 
 ### « Mon serviteur »
 
-*Matthieu* applique à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Voici mon* pais, *que j'ai choisi* » (*Matthieu* 12:18). L'hébreu d'*Ésaïe* 42:1 dit *ʿavdī* (עַבְדִּי), « mon serviteur ».
+*Matthieu* applique à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une parole de [[Yeshaʿyahu|YəshaʿYāhū]] : « *Voici mon* pais, *que j'ai choisi* » (*Matthieu* 12:18). L'hébreu d'*Ésaïe* 42:1 dit *ʿavdī* (עַבְדִּי), « mon serviteur ».
 
 [[Kefaʾ|Kéfāʾ]] dit de même que l'**ʾĔlohīm** des pères « *a donné* **kāvōd** *à son* paida [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 3:13). On a traduit « son enfant » ou « son serviteur ». Le grec permet les deux ; l'hébreu qui est derrière fait entendre le serviteur.
 

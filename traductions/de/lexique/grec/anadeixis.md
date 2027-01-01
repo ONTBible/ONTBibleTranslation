@@ -10,7 +10,7 @@
 
 Bei den Griechen gibt es einen Tag, an dem die Wahl eines hohen Beamten vor allen ausgerufen wird. Dieser Augenblick heißt (*anadeixis* / ἀνάδειξις). Das Wort steht auch für eine Krönungsfeier und für die Einweihung eines Tempels.
 
-[[Loukas|Lūqās]] verwendet es einmal, für [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der nur wenige Zeilen zuvor geboren wurde. Das Kind wächst heran, „*und er war in den Wüsten bis zum Tag seiner* anadeixis *vor* [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 1:80).
+[[Loukas|Lūqās]] verwendet es einmal, für [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der nur wenige Zeilen zuvor geboren wurde. Das Kind wächst heran, „*und er war in den Wüsten bis zum Tag seiner* anadeixis *vor* [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 1:80).
 
 Man kann darunter einfach den Tag verstehen, an dem er sich zeigt. Man kann auch mehr darin hören: den Tag, an dem er dem Volk vorgestellt wird wie jemand, der sein Amt antritt.
 

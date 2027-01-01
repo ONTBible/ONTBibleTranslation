@@ -18,7 +18,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt d
 
 ### Aus zweien eins
 
-Der Brief an die Epheser spricht von den **gōyim** und von [[Yisraʾel|Yisřāʾél]], die lange getrennt waren. Der Gesalbte ist der, „*der aus* amfotera *eins gemacht*“ und die Mauer zwischen ihnen niedergerissen hat (*Epheser* 2:14). Das Wort lässt beide sichtbar, im selben Augenblick, in dem sie eins werden.
+Der Brief an die Epheser spricht von den **gōyim** und von [[Yisraʾel|YisřāʾÉl]], die lange getrennt waren. Der Gesalbte ist der, „*der aus* amfotera *eins gemacht*“ und die Mauer zwischen ihnen niedergerissen hat (*Epheser* 2:14). Das Wort lässt beide sichtbar, im selben Augenblick, in dem sie eins werden.
 
 ### Wenn es mehr als zwei sind
 

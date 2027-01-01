@@ -21,3 +21,5 @@
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

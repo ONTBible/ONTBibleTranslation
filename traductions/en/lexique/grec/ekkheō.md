@@ -20,7 +20,7 @@ At his last meal, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of the cup: “*This
 
 ### The Řūaḥ poured out
 
-The same verb serves for a gift. [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|Yōʾél]]: “ekkheō *of my* **Řūaḥ** *upon all* **bāsāř**” (*Acts of the Apostles* 2:17). The Hebrew again has *shāfakh* (*Joel* 3:1 (2:28)).
+The same verb serves for a gift. [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|YōʾÉl]]: “ekkheō *of my* **Řūaḥ** *upon all* **bāsāř**” (*Acts of the Apostles* 2:17). The Hebrew again has *shāfakh* (*Joel* 3:1 (2:28)).
 
 In *Revelation*, it is seven bowls of anger that are poured out on the earth (*Revelation* 16:1).
 

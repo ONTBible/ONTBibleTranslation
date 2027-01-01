@@ -19,3 +19,5 @@ Später bittet [[Hadad-adversaire-de-Shelomoh|Hădad]] darum, in sein Land zurü
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

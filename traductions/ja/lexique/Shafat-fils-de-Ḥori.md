@@ -26,7 +26,7 @@ Shāfāt（シャーファーㇳ）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]
 ほかに4人がこの名を持っています。
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt（シャーファーㇳ）、Gād（ガーㇳ゙）の部族の人]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt（シャーファーㇳ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt（シャーファーㇳ）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt（シャーファーㇳ）、ʿAdlāy（ʿアㇳ゙ラ゚ーィ）の息子]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt（シャーファーㇳ）、ʾĔlīshāʿ（エ˘リ゚ーシャーʿァ）の父]]
 
@@ -41,3 +41,5 @@ Shāfāt（シャーファーㇳ）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]
 — · שָׁפָט
 
 この名を持つ人は何人もいます。8202番は、その全員に共通の番号です。
+
+Nature : personne

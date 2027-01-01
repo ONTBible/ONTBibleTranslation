@@ -39,3 +39,5 @@ Gadara 是 [[Dekapolis]]（代˘卡波利斯）的一座城。它的废墟在约
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Ḥăshavnəyāh, padre de Ḥattūsh
+# ḤăshavnəYāh, padre de Ḥattūsh
 
 ## Pronunciación
 
@@ -12,7 +12,7 @@
 
 ## El **Shém**
 
-(*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) reúne el verbo *ḥāshav*, pensar, contar, y Yāh, una forma corta de **YHWH**.
+(*ḤăshavnəYāh* / חֲשַׁבְנְיָה) reúne el verbo *ḥāshav*, pensar, contar, y Yāh, una forma corta de **YHWH**.
 
 ## Dos veces en Nehemías
 
@@ -26,7 +26,7 @@ Su hijo: [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 Otra persona lo lleva.
 
-- [[Ḥashavneyah-Lewi-qui-appelle-à-benir|Ḥăshavnəyāh, Léwī que llama a bendecir]]
+- [[Ḥashavneyah-Lewi-qui-appelle-à-benir|ḤăshavnəYāh, Léwī que llama a bendecir]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · חֲשַׁבְנְיָה
 
 Varias personas llevan este nombre; el número 2813 es el de todas ellas.
+
+Nature : personne

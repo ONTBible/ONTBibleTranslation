@@ -34,3 +34,5 @@ Gath-Řimmōn（ガㇲ゚＝リㇺモーン）は[[Dan|Dān]]（ダーン）の�
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

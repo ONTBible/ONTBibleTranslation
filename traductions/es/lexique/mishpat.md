@@ -17,7 +17,7 @@ En la puerta es donde se da el **mishpāt** (*mishpāt* / מִשְׁפָּט): l
 
 «La justicia» puede ser una idea, y se discute durante años. Pero quien sale a la calle a pedir justicia por alguien no pide una idea. Pide que alguien mire lo que pasó y decida. Por ahí va el **mishpāt**: ==se dicta==, en un asunto preciso, y lo dicta uno que ha mirado.
 
-Dos mujeres se disputan un niño ante el rey [[Shelomoh|Shəlomoh]]. Él escucha, las pone a prueba, y dice: «*denle a ella el niño vivo, ella es su madre*». Y el relato concluye: «*todo [[Yisraʾel|Yisřāʾél]] oyó el **mishpāt** que el rey había dictado*» (*1 Reyes* 3:27-28). El **mishpāt** es esa frase.
+Dos mujeres se disputan un niño ante el rey [[Shelomoh|Shəlomoh]]. Él escucha, las pone a prueba, y dice: «*denle a ella el niño vivo, ella es su madre*». Y el relato concluye: «*todo [[Yisraʾel|YisřāʾÉl]] oyó el **mishpāt** que el rey había dictado*» (*1 Reyes* 3:27-28). El **mishpāt** es esa frase.
 
 Muchas Biblias traducen «*juicio*», y a veces pensamos en el Juicio Final, o en un tribunal. Pero de alguien sensato decimos también que *tiene juicio*. El español puso juntas las dos cosas: ver claro, y decidir. [[Shelomoh|Shəlomoh]] hace lo segundo porque tiene lo primero.
 

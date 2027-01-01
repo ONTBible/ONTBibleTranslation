@@ -11,7 +11,7 @@
 
 Some cows are pulling a cart, and they go straight along the road to [[Bet-Shemesh|Béth Shèmèsh]], turning neither right nor left. That is the scene in *1 Samuel* 6:12, and the Septuagint, the Greek translation of the Hebrew Bible, puts our verb there: (*kateuthunō* / κατευθύνω), to go straight, to make straight, to direct. You can hear *euthus*, “straight”, in it. The Greeks use it of steering a ship.
 
-In the New Testament, someone else is always at the helm. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sings of the light that comes “*to direct our feet onto a path of* **shālōm**” (*Luke* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] longs to see the Thessalonians again, and he asks that **ʾĔlohīm** and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] may “*direct our way to you*” (*1 Thessalonians* 3:11).
+In the New Testament, someone else is always at the helm. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sings of the light that comes “*to direct our feet onto a path of* **shālōm**” (*Luke* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] longs to see the Thessalonians again, and he asks that **ʾĔlohīm** and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] may “*direct our way to you*” (*1 Thessalonians* 3:11).
 
 The third time, it is no longer a matter of feet: “*may the Lord direct your* **lév** *toward the love of* **ʾĔlohīm**” (*2 Thessalonians* 3:5).
 

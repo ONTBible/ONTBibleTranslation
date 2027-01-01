@@ -41,3 +41,5 @@ La etapa de antes: [[ʾÉl Pāʾřān]]. La de después: [[Ḥatsatson-Tamar|Ḥ
 ## Source
 
 5880 · עֵין מִשְׁפָּט
+
+Nature : lieu

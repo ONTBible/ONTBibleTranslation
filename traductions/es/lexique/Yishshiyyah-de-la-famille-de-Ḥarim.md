@@ -1,4 +1,4 @@
-# Yishshiyyāh de la familia de Ḥāřim
+# YishshiYYāh de la familia de Ḥāřim
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
 
 ## El segundo de Ḥāřim
 
-Yishshiyyāh sigue a [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] en la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Esta familia era pequeña en la primera vuelta de [[Bavel|Bāvèl]]: 320 hombres (*Esdras* 2:32). Y sin embargo ocho de los suyos se casaron con extranjeras, tantos como en la gran familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Mucho antes que él, un hombre del mismo nombre se había unido a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], cuando [[Dawid|Dāwid]] huía de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 12:1-7).
+YishshiYYāh sigue a [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] en la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Esta familia era pequeña en la primera vuelta de [[Bavel|Bāvèl]]: 320 hombres (*Esdras* 2:32). Y sin embargo ocho de los suyos se casaron con extranjeras, tantos como en la gran familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Mucho antes que él, un hombre del mismo nombre se había unido a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], cuando [[Dawid|Dāwid]] huía de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 12:1-7).
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, hijo de Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, hijo de Řəḥavyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, hijo de ʿUzzīʾél]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, hijo de YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, hijo de ŘəḥavYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, hijo de ʿUzzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · יִשִּׁיָּה
 
 Varias personas llevan este nombre; el número 3449 es el de todas ellas.
+
+Nature : personne

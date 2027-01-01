@@ -24,3 +24,5 @@ Qéřos（ʿケーロㇲ）の家族は、[[Bavel|Bāvèl]]（バーヴェㇽ゚
 ## Source
 
 7026 · קֵרֹס
+
+Nature : personne

@@ -1,6 +1,6 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 9. Empreinte de la section : `150dfd829ce28063`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**tardemah**` — intraduisible depuis le 20 septembre 2026 : ==la torpeur qui
   tombe== (תַּרְדֵּמָה). Non « sommeil profond », qui est un sommeil qu'on a, ni
@@ -75,22 +75,22 @@
   racine voisine, כלל, celle de *kol* : cette puce affirmait les deux, corrigé le
   23 décembre 2026 sur les dictionnaires.
 - `**kalil**` — intraduisible : ==ce qui est entier== (כָּלִיל), 15 emplois — le mot de l'**ʿolah** consumée en totalité. Sa famille est déclarée sous **kalah** ; il a sa puce pour ouvrir ==sa propre fiche==, comme **tov meʾod** le 12 septembre 2026 : sans elle, le mot ouvrait la fiche de **kalah**.
-- `**sar**` / `**sarim**` — intraduisible depuis le 17 décembre 2026, décision
+- `**sar**` (pluriel *sarim*, qui a sa fiche) — intraduisible depuis le 17 décembre 2026, décision
   de l'auteur : ==celui qui tient une charge sur d'autres== (שַׂר), 421 emplois.
   Le chef d'une troupe, d'une ville, d'une corvée — et, dans *Daniel* 10, la
   puissance qui préside à un peuple : *sar Paras*, *sar Yawan*, et
   [[Mikhaʾel]], « l'un des premiers **sarim** ». Non « prince », qui fait
   entendre une naissance là où l'hébreu dit ==une charge==. Premier emploi
   *Genèse* 12:15.
-- `**shed**` / `**shedim**` — intraduisible depuis le 17 décembre 2026,
+- `**shed**` (pluriel *shedim*, qui a sa fiche) — intraduisible depuis le 17 décembre 2026,
   décision de l'auteur (שֵׁד). ==Deux emplois seulement==, *Deutéronome* 32:17
   et *Psaumes* 106:37 : ceux à qui l'on sacrifie hors de **YHWH**. Non
   « démon », qui vient du *daimōn* grec et en importe la catégorie (§4.7).
-- `**tsiyyi**` / `**tsiyyim**` — intraduisible depuis le 17 décembre 2026,
+- `**tsiyyi**` (pluriel *tsiyyim*, qui a sa fiche) — intraduisible depuis le 17 décembre 2026,
   décision de l'auteur (צִיִּי), 6 emplois : ==ceux qui habitent les lieux
   arides==. *Ésaïe* 13:21 et 34:14, *Jérémie* 50:39 les mettent dans les ruines
   d'une ville jugée ; *Psaumes* 72:9 les fait plier le genou devant le roi.
-- `**saʿir**` / `**seʿirim**` — intraduisible depuis le 17 décembre 2026,
+- `**saʿir**` (pluriel *seʿirim*, qui a sa fiche) — intraduisible depuis le 17 décembre 2026,
   décision de l'auteur (שָׂעִיר) : ==le velu==. ==Le témoin sépare trois
   emplois== : l'homme velu (8163 a, *Genèse* 27), le bouc (8163 b,
   53 emplois), et ceux à qui Israël sacrifiait (8163 c, 4 emplois :

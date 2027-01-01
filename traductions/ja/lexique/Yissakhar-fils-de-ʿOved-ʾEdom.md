@@ -14,13 +14,13 @@
 
 ## 部族の名を持つ、一人の門番
 
-最初のYissākhāř（イィッサーッハーㇽ）は、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の部族の一つに名を与えました。この人は、その部族の人ではありません。聖所に仕える[[Lewi|Léwī]]（レ゚ーウィー）の人々とともに数えられています。[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の七番目の息子で、父と七人の兄弟と一緒に門を守ります（*歴代誌上* 26:5）。
+最初のYissākhāř（イィッサーッハーㇽ）は、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の部族の一つに名を与えました。この人は、その部族の人ではありません。聖所に仕える[[Lewi|Léwī]]（レ゚ーウィー）の人々とともに数えられています。[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）の七番目の息子で、父と七人の兄弟と一緒に門を守ります（*歴代誌上* 26:5）。
 
 ## あわせて読む
 
 家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（ʿアㇺミーエーㇽ゚）、[[Peʿulletay|Pəʿulləthay]]（ペ˘ʿウッレ゚˘サ゚ィ）。
 
 ## 同じ名の人
 
@@ -40,3 +40,5 @@
 — · יִשָּׂשכָר
 
 この名を持つ人は何人もいます。3485番は、その全員に共通の番号です。
+
+Nature : personne

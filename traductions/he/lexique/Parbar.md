@@ -29,3 +29,5 @@
 ## Source
 
 6503 · פַּרְבָּר
+
+Nature : lieu

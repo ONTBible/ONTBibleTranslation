@@ -28,7 +28,7 @@ Diese beiden Namen sind auch die von Handelsvölkern Arabiens. In einer anderen 
 
 Die Eltern: [[ʾAvraham|ʾAvřāhām]], der Vater, und [[Qeturah|Qətūřāh]], die Mutter.
 
-Die Brüder: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] und [[Shuaḥ|Shūaḥ]].
+Die Brüder: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] und [[Shuaḥ|Shūaḥ]].
 
 Die Kinder: [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] und [[Dedan-fils-de-Yoqshan|Dədān]].
 
@@ -41,3 +41,5 @@ Die Kinder: [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] und [[Dedan-fils-de-Yoqshan|D�
 ## Source
 
 3370 · יׇקְשָׁן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mattithyāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子
+# MattithYāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子
 
 ## 発音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mattithyāh* / מַתִּתְיָה)（マッティㇲ゚ヤー）は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
+(*MattithYāh* / מַתִּתְיָה)（マッティㇲ゚ヤー）は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 平たい菓子を焼く人
 
-父の[[Shallum-fils-de-Qoreʾ|Shallūm]]（シャッル゚ーㇺ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の門番の長です。Mattithyāh（マッティㇲ゚ヤー）は長子ですが、彼の仕事は門にはありません。彼に任されるのは、「*鉄板で焼く平たい菓子の仕事*」です（*歴代誌上* 9:31）。つまり聖所のそばには、粉と油の匂いのする、暖かい場所があるのです。
+父の[[Shallum-fils-de-Qoreʾ|Shallūm]]（シャッル゚ーㇺ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の門番の長です。MattithYāh（マッティㇲ゚ヤー）は長子ですが、彼の仕事は門にはありません。彼に任されるのは、「*鉄板で焼く平たい菓子の仕事*」です（*歴代誌上* 9:31）。つまり聖所のそばには、粉と油の匂いのする、暖かい場所があるのです。
 
 この節は、彼について*ʾĕmūnāh*（エ˘ムーナー）という語を使います。固いもの、寄りかかることのできるもののことです。彼がこの務めを与えられたのは、あてにできる人だったからです。
 
@@ -26,11 +26,11 @@
 
 ほかに5人がこの名を持っています。
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh（マッティㇲ゚ヤー）、くじで選ばれた人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh（マッティㇲ゚ヤー）、くじで選ばれた人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · מַתִּתְיָה
 
 この名を持つ人は何人もいます。4993番は、その全員に共通の番号です。
+
+Nature : personne

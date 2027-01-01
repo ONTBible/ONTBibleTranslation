@@ -33,17 +33,17 @@ La palabra lo permite, porque dice ante todo ==una misión==. Pero la ONT distin
 
 Los que vieron la primera casa no ven nada en la segunda (Ageo 2:3). Él les responde: «*grande será la* **kāvōd** *de esta casa, la última, más que la de la primera… y en este* **māqōm** *daré el* **shālōm**» (Ageo 2:9).
 
-Y dice a [[Zerubbavel|Zəřubbāvèl]], nieto del rey deportado: «*te tomaré, y te pondré como un sello*» (Ageo 2:23). El sello es la imagen con la que [[Yirmeyahu|Yiřməyāhū]] había rechazado al abuelo, el rey [[Yehoyakhin|Konyāhū]]: «*aunque fuera un sello en mi mano derecha, lo arrancaría*» (Jeremías 22:24). El texto no cita el oráculo de [[Yirmeyahu|Yiřməyāhū]]. ==La palabra es la misma.==
+Y dice a [[Zerubbavel|Zəřubbāvèl]], nieto del rey deportado: «*te tomaré, y te pondré como un sello*» (Ageo 2:23). El sello es la imagen con la que [[Yirmeyahu|YiřməYāhū]] había rechazado al abuelo, el rey [[Yehoyakhin|KonYāhū]]: «*aunque fuera un sello en mi mano derecha, lo arrancaría*» (Jeremías 22:24). El texto no cita el oráculo de [[Yirmeyahu|YiřməYāhū]]. ==La palabra es la misma.==
 
 ## El libro que lleva su nombre
 
-*Ḥaggay*, que la ONT coloca entre los **Nəvīʾīm**, con los Doce, ==antes de [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, que habla el mismo año. A los dos se los nombra juntos cuando la obra sale bien: ==los ancianos edificaban y prosperaban por la palabra de Ḥaggay y de [[Zekharyah-le-naviʾ|Zəkhařyāh]]== (Esdras 6:14).
+*Ḥaggay*, que la ONT coloca entre los **Nəvīʾīm**, con los Doce, ==antes de [[Zekharyah-le-naviʾ|ZəkhařYāh]]==, que habla el mismo año. A los dos se los nombra juntos cuando la obra sale bien: ==los ancianos edificaban y prosperaban por la palabra de Ḥaggay y de [[Zekharyah-le-naviʾ|ZəkhařYāh]]== (Esdras 6:14).
 
 La *ʾIggèřèth hā-ʿIvřīm* retoma su «*una vez más, sacudiré los* **shāmayim** *y* la **ʾèřèts**» (Hebreos 12:26; Ageo 2:6).
 
 ## Ver también
 
-Su compañero: [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Aquellos a quienes habla: [[Zerubbavel|Zəřubbāvèl]], y el **kohén gādōl**.
+Su compañero: [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Aquellos a quienes habla: [[Zerubbavel|Zəřubbāvèl]], y el **kohén gādōl**.
 
 El rey de su fecha: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
@@ -64,3 +64,5 @@ Aquel cuyo nombre es la palabra del enviado: [[Malʾākhī]].
 2292 a · חַגַּי
 
 El nombre aparece también en dos versículos arameos de Esdras (5:1 y 6:14).
+
+Nature : personne

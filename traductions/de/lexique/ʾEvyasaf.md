@@ -40,3 +40,5 @@ Die Kinder: [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] und [[Qoreʾ-fils-d-ʾEvyasaf
 ## Source
 
 43 · אֶבְיָסָף
+
+Nature : personne

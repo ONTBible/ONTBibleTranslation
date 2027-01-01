@@ -20,7 +20,7 @@ En Lustra, [[Shaʾul-de-Tarsos|Shāʾūl]] fija los ojos en un hombre lisiado de
 
 ### El rostro que no se podía mirar fijamente
 
-Los dos últimos usos miran hacia el [[Sinai|Sīnay]]. Los hijos de [[Yisraʾel|Yisřāʾél]], escribe [[Shaʾul-de-Tarsos|Shāʾūl]], «*no podían mirar fijamente el rostro de* [[Mosheh|Moshèh]] *a causa de la* **kāvōd** *de su rostro*» (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corintios* 3:7.
+Los dos últimos usos miran hacia el [[Sinai|Sīnay]]. Los hijos de [[Yisraʾel|YisřāʾÉl]], escribe [[Shaʾul-de-Tarsos|Shāʾūl]], «*no podían mirar fijamente el rostro de* [[Mosheh|Moshèh]] *a causa de la* **kāvōd** *de su rostro*» (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corintios* 3:7.
 
 El hebreo cuenta la escena de otra manera. [[Mosheh|Moshèh]] baja de la montaña «*y no sabía que la piel de su rostro irradiaba*» (*kī qāřan ʿōř pānāw* / כִּי קָרַן עוֹר פָּנָיו), *Éxodo* 34:29. [[ʾAharon|ʾAhăřon]] y todo el pueblo lo ven, «*y temieron acercarse a él*» (*wa-yīřəʾū mi-gèshèth ʾélāw* / וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו), versículo 30. El texto no dice que no pudieran mirar: dice que ==no se atrevían a avanzar==. [[Shaʾul-de-Tarsos|Shāʾūl]] dice otra cosa: una mirada que no resiste. No es el único que lo cuenta así: Filón, un judío de Alejandría del mismo siglo, escribe que los ojos no podían sostener el resplandor que brotaba de él como los rayos del sol. Y el hebreo guarda una señal que va en ese sentido: Moshèh acaba por ==ponerse un velo sobre el rostro== (*maswèh* / מַסְוֶה), *Éxodo* 34:33.
 

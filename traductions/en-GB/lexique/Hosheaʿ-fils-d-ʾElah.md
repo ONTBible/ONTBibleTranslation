@@ -15,13 +15,13 @@
 
 ## Between two great kingdoms
 
-Hōshéaʿ takes power by killing [[Peqaḥ|Pèqaḥ]] (*2 Kings* 15:30). He reigns nine years in [[Shomron|Shoməřōn]]. He does what is **řaʿ**, “*only not like the kings of [[Yisraʾel|Yisřāʾél]] who were before him*” (*2 Kings* 17:2). The book does not explain this difference.
+Hōshéaʿ takes power by killing [[Peqaḥ|Pèqaḥ]] (*2 Kings* 15:30). He reigns nine years in [[Shomron|Shoməřōn]]. He does what is **řaʿ**, “*only not like the kings of [[Yisraʾel|YisřāʾÉl]] who were before him*” (*2 Kings* 17:2). The book does not explain this difference.
 
 [[Shalmanʾeser|Shalmanʾèsèř]], **mèlèkh** of [[ʾAssur|ʾAshshūř]], marches against him. Hōshéaʿ submits and pays him tribute every year. Then he changes sides. He sends messengers to [[Soʾ|Sōʾ]], **mèlèkh** of [[Mitsrayim|Mitsřayim]], and stops paying. [[Shalmanʾeser|Shalmanʾèsèř]] finds out, arrests him and puts him in prison, in chains (*2 Kings* 17:4).
 
 ## The fall of Shoməřōn
 
-The army of [[ʾAssur|ʾAshshūř]] covers the whole country and surrounds the capital. The city holds out for three years. ==In the ninth year of Hōshéaʿ, it falls, and there will never again be a **mèlèkh** in [[Yisraʾel|Yisřāʾél]].==
+The army of [[ʾAssur|ʾAshshūř]] covers the whole country and surrounds the capital. The city holds out for three years. ==In the ninth year of Hōshéaʿ, it falls, and there will never again be a **mèlèkh** in [[Yisraʾel|YisřāʾÉl]].==
 
 The inhabitants are taken away to [[Ḥalaḥ|Ḥălaḥ]], on the [[Ḥavor|Ḥāvōř]], the river of [[Gozan|Gōzān]], and to the towns of [[Madai|Māday]] (*2 Kings* 17:6). *2 Kings* 18:9-11 repeats these dates, seen from [[Yerushalayim|Yəřūshālayim]]. The text does not say what becomes of Hōshéaʿ after his imprisonment.
 
@@ -33,9 +33,9 @@ House: [[ʾElah-pere-de-Hosheaʿ|ʾÉlāh]], the father.
 
 Three other people bear it.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, leader of the people under Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, leader of the people under NəḥèmYāh]]
 - [[Hosheaʿ|Hōshéaʿ, son of Bəʾéřī]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, son of ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, son of ʿĂzazYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Three other people bear it.
 — · הוֹשֵׁעַ
 
 Several people bear this name; the number 1954 belongs to all of them.
+
+Nature : personne

@@ -12,11 +12,11 @@
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) significa «**ʾÉl** ha socorrido». **ʾÉl** es un nombre de Dios.
 
-## Entre dos Malkiyyāh
+## Entre dos MalkiYYāh
 
-ʾÈlʿāzāř es un hombre del pueblo, de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Se casó con una extranjera. En la lista, es el quinto de los siete hombres de su familia. Justo después de él viene un [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]], y dos puestos más arriba [[Malkiyyah-premier-du-nom-chez-Parʿosh|otro]] (*Esdras* 10:25).
+ʾÈlʿāzāř es un hombre del pueblo, de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Se casó con una extranjera. En la lista, es el quinto de los siete hombres de su familia. Justo después de él viene un [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh]], y dos puestos más arriba [[Malkiyyah-premier-du-nom-chez-Parʿosh|otro]] (*Esdras* 10:25).
 
-El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] conocido era un hijo de [[ʾAharon|ʾAhăřon]], y un **kohén**. Este no lo es: su familia figura bajo «[[Yisraʾel|Yisřāʾél]]», el resto del pueblo.
+El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] conocido era un hijo de [[ʾAharon|ʾAhăřon]], y un **kohén**. Este no lo es: su familia figura bajo «[[Yisraʾel|YisřāʾÉl]]», el resto del pueblo.
 
 ## El mismo nombre
 
@@ -43,3 +43,5 @@ Otras nueve personas lo llevan.
 — · אֶלְעָזָר
 
 Varias personas llevan este nombre; el número 499 es el de todas ellas.
+
+Nature : personne

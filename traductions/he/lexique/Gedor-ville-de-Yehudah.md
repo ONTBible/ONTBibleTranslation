@@ -37,3 +37,5 @@
 ## Source
 
 1446 · גְּדוֹר
+
+Nature : lieu

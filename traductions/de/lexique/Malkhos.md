@@ -27,3 +27,5 @@ Vier Bücher erzählen von diesem Schwerthieb, und nur *Johannes* nennt die beid
 G3124 · Μάλχος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Μάλχος.
+
+Nature : personne

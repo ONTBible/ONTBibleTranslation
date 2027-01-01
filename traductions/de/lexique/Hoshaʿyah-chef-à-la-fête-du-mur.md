@@ -1,4 +1,4 @@
-# Hōshaʿyāh, Oberhaupt beim Fest der Mauer
+# HōshaʿYāh, Oberhaupt beim Fest der Mauer
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) bedeutet „Yāh hat gerettet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) bedeutet „Yāh hat gerettet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Hinter dem ersten Chor
 
-Die Mauer von [[Yerushalayim|Yəřūshālayim]] ist ausgebessert, und das wird gefeiert. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lässt alle oben auf die Mauer steigen. Er bildet zwei große Chöre, die in verschiedene Richtungen losgehen. Die Sänger des ersten gehen auf das Misttor zu. Hōshaʿyāh geht gleich hinter ihnen, mit „*der Hälfte der **sāřīm** von [[Yehudah|Yəhūdāh]]*“, den Oberen des Landes (*Nehemia* 12:32). ==Im anderen Zug hat [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] selbst diesen Platz== (*Nehemia* 12:38).
+Die Mauer von [[Yerushalayim|Yəřūshālayim]] ist ausgebessert, und das wird gefeiert. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lässt alle oben auf die Mauer steigen. Er bildet zwei große Chöre, die in verschiedene Richtungen losgehen. Die Sänger des ersten gehen auf das Misttor zu. HōshaʿYāh geht gleich hinter ihnen, mit „*der Hälfte der **sāřīm** von [[Yehudah|Yəhūdāh]]*“, den Oberen des Landes (*Nehemia* 12:32). ==Im anderen Zug hat [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] selbst diesen Platz== (*Nehemia* 12:38).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh, Vater von Yəzanyāh]]
+- [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh, Vater von YəzanYāh]]
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · הוֹשַׁעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1955 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂzařyāh, Sohn von Yəhōshāfāt, als Erster genannt
+# ʿĂzařYāh, Sohn von Yəhōshāfāt, als Erster genannt
 
 ## Aussprache
 
@@ -10,34 +10,34 @@
 
 ## Der **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) bedeutet „**YHWH** hat geholfen“.
+(*ʿĂzařYāh* / עֲזַרְיָה) bedeutet „**YHWH** hat geholfen“.
 
 ## Geschenke und Städte
 
-Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] hat sieben Söhne. Der Erstgeborene, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], bekommt das Königreich. Die sechs anderen bekommen Silber, Gold, kostbare Dinge und befestigte Städte in [[Yehudah|Yəhūdāh]]. ʿĂzařyāh wird als Erster der sechs genannt (*2. Chronik* 21:2-3).
+Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] hat sieben Söhne. Der Erstgeborene, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], bekommt das Königreich. Die sechs anderen bekommen Silber, Gold, kostbare Dinge und befestigte Städte in [[Yehudah|Yəhūdāh]]. ʿĂzařYāh wird als Erster der sechs genannt (*2. Chronik* 21:2-3).
 
-Ihr Vater stirbt. ==Sobald [[Yoram-fils-de-Yehoshafat|Yəhōřām]] fest im Amt ist, tötet er alle seine Brüder mit dem Schwert== (*2. Chronik* 21:4). Der Text sagt nicht, warum. Weitere Einzelheiten über den Tod von ʿĂzařyāh gibt es nicht.
+Ihr Vater stirbt. ==Sobald [[Yoram-fils-de-Yehoshafat|Yəhōřām]] fest im Amt ist, tötet er alle seine Brüder mit dem Schwert== (*2. Chronik* 21:4). Der Text sagt nicht, warum. Weitere Einzelheiten über den Tod von ʿĂzařYāh gibt es nicht.
 
 ## Siehe auch
 
 Das Haus: [[Yehoshafat|Yəhōshāfāt]], der Vater.
 
-Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]], [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]] und [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]], [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]] und [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, Gefährte von Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, Sohn von ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, Sohn von ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, Sohn von Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, Sohn von Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, Sohn von Yəhōshāfāt, als Vierter genannt]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, Sohn von Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, der neben seinem Haus baut]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, der die tōřāh erklärt]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, der mit Zəřubbāvèl zurückkehrt]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, Gefährte von DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, Sohn von ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, Sohn von ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, Sohn von Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, Sohn von Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, Sohn von Yəhōshāfāt, als Vierter genannt]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, Sohn von ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, der neben seinem Haus baut]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, der die tōřāh erklärt]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, der mit Zəřubbāvèl zurückkehrt]]
 
 ## Woher wir das wissen
 
@@ -50,3 +50,5 @@ Zehn weitere Personen tragen ihn.
 — · עֲזַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5838 gehört ihnen allen.
+
+Nature : personne

@@ -13,7 +13,7 @@ Un homme saisit vite de quoi il s'agit : il est (*sunetos* / συνετός). Le
 
 [[Sergios-Paulos|Sergios Paulos]], le gouverneur de [[Kupros]], est « *un homme* sunetō » (*Actes* 13:7). Il fait venir [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] et veut entendre le **dāvāř** d'**ʾĔlohīm**. Le mot est ici un éloge.
 
-Dans les trois autres emplois, ces gens-là passent à côté. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à son père : « *tu as caché cela à des sages et à des* sunetōn, *et tu l'as dévoilé à de tout-petits* » (*Matthieu* 11:25). *Luc* 10:21 rapporte la même parole. Et [[Shaʾul-de-Tarsos|Shāʾūl]] cite une annonce de [[Yeshaʿyahu|Yəshaʿyāhū]] contre l'intelligence des *sunetoi* (*1 Corinthiens* 1:19).
+Dans les trois autres emplois, ces gens-là passent à côté. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à son père : « *tu as caché cela à des sages et à des* sunetōn, *et tu l'as dévoilé à de tout-petits* » (*Matthieu* 11:25). *Luc* 10:21 rapporte la même parole. Et [[Shaʾul-de-Tarsos|Shāʾūl]] cite une annonce de [[Yeshaʿyahu|YəshaʿYāhū]] contre l'intelligence des *sunetoi* (*1 Corinthiens* 1:19).
 
 ## D'où nous le savons
 

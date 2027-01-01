@@ -15,7 +15,7 @@
 
 „*Loukas grüßt euch, der Arzt, der Geliebte*“ (*Kolosser* 4:14). Nur dieser Vers nennt seinen Beruf. Ein Arzt an der Seite eines Mannes im Gefängnis, das bedeutet etwas. Der Text sagt aber nicht, dass er [[Shaʾul-de-Tarsos|Shāʾūl]] behandelte.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] hat eben die einzigen seiner Gefährten genannt, die aus [[Yisraʾel|Yisřāʾél]] stammen, und Loukas ist nicht dabei. Deshalb denkt man oft, dass er aus einem anderen Volk kam.
+[[Shaʾul-de-Tarsos|Shāʾūl]] hat eben die einzigen seiner Gefährten genannt, die aus [[Yisraʾel|YisřāʾÉl]] stammen, und Loukas ist nicht dabei. Deshalb denkt man oft, dass er aus einem anderen Volk kam.
 
 ## Der Letzte, der bleibt
 
@@ -37,3 +37,5 @@ Seit sehr langer Zeit schreibt man Loukas zwei Bücher zu: das, das *Lukas* hei�
 G3065 · Λουκᾶς
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λουκᾶς.
+
+Nature : personne

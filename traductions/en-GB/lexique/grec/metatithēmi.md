@@ -8,7 +8,7 @@
 
 ## What the word says
 
-Some dead men leave one country for another. The fathers of [[Yisraʾel|Yisřāʾél]] died in [[Mitsrayim|Mitsřayim]]; “*they were* metetethēsan *to* [[Shekhem|Shəkhèm]] *and laid in the tomb*” bought by [[ʾAvraham|ʾAvřāhām]] (*Acts of the Apostles* 7:16). *Tithēmi* is “to put”. With (*metatithēmi* / μετατίθημι), you put somewhere else.
+Some dead men leave one country for another. The fathers of [[Yisraʾel|YisřāʾÉl]] died in [[Mitsrayim|Mitsřayim]]; “*they were* metetethēsan *to* [[Shekhem|Shəkhèm]] *and laid in the tomb*” bought by [[ʾAvraham|ʾAvřāhām]] (*Acts of the Apostles* 7:16). *Tithēmi* is “to put”. With (*metatithēmi* / μετατίθημι), you put somewhere else.
 
 The same verb is used for [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], who “metetethē *so as not to see death*” (*Hebrews* 11:5). The sentence takes up the Greek of *Genesis* 5:24. There the Hebrew says that **ʾĔlohīm** “took” him (*lāqaḥ* / לָקַח).
 

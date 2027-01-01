@@ -24,7 +24,7 @@ La palabra tira también hacia otro lado: lo inédito, a veces lo extraño. En [
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la pone casi siempre en el mismo lugar: 34 de los 36 usos comparados traducen (*ḥādāsh* / חָדָשׁ | *kainos* / καινός), «nuevo».
 
-[[Yirmeyahu|Yiřməyāhū]] anunciaba una *bəřīth ḥădāshāh* (*Jeremías* 31:31). Son las palabras que se oyen detrás de la copa: «*Esta copa es la* kainē **bəřīth** *en mi sangre*» (*1 Corintios* 11:25).
+[[Yirmeyahu|YiřməYāhū]] anunciaba una *bəřīth ḥădāshāh* (*Jeremías* 31:31). Son las palabras que se oyen detrás de la copa: «*Esta copa es la* kainē **bəřīth** *en mi sangre*» (*1 Corintios* 11:25).
 
 ## Cómo lo sabemos
 

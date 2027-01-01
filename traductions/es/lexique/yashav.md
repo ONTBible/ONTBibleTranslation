@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Unos viejos están sentados en la plaza, con el bastón en la mano. Alrededor juegan unos niños. Así imagina [[Zekharyah-le-naviʾ|Zəkhařyāh]] a [[Yerushalayim|Yəřūshālayim]] en paz: «*ancianos y ancianas se sentarán todavía en sus plazas*» (Zacarías 8:4).
+Unos viejos están sentados en la plaza, con el bastón en la mano. Alrededor juegan unos niños. Así imagina [[Zekharyah-le-naviʾ|ZəkhařYāh]] a [[Yerushalayim|Yəřūshālayim]] en paz: «*ancianos y ancianas se sentarán todavía en sus plazas*» (Zacarías 8:4).
 
 El verbo es *yāshav* (יָשַׁב). Significa ==sentarse==, y significa también ==quedarse, vivir en un sitio==.
 

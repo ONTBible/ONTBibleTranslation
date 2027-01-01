@@ -10,9 +10,9 @@
 
 Carrying a load for nothing, having a dream that tells you nothing: to such things Greek adds (*matēn* / μάτην), “in vain, without result”. It also says it of what is done for no reason, or of what is claimed falsely. *Mataios*, “vain”, belongs to the same family.
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*shāwʾ* / שָׁוְא | *matēn* / μάτην), what is empty, what is false: 6 of the 18 cases compared. So **YHWH** says in [[Yirmeyahu|Yiřməyāhū]]: “*In vain I struck your sons, they did not take the lesson*” (*Jeremiah* 2:30).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly for (*shāwʾ* / שָׁוְא | *matēn* / μάτην), what is empty, what is false: 6 of the 18 cases compared. So **YHWH** says in [[Yirmeyahu|YiřməYāhū]]: “*In vain I struck your sons, they did not take the lesson*” (*Jeremiah* 2:30).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “Matēn *they revere me, teaching as teachings the commandments of men*” (*Mark* 7:7; *Matthew* 15:9). The quotation follows the Greek. The Hebrew we read has no word for “in vain”: it says that their **yiřʾāh** towards **YHWH** is “*a commandment of men, learned*” (*Isaiah* 29:13).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “Matēn *they revere me, teaching as teachings the commandments of men*” (*Mark* 7:7; *Matthew* 15:9). The quotation follows the Greek. The Hebrew we read has no word for “in vain”: it says that their **yiřʾāh** towards **YHWH** is “*a commandment of men, learned*” (*Isaiah* 29:13).
 
 ## How we know this
 

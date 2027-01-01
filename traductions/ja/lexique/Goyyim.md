@@ -37,3 +37,5 @@
 ## Source
 
 1471 b · גּוֹיִם
+
+Nature : peuple · lieu

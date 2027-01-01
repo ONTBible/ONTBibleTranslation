@@ -1,4 +1,4 @@
-# Mattithyāh de la familia de Nəvō
+# MattithYāh de la familia de Nəvō
 
 ## Pronunciación
 
@@ -10,21 +10,21 @@
 
 ## El **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Otro está de pie cerca de ʿÈzřāʾ
 
-El día en que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la Tōřāh al pueblo, de pie sobre un estrado de madera, un [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] está a su derecha (*Nehemías* 8:4). Se ignora si es el mismo hombre. El de esta ficha viene de [[Nevo|Nəvō]]. Es el segundo de los siete hombres de ese lugar que se casaron con extranjeras, después de [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Esdras* 10:43).
+El día en que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la Tōřāh al pueblo, de pie sobre un estrado de madera, un [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh]] está a su derecha (*Nehemías* 8:4). Se ignora si es el mismo hombre. El de esta ficha viene de [[Nevo|Nəvō]]. Es el segundo de los siete hombres de ese lugar que se casaron con extranjeras, después de [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl]] (*Esdras* 10:43).
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, elegido por la suerte]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, de pie a la derecha de ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, hijo de Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, hijo de Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, hijo de ʿĀmōs]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, elegido por la suerte]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, hijo de Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, hijo de Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, hijo de ʿĀmōs]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras cinco personas lo llevan.
 — · מַתִּתְיָה
 
 Varias personas llevan este nombre; el número 4993 es el de todas ellas.
+
+Nature : personne

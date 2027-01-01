@@ -1,4 +1,4 @@
-# Miqnéyāhū
+# MiqnéYāhū
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Miqnéyāhū* / מִקְנֵיָהוּ) bedeutet „Besitz von Yāhū“, das, was ihm gehört. Yāhū ist eine Kurzform von **YHWH**. Niemand sonst trägt diesen Namen in der Bibel.
+(*MiqnéYāhū* / מִקְנֵיָהוּ) bedeutet „Besitz von Yāhū“, das, was ihm gehört. Yāhū ist eine Kurzform von **YHWH**. Niemand sonst trägt diesen Namen in der Bibel.
 
 ## Eine Leier zwischen zwei Nachbarn
 
-Miqnéyāhū kommt zweimal vor, drei Verse voneinander entfernt, und immer zwischen denselben beiden Männern: [[ʾElifelehu|ʾĔlīfəléhū]] vor ihm, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] nach ihm. Beim ersten Mal wählt man die Musiker für die Lade von **YHWH** aus (*1. Chronik* 15:18). Beim zweiten Mal gibt man ihnen ein Instrument, und er hat eine Leier (*1. Chronik* 15:21). Als die Lade angekommen ist, werden andere bestimmt, um dort zu bleiben. Er wird nicht mehr genannt.
+MiqnéYāhū kommt zweimal vor, drei Verse voneinander entfernt, und immer zwischen denselben beiden Männern: [[ʾElifelehu|ʾĔlīfəléhū]] vor ihm, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] nach ihm. Beim ersten Mal wählt man die Musiker für die Lade von **YHWH** aus (*1. Chronik* 15:18). Beim zweiten Mal gibt man ihnen ein Instrument, und er hat eine Leier (*1. Chronik* 15:21). Als die Lade angekommen ist, werden andere bestimmt, um dort zu bleiben. Er wird nicht mehr genannt.
 
 ## Woher wir das wissen
 
@@ -24,3 +24,5 @@ Miqnéyāhū kommt zweimal vor, drei Verse voneinander entfernt, und immer zwisc
 ## Source
 
 4737 · מִקְנֵיָהוּ
+
+Nature : personne

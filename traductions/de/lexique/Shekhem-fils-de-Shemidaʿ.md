@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · שֶׁכֶם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7928 gehört ihnen allen.
+
+Nature : personne

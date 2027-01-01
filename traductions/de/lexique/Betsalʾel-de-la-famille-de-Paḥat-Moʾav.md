@@ -1,4 +1,4 @@
-# Bətsalʾél aus der Familie von Paḥath Mōʾāv
+# BətsalʾÉl aus der Familie von Paḥath Mōʾāv
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Bətsalʾél* / בְּצַלְאֵל) bedeutet „im Schatten von **ʾÉl**“, das heißt unter dem Schutz Gottes.
+(*BətsalʾÉl* / בְּצַלְאֵל) bedeutet „im Schatten von **ʾÉl**“, das heißt unter dem Schutz Gottes.
 
 ## Der Name des Handwerkers aus der Wüste
 
-Nur ein einziger anderer Mann heißt so in der Bibel. Es ist [[Betsalʾel|der Handwerker]], der das Gold, das Silber, die Bronze, den Stein und das Holz für das Heiligtum in der Wüste bearbeitet, zur Zeit von [[Mosheh|Moshèh]] (*Exodus* 31:2-5). Der zweite Bətsalʾél lebt nach der Rückkehr aus [[Bavel|Bāvèl]]. Er ist aus der Familie von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Man kennt seinen Namen, weil er eine fremde Frau geheiratet hat (*Esra* 10:30). Man weiß nicht, was sein Beruf war.
+Nur ein einziger anderer Mann heißt so in der Bibel. Es ist [[Betsalʾel|der Handwerker]], der das Gold, das Silber, die Bronze, den Stein und das Holz für das Heiligtum in der Wüste bearbeitet, zur Zeit von [[Mosheh|Moshèh]] (*Exodus* 31:2-5). Der zweite BətsalʾÉl lebt nach der Rückkehr aus [[Bavel|Bāvèl]]. Er ist aus der Familie von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Man kennt seinen Namen, weil er eine fremde Frau geheiratet hat (*Esra* 10:30). Man weiß nicht, was sein Beruf war.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Betsalʾel|Bətsalʾél, Sohn von ʾŪřī]]
+- [[Betsalʾel|BətsalʾÉl, Sohn von ʾŪřī]]
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · בְּצַלְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 1212 gehört ihnen allen.
+
+Nature : personne

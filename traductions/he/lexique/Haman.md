@@ -46,3 +46,5 @@
 ## Source
 
 2001 · הָמָן
+
+Nature : personne

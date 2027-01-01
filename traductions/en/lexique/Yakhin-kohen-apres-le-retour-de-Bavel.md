@@ -13,7 +13,7 @@
 
 ## A kohén of Yəřūshālayim
 
-A **kohén** serves in the sanctuary, between the people and God. Among the first **kohănīm** settled in [[Yerushalayim|Yəřūshālayim]], three names open the list: [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]] and Yākhīn (*1 Chronicles* 9:10 and *Nehemiah* 11:10).
+A **kohén** serves in the sanctuary, between the people and God. Among the first **kohănīm** settled in [[Yerushalayim|Yəřūshālayim]], three names open the list: [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]], [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]] and Yākhīn (*1 Chronicles* 9:10 and *Nehemiah* 11:10).
 
 In the time of [[Dawid|Dāwid]], [[Yakhin-kohen-du-vingt-et-unieme-tour|a group of kohănīm]] already had this name (*1 Chronicles* 24:17). So Yākhīn is perhaps a man here, perhaps a whole family called after its ancestor.
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · יָכִין
 
 Several people bear this name; the number 3199 belongs to all of them.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-«*¿Entiendes lo que lees?*» (*Hechos de los Apóstoles* 8:30). [[Filippos-un-des-Sept|Filippos]] ha corrido hasta el carro, ha oído al hombre leer a [[Yeshaʿyahu|Yəshaʿyāhū]], y le hace su pregunta. En griego se abre con (*ara* / ἆρα), una palabrita que solo tiene un trabajo: ==avisar que se pregunta==. Es más o menos lo que hace nuestro signo «¿».
+«*¿Entiendes lo que lees?*» (*Hechos de los Apóstoles* 8:30). [[Filippos-un-des-Sept|Filippos]] ha corrido hasta el carro, ha oído al hombre leer a [[Yeshaʿyahu|YəshaʿYāhū]], y le hace su pregunta. En griego se abre con (*ara* / ἆρα), una palabrita que solo tiene un trabajo: ==avisar que se pregunta==. Es más o menos lo que hace nuestro signo «¿».
 
 Por escrito, solo el acento lo separa de ἄρα, «por lo tanto». Y es raro: tres usos.
 

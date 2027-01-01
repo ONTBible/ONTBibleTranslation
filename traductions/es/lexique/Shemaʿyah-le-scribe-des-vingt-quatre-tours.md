@@ -1,4 +1,4 @@
-# Shəmaʿyāh, el escriba de los veinticuatro turnos
+# ShəmaʿYāh, el escriba de los veinticuatro turnos
 
 ## Pronunciación
 
@@ -11,42 +11,42 @@
 
 ## El **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## El que sostiene la pluma
 
-Los **kohănīm**, los que sirven en el altar, han llegado a ser demasiado numerosos para trabajar todos juntos. Se los reparte en veinticuatro grupos, y la suerte decide su orden. Shəmaʿyāh, hijo de [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], va escribiendo los nombres (*1 Crónicas* 24:6). Es escriba, y hombre de [[Lewi|Léwī]].
+Los **kohănīm**, los que sirven en el altar, han llegado a ser demasiado numerosos para trabajar todos juntos. Se los reparte en veinticuatro grupos, y la suerte decide su orden. ShəmaʿYāh, hijo de [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl]], va escribiendo los nombres (*1 Crónicas* 24:6). Es escriba, y hombre de [[Lewi|Léwī]].
 
 No trabaja solo en un rincón. El **mèlèkh** (el rey) [[Dawid|Dāwid]] está allí, con los jefes, con [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. Todos ven lo que escribe.
 
 ## Ver también
 
-Su casa: [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], su padre.
+Su casa: [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otras 20 personas lo llevan.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh de la familia de ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh de la segunda familia de Ḥāřim]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh, jefe de los hijos de ʾĔlītsāfān]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh, descendiente de Yədūthūn]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, enviado a ʾIddō]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh, hijo de Dəlāyāh]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, hijo de Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, hijo de Mattanyāh]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh, hijo de Yōʾél]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, hijo de ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, hijo de Ḥashshūv]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh, guardián de la puerta de Oriente]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén de la familia de Ḥāřim]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh, kohén que volvió de Bāvèl]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, el Nèḥĕlāmī]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, músico en la fiesta de la muralla]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ en tiempos de Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, presente en la fiesta de la muralla]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, padre de Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, padre de Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh de la familia de ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh de la segunda familia de Ḥāřim]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh, jefe de los hijos de ʾĔlītsāfān]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh, descendiente de Yədūthūn]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, enviado a ʾIddō]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh, hijo de DəlāYāh]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, hijo de Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, hijo de MattanYāh]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh, hijo de YōʾÉl]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, hijo de ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, hijo de Ḥashshūv]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh, guardián de la puerta de Oriente]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén de la familia de Ḥāřim]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh, kohén que volvió de Bāvèl]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, el Nèḥĕlāmī]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, músico en la fiesta de la muralla]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ en tiempos de Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, presente en la fiesta de la muralla]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, padre de Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, padre de Ḥattūsh]]
 
 ## Cómo lo sabemos
 
@@ -60,3 +60,5 @@ Otras 20 personas lo llevan.
 — · שְׁמַעְיָה
 
 Varias personas llevan este nombre; el número 8098 es el de todas ellas.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 [[Yehoʿaddah|Yəhōʿaddāh]] has three sons: [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] and Zimřī. It is through the last one that the family of [[Shaʾul-fils-de-Qish|Shāʾūl]] continues in the list, with his son [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Chronicles* 8:36 and 9:42).
 
-A more famous Zimřī took the throne of [[Yisraʾel|Yisřāʾél]] by force. [[Zimri-melekh-pendant-sept-jours|That king]] reigned only seven days (*1 Kings* 16:15). He is not from this family.
+A more famous Zimřī took the throne of [[Yisraʾel|YisřāʾÉl]] by force. [[Zimri-melekh-pendant-sept-jours|That king]] reigned only seven days (*1 Kings* 16:15). He is not from this family.
 
 ## See also
 
@@ -44,3 +44,5 @@ Two other people bear it.
 — · זִמְרִי
 
 Several people bear this name; the number 2174 belongs to all of them.
+
+Nature : personne

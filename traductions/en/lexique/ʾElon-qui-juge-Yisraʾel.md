@@ -1,4 +1,4 @@
-# ʾÉlōn, who judges Yisřāʾél
+# ʾÉlōn, who judges YisřāʾÉl
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## Ten years without a story
 
-ʾÉlōn is of the tribe of [[Zevulun|Zəvūlun]]. He comes after [[ʾIvtsan|ʾIvtsān]] and judges [[Yisraʾel|Yisřāʾél]] for ten years (*Judges* 12:11). The book tells nothing of those years: no war, no family, no words.
+ʾÉlōn is of the tribe of [[Zevulun|Zəvūlun]]. He comes after [[ʾIvtsan|ʾIvtsān]] and judges [[Yisraʾel|YisřāʾÉl]] for ten years (*Judges* 12:11). The book tells nothing of those years: no war, no family, no words.
 
 He is buried at [[ʾAyyalon|ʾAyyālōn]], in the land of [[Zevulun|Zəvūlun]] (*Judges* 12:12). In Hebrew, his name and that of this place can be written with the same letters. The ancestor [[Zevulun|Zəvūlun]] already had a son called ʾÉlōn (*Genesis* 46:14): the name stayed in the tribe.
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · אֵלוֹן
 
 Several people bear this name; the number 356 belongs to all of them.
+
+Nature : personne

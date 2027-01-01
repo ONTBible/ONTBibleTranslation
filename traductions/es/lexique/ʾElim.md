@@ -13,7 +13,7 @@
 
 ## Doce fuentes
 
-[[Yisraʾel|Yisřāʾél]] acaba de cruzar el mar. Camina tres días por el desierto de [[Shur|Shūř]] sin encontrar agua (*Éxodo* 15:22). En [[Marah|Māřāh]] la hay, pero es amarga.
+[[Yisraʾel|YisřāʾÉl]] acaba de cruzar el mar. Camina tres días por el desierto de [[Shur|Shūř]] sin encontrar agua (*Éxodo* 15:22). En [[Marah|Māřāh]] la hay, pero es amarga.
 
 La etapa siguiente es ʾÉlim. «*Había allí doce fuentes de agua y setenta palmeras, y acamparon allí, junto al agua*» (*Éxodo* 15:27). ==El texto no cuenta nada más: ni queja, ni cólera.== Se bebe, y se descansa.
 
@@ -36,3 +36,5 @@ La etapa anterior: [[Marah|Māřāh]]. El desierto que acaban de cruzar: [[Shur|
 ## Source
 
 362 · אֵילִם
+
+Nature : lieu

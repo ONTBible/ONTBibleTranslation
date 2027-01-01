@@ -14,7 +14,7 @@
 
 ## Killed with four others
 
-Řèqèm is named second of the five **məlākhīm**, the kings, whom [[Yisraʾel|Yisřāʾél]] kills in [[Midyan|Midyān]] (*Numbers* 31:8). The army had not set out alone. [[Pinḥas|Pīnəḥās]], the son of the **kohén**, marched with it and carried the trumpets (*Numbers* 31:6).
+Řèqèm is named second of the five **məlākhīm**, the kings, whom [[Yisraʾel|YisřāʾÉl]] kills in [[Midyan|Midyān]] (*Numbers* 31:8). The army had not set out alone. [[Pinḥas|Pīnəḥās]], the son of the **kohén**, marched with it and carried the trumpets (*Numbers* 31:6).
 
 After their death, their towns and their camps are burned. The land where these chiefs lived passes to the tribe of [[Reʾuven|Řəʾūvén]] (*Joshua* 13:21).
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · רֶקֶם
 
 Several people bear this name; the number 7552 belongs to all of them.
+
+Nature : personne

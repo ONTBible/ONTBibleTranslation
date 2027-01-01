@@ -20,7 +20,7 @@
 
 同一个动词也说等候。==东西还没到，人已经准备好接它了。== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）要门徒点着灯，“*好像* prosdekhomenois *自己主人的人*”，他一敲门，马上就给他开（*路加福音* 12:36）。
 
-在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），[[Shimʿon-qui-attend-au-Temple|Shimʿōn]]（席姆俄¯恩）是个“**tsaddīq**（察德迪¯刻），*又虔诚*，prosdekhomenos [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*得安慰*”的人（*路加福音* 2:25）。[[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]] 等候 **ʾĔlohīm**（艾˘罗熙¯姆）的国度（*马可福音* 15:43）。
+在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），[[Shimʿon-qui-attend-au-Temple|Shimʿōn]]（席姆俄¯恩）是个“**tsaddīq**（察德迪¯刻），*又虔诚*，prosdekhomenos [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*得安慰*”的人（*路加福音* 2:25）。[[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]] 等候 **ʾĔlohīm**（艾˘罗熙¯姆）的国度（*马可福音* 15:43）。
 
 等候的，不总是好事。有四十多个人要杀 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）。他的外甥去告诉千夫长：那些人都准备好了，“prosdekhomenoi *你答应的话*”（*使徒行传* 23:21）。
 

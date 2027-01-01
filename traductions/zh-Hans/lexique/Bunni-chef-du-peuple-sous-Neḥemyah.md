@@ -1,4 +1,4 @@
-# Bunnī（布恩尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# Bunnī（布恩尼¯），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -22,7 +22,7 @@
 另有两个人也叫这个名字。
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī（布恩尼¯），站在台阶上的 Léwī（莱威¯）]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī（布¯恩尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的父亲]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī（布¯恩尼¯），ḤăshavYāh（海˘沙弗雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · בֻּנִּי
 
 叫这个名字的不止一个人；编号 1138 是他们共用的。
+
+Nature : personne

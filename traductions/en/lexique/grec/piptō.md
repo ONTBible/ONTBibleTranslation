@@ -22,15 +22,15 @@ English can say “to throw oneself at someone's feet” or “to bow down”. G
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses *piptō* mostly for (*nāfal* / נָפַל | *piptō* / πίπτω), “to fall”: in 183 of the 207 uses compared. Hebrew, too, says it of a fall, of death in battle, and of the lot that falls to someone.
 
-When they draw lots for the one who will take the place left empty among the Twelve, “*the lot* epesen *on* [[Mattityah-choisi-par-le-sort|Mattithyāh]]” (*Acts of the Apostles* 1:26).
+When they draw lots for the one who will take the place left empty among the Twelve, “*the lot* epesen *on* [[Mattityah-choisi-par-le-sort|MattithYāh]]” (*Acts of the Apostles* 1:26).
 
-A city falls too. [[Yeshaʿyahu|Yəshaʿyāhū]] hears someone cry: “*She has fallen, she has fallen,* [[Bavel|Bāvèl]]” (*Isaiah* 21:9), and the Hebrew repeats *nāfəlāh*. *Revelation* takes up the cry, twice as well: “Epesen, epesen [[Bavel|Bāvèl]] *the great*” (*Revelation* 18:2).
+A city falls too. [[Yeshaʿyahu|YəshaʿYāhū]] hears someone cry: “*She has fallen, she has fallen,* [[Bavel|Bāvèl]]” (*Isaiah* 21:9), and the Hebrew repeats *nāfəlāh*. *Revelation* takes up the cry, twice as well: “Epesen, epesen [[Bavel|Bāvèl]] *the great*” (*Revelation* 18:2).
 
 ### The opposite of standing
 
 “*Let the one who thinks he is standing take care not to* pesē” (*1 Corinthians* 10:12). [[Shaʾul-de-Tarsos|Shāʾūl]] has just recalled the dead of the wilderness, “*twenty-three thousand*” in one day (*1 Corinthians* 10:8).
 
-Yet he distinguishes stumbling from falling. A part of [[Yisraʾel|Yisřāʾél]] has hardened, and he asks: “*did they stumble so that they would* pesōsin*? Let that not be!*” (*Romans* 11:11).
+Yet he distinguishes stumbling from falling. A part of [[Yisraʾel|YisřāʾÉl]] has hardened, and he asks: “*did they stumble so that they would* pesōsin*? Let that not be!*” (*Romans* 11:11).
 
 And he writes of only one thing that it “*never* piptei”: love (*1 Corinthians* 13:8).
 

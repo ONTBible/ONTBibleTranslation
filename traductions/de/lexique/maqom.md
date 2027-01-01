@@ -39,7 +39,7 @@ Lange nach der hebräischen Bibel machten die Rabbinen aus dem Wort einen Titel 
 
 In der Bibel selbst heißt er nie so. Dort steht sogar etwas, das nach dem Gegenteil klingt: „*Siehe, **YHWH** geht hinaus aus seinem* **māqōm**“ (*Jesaja* 26:21). Der Titel ist also ==eine Deutung==. Sie stammt von Menschen, die dem Wort lange zugehört hatten.
 
-Einen Anhalt im Text hat sie. Durch den Mund von [[Yirmeyahu|Yiřməyāhū]] fragt **YHWH**: „*Bin ich ein **ʾĔlohīm** aus der Nähe, und nicht ein **ʾĔlohīm** aus der Ferne?*“ (*Jeremia* 23:23). Die Antwort kommt im nächsten Vers: Die **shāmayim** und die **ʾèřèts**, ==er füllt sie aus==.
+Einen Anhalt im Text hat sie. Durch den Mund von [[Yirmeyahu|YiřməYāhū]] fragt **YHWH**: „*Bin ich ein **ʾĔlohīm** aus der Nähe, und nicht ein **ʾĔlohīm** aus der Ferne?*“ (*Jeremia* 23:23). Die Antwort kommt im nächsten Vers: Die **shāmayim** und die **ʾèřèts**, ==er füllt sie aus==.
 
 ## Das griechische Wort
 

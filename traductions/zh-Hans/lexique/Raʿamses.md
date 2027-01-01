@@ -14,7 +14,7 @@
 
 ## 给 Pařʿoh（帕尔俄°）做砖
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）越来越多，[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）不安起来。他派监工的头目管着他们，要用重担把他们压垮。百姓就做工：“*他给 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）造了存粮的城，[[Pitom|Pithom]]（皮梭姆）和 Řaʿamsés*（喇亚姆塞斯）”（*出埃及记* 1:11）。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）越来越多，[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）不安起来。他派监工的头目管着他们，要用重担把他们压垮。百姓就做工：“*他给 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°）造了存粮的城，[[Pitom|Pithom]]（皮梭姆）和 Řaʿamsés*（喇亚姆塞斯）”（*出埃及记* 1:11）。
 
 存粮的城，是用来存放粮食和各样物资的。
 
@@ -39,3 +39,5 @@
 ## Source
 
 7486 · רַעַמְסֵס
+
+Nature : lieu

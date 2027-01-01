@@ -12,7 +12,7 @@ Dejar ciego: (*tufloō* / τυφλόω), de *tuflos*, «ciego». Los griegos lo 
 
 En los tres usos, nadie pierde la vista del cuerpo. Pero ==nunca es el mismo quien ciega==.
 
-En *Juan* 12:40 es una palabra de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Les* tetuflōken *los ojos y les endureció el* **lév**». El hebreo habla de unos ojos que se untan (*Isaías* 6:10). En [[Shaʾul-de-Tarsos|Shāʾūl]], «el **ʾĕlohīm** *de esta era* etuflōsen *los pensamientos de los que no confían*» (*2 Corintios* 4:4). En la carta de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], el que odia a su hermano no sabe adónde va, «*porque la tiniebla le* etuflōsen *los ojos*» (*1 Juan* 2:11).
+En *Juan* 12:40 es una palabra de [[Yeshaʿyahu|YəshaʿYāhū]]: «*Les* tetuflōken *los ojos y les endureció el* **lév**». El hebreo habla de unos ojos que se untan (*Isaías* 6:10). En [[Shaʾul-de-Tarsos|Shāʾūl]], «el **ʾĕlohīm** *de esta era* etuflōsen *los pensamientos de los que no confían*» (*2 Corintios* 4:4). En la carta de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], el que odia a su hermano no sabe adónde va, «*porque la tiniebla le* etuflōsen *los ojos*» (*1 Juan* 2:11).
 
 ## Cómo lo sabemos
 

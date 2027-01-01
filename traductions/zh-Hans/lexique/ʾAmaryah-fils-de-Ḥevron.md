@@ -1,4 +1,4 @@
-# ʾĂmařyāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子
+# ʾĂmařYāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子
 
 ## 读音
 
@@ -10,28 +10,28 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”。动词是 *ʾāmař*（阿¯玛尔），说。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂmařYāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”。动词是 *ʾāmař*（阿¯玛尔），说。Yāh 是 **YHWH** 的简短形式。
 
 ## 他家里的第二个
 
-ʾĂmařyāh（阿˘玛尔雅¯°）是 [[Lewi|Léwī]]（莱威¯）族的人，出自 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）家。四个人里他排第二，在 [[Yeriyyahu|Yəřiyyāhū]]（耶哩伊雅¯胡¯）后面（*历代志上* 23:19）。这份名单在下一章又出现，他的位置没有变（*历代志上* 24:23）。这一次，是抽签决定供职的次序，当着 [[Dawid|Dāwid]]（达¯威德）和各家族首领的面。大的小的，都一样对待（*历代志上* 24:31）。
+ʾĂmařYāh（阿˘玛尔雅¯°）是 [[Lewi|Léwī]]（莱威¯）族的人，出自 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）家。四个人里他排第二，在 [[Yeriyyahu|YəřiYYāhū]]（耶哩伊雅¯胡¯）后面（*历代志上* 23:19）。这份名单在下一章又出现，他的位置没有变（*历代志上* 24:23）。这一次，是抽签决定供职的次序，当着 [[Dawid|Dāwid]]（达¯威德）和各家族首领的面。大的小的，都一样对待（*历代志上* 24:31）。
 
 ## 另见
 
 家人：父亲 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）。
 
-兄弟：[[Yeriyyahu|Yəřiyyāhū]]（耶哩伊雅¯胡¯）、[[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]]（雅海˘济¯埃勒）和 [[Yeqamʿam|Yəqamʿām]]（耶喀姆亚¯姆）。
+兄弟：[[Yeriyyahu|YəřiYYāhū]]（耶哩伊雅¯胡¯）、[[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]]（雅海˘济¯埃勒）和 [[Yeqamʿam|Yəqamʿām]]（耶喀姆亚¯姆）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařyāh（阿˘玛尔雅¯°）]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（阿˘玛尔雅¯°），Shəfatyāh（舍法特雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（阿˘玛尔雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥizqiyyāh（希兹季伊雅¯°）的儿子]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařYāh（阿˘玛尔雅¯°）]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh（阿˘玛尔雅¯°），ShəfatYāh（舍法特雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（阿˘玛尔雅¯°），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（阿˘玛尔雅¯°），ḤizqiYYāh（希兹季伊雅¯°）的儿子]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · אֲמַרְיָה
 
 叫这个名字的不止一个人；编号 568 是他们共用的。
+
+Nature : personne

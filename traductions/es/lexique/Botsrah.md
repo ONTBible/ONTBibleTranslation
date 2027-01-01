@@ -16,7 +16,7 @@
 
 Muy pronto le dio un rey a [[ʾEdom|ʾĔdōm]]: [[Yovav-fils-de-Zeraḥ|Yōvāv]], hijo de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], «*de Botsřāh*» (*Génesis* 36:33). Después, cuando se quiere hablar de todo el país, se la nombra a ella.
 
-[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] anuncia un fuego que «*devorará los palacios de Botsřāh*» (*Amós* 1:12). [[Yirmeyahu|Yiřməyāhū]] ve un águila que extiende las alas sobre ella (*Jeremías* 49:22).
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] anuncia un fuego que «*devorará los palacios de Botsřāh*» (*Amós* 1:12). [[Yirmeyahu|YiřməYāhū]] ve un águila que extiende las alas sobre ella (*Jeremías* 49:22).
 
 ## El que viene de Botsřāh
 
@@ -42,3 +42,5 @@ Al mediodía y a oriente del mar de la Sal, sobre un espolón rodeado de barranc
 ## Source
 
 1224 · בָּצְרָה
+
+Nature : lieu

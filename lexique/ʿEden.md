@@ -54,3 +54,5 @@ Ceux qui vivent après la porte : [[Ḥawwāh]], [[Qayin]] au pays de [[Nōd]].
 ## Source
 
 5731 b · עֵדֶן
+
+Nature : lieu

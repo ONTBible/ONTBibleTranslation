@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 G2536 · Καϊνάμ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

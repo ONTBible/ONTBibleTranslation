@@ -38,3 +38,5 @@ One other person bears it.
 — · גָּזֵז
 
 Several people bear this name; the number 1495 belongs to all of them.
+
+Nature : personne

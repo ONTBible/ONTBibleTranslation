@@ -32,3 +32,5 @@ Son: [[Esli]].
 G3477 · Ναγγαί
 
 This name comes to us only from the Greek of the New Testament: Ναγγαί.
+
+Nature : personne

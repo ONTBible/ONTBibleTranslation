@@ -23,7 +23,7 @@
 
 家人：父亲 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[ʾOhad]]（奥哈德）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（择喇合）和 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[ʾOhad]]（奥哈德）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（择喇合）和 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
 
 ## 同名的人
 
@@ -43,3 +43,5 @@
 — · יָכִין
 
 叫这个名字的不止一个人；编号 3199 是他们共用的。
+
+Nature : personne

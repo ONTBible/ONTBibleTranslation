@@ -1,4 +1,4 @@
-# Yədīʿăʾél, Anführer von tausend aus Mənashshèh
+# YədīʿăʾÉl, Anführer von tausend aus Mənashshèh
 
 ## Aussprache
 
@@ -10,21 +10,21 @@
 
 ## Der **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל). Man erkennt darin das Verb *yādaʿ*, „kennen“, und **ʾÉl**, „Gott“. Der Name bedeutet wohl „von Gott gekannt“.
+(*YədīʿăʾÉl* / יְדִיעֲאֵל). Man erkennt darin das Verb *yādaʿ*, „kennen“, und **ʾÉl**, „Gott“. Der Name bedeutet wohl „von Gott gekannt“.
 
 ## Jeden Tag mehr Männer
 
-Yədīʿăʾél befehligt tausend Männer im Stamm [[Menashsheh|Mənashshèh]]. Er geht mit [[ʿAdnaḥ]] und fünf anderen zu [[Dawid|Dāwid]] über (*1. Chronik* 12:21 (12:20)). Kurz danach fällt [[Shaʾul-fils-de-Qish|Shāʾūl]] im Kampf.
+YədīʿăʾÉl befehligt tausend Männer im Stamm [[Menashsheh|Mənashshèh]]. Er geht mit [[ʿAdnaḥ]] und fünf anderen zu [[Dawid|Dāwid]] über (*1. Chronik* 12:21 (12:20)). Kurz danach fällt [[Shaʾul-fils-de-Qish|Shāʾūl]] im Kampf.
 
-Die Erzählung zeigt, wie die Truppe wächst: „*Tag für Tag kam man zu [[Dawid|Dāwid]], um ihm zu helfen*“, bis ein riesiges Lager entstand (*1. Chronik* 12:23 (12:22)). Einer der starken Männer von [[Dawid|Dāwid]] heißt auch [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. Vielleicht ist er es.
+Die Erzählung zeigt, wie die Truppe wächst: „*Tag für Tag kam man zu [[Dawid|Dāwid]], um ihm zu helfen*“, bis ein riesiges Lager entstand (*1. Chronik* 12:23 (12:22)). Einer der starken Männer von [[Dawid|Dāwid]] heißt auch [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]. Vielleicht ist er es.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, Sohn von Binyāmin]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél, Sohn von Məshèlèmyāhū]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, Sohn von Shimřī]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, Sohn von Binyāmin]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl, Sohn von MəshèlèmYāhū]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, Sohn von Shimřī]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · יְדִיעֲאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3043 gehört ihnen allen.
+
+Nature : personne

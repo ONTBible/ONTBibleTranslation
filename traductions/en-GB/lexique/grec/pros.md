@@ -13,7 +13,7 @@
 
 A messenger sets out towards someone, a letter is addressed to someone, a face turns. (*Pros* / πρός) is the little preposition of that direction. “*The whole land of* [[Yehudah|Yəhūdāh]] *was going out* pros *him*” (*Mark* 1:5): people are going towards [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], who is immersing in the [[Yarden|Yařdén]].
 
-Words travel the same way. “*The* **malʾākh** *said* pros *him: Do not be afraid,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]” (*Luke* 1:13). In English “he said to him”, the little “to” goes by without being noticed. The Greek keeps ==the movement of the voice towards the one who is listening==.
+Words travel the same way. “*The* **malʾākh** *said* pros *him: Do not be afraid,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]” (*Luke* 1:13). In English “he said to him”, the little “to” goes by without being noticed. The Greek keeps ==the movement of the voice towards the one who is listening==.
 
 ### The Hebrew ʾèl
 

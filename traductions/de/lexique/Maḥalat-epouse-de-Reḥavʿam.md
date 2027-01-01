@@ -21,13 +21,13 @@ Die Eltern: [[Yerimot-fils-de-Dawid|Yəřīmōth]], der Vater, und [[ʾAviḥayi
 
 Der **ʾīsh**: [[Reḥavʿam|Řəḥavʿām]].
 
-Die Kinder: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]] und [[Zaham|Zāham]].
+Die Kinder: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]] und [[Zaham|Zāham]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath, Tochter von Yishmāʿéʾl]]
+- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath, Tochter von YishmāʿÉʾl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · מַחֲלַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4258 gehört ihnen allen.
+
+Nature : personne

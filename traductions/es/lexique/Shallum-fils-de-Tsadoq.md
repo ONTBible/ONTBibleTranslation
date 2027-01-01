@@ -15,13 +15,13 @@
 
 ## El padre del que encuentra el libro
 
-Shallūm es de la familia de los **kohănīm**, en tiempos de los últimos reyes de [[Yehudah|Yəhūdāh]]. Su padre es [[Tsadoq-pere-de-Shallum|Tsādōq]], su hijo [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] (*1 Crónicas* 5:38-39 (6:12-13)).
+Shallūm es de la familia de los **kohănīm**, en tiempos de los últimos reyes de [[Yehudah|Yəhūdāh]]. Su padre es [[Tsadoq-pere-de-Shallum|Tsādōq]], su hijo [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]] (*1 Crónicas* 5:38-39 (6:12-13)).
 
 ==Ese hijo es el gran **kohén** que encuentra un libro olvidado en el templo==: la *tōřāh* de **YHWH**, su enseñanza (*2 Crónicas* 34:14). Del propio Shallūm, el texto no cuenta ningún gesto.
 
 ## ¿Shallūm o Məshullām?
 
-Otras dos listas nombran al padre de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. Lo llaman Məshullām: «[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*, hijo de Məshullām, hijo de [[Tsadoq-pere-de-Shallum|Tsādōq]]*» (*1 Crónicas* 9:11; *Nehemías* 11:11). En hebreo, los dos nombres tienen tres letras en común, *sh-l-m*. Se trata probablemente del mismo hombre.
+Otras dos listas nombran al padre de [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]. Lo llaman Məshullām: «[[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāh]]*, hijo de Məshullām, hijo de [[Tsadoq-pere-de-Shallum|Tsādōq]]*» (*1 Crónicas* 9:11; *Nehemías* 11:11). En hebreo, los dos nombres tienen tres letras en común, *sh-l-m*. Se trata probablemente del mismo hombre.
 
 ## Hasta ʿÈzřāʾ
 
@@ -31,7 +31,7 @@ La familia atraviesa el exilio. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 
 
 Su casa: [[Tsadoq-pere-de-Shallum|Tsādōq]], su padre.
 
-Su hijo: [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]].
+Su hijo: [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]].
 
 ## El mismo nombre
 
@@ -39,15 +39,15 @@ Otras doce personas lo llevan.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, hijo de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, hijo de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portero casado con una extranjera]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la segunda familia de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, hijo de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, hijo de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, hijo de Sismay]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, hijo de Yāvésh]]
 
 ## Cómo lo sabemos
@@ -61,3 +61,5 @@ Otras doce personas lo llevan.
 — · שַׁלּוּם
 
 Varias personas llevan este nombre; el número 7967 es el de todas ellas.
+
+Nature : personne

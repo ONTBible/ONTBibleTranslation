@@ -26,7 +26,7 @@ Er versammelt Leute: „*Qohèlèth hat auch noch das Volk die* **daʿath** *gel
 
 ## Was er von sich selbst sagt
 
-„*Worte von Qohèlèth, Sohn von [[Dāwid]], König in [[Yerushalayim|Yəřūshālayim]]*“ (*Kohelet* 1:1). Dann: „*Ich, Qohèlèth, war König über [[Yisraʾel|Yisřāʾél]] in [[Yerushalayim|Yəřūshālayim]], und ich habe mein* **lév** *darauf gerichtet, zu suchen und zu erkunden mit der* **ḥokhmāh**“ (*Kohelet* 1:12-13). Mehr sagt der Text nicht. Die Überlieferung hat darin [[Shelomoh|Shəlomoh]] erkannt; ==das Buch spricht diesen Namen nie aus==.
+„*Worte von Qohèlèth, Sohn von [[Dāwid]], König in [[Yerushalayim|Yəřūshālayim]]*“ (*Kohelet* 1:1). Dann: „*Ich, Qohèlèth, war König über [[Yisraʾel|YisřāʾÉl]] in [[Yerushalayim|Yəřūshālayim]], und ich habe mein* **lév** *darauf gerichtet, zu suchen und zu erkunden mit der* **ḥokhmāh**“ (*Kohelet* 1:12-13). Mehr sagt der Text nicht. Die Überlieferung hat darin [[Shelomoh|Shəlomoh]] erkannt; ==das Buch spricht diesen Namen nie aus==.
 
 ## Das Wort, das alles umrahmt
 
@@ -45,3 +45,5 @@ Die Wurzel: **qāhāl**. Was er sucht: **ḥokhmāh**, **daʿath**. Der, den die
 ## Source
 
 6953 · קֹהֶלֶת
+
+Nature : personne

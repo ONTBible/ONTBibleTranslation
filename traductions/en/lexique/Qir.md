@@ -13,7 +13,7 @@
 
 ## Where you come from, where you go back
 
-Qīř is a distant land. The **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] says that **YHWH** brought [[ʾAram|ʾĂřām]] up from it, as he brought up [[Yisraʾel|Yisřāʾél]] from [[Mitsrayim|Mitsřayim]] and the [[Pelishtim|Pəlishtīm]] from [[Kaftorim|Kaftōř]] (*Amos* 9:7).
+Qīř is a distant land. The **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] says that **YHWH** brought [[ʾAram|ʾĂřām]] up from it, as he brought up [[Yisraʾel|YisřāʾÉl]] from [[Mitsrayim|Mitsřayim]] and the [[Pelishtim|Pəlishtīm]] from [[Kaftorim|Kaftōř]] (*Amos* 9:7).
 
 He also announces the journey the other way. [[Dammeseq|Dammèsèq]] will fall, “*and the people of [[ʾAram|ʾĂřām]] will be deported to Qīř*” (*Amos* 1:5).
 
@@ -39,3 +39,5 @@ The people who come from there: [[ʾAram|ʾĂřām]]. Their city: [[Dammeseq|Dam
 ## Source
 
 7024 b · קִיר
+
+Nature : lieu

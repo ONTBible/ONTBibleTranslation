@@ -42,3 +42,5 @@
 ## Source
 
 2809 · חֶשְׁבּוֹן
+
+Nature : lieu

@@ -9,7 +9,7 @@
 
 ## Not with empty hands
 
-[[Yisraʾel|Yisřāʾél]] is under the king of [[Moʾav|Mōʾāv]]. Men come before him, loaded, with [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] at their head. They set down what they are carrying, and they are sent away (Judges 3:15-18). What they are carrying is called ==minḥāh== (*minḥāh* / מִנְחָה).
+[[Yisraʾel|YisřāʾÉl]] is under the king of [[Moʾav|Mōʾāv]]. Men come before him, loaded, with [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] at their head. They set down what they are carrying, and they are sent away (Judges 3:15-18). What they are carrying is called ==minḥāh== (*minḥāh* / מִנְחָה).
 
 ==A minḥāh is what the lesser brings to the greater.== It says: I acknowledge your rank. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sends one to his brother, whom he has cheated and is afraid of (Genesis 32:14 (32:13)). Defeated people carry one to [[Dawid|Dāwid]] (2 Samuel 8:2).
 

@@ -13,7 +13,7 @@
 
 ## Ein Brief auf Aramäisch
 
-Zu der Zeit, als [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] über [[Paras|Pāřas]] herrscht, schicken ihm drei Männer und ihre Gefährten einen Brief. Bishlām wird als Erster genannt, vor [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] und [[Taveʾel|Tāvəʾél]]. Der Brief ist auf Aramäisch geschrieben, der Sprache der Amtsstuben des Reiches (*Esra* 4:7).
+Zu der Zeit, als [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] über [[Paras|Pāřas]] herrscht, schicken ihm drei Männer und ihre Gefährten einen Brief. Bishlām wird als Erster genannt, vor [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] und [[Taveʾel|TāvəʾÉl]]. Der Brief ist auf Aramäisch geschrieben, der Sprache der Amtsstuben des Reiches (*Esra* 4:7).
 
 Das Buch gibt diesen Brief nicht wieder. Es erwähnt ihn zwischen zwei anderen Klagen, die beide gegen die Leute von [[Yerushalayim|Yəřūshālayim]] gerichtet sind. Seine ging wohl in dieselbe Richtung.
 
@@ -25,3 +25,5 @@ Das Buch gibt diesen Brief nicht wieder. Es erwähnt ihn zwischen zwei anderen K
 ## Source
 
 1312 · בִּשְׁלָם
+
+Nature : personne

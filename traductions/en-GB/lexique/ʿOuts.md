@@ -20,9 +20,9 @@ That is where [[ʾIyyov|ʾIyyōv]] lives.
 
 The book that bears his **shém** opens like this: *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==there was an **ʾīsh** in the land of ʿŪts== (*Job* 1:1). Four words in Hebrew, and the book is open.
 
-This detail of geography is more than a detail. The hardest question of the corpus — that of the **tsaddīq** **ʾīsh** who suffers for no reason, and who demands an account — ==is not asked from [[Yisraʾel|Yisřāʾél]]==. It is asked ==from inside the Semitic world==, in the house of a man whom the book calls “*greater than all the sons of the east*” (*Job* 1:3).
+This detail of geography is more than a detail. The hardest question of the corpus — that of the **tsaddīq** **ʾīsh** who suffers for no reason, and who demands an account — ==is not asked from [[Yisraʾel|YisřāʾÉl]]==. It is asked ==from inside the Semitic world==, in the house of a man whom the book calls “*greater than all the sons of the east*” (*Job* 1:3).
 
-The table of peoples had placed an ʿŪts with [[Shem-fils-de-Noaḥ|Shém]], long before. The ONT brings the two together: ==the suffering of the **tsaddīq** is a wider question than [[Yisraʾel|Yisřāʾél]].==
+The table of peoples had placed an ʿŪts with [[Shem-fils-de-Noaḥ|Shém]], long before. The ONT brings the two together: ==the suffering of the **tsaddīq** is a wider question than [[Yisraʾel|YisřāʾÉl]].==
 
 ## See also
 
@@ -50,3 +50,5 @@ Two other people bear it.
 ## Source
 
 5780 · עוּץ
+
+Nature : personne · lieu

@@ -32,3 +32,5 @@
 ## Source
 
 1862 · דַּרְדַּע
+
+Nature : personne

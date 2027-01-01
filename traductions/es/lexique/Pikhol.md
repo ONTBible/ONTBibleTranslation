@@ -33,3 +33,5 @@ La primera vez, van a ver a [[ʾAvraham|ʾAvřāhām]]. **ʾĔlohīm** está «*
 ## Source
 
 6369 · פִּיכֹל
+
+Nature : personne

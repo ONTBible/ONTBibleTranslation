@@ -31,7 +31,7 @@ L'Apocalypse salue de la part de « *celui qui est, et qui était, et* ho erkho
 
 ### Le temps vient aussi
 
-Les jours et les heures marchent vers nous. « *Voici, des jours* erkhontai », lit-on dans la lettre aux Hébreux (*Hébreux* 8:8). Elle cite [[Yirmeyahu|Yiřməyāhū]], et l'hébreu y emploie bien *bōʾ* : *hinnéh yāmīm bāʾīm* (*Jérémie* 31:31).
+Les jours et les heures marchent vers nous. « *Voici, des jours* erkhontai », lit-on dans la lettre aux Hébreux (*Hébreux* 8:8). Elle cite [[Yirmeyahu|YiřməYāhū]], et l'hébreu y emploie bien *bōʾ* : *hinnéh yāmīm bāʾīm* (*Jérémie* 31:31).
 
 Un règne peut venir de la même façon : « Elthetō *ton règne* » (*Matthieu* 6:10). Aux dernières lignes de l'Apocalypse, celui qui atteste ces choses promet : « erkhomai *vite* ». On lui répond avec le même verbe : « *Amen,* erkhou, *Seigneur* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Apocalypse* 22:20).
 

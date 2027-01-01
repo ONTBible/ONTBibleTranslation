@@ -27,3 +27,5 @@ Beide gehören zu einer Gruppe in [[Rome|Rōmē]], mit [[Filologos]], [[Ioulia]]
 G3517 · Νηρεύς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νηρεύς.
+
+Nature : personne

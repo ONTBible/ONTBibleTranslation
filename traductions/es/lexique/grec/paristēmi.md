@@ -17,7 +17,7 @@ Cerca de la cruz, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ve a su madre y, «parestō
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo usa sobre todo para (*ʿāmad* / עָמַד | *paristēmi* / παρίστημι), estar de pie: 27 de los 44 usos comparados. En hebreo, ==estar de pie ante alguien puede ser servirlo==. Así los servidores de [[Shelomoh|Shəlomoh]], que están siempre ante él y oyen su **ḥokhmāh** (*1 Reyes* 10:8).
 
-[[Gavriʾel|Gavřīʾél]] se presenta de ese modo: «*Yo soy* [[Gavriʾel|Gavřīʾél]], *el* parestēkōs *ante* **ʾĔlohīm**» (*Lucas* 1:19). Dice su lugar antes que su mensaje.
+[[Gavriʾel|GavřīʾÉl]] se presenta de ese modo: «*Yo soy* [[Gavriʾel|GavřīʾÉl]], *el* parestēkōs *ante* **ʾĔlohīm**» (*Lucas* 1:19). Dice su lugar antes que su mensaje.
 
 ### Poner a disposición
 

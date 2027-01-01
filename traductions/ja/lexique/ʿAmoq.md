@@ -13,7 +13,7 @@
 
 ## 一覧の終わりのほうの一人
 
-*ネヘミヤ記*は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）と[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った**kohănīm**（コハ˘ニーㇺ）の長たちの名をとどめています。ʿĀmōq（ʿアーモーʿㇰ）は最後の組で、[[Sallu|Sallū]]（サッル゚ー）と[[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）のあいだにいます（*ネヘミヤ記* 12:7）。聖書の中で、ほかにこの名を持つ人はいません。
+*ネヘミヤ記*は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）と[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った**kohănīm**（コハ˘ニーㇺ）の長たちの名をとどめています。ʿĀmōq（ʿアーモーʿㇰ）は最後の組で、[[Sallu|Sallū]]（サッル゚ー）と[[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]]（ʿヒㇽ゚ʿキッヤー）のあいだにいます（*ネヘミヤ記* 12:7）。聖書の中で、ほかにこの名を持つ人はいません。
 
 彼の家族は、次の世代にも出てきます。そのときの長は[[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]]（ʿエーヴェㇽ）です（*ネヘミヤ記* 12:20）。その後、この家族の話は聞かれません。
 
@@ -26,3 +26,5 @@
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

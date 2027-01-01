@@ -43,3 +43,5 @@ What it marks the edge of: the well of [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay 
 ## Source
 
 6946 · קָדֵשׁ
+
+Nature : lieu

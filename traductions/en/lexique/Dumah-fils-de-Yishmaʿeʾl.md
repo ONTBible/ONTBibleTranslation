@@ -13,15 +13,15 @@
 
 ## A voice in the night
 
-Dūmāh is the sixth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:14). He is the leader of a people of Arabia, about which we learn nothing.
+Dūmāh is the sixth son of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). He is the leader of a people of Arabia, about which we learn nothing.
 
-The name comes back in [[Yeshaʿyahu|Yəshaʿyāhū]], at the head of a short and obscure word. Someone calls out from [[Seʿir|Séʿīř]]: “*Watchman, how far on is the night?*” (*Isaiah* 21:11). [[Seʿir|Séʿīř]] is the land of [[ʾEdom|ʾĔdōm]]. Is it the land of this son of [[Yishmaʿeʾl|Yishmāʿéʾl]], or another name given to [[ʾEdom|ʾĔdōm]], “Silence”? The text does not decide.
+The name comes back in [[Yeshaʿyahu|YəshaʿYāhū]], at the head of a short and obscure word. Someone calls out from [[Seʿir|Séʿīř]]: “*Watchman, how far on is the night?*” (*Isaiah* 21:11). [[Seʿir|Séʿīř]] is the land of [[ʾEdom|ʾĔdōm]]. Is it the land of this son of [[Yishmaʿeʾl|YishmāʿÉʾl]], or another name given to [[ʾEdom|ʾĔdōm]], “Silence”? The text does not decide.
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|
 — · דּוּמָה
 
 The number 1746 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

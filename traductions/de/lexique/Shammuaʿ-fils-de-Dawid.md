@@ -24,7 +24,7 @@ Eine andere Liste setzt an diese Stelle Shimʿāʾ und gibt ihm als Mutter [[Bat
 
 Die Eltern: [[Dawid|Dāwid]], der Vater, und [[Bat-Shevaʿ|Bath-Shèvaʿ]], die Mutter.
 
-Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
+Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁמּוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8051 gehört ihnen allen.
+
+Nature : personne

@@ -29,3 +29,5 @@
 ## Source
 
 2383 · חֶזְיוֹן
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Written in the book of families
 
-Bařqōs is the ancestor of temple servants. His family is counted before that of [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] (*Ezra* 2:53). If it is known to us twice, it is thanks to [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Gathering the people at [[Yerushalayim|Yəřūshālayim]], he finds the book of those who returned first, and he copies it out (*Nehemiah* 7:5 and 7:55).
+Bařqōs is the ancestor of temple servants. His family is counted before that of [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] (*Ezra* 2:53). If it is known to us twice, it is thanks to [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Gathering the people at [[Yerushalayim|Yəřūshālayim]], he finds the book of those who returned first, and he copies it out (*Nehemiah* 7:5 and 7:55).
 
 ## How we know this
 
@@ -23,3 +23,5 @@ Bařqōs is the ancestor of temple servants. His family is counted before that o
 ## Source
 
 1302 · בַּרְקוֹס
+
+Nature : personne

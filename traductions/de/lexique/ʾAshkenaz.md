@@ -40,3 +40,5 @@ Die, mit denen er heraufzieht: [[ʾĂřāřāt]], gegen [[Bāvèl]].
 813 · אַשְׁכְּנַז
 
 Man liest diesen Namen in *Genesis* 10:3.
+
+Nature : personne · peuple

@@ -13,9 +13,9 @@
 
 ## Les ânesses sont retrouvées
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] cherche les ânesses de son père. Il ne les trouve pas. À la place, [[Shemuʾel|Shəmūʾél]] lui verse de l'huile sur la tête : il sera chef de [[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-fils-de-Qish|Shāʾūl]] cherche les ânesses de son père. Il ne les trouve pas. À la place, [[Shemuʾel|ShəmūʾÉl]] lui verse de l'huile sur la tête : il sera chef de [[Yisraʾel|YisřāʾÉl]].
 
-Pour qu'il y croie, [[Shemuʾel|Shəmūʾél]] lui annonce ce qui va lui arriver sur le chemin du retour. D'abord, deux hommes, « *près du tombeau de [[Raḥel|Řāḥél]], à la frontière de [[Binyamin|Binyāmin]], à Tsèltsaḥ* ». Ils lui diront que les ânesses sont retrouvées et que son père s'inquiète maintenant pour lui (*1 Samuel* 10:2).
+Pour qu'il y croie, [[Shemuʾel|ShəmūʾÉl]] lui annonce ce qui va lui arriver sur le chemin du retour. D'abord, deux hommes, « *près du tombeau de [[Raḥel|Řāḥél]], à la frontière de [[Binyamin|Binyāmin]], à Tsèltsaḥ* ». Ils lui diront que les ânesses sont retrouvées et que son père s'inquiète maintenant pour lui (*1 Samuel* 10:2).
 
 Le lieu n'est nommé que là. Personne ne sait le placer. La vieille traduction grecque n'y a pas lu un nom : elle parle d'hommes qui sautent.
 
@@ -32,3 +32,5 @@ Celui qui y passe : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Celle dont le tombeau es
 ## Source
 
 6766 · צֶלְצַח
+
+Nature : lieu

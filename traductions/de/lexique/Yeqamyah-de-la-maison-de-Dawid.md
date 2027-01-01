@@ -1,4 +1,4 @@
-# Yəqamyāh aus dem Haus von Dāwid
+# YəqamYāh aus dem Haus von Dāwid
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*Yəqamyāh* / יְקַמְיָה). Der Name bedeutet „Yāh wird sich erheben“. Er kommt von *qūm*, sich erheben, aufrecht stehen. *Yāh* ist eine Kurzform von **YHWH**.
+(*YəqamYāh* / יְקַמְיָה). Der Name bedeutet „Yāh wird sich erheben“. Er kommt von *qūm*, sich erheben, aufrecht stehen. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Sohn oder Enkel des gefangenen Königs
 
-Yəqamyāh wird zwischen [[Shenʾatstsar|Shènʾatstsař]] und [[Yehoshamaʿ|Yəhōshāmāʿ]] genannt (*1. Chronik* 3:18). Die Liste schreibt vor ihm nicht „Sohn von“. Man kann ihn also als Sohn von [[Yehoyakhin|Yəkhonyāh]] lesen, dem letzten jungen König, der nach [[Bavel|Bāvèl]] weggeführt wurde, oder als Sohn von [[Sheʾaltiʾel|Shəʾaltīʾél]]. Ein anderer [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] kommt im Kapitel davor vor, in einem anderen Zweig von [[Yehudah|Yəhūdāh]] (*1. Chronik* 2:41).
+YəqamYāh wird zwischen [[Shenʾatstsar|Shènʾatstsař]] und [[Yehoshamaʿ|Yəhōshāmāʿ]] genannt (*1. Chronik* 3:18). Die Liste schreibt vor ihm nicht „Sohn von“. Man kann ihn also als Sohn von [[Yehoyakhin|YəkhonYāh]] lesen, dem letzten jungen König, der nach [[Bavel|Bāvèl]] weggeführt wurde, oder als Sohn von [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Ein anderer [[Yeqamyah-fils-de-Shallum|YəqamYāh]] kommt im Kapitel davor vor, in einem anderen Zweig von [[Yehudah|Yəhūdāh]] (*1. Chronik* 2:41).
 
 ## Siehe auch
 
-Das Haus: [[Sheʾaltiʾel|Shəʾaltīʾél]], der Vater.
+Das Haus: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], der Vater.
 
-Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|Nədavyāh]].
+Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] und [[Nedavyah|NədavYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeqamyah-fils-de-Shallum|Yəqamyāh, Sohn von Shallūm]]
+- [[Yeqamyah-fils-de-Shallum|YəqamYāh, Sohn von Shallūm]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יְקַמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3359 gehört ihnen allen.
+
+Nature : personne

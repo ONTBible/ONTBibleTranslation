@@ -26,3 +26,5 @@ Der Sohn: [[Buqqi-fils-de-Yogli|Buqqī]].
 ## Source
 
 3020 · יׇגְלִי
+
+Nature : personne

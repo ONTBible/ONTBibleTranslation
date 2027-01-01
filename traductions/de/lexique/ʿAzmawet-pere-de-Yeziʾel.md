@@ -1,4 +1,4 @@
-# ʿAzmāwèth, Vater von Yəzīʾél
+# ʿAzmāwèth, Vater von YəzīʾÉl
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Vater oder Dorf?
 
-Zwei Bogenschützen kommen zu [[Dawid|Dāwid]] nach [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|Yəzīʾél]] und [[Pelet-fils-de-ʿAzmawet|Pèlèt]], „*Söhne von ʿAzmāwèth*“ (*1. Chronik* 12:3).
+Zwei Bogenschützen kommen zu [[Dawid|Dāwid]] nach [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|YəzīʾÉl]] und [[Pelet-fils-de-ʿAzmawet|Pèlèt]], „*Söhne von ʿAzmāwèth*“ (*1. Chronik* 12:3).
 
 ʿAzmāwèth ist vielleicht ihr Vater. Es ist auch der Name eines Dorfes nahe bei [[Yerushalayim|Yəřūshālayim]]: 42 Männer von dort werden aus [[Bavel|Bāvèl]] heimkehren (*Esra* 2:24). „Söhne von“ einem Dorf bedeutet im Hebräischen „Leute aus diesem Dorf“. Und schließlich heißt auch einer der starken Männer von [[Dawid|Dāwid]] [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2. Samuel* 23:31).
 
 ## Siehe auch
 
-Die Kinder: [[Yeziʾel|Yəzīʾél]] und [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
+Die Kinder: [[Yeziʾel|YəzīʾÉl]] und [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
 
 ## Derselbe Name
 
@@ -28,7 +28,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth von Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, Sohn von Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, Sohn von ʿĂdīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, Sohn von ʿĂdīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · עַזְמָוֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5820 gehört ihnen allen.
+
+Nature : personne

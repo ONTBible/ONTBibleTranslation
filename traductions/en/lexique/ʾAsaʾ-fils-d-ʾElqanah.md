@@ -13,13 +13,13 @@
 
 ## The name of a mèlèkh
 
-A famous [[ʾAsaʾ|ʾĀsāʾ]] was **mèlèkh**, king, of [[Yehudah|Yəhūdāh]]. This one is a man of [[Lewi|Léwī]], and he is known only through his son, [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]] (*1 Chronicles* 9:16). The family has ties to the villages of the people of [[Netofah|Nətofāh]]. His name is on the list of those who live in the land after the return from [[Bavel|Bāvèl]]. *Nehemiah* 11, which gives a similar list, speaks neither of him nor of his son.
+A famous [[ʾAsaʾ|ʾĀsāʾ]] was **mèlèkh**, king, of [[Yehudah|Yəhūdāh]]. This one is a man of [[Lewi|Léwī]], and he is known only through his son, [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]] (*1 Chronicles* 9:16). The family has ties to the villages of the people of [[Netofah|Nətofāh]]. His name is on the list of those who live in the land after the return from [[Bavel|Bāvèl]]. *Nehemiah* 11, which gives a similar list, speaks neither of him nor of his son.
 
 ## See also
 
 House: [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]], the father.
 
-Son: [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]].
+Son: [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]].
 
 ## The same name
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · אָסָא
 
 Several people bear this name; the number 609 belongs to all of them.
+
+Nature : personne

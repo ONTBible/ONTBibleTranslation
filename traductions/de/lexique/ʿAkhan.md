@@ -12,7 +12,7 @@
 
 (*ʿĀkhān* / עָכָן) — ==die Wortherkunft ist nicht bekannt==, und die ONT schreibt ihm keine zu.
 
-Aber der Name hat ==eine zweite Form==. *1. Chronik* 2:7 nennt ihn nicht ʿĀkhān, sondern *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|Yisřāʾél]]*, ==der, der [[Yisřāʾél]] ins Unglück gestürzt hat==. Von einer Form zur anderen ändert sich ein einziger Buchstabe, und der **shém** sagt, was der Mann getan hat.
+Aber der Name hat ==eine zweite Form==. *1. Chronik* 2:7 nennt ihn nicht ʿĀkhān, sondern *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|YisřāʾÉl]]*, ==der, der [[YisřāʾÉl]] ins Unglück gestürzt hat==. Von einer Form zur anderen ändert sich ein einziger Buchstabe, und der **shém** sagt, was der Mann getan hat.
 
 Welche der beiden ist die erste? Man weiß es nicht. Das Griechische des Buches *Josua* nennt ihn schon *Akhar*, wo das Hebräische ʿĀkhān schreibt.
 
@@ -20,7 +20,7 @@ Welche der beiden ist die erste? Man weiß es nicht. Das Griechische des Buches 
 
 [[Yeriḥo|Yəřīḥō]] ist gerade gefallen. Alles, was darin war, war *ḥéřèm* (*ḥéřèm* / חֵרֶם): ==jedem menschlichen Gebrauch entzogen und **YHWH** übergeben==, das Silber und das Gold für den Schatz, der Rest zur Vernichtung. Nichts davon durfte in ein Zelt gelangen.
 
-Der Text beginnt nicht mit dem Mann. Er beginnt mit ==dem Volk==: „Die Söhne von [[Yisřāʾél]] begingen eine Untreue am *ḥéřèm*“. Dann nennt er den, durch den es geschah: ʿĀkhān, Sohn von [[Karmi-fils-de-Zavdi|Kařmī]], Sohn von [[Zavdi-fils-de-Zeraḥ|Zavdī]], Sohn von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], aus dem Stamm [[Yehudah|Yəhūdāh]] — ==vier Generationen==, damit niemand zweifelt, um wen es geht.
+Der Text beginnt nicht mit dem Mann. Er beginnt mit ==dem Volk==: „Die Söhne von [[YisřāʾÉl]] begingen eine Untreue am *ḥéřèm*“. Dann nennt er den, durch den es geschah: ʿĀkhān, Sohn von [[Karmi-fils-de-Zavdi|Kařmī]], Sohn von [[Zavdi-fils-de-Zeraḥ|Zavdī]], Sohn von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], aus dem Stamm [[Yehudah|Yəhūdāh]] — ==vier Generationen==, damit niemand zweifelt, um wen es geht.
 
 Der nächste Angriff, gegen [[ʿAi|ʿAy]], scheitert. Sechsunddreißig Männer fallen, und der **lév** des Volkes ==schmilzt und wird zu Wasser==.
 
@@ -57,3 +57,5 @@ Die Stadt, aus der die Beute kommt: [[Yeriḥo|Yəřīḥō]]. Die Stadt, an der
 5912 · עָכָן
 
 Die andere Form, ʿĀkhāř, trägt die Nummer 5917, und es ist derselbe Mann. Das Verb *ʿākhāř*, ins Unglück stürzen, ist die 5916.
+
+Nature : personne

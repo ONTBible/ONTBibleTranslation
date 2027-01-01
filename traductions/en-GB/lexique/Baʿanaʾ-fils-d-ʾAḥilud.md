@@ -13,7 +13,7 @@
 
 ## The cities of the great valley
 
-Baʿănāʾ is the fifth of the twelve stewards of [[Shelomoh|Shəlomoh]]. His territory is described with care: [[Taʿnakh]], [[Megiddo|Məgiddō]], all of [[Bet-Sheʾan|Béth Shəʾān]] below [[Yizreʿeʾl|Yizřəʿèʾl]], and on as far as [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Kings* 4:12).
+Baʿănāʾ is the fifth of the twelve stewards of [[Shelomoh|Shəlomoh]]. His territory is described with care: [[Taʿnakh]], [[Megiddo|Məgiddō]], all of [[Bet-Sheʾan|Béth Shəʾān]] below [[Yizreʿeʾl|YizřəʿÈʾl]], and on as far as [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Kings* 4:12).
 
 His father is called [[ʾAḥilud|ʾĂḥīlūd]]. A few lines earlier, another son of [[ʾAḥilud|ʾĂḥīlūd]] holds an office at court: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], the one who keeps the annals (*1 Kings* 4:3). The two men are therefore probably brothers.
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · בַּעֲנָא
 
 Several people bear this name; the number 1195 belongs to all of them.
+
+Nature : personne

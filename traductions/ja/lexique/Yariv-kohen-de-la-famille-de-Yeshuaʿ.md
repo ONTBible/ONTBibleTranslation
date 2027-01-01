@@ -13,7 +13,7 @@
 
 ## 大kohén（コヘーン）の家で
 
-Yāřīv（ヤーリーヴ）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったときに祭壇を建て直した[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）の家族の出です。何年も後、この家族の四人の男がよその国の女性を妻にしていました。Yāřīv（ヤーリーヴ）は三番目で、[[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）と[[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]]（ゲ˘ダㇽ゚ヤー）のあいだにいます（*エズラ記* 10:18）。
+Yāřīv（ヤーリーヴ）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったときに祭壇を建て直した[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）の家族の出です。何年も後、この家族の四人の男がよその国の女性を妻にしていました。Yāřīv（ヤーリーヴ）は三番目で、[[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）と[[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh]]（ゲ˘ダㇽ゚ヤー）のあいだにいます（*エズラ記* 10:18）。
 
 [[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に着く前、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は[[Yariv-envoye-vers-ʾIddo|Yāřīv]]（ヤーリーヴ）という名の長を使いに出していました。同じ人かどうかは分かっていません。
 
@@ -34,3 +34,5 @@ Yāřīv（ヤーリーヴ）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）か�
 — · יָרִיב
 
 この名を持つ人は何人もいます。3402番は、その全員に共通の番号です。
+
+Nature : personne

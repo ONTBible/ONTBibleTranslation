@@ -16,13 +16,13 @@
 
 この語は、聖書にもう一度だけ、木そのものとして出てきます。ある人が、自分のために神を作ろうと木材を求めます。「*彼はʾořènを植え、雨がそれを育てる*」（*イザヤ書* 44:14）。
 
-この名を持つ人は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の三番目の息子です（*歴代誌上* 2:25）。彼の生涯は、何も分かっていません。
+この名を持つ人は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族の[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）の三番目の息子です（*歴代誌上* 2:25）。彼の生涯は、何も分かっていません。
 
 ## あわせて読む
 
-家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
+家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
 
-兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
+兄弟：[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）、[[Bunah|Būnāh]]（ブーナー）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

@@ -22,13 +22,13 @@ Il a deux femmes, [[Ḥelʾah|Ḥèlʾāh]] et [[Naʿarah|Naʿăřāh]] (*1 Chro
 
 ## Voir aussi
 
-Ses parents : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père et [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]] sa mère.
+Ses parents : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père et [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]] sa mère.
 
-Ses frères : [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]] et [[Seguv-fils-de-Ḥetsron|Səgūv]].
+Ses frères : [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]] et [[Seguv-fils-de-Ḥetsron|Səgūv]].
 
 Ses femmes : [[Ḥelʾah|Ḥèlʾāh]] et [[Naʿarah|Naʿăřāh]].
 
-Ses enfants : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] et [[Qots|Qōts]].
+Ses enfants : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]] ; peut-être aussi [[Qots|Qōts]].
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Ses enfants : [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf
 ## Source
 
 806 · אַשְׁחוּר
+
+Nature : personne

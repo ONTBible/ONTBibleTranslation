@@ -26,3 +26,5 @@ His father is in bed, with fever and a sick stomach. [[Shaʾul-de-Tarsos|Shāʾ�
 G4196 · Πόπλιος
 
 This name comes to us only from the Greek of the New Testament: Πόπλιος.
+
+Nature : personne

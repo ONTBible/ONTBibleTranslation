@@ -39,3 +39,5 @@ Leur père : [[Zeus]]. L'île du départ : [[Melite|Melitē]].
 G1359 · Διόσκουροι
 
 Ce nom ne nous vient que du grec.
+
+Nature : dieu

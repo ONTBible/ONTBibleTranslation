@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, emploie *sofos* là 
 
 Dans une bonne moitié des emplois, pourtant, le mot arrive avec une réserve. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] remercie le Père d'avoir caché ces choses « *à des* sofōn *et à des intelligents* », et de les avoir découvertes à des tout-petits (*Matthieu* 11:25).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *je détruirai la sagesse des* sofōn » (*1 Corinthiens* 1:19). Plus loin, il donne un conseil à l'envers : si quelqu'un se croit *sofos*, « *qu'il devienne fou, pour devenir* sofos » (*1 Corinthiens* 3:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *je détruirai la sagesse des* sofōn » (*1 Corinthiens* 1:19). Plus loin, il donne un conseil à l'envers : si quelqu'un se croit *sofos*, « *qu'il devienne fou, pour devenir* sofos » (*1 Corinthiens* 3:18).
 
 ### À voir dans les actes
 

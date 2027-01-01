@@ -12,7 +12,7 @@
 
 ## La mitad de un pueblo
 
-[[Zimri-melekh-pendant-sept-jours|Zimřī]] ha muerto en el incendio del palacio. El ejército ya ha elegido a [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]. Pero [[Yisraʾel|Yisřāʾél]] se divide en dos: «*la mitad del pueblo seguía a Tivnī, hijo de [[Ginat|Gīnath]], para hacerlo reinar*» (*1 Reyes* 16:21).
+[[Zimri-melekh-pendant-sept-jours|Zimřī]] ha muerto en el incendio del palacio. El ejército ya ha elegido a [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]. Pero [[Yisraʾel|YisřāʾÉl]] se divide en dos: «*la mitad del pueblo seguía a Tivnī, hijo de [[Ginat|Gīnath]], para hacerlo reinar*» (*1 Reyes* 16:21).
 
 El partido de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] acaba siendo el más fuerte. «*Tivnī murió, y [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] reinó*» (*1 Reyes* 16:22). El texto no dice cómo murió. No lo cuenta entre los **məlākhīm**.
 
@@ -29,3 +29,5 @@ Su casa: [[Ginat|Gīnath]], su padre.
 ## Source
 
 8402 · תִּבְנִי
+
+Nature : personne

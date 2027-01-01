@@ -14,7 +14,7 @@
 
 ## Un bisnieto del viaje
 
-Cuando [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] parte hacia [[Mitsrayim|Mitsřayim]], se lleva a sus hijos y a sus nietos. Ḥèvèř es de una generación más todavía: es hijo de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], a su vez hijo de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. La lista solo nombra a cuatro personas de esa generación: él, su hermano [[Malkiʾel|Malkīʾél]] y los dos hijos de [[Perets-fils-de-Yehudah|Pèřèts]] (*Génesis* 46:12 y 46:17).
+Cuando [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] parte hacia [[Mitsrayim|Mitsřayim]], se lleva a sus hijos y a sus nietos. Ḥèvèř es de una generación más todavía: es hijo de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], a su vez hijo de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. La lista solo nombra a cuatro personas de esa generación: él, su hermano [[Malkiʾel|MalkīʾÉl]] y los dos hijos de [[Perets-fils-de-Yehudah|Pèřèts]] (*Génesis* 46:12 y 46:17).
 
 ## Su casa
 
@@ -26,7 +26,7 @@ A orillas del [[Yarden|Yařdén]], sus descendientes forman un clan de la tribu 
 
 Su casa: [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], su padre.
 
-Su hermano: [[Malkiʾel|Malkīʾél]].
+Su hermano: [[Malkiʾel|MalkīʾÉl]].
 
 Sus hijos: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]], [[Ḥotam-fils-de-Ḥever|Ḥōthām]] y [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]].
 
@@ -50,3 +50,5 @@ Otras tres personas lo llevan.
 — · חֶבֶר
 
 Varias personas llevan este nombre; el número 2268 es el de todas ellas.
+
+Nature : personne

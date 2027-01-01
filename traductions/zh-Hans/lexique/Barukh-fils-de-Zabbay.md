@@ -27,7 +27,7 @@
 另有三个人也叫这个名字。
 
 - [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh（巴¯噜¯赫），Kol-Ḥozèh（科勒-豁择°）的儿子]]
-- [[Barukh|Bāřūkh（巴¯噜¯赫），Néřiyyāhū（内哩伊雅¯胡¯）的儿子]]
+- [[Barukh|Bāřūkh（巴¯噜¯赫），NéřiYYāhū（内哩伊雅¯胡¯）的儿子]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh（巴¯噜¯赫），在誓约上盖印的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
@@ -41,3 +41,5 @@
 — · בָּרוּךְ
 
 叫这个名字的不止一个人；编号 1263 是他们共用的。
+
+Nature : personne

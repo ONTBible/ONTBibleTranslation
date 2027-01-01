@@ -14,7 +14,7 @@ Der Tote setzt sich auf und fängt an zu sprechen. Man weiß nicht, was er sagt.
 
 ## Seiner Mutter zurückgegeben
 
-„*Und er gab ihn seiner Mutter*“ (*Lukas* 7:15). Jahrhunderte früher hatte der **nāvīʾ** [[ʾEliyyahu|ʾÉliyyāhū]] den Sohn einer Witwe in [[Tsarefat|Tsāřəfath]] ins Leben zurückgebracht. Das Buch der Könige sagt dort dasselbe: „*Er gab ihn seiner Mutter*“ (*1. Könige* 17:23).
+„*Und er gab ihn seiner Mutter*“ (*Lukas* 7:15). Jahrhunderte früher hatte der **nāvīʾ** [[ʾEliyyahu|ʾÉliYYāhū]] den Sohn einer Witwe in [[Tsarefat|Tsāřəfath]] ins Leben zurückgebracht. Das Buch der Könige sagt dort dasselbe: „*Er gab ihn seiner Mutter*“ (*1. Könige* 17:23).
 
 Die Leute haben Angst. Sie sagen, dass ein großer **nāvīʾ**, ein Mann, der das Wort von **YHWH** trägt, unter ihnen aufgestanden ist (*Lukas* 7:16). Die Mutter selbst sagt in dieser Erzählung nichts. Man weiß nicht, was aus ihr und ihrem Sohn geworden ist.
 
@@ -25,3 +25,5 @@ Die Leute haben Angst. Sie sagen, dass ein großer **nāvīʾ**, ein Mann, der d
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

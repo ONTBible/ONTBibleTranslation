@@ -32,3 +32,5 @@ The neighbouring towns: [[ʾOno|ʾŌnō]], [[Tsevoʿim|Tsəvoʿīm]]. The one wh
 ## Source
 
 2307 · חָדִיד
+
+Nature : lieu

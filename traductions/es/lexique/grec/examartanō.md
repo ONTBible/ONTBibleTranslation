@@ -10,7 +10,7 @@
 
 El tirador apunta, y la flecha pasa de largo. El griego dice *hamartanō*, errar el blanco. El verbo (*examartanō* / ἐξαμαρτάνω) le añade *ex-* delante. Se dice del tiro fallido, y también de la falta cometida contra alguien.
 
-[[Mikhaʾel|Mīkhāʾél]] le anuncia a [[Shet|Shéth]] lo que vendrá al final de los tiempos, cuando se levante un pueblo **qādōsh**: «*ya no* errarán *el blanco ante él, porque el* **lév** *malo les será quitado*» (*Apocalipsis de Moisés*, capítulo 13). Se les dará otro **lév**, instruido en lo que es bueno.
+[[Mikhaʾel|MīkhāʾÉl]] le anuncia a [[Shet|Shéth]] lo que vendrá al final de los tiempos, cuando se levante un pueblo **qādōsh**: «*ya no* errarán *el blanco ante él, porque el* **lév** *malo les será quitado*» (*Apocalipsis de Moisés*, capítulo 13). Se les dará otro **lév**, instruido en lo que es bueno.
 
 ## Cómo lo sabemos
 

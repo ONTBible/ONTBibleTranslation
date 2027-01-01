@@ -20,7 +20,7 @@ Shəlomōth（シェ˘ロ゚モーㇲ゚）は、[[Shimʿi-ancêtre-d-ʾAsaf|Shi
 
 家：父[[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]（シㇺʿイー）。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の先祖かもしれません。
 
-兄弟：[[Ḥaziʾel|Ḥăzīʾél]]（ʿハ˘ズィーエーㇽ゚）、[[Haran-fils-de-Shimʿi|Hāřān]]（ハーラーン）。
+兄弟：[[Ḥaziʾel|ḤăzīʾÉl]]（ʿハ˘ズィーエーㇽ゚）、[[Haran-fils-de-Shimʿi|Hāřān]]（ハーラーン）。
 
 ## 同じ名の人
 
@@ -39,3 +39,5 @@ Shəlomōth（シェ˘ロ゚モーㇲ゚）は、[[Shimʿi-ancêtre-d-ʾAsaf|Shi
 — · שְׁלֹמוֹת
 
 この名を持つ人は何人もいます。8013番は、その全員に共通の番号です。
+
+Nature : personne

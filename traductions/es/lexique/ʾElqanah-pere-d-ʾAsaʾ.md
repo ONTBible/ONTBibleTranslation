@@ -14,9 +14,9 @@
 
 ## En las aldeas de Nətofāh
 
-La lista de los [[Lewi|Ləwiyyim]] termina con él: «[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*, hijo de [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], hijo de ʾÈlqānāh, que vive en las aldeas de [[Netofah|Nətofāthī]]*» (*1 Crónicas* 9:16). ¿Quién vive allí? ¿ʾÈlqānāh, nombrado justo antes, o su nieto [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], de quien habla el versículo? La frase permite las dos cosas.
+La lista de los [[Lewi|Ləwiyyim]] termina con él: «[[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]*, hijo de [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], hijo de ʾÈlqānāh, que vive en las aldeas de [[Netofah|Nətofāthī]]*» (*1 Crónicas* 9:16). ¿Quién vive allí? ¿ʾÈlqānāh, nombrado justo antes, o su nieto [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]], de quien habla el versículo? La frase permite las dos cosas.
 
-[[Netofah|Nətofāh]] se cita con [[Beit-Leḥem|Béth Lèḥèm]] en el recuento de las familias que volvieron de [[Bavel|Bāvèl]] (*Nehemías* 7:26). Muchos [[Lewi|Ləwiyyim]] se llamaron ʾÈlqānāh. El más conocido es [[ʾElqanah-fils-de-Yeroḥam|el padre de Shəmūʾél]].
+[[Netofah|Nətofāh]] se cita con [[Beit-Leḥem|Béth Lèḥèm]] en el recuento de las familias que volvieron de [[Bavel|Bāvèl]] (*Nehemías* 7:26). Muchos [[Lewi|Ləwiyyim]] se llamaron ʾÈlqānāh. El más conocido es [[ʾElqanah-fils-de-Yeroḥam|el padre de ShəmūʾÉl]].
 
 ## Ver también
 
@@ -45,3 +45,5 @@ Otras siete personas lo llevan.
 — · אֶלְקָנָה
 
 Varias personas llevan este nombre; el número 511 es el de todas ellas.
+
+Nature : personne

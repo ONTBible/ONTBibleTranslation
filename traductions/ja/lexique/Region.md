@@ -35,3 +35,5 @@ Rēgion（レーギオン′）は[[Italia]]（イタリ゚ア′）の先端、
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

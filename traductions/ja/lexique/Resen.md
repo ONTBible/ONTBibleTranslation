@@ -39,3 +39,5 @@
 ## Source
 
 7449 · רֶסֶן
+
+Nature : lieu

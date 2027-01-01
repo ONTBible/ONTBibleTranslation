@@ -12,7 +12,7 @@ Das Korn liegt in der Erde, ein Trieb kommt heraus. Das ist (*blastanō* / βλ�
 
 In einem Gleichnis hat ein Mann den Samen ausgeworfen. Er schläft, er steht auf, Nacht und Tag, „*und der Same* blasta *und wächst in die Höhe, er weiß selbst nicht, wie*“ (*Markus* 4:27).
 
-Das Verb hat auch eine aktive, spätere Bedeutung: wachsen lassen. Nach dem Gebet von [[ʾEliyyahu|ʾÉliyyāhū]] „*gaben die* **shāmayim** *Regen, und die* **ʾèřèts** eblastēsen *ihre Frucht*“ (*Jakobus* 5:18). Diesmal bringt die Erde etwas hervor.
+Das Verb hat auch eine aktive, spätere Bedeutung: wachsen lassen. Nach dem Gebet von [[ʾEliyyahu|ʾÉliYYāhū]] „*gaben die* **shāmayim** *Regen, und die* **ʾèřèts** eblastēsen *ihre Frucht*“ (*Jakobus* 5:18). Diesmal bringt die Erde etwas hervor.
 
 Am meisten überrascht die Stelle, an der es um ein abgeschnittenes Stück Holz geht. Der Hebräerbrief zählt zum Inhalt der Lade der **bəřīth** „*den Stab* von [[ʾAharon|ʾAhăřon]], *der gesprosst hatte*“ (*Hebräer* 9:4). *Numeri* 17:23 (17:8) erzählt davon: die Knospe, die Blüte, dann die Mandeln.
 

@@ -14,15 +14,15 @@
 
 ## The seventh of the fourteen
 
-The [[Lewi|Ləwiyyim]] who answer [[Ḥizqiyyahu|Ḥizqiyyāhū]] come two by two, family by family. Shimřī and [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] represent the sons of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chronicles* 29:13). Shimřī is the seventh name on the list. With the others, he gathers his brothers, prepares himself, then goes in to purify the house of **YHWH** (*2 Chronicles* 29:15).
+The [[Lewi|Ləwiyyim]] who answer [[Ḥizqiyyahu|ḤizqiYYāhū]] come two by two, family by family. Shimřī and [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl]] represent the sons of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chronicles* 29:13). Shimřī is the seventh name on the list. With the others, he gathers his brothers, prepares himself, then goes in to purify the house of **YHWH** (*2 Chronicles* 29:15).
 
 ## The same name
 
 Three other people bear it.
 
-- [[Shimri-fils-de-Shemaʿyah|Shimřī, son of Shəmaʿyāh]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī, son of ShəmaʿYāh]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, son of Ḥosāh]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī, father of Yədīʿăʾél]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī, father of YədīʿăʾÉl]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Three other people bear it.
 — · שִׁמְרִי
 
 Several people bear this name; the number 8113 belongs to all of them.
+
+Nature : personne

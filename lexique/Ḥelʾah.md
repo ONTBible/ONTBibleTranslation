@@ -22,7 +22,7 @@ Le verset suivant commence par [[Qots|Qōts]], sans dire de qui il est le fils. 
 
 Son **ʾīsh** : [[ʾAshḥur|ʾAshḥūř]].
 
-Ses enfants : [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] et [[Qots|Qōts]].
+Ses enfants : [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] et [[ʾEtnan|ʾÈthnan]] ; peut-être aussi [[Qots|Qōts]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Ses enfants : [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthn
 ## Source
 
 2458 · חֶלְאָה
+
+Nature : personne

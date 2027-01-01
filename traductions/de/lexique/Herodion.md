@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Grüßt Hērōdiōn, meinen Verwandten*“ (*Römer* 16:11). In derselben Liste nennt er auch [[Andronikos]] und [[Iounia]] so (*Römer* 16:7).
 
-Das griechische Wort kann jemanden aus der Familie meinen. Es kann auch jemanden aus demselben Volk meinen: Weiter oben im Brief nennt [[Shaʾul-de-Tarsos|Shāʾūl]] alle aus [[Yisraʾel|Yisřāʾél]] „*meine Verwandten*“ (*Römer* 9:3-4). Hērōdiōn war also trotz seines griechischen Namens wohl aus [[Yisraʾel|Yisřāʾél]].
+Das griechische Wort kann jemanden aus der Familie meinen. Es kann auch jemanden aus demselben Volk meinen: Weiter oben im Brief nennt [[Shaʾul-de-Tarsos|Shāʾūl]] alle aus [[Yisraʾel|YisřāʾÉl]] „*meine Verwandten*“ (*Römer* 9:3-4). Hērōdiōn war also trotz seines griechischen Namens wohl aus [[Yisraʾel|YisřāʾÉl]].
 
 ## Woher wir das wissen
 
@@ -28,3 +28,5 @@ Das griechische Wort kann jemanden aus der Familie meinen. Es kann auch jemanden
 G2267 · Ἡρῳδίων
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἡρωδίων.
+
+Nature : personne

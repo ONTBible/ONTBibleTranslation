@@ -12,7 +12,7 @@
 
 Un higo recogido en su momento es (*hōraios* / ὡραῖος). La palabra viene de *hōra*, la estación. Se dice de la fruta madura, del cordero de un año, del pescado salado cuando toca. De ahí pasó a la belleza: ==es bello lo que está en su hora.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] la emplea al citar a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*¡Qué* hōraioi *son los pies de los que anuncian las cosas buenas!*» (*Romanos* 10:15). El hebreo dice que esos pies son hermosos sobre las montañas (*Isaías* 52:7). El griego puede añadir que llegan a tiempo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] la emplea al citar a [[Yeshaʿyahu|YəshaʿYāhū]]: «*¡Qué* hōraioi *son los pies de los que anuncian las cosas buenas!*» (*Romanos* 10:15). El hebreo dice que esos pies son hermosos sobre las montañas (*Isaías* 52:7). El griego puede añadir que llegan a tiempo.
 
 Una puerta del Templo lleva también este nombre, *Hōraia*, «la Hermosa». Cada día dejan delante de ella a un hombre cojo de nacimiento, para que pida limosna (*Hechos de los Apóstoles* 3:2).
 

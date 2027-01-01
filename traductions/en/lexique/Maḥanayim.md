@@ -15,9 +15,9 @@
 
 ## The place
 
-It is ==east of the [[Yařdén]]==, in [[Gilʿād]], on the border between Gad and [[Menashsheh|Mənashshèh]] (*Joshua* 13:26, 30). On the way back, it stands between the heap of stones raised with [[Lāvān]] and the ford of [[Peniʾel|Pənīʾél]]: ==the **malʾākhīm** first, the **ʾīsh** of the night next==.
+It is ==east of the [[Yařdén]]==, in [[Gilʿād]], on the border between Gad and [[Menashsheh|Mənashshèh]] (*Joshua* 13:26, 30). On the way back, it stands between the heap of stones raised with [[Lāvān]] and the ford of [[Peniʾel|PənīʾÉl]]: ==the **malʾākhīm** first, the **ʾīsh** of the night next==.
 
-==We do not know for certain where it was.== Two archaeologists, Israel Finkelstein and Tallay Ornan, proposed in 2024 a hill in Jordan, Tall adh-Dhahab al-Gharbi. Another hill, a smaller one, rises close by; that would be [[Peniʾel|Pənīʾél]]. On the first, engraved blocks of stone have been found: a lion, a palm tree, lyre players. They see in it the residence of a king of [[Yisraʾel|Yisřāʾél]], in the 8th century BCE.
+==We do not know for certain where it was.== Two archaeologists, Israel Finkelstein and Tallay Ornan, proposed in 2024 a hill in Jordan, Tall adh-Dhahab al-Gharbi. Another hill, a smaller one, rises close by; that would be [[Peniʾel|PənīʾÉl]]. On the first, engraved blocks of stone have been found: a lion, a palm tree, lyre players. They see in it the residence of a king of [[Yisraʾel|YisřāʾÉl]], in the 8th century BCE.
 
 ## What the corpus does with it
 
@@ -33,7 +33,7 @@ Later, under [[Shelomoh|Shəlomoh]], the town is the seat of one of his twelve g
 
 The one who names the place: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-The stages of the same return: the heap of stones of [[Lāvān]], then the ford of [[Peniʾel|Pənīʾél]].
+The stages of the same return: the heap of stones of [[Lāvān]], then the ford of [[Peniʾel|PənīʾÉl]].
 
 Those who take refuge there: [[Dāwid]], fleeing [[ʾAvshālōm]].
 
@@ -46,3 +46,5 @@ Those who take refuge there: [[Dāwid]], fleeing [[ʾAvshālōm]].
 ## Source
 
 4266 · מַחֲנַיִם
+
+Nature : lieu

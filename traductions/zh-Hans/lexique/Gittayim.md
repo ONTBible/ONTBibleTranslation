@@ -27,3 +27,5 @@
 ## Source
 
 1664 · גִּתַּיִם
+
+Nature : lieu

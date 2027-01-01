@@ -15,13 +15,13 @@
 
 ## The first one named
 
-Yəʿūsh opens the list of the sons of [[Reḥavʿam|Řəḥavʿām]]. His mother is [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], the first wife named (*2 Chronicles* 11:19). So he is perhaps the eldest. Yet he will not become **mèlèkh**. His father prefers [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], the son of another wife, and puts him at the head of his brothers so that he may reign (*2 Chronicles* 11:22). The Bible does not say how Yəʿūsh took it.
+Yəʿūsh opens the list of the sons of [[Reḥavʿam|Řəḥavʿām]]. His mother is [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], the first wife named (*2 Chronicles* 11:19). So he is perhaps the eldest. Yet he will not become **mèlèkh**. His father prefers [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], the son of another wife, and puts him at the head of his brothers so that he may reign (*2 Chronicles* 11:22). The Bible does not say how Yəʿūsh took it.
 
 ## See also
 
 Parents: [[Reḥavʿam|Řəḥavʿām]], the father, and [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], the mother.
 
-Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## The same name
 
@@ -43,3 +43,5 @@ Four other people bear it.
 — · יְעוּשׁ
 
 Several people bear this name; the number 3266 belongs to all of them.
+
+Nature : personne

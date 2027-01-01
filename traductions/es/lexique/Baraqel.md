@@ -27,7 +27,7 @@ El libro de *Ḥănōkh* hace la lista de los jefes que bajaron con [[Shemiḥaz
 
 Relee la lista de los que bajaron: casi todos sus nombres terminan en **ʾÉl**. Dejaron su lugar, y ==su nombre sigue hablando de aquel a quien dejaron==.
 
-El *Génesis* da otro ejemplo de ello, sin comentarlo. En la casa de [[Qayin]], dos hombres se llaman [[Meḥouyaʾel|Məḥūyāʾél]] y [[Metoushaʾel|Məthūshāʾél]] (*Génesis* 4:18). Su linaje acaba con un canto de venganza (4:23-24). Un maestro antiguo, Rabbi Yehoshua ben Lévi, oyó en [[Meḥouyaʾel|Məḥūyāʾél]] el verbo *māḥāh*, borrar, y es Dios quien habla: «*los borro del mundo*». Es un juego de palabras, no una etimología. Pero dice lo que muestran los dos relatos: ==llevar **ʾÉl** en el nombre no protegió a nadie==.
+El *Génesis* da otro ejemplo de ello, sin comentarlo. En la casa de [[Qayin]], dos hombres se llaman [[Meḥouyaʾel|MəḥūyāʾÉl]] y [[Metoushaʾel|MəthūshāʾÉl]] (*Génesis* 4:18). Su linaje acaba con un canto de venganza (4:23-24). Un maestro antiguo, Rabbi Yehoshua ben Lévi, oyó en [[Meḥouyaʾel|MəḥūyāʾÉl]] el verbo *māḥāh*, borrar, y es Dios quien habla: «*los borro del mundo*». Es un juego de palabras, no una etimología. Pero dice lo que muestran los dos relatos: ==llevar **ʾÉl** en el nombre no protegió a nadie==.
 
 ## Ver también
 
@@ -41,7 +41,7 @@ Lo que es: uno de los **ʿīřīn**. Y los que nacieron de ellos: los **gibbaray
 - [*The Book of Enoch*, traducción de R. H. Charles, capítulo 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) y [capítulo 8](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08), para la lista de los jefes y para lo que enseñan.
 - [James R. Davila, introducción al *Libro de los Gigantes*, en *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volumen 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel es allí el padre de Mahaway, bajo su nombre arameo y bajo su nombre persa.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בָּרָק, para el relámpago y las palabras vecinas.
-- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), la gran recopilación de los antiguos maestros sobre el Génesis, para el juego de palabras sobre Məḥūyāʾél.
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), la gran recopilación de los antiguos maestros sobre el Génesis, para el juego de palabras sobre MəḥūyāʾÉl.
 
 ## Source
 
@@ -50,3 +50,5 @@ Lo que es: uno de los **ʿīřīn**. Y los que nacieron de ellos: los **gibbaray
 Langue : araméen
 
 El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203, y la lista de los jefes en el libro de Henoc arameo). No aparece en ningún libro del texto hebreo: por eso no tiene número.
+
+Nature : messager

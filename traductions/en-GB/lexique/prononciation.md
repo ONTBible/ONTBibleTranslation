@@ -112,7 +112,7 @@ These are easy to say. Only the spelling can mislead you.
 - *sh*: as in “ship”. *Shabbāth* begins like “shark”.
 - *ts*: in a single movement, as at the end of “cats”. English keeps it for the end of a word; Hebrew can begin with it.
 - *w*: the *w* of “week”, with rounded lips. *Dāwid*: *dah-WEED*.
-- *y*: as in “yes”. [[Yisraʾel|Yisřāʾél]].
+- *y*: as in “yes”. [[Yisraʾel|YisřāʾÉl]].
 - *h*: a real breath, as in “house”. It is heard in the middle of a word too: *ʾĔlohīm* is said *ʾeh-loh-HEEM*, and not “elo-eem”. At the end of a word, it is almost never heard.
 - *g*: always hard, as in “garden”, even before *i* and *é*: **gibbōř**.
 - *s*: always the one in “sun”, even between two vowels: **ḥèsèd** is not “hezed”.

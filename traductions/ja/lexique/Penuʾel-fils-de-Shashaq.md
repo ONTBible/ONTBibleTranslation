@@ -1,4 +1,4 @@
-# Pənūʾél（ペ˘ヌーエーㇽ゚）、Shāshāq（シャーシャーʿㇰ）の息子
+# PənūʾÉl（ペ˘ヌーエーㇽ゚）、Shāshāq（シャーシャーʿㇰ）の息子
 
 ## 発音
 
@@ -10,26 +10,26 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Pənūʾél* / פְּנוּאֵל)（ペ˘ヌーエーㇽ゚）。この名は「神の顔」という意味です。
+(*PənūʾÉl* / פְּנוּאֵל)（ペ˘ヌーエーㇽ゚）。この名は「神の顔」という意味です。
 
 ## Yaʿăqov（ヤʿア˘ʿコヴ）がつけた名
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は、[[Yarden|Yařdén]]（ヤㇽデーン）に近いある場所で一晩じゅう格闘し、そのあとでそこをこう名づけました。「*わたしは見た*、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）を、*顔と顔を合わせて*」（*創世記* 32:31 (32:30)）。
 
-ここでは人の名です。[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の十一人の息子の最後の人です（*歴代誌上* 8:25）。昔の書記たちは、Pənīʾél（ペ˘ニーエーㇽ゚）とPənūʾél（ペ˘ヌーエーㇽ゚）という二つの書き方を残しました。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の物語にも、この二つの形があります。
+ここでは人の名です。[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の十一人の息子の最後の人です（*歴代誌上* 8:25）。昔の書記たちは、PənīʾÉl（ペ˘ニーエーㇽ゚）とPənūʾél（ペ˘ヌーエーㇽ゚）という二つの書き方を残しました。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の物語にも、この二つの形があります。
 
 ## あわせて読む
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Penuʾel-pere-de-Gedor|Pənūʾél（ペ˘ヌーエーㇽ゚）、Gədoř（ゲ˘ドㇽ）の父]]
-- [[Penuʾel|Pənūʾél（ペ˘ヌーエーㇽ゚）、Ḥannāh（ʿハンナー）の父]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl（ペ˘ヌーエーㇽ゚）、Gədoř（ゲ˘ドㇽ）の父]]
+- [[Penuʾel|PənūʾÉl（ペ˘ヌーエーㇽ゚）、Ḥannāh（ʿハンナー）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · פְּנוּאֵל
 
 この名を持つ人は何人もいます。6439番は、その全員に共通の番号です。
+
+Nature : personne

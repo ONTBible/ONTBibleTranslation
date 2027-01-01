@@ -1,4 +1,4 @@
-# ʿAzřīʾél, father of Səřāyāhū
+# ʿAzřīʾÉl, father of SəřāYāhū
 
 ## Pronunciation
 
@@ -10,24 +10,24 @@
 
 ## The **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל) means “my help is **ʾÉl**”.
+(*ʿAzřīʾÉl* / עַזְרִיאֵל) means “my help is **ʾÉl**”.
 
 ## A name in an arrest order
 
-The son of ʿAzřīʾél, [[Serayahu|Səřāyāhū]], serves the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. With two others, he has to seize [[Barukh|Bāřūkh]] and [[Yirmeyahu|Yiřməyāhū]] after the matter of the burned scroll (*Jeremiah* 36:26). They will not find them.
+The son of ʿAzřīʾÉl, [[Serayahu|SəřāYāhū]], serves the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. With two others, he has to seize [[Barukh|Bāřūkh]] and [[Yirmeyahu|YiřməYāhū]] after the matter of the burned scroll (*Jeremiah* 36:26). They will not find them.
 
 Of the father, the text keeps only the name.
 
 ## See also
 
-Son: [[Serayahu|Səřāyāhū]].
+Son: [[Serayahu|SəřāYāhū]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél of the tribe of Mənashshèh]]
-- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél of the tribe of Naftālī]]
+- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl of the tribe of Mənashshèh]]
+- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl of the tribe of Naftālī]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · עַזְרִיאֵל
 
 Several people bear this name; the number 5837 belongs to all of them.
+
+Nature : personne

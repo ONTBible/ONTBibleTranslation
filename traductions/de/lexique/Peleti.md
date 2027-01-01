@@ -13,7 +13,7 @@
 
 ## Die Leibwache des Königs
 
-Die Pəléthī werden nie allein genannt. Es heißt immer „*die [[Kereti|Kəřéthī]] und die Pəléthī*“. Es sind die Soldaten, die [[Dawid|Dāwid]] persönlich unterstehen. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] befehligt sie (*2. Samuel* 8:18).
+Die Pəléthī werden nie allein genannt. Es heißt immer „*die [[Kereti|Kəřéthī]] und die Pəléthī*“. Es sind die Soldaten, die [[Dawid|Dāwid]] persönlich unterstehen. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] befehligt sie (*2. Samuel* 8:18).
 
 Viele Könige des Altertums vertrauten ihre Bewachung Fremden an: Solche Männer hängen von keinem Stamm ab, nur vom König. Das ist wohl auch hier der Fall.
 
@@ -27,7 +27,7 @@ Und als [[Dawid|Dāwid]], sehr alt, seinen Nachfolger bestimmt, sind sie es, die
 
 ## Siehe auch
 
-Der Befehlshaber: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Der König: [[Dawid|Dāwid]].
+Der Befehlshaber: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. Der König: [[Dawid|Dāwid]].
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Der Befehlshaber: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Der König: [[Da
 ## Source
 
 6432 · פְּלֵתִי
+
+Nature : peuple

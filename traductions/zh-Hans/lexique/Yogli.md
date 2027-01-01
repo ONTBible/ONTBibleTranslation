@@ -26,3 +26,5 @@ Yoglī（约格利¯）属于 [[Dan|Dān]]（达¯恩）支派。我们知道他
 ## Source
 
 3020 · יׇגְלִי
+
+Nature : personne

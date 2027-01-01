@@ -22,7 +22,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）在坑底的时候，路过的有 Midyān（米德雅¯恩）的商人（*创世记* 37:28）。后来 [[Mosheh|Moshèh]]（摩榭°）躲避 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（帕尔俄°），在“*Midyān（米德雅¯恩）地*”一口井旁边停下（*出埃及记* 2:15）。那地方的 **kohén**（科亥恩）有七个女儿，其中一个成了 [[Mosheh|Moshèh]]（摩榭°）的 **ʾishshāh**（以什沙¯°）。
 
-到了 [[Gidʿon|Gidʿōn]]（吉德俄¯恩）的时代，就是这个民族，田里刚撒完种，就上来攻打 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒；*士师记* 6:3）。==照名单说，这些人都出自 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的一个儿子。==
+到了 [[Gidʿon|Gidʿōn]]（吉德俄¯恩）的时代，就是这个民族，田里刚撒完种，就上来攻打 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒；*士师记* 6:3）。==照名单说，这些人都出自 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的一个儿子。==
 
 ## 在希腊文里
 
@@ -36,7 +36,7 @@
 
 父母：父亲 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆），母亲 [[Qeturah|Qətūřāh]]（客图¯喇¯°）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Zimran|Zimřān]]（济姆喇¯恩）、[[Yoqshan|Yoqshān]]（约刻沙¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Yishbaq|Yishbāq]]（易什巴¯刻）和 [[Shuaḥ|Shūaḥ]]（舒¯娅合）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Zimran|Zimřān]]（济姆喇¯恩）、[[Yoqshan|Yoqshān]]（约刻沙¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Yishbaq|Yishbāq]]（易什巴¯刻）和 [[Shuaḥ|Shūaḥ]]（舒¯娅合）。
 
 儿女：[[ʿEfah-fils-de-Midyan|ʿÉfāh]]（蔼法¯°）、[[ʿEfer-fils-de-Midyan|ʿÉfèř]]（蔼斐尔）、[[Ḥanokh-fils-de-Midyan|Ḥănokh]]（海˘诺赫）、[[ʾAvidaʿ|ʾĂvīdāʿ]]（阿˘维¯达¯鄂）和 [[ʾEldaʿah|ʾÈldāʿāh]]（艾勒达¯亚¯°）。
 
@@ -53,3 +53,5 @@
 G3099 · Μαδιάμ
 
 编号 4080 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne · peuple · lieu

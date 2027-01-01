@@ -53,3 +53,5 @@ Three other people bear it.
 — · בַּעֲנָה
 
 Several people bear this name; the number 1196 belongs to all of them.
+
+Nature : personne

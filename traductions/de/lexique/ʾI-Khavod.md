@@ -15,13 +15,13 @@
 
 ## Geboren am Tag der Katastrophe
 
-Das Heer von [[Yisraʾel|Yisřāʾél]] ist geschlagen. Seine Feinde, die [[Pelishtim|Pəlishtīm]], haben die Lade von **YHWH** genommen. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], der Vater des Kindes, ist im Kampf gefallen. Auch sein Großvater [[ʿEli-kohen-à-Shiloh|ʿÉlī]] ist eben gestorben.
+Das Heer von [[Yisraʾel|YisřāʾÉl]] ist geschlagen. Seine Feinde, die [[Pelishtim|Pəlishtīm]], haben die Lade von **YHWH** genommen. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], der Vater des Kindes, ist im Kampf gefallen. Auch sein Großvater [[ʿEli-kohen-à-Shiloh|ʿÉlī]] ist eben gestorben.
 
 Seine Mutter bringt ihn zur Welt, als man ihr das alles sagt. Die Frauen machen ihr Mut: „*Hab keine Angst, du hast einen Sohn zur Welt gebracht*“ (*1. Samuel* 4:20). Sie antwortet nicht.
 
 ## Der Name, den seine Mutter gibt
 
-Bevor sie stirbt, benennt sie den Jungen und sagt, warum: ==„*Die **kāvōd** ist fort aus [[Yisraʾel|Yisřāʾél]] in die Verbannung gegangen, denn die Lade von **ʾĔlohīm** ist genommen*“== (*1. Samuel* 4:22).
+Bevor sie stirbt, benennt sie den Jungen und sagt, warum: ==„*Die **kāvōd** ist fort aus [[Yisraʾel|YisřāʾÉl]] in die Verbannung gegangen, denn die Lade von **ʾĔlohīm** ist genommen*“== (*1. Samuel* 4:22).
 
 Über sein Leben weiß man nichts. Sein Name kommt noch einmal vor, um seinen Bruder [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]] einzuordnen (*1. Samuel* 14:3).
 
@@ -39,3 +39,5 @@ Der Bruder: [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]].
 ## Source
 
 350 · אִי־כָבוֹד
+
+Nature : personne

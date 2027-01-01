@@ -14,7 +14,7 @@
 
 ## Le fils d'une veuve
 
-[[Shelomoh|Shəlomoh]] construit la maison de **YHWH**. Il fait venir Ḥīřām de [[Tsor|Tsoř]], une ville étrangère au bord de la mer. Son père, un homme de [[Tsor|Tsoř]], travaillait déjà le bronze. Sa mère est une veuve de la tribu de [[Naftali|Naftālī]] (*1 Rois* 7:14). *2 Chroniques* 2:13 (2:14) la rattache à la tribu de [[Dan|Dān]] ; les deux livres ne s'accordent pas.
+[[Shelomoh|Shəlomoh]] construit la maison de **YHWH**. Il fait venir Ḥīřām de [[Tsor|Tsoř]], une ville étrangère au bord de la mer. [[Le-pere-de-Ḥiram-l-artisan|Son père]], un homme de [[Tsor|Tsoř]], travaillait déjà le bronze. [[La-mere-de-Ḥiram-l-artisan|Sa mère]] est une veuve de la tribu de [[Naftali|Naftālī]] (*1 Rois* 7:14). *2 Chroniques* 2:13 (2:14) la rattache à la tribu de [[Dan|Dān]] ; les deux livres ne s'accordent pas.
 
 Il est « *rempli de sagesse, d'intelligence et de connaissance* », et tout ce savoir est dans ses mains : il sait faire n'importe quel ouvrage de bronze.
 
@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · חִירָם
 
 Plusieurs personnes portent ce nom ; le numéro 2438 est le leur à toutes.
+
+Nature : personne

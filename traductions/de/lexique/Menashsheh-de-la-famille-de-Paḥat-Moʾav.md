@@ -23,7 +23,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh aus der Familie von Ḥāshum]]
 - [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · מְנַשֶּׁה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4519 gehört ihnen allen.
+
+Nature : personne

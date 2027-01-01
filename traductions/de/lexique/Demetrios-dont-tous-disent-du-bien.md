@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 G1216 · Δημήτριος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Δημήτριος.
+
+Nature : personne

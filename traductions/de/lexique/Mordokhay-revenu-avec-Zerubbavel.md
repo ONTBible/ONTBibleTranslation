@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · מׇרְדֳּכַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 4782 gehört ihnen allen.
+
+Nature : personne

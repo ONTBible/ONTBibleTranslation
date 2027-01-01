@@ -1,4 +1,4 @@
-# Yiřməyāhū, tenth of the leaders of Gād
+# YiřməYāhū, tenth of the leaders of Gād
 
 ## Pronunciation
 
@@ -11,22 +11,22 @@
 
 ## The **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) perhaps means “Yāhū unties”. *Yāhū* is a short form of **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ) perhaps means “Yāhū unties”. *Yāhū* is a short form of **YHWH**.
 
 ## The tenth
 
-“*Yiřməyāhū, the tenth; [[Makhbannay]], the eleventh*” (*1 Chronicles* 12:14 (12:13)). The list of the leaders of [[Gad-fils-de-Yaʿaqov|Gād]] ends on these two names.
+“*YiřməYāhū, the tenth; [[Makhbannay]], the eleventh*” (*1 Chronicles* 12:14 (12:13)). The list of the leaders of [[Gad-fils-de-Yaʿaqov|Gād]] ends on these two names.
 
-The fifth leader was already called [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]. Hebrew writes the short name for one and the long name for the other. Is it chance, or a way of not mixing them up? The text does not say. Both are called “*commanders of the army*” (*1 Chronicles* 12:15 (12:14)).
+The fifth leader was already called [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]]. Hebrew writes the short name for one and the long name for the other. Is it chance, or a way of not mixing them up? The text does not say. Both are called “*commanders of the army*” (*1 Chronicles* 12:15 (12:14)).
 
 ## The same name
 
 Four other people bear it.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū of Livnāh]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, archer of Binyāmin]]
-- [[Yirmeyahu|Yiřməyāhū, son of Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, son of Ḥăvatstsinyāh]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū of Livnāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, archer of Binyāmin]]
+- [[Yirmeyahu|YiřməYāhū, son of ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, son of Ḥăvatstsinyāh]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · יִרְמְיָהוּ
 
 Several people bear this name; the number 3414 belongs to all of them.
+
+Nature : personne

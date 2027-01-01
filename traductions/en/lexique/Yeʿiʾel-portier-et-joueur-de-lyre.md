@@ -1,4 +1,4 @@
-# Yəʿīʾél, gatekeeper and lyre player
+# YəʿīʾÉl, gatekeeper and lyre player
 
 ## Pronunciation
 
@@ -10,32 +10,32 @@
 
 ## The **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
+(*YəʿīʾÉl* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
 
 ## Guarding and playing
 
-Yəʿīʾél closes the list of musicians chosen to accompany the ark of **YHWH**. The verse ends with “*the gatekeepers*” (*1 Chronicles* 15:18). This word refers at least to the last two named, Yəʿīʾél and [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]].
+YəʿīʾÉl closes the list of musicians chosen to accompany the ark of **YHWH**. The verse ends with “*the gatekeepers*” (*1 Chronicles* 15:18). This word refers at least to the last two named, YəʿīʾÉl and [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]].
 
 But he also has a lyre, with five other men (*1 Chronicles* 15:21). So the same man guards the entrance and plays for **YHWH**.
 
 ## A faithful companion
 
-Where [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] is found, Yəʿīʾél is not far away. In the procession, two gatekeepers watch over the ark: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and a certain Yəḥiyyāh (*1 Chronicles* 15:24). It is perhaps the same man, with a slightly different name. The text does not say.
+Where [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] is found, YəʿīʾÉl is not far away. In the procession, two gatekeepers watch over the ark: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and a certain YəḥiYYāh (*1 Chronicles* 15:24). It is perhaps the same man, with a slightly different name. The text does not say.
 
-When the ark is in its tent, the two names are again side by side, at the end of the list of musicians (*1 Chronicles* 16:5). Another Yəʿīʾél is mentioned at the beginning of the same verse. This is probably [[Yaʿaziʾel|Yaʿăzīʾél]], whose name would have been miscopied.
+When the ark is in its tent, the two names are again side by side, at the end of the list of musicians (*1 Chronicles* 16:5). Another YəʿīʾÉl is mentioned at the beginning of the same verse. This is probably [[Yaʿaziʾel|YaʿăzīʾÉl]], whose name would have been miscopied.
 
 ## The same name
 
 Eight other people bear it.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél of the family of ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél of the family of Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, leader in the tribe of Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, leader of the Ləwiyyim under Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant of ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, son of Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, son of Ḥōthām]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe of ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl of the family of ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl of the family of Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, leader in the tribe of Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, leader of the Ləwiyyim under YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant of ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, son of MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, son of Ḥōthām]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eight other people bear it.
 — · יְעִיאֵל
 
 Several people bear this name; the number 3273 belongs to all of them.
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## 互相应和的名字
 
-这一节写了 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的五个人，ʾÈlʿūzay（艾勒伍¯扎伊）是第一个（*历代志上* 12:6 (12:5)）。其中四个名字都在说上帝。这一个说：他是我的力量。[[Beʿalyah|Bəʿalyāh]]（伯亚勒雅¯°）说：他是主人。[[Shemaryahu|Shəmařyāhū]]（舍玛尔雅¯胡¯）说：他保守了。[[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]]（舍法特雅¯胡¯）说：他审断了。
+这一节写了 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的五个人，ʾÈlʿūzay（艾勒伍¯扎伊）是第一个（*历代志上* 12:6 (12:5)）。其中四个名字都在说上帝。这一个说：他是我的力量。[[Beʿalyah|BəʿalYāh]]（伯亚勒雅¯°）说：他是主人。[[Shemaryahu|ShəmařYāhū]]（舍玛尔雅¯胡¯）说：他保守了。[[Shefatyahu-archer-de-Binyamin|ShəfatYāhū]]（舍法特雅¯胡¯）说：他审断了。
 
 这些人来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），要为 [[Dawid|Dāwid]]（达¯威德）打仗。名字是父母早就起好的，那时谁也不知道他们会站在哪一边。
 
@@ -26,3 +26,5 @@
 ## Source
 
 498 · אֶלְעוּזַי
+
+Nature : personne

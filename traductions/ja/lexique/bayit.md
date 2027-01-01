@@ -46,7 +46,7 @@
 
 日本語で「家を継ぐ」と言えば、続けていくのは人のほうです。ここでは違います。==家を造ると言い出したのは、**YHWH**です。==
 
-「[[Dawid|Dāwid]]（ダーウィㇳ゙）の家」は、この血筋の名として残り、聖書の外にも出てきます。紀元前9世紀、アラムの王が石に文字を刻ませました。[[Dan|Dān]]（ダーン）で見つかったその石の上で、勝った者が、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の王と*byt dwd*の王を打ち破ったと誇っています。==敵から見ても、それは一つの家でした。==
+「[[Dawid|Dāwid]]（ダーウィㇳ゙）の家」は、この血筋の名として残り、聖書の外にも出てきます。紀元前9世紀、アラムの王が石に文字を刻ませました。[[Dan|Dān]]（ダーン）で見つかったその石の上で、勝った者が、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の王と*byt dwd*の王を打ち破ったと誇っています。==敵から見ても、それは一つの家でした。==
 
 ## YHWHの家
 
@@ -69,7 +69,8 @@
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
+kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

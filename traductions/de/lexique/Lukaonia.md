@@ -30,3 +30,5 @@ Die Städte: [[Lustra|Lustra]] und [[Derbe|Derbē]]. Der Mann, der geht: [[L-inf
 G3071 · Λυκαονία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

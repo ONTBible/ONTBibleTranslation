@@ -19,7 +19,7 @@ Man sieht ihn nie handeln. Er wird dreimal genannt, immer um zu sagen, wessen To
 
 ## Der Großvater zweier Stämme
 
-Pōtī-Fèřaʿ wird so der Schwiegervater von [[Yosef-fils-de-Yaʿaqov|Yōséf]], einem Hebräer, der kurz zuvor noch im Gefängnis saß. Seine Enkel, [[Menashsheh-fils-de-Yosef|Mənashshèh]] und [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], werden zwei Stämmen von [[Yisraʾel|Yisřāʾél]] ihren Namen geben (*Genesis* 46:20).
+Pōtī-Fèřaʿ wird so der Schwiegervater von [[Yosef-fils-de-Yaʿaqov|Yōséf]], einem Hebräer, der kurz zuvor noch im Gefängnis saß. Seine Enkel, [[Menashsheh-fils-de-Yosef|Mənashshèh]] und [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], werden zwei Stämmen von [[Yisraʾel|YisřāʾÉl]] ihren Namen geben (*Genesis* 46:20).
 
 Später zwingt der Hunger die Leute von [[Mitsrayim|Mitsřayim]], ihre Felder an [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] zu verkaufen. Die **kohănīm** des Landes aber behalten ihre, denn [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] ernährt sie (*Genesis* 47:22). Der Text sagt nicht, ob Pōtī-Fèřaʿ da noch lebte.
 
@@ -36,3 +36,5 @@ Die Tochter: [[ʾAsenat|ʾĀsənath]].
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

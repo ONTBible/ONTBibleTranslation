@@ -14,7 +14,7 @@
 
 ## 站对了一边
 
-[[Dawid|Dāwid]]（达¯威德）还没有死，[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）就自立为王。有些人没有跟从他，其中有一个 Shimʿī（席姆依¯；*列王纪上* 1:8）。
+[[Dawid|Dāwid]]（达¯威德）还没有死，[[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）就自立为王。有些人没有跟从他，其中有一个 Shimʿī（席姆依¯；*列王纪上* 1:8）。
 
 [[Shelomoh|Shəlomoh]]（舍罗摩°）作王的时候，有十二个管家供应王家的饮食，每人一年管一个月。管 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的是“[[ʾElaʾ|ʾÉlāʾ]]（埃拉¯′）*的儿子 Shimʿī*（席姆依¯）”（*列王纪上* 4:18）。也许就是同一个人，因为忠心得了奖赏。前面那一节没有写出他父亲的名字。
 
@@ -39,9 +39,9 @@
 - [[Shimʿi-fils-de-Gog|Shimʿī（席姆依¯），Gōg（戈¯格）的儿子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
@@ -58,3 +58,5 @@
 — · שִׁמְעִי
 
 叫这个名字的不止一个人；编号 8096 是他们共用的。
+
+Nature : personne

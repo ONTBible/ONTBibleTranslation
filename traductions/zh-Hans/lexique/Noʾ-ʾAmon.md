@@ -22,7 +22,7 @@
 
 [[Naḥum-le-naviʾ|Naḥūm]]（纳户¯姆）把这件事讲给 [[Ninweh|Nīnəwéh]]（尼¯讷卫°）听，那是 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的都城。他问它：“*你比 Noʾ ʾĀmōn（诺′·阿¯摩¯恩）强吗？*”（*那鸿书* 3:8）。你怎样待它，别人也会怎样待你。
 
-[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）和 [[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）宣告，它还要再受打击。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）把它的神也算了进去：“*我要惩罚 Noʾ 的 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]*（阿¯摩¯恩）”（*耶利米书* 46:25）。
+[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）和 [[Yeḥezqeʾl|YəḥèzqÉʾl]]（耶鹤兹楷′勒）宣告，它还要再受打击。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）把它的神也算了进去：“*我要惩罚 Noʾ 的 [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]]*（阿¯摩¯恩）”（*耶利米书* 46:25）。
 
 ## 另见
 
@@ -38,3 +38,5 @@
 ## Source
 
 4996 · נֹא
+
+Nature : lieu

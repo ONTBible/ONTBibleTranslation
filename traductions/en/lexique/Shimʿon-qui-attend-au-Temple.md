@@ -15,7 +15,7 @@
 
 ## A promise for him alone
 
-Shimʿōn lives in [[Yerushalayim|Yəřūshālayim]]. *Luke* gives neither his father, nor his trade, nor his age. He says that he is just, and attentive to **ʾĔlohīm**. He is waiting for “*the consolation*” of his people, [[Yisraʾel|Yisřāʾél]] (*Luke* 2:25): the day when it will be raised up again.
+Shimʿōn lives in [[Yerushalayim|Yəřūshālayim]]. *Luke* gives neither his father, nor his trade, nor his age. He says that he is just, and attentive to **ʾĔlohīm**. He is waiting for “*the consolation*” of his people, [[Yisraʾel|YisřāʾÉl]] (*Luke* 2:25): the day when it will be raised up again.
 
 The **Řūaḥ ha-Qodèsh**, the breath of **ʾĔlohīm**, rests on him. It has let him know one thing: he will not see death before he has seen the Anointed One of **YHWH**, in Greek the *Khristos* (*Luke* 2:26). An anointed one is a man who has been chosen, on whom oil has been poured.
 
@@ -74,3 +74,5 @@ Thirteen other people bear it, not counting [[Kefaʾ|Kéfāʾ]], who was first c
 G4826 · Συμεών
 
 This man comes to us only from the Greek of *Luke*, Συμεών. The Hebrew given here is the name that stands behind it.
+
+Nature : personne

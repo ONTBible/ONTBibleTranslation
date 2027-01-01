@@ -20,7 +20,7 @@ Yəřīmōth（イェ˘リーモーㇲ゚）は[[Heman-le-chanteur|Hémān]]（�
 
 家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
+兄弟：[[Buqqiyyahu|BuqqiYYāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|MattanYāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|ShəvūʾÉl]]（シェ˘ヴゥーエーㇽ゚）、[[Ḥananyah-fils-de-Heman|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## 同じ名の人
 
@@ -30,8 +30,8 @@ Yəřīmōth（イェ˘リーモーㇲ゚）は[[Heman-le-chanteur|Hémān]]（�
 - [[Yerimot-fils-de-Belaʿ|Yəřīmōth（イェ˘リーモーㇲ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
 - [[Yerimot-fils-de-Dawid|Yəřīmōth（イェ˘リーモーㇲ゚）、Dāwid（ダーウィㇳ゙）の息子]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth（イェ˘リーモーㇲ゚）、Mūshī（ムーシー）の息子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾél（ʿアㇲ゙リーエーㇽ゚）の息子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾÉl（ʿアㇲ゙リーエーㇽ゚）の息子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Yəřīmōth（イェ˘リーモーㇲ゚）は[[Heman-le-chanteur|Hémān]]（�
 — · יְרִימוֹת
 
 この名を持つ人は何人もいます。3406番は、その全員に共通の番号です。
+
+Nature : personne

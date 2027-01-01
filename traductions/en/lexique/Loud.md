@@ -48,3 +48,5 @@ Lūd
 3865 · לוּד
 
 This name is found in *Genesis* 10:22.
+
+Nature : personne · peuple

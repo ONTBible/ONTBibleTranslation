@@ -43,3 +43,5 @@ Sus hijos: [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midya
 ## Source
 
 6989 · קְטוּרָה
+
+Nature : personne

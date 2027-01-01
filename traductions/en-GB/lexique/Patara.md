@@ -35,3 +35,5 @@ Its country: [[Lukia]]. The other port of this country: [[Mura]]. The stops befo
 ## Source
 
 G3959 · Πάταρα
+
+Nature : lieu

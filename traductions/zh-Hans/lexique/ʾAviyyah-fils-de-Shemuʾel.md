@@ -1,4 +1,4 @@
-# ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子
+# ʾĂviYYāh（阿˘维伊雅¯°），ShəmūʾÉl（舍穆¯埃勒）的儿子
 
 ## 读音
 
@@ -11,36 +11,36 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）。这个名字的意思是“*Yāh* 是我的父亲”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂviYYāh* / אֲבִיָּה）（阿˘维伊雅¯°）。这个名字的意思是“*Yāh* 是我的父亲”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 在 Bəʾéř Shèvaʿ（伯埃尔·榭瓦鄂）断案
 
-[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）老了。他立自己的两个儿子在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）断案。ʾĂviyyāh（阿˘维伊雅¯°）是第二个，在 [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]（约¯埃勒）后面。他们坐堂的地方是 [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔·榭瓦鄂），在国土的最南边（*撒母耳记上* 8:2）。
+[[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）老了。他立自己的两个儿子在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）断案。ʾĂviYYāh（阿˘维伊雅¯°）是第二个，在 [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]（约¯埃勒）后面。他们坐堂的地方是 [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔·榭瓦鄂），在国土的最南边（*撒母耳记上* 8:2）。
 
 他们活得不像父亲。他们追着好处跑，“*收受礼物，扭曲 **mishpāt***（米什帕¯特）”，就是公正的判断（*撒母耳记上* 8:3）。
 
 ## 长老们的要求
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的长老们来找 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）。==你老了，他们说，你的儿子们又不走你的路：给我们一个 **mèlèkh**（麦列赫）吧==（*撒母耳记上* 8:5）。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）就这样有了第一位王，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的长老们来找 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）。==你老了，他们说，你的儿子们又不走你的路：给我们一个 **mèlèkh**（麦列赫）吧==（*撒母耳记上* 8:5）。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）就这样有了第一位王，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。
 
-ʾĂviyyāh（阿˘维伊雅¯°）又出现在 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）儿子们的名单里（*历代志上* 6:13 (6:28)）。那里没有提这件事。
+ʾĂviYYāh（阿˘维伊雅¯°）又出现在 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）儿子们的名单里（*历代志上* 6:13 (6:28)）。那里没有提这件事。
 
 ## 另见
 
-家人：父亲 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）。
+家人：父亲 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）。
 
-兄弟：[[Yoʾel-fils-de-Shemuʾel|Yōʾél]]（约¯埃勒）。
+兄弟：[[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]（约¯埃勒）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -54,3 +54,5 @@
 — · אֲבִיָּה
 
 叫这个名字的不止一个人；编号 29 是他们共用的。
+
+Nature : personne

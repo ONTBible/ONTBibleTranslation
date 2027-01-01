@@ -23,7 +23,7 @@ Only one verse names them, and it ==does not speak first of them, but of who nam
 
 ### Three times the same sentence
 
-The verse belongs to a passage that ==repeats the same act three times==, for three peoples who are neighbors of [[Yisřāʾél]]:
+The verse belongs to a passage that ==repeats the same act three times==, for three peoples who are neighbors of [[YisřāʾÉl]]:
 
 - [[Mōʾāv]] took the country of the [[ʾÉmīm]], as the [[Moʾav|Mōʾāvīm]] called them;
 - the sons of [[ʿAmmōn]] took that of the Zamzummīm;
@@ -50,3 +50,5 @@ Those who name them: the sons of [[ʿAmmōn]]. What they were: **řəfāʾīm**,
 2157 · זַמְזֻמִּים
 
 The name appears only once in the whole Hebrew text, in *Deuteronomy* 2:20, and in the plural.
+
+Nature : peuple

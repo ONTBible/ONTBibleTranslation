@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, arquero de Binyāmin
+# YaḥăzīʾÉl, arquero de Binyāmin
 
 ## Pronunciación
 
@@ -9,22 +9,22 @@
 
 ## El **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) significa «**ʾÉl** ve».
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) significa «**ʾÉl** ve».
 
 ## Un tirador de las dos manos
 
-Yaḥăzīʾél forma parte de la tropa de [[Binyamin|Binyāmin]] llegada a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:5 (12:4)). Estos hombres tienen el arco, la honda y las flechas. Se sirven «*de la derecha y de la izquierda*» (*1 Crónicas* 12:2).
+YaḥăzīʾÉl forma parte de la tropa de [[Binyamin|Binyāmin]] llegada a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:5 (12:4)). Estos hombres tienen el arco, la honda y las flechas. Se sirven «*de la derecha y de la izquierda*» (*1 Crónicas* 12:2).
 
-Es una especialidad de su tribu. En otro tiempo, setecientos hombres de [[Binyamin|Binyāmin]] sabían lanzar una piedra a un cabello sin fallar (*Jueces* 20:16). Su nombre se cita entre el de [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] y el de [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
+Es una especialidad de su tribu. En otro tiempo, setecientos hombres de [[Binyamin|Binyāmin]] sabían lanzar una piedra a un cabello sin fallar (*Jueces* 20:16). Su nombre se cita entre el de [[Yirmeyahu-archer-de-Binyamin|YiřməYāh]] y el de [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Yaḥaziʾel|Yaḥăzīʾél, hijo de Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, hijo de Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén con la trompeta]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, padre de Shəkhanyāh]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, hijo de ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, hijo de Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén con la trompeta]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, padre de ShəkhanYāh]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · יַחֲזִיאֵל
 
 Varias personas llevan este nombre; el número 3166 es el de todas ellas.
+
+Nature : personne

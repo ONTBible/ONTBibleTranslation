@@ -12,9 +12,9 @@
 
 (*Shāʾūl* / שָׁאוּל). The name means “asked for”. We imagine parents who asked for a child.
 
-## The same name as the first mèlèkh of Yisřāʾél
+## The same name as the first mèlèkh of YisřāʾÉl
 
-The list of the kings of ʾĔdōm makes clear that they reigned “*before a **mèlèkh** reigned for the sons of Yisřāʾél*” (*Genesis* 36:31). Now the first king of Yisřāʾél will be called [[Shaʾul-fils-de-Qish|Shāʾūl]]. ==So ʾĔdōm had its king Shāʾūl before him.==
+The list of the kings of ʾĔdōm makes clear that they reigned “*before a **mèlèkh** reigned for the sons of YisřāʾÉl*” (*Genesis* 36:31). Now the first king of YisřāʾÉl will be called [[Shaʾul-fils-de-Qish|Shāʾūl]]. ==So ʾĔdōm had its king Shāʾūl before him.==
 
 The one of ʾĔdōm is the sixth on the list. He succeeds [[Samlah|Samlāh]] (*Genesis* 36:37).
 
@@ -31,7 +31,7 @@ Four other people bear it.
 - [[Shaʾul-de-Tarsos|Shāʾūl of Tarsos]]
 - [[Shaʾul-fils-de-Qish|Shāʾūl, son of Qīsh]]
 - [[Shaʾul-fils-de-Shimʿon|Shāʾūl, son of Shimʿōn]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, son of ʿUzziyyāh]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, son of ʿUzziYYāh]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Four other people bear it.
 — · שָׁאוּל
 
 Several people bear this name; the number 7586 belongs to all of them.
+
+Nature : personne

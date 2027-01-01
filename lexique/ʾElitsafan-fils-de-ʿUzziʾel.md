@@ -1,4 +1,4 @@
-# ʾĔlītsāfān, fils de ʿUzzīʾél
+# ʾĔlītsāfān, fils de ʿUzzīʾÉl
 
 ## Prononciation
 
@@ -16,7 +16,7 @@
 
 Deux fils d'[[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] et [[ʾAvihuʾ|ʾĂvīhūʾ]], viennent de mourir. Ils avaient présenté devant **YHWH** un feu qu'il n'avait pas demandé, et un feu les a brûlés.
 
-[[Mosheh|Moshèh]] appelle deux de leurs parents, ʾĔlītsāfān et son frère [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] : « *Approchez, emportez vos frères de devant le sanctuaire* » (*Lévitique* 10:4). Ils les prennent dans leurs tuniques et les emmènent hors du camp. [[ʾAharon|ʾAhăřon]], lui, garde le silence.
+[[Mosheh|Moshèh]] appelle deux de leurs parents, ʾĔlītsāfān et son frère [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]] : « *Approchez, emportez vos frères de devant le sanctuaire* » (*Lévitique* 10:4). Ils les prennent dans leurs tuniques et les emmènent hors du camp. [[ʾAharon|ʾAhăřon]], lui, garde le silence.
 
 ## Les objets les plus précieux
 
@@ -24,13 +24,13 @@ Deux fils d'[[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] et [[ʾAvihuʾ|ʾĂvīhū
 
 ## Sa famille, des siècles après
 
-Ses descendants servent toujours. Quand [[Dawid|Dāwid]] fait monter le coffre à [[Yerushalayim|Yəřūshālayim]], ils sont deux cents, conduits par [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chroniques* 15:8). Plus tard encore, au temps du **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], deux d'entre eux aident à nettoyer le Temple (*2 Chroniques* 29:13).
+Ses descendants servent toujours. Quand [[Dawid|Dāwid]] fait monter le coffre à [[Yerushalayim|Yəřūshālayim]], ils sont deux cents, conduits par [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh]] (*1 Chroniques* 15:8). Plus tard encore, au temps du **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], deux d'entre eux aident à nettoyer le Temple (*2 Chroniques* 29:13).
 
 ## Voir aussi
 
-Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] son père.
+Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] son père.
 
-Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 ## Le même nom
 
@@ -49,3 +49,5 @@ Une autre personne le porte.
 — · אֱלִיצָפָן
 
 Plusieurs personnes portent ce nom ; le numéro 469 est le leur à toutes.
+
+Nature : personne

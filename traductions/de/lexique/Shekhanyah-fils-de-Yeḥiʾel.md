@@ -1,4 +1,4 @@
-# Shəkhanyāh, Sohn von Yəḥīʾél
+# ShəkhanYāh, Sohn von YəḥīʾÉl
 
 ## Aussprache
 
@@ -12,30 +12,30 @@
 
 ## Der **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) bedeutet „Yāh hat seine Wohnung genommen“. Yāh ist eine Kurzform von **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) bedeutet „Yāh hat seine Wohnung genommen“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der, der das Wort ergreift
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] liegt am Boden vor dem Haus Gottes. Er weint: Männer aus dem Volk haben fremde Frauen geheiratet, trotz der Weisungen von [[Mosheh|Moshèh]]. Eine große Menge weint mit ihm.
 
-Da spricht Shəkhanyāh, Sohn von [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]. „*Jetzt gibt es eine Hoffnung für [[Yisraʾel|Yisřāʾél]]*“, sagt er (*Esra* 10:2). Er schlägt vor, sich vor Gott zu verpflichten, diese Frauen und ihre Kinder wegzuschicken. Dann drängt er [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]: „*Steh auf, denn die Sache liegt bei dir*“ (*Esra* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] steht auf.
+Da spricht ShəkhanYāh, Sohn von [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]]. „*Jetzt gibt es eine Hoffnung für [[Yisraʾel|YisřāʾÉl]]*“, sagt er (*Esra* 10:2). Er schlägt vor, sich vor Gott zu verpflichten, diese Frauen und ihre Kinder wegzuschicken. Dann drängt er [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]: „*Steh auf, denn die Sache liegt bei dir*“ (*Esra* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] steht auf.
 
-Später bessert ein Sohn von Shəkhanyāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], Hüter des Osttors, die Mauer aus (*Nehemia* 3:29). Man weiß nicht, ob es sich um denselben Shəkhanyāh handelt.
+Später bessert ein Sohn von ShəkhanYāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]], Hüter des Osttors, die Mauer aus (*Nehemia* 3:29). Man weiß nicht, ob es sich um denselben ShəkhanYāh handelt.
 
 ## Siehe auch
 
-Das Haus: [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], der Vater.
+Das Haus: [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]], der Vater.
 
-Der Sohn: [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]].
+Der Sohn: [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, Nachkomme von Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, Sohn von ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, Sohn von Yaḥăzīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, zusammen mit Pařʿosh genannt]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, Nachkomme von Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, Sohn von ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, Sohn von YaḥăzīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, zusammen mit Pařʿosh genannt]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁכַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7935 gehört ihnen allen.
+
+Nature : personne

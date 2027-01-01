@@ -31,3 +31,5 @@
 — · שָׁמִיר
 
 המספר 8069 משמש גם ל[[Shamir-ville-d-ʾEfrayim|שמיר, עיר באפרים]].
+
+Nature : lieu

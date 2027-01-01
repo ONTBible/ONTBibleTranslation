@@ -29,12 +29,12 @@ Später erlaubt [[Shelomoh|Shəlomoh]] dem [[Shimʿi-fils-de-Geraʾ|Shimʿī]], 
 Drei Könige von [[Yehudah|Yəhūdāh]] räumen aus dem Haus von **YHWH**, was dort nicht hätte sein dürfen. Jedes Mal enden die Reste hier.
 
 - [[ʾAsaʾ|ʾĀsāʾ]] verbrennt hier den Gegenstand, den [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] für [[ʾAsherah|ʾĂshéřāh]] gemacht hatte (*1. Könige* 15:13).
-- Unter [[Ḥizqiyyahu|Ḥizqiyyāhū]] tragen die [[Lewi|Ləwiyyim]] hierher, was sie aus dem Haus geholt haben (*2. Chronik* 29:16).
-- [[Yoʾshiyyahu|Yoʾshiyyāhū]] verbrennt hier die [[ʾAsherah|ʾĂshéřāh]], zermahlt sie zu Staub und wirft den Staub auf die Gräber der Leute aus dem Volk (*2. Könige* 23:6).
+- Unter [[Ḥizqiyyahu|ḤizqiYYāhū]] tragen die [[Lewi|Ləwiyyim]] hierher, was sie aus dem Haus geholt haben (*2. Chronik* 29:16).
+- [[Yoʾshiyyahu|YoʾshiYYāhū]] verbrennt hier die [[ʾAsherah|ʾĂshéřāh]], zermahlt sie zu Staub und wirft den Staub auf die Gräber der Leute aus dem Volk (*2. Könige* 23:6).
 
 Man begrub also die Toten in dieser Gegend. In den Fels gehauene Gräber sieht man noch heute am Hang, in Silwan. Sie stammen aus der Zeit der Könige von [[Yehudah|Yəhūdāh]].
 
-Doch [[Yirmeyahu|Yiřməyāhū]] sieht einen Tag, an dem dieses ganze Tal, mit seinen Leichen und seiner Asche, bis zum Bach Qidřōn, **qodèsh** für **YHWH** sein wird (*Jeremia* 31:40).
+Doch [[Yirmeyahu|YiřməYāhū]] sieht einen Tag, an dem dieses ganze Tal, mit seinen Leichen und seiner Asche, bis zum Bach Qidřōn, **qodèsh** für **YHWH** sein wird (*Jeremia* 31:40).
 
 ## Eine Nacht
 
@@ -62,3 +62,5 @@ Die Stadt: [[Yerushalayim|Yəřūshālayim]]. Der Garten: [[Gat-Shemanim|Gath-Sh
 
 6939 · קִדְרוֹן
 G2748 · Κεδρών
+
+Nature : lieu

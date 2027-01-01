@@ -14,7 +14,7 @@ A vine grower prunes his vines, a goldsmith trims his metal: the Greeks say (*pe
 
 ### The act of the **bəřīth**
 
-In the Septuagint, the Greek translation of the Hebrew Bible, eight of the ten uses compared stand for (*mūl* / מוּל | *peritemnō* / περιτέμνω), the verb of the **mīlāh**. The act then carries a commitment: “*This is my* **bəřīth** *that you will keep* […]*: let every male among you be circumcised*” (*Genesis* 17:10). [[ʾAvraham|ʾAvřāhām]] performs it on [[Yitsḥaq|Yitsḥāq]] “*on the eighth day*” (*Acts of the Apostles* 7:8). On the eighth day, too, people come to *peritemein* the son of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Luke* 1:59).
+In the Septuagint, the Greek translation of the Hebrew Bible, eight of the ten uses compared stand for (*mūl* / מוּל | *peritemnō* / περιτέμνω), the verb of the **mīlāh**. The act then carries a commitment: “*This is my* **bəřīth** *that you will keep* […]*: let every male among you be circumcised*” (*Genesis* 17:10). [[ʾAvraham|ʾAvřāhām]] performs it on [[Yitsḥaq|Yitsḥāq]] “*on the eighth day*” (*Acts of the Apostles* 7:8). On the eighth day, too, people come to *peritemein* the son of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Luke* 1:59).
 
 ### The question of the **gōyim**
 

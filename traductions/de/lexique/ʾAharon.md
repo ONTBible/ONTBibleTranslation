@@ -27,7 +27,7 @@ Dann sagt er, was dieser Bruder sein wird: „*Er wird für dich ein Mund sein, 
 
 ## Der dazwischen steht
 
-Er wird der erste **kohén** der Linie (*Exodus* 28-29; *Levitikus* 8-9). Auf seinen Schultern zwei Steine, in die die Namen der Söhne von [[Yisřāʾél]] eingraviert sind. Auf der Brusttasche des **mishpāt** dieselben Namen, und der Text sagt genau, wo sie ruhen: ==auf seinem **lév**==, wenn er in den **qodèsh** hineingeht (*Exodus* 28:12, 29). Auf seiner Stirn ein graviertes Goldblatt: „**qodèsh** *für* **YHWH**“.
+Er wird der erste **kohén** der Linie (*Exodus* 28-29; *Levitikus* 8-9). Auf seinen Schultern zwei Steine, in die die Namen der Söhne von [[YisřāʾÉl]] eingraviert sind. Auf der Brusttasche des **mishpāt** dieselben Namen, und der Text sagt genau, wo sie ruhen: ==auf seinem **lév**==, wenn er in den **qodèsh** hineingeht (*Exodus* 28:12, 29). Auf seiner Stirn ein graviertes Goldblatt: „**qodèsh** *für* **YHWH**“.
 
 Er vollzieht also nicht nur Handlungen. Er ==trägt Namen== vor den, der sie gegeben hat.
 
@@ -37,7 +37,7 @@ Am Tag nach dem Aufstand von [[Qořaḥ]] murrt das Volk, und die Plage schlägt
 
 ## Was das Korpus nicht verbirgt
 
-Derselbe Mann macht das Goldene Kalb. Er nimmt das Gold der Ohrringe, er formt es mit dem Stichel, und man ruft aus: „*Hier sind deine **ʾĕlohīm**, [[Yisraʾel|Yisřāʾél]]*“. Er baut einen Altar vor dem Kalb, und er ruft: „*Fest für **YHWH**, morgen*“ (*Exodus* 32:4-5). ==Er setzt den **Shém** von **YHWH** auf das, was er gerade gegossen hat.==
+Derselbe Mann macht das Goldene Kalb. Er nimmt das Gold der Ohrringe, er formt es mit dem Stichel, und man ruft aus: „*Hier sind deine **ʾĕlohīm**, [[Yisraʾel|YisřāʾÉl]]*“. Er baut einen Altar vor dem Kalb, und er ruft: „*Fest für **YHWH**, morgen*“ (*Exodus* 32:4-5). ==Er setzt den **Shém** von **YHWH** auf das, was er gerade gegossen hat.==
 
 Dann verteidigt er sich vor seinem Bruder: „*Ich habe es ins Feuer geworfen, und heraus kam dieses Kalb*“ (*Exodus* 32:24). Der Text gibt den Satz wieder und kommentiert ihn nicht.
 
@@ -51,9 +51,9 @@ Er redet mit [[Miryam-sœur-de-Mosheh|Miřyām]] gegen [[Mosheh|Moshèh]] (*Nume
 
 Er stirbt auf einem Berg, [[Hor-ha-Har|Hoř hā-Hāř]]. [[Mosheh|Moshèh]] zieht ihm seine Kleider aus und zieht sie [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] an, seinem Sohn. ʾAhăřon stirbt dort, auf dem Gipfel, und [[Mosheh|Moshèh]] steigt mit [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] hinunter (*Numeri* 20:28).
 
-==Das Gewand steigt hinab, der Mann bleibt oben.== Das Amt stirbt nicht mit dem, der es trug. Und der nächste Vers sagt, was er zurückließ: „*Das ganze Haus [[Yisraʾel|Yisřāʾél]] beweinte ihn dreißig Tage*“ (*Numeri* 20:29).
+==Das Gewand steigt hinab, der Mann bleibt oben.== Das Amt stirbt nicht mit dem, der es trug. Und der nächste Vers sagt, was er zurückließ: „*Das ganze Haus [[Yisraʾel|YisřāʾÉl]] beweinte ihn dreißig Tage*“ (*Numeri* 20:29).
 
-Er hinterlässt auch ein Wort, das er und seine Söhne über dem Volk sprechen (*Numeri* 6:22-27). Es endet so: „*Sie werden meinen* **Shém** *auf die Söhne von [[Yisraʾel|Yisřāʾél]] legen, und ich werde sie ausstatten*“.
+Er hinterlässt auch ein Wort, das er und seine Söhne über dem Volk sprechen (*Numeri* 6:22-27). Es endet so: „*Sie werden meinen* **Shém** *auf die Söhne von [[Yisraʾel|YisřāʾÉl]] legen, und ich werde sie ausstatten*“.
 
 ## In der Bəřīth Ḥădāshāh
 
@@ -87,3 +87,5 @@ Sein Stamm: [[Léwī]]. Der andere **kohén**: [[Malkī-Tsèdèq]].
 
 175 · אַהֲרֹן
 G2 · Ἀαρών
+
+Nature : personne

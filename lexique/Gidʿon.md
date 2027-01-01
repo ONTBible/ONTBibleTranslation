@@ -26,17 +26,17 @@ Au matin, la ville veut sa mort. Son père répond : si [[Baʿal]] est un dieu, 
 
 C'est l'explication du récit. Plusieurs savants pensent que le nom voulait d'abord dire autre chose : « *que [[Baʿal]] soit grand* ». Il existait en tout cas au temps des juges : on l'a lu, écrit à l'encre, sur une petite cruche trouvée près de [[Lakhish|Lākhīsh]], qui date de 1100 environ avant notre ère. ==Rien ne dit que ce soit la cruche de Gidʿōn== ; c'est le même nom, à la même époque.
 
-Quand [[Midyan|Midyān]] et ses alliés passent et campent dans la vallée de [[Yizreʿeʾl|Yizřəʿèʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — le verbe du vêtement, avec la **řūaḥ** pour sujet. Il sonne du *shōfāř*, et le clan d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] se lève derrière lui. La même tournure revient pour [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Chroniques* 12:19 (12:18)) et pour [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]] fils de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], le **kohén** (*2 Chroniques* 24:20), chaque fois juste avant qu'un homme parle ou agisse pour les autres.
+Quand [[Midyan|Midyān]] et ses alliés passent et campent dans la vallée de [[Yizreʿeʾl|YizřəʿÈʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — le verbe du vêtement, avec la **řūaḥ** pour sujet. Il sonne du *shōfāř*, et le clan d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] se lève derrière lui. La même tournure revient pour [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Chroniques* 12:19 (12:18)) et pour [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]] fils de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], le **kohén** (*2 Chroniques* 24:20), chaque fois juste avant qu'un homme parle ou agisse pour les autres.
 
 ### Ce qui suit
 
 Il demande des signes, et le corpus les lui accorde : la toison mouillée sur l'aire sèche, puis sèche sur l'aire mouillée — la **gizzāh** porte la scène.
 
-Son armée est réduite de trente-deux mille hommes à trois cents, pour que [[Yisřāʾél]] ne dise pas : *ma main m'a sauvé*. La nuit, les trois cents brisent des cruches où brûlent des torches, et le camp de [[Midyan|Midyān]] se retourne contre lui-même.
+Son armée est réduite de trente-deux mille hommes à trois cents, pour que [[YisřāʾÉl]] ne dise pas : *ma main m'a sauvé*. La nuit, les trois cents brisent des cruches où brûlent des torches, et le camp de [[Midyan|Midyān]] se retourne contre lui-même.
 
 Quand on lui offre de régner, lui et ses fils après lui, il refuse en trois temps : « je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous » (*Juges* 8:23). Puis il se fait un éphod de l'or du butin, et ==cela devient un piège pour sa maison==. Le corpus tient les deux ensemble, sans les accorder.
 
-Et au fils qu'il a d'une concubine de [[Shekhem|Shəkhèm]], ==il donne pour **shém** [[ʾĂvīmèlèkh]]== — mon père est **mèlèkh**. L'homme qui a refusé de régner nomme ainsi son fils, et ce fils voudra régner. Le texte pose les deux choses à huit versets d'écart, et n'en dit rien.
+Et au fils qu'il a d'[[La-concubine-de-Gidʿon|une concubine]] de [[Shekhem|Shəkhèm]], ==il donne pour **shém** [[ʾĂvīmèlèkh]]== — mon père est **mèlèkh**. L'homme qui a refusé de régner nomme ainsi son fils, et ce fils voudra régner. Le texte pose les deux choses à huit versets d'écart, et n'en dit rien.
 
 ## En grec
 
@@ -61,3 +61,5 @@ Le signe : **gizzāh**. Le fils au **shém** de roi : [[ʾĂvīmèlèkh]]. Ce qu
 
 1439 · גִּדְעוֹן
 G1066 · Γεδεών
+
+Nature : personne

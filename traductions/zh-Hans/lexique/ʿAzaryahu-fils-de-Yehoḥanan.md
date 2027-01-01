@@ -1,4 +1,4 @@
-# ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子
+# ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Yəhōḥānān（耶荷¯海¯纳¯恩）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂzařyāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
+（*ʿĂzařYāhū* / עֲזַרְיָהוּ）（亚˘扎尔雅¯胡¯）的意思是“**YHWH** 帮助了”。
 
 ## 他拦住了自己的军队
 
-ʿĂzařyāhū（亚˘扎尔雅¯胡¯）是 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派的一个首领。他这一方刚刚打赢了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）。军队要把俘虏带进 [[Shomron|Shoməřōn]]（硕默啰¯恩），让他们作奴隶。**nāvīʾ**（纳¯维¯′） [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]]（俄代德）刚刚说过，这样做是错的。这时有四个人站出来，挡在得胜的军队面前，第一个写到的就是 ʿĂzařyāhū（亚˘扎尔雅¯胡¯；*历代志下* 28:12）。他们说：“*我们的过错大得很*”（*历代志下* 28:13）。后来俘虏被送了回去。
+ʿĂzařYāhū（亚˘扎尔雅¯胡¯）是 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派的一个首领。他这一方刚刚打赢了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）。军队要把俘虏带进 [[Shomron|Shoməřōn]]（硕默啰¯恩），让他们作奴隶。**nāvīʾ**（纳¯维¯′） [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]]（俄代德）刚刚说过，这样做是错的。这时有四个人站出来，挡在得胜的军队面前，第一个写到的就是 ʿĂzařYāhū（亚˘扎尔雅¯胡¯；*历代志下* 28:12）。他们说：“*我们的过错大得很*”（*历代志下* 28:13）。后来俘虏被送了回去。
 
 ## 另见
 
@@ -25,14 +25,14 @@
 
 另有八个人也叫这个名字。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəhallèlʾél（耶哈勒列勒埃勒）的儿子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（亚˘扎尔雅¯胡¯），Yōʾél（约¯埃勒）的父亲]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Nāthān（纳¯撒¯恩）的儿子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），YəhallèlʾÉl（耶哈勒列勒埃勒）的儿子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），Yəřoḥām（耶啰海¯姆）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿŌdéd（俄¯代德）的儿子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿŌvéd（俄¯韦德）的儿子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期为首的 kohén（科亥恩）]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū（亚˘扎尔雅¯胡¯），YōʾÉl（约¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · עֲזַרְיָהוּ
 
 叫这个名字的不止一个人；编号 5838 是他们共用的。
+
+Nature : personne

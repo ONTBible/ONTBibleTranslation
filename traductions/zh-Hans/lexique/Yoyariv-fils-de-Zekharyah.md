@@ -1,4 +1,4 @@
-# Yōyāřīv（约¯雅¯哩¯弗），Zəkhařyāh（泽桦尔雅¯°）的儿子
+# Yōyāřīv（约¯雅¯哩¯弗），ZəkhařYāh（泽桦尔雅¯°）的儿子
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 两个 Yōyāřīv（约¯雅¯哩¯弗），两个支派
 
-这个 Yōyāřīv（约¯雅¯哩¯弗）属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。他的后代 [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（玛亚˘塞雅¯°）是住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的首领之一（*尼希米记* 11:5）。往后五节，同一个名字又出现在 **kohănīm**（科哈˘尼¯姆）里，就是在圣所供职的人（*尼希米记* 11:10）。[[Yoyariv-chef-de-famille-de-kohanim|那一个]]带领着一个有名的家族。这一个，我们只知道他父亲和他儿子的名字。
+这个 Yōyāřīv（约¯雅¯哩¯弗）属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。他的后代 [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]]（玛亚˘塞雅¯°）是住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的首领之一（*尼希米记* 11:5）。往后五节，同一个名字又出现在 **kohănīm**（科哈˘尼¯姆）里，就是在圣所供职的人（*尼希米记* 11:10）。[[Yoyariv-chef-de-famille-de-kohanim|那一个]]带领着一个有名的家族。这一个，我们只知道他父亲和他儿子的名字。
 
 ## 另见
 
-家人：父亲 [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]（泽桦尔雅¯°）。
+家人：父亲 [[Zekharyah-fils-du-Shiloni|ZəkhařYāh]]（泽桦尔雅¯°）。
 
-儿子：[[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh]]（亚˘达¯雅¯°）。
+儿子：[[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh]]（亚˘达¯雅¯°）。
 
 ## 同名的人
 
@@ -39,3 +39,5 @@
 — · יוֹיָרִיב
 
 叫这个名字的不止一个人；编号 3114 是他们共用的。
+
+Nature : personne

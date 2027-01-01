@@ -1,4 +1,4 @@
-# Shèmaʿ, son of Yōʾél
+# Shèmaʿ, son of YōʾÉl
 
 ## Pronunciation
 
@@ -19,7 +19,7 @@ In the time of the **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]], this tribe m
 
 ## See also
 
-House: [[Yoʾel-pere-de-Shemaʿ|Yōʾél]], the father.
+House: [[Yoʾel-pere-de-Shemaʿ|YōʾÉl]], the father.
 
 Son: [[ʿAzaz-fils-de-Shemaʿ|ʿĀzāz]].
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · שֶׁמַע
 
 Several people bear this name; the number 8087 belongs to all of them.
+
+Nature : personne

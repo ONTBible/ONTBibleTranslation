@@ -24,7 +24,7 @@ Le mot a une autre pente : l'inédit, parfois l'étrange. À [[Athenai|Athēnai]
 
 La Septante, la traduction grecque de la Bible hébraïque, le met presque toujours au même endroit : 34 emplois comparés sur 36 rendent (*ḥādāsh* / חָדָשׁ | *kainos* / καινός), « neuf ».
 
-[[Yirmeyahu|Yiřməyāhū]] annonçait une *bəřīth ḥădāshāh* (*Jérémie* 31:31). Ce sont les mots que l'on entend derrière la coupe : « *Cette coupe est la* kainē **bəřīth** *dans mon sang* » (*1 Corinthiens* 11:25).
+[[Yirmeyahu|YiřməYāhū]] annonçait une *bəřīth ḥădāshāh* (*Jérémie* 31:31). Ce sont les mots que l'on entend derrière la coupe : « *Cette coupe est la* kainē **bəřīth** *dans mon sang* » (*1 Corinthiens* 11:25).
 
 ## D'où nous le savons
 

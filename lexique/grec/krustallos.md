@@ -14,7 +14,7 @@ C'est d'abord la glace, l'eau prise par le froid. Le mot (*krustallos* / κρύ�
 
 L'*Apocalypse* l'emploie deux fois, toujours pour comparer. Devant le trône, il y a « *comme une mer de verre, semblable à du* krustallō » (*Apocalypse* 4:6). Et du trône sort un fleuve d'eau de la vie, « *brillant comme du* krustallon » (*Apocalypse* 22:1).
 
-Glace ou cristal ? Une vision plus ancienne fait hésiter. [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit, au-dessus des vivants, une étendue qui a l'éclat du *qèřaḥ* (קֶרַח), la glace (*Ézéchiel* 1:22). La Septante, la traduction grecque de la Bible hébraïque, y met *krustallos*. Dans l'*Apocalypse* aussi, quatre vivants entourent le trône.
+Glace ou cristal ? Une vision plus ancienne fait hésiter. [[Yeḥezqeʾl|YəḥèzqÉʾl]] voit, au-dessus des vivants, une étendue qui a l'éclat du *qèřaḥ* (קֶרַח), la glace (*Ézéchiel* 1:22). La Septante, la traduction grecque de la Bible hébraïque, y met *krustallos*. Dans l'*Apocalypse* aussi, quatre vivants entourent le trône.
 
 ## D'où nous le savons
 

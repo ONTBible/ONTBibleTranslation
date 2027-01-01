@@ -14,11 +14,11 @@
 
 Nādāv grandit à [[Givʿon|Givʿōn]], dans la maison du fondateur de la ville et de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. La liste de [[Binyamin|Binyāmin]] le nomme deux fois. La première, il suit son frère [[Baʿal-fils-de-Maʿakhah|Baʿal]] (*1 Chroniques* 8:30). La seconde, un nom de plus se glisse entre eux : [[Ner-fils-de-ʾAviʾel|Néř]] (*1 Chroniques* 9:36).
 
-[[Nadav-fils-de-Yarovʿam|Un roi de Yisřāʾél]] s'appelle aussi [[Nadav-fils-de-Yarovʿam|Nādāv]]. Il règne deux ans seulement (*1 Rois* 15:25).
+[[Nadav-fils-de-Yarovʿam|Un roi de YisřāʾÉl]] s'appelle aussi [[Nadav-fils-de-Yarovʿam|Nādāv]]. Il règne deux ans seulement (*1 Rois* 15:25).
 
 ## Voir aussi
 
-Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] son père.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -41,3 +41,5 @@ Trois autres personnes le portent.
 — · נָדָב
 
 Plusieurs personnes portent ce nom ; le numéro 5070 est le leur à toutes.
+
+Nature : personne

@@ -43,3 +43,5 @@ Was er begrenzt: der Brunnen von [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾ�
 ## Source
 
 6946 · קָדֵשׁ
+
+Nature : lieu

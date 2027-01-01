@@ -18,7 +18,7 @@
 
 **YHWH** tells [[Mosheh|Moshèh]] to send men to see the land of [[Kenaʿan|Kənaʿan]] before the people enter it. There must be one from each tribe, and each must be a leader.
 
-The list begins with the tribe of [[Reʾuven|Řəʾūvén]], the eldest of the sons of [[Yisraʾel|Yisřāʾél]]. It chose Shammūaʿ (*Numbers* 13:4). He leaves from the desert of [[Paʾran|Pāʾřān]] with eleven companions and walks for forty days. On his return, he is one of those who advise against entering the land: only [[Kalev|Kālév]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] say the opposite.
+The list begins with the tribe of [[Reʾuven|Řəʾūvén]], the eldest of the sons of [[Yisraʾel|YisřāʾÉl]]. It chose Shammūaʿ (*Numbers* 13:4). He leaves from the desert of [[Paʾran|Pāʾřān]] with eleven companions and walks for forty days. On his return, he is one of those who advise against entering the land: only [[Kalev|Kālév]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] say the opposite.
 
 ## See also
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · שַׁמּוּעַ
 
 Several people bear this name; the number 8051 belongs to all of them.
+
+Nature : personne

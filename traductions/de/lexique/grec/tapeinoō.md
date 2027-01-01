@@ -14,7 +14,7 @@ Von einem Menschen gesagt, bedeutet es demütigen, herabsetzen. Man sagt es auch
 
 ### Was das Hebräische hineinlegte
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es zuerst für (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), „bedrücken“: an 21 von 55 verglichenen Stellen. Das hebräische Verb ist hart. Es steht für das, was die Aufseher der Zwangsarbeit [[Yisraʾel|Yisřāʾél]] in [[Mitsrayim|Mitsřayim]] antun (*Exodus* 1:11). Dort beugt dich ein anderer.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es zuerst für (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), „bedrücken“: an 21 von 55 verglichenen Stellen. Das hebräische Verb ist hart. Es steht für das, was die Aufseher der Zwangsarbeit [[Yisraʾel|YisřāʾÉl]] in [[Mitsrayim|Mitsřayim]] antun (*Exodus* 1:11). Dort beugt dich ein anderer.
 
 ### Sich selbst niedrig machen
 

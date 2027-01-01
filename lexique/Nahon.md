@@ -2,6 +2,8 @@
 
 ## Prononciation
 
+La copie de Volokolamsk écrit ==нахона== (*nakhona*).
+
 *na-hon* — le texte ne dit pas sur quelle syllabe on appuie.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
@@ -25,7 +27,7 @@ Ici aussi, le dieu de pierre est par terre, on le relève, et ==sa tête se dét
 
 Ce livre n'existe plus qu'en slavon, la vieille langue d'église des Slaves. Les copistes n'écrivent pas tous le même nom : *Naviison*, *Nahon* ou *Nahin*.
 
-Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrait dire « nommé ». ==Ce que le nom voulait dire au départ, on ne le sait pas.== C'est pourquoi nous ne lui donnons pas de lettres hébraïques.
+Le plus ancien manuscrit s'est sans doute trompé. L'édition de 1863 y lit нарицена (*naritsena*), « nommé », et corrige en note : il faut là un nom propre, нахона (*nakhona*). ==Ce que le nom voulait dire au départ, on ne le sait pas.== C'est pourquoi nous ne lui donnons pas de lettres hébraïques.
 
 ## Voir aussi
 
@@ -33,6 +35,7 @@ Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrai
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, pages 32, 33 et 54. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [*Apocalypse d'Abraham*, traduction d'Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapitre 1. Il écrit le nom *Nakhon*.
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, pour les trois formes du nom.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, note au chapitre 1. Il explique la forme du plus ancien manuscrit comme une erreur pour le mot slavon « nommé ».
@@ -40,6 +43,9 @@ Le manuscrit qui écrit *Naviison* s'est sans doute trompé, et sa forme voudrai
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · нахона
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.
+
+Nature : dieu
+Langue : slavon

@@ -35,3 +35,5 @@
 ## Source
 
 5925 · עֻלָּא
+
+Nature : personne

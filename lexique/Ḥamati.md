@@ -19,7 +19,7 @@ Dans le texte, [[Ḥamat|Ḥămāth]] sert surtout de repère. [[Levoʾ-Ḥamat|
 
 ## Le va-et-vient des exilés
 
-Plus tard, l'Assyrie déplace les peuples. Des gens de [[Ḥamat|Ḥămāth]] sont installés à [[Shomron|Shoməřōn]], à la place des enfants de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 17:24). Et *Ésaïe* 11:11 parle de ceux que **YHWH** ira rechercher, à [[Ḥamat|Ḥămāth]] justement.
+Plus tard, l'Assyrie déplace les peuples. Des gens de [[Ḥamat|Ḥămāth]] sont installés à [[Shomron|Shoməřōn]], à la place des enfants de [[Yisraʾel|YisřāʾÉl]] (*2 Rois* 17:24). Et *Ésaïe* 11:11 parle de ceux que **YHWH** ira rechercher, à [[Ḥamat|Ḥămāth]] justement.
 
 ==La borne du pays est devenue un lieu d'exil.== Et un lieu d'où l'on revient.
 
@@ -37,3 +37,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ;
 ## Source
 
 2577 · הַחֲמָתִי
+
+Nature : peuple

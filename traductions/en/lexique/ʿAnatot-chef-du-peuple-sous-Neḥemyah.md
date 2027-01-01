@@ -1,4 +1,4 @@
-# ʿĂnāthōth, leader of the people under Nəḥèmyāh
+# ʿĂnāthōth, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town near [[Yerushalayim|Yəřūshālayim]], to the north: the town of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 1:1).
+(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town near [[Yerushalayim|Yəřūshālayim]], to the north: the town of [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 1:1).
 
 ## A man or a town?
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · עֲנָתוֹת
 
 Several people bear this name; the number 6068 belongs to all of them.
+
+Nature : personne

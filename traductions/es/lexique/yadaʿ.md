@@ -29,9 +29,9 @@ El verbo no es tierno por sí mismo. En [[Sedom|Sədom]], los hombres que rodean
 
 ## Conocer es también elegir
 
-**YHWH** dice de [[ʾAvraham|ʾAvřāhām]]: «*lo he conocido, para que ordene a sus hijos… guardar el camino de **YHWH***» (Génesis 18:19). A [[Yisraʾel|Yisřāʾél]] le dice: «*solo a ustedes los he conocido, entre todas las familias de la **ʾădāmāh***» (Amós 3:2). No es que acabe de enterarse de que existen. ==Se ha ligado a ellos.==
+**YHWH** dice de [[ʾAvraham|ʾAvřāhām]]: «*lo he conocido, para que ordene a sus hijos… guardar el camino de **YHWH***» (Génesis 18:19). A [[Yisraʾel|YisřāʾÉl]] le dice: «*solo a ustedes los he conocido, entre todas las familias de la **ʾădāmāh***» (Amós 3:2). No es que acabe de enterarse de que existen. ==Se ha ligado a ellos.==
 
-Y antes de que [[Yirmeyahu|Yiřməyāhū]] naciera: «*antes de modelarte en el vientre, te conocí*» (Jeremías 1:5).
+Y antes de que [[Yirmeyahu|YiřməYāhū]] naciera: «*antes de modelarte en el vientre, te conocí*» (Jeremías 1:5).
 
 ## ¿Y el árbol?
 
@@ -43,7 +43,7 @@ En cuanto comen el fruto, el verbo vuelve: «*y conocieron que estaban desnudos*
 
 ## La respuesta más hermosa
 
-Ante el valle lleno de huesos, **YHWH** le pregunta a [[Yeḥezqeʾl|Yəḥèzqéʾl]] si esos huesos pueden revivir. Él no dice ni sí ni no. Dice: «***ʾĂdonāy YHWH**, tú conoces*» (Ezequiel 37:3).
+Ante el valle lleno de huesos, **YHWH** le pregunta a [[Yeḥezqeʾl|YəḥèzqÉʾl]] si esos huesos pueden revivir. Él no dice ni sí ni no. Dice: «***ʾĂdonāy YHWH**, tú conoces*» (Ezequiel 37:3).
 
 ## Cómo lo sabemos
 

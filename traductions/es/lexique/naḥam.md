@@ -39,7 +39,7 @@ Un hombre esperaba que le aliviaran la pena. ==Ahora la pena la tiene **YHWH**.=
 
 Muchas Biblias en español escriben aquí «*se arrepintió Jehová*», y el lector se queda pensando: ¿había hecho algo malo? Otras dicen «*le pesó*», que se acerca más. El hebreo habla de ==un movimiento==, no de una culpa, y el texto lo dice de **YHWH** sin suavizarlo.
 
-Un solo capítulo pone la pregunta sobre la mesa. **YHWH** dice: «*me **nāḥam**o de haber hecho reinar a [[Shaʾul-fils-de-Qish|Shāʾūl]]*» (*1 Samuel* 15:11). [[Shemuʾel|Shəmūʾél]] le declara entonces al rey: la Gloria de [[Yisraʾel|Yisřāʾél]] «*no se **nāḥam**a, porque no es un **ʾādām** para **nāḥam**arse*» (15:29). Y el capítulo termina: «*y **YHWH** se **nāḥam**ó de haber hecho reinar a [[Shaʾul-fils-de-Qish|Shāʾūl]]*» (15:35). ==El texto pone las dos cosas, y no decide.==
+Un solo capítulo pone la pregunta sobre la mesa. **YHWH** dice: «*me **nāḥam**o de haber hecho reinar a [[Shaʾul-fils-de-Qish|Shāʾūl]]*» (*1 Samuel* 15:11). [[Shemuʾel|ShəmūʾÉl]] le declara entonces al rey: la Gloria de [[Yisraʾel|YisřāʾÉl]] «*no se **nāḥam**a, porque no es un **ʾādām** para **nāḥam**arse*» (15:29). Y el capítulo termina: «*y **YHWH** se **nāḥam**ó de haber hecho reinar a [[Shaʾul-fils-de-Qish|Shāʾūl]]*» (15:35). ==El texto pone las dos cosas, y no decide.==
 
 Otros relatos enseñan para qué sirve la palabra. En [[Ninweh|Nīnəwéh]], la gente se vuelve atrás y deja su mal camino, «*y el **ʾĔlohīm** se **nāḥam**ó del **řaʿ** que había dicho que les haría, y no lo hizo*» (*Jonás* 3:10). ==Cuando ellos se vuelven, él se vuelve.==
 

@@ -23,3 +23,5 @@ He is being carried away to be buried. The tombs are outside, and the procession
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

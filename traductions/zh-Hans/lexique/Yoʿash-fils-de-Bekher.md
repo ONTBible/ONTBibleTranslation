@@ -15,13 +15,13 @@
 
 Yōʿāsh（约¯亚¯什）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）九个儿子中的第二个（*历代志上* 7:8）。
 
-他的名字很像两位王的名字，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）和 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（约¯阿¯什）。在希伯来文里，中间有一个字母不同。照这里的写法，只有另外一个人叫这个名字：替 [[Dawid|Dāwid]]（达¯威德）看管油库的[[Yoʿash-gardien-de-l-huile-de-Dawid|一个 Yōʿāsh（约¯亚¯什）]]（*历代志上* 27:28）。
+他的名字很像两位王的名字，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）和 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（约¯阿¯什）。在希伯来文里，中间有一个字母不同。照这里的写法，只有另外一个人叫这个名字：替 [[Dawid|Dāwid]]（达¯威德）看管油库的[[Yoʿash-gardien-de-l-huile-de-Dawid|一个 Yōʿāsh（约¯亚¯什）]]（*历代志上* 27:28）。
 
 ## 另见
 
 家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）。
 
-兄弟：[[Zemirah|Zəmīřāh]]（泽米¯喇¯°）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
+兄弟：[[Zemirah|Zəmīřāh]]（泽米¯喇¯°）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]]（阿˘维伊雅¯°）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@ Yōʿāsh（约¯亚¯什）是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支
 — · יוֹעָשׁ
 
 叫这个名字的不止一个人；编号 3135 是他们共用的。
+
+Nature : personne

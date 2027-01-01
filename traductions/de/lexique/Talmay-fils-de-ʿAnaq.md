@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · תַּלְמַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8526 gehört ihnen allen.
+
+Nature : personne

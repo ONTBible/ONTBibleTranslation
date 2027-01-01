@@ -1,4 +1,4 @@
-# Řəḥūm, Oberhaupt des Volkes unter Nəḥèmyāh
+# Řəḥūm, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · רְחוּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7348 gehört ihnen allen.
+
+Nature : personne

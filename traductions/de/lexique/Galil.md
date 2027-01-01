@@ -10,7 +10,7 @@
 
 ## Was der Text daraus macht
 
-Das ist ==das Hochland des Nordens==. Es erstreckt sich zwischen dem See von [[Kinneret|Kinnèřèth]] im Osten und der Küste im Westen, vom Fuß des [[Levanon|Ləvānōn]] bis zur Ebene von [[Yizreʿeʾl|Yizřəʿèʾl]] im Süden. Hügel, Quellen und weiter unten ein fischreicher See.
+Das ist ==das Hochland des Nordens==. Es erstreckt sich zwischen dem See von [[Kinneret|Kinnèřèth]] im Osten und der Küste im Westen, vom Fuß des [[Levanon|Ləvānōn]] bis zur Ebene von [[Yizreʿeʾl|YizřəʿÈʾl]] im Süden. Hügel, Quellen und weiter unten ein fischreicher See.
 
 In der hebräischen Bibel ist es ==eine Mark==, ein Grenzland, das man verschenkt und verliert:
 
@@ -20,7 +20,7 @@ In der hebräischen Bibel ist es ==eine Mark==, ein Grenzland, das man verschenk
 
 ### Das Licht über dem Kreis der gōyim
 
-Ein einziger Vers macht aus diesem Bezirk etwas anderes als eine Grenze, und er stammt von [[Yeshaʿyahu|Yəshaʿyāhū]]. Nach den Verschleppungen sagt er von diesem gedemütigten Land: ==„das Volk, das in der Finsternis ging, hat ein großes Licht gesehen“== (*Jesaja* 8:23 – 9:1 (9:1-2)). *Matthäus* 4:13-16 zitiert diesen Vers, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Natsrat|Nātsəřath]] verlässt, um in [[Kefar-Naḥum|Kəfař-Naḥūm]] zu wohnen, ==am Ufer des Sees, auf dem Gebiet von [[Zevulun|Zəvūlun]] und [[Naftali|Naftālī]]==. Die Erzählung sagt selbst, dass er sich dort niederlässt, damit dieser Vers sich erfüllt.
+Ein einziger Vers macht aus diesem Bezirk etwas anderes als eine Grenze, und er stammt von [[Yeshaʿyahu|YəshaʿYāhū]]. Nach den Verschleppungen sagt er von diesem gedemütigten Land: ==„das Volk, das in der Finsternis ging, hat ein großes Licht gesehen“== (*Jesaja* 8:23 – 9:1 (9:1-2)). *Matthäus* 4:13-16 zitiert diesen Vers, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Natsrat|Nātsəřath]] verlässt, um in [[Kefar-Naḥum|Kəfař-Naḥūm]] zu wohnen, ==am Ufer des Sees, auf dem Gebiet von [[Zevulun|Zəvūlun]] und [[Naftali|Naftālī]]==. Die Erzählung sagt selbst, dass er sich dort niederlässt, damit dieser Vers sich erfüllt.
 
 Gālīl wird dann ==das Land der Bəsōřōth==. Dort wächst [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf, ruft Fischer am Ufer und tut das meiste von dem, was sie erzählen. In [[Yerushalayim|Yəřūshālayim]] weiß man das, und man sagt es ohne Wohlwollen. Als [[Naqdimon]] verlangt, dass man ihn anhört, bevor man über ihn urteilt, antwortet man ihm: „prüfe und sieh: ==Aus Gālīl steht kein **nāvīʾ** auf==“ (*Johannes* 7:52).
 
@@ -50,3 +50,5 @@ Was es umgibt: der [[Levanon|Ləvānōn]] im Norden, der [[Yařdén]], der aus s
 
 1551 · גָּלִיל
 G1056 · Γαλιλαία
+
+Nature : lieu

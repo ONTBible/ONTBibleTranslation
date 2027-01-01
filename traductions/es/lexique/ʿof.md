@@ -36,7 +36,7 @@ A veces extraña que los peces y los pájaros sean del mismo día. Mira cómo es
 
 [[Noaḥ]] sale de la *tévāh*, el arca. Toma «*de toda bestia **təhōřāh** y de todo ʿōf **tāhōř***», y hace subir **ʿolōth** sobre el altar (*Génesis* 8:20). El *ʿōf* cruzó las aguas con él, y está en la primera **ʿolāh** del relato.
 
-Mucho más tarde, [[Yirmeyahu|Yiřməyāhū]] ve su país devastado como un mundo que se deshace. La tierra ha vuelto a ser *thohū wā-vohū*, los cielos ya no dan luz. Y añade: «*miré, y ya no había **ʾādām**, y todo el ʿōf de los **shāmayim** había huido*» (*Jeremías* 4:25). ==Un cielo donde no vuela nada: el quinto día está borrado.==
+Mucho más tarde, [[Yirmeyahu|YiřməYāhū]] ve su país devastado como un mundo que se deshace. La tierra ha vuelto a ser *thohū wā-vohū*, los cielos ya no dan luz. Y añade: «*miré, y ya no había **ʾādām**, y todo el ʿōf de los **shāmayim** había huido*» (*Jeremías* 4:25). ==Un cielo donde no vuela nada: el quinto día está borrado.==
 
 ## Ver también
 

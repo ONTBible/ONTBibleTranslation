@@ -18,7 +18,7 @@ Se busca al culpable por sorteo: la tribu, luego el clan, luego la casa. La casa
 
 ## Un nombre cambiado en una letra
 
-*1 Crónicas* 2:7 llama al hijo [[ʿAkhan|ʿĀkhāř]], «*el que perturbó a [[Yisraʾel|Yisřāʾél]]*»: el nombre se parece al verbo *ʿākhař*, perturbar. El versículo nombra a Kařmī sin decir de quién nació.
+*1 Crónicas* 2:7 llama al hijo [[ʿAkhan|ʿĀkhāř]], «*el que perturbó a [[Yisraʾel|YisřāʾÉl]]*»: el nombre se parece al verbo *ʿākhař*, perturbar. El versículo nombra a Kařmī sin decir de quién nació.
 
 ## Ver también
 
@@ -44,3 +44,5 @@ Otra persona lo lleva.
 — · כַּרְמִי
 
 Varias personas llevan este nombre; el número 3756 es el de todas ellas.
+
+Nature : personne

@@ -27,3 +27,5 @@ Bèn-Gèvèř（别恩-革苇尔）是 [[Shelomoh|Shəlomoh]]（舍罗摩°）�
 ## Source
 
 1127 · בֶּן־גֶּבֶר
+
+Nature : personne

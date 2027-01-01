@@ -29,7 +29,7 @@ Les traducteurs grecs l'ont senti les premiers, parce qu'ils ont dû couper. Leu
 
 ## La vallée où les trois se rejoignent
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] est posé dans une vallée pleine d'os (Ézéchiel 37:1-14). Les os se rapprochent, les nerfs viennent, la chair monte, la peau couvre. Tout est en place, et rien ne vit : « *et de řūaḥ, il n'y en avait pas en eux* » (37:8).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] est posé dans une vallée pleine d'os (Ézéchiel 37:1-14). Les os se rapprochent, les nerfs viennent, la chair monte, la peau couvre. Tout est en place, et rien ne vit : « *et de řūaḥ, il n'y en avait pas en eux* » (37:8).
 
 Alors on lui dit de parler à la řūaḥ : « *des quatre* řūḥōth *viens, la řūaḥ, et souffle dans ces tués, et ils vivront* » (37:9). Des quatre vents, qu'un vent vienne, et qu'il devienne souffle. Et à la fin, **YHWH** dit : « *je mettrai ma Řūaḥ en vous, et vous vivrez* » (37:14).
 
@@ -47,6 +47,10 @@ La première fois que le mot paraît, il n'y a encore ni souffle ni vivant : « 
 
 C'est cette même ==Řūaḥ== qui se pose sur le roi promis et qui porte en lui six capacités : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (Ésaïe 11:2). Le verset suivant ouvre par *wa-hăřīḥō*, « il respirera », bâti sur les mêmes lettres : on peut y entendre un jeu de mots.
 
+## Le pluriel
+
+Au pluriel : **řūḥōth**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 378 emplois y sont comptés un par un.
@@ -57,7 +61,7 @@ C'est cette même ==Řūaḥ== qui se pose sur le roi promis et qui porte en lui
 
 ## Formes
 
-ruaḥ · ruḥot · ruḥi
+ruaḥ · ruḥi
 
 ## Source
 

@@ -19,7 +19,7 @@
 
 ## Sons who are kohănīm
 
-In the time of [[Shaʾul-fils-de-Qish|Shāʾūl]], a son of ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], wears the *ʾéfōd*, the garment of the **kohén**, in the camp (*1 Samuel* 14:3). Another passage names [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], “*son of ʾĂḥitūv*”, **kohén** in [[Nov]] (*1 Samuel* 22:9). Is this the same man under two names, or two brothers? The text does not decide.
+In the time of [[Shaʾul-fils-de-Qish|Shāʾūl]], a son of ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh]], wears the *ʾéfōd*, the garment of the **kohén**, in the camp (*1 Samuel* 14:3). Another passage names [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], “*son of ʾĂḥitūv*”, **kohén** in [[Nov]] (*1 Samuel* 22:9). Is this the same man under two names, or two brothers? The text does not decide.
 
 ## The house of ʾĂḥitūv struck
 
@@ -33,7 +33,7 @@ House: [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], the father.
 
 Brother: [[ʾI-Khavod|ʾĪ-Khāvōd]].
 
-Children: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] and [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]].
+Children: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] and [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh]].
 
 ## The same name
 
@@ -53,3 +53,5 @@ Two other people bear it.
 — · אֲחִטוּב
 
 Several people bear this name; the number 285 belongs to all of them.
+
+Nature : personne

@@ -24,3 +24,5 @@
 ## Source
 
 2517 · חֶלְקָי
+
+Nature : personne

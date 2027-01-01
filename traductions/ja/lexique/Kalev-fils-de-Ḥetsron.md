@@ -12,7 +12,7 @@
 
 ## Yəhūdāh（イェ˘フーダー）の曾孫
 
-*歴代誌上*の長い一覧は、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の家族から始まります。彼の息子の一人[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）には、息子[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）がいます。そして[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）には三人の息子がいます。長子の[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、のちに[[Dawid|Dāwid]]（ダーウィㇳ゙）が出る[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、そしてKālév（カーレ゚ーヴ）です。
+*歴代誌上*の長い一覧は、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の家族から始まります。彼の息子の一人[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）には、息子[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）がいます。そして[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）には三人の息子がいます。長子の[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）、のちに[[Dawid|Dāwid]]（ダーウィㇳ゙）が出る[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、そしてKālév（カーレ゚ーヴ）です。
 
 彼については、戦いも旅も語られていません。けれども三人の兄弟の中で、これほど多くの女性、子ども、村がその名に結びついている人は、ほかにいません。
 
@@ -20,7 +20,7 @@
 
 名の挙げられている最初の**ʾishshāh**（イッシャー）は、[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（ʿア˘ズーヴァー）です。彼女は死にます。するとKālév（カーレ゚ーヴ）は[[ʾEfratah|ʾÈfřāth]]（エㇷラーㇲ゚）と結婚し、彼女は[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）を産みます（*歴代誌上* 2:19）。
 
-==[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）は[[Betsalʾel|Bətsalʾél]]（ベ˘ツァㇽ゚エーㇽ゚）の祖父です。==[[Betsalʾel|Bətsalʾél]]（ベ˘ツァㇽ゚エーㇽ゚）は、荒れ野で、金と銀と石と木を使って**YHWH**の天幕を作ることになる職人です（*出エジプト記* 35:30-33）。
+==[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）は[[Betsalʾel|BətsalʾÉl]]（ベ˘ツァㇽ゚エーㇽ゚）の祖父です。==[[Betsalʾel|BətsalʾÉl]]（ベ˘ツァㇽ゚エーㇽ゚）は、荒れ野で、金と銀と石と木を使って**YHWH**の天幕を作ることになる職人です（*出エジプト記* 35:30-33）。
 
 Kālév（カーレ゚ーヴ）にはさらに、二人の側女、つまり彼と結ばれてはいるけれども位の低い女性たちから生まれた子どもがいます。[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（ʿエーファー）と[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）です（*歴代誌上* 2:46-48）。
 
@@ -36,13 +36,13 @@ Kālév（カーレ゚ーヴ）にはさらに、二人の側女、つまり彼�
 
 二人は似ています。どちらも[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人で、どちらも[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）にかかわりがあります。そして一覧はこの言葉で終わります。「*Kālév（カーレ゚ーヴ）の娘は[[ʿAkhsah-fille-de-Kalev-fils-de-Ḥetsron|ʿAkhsāh]]（ʿアッㇵサー）である*」（*歴代誌上* 2:49）。ところが[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]（ʿアッㇵサー）は、*ヨシュア記* 15:16の[[Kalev|Kālév]]（カーレ゚ーヴ）の娘でもあるのです。
 
-けれども、父は同じではありません。それに、[[Betsalʾel|Bətsalʾél]]（ベ˘ツァㇽ゚エーㇽ゚）の曾祖父が、[[Betsalʾel|Bətsalʾél]]（ベ˘ツァㇽ゚エーㇽ゚）の時代に生きているあの偵察者であることは、まずありえません。この書は、同じ名の二つの家族を近づけたのかもしれません。説明はしていません。
+けれども、父は同じではありません。それに、[[Betsalʾel|BətsalʾÉl]]（ベ˘ツァㇽ゚エーㇽ゚）の曾祖父が、[[Betsalʾel|BətsalʾÉl]]（ベ˘ツァㇽ゚エーㇽ゚）の時代に生きているあの偵察者であることは、まずありえません。この書は、同じ名の二つの家族を近づけたのかもしれません。説明はしていません。
 
 ## あわせて読む
 
 家：父[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（セ˘グーヴ）、[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（セ˘グーヴ）、[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
 
 妻たち：[[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]（ʿア˘ズーヴァー）、[[Yeriʿot|Yəřīʿōth]]（イェ˘リーʿオーㇲ゚）、[[ʾEfratah|ʾÈfřāthāh]]（エㇷラーサ゚ー）、[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（ʿエーファー）、[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（マʿア˘ッハー）。[[Yohday]]（ヨㇹダィ）もそうかもしれません。
 
@@ -66,3 +66,5 @@ Kālév（カーレ゚ーヴ）にはさらに、二人の側女、つまり彼�
 — · כָּלֵב
 
 この名を持つ人は何人もいます。3612番は、その全員に共通の番号です。
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 Ten men with leprosy come to meet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] at the entrance to a village. They “*stood* porrōthen” (*Luke* 17:12); it is from there that they raise their voices (*Luke* 17:13). The word (*porrōthen* / πόρρωθεν) is made of *porrō*, “far”, and an ending that marks the starting point: ==“from far away”==.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 8 of the 14 uses compared have (*řāḥōq* / רָחוֹק | *porrōthen* / πόρρωθεν), “distant”. [[Ḥizqiyyahu|Ḥizqiyyāhū]] says of his visitors that they come “*from a distant country*” (*2 Kings* 20:14).
+In the Septuagint, the Greek translation of the Hebrew Bible, 8 of the 14 uses compared have (*řāḥōq* / רָחוֹק | *porrōthen* / πόρρωθεν), “distant”. [[Ḥizqiyyahu|ḤizqiYYāhū]] says of his visitors that they come “*from a distant country*” (*2 Kings* 20:14).
 
 The letter to the Hebrews uses it of a gaze. [[ʾAvraham|ʾAvřāhām]] and his family died without having received the promises, “*but having seen them and greeted them* porrōthen” (*Hebrews* 11:13).
 

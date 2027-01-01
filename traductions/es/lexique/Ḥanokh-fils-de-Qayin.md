@@ -58,3 +58,5 @@ Otras tres personas lo llevan.
 — · חֲנוֹךְ
 
 Los diccionarios dan un solo número a este nombre, 2585, y cuatro hombres llevan este nombre en el *Génesis*. El número es el de todos ellos.
+
+Nature : personne

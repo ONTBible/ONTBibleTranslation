@@ -49,10 +49,6 @@
 - [ליוויוס, *תולדות רומא*, ספר 30, פרק 7](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30), ל־*sufetes* של קרתגו שהוא משווה לקונסולים.
 - [מילוג, בערך "משפט"](https://milog.co.il/%D7%9E%D7%A9%D7%A4%D7%98), למובן של היום.
 
-## Formes
-
-shofətīm
-
 ## Source
 
 8199 · שֹׁפֵט

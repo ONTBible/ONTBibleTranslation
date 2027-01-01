@@ -39,3 +39,5 @@
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

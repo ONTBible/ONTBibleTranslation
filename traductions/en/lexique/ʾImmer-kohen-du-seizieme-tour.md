@@ -18,13 +18,13 @@
 
 ## A descendant who strikes
 
-Nearly four centuries later, [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], “*son of ʾImméř*”, is chief overseer in the house of **YHWH**. He hears [[Yirmeyahu|Yiřməyāhū]] announce the ruin of the city. He has him beaten and puts him in the stocks until the next day (*Jeremiah* 20:1-3). “Son” here means that he belongs to this family.
+Nearly four centuries later, [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], “*son of ʾImméř*”, is chief overseer in the house of **YHWH**. He hears [[Yirmeyahu|YiřməYāhū]] announce the ruin of the city. He has him beaten and puts him in the stocks until the next day (*Jeremiah* 20:1-3). “Son” here means that he belongs to this family.
 
 ## After Bāvèl
 
 The ruin that was announced comes. The city falls and the people are taken away. The family of ʾImméř does not disappear for all that. At the return, it counts one thousand and fifty-two people (*Ezra* 2:37 and *Nehemiah* 7:40).
 
-When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has a search made for the men married to women of other peoples, he finds two of them in this family: [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Ezra* 10:20).
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has a search made for the men married to women of other peoples, he finds two of them in this family: [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh]] (*Ezra* 10:20).
 
 ## The same name
 
@@ -45,3 +45,5 @@ Two other people bear it.
 — · אִמֵּר
 
 Several people bear this name; the number 564 belongs to all of them.
+
+Nature : personne

@@ -26,3 +26,5 @@ Entre *Esdras* y *Nehemías*, muchos nombres de la lista de la vuelta se escribe
 ## Source
 
 2709 · חֲקוּפָא
+
+Nature : personne

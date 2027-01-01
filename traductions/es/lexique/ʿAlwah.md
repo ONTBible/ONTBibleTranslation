@@ -27,3 +27,5 @@ No le dan padre. En *1 Crónicas* 1:51, su nombre está escrito con las letras d
 ## Source
 
 5933 · עַלְוָה
+
+Nature : personne

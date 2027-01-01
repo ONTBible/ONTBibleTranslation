@@ -28,7 +28,7 @@ A list in *1 Chronicles* goes further back. It names families of scribes who liv
 
 Under [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** of [[Yehudah|Yəhūdāh]], the army of [[Bavel|Bāvèl]] enters the land. The Řékhāvīm leave their tents and take refuge in [[Yerushalayim|Yəřūshālayim]].
 
-[[Yirmeyahu|Yiřməyāhū]] brings them into a room of the house of **YHWH**. [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] is there with his brothers, his sons and the whole family. Jars full of wine and cups are set before them. “*Drink wine!*” (*Jeremiah* 35:5).
+[[Yirmeyahu|YiřməYāhū]] brings them into a room of the house of **YHWH**. [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] is there with his brothers, his sons and the whole family. Jars full of wine and cups are set before them. “*Drink wine!*” (*Jeremiah* 35:5).
 
 ==They refuse.== Their ancestor [[Yehonadav|Yōnādāv]], son of Řékhāv, forbade them wine, houses and fields. They have obeyed him, men, women and children. **YHWH** then holds up their faithfulness as an example before [[Yehudah|Yəhūdāh]]: they listen to a man long dead, and the people do not listen to **YHWH**, who is still speaking to them (*Jeremiah* 35:14-16).
 
@@ -43,7 +43,7 @@ Son: [[Yehonadav|Yəhōnādāv]].
 Two other people bear it.
 
 - [[Rekhav-fils-de-Rimmon|Řékhāv, son of Řimmōn]]
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv, father of Malkiyyāh]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv, father of MalkiYYāh]]
 
 ## How we know this
 
@@ -56,3 +56,5 @@ Two other people bear it.
 — · רֵכָב
 
 Several people bear this name; the number 7394 belongs to all of them.
+
+Nature : personne

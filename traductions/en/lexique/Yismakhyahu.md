@@ -1,4 +1,4 @@
-# Yismakhyāhū
+# YismakhYāhū
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Yismakhyāhū* / יִסְמַכְיָהוּ) means “**YHWH** supports”. We hear in it *sāmakh*, to lean one's hand on, to support.
+(*YismakhYāhū* / יִסְמַכְיָהוּ) means “**YHWH** supports”. We hear in it *sāmakh*, to lean one's hand on, to support.
 
 ## A name used only once
 
-In the list of the ten overseers of the Temple, almost all the names are common. Yismakhyāhū is the only man in the Bible to bear his. He is the eighth, between [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél]] and [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] (*2 Chronicles* 31:13). Under [[Ḥizqiyyahu|Ḥizqiyyāhū]], these men watch over the food that the people have given for those who serve in the Temple.
+In the list of the ten overseers of the Temple, almost all the names are common. YismakhYāhū is the only man in the Bible to bear his. He is the eighth, between [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl]] and [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] (*2 Chronicles* 31:13). Under [[Ḥizqiyyahu|ḤizqiYYāhū]], these men watch over the food that the people have given for those who serve in the Temple.
 
 ## How we know this
 
@@ -24,3 +24,5 @@ In the list of the ten overseers of the Temple, almost all the names are common.
 ## Source
 
 3253 · יִסְמַכְיָהוּ
+
+Nature : personne

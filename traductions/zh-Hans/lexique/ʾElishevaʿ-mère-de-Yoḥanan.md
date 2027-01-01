@@ -13,7 +13,7 @@
 
 两个部分：*ʾÉlī*（אֵלִי），==我的 **ʾÉl**（埃勒）==，和 *shèvaʿ*（榭瓦鄂；שֶׁבַע）——==七==，它也是==起誓==的词根。最常见的理解是“我的 **ʾÉl**（埃勒）是誓言”：人们指着起誓的那一位。文本没有解释这个名字。
 
-希腊文写作 *Elisabet*（Ἐλισάβετ），==和 [[ʾAhăřon]]（阿哈˘啰恩）妻子的 **shém**（谢姆）是同一个==：[[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）。七十士译本写前一位的名字，几乎一样，*Elisabeth*（*出埃及记* 6:23）。*路加福音* 1:5 介绍 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的母亲，写得很仔细：她是 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）的妻子，丈夫是 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（阿˘维伊雅¯°）班次的一位 **kohén**（科亥恩），==她自己也是“[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的女儿中的”==。所以，她用着 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）妻子的名字，又是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代。
+希腊文写作 *Elisabet*（Ἐλισάβετ），==和 [[ʾAhăřon]]（阿哈˘啰恩）妻子的 **shém**（谢姆）是同一个==：[[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂）。七十士译本写前一位的名字，几乎一样，*Elisabeth*（*出埃及记* 6:23）。*路加福音* 1:5 介绍 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的母亲，写得很仔细：她是 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）的妻子，丈夫是 [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]（阿˘维伊雅¯°）班次的一位 **kohén**（科亥恩），==她自己也是“[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的女儿中的”==。所以，她用着 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）妻子的名字，又是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代。
 
 ## 上了年纪
 
@@ -23,7 +23,7 @@
 
 ## 孩子的名字
 
-孩子出生后第八天，亲友们想让他用父亲的名字。==她不答应==：“*不，他要叫* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）”（1:60）。他们反驳说，她亲族里没有人叫这个名字。[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）说不出话，就写在一块小板上，他的口随即开了（1:61-64）。
+孩子出生后第八天，亲友们想让他用父亲的名字。==她不答应==：“*不，他要叫* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）”（1:60）。他们反驳说，她亲族里没有人叫这个名字。[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）说不出话，就写在一块小板上，他的口随即开了（1:61-64）。
 
 ## 在希腊文里
 
@@ -35,7 +35,7 @@
 
 ## 另见
 
-她的家：她的 **ʾīsh**（以¯什） [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°），儿子 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）；亲戚 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）；还有和她一样上了年纪的 [[Sāřāh]]（萨¯喇¯°）。
+她的家：她的 **ʾīsh**（以¯什） [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°），儿子 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）；亲戚 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]（米尔雅¯姆）；还有和她一样上了年纪的 [[Sāřāh]]（萨¯喇¯°）。
 
 同一个 **shém**（谢姆），在她的先祖母身上：[[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]（艾˘利¯榭瓦鄂），[[ʾAhăřon]]（阿哈˘啰恩）的妻子。
 
@@ -59,3 +59,5 @@
 G1665 · Ἐλισάβετ
 
 我们只能从 Bəsōřōth 的希腊文知道她，Ἐλισάβετ。在希伯来文本里，这个名字的编号是 472，只出现一次，说的是 ʾAhăřon 的妻子。
+
+Nature : personne

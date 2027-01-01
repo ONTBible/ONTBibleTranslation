@@ -19,13 +19,13 @@ Zikhřī（济赫哩¯）是 [[Shashaq|Shāshāq]]（沙¯沙¯刻）的第五�
 
 家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
+兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|YifdəYāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（济赫哩¯），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（济赫哩¯），Shimʿī（席姆依¯）的儿子]]
@@ -34,8 +34,8 @@ Zikhřī（济赫哩¯）是 [[Shashaq|Shāshāq]]（沙¯沙¯刻）的第五�
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@ Zikhřī（济赫哩¯）是 [[Shashaq|Shāshāq]]（沙¯沙¯刻）的第五�
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

@@ -33,7 +33,7 @@
 
 儿子：[[Kéfāʾ]]（凯法¯′）。
 
-叫同一个 **shém**（谢姆）的人：[[Yoḥanan-fils-de-Zekharyah|Zəkhařyāh（泽桦尔雅¯°）的儿子 Yōḥānān（约¯海¯纳¯恩）]]，[[Yoḥanan-fils-de-Zavdai|Zavday（扎弗达伊）的儿子 Yōḥānān（约¯海¯纳¯恩）]]。
+叫同一个 **shém**（谢姆）的人：[[Yoḥanan-fils-de-Zekharyah|ZəkhařYāh（泽桦尔雅¯°）的儿子 Yōḥānān（约¯海¯纳¯恩）]]，[[Yoḥanan-fils-de-Zavdai|Zavday（扎弗达伊）的儿子 Yōḥānān（约¯海¯纳¯恩）]]。
 
 *马太福音* 用来称呼他的，是这位 **nāvīʾ**（纳¯维¯′）的名字：[[Yōnāh]]（约¯纳¯°）。
 
@@ -46,12 +46,12 @@
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（约¯海¯纳¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（约¯海¯纳¯恩），Rēsa（唻¯萨）的儿子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（约¯海¯纳¯恩），Yōyādāʿ（约¯雅¯达¯鄂）的儿子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（约¯海¯纳¯恩），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（约¯海¯纳¯恩），Zavday（扎弗达伊）的儿子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（约¯海¯纳¯恩），ha-Qātān（哈-喀¯塔¯恩）的儿子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（约¯海¯纳¯恩），Gād（加¯德）的第八位首领]]
 
 ## 我们从哪里知道
@@ -65,3 +65,5 @@
 G2491 · Ἰωάννης
 
 这个名字在希伯来文里有（3110），指的却是别的人，首先是 Qāřéaḥ 的儿子 Yōḥānān。这一位的名字只从希腊文传给我们，Ἰωάννου。
+
+Nature : personne

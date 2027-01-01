@@ -1,4 +1,4 @@
-# Yəshaʿyāh aus der Familie von Məřāřī
+# YəshaʿYāh aus der Familie von Məřāřī
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) bedeutet „die Befreiung von Yāh“, die von ihm kommt. Yāh ist eine Kurzform von **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) bedeutet „die Befreiung von Yāh“, die von ihm kommt. Yāh ist eine Kurzform von **YHWH**.
 
-## Mit Ḥăshavyāh gekommen
+## Mit ḤăshavYāh gekommen
 
-Yəshaʿyāh stammt von [[Merari|Məřāřī]] ab, einem der drei Söhne von [[Lewi-fils-de-Yaʿaqov|Léwī]]. Er lebt in [[Kasifyaʾ|Kāsifyāʾ]] oder in der Nähe, als Gesandte von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] kommen und um Männer für das Heiligtum von [[Yerushalayim|Yəřūshālayim]] bitten.
+YəshaʿYāh stammt von [[Merari|Məřāřī]] ab, einem der drei Söhne von [[Lewi-fils-de-Yaʿaqov|Léwī]]. Er lebt in [[Kasifyaʾ|Kāsifyāʾ]] oder in der Nähe, als Gesandte von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] kommen und um Männer für das Heiligtum von [[Yerushalayim|Yəřūshālayim]] bitten.
 
-Er bricht auf. Der Vers nennt ihn zusammen mit [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] und zählt zwanzig Männer aus ihrer Verwandtschaft, Brüder und Söhne (*Esra* 8:19).
+Er bricht auf. Der Vers nennt ihn zusammen mit [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] und zählt zwanzig Männer aus ihrer Verwandtschaft, Brüder und Söhne (*Esra* 8:19).
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, Sohn von ʿĂthalyāh]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, Sohn von Ḥănanyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, Vater von ʾĪthīʾél]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, Sohn von ʿĂthalYāh]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, Sohn von ḤănanYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, Vater von ʾĪthīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · יְשַׁעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.
+
+Nature : personne

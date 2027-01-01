@@ -43,3 +43,5 @@ Bəʾéřōth is looked for north of [[Yerushalayim|Yəřūshālayim]]. For a lo
 ## Source
 
 881 · בְּאֵרוֹת
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子
+# ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子
 
 ## 発音
 
@@ -15,11 +15,11 @@
 
 ## 一覧の最初のLéwī（レ゚ーウィー）の人の祖父
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったあと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に誰が住んでいるかを、二つの一覧が伝えています。**kohănīm**（コハ˘ニーㇺ）の次に、聖所で彼らを助ける[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が来ます。その最初が[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（シェ˘マʿァヤー）で、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）はその祖父です（*歴代誌上* 9:14と*ネヘミヤ記* 11:15）。こんどは、二つの一覧が一致しています。[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]（ʿハッシューヴ）、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（ʿハ˘シャヴヤー）と、順序も同じです。一族は[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の息子の一人、[[Merari|Məřāřī]]（メ˘ラーリー）の子孫です。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰ったあと、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に誰が住んでいるかを、二つの一覧が伝えています。**kohănīm**（コハ˘ニーㇺ）の次に、聖所で彼らを助ける[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が来ます。その最初が[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]]（シェ˘マʿァヤー）で、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）はその祖父です（*歴代誌上* 9:14と*ネヘミヤ記* 11:15）。こんどは、二つの一覧が一致しています。[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]（ʿハッシューヴ）、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、[[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]]（ʿハ˘シャヴヤー）と、順序も同じです。一族は[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の息子の一人、[[Merari|Məřāřī]]（メ˘ラーリー）の子孫です。
 
 ## あわせて読む
 
-家：父[[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（ʿハ˘シャヴヤー）。
+家：父[[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]]（ʿハ˘シャヴヤー）。
 
 息子：[[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]]（ʿハッシューヴ）。
 
@@ -29,7 +29,7 @@
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀḥāz（アーʿハーㇲ゙）の家の長]]
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、Nəʿařyāh（ネ˘ʿアㇽヤー）の息子]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）、NəʿařYāh（ネ˘ʿアㇽヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · עַזְרִיקָם
 
 この名を持つ人は何人もいます。5840番は、その全員に共通の番号です。
+
+Nature : personne

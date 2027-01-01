@@ -1,4 +1,4 @@
-# Shallum（沙勒鲁姆），Yiřməyāhū（易尔默雅¯胡¯）父亲的兄弟
+# Shallum（沙勒鲁姆），YiřməYāhū（易尔默雅¯胡¯）父亲的兄弟
 
 ## 读音
 
@@ -15,13 +15,13 @@
 
 ## ʿĂnāthōth（亚˘纳¯梭¯思）的那一家
 
-“*看哪，你叔伯 Shallum（沙勒鲁姆）的儿子 [[Ḥanamʾel|Ḥănamʾél]]（海˘纳姆埃勒）要到你这里来*”（*耶利米书* 32:7）。**YHWH** 就是这样预先告诉 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯），有人要来看他。所以 Shallum（沙勒鲁姆）是他父亲 [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯）的兄弟。
+“*看哪，你叔伯 Shallum（沙勒鲁姆）的儿子 [[Ḥanamʾel|ḤănamʾÉl]]（海˘纳姆埃勒）要到你这里来*”（*耶利米书* 32:7）。**YHWH** 就是这样预先告诉 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯），有人要来看他。所以 Shallum（沙勒鲁姆）是他父亲 [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū]]（希勒季伊雅¯胡¯）的兄弟。
 
-他的儿子 [[Ḥanamʾel|Ḥănamʾél]]（海˘纳姆埃勒）来卖一块在 [[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）的田。文本没有提到和 Shallum（沙勒鲁姆）分产业的事。也许他那时已经死了。
+他的儿子 [[Ḥanamʾel|ḤănamʾÉl]]（海˘纳姆埃勒）来卖一块在 [[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）的田。文本没有提到和 Shallum（沙勒鲁姆）分产业的事。也许他那时已经死了。
 
 ## 另见
 
-儿子：[[Ḥanamʾel|Ḥănamʾél]]（海˘纳姆埃勒）。
+儿子：[[Ḥanamʾel|ḤănamʾÉl]]（海˘纳姆埃勒）。
 
 ## 同名的人
 
@@ -30,14 +30,14 @@
 - [[Shallum-fils-de-Shaʾul|Shallum（沙勒鲁姆），Shāʾūl（沙¯乌¯勒）的儿子]]
 - [[Shallum-fils-de-Tiqwah|Shallum（沙勒鲁姆），Tiqwāh（提刻娃¯°）的儿子]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum（沙勒鲁姆），娶了外族女人的守门人]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），Maʿăséyāhū（玛亚˘塞雅¯胡¯）的父亲]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），Yəḥizqiyyāhū（耶希兹季伊雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），MaʿăséYāhū（玛亚˘塞雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），YəḥizqiYYāhū（耶希兹季伊雅¯胡¯）的父亲]]
 - [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shallūm（沙勒鲁¯姆）]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm（沙勒鲁¯姆），Hallōḥésh（哈勒罗¯黑什）的儿子]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm（沙勒鲁¯姆），Qōřéʾ（廓¯嘞′）的儿子]]
 - [[Shallum-fils-de-Sismay|Shallūm（沙勒鲁¯姆），Sismay（西斯玛伊）的儿子]]
 - [[Shallum-fils-de-Tsadoq|Shallūm（沙勒鲁¯姆），Tsādōq（察¯多¯刻）的儿子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Shallum-fils-de-Yavesh|Shallūm（沙勒鲁¯姆），Yāvésh（雅¯韦什）的儿子]]
 
 ## 我们从哪里知道
@@ -51,3 +51,5 @@
 — · שַׁלֻּם
 
 叫这个名字的不止一个人；编号 7967 是他们共用的。
+
+Nature : personne

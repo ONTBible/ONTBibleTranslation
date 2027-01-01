@@ -32,3 +32,5 @@ Die Brüder: [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[Porataʾ
 ## Source
 
 630 · אַסְפָּתָא
+
+Nature : personne

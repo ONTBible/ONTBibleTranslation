@@ -30,3 +30,5 @@ A su muerte, es [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] quien reina (*Génesis* 36
 ## Source
 
 8072 · שַׂמְלָה
+
+Nature : personne

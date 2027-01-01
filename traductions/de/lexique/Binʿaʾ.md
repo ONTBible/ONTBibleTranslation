@@ -31,3 +31,5 @@ Die Kinder: [[Rafah-fils-de-Binʿaʾ|Řāfāh]], [[ʾElʿasah-descendant-de-Sha�
 ## Source
 
 1150 · בִּנְעָא
+
+Nature : personne

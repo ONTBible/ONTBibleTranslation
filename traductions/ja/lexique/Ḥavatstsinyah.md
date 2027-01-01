@@ -19,11 +19,11 @@
 
 Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）は、[[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（レーッハーヴィーㇺ）の氏族の人です。彼らは[[Rekhav-pere-de-Yehonadav|Řékhāv]]（レーッハーヴ）の子孫で、先祖の[[Yehonadav|Yōnādāv]]（ヨーナーダーヴ）が一つのきまりを残しました。ぶどう酒も、家も、畑も、ぶどう畑も持たない、というのです。彼らは天幕に住んでいます。
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍に追われて、彼らは[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に逃げ込みました。そのとき、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）が一族みなとともに連れに行くのが、孫の[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（ヤア˘ザンヤー）です（*エレミヤ書* 35:3）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）の軍に追われて、彼らは[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に逃げ込みました。そのとき、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）が一族みなとともに連れに行くのが、孫の[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]]（ヤア˘ザンヤー）です（*エレミヤ書* 35:3）。
 
 ## あわせて読む
 
-息子：[[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]]（イィㇽメ˘ヤーフー）。
+息子：[[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]]（イィㇽメ˘ヤーフー）。
 
 ## どうして分かるのか
 
@@ -34,3 +34,5 @@
 ## Source
 
 2262 · חֲבַצִּנְיָה
+
+Nature : personne

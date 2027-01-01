@@ -35,3 +35,5 @@
 ## Source
 
 495 · אֶלָּסָר
+
+Nature : lieu

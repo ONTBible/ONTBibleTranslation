@@ -37,3 +37,5 @@
 ## Source
 
 4902 · מֶשֶׁךְ
+
+Nature : personne · peuple · lieu

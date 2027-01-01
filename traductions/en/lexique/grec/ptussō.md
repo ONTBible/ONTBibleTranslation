@@ -11,7 +11,7 @@
 
 You fold a garment before you put it away, you fold your arms around someone: (*ptussō* / πτύσσω), to fold. With a book, it is to close it. And since the book here is a scroll, you roll it up.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is in [[Natsrat|Nātsəřath]], on a day of *shabbāth*. Standing, he has read a few lines of [[Yeshaʿyahu|Yəshaʿyāhū]]. “*And,* ptuxas *the book, having given it back to the attendant, he sat down*” (*Luke* 4:20). All eyes are fixed on him.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is in [[Natsrat|Nātsəřath]], on a day of *shabbāth*. Standing, he has read a few lines of [[Yeshaʿyahu|YəshaʿYāhū]]. “*And,* ptuxas *the book, having given it back to the attendant, he sat down*” (*Luke* 4:20). All eyes are fixed on him.
 
 ## How we know this
 

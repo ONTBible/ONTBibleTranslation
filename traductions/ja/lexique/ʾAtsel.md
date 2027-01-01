@@ -27,7 +27,7 @@
 
 兄弟：[[Rafah-fils-de-Binʿaʾ|Řāfāh]]（ラーファー）、[[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]]（エㇽ゚ʿアーサー）。
 
-子ども：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|Shəʿařyāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
+子ども：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|ShəʿařYāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · אָצֵל
 
 682番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne

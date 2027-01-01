@@ -16,7 +16,7 @@ Eine Gesamtzahl nennt der Text nicht. Die jüdische Überlieferung kommt auf sie
 
 Woher das Wort kommt, weiß man nicht. Manche haben es mit *géw* zusammengebracht, dem Körper: Ein Volk wäre dann „ein Körper“. Andere glauben das nicht.
 
-## Auch Yisřāʾél ist ein gōy
+## Auch YisřāʾÉl ist ein gōy
 
 Vielleicht kennst du das Wort in der Form „Goi“, als jüdische Bezeichnung für jemanden, der kein Jude ist. In der hebräischen Bibel fängt es anders an.
 
@@ -26,11 +26,11 @@ Vielleicht kennst du das Wort in der Form „Goi“, als jüdische Bezeichnung f
 
 ## Aber meistens sind die anderen gemeint
 
-Überall neutral ist das Wort deshalb nicht. ==Meistens sind die **gōyim** die Völker ringsum.== [[Yisraʾel|Yisřāʾél]] heißt eher *ʿam*, das Volk von **YHWH**.
+Überall neutral ist das Wort deshalb nicht. ==Meistens sind die **gōyim** die Völker ringsum.== [[Yisraʾel|YisřāʾÉl]] heißt eher *ʿam*, das Volk von **YHWH**.
 
 Manchmal sind diese Völker Feinde. Manchmal sind es die, deren Bräuche man nicht übernehmen soll: „*Macht euch durch nichts davon unrein, denn durch all das haben sich unrein gemacht die* **gōyim**“ (Levitikus 18:24). Die Grenze verläuft dort zwischen Taten: was man tut und wem man dient.
 
-Das Wort kann sich sogar umdrehen. Als [[Yisraʾel|Yisřāʾél]] vom Weg abkommt, ruft *Yəshaʿyāhū*: „*wehe,* **gōy**, *der sein Ziel verfehlt*“ (Jesaja 1:4).
+Das Wort kann sich sogar umdrehen. Als [[Yisraʾel|YisřāʾÉl]] vom Weg abkommt, ruft *YəshaʿYāhū*: „*wehe,* **gōy**, *der sein Ziel verfehlt*“ (Jesaja 1:4).
 
 ## Warum die ONT das Wort behält
 
@@ -47,7 +47,7 @@ Im *Sefar Gibbaraya* steht [[Gilgamesh]] unter den **gibbarayaʾ**, über die ei
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 561-mal.
-- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort גּוֹי. Sie halten fest, dass es gewöhnlich nichthebräische Völker meint, oft Götzendiener oder Feinde, und ziemlich selten Yisřāʾél.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort גּוֹי. Sie halten fest, dass es gewöhnlich nichthebräische Völker meint, oft Götzendiener oder Feinde, und ziemlich selten YisřāʾÉl.
 - ==Klein==, etymologisches Wörterbuch des Hebräischen, und ==Ben-Yehuda==, *Thesaurus*, unter demselben Stichwort. Der erste nimmt die Verbindung mit *géw*, dem Körper, an; der zweite bezweifelt sie.
 - [Mischna, *Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5), für die siebzig Sprachen. ==Jastrow== gibt in seinem Wörterbuch des rabbinischen Hebräisch **gōy** mit der Bedeutung „Nichtjude“ an.
 - [CNRTL, Etymologie des französischen Wortes *gentil*](https://www.cnrtl.fr/etymologie/gentils), für die Geschichte des lateinischen Wortes.
@@ -57,7 +57,7 @@ Im *Sefar Gibbaraya* steht [[Gilgamesh]] unter den **gibbarayaʾ**, über die ei
 
 ## Formes
 
-goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · bə-gōyéhèm · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
+goy · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
 
 ## Source
 

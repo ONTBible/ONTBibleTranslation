@@ -1,4 +1,4 @@
-# Hōdawyāh（荷¯达邬雅¯°），Məshullām（默舒勒拉¯姆）的父亲
+# HōdawYāh（荷¯达邬雅¯°），Məshullām（默舒勒拉¯姆）的父亲
 
 ## 读音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Hōdawyāh* / הוֹדַוְיָה）（荷¯达邬雅¯°）。这个名字以 *Yāh* 结尾，那是 **YHWH** 的简短形式。开头让人想到 *hōd*（荷¯德），“光辉”，“威严”。
+（*HōdawYāh* / הוֹדַוְיָה）（荷¯达邬雅¯°）。这个名字以 *Yāh* 结尾，那是 **YHWH** 的简短形式。开头让人想到 *hōd*（荷¯德），“光辉”，“威严”。
 
 ## Sallūʾ（萨勒鲁¯′）的祖父
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的 [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（萨勒鲁¯′）住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。文本介绍他，往上说到父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆），再说到 Hōdawyāh（荷¯达邬雅¯°），“*ha-Sənuʾāh 的儿子*”（*历代志上* 9:7）。最后这个名字也许不是一个人，而是一群人。[[Senaʾah|ha-Sənāʾāh（哈-瑟纳¯阿¯°）的子孙]]建造了城的一座门（*尼希米记* 3:3），两个名字非常接近。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的 [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（萨勒鲁¯′）住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。文本介绍他，往上说到父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆），再说到 HōdawYāh（荷¯达邬雅¯°），“*ha-Sənuʾāh 的儿子*”（*历代志上* 9:7）。最后这个名字也许不是一个人，而是一群人。[[Senaʾah|ha-Sənāʾāh（哈-瑟纳¯阿¯°）的子孙]]建造了城的一座门（*尼希米记* 3:3），两个名字非常接近。
 
 ## 另见
 
@@ -25,9 +25,9 @@
 
 另有三个人也叫这个名字。
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 Hōdawyāh（荷¯达邬雅¯°）]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh（荷¯达邬雅¯°），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
-- [[Hodawyah-le-Lewi|Hōdawyāh（荷¯达邬雅¯°），Léwī（莱威¯）]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 HōdawYāh（荷¯达邬雅¯°）]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh（荷¯达邬雅¯°），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[Hodawyah-le-Lewi|HōdawYāh（荷¯达邬雅¯°），Léwī（莱威¯）]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · הוֹדַוְיָה
 
 叫这个名字的不止一个人；编号 1938 是他们共用的。
+
+Nature : personne

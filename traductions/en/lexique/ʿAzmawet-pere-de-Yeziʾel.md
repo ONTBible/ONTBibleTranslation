@@ -1,4 +1,4 @@
-# ʿAzmāwèth, father of Yəzīʾél
+# ʿAzmāwèth, father of YəzīʾÉl
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## Father, or village?
 
-Two archers come to [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|Yəzīʾél]] and [[Pelet-fils-de-ʿAzmawet|Pèlèt]], “*sons of ʿAzmāwèth*” (*1 Chronicles* 12:3).
+Two archers come to [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|YəzīʾÉl]] and [[Pelet-fils-de-ʿAzmawet|Pèlèt]], “*sons of ʿAzmāwèth*” (*1 Chronicles* 12:3).
 
 ʿAzmāwèth is perhaps their father. It is also the name of a village near [[Yerushalayim|Yəřūshālayim]]: 42 men from there will come home from [[Bavel|Bāvèl]] (*Ezra* 2:24). “Sons of” a village, in Hebrew, means “people of that village”. Finally, one of [[Dawid|Dāwid]]'s strong men is also called [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
 
 ## See also
 
-Children: [[Yeziʾel|Yəzīʾél]] and [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
+Children: [[Yeziʾel|YəzīʾÉl]] and [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
 
 ## The same name
 
@@ -28,7 +28,7 @@ Three other people bear it.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth of Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, son of Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, son of ʿĂdīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, son of ʿĂdīʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · עַזְמָוֶת
 
 Several people bear this name; the number 5820 belongs to all of them.
+
+Nature : personne

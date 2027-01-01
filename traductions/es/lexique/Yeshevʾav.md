@@ -25,3 +25,5 @@ Los **kohănīm** descienden de los dos hijos de [[ʾAharon|ʾAhăřon]] que tuv
 ## Source
 
 3428 · יֶשֶׁבְאָב
+
+Nature : personne

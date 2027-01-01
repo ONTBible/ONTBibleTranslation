@@ -13,13 +13,13 @@
 
 ## Brother of the next king
 
-ʿAttay has the same mother as [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], the future **mèlèkh** of [[Yehudah|Yəhūdāh]]. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the wife [[Reḥavʿam|Řəḥavʿām]] loves most. She has four children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Chronicles* 11:20). The king chooses the first to reign. ʿAttay, the second, is never named again. A fighting man of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], who came to join [[Dawid|Dāwid]], had had this name before him (*1 Chronicles* 12:12 (12:11)).
+ʿAttay has the same mother as [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], the future **mèlèkh** of [[Yehudah|Yəhūdāh]]. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the wife [[Reḥavʿam|Řəḥavʿām]] loves most. She has four children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Chronicles* 11:20). The king chooses the first to reign. ʿAttay, the second, is never named again. A fighting man of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], who came to join [[Dawid|Dāwid]], had had this name before him (*1 Chronicles* 12:12 (12:11)).
 
 ## See also
 
 Parents: [[Reḥavʿam|Řəḥavʿām]], the father, and [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the mother.
 
-Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · עַתַּי
 
 Several people bear this name; the number 6262 belongs to all of them.
+
+Nature : personne

@@ -13,13 +13,13 @@
 
 ## The seventeenth turn
 
-The pig is an animal that [[Yisraʾel|Yisřāʾél]] does not eat (*Leviticus* 11:7). If the name Ḥézīř comes from it, it is surprising for a **kohén**, a man of the altar. We cannot be sure of it. What is sure is his place: the seventeenth division out of twenty-four (*1 Chronicles* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Another Ḥézīř]] signs a pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], among the leaders of the people (*Nehemiah* 10:21 (10:20)).
+The pig is an animal that [[Yisraʾel|YisřāʾÉl]] does not eat (*Leviticus* 11:7). If the name Ḥézīř comes from it, it is surprising for a **kohén**, a man of the altar. We cannot be sure of it. What is sure is his place: the seventeenth division out of twenty-four (*1 Chronicles* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Another Ḥézīř]] signs a pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], among the leaders of the people (*Nehemiah* 10:21 (10:20)).
 
 ## The same name
 
 One other person bears it.
 
-- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, leader of the people under Nəḥèmyāh]]
+- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -32,3 +32,5 @@ One other person bears it.
 — · חֵזִיר
 
 Several people bear this name; the number 2387 belongs to all of them.
+
+Nature : personne

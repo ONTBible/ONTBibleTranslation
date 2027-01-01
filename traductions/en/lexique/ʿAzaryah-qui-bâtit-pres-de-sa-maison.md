@@ -1,4 +1,4 @@
-# ʿĂzařyāh, who builds near his house
+# ʿĂzařYāh, who builds near his house
 
 ## Pronunciation
 
@@ -10,30 +10,30 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) means “Yāh has helped”. Yāh is a short form of **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה) means “Yāh has helped”. Yāh is a short form of **YHWH**.
 
 ## A house that serves as a landmark
 
-ʿĂzařyāh is the son of [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]]. He repairs the wall “*beside his house*” (*Nehemiah* 3:23). The next builder, [[Binnuy-fils-de-Ḥenadad|Binnūy]], begins exactly there: “*from the house of ʿĂzařyāh to the angle and to the corner*” (*Nehemiah* 3:24). In this part of the list, no more gates are named. People find their way by the houses, as neighbors would among themselves.
+ʿĂzařYāh is the son of [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]]. He repairs the wall “*beside his house*” (*Nehemiah* 3:23). The next builder, [[Binnuy-fils-de-Ḥenadad|Binnūy]], begins exactly there: “*from the house of ʿĂzařYāh to the angle and to the corner*” (*Nehemiah* 3:24). In this part of the list, no more gates are named. People find their way by the houses, as neighbors would among themselves.
 
 ## See also
 
-House: [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], the father.
+House: [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]], the father.
 
 ## The same name
 
 Ten other people bear it.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, companion of Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, son of ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, son of ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, son of Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, son of Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, son of Yəhōshāfāt named first]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, son of Yəhōshāfāt named fourth]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, son of Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, who explains the tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, who returns with Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, companion of DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, son of ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, son of ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, son of Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, son of Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, son of Yəhōshāfāt named first]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, son of Yəhōshāfāt named fourth]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, son of ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, who explains the tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, who returns with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Ten other people bear it.
 — · עֲזַרְיָה
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

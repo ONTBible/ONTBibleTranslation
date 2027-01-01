@@ -16,9 +16,9 @@
 
 ## Ein Siegel und ein Festzug
 
-Məshullām ist der sechzehnte der **kohănīm**, die die Verpflichtung des Volkes besiegeln, vor [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]] (*Nehemia* 10:8 (10:7)). Ein [[Meshullam-chef-du-peuple-sous-Neḥemyah|anderer Məshullām]], ein Oberhaupt des Volkes, besiegelt dasselbe Dokument.
+Məshullām ist der sechzehnte der **kohănīm**, die die Verpflichtung des Volkes besiegeln, vor [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]] (*Nehemia* 10:8 (10:7)). Ein [[Meshullam-chef-du-peuple-sous-Neḥemyah|anderer Məshullām]], ein Oberhaupt des Volkes, besiegelt dasselbe Dokument.
 
-An dem Tag, an dem man die fertige Mauer feiert, ziehen zwei Chöre auf ihr los, jeder nach seiner Seite. Im ersten gehen „[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]*, [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] und Məshullām*“ (*Nehemia* 12:33). Vielleicht ist es dieser **kohén**. Aber damals leben so viele Männer namens Məshullām in [[Yerushalayim|Yəřūshālayim]], dass man nicht sicher sein kann.
+An dem Tag, an dem man die fertige Mauer feiert, ziehen zwei Chöre auf ihr los, jeder nach seiner Seite. Im ersten gehen „[[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh]]*, [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] und Məshullām*“ (*Nehemia* 12:33). Vielleicht ist es dieser **kohén**. Aber damals leben so viele Männer namens Məshullām in [[Yerushalayim|Yəřūshālayim]], dass man nicht sicher sein kann.
 
 ## Derselbe Name
 
@@ -27,16 +27,16 @@ An dem Tag, an dem man die fertige Mauer feiert, ziehen zwei Chöre auf ihr los,
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām aus der Familie von Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -56,3 +56,5 @@ An dem Tag, an dem man die fertige Mauer feiert, ziehen zwei Chöre auf ihr los,
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

@@ -33,3 +33,5 @@
 ## Source
 
 3170 · יַחְזֵרָה
+
+Nature : personne

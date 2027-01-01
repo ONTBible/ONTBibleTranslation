@@ -31,3 +31,5 @@
 ## Source
 
 1282 · בָּרִיחַ
+
+Nature : personne

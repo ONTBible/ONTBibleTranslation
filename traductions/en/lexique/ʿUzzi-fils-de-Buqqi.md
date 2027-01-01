@@ -14,9 +14,9 @@
 
 ## A family we do not see
 
-ʿUzzī is from the family of the **kohănīm**, those who serve in the sanctuary. He is the son of [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] and the father of [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1 Chronicles* 5:31-32 (6:5-6)). He comes in sixth place, if [[ʾAharon|ʾAhăřon]] is counted as the first.
+ʿUzzī is from the family of the **kohănīm**, those who serve in the sanctuary. He is the son of [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] and the father of [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] (*1 Chronicles* 5:31-32 (6:5-6)). He comes in sixth place, if [[ʾAharon|ʾAhăřon]] is counted as the first.
 
-In the time of the childhood of [[Shemuʾel|Shəmūʾél]], the sanctuary is at [[Shiloh]]. The **kohén** is called [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==But [[ʿEli-kohen-à-Shiloh|ʿÉlī]] is not in the list of ʿUzzī.== So another branch was serving at [[Shiloh]]. What was the family of ʿUzzī doing during that time? The text does not say.
+In the time of the childhood of [[Shemuʾel|ShəmūʾÉl]], the sanctuary is at [[Shiloh]]. The **kohén** is called [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==But [[ʿEli-kohen-à-Shiloh|ʿÉlī]] is not in the list of ʿUzzī.== So another branch was serving at [[Shiloh]]. What was the family of ʿUzzī doing during that time? The text does not say.
 
 ## Kept in the records
 
@@ -26,13 +26,13 @@ Yet his name was not lost. It is written a second time in *Chronicles* (*1 Chron
 
 House: [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]], the father.
 
-Son: [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]].
+Son: [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī of the family of Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī of the family of YədaʿYāh]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, son of Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, son of Bānī]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī, son of Mikhřī]]
@@ -51,3 +51,5 @@ Six other people bear it.
 — · עֻזִּי
 
 Several people bear this name; the number 5813 belongs to all of them.
+
+Nature : personne

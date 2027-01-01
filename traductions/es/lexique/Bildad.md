@@ -33,3 +33,5 @@ Al final, **YHWH** se enoja con los tres amigos. No han hablado de él como se d
 ## Source
 
 1085 · בִּלְדַּד
+
+Nature : personne

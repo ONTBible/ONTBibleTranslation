@@ -35,3 +35,5 @@ The one who came back to life: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]]. The 
 ## Source
 
 G2187 · Ἐφραίμ
+
+Nature : lieu

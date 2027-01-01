@@ -38,3 +38,5 @@ Children: [[ʾAḥban|ʾAḥbān]] and [[Molid|Mōlīd]].
 ## Source
 
 51 · אֲבִישׁוּר
+
+Nature : personne

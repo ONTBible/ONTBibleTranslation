@@ -15,7 +15,7 @@ Un nom, une terre, un troupeau : on les écrit sur une liste, et l'impôt suivra
 
 Une naissance est ainsi datée : « *ce fut la première* apografē*, quand* [[Kurenios|Kurēnios]] *gouvernait la Syrie* » (*Luc* 2:2).
 
-Dans les *Actes*, [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] rappelle au conseil qu'« *aux jours de* l'apografē », [[Yehudah-de-Galil|Yəhūdāh de Gālīl]] se leva et entraîna du monde derrière lui. Il périt, et ses partisans furent dispersés (*Actes* 5:37).
+Dans les *Actes*, [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] rappelle au conseil qu'« *aux jours de* l'apografē », [[Yehudah-de-Galil|Yəhūdāh de Gālīl]] se leva et entraîna du monde derrière lui. Il périt, et ses partisans furent dispersés (*Actes* 5:37).
 
 ## D'où nous le savons
 

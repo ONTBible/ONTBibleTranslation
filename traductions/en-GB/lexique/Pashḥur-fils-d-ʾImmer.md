@@ -15,13 +15,13 @@
 
 ## A night in the stocks
 
-Pashḥūř is a **kohén**. He has an important charge: he is the chief overseer in the house of **YHWH**. There he hears [[Yirmeyahu|Yiřməyāhū]] announce the ruin of the city.
+Pashḥūř is a **kohén**. He has an important charge: he is the chief overseer in the house of **YHWH**. There he hears [[Yirmeyahu|YiřməYāhū]] announce the ruin of the city.
 
-He strikes the **nāvīʾ**. Then he puts him in the stocks, at the upper gate of [[Binyamin|Binyāmin]], in the very house of **YHWH** (*Jeremiah* 20:2). These stocks were pieces of wood that held the body locked in place. [[Yirmeyahu|Yiřməyāhū]] stays there until the next day.
+He strikes the **nāvīʾ**. Then he puts him in the stocks, at the upper gate of [[Binyamin|Binyāmin]], in the very house of **YHWH** (*Jeremiah* 20:2). These stocks were pieces of wood that held the body locked in place. [[Yirmeyahu|YiřməYāhū]] stays there until the next day.
 
 ## Terror on every side
 
-In the morning, Pashḥūř releases him. [[Yirmeyahu|Yiřməyāhū]] says to him: “*It is not Pashḥūř that **YHWH** has called you, but Māgōř mi-Sāvīv*” (*Jeremiah* 20:3). These words mean “terror on every side”.
+In the morning, Pashḥūř releases him. [[Yirmeyahu|YiřməYāhū]] says to him: “*It is not Pashḥūř that **YHWH** has called you, but Māgōř mi-Sāvīv*” (*Jeremiah* 20:3). These words mean “terror on every side”.
 
 He explains this name. Pashḥūř will become a terror to himself and to his friends. He will see them fall by the sword. All [[Yehudah|Yəhūdāh]] will be handed over to the **mèlèkh** of [[Bavel|Bāvèl]].
 
@@ -32,9 +32,9 @@ He explains this name. Pashḥūř will become a terror to himself and to his fr
 Four other people bear it.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, ancestor of a family of kohănīm]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of Malkiyyāh sent by Tsidqiyyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of MalkiYYāh sent by TsidqiYYāhū]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén who seals the pledge]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of GədalYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Four other people bear it.
 — · פַּשְׁחוּר
 
 Several people bear this name; the number 6583 belongs to all of them.
+
+Nature : personne

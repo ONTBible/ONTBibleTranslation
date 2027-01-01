@@ -1,4 +1,4 @@
-# Maʿăséyāhū, oficial de ʿUzziyyāhū
+# MaʿăséYāhū, oficial de ʿUzziYYāhū
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de **YHWH**».
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) significa «obra de **YHWH**».
 
 ## El oficial
 
-Tres hombres se ocupan del ejército del **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]]: un escriba, un oficial, y [[Ḥananyahu-sar-de-ʿUzziyyahu|Ḥănanyāhū]] por encima de ellos. Maʿăséyāhū es el oficial, *shōtéř* en hebreo (*2 Crónicas* 26:11).
+Tres hombres se ocupan del ejército del **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]]: un escriba, un oficial, y [[Ḥananyahu-sar-de-ʿUzziyyahu|ḤănanYāhū]] por encima de ellos. MaʿăséYāhū es el oficial, *shōtéř* en hebreo (*2 Crónicas* 26:11).
 
-La *tōřāh* muestra lo que hace un *shōtéř* antes de una batalla. Habla a los soldados y manda a casa a ciertos hombres, por ejemplo al que acaba de construir una casa y todavía no la ha habitado (*Deuteronomio* 20:5). Maʿăséyāhū hacía quizá lo mismo.
+La *tōřāh* muestra lo que hace un *shōtéř* antes de una batalla. Habla a los soldados y manda a casa a ciertos hombres, por ejemplo al que acaba de construir una casa y todavía no la ha habitado (*Deuteronomio* 20:5). MaʿăséYāhū hacía quizá lo mismo.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, jefe de la ciudad de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, hijo de ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, hijo de Shallum el guardián del umbral]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, hijo de ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, arpista bajo Dāwid]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, jefe de la ciudad de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, hijo de ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, hijo de Shallum el guardián del umbral]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, hijo de ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, arpista bajo Dāwid]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras cinco personas lo llevan.
 — · מַעֲשֵׂיָהוּ
 
 Varias personas llevan este nombre; el número 4641 es el de todas ellas.
+
+Nature : personne

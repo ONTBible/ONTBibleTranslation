@@ -15,7 +15,7 @@
 
 ## Treinta hijos, treinta hijas
 
-ʾIvtsān juzga a [[Yisraʾel|Yisřāʾél]] después de [[Yiftaḥ|Yiftāḥ]], durante siete años. Es de Béth Lèḥèm (*Jueces* 12:8). El libro recuerda sobre todo su gran familia.
+ʾIvtsān juzga a [[Yisraʾel|YisřāʾÉl]] después de [[Yiftaḥ|Yiftāḥ]], durante siete años. Es de Béth Lèḥèm (*Jueces* 12:8). El libro recuerda sobre todo su gran familia.
 
 ==Tiene treinta hijos y treinta hijas.== Casa a sus hijas afuera y hace venir de afuera a treinta muchachas para sus hijos (*Jueces* 12:9). Son muchas familias unidas a la suya. El texto no precisa si «afuera» significa fuera de su clan o fuera de su tribu. Lo entierran en su ciudad.
 
@@ -28,3 +28,5 @@
 ## Source
 
 78 · אִבְצָן
+
+Nature : personne

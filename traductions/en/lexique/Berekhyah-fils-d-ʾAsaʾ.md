@@ -1,4 +1,4 @@
-# Bèřèkhyāh, son of ʾĀsāʾ
+# BèřèkhYāh, son of ʾĀsāʾ
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
 
 ## The village of the singers
 
-Bèřèkhyāh closes the list of the [[Lewi|Ləwiyyim]], before that of the gatekeepers. The verse ends with these words: “*who lives in the villages of [[Netofah|Nətofāthī]]*” (*1 Chronicles* 9:16). They may speak of him, or of his grandfather [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+BèřèkhYāh closes the list of the [[Lewi|Ləwiyyim]], before that of the gatekeepers. The verse ends with these words: “*who lives in the villages of [[Netofah|Nətofāthī]]*” (*1 Chronicles* 9:16). They may speak of him, or of his grandfather [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-Singers lived in these villages. The day the wall of [[Yerushalayim|Yəřūshālayim]], at last rebuilt, is celebrated, people go all that way to fetch them (*Nehemiah* 12:28). The verse does not say whether Bèřèkhyāh sang.
+Singers lived in these villages. The day the wall of [[Yerushalayim|Yəřūshālayim]], at last rebuilt, is celebrated, people go all that way to fetch them (*Nehemiah* 12:28). The verse does not say whether BèřèkhYāh sang.
 
 ## See also
 
@@ -26,9 +26,9 @@ House: [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], the father.
 
 Three other people bear it.
 
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, son of Məshézavʾél]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, son of Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, son of ʿIddōʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, son of MəshézavʾÉl]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, son of Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, son of ʿIddōʾ]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · בֶּרֶכְיָה
 
 Several people bear this name; the number 1296 belongs to all of them.
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 ʾÉthān is [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]'s grandson. His father [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] is one of [[Tamar-belle-fille-de-Yehudah|Tāmāř]]'s two twins (*1 Chronicles* 2:4-6).
 
-One [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] has remained famous for his wisdom. He is called hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Kings* 5:11 (4:31)). In Hebrew, the three letters of Zèřaḥ are found in this byname. This is what makes people think of the same man, or of a man of his family. The text does not make the connection itself. Of this one, it says only one more thing: he has a son, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chronicles* 2:8).
+One [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] has remained famous for his wisdom. He is called hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Kings* 5:11 (4:31)). In Hebrew, the three letters of Zèřaḥ are found in this byname. This is what makes people think of the same man, or of a man of his family. The text does not make the connection itself. Of this one, it says only one more thing: he has a son, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh]] (*1 Chronicles* 2:8).
 
 ## See also
 
@@ -24,7 +24,7 @@ House: [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], the father.
 
 Brothers: [[Zavdi-fils-de-Zeraḥ|Zavdī]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] and [[Daraʿ|Dāřaʿ]].
 
-Son: [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]].
+Son: [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh]].
 
 ## The same name
 
@@ -45,3 +45,5 @@ Two other people bear it.
 — · אֵיתָן
 
 Several people bear this name; the number 387 belongs to all of them.
+
+Nature : personne

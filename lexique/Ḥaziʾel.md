@@ -1,4 +1,4 @@
-# Ḥăzīʾél
+# ḤăzīʾÉl
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Ḥăzīʾél* / חֲזִיאֵל) veut dire « vision d'**ʾÉl** ». **ʾÉl** est un nom de Dieu.
+(*ḤăzīʾÉl* / חֲזִיאֵל) veut dire « vision d'**ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## Chef de famille chez les Géřəshunnī
 
-Ḥăzīʾél est le deuxième des trois fils de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] (*1 Chroniques* 23:9). Il est à la tête d'une famille de [[Lewi|Ləwiyyim]], dans la branche de [[Gereshon|Géřəshōn]]. Le verset le range sous [[Livni-fils-de-Gereshon|Laʿdān]]. Pourtant, la ligne d'après donne d'autres fils à un Shimʿī : ce sont sans doute deux hommes du même nom. Ḥăzīʾél ne paraît nulle part ailleurs. Il est inscrit ce jour-là parce que [[Dawid|Dāwid]] compte toutes les familles qui serviront **YHWH**.
+ḤăzīʾÉl est le deuxième des trois fils de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] (*1 Chroniques* 23:9). Il est à la tête d'une famille de [[Lewi|Ləwiyyim]], dans la branche de [[Gereshon|Géřəshōn]]. Le verset le range sous [[Livni-fils-de-Gereshon|Laʿdān]]. Pourtant, la ligne d'après donne d'autres fils à un Shimʿī : ce sont sans doute deux hommes du même nom. ḤăzīʾÉl ne paraît nulle part ailleurs. Il est inscrit ce jour-là parce que [[Dawid|Dāwid]] compte toutes les familles qui serviront **YHWH**.
 
 ## Voir aussi
 
@@ -29,3 +29,5 @@ Ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]] et [[Haran-fils-de-Shimʿ
 ## Source
 
 2381 · חֲזִיאֵל
+
+Nature : personne

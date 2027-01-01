@@ -44,3 +44,5 @@ G1681 · Ἐλύμας
 Langue : araméen
 
 Die hebräischen Buchstaben hier schreiben den aramäischen Namen, der dahintersteht.
+
+Nature : personne

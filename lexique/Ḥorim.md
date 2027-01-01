@@ -24,9 +24,9 @@ Plus loin, la *Genèse* s'arrête sur eux. Le chapitre 36 leur donne un ancêtre
 
 ## Ceux qui étaient là avant
 
-Puis ils sont remplacés. *Deutéronome* 2:12 le dit sans détour : les fils d'[[ʿEsaw|ʿÉsāw]] « *les dépossédèrent, les firent disparaître devant eux, et habitèrent à leur place* ». Et il ajoute : « *comme [[Yisraʾel|Yisřāʾél]] l'a fait pour le pays de sa possession* ».
+Puis ils sont remplacés. *Deutéronome* 2:12 le dit sans détour : les fils d'[[ʿEsaw|ʿÉsāw]] « *les dépossédèrent, les firent disparaître devant eux, et habitèrent à leur place* ». Et il ajoute : « *comme [[Yisraʾel|YisřāʾÉl]] l'a fait pour le pays de sa possession* ».
 
-La comparaison est dans le verset. ==[[Yisraʾel|Yisřāʾél]] raconte sa propre installation avec les mots qu'il emploie pour ses voisins==, et il n'oublie pas qu'il y avait quelqu'un avant.
+La comparaison est dans le verset. ==[[Yisraʾel|YisřāʾÉl]] raconte sa propre installation avec les mots qu'il emploie pour ses voisins==, et il n'oublie pas qu'il y avait quelqu'un avant.
 
 ## Voir aussi
 
@@ -52,3 +52,5 @@ Un homme le porte aussi.
 ## Source
 
 2752 · חֹרִי
+
+Nature : peuple

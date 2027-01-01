@@ -18,11 +18,11 @@ It has had two other names. Before, it was called Qiřyath Séfèř (*Joshua* 15
 
 The town is in the mountains of [[Yehudah|Yəhūdāh]], near [[Ḥevron|Ḥèvřōn]]. The [[ʿAnaqim|ʿĂnāqīm]], very tall men, live there (*Joshua* 11:21).
 
-[[Kalev|Kālév]] makes a promise: “*Whoever strikes Qiřyath Séfèř and takes it, I will give him [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] my daughter as **ʾishshāh***” (*Joshua* 15:16). [[ʿOtniʾel|ʿOthnīʾél]] takes it, and he marries [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Joshua* 15:17).
+[[Kalev|Kālév]] makes a promise: “*Whoever strikes Qiřyath Séfèř and takes it, I will give him [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] my daughter as **ʾishshāh***” (*Joshua* 15:16). [[ʿOtniʾel|ʿOthnīʾÉl]] takes it, and he marries [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Joshua* 15:17).
 
 The land she receives is dry. She goes to see her father and gets down from her donkey. [[Kalev|Kālév]] asks her what the matter is. She answers: “*You have given me a land of the south. Give me springs of water too*” (*Judges* 1:15). ==He gives her the upper springs and the lower springs.==
 
-Another account says that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] took the town with all [[Yisraʾel|Yisřāʾél]] (*Joshua* 10:38-39). The text keeps both.
+Another account says that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] took the town with all [[Yisraʾel|YisřāʾÉl]] (*Joshua* 10:38-39). The text keeps both.
 
 Later, Dəvīř is given to the sons of [[ʾAharon|ʾAhăřon]], the **kohănīm** (*Joshua* 21:15).
 
@@ -34,7 +34,7 @@ Two other places bear this name: one near the valley of [[ʿEmeq-ʿAkhor|ʿĀkh�
 
 ## See also
 
-The one who takes it: [[ʿOtniʾel|ʿOthnīʾél]]. The one who asks for water: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. The king with the same name: [[Devir-melekh-de-ʿEglon|Dəvīř]].
+The one who takes it: [[ʿOtniʾel|ʿOthnīʾÉl]]. The one who asks for water: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. The king with the same name: [[Devir-melekh-de-ʿEglon|Dəvīř]].
 
 ## How we know this
 
@@ -49,3 +49,5 @@ The one who takes it: [[ʿOtniʾel|ʿOthnīʾél]]. The one who asks for water: 
 1688 · דְּבִיר
 
 Number 1688 is also used for two other places and for the king of ʿÈglōn.
+
+Nature : lieu

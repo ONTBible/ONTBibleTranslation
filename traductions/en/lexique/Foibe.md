@@ -24,3 +24,5 @@ He asks that she be received and helped in everything she may need. She herself 
 G5402 · Φοίβη
 
 This name comes to us only from the Greek of the New Testament: Φοίβη.
+
+Nature : personne

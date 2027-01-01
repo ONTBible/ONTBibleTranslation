@@ -34,3 +34,5 @@ L'autre ville au nom de pressoir : [[Gat|Gath]]. La tribu qui la donne : [[Dan|D
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

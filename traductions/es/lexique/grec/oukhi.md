@@ -15,7 +15,7 @@ Añade una sílaba a *ou*, «no», y tienes (*oukhi* / οὐχί), que dice lo m
 
 ### No, sino
 
-Sola, la palabra corta en seco. Al octavo día, los vecinos y los parientes quieren llamar al niño [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], como su padre. Su madre, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], responde: «Oukhi, *sino que se llamará* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]» (*Lucas* 1:60).
+Sola, la palabra corta en seco. Al octavo día, los vecinos y los parientes quieren llamar al niño [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], como su padre. Su madre, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], responde: «Oukhi, *sino que se llamará* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]» (*Lucas* 1:60).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la usa para darle la vuelta a lo que se cree: «¿*Piensan que vine a dar* **shālōm** *sobre la* **ʾèřèts**? Oukhi, *se lo digo, sino más bien división*» (*Lucas* 12:51).
 

@@ -15,7 +15,7 @@ A god of the sea churns the waves, a plow turns over the earth, a remedy is mixe
 
 ### A city, an assembly
 
-People can be stirred too. At the news of a newborn king, “[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] etarakhthē, *and all* [[Yerushalayim|Yəřūshālayim]] *with him*” (*Matthew* 2:3). Fear is not far away: when [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is troubled, it falls on him in the same sentence (*Luke* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] uses the verb for those who unsettle the Galatians with a different announcement (*Galatians* 1:7).
+People can be stirred too. At the news of a newborn king, “[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] etarakhthē, *and all* [[Yerushalayim|Yəřūshālayim]] *with him*” (*Matthew* 2:3). Fear is not far away: when [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is troubled, it falls on him in the same sentence (*Luke* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] uses the verb for those who unsettle the Galatians with a different announcement (*Galatians* 1:7).
 
 ### Within
 

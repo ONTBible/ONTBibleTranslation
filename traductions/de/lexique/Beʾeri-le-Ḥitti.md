@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · בְּאֵרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 882 gehört ihnen allen.
+
+Nature : personne

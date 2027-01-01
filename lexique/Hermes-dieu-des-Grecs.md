@@ -47,3 +47,5 @@ Celui qu'on nomme avec lui : [[Zeus]]. La ville : [[Lustra|Lustra]]. L'homme qui
 G2060 · Ἑρμῆς
 
 Ce nom ne nous vient que du grec.
+
+Nature : dieu

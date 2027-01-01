@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · נָחָשׁ
 
 Varias personas llevan este nombre; el número 5176 es el de todas ellas.
+
+Nature : personne

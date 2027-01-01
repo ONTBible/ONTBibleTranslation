@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · יָמִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 3226 gehört ihnen allen.
+
+Nature : personne

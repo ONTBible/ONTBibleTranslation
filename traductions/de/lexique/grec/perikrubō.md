@@ -11,7 +11,7 @@
 
 Verstecken heißt *kruptō*; ringsum verstecken, ganz und gar: (*perikrubō* / περικρύβω). Es ist eine späte Form des Verbs *perikruptō*.
 
-[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], die Frau von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ist gerade schwanger geworden, „*und sie* periekruben *sich selbst fünf Monate lang*“ (*Lukas* 1:24). Warum sie sich zurückzieht, sagt die Erzählung nicht. Sie gibt nur ihre Worte wieder: Der Herr hat auf sie geschaut, „*um meine Schande unter den Menschen wegzunehmen*“ (*Lukas* 1:25).
+[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], die Frau von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], ist gerade schwanger geworden, „*und sie* periekruben *sich selbst fünf Monate lang*“ (*Lukas* 1:24). Warum sie sich zurückzieht, sagt die Erzählung nicht. Sie gibt nur ihre Worte wieder: Der Herr hat auf sie geschaut, „*um meine Schande unter den Menschen wegzunehmen*“ (*Lukas* 1:25).
 
 ## Woher wir das wissen
 

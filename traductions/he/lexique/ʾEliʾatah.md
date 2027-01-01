@@ -30,3 +30,5 @@
 ## Source
 
 448 · אֱלִיאָתָה
+
+Nature : personne

@@ -23,3 +23,5 @@ De ese hijo viene la gente de [[ʿAmmon|ʿAmmōn]], al oriente del [[Yarden|Yař
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

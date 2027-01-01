@@ -20,7 +20,7 @@ Das Wort sagt, dass etwas geschickt wurde, und von wem. ==Über den, der geht, s
 
 Das hebräische Verb für das Schicken ist *shālaḥ*. Die griechischen Übersetzer geben es gewöhnlich mit *apostellō* wieder (454-mal an 678 verglichenen Stellen) oder mit *exapostellō*, „hinausschicken“ (161-mal). Es ist das Verb aus *Jesaja* 6:8, „*Wen soll ich schicken?*“ (*ʾèth mī ʾèshlaḥ* / אֶת מִי אֶשְׁלַח), und die Antwort lautet: „*Schick mich*“ (*shəlāḥénī* / שְׁלָחֵנִי).
 
-Das Nomen dagegen ==fehlt in der Septuaginta fast ganz==. Die Wörterbücher nennen eine einzige Stelle, *1. Könige* 14:6, in einem Abschnitt, der in vielen Ausgaben fehlt. [[ʾAḥiyyah|ʾĂḥiyyāh]] sagt dort auf Hebräisch: „*Ich bin zu dir geschickt mit etwas Hartem*“ (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). Das Hebräische hat ein Partizip, *shālūaḥ*, „geschickt“; das Griechische hat daraus ein Nomen gemacht.
+Das Nomen dagegen ==fehlt in der Septuaginta fast ganz==. Die Wörterbücher nennen eine einzige Stelle, *1. Könige* 14:6, in einem Abschnitt, der in vielen Ausgaben fehlt. [[ʾAḥiyyah|ʾĂḥiYYāh]] sagt dort auf Hebräisch: „*Ich bin zu dir geschickt mit etwas Hartem*“ (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). Das Hebräische hat ein Partizip, *shālūaḥ*, „geschickt“; das Griechische hat daraus ein Nomen gemacht.
 
 Das Nomen **shālīaḥ** steht nicht in der hebräischen Bibel. Man liest es bei den Weisen. Wer für die Versammlung betet, ist ihr **shālīaḥ**. Verspricht er sich, ist das ein schlechtes Zeichen für die, die ihn schicken, denn „*der Gesandte eines Menschen ist wie er selbst*“ (*Mischna*, *Berachot* 5:5). Ihm steht der *apostolos* der Briefe am nächsten (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος).
 

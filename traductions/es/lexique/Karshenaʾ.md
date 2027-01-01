@@ -28,3 +28,5 @@ El rey les pregunta qué dice la ley (*Ester* 1:15). Se esperaría la respuesta 
 ## Source
 
 3771 · כַּרְשְׁנָא
+
+Nature : personne

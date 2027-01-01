@@ -26,7 +26,7 @@ Der *mèlèkh* ist nicht für sich selbst da. Als das Volk einen verlangt, sagt 
 
 Bei den Nachbarn klang diese Erwartung ähnlich. Ein Text von Kyros erzählt, der Gott von Babylon habe in allen Ländern „*einen aufrechten König*“ gesucht. Das Akkadische sagt dort *malku*, dasselbe Wort.
 
-Ein Name trägt diese Aufgabe in sich. Der König von [[Shālém]] heißt [[Malkī-Tsèdèq]]: „Mein König ist **tsèdèq**“. Er ist *mèlèkh* ==und== **kohén** in einer Person. Später geht der König [[ʿUzziyyahu|ʿUzziyyāhū]] in den Tempel, um Räucherwerk zu verbrennen, und die **kohănīm** weisen ihn hinaus: Das ist nicht sein Amt (2. Chronik 26:18). Ein Psalm sagt dem König trotzdem: „*Du bist* **kohén**, *nach der Art von* [[Malki-tsedeq|Malkī-Tsèdèq]]“ (Psalmen 110:4).
+Ein Name trägt diese Aufgabe in sich. Der König von [[Shālém]] heißt [[Malkī-Tsèdèq]]: „Mein König ist **tsèdèq**“. Er ist *mèlèkh* ==und== **kohén** in einer Person. Später geht der König [[ʿUzziyyahu|ʿUzziYYāhū]] in den Tempel, um Räucherwerk zu verbrennen, und die **kohănīm** weisen ihn hinaus: Das ist nicht sein Amt (2. Chronik 26:18). Ein Psalm sagt dem König trotzdem: „*Du bist* **kohén**, *nach der Art von* [[Malki-tsedeq|Malkī-Tsèdèq]]“ (Psalmen 110:4).
 
 ## Ein Königreich ist eine Liste von Städten
 
@@ -40,7 +40,7 @@ Die Verheißung beschreibt also nicht, was ist. ==Sie setzt ein, was sein wird.=
 
 ## Der Tag, an dem das Volk einen will
 
-Die Ältesten kommen zu [[Shemuʾel|Shəmūʾél]]: „*Setz uns einen König ein, der uns richtet, wie alle* **gōyim**“ (1. Samuel 8:5). Er rechnet ihnen vor, was das kostet: ihre Söhne für seine Wagen, ihre Töchter für seine Küche, ein Zehntel von ihrem Korn.
+Die Ältesten kommen zu [[Shemuʾel|ShəmūʾÉl]]: „*Setz uns einen König ein, der uns richtet, wie alle* **gōyim**“ (1. Samuel 8:5). Er rechnet ihnen vor, was das kostet: ihre Söhne für seine Wagen, ihre Töchter für seine Küche, ein Zehntel von ihrem Korn.
 
 Das Deuteronomium hatte die Grenze vorher gezogen. Der *mèlèkh* soll ==ein Bruder unter seinen Brüdern== sein, ohne zu viele Pferde, Frauen und Silber, und er soll jeden Tag seines Lebens in der *Tōřāh* lesen (Deuteronomium 17:14-20).
 
@@ -57,7 +57,7 @@ Das Deuteronomium hatte die Grenze vorher gezogen. Der *mèlèkh* soll ==ein Bru
 
 ## Formes
 
-melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

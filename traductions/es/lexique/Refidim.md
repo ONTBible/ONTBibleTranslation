@@ -14,7 +14,7 @@
 
 ## Sin agua
 
-[[Yisraʾel|Yisřāʾél]] ha salido de [[Mitsrayim|Mitsřayim]] y camina por el desierto. Plantan las tiendas en Řəfīdīm, «*y no había agua para que bebiera el pueblo*» (*Éxodo* 17:1).
+[[Yisraʾel|YisřāʾÉl]] ha salido de [[Mitsrayim|Mitsřayim]] y camina por el desierto. Plantan las tiendas en Řəfīdīm, «*y no había agua para que bebiera el pueblo*» (*Éxodo* 17:1).
 
 La sed sube, y con ella la ira. «*¿Por qué nos hiciste subir de [[Mitsrayim|Mitsřayim]]? ¿Para matarme de sed, a mí, a mis hijos y a mis rebaños?*» (17:3). [[Mosheh|Moshèh]] clama a **YHWH**: un poco más, y lo van a apedrear.
 
@@ -22,7 +22,7 @@ La sed sube, y con ella la ira. «*¿Por qué nos hiciste subir de [[Mitsrayim|M
 
 ## Manos demasiado pesadas
 
-Luego ataca [[ʿAmaleq|ʿĂmāléq]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dirige el combate. [[Mosheh|Moshèh]] sube a la colina. Mientras tiene la mano en alto, [[Yisraʾel|Yisřāʾél]] es el más fuerte. Cuando la baja, lo es [[ʿAmaleq|ʿĂmāléq]].
+Luego ataca [[ʿAmaleq|ʿĂmāléq]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dirige el combate. [[Mosheh|Moshèh]] sube a la colina. Mientras tiene la mano en alto, [[Yisraʾel|YisřāʾÉl]] es el más fuerte. Cuando la baja, lo es [[ʿAmaleq|ʿĂmāléq]].
 
 Las manos se le vuelven pesadas. Le ponen debajo una piedra para que se siente. [[ʾAharon|ʾAhăřon]] y [[Ḥur-de-Yehudah|Ḥūř]] le sostienen las manos, uno de cada lado, y aguantan «*hasta la puesta del sol*» (17:12). ==Hicieron falta dos hombres para sostener los brazos de un tercero.==
 
@@ -47,3 +47,5 @@ El agua: [[Mosheh|Moshèh]], [[Merivah|Məřīvāh]]. El combate: [[Yehoshuaʿ-f
 ## Source
 
 7508 · רְפִידִים
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿOthnīʾél
+# ʿOthnīʾÉl
 
 ## Aussprache
 
@@ -10,27 +10,27 @@
 
 ## Der **Shém**
 
-(*ʿOthnīʾél* / עׇתְנִיאֵל). Man ist sich der Bedeutung dieses Namens nicht sicher. Er endet auf **ʾÉl**, Gott.
+(*ʿOthnīʾÉl* / עׇתְנִיאֵל). Man ist sich der Bedeutung dieses Namens nicht sicher. Er endet auf **ʾÉl**, Gott.
 
 ## Eine Stadt für eine Heirat
 
-[[Kalev|Kālév]] verspricht seine Tochter [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] dem, der [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] einnimmt. ʿOthnīʾél, Sohn von [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], nimmt es ein (*Josua* 15:17). Mit seiner Frau bekommt er trockenes Land und dann, weil sie darum bittet, Quellen.
+[[Kalev|Kālév]] verspricht seine Tochter [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] dem, der [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] einnimmt. ʿOthnīʾÉl, Sohn von [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], nimmt es ein (*Josua* 15:17). Mit seiner Frau bekommt er trockenes Land und dann, weil sie darum bittet, Quellen.
 
 ## Der erste Richter
 
-Nach dem Tod von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] wendet sich [[Yisraʾel|Yisřāʾél]] anderen Göttern zu. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], ein König, der von weit her kommt, hält es acht Jahre lang fest. Das Volk schreit, und **YHWH** lässt ʿOthnīʾél aufstehen (*Richter* 3:9).
+Nach dem Tod von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] wendet sich [[Yisraʾel|YisřāʾÉl]] anderen Göttern zu. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], ein König, der von weit her kommt, hält es acht Jahre lang fest. Das Volk schreit, und **YHWH** lässt ʿOthnīʾÉl aufstehen (*Richter* 3:9).
 
-„*Die **řūaḥ** von **YHWH** war auf ihm*“: sein Atem, seine Kraft. Er richtet [[Yisraʾel|Yisřāʾél]], zieht in den Kampf und siegt. Die Erzählung braucht drei Verse. Sie beschreibt weder die Schlacht noch die Waffen. Das Land hat danach vierzig Jahre Ruhe, bis zum Tod von ʿOthnīʾél (*Richter* 3:11).
+„*Die **řūaḥ** von **YHWH** war auf ihm*“: sein Atem, seine Kraft. Er richtet [[Yisraʾel|YisřāʾÉl]], zieht in den Kampf und siegt. Die Erzählung braucht drei Verse. Sie beschreibt weder die Schlacht noch die Waffen. Das Land hat danach vierzig Jahre Ruhe, bis zum Tod von ʿOthnīʾÉl (*Richter* 3:11).
 
 ## Sein Name, viel später
 
-Zur Zeit von [[Dawid|Dāwid]] ist der Befehlshaber der Truppen des zwölften Monats, [[Ḥelev|Ḥèlday]], „*von ʿOthnīʾél*“ (*1. Chronik* 27:15). Die Familie gab es also noch.
+Zur Zeit von [[Dawid|Dāwid]] ist der Befehlshaber der Truppen des zwölften Monats, [[Ḥelev|Ḥèlday]], „*von ʿOthnīʾÉl*“ (*1. Chronik* 27:15). Die Familie gab es also noch.
 
 ## Siehe auch
 
 Das Haus: [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], der Vater.
 
-Der Bruder: [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Der Bruder: [[Serayah-fils-de-Qenaz|SəřāYāh]].
 
 Die **ʾishshāh**: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]].
 
@@ -45,3 +45,5 @@ Die Kinder: [[Ḥatat|Ḥăthath]] und [[Meʿonotay|Məʿōnothay]].
 ## Source
 
 6274 · עׇתְנִיאֵל
+
+Nature : personne

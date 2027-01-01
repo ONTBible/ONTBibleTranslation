@@ -13,7 +13,7 @@
 
 In Alexandria, a written agreement between two people was filed with the court. It was called a (*sunkhōrēsis* / συγχώρησις): what is conceded, what is granted. The noun comes from the verb *sunkhōreō*, to yield. It also took on the meaning of forgiveness.
 
-[[ʾadam|ʾĀdām]] asked for this forgiveness as he was leaving the Garden. The **malʾākhīm** asked for it on his behalf when he died. [[Mikhaʾel|Mīkhāʾél]] then carries him into the Garden, as **ʾĔlohīm** had said, “*for the* sunkhōrēsis of [[ʾadam|ʾĀdām]]” (*Apocalypse of Moses*, chapter 37).
+[[ʾadam|ʾĀdām]] asked for this forgiveness as he was leaving the Garden. The **malʾākhīm** asked for it on his behalf when he died. [[Mikhaʾel|MīkhāʾÉl]] then carries him into the Garden, as **ʾĔlohīm** had said, “*for the* sunkhōrēsis of [[ʾadam|ʾĀdām]]” (*Apocalypse of Moses*, chapter 37).
 
 ## How we know this
 

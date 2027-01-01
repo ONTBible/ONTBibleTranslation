@@ -14,7 +14,7 @@ Ante una vocal, pierde el final: *ep'*. Ante una *h*, se vuelve *ef'*.
 
 ### Lo que le viene encima a alguien
 
-Un miedo, una fuerza, una desgracia también pueden caerle encima a un hombre. Ante el **malʾākh**, «*el miedo cayó* ep' *él*», dice Lucas de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Lucas* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] cuenta que vio a la **Řūaḥ** bajar como una paloma, «*y se quedó* ep' *él*» (*Juan* 1:32).
+Un miedo, una fuerza, una desgracia también pueden caerle encima a un hombre. Ante el **malʾākh**, «*el miedo cayó* ep' *él*», dice Lucas de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Lucas* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] cuenta que vio a la **Řūaḥ** bajar como una paloma, «*y se quedó* ep' *él*» (*Juan* 1:32).
 
 De «sobre» se pasa a «contra»: una casa dividida, «*tres* epi *dos y dos* epi *tres*» (*Lucas* 12:52). Se pasa también a «además de»: «*tristeza* epi *tristeza*» (*Filipenses* 2:27).
 
@@ -22,7 +22,7 @@ De «sobre» se pasa a «contra»: una casa dividida, «*tres* epi *dos y dos* e
 
 Un sentimiento descansa sobre su causa. Los que escuchan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quedan impresionados «epi *su enseñanza*» (*Marcos* 1:22): en español diríamos «por» o «a causa de».
 
-El tiempo se dice de la misma manera. *Epi* seguido del nombre de un hombre es «en la época de»: había muchos leprosos en [[Yisraʾel|Yisřāʾél]] «ep' [[ʾElishaʿ|ʾĔlīshāʿ]] *el* **nāvīʾ**» (*Lucas* 4:27).
+El tiempo se dice de la misma manera. *Epi* seguido del nombre de un hombre es «en la época de»: había muchos leprosos en [[Yisraʾel|YisřāʾÉl]] «ep' [[ʾElishaʿ|ʾĔlīshāʿ]] *el* **nāvīʾ**» (*Lucas* 4:27).
 
 ### El hebreo ʿal
 

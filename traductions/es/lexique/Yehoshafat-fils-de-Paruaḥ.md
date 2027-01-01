@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · יְהוֹשָׁפָט
 
 Varias personas llevan este nombre; el número 3092 es el de todas ellas.
+
+Nature : personne

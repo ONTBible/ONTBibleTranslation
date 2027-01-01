@@ -14,7 +14,7 @@
 
 ### Quand ʾĔlohīm choisit
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 101 fois sur 104 pour (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), « choisir ». C'est le verbe de *Deutéronome* 7:7 : **YHWH** a choisi [[Yisraʾel|Yisřāʾél]], le plus petit de tous les peuples.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 101 fois sur 104 pour (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), « choisir ». C'est le verbe de *Deutéronome* 7:7 : **YHWH** a choisi [[Yisraʾel|YisřāʾÉl]], le plus petit de tous les peuples.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit dans le même sens : « *ce qui est faible dans le monde,* **ʾĔlohīm** l'exelexato, *afin de faire honte à ce qui est fort* » (*1 Corinthiens* 1:27).
 

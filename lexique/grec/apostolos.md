@@ -24,7 +24,7 @@ Le mot dit qu'une chose a été envoyée, et par qui. ==Il ne dit rien de celui 
 
 Le verbe hébreu de l'envoi est *shālaḥ*. Les traducteurs grecs le rendent d'ordinaire par *apostellō* (454 fois sur 678 emplois comparés) ou par *exapostellō*, « envoyer dehors » (161 fois). C'est le verbe d'*Ésaïe* 6:8 : « *qui enverrai-je ?* » (*ʾèth mī ʾèshlaḥ* / אֶת מִי אֶשְׁלַח), et la réponse, « *envoie-moi* » (*shəlāḥénī* / שְׁלָחֵנִי).
 
-Le nom, lui, est ==presque absent de la Septante==. Les dictionnaires en signalent un seul emploi, en *1 Rois* 14:6, dans un passage qui manque à beaucoup d'éditions. [[ʾAḥiyyah|ʾĂḥiyyāh]] y dit en hébreu : « *je suis envoyé vers toi avec une chose dure* » (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). L'hébreu a un participe, *shālūaḥ*, « envoyé » ; le grec en a fait un nom.
+Le nom, lui, est ==presque absent de la Septante==. Les dictionnaires en signalent un seul emploi, en *1 Rois* 14:6, dans un passage qui manque à beaucoup d'éditions. [[ʾAḥiyyah|ʾĂḥiYYāh]] y dit en hébreu : « *je suis envoyé vers toi avec une chose dure* » (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). L'hébreu a un participe, *shālūaḥ*, « envoyé » ; le grec en a fait un nom.
 
 Le nom **shālīaḥ** n'est pas dans la Bible hébraïque. On le lit chez les sages. Celui qui prie pour l'assemblée est son **shālīaḥ** ; s'il se trompe, c'est mauvais signe pour ceux qui l'envoient, car « *l'envoyé d'un homme est comme lui-même* » (*Mishnah*, *Berakhot* 5:5). C'est de lui que l'*apostolos* des Lettres est le plus proche (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος).
 

@@ -38,3 +38,5 @@
 ## Source
 
 4996 · נֹא
+
+Nature : lieu

@@ -35,3 +35,5 @@
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

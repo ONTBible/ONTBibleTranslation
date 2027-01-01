@@ -16,15 +16,15 @@
 
 ## La invitación
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] casi ha terminado la muralla de [[Yerushalayim|Yəřūshālayim]]. Solo faltan las puertas. Sus enemigos, [[Sanvallat]] y [[Geshem|Gèshèm]], le envían un mensaje amable: ven, encontrémonos en la llanura de ʾŌnō.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] casi ha terminado la muralla de [[Yerushalayim|Yəřūshālayim]]. Solo faltan las puertas. Sus enemigos, [[Sanvallat]] y [[Geshem|Gèshèm]], le envían un mensaje amable: ven, encontrémonos en la llanura de ʾŌnō.
 
-Está lejos de la ciudad, lejos de sus hombres. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] comprende: «*pensaban hacerme daño*» (*Nehemías* 6:2). No los acusa. Responde: «*Estoy haciendo un gran trabajo, y no puedo bajar*» (*Nehemías* 6:3).
+Está lejos de la ciudad, lejos de sus hombres. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] comprende: «*pensaban hacerme daño*» (*Nehemías* 6:2). No los acusa. Responde: «*Estoy haciendo un gran trabajo, y no puedo bajar*» (*Nehemías* 6:3).
 
 ==Envían ese mensaje cuatro veces. Cuatro veces da él la misma respuesta== (*Nehemías* 6:4).
 
 ## Ver también
 
-El que no va: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Los que lo invitan: [[Sanvallat]] y [[Geshem|Gèshèm]]. La familia que la construyó: [[ʾElpaʿal|ʾÈlpaʿal]].
+El que no va: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Los que lo invitan: [[Sanvallat]] y [[Geshem|Gèshèm]]. La familia que la construyó: [[ʾElpaʿal|ʾÈlpaʿal]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ El que no va: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Los que lo invit
 ## Source
 
 207 · אוֹנוֹ
+
+Nature : lieu

@@ -13,7 +13,7 @@
 
 ## Cien mil corderos
 
-Méshaʿ es **mèlèkh** de [[Moʾav|Mōʾāv]], al oriente del mar Muerto, y cría ovejas. Depende del **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Por eso debe entregarle cien mil corderos y la lana de cien mil carneros (*2 Reyes* 3:4).
+Méshaʿ es **mèlèkh** de [[Moʾav|Mōʾāv]], al oriente del mar Muerto, y cría ovejas. Depende del **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Por eso debe entregarle cien mil corderos y la lana de cien mil carneros (*2 Reyes* 3:4).
 
 A la muerte de [[ʾAḥʾav|ʾAḥʾāv]], se rebela. Tres reyes marchan contra él, destruyen sus ciudades y ciegan sus manantiales. Encerrado en su última ciudad, intenta una salida con setecientos hombres, y fracasa. Entonces toma a su hijo mayor, el que debía reinar después de él, y lo ofrece en **ʿolāh**, quemado sobre la muralla. Los sitiadores se van (*2 Reyes* 3:27).
 
@@ -31,3 +31,5 @@ Otra persona lo lleva.
 ## Source
 
 4338 · מֵישַׁע
+
+Nature : personne

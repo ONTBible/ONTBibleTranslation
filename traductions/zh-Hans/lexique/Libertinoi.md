@@ -35,3 +35,5 @@
 ## Source
 
 G3032 · Λιβερτῖνος
+
+Nature : peuple

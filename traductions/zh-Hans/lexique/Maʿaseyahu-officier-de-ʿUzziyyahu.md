@@ -1,4 +1,4 @@
-# Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的官员
+# MaʿăséYāhū（玛亚˘塞雅¯胡¯），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的官员
 
 ## 读音
 
@@ -11,23 +11,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Maʿăséyāhū* / מַעֲשֵׂיָהוּ）（玛亚˘塞雅¯胡¯）的意思是“**YHWH** 的作为”。
+（*MaʿăséYāhū* / מַעֲשֵׂיָהוּ）（玛亚˘塞雅¯胡¯）的意思是“**YHWH** 的作为”。
 
 ## 军官
 
-**mèlèkh**（麦列赫） [[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）的军队由三个人管理：一个文士，一个军官，还有在他们之上的 [[Ḥananyahu-sar-de-ʿUzziyyahu|Ḥănanyāhū]]（海˘纳恩雅¯胡¯）。Maʿăséyāhū（玛亚˘塞雅¯胡¯）就是那个军官，希伯来文叫 *shōtéř*（*历代志下* 26:11）。
+**mèlèkh**（麦列赫） [[ʿUzziyyahu|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）的军队由三个人管理：一个文士，一个军官，还有在他们之上的 [[Ḥananyahu-sar-de-ʿUzziyyahu|ḤănanYāhū]]（海˘纳恩雅¯胡¯）。MaʿăséYāhū（玛亚˘塞雅¯胡¯）就是那个军官，希伯来文叫 *shōtéř*（*历代志下* 26:11）。
 
-从 *tōřāh*（托¯喇¯°）可以看到，*shōtéř* 在打仗以前做些什么。他对士兵讲话，并且让一些人回家去，比如刚盖好房子还没有住进去的人（*申命记* 20:5）。Maʿăséyāhū（玛亚˘塞雅¯胡¯）也许也这样做。
+从 *tōřāh*（托¯喇¯°）可以看到，*shōtéř* 在打仗以前做些什么。他对士兵讲话，并且让一些人回家去，比如刚盖好房子还没有住进去的人（*申命记* 20:5）。MaʿăséYāhū（玛亚˘塞雅¯胡¯）也许也这样做。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū（玛亚˘塞雅¯胡¯），Yəřūshālayim（耶噜¯沙¯拉易姆）城的首领]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʾĀḥāz（阿¯海¯兹）的儿子]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū（玛亚˘塞雅¯胡¯），看守门槛的 Shallum（沙勒鲁姆）的儿子]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū（玛亚˘塞雅¯胡¯），ʿĂdāyāhū（亚˘达¯雅¯胡¯）的儿子]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū（玛亚˘塞雅¯胡¯），Dāwid（达¯威德）时期的竖琴手]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū（玛亚˘塞雅¯胡¯），Yəřūshālayim（耶噜¯沙¯拉易姆）城的首领]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū（玛亚˘塞雅¯胡¯），ʾĀḥāz（阿¯海¯兹）的儿子]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū（玛亚˘塞雅¯胡¯），看守门槛的 Shallum（沙勒鲁姆）的儿子]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū（玛亚˘塞雅¯胡¯），ʿĂdāYāhū（亚˘达¯雅¯胡¯）的儿子]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū（玛亚˘塞雅¯胡¯），Dāwid（达¯威德）时期的竖琴手]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · מַעֲשֵׂיָהוּ
 
 叫这个名字的不止一个人；编号 4641 是他们共用的。
+
+Nature : personne

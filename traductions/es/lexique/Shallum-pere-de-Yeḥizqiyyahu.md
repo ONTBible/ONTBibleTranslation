@@ -1,4 +1,4 @@
-# Shallum, padre de Yəḥizqiyyāhū
+# Shallum, padre de YəḥizqiYYāhū
 
 ## Pronunciación
 
@@ -15,11 +15,11 @@
 
 ## Un nombre llevado en ʾÈfřayim
 
-Shallum es el padre de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], uno de los jefes de [[ʾEfrayim|ʾÈfřayim]] que hacen liberar a los cautivos de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 28:12). Antes de esa guerra, en el mismo reino, [[Shallum-fils-de-Yavesh|otro Shallum]] mató al **mèlèkh** para ocupar su lugar. Solo aguantó un mes (*2 Reyes* 15:10-13). Nada permite relacionar a los dos hombres. Del padre de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]] solo tenemos el nombre.
+Shallum es el padre de [[Yeḥizqiyyahu|YəḥizqiYYāhū]], uno de los jefes de [[ʾEfrayim|ʾÈfřayim]] que hacen liberar a los cautivos de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 28:12). Antes de esa guerra, en el mismo reino, [[Shallum-fils-de-Yavesh|otro Shallum]] mató al **mèlèkh** para ocupar su lugar. Solo aguantó un mes (*2 Reyes* 15:10-13). Nada permite relacionar a los dos hombres. Del padre de [[Yeḥizqiyyahu|YəḥizqiYYāhū]] solo tenemos el nombre.
 
 ## Ver también
 
-Su hijo: [[Yeḥizqiyyahu|Yəḥizqiyyāhū]].
+Su hijo: [[Yeḥizqiyyahu|YəḥizqiYYāhū]].
 
 ## El mismo nombre
 
@@ -27,15 +27,15 @@ Otras doce personas lo llevan.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, hijo de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, hijo de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portero casado con una extranjera]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de Maʿăséyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de MaʿăséYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la segunda familia de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, hijo de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, hijo de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, hijo de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, hijo de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, hijo de Yāvésh]]
 
 ## Cómo lo sabemos
@@ -49,3 +49,5 @@ Otras doce personas lo llevan.
 — · שַׁלֻּם
 
 Varias personas llevan este nombre; el número 7967 es el de todas ellas.
+
+Nature : personne

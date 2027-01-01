@@ -14,7 +14,7 @@
 
 ## A family without papers
 
-On the return from [[Bavel|Bāvèl]], people have to say which house they descend from. The sons of Nəqōdāʾ cannot. They are in the same situation as those of [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]] and of [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] (*Ezra* 2:59-60; *Nehemiah* 7:62). Another [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] is the ancestor of temple servants (*Ezra* 2:48). The book does not say whether there is a link between them.
+On the return from [[Bavel|Bāvèl]], people have to say which house they descend from. The sons of Nəqōdāʾ cannot. They are in the same situation as those of [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]] and of [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] (*Ezra* 2:59-60; *Nehemiah* 7:62). Another [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] is the ancestor of temple servants (*Ezra* 2:48). The book does not say whether there is a link between them.
 
 ## The same name
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · נְקוֹדָא
 
 Several people bear this name; the number 5353 belongs to all of them.
+
+Nature : personne

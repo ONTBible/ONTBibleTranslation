@@ -1,4 +1,4 @@
-# Məshézavʾél, Vater von Pəthaḥyāh
+# MəshézavʾÉl, Vater von PəthaḥYāh
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) bedeutet „befreit durch **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) bedeutet „befreit durch **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
 
 ## Der Vater eines Mannes des Königs
 
-Sein Sohn [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] kümmert sich beim König von [[Paras|Pāřas]] um alles, was das Volk betrifft (*Nehemia* 11:24). Die Familie gehört zum Stamm [[Yehudah|Yəhūdāh]], zum Zweig von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Zwei andere Männer tragen zur selben Zeit diesen Namen. Der eine ist der Großvater eines [[Meshezavʾel-grand-pere-de-Meshullam|Arbeiters an der Mauer]] (*Nehemia* 3:4). Der andere [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|unterschreibt die Verpflichtung]] des Volkes (*Nehemia* 10:22 (10:21)). Vielleicht ist es manchmal derselbe Mann.
+Sein Sohn [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]] kümmert sich beim König von [[Paras|Pāřas]] um alles, was das Volk betrifft (*Nehemia* 11:24). Die Familie gehört zum Stamm [[Yehudah|Yəhūdāh]], zum Zweig von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Zwei andere Männer tragen zur selben Zeit diesen Namen. Der eine ist der Großvater eines [[Meshezavʾel-grand-pere-de-Meshullam|Arbeiters an der Mauer]] (*Nehemia* 3:4). Der andere [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|unterschreibt die Verpflichtung]] des Volkes (*Nehemia* 10:22 (10:21)). Vielleicht ist es manchmal derselbe Mann.
 
 ## Siehe auch
 
-Der Sohn: [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]].
+Der Sohn: [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél, Großvater von Məshullām]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl, Großvater von Məshullām]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · מְשֵׁיזַבְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4898 gehört ihnen allen.
+
+Nature : personne

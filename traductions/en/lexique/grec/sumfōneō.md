@@ -15,7 +15,7 @@ From the ear, the verb passes to everything that goes together. A new patch “*
 
 People also agree on a price. The owner of the vineyard hires, “sumfōnēsas *with the workers for a denarius a day*” (*Matthew* 20:2).
 
-The agreement can be good or bad. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promises that if two of them “sumfōnēsōsin *on earth about anything they ask for*”, it will come to them from his Father (*Matthew* 18:19). [[Kefaʾ|Kéfāʾ]], on the other hand, asks [[Shappiraʾ|Shappīřāʾ]], the wife of [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]]: “*Why was it* sunefōnēthē *between you to put the* **Řūaḥ** *of the Lord to the test?*” (*Acts of the Apostles* 5:9).
+The agreement can be good or bad. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promises that if two of them “sumfōnēsōsin *on earth about anything they ask for*”, it will come to them from his Father (*Matthew* 18:19). [[Kefaʾ|Kéfāʾ]], on the other hand, asks [[Shappiraʾ|Shappīřāʾ]], the wife of [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: “*Why was it* sunefōnēthē *between you to put the* **Řūaḥ** *of the Lord to the test?*” (*Acts of the Apostles* 5:9).
 
 ## How we know this
 

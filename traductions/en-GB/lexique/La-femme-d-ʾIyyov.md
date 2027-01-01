@@ -25,3 +25,5 @@ At the end, [[ʾIyyov|ʾIyyōv]] again has seven sons and three daughters (*Job*
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

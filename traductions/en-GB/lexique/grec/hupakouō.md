@@ -20,7 +20,7 @@ From there, “to obey”. ==Hearing the call and answering it are a single act.
 
 Hebrew does the same. In the Septuagint, the Greek translation of the Hebrew Bible, *hupakouō* stands mostly for (*shāmaʿ* / שָׁמַע | *hupakouō* / ὑπακούω): 18 uses out of 25 compared. *Shāmaʿ* means to hear, to understand and to obey. The rebellious son in *Deuteronomy* is the one who “*does not listen to the voice of his father or the voice of his mother*” (*Deuteronomy* 21:18). His ears work fine; he does nothing about what he hears.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] sets the verb next to a noun of the same family, *akoē*, “what is heard”: “*not all have* hupēkousan *the good news*”, and then he quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*who has trusted what we have made heard?*” (*Romans* 10:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] sets the verb next to a noun of the same family, *akoē*, “what is heard”: “*not all have* hupēkousan *the good news*”, and then he quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*who has trusted what we have made heard?*” (*Romans* 10:16).
 
 ### Who answers
 

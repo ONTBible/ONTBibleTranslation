@@ -37,3 +37,5 @@ Shéshay（シェーシャィ）は、兄弟の[[ʾAḥiman-fils-de-ʿAnaq|ʾĂ�
 ## Source
 
 8344 · שֵׁשַׁי
+
+Nature : personne

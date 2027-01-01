@@ -28,10 +28,10 @@ House: [[Gereshom-fils-de-Mosheh|Géřəshom]], the father.
 Six other people bear it.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan|Yəhōnāthān, son of Shāʾūl]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, the scribe]]
 
 ## How we know this
@@ -46,3 +46,5 @@ Six other people bear it.
 — · יְהוֹנָתָן
 
 Several people bear this name; the number 3083 belongs to all of them.
+
+Nature : personne

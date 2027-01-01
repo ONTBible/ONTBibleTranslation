@@ -1,4 +1,4 @@
-# Dəlāyāhū, hijo de Shəmaʿyāhū
+# DəlāYāhū, hijo de ShəmaʿYāhū
 
 ## Pronunciación
 
@@ -10,23 +10,23 @@
 
 ## El **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) significa «Yāhū ha sacado agua», como se sube un cubo del pozo. *Yāhū* es una forma corta de **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) significa «Yāhū ha sacado agua», como se sube un cubo del pozo. *Yāhū* es una forma corta de **YHWH**.
 
 ## Una voz contra el fuego
 
-Dəlāyāhū es uno de los **sāřīm**, los altos responsables del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Está sentado en la sala del escriba cuando vienen a contar lo que [[Barukh|Bāřūkh]] lee al pueblo (*Jeremías* 36:12).
+DəlāYāhū es uno de los **sāřīm**, los altos responsables del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Está sentado en la sala del escriba cuando vienen a contar lo que [[Barukh|Bāřūkh]] lee al pueblo (*Jeremías* 36:12).
 
-Más tarde, el **mèlèkh** arroja el rollo al fuego, trozo a trozo. La mayoría de los que lo rodean no muestran ningún miedo. Dəlāyāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] y [[Gemaryahu|Gəmařyāhū]] le suplican que no lo queme. Él se niega (*Jeremías* 36:24-25).
+Más tarde, el **mèlèkh** arroja el rollo al fuego, trozo a trozo. La mayoría de los que lo rodean no muestran ningún miedo. DəlāYāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] y [[Gemaryahu|GəmařYāhū]] le suplican que no lo queme. Él se niega (*Jeremías* 36:24-25).
 
 ## Ver también
 
-Su casa: [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū]], su padre.
+Su casa: [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū]], su padre.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Delayahu-kohen-du-vingt-troisieme-tour|Dəlāyāhū, kohén del vigesimotercer turno]]
+- [[Delayahu-kohen-du-vingt-troisieme-tour|DəlāYāhū, kohén del vigesimotercer turno]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · דְּלָיָהוּ
 
 Varias personas llevan este nombre; el número 1806 es el de todas ellas.
+
+Nature : personne

@@ -10,7 +10,7 @@ Un oficial romano interroga a [[Shaʾul-de-Tarsos|Shāʾūl]], a quien ha mandad
 
 La (*politeia* / πολιτεία) es aquí ==la ciudadanía==, la condición y los derechos del ciudadano. La palabra es más amplia. Los griegos la usan también para la vida diaria de un ciudadano, para la manera en que se gobierna un Estado, para el cuerpo mismo de los ciudadanos.
 
-Hacia este último sentido va la carta a los Efesios. Les recuerda a unos **gōyim** que antes eran «*ajenos a la* politeia *de* [[Yisraʾel|Yisřāʾél]]» (*Efesios* 2:12). Se puede entender la comunidad de la que no formaban parte, o el derecho a pertenecer a ella que les faltaba.
+Hacia este último sentido va la carta a los Efesios. Les recuerda a unos **gōyim** que antes eran «*ajenos a la* politeia *de* [[Yisraʾel|YisřāʾÉl]]» (*Efesios* 2:12). Se puede entender la comunidad de la que no formaban parte, o el derecho a pertenecer a ella que les faltaba.
 
 ## Cómo lo sabemos
 

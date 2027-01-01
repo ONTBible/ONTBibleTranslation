@@ -48,3 +48,5 @@ The neighbouring town: [[Sokho|Sōkhoh]]. The other last city: [[Lakhish|Lākhī
 ## Source
 
 5825 · עֲזֵקָה
+
+Nature : lieu

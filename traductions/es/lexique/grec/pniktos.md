@@ -12,7 +12,7 @@ Un animal que murió asfixiado, y cuya carne se va a comer: eso es (*pniktos* / 
 
 Aparece tres veces, siempre en la misma lista. Unos **gōyim** se vuelven hacia **ʾĔlohīm**. ¿Qué hay que pedirles? [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] propone escribirles que se abstengan «*de la contaminación de los ídolos, de la* porneia, *de lo* pniktou *y de la sangre*» (*Hechos de los Apóstoles* 15:20). La *porneia* es una palabra amplia: la prostitución, y toda unión sexual tenida por prohibida. La carta que se envía repite estos cuatro puntos (15:29), y más tarde se los recuerdan a [[Shaʾul-de-Tarsos|Shāʾūl]] (21:25).
 
-Lo *pnikton* va junto a la sangre. La *Tōřāh* pide al que caza un animal que derrame su sangre y la cubra de polvo, porque «*la* **nèfèsh** *de todo* **bāsāř** *es su sangre*» (*Levítico* 17:13-14). La regla vale también para el extranjero que reside en [[Yisraʾel|Yisřāʾél]].
+Lo *pnikton* va junto a la sangre. La *Tōřāh* pide al que caza un animal que derrame su sangre y la cubra de polvo, porque «*la* **nèfèsh** *de todo* **bāsāř** *es su sangre*» (*Levítico* 17:13-14). La regla vale también para el extranjero que reside en [[Yisraʾel|YisřāʾÉl]].
 
 ## Cómo lo sabemos
 

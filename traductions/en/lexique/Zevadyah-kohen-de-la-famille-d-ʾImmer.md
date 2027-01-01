@@ -1,4 +1,4 @@
-# Zəvadyāh, kohén of the family of ʾImméř
+# ZəvadYāh, kohén of the family of ʾImméř
 
 ## Pronunciation
 
@@ -10,23 +10,23 @@
 
 ## The **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) means “Yāh has given a present”. Yāh is a short form of **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) means “Yāh has given a present”. Yāh is a short form of **YHWH**.
 
 ## The shortest line
 
-Among the **kohănīm**, the list of men married to foreign women goes family by family. That of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] fits on one line. It has only two names, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and Zəvadyāh (*Ezra* 10:20).
+Among the **kohănīm**, the list of men married to foreign women goes family by family. That of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] fits on one line. It has only two names, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and ZəvadYāh (*Ezra* 10:20).
 
-Zəvadyāh is not the [[Zevadyah-fils-de-Mikhaʾel|leader]] with the same name who came back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. That one belongs to another family, which is not a family of **kohănīm**.
+ZəvadYāh is not the [[Zevadyah-fils-de-Mikhaʾel|leader]] with the same name who came back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. That one belongs to another family, which is not a family of **kohănīm**.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, son of ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, son of Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, son of Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, son of Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, son of ʿĂsāhʾél]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, son of ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, son of Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, son of MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, son of Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, son of ʿĂsāhʾÉl]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Five other people bear it.
 — · זְבַדְיָה
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

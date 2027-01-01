@@ -43,3 +43,5 @@ Once the wine has worn off, she tells him. Then “*his **lév** died inside him
 ## Source
 
 5037 · נָבָל
+
+Nature : personne

@@ -29,3 +29,5 @@ Este nombre se parece a un oficio: atrapar las gacelas y atarlas. Tiene la forma
 ## Source
 
 6380 · פֹּכֶרֶת הַצְּבָיִם
+
+Nature : personne

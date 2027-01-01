@@ -1,4 +1,4 @@
-# Mīkhāh（ミーッハー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子
+# Mīkhāh（ミーッハー）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の息子
 
 ## 発音
 
@@ -13,21 +13,21 @@
 
 ## 出エジプト記の知らない息子たち
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）は、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の息子で、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の孫です。*出エジプト記*は、彼に[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）という三人の息子を挙げます（*出エジプト記* 6:22）。Mīkhāh（ミーッハー）はその中にいません。
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）は、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の息子で、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の孫です。*出エジプト記*は、彼に[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（エㇽ゚ツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）という三人の息子を挙げます（*出エジプト記* 6:22）。Mīkhāh（ミーッハー）はその中にいません。
 
-彼が出てくるのは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が数えられるときです。そのとき彼は[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）の子らの「*長*」で、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）が二番目です（*歴代誌上* 23:20）。[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）からは、もう何世紀もたっています。ですからMīkhāh（ミーッハー）は、おそらく遠い子孫で、その家族を率いる人でしょう。
+彼が出てくるのは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が数えられるときです。そのとき彼は[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）の子らの「*長*」で、[[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]（イィッシッヤー）が二番目です（*歴代誌上* 23:20）。[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）からは、もう何世紀もたっています。ですからMīkhāh（ミーッハー）は、おそらく遠い子孫で、その家族を率いる人でしょう。
 
 ## くじで決まる
 
-次の章では、務めの順番がくじで決められます。それぞれの家を、一つの名が代表します。Mīkhāh（ミーッハー）の家は[[Shamir|Shāmīř]]（シャーミーㇽ）です（*歴代誌上* 24:24）。兄弟の家は[[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）です（*歴代誌上* 24:25）。
+次の章では、務めの順番がくじで決められます。それぞれの家を、一つの名が代表します。Mīkhāh（ミーッハー）の家は[[Shamir|Shāmīř]]（シャーミーㇽ）です（*歴代誌上* 24:24）。兄弟の家は[[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）です（*歴代誌上* 24:25）。
 
 くじは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の前、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）の前、そして**kohănīm**（コハ˘ニーㇺ）と[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の家族の長たちの前で引かれます（*歴代誌上* 24:31）。
 
 ## あわせて読む
 
-家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）。
+家：父[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（イィッシッヤー）。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（エ˘リ゚ーツァーファーン）、[[Sitri|Sithřī]]（スィㇲ゚リー）、[[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]（イィッシッヤー）。
 
 息子：[[Shamir|Shāmīř]]（シャーミーㇽ）。
 
@@ -51,3 +51,5 @@
 — · מִיכָה
 
 この名を持つ人は何人もいます。4318番は、その全員に共通の番号です。
+
+Nature : personne

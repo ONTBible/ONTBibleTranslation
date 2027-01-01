@@ -13,7 +13,7 @@ Ein Seemann, der das Meer kennt, ein Handwerker, der sein Handwerk versteht: Das
 
 Es steht nur ein einziges Mal, in einer Frage: „*Wer ist weise und* epistēmōn *unter euch? Er soll durch sein gutes Verhalten seine Werke zeigen, in der Sanftmut der Weisheit*“ (*Jakobus* 3:13). Wer sich auskennt, soll es bitte auch zeigen.
 
-Schon das Hebräische verbindet diese beiden Eigenschaften in *Deuteronomium* 4:6, wo die Völker von [[Yisraʾel|Yisřāʾél]] sagen werden, es sei ein Volk, „*das weise ist und zu unterscheiden weiß*“. Die Septuaginta, die griechische Übersetzung, schreibt dort *epistēmōn*.
+Schon das Hebräische verbindet diese beiden Eigenschaften in *Deuteronomium* 4:6, wo die Völker von [[Yisraʾel|YisřāʾÉl]] sagen werden, es sei ein Volk, „*das weise ist und zu unterscheiden weiß*“. Die Septuaginta, die griechische Übersetzung, schreibt dort *epistēmōn*.
 
 ## Woher wir das wissen
 

@@ -1,4 +1,4 @@
-# Yəřoḥām, father of ʿĂzařyāhū
+# Yəřoḥām, father of ʿĂzařYāhū
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## The first father on the list
 
-Five officers join with the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] against [[ʿAtalyah|ʿĂthalyāhū]], who is reigning at [[Yerushalayim|Yəřūshālayim]]. Each one is named with his father. The list opens with “[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]] *son of Yəřoḥām*” (*2 Chronicles* 23:1).
+Five officers join with the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] against [[ʿAtalyah|ʿĂthalYāhū]], who is reigning at [[Yerushalayim|Yəřūshālayim]]. Each one is named with his father. The list opens with “[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū]] *son of Yəřoḥām*” (*2 Chronicles* 23:1).
 
-This father is useful to the story: a [[ʿAzaryahu-fils-de-ʿOved|second ʿĂzařyāhū]] is among the five. Without the name of Yəřoḥām, we would not know which one is meant.
+This father is useful to the story: a [[ʿAzaryahu-fils-de-ʿOved|second ʿĂzařYāhū]] is among the five. Without the name of Yəřoḥām, we would not know which one is meant.
 
 ## See also
 
-Son: [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]].
+Son: [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū]].
 
 ## The same name
 
@@ -30,9 +30,9 @@ Six other people bear it.
 - [[Yeroḥam-de-Gedor|Yəřoḥām of Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām of the tribe of Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, son of ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, father of Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of Yivnəyāh]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of YivnəYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Six other people bear it.
 — · יְרֹחָם
 
 Several people bear this name; the number 3395 belongs to all of them.
+
+Nature : personne

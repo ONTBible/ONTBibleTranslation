@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · גֵּרְשֹׁם
 
 Varias personas llevan este nombre; el número 1647 es el de todas ellas.
+
+Nature : personne

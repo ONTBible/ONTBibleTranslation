@@ -25,3 +25,5 @@ Los hijos de Ḥăgāvāh vuelven de [[Bavel|Bāvèl]] con los demás servidores
 ## Source
 
 2286 · חֲגָבָה
+
+Nature : personne

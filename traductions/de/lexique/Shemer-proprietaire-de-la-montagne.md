@@ -13,7 +13,7 @@
 
 ## Der verkaufte Berg
 
-Shèmèř besitzt einen Berg. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]], kauft ihn ihm für zwei *kikkāř* Silber ab, mehr als sechzig Kilo. Er baut dort eine Stadt.
+Shèmèř besitzt einen Berg. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], kauft ihn ihm für zwei *kikkāř* Silber ab, mehr als sechzig Kilo. Er baut dort eine Stadt.
 
 Er hätte ihr seinen eigenen Namen geben können. Er nimmt den des Verkäufers: „*nach dem **shém** von Shèmèř, dem Herrn des Berges*“, nennt er sie [[Shomron|Shoməřōn]] (*1. Könige* 16:24). Sie wird die Hauptstadt des Landes sein.
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · שֶׁמֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 8106 gehört ihnen allen.
+
+Nature : personne

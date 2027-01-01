@@ -1,4 +1,4 @@
-# ʾĂřām, son of Qəmūʾél
+# ʾĂřām, son of QəmūʾÉl
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## Named to introduce his father
 
-One day [[ʾAvraham|ʾAvřāhām]] is brought news of his brother [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: he has sons. One of them is “[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]*, father of ʾĂřām*” (*Genesis* 22:21). So ʾĂřām is a grandson of [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
+One day [[ʾAvraham|ʾAvřāhām]] is brought news of his brother [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: he has sons. One of them is “[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]*, father of ʾĂřām*” (*Genesis* 22:21). So ʾĂřām is a grandson of [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
-Another [[ʾAram|ʾĂřām]] is a son of [[Shem-fils-de-Noaḥ|Shém]], the son of [[Noaḥ]] (*Genesis* 10:22). The text does not connect the two. In the family of [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Betuʾel|Bəthūʾél]], the uncle of this [[ʾAram|ʾĂřām]], is called “*the [[ʾAram|ʾĂřammī]]*”, the man of [[ʾAram|ʾĂřām]] (*Genesis* 25:20).
+Another [[ʾAram|ʾĂřām]] is a son of [[Shem-fils-de-Noaḥ|Shém]], the son of [[Noaḥ]] (*Genesis* 10:22). The text does not connect the two. In the family of [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Betuʾel|BəthūʾÉl]], the uncle of this [[ʾAram|ʾĂřām]], is called “*the [[ʾAram|ʾĂřammī]]*”, the man of [[ʾAram|ʾĂřām]] (*Genesis* 25:20).
 
 ## See also
 
-House: [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], the father.
+House: [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], the father.
 
 ## The same name
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · אֲרָם
 
 Several people bear this name; the number 758 belongs to all of them.
+
+Nature : personne

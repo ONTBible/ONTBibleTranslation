@@ -1,4 +1,4 @@
-# Yədīʿăʾél, Sohn von Məshèlèmyāhū
+# YədīʿăʾÉl, Sohn von MəshèlèmYāhū
 
 ## Aussprache
 
@@ -10,25 +10,25 @@
 
 ## Der **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל) verbindet das Verb *yādaʿ*, kennen, und **ʾÉl**, Gott. Man kann es verstehen als „der, der Gott kennt“ oder „der, den Gott kennt“.
+(*YədīʿăʾÉl* / יְדִיעֲאֵל) verbindet das Verb *yādaʿ*, kennen, und **ʾÉl**, Gott. Man kann es verstehen als „der, der Gott kennt“ oder „der, den Gott kennt“.
 
 ## Der Bruder des Ratgebers
 
-Yədīʿăʾél ist der zweite Sohn von [[Meshelemyahu|Məshèlèmyāhū]], einem Torhüter aus der Familie von [[Qoraḥ|Qořaḥ]] (*1. Chronik* 26:2). Der Erstgeborene, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], ist für seine guten Ratschläge bekannt, und er bekommt sein eigenes Tor, im Norden (*1. Chronik* 26:14). Vom zweiten nennt man nur den Rang. Er zählt zu den achtzehn Söhnen und Brüdern dieses Hauses, „*tüchtigen Männern*“ (*1. Chronik* 26:9).
+YədīʿăʾÉl ist der zweite Sohn von [[Meshelemyahu|MəshèlèmYāhū]], einem Torhüter aus der Familie von [[Qoraḥ|Qořaḥ]] (*1. Chronik* 26:2). Der Erstgeborene, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], ist für seine guten Ratschläge bekannt, und er bekommt sein eigenes Tor, im Norden (*1. Chronik* 26:14). Vom zweiten nennt man nur den Rang. Er zählt zu den achtzehn Söhnen und Brüdern dieses Hauses, „*tüchtigen Männern*“ (*1. Chronik* 26:9).
 
 ## Siehe auch
 
-Das Haus: [[Meshelemyahu|Məshèlèmyāhū]], der Vater.
+Das Haus: [[Meshelemyahu|MəshèlèmYāhū]], der Vater.
 
-Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél, Anführer von tausend aus Mənashshèh]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, Sohn von Binyāmin]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, Sohn von Shimřī]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl, Anführer von tausend aus Mənashshèh]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, Sohn von Binyāmin]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, Sohn von Shimřī]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יְדִיעֲאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3043 gehört ihnen allen.
+
+Nature : personne

@@ -29,3 +29,5 @@
 ## Source
 
 6462 · פִּסְפָּה
+
+Nature : personne

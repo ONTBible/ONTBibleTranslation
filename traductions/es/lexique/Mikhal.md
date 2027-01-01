@@ -8,7 +8,7 @@
 
 ## El **Shém**
 
-(*Mīkhal* / מִיכַל) — Mical en nuestras Biblias. Suele leerse en él una forma breve de [[Mīkhāʾél]] — «==¿quién es como **ʾÉl**?==» —, la pregunta sin su final. La etimología no es segura, y la ONT no la da por establecida.
+(*Mīkhal* / מִיכַל) — Mical en nuestras Biblias. Suele leerse en él una forma breve de [[MīkhāʾÉl]] — «==¿quién es como **ʾÉl**?==» —, la pregunta sin su final. La etimología no es segura, y la ONT no la da por establecida.
 
 ## Lo que el texto hace con él
 
@@ -22,22 +22,24 @@ La primera ventana. Los hombres de [[Shaʾul-fils-de-Qish|Shāʾūl]] vigilan la
 
 La segunda ventana. El arca de **YHWH** entra en la ciudad de [[Dawid|Dāwid]], y [[Dawid|Dāwid]] salta y da vueltas ante **YHWH**. «*Mīkhal, hija de [[Shaʾul-fils-de-Qish|Shāʾūl]], miraba por la ventana*» — el texto no dice «mujer de [[Dawid|Dāwid]]» — «*y lo despreció en su **lév***» (*2 Samuel* 6:16).
 
-Ella sale a su encuentro, y su palabra trata de la **kāvōd**: «*¡Qué **kāvōd** se ha dado hoy el **mèlèkh** de [[Yisřāʾél]], al descubrirse ante las sirvientas de sus servidores!*» [[Dawid|Dāwid]] le responde con la misma palabra: ante esas sirvientas, ==es ahí donde tendrá peso== (*2 Samuel* 6:20-22). La disputa trata de lo que pesa.
+Ella sale a su encuentro, y su palabra trata de la **kāvōd**: «*¡Qué **kāvōd** se ha dado hoy el **mèlèkh** de [[YisřāʾÉl]], al descubrirse ante las sirvientas de sus servidores!*» [[Dawid|Dāwid]] le responde con la misma palabra: ante esas sirvientas, ==es ahí donde tendrá peso== (*2 Samuel* 6:20-22). La disputa trata de lo que pesa.
 
 El capítulo termina con una frase: «*Y Mīkhal, hija de [[Shaʾul-fils-de-Qish|Shāʾūl]], no tuvo hijos hasta el día de su muerte*» (*2 Samuel* 6:23). El texto la pone a continuación, ==sin decir de qué se desprende==.
 
-Un último versículo la nombra todavía, y plantea una dificultad. *2 Samuel* 21:8 habla de los cinco hijos «*que Mīkhal, hija de [[Shaʾul-fils-de-Qish|Shāʾūl]], dio a luz para [[ʿAdriʾel|ʿAdřīʾél]]*». Ahora bien, [[ʿAdriʾel|ʿAdřīʾél]] era el marido de su hermana [[Merav|Méřav]] (*1 Samuel* 18:19), y una parte de las traducciones antiguas, griegas y siríaca, lee aquí «[[Merav|Méřav]]». El texto recibido no resuelve la diferencia.
+Un último versículo la nombra todavía, y plantea una dificultad. *2 Samuel* 21:8 habla de los cinco hijos «*que Mīkhal, hija de [[Shaʾul-fils-de-Qish|Shāʾūl]], dio a luz para [[ʿAdriʾel|ʿAdřīʾÉl]]*». Ahora bien, [[ʿAdriʾel|ʿAdřīʾÉl]] era el marido de su hermana [[Merav|Méřav]] (*1 Samuel* 18:19), y una parte de las traducciones antiguas, griegas y siríaca, lee aquí «[[Merav|Méřav]]». El texto recibido no resuelve la diferencia.
 
 ## Ver también
 
-Su padre: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su hermano: [[Yehonatan|Yəhōnāthān]]. Su marido: [[Dāwid]]. El nombre del que el suyo sería la forma breve: [[Mīkhāʾél]].
+Su padre: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su hermano: [[Yehonatan|Yəhōnāthān]]. Su marido: [[Dāwid]]. El nombre del que el suyo sería la forma breve: [[MīkhāʾÉl]].
 
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 18 veces, en 17 versículos: diez veces en *1 Samuel*, siete en *2 Samuel*, una en *1 Crónicas* (15:29), que retoma la escena de la ventana. El recuento de los empleos del verbo *ʾāhav*, «amar», con una mujer como sujeto se ha hecho sobre el mismo texto.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מִיכַל: quizá una contracción de Mīkhāʾél. Consideran que Mīkhal, en *2 Samuel* 21:8, es un error en lugar de Méřav.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מִיכַל: quizá una contracción de MīkhāʾÉl. Consideran que Mīkhal, en *2 Samuel* 21:8, es un error en lugar de Méřav.
 - [«Michal», *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/michal), para las traducciones antiguas de *2 Samuel* 21:8 y para la referencia al Talmud (*Sanedrín* 19b), que discute la diferencia.
 
 ## Source
 
 4324 · מִיכַל
+
+Nature : personne

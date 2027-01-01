@@ -14,7 +14,7 @@
 
 ## The house of the archers
 
-ʿÉshèq is a descendant of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. The list has just named the six sons of [[ʾAtsel|ʾĀtsél]], and then it adds: “*the sons of ʿÉshèq, his brother*” (*1 Chronicles* 8:39).
+ʿÉshèq is a descendant of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. The list has just named the six sons of [[ʾAtsel|ʾĀtsél]], and then it adds: “*the sons of ʿÉshèq, his brother*” (*1 Chronicles* 8:39).
 
 There are three of them, given in the order of their birth: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] and [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]. The sons of [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] are strong fighters who shoot with the bow. They have many sons and grandsons: one hundred and fifty (*1 Chronicles* 8:40).
 
@@ -36,3 +36,5 @@ His sons: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿū
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

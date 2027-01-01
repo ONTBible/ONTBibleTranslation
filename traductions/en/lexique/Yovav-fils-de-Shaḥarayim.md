@@ -43,3 +43,5 @@ Four other people bear it.
 — · יוֹבָב
 
 Several people bear this name; the number 3103 belongs to all of them.
+
+Nature : personne

@@ -15,13 +15,13 @@
 
 Shāmèd es hijo de [[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]]. La lista se detiene en él el tiempo de una frase: «*fue él quien construyó [[ʾOno|ʾŌnō]], y [[Lod]] y sus aldeas*» (*1 Crónicas* 8:12).
 
-==Estas dos ciudades van a durar.== Tras el regreso de [[Bavel|Bāvèl]], se cuenta junta a la gente de [[Lod]], de [[Ḥadid|Ḥādīd]] y de [[ʾOno|ʾŌnō]]: son 721 (*Nehemías* 7:37). Es también en la llanura de [[ʾOno|ʾŌnō]] donde los enemigos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le dan cita, para hacerle daño (*Nehemías* 6:2).
+==Estas dos ciudades van a durar.== Tras el regreso de [[Bavel|Bāvèl]], se cuenta junta a la gente de [[Lod]], de [[Ḥadid|Ḥādīd]] y de [[ʾOno|ʾŌnō]]: son 721 (*Nehemías* 7:37). Es también en la llanura de [[ʾOno|ʾŌnō]] donde los enemigos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] le dan cita, para hacerle daño (*Nehemías* 6:2).
 
 ## Ver también
 
 Su casa: [[ʾElpaʿal|ʾÈlpaʿal]], su padre.
 
-Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[
 — · שָׁמֶד
 
 Varias personas llevan este nombre; el número 8106 es el de todas ellas.
+
+Nature : personne

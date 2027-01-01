@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Tāvəʾal* / טָבְאַל), written this way, seems to mean “good for nothing”. A single vowel separates it from [[Taveʾel|Tāvəʾél]], a name in which we hear “**ʾÉl** is good” (*Ezra* 4:7).
+(*Tāvəʾal* / טָבְאַל), written this way, seems to mean “good for nothing”. A single vowel separates it from [[Taveʾel|TāvəʾÉl]], a name in which we hear “**ʾÉl** is good” (*Ezra* 4:7).
 
 ## A replacement king
 
-The **mèlèkh** of [[ʾAram|ʾĂřām]] and that of [[Yisraʾel|Yisřāʾél]] have a plan: to go up against [[Yehudah|Yəhūdāh]], open a breach, and make “*the son of Tāvəʾal*” reign there (*Isaiah* 7:6). He would take the place of [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** of [[Yerushalayim|Yəřūshālayim]].
+The **mèlèkh** of [[ʾAram|ʾĂřām]] and that of [[Yisraʾel|YisřāʾÉl]] have a plan: to go up against [[Yehudah|Yəhūdāh]], open a breach, and make “*the son of Tāvəʾal*” reign there (*Isaiah* 7:6). He would take the place of [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** of [[Yerushalayim|Yəřūshālayim]].
 
 We do not know who Tāvəʾal is, nor even what his son is called. He was perhaps a man of [[ʾAram|ʾĂřām]]. The answer of **YHWH** follows at once: “*It will not stand, it will not be*” (*Isaiah* 7:7).
 
@@ -29,3 +29,5 @@ We do not know who Tāvəʾal is, nor even what his son is called. He was perhap
 — · טָבְאַל
 
 Several people bear this name; the number 2870 belongs to all of them.
+
+Nature : personne

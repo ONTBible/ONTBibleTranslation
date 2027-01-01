@@ -22,7 +22,7 @@ Auch [[Gat-Shemanim|Gath-Shəmānīm]] heißt ein *khōrion*, in *Matthäus* 26:
 
 Sieben der zehn Stellen sind in der *Apostelgeschichte*, und das Geld ist dort oft nicht weit. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], der [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ausgeliefert hat, „*erwarb einen* khōrion *mit dem Lohn des Unrechts*“ (*Apostelgeschichte* 1:18). Er stürzt, sein Körper platzt auf, und die Bewohner von [[Yerushalayim|Yəřūshālayim]] nennen die Stelle „Khōrion *des Blutes*“ (*Apostelgeschichte* 1:19).
 
-Später verkaufen die, die *khōria* besitzen, sie und bringen das Geld für alle, denen etwas fehlt (*Apostelgeschichte* 4:34). Auch [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] verkauft, behält aber einen Teil des Geldes. [[Kefaʾ|Kéfāʾ]] fragt ihn, warum er „*einen Teil vom Preis des* khōriou *unterschlagen*“ hat (*Apostelgeschichte* 5:3).
+Später verkaufen die, die *khōria* besitzen, sie und bringen das Geld für alle, denen etwas fehlt (*Apostelgeschichte* 4:34). Auch [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] verkauft, behält aber einen Teil des Geldes. [[Kefaʾ|Kéfāʾ]] fragt ihn, warum er „*einen Teil vom Preis des* khōriou *unterschlagen*“ hat (*Apostelgeschichte* 5:3).
 
 ## Woher wir das wissen
 

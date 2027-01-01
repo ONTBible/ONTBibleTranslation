@@ -51,3 +51,5 @@ Die, die bei seinem Sohn stehen: [[Moshèh]], [[Kālév]].
 5126 · נוּן
 
 Der hebräische Text hat einmal die Form *Nōn* (נוֹן), in *1. Chronik* 7:27.
+
+Nature : personne

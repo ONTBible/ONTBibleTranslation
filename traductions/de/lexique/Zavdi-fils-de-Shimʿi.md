@@ -20,7 +20,7 @@ Im Stamm [[Yehudah|Yəhūdāh]] ist [[Zavdi-fils-de-Zeraḥ|ein anderer Zavdī]]
 
 Das Haus: [[Shimʿi-pere-de-Yaqim|Shimʿī]], der Vater.
 
-Die Brüder: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] und [[Shimrat|Shimřāth]].
+Die Brüder: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] und [[Shimrat|Shimřāth]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · זַבְדִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2067 gehört ihnen allen.
+
+Nature : personne

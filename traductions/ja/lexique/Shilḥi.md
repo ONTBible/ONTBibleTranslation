@@ -30,3 +30,5 @@ Shilḥī（シㇽ゚ʿヒー）には娘[[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvā
 ## Source
 
 7977 · שִׁלְחִי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子
+# ʿĂthalYāh（ʿア˘サ゚ㇽ゚ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子
 
 ## 発音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂthalyāh* / עֲתַלְיָה)（ʿア˘サ゚ㇽ゚ヤー）。この名は「Yāhは高い」という意味かもしれません。*Yāh*は**YHWH**の短い形です。
+(*ʿĂthalYāh* / עֲתַלְיָה)（ʿア˘サ゚ㇽ゚ヤー）。この名は「Yāhは高い」という意味かもしれません。*Yāh*は**YHWH**の短い形です。
 
 ## 女王の名を持つ男
 
-ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の男で、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の三番目の息子です（*歴代誌上* 8:26）。
+ʿĂthalYāh（ʿア˘サ゚ㇽ゚ヤー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の男で、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の三番目の息子です（*歴代誌上* 8:26）。
 
 この名は女の人にも使われます。[[ʿAtalyah|いちばん知られている人]]は、王の家の子どもたちを殺させた後、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）を治めました（*列王記下* 11:1）。[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子は、彼女とは何の関わりもありません。
 
@@ -22,13 +22,13 @@
 
 家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|ShəḥařYāh]]（シェ˘ʿハㇽヤー）、[[Yaʿareshyah|YaʿăřèshYāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（エーリ゚ッヤー）、[[Zikhri-fils-de-Yeroḥam|Zikhřī]]（ズィッㇶリー）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh（ʿア˘サ゚ㇽ゚ヤー）、Yəshaʿyāh（イェ˘シャʿァヤー）の父]]
+- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh（ʿア˘サ゚ㇽ゚ヤー）、YəshaʿYāh（イェ˘シャʿァヤー）の父]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · עֲתַלְיָה
 
 この名を持つ人は何人もいます。6271番は、その全員に共通の番号です。
+
+Nature : personne

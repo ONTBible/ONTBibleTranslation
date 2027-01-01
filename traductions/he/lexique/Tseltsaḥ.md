@@ -32,3 +32,5 @@
 ## Source
 
 6766 · צֶלְצַח
+
+Nature : lieu

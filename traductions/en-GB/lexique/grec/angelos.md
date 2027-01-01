@@ -29,7 +29,7 @@ So the word does not decide between a man and a being from above. It says only t
 
 ### Where the Greek shifted something
 
-There are four places where *angeloi* translates a completely different word: *bəné*, ==the sons==. Three times in *ʾIyyōv*, for the sons of **ʾĔlohīm** who present themselves before **YHWH** (*Job* 1:6; 2:1) and who shout for joy when the **ʾèřèts** is founded (*Job* 38:7). The fourth is in *Deuteronomy* 32:8. The Hebrew text that we read has *bəné Yisřāʾél*, “the sons of Yisřāʾél”, and the Greek says “*the* angeloi *of* theos”. ==A Hebrew fragment found at Qumran sides with the Greek==: it has “the sons of **ʾĔlohīm**”. So the translator probably had a different text in front of him.
+There are four places where *angeloi* translates a completely different word: *bəné*, ==the sons==. Three times in *ʾIyyōv*, for the sons of **ʾĔlohīm** who present themselves before **YHWH** (*Job* 1:6; 2:1) and who shout for joy when the **ʾèřèts** is founded (*Job* 38:7). The fourth is in *Deuteronomy* 32:8. The Hebrew text that we read has *bəné YisřāʾÉl*, “the sons of YisřāʾÉl”, and the Greek says “*the* angeloi *of* theos”. ==A Hebrew fragment found at Qumran sides with the Greek==: it has “the sons of **ʾĔlohīm**”. So the translator probably had a different text in front of him.
 
 Hebrew held two distinct things there: envoys, defined by a mission, and sons, defined by whom they belong to. The Greek filed them under a single word. And when English received the word “angel”, it made of it ==a species of beings==, a heavenly nature, where the Hebrew was naming a function.
 
@@ -49,3 +49,4 @@ angelos · angelou · angelō · angelon · angeloi · angelōn · angelois · a
 
 G32 · ἄγγελος
 Thème : Temple et offrande
+

@@ -15,13 +15,13 @@
 
 ## 最初に名の挙がる人
 
-Yəʿūsh（イェ˘ʿウーㇱ）は、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の息子たちの一覧の最初に来ます。母は、妻のうち最初に挙げられる[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）です（*歴代誌下* 11:19）。ですから彼は長子かもしれません。それでも、**mèlèkh**（メレ゚ッㇸ）になることはありません。父が選ぶのは別の妻の息子[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）で、治める者とするために、兄弟たちの上に立てます（*歴代誌下* 11:22）。Yəʿūsh（イェ˘ʿウーㇱ）がそれをどう受けとめたのか、聖書は語っていません。
+Yəʿūsh（イェ˘ʿウーㇱ）は、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の息子たちの一覧の最初に来ます。母は、妻のうち最初に挙げられる[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）です（*歴代誌下* 11:19）。ですから彼は長子かもしれません。それでも、**mèlèkh**（メレ゚ッㇸ）になることはありません。父が選ぶのは別の妻の息子[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）で、治める者とするために、兄弟たちの上に立てます（*歴代誌下* 11:22）。Yəʿūsh（イェ˘ʿウーㇱ）がそれをどう受けとめたのか、聖書は語っていません。
 
 ## あわせて読む
 
 両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（シェ˘マㇽヤー）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
@@ -43,3 +43,5 @@ Yəʿūsh（イェ˘ʿウーㇱ）は、[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿ
 — · יְעוּשׁ
 
 この名を持つ人は何人もいます。3266番は、その全員に共通の番号です。
+
+Nature : personne

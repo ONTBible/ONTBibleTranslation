@@ -20,7 +20,7 @@
 ほかに2人がこの名を持っています。
 
 - [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř（アーテーㇽ）、帰還した98人の先祖]]
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř（アーテーㇽ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř（アーテーㇽ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 — · אָטֵר
 
 この名を持つ人は何人もいます。333番は、その全員に共通の番号です。
+
+Nature : personne

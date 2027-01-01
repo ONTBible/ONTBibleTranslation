@@ -39,3 +39,5 @@ Der Mann, der sie aufnimmt: [[Poplios|Poplios]]. Der Reisende: [[Shaʾul-de-Tars
 ## Source
 
 G3194 · Μελίτη
+
+Nature : lieu

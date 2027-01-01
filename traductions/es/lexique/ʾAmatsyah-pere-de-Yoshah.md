@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, padre de Yōshāh
+# ʾĂmatsYāh, padre de Yōshāh
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). El nombre significa «**YHWH** ha sido fuerte». Termina en *Yāh*, una forma corta de **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). El nombre significa «**YHWH** ha sido fuerte». Termina en *Yāh*, una forma corta de **YHWH**.
 
 ## El padre de un jefe
 
-ʾĂmatsyāh es de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Solo se habla de él para presentar a su hijo: «[[Yoshah|Yōshāh]]*, hijo de ʾĂmatsyāh*» (*1 Crónicas* 4:34). Ese hijo es uno de los jefes de familia que partieron en busca de nuevos pastos. Entre los trece jefes nombrados, solo algunos tienen a su padre al lado. ʾĂmatsyāh es el primer padre citado.
+ʾĂmatsYāh es de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Solo se habla de él para presentar a su hijo: «[[Yoshah|Yōshāh]]*, hijo de ʾĂmatsYāh*» (*1 Crónicas* 4:34). Ese hijo es uno de los jefes de familia que partieron en busca de nuevos pastos. Entre los trece jefes nombrados, solo algunos tienen a su padre al lado. ʾĂmatsYāh es el primer padre citado.
 
 ## Ver también
 
@@ -24,8 +24,8 @@ Su hijo: [[Yoshah|Yōshāh]].
 
 Otras dos personas lo llevan.
 
-- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh, hijo de Ḥilqiyyāh]]
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén de Béth-ʾÉl]]
+- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh, hijo de ḤilqiYYāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén de Béth-ʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · אֲמַצְיָה
 
 Varias personas llevan este nombre; el número 558 es el de todas ellas.
+
+Nature : personne

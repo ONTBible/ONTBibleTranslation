@@ -12,7 +12,7 @@
 
 ## Die Hilfe, die nicht kommt
 
-Das kleine Königreich [[Yisraʾel|Yisřāʾél]] zahlt jedes Jahr einen Tribut an [[ʾAssur|ʾAshshūř]]. Sein **mèlèkh**, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], will sich davon befreien. Er schickt Boten zu Sōʾ, dem **mèlèkh** von [[Mitsrayim|Mitsřayim]], und hört auf zu zahlen (*2. Könige* 17:4).
+Das kleine Königreich [[Yisraʾel|YisřāʾÉl]] zahlt jedes Jahr einen Tribut an [[ʾAssur|ʾAshshūř]]. Sein **mèlèkh**, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], will sich davon befreien. Er schickt Boten zu Sōʾ, dem **mèlèkh** von [[Mitsrayim|Mitsřayim]], und hört auf zu zahlen (*2. Könige* 17:4).
 
 [[ʾAssur|ʾAshshūř]] erfährt es und wirft [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] ins Gefängnis. Dann wird [[Shomron|Shoməřōn]] drei Jahre lang eingeschlossen. Der Text spricht von keiner Antwort von Sōʾ und von keinem Heer aus [[Mitsrayim|Mitsřayim]]. Man weiß nicht sicher, welcher **mèlèkh** sich hinter diesem so kurzen Namen verbirgt. Kein anderer Vers nennt ihn.
 
@@ -25,3 +25,5 @@ Das kleine Königreich [[Yisraʾel|Yisřāʾél]] zahlt jedes Jahr einen Tribut 
 ## Source
 
 5471 · סוֹא
+
+Nature : personne

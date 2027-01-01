@@ -14,7 +14,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wants to leave for the [[Galil|Gālīl]]. He finds Filippos and says only this to him: “*Follow me*” (*John* 1:43). Filippos is from [[Beit-Tsaida|Bēthsaida]], the town of [[Andreas]] and [[Kefaʾ|Kéfāʾ]].
 
-He goes at once to find [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: the one of whom [[Mosheh|Moshèh]] and the **nəvīʾīm** wrote, he says, we have found him, it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the son of [[Yosef-epoux-de-Miryam|Yōséf]], from [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] asks whether anything good can come from [[Natsrat|Nātsəřath]]. Filippos does not argue: “*Come and see*” (*John* 1:46).
+He goes at once to find [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: the one of whom [[Mosheh|Moshèh]] and the **nəvīʾīm** wrote, he says, we have found him, it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the son of [[Yosef-epoux-de-Miryam|Yōséf]], from [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] asks whether anything good can come from [[Natsrat|Nātsəřath]]. Filippos does not argue: “*Come and see*” (*John* 1:46).
 
 ## The price of bread
 
@@ -57,3 +57,5 @@ Three other people bear it.
 G5376 · Φίλιππος
 
 This name comes to us only from the Greek of the New Testament: Φίλιππος.
+
+Nature : personne

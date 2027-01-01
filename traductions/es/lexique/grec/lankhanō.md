@@ -10,7 +10,7 @@
 
 Unos soldados tienen delante una túnica sin costura. «*No la rasguemos, sino* lakhōmen *por ella, para ver de quién será*» (*Juan* 19:24): echémosla a suertes. Eso es (*lankhanō* / λαγχάνω). Las más de las veces, el verbo mira el resultado: ==recibir por sorteo, tocarle a uno en el reparto==. Los griegos lo dicen de una parte del botín.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] es **kohén**. Según la costumbre del servicio, «elakhe *quemar el incienso, entrando en el santuario del Señor*» (*Lucas* 1:9). La suerte lo designó.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] es **kohén**. Según la costumbre del servicio, «elakhe *quemar el incienso, entrando en el santuario del Señor*» (*Lucas* 1:9). La suerte lo designó.
 
 Otros dos usos no muestran ningún sorteo. [[Kefaʾ|Kéfāʾ]] dice de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: «elakhen *la parte de este servicio*» (*Hechos de los Apóstoles* 1:17). Y una carta se dirige «*a los que* lakhousin *una confianza del mismo precio que la nuestra*» (*2 Pedro* 1:1): ahí también la confianza es algo que a uno le toca en el reparto.
 

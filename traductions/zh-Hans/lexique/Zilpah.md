@@ -28,7 +28,7 @@ Zilpāh（济勒帕¯°）是作为一份礼物进到故事里来的。[[Lavan|L
 
 ## 另见
 
-**ʾīsh**（以¯什）：[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒）。
+**ʾīsh**（以¯什）：[[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（易斯喇¯埃勒）。
 
 儿女：[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）和 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）。
 
@@ -41,3 +41,5 @@ Zilpāh（济勒帕¯°）是作为一份礼物进到故事里来的。[[Lavan|L
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

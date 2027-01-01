@@ -31,7 +31,7 @@ Delante de un número dice «alrededor de»: en la piara de cerdos hay «hōs *d
 
 La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar 1227 usos. En 1033 de ellos, el hebreo tiene (*kə-* / כְּ | *hōs* / ὡς). ==Es una letra pegada a la palabra que sigue==, y basta para decir «como».
 
-También ella dice «alrededor de» delante de un número. El rey de [[Yisraʾel|Yisřāʾél]] reúne a unos **nəvīʾīm**, «kə-*cuatrocientos hombres*» (*1 Reyes* 22:6).
+También ella dice «alrededor de» delante de un número. El rey de [[Yisraʾel|YisřāʾÉl]] reúne a unos **nəvīʾīm**, «kə-*cuatrocientos hombres*» (*1 Reyes* 22:6).
 
 ## Cómo lo sabemos
 

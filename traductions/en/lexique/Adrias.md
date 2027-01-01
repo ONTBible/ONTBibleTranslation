@@ -38,3 +38,5 @@ The island from which the wind drove the ship: [[Krete|Krētē]]. The island whe
 ## Source
 
 G99 · Ἀδρίας
+
+Nature : lieu

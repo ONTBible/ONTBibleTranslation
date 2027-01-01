@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, son of ʾAmtsī
+# ḤilqiYYāh, son of ʾAmtsī
 
 ## Pronunciation
 
@@ -11,26 +11,26 @@
 
 ## The **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה). The name means “my share is Yāh”. Yāh is a short form of **YHWH**.
+(*ḤilqiYYāh* / חִלְקִיָּה). The name means “my share is Yāh”. Yāh is a short form of **YHWH**.
 
 ## A name that suits a man of Léwī
 
-Ḥilqiyyāh is of the tribe of [[Lewi|Léwī]], among the ancestors of the singer [[ʾEtan-fils-de-Qishi|ʾÉthān]]. He is the son of [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] and the father of [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] (*1 Chronicles* 6:30 (6:45)).
+ḤilqiYYāh is of the tribe of [[Lewi|Léwī]], among the ancestors of the singer [[ʾEtan-fils-de-Qishi|ʾÉthān]]. He is the son of [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] and the father of [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]] (*1 Chronicles* 6:30 (6:45)).
 
-When the country was divided up, the tribe of [[Lewi|Léwī]] did not receive a territory like the others. “*I am your share*”, **YHWH** had said to [[ʾAharon|ʾAhăřon]] (*Numbers* 18:20). The name Ḥilqiyyāh uses this same word, *ḥélèq*, the share. The text does not say that his parents were thinking of it.
+When the country was divided up, the tribe of [[Lewi|Léwī]] did not receive a territory like the others. “*I am your share*”, **YHWH** had said to [[ʾAharon|ʾAhăřon]] (*Numbers* 18:20). The name ḤilqiYYāh uses this same word, *ḥélèq*, the share. The text does not say that his parents were thinking of it.
 
 ## See also
 
 House: [[ʾAmtsi-fils-de-Bani|ʾAmtsī]], the father.
 
-Son: [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]].
+Son: [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh, standing to the right of ʿÈzřāʾ]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh, returned with Zəřubbāvèl]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|ḤilqiYYāh, standing to the right of ʿÈzřāʾ]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh, returned with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · חִלְקִיָּה
 
 Several people bear this name; the number 2518 belongs to all of them.
+
+Nature : personne

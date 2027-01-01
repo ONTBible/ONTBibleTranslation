@@ -1,4 +1,4 @@
-# ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子
+# ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子
 
 ## 発音
 
@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）は「**YHWH**は助けた」という意味です。
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）は「**YHWH**は助けた」という意味です。
 
 ## Dāwid（ダーウィㇳ゙）の槍
 
@@ -27,14 +27,14 @@
 
 ほかに8人がこの名を持っています。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhallèlʾél（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yōʾél（ヨーエーㇽ゚）の父]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、YəhallèlʾÉl（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、YōʾÉl（ヨーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@
 — · עֲזַרְיָהוּ
 
 この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。
+
+Nature : personne

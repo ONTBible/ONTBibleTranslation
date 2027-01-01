@@ -11,7 +11,7 @@
 
 [[Dawid|Dāwid]] spricht von [[Golyat|Golyāth]]: „*dieser* ʿāřél [[Pelishtim|Pəlishtī]]“ (*1. Samuel* 17:36). Der *ʿāřél* ist einer, dessen **bāsāř** die **mīlāh** nicht empfangen hat. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt ihn mit (*aperitmētos* / ἀπερίτμητος) wieder, „nicht ringsum beschnitten“: An allen 27 verglichenen Stellen steht im Hebräischen (*ʿāřél* / עָרֵל | *aperitmētos* / ἀπερίτμητος).
 
-Schon [[Yirmeyahu|Yiřməyāhū]] nannte das Haus [[Yisraʾel|Yisřāʾél]] *ʿāřél* am **lév** (*Jeremia* 9:25 (9:26)). [[Stefanos]] schleudert das Wort seinen Richtern entgegen und fügt die Ohren hinzu: „*Ihr mit dem steifen Nacken,* aperitmētoi *an* **lév** *und Ohren, ihr widersetzt euch immer der* **Řūaḥ ha-Qodèsh**“ (*Apostelgeschichte* 7:51).
+Schon [[Yirmeyahu|YiřməYāhū]] nannte das Haus [[Yisraʾel|YisřāʾÉl]] *ʿāřél* am **lév** (*Jeremia* 9:25 (9:26)). [[Stefanos]] schleudert das Wort seinen Richtern entgegen und fügt die Ohren hinzu: „*Ihr mit dem steifen Nacken,* aperitmētoi *an* **lév** *und Ohren, ihr widersetzt euch immer der* **Řūaḥ ha-Qodèsh**“ (*Apostelgeschichte* 7:51).
 
 ## Woher wir das wissen
 

@@ -24,17 +24,17 @@ Los grandes reyes se instalan allí, y allí les llevan a los de [[Yehudah|Yəh�
 
 ## Lo último que vio
 
-Unos veinte años más tarde, cae [[Yerushalayim|Yəřūshālayim]]. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] huye de noche. Lo alcanzan cerca de [[Yeriḥo|Yəřīḥō]] y lo suben a Řivlāh, ante [[Nevukhadnettsar|Nəvūkhadnètstsař]].
+Unos veinte años más tarde, cae [[Yerushalayim|Yəřūshālayim]]. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] huye de noche. Lo alcanzan cerca de [[Yeriḥo|Yəřīḥō]] y lo suben a Řivlāh, ante [[Nevukhadnettsar|Nəvūkhadnètstsař]].
 
 Degüellan a sus hijos ante sus ojos. Luego le sacan los ojos, y se lo llevan encadenado a [[Bavel|Bāvèl]] (*2 Reyes* 25:7).
 
-[[Nevuzarʾadan|Nəvūzařʾădān]] conduce después allí a [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], el primero de los **kohănīm**, y a [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], el segundo, con otros hombres de la ciudad. El rey de [[Bavel|Bāvèl]] los hace morir allí. «*Y [[Yehudah|Yəhūdāh]] fue deportado lejos de su suelo*» (25:21).
+[[Nevuzarʾadan|Nəvūzařʾădān]] conduce después allí a [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], el primero de los **kohănīm**, y a [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], el segundo, con otros hombres de la ciudad. El rey de [[Bavel|Bāvèl]] los hace morir allí. «*Y [[Yehudah|Yəhūdāh]] fue deportado lejos de su suelo*» (25:21).
 
 *Números* 34:11 nombra otra Řivlāh, en la frontera del país. Probablemente no es el mismo lugar.
 
 ## Ver también
 
-Los reyes llevados allí: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Los que los juzgan: [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Los **kohănīm**: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+Los reyes llevados allí: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Los que los juzgan: [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Los **kohănīm**: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]].
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Los reyes llevados allí: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

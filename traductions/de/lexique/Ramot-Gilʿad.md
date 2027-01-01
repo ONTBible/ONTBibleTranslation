@@ -24,13 +24,13 @@ Unter [[Shelomoh|Shəlomoh]] hat der Verwalter [[Ben-Gever|Bèn-Gèvèř]] hier 
 
 ## Ein Pfeil, aufs Geratewohl geschossen
 
-[[ʾAram|ʾĂřām]] hat die Stadt eingenommen. [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|Yisřāʾél]], will sie zurückholen. „*Wisst ihr, dass Řāmoth Gilʿād uns gehört?*“ (*1. Könige* 22:3). [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], zieht mit ihm. Vierhundert **nəvīʾīm** versprechen den Sieg. Ein einziger, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], kündigt den Tod des Königs an.
+[[ʾAram|ʾĂřām]] hat die Stadt eingenommen. [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|YisřāʾÉl]], will sie zurückholen. „*Wisst ihr, dass Řāmoth Gilʿād uns gehört?*“ (*1. Könige* 22:3). [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], zieht mit ihm. Vierhundert **nəvīʾīm** versprechen den Sieg. Ein einziger, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], kündigt den Tod des Königs an.
 
 [[ʾAḥʾav|ʾAḥʾāv]] verkleidet sich für die Schlacht. Ein Mann schießt mit dem Bogen, ohne auf jemanden zu zielen. Der Pfeil dringt zwischen den Teilen des Panzers ein. Man hält den König aufrecht in seinem Wagen, [[ʾAram|ʾĂřām]] gegenüber, und am Abend stirbt er (22:34-35).
 
 ## Öl in einem Zimmer
 
-Jahre später kämpft man noch immer hier. König [[Yoram-fils-de-ʾAḥʾav|Yōřām]], ein Sohn von [[ʾAḥʾav|ʾAḥʾāv]], wird von den Männern von [[Ḥazaʾel|Ḥăzāʾél]] verwundet (*2. Könige* 8:28). Er geht fort, um sich heilen zu lassen. Das Heer bleibt.
+Jahre später kämpft man noch immer hier. König [[Yoram-fils-de-ʾAḥʾav|Yōřām]], ein Sohn von [[ʾAḥʾav|ʾAḥʾāv]], wird von den Männern von [[Ḥazaʾel|ḤăzāʾÉl]] verwundet (*2. Könige* 8:28). Er geht fort, um sich heilen zu lassen. Das Heer bleibt.
 
 Da schickt [[ʾElishaʿ|ʾĔlīshāʿ]] [[Le-jeune-naviʾ-qui-oint-Yehuʾ|einen jungen Mann]], einen **nāvīʾ**. Er nimmt einen der Befehlshaber beiseite, [[Yehuʾ|Yéhūʾ]], gießt ihm das Öl auf den Kopf, macht ihn zum **mèlèkh**, öffnet die Tür und flieht. Die anderen Befehlshaber werfen ihre Mäntel auf die Stufen, unter die Füße von [[Yehuʾ|Yéhūʾ]], und blasen das Horn (9:1-13). Mit dem Haus von [[ʾAḥʾav|ʾAḥʾāv]] geht es zu Ende.
 
@@ -40,7 +40,7 @@ Man weiß es nicht. Mehrere Orte wurden vorgeschlagen, darunter Tell er-Rumeith 
 
 ## Siehe auch
 
-Die Schlacht: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Das Öl: [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. Der Verwundete: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], und [[Ḥazaʾel|Ḥăzāʾél]]. Der Verwalter: [[Ben-Gever|Bèn-Gèvèř]].
+Die Schlacht: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Das Öl: [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. Der Verwundete: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], und [[Ḥazaʾel|ḤăzāʾÉl]]. Der Verwalter: [[Ben-Gever|Bèn-Gèvèř]].
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Die Schlacht: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikha
 ## Source
 
 7433 · רָמֹת גִּלְעָד
+
+Nature : lieu

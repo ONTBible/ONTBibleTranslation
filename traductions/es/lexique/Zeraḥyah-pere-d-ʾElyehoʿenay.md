@@ -1,4 +1,4 @@
-# Zəřaḥyāh, padre de ʾÈlyəhōʿénay
+# ZəřaḥYāh, padre de ʾÈlYəhōʿénay
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*Zəřaḥyāh* / זְרַחְיָה) significa «Yāh ha salido», como sale el sol. Yāh es una forma corta de **YHWH**.
+(*ZəřaḥYāh* / זְרַחְיָה) significa «Yāh ha salido», como sale el sol. Yāh es una forma corta de **YHWH**.
 
 ## Conocido por su hijo
 
-Zəřaḥyāh es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] trae de vuelta desde allí a doscientos hombres hacia [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:4). De él mismo, no se sabe si hizo el viaje.
+ZəřaḥYāh es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] trae de vuelta desde allí a doscientos hombres hacia [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:4). De él mismo, no se sabe si hizo el viaje.
 
-Un [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] más antiguo es antepasado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el **kohén** que dirige esta vuelta (*Esdras* 7:4).
+Un [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] más antiguo es antepasado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el **kohén** que dirige esta vuelta (*Esdras* 7:4).
 
 ## Ver también
 
-Su hijo: [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]].
+Su hijo: [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh, hijo de ʿUzzī]]
+- [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh, hijo de ʿUzzī]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · זְרַחְיָה
 
 Varias personas llevan este nombre; el número 2228 es el de todas ellas.
+
+Nature : personne

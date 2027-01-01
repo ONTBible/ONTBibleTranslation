@@ -16,7 +16,7 @@ The tax collector, called by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], gets up, “kat
 
 Hebrew has two verbs where Greek can do with just one. In the Septuagint, the Greek translation of the Hebrew Bible, 66 uses have been compared. Most often, 28 times, it is (*shāʾař* / שָׁאַר | *kataleipō* / καταλείπω), “to remain”. And 17 times, it is (*ʿāzav* / עָזַב), “to leave, to forsake”.
 
-The New Testament quotes both. “*A man* kataleipsei *his father and his mother*” (*Mark* 10:7) comes from *Genesis* 2:24, where the Hebrew has *ʿāzav*. “*I have* katelipon *for myself seven thousand* **ʾănāshīm**” (*Romans* 11:4) comes from *1 Kings* 19:18, where it has *shāʾař*. [[ʾEliyyahu|ʾÉliyyāhū]] thought he was alone. He learns ==what remains==.
+The New Testament quotes both. “*A man* kataleipsei *his father and his mother*” (*Mark* 10:7) comes from *Genesis* 2:24, where the Hebrew has *ʿāzav*. “*I have* katelipon *for myself seven thousand* **ʾănāshīm**” (*Romans* 11:4) comes from *1 Kings* 19:18, where it has *shāʾař*. [[ʾEliyyahu|ʾÉliYYāhū]] thought he was alone. He learns ==what remains==.
 
 ## How we know this
 

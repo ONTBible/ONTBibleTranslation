@@ -35,3 +35,5 @@ The potters' other village: [[Gederah|Gədéřāh]].
 ## Source
 
 5196 · נְטָעִים
+
+Nature : lieu

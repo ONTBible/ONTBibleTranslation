@@ -27,7 +27,7 @@ Der Stamm bekommt zehn Anteile auf dieser Seite des [[Yarden|Yařdén]] (*Josua*
 
 Das Haus: [[Gilʿad-fils-de-Makhir|Gilʿād]], der Vater.
 
-Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] und [[Shemidaʿ|Shəmīdāʿ]].
+Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] und [[Shemidaʿ|Shəmīdāʿ]].
 
 Der Sohn: [[Tselofḥad|Tsəlofḥād]].
 
@@ -50,3 +50,5 @@ Zwei weitere Personen tragen ihn.
 — · חֵפֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2660 gehört ihnen allen.
+
+Nature : personne

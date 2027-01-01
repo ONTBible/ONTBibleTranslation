@@ -14,11 +14,11 @@ En plein midi, « *il y eut du* skotos *sur tout le* **ʾèřèts** *jusqu'à l
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie avec une grande constance. Sur 87 emplois comparés, 68 ont (*ḥoshèkh* / חֹשֶׁךְ | *skotos* / σκότος). ==C'est l'obscurité posée sur l'abîme avant la première parole== (*Genèse* 1:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] semble penser à cette scène quand il parle d'**ʾĔlohīm** « *qui a dit : du* skotous *la lumière brillera* » (*2 Corinthiens* 4:6). C'est encore *ḥoshèkh* que porte l'hébreu de [[Yoʾel|Yōʾél]], cité par [[Kefaʾ|Kéfāʾ]] : « *le soleil sera changé en* skotos » (*Actes* 2:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] semble penser à cette scène quand il parle d'**ʾĔlohīm** « *qui a dit : du* skotous *la lumière brillera* » (*2 Corinthiens* 4:6). C'est encore *ḥoshèkh* que porte l'hébreu de [[Yoʾel|YōʾÉl]], cité par [[Kefaʾ|Kéfāʾ]] : « *le soleil sera changé en* skotos » (*Actes* 2:20).
 
 ### Une obscurité où l'on habite
 
-Le mot dit aussi une situation. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] annonce une lumière venue d'en haut, « *pour briller sur ceux qui sont assis dans le* skotei *et l'ombre de la mort* » (*Luc* 1:79). Ailleurs, on le choisit : « *les hommes ont aimé le* skotos *plus que la lumière* » (*Jean* 3:19).
+Le mot dit aussi une situation. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] annonce une lumière venue d'en haut, « *pour briller sur ceux qui sont assis dans le* skotei *et l'ombre de la mort* » (*Luc* 1:79). Ailleurs, on le choisit : « *les hommes ont aimé le* skotos *plus que la lumière* » (*Jean* 3:19).
 
 La lettre aux Éphésiens ne dit même plus « dans » : « *vous étiez autrefois* skotos, *et maintenant vous êtes lumière dans le Seigneur* » (*Éphésiens* 5:8).
 

@@ -22,7 +22,7 @@ El hombre de *Juan* 9 nunca había visto nada, era ciego de nacimiento. Y aun as
 
 Algunos versículos dejan abiertos los dos sentidos. Un ciego a medio curar, *anablepsas*, «habiendo levantado los ojos» o «empezando a ver», dice que distingue a unos hombres como si fueran árboles (*Marcos* 8:24).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cuenta así su propia curación. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] le dice: «anablepson»; «*y yo, en ese mismo momento, levanté los ojos hacia él*», o bien «*recobré la vista y lo miré*» (*Hechos de los Apóstoles* 22:13). ==Su primera mirada recobrada cae sobre el hombre que fue a buscarlo.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] cuenta así su propia curación. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] le dice: «anablepson»; «*y yo, en ese mismo momento, levanté los ojos hacia él*», o bien «*recobré la vista y lo miré*» (*Hechos de los Apóstoles* 22:13). ==Su primera mirada recobrada cae sobre el hombre que fue a buscarlo.==
 
 ## Cómo lo sabemos
 

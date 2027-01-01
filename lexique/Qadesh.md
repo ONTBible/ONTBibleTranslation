@@ -43,3 +43,5 @@ Ce qu'il borne : le puits de [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]],
 ## Source
 
 6946 · קָדֵשׁ
+
+Nature : lieu

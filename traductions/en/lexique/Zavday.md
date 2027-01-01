@@ -57,3 +57,5 @@ Children: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Y
 G2199 · Ζεβεδαῖος
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

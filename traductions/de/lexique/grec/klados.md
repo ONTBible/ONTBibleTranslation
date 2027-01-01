@@ -20,7 +20,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt e
 
 ### Der Olivenbaum
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] spricht von einem Olivenbaum, in dem man [[Yisraʾel|Yisřāʾél]] erkennt. Zweige wurden herausgebrochen, und der wilde Olivenbaum, die **gōyim**, wurde zwischen ihnen eingepfropft. Das Verb „brechen“, das er dafür nimmt, gehört zur selben Familie wie *klados*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] spricht von einem Olivenbaum, in dem man [[Yisraʾel|YisřāʾÉl]] erkennt. Zweige wurden herausgebrochen, und der wilde Olivenbaum, die **gōyim**, wurde zwischen ihnen eingepfropft. Das Verb „brechen“, das er dafür nimmt, gehört zur selben Familie wie *klados*.
 
 „*Wenn die Wurzel* **qādōsh** *ist, dann auch die* kladoi“ (*Römer* 11:16). Und er warnt den eingepfropften Zweig: „*Prahle nicht auf Kosten der* kladōn; […] *nicht du trägst die Wurzel, sondern die Wurzel trägt dich*“ (*Römer* 11:18).
 

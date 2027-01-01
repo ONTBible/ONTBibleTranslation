@@ -38,3 +38,5 @@ Two other people bear it.
 — · דָּרְיָוֶשׁ
 
 Several people bear this name; the number 1867 belongs to all of them.
+
+Nature : personne

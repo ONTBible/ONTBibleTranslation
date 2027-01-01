@@ -32,3 +32,5 @@ Sus hermanos: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], [[Bekher-fils-d-ʾE
 ## Source
 
 496 · אֶלְעָד
+
+Nature : personne

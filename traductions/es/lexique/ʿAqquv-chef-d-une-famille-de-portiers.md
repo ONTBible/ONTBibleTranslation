@@ -31,7 +31,7 @@ Estas listas abarcan varias generaciones. ʿAqqūv es, pues, quizá un hombre en
 Otras tres personas lo llevan.
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv, antepasado de servidores del templo]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, hijo de ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, hijo de ʾÈlYōʿénay]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv, que explica la tōřāh]]
 
 ## Cómo lo sabemos
@@ -46,3 +46,5 @@ Otras tres personas lo llevan.
 — · עַקּוּב
 
 Varias personas llevan este nombre; el número 6126 es el de todas ellas.
+
+Nature : personne

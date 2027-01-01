@@ -30,7 +30,7 @@ Das Hebräische hat auch ein Wort für „Herr“, (*ʾādōn* / אָדוֹן | 
 
 [[Toma]] hat den vor sich, der vom Tod zurückgekommen ist, und sagt zu ihm: „*Mein* kurios *und mein* **ʾĔlohīm**“ (*Johannes* 20:28). [[Shaʾul-de-Tarsos|Shāʾūl]] spricht von „*vielen* kurioi“, dann fügt er hinzu: für uns „*ein einziger* kurios, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *der Gesalbte*“ (*1. Korinther* 8:5 und 8:6).
 
-Auf ein und derselben Seite des Briefes an die Römer soll man mit dem Mund sagen, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *kurios* ist (*Römer* 10:9), und jeder, der „*den* **shém** *des* kuriou“ anruft, wird gerettet (*Römer* 10:13). Dieser zweite Satz stammt von [[Yoʾel|Yōʾél]], wo im Hebräischen **YHWH** steht (*Joel* 3:5 (2:32)).
+Auf ein und derselben Seite des Briefes an die Römer soll man mit dem Mund sagen, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *kurios* ist (*Römer* 10:9), und jeder, der „*den* **shém** *des* kuriou“ anruft, wird gerettet (*Römer* 10:13). Dieser zweite Satz stammt von [[Yoʾel|YōʾÉl]], wo im Hebräischen **YHWH** steht (*Joel* 3:5 (2:32)).
 
 ## Woher wir das wissen
 

@@ -20,11 +20,11 @@ Die Könige trugen seinen Namen: [[Merodakh-Balʾadan|Məřodakh Balʾădān]], 
 
 ## Wenn die Stadt fällt
 
-Die Bibel nennt ihn nur, wenn sie vom Fall von [[Bavel|Bāvèl]] spricht. Wird eine Stadt erobert, so verliert auch ihr Gott das Gesicht. [[Yirmeyahu|Yiřməyāhū]] lässt es unter den Völkern ausrufen: „[[Bavel|Bāvèl]] *ist erobert. Bél steht beschämt da, Məřodākh ist niedergeworfen*“ (*Jeremia* 50:2).
+Die Bibel nennt ihn nur, wenn sie vom Fall von [[Bavel|Bāvèl]] spricht. Wird eine Stadt erobert, so verliert auch ihr Gott das Gesicht. [[Yirmeyahu|YiřməYāhū]] lässt es unter den Völkern ausrufen: „[[Bavel|Bāvèl]] *ist erobert. Bél steht beschämt da, Məřodākh ist niedergeworfen*“ (*Jeremia* 50:2).
 
 Weiter unten sagt **YHWH**, dass er Bél in seiner Stadt aufsuchen wird: „*Ich werde aus seinem Mund herausholen, was er verschlungen hat*“ (*Jeremia* 51:44). [[Bavel|Bāvèl]] hatte Völker verschluckt. „Was er verschlungen hat“ heißt auf Hebräisch *bilʿō*, und darin hört man *Bél*.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] zeigt sein Standbild, auf müde Tiere geladen: „*Bél hat sich gebeugt*“ (*Jesaja* 46:1).
+[[Yeshaʿyahu|YəshaʿYāhū]] zeigt sein Standbild, auf müde Tiere geladen: „*Bél hat sich gebeugt*“ (*Jesaja* 46:1).
 
 ## Siehe auch
 
@@ -40,3 +40,5 @@ Seine Stadt: [[Bavel|Bāvèl]]. Der Gott, der mit ihm genannt wird: [[Nevo-dieu-
 ## Source
 
 4781 + 1078 · מְרֹדָךְ
+
+Nature : dieu

@@ -41,3 +41,5 @@ Drei Städte, die in der Frugia lagen, auch wenn der Text es nicht sagt: [[Kolos
 ## Source
 
 G5435 · Φρυγία
+
+Nature : lieu

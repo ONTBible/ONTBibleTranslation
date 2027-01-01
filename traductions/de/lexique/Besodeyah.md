@@ -1,4 +1,4 @@
-# Bəsōdəyāh
+# BəsōdəYāh
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Bəsōdəyāh* / בְּסוֹדְיָה) bedeutet vielleicht „im Geheimnis von Yāh“, im kleinen Kreis derer, denen er sich anvertraut. Yāh ist eine Kurzform von **YHWH**.
+(*BəsōdəYāh* / בְּסוֹדְיָה) bedeutet vielleicht „im Geheimnis von Yāh“, im kleinen Kreis derer, denen er sich anvertraut. Yāh ist eine Kurzform von **YHWH**.
 
 ## Sein Sohn am alten Tor
 
-Ein Tor von [[Yerushalayim|Yəřūshālayim]] hieß das Tor der Yəshānāh, „der Alten“. Zwei Männer bessern es gemeinsam aus: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] und [[Meshullam-fils-de-Besodeyah|Məshullām]], Sohn von Bəsōdəyāh (*Nehemia* 3:6). Der Name von Bəsōdəyāh steht nur in diesem Vers. Niemand sonst trägt ihn in der Bibel.
+Ein Tor von [[Yerushalayim|Yəřūshālayim]] hieß das Tor der Yəshānāh, „der Alten“. Zwei Männer bessern es gemeinsam aus: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] und [[Meshullam-fils-de-Besodeyah|Məshullām]], Sohn von BəsōdəYāh (*Nehemia* 3:6). Der Name von BəsōdəYāh steht nur in diesem Vers. Niemand sonst trägt ihn in der Bibel.
 
 ## Siehe auch
 
@@ -28,3 +28,5 @@ Der Sohn: [[Meshullam-fils-de-Besodeyah|Məshullām]].
 ## Source
 
 1152 · בְּסוֹדְיָה
+
+Nature : personne

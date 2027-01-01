@@ -24,7 +24,7 @@ Con *apo*, «a partir de», marca un giro. «*A partir de* tote, [[Yeshuaʿ-de-N
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *tote* traduce (*ʾāz* / אָז | *tote* / τότε) en 103 de los 119 usos comparados. En el otro sentido, *ʾāz* se vuelve *tote* ocho veces de cada diez.
 
-También *ʾāz* puede abrir un gran momento. El mar se ha vuelto a cerrar: «ʾāz [[Mosheh|Moshèh]] *cantó, con los hijos* de [[Yisraʾel|Yisřāʾél]], *este canto a* **YHWH**» (*Éxodo* 15:1). Un salmo recuerda la vuelta a [[Tsiyyon|Tsiyyōn]]: «ʾāz *la boca se nos llenaba de risa*» (*Salmos* 126:2).
+También *ʾāz* puede abrir un gran momento. El mar se ha vuelto a cerrar: «ʾāz [[Mosheh|Moshèh]] *cantó, con los hijos* de [[Yisraʾel|YisřāʾÉl]], *este canto a* **YHWH**» (*Éxodo* 15:1). Un salmo recuerda la vuelta a [[Tsiyyon|Tsiyyōn]]: «ʾāz *la boca se nos llenaba de risa*» (*Salmos* 126:2).
 
 ### Cuando, entonces
 

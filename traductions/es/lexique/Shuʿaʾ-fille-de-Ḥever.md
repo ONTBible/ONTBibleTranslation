@@ -36,3 +36,5 @@ Sus hermanos: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]] y [[Ḥot
 — · שׁוּעָא
 
 El número 7774 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

@@ -27,7 +27,7 @@ Puis [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compare. Shimʿōn n'a pas donné d'eau 
 
 ## Un autre Shimʿōn, un autre parfum
 
-*Marc* raconte un repas chez [[Shimʿon-le-lepreux|Shimʿōn le lépreux]], où une femme verse aussi du parfum (*Marc* 14:3). Mais là, elle le verse sur la tête, et la discussion porte sur le prix du parfum (*Marc* 14:4-5). Certains y voient deux récits d'une même scène. Le texte ne le dit pas.
+*Marc* raconte un repas chez [[Shimʿon-le-lepreux|Shimʿōn le lépreux]], où [[La-femme-au-nard-de-Beit-ʿAnyah|une femme]] verse aussi du parfum (*Marc* 14:3). Mais là, elle le verse sur la tête, et la discussion porte sur le prix du parfum (*Marc* 14:4-5). Certains y voient deux récits d'une même scène. Le texte ne le dit pas.
 
 ## En grec
 
@@ -72,3 +72,5 @@ Douze autres personnes le portent.
 G4613 · Σίμων
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

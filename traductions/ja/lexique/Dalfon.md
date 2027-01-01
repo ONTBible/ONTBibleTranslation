@@ -31,3 +31,5 @@ Dalfōn（ダㇽ゚フォーン）は、一覧の最初の[[Parshandataʾ|Pařsh
 ## Source
 
 1813 · דַּלְפוֹן
+
+Nature : personne

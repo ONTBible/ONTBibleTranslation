@@ -31,7 +31,7 @@ But the Bible does not stop at the flesh. It uses the word for ==everything that
 - The ear. “*Their ear is* ʿăřélāh, *they cannot listen*” (*Jeremiah* 6:10).
 - The heart. *Leviticus* 26:41 speaks of an **ʿāřél** **lévāv** that ends up bending down.
 
-And here the word turns around and points at home. Jeremiah makes a list of the neighbouring peoples, and he slips his own into it. Then he concludes: all the **gōyim** are *ʿăřélīm*, and “*all the house of [[Yisraʾel|Yisřāʾél]] is **ʿāřél** of heart*” (*Jeremiah* 9:25 (9:26)). ==Those who bore the sign thought they were inside.==
+And here the word turns around and points at home. Jeremiah makes a list of the neighbouring peoples, and he slips his own into it. Then he concludes: all the **gōyim** are *ʿăřélīm*, and “*all the house of [[Yisraʾel|YisřāʾÉl]] is **ʿāřél** of heart*” (*Jeremiah* 9:25 (9:26)). ==Those who bore the sign thought they were inside.==
 
 ## To open
 

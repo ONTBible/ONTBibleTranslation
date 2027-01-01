@@ -18,11 +18,11 @@ L'homme aux grands biens, qui repart triste, est un *neaniskos* (*Matthieu* 19:2
 
 La Septante, la traduction grecque de la Bible hébraïque, traduit par là (*bāḥūř* / בָּחוּר | *neaniskos* / νεανίσκος), le jeune homme, dans 17 emplois comparés sur 31. Le *naʿař*, le garçon, vient ensuite, 8 fois.
 
-[[Yoʾel|Yōʾél]] promettait des songes aux anciens et des visions aux *baḥūřīm* (*Joël* 3:1). [[Kefaʾ|Kéfāʾ]] cite ce passage : « *vos* neaniskoi *verront des visions* » (*Actes* 2:17).
+[[Yoʾel|YōʾÉl]] promettait des songes aux anciens et des visions aux *baḥūřīm* (*Joël* 3:1). [[Kefaʾ|Kéfāʾ]] cite ce passage : « *vos* neaniskoi *verront des visions* » (*Actes* 2:17).
 
 ### Ceux qui servent
 
-Le mot désigne aussi le jeune homme de service. [[Shappiraʾ|Shappīřāʾ]] meurt peu après [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], son **ʾīsh** ; les *neaniskoi* entrent, l'emportent et l'enterrent (*Actes* 5:10).
+Le mot désigne aussi le jeune homme de service. [[Shappiraʾ|Shappīřāʾ]] meurt peu après [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], son **ʾīsh** ; les *neaniskoi* entrent, l'emportent et l'enterrent (*Actes* 5:10).
 
 Dans le tombeau vide, les femmes voient « *un* neaniskon *assis à droite, vêtu d'une robe blanche* » (*Marc* 16:5). Le récit ne dit pas qui il est.
 

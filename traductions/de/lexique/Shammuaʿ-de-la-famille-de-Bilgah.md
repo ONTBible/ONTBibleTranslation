@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁמּוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8051 gehört ihnen allen.
+
+Nature : personne

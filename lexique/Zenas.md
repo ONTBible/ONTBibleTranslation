@@ -26,3 +26,5 @@ Zēnas est appelé « *l'homme de loi* ». Connaissait-il la loi de [[Mosheh|M
 G2211 · Ζηνᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ζηνᾶς.
+
+Nature : personne

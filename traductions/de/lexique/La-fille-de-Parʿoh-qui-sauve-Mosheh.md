@@ -26,3 +26,5 @@ Später wird man daran erinnern, dass sie ihn „*wie ihren Sohn*“ aufgezogen 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

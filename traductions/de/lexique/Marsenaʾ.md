@@ -27,3 +27,5 @@ Auch *Esra* 7:14 spricht von einem König von [[Paras|Pāřas]] und „*seinen s
 ## Source
 
 4826 · מַרְסְנָא
+
+Nature : personne

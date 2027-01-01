@@ -14,7 +14,7 @@
 
 ## A war over Pəʿōř
 
-Women of [[Midyan|Midyān]] had drawn [[Yisraʾel|Yisřāʾél]] towards the [[Baʿal]] of [[Peʿor|Pəʿōř]], and twenty-four thousand people had died (*Numbers* 25:9). **YHWH** asks [[Mosheh|Moshèh]] to answer with weapons.
+Women of [[Midyan|Midyān]] had drawn [[Yisraʾel|YisřāʾÉl]] towards the [[Baʿal]] of [[Peʿor|Pəʿōř]], and twenty-four thousand people had died (*Numbers* 25:9). **YHWH** asks [[Mosheh|Moshèh]] to answer with weapons.
 
 Řèvaʿ is one of the five **məlākhīm** of [[Midyan|Midyān]], kings, killed in this war. He closes the list (*Numbers* 31:8). [[Bilʿam|Bilʿām]], the diviner who had advised [[Midyan|Midyān]], dies with them. *Joshua* 13:21 gives the five names again in the same order.
 
@@ -27,3 +27,5 @@ Women of [[Midyan|Midyān]] had drawn [[Yisraʾel|Yisřāʾél]] towards the [[B
 ## Source
 
 7254 · רֶבַע
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Die Süße und die Bittere
 
-Am Anfang der Reise kommt [[Yisraʾel|Yisřāʾél]] durstig nach [[Marah|Māřāh]], „die Bittere“. Das Wasser dort ist ungenießbar. **YHWH** zeigt [[Mosheh|Moshèh]] ein Stück Holz, und dieser wirft es hinein, „*und die Wasser wurden süß*“ (*Exodus* 15:25). Das Verb gehört zur selben Familie wie Mithqāh.
+Am Anfang der Reise kommt [[Yisraʾel|YisřāʾÉl]] durstig nach [[Marah|Māřāh]], „die Bittere“. Das Wasser dort ist ungenießbar. **YHWH** zeigt [[Mosheh|Moshèh]] ein Stück Holz, und dieser wirft es hinein, „*und die Wasser wurden süß*“ (*Exodus* 15:25). Das Verb gehört zur selben Familie wie Mithqāh.
 
 Viel weiter auf dem Weg nennt die Liste der Lager diesen Namen: „*Sie brachen auf von* [[Teraḥ-etape-du-desert|Tāřaḥ]] *und lagerten in Mithqāh*“ (*Numeri* 33:28). ==Eine Station heißt die Bittere, eine andere die Süße.== Im nächsten Vers ist das Volk schon wieder aufgebrochen.
 
@@ -33,3 +33,5 @@ Die Station davor: [[Teraḥ-etape-du-desert|Tāřaḥ]]. Das bittere Wasser: [[
 ## Source
 
 4989 · מִתְקָה
+
+Nature : lieu

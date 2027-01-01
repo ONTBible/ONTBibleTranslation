@@ -53,7 +53,7 @@
 
 ## Formes
 
-ḥattāʾāh · ḥattāʾth
+ḥattāʾāh · ḥattāʾth · ḥattaʾim
 
 ## Source
 

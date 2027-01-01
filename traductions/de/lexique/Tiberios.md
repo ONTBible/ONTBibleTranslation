@@ -46,3 +46,5 @@ G2541 · Καῖσαρ
 G5086 · Τιβέριος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τιβέριος.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Binnūy, father of Nōʿadyāh
+# Binnūy, father of NōʿadYāh
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## The father of a witness
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and his people have been in [[Yerushalayim|Yəřūshālayim]] for three days. On the fourth, the silver and gold brought back from [[Bavel|Bāvèl]] are weighed, in the house of God. Four men watch over the weighing. One of them is [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], son of Binnūy, a man of the tribe of [[Lewi|Léwī]] (*Ezra* 8:33).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and his people have been in [[Yerushalayim|Yəřūshālayim]] for three days. On the fourth, the silver and gold brought back from [[Bavel|Bāvèl]] are weighed, in the house of God. Four men watch over the weighing. One of them is [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]], son of Binnūy, a man of the tribe of [[Lewi|Léwī]] (*Ezra* 8:33).
 
 Several men of [[Lewi|Léwī]] are called Binnūy at this time. The text does not say whether this one is among them.
 
 ## See also
 
-Son: [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]].
+Son: [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]].
 
 ## The same name
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · בִּנּוּי
 
 Several people bear this name; the number 1131 belongs to all of them.
+
+Nature : personne

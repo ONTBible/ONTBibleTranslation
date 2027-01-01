@@ -39,3 +39,5 @@ Auf ihren Münzen ist oft ein Schiff zu sehen. Daraus hat man geschlossen, dass 
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

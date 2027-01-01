@@ -17,7 +17,7 @@
 
 在百姓的誓约上盖印的 **kohănīm**（科哈˘尼¯姆）里，Pashḥūř（帕什户¯尔）是第四个（*尼希米记* 10:4 (10:3)）。盖了印，就等于签了名。
 
-第一次从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，有四家 **kohănīm**（科哈˘尼¯姆）回来。其中一家，“*Pashḥūř（帕什户¯尔）的子孙*”，有 1247 人（*尼希米记* 7:41）。文书上的这个人大概就代表这一家，不管他自己就叫这个名字，还是替这一家盖印。流放以前，有另一个 [[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（帕什户¯尔），也是 **kohén**（科亥恩），曾经叫人打了 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯），又把他关起来（*耶利米书* 20:2）。
+第一次从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，有四家 **kohănīm**（科哈˘尼¯姆）回来。其中一家，“*Pashḥūř（帕什户¯尔）的子孙*”，有 1247 人（*尼希米记* 7:41）。文书上的这个人大概就代表这一家，不管他自己就叫这个名字，还是替这一家盖印。流放以前，有另一个 [[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（帕什户¯尔），也是 **kohén**（科亥恩），曾经叫人打了 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯），又把他关起来（*耶利米书* 20:2）。
 
 ## 同名的人
 
@@ -25,8 +25,8 @@
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（帕什户¯尔），一个 kohănīm（科哈˘尼¯姆）家族的祖先]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř（帕什户¯尔），ʾImméř（以姆梅尔）的儿子]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（帕什户¯尔），Malkiyyāh（玛勒基伊雅¯°）的儿子，Tsidqiyyāhū（齐德季伊雅¯胡¯）所差的人]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），Gədalyāhū（葛达勒雅¯胡¯）的父亲]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（帕什户¯尔），MalkiYYāh（玛勒基伊雅¯°）的儿子，TsidqiYYāhū（齐德季伊雅¯胡¯）所差的人]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（帕什户¯尔），GədalYāhū（葛达勒雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · פַּשְׁחוּר
 
 叫这个名字的不止一个人；编号 6583 是他们共用的。
+
+Nature : personne · peuple

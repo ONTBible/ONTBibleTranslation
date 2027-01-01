@@ -49,3 +49,5 @@ Une autre personne le porte.
 — · חֶצְרוֹן
 
 Plusieurs personnes portent ce nom ; le numéro 2696 est le leur à toutes.
+
+Nature : personne

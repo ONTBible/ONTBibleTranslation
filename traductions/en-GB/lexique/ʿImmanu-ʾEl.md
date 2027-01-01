@@ -15,7 +15,7 @@
 
 ## A child announced during a war
 
-Two kings are marching on [[Yerushalayim|Yəřūshālayim]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*Isaiah* 7:1). The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] is afraid, and all his people tremble with him “*like the trees of the forest before the wind*” (*Isaiah* 7:2). [[Yeshaʿyahu|Yəshaʿyāhū]] offers him a sign. [[ʾAḥaz|ʾĀḥāz]] refuses to ask for one.
+Two kings are marching on [[Yerushalayim|Yəřūshālayim]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]] (*Isaiah* 7:1). The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] is afraid, and all his people tremble with him “*like the trees of the forest before the wind*” (*Isaiah* 7:2). [[Yeshaʿyahu|YəshaʿYāhū]] offers him a sign. [[ʾAḥaz|ʾĀḥāz]] refuses to ask for one.
 
 The sign comes all the same: “*Look, the young woman is pregnant, she gives birth to a son, and she calls him ʿImmānū-ʾÉl*” (*Isaiah* 7:14). Before this boy knows how to reject the **řaʿ** and choose the **tōv**, the land of the two kings who frighten [[ʾAḥaz|ʾĀḥāz]] will be abandoned (*Isaiah* 7:16).
 
@@ -25,7 +25,7 @@ The name comes back in the next chapter. The army of [[ʾAssur|ʾAshshūř]] ove
 
 ## Who is he?
 
-The text names neither his father nor his mother, and it does not tell of his birth. Some have thought of a son of [[Yeshaʿyahu|Yəshaʿyāhū]], whose other children also have names that are messages, like [[Sheʾar-Yashuv|Shəʾāř Yāshūv]] and [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]]. Some have thought of a son of the **mèlèkh**. Nothing settles it.
+The text names neither his father nor his mother, and it does not tell of his birth. Some have thought of a son of [[Yeshaʿyahu|YəshaʿYāhū]], whose other children also have names that are messages, like [[Sheʾar-Yashuv|Shəʾāř Yāshūv]] and [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]]. Some have thought of a son of the **mèlèkh**. Nothing settles it.
 
 The Hebrew says *ʿalmāh*, a young woman. The Greek translation put *parthenos*, a virgin. That is the one *Matthew* quotes when he tells of the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and he explains the name to his readers: “*with us God*” (*Matthew* 1:23).
 
@@ -39,7 +39,7 @@ Greek keeps the sound, not the meaning. So *Matthew* translates at once: (*meth'
 
 ## See also
 
-The one who announces him: [[Yeshaʿyahu|Yəshaʿyāhū]].
+The one who announces him: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 The one who receives the sign: [[ʾAḥaz|ʾĀḥāz]].
 
@@ -55,3 +55,5 @@ The one who receives the sign: [[ʾAḥaz|ʾĀḥāz]].
 
 6005 · עִמָּנוּ אֵל
 G1694 · Ἐμμανουήλ
+
+Nature : personne

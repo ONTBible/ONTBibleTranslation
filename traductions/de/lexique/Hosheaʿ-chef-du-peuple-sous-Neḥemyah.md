@@ -1,4 +1,4 @@
-# Hōshéaʿ, Oberhaupt des Volkes unter Nəḥèmyāh
+# Hōshéaʿ, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -15,9 +15,9 @@
 
 ## Ein Name, den große Männer trugen
 
-Hōshéaʿ ist der dreißigste der Oberhäupter des Volkes, die die Verpflichtung besiegeln, vor [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemia* 10:24 (10:23)). Mehr weiß man von ihm nicht.
+Hōshéaʿ ist der dreißigste der Oberhäupter des Volkes, die die Verpflichtung besiegeln, vor [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Nehemia* 10:24 (10:23)). Mehr weiß man von ihm nicht.
 
-Sein Name aber hat eine Geschichte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nun|Nūn]], hieß zuerst Hōshéaʿ (*Numeri* 13:16). [[Hosheaʿ|Ein nāvīʾ]] hat ihn getragen, der des Buches *Hosea*. Und [[Hosheaʿ-fils-d-ʾElah|der letzte mèlèkh]] von [[Yisraʾel|Yisřāʾél]], in [[Shomron|Shoməřōn]], ebenfalls (*2. Könige* 17:1).
+Sein Name aber hat eine Geschichte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nun|Nūn]], hieß zuerst Hōshéaʿ (*Numeri* 13:16). [[Hosheaʿ|Ein nāvīʾ]] hat ihn getragen, der des Buches *Hosea*. Und [[Hosheaʿ-fils-d-ʾElah|der letzte mèlèkh]] von [[Yisraʾel|YisřāʾÉl]], in [[Shomron|Shoməřōn]], ebenfalls (*2. Könige* 17:1).
 
 ## Derselbe Name
 
@@ -25,7 +25,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, Sohn von ʾÉlāh]]
 - [[Hosheaʿ|Hōshéaʿ, Sohn von Bəʾéřī]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, Sohn von ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, Sohn von ʿĂzazYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · הוֹשֵׁעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1954 gehört ihnen allen.
+
+Nature : personne

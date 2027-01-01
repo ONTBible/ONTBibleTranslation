@@ -1,4 +1,4 @@
-# Baʿăséyāh（巴亚˘塞雅¯°）
+# BaʿăséYāh（巴亚˘塞雅¯°）
 
 ## 读音
 
@@ -10,17 +10,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Baʿăséyāh* / בַּעֲשֵׂיָה）（巴亚˘塞雅¯°）。这个名字以 Yāh 结尾，Yāh 是 **YHWH** 的简短形式。开头部分可能来自动词 *ʿāsāh*（亚¯萨¯°），“做”。意思仍然不确定。
+（*BaʿăséYāh* / בַּעֲשֵׂיָה）（巴亚˘塞雅¯°）。这个名字以 Yāh 结尾，Yāh 是 **YHWH** 的简短形式。开头部分可能来自动词 *ʿāsāh*（亚¯萨¯°），“做”。意思仍然不确定。
 
 ## 只写过一次的名字
 
-圣经里没有别人叫 Baʿăséyāh（巴亚˘塞雅¯°）。这个名字见于歌手 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的家谱，在父亲 [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]]（玛勒基伊雅¯°）和儿子 [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]（米¯桦¯埃勒）之间（*历代志上* 6:25 (6:40)）。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）比他晚四代。Baʿăséyāh（巴亚˘塞雅¯°）做什么，住在哪里，书里都没有说。
+圣经里没有别人叫 BaʿăséYāh（巴亚˘塞雅¯°）。这个名字见于歌手 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的家谱，在父亲 [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]]（玛勒基伊雅¯°）和儿子 [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]]（米¯桦¯埃勒）之间（*历代志上* 6:25 (6:40)）。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）比他晚四代。BaʿăséYāh（巴亚˘塞雅¯°）做什么，住在哪里，书里都没有说。
 
 ## 另见
 
-家人：父亲 [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]]（玛勒基伊雅¯°）。
+家人：父亲 [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]]（玛勒基伊雅¯°）。
 
-儿子：[[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]（米¯桦¯埃勒）。
+儿子：[[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]]（米¯桦¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 1202 · בַּעֲשֵׂיָה
+
+Nature : personne

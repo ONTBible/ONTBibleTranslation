@@ -42,7 +42,7 @@ Sforno, in the sixteenth century, answers: the purpose of the whole is “**tōv
 
 ## Elsewhere in the Bible
 
-These two words are not kept for this verse alone. The two envoys who come back from [[Kenaʿan|Kənaʿan]] say of the land that it is “*tōv məʾod məʾod*”, with the last word doubled (Numbers 14:7). And [[Yirmeyahu|Yiřməyāhū]] sees in a basket figs that are *tōvōth məʾod* (Jeremiah 24:2-3).
+These two words are not kept for this verse alone. The two envoys who come back from [[Kenaʿan|Kənaʿan]] say of the land that it is “*tōv məʾod məʾod*”, with the last word doubled (Numbers 14:7). And [[Yirmeyahu|YiřməYāhū]] sees in a basket figs that are *tōvōth məʾod* (Jeremiah 24:2-3).
 
 ==But only once is it said of everything.== And in the next chapter comes the contrast, with the first *loʾ tōv*: “*it is not **tōv** that the **ʾĀdām** should be alone*” (Genesis 2:18).
 

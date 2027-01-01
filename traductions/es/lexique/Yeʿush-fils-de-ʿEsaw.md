@@ -21,7 +21,7 @@ Luego la familia se va. [[ʿEsaw|ʿÉsāw]] y su hermano [[Yaʿaqov-fils-de-Yits
 
 ## Jefe, sin esperar a sus hijos
 
-Entre los hijos de sus medios hermanos [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] y [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] es donde recae el título de *ʾallūf*, jefe de clan. En el caso de los hijos de [[ʾOholivamah|ʾOhŏlīvāmāh]], son ellos mismos quienes lo llevan: «*el ʾallūf Yəʿūsh, el ʾallūf [[Yaʿlam|Yaʿlām]], el ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*» (*Génesis* 36:18).
+Entre los hijos de sus medios hermanos [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] y [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] es donde recae el título de *ʾallūf*, jefe de clan. En el caso de los hijos de [[ʾOholivamah|ʾOhŏlīvāmāh]], son ellos mismos quienes lo llevan: «*el ʾallūf Yəʿūsh, el ʾallūf [[Yaʿlam|Yaʿlām]], el ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*» (*Génesis* 36:18).
 
 ## Un nombre escrito de dos maneras
 
@@ -31,7 +31,7 @@ Dos veces, el texto hebreo escribe este nombre con las letras de [[Yeʿush-fils-
 
 Sus padres: [[ʿEsaw|ʿÉsāw]], su padre, y [[ʾOholivamah|ʾOhŏlīvāmāh]], su madre.
 
-Sus hermanos: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yaʿlam|Yaʿlām]] y [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
+Sus hermanos: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yaʿlam|Yaʿlām]] y [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 
 ## El mismo nombre
 
@@ -53,3 +53,5 @@ Otras cuatro personas lo llevan.
 — · יְעוּשׁ
 
 Varias personas llevan este nombre; el número 3266 es el de todas ellas.
+
+Nature : personne

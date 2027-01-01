@@ -1,4 +1,4 @@
-# Bənāyāhū, Aufseher unter Ḥizqiyyāhū
+# BənāYāhū, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -10,20 +10,20 @@
 
 ## Der **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) bedeutet „Yāhū hat gebaut“. Yāhū ist eine Kurzform von **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) bedeutet „Yāhū hat gebaut“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Der letzte der zehn
 
-Bənāyāhū schließt die Liste der Aufseher des Tempels. Gleich nach seinem Namen erklärt der Vers ihr Amt: Sie sind [[Konanyahu|Kōnanyāhū]] und [[Shimʿi-frere-de-Konanyahu|Shimʿī]] unterstellt, auf Befehl des **mèlèkh** (*2. Chronik* 31:13). Der bekannteste [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] befehligte die Leibwache von [[Dawid|Dāwid]]. Dieser hier bewacht Vorräte.
+BənāYāhū schließt die Liste der Aufseher des Tempels. Gleich nach seinem Namen erklärt der Vers ihr Amt: Sie sind [[Konanyahu|KōnanYāhū]] und [[Shimʿi-frere-de-Konanyahu|Shimʿī]] unterstellt, auf Befehl des **mèlèkh** (*2. Chronik* 31:13). Der bekannteste [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] befehligte die Leibwache von [[Dawid|Dāwid]]. Dieser hier bewacht Vorräte.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, Sohn von Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, Musiker vor der Lade]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, Vater von Pəlatyāhū]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, Vater des Ratgebers Yəhōyādāʿ]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, Sohn von Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, Musiker vor der Lade]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, Vater von PəlatYāhū]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, Vater des Ratgebers Yəhōyādāʿ]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Vier weitere Personen tragen ihn.
 — · בְּנָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1141 gehört ihnen allen.
+
+Nature : personne

@@ -35,3 +35,5 @@
 ## Source
 
 286 · אֲחִילוּד
+
+Nature : personne

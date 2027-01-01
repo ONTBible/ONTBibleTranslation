@@ -15,7 +15,7 @@
 
 El arca, el cofre de **YHWH**, vuelve de la tierra de los [[Pelishtim|Pəlishtīm]], que la habían tomado en combate. En [[Bet-Shemesh|Béth Shèmèsh]] muere gente por haberla mirado, y la ciudad ya no la quiere. Los hombres de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] vienen a buscarla. La dejan en la casa de ʾĂvīnādāv, en la colina. Su hijo [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] es puesto aparte para guardarla (*1 Samuel* 7:1).
 
-Pasan veinte años, y todo [[Yisraʾel|Yisřāʾél]] suspira por **YHWH** (*1 Samuel* 7:2).
+Pasan veinte años, y todo [[Yisraʾel|YisřāʾÉl]] suspira por **YHWH** (*1 Samuel* 7:2).
 
 ## La partida
 
@@ -46,3 +46,5 @@ Otras tres personas lo llevan.
 — · אֲבִינָדָב
 
 Varias personas llevan este nombre; el número 41 es el de todas ellas.
+
+Nature : personne

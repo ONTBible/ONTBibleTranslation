@@ -1,4 +1,4 @@
-# Yōyāřīv, Sohn von Zəkhařyāh
+# Yōyāřīv, Sohn von ZəkhařYāh
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Zwei Yōyāřīv, zwei Stämme
 
-Dieser Yōyāřīv ist aus dem Stamm [[Yehudah|Yəhūdāh]]. Sein Nachkomme [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] ist eines der Oberhäupter, die in [[Yerushalayim|Yəřūshālayim]] leben (*Nehemia* 11:5). Fünf Verse weiter kommt derselbe Name bei den **kohănīm** wieder, denen, die im Heiligtum dienen (*Nehemia* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Jener]] steht an der Spitze einer bekannten Familie. Von diesem hier kennt man nur den Namen seines Vaters und den seines Sohnes.
+Dieser Yōyāřīv ist aus dem Stamm [[Yehudah|Yəhūdāh]]. Sein Nachkomme [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]] ist eines der Oberhäupter, die in [[Yerushalayim|Yəřūshālayim]] leben (*Nehemia* 11:5). Fünf Verse weiter kommt derselbe Name bei den **kohănīm** wieder, denen, die im Heiligtum dienen (*Nehemia* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Jener]] steht an der Spitze einer bekannten Familie. Von diesem hier kennt man nur den Namen seines Vaters und den seines Sohnes.
 
 ## Siehe auch
 
-Das Haus: [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]], der Vater.
+Das Haus: [[Zekharyah-fils-du-Shiloni|ZəkhařYāh]], der Vater.
 
-Der Sohn: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh]].
+Der Sohn: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh]].
 
 ## Derselbe Name
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · יוֹיָרִיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3114 gehört ihnen allen.
+
+Nature : personne

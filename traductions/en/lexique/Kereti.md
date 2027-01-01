@@ -16,11 +16,11 @@
 
 They live in the south, near the [[Pelishtim|Pəlishtīm]]. One day, raiders from [[ʿAmaleq|ʿĂmāléq]] lay waste to “*the south of the Kəřéthī*” (*1 Samuel* 30:14).
 
-[[Tsefanyah|Tsəfanyāh]] names them along with the coast: “*Woe to those who live by the sea, nation of the Kəřéthīm!*” (*Zephaniah* 2:5). [[Yeḥezqeʾl|Yəḥèzqéʾl]] plays on their name: *hikhřattī ʾèth Kəřéthīm*, “I will cut off the Kəřéthīm” (*Ezekiel* 25:16). You hear the same letters twice.
+[[Tsefanyah|TsəfanYāh]] names them along with the coast: “*Woe to those who live by the sea, nation of the Kəřéthīm!*” (*Zephaniah* 2:5). [[Yeḥezqeʾl|YəḥèzqÉʾl]] plays on their name: *hikhřattī ʾèth Kəřéthīm*, “I will cut off the Kəřéthīm” (*Ezekiel* 25:16). You hear the same letters twice.
 
 ## Dāwid's guard
 
-And yet ==they are the ones who guard the king==. With the [[Peleti|Pəléthī]], they make up his personal troop, under the command of [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] (*2 Samuel* 8:18; *1 Chronicles* 18:17).
+And yet ==they are the ones who guard the king==. With the [[Peleti|Pəléthī]], they make up his personal troop, under the command of [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] (*2 Samuel* 8:18; *1 Chronicles* 18:17).
 
 [[Dawid|Dāwid]] had lived among the [[Pelishtim|Pəlishtīm]] when he was on the run. He may have come to know them there. When his son [[ʾAvshalom|ʾAvshālōm]] drives him out of [[Yerushalayim|Yəřūshālayim]], they leave with him (*2 Samuel* 15:18). And on the day [[Shelomoh|Shəlomoh]] becomes king, they are among those who seat him on the king's mule and lead him (*1 Kings* 1:38).
 
@@ -34,3 +34,5 @@ And yet ==they are the ones who guard the king==. With the [[Peleti|Pəléthī]]
 ## Source
 
 3774 · כְּרֵתִי
+
+Nature : peuple

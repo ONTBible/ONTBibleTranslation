@@ -1,4 +1,4 @@
-# Kənaʿănāh, padre de Tsidqiyyāhū
+# Kənaʿănāh, padre de TsidqiYYāhū
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Unos cuernos de hierro
 
-A Kənaʿănāh solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. Este forma parte de los cuatrocientos **nəvīʾīm** reunidos ante [[ʾAḥʾav|ʾAḥʾāv]], a la puerta de [[Shomron|Shoməřōn]]. Se ha fabricado unos cuernos de hierro. Promete al **mèlèkh** que golpeará a [[ʾAram|ʾĂřām]] con ellos, como un toro, hasta acabar con él (*1 Reyes* 22:11).
+A Kənaʿănāh solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]]. Este forma parte de los cuatrocientos **nəvīʾīm** reunidos ante [[ʾAḥʾav|ʾAḥʾāv]], a la puerta de [[Shomron|Shoməřōn]]. Se ha fabricado unos cuernos de hierro. Promete al **mèlèkh** que golpeará a [[ʾAram|ʾĂřām]] con ellos, como un toro, hasta acabar con él (*1 Reyes* 22:11).
 
 ## Una bofetada
 
@@ -24,7 +24,7 @@ El hijo de Kənaʿănāh se acerca entonces y lo golpea en la mejilla. Le pregun
 
 ## Ver también
 
-Su hijo: [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+Su hijo: [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]].
 
 ## El mismo nombre
 
@@ -44,3 +44,5 @@ Otra persona lo lleva.
 — · כְּנַעֲנָה
 
 Varias personas llevan este nombre; el número 3668 es el de todas ellas.
+
+Nature : personne

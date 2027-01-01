@@ -14,7 +14,7 @@
 
 Zīzāʾ est le dernier des treize chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il est aussi celui que le texte présente avec le plus de soin : on lit derrière son nom ceux de cinq ancêtres (*1 Chroniques* 4:37).
 
-Au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], ces treize hommes mènent leurs clans vers l'entrée de [[Gedor-ville-de-Yehudah|Gədoř]]. Ils y trouvent une herbe grasse, battent les habitants et restent sur place (*1 Chroniques* 4:39-41).
+Au temps du **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], ces treize hommes mènent leurs clans vers l'entrée de [[Gedor-ville-de-Yehudah|Gədoř]]. Ils y trouvent une herbe grasse, battent les habitants et restent sur place (*1 Chroniques* 4:39-41).
 
 ## Voir aussi
 
@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · זִיזָא
 
 Plusieurs personnes portent ce nom ; le numéro 2124 est le leur à toutes.
+
+Nature : personne

@@ -1,6 +1,6 @@
 # 2.6 Les noms des livres bibliques
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 4. Empreinte de la section : `59b82d49be42e901`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.6 Les noms des livres bibliques », partie 4. Empreinte de la section : `6c27ac1729ef36df`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Répertoire des noms — Igerot (Lettres) :**
 | Nom français | Translittération ONT | Hébreu | Notes |

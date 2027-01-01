@@ -14,10 +14,10 @@
 La aldea solo nos es nombrada en griego, *Bēthania* (Βηθανία), que el español llama Betania. *Béth* (בֵּית) es ==la casa de== — la forma que toma *bayith* delante de otra palabra. El resto es ==incierto==. Hay tres lecturas posibles:
 
 - *ʿanyah* — ==la casa del doblegado==, de la familia de **ʿānī**, aquel a quien la vida ha hecho ceder;
-- *Ḥănanyāh* — ==la casa de Ḥănanyāh==, un nombre de persona;
-- o un eco de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], un pueblo de [[Binyāmin]] que *Nehemías* 11:32 nombra por esos parajes.
+- *ḤănanYāh* — ==la casa de ḤănanYāh==, un nombre de persona;
+- o un eco de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]], un pueblo de [[Binyāmin]] que *Nehemías* 11:32 nombra por esos parajes.
 
-El griego no puede decidir: ==no escribe ni la ʿayin ni la alef, y a menudo tampoco la ḥéth== — Ḥănanyāh se convierte allí en *Ananias*. Las tres lecturas darían la misma palabra. La ONT escribe *ʿAnyāh*, según la primera; es una elección, no una letra que un texto hebreo hubiera conservado.
+El griego no puede decidir: ==no escribe ni la ʿayin ni la alef, y a menudo tampoco la ḥéth== — ḤănanYāh se convierte allí en *Ananias*. Las tres lecturas darían la misma palabra. La ONT escribe *ʿAnyāh*, según la primera; es una elección, no una letra que un texto hebreo hubiera conservado.
 
 ## Lo que el corpus hace con él
 
@@ -60,3 +60,5 @@ Béth-ʿAnyāh
 G963 · Βηθανία
 
 La aldea solo nos llega por el griego de las Bəsōřōth, Βηθανία. Ningún libro hebreo la nombra, y ==no se puede dar ninguna forma hebrea sin elegir== entre las lecturas de arriba.
+
+Nature : lieu

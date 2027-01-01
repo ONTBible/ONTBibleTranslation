@@ -19,13 +19,13 @@ Zikhřī（济赫哩¯）是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶
 
 家人：父亲 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）。
 
-兄弟：[[Shamsheray|Shamshəřay]]（沙姆舍喇伊）、[[Sheḥaryah|Shəḥařyāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（亚˘撒勒雅¯°）、[[Yaʿareshyah|Yaʿăřèshyāh]]（雅亚˘咧什雅¯°）和 [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（埃利伊雅¯°）。
+兄弟：[[Shamsheray|Shamshəřay]]（沙姆舍喇伊）、[[Sheḥaryah|ShəḥařYāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（亚˘撒勒雅¯°）、[[Yaʿareshyah|YaʿăřèshYāh]]（雅亚˘咧什雅¯°）和 [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（埃利伊雅¯°）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（济赫哩¯），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（济赫哩¯），Shimʿī（席姆依¯）的儿子]]
@@ -34,8 +34,8 @@ Zikhřī（济赫哩¯）是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶
 - [[Zikhri-fils-de-Yoram|Zikhřī（济赫哩¯），Yořām（约喇¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@ Zikhřī（济赫哩¯）是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

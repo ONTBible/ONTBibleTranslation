@@ -26,3 +26,5 @@ Après les serviteurs du temple, la liste du retour compte « *les fils des ser
 ## Source
 
 6514 · פְּרוּדָא
+
+Nature : personne

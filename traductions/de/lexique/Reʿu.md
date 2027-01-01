@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Řəʿū* / רְעוּ). Man hört darin *řéaʿ* (רֵעַ), ==den Gefährten==, den, der nebenher geht. Es wäre vielleicht die Hälfte eines längeren Namens, Řəʿūʾél, „Gefährte von **ʾÉl**“.
+(*Řəʿū* / רְעוּ). Man hört darin *řéaʿ* (רֵעַ), ==den Gefährten==, den, der nebenher geht. Es wäre vielleicht die Hälfte eines längeren Namens, ŘəʿūʾÉl, „Gefährte von **ʾÉl**“.
 
 Das ist nur eine Möglichkeit. Andere haben an den Namen eines Gottes gedacht oder an ein aramäisches Volk, die [[Ruʾua|Ruʾua]], die am Euphrat und am Tigris lebten. ==Der Text erklärt es nicht.==
 
@@ -54,3 +54,5 @@ Seine Linie: [[Pèlèg]], sein Vater, [[Serug|Səřūg]], sein Sohn, dann [[Na�
 
 7466 · רְעוּ
 G4466 · Ῥαγαύ
+
+Nature : personne

@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · אוּלָם
 
 Plusieurs personnes portent ce nom ; le numéro 198 est le leur à toutes.
+
+Nature : personne

@@ -40,7 +40,7 @@ In the time of [[Dawid|Dāwid]], they are arranged in groups to serve in turn. T
 
 The leader of this branch, under [[Dawid|Dāwid]], is [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]], son of [[ʾEvyatar|ʾÈvyāthāř]]. When [[Shelomoh|Shəlomoh]] becomes **mèlèkh**, he drives out [[ʾEvyatar|ʾÈvyāthāř]], who had supported another claimant (*1 Kings* 2:27). The other branch then keeps the first place.
 
-The family does not disappear. Centuries later, when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] brings a group back from [[Bavel|Bāvèl]], a certain [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]] makes the journey with him. He is listed among “*the sons of ʾĪthāmāř*” (*Ezra* 8:2).
+The family does not disappear. Centuries later, when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] brings a group back from [[Bavel|Bāvèl]], a certain [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]] makes the journey with him. He is listed among “*the sons of ʾĪthāmāř*” (*Ezra* 8:2).
 
 ## See also
 
@@ -57,3 +57,5 @@ Brothers: [[Nadav|Nādāv]], [[ʾAvihuʾ|ʾĂvīhūʾ]] and [[ʾElʿazar-fils-de
 ## Source
 
 385 · אִיתָמָר
+
+Nature : personne

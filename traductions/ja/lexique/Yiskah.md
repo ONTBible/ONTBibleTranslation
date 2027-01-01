@@ -32,3 +32,5 @@ Yiskāh（イィㇲカー）は==[[Sarai|Sāřay]]（サーラィ）のことだ
 ## Source
 
 3252 · יִסְכָּה
+
+Nature : personne

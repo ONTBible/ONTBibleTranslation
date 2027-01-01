@@ -16,7 +16,7 @@
 
 ## Das gestohlene Kind
 
-[[ʿAtalyah|ʿĂthalyāhū]] erfährt vom Tod ihres Sohnes, des **mèlèkh** von [[Yehudah|Yəhūdāh]]. Sie lässt die ganze königliche Familie töten und ergreift die Macht.
+[[ʿAtalyah|ʿĂthalYāhū]] erfährt vom Tod ihres Sohnes, des **mèlèkh** von [[Yehudah|Yəhūdāh]]. Sie lässt die ganze königliche Familie töten und ergreift die Macht.
 
 Yəhōshèvaʿ ist die Schwester des toten **mèlèkh**. Mitten im Gemetzel nimmt sie einen kleinen Jungen, [[Yoʾash|Yōʾāsh]], und versteckt ihn mit seiner Amme in der Kammer der Betten (*2. Könige* 11:2). ==Das Kind bleibt sechs Jahre im Haus von **YHWH** versteckt.==
 
@@ -24,9 +24,9 @@ Yəhōshèvaʿ ist die Schwester des toten **mèlèkh**. Mitten im Gemetzel nimm
 
 ## Siehe auch
 
-Die Eltern: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], der Vater, und [[ʿAtalyah|ʿĂthalyāhū]], die Mutter.
+Die Eltern: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], der Vater, und [[ʿAtalyah|ʿĂthalYāhū]], die Mutter.
 
-Der Bruder: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāhū]].
+Der Bruder: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāhū]].
 
 Der **ʾīsh**: [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 
@@ -38,3 +38,5 @@ Der **ʾīsh**: [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]].
 ## Source
 
 3089 · יְהוֹשֶׁבַע
+
+Nature : personne

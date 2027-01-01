@@ -11,7 +11,7 @@
 
 *Sunetos* se dice de una persona que comprende. El verbo (*sunetizō* / συνετίζω) es hacer a alguien capaz de comprender. Los ejemplos que da el diccionario vienen todos de la Biblia griega. «*Hazme comprender*», pide el salmo (*Salmos* 119:34). El hebreo tiene ahí un verbo de la familia de **bīnāh**, el discernimiento.
 
-Cerca del Jardín, [[Mikhaʾel|Mīkhāʾél]] le anuncia a [[Shet|Shéth]] lo que vendrá en los últimos tiempos. Un pueblo **qādōsh** se levantará, y se le quitará su **lév** malo. «*Se les dará un* **lév** sunetizomenē *para el bien*» (*Apocalipsis de Moisés*, capítulo 13). Es, pues, ==un **lév** al que se le enseña a comprender== lo que está bien.
+Cerca del Jardín, [[Mikhaʾel|MīkhāʾÉl]] le anuncia a [[Shet|Shéth]] lo que vendrá en los últimos tiempos. Un pueblo **qādōsh** se levantará, y se le quitará su **lév** malo. «*Se les dará un* **lév** sunetizomenē *para el bien*» (*Apocalipsis de Moisés*, capítulo 13). Es, pues, ==un **lév** al que se le enseña a comprender== lo que está bien.
 
 ## Cómo lo sabemos
 

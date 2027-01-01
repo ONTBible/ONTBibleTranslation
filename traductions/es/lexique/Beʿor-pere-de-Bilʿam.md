@@ -14,7 +14,7 @@
 
 ## Lejos, cerca del río
 
-Bəʿōř es el padre de [[Bilʿam|Bilʿām]], el hombre al que [[Balaq|Bālāq]] hace venir para maldecir a [[Yisraʾel|Yisřāʾél]]. La familia vive en [[Petor|Pəthōř]], a orillas del gran río, en [[ʾAram-Naharayim|ʾĂřam Nahăřayim]] (*Números* 22:5; *Deuteronomio* 23:5 (23:4)). Es un largo viaje hasta [[Moʾav|Mōʾāv]].
+Bəʿōř es el padre de [[Bilʿam|Bilʿām]], el hombre al que [[Balaq|Bālāq]] hace venir para maldecir a [[Yisraʾel|YisřāʾÉl]]. La familia vive en [[Petor|Pəthōř]], a orillas del gran río, en [[ʾAram-Naharayim|ʾĂřam Nahăřayim]] (*Números* 22:5; *Deuteronomio* 23:5 (23:4)). Es un largo viaje hasta [[Moʾav|Mōʾāv]].
 
 El padre nunca actúa en el relato. No se sabe si tenía el mismo oficio que su hijo.
 
@@ -57,3 +57,5 @@ Otra persona lo lleva.
 G1007 · Βοσόρ
 
 Varias personas llevan este nombre; el número 1160 es el de todas ellas.
+
+Nature : personne

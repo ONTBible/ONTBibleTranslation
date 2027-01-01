@@ -1,4 +1,4 @@
-# Ḥăsadyāh
+# ḤăsadYāh
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Ḥăsadyāh* / חֲסַדְיָה). Der Name bedeutet „Yāh ist gütig und treu“. Man hört darin das Wort **ḥèsèd**, die Güte, die Wort hält. *Yāh* ist eine Kurzform von **YHWH**.
+(*ḤăsadYāh* / חֲסַדְיָה). Der Name bedeutet „Yāh ist gütig und treu“. Man hört darin das Wort **ḥèsèd**, die Güte, die Wort hält. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Zwei Brüder, dasselbe Wort
 
-Ḥăsadyāh ist ein Sohn von [[Zerubbavel|Zəřubbāvèl]], dem Anführer, der Gefangene aus [[Bavel|Bāvèl]] zurückgebracht hat. Er ist der vierte der fünf Söhne, die zusammen genannt werden (*1. Chronik* 3:20). Der fünfte, gleich nach ihm, heißt [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. Der Vater hat das Wort **ḥèsèd** also in den Namen von zwei Jungen gelegt. Niemand sonst in der Bibel heißt Ḥăsadyāh.
+ḤăsadYāh ist ein Sohn von [[Zerubbavel|Zəřubbāvèl]], dem Anführer, der Gefangene aus [[Bavel|Bāvèl]] zurückgebracht hat. Er ist der vierte der fünf Söhne, die zusammen genannt werden (*1. Chronik* 3:20). Der fünfte, gleich nach ihm, heißt [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. Der Vater hat das Wort **ḥèsèd** also in den Namen von zwei Jungen gelegt. Niemand sonst in der Bibel heißt ḤăsadYāh.
 
 ## Siehe auch
 
 Das Haus: [[Zerubbavel|Zəřubbāvèl]], der Vater.
 
-Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] und [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] und [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils
 ## Source
 
 2619 · חֲסַדְיָה
+
+Nature : personne

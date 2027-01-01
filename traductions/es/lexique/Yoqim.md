@@ -29,3 +29,5 @@ Sus hermanos: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoʾash-fi
 ## Source
 
 3137 · יוֹקִים
+
+Nature : personne

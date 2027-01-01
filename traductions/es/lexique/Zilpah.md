@@ -28,7 +28,7 @@ Cuando la familia parte hacia [[Mitsrayim|Mitsřayim]], se cuentan dieciséis pe
 
 ## Ver también
 
-Su **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+Su **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Sus hijos: [[Gad-fils-de-Yaʿaqov|Gād]] y [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
@@ -41,3 +41,5 @@ Sus hijos: [[Gad-fils-de-Yaʿaqov|Gād]] y [[ʾAsher-fils-de-Yisraʾel|ʾĀshé�
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

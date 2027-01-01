@@ -31,3 +31,5 @@ Die ältesten Abschriften von *Johannes* enthalten diese Erzählung nicht. Sie s
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

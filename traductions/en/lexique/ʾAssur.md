@@ -30,7 +30,7 @@ The second time, in verse 22, ʾAshshūř is ==a son of [[Shem-fils-de-Noaḥ|Sh
 
 ## What it will become
 
-*Genesis* says no more about it. The rest will come much later, and it will be hard. In *2 Kings* 17:6, the **mèlèkh** of ʾAshshūř takes [[Shomron|Shoməřōn]] and ==carries [[Yisraʾel|Yisřāʾél]] away, far from its land==.
+*Genesis* says no more about it. The rest will come much later, and it will be hard. In *2 Kings* 17:6, the **mèlèkh** of ʾAshshūř takes [[Shomron|Shoməřōn]] and ==carries [[Yisraʾel|YisřāʾÉl]] away, far from its land==.
 
 Yet *Isaiah* 10:5 gives it a strange name: “*ʾAshshūř, rod of my anger*” (*shévèt ʾappī* / שֵׁבֶט אַפִּי). The empire believes it is marching for itself. In the mouth of **YHWH**, it is only a rod in a hand.
 
@@ -54,3 +54,5 @@ The cities: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kè
 ## Source
 
 804 · אַשּׁוּר
+
+Nature : personne · peuple · lieu

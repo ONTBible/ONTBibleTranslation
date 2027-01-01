@@ -32,3 +32,5 @@ One other person bears it.
 — · מׇרְדֳּכַי
 
 Several people bear this name; the number 4782 belongs to all of them.
+
+Nature : personne

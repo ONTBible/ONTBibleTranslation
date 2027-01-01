@@ -38,3 +38,5 @@
 ## Source
 
 4778 · מֶרֶד
+
+Nature : personne

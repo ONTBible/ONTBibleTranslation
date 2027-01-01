@@ -15,7 +15,7 @@
 
 The byname of Ḥéfèř, “*the [[Mekherati|Məkhéřāthī]]*”, must have told people at once where he came from (*1 Chronicles* 11:36). Today, it no longer tells us anything: no place of this name is known.
 
-This much remains: this man put his strength at the service of [[Dawid|Dāwid]]. In the list of the fighters, he is placed right before [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. The similar list in *2 Samuel* 23 does not have his name.
+This much remains: this man put his strength at the service of [[Dawid|Dāwid]]. In the list of the fighters, he is placed right before [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]]. The similar list in *2 Samuel* 23 does not have his name.
 
 ## The same name
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · חֵפֶר
 
 Several people bear this name; the number 2660 belongs to all of them.
+
+Nature : personne

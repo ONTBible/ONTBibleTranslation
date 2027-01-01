@@ -46,3 +46,5 @@
 ## Source
 
 1630 · גְּרִזִים
+
+Nature : lieu

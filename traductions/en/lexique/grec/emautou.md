@@ -20,7 +20,7 @@ Sixteen of the thirty-seven uses are in [[Yoḥanan-fils-de-Zavdai|Yōḥānān]
 
 ### Seven thousand men kept
 
-The letter to the Romans reports the answer of **ʾĔlohīm** to [[ʾEliyyahu|ʾÉliyyāhū]]: “*I have left for* emautō *seven thousand men*” (*Romans* 11:4). The Hebrew said that he would leave them “*in* [[Yisraʾel|Yisřāʾél]]” (*1 Kings* 19:18). The Greek of the letter adds: for myself.
+The letter to the Romans reports the answer of **ʾĔlohīm** to [[ʾEliyyahu|ʾÉliYYāhū]]: “*I have left for* emautō *seven thousand men*” (*Romans* 11:4). The Hebrew said that he would leave them “*in* [[Yisraʾel|YisřāʾÉl]]” (*1 Kings* 19:18). The Greek of the letter adds: for myself.
 
 ## How we know this
 

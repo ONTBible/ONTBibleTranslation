@@ -1,4 +1,4 @@
-# Shəmařyāh（シェ˘マㇽヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子
+# ShəmařYāh（シェ˘マㇽヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -11,24 +11,24 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmařyāh* / שְׁמַרְיָה)（シェ˘マㇽヤー）は「Yāhは守った」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ShəmařYāh* / שְׁמַרְיָה)（シェ˘マㇽヤー）は「Yāhは守った」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 砦の町々の王子たち
 
-Shəmařyāh（シェ˘マㇽヤー）は、[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）と**mèlèkh**（メレ゚ッㇸ）の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の二番目の息子です（*歴代誌下* 11:19）。王になれる息子は一人だけです。王はほかの息子たちを、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）と[[Binyamin|Binyāmin]]（ビンヤーミン）の砦の町々に散らします。食べ物をたっぷり与え、彼らのために多くの妻を求めます（*歴代誌下* 11:23）。Shəmařyāh（シェ˘マㇽヤー）もおそらく、都から離れてそのように暮らしたのでしょう。
+ShəmařYāh（シェ˘マㇽヤー）は、[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）と**mèlèkh**（メレ゚ッㇸ）の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の二番目の息子です（*歴代誌下* 11:19）。王になれる息子は一人だけです。王はほかの息子たちを、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）と[[Binyamin|Binyāmin]]（ビンヤーミン）の砦の町々に散らします。食べ物をたっぷり与え、彼らのために多くの妻を求めます（*歴代誌下* 11:23）。ShəmařYāh（シェ˘マㇽヤー）もおそらく、都から離れてそのように暮らしたのでしょう。
 
 ## あわせて読む
 
 両親：父[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）、母[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
-兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
+兄弟姉妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（ア˘ヴィッヤー）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Zaham|Zāham]]（ザーハㇺ）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（ʿアッタィ）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（ズィーザーʾ）、[[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shemaryah-de-la-famille-de-Ḥarim|Shəmařyāh（シェ˘マㇽヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
-- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh（シェ˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shemaryah-de-la-famille-de-Ḥarim|ShəmařYāh（シェ˘マㇽヤー）、Ḥāřim（ʿハーリㇺ）の一族の人]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh（シェ˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Shəmařyāh（シェ˘マㇽヤー）は、[[Maḥalat-epouse-de-Reḥavʿam|Ma
 — · שְׁמַרְיָה
 
 この名を持つ人は何人もいます。8114番は、その全員に共通の番号です。
+
+Nature : personne

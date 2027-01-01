@@ -16,7 +16,7 @@ Pregúntale a alguien de qué está orgulloso: señala una cosa, un trabajo, una
 
 ### El hebreo dice «alabanza»
 
-La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece 11 usos comparados. En 5, el hebreo tiene (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), la alabanza. [[Mosheh|Moshèh]] le dice a [[Yisraʾel|Yisřāʾél]] que **YHWH** es su *təhillāh* (*Deuteronomio* 10:21). [[Yirmeyahu|Yiřməyāhū]] ora del mismo modo: «*mi* təhillāh *eres tú*» (*Jeremías* 17:14). Lo que se alaba y aquello de lo que uno está orgulloso llevan ahí un solo nombre.
+La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece 11 usos comparados. En 5, el hebreo tiene (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), la alabanza. [[Mosheh|Moshèh]] le dice a [[Yisraʾel|YisřāʾÉl]] que **YHWH** es su *təhillāh* (*Deuteronomio* 10:21). [[Yirmeyahu|YiřməYāhū]] ora del mismo modo: «*mi* təhillāh *eres tú*» (*Jeremías* 17:14). Lo que se alaba y aquello de lo que uno está orgulloso llevan ahí un solo nombre.
 
 ### Un orgullo compartido
 

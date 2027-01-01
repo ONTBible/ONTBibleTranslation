@@ -13,7 +13,7 @@ Der Bär: (*arkos* / ἄρκος). Die ältere griechische Form ist *arktos*; *a
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet zehn vergleichbare Stellen, und alle geben (*dov* / דֹּב | *arkos* / ἄρκος) wieder. Es ist das Tier, das [[Dawid|Dāwid]] als Hirte zusammen mit dem Löwen kommen sah, um ein Schaf aus der Herde zu holen (*1. Samuel* 17:34).
 
-In der Offenbarung steigt ein Tier aus dem Meer. Es gleicht einem Panther, „*seine Füße sind wie die eines* arkou, *und sein Maul ist wie das Maul eines Löwen*“ (*Offenbarung* 13:2). Bei [[Daniyyeʾl|Dāniyyéʾl]] waren Löwe, Bär und Panther drei verschiedene Tiere (*Daniel* 7:4-6).
+In der Offenbarung steigt ein Tier aus dem Meer. Es gleicht einem Panther, „*seine Füße sind wie die eines* arkou, *und sein Maul ist wie das Maul eines Löwen*“ (*Offenbarung* 13:2). Bei [[Daniyyeʾl|DāniyyÉʾl]] waren Löwe, Bär und Panther drei verschiedene Tiere (*Daniel* 7:4-6).
 
 ## Woher wir das wissen
 

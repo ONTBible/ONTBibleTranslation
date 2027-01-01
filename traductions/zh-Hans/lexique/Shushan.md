@@ -34,9 +34,9 @@ Shūshan（舒¯沙恩）在 [[ʿElam|ʿÉlām]]（蔼拉¯姆）地，[[Bavel|B
 
 ## 另外两个人
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）在那里为王当差。就在那里，他的兄弟 [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（海˘纳¯尼¯）告诉他，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙有了缺口，城门也被烧了（*尼希米记* 1:1-3）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）在那里为王当差。就在那里，他的兄弟 [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（海˘纳¯尼¯）告诉他，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙有了缺口，城门也被烧了（*尼希米记* 1:1-3）。
 
-[[Daniyyeʾl|Dāniyyéʾl]]（达¯尼伊叶′勒）在异象里看见自己在那里，在 [[ʾUlay|ʾŪlāy]]（乌¯拉¯伊）河边，面前有一只公绵羊，长着两只角（*但以理书* 8:2-3）。
+[[Daniyyeʾl|DāniyyÉʾl]]（达¯尼伊叶′勒）在异象里看见自己在那里，在 [[ʾUlay|ʾŪlāy]]（乌¯拉¯伊）河边，面前有一只公绵羊，长着两只角（*但以理书* 8:2-3）。
 
 ## 从地里挖出来的
 
@@ -44,7 +44,7 @@ Shūshan（舒¯沙恩）在 [[ʿElam|ʿÉlām]]（蔼拉¯姆）地，[[Bavel|B
 
 ## 另见
 
-住在那里的人：[[ʾEster|ʾÈstéř]]（艾斯泰尔）、[[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊）、[[Haman|Hāmān]]（哈¯玛¯恩）、[[ʾAḥashwerosh|ʾĂḥashwéřōsh]]（阿˘海什卫啰¯什）、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）。地方：[[ʿElam|ʿÉlām]]（蔼拉¯姆）、[[Paras|Pāřas]]（帕¯喇斯）。
+住在那里的人：[[ʾEster|ʾÈstéř]]（艾斯泰尔）、[[Mordekhai|Mořdŏkhay]]（摩尔多˘桦伊）、[[Haman|Hāmān]]（哈¯玛¯恩）、[[ʾAḥashwerosh|ʾĂḥashwéřōsh]]（阿˘海什卫啰¯什）、[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）。地方：[[ʿElam|ʿÉlām]]（蔼拉¯姆）、[[Paras|Pāřas]]（帕¯喇斯）。
 
 ## 我们从哪里知道
 
@@ -56,3 +56,5 @@ Shūshan（舒¯沙恩）在 [[ʿElam|ʿÉlām]]（蔼拉¯姆）地，[[Bavel|B
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

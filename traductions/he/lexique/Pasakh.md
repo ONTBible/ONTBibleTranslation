@@ -30,3 +30,5 @@
 ## Source
 
 6457 · פָּסַךְ
+
+Nature : personne

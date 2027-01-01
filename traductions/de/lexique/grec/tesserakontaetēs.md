@@ -11,7 +11,7 @@
 
 „Vierzigjährig“: (*tesserakontaetēs* / τεσσερακονταετής) verbindet *tesserakonta*, „vierzig“, und *etos*, „das Jahr“. Wie das deutsche Wort ist es ein einziges Adjektiv, für einen Menschen dieses Alters oder für eine Dauer. In den beiden Versen, in denen es steht, gehört es zum Wort „Zeit“.
 
-[[Stefanos]] erzählt das Leben von [[Mosheh|Moshèh]]: „*Als für ihn eine* tesserakontaetēs *Zeit erfüllt war, stieg es ihm in den* **lév**, *nach seinen Brüdern zu sehen, den Söhnen von* [[Yisraʾel|Yisřāʾél]]“ (*Apostelgeschichte* 7:23). Gerade hat er gesagt, dass [[Mosheh|Moshèh]] in der Weisheit von [[Mitsrayim|Mitsřayim]] ausgebildet worden war.
+[[Stefanos]] erzählt das Leben von [[Mosheh|Moshèh]]: „*Als für ihn eine* tesserakontaetēs *Zeit erfüllt war, stieg es ihm in den* **lév**, *nach seinen Brüdern zu sehen, den Söhnen von* [[Yisraʾel|YisřāʾÉl]]“ (*Apostelgeschichte* 7:23). Gerade hat er gesagt, dass [[Mosheh|Moshèh]] in der Weisheit von [[Mitsrayim|Mitsřayim]] ausgebildet worden war.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] spricht von dem Volk, das aus [[Mitsrayim|Mitsřayim]] ausgezogen ist: **ʾĔlohīm** „*ertrug sie in der Wüste eine Zeit von etwa* tesserakontaetē“ (*Apostelgeschichte* 13:18). Hier ist es die Dauer des Aufenthalts in der Wüste.
 

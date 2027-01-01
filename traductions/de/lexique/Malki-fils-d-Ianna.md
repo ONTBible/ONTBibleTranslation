@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 G3197 · Μελχί
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

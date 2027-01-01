@@ -42,3 +42,5 @@ Ein Bogenschütze mit demselben Namen: [[Berakhah-archer-de-Binyamin|Bəřākhā
 1294 · בְּרָכָה
 
 Die Nummer 1294 dient auch für [[Berakhah-archer-de-Binyamin|den Bogenschützen]].
+
+Nature : lieu

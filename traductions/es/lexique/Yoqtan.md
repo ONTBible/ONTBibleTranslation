@@ -31,7 +31,7 @@ Mucho más tarde, los sabios árabes reconocieron en Yoqtān a su propio Qaḥt�
 
 Su casa: [[ʿÉvèř]], su padre; [[Pèlèg]], su hermano.
 
-Sus hijos: [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yèřaḥ]], [[Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlāh]], [[ʿŌvāl]], [[ʾĂvīmāʾél]], [[Shevaʾ|Shəvāʾ]], [[ʾŌfīř]], [[Ḥăwīlāh]], [[Yōvāv]].
+Sus hijos: [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yèřaḥ]], [[Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlāh]], [[ʿŌvāl]], [[ʾĂvīmāʾÉl]], [[Shevaʾ|Shəvāʾ]], [[ʾŌfīř]], [[Ḥăwīlāh]], [[Yōvāv]].
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Sus hijos: [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāw�
 ## Source
 
 3355 · יָקְטָן
+
+Nature : personne

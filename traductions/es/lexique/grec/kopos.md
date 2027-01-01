@@ -12,7 +12,7 @@
 
 Al principio, un golpe: (*kopos* / κόπος) viene de *koptō*, golpear. Luego es el estado de aquel a quien el trabajo ha molido, el cansancio, y por último el trabajo mismo. Otras palabras vecinas dicen el esfuerzo o la dureza de la tarea; *kopos* mira sobre todo al agotamiento.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, diez de los veintiún usos traducen (*ʿāmāl* / עָמָל | *kopos* / κόπος), la pena, el penar. ==Esta palabra no siempre supone una tarea.== [[Yirmeyahu|Yiřməyāhū]] pregunta por qué salió del vientre «para ver *ʿāmāl* y tristeza» (*Jeremías* 20:18).
+En la Septuaginta, la traducción griega de la Biblia hebrea, diez de los veintiún usos traducen (*ʿāmāl* / עָמָל | *kopos* / κόπος), la pena, el penar. ==Esta palabra no siempre supone una tarea.== [[Yirmeyahu|YiřməYāhū]] pregunta por qué salió del vientre «para ver *ʿāmāl* y tristeza» (*Jeremías* 20:18).
 
 ### Dar molestias
 

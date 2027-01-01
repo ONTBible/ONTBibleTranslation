@@ -38,3 +38,5 @@ House: [[Shimʿah-fils-de-Yishay|Shimʿāh]], the father.
 ## Source
 
 3122 · יוֹנָדָב
+
+Nature : personne

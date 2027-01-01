@@ -31,3 +31,5 @@
 ## Source
 
 6204 · עׇרְפָּה
+
+Nature : personne

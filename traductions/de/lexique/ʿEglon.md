@@ -13,9 +13,9 @@
 
 ## Achtzehn Jahre Tribut
 
-ʿÈglōn ist **mèlèkh**, König, von [[Moʾav|Mōʾāv]], im Osten des Salzmeers. [[Yisraʾel|Yisřāʾél]] tut wieder, was in den Augen von **YHWH** **řaʿ** ist, schlecht, und **YHWH** macht diesen König stärker als [[Yisraʾel|Yisřāʾél]]. ʿÈglōn verbündet sich mit [[ʿAmmon|ʿAmmōn]] und [[ʿAmaleq|ʿĂmāléq]]. Er nimmt „*die Stadt der Palmen*“ ein, nahe am [[Yarden|Yařdén]] (*Richter* 3:13).
+ʿÈglōn ist **mèlèkh**, König, von [[Moʾav|Mōʾāv]], im Osten des Salzmeers. [[Yisraʾel|YisřāʾÉl]] tut wieder, was in den Augen von **YHWH** **řaʿ** ist, schlecht, und **YHWH** macht diesen König stärker als [[Yisraʾel|YisřāʾÉl]]. ʿÈglōn verbündet sich mit [[ʿAmmon|ʿAmmōn]] und [[ʿAmaleq|ʿĂmāléq]]. Er nimmt „*die Stadt der Palmen*“ ein, nahe am [[Yarden|Yařdén]] (*Richter* 3:13).
 
-Achtzehn Jahre lang bringt [[Yisraʾel|Yisřāʾél]] ihm einen Tribut. Der Text vermerkt nebenbei, dass ʿÈglōn ein sehr dicker Mann war (*Richter* 3:17).
+Achtzehn Jahre lang bringt [[Yisraʾel|YisřāʾÉl]] ihm einen Tribut. Der Text vermerkt nebenbei, dass ʿÈglōn ein sehr dicker Mann war (*Richter* 3:17).
 
 ## Das kühle Zimmer
 
@@ -36,3 +36,5 @@ Die Diener finden die Türen verschlossen. Sie glauben, ihr Herr sei auf der Toi
 — · עֶגְלוֹן
 
 Die Nummer 5700 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

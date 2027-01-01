@@ -34,3 +34,5 @@
 ## Source
 
 3375 · יִרְאוֹן
+
+Nature : lieu

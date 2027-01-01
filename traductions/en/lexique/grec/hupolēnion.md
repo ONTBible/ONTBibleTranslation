@@ -14,7 +14,7 @@ The grapes are crushed in the winepress, and the juice runs down below. The vat 
 
 A man plants a vineyard, “*he put a fence around it, dug a* hupolēnion *and built a tower*” (*Mark* 12:1). So this particular vat is a pit dug in the ground.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] had already sung of a vineyard with its tower and its *yèqèv*, the vat, cut out in it (*Isaiah* 5:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] had already sung of a vineyard with its tower and its *yèqèv*, the vat, cut out in it (*Isaiah* 5:2).
 
 ## How we know this
 

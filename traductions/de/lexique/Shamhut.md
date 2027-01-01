@@ -27,3 +27,5 @@ Shamhūth ist der **sař**, der Befehlshaber, der Truppe des fünften Monats: 24
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

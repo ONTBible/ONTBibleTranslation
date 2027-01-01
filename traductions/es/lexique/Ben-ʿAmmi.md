@@ -28,7 +28,7 @@ Rashi, en el siglo XI, ya señalaba esta diferencia. La mayor habla sin pudor, e
 
 «*Él es el padre de los hijos de [[ʿAmmon|ʿAmmōn]], hasta el día de hoy*» (*Génesis* 19:38). El nombre del niño se convierte en el de un pueblo, que vivirá al otro lado del [[Yařdén]]. Será un vecino, y a menudo un enemigo.
 
-Sin embargo, cuando [[Yisraʾel|Yisřāʾél]] pasa cerca de ellos, **YHWH** lo detiene. No los ataques, dice, no te daré nada de su país: «*es a los hijos de* [[Lōt]] *a quienes lo he dado en posesión*» (*Deuteronomio* 2:19).
+Sin embargo, cuando [[Yisraʾel|YisřāʾÉl]] pasa cerca de ellos, **YHWH** lo detiene. No los ataques, dice, no te daré nada de su país: «*es a los hijos de* [[Lōt]] *a quienes lo he dado en posesión*» (*Deuteronomio* 2:19).
 
 ==Lo que empezó en una cueva recibió una tierra, y nadie tiene derecho a quitársela.==
 
@@ -48,3 +48,5 @@ Su casa: [[Lōt]], y [[Mōʾāv]], su medio hermano. La ciudad de donde huyeron:
 1151 · בֶּן־עַמִּי
 
 Los diccionarios cuentan este nombre como uno solo, con el número 1151, aunque se escribe en dos palabras: בֶּן, «hijo de», y luego עַמִּי, «mi pueblo» (*Génesis* 19:38).
+
+Nature : personne · peuple

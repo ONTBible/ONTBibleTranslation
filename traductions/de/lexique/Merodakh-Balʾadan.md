@@ -16,9 +16,9 @@
 
 ## Briefe und ein Geschenk
 
-Məřodakh Balʾădān ist **mèlèkh** von [[Bavel|Bāvèl]]. Er erfährt, dass [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** von [[Yehudah|Yəhūdāh]], krank gewesen ist und sich erholt hat. Er schickt ihm Briefe und ein Geschenk (*Jesaja* 39:1).
+Məřodakh Balʾădān ist **mèlèkh** von [[Bavel|Bāvèl]]. Er erfährt, dass [[Ḥizqiyyahu|ḤizqiYYāhū]], **mèlèkh** von [[Yehudah|Yəhūdāh]], krank gewesen ist und sich erholt hat. Er schickt ihm Briefe und ein Geschenk (*Jesaja* 39:1).
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] freut sich darüber und zeigt den Gesandten alles: das Silber, das Gold, die Duftstoffe, das feine Öl, die Waffen. Der **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] fragt ihn aus: Was haben sie gesehen? Alles. ==Dann wird alles nach [[Bavel|Bāvèl]] getragen werden, nichts wird übrig bleiben== (*Jesaja* 39:6).
+[[Ḥizqiyyahu|ḤizqiYYāhū]] freut sich darüber und zeigt den Gesandten alles: das Silber, das Gold, die Duftstoffe, das feine Öl, die Waffen. Der **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] fragt ihn aus: Was haben sie gesehen? Alles. ==Dann wird alles nach [[Bavel|Bāvèl]] getragen werden, nichts wird übrig bleiben== (*Jesaja* 39:6).
 
 ## Siehe auch
 
@@ -32,3 +32,5 @@ Das Haus: [[Balʾadan|Balʾădān]], der Vater.
 ## Source
 
 1255 · מְרֹדַךְ בַּלְאֲדָן
+
+Nature : personne

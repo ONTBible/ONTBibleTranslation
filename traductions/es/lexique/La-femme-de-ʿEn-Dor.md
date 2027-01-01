@@ -10,11 +10,11 @@ Pero el rey tiene miedo. El ejército de los [[Pelishtim|Pəlishtīm]] está all
 
 Él se cambia de ropa y va de noche, con dos hombres. Ella desconfía: «*Tú sabes lo que ha hecho [[Shaʾul-fils-de-Qish|Shāʾūl]]. ¿Por qué tiendes una trampa a mi **nèfèsh**, para hacerme morir?*» (*1 Samuel* 28:9). La **nèfèsh** es su vida misma. Él le jura por **YHWH** que no le pasará nada.
 
-«*¿A quién haré subir para ti?*» Él responde: a [[Shemuʾel|Shəmūʾél]]. Ella lo ve, y grita: «*¿Por qué me has engañado? ¡Tú eres [[Shaʾul-fils-de-Qish|Shāʾūl]]!*» (*1 Samuel* 28:12). El texto no explica cómo lo comprende en ese instante.
+«*¿A quién haré subir para ti?*» Él responde: a [[Shemuʾel|ShəmūʾÉl]]. Ella lo ve, y grita: «*¿Por qué me has engañado? ¡Tú eres [[Shaʾul-fils-de-Qish|Shāʾūl]]!*» (*1 Samuel* 28:12). El texto no explica cómo lo comprende en ese instante.
 
 ## Lo que ella ve
 
-El rey, por su parte, no ve nada. Tiene que preguntárselo. «*He visto **ʾĕlohīm** subir de la tierra*» (*1 Samuel* 28:13). La palabra, en plural, designa aquí lo que viene del otro mundo. ¿Qué aspecto tiene? «*Sube un anciano, envuelto en un manto*» (*1 Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] reconoce a [[Shemuʾel|Shəmūʾél]].
+El rey, por su parte, no ve nada. Tiene que preguntárselo. «*He visto **ʾĕlohīm** subir de la tierra*» (*1 Samuel* 28:13). La palabra, en plural, designa aquí lo que viene del otro mundo. ¿Qué aspecto tiene? «*Sube un anciano, envuelto en un manto*» (*1 Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] reconoce a [[Shemuʾel|ShəmūʾÉl]].
 
 El muerto anuncia al rey la derrota: «*Mañana, tú y tus hijos estarán conmigo*» (*1 Samuel* 28:19). [[Shaʾul-fils-de-Qish|Shāʾūl]] cae cuan largo es. No ha comido nada desde hace un día y una noche.
 
@@ -31,3 +31,5 @@ Ella se acerca y ve que está trastornado. Le habla con sensatez. Yo arriesgué 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

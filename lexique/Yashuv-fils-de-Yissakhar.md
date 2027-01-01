@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · יָשׁוּב
 
 Plusieurs personnes portent ce nom ; le numéro 3437 est le leur à toutes.
+
+Nature : personne

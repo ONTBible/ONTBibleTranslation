@@ -22,7 +22,7 @@ Später schreibt er: „*Jeder soll in der* klēsis *bleiben, in der er gerufen 
 
 ### Ein Ruf, der gilt
 
-Über [[Yisraʾel|Yisřāʾél]] schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: Die Gaben und die *klēsis* von **ʾĔlohīm** sind „*ohne Bedauern*“ (*Römer* 11:29). Der Brief an die Epheser leitet aus dem Ruf ab, wie man lebt: „*so gehen, wie es der* klēsis *entspricht, mit der ihr gerufen wurdet*“ (*Epheser* 4:1). Und [[Shaʾul-de-Tarsos|Shāʾūl]] läuft „*auf den Preis der* klēsis *von oben zu*“ (*Philipper* 3:14).
+Über [[Yisraʾel|YisřāʾÉl]] schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: Die Gaben und die *klēsis* von **ʾĔlohīm** sind „*ohne Bedauern*“ (*Römer* 11:29). Der Brief an die Epheser leitet aus dem Ruf ab, wie man lebt: „*so gehen, wie es der* klēsis *entspricht, mit der ihr gerufen wurdet*“ (*Epheser* 4:1). Und [[Shaʾul-de-Tarsos|Shāʾūl]] läuft „*auf den Preis der* klēsis *von oben zu*“ (*Philipper* 3:14).
 
 ## Woher wir das wissen
 

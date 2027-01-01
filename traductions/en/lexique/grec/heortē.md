@@ -13,7 +13,7 @@
 
 “*Every year his parents went to* [[Yerushalayim|Yəřūshālayim]] *for the* heortē *of the* Pèsaḥ” (*Luke* 2:41). A (*heortē* / ἑορτή) is a feast: days that come around again, and people who set out on the road. The Greeks also used the word for the very crowd that gathers on that day, and for a simple amusement.
 
-In the *Bəřīth Ḥădāshāh*, it is usually a feast from the calendar of [[Yisraʾel|Yisřāʾél]]. *John* has seventeen of the twenty-five uses. His story moves from feast to feast: that of the *Pèsaḥ* (2:23), that of the Huts (7:2).
+In the *Bəřīth Ḥădāshāh*, it is usually a feast from the calendar of [[Yisraʾel|YisřāʾÉl]]. *John* has seventeen of the twenty-five uses. His story moves from feast to feast: that of the *Pèsaḥ* (2:23), that of the Huts (7:2).
 
 ### Ḥag and mōʿéd
 

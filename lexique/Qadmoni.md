@@ -42,3 +42,5 @@ Les autres peuples de la liste : [[Qénī]], le Qənizzī, [[Ḥittī]], [[Periz
 6935 · קַדְמֹנִי
 
 Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַקַּדְמֹנִי, en *Genèse* 15:19 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+
+Nature : peuple

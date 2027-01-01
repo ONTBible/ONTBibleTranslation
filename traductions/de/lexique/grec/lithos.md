@@ -29,7 +29,7 @@ Ein Psalm spricht von einem Stein, den die Bauleute aussortiert haben und der zu
 
 Der erste Brief von [[Kefaʾ|Kéfāʾ]] geht weiter. Er nennt den Gesalbten „*lebendige* lithon“ (*1. Petrus* 2:4), dann sagt er zu denen, an die er schreibt: „*Auch ihr selbst werdet wie lebendige* lithoi *zu einem Haus der* **řūaḥ** *aufgebaut*“ (*1. Petrus* 2:5). ==Ein Stein lebt nicht, und doch setzt der Brief die beiden Wörter zusammen.==
 
-Im selben Brief bringt dieser Stein auch zum Stolpern (*1. Petrus* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt es von [[Yisraʾel|Yisřāʾél]]: „*Sie sind gegen die* lithō *des Anstoßes gestoßen*“ (*Römer* 9:32).
+Im selben Brief bringt dieser Stein auch zum Stolpern (*1. Petrus* 2:8). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt es von [[Yisraʾel|YisřāʾÉl]]: „*Sie sind gegen die* lithō *des Anstoßes gestoßen*“ (*Römer* 9:32).
 
 ### Beschrieben, kostbar
 

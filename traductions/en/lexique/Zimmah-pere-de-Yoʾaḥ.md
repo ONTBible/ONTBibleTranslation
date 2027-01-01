@@ -36,3 +36,5 @@ One other person bears it.
 — · זִמָּה
 
 Several people bear this name; the number 2155 belongs to all of them.
+
+Nature : personne

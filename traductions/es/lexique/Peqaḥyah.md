@@ -1,4 +1,4 @@
-# Pəqaḥyāh
+# PəqaḥYāh
 
 ## Pronunciación
 
@@ -11,15 +11,15 @@
 
 ## El **Shém**
 
-(*Pəqaḥyāh* / פְּקַחְיָה). El nombre significa «Yāh ha abierto los ojos». *Yāh* es una forma corta de **YHWH**.
+(*PəqaḥYāh* / פְּקַחְיָה). El nombre significa «Yāh ha abierto los ojos». *Yāh* es una forma corta de **YHWH**.
 
 ## Un trono tomado por la fuerza
 
-Su padre [[Menaḥem-fils-de-Gadi|Mənaḥém]] había matado a un **mèlèkh** para reinar. Muere en su cama, y Pəqaḥyāh le sucede en [[Shomron|Shoməřōn]] (*2 Reyes* 15:22). Su reinado dura dos años. El libro dice que hace lo que es **řaʿ** a los ojos de **YHWH**, como los reyes anteriores a él.
+Su padre [[Menaḥem-fils-de-Gadi|Mənaḥém]] había matado a un **mèlèkh** para reinar. Muere en su cama, y PəqaḥYāh le sucede en [[Shomron|Shoməřōn]] (*2 Reyes* 15:22). Su reinado dura dos años. El libro dice que hace lo que es **řaʿ** a los ojos de **YHWH**, como los reyes anteriores a él.
 
 ## El ataque al palacio
 
-[[Peqaḥ|Pèqaḥ]] es su oficial, un hombre de confianza. Lleva casi el mismo nombre que él. Con cincuenta hombres de [[Gilʿad|Gilʿād]], ataca a Pəqaḥyāh en la parte fortificada del palacio, en [[Shomron|Shoməřōn]]. Lo mata y reina en su lugar (*2 Reyes* 15:25).
+[[Peqaḥ|Pèqaḥ]] es su oficial, un hombre de confianza. Lleva casi el mismo nombre que él. Con cincuenta hombres de [[Gilʿad|Gilʿād]], ataca a PəqaḥYāh en la parte fortificada del palacio, en [[Shomron|Shoməřōn]]. Lo mata y reina en su lugar (*2 Reyes* 15:25).
 
 Otros dos nombres aparecen en ese versículo, [[ʾArgov|ʾAřgov]] y [[ʾAryeh|ʾAřyéh]]. No se sabe si murieron con el **mèlèkh** o si ayudaron a matarlo.
 
@@ -35,3 +35,5 @@ Su casa: [[Menaḥem-fils-de-Gadi|Mənaḥém]], su padre.
 ## Source
 
 6494 · פְּקַחְיָה
+
+Nature : personne

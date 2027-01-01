@@ -25,7 +25,7 @@ Les fils de Ḥāshum quittent [[Bavel|Bāvèl]] avec le premier convoi, celui d
 
 Deux autres personnes le portent.
 
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, chef du peuple sous Nəḥèmyāh]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, chef du peuple sous NəḥèmYāh]]
 - [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum, debout à gauche de ʿÈzřāʾ]]
 
 ## D'où nous le savons
@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · חָשֻׁם
 
 Plusieurs personnes portent ce nom ; le numéro 2828 est le leur à toutes.
+
+Nature : personne

@@ -44,3 +44,5 @@ El aliado de [[ʾAvraham|ʾAvřāhām]]: [[Mamreʾ|Mamřéʾ]].
 ## Source
 
 567 · אֱמֹרִי
+
+Nature : peuple

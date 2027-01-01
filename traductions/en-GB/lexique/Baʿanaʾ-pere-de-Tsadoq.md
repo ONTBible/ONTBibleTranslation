@@ -37,3 +37,5 @@ Two other people bear it.
 — · בַּעֲנָא
 
 Several people bear this name; the number 1195 belongs to all of them.
+
+Nature : personne

@@ -65,3 +65,5 @@ G2581 · Καναναῖος
 G2208 · Ζηλωτής
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

@@ -28,7 +28,7 @@ Con una negación, el límite salta: «no solamente… sino también». Según J
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, cincuenta y tres de los sesenta y seis usos traducen (*ləvad* / לְבַד | *monos* / μόνος), aparte, solo. ==El hebreo le une la persona==: *ləvaddī*, «yo solo», *ləvaddō*, «él solo».
 
-[[ʾEliyyahu|ʾÉliyyāhū]] se lo dice a **YHWH**: han matado a tus **nəvīʾīm**, y he quedado *ləvaddī* (*1 Reyes* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] retoma su queja en griego, «*y yo he quedado* monos» (*Romanos* 11:3). Sigue la respuesta: **ʾĔlohīm** se ha reservado siete mil hombres.
+[[ʾEliyyahu|ʾÉliYYāhū]] se lo dice a **YHWH**: han matado a tus **nəvīʾīm**, y he quedado *ləvaddī* (*1 Reyes* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] retoma su queja en griego, «*y yo he quedado* monos» (*Romanos* 11:3). Sigue la respuesta: **ʾĔlohīm** se ha reservado siete mil hombres.
 
 También es *ləvaddō* lo que está en la frase sobre el maná del desierto. En griego: «*No de pan* monō *vivirá el* **ʾādām**, *sino de toda palabra que sale de la boca de* **ʾĔlohīm**» (*Mateo* 4:4, según *Deuteronomio* 8:3).
 

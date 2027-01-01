@@ -1,4 +1,4 @@
-# Yəḥīʾél, kohén de la famille de Ḥāřim
+# YəḥīʾÉl, kohén de la famille de Ḥāřim
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
+(*YəḥīʾÉl* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## Servir au sanctuaire
 
-Yəḥīʾél est un **kohén** de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]. Il a épousé une étrangère. L'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] relève son nom avec quatre autres de sa famille, entre [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
+YəḥīʾÉl est un **kohén** de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]. Il a épousé une étrangère. L'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] relève son nom avec quatre autres de sa famille, entre [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh]] (*Esdras* 10:21).
 
 Pour un **kohén**, la règle du mariage était plus stricte que pour les autres, à cause de son service (*Lévitique* 21:7). C'est peut-être pour cela que la liste commence par eux.
 
@@ -22,16 +22,16 @@ Pour un **kohén**, la règle du mariage était plus stricte que pour les autres
 
 Dix autres personnes le portent.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, chef du Temple sous Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendant de Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, fils de Yəhōshāfāt]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, fils de Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, joueur de harpe sous Dāwid]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, le gardien du trésor]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, mari d'une étrangère chez ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, père de Shəkhanyāh]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, père de ʿOvadyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, surveillant sous Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, chef du Temple sous YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendant de Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, fils de Yəhōshāfāt]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, fils de Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, joueur de harpe sous Dāwid]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, le gardien du trésor]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, mari d'une étrangère chez ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, père de ShəkhanYāh]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, père de ʿOvadYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Dix autres personnes le portent.
 — · יְחִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3171 est le leur à toutes.
+
+Nature : personne

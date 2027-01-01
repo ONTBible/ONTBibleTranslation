@@ -16,9 +16,9 @@
 
 ## 他解救了一个囚犯
 
-Nəvūshazbān（讷武¯沙兹巴¯恩）是 *řav-sāřīs*，王宫亲信的首领。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）正在燃烧，俘虏正被一一分拣。他和 [[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）还有别的首领一起，派人到护卫院里去接 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯；*耶利米书* 39:13-14）。
+Nəvūshazbān（讷武¯沙兹巴¯恩）是 *řav-sāřīs*，王宫亲信的首领。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）正在燃烧，俘虏正被一一分拣。他和 [[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）还有别的首领一起，派人到护卫院里去接 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯；*耶利米书* 39:13-14）。
 
-他们把他交给 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯），好让他回家去。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）是被自己人关起来的，放他出来的却是征服者。
+他们把他交给 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯），好让他回家去。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）是被自己人关起来的，放他出来的却是征服者。
 
 ## 我们从哪里知道
 
@@ -28,3 +28,5 @@ Nəvūshazbān（讷武¯沙兹巴¯恩）是 *řav-sāřīs*，王宫亲信的�
 ## Source
 
 5021 · נְבוּשַׁזְבָּן
+
+Nature : personne

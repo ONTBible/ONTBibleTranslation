@@ -8,7 +8,7 @@
 
 Etwas war abgesondert. Man behandelt es wie alles andere, und die Grenze ist verwischt. Das heißt (*bebēloō* / βεβηλόω), „entweihen“, etwas *bebēlos* machen, gewöhnlich.
 
-Dahinter steht in der Septuaginta, der alten griechischen Übersetzung, fast immer dasselbe hebräische Wort: an 37 von 42 Stellen (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|Yəḥèzqéʾl]] gibt diesen Vorwurf weiter: Die **kohănīm** haben entweiht, was **qodèsh** ist, und „*zwischen* **qodèsh** *und* ḥol *haben sie nicht getrennt*“ (*Ezechiel* 22:26).
+Dahinter steht in der Septuaginta, der alten griechischen Übersetzung, fast immer dasselbe hebräische Wort: an 37 von 42 Stellen (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|YəḥèzqÉʾl]] gibt diesen Vorwurf weiter: Die **kohănīm** haben entweiht, was **qodèsh** ist, und „*zwischen* **qodèsh** *und* ḥol *haben sie nicht getrennt*“ (*Ezechiel* 22:26).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] wird vorgeworfen, er habe es tun wollen: „*Er hat sogar versucht, den Tempel zu* bebēlōsai“ (*Apostelgeschichte* 24:6). Der Ankläger ist [[Tertullos]].
 

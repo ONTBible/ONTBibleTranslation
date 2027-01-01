@@ -37,3 +37,5 @@ House: [[Koush|Kūsh]], the father; [[Ḥam|Ḥām]], the grandfather; the broth
 5454 · סַבְתָּא
 
 This name is found in *Genesis* 10:7.
+
+Nature : personne · peuple

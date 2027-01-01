@@ -15,7 +15,7 @@
 
 ## The memory of a massacre
 
-[[Hosheaʿ|Hōshéaʿ]] announces war to [[Yisraʾel|Yisřāʾél]]. To say what it will be like, he mentions a name everyone has in mind: “*as [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] destroyed Béth ʾAřvéʾl, on the day of war, when the mother was crushed on top of her children*” (*Hosea* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] announces war to [[Yisraʾel|YisřāʾÉl]]. To say what it will be like, he mentions a name everyone has in mind: “*as [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] destroyed Béth ʾAřvéʾl, on the day of war, when the mother was crushed on top of her children*” (*Hosea* 10:14).
 
 ==He explains nothing, because those who are listening to him know.== We have lost the story. We know neither the year nor, for certain, the victor. [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] may be King [[Shalmanʾeser|Shalmanʾèsèř]], under a shortened name.
 
@@ -32,3 +32,5 @@ Two places still have a similar name, Irbid: one in the [[Galil|Gālīl]], above
 ## Source
 
 1009 · בֵּית אַרְבֵאל
+
+Nature : lieu

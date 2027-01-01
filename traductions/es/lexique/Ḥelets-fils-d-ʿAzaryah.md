@@ -1,4 +1,4 @@
-# Ḥèlèts, hijo de ʿĂzařyāh
+# Ḥèlèts, hijo de ʿĂzařYāh
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## Padre e hijo en el mismo versículo
 
-«[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] *engendró a Ḥèlèts, y Ḥèlèts engendró a [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*» (*1 Crónicas* 2:39). Es el único versículo en que aparece. En él es a la vez el hijo de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] y el padre de [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
+«[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] *engendró a Ḥèlèts, y Ḥèlèts engendró a [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*» (*1 Crónicas* 2:39). Es el único versículo en que aparece. En él es a la vez el hijo de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]] y el padre de [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
 [[Ḥelets-le-Peloni|El otro Ḥèlèts]] de la Biblia es un combatiente de [[Dawid|Dāwid]]. «Vigor» le iba bien a un soldado. De este se ignora el oficio.
 
 ## Ver también
 
-Su casa: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], su padre.
+Su casa: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]], su padre.
 
 Su hijo: [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · חֶלֶץ
 
 Varias personas llevan este nombre; el número 2503 es el de todas ellas.
+
+Nature : personne

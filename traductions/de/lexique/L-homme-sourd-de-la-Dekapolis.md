@@ -21,3 +21,5 @@ Die [[Dekapolis]], „die zehn Städte“, ist eine Gegend östlich vom See von 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

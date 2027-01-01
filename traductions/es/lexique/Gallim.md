@@ -32,3 +32,5 @@ El que viene de allí: [[Palti-fils-de-Layish|Paltī]]. La aldea vecina: [[ʿAna
 ## Source
 
 1554 · גַּלִּים
+
+Nature : lieu

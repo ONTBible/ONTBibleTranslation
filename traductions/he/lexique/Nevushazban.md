@@ -28,3 +28,5 @@
 ## Source
 
 5021 · נְבוּשַׁזְבָּן
+
+Nature : personne

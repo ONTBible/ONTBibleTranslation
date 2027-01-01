@@ -38,3 +38,5 @@ Das Nachbardorf: [[Beit-Anyah|Béth-ʿAnyāh]]. Die Anhöhe: der [[Mont-des-Oliv
 — · בֵּית פַּגִּי
 
 G967 · Βηθφαγή
+
+Nature : lieu

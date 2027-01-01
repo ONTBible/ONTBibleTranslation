@@ -18,7 +18,7 @@ Es unterscheidet auch die Leute von denen, die sie führen. Einige Oberhäupter 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *laos* fast immer (*ʿam* / עַם | *laos* / λαός) wieder, das Volk: an 1495 von 1548 Stellen. **Gōy** wird dort nur zwölfmal zu *laos*. Das Griechische hat also zwei Schubladen: *laos* für *ʿam*, *ethnos* für **gōy**.
 
-Der Gebrauch hat den Unterschied verstärkt. Der *laos*, das ist gewöhnlich [[Yisraʾel|Yisřāʾél]]; die *ethnē*, das sind die anderen. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], das Kind auf den Armen, spricht von einem Licht „*zur Enthüllung für die* **gōyim**, *und* **kāvōd** *deines* laou [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 2:32). Die Grenze bleibt beweglich: Der Vers davor sagt „*alle* laōn“, in der Mehrzahl (*Lukas* 2:31).
+Der Gebrauch hat den Unterschied verstärkt. Der *laos*, das ist gewöhnlich [[Yisraʾel|YisřāʾÉl]]; die *ethnē*, das sind die anderen. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], das Kind auf den Armen, spricht von einem Licht „*zur Enthüllung für die* **gōyim**, *und* **kāvōd** *deines* laou [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 2:32). Die Grenze bleibt beweglich: Der Vers davor sagt „*alle* laōn“, in der Mehrzahl (*Lukas* 2:31).
 
 ### „Mein Volk“
 

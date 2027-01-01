@@ -12,7 +12,7 @@
 
 ## The first to give
 
-Some men arrive in [[Yerushalayim|Yəřūshālayim]] from [[Bavel|Bāvèl]] with silver and gold. **YHWH** tells [[Zekharyah-le-naviʾ|Zəkhařyāh]] to receive some from Ḥèlday, from [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] and from [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]], that very day (*Zechariah* 6:10). With this metal, he is to make crowns and set them on the head of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], the **kohén gādōl**, the first among those who serve in the Temple.
+Some men arrive in [[Yerushalayim|Yəřūshālayim]] from [[Bavel|Bāvèl]] with silver and gold. **YHWH** tells [[Zekharyah-le-naviʾ|ZəkhařYāh]] to receive some from Ḥèlday, from [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]] and from [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh]], that very day (*Zechariah* 6:10). With this metal, he is to make crowns and set them on the head of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], the **kohén gādōl**, the first among those who serve in the Temple.
 
 Four verses further on, the list of the givers comes back. In place of Ḥèlday, we read *Ḥélèm* (*Zechariah* 6:14). It is probably the same man, written differently.
 
@@ -25,3 +25,5 @@ Four verses further on, the list of the givers comes back. In place of Ḥèlday
 ## Source
 
 2469 · חֶלְדַּי
+
+Nature : personne

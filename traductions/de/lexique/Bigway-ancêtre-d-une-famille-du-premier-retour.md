@@ -22,7 +22,7 @@ Söhne von Bigway sind noch in [[Bavel|Bāvèl]], als [[ʿEzraʾ-fils-de-Serayah
 
 Zwei weitere Personen tragen ihn.
 
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Bigway-revenu-avec-Zerubbavel|Bigway, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · בִּגְוַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 902 gehört ihnen allen.
+
+Nature : personne

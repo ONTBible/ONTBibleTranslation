@@ -12,7 +12,7 @@
 
 (*Yəřémōth* / יְרֵמוֹת): Man weiß nicht, was dieser Name bedeutet.
 
-## Zwischen ʿOmřī und ʾĂviyyāh
+## Zwischen ʿOmřī und ʾĂviYYāh
 
 Yəřémōth ist der sechste der neun Söhne von [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1. Chronik* 7:8). Er folgt auf [[ʿOmri-fils-de-Bekher|ʿOmřī]], dessen Name später der eines **mèlèkh** sein wird, eines Königs.
 
@@ -22,7 +22,7 @@ Im Stamm [[Binyamin|Binyāmin]] wird ein anderer [[Yeremot-fils-de-Beriʿah|Yə�
 
 Das Haus: [[Bekher-fils-de-Binyamin|Bèkhèř]], der Vater.
 
-Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · יְרֵמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3406 gehört ihnen allen.
+
+Nature : personne

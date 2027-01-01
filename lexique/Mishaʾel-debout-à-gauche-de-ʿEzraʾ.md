@@ -1,4 +1,4 @@
-# Mīshāʾél, debout à gauche de ʿÈzřāʾ
+# MīshāʾÉl, debout à gauche de ʿÈzřāʾ
 
 ## Prononciation
 
@@ -9,20 +9,20 @@
 
 ## Le **Shém**
 
-(*Mīshāʾél* / מִישָׁאֵל) est une question : « Qui est ce que Dieu est ? » **ʾÉl**, à la fin, est le nom de Dieu au singulier.
+(*MīshāʾÉl* / מִישָׁאֵל) est une question : « Qui est ce que Dieu est ? » **ʾÉl**, à la fin, est le nom de Dieu au singulier.
 
 ## Avant le repas de fête
 
-Mīshāʾél est le deuxième des sept hommes debout à la gauche de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4).
+MīshāʾÉl est le deuxième des sept hommes debout à la gauche de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4).
 
-La lecture finie, on renvoie le peuple chez lui, et la consigne est joyeuse : « *mangez des mets gras, buvez des boissons douces* », et envoyez-en à ceux qui n'ont rien de prêt (*Néhémie* 8:10). À [[Bavel|Bāvèl]], un compagnon de [[Daniyyeʾl|Dāniyyéʾl]] portait le même nom (*Daniel* 1:6).
+La lecture finie, on renvoie le peuple chez lui, et la consigne est joyeuse : « *mangez des mets gras, buvez des boissons douces* », et envoyez-en à ceux qui n'ont rien de prêt (*Néhémie* 8:10). À [[Bavel|Bāvèl]], un compagnon de [[Daniyyeʾl|DāniyyÉʾl]] portait le même nom (*Daniel* 1:6).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél, compagnon de Dāniyyéʾl]]
-- [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél, fils de ʿUzzīʾél]]
+- [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl, compagnon de DāniyyÉʾl]]
+- [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · מִישָׁאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 4332 est le leur à toutes.
+
+Nature : personne

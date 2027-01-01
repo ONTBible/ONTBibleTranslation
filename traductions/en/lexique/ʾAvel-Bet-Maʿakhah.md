@@ -19,7 +19,7 @@
 
 The town is in the far north, near [[Dan|Dān]]. A rebel, [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]], has shut himself up inside it. [[Yoʾav|Yōʾāv]] besieges it. His men raise a ramp of earth against the town and batter the wall to bring it down (*2 Samuel* 20:15).
 
-Then a [[La-femme-sage-de-ʾAvel|wise woman]] calls out from the town. She recalls what people used to say: “*Let them ask at ʾĀvél*”, and the matter was settled (20:18). It was a place where people came to ask for advice. And she says to [[Yoʾav|Yōʾāv]]: “*You are trying to put to death a town, a mother in [[Yisraʾel|Yisřāʾél]]*” (20:19).
+Then a [[La-femme-sage-de-ʾAvel|wise woman]] calls out from the town. She recalls what people used to say: “*Let them ask at ʾĀvél*”, and the matter was settled (20:18). It was a place where people came to ask for advice. And she says to [[Yoʾav|Yōʾāv]]: “*You are trying to put to death a town, a mother in [[Yisraʾel|YisřāʾÉl]]*” (20:19).
 
 [[Yoʾav|Yōʾāv]] wants only one man. The head of [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] is thrown to him over the wall. He blows the *shōfāř*, the ram's horn, and everyone goes home (20:22). ==The town is saved by a conversation.==
 
@@ -47,3 +47,5 @@ The places taken with it: [[Ḥatsor|Ḥātsōř]], and the land of [[Naftali|Na
 ## Source
 
 62 · אָבֵל בֵּית מַעֲכָה
+
+Nature : lieu

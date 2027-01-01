@@ -1,4 +1,4 @@
-# ʾŪřiyyāhū
+# ʾŪřiYYāhū
 
 ## Pronunciation
 
@@ -12,23 +12,23 @@
 
 ## The **Shém**
 
-(*ʾŪřiyyāhū* / אוּרִיָּהוּ) means “my light is **YHWH**” or “flame of **YHWH**”.
+(*ʾŪřiYYāhū* / אוּרִיָּהוּ) means “my light is **YHWH**” or “flame of **YHWH**”.
 
-## The same words as Yiřməyāhū
+## The same words as YiřməYāhū
 
-ʾŪřiyyāhū comes from [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. He speaks in the name of **YHWH** against [[Yerushalayim|Yəřūshālayim]] and against the country, “*according to all the words of [[Yirmeyahu|Yiřməyāhū]]*” (*Jeremiah* 26:20).
+ʾŪřiYYāhū comes from [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. He speaks in the name of **YHWH** against [[Yerushalayim|Yəřūshālayim]] and against the country, “*according to all the words of [[Yirmeyahu|YiřməYāhū]]*” (*Jeremiah* 26:20).
 
-The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hears him, with his **gibbōřīm**, his warriors, and his **sāřīm**, his high officials. He seeks to kill him. ʾŪřiyyāhū learns of it, is afraid and flees to [[Mitsrayim|Mitsřayim]].
+The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hears him, with his **gibbōřīm**, his warriors, and his **sāřīm**, his high officials. He seeks to kill him. ʾŪřiYYāhū learns of it, is afraid and flees to [[Mitsrayim|Mitsřayim]].
 
 ## Brought back to die
 
 The border does not protect him. The **mèlèkh** sends men after him, led by [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. They take him out of [[Mitsrayim|Mitsřayim]] and bring him back. [[Yehoyaqim|Yəhōyāqīm]] strikes him with the sword and has his body thrown into the graves of the common people (*Jeremiah* 26:23).
 
-The story is placed there to show what [[Yirmeyahu|Yiřməyāhū]] was risking. He was saying the same thing, to the same king. ==One died, the other lived, because a powerful man, [[ʾAḥiqam|ʾĂḥīqām]], protected him.==
+The story is placed there to show what [[Yirmeyahu|YiřməYāhū]] was risking. He was saying the same thing, to the same king. ==One died, the other lived, because a powerful man, [[ʾAḥiqam|ʾĂḥīqām]], protected him.==
 
 ## See also
 
-House: [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]], the father.
+House: [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū]], the father.
 
 ## How we know this
 
@@ -41,3 +41,5 @@ House: [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]], the father.
 — · אוּרִיָּהוּ
 
 Several people bear this name; the number 223 belongs to all of them.
+
+Nature : personne

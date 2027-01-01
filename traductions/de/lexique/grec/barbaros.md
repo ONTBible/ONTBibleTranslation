@@ -17,7 +17,7 @@ Das deutsche „Barbar“ führt also in die Irre, vor allem auf [[Melite|Melit�
 
 An anderer Stelle bedeutet „*den* [[Hellenes|Hellēnes]] *und den* barbarois“ einfach: allen Menschen (*Römer* 1:14).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur zwei Stellen vergleichen. An einer steht im Hebräischen *loʿéz*, ein Verb für unverständliches Murmeln: Gemeint ist das fremde Volk, aus dem [[Yisraʾel|Yisřāʾél]] auszieht (*Psalmen* 114:1).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur zwei Stellen vergleichen. An einer steht im Hebräischen *loʿéz*, ein Verb für unverständliches Murmeln: Gemeint ist das fremde Volk, aus dem [[Yisraʾel|YisřāʾÉl]] auszieht (*Psalmen* 114:1).
 
 ## Woher wir das wissen
 

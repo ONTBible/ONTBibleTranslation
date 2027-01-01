@@ -33,3 +33,5 @@ Otras dos personas lo llevan.
 — · יָכִין
 
 Varias personas llevan este nombre; el número 3199 es el de todas ellas.
+
+Nature : personne

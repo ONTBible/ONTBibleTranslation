@@ -25,8 +25,8 @@ Otras seis personas lo llevan.
 
 - [[ʿElam|ʿÉlām, hijo de Shém, y su país]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, antepasado de una familia del primer regreso]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, hijo de Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, presente en la fiesta de la muralla]]
 
@@ -42,3 +42,5 @@ Otras seis personas lo llevan.
 — · עֵילָם
 
 Varias personas llevan este nombre; el número 5867 es el de todas ellas.
+
+Nature : personne

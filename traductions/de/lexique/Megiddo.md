@@ -24,15 +24,15 @@ Die Könige von [[Kenaʿan|Kənaʿan]] kämpfen dort gegen [[Devorah|Dəvōřāh
 
 [[Shelomoh|Shəlomoh]] baut sie, zusammen mit [[Ḥātsōř]] und [[Gezer|Gèzèř]] (*1. Könige* 9:15).
 
-Zwei Könige von [[Yehudah|Yəhūdāh]] werden dort getroffen oder sterben dort. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] flieht verwundet dorthin und stirbt dort (*2. Könige* 9:27). Und [[Yoʾshiyyāhū]] zieht dort dem [[Pařʿoh]] [[Nekho|Nəkhō]] entgegen, ==der ihm sagen lässt, er solle sich ihm nicht in den Weg stellen==. Er geht trotzdem, verkleidet, und die Bogenschützen treffen ihn ==in der Ebene von Məgiddō== (*2. Chronik* 35:21-23).
+Zwei Könige von [[Yehudah|Yəhūdāh]] werden dort getroffen oder sterben dort. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]] flieht verwundet dorthin und stirbt dort (*2. Könige* 9:27). Und [[YoʾshiYYāhū]] zieht dort dem [[Pařʿoh]] [[Nekho|Nəkhō]] entgegen, ==der ihm sagen lässt, er solle sich ihm nicht in den Weg stellen==. Er geht trotzdem, verkleidet, und die Bogenschützen treffen ihn ==in der Ebene von Məgiddō== (*2. Chronik* 35:21-23).
 
 Die beiden Erzählungen berichten nicht dasselbe Ende. *2. Könige* 23:29-30 lässt ihn in Məgiddō sterben und tot heimbringen. *2. Chronik* 35:24 bringt ihn verwundet nach [[Yerushalayim|Yəřūshālayim]] zurück, wo er stirbt, und ganz [[Yehudah|Yəhūdāh]] weint um ihn.
 
 ### Die Ebene der Trauer
 
-Der **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] kündigt einen Tag an, an dem man in [[Yerushalayim|Yəřūshālayim]] weinen wird ==wie bei der Trauer von [[Hadad-Rimmon|Hădad-Řimmōn]] in der Ebene von Məgiddōn== (*Sacharja* 12:11), mit der Form auf *n*. Um welche Trauer geht es? ==Der Text sagt es nicht.==
+Der **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] kündigt einen Tag an, an dem man in [[Yerushalayim|Yəřūshālayim]] weinen wird ==wie bei der Trauer von [[Hadad-Rimmon|Hădad-Řimmōn]] in der Ebene von Məgiddōn== (*Sacharja* 12:11), mit der Form auf *n*. Um welche Trauer geht es? ==Der Text sagt es nicht.==
 
-Der Targum setzt hier zwei Trauerfälle ein: den um König [[ʾAḥʾav|ʾAḥʾāv]], getötet von einem Mann namens [[Hadad-Rimmon|Hădad-Řimmōn]], und den um [[Yoʾshiyyāhū]], getötet in der Ebene von Məgiddō. Andere denken an einen Ritus für einen Gott, weil der Name zwei Namen von Gewittergöttern verbindet: Hădad, und *Rammânu*, wie die Assyrer ihn nannten.
+Der Targum setzt hier zwei Trauerfälle ein: den um König [[ʾAḥʾav|ʾAḥʾāv]], getötet von einem Mann namens [[Hadad-Rimmon|Hădad-Řimmōn]], und den um [[YoʾshiYYāhū]], getötet in der Ebene von Məgiddō. Andere denken an einen Ritus für einen Gott, weil der Name zwei Namen von Gewittergöttern verbindet: Hădad, und *Rammânu*, wie die Assyrer ihn nannten.
 
 ### Har Məgiddō
 
@@ -50,7 +50,7 @@ Das *n* am Ende steht nicht in der Form *Məgiddō*, aber auch *Sacharja* schrei
 
 ## Siehe auch
 
-Die dort kämpfen: [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. Der sie baut: [[Shelomoh|Shəlomoh]], zusammen mit [[Ḥātsōř]].
+Die dort kämpfen: [[Devorah|Dəvōřāh]], [[YoʾshiYYāhū]]. Der sie baut: [[Shelomoh|Shəlomoh]], zusammen mit [[Ḥātsōř]].
 
 ## Woher wir das wissen
 
@@ -68,3 +68,5 @@ Megiddon
 
 4023 · מְגִדּוֹ
 G717 · Ἁρμαγεδών
+
+Nature : lieu

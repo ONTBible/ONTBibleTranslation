@@ -1,4 +1,4 @@
-# Dəlāyāh, antepasado de una familia de origen incierto
+# DəlāYāh, antepasado de una familia de origen incierto
 
 ## Pronunciación
 
@@ -9,18 +9,18 @@
 
 ## El **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) significa «Yāh ha sacado agua», como se saca de un pozo. Yāh es una forma corta de **YHWH**.
+(*DəlāYāh* / דְּלָיָה) significa «Yāh ha sacado agua», como se saca de un pozo. Yāh es una forma corta de **YHWH**.
 
 ## Venidos del montículo de la sal
 
-Unos viajeros llegan de cinco lugares del país de [[Bavel|Bāvèl]], como [[Tel-Melaḥ|Tél Mèlaḥ]], «el montículo de la sal». Les preguntan de qué familia vienen. No pueden decir «*si son de [[Yisraʾel|Yisřāʾél]]*» (*Esdras* 2:59). Los hijos de Dəlāyāh son los primeros nombrados, antes de los de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] y de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Las tres familias suman 652 personas (*Esdras* 2:60), o 642 (*Nehemías* 7:62). Vuelven de todos modos con los demás.
+Unos viajeros llegan de cinco lugares del país de [[Bavel|Bāvèl]], como [[Tel-Melaḥ|Tél Mèlaḥ]], «el montículo de la sal». Les preguntan de qué familia vienen. No pueden decir «*si son de [[Yisraʾel|YisřāʾÉl]]*» (*Esdras* 2:59). Los hijos de DəlāYāh son los primeros nombrados, antes de los de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] y de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Las tres familias suman 652 personas (*Esdras* 2:60), o 642 (*Nehemías* 7:62). Vuelven de todos modos con los demás.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, hijo de ʾÈlyōʿénay]]
-- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh, padre de Shəmaʿyāh]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, hijo de ʾÈlYōʿénay]]
+- [[Delayah-pere-de-Shemaʿyah|DəlāYāh, padre de ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · דְּלָיָה
 
 Varias personas llevan este nombre; el número 1806 es el de todas ellas.
+
+Nature : personne

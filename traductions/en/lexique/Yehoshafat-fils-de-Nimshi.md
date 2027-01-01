@@ -15,7 +15,7 @@
 
 ## So as not to mistake the man
 
-A young **nāvīʾ** sets out in secret for [[Ramot-Gilʿad|Řāmoth Gilʿād]], a flask of oil in his hand. He is to pour it on the head of a commander of the army and make him **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. [[ʾElishaʿ|ʾĔlīshāʿ]] tells him exactly whom to look for: “[[Yehuʾ|Yéhūʾ]]*, son of Yəhōshāfāt, son of [[Nimshi|Nimshī]]*” (*2 Kings* 9:2).
+A young **nāvīʾ** sets out in secret for [[Ramot-Gilʿad|Řāmoth Gilʿād]], a flask of oil in his hand. He is to pour it on the head of a commander of the army and make him **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. [[ʾElishaʿ|ʾĔlīshāʿ]] tells him exactly whom to look for: “[[Yehuʾ|Yéhūʾ]]*, son of Yəhōshāfāt, son of [[Nimshi|Nimshī]]*” (*2 Kings* 9:2).
 
 The father's name comes back when [[Yehuʾ|Yéhūʾ]] takes up arms against his **mèlèkh**, [[Yoram-fils-de-ʾAḥʾav|Yōřām]] (*2 Kings* 9:14). Elsewhere, the book skips a generation and says only “[[Yehuʾ|Yéhūʾ]], son of [[Nimshi|Nimshī]]”, as in *2 Kings* 9:20. Yəhōshāfāt appears only in these two verses.
 
@@ -44,3 +44,5 @@ Three other people bear it.
 — · יְהוֹשָׁפָט
 
 Several people bear this name; the number 3092 belongs to all of them.
+
+Nature : personne

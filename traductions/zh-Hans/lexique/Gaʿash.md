@@ -32,3 +32,5 @@ Gāʿash（加¯亚什）是国土中部的一座山，在 [[ʾEfrayim|ʾÈfřay
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

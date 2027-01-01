@@ -19,13 +19,13 @@ Las Biblias en español dicen «sacerdote». La palabra tiene algo bueno: lleva 
 
 El **kohén** nace en una casa de **kohănīm**, que es el plural. Se casa, y sus hijos lo serán también. El altar está ahí, sí. Pero mira el orden de las palabras cuando [[Mosheh|Moshèh]] bendice a la tribu de [[Lewi|Léwī]]:
 
-«*Enseñan tus juicios a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y tu Tōřāh a [[Yisraʾel|Yisřāʾél]]; ponen el incienso ante ti y la ofrenda entera sobre tu altar*» (Deuteronomio 33:10).
+«*Enseñan tus juicios a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y tu Tōřāh a [[Yisraʾel|YisřāʾÉl]]; ponen el incienso ante ti y la ofrenda entera sobre tu altar*» (Deuteronomio 33:10).
 
 ==Enseñar va primero.== Un **nāvīʾ** lo repite: «*los labios del kohén guardan la **daʿath**, y en su boca se busca la Tōřāh*» (Malaquías 2:7). Le enseña al pueblo a separar lo que está puesto aparte de lo que es de todos los días (Levítico 10:10-11). Es un trabajo de **bīnāh**.
 
 ## El primero
 
-El primer kohén de la Biblia no es de [[Yisraʾel|Yisřāʾél]]. [[ʾAvram|ʾAvřām]] vuelve de una batalla. Un rey le sale al encuentro con pan y vino: [[Malki-tsedeq|Malkī-Tsèdèq]], rey de [[Shalem|Shālém]], «*kohén de **ʾÉl ʿÈlyōn***» (Génesis 14:18). Lo bendice, y sale del relato.
+El primer kohén de la Biblia no es de [[Yisraʾel|YisřāʾÉl]]. [[ʾAvram|ʾAvřām]] vuelve de una batalla. Un rey le sale al encuentro con pan y vino: [[Malki-tsedeq|Malkī-Tsèdèq]], rey de [[Shalem|Shālém]], «*kohén de **ʾÉl ʿÈlyōn***» (Génesis 14:18). Lo bendice, y sale del relato.
 
 Todavía no hay Templo, ni ley, ni tribu de [[Lewi|Léwī]]. ==La función está antes que la institución.== Otros pueblos también tienen sus kohănīm: [[Yosef-fils-de-Yaʿaqov|Yōséf]] se casa con la hija del de la ciudad de [[ʾOn-ville-de-Mitsrayim|ʾŌn]] (Génesis 41:45), y el suegro de [[Mosheh|Moshèh]] es kohén de [[Midyan|Midyān]] (Éxodo 3:1).
 

@@ -29,3 +29,5 @@ Yimnāʿ（イィㇺナーʿァ）は[[Ḥotam-fils-de-Ḥever|Ḥōthām]]（ʿ
 ## Source
 
 3234 · יִמְנָע
+
+Nature : personne

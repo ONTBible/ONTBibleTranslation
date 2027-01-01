@@ -19,7 +19,7 @@ Er gibt alles zurück. Seine Mutter hatte dieses Silber **YHWH** versprochen, um
 
 ## Ein Heiligtum im eigenen Haus
 
-Mīkhāh hat ein Haus der **ʾĕlohīm**, eine eigene Kultstätte. Er macht einen *ʾéfōd*, einen Gegenstand, mit dem man Gott befragt, und *tərāfīm*, Figuren, die man zu Hause aufbewahrt. Er nimmt einen seiner Söhne als **kohén** (*Richter* 17:5). Die Erzählung kommentiert: „*In jenen Tagen gab es keinen **mèlèkh** in [[Yisraʾel|Yisřāʾél]]; jeder tat, was in seinen Augen recht war*“ (*Richter* 17:6).
+Mīkhāh hat ein Haus der **ʾĕlohīm**, eine eigene Kultstätte. Er macht einen *ʾéfōd*, einen Gegenstand, mit dem man Gott befragt, und *tərāfīm*, Figuren, die man zu Hause aufbewahrt. Er nimmt einen seiner Söhne als **kohén** (*Richter* 17:5). Die Erzählung kommentiert: „*In jenen Tagen gab es keinen **mèlèkh** in [[Yisraʾel|YisřāʾÉl]]; jeder tat, was in seinen Augen recht war*“ (*Richter* 17:6).
 
 Ein junger Mann aus [[Lewi|Léwī]] kommt von [[Beit-Leḥem|Béth Lèḥèm]] her vorbei. Er sucht einen Ort, an dem er sich niederlassen kann. Mīkhāh bietet ihm zehn Silberstücke im Jahr, Kleider und das Essen. Er ist begeistert: „*Jetzt weiß ich, dass **YHWH** mir Gutes tun wird, denn ich habe den Mann aus [[Lewi|Léwī]] als **kohén***“ (*Richter* 17:13).
 
@@ -44,7 +44,7 @@ Vier weitere Personen tragen ihn.
 - [[Mikhah|Mīkhāh von Mōřèshèth]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh, Sohn von Məfīvoshèth]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh, Sohn von Shimʿī]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, Sohn von ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, Sohn von ʿUzzīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -57,3 +57,5 @@ Vier weitere Personen tragen ihn.
 — · מִיכָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4318 gehört ihnen allen.
+
+Nature : personne

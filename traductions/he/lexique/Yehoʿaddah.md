@@ -34,3 +34,5 @@
 ## Source
 
 3085 · יְהוֹעַדָּה
+
+Nature : personne

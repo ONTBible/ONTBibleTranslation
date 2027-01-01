@@ -1,4 +1,4 @@
-# Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父
+# ShəmaʿYāhū（シェ˘マʿァヤーフー）、DəlāYāhū（デ˘ラ゚ーヤーフー）の父
 
 ## 発音
 
@@ -12,26 +12,26 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 高官の父
 
-Shəmaʿyāhū（シェ˘マʿァヤーフー）には、宮廷にいる息子がいます。[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（デ˘ラ゚ーヤーフー）です。この息子は、[[Barukh|Bāřūkh]]（バールーッㇷ）の朗読のことを知らされる人々の一人で（*エレミヤ書* 36:12）、のちに、巻物を焼かないようにと**mèlèkh**（メレ゚ッㇸ）に願います。
+ShəmaʿYāhū（シェ˘マʿァヤーフー）には、宮廷にいる息子がいます。[[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]]（デ˘ラ゚ーヤーフー）です。この息子は、[[Barukh|Bāřūkh]]（バールーッㇷ）の朗読のことを知らされる人々の一人で（*エレミヤ書* 36:12）、のちに、巻物を焼かないようにと**mèlèkh**（メレ゚ッㇸ）に願います。
 
-同じころ、この**mèlèkh**（メレ゚ッㇸ）に殺された男[[ʾUriyyahu|ʾŪřiyyāhū]]（ウーリッヤーフー）の父も、[[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]（シェ˘マʿァヤーフー）といいます。同じ人だと言えるものは何もありません。
+同じころ、この**mèlèkh**（メレ゚ッㇸ）に殺された男[[ʾUriyyahu|ʾŪřiYYāhū]]（ウーリッヤーフー）の父も、[[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū]]（シェ˘マʿァヤーフー）といいます。同じ人だと言えるものは何もありません。
 
 ## あわせて読む
 
-息子：[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]（デ˘ラ゚ーヤーフー）。
+息子：[[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]]（デ˘ラ゚ーヤーフー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、ʾŪřiYYāhū（ウーリッヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Shəmaʿyāhū（シェ˘マʿァヤーフー）には、宮廷にいる息子�
 — · שְׁמַעְיָהוּ
 
 この名を持つ人は何人もいます。8098番は、その全員に共通の番号です。
+
+Nature : personne

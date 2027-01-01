@@ -31,3 +31,5 @@
 ## Source
 
 5540 · סֶלֶד
+
+Nature : personne

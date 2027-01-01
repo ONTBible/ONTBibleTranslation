@@ -27,7 +27,7 @@ The same list comes back twice in *1 Chronicles*. The first time, we do read ʾ�
 
 House: [[Dawid|Dāwid]], the father.
 
-Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] and [[ʾElishuaʿ|ʾĔlīshūaʿ]], and others.
+Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] and [[ʾElishuaʿ|ʾĔlīshūaʿ]], and others.
 
 ## The same name
 
@@ -47,3 +47,5 @@ Two other people bear it.
 — · אֶלְיָדָע
 
 Several people bear this name; the number 450 belongs to all of them.
+
+Nature : personne

@@ -51,10 +51,6 @@ Black American women who are theologians, Delores Williams among them, have read
 - [BibleHub, *Genesis* 16:1](https://biblehub.com/genesis/16-1.htm), for “handmaid”, “servant” and “slave” in English Bibles.
 - Wikipedia, [“Hagar”](https://en.wikipedia.org/wiki/Hagar) and [“Delores S. Williams”](https://en.wikipedia.org/wiki/Delores_S._Williams), for the readings of Black American theologians.
 
-## Formes
-
-shəfāḥōth
-
 ## Source
 
 8198 · שִׁפְחָה

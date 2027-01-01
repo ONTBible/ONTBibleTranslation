@@ -13,13 +13,13 @@
 
 ## ただ一人のḤizqī（ʿヒㇲ゙ʿキー）
 
-この語根は、[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）王の名のような、もっと長い名の中に見つかります。この短い形の名を持つ人は、聖書全体で一人だけです。[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の息子で、いっしょに名を挙げられる七人兄弟の三番目です（*歴代誌上* 8:17-18）。この章は兄弟たちを、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んだ[[Binyamin|Binyāmin]]（ビンヤーミン）の家の長たちの中に数えます（*歴代誌上* 8:28）。
+この語根は、[[Ḥizqiyyahu|ḤizqiYYāhū]]（ʿヒㇲ゙ʿキッヤーフー）王の名のような、もっと長い名の中に見つかります。この短い形の名を持つ人は、聖書全体で一人だけです。[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）の息子で、いっしょに名を挙げられる七人兄弟の三番目です（*歴代誌上* 8:17-18）。この章は兄弟たちを、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んだ[[Binyamin|Binyāmin]]（ビンヤーミン）の家の長たちの中に数えます（*歴代誌上* 8:28）。
 
 ## あわせて読む
 
 家：父[[ʾElpaʿal|ʾÈlpaʿal]]（エㇽ゚パʿアㇽ゚）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@
 ## Source
 
 2395 · חִזְקִי
+
+Nature : personne

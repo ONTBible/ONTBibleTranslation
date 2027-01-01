@@ -10,7 +10,7 @@
 
 ## How do you say “the youngest”?
 
-[[Shemuʾel|Shəmūʾél]] is looking for a king among eight brothers. One is missing: “*there remains* ha-qātān”, says the father, “*the little one*” (1 Samuel 16:11). English would say: the youngest.
+[[Shemuʾel|ShəmūʾÉl]] is looking for a king among eight brothers. One is missing: “*there remains* ha-qātān”, says the father, “*the little one*” (1 Samuel 16:11). English would say: the youngest.
 
 English has *-er* and *-est*, *more* and *most*. Biblical Hebrew has no such forms. It manages in other ways:
 
@@ -24,7 +24,7 @@ And it has *məʾod* (מְאֹד), which comes after a thing to say that there i
 
 *Məʾod* is almost always translated “very”. But two verses show what it was at the start.
 
-The *Shəmaʿ* asks you to love **YHWH** with all your **lévāv**, with all your **nèfèsh**, and *bə-khol məʾodèkhā*, “*with all your* məʾod” (Deuteronomy 6:5). And of one king only, [[Yoʾshiyyahu|Yoʾshiyyāhū]], it will be said that he did it, with the same three words (2 Kings 23:25).
+The *Shəmaʿ* asks you to love **YHWH** with all your **lévāv**, with all your **nèfèsh**, and *bə-khol məʾodèkhā*, “*with all your* məʾod” (Deuteronomy 6:5). And of one king only, [[Yoʾshiyyahu|YoʾshiYYāhū]], it will be said that he did it, with the same three words (2 Kings 23:25).
 
 You cannot say “with all your very”. Here, *məʾod* is a noun: ==abundance, strength==, everything a person has to draw on. The King James Version says “with all thy might”, and other English Bibles say “strength”.
 
@@ -44,7 +44,7 @@ When *məʾod* is not enough, you say it twice. That happens twelve times in the
 
 - The waters of the **mabbūl** rise *məʾod məʾod*, and the high mountains disappear (Genesis 7:19).
 - **ʾÉl Shadday** promises [[ʾAvram|ʾAvřām]] to multiply him *bi-mʾod məʾod* (Genesis 17:2).
-- In [[Mitsrayim|Mitsřayim]], the sons of [[Yisraʾel|Yisřāʾél]] become so many that the land is full of them (Exodus 1:7).
+- In [[Mitsrayim|Mitsřayim]], the sons of [[Yisraʾel|YisřāʾÉl]] become so many that the land is full of them (Exodus 1:7).
 
 So the word is neither good nor bad. It measures.
 

@@ -15,7 +15,7 @@ The *h* is a ==hé==: a real breath, like the *h* of “house”. English has th
 
 ==But here the waw does something more==: in the **shémōth** that carry the Name, it does not sound like a consonant at all. It carries ==a vowel==.
 
-- 841 times, it carries the sound “oo”: *Yiřməyāhū*, *Yəshaʿyāhū*.
+- 841 times, it carries the sound “oo”: *YiřməYāhū*, *YəshaʿYāhū*.
 - 586 times, it carries the sound “oh”: *Yəhōshuaʿ*, *Yəhōnāthān*.
 
 So the *o* of *Yəhō-* and the *u* of *-yahu* were ==not added to the consonants: they are the third letter itself==. People speak of a skeleton of four consonants. In fact ==two of them sound==, the yod and the first hé; ==one has become a vowel==, the waw; and ==one is silent==, the final hé.
@@ -71,12 +71,12 @@ The Name is written יְהוִה, with those vowels, 306 times; 301 times, אֲ�
 
 ==A name does not change its vowels because of its neighbor.== A reading instruction does. No learned treatise is needed to show it. It is in the text, and you only have to count.
 
-What remains, then, is what the Name left ==where no one thought of covering it==: in the **shémōth**. A father who calls his son *Yiřməyāhū* is not reciting the Name — he is using a piece of it, and this piece has come through the centuries uncovered, in everyone's mouth.
+What remains, then, is what the Name left ==where no one thought of covering it==: in the **shémōth**. A father who calls his son *YiřməYāhū* is not reciting the Name — he is using a piece of it, and this piece has come through the centuries uncovered, in everyone's mouth.
 
 - At the front, *yəhō-*, 586 times: *Yəhōshuaʿ*, *Yəhōnāthān*, *Yəhōshāfāt*.
 - At the front, *yō-*, nearly 400 times: *Yōnāthān*, *Yōʾāv*.
-- At the end, *-yāhū*, 841 times: *Yiřməyāhū*, *Yəshaʿyāhū*.
-- At the end, *-yāh*, more than 700 times: *Shəmaʿyāh*.
+- At the end, *-yāhū*, 841 times: *YiřməYāhū*, *YəshaʿYāhū*.
+- At the end, *-yāh*, more than 700 times: *ShəmaʿYāh*.
 
 The short piece is still alive. When a Rasta says *Jah*, he is saying a short form of this same name.
 
@@ -114,7 +114,7 @@ The dot in the last hé is a ==mappiq==: it says that the letter is heard. The s
 
 ### What supports it
 
-- ==*Yāhū* is in the **shémōth**.== If the last hé drops, the small *a* no longer has a reason to be there: *Yāhūah* gives *Yāhū*, the very form carried by *Yiřməyāhū* and *Yəshaʿyāhū*.
+- ==*Yāhū* is in the **shémōth**.== If the last hé drops, the small *a* no longer has a reason to be there: *Yāhūah* gives *Yāhū*, the very form carried by *YiřməYāhū* and *YəshaʿYāhū*.
 - ==This ending exists.== The Hebrew text has 68 words that close on a sounded hé and its small *a*.
 - ==A known **shém** seems to have gone this way.== Beside *Yéshūaʿ* (יֵשׁוּעַ), we find *Yéshū* (ישו), without the ayin or its small *a*. An ossuary from the region of Jerusalem, from before the year 70, has the two forms side by side. The comparison with the Name is an idea of the ONT.
 - ==*Yāhū* could be a complete form.== A. Cowley, who published the papyri of Elephantine, takes their יהו for an older form of the Name, and not for its abbreviation.
@@ -158,4 +158,4 @@ la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH ·
 
 3068 · יְהוָה
 
-Nature : mot
+Nature : nom divin

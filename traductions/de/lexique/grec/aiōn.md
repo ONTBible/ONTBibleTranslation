@@ -16,7 +16,7 @@ Ein Menschenleben, von der Geburt bis zum Tod: Das ist für die alten griechisch
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat die Verwendung festgelegt. An 307 von 321 verglichenen Stellen hat das Hebräische (**ʿōlām** / עוֹלָם | *aiōn* / αἰών). Hinter dem Griechisch dieser Bücher hört man dieses Wort.
 
-Der **ʿōlām** blickt in beide Richtungen. Nach hinten ist er die alte Zeit: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] spricht von den **nəvīʾīm** „*seit dem* aiōn“ (*Lukas* 1:70). Nach vorn ist er eine Zeit, deren Ende man nicht sieht. Wie lang sie ist, hängt davon ab, wovon man spricht. Der Sklave, der nicht fortgehen will, wird seinem Herrn *lə-ʿōlām* dienen (*Exodus* 21:6): ein Leben lang.
+Der **ʿōlām** blickt in beide Richtungen. Nach hinten ist er die alte Zeit: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] spricht von den **nəvīʾīm** „*seit dem* aiōn“ (*Lukas* 1:70). Nach vorn ist er eine Zeit, deren Ende man nicht sieht. Wie lang sie ist, hängt davon ab, wovon man spricht. Der Sklave, der nicht fortgehen will, wird seinem Herrn *lə-ʿōlām* dienen (*Exodus* 21:6): ein Leben lang.
 
 „*Zum* aiōn *hin*“, *eis ton aiōna*, so sagt das Griechische *lə-ʿōlām*. Wer von diesem Wasser trinkt, „*wird keinen Durst mehr haben, zum* aiōn *hin*“ (*Johannes* 4:14). Wir würden sagen: „nie mehr“. Will man noch weiter gehen, setzt man das Wort in den Plural: „*Er wird als König herrschen über das Haus von* [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], *zu den* aiōnes *hin*“ (*Lukas* 1:33).
 

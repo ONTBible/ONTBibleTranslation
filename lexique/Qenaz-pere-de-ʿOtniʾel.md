@@ -1,4 +1,4 @@
-# Qənaz, père de ʿOthnīʾél
+# Qənaz, père de ʿOthnīʾÉl
 
 ## Prononciation
 
@@ -13,11 +13,11 @@
 
 ## Un nom dans la phrase de son fils
 
-Qənaz ne fait rien dans le récit. On le nomme pour dire qui est [[ʿOtniʾel|ʿOthnīʾél]], l'homme qui prend [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] (*Josué* 15:17), puis le premier juge de [[Yisraʾel|Yisřāʾél]] (*Juges* 3:9). *1 Chroniques* 4:13 lui donne un second fils, [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Qənaz ne fait rien dans le récit. On le nomme pour dire qui est [[ʿOtniʾel|ʿOthnīʾÉl]], l'homme qui prend [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] (*Josué* 15:17), puis le premier juge de [[Yisraʾel|YisřāʾÉl]] (*Juges* 3:9). *1 Chroniques* 4:13 lui donne un second fils, [[Serayah-fils-de-Qenaz|SəřāYāh]].
 
 ## Frère de Kālév ?
 
-Le texte dit : « [[ʿOtniʾel|ʿOthnīʾél]]*, fils de Qənaz, frère de [[Kalev|Kālév]]* ». En hébreu comme en français, on peut l'entendre de deux façons. Le frère de [[Kalev|Kālév]] est Qənaz, et [[ʿOtniʾel|ʿOthnīʾél]] a épousé sa cousine. Ou bien c'est [[ʿOtniʾel|ʿOthnīʾél]], et il a épousé sa nièce. *Juges* 1:13 ajoute « *plus jeune que lui* », sans lever le doute.
+Le texte dit : « [[ʿOtniʾel|ʿOthnīʾÉl]]*, fils de Qənaz, frère de [[Kalev|Kālév]]* ». En hébreu comme en français, on peut l'entendre de deux façons. Le frère de [[Kalev|Kālév]] est Qənaz, et [[ʿOtniʾel|ʿOthnīʾÉl]] a épousé sa cousine. Ou bien c'est [[ʿOtniʾel|ʿOthnīʾÉl]], et il a épousé sa nièce. *Juges* 1:13 ajoute « *plus jeune que lui* », sans lever le doute.
 
 ## Les Qənizzī
 
@@ -29,7 +29,7 @@ Sa maison : [[Yefunneh-pere-de-Kalev|Yəfunnèh]] son père.
 
 Son frère : [[Kalev|Kālév]].
 
-Ses enfants : [[ʿOtniʾel|ʿOthnīʾél]] et [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Ses enfants : [[ʿOtniʾel|ʿOthnīʾÉl]] et [[Serayah-fils-de-Qenaz|SəřāYāh]].
 
 ## Le même nom
 
@@ -50,3 +50,5 @@ Deux autres personnes le portent.
 — · קְנַז
 
 Plusieurs personnes portent ce nom ; le numéro 7073 est le leur à toutes.
+
+Nature : personne

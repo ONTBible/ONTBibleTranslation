@@ -14,7 +14,7 @@
 
 ## 四番目
 
-Mishmannāh（ミㇱマンナー）について分かっているのは、部族と順番です。[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに来た[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の長たちの「*四番目*」です（*歴代誌上* 12:11 (12:10)）。[[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）が三番目、[[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]（イィㇽメ˘ヤー）が五番目です。
+Mishmannāh（ミㇱマンナー）について分かっているのは、部族と順番です。[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに来た[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の長たちの「*四番目*」です（*歴代誌上* 12:11 (12:10)）。[[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）が三番目、[[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]]（イィㇽメ˘ヤー）が五番目です。
 
 [[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族は、[[Yarden|Yařdén]]（ヤㇽデーン）の東によい牧草地を持ち、家畜もたくさんいます（*民数記* 32:1）。この男たちはその家畜を置いて、[[Dawid|Dāwid]]（ダーウィㇳ゙）が身を隠している荒れ野へ来たのです。
 
@@ -27,3 +27,5 @@ Mishmannāh（ミㇱマンナー）について分かっているのは、部族
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

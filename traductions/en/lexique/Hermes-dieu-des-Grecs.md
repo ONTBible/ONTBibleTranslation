@@ -47,3 +47,5 @@ The one named with him: [[Zeus]]. The town: [[Lustra|Lustra]]. The man who leaps
 G2060 · Ἑρμῆς
 
 This name comes to us only from the Greek.
+
+Nature : dieu

@@ -20,7 +20,7 @@ Géřāʾ is the fourth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin
 
 ## “Son of Géřāʾ”
 
-In the time of the **shofətīm**, [[Yisraʾel|Yisřāʾél]] pays tribute to [[ʿEglon|ʿÈglōn]], **mèlèkh** of [[Moʾav|Mōʾāv]]. The man who carries it is “[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*, son of Géřāʾ*”, a left-handed man of the tribe of [[Binyamin|Binyāmin]]. He hides a sword under his clothes and kills the king (*Judges* 3:15-21).
+In the time of the **shofətīm**, [[Yisraʾel|YisřāʾÉl]] pays tribute to [[ʿEglon|ʿÈglōn]], **mèlèkh** of [[Moʾav|Mōʾāv]]. The man who carries it is “[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*, son of Géřāʾ*”, a left-handed man of the tribe of [[Binyamin|Binyāmin]]. He hides a sword under his clothes and kills the king (*Judges* 3:15-21).
 
 Centuries separate the two men. “Son of Géřāʾ” may mean here “from the family of Géřāʾ”, unless [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]'s father bore the same name as the ancestor. In [[Dawid|Dāwid]]'s time, there is still a Géřāʾ in the tribe: his son [[Shimʿi-fils-de-Geraʾ|Shimʿī]] insults the **mèlèkh** as he flees (*2 Samuel* 16:5).
 
@@ -28,7 +28,7 @@ Centuries separate the two men. “Son of Géřāʾ” may mean here “from the
 
 House: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the father.
 
-Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 Perhaps his descendant: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
 
@@ -52,3 +52,5 @@ Three other people bear it.
 — · גֵּרָא
 
 Several people bear this name; the number 1617 belongs to all of them.
+
+Nature : personne

@@ -37,3 +37,5 @@ Appiou Foron（娅普皮梧·福喽恩）离 [[Rome|Rōmē]]（喽¯梅¯）有�
 ## Source
 
 G675 · Ἀππίου Φόρον
+
+Nature : lieu

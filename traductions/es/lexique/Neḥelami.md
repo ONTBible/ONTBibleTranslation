@@ -12,15 +12,15 @@
 
 ## Una palabra donde se oye «sueño»
 
-Es el sobrenombre de [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]], un exiliado de [[Bavel|Bāvèl]] que habla en nombre de **YHWH** sin haber sido enviado (*Jeremías* 29:31). El capítulo lo repite tres veces.
+Es el sobrenombre de [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]], un exiliado de [[Bavel|Bāvèl]] que habla en nombre de **YHWH** sin haber sido enviado (*Jeremías* 29:31). El capítulo lo repite tres veces.
 
-Ahora bien, en esta palabra, un oído hebreo oye *ḥālam*, «soñar». Y la carta de [[Yirmeyahu|Yiřməyāhū]], un poco más arriba, ponía justamente en guardia a los exiliados: «*No escuchen los sueños que ustedes sueñan*» (*Jeremías* 29:8).
+Ahora bien, en esta palabra, un oído hebreo oye *ḥālam*, «soñar». Y la carta de [[Yirmeyahu|YiřməYāhū]], un poco más arriba, ponía justamente en guardia a los exiliados: «*No escuchen los sueños que ustedes sueñan*» (*Jeremías* 29:8).
 
-¿Es un juego de palabras, como si se dijera «[[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]] el soñador»? ¿O un verdadero nombre de lugar, caído en el olvido? El texto no lo dice.
+¿Es un juego de palabras, como si se dijera «[[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]] el soñador»? ¿O un verdadero nombre de lugar, caído en el olvido? El texto no lo dice.
 
 ## Ver también
 
-El hombre que lleva este sobrenombre: [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]]. Aquel a quien quiere hacer callar: [[Yirmeyahu|Yiřməyāhū]].
+El hombre que lleva este sobrenombre: [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]]. Aquel a quien quiere hacer callar: [[Yirmeyahu|YiřməYāhū]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ El hombre que lleva este sobrenombre: [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]].
 ## Source
 
 5161 · נֶחֱלָמִי
+
+Nature : personne

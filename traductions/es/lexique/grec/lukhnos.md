@@ -18,7 +18,7 @@ Sirve para buscar. ¿Qué mujer, pregunta [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], si
 
 ### *Néř*
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 24 de los 29 usos comparados traducen (*néř* / נֵר | *lukhnos* / λύχνος), la lámpara. Es la que todavía no se ha apagado cuando [[Shemuʾel|Shəmūʾél]] está acostado en el Templo, donde está el arca (*1 Samuel* 3:3).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 24 de los 29 usos comparados traducen (*néř* / נֵר | *lukhnos* / λύχνος), la lámpara. Es la que todavía no se ha apagado cuando [[Shemuʾel|ShəmūʾÉl]] está acostado en el Templo, donde está el arca (*1 Samuel* 3:3).
 
 ### Lámparas que son alguien
 

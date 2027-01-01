@@ -8,7 +8,7 @@
 
 The rains no longer come, and the rivers drop. Hope goes away, and people are left with nothing. Greek then says that the rain, or hope, (*epileipō* / ἐπιλείπω) them: ==the thing fails someone==. *Leipō*, inside this verb, is “to leave”.
 
-The letter to the Hebrews says it of time. It has just told of several lives of trust, and too many are left: “*for time* epileipsei *me to tell of* [[Gidʿon|Gidʿōn]], *of* [[Baraq|Bāřāq]], *of* [[Shimshon|Shimshōn]], *of* [[Yiftaḥ|Yiftāḥ]], *of* [[Dawid|Dāwid]] *and of* [[Shemuʾel|Shəmūʾél]], *and of the* **nəvīʾīm**” (*Hebrews* 11:32).
+The letter to the Hebrews says it of time. It has just told of several lives of trust, and too many are left: “*for time* epileipsei *me to tell of* [[Gidʿon|Gidʿōn]], *of* [[Baraq|Bāřāq]], *of* [[Shimshon|Shimshōn]], *of* [[Yiftaḥ|Yiftāḥ]], *of* [[Dawid|Dāwid]] *and of* [[Shemuʾel|ShəmūʾÉl]], *and of the* **nəvīʾīm**” (*Hebrews* 11:32).
 
 ## How we know this
 

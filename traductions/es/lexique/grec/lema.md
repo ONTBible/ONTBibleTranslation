@@ -10,7 +10,7 @@ A la hora novena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grita con voz fuerte: «¿�
 
 Los dos relatos que la conservan la traducen enseguida. *Mateo* pone *hinati*, «por qué»; *Marcos* pone *eis ti*, «con vistas a qué» (*Marcos* 15:34).
 
-==El grito retoma el comienzo de un salmo==: «*Mi* **ʾÉl**, *mi* **ʾÉl**, *¿por qué me has abandonado?*» El hebreo dice ahí (*lāmāh* / לָמָה), hecho de *lə-*, «para», y de *māh*, «qué» (*Salmos* 22:2 (22:1)). El verbo que sigue, *sabakhthani*, es arameo. Algunos de los presentes dicen que llama a [[ʾEliyyahu|ʾÉliyyāhū]] (*Mateo* 27:47), porque *ēli* se parece a ese **shém**.
+==El grito retoma el comienzo de un salmo==: «*Mi* **ʾÉl**, *mi* **ʾÉl**, *¿por qué me has abandonado?*» El hebreo dice ahí (*lāmāh* / לָמָה), hecho de *lə-*, «para», y de *māh*, «qué» (*Salmos* 22:2 (22:1)). El verbo que sigue, *sabakhthani*, es arameo. Algunos de los presentes dicen que llama a [[ʾEliyyahu|ʾÉliYYāhū]] (*Mateo* 27:47), porque *ēli* se parece a ese **shém**.
 
 ## Cómo lo sabemos
 

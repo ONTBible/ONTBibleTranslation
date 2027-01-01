@@ -30,7 +30,7 @@ From there, [[Dawid|Dāwid]] attacks peoples of the desert, toward [[Mitsrayim|M
 
 ## Sent away before the battle
 
-The [[Pelishtim|Pəlishtīm]] gather against [[Yisraʾel|Yisřāʾél]]. ʾĀkhīsh wants to take [[Dawid|Dāwid]] along and promises to make him the keeper of his head, that is, his personal guard (*1 Samuel* 28:2). The two men march at the rear of the army.
+The [[Pelishtim|Pəlishtīm]] gather against [[Yisraʾel|YisřāʾÉl]]. ʾĀkhīsh wants to take [[Dawid|Dāwid]] along and promises to make him the keeper of his head, that is, his personal guard (*1 Samuel* 28:2). The two men march at the rear of the army.
 
 The **sāřīm** of the [[Pelishtim|Pəlishtīm]], their commanders, refuse. They fear that [[Dawid|Dāwid]] may turn against them in the middle of the fighting. ʾĀkhīsh defends him, then gives way. He swears by **YHWH** that he has found nothing bad in him. He even says to him: “*You are **tōv** in my eyes like a **malʾākh** of **ʾĔlohīm***” (*1 Samuel* 29:9). A **malʾākh** is a messenger. The next day, at dawn, [[Dawid|Dāwid]] goes away.
 
@@ -53,3 +53,5 @@ House: [[Maʿokh|Māʿōkh]], the father.
 ## Source
 
 397 · אָכִישׁ
+
+Nature : personne

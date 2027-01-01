@@ -14,13 +14,13 @@
 
 ## Der Name eines Stammes, getragen von einem Torhüter
 
-Der erste Yissākhāř hat einem der Stämme von [[Yisraʾel|Yisřāʾél]] seinen Namen gegeben. Dieser hier ist nicht aus diesem Stamm. Er wird zu den Leuten von [[Lewi|Léwī]] gezählt, die im Heiligtum dienen. Als siebter Sohn von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] hütet er die Tore mit seinem Vater und seinen sieben Brüdern (*1. Chronik* 26:5).
+Der erste Yissākhāř hat einem der Stämme von [[Yisraʾel|YisřāʾÉl]] seinen Namen gegeben. Dieser hier ist nicht aus diesem Stamm. Er wird zu den Leuten von [[Lewi|Léwī]] gezählt, die im Heiligtum dienen. Als siebter Sohn von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] hütet er die Tore mit seinem Vater und seinen sieben Brüdern (*1. Chronik* 26:5).
 
 ## Siehe auch
 
 Das Haus: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], der Vater.
 
-Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]] und [[Peʿulletay|Pəʿulləthay]].
+Die Brüder: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]] und [[Peʿulletay|Pəʿulləthay]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · יִשָּׂשכָר
 
 Mehrere Personen tragen diesen Namen; die Nummer 3485 gehört ihnen allen.
+
+Nature : personne

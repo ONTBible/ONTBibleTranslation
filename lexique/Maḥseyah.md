@@ -1,4 +1,4 @@
-# Maḥséyāh
+# MaḥséYāh
 
 ## Prononciation
 
@@ -9,17 +9,17 @@
 
 ## Le **Shém**
 
-(*Maḥséyāh* / מַחְסֵיָה) veut dire « Yāh est un refuge ». *Yāh* est une forme courte de **YHWH**. Un *maḥsèh*, c'est l'abri où l'on court quand l'orage éclate.
+(*MaḥséYāh* / מַחְסֵיָה) veut dire « Yāh est un refuge ». *Yāh* est une forme courte de **YHWH**. Un *maḥsèh*, c'est l'abri où l'on court quand l'orage éclate.
 
 ## Le grand-père de deux frères
 
-Maḥséyāh est le père de [[Neriyyahu|Néřiyyāh]]. Il a deux petits-fils proches de [[Yirmeyahu|Yiřməyāhū]], et c'est à propos de l'un, puis de l'autre, qu'on le nomme.
+MaḥséYāh est le père de [[Neriyyahu|NéřiYYāh]]. Il a deux petits-fils proches de [[Yirmeyahu|YiřməYāhū]], et c'est à propos de l'un, puis de l'autre, qu'on le nomme.
 
-[[Barukh|Bāřūkh]] reçoit l'acte d'achat du champ d'[[ʿAnatot|ʿĂnāthōth]]. Devant témoins, on écrit son nom complet, jusqu'au grand-père (*Jérémie* 32:12). [[Serayah-fils-de-Neriyyah|Səřāyāh]], lui, accompagne le **mèlèkh** à [[Bavel|Bāvèl]]. Il emporte un rouleau qu'il doit lire là-bas, puis jeter dans le [[Prat|Pəřāth]] avec une pierre attachée (*Jérémie* 51:59-63).
+[[Barukh|Bāřūkh]] reçoit l'acte d'achat du champ d'[[ʿAnatot|ʿĂnāthōth]]. Devant témoins, on écrit son nom complet, jusqu'au grand-père (*Jérémie* 32:12). [[Serayah-fils-de-Neriyyah|SəřāYāh]], lui, accompagne le **mèlèkh** à [[Bavel|Bāvèl]]. Il emporte un rouleau qu'il doit lire là-bas, puis jeter dans le [[Prat|Pəřāth]] avec une pierre attachée (*Jérémie* 51:59-63).
 
 ## Voir aussi
 
-Son fils : [[Neriyyahu|Néřiyyāh]].
+Son fils : [[Neriyyahu|NéřiYYāh]].
 
 ## D'où nous le savons
 
@@ -29,3 +29,5 @@ Son fils : [[Neriyyahu|Néřiyyāh]].
 ## Source
 
 4271 · מַחְסֵיָה
+
+Nature : personne

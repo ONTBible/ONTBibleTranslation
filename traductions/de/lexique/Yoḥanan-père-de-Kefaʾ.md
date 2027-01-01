@@ -33,7 +33,7 @@ Bei *Johannes* heißt er auf Griechisch (*Iōannēs* / Ἰωάννης), aber ma
 
 Der Sohn: [[Kéfāʾ]].
 
-Derselbe **shém**, von anderen getragen: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von Zəkhařyāh]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]].
+Derselbe **shém**, von anderen getragen: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von ZəkhařYāh]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]].
 
 Der **nāvīʾ**, dessen Namen *Matthäus* ihm gibt: [[Yōnāh]].
 
@@ -46,12 +46,12 @@ Zwölf weitere Personen tragen ihn.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, Sohn von Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, Sohn von Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, Sohn von Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, Sohn von Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, Sohn von YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, Sohn von ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, Sohn von ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, Sohn von ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, das achte der Oberhäupter von Gād]]
 
 ## Woher wir das wissen
@@ -65,3 +65,5 @@ Zwölf weitere Personen tragen ihn.
 G2491 · Ἰωάννης
 
 Den Namen gibt es auf Hebräisch (3110), aber für andere Männer, zuerst für Yōḥānān, Sohn von Qāřéaḥ. Dieser hier ist uns nur aus dem Griechischen bekannt, Ἰωάννου.
+
+Nature : personne

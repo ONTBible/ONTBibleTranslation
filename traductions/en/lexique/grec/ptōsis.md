@@ -12,7 +12,7 @@ The (*ptōsis* / πτῶσις) is the fall, from the verb *piptō*, “to fall�
 
 A house built on sand takes the rain, the torrents and the winds, “*and it fell, and its* ptōsis *was great*” (*Matthew* 7:27).
 
-The other fall touches people. In the Temple, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] says to [[Miryam-mère-de-Yeshuaʿ|Miřyām]], about the child: “*this one is placed for the* ptōsin *and the rising of many in* [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:34). The verse does not say whether the same people fall and rise, or some the one and some the other.
+The other fall touches people. In the Temple, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] says to [[Miryam-mère-de-Yeshuaʿ|Miřyām]], about the child: “*this one is placed for the* ptōsin *and the rising of many in* [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:34). The verse does not say whether the same people fall and rise, or some the one and some the other.
 
 ## How we know this
 

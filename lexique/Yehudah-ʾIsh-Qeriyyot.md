@@ -35,7 +35,7 @@ Il est l'un des Douze (Marc 3:19). C'est lui qui garde ==la caisse commune== —
 
 Il va trouver les grands **kohănīm** pour le leur livrer, et ils lui promettent de l'argent (Marc 14:10-11). Matthieu dit le compte : « *que voulez-vous me donner ?* » — et ils lui ==pèsent== trente pièces d'argent (Matthieu 26:15).
 
-C'est le prix que nomme [[Zekharyah-le-naviʾ|Zəkhařyāh]] : « *ils pesèrent mon salaire : trente pièces d'argent* » (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Zacharie 11:12. Et le verset suivant les fait jeter ==dans la maison de **YHWH**, au potier==.
+C'est le prix que nomme [[Zekharyah-le-naviʾ|ZəkhařYāh]] : « *ils pesèrent mon salaire : trente pièces d'argent* » (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Zacharie 11:12. Et le verset suivant les fait jeter ==dans la maison de **YHWH**, au potier==.
 
 ## La bouchée, et la nuit
 
@@ -53,7 +53,7 @@ Luc le présente d'un verbe : il ==devint== traître (*hos egeneto prodotēs*, L
 
 Matthieu en raconte une. Voyant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] condamné, il est pris de regret, rapporte les trente pièces et dit : « *j'ai* **ḥātāʾ** *en livrant un sang innocent* » — le grec dit *hēmarton*, le verbe par lequel la Septante rend **ḥātāʾ** dans la grande majorité des cas. On lui répond : « *que nous importe ? À toi de voir.* »
 
-Il jette l'argent dans le sanctuaire, s'en va et se pend. Les grands **kohănīm** ne peuvent pas le verser au trésor — le grec dit *korbanas*, de l'hébreu *qořbān* — puisque c'est ==le prix d'un sang== ; ils en achètent le champ du potier, pour y enterrer les étrangers, et on l'appelle ==le champ du sang== (Matthieu 27:3-8). Matthieu rapporte la parole à [[Yirmeyahu|Yiřməyāhū]] ; les mots qu'il cite sont, pour l'essentiel, ceux de Zacharie 11:12-13.
+Il jette l'argent dans le sanctuaire, s'en va et se pend. Les grands **kohănīm** ne peuvent pas le verser au trésor — le grec dit *korbanas*, de l'hébreu *qořbān* — puisque c'est ==le prix d'un sang== ; ils en achètent le champ du potier, pour y enterrer les étrangers, et on l'appelle ==le champ du sang== (Matthieu 27:3-8). Matthieu rapporte la parole à [[Yirmeyahu|YiřməYāhū]] ; les mots qu'il cite sont, pour l'essentiel, ceux de Zacharie 11:12-13.
 
 Les *Gəvūřōth ha-Nəvīʾīm* en racontent une autre. C'est lui qui acquiert un champ avec le salaire de l'injustice ; il tombe la tête en avant, se rompt par le milieu, et ses entrailles se répandent. Les habitants de [[Yerushalayim|Yəřūshālayim]] appellent ce champ, dans leur langue, Ἁκελδαμάχ, *Hakeldamakh* — ==le champ du sang== (Actes des apôtres 1:18-19).
 
@@ -77,7 +77,7 @@ Son surnom a deux formes. (*Iskariōth* / Ἰσκαριώθ), chez *Marc*, garde
 
 Ceux qui l'entourent : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qu'il livre ; [[Miryam-de-Beit-Anyah|Miřyām]], dont il juge le parfum perdu. Les lieux : [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Shemanim|Gath-Shəmānīm]], [[Yerushalayim|Yəřūshālayim]].
 
-Ce que son récit rappelle : [[Zekharyah-le-naviʾ|Zəkhařyāh]] et ses trente pièces ; **ḥātāʾ**, le mot qu'il dit à la fin.
+Ce que son récit rappelle : [[Zekharyah-le-naviʾ|ZəkhařYāh]] et ses trente pièces ; **ḥātāʾ**, le mot qu'il dit à la fin.
 
 ## Le même nom
 
@@ -109,3 +109,5 @@ G2469 · Ἰσκαριώτης
 G2469 · Ἰσκαριώθ
 
 Dans un verset hébreu, יְהוּדָה désigne le fils de Yaʿăqov, sa tribu ou son pays, ou un autre homme. Celui-ci ne nous vient que du grec, Ἰούδας.
+
+Nature : personne

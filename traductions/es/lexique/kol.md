@@ -55,7 +55,7 @@ Hasta entonces había mirado las cosas una por una. ==Hacía falta esta palabra 
 
 ## Formes
 
-kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz
 
 ## Source
 

@@ -10,7 +10,7 @@
 
 Actuar contra la ley es (*paranomeō* / παρανομέω): *para*, al lado, y *nomos*, la ley. Se pasa al lado de lo que ella pide. Los griegos lo dicen tanto de un crimen como de un acto ilegal en los asuntos públicos.
 
-El verbo aparece aquí una sola vez, en un interrogatorio. El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] manda golpear a [[Shaʾul-de-Tarsos|Shāʾūl]] en la boca. [[Shaʾul-de-Tarsos|Shāʾūl]] responde: «*Tú estás sentado para juzgarme según la* Tōřāh, *¿y,* paranomōn, *ordenas que me golpeen?*» (*Hechos de los Apóstoles* 23:3). ==La ley se oye dos veces en la frase==, en *nomos* y en *paranomōn*.
+El verbo aparece aquí una sola vez, en un interrogatorio. El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] manda golpear a [[Shaʾul-de-Tarsos|Shāʾūl]] en la boca. [[Shaʾul-de-Tarsos|Shāʾūl]] responde: «*Tú estás sentado para juzgarme según la* Tōřāh, *¿y,* paranomōn, *ordenas que me golpeen?*» (*Hechos de los Apóstoles* 23:3). ==La ley se oye dos veces en la frase==, en *nomos* y en *paranomōn*.
 
 ## Cómo lo sabemos
 

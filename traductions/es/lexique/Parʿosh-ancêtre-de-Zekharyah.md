@@ -1,4 +1,4 @@
-# Pařʿosh, antepasado de Zəkhařyāh
+# Pařʿosh, antepasado de ZəkhařYāh
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Una familia que vuelve en dos veces
 
-Un grupo de ciento cincuenta hombres parte de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Su jefe es [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], «*de los hijos de Pařʿosh*» (*Esdras* 8:3). Pařʿosh es, pues, el antepasado cuyo nombre conserva la familia.
+Un grupo de ciento cincuenta hombres parte de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Su jefe es [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]], «*de los hijos de Pařʿosh*» (*Esdras* 8:3). Pařʿosh es, pues, el antepasado cuyo nombre conserva la familia.
 
 Una familia [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] ya había vuelto la primera vez, con [[Zerubbavel|Zəřubbāvèl]]: 2 172 hombres, a la cabeza de la lista del pueblo (*Esdras* 2:3). Se trata muy probablemente de la misma. Una parte se había ido, otra se había quedado en [[Bavel|Bāvèl]].
 
@@ -23,8 +23,8 @@ Una familia [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] ya h
 Otras tres personas lo llevan.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, antepasado de una familia del primer regreso]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, padre de Pədāyāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, padre de PədāYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · פַּרְעֹשׁ
 
 Varias personas llevan este nombre; el número 6551 es el de todas ellas.
+
+Nature : personne · peuple

@@ -32,3 +32,5 @@ Sus hermanos: [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[Porata�
 ## Source
 
 630 · אַסְפָּתָא
+
+Nature : personne

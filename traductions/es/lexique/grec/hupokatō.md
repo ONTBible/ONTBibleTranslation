@@ -13,7 +13,7 @@
 
 Unos perritos comen las migajas «hupokatō *de la mesa*» (*Marcos* 7:28). La palabra (*hupokatō* / ὑποκάτω) junta *hupo*, «bajo», y *katō*, «abajo». Dice lo mismo que *hupo* cuando este significa «bajo». Ninguno de sus once usos significa «por».
 
-Las dos palabras se pueden intercambiar. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vio a [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] «hupo *la higuera*» (*Juan* 1:48). Dos versículos después, es «hupokatō *de la higuera*» (*Juan* 1:50).
+Las dos palabras se pueden intercambiar. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vio a [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] «hupo *la higuera*» (*Juan* 1:48). Dos versículos después, es «hupokatō *de la higuera*» (*Juan* 1:50).
 
 ### Bajo los pies
 

@@ -31,7 +31,7 @@ Die Offenbarung grüßt von dem, „*der ist und der war und* ho erkhomenos“ (
 
 ### Auch die Zeit kommt
 
-Die Tage und die Stunden kommen auf uns zu. „*Siehe, Tage* erkhontai“, liest man im Brief an die Hebräer (*Hebräer* 8:8). Er zitiert [[Yirmeyahu|Yiřməyāhū]], und dort steht im Hebräischen tatsächlich *bōʾ*: *hinnéh yāmīm bāʾīm* (*Jeremia* 31:31).
+Die Tage und die Stunden kommen auf uns zu. „*Siehe, Tage* erkhontai“, liest man im Brief an die Hebräer (*Hebräer* 8:8). Er zitiert [[Yirmeyahu|YiřməYāhū]], und dort steht im Hebräischen tatsächlich *bōʾ*: *hinnéh yāmīm bāʾīm* (*Jeremia* 31:31).
 
 Auch eine Königsherrschaft kann so kommen: „*Deine Königsherrschaft* elthetō“ (*Matthäus* 6:10). In den letzten Zeilen der Offenbarung verspricht der, der all das bezeugt: „erkhomai *schnell*“. Man antwortet ihm mit demselben Verb: „*Amen,* erkhou, *Herr* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]“ (*Offenbarung* 22:20).
 

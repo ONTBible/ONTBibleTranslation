@@ -37,3 +37,5 @@
 ## Source
 
 3573 · כּוּשַׁן רִשְׁעָתַיִם
+
+Nature : personne

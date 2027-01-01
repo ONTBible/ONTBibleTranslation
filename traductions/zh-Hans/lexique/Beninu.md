@@ -15,7 +15,7 @@
 
 有十七个 [[Lewi|Ləwiyyim]]（乐威伊易姆）和 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的百姓一起立下书面的誓约。Bənīnū（伯尼¯努¯）是第十七个（*尼希米记* 10:14 (10:13)）。紧接在他后面，就是百姓首领的名单。
 
-在他那一节里，三个名字都很短，一个接一个，没有说明：[[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]]（荷¯迪伊雅¯°）、[[Bani-second-du-nom-sur-les-marches|Bānī]]（巴¯尼¯）、Bənīnū（伯尼¯努¯）。圣经里没有别人叫他这个名字。
+在他那一节里，三个名字都很短，一个接一个，没有说明：[[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh]]（荷¯迪伊雅¯°）、[[Bani-second-du-nom-sur-les-marches|Bānī]]（巴¯尼¯）、Bənīnū（伯尼¯努¯）。圣经里没有别人叫他这个名字。
 
 ## 我们从哪里知道
 
@@ -25,3 +25,5 @@
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

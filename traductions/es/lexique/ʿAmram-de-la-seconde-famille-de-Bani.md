@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · עַמְרָם
 
 Varias personas llevan este nombre; el número 6019 es el de todas ellas.
+
+Nature : personne

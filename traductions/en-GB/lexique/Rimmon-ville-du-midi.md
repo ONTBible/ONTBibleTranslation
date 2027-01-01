@@ -16,7 +16,7 @@
 
 It is a town in the south of [[Yehudah|Yəhūdāh]], later given to the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Joshua* 15:32; 19:7). Its name comes after that of ʿAyin, “the spring”, and the two end up becoming one: ʿÉn Řimmōn, “the spring of the pomegranate” (*Nehemiah* 11:29).
 
-To speak of the whole country, [[Zekharyah-le-naviʾ|Zəkhařyāh]] goes from one end to the other: “*from [[Gevaʿ|Gèvaʿ]] to Řimmōn, south of [[Yerushalayim|Yəřūshālayim]]*” (*Zechariah* 14:10). [[Gevaʿ|Gèvaʿ]] is in the north.
+To speak of the whole country, [[Zekharyah-le-naviʾ|ZəkhařYāh]] goes from one end to the other: “*from [[Gevaʿ|Gèvaʿ]] to Řimmōn, south of [[Yerushalayim|Yəřūshālayim]]*” (*Zechariah* 14:10). [[Gevaʿ|Gèvaʿ]] is in the north.
 
 It is most often placed at Khirbet Umm er-Rumamin, about fifteen kilometres north of [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
 
@@ -38,3 +38,5 @@ The tribes: [[Yehudah|Yəhūdāh]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Z
 ## Source
 
 7417 c · רִמּוֹן
+
+Nature : lieu

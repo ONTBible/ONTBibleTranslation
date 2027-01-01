@@ -38,7 +38,7 @@ The next day, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] picks up their bron
 
 ## What remains of him
 
-One verse says it separately, and it changes everything: “*and the sons of Qořaḥ did not die*” (*Numbers* 26:11). Their descendants become a family of gatekeepers and ==of singers== of the sanctuary (*1 Chronicles* 9:19; *2 Chronicles* 20:19). Eleven psalms have at their head “*of the sons of Qořaḥ*” (*Psalms* 42, 44-49, 84-85, 87-88). And *Chronicles* has the singer [[Heman-le-chanteur|Hémān]] and [[Shemuʾel|Shəmūʾél]] descend from him (*1 Chronicles* 6:18-23 (6:33-38)).
+One verse says it separately, and it changes everything: “*and the sons of Qořaḥ did not die*” (*Numbers* 26:11). Their descendants become a family of gatekeepers and ==of singers== of the sanctuary (*1 Chronicles* 9:19; *2 Chronicles* 20:19). Eleven psalms have at their head “*of the sons of Qořaḥ*” (*Psalms* 42, 44-49, 84-85, 87-88). And *Chronicles* has the singer [[Heman-le-chanteur|Hémān]] and [[Shemuʾel|ShəmūʾÉl]] descend from him (*1 Chronicles* 6:18-23 (6:33-38)).
 
 ==The one the earth swallowed leaves sons who sing.== The text does not comment.
 
@@ -56,7 +56,7 @@ In Hebrew, you can hear “the bald one” in it, or else “ice”. In Greek, *
 
 His tribe: [[Léwī]]. Those he challenges: [[Mosheh|Moshèh]] and [[ʾAhăřon]]. Those who rise up with him: the tribe of [[Reʾuven|Řəʾūvén]].
 
-What remains of it: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and the censers; [[Shemuʾel|Shəmūʾél]], who descends from him according to *Chronicles*.
+What remains of it: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and the censers; [[Shemuʾel|ShəmūʾÉl]], who descends from him according to *Chronicles*.
 
 **qāhāl**, for the assembly he calls to witness. **Shəʾōl**, for the place where he goes down.
 
@@ -81,3 +81,5 @@ Three other people bear it.
 G2879 · Κόρε
 
 Several people bear this name; the number 7141 belongs to all of them.
+
+Nature : personne

@@ -36,3 +36,5 @@ La roca de enfrente: [[Botsets|Bōtséts]]. El lugar del combate: [[Mikhmas|Mikh
 ## Source
 
 5573 · סֶנֶּה
+
+Nature : lieu

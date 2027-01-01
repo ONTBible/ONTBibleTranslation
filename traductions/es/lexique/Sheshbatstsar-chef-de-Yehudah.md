@@ -35,3 +35,5 @@ Otro hombre es también gobernador, y se dice también que sus manos fundaron la
 ## Source
 
 8339 · שֵׁשְׁבַּצַּר
+
+Nature : personne

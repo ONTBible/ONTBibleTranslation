@@ -14,7 +14,7 @@ La tempestad cubre de olas la barca, «*y él* ekatheuden» (*Mateo* 8:24). (*ka
 
 ### Acostarse, en hebreo
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 17 de las 19 veces para (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), «acostarse». Es el verbo de la noche en que el niño [[Shemuʾel|Shəmūʾél]] corre hacia [[ʿEli-kohen-à-Shiloh|ʿÉlī]] y este le dice: «*no he llamado, vuelve a acostarte*» (*1 Samuel* 3:5). Ese verbo hebreo se dice también de los muertos.
+La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 17 de las 19 veces para (*shākhav* / שָׁכַב | *katheudō* / καθεύδω), «acostarse». Es el verbo de la noche en que el niño [[Shemuʾel|ShəmūʾÉl]] corre hacia [[ʿEli-kohen-à-Shiloh|ʿÉlī]] y este le dice: «*no he llamado, vuelve a acostarte*» (*1 Samuel* 3:5). Ese verbo hebreo se dice también de los muertos.
 
 ### «Está dormida»
 

@@ -15,7 +15,7 @@
 
 ## The Spring Gate
 
-Shallūn is the **sař**, the leader, of the district of [[Mitspah|Mitspāh]]. In [[Yerushalayim|Yəřūshālayim]], he takes on a difficult part, in the lower part of the city. He builds the Spring Gate and puts a roof on it. He sets up the doors, the bolts and the bars. He also rebuilds the wall of a pool, that of [[Shiloaḥ|Shèlaḥ]], near the king's garden, as far as the steps that go down from the city of [[Dawid|Dāwid]] (*Nehemiah* 3:15). On the night of his visit, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] had not been able to pass there with his mount: there was too much rubble (*Nehemiah* 2:14).
+Shallūn is the **sař**, the leader, of the district of [[Mitspah|Mitspāh]]. In [[Yerushalayim|Yəřūshālayim]], he takes on a difficult part, in the lower part of the city. He builds the Spring Gate and puts a roof on it. He sets up the doors, the bolts and the bars. He also rebuilds the wall of a pool, that of [[Shiloaḥ|Shèlaḥ]], near the king's garden, as far as the steps that go down from the city of [[Dawid|Dāwid]] (*Nehemiah* 3:15). On the night of his visit, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] had not been able to pass there with his mount: there was too much rubble (*Nehemiah* 2:14).
 
 ## See also
 
@@ -30,3 +30,5 @@ House: [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]], the father.
 ## Source
 
 7968 · שַׁלּוּן
+
+Nature : personne

@@ -41,3 +41,5 @@ Roufos（喽吾福斯）只提到一次，和他的兄弟 [[Alexandros-fils-de-S
 G4504 · Ῥοῦφος
 
 这个名字只经由新约的希腊文传到我们手里：Ῥοῦφος。
+
+Nature : personne

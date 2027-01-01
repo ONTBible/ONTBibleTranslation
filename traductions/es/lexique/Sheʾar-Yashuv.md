@@ -19,13 +19,13 @@
 
 Dos reyes marchan contra [[Yerushalayim|Yəřūshālayim]]. El **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] y su pueblo tiemblan «*como los árboles del bosque ante el viento*» (*Isaías* 7:2).
 
-**YHWH** envía a [[Yeshaʿyahu|Yəshaʿyāhū]] a su encuentro, al final del canal del estanque de arriba, en el camino del campo donde se lavan las telas. Precisa: «*tú, y Shəʾāř Yāshūv, tu hijo*». El niño no dice nada, y el texto no explica por qué tiene que ir.
+**YHWH** envía a [[Yeshaʿyahu|YəshaʿYāhū]] a su encuentro, al final del canal del estanque de arriba, en el camino del campo donde se lavan las telas. Precisa: «*tú, y Shəʾāř Yāshūv, tu hijo*». El niño no dice nada, y el texto no explica por qué tiene que ir.
 
 Su nombre vuelve más adelante como un anuncio: «*Un resto volverá, un resto de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*» (*Isaías* 10:21).
 
 ## Ver también
 
-Su casa: [[Yeshaʿyahu|Yəshaʿyāhū]], su padre.
+Su casa: [[Yeshaʿyahu|YəshaʿYāhū]], su padre.
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Su casa: [[Yeshaʿyahu|Yəshaʿyāhū]], su padre.
 ## Source
 
 7610 · שְׁאָר יָשׁוּב
+
+Nature : personne

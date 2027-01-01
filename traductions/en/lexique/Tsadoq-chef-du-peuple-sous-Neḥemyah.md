@@ -1,4 +1,4 @@
-# Tsādōq, leader of the people under Nəḥèmyāh
+# Tsādōq, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -13,9 +13,9 @@
 
 ## In the same place as on the wall?
 
-Tsādōq is the twenty-fifth of the leaders of the people. His neighbor is [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemiah* 10:22 (10:21)).
+Tsādōq is the twenty-fifth of the leaders of the people. His neighbor is [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] (*Nehemiah* 10:22 (10:21)).
 
-On the wall, a [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], son of [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], was working right next to the grandson of a [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]] (*Nehemiah* 3:4). So the two families were perhaps neighbors, and this would be the same Tsādōq. But another one repaired the wall in front of his house, and a third is a scribe (*Nehemiah* 3:29 and 13:13). It is not possible to decide.
+On the wall, a [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], son of [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], was working right next to the grandson of a [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]] (*Nehemiah* 3:4). So the two families were perhaps neighbors, and this would be the same Tsādōq. But another one repaired the wall in front of his house, and a third is a scribe (*Nehemiah* 3:29 and 13:13). It is not possible to decide.
 
 ## The same name
 
@@ -40,3 +40,5 @@ Seven other people bear it.
 — · צָדוֹק
 
 Several people bear this name; the number 6659 belongs to all of them.
+
+Nature : personne

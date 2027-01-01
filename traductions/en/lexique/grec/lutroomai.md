@@ -13,9 +13,9 @@ Paying so that a captive can go free, taking back a pledge: the verb (*lutroomai
 
 ### Two Hebrew verbs
 
-In the Septuagint, the Greek translation of the Hebrew Bible, it is frequent: 51 uses compared. Twenty stand for *pādāh*, to buy back for a price. Twenty-five stand for *gāʾal*, the verb of the *goʾél*, the relative who redeems his own. ==It is no longer only money, it is a family bond.== **YHWH** says it to [[Yisraʾel|Yisřāʾél]] in slavery: “*I will redeem you with an outstretched arm*” (*Exodus* 6:6). No price is named.
+In the Septuagint, the Greek translation of the Hebrew Bible, it is frequent: 51 uses compared. Twenty stand for *pādāh*, to buy back for a price. Twenty-five stand for *gāʾal*, the verb of the *goʾél*, the relative who redeems his own. ==It is no longer only money, it is a family bond.== **YHWH** says it to [[Yisraʾel|YisřāʾÉl]] in slavery: “*I will redeem you with an outstretched arm*” (*Exodus* 6:6). No price is named.
 
-On the road, two disappointed disciples speak of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with that very hope: “*we were hoping that he was the one who was going to* lutrousthai [[Yisraʾel|Yisřāʾél]]” (*Luke* 24:21).
+On the road, two disappointed disciples speak of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with that very hope: “*we were hoping that he was the one who was going to* lutrousthai [[Yisraʾel|YisřāʾÉl]]” (*Luke* 24:21).
 
 [[Kefaʾ|Kéfāʾ]] keeps the image of payment, but he changes the currency: “*it is not with perishable things, silver or gold, that you* elutrōthēte” (*1 Peter* 1:18). What follows names the blood of the Anointed One.
 

@@ -10,7 +10,7 @@ Es un grito, y no es griego. A la hora novena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]
 
 (*elōi* / ἐλωΐ) escribe con letras griegas el arameo «mi **ʾĔlohīm**». La frase es la de un salmo, que en hebreo empieza por *ʾélī ʾélī* (*Salmos* 22:2). En *Mateo*, el grito se escribe *ēli*, más cerca de ese hebreo (*Mateo* 27:46).
 
-Algunos de los que están allí oyen otra cosa: «*Miren, llama a* [[ʾEliyyahu|ʾÉliyyāhū]]» (*Marcos* 15:35).
+Algunos de los que están allí oyen otra cosa: «*Miren, llama a* [[ʾEliyyahu|ʾÉliYYāhū]]» (*Marcos* 15:35).
 
 ## Cómo lo sabemos
 

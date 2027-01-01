@@ -33,3 +33,5 @@ Its cities: [[Tsor|Tsoř]] and [[Tsidon|Tsīdon]]. The island across the water: 
 ## Source
 
 G5403 · Φοινίκη
+
+Nature : lieu

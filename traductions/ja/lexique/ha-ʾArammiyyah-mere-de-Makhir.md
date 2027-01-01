@@ -17,13 +17,13 @@
 
 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）は[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）の長子です。彼には側女、つまり二番目の位の妻がいます。北の[[ʾAram|ʾĂřām]]（ア˘ラーㇺ）から来た女です。
 
-彼女は[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（アㇲリーエーㇽ゚）を産み、それから「[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）*の父[[Makhir-fils-de-Menashsheh|Mākhīř]]*（マーッヒーㇽ）」を産みます（*歴代誌上* 7:14）。==ですから[[Gilʿad|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の人々は、名も分からないよその国の女性の子孫なのです。==[[Mosheh|Moshèh]]（モシェ）が、[[Yarden|Yařdén]]（ヤㇽデーン）の向こう側にあるこの地方を与えるのは、この[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）にです（*民数記* 32:40）。
+彼女は[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）を産み、それから「[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）*の父[[Makhir-fils-de-Menashsheh|Mākhīř]]*（マーッヒーㇽ）」を産みます（*歴代誌上* 7:14）。==ですから[[Gilʿad|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）の人々は、名も分からないよその国の女性の子孫なのです。==[[Mosheh|Moshèh]]（モシェ）が、[[Yarden|Yařdén]]（ヤㇽデーン）の向こう側にあるこの地方を与えるのは、この[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）にです（*民数記* 32:40）。
 
 ## あわせて読む
 
 この人の**ʾīsh**（イーㇱ）：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）。
 
-子ども：[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）、[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（アㇲリーエーㇽ゚）。
+子ども：[[Makhir-fils-de-Menashsheh|Mākhīř]]（マーッヒーㇽ）、[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 — · הָאֲרַמִּיָּה
 
 761番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne

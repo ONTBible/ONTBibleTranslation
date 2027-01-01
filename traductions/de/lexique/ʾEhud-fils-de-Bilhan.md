@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · אֵהוּד
 
 Mehrere Personen tragen diesen Namen; die Nummer 164 gehört ihnen allen.
+
+Nature : personne

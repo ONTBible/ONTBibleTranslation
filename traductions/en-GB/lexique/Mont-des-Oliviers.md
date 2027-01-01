@@ -22,7 +22,7 @@ On the other side, the desert begins. [[Ioudaioi|Yəhūdīm]] have been burying 
 
 [[Dawid|Dāwid]] is fleeing from his son [[ʾAvshalom|ʾAvshālōm]]. He crosses the [[Qidron|Qidřōn]] and climbs “*the ascent of the olive trees*”. He goes up weeping, his head covered, barefoot. All those who are with him weep too (*2 Samuel* 15:30).
 
-The **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] announces a day when the feet of **YHWH** will stand on this mount. The mount will split down the middle (*Zechariah* 14:4).
+The **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] announces a day when the feet of **YHWH** will stand on this mount. The mount will split down the middle (*Zechariah* 14:4).
 
 ## The last days before the cross
 
@@ -50,3 +50,5 @@ The villages on its slopes: [[Bethfage|Bēthfagē]] and [[Beit-Anyah|Béth-ʿAny
 — · הַר הַזֵּיתִים
 
 G1638 · Ἐλαιών
+
+Nature : lieu

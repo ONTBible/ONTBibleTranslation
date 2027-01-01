@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · דְּבֹרָה
 
 Varias personas llevan este nombre; el número 1683 es el de todas ellas.
+
+Nature : personne

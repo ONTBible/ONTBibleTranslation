@@ -15,13 +15,13 @@
 
 Yōḥāʾ is the last of the nine sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. After him, the text at last gives the father's name: “*sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]*” (*1 Chronicles* 8:16). So you have to get as far as Yōḥāʾ to learn whose sons the first eight are.
 
-Only one other man bears this name. He is [[Yoḥaʾ-fils-de-Shimri|a fighter of Dāwid's]], named with his brother [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] (*1 Chronicles* 11:45).
+Only one other man bears this name. He is [[Yoḥaʾ-fils-de-Shimri|a fighter of Dāwid's]], named with his brother [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] (*1 Chronicles* 11:45).
 
 ## See also
 
 House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
 
-Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] and [[Yishpah|Yishpāh]].
+Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]] and [[Yishpah|Yishpāh]].
 
 ## The same name
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · יוֹחָא
 
 Several people bear this name; the number 3109 belongs to all of them.
+
+Nature : personne

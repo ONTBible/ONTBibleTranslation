@@ -26,7 +26,7 @@ On pense souvent que ces quatre noms désignent le même homme, ou la même fami
 
 Sa maison : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] son père.
 
-Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bè
 ## Source
 
 4649 · מֻפִּים
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 Méshāʾ es el tercero de los siete hijos que [[Shaḥarayim|Shaḥăřayim]] tiene de [[Ḥodesh|Ḥodèsh]], en el campo de [[Moʾav|Mōʾāv]] (*1 Crónicas* 8:9).
 
-Ese país tuvo un **mèlèkh**, un rey, llamado [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. Criaba ovejas y debía entregar cien mil al rey de [[Yisraʾel|Yisřāʾél]] (*2 Reyes* 3:4). Los dos nombres se parecen al oído, pero no terminan con la misma letra. La Biblia no establece ningún vínculo entre los dos hombres.
+Ese país tuvo un **mèlèkh**, un rey, llamado [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. Criaba ovejas y debía entregar cien mil al rey de [[Yisraʾel|YisřāʾÉl]] (*2 Reyes* 3:4). Los dos nombres se parecen al oído, pero no terminan con la misma letra. La Biblia no establece ningún vínculo entre los dos hombres.
 
 ## Ver también
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[
 ## Source
 
 4331 · מֵישָׁא
+
+Nature : personne

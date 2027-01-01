@@ -1,4 +1,4 @@
-# Yəqamyāh（耶喀姆雅¯°），Shallūm（沙勒鲁¯姆）的儿子
+# YəqamYāh（耶喀姆雅¯°），Shallūm（沙勒鲁¯姆）的儿子
 
 ## 读音
 
@@ -11,13 +11,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəqamyāh* / יְקַמְיָה）（耶喀姆雅¯°）的意思是“Yāh 要起来”，来自 *qūm*（窟¯姆），起来，站立。*Yāh* 是 **YHWH** 的简短形式。
+（*YəqamYāh* / יְקַמְיָה）（耶喀姆雅¯°）的意思是“Yāh 要起来”，来自 *qūm*（窟¯姆），起来，站立。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 最后一位的父亲
 
-Yəqamyāh（耶喀姆雅¯°）是 [[Shallum-fils-de-Sismay|Shallūm]]（沙勒鲁¯姆）的儿子，[[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）的父亲；这一系的名字，写到 [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）就完了（*历代志上* 2:41）。
+YəqamYāh（耶喀姆雅¯°）是 [[Shallum-fils-de-Sismay|Shallūm]]（沙勒鲁¯姆）的儿子，[[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）的父亲；这一系的名字，写到 [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]]（艾˘利¯沙¯玛¯鄂）就完了（*历代志上* 2:41）。
 
-和他同名的只有一个人：[[Yeqamyah-de-la-maison-de-Dawid|王 Yəkhonyāh（耶霍恩雅¯°）的一个后代]]，那位王被掳到了 [[Bavel|Bāvèl]]（巴¯苇勒）。那个人的名字写在下一章（*历代志上* 3:18）。两人都属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，却是不同的两支。
+和他同名的只有一个人：[[Yeqamyah-de-la-maison-de-Dawid|王 YəkhonYāh（耶霍恩雅¯°）的一个后代]]，那位王被掳到了 [[Bavel|Bāvèl]]（巴¯苇勒）。那个人的名字写在下一章（*历代志上* 3:18）。两人都属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派，却是不同的两支。
 
 ## 另见
 
@@ -29,7 +29,7 @@ Yəqamyāh（耶喀姆雅¯°）是 [[Shallum-fils-de-Sismay|Shallūm]]（沙勒
 
 另有一个人也叫这个名字。
 
-- [[Yeqamyah-de-la-maison-de-Dawid|Dāwid（达¯威德）家的 Yəqamyāh（耶喀姆雅¯°）]]
+- [[Yeqamyah-de-la-maison-de-Dawid|Dāwid（达¯威德）家的 YəqamYāh（耶喀姆雅¯°）]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@ Yəqamyāh（耶喀姆雅¯°）是 [[Shallum-fils-de-Sismay|Shallūm]]（沙勒
 — · יְקַמְיָה
 
 叫这个名字的不止一个人；编号 3359 是他们共用的。
+
+Nature : personne

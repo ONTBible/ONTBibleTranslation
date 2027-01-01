@@ -1,4 +1,4 @@
-# Nəthanyāhū（讷撒恩雅¯胡¯），Yəhūdī（耶胡¯迪¯）的父亲
+# NəthanYāhū（讷撒恩雅¯胡¯），Yəhūdī（耶胡¯迪¯）的父亲
 
 ## 读音
 
@@ -12,17 +12,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Nəthanyāhū* / נְתַנְיָהוּ）（讷撒恩雅¯胡¯）的意思是“Yāhū 给了”。*Yāhū* 是 **YHWH** 的简短形式。
+（*NəthanYāhū* / נְתַנְיָהוּ）（讷撒恩雅¯胡¯）的意思是“Yāhū 给了”。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 念书卷的人的父亲
 
-Nəthanyāhū（讷撒恩雅¯胡¯）是 [[Yehudi|Yəhūdī]]（耶胡¯迪¯）的父亲。这个 [[Yehudi|Yəhūdī]]（耶胡¯迪¯）被派去取 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的书卷，又在 **mèlèkh**（麦列赫）面前念它，一边念，书卷一边被烧掉。
+NəthanYāhū（讷撒恩雅¯胡¯）是 [[Yehudi|Yəhūdī]]（耶胡¯迪¯）的父亲。这个 [[Yehudi|Yəhūdī]]（耶胡¯迪¯）被派去取 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的书卷，又在 **mèlèkh**（麦列赫）面前念它，一边念，书卷一边被烧掉。
 
-文本还写出了 Nəthanyāhū（讷撒恩雅¯胡¯）的父亲 [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]]（榭列姆雅¯胡¯），和他的祖父 [[Kushi-ancêtre-de-Yehudi|Kūshī]]（库¯席¯）的名字（*耶利米书* 36:14）。这一家在王宫里想必是有名的。除此以外，我们一无所知。
+文本还写出了 NəthanYāhū（讷撒恩雅¯胡¯）的父亲 [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]]（榭列姆雅¯胡¯），和他的祖父 [[Kushi-ancêtre-de-Yehudi|Kūshī]]（库¯席¯）的名字（*耶利米书* 36:14）。这一家在王宫里想必是有名的。除此以外，我们一无所知。
 
 ## 另见
 
-家人：父亲 [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]]（榭列姆雅¯胡¯）。
+家人：父亲 [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]]（榭列姆雅¯胡¯）。
 
 儿子：[[Yehudi|Yəhūdī]]（耶胡¯迪¯）。
 
@@ -30,7 +30,7 @@ Nəthanyāhū（讷撒恩雅¯胡¯）是 [[Yehudi|Yəhūdī]]（耶胡¯迪¯�
 
 另有一个人也叫这个名字。
 
-- [[Netanyahu-de-la-tribu-de-Lewi|Léwī（莱威¯）支派的 Nəthanyāhū（讷撒恩雅¯胡¯）]]
+- [[Netanyahu-de-la-tribu-de-Lewi|Léwī（莱威¯）支派的 NəthanYāhū（讷撒恩雅¯胡¯）]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@ Nəthanyāhū（讷撒恩雅¯胡¯）是 [[Yehudi|Yəhūdī]]（耶胡¯迪¯�
 — · נְתַנְיָהוּ
 
 叫这个名字的不止一个人；编号 5418 是他们共用的。
+
+Nature : personne

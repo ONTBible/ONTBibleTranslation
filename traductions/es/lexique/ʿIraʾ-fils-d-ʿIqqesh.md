@@ -45,3 +45,5 @@ Otras dos personas lo llevan.
 — · עִירָא
 
 Varias personas llevan este nombre; el número 5896 es el de todas ellas.
+
+Nature : personne

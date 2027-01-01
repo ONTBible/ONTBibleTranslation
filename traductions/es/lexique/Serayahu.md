@@ -1,4 +1,4 @@
-# Səřāyāhū
+# SəřāYāhū
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Səřāyāhū* / שְׂרָיָהוּ) significa «Yāhū se mantiene firme». *Yāhū* es una forma corta de **YHWH**.
+(*SəřāYāhū* / שְׂרָיָהוּ) significa «Yāhū se mantiene firme». *Yāhū* es una forma corta de **YHWH**.
 
 ## Una orden que fracasa
 
-Səřāyāhū es «*hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]*». El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le encarga, con otros dos hombres, ir a prender a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:26).
+SəřāYāhū es «*hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]]*». El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le encarga, con otros dos hombres, ir a prender a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 36:26).
 
 Los dos hombres ya se habían puesto a salvo: unos responsables del palacio les habían aconsejado esconderse sin decir dónde. El texto añade que el propio **YHWH** los ocultaba.
 
 ## Ver también
 
-Su casa: [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], su padre.
+Su casa: [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]], su padre.
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su casa: [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], su padre.
 — · שְׂרָיָהוּ
 
 Varias personas llevan este nombre; el número 8304 es el de todas ellas.
+
+Nature : personne

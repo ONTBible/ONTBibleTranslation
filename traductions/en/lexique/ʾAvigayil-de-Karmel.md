@@ -23,7 +23,7 @@ She wastes no time. She has donkeys loaded with two hundred loaves, two skins of
 
 [[Dawid|Dāwid]] is coming down with four hundred armed men. He has sworn to kill all the men of the house before morning. ʾĂvīgayil meets him on the way. She gets down quickly from her donkey and throws herself to the ground before him.
 
-She takes the fault on herself and asks him to pay no attention to [[Naval|Nāvāl]]. Then she speaks of the future. **YHWH** will make [[Dawid|Dāwid]] a leader over [[Yisraʾel|Yisřāʾél]]. On that day, he will be glad that he did not shed blood for nothing. Of his life, she says: “*The **nèfèsh** of my lord will be wrapped tight in the pouch of the living*” (*1 Samuel* 25:29).
+She takes the fault on herself and asks him to pay no attention to [[Naval|Nāvāl]]. Then she speaks of the future. **YHWH** will make [[Dawid|Dāwid]] a leader over [[Yisraʾel|YisřāʾÉl]]. On that day, he will be glad that he did not shed blood for nothing. Of his life, she says: “*The **nèfèsh** of my lord will be wrapped tight in the pouch of the living*” (*1 Samuel* 25:29).
 
 ==[[Dawid|Dāwid]] gives up the killing.== He thanks her for having stopped him and accepts her presents.
 
@@ -37,7 +37,7 @@ At home, [[Naval|Nāvāl]] is feasting and he is drunk. She waits until morning 
 
 She shares his life as a fugitive in [[Gat|Gath]], among the [[Pelishtim|Pəlishtīm]], with [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], his other **ʾishshāh**. At [[Tsiqlag|Tsīqəlag]], raiders of [[ʿAmaleq|ʿĂmāléq]] carry off the two women. [[Dawid|Dāwid]] pursues them and frees the women (*1 Samuel* 30:5-18).
 
-She then goes up with him to [[Ḥevron|Ḥèvřōn]], where he becomes **mèlèkh**, king. There she gives birth to a son, [[Dawid|Dāwid]]'s second. He is called [[Kilʾav|Kilʾāv]] in *2 Samuel* 3:3, and Dāniyyéʾl in *1 Chronicles* 3:1.
+She then goes up with him to [[Ḥevron|Ḥèvřōn]], where he becomes **mèlèkh**, king. There she gives birth to a son, [[Dawid|Dāwid]]'s second. He is called [[Kilʾav|Kilʾāv]] in *2 Samuel* 3:3, and DāniyyÉʾl in *1 Chronicles* 3:1.
 
 ## See also
 
@@ -62,3 +62,5 @@ One other person bears it.
 — · אֲבִיגַיִל
 
 Several people bear this name; the number 26 belongs to all of them.
+
+Nature : personne

@@ -37,3 +37,5 @@ Two other people bear it.
 — · אֶלְיָדָע
 
 Several people bear this name; the number 450 belongs to all of them.
+
+Nature : personne

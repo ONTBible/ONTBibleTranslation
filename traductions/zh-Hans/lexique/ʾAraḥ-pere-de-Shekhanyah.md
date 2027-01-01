@@ -1,4 +1,4 @@
-# ʾĀřaḥ（阿¯喇合），Shəkhanyāh（舍桦恩雅¯°）的父亲
+# ʾĀřaḥ（阿¯喇合），ShəkhanYāh（舍桦恩雅¯°）的父亲
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 新娘的祖父
 
-提到 ʾĀřaḥ（阿¯喇合），是为了说明 [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]（舍桦恩雅¯°）是谁的儿子。[[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]（舍桦恩雅¯°）的女儿嫁给了 [[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°），就是想拦阻 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）修城墙的那个人（*尼希米记* 6:18）。
+提到 ʾĀřaḥ（阿¯喇合），是为了说明 [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]]（舍桦恩雅¯°）是谁的儿子。[[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]]（舍桦恩雅¯°）的女儿嫁给了 [[Toviyyah-l-ʿAmmoni|TōviYYāh]]（托¯维伊雅¯°），就是想拦阻 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）修城墙的那个人（*尼希米记* 6:18）。
 
-有一个从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的大家族也叫 [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]（阿¯喇合）。*尼希米记* 7:10 数出 652 个男人，*以斯拉记* 2:5 数出 775 个。[[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]（舍桦恩雅¯°）也许就是这一家的。那么“ʾĀřaḥ（阿¯喇合）的儿子”就是“ʾĀřaḥ（阿¯喇合）家的人”。文本不下定论。
+有一个从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的大家族也叫 [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]（阿¯喇合）。*尼希米记* 7:10 数出 652 个男人，*以斯拉记* 2:5 数出 775 个。[[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]]（舍桦恩雅¯°）也许就是这一家的。那么“ʾĀřaḥ（阿¯喇合）的儿子”就是“ʾĀřaḥ（阿¯喇合）家的人”。文本不下定论。
 
 ## 另见
 
-儿子：[[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]（舍桦恩雅¯°）。
+儿子：[[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]]（舍桦恩雅¯°）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@
 — · אָרַח
 
 叫这个名字的不止一个人；编号 733 是他们共用的。
+
+Nature : personne

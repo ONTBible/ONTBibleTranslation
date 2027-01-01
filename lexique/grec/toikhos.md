@@ -11,7 +11,7 @@
 
 Le (*toikhos* / τοῖχος) est le mur d'une maison, d'une cour ou d'un temple. Un mot voisin, *teikhos*, sert pour le rempart d'une ville. On disait aussi *toikhos* pour les flancs d'un bateau.
 
-Le seul emploi ici est une insulte. [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]], le **kohén gādōl**, vient de faire frapper [[Shaʾul-de-Tarsos|Shāʾūl]] sur la bouche. Celui-ci répond : « **ʾĔlohīm** *va te frapper,* toikhe *blanchi !* » (*Actes* 23:3). Il lui reproche de siéger pour juger selon la *Tōřāh*, et d'ordonner un coup contre la *Tōřāh*. Quand on lui dit que c'est le **kohén gādōl**, [[Shaʾul-de-Tarsos|Shāʾūl]] répond qu'il ne le savait pas.
+Le seul emploi ici est une insulte. [[Ḥananyah-le-kohen-gadol|ḤănanYāh]], le **kohén gādōl**, vient de faire frapper [[Shaʾul-de-Tarsos|Shāʾūl]] sur la bouche. Celui-ci répond : « **ʾĔlohīm** *va te frapper,* toikhe *blanchi !* » (*Actes* 23:3). Il lui reproche de siéger pour juger selon la *Tōřāh*, et d'ordonner un coup contre la *Tōřāh*. Quand on lui dit que c'est le **kohén gādōl**, [[Shaʾul-de-Tarsos|Shāʾūl]] répond qu'il ne le savait pas.
 
 ## D'où nous le savons
 

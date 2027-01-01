@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, padre de Zəvadyāhū
+# YishmāʿÉʾl, padre de ZəvadYāhū
 
 ## Pronunciación
 
@@ -10,27 +10,27 @@
 
 ## El **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es el nombre de Dios en singular.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es el nombre de Dios en singular.
 
 ## El padre de un alto responsable
 
-Su nombre sirve para presentar a su hijo, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] acaba de instalar un tribunal en [[Yerushalayim|Yəřūshālayim]]. Confía a [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], «*hijo de Yishmāʿéʾl*», los asuntos que tocan al **mèlèkh** (*2 Crónicas* 19:11).
+Su nombre sirve para presentar a su hijo, [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] acaba de instalar un tribunal en [[Yerushalayim|Yəřūshālayim]]. Confía a [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], «*hijo de YishmāʿÉʾl*», los asuntos que tocan al **mèlèkh** (*2 Crónicas* 19:11).
 
 La familia cuenta, pues, en [[Yehudah|Yəhūdāh]]. Pero no se sabe nada más de este padre. Lleva el mismo nombre que el primer hijo de [[ʾAvraham|ʾAvřāhām]], el que [[Hagar|Hāgāř]] trajo al mundo (*Génesis* 16:15).
 
 ## Ver también
 
-Su hijo: [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]].
+Su hijo: [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]].
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, hijo de ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, hijo de ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, hijo de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, hijo de Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la familia de Pashḥūř]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, hijo de ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, hijo de ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, hijo de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, hijo de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén de la familia de Pashḥūř]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras cinco personas lo llevan.
 — · יִשְׁמָעֵאל
 
 Varias personas llevan este nombre; el número 3458 es el de todas ellas.
+
+Nature : personne

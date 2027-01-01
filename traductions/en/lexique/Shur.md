@@ -20,7 +20,7 @@ Such a line did exist. In an old Egyptian tale, Sinuhe flees and comes to the �
 
 He asks her two questions: “*where do you come from, and where are you going?*” She answers only the first: “*I am fleeing from [[Sarai|Sāřay]] my mistress*” (16:8). ==She knows what she is leaving. She does not say where she is going.==
 
-Later, [[ʾAvřāhām]] will camp “*between [[Qādésh]] and Shūř*” (20:1), and the sons of [[Yishmāʿéʾl]] will spread that far (25:18). When the people come out of [[Mitsřayim]], it is this desert that they enter first: ==three days of walking, without finding water== (*Exodus* 15:22).
+Later, [[ʾAvřāhām]] will camp “*between [[Qādésh]] and Shūř*” (20:1), and the sons of [[YishmāʿÉʾl]] will spread that far (25:18). When the people come out of [[Mitsřayim]], it is this desert that they enter first: ==three days of walking, without finding water== (*Exodus* 15:22).
 
 ## See also
 
@@ -38,3 +38,5 @@ The well on this road: [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]].
 ## Source
 
 7793 · שׁוּר
+
+Nature : lieu

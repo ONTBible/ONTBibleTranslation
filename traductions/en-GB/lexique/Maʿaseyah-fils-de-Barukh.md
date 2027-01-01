@@ -1,4 +1,4 @@
-# Maʿăséyāh, son of Bāřūkh
+# MaʿăséYāh, son of Bāřūkh
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) means “work of **YHWH**”.
 
 ## A resident of Yəřūshālayim
 
-The book of *Nehemiah* gives the names of the leaders who live in the city after the walls are repaired. For the tribe of [[Yehudah|Yəhūdāh]], it names two: [[ʿAtayah|ʿĂthāyāh]], then Maʿăséyāh, with seven names of ancestors (*Nehemiah* 11:5).
+The book of *Nehemiah* gives the names of the leaders who live in the city after the walls are repaired. For the tribe of [[Yehudah|Yəhūdāh]], it names two: [[ʿAtayah|ʿĂthāyāh]], then MaʿăséYāh, with seven names of ancestors (*Nehemiah* 11:5).
 
-A list in the book of *Chronicles* closely resembles this one. In this place, it names “[[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh]]*, the firstborn*”, of the group of the [[Shiloh|Shīlōnī]] (*1 Chronicles* 9:5). The two names are close. It may be the same man.
+A list in the book of *Chronicles* closely resembles this one. In this place, it names “[[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh]]*, the firstborn*”, of the group of the [[Shiloh|Shīlōnī]] (*1 Chronicles* 9:5). The two names are close. It may be the same man.
 
 ## See also
 
@@ -26,19 +26,19 @@ House: [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh]], the father.
 
 Thirteen other people bear it.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh of the family of Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, leader of the people under Nəḥèmyāh]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh, standing to the right of ʿÈzřāʾ]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, son of ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, son of ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, trumpet player at the celebration]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh, kohén of the family of Pashḥūř]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén of the family of Yéshūaʿ]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh, kohén of the family of Ḥāřim]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh, present at the celebration of the wall]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh, father of Tsəfanyāh]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh, father of the Tsidqiyyāhū exiled to Bāvèl]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, who explains the tōřāh]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh of the family of Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, leader of the people under NəḥèmYāh]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh, standing to the right of ʿÈzřāʾ]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, son of ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, son of ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, trumpet player at the celebration]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh, kohén of the family of Pashḥūř]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén of the family of Yéshūaʿ]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh, kohén of the family of Ḥāřim]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh, present at the celebration of the wall]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh, father of TsəfanYāh]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh, father of the TsidqiYYāhū exiled to Bāvèl]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, who explains the tōřāh]]
 
 ## How we know this
 
@@ -51,3 +51,5 @@ Thirteen other people bear it.
 — · מַעֲשֵׂיָה
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

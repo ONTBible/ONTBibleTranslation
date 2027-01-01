@@ -1,4 +1,4 @@
-# Nəthanʾél, kohén de la familia de Pashḥūř
+# NəthanʾÉl, kohén de la familia de Pashḥūř
 
 ## Pronunciación
 
@@ -11,28 +11,28 @@
 
 ## El **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) significa «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
+(*NəthanʾÉl* / נְתַנְאֵל) significa «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
 
 ## Ante los jefes de familia
 
 La investigación sobre los matrimonios con extranjeras comenzó el primer día del décimo mes, en invierno. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se sienta con unos jefes de familia. Los hombres afectados vienen en fecha fija, con los ancianos y los jueces de su ciudad (*Esdras* 10:14-16).
 
-Nəthanʾél tuvo que pasar ante ellos. Es un **kohén**, de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Su nombre está anotado entre [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] y [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22).
+NəthanʾÉl tuvo que pasar ante ellos. Es un **kohén**, de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Su nombre está anotado entre [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl]] y [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22).
 
 ## El mismo nombre
 
 Otras diez personas lo llevan.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél de Kana en Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la segunda familia de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, jefe bajo Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, hijo de Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, hijo de Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, hijo de ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, hermano de Kōnanyāhū]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén con la trompeta]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, músico en la fiesta de la muralla]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, padre del escriba Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la segunda familia de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, jefe bajo Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, hijo de Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, hijo de Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, hijo de ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, hermano de KōnanYāhū]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén con la trompeta]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, músico en la fiesta de la muralla]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, padre del escriba ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras diez personas lo llevan.
 — · נְתַנְאֵל
 
 Varias personas llevan este nombre; el número 5417 es el de todas ellas.
+
+Nature : personne

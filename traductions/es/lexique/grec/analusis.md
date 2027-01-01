@@ -29,7 +29,7 @@ En la Septuaginta no se encuentra *analusis* frente a ninguna palabra hebrea. Y 
 
 El griego ve al que parte y deshace lo que lo retenía. El hebreo ve a los que lo esperan, y el movimiento que lo une a ellos. Las dos imágenes no se contradicen, y Shāʾūl las mantiene juntas en otra carta, con el verbo de la misma familia: desea «*partir, y estar con* Khristos» (*eis to analusai kai sun Khristō einai* / εἰς τὸ ἀναλῦσαι καὶ σὺν Χριστῷ εἶναι), *Filipenses* 1:23. ==Una sola frase dice la partida y la llegada.==
 
-Aun así, el hebreo conoce la imagen de la tienda que se levanta. [[Ḥizqiyyahu|Ḥizqiyyāhū]], enfermo, dice de su vida: «*dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī*», «*mi morada es arrancada, llevada lejos de mí como una tienda de pastor*» (*Isaías* 38:12).
+Aun así, el hebreo conoce la imagen de la tienda que se levanta. [[Ḥizqiyyahu|ḤizqiYYāhū]], enfermo, dice de su vida: «*dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī*», «*mi morada es arrancada, llevada lejos de mí como una tienda de pastor*» (*Isaías* 38:12).
 
 ## Cómo lo sabemos
 

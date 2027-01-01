@@ -11,7 +11,7 @@
 
 Hablar solo no basta: hay que ser por lo menos dos. (*Sullaleō* / συλλαλέω) está hecho de *sun*, «con», y de *laleō*, «hablar». Se conversa, se cambian palabras.
 
-En la montaña, tres discípulos ven a [[Mosheh|Moshèh]] y a [[ʾEliyyahu|ʾÉliyyāhū]] «sullalountes *con él*», con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 17:3). *Lucas* es el único que da el tema de la conversación: su partida, que iba a cumplir en [[Yerushalayim|Yəřūshālayim]] (*Lucas* 9:31).
+En la montaña, tres discípulos ven a [[Mosheh|Moshèh]] y a [[ʾEliyyahu|ʾÉliYYāhū]] «sullalountes *con él*», con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 17:3). *Lucas* es el único que da el tema de la conversación: su partida, que iba a cumplir en [[Yerushalayim|Yəřūshālayim]] (*Lucas* 9:31).
 
 En la sinagoga, después de la salida de un *daimonion*, la gente, estupefacta, «sunelaloun *unos con otros*» (*Lucas* 4:36).
 

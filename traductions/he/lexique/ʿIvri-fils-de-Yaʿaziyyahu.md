@@ -31,3 +31,5 @@
 ## Source
 
 5681 · עִבְרִי
+
+Nature : personne

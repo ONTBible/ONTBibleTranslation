@@ -1,4 +1,4 @@
-# Nədavyāh（讷达弗雅¯°）
+# NədavYāh（讷达弗雅¯°）
 
 ## 读音
 
@@ -10,19 +10,19 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Nədavyāh* / נְדַבְיָה）（讷达弗雅¯°）。这个名字的意思是“Yāh 推动去行动的人”。*Yāh* 是 **YHWH** 的简短形式。
+（*NədavYāh* / נְדַבְיָה）（讷达弗雅¯°）。这个名字的意思是“Yāh 推动去行动的人”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 和献礼物用的是同一个动词
 
 这个名字里藏着动词 *nādav*，说的是一个人不受强迫、自己想要给的那股劲头。在荒漠里，有些人受自己的 **řūaḥ**（噜¯娅合）推动，拿出东西来造 **YHWH** 的帐幕，说的就是这个动词（*出埃及记* 35:21）。
 
-在 [[Bavel|Bāvèl]]（巴¯苇勒）的时代，[[Dawid|Dāwid]]（达¯威德）家的名单在 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）之后写了六个名字，Nədavyāh（讷达弗雅¯°）是最后一个（*历代志上* 3:18）。名单没有说他有孩子，圣经也没有再提到他。
+在 [[Bavel|Bāvèl]]（巴¯苇勒）的时代，[[Dawid|Dāwid]]（达¯威德）家的名单在 [[Sheʾaltiʾel|ShəʾaltīʾÉl]]（舍阿勒提¯埃勒）之后写了六个名字，NədavYāh（讷达弗雅¯°）是最后一个（*历代志上* 3:18）。名单没有说他有孩子，圣经也没有再提到他。
 
 ## 另见
 
-家人：父亲 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）。
+家人：父亲 [[Sheʾaltiʾel|ShəʾaltīʾÉl]]（舍阿勒提¯埃勒）。
 
-兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）、[[Shenʾatstsar|Shènʾatstsař]]（榭恩阿茨察尔）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（耶喀姆雅¯°）和 [[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）。
+兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（珀达¯雅¯°）、[[Shenʾatstsar|Shènʾatstsař]]（榭恩阿茨察尔）、[[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]]（耶喀姆雅¯°）和 [[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 5072 · נְדַבְיָה
+
+Nature : personne

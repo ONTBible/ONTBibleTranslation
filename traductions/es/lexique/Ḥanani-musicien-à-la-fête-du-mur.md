@@ -14,20 +14,20 @@
 
 Ḥănānī es el último de los ocho músicos nombrados en el primer cortejo (*Nehemías* 12:36). Su camino no es llano. Después de la Puerta de la Fuente, suben los escalones de la ciudad de [[Dawid|Dāwid]], hasta la Puerta de las Aguas, del lado de oriente (*Nehemías* 12:37).
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] tiene un [[Ḥanani-frere-de-Neḥemyah|hermano llamado Ḥănānī]]. Es él quien había traído la noticia del muro destruido (*Nehemías* 1:2-3). El músico es otro hombre, según la familia que le da el texto.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] tiene un [[Ḥanani-frere-de-Neḥemyah|hermano llamado Ḥănānī]]. Es él quien había traído la noticia del muro destruido (*Nehemías* 1:2-3). El músico es otro hombre, según la familia que le da el texto.
 
 ## Ver también
 
 Su casa: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], su padre.
 
-Sus hermanos: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] y [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]].
+Sus hermanos: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] y [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]].
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
 - [[Ḥanani-fils-de-Heman|Ḥănānī, hijo de Hémān]]
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, hermano de Nəḥèmyāh]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, hermano de NəḥèmYāh]]
 - [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī, kohén de la familia de ʾImméř]]
 - [[Ḥanani|Ḥănānī, el vidente]]
 
@@ -43,3 +43,5 @@ Otras cuatro personas lo llevan.
 — · חֲנָנִי
 
 Varias personas llevan este nombre; el número 2607 es el de todas ellas.
+
+Nature : personne

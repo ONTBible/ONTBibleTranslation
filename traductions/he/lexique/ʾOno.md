@@ -36,3 +36,5 @@
 ## Source
 
 207 · אוֹנוֹ
+
+Nature : lieu

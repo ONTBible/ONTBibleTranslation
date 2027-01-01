@@ -39,3 +39,5 @@
 ## Source
 
 4149 · מֹסֵרוֹת
+
+Nature : lieu

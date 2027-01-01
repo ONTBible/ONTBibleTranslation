@@ -29,3 +29,5 @@ Béřī（贝哩¯）有十个兄弟。他们的父亲是 [[ʾAsher-fils-de-Yisr
 ## Source
 
 1275 · בֵּרִי
+
+Nature : personne

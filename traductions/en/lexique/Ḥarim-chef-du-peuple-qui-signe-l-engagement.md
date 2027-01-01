@@ -22,7 +22,7 @@ Three other people bear it.
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim, ancestor of 320 men who returned]]
 - [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim, kohén of the third division]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, father of Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, father of MalkiYYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Three other people bear it.
 — · חָרִם
 
 Several people bear this name; the number 2766 belongs to all of them.
+
+Nature : personne

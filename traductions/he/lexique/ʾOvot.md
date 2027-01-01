@@ -37,3 +37,5 @@
 ## Source
 
 88 · אֹבֹת
+
+Nature : lieu

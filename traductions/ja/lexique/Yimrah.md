@@ -31,3 +31,5 @@ Yimřāh（イィㇺラー）は[[Tsofaḥ|Tsōfaḥ]]（ツォーファʿㇵ）
 ## Source
 
 3236 · יִמְרָה
+
+Nature : personne

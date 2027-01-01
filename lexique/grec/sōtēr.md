@@ -13,11 +13,11 @@
 
 Au port, des marins rentrés vivants offrent un sacrifice à [[Zeus]] *Sōtēr*. Le (*sōtēr* / σωτήρ) est celui qui tire du danger. Les Grecs appelaient ainsi plusieurs de leurs **ʾĕlohīm**, mais aussi un philosophe, ou un roi : un des Ptolémées porte ce titre, et on l'a encore donné à l'époque romaine.
 
-### Celui qui délivre [[Yisraʾel|Yisřāʾél]]
+### Celui qui délivre [[Yisraʾel|YisřāʾÉl]]
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois ont pu être comparés. Tous viennent d'une même famille de mots : (*yéshaʿ* / יֵשַׁע | *sōtēr* / σωτήρ), la délivrance, 6 fois, le verbe *yāshaʿ*, « sauver », 4 fois, et *yəshūʿāh* une fois. ==Le plus souvent, l'hébreu nomme l'acte, et le grec nomme quelqu'un.==
 
-Ce quelqu'un peut être un homme. Le peuple crie, et **YHWH** lui suscite un *mōshīaʿ*, « quelqu'un qui délivre » : c'est [[ʿOtniʾel|ʿOthnīʾél]] (*Juges* 3:9).
+Ce quelqu'un peut être un homme. Le peuple crie, et **YHWH** lui suscite un *mōshīaʿ*, « quelqu'un qui délivre » : c'est [[ʿOtniʾel|ʿOthnīʾÉl]] (*Juges* 3:9).
 
 ### Deux porteurs du même titre
 

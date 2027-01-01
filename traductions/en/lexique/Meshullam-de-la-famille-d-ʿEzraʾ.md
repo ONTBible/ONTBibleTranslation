@@ -26,16 +26,16 @@ Three verses later, the same list mentions a [[Meshullam-de-la-famille-de-Ginnet
 
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -56,3 +56,5 @@ Three verses later, the same list mentions a [[Meshullam-de-la-famille-de-Ginnet
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

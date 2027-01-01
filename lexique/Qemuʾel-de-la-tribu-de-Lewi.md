@@ -1,4 +1,4 @@
-# Qəmūʾél de la tribu de Léwī
+# QəmūʾÉl de la tribu de Léwī
 
 ## Prononciation
 
@@ -11,22 +11,22 @@
 
 ## Le **Shém**
 
-(*Qəmūʾél* / קְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement **ʾÉl**, Dieu.
+(*QəmūʾÉl* / קְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement **ʾÉl**, Dieu.
 
-## Trois Qəmūʾél
+## Trois QəmūʾÉl
 
-Le premier est un neveu d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 22:21). [[Qemuʾel-fils-de-Shiftan|Le deuxième]] est choisi, au temps de [[Mosheh|Moshèh]], pour aider à partager le pays (*Nombres* 34:24). Le troisième est celui-ci. Il est de la tribu de [[Lewi|Léwī]], qui n'a pas reçu de part dans ce partage. Son fils [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] en est le chef sous [[Dawid|Dāwid]] (*1 Chroniques* 27:17).
+Le premier est un neveu d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 22:21). [[Qemuʾel-fils-de-Shiftan|Le deuxième]] est choisi, au temps de [[Mosheh|Moshèh]], pour aider à partager le pays (*Nombres* 34:24). Le troisième est celui-ci. Il est de la tribu de [[Lewi|Léwī]], qui n'a pas reçu de part dans ce partage. Son fils [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh]] en est le chef sous [[Dawid|Dāwid]] (*1 Chroniques* 27:17).
 
 ## Voir aussi
 
-Son fils : [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]].
+Son fils : [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Qemuʾel-fils-de-Naḥor|Qəmūʾél, fils de Nāḥōř]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél, fils de Shiftān]]
+- [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl, fils de Nāḥōř]]
+- [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl, fils de Shiftān]]
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · קְמוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 7055 est le leur à toutes.
+
+Nature : personne

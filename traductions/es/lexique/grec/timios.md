@@ -22,7 +22,7 @@ En el *Apocalipsis*, cinco usos de seis hablan de piedras. Adornan a la mujer ve
 
 ### Un fruto, un hombre, una sangre
 
-El labrador «*espera el* timion *fruto de la* **ʾèřèts**» (*Santiago* 5:7). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] es un maestro de la *Tōřāh* «timios *para todo el pueblo*» (*Hechos de los Apóstoles* 5:34). El matrimonio también ha de serlo, «*entre todos*» (*Hebreos* 13:4); la frase no tiene verbo, y se puede leer una constatación o una petición.
+El labrador «*espera el* timion *fruto de la* **ʾèřèts**» (*Santiago* 5:7). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] es un maestro de la *Tōřāh* «timios *para todo el pueblo*» (*Hechos de los Apóstoles* 5:34). El matrimonio también ha de serlo, «*entre todos*» (*Hebreos* 13:4); la frase no tiene verbo, y se puede leer una constatación o una petición.
 
 La primera carta de [[Kefaʾ|Kéfāʾ]] pone del revés la escala de los precios. La plata y el oro son en ella cosas que se corrompen. Lo que rescató es «*una sangre* timiō, *como de un cordero sin defecto y sin mancha*» (*1 Pedro* 1:19).
 

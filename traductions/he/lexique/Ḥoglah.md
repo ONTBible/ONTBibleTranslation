@@ -35,3 +35,5 @@
 ## Source
 
 2295 · חׇגְלָה
+
+Nature : personne

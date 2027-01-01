@@ -1,4 +1,4 @@
-# Səřāyāh, mit Zəřubbāvèl zurückgekehrt
+# SəřāYāh, mit Zəřubbāvèl zurückgekehrt
 
 ## Aussprache
 
@@ -10,28 +10,28 @@
 
 ## Der **Shém**
 
-(*Səřāyāh* / שְׂרָיָה) bedeutet „Yāh hält stand“. Yāh ist eine Kurzform von **YHWH**.
+(*SəřāYāh* / שְׂרָיָה) bedeutet „Yāh hält stand“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Unter den Ersten
 
-Səřāyāh ist der vierte der elf Männer, die die erste Rückkehr aus [[Bavel|Bāvèl]] anführen (*Esra* 2:2). In der Abschrift von *Nehemia* steht an dieser Stelle ein anderer Name: [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] (*Nehemia* 7:7). Man weiß nicht, ob das ein zweiter Name desselben Mannes ist oder ein Fehler.
+SəřāYāh ist der vierte der elf Männer, die die erste Rückkehr aus [[Bavel|Bāvèl]] anführen (*Esra* 2:2). In der Abschrift von *Nehemia* steht an dieser Stelle ein anderer Name: [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh]] (*Nehemia* 7:7). Man weiß nicht, ob das ein zweiter Name desselben Mannes ist oder ein Fehler.
 
 ## Eine Familie von kohănīm
 
-Ein Səřāyāh eröffnet auch die Liste der **kohănīm**, derer, die im Heiligtum dienen, die mit [[Zerubbavel|Zəřubbāvèl]] heraufgezogen sind (*Nehemia* 12:1). Vielleicht ist es derselbe Mann. In der nächsten Generation trägt seine Familie seinen Namen, und [[Merayah|Məřāyāh]] ist ihr Oberhaupt (*Nehemia* 12:12).
+Ein SəřāYāh eröffnet auch die Liste der **kohănīm**, derer, die im Heiligtum dienen, die mit [[Zerubbavel|Zəřubbāvèl]] heraufgezogen sind (*Nehemia* 12:1). Vielleicht ist es derselbe Mann. In der nächsten Generation trägt seine Familie seinen Namen, und [[Merayah|Məřāyāh]] ist ihr Oberhaupt (*Nehemia* 12:12).
 
-Noch später, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], dem Statthalter, verpflichtet sich das Volk schriftlich. Die Oberhäupter setzen ihr Siegel darauf. Unter den **kohănīm** ist der erste Name Səřāyāh (*Nehemia* 10:3 (10:2)). Seit der Rückkehr sind viele Jahre vergangen. Das Siegel ist wohl das der Familie und nicht das des Mannes, der aus [[Bavel|Bāvèl]] zurückgekehrt war.
+Noch später, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], dem Statthalter, verpflichtet sich das Volk schriftlich. Die Oberhäupter setzen ihr Siegel darauf. Unter den **kohănīm** ist der erste Name SəřāYāh (*Nehemia* 10:3 (10:2)). Seit der Rückkehr sind viele Jahre vergangen. Das Siegel ist wohl das der Familie und nicht das des Mannes, der aus [[Bavel|Bāvèl]] zurückgekehrt war.
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, Sohn von ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, Sohn von Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, Sohn von Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, Sohn von Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, Sohn von ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, der Sekretär von Dāwid]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, Sohn von ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, Sohn von NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, Sohn von Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, Sohn von Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, Sohn von ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, der Sekretär von Dāwid]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Sechs weitere Personen tragen ihn.
 — · שְׂרָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8304 gehört ihnen allen.
+
+Nature : personne

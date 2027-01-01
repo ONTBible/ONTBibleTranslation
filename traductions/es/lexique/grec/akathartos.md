@@ -20,9 +20,9 @@ Una gran tela baja delante de [[Kefaʾ|Kéfāʾ]], llena de animales. Se le dice
 
 ### Una **řūaḥ** que no está en su sitio
 
-En *Mateo*, *Marcos* y *Lucas*, *akathartos* nunca califica un alimento: acompaña siempre a una **řūaḥ**. «*Había en su sinagoga un hombre tomado por una* **řūaḥ** akathartos» (*Marcos* 1:23). La expresión tiene un precedente en hebreo: [[Zekharyah-le-naviʾ|Zəkhařyāh]] anuncia que **YHWH** hará salir del país «*la* **řūaḥ** *de la* tumʾāh» (*Zacarías* 13:2); *tumʾāh* es el nombre de ese estado.
+En *Mateo*, *Marcos* y *Lucas*, *akathartos* nunca califica un alimento: acompaña siempre a una **řūaḥ**. «*Había en su sinagoga un hombre tomado por una* **řūaḥ** akathartos» (*Marcos* 1:23). La expresión tiene un precedente en hebreo: [[Zekharyah-le-naviʾ|ZəkhařYāh]] anuncia que **YHWH** hará salir del país «*la* **řūaḥ** *de la* tumʾāh» (*Zacarías* 13:2); *tumʾāh* es el nombre de ese estado.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita también a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*no toquen lo que es* akathartos» (*2 Corintios* 6:17). El hebreo tiene, en efecto, *tāméʾ* en ese lugar (*Isaías* 52:11). La orden iba dirigida a los que llevan los objetos de **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita también a [[Yeshaʿyahu|YəshaʿYāhū]]: «*no toquen lo que es* akathartos» (*2 Corintios* 6:17). El hebreo tiene, en efecto, *tāméʾ* en ese lugar (*Isaías* 52:11). La orden iba dirigida a los que llevan los objetos de **YHWH**.
 
 ## Cómo lo sabemos
 

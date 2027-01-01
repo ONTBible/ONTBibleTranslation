@@ -21,13 +21,13 @@ Maḥălath（玛海˘拉思）的父亲是 [[Dawid|Dāwid]]（达¯威德）的
 
 **ʾīsh**（以¯什）：[[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）。
 
-儿女：[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（舍玛尔雅¯°）和 [[Zaham|Zāham]]（扎¯哈姆）。
+儿女：[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（舍玛尔雅¯°）和 [[Zaham|Zāham]]（扎¯哈姆）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath（玛海˘拉思），Yishmāʿéʾl（易什玛¯蔼′勒）的女儿]]
+- [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath（玛海˘拉思），YishmāʿÉʾl（易什玛¯蔼′勒）的女儿]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@ Maḥălath（玛海˘拉思）的父亲是 [[Dawid|Dāwid]]（达¯威德）的
 — · מַחֲלַת
 
 叫这个名字的不止一个人；编号 4258 是他们共用的。
+
+Nature : personne

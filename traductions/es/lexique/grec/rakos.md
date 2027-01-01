@@ -13,7 +13,7 @@ Una prenda gastada hasta la trama, un harapo, una tira de tela, un trozo de vend
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de un remiendo que sale mal. «*Nadie pone un trozo de* rakous *sin batanar en un manto viejo*» (*Mateo* 9:16). Batanar es ablandar y apretar la tela nueva. El trozo tira del manto, y la rotura se hace peor. En este versículo, *rakos* no es, pues, un harapo: ==es el pedazo nuevo el que estropea lo viejo==. *Marcos* 2:21 cuenta lo mismo.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, conserva el sentido de trapo. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] toma unos trapos viejos y se los baja a [[Yirmeyahu|Yiřməyāhū]], al fondo de la cisterna (*Jeremías* 38:11).
+La Septuaginta, la traducción griega de la Biblia hebrea, conserva el sentido de trapo. [[ʿEved-Melekh|ʿÈvèd-Mèlèkh]] toma unos trapos viejos y se los baja a [[Yirmeyahu|YiřməYāhū]], al fondo de la cisterna (*Jeremías* 38:11).
 
 ## Cómo lo sabemos
 

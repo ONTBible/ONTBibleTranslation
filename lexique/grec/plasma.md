@@ -12,7 +12,7 @@ Une figurine d'argile, un objet de cire : ce qui a été façonné à la main e
 
 « *Le* plasma *dira-t-il au* plasanti *: “Pourquoi m'as-tu fait ainsi ?”* » (*Romains* 9:20). Le second mot désigne celui qui a façonné. ==L'objet et l'artisan portent en grec deux mots de la même racine.== Le verset suivant nomme le potier et l'argile.
 
-L'image est déjà chez [[Yeshaʿyahu|Yəshaʿyāhū]], et la Septante, la traduction grecque de la Bible hébraïque, y met les deux mêmes mots grecs. L'hébreu y fait de même : le *yétsèř* (יֵצֶר), l'objet façonné, parle de son *yōtséř*, celui qui façonne (*Ésaïe* 29:16).
+L'image est déjà chez [[Yeshaʿyahu|YəshaʿYāhū]], et la Septante, la traduction grecque de la Bible hébraïque, y met les deux mêmes mots grecs. L'hébreu y fait de même : le *yétsèř* (יֵצֶר), l'objet façonné, parle de son *yōtséř*, celui qui façonne (*Ésaïe* 29:16).
 
 ## D'où nous le savons
 

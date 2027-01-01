@@ -29,3 +29,5 @@ Su hijo: [[Naʿaray|Naʿăřay]].
 ## Source
 
 229 · אֶזְבָּי
+
+Nature : personne

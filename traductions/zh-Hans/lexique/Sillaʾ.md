@@ -30,3 +30,5 @@
 ## Source
 
 5538 · סִלָּא
+
+Nature : lieu

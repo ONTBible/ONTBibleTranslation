@@ -36,3 +36,5 @@
 ## Source
 
 649 · אַפַּיִם
+
+Nature : personne

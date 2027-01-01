@@ -31,3 +31,5 @@ Dann fügt er hinzu: „*Aber wenn du etwas kannst, komm uns zu Hilfe, hab Mitle
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

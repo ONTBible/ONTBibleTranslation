@@ -27,3 +27,5 @@ Por una vez, las dos listas de hombres fuertes de [[Dawid|Dāwid]] están de acu
 ## Source
 
 2695 · חֶצְרוֹ
+
+Nature : personne

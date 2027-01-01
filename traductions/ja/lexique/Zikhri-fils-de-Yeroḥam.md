@@ -19,13 +19,13 @@ Zikhřī（ズィッㇶリー）は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥā
 
 家：父[[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（イェ˘ロʿハーㇺ）。
 
-兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|Shəḥařyāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|Yaʿăřèshyāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（エーリ゚ッヤー）。
+兄弟：[[Shamsheray|Shamshəřay]]（シャㇺシェ˘ラィ）、[[Sheḥaryah|ShəḥařYāh]]（シェ˘ʿハㇽヤー）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（ʿア˘サ゚ㇽ゚ヤー）、[[Yaʿareshyah|YaʿăřèshYāh]]（ヤʿア˘レㇱヤー）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（エーリ゚ッヤー）。
 
 ## 同じ名の人
 
 ほかに11人がこの名を持っています。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviYYāh（ア˘ヴィッヤー）の一族の人]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī（ズィッㇶリー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（ズィッㇶリー）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（ズィッㇶリー）、Shimʿī（シㇺʿイー）の息子]]
@@ -34,8 +34,8 @@ Zikhřī（ズィッㇶリー）は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥā
 - [[Zikhri-fils-de-Yoram|Zikhřī（ズィッㇶリー）、Yořām（ヨラーㇺ）の息子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（ズィッㇶリー）、ʾĔlīshāfāt（エ˘リ゚ーシャーファーㇳ）の父]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、YōʾÉl（ヨーエーㇽ゚）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasYāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 
@@ -49,3 +49,5 @@ Zikhřī（ズィッㇶリー）は、[[Yeroḥam-pere-de-Shamsheray|Yəřoḥā
 — · זִכְרִי
 
 この名を持つ人は何人もいます。2147番は、その全員に共通の番号です。
+
+Nature : personne

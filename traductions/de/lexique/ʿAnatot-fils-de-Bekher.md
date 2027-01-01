@@ -13,7 +13,7 @@
 
 ## Der Name eines berühmten Dorfes
 
-ʿĂnāthōth ist der achte der neun Söhne von [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1. Chronik* 7:8). Die Stadt mit demselben Namen liegt im Land seines Stammes, [[Binyamin|Binyāmin]]. Dort wird Jahrhunderte später der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] geboren werden, der das Wort von **YHWH** tragen wird (*Jeremia* 1:1).
+ʿĂnāthōth ist der achte der neun Söhne von [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1. Chronik* 7:8). Die Stadt mit demselben Namen liegt im Land seines Stammes, [[Binyamin|Binyāmin]]. Dort wird Jahrhunderte später der **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] geboren werden, der das Wort von **YHWH** tragen wird (*Jeremia* 1:1).
 
 Hat die Stadt den Namen dieses Mannes angenommen, oder seine Familie den der Stadt? Der Text erklärt es nicht.
 
@@ -21,13 +21,13 @@ Hat die Stadt den Namen dieses Mannes angenommen, oder seine Familie den der Sta
 
 Das Haus: [[Bekher-fils-de-Binyamin|Bèkhèř]], der Vater.
 
-Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Die Brüder: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · עֲנָתוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 6068 gehört ihnen allen.
+
+Nature : personne

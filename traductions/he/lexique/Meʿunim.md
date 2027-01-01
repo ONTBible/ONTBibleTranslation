@@ -40,3 +40,5 @@
 ## Source
 
 4586 · מְעוּנִים
+
+Nature : peuple

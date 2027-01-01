@@ -13,7 +13,7 @@ A conquered people brings what it owes to its conqueror: that is the (*foros* / 
 
 ### In money or in men
 
-In the Septuagint, seven uses out of eight stand for (*mas* / מַס | *foros* / φόρος). Now the *mas* is forced labour, a tax that is paid ==in men==. King [[Shelomoh|Shəlomoh]] levies it on all [[Yisraʾel|Yisřāʾél]], thirty thousand **ʾīsh** (*1 Kings* 5:27 (5:13)).
+In the Septuagint, seven uses out of eight stand for (*mas* / מַס | *foros* / φόρος). Now the *mas* is forced labour, a tax that is paid ==in men==. King [[Shelomoh|Shəlomoh]] levies it on all [[Yisraʾel|YisřāʾÉl]], thirty thousand **ʾīsh** (*1 Kings* 5:27 (5:13)).
 
 ### The trick question
 

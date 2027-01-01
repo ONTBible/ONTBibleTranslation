@@ -14,9 +14,9 @@
 
 ## 在 Gilʿād（吉勒亚¯德）以东战败
 
-Yətūř（耶图¯尔）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的第十个儿子（*创世记* 25:15）。他的名字后来成了一群人的名字。
+Yətūř（耶图¯尔）是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的第十个儿子（*创世记* 25:15）。他的名字后来成了一群人的名字。
 
-这群人打输了一场仗。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）住在 [[Yarden|Yařdén]]（雅尔代恩）以东的支派，就是 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）和 [[Menashsheh|Mənashshèh]]（默纳什榭°）的半个支派，去攻打 [[Hagri|Hagřīʾīm]]（哈格哩¯以¯姆）、Yətūř（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）和 [[Nodav|Nōdāv]]（诺¯达¯弗；*历代志上* 5:19）。他们带走五万只骆驼和许多俘虏，然后住进了战败者的土地。
+这群人打输了一场仗。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）住在 [[Yarden|Yařdén]]（雅尔代恩）以东的支派，就是 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）和 [[Menashsheh|Mənashshèh]]（默纳什榭°）的半个支派，去攻打 [[Hagri|Hagřīʾīm]]（哈格哩¯以¯姆）、Yətūř（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）和 [[Nodav|Nōdāv]]（诺¯达¯弗；*历代志上* 5:19）。他们带走五万只骆驼和许多俘虏，然后住进了战败者的土地。
 
 ## 在希腊文里
 
@@ -28,9 +28,9 @@ Yətūř（耶图¯尔）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
+家人：父亲 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Yətūř（耶图¯尔）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′
 G2484 · Ἰτουραῖος
 
 编号 3195 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne · peuple

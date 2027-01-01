@@ -1,4 +1,4 @@
-# Buqqiyyāhū
+# BuqqiYYāhū
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Buqqiyyāhū* / בֻּקִּיָּהוּ) significa «probado por Yāhū», puesto a prueba por él. *Yāhū* es una forma corta de **YHWH**.
+(*BuqqiYYāhū* / בֻּקִּיָּהוּ) significa «probado por Yāhū», puesto a prueba por él. *Yāhū* es una forma corta de **YHWH**.
 
 ## El mayor de la familia más grande
 
-Tres familias cantan para [[Dawid|Dāwid]]. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] trae cuatro hijos, [[Yedutun|Yədūthūn]] seis, y [[Heman-le-chanteur|Hémān]] catorce. Buqqiyyāhū abre la lista de los catorce (*1 Crónicas* 25:4). En el sorteo, los cinco primeros turnos van a las otras dos familias. La de [[Heman-le-chanteur|Hémān]] espera. Su primer turno es el sexto, y le toca a Buqqiyyāhū (*1 Crónicas* 25:13). Ningún otro hombre de la Biblia lleva este nombre.
+Tres familias cantan para [[Dawid|Dāwid]]. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] trae cuatro hijos, [[Yedutun|Yədūthūn]] seis, y [[Heman-le-chanteur|Hémān]] catorce. BuqqiYYāhū abre la lista de los catorce (*1 Crónicas* 25:4). En el sorteo, los cinco primeros turnos van a las otras dos familias. La de [[Heman-le-chanteur|Hémān]] espera. Su primer turno es el sexto, y le toca a BuqqiYYāhū (*1 Crónicas* 25:13). Ningún otro hombre de la Biblia lleva este nombre.
 
 ## Ver también
 
 Su casa: [[Heman-le-chanteur|Hémān]], su padre.
 
-Sus hermanos: [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
+Sus hermanos: [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Sus hermanos: [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-He
 ## Source
 
 1232 · בֻּקִּיָּהוּ
+
+Nature : personne

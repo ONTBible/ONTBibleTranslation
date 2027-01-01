@@ -42,3 +42,5 @@ Shammay（沙姆玛伊）是 [[Reqem-fils-de-Ḥevron|Řèqèm]]（咧恺姆）�
 — · שַׁמַּי
 
 叫这个名字的不止一个人；编号 8060 是他们共用的。
+
+Nature : personne

@@ -26,3 +26,5 @@ Zwischen *Esra* und *Nehemia* werden viele Namen der Liste der Rückkehrer etwas
 ## Source
 
 2709 · חֲקוּפָא
+
+Nature : personne

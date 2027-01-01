@@ -1,4 +1,4 @@
-# Řəʿūʾél, Sohn von Yivniyyāh
+# ŘəʿūʾÉl, Sohn von YivniYYāh
 
 ## Aussprache
 
@@ -12,25 +12,25 @@
 
 ## Der **Shém**
 
-(*Řəʿūʾél* / רְעוּאֵל). „Freund von **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
+(*ŘəʿūʾÉl* / רְעוּאֵל). „Freund von **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
 
 ## Ein Name, den man schon vor ihm kannte
 
-Řəʿūʾél ist aus dem Stamm [[Binyamin|Binyāmin]]. Er ist der Sohn von [[Yivniyyah|Yivniyyāh]] und der Vater von [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]]. Sein Enkel wohnt in [[Yerushalayim|Yəřūshālayim]] (*1. Chronik* 9:8).
+ŘəʿūʾÉl ist aus dem Stamm [[Binyamin|Binyāmin]]. Er ist der Sohn von [[Yivniyyah|YivniYYāh]] und der Vater von [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]]. Sein Enkel wohnt in [[Yerushalayim|Yəřūshālayim]] (*1. Chronik* 9:8).
 
 Andere Völker verwendeten diesen Namen. [[Reʿuʾel-fils-d-ʿEsaw|Ein Sohn von ʿÉsāw]] hieß so (*Genesis* 36:4). Im Land [[Midyan|Midyān]] ist es auch der Name des Mannes, der [[Mosheh|Moshèh]] nach seiner Flucht aus [[Mitsrayim|Mitsřayim]] aufnahm (*Exodus* 2:18).
 
 ## Siehe auch
 
-Das Haus: [[Yivniyyah|Yivniyyāh]], der Vater.
+Das Haus: [[Yivniyyah|YivniYYāh]], der Vater.
 
-Der Sohn: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]].
+Der Sohn: [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél, Sohn von ʿÉsāw]]
+- [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl, Sohn von ʿÉsāw]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · רְעוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7467 gehört ihnen allen.
+
+Nature : personne

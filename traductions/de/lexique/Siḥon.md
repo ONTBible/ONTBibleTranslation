@@ -19,7 +19,7 @@ Er hat sie nicht von seinen Vätern bekommen. Er hat gegen einen **mèlèkh** vo
 
 ## „Lass mich durchziehen“
 
-Nach Jahren in der Wüste kommt [[Yisraʾel|Yisřāʾél]] an seine Grenze. [[Mosheh|Moshèh]] schickt ihm Boten mit „*Worten des **shālōm***“, Worten des Friedens (*Deuteronomium* 2:26).
+Nach Jahren in der Wüste kommt [[Yisraʾel|YisřāʾÉl]] an seine Grenze. [[Mosheh|Moshèh]] schickt ihm Boten mit „*Worten des **shālōm***“, Worten des Friedens (*Deuteronomium* 2:26).
 
 Die Bitte ist bescheiden. Das Volk wird auf der großen Straße bleiben. Es wird weder die Felder noch die Weinberge betreten. Es wird bezahlen, was es isst, und sogar das Wasser, das es trinkt (*Deuteronomium* 2:27-28).
 
@@ -52,3 +52,5 @@ Auch ein Psalm besingt diesen Sieg. Jede Zeile endet dort mit demselben Kehrvers
 ## Source
 
 5511 · סִיחוֹן
+
+Nature : personne

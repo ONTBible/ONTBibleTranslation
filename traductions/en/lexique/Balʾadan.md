@@ -15,7 +15,7 @@
 
 Balʾădān is named only to introduce his son, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], the **mèlèkh** of [[Bavel|Bāvèl]]. The father's name is found whole in the son's.
 
-This son learns that [[Ḥizqiyyahu|Ḥizqiyyāhū]] has been ill. He sends him “*letters and a present*” (*2 Kings* 20:12). [[Ḥizqiyyahu|Ḥizqiyyāhū]], pleased, shows all his treasures to the visitors. Was Balʾădān also a **mèlèkh**? The text does not say.
+This son learns that [[Ḥizqiyyahu|ḤizqiYYāhū]] has been ill. He sends him “*letters and a present*” (*2 Kings* 20:12). [[Ḥizqiyyahu|ḤizqiYYāhū]], pleased, shows all his treasures to the visitors. Was Balʾădān also a **mèlèkh**? The text does not say.
 
 ## See also
 
@@ -29,3 +29,5 @@ Son: [[Merodakh-Balʾadan|Məřodakh Balʾădān]].
 ## Source
 
 1081 · בַּלְאֲדָן
+
+Nature : personne

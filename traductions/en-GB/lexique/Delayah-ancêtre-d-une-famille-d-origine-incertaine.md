@@ -1,4 +1,4 @@
-# Dəlāyāh, ancestor of a family of uncertain origin
+# DəlāYāh, ancestor of a family of uncertain origin
 
 ## Pronunciation
 
@@ -9,18 +9,18 @@
 
 ## The **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) means “Yāh has drawn”, as one draws water from a well. Yāh is a short form of **YHWH**.
+(*DəlāYāh* / דְּלָיָה) means “Yāh has drawn”, as one draws water from a well. Yāh is a short form of **YHWH**.
 
 ## Come from the mound of salt
 
-Travellers arrive from five places in the land of [[Bavel|Bāvèl]], such as [[Tel-Melaḥ|Tél Mèlaḥ]], “the mound of salt”. They are asked what family they come from. They cannot say “*whether they are of [[Yisraʾel|Yisřāʾél]]*” (*Ezra* 2:59). The sons of Dəlāyāh are the first named, before those of [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] and of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. The three families make 652 people (*Ezra* 2:60), or 642 (*Nehemiah* 7:62). They go home with the others all the same.
+Travellers arrive from five places in the land of [[Bavel|Bāvèl]], such as [[Tel-Melaḥ|Tél Mèlaḥ]], “the mound of salt”. They are asked what family they come from. They cannot say “*whether they are of [[Yisraʾel|YisřāʾÉl]]*” (*Ezra* 2:59). The sons of DəlāYāh are the first named, before those of [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] and of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. The three families make 652 people (*Ezra* 2:60), or 642 (*Nehemiah* 7:62). They go home with the others all the same.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, son of ʾÈlyōʿénay]]
-- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh, father of Shəmaʿyāh]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, son of ʾÈlYōʿénay]]
+- [[Delayah-pere-de-Shemaʿyah|DəlāYāh, father of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · דְּלָיָה
 
 Several people bear this name; the number 1806 belongs to all of them.
+
+Nature : personne

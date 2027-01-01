@@ -54,11 +54,11 @@
 
 ## Formes
 
-ḥayyah · ḥayyim · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
+ḥayyah · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
 
 ## Source
 
-2416 a · חַיָּה
+2416 c · חַיָּה
 
 Nature : mot
 Thème : bêtes et plantes

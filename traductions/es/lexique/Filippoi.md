@@ -40,3 +40,5 @@ Su gente: [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|el carcelero]], [[Epa
 ## Source
 
 G5375 · Φίλιπποι
+
+Nature : lieu

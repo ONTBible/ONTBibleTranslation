@@ -24,3 +24,5 @@ Schwefel und Feuer fallen auf [[Sedom|Sədom]]. Sie geht hinter ihm. „*Seine *
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

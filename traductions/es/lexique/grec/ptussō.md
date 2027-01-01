@@ -11,7 +11,7 @@
 
 Se dobla una prenda antes de guardarla, se rodea a alguien con los brazos: (*ptussō* / πτύσσω), plegar. Con un libro, es cerrarlo. Y como el libro es aquí un rollo, se enrolla.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está en [[Natsrat|Nātsəřath]], un día de *shabbāth*. Ha leído de pie unas líneas de [[Yeshaʿyahu|Yəshaʿyāhū]]. «*Y,* ptuxas *el libro, se lo devolvió al servidor y se sentó*» (*Lucas* 4:20). Todos los ojos están clavados en él.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está en [[Natsrat|Nātsəřath]], un día de *shabbāth*. Ha leído de pie unas líneas de [[Yeshaʿyahu|YəshaʿYāhū]]. «*Y,* ptuxas *el libro, se lo devolvió al servidor y se sentó*» (*Lucas* 4:20). Todos los ojos están clavados en él.
 
 ## Cómo lo sabemos
 

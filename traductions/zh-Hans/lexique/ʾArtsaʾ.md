@@ -27,3 +27,5 @@
 ## Source
 
 777 · אַרְצָא
+
+Nature : personne

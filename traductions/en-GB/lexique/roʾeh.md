@@ -34,17 +34,17 @@ The two words part ways in how they sound. “Seer” is rare in English, and a 
 
 In the middle of the scene, the narrator interrupts himself:
 
-> “*In the past in [[Yisraʾel|Yisřāʾél]], when people went to consult **ʾĔlohīm**, they said: let us go to the **řoʾèh**. For the one who is called **nāvīʾ** today was called **řoʾèh** in the past.*” (*1 Samuel* 9:9)
+> “*In the past in [[Yisraʾel|YisřāʾÉl]], when people went to consult **ʾĔlohīm**, they said: let us go to the **řoʾèh**. For the one who is called **nāvīʾ** today was called **řoʾèh** in the past.*” (*1 Samuel* 9:9)
 
 He is writing for readers who no longer know the title well. ==It has gone out of use==, and **nāvīʾ** has taken its place. He is not saying that the two are one. He is saying that ==people's way of speaking has moved==. The word **nāvīʾ** names the one on whom the hand has been laid; **řoʾèh** named what he does — he sees.
 
 ## A close neighbour: the ḥozèh
 
-One verse lines up three men and three titles: “[[Shemuʾel|Shəmūʾél]] *the **řoʾèh**, [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ**, [[Gad-le-naviʾ|Gād]] the **ḥozèh***” (*1 Chronicles* 29:29). So the language kept the three words apart.
+One verse lines up three men and three titles: “[[Shemuʾel|ShəmūʾÉl]] *the **řoʾèh**, [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ**, [[Gad-le-naviʾ|Gād]] the **ḥozèh***” (*1 Chronicles* 29:29). So the language kept the three words apart.
 
 It never says what separates them, and one line puts two of them face to face: people say “*to the* řoʾīm, *do not see! and to the* ḥozīm, *do not contemplate!*” (*Isaiah* 30:10).
 
-So the question is debated. For many, the two titles are equal. Malbim, a commentator of the nineteenth century, separates them by their verbs. *Řāʾāh* is the ordinary word for seeing: the **řoʾèh** looks into people's affairs, and [[Shemuʾel|Shəmūʾél]], who was their judge, bore this title. *Ḥāzāh* is used for what is seen within: the **ḥozèh** ==contemplates what comes from **YHWH**==.
+So the question is debated. For many, the two titles are equal. Malbim, a commentator of the nineteenth century, separates them by their verbs. *Řāʾāh* is the ordinary word for seeing: the **řoʾèh** looks into people's affairs, and [[Shemuʾel|ShəmūʾÉl]], who was their judge, bore this title. *Ḥāzāh* is used for what is seen within: the **ḥozèh** ==contemplates what comes from **YHWH**==.
 
 ## A neighbour only in sound: the řoʿèh
 
@@ -53,17 +53,17 @@ To the ear, the shepherd, **řoʿèh** (רֹעֶה), is very close to the seer. 
 - רֹאֶה, with an *ʾālèf*: **řoʾèh**, the one who sees, from *řāʾāh*, to see.
 - רֹעֶה, with an *ʿayin*: **řoʿèh**, the one who leads, from *řāʿāh*, to pasture.
 
-Two letters, two roots. And yet the texts sometimes bring the two tasks together. *Yəshaʿyāhū* complains that the watchmen of the people are “*all blind*”, and in the next verse he calls them shepherds, **řoʿīm**, “*who do not know how to understand*” (*Isaiah* 56:10-11). ==Whoever leads ought to see.== But *Yəshaʿyāhū* is the one who says so. The language does not.
+Two letters, two roots. And yet the texts sometimes bring the two tasks together. *YəshaʿYāhū* complains that the watchmen of the people are “*all blind*”, and in the next verse he calls them shepherds, **řoʿīm**, “*who do not know how to understand*” (*Isaiah* 56:10-11). ==Whoever leads ought to see.== But *YəshaʿYāhū* is the one who says so. The language does not.
 
 ## What Greek made of it
 
 When the Septuagint translates *1 Samuel* 9, it does not write *profētēs*. It writes ==*blepōn*, “the one who sees”==. It kept the eyes.
 
-In *Chronicles*, it hesitates. [[Shemuʾel|Shəmūʾél]] is still *blepōn* in 29:29 of the first book; but [[Ḥanani|Ḥănānī]], whom the Hebrew calls **řoʾèh**, becomes *profētēs* (*2 Chronicles* 16:7). The titles had begun to melt together.
+In *Chronicles*, it hesitates. [[Shemuʾel|ShəmūʾÉl]] is still *blepōn* in 29:29 of the first book; but [[Ḥanani|Ḥănānī]], whom the Hebrew calls **řoʾèh**, becomes *profētēs* (*2 Chronicles* 16:7). The titles had begun to melt together.
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about 1008. The title appears in it five times in *1 Samuel* 9, and five times in *Chronicles*: three for Shəmūʾél (*1 Chronicles* 9:22, 26:28, 29:29), two for Ḥănānī (*2 Chronicles* 16:7 and 16:10).
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The title appears in it five times in *1 Samuel* 9, and five times in *Chronicles*: three for ShəmūʾÉl (*1 Chronicles* 9:22, 26:28, 29:29), two for Ḥănānī (*2 Chronicles* 16:7 and 16:10).
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under רֹאֶה. He places these ten occurrences and *Isaiah* 30:10 under a single heading, and takes the word as an equivalent of **ḥozèh**.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חֹזֶה. They too give **řoʾèh** and **nāvīʾ** as its synonyms: they do not separate the two titles as Malbim does.
 - [T. Jonathan Stökl, “רֹאֶה”](https://sahd-online.com/words/ro2eh/), *Semantics of Ancient Hebrew Database*, 2010, revised in 2024. He sees no difference in meaning between the two titles. He suggests another: the **ḥozèh** would serve the king's court, the **řoʾèh** would answer everyone.
@@ -84,4 +84,4 @@ Thème : parole
 
 This number is that of the seer, a title. The five uses are in *1 Samuel* 9 (9:9 twice, 9:11, 9:18 and 9:19), always with the article: הָרֹאֶה, “the seer”. The same word without the article means “seeing”, in the sense of “in the act of seeing”. It is then a form of the verb *řāʾāh* (7200), as in *Genesis* 13:15.
 
-The dictionaries also place under the verb five other verses where the word is nevertheless a title: Shəmūʾél the **řoʾèh** (*1 Chronicles* 9:22, 26:28 and 29:29) and Ḥănānī the **řoʾèh** (*2 Chronicles* 16:7 and 16:10).
+The dictionaries also place under the verb five other verses where the word is nevertheless a title: ShəmūʾÉl the **řoʾèh** (*1 Chronicles* 9:22, 26:28 and 29:29) and Ḥănānī the **řoʾèh** (*2 Chronicles* 16:7 and 16:10).

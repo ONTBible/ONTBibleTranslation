@@ -46,3 +46,5 @@ El que se levanta allí: [[Aineas]]. El que pasa por allí: [[Kefaʾ|Kéfāʾ]].
 
 3850 · לֹד
 G3069 · Λύδδα
+
+Nature : lieu

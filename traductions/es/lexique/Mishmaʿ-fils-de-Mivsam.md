@@ -13,21 +13,21 @@
 
 ## Un punto de partida
 
-La lista de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] baja de hijo en hijo, uno solo por generación: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Ahí se detiene y vuelve a partir de él: «*y los hijos de Mishmāʿ*» (*1 Crónicas* 4:25-26). Siguen [[Ḥammuʾel|Ḥammūʾél]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] y [[Shimʿi-fils-de-Zakkur|Shimʿī]].
+La lista de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] baja de hijo en hijo, uno solo por generación: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Ahí se detiene y vuelve a partir de él: «*y los hijos de Mishmāʿ*» (*1 Crónicas* 4:25-26). Siguen [[Ḥammuʾel|ḤammūʾÉl]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] y [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
-Mishmāʿ debía de ser, pues, el antepasado que reivindicaba una rama de la tribu. Un hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] lleva el mismo nombre (*Génesis* 25:14).
+Mishmāʿ debía de ser, pues, el antepasado que reivindicaba una rama de la tribu. Un hijo de [[Yishmaʿeʾl|YishmāʿÉʾl]] lleva el mismo nombre (*Génesis* 25:14).
 
 ## Ver también
 
 Su casa: [[Mivsam-fils-de-Shallum|Mivsām]], su padre.
 
-Su hijo: [[Ḥammuʾel|Ḥammūʾél]].
+Su hijo: [[Ḥammuʾel|ḤammūʾÉl]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ, hijo de Yishmāʿéʾl]]
+- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ, hijo de YishmāʿÉʾl]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · מִשְׁמָע
 
 Varias personas llevan este nombre; el número 4927 es el de todas ellas.
+
+Nature : personne

@@ -21,7 +21,7 @@ Yishbāq（イィㇱバーʿㇰ）は、[[Qeturah|Qətūřāh]]（ʿケ˘トゥ�
 
 両親：父[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）、母[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Midyan|Midyān]]（ミㇳ゙ヤーン）、[[Shuaḥ|Shūaḥ]]（シューァʿㇵ）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Midyan|Midyān]]（ミㇳ゙ヤーン）、[[Shuaḥ|Shūaḥ]]（シューァʿㇵ）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Yishbāq（イィㇱバーʿㇰ）は、[[Qeturah|Qətūřāh]]（ʿケ˘トゥ�
 ## Source
 
 3435 · יִשְׁבָּק
+
+Nature : personne

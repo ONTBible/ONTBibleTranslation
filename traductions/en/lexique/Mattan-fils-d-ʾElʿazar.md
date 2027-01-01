@@ -34,7 +34,7 @@ House: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], the father.
 Two other people bear it.
 
 - [[Mattan-kohen-du-Baʿal|Mattān, kohén of Baʿal]]
-- [[Mattan-pere-de-Shefatyah|Mattān, father of Shəfatyāh]]
+- [[Mattan-pere-de-Shefatyah|Mattān, father of ShəfatYāh]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Two other people bear it.
 G3157 · Ματθάν
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

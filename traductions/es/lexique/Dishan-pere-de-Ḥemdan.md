@@ -51,3 +51,5 @@ Otra persona lo lleva.
 — · דִּישָׁן
 
 Varias personas llevan este nombre; el número 1787 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yishshiyyāh, son of Řəḥavyāh
+# YishshiYYāh, son of ŘəḥavYāh
 
 ## Pronunciation
 
@@ -10,15 +10,15 @@
 
 ## The **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
 
 ## The head of a large family
 
-[[Mosheh|Moshèh]] has a grandson, [[Reḥavyah|Řəḥavyāh]], whose descendants are “*very numerous*” (*1 Chronicles* 23:17). Yishshiyyāh is their chief when the service is shared out among the [[Lewi|Ləwiyyim]] (*1 Chronicles* 24:21). Another list gives [[Reḥavyah|Řəḥavyāh]] a son with a rather similar name, Yəshaʿyāhū (*1 Chronicles* 26:25). Was it the same man? The two names have different meanings, and the text does not connect them.
+[[Mosheh|Moshèh]] has a grandson, [[Reḥavyah|ŘəḥavYāh]], whose descendants are “*very numerous*” (*1 Chronicles* 23:17). YishshiYYāh is their chief when the service is shared out among the [[Lewi|Ləwiyyim]] (*1 Chronicles* 24:21). Another list gives [[Reḥavyah|ŘəḥavYāh]] a son with a rather similar name, YəshaʿYāhū (*1 Chronicles* 26:25). Was it the same man? The two names have different meanings, and the text does not connect them.
 
 ## See also
 
-House: [[Reḥavyah|Řəḥavyāh]], the father.
+House: [[Reḥavyah|ŘəḥavYāh]], the father.
 
 Perhaps his son: [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
@@ -26,9 +26,9 @@ Perhaps his son: [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
 Three other people bear it.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh of the family of Ḥāřim]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, son of Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, son of ʿUzzīʾél]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh of the family of Ḥāřim]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, son of YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, son of ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · יִשִּׁיָּה
 
 Several people bear this name; the number 3449 belongs to all of them.
+
+Nature : personne

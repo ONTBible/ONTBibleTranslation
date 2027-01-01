@@ -30,9 +30,9 @@ Gād kommt am selben Tag wieder: [[Dawid|Dāwid]] soll dort hinaufgehen und **YH
 
 ## Was er hinterlassen hat
 
-*1. Chronik* 29:29 sagt, wo man die Geschichte von [[Dawid|Dāwid]] lesen kann. Der Vers nennt die Worte von [[Shemuʾel|Shəmūʾél]], die von [[Natan-le-naviʾ|Nāthān]] und die von „Gād, dem *ḥozèh*“. Wir haben kein Buch mehr, das seinen Namen trägt.
+*1. Chronik* 29:29 sagt, wo man die Geschichte von [[Dawid|Dāwid]] lesen kann. Der Vers nennt die Worte von [[Shemuʾel|ShəmūʾÉl]], die von [[Natan-le-naviʾ|Nāthān]] und die von „Gād, dem *ḥozèh*“. Wir haben kein Buch mehr, das seinen Namen trägt.
 
-Eine andere Spur bleibt in der Musik. Als der **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] die [[Lewi|Ləwiyyim]] wieder an ihren Platz stellt, mit ihren Zimbeln, ihren Harfen und ihren Leiern, folgt er einem alten Befehl. Dieser Befehl kam von [[Dawid|Dāwid]], von Gād und von [[Natan-le-naviʾ|Nāthān]] (*2. Chronik* 29:25).
+Eine andere Spur bleibt in der Musik. Als der **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] die [[Lewi|Ləwiyyim]] wieder an ihren Platz stellt, mit ihren Zimbeln, ihren Harfen und ihren Leiern, folgt er einem alten Befehl. Dieser Befehl kam von [[Dawid|Dāwid]], von Gād und von [[Natan-le-naviʾ|Nāthān]] (*2. Chronik* 29:25).
 
 ## Derselbe Name
 
@@ -51,3 +51,5 @@ Eine weitere Person trägt ihn.
 — · גָּד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1410 gehört ihnen allen.
+
+Nature : personne

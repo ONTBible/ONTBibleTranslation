@@ -24,17 +24,17 @@ The great kings set up camp there, and those of [[Yehudah|Yəhūdāh]] are broug
 
 ## The last thing he saw
 
-Some twenty years later, [[Yerushalayim|Yəřūshālayim]] falls. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] flees by night. He is caught near [[Yeriḥo|Yəřīḥō]] and taken up to Řivlāh, before [[Nevukhadnettsar|Nəvūkhadnètstsař]].
+Some twenty years later, [[Yerushalayim|Yəřūshālayim]] falls. [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] flees by night. He is caught near [[Yeriḥo|Yəřīḥō]] and taken up to Řivlāh, before [[Nevukhadnettsar|Nəvūkhadnètstsař]].
 
 His sons are slaughtered before his eyes. Then his eyes are put out, and he is taken in chains to [[Bavel|Bāvèl]] (*2 Kings* 25:7).
 
-[[Nevuzarʾadan|Nəvūzařʾădān]] then brings there [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], the first of the **kohănīm**, and [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], the second, with other men of the city. The king of [[Bavel|Bāvèl]] has them put to death there. “*And [[Yehudah|Yəhūdāh]] was deported far from its soil*” (25:21).
+[[Nevuzarʾadan|Nəvūzařʾădān]] then brings there [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], the first of the **kohănīm**, and [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], the second, with other men of the city. The king of [[Bavel|Bāvèl]] has them put to death there. “*And [[Yehudah|Yəhūdāh]] was deported far from its soil*” (25:21).
 
 *Numbers* 34:11 names another Řivlāh, on the border of the land. It is probably not the same place.
 
 ## See also
 
-The kings brought there: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Those who judge them: [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. The **kohănīm**: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+The kings brought there: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Those who judge them: [[Nekho|Nəkhō]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. The **kohănīm**: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]].
 
 ## How we know this
 
@@ -45,3 +45,5 @@ The kings brought there: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]],
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

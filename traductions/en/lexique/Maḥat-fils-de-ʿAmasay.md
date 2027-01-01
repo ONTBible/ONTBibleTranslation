@@ -13,7 +13,7 @@
 
 ## The first to stand
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] has just spoken. He has recalled the closed doors, the lamps that have gone out, the incense that is no longer burned (*2 Chronicles* 29:7). “*And the [[Lewi|Ləwiyyim]] stood up*”: Maḥath is the first of the fourteen names that follow (*2 Chronicles* 29:12). A few months later, a [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] oversees the storerooms of this same Temple (*2 Chronicles* 31:13). It may be him.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] has just spoken. He has recalled the closed doors, the lamps that have gone out, the incense that is no longer burned (*2 Chronicles* 29:7). “*And the [[Lewi|Ləwiyyim]] stood up*”: Maḥath is the first of the fourteen names that follow (*2 Chronicles* 29:12). A few months later, a [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] oversees the storerooms of this same Temple (*2 Chronicles* 31:13). It may be him.
 
 ## See also
 
@@ -23,7 +23,7 @@ House: [[ʿAmasay-pere-de-Maḥat|ʿĂmāsay]], the father.
 
 One other person bears it.
 
-- [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath, overseer under Ḥizqiyyāhū]]
+- [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · מַחַת
 
 Several people bear this name; the number 4287 belongs to all of them.
+
+Nature : personne

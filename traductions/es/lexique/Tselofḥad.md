@@ -44,3 +44,5 @@ Sus hijas: [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]], [[�
 ## Source
 
 6765 · צְלׇפְחָד
+
+Nature : personne

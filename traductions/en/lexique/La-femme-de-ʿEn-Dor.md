@@ -10,11 +10,11 @@ Now the king is afraid. The army of the [[Pelishtim|Pəlishtīm]] is there, and 
 
 He changes his clothes and comes by night, with two men. She is wary: “*You know what [[Shaʾul-fils-de-Qish|Shāʾūl]] has done. Why are you setting a trap for my **nèfèsh**, to have me killed?*” (*1 Samuel* 28:9). Her **nèfèsh** is her very life. He swears to her by **YHWH** that nothing will happen to her.
 
-“*Whom shall I bring up for you?*” He answers: [[Shemuʾel|Shəmūʾél]]. She sees him, and she cries out: “*Why have you deceived me? You are [[Shaʾul-fils-de-Qish|Shāʾūl]]!*” (*1 Samuel* 28:12). The text does not explain how she understands it at that moment.
+“*Whom shall I bring up for you?*” He answers: [[Shemuʾel|ShəmūʾÉl]]. She sees him, and she cries out: “*Why have you deceived me? You are [[Shaʾul-fils-de-Qish|Shāʾūl]]!*” (*1 Samuel* 28:12). The text does not explain how she understands it at that moment.
 
 ## What she sees
 
-The king himself sees nothing. He has to ask her. “*I saw **ʾĕlohīm** coming up from the earth*” (*1 Samuel* 28:13). The word, in the plural, here means what comes from the other world. What does he look like? “*An old man is coming up, wrapped in a cloak*” (*1 Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] recognizes [[Shemuʾel|Shəmūʾél]].
+The king himself sees nothing. He has to ask her. “*I saw **ʾĕlohīm** coming up from the earth*” (*1 Samuel* 28:13). The word, in the plural, here means what comes from the other world. What does he look like? “*An old man is coming up, wrapped in a cloak*” (*1 Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] recognizes [[Shemuʾel|ShəmūʾÉl]].
 
 The dead man announces the defeat to the king: “*Tomorrow, you and your sons will be with me*” (*1 Samuel* 28:19). [[Shaʾul-fils-de-Qish|Shāʾūl]] falls full length on the ground. He has eaten nothing for a day and a night.
 
@@ -31,3 +31,5 @@ He refuses. She insists, with the two men, and he gives in. She had said a piece
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

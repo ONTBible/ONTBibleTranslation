@@ -29,3 +29,5 @@ Some connect this verse with [[La-femme-de-Kush-epouse-de-Mosheh|the wife of Mos
 ## Source
 
 3572 · כוּשָׁן
+
+Nature : peuple

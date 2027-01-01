@@ -15,17 +15,17 @@
 
 ## Une lettre dans les bagages
 
-Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envoie ʾÈlʿāsāh à [[Bavel|Bāvèl]], auprès de [[Nevukhadnettsar|Nəvūkhadnètstsař]], avec [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] profite du voyage. Il leur confie une lettre pour ceux de [[Yehudah|Yəhūdāh]] que l'on a déjà emmenés là-bas (*Jérémie* 29:3).
+Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] envoie ʾÈlʿāsāh à [[Bavel|Bāvèl]], auprès de [[Nevukhadnettsar|Nəvūkhadnètstsař]], avec [[Gemaryah|GəmařYāh]]. [[Yirmeyahu|YiřməYāhū]] profite du voyage. Il leur confie une lettre pour ceux de [[Yehudah|Yəhūdāh]] que l'on a déjà emmenés là-bas (*Jérémie* 29:3).
 
 La lettre surprend. Bâtissez des maisons, plantez des jardins, mariez vos enfants. Cherchez le **shālōm** de la ville où vous êtes, c'est-à-dire que rien ne lui manque.
 
-Le père d'ʾÈlʿāsāh, s'il s'agit bien du scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], a plusieurs fils à la cour, et deux autres prennent aussi la défense de [[Yirmeyahu|Yiřməyāhū]] ou de son livre.
+Le père d'ʾÈlʿāsāh, s'il s'agit bien du scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], a plusieurs fils à la cour, et deux autres prennent aussi la défense de [[Yirmeyahu|YiřməYāhū]] ou de son livre.
 
 ## Voir aussi
 
 Sa maison : [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] son père.
 
-Ses frères : [[ʾAḥiqam|ʾĂḥīqām]] et [[Gemaryahu|Gəmařyāhū]].
+Ses frères : [[ʾAḥiqam|ʾĂḥīqām]] et [[Gemaryahu|GəmařYāhū]].
 
 ## Le même nom
 
@@ -46,3 +46,5 @@ Trois autres personnes le portent.
 — · אֶלְעָשָׂה
 
 Plusieurs personnes portent ce nom ; le numéro 501 est le leur à toutes.
+
+Nature : personne

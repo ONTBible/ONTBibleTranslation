@@ -33,3 +33,5 @@ Sa maison : [[Mitsrayim|Mitsřayim]] son père, [[Ḥam|Ḥām]] son grand-père
 ## Source
 
 5320 · נַפְתֻּחִים
+
+Nature : peuple

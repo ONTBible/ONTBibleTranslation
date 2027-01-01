@@ -15,13 +15,13 @@
 
 ## Le premier de six frères
 
-La dernière famille de cette partie de la liste est celle de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]. Elle compte six fils, et Shamshəřay ouvre la série (*1 Chroniques* 8:26). Le suivant s'appelle [[Sheḥaryah|Shəḥařyāh]], un nom qui fait penser à l'aurore. Les deux garçons ont donc peut-être reçu des noms de lumière, mais cela reste une supposition.
+La dernière famille de cette partie de la liste est celle de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]. Elle compte six fils, et Shamshəřay ouvre la série (*1 Chroniques* 8:26). Le suivant s'appelle [[Sheḥaryah|ShəḥařYāh]], un nom qui fait penser à l'aurore. Les deux garçons ont donc peut-être reçu des noms de lumière, mais cela reste une supposition.
 
 ## Voir aussi
 
 Sa maison : [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] son père.
 
-Ses frères : [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] et [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Ses frères : [[Sheḥaryah|ShəḥařYāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] et [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Ses frères : [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂ
 ## Source
 
 8125 · שַׁמְשְׁרַי
+
+Nature : personne

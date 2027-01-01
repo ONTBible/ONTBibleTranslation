@@ -31,3 +31,5 @@ Magbīsh（玛格比¯什）是一位祖先，还是一座城？名单里两种�
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

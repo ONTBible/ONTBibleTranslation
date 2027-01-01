@@ -12,13 +12,13 @@
 
 (*ʿAzbūq* / עַזְבּוּק): Man weiß nicht, was dieser Name bedeutet.
 
-## Der Vater des anderen Nəḥèmyāh
+## Der Vater des anderen NəḥèmYāh
 
-Das Buch Nehemia spricht viel von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Sohn von [[Ḥakhalyah|Ḥăkhalyāh]], der die Arbeiten leitet. Nun trägt eines der Oberhäupter, die die Mauer ausbessern, denselben Namen. Damit man sie nicht verwechselt, nennt der Vers seinen Vater: „[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]]*, Sohn von ʿAzbūq*“ (*Nehemia* 3:16). ʿAzbūq wird nur an dieser Stelle genannt. Über sein Leben weiß man nichts.
+Das Buch Nehemia spricht viel von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], Sohn von [[Ḥakhalyah|ḤăkhalYāh]], der die Arbeiten leitet. Nun trägt eines der Oberhäupter, die die Mauer ausbessern, denselben Namen. Damit man sie nicht verwechselt, nennt der Vers seinen Vater: „[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]]*, Sohn von ʿAzbūq*“ (*Nehemia* 3:16). ʿAzbūq wird nur an dieser Stelle genannt. Über sein Leben weiß man nichts.
 
 ## Siehe auch
 
-Der Sohn: [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]].
+Der Sohn: [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]].
 ## Source
 
 5802 · עַזְבּוּק
+
+Nature : personne

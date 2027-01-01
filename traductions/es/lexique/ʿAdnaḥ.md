@@ -29,3 +29,5 @@ Durante esa marcha, siete jefes de [[Menashsheh|Mənashshèh]] se pasan a su lad
 — · עַדְנַח
 
 Varias personas llevan este nombre; el número 5734 es el de todas ellas.
+
+Nature : personne

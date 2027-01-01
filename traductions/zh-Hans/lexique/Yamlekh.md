@@ -15,7 +15,7 @@
 
 Yamlékh（雅姆莱赫）是 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的一个家族首领，排在 [[Meshovav|Məshōvāv]]（默硕¯瓦¯弗）后面（*历代志上* 4:34）。各家人口多了，牲口也要吃草。首领们一直走到 [[Gedor-ville-de-Yehudah|Gədoř]]（葛多尔）的入口。在那里，“*他们找到了又肥又好的草场*”，地方宽阔，也安静（*历代志上* 4:40）。
 
-那里已经有人住了。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的人攻打他们，占了他们的地方，那是王 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的时代（*历代志上* 4:41）。
+那里已经有人住了。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的人攻打他们，占了他们的地方，那是王 [[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）的时代（*历代志上* 4:41）。
 
 ## 我们从哪里知道
 
@@ -26,3 +26,5 @@ Yamlékh（雅姆莱赫）是 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆�
 ## Source
 
 3230 · יַמְלֵךְ
+
+Nature : personne

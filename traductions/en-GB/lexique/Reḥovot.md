@@ -44,3 +44,5 @@ The one who digs: [[Yitsḥaq|Yitsḥāq]]. Those who claim the water: [[Gerar|G
 — · רְחֹבוֹת
 
 The number 7344 is also used for [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]].
+
+Nature : lieu

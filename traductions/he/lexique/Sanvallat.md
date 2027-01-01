@@ -50,3 +50,5 @@
 ## Source
 
 5571 · סַנְבַלַּט
+
+Nature : personne

@@ -24,7 +24,7 @@ Sus descendientes forman «*el clan del Yāmīnī*» (*Números* 26:12). Al comi
 
 Su casa: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], su padre.
 
-Sus hermanos: [[Yemuʾel|Yəmūʾél]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] y [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Sus hermanos: [[Yemuʾel|YəmūʾÉl]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] y [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## El mismo nombre
 
@@ -45,3 +45,5 @@ Otras dos personas lo llevan.
 — · יָמִין
 
 Varias personas llevan este nombre; el número 3226 es el de todas ellas.
+
+Nature : personne

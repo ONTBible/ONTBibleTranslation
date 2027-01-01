@@ -15,7 +15,7 @@
 
 ## Zahlen, damit er wieder abzieht
 
-[[ʾAssur|ʾAshshūř]] ist ein großes Königreich, weit im Norden und Osten. Einer seiner Könige, den der Text Pūl nennt, dringt in [[Yisraʾel|Yisřāʾél]] ein. [[Menaḥem-fils-de-Gadi|Mənaḥém]], der **mèlèkh**, gibt ihm tausend Talente Silber, und jeder reiche Mann zahlt fünfzig Silberstücke. Pūl zieht ab (*2. Könige* 15:19-20).
+[[ʾAssur|ʾAshshūř]] ist ein großes Königreich, weit im Norden und Osten. Einer seiner Könige, den der Text Pūl nennt, dringt in [[Yisraʾel|YisřāʾÉl]] ein. [[Menaḥem-fils-de-Gadi|Mənaḥém]], der **mèlèkh**, gibt ihm tausend Talente Silber, und jeder reiche Mann zahlt fünfzig Silberstücke. Pūl zieht ab (*2. Könige* 15:19-20).
 
 Man nimmt gewöhnlich an, dass Pūl ein anderer Name von Tiglath Pilʾèsèř ist. *1. Chronik* 5:26 nennt beide im selben Satz. Man kann darin zwei Könige lesen oder einen einzigen.
 
@@ -40,3 +40,5 @@ Tiglath Pilʾèsèř nimmt an. Er erobert [[Dammeseq|Dammèsèq]] und tötet des
 ## Source
 
 8407 · תִּגְלַת פִּלְאֶסֶר
+
+Nature : personne

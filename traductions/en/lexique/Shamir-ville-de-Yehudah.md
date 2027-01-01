@@ -31,3 +31,5 @@ Its region: [[Yehudah|Yəhūdāh]]. The same name: [[Shamir-ville-d-ʾEfrayim|Sh
 — · שָׁמִיר
 
 The number 8069 is also used for [[Shamir-ville-d-ʾEfrayim|Shāmīř, a town of ʾÈfřayim]].
+
+Nature : lieu

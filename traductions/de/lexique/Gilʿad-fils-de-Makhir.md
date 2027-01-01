@@ -30,13 +30,13 @@ Die Eltern: [[Makhir-fils-de-Menashsheh|Mākhīř]], der Vater, und [[Maʿakhah-
 
 Die Geschwister: [[Peresh|Pèřèsh]], [[Sharesh|Shāřèsh]] und [[ha-Molekhet|ha-Molèkhèth]].
 
-Die Kinder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Die Kinder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, Sohn von Mīkhāʾél]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād, Sohn von MīkhāʾÉl]]
 - [[Gilʿad-pere-de-Yiftaḥ|Gilʿād, Vater von Yiftāḥ]]
 
 ## Woher wir das wissen
@@ -50,3 +50,5 @@ Zwei weitere Personen tragen ihn.
 — · גִּלְעָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1568 gehört ihnen allen.
+
+Nature : personne · peuple · lieu

@@ -35,3 +35,5 @@ La otra aldea de los alfareros: [[Gederah|Gədéřāh]].
 ## Source
 
 5196 · נְטָעִים
+
+Nature : lieu

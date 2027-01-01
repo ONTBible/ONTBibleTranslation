@@ -13,7 +13,7 @@ Des gens étaient ensemble, ils s'écartent : (*diakhōrizomai* / διαχωρί
 
 La Septante emploie ce verbe 5 fois sur 12 pour (*bādal* / בָּדַל | *diakhōrizō* / διαχωρίζω), « séparer ». C'est le geste du premier jour : « **ʾĔlohīm** *sépara entre la lumière et les ténèbres* » (*Genèse* 1:4).
 
-*Luc* le met sur la montagne. [[Mosheh|Moshèh]] et [[ʾEliyyahu|ʾÉliyyāhū]] parlaient avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Comme ils* diakhōrizesthai *de lui* », [[Kefaʾ|Kéfāʾ]] propose de dresser trois tentes, sans savoir ce qu'il dit (*Luc* 9:33).
+*Luc* le met sur la montagne. [[Mosheh|Moshèh]] et [[ʾEliyyahu|ʾÉliYYāhū]] parlaient avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Comme ils* diakhōrizesthai *de lui* », [[Kefaʾ|Kéfāʾ]] propose de dresser trois tentes, sans savoir ce qu'il dit (*Luc* 9:33).
 
 ## D'où nous le savons
 

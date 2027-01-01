@@ -17,3 +17,5 @@ She is not [[Shaʾul-de-Tarsos|Shāʾūl]]'s real mother. One day, somewhere, sh
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

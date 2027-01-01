@@ -11,7 +11,7 @@
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] speaks too loudly, and the **kohén** of [[Bet-ʾEl|Béth-ʾÉl]] orders him to go back home. He answers:
 
-> “*I am not a* **nāvīʾ**, *I am not the son of a* **nāvīʾ**. *I am a herdsman and I tend sycamores. And* **YHWH** **lāqaḥ** *me from behind the flock, and* **YHWH** *said to me: go, speak as a* **nāvīʾ** *to my people [[Yisraʾel|Yisřāʾél]].*” (Amos 7:14-15)
+> “*I am not a* **nāvīʾ**, *I am not the son of a* **nāvīʾ**. *I am a herdsman and I tend sycamores. And* **YHWH** **lāqaḥ** *me from behind the flock, and* **YHWH** *said to me: go, speak as a* **nāvīʾ** *to my people [[Yisraʾel|YisřāʾÉl]].*” (Amos 7:14-15)
 
 **Lāqaḥ** (לָקַח) is ==to take==. You reach out, you close your hand, you lead away.
 
@@ -35,7 +35,7 @@ The three do not say the same thing. You can answer a call, or let it go by. You
 
 ## And if he does not want to go?
 
-Someone who has been taken can still speak. [[Mosheh|Moshèh]] argues for a long time, until he says: “*then send whomever you will*” (Exodus 4:13). [[Yirmeyahu|Yiřməyāhū]] protests that he is too young (Jeremiah 1:6). [[Yeshaʿyahu|Yəshaʿyāhū]], on the contrary, raises his hand: “*here I am, send me*” (Isaiah 6:8). [[Yonah|Yōnāh]] takes a boat going the other way (Jonah 1:3).
+Someone who has been taken can still speak. [[Mosheh|Moshèh]] argues for a long time, until he says: “*then send whomever you will*” (Exodus 4:13). [[Yirmeyahu|YiřməYāhū]] protests that he is too young (Jeremiah 1:6). [[Yeshaʿyahu|YəshaʿYāhū]], on the contrary, raises his hand: “*here I am, send me*” (Isaiah 6:8). [[Yonah|Yōnāh]] takes a boat going the other way (Jonah 1:3).
 
 But none of them appointed himself. In each of these scenes, ==the **nāvīʾ** is seized before he does anything at all==. No school made him what he is, and no family did; [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] says so of himself in plain words.
 
@@ -48,7 +48,7 @@ What he says can be mistaken, though. One evening, [[Natan-le-naviʾ|Nāthān]] 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it 966 times. The scenes cited here were reread in it, each one at its verse.
-- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לָקַח: “to take”, in the hand, with oneself, in marriage, by force; and the meaning “to take away”, for Ḥănōkh and ʾÉliyyāhū.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לָקַח: “to take”, in the hand, with oneself, in marriage, by force; and the meaning “to take away”, for Ḥănōkh and ʾÉliYYāhū.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under לקח: the same verb in Phoenician, in Ugaritic (*lqḥ*) and in Akkadian (*leqû*).
 
 ## Formes

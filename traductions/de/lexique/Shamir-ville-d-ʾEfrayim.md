@@ -13,7 +13,7 @@
 
 ## Die Stadt eines Richters
 
-Nach dem Tod von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] steht ein Mann auf, um [[Yisraʾel|Yisřāʾél]] zu retten: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Er ist aus dem Stamm von [[Yissakhar|Yissākhāř]], aber er wohnt nicht bei den Seinen. Er lebt in Shāmīř, „*im Bergland von [[ʾEfrayim|ʾÈfřayim]]*“ (*Richter* 10:1).
+Nach dem Tod von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] steht ein Mann auf, um [[Yisraʾel|YisřāʾÉl]] zu retten: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Er ist aus dem Stamm von [[Yissakhar|Yissākhāř]], aber er wohnt nicht bei den Seinen. Er lebt in Shāmīř, „*im Bergland von [[ʾEfrayim|ʾÈfřayim]]*“ (*Richter* 10:1).
 
 Dreiundzwanzig Jahre lang spricht er dort dem Volk Recht. Dann stirbt er, und ==man begräbt ihn in Shāmīř== (*Richter* 10:2). Mehr weiß man von der Stadt nicht. Wo sie lag, ist nicht bekannt.
 
@@ -31,3 +31,5 @@ Der dort lebt: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Die Gegend: [[ʾEfrayim|ʾÈf
 ## Source
 
 8069 · שָׁמִיר
+
+Nature : lieu

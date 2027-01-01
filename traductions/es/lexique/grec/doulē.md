@@ -14,7 +14,7 @@ Ella retoma la palabra en su canto: **ʾĔlohīm** «*miró la humillación de s
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece unos pocos usos comparados: *doulē* traduce allí cuatro veces *shifḥāh* y tres veces *ʾāmāh*. Es poco, pero son los dos nombres hebreos de la sirvienta.
 
-El día en que se derrama la **Řūaḥ**, [[Kefaʾ|Kéfāʾ]] cita a [[Yoʾel|Yōʾél]]: «*sobre mis esclavos y sobre mis* doulas» (*Hechos de los Apóstoles* 2:18). El hebreo decía «las sirvientas», sin «mis» (*Joel* 3:2).
+El día en que se derrama la **Řūaḥ**, [[Kefaʾ|Kéfāʾ]] cita a [[Yoʾel|YōʾÉl]]: «*sobre mis esclavos y sobre mis* doulas» (*Hechos de los Apóstoles* 2:18). El hebreo decía «las sirvientas», sin «mis» (*Joel* 3:2).
 
 ## Cómo lo sabemos
 

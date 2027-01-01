@@ -13,7 +13,7 @@
 
 ## The battle against Sīḥōn
 
-[[Yisraʾel|Yisřāʾél]] arrives from the desert, east of the Salt Sea. It asks [[Siḥon|Sīḥōn]], **mèlèkh** of the land, to let it pass through by the road. [[Siḥon|Sīḥōn]] refuses and comes out with all his people. The battle takes place at Yāhtsāh. [[Siḥon|Sīḥōn]] is beaten and loses his land (*Numbers* 21:21-24). [[Mosheh|Moshèh]], then [[Yiftaḥ|Yiftāḥ]], will tell of that day again (*Deuteronomy* 2:32; *Judges* 11:20).
+[[Yisraʾel|YisřāʾÉl]] arrives from the desert, east of the Salt Sea. It asks [[Siḥon|Sīḥōn]], **mèlèkh** of the land, to let it pass through by the road. [[Siḥon|Sīḥōn]] refuses and comes out with all his people. The battle takes place at Yāhtsāh. [[Siḥon|Sīḥōn]] is beaten and loses his land (*Numbers* 21:21-24). [[Mosheh|Moshèh]], then [[Yiftaḥ|Yiftāḥ]], will tell of that day again (*Deuteronomy* 2:32; *Judges* 11:20).
 
 The town goes to the tribe of [[Reʾuven|Řəʾūvén]], then to men of [[Lewi|Léwī]], the family of [[Merari|Məřāřī]] (*Joshua* 13:18; 21:36).
 
@@ -21,7 +21,7 @@ The town goes to the tribe of [[Reʾuven|Řəʾūvén]], then to men of [[Lewi|L
 
 Later, it belongs to [[Moʾav|Mōʾāv]]. *Isaiah* and *Jeremiah* hear in it the cries of a country that is falling (*Isaiah* 15:4; *Jeremiah* 48:34).
 
-An engraved stone tells of this change. On it, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Moʾav|Mōʾāv]], says that the king of [[Yisraʾel|Yisřāʾél]] had settled in Yahats, and that he took it from him.
+An engraved stone tells of this change. On it, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Moʾav|Mōʾāv]], says that the king of [[Yisraʾel|YisřāʾÉl]] had settled in Yahats, and that he took it from him.
 
 The exact place is not known.
 
@@ -40,3 +40,5 @@ The tribe: [[Reʾuven|Řəʾūvén]]. The land: [[Moʾav|Mōʾāv]].
 ## Source
 
 3096 · יַהְצָה
+
+Nature : lieu

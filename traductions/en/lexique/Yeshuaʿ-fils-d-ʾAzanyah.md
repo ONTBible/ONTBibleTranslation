@@ -1,4 +1,4 @@
-# Yéshūaʿ, son of ʾĂzanyāh
+# Yéshūaʿ, son of ʾĂzanYāh
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## On the building site of the temple
 
-Yéshūaʿ is a man of [[Lewi|Léwī]], one of those who help with the service of the sanctuary. His name is also that of his family, which came back from [[Bavel|Bāvèl]] with the first convoy (*Ezra* 2:40). In the second year, the rebuilding of the house of God begins. Yéshūaʿ, his sons and his brothers stand with [[Qadmiʾel|Qadmīʾél]], “*as one*”, to direct the workers (*Ezra* 3:9).
+Yéshūaʿ is a man of [[Lewi|Léwī]], one of those who help with the service of the sanctuary. His name is also that of his family, which came back from [[Bavel|Bāvèl]] with the first convoy (*Ezra* 2:40). In the second year, the rebuilding of the house of God begins. Yéshūaʿ, his sons and his brothers stand with [[Qadmiʾel|QadmīʾÉl]], “*as one*”, to direct the workers (*Ezra* 3:9).
 
 ## Explaining the book
 
 Decades later, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] opens the book of the law before the people, and everyone stands up. Thirteen men go among them to make them understand what is read. Yéshūaʿ is the first one named (*Nehemiah* 8:7). In the same month, the people fast, with earth on their heads. Yéshūaʿ goes up with others on the platform of the [[Lewi|Ləwiyyim]], and they cry out to **YHWH** “*with a loud voice*” (*Nehemiah* 9:4). Then they tell the people to stand up.
 
-Finally the people sign a pledge. Among the [[Lewi|Ləwiyyim]], the first seal is that of Yéshūaʿ, son of [[ʾAzanyah|ʾĂzanyāh]] (*Nehemiah* 10:10 (10:9)).
+Finally the people sign a pledge. Among the [[Lewi|Ləwiyyim]], the first seal is that of Yéshūaʿ, son of [[ʾAzanyah|ʾĂzanYāh]] (*Nehemiah* 10:10 (10:9)).
 
 ## One man or several?
 
@@ -29,7 +29,7 @@ The building site and the reading of the book are very far apart in time. Did a 
 
 ## See also
 
-House: [[ʾAzanyah|ʾĂzanyāh]], the father.
+House: [[ʾAzanyah|ʾĂzanYāh]], the father.
 
 ## The same name
 
@@ -39,7 +39,7 @@ Eight other people bear it.
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ of the ninth group of kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, distributor in the towns of the kohănīm]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, son of ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, son of Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, son of QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, father of Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, father of ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, son of Yəhōtsādāq]]
@@ -55,3 +55,5 @@ Eight other people bear it.
 — · יֵשׁוּעַ
 
 Several people bear this name; the number 3442 belongs to all of them.
+
+Nature : personne · peuple

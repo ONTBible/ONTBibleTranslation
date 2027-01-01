@@ -21,3 +21,5 @@ Der Junge hatte seine Hand losgelassen, denn man hatte ihn darum gebeten. Ist er
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

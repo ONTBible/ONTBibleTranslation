@@ -33,3 +33,5 @@
 ## Source
 
 4989 · מִתְקָה
+
+Nature : lieu

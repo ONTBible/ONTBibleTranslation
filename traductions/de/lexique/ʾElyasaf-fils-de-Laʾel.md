@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, Sohn von Lāʾél
+# ʾÈlyāsāf, Sohn von LāʾÉl
 
 ## Aussprache
 
@@ -19,13 +19,13 @@ Sie sind für alles zuständig, was aus Stoff und Leder ist: die Zeltbahnen, die
 
 ## Siehe auch
 
-Das Haus: [[Laʾel|Lāʾél]], der Vater.
+Das Haus: [[Laʾel|LāʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, Sohn von Dəʿūʾél]]
+- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, Sohn von DəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · אֶלְיָסָף
 
 Mehrere Personen tragen diesen Namen; die Nummer 460 gehört ihnen allen.
+
+Nature : personne

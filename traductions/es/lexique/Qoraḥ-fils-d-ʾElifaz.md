@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · קֹרַח
 
 Varias personas llevan este nombre; el número 7141 es el de todas ellas.
+
+Nature : personne

@@ -21,7 +21,7 @@
 
 有一座同名的城，列在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）和 [[Teqoaʿ|Təqōaʿ]]（忒廓¯娅鄂）之间。王 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）给它修筑防御工事（*历代志下* 11:6）。那里有很好的泉水。[[Shimshon|Shimshōn]]（席姆硕¯恩）的那块岩石也许就在旁边，也许还要往西：我们不知道。
 
-*历代志上* 4:3 说到“*ʿÉtām（蔼塔¯姆）的父亲*”：[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）和他们的姐妹 [[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯），都和这个地方连在一起。
+*历代志上* 4:3 说到“*ʿÉtām（蔼塔¯姆）的父亲*”：[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（易兹叻爱′勒）、[[Yishmaʾ|Yishmāʾ]]（易什玛¯′）、[[Yidbash|Yidbāsh]]（易德巴¯什）和他们的姐妹 [[ha-Tslelponi|ha-Tslèlpōnī]]（哈-茨列勒波¯尼¯），都和这个地方连在一起。
 
 更往南，[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派有一个村子，也叫 ʿÉtām（蔼塔¯姆；*历代志上* 4:32）。
 
@@ -38,3 +38,5 @@
 ## Source
 
 5862 · עֵיטָם
+
+Nature : lieu

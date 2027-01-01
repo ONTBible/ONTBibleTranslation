@@ -1,4 +1,4 @@
-# ʿĂzařʾél, Qořḥī venu à Tsīqəlag
+# ʿĂzařʾÉl, Qořḥī venu à Tsīqəlag
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*ʿĂzařʾél* / עֲזַרְאֵל) veut dire « **ʾÉl** a secouru ».
+(*ʿĂzařʾÉl* / עֲזַרְאֵל) veut dire « **ʾÉl** a secouru ».
 
 ## Cinq Qořḥīm
 
-ʿĂzařʾél est au milieu d'un groupe de cinq hommes, tous appelés « *les [[Qoraḥ|Qořḥīm]]* » (*1 Chroniques* 12:7 (12:6)). Le mot désigne d'habitude les descendants de [[Qoraḥ|Qořaḥ]], qui chantent et gardent les portes au sanctuaire. Que feraient-ils à la guerre, dans une troupe d'archers ?
+ʿĂzařʾÉl est au milieu d'un groupe de cinq hommes, tous appelés « *les [[Qoraḥ|Qořḥīm]]* » (*1 Chroniques* 12:7 (12:6)). Le mot désigne d'habitude les descendants de [[Qoraḥ|Qořaḥ]], qui chantent et gardent les portes au sanctuaire. Que feraient-ils à la guerre, dans une troupe d'archers ?
 
 Certains pensent donc à un autre Qořaḥ, ou à un lieu. Le texte ne l'explique pas. Il dit qu'ils sont venus aider [[Dawid|Dāwid]].
 
@@ -22,9 +22,9 @@ Certains pensent donc à un autre Qořaḥ, ou à un lieu. Le texte ne l'expliqu
 
 Trois autres personnes le portent.
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél de la seconde famille de Bānī]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél, fils de Yəřoḥām]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél, musicien à la fête du mur]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾÉl de la seconde famille de Bānī]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl, fils de Yəřoḥām]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl, musicien à la fête du mur]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · עֲזַרְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5832 est le leur à toutes.
+
+Nature : personne

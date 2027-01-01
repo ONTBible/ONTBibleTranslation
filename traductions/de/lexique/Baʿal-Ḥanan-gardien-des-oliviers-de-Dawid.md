@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · בַּעַל חָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1177 gehört ihnen allen.
+
+Nature : personne

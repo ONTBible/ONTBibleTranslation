@@ -13,7 +13,7 @@
 
 ## Die Städte der großen Ebene
 
-Baʿănāʾ ist der fünfte der zwölf Verwalter von [[Shelomoh|Shəlomoh]]. Sein Gebiet wird sorgfältig beschrieben: [[Taʿnakh]], [[Megiddo|Məgiddō]], ganz [[Bet-Sheʾan|Béth Shəʾān]] unterhalb von [[Yizreʿeʾl|Yizřəʿèʾl]] und noch weiter bis nach [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1. Könige* 4:12).
+Baʿănāʾ ist der fünfte der zwölf Verwalter von [[Shelomoh|Shəlomoh]]. Sein Gebiet wird sorgfältig beschrieben: [[Taʿnakh]], [[Megiddo|Məgiddō]], ganz [[Bet-Sheʾan|Béth Shəʾān]] unterhalb von [[Yizreʿeʾl|YizřəʿÈʾl]] und noch weiter bis nach [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1. Könige* 4:12).
 
 Sein Vater heißt [[ʾAḥilud|ʾĂḥīlūd]]. Einige Zeilen weiter oben hat ein anderer Sohn von [[ʾAḥilud|ʾĂḥīlūd]] ein Amt am Hof: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], der die Jahrbücher führt (*1. Könige* 4:3). Die beiden Männer sind also wohl Brüder.
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · בַּעֲנָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 1195 gehört ihnen allen.
+
+Nature : personne

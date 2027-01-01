@@ -1,4 +1,4 @@
-# Binnūy, Vater von Nōʿadyāh
+# Binnūy, Vater von NōʿadYāh
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Der Vater eines Zeugen
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] und die Seinen sind seit drei Tagen in [[Yerushalayim|Yəřūshālayim]]. Am vierten wiegt man im Haus Gottes das Silber und das Gold, die aus [[Bavel|Bāvèl]] mitgebracht wurden. Vier Männer überwachen das Wiegen. Einer von ihnen ist [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], Sohn von Binnūy, ein Mann aus dem Stamm [[Lewi|Léwī]] (*Esra* 8:33).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] und die Seinen sind seit drei Tagen in [[Yerushalayim|Yəřūshālayim]]. Am vierten wiegt man im Haus Gottes das Silber und das Gold, die aus [[Bavel|Bāvèl]] mitgebracht wurden. Vier Männer überwachen das Wiegen. Einer von ihnen ist [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]], Sohn von Binnūy, ein Mann aus dem Stamm [[Lewi|Léwī]] (*Esra* 8:33).
 
 Mehrere Männer aus [[Lewi|Léwī]] heißen in dieser Zeit Binnūy. Der Text sagt nicht, ob dieser einer von ihnen ist.
 
 ## Siehe auch
 
-Der Sohn: [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]].
+Der Sohn: [[Noʿadyah-fils-de-Binnuy|NōʿadYāh]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · בִּנּוּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1131 gehört ihnen allen.
+
+Nature : personne

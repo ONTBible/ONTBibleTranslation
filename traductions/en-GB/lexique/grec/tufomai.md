@@ -10,7 +10,7 @@
 
 No more flame, only a thread of smoke. Greek says (*tufomai* / τύφομαι): to smoke, to smoulder. It was said of a city still burning, and of bees being smoked out.
 
-*Matthew* quotes [[Yeshaʿyahu|Yəshaʿyāhū]], who is speaking of the servant: “*He will not break a crushed reed and he will not put out a* tufomenon *wick of flax*” (*Matthew* 12:20). The Hebrew says that this flax is “*faint*” (*Isaiah* 42:3); the Septuagint, the Greek translation of the Hebrew Bible, makes it smoke, with a different verb.
+*Matthew* quotes [[Yeshaʿyahu|YəshaʿYāhū]], who is speaking of the servant: “*He will not break a crushed reed and he will not put out a* tufomenon *wick of flax*” (*Matthew* 12:20). The Hebrew says that this flax is “*faint*” (*Isaiah* 42:3); the Septuagint, the Greek translation of the Hebrew Bible, makes it smoke, with a different verb.
 
 ## How we know this
 

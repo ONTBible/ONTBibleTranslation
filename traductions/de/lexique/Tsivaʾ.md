@@ -47,3 +47,5 @@ Dann erscheint [[Mefivoshet|Məfīvoshèth]]. Seit [[Dawid|Dāwid]] fortging, ha
 ## Source
 
 6717 · צִיבָא
+
+Nature : personne

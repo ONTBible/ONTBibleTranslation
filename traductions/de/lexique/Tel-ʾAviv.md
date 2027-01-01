@@ -15,7 +15,7 @@
 
 Es ist ein Dorf von Verbannten. Leute aus [[Yehudah|Yəhūdāh]], nach [[Bavel|Bāvèl]] verschleppt, leben dort, am Ufer des [[Kevar|Kəvāř]].
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] hat gerade gesehen, wie sich die **shāmayim** öffnen. Man schickt ihn, zu den Seinen zu sprechen. Er kommt bei ihnen an und macht den Mund nicht auf: „*Ich setzte mich dort sieben Tage hin, wie betäubt, mitten unter sie*“ (*Ezechiel* 3:15). ==Bevor er zu ihnen spricht, bleibt er dort sitzen, wo sie sitzen.==
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] hat gerade gesehen, wie sich die **shāmayim** öffnen. Man schickt ihn, zu den Seinen zu sprechen. Er kommt bei ihnen an und macht den Mund nicht auf: „*Ich setzte mich dort sieben Tage hin, wie betäubt, mitten unter sie*“ (*Ezechiel* 3:15). ==Bevor er zu ihnen spricht, bleibt er dort sitzen, wo sie sitzen.==
 
 ## Die Stadt von heute
 
@@ -23,7 +23,7 @@ Die große Stadt am Meer, neben [[Yafo|Yāfō]], trägt diesen Namen seit 1910. 
 
 ## Siehe auch
 
-Der sich dort hinsetzt: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Das Wasser, das dort vorbeifließt: der [[Kevar|Kəvāř]]. Das Land: [[Bavel|Bāvèl]].
+Der sich dort hinsetzt: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Das Wasser, das dort vorbeifließt: der [[Kevar|Kəvāř]]. Das Land: [[Bavel|Bāvèl]].
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Der sich dort hinsetzt: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Das Wasser, das dort v
 ## Source
 
 8512 · תֵּל אָבִיב
+
+Nature : lieu

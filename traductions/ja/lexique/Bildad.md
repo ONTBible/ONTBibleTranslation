@@ -33,3 +33,5 @@
 ## Source
 
 1085 · בִּלְדַּד
+
+Nature : personne

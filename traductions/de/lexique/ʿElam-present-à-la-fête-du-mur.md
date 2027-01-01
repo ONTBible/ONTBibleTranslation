@@ -13,7 +13,7 @@
 
 ## Der Name eines fernen Landes
 
-ʿÉlām ist auch ein Land im Osten von [[Bavel|Bāvèl]]. Seine Stadt, [[Shushan|Shūshan]], ist die, in der [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] dem König diente, bevor er kam, um die Mauer auszubessern (*Nehemia* 1:1). Ein Mann dieses Namens steht nun im Haus Gottes in [[Yerushalayim|Yəřūshālayim]], am Tag des Festes. Er ist der siebte einer Liste von acht, die auf die Liste der Trompetenspieler folgt (*Nehemia* 12:42). Nichts sagt, dass seine Familie von dort kam.
+ʿÉlām ist auch ein Land im Osten von [[Bavel|Bāvèl]]. Seine Stadt, [[Shushan|Shūshan]], ist die, in der [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] dem König diente, bevor er kam, um die Mauer auszubessern (*Nehemia* 1:1). Ein Mann dieses Namens steht nun im Haus Gottes in [[Yerushalayim|Yəřūshālayim]], am Tag des Festes. Er ist der siebte einer Liste von acht, die auf die Liste der Trompetenspieler folgt (*Nehemia* 12:42). Nichts sagt, dass seine Familie von dort kam.
 
 ## Derselbe Name
 
@@ -21,8 +21,8 @@ Fünf weitere Personen tragen ihn.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, Vorfahr einer Familie der ersten Rückkehr]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, Sohn von Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, Sohn von MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, Sohn von Shāshāq]]
 
 ## Woher wir das wissen
@@ -37,3 +37,5 @@ Fünf weitere Personen tragen ihn.
 — · עֵילָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 5867 gehört ihnen allen.
+
+Nature : personne

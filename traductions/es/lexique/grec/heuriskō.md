@@ -14,7 +14,7 @@
 
 Un hombre tiene cien ovejas. Se le pierde una, deja las otras y va tras ella «*hasta que la* heurē» (*Lucas* 15:4). Luego se la pone sobre los hombros, lleno de alegría. Encontrar es (*heuriskō* / εὑρίσκω). De ahí viene nuestro «eureka»: «lo he encontrado».
 
-El verbo responde ante todo a una búsqueda. «*Busquen, y* heurēsete» (*Mateo* 7:7). Pero también se puede encontrar sin haber buscado, y basta la misma palabra. [[Shaʾul-de-Tarsos|Shāʾūl]] hace hablar así a **YHWH**, según [[Yeshaʿyahu|Yəshaʿyāhū]]: «Heurethēn *entre los que no me buscaban*», es decir, «fui encontrado» (*Romanos* 10:20).
+El verbo responde ante todo a una búsqueda. «*Busquen, y* heurēsete» (*Mateo* 7:7). Pero también se puede encontrar sin haber buscado, y basta la misma palabra. [[Shaʾul-de-Tarsos|Shāʾūl]] hace hablar así a **YHWH**, según [[Yeshaʿyahu|YəshaʿYāhū]]: «Heurethēn *entre los que no me buscaban*», es decir, «fui encontrado» (*Romanos* 10:20).
 
 ### El verbo hebreo
 

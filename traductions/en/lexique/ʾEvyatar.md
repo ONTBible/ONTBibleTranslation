@@ -33,7 +33,7 @@ They listen to what is said in the palace. Their sons, [[ʾAḥimaʿats-fils-de-
 
 ## The wrong choice
 
-[[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniyyāh]] wants to reign and prepares a great meal. ʾÈvyāthāř supports him, with [[Yoʾav|Yōʾāv]], the commander of the army. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] stays on the other side (*1 Kings* 1:7-8). It is [[Shelomoh|Shəlomoh]] who becomes **mèlèkh**.
+[[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniYYāh]] wants to reign and prepares a great meal. ʾÈvyāthāř supports him, with [[Yoʾav|Yōʾāv]], the commander of the army. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] stays on the other side (*1 Kings* 1:7-8). It is [[Shelomoh|Shəlomoh]] who becomes **mèlèkh**.
 
 [[Shelomoh|Shəlomoh]] tells ʾÈvyāthāř that he deserves death. Yet he lets him live, because he carried the ark before [[Dawid|Dāwid]] and shared all his hardships. He sends him to his fields, at [[ʿAnatot|ʿĂnāthōth]], and gives his place to [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. The story sees here the fulfillment of a word of **YHWH** against the house of [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Kings* 2:26-27).
 
@@ -65,3 +65,5 @@ Children: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] and [[Yonatan-fil
 
 54 · אֶבְיָתָר
 G8 · Ἀβιαθάρ
+
+Nature : personne

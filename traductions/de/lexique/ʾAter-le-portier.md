@@ -20,7 +20,7 @@ Bei der Rückkehr aus [[Bavel|Bāvèl]] werden die Torhüter des Tempels gesonde
 Zwei weitere Personen tragen ihn.
 
 - [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř, Vorfahr von 98 zurückgekehrten Männern]]
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Zwei weitere Personen tragen ihn.
 — · אָטֵר
 
 Mehrere Personen tragen diesen Namen; die Nummer 333 gehört ihnen allen.
+
+Nature : personne

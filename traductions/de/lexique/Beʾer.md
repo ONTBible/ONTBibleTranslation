@@ -14,7 +14,7 @@
 
 ## Der besungene Brunnen
 
-[[Yisraʾel|Yisřāʾél]] zieht durch die Wüste, östlich des Salzmeers, kurz hinter dem Bach [[ʾArnon|ʾAřnōn]]. Diesmal klagt niemand über Durst. **YHWH** sagt zu [[Mosheh|Moshèh]]: „*Versammle das Volk, ich will ihnen Wasser geben*“ (*Numeri* 21:16). Und das Volk singt. Es spricht mit dem Brunnen wie mit jemandem:
+[[Yisraʾel|YisřāʾÉl]] zieht durch die Wüste, östlich des Salzmeers, kurz hinter dem Bach [[ʾArnon|ʾAřnōn]]. Diesmal klagt niemand über Durst. **YHWH** sagt zu [[Mosheh|Moshèh]]: „*Versammle das Volk, ich will ihnen Wasser geben*“ (*Numeri* 21:16). Und das Volk singt. Es spricht mit dem Brunnen wie mit jemandem:
 
 „*Steig auf, Brunnen! Antwortet ihm!*“ (21:17).
 
@@ -39,3 +39,5 @@ Ein Mann, dessen Name vom selben Wort kommt: [[Beʾeraʾ|Bəʾéřāʾ]]. Der Br
 ## Source
 
 876 · בְּאֵר
+
+Nature : lieu

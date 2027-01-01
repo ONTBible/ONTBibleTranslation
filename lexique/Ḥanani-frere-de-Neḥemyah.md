@@ -1,4 +1,4 @@
-# Ḥănānī, frère de Nəḥèmyāh
+# Ḥănānī, frère de NəḥèmYāh
 
 ## Prononciation
 
@@ -12,17 +12,17 @@
 
 ## La nouvelle qui fait pleurer
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est à [[Shushan|Shūshan]], loin de [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, « *l'un de mes frères* », arrive de [[Yehudah|Yəhūdāh]] avec quelques hommes (*Néhémie* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] leur demande des nouvelles. Elles sont mauvaises : la muraille est percée, les portes ont brûlé. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'assoit et pleure. ==Quelques mois plus tard, il demande au **mèlèkh**, le roi, la permission d'aller rebâtir la ville== (*Néhémie* 2:5).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] est à [[Shushan|Shūshan]], loin de [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, « *l'un de mes frères* », arrive de [[Yehudah|Yəhūdāh]] avec quelques hommes (*Néhémie* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] leur demande des nouvelles. Elles sont mauvaises : la muraille est percée, les portes ont brûlé. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] s'assoit et pleure. ==Quelques mois plus tard, il demande au **mèlèkh**, le roi, la permission d'aller rebâtir la ville== (*Néhémie* 2:5).
 
 ## Gardien de Yəřūshālayim
 
-La muraille est refaite. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confie la garde de la ville à deux hommes : Ḥănānī, « *mon frère* », et [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], le **sař** de la forteresse, son chef (*Néhémie* 7:2). Les portes ne s'ouvriront que lorsque le soleil sera chaud (*Néhémie* 7:3). En hébreu, « frère » peut aussi désigner un parent plus éloigné. Ici, le mot revient deux fois, et rien n'oblige à le comprendre autrement.
+La muraille est refaite. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] confie la garde de la ville à deux hommes : Ḥănānī, « *mon frère* », et [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh]], le **sař** de la forteresse, son chef (*Néhémie* 7:2). Les portes ne s'ouvriront que lorsque le soleil sera chaud (*Néhémie* 7:3). En hébreu, « frère » peut aussi désigner un parent plus éloigné. Ici, le mot revient deux fois, et rien n'oblige à le comprendre autrement.
 
 ## Voir aussi
 
-Sa maison : [[Ḥakhalyah|Ḥăkhalyāh]] son père.
+Sa maison : [[Ḥakhalyah|ḤăkhalYāh]] son père.
 
-Son frère : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Son frère : [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## Le même nom
 
@@ -45,3 +45,5 @@ Quatre autres personnes le portent.
 — · חֲנָנִי
 
 Plusieurs personnes portent ce nom ; le numéro 2607 est le leur à toutes.
+
+Nature : personne

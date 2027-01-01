@@ -25,3 +25,5 @@
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

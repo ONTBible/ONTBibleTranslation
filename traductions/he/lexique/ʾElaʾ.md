@@ -29,3 +29,5 @@
 ## Source
 
 414 · אֵלָא
+
+Nature : personne

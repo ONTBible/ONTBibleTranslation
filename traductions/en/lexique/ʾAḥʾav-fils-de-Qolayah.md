@@ -1,4 +1,4 @@
-# ʾAḥʾāv, son of Qōlāyāh
+# ʾAḥʾāv, son of QōlāYāh
 
 ## Pronunciation
 
@@ -14,19 +14,19 @@
 
 ## A bearer of false words
 
-ʾAḥʾāv lives in [[Bavel|Bāvèl]], among the people of [[Yehudah|Yəhūdāh]] taken into exile. He speaks to them in the name of **YHWH**, with another man, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv lives in [[Bavel|Bāvèl]], among the people of [[Yehudah|Yəhūdāh]] taken into exile. He speaks to them in the name of **YHWH**, with another man, [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]].
 
-From [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] writes that these words are false, and that **YHWH** did not send them. He adds that the two men slept with their neighbors' wives (*Jeremiah* 29:23).
+From [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|YiřməYāhū]] writes that these words are false, and that **YHWH** did not send them. He adds that the two men slept with their neighbors' wives (*Jeremiah* 29:23).
 
 ## A curse in his name
 
-**YHWH** will hand them over to the **mèlèkh** of [[Bavel|Bāvèl]], who will put them to death before the eyes of the exiles. Their name will then be used to curse someone: “*May **YHWH** treat you like [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] and like ʾAḥʾāv, whom the **mèlèkh** of [[Bavel|Bāvèl]] roasted in the fire*” (*Jeremiah* 29:22).
+**YHWH** will hand them over to the **mèlèkh** of [[Bavel|Bāvèl]], who will put them to death before the eyes of the exiles. Their name will then be used to curse someone: “*May **YHWH** treat you like [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]] and like ʾAḥʾāv, whom the **mèlèkh** of [[Bavel|Bāvèl]] roasted in the fire*” (*Jeremiah* 29:22).
 
-The Hebrew plays with the sounds: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], the father, *qəlālāh*, “curse”, and *qālām*, “he roasted them”. A **mèlèkh** of [[Yisraʾel|Yisřāʾél]], much older, was also called [[ʾAḥʾav|ʾAḥʾāv]].
+The Hebrew plays with the sounds: [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], the father, *qəlālāh*, “curse”, and *qālām*, “he roasted them”. A **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], much older, was also called [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## See also
 
-House: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], the father.
+House: [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], the father.
 
 ## The same name
 
@@ -45,3 +45,5 @@ One other person bears it.
 — · אַחְאָב
 
 Several people bear this name; the number 256 belongs to all of them.
+
+Nature : personne

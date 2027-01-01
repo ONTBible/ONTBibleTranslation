@@ -12,13 +12,13 @@
 
 ## Yiddō or Yadday?
 
-The Hebrew text writes three letters, ידו, which can be read Yiddō. A note from the copyists asks us to read Yadday, with a י at the end instead of the ו. These two letters are easily confused. The man is the fifth of the seven from [[Nevo|Nəvō]] who married foreign women, between [[Zevinaʾ|Zəvīnāʾ]] and [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] (*Ezra* 10:43). An older [[Yiddo-fils-de-Zekharyahu|Yiddō]] was the leader of half a tribe under [[Dawid|Dāwid]] (*1 Chronicles* 27:21).
+The Hebrew text writes three letters, ידו, which can be read Yiddō. A note from the copyists asks us to read Yadday, with a י at the end instead of the ו. These two letters are easily confused. The man is the fifth of the seven from [[Nevo|Nəvō]] who married foreign women, between [[Zevinaʾ|Zəvīnāʾ]] and [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl]] (*Ezra* 10:43). An older [[Yiddo-fils-de-Zekharyahu|Yiddō]] was the leader of half a tribe under [[Dawid|Dāwid]] (*1 Chronicles* 27:21).
 
 ## The same name
 
 One other person bears it.
 
-- [[Yiddo-fils-de-Zekharyahu|Yiddō, son of Zəkhařyāhū]]
+- [[Yiddo-fils-de-Zekharyahu|Yiddō, son of ZəkhařYāhū]]
 
 ## How we know this
 
@@ -32,3 +32,5 @@ One other person bears it.
 — · יִדּוֹ
 
 Several people bear this name; the number 3035 belongs to all of them.
+
+Nature : personne

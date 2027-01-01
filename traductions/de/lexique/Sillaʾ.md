@@ -30,3 +30,5 @@ Der Ort des Mordes: [[Bet-Milloʾ|Béth Milloʾ]]. Der dort stirbt: [[Yoʾash|Y�
 ## Source
 
 5538 · סִלָּא
+
+Nature : lieu

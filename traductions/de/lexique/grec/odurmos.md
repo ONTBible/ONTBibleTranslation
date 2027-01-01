@@ -12,7 +12,7 @@
 
 „*Eine Stimme in* [[Ramah|Řāmāh]] *hat man gehört, Weinen und großen* odurmos: [[Raḥel|Řāḥél]] *weint um ihre Kinder*“ (*Matthäus* 2:18). Der (*odurmos* / ὀδυρμός) ist das Wehklagen, die Klage, die man hören lässt. Das Verb, von dem er kommt, bedeutet „wehklagen“.
 
-Der Vers zitiert [[Yirmeyahu|Yiřməyāhū]]. Im Hebräischen steht dort „*eine Klage, ein Weinen voller Bitterkeit*“ (*Jeremia* 31:15). *Matthäus* setzt zuerst das Weinen, dann die Klage, und die Bitterkeit behält er nicht.
+Der Vers zitiert [[Yirmeyahu|YiřməYāhū]]. Im Hebräischen steht dort „*eine Klage, ein Weinen voller Bitterkeit*“ (*Jeremia* 31:15). *Matthäus* setzt zuerst das Weinen, dann die Klage, und die Bitterkeit behält er nicht.
 
 An der anderen Stelle geht es um keinen Toten. [[Titos]] kommt aus [[Korinthos]] zurück und erzählt [[Shaʾul-de-Tarsos|Shāʾūl]], was er bei den Leuten dort gesehen hat: „*eure Sehnsucht, euren* odurmos, *euren Eifer für mich*“ (*2. Korinther* 7:7). Ein Brief von [[Shaʾul-de-Tarsos|Shāʾūl]] hatte sie traurig gemacht, sagt der nächste Vers. Als er [[Titos]] erzählen hört, freut er sich.
 

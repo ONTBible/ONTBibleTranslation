@@ -14,7 +14,7 @@
 
 ## The sons of ʿAmmōn
 
-The text almost never says just “ʿAmmōn”. Out of one hundred and six uses, ==one hundred and four say *bəné ʿAmmōn*, the sons of ʿAmmōn==. It is not a country that is being named: it is ==a line of descendants==, always tied to its father. And this father is [[Bèn-ʿAmmī]], the son that the younger daughter of [[Lōt]] conceived in the cave (*Genesis* 19:38). ʿAmmōn is therefore ==a kinsman of [[Yisřāʾél]]==, through [[Lōt]], the nephew of [[ʾAvřāhām]].
+The text almost never says just “ʿAmmōn”. Out of one hundred and six uses, ==one hundred and four say *bəné ʿAmmōn*, the sons of ʿAmmōn==. It is not a country that is being named: it is ==a line of descendants==, always tied to its father. And this father is [[Bèn-ʿAmmī]], the son that the younger daughter of [[Lōt]] conceived in the cave (*Genesis* 19:38). ʿAmmōn is therefore ==a kinsman of [[YisřāʾÉl]]==, through [[Lōt]], the nephew of [[ʾAvřāhām]].
 
 ## The land
 
@@ -24,9 +24,9 @@ This people left its own writing. A bronze bottle found at Tell Siran, in ʿAmma
 
 ## What the corpus does with it
 
-First, ==a land that was given==. When [[Yisřāʾél]] goes along its border, **YHWH** says: “*do not attack them, for I will give you nothing of the land of the sons of ʿAmmōn: it is to the sons of* [[Lōt]] *that I have given it*” (*Deuteronomy* 2:19). The sons of ʿAmmōn had themselves driven out an older people there, whom they called the [[Zamzummīm]].
+First, ==a land that was given==. When [[YisřāʾÉl]] goes along its border, **YHWH** says: “*do not attack them, for I will give you nothing of the land of the sons of ʿAmmōn: it is to the sons of* [[Lōt]] *that I have given it*” (*Deuteronomy* 2:19). The sons of ʿAmmōn had themselves driven out an older people there, whom they called the [[Zamzummīm]].
 
-Then ==a closed door==. “*The ʿAmmōnī and the [[Moʾav|Mōʾāvī]] will not enter the* **qāhāl** *of* **YHWH**”, because they did not come out to meet [[Yisřāʾél]] with bread and water, on the road (*Deuteronomy* 23:4-5 (23:3-4)).
+Then ==a closed door==. “*The ʿAmmōnī and the [[Moʾav|Mōʾāvī]] will not enter the* **qāhāl** *of* **YHWH**”, because they did not come out to meet [[YisřāʾÉl]] with bread and water, on the road (*Deuteronomy* 23:4-5 (23:3-4)).
 
 Then ==a constant opponent==. [[Yiftaḥ|Yiftāḥ]] the [[Gilʿad|Gilʿādī]] fights them (*Judges* 11). The first thing [[Shaʾul-fils-de-Qish|Shāʾūl]] does as king is to free [[Yavesh|Yāvésh]] of [[Gilʿād]], where [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] the ʿAmmōnī is threatening to put out everyone's right eye (*1 Samuel* 11). [[Dāwid]] has [[Rabbah|Řabbāh]] besieged, and it is during this siege, having stayed in [[Yerushalayim|Yəřūshālayim]], that he sends for [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
 
@@ -53,3 +53,5 @@ His ancestor: [[Bèn-ʿAmmī]], son of [[Lōt]]. His half brother: [[Mōʾāv]].
 5983 · עַמּוֹן
 
 The inhabitant, the ʿAmmōnī, has his own word, like [[Kenaʿani|Kənaʿănī]] beside [[Kenaʿan|Kənaʿan]].
+
+Nature : peuple · lieu

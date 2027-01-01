@@ -1,4 +1,4 @@
-# Dəlāyāh, son of ʾÈlyōʿénay
+# DəlāYāh, son of ʾÈlYōʿénay
 
 ## Pronunciation
 
@@ -9,24 +9,24 @@
 
 ## The **Shém**
 
-(*Dəlāyāh* / דְּלָיָה). The name means “**YHWH** has drawn”, as one pulls a bucket out of the well. It is usually seen as the image of someone being pulled out of danger.
+(*DəlāYāh* / דְּלָיָה). The name means “**YHWH** has drawn”, as one pulls a bucket out of the well. It is usually seen as the image of someone being pulled out of danger.
 
 ## A name borne among the last kings
 
-Before the capture of [[Yerushalayim|Yəřūshālayim]], a leader named [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]] had begged the king not to burn the scroll of [[Yirmeyahu|Yiřməyāhū]]. The king did not listen to him (*Jeremiah* 36:25). The Dəlāyāh of this entry bears the same name, in a shorter form. He lives well after. He descends from the kings of [[Yehudah|Yəhūdāh]], and he is the sixth of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chronicles* 3:24).
+Before the capture of [[Yerushalayim|Yəřūshālayim]], a leader named [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]] had begged the king not to burn the scroll of [[Yirmeyahu|YiřməYāhū]]. The king did not listen to him (*Jeremiah* 36:25). The DəlāYāh of this entry bears the same name, in a shorter form. He lives well after. He descends from the kings of [[Yehudah|Yəhūdāh]], and he is the sixth of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1 Chronicles* 3:24).
 
 ## See also
 
-House: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], the father.
+House: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], the father.
 
-Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]] and [[ʿAnani|ʿĂnānī]].
+Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]] and [[ʿAnani|ʿĂnānī]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh, ancestor of a family of uncertain origin]]
-- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh, father of Shəmaʿyāh]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh, ancestor of a family of uncertain origin]]
+- [[Delayah-pere-de-Shemaʿyah|DəlāYāh, father of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · דְּלָיָה
 
 Several people bear this name; the number 1806 belongs to all of them.
+
+Nature : personne

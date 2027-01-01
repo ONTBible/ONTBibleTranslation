@@ -1,4 +1,4 @@
-# Shəkhanyāh（シェ˘ッハンヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子
+# ShəkhanYāh（シェ˘ッハンヤー）、YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）の息子
 
 ## 発音
 
@@ -12,30 +12,30 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəkhanyāh* / שְׁכַנְיָה)（シェ˘ッハンヤー）は「Yāhは住まいを定めた」という意味です。Yāhは**YHWH**の短い形です。
+(*ShəkhanYāh* / שְׁכַנְיָה)（シェ˘ッハンヤー）は「Yāhは住まいを定めた」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 口を開く人
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は、神の家の前で地に伏しています。泣いているのです。[[Mosheh|Moshèh]]（モシェ）の教えにもかかわらず、民の男たちが、よその国の女性をめとったからです。大勢の人が彼とともに泣いています。
 
-そのとき、[[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）の子Shəkhanyāh（シェ˘ッハンヤー）が口を開きます。「*今、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）には望みがあります*」と彼は言います（*エズラ記* 10:2）。この女たちとその子どもたちを去らせることを、神の前で約束しようと勧めます。それから[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）をせき立てます。「*立ってください。これはあなたの務めなのですから*」（*エズラ記* 10:4）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は立ち上がります。
+そのとき、[[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）の子Shəkhanyāh（シェ˘ッハンヤー）が口を開きます。「*今、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）には望みがあります*」と彼は言います（*エズラ記* 10:2）。この女たちとその子どもたちを去らせることを、神の前で約束しようと勧めます。それから[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）をせき立てます。「*立ってください。これはあなたの務めなのですから*」（*エズラ記* 10:4）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は立ち上がります。
 
-のちに、Shəkhanyāh（シェ˘ッハンヤー）の息子で、東の門を守る[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]（シェ˘マʿァヤー）が、城壁を直します（*ネヘミヤ記* 3:29）。同じShəkhanyāh（シェ˘ッハンヤー）のことなのかどうかは、分かっていません。
+のちに、ShəkhanYāh（シェ˘ッハンヤー）の息子で、東の門を守る[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]]（シェ˘マʿァヤー）が、城壁を直します（*ネヘミヤ記* 3:29）。同じShəkhanyāh（シェ˘ッハンヤー）のことなのかどうかは、分かっていません。
 
 ## あわせて読む
 
-家：父[[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）。
+家：父[[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）。
 
-息子：[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+息子：[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh（シェ˘ッハンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh（シェ˘ッハンヤー）、ʾĀřaḥ（アーラʿㇵ）の息子]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh（シェ˘ッハンヤー）、Yaḥăzīʾél（ヤʿハ˘ズィーエーㇽ゚）の息子]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh（シェ˘ッハンヤー）、Pařʿosh（パㇽʿオㇱ）とともに名を挙げられる人]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh（シェ˘ッハンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh（シェ˘ッハンヤー）、ʾĀřaḥ（アーラʿㇵ）の息子]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh（シェ˘ッハンヤー）、YaḥăzīʾÉl（ヤʿハ˘ズィーエーㇽ゚）の息子]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh（シェ˘ッハンヤー）、Pařʿosh（パㇽʿオㇱ）とともに名を挙げられる人]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@
 — · שְׁכַנְיָה
 
 この名を持つ人は何人もいます。7935番は、その全員に共通の番号です。
+
+Nature : personne

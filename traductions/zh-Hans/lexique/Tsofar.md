@@ -30,3 +30,5 @@
 ## Source
 
 6691 · צֹפַר
+
+Nature : personne

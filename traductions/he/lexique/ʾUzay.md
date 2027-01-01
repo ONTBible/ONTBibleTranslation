@@ -28,3 +28,5 @@
 ## Source
 
 186 · אוּזַי
+
+Nature : personne

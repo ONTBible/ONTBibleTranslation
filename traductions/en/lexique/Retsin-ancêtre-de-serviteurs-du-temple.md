@@ -15,7 +15,7 @@
 
 ## The name of an enemy king
 
-[[Retsin-roi-d-ʾAram|Another Řətsīn]] was **mèlèkh** of [[ʾAram|ʾĂřām]], north of [[Yisraʾel|Yisřāʾél]]. He went up to make war on [[Yerushalayim|Yəřūshālayim]], in the time of King [[ʾAḥaz|ʾĀḥāz]], without being able to take it (*Isaiah* 7:1). And here is this name borne by a family that serves in the temple of that city. It comes back from [[Bavel|Bāvèl]] with the others (*Ezra* 2:48; *Nehemiah* 7:50). Nothing says that it has a link with the king.
+[[Retsin-roi-d-ʾAram|Another Řətsīn]] was **mèlèkh** of [[ʾAram|ʾĂřām]], north of [[Yisraʾel|YisřāʾÉl]]. He went up to make war on [[Yerushalayim|Yəřūshālayim]], in the time of King [[ʾAḥaz|ʾĀḥāz]], without being able to take it (*Isaiah* 7:1). And here is this name borne by a family that serves in the temple of that city. It comes back from [[Bavel|Bāvèl]] with the others (*Ezra* 2:48; *Nehemiah* 7:50). Nothing says that it has a link with the king.
 
 ## The same name
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · רְצִין
 
 Several people bear this name; the number 7526 belongs to all of them.
+
+Nature : personne

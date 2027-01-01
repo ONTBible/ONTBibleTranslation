@@ -13,13 +13,13 @@
 
 ## Bruder des nächsten Königs
 
-ʿAttay hat dieselbe Mutter wie [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], der künftige **mèlèkh** von [[Yehudah|Yəhūdāh]]. Es ist [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], die Frau, die [[Reḥavʿam|Řəḥavʿām]] am meisten liebt. Sie hat vier Kinder: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2. Chronik* 11:20). Der König wählt den ersten, damit er herrscht. ʿAttay, der zweite, wird nie wieder genannt. Ein Kämpfer aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]], der sich [[Dawid|Dāwid]] angeschlossen hatte, hatte diesen Namen vor ihm getragen (*1. Chronik* 12:12 (12:11)).
+ʿAttay hat dieselbe Mutter wie [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], der künftige **mèlèkh** von [[Yehudah|Yəhūdāh]]. Es ist [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], die Frau, die [[Reḥavʿam|Řəḥavʿām]] am meisten liebt. Sie hat vier Kinder: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2. Chronik* 11:20). Der König wählt den ersten, damit er herrscht. ʿAttay, der zweite, wird nie wieder genannt. Ein Kämpfer aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]], der sich [[Dawid|Dāwid]] angeschlossen hatte, hatte diesen Namen vor ihm getragen (*1. Chronik* 12:12 (12:11)).
 
 ## Siehe auch
 
 Die Eltern: [[Reḥavʿam|Řəḥavʿām]], der Vater, und [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], die Mutter.
 
-Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · עַתַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6262 gehört ihnen allen.
+
+Nature : personne

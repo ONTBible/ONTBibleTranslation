@@ -25,7 +25,7 @@ En boca de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], los dos órdenes se cru
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *prōtos* corresponde por lo general a (*řiʾshōn* / רִאשׁוֹן | *prōtos* / πρῶτος): 95 de los 127 usos comparados. *Řiʾshōn* dice también «primero», «anterior», «jefe». Diez veces, el hebreo tiene **ʾèḥād**, «uno».
 
-En hebreo, **YHWH** dice en [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Yo soy* řiʾshōn *y yo soy último*» (*Isaías* 44:6). La Septuaginta pone ahí *prōtos* por *řiʾshōn*. En el *Apocalipsis*, el que estuvo muerto y vive pone la mano sobre el vidente caído a sus pies: «*No temas. Yo soy el* prōtos *y el último*» (*Apocalipsis* 1:17).
+En hebreo, **YHWH** dice en [[Yeshaʿyahu|YəshaʿYāhū]]: «*Yo soy* řiʾshōn *y yo soy último*» (*Isaías* 44:6). La Septuaginta pone ahí *prōtos* por *řiʾshōn*. En el *Apocalipsis*, el que estuvo muerto y vive pone la mano sobre el vidente caído a sus pies: «*No temas. Yo soy el* prōtos *y el último*» (*Apocalipsis* 1:17).
 
 ### Los rangos al revés
 

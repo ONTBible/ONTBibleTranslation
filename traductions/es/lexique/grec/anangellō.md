@@ -22,7 +22,7 @@ La mujer de [[Shomron|Shoməřōn]], junto al pozo, espera al Ungido: «*cuando 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, usa este verbo 145 de las 191 veces para (*nāgad* / נָגַד | *anangellō* / ἀναγγέλλω), «decir, contar». Los dos verbos hacen el mismo trabajo: alguien sabe, y pone al otro al corriente.
 
-En el versículo de [[Yeshaʿyahu|Yəshaʿyāhū]] que cita *Romanos* 15:21, «*aquellos a quienes nada les fue* anēngelē *acerca de él verán*», el hebreo tiene otro verbo, *sāfař* (*Isaías* 52:15).
+En el versículo de [[Yeshaʿyahu|YəshaʿYāhū]] que cita *Romanos* 15:21, «*aquellos a quienes nada les fue* anēngelē *acerca de él verán*», el hebreo tiene otro verbo, *sāfař* (*Isaías* 52:15).
 
 ## Cómo lo sabemos
 

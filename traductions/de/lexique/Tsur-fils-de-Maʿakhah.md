@@ -16,11 +16,11 @@
 
 Tsūř kommt bei den Kindern von [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] gleich nach dem Erstgeborenen, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]] (*1. Chronik* 8:30 und 9:36). Ihr Vater wird „der Vater von [[Givʿon|Givʿōn]]“ genannt, einer Stadt auf einer Anhöhe.
 
-[[Tsur-pere-de-Kozbi|Ein anderer Tsūř]] lebte zur Zeit von [[Mosheh|Moshèh]]. Er war ein Oberhaupt des Volkes von [[Midyan|Midyān]]. Seine Tochter [[Kozbi|Kozbī]] wurde zusammen mit einem Mann aus [[Yisraʾel|Yisřāʾél]] getötet (*Numeri* 25:15).
+[[Tsur-pere-de-Kozbi|Ein anderer Tsūř]] lebte zur Zeit von [[Mosheh|Moshèh]]. Er war ein Oberhaupt des Volkes von [[Midyan|Midyān]]. Seine Tochter [[Kozbi|Kozbī]] wurde zusammen mit einem Mann aus [[Yisraʾel|YisřāʾÉl]] getötet (*Numeri* 25:15).
 
 ## Siehe auch
 
-Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], der Vater.
+Das Haus: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], die Mutter; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]], der Vater.
 
 Die Brüder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] und [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · צוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6698 gehört ihnen allen.
+
+Nature : personne

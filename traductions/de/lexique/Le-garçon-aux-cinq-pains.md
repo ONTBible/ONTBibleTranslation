@@ -23,3 +23,5 @@ Lange vorher hatte ein Mann dem **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] zwanzi
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

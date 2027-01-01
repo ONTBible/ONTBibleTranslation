@@ -34,3 +34,5 @@
 ## Source
 
 3142 · יוּשַׁב חֶסֶד
+
+Nature : personne

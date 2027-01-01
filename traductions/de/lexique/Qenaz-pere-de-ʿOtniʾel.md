@@ -1,4 +1,4 @@
-# Qənaz, Vater von ʿOthnīʾél
+# Qənaz, Vater von ʿOthnīʾÉl
 
 ## Aussprache
 
@@ -13,11 +13,11 @@
 
 ## Ein Name im Satz seines Sohnes
 
-Qənaz tut in der Erzählung nichts. Man nennt ihn, um zu sagen, wer [[ʿOtniʾel|ʿOthnīʾél]] ist, der Mann, der [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] einnimmt (*Josua* 15:17), dann der erste Richter von [[Yisraʾel|Yisřāʾél]] (*Richter* 3:9). *1. Chronik* 4:13 gibt ihm einen zweiten Sohn, [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Qənaz tut in der Erzählung nichts. Man nennt ihn, um zu sagen, wer [[ʿOtniʾel|ʿOthnīʾÉl]] ist, der Mann, der [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] einnimmt (*Josua* 15:17), dann der erste Richter von [[Yisraʾel|YisřāʾÉl]] (*Richter* 3:9). *1. Chronik* 4:13 gibt ihm einen zweiten Sohn, [[Serayah-fils-de-Qenaz|SəřāYāh]].
 
 ## Bruder von Kālév?
 
-Der Text sagt: „[[ʿOtniʾel|ʿOthnīʾél]]*, Sohn von Qənaz, Bruder von [[Kalev|Kālév]]*“. Im Hebräischen wie im Deutschen kann man das auf zwei Arten verstehen. Entweder ist Qənaz der Bruder von [[Kalev|Kālév]], und [[ʿOtniʾel|ʿOthnīʾél]] hat seine Kusine geheiratet. Oder [[ʿOtniʾel|ʿOthnīʾél]] ist es, und er hat seine Nichte geheiratet. *Richter* 1:13 fügt hinzu: „*jünger als er*“, ohne den Zweifel zu beheben.
+Der Text sagt: „[[ʿOtniʾel|ʿOthnīʾÉl]]*, Sohn von Qənaz, Bruder von [[Kalev|Kālév]]*“. Im Hebräischen wie im Deutschen kann man das auf zwei Arten verstehen. Entweder ist Qənaz der Bruder von [[Kalev|Kālév]], und [[ʿOtniʾel|ʿOthnīʾÉl]] hat seine Kusine geheiratet. Oder [[ʿOtniʾel|ʿOthnīʾÉl]] ist es, und er hat seine Nichte geheiratet. *Richter* 1:13 fügt hinzu: „*jünger als er*“, ohne den Zweifel zu beheben.
 
 ## Die Qənizzī
 
@@ -29,7 +29,7 @@ Das Haus: [[Yefunneh-pere-de-Kalev|Yəfunnèh]], der Vater.
 
 Der Bruder: [[Kalev|Kālév]].
 
-Die Kinder: [[ʿOtniʾel|ʿOthnīʾél]] und [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Die Kinder: [[ʿOtniʾel|ʿOthnīʾÉl]] und [[Serayah-fils-de-Qenaz|SəřāYāh]].
 
 ## Derselbe Name
 
@@ -50,3 +50,5 @@ Zwei weitere Personen tragen ihn.
 — · קְנַז
 
 Mehrere Personen tragen diesen Namen; die Nummer 7073 gehört ihnen allen.
+
+Nature : personne

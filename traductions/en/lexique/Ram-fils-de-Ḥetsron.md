@@ -19,7 +19,7 @@ He has no story of his own, but his descendants have one. His grandson [[Naḥsh
 
 ## Between two brothers
 
-*1 Chronicles* 2:9 gives [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] three sons: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], Řām and [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. So Řām is not the eldest. Yet it is through him that the family of [[Dawid|Dāwid]] passes, and the book begins with his descendants. The eldest, [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], also has a son whom he calls [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Chronicles* 2:25). The uncle and the nephew bear the same name.
+*1 Chronicles* 2:9 gives [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] three sons: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], Řām and [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. So Řām is not the eldest. Yet it is through him that the family of [[Dawid|Dāwid]] passes, and the book begins with his descendants. The eldest, [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], also has a son whom he calls [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Chronicles* 2:25). The uncle and the nephew bear the same name.
 
 ## Down to Yéshūaʿ
 
@@ -39,7 +39,7 @@ The name has two forms. *Matthew* 1:3-4 writes (*Aram* / Ἀράμ): the sounds 
 
 House: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], the father.
 
-Brothers: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] and [[ʾAshḥur|ʾAshḥūř]].
+Brothers: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] and [[ʾAshḥur|ʾAshḥūř]].
 
 Son: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 
@@ -48,7 +48,7 @@ Son: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 Two other people bear it.
 
 - [[Ram-de-la-famille-d-ʾElihuʾ|Řām of the family of ʾĔlīhūʾ]]
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, son of Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, son of YəřaḥməʾÉl]]
 
 ## How we know this
 
@@ -64,3 +64,5 @@ Two other people bear it.
 G689 · Ἀράμ
 
 Several people bear this name; the number 7410 belongs to all of them.
+
+Nature : personne

@@ -16,3 +16,5 @@ Le récit n'a encore nommé que quatre personnes : ʾĀdām, [[Ḥawwah|Ḥawwā
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

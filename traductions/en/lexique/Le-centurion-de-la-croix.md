@@ -19,3 +19,5 @@ The centurion confirms it. Only then does [[Pilatos]] give the body to [[Yosef-d
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yōzāvād, leader of the Ləwiyyim under Yoʾshiyyāhū
+# Yōzāvād, leader of the Ləwiyyim under YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## The sixth giver
 
-Yōzāvād closes the list of the leaders who give animals to the [[Lewi|Ləwiyyim]] for *pèsaḥ*, in the eighteenth year of [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chronicles* 35:9). A [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] and a [[Konanyahu|Kōnanyāhū]] were already found together in a list of the Temple, about a hundred years earlier (*2 Chronicles* 31:13). So these are other men. The same names were being used again among the [[Lewi|Ləwiyyim]].
+Yōzāvād closes the list of the leaders who give animals to the [[Lewi|Ləwiyyim]] for *pèsaḥ*, in the eighteenth year of [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2 Chronicles* 35:9). A [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] and a [[Konanyahu|KōnanYāhū]] were already found together in a list of the Temple, about a hundred years earlier (*2 Chronicles* 31:13). So these are other men. The same names were being used again among the [[Lewi|Ləwiyyim]].
 
 ## The same name
 
@@ -28,7 +28,7 @@ Ten other people bear it.
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, first of the name in the family of Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, who explains the tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, second of the name in the family of Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, overseer under Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Ten other people bear it.
 — · יוֹזָבָד
 
 Several people bear this name; the number 3107 belongs to all of them.
+
+Nature : personne

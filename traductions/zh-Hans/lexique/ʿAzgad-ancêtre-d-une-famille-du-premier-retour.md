@@ -23,7 +23,7 @@
 
 另有一个人也叫这个名字。
 
-- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād（亚兹加¯德），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād（亚兹加¯德），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 — · עַזְגָּד
 
 叫这个名字的不止一个人；编号 5803 是他们共用的。
+
+Nature : personne

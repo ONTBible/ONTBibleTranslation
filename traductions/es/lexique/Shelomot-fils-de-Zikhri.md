@@ -14,13 +14,13 @@
 
 ## Desde Moshèh hasta él
 
-Shəlomōth desciende de [[Mosheh|Moshèh]] por su segundo hijo, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. El libro da toda la línea, de padre a hijo, hasta él (*1 Crónicas* 26:25). Otro descendiente de [[Mosheh|Moshèh]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], es el jefe de los tesoros. Shəlomōth recibe una parte precisa de ese cargo: las cosas puestas aparte para **YHWH**.
+Shəlomōth desciende de [[Mosheh|Moshèh]] por su segundo hijo, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. El libro da toda la línea, de padre a hijo, hasta él (*1 Crónicas* 26:25). Otro descendiente de [[Mosheh|Moshèh]], [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], es el jefe de los tesoros. Shəlomōth recibe una parte precisa de ese cargo: las cosas puestas aparte para **YHWH**.
 
 ## El botín de cuatro jefes
 
 Cuando un jefe de guerra vencía, podía ofrecer una parte del botín. Esos dones servían para mantener en buen estado la casa de **YHWH** (*1 Crónicas* 26:27). [[Dawid|Dāwid]] los dio, y también sus **sāřīm**, sus comandantes.
 
-El almacén guarda también dones más antiguos. El texto cita cuatro nombres: [[Shemuʾel|Shəmūʾél]], el que ve; [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**; [[ʾAvner|ʾAvnéř]], su general; [[Yoʾav|Yōʾāv]], el general de [[Dawid|Dāwid]] (*1 Crónicas* 26:28). En vida, varios de estos hombres combatieron entre sí. [[Yoʾav|Yōʾāv]] incluso mató a [[ʾAvner|ʾAvnéř]] (*2 Samuel* 3:27). ==Sus dones están guardados juntos, bajo la mano de Shəlomōth y de sus hermanos.== En este último versículo, su nombre está escrito Shəlomīth.
+El almacén guarda también dones más antiguos. El texto cita cuatro nombres: [[Shemuʾel|ShəmūʾÉl]], el que ve; [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**; [[ʾAvner|ʾAvnéř]], su general; [[Yoʾav|Yōʾāv]], el general de [[Dawid|Dāwid]] (*1 Crónicas* 26:28). En vida, varios de estos hombres combatieron entre sí. [[Yoʾav|Yōʾāv]] incluso mató a [[ʾAvner|ʾAvnéř]] (*2 Samuel* 3:27). ==Sus dones están guardados juntos, bajo la mano de Shəlomōth y de sus hermanos.== En este último versículo, su nombre está escrito Shəlomīth.
 
 ## Ver también
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · שְׁלֹמוֹת
 
 Varias personas llevan este nombre; el número 8013 es el de todas ellas.
+
+Nature : personne

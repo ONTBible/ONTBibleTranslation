@@ -1,4 +1,4 @@
-# Maḥath, supervisor bajo Ḥizqiyyāhū
+# Maḥath, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · מַחַת
 
 Varias personas llevan este nombre; el número 4287 es el de todas ellas.
+
+Nature : personne

@@ -30,3 +30,5 @@ Der Mann, der diesen Beinamen trägt: [[Tsofar|Tsofař]]. Der, den er besuchen k
 ## Source
 
 5284 · נַעֲמָתִי
+
+Nature : peuple

@@ -28,7 +28,7 @@ With a negative, the limit gives way: “not only… but also”. According to J
 
 In the Septuagint, the Greek translation of the Hebrew Bible, fifty-three of the sixty-six uses compared stand for (*ləvad* / לְבַד | *monos* / μόνος), apart, alone. ==Hebrew fastens the person to it==: *ləvaddī*, “I alone”, *ləvaddō*, “he alone”.
 
-[[ʾEliyyahu|ʾÉliyyāhū]] says it to **YHWH**: they have killed your **nəvīʾīm**, and I am left *ləvaddī* (*1 Kings* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] takes up his complaint in Greek, “*and I am left* monos” (*Romans* 11:3). The answer follows: **ʾĔlohīm** has kept seven thousand men for himself.
+[[ʾEliyyahu|ʾÉliYYāhū]] says it to **YHWH**: they have killed your **nəvīʾīm**, and I am left *ləvaddī* (*1 Kings* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] takes up his complaint in Greek, “*and I am left* monos” (*Romans* 11:3). The answer follows: **ʾĔlohīm** has kept seven thousand men for himself.
 
 *Ləvaddō* again is the word in the sentence about the manna in the wilderness. In Greek: “*Not by bread* monō *will the* **ʾādām** *live, but by every word that comes out of the mouth of* **ʾĔlohīm**” (*Matthew* 4:4, from *Deuteronomy* 8:3).
 

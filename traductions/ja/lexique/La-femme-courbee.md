@@ -23,3 +23,5 @@ Shabbāthの日、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ�
 ## Source
 
 — · *(本文は名を記していません)*
+
+Nature : personne

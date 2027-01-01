@@ -13,7 +13,7 @@ Der dicke Schlamm, wie in einem Morast oder einer Kloake: Das ist der (*borboros
 
 Es steht in einem Sprichwort, bei dem es um Leute geht, die „*den Weg der* **tsədāqāh**“ gekannt haben und wieder zurückgegangen sind. „*Der Hund, der zu seinem eigenen Erbrochenen zurückkehrt*“, und „*die gewaschene Sau, um sich im* borboros *zu wälzen*“ (*2. Petrus* 2:22).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließ sich nur eine einzige Stelle vergleichen. Es ist der Schlamm der Zisterne, in die man [[Yirmeyahu|Yiřməyāhū]] an Seilen hinablässt und in dem er versinkt (*Jeremia* 38:6). Das Hebräische sagt *tīt*.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließ sich nur eine einzige Stelle vergleichen. Es ist der Schlamm der Zisterne, in die man [[Yirmeyahu|YiřməYāhū]] an Seilen hinablässt und in dem er versinkt (*Jeremia* 38:6). Das Hebräische sagt *tīt*.
 
 ## Woher wir das wissen
 

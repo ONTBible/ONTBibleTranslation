@@ -37,3 +37,5 @@ The one who comes from there: [[Akulas|Akulas]]. The one who writes to its peopl
 G4195 · Πόντος
 
 This name comes to us only from the Greek.
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 Das ist die eigentliche Frage, und ==die ONT legt sich nicht fest==.
 
-Das Buch beginnt so: „*Last des Wortes von* **YHWH** *an* [[Yisřāʾél]], *durch die Hand von Malʾākhī*“ (*Maleachi* 1:1). Sonst nichts — kein Vater, keine Stadt, kein König. Und im dritten Kapitel sagt **YHWH**: „*siehe, ich sende* malʾākhī“ — ==meinen Gesandten, dasselbe Wort, dieselben Buchstaben== (*Maleachi* 3:1).
+Das Buch beginnt so: „*Last des Wortes von* **YHWH** *an* [[YisřāʾÉl]], *durch die Hand von Malʾākhī*“ (*Maleachi* 1:1). Sonst nichts — kein Vater, keine Stadt, kein König. Und im dritten Kapitel sagt **YHWH**: „*siehe, ich sende* malʾākhī“ — ==meinen Gesandten, dasselbe Wort, dieselben Buchstaben== (*Maleachi* 3:1).
 
 Also hat man den Titel auf zwei Arten gelesen. ==Ein Mann, der so hieß==. Oder ==ein namenloses Buch, das als Namen das Wort aus seinem dritten Kapitel genommen hat==.
 
@@ -29,11 +29,11 @@ Dann die Ankündigung: ein Gesandter, der den Weg bereitet, und plötzlich wird 
 
 ## Die letzte Seite der Nəvīʾīm
 
-In der Reihenfolge der ONT schließt sein Buch die **Nəvīʾīm** ab, und seine letzten Worte öffnen den Blick nach vorn: „*seht, ich sende euch* [[ʾÉliyyāhū]], *den* **nāvīʾ**, *bevor er kommt, der Tag von* **YHWH**“, und er wird ==den **lév** der Väter zu den Söhnen zurückführen und den **lév** der Söhne zu ihren Vätern== (*Maleachi* 3:23-24 (4:5-6)).
+In der Reihenfolge der ONT schließt sein Buch die **Nəvīʾīm** ab, und seine letzten Worte öffnen den Blick nach vorn: „*seht, ich sende euch* [[ʾÉliYYāhū]], *den* **nāvīʾ**, *bevor er kommt, der Tag von* **YHWH**“, und er wird ==den **lév** der Väter zu den Söhnen zurückführen und den **lév** der Söhne zu ihren Vätern== (*Maleachi* 3:23-24 (4:5-6)).
 
-Genau das sagt [[Gavřīʾél]] zu [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] über den Sohn, der ihm geboren werden soll: Er wird ==in der **řūaḥ** und der Kraft von [[ʾÉliyyāhū]]== gehen, um den **lév** der Väter zu den Kindern zurückzuführen (*Lukas* 1:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wird es von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sagen: ==Er ist es, von dem geschrieben steht== „*siehe, ich sende meinen Gesandten vor deinem Angesicht her*“ (*Matthäus* 11:10).
+Genau das sagt [[GavřīʾÉl]] zu [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] über den Sohn, der ihm geboren werden soll: Er wird ==in der **řūaḥ** und der Kraft von [[ʾÉliYYāhū]]== gehen, um den **lév** der Väter zu den Kindern zurückzuführen (*Lukas* 1:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wird es von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sagen: ==Er ist es, von dem geschrieben steht== „*siehe, ich sende meinen Gesandten vor deinem Angesicht her*“ (*Matthäus* 11:10).
 
-Und ==die griechischen Handschriften gehen auseinander==, wem sie diesen Vers in *Markus* 1:2 zuschreiben: Die einen leiten ihn ein mit „*wie geschrieben steht bei* [[Yeshaʿyahu|Yəshaʿyāhū]], *dem* **nāvīʾ**“, die anderen mit „*bei den* **nəvīʾīm**“. Dabei ist der Text, der zuerst zitiert wird, der von Malʾākhī.
+Und ==die griechischen Handschriften gehen auseinander==, wem sie diesen Vers in *Markus* 1:2 zuschreiben: Die einen leiten ihn ein mit „*wie geschrieben steht bei* [[Yeshaʿyahu|YəshaʿYāhū]], *dem* **nāvīʾ**“, die anderen mit „*bei den* **nəvīʾīm**“. Dabei ist der Text, der zuerst zitiert wird, der von Malʾākhī.
 
 ## Das Buch, das seinen Namen trägt
 
@@ -43,7 +43,7 @@ Und ==die griechischen Handschriften gehen auseinander==, wem sie diesen Vers in
 
 Das Wort in seinem Namen: **malʾākh**. Und was einen **malʾākh** von einem **nāvīʾ** unterscheidet: [[Ḥaggai|Ḥaggay]], den ein Vers ==*malʾākh* **YHWH**== nennt.
 
-Der, den er ankündigt: [[ʾÉliyyāhū]]. Der, in dem die Bəsōřōth ihn kommen sehen: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+Der, den er ankündigt: [[ʾÉliYYāhū]]. Der, in dem die Bəsōřōth ihn kommen sehen: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 ## Woher wir das wissen
 
@@ -56,3 +56,5 @@ Der, den er ankündigt: [[ʾÉliyyāhū]]. Der, in dem die Bəsōřōth ihn komm
 ## Source
 
 4401 · מַלְאָכִי
+
+Nature : personne

@@ -15,11 +15,11 @@
 
 ## Dān（达¯恩）支派首领的父亲
 
-[[Dawid|Dāwid]]（达¯威德）的时代，Yəřoḥām（耶啰海¯姆）的儿子 [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]（亚˘扎尔埃勒）带领 [[Dan|Dān]]（达¯恩）支派（*历代志上* 27:22）。圣经里有七个人叫 Yəřoḥām（耶啰海¯姆）。最有名的是 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）的[[Yeroḥam-fils-d-ʾElihuʾ|祖父]]，[[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）就是把油倒在 [[Dawid|Dāwid]]（达¯威德）头上的人（*撒母耳记上* 1:1）。这一位要晚一两代，在另一个支派里。
+[[Dawid|Dāwid]]（达¯威德）的时代，Yəřoḥām（耶啰海¯姆）的儿子 [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]]（亚˘扎尔埃勒）带领 [[Dan|Dān]]（达¯恩）支派（*历代志上* 27:22）。圣经里有七个人叫 Yəřoḥām（耶啰海¯姆）。最有名的是 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）的[[Yeroḥam-fils-d-ʾElihuʾ|祖父]]，[[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）就是把油倒在 [[Dawid|Dāwid]]（达¯威德）头上的人（*撒母耳记上* 1:1）。这一位要晚一两代，在另一个支派里。
 
 ## 另见
 
-儿子：[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]（亚˘扎尔埃勒）。
+儿子：[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]]（亚˘扎尔埃勒）。
 
 ## 同名的人
 
@@ -27,10 +27,10 @@
 
 - [[Yeroḥam-de-Gedor|Gədōř（葛多¯尔）的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），PəlalYāh（珀拉勒雅¯°）的儿子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），YivnəYāh（易弗讷雅¯°）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · יְרֹחָם
 
 叫这个名字的不止一个人；编号 3395 是他们共用的。
+
+Nature : personne

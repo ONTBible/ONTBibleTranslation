@@ -13,7 +13,7 @@
 
 ## Ein römischer Offizier, der betet
 
-Kornēlios ist Zenturio in [[Kaisareia-au-bord-de-la-mer|Kaisareia]], einem Hafen am Meer. Er befehligt etwa hundert Soldaten in einer Truppe, die man die Italische nennt. Er gehört nicht zu [[Yisraʾel|Yisřāʾél]]. Trotzdem fürchtet er **ʾĔlohīm**, mit seinem ganzen Haus. Er gibt den Armen viel und betet unablässig (*Apostelgeschichte* 10:2).
+Kornēlios ist Zenturio in [[Kaisareia-au-bord-de-la-mer|Kaisareia]], einem Hafen am Meer. Er befehligt etwa hundert Soldaten in einer Truppe, die man die Italische nennt. Er gehört nicht zu [[Yisraʾel|YisřāʾÉl]]. Trotzdem fürchtet er **ʾĔlohīm**, mit seinem ganzen Haus. Er gibt den Armen viel und betet unablässig (*Apostelgeschichte* 10:2).
 
 Eines Tages, gegen drei Uhr nachmittags, sieht er deutlich, wie ein **malʾākh**, ein Gesandter von **ʾĔlohīm**, bei ihm eintritt und ihn bei seinem Namen ruft. Er bekommt Angst. Der Gesandte beruhigt ihn: Seine Gebete und seine Gaben sind bis zu **ʾĔlohīm** hinaufgestiegen. Dann gibt er ihm einen Auftrag: Er soll aus [[Yafo|Yāfō]] einen Mann holen lassen, der [[Kefaʾ|Shimʿōn]] heißt und den man [[Kefaʾ|Kéfāʾ]] nennt.
 
@@ -49,3 +49,5 @@ In [[Yerushalayim|Yəřūshālayim]] wirft man [[Kefaʾ|Kéfāʾ]] vor, dass er 
 G2883 · Κορνήλιος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κορνήλιος.
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra corresponde a (*naḥălāh* / נַחֲלָה | *klēronomia* / κληρονομία), «la herencia», en 119 de los 141 usos comparados. La *naḥălāh* es la parte de tierra que recibe cada tribu, grande o pequeña según el número de su gente (*Números* 26:54).
 
-El hebreo también le da la vuelta a la imagen. [[Shelomoh|Shəlomoh]] le ruega a **YHWH** por [[Yisraʾel|Yisřāʾél]]: «*Ellos son tu pueblo y tu* naḥălāh» (*1 Reyes* 8:51). ==El pueblo que recibe una parte es él mismo una parte.==
+El hebreo también le da la vuelta a la imagen. [[Shelomoh|Shəlomoh]] le ruega a **YHWH** por [[Yisraʾel|YisřāʾÉl]]: «*Ellos son tu pueblo y tu* naḥălāh» (*1 Reyes* 8:51). ==El pueblo que recibe una parte es él mismo una parte.==
 
 ### Prometida, aún no en la mano
 

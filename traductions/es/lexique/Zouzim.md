@@ -11,7 +11,7 @@
 
 (*ha-zūzīm* / הַזּוּזִים). Unos reyes venidos del oriente bajan hacia el mediodía, al oriente del [[Yarden|Yařdén]], y golpean todo lo que se encuentra en su camino. El texto cuenta los golpes: los **řəfāʾīm** en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==los Zūzīm en [[Ham|Hām]]==, los [[ʾEmim|ʾÉmīm]] en [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], luego los [[Ḥorim|Ḥořīm]] en la montaña (Génesis 14:5-6).
 
-Estos cuatro nombres tienen un punto en común. Son, en el recuerdo de [[Yisraʾel|Yisřāʾél]], ==los habitantes de antes==: los que tenían estas tierras cuando [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] y [[ʾEdom|ʾĔdōm]] todavía no estaban allí. La guerra de los reyes atraviesa un mundo más viejo que el de los lectores.
+Estos cuatro nombres tienen un punto en común. Son, en el recuerdo de [[Yisraʾel|YisřāʾÉl]], ==los habitantes de antes==: los que tenían estas tierras cuando [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] y [[ʾEdom|ʾĔdōm]] todavía no estaban allí. La guerra de los reyes atraviesa un mundo más viejo que el de los lectores.
 
 ## Un solo versículo, y quizá otro nombre
 
@@ -43,3 +43,5 @@ Zūzīm
 2104 · זוּזִים
 
 En el texto hebreo, este nombre lleva siempre el artículo, «el»: הַזּוּזִים, en *Génesis* 14:5 por ejemplo. La forma sin artículo, dada aquí, es la del diccionario. Ningún versículo la escribe tal cual.
+
+Nature : peuple

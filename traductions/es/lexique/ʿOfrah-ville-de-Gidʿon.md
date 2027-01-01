@@ -16,13 +16,13 @@
 
 ʿOfřāh pertenece a la familia de [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], de la tribu de [[Menashsheh|Mənashshèh]]. Ya no se sabe dónde estaba.
 
-En aquel tiempo, la gente de [[Midyan|Midyān]] saquea todas las cosechas. Por eso [[Gidʿon|Gidʿōn]] golpea su trigo en un lagar, un hueco donde normalmente se pisa la uva, para que nadie lo vea. Un **malʾākh** de **YHWH**, su enviado, viene a sentarse bajo el gran árbol de ʿOfřāh. Llama a ese hombre escondido «*valiente* **gibbōř**» y lo envía a salvar a [[Yisraʾel|Yisřāʾél]] (*Jueces* 6:11-14).
+En aquel tiempo, la gente de [[Midyan|Midyān]] saquea todas las cosechas. Por eso [[Gidʿon|Gidʿōn]] golpea su trigo en un lagar, un hueco donde normalmente se pisa la uva, para que nadie lo vea. Un **malʾākh** de **YHWH**, su enviado, viene a sentarse bajo el gran árbol de ʿOfřāh. Llama a ese hombre escondido «*valiente* **gibbōř**» y lo envía a salvar a [[Yisraʾel|YisřāʾÉl]] (*Jueces* 6:11-14).
 
 [[Gidʿon|Gidʿōn]] construye allí un altar. Lo llama «**YHWH** **shālōm**» (*Jueces* 6:24).
 
 ## El oro de la victoria
 
-[[Gidʿon|Gidʿōn]] gana la guerra y se niega a hacerse rey. Pero pide los anillos de oro tomados al enemigo. Hace con ellos un *ʾéfōd*, un objeto sagrado, y lo coloca en ʿOfřāh. Todo [[Yisraʾel|Yisřāʾél]] viene a volverse hacia ese objeto, y este se convierte en «*una trampa para [[Gidʿon|Gidʿōn]] y para su casa*» (*Jueces* 8:27).
+[[Gidʿon|Gidʿōn]] gana la guerra y se niega a hacerse rey. Pero pide los anillos de oro tomados al enemigo. Hace con ellos un *ʾéfōd*, un objeto sagrado, y lo coloca en ʿOfřāh. Todo [[Yisraʾel|YisřāʾÉl]] viene a volverse hacia ese objeto, y este se convierte en «*una trampa para [[Gidʿon|Gidʿōn]] y para su casa*» (*Jueces* 8:27).
 
 Muere viejo, y lo entierran en ʿOfřāh, en la tumba de su padre [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]].
 
@@ -43,3 +43,5 @@ Su casa: [[Yoʾash-pere-de-Gidʿon|Yōʾāsh]], [[Gidʿon|Gidʿōn]], [[ʾAvimel
 ## Source
 
 6084 · עָפְרָה
+
+Nature : lieu

@@ -19,11 +19,11 @@ With Yōséf the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] co
 Nine other people bear it.
 
 - [[Yosef-de-Harimataia|Yōséf of Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of ShəvanYāh]]
 - [[Yosef-appele-Barsabbas|Yōséf, called Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, son of ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, son of Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, son of Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, son of MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, son of Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, father of Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, husband of Miřyām]]
@@ -39,3 +39,5 @@ Nine other people bear it.
 — · יוֹסֵף
 
 Several people bear this name; the number 3130 belongs to all of them.
+
+Nature : personne

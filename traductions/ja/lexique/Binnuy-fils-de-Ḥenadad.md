@@ -13,7 +13,7 @@
 
 ## 角まで
 
-Binnūy（ビンヌーィ）は、城壁の次の区間を直します。[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]（ʿア˘ザㇽヤー）の家から始めて、壁が折れる角まで進みます（*ネヘミヤ記* 3:24）。
+Binnūy（ビンヌーィ）は、城壁の次の区間を直します。[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]]（ʿア˘ザㇽヤー）の家から始めて、壁が折れる角まで進みます（*ネヘミヤ記* 3:24）。
 
 「次の」区間というからには、最初の区間があったはずですが、一覧ではこの名の下にそれがありません。一覧が挙げているのは[[Bawway]]（バッワィ）だけで、彼も[[Ḥenadad-pere-de-Bawway|Ḥénādād]]（ʿヘーナーダーㇳ゙）の息子です（*ネヘミヤ記* 3:18）。二つの名は、同じ一人の人を指すのかもしれません。後に、「[[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]（ʿヘーナーダーㇳ゙）*の子ら*」の一人であるBinnūy（ビンヌーィ）が、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中で署名します（*ネヘミヤ記* 10:10 (10:9)）。これは、ほぼまちがいなく彼です。
 
@@ -27,7 +27,7 @@ Binnūy（ビンヌーィ）は、城壁の次の区間を直します。[[ʿAza
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy（ビンヌーィ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy（ビンヌーィ）、Bānī（バーニー）の第二の一族の人]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、Nōʿadyāh（ノーʿアㇳ゙ヤー）の父]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、NōʿadYāh（ノーʿアㇳ゙ヤー）の父]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Binnūy（ビンヌーィ）は、城壁の次の区間を直します。[[ʿAza
 — · בִּנּוּי
 
 この名を持つ人は何人もいます。1131番は、その全員に共通の番号です。
+
+Nature : personne

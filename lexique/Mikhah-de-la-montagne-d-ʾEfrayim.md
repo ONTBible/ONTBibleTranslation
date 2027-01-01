@@ -15,17 +15,17 @@
 
 Mīkhāh a volé onze cents pièces d'argent à sa mère. Elle a maudit le voleur devant lui. Il avoue : « *L'argent est chez moi, c'est moi qui l'ai pris* » (*Juges* 17:2). Aussitôt, elle le bénit.
 
-Il rend tout. Sa mère avait promis cet argent à **YHWH**, pour en faire une image. Elle en donne deux cents pièces au fondeur. ==L'homme dont le nom demande « qui est comme **YHWH** ? » a désormais une statue chez lui.==
+Il rend tout. Sa mère avait promis cet argent à **YHWH**, pour en faire une image. Elle en donne deux cents pièces au [[L-orfevre-de-la-mere-de-Mikhah|fondeur]]. ==L'homme dont le nom demande « qui est comme **YHWH** ? » a désormais une statue chez lui.==
 
 ## Un sanctuaire à la maison
 
-Mīkhāh a une maison de **ʾĕlohīm**, un lieu de culte à lui. Il fabrique un *ʾéfōd*, un objet qui sert à consulter Dieu, et des *tərāfīm*, des figures qu'on garde chez soi. Il prend un de ses fils comme **kohén** (*Juges* 17:5). Le récit commente : « *En ces jours-là, il n'y avait pas de **mèlèkh** en [[Yisraʾel|Yisřāʾél]] ; chacun faisait ce qui était droit à ses yeux* » (*Juges* 17:6).
+Mīkhāh a une maison de **ʾĕlohīm**, un lieu de culte à lui. Il fabrique un *ʾéfōd*, un objet qui sert à consulter Dieu, et des *təřāfīm*, des figures qu'on garde chez soi. Il prend [[Le-fils-de-Mikhah-fait-kohen|un de ses fils]] comme **kohén** (*Juges* 17:5). Le récit commente : « *En ces jours-là, il n'y avait pas de **mèlèkh** en [[Yisraʾel|YisřāʾÉl]] ; chacun faisait ce qui était droit à ses yeux* » (*Juges* 17:6).
 
 Un jeune [[Lewi|Léwī]] de [[Beit-Leḥem|Béth Lèḥèm]] passe par là. Il cherche où s'installer. Mīkhāh lui propose dix pièces d'argent par an, des vêtements et la nourriture. Il est ravi : « *Maintenant je sais que **YHWH** me fera du bien, puisque j'ai le [[Lewi|Léwī]] pour **kohén*** » (*Juges* 17:13).
 
 ## Six cents hommes en armes
 
-La tribu de [[Dan|Dān]] cherche des terres. Cinq de ses hommes dorment chez Mīkhāh et remarquent ce qu'il possède. Quand ils repassent, six cents hommes armés les accompagnent. Ils prennent la statue, l'*ʾéfōd*, les *tərāfīm*.
+La tribu de [[Dan|Dān]] cherche des terres. Cinq de ses hommes dorment chez Mīkhāh et remarquent ce qu'il possède. Quand ils repassent, six cents hommes armés les accompagnent. Ils prennent la statue, l'*ʾéfōd*, les *təřāfīm*.
 
 Le jeune homme proteste. On lui dit de se taire : vaut-il mieux être **kohén** pour un seul homme, ou pour toute une tribu ? Son **lév** s'en réjouit, et il part avec eux (*Juges* 18:20).
 
@@ -44,7 +44,7 @@ Quatre autres personnes le portent.
 - [[Mikhah|Mīkhāh de Mōřèshèth]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh, fils de Məfīvoshèth]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh, fils de Shimʿī]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 
@@ -57,3 +57,5 @@ Quatre autres personnes le portent.
 — · מִיכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4318 est le leur à toutes.
+
+Nature : personne

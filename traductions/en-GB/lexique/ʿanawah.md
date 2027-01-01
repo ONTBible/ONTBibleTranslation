@@ -28,7 +28,7 @@ And a third time: “*what follows **ʿănāwāh**, the **yiřʾath YHWH**, is r
 
 ## Seek it
 
-The fourth and last use is a call. Before the day of anger, [[Tsefanyah|Tsəfanyāh]] speaks to people who are already bent down: “*seek **YHWH**, all you **ʿănāwīm** of the land… seek **tsèdèq**, seek **ʿănāwāh**; perhaps you will be hidden*” (*Zephaniah* 2:3).
+The fourth and last use is a call. Before the day of anger, [[Tsefanyah|TsəfanYāh]] speaks to people who are already bent down: “*seek **YHWH**, all you **ʿănāwīm** of the land… seek **tsèdèq**, seek **ʿănāwāh**; perhaps you will be hidden*” (*Zephaniah* 2:3).
 
 ==He tells people who are already bent down to go and look for it.== So **ʿănāwāh** is not simply what life has done to you. It is a place where you choose to stand.
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-“*On the* ogdoē *day, they came to circumcise the little child*” (*Luke* 1:59): this is the son of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. (*ogdoos* / ὄγδοος) means “eighth”, and that day is fixed by the *Tōřāh* (*Leviticus* 12:3). In the Septuagint, the Greek translation of the Hebrew Bible, it stands for (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) in 22 of the 24 uses compared. [[ʾAvraham|ʾAvřāhām]] had done the same for [[Yitsḥaq|Yitsḥāq]] (*Acts of the Apostles* 7:8).
+“*On the* ogdoē *day, they came to circumcise the little child*” (*Luke* 1:59): this is the son of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]. (*ogdoos* / ὄγδοος) means “eighth”, and that day is fixed by the *Tōřāh* (*Leviticus* 12:3). In the Septuagint, the Greek translation of the Hebrew Bible, it stands for (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) in 22 of the 24 uses compared. [[ʾAvraham|ʾAvřāhām]] had done the same for [[Yitsḥaq|Yitsḥāq]] (*Acts of the Apostles* 7:8).
 
 Greek also has a turn of phrase that English does not have. “*He kept,* ogdoon, [[Noaḥ]]” (*2 Peter* 2:5) does not mean that he is the last in a line. It means: him and seven others, ==eight in all==.
 

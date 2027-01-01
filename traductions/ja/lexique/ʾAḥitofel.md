@@ -38,7 +38,7 @@
 
 なぜそうしたのか、本文は説明していません。反乱は負けで、[[Dawid|Dāwid]]（ダーウィㇳ゙）が戻って来ると分かったのかもしれません。息子の[[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]]（エ˘リ゚ーʿアーㇺ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のえり抜きの戦士に数えられています（*サムエル記下* 23:34）。
 
-**mèlèkh**（メレ゚ッㇸ）のそばの助言者の座には、別の人々がつきます。[[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]（ベ˘ナーヤーフー）の息子[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）と、[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）です（*歴代誌上* 27:34）。
+**mèlèkh**（メレ゚ッㇸ）のそばの助言者の座には、別の人々がつきます。[[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]]（ベ˘ナーヤーフー）の息子[[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）と、[[ʾEvyatar|ʾÈvyāthāř]]（エヴヤーサ゚ーㇽ）です（*歴代誌上* 27:34）。
 
 ## あわせて読む
 
@@ -52,3 +52,5 @@
 ## Source
 
 302 · אֲחִיתֹפֶל
+
+Nature : personne

@@ -19,7 +19,7 @@ Der Fuß ist auch ==jemand, der kommt==. „*Sieh, die* podes *derer, die deinen
 
 Wen man anfleht, dem wirft man sich zu Füßen. [[Yaʾir-chef-de-synagogue|Yāʾīř]], der Vorsteher einer Synagoge, sieht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und „*fällt ihm zu* podes“ (*Markus* 5:22).
 
-Dort setzt man sich auch hin, um zu lernen. [[Miryam-de-Beit-Anyah|Miřyām]] „*saß zu den* podes *von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *und lauschte seinem Wort*“ (*Lukas* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt, er sei in [[Yerushalayim|Yəřūshālayim]] aufgewachsen, „*zu den* podes *von* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]“ (*Apostelgeschichte* 22:3).
+Dort setzt man sich auch hin, um zu lernen. [[Miryam-de-Beit-Anyah|Miřyām]] „*saß zu den* podes *von* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *und lauschte seinem Wort*“ (*Lukas* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] sagt, er sei in [[Yerushalayim|Yəřūshālayim]] aufgewachsen, „*zu den* podes *von* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]“ (*Apostelgeschichte* 22:3).
 
 Bei einem Mahl kehrt sich die Bewegung um. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gießt Wasser in ein Becken und beginnt, „*die* podes *der Jünger zu waschen*“ (*Johannes* 13:5).
 

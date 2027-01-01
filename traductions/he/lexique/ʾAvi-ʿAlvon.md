@@ -28,3 +28,5 @@
 ## Source
 
 45 · אֲבִי־עַלְבוֹן
+
+Nature : personne

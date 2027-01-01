@@ -29,3 +29,5 @@ Pūʿāh（プーʿアー）は、[[Shifrah|Shifřāh]]（シㇷラー）とと�
 ## Source
 
 6326 · פּוּעָה
+
+Nature : personne

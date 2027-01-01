@@ -18,25 +18,25 @@ El texto lo nombra ==por su pueblo==: *Dāřəyāwèsh ha-[[Madai|Mādī]]* (*D�
 
 La escena de *Daniel* 6 se sostiene toda entera sobre una ley.
 
-El rey ha establecido sobre su reino ciento veinte sátrapas, y por encima de ellos tres jefes, uno de ellos [[Dāniyyéʾl]]. Este supera a todos, ==porque hay en él una **řūaḥ** superior==, y el rey piensa en ponerlo sobre todo el reino (*Daniel* 6:2-4 (6:1-3)).
+El rey ha establecido sobre su reino ciento veinte sátrapas, y por encima de ellos tres jefes, uno de ellos [[DāniyyÉʾl]]. Este supera a todos, ==porque hay en él una **řūaḥ** superior==, y el rey piensa en ponerlo sobre todo el reino (*Daniel* 6:2-4 (6:1-3)).
 
 Los grandes del reino vienen juntos y le hacen firmar una prohibición: durante treinta días, todo el que dirija una oración a un dios o a un hombre, salvo a ti, oh rey, será arrojado al foso de los leones. ==Una ley de [[Madai|Māday]] y de [[Paras|Pāřas]], de las que no se cambian== (6:7-10 (6:6-9)).
 
-[[Dāniyyéʾl]] lo sabe. Vuelve a su casa; en su habitación alta, las ventanas están abiertas hacia el lado de [[Yerushalayim|Yəřūshālayim]], y se arrodilla tres veces al día, ==como lo hacía antes== (6:11 (6:10)).
+[[DāniyyÉʾl]] lo sabe. Vuelve a su casa; en su habitación alta, las ventanas están abiertas hacia el lado de [[Yerushalayim|Yəřūshālayim]], y se arrodilla tres veces al día, ==como lo hacía antes== (6:11 (6:10)).
 
-El rey, en cambio, está atrapado. Cuando se entera del asunto, se aflige mucho; hasta la puesta del sol, busca cómo liberarlo (6:15 (6:14)). No puede: ==su propia firma lo ata==. Dice a [[Daniyyeʾl|Dāniyyéʾl]]: «*Tu ʾĔlāh, a quien sirves sin descanso, es él quien te liberará*» (6:17 (6:16)).
+El rey, en cambio, está atrapado. Cuando se entera del asunto, se aflige mucho; hasta la puesta del sol, busca cómo liberarlo (6:15 (6:14)). No puede: ==su propia firma lo ata==. Dice a [[Daniyyeʾl|DāniyyÉʾl]]: «*Tu ʾĔlāh, a quien sirves sin descanso, es él quien te liberará*» (6:17 (6:16)).
 
-Sella con su anillo la piedra puesta sobre el foso, vuelve a su palacio, pasa la noche sin comer, y el sueño huye de él (6:18-19 (6:17-18)). Al alba, corre al foso y llama a [[Daniyyeʾl|Dāniyyéʾl]] ==con voz triste==: «[[Daniyyeʾl|Dāniyyéʾl]]*, servidor del ʾĔlāh vivo, ¿ha podido tu ʾĔlāh liberarte de los leones?*» (6:20-21 (6:19-20)). «*Mi ʾĔlāh envió a su* **malʾākh**, *y él cerró la boca de los leones*» (6:23 (6:22)).
+Sella con su anillo la piedra puesta sobre el foso, vuelve a su palacio, pasa la noche sin comer, y el sueño huye de él (6:18-19 (6:17-18)). Al alba, corre al foso y llama a [[Daniyyeʾl|DāniyyÉʾl]] ==con voz triste==: «[[Daniyyeʾl|DāniyyÉʾl]]*, servidor del ʾĔlāh vivo, ¿ha podido tu ʾĔlāh liberarte de los leones?*» (6:20-21 (6:19-20)). «*Mi ʾĔlāh envió a su* **malʾākh**, *y él cerró la boca de los leones*» (6:23 (6:22)).
 
-Entonces el rey escribe a todos los pueblos, a todas las naciones y a todas las lenguas: ==que crezca el **shālōm** de ustedes== — y que se tiemble ante el ʾĔlāh de [[Daniyyeʾl|Dāniyyéʾl]], ==el vivo, que permanece para siempre== (6:26-27 (6:25-26)).
+Entonces el rey escribe a todos los pueblos, a todas las naciones y a todas las lenguas: ==que crezca el **shālōm** de ustedes== — y que se tiemble ante el ʾĔlāh de [[Daniyyeʾl|DāniyyÉʾl]], ==el vivo, que permanece para siempre== (6:26-27 (6:25-26)).
 
 El libro de [[ʾÈstéř]] conoce la misma ley — ==lo que está escrito en nombre del rey y sellado con su anillo no se revoca== (*Ester* 8:8). Dos libros, dos reyes, una misma trampa.
 
 ## El primer año
 
-Es en el primer año de su reinado cuando [[Dāniyyéʾl]] comprende, en los libros, el número de los setenta años anunciados por el **Dāvāř** de **YHWH** a [[Yirmeyahu|Yiřməyāhū]] (*Daniel* 9:1-2).
+Es en el primer año de su reinado cuando [[DāniyyÉʾl]] comprende, en los libros, el número de los setenta años anunciados por el **Dāvāř** de **YHWH** a [[Yirmeyahu|YiřməYāhū]] (*Daniel* 9:1-2).
 
-Y es ese mismo año el que da como fecha el **ʾīsh** vestido de lino que habla a [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:5): «*Y yo, el primer año de Dāřəyāwèsh el [[Madai|Mādī]], estaba allí para afirmarlo y fortalecerlo*» (11:1). *Lō*, «a él»: el versículo anterior acaba de nombrar a [[Mīkhāʾél]], el único que se mantiene firme con el hombre vestido de lino (10:21), y el verbo es el mismo, *ḥāzaq*. Ese «él» puede ser, pues, [[Mikhaʾel|Mīkhāʾél]], o el rey: ==el texto no decide==.
+Y es ese mismo año el que da como fecha el **ʾīsh** vestido de lino que habla a [[Daniyyeʾl|DāniyyÉʾl]] (*Daniel* 10:5): «*Y yo, el primer año de Dāřəyāwèsh el [[Madai|Mādī]], estaba allí para afirmarlo y fortalecerlo*» (11:1). *Lō*, «a él»: el versículo anterior acaba de nombrar a [[MīkhāʾÉl]], el único que se mantiene firme con el hombre vestido de lino (10:21), y el verbo es el mismo, *ḥāzaq*. Ese «él» puede ser, pues, [[Mikhaʾel|MīkhāʾÉl]], o el rey: ==el texto no decide==.
 
 ## Lo que el texto no dice
 
@@ -46,9 +46,9 @@ Tampoco lo da por el rey de [[Paras|Pāřas]] bajo el cual se reconstruye la cas
 
 ## Ver también
 
-El mismo **shém**, llevado por otro: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — el rey bajo el cual hablan [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|Zəkhařyāh]], y bajo el cual se termina la casa. Los dos reyes de este nombre ponen cada uno un escrito que nadie debe cambiar, y el texto emplea ==el mismo verbo arameo==, *shénāʾ*, cambiar (*Daniel* 6:9 (6:8); *Esdras* 6:11-12). Uno queda atrapado en él; el otro protege con él una casa.
+El mismo **shém**, llevado por otro: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — el rey bajo el cual hablan [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|ZəkhařYāh]], y bajo el cual se termina la casa. Los dos reyes de este nombre ponen cada uno un escrito que nadie debe cambiar, y el texto emplea ==el mismo verbo arameo==, *shénāʾ*, cambiar (*Daniel* 6:9 (6:8); *Esdras* 6:11-12). Uno queda atrapado en él; el otro protege con él una casa.
 
-El que no puede salvar, y que es salvado: [[Dāniyyéʾl]]. Su pueblo: [[Madai|Māday]], asociado a [[Pāřas]]. El reino que recibe: el de los [[Kasdīm]], después de [[Bāvèl]]. El que el último versículo nombra con él: [[Kōřèsh]]. La misma ley, en otra corte: [[ʾÈstéř]].
+El que no puede salvar, y que es salvado: [[DāniyyÉʾl]]. Su pueblo: [[Madai|Māday]], asociado a [[Pāřas]]. El reino que recibe: el de los [[Kasdīm]], después de [[Bāvèl]]. El que el último versículo nombra con él: [[Kōřèsh]]. La misma ley, en otra corte: [[ʾÈstéř]].
 
 ## El mismo nombre
 
@@ -69,3 +69,5 @@ Otras dos personas lo llevan.
 — · דָּרְיָוֶשׁ
 
 El texto hebreo coloca este nombre bajo 1867 en hebreo (*Daniel* 9:1; 11:1) y bajo 1868 en arameo (*Daniel* 6). Los dos números se dan a Dāřəyāwèsh mèlèkh de Pāřas, a quien el texto nombra más tanto bajo uno como bajo el otro: dos usos contra siete bajo 1867, seis contra nueve bajo 1868.
+
+Nature : personne

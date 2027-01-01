@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A book does not yet have numbered verses. To say which passage is being read, you have to give its words. This is what the story in *Acts of the Apostles* does, when a man is reading [[Yeshaʿyahu|Yəshaʿyāhū]] seated in his chariot: “*the* periokhē *of Scripture that he was reading was this: Like a sheep he was led to the slaughter*” (*Acts of the Apostles* 8:32).
+A book does not yet have numbered verses. To say which passage is being read, you have to give its words. This is what the story in *Acts of the Apostles* does, when a man is reading [[Yeshaʿyahu|YəshaʿYāhū]] seated in his chariot: “*the* periokhē *of Scripture that he was reading was this: Like a sheep he was led to the slaughter*” (*Acts of the Apostles* 8:32).
 
 The (*periokhē* / περιοχή) comes from *periekhō*, “to surround, to contain”. It is first of all an enclosure, an outer edge, then ==the part of a book that you mark off==. The word was also used for the summary of what a work contains.
 

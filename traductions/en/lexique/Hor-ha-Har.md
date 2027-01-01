@@ -39,3 +39,5 @@ Since Josephus, in the first century, people have pointed out [[ʾAharon|ʾAhă�
 ## Source
 
 2023 · הֹר הָהָר
+
+Nature : lieu

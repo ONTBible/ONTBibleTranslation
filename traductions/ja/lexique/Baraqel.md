@@ -27,7 +27,7 @@
 
 下った者たちの名を読み返してみてください。ほとんどの名が**ʾÉl**（エーㇽ゚）で終わります。彼らは自分の場所を離れましたが、==その名は、彼らが離れた方のことを今も語っています==。
 
-*創世記*は、何も言い添えずに、もう一つの例を示します。[[Qayin]]（ʿカイィン）の家に、[[Meḥouyaʾel|Məḥūyāʾél]]（メ˘ʿフーヤーエーㇽ゚）と[[Metoushaʾel|Məthūshāʾél]]（メ˘ス゚ーシャーエーㇽ゚）という名の二人の男がいます（*創世記* 4:18）。その家系は、復讐の歌で終わります（4:23-24）。昔の師の一人、ラビ・Yehoshua ben Léviは、[[Meḥouyaʾel|Məḥūyāʾél]]（メ˘ʿフーヤーエーㇽ゚）の中に動詞*māḥāh*、消し去る、を聞きとりました。語っているのは神です。「*わたしは彼らを世から消し去る*」。これは言葉遊びで、語源ではありません。けれども、二つの物語が見せていることを言っています。==名に**ʾÉl**（エーㇽ゚）を持っていても、誰の守りにもならなかったのです==。
+*創世記*は、何も言い添えずに、もう一つの例を示します。[[Qayin]]（ʿカイィン）の家に、[[Meḥouyaʾel|MəḥūyāʾÉl]]（メ˘ʿフーヤーエーㇽ゚）と[[Metoushaʾel|MəthūshāʾÉl]]（メ˘ス゚ーシャーエーㇽ゚）という名の二人の男がいます（*創世記* 4:18）。その家系は、復讐の歌で終わります（4:23-24）。昔の師の一人、ラビ・Yehoshua ben Léviは、[[Meḥouyaʾel|MəḥūyāʾÉl]]（メ˘ʿフーヤーエーㇽ゚）の中に動詞*māḥāh*、消し去る、を聞きとりました。語っているのは神です。「*わたしは彼らを世から消し去る*」。これは言葉遊びで、語源ではありません。けれども、二つの物語が見せていることを言っています。==名に**ʾÉl**（エーㇽ゚）を持っていても、誰の守りにもならなかったのです==。
 
 ## あわせて読む
 
@@ -41,7 +41,7 @@
 - [*The Book of Enoch*、R. H. Charles訳、第6章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06)と[第8章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08)、長たちの名の列と、彼らが教えることについて。
 - [James R. Davila、『*巨人の書*』への序論、*Old Testament Pseudepigrapha: More Noncanonical Scriptures*第2巻](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf)、2025年。Bařaqel（バラˇʿケㇽ゚′）は、アラム語の名でもペルシア語の名でも、Mahaway（マハワィ）の父として出てきます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בָּרָקの項、稲妻と近い語について。
-- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2)、創世記についての昔の師たちの言葉を集めた大きな書、Məḥūyāʾél（メ˘ʿフーヤーエーㇽ゚）の言葉遊びについて。
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2)、創世記についての昔の師たちの言葉を集めた大きな書、MəḥūyāʾÉl（メ˘ʿフーヤーエーㇽ゚）の言葉遊びについて。
 
 ## Source
 
@@ -50,3 +50,5 @@
 Langue : araméen
 
 この名はアラム語です。クムランの断片に、母音なしで読めます（4Q203、そしてアラム語のエノク書にある長たちの名の列）。ヘブライ語本文のどの書にも現れないので、番号がありません。
+
+Nature : messager

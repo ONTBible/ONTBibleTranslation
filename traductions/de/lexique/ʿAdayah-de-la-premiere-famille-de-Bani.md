@@ -1,4 +1,4 @@
-# ʿĂdāyāh aus der ersten Familie von Bānī
+# ʿĂdāYāh aus der ersten Familie von Bānī
 
 ## Aussprache
 
@@ -9,21 +9,21 @@
 
 ## Der **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) bedeutet „**YHWH** hat sich geschmückt“, wie man Schmuck anlegt.
+(*ʿĂdāYāh* / עֲדָיָה) bedeutet „**YHWH** hat sich geschmückt“, wie man Schmuck anlegt.
 
-## Zwei Familien von Bānī, zwei ʿĂdāyāh
+## Zwei Familien von Bānī, zwei ʿĂdāYāh
 
-Die Liste der Männer, die mit fremden Frauen verheiratet sind, nennt zweimal eine Familie von [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], mit fünf Versen Abstand (*Esra* 10:29 und 10:34). In jeder gibt es einen ʿĂdāyāh. Dieser hier gehört zur ersten, in der sechs Männer genannt werden. Er ist der dritte. Der andere [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh]] kommt zehn Verse weiter (*Esra* 10:39). Das Buch sagt nicht, welche Verbindung es zwischen den beiden Familien gab.
+Die Liste der Männer, die mit fremden Frauen verheiratet sind, nennt zweimal eine Familie von [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], mit fünf Versen Abstand (*Esra* 10:29 und 10:34). In jeder gibt es einen ʿĂdāYāh. Dieser hier gehört zur ersten, in der sechs Männer genannt werden. Er ist der dritte. Der andere [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh]] kommt zehn Verse weiter (*Esra* 10:39). Das Buch sagt nicht, welche Verbindung es zwischen den beiden Familien gab.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh aus der zweiten Familie von Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, Sohn von Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, Sohn von Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, Sohn von Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, Vater von Yədīdāh]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh aus der zweiten Familie von Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, Sohn von Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, Sohn von Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, Sohn von Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, Vater von Yədīdāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Fünf weitere Personen tragen ihn.
 — · עֲדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5718 gehört ihnen allen.
+
+Nature : personne

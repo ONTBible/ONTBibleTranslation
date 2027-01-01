@@ -29,7 +29,7 @@ Für [[ʾEdom|ʾĔdōm]] wird dasselbe Bild noch einmal gezeichnet. Über das La
 
 Und gerade dort, drei Verse weiter, tauchen die **tsiyyīm** auf: „*Die **tsiyyīm** werden dort den* ʾiyyīm *begegnen, und der **sāʿīř** wird seinen Gefährten rufen; gerade dort hat [[Lilit|Līlīth]] sich niedergelassen und einen Ruheort für sich gefunden*“ (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Jesaja* 34:14.
 
-[[Yirmeyahu|Yiřməyāhū]] nimmt das Paar für [[Bāvèl]] wieder auf: „*Darum werden die **tsiyyīm** bei den* ʾiyyīm *wohnen*“ (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jeremia* 50:39.
+[[Yirmeyahu|YiřməYāhū]] nimmt das Paar für [[Bāvèl]] wieder auf: „*Darum werden die **tsiyyīm** bei den* ʾiyyīm *wohnen*“ (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jeremia* 50:39.
 
 ### Vor dem König
 
@@ -67,7 +67,7 @@ In *Daniel* 11:30 schreibt man seine Mehrzahl ==genau wie die unseres Wortes==, 
 
 ## Formes
 
-tsiyyi · tsiyyim · le-tsiyyim
+tsiyyi
 
 ## Source
 

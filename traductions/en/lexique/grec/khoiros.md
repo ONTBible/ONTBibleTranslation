@@ -16,7 +16,7 @@ In older Greek, the (*khoiros* / χοῖρος) is the young pig, the one offere
 
 ### Outside what is allowed
 
-For [[Yisraʾel|Yisřāʾél]], the *ḥăzīř*, the pig, does have a split hoof, but it does not chew the cud: “*it is unclean for you*” (*Leviticus* 11:7). So when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes across a large herd “*of* khoirōn” feeding near the mountain (*Mark* 5:11), we are among people who raise them.
+For [[Yisraʾel|YisřāʾÉl]], the *ḥăzīř*, the pig, does have a split hoof, but it does not chew the cud: “*it is unclean for you*” (*Leviticus* 11:7). So when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes across a large herd “*of* khoirōn” feeding near the mountain (*Mark* 5:11), we are among people who raise them.
 
 The unclean **řūaḥ** ask to go into them. He allows it, and the herd rushes into the sea, “*about two thousand*” animals (*Mark* 5:13).
 

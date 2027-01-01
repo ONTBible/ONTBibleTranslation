@@ -15,7 +15,7 @@
 
 ## El recuerdo de una matanza
 
-[[Hosheaʿ|Hōshéaʿ]] anuncia la guerra a [[Yisraʾel|Yisřāʾél]]. Para decir a qué se parecerá, cita un nombre que todos tienen en la cabeza: «*como [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] destruyó Béth ʾAřvéʾl, el día de la guerra, cuando la madre fue aplastada sobre sus hijos*» (*Oseas* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] anuncia la guerra a [[Yisraʾel|YisřāʾÉl]]. Para decir a qué se parecerá, cita un nombre que todos tienen en la cabeza: «*como [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] destruyó Béth ʾAřvéʾl, el día de la guerra, cuando la madre fue aplastada sobre sus hijos*» (*Oseas* 10:14).
 
 ==No explica nada, porque los que lo escuchan saben.== Nosotros hemos perdido la historia. No se conoce ni el año, ni con certeza al vencedor. [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] es quizá el rey [[Shalmanʾeser|Shalmanʾèsèř]], con el nombre acortado.
 
@@ -32,3 +32,5 @@ Dos lugares llevan todavía un nombre cercano, Irbid: uno en el [[Galil|Gālīl]
 ## Source
 
 1009 · בֵּית אַרְבֵאל
+
+Nature : lieu

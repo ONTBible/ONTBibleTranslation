@@ -33,3 +33,5 @@
 ## Source
 
 6047 · עֲנָמִים
+
+Nature : peuple

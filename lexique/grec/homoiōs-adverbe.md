@@ -17,7 +17,7 @@ L'adverbe (*homoiōs* / ὁμοίως) vient de *homoios*, « pareil » : de l
 
 ### Dans les deux sens
 
-Le mot évite de répéter une phrase, et il la rend valable pour un autre. [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'écrire que l'**ʾīsh** doit rendre à son **ʾishshāh** ce qu'il lui doit. Il ajoute : « homoiōs *aussi* l'**ʾishshāh** *à* l'**ʾīsh** » (*1 Corinthiens* 7:3). ==La dette court des deux côtés.==
+Le mot évite de répéter une phrase, et il la rend valable pour un autre. [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'écrire que l'**ʾīsh** doit rendre à sa **ʾishshāh** ce qu'il lui doit. Il ajoute : « homoiōs *aussi* l'**ʾishshāh** *à* l'**ʾīsh** » (*1 Corinthiens* 7:3). ==La dette court des deux côtés.==
 
 Il sert aussi dans une simple énumération. Le premier frère meurt sans enfant, « homoiōs *aussi le deuxième, et le troisième, jusqu'aux sept* » (*Matthieu* 22:26). Et dans *Jean*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit du père et du fils : ce que fait le père, « *cela, le fils aussi le fait* homoiōs » (*Jean* 5:19).
 

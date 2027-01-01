@@ -27,3 +27,5 @@ Shamhūth（沙姆胡¯思）是第五个月那支队伍的 **sař**（萨尔）
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

@@ -16,7 +16,7 @@ Una vida de hombre, desde el nacimiento hasta la muerte: eso es un (*aiōn* / α
 
 La Septuaginta, la traducción griega de la Biblia hebrea, fijó el uso. En 307 de los 321 usos comparados, el hebreo tiene (**ʿōlām** / עוֹלָם | *aiōn* / αἰών). Detrás del griego de estos libros, esa es la palabra que se oye.
 
-El **ʿōlām** mira hacia los dos lados. Hacia atrás, es el tiempo antiguo: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] habla de los **nəvīʾīm** «*desde el* aiōn» (*Lucas* 1:70). Hacia adelante, es un tiempo cuyo final no se ve. Su longitud depende de aquello de lo que se habla. El esclavo que se niega a marcharse servirá a su amo *lə-ʿōlām* (*Éxodo* 21:6): lo que dura una vida.
+El **ʿōlām** mira hacia los dos lados. Hacia atrás, es el tiempo antiguo: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] habla de los **nəvīʾīm** «*desde el* aiōn» (*Lucas* 1:70). Hacia adelante, es un tiempo cuyo final no se ve. Su longitud depende de aquello de lo que se habla. El esclavo que se niega a marcharse servirá a su amo *lə-ʿōlām* (*Éxodo* 21:6): lo que dura una vida.
 
 «*Hacia el* aiōn», *eis ton aiōna*, es la manera griega de decir *lə-ʿōlām*. El que beba de esa agua «*no volverá a tener sed, hacia el* aiōn» (*Juan* 4:14). Es nuestro «nunca». Para llegar más lejos, se pone la palabra en plural: «*reinará sobre la casa de* [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] *hacia los* aiōnes» (*Lucas* 1:33).
 

@@ -30,3 +30,5 @@ Naʿăřay（纳亚˘喇伊）比较容易理解：[[Dawid|Dāwid]]（达¯威�
 ## Source
 
 5293 · נַעֲרַי
+
+Nature : personne

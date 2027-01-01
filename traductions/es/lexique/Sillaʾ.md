@@ -30,3 +30,5 @@ El lugar del asesinato: [[Bet-Milloʾ|Béth Milloʾ]]. El que muere: [[Yoʾash|Y
 ## Source
 
 5538 · סִלָּא
+
+Nature : lieu

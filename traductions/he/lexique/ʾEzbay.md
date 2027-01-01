@@ -29,3 +29,5 @@
 ## Source
 
 229 · אֶזְבָּי
+
+Nature : personne

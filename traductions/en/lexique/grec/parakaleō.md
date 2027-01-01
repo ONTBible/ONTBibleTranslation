@@ -26,7 +26,7 @@ A leper comes to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “parakalōn *him and fall
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 30 of the 43 uses compared stand for (*nāḥam* / נָחַם | *parakaleō* / παρακαλέω). This Hebrew verb speaks of consolation; it also speaks of the regret of someone who goes back on what he has decided.
 
-*Matthew* lets this undertone be heard when he quotes [[Yirmeyahu|Yiřməyāhū]]: [[Raḥel|Řāḥél]] weeps for her children “*and did not want to* paraklēthēnai*, because they are no more*” (*Matthew* 2:18). There the Hebrew has *nāḥam* (*Jeremiah* 31:15).
+*Matthew* lets this undertone be heard when he quotes [[Yirmeyahu|YiřməYāhū]]: [[Raḥel|Řāḥél]] weeps for her children “*and did not want to* paraklēthēnai*, because they are no more*” (*Matthew* 2:18). There the Hebrew has *nāḥam* (*Jeremiah* 31:15).
 
 Those who are consoled can then console in their turn. **ʾĔlohīm** is “*the one who* parakalōn *us in all our distress, so that we may be able to* parakalein *those who are in any distress*” (*2 Corinthians* 1:4).
 

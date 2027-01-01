@@ -22,7 +22,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, 54 de los 70 usos 
 
 ### El camino
 
-Una voz grita en el desierto: «Hetoimasate *el camino de* **YHWH**» (*Marcos* 1:3). Este versículo viene de [[Yeshaʿyahu|Yəshaʿyāhū]], y el hebreo emplea ahí otro verbo, *pannū* (*Isaías* 40:3).
+Una voz grita en el desierto: «Hetoimasate *el camino de* **YHWH**» (*Marcos* 1:3). Este versículo viene de [[Yeshaʿyahu|YəshaʿYāhū]], y el hebreo emplea ahí otro verbo, *pannū* (*Isaías* 40:3).
 
 ## Cómo lo sabemos
 

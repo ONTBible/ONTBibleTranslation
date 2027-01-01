@@ -31,3 +31,5 @@
 ## Source
 
 6874 · צְרִי
+
+Nature : personne

@@ -41,3 +41,5 @@
 ## Source
 
 980 · בַּחֻרִים
+
+Nature : lieu

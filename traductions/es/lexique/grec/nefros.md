@@ -11,7 +11,7 @@
 
 El riñón, y en plural los riñones: (*nefros* / νεφρός) es ante todo un órgano. La Septuaginta, la traducción griega de la Biblia hebrea, traduce con él (*kilyāh* / כִּלְיָה | *nefros* / νεφρός) en los quince usos comparados.
 
-En hebreo, los riñones dicen también lo de dentro: lo que uno quiere, lo que uno siente. En [[Yirmeyahu|Yiřməyāhū]], **YHWH** sondea el **lév** y pone a prueba los riñones, para darle a cada uno según sus actos (*Jeremías* 17:10).
+En hebreo, los riñones dicen también lo de dentro: lo que uno quiere, lo que uno siente. En [[Yirmeyahu|YiřməYāhū]], **YHWH** sondea el **lév** y pone a prueba los riñones, para darle a cada uno según sus actos (*Jeremías* 17:10).
 
 La carta a la **qāhāl** de [[Thuateira]] retoma casi la misma frase: «*Yo soy el que escudriña los* nefrous *y los* **lév**» (*Apocalipsis* 2:23). El que habla es «*el hijo de* **ʾĔlohīm**» (2:18).
 

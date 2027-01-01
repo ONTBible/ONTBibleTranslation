@@ -14,7 +14,7 @@
 
 ## An der Spitze von Binyāmin
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] ist der jüngste Sohn von [[Yisraʾel|Yisřāʾél]]. Sein Stamm ist einer der kleinsten des Lagers: 35.400 Männer. ʾĂvīdān ist das Oberhaupt (*Numeri* 1:11).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] ist der jüngste Sohn von [[Yisraʾel|YisřāʾÉl]]. Sein Stamm ist einer der kleinsten des Lagers: 35.400 Männer. ʾĂvīdān ist das Oberhaupt (*Numeri* 1:11).
 
 Er lässt ihn im Westen lagern, mit [[ʾEfrayim|ʾÈfřayim]] und [[Menashsheh|Mənashshèh]] (*Numeri* 2:22). Diese drei Stämme sind vom selben Zweig: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] und [[Yosef-fils-de-Yaʿaqov|Yōséf]], der Vater der beiden anderen, sind die beiden Söhne von [[Raḥel|Řāḥél]].
 
@@ -38,3 +38,5 @@ Das Haus: [[Gidʿoni|Gidʿonī]], der Vater.
 ## Source
 
 27 · אֲבִידָן
+
+Nature : personne

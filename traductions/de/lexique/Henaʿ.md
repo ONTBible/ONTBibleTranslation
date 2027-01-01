@@ -15,7 +15,7 @@
 
 Das Heer von [[ʾAssur|ʾAshshūř]] bedroht [[Yerushalayim|Yəřūshālayim]]. Sein [[Ravshaqeh|Gesandter]] steht vor der Stadtmauer und ruft so laut, dass alle ihn hören. Auch andere Städte hatten ihre Götter, sagt er. Haben diese Götter sie gerettet? „*Wo sind die **ʾĕlohīm** von* [[Sefarwayim|Səfařwayim]]*, von Hénaʿ und von* [[ʿAwwaʾ|ʿIwwāh]]*?*“ (*2. Könige* 18:34).
 
-Ein Brief wiederholt die Drohung an König [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Diesmal fragt er, wo die Könige dieser Städte sind (*2. Könige* 19:13). [[Ḥizqiyyahu|Ḥizqiyyāhū]] geht hinauf zum Haus von **YHWH** und breitet den Brief vor ihm aus (19:14).
+Ein Brief wiederholt die Drohung an König [[Ḥizqiyyahu|ḤizqiYYāhū]]. Diesmal fragt er, wo die Könige dieser Städte sind (*2. Könige* 19:13). [[Ḥizqiyyahu|ḤizqiYYāhū]] geht hinauf zum Haus von **YHWH** und breitet den Brief vor ihm aus (19:14).
 
 Das Buch *Jesaja* erzählt dieselbe Szene. Hénaʿ steht dort im Brief (*Jesaja* 37:13), fehlt aber in der Rede vor der Stadtmauer (36:19).
 
@@ -27,7 +27,7 @@ Auf den Namen folgt immer [[ʿAwwaʾ|ʿIwwāh]]. Alte Übersetzer haben darin ke
 
 ## Siehe auch
 
-Die Städte, die mit ihr genannt werden: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. Der ruft: [[Ravshaqeh|Řavshāqéh]]. Der den Brief bekommt: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Die Städte, die mit ihr genannt werden: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. Der ruft: [[Ravshaqeh|Řavshāqéh]]. Der den Brief bekommt: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Die Städte, die mit ihr genannt werden: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ
 ## Source
 
 2012 · הֵנַע
+
+Nature : lieu

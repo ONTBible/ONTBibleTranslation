@@ -31,7 +31,7 @@ Four other people bear it.
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth, child of Řəḥavʿām]]
 - [[Shelomit-fille-de-Divri|Shəlomīth, daughter of Divřī]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, daughter of Zəřubbāvèl]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, son of Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, son of YōsifYāh]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Four other people bear it.
 — · שְׁלֹמִית
 
 Several people bear this name; the number 8019 belongs to all of them.
+
+Nature : personne

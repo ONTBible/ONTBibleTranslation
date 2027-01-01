@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · בַּעַל חָנָן
 
 Varias personas llevan este nombre; el número 1177 es el de todas ellas.
+
+Nature : personne

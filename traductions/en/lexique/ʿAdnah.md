@@ -29,3 +29,5 @@ The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has gathered men of war in [[Yeru
 — · עַדְנָה
 
 Several people bear this name; the number 5734 belongs to all of them.
+
+Nature : personne

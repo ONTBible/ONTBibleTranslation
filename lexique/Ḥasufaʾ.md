@@ -26,3 +26,5 @@ Après les portiers, la liste du retour de [[Bavel|Bāvèl]] compte les [[Netini
 ## Source
 
 2817 · חֲשׂוּפָא
+
+Nature : personne

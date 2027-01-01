@@ -14,21 +14,21 @@
 
 ## Was das Korpus daraus macht
 
-Ein Mann pflügt. Zwölf Paar Rinder gehen vor ihm her, und er führt das zwölfte. [[ʾÉliyyāhū]] kommt vorbei, ==wirft seinen Mantel über ihn==, und die Erzählung berichtet kein einziges Wort (*1. Könige* 19:19).
+Ein Mann pflügt. Zwölf Paar Rinder gehen vor ihm her, und er führt das zwölfte. [[ʾÉliYYāhū]] kommt vorbei, ==wirft seinen Mantel über ihn==, und die Erzählung berichtet kein einziges Wort (*1. Könige* 19:19).
 
 Der Befehl vom [[Ḥořév]] lautete, ihn zu salben, „**nāvīʾ** *an deiner Stelle*“ (19:16). ==Der Text erzählt von keiner Salbung==: Er erzählt von einem Mantel. Und der Mann versteht. Er schlachtet seine Rinder, kocht ihr Fleisch mit dem Holz des Gespanns, gibt es dem Volk zu essen und geht dem nach, der ihn bedeckt hat (19:21). ==Mit einem Pflug, den man verbrannt hat, kehrt man nicht zum Pflügen zurück.==
 
 Am Tag des Abschieds sagt ihm sein Meister dreimal, er solle bleiben, und dreimal weigert er sich. Am Ufer des [[Yařdén]] bittet er um *pī shənayim* (פִּי שְׁנַיִם) in seiner **řūaḥ** — ==den doppelten Anteil== (*2. Könige* 2:9). Es ist die Formel aus *Deuteronomium* 21:17 — ==der Anteil, den das Gesetz dem ältesten Sohn gibt==. Er bittet nicht darum, größer zu sein als sein Meister; er bittet darum, ==sein Erbe== zu sein.
 
-Die Bedingung ist, zu sehen. Ein Wagen aus Feuer trennt die beiden Männer, und ʾĔlīshāʿ schreit: „*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|Yisřāʾél]] ū-fāřāshāw*“ — ==mein Vater, mein Vater, Wagen von [[Yisřāʾél]] und seine Reiter== (2:12). Er hebt den gefallenen Mantel auf, schlägt auf das Wasser und fragt: „*Wo ist **YHWH**, der **ʾĔlohīm** von [[ʾEliyyahu|ʾÉliyyāhū]]?*“ Das Wasser öffnet sich (2:14).
+Die Bedingung ist, zu sehen. Ein Wagen aus Feuer trennt die beiden Männer, und ʾĔlīshāʿ schreit: „*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|YisřāʾÉl]] ū-fāřāshāw*“ — ==mein Vater, mein Vater, Wagen von [[YisřāʾÉl]] und seine Reiter== (2:12). Er hebt den gefallenen Mantel auf, schlägt auf das Wasser und fragt: „*Wo ist **YHWH**, der **ʾĔlohīm** von [[ʾEliyyahu|ʾÉliYYāhū]]?*“ Das Wasser öffnet sich (2:14).
 
 Dann reiht das Korpus seine Taten auf, eine nach der anderen: das Öl der Witwe, der Sohn der [[Shunem|Shūnammīth]], der Topf, in dem der Tod war (Kapitel 4), das siebenmalige Untertauchen von [[Naʿămān]] im [[Yařdén]] (5:14), das Eisen der Axt, das wieder auftaucht (6:6). In [[Dotan|Dothān]] umzingelt am Morgen ein Heer die Stadt; sein Diener bekommt Angst. ʾĔlīshāʿ bittet nur darum, dass ihm die Augen geöffnet werden — ==und der Berg ist voll von Pferden und Wagen aus Feuer==, wie die, die er an dem Tag gesehen hatte, als sein Meister weggenommen wurde (6:17).
 
-Er selbst wird nicht entrückt: Er wird krank, ==an der Krankheit, an der er sterben wird==. König [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] von [[Yisraʾel|Yisřāʾél]] kommt herab, um über seinem Gesicht zu weinen, und er ruft ==genau die Worte==, die ʾĔlīshāʿ beim Weggang von [[ʾEliyyahu|ʾÉliyyāhū]] gerufen hatte: *mein Vater, mein Vater, Wagen von [[Yisraʾel|Yisřāʾél]] und seine Reiter*. Der Schüler empfängt bei seinem Tod das Wort, das er selbst gegeben hatte (13:14).
+Er selbst wird nicht entrückt: Er wird krank, ==an der Krankheit, an der er sterben wird==. König [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] von [[Yisraʾel|YisřāʾÉl]] kommt herab, um über seinem Gesicht zu weinen, und er ruft ==genau die Worte==, die ʾĔlīshāʿ beim Weggang von [[ʾEliyyahu|ʾÉliYYāhū]] gerufen hatte: *mein Vater, mein Vater, Wagen von [[Yisraʾel|YisřāʾÉl]] und seine Reiter*. Der Schüler empfängt bei seinem Tod das Wort, das er selbst gegeben hatte (13:14).
 
 Und die Erzählung fügt noch etwas hinzu, ohne es zu kommentieren: Ein Toter, in Eile in sein Grab geworfen, berührt seine Knochen ==und stellt sich auf seine Füße== (13:21).
 
-In den *Bəsōřōth* führt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn in [[Natsrat|Nātsəřath]] an: Es gab in [[Yisraʾel|Yisřāʾél]] viele Männer mit *tsāřaʿath* zur Zeit des **nāvīʾ** ʾĔlīshāʿ, ==und keiner wurde **tāhōř** gemacht außer [[Naʿaman|Naʿămān]], dem Aramäer== (*Lukas* 4:27).
+In den *Bəsōřōth* führt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn in [[Natsrat|Nātsəřath]] an: Es gab in [[Yisraʾel|YisřāʾÉl]] viele Männer mit *tsāřaʿath* zur Zeit des **nāvīʾ** ʾĔlīshāʿ, ==und keiner wurde **tāhōř** gemacht außer [[Naʿaman|Naʿămān]], dem Aramäer== (*Lukas* 4:27).
 
 ## Auf Griechisch
 
@@ -40,7 +40,7 @@ Im Hebräischen spricht der Name von Befreiung. Im Griechischen hört man das ni
 
 ## Siehe auch
 
-Der Meister: [[ʾÉliyyāhū]]. Der Diener: [[Géḥăzī]]. Den er sich waschen lässt: [[Naʿămān]]. Den er salben lässt: [[Yéhūʾ]]. Die Orte: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], der [[Yařdén]].
+Der Meister: [[ʾÉliYYāhū]]. Der Diener: [[Géḥăzī]]. Den er sich waschen lässt: [[Naʿămān]]. Den er salben lässt: [[Yéhūʾ]]. Die Orte: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], der [[Yařdén]].
 
 Nicht zu verwechseln: [[ʾĔlīshāh]], Sohn von [[Yāwān]] — ein He am Ende, wo dieser Name ein Ajin trägt.
 
@@ -55,3 +55,5 @@ Nicht zu verwechseln: [[ʾĔlīshāh]], Sohn von [[Yāwān]] — ein He am Ende,
 
 477 · אֱלִישָׁע
 G1666 · Ἐλισαῖος
+
+Nature : personne

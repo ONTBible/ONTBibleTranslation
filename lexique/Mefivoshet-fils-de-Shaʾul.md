@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · מְפִבֹשֶׁת
 
 Plusieurs personnes portent ce nom ; le numéro 4648 est le leur à toutes.
+
+Nature : personne

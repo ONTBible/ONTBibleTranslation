@@ -24,3 +24,5 @@
 ## Source
 
 3299 · יַעֲשׂוֹ
+
+Nature : personne

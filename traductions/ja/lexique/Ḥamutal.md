@@ -13,11 +13,11 @@
 
 ## 二人の王の母
 
-Ḥămūtal（ʿハ˘ムータㇽ゚）は[[Livnah|Livnāh]]（リ゚ヴナー）の人です。[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の**ʾishshāh**（イッシャー）で、息子のうち二人が**mèlèkh**（メレ゚ッㇸ）になります。先の[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）は、三か月治めます（*列王記下* 23:31）。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王に連れ去られ、そこで死にます。
+Ḥămūtal（ʿハ˘ムータㇽ゚）は[[Livnah|Livnāh]]（リ゚ヴナー）の人です。[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の**ʾishshāh**（イッシャー）で、息子のうち二人が**mèlèkh**（メレ゚ッㇸ）になります。先の[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）は、三か月治めます（*列王記下* 23:31）。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王に連れ去られ、そこで死にます。
 
-後の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）は、十一年治めます（*列王記下* 24:18）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の**mèlèkh**（メレ゚ッㇸ）です。
+後の[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）は、十一年治めます（*列王記下* 24:18）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の**mèlèkh**（メレ゚ッㇸ）です。
 
-## Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の最後
+## TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の最後
 
 彼は[[Bavel|Bāvèl]]（バーヴェㇽ゚）に逆らい、捕らえられます。目の前で息子たちが殺され、それから両目をつぶされ、鎖につながれます（*列王記下* 25:7）。Ḥămūtal（ʿハ˘ムータㇽ゚）がそのときまで生きていたかどうかを、本文は語っていません。
 
@@ -25,11 +25,11 @@
 
 ## あわせて読む
 
-家：父[[Yirmeyahu-de-Livnah|Yiřməyāhū]]（イィㇽメ˘ヤーフー）。
+家：父[[Yirmeyahu-de-Livnah|YiřməYāhū]]（イィㇽメ˘ヤーフー）。
 
-この人の**ʾīsh**（イーㇱ）：[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）。
+この人の**ʾīsh**（イーㇱ）：[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）。
 
-子ども：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）。
+子ども：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）。
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

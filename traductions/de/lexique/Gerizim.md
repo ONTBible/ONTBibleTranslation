@@ -46,3 +46,5 @@ Der Berg gegenüber: [[ʿEval-la-montagne|ʿÉvāl]]. Die Stadt an seinem Fuß: 
 ## Source
 
 1630 · גְּרִזִים
+
+Nature : lieu

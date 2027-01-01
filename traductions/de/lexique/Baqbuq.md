@@ -13,7 +13,7 @@
 
 ## Ein berühmter Krug
 
-**YHWH** schickt [[Yirmeyahu|Yiřməyāhū]] eines Tages los, beim Töpfer eine *baqbuq* aus Ton zu kaufen. Er soll sie vor den Ältesten zerbrechen (*Jeremia* 19:1 und 19:10). Baqbūq hier ist ein Mann. Seine Familie dient am Tempel und kehrt aus [[Bavel|Bāvèl]] zurück. Die Liste nennt sie direkt vor der von [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esra* 2:51; *Nehemia* 7:53). Warum hat man ihn „Krug“ genannt? Der Text sagt es nicht.
+**YHWH** schickt [[Yirmeyahu|YiřməYāhū]] eines Tages los, beim Töpfer eine *baqbuq* aus Ton zu kaufen. Er soll sie vor den Ältesten zerbrechen (*Jeremia* 19:1 und 19:10). Baqbūq hier ist ein Mann. Seine Familie dient am Tempel und kehrt aus [[Bavel|Bāvèl]] zurück. Die Liste nennt sie direkt vor der von [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esra* 2:51; *Nehemia* 7:53). Warum hat man ihn „Krug“ genannt? Der Text sagt es nicht.
 
 ## Woher wir das wissen
 
@@ -24,3 +24,5 @@
 ## Source
 
 1227 · בַּקְבּוּק
+
+Nature : personne

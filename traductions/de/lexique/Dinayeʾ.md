@@ -25,3 +25,5 @@ Sie stehen am Anfang einer langen Liste, in einem Brief an den König von [[Para
 ## Source
 
 1784 · דִּינָיֵא
+
+Nature : peuple

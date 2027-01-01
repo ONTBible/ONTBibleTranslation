@@ -8,7 +8,7 @@
 
 “*Do not take, do not taste, do not touch*” (*Colossians* 2:21): that is the kind of rule that the letter to the Colossians places among “*the* entalmata *and the teachings of men*” (*Colossians* 2:22). An (*entalma* / ἔνταλμα) is something that has been ordered. One dictionary simply gives it as the equivalent of *entolē*, the usual word for a commandment.
 
-Yet one thing stands out: its three uses are in the plural, and each time ==these orders come from men==. Two of them quote [[Yeshaʿyahu|Yəshaʿyāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproaches some [[Farisaioi|Pəřūshīm]] and scribes for offering an empty worship, “*teaching as teachings the* entalmata *of men*” (*Matthew* 15:9; likewise *Mark* 7:7).
+Yet one thing stands out: its three uses are in the plural, and each time ==these orders come from men==. Two of them quote [[Yeshaʿyahu|YəshaʿYāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproaches some [[Farisaioi|Pəřūshīm]] and scribes for offering an empty worship, “*teaching as teachings the* entalmata *of men*” (*Matthew* 15:9; likewise *Mark* 7:7).
 
 The Hebrew of this passage speaks of a fear of **YHWH** that is no more than a *mitswāh* of men, a commandment “learned” (*Isaiah* 29:13). *Mitswāh* is also the word for the commandments of **ʾĔlohīm**: the difference lies in who is giving the order.
 

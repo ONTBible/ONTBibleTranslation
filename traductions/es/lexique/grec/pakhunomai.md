@@ -11,7 +11,7 @@
 
 Un cuerpo engorda, un jugo de fruta se concentra, el aceite se espesa. De todo eso dice el griego (*pakhunomai* / παχύνομαι), «volverse espeso», de *pakhus*, «espeso». Lo dice también de una inteligencia que se vuelve pesada, por ejemplo a fuerza de comer demasiado.
 
-Los dos usos de aquí son la misma frase, tomada de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Porque el* **lév** *de este pueblo* epakhunthē, *y con los oídos oyeron pesadamente*» (*Mateo* 13:15, *Hechos de los Apóstoles* 28:27). El **lév** es el lugar donde se comprende y donde se decide. ==Vuelto espeso, ya no comprende.==
+Los dos usos de aquí son la misma frase, tomada de [[Yeshaʿyahu|YəshaʿYāhū]]: «*Porque el* **lév** *de este pueblo* epakhunthē, *y con los oídos oyeron pesadamente*» (*Mateo* 13:15, *Hechos de los Apóstoles* 28:27). El **lév** es el lugar donde se comprende y donde se decide. ==Vuelto espeso, ya no comprende.==
 
 El hebreo de *Isaías* 6:10 es más duro. Es una orden, dada al que envían a hablar: «*Engrasa el* **lév** *de este pueblo*». La Septuaginta, la traducción griega, ya la había convertido en una constatación, y es a ella a la que siguen los dos relatos: el hebreo manda, el griego dice lo que ocurrió.
 

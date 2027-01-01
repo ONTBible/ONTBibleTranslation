@@ -10,7 +10,7 @@ Tous les habitants, hommes et femmes, s'enferment dans la tour forte et montent 
 
 « *Une femme jeta une meule sur la tête d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] et lui brisa le crâne* » (*Juges* 9:53). C'est la pierre du dessus, celle qu'on fait tourner sur l'autre pour écraser le grain. Moudre était le travail de chaque jour dans les maisons. Le texte n'explique pas comment la pierre se trouvait là-haut.
 
-Il n'est pas encore mort. Il appelle vite le garçon qui porte ses armes : « *Tire ton épée et tue-moi, pour qu'on ne dise pas de moi : une femme l'a tué* » (*Juges* 9:54). Le garçon obéit. Les hommes d'[[Yisraʾel|Yisřāʾél]] rentrent chez eux.
+Il n'est pas encore mort. Il appelle vite le garçon qui porte ses armes : « *Tire ton épée et tue-moi, pour qu'on ne dise pas de moi : une femme l'a tué* » (*Juges* 9:54). Le garçon obéit. Les hommes d'[[Yisraʾel|YisřāʾÉl]] rentrent chez eux.
 
 ## On le dit quand même
 
@@ -23,3 +23,5 @@ Des générations plus tard, un chef de guerre cite cette mort pour rappeler qu'
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

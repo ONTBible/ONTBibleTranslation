@@ -13,9 +13,9 @@
 
 ## The last of the four
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] is a son of [[ʿEsaw|ʿÉsāw]]. His mother, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], is a daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:3). So Mizzāh has the two sons of [[ʾAvraham|ʾAvřāhām]] as his great-grandfathers, [[Yitsḥaq|Yitsḥāq]] on the side of [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|Yishmāʿéʾl]] on the side of [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] is a son of [[ʿEsaw|ʿÉsāw]]. His mother, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], is a daughter of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 36:3). So Mizzāh has the two sons of [[ʾAvraham|ʾAvřāhām]] as his great-grandfathers, [[Yitsḥaq|Yitsḥāq]] on the side of [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|YishmāʿÉʾl]] on the side of [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] has four sons, and Mizzāh closes the list (*Genesis* 36:13).
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] has four sons, and Mizzāh closes the list (*Genesis* 36:13).
 
 ## Chief in the land of ʾĔdōm
 
@@ -25,7 +25,7 @@ The four brothers become *ʾallūf*, clan chiefs: “*the ʾallūf [[Naḥat-fil
 
 ## See also
 
-House: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], the father.
+House: [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], the father.
 
 Brothers: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] and [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 
@@ -38,3 +38,5 @@ Brothers: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Z�
 ## Source
 
 4199 · מִזָּה
+
+Nature : personne

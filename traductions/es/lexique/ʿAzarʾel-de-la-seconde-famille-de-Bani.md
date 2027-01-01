@@ -1,4 +1,4 @@
-# ʿĂzařʾél de la segunda familia de Bānī
+# ʿĂzařʾÉl de la segunda familia de Bānī
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*ʿĂzařʾél* / עֲזַרְאֵל) significa «**ʾÉl** ha ayudado». **ʾÉl** quiere decir Dios.
+(*ʿĂzařʾÉl* / עֲזַרְאֵל) significa «**ʾÉl** ha ayudado». **ʾÉl** quiere decir Dios.
 
 ## Tres nombres que hablan de Dios
 
-ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]: cada uno de los tres nombres de este versículo contiene el nombre de Dios, **ʾÉl** o **YHWH** (*Esdras* 10:41). ʿĂzařʾél es el vigésimo segundo hombre de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que había tomado una mujer extranjera. Un músico del mismo [[ʿAzarʾel-musicien-à-la-fête-du-mur|nombre]] marcha más tarde detrás de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el día en que se festeja la muralla terminada (*Nehemías* 12:36). Nada los une.
+ʿĂzařʾÉl, [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh]]: cada uno de los tres nombres de este versículo contiene el nombre de Dios, **ʾÉl** o **YHWH** (*Esdras* 10:41). ʿĂzařʾÉl es el vigésimo segundo hombre de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que había tomado una mujer extranjera. Un músico del mismo [[ʿAzarʾel-musicien-à-la-fête-du-mur|nombre]] marcha más tarde detrás de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el día en que se festeja la muralla terminada (*Nehemías* 12:36). Nada los une.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél, Qořḥī que vino a Tsīqəlag]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél, hijo de Yəřoḥām]]
-- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél, músico en la fiesta de la muralla]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl, Qořḥī que vino a Tsīqəlag]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl, hijo de Yəřoḥām]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl, músico en la fiesta de la muralla]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras tres personas lo llevan.
 — · עֲזַרְאֵל
 
 Varias personas llevan este nombre; el número 5832 es el de todas ellas.
+
+Nature : personne

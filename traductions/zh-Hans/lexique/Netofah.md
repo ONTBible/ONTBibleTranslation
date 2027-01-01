@@ -21,15 +21,15 @@
 
 这么小的一个地方，却给了 [[Dawid|Dāwid]]（达¯威德）许多士兵；他就是在附近长大的。[[Mahray|Mahřay]]（玛贺喇伊）和 [[Ḥelev|Ḥélèv]]（黑列弗）在他的精锐队伍里（*撒母耳记下* 23:28-29）。[[Mahray|Mahřay]]（玛贺喇伊）和 [[Ḥelday|Ḥèlday]]（鹤勒达伊）各统领一队二万四千人，每年当值一个月（*历代志上* 27:13-15）。
 
-几百年以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落了，军队的统领里还有一个 Nətofāh（讷托法¯°）人。[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（瑟喇¯雅¯°）来见 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯），就是 [[Bavel|Bāvèl]]（巴¯苇勒）派的总督（*列王纪下* 25:23）。
+几百年以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落了，军队的统领里还有一个 Nətofāh（讷托法¯°）人。[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（瑟喇¯雅¯°）来见 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯），就是 [[Bavel|Bāvèl]]（巴¯苇勒）派的总督（*列王纪下* 25:23）。
 
 ## 也出歌手
 
-流放归来以后，[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）支派的 [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（别咧赫雅¯°）住在“*Nətofāthī（讷托法¯锡¯）的村庄里*”（*历代志上* 9:16）。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙重新修好，大家庆祝的时候，歌手就是从各处请来的，这里也是其中之一（*尼希米记* 12:28）。
+流放归来以后，[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）支派的 [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]（别咧赫雅¯°）住在“*Nətofāthī（讷托法¯锡¯）的村庄里*”（*历代志上* 9:16）。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙重新修好，大家庆祝的时候，歌手就是从各处请来的，这里也是其中之一（*尼希米记* 12:28）。
 
 ## 另见
 
-邻近的村子：[[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）。那里的人：[[Mahray|Mahřay]]（玛贺喇伊）、[[Ḥelev|Ḥélèv]]（黑列弗）、[[Ḥelday|Ḥèlday]]（鹤勒达伊）、[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（瑟喇¯雅¯°）。住在它村庄里的人：[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（别咧赫雅¯°）。
+邻近的村子：[[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）。那里的人：[[Mahray|Mahřay]]（玛贺喇伊）、[[Ḥelev|Ḥélèv]]（黑列弗）、[[Ḥelday|Ḥèlday]]（鹤勒达伊）、[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（瑟喇¯雅¯°）。住在它村庄里的人：[[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]（别咧赫雅¯°）。
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 5199 · נְטֹפָה
 
 当地人的称呼 *Nətofāthī* 有自己的编号：5200。
+
+Nature : lieu

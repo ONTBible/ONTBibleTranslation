@@ -10,7 +10,7 @@
 
 ## Lo que el corpus hace con él
 
-Es el puerto. En esa costa recta y sin abrigo, ==Yāfō es el lugar donde el mar toca la tierra de [[Yisřāʾél]]==, y la Biblia casi solo la nombra por eso: lo que llega por mar, o lo que parte. El puerto es muy antiguo: los faraones lo tomaron y tuvieron allí una fortaleza, siglos antes de los primeros reyes de [[Yisraʾel|Yisřāʾél]].
+Es el puerto. En esa costa recta y sin abrigo, ==Yāfō es el lugar donde el mar toca la tierra de [[YisřāʾÉl]]==, y la Biblia casi solo la nombra por eso: lo que llega por mar, o lo que parte. El puerto es muy antiguo: los faraones lo tomaron y tuvieron allí una fortaleza, siglos antes de los primeros reyes de [[Yisraʾel|YisřāʾÉl]].
 
 Un solo versículo la cita por otra cosa: el reparto del país, donde la parte de [[Dān]] llega hasta enfrente de Yāfō (*Josué* 19:46).
 
@@ -22,7 +22,7 @@ En la *Bəřīth Ḥădāshāh* muere allí una discípula, *Tabita* — *Dorkas
 
 [[Kefaʾ|Kéfāʾ]] se queda en Yāfō, en casa de un curtidor llamado [[Shimʿon-le-tanneur|Shimʿōn]], que vive a la orilla del mar. En la azotea, al mediodía, tiene hambre. Ve bajar de los **shāmayim** una gran tela, llena de todos los animales, los que son **tāhōř** y los que no lo son. Una voz: «*Lo que **ʾĔlohīm** ha hecho **tāhōř**, tú no lo llames manchado*». En ese mismo momento, unos hombres enviados por un centurión romano llaman a la puerta, y al día siguiente [[Kefaʾ|Kéfāʾ]] parte a casa de un **gōy** (*Hechos de los Apóstoles* 10:5-23).
 
-Así, el corpus pone ==a dos enviados en el mismo puerto==. Uno baja allí para huir de una ciudad de los **gōyim**; el otro recibe allí la orden de entrar en casa de uno de ellos. Y la *bəsōřāh* de [[Mattityahu|Mattithyāhū]] llama a [[Kefaʾ|Kéfāʾ]] «*hijo de [[Yonah|Yōnāh]]*» (*Mateo* 16:17); en *Juan* 1:42, las ediciones se dividen entre «hijo de [[Yonah|Yōnāh]]» e «hijo de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]». El texto no señala la coincidencia; la deja ahí.
+Así, el corpus pone ==a dos enviados en el mismo puerto==. Uno baja allí para huir de una ciudad de los **gōyim**; el otro recibe allí la orden de entrar en casa de uno de ellos. Y la *bəsōřāh* de [[Mattityahu|MattithYāhū]] llama a [[Kefaʾ|Kéfāʾ]] «*hijo de [[Yonah|Yōnāh]]*» (*Mateo* 16:17); en *Juan* 1:42, las ediciones se dividen entre «hijo de [[Yonah|Yōnāh]]» e «hijo de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]». El texto no señala la coincidencia; la deja ahí.
 
 ## En griego
 
@@ -51,3 +51,5 @@ Yafoʾ
 
 3305 · יָפוֹ
 G2445 · Ἰόππη
+
+Nature : lieu

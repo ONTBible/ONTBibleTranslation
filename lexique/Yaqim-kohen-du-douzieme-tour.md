@@ -32,3 +32,5 @@ Une autre personne le porte.
 — · יָקִים
 
 Plusieurs personnes portent ce nom ; le numéro 3356 est le leur à toutes.
+
+Nature : personne

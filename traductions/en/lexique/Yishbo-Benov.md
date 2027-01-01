@@ -16,7 +16,7 @@
 
 The war has started again against the [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] fights and grows exhausted. Yishbō, a descendant of [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], wants to strike him down. The point of his spear weighs three hundred weights of bronze, and he carries a new weapon (*2 Samuel* 21:16).
 
-[[ʾAvishay|ʾĂvīshay]] comes to the king's rescue and kills the man. The soldiers then make [[Dawid|Dāwid]] swear not to come into battle again: “*You shall not put out the lamp of [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 21:17).
+[[ʾAvishay|ʾĂvīshay]] comes to the king's rescue and kills the man. The soldiers then make [[Dawid|Dāwid]] swear not to come into battle again: “*You shall not put out the lamp of [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 21:17).
 
 ## See also
 
@@ -33,3 +33,5 @@ Brothers: [[Golyat|Golyath]], [[Saf]] and [[Laḥmi|Laḥmī]].
 ## Source
 
 3430 · יִשְׁבּוֹ בְּנֹב
+
+Nature : personne

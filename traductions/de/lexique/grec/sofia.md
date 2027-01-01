@@ -12,7 +12,7 @@ Ein Zimmermann, der sein Handwerk ganz beherrscht, hat (*sofia* / σοφία). D
 
 ### Die **ḥokhmāh**
 
-Das Hebräische hält beides zusammen. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet *sofia* sehr regelmäßig: An 116 von 132 verglichenen Stellen hat das Hebräische (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). Mit **ḥokhmāh** ist [[Betsalʾel|Bətsalʾél]] erfüllt, um Gold, Silber und Bronze zu bearbeiten (*Exodus* 31:3).
+Das Hebräische hält beides zusammen. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet *sofia* sehr regelmäßig: An 116 von 132 verglichenen Stellen hat das Hebräische (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). Mit **ḥokhmāh** ist [[Betsalʾel|BətsalʾÉl]] erfüllt, um Gold, Silber und Bronze zu bearbeiten (*Exodus* 31:3).
 
 Eine Szene bei *Markus* rückt die *sofia* und das Handwerk noch einmal zusammen. In der Synagoge hört man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu und staunt: „*Was ist das für eine* sofia, *die ihm gegeben ist?*“ (*Markus* 6:2). Die nächste Frage lautet: Ist das nicht der Handwerker, der Sohn von [[Miryam-mère-de-Yeshuaʿ|Miřyām]]?
 

@@ -33,3 +33,5 @@ Ceux qui s'y battent : [[Sibbekhay|Sibbəkhay]], [[ʾElḥanan-fils-de-Yaʿare-�
 ## Source
 
 1359 · גּוֹב
+
+Nature : lieu

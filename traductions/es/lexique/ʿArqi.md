@@ -40,3 +40,5 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥam|Ḥām]], su abuelo; sus herm
 6208 · עַרְקִי
 
 Este nombre se lee en *Génesis* 10:17.
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Yōʾél of the family of Nəvō
+# YōʾÉl of the family of Nəvō
 
 ## Pronunciation
 
@@ -8,29 +8,29 @@
 
 ## The **Shém**
 
-(*Yōʾél* / יוֹאֵל) means “**YHWH** is God”.
+(*YōʾÉl* / יוֹאֵל) means “**YHWH** is God”.
 
 ## Like the nāvīʾ
 
-Fourteen men are called Yōʾél in the Bible. The best known is [[Yoʾel|Yōʾél]] the **nāvīʾ**, a man who carries the word of **YHWH**; a book has kept what he said. This one comes from [[Nevo|Nəvō]], a small group of 52 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:29). He is the last but one in the whole list of men married to foreign women (*Ezra* 10:43). Only [[Benayah-de-la-famille-de-Nevo|Bənāyāh]] comes after him.
+Fourteen men are called YōʾÉl in the Bible. The best known is [[Yoʾel|YōʾÉl]] the **nāvīʾ**, a man who carries the word of **YHWH**; a book has kept what he said. This one comes from [[Nevo|Nəvō]], a small group of 52 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:29). He is the last but one in the whole list of men married to foreign women (*Ezra* 10:43). Only [[Benayah-de-la-famille-de-Nevo|BənāYāh]] comes after him.
 
 ## The same name
 
 Thirteen other people bear it.
 
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, leader in the tribe of Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, leader in the tribe of Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, leader of the sons of Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, son of Pədāyāhū]]
-- [[Yoʾel|Yōʾél, son of Pəthūʾél]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, son of Shəmūʾél]]
-- [[Yoʾel-fils-de-Yizraḥyah|Yōʾél, son of Yizřaḥyāh]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, son of Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, son of ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, brother of Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, keeper of the treasuries with Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, father of Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, father of Shəmaʿyāh]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, leader in the tribe of Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, leader in the tribe of Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, leader of the sons of Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, son of PədāYāhū]]
+- [[Yoʾel|YōʾÉl, son of PəthūʾÉl]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, son of ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl, son of YizřaḥYāh]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, son of Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, son of ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, brother of Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, keeper of the treasuries with Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, father of Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, father of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Thirteen other people bear it.
 — · יוֹאֵל
 
 Several people bear this name; the number 3100 belongs to all of them.
+
+Nature : personne

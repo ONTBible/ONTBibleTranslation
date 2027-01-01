@@ -37,12 +37,12 @@
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān（ヨーʿハーナーン）、kohén gādōl（コヘーン・ガードーㇽ゚）の一族の人]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān（ヨーʿハーナーン）、Qāřéaḥ（ʿカーレーァʿㇵ）の息子]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（ヨーʿハーナーン）、Rēsa（レーサ′）の息子]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān（ヨーʿハーナーン）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（ヨーʿハーナーン）、ha-Qātān（ハ＝ʿカーターン）の息子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（ヨーʿハーナーン）、Gād（ガーㇳ゙）の長たちの八番目]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（ヨーʿハーナーン）、Kéfāʾ（ケーファーʾ）の父]]
 
@@ -58,3 +58,5 @@
 — · יוֹחָנָן
 
 この名を持つ人は何人もいます。3110番は、その全員に共通の番号です。
+
+Nature : personne

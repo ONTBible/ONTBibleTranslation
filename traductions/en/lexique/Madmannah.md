@@ -32,3 +32,5 @@ House: [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], the father.
 — · מַדְמַנָּה
 
 The number 4089 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : lieu

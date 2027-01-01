@@ -12,21 +12,21 @@
 
 ## Der Einzige, den man leben lässt
 
-[[ʿAmaleq|ʿĂmāléq]] ist ein Volk der Wüste. Es hatte [[Yisraʾel|Yisřāʾél]] beim Auszug aus [[Mitsrayim|Mitsřayim]] angegriffen. **YHWH** befiehlt [[Shaʾul-fils-de-Qish|Shāʾūl]], es ganz zu vernichten, Menschen und Tiere, und nichts zu behalten.
+[[ʿAmaleq|ʿĂmāléq]] ist ein Volk der Wüste. Es hatte [[Yisraʾel|YisřāʾÉl]] beim Auszug aus [[Mitsrayim|Mitsřayim]] angegriffen. **YHWH** befiehlt [[Shaʾul-fils-de-Qish|Shāʾūl]], es ganz zu vernichten, Menschen und Tiere, und nichts zu behalten.
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] gewinnt die Schlacht. Er fängt ʾĂgāg, den **mèlèkh** von [[ʿAmaleq|ʿĂmāléq]], und lässt ihn am Leben. Mit seinen Männern verschont er auch das Beste vom Vieh. Nur was nichts wert ist, wird vernichtet (*1. Samuel* 15:9).
 
 ## Das Blöken
 
-[[Shemuʾel|Shəmūʾél]], der **nāvīʾ**, kommt nach [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] versichert, dass er gehorcht hat. [[Shemuʾel|Shəmūʾél]] fragt ihn, woher das Geschrei der Schafe kommt, das er hört.
+[[Shemuʾel|ShəmūʾÉl]], der **nāvīʾ**, kommt nach [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] versichert, dass er gehorcht hat. [[Shemuʾel|ShəmūʾÉl]] fragt ihn, woher das Geschrei der Schafe kommt, das er hört.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] verteidigt sich. Die Tiere sind da, um **YHWH** dargebracht zu werden, sagt er, und er hat ja „*ʾĂgāg, **mèlèkh** von [[ʿAmaleq|ʿĂmāléq]]*“ mitgebracht (*1. Samuel* 15:20). Er führt den Gefangenen also als Beweis vor. Für [[Shemuʾel|Shəmūʾél]] ist es der Beweis des Gegenteils. ==Wegen dieses Tages verliert [[Shaʾul-fils-de-Qish|Shāʾūl]] das Königtum.==
+[[Shaʾul-fils-de-Qish|Shāʾūl]] verteidigt sich. Die Tiere sind da, um **YHWH** dargebracht zu werden, sagt er, und er hat ja „*ʾĂgāg, **mèlèkh** von [[ʿAmaleq|ʿĂmāléq]]*“ mitgebracht (*1. Samuel* 15:20). Er führt den Gefangenen also als Beweis vor. Für [[Shemuʾel|ShəmūʾÉl]] ist es der Beweis des Gegenteils. ==Wegen dieses Tages verliert [[Shaʾul-fils-de-Qish|Shāʾūl]] das Königtum.==
 
-## Vor Shəmūʾél
+## Vor ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] lässt ʾĂgāg herbeibringen. Das Wort, das seinen Gang beschreibt, ist selten: Man versteht „mit froher Miene“ oder aber „in Ketten“. ʾĂgāg sagt: „*Wirklich, die Bitterkeit des Todes ist gewichen*“ (*1. Samuel* 15:32). Glaubt er sich gerettet, oder ist er bereit zu sterben? Der Text entscheidet es nicht.
+[[Shemuʾel|ShəmūʾÉl]] lässt ʾĂgāg herbeibringen. Das Wort, das seinen Gang beschreibt, ist selten: Man versteht „mit froher Miene“ oder aber „in Ketten“. ʾĂgāg sagt: „*Wirklich, die Bitterkeit des Todes ist gewichen*“ (*1. Samuel* 15:32). Glaubt er sich gerettet, oder ist er bereit zu sterben? Der Text entscheidet es nicht.
 
-[[Shemuʾel|Shəmūʾél]] antwortet ihm: „*Wie dein Schwert Frauen ihrer Kinder beraubt hat, so wird deine Mutter unter den Frauen ihres Kindes beraubt sein*“ (*1. Samuel* 15:33). Und er haut ihn in Stücke vor **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] antwortet ihm: „*Wie dein Schwert Frauen ihrer Kinder beraubt hat, so wird deine Mutter unter den Frauen ihres Kindes beraubt sein*“ (*1. Samuel* 15:33). Und er haut ihn in Stücke vor **YHWH**.
 
 ## Der Beiname von Hāmān
 
@@ -51,3 +51,5 @@ Eine weitere Person trägt ihn.
 — · אֲגָג
 
 Mehrere Personen tragen diesen Namen; die Nummer 90 gehört ihnen allen.
+
+Nature : personne

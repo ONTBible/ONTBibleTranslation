@@ -18,7 +18,7 @@ In [[Pergamos]] dagegen folgen einige ihrer Lehre (2:15). Er verlangt von der Ve
 
 ## Neben [[Bilʿam|Bilʿām]]
 
-Bei [[Pergamos]] steht ihr Name kurz nach dem von [[Bilʿam|Bilʿām]]. Der hatte [[Balaq|Bālāq]] gelehrt, die Söhne von [[Yisraʾel|Yisřāʾél]] zu Fall zu bringen: Fleisch zu essen, das den Götzen geopfert war, und sich auf sexuelles Fehlverhalten einzulassen (2:14). Dann kommt der Satz: „*Ebenso hast auch du Leute, die an der Lehre der Nikolaitai festhalten*“ (2:15).
+Bei [[Pergamos]] steht ihr Name kurz nach dem von [[Bilʿam|Bilʿām]]. Der hatte [[Balaq|Bālāq]] gelehrt, die Söhne von [[Yisraʾel|YisřāʾÉl]] zu Fall zu bringen: Fleisch zu essen, das den Götzen geopfert war, und sich auf sexuelles Fehlverhalten einzulassen (2:14). Dann kommt der Satz: „*Ebenso hast auch du Leute, die an der Lehre der Nikolaitai festhalten*“ (2:15).
 
 Ist es dieselbe Lehre unter zwei Namen, oder sind es zwei Gruppen, die einander ähneln? Man liest den Satz auf beide Arten. In [[Thuateira]] lehrt eine Frau genau diese beiden Dinge (2:20). Aber die Nikolaitai werden dort nicht genannt.
 
@@ -41,3 +41,5 @@ Die beiden Städte, bei denen sie genannt werden: [[Efesos]] und [[Pergamos]]. D
 ## Source
 
 G3531 · Νικολαΐτης
+
+Nature : peuple

@@ -45,3 +45,5 @@ El hombre que da un salto: [[L-infirme-de-Lustra|el lisiado de Lustra]]. El que 
 G3082 · Λύστρα
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

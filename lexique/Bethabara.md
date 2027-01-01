@@ -33,3 +33,5 @@ Au IVᵉ siècle, Eusèbe écrit que l'on montre l'endroit, et que des frères v
 ## Source
 
 G963 · Βηθανία
+
+Nature : lieu

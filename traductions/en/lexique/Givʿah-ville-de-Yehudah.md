@@ -17,7 +17,7 @@
 
 The book of *Joshua* places Givʿāh among ten towns in the hill country of [[Yehudah|Yəhūdāh]], with [[Maʿon-fils-de-Shammay|Māʿōn]], [[Karmel|Kařmèl]], [[Zif|Zīf]] and [[Timnah|Timnāh]] (*Joshua* 15:55-57). It tells no story about it.
 
-[[Shewaʾ|Shəwāʾ]] is said to be “*father of* [[Givʿaʾ|Givʿāʾ]]” (*1 Chronicles* 2:49): it may be this town, with a different letter at the end. The **malkāh** who is the mother of the **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] is a daughter of [[ʾUriʾel-de-Givʿah|ʾŪřīʾél of Givʿāh]] (*2 Chronicles* 13:2). We do not know which Givʿāh is meant.
+[[Shewaʾ|Shəwāʾ]] is said to be “*father of* [[Givʿaʾ|Givʿāʾ]]” (*1 Chronicles* 2:49): it may be this town, with a different letter at the end. The **malkāh** who is the mother of the **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] is a daughter of [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl of Givʿāh]] (*2 Chronicles* 13:2). We do not know which Givʿāh is meant.
 
 The site is not known.
 
@@ -36,3 +36,5 @@ The other town of the same name, far more famous: [[Givʿah-de-Binyamin|Givʿāh
 — · גִּבְעָה
 
 The number 1390 is also used for [[Givʿah-de-Binyamin|Givʿāh]], the town in [[Binyamin|Binyāmin]].
+
+Nature : lieu

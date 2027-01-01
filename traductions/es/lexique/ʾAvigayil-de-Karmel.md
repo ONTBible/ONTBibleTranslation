@@ -23,7 +23,7 @@ Ella no pierde tiempo. Hace cargar sobre asnos doscientos panes, dos odres de vi
 
 [[Dawid|Dāwid]] baja con cuatrocientos hombres armados. Ha jurado matar a todos los hombres de la casa antes de la mañana. ʾĂvīgayil se cruza con él en el camino. Baja deprisa de su asno y se echa a tierra ante él.
 
-Toma la falta sobre sí y pide que no se haga caso de [[Naval|Nāvāl]]. Luego habla del porvenir. **YHWH** hará de [[Dawid|Dāwid]] un jefe sobre [[Yisraʾel|Yisřāʾél]]. Aquel día estará contento de no haber derramado sangre por nada. De su vida, dice: «*La **nèfèsh** de mi señor estará guardada en la bolsa de los vivos*» (*1 Samuel* 25:29).
+Toma la falta sobre sí y pide que no se haga caso de [[Naval|Nāvāl]]. Luego habla del porvenir. **YHWH** hará de [[Dawid|Dāwid]] un jefe sobre [[Yisraʾel|YisřāʾÉl]]. Aquel día estará contento de no haber derramado sangre por nada. De su vida, dice: «*La **nèfèsh** de mi señor estará guardada en la bolsa de los vivos*» (*1 Samuel* 25:29).
 
 ==[[Dawid|Dāwid]] renuncia a matar.== Le agradece que lo haya detenido y acepta sus regalos.
 
@@ -37,7 +37,7 @@ En su casa, [[Naval|Nāvāl]] está de banquete y ebrio. Ella espera a la mañan
 
 Comparte su vida de fugitivo en [[Gat|Gath]], entre los [[Pelishtim|Pəlishtīm]], con [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], su otra **ʾishshāh**. En [[Tsiqlag|Tsīqəlag]], unos saqueadores de [[ʿAmaleq|ʿĂmāléq]] se llevan a las dos mujeres. [[Dawid|Dāwid]] los persigue y las libera (*1 Samuel* 30:5-18).
 
-Sube después con él a [[Ḥevron|Ḥèvřōn]], donde él llega a ser **mèlèkh**, rey. Allí da a luz a un hijo, el segundo de [[Dawid|Dāwid]]. Se llama [[Kilʾav|Kilʾāv]] en *2 Samuel* 3:3, y Dāniyyéʾl en *1 Crónicas* 3:1.
+Sube después con él a [[Ḥevron|Ḥèvřōn]], donde él llega a ser **mèlèkh**, rey. Allí da a luz a un hijo, el segundo de [[Dawid|Dāwid]]. Se llama [[Kilʾav|Kilʾāv]] en *2 Samuel* 3:3, y DāniyyÉʾl en *1 Crónicas* 3:1.
 
 ## Ver también
 
@@ -62,3 +62,5 @@ Otra persona lo lleva.
 — · אֲבִיגַיִל
 
 Varias personas llevan este nombre; el número 26 es el de todas ellas.
+
+Nature : personne

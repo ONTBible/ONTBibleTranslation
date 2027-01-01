@@ -49,3 +49,5 @@
 ## Source
 
 3837 a · לָבָן
+
+Nature : personne

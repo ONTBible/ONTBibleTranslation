@@ -25,7 +25,7 @@ Ils se mettent à crier : « *Grande est l'Artemis des [[Efesos|Efesioi]] !* �
 
 ## L'homme qui calme la foule
 
-Le secrétaire de la ville prend la parole. Tout le monde sait, dit-il, qu'[[Efesos]] garde le temple de la grande Artemis « *et ce qui est tombé du ciel* » (*Actes* 19:35). C'était sans doute son image, qu'on croyait venue d'en haut.
+[[Le-secretaire-d-Efesos|Le secrétaire de la ville]] prend la parole. Tout le monde sait, dit-il, qu'[[Efesos]] garde le temple de la grande Artemis « *et ce qui est tombé du ciel* » (*Actes* 19:35). C'était sans doute son image, qu'on croyait venue d'en haut.
 
 Puis il défend les compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]] : ils n'ont ni pillé un temple, « *ni insulté notre déesse* » (*Actes* 19:37). Et il renvoie la foule chez elle.
 
@@ -47,3 +47,5 @@ Sa ville : [[Efesos]]. Celui qui vit d'elle : [[Demetrios-l-orfevre-d-Efesos|Dē
 G735 · Ἄρτεμις
 
 Ce nom ne nous vient que du grec.
+
+Nature : dieu

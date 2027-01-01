@@ -29,3 +29,5 @@
 ## Source
 
 4352 · מָכִי
+
+Nature : personne

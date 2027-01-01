@@ -1,4 +1,4 @@
-# Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子
+# ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子
 
 ## 発音
 
@@ -10,27 +10,27 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāh* / זְבַדְיָה)（ゼ˘ヴァㇳ゙ヤー）は「Yāhは贈り物をした」という意味です。Yāhは**YHWH**の短い形です。
+(*ZəvadYāh* / זְבַדְיָה)（ゼ˘ヴァㇳ゙ヤー）は「Yāhは贈り物をした」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 道を行く八十人の男
 
-[[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）の息子Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）は、[[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]（シェ˘ファㇳヤー）の一族の男八十人を、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ率いて行きます（*エズラ記* 8:8）。一覧が数えるのは男だけです。けれども子どもたちも、家族の持ち物すべてとともに旅をします（*エズラ記* 8:21）。
+[[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）の息子Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）は、[[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]]（シェ˘ファㇳヤー）の一族の男八十人を、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ率いて行きます（*エズラ記* 8:8）。一覧が数えるのは男だけです。けれども子どもたちも、家族の持ち物すべてとともに旅をします（*エズラ記* 8:21）。
 
 発つ前に、一行は川のほとりに三日間宿営しました。それから、安全な道を願って断食をしました。
 
 ## あわせて読む
 
-家：父[[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）。
+家：父[[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Bəřiʿāh（ベ˘リʿアー）の息子]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʿĂsāhʾél（ʿア˘サーㇵエーㇽ゚）の息子]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʿĂsāhʾÉl（ʿア˘サーㇵエーㇽ゚）の息子]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）、ʾImméř（イㇺメーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · זְבַדְיָה
 
 この名を持つ人は何人もいます。2069番は、その全員に共通の番号です。
+
+Nature : personne

@@ -37,3 +37,5 @@ Die Völker, die mit ihnen genannt werden: [[Madai|Māday]] und [[ʿElam|ʿÉlā
 ## Source
 
 G3934 · Πάρθος
+
+Nature : peuple

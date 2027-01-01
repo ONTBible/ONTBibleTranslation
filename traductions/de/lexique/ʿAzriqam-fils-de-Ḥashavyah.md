@@ -1,4 +1,4 @@
-# ʿAzřīqām, Sohn von Ḥăshavyāh
+# ʿAzřīqām, Sohn von ḤăshavYāh
 
 ## Aussprache
 
@@ -15,11 +15,11 @@
 
 ## Großvater des ersten Mannes aus Léwī auf der Liste
 
-Zwei Listen sagen, wer nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] wohnt. Nach den **kohănīm** kommen die [[Lewi|Ləwiyyim]], die ihnen im Heiligtum helfen. Der erste ist [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], und ʿAzřīqām ist sein Großvater (*1. Chronik* 9:14 und *Nehemia* 11:15). Diesmal stimmen die beiden Listen überein: [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]], ʿAzřīqām, [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]], in derselben Reihenfolge. Die Familie stammt von [[Merari|Məřāřī]] ab, einem Sohn von [[Lewi-fils-de-Yaʿaqov|Léwī]].
+Zwei Listen sagen, wer nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] wohnt. Nach den **kohănīm** kommen die [[Lewi|Ləwiyyim]], die ihnen im Heiligtum helfen. Der erste ist [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], und ʿAzřīqām ist sein Großvater (*1. Chronik* 9:14 und *Nehemia* 11:15). Diesmal stimmen die beiden Listen überein: [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]], ʿAzřīqām, [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]], in derselben Reihenfolge. Die Familie stammt von [[Merari|Məřāřī]] ab, einem Sohn von [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Siehe auch
 
-Das Haus: [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]], der Vater.
+Das Haus: [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]], der Vater.
 
 Der Sohn: [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]].
 
@@ -29,7 +29,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām, Vorsteher des Hauses von ʾĀḥāz]]
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām, Sohn von ʾĀtsél]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, Sohn von Nəʿařyāh]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, Sohn von NəʿařYāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · עַזְרִיקָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 5840 gehört ihnen allen.
+
+Nature : personne

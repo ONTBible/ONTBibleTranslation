@@ -15,7 +15,7 @@
 
 Balʾădān solo es nombrado para presentar a su hijo, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], **mèlèkh** de [[Bavel|Bāvèl]]. El nombre del padre se encuentra entero en el del hijo.
 
-Ese hijo se entera de que [[Ḥizqiyyahu|Ḥizqiyyāhū]] ha estado enfermo. Le envía «*cartas y un presente*» (*2 Reyes* 20:12). [[Ḥizqiyyahu|Ḥizqiyyāhū]], contento, muestra todos sus tesoros a los visitantes. ¿Fue Balʾădān también **mèlèkh**? El texto no lo dice.
+Ese hijo se entera de que [[Ḥizqiyyahu|ḤizqiYYāhū]] ha estado enfermo. Le envía «*cartas y un presente*» (*2 Reyes* 20:12). [[Ḥizqiyyahu|ḤizqiYYāhū]], contento, muestra todos sus tesoros a los visitantes. ¿Fue Balʾădān también **mèlèkh**? El texto no lo dice.
 
 ## Ver también
 
@@ -29,3 +29,5 @@ Su hijo: [[Merodakh-Balʾadan|Məřodakh Balʾădān]].
 ## Source
 
 1081 · בַּלְאֲדָן
+
+Nature : personne

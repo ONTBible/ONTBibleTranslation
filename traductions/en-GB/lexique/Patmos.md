@@ -41,3 +41,5 @@ The one who writes: [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Four of the seven
 G3963 · Πάτμος
 
 This name comes to us only from the Greek.
+
+Nature : lieu

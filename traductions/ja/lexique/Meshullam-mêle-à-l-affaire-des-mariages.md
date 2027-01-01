@@ -16,7 +16,7 @@
 
 ## 支える人
 
-よその国の女性たちとの結婚が問題になったとき、[[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（ヨーナーサ゚ーン）と[[Yaḥzeyah|Yaḥzəyāh]]（ヤʿㇵゼ˘ヤー）が自分の立場を示します。Məshullām（メ˘シュッラ゚ーㇺ）と[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]（シャッベ˘サ゚ィ）は、「*彼らを助けた*」とあります（*エズラ記* 10:15）。決定をこばむのを助けたのでしょうか、それとも実行するのを助けたのでしょうか。それは文の初めの読み方しだいですが、そこがはっきりしません。
+よその国の女性たちとの結婚が問題になったとき、[[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（ヨーナーサ゚ーン）と[[Yaḥzeyah|YaḥzəYāh]]（ヤʿㇵゼ˘ヤー）が自分の立場を示します。Məshullām（メ˘シュッラ゚ーㇺ）と[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]（シャッベ˘サ゚ィ）は、「*彼らを助けた*」とあります（*エズラ記* 10:15）。決定をこばむのを助けたのでしょうか、それとも実行するのを助けたのでしょうか。それは文の初めの読み方しだいですが、そこがはっきりしません。
 
 その後、よその国の女性と結婚した男の一覧に、[[Meshullam-de-la-famille-de-Bani|Məshullām]]（メ˘シュッラ゚ーㇺ）という名があります（*エズラ記* 10:29）。それが彼だと示すものは何もありません。
 
@@ -27,16 +27,16 @@
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の一族の人]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām（メ˘シュッラ゚ーㇺ）、Bānī（バーニー）の一族の人]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām（メ˘シュッラ゚ーㇺ）、Ginnəthōn（ギンネ˘ソ゚ーン）の一族の人]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（メ˘シュッラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām（メ˘シュッラ゚ーㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām（メ˘シュッラ゚ーㇺ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām（メ˘シュッラ゚ーㇺ）、ʾIddō（イッドー）のもとへ遣わされた人]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām（メ˘シュッラ゚ーㇺ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām（メ˘シュッラ゚ーㇺ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bèřèkhyāh（ベレッㇸヤー）の息子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bəsōdəyāh（ベ˘ソーデ˘ヤー）の息子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、Hōdawyāh（ホーダゥヤー）の息子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、BèřèkhYāh（ベレッㇸヤー）の息子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、BəsōdəYāh（ベ˘ソーデ˘ヤー）の息子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、HōdawYāh（ホーダゥヤー）の息子]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām（メ˘シュッラ゚ーㇺ）、Məshillémīth（メ˘シッレ゚ーミーㇲ゚）の息子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、ShəfatYāh（シェ˘ファㇳヤー）の息子]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām（メ˘シュッラ゚ーㇺ）、Yōʿéd（ヨーʿエーㇳ゙）の息子]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām（メ˘シュッラ゚ーㇺ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām（メ˘シュッラ゚ーㇺ）、Shāfān（シャーファーン）の祖父]]
@@ -56,3 +56,5 @@
 — · מְשֻׁלָּם
 
 この名を持つ人は何人もいます。4918番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Řəfāyāh, son of Tōlāʿ
+# ŘəfāYāh, son of Tōlāʿ
 
 ## Pronunciation
 
@@ -10,25 +10,25 @@
 
 ## The **Shém**
 
-(*Řəfāyāh* / רְפָיָה). The name means “Yāh has healed”, from the verb *řāfāʾ*, to heal. Yāh is a short form of **YHWH**.
+(*ŘəfāYāh* / רְפָיָה). The name means “Yāh has healed”, from the verb *řāfāʾ*, to heal. Yāh is a short form of **YHWH**.
 
 ## The second of the six brothers
 
-Řəfāyāh is named second among the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], just after [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Chronicles* 7:2). The list then gives the children and grandchildren of [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. Of those of Řəfāyāh, it says nothing. He is the head of his house, in the tribe of [[Yissakhar|Yissākhāř]].
+ŘəfāYāh is named second among the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], just after [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Chronicles* 7:2). The list then gives the children and grandchildren of [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. Of those of ŘəfāYāh, it says nothing. He is the head of his house, in the tribe of [[Yissakhar|Yissākhāř]].
 
 ## See also
 
 House: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], the father.
 
-Brothers: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]], [[Yivsam|Yivsām]] and [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Brothers: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]], [[Yivsam|Yivsām]] and [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendant of Zəřubbāvèl]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, son of Yishʿī]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, son of Ḥūř]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendant of Zəřubbāvèl]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, son of Yishʿī]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, son of Ḥūř]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · רְפָיָה
 
 Several people bear this name; the number 7509 belongs to all of them.
+
+Nature : personne

@@ -46,3 +46,5 @@ One other person bears it.
 — · יָשׁוּב
 
 Several people bear this name; the number 3437 belongs to all of them.
+
+Nature : personne

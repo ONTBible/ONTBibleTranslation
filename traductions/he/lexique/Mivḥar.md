@@ -30,3 +30,5 @@
 ## Source
 
 4006 · מִבְחָר
+
+Nature : personne

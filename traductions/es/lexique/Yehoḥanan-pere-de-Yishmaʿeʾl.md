@@ -1,4 +1,4 @@
-# Yəhōḥānān, padre de Yishmāʿéʾl
+# Yəhōḥānān, padre de YishmāʿÉʾl
 
 ## Pronunciación
 
@@ -15,26 +15,26 @@
 
 ## Un nombre en la lista de los oficiales
 
-Yəhōḥānān es el padre de [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], uno de los cinco jefes de cien hombres que ayudan al **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] a devolver el reino al joven [[Yoʾash|Yōʾāsh]] (*2 Crónicas* 23:1).
+Yəhōḥānān es el padre de [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]], uno de los cinco jefes de cien hombres que ayudan al **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] a devolver el reino al joven [[Yoʾash|Yōʾāsh]] (*2 Crónicas* 23:1).
 
 Un [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] mandaba ya una gran tropa bajo el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], una generación antes más o menos (*2 Crónicas* 17:15). Un hijo de oficial convertido en oficial, sería posible. El texto no dice si se trata del mismo hombre.
 
 ## Ver también
 
-Su hijo: [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]].
+Su hijo: [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]].
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, presente en la fiesta de la muralla]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras ocho personas lo llevan.
 — · יְהוֹחָנָן
 
 Varias personas llevan este nombre; el número 3076 es el de todas ellas.
+
+Nature : personne

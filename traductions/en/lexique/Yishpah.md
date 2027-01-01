@@ -13,13 +13,13 @@
 
 ## The eighth son
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader of the tribe of [[Binyamin|Binyāmin]], has nine sons. Yishpāh is the next to last, between [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]] (*1 Chronicles* 8:16). His name resembles that of one of his nephews, [[Yishpan|Yishpān]], the first son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). Only one letter separates them, at the end.
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader of the tribe of [[Binyamin|Binyāmin]], has nine sons. Yishpāh is the next to last, between [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]] (*1 Chronicles* 8:16). His name resembles that of one of his nephews, [[Yishpan|Yishpān]], the first son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). Only one letter separates them, at the end.
 
 ## See also
 
 House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
 
-Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shash
 ## Source
 
 3472 · יִשְׁפָּה
+
+Nature : personne

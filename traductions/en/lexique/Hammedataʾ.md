@@ -22,7 +22,7 @@ These are grave moments. [[Haman|Hāmān]] receives the king's ring, which allow
 
 ## The word ʾĂgāgī
 
-[[Haman|Hāmān]] is called “*son of Hammədāthāʾ, the ʾĂgāgī*”. This word may make us think of [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], the **mèlèkh** of [[ʿAmaleq|ʿĂmāléq]] whom [[Shaʾul-fils-de-Qish|Shāʾūl]] had defeated (*1 Samuel* 15:8). Hammədāthāʾ would then descend from an old enemy of [[Yisraʾel|Yisřāʾél]]. The book leaves the word without explanation.
+[[Haman|Hāmān]] is called “*son of Hammədāthāʾ, the ʾĂgāgī*”. This word may make us think of [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], the **mèlèkh** of [[ʿAmaleq|ʿĂmāléq]] whom [[Shaʾul-fils-de-Qish|Shāʾūl]] had defeated (*1 Samuel* 15:8). Hammədāthāʾ would then descend from an old enemy of [[Yisraʾel|YisřāʾÉl]]. The book leaves the word without explanation.
 
 ## See also
 
@@ -37,3 +37,5 @@ Son: [[Haman|Hāmān]].
 ## Source
 
 4099 · הַמְּדָתָא
+
+Nature : personne

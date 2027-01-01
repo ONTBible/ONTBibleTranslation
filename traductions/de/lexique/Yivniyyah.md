@@ -1,4 +1,4 @@
-# Yivniyyāh
+# YivniYYāh
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*Yivniyyāh* / יִבְנִיָּה). Der Name bedeutet „Yāh baut“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YivniYYāh* / יִבְנִיָּה). Der Name bedeutet „Yāh baut“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Das Ende der Kette
 
-Ein Bewohner von [[Yerushalayim|Yəřūshālayim]], [[Meshullam-fils-de-Shefatyah|Məshullām]], wird mit drei Vorfahren vorgestellt: seinem Vater [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], seinem Großvater [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]] und Yivniyyāh, seinem Urgroßvater (*1. Chronik* 9:8). Dieser hat wohl vor der Rückkehr gelebt, vielleicht in [[Bavel|Bāvèl]]. Der Text sagt es nicht genauer. Er nennt ihn, um zu zeigen, dass die Familie wirklich aus [[Binyamin|Binyāmin]] ist.
+Ein Bewohner von [[Yerushalayim|Yəřūshālayim]], [[Meshullam-fils-de-Shefatyah|Məshullām]], wird mit drei Vorfahren vorgestellt: seinem Vater [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh]], seinem Großvater [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]] und YivniYYāh, seinem Urgroßvater (*1. Chronik* 9:8). Dieser hat wohl vor der Rückkehr gelebt, vielleicht in [[Bavel|Bāvèl]]. Der Text sagt es nicht genauer. Er nennt ihn, um zu zeigen, dass die Familie wirklich aus [[Binyamin|Binyāmin]] ist.
 
 ## Siehe auch
 
-Der Sohn: [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]].
+Der Sohn: [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]].
 ## Source
 
 2998 · יִבְנִיָּה
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## 巨人を倒す甥
 
-父の[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の兄です。[[Gat|Gath]]（ガㇲ゚）で、[[L-homme-immense-de-Gat|とても背の高い男]]が[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）をののしります。手にも足にも、指が六本ずつある男です。それを打ち倒すのがYəhōnāthān（イェ˘ホーナーサ゚ーン）です（*サムエル記下* 21:21、*歴代誌上* 20:7）。
+父の[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の兄です。[[Gat|Gath]]（ガㇲ゚）で、[[L-homme-immense-de-Gat|とても背の高い男]]が[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）をののしります。手にも足にも、指が六本ずつある男です。それを打ち倒すのがYəhōnāthān（イェ˘ホーナーサ゚ーン）です（*サムエル記下* 21:21、*歴代誌上* 20:7）。
 
 この場面は、もう一つの場面を思い出させます。おじの[[Dawid|Dāwid]]（ダーウィㇳ゙）も、まだごく若いころ、同じ[[Gat|Gath]]（ガㇲ゚）の別の巨人[[Golyat|Golyāth]]（ゴㇽ゚ヤーㇲ゚）にののしられ、それに立ち向かったのです。
 
@@ -36,10 +36,10 @@
 ほかに6人がこの名を持っています。
 
 - [[Yehonatan|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shāʾūl（シャーウーㇽ゚）の息子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の一族の人]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の一族の人]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされた人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziYYāhū（ʿウッズィッヤーフー）の息子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、書記]]
 
 ## どうして分かるのか
@@ -54,3 +54,5 @@
 — · יְהוֹנָתָן
 
 この名を持つ人は何人もいます。3083番は、その全員に共通の番号です。
+
+Nature : personne

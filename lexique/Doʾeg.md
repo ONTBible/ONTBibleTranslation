@@ -35,3 +35,5 @@ Le titre du *Psaume* 52 rappelle cette dénonciation. Le chant s'adresse à un h
 — · דֹּאֵג
 
 Le numéro 1673 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

@@ -49,7 +49,7 @@
 
 ## Formes
 
-tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
+tahor · tehorah · təhōřāh · təhořāh
 
 ## Source
 

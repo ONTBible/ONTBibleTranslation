@@ -14,7 +14,7 @@
 
 ## No water
 
-[[Yisraʾel|Yisřāʾél]] has come out of [[Mitsrayim|Mitsřayim]] and is walking through the desert. They pitch their tents at Řəfīdīm, “*and no water for the people to drink*” (*Exodus* 17:1).
+[[Yisraʾel|YisřāʾÉl]] has come out of [[Mitsrayim|Mitsřayim]] and is walking through the desert. They pitch their tents at Řəfīdīm, “*and no water for the people to drink*” (*Exodus* 17:1).
 
 Thirst rises, and anger with it. “*Why did you bring us up from [[Mitsrayim|Mitsřayim]]? To make me die of thirst, me, my sons and my flocks?*” (17:3). [[Mosheh|Moshèh]] cries out to **YHWH**: a little more, and they will stone him.
 
@@ -22,7 +22,7 @@ Thirst rises, and anger with it. “*Why did you bring us up from [[Mitsrayim|Mi
 
 ## Hands too heavy
 
-Then [[ʿAmaleq|ʿĂmāléq]] attacks. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] leads the fighting. [[Mosheh|Moshèh]] goes up the hill. As long as he keeps his hand raised, [[Yisraʾel|Yisřāʾél]] is the stronger. When he lowers it, [[ʿAmaleq|ʿĂmāléq]] is.
+Then [[ʿAmaleq|ʿĂmāléq]] attacks. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] leads the fighting. [[Mosheh|Moshèh]] goes up the hill. As long as he keeps his hand raised, [[Yisraʾel|YisřāʾÉl]] is the stronger. When he lowers it, [[ʿAmaleq|ʿĂmāléq]] is.
 
 His hands grow heavy. They slide a stone under him to sit on. [[ʾAharon|ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]] hold up his hands, one on each side, and they stay steady “*until the sun went down*” (17:12). ==It took two men to hold up the arms of a third.==
 
@@ -47,3 +47,5 @@ The water: [[Mosheh|Moshèh]], [[Merivah|Məřīvāh]]. The fighting: [[Yehoshua
 ## Source
 
 7508 · רְפִידִים
+
+Nature : lieu

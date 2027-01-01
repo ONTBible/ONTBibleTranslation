@@ -1,4 +1,4 @@
-# Pənūʾél, Vater von Ḥannāh
+# PənūʾÉl, Vater von Ḥannāh
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל) — *pəné*, ==das Gesicht von==, und **ʾÉl**: ==Gesicht von ʾÉl==.
+(*PənūʾÉl* / פְּנוּאֵל) — *pəné*, ==das Gesicht von==, und **ʾÉl**: ==Gesicht von ʾÉl==.
 
-Es ist zuerst der Name eines Ortes: dort, wo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] eine ganze Nacht gerungen hat und sagt, er habe **ʾĔlohīm** gesehen, Gesicht zu Gesicht. Der Text schreibt ihn [[Peniʾel|Pənīʾél]], als der Ort seinen Namen bekommt, dann *Pənūʾél* schon im nächsten Vers (siehe [[Peniʾel|Pənīʾél]]). Danach geht der Name auf Männer über: Die *Chronik* zählt zwei, einen aus [[Yehudah|Yəhūdāh]], den anderen aus [[Binyāmin]] (*1. Chronik* 4:4; 8:25, wo die Schreibung [[Peniʾel|Pənīʾél]] und die Lesung *Pənūʾél* lautet). Der bei *Lukas* kommt nur im Griechischen der *Bəsōřōth* vor, geschrieben Φανουήλ.
+Es ist zuerst der Name eines Ortes: dort, wo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] eine ganze Nacht gerungen hat und sagt, er habe **ʾĔlohīm** gesehen, Gesicht zu Gesicht. Der Text schreibt ihn [[Peniʾel|PənīʾÉl]], als der Ort seinen Namen bekommt, dann *PənūʾÉl* schon im nächsten Vers (siehe [[Peniʾel|PənīʾÉl]]). Danach geht der Name auf Männer über: Die *Chronik* zählt zwei, einen aus [[Yehudah|Yəhūdāh]], den anderen aus [[Binyāmin]] (*1. Chronik* 4:4; 8:25, wo die Schreibung [[Peniʾel|PənīʾÉl]] und die Lesung *PənūʾÉl* lautet). Der bei *Lukas* kommt nur im Griechischen der *Bəsōřōth* vor, geschrieben Φανουήλ.
 
 ## Was das Korpus daraus macht
 
 Er wird nur einmal genannt, und ==um zu sagen, wessen Tochter seine Tochter ist==.
 
-Die Szene spielt im Tempel von [[Yerushalayim|Yəřūshālayim]]. Ein Paar kommt, um seinen Erstgeborenen darzubringen, und ein alter Mann hat das Kind gerade in die Arme genommen. Da kommt eine sehr alte Frau: „*Es gab auch eine nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], Tochter von Pənūʾél, aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*“ (*Lukas* 2:36).
+Die Szene spielt im Tempel von [[Yerushalayim|Yəřūshālayim]]. Ein Paar kommt, um seinen Erstgeborenen darzubringen, und ein alter Mann hat das Kind gerade in die Arme genommen. Da kommt eine sehr alte Frau: „*Es gab auch eine nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], Tochter von PənūʾÉl, aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*“ (*Lukas* 2:36).
 
 [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] ist eine *nəvīʾāh* — die weibliche Form von **nāvīʾ**, der Titel von [[Miryam-sœur-de-Mosheh|Miřyām]], von [[Devorah|Dəvōřāh]] und von [[Ḥuldāh]]. Sie verlässt den Tempel nicht; sie dient Tag und Nacht mit Fasten und Flehen. Sie tritt zu eben dieser Stunde hinzu, bringt Lob dar und ==spricht von dem Kind== zu allen, die auf die Befreiung von [[Yerushalayim|Yəřūshālayim]] warten (*Lukas* 2:37-38).
 
@@ -40,7 +40,7 @@ Das Griechische hängt am Ende nichts an. Das „Gesicht von **ʾÉl**“ hört 
 
 Die Tochter: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
 
-Der Ort, dessen Namen er trägt: [[Peniʾel|Pənīʾél]], die Furt, an der [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] zu [[Yisřāʾél]] wird.
+Der Ort, dessen Namen er trägt: [[Peniʾel|PənīʾÉl]], die Furt, an der [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] zu [[YisřāʾÉl]] wird.
 
 Nicht zu verwechseln: In *1. Henoch* 40:9 ist derselbe Name — Fanuel geschrieben — der eines der vier, die an den vier Seiten dessen stehen, der thront. Das ist ein **shém** der Funktion, der ein Amt nennt und keine Person, und er ist es nicht.
 
@@ -48,8 +48,8 @@ Nicht zu verwechseln: In *1. Henoch* 40:9 ist derselbe Name — Fanuel geschrieb
 
 Zwei weitere Personen tragen ihn.
 
-- [[Penuʾel-fils-de-Shashaq|Pənūʾél, Sohn von Shāshāq]]
-- [[Penuʾel-pere-de-Gedor|Pənūʾél, Vater von Gədoř]]
+- [[Penuʾel-fils-de-Shashaq|PənūʾÉl, Sohn von Shāshāq]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl, Vater von Gədoř]]
 
 ## Woher wir das wissen
 
@@ -63,4 +63,6 @@ Zwei weitere Personen tragen ihn.
 — · פְּנוּאֵל
 G5323 · Φανουήλ
 
-Dieser Mann ist uns nur aus dem Griechischen von *Lukas* 2:36 bekannt, Φανουήλ. Der hebräische Name ist der des Ortes in *Genesis* 32, wo [[Peniʾel|Pənīʾél]] erklärt wird.
+Dieser Mann ist uns nur aus dem Griechischen von *Lukas* 2:36 bekannt, Φανουήλ. Der hebräische Name ist der des Ortes in *Genesis* 32, wo [[Peniʾel|PənīʾÉl]] erklärt wird.
+
+Nature : personne

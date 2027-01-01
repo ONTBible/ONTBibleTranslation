@@ -14,7 +14,7 @@
 
 十二人里少了一个，因为 [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]（怡斯卡喱欧¯泰¯斯）人 [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]（耶胡¯达¯°）死了。[[Kefaʾ|Kéfāʾ]]（凯法¯′）提议补上一个。这个人必须从 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的 **təvīlāh**（忒维¯拉¯°），就是浸在水里，一直到最后那天，都跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。
 
-合适的有两个人：Yōséf（约¯塞夫）和 [[Mattityah-choisi-par-le-sort|Mattithyāh]]（玛特提思雅¯°；*使徒行传* 1:23）。大家祷告，然后抽签。抽中的是另一个。这样说来，Yōséf（约¯塞夫）从头到尾什么都看见了。可是在这一天以前，在这一天以后，没有一卷书说到他。
+合适的有两个人：Yōséf（约¯塞夫）和 [[Mattityah-choisi-par-le-sort|MattithYāh]]（玛特提思雅¯°；*使徒行传* 1:23）。大家祷告，然后抽签。抽中的是另一个。这样说来，Yōséf（约¯塞夫）从头到尾什么都看见了。可是在这一天以前，在这一天以后，没有一卷书说到他。
 
 ## 在希腊文里
 
@@ -31,11 +31,11 @@
 另有九个人也叫这个名字。
 
 - [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]]
-- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-famille-de-Shevanyah|ShəvanYāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
 - [[Yosef-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Yōséf（约¯塞夫）]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），MattithYāh（玛特提思雅¯°）的儿子]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf（约¯塞夫），Yaʿăqov（雅亚˘廓弗）的儿子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
 - [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
@@ -54,3 +54,5 @@ G923 · Βαρσαββᾶς
 G2459 · Ἰοῦστος
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

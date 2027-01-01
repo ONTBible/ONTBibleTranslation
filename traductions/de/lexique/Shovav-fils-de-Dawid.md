@@ -21,7 +21,7 @@ Die Bücher haben keine Erinnerung an sein Leben bewahrt.
 
 Die Eltern: [[Dawid|Dāwid]], der Vater, und [[Bat-Shevaʿ|Bath-Shèvaʿ]], die Mutter.
 
-Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
+Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · שׁוֹבָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7727 gehört ihnen allen.
+
+Nature : personne

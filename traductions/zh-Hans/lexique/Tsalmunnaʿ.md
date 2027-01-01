@@ -38,3 +38,5 @@ Tsalmunnāʿ（察勒穆恩纳¯鄂）和 [[Zevaḥ|Zèvaḥ]]（择瓦合）是
 ## Source
 
 6759 · צַלְמֻנָּע
+
+Nature : personne

@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · עֵזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5829 gehört ihnen allen.
+
+Nature : personne

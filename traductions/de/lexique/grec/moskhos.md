@@ -17,7 +17,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat das Wo
 
 Der *pař* ist das Tier, das [[ʾAharon|ʾAhăřon]] mitbringt, um den **qodèsh** zu betreten (*Levitikus* 16:3). Daran denkt der Brief an die Hebräer: Der Gesalbte ist hineingegangen „*nicht durch das Blut von Böcken und* moskhōn, *sondern durch sein eigenes Blut*“ (*Hebräer* 9:12).
 
-Beim Thron ist das zweite Lebewesen „*einem* moskhō *ähnlich*“ (*Offenbarung* 4:7). Bei [[Yeḥezqeʾl|Yəḥèzqéʾl]] ist eines der vier Gesichter das eines *shōř* (*Ezechiel* 1:10).
+Beim Thron ist das zweite Lebewesen „*einem* moskhō *ähnlich*“ (*Offenbarung* 4:7). Bei [[Yeḥezqeʾl|YəḥèzqÉʾl]] ist eines der vier Gesichter das eines *shōř* (*Ezechiel* 1:10).
 
 ## Woher wir das wissen
 

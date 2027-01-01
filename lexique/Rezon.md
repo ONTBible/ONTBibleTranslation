@@ -16,7 +16,7 @@
 
 Řəzōn, fils d'[[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], sert d'abord [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de [[Tsovah|Tsōvāh]]. Il le quitte en fuyant. Quand [[Dawid|Dāwid]] frappe [[Tsovah|Tsōvāh]], il rassemble des hommes et devient leur **sař**, leur chef. La bande s'installe à [[Dammeseq|Dammèsèq]] et y prend le pouvoir (*1 Rois* 11:23-24).
 
-Le récit dit que **ʾĔlohīm** l'a fait lever contre [[Shelomoh|Shəlomoh]]. Il reste l'ennemi de [[Yisraʾel|Yisřāʾél]] « *tous les jours de [[Shelomoh|Shəlomoh]]* », et il règne sur [[ʾAram|ʾĂřām]] (*1 Rois* 11:25).
+Le récit dit que **ʾĔlohīm** l'a fait lever contre [[Shelomoh|Shəlomoh]]. Il reste l'ennemi de [[Yisraʾel|YisřāʾÉl]] « *tous les jours de [[Shelomoh|Shəlomoh]]* », et il règne sur [[ʾAram|ʾĂřām]] (*1 Rois* 11:25).
 
 ## Voir aussi
 
@@ -31,3 +31,5 @@ Sa maison : [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]] son père.
 ## Source
 
 7331 · רְזוֹן
+
+Nature : personne

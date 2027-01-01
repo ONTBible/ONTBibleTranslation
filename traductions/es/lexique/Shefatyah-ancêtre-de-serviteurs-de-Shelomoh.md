@@ -1,4 +1,4 @@
-# Shəfatyāh, antepasado de servidores de Shəlomoh
+# ShəfatYāh, antepasado de servidores de Shəlomoh
 
 ## Pronunciación
 
@@ -10,21 +10,21 @@
 
 ## El **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado»: ha hecho justicia a alguien.
+(*ShəfatYāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado»: ha hecho justicia a alguien.
 
 ## El único nombre claro de su línea
 
-Una gran familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 hombres, es contada al principio de la lista del regreso (*Esdras* 2:4). Esta es diferente. Desciende de los sirvientes del rey [[Shelomoh|Shəlomoh]], y viene mucho más abajo, antes de la de [[Ḥattil|Ḥattīl]] (*Esdras* 2:57; *Nehemías* 7:59). A su alrededor, los nombres son raros o extranjeros. El suyo lleva el de **YHWH**.
+Una gran familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]], 372 hombres, es contada al principio de la lista del regreso (*Esdras* 2:4). Esta es diferente. Desciende de los sirvientes del rey [[Shelomoh|Shəlomoh]], y viene mucho más abajo, antes de la de [[Ḥattil|Ḥattīl]] (*Esdras* 2:57; *Nehemías* 7:59). A su alrededor, los nombres son raros o extranjeros. El suyo lleva el de **YHWH**.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, antepasado de 372 hombres que volvieron]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, hijo de Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, hijo de Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, hijo de Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, hijo de Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, antepasado de 372 hombres que volvieron]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, hijo de Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, hijo de MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, hijo de Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, hijo de ŘəʿūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras cinco personas lo llevan.
 — · שְׁפַטְיָה
 
 Varias personas llevan este nombre; el número 8203 es el de todas ellas.
+
+Nature : personne

@@ -39,3 +39,5 @@ Der Vater: [[Zeus]]. Die Insel, von der man aufbricht: [[Melite|Melitē]].
 G1359 · Διόσκουροι
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : dieu

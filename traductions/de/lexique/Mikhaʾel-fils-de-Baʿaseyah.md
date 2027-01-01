@@ -1,4 +1,4 @@
-# Mīkhāʾél, Sohn von Baʿăséyāh
+# MīkhāʾÉl, Sohn von BaʿăséYāh
 
 ## Aussprache
 
@@ -9,17 +9,17 @@
 
 ## Der **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“, das heißt wie Gott.
+(*MīkhāʾÉl* / מִיכָאֵל) ist eine Frage: „Wer ist wie **ʾÉl**?“, das heißt wie Gott.
 
 ## Der Urgroßvater des Sängers
 
-Elf Personen tragen diesen Namen in der Bibel. Dieser hier gehört zum Stamm [[Lewi|Léwī]]. Sein Vater ist [[Baʿaseyah|Baʿăséyāh]], sein Sohn [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1. Chronik* 6:25 (6:40)).
+Elf Personen tragen diesen Namen in der Bibel. Dieser hier gehört zum Stamm [[Lewi|Léwī]]. Sein Vater ist [[Baʿaseyah|BaʿăséYāh]], sein Sohn [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1. Chronik* 6:25 (6:40)).
 
-Drei Generationen nach ihm wird [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] geboren, den [[Dawid|Dāwid]] beauftragt, vor der Lade von **YHWH** zu singen. Wegen [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] hat man den Namen von Mīkhāʾél bewahrt: Das Buch wollte sagen, von wem der Sänger abstammte.
+Drei Generationen nach ihm wird [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] geboren, den [[Dawid|Dāwid]] beauftragt, vor der Lade von **YHWH** zu singen. Wegen [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] hat man den Namen von MīkhāʾÉl bewahrt: Das Buch wollte sagen, von wem der Sänger abstammte.
 
 ## Siehe auch
 
-Das Haus: [[Baʿaseyah|Baʿăséyāh]], der Vater.
+Das Haus: [[Baʿaseyah|BaʿăséYāh]], der Vater.
 
 Der Sohn: [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]].
 
@@ -27,16 +27,16 @@ Der Sohn: [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]].
 
 Zehn weitere Personen tragen ihn.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, Anführer von tausend aus Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, Sohn von ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, Sohn von Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, Sohn von Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, Sohn von Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, Sohn von Yəshīshay]]
-- [[Mikhaʾel|Mīkhāʾél, der malʾākh]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, Vater von Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, Vater von Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, Vater von ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, Anführer von tausend aus Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, Sohn von ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, Sohn von Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, Sohn von YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, Sohn von Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, Sohn von Yəshīshay]]
+- [[Mikhaʾel|MīkhāʾÉl, der malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, Vater von Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, Vater von ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, Vater von ʿOmřī]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zehn weitere Personen tragen ihn.
 — · מִיכָאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 4317 gehört ihnen allen.
+
+Nature : personne

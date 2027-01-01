@@ -32,3 +32,5 @@
 ## Source
 
 4331 · מֵישָׁא
+
+Nature : personne

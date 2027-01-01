@@ -14,9 +14,9 @@
 
 ## Er wählt die Jungen aus
 
-ʾAshpənaz leitet die Diener des Palastes von [[Bavel|Bāvèl]]. Der König [[Nevukhadnettsar|Nəvūkhadnètstsař]] trägt ihm auf, unter den Gefangenen aus [[Yisraʾel|Yisřāʾél]] Jungen aus vornehmen Familien auszusuchen (*Daniel* 1:3). Sie müssen schön sein, ohne Fehler, begabt zum Lernen. Drei Jahre lang wird man sie die Schrift und die Sprache der [[Kasdim|Kasdīm]] lehren.
+ʾAshpənaz leitet die Diener des Palastes von [[Bavel|Bāvèl]]. Der König [[Nevukhadnettsar|Nəvūkhadnètstsař]] trägt ihm auf, unter den Gefangenen aus [[Yisraʾel|YisřāʾÉl]] Jungen aus vornehmen Familien auszusuchen (*Daniel* 1:3). Sie müssen schön sein, ohne Fehler, begabt zum Lernen. Drei Jahre lang wird man sie die Schrift und die Sprache der [[Kasdim|Kasdīm]] lehren.
 
-Der Oberste der Diener gibt ihnen auch neue Namen (*Daniel* 1:7). [[Daniyyeʾl|Dāniyyéʾl]] bittet ihn um anderes Essen. Er mag ihn, aber er hat Angst: Wenn ihr mager werdet, sagt er, nimmt der König mir den Kopf (*Daniel* 1:10).
+Der Oberste der Diener gibt ihnen auch neue Namen (*Daniel* 1:7). [[Daniyyeʾl|DāniyyÉʾl]] bittet ihn um anderes Essen. Er mag ihn, aber er hat Angst: Wenn ihr mager werdet, sagt er, nimmt der König mir den Kopf (*Daniel* 1:10).
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Der Oberste der Diener gibt ihnen auch neue Namen (*Daniel* 1:7). [[Daniyyeʾl|D
 ## Source
 
 828 · אַשְׁפְּנַז
+
+Nature : personne

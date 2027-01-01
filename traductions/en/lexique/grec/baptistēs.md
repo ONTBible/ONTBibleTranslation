@@ -10,7 +10,7 @@
 
 ### A nickname drawn from an action
 
-He plunges people into the water of the [[Yarden|Yařdén]]. So they call him (*baptistēs* / βαπτιστής), “the one who immerses”. The end of the word, *-tēs*, serves in Greek to name a man by what he does. All twelve uses point to the same man: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], son of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+He plunges people into the water of the [[Yarden|Yařdén]]. So they call him (*baptistēs* / βαπτιστής), “the one who immerses”. The end of the word, *-tēs*, serves in Greek to name a man by what he does. All twelve uses point to the same man: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], son of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 In English, “the Baptist” sounds like part of a name. ==In Greek, you hear the work he does.== *Matthew* introduces him this way: “*In those days comes* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *the* baptistēs, *proclaiming in the wilderness of* [[Yehudah|Yəhūdāh]]” (*Matthew* 3:1).
 

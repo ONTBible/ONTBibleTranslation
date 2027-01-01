@@ -17,7 +17,7 @@
 
 En grec, le mot peut aussi dire le gendre. L'hébreu *ḥāthān* a les mêmes deux faces, et la Septante, la traduction grecque de la Bible hébraïque, le montre : (*ḥāthān* / חָתָן | *numfios* / νυμφίος), dix fois sur dix emplois comparés.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] en fait une image. La joie du *ḥāthān* pour la mariée est celle qu'**ʾĔlohīm** aura pour [[Yerushalayim|Yəřūshālayim]] (*Ésaïe* 62:5).
+[[Yeshaʿyahu|YəshaʿYāhū]] en fait une image. La joie du *ḥāthān* pour la mariée est celle qu'**ʾĔlohīm** aura pour [[Yerushalayim|Yəřūshālayim]] (*Ésaïe* 62:5).
 
 ### Celui qu'on attend
 

@@ -1,4 +1,4 @@
-# Ḥakhmōnī, father of Yəḥīʾél
+# Ḥakhmōnī, father of YəḥīʾÉl
 
 ## Pronunciation
 
@@ -13,11 +13,11 @@
 
 ## A man, or a family?
 
-[[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]], who lives with the sons of [[Dawid|Dāwid]], is called “*son of Ḥakhmōnī*” (*1 Chronicles* 27:32). A famous fighter, [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], is called the same way (*1 Chronicles* 11:11). So they perhaps have the same father. But this name can also be that of a family. “Son of Ḥakhmōnī” would then mean: a man of this family. The text leaves both possible.
+[[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl]], who lives with the sons of [[Dawid|Dāwid]], is called “*son of Ḥakhmōnī*” (*1 Chronicles* 27:32). A famous fighter, [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], is called the same way (*1 Chronicles* 11:11). So they perhaps have the same father. But this name can also be that of a family. “Son of Ḥakhmōnī” would then mean: a man of this family. The text leaves both possible.
 
 ## See also
 
-Son: [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]].
+Son: [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Son: [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]].
 — · חַכְמוֹנִי
 
 Several people bear this name; the number 2453 belongs to all of them.
+
+Nature : personne · peuple

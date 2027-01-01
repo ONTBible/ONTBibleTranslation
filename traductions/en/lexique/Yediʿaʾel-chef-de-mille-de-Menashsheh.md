@@ -1,4 +1,4 @@
-# Yədīʿăʾél, leader of a thousand from Mənashshèh
+# YədīʿăʾÉl, leader of a thousand from Mənashshèh
 
 ## Pronunciation
 
@@ -10,21 +10,21 @@
 
 ## The **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, “to know”, and **ʾÉl**, “God”. The name probably means “known by God”.
+(*YədīʿăʾÉl* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, “to know”, and **ʾÉl**, “God”. The name probably means “known by God”.
 
 ## Every day, more men
 
-Yədīʿăʾél is the commander of a thousand men in the tribe of [[Menashsheh|Mənashshèh]]. He goes over to [[Dawid|Dāwid]]'s side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, [[Shaʾul-fils-de-Qish|Shāʾūl]] dies in battle.
+YədīʿăʾÉl is the commander of a thousand men in the tribe of [[Menashsheh|Mənashshèh]]. He goes over to [[Dawid|Dāwid]]'s side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, [[Shaʾul-fils-de-Qish|Shāʾūl]] dies in battle.
 
-The story shows the troop growing: “*day after day, people came to [[Dawid|Dāwid]] to help him*”, until they formed a huge camp (*1 Chronicles* 12:23 (12:22)). One of [[Dawid|Dāwid]]'s strong men is also called [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. It may be he.
+The story shows the troop growing: “*day after day, people came to [[Dawid|Dāwid]] to help him*”, until they formed a huge camp (*1 Chronicles* 12:23 (12:22)). One of [[Dawid|Dāwid]]'s strong men is also called [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]. It may be he.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, son of Binyāmin]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél, son of Məshèlèmyāhū]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, son of Shimřī]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, son of Binyāmin]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl, son of MəshèlèmYāhū]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, son of Shimřī]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · יְדִיעֲאֵל
 
 Several people bear this name; the number 3043 belongs to all of them.
+
+Nature : personne

@@ -26,7 +26,7 @@ Le grec dit *adelfos*, frère. Les traditions ne s'accordent pas sur ce que ce m
 
 Une des *ʾIggəřōth*, l'*ʾIggèřèth Yəhūdāh*, s'ouvre ainsi : « *Yəhūdāh, serviteur de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] …, frère de* [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] » (*Jude* 1). Il ne se dit pas frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mais ==son *doulos*==, son serviteur ; et il se situe par l'autre frère, celui qui tient [[Yerushalayim|Yəřūshālayim]]. Il ne se dit pas **shālīaḥ** non plus. Il renvoie ses lecteurs aux paroles « *dites d'avance par les* **shəlīḥīm** *de notre maître* » (*Jude* 17), comme à d'autres que lui.
 
-La lettre est courte, vingt-cinq versets, et elle puise dans ce que le regard ordinaire ne traverse pas. Elle parle des **malʾākhīm** « *qui n'ont pas gardé leur domaine, mais ont quitté leur propre demeure* » (*Jude* 6). Elle montre [[Mīkhāʾél]] disputant à l'accusateur — le grec dit *diabolos* — le corps de [[Mosheh|Moshèh]], et n'osant pas prononcer lui-même le jugement : « *que le maître te reprenne* » (*Jude* 9). Ce sont les mots de *Zacharie* 3:2, où **ha-sātān** se tient devant le **malʾākh** de **YHWH** pour accuser : *yigʿař YHWH bəkhā*, « *que* **YHWH** *te reprenne* ». Et elle ==cite nommément== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qu'elle compte comme le fait *Bə-řéʾshīth* 5 : « *le septième depuis* **ʾĀdām** » (*Jude* 14). Le passage cité se lit dans le livre de *Ḥănōkh* (*1 Hénoch* 1:9).
+La lettre est courte, vingt-cinq versets, et elle puise dans ce que le regard ordinaire ne traverse pas. Elle parle des **malʾākhīm** « *qui n'ont pas gardé leur domaine, mais ont quitté leur propre demeure* » (*Jude* 6). Elle montre [[MīkhāʾÉl]] disputant à l'accusateur — le grec dit *diabolos* — le corps de [[Mosheh|Moshèh]], et n'osant pas prononcer lui-même le jugement : « *que le maître te reprenne* » (*Jude* 9). Ce sont les mots de *Zacharie* 3:2, où **ha-sātān** se tient devant le **malʾākh** de **YHWH** pour accuser : *yigʿař YHWH bəkhā*, « *que* **YHWH** *te reprenne* ». Et elle ==cite nommément== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qu'elle compte comme le fait *Bə-řéʾshīth* 5 : « *le septième depuis* **ʾĀdām** » (*Jude* 14). Le passage cité se lit dans le livre de *Ḥănōkh* (*1 Hénoch* 1:9).
 
 ## Un seul homme, ou deux ?
 
@@ -54,7 +54,7 @@ La lettre qui porte ce nom s'ouvre par ce mot, *Ioudas* (*Jude* 1:1). Notre « 
 
 Sa maison : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], son frère ; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], le frère par qui il se nomme ; [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ; [[Natsrat|Nātsəřath]], le village.
 
-Ce que sa lettre fait voir : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qu'il cite ; [[Mīkhāʾél]] ; les **malʾākhīm** qui ont quitté leur demeure.
+Ce que sa lettre fait voir : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qu'il cite ; [[MīkhāʾÉl]] ; les **malʾākhīm** qui ont quitté leur demeure.
 
 ## Le même nom
 
@@ -77,7 +77,7 @@ Onze autres personnes le portent.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Il y est nommé parmi les frères en *Marc* 6:3 et en *Matthieu* 13:55 ; la lettre se lit en *Jude* 1 à 25.
 - [Eusèbe de Césarée, *Histoire ecclésiastique*, livre III](https://www.newadvent.org/fathers/250103.htm), chapitres 19 et 20, où il cite Hégésippe.
 - [R. H. Charles, *The Book of Enoch*](http://www.pseudepigrapha.com/pseudepigrapha/enoch.htm), 1917, chapitre 1, verset 9, pour le passage que la lettre cite.
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Zacharie* 3:2, pour les mots que Mīkhāʾél reprend.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Zacharie* 3:2, pour les mots que MīkhāʾÉl reprend.
 
 ## Source
 
@@ -85,3 +85,5 @@ Onze autres personnes le portent.
 G2455 · Ἰούδας
 
 Cet homme-ci ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἰούδας.
+
+Nature : personne

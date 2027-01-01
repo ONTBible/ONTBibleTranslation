@@ -16,13 +16,13 @@
 
 Der Vater von Yəřīvay heißt [[ʾElnaʿam|ʾÈlnāʿam]], „Gott ist Lieblichkeit“. Der Sohn trägt einen Namen, der von Streit spricht. Der Vers stellt sie nebeneinander, ohne ein Wort der Erklärung (*1. Chronik* 11:46).
 
-Yəřīvay und sein Bruder [[Yoshawyah|Yōshawyāh]] kämpfen für [[Dawid|Dāwid]]. Sie gehören zu den sechzehn starken Männern, die nur die *1. Chronik* bewahrt hat, am Ende der Liste. Keiner ihrer Kämpfe wird erzählt.
+Yəřīvay und sein Bruder [[Yoshawyah|YōshawYāh]] kämpfen für [[Dawid|Dāwid]]. Sie gehören zu den sechzehn starken Männern, die nur die *1. Chronik* bewahrt hat, am Ende der Liste. Keiner ihrer Kämpfe wird erzählt.
 
 ## Siehe auch
 
 Das Haus: [[ʾElnaʿam|ʾÈlnāʿam]], der Vater.
 
-Der Bruder: [[Yoshawyah|Yōshawyāh]].
+Der Bruder: [[Yoshawyah|YōshawYāh]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Der Bruder: [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 3403 · יְרִיבַי
+
+Nature : personne

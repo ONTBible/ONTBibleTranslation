@@ -15,7 +15,7 @@
 
 ʾĔlīʾāv ist aus dem Stamm [[Reʾuven|Řəʾūvén]], des ältesten Sohnes von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Sein Vater ist [[Palluʾ|Pallūʾ]], und er ist der einzige Sohn, den die Liste ihm gibt (*Numeri* 26:8).
 
-Er selbst hat drei Söhne: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] und [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Numeri* 26:9).
+Er selbst hat drei Söhne: [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] und [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Numeri* 26:9).
 
 ## Der Name, den die Aufständischen tragen
 
@@ -29,7 +29,7 @@ Zur selben Zeit ist ein anderer [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], Sohn
 
 Das Haus: [[Palluʾ|Pallūʾ]], der Vater.
 
-Die Kinder: [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] und [[Nemuʾel|Nəmūʾél]].
+Die Kinder: [[Datan|Dāthān]], [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] und [[Nemuʾel|NəmūʾÉl]].
 
 ## Derselbe Name
 
@@ -51,3 +51,5 @@ Vier weitere Personen tragen ihn.
 — · אֱלִיאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 446 gehört ihnen allen.
+
+Nature : personne

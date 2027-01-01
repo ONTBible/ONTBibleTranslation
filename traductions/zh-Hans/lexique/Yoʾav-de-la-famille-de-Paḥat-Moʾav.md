@@ -25,8 +25,8 @@
 
 另有三个人也叫这个名字。
 
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv（约¯阿¯弗），ʿOvadyāh（俄瓦德雅¯°）的祖先]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv（约¯阿¯弗），Səřāyāh（瑟喇¯雅¯°）的儿子]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv（约¯阿¯弗），ʿOvadYāh（俄瓦德雅¯°）的祖先]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv（约¯阿¯弗），SəřāYāh（瑟喇¯雅¯°）的儿子]]
 - [[Yoʾav|Yōʾāv（约¯阿¯弗），Tsəřūyāh（策噜¯雅¯°）的儿子]]
 
 ## 我们从哪里知道
@@ -40,3 +40,5 @@
 — · יוֹאָב
 
 叫这个名字的不止一个人；编号 3097 是他们共用的。
+
+Nature : personne

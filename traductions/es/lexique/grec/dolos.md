@@ -20,7 +20,7 @@ Cuando los jefes de los **kohănīm** y los ancianos se reúnen, «*deliberaron 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la usa sobre todo para (*miřmāh* / מִרְמָה | *dolos* / δόλος), el engaño: 16 de los 27 usos comparados. [[Yitsḥaq|Yitsḥāq]] se lo dice a [[ʿEsaw|ʿÉsāw]]: «*Tu hermano vino con* miřmāh, *y tomó tu bendición*» (*Génesis* 27:35).
 
-Ese hermano es [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el que recibirá el nombre de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice al ver a [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: «*Este es de verdad un hombre* de [[Yisraʾel|Yisřāʾél]], *en quien no hay* dolos» (*Juan* 1:47). El relato mismo no hace la comparación.
+Ese hermano es [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el que recibirá el nombre de [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]. Y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice al ver a [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: «*Este es de verdad un hombre* de [[Yisraʾel|YisřāʾÉl]], *en quien no hay* dolos» (*Juan* 1:47). El relato mismo no hace la comparación.
 
 ### En la boca
 

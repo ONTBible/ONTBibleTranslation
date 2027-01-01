@@ -1,4 +1,4 @@
-# Yathnīʾél
+# YathnīʾÉl
 
 ## Aussprache
 
@@ -9,17 +9,17 @@
 
 ## Der **Shém**
 
-(*Yathnīʾél* / יַתְנִיאֵל) bedeutet „**ʾÉl** nimmt in seinen Dienst“, so wie man einen Arbeiter einstellt. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YathnīʾÉl* / יַתְנִיאֵל) bedeutet „**ʾÉl** nimmt in seinen Dienst“, so wie man einen Arbeiter einstellt. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Eine Familie von Torhütern
 
-Das Haus von **YHWH** hat Tore, und es braucht Männer, die sie bewachen. [[Meshelemyahu|Məshèlèmyāhū]] und seine sieben Söhne tun diese Arbeit. Yathnīʾél ist der vierte, genau in der Mitte der Liste (*1. Chronik* 26:2). Das Los weist seinem Vater das Osttor zu (*1. Chronik* 26:14). Dort stellt man sechs Wächter auf. Im Norden und im Süden sind es vier am Tag (*1. Chronik* 26:17).
+Das Haus von **YHWH** hat Tore, und es braucht Männer, die sie bewachen. [[Meshelemyahu|MəshèlèmYāhū]] und seine sieben Söhne tun diese Arbeit. YathnīʾÉl ist der vierte, genau in der Mitte der Liste (*1. Chronik* 26:2). Das Los weist seinem Vater das Osttor zu (*1. Chronik* 26:14). Dort stellt man sechs Wächter auf. Im Norden und im Süden sind es vier am Tag (*1. Chronik* 26:17).
 
 ## Siehe auch
 
-Das Haus: [[Meshelemyahu|Məshèlèmyāhū]], der Vater.
+Das Haus: [[Meshelemyahu|MəshèlèmYāhū]], der Vater.
 
-Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-f
 ## Source
 
 3496 · יַתְנִיאֵל
+
+Nature : personne

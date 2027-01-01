@@ -1,4 +1,4 @@
-# Səřāyāh, Sohn von Tanḥumèth
+# SəřāYāh, Sohn von Tanḥumèth
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Səřāyāh* / שְׂרָיָה) bedeutet „Yāh hält stand“. *Yāh* ist eine Kurzform von **YHWH**.
+(*SəřāYāh* / שְׂרָיָה) bedeutet „Yāh hält stand“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein Truppenführer in Mitspāh
 
-[[Yerushalayim|Yəřūshālayim]] ist eingenommen, aber auf dem offenen Land sind noch bewaffnete Männer. Sie erfahren, dass [[Bavel|Bāvèl]] einen Statthalter eingesetzt hat, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Ihre Anführer kommen zu ihm nach [[Mitspah|Mitspāh]], und Səřāyāh ist einer von ihnen (*2. Könige* 25:23).
+[[Yerushalayim|Yəřūshālayim]] ist eingenommen, aber auf dem offenen Land sind noch bewaffnete Männer. Sie erfahren, dass [[Bavel|Bāvèl]] einen Statthalter eingesetzt hat, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]. Ihre Anführer kommen zu ihm nach [[Mitspah|Mitspāh]], und SəřāYāh ist einer von ihnen (*2. Könige* 25:23).
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] schwört ihnen, dass sie in Frieden im Land leben können. Er sagt ihnen, sie sollen den Wein, die Sommerfrüchte und das Öl einbringen (*Jeremia* 40:10). Der Text sagt nicht, was aus Səřāyāh nach dem Mord an dem Statthalter wird.
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] schwört ihnen, dass sie in Frieden im Land leben können. Er sagt ihnen, sie sollen den Wein, die Sommerfrüchte und das Öl einbringen (*Jeremia* 40:10). Der Text sagt nicht, was aus SəřāYāh nach dem Mord an dem Statthalter wird.
 
 ## Siehe auch
 
@@ -26,12 +26,12 @@ Das Haus: [[Tanḥumet|Tanḥumèth]], der Vater.
 
 Sechs weitere Personen tragen ihn.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, Sohn von ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, Sohn von Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, Sohn von Qənaz]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, Sohn von ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, der Sekretär von Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, mit Zəřubbāvèl zurückgekehrt]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, Sohn von ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, Sohn von NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, Sohn von Qənaz]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, Sohn von ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, der Sekretär von Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Sechs weitere Personen tragen ihn.
 — · שְׂרָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8304 gehört ihnen allen.
+
+Nature : personne

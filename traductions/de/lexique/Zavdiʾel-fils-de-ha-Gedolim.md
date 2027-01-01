@@ -1,4 +1,4 @@
-# Zavdīʾél, Sohn von ha-Gədōlīm
+# ZavdīʾÉl, Sohn von ha-Gədōlīm
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Zavdīʾél* / זַבְדִּיאֵל) bedeutet „mein Geschenk, das ist **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
+(*ZavdīʾÉl* / זַבְדִּיאֵל) bedeutet „mein Geschenk, das ist **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
 
 ## An der Spitze von hundertachtundzwanzig Männern
 
-Zavdīʾél ist für eine Gruppe von **kohănīm** verantwortlich, die im Heiligtum von [[Yerushalayim|Yəřūshālayim]] dienen. Es sind 128, und der Text nennt sie „***gibbōřīm** von Tüchtigkeit*“ (*Nehemia* 11:14). Das Wort bezeichnet oft Kämpfer. Hier geht es um kräftige Männer, die schwere Arbeit leisten können: Das Buch der *Chronik* sagt es von **kohănīm**, die für „*die Arbeit des Dienstes am Haus Gottes*“ eingesetzt waren (*1. Chronik* 9:13).
+ZavdīʾÉl ist für eine Gruppe von **kohănīm** verantwortlich, die im Heiligtum von [[Yerushalayim|Yəřūshālayim]] dienen. Es sind 128, und der Text nennt sie „***gibbōřīm** von Tüchtigkeit*“ (*Nehemia* 11:14). Das Wort bezeichnet oft Kämpfer. Hier geht es um kräftige Männer, die schwere Arbeit leisten können: Das Buch der *Chronik* sagt es von **kohănīm**, die für „*die Arbeit des Dienstes am Haus Gottes*“ eingesetzt waren (*1. Chronik* 9:13).
 
 ## Siehe auch
 
@@ -23,7 +23,7 @@ Das Haus: [[ha-Gedolim|ha-Gədōlīm]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél, Vater von Yāshovʿām]]
+- [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl, Vater von Yāshovʿām]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · זַבְדִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 2068 gehört ihnen allen.
+
+Nature : personne

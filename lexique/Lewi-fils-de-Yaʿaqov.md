@@ -16,7 +16,7 @@ Puis un détail que la traduction efface. Pour [[Reʾuven-fils-de-Yaʿaqov|Řə�
 
 Le corpus le montre d'abord ==dans la violence==. Leur sœur [[Dinah|Dīnāh]] a été prise par le fils du prince de [[Shekhem|Shəkhèm]]. Les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] exigent que tous les hommes de la ville reçoivent la **mīlāh** ; au troisième jour, quand ils souffrent, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] et Léwī entrent l'épée à la main et tuent tous les mâles (*Genèse* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] leur dit qu'ils l'ont rendu odieux aux habitants du pays (*Genèse* 34:30). Ils répondent par une seule question : « *devait-on traiter notre sœur comme une prostituée ?* » (34:31).
 
-Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ne l'a pas oublié : « [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *et Léwī sont frères ; leurs armes sont des instruments de violence* » (*kəlé ḥāmās*). Et il prononce : « *je les répartirai dans [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai dans [[Yisraʾel|Yisřāʾél]]* » (*Genèse* 49:5-7). Cette dispersion deviendra une charge : celle de la tribu, [[Léwī]].
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ne l'a pas oublié : « [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *et Léwī sont frères ; leurs armes sont des instruments de violence* » (*kəlé ḥāmās*). Et il prononce : « *je les répartirai dans [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai dans [[Yisraʾel|YisřāʾÉl]]* » (*Genèse* 49:5-7). Cette dispersion deviendra une charge : celle de la tribu, [[Léwī]].
 
 Le texte compte ses années, ce qu'il ne fait pas pour tous ses frères : ==cent trente-sept ans== (*Exode* 6:16). Et il nomme une fille, [[Yokheved|Yōkhèvèd]], ==née à Léwī en [[Mitsřayim]]==, qui sera la mère d'[[ʾAhăřon]], de [[Moshèh]] et de [[Miryam-sœur-de-Mosheh|Miřyām]] (*Nombres* 26:59).
 
@@ -58,3 +58,5 @@ Deux autres personnes le portent.
 G3017 · Λευί
 
 Les dictionnaires rangent ce nom sous le numéro 3878, celui de Léwī, la tribu : le texte hébreu y nomme la tribu plus souvent que l'homme dont elle tient son nom.
+
+Nature : personne

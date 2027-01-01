@@ -23,7 +23,7 @@ Bélshaʾtstsař ist **mèlèkh**, König, in [[Bavel|Bāvèl]]. Er gibt tausend
 
 Da erscheinen die Finger einer Menschenhand, und sie schreiben auf den Putz der Wand, gegenüber der Lampe. Der König wird bleich. Seine Knie schlagen aneinander. Keiner seiner Weisen kann die Wörter lesen.
 
-Man lässt [[Daniyyeʾl|Dāniyyéʾl]] kommen. Er liest: gezählt, gewogen, geteilt. Die Tage der Herrschaft sind gezählt. Der König ist auf der Waage gewogen worden, und er ist zu leicht. Sein Königreich wird geteilt (*Daniel* 5:25-28). Bélshaʾtstsař hält sein Versprechen: Er kleidet [[Daniyyeʾl|Dāniyyéʾl]] in Purpur und legt ihm eine goldene Kette um. ==Noch in derselben Nacht wird er getötet== (*Daniel* 5:29-30).
+Man lässt [[Daniyyeʾl|DāniyyÉʾl]] kommen. Er liest: gezählt, gewogen, geteilt. Die Tage der Herrschaft sind gezählt. Der König ist auf der Waage gewogen worden, und er ist zu leicht. Sein Königreich wird geteilt (*Daniel* 5:25-28). Bélshaʾtstsař hält sein Versprechen: Er kleidet [[Daniyyeʾl|DāniyyÉʾl]] in Purpur und legt ihm eine goldene Kette um. ==Noch in derselben Nacht wird er getötet== (*Daniel* 5:29-30).
 
 ## Wessen Sohn ist er?
 
@@ -42,3 +42,5 @@ Das Haus: [[Nevukhadnettsar|Nəvūkhadnètstsař]], der Vater.
 ## Source
 
 1112 · בֵּלְשַׁאצַּר
+
+Nature : personne

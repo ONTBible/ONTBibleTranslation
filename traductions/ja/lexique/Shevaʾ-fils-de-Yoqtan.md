@@ -23,7 +23,7 @@ Shəvāʾ（シェ˘ヴァーʾ）は、[[Yoqtan|Yoqtān]]（ヨʿㇰターン�
 
 家：父[[Yoqtan|Yoqtān]]（ヨʿㇰターン）。
 
-兄弟：[[ʾAlmodad|ʾAlmōdād]]（アㇽ゚モーダーㇳ゙）、[[Shelef|Shèlèf]]（シェレ゚ㇷ）、[[Ḥatsarmawet|Ḥătsařmāwèth]]（ʿハ˘ツァㇽマーウェㇲ゚）、[[Yeraḥ|Yèřaḥ]]（イェラʿㇵ）、[[Hadoram|Hădōřām]]（ハ˘ドーラーㇺ）、[[ʾOuzal|ʾŪzāl]]（ウーザーㇽ゚）、[[Diqlah|Diqlāh]]（ディʿㇰラ゚ー）、[[ʿOval|ʿŌvāl]]（ʿオーヴァーㇽ゚）、[[ʾAvimaʾel|ʾĂvīmāʾél]]（ア˘ヴィーマーエーㇽ゚）、[[ʾOfir|ʾŌfīř]]（オーフィーㇽ）、[[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]]（ʿハ˘ウィーラ゚ー）、[[Yovav|Yōvāv]]（ヨーヴァーヴ）。
+兄弟：[[ʾAlmodad|ʾAlmōdād]]（アㇽ゚モーダーㇳ゙）、[[Shelef|Shèlèf]]（シェレ゚ㇷ）、[[Ḥatsarmawet|Ḥătsařmāwèth]]（ʿハ˘ツァㇽマーウェㇲ゚）、[[Yeraḥ|Yèřaḥ]]（イェラʿㇵ）、[[Hadoram|Hădōřām]]（ハ˘ドーラーㇺ）、[[ʾOuzal|ʾŪzāl]]（ウーザーㇽ゚）、[[Diqlah|Diqlāh]]（ディʿㇰラ゚ー）、[[ʿOval|ʿŌvāl]]（ʿオーヴァーㇽ゚）、[[ʾAvimaʾel|ʾĂvīmāʾÉl]]（ア˘ヴィーマーエーㇽ゚）、[[ʾOfir|ʾŌfīř]]（オーフィーㇽ）、[[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]]（ʿハ˘ウィーラ゚ー）、[[Yovav|Yōvāv]]（ヨーヴァーヴ）。
 
 ## 同じ名の人
 
@@ -44,3 +44,5 @@ Shəvāʾ（シェ˘ヴァーʾ）は、[[Yoqtan|Yoqtān]]（ヨʿㇰターン�
 — · שְׁבָא
 
 この名を持つ人は何人もいます。7614番は、その全員に共通の番号です。
+
+Nature : personne · peuple · lieu

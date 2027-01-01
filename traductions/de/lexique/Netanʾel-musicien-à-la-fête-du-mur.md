@@ -1,4 +1,4 @@
-# Nəthanʾél, Musiker beim Fest der Mauer
+# NəthanʾÉl, Musiker beim Fest der Mauer
 
 ## Aussprache
 
@@ -11,32 +11,32 @@
 
 ## Der **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) bedeutet „**ʾÉl** hat gegeben“. **ʾÉl** ist ein Name Gottes.
+(*NəthanʾÉl* / נְתַנְאֵל) bedeutet „**ʾÉl** hat gegeben“. **ʾÉl** ist ein Name Gottes.
 
 ## Bruder dem Namen nach
 
-Nəthanʾél spielt ein Instrument im ersten Festzug (*Nehemia* 12:36). Er ist „Bruder“ von [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], dem Trompeter, und dieser [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]] ist Sohn von [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]. Nun bedeutet Yōnāthān „**YHWH** hat gegeben“. Wenn Nəthanʾél sein Sohn ist, tragen Vater und Kind fast denselben Namen, mit demselben Verb, geben. Der eine nennt **YHWH**, der andere **ʾÉl**.
+NəthanʾÉl spielt ein Instrument im ersten Festzug (*Nehemia* 12:36). Er ist „Bruder“ von [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], dem Trompeter, und dieser [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]] ist Sohn von [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]. Nun bedeutet Yōnāthān „**YHWH** hat gegeben“. Wenn NəthanʾÉl sein Sohn ist, tragen Vater und Kind fast denselben Namen, mit demselben Verb, geben. Der eine nennt **YHWH**, der andere **ʾÉl**.
 
 ## Siehe auch
 
 Das Haus: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], der Vater.
 
-Die Brüder: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Die Brüder: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél von Kana in Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél aus der zweiten Familie von Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, Oberhaupt unter Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, Sohn von Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, Sohn von Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, Sohn von ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, Bruder von Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén aus der Familie von Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén mit der Trompete]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, Vater des Schreibers Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Kana in Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl aus der zweiten Familie von YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, Oberhaupt unter Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, Sohn von Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, Sohn von Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, Sohn von ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, Bruder von KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén aus der Familie von Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén mit der Trompete]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, Vater des Schreibers ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zehn weitere Personen tragen ihn.
 — · נְתַנְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5417 gehört ihnen allen.
+
+Nature : personne

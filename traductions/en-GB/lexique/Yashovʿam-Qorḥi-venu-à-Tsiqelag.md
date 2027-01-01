@@ -17,13 +17,13 @@
 
 One chapter earlier, the list of [[Dawid|Dāwid]]'s men opened with a [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] who swung his spear against three hundred enemies. This one closes a group of five [[Qoraḥ|Qořḥīm]] (*1 Chronicles* 12:7 (12:6)).
 
-Could it be the same man? The other is the son of [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]], from the tribe of [[Yehudah|Yəhūdāh]]. This one is counted with [[Yoʿezer|Yōʿèzèř]] and the people who came from [[Binyamin|Binyāmin]]. So they are held to be two persons.
+Could it be the same man? The other is the son of [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl]], from the tribe of [[Yehudah|Yəhūdāh]]. This one is counted with [[Yoʿezer|Yōʿèzèř]] and the people who came from [[Binyamin|Binyāmin]]. So they are held to be two persons.
 
 ## The same name
 
 One other person bears it.
 
-- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām, son of Zavdīʾél]]
+- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām, son of ZavdīʾÉl]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · יָשׇׁבְעָם
 
 Several people bear this name; the number 3434 belongs to all of them.
+
+Nature : personne

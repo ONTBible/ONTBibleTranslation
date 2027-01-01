@@ -17,7 +17,7 @@ The word is **govah** (*govah* / גֹּבַהּ): ==height==. It passes no judgm
 
 ## The height of the rock, in Yəřūshālayim
 
-Around 700 BCE, workers are digging a tunnel to bring water into the city. It is probably the work of king [[Ḥizqiyyahu|Ḥizqiyyāhū]] that *2 Kings* 20:20 speaks of. Two teams start from opposite ends and meet in the middle. Then someone carves the story into the wall.
+Around 700 BCE, workers are digging a tunnel to bring water into the city. It is probably the work of king [[Ḥizqiyyahu|ḤizqiYYāhū]] that *2 Kings* 20:20 speaks of. Two teams start from opposite ends and meet in the middle. Then someone carves the story into the wall.
 
 The last line says that ==the height== of the rock above the stonecutters' heads was a hundred cubits. The word carved there is ours. ==We can still read, cut by hands of that time, a **govah** of rock.==
 
@@ -31,7 +31,7 @@ How does this word from the building site come to speak of a downfall? ==Look at
 
 This is *Proverbs* 16:18 (*govah řūaḥ* / גֹּבַהּ רוּחַ), and you may have known it all your life: “pride goes before a fall.” The King James Version says “an haughty spirit before a fall.” *Haughty* comes from an old French word for *high*. The height is still there in the English, but you need a dictionary to find it. In Hebrew, it is in plain sight.
 
-The Bible speaks in the same way of the height of [[Ḥizqiyyahu|Ḥizqiyyāhū]]'s **lév**, which he ends up lowering (*2 Chronicles* 32:26), and of the height of the nose of the **řāshāʿ**, the one who does not seek **ʾĔlohīm** (*Psalms* 10:4). English has kept that picture too: a proud person looks down on people.
+The Bible speaks in the same way of the height of [[Ḥizqiyyahu|ḤizqiYYāhū]]'s **lév**, which he ends up lowering (*2 Chronicles* 32:26), and of the height of the nose of the **řāshāʿ**, the one who does not seek **ʾĔlohīm** (*Psalms* 10:4). English has kept that picture too: a proud person looks down on people.
 
 ==The word measures whatever you give it to measure.== In most of its seventeen uses, that is a tree, a building or the sky. Five or six times, it is pride.
 

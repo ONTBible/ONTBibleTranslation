@@ -1,4 +1,4 @@
-# ʿĂzařyāh, Sohn von Yəhōshāfāt, als Vierter genannt
+# ʿĂzařYāh, Sohn von Yəhōshāfāt, als Vierter genannt
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה) bedeutet „**YHWH** hat geholfen“. Im Vers steht er in seiner langen Form, ʿĂzařyāhū.
+(*ʿĂzařYāh* / עֲזַרְיָה) bedeutet „**YHWH** hat geholfen“. Im Vers steht er in seiner langen Form, ʿĂzařYāhū.
 
 ## Zwei Brüder mit fast demselben Namen
 
-In der Liste der Söhne von [[Yehoshafat|Yəhōshāfāt]] liest man [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]] an erster und ʿĂzařyāhū an vierter Stelle (*2. Chronik* 21:2). Es ist derselbe Name, bis auf eine Silbe. Das Buch erklärt nicht, wie zwei Brüder so heißen konnten. Vielleicht hatten sie zwei verschiedene Mütter, aber der Text spricht nicht davon.
+In der Liste der Söhne von [[Yehoshafat|Yəhōshāfāt]] liest man [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]] an erster und ʿĂzařYāhū an vierter Stelle (*2. Chronik* 21:2). Es ist derselbe Name, bis auf eine Silbe. Das Buch erklärt nicht, wie zwei Brüder so heißen konnten. Vielleicht hatten sie zwei verschiedene Mütter, aber der Text spricht nicht davon.
 
 Beide enden auf dieselbe Weise. Ihr ältester Bruder [[Yoram-fils-de-Yehoshafat|Yəhōřām]], der **mèlèkh** geworden ist, lässt sie durch das Schwert sterben (*2. Chronik* 21:4).
 
@@ -22,22 +22,22 @@ Beide enden auf dieselbe Weise. Ihr ältester Bruder [[Yoram-fils-de-Yehoshafat|
 
 Das Haus: [[Yehoshafat|Yəhōshāfāt]], der Vater.
 
-Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]] und [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Die Brüder: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]] und [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, Gefährte von Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, Sohn von ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, Sohn von ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, Sohn von Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, Sohn von Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, Sohn von Yəhōshāfāt, als Erster genannt]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, Sohn von Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, der neben seinem Haus baut]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, der die tōřāh erklärt]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, der mit Zəřubbāvèl zurückkehrt]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, Gefährte von DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, Sohn von ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, Sohn von ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, Sohn von Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, Sohn von Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, Sohn von Yəhōshāfāt, als Erster genannt]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, Sohn von ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, der neben seinem Haus baut]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, der die tōřāh erklärt]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, der mit Zəřubbāvèl zurückkehrt]]
 
 ## Woher wir das wissen
 
@@ -50,3 +50,5 @@ Zehn weitere Personen tragen ihn.
 — · עֲזַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5838 gehört ihnen allen.
+
+Nature : personne

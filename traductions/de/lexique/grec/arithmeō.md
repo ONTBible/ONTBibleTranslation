@@ -15,7 +15,7 @@ Ein Befehlshaber mustert seine Truppen und zählt sie. Ein Zahlmeister zählt di
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es vor allem für (*sāfař* / סָפַר | *arithmeō* / ἀριθμέω), an 8 von 14 verglichenen Stellen. Das hebräische *sāfař* bedeutet zählen und auch erzählen. **YHWH** führt [[ʾAvraham|ʾAvřām]] hinaus unter den Himmel: „*Zähl die Sterne, wenn du sie zählen kannst*“ (*Genesis* 15:5).
 
-Die Offenbarung zeigt „*eine große Menge, die niemand zählen konnte, aus jedem* **gōy**“ (*Offenbarung* 7:9). Kurz davor wurden die Stämme von [[Yisraʾel|Yisřāʾél]] gezählt, je zwölftausend.
+Die Offenbarung zeigt „*eine große Menge, die niemand zählen konnte, aus jedem* **gōy**“ (*Offenbarung* 7:9). Kurz davor wurden die Stämme von [[Yisraʾel|YisřāʾÉl]] gezählt, je zwölftausend.
 
 ## Woher wir das wissen
 

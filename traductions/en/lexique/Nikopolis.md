@@ -35,3 +35,5 @@ The one who is expected there: [[Titos]]. Those who are to be sent to him: [[Art
 ## Source
 
 G3533 · Νικόπολις
+
+Nature : lieu

@@ -20,7 +20,7 @@ La misma forma sirve para jurar «por» alguien. **ʾĔlohīm** no tenía a nadi
 
 ### Según
 
-Con la otra forma, *kata* sigue una línea: «a lo largo de», «según». Es, con mucho, su uso más frecuente. A [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] le toca la suerte «kata *la costumbre*» de los **kohănīm** (*Lucas* 1:9).
+Con la otra forma, *kata* sigue una línea: «a lo largo de», «según». Es, con mucho, su uso más frecuente. A [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] le toca la suerte «kata *la costumbre*» de los **kohănīm** (*Lucas* 1:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] hace de ella una manera de mirar. Entre los corintios llamados, pocos son sabios «kata **bāsāř**», a los ojos humanos (*1 Corintios* 1:26). El hijo nació de la **zèřaʿ** de [[Dawid|Dāwid]] «kata **bāsāř**» (*Romanos* 1:3): allí la misma expresión habla de linaje.
 

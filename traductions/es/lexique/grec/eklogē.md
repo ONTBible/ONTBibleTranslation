@@ -10,9 +10,9 @@
 
 La (*eklogē* / ἐκλογή) es el gesto de escoger, y a veces lo que se ha escogido. Los griegos hablan de ella para la elección de los magistrados o de las mejores leyes, para el reclutamiento de las tropas, para una colección de bellos pasajes sacados de los libros.
 
-Aquí, el que escoge es siempre **ʾĔlohīm**, o el Señor. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] pone como objeción todo el mal que ha hecho [[Shaʾul-de-Tarsos|Shāʾūl]]. El Señor le responde: «*Ve, porque este es para mí un instrumento de* eklogē» (*Hechos de los Apóstoles* 9:15). La palabra traducida por «instrumento» designa un utensilio, una vasija.
+Aquí, el que escoge es siempre **ʾĔlohīm**, o el Señor. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] pone como objeción todo el mal que ha hecho [[Shaʾul-de-Tarsos|Shāʾūl]]. El Señor le responde: «*Ve, porque este es para mí un instrumento de* eklogē» (*Hechos de los Apóstoles* 9:15). La palabra traducida por «instrumento» designa un utensilio, una vasija.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] la usa sobre todo al hablar de [[Yisraʾel|Yisřāʾél]]. Recuerda a los dos hijos que [[Rivqah|Řivqāh]] llevaba en el vientre. Una palabra decidió entre ellos cuando «*todavía no habían nacido ni habían hecho nada* **tōv** *ni malo, para que el designio de* **ʾĔlohīm** *según la* eklogē *permanezca*» (*Romanos* 9:11). Más adelante, la *eklogē* se convierte en un grupo de gente: ella obtuvo lo que [[Yisraʾel|Yisřāʾél]] busca; «*los demás*» fueron endurecidos (*Romanos* 11:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] la usa sobre todo al hablar de [[Yisraʾel|YisřāʾÉl]]. Recuerda a los dos hijos que [[Rivqah|Řivqāh]] llevaba en el vientre. Una palabra decidió entre ellos cuando «*todavía no habían nacido ni habían hecho nada* **tōv** *ni malo, para que el designio de* **ʾĔlohīm** *según la* eklogē *permanezca*» (*Romanos* 9:11). Más adelante, la *eklogē* se convierte en un grupo de gente: ella obtuvo lo que [[Yisraʾel|YisřāʾÉl]] busca; «*los demás*» fueron endurecidos (*Romanos* 11:7).
 
 ## Cómo lo sabemos
 

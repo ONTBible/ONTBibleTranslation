@@ -1,4 +1,4 @@
-# Yoqthəʾél
+# YoqthəʾÉl
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yoqthəʾél* / יָקְתְאֵל). The end of the name is **ʾÉl**, a name of God. The beginning has not been explained for certain.
+(*YoqthəʾÉl* / יָקְתְאֵל). The end of the name is **ʾÉl**, a name of God. The beginning has not been explained for certain.
 
 ## The Rock that changes its name
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], **mèlèkh** of [[Yehudah|Yəhūdāh]], defeats [[ʾEdom|ʾĔdōm]] in the valley of Salt: ten thousand dead. Then he takes a fortress, *ha-Sèlaʿ*, “the Rock”. He gives it a brand-new name: “*He called it Yoqthəʾél, to this day*” (*2 Kings* 14:7).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], **mèlèkh** of [[Yehudah|Yəhūdāh]], defeats [[ʾEdom|ʾĔdōm]] in the valley of Salt: ten thousand dead. Then he takes a fortress, *ha-Sèlaʿ*, “the Rock”. He gives it a brand-new name: “*He called it YoqthəʾÉl, to this day*” (*2 Kings* 14:7).
 
 People long thought of Petra, the city carved into the rock. Many today prefer es-Sela, a rock farther north, in Jordan, which has kept the name.
 
@@ -27,11 +27,11 @@ Is it the same Rock? The text does not say: the word can also mean any rock at a
 
 ## Another town
 
-There is also a Yoqthəʾél in the low hills of [[Yehudah|Yəhūdāh]], mentioned next to [[Lakhish|Lākhīsh]] (*Joshua* 15:38). We know nothing about it.
+There is also a YoqthəʾÉl in the low hills of [[Yehudah|Yəhūdāh]], mentioned next to [[Lakhish|Lākhīsh]] (*Joshua* 15:38). We know nothing about it.
 
 ## See also
 
-The one who names it: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. The land taken: [[ʾEdom|ʾĔdōm]].
+The one who names it: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]]. The land taken: [[ʾEdom|ʾĔdōm]].
 
 ## How we know this
 
@@ -43,3 +43,5 @@ The one who names it: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. The land take
 ## Source
 
 3371 · יָקְתְאֵל
+
+Nature : lieu

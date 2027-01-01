@@ -15,7 +15,7 @@
 
 [[Mosheh|Moshèh]] envía a doce hombres a ver el país de [[Kenaʿan|Kənaʿan]]. Suben hasta [[Ḥevron|Ḥèvřōn]], y luego llegan a esta cañada. Es el tiempo de las primeras uvas.
 
-Cortan una rama con un solo racimo. ==Hacen falta dos hombres y una vara para llevarlo.== Toman también granadas e higos (*Números* 13:23). «*A aquel lugar lo llamaron la cañada de ʾÈshkōl, a causa del racimo que los hijos de [[Yisraʾel|Yisřāʾél]] habían cortado allí*» (*Números* 13:24).
+Cortan una rama con un solo racimo. ==Hacen falta dos hombres y una vara para llevarlo.== Toman también granadas e higos (*Números* 13:23). «*A aquel lugar lo llamaron la cañada de ʾÈshkōl, a causa del racimo que los hijos de [[Yisraʾel|YisřāʾÉl]] habían cortado allí*» (*Números* 13:24).
 
 Cuarenta días después de haber partido, muestran las frutas al pueblo (*Números* 13:25-26). El país es bueno. Pero hablan también de sus ciudades fortificadas y de sus hombres inmensos, y el pueblo ya no quiere ir. Más tarde, [[Mosheh|Moshèh]] recordará esta cañada para decir cómo se vino abajo el ánimo (*Números* 32:9).
 
@@ -38,3 +38,5 @@ La ciudad vecina: [[Ḥevron|Ḥèvřōn]]. El hombre del mismo nombre: [[ʾEshk
 — · אֶשְׁכּוֹל
 
 El número 812 sirve también para ʾÈshkol, el vecino de ʾAvřām.
+
+Nature : lieu

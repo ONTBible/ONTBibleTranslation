@@ -46,7 +46,7 @@ Los traductores griegos lo entendieron así. De los cuarenta y cuatro usos que h
 
 Los **Nistāřōth** son uno de los cuatro modos de la Kənèsèth — el que atraviesa la arquitectura de lo que no se ve: el consejo divino, las jerarquías celestes, los poderes que hay detrás de los imperios. Uno creería, pues, que este modo ==levanta== el velo, y que su nombre designa lo que ya no está velado. ==Es lo contrario.==
 
-El versículo no dice que lo velado seguirá siéndolo. Dice ==de quién es==, y eso ==sigue siendo verdad después de haberlo visto==. El que ve atraviesa y vuelve, pero nadie le ha ==entregado== lo que vio. Le queda el encargo, no la propiedad. [[Daniyyeʾl|Dāniyyéʾl]] lo dice después de una visión: «*estuve enfermo días enteros* […] *y nadie comprendía*» (Daniel 8:27).
+El versículo no dice que lo velado seguirá siéndolo. Dice ==de quién es==, y eso ==sigue siendo verdad después de haberlo visto==. El que ve atraviesa y vuelve, pero nadie le ha ==entregado== lo que vio. Le queda el encargo, no la propiedad. [[Daniyyeʾl|DāniyyÉʾl]] lo dice después de una visión: «*estuve enfermo días enteros* […] *y nadie comprendía*» (Daniel 8:27).
 
 Por eso el modo lleva este nombre, y no «apocalipsis», que viene del griego y significa ==quitar el velo==: ahí algo ha cambiado de estado. **Nistāřōth** nombra lo que ==no cambia de estado cuando se lo mira==.
 
@@ -71,7 +71,7 @@ Un canto, dos usos: lo que escapa a la mirada de un hombre sobre sí mismo, y lo
 
 ## Formes
 
-nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+nistar
 
 ## Source
 

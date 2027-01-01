@@ -11,7 +11,7 @@
 
 You grant one thing, and you hold to another in spite of it. The little word (*homōs* / ὅμως) does this work: “all the same”, “yet”. It comes from an almost identical word that meant “in the same way”.
 
-*John* has just quoted [[Yeshaʿyahu|Yəshaʿyāhū]] about those who do not see. It goes on: “homōs, *however, even among the leaders, many put their trust in him*” (*John* 12:42).
+*John* has just quoted [[Yeshaʿyahu|YəshaʿYāhū]] about those who do not see. It goes on: “homōs, *however, even among the leaders, many put their trust in him*” (*John* 12:42).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses it twice, at the head of a comparison, and there the sentence is harder. “Homōs, *lifeless things that give a sound*”: if the flute or the lyre does not keep its notes distinct, how will anyone recognize the tune? (*1 Corinthians* 14:7). Then: “homōs, *once a man's* **bəřīth** *has been ratified, no one annuls it*” (*Galatians* 3:15).
 

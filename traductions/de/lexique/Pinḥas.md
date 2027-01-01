@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Pīnəḥās* / פִּינְחָס) — ==der Text erklärt ihn nicht==. Meistens erkennt man darin ==einen Namen aus [[Mitsřayim]]==: *pꜣ-nḥsy*, „der Nubier“, der Mann aus dem Land im Süden. Seine Mutter ist ==eine der Töchter von [[Putiʾel|Pūtīʾél]]== (*Exodus* 6:25), und die Liste, die ihn nennt, steht vor dem Auszug aus [[Mitsrayim|Mitsřayim]]. Die Erklärung aus dem Ägyptischen ist die der Wörterbücher; der Text selbst sagt nichts davon.
+(*Pīnəḥās* / פִּינְחָס) — ==der Text erklärt ihn nicht==. Meistens erkennt man darin ==einen Namen aus [[Mitsřayim]]==: *pꜣ-nḥsy*, „der Nubier“, der Mann aus dem Land im Süden. Seine Mutter ist ==eine der Töchter von [[Putiʾel|PūtīʾÉl]]== (*Exodus* 6:25), und die Liste, die ihn nennt, steht vor dem Auszug aus [[Mitsrayim|Mitsřayim]]. Die Erklärung aus dem Ägyptischen ist die der Wörterbücher; der Text selbst sagt nichts davon.
 
 ## Drei Männer tragen diesen Namen
 
@@ -17,11 +17,11 @@ Die beiden bekanntesten sind **kohănīm**, und sie machen von demselben Amt zwe
 
 ## Der Sohn von ʾÈlʿāzāř
 
-Er ist der Sohn von [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] und der Enkel von [[ʾAhăřon]]. In Shittim, gegenüber von [[Yeriḥo|Yəřīḥō]], hat sich das Volk an den [[Baʿal]] von [[Peʿor|Pəʿōř]] gebunden. Eine Plage trifft das Lager. Die ʿédāh weint am Eingang des Zeltes. Und vor ihren Augen bringt ein **ʾīsh** aus [[Yisraʾel|Yisřāʾél]] eine Frau aus [[Midyan|Midyān]] zu den Seinen (*Numeri* 25:6).
+Er ist der Sohn von [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] und der Enkel von [[ʾAhăřon]]. In Shittim, gegenüber von [[Yeriḥo|Yəřīḥō]], hat sich das Volk an den [[Baʿal]] von [[Peʿor|Pəʿōř]] gebunden. Eine Plage trifft das Lager. Die ʿédāh weint am Eingang des Zeltes. Und vor ihren Augen bringt ein **ʾīsh** aus [[Yisraʾel|YisřāʾÉl]] eine Frau aus [[Midyan|Midyān]] zu den Seinen (*Numeri* 25:6).
 
 ==Pīnəḥās sieht es.== Er steht mitten aus der ʿédāh auf, nimmt eine Lanze, geht hinter dem Mann in die Kammer und durchbohrt beide. Die Plage hört auf (*Numeri* 25:7-8).
 
-**YHWH** sagt, was diese Tat bewirkt hat: „*Er hat meine Glut von den Söhnen von [[Yisraʾel|Yisřāʾél]] abgewendet*“. Und er gibt ihm „*meine* **bəřīth** *des* **shālōm**“ (25:12) — dann eine **bəřīth** des Amtes als **kohén** für den **ʿōlām**, ihm und seinem Samen (25:13). Das Wort wiegt schwer. Die Wurzel von **shālōm** sagt ==ganz sein==, und eine ihrer Formen, *shillém*, sagt: zurückgeben, was fehlte. Nun erklärt der nächste Vers die Gabe mit einer Tat der Wiederherstellung: Er hat die Söhne von [[Yisraʾel|Yisřāʾél]] „*bedeckt*“, *wa-yəkhappéř* (25:13). Der Text gibt diesen **shālōm** nicht einem friedlichen Mann: Er gibt ihn dem, der gerade zugeschlagen hat.
+**YHWH** sagt, was diese Tat bewirkt hat: „*Er hat meine Glut von den Söhnen von [[Yisraʾel|YisřāʾÉl]] abgewendet*“. Und er gibt ihm „*meine* **bəřīth** *des* **shālōm**“ (25:12) — dann eine **bəřīth** des Amtes als **kohén** für den **ʿōlām**, ihm und seinem Samen (25:13). Das Wort wiegt schwer. Die Wurzel von **shālōm** sagt ==ganz sein==, und eine ihrer Formen, *shillém*, sagt: zurückgeben, was fehlte. Nun erklärt der nächste Vers die Gabe mit einer Tat der Wiederherstellung: Er hat die Söhne von [[Yisraʾel|YisřāʾÉl]] „*bedeckt*“, *wa-yəkhappéř* (25:13). Der Text gibt diesen **shālōm** nicht einem friedlichen Mann: Er gibt ihn dem, der gerade zugeschlagen hat.
 
 ## Was der Psalm davon behält
 
@@ -45,7 +45,7 @@ Ein dritter Pīnəḥās kommt bei der Rückkehr aus dem Exil vor, in einer List
 
 Der andere [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] dient in [[Shiloh]], mit seinem Bruder [[Ḥofni|Ḥofnī]]. Der Text urteilt über sie in einer Zeile: „*Die Söhne von [[ʿEli-kohen-à-Shiloh|ʿÉlī]] waren Söhne der Nichtsnutzigkeit, sie kannten nicht* **YHWH**“ (*1. Samuel* 2:12).
 
-Sie nehmen die Lade mit in den Kampf gegen die [[Pelishtim|Pəlishtīm]]. Die Lade wird erbeutet, und beide sterben (*1. Samuel* 4:11). Die Frau von Pīnəḥās bringt bei dieser Nachricht ihr Kind zur Welt und nennt es [[ʾI-Khavod|ʾĪ-Khāvōd]] — „*die* **kāvōd** *— wo ist sie?*“ oder „*keine* **kāvōd** mehr“: Das kleine Wort *ʾi* kann das eine oder das andere sagen. Denn, sagt sie, ==die **kāvōd** ist aus [[Yisraʾel|Yisřāʾél]] verbannt== (4:21).
+Sie nehmen die Lade mit in den Kampf gegen die [[Pelishtim|Pəlishtīm]]. Die Lade wird erbeutet, und beide sterben (*1. Samuel* 4:11). Die Frau von Pīnəḥās bringt bei dieser Nachricht ihr Kind zur Welt und nennt es [[ʾI-Khavod|ʾĪ-Khāvōd]] — „*die* **kāvōd** *— wo ist sie?*“ oder „*keine* **kāvōd** mehr“: Das kleine Wort *ʾi* kann das eine oder das andere sagen. Denn, sagt sie, ==die **kāvōd** ist aus [[Yisraʾel|YisřāʾÉl]] verbannt== (4:21).
 
 Zwei Männer, ein einziger Name, ein einziges Amt. ==Der eine hält die Plage auf; der andere verliert die Lade.==
 
@@ -80,3 +80,5 @@ Pīnəḥās
 — · פִּינְחָס
 
 Mehrere Personen tragen diesen Namen; die Nummer 6372 gehört ihnen allen.
+
+Nature : personne

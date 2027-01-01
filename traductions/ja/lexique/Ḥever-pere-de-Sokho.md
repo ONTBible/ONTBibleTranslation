@@ -22,7 +22,7 @@
 
 両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Yehudiyyah|Yəhudiyyāh]]（イェ˘フディッヤー）。
 
-兄弟姉妹：[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）。
+兄弟姉妹：[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Yequtiʾel|YəqūthīʾÉl]]（イェ˘ʿクース゚ィーエーㇽ゚）、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yishbaḥ]]（イィㇱバʿㇵ）。
 
 息子：[[Sokho|Sōkhō]]（ソーッホー）。
 
@@ -46,3 +46,5 @@
 — · חֶבֶר
 
 この名を持つ人は何人もいます。2268番は、その全員に共通の番号です。
+
+Nature : personne

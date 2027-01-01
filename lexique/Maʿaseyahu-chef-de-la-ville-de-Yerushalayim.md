@@ -1,4 +1,4 @@
-# Maʿăséyāhū, chef de la ville de Yəřūshālayim
+# MaʿăséYāhū, chef de la ville de Yəřūshālayim
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Envoyé avec l'argent
 
-Maʿăséyāhū est « *le **sař** de la ville* », le chef de [[Yerushalayim|Yəřūshālayim]]. La dix-huitième année de son règne, [[Yoʾshiyyahu|Yoʾshiyyāhū]] veut réparer le Temple. Il envoie trois hommes de confiance : le scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le chef de la ville, et [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], l'homme des archives (*2 Chroniques* 34:8). Ils vont trouver le **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. L'argent donné par le peuple passe alors aux ouvriers, qui achètent des pierres de taille et du bois (*2 Chroniques* 34:9-11).
+MaʿăséYāhū est « *le **sař** de la ville* », le chef de [[Yerushalayim|Yəřūshālayim]]. La dix-huitième année de son règne, [[Yoʾshiyyahu|YoʾshiYYāhū]] veut réparer le Temple. Il envoie trois hommes de confiance : le scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le chef de la ville, et [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], l'homme des archives (*2 Chroniques* 34:8). Ils vont trouver le **kohén** [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]. L'argent donné par le peuple passe alors aux ouvriers, qui achètent des pierres de taille et du bois (*2 Chroniques* 34:9-11).
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, fils d'ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, fils de Shallum le gardien du seuil]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, fils de ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, joueur de harpe sous Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officier de ʿUzziyyāhū]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, fils d'ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, fils de Shallum le gardien du seuil]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, fils de ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, joueur de harpe sous Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officier de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Cinq autres personnes le portent.
 — · מַעֲשֵׂיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4641 est le leur à toutes.
+
+Nature : personne

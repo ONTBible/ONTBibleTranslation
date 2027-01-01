@@ -43,3 +43,5 @@ El manuscrito que escribe *Naviison* probablemente se equivocó, y su forma quer
 — · *(ningún testigo hebreo)*
 
 El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. No hay ninguna forma hebrea atestiguada, y no se le puede atribuir ningún número.
+
+Nature : dieu

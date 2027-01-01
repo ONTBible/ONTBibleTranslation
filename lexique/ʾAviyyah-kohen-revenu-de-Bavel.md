@@ -1,4 +1,4 @@
-# ʾĂviyyāh, kohén revenu de Bāvèl
+# ʾĂviYYāh, kohén revenu de Bāvèl
 
 ## Prononciation
 
@@ -11,28 +11,28 @@
 
 ## Le **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה) veut dire « Yāh est mon père ». Yāh est une forme courte de **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה) veut dire « Yāh est mon père ». Yāh est une forme courte de **YHWH**.
 
 ## Une famille qui dure
 
-Sous [[Dawid|Dāwid]], les **kohănīm** étaient répartis en vingt-quatre groupes pour servir à tour de rôle. Le huitième portait le nom d'un [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Chroniques* 24:10).
+Sous [[Dawid|Dāwid]], les **kohănīm** étaient répartis en vingt-quatre groupes pour servir à tour de rôle. Le huitième portait le nom d'un [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]] (*1 Chroniques* 24:10).
 
-Des siècles plus tard, un ʾĂviyyāh figure parmi les chefs de **kohănīm** remontés de [[Bavel|Bāvèl]] au premier retour. Il est le douzième (*Néhémie* 12:4). Le texte ne dit pas s'il descend de l'autre. Après lui, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] dirige la famille (*Néhémie* 12:17).
+Des siècles plus tard, un ʾĂviYYāh figure parmi les chefs de **kohănīm** remontés de [[Bavel|Bāvèl]] au premier retour. Il est le douzième (*Néhémie* 12:4). Le texte ne dit pas s'il descend de l'autre. Après lui, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] dirige la famille (*Néhémie* 12:17).
 
 ## Sur l'engagement du peuple
 
-Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un ʾĂviyyāh scelle le document où le peuple écrit ses promesses. Il se trouve entre [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] et [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Néhémie* 10:8 (10:7)). [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] le suivait déjà sur la liste du retour. L'ordre des familles n'a donc pas beaucoup bougé, même si les hommes ont sans doute changé.
+Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], un ʾĂviYYāh scelle le document où le peuple écrit ses promesses. Il se trouve entre [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] et [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Néhémie* 10:8 (10:7)). [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] le suivait déjà sur la liste du retour. L'ordre des familles n'a donc pas beaucoup bougé, même si les hommes ont sans doute changé.
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, femme de Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, fils de Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, fils de Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, fils de Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, fils de Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén du huitième tour]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, femme de Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, fils de Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, fils de ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, fils de Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, fils de Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén du huitième tour]]
 
 ## D'où nous le savons
 
@@ -46,3 +46,5 @@ Six autres personnes le portent.
 — · אֲבִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 29 est le leur à toutes.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥannāh, Mutter von Shəmūʾél
+# Ḥannāh, Mutter von ShəmūʾÉl
 
 ## Aussprache
 
@@ -22,19 +22,19 @@ Sie betet ==auf ihrem **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶ�
 
 ## Das erbetene Kind
 
-Das Kind kommt. Sie nennt es [[Shemuʾel|Shəmūʾél]], „*denn von* **YHWH** *habe ich ihn erbeten*“ (*1. Samuel* 1:20). Und sobald es entwöhnt ist, bringt sie es zurück und lässt es dort: „*Er ist* shāʾūl *für* **YHWH**“ — ausgeliehen, erbeten, es ist dasselbe Wort (*1. Samuel* 1:28).
+Das Kind kommt. Sie nennt es [[Shemuʾel|ShəmūʾÉl]], „*denn von* **YHWH** *habe ich ihn erbeten*“ (*1. Samuel* 1:20). Und sobald es entwöhnt ist, bringt sie es zurück und lässt es dort: „*Er ist* shāʾūl *für* **YHWH**“ — ausgeliehen, erbeten, es ist dasselbe Wort (*1. Samuel* 1:28).
 
 Jedes Jahr, wenn sie mit ihrem **ʾīsh** hinaufgeht, bringt sie ihm ==ein kleines Gewand==, das sie ihm gemacht hat (*1. Samuel* 2:19). Und der Text sagt, dass **YHWH** nach ihr sah: Sie bekam noch drei Söhne und zwei Töchter (2:21).
 
 ## Das Lied
 
-An dem Tag, an dem sie das Kind dort lässt, singt sie (*1. Samuel* 2:1-10). Ihr Lied dreht um, was man für fest hielt: „*Die Unfruchtbare hat siebenmal geboren*“; „**YHWH** *lässt sterben und macht lebendig, er lässt hinabsteigen in den* **Shəʾōl** *und lässt daraus heraufsteigen*“ (2:5-6). Es schließt mit einem **mèlèkh** und mit *məshīḥō*, seinem Gesalbten (2:10). Als sie es singt, ==gibt es in [[Yisřāʾél]] noch keinen **mèlèkh**==.
+An dem Tag, an dem sie das Kind dort lässt, singt sie (*1. Samuel* 2:1-10). Ihr Lied dreht um, was man für fest hielt: „*Die Unfruchtbare hat siebenmal geboren*“; „**YHWH** *lässt sterben und macht lebendig, er lässt hinabsteigen in den* **Shəʾōl** *und lässt daraus heraufsteigen*“ (2:5-6). Es schließt mit einem **mèlèkh** und mit *məshīḥō*, seinem Gesalbten (2:10). Als sie es singt, ==gibt es in [[YisřāʾÉl]] noch keinen **mèlèkh**==.
 
 Tausend Jahre später greift das Lied von [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ihres auf (*Lukas* 1:46-55). Die Mächtigen steigen darin hinab, die Niedrigen steigen auf, die Hungrigen werden gesättigt, wie bei Ḥannāh. Und [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sagt, dass Gott „*die Erniedrigung seiner Dienerin angesehen hat*“ (*Lukas* 1:48). Im Griechischen sind das ==genau die Worte des Gelübdes von Ḥannāh== in der Septuaginta: *tapeinōsin tēs doulēs*. Im nächsten Kapitel tritt eine andere Frau mit demselben **shém** auf, im Tempel: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]]. Der Text verbindet die beiden Frauen nicht. Aber beide beten im Haus von **YHWH**.
 
 ## Siehe auch
 
-Der Sohn: [[Shemuʾel|Shəmūʾél]]. Der Ort ihres Gebets: [[Shiloh]]. Die, die dasselbe Wort **ʿŏnī** empfing: [[Hāgāř]].
+Der Sohn: [[Shemuʾel|ShəmūʾÉl]]. Der Ort ihres Gebets: [[Shiloh]]. Die, die dasselbe Wort **ʿŏnī** empfing: [[Hāgāř]].
 
 Das Wort für das ausgeliehene Kind, *shāʾūl*, ist auch ein **shém**: der des ersten Königs, [[Shaʾul-fils-de-Qish|Shāʾūl]], den ihr Sohn salben wird.
 
@@ -46,7 +46,7 @@ Derselbe **shém**, von einer anderen getragen: [[Ḥannah-fille-de-Penuʾel|Ḥ
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥannah-fille-de-Penuʾel|Ḥannāh, Tochter von Pənūʾél]]
+- [[Ḥannah-fille-de-Penuʾel|Ḥannāh, Tochter von PənūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -61,3 +61,5 @@ Eine weitere Person trägt ihn.
 Mehrere Personen tragen diesen Namen; die Nummer 2584 gehört ihnen allen.
 
 Der hebräische Text gibt diesen Namen nur ihr, dreizehnmal, immer in *1. Samuel* 1-2.
+
+Nature : personne

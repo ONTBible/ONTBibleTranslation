@@ -26,23 +26,23 @@ Sicher ist, dass der Text ihn schon ==den Berg des **ʾĔlohīm**== nennt, bevor
 
 Später hat das Volk Durst. **YHWH** sagt zu [[Mosheh|Moshèh]]: „*Ich werde dort vor dir stehen, auf dem Felsen, am Ḥořév*“; schlag den Felsen, und das Wasser wird herauskommen (*Exodus* 17:6). ==Der Trockene gibt zu trinken.==
 
-Dann kommt der Tag, den *Deuteronomium* ==den Tag des **qāhāl**== nennt: Das Volk steht am Fuß des Berges, und **YHWH** spricht mitten aus dem Feuer. „*Ihr hörtet eine Stimme von Worten, und eine Gestalt saht ihr nicht: nur eine Stimme*“ (*Deuteronomium* 4:12). Die **bəřīth** wird dort geschlossen (5:2). Dort macht man auch das Kalb, und dort legen die Söhne von [[Yisraʾel|Yisřāʾél]], als sie von der Verfehlung zurückkommen, ihren Schmuck ab, „*vom Berg Ḥořév an*“ (*Exodus* 33:6). Die steinernen Tafeln, die man dort empfängt, sind Jahrhunderte später ==das Einzige==, was in der Lade der **bəřīth** liegt (*1. Könige* 8:9).
+Dann kommt der Tag, den *Deuteronomium* ==den Tag des **qāhāl**== nennt: Das Volk steht am Fuß des Berges, und **YHWH** spricht mitten aus dem Feuer. „*Ihr hörtet eine Stimme von Worten, und eine Gestalt saht ihr nicht: nur eine Stimme*“ (*Deuteronomium* 4:12). Die **bəřīth** wird dort geschlossen (5:2). Dort macht man auch das Kalb, und dort legen die Söhne von [[Yisraʾel|YisřāʾÉl]], als sie von der Verfehlung zurückkommen, ihren Schmuck ab, „*vom Berg Ḥořév an*“ (*Exodus* 33:6). Die steinernen Tafeln, die man dort empfängt, sind Jahrhunderte später ==das Einzige==, was in der Lade der **bəřīth** liegt (*1. Könige* 8:9).
 
 ### Der Mann, der dorthin zurückkehrt
 
-Jahrhunderte nach [[Mosheh|Moshèh]] flieht [[ʾÉliyyāhū]] vor [[ʾĪzèvèl]]. Er geht ==vierzig Tage und vierzig Nächte== bis zum Ḥořév, dem Berg des **ʾĔlohīm** — so viele Tage, wie [[Mosheh|Moshèh]] auf dem Berg war. Er geht in ==die== Höhle: Der Text setzt den Artikel, als würde man sie kennen, und sagt nicht, welche.
+Jahrhunderte nach [[Mosheh|Moshèh]] flieht [[ʾÉliYYāhū]] vor [[ʾĪzèvèl]]. Er geht ==vierzig Tage und vierzig Nächte== bis zum Ḥořév, dem Berg des **ʾĔlohīm** — so viele Tage, wie [[Mosheh|Moshèh]] auf dem Berg war. Er geht in ==die== Höhle: Der Text setzt den Artikel, als würde man sie kennen, und sagt nicht, welche.
 
-„*Was tust du hier, [[ʾEliyyahu|ʾÉliyyāhū]]?*“ Er antwortet. **YHWH** zieht vorüber — genau das Verb von *Exodus* 33:22, wo seine **kāvōd** an der Felsspalte vorüberzieht, die [[Mosheh|Moshèh]] schützt. Ein großer Wind spaltet die Berge: Das Hebräische sagt **řūaḥ**, ==und **YHWH** ist nicht in der **řūaḥ**==. Ein Erdbeben: **YHWH** ist nicht darin. Ein Feuer: ==**YHWH** ist nicht im Feuer==.
+„*Was tust du hier, [[ʾEliyyahu|ʾÉliYYāhū]]?*“ Er antwortet. **YHWH** zieht vorüber — genau das Verb von *Exodus* 33:22, wo seine **kāvōd** an der Felsspalte vorüberzieht, die [[Mosheh|Moshèh]] schützt. Ein großer Wind spaltet die Berge: Das Hebräische sagt **řūaḥ**, ==und **YHWH** ist nicht in der **řūaḥ**==. Ein Erdbeben: **YHWH** ist nicht darin. Ein Feuer: ==**YHWH** ist nicht im Feuer==.
 
 Am selben Ort hatte das Volk **YHWH** mitten aus dem Feuer sprechen hören. ==Hier zieht das Feuer vorüber, und es ist leer.==
 
-Dann *qōl dəmāmāh daqqāh* — Wort für Wort: ==eine Stimme von feiner Stille==. Die drei Wörter fügen sich schlecht zusammen, und die Übersetzungen wählen: ein Flüstern, eine Stille oder, in der Septuaginta, „*die Stimme eines leichten Lufthauchs*“. Die ONT lässt die drei beieinander. [[ʾEliyyahu|ʾÉliyyāhū]] verhüllt sein Gesicht mit seinem Mantel, geht hinaus und stellt sich an den Eingang der Höhle, und dieselbe Frage kommt wieder, Wort für Wort.
+Dann *qōl dəmāmāh daqqāh* — Wort für Wort: ==eine Stimme von feiner Stille==. Die drei Wörter fügen sich schlecht zusammen, und die Übersetzungen wählen: ein Flüstern, eine Stille oder, in der Septuaginta, „*die Stimme eines leichten Lufthauchs*“. Die ONT lässt die drei beieinander. [[ʾEliyyahu|ʾÉliYYāhū]] verhüllt sein Gesicht mit seinem Mantel, geht hinaus und stellt sich an den Eingang der Höhle, und dieselbe Frage kommt wieder, Wort für Wort.
 
-Das Buch von [[Malʾākhī]] schließt mit diesem Ort: „*Erinnert euch an die tōřāh von [[Mosheh|Moshèh]], meinem Knecht, die ich ihm am Ḥořév aufgetragen habe*“, und siehe, ich sende euch ʾÉliyyāh, den **nāvīʾ** (*Maleachi* 3:22-23 (4:4-5)). Die beiden Männer des Berges, Seite an Seite, ==in seinen letzten Versen==.
+Das Buch von [[Malʾākhī]] schließt mit diesem Ort: „*Erinnert euch an die tōřāh von [[Mosheh|Moshèh]], meinem Knecht, die ich ihm am Ḥořév aufgetragen habe*“, und siehe, ich sende euch ʾÉliYYāh, den **nāvīʾ** (*Maleachi* 3:22-23 (4:4-5)). Die beiden Männer des Berges, Seite an Seite, ==in seinen letzten Versen==.
 
 ## Siehe auch
 
-Der andere Name des Berges: [[Sinai|Sīnay]]. Die, die hinaufsteigen: [[Moshèh]], [[ʾÉliyyāhū]]. Der Weg, der von dort ausgeht: elf Tage bis [[Qadesh|Qādésh-Bařnéaʿ]], über das Gebirge [[Séʿīř]] (*Deuteronomium* 1:2).
+Der andere Name des Berges: [[Sinai|Sīnay]]. Die, die hinaufsteigen: [[Moshèh]], [[ʾÉliYYāhū]]. Der Weg, der von dort ausgeht: elf Tage bis [[Qadesh|Qādésh-Bařnéaʿ]], über das Gebirge [[Séʿīř]] (*Deuteronomium* 1:2).
 
 Das Wort für den Tag, der dort stattfindet: **qāhāl**. Was man dort schließt: **bəřīth**.
 
@@ -56,3 +56,5 @@ Das Wort für den Tag, der dort stattfindet: **qāhāl**. Was man dort schließt
 ## Source
 
 2722 · חֹרֵב
+
+Nature : lieu

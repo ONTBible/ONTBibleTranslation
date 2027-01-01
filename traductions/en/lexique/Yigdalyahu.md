@@ -1,4 +1,4 @@
-# Yigdalyāhū
+# YigdalYāhū
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Yigdalyāhū* / יִגְדַּלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
+(*YigdalYāhū* / יִגְדַּלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
 
 ## He, or his son?
 
-A room in the house of **YHWH** bears the name of the “*sons of [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]], son of Yigdalyāhū, man of **ʾĔlohīm***” (*Jeremiah* 35:4). This is what someone who carried the word of **ʾĔlohīm** was called, like [[Mosheh|Moshèh]] or [[ʾEliyyahu|ʾÉliyyāhū]].
+A room in the house of **YHWH** bears the name of the “*sons of [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]], son of YigdalYāhū, man of **ʾĔlohīm***” (*Jeremiah* 35:4). This is what someone who carried the word of **ʾĔlohīm** was called, like [[Mosheh|Moshèh]] or [[ʾEliyyahu|ʾÉliYYāhū]].
 
-But to whom does this title apply? In Hebrew, it comes after the name of Yigdalyāhū, and it can also go back to [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]]. The sentence does not allow us to choose.
+But to whom does this title apply? In Hebrew, it comes after the name of YigdalYāhū, and it can also go back to [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]]. The sentence does not allow us to choose.
 
 ## See also
 
@@ -30,3 +30,5 @@ Son: [[Ḥanan-fils-de-Yigdalyahu|Ḥānān]].
 ## Source
 
 3012 · יִגְדַּלְיָהוּ
+
+Nature : personne

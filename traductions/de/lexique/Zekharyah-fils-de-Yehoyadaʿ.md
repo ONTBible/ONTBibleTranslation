@@ -1,4 +1,4 @@
-# Zəkhařyāh, Sohn von Yəhōyādāʿ
+# ZəkhařYāh, Sohn von Yəhōyādāʿ
 
 ## Aussprache
 
@@ -11,27 +11,27 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==sich erinnern==, und *Yāh*. ==**YHWH** hat sich erinnert.== Seine Erzählung steckt ganz in diesem Verb. ==Es ist derselbe **shém**== wie der des **nāvīʾ** der Rückkehr, [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]], und der des **kohén**, der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ist, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]].
+(*ZəkhařYāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==sich erinnern==, und *Yāh*. ==**YHWH** hat sich erinnert.== Seine Erzählung steckt ganz in diesem Verb. ==Es ist derselbe **shém**== wie der des **nāvīʾ** der Rückkehr, [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]], und der des **kohén**, der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ist, [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]].
 
 ## Der Sohn dessen, der den König gerettet hatte
 
-Zəkhařyāh, Sohn von [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], dem **kohén**. Er lebt lange vor dem Exil, unter dem König [[Yōʾāsh]] von [[Yehudah|Yəhūdāh]].
+ZəkhařYāh, Sohn von [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], dem **kohén**. Er lebt lange vor dem Exil, unter dem König [[Yōʾāsh]] von [[Yehudah|Yəhūdāh]].
 
 Sein Vater hatte diesen König gerettet. Als Kind war [[Yoʾash|Yōʾāsh]] sechs Jahre lang im Haus von **YHWH** versteckt worden, während man die königlichen Nachkommen niedermetzelte; dann hatte [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] ihn zum König gemacht (*2. Könige* 11; *2. Chronik* 22-23). Solange der alte **kohén** lebt, tut der König, was gerade ist (*2. Chronik* 24:2). Nach dessen Tod wendet er sich ab (*2. Chronik* 24:15-18).
 
 ## Bekleidet mit der Řūaḥ
 
-**YHWH** sendet **nəvīʾīm**, um das Volk zurückzuholen, und man hört nicht auf sie (*2. Chronik* 24:19). Da ==bekleidet die **Řūaḥ** von **ʾĔlohīm** Zəkhařyāh== — das Verb ist das für ein Kleid, das man anzieht (*2. Chronik* 24:20). Er stellt sich über dem Volk auf und sagt: „*So spricht* **ʾĔlohīm**: *Warum übertretet ihr die Gebote von* **YHWH**? *Es wird euch nicht gelingen. Weil ihr* **YHWH** *verlassen habt, verlässt er euch.*“
+**YHWH** sendet **nəvīʾīm**, um das Volk zurückzuholen, und man hört nicht auf sie (*2. Chronik* 24:19). Da ==bekleidet die **Řūaḥ** von **ʾĔlohīm** ZəkhařYāh== — das Verb ist das für ein Kleid, das man anzieht (*2. Chronik* 24:20). Er stellt sich über dem Volk auf und sagt: „*So spricht* **ʾĔlohīm**: *Warum übertretet ihr die Gebote von* **YHWH**? *Es wird euch nicht gelingen. Weil ihr* **YHWH** *verlassen habt, verlässt er euch.*“
 
 Der Text nennt ihn *ha-kohén*. Trotzdem spricht er mit der Formel der **nəvīʾīm**, und was ihn sprechen lässt, ist die **Řūaḥ**, die ihn bekleidet: ==ein **kohén** durch seine Geburt und an diesem Tag der Mund eines **nāvīʾ**==.
 
-Man steinigt ihn, auf Befehl des Königs, ==im Hof des Hauses von **YHWH**== (*2. Chronik* 24:21). Der König hat sich nicht an den **ḥèsèd** erinnert, den der Vater von Zəkhařyāh ihm erwiesen hatte — *loʾ zākhař*, ==genau das Verb des Namens== (*2. Chronik* 24:22). Und der Sterbende sagt: „**YHWH** *wird sehen, und er wird fordern.*“
+Man steinigt ihn, auf Befehl des Königs, ==im Hof des Hauses von **YHWH**== (*2. Chronik* 24:21). Der König hat sich nicht an den **ḥèsèd** erinnert, den der Vater von ZəkhařYāh ihm erwiesen hatte — *loʾ zākhař*, ==genau das Verb des Namens== (*2. Chronik* 24:22). Und der Sterbende sagt: „**YHWH** *wird sehen, und er wird fordern.*“
 
-## Vom Blut von Hèvèl bis zum Blut von Zəkhařyāh
+## Vom Blut von Hèvèl bis zum Blut von ZəkhařYāh
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nennt ihn: ==vom Blut von [[Hèvèl]] bis zum Blut von Zəkhařyāh==, getötet zwischen dem Altar und dem Haus (*Lukas* 11:51). *Lukas* reiht ihn unter die **nəvīʾīm** ein, deren Blut von dieser Generation gefordert werden wird (*Lukas* 11:49-51); der Sterbende hatte gesagt: **YHWH** wird fordern.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nennt ihn: ==vom Blut von [[Hèvèl]] bis zum Blut von ZəkhařYāh==, getötet zwischen dem Altar und dem Haus (*Lukas* 11:51). *Lukas* reiht ihn unter die **nəvīʾīm** ein, deren Blut von dieser Generation gefordert werden wird (*Lukas* 11:49-51); der Sterbende hatte gesagt: **YHWH** wird fordern.
 
-Die *bəsōřāh* von [[Mattityahu|Mattithyāhū]] nennt ihn *Sohn von [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]* — das ist der Vater des **nāvīʾ** —, beim Mord an dem **kohén** (*Matthäus* 23:35). ==Man kann es auf zwei Arten verstehen.== Entweder wurden zwei Väter verwechselt. *Lukas* nennt keinen Vater, und der Ort des Mordes ist tatsächlich der aus der *Chronik*. Oder es handelt sich um einen anderen. Josephus erzählt, dass ein gewisser Zacharias, „*Sohn von Baruch*“, während des Krieges gegen Rom mitten im Tempel von den Zeloten getötet wurde.
+Die *bəsōřāh* von [[Mattityahu|MattithYāhū]] nennt ihn *Sohn von [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]]* — das ist der Vater des **nāvīʾ** —, beim Mord an dem **kohén** (*Matthäus* 23:35). ==Man kann es auf zwei Arten verstehen.== Entweder wurden zwei Väter verwechselt. *Lukas* nennt keinen Vater, und der Ort des Mordes ist tatsächlich der aus der *Chronik*. Oder es handelt sich um einen anderen. Josephus erzählt, dass ein gewisser Zacharias, „*Sohn von Baruch*“, während des Krieges gegen Rom mitten im Tempel von den Zeloten getötet wurde.
 
 ## Das Blut, das kocht
 
@@ -41,13 +41,13 @@ Der Talmud hat die Erinnerung an dieses Blut bewahrt (*Gittin* 57b). Als der Bef
 
 *sa-cha-RI-ass* — betont wird *RI*.
 
-Sein griechischer Name ist (*Zakharias* / Ζαχαρίας). Das Ende des Hebräischen, *-yāh*, wird zu *-ias*, und das lässt sich beugen. Die beiden Verse, die ihn nennen, haben dieselbe Form, *Zakhariou*, denn beide sprechen vom Blut „von Zəkhařyāh“ (*Matthäus* 23:35; *Lukas* 11:51).
+Sein griechischer Name ist (*Zakharias* / Ζαχαρίας). Das Ende des Hebräischen, *-yāh*, wird zu *-ias*, und das lässt sich beugen. Die beiden Verse, die ihn nennen, haben dieselbe Form, *Zakhariou*, denn beide sprechen vom Blut „von ZəkhařYāh“ (*Matthäus* 23:35; *Lukas* 11:51).
 
 Im Hebräischen sagt der Name, dass **YHWH** sich erinnert hat. Im Griechischen hört man das nicht mehr.
 
 ## Siehe auch
 
-Derselbe **shém**, von anderen getragen: [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]], dessen Vater *Matthäus* ihm gibt; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]].
+Derselbe **shém**, von anderen getragen: [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]], dessen Vater *Matthäus* ihm gibt; [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]].
 
 Der König, der ihn steinigen lässt: [[Yōʾāsh]]. Das erste Blut: [[Hèvèl]]. Der ihn nennt: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
@@ -55,23 +55,23 @@ Der König, der ihn steinigen lässt: [[Yōʾāsh]]. Das erste Blut: [[Hèvèl]]
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -87,3 +87,5 @@ Der König, der ihn steinigen lässt: [[Yōʾāsh]]. Das erste Blut: [[Hèvèl]]
 G2197 · Ζαχαρίας
 
 Der hebräische Text nennt ihn einmal (*2. Chronik* 24:20). Sein Name ist der des **nāvīʾ**, dem die Wörterbücher die Nummer 2148 geben.
+
+Nature : personne

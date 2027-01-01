@@ -1,4 +1,4 @@
-# Ləmūʾél
+# LəmūʾÉl
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Ləmūʾél* / לְמוּאֵל). Le nom veut dire « à **ʾÉl** », celui qui appartient à Dieu.
+(*LəmūʾÉl* / לְמוּאֵל). Le nom veut dire « à **ʾÉl** », celui qui appartient à Dieu.
 
 ## Ce que sa mère lui apprend
 
-Ləmūʾél est **mèlèkh**. Les paroles qui portent son nom viennent pourtant de sa mère : elle « *l'a instruit* » (*Proverbes* 31:1). De quel pays est-il roi ? Le mot *massāʾ*, écrit juste après, est peut-être une tribu d'Arabie. Il peut aussi vouloir dire simplement « parole prononcée ».
+LəmūʾÉl est **mèlèkh**. Les paroles qui portent son nom viennent pourtant de [[La-mere-de-Lemuʾel|sa mère]] : elle « *l'a instruit* » (*Proverbes* 31:1). De quel pays est-il roi ? Le mot *massāʾ*, écrit juste après, est peut-être une tribu d'Arabie. Il peut aussi vouloir dire simplement « parole prononcée ».
 
 Elle lui déconseille le vin. Un roi qui boit oublie la loi et fausse le droit des malheureux (*Proverbes* 31:4-5). Elle lui dit surtout à quoi sert sa voix : « *Ouvre ta bouche pour le muet* » (*Proverbes* 31:8).
 
@@ -27,3 +27,5 @@ Elle lui déconseille le vin. Un roi qui boit oublie la loi et fausse le droit d
 ## Source
 
 3927 · לְמוּאֵל
+
+Nature : personne

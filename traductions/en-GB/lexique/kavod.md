@@ -25,7 +25,7 @@ Its opposite shows this. *Qālal* means to be light, not heavy, and its strong f
 
 ## The Kāvōd of YHWH
 
-The same word is used for **YHWH**, and there, it can be ==seen==. At Sinai, it is “*like a devouring fire, at the top of the mountain*” (Exodus 24:17). In the vision of [[Yeḥezqeʾl|Yəḥèzqéʾl]], “*the earth was lit up with his **Kāvōd***” (Ezekiel 43:2). Weight and brightness go together.
+The same word is used for **YHWH**, and there, it can be ==seen==. At Sinai, it is “*like a devouring fire, at the top of the mountain*” (Exodus 24:17). In the vision of [[Yeḥezqeʾl|YəḥèzqÉʾl]], “*the earth was lit up with his **Kāvōd***” (Ezekiel 43:2). Weight and brightness go together.
 
 [[Mosheh|Moshèh]] asks: “*let me see your **Kāvōd***”. **YHWH** half agrees. He puts him in a hollow of the rock and covers him with his hand while he passes by (Exodus 33:18-22). ==It is more than a human being can take.==
 

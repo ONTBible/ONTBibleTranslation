@@ -1,4 +1,4 @@
-# ʿAvdəʾél
+# ʿAvdəʾÉl
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*ʿAvdəʾél* / עַבְדְּאֵל) significa «servidor de **ʾÉl**».
+(*ʿAvdəʾÉl* / עַבְדְּאֵל) significa «servidor de **ʾÉl**».
 
 ## El padre de un hombre encargado de un arresto
 
-El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] acaba de quemar el rollo de [[Yirmeyahu|Yiřməyāhū]]. Ahora quiere a los que lo escribieron. Da la orden a tres hombres, y el tercero es [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], «*hijo de ʿAvdəʾél*» (*Jeremías* 36:26).
+El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] acaba de quemar el rollo de [[Yirmeyahu|YiřməYāhū]]. Ahora quiere a los que lo escribieron. Da la orden a tres hombres, y el tercero es [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū]], «*hijo de ʿAvdəʾÉl*» (*Jeremías* 36:26).
 
-A ʿAvdəʾél solo se lo nombra ahí. Ningún otro hombre lleva este nombre en los libros hebreos.
+A ʿAvdəʾÉl solo se lo nombra ahí. Ningún otro hombre lleva este nombre en los libros hebreos.
 
 ## Ver también
 
-Su hijo: [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
+Su hijo: [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Su hijo: [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]].
 ## Source
 
 5655 · עַבְדְּאֵל
+
+Nature : personne

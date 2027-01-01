@@ -31,3 +31,5 @@ Cuando ha terminado, el rey se levanta, luego el gobernador, luego Bernikē (*He
 G959 · Βερνίκη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Βερνίκη.
+
+Nature : personne

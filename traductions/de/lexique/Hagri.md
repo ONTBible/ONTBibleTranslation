@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Hagřī* / הַגְרִי) ist zuerst der Name eines Volkes. In der Mehrzahl sagt man die Hagřīʾīm. Der Name erinnert an den von [[Hagar|Hāgāř]], der Mutter von [[Yishmaʿeʾl|Yishmāʿéʾl]]. Man weiß nicht, ob er davon kommt.
+(*Hagřī* / הַגְרִי) ist zuerst der Name eines Volkes. In der Mehrzahl sagt man die Hagřīʾīm. Der Name erinnert an den von [[Hagar|Hāgāř]], der Mutter von [[Yishmaʿeʾl|YishmāʿÉʾl]]. Man weiß nicht, ob er davon kommt.
 
 ## Zelte im Osten
 
@@ -19,7 +19,7 @@ Eine andere Erzählung beschreibt die Schlacht. Mitten im Kampf schreien die Mä
 
 ## Feinde, dann im Dienst von Dāwid
 
-Ein Psalm zählt die Hagřīm zu den Völkern, die sich gegen [[Yisraʾel|Yisřāʾél]] verbündet haben (*Psalmen* 83:7 (83:6)). Trotzdem hütet [[Yaziz|Yāzīz]], der Hagřī, die Schafe des Königs [[Dawid|Dāwid]] (*1. Chronik* 27:31). Wer konnte das besser als ein Mann aus diesem Volk?
+Ein Psalm zählt die Hagřīm zu den Völkern, die sich gegen [[Yisraʾel|YisřāʾÉl]] verbündet haben (*Psalmen* 83:7 (83:6)). Trotzdem hütet [[Yaziz|Yāzīz]], der Hagřī, die Schafe des Königs [[Dawid|Dāwid]] (*1. Chronik* 27:31). Wer konnte das besser als ein Mann aus diesem Volk?
 
 Schließlich heißt ein Kämpfer von [[Dawid|Dāwid]], [[Mivḥar|Mivḥāř]], „*Sohn von Hagřī*“ (*1. Chronik* 11:38). Ist das der Name seines Vaters oder der seines Volkes? Beides ist möglich.
 
@@ -35,3 +35,5 @@ Der Sohn: [[Mivḥar|Mivḥāř]].
 ## Source
 
 1905 · הַגְרִי
+
+Nature : personne · peuple

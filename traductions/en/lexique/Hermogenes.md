@@ -29,3 +29,5 @@ In this crowd, he gives only two names, [[Fugellos]] and Hermogenēs. Why these 
 G2061 · Ἑρμογένης
 
 This name comes to us only from the Greek of the New Testament: Ἑρμογένης.
+
+Nature : personne

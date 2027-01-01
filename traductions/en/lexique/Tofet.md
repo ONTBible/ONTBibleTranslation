@@ -24,9 +24,9 @@ And it has **YHWH** speak right after: “*what I had not commanded, and what ha
 
 ### What the kings and the nāvīʾ do with it
 
-[[Yoʾshiyyāhū]] ==makes the Tofèth unfit==, so that no one will make his son or his daughter pass through the fire there for [[Molèkh]] any more (*2 Kings* 23:10). He does not destroy it: he makes it unusable for what was done there.
+[[YoʾshiYYāhū]] ==makes the Tofèth unfit==, so that no one will make his son or his daughter pass through the fire there for [[Molèkh]] any more (*2 Kings* 23:10). He does not destroy it: he makes it unusable for what was done there.
 
-[[Yirmeyahu|Yiřməyāhū]] makes the name ==a measure of what awaits the city==. The dead will be so many that they will be buried there for lack of space (*Jeremiah* 7:32). Then this city will be made ==like the Tofèth==, and its houses will be unfit “*like the place of the Tofèth*” (*Jeremiah* 19:12-13). He comes back from there to speak in the courtyard of the Bayith (*Jeremiah* 19:14).
+[[Yirmeyahu|YiřməYāhū]] makes the name ==a measure of what awaits the city==. The dead will be so many that they will be buried there for lack of space (*Jeremiah* 7:32). Then this city will be made ==like the Tofèth==, and its houses will be unfit “*like the place of the Tofèth*” (*Jeremiah* 19:12-13). He comes back from there to speak in the courtyard of the Bayith (*Jeremiah* 19:14).
 
 *Isaiah* 30:33 uses a similar form, *toftèh* — ==a hearth prepared in advance, deep and wide==, which the **nəshāmāh** of **YHWH** lights ==like a torrent of sulfur==. The dictionaries count it as another word, or as the same one, badly copied.
 
@@ -34,7 +34,7 @@ And it has **YHWH** speak right after: “*what I had not commanded, and what ha
 
 The valley that holds it: [[Hinnom]]. The god for whom children were made to pass through the fire there: [[Molèkh]], and [[Baʿal]], whom *Jeremiah* 19:5 also names.
 
-The king who defiled it: [[Yoʾshiyyāhū]]. The **nāvīʾ** who made a sentence of it: [[Yirmeyahu|Yiřməyāhū]].
+The king who defiled it: [[YoʾshiYYāhū]]. The **nāvīʾ** who made a sentence of it: [[Yirmeyahu|YiřməYāhū]].
 
 ## How we know this
 
@@ -47,3 +47,5 @@ The king who defiled it: [[Yoʾshiyyāhū]]. The **nāvīʾ** who made a sentenc
 ## Source
 
 8612 · תֹּפֶת
+
+Nature : lieu

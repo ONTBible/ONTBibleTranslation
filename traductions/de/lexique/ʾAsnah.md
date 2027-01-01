@@ -23,3 +23,5 @@ Die Söhne von ʾAsnāh sind Tempeldiener, mit dem ersten Zug aus [[Bavel|Bāvè
 ## Source
 
 619 · אַסְנָה
+
+Nature : personne

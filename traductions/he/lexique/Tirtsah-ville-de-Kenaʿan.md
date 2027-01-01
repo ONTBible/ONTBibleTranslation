@@ -52,3 +52,5 @@
 ## Source
 
 8656 · תִּרְצָה
+
+Nature : lieu

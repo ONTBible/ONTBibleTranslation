@@ -1,4 +1,4 @@
-# ʾĔlīʾél（艾˘利¯埃勒），Ḥèvřōn（鹤弗啰¯恩）子孙的首领
+# ʾĔlīʾÉl（艾˘利¯埃勒），Ḥèvřōn（鹤弗啰¯恩）子孙的首领
 
 ## 读音
 
@@ -8,23 +8,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĔlīʾél* / אֱלִיאֵל）（艾˘利¯埃勒）的意思是“**ʾÉl**（埃勒）是上帝”，或者“我的上帝是 **ʾÉl**（埃勒）”。
+（*ʾĔlīʾÉl* / אֱלִיאֵל）（艾˘利¯埃勒）的意思是“**ʾÉl**（埃勒）是上帝”，或者“我的上帝是 **ʾÉl**（埃勒）”。
 
 ## 六队里人最少的一队
 
-跟着 ʾĔlīʾél（艾˘利¯埃勒）的有八十个人（*历代志上* 15:9）。[[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]（亚˘萨¯雅¯°）有二百二十人，比起来这算少的。他们是 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）的后代，[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的孙子。[[Dawid|Dāwid]]（达¯威德）最初作王的那座城也叫这个名字，不过这里说的是那位祖先。ʾĔlīʾél（艾˘利¯埃勒）和别的首领一样被召来，接到同样的命令：他和他的弟兄们要把自己分别出来，然后把 **YHWH** 的约柜抬上去（*历代志上* 15:11-12）。
+跟着 ʾĔlīʾÉl（艾˘利¯埃勒）的有八十个人（*历代志上* 15:9）。[[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]（亚˘萨¯雅¯°）有二百二十人，比起来这算少的。他们是 [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）的后代，[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的孙子。[[Dawid|Dāwid]]（达¯威德）最初作王的那座城也叫这个名字，不过这里说的是那位祖先。ʾĔlīʾÉl（艾˘利¯埃勒）和别的首领一样被召来，接到同样的命令：他和他的弟兄们要把自己分别出来，然后把 **YHWH** 的约柜抬上去（*历代志上* 15:11-12）。
 
 ## 同名的人
 
 另有七个人也叫这个名字。
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 ʾĔlīʾél（艾˘利¯埃勒）]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél（艾˘利¯埃勒），Shimʿī（席姆依¯）的儿子]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél（艾˘利¯埃勒），Shāshāq（沙¯沙¯刻）的儿子]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél（艾˘利¯埃勒），和 ʿŌvéd（俄¯韦德）一起点名的 gibbōř（吉卜博¯尔）]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél（艾˘利¯埃勒），Maḥăwīm（玛海˘威¯姆）]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél（艾˘利¯埃勒），Gād（加¯德）的第七位首领]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél（艾˘利¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|Mənashshèh（默纳什榭°）支派的 ʾĔlīʾÉl（艾˘利¯埃勒）]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl（艾˘利¯埃勒），Shimʿī（席姆依¯）的儿子]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl（艾˘利¯埃勒），Shāshāq（沙¯沙¯刻）的儿子]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl（艾˘利¯埃勒），和 ʿŌvéd（俄¯韦德）一起点名的 gibbōř（吉卜博¯尔）]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl（艾˘利¯埃勒），Maḥăwīm（玛海˘威¯姆）]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl（艾˘利¯埃勒），Gād（加¯德）的第七位首领]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl（艾˘利¯埃勒），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · אֱלִיאֵל
 
 叫这个名字的不止一个人；编号 447 是他们共用的。
+
+Nature : personne

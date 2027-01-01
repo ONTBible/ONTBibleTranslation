@@ -43,3 +43,5 @@ Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo; sus vecinos [[Shevaʾ|
 ## Source
 
 211 · אוֹפִיר
+
+Nature : personne · lieu

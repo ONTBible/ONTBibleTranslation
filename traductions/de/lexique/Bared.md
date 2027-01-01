@@ -37,3 +37,5 @@ Die dort haltgemacht hat: [[Hāgāř]].
 ## Source
 
 1260 · בָּרֶד
+
+Nature : lieu

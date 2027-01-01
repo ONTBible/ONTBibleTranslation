@@ -13,7 +13,7 @@ The **kohén gādōl** questions [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and does not
 
 The word comes from *eulogeō*, to bless. In the Septuagint, the Greek translation of the Hebrew Bible, it almost always stands for a form of (*bāřakh* / בָּרַךְ | *eulogētos* / εὐλογητός), in 40 of the 42 uses compared. Prayers begin with it: “bāřūkh **YHWH**”, [[Noaḥ]] already says (*Genesis* 9:26).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] opens his own this way: “Eulogētos *the Lord, the* **ʾĔlohīm** *of* [[Yisraʾel|Yisřāʾél]]” (*Luke* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] does the same at the head of a letter (*2 Corinthians* 1:3). He also slips it into the middle of a sentence, as soon as he has named the creator, the one “*who is* eulogētos *for the ages,* amēn” (*Romans* 1:25).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] opens his own this way: “Eulogētos *the Lord, the* **ʾĔlohīm** *of* [[Yisraʾel|YisřāʾÉl]]” (*Luke* 1:68). [[Shaʾul-de-Tarsos|Shāʾūl]] does the same at the head of a letter (*2 Corinthians* 1:3). He also slips it into the middle of a sentence, as soon as he has named the creator, the one “*who is* eulogētos *for the ages,* amēn” (*Romans* 1:25).
 
 Of a human being, people say *eulogēmenos*, “who has received the blessing”. ==The New Testament keeps *eulogētos* for **ʾĔlohīm**.== Only one verse is debated, *Romans* 9:5, where the word belongs to **ʾĔlohīm** or to the Anointed One, depending on the punctuation.
 

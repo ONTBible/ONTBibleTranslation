@@ -33,7 +33,7 @@ Escuchan lo que se dice en el palacio. Sus hijos, [[ʾAḥimaʿats-fils-de-Tsado
 
 ## La mala elección
 
-[[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāh]] quiere reinar y prepara un gran banquete. ʾÈvyāthāř lo apoya, con [[Yoʾav|Yōʾāv]], el comandante del ejército. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] se queda del otro lado (*1 Reyes* 1:7-8). Es [[Shelomoh|Shəlomoh]] quien llega a ser **mèlèkh**.
+[[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāh]] quiere reinar y prepara un gran banquete. ʾÈvyāthāř lo apoya, con [[Yoʾav|Yōʾāv]], el comandante del ejército. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] se queda del otro lado (*1 Reyes* 1:7-8). Es [[Shelomoh|Shəlomoh]] quien llega a ser **mèlèkh**.
 
 [[Shelomoh|Shəlomoh]] dice a ʾÈvyāthāř que merece la muerte. Sin embargo, lo deja con vida, porque llevó el arca delante de [[Dawid|Dāwid]] y compartió todas sus penas. Lo envía a sus campos, en [[ʿAnatot|ʿĂnāthōth]], y da su puesto a [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. El relato ve cumplirse en ello una palabra de **YHWH** contra la casa de [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Reyes* 2:26-27).
 
@@ -65,3 +65,5 @@ Sus hijos: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] y [[Yonatan-fils
 
 54 · אֶבְיָתָר
 G8 · Ἀβιαθάρ
+
+Nature : personne

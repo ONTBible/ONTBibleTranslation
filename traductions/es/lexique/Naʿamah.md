@@ -50,3 +50,5 @@ Otra persona lo lleva.
 — · נַעֲמָה
 
 Varias personas llevan este nombre; el número 5279 es el de todas ellas.
+
+Nature : personne

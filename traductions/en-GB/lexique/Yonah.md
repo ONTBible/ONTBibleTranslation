@@ -16,7 +16,7 @@ The rest of the Bible, for its part, makes the dove ==the bird that flees and mo
 
 ## One sentence in the annals
 
-He first appears ==in a single sentence==, in the annals of a king. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[Yisřāʾél]], restores the border of the kingdom “*according to the word of* **YHWH**… *by the hand of his servant Yōnāh son of [[ʾAmittay|ʾĂmittay]], the* **nāvīʾ**, *from [[Gat-ha-Ḥefer|Gath ha-Ḥéfèř]]*” (*2 Kings* 14:25).
+He first appears ==in a single sentence==, in the annals of a king. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[YisřāʾÉl]], restores the border of the kingdom “*according to the word of* **YHWH**… *by the hand of his servant Yōnāh son of [[ʾAmittay|ʾĂmittay]], the* **nāvīʾ**, *from [[Gat-ha-Ḥefer|Gath ha-Ḥéfèř]]*” (*2 Kings* 14:25).
 
 A **nāvīʾ** of the north, from a small town of [[Zevulun|Zəvūlun]], in [[Gālīl]], thought to be a few kilometres from [[Natsrat|Nātsəřath]] (*Joshua* 19:13). ==A **nāvīʾ** whose word came true==, and for the good of his land.
 
@@ -56,7 +56,7 @@ In Hebrew, the name means “dove”. Greek keeps the sound and loses the bird.
 
 Where he goes, where he flees: [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
 
-The book that carries the same formula, almost word for word: [[Yōʾél]].
+The book that carries the same formula, almost word for word: [[YōʾÉl]].
 
 The bird of his name: [[Noaḥ]] and the **tévāh**.
 
@@ -70,3 +70,5 @@ The bird of his name: [[Noaḥ]] and the **tévāh**.
 
 3124 · יוֹנָה
 G2495 · Ἰωνᾶς
+
+Nature : personne

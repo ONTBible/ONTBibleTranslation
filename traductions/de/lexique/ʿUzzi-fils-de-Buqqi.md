@@ -14,9 +14,9 @@
 
 ## Eine Familie, die man nicht sieht
 
-ʿUzzī ist aus der Familie der **kohănīm**, derer, die im Heiligtum dienen. Er ist der Sohn von [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] und der Vater von [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1. Chronik* 5:31-32 (6:5-6)). Er steht an sechster Stelle, wenn man [[ʾAharon|ʾAhăřon]] als den ersten zählt.
+ʿUzzī ist aus der Familie der **kohănīm**, derer, die im Heiligtum dienen. Er ist der Sohn von [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] und der Vater von [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] (*1. Chronik* 5:31-32 (6:5-6)). Er steht an sechster Stelle, wenn man [[ʾAharon|ʾAhăřon]] als den ersten zählt.
 
-Als [[Shemuʾel|Shəmūʾél]] ein Kind ist, steht das Heiligtum in [[Shiloh]]. Der **kohén** heißt [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1. Samuel* 1:9). ==[[ʿEli-kohen-à-Shiloh|ʿÉlī]] aber steht nicht in der Liste von ʿUzzī.== In [[Shiloh]] diente also ein anderer Zweig. Was tat die Familie von ʿUzzī in dieser Zeit? Der Text sagt es nicht.
+Als [[Shemuʾel|ShəmūʾÉl]] ein Kind ist, steht das Heiligtum in [[Shiloh]]. Der **kohén** heißt [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1. Samuel* 1:9). ==[[ʿEli-kohen-à-Shiloh|ʿÉlī]] aber steht nicht in der Liste von ʿUzzī.== In [[Shiloh]] diente also ein anderer Zweig. Was tat die Familie von ʿUzzī in dieser Zeit? Der Text sagt es nicht.
 
 ## In den Verzeichnissen bewahrt
 
@@ -26,13 +26,13 @@ Sein Name ist trotzdem nicht verloren gegangen. Er steht ein zweites Mal in der 
 
 Das Haus: [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]], der Vater.
 
-Der Sohn: [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]].
+Der Sohn: [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]].
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī aus der Familie von Yədaʿyāh]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī aus der Familie von YədaʿYāh]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī, Sohn von Bèlaʿ]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī, Sohn von Bānī]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī, Sohn von Mikhřī]]
@@ -51,3 +51,5 @@ Sechs weitere Personen tragen ihn.
 — · עֻזִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 5813 gehört ihnen allen.
+
+Nature : personne

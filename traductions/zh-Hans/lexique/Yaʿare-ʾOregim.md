@@ -34,3 +34,5 @@
 ## Source
 
 3296 · יַעֲרֵי אֹרְגִים
+
+Nature : personne

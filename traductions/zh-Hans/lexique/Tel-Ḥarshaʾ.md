@@ -15,7 +15,7 @@
 
 ## 出发的地方
 
-一批流放的人离开 [[Bavel|Bāvèl]]（巴¯苇勒），回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去。人们一家一家地点数。有一群人来自五个地方，其中有 [[Tel-Melaḥ|Tél Mèlaḥ]]（泰勒·麦拉合）和 Tél Ḥařshāʾ（泰勒·海尔沙¯′）。这些人有一个难处：“*他们说不出自己的父家*”（*以斯拉记* 2:59）。没有什么能证明他们是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）人。
+一批流放的人离开 [[Bavel|Bāvèl]]（巴¯苇勒），回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去。人们一家一家地点数。有一群人来自五个地方，其中有 [[Tel-Melaḥ|Tél Mèlaḥ]]（泰勒·麦拉合）和 Tél Ḥařshāʾ（泰勒·海尔沙¯′）。这些人有一个难处：“*他们说不出自己的父家*”（*以斯拉记* 2:59）。没有什么能证明他们是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）人。
 
 ==还是把他们登记了。==他们有六百五十二人（*以斯拉记* 2:60）。*尼希米记* 7:61-62 抄录了这份名单，数出来是六百四十二人。
 
@@ -23,7 +23,7 @@
 
 ## 另见
 
-另一座土丘：[[Tel-Melaḥ|Tél Mèlaḥ]]（泰勒·麦拉合）。那几家：[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]]（得拉¯雅¯°）、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]]（托¯维伊雅¯°）、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（讷廓¯达¯′）。同名的人：[[Ḥarshaʾ|Ḥařshāʾ]]（海尔沙¯′）。
+另一座土丘：[[Tel-Melaḥ|Tél Mèlaḥ]]（泰勒·麦拉合）。那几家：[[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]]（得拉¯雅¯°）、[[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]]（托¯维伊雅¯°）、[[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]（讷廓¯达¯′）。同名的人：[[Ḥarshaʾ|Ḥařshāʾ]]（海尔沙¯′）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 8521 · תֵּל חַרְשָׁא
+
+Nature : lieu

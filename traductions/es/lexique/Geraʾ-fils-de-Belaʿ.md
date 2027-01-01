@@ -22,7 +22,7 @@ A la tribu de [[Binyamin|Binyāmin]] le gustaba este nombre. El *Génesis* se lo
 
 Su casa: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], su padre.
 
-Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## El mismo nombre
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · גֵּרָא
 
 Varias personas llevan este nombre; el número 1617 es el de todas ellas.
+
+Nature : personne

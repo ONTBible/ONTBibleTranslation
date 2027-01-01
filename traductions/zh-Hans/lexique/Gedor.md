@@ -18,7 +18,7 @@
 
 ## 另见
 
-他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（耶依¯埃勒）。
+他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（耶依¯埃勒）。
 
 兄弟：[[Qish|Qīsh]]（季¯什）、[[Ner-fils-de-ʾAviʾel|Néř]]（内尔）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（亚弗多¯恩）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（楚¯尔）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（巴亚勒）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（纳¯达¯弗）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（阿合约¯）、[[Zekher|Zèkhèř]]（择淮尔）和 [[Miqlot-pere-de-Shimʾah|Miqlōth]]（米刻罗¯思）。
 
@@ -32,3 +32,5 @@
 — · גְּדוֹר
 
 编号 1446 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

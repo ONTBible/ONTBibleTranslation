@@ -14,7 +14,7 @@
 
 ## En su turno de guardia
 
-Los [[Lewi|Ləwiyyim]] que volvieron con [[Zerubbavel|Zəřubbāvèl]] tienen a su cargo los cantos de alabanza. ʿUnnī y [[Baqbuqyah|Baqbuqyāh]] están enfrente de sus hermanos, «*según las guardias*» (*Nehemías* 12:9). Una guardia es el tiempo de servicio de un grupo, antes de que otro lo reemplace. En tiempos de [[Dawid|Dāwid]], [[ʿUnni-joueur-de-harpe-sous-Dawid|otro ʿUnnī]] tocaba el arpa delante del arca de Dios (*1 Crónicas* 15:20).
+Los [[Lewi|Ləwiyyim]] que volvieron con [[Zerubbavel|Zəřubbāvèl]] tienen a su cargo los cantos de alabanza. ʿUnnī y [[Baqbuqyah|BaqbuqYāh]] están enfrente de sus hermanos, «*según las guardias*» (*Nehemías* 12:9). Una guardia es el tiempo de servicio de un grupo, antes de que otro lo reemplace. En tiempos de [[Dawid|Dāwid]], [[ʿUnni-joueur-de-harpe-sous-Dawid|otro ʿUnnī]] tocaba el arpa delante del arca de Dios (*1 Crónicas* 15:20).
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · עֻנִּי
 
 Varias personas llevan este nombre; el número 6042 es el de todas ellas.
+
+Nature : personne

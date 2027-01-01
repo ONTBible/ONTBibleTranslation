@@ -27,7 +27,7 @@ Dieser Sinn kehrt bei *Judas* wieder: die **malʾākhīm**, „*die ihre* arkhē
 
 ### Ein griechisches Wort, mehrere hebräische
 
-Im Plural treten die *arkhai* zusammen mit den *exousiai* auf: „*seien es* arkhai, *seien es* exousiai“, *Kolosser* 1:16; „*gegen die* arkhai, *gegen die* exousiai“, *Epheser* 6:12. Im Griechischen klingt auch der Nachbar *arkhōn* mit, das Oberhaupt: Dieses Wort setzt die Septuaginta für **sař**, in neunundsiebzig von hundert Fällen. In *Daniel* 10:13 ist [[Mikhaʾel|Mīkhāʾél]], „*einer der ersten* **sāřīm**“, dort ein *arkhōn*.
+Im Plural treten die *arkhai* zusammen mit den *exousiai* auf: „*seien es* arkhai, *seien es* exousiai“, *Kolosser* 1:16; „*gegen die* arkhai, *gegen die* exousiai“, *Epheser* 6:12. Im Griechischen klingt auch der Nachbar *arkhōn* mit, das Oberhaupt: Dieses Wort setzt die Septuaginta für **sař**, in neunundsiebzig von hundert Fällen. In *Daniel* 10:13 ist [[Mikhaʾel|MīkhāʾÉl]], „*einer der ersten* **sāřīm**“, dort ein *arkhōn*.
 
 Hier lässt sich ermessen, was das Griechische gewinnt und was es verliert. Es hält in einer einzigen Familie zusammen — *arkhē*, *arkhō*, *arkhōn* —, was das Hebräische auf *řoʾsh*, *řéʾshīth*, *təḥillāh*, *qèdèm*, *mèmshālāh* und **sař** verteilt. Anfang und Befehl liegen darin so nah beieinander, dass man nicht mehr weiß, welches von beiden man hört. Das Hebräische bewahrt sie in getrennten Wörtern, und ==die Verbindung stellt der Leser her==: der Kopf, der erste Teil, das Oberhaupt.
 

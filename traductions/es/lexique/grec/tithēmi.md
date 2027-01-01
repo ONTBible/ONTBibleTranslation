@@ -30,7 +30,7 @@ El hebreo que hay debajo es ante todo (*sīm* / שִׂים | *tithēmi* / τίθ
 
 ==Poner a alguien en un lugar es darle su rango.== [[Shaʾul-de-Tarsos|Shāʾūl]] cita la promesa hecha a [[ʾAvraham|ʾAvřāhām]]: «*Padre de muchos* **gōyim** *te* tetheika» (*Romanos* 4:17). En hebreo, *Génesis* 17:5 tiene ahí *nāthān*: «te he dado» por padre.
 
-Hasta los tiempos tienen su lugar asignado. Los discípulos preguntan cuándo le será devuelto el reino a [[Yisraʾel|Yisřāʾél]]. La respuesta habla de los momentos «*que el Padre* etheto *bajo su propia autoridad*» (*Hechos de los Apóstoles* 1:7).
+Hasta los tiempos tienen su lugar asignado. Los discípulos preguntan cuándo le será devuelto el reino a [[Yisraʾel|YisřāʾÉl]]. La respuesta habla de los momentos «*que el Padre* etheto *bajo su propia autoridad*» (*Hechos de los Apóstoles* 1:7).
 
 ## Cómo lo sabemos
 

@@ -1,4 +1,4 @@
-# Shəʿařyāh
+# ShəʿařYāh
 
 ## Prononciation
 
@@ -12,17 +12,17 @@
 
 ## Le **Shém**
 
-(*Shəʿařyāh* / שְׁעַרְיָה). La fin du nom est *Yāh*, une forme courte de **YHWH**. Le sens du début n'est pas sûr.
+(*ShəʿařYāh* / שְׁעַרְיָה). La fin du nom est *Yāh*, une forme courte de **YHWH**. Le sens du début n'est pas sûr.
 
 ## Le quatrième de six frères
 
-Shəʿařyāh est un des fils d'[[ʾAtsel|ʾĀtsél]], dans la descendance de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il vient après [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]] (*1 Chroniques* 8:38). La liste est recopiée au chapitre suivant, et son nom y est écrit de la même façon (*1 Chroniques* 9:44). D'autres noms de la famille ont changé d'une copie à l'autre ; ceux des six frères sont restés identiques.
+ShəʿařYāh est un des fils d'[[ʾAtsel|ʾĀtsél]], dans la descendance de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il vient après [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]] (*1 Chroniques* 8:38). La liste est recopiée au chapitre suivant, et son nom y est écrit de la même façon (*1 Chroniques* 9:44). D'autres noms de la famille ont changé d'une copie à l'autre ; ceux des six frères sont restés identiques.
 
 ## Voir aussi
 
 Sa maison : [[ʾAtsel|ʾĀtsél]] son père.
 
-Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[
 ## Source
 
 8187 · שְׁעַרְיָה
+
+Nature : personne

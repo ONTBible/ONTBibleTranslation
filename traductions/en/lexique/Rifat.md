@@ -34,3 +34,5 @@ House: [[Gomer|Gomèř]], the father; [[Yafet|Yèfèth]], the grandfather; the b
 7384 b · רִיפַת
 
 This name is found in *Genesis* 10:3.
+
+Nature : personne · peuple

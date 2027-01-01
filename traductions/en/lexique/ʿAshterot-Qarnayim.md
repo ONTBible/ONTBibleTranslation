@@ -26,7 +26,7 @@ It is here that the war of the kings begins, east of the lake of the [[Galil|Gā
 
 The place will come back. In *Deuteronomy* 1:4, a city named [[ʿAshtarot|ʿAshtāřōth]] is the one where [[ʿOg|ʿŌg]], king of [[Bashan|Bāshān]], lives. And [[ʿOg|ʿŌg]] is, says *Deuteronomy* 3:11, “*the only one left of the rest of the **řəfāʾīm***”. ==The same people, and almost the same place name, from one book to the other.==
 
-Here, the text writes the name of the goddess without a word of reproach: it is an address, and the text gives it. Elsewhere, it speaks differently. “*Remove the [[ʿAshtarot|ʿAshtāřōth]] from among you*”, says [[Shemuʾel|Shəmūʾél]] to the people (*1 Samuel* 7:3).
+Here, the text writes the name of the goddess without a word of reproach: it is an address, and the text gives it. Elsewhere, it speaks differently. “*Remove the [[ʿAshtarot|ʿAshtāřōth]] from among you*”, says [[Shemuʾel|ShəmūʾÉl]] to the people (*1 Samuel* 7:3).
 
 ## See also
 
@@ -45,3 +45,5 @@ The next stages: [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], [[Séʿ
 ## Source
 
 6255 · עַשְׁתְּרֹת קַרְנַיִם
+
+Nature : lieu

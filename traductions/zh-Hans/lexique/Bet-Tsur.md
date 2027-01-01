@@ -21,11 +21,11 @@
 
 ## 搬石头的长官
 
-流放以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙倒在地上。人人都来重修一段。其中有“[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]]（讷鹤姆雅¯°），[[ʿAzbuq|ʿAzbūq]]（亚兹布¯刻）*的儿子，Béth Tsūř（贝思·楚¯尔）半个区的* **sař**（萨尔）”（*尼希米记* 3:16）。不要把他当成主持工程的[[Neḥemyah-fils-de-Ḥakhalyah|另一位 Nəḥèmyāh（讷鹤姆雅¯°）]]。
+流放以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙倒在地上。人人都来重修一段。其中有“[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]]（讷鹤姆雅¯°），[[ʿAzbuq|ʿAzbūq]]（亚兹布¯刻）*的儿子，Béth Tsūř（贝思·楚¯尔）半个区的* **sař**（萨尔）”（*尼希米记* 3:16）。不要把他当成主持工程的[[Neḥemyah-fils-de-Ḥakhalyah|另一位 NəḥèmYāh（讷鹤姆雅¯°）]]。
 
 ## 它在哪里
 
-在 Khirbet et-Tubeiqa 山丘上，[[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）以北大约六公里。那里找到了城墙，还有一枚钱币，上面有一位总督的名字，他叫 Yəḥizqiyyāh。
+在 Khirbet et-Tubeiqa 山丘上，[[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）以北大约六公里。那里找到了城墙，还有一枚钱币，上面有一位总督的名字，他叫 YəḥizqiYYāh。
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

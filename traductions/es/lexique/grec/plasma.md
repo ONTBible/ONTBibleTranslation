@@ -12,7 +12,7 @@ Una figurilla de arcilla, un objeto de cera: lo que se modeló con las manos es 
 
 «*¿Acaso el* plasma *le dirá al* plasanti: *“¿Por qué me hiciste así?”?*» (*Romanos* 9:20). La segunda palabra designa al que lo modeló. ==El objeto y el artesano llevan en griego dos palabras de la misma raíz.== El versículo siguiente nombra al alfarero y la arcilla.
 
-La imagen está ya en [[Yeshaʿyahu|Yəshaʿyāhū]], y la Septuaginta, la traducción griega de la Biblia hebrea, pone allí las mismas dos palabras griegas. El hebreo hace lo mismo: el *yétsèř* (יֵצֶר), el objeto modelado, habla de su *yōtséř*, el que lo modela (*Isaías* 29:16).
+La imagen está ya en [[Yeshaʿyahu|YəshaʿYāhū]], y la Septuaginta, la traducción griega de la Biblia hebrea, pone allí las mismas dos palabras griegas. El hebreo hace lo mismo: el *yétsèř* (יֵצֶר), el objeto modelado, habla de su *yōtséř*, el que lo modela (*Isaías* 29:16).
 
 ## Cómo lo sabemos
 

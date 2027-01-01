@@ -16,7 +16,7 @@ So denkt [[Shaʾul-de-Tarsos|Shāʾūl]] den Fall von [[ʾAvraham|ʾAvřāhām]]
 
 ### Das Hebräische sagt „Lob“
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur 11 Stellen vergleichen. An 5 davon hat das Hebräische (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), das Lob. [[Mosheh|Moshèh]] sagt zu [[Yisraʾel|Yisřāʾél]], dass **YHWH** seine *təhillāh* ist (*Deuteronomium* 10:21). Ebenso betet [[Yirmeyahu|Yiřməyāhū]]: „*Meine* təhillāh, *das bist du*“ (*Jeremia* 17:14). Was man lobt und worauf man stolz ist, trägt dort ein und denselben Namen.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur 11 Stellen vergleichen. An 5 davon hat das Hebräische (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), das Lob. [[Mosheh|Moshèh]] sagt zu [[Yisraʾel|YisřāʾÉl]], dass **YHWH** seine *təhillāh* ist (*Deuteronomium* 10:21). Ebenso betet [[Yirmeyahu|YiřməYāhū]]: „*Meine* təhillāh, *das bist du*“ (*Jeremia* 17:14). Was man lobt und worauf man stolz ist, trägt dort ein und denselben Namen.
 
 ### Ein geteilter Stolz
 

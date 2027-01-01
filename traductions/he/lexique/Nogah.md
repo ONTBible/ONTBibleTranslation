@@ -31,3 +31,5 @@
 ## Source
 
 5052 · נֹגַהּ
+
+Nature : personne

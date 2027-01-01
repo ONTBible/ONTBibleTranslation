@@ -15,7 +15,7 @@
 
 Die Lade von **YHWH** kommt von den [[Pelishtim|Pəlishtīm]] zurück, die sie im Kampf erbeutet hatten. In [[Bet-Shemesh|Béth Shèmèsh]] sterben Leute, weil sie sie angesehen haben, und die Stadt will sie nicht mehr. Die Männer von [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] kommen sie holen. Sie stellen sie im Haus von ʾĂvīnādāv ab, auf dem Hügel. Sein Sohn [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] wird dafür bestimmt, sie zu hüten (*1. Samuel* 7:1).
 
-Zwanzig Jahre vergehen, und ganz [[Yisraʾel|Yisřāʾél]] seufzt nach **YHWH** (*1. Samuel* 7:2).
+Zwanzig Jahre vergehen, und ganz [[Yisraʾel|YisřāʾÉl]] seufzt nach **YHWH** (*1. Samuel* 7:2).
 
 ## Der Aufbruch
 
@@ -46,3 +46,5 @@ Drei weitere Personen tragen ihn.
 — · אֲבִינָדָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 41 gehört ihnen allen.
+
+Nature : personne

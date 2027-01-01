@@ -35,3 +35,5 @@
 ## Source
 
 G2187 · Ἐφραίμ
+
+Nature : lieu

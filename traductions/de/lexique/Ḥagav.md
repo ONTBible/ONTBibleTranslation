@@ -24,3 +24,5 @@ Die Söhne von Ḥāgāv sind Diener des Tempels, die aus [[Bavel|Bāvèl]] zur�
 ## Source
 
 2285 · חָגָב
+
+Nature : personne

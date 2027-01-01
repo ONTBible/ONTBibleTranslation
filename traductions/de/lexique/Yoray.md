@@ -14,13 +14,13 @@
 
 Yōřay ist der vierte der sieben Söhne von [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], im Stamm [[Gad-fils-de-Yaʿaqov|Gād]] (*1. Chronik* 5:13).
 
-Sein Name kommt aus einem Verzeichnis. „*Alle wurden eingetragen*“, sagt der Text, zur Zeit zweier Könige: [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], der über [[Yehudah|Yəhūdāh]] herrscht, und [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], der über [[Yisraʾel|Yisřāʾél]] herrscht (*1. Chronik* 5:17). [[Gad-fils-de-Yaʿaqov|Gād]] gehört damals zum Königreich [[Yisraʾel|Yisřāʾél]], dem des Nordens.
+Sein Name kommt aus einem Verzeichnis. „*Alle wurden eingetragen*“, sagt der Text, zur Zeit zweier Könige: [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], der über [[Yehudah|Yəhūdāh]] herrscht, und [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], der über [[Yisraʾel|YisřāʾÉl]] herrscht (*1. Chronik* 5:17). [[Gad-fils-de-Yaʿaqov|Gād]] gehört damals zum Königreich [[Yisraʾel|YisřāʾÉl]], dem des Nordens.
 
 ## Siehe auch
 
 Das Haus: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], der Vater.
 
-Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] und [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] und [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Brüder: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-
 ## Source
 
 3140 · יוֹרַי
+
+Nature : personne

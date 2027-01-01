@@ -31,7 +31,7 @@ Otras cuatro personas lo llevan.
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil, hija de ʾĔlīʾāv]]
 - [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil, hijo de Ḥūřī]]
 - [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil, padre de ʾÈstéř]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, padre de Tsūřīʾél]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, padre de TsūřīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras cuatro personas lo llevan.
 — · אֲבִיחַיִל
 
 Varias personas llevan este nombre; el número 32 es el de todas ellas.
+
+Nature : personne

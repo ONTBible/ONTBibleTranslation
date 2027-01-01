@@ -54,3 +54,5 @@
 ## Source
 
 804 · אַשּׁוּר
+
+Nature : personne · peuple · lieu

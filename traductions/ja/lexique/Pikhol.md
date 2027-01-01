@@ -33,3 +33,5 @@ Pīkhol（ピーッホㇽ゚）は軍の**sař**（サㇽ）、つまり指揮�
 ## Source
 
 6369 · פִּיכֹל
+
+Nature : personne

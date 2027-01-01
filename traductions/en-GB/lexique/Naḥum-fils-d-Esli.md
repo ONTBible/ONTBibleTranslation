@@ -50,3 +50,5 @@ One other person bears it.
 G3486 · Ναούμ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

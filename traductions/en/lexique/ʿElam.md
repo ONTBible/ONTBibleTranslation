@@ -25,9 +25,9 @@ As early as *Genesis* 14:1, a king of Elam, [[Kedorlaʿomer|Kədořlāʿomèř]]
 
 Then comes the oracle of *Jeremiah* 49:34-39. In it **YHWH** breaks “*the bow of Elam, the best of their **gəvūřāh***”. He scatters the people to the four winds. And the last verse turns everything around: “*in the days that follow, I will bring back the captives of Elam*”.
 
-==The same promise is made to [[Moʾav|Mōʾāv]] and to the sons of [[ʿAmmon|ʿAmmōn]]== (*Jeremiah* 48:47 and 49:6). To be scattered, then brought back: in this book, that is not reserved for [[Yisraʾel|Yisřāʾél]].
+==The same promise is made to [[Moʾav|Mōʾāv]] and to the sons of [[ʿAmmon|ʿAmmōn]]== (*Jeremiah* 48:47 and 49:6). To be scattered, then brought back: in this book, that is not reserved for [[Yisraʾel|YisřāʾÉl]].
 
-The last picture is calm. [[Daniyyeʾl|Dāniyyéʾl]] sees himself in [[Shushan|Shūshan]], “*the citadel that is in the land of Elam*”, on the bank of a river (*Daniel* 8:2). [[Shushan|Shūshan]] is Susa.
+The last picture is calm. [[Daniyyeʾl|DāniyyÉʾl]] sees himself in [[Shushan|Shūshan]], “*the citadel that is in the land of Elam*”, on the bank of a river (*Daniel* 8:2). [[Shushan|Shūshan]] is Susa.
 
 ## In Greek
 
@@ -48,8 +48,8 @@ King: [[Kedorlaʿomer|Kədořlāʿomèř]].
 Five other people bear it.
 
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancestor of a family of the first return]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, son of Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, present at the celebration of the wall]]
 
@@ -65,3 +65,5 @@ Five other people bear it.
 
 5867 a · עֵילָם
 G1639 · Ἐλαμίτης
+
+Nature : personne · peuple · lieu

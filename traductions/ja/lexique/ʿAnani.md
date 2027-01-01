@@ -12,13 +12,13 @@
 
 ## Dāwid（ダーウィㇳ゙）の家の最後の名
 
-*歴代誌上*の第三章は、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）で[[Dawid|Dāwid]]（ダーウィㇳ゙）に生まれた息子たちから始まります。王から王へと下り、[[Bavel|Bāvèl]]（バーヴェㇽ゚）での捕囚を通り、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とその子孫に至ります。==いちばん最後の名が、ʿĂnānī（ʿア˘ナーニー）です==。[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）の七番目の息子です（*歴代誌上* 3:24）。彼の後、節は「*七人*」と数え、次の章は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のほかの家族の話になります。だからʿĂnānī（ʿア˘ナーニー）は、この一覧が書かれたころに生きていたのかもしれません。
+*歴代誌上*の第三章は、[[Ḥevron|Ḥèvřōn]]（ʿヘヴローン）で[[Dawid|Dāwid]]（ダーウィㇳ゙）に生まれた息子たちから始まります。王から王へと下り、[[Bavel|Bāvèl]]（バーヴェㇽ゚）での捕囚を通り、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とその子孫に至ります。==いちばん最後の名が、ʿĂnānī（ʿア˘ナーニー）です==。[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）の七番目の息子です（*歴代誌上* 3:24）。彼の後、節は「*七人*」と数え、次の章は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）のほかの家族の話になります。だからʿĂnānī（ʿア˘ナーニー）は、この一覧が書かれたころに生きていたのかもしれません。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（デ˘ラ゚ーヤー）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（デ˘ラ゚ーヤー）。
 
 ## どうして分かるのか
 
@@ -29,3 +29,5 @@
 ## Source
 
 6054 · עֲנָנִי
+
+Nature : personne

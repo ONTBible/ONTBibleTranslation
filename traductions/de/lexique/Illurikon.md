@@ -37,3 +37,5 @@ Der andere Name der Provinz: [[Dalmatia]]. Das Nachbarland: [[Makedonia]].
 ## Source
 
 G2437 · Ἰλλυρικόν
+
+Nature : lieu

@@ -40,3 +40,5 @@ Fünf weitere Personen tragen ihn.
 — · יוֹאָח
 
 Mehrere Personen tragen diesen Namen; die Nummer 3098 gehört ihnen allen.
+
+Nature : personne

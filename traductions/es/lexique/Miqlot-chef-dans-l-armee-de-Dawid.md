@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · מִקְלוֹת
 
 Varias personas llevan este nombre; el número 4732 es el de todas ellas.
+
+Nature : personne

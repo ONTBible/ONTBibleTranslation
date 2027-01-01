@@ -16,7 +16,7 @@
 
 ## The Tower of the Ovens
 
-Ḥashshūv works with [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]. Together, the two of them repair a section of the wall and a tower, which was called the Tower of the Ovens (*Nehemiah* 3:11). Perhaps bread was baked in that quarter. When the wall is finished, a procession walks on top of it singing, and it passes above this tower (*Nehemiah* 12:38). Another [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] builds on the other side of the city, in front of his house.
+Ḥashshūv works with [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]]. Together, the two of them repair a section of the wall and a tower, which was called the Tower of the Ovens (*Nehemiah* 3:11). Perhaps bread was baked in that quarter. When the wall is finished, a procession walks on top of it singing, and it passes above this tower (*Nehemiah* 12:38). Another [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] builds on the other side of the city, in front of his house.
 
 ## See also
 
@@ -26,7 +26,7 @@ House: [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], the father.
 
 Three other people bear it.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, leader of the people under Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, leader of the people under NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, son of ʿAzřīqām]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv, neighbour of Binyāmin]]
 
@@ -41,3 +41,5 @@ Three other people bear it.
 — · חַשּׁוּב
 
 Several people bear this name; the number 2815 belongs to all of them.
+
+Nature : personne

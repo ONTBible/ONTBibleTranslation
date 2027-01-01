@@ -20,13 +20,13 @@ He is called *ʾallūf*, clan chief (*Genesis* 36:15). The same title comes back
 
 ## A country that gives a mèlèkh
 
-[[ʾEdom|ʾĔdōm]] had kings before [[Yisraʾel|Yisřāʾél]] did. The third in the list, [[Ḥusham|Ḥushām]], comes “*from the land of the Témānī*”, that is, of the people of Témān (*Genesis* 36:34). At the death of [[Yovav-fils-de-Zeraḥ|Yōvāv]], it is he who becomes **mèlèkh**, king.
+[[ʾEdom|ʾĔdōm]] had kings before [[Yisraʾel|YisřāʾÉl]] did. The third in the list, [[Ḥusham|Ḥushām]], comes “*from the land of the Témānī*”, that is, of the people of Témān (*Genesis* 36:34). At the death of [[Yovav-fils-de-Zeraḥ|Yōvāv]], it is he who becomes **mèlèkh**, king.
 
 ## The reputation of Témān
 
-This country was known for its counselors. [[Yirmeyahu|Yiřməyāhū]] challenges it in these words, in the name of **YHWH**: “*Is there no more ḥokhmāh in Témān?*” (*Jeremiah* 49:7). *ḥokhmāh* is the skill of one who knows how to bring things to completion.
+This country was known for its counselors. [[Yirmeyahu|YiřməYāhū]] challenges it in these words, in the name of **YHWH**: “*Is there no more ḥokhmāh in Témān?*” (*Jeremiah* 49:7). *ḥokhmāh* is the skill of one who knows how to bring things to completion.
 
-It was also known for its fighters. [[ʿOvadyah|ʿOvadyāh]] announces a day when even they will be afraid: “*Your **gibbōřīm** will be terrified, Témān*” (*Obadiah* 1:9).
+It was also known for its fighters. [[ʿOvadyah|ʿOvadYāh]] announces a day when even they will be afraid: “*Your **gibbōřīm** will be terrified, Témān*” (*Obadiah* 1:9).
 
 ## The man of Témān who speaks to ʾIyyōv
 
@@ -53,3 +53,5 @@ Brothers: [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]], [[Qenaz
 ## Source
 
 8487 · תֵּימָן
+
+Nature : personne · peuple · lieu

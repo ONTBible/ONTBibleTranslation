@@ -46,3 +46,5 @@
 ## Source
 
 30 · אֲבִיהוּא
+
+Nature : personne

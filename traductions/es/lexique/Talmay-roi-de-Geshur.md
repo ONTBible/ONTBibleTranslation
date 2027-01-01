@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · תַּלְמַי
 
 Varias personas llevan este nombre; el número 8526 es el de todas ellas.
+
+Nature : personne

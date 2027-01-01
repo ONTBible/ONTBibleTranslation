@@ -63,3 +63,5 @@ Otras once personas lo llevan.
 G4613 · Σίμων
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

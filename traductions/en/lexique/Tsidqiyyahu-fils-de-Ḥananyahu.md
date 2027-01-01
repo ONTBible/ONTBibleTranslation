@@ -1,4 +1,4 @@
-# Tsidqiyyāhū, son of Ḥănanyāhū
+# TsidqiYYāhū, son of ḤănanYāhū
 
 ## Pronunciation
 
@@ -12,25 +12,25 @@
 
 ## The **Shém**
 
-(*Tsidqiyyāhū* / צִדְקִיָּהוּ) means “my justice is **YHWH**”.
+(*TsidqiYYāhū* / צִדְקִיָּהוּ) means “my justice is **YHWH**”.
 
 ## He was there
 
-On a day of fasting, Tsidqiyyāhū is sitting in the palace with the other **sāřīm**, the high officials. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] comes in and repeats to them what [[Barukh|Bāřūkh]] has just read (*Jeremiah* 36:12).
+On a day of fasting, TsidqiYYāhū is sitting in the palace with the other **sāřīm**, the high officials. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] comes in and repeats to them what [[Barukh|Bāřūkh]] has just read (*Jeremiah* 36:12).
 
-They send for the reader and his scroll, and they become afraid. Then three of them beg the **mèlèkh** not to burn it. The name of Tsidqiyyāhū is not in this list. The future **mèlèkh** of [[Yehudah|Yəhūdāh]] will bear the same name, but he is another man.
+They send for the reader and his scroll, and they become afraid. Then three of them beg the **mèlèkh** not to burn it. The name of TsidqiYYāhū is not in this list. The future **mèlèkh** of [[Yehudah|Yəhūdāh]] will bear the same name, but he is another man.
 
 ## See also
 
-House: [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]], the father.
+House: [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū]], the father.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū, son of Kənaʿănāh]]
-- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū, son of Maʿăséyāh]]
-- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū, son of Yoʾshiyyāhū]]
+- [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū, son of Kənaʿănāh]]
+- [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū, son of MaʿăséYāh]]
+- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū, son of YoʾshiYYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · צִדְקִיָּהוּ
 
 Several people bear this name; the number 6667 belongs to all of them.
+
+Nature : personne

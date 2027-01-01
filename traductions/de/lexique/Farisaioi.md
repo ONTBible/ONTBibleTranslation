@@ -34,7 +34,7 @@ Es ist ein Streit im eigenen Haus, darüber, wie man die *tōřāh* lebt. Späte
 
 ## Die, die man mit Namen kennt
 
-[[Naqdimon|Nikodēmos]] besucht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] bei Nacht und hilft später, ihn zu begraben (*Johannes* 3:1-2 und 19:39). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] ergreift im Rat das Wort, und man verzichtet darauf, die Gesandten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu töten (*Apostelgeschichte* 5:33-40). Man schlägt sie, dann lässt man sie frei. Andere Pəřūshīm haben ihr Vertrauen auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gesetzt. Sie ergreifen unter seinen Jüngern das Wort, in [[Yerushalayim|Yəřūshālayim]] (*Apostelgeschichte* 15:5).
+[[Naqdimon|Nikodēmos]] besucht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] bei Nacht und hilft später, ihn zu begraben (*Johannes* 3:1-2 und 19:39). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] ergreift im Rat das Wort, und man verzichtet darauf, die Gesandten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu töten (*Apostelgeschichte* 5:33-40). Man schlägt sie, dann lässt man sie frei. Andere Pəřūshīm haben ihr Vertrauen auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gesetzt. Sie ergreifen unter seinen Jüngern das Wort, in [[Yerushalayim|Yəřūshālayim]] (*Apostelgeschichte* 15:5).
 
 Und [[Shaʾul-de-Tarsos|Shāʾūl]] spricht nicht in der Vergangenheit. Vor dem Rat ruft er: „*ich bin* Farisaios*, Sohn von* Farisaioi“ (*Apostelgeschichte* 23:6).
 
@@ -58,3 +58,5 @@ Die andere Partei im Rat: [[Saddoukaioi]]. Die, die sich ihnen manchmal anschlie
 — · פְּרוּשִׁים
 
 G5330 · Φαρισαῖος
+
+Nature : peuple

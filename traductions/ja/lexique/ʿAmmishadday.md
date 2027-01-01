@@ -34,3 +34,5 @@
 ## Source
 
 5996 · עַמִּישַׁדָּי
+
+Nature : personne

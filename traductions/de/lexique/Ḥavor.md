@@ -14,7 +14,7 @@
 
 ## Der Fluss der Verschleppten
 
-Im neunten Jahr von [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] erobert der König von [[ʾAssur|ʾAshshūř]] [[Shomron|Shoməřōn]]. Er führt [[Yisraʾel|Yisřāʾél]] weit weg von zu Hause und siedelt es an „*in [[Ḥalaḥ|Ḥălaḥ]] und am Ḥāvōř, dem Fluss von [[Gozan|Gōzān]], und in den Städten von [[Madai|Māday]]*“ (*2. Könige* 17:6). Derselbe Satz kehrt im nächsten Kapitel wieder (18:11).
+Im neunten Jahr von [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] erobert der König von [[ʾAssur|ʾAshshūř]] [[Shomron|Shoməřōn]]. Er führt [[Yisraʾel|YisřāʾÉl]] weit weg von zu Hause und siedelt es an „*in [[Ḥalaḥ|Ḥălaḥ]] und am Ḥāvōř, dem Fluss von [[Gozan|Gōzān]], und in den Städten von [[Madai|Māday]]*“ (*2. Könige* 17:6). Derselbe Satz kehrt im nächsten Kapitel wieder (18:11).
 
 Andere waren schon dort. Ein früherer König, [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], hatte die Stämme auf der anderen Seite des [[Yarden|Yařdén]] weggeführt, [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] und die Hälfte von [[Menashsheh|Mənashshèh]]. Er hatte sie an denselben Fluss gebracht (*1. Chronik* 5:26). ==Dort sind sie „*bis auf diesen Tag*“==, sagt das Buch.
 
@@ -32,3 +32,5 @@ Es ist der Chabur. Er entspringt in der heutigen Türkei, fließt nach Süden du
 ## Source
 
 2249 · חָבוֹר
+
+Nature : lieu

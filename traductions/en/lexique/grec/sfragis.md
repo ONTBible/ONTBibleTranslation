@@ -16,7 +16,7 @@ An engraved stone, set in a ring, is pressed into something soft. Greek calls th
 
 ### A name cut into stone
 
-The Septuagint, the Greek translation of the Hebrew Bible, has few uses compared: six. Five times, the Hebrew has (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), the seal. On the stones of the **kohén**'s garment, the names of the sons of [[Yisraʾel|Yisřāʾél]] are engraved the way a seal is engraved (*Exodus* 28:21). ==The seal carries a **shém**.==
+The Septuagint, the Greek translation of the Hebrew Bible, has few uses compared: six. Five times, the Hebrew has (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), the seal. On the stones of the **kohén**'s garment, the names of the sons of [[Yisraʾel|YisřāʾÉl]] are engraved the way a seal is engraved (*Exodus* 28:21). ==The seal carries a **shém**.==
 
 Revelation shows a **malʾākh** holding “*the* sfragis *of the living* **ʾĔlohīm**” (*Revelation* 7:2). The mark is then placed on foreheads.
 

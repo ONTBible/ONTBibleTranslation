@@ -16,7 +16,7 @@
 
 ## The little girl with a name of refusal
 
-She is the second child of [[Gomer-fille-de-Divlayim|Gomèř]] and the only daughter. **YHWH** gives the reason for her name: “*I will no longer have pity on the house of [[Yisraʾel|Yisřāʾél]]*” (*Hosea* 1:6). What follows tells us that she was nursed until she was weaned, before the birth of her little brother (*Hosea* 1:8).
+She is the second child of [[Gomer-fille-de-Divlayim|Gomèř]] and the only daughter. **YHWH** gives the reason for her name: “*I will no longer have pity on the house of [[Yisraʾel|YisřāʾÉl]]*” (*Hosea* 1:6). What follows tells us that she was nursed until she was weaned, before the birth of her little brother (*Hosea* 1:8).
 
 The name does not stay as it is. In the next chapter, the sisters are to be told: “*Řuḥāmāh*”, taken in pity (*Hosea* 2:3, or 2:1 in English Bibles). ==The “no” has fallen away.==
 
@@ -24,7 +24,7 @@ The name does not stay as it is. In the next chapter, the sisters are to be told
 
 Parents: [[Hosheaʿ|Hōshéaʿ]], the father, and [[Gomer-fille-de-Divlayim|Gomèř]], the mother.
 
-Brothers: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] and [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
+Brothers: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] and [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Brothers: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] and [[Loʾ-ʿAmmi|Loʾ
 ## Source
 
 3819 · לֹא רֻחָמָה
+
+Nature : personne

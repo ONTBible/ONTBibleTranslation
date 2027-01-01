@@ -10,7 +10,7 @@
 
 «*Lo acostó en un pesebre,* dioti *no había lugar para ellos en el alojamiento*» (*Lucas* 2:7). Primero el hecho, después la razón. La palabra (*dioti* / διότι) condensa una frase breve, *dia touto hoti*: «a causa de esto, de que…». Va en sentido contrario a *dio*, «por eso», que parte de la razón.
 
-En general recalca más que el simple *hoti*, «porque». A veces se aligera, y basta con «pues»: «*No temas,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], dioti *tu petición ha sido escuchada*» (*Lucas* 1:13).
+En general recalca más que el simple *hoti*, «porque». A veces se aligera, y basta con «pues»: «*No temas,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], dioti *tu petición ha sido escuchada*» (*Lucas* 1:13).
 
 ### El kī del hebreo
 

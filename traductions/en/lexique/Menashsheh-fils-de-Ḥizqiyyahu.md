@@ -1,4 +1,4 @@
-# Mənashshèh, son of Ḥizqiyyāhū
+# Mənashshèh, son of ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) — from *nāshāh* (*nāshāh* / נָשָׁה), ==to forget==: *the one who makes one forget*. It is the name of the first son of [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], and of the tribe that comes from him, [[Menashsheh|Mənashshèh]]. So a king of [[Yehudah|Yəhūdāh]] receives ==the name of a tribe from the house of [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. His father, [[Ḥizqiyyāhū]], had seen [[Shomron|Shoməřōn]] fall (*2 Kings* 18:9-11), and he had written to [[ʾEfrayim|ʾÈfřayim]] and to Mənashshèh to come up to the Pèsaḥ of [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 30:1). The text does not say why the son bears this name.
+(*Mənashshèh* / מְנַשֶּׁה) — from *nāshāh* (*nāshāh* / נָשָׁה), ==to forget==: *the one who makes one forget*. It is the name of the first son of [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], and of the tribe that comes from him, [[Menashsheh|Mənashshèh]]. So a king of [[Yehudah|Yəhūdāh]] receives ==the name of a tribe from the house of [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. His father, [[ḤizqiYYāhū]], had seen [[Shomron|Shoməřōn]] fall (*2 Kings* 18:9-11), and he had written to [[ʾEfrayim|ʾÈfřayim]] and to Mənashshèh to come up to the Pèsaḥ of [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 30:1). The text does not say why the son bears this name.
 
 ## The king who reigns the longest
 
@@ -19,7 +19,7 @@ He comes to the throne at twelve years old, and he reigns ==fifty-five years== i
 
 *2 Kings* 21 says nothing good of him. He rebuilds the high places his father had torn down, sets up an altar to [[Baʿal]] and an [[ʾĂshéřāh]], and places the image of *hā-[[ʾAsherah|ʾĂshéřāh]]* in the house of **YHWH** (21:7). He makes his son pass through the fire (21:6), and ==sheds innocent blood until [[Yerushalayim|Yəřūshālayim]] is filled with it== — *pèh lā-fèh*, from mouth to mouth (21:16).
 
-When the city falls, the book will write that it was “*because of the* **ḥattāʾth** *of Mənashshèh*” (*2 Kings* 24:3). And *Yiřməyāhū* says it again: “*because of Mənashshèh, son of [[Ḥizqiyyahu|Yəḥizqiyyāhū]],* **mèlèkh** *of [[Yehudah|Yəhūdāh]], for what he did in [[Yerushalayim|Yəřūshālayim]]*” (*Jeremiah* 15:4).
+When the city falls, the book will write that it was “*because of the* **ḥattāʾth** *of Mənashshèh*” (*2 Kings* 24:3). And *YiřməYāhū* says it again: “*because of Mənashshèh, son of [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *of [[Yehudah|Yəhūdāh]], for what he did in [[Yerushalayim|Yəřūshālayim]]*” (*Jeremiah* 15:4).
 
 ## What *2 Kings* does not tell
 
@@ -49,7 +49,7 @@ The two forms follow each other in the same verse: *Manassē* when his father fa
 
 The same **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], the son of [[Yosef-fils-de-Yaʿaqov|Yōséf]], and the tribe that comes from him, [[Menashsheh|Mənashshèh]].
 
-His line: [[Ḥizqiyyāhū]] his father, [[ʾĀḥāz]] his grandfather, [[Dāwid]] his ancestor. The one who tears down his altars: [[Yoʾshiyyāhū]], his grandson (*2 Kings* 23:12).
+His line: [[ḤizqiYYāhū]] his father, [[ʾĀḥāz]] his grandfather, [[Dāwid]] his ancestor. The one who tears down his altars: [[YoʾshiYYāhū]], his grandson (*2 Kings* 23:12).
 
 What he sets up: [[Baʿal]], [[ʾĂshéřāh]].
 
@@ -74,3 +74,5 @@ Three other people bear it.
 G3128 · Μανασσῆς
 
 The Hebrew text has this name a hundred and forty-six times (4519), for the son of Yōséf, the tribe and a few others: the king has twenty-four of them.
+
+Nature : personne

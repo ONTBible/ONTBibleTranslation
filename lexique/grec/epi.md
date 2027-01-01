@@ -14,7 +14,7 @@ Devant une voyelle, il perd sa fin : *ep'*. Devant un *h*, il devient *ef'*.
 
 ### Ce qui vient sur quelqu'un
 
-Une peur, une force, un malheur peuvent aussi tomber sur un homme. Devant le **malʾākh**, « *la peur tomba* ep' *lui* », dit Luc de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] (*Luc* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] raconte qu'il a vu la **Řūaḥ** descendre comme une colombe, « *et elle demeura* ep' *lui* » (*Jean* 1:32).
+Une peur, une force, un malheur peuvent aussi tomber sur un homme. Devant le **malʾākh**, « *la peur tomba* ep' *lui* », dit Luc de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] (*Luc* 1:12). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] raconte qu'il a vu la **Řūaḥ** descendre comme une colombe, « *et elle demeura* ep' *lui* » (*Jean* 1:32).
 
 De « sur », on passe à « contre » : une maison divisée, « *trois* epi *deux et deux* epi *trois* » (*Luc* 12:52). On passe aussi à « en plus de » : « *tristesse* epi *tristesse* » (*Philippiens* 2:27).
 
@@ -22,7 +22,7 @@ De « sur », on passe à « contre » : une maison divisée, « *trois* ep
 
 Un sentiment repose sur sa cause. Ceux qui écoutent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont frappés « epi *son enseignement* » (*Marc* 1:22) : le français dit « de » ou « à cause de ».
 
-Le temps se dit de la même façon. *Epi* suivi du nom d'un homme, c'est « à l'époque de » : beaucoup de lépreux vivaient en [[Yisraʾel|Yisřāʾél]] « ep' [[ʾElishaʿ|ʾĔlīshāʿ]] *le* **nāvīʾ** » (*Luc* 4:27).
+Le temps se dit de la même façon. *Epi* suivi du nom d'un homme, c'est « à l'époque de » : beaucoup de lépreux vivaient en [[Yisraʾel|YisřāʾÉl]] « ep' [[ʾElishaʿ|ʾĔlīshāʿ]] *le* **nāvīʾ** » (*Luc* 4:27).
 
 ### L'hébreu ʿal
 

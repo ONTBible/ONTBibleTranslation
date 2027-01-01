@@ -29,3 +29,5 @@ Der Mann ist auch da. ==„*Da sie den geheilten Mann bei ihnen stehen sahen, ha
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

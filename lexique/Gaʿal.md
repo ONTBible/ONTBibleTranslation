@@ -41,3 +41,5 @@ Sa maison : [[ʿEved-pere-de-Gaʿal|ʿÈvèd]] son père.
 ## Source
 
 1603 · גַּעַל
+
+Nature : personne

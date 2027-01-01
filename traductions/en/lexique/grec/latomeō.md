@@ -10,7 +10,7 @@ The rock is there, and a chamber is dug into it by taking stone away. This is (*
 
 Its two uses speak of the same tomb. [[Yosef-de-Harimataia|Yōséf of Harimathaia]] lays the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*in his new tomb, which he* elatomēsen *in the rock*” (*Matthew* 27:60). *Mark* speaks of “*a tomb that was* lelatomēmenon *in the rock*” (*Mark* 15:46), without naming the one who dug it.
 
-Nothing is built: ==something is taken away, and the empty space becomes a place.== The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for the cisterns dug by order of king [[ʿUzziyyahu|ʿUzziyyāhū]] (*2 Chronicles* 26:10).
+Nothing is built: ==something is taken away, and the empty space becomes a place.== The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for the cisterns dug by order of king [[ʿUzziyyahu|ʿUzziYYāhū]] (*2 Chronicles* 26:10).
 
 ## How we know this
 

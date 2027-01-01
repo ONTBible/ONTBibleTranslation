@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favour”. It has the same meaning as the name of his neighbour in the verse, [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh]]. The two names are made of the same words, in the opposite order.
+(*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favour”. It has the same meaning as the name of his neighbour in the verse, [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh]]. The two names are made of the same words, in the opposite order.
 
 ## Two Yəhōḥānāns in the same affair
 
@@ -21,14 +21,14 @@
 
 Eight other people bear it.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařYāh]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, present at the celebration of the wall]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Eight other people bear it.
 — · יְהוֹחָנָן
 
 Several people bear this name; the number 3076 belongs to all of them.
+
+Nature : personne

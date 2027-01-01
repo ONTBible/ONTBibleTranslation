@@ -13,13 +13,13 @@
 
 ## 八番目の息子
 
-[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の長の一人、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）には、九人の息子がいます。Yishpāh（イィㇱパー）は終わりから二番目で、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）と[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）の間に挙げられています（*歴代誌上* 8:16）。彼の名は、甥の一人で[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の最初の息子、[[Yishpan|Yishpān]]（イィㇱパーン）の名に似ています（*歴代誌上* 8:22）。違うのは終わりの一文字だけです。
+[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の長の一人、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）には、九人の息子がいます。Yishpāh（イィㇱパー）は終わりから二番目で、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）と[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）の間に挙げられています（*歴代誌上* 8:16）。彼の名は、甥の一人で[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の最初の息子、[[Yishpan|Yishpān]]（イィㇱパーン）の名に似ています（*歴代誌上* 8:22）。違うのは終わりの一文字だけです。
 
 ## あわせて読む
 
 家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）。
 
-兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
+兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@
 ## Source
 
 3472 · יִשְׁפָּה
+
+Nature : personne

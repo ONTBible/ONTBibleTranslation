@@ -1,4 +1,4 @@
-# Hădad, Mann von Məhétavʾél
+# Hădad, Mann von MəhétavʾÉl
 
 ## Aussprache
 
@@ -13,17 +13,17 @@
 
 ## Der letzte von acht Königen
 
-*Genesis* 36 gibt die Liste der Könige von [[ʾEdom|ʾĔdōm]], „*bevor ein **mèlèkh** über die Söhne von [[Yisraʾel|Yisřāʾél]] herrschte*“ (*Genesis* 36:31). Es sind acht. Keiner ist der Sohn des vorigen. Hădad kommt als letzter, nach [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*Genesis* 36 gibt die Liste der Könige von [[ʾEdom|ʾĔdōm]], „*bevor ein **mèlèkh** über die Söhne von [[Yisraʾel|YisřāʾÉl]] herrschte*“ (*Genesis* 36:31). Es sind acht. Keiner ist der Sohn des vorigen. Hădad kommt als letzter, nach [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Eine Königin, die einen Namen hat
 
-Seine Stadt heißt [[Paʿu|Pāʿū]] oder [[Paʿu|Pāʿī]], je nach Buch. ==Er ist der einzige der acht, dessen **ʾishshāh** genannt wird==: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]], Tochter von [[Matred|Matřéd]] (*Genesis* 36:39). Der Text erklärt nicht, warum.
+Seine Stadt heißt [[Paʿu|Pāʿū]] oder [[Paʿu|Pāʿī]], je nach Buch. ==Er ist der einzige der acht, dessen **ʾishshāh** genannt wird==: [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]], Tochter von [[Matred|Matřéd]] (*Genesis* 36:39). Der Text erklärt nicht, warum.
 
 Die *Genesis* erzählt den Tod der sieben anderen und schweigt über seinen. *1. Chronik* 1:51 fügt ihn hinzu: „*Und Hădad starb*“. Nach ihm nennt die Liste keine Könige mehr, nur noch Familienoberhäupter.
 
 ## Siehe auch
 
-Die **ʾishshāh**: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
+Die **ʾishshāh**: [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · הֲדַד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1908 gehört ihnen allen.
+
+Nature : personne

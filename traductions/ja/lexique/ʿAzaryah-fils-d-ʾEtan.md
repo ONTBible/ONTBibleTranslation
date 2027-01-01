@@ -1,4 +1,4 @@
-# ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子
+# ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子
 
 ## 発音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「*Yāh*は助けた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂzařYāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「*Yāh*は助けた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 三語の節
 
-ヘブライ語では、彼の節は三語でできています。「[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（エーサ゚ーン）*の子らは、ʿĂzařyāh*（ʿア˘ザㇽヤー）」（*歴代誌上* 2:8）。本文は複数形で「子ら」と書き、一人しか挙げません。
+ヘブライ語では、彼の節は三語でできています。「[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（エーサ゚ーン）*の子らは、ʿĂzařYāh*（ʿア˘ザㇽヤー）」（*歴代誌上* 2:8）。本文は複数形で「子ら」と書き、一人しか挙げません。
 
-彼は、[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（エーサ゚ーン）と[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）を通して、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）のひ孫です。前の節は、ずっとよく知られた親族、禁じられた品を自分のものにした[[ʿAkhan|ʿĀkhāř]]（ʿアーッハーㇽ）のことを語っています。ʿĂzařyāh（ʿア˘ザㇽヤー）については、何の物語もありません。一覧はすぐに、[[Dawid|Dāwid]]（ダーウィㇳ゙）の出る枝、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の息子たちへ移ります。
+彼は、[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]（エーサ゚ーン）と[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）を通して、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）のひ孫です。前の節は、ずっとよく知られた親族、禁じられた品を自分のものにした[[ʿAkhan|ʿĀkhāř]]（ʿアーッハーㇽ）のことを語っています。ʿĂzařYāh（ʿア˘ザㇽヤー）については、何の物語もありません。一覧はすぐに、[[Dawid|Dāwid]]（ダーウィㇳ゙）の出る枝、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の息子たちへ移ります。
 
 ## あわせて読む
 
@@ -26,16 +26,16 @@
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh（ʿア˘ザㇽヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh（ʿア˘ザㇽヤー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@
 — · עֲזַרְיָה
 
 この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。
+
+Nature : personne

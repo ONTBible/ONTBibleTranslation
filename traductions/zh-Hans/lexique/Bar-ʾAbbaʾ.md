@@ -54,3 +54,5 @@ G2424 · Ἰησοῦς
 Langue : araméen
 
 这里给出的希伯来字母，写的是它背后的那个阿拉米语名字。
+
+Nature : personne

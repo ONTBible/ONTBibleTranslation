@@ -10,7 +10,7 @@
 
 There is a “nothing” in this verb: *ouden*. (*exoudeneō* / ἐξουδενέω) is to count someone as nothing and to treat him that way. *Exoutheneō* is another spelling of it, much more common in the New Testament.
 
-On the way down from the mountain, the disciples question [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] about the coming of [[ʾEliyyahu|ʾÉliyyāhū]]. He answers, then asks in his turn: “*how is it written, about the son of man, that he suffers much and* exoudenēthē?” (*Mark* 9:12). He does not say which passage of Scripture he has in mind.
+On the way down from the mountain, the disciples question [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] about the coming of [[ʾEliyyahu|ʾÉliYYāhū]]. He answers, then asks in his turn: “*how is it written, about the son of man, that he suffers much and* exoudenēthē?” (*Mark* 9:12). He does not say which passage of Scripture he has in mind.
 
 ## How we know this
 

@@ -1,4 +1,4 @@
-# Ḥānān, Sohn von Yigdalyāhū
+# Ḥānān, Sohn von YigdalYāhū
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Der Raum seiner Söhne
 
-Das Haus von **YHWH** war von Räumen umgeben. Einer davon hieß „*der Raum der Söhne von Ḥānān*“ (*Jeremia* 35:4). Dort lässt [[Yirmeyahu|Yiřməyāhū]] die [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] Platz nehmen und bietet ihnen Wein an, den sie ablehnen.
+Das Haus von **YHWH** war von Räumen umgeben. Einer davon hieß „*der Raum der Söhne von Ḥānān*“ (*Jeremia* 35:4). Dort lässt [[Yirmeyahu|YiřməYāhū]] die [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] Platz nehmen und bietet ihnen Wein an, den sie ablehnen.
 
 „Söhne“ kann seine Kinder bezeichnen oder Schüler, die sich um ihn gesammelt hatten. Man musste jedenfalls angesehen sein, um an dieser Stelle einen Raum zu haben, gleich neben dem der **sāřīm**, der hohen Verantwortlichen des Königreichs.
 
 ## Siehe auch
 
-Das Haus: [[Yigdalyahu|Yigdalyāhū]], der Vater.
+Das Haus: [[Yigdalyahu|YigdalYāhū]], der Vater.
 
 ## Derselbe Name
 
@@ -27,7 +27,7 @@ Neun weitere Personen tragen ihn.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, Vorfahr von Dienern des Tempels]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, Schwiegervater von Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, Oberhaupt, nach Pəlatyāh genannt]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, Oberhaupt, nach PəlatYāh genannt]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, Kind von Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, Sohn von ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, Sohn von Shāshāq]]
@@ -46,3 +46,5 @@ Neun weitere Personen tragen ihn.
 — · חָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2605 gehört ihnen allen.
+
+Nature : personne

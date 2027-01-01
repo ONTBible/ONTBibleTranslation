@@ -18,11 +18,11 @@ Der Zusammenhang entscheidet, oder er entscheidet nicht. [[Herodes-melekh-quand-
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, überwiegt der Diener bei weitem. *Pais* gibt dort (*ʿèvèd* / עֶבֶד | *pais* / παῖς) wieder, „Knecht, Sklave“, an 166 von 193 verglichenen Stellen.
 
-Dieses Hebräisch klingt in den Liedern bei *Lukas* weiter: **ʾĔlohīm** „*ist* [[Yisraʾel|Yisřāʾél]]*, seinem* paidos, *zu Hilfe gekommen*“ (*Lukas* 1:54), und er hat ein Horn der Befreiung aufgerichtet „*im Haus von* [[Dawid|Dāwid]]*, seinem* paidos“ (*Lukas* 1:69).
+Dieses Hebräisch klingt in den Liedern bei *Lukas* weiter: **ʾĔlohīm** „*ist* [[Yisraʾel|YisřāʾÉl]]*, seinem* paidos, *zu Hilfe gekommen*“ (*Lukas* 1:54), und er hat ein Horn der Befreiung aufgerichtet „*im Haus von* [[Dawid|Dāwid]]*, seinem* paidos“ (*Lukas* 1:69).
 
 ### „Mein Knecht“
 
-*Matthäus* bezieht auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Seht, mein* pais, *den ich erwählt habe*“ (*Matthäus* 12:18). Im Hebräischen von *Jesaja* 42:1 steht *ʿavdī* (עַבְדִּי), „mein Knecht“.
+*Matthäus* bezieht auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Seht, mein* pais, *den ich erwählt habe*“ (*Matthäus* 12:18). Im Hebräischen von *Jesaja* 42:1 steht *ʿavdī* (עַבְדִּי), „mein Knecht“.
 
 Ebenso sagt [[Kefaʾ|Kéfāʾ]], dass der **ʾĔlohīm** der Väter „*seinem* paida [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] **kāvōd** *gegeben hat*“ (*Apostelgeschichte* 3:13). Übersetzt wurde „sein Kind“ oder „sein Knecht“. Das Griechische lässt beides zu; das Hebräische dahinter lässt den Knecht hören.
 

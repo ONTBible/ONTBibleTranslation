@@ -15,7 +15,7 @@
 
 ### Das Hebräische hat nur ein Wort
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem im Buch von [[Yirmeyahu|Yiřməyāhū]]. Fünf von sieben verglichenen Stellen entsprechen (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==Das Hebräische schreibt einfach „die **nəvīʾīm**“==, so in *Jeremia* 26:7, wo sie mit den **kohănīm** und dem Volk [[Yirmeyahu|Yiřməyāhū]] zuhören. Der Titel ist für alle derselbe, erst die Erzählung unterscheidet sie. Der griechische Übersetzer dagegen hat schon entschieden: Er schreibt *pseudoprofētai*.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem im Buch von [[Yirmeyahu|YiřməYāhū]]. Fünf von sieben verglichenen Stellen entsprechen (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==Das Hebräische schreibt einfach „die **nəvīʾīm**“==, so in *Jeremia* 26:7, wo sie mit den **kohănīm** und dem Volk [[Yirmeyahu|YiřməYāhū]] zuhören. Der Titel ist für alle derselbe, erst die Erzählung unterscheidet sie. Der griechische Übersetzer dagegen hat schon entschieden: Er schreibt *pseudoprofētai*.
 
 ### Man klatscht, man hört zu, man läuft hinterher
 

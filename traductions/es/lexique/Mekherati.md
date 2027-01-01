@@ -32,3 +32,5 @@ El hombre que lleva este apodo: [[Ḥefer-le-Mekherati|Ḥéfèř]]. El de la ot
 ## Source
 
 4382 · מְכֵרָתִי
+
+Nature : peuple

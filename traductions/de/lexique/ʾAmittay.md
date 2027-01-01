@@ -15,7 +15,7 @@
 
 Man kennt ʾĂmittay nur durch seinen Sohn, [[Yonah|Yōnāh]], den der große Fisch verschluckt. Das Buch *Jona* beginnt so: „*Der **dāvāř** von **YHWH** kam zu [[Yonah|Yōnāh]], dem Sohn von ʾĂmittay*“ (*Jona* 1:1). Der **dāvāř**, das ist das Wort.
 
-Auch *2. Könige* 14:25 nennt den Vater und den Sohn. [[Yonah|Yōnāh]] kündigt dort an, dass [[Yisraʾel|Yisřāʾél]] seine Grenzen zurückbekommen wird, und der Vers sagt, woher er kommt: [[Gat-ha-Ḥefer|Gath Ḥéfèř]], ein Dorf im Norden. Dort lebte also wohl die Familie. ʾĂmittay selbst tritt in keiner Szene auf.
+Auch *2. Könige* 14:25 nennt den Vater und den Sohn. [[Yonah|Yōnāh]] kündigt dort an, dass [[Yisraʾel|YisřāʾÉl]] seine Grenzen zurückbekommen wird, und der Vers sagt, woher er kommt: [[Gat-ha-Ḥefer|Gath Ḥéfèř]], ein Dorf im Norden. Dort lebte also wohl die Familie. ʾĂmittay selbst tritt in keiner Szene auf.
 
 ## Siehe auch
 
@@ -29,3 +29,5 @@ Der Sohn: [[Yonah|Yōnāh]].
 ## Source
 
 573 · אֲמִתַּי
+
+Nature : personne

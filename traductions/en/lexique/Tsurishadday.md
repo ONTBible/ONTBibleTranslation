@@ -16,19 +16,19 @@
 
 ## One word or two
 
-The Bible names him five times, always in the same way: “[[Shelumiʾel|Shəlumīʾél]]*, son of Tsūřīshaddāy*”. These five sentences are about his son. Of the father, we know neither the age nor the trade, nor even whether he was still alive.
+The Bible names him five times, always in the same way: “[[Shelumiʾel|ShəlumīʾÉl]]*, son of Tsūřīshaddāy*”. These five sentences are about his son. Of the father, we know neither the age nor the trade, nor even whether he was still alive.
 
 Yet his name has a little history in the Hebrew text. Three times, it is written as a single word (*Numbers* 1:6; 7:36; 7:41). Twice, it is cut in two: *Tsūřī Shaddāy* (*Numbers* 2:12; 10:19). You can then see very well what it is made of: “my rock”, then “Shadday”.
 
 ## The father of a leader
 
-His son [[Shelumiʾel|Shəlumīʾél]] is chosen from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] to help [[Mosheh|Moshèh]] count the men of the camp. He is then at the head of his tribe during the march through the desert.
+His son [[Shelumiʾel|ShəlumīʾÉl]] is chosen from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] to help [[Mosheh|Moshèh]] count the men of the camp. He is then at the head of his tribe during the march through the desert.
 
 No other man in the Bible is called Tsūřīshaddāy.
 
 ## See also
 
-Son: [[Shelumiʾel|Shəlumīʾél]].
+Son: [[Shelumiʾel|ShəlumīʾÉl]].
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Son: [[Shelumiʾel|Shəlumīʾél]].
 ## Source
 
 6701 · צוּרִישַׁדָּי
+
+Nature : personne

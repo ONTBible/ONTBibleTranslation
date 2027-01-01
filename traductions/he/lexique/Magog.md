@@ -46,3 +46,5 @@
 G3098 · Μαγώγ
 
 השם כתוב ב־*בראשית* 10:2.
+
+Nature : personne · peuple · lieu

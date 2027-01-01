@@ -30,3 +30,5 @@ Ein Tal trägt denselben Namen. Lange nach [[Dawid|Dāwid]] versammelt sich dort
 — · בְּרָכָה
 
 Die Nummer 1294 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

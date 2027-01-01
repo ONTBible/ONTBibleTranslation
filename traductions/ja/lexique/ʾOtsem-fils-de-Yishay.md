@@ -22,13 +22,13 @@
 
 家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm（オツェㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
+- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm（オツェㇺ）、YəřaḥməʾÉl（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · אֹצֶם
 
 この名を持つ人は何人もいます。684番は、その全員に共通の番号です。
+
+Nature : personne

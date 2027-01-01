@@ -42,3 +42,5 @@
 ## Source
 
 5755 · עַוָּא
+
+Nature : lieu

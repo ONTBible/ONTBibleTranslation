@@ -27,3 +27,5 @@ Aprenden a temer a **YHWH**, el dios del país, pero siguen sirviendo a los suyo
 ## Source
 
 6048 · עֲנַמֶּלֶךְ
+
+Nature : dieu

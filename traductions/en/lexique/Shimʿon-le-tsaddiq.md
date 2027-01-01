@@ -13,7 +13,7 @@
 
 It is ==the same **shém**== as that of the son of [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), from *shāmaʿ*, to hear: ==**YHWH** has heard==. This is the explanation that [[Leʾah|Léʾāh]] gives of it at the birth of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]] (*Genesis* 29:33).
 
-The memory of [[Yisraʾel|Yisřāʾél]] sets him apart by what he was: *Shimʿōn ha-tsaddīq*, the one who is **tsaddīq** — fitted to the order. Not “the Just” in the sense of a virtue that one cultivates: a man who held his place in the order.
+The memory of [[Yisraʾel|YisřāʾÉl]] sets him apart by what he was: *Shimʿōn ha-tsaddīq*, the one who is **tsaddīq** — fitted to the order. Not “the Just” in the sense of a virtue that one cultivates: a man who held his place in the order.
 
 ## The kohén gādōl who is remembered
 
@@ -23,7 +23,7 @@ The Talmud keeps a sign of his service: during the forty years when he was **koh
 
 ## Which of the two
 
-Two men named Shimʿōn, each the son of a Ḥonyo, were **kohén gādōl** about a century apart, and the tradition hesitates between them. *Yōséf bén Mattithyāhū* (Josephus) gives the nickname to the first: he was called this, he writes, for his piety toward **ʾĔlohīm** and his kindness toward his own people (*Jewish Antiquities* XII, 2, 5). Ben Sira, for his part, sings of “Shimʿōn, son of Ḥonyo, the **kohén gādōl**”, who is often taken to be the second: under him the house was repaired and the Temple fortified, and Ben Sira shows him coming out of the house of the veil ==“like the morning star in the midst of the clouds”== (*Sirach* 50:1-6).
+Two men named Shimʿōn, each the son of a Ḥonyo, were **kohén gādōl** about a century apart, and the tradition hesitates between them. *Yōséf bén MattithYāhū* (Josephus) gives the nickname to the first: he was called this, he writes, for his piety toward **ʾĔlohīm** and his kindness toward his own people (*Jewish Antiquities* XII, 2, 5). Ben Sira, for his part, sings of “Shimʿōn, son of Ḥonyo, the **kohén gādōl**”, who is often taken to be the second: under him the house was repaired and the Temple fortified, and Ben Sira shows him coming out of the house of the veil ==“like the morning star in the midst of the clouds”== (*Sirach* 50:1-6).
 
 ==We do not know for certain which of the two memory has kept==; most recent scholars lean toward the second.
 
@@ -61,4 +61,6 @@ Eleven other people bear it.
 
 — · שִׁמְעוֹן
 
-This man appears in no Hebrew verse; he comes to us only from the *Mishnah*, the Talmud, *Yōséf bén Mattithyāhū* and Ben Sira. In the Hebrew Bible, the name is that of the son of Yaʿăqov and of the tribe that comes from him.
+This man appears in no Hebrew verse; he comes to us only from the *Mishnah*, the Talmud, *Yōséf bén MattithYāhū* and Ben Sira. In the Hebrew Bible, the name is that of the son of Yaʿăqov and of the tribe that comes from him.
+
+Nature : personne

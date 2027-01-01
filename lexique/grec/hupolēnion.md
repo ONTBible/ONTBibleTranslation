@@ -14,7 +14,7 @@ On écrase le raisin dans le pressoir, et le jus coule plus bas. La cuve qui le 
 
 Un homme plante une vigne, « *il l'entoura d'une clôture, creusa un* hupolēnion *et bâtit une tour* » (*Marc* 12:1). Cette cuve-là est donc un trou qu'on creuse.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] chantait déjà une vigne avec sa tour et son *yèqèv*, la cuve, taillé dedans (*Ésaïe* 5:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] chantait déjà une vigne avec sa tour et son *yèqèv*, la cuve, taillé dedans (*Ésaïe* 5:2).
 
 ## D'où nous le savons
 

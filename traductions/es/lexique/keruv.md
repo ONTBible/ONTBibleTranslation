@@ -33,7 +33,7 @@ Guardar el umbral, llevar al que está detrás: es siempre ==estar lo más cerca
 
 ## ¿A qué se parecen?
 
-El texto no da en todas partes la misma figura. Tienen alas. En los muros de la casa que ve [[Yeḥezqeʾl|Yəḥèzqéʾl]], tienen ==dos rostros== (Ezequiel 41:18). En su gran visión, tienen ==cuatro== (Ezequiel 10:14), y tarda en comprender lo que mira: «*y supe que eran* kəřuvīm» (Ezequiel 10:20).
+El texto no da en todas partes la misma figura. Tienen alas. En los muros de la casa que ve [[Yeḥezqeʾl|YəḥèzqÉʾl]], tienen ==dos rostros== (Ezequiel 41:18). En su gran visión, tienen ==cuatro== (Ezequiel 10:14), y tarda en comprender lo que mira: «*y supe que eran* kəřuvīm» (Ezequiel 10:20).
 
 Los pueblos vecinos conocían seres semejantes, hechos de varios vivientes a la vez, y los ponían a las puertas de sus templos.
 
@@ -55,7 +55,7 @@ La palabra solo aparece una vez, en plural: (*Kheroubin* / Χερουβίν), en
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 91 veces, 31 de ellas en Yəḥèzqéʾl.
+- ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 91 veces, 31 de ellas en YəḥèzqÉʾl.
 - [Alice Wood, «כְּרוּב»](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revisado en 2026. Considera incierto el origen, posible el vínculo con *kurību*, y la guardia del espacio consagrado como su función primera.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen K, página 559, en la entrada *kurību*: «figura de un genio protector, de rasgos no humanos». Se citan allí las inscripciones de Asarhaddón.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כְּרוּב, para la clasificación de los usos.
@@ -63,7 +63,7 @@ La palabra solo aparece una vez, en plural: (*Kheroubin* / Χερουβίν), en
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

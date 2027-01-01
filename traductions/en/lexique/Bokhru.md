@@ -22,7 +22,7 @@ With other vowels, one could read “[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], 
 
 House: [[ʾAtsel|ʾĀtsél]], the father.
 
-Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] and [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] and [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAts
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

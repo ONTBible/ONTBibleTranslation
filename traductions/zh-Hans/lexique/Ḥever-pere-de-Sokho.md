@@ -22,7 +22,7 @@
 
 父母：父亲 [[Mered|Mèřèd]]（麦咧德），母亲 [[Yehudiyyah|Yəhudiyyāh]]（耶胡迪伊雅¯°）。
 
-兄弟姐妹：[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Yequtiʾel|Yəqūthīʾél]]（耶窟¯锡¯埃勒）、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）、[[Shammay-fils-de-Mered|Shammay]]（沙姆玛伊）和 [[Yishbaḥ]]（易什巴合）。
+兄弟姐妹：[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Yequtiʾel|YəqūthīʾÉl]]（耶窟¯锡¯埃勒）、[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）、[[Shammay-fils-de-Mered|Shammay]]（沙姆玛伊）和 [[Yishbaḥ]]（易什巴合）。
 
 儿子：[[Sokho|Sōkhō]]（索¯霍¯）。
 
@@ -46,3 +46,5 @@
 — · חֶבֶר
 
 叫这个名字的不止一个人；编号 2268 是他们共用的。
+
+Nature : personne

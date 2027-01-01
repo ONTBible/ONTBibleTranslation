@@ -13,7 +13,7 @@
 
 ## Ein Fremder in der Truppe
 
-Yithmāh ist „*der [[Moʾav|Mōʾāvī]]*“: Er ist aus [[Moʾav|Mōʾāv]], dem Land auf der anderen Seite des Toten Meeres (*1. Chronik* 11:46). Die Liste enthält noch andere Fremde, wie [[Tseleq|Tsèlèq]], den [[ʿAmmon|ʿAmmōnī]], und [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], den [[Ḥitti|Ḥittī]].
+Yithmāh ist „*der [[Moʾav|Mōʾāvī]]*“: Er ist aus [[Moʾav|Mōʾāv]], dem Land auf der anderen Seite des Toten Meeres (*1. Chronik* 11:46). Die Liste enthält noch andere Fremde, wie [[Tseleq|Tsèlèq]], den [[ʿAmmon|ʿAmmōnī]], und [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], den [[Ḥitti|Ḥittī]].
 
 [[Dawid|Dāwid]] hat Verbindungen zu [[Moʾav|Mōʾāv]]. [[Rut|Řūth]], seine Urgroßmutter, kam von dort. Er hat seinen Vater und seine Mutter dort versteckt, als [[Shaʾul-fils-de-Qish|Shāʾūl]] ihn suchte (*1. Samuel* 22:3-4). Später hat er dieses Volk geschlagen (*2. Samuel* 8:2). Yithmāh steht zwischen beiden.
 
@@ -26,3 +26,5 @@ Yithmāh ist „*der [[Moʾav|Mōʾāvī]]*“: Er ist aus [[Moʾav|Mōʾāv]], 
 ## Source
 
 3495 · יִתְמָה
+
+Nature : personne

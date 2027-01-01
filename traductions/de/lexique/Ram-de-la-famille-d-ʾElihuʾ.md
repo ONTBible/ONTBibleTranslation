@@ -13,7 +13,7 @@
 
 ## Der Name einer Sippe
 
-Řām kommt nur dort vor, wo [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] vorgestellt wird, der Sohn von [[Barakhʾel|Bařakhʾél]], „*aus der Familie von Řām*“ (*Ijob* 32:2). Er ist also der Vorfahr, dessen Namen die Sippe trägt. Er muss lange vor [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] gelebt haben.
+Řām kommt nur dort vor, wo [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] vorgestellt wird, der Sohn von [[Barakhʾel|BařakhʾÉl]], „*aus der Familie von Řām*“ (*Ijob* 32:2). Er ist also der Vorfahr, dessen Namen die Sippe trägt. Er muss lange vor [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] gelebt haben.
 
 Ein anderer [[Ram-fils-de-Ḥetsron|Řām]] ist ein Vorfahr von [[Dawid|Dāwid]], im Stamm [[Yehudah|Yəhūdāh]]. Nichts verbindet die beiden. Das Buch *Ijob* spielt im Land [[ʿOuts|ʿŪts]], weit weg von diesem Stamm, und es erklärt nicht, wer sein Řām war.
 
@@ -21,7 +21,7 @@ Ein anderer [[Ram-fils-de-Ḥetsron|Řām]] ist ein Vorfahr von [[Dawid|Dāwid]]
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, Sohn von Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, Sohn von YəřaḥməʾÉl]]
 - [[Ram-fils-de-Ḥetsron|Řām, Sohn von Ḥètsřōn]]
 
 ## Woher wir das wissen
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · רָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7410 gehört ihnen allen.
+
+Nature : personne

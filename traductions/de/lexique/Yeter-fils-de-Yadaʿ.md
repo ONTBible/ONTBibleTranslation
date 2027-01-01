@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יֶתֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 3500 gehört ihnen allen.
+
+Nature : personne

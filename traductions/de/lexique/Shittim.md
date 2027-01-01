@@ -14,7 +14,7 @@
 
 ## Das letzte Lager
 
-Das ist die letzte Station der Wüste. [[Yisraʾel|Yisřāʾél]] lagert in den Ebenen von [[Moʾav|Mōʾāv]], östlich vom [[Yarden|Yařdén]]. Auf der anderen Seite des Flusses liegt [[Yeriḥo|Yəřīḥō]].
+Das ist die letzte Station der Wüste. [[Yisraʾel|YisřāʾÉl]] lagert in den Ebenen von [[Moʾav|Mōʾāv]], östlich vom [[Yarden|Yařdén]]. Auf der anderen Seite des Flusses liegt [[Yeriḥo|Yəřīḥō]].
 
 ## Das Unglück
 
@@ -30,7 +30,7 @@ Der **nāvīʾ** [[Mikhah|Mīkhāh]] erinnert daran: „*von Shittīm bis* [[Gil
 
 ## Das Tal der Akazien
 
-[[Yoʾel|Yōʾél]] kündigt eine Quelle an, die aus dem Haus von **YHWH** kommt und „*das Tal von Shittīm*“ bewässert (*Joel* 4:18 (3:18)). Das Wasser geht von [[Yerushalayim|Yəřūshālayim]] aus: Das wäre also ein anderes Tal, westlich vom [[Yarden|Yařdén]]. Genaueres sagt der Text nicht.
+[[Yoʾel|YōʾÉl]] kündigt eine Quelle an, die aus dem Haus von **YHWH** kommt und „*das Tal von Shittīm*“ bewässert (*Joel* 4:18 (3:18)). Das Wasser geht von [[Yerushalayim|Yəřūshālayim]] aus: Das wäre also ein anderes Tal, westlich vom [[Yarden|Yařdén]]. Genaueres sagt der Text nicht.
 
 ## Siehe auch
 
@@ -45,3 +45,5 @@ Die dort sterben: [[Zimri-fils-de-Saluʾ|Zimřī]], [[Kozbi|Kozbī]]. Der sie er
 ## Source
 
 7851 · שִׁטִּים
+
+Nature : lieu

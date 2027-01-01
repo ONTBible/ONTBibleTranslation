@@ -36,7 +36,7 @@ Im Hebräischen wiegt der Artikel mehr. Von 27 Stellen tragen ihn 17: *ha-*, „
 
 ## Wenn das Wort zum Namen wird
 
-Einmal fehlt der Artikel. „*Sātān stellte sich gegen [[Yisraʾel|Yisřāʾél]], und er trieb [[Dawid|Dāwid]] an, [[Yisraʾel|Yisřāʾél]] zu zählen*“ (*1. Chronik* 21:1). Die Grammatiker sehen darin den Augenblick, in dem aus dem Titel ein Name geworden ist.
+Einmal fehlt der Artikel. „*Sātān stellte sich gegen [[Yisraʾel|YisřāʾÉl]], und er trieb [[Dawid|Dāwid]] an, [[Yisraʾel|YisřāʾÉl]] zu zählen*“ (*1. Chronik* 21:1). Die Grammatiker sehen darin den Augenblick, in dem aus dem Titel ein Name geworden ist.
 
 Dieselbe Sache wird auch in einem älteren Text erzählt. Dort ist es „*der Zorn von **YHWH***“, der [[Dawid|Dāwid]] antreibt, das Volk zu zählen (*2. Samuel* 24:1). ==Beide Texte erzählen dieselbe Tat, aber sie stellen nicht dieselbe Gestalt dahinter.==
 

@@ -28,7 +28,7 @@ Under *pinō*, the Septuagint, the Greek translation of the Hebrew Bible, almost
 
 You also drink what happens to you. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ask to sit at the sides of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He answers: “*Can you* piein *the cup that I* pinō?” (*Mark* 10:38). The cup is what he is going to have to undergo.
 
-Hebrew knows this image. [[Yirmeyahu|Yiřməyāhū]] must hold out to the **gōyim** a cup received from the hand of **YHWH**, and “*they will drink, they will stagger*” (*Jeremiah* 25:16). The first verb is indeed *shāthāh*.
+Hebrew knows this image. [[Yirmeyahu|YiřməYāhū]] must hold out to the **gōyim** a cup received from the hand of **YHWH**, and “*they will drink, they will stagger*” (*Jeremiah* 25:16). The first verb is indeed *shāthāh*.
 
 Later, on the evening of his arrest, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prays: “*if this cannot pass without my* piō *it, let your will come about*” (*Matthew* 26:42).
 

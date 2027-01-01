@@ -36,3 +36,5 @@ The advice pleases the king, who acts “*according to the word of Məmūkhān*�
 ## Source
 
 4462 · מְמוּכָן
+
+Nature : personne

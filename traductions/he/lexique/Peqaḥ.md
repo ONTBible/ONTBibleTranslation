@@ -46,3 +46,5 @@
 ## Source
 
 6492 · פֶּקַח
+
+Nature : personne

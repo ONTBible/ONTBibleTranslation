@@ -13,7 +13,7 @@
 
 ## Una carta en arameo
 
-En el tiempo en que [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] reina sobre [[Paras|Pāřas]], tres hombres y sus compañeros le envían una carta. Bishlām es nombrado el primero, antes de [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] y [[Taveʾel|Tāvəʾél]]. Está escrita en arameo, la lengua de las oficinas del reino (*Esdras* 4:7).
+En el tiempo en que [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] reina sobre [[Paras|Pāřas]], tres hombres y sus compañeros le envían una carta. Bishlām es nombrado el primero, antes de [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] y [[Taveʾel|TāvəʾÉl]]. Está escrita en arameo, la lengua de las oficinas del reino (*Esdras* 4:7).
 
 El libro no copia esa carta. La cita entre otras dos quejas, ambas contra la gente de [[Yerushalayim|Yəřūshālayim]]. La suya iba probablemente en el mismo sentido.
 
@@ -25,3 +25,5 @@ El libro no copia esa carta. La cita entre otras dos quejas, ambas contra la gen
 ## Source
 
 1312 · בִּשְׁלָם
+
+Nature : personne

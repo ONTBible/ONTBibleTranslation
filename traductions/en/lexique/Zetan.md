@@ -29,3 +29,5 @@ Brothers: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Binyā
 ## Source
 
 2133 · זֵיתָן
+
+Nature : personne

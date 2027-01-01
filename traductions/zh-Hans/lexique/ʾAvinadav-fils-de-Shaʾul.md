@@ -13,13 +13,13 @@
 
 ## 第一份名单里没有他
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）。故事数他的儿子时，写的是 [[Yehonatan|Yōnāthān]]（约¯纳¯撒¯恩）、[[Yishwi-fils-de-Shaʾul|Yishwī]]（易什威¯）和 [[Malki-Shuaʿ|Malkī-Shūaʿ]]（玛勒基¯-舒¯娅鄂；*撒母耳记上* 14:49）。里面没有 ʾĂvīnādāv（阿˘维¯纳¯达¯弗）。有人认为 [[Yishwi-fils-de-Shaʾul|Yishwī]]（易什威¯）是他的另一个名字。文本没有这样说。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）。故事数他的儿子时，写的是 [[Yehonatan|Yōnāthān]]（约¯纳¯撒¯恩）、[[Yishwi-fils-de-Shaʾul|Yishwī]]（易什威¯）和 [[Malki-Shuaʿ|Malkī-Shūaʿ]]（玛勒基¯-舒¯娅鄂；*撒母耳记上* 14:49）。里面没有 ʾĂvīnādāv（阿˘维¯纳¯达¯弗）。有人认为 [[Yishwi-fils-de-Shaʾul|Yishwī]]（易什威¯）是他的另一个名字。文本没有这样说。
 
 *历代志* 的两份名单都写了四个儿子，这一次 ʾĂvīnādāv（阿˘维¯纳¯达¯弗）排第三（*历代志上* 8:33；9:39）。
 
 ## 和父亲一同死去
 
-名单以外，他只出现一次，而那一次就是他的死。[[Pelishtim|Pəlishtīm]]（珀利什提¯姆）在 [[Gilboaʿ]]（吉勒博娅鄂）山上击溃了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的军队。他们追上 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒），杀了他的三个儿子：[[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、ʾĂvīnādāv（阿˘维¯纳¯达¯弗）和 [[Malki-Shuaʿ|Malkī-Shūaʿ]]（玛勒基¯-舒¯娅鄂；*撒母耳记上* 31:2）。
+名单以外，他只出现一次，而那一次就是他的死。[[Pelishtim|Pəlishtīm]]（珀利什提¯姆）在 [[Gilboaʿ]]（吉勒博娅鄂）山上击溃了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的军队。他们追上 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒），杀了他的三个儿子：[[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）、ʾĂvīnādāv（阿˘维¯纳¯达¯弗）和 [[Malki-Shuaʿ|Malkī-Shūaʿ]]（玛勒基¯-舒¯娅鄂；*撒母耳记上* 31:2）。
 
 第四个儿子 [[ʾIsh-Boshet|ʾĪsh-Boshèth]]（以¯什-博榭思）还活着。父亲以后作王的，就是他。
 
@@ -48,3 +48,5 @@
 — · אֲבִינָדָב
 
 叫这个名字的不止一个人；编号 41 是他们共用的。
+
+Nature : personne

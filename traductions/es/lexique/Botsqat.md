@@ -14,7 +14,7 @@
 
 ## La ciudad de la madre del rey
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] llega a rey a los ocho años. El texto da enseguida el nombre de su madre, y de dónde viene: «[[Yedidah|Yədīdāh]], *hija de* [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], *de Botsqath*» (*2 Reyes* 22:1). ==Sin ella, la ciudad no sería más que un nombre en una lista.==
+[[Yoʾshiyyahu|YoʾshiYYāhū]] llega a rey a los ocho años. El texto da enseguida el nombre de su madre, y de dónde viene: «[[Yedidah|Yədīdāh]], *hija de* [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], *de Botsqath*» (*2 Reyes* 22:1). ==Sin ella, la ciudad no sería más que un nombre en una lista.==
 
 Está en las colinas bajas de [[Yehudah|Yəhūdāh]], del lado de los [[Pelishtim|Pəlishtīm]]. La lista de las ciudades la sitúa entre [[Lakhish|Lākhīsh]] y [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39).
 
@@ -22,7 +22,7 @@ No se ha encontrado.
 
 ## Ver también
 
-Su gente: [[Yedidah|Yədīdāh]] y su padre [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]]. El niño rey: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Su gente: [[Yedidah|Yədīdāh]] y su padre [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]]. El niño rey: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su gente: [[Yedidah|Yədīdāh]] y su padre [[ʿAdayah-pere-de-Yedidah|ʿĂdāy�
 ## Source
 
 1218 · בָּצְקַת
+
+Nature : lieu

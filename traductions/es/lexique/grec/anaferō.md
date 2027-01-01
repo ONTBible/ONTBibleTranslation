@@ -20,7 +20,7 @@ El español «ofrecer» no tiene esa altura. Se oye cuando se dice de [[ʾAvraha
 
 ### Llevar una carga
 
-El verbo dice también echarse un peso encima. «*Él mismo llevó nuestros yerros en su cuerpo sobre el madero*» (*1 Pedro* 2:24). Se puede entender que los llevó, o que los subió hasta allí. Detrás de la frase se oye a [[Yeshaʿyahu|Yəshaʿyāhū]], donde el siervo ha «*llevado el yerro de muchos*» (*Isaías* 53:12); la Septuaginta usa ya ahí este verbo, y el hebreo tiene *nāsāʾ*, «levantar, llevar».
+El verbo dice también echarse un peso encima. «*Él mismo llevó nuestros yerros en su cuerpo sobre el madero*» (*1 Pedro* 2:24). Se puede entender que los llevó, o que los subió hasta allí. Detrás de la frase se oye a [[Yeshaʿyahu|YəshaʿYāhū]], donde el siervo ha «*llevado el yerro de muchos*» (*Isaías* 53:12); la Septuaginta usa ya ahí este verbo, y el hebreo tiene *nāsāʾ*, «levantar, llevar».
 
 ## Cómo lo sabemos
 

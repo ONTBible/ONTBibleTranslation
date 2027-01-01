@@ -1,4 +1,4 @@
-# Ḥūř, Vater von Řəfāyāh
+# Ḥūř, Vater von ŘəfāYāh
 
 ## Aussprache
 
@@ -14,11 +14,11 @@
 
 ## Derselbe Name wie in der Wüste
 
-Zur Zeit von Moshèh gab es einen [[Ḥur-de-Yehudah|Ḥūř]], der berühmt geblieben ist: Während einer Schlacht stützt er mit ʾAhăřon die Arme von Moshèh, bis zum Untergang der Sonne (*Exodus* 17:12). Dieser hier lebt viel später. Er ist der Vater von [[Refayah-fils-de-Ḥur|Řəfāyāh]], einem Oberhaupt, das die Mauer von Yəřūshālayim ausbessert (*Nehemia* 3:9). Mehr sagt die Bibel nicht über ihn.
+Zur Zeit von Moshèh gab es einen [[Ḥur-de-Yehudah|Ḥūř]], der berühmt geblieben ist: Während einer Schlacht stützt er mit ʾAhăřon die Arme von Moshèh, bis zum Untergang der Sonne (*Exodus* 17:12). Dieser hier lebt viel später. Er ist der Vater von [[Refayah-fils-de-Ḥur|ŘəfāYāh]], einem Oberhaupt, das die Mauer von Yəřūshālayim ausbessert (*Nehemia* 3:9). Mehr sagt die Bibel nicht über ihn.
 
 ## Siehe auch
 
-Der Sohn: [[Refayah-fils-de-Ḥur|Řəfāyāh]].
+Der Sohn: [[Refayah-fils-de-Ḥur|ŘəfāYāh]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · חוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2354 gehört ihnen allen.
+
+Nature : personne

@@ -10,7 +10,7 @@ Se vela por un enfermo, se vela por una ciudad: es el primer uso de (*kēdeuō* 
 
 «Enterrar» se quedaría corto. Para poner en la tierra, este relato tiene otro verbo, *thaptō*. Los **malʾākhīm** cuidan primero el cuerpo de [[ʾadam|ʾĀdām]]: lo cubren con sábanas de lino fino y derraman sobre él un aceite perfumado. Ahí es donde aparece *kēdeuō*. El cuerpo de [[Hevel|Hèvèl]] recibe otras sábanas y el mismo verbo, porque nadie lo había cuidado desde que [[Qayin]] lo mató (*Apocalipsis de Moisés*, capítulo 40). El entierro viene después, para los dos.
 
-[[Ḥawwah|Ḥawwāh]] muere a su vez, y la sepultan cerca de [[Hevel|Hèvèl]]. [[Mikhaʾel|Mīkhāʾél]] le dice entonces a [[Shet|Shéth]]: «kēdeuson *así a todo hombre que muera, hasta el día del levantamiento de los muertos*» (*Apocalipsis de Moisés*, capítulo 43). El relato llama a eso una ley.
+[[Ḥawwah|Ḥawwāh]] muere a su vez, y la sepultan cerca de [[Hevel|Hèvèl]]. [[Mikhaʾel|MīkhāʾÉl]] le dice entonces a [[Shet|Shéth]]: «kēdeuson *así a todo hombre que muera, hasta el día del levantamiento de los muertos*» (*Apocalipsis de Moisés*, capítulo 43). El relato llama a eso una ley.
 
 ## Cómo lo sabemos
 

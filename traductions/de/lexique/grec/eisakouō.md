@@ -13,7 +13,7 @@ Jemand spricht, und der andere hört ihn nicht bloß: Er leiht ihm sein Ohr, er 
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es an 143 von 183 Stellen für (*shāmaʿ* / שָׁמַע | *eisakouō* / εἰσακούω), das hören bedeutet und auch gehorchen. ==Beide Bedeutungen haben in einem einzigen hebräischen Verb Platz==, und auch das griechische Verb trägt sie.
 
-Zuerst: eine Bitte erhören. Ein **malʾākh** sagt zu [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: „*Deine Bitte* eisēkousthē“, wurde erhört (*Lukas* 1:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von denen, die viele Worte machen und glauben, dass sie so „eisakousthēsontai“, erhört werden (*Matthäus* 6:7).
+Zuerst: eine Bitte erhören. Ein **malʾākh** sagt zu [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: „*Deine Bitte* eisēkousthē“, wurde erhört (*Lukas* 1:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von denen, die viele Worte machen und glauben, dass sie so „eisakousthēsontai“, erhört werden (*Matthäus* 6:7).
 
 Dann: gehorchen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert die Schrift über ein Volk, zu dem man in einer fremden Sprache spricht, „*und selbst so* eisakousontai *sie nicht auf mich*“ (*1. Korinther* 14:21), sie werden nicht auf mich hören. Im Hebräischen von *Jesaja* 28:12 steht dort tatsächlich *shāmaʿ*.
 

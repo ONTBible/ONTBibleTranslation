@@ -30,3 +30,5 @@ Brother: [[Ben-Zoḥet|Bèn-Zōḥéth]].
 ## Source
 
 2105 · זוֹחֵת
+
+Nature : personne

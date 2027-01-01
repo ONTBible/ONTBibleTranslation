@@ -14,7 +14,7 @@
 
 ## Padre de un nuevo habitante
 
-Un sorteo designa a los que dejarán su aldea para vivir en [[Yerushalayim|Yəřūshālayim]]. Los jefes, en cambio, se instalan allí por sí mismos (*Nehemías* 11:1). [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], el hijo de Bāřūkh, es uno de ellos (*Nehemías* 11:5).
+Un sorteo designa a los que dejarán su aldea para vivir en [[Yerushalayim|Yəřūshālayim]]. Los jefes, en cambio, se instalan allí por sí mismos (*Nehemías* 11:1). [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], el hijo de Bāřūkh, es uno de ellos (*Nehemías* 11:5).
 
 El padre de Bāřūkh lleva un nombre raro, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]. El padre de [[Shallun|Shallūn]], que reparó la puerta de la Fuente, se llama de la misma manera (*Nehemías* 3:15). Si es el mismo hombre, Bāřūkh y [[Shallun|Shallūn]] son hermanos. El texto no lo dice.
 
@@ -22,13 +22,13 @@ El padre de Bāřūkh lleva un nombre raro, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-
 
 Su casa: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]], su padre.
 
-Su hijo: [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]].
+Su hijo: [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Barukh|Bāřūkh, hijo de Néřiyyāhū]]
+- [[Barukh|Bāřūkh, hijo de NéřiYYāhū]]
 - [[Barukh-fils-de-Zabbay|Bāřūkh, hijo de Zabbay]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh, kohén que sella el compromiso]]
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · בָּרוּךְ
 
 Varias personas llevan este nombre; el número 1263 es el de todas ellas.
+
+Nature : personne

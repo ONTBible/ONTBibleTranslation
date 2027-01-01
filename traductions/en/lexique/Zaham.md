@@ -13,13 +13,13 @@
 
 ## Third son of Maḥălath
 
-Zāham is named after [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]] and [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], his two brothers by the same mother (*2 Chronicles* 11:19). His father [[Reḥavʿam|Řəḥavʿām]] is **mèlèkh** of [[Yehudah|Yəhūdāh]]. The family is very large: eighteen wives, sixty women of second rank, twenty-eight sons and sixty daughters (*2 Chronicles* 11:21). Of all these children, the book names only seven. Zāham is one of them, and no one else in the Bible bears his name.
+Zāham is named after [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]] and [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], his two brothers by the same mother (*2 Chronicles* 11:19). His father [[Reḥavʿam|Řəḥavʿām]] is **mèlèkh** of [[Yehudah|Yəhūdāh]]. The family is very large: eighteen wives, sixty women of second rank, twenty-eight sons and sixty daughters (*2 Chronicles* 11:21). Of all these children, the book names only seven. Zāham is one of them, and no one else in the Bible bears his name.
 
 ## See also
 
 Parents: [[Reḥavʿam|Řəḥavʿām]], the father, and [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], the mother.
 
-Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Brothers and sisters: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-f
 ## Source
 
 2093 · זָהַם
+
+Nature : personne

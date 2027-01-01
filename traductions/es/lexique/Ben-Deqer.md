@@ -30,3 +30,5 @@ Su casa: [[Deqer|Dèqèř]], su padre.
 ## Source
 
 1128 · בֶּן־דֶּקֶר
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）
+# ShəvanYāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）
 
 ## 读音
 
@@ -12,7 +12,7 @@
 
 ## kohănīm（科哈˘尼¯姆）里的一个 Yōséf（约¯塞夫）
 
-最有名的 Yōséf（约¯塞夫），是 [[Yosef-fils-de-Yaʿaqov|Yaʿăqov（雅亚˘廓弗）的儿子]]，他被兄弟卖掉，后来在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）掌了大权。这一个比他晚一千多年。他在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所供职，是自己家族 [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]]（舍瓦恩雅¯°）家的首领（*尼希米记* 12:14）。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的首领名单，在这个位置写的却是 Shəkhanyāh（舍桦恩雅¯°；*尼希米记* 12:3）。在希伯来文里，只差一个字母，而且那两个字母很像。
+最有名的 Yōséf（约¯塞夫），是 [[Yosef-fils-de-Yaʿaqov|Yaʿăqov（雅亚˘廓弗）的儿子]]，他被兄弟卖掉，后来在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）掌了大权。这一个比他晚一千多年。他在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所供职，是自己家族 [[Shevanyah-kohen-chef-de-famille|ShəvanYāh]]（舍瓦恩雅¯°）家的首领（*尼希米记* 12:14）。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的首领名单，在这个位置写的却是 ShəkhanYāh（舍桦恩雅¯°；*尼希米记* 12:3）。在希伯来文里，只差一个字母，而且那两个字母很像。
 
 ## 同名的人
 
@@ -23,7 +23,7 @@
 - [[Yosef-appele-Barsabbas|Yōséf（约¯塞夫），又叫 Barsabbas（巴洱萨卜巴斯）]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），MattithYāh（玛特提思雅¯°）的儿子]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf（约¯塞夫），Yaʿăqov（雅亚˘廓弗）的儿子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
 - [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
@@ -39,3 +39,5 @@
 — · יוֹסֵף
 
 叫这个名字的不止一个人；编号 3130 是他们共用的。
+
+Nature : personne

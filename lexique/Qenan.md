@@ -18,8 +18,8 @@ La *Genèse* donne deux lignées, celle de [[Qayin]] au chapitre 4 et celle de [
 - [[Qayin]] et Qénān ;
 - [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] et [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ;
 - [[ʿĪřād]] et [[Yèřèd]] ;
-- [[Meḥouyaʾel|Məḥūyāʾél]] et [[Mahălalʾél]] ;
-- [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]] ;
+- [[Meḥouyaʾel|MəḥūyāʾÉl]] et [[MahălalʾÉl]] ;
+- [[Metoushaʾel|MəthūshāʾÉl]] et [[Metoushelaḥ|Məthūshèlaḥ]] ;
 - [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]].
 
 Pourquoi ? Beaucoup de chercheurs pensent qu'une même liste ancienne a circulé sous deux formes, et que la *Genèse* a gardé les deux. C'est possible. Le texte, lui, ne s'explique pas.
@@ -30,7 +30,7 @@ Elles viennent pourtant du même homme (*Genèse* 4:1 et 4:25), et un maître an
 
 ## Ce que l'on sait de lui
 
-> « *Qénān vécut soixante-dix ans, et il engendra [[Mahălalʾél]].* » (*Genèse* 5:12)
+> « *Qénān vécut soixante-dix ans, et il engendra [[MahălalʾÉl]].* » (*Genèse* 5:12)
 
 Il meurt à neuf cent dix ans. Aucune parole, aucun geste. Il est un maillon, et sans lui la chaîne se rompt.
 
@@ -44,7 +44,7 @@ Il meurt à neuf cent dix ans. Aucune parole, aucun geste. Il est un maillon, et
 
 ## Voir aussi
 
-Sa ligne : [[ʾĔnōsh]] son père, [[Mahălalʾél]] son fils.
+Sa ligne : [[ʾĔnōsh]] son père, [[MahălalʾÉl]] son fils.
 
 Le nom voisin : [[Qayin]].
 
@@ -68,3 +68,5 @@ Une autre personne le porte.
 G2536 · Καϊνάμ
 
 Plusieurs personnes portent ce nom ; le numéro 7018 est le leur à toutes.
+
+Nature : personne

@@ -39,3 +39,5 @@
 ## Source
 
 468 · אֱלִיצוּר
+
+Nature : personne

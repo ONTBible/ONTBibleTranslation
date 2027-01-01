@@ -1,4 +1,4 @@
-# Mattithyāh aus der Familie von Nəvō
+# MattithYāh aus der Familie von Nəvō
 
 ## Aussprache
 
@@ -10,21 +10,21 @@
 
 ## Der **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) bedeutet „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) bedeutet „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein anderer steht bei ʿÈzřāʾ
 
-An dem Tag, an dem [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] dem Volk die Tōřāh vorliest, auf einem Podest aus Holz stehend, ist ein [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] zu seiner Rechten (*Nehemia* 8:4). Man weiß nicht, ob es derselbe Mann ist. Der aus diesem Eintrag kommt aus [[Nevo|Nəvō]]. Er ist der zweite der sieben Männer dieses Ortes, die fremde Frauen geheiratet haben, nach [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Esra* 10:43).
+An dem Tag, an dem [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] dem Volk die Tōřāh vorliest, auf einem Podest aus Holz stehend, ist ein [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh]] zu seiner Rechten (*Nehemia* 8:4). Man weiß nicht, ob es derselbe Mann ist. Der aus diesem Eintrag kommt aus [[Nevo|Nəvō]]. Er ist der zweite der sieben Männer dieses Ortes, die fremde Frauen geheiratet haben, nach [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl]] (*Esra* 10:43).
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, durch das Los gewählt]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, steht rechts von ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, Sohn von Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, Sohn von Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, Sohn von ʿĀmōs]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, durch das Los gewählt]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, steht rechts von ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, Sohn von Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, Sohn von Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, Sohn von ʿĀmōs]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Fünf weitere Personen tragen ihn.
 — · מַתִּתְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4993 gehört ihnen allen.
+
+Nature : personne

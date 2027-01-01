@@ -34,3 +34,5 @@ He is taken to [[Yerushalayim|Yəřūshālayim]], and he dies there.
 ## Source
 
 137 · אֲדֹנִי־בֶזֶק
+
+Nature : personne

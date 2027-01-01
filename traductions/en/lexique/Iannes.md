@@ -26,3 +26,5 @@ The staff of [[ʾAharon|ʾAhăřon]], brother of [[Mosheh|Moshèh]], becomes a s
 G2389 · Ἰάννης
 
 This name comes to us only from the Greek of the New Testament: Ἰαννῆς.
+
+Nature : personne

@@ -33,3 +33,5 @@ Im 4. Jahrhundert schreibt Eusebius, dass man die Stelle zeigt und dass Brüder 
 ## Source
 
 G963 · Βηθανία
+
+Nature : lieu

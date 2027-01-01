@@ -35,3 +35,5 @@ Sa grande ville : [[Kurene|Kurēnē]]. Un homme de cette ville : [[Shimʿon-de-K
 ## Source
 
 G3033 · Λιβύη
+
+Nature : lieu

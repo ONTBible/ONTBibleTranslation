@@ -35,3 +35,5 @@ The title of *Psalm* 52 recalls this betrayal. The song is addressed to a powerf
 — · דֹּאֵג
 
 The number 1673 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

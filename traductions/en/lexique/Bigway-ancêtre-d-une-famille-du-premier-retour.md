@@ -22,7 +22,7 @@ Some sons of Bigway are still in [[Bavel|Bāvèl]] when [[ʿEzraʾ-fils-de-Seray
 
 Two other people bear it.
 
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, leader of the people under Nəḥèmyāh]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway, leader of the people under NəḥèmYāh]]
 - [[Bigway-revenu-avec-Zerubbavel|Bigway, returned with Zəřubbāvèl]]
 
 ## How we know this
@@ -36,3 +36,5 @@ Two other people bear it.
 — · בִּגְוַי
 
 Several people bear this name; the number 902 belongs to all of them.
+
+Nature : personne

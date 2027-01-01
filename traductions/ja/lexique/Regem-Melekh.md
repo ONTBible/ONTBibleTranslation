@@ -28,3 +28,5 @@
 ## Source
 
 7278 · רֶגֶם מֶלֶךְ
+
+Nature : personne

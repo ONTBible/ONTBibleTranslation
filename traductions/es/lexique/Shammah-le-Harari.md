@@ -26,7 +26,7 @@ Su hijo: [[Yonatan-le-Harari|Yōnāthān]].
 
 Otras dos personas lo llevan.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, hijo de Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, hijo de ŘəʿūʾÉl]]
 - [[Shammah-le-Ḥarodi|Shammāh, el Ḥăřodī]]
 
 ## Cómo lo sabemos
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · שַׁמָּה
 
 Varias personas llevan este nombre; el número 8048 es el de todas ellas.
+
+Nature : personne

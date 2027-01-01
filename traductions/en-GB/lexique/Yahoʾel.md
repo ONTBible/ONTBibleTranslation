@@ -1,4 +1,4 @@
-# Yahōʾél
+# YahōʾÉl
 
 ## Pronunciation
 
@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Yahōʾél* / יַהוֹאֵל). Two divine names set one against the other: ==Yaho==, a short form of **YHWH**, and ==**ʾÉl**==.
+(*YahōʾÉl* / יַהוֹאֵל). Two divine names set one against the other: ==Yaho==, a short form of **YHWH**, and ==**ʾÉl**==.
 
 The book that tells of him now exists only in Slavonic, the old church language of the Slavs. In it we read *Iaoil*, and it is scholars who put the name back into Hebrew.
 
@@ -17,7 +17,7 @@ The book that tells of him now exists only in Slavonic, the old church language 
 
 [[ʾAvřāhām]] has just heard a voice, and there is no one there. His strength leaves him. “*I became like a stone, and I fell to the ground.*”
 
-Then the voice speaks to someone else: go, Yahōʾél, and strengthen this man. The one who comes looks like a man. ==He takes him by the right hand and sets him back on his feet.==
+Then the voice speaks to someone else: go, YahōʾÉl, and strengthen this man. The one who comes looks like a man. ==He takes him by the right hand and sets him back on his feet.==
 
 His first words are to reassure him: “*Get up,* [[ʾAvřāhām]]*, friend of God who loves you.*” Then he walks with him forty days and forty nights. [[ʾAvřāhām]] does not eat and does not drink: seeing him takes the place of bread, and hearing him takes the place of water.
 
@@ -27,17 +27,17 @@ He himself says where he gets what he is able to do. He is “*a power*” in th
 
 *Shəmōth* had already said something close to this. There **YHWH** announces to the people a **malʾākh** who will walk ahead of them, and he warns: “*my **shém** is in him*” (*Exodus* 23:21).
 
-But here is the most surprising thing. A little further on, [[ʾAvřāhām]] sings, and in his song he calls ==God himself==: **ʾÉl**, **ʾÉl**, **ʾÉl**, **ʾÉl**, Yahōʾél. ==The same name serves for the one sent and for the one who sends him.== The book does not explain it, and the ONT does not decide in its place.
+But here is the most surprising thing. A little further on, [[ʾAvřāhām]] sings, and in his song he calls ==God himself==: **ʾÉl**, **ʾÉl**, **ʾÉl**, **ʾÉl**, YahōʾÉl. ==The same name serves for the one sent and for the one who sends him.== The book does not explain it, and the ONT does not decide in its place.
 
 ## His face and his charge
 
 His body is the colour of sapphire and his face is like a yellow stone that shines. His hair is white as snow. He wears a turban in the colours of the rainbow and holds a golden staff.
 
-His charge is to ==keep at peace what would otherwise clash==. He calms the living beings who carry the throne, he teaches them the song of the night, he holds back the great monsters of the waters. And he announces that [[Mīkhāʾél]] is with him to bless [[ʾAvřāhām]].
+His charge is to ==keep at peace what would otherwise clash==. He calms the living beings who carry the throne, he teaches them the song of the night, he holds back the great monsters of the waters. And he announces that [[MīkhāʾÉl]] is with him to bless [[ʾAvřāhām]].
 
 ## See also
 
-The other envoys who are named: [[Mīkhāʾél]], [[Řāfāʾél]], [[Gavřīʾél]].
+The other envoys who are named: [[MīkhāʾÉl]], [[ŘāfāʾÉl]], [[GavřīʾÉl]].
 
 What he is: a **malʾākh**, an envoy. And the **shém**, for what bearing a name means.
 
@@ -52,3 +52,5 @@ What he is: a **malʾākh**, an envoy. And the **shém**, for what bearing a nam
 — · *(no Hebrew text has it)*
 
 The name comes to us only from Church Slavonic, through a lost Greek text. No Hebrew form is attested, and no number can be assigned to it. יַהוֹאֵל is a restoration by scholars, from the Slavonic *Iaoil*.
+
+Nature : messager

@@ -26,7 +26,7 @@ Ein Aussätziger kommt zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], „parakalōn *ihn
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entsprechen 30 von 43 verglichenen Stellen (*nāḥam* / נָחַם | *parakaleō* / παρακαλέω). Dieses hebräische Verb meint das Trösten; es meint auch das Bedauern dessen, der von seiner Entscheidung wieder abrückt.
 
-*Matthäus* lässt das mitklingen, wenn er [[Yirmeyahu|Yiřməyāhū]] zitiert: [[Raḥel|Řāḥél]] weint um ihre Kinder „*und wollte sich nicht* paraklēthēnai, *weil sie nicht mehr da sind*“ (*Matthäus* 2:18). Im Hebräischen steht dort *nāḥam* (*Jeremia* 31:15).
+*Matthäus* lässt das mitklingen, wenn er [[Yirmeyahu|YiřməYāhū]] zitiert: [[Raḥel|Řāḥél]] weint um ihre Kinder „*und wollte sich nicht* paraklēthēnai, *weil sie nicht mehr da sind*“ (*Matthäus* 2:18). Im Hebräischen steht dort *nāḥam* (*Jeremia* 31:15).
 
 Wer getröstet wird, kann dann seinerseits trösten. **ʾĔlohīm** ist „*der, der uns* parakalōn *in all unserer Bedrängnis, damit wir die* parakalein *können, die in jeder Bedrängnis sind*“ (*2. Korinther* 1:4).
 

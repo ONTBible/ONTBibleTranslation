@@ -24,3 +24,5 @@ Naḥămānī（ナʿハ˘マーニー）は、[[Zerubbavel|Zəřubbāvèl]]（�
 ## Source
 
 5167 · נַחֲמָנִי
+
+Nature : personne

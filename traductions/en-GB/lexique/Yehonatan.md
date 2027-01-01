@@ -27,7 +27,7 @@ When [[Dāwid]] comes back from the valley, “*the **nèfèsh** of Yəhōnāth�
 
 When [[Shaʾul-fils-de-Qish|Shāʾūl]] wants [[Dawid|Dāwid]] dead, Yəhōnāthān asks him for one thing only: “*do not cut off your **ḥèsèd** from my house, **ʿad-ʿōlām***” (*1 Samuel* 20:15). The signal agreed between them is given with the bow: arrows shot beyond the boy who picks them up, and [[Dawid|Dāwid]] knows that he must flee (*1 Samuel* 20:35-42).
 
-One last time, he joins him in the desert. “*He strengthened his hand in **ʾĔlohīm***”, and he says to him: “*You will reign over [[Yisřāʾél]], and I will be your second*” (*1 Samuel* 23:16-17). He will not be. He dies with his father and two of his brothers, on [[Gilboaʿ]] (*1 Samuel* 31:2).
+One last time, he joins him in the desert. “*He strengthened his hand in **ʾĔlohīm***”, and he says to him: “*You will reign over [[YisřāʾÉl]], and I will be your second*” (*1 Samuel* 23:16-17). He will not be. He dies with his father and two of his brothers, on [[Gilboaʿ]] (*1 Samuel* 31:2).
 
 [[Dawid|Dāwid]]'s lament is called ==the Bow==: it is to be taught to the sons of [[Yehudah|Yəhūdāh]] (*2 Samuel* 1:18). “*The bow of Yəhōnāthān did not turn back*”; “[[Shaʾul-fils-de-Qish|Shāʾūl]] *and Yəhōnāthān, loved and lovable in their life, were not separated in their death*”; “*Your love was wonderful to me*” (*2 Samuel* 1:22-26).
 
@@ -42,10 +42,10 @@ His father: [[Shaʾul-fils-de-Qish|Shāʾūl]]. His sister: [[Mīkhal]]. His fri
 Six other people bear it.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, son of ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, the scribe]]
 
 ## How we know this
@@ -58,3 +58,5 @@ Six other people bear it.
 — · יְהוֹנָתָן
 
 Several people bear this name; the number 3083 belongs to all of them.
+
+Nature : personne

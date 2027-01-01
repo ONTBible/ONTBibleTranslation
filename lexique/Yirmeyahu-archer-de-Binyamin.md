@@ -1,4 +1,4 @@
-# Yiřməyāhū, archer de Binyāmin
+# YiřməYāhū, archer de Binyāmin
 
 ## Prononciation
 
@@ -11,22 +11,22 @@
 
 ## Le **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) veut peut-être dire « Yāhū délie ». *Yāhū* est une forme courte de **YHWH**. Le verset l'écrit en plus court : Yiřməyāh.
+(*YiřməYāhū* / יִרְמְיָהוּ) veut peut-être dire « Yāhū délie ». *Yāhū* est une forme courte de **YHWH**. Le verset l'écrit en plus court : YiřməYāh.
 
-## Trois Yiřməyāh pour Dāwid
+## Trois YiřməYāh pour Dāwid
 
 Trois hommes de ce nom rejoignent [[Dawid|Dāwid]] pendant sa fuite. Les deux autres sont des chefs de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], le cinquième et le dixième de leur liste. Celui-ci est de [[Binyamin|Binyāmin]] (*1 Chroniques* 12:5 (12:4)).
 
-Il arrive à [[Tsiqlag|Tsīqəlag]] avec [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] et d'autres archers. Aucun des trois n'est le [[Yirmeyahu|Yiřməyāhū]] du livre de *Jérémie*, qui vivra bien plus tard.
+Il arrive à [[Tsiqlag|Tsīqəlag]] avec [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl]] et d'autres archers. Aucun des trois n'est le [[Yirmeyahu|YiřməYāhū]] du livre de *Jérémie*, qui vivra bien plus tard.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū de Livnāh]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, dixième des chefs de Gād]]
-- [[Yirmeyahu|Yiřməyāhū, fils de Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, fils de Ḥăvatstsinyāh]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū de Livnāh]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, dixième des chefs de Gād]]
+- [[Yirmeyahu|YiřməYāhū, fils de ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, fils de Ḥăvatstsinyāh]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Quatre autres personnes le portent.
 — · יִרְמְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3414 est le leur à toutes.
+
+Nature : personne

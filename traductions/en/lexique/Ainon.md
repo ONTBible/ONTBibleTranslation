@@ -36,3 +36,5 @@ The neighboring place: [[Saleim]]. The one who immerses: [[Yoḥanan-fils-de-Zek
 ## Source
 
 G137 · Αἰνών
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Nicht der aus dem Buch
 
-Das Buch *Esra* trägt den Namen eines berühmten Schreibers, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ, Sohn von Səřāyāh]]. Der ist es nicht. Unser ʿÈzřāʾ ist lange vorher aus [[Bavel|Bāvèl]] heimgekehrt, in der ersten Gruppe, mit [[Zerubbavel|Zəřubbāvèl]] und [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Die Liste nennt zweiundzwanzig Oberhäupter der **kohănīm**, der Männer, die im Heiligtum dienen. ʿÈzřāʾ ist der dritte, nach [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] und [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Nehemia* 12:1).
+Das Buch *Esra* trägt den Namen eines berühmten Schreibers, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ, Sohn von SəřāYāh]]. Der ist es nicht. Unser ʿÈzřāʾ ist lange vorher aus [[Bavel|Bāvèl]] heimgekehrt, in der ersten Gruppe, mit [[Zerubbavel|Zəřubbāvèl]] und [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Die Liste nennt zweiundzwanzig Oberhäupter der **kohănīm**, der Männer, die im Heiligtum dienen. ʿÈzřāʾ ist der dritte, nach [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] und [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]] (*Nehemia* 12:1).
 
 ## Sein Name bleibt bei seiner Familie
 
@@ -22,13 +22,13 @@ In der nächsten Generation spricht ein anderer Mann für sie: „*für ʿÈzř�
 
 ## Auf der Mauer
 
-Viel später feiert man die ausgebesserte Mauer. Ein Zug geht oben auf der Mauer entlang. Man sieht darin einen ʿÈzřāʾ gehen, zwischen [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] und einem Məshullām (*Nehemia* 12:33). Seit der ersten Rückkehr ist fast ein Jahrhundert vergangen. Es handelt sich wohl um jemanden aus derselben Familie oder um einen anderen Mann. Auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], der Schreiber, ist dabei, aber er wird getrennt genannt, drei Verse weiter.
+Viel später feiert man die ausgebesserte Mauer. Ein Zug geht oben auf der Mauer entlang. Man sieht darin einen ʿÈzřāʾ gehen, zwischen [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh]] und einem Məshullām (*Nehemia* 12:33). Seit der ersten Rückkehr ist fast ein Jahrhundert vergangen. Es handelt sich wohl um jemanden aus derselben Familie oder um einen anderen Mann. Auch [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], der Schreiber, ist dabei, aber er wird getrennt genannt, drei Verse weiter.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ, Sohn von Səřāyāh]]
+- [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ, Sohn von SəřāYāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · עֶזְרָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5830 gehört ihnen allen.
+
+Nature : personne

@@ -22,7 +22,7 @@ Das Land ist verwüstet, und die Leute fliehen nach [[Tsoʿar|Tsoʿař]]. „*Au
 
 ## Der König, der sie zurückerobert
 
-[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], König von [[Moʾav|Mōʾāv]], ließ zur Zeit der Könige von [[Yisraʾel|Yisřāʾél]] seine Siege in einen Stein meißeln. Am Ende des Textes befiehlt ihm sein Gott [[Kemosh|Kəmōsh]], hinabzusteigen und gegen eine Stadt zu kämpfen, deren Name fast gleich lautet. Es ist wohl diese hier.
+[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], König von [[Moʾav|Mōʾāv]], ließ zur Zeit der Könige von [[Yisraʾel|YisřāʾÉl]] seine Siege in einen Stein meißeln. Am Ende des Textes befiehlt ihm sein Gott [[Kemosh|Kəmōsh]], hinabzusteigen und gegen eine Stadt zu kämpfen, deren Name fast gleich lautet. Es ist wohl diese hier.
 
 Man weiß nicht, wo sie lag. Man sucht sie im Süden von [[Moʾav|Mōʾāv]], in der Gegend von Kerak.
 
@@ -40,3 +40,5 @@ Ein Mann, den manche von hier kommen lassen: [[Sanvallat]], „der [[Ḥoroni|�
 ## Source
 
 2773 · חוֹרֹנַיִם
+
+Nature : lieu

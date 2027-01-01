@@ -34,3 +34,5 @@ The other city named after a winepress: [[Gat|Gath]]. The tribe that gives it: [
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

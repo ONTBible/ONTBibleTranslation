@@ -41,3 +41,5 @@ Those who pass through: the [[Pelishtim|Pəlishtīm]]. The tribe: [[Binyamin|Bin
 ## Source
 
 6650 · צְבֹעִים
+
+Nature : lieu

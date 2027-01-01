@@ -26,7 +26,7 @@ El *mèlèkh* no está ahí para sí mismo. Cuando el pueblo pide uno, dice para
 
 Los vecinos esperaban lo mismo. Un texto de Ciro cuenta que el dios de Babilonia buscó por todos los países «*un rey recto*». El acadio emplea ahí *malku*, la misma palabra.
 
-Hay un nombre que lleva este cargo dentro. El rey de [[Shālém]] se llama [[Malkī-Tsèdèq]]: «mi rey es **tsèdèq**». Es *mèlèkh* ==y== **kohén**, las dos cosas en la misma persona. Más tarde, cuando el rey [[ʿUzziyyahu|ʿUzziyyāhū]] entra en el Templo a quemar el incienso, los **kohănīm** lo hacen salir: no le toca a él (2 Crónicas 26:18). Un salmo le dirá al rey, sin embargo: «*tú eres* **kohén**, *a la manera de* [[Malki-tsedeq|Malkī-Tsèdèq]]» (Salmos 110:4).
+Hay un nombre que lleva este cargo dentro. El rey de [[Shālém]] se llama [[Malkī-Tsèdèq]]: «mi rey es **tsèdèq**». Es *mèlèkh* ==y== **kohén**, las dos cosas en la misma persona. Más tarde, cuando el rey [[ʿUzziyyahu|ʿUzziYYāhū]] entra en el Templo a quemar el incienso, los **kohănīm** lo hacen salir: no le toca a él (2 Crónicas 26:18). Un salmo le dirá al rey, sin embargo: «*tú eres* **kohén**, *a la manera de* [[Malki-tsedeq|Malkī-Tsèdèq]]» (Salmos 110:4).
 
 ## Un reino se dice como una lista de ciudades
 
@@ -40,7 +40,7 @@ La promesa no describe lo que hay. ==Instituye lo que habrá.==
 
 ## El día en que el pueblo quiere uno
 
-Los ancianos vienen a ver a [[Shemuʾel|Shəmūʾél]]: «*Establécenos un rey que nos juzgue, como todos los* **gōyim**» (1 Samuel 8:5). Él les avisa de lo que les va a costar: sus hijos para los carros de guerra, sus hijas para las cocinas, el diezmo de su grano.
+Los ancianos vienen a ver a [[Shemuʾel|ShəmūʾÉl]]: «*Establécenos un rey que nos juzgue, como todos los* **gōyim**» (1 Samuel 8:5). Él les avisa de lo que les va a costar: sus hijos para los carros de guerra, sus hijas para las cocinas, el diezmo de su grano.
 
 El Deuteronomio ya había puesto el límite. El *mèlèkh* será ==un hermano entre sus hermanos==, sin demasiados caballos, ni mujeres, ni dinero, y leerá la *Tōřāh* todos los días de su vida (Deuteronomio 17:14-20).
 
@@ -57,7 +57,7 @@ El Deuteronomio ya había puesto el límite. El *mèlèkh* será ==un hermano en
 
 ## Formes
 
-melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

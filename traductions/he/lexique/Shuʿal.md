@@ -35,3 +35,5 @@
 ## Source
 
 7777 · שׁוּעָל
+
+Nature : personne · lieu

@@ -13,7 +13,7 @@
 
 ## El segundo de los doce
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]] tiene doce hijos. Qédāř nace el segundo, después de [[Nevayot|Nəvāyōth]] (*Génesis* 25:13). Cada uno de los doce llega a ser jefe de un pueblo, con sus aldeas y sus campamentos (*Génesis* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]] tiene doce hijos. Qédāř nace el segundo, después de [[Nevayot|Nəvāyōth]] (*Génesis* 25:13). Cada uno de los doce llega a ser jefe de un pueblo, con sus aldeas y sus campamentos (*Génesis* 25:16).
 
 Del hombre mismo no se sabe nada más. En todas las demás partes, Qédāř es el nombre de sus descendientes, unos nómadas del desierto de Arabia. A ninguno de sus hermanos se lo cita tantas veces.
 
@@ -27,19 +27,19 @@ En un salmo, un hombre se queja de vivir como extranjero, «*cerca de las tienda
 
 Qédāř cría ganado menor. Sus jefes comercian con [[Tsor|Tsoř]], el gran puerto: le venden corderos, carneros y machos cabríos (*Ezequiel* 27:21).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] imagina esos rebaños en camino hacia [[Yerushalayim|Yəřūshālayim]]: «*Todo el ganado menor de Qédāř se reunirá junto a ti*» (*Isaías* 60:7). En otro lugar, invita a las aldeas de Qédāř a alzar la voz, con el desierto entero (*Isaías* 42:11).
+[[Yeshaʿyahu|YəshaʿYāhū]] imagina esos rebaños en camino hacia [[Yerushalayim|Yəřūshālayim]]: «*Todo el ganado menor de Qédāř se reunirá junto a ti*» (*Isaías* 60:7). En otro lugar, invita a las aldeas de Qédāř a alzar la voz, con el desierto entero (*Isaías* 42:11).
 
 ## El final anunciado
 
-Qédāř tiene también arqueros, **gibbōřīm**, combatientes temidos. [[Yeshaʿyahu|Yəshaʿyāhū]] anuncia, sin embargo, que en un año, contado día por día, «*toda la **kāvōd** de Qédāř se acabará*»: todo lo que hace su peso y su fuerza. De los arqueros quedarán pocos (*Isaías* 21:16-17).
+Qédāř tiene también arqueros, **gibbōřīm**, combatientes temidos. [[Yeshaʿyahu|YəshaʿYāhū]] anuncia, sin embargo, que en un año, contado día por día, «*toda la **kāvōd** de Qédāř se acabará*»: todo lo que hace su peso y su fuerza. De los arqueros quedarán pocos (*Isaías* 21:16-17).
 
-[[Yirmeyahu|Yiřməyāhū]] habla del golpe que les da [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]]. Se da la orden de tomar sus tiendas, sus rebaños y sus camellos (*Jeremías* 49:28-29). ==Es un pueblo que vive tranquilo, dice el texto, sin puertas ni cerrojos== (*Jeremías* 49:31).
+[[Yirmeyahu|YiřməYāhū]] habla del golpe que les da [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]]. Se da la orden de tomar sus tiendas, sus rebaños y sus camellos (*Jeremías* 49:28-29). ==Es un pueblo que vive tranquilo, dice el texto, sin puertas ni cerrojos== (*Jeremías* 49:31).
 
 ## Ver también
 
-Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+Su casa: [[Yishmaʿeʾl|YishmāʿÉʾl]], su padre.
 
-Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [
 ## Source
 
 6938 · קֵדָר
+
+Nature : personne · peuple

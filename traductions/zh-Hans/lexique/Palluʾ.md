@@ -18,7 +18,7 @@
 
 ## 裂开的地
 
-“*Pallūʾ（帕勒鲁¯′）的儿子是 [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*（艾˘利¯阿¯弗）”（*民数记* 26:8）。[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]（艾˘利¯阿¯弗）有三个儿子：[[Nemuʾel|Nəmūʾél]]（讷穆¯埃勒）、[[Datan|Dāthān]]（达¯撒¯恩）和 [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]（阿˘维¯喇¯姆）。在荒漠里，后两个和 [[Qoraḥ|Qořaḥ]]（廓喇合）一伙人一起，起来反对 [[Mosheh|Moshèh]]（摩榭°）和 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）。
+“*Pallūʾ（帕勒鲁¯′）的儿子是 [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*（艾˘利¯阿¯弗）”（*民数记* 26:8）。[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]（艾˘利¯阿¯弗）有三个儿子：[[Nemuʾel|NəmūʾÉl]]（讷穆¯埃勒）、[[Datan|Dāthān]]（达¯撒¯恩）和 [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]（阿˘维¯喇¯姆）。在荒漠里，后两个和 [[Qoraḥ|Qořaḥ]]（廓喇合）一伙人一起，起来反对 [[Mosheh|Moshèh]]（摩榭°）和 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）。
 
 ==“*地张开口，把他们吞了下去*”==（*民数记* 26:10）。这件事，书里前面第 16 章已经讲过。那里只说这些人是 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）支派 [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]（艾˘利¯阿¯弗）的儿子。有了这份宗族名单，才能一直追溯到 Pallūʾ（帕勒鲁¯′）。
 
@@ -39,3 +39,5 @@
 ## Source
 
 6396 · פַּלּוּא
+
+Nature : personne

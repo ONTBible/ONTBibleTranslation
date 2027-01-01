@@ -29,3 +29,5 @@
 ## Source
 
 6326 · פּוּעָה
+
+Nature : personne

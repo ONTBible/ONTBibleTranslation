@@ -1,4 +1,4 @@
-# ʿĂdīʾél, father of ʿAzmāwèth
+# ʿĂdīʾÉl, father of ʿAzmāwèth
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל) means “**ʾÉl** is an ornament”, a beautiful jewel that one wears. **ʾÉl** is the name of God in the singular.
+(*ʿĂdīʾÉl* / עֲדִיאֵל) means “**ʾÉl** is an ornament”, a beautiful jewel that one wears. **ʾÉl** is the name of God in the singular.
 
 ## The father of the treasurer
 
-His son [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] keeps the treasures of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:25). ʿĂdīʾél is named only to say whose son this treasurer is. We do not know what tribe he was from. The list where he appears is that of the men who take care of the property of [[Dawid|Dāwid]]: the gold, the fields, the vineyards, the olive trees, the animals.
+His son [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] keeps the treasures of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:25). ʿĂdīʾÉl is named only to say whose son this treasurer is. We do not know what tribe he was from. The list where he appears is that of the men who take care of the property of [[Dawid|Dāwid]]: the gold, the fields, the vineyards, the olive trees, the animals.
 
 ## See also
 
@@ -23,8 +23,8 @@ Son: [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]].
 
 Two other people bear it.
 
-- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾél of the tribe of Shimʿōn]]
-- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél, son of Yaḥzéřāh]]
+- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾÉl of the tribe of Shimʿōn]]
+- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl, son of Yaḥzéřāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · עֲדִיאֵל
 
 Several people bear this name; the number 5717 belongs to all of them.
+
+Nature : personne

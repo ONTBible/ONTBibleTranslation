@@ -11,7 +11,7 @@
 
 ## A thing that turns
 
-[[ʾAdoniyyah|ʾĂdoniyyāhū]] has just lost. His younger brother [[Shelomoh|Shəlomoh]] is on the throne, and he goes to the winner's mother to ask a favour. He begins like this:
+[[ʾAdoniyyah|ʾĂdoniYYāhū]] has just lost. His younger brother [[Shelomoh|Shəlomoh]] is on the throne, and he goes to the winner's mother to ask a favour. He begins like this:
 
 > “*You know that the* **məlūkhāh** *was mine* […] *and the* **məlūkhāh** *turned, and it became my brother's.*” (1 Kings 2:15)
 
@@ -39,7 +39,7 @@ Follow it from verse to verse, through the story of the kings.
 - It is “*taken from the hand*” of [[Shelomoh|Shəlomoh]]'s son, and given to [[Yarovʿam|Yāřovʿām]] (1 Kings 11:35).
 - [[Reḥavʿam|Řəḥavʿām]] raises an army to “*bring it back*”, and has to give up (1 Kings 12:21).
 
-Take, give, turn, bring back. Once, though, someone “does” it, meaning that she uses it. [[ʾIzevel|ʾĪzèvèl]] is mocking her husband: “*is it you, now, who do the* **məlūkhāh** *over [[Yisraʾel|Yisřāʾél]]?*” (1 Kings 21:7). And she is the one who will act in his place.
+Take, give, turn, bring back. Once, though, someone “does” it, meaning that she uses it. [[ʾIzevel|ʾĪzèvèl]] is mocking her husband: “*is it you, now, who do the* **məlūkhāh** *over [[Yisraʾel|YisřāʾÉl]]?*” (1 Kings 21:7). And she is the one who will act in his place.
 
 ## The seed of the məlūkhāh
 
@@ -51,9 +51,9 @@ The king of Babylon takes one of them, and cuts a **bəřīth**, a covenant, wit
 
 ## Where it stops
 
-The little book of [[ʿOvadyah|ʿOvadyāh]] ends on three Hebrew words: “*and the* **məlūkhāh** *shall belong to* **YHWH**” (Obadiah 21). A psalm that began in distress says it in the present: “*for the* **məlūkhāh** *belongs to* **YHWH**” (Psalm 22:29 (22:28)).
+The little book of [[ʿOvadyah|ʿOvadYāh]] ends on three Hebrew words: “*and the* **məlūkhāh** *shall belong to* **YHWH**” (Obadiah 21). A psalm that began in distress says it in the present: “*for the* **məlūkhāh** *belongs to* **YHWH**” (Psalm 22:29 (22:28)).
 
-Listen to [[ʾAdoniyyah|ʾĂdoniyyāhū]] again: “*it was mine*”, “*it became my brother's*”. Hebrew uses the same turn of phrase each time, a small *l-* and then the owner. The **məlūkhāh** has turned a great deal. Here, it has found where to settle.
+Listen to [[ʾAdoniyyah|ʾĂdoniYYāhū]] again: “*it was mine*”, “*it became my brother's*”. Hebrew uses the same turn of phrase each time, a small *l-* and then the owner. The **məlūkhāh** has turned a great deal. Here, it has found where to settle.
 
 ## See also
 

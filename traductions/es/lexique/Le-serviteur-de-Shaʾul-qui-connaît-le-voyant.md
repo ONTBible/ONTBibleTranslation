@@ -16,15 +16,15 @@ Es el siervo quien tiene una idea: «*Hay un hombre de **ʾĔlohīm** en esta ci
 
 El siervo tiene todavía una respuesta: «*Hay en mi mano un cuarto de shèqèl de plata. Se lo daré al hombre de **ʾĔlohīm**, y él nos dirá nuestro camino*» (*1 Samuel* 9:8). El shèqèl es un peso. Un cuarto son unos tres gramos. Propone darlo él mismo, por las asnas de su señor.
 
-«*Tu palabra es **tōv**, ven, vamos*», dice [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 9:10). Tōv: conviene, es justo lo que hace falta. ==Sin este siervo, [[Shaʾul-fils-de-Qish|Shāʾūl]] se volvía a casa.== Ahora bien, el hombre de la ciudad es [[Shemuʾel|Shəmūʾél]], y **YHWH** le anunció la víspera que le enviaría a aquel a quien debe ungir como jefe de [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 9:15-16).
+«*Tu palabra es **tōv**, ven, vamos*», dice [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 9:10). Tōv: conviene, es justo lo que hace falta. ==Sin este siervo, [[Shaʾul-fils-de-Qish|Shāʾūl]] se volvía a casa.== Ahora bien, el hombre de la ciudad es [[Shemuʾel|ShəmūʾÉl]], y **YHWH** le anunció la víspera que le enviaría a aquel a quien debe ungir como jefe de [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 9:15-16).
 
 ## En el lugar de honor
 
-[[Shemuʾel|Shəmūʾél]] les hace saber que las asnas han aparecido. Luego los hace entrar a los dos en la sala de la comida. Hay allí una treintena de invitados. Da a [[Shaʾul-fils-de-Qish|Shāʾūl]] y a su siervo el lugar de cabecera (*1 Samuel* 9:22). Ese día, el siervo está sentado por encima de la gente de la ciudad.
+[[Shemuʾel|ShəmūʾÉl]] les hace saber que las asnas han aparecido. Luego los hace entrar a los dos en la sala de la comida. Hay allí una treintena de invitados. Da a [[Shaʾul-fils-de-Qish|Shāʾūl]] y a su siervo el lugar de cabecera (*1 Samuel* 9:22). Ese día, el siervo está sentado por encima de la gente de la ciudad.
 
 ## Enviado por delante
 
-Al día siguiente, al alba, bajan hacia la salida de la ciudad. [[Shemuʾel|Shəmūʾél]] pide a [[Shaʾul-fils-de-Qish|Shāʾūl]]: «*Di al siervo que pase delante de nosotros*» (*1 Samuel* 9:27). Él pasa delante. Detrás de él, [[Shemuʾel|Shəmūʾél]] derrama el aceite sobre la cabeza de [[Shaʾul-fils-de-Qish|Shāʾūl]]. El siervo no ve, pues, lo que él ha hecho posible.
+Al día siguiente, al alba, bajan hacia la salida de la ciudad. [[Shemuʾel|ShəmūʾÉl]] pide a [[Shaʾul-fils-de-Qish|Shāʾūl]]: «*Di al siervo que pase delante de nosotros*» (*1 Samuel* 9:27). Él pasa delante. Detrás de él, [[Shemuʾel|ShəmūʾÉl]] derrama el aceite sobre la cabeza de [[Shaʾul-fils-de-Qish|Shāʾūl]]. El siervo no ve, pues, lo que él ha hecho posible.
 
 A la vuelta, un tío les pregunta a los dos. Es [[Shaʾul-fils-de-Qish|Shāʾūl]] quien responde. Habla de las asnas, y calla lo de la realeza (*1 Samuel* 10:14-16). El texto no dice si el siervo supo algún día el resto. No vuelve a aparecer.
 
@@ -35,3 +35,5 @@ A la vuelta, un tío les pregunta a los dos. Es [[Shaʾul-fils-de-Qish|Shāʾūl
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

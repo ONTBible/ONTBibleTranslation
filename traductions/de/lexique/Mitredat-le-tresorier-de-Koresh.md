@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · מִתְרְדָת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4990 gehört ihnen allen.
+
+Nature : personne

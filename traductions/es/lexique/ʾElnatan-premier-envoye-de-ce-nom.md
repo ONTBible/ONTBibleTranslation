@@ -14,7 +14,7 @@
 
 ## Tres veces en el mismo versículo
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía a once hombres a buscar [[Lewi|Ləwiyyim]], los que ayudan a los **kohănīm** en el santuario. ==En la lista, el nombre de ʾÈlnāthān vuelve tres veces== (*Esdras* 8:16). Este es el primero, en el cuarto lugar, entre [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] y [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. Es un jefe.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía a once hombres a buscar [[Lewi|Ləwiyyim]], los que ayudan a los **kohănīm** en el santuario. ==En la lista, el nombre de ʾÈlnāthān vuelve tres veces== (*Esdras* 8:16). Este es el primero, en el cuarto lugar, entre [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh]] y [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. Es un jefe.
 
 Tres hombres del mismo nombre en un grupo tan pequeño: es posible. También puede ser que un copista haya repetido el nombre. No se puede saber.
 
@@ -38,3 +38,5 @@ Otras cuatro personas lo llevan.
 — · אֶלְנָתָן
 
 Varias personas llevan este nombre; el número 494 es el de todas ellas.
+
+Nature : personne

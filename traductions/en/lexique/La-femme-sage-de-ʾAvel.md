@@ -10,7 +10,7 @@ A woman shouts from the town: “*Listen, listen! Say to [[Yoʾav|Yōʾāv]]: co
 
 She first checks whom she is speaking to: “*Are you [[Yoʾav|Yōʾāv]]?*” Then she reminds him of an old saying. In the past, people came to [[ʾAvel-Bet-Maʿakhah|ʾĀvél]] to ask for advice, and the matter was settled.
 
-And she asks the question to his face: “*You are trying to put to death a town, a mother in [[Yisraʾel|Yisřāʾél]]. Why do you want to swallow up what belongs to **YHWH**?*” (*2 Samuel* 20:19).
+And she asks the question to his face: “*You are trying to put to death a town, a mother in [[Yisraʾel|YisřāʾÉl]]. Why do you want to swallow up what belongs to **YHWH**?*” (*2 Samuel* 20:19).
 
 ## One head for the town
 
@@ -25,3 +25,5 @@ She goes to all the people with her *ḥokhmāh*, her know-how, the kind that ca
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

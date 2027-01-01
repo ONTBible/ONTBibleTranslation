@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, hijo de Ḥosāh
+# ḤilqiYYāhū, hijo de Ḥosāh
 
 ## Pronunciación
 
@@ -12,25 +12,25 @@
 
 ## El **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ) significa «mi parte es Yāhū». *Yāhū* es una forma corta de **YHWH**.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ) significa «mi parte es Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## El segundo, detrás de Shimřī
 
-Ḥilqiyyāhū es el segundo hijo de [[Ḥosah|Ḥosāh]] (*1 Crónicas* 26:11). Su hermano [[Shimri-fils-de-Ḥosah|Shimřī]] pasa delante de él, porque así lo decidió su padre. La casa cuenta trece hombres. Es la más pequeña de las familias de porteros. Guarda el lado de occidente (*1 Crónicas* 26:16). Otros hombres de este nombre son más conocidos, como el jefe de los **kohănīm** que encontrará el libro de la ley, siglos más tarde (*2 Reyes* 22:8).
+ḤilqiYYāhū es el segundo hijo de [[Ḥosah|Ḥosāh]] (*1 Crónicas* 26:11). Su hermano [[Shimri-fils-de-Ḥosah|Shimřī]] pasa delante de él, porque así lo decidió su padre. La casa cuenta trece hombres. Es la más pequeña de las familias de porteros. Guarda el lado de occidente (*1 Crónicas* 26:16). Otros hombres de este nombre son más conocidos, como el jefe de los **kohănīm** que encontrará el libro de la ley, siglos más tarde (*2 Reyes* 22:8).
 
 ## Ver también
 
 Su casa: [[Ḥosah|Ḥosāh]], su padre.
 
-Sus hermanos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Tevalyahu|Təvalyāhū]] y [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Sus hermanos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Tevalyahu|TəvalYāhū]] y [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, hijo de Shallūm]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū, padre de ʾÈlyāqīm]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū, padre de Yiřməyāhū]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū, hijo de Shallūm]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū, padre de ʾÈlyāqīm]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū, padre de YiřməYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · חִלְקִיָּהוּ
 
 Varias personas llevan este nombre; el número 2518 es el de todas ellas.
+
+Nature : personne

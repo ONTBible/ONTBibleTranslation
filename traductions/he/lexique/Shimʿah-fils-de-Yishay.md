@@ -44,3 +44,5 @@
 ## Source
 
 8093 · שִׁמְעָה
+
+Nature : personne

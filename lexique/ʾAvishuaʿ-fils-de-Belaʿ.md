@@ -25,7 +25,7 @@ L'[[ʾAvishuaʿ-fils-de-Pineḥas|autre ʾĂvīshūaʿ]] est de la tribu de [[Le
 
 Sa maison : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] son père.
 
-Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] et [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] et [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## Le même nom
 
@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · אֲבִישׁוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 50 est le leur à toutes.
+
+Nature : personne

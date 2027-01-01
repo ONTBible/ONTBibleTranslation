@@ -39,3 +39,5 @@ Khorazin 只出现在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）说�
 ## Source
 
 G5523 · Χοραζίν
+
+Nature : lieu

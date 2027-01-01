@@ -33,3 +33,5 @@ No se sabe dónde estaba esta ciudad. Se la busca por la llanura de los [[Pelish
 ## Source
 
 1036 · בֵּית לְעַפְרָה
+
+Nature : lieu

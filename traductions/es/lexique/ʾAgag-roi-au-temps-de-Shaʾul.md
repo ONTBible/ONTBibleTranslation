@@ -12,21 +12,21 @@
 
 ## El único al que dejan vivir
 
-[[ʿAmaleq|ʿĂmāléq]] es un pueblo del desierto. Había atacado a [[Yisraʾel|Yisřāʾél]] a su salida de [[Mitsrayim|Mitsřayim]]. **YHWH** ordena a [[Shaʾul-fils-de-Qish|Shāʾūl]] que lo destruya por entero, hombres y bestias, sin guardar nada.
+[[ʿAmaleq|ʿĂmāléq]] es un pueblo del desierto. Había atacado a [[Yisraʾel|YisřāʾÉl]] a su salida de [[Mitsrayim|Mitsřayim]]. **YHWH** ordena a [[Shaʾul-fils-de-Qish|Shāʾūl]] que lo destruya por entero, hombres y bestias, sin guardar nada.
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] gana la batalla. Captura a ʾĂgāg, el **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]], y lo guarda vivo. Con sus hombres, perdona también lo mejor del ganado. Solo se destruye lo que no vale nada (*1 Samuel* 15:9).
 
 ## Los balidos
 
-[[Shemuʾel|Shəmūʾél]], el **nāvīʾ**, llega al [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] afirma que ha obedecido. [[Shemuʾel|Shəmūʾél]] le pregunta de dónde vienen los balidos de ovejas que oye.
+[[Shemuʾel|ShəmūʾÉl]], el **nāvīʾ**, llega al [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] afirma que ha obedecido. [[Shemuʾel|ShəmūʾÉl]] le pregunta de dónde vienen los balidos de ovejas que oye.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] se defiende. Las bestias están ahí para ser ofrecidas a **YHWH**, dice, y él ha traído a «*ʾĂgāg, **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]]*» (*1 Samuel* 15:20). Presenta, pues, al prisionero como una prueba. Para [[Shemuʾel|Shəmūʾél]], es la prueba de lo contrario. ==Por causa de ese día, [[Shaʾul-fils-de-Qish|Shāʾūl]] pierde la realeza.==
+[[Shaʾul-fils-de-Qish|Shāʾūl]] se defiende. Las bestias están ahí para ser ofrecidas a **YHWH**, dice, y él ha traído a «*ʾĂgāg, **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]]*» (*1 Samuel* 15:20). Presenta, pues, al prisionero como una prueba. Para [[Shemuʾel|ShəmūʾÉl]], es la prueba de lo contrario. ==Por causa de ese día, [[Shaʾul-fils-de-Qish|Shāʾūl]] pierde la realeza.==
 
-## Ante Shəmūʾél
+## Ante ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] hace acercarse a ʾĂgāg. La palabra que describe su manera de andar es rara: se entiende «con aire alegre», o bien «encadenado». ʾĂgāg dice: «*De verdad, la amargura de la muerte se ha alejado*» (*1 Samuel* 15:32). ¿Se cree salvado, o está dispuesto a morir? El texto no decide.
+[[Shemuʾel|ShəmūʾÉl]] hace acercarse a ʾĂgāg. La palabra que describe su manera de andar es rara: se entiende «con aire alegre», o bien «encadenado». ʾĂgāg dice: «*De verdad, la amargura de la muerte se ha alejado*» (*1 Samuel* 15:32). ¿Se cree salvado, o está dispuesto a morir? El texto no decide.
 
-[[Shemuʾel|Shəmūʾél]] le responde: «*Como tu espada privó a mujeres de sus hijos, tu madre será privada de hijo entre las mujeres*» (*1 Samuel* 15:33). Y lo hace pedazos ante **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] le responde: «*Como tu espada privó a mujeres de sus hijos, tu madre será privada de hijo entre las mujeres*» (*1 Samuel* 15:33). Y lo hace pedazos ante **YHWH**.
 
 ## El sobrenombre de Hāmān
 
@@ -51,3 +51,5 @@ Otra persona lo lleva.
 — · אֲגָג
 
 Varias personas llevan este nombre; el número 90 es el de todas ellas.
+
+Nature : personne

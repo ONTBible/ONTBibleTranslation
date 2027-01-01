@@ -31,7 +31,7 @@
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（玛亚˘桦¯°），Nāḥōř（纳¯豁¯尔）的孩子]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（玛亚˘桦¯°），Givʿōn（吉弗俄¯恩）之父的妻子]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（玛亚˘桦¯°），Talmay（塔勒玛伊）的女儿]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviyyāh（阿˘维伊雅¯°）的母亲]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviYYāh（阿˘维伊雅¯°）的母亲]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（玛亚˘桦¯°），Mākhīř（玛¯辉¯尔）的 ʾishshāh（以什沙¯°）]]
 
 ## 我们从哪里知道
@@ -46,3 +46,5 @@
 — · מַעֲכָה
 
 叫这个名字的不止一个人；编号 4601 是他们共用的。
+
+Nature : personne

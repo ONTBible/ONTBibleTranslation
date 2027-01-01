@@ -26,3 +26,5 @@
 ## Source
 
 498 · אֶלְעוּזַי
+
+Nature : personne

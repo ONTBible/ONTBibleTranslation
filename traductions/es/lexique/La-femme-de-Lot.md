@@ -24,3 +24,5 @@ El azufre y el fuego caen sobre [[Sedom|Sədom]]. Ella camina detrás de él. «
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

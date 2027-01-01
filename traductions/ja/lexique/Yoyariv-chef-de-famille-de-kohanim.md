@@ -13,26 +13,26 @@
 
 ## Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人
 
-最初の捕囚の人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰るとき、**kohănīm**（コハ˘ニーㇺ）も一緒に旅をします。聖所に仕える人々です。書はその長たちの名を挙げ、Yōyāřīv（ヨーヤーリーヴ）もその一人です（*ネヘミヤ記* 12:6）。[[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（シェ˘マʿァヤー）と[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）の間にいます。
+最初の捕囚の人々が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰るとき、**kohănīm**（コハ˘ニーㇺ）も一緒に旅をします。聖所に仕える人々です。書はその長たちの名を挙げ、Yōyāřīv（ヨーヤーリーヴ）もその一人です（*ネヘミヤ記* 12:6）。[[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（シェ˘マʿァヤー）と[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（イェ˘ダʿァヤー）の間にいます。
 
 一世代が過ぎます。それぞれの家に新しい長がいて、今度はこう言われます。「*Yōyāřīv（ヨーヤーリーヴ）には、[[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]*（マッテ˘ナィ）」（*ネヘミヤ記* 12:19）。==人の名が、その家の名になったのです。==
 
-## Yədaʿyāh（イェ˘ダʿァヤー）の父か、隣の人か
+## YədaʿYāh（イェ˘ダʿァヤー）の父か、隣の人か
 
-二つの一覧が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む**kohănīm**（コハ˘ニーㇺ）を挙げています。一つ目には「*Yōyāřīv（ヨーヤーリーヴ）の息子[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）、[[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*（ヤーッヒーン）」とあります（*ネヘミヤ記* 11:10）。二つ目では、三つの名が並んでいるだけです。「[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）*、[[Yehoyariv|Yəhōyāřīv]]（イェ˘ホーヤーリーヴ）、[[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*（ヤーッヒーン）」（*歴代誌上* 9:10）。Yōyāřīv（ヨーヤーリーヴ）は[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）の父なのでしょうか、それとも別の家の長なのでしょうか。二つの本文は一致しません。
+二つの一覧が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む**kohănīm**（コハ˘ニーㇺ）を挙げています。一つ目には「*Yōyāřīv（ヨーヤーリーヴ）の息子[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（イェ˘ダʿァヤー）、[[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*（ヤーッヒーン）」とあります（*ネヘミヤ記* 11:10）。二つ目では、三つの名が並んでいるだけです。「[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（イェ˘ダʿァヤー）*、[[Yehoyariv|Yəhōyāřīv]]（イェ˘ホーヤーリーヴ）、[[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*（ヤーッヒーン）」（*歴代誌上* 9:10）。Yōyāřīv（ヨーヤーリーヴ）は[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（イェ˘ダʿァヤー）の父なのでしょうか、それとも別の家の長なのでしょうか。二つの本文は一致しません。
 
-この二つの名は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代にもう並んでいました。二十四の家の務めの順を、くじで決めたときのことです。[[Yehoyariv|Yəhōyāřīv]]（イェ˘ホーヤーリーヴ）が最初に、[[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]]（イェ˘ダʿァヤー）が二番目に当たりました（*歴代誌上* 24:7）。
+この二つの名は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代にもう並んでいました。二十四の家の務めの順を、くじで決めたときのことです。[[Yehoyariv|Yəhōyāřīv]]（イェ˘ホーヤーリーヴ）が最初に、[[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]]（イェ˘ダʿァヤー）が二番目に当たりました（*歴代誌上* 24:7）。
 
 ## あわせて読む
 
-息子：[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（イェ˘ダʿァヤー）。
+息子：[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（イェ˘ダʿァヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
 - [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv（ヨーヤーリーヴ）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv（ヨーヤーリーヴ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv（ヨーヤーリーヴ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · יוֹיָרִיב
 
 この名を持つ人は何人もいます。3114番は、その全員に共通の番号です。
+
+Nature : personne

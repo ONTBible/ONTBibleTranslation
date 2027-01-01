@@ -15,7 +15,7 @@
 
 Tsādōq bessert ein Stück der Mauer aus, im Anschluss an [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Nehemia* 3:4). Auf seiner anderen Seite sind die Leute von [[Teqoaʿ|Təqōaʿ]], einer kleinen Stadt. Ihre Oberhäupter haben sich geweigert, den Nacken zu beugen und zu arbeiten (*Nehemia* 3:5). Tsādōq dagegen hat seinen Teil getan.
 
-Später unterschreibt ein [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] die Verpflichtung des Volkes, direkt nach einem [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemia* 10:22 (10:21)). So heißt auch der Großvater von [[Meshullam-fils-de-Berekhyah|Məshullām]]. Ist es dieselbe Familie von Nachbarn? Man kann es nicht wissen.
+Später unterschreibt ein [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] die Verpflichtung des Volkes, direkt nach einem [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] (*Nehemia* 10:22 (10:21)). So heißt auch der Großvater von [[Meshullam-fils-de-Berekhyah|Məshullām]]. Ist es dieselbe Familie von Nachbarn? Man kann es nicht wissen.
 
 ## Siehe auch
 
@@ -25,7 +25,7 @@ Das Haus: [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], der Vater.
 
 Sieben weitere Personen tragen ihn.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, Sohn von Azōr]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, Sohn von ʾImméř]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, der kohén von Dāwid]]
@@ -44,3 +44,5 @@ Sieben weitere Personen tragen ihn.
 — · צָדוֹק
 
 Mehrere Personen tragen diesen Namen; die Nummer 6659 gehört ihnen allen.
+
+Nature : personne

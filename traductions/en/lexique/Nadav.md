@@ -16,7 +16,7 @@ The *Tōřāh* knows one, the books of Kings another, Chronicles two more.
 
 ## The eldest son of ʾAhăřon
 
-He is the firstborn of [[ʾAhăřon]] and [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Exodus* 6:23), and ==he hardly ever appears without his brother [[ʾĂvīhūʾ]]==. At the foot of the mountain, the two of them go up with [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] and seventy elders. The text says what they see: “*they saw the **ʾĔlohīm** of [[Yisraʾel|Yisřāʾél]]; under his feet, something like a pavement of sapphire slabs, like the **shāmayim** itself for purity*”. And it adds: ==against those leaders, he did not stretch out his hand==. “*They gazed on* **ʾĔlohīm** *and they ate, and they drank*” (*Exodus* 24:9-11).
+He is the firstborn of [[ʾAhăřon]] and [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Exodus* 6:23), and ==he hardly ever appears without his brother [[ʾĂvīhūʾ]]==. At the foot of the mountain, the two of them go up with [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] and seventy elders. The text says what they see: “*they saw the **ʾĔlohīm** of [[Yisraʾel|YisřāʾÉl]]; under his feet, something like a pavement of sapphire slabs, like the **shāmayim** itself for purity*”. And it adds: ==against those leaders, he did not stretch out his hand==. “*They gazed on* **ʾĔlohīm** *and they ate, and they drank*” (*Exodus* 24:9-11).
 
 *Wa-yèḥĕzū*, they gazed: this is the verb of the **ḥozèh**, the one who sees what stays veiled. ==Nādāv is one of those who saw, and who ate afterward.==
 
@@ -33,13 +33,13 @@ The scene changes at once. Nādāv and [[ʾAvihuʾ|ʾĂvīhūʾ]] each take thei
 ==The text does not say in what way the fire was foreign==, beyond this sentence. The ancient teachers searched, and nothing confirms their answers:
 
 - a fire taken from somewhere other than the altar, from an ordinary stove; an entry all the way into the innermost part of the sanctuary; an offering no one had asked for (*Wa-yiqřāʾ Řabbāh* 20:8);
-- drunkenness, because the law about wine comes a few verses later (*Leviticus* 10:9): this is what Rabbi Yishmāʿéʾl said, as Rashi reports.
+- drunkenness, because the law about wine comes a few verses later (*Leviticus* 10:9): this is what Rabbi YishmāʿÉʾl said, as Rashi reports.
 
 What it does say, it says twice. *Numbers* 3:4 — “*they had no sons*”. And *Leviticus* 16:1 opens with them the law of *Yōm ha-Kippuřīm*: “*after the death of the two sons of [[ʾAharon|ʾAhăřon]], when they came near before* **YHWH** *and died*”. The rite that governs coming near begins with those who died coming near.
 
-## The king of Yisřāʾél
+## The king of YisřāʾÉl
 
-Another [[Nadav-fils-de-Yarovʿam|Nādāv]], son of [[Yarovʿam|Yāřovʿām]], reigns two years over [[Yisřāʾél]] after the kingdoms separate. While he is besieging a town of the [[Pelishtim|Pəlishtīm]], [[Baʿshaʾ|Baʿshāʾ]], of the house of [[Yissākhāř]], conspires against him and kills him, then wipes out the whole house of [[Yarovʿam|Yāřovʿām]] (*1 Kings* 15:25-30).
+Another [[Nadav-fils-de-Yarovʿam|Nādāv]], son of [[Yarovʿam|Yāřovʿām]], reigns two years over [[YisřāʾÉl]] after the kingdoms separate. While he is besieging a town of the [[Pelishtim|Pəlishtīm]], [[Baʿshaʾ|Baʿshāʾ]], of the house of [[Yissākhāř]], conspires against him and kills him, then wipes out the whole house of [[Yarovʿam|Yāřovʿām]] (*1 Kings* 15:25-30).
 
 Two other Nādāvs appear in the genealogies of *Chronicles* (*1 Chronicles* 2:28-30; 8:30 and 9:36), without a scene.
 
@@ -64,10 +64,12 @@ Three other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it twenty times, for four men.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נָדָב: “generous, noble”, and the four bearers of the name.
 - [*Wa-yiqřāʾ Řabbāh* 20:8](https://www.sefaria.org/Vayikra_Rabbah.20.8): four reasons given for the death of the two brothers, among them the fire taken from a stove.
-- [Rashi, on *Leviticus* 10:2](https://www.sefaria.org/Rashi_on_Leviticus.10.2): Rabbi Yishmāʿéʾl says they went in drunk.
+- [Rashi, on *Leviticus* 10:2](https://www.sefaria.org/Rashi_on_Leviticus.10.2): Rabbi YishmāʿÉʾl says they went in drunk.
 
 ## Source
 
 — · נָדָב
 
 Several people bear this name; the number 5070 belongs to all of them.
+
+Nature : personne

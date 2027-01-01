@@ -24,7 +24,7 @@ La troisième, au même endroit, écrit ʾĔlīshāmāʿ (*1 Chroniques* 3:6). O
 
 Sa maison : [[Dawid|Dāwid]] son père.
 
-Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
+Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[Nefeg-fils-de-Dawid|Nèfèg]], et d'autres.
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]]
 ## Source
 
 474 · אֱלִישׁוּעַ
+
+Nature : personne

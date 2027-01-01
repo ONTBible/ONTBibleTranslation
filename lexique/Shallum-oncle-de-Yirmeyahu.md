@@ -1,4 +1,4 @@
-# Shallum, oncle de Yiřməyāhū
+# Shallum, oncle de YiřməYāhū
 
 ## Prononciation
 
@@ -15,13 +15,13 @@
 
 ## La famille d'ʿĂnāthōth
 
-« *Voici que [[Ḥanamʾel|Ḥănamʾél]], fils de Shallum ton oncle, vient vers toi* » (*Jérémie* 32:7). C'est ainsi que **YHWH** annonce une visite à [[Yirmeyahu|Yiřməyāhū]]. Shallum est donc le frère de son père [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]].
+« *Voici que [[Ḥanamʾel|ḤănamʾÉl]], fils de Shallum ton oncle, vient vers toi* » (*Jérémie* 32:7). C'est ainsi que **YHWH** annonce une visite à [[Yirmeyahu|YiřməYāhū]]. Shallum est donc le frère de son père [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū]].
 
-Son fils [[Ḥanamʾel|Ḥănamʾél]] vient vendre un champ à [[ʿAnatot|ʿĂnāthōth]]. On ne parle pas d'un partage avec Shallum. Peut-être était-il déjà mort.
+Son fils [[Ḥanamʾel|ḤănamʾÉl]] vient vendre un champ à [[ʿAnatot|ʿĂnāthōth]]. On ne parle pas d'un partage avec Shallum. Peut-être était-il déjà mort.
 
 ## Voir aussi
 
-Son fils : [[Ḥanamʾel|Ḥănamʾél]].
+Son fils : [[Ḥanamʾel|ḤănamʾÉl]].
 
 ## Le même nom
 
@@ -30,14 +30,14 @@ Douze autres personnes le portent.
 - [[Shallum-fils-de-Shaʾul|Shallum, fils de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, fils de Tiqwāh]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portier marié à une étrangère]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la seconde famille de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, fils de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, fils de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, fils de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, fils de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, fils de Yāvésh]]
 
 ## D'où nous le savons
@@ -51,3 +51,5 @@ Douze autres personnes le portent.
 — · שַׁלֻּם
 
 Plusieurs personnes portent ce nom ; le numéro 7967 est le leur à toutes.
+
+Nature : personne

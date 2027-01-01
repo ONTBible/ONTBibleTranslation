@@ -48,3 +48,5 @@ Drei weitere Personen tragen ihn.
 — · חֶבֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2268 gehört ihnen allen.
+
+Nature : personne

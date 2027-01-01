@@ -14,7 +14,7 @@
 
 ## 一度だけ読まれる名
 
-Yaḥzéřāh（ヤʿㇵゼーラー）は、**kohănīm**（コハ˘ニーㇺ）の系図の真ん中にいます。[[Meshullam-fils-de-Meshillemit|Məshullām]]（メ˘シュッラ゚ーㇺ）の息子で、[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]]（ʿア˘ディーエーㇽ゚）の父です（*歴代誌上* 9:12）。この系図は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Maʿsay]]（マʿァサィ）のものです。
+Yaḥzéřāh（ヤʿㇵゼーラー）は、**kohănīm**（コハ˘ニーㇺ）の系図の真ん中にいます。[[Meshullam-fils-de-Meshillemit|Məshullām]]（メ˘シュッラ゚ーㇺ）の息子で、[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]]（ʿア˘ディーエーㇽ゚）の父です（*歴代誌上* 9:12）。この系図は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Maʿsay]]（マʿァサィ）のものです。
 
 *ネヘミヤ記* 11:13は、だいたい同じ並びを写しています。Yaḥzéřāh（ヤʿㇵゼーラー）があるはずの所には、ʾAḥzayとあります。二つの名には共通の文字があります。一方が他方の別の形なのかもしれません。
 
@@ -22,7 +22,7 @@ Yaḥzéřāh（ヤʿㇵゼーラー）は、**kohănīm**（コハ˘ニーㇺ�
 
 家：父[[Meshullam-fils-de-Meshillemit|Məshullām]]（メ˘シュッラ゚ーㇺ）。
 
-息子：[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]]（ʿア˘ディーエーㇽ゚）。
+息子：[[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]]（ʿア˘ディーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@ Yaḥzéřāh（ヤʿㇵゼーラー）は、**kohănīm**（コハ˘ニーㇺ�
 ## Source
 
 3170 · יַחְזֵרָה
+
+Nature : personne

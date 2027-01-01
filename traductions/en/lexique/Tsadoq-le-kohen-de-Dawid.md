@@ -31,17 +31,17 @@ One night, the message is urgent: [[Dawid|Dāwid]] must cross the [[Yarden|Yařd
 
 ## The horn of oil
 
-[[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] already sees himself as **mèlèkh** and gives a great feast. [[ʾEvyatar|ʾÈvyāthāř]] is on his side. Tsādōq is not, and he is not invited (*1 Kings* 1:8; *1 Kings* 1:26).
+[[Dawid|Dāwid]] is old. His son [[ʾAdoniyyah|ʾĂdoniYYāhū]] already sees himself as **mèlèkh** and gives a great feast. [[ʾEvyatar|ʾÈvyāthāř]] is on his side. Tsādōq is not, and he is not invited (*1 Kings* 1:8; *1 Kings* 1:26).
 
-Then [[Dawid|Dāwid]] gives him an order. With [[Natan-le-naviʾ|Nāthān]], the **nāvīʾ**, and [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], he has [[Shelomoh|Shəlomoh]] ride his father's mule. They go down to the spring of [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq takes the horn of oil from the tent and pours it on [[Shelomoh|Shəlomoh]]== (*1 Kings* 1:39). The horn is sounded, and the people shout so loudly that the earth seems to split.
+Then [[Dawid|Dāwid]] gives him an order. With [[Natan-le-naviʾ|Nāthān]], the **nāvīʾ**, and [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], he has [[Shelomoh|Shəlomoh]] ride his father's mule. They go down to the spring of [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq takes the horn of oil from the tent and pours it on [[Shelomoh|Shəlomoh]]== (*1 Kings* 1:39). The horn is sounded, and the people shout so loudly that the earth seems to split.
 
 Once on the throne, [[Shelomoh|Shəlomoh]] dismisses [[ʾEvyatar|ʾÈvyāthāř]] and puts Tsādōq in his place (*1 Kings* 2:35).
 
 ## “The sons of Tsādōq”
 
-His name becomes that of a whole family. Under [[Ḥizqiyyahu|Ḥizqiyyāhū]], the chief of the **kohănīm** is still “*from the house of Tsādōq*” (*2 Chronicles* 31:10).
+His name becomes that of a whole family. Under [[Ḥizqiyyahu|ḤizqiYYāhū]], the chief of the **kohănīm** is still “*from the house of Tsādōq*” (*2 Chronicles* 31:10).
 
-In the book of *Ezekiel*, a new house for **YHWH** is described. Only “*the sons of Tsādōq*” will be able to come near him to serve him. They had stayed at their post when the sons of [[Yisraʾel|Yisřāʾél]] had gone astray (*Ezekiel* 44:15).
+In the book of *Ezekiel*, a new house for **YHWH** is described. Only “*the sons of Tsādōq*” will be able to come near him to serve him. They had stayed at their post when the sons of [[Yisraʾel|YisřāʾÉl]] had gone astray (*Ezekiel* 44:15).
 
 ## See also
 
@@ -53,7 +53,7 @@ Son: [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]].
 
 Seven other people bear it.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, leader of the people under Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, leader of the people under NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, son of Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, son of Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, son of ʾImméř]]
@@ -72,3 +72,5 @@ Seven other people bear it.
 — · צָדוֹק
 
 Several people bear this name; the number 6659 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Malkiyyāh, ancestor of ʿĂdāyāh
+# MalkiYYāh, ancestor of ʿĂdāYāh
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. *Yāh* is a short form of **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) means “Yāh is my king”. *Yāh* is a short form of **YHWH**.
 
 ## Where the line stops
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is a **kohén** settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. Two lists give his ancestors, one short, the other long. Both stop at Malkiyyāh, father of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12 and *Nehemiah* 11:12).
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] is a **kohén** settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. Two lists give his ancestors, one short, the other long. Both stop at MalkiYYāh, father of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12 and *Nehemiah* 11:12).
 
-Before the exile, the book of *Jeremiah* knows a “[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*, son of Malkiyyāh*”, sent by the **mèlèkh**, the king, to the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 21:1). They are the same two names, father and son. The Bible does not say whether they are the same two men.
+Before the exile, the book of *Jeremiah* knows a “[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*, son of MalkiYYāh*”, sent by the **mèlèkh**, the king, to the **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 21:1). They are the same two names, father and son. The Bible does not say whether they are the same two men.
 
 ## See also
 
@@ -25,18 +25,18 @@ Son: [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]].
 
 Twelve other people bear it.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, ancestor of ʾĀsāf]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, standing to the left of ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, son of Řékhāv]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, son of Ḥāřim]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén of the fifth division]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh, kohén who seals the pledge]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, the goldsmith]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, husband of a foreign woman in the family of Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, first of the name in the family of Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, present at the celebration of the wall]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh, father of the Pashḥūř sent by Tsidqiyyāhū]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, second of the name in the family of Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, ancestor of ʾĀsāf]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, standing to the left of ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh, son of Řékhāv]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh, son of Ḥāřim]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh, kohén of the fifth division]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh, kohén who seals the pledge]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, the goldsmith]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, husband of a foreign woman in the family of Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, first of the name in the family of Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, present at the celebration of the wall]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh, father of the Pashḥūř sent by TsidqiYYāhū]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, second of the name in the family of Pařʿosh]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Twelve other people bear it.
 — · מַלְכִּיָּה
 
 Several people bear this name; the number 4441 belongs to all of them.
+
+Nature : personne

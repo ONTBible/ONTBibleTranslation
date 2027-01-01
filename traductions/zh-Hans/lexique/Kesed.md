@@ -21,7 +21,7 @@
 
 父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Milkah|Milkāh]]（米勒卡¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（客穆¯埃勒）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]（客穆¯埃勒）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|BəthūʾÉl]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 3777 · כֶּשֶׂד
+
+Nature : personne

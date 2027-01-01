@@ -4,7 +4,7 @@
 
 Viene de [[Koush|Kūsh]], el país al mediodía de [[Mitsrayim|Mitsřayim]]. Tiene a su cargo todo el tesoro de la [[Kandake|Kandakē]], la **malkāh** de [[Koush|Kūsh]], la reina. El texto dice también que es eunuco: lo privaron de poder engendrar, como a menudo a los que servían a una reina. No da su nombre.
 
-Subió a [[Yerushalayim|Yəřūshālayim]] para postrarse ante **ʾĔlohīm**. Ahora vuelve, sentado en su carro, por el camino de [[ʿAzzah|ʿAzzāh]]. Lee en voz alta el libro del **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] (*Hechos de los Apóstoles* 8:28).
+Subió a [[Yerushalayim|Yəřūshālayim]] para postrarse ante **ʾĔlohīm**. Ahora vuelve, sentado en su carro, por el camino de [[ʿAzzah|ʿAzzāh]]. Lee en voz alta el libro del **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] (*Hechos de los Apóstoles* 8:28).
 
 ## «¿Cómo podría entender?»
 
@@ -31,3 +31,5 @@ Cuando vuelven a subir, la **Řūaḥ** del Señor se lleva a [[Filippos-un-des-
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -20,7 +20,7 @@ A very similar name is known, *Arriwuk*, borne in the cities of Mari and Nuzi, i
 
 Then why name him? Look at the whole chapter: ==nine kings, eight of them with their names==, six peoples struck along the way, one city after another. The story suddenly looks like a chronicle. It is like reading the tablet of a scribe who notes who was there.
 
-The same name comes back much later, borne by another man: the commander of the guard of the king of [[Bāvèl]], in *Daniel* 2:14. He is the one who must put the wise men to death, and [[Daniyyeʾl|Dāniyyéʾl]] stops him with a question.
+The same name comes back much later, borne by another man: the commander of the guard of the king of [[Bāvèl]], in *Daniel* 2:14. He is the one who must put the wise men to death, and [[Daniyyeʾl|DāniyyÉʾl]] stops him with a question.
 
 ## See also
 
@@ -46,3 +46,5 @@ One other person bears it.
 — · אַרְיוֹךְ
 
 Several people bear this name; the number 746 belongs to all of them.
+
+Nature : personne

@@ -17,13 +17,13 @@
 
 聖書には、Shallūm（シャッル゚ーㇺ）という名の人が少なくとも十三人います。王、門番、**kohănīm**（コハ˘ニーㇺ）。誰のことかを知るには、父の名が要ります。
 
-このShallūm（シャッル゚ーㇺ）は、[[Sismay]]（スィㇲマィ）の息子で、[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（イェ˘ʿカㇺヤー）の父です（*歴代誌上* 2:40-41）。[[Sheshan|Shéshān]]（シェーシャーン）とそのしもべから続く長い系図の、終わりから三番目にいます。どの時代に生きたのか、この書は語っていません。
+このShallūm（シャッル゚ーㇺ）は、[[Sismay]]（スィㇲマィ）の息子で、[[Yeqamyah-fils-de-Shallum|YəqamYāh]]（イェ˘ʿカㇺヤー）の父です（*歴代誌上* 2:40-41）。[[Sheshan|Shéshān]]（シェーシャーン）とそのしもべから続く長い系図の、終わりから三番目にいます。どの時代に生きたのか、この書は語っていません。
 
 ## あわせて読む
 
 家：父[[Sismay]]（スィㇲマィ）。
 
-息子：[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（イェ˘ʿカㇺヤー）。
+息子：[[Yeqamyah-fils-de-Shallum|YəqamYāh]]（イェ˘ʿカㇺヤー）。
 
 ## 同じ名の人
 
@@ -31,15 +31,15 @@
 
 - [[Shallum-fils-de-Shaʾul|Shallum（シャッル゚ㇺ）、Shāʾūl（シャーウーㇽ゚）の息子]]
 - [[Shallum-fils-de-Tiqwah|Shallum（シャッル゚ㇺ）、Tiqwāh（ティʿㇰワー）の息子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、Yiřməyāhū（イィㇽメ˘ヤーフー）のおじ]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（シャッル゚ㇺ）、YiřməYāhū（イィㇽメ˘ヤーフー）のおじ]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum（シャッル゚ㇺ）、よその国の女性をめとった門番]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、Maʿăséyāhū（マʿア˘セーヤーフー）の父]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、Yəḥizqiyyāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（シャッル゚ㇺ）、MaʿăséYāhū（マʿア˘セーヤーフー）の父]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（シャッル゚ㇺ）、YəḥizqiYYāhū（イェ˘ʿヒㇲ゙ʿキッヤーフー）の父]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm（シャッル゚ーㇺ）、Bānī（バーニー）の第二の一族の人]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm（シャッル゚ーㇺ）、Hallōḥésh（ハッロ゚ーʿヘーㇱ）の息子]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm（シャッル゚ーㇺ）、Qōřéʾ（ʿコーレーʾ）の息子]]
 - [[Shallum-fils-de-Tsadoq|Shallūm（シャッル゚ーㇺ）、Tsādōq（ツァードーʿㇰ）の息子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（シャッル゚ーㇺ）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（シャッル゚ーㇺ）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子]]
 - [[Shallum-fils-de-Yavesh|Shallūm（シャッル゚ーㇺ）、Yāvésh（ヤーヴェーㇱ）の息子]]
 
 ## どうして分かるのか
@@ -53,3 +53,5 @@
 — · שַׁלּוּם
 
 この名を持つ人は何人もいます。7967番は、その全員に共通の番号です。
+
+Nature : personne

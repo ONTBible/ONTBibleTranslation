@@ -35,3 +35,5 @@ Yōyādāʿ（ヨーヤーダーʿァ）と[[Meshullam-fils-de-Besodeyah|Məshul
 — · יוֹיָדָע
 
 この名を持つ人は何人もいます。3111番は、その全員に共通の番号です。
+
+Nature : personne

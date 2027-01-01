@@ -14,7 +14,7 @@
 
 ## Far away, near the river
 
-[[Balaq|Bālāq]], king of [[Moʾav|Mōʾāv]], is afraid of [[Yisraʾel|Yisřāʾél]]. He sends for [[Bilʿam|Bilʿām]] “*at Pəthōř, which is near the river*” (*Numbers* 22:5). “The river”, with no other name, is usually the Euphrates. *Deuteronomy* 23:5 (23:4) confirms it: Pəthōř is in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]], the land between the rivers.
+[[Balaq|Bālāq]], king of [[Moʾav|Mōʾāv]], is afraid of [[Yisraʾel|YisřāʾÉl]]. He sends for [[Bilʿam|Bilʿām]] “*at Pəthōř, which is near the river*” (*Numbers* 22:5). “The river”, with no other name, is usually the Euphrates. *Deuteronomy* 23:5 (23:4) confirms it: Pəthōř is in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]], the land between the rivers.
 
 It is often identified with Pitru, a town that the kings of [[ʾAssur|ʾAshshūř]] mention on the bank of the Euphrates. From there to [[Moʾav|Mōʾāv]] is more than six hundred kilometers: ==three or four weeks on the road==. The envoys of [[Balaq|Bālāq]] made this journey once for nothing, then a second time to bring back [[Bilʿam|Bilʿām]]. The text names the fear that drove them: [[Moʾav|Mōʾāv]] “*was very afraid of the people, for they were many*” (*Numbers* 22:3).
 
@@ -32,3 +32,5 @@ The one who lives there: [[Bilʿam|Bilʿām]], son of [[Beʿor-pere-de-Bilʿam|B
 ## Source
 
 6604 · פְּתוֹר
+
+Nature : lieu

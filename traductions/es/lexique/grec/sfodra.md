@@ -21,7 +21,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la emplea 263 veces e
 
 ### Miedo, alegría, tristeza
 
-[[Mattityahu|Mattithyāhū]] tiene siete de los once usos. Los magos, al ver la estrella, «*se alegraron con una alegría grande* sfodra» (*Mateo* 2:10). Los discípulos caen rostro en tierra y «*tuvieron miedo* sfodra» (*Mateo* 17:6).
+[[Mattityahu|MattithYāhū]] tiene siete de los once usos. Los magos, al ver la estrella, «*se alegraron con una alegría grande* sfodra» (*Mateo* 2:10). Los discípulos caen rostro en tierra y «*tuvieron miedo* sfodra» (*Mateo* 17:6).
 
 En [[Loukas|Lūqās]], un hombre se pone muy triste «*porque era rico* sfodra» (*Lucas* 18:23).
 

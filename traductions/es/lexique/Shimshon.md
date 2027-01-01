@@ -14,11 +14,11 @@
 
 ## Lo que el texto hace con él
 
-Es anunciado antes de ser concebido. Un **malʾākh** de **YHWH** viene a la **ʾishshāh** de [[Mānōaḥ]], que no tenía hijos, y le dice que el niño será *nāzīř* de **ʾĔlohīm** ==desde el vientre==: puesto aparte, y la navaja no subirá a su cabeza. Luego una frase extraña: él ==empezará== a librar a [[Yisřāʾél]] de la mano de los [[Pelishtim|Pəlishtīm]]. Empezar, no acabar.
+Es anunciado antes de ser concebido. Un **malʾākh** de **YHWH** viene a la **ʾishshāh** de [[Mānōaḥ]], que no tenía hijos, y le dice que el niño será *nāzīř* de **ʾĔlohīm** ==desde el vientre==: puesto aparte, y la navaja no subirá a su cabeza. Luego una frase extraña: él ==empezará== a librar a [[YisřāʾÉl]] de la mano de los [[Pelishtim|Pəlishtīm]]. Empezar, no acabar.
 
 La **řūaḥ** de **YHWH** empieza a empujarlo entre [[Tsorʿah|Tsořʿāh]] y [[ʾEshtaʾol|ʾÈshtāʾol]]. Más tarde ella ==se abate sobre él== — el verbo es *tsālaḥ*, lo que se lanza y pasa, el que *Amós* 5:6 emplea para un fuego —, y un león se desgarra entre sus manos como un cabrito. Nunca se dice que la fuerza sea suya: ==llega sobre él==.
 
-El resto es una serie de gestos solitarios. Un acertijo sobre miel encontrada en un cadáver de león, trescientos zorros soltados en los trigales con antorchas, una quijada de asno, las puertas de [[ʿAzzāh]] arrancadas y cargadas sobre sus hombros, hasta la cima de la montaña que está frente a [[Ḥevron|Ḥèvřōn]] (*Jueces* 16:3). Juzga a [[Yisřāʾél]] veinte años, y nunca conduce a nadie.
+El resto es una serie de gestos solitarios. Un acertijo sobre miel encontrada en un cadáver de león, trescientos zorros soltados en los trigales con antorchas, una quijada de asno, las puertas de [[ʿAzzāh]] arrancadas y cargadas sobre sus hombros, hasta la cima de la montaña que está frente a [[Ḥevron|Ḥèvřōn]] (*Jueces* 16:3). Juzga a [[YisřāʾÉl]] veinte años, y nunca conduce a nadie.
 
 ### La última escena
 
@@ -51,3 +51,5 @@ Su casa: [[Mānōaḥ]], su padre. La que lo entrega: [[Delilah|Dəlīlāh]]. Aq
 
 8123 · שִׁמְשׁוֹן
 G4546 · Σαμψών
+
+Nature : personne

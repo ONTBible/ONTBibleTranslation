@@ -18,13 +18,13 @@ In [[Yerushalayim|Yəřūshālayim]] werden sieben Männer ausgewählt, damit di
 
 ## In Shoməřōn
 
-Filippos geht hinab nach [[Shomron|Shoməřōn]]. Die Leute dieser Gegend und die von [[Yerushalayim|Yəřūshālayim]] mögen sich nicht. Trotzdem verkündet er ihnen den Gesalbten, den ganz [[Yisraʾel|Yisřāʾél]] erwartet. Die Menge hört ihm zu. Gelähmte und Hinkende werden geheilt, und „*es war große Freude in dieser Stadt*“ (*Apostelgeschichte* 8:8).
+Filippos geht hinab nach [[Shomron|Shoməřōn]]. Die Leute dieser Gegend und die von [[Yerushalayim|Yəřūshālayim]] mögen sich nicht. Trotzdem verkündet er ihnen den Gesalbten, den ganz [[Yisraʾel|YisřāʾÉl]] erwartet. Die Menge hört ihm zu. Gelähmte und Hinkende werden geheilt, und „*es war große Freude in dieser Stadt*“ (*Apostelgeschichte* 8:8).
 
 Männer und Frauen lassen sich untertauchen. Sogar [[Shimʿon-le-magicien|Shimʿōn]], ein Zauberer, den alle kennen, empfängt die **təvīlāh**, das Untertauchen, und weicht Filippos nicht mehr von der Seite.
 
 ## Ein Wagen auf einer einsamen Straße
 
-Ein **malʾākh** des Herrn, ein Gesandter, sagt zu Filippos, er soll die Straße nehmen, die von [[Yerushalayim|Yəřūshālayim]] nach [[ʿAzzah|ʿAzzāh]] hinabführt. Sie ist einsam. Ein Wagen fährt dort. Darin sitzt ein Mann aus [[Koush|Kūsh]], ein Eunuch, der den Schatz der Königin seines Landes verwaltet. Er liest laut im Buch von [[Yeshaʿyahu|Yəshaʿyāhū]].
+Ein **malʾākh** des Herrn, ein Gesandter, sagt zu Filippos, er soll die Straße nehmen, die von [[Yerushalayim|Yəřūshālayim]] nach [[ʿAzzah|ʿAzzāh]] hinabführt. Sie ist einsam. Ein Wagen fährt dort. Darin sitzt ein Mann aus [[Koush|Kūsh]], ein Eunuch, der den Schatz der Königin seines Landes verwaltet. Er liest laut im Buch von [[Yeshaʿyahu|YəshaʿYāhū]].
 
 Filippos läuft zum Wagen und fragt: „*Verstehst du, was du liest?*“ Der Mann antwortet: „*Wie könnte ich das, wenn niemand mich anleitet?*“ (*Apostelgeschichte* 8:30-31). Er lädt ihn ein, einzusteigen und sich neben ihn zu setzen.
 
@@ -57,3 +57,5 @@ Drei weitere Personen tragen ihn.
 G5376 · Φίλιππος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Φίλιππος.
+
+Nature : personne

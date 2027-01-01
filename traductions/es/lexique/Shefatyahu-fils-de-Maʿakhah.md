@@ -1,4 +1,4 @@
-# Shəfatyāhū, hijo de Maʿăkhāh
+# ShəfatYāhū, hijo de Maʿăkhāh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) significa «**YHWH** ha juzgado», en el sentido de que hace justicia a alguien.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) significa «**YHWH** ha juzgado», en el sentido de que hace justicia a alguien.
 
 ## El jefe de Shimʿōn
 
-Shəfatyāhū dirige la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:16). Viene en segundo lugar en la lista, justo después de [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]], el jefe de [[Reʾuven|Řəʾūvén]]. El orden es el de los nacimientos: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] y [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son los dos primeros hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La lista termina con estas palabras: «*estos son los **sāřīm** de las tribus de [[Yisraʾel|Yisřāʾél]]*», es decir, sus jefes (*1 Crónicas* 27:22).
+ShəfatYāhū dirige la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:16). Viene en segundo lugar en la lista, justo después de [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]], el jefe de [[Reʾuven|Řəʾūvén]]. El orden es el de los nacimientos: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] y [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son los dos primeros hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La lista termina con estas palabras: «*estos son los **sāřīm** de las tribus de [[Yisraʾel|YisřāʾÉl]]*», es decir, sus jefes (*1 Crónicas* 27:22).
 
 ## Ver también
 
@@ -25,8 +25,8 @@ Su casa: [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh]], su padre.
 
 Otras dos personas lo llevan.
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū, arquero de Binyāmin]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū, hijo de Yəhōshāfāt]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū, arquero de Binyāmin]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū, hijo de Yəhōshāfāt]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · שְׁפַטְיָהוּ
 
 Varias personas llevan este nombre; el número 8203 es el de todas ellas.
+
+Nature : personne

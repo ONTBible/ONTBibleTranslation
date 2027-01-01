@@ -14,7 +14,7 @@ Man entblößt seinen Kopf. Der Nil zieht sich zurück und legt das Land frei, b
 
 ### Die Nacktheit, das Ohr, das Wort
 
-In der Septuaginta geben 57 von 66 verglichenen Stellen (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω) wieder, aufdecken. Das Hebräische bleibt bei der Geste des Körpers. Die *Tōřāh* verbietet, die Nacktheit eines nahen Verwandten aufzudecken (*Levitikus* 18:7). [[Yehonatan|Yəhōnāthān]] ist sicher, dass sein Vater nichts tun wird, ohne „sein Ohr aufzudecken“, also ohne es ihm zu sagen (*1. Samuel* 20:2). Und vom jungen [[Shemuʾel|Shəmūʾél]] steht geschrieben, dass „*der* **dāvāř** *von* **YHWH** *ihm noch nicht aufgedeckt war*“ (*1. Samuel* 3:7).
+In der Septuaginta geben 57 von 66 verglichenen Stellen (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω) wieder, aufdecken. Das Hebräische bleibt bei der Geste des Körpers. Die *Tōřāh* verbietet, die Nacktheit eines nahen Verwandten aufzudecken (*Levitikus* 18:7). [[Yehonatan|Yəhōnāthān]] ist sicher, dass sein Vater nichts tun wird, ohne „sein Ohr aufzudecken“, also ohne es ihm zu sagen (*1. Samuel* 20:2). Und vom jungen [[Shemuʾel|ShəmūʾÉl]] steht geschrieben, dass „*der* **dāvāř** *von* **YHWH** *ihm noch nicht aufgedeckt war*“ (*1. Samuel* 3:7).
 
 ==Ein und dasselbe Verb für ein Kleid, das man wegzieht, und für ein Wort, das **YHWH** gibt.==
 

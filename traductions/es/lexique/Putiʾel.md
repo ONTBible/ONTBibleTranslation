@@ -1,4 +1,4 @@
-# Pūtīʾél
+# PūtīʾÉl
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*Pūtīʾél* / פּוּטִיאֵל). No se sabe qué significa el principio de este nombre. El final es **ʾÉl**.
+(*PūtīʾÉl* / פּוּטִיאֵל). No se sabe qué significa el principio de este nombre. El final es **ʾÉl**.
 
 ## El padre de una novia sin nombre
 
-[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], hijo de [[ʾAharon|ʾAhăřon]], toma por **ʾishshāh** a «*una de las hijas de Pūtīʾél*» (*Éxodo* 6:25). El versículo no dice cómo se llama ella. Tampoco dice de qué tribu ni de qué país viene su padre, cuando todo ese pasaje clasifica a la gente por tribus.
+[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], hijo de [[ʾAharon|ʾAhăřon]], toma por **ʾishshāh** a «*una de las hijas de PūtīʾÉl*» (*Éxodo* 6:25). El versículo no dice cómo se llama ella. Tampoco dice de qué tribu ni de qué país viene su padre, cuando todo ese pasaje clasifica a la gente por tribus.
 
-Ella da a luz a [[Pinḥas|Pīnəḥās]], que será **kohén** a su vez. Pūtīʾél es, pues, su abuelo.
+Ella da a luz a [[Pinḥas|Pīnəḥās]], que será **kohén** a su vez. PūtīʾÉl es, pues, su abuelo.
 
 ## Cómo lo sabemos
 
@@ -26,3 +26,5 @@ Ella da a luz a [[Pinḥas|Pīnəḥās]], que será **kohén** a su vez. Pūtī
 ## Source
 
 6317 · פּוּטִיאֵל
+
+Nature : personne

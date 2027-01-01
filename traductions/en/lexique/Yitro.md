@@ -17,11 +17,11 @@ The same root also says ==what remains==: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov
 
 The text calls [[Mosheh|Moshèh]]'s father-in-law in several ways:
 
-- *Řəʿūʾél* — “friend of **ʾÉl**” — when [[Mosheh|Moshèh]] comes to his home (*Exodus* 2:18);
+- *ŘəʿūʾÉl* — “friend of **ʾÉl**” — when [[Mosheh|Moshèh]] comes to his home (*Exodus* 2:18);
 - *Yèthèř* then *Yithřō*, in the same verse (*Exodus* 4:18), and *Yithřō* after that (*Exodus* 3:1; 18);
-- and *Numbers* 10:29 names a [[Ḥovav|Ḥovāv]], “*son of Řəʿūʾél, the [[Midyan|Midyānī]], father-in-law of [[Mosheh|Moshèh]]*”.
+- and *Numbers* 10:29 names a [[Ḥovav|Ḥovāv]], “*son of ŘəʿūʾÉl, the [[Midyan|Midyānī]], father-in-law of [[Mosheh|Moshèh]]*”.
 
-Is this one man under several names, a title and a name, or two men of the same family? The word *ḥothén* usually means the father of the **ʾishshāh**; a related Arabic word means more broadly a relative by marriage. *Judges* 4:11 gives this title to [[Ḥovav|Ḥovāv]]. The ancients were already divided. Rashi counts seven names for a single man, then reports another opinion: *Řəʿūʾél* would be the father of *Yithřō*, for children also call their father's father “father”. Ibn Ezra follows this opinion, because of *Numbers* 10:29. ==The text does not settle it.==
+Is this one man under several names, a title and a name, or two men of the same family? The word *ḥothén* usually means the father of the **ʾishshāh**; a related Arabic word means more broadly a relative by marriage. *Judges* 4:11 gives this title to [[Ḥovav|Ḥovāv]]. The ancients were already divided. Rashi counts seven names for a single man, then reports another opinion: *ŘəʿūʾÉl* would be the father of *Yithřō*, for children also call their father's father “father”. Ibn Ezra follows this opinion, because of *Numbers* 10:29. ==The text does not settle it.==
 
 ## The well, then the flock
 
@@ -37,7 +37,7 @@ Then comes the verse that opens everything: “[[Mosheh|Moshèh]] *was* **řoʿ�
 
 Yithřō is ==**kohén** of [[Midyan|Midyān]]==. [[Midyan|Midyān]] is a son of [[ʾAvřāhām]] by [[Qeturah|Qətūřāh]] (*Genesis* 25:2): a relative, but outside the promise.
 
-He learns all that **YHWH** has done for [[Yisraʾel|Yisřāʾél]]. He comes into the desert, and brings back to [[Mosheh|Moshèh]] his wife and his two sons. The two men ask each other ==whether there is **shālōm**== (*Exodus* 18:7). [[Mosheh|Moshèh]] tells the story. And Yithřō says:
+He learns all that **YHWH** has done for [[Yisraʾel|YisřāʾÉl]]. He comes into the desert, and brings back to [[Mosheh|Moshèh]] his wife and his two sons. The two men ask each other ==whether there is **shālōm**== (*Exodus* 18:7). [[Mosheh|Moshèh]] tells the story. And Yithřō says:
 
 “*Endowed be* **YHWH**, *who has delivered you from the hand of [[Mitsrayim|Mitsřayim]]. Now I know that* **YHWH** *is greater than all the* **ʾĕlohīm**” (*Exodus* 18:10-11).
 
@@ -74,10 +74,12 @@ The other **kohén** who came from elsewhere: [[Malkī-Tsèdèq]]. His descendan
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Yithřō* appears in it nine times, all of them in *Exodus*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יֶתֶר and חֹתֵן: the remainder, the excess, the excellence; the wife's father, and the related Arabic word.
 - [The Babylonian Talmud, *Zevaḥim* 116a](https://www.halakhah.com/pdf/kodoshim/Zevachim.pdf): the discussion about when Yithřō arrives.
-- [Rashi, on *Exodus* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1): the seven names, and the opinion of those who make Řəʿūʾél the father of Yithřō. [Ibn Ezra, on *Exodus* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18): Řəʿūʾél is the grandfather of the girls, and Yithřō is Ḥovāv.
+- [Rashi, on *Exodus* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1): the seven names, and the opinion of those who make ŘəʿūʾÉl the father of Yithřō. [Ibn Ezra, on *Exodus* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18): ŘəʿūʾÉl is the grandfather of the girls, and Yithřō is Ḥovāv.
 
 ## Source
 
 3503 · יִתְרוֹ
 
 The dictionaries count under another number (3500) the form *Yèthèř* of *Exodus* 4:18, with the other men named Yèthèř.
+
+Nature : personne

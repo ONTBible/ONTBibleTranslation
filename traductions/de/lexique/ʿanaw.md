@@ -31,7 +31,7 @@ Die ONT behält dieses Bild. Wer gebeugt dasteht, ==richtet sich nicht auf, um s
 - „*Die **ʿănāwīm** werden in **YHWH** neue Freude finden*“ (*Jesaja* 29:19).
 - „**YHWH** *hat mich gesalbt, damit ich den **ʿănāwīm** die Botschaft bringe*“ (*Jesaja* 61:1).
 
-Die Mächtigen stoßen sie aus dem Weg (*Amos* 2:7). Und der König, der kommt, sagt [[Yeshaʿyahu|Yəshaʿyāhū]], „*wird mit Geradheit entscheiden für die **ʿănāwīm** der Erde*“ (*Jesaja* 11:4).
+Die Mächtigen stoßen sie aus dem Weg (*Amos* 2:7). Und der König, der kommt, sagt [[Yeshaʿyahu|YəshaʿYāhū]], „*wird mit Geradheit entscheiden für die **ʿănāwīm** der Erde*“ (*Jesaja* 11:4).
 
 ## Arm oder demütig?
 
@@ -58,7 +58,7 @@ Zwei Wörter also, fast Zwillinge, und ==derselbe gebeugte Rücken hinter beiden
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+ʿanaw · ʿanayw
 
 ## Source
 

@@ -24,7 +24,7 @@ Jahre später wird [[Dawid|Dāwid]] diese Knochen holen und sie in das Grab des 
 
 ## Eine Stadt, die niemand einnimmt
 
-Sie beherrscht den Durchgang zwischen dem Tal des [[Yarden|Yařdén]] und dem von [[Yizreʿeʾl|Yizřəʿèʾl]]. Sie wird [[Menashsheh|Mənashshèh]] gegeben. Aber ihre Einwohner, Leute von [[Kenaʿan|Kənaʿan]], haben mit Eisen beschlagene Wagen (*Josua* 17:16), und [[Menashsheh|Mənashshèh]] vertreibt sie nicht (*Richter* 1:27). Unter [[Shelomoh|Shəlomoh]] gehört sie zum Königreich, im Bezirk von [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1. Könige* 4:12).
+Sie beherrscht den Durchgang zwischen dem Tal des [[Yarden|Yařdén]] und dem von [[Yizreʿeʾl|YizřəʿÈʾl]]. Sie wird [[Menashsheh|Mənashshèh]] gegeben. Aber ihre Einwohner, Leute von [[Kenaʿan|Kənaʿan]], haben mit Eisen beschlagene Wagen (*Josua* 17:16), und [[Menashsheh|Mənashshèh]] vertreibt sie nicht (*Richter* 1:27). Unter [[Shelomoh|Shəlomoh]] gehört sie zum Königreich, im Bezirk von [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1. Könige* 4:12).
 
 ## Was der Hügel freigegeben hat
 
@@ -44,3 +44,5 @@ Der Sohn, der mit [[Shaʾul-fils-de-Qish|Shāʾūl]] gestorben ist: [[Yehonatan|
 ## Source
 
 1052 · בֵּית שְׁאָן
+
+Nature : lieu

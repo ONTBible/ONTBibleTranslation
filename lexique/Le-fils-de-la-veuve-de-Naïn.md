@@ -23,3 +23,5 @@ On l'emporte pour l'enterrer. Les tombes sont à l'extérieur, et le cortège pa
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

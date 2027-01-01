@@ -19,28 +19,28 @@ Als das Volk aus [[Bavel|Bāvèl]] zurückkehrt, zählt man die Familien. Die **
 
 ## Die, die in der Stadt bleiben
 
-Ein Mann aus dieser Familie, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], lässt sich in [[Yerushalayim|Yəřūshālayim]] nieder. Die beiden Listen der Bewohner führen seine Linie auf Pashḥūř zurück, Sohn von [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1. Chronik* 9:12 und *Nehemia* 11:12).
+Ein Mann aus dieser Familie, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]], lässt sich in [[Yerushalayim|Yəřūshālayim]] nieder. Die beiden Listen der Bewohner führen seine Linie auf Pashḥūř zurück, Sohn von [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]] (*1. Chronik* 9:12 und *Nehemia* 11:12).
 
 ## Sechs Ehen
 
-Zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sucht man die Männer, die Frauen aus anderen Völkern geheiratet haben. Sechs **kohănīm** aus dem Haus von Pashḥūř stehen auf der Liste. Der erste ist [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] (*Esra* 10:22).
+Zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sucht man die Männer, die Frauen aus anderen Völkern geheiratet haben. Sechs **kohănīm** aus dem Haus von Pashḥūř stehen auf der Liste. Der erste ist [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]] (*Esra* 10:22).
 
-Pashḥūř selbst lebte früher. Das Buch *Jeremia* spricht von einem [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], ebenfalls Sohn von [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]], vor der Einnahme der Stadt (*Jeremia* 21:1). Die Familie stammt vielleicht von ihm ab. Kein Vers behauptet es.
+Pashḥūř selbst lebte früher. Das Buch *Jeremia* spricht von einem [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], ebenfalls Sohn von [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]], vor der Einnahme der Stadt (*Jeremia* 21:1). Die Familie stammt vielleicht von ihm ab. Kein Vers behauptet es.
 
 ## Siehe auch
 
-Das Haus: [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]], der Vater.
+Das Haus: [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]], der Vater.
 
-Der Sohn: [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]].
+Der Sohn: [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, Sohn von ʾImméř]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, Sohn von Malkiyyāh, von Tsidqiyyāhū gesandt]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, Sohn von MalkiYYāh, von TsidqiYYāhū gesandt]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén, der die Verpflichtung besiegelt]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, Vater von Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, Vater von GədalYāhū]]
 
 ## Woher wir das wissen
 
@@ -54,3 +54,5 @@ Vier weitere Personen tragen ihn.
 — · פַּשְׁחוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6583 gehört ihnen allen.
+
+Nature : personne · peuple

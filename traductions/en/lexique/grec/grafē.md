@@ -13,7 +13,7 @@ A line that someone traces: (*grafē* / γραφή) is first of all a drawing, a
 
 ### The writings
 
-Here, the meaning has narrowed. All 49 uses point to writings that carry authority. In the plural, they are the writings of [[Yisraʾel|Yisřāʾél]] taken together. In the singular, it is most often one particular passage. In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just read [[Yeshaʿyahu|Yəshaʿyāhū]], and he says: “*Today this* grafē *is fulfilled in your ears*” (*Luke* 4:21).
+Here, the meaning has narrowed. All 49 uses point to writings that carry authority. In the plural, they are the writings of [[Yisraʾel|YisřāʾÉl]] taken together. In the singular, it is most often one particular passage. In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just read [[Yeshaʿyahu|YəshaʿYāhū]], and he says: “*Today this* grafē *is fulfilled in your ears*” (*Luke* 4:21).
 
 The Septuagint, the Greek translation of the Hebrew Bible, used this noun for (*kəthāv* / כְּתָב | *grafē* / γραφή), what is written, five times out of twelve, and three times for the verb *kāthav*, to write. There is nothing solemn in these words: they say that something is written.
 

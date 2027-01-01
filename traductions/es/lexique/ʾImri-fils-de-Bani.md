@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · אִמְרִי
 
 Varias personas llevan este nombre; el número 566 es el de todas ellas.
+
+Nature : personne

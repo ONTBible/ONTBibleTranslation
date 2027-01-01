@@ -9,7 +9,7 @@
 
 ## Diecisiete piezas de plata
 
-[[Yerushalayim|Yəřūshālayim]] está sitiada. El rey ha mandado encerrar a [[Yirmeyahu|Yiřməyāhū]]. Un primo viene a verlo y le propone que le compre un campo. [[Yirmeyahu|Yiřməyāhū]] lo compra: pesa la plata, diecisiete piezas, firma, llama a unos testigos (*Jeremías* 32:9-10).
+[[Yerushalayim|Yəřūshālayim]] está sitiada. El rey ha mandado encerrar a [[Yirmeyahu|YiřməYāhū]]. Un primo viene a verlo y le propone que le compre un campo. [[Yirmeyahu|YiřməYāhū]] lo compra: pesa la plata, diecisiete piezas, firma, llama a unos testigos (*Jeremías* 32:9-10).
 
 El verbo es *qānāh* (קָנָה): ==adquirir, comprar==. Es una palabra de mercado. Se *qānāh* un campo, un buey, una vasija de barro. Y hasta la sabiduría: «*Adquiere la* **ḥokhmāh**» (*Proverbios* 4:7).
 
@@ -35,7 +35,7 @@ El título ya lo conocían los vecinos. En Karatepe, en el mediodía de Turquía
 
 ## El buey conoce al suyo
 
-El libro de Isaías se abre casi con esta palabra: «*El buey conoce a su* qonéh, *y el asno el pesebre de su amo. [[Yisraʾel|Yisřāʾél]] no conoce*» (*Isaías* 1:3).
+El libro de Isaías se abre casi con esta palabra: «*El buey conoce a su* qonéh, *y el asno el pesebre de su amo. [[Yisraʾel|YisřāʾÉl]] no conoce*» (*Isaías* 1:3).
 
 El buey no ha leído a los estudiosos. ==Sabe de quién es, y quién le da de comer.==
 

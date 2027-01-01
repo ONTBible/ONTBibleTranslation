@@ -27,3 +27,5 @@ En la primera vuelta de [[Bavel|Bāvèl]], una familia Ḥāřīf contaba 112 ho
 — · חָרִיף
 
 El número 2756 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

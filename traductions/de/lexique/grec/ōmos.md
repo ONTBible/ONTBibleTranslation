@@ -12,7 +12,7 @@ Der Hirte hat sein verlorenes Tier wiedergefunden. „*Und wenn er es gefunden h
 
 Dort trägt man. Das zeigt auch die andere Stelle: Schreiber und [[Farisaioi|Pəřūshīm]] schnüren schwere Lasten „*und legen sie den Menschen auf die* ōmous, *sie selbst aber wollen sie nicht einmal mit dem Finger bewegen*“ (*Matthäus* 23:4).
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gebraucht es vor allem für (*kāthéf* / כָּתֵף | *ōmos* / ὦμος), „Schulter“: an 14 von 22 verglichenen Stellen. In *Exodus* 28:12 soll [[ʾAharon|ʾAhăřon]] auf seinen beiden Schultern zwei Steine mit den Namen der Söhne von [[Yisraʾel|Yisřāʾél]] vor **YHWH** tragen.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gebraucht es vor allem für (*kāthéf* / כָּתֵף | *ōmos* / ὦμος), „Schulter“: an 14 von 22 verglichenen Stellen. In *Exodus* 28:12 soll [[ʾAharon|ʾAhăřon]] auf seinen beiden Schultern zwei Steine mit den Namen der Söhne von [[Yisraʾel|YisřāʾÉl]] vor **YHWH** tragen.
 
 ## Woher wir das wissen
 

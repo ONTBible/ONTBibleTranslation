@@ -1,4 +1,4 @@
-# Gədalyāh, son of ʾĂmařyāh
+# GədalYāh, son of ʾĂmařYāh
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה). The name means “Yāh is great”. *Yāh* is a short form of **YHWH**.
+(*GədalYāh* / גְּדַלְיָה). The name means “Yāh is great”. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather
 
-Gədalyāh is the grandfather of [[Tsefanyah|Tsəfanyāh]]. He is named only once, in the first line of the book, between his son [[Kushi-fils-de-Gedalyah|Kūshī]] and his father [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]] (*Zephaniah* 1:1).
+GədalYāh is the grandfather of [[Tsefanyah|TsəfanYāh]]. He is named only once, in the first line of the book, between his son [[Kushi-fils-de-Gedalyah|Kūshī]] and his father [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]] (*Zephaniah* 1:1).
 
-[[Tsefanyah|Tsəfanyāh]] speaks under [[Yoʾshiyyahu|Yoʾshiyyāhū]]. So his grandfather probably lived under the long reign of [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], two kings earlier. This is a calculation: the text gives neither date, nor town, nor trade for him.
+[[Tsefanyah|TsəfanYāh]] speaks under [[Yoʾshiyyahu|YoʾshiYYāhū]]. So his grandfather probably lived under the long reign of [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], two kings earlier. This is a calculation: the text gives neither date, nor town, nor trade for him.
 
 ## See also
 
-House: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], the father.
+House: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]], the father.
 
 Son: [[Kushi-fils-de-Gedalyah|Kūshī]].
 
@@ -28,7 +28,7 @@ Son: [[Kushi-fils-de-Gedalyah|Kūshī]].
 
 One other person bears it.
 
-- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh, kohén of the family of Yéshūaʿ]]
+- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh, kohén of the family of Yéshūaʿ]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · גְּדַלְיָה
 
 Several people bear this name; the number 1436 belongs to all of them.
+
+Nature : personne

@@ -15,15 +15,15 @@
 
 Yishbaḥ es «*padre de [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*» (*1 Crónicas* 4:17). [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]] es una ciudad de las montañas de [[Yehudah|Yəhūdāh]]. Él es, pues, su fundador, o el antepasado de su gente. Más tarde fue dada a los **kohănīm**, los que sirven en el altar (*Josué* 21:14). [[Dawid|Dāwid]] le envió una parte de su botín (*1 Samuel* 30:28).
 
-El versículo dice «*ella concibió*» sin nombrar a la madre. Es probablemente [[Bityah|Bithyāh]], la hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]], a la que cita el versículo siguiente.
+El versículo dice «*ella concibió*» sin nombrar a la madre. Es probablemente [[Bityah|BithYāh]], la hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]], a la que cita el versículo siguiente.
 
 ## Ver también
 
-Sus padres: [[Mered|Mèřèd]], su padre, y [[Bityah|Bithyāh]], su madre.
+Sus padres: [[Mered|Mèřèd]], su padre, y [[Bityah|BithYāh]], su madre.
 
-Sus hermanos y hermanas: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|Yəqūthīʾél]].
+Sus hermanos y hermanas: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|YəqūthīʾÉl]].
 
-Su **ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Su **ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 Su hijo: [[Garmi|Gařmī]].
 
@@ -36,3 +36,5 @@ Su hijo: [[Garmi|Gařmī]].
 ## Source
 
 3431 · יִשְׁבַּח
+
+Nature : personne

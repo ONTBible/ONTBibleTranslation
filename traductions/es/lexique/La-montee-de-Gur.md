@@ -13,7 +13,7 @@
 
 ## Un carro perseguido
 
-[[Yehuʾ|Yéhūʾ]] acaba de matar de un flechazo a [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], el rey de [[Yisraʾel|Yisřāʾél]]. Con él estaba otro rey: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], rey de [[Yehudah|Yəhūdāh]]. Lo ve y huye en su carro.
+[[Yehuʾ|Yéhūʾ]] acaba de matar de un flechazo a [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], el rey de [[Yisraʾel|YisřāʾÉl]]. Con él estaba otro rey: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], rey de [[Yehudah|Yəhūdāh]]. Lo ve y huye en su carro.
 
 [[Yehuʾ|Yéhūʾ]] lo persigue y grita: «*¡A él también, hiéranlo!*». Es «*en la subida de [[Gur|Gūř]], que está cerca de* [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]» (*2 Reyes* 9:27). El hebreo conserva la orden, y no cuenta el golpe. Pero lo que sigue lo da a entender: el rey huye todavía hasta [[Megiddo|Məgiddō]], y ==allí muere==.
 
@@ -25,7 +25,7 @@ Cerca de [[Bilʿam-ville-de-Menashsheh|Yivləʿām]], que se sitúa a menos de u
 
 ## Ver también
 
-El que huye: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. El que lo persigue: [[Yehuʾ|Yéhūʾ]]. La ciudad vecina: [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. Un río lleva el mismo nombre en el *Ḥăzōn ʾAvřāhām*: [[Gur|el Gūř]].
+El que huye: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]. El que lo persigue: [[Yehuʾ|Yéhūʾ]]. La ciudad vecina: [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. Un río lleva el mismo nombre en el *Ḥăzōn ʾAvřāhām*: [[Gur|el Gūř]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ El que huye: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. El que lo persigue: [[
 ## Source
 
 1483 · גּוּר
+
+Nature : lieu

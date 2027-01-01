@@ -14,7 +14,7 @@
 
 ## El pozo al que se canta
 
-[[Yisraʾel|Yisřāʾél]] camina por el desierto, a oriente del mar de la Sal, un poco después del torrente de [[ʾArnon|ʾAřnōn]]. Esta vez nadie se queja de la sed. **YHWH** dice a [[Mosheh|Moshèh]]: «*Reúne al pueblo, para que yo les dé agua*» (*Números* 21:16). Y el pueblo canta. Le habla al pozo como a alguien:
+[[Yisraʾel|YisřāʾÉl]] camina por el desierto, a oriente del mar de la Sal, un poco después del torrente de [[ʾArnon|ʾAřnōn]]. Esta vez nadie se queja de la sed. **YHWH** dice a [[Mosheh|Moshèh]]: «*Reúne al pueblo, para que yo les dé agua*» (*Números* 21:16). Y el pueblo canta. Le habla al pozo como a alguien:
 
 «*¡Sube, pozo! ¡Respóndanle!*» (21:17).
 
@@ -39,3 +39,5 @@ Un hombre cuyo nombre viene de la misma palabra: [[Beʾeraʾ|Bəʾéřāʾ]]. El
 ## Source
 
 876 · בְּאֵר
+
+Nature : lieu

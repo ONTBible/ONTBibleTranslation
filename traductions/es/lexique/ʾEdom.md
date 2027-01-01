@@ -21,9 +21,9 @@ El nombre es antiguo. Un papiro de [[Mitsrayim|Mitsřayim]], de finales del sigl
 
 ## Lo que el corpus hace con él
 
-==Un hermano que tiene reyes antes que el otro.== *Génesis* 36 da la lista de los reyes que reinaron en ʾĔdōm «*antes de que ningún rey reinara sobre los hijos de [[Yisřāʾél]]*» (36:31). El libro no los maldice: los cuenta.
+==Un hermano que tiene reyes antes que el otro.== *Génesis* 36 da la lista de los reyes que reinaron en ʾĔdōm «*antes de que ningún rey reinara sobre los hijos de [[YisřāʾÉl]]*» (36:31). El libro no los maldice: los cuenta.
 
-==El camino negado.== En el desierto, [[Moshèh]] envía mensajeros (*malʾākhīm*) desde [[Qādésh]] al rey de ʾĔdōm: «*así habla tu hermano [[Yisřāʾél]]*» (*Números* 20:14). Solo pide pasar por el camino del rey, sin tocar los pozos. ʾĔdōm se niega, y sale a su encuentro en armas; [[Yisřāʾél]] da el rodeo.
+==El camino negado.== En el desierto, [[Moshèh]] envía mensajeros (*malʾākhīm*) desde [[Qādésh]] al rey de ʾĔdōm: «*así habla tu hermano [[YisřāʾÉl]]*» (*Números* 20:14). Solo pide pasar por el camino del rey, sin tocar los pozos. ʾĔdōm se niega, y sale a su encuentro en armas; [[YisřāʾÉl]] da el rodeo.
 
 ==La ley guarda el lazo.== «*No tendrás horror del ʾĂdomī, porque es tu hermano*» (*Deuteronomio* 23:8 (23:7)).
 
@@ -47,7 +47,7 @@ El hombre cuyo nombre lleva: [[ʿÉsāw]].
 
 Su montaña: [[Séʿīř]]. Sus casas: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] y [[ʿĂmāléq]].
 
-El hermano de enfrente: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]].
+El hermano de enfrente: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[YisřāʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -61,3 +61,5 @@ El hermano de enfrente: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél
 
 123 · אֱדוֹם
 G2401 · Ἰδουμαία
+
+Nature : personne · peuple · lieu

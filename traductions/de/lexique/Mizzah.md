@@ -13,9 +13,9 @@
 
 ## Der Letzte der vier
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] ist ein Sohn von [[ʿEsaw|ʿÉsāw]]. Seine Mutter, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], ist eine Tochter von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:3). Die Urgroßväter von Mizzāh sind also die beiden Söhne von [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] auf der Seite von [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|Yishmāʿéʾl]] auf der Seite von [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] ist ein Sohn von [[ʿEsaw|ʿÉsāw]]. Seine Mutter, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], ist eine Tochter von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 36:3). Die Urgroßväter von Mizzāh sind also die beiden Söhne von [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] auf der Seite von [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|YishmāʿÉʾl]] auf der Seite von [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] hat vier Söhne, und Mizzāh schließt die Liste ab (*Genesis* 36:13).
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] hat vier Söhne, und Mizzāh schließt die Liste ab (*Genesis* 36:13).
 
 ## Oberhaupt im Land ʾĔdōm
 
@@ -25,7 +25,7 @@ Die vier Brüder werden *ʾallūf*, Sippenoberhäupter: „*der ʾallūf [[Naḥ
 
 ## Siehe auch
 
-Das Haus: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], der Vater.
+Das Haus: [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], der Vater.
 
 Die Brüder: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] und [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 
@@ -38,3 +38,5 @@ Die Brüder: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel
 ## Source
 
 4199 · מִזָּה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay, son of Məshèlèmyāhū
+# ʾÈlYəhōʿénay, son of MəshèlèmYāhū
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) means “towards **YHWH** are my eyes”.
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי) means “towards **YHWH** are my eyes”.
 
 ## The last of the seven
 
-Seven sons surround [[Meshelemyahu|Məshèlèmyāhū]], and ʾÈlyəhōʿénay is the youngest (*1 Chronicles* 26:3). His name speaks of eyes. His work requires him to keep them open: the family watches over the gates of the house of **YHWH**. Another [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] lives centuries later. He brings two hundred men back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:4).
+Seven sons surround [[Meshelemyahu|MəshèlèmYāhū]], and ʾÈlYəhōʿénay is the youngest (*1 Chronicles* 26:3). His name speaks of eyes. His work requires him to keep them open: the family watches over the gates of the house of **YHWH**. Another [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] lives centuries later. He brings two hundred men back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:4).
 
 ## See also
 
-House: [[Meshelemyahu|Məshèlèmyāhū]], the father.
+House: [[Meshelemyahu|MəshèlèmYāhū]], the father.
 
-Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] and [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
+Brothers: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] and [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay, son of Zəřaḥyāh]]
+- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay, son of ZəřaḥYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · אֶלְיְהוֹעֵינַי
 
 Several people bear this name; the number 454 belongs to all of them.
+
+Nature : personne

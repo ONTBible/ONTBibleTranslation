@@ -2,7 +2,7 @@
 
 ## Am Brunnen, mittags
 
-Bei der Stadt [[Sukhar]], im Land von [[Shomron|Shoməřōn]], liegt der Brunnen von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], dem Vorfahren von [[Yisraʾel|Yisřāʾél]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat sich an den Rand gesetzt, müde vom Weg. Es ist ungefähr Mittag. Eine Frau kommt, um Wasser zu schöpfen. Der Text gibt ihren Namen nicht an.
+Bei der Stadt [[Sukhar]], im Land von [[Shomron|Shoməřōn]], liegt der Brunnen von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], dem Vorfahren von [[Yisraʾel|YisřāʾÉl]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat sich an den Rand gesetzt, müde vom Weg. Es ist ungefähr Mittag. Eine Frau kommt, um Wasser zu schöpfen. Der Text gibt ihren Namen nicht an.
 
 Er sagt zu ihr: „*Gib mir zu trinken*“ (*Johannes* 4:7). Sie wundert sich: „*Wie! Du, ein Yəhūdī, bittest mich um etwas zu trinken, mich, eine Frau aus [[Shomron|Shoməřōn]]?*“ (*Johannes* 4:9). Die beiden Völker verkehren nicht miteinander.
 
@@ -33,3 +33,5 @@ Die Leute gehen hinaus und kommen. Viele stützen sich auf [[Yeshuaʿ-de-Natsrat
 ## Source
 
 G4542 · Σαμαρῖτις
+
+Nature : personne

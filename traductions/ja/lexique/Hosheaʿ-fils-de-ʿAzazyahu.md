@@ -1,4 +1,4 @@
-# Hōshéaʿ（ホーシェーァʿ）、ʿĂzazyāhū（ʿア˘ザㇲ゙ヤーフー）の息子
+# Hōshéaʿ（ホーシェーァʿ）、ʿĂzazYāhū（ʿア˘ザㇲ゙ヤーフー）の息子
 
 ## 発音
 
@@ -19,13 +19,13 @@ Hōshéaʿ（ホーシェーァʿ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙�
 
 ## あわせて読む
 
-家：父[[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū]]（ʿア˘ザㇲ゙ヤーフー）。
+家：父[[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū]]（ʿア˘ザㇲ゙ヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ（ホーシェーァʿ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ（ホーシェーァʿ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ（ホーシェーァʿ）、ʾÉlāh（エーラ゚ー）の息子]]
 - [[Hosheaʿ|Hōshéaʿ（ホーシェーァʿ）、Bəʾéřī（ベ˘エーリー）の息子]]
 
@@ -40,3 +40,5 @@ Hōshéaʿ（ホーシェーァʿ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙�
 — · הוֹשֵׁעַ
 
 この名を持つ人は何人もいます。1954番は、その全員に共通の番号です。
+
+Nature : personne

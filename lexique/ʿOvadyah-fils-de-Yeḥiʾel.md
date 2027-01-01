@@ -1,4 +1,4 @@
-# ʿOvadyāh, fils de Yəḥīʾél
+# ʿOvadYāh, fils de YəḥīʾÉl
 
 ## Prononciation
 
@@ -10,30 +10,30 @@
 
 ## Le **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## À la tête de deux cent dix-huit hommes
 
-ʿOvadyāh, fils de [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], est l'un des chefs de famille que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] rassemble à [[Bavel|Bāvèl]] pour remonter à [[Yerushalayim|Yəřūshālayim]]. Il conduit la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]] : deux cent dix-huit hommes (*Esdras* 8:9).
+ʿOvadYāh, fils de [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl]], est l'un des chefs de famille que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] rassemble à [[Bavel|Bāvèl]] pour remonter à [[Yerushalayim|Yəřūshālayim]]. Il conduit la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]] : deux cent dix-huit hommes (*Esdras* 8:9).
 
-Un seul groupe est plus grand que le sien, celui de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], qui en compte trois cents. À eux deux, ils font plus du tiers des hommes de la liste.
+Un seul groupe est plus grand que le sien, celui de [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], qui en compte trois cents. À eux deux, ils font plus du tiers des hommes de la liste.
 
 ## Voir aussi
 
-Sa maison : [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]] son père.
+Sa maison : [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl]] son père.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, chef sous Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant de Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, deuxième des chefs de Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, fils d'ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, fils de Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, fils de Yizřaḥyāh]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén qui scelle l'engagement]]
-- [[ʿOvadyah|ʿOvadyāh, le nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, chef sous Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant de Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, deuxième des chefs de Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, fils d'ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, fils de ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, fils de YizřaḥYāh]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén qui scelle l'engagement]]
+- [[ʿOvadyah|ʿOvadYāh, le nāvīʾ]]
 
 ## D'où nous le savons
 
@@ -46,3 +46,5 @@ Huit autres personnes le portent.
 — · עֹבַדְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5662 est le leur à toutes.
+
+Nature : personne

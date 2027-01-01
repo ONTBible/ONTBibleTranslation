@@ -27,14 +27,14 @@
 
 另有八个人也叫这个名字。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařyāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|ʾĂmařYāh（阿˘玛尔雅¯°）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Bévay（贝瓦伊）家族的 Yəhōḥānān（耶荷¯海¯纳¯恩）]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（耶荷¯海¯纳¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）的军队首领]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），Tōviyyāh（托¯维伊雅¯°）的儿子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（耶荷¯海¯纳¯恩），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（耶荷¯海¯纳¯恩），TōviYYāh（托¯维伊雅¯°）的儿子]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（耶荷¯海¯纳¯恩），出席城墙庆典的人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），Yishmāʿéʾl（易什玛¯蔼′勒）的父亲]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（耶荷¯海¯纳¯恩），YishmāʿÉʾl（易什玛¯蔼′勒）的父亲]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（耶荷¯海¯纳¯恩），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@
 — · יְהוֹחָנָן
 
 叫这个名字的不止一个人；编号 3076 是他们共用的。
+
+Nature : personne

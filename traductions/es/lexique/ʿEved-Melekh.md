@@ -17,17 +17,17 @@
 
 ʿÈvèd Mèlèkh viene de [[Koush|Kūsh]], al mediodía de [[Mitsrayim|Mitsřayim]]. Es *sāřīs*, un hombre de confianza unido a la casa del **mèlèkh**; la palabra designa a menudo a un eunuco.
 
-Se entera de que han arrojado a [[Yirmeyahu|Yiřməyāhū]] a una cisterna. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] está sentado entonces en la puerta de [[Binyamin|Binyāmin]]. ʿÈvèd Mèlèkh sale del palacio y va a hablarle delante de todos: esos hombres han actuado mal, y [[Yirmeyahu|Yiřməyāhū]] va a morir de hambre allá abajo (*Jeremías* 38:9).
+Se entera de que han arrojado a [[Yirmeyahu|YiřməYāhū]] a una cisterna. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] está sentado entonces en la puerta de [[Binyamin|Binyāmin]]. ʿÈvèd Mèlèkh sale del palacio y va a hablarle delante de todos: esos hombres han actuado mal, y [[Yirmeyahu|YiřməYāhū]] va a morir de hambre allá abajo (*Jeremías* 38:9).
 
 ## Trapos bajo los brazos
 
 El **mèlèkh** le da treinta hombres. ʿÈvèd Mèlèkh pasa primero por un almacén del palacio. Toma allí trapos viejos y ropa gastada, y los hace bajar a la cisterna con unas cuerdas.
 
-«*Ponte estos trapos viejos bajo las axilas, por debajo de las cuerdas*» (*Jeremías* 38:12). ==Pensó que las cuerdas iban a cortarle la piel.== Tiran, y [[Yirmeyahu|Yiřməyāhū]] sube del barro.
+«*Ponte estos trapos viejos bajo las axilas, por debajo de las cuerdas*» (*Jeremías* 38:12). ==Pensó que las cuerdas iban a cortarle la piel.== Tiran, y [[Yirmeyahu|YiřməYāhū]] sube del barro.
 
 ## Una promesa para él solo
 
-[[Yirmeyahu|Yiřməyāhū]] recibe entonces una palabra para este hombre. La ciudad va a caer, y ʿÈvèd Mèlèkh lo verá. Pero no será entregado a los que teme, y no morirá por la espada. «*Tu **nèfèsh** será tu botín, porque confiaste en mí*» (*Jeremías* 39:18). La **nèfèsh** es la vida misma: la conservará.
+[[Yirmeyahu|YiřməYāhū]] recibe entonces una palabra para este hombre. La ciudad va a caer, y ʿÈvèd Mèlèkh lo verá. Pero no será entregado a los que teme, y no morirá por la espada. «*Tu **nèfèsh** será tu botín, porque confiaste en mí*» (*Jeremías* 39:18). La **nèfèsh** es la vida misma: la conservará.
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ El **mèlèkh** le da treinta hombres. ʿÈvèd Mèlèkh pasa primero por un alm
 ## Source
 
 5663 · עֶבֶד מֶלֶךְ
+
+Nature : personne

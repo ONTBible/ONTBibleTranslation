@@ -13,21 +13,21 @@
 
 ## 一个新的起点
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的名单从儿子到儿子往下写，每一代只写一个：[[Shallum-fils-de-Shaʾul|Shallum]]（沙勒鲁姆）、[[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆）、Mishmāʿ（米什玛¯鄂）。到这里它停了一下，又从他重新开始：“*Mishmāʿ（米什玛¯鄂）的儿子们*”（*历代志上* 4:25-26）。接下来是 [[Ḥammuʾel|Ḥammūʾél]]（海姆穆¯埃勒）、[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（扎克库¯尔）和 [[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的名单从儿子到儿子往下写，每一代只写一个：[[Shallum-fils-de-Shaʾul|Shallum]]（沙勒鲁姆）、[[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆）、Mishmāʿ（米什玛¯鄂）。到这里它停了一下，又从他重新开始：“*Mishmāʿ（米什玛¯鄂）的儿子们*”（*历代志上* 4:25-26）。接下来是 [[Ḥammuʾel|ḤammūʾÉl]]（海姆穆¯埃勒）、[[Zakkur-fils-de-Ḥammuʾel|Zakkūř]]（扎克库¯尔）和 [[Shimʿi-fils-de-Zakkur|Shimʿī]]（席姆依¯）。
 
-所以，这个支派想必有一支人，认 Mishmāʿ（米什玛¯鄂）作自己的祖先。[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）有个儿子也叫这个名字（*创世记* 25:14）。
+所以，这个支派想必有一支人，认 Mishmāʿ（米什玛¯鄂）作自己的祖先。[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）有个儿子也叫这个名字（*创世记* 25:14）。
 
 ## 另见
 
 家人：父亲 [[Mivsam-fils-de-Shallum|Mivsām]]（米弗萨¯姆）。
 
-儿子：[[Ḥammuʾel|Ḥammūʾél]]（海姆穆¯埃勒）。
+儿子：[[Ḥammuʾel|ḤammūʾÉl]]（海姆穆¯埃勒）。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ（米什玛¯鄂），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子]]
+- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ（米什玛¯鄂），YishmāʿÉʾl（易什玛¯蔼′勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · מִשְׁמָע
 
 叫这个名字的不止一个人；编号 4927 是他们共用的。
+
+Nature : personne

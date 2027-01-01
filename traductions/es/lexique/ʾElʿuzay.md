@@ -14,7 +14,7 @@
 
 ## Nombres que se responden
 
-En este versículo se nombra a cinco hombres de [[Binyamin|Binyāmin]], y ʾÈlʿūzay es el primero (*1 Crónicas* 12:6 (12:5)). Cuatro de esos nombres hablan de Dios. Es mi fuerza, dice este. Es dueño, dice [[Beʿalyah|Bəʿalyāh]]. Ha guardado, dice [[Shemaryahu|Shəmařyāhū]]. Ha juzgado, dice [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
+En este versículo se nombra a cinco hombres de [[Binyamin|Binyāmin]], y ʾÈlʿūzay es el primero (*1 Crónicas* 12:6 (12:5)). Cuatro de esos nombres hablan de Dios. Es mi fuerza, dice este. Es dueño, dice [[Beʿalyah|BəʿalYāh]]. Ha guardado, dice [[Shemaryahu|ShəmařYāhū]]. Ha juzgado, dice [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū]].
 
 Estos hombres vienen a [[Tsiqlag|Tsīqəlag]] a combatir por [[Dawid|Dāwid]]. Sus padres les habían puesto nombre mucho antes, sin saber de qué lado irían.
 
@@ -26,3 +26,5 @@ Estos hombres vienen a [[Tsiqlag|Tsīqəlag]] a combatir por [[Dawid|Dāwid]]. S
 ## Source
 
 498 · אֶלְעוּזַי
+
+Nature : personne

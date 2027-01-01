@@ -35,9 +35,9 @@ In den meisten deutschen Bibeln heißt es hier „als Mann und Frau“. Das klin
 
 Achte auf zwei kleine Wörter im selben Satz. Zuerst steht da „*ihn*“, dann „*sie*“. Der **ʾĀdām** ist einer, und er ist zwei. ==Der *tsèlèm* gehört nicht nur einem von beiden==: Der Satz sagt es von beiden zusammen, und der nächste Vers vertraut ihnen beiden die Erde an.
 
-## Ein seltsamer Satz von Yiřməyāhū
+## Ein seltsamer Satz von YiřməYāhū
 
-Außerhalb der *Tōřāh* steht das Wort nur ein einziges Mal, und niemand ist sicher, dass er die Stelle richtig versteht. [[Yirmeyahu|Yiřməyāhū]] kündigt dem Volk an, dass es zurückkehren wird, und fügt hinzu: „**YHWH** *hat Neues auf der **ʾèřèts** orchestriert: Eine nəqévāh wird einen **gèvèř** umgeben*“ (*Jeremia* 31:22).
+Außerhalb der *Tōřāh* steht das Wort nur ein einziges Mal, und niemand ist sicher, dass er die Stelle richtig versteht. [[Yirmeyahu|YiřməYāhū]] kündigt dem Volk an, dass es zurückkehren wird, und fügt hinzu: „**YHWH** *hat Neues auf der **ʾèřèts** orchestriert: Eine nəqévāh wird einen **gèvèř** umgeben*“ (*Jeremia* 31:22).
 
 Das Verb ist *bāřāʾ*, wie im ersten Kapitel. Aber neben der *nəqévāh* steht diesmal kein *zākhāř*, kein bloß männliches Wesen. Dort steht **gèvèř**, der starke Mann. ==Sie umgibt, und er wird umgeben.== Mehr sagt der Text dazu nicht.
 

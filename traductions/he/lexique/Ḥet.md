@@ -42,3 +42,5 @@
 ## Source
 
 2845 · חֵת
+
+Nature : personne

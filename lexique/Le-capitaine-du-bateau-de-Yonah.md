@@ -23,3 +23,5 @@ Le texte ne rapporte aucune réponse de [[Yonah|Yōnāh]]. Après cela, le capit
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

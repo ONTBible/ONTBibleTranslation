@@ -20,7 +20,7 @@
 
 Then [[Yosef-fils-de-Yaʿaqov|Yōséf]] brings them before him: the elder, [[Menashsheh-fils-de-Yosef|Mənashshèh]], towards the old man's right hand; the younger, ʾÈfřayim, towards his left. The old man ==crosses his hands== (*sikkél ʾèth-yādāw*). He lays the right on the head of ʾÈfřayim, “*who was the younger*”, and the left on [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Genesis 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] wants to correct the gesture. The father refuses: “*I know, my son, I know*” (Genesis 48:19).
 
-And he endows them: “*it is by you that [[Yisraʾel|Yisřāʾél]] will endow, saying: may **ʾĔlohīm** set you like ʾÈfřayim and like [[Menashsheh-fils-de-Yosef|Mənashshèh]]*” (Genesis 48:20). ==He puts ʾÈfřayim first.== Once again it is the younger who goes ahead — like [[Yitsḥāq]] ahead of [[Yishmaʿeʾl|Yishmāʿéʾl]], like [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ahead of [[ʿÉsāw]].
+And he endows them: “*it is by you that [[Yisraʾel|YisřāʾÉl]] will endow, saying: may **ʾĔlohīm** set you like ʾÈfřayim and like [[Menashsheh-fils-de-Yosef|Mənashshèh]]*” (Genesis 48:20). ==He puts ʾÈfřayim first.== Once again it is the younger who goes ahead — like [[Yitsḥāq]] ahead of [[Yishmaʿeʾl|YishmāʿÉʾl]], like [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ahead of [[ʿÉsāw]].
 
 ## A father in mourning
 
@@ -32,7 +32,7 @@ Then he goes to his wife, a son is born, and he names him [[Beriʿah-fils-d-ʾEf
 
 His elder brother: [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-The one who crosses his hands: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], whom the story here names [[Yisraʾel|Yisřāʾél]].
+The one who crosses his hands: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], whom the story here names [[Yisraʾel|YisřāʾÉl]].
 
 What his name will become: [[ʾÈfřayim]], the tribe, then the kingdom of the north.
 
@@ -48,3 +48,5 @@ The word that his **shém** carries: **ʿŏnī**, the bending of the land where 
 — · אֶפְרַיִם
 
 The name means the tribe and the kingdom far more often than the man they get it from.
+
+Nature : personne · peuple

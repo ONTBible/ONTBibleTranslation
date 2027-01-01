@@ -30,3 +30,5 @@ Shilshāh（シㇽ゚シャー）は、[[Tsofaḥ|Tsōfaḥ]]（ツォーファ�
 ## Source
 
 8030 · שִׁלְשָׁה
+
+Nature : personne

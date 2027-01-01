@@ -16,7 +16,7 @@ Dos hombres siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Él se vuelve y les pre
 
 ### Quién lo dice, y a quién
 
-Ocho de los quince usos están en *Juan*. Lo dicen unos discípulos, y también [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: «Rabbi, *tú eres el hijo* de **ʾĔlohīm**» (*Juan* 1:49). Una vez va dirigido a otro que no es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: son los discípulos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumerge, quienes llaman así a su maestro (*Juan* 3:26).
+Ocho de los quince usos están en *Juan*. Lo dicen unos discípulos, y también [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: «Rabbi, *tú eres el hijo* de **ʾĔlohīm**» (*Juan* 1:49). Una vez va dirigido a otro que no es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: son los discípulos de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumerge, quienes llaman así a su maestro (*Juan* 3:26).
 
 En *Mateo*, un solo hombre se lo dice a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], el que lo entrega. Lo dice en la mesa (*Mateo* 26:25), y luego en el momento del beso: «*Alégrate,* rabbi» (*Mateo* 26:49).
 

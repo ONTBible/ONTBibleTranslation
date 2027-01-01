@@ -29,7 +29,7 @@ Dann dreht sich der Satz um: „*Die* hōra *ist gekommen, dass der Menschensohn
 
 ### Was das Hebräische hineinlegt
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich 24 Stellen vergleichen. Vierzehn geben (*ʿéth* / עֵת | *hōra* / ὥρα) wieder, „die Zeit“, den Augenblick, in dem etwas eintritt. Dieses Wort steht bei [[Daniyyeʾl|Dāniyyéʾl]], als er erfährt, dass die Vision „*für den* ʿéth *des Endes*“ bestimmt ist (*Daniel* 8:17).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich 24 Stellen vergleichen. Vierzehn geben (*ʿéth* / עֵת | *hōra* / ὥρα) wieder, „die Zeit“, den Augenblick, in dem etwas eintritt. Dieses Wort steht bei [[Daniyyeʾl|DāniyyÉʾl]], als er erfährt, dass die Vision „*für den* ʿéth *des Endes*“ bestimmt ist (*Daniel* 8:17).
 
 Ein Brief hat einen ähnlichen Ausdruck: „*Kinder, es ist die letzte* hōra“ (*1. Johannes* 2:18).
 

@@ -33,13 +33,13 @@ Ils ont un reproche à faire. [[Mosheh|Moshèh]] avait promis un pays où coulen
 
 Sa maison : [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] son père.
 
-Ses frères : [[Datan|Dāthān]] et [[Nemuʾel|Nəmūʾél]].
+Ses frères : [[Datan|Dāthān]] et [[Nemuʾel|NəmūʾÉl]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, fils de Ḥīʾél]]
+- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, fils de ḤīʾÉl]]
 
 ## D'où nous le savons
 
@@ -52,3 +52,5 @@ Une autre personne le porte.
 — · אֲבִירָם
 
 Plusieurs personnes portent ce nom ; le numéro 48 est le leur à toutes.
+
+Nature : personne

@@ -8,13 +8,13 @@
 
 ## El **Shém**
 
-(*Néř* / נֵר). El nombre significa «lámpara». Los hombres de [[Dawid|Dāwid]] emplean esa palabra para él: no quieren que se apague «*la lámpara de [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 21:17).
+(*Néř* / נֵר). El nombre significa «lámpara». Los hombres de [[Dawid|Dāwid]] emplean esa palabra para él: no quieren que se apague «*la lámpara de [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 21:17).
 
 ## ¿Hermano de Qīsh, o su padre?
 
 Néř pertenece a la familia del primer **mèlèkh**, [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su lugar exacto es difícil de fijar, porque los libros no dicen lo mismo.
 
-En *1 Samuel* 14:51, [[Qish|Qīsh]] es el padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], y Néř el padre de [[ʾAvner|ʾAvnéř]]. Los dos parecen ser hijos de [[ʾAviʾel|ʾĂvīʾél]]. Néř es entonces el tío de [[Shaʾul-fils-de-Qish|Shāʾūl]].
+En *1 Samuel* 14:51, [[Qish|Qīsh]] es el padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], y Néř el padre de [[ʾAvner|ʾAvnéř]]. Los dos parecen ser hijos de [[ʾAviʾel|ʾĂvīʾÉl]]. Néř es entonces el tío de [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 Pero se lee en *1 Crónicas* 8:33 — «*Néř engendró a [[Qish|Qīsh]], y [[Qish|Qīsh]] engendró a [[Shaʾul-fils-de-Qish|Shāʾūl]]*». Esta vez, Néř es el abuelo. Otra lista coloca además a un Néř y a un Qīsh entre los hijos de un mismo hombre, en [[Givʿon|Givʿōn]] (*1 Crónicas* 9:36). Quizá hubo dos Néř en la familia. El texto no decide.
 
@@ -34,7 +34,7 @@ El nombre de Néř se lee también en las cuentas del santuario. [[ʾAvner|ʾAvn
 
 ## Ver también
 
-Su casa: [[ʾAviʾel|ʾĂvīʾél]], su padre; [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], quizá su madre.
+Su casa: [[ʾAviʾel|ʾĂvīʾÉl]], su padre; [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], quizá su madre.
 
 Su hermano: [[Qish|Qīsh]].
 
@@ -53,3 +53,5 @@ Su hijo: [[ʾAvner|ʾAvnéř]].
 — · נֵר
 
 El número 5369 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · כַּלְכֹּל
 
 Varias personas llevan este nombre; el número 3633 es el de todas ellas.
+
+Nature : personne

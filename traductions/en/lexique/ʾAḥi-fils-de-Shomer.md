@@ -27,7 +27,7 @@ Brothers: [[Rohgah|Řohgāh]], [[Ḥubbah|Ḥubbāh]] and [[ʾAram-fils-de-Shome
 
 One other person bears it.
 
-- [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī, son of ʿAvdīʾél]]
+- [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī, son of ʿAvdīʾÉl]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · אֲחִי
 
 Several people bear this name; the number 277 belongs to all of them.
+
+Nature : personne

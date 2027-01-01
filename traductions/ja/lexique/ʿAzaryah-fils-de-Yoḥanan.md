@@ -1,4 +1,4 @@
-# ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子
+# ʿĂzařYāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子
 
 ## 発音
 
@@ -10,15 +10,15 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿĂzařYāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## ただ一人、説明のついた人
 
-**kohănīm**（コハ˘ニーㇺ）の一覧は、父と息子を、ほとんど一言も加えずに並べていきます。ʿĂzařyāh（ʿア˘ザㇽヤー）まで来ると、立ち止まります。「[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）*が築いた[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の家で、**kohén**（コヘーン）を務めたのはこの人である*」（*歴代誌上* 5:36 (6:10)）。==この家とは、最初の神殿のことです。==
+**kohănīm**（コハ˘ニーㇺ）の一覧は、父と息子を、ほとんど一言も加えずに並べていきます。ʿĂzařYāh（ʿア˘ザㇽヤー）まで来ると、立ち止まります。「[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）*が築いた[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の家で、**kohén**（コヘーン）を務めたのはこの人である*」（*歴代誌上* 5:36 (6:10)）。==この家とは、最初の神殿のことです。==
 
 ## 彼か、その祖父か
 
-難しい点が一つ残ります。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の時代の**kohén**（コヘーン）は、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）の子孫の、別の[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]（ʿア˘ザㇽヤー）なのです（*列王記上* 4:2）。その人は、この人の[[ʿAzaryah-fils-d-ʾAḥimaʿats|祖父]]です（*歴代誌上* 5:35-36 (6:9-10)）。
+難しい点が一つ残ります。[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の時代の**kohén**（コヘーン）は、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）の子孫の、別の[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]]（ʿア˘ザㇽヤー）なのです（*列王記上* 4:2）。その人は、この人の[[ʿAzaryah-fils-d-ʾAḥimaʿats|祖父]]です（*歴代誌上* 5:35-36 (6:9-10)）。
 
 この説明はもともと祖父のことで、一行ずれてしまったのかもしれません。それとも、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）が死んだ後、孫がその神殿で務めた、と言いたいだけなのかもしれません。本文は決めていません。
 
@@ -30,22 +30,22 @@
 
 家：父[[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]]（ヨーʿハーナーン）。
 
-息子：[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（ア˘マㇽヤー）。
+息子：[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]]（ア˘マㇽヤー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh（ʿア˘ザㇽヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh（ʿア˘ザㇽヤー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 
@@ -58,3 +58,5 @@
 — · עֲזַרְיָה
 
 この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。
+
+Nature : personne

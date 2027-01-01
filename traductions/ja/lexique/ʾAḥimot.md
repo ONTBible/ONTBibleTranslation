@@ -32,3 +32,5 @@
 ## Source
 
 287 · אֲחִימוֹת
+
+Nature : personne

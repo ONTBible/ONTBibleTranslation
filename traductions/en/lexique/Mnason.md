@@ -27,3 +27,5 @@
 G3416 · Μνάσων
 
 This name comes to us only from the Greek of the New Testament: Μνάσων.
+
+Nature : personne

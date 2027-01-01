@@ -37,7 +37,7 @@ Otras siete personas lo llevan.
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh, hijo o hija de Nāḥōř]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh, mujer del padre de Givʿōn]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, hija de Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, madre de ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, madre de ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, padre o madre de Ḥānān]]
 
 ## Cómo lo sabemos
@@ -52,3 +52,5 @@ Otras siete personas lo llevan.
 — · מַעֲכָה
 
 Varias personas llevan este nombre; el número 4601 es el de todas ellas.
+
+Nature : personne

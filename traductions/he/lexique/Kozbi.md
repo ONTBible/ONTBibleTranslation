@@ -27,3 +27,5 @@
 ## Source
 
 3579 · כָּזְבִּי
+
+Nature : personne

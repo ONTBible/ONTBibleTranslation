@@ -13,7 +13,7 @@
 
 ## 绕城一圈的最后一道门
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）叫人重修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙。书里跟着一队一队的人，一段接一段，绕城走了一圈。Mifqād（米夫喀¯德）门差不多到最后才出现。在它对面干活的是 [[Malkiyyah-l-orfevre|Malkiyyāh]]（玛勒基伊雅¯°），做金匠的。他一直修到圣殿仆人和商人的房子，再修到城角的楼上房间（*尼希米记* 3:31）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）叫人重修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙。书里跟着一队一队的人，一段接一段，绕城走了一圈。Mifqād（米夫喀¯德）门差不多到最后才出现。在它对面干活的是 [[Malkiyyah-l-orfevre|MalkiYYāh]]（玛勒基伊雅¯°），做金匠的。他一直修到圣殿仆人和商人的房子，再修到城角的楼上房间（*尼希米记* 3:31）。
 
 再修一段，这一圈就完了：又回到羊门，当初就是从那里出发的（*尼希米记* 3:32）。
 
@@ -21,7 +21,7 @@
 
 ## 另见
 
-在对面修墙的人：[[Malkiyyah-l-orfevre|Malkiyyāh]]（玛勒基伊雅¯°）。主持工程的人：[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）。
+在对面修墙的人：[[Malkiyyah-l-orfevre|MalkiYYāh]]（玛勒基伊雅¯°）。主持工程的人：[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

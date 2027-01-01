@@ -31,3 +31,5 @@ He answers: “*Daughter, your **ʾĕmūnāh** has saved you. Go in peace, and b
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

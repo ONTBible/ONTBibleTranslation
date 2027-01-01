@@ -25,3 +25,5 @@
 ## Source
 
 5517 · סִיעֲהָא
+
+Nature : personne

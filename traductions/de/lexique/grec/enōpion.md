@@ -22,7 +22,7 @@ In diesem kleinen griechischen Wort lebt ein hebräischer Körper. In der Septua
 
 ### Vor dem, der regiert
 
-So dient das Wort für den, der vor einen Größeren tritt. „*Ich bin* [[Gavriʾel|Gavřīʾél]], *der* enōpion **ʾĔlohīm** *steht*“ (*Lukas* 1:19). In der Offenbarung brennen sieben Lampen „enōpion *dem Thron*“ (*Offenbarung* 4:5), und die vierundzwanzig Ältesten werfen dort ihre Kränze nieder.
+So dient das Wort für den, der vor einen Größeren tritt. „*Ich bin* [[Gavriʾel|GavřīʾÉl]], *der* enōpion **ʾĔlohīm** *steht*“ (*Lukas* 1:19). In der Offenbarung brennen sieben Lampen „enōpion *dem Thron*“ (*Offenbarung* 4:5), und die vierundzwanzig Ältesten werfen dort ihre Kränze nieder.
 
 Wenn [[Dawid|Dāwid]] sagt: „*Ich sah* **YHWH** *immerzu* enōpion *mir*“ (*Apostelgeschichte* 2:25), dann zitiert er *Psalmen* 16:8. Das Hebräische verwendet dort ein drittes Wort, *nègèd*, „gegenüber“.
 

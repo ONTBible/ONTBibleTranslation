@@ -1,4 +1,4 @@
-# Zəkhařyāh aus der Familie von ʿIddōʾ
+# ZəkhařYāh aus der Familie von ʿIddōʾ
 
 ## Aussprache
 
@@ -11,35 +11,35 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ist er der nāvīʾ?
 
-Die Familie von [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] dient im Heiligtum. Zur Zeit des Hohen **kohén** [[Yoyaqim|Yōyāqīm]] ist Zəkhařyāh ihr Oberhaupt (*Nehemia* 12:16).
+Die Familie von [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] dient im Heiligtum. Zur Zeit des Hohen **kohén** [[Yoyaqim|Yōyāqīm]] ist ZəkhařYāh ihr Oberhaupt (*Nehemia* 12:16).
 
-Ein Buch der Bibel trägt denselben Namen, das des [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. Er drängte das Volk, das Haus Gottes wieder aufzubauen, und auch er war aus der Familie eines [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Sacharja* 1:1). Name, Familie und Zeit passen zusammen. Es ist also möglich, dass der **nāvīʾ** und dieses Oberhaupt ein und dieselbe Person sind. Der Text bestätigt es nicht.
+Ein Buch der Bibel trägt denselben Namen, das des [[Zekharyah-le-naviʾ|nāvīʾ ZəkhařYāh]]. Er drängte das Volk, das Haus Gottes wieder aufzubauen, und auch er war aus der Familie eines [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Sacharja* 1:1). Name, Familie und Zeit passen zusammen. Es ist also möglich, dass der **nāvīʾ** und dieses Oberhaupt ein und dieselbe Person sind. Der Text bestätigt es nicht.
 
 ## Derselbe Name
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Ein Buch der Bibel trägt denselben Namen, das des [[Zekharyah-le-naviʾ|nāvī�
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

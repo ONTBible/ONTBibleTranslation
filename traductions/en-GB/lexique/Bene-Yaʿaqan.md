@@ -15,7 +15,7 @@
 
 ## A stop in the desert
 
-[[Yisraʾel|Yisřāʾél]] marches and camps, marches and camps. *Numbers* 33 keeps the list of the stops. There we read: “*They set out from [[Moserot|Moséřōth]] and camped at Bəné Yaʿăqān*” (*Numbers* 33:31). Then they set out again.
+[[Yisraʾel|YisřāʾÉl]] marches and camps, marches and camps. *Numbers* 33 keeps the list of the stops. There we read: “*They set out from [[Moserot|Moséřōth]] and camped at Bəné Yaʿăqān*” (*Numbers* 33:31). Then they set out again.
 
 *Deuteronomy* gives the name in full: Bəʾéřoth Bəné Yaʿăqān, “the wells of the sons of [[Yaʿaqan|Yaʿăqān]]” (*Deuteronomy* 10:6). ==So they were camping where a clan had water.==
 
@@ -32,3 +32,5 @@ The place has not been found.
 ## Source
 
 1142 · בְּנֵי יַעֲקָן
+
+Nature : peuple · lieu

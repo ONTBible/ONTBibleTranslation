@@ -16,13 +16,13 @@ Un nom transparent : **ʾÉl**, et *ʿāzař* (*ʿāzař* / עָזַר) — ==se
 
 Il est le troisième fils d'[[ʾAhăřon]] et d'[[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Exode* 6:23). Il n'était pas l'héritier.
 
-Les deux aînés, [[Nādāv]] et [[ʾĂvīhūʾ]], meurent devant **YHWH**. Le jour même, [[Mosheh|Moshèh]] dit à [[ʾAharon|ʾAhăřon]] et aux deux fils qui restent : ==ne défaites pas vos cheveux, ne déchirez pas vos vêtements==. Tout [[Yisraʾel|Yisřāʾél]] pleurera l'incendie ; eux ne sortiront pas de l'entrée de la tente, « *car l'huile de l'onction de* **YHWH** *est sur vous* » (*Lévitique* 10:6-7). Ce qui les retient de pleurer leurs frères, c'est la charge qu'ils portent déjà.
+Les deux aînés, [[Nādāv]] et [[ʾĂvīhūʾ]], meurent devant **YHWH**. Le jour même, [[Mosheh|Moshèh]] dit à [[ʾAharon|ʾAhăřon]] et aux deux fils qui restent : ==ne défaites pas vos cheveux, ne déchirez pas vos vêtements==. Tout [[Yisraʾel|YisřāʾÉl]] pleurera l'incendie ; eux ne sortiront pas de l'entrée de la tente, « *car l'huile de l'onction de* **YHWH** *est sur vous* » (*Lévitique* 10:6-7). Ce qui les retient de pleurer leurs frères, c'est la charge qu'ils portent déjà.
 
 Le texte ajoute plus loin : « *ils n'avaient pas de fils* » (*Nombres* 3:4). La charge descend donc jusqu'à lui et à [[ʾItamar|ʾĪthāmāř]], ==et ils l'exercent sous les yeux de leur père== — *ʿal-pəné [[ʾAharon|ʾAhăřon]] ʾăvīhèm*. Il reçoit aussi une garde : il est ==le chef des chefs de [[Léwī]]==, et il veille sur ceux qui gardent le **qodèsh** (*Nombres* 3:32).
 
 ## Les encensoirs
 
-Après la révolte de [[Qořaḥ]], deux cent cinquante hommes ont été consumés avec leurs encensoirs. ʾÈlʿāzāř ramasse ces encensoirs de bronze au milieu de l'incendie, et on les martèle en plaques pour recouvrir l'autel. ==Un souvenir pour les fils de [[Yisraʾel|Yisřāʾél]]== (*zikkāřōn* / זִכָּרוֹן) : que nul étranger à la semence d'[[ʾAharon|ʾAhăřon]] ne s'approche pour faire monter l'encens, « *et qu'il ne soit pas comme [[Qoraḥ|Qořaḥ]] et sa ʿédāh* » (*Nombres* 17:2-5 (16:37-40)).
+Après la révolte de [[Qořaḥ]], deux cent cinquante hommes ont été consumés avec leurs encensoirs. ʾÈlʿāzāř ramasse ces encensoirs de bronze au milieu de l'incendie, et on les martèle en plaques pour recouvrir l'autel. ==Un souvenir pour les fils de [[Yisraʾel|YisřāʾÉl]]== (*zikkāřōn* / זִכָּרוֹן) : que nul étranger à la semence d'[[ʾAharon|ʾAhăřon]] ne s'approche pour faire monter l'encens, « *et qu'il ne soit pas comme [[Qoraḥ|Qořaḥ]] et sa ʿédāh* » (*Nombres* 17:2-5 (16:37-40)).
 
 ## La montagne
 
@@ -38,9 +38,9 @@ Avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], il partage le pays (*Josué* 14:1)
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]] couché à la porte du riche (*Luc* 16:20) ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]], que décrit *Yōséf bén Mattithyāhū* (Josèphe).
+Le même **shém**, porté par d'autres : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]] couché à la porte du riche (*Luc* 16:20) ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]], que décrit *Yōséf bén MattithYāhū* (Josèphe).
 
-Les livres de *Shəmūʾél* le donnent encore au fils d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], mis à part pour garder le coffre de **YHWH** à [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), et à l'un des trois **gibbořīm** de [[Dāwid]], dont la main, fatiguée, ==colle à l'épée== — c'est le verbe **dāvaq** (*2 Samuel* 23:10).
+Les livres de *ShəmūʾÉl* le donnent encore au fils d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], mis à part pour garder le coffre de **YHWH** à [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), et à l'un des trois **gibbořīm** de [[Dāwid]], dont la main, fatiguée, ==colle à l'épée== — c'est le verbe **dāvaq** (*2 Samuel* 23:10).
 
 Sa maison : [[ʾAhăřon]] son père, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] sa mère, [[Nādāv]] et [[ʾĂvīhūʾ]] ses frères, [[Pinḥas|Pīnəḥās]] son fils.
 
@@ -75,3 +75,5 @@ Neuf autres personnes le portent.
 Plusieurs personnes portent ce nom ; le numéro 499 est le leur à toutes.
 
 Ce numéro vaut pour tous les porteurs du nom.
+
+Nature : personne

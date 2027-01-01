@@ -14,7 +14,7 @@
 
 ## Eine Familie ohne Papiere
 
-Bei der Rückkehr aus [[Bavel|Bāvèl]] muss man sagen, von welchem Haus man abstammt. Die Söhne von Nəqōdāʾ können es nicht. Ihnen geht es wie denen von [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]] und von [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] (*Esra* 2:59-60; *Nehemia* 7:62). Ein anderer [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] ist der Vorfahr von Dienern des Tempels (*Esra* 2:48). Das Buch sagt nicht, ob es zwischen ihnen eine Verbindung gibt.
+Bei der Rückkehr aus [[Bavel|Bāvèl]] muss man sagen, von welchem Haus man abstammt. Die Söhne von Nəqōdāʾ können es nicht. Ihnen geht es wie denen von [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]] und von [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] (*Esra* 2:59-60; *Nehemia* 7:62). Ein anderer [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] ist der Vorfahr von Dienern des Tempels (*Esra* 2:48). Das Buch sagt nicht, ob es zwischen ihnen eine Verbindung gibt.
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · נְקוֹדָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5353 gehört ihnen allen.
+
+Nature : personne

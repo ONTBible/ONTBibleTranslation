@@ -36,7 +36,7 @@ Follow the verb, because it goes far.
 
 - The river of [[Mitsrayim|Mitsřayim]] “*will swarm with frogs*”, right into [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]'s bed (*Exodus* 7:28 (8:3)).
 - After the waters, **ʾĔlohīm** says it to human beings, to [[Noaḥ]] and his sons: “*swarm over the **ʾèřèts***” (*Genesis* 9:7).
-- And *Exodus* opens with it. The sons of [[Yisraʾel|Yisřāʾél]] “*were fruitful, swarmed, became many*”, so much so that “*the **ʾèřèts** was filled with them*” (*Exodus* 1:7).
+- And *Exodus* opens with it. The sons of [[Yisraʾel|YisřāʾÉl]] “*were fruitful, swarmed, became many*”, so much so that “*the **ʾèřèts** was filled with them*” (*Exodus* 1:7).
 
 Said of people, “swarm” sounds like an insult in English, and the King James Version writes “increased abundantly” instead. But listen to the words around it. Be fruitful, become many, fill: these are the words of the fifth day. ==A people begins to grow like the waters of the beginning.==
 

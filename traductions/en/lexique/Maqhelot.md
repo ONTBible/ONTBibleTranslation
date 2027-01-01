@@ -14,7 +14,7 @@
 
 ## A stop in the desert
 
-[[Yisraʾel|Yisřāʾél]] walks from [[Mitsrayim|Mitsřayim]] to the plains of [[Moʾav|Mōʾāv]]. The book of *Numbers* notes each stop, one after another. For this one, it writes: “*They set out from [[Ḥaradah|Ḥăřādāh]], and they camped at Maqhéloth*” (*Numbers* 33:25). In the next verse, they have already left again for [[Taḥat-etape-du-desert|Taḥath]].
+[[Yisraʾel|YisřāʾÉl]] walks from [[Mitsrayim|Mitsřayim]] to the plains of [[Moʾav|Mōʾāv]]. The book of *Numbers* notes each stop, one after another. For this one, it writes: “*They set out from [[Ḥaradah|Ḥăřādāh]], and they camped at Maqhéloth*” (*Numbers* 33:25). In the next verse, they have already left again for [[Taḥat-etape-du-desert|Taḥath]].
 
 ==Three stops earlier, another name says almost the same thing==: [[Qehelatah|Qəhélāthāh]], which also comes from the word “assembly” (*Numbers* 33:22-23). The book tells nothing about these two stops. We do not know where Maqhéloth was.
 
@@ -31,3 +31,5 @@ The next stop: [[Taḥat-etape-du-desert|Taḥath]]. Two stops further on: [[Ter
 ## Source
 
 4722 · מַקְהֵלֹת
+
+Nature : lieu

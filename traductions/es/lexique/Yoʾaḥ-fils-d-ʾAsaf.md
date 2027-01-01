@@ -13,7 +13,7 @@
 
 ## El que conserva la memoria
 
-Yōʾāḥ es el *mazkīř* del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]: el hombre encargado de recordar los hechos y de dejar constancia de ellos. La palabra viene del verbo «acordarse».
+Yōʾāḥ es el *mazkīř* del **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]]: el hombre encargado de recordar los hechos y de dejar constancia de ellos. La palabra viene del verbo «acordarse».
 
 El ejército de [[ʾAssur|ʾAshshūř]] está ante [[Yerushalayim|Yəřūshālayim]]. Tres hombres salen a oírlo: el jefe del palacio, el escriba, y Yōʾāḥ (*2 Reyes* 18:18). Siempre se lo nombra el tercero.
 
@@ -50,3 +50,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָח
 
 Varias personas llevan este nombre; el número 3098 es el de todas ellas.
+
+Nature : personne

@@ -31,3 +31,5 @@
 ## Source
 
 5834 · עֶזְרָה
+
+Nature : personne

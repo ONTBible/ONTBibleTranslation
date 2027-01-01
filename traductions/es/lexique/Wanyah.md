@@ -27,3 +27,5 @@ El hombre es el séptimo de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿa
 ## Source
 
 2057 · וַנְיָה
+
+Nature : personne

@@ -32,7 +32,7 @@ Der Psalm nimmt also ==den Namen des Berges des Nachbargottes== und gibt ihn dem
 
 ### Der Name, den man fern von ihr singt
 
-Der Name steht ==kein einziges Mal in der *Tōřāh*==. Er lebt in den Psalmen, bei den **nəvīʾīm** — sechsundvierzigmal bei [[Yeshaʿyahu|Yəshaʿyāhū]] — und in den *Klageliedern*, wo er fünfzehnmal über einer Stadt in Trümmern wiederkehrt.
+Der Name steht ==kein einziges Mal in der *Tōřāh*==. Er lebt in den Psalmen, bei den **nəvīʾīm** — sechsundvierzigmal bei [[Yeshaʿyahu|YəshaʿYāhū]] — und in den *Klageliedern*, wo er fünfzehnmal über einer Stadt in Trümmern wiederkehrt.
 
 Und er überlebt das Exil wie ein Lied, das man zu singen verweigert: „*An den Flüssen von* [[Bāvèl]]… *weinten wir, als wir an Tsiyyōn dachten*“. Die Sieger verlangen: „*Singt uns eines der Lieder von Tsiyyōn*“ (*Psalmen* 137:1-3).
 
@@ -64,3 +64,5 @@ Der es einnimmt: [[Dāwid]]. Die es hielten: die [[Yevousi|Yəvūsī]].
 
 6726 · צִיּוֹן
 G4622 · Σιών
+
+Nature : lieu

@@ -16,7 +16,7 @@
 
 ## 一个没有离开的小王国
 
-Gəshūř（葛舒¯尔）是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）的一个王国，在 [[Yarden|Yařdén]]（雅尔代恩）穿过的那片湖以东，[[Bashan|Bāshān]]（巴¯沙¯恩）的边上。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）夺取了周围的土地，却没有赶走它：“*Gəshūř（葛舒¯尔）和* [[Maʿakhah-royaume-arameen|Maʿăkhāth]]（玛亚˘桦¯思）*住在* [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*中间，直到今天*”（*约书亚记* 13:13）。
+Gəshūř（葛舒¯尔）是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）的一个王国，在 [[Yarden|Yařdén]]（雅尔代恩）穿过的那片湖以东，[[Bashan|Bāshān]]（巴¯沙¯恩）的边上。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）夺取了周围的土地，却没有赶走它：“*Gəshūř（葛舒¯尔）和* [[Maʿakhah-royaume-arameen|Maʿăkhāth]]（玛亚˘桦¯思）*住在* [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*中间，直到今天*”（*约书亚记* 13:13）。
 
 [[Dawid|Dāwid]]（达¯威德）娶了 [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]]（玛亚˘桦¯°），她是 Gəshūř（葛舒¯尔）的 **mèlèkh**（麦列赫） [[Talmay-roi-de-Geshur|Talmay]]（塔勒玛伊）的女儿（*撒母耳记下* 3:3）。
 
@@ -50,3 +50,5 @@ Gəshūř（葛舒¯尔）是 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）的一个�
 ## Source
 
 1650 · גְּשׁוּר
+
+Nature : peuple · lieu

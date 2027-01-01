@@ -23,7 +23,7 @@ Genauso erzählt [[Stefanos]] von den Aufbrüchen von [[ʾAvraham|ʾAvřāhām]]
 
 ### Vom Ort zur Zeit
 
-Einmal gibt es keinen Weg. [[Shaʾul-de-Tarsos|Shāʾūl]] fasst die Geschichte von [[Yisraʾel|Yisřāʾél]] zusammen: Es gab Richter, bis zu [[Shemuʾel|Shəmūʾél]]. „Kakeithen *verlangten sie einen König*“ (*Apostelgeschichte* 13:21). „Von dort“ bedeutet hier „von da an“.
+Einmal gibt es keinen Weg. [[Shaʾul-de-Tarsos|Shāʾūl]] fasst die Geschichte von [[Yisraʾel|YisřāʾÉl]] zusammen: Es gab Richter, bis zu [[Shemuʾel|ShəmūʾÉl]]. „Kakeithen *verlangten sie einen König*“ (*Apostelgeschichte* 13:21). „Von dort“ bedeutet hier „von da an“.
 
 ## Woher wir das wissen
 

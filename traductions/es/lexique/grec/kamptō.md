@@ -10,7 +10,7 @@ El carretero curva la madera para hacer con ella el borde de un carro. El conduc
 
 La *Bəřīth Ḥădāshāh* solo dobla rodillas, y siempre para el homenaje. **ʾĔlohīm** se reservó siete mil hombres «*que no han* doblado *la rodilla ante* [[Baʿal]]» (*Romanos* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «doblo *mis rodillas ante el Padre*» (*Efesios* 3:14).
 
-Dos veces retoma una palabra de [[Yeshaʿyahu|Yəshaʿyāhū]], «*ante mí se* doblará *toda rodilla*» (*Romanos* 14:11). El hebreo tiene ahí el verbo *kāřaʿ*, «inclinarse» (*Isaías* 45:23), el mismo que para los siete mil (*1 Reyes* 19:18). En la carta a los Filipenses, toda rodilla se dobla en el **shém** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Filipenses* 2:10).
+Dos veces retoma una palabra de [[Yeshaʿyahu|YəshaʿYāhū]], «*ante mí se* doblará *toda rodilla*» (*Romanos* 14:11). El hebreo tiene ahí el verbo *kāřaʿ*, «inclinarse» (*Isaías* 45:23), el mismo que para los siete mil (*1 Reyes* 19:18). En la carta a los Filipenses, toda rodilla se dobla en el **shém** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Filipenses* 2:10).
 
 ## Cómo lo sabemos
 

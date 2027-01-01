@@ -22,7 +22,7 @@
 
 到了 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）的儿子 [[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）的时候，一切都变了。他们和 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）一起上到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°），把王的家搬空，又掳走他的妻子和儿子，只剩下最小的一个（*历代志下* 21:16-17）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）重修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的时候，他们当中有一个人，[[Geshem|Gèshèm]]（革榭姆），和 [[Sanvallat|Sanvallat]]（萨恩瓦勒拉特）、[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（托¯维伊雅¯°）一起嘲笑他（*尼希米记* 2:19）。城墙越来越高，怒气也越来越大（*尼希米记* 4:1 (4:7)）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）重修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的时候，他们当中有一个人，[[Geshem|Gèshèm]]（革榭姆），和 [[Sanvallat|Sanvallat]]（萨恩瓦勒拉特）、[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（托¯维伊雅¯°）一起嘲笑他（*尼希米记* 2:19）。城墙越来越高，怒气也越来越大（*尼希米记* 4:1 (4:7)）。
 
 ## 在希腊文里
 
@@ -47,3 +47,5 @@
 
 6163 · עַרְבִי
 G688 · Ἀραβία
+
+Nature : peuple

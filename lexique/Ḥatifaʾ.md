@@ -24,3 +24,5 @@ Les [[Netinim|nəthīnīm]], les serviteurs « donnés » au temple, sont comp
 ## Source
 
 2412 · חֲטִיפָא
+
+Nature : personne

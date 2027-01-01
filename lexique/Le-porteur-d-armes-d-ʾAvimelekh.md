@@ -27,3 +27,5 @@ Son maître : [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]].
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

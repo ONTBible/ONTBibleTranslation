@@ -11,7 +11,7 @@
 
 They bring [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*a man who is deaf and* mogilalon”, and they beg him to lay his hand on him (*Mark* 7:32). The word (*mogilalos* / μογιλάλος) joins *mogis*, “with difficulty”, and the idea of speaking. The man has speech, but ==it comes out badly==. What follows points this way: once healed, “*he was speaking correctly*” (*Mark* 7:35).
 
-The Septuagint, the Greek translation of the Hebrew Bible, has this word only once, where [[Yeshaʿyahu|Yəshaʿyāhū]] announces that the tongue of the mute will shout for joy (*Isaiah* 35:6). Mark may be thinking of it.
+The Septuagint, the Greek translation of the Hebrew Bible, has this word only once, where [[Yeshaʿyahu|YəshaʿYāhū]] announces that the tongue of the mute will shout for joy (*Isaiah* 35:6). Mark may be thinking of it.
 
 ## How we know this
 

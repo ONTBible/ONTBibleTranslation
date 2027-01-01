@@ -1,4 +1,4 @@
-# Mattanyāh（マッタンヤー）、賛美を歌い始める人
+# MattanYāh（マッタンヤー）、賛美を歌い始める人
 
 ## 発音
 
@@ -10,17 +10,17 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mattanyāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
+(*MattanYāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 歌いはじめる人
 
-Mattanyāh（マッタンヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の者で、[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（アーサーㇷ）の歌い手の一族です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます（*歴代誌上* 9:15）。人々が祈るとき、始まりの合図をするのは彼です。彼は「*始めるための長*」、賛美を歌いだす人です（*ネヘミヤ記* 11:17）。==ほかの人々は、彼の声を待っています。==[[Baqbuqyah|Baqbuqyāh]]（バʿㇰブʿㇰヤー）がその次で、「*兄弟たちの中の第二の者*」です。
+MattanYāh（マッタンヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の者で、[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（アーサーㇷ）の歌い手の一族です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいます（*歴代誌上* 9:15）。人々が祈るとき、始まりの合図をするのは彼です。彼は「*始めるための長*」、賛美を歌いだす人です（*ネヘミヤ記* 11:17）。==ほかの人々は、彼の声を待っています。==[[Baqbuqyah|BaqbuqYāh]]（バʿㇰブʿㇰヤー）がその次で、「*兄弟たちの中の第二の者*」です。
 
 ## ほかの二つの一覧
 
-ある一覧は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の名を挙げています。そこでは、Mattanyāh（マッタンヤー）という人が、兄弟たちとともに賛美の歌を受け持っています（*ネヘミヤ記* 12:8）。
+ある一覧は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の名を挙げています。そこでは、MattanYāh（マッタンヤー）という人が、兄弟たちとともに賛美の歌を受け持っています（*ネヘミヤ記* 12:8）。
 
-別の一覧は、Mattanyāh（マッタンヤー）と[[Baqbuqyah|Baqbuqyāh]]（バʿㇰブʿㇰヤー）を門番の中に数えています。二人は、門のそばの倉を守ります（*ネヘミヤ記* 12:25）。
+別の一覧は、MattanYāh（マッタンヤー）と[[Baqbuqyah|BaqbuqYāh]]（バʿㇰブʿㇰヤー）を門番の中に数えています。二人は、門のそばの倉を守ります（*ネヘミヤ記* 12:25）。
 
 名も、隣にいる人も同じです。けれども、これらの一覧は、みな同じ時代のことを言っているわけではありません。長く生きた、ただ一人の人なのでしょうか。それとも、祖先の名を残しつづける一族なのでしょうか。本文は語っていません。
 
@@ -32,13 +32,13 @@ Mattanyāh（マッタンヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の�
 
 ほかに7人がこの名を持っています。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（マッタンヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の父]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh（マッタンヤー）、YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -52,3 +52,5 @@ Mattanyāh（マッタンヤー）は[[Lewi|Léwī]]（レ゚ーウィー）の�
 — · מַתַּנְיָה
 
 この名を持つ人は何人もいます。4983番は、その全員に共通の番号です。
+
+Nature : personne

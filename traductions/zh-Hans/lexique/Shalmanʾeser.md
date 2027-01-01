@@ -16,7 +16,7 @@
 
 ## 不再送来的贡物
 
-Shalmanʾèsèř（沙勒玛恩艾赛尔）是 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的 **mèlèkh**（麦列赫）。他进军攻打 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（荷¯谢娅鄂），[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（荷¯谢娅鄂）就作了他的臣仆，向他进贡（*列王纪下* 17:3）。有一年，贡物没有来。他得知 [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（荷¯谢娅鄂）向 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）求助，就把他关了起来。
+Shalmanʾèsèř（沙勒玛恩艾赛尔）是 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的 **mèlèkh**（麦列赫）。他进军攻打 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（荷¯谢娅鄂），[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（荷¯谢娅鄂）就作了他的臣仆，向他进贡（*列王纪下* 17:3）。有一年，贡物没有来。他得知 [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（荷¯谢娅鄂）向 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）求助，就把他关了起来。
 
 ## 在 Shoməřōn（硕默啰¯恩）城下三年
 
@@ -33,3 +33,5 @@ Shalmanʾèsèř（沙勒玛恩艾赛尔）是 [[ʾAssur|ʾAshshūř]]（阿什�
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

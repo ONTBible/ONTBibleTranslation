@@ -58,3 +58,5 @@ That is why the name here keeps the form given by the translations from the Slav
 — · *(no Hebrew text has it)*
 
 The name comes to us only from Church Slavonic, an old language of Russia and the Balkans, which has it from a lost Greek text. No Hebrew text has it: so it has no number, and to write it in Hebrew would be to invent it.
+
+Nature : dieu

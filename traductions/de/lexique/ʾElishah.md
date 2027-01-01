@@ -16,9 +16,9 @@ Nicht alle sind dieser Meinung. Flavius Josephus dachte an die Äolier, das sind
 
 ## Die Farbe des Schiffes
 
-*Yəḥèzqéʾl* besingt die Stadt [[Tsor|Tsoř]] wie ein prächtiges Schiff, kurz bevor er sie untergehen lässt. Jedes Volk hat ein Teil geliefert. Das Segel ist aus Leinen aus [[Mitsrayim|Mitsřayim]]. Und das Tuch, das über das Deck gespannt ist? „*Violett und Purpur von den Inseln von ʾĔlīshāh bedeckten dich*“ (*Ezechiel* 27:7).
+*YəḥèzqÉʾl* besingt die Stadt [[Tsor|Tsoř]] wie ein prächtiges Schiff, kurz bevor er sie untergehen lässt. Jedes Volk hat ein Teil geliefert. Das Segel ist aus Leinen aus [[Mitsrayim|Mitsřayim]]. Und das Tuch, das über das Deck gespannt ist? „*Violett und Purpur von den Inseln von ʾĔlīshāh bedeckten dich*“ (*Ezechiel* 27:7).
 
-Die beiden Wörter sind *təkhélèth*, ein violettes Blau, und *ʾařgāmān*, ein Purpurrot. ==[[Yisraʾel|Yisřāʾél]] verwendet dieselben beiden Farben für die Wohnung, die es in der Wüste baut== (*Exodus* 26:1). Sie schmückten also ein Heiligtum, und hier ein Schiff von Händlern.
+Die beiden Wörter sind *təkhélèth*, ein violettes Blau, und *ʾařgāmān*, ein Purpurrot. ==[[Yisraʾel|YisřāʾÉl]] verwendet dieselben beiden Farben für die Wohnung, die es in der Wüste baut== (*Exodus* 26:1). Sie schmückten also ein Heiligtum, und hier ein Schiff von Händlern.
 
 ## Siehe auch
 
@@ -36,3 +36,5 @@ Im selben Lied über [[Tsor|Tsoř]]: [[ʾArwadi|ʾAřwādī]] an den Rudern, [[T
 ## Source
 
 473 · אֱלִישָׁה
+
+Nature : personne · lieu

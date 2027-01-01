@@ -12,7 +12,7 @@ So kann das Anhalten selbst heißen oder der Ort, an dem man anhält: (*katapaus
 
 ### Eine Ruhe, in die man hineingeht
 
-Im Brief an die Hebräer „geht man hinein“ in die *katapausis*. Der Verfasser geht von einem Psalm aus, in dem **YHWH** von der Generation der Wüste spricht: „*sie werden nicht in meine* katapausis *hineingehen*“ (*Hebräer* 3:11). Das Hebräische sagt in *Psalmen* 95:11 (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), die Ruhe. *Deuteronomium* 12:9 verwendet dieses Wort für das Land, in dem [[Yisraʾel|Yisřāʾél]] noch nicht angekommen ist.
+Im Brief an die Hebräer „geht man hinein“ in die *katapausis*. Der Verfasser geht von einem Psalm aus, in dem **YHWH** von der Generation der Wüste spricht: „*sie werden nicht in meine* katapausis *hineingehen*“ (*Hebräer* 3:11). Das Hebräische sagt in *Psalmen* 95:11 (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), die Ruhe. *Deuteronomium* 12:9 verwendet dieses Wort für das Land, in dem [[Yisraʾel|YisřāʾÉl]] noch nicht angekommen ist.
 
 Der Brief schließt daraus, dass das Versprechen, dort hineinzugehen, noch gilt (*Hebräer* 4:1).
 

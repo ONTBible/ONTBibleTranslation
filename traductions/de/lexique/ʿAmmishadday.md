@@ -34,3 +34,5 @@ Der Sohn: [[ʾAḥiʿezer-fils-de-ʿAmmishadday|ʾĂḥīʿèzèř]].
 ## Source
 
 5996 · עַמִּישַׁדָּי
+
+Nature : personne

@@ -51,3 +51,5 @@
 ## Source
 
 2983 · הַיְבוּסִי
+
+Nature : peuple

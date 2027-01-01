@@ -8,7 +8,7 @@
 
 Wagen heißt im Griechischen *tolmaō*. Mit *apo* davor bedeutet (*apotolmaō* / ἀποτολμάω), dass man es ganz und gar wagt, dass man es darauf ankommen lässt.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lässt zwei Zeugen nacheinander sprechen. Zuerst [[Mosheh|Moshèh]]. Dann: „[[Yeshaʿyahu|Yəshaʿyāhū]] *wagt es und sagt: Ich bin von denen gefunden worden, die mich nicht suchten*“ (*Römer* 10:20). Der Satz kommt aus *Jesaja* 65:1, wo das Hebräische dann von einem **gōy** spricht, der nicht mit dem **shém** dessen gerufen war, der da redet.
+[[Shaʾul-de-Tarsos|Shāʾūl]] lässt zwei Zeugen nacheinander sprechen. Zuerst [[Mosheh|Moshèh]]. Dann: „[[Yeshaʿyahu|YəshaʿYāhū]] *wagt es und sagt: Ich bin von denen gefunden worden, die mich nicht suchten*“ (*Römer* 10:20). Der Satz kommt aus *Jesaja* 65:1, wo das Hebräische dann von einem **gōy** spricht, der nicht mit dem **shém** dessen gerufen war, der da redet.
 
 ## Woher wir das wissen
 

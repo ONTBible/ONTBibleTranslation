@@ -22,7 +22,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 54 of the 70 uses 
 
 ### The road
 
-A voice cries out in the wilderness: “Hetoimasate *the road of* **YHWH**” (*Mark* 1:3). This verse comes from [[Yeshaʿyahu|Yəshaʿyāhū]], and there the Hebrew uses a different verb, *pannū* (*Isaiah* 40:3).
+A voice cries out in the wilderness: “Hetoimasate *the road of* **YHWH**” (*Mark* 1:3). This verse comes from [[Yeshaʿyahu|YəshaʿYāhū]], and there the Hebrew uses a different verb, *pannū* (*Isaiah* 40:3).
 
 ## How we know this
 

@@ -16,7 +16,7 @@ La *Tōřāh* conoce uno, los libros de los Reyes otro, las Crónicas dos más.
 
 ## El hijo mayor de ʾAhăřon
 
-Es el primogénito de [[ʾAhăřon]] y de [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Éxodo* 6:23), y ==casi nunca aparece sin su hermano [[ʾĂvīhūʾ]]==. Al pie de la montaña, suben los dos con [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y setenta ancianos. El texto dice lo que ven: «*vieron al **ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]]; bajo sus pies, como una obra de losas de zafiro, como los propios **shāmayim** en pureza*». Y añade: ==sobre esos jefes no extendió la mano==. «*Contemplaron a* **ʾĔlohīm** *y comieron, y bebieron*» (*Éxodo* 24:9-11).
+Es el primogénito de [[ʾAhăřon]] y de [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Éxodo* 6:23), y ==casi nunca aparece sin su hermano [[ʾĂvīhūʾ]]==. Al pie de la montaña, suben los dos con [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y setenta ancianos. El texto dice lo que ven: «*vieron al **ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]]; bajo sus pies, como una obra de losas de zafiro, como los propios **shāmayim** en pureza*». Y añade: ==sobre esos jefes no extendió la mano==. «*Contemplaron a* **ʾĔlohīm** *y comieron, y bebieron*» (*Éxodo* 24:9-11).
 
 *Wa-yèḥĕzū*, contemplaron: es el verbo del **ḥozèh**, el que ve lo que permanece velado. ==Nādāv es de los que vieron, y que comieron después.==
 
@@ -33,13 +33,13 @@ La escena cambia enseguida. Nādāv y [[ʾAvihuʾ|ʾĂvīhūʾ]] toman cada uno 
 ==El texto no dice en qué era extraño el fuego==, más allá de esa frase. Los antiguos maestros buscaron, y nada confirma sus respuestas:
 
 - un fuego tomado de otro lugar que no era el altar, de un simple fogón; una entrada hasta el fondo del santuario; una ofrenda que nadie había pedido (*Wa-yiqřāʾ Řabbāh* 20:8);
-- la embriaguez, porque la ley sobre el vino viene unos versículos más adelante (*Levítico* 10:9): es lo que decía Rabbi Yishmāʿéʾl, a quien cita Rashi.
+- la embriaguez, porque la ley sobre el vino viene unos versículos más adelante (*Levítico* 10:9): es lo que decía Rabbi YishmāʿÉʾl, a quien cita Rashi.
 
 Lo que dice, lo dice dos veces. *Números* 3:4 — «*no tenían hijos*». Y *Levítico* 16:1 abre con ellos la ley de *Yōm ha-Kippuřīm*: «*después de la muerte de los dos hijos de [[ʾAharon|ʾAhăřon]], cuando se acercaron ante* **YHWH** *y murieron*». El rito que regula el acercamiento comienza por los que murieron al acercarse.
 
-## El rey de Yisřāʾél
+## El rey de YisřāʾÉl
 
-Otro [[Nadav-fils-de-Yarovʿam|Nādāv]], hijo de [[Yarovʿam|Yāřovʿām]], reina dos años sobre [[Yisřāʾél]] después de la separación de los reinos. Mientras asedia una ciudad de los [[Pelishtim|Pəlishtīm]], [[Baʿshaʾ|Baʿshāʾ]], de la casa de [[Yissākhāř]], conspira contra él y lo mata, y luego extermina a toda la casa de [[Yarovʿam|Yāřovʿām]] (*1 Reyes* 15:25-30).
+Otro [[Nadav-fils-de-Yarovʿam|Nādāv]], hijo de [[Yarovʿam|Yāřovʿām]], reina dos años sobre [[YisřāʾÉl]] después de la separación de los reinos. Mientras asedia una ciudad de los [[Pelishtim|Pəlishtīm]], [[Baʿshaʾ|Baʿshāʾ]], de la casa de [[Yissākhāř]], conspira contra él y lo mata, y luego extermina a toda la casa de [[Yarovʿam|Yāřovʿām]] (*1 Reyes* 15:25-30).
 
 Otros dos Nādāv aparecen en las genealogías de las *Crónicas* (*1 Crónicas* 2:28-30; 8:30 y 9:36), sin escena.
 
@@ -64,10 +64,12 @@ Otras tres personas lo llevan.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veinte veces, para cuatro hombres.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נָדָב: «generoso, noble», y los cuatro portadores.
 - [*Wa-yiqřāʾ Řabbāh* 20:8](https://www.sefaria.org/Vayikra_Rabbah.20.8): cuatro razones dadas para la muerte de los dos hermanos, entre ellas el fuego tomado de un fogón.
-- [Rashi, sobre *Levítico* 10:2](https://www.sefaria.org/Rashi_on_Leviticus.10.2): Rabbi Yishmāʿéʾl dice que entraron ebrios.
+- [Rashi, sobre *Levítico* 10:2](https://www.sefaria.org/Rashi_on_Leviticus.10.2): Rabbi YishmāʿÉʾl dice que entraron ebrios.
 
 ## Source
 
 — · נָדָב
 
 Varias personas llevan este nombre; el número 5070 es el de todas ellas.
+
+Nature : personne

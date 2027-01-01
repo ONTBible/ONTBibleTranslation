@@ -1,4 +1,4 @@
-# Lèmèkh, hijo de Məthūshāʾél
+# Lèmèkh, hijo de MəthūshāʾÉl
 
 ## Pronunciación
 
@@ -39,7 +39,7 @@ El corpus no dice que lo uno cause lo otro. Los pone uno al lado del otro, y cal
 
 El mismo **shém**, llevado por otro: el [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la línea de [[Shet|Shéth]], padre de [[Noaḥ]] — el que pone nombre a su hijo diciendo que los **nāḥam**ará. El texto hebreo no dice nada del encuentro de los dos nombres. Pero los números se responden: uno se quiere vengado «*setenta y siete veces*», el otro vive setecientos setenta y siete años (*Génesis* 5:31). Y un maestro antiguo hizo que las dos casas se unieran. Rabbi Abba bar Kahana dice que [[Naʿamah|Naʿămāh]], la hija de este, llegó a ser la **ʾishshāh** de [[Noaḥ]], el hijo del otro. Otros maestros no estaban de acuerdo. ==Para Rabbi Abba, los dos linajes terminan en la misma arca.==
 
-Su casa: [[Metoushaʾel|Məthūshāʾél]], su padre; [[ʿĀdāh]] y [[Tsillāh]], sus **ʾishshāh**, y los cuatro hijos de estas.
+Su casa: [[Metoushaʾel|MəthūshāʾÉl]], su padre; [[ʿĀdāh]] y [[Tsillāh]], sus **ʾishshāh**, y los cuatro hijos de estas.
 
 Lo que toca su canto: la señal puesta sobre [[Qayin]], y el *ḥāmās* que llenará la Tierra antes del **mabbūl**.
 
@@ -61,3 +61,5 @@ Otra persona lo lleva.
 — · לֶמֶךְ
 
 Los diccionarios dan un solo número a este nombre, 3929, y dos hombres lo llevan en el *Génesis*. Ninguna de las dos páginas lo lleva, porque designa tanto a uno como al otro.
+
+Nature : personne

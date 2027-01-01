@@ -22,15 +22,15 @@ La tabla de las naciones los une a la casa de [[Mitsřayim]]: nombra a los [[Kas
 
 ## Unos vecinos que no se pueden evitar
 
-Atraviesan todo el relato, de [[Shimshon|Shimshōn]] a [[Shaʾul-fils-de-Qish|Shāʾūl]] y a [[Dawid|Dāwid]]. Más de la mitad de sus menciones están en el primer libro de Samuel, en el tiempo en que [[Yisraʾel|Yisřāʾél]] se busca un rey.
+Atraviesan todo el relato, de [[Shimshon|Shimshōn]] a [[Shaʾul-fils-de-Qish|Shāʾūl]] y a [[Dawid|Dāwid]]. Más de la mitad de sus menciones están en el primer libro de Samuel, en el tiempo en que [[Yisraʾel|YisřāʾÉl]] se busca un rey.
 
 Se los cree siempre enemigos, y no es exacto. Su rey [[ʾAvimelekh|ʾĂvīmèlèkh]] concluye una **bəřīth** con [[ʾAvraham|ʾAvřāhām]], y luego con [[Yitsḥaq|Yitsḥāq]] (Génesis 21:32; 26:28). Y cuando [[Dawid|Dāwid]] huye de [[Shaʾul-fils-de-Qish|Shāʾūl]], es en casa de [[ʾAkhish|ʾĀkhīsh]], rey de [[Gat|Gath]], donde encuentra refugio con sus seiscientos hombres (1 Samuel 27:2).
 
 ## La frase de ʿĀmōs
 
-«*¿No hice yo subir a [[Yisraʾel|Yisřāʾél]] de la tierra de [[Mitsřayim]], y a los Pəlishtīm de [[Kaftorim|Kaftōř]], y a [[ʾAram|ʾĂřām]] de [[Qir|Qīř]]?*» (Amós 9:7).
+«*¿No hice yo subir a [[Yisraʾel|YisřāʾÉl]] de la tierra de [[Mitsřayim]], y a los Pəlishtīm de [[Kaftorim|Kaftōř]], y a [[ʾAram|ʾĂřām]] de [[Qir|Qīř]]?*» (Amós 9:7).
 
-**YHWH** habla de sí mismo, y pone ==tres salidas en la misma línea==. El que condujo a [[Yisraʾel|Yisřāʾél]] condujo también a sus adversarios. El versículo se dirige a [[Yisraʾel|Yisřāʾél]], y comienza con otra comparación: «*¿No son ustedes para mí como los hijos de [[Koush|Kūsh]]?*»
+**YHWH** habla de sí mismo, y pone ==tres salidas en la misma línea==. El que condujo a [[Yisraʾel|YisřāʾÉl]] condujo también a sus adversarios. El versículo se dirige a [[Yisraʾel|YisřāʾÉl]], y comienza con otra comparación: «*¿No son ustedes para mí como los hijos de [[Koush|Kūsh]]?*»
 
 ## Ver también
 
@@ -47,3 +47,5 @@ Donde el corpus los retoma: *Amós* 9, y todo el ciclo de los Jueces y de los re
 ## Source
 
 6430 · פְּלִשְׁתִּים
+
+Nature : peuple

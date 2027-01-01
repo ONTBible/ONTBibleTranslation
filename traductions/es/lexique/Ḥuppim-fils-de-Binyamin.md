@@ -27,7 +27,7 @@ A la orilla del [[Yarden|Yařdén]], se encuentran en ese lugar de la lista [[Mu
 
 Su casa: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], su padre.
 
-Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] y [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] y [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## El mismo nombre
 
@@ -47,3 +47,5 @@ Otra persona lo lleva.
 — · חֻפִּים
 
 Varias personas llevan este nombre; el número 2650 es el de todas ellas.
+
+Nature : personne

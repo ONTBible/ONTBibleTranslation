@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אֶצְבּוֹן
 
 Varias personas llevan este nombre; el número 675 es el de todas ellas.
+
+Nature : personne

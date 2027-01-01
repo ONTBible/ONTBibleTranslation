@@ -24,3 +24,5 @@ Le [[Sharon|Shāřōn]] est une longue plaine au bord de la mer, avec de bons p�
 ## Source
 
 7861 · שִׁטְרַי
+
+Nature : personne

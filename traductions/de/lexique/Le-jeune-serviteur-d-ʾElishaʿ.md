@@ -27,3 +27,5 @@ Sein Herr: [[ʾElishaʿ|ʾĔlīshāʿ]].
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

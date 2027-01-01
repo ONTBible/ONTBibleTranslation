@@ -23,7 +23,7 @@ Le grec a parfois rangé sous le même nom deux autres titres hébreux, le *řo�
 
 ### Des hommes et des livres
 
-Le mot désigne d'abord ceux d'autrefois, par qui **ʾĔlohīm** a parlé : ainsi « *le* profētou [[Yoʾel|Yōʾél]] » (*Actes* 2:16). Il désigne aussi leurs livres. Sur la route, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique les Écritures « *en commençant par* [[Mosheh|Moshèh]] *et par tous les* profētōn » (*Luc* 24:27).
+Le mot désigne d'abord ceux d'autrefois, par qui **ʾĔlohīm** a parlé : ainsi « *le* profētou [[Yoʾel|YōʾÉl]] » (*Actes* 2:16). Il désigne aussi leurs livres. Sur la route, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique les Écritures « *en commençant par* [[Mosheh|Moshèh]] *et par tous les* profētōn » (*Luc* 24:27).
 
 Il y en a de vivants. [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] et [[Silas]], « *étant eux aussi* profētai », encouragent longuement les frères (*Actes* 15:32). Dans la liste de [[Shaʾul-de-Tarsos|Shāʾūl]], ils viennent en deuxième, après les **shəlīḥīm** (*1 Corinthiens* 12:28).
 

@@ -31,3 +31,5 @@ Zur Weizenernte kommt [[Shimshon|Shimshōn]] mit einem Ziegenböckchen zurück: 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

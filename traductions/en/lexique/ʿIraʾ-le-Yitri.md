@@ -37,3 +37,5 @@ Two other people bear it.
 — · עִירָא
 
 Several people bear this name; the number 5896 belongs to all of them.
+
+Nature : personne

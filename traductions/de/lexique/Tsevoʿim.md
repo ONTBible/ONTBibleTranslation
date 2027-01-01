@@ -41,3 +41,5 @@ Die dort vorbeiziehen: die [[Pelishtim|Pəlishtīm]]. Der Stamm: [[Binyamin|Biny
 ## Source
 
 6650 · צְבֹעִים
+
+Nature : lieu

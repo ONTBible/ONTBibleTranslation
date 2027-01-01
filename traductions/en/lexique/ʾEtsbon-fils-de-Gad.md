@@ -42,3 +42,5 @@ One other person bears it.
 — · אֶצְבּוֹן
 
 Several people bear this name; the number 675 belongs to all of them.
+
+Nature : personne

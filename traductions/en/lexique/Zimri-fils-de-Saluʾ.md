@@ -13,7 +13,7 @@
 
 ## In front of everyone
 
-In the camp at [[Shittim|Shittīm]], men of [[Yisraʾel|Yisřāʾél]] have attached themselves to the god [[Peʿor|Baʿal Pəʿōř]]. A plague is killing thousands of people. The people are weeping in front of the tent of **YHWH**.
+In the camp at [[Shittim|Shittīm]], men of [[Yisraʾel|YisřāʾÉl]] have attached themselves to the god [[Peʿor|Baʿal Pəʿōř]]. A plague is killing thousands of people. The people are weeping in front of the tent of **YHWH**.
 
 At that moment, Zimřī, a leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], walks past before their eyes with [[Kozbi|Kozbī]], a woman of [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], the grandson of [[ʾAharon|ʾAhăřon]], takes a spear, follows them and kills them both. ==The plague stops== (*Numbers* 25:6-8).
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · זִמְרִי
 
 Several people bear this name; the number 2174 belongs to all of them.
+
+Nature : personne

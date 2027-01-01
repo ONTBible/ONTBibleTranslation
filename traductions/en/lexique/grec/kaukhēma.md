@@ -16,7 +16,7 @@ Ask people what they are proud of: they will point to a thing, a piece of work, 
 
 ### Hebrew says “praise”
 
-The Septuagint, the Greek translation of the Hebrew Bible, offers only 11 uses to compare. In 5, the Hebrew has (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), praise. [[Mosheh|Moshèh]] tells [[Yisraʾel|Yisřāʾél]] that **YHWH** is its *təhillāh* (*Deuteronomy* 10:21). [[Yirmeyahu|Yiřməyāhū]] prays in the same way: “*my* təhillāh *is you*” (*Jeremiah* 17:14). What you praise and what you are proud of have a single name there.
+The Septuagint, the Greek translation of the Hebrew Bible, offers only 11 uses to compare. In 5, the Hebrew has (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), praise. [[Mosheh|Moshèh]] tells [[Yisraʾel|YisřāʾÉl]] that **YHWH** is its *təhillāh* (*Deuteronomy* 10:21). [[Yirmeyahu|YiřməYāhū]] prays in the same way: “*my* təhillāh *is you*” (*Jeremiah* 17:14). What you praise and what you are proud of have a single name there.
 
 ### A shared pride
 

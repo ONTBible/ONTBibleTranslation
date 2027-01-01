@@ -1,4 +1,4 @@
-# Tsidqiyyāh, named after Nəḥèmyāh
+# TsidqiYYāh, named after NəḥèmYāh
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) means “**YHWH** is justice”. The Hebrew word, *tsèdèq*, tells what is right, what is in its place. Yāh, at the end, is a short form of **YHWH**.
+(*TsidqiYYāh* / צִדְקִיָּה) means “**YHWH** is justice”. The Hebrew word, *tsèdèq*, tells what is right, what is in its place. Yāh, at the end, is a short form of **YHWH**.
 
 ## The second seal
 
-The people of [[Yerushalayim|Yəřūshālayim]] write down what they commit themselves to do. More than eighty names are under the seal. The first is [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor. ==The second is Tsidqiyyāh== (*Nehemiah* 10:2 (10:1)).
+The people of [[Yerushalayim|Yəřūshālayim]] write down what they commit themselves to do. More than eighty names are under the seal. The first is [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the governor. ==The second is TsidqiYYāh== (*Nehemiah* 10:2 (10:1)).
 
 So he must have mattered in the city. Yet the text gives neither his father nor his office. The list goes on with **kohănīm**, those who serve in the sanctuary. Perhaps he was one of them. The last **mèlèkh** of [[Yehudah|Yəhūdāh]] had borne the same name.
 
@@ -23,7 +23,7 @@ So he must have mattered in the city. Yet the text gives neither his father nor 
 
 One other person bears it.
 
-- [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh of the house of Yəhōyāqīm]]
+- [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh of the house of Yəhōyāqīm]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · צִדְקִיָּה
 
 Several people bear this name; the number 6667 belongs to all of them.
+
+Nature : personne

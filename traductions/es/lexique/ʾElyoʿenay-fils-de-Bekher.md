@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay, hijo de Bèkhèř
+# ʾÈlYōʿénay, hijo de Bèkhèř
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos».
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos».
 
 ## Una mirada en un nombre
 
-ʾÈlyōʿénay es el cuarto hijo de [[Bekher-fils-de-Binyamin|Bèkhèř]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:8). Su nombre es una pequeña frase entera: en él se oye *ʿénay*, «mis ojos». Los salmos dicen lo mismo con las mismas palabras: «*Mis ojos están siempre hacia **YHWH***» (*Salmos* 25:15).
+ʾÈlYōʿénay es el cuarto hijo de [[Bekher-fils-de-Binyamin|Bèkhèř]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:8). Su nombre es una pequeña frase entera: en él se oye *ʿénay*, «mis ojos». Los salmos dicen lo mismo con las mismas palabras: «*Mis ojos están siempre hacia **YHWH***» (*Salmos* 25:15).
 
 Otros cinco hombres llevan este nombre. La mayoría vive mucho más tarde, hacia la vuelta de [[Bavel|Bāvèl]].
 
@@ -21,17 +21,17 @@ Otros cinco hombres llevan este nombre. La mayoría vive mucho más tarde, hacia
 
 Su casa: [[Bekher-fils-de-Binyamin|Bèkhèř]], su padre.
 
-Sus hermanos: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Sus hermanos: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay de la familia de Zattūʾ]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay de la tribu de Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, hijo de Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, trompetista en la fiesta]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén de la familia de Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay de la familia de Zattūʾ]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay de la tribu de Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, hijo de NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, trompetista en la fiesta]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén de la familia de Pashḥūř]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · אֶלְיוֹעֵינַי
 
 Varias personas llevan este nombre; el número 454 es el de todas ellas.
+
+Nature : personne

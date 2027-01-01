@@ -15,13 +15,13 @@
 
 ## Ein Haus, das zum Gefängnis wurde
 
-Yəhōnāthān ist Schreiber: Er schreibt für das Königreich. Während der Belagerung hat man aus seinem Haus ein Gefängnis gemacht. Dort sperren die **sāřīm**, die hohen Beamten, [[Yirmeyahu|Yiřməyāhū]] ein, nachdem sie ihn geschlagen haben (*Jeremia* 37:15).
+Yəhōnāthān ist Schreiber: Er schreibt für das Königreich. Während der Belagerung hat man aus seinem Haus ein Gefängnis gemacht. Dort sperren die **sāřīm**, die hohen Beamten, [[Yirmeyahu|YiřməYāhū]] ein, nachdem sie ihn geschlagen haben (*Jeremia* 37:15).
 
 Man bringt ihn in ein Loch, das unter dem Haus gegraben ist, in gewölbte Keller. Dort bleibt er lange.
 
 ## Schick mich nicht dorthin zurück
 
-Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] lässt ihn heimlich kommen, um ihn zu befragen. [[Yirmeyahu|Yiřməyāhū]] nutzt das: „*Schick mich nicht in das Haus von Yəhōnāthān, dem Schreiber, zurück, damit ich dort nicht sterbe*“ (*Jeremia* 37:20). Er erreicht, dass man ihn in einem Hof festhält, mit einem Brot am Tag.
+Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] lässt ihn heimlich kommen, um ihn zu befragen. [[Yirmeyahu|YiřməYāhū]] nutzt das: „*Schick mich nicht in das Haus von Yəhōnāthān, dem Schreiber, zurück, damit ich dort nicht sterbe*“ (*Jeremia* 37:20). Er erreicht, dass man ihn in einem Hof festhält, mit einem Brot am Tag.
 
 Später spricht der **mèlèkh** noch einmal im Verborgenen mit ihm. Wenn man dich fragt, sagt er zu ihm, dann antworte, dass du mich angefleht hast, dich nicht zu Yəhōnāthān zurückzuschicken (*Jeremia* 38:26). Alle glauben es. Was der Schreiber selbst getan hat, erzählt der Text nicht.
 
@@ -30,11 +30,11 @@ Später spricht der **mèlèkh** noch einmal im Verborgenen mit ihm. Wenn man di
 Sechs weitere Personen tragen ihn.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, Sohn von ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, von Yəhōshāfāt gesandt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, Sohn von Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, Sohn von Shāʾūl]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Sechs weitere Personen tragen ihn.
 — · יְהוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3083 gehört ihnen allen.
+
+Nature : personne

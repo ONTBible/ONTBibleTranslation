@@ -17,7 +17,7 @@ In [[Yerushalayim|Yəřūshālayim]] sitzt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] al
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 54 Stellen vergleichen. An 26 davon steht im Hebräischen ein Wort aus einer einzigen Familie: *təvūnāh*, (**bīnāh** / בִּינָה | *sunesis* / σύνεσις) oder das Verb *bīn*, „verstehen“. Zehnmal ist es *maskīl*, ein Wort, das über manchen Psalmen steht.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Die* sunesin *derer, die verstehen, werde ich verwerfen*“ (*1. Korinther* 1:19). Im hebräischen Text von *Jesaja* 29:14 steht tatsächlich **bīnāh**, aber dort heißt es, dass sie „*sich verbergen wird*“.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Die* sunesin *derer, die verstehen, werde ich verwerfen*“ (*1. Korinther* 1:19). Im hebräischen Text von *Jesaja* 29:14 steht tatsächlich **bīnāh**, aber dort heißt es, dass sie „*sich verbergen wird*“.
 
 ## Woher wir das wissen
 

@@ -35,3 +35,5 @@ The stop before: [[Khios]]. The next stop: [[Miletos|Milētos]].
 ## Source
 
 G4544 · Σάμος
+
+Nature : lieu

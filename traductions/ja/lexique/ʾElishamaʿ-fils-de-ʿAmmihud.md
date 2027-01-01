@@ -37,10 +37,10 @@
 ほかに5人がこの名を持っています。
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Dāwid（ダーウィㇳ゙）の息子]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəqamyāh（イェ˘ʿカㇺヤー）の息子]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、YəqamYāh（イェ˘ʿカㇺヤー）の息子]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代のkohén（コヘーン）]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の書記]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Nəthanyāh（ネ˘サ゚ンヤー）の父]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、NəthanYāh（ネ˘サ゚ンヤー）の父]]
 
 ## どうして分かるのか
 
@@ -53,3 +53,5 @@
 — · אֱלִישָׁמָע
 
 この名を持つ人は何人もいます。476番は、その全員に共通の番号です。
+
+Nature : personne

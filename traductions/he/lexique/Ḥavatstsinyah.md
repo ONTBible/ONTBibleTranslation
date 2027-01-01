@@ -34,3 +34,5 @@
 ## Source
 
 2262 · חֲבַצִּנְיָה
+
+Nature : personne

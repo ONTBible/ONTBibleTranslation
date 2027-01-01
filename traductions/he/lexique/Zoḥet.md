@@ -30,3 +30,5 @@
 ## Source
 
 2105 · זוֹחֵת
+
+Nature : personne

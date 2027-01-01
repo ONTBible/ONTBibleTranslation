@@ -26,3 +26,5 @@ Después de los porteros, la lista de la vuelta de [[Bavel|Bāvèl]] cuenta a lo
 ## Source
 
 2817 · חֲשׂוּפָא
+
+Nature : personne

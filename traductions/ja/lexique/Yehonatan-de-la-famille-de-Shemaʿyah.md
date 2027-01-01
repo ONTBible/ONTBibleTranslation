@@ -1,4 +1,4 @@
-# Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の一族の人
+# Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の一族の人
 
 ## 発音
 
@@ -15,7 +15,7 @@
 
 ## 長い名と短い名
 
-同じ一覧は、四節前に[[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]]（ヨーナーサ゚ーン）という人を挙げています（*ネヘミヤ記* 12:14）。同じ名を少し縮めたものです。長い形のおかげで、別の人だと分かります。Yəhōnāthān（イェ˘ホーナーサ゚ーン）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還以来、聖所で仕えている[[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（シェ˘マʿァヤー）の家の長です（*ネヘミヤ記* 12:18）。[[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]]（シャㇺムーァʿ）と[[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]（マッテ˘ナィ）のあいだに挙げられています。
+同じ一覧は、四節前に[[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]]（ヨーナーサ゚ーン）という人を挙げています（*ネヘミヤ記* 12:14）。同じ名を少し縮めたものです。長い形のおかげで、別の人だと分かります。Yəhōnāthān（イェ˘ホーナーサ゚ーン）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還以来、聖所で仕えている[[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（シェ˘マʿァヤー）の家の長です（*ネヘミヤ記* 12:18）。[[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]]（シャㇺムーァʿ）と[[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]（マッテ˘ナィ）のあいだに挙げられています。
 
 ## 同じ名の人
 
@@ -25,7 +25,7 @@
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされた人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
 - [[Yehonatan|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shāʾūl（シャーウーㇽ゚）の息子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziYYāhū（ʿウッズィッヤーフー）の息子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、書記]]
 
 ## どうして分かるのか
@@ -39,3 +39,5 @@
 — · יְהוֹנָתָן
 
 この名を持つ人は何人もいます。3083番は、その全員に共通の番号です。
+
+Nature : personne

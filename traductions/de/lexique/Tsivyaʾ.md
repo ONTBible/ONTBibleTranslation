@@ -31,3 +31,5 @@ Die Brüder: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Meshaʾ-fils-de-Shaḥara
 ## Source
 
 6644 · צִבְיָא
+
+Nature : personne

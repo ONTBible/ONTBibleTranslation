@@ -58,3 +58,5 @@ Deshalb behält der Name hier die Form, die ihm die Übersetzungen aus dem Slawi
 — · *(in keinem hebräischen Text belegt)*
 
 Der Name ist uns nur aus dem Kirchenslawischen bekannt, einer alten Sprache Russlands und des Balkans, die ihn aus einem verlorenen griechischen Text hat. Kein hebräischer Text enthält ihn: Er hat also keine Nummer, und ihn auf Hebräisch zu schreiben hieße, ihn zu erfinden.
+
+Nature : dieu

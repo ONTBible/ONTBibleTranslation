@@ -46,3 +46,5 @@ Un hombre también lo lleva.
 ## Source
 
 1719 a · דְּדָן
+
+Nature : personne · peuple · lieu

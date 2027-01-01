@@ -35,3 +35,5 @@ El país: [[Galil|Gālīl]]. La ciudad de donde viene [[Yeshuaʿ-de-Natsrat|Yés
 ## Source
 
 G3484 · Ναΐν
+
+Nature : lieu

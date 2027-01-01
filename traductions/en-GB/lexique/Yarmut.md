@@ -45,3 +45,5 @@ The city they attack: [[Givʿon|Givʿōn]].
 ## Source
 
 3412 · יַרְמוּת
+
+Nature : lieu

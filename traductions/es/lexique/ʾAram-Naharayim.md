@@ -24,9 +24,9 @@ Es la alta llanura alrededor del gran recodo del [[Prat|Pəřāth]], el Éufrate
 
 ## Enemigos venidos de allí
 
-[[Bilʿam|Bilʿām]] es de ese país. [[Moʾav|Mōʾāv]] le pagó para que maldijera a [[Yisraʾel|Yisřāʾél]] (*Deuteronomio* 23:5 (23:4)).
+[[Bilʿam|Bilʿām]] es de ese país. [[Moʾav|Mōʾāv]] le pagó para que maldijera a [[Yisraʾel|YisřāʾÉl]] (*Deuteronomio* 23:5 (23:4)).
 
-Uno de sus reyes, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], tiene sometido a [[Yisraʾel|Yisřāʾél]] ocho años, hasta que [[ʿOtniʾel|ʿOthnīʾél]] lo derrota (*Jueces* 3:8-10).
+Uno de sus reyes, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], tiene sometido a [[Yisraʾel|YisřāʾÉl]] ocho años, hasta que [[ʿOtniʾel|ʿOthnīʾÉl]] lo derrota (*Jueces* 3:8-10).
 
 Y cuando [[Ḥanun-fils-de-Naḥash|Ḥānūn]], rey de [[ʿAmmon|ʿAmmōn]], se enemista con [[Dawid|Dāwid]], envía mil talentos de plata, allá, a [[Maʿakhah-royaume-arameen|Maʿăkhāh]] y a [[Tsovah|Tsōvāh]], para contratar carros y jinetes (*1 Crónicas* 19:6).
 
@@ -51,3 +51,5 @@ El pueblo: [[ʾAram|ʾĂřām]]. La que parte de allí para siempre: [[Rivqah|Ř
 
 763 · אֲרַם נַהֲרַיִם
 G3318 · Μεσοποταμία
+
+Nature : lieu

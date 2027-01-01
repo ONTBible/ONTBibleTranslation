@@ -22,7 +22,7 @@ Con otras vocales, se podría leer «[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], 
 
 Su casa: [[ʾAtsel|ʾĀtsél]], su padre.
 
-Sus hermanos: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Sus hermanos: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Sus hermanos: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Yishmaʿeʾl-fils-d-�
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

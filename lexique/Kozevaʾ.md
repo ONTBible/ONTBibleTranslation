@@ -28,3 +28,5 @@ On pense souvent que c'est le même endroit que [[Keziv|Kəzīv]], où [[Shelah|
 ## Source
 
 3578 · כֹזֵבָא
+
+Nature : lieu

@@ -13,15 +13,15 @@
 
 ## 黑夜里的声音
 
-Dūmāh（杜¯玛¯°）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的第六个儿子（*创世记* 25:14）。他是阿拉伯一个民族的首领，关于这个民族，我们一无所知。
+Dūmāh（杜¯玛¯°）是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的第六个儿子（*创世记* 25:14）。他是阿拉伯一个民族的首领，关于这个民族，我们一无所知。
 
-这个名字又出现在 [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）的书里，放在一段又短又难懂的话开头。有人从 [[Seʿir|Séʿīř]]（塞依¯尔）呼喊：“*守望的人，夜到什么时候了？*”（*以赛亚书* 21:11）。[[Seʿir|Séʿīř]]（塞依¯尔）是 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的地方。这里说的是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）这个儿子的土地，还是给 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）起的另一个名字，“寂静”？文本不下定论。
+这个名字又出现在 [[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）的书里，放在一段又短又难懂的话开头。有人从 [[Seʿir|Séʿīř]]（塞依¯尔）呼喊：“*守望的人，夜到什么时候了？*”（*以赛亚书* 21:11）。[[Seʿir|Séʿīř]]（塞依¯尔）是 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的地方。这里说的是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）这个儿子的土地，还是给 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）起的另一个名字，“寂静”？文本不下定论。
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
+家人：父亲 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@ Dūmāh（杜¯玛¯°）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′
 — · דּוּמָה
 
 编号 1746 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

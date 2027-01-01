@@ -28,3 +28,5 @@ Er sagt auch, warum sie wichtig sind: „*Sie haben mit mir für die Botschaft g
 G4941 · Συντύχη
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Συντύχη.
+
+Nature : personne

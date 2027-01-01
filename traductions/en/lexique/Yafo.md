@@ -10,7 +10,7 @@
 
 ## What the corpus does with it
 
-It is the port. On this straight coast without shelter, ==Yāfō is the place where the sea touches the land of [[Yisřāʾél]]==, and the Bible names it almost only for that: what arrives by sea, or what leaves. The port is very old: the pharaohs took it and held a fortress there, centuries before the first kings of [[Yisraʾel|Yisřāʾél]].
+It is the port. On this straight coast without shelter, ==Yāfō is the place where the sea touches the land of [[YisřāʾÉl]]==, and the Bible names it almost only for that: what arrives by sea, or what leaves. The port is very old: the pharaohs took it and held a fortress there, centuries before the first kings of [[Yisraʾel|YisřāʾÉl]].
 
 A single verse mentions it for something else: the division of the country, where the share of [[Dān]] goes as far as opposite Yāfō (*Joshua* 19:46).
 
@@ -22,7 +22,7 @@ In the *Bəřīth Ḥădāshāh*, a disciple dies there, *Tabita* — *Dorkas* i
 
 [[Kefaʾ|Kéfāʾ]] stays in Yāfō, with a tanner named [[Shimʿon-le-tanneur|Shimʿōn]], whose house is by the sea. On the roof, at noon, he is hungry. He sees a large sheet coming down from the **shāmayim**, full of all the animals, those that are **tāhōř** and those that are not. A voice: “*What **ʾĔlohīm** has made **tāhōř**, do not call it defiled*”. At the same moment, men sent by a Roman centurion knock at the door, and the next day [[Kefaʾ|Kéfāʾ]] leaves for the house of a **gōy** (*Acts of the Apostles* 10:5-23).
 
-So the corpus places ==two envoys at the same port==. One goes down there to flee a city of the **gōyim**; the other receives there the order to enter the house of one of them. And the *bəsōřāh* of [[Mattityahu|Mattithyāhū]] calls [[Kefaʾ|Kéfāʾ]] “*son of [[Yonah|Yōnāh]]*” (*Matthew* 16:17); in *John* 1:42, the editions are divided between “son of [[Yonah|Yōnāh]]” and “son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]”. The text does not point out the coincidence; it leaves it there.
+So the corpus places ==two envoys at the same port==. One goes down there to flee a city of the **gōyim**; the other receives there the order to enter the house of one of them. And the *bəsōřāh* of [[Mattityahu|MattithYāhū]] calls [[Kefaʾ|Kéfāʾ]] “*son of [[Yonah|Yōnāh]]*” (*Matthew* 16:17); in *John* 1:42, the editions are divided between “son of [[Yonah|Yōnāh]]” and “son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]”. The text does not point out the coincidence; it leaves it there.
 
 ## In Greek
 
@@ -51,3 +51,5 @@ Yafoʾ
 
 3305 · יָפוֹ
 G2445 · Ἰόππη
+
+Nature : lieu

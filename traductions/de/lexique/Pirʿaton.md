@@ -15,19 +15,19 @@
 
 ## Die Stadt von ʿAvdōn
 
-Piřʿāthōn liegt in den Bergen von [[ʾEfrayim|ʾÈfřayim]], in der Mitte des Landes. [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], Sohn von [[Hillel|Hillél]], ist von dort. Er führt [[Yisraʾel|Yisřāʾél]] acht Jahre lang, zu der Zeit, als es noch keinen König gibt. Seine Familie sieht man schon von weitem: vierzig Söhne und dreißig Enkel, „*die auf siebzig Eselshengsten ritten*“ (*Richter* 12:14).
+Piřʿāthōn liegt in den Bergen von [[ʾEfrayim|ʾÈfřayim]], in der Mitte des Landes. [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], Sohn von [[Hillel|Hillél]], ist von dort. Er führt [[Yisraʾel|YisřāʾÉl]] acht Jahre lang, zu der Zeit, als es noch keinen König gibt. Seine Familie sieht man schon von weitem: vierzig Söhne und dreißig Enkel, „*die auf siebzig Eselshengsten ritten*“ (*Richter* 12:14).
 
 Man begräbt ihn in seiner Heimat, „*in Piřʿāthōn, im Land [[ʾEfrayim|ʾÈfřayim]], auf dem Berg des [[ʿAmaleq|ʿĂmāléqī]]*“ (*Richter* 12:15). Dieser letzte Name überrascht, denn [[ʿAmaleq|ʿĂmāléq]] ist ein Volk der Wüste, weit im Süden. Vielleicht haben früher Leute aus diesem Volk dort gelebt. Der Text erklärt es nicht.
 
-## Die Stadt von Bənāyāh
+## Die Stadt von BənāYāh
 
-Später kämpft ein anderer Mann aus Piřʿāthōn für [[Dawid|Dāwid]]: [[Benayah-de-Pirʿaton|Bənāyāh]], einer der Dreißig (*2. Samuel* 23:30).
+Später kämpft ein anderer Mann aus Piřʿāthōn für [[Dawid|Dāwid]]: [[Benayah-de-Pirʿaton|BənāYāh]], einer der Dreißig (*2. Samuel* 23:30).
 
 Man sucht die Stadt in Farʿata, etwa zehn Kilometer von [[Shekhem|Shəkhèm]] entfernt, weil der Name ähnlich klingt. Das ist wahrscheinlich, nicht sicher.
 
 ## Siehe auch
 
-Die Männer: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] und [[Benayah-de-Pirʿaton|Bənāyāh]]. Der Stamm: [[ʾEfrayim|ʾÈfřayim]].
+Die Männer: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] und [[Benayah-de-Pirʿaton|BənāYāh]]. Der Stamm: [[ʾEfrayim|ʾÈfřayim]].
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Die Männer: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] und [[Benay
 6552 · פִּרְעָתוֹן
 
 Der Name des Bewohners, *Piřʿāthōnī*, hat seine eigene Nummer: 6553.
+
+Nature : lieu

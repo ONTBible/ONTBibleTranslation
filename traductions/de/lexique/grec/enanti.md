@@ -6,9 +6,9 @@
 
 ## Was das Wort sagt
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] hat Dienst im Tempel. Er tut seine Arbeit als **kohén**, „*als seine Abteilung an der Reihe war*, enanti von **ʾĔlohīm**“ (*Lukas* 1:8). Das Wort (*enanti* / ἔναντι) bedeutet „vor“, „in Gegenwart von“.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] hat Dienst im Tempel. Er tut seine Arbeit als **kohén**, „*als seine Abteilung an der Reihe war*, enanti von **ʾĔlohīm**“ (*Lukas* 1:8). Das Wort (*enanti* / ἔναντι) bedeutet „vor“, „in Gegenwart von“.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt es vor allem da, wo das Hebräische vom Gesicht spricht: (*pānīm* / פָּנִים | *enanti* / ἔναντι), an 151 von 189 verglichenen Stellen. Auf Hebräisch würde man also sagen, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] tut seinen Dienst vor dem Gesicht von **ʾĔlohīm**.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt es vor allem da, wo das Hebräische vom Gesicht spricht: (*pānīm* / פָּנִים | *enanti* / ἔναντι), an 151 von 189 verglichenen Stellen. Auf Hebräisch würde man also sagen, [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] tut seinen Dienst vor dem Gesicht von **ʾĔlohīm**.
 
 Die andere Stelle schaut nach innen. [[Shimʿon-le-magicien|Shimʿōn]], der Magier, hat Geld geboten, um die **Řūaḥ** geben zu können. [[Kefaʾ|Kéfāʾ]] antwortet ihm: „*Dein* **lév** *ist nicht aufrichtig* enanti von **ʾĔlohīm**“ (*Apostelgeschichte* 8:21).
 

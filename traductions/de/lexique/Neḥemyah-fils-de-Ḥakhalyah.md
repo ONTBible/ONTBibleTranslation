@@ -1,4 +1,4 @@
-# Nəḥèmyāh, Sohn von Ḥăkhalyāh
+# NəḥèmYāh, Sohn von ḤăkhalYāh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) — von **nāḥam** und von *-yah*, **YHWH**: ==Yāh tröstet== oder ==Yāh hat getröstet==. **nāḥam** ist kein oberflächlicher Trost: Es heißt ==im Innersten ergriffen sein und von dort aus neu beginnen==. Das Buch, das diesen Namen trägt, beginnt mit niedergerissenen Mauern und einem Mann, der weint.
+(*NəḥèmYāh* / נְחֶמְיָה) — von **nāḥam** und von *-yah*, **YHWH**: ==Yāh tröstet== oder ==Yāh hat getröstet==. **nāḥam** ist kein oberflächlicher Trost: Es heißt ==im Innersten ergriffen sein und von dort aus neu beginnen==. Das Buch, das diesen Namen trägt, beginnt mit niedergerissenen Mauern und einem Mann, der weint.
 
 ## Der Mann und sein Buch
 
-Das Buch beginnt mit seinem Namen: *divřé Nəḥèmyāh bèn [[Ḥakhalyah|Ḥăkhalyāh]]*, ==die Worte von Nəḥèmyāh, Sohn von [[Ḥakhalyah|Ḥăkhalyāh]]== (*Nehemia* 1:1). Deshalb sagt man „das Buch von Nəḥèmyāh“: Er spricht darin oft in der ersten Person, und er selbst erzählt.
+Das Buch beginnt mit seinem Namen: *divřé NəḥèmYāh bèn [[Ḥakhalyah|ḤăkhalYāh]]*, ==die Worte von NəḥèmYāh, Sohn von [[Ḥakhalyah|ḤăkhalYāh]]== (*Nehemia* 1:1). Deshalb sagt man „das Buch von NəḥèmYāh“: Er spricht darin oft in der ersten Person, und er selbst erzählt.
 
 Der Text gibt ihm zwei Titel aus der Verwaltung von [[Pāřas]]: *ha-tiřshāthāʾ*, der Titel eines Statthalters im Reich von [[Paras|Pāřas]], über dessen Herkunft gestritten wird (8:9; 10:2 (10:1)), und *ha-pèḥāh*, der Statthalter (12:26).
 
@@ -51,7 +51,7 @@ Er ist zwölf Jahre lang Statthalter und isst nicht das Brot des Statthalters. D
 
 ## Die Freude
 
-Man liest die *tōřāh* vor dem ganzen Volk, und das Volk weint, als es sie hört. Nəḥèmyāh, der Statthalter, mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem **kohén** und Schreiber: ==Dieser Tag ist **YHWH** geweiht; trauert nicht, weint nicht==. Geht und esst, trinkt, schickt denen etwas, die nichts vorbereitet haben, ==denn die Freude von **YHWH** ist eure Kraft== (8:9-10).
+Man liest die *tōřāh* vor dem ganzen Volk, und das Volk weint, als es sie hört. NəḥèmYāh, der Statthalter, mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem **kohén** und Schreiber: ==Dieser Tag ist **YHWH** geweiht; trauert nicht, weint nicht==. Geht und esst, trinkt, schickt denen etwas, die nichts vorbereitet haben, ==denn die Freude von **YHWH** ist eure Kraft== (8:9-10).
 
 Der Mann, der in [[Shushan|Shūshan]] tagelang geweint hatte, beendet das Weinen eines ganzen Volkes.
 
@@ -59,7 +59,7 @@ Das Buch endet mit seiner Stimme: ==Denk an mich, mein **ʾĔlohīm**, zum **tō
 
 ## Siehe auch
 
-Derselbe **shém**: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], fast ein Jahrhundert früher aus dem Exil zurückgekehrt. Noch ein anderer [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], Sohn von [[ʿAzbuq|ʿAzbūq]], Vorsteher eines halben Bezirks von [[Bet-Tsur|Béth-Tsūř]], bessert die Mauer aus ==bis gegenüber den Gräbern von [[Dāwid]]== (*Nehemia* 3:16).
+Derselbe **shém**: [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], fast ein Jahrhundert früher aus dem Exil zurückgekehrt. Noch ein anderer [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], Sohn von [[ʿAzbuq|ʿAzbūq]], Vorsteher eines halben Bezirks von [[Bet-Tsur|Béth-Tsūř]], bessert die Mauer aus ==bis gegenüber den Gräbern von [[Dāwid]]== (*Nehemia* 3:16).
 
 Sein Bruder: [[Ḥănānī]]. Sein Volk und seine Stadt: [[Yehudah|Yəhūdāh]], [[Yerushalayim|Yəřūshālayim]]. Das Reich, dem er dient: [[Pāřas]].
 
@@ -71,8 +71,8 @@ Was der Name trägt: **nāḥam**.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh, Sohn von ʿAzbūq]]
-- [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh, mit Zəřubbāvèl gekommen]]
+- [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh, Sohn von ʿAzbūq]]
+- [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh, mit Zəřubbāvèl gekommen]]
 
 ## Woher wir das wissen
 
@@ -86,3 +86,5 @@ Zwei weitere Personen tragen ihn.
 — · נְחֶמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5166 gehört ihnen allen.
+
+Nature : personne

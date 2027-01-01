@@ -18,7 +18,7 @@ En ce temps-là, le mot pouvait sans doute se dire aussi de **YHWH**, le maître
 
 ## Voir aussi
 
-Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] son père.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -26,7 +26,7 @@ Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-a�
 
 Une autre personne le porte.
 
-- [[Baʿal-fils-de-Reʾayah|Baʿal, fils de Řəʾāyāh]]
+- [[Baʿal-fils-de-Reʾayah|Baʿal, fils de ŘəʾāYāh]]
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · בַּעַל
 
 Plusieurs personnes portent ce nom ; le numéro 1168 est le leur à toutes.
+
+Nature : personne

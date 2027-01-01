@@ -15,7 +15,7 @@
 
 Tsādōq repara un tramo de la muralla, a continuación de [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Nehemías* 3:4). Al otro lado de él está la gente de [[Teqoaʿ|Təqōaʿ]], una ciudad pequeña. Sus jefes se negaron a bajar la nuca y a trabajar (*Nehemías* 3:5). Tsādōq, en cambio, hizo su parte.
 
-Más tarde, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] firma el compromiso del pueblo, justo después de un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemías* 10:22 (10:21)). Es también el nombre del abuelo de [[Meshullam-fils-de-Berekhyah|Məshullām]]. ¿Es la misma familia de vecinos? No se puede saber.
+Más tarde, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] firma el compromiso del pueblo, justo después de un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] (*Nehemías* 10:22 (10:21)). Es también el nombre del abuelo de [[Meshullam-fils-de-Berekhyah|Məshullām]]. ¿Es la misma familia de vecinos? No se puede saber.
 
 ## Ver también
 
@@ -25,7 +25,7 @@ Su casa: [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], su padre.
 
 Otras siete personas lo llevan.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, hijo de Azōr]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, hijo de ʾImméř]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, el kohén de Dāwid]]
@@ -44,3 +44,5 @@ Otras siete personas lo llevan.
 — · צָדוֹק
 
 Varias personas llevan este nombre; el número 6659 es el de todas ellas.
+
+Nature : personne

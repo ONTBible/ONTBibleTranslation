@@ -10,7 +10,7 @@
 
 Se vende un campo. El hombre aparta una parte del precio y después lleva el resto. El verbo (*nosfizomai* / νοσφίζομαι) dice eso: ==apartar para uno mismo==, sustraer. Viene de *nosfi*, «aparte, lejos». En los viejos poetas griegos significaba apartarse de alguien, abandonarlo.
 
-El hombre del campo se llama [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]]: «enosfisato *una parte del precio, y su mujer también lo sabía*» (*Hechos de los Apóstoles* 5:2). El versículo siguiente repite el verbo en la pregunta de [[Kefaʾ|Kéfāʾ]]. Este aclara después que el vendedor podía disponer del dinero. Lo que le reprocha es haber mentido.
+El hombre del campo se llama [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: «enosfisato *una parte del precio, y su mujer también lo sabía*» (*Hechos de los Apóstoles* 5:2). El versículo siguiente repite el verbo en la pregunta de [[Kefaʾ|Kéfāʾ]]. Este aclara después que el vendedor podía disponer del dinero. Lo que le reprocha es haber mentido.
 
 La Septuaginta, la traducción griega de la Biblia hebrea, emplea este verbo en la historia de [[ʿAkhan|ʿĀkhān]], que había tomado de lo que estaba consagrado a **YHWH** (*Josué* 7:1).
 

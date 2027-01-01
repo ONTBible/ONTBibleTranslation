@@ -28,3 +28,5 @@
 G711 · Ἀριστόβουλος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀριστόβουλος.
+
+Nature : personne

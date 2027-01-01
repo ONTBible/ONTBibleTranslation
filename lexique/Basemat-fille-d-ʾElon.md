@@ -20,7 +20,7 @@ Le verset suivant dit ce que cela fait à la maison : elles sont « *une amertu
 
 ## Deux listes qui ne vont pas ensemble
 
-Dix chapitres plus loin, les femmes de [[ʿEsaw|ʿÉsāw]] sont nommées de nouveau. La fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] s'appelle alors [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Genèse* 36:2). Il y a bien une [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], mais elle est fille de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 36:3). Et celle-là, un autre passage l'appelle [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Genèse* 28:9).
+Dix chapitres plus loin, les femmes de [[ʿEsaw|ʿÉsāw]] sont nommées de nouveau. La fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] s'appelle alors [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Genèse* 36:2). Il y a bien une [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], mais elle est fille de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genèse* 36:3). Et celle-là, un autre passage l'appelle [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Genèse* 28:9).
 
 La fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] portait peut-être deux noms. Ou bien [[ʾElon-le-Ḥitti|ʾÉlon]] avait deux filles. Ou bien deux souvenirs de la même famille ont été gardés côte à côte. Le texte les laisse ainsi, sans les accorder.
 
@@ -48,3 +48,5 @@ Une autre personne le porte.
 — · בָּשְׂמַת
 
 Plusieurs personnes portent ce nom ; le numéro 1315 est le leur à toutes.
+
+Nature : personne

@@ -26,3 +26,5 @@ The sons of Ḥařshāʾ are Temple servants. They return from [[Bavel|Bāvèl]]
 ## Source
 
 2797 · חַרְשָׁא
+
+Nature : personne

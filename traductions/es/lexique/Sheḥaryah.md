@@ -1,4 +1,4 @@
-# Shəḥařyāh
+# ShəḥařYāh
 
 ## Pronunciación
 
@@ -12,17 +12,17 @@
 
 ## El **Shém**
 
-(*Shəḥařyāh* / שְׁחַרְיָה). El nombre termina en *Yāh*, la forma corta de **YHWH**. El principio viene de un verbo, *shāḥař*, buscar desde la mañana. El sentido sería: «Yāh ha buscado».
+(*ShəḥařYāh* / שְׁחַרְיָה). El nombre termina en *Yāh*, la forma corta de **YHWH**. El principio viene de un verbo, *shāḥař*, buscar desde la mañana. El sentido sería: «Yāh ha buscado».
 
 ## Buscar al alba
 
-Este verbo viene de la palabra «aurora». Dice el ardor de quien se levanta temprano para encontrar. Shəḥařyāh es el segundo hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:26). Un hombre de la misma lista, [[Shaḥarayim|Shaḥăřayim]], tiene también un nombre cercano a la aurora. No se lee nada más sobre este hijo.
+Este verbo viene de la palabra «aurora». Dice el ardor de quien se levanta temprano para encontrar. ShəḥařYāh es el segundo hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:26). Un hombre de la misma lista, [[Shaḥarayim|Shaḥăřayim]], tiene también un nombre cercano a la aurora. No se lee nada más sobre este hijo.
 
 ## Ver también
 
 Su casa: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], su padre.
 
-Sus hermanos: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] y [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Sus hermanos: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] y [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Sus hermanos: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂtha
 ## Source
 
 7841 · שְׁחַרְיָה
+
+Nature : personne

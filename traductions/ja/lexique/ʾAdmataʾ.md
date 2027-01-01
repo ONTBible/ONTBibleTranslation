@@ -25,3 +25,5 @@
 ## Source
 
 133 · אַדְמָתָא
+
+Nature : personne

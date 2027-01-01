@@ -31,3 +31,5 @@
 ## Source
 
 7731 · שׁוֹבַךְ
+
+Nature : personne

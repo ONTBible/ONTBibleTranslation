@@ -36,3 +36,5 @@ Der Sohn: [[Yishʿi-fils-d-ʾAppayim|Yishʿī]].
 ## Source
 
 649 · אַפַּיִם
+
+Nature : personne

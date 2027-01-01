@@ -44,3 +44,5 @@ Otras dos personas lo llevan.
 — · שְׁבָא
 
 Varias personas llevan este nombre; el número 7614 es el de todas ellas.
+
+Nature : personne · peuple

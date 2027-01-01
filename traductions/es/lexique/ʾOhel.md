@@ -19,7 +19,7 @@ La tienda es la casa de los pastores y de los viajeros. Es también la palabra q
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
 
-Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥanan
 ## Source
 
 169 · אֹהֶל
+
+Nature : personne

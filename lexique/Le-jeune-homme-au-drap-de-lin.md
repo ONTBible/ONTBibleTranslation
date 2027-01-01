@@ -15,3 +15,5 @@ C'est la nuit où l'on arrête [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Tous les disc
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

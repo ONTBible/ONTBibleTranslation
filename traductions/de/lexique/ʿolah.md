@@ -41,10 +41,6 @@ Da „*atmete*“ **YHWH** „*den besänftigenden Duft ein*“ (*Genesis* 8:21)
 - [Digitales Wörterbuch der deutschen Sprache](https://www.dwds.de/wb/Opfer), unter dem Stichwort „Opfer“, für die beiden Bedeutungen.
 - [Wolfgang Pfeifer, *Etymologisches Wörterbuch des Deutschen*](https://www.dwds.de/wb/etymwb/Holocaust), unter dem Stichwort „Holocaust“, für das Wort im Deutschen; und [*Trésor de la langue française*, unter dem Stichwort „holocauste“](https://www.cnrtl.fr/definition/holocauste), für seinen Weg aus dem Griechischen über das Lateinische.
 
-## Formes
-
-ʿoloth
-
 ## Source
 
 5930 a · עֹלָה

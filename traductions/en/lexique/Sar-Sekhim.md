@@ -28,3 +28,5 @@ Sař-Səkhīm is in the list, followed by the title *řav-sāřīs*, “chief of
 ## Source
 
 8310 · שַׂרְ־סְכִים
+
+Nature : personne

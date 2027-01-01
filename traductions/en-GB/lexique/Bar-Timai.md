@@ -12,7 +12,7 @@ It is not a first name: it is ==a line of descent==. *Bař*, in Aramaic, means �
 
 *Mark* says it himself, by doubling the name: “*the son of [[Timaios]], Bartimaios*” (*Mark* 10:46). He translates the Aramaic for his Greek readers, and in doing so he gives the father the form of a Greek name, [[Timaios|Timaios]]. The meaning of this name is debated, and the ONT chooses none.
 
-This same *bař* is found in the Aramaic chapters of *Ezra* and *Daniel*. At the return from exile, those who rebuild the house of **ʾĔlohīm** are named this way: “[[Zerubbavel|Zəřubbāvèl]], *son of [[Sheʾaltiʾel|Shəʾaltīʾél]], and* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *son of [[Yehotsadaq|Yōtsādāq]]*” — *bař [[Sheʾaltiʾel|Shəʾaltīʾél]]*, *bař [[Yehotsadaq|Yōtsādāq]]* (*Ezra* 5:2). ==A man is named by his father, in the language spoken at home.==
+This same *bař* is found in the Aramaic chapters of *Ezra* and *Daniel*. At the return from exile, those who rebuild the house of **ʾĔlohīm** are named this way: “[[Zerubbavel|Zəřubbāvèl]], *son of [[Sheʾaltiʾel|ShəʾaltīʾÉl]], and* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *son of [[Yehotsadaq|Yōtsādāq]]*” — *bař [[Sheʾaltiʾel|ShəʾaltīʾÉl]]*, *bař [[Yehotsadaq|Yōtsādāq]]* (*Ezra* 5:2). ==A man is named by his father, in the language spoken at home.==
 
 So all we know of him is this: whose son he is. His first name, if he had another, was not kept.
 
@@ -46,3 +46,5 @@ Langue : araméen
 The name comes to us only from the Greek of *Mark*, Βαρτιμαῖος, which *Mark* himself unfolds as “son of Timaios”. ==No Hebrew number can be assigned to it==, and no pointed Aramaic form can be given without inventing it.
 
 The first element, *bař*, is in the Hebrew Bible: 1247, in the Aramaic chapters of *Ezra* and *Daniel*.
+
+Nature : personne

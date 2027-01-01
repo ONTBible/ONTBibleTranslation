@@ -27,3 +27,5 @@ He is present at the council where it is decided that [[Washti|Washtī]] will no
 ## Source
 
 8369 · שֵׁתָר
+
+Nature : personne

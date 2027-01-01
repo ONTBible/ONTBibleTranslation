@@ -15,13 +15,13 @@
 
 ## Un des fils du premier mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] est le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Quand le récit présente sa maison, il cite trois fils : [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] et Malkī-Shūaʿ (*1 Samuel* 14:49). Les deux filles viennent ensuite. Les listes des *Chroniques*, elles, le placent juste après l'aîné (*1 Chroniques* 8:33).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] est le premier **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Quand le récit présente sa maison, il cite trois fils : [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] et Malkī-Shūaʿ (*1 Samuel* 14:49). Les deux filles viennent ensuite. Les listes des *Chroniques*, elles, le placent juste après l'aîné (*1 Chroniques* 8:33).
 
 Aucune parole de lui n'est rapportée, et aucun enfant ne lui est donné.
 
 ## Sur la montagne de Gilboaʿ
 
-Les [[Pelishtim|Pəlishtīm]] attaquent. Les hommes de [[Yisraʾel|Yisřāʾél]] s'enfuient et tombent sur la montagne de [[Gilboaʿ]]. L'ennemi serre de près [[Shaʾul-fils-de-Qish|Shāʾūl]] et ses fils. ==Il tue trois frères le même jour== : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et Malkī-Shūaʿ (*1 Samuel* 31:2). Leur père, blessé par les archers, meurt à son tour.
+Les [[Pelishtim|Pəlishtīm]] attaquent. Les hommes de [[Yisraʾel|YisřāʾÉl]] s'enfuient et tombent sur la montagne de [[Gilboaʿ]]. L'ennemi serre de près [[Shaʾul-fils-de-Qish|Shāʾūl]] et ses fils. ==Il tue trois frères le même jour== : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et Malkī-Shūaʿ (*1 Samuel* 31:2). Leur père, blessé par les archers, meurt à son tour.
 
 Des hommes de [[Yavesh-Gilʿad|Yāvésh Gilʿād]] marchent toute la nuit pour aller reprendre les corps de [[Shaʾul-fils-de-Qish|Shāʾūl]] et de ses fils (*1 Samuel* 31:12).
 
@@ -39,3 +39,5 @@ Ses frères et sœurs : [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾ
 ## Source
 
 4444 · מַלְכִּי־שׁוּעַ
+
+Nature : personne

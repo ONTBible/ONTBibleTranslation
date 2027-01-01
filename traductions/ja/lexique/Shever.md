@@ -33,3 +33,5 @@ Shèvèř（シェヴェㇽ）は、[[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]
 ## Source
 
 7669 · שֶׁבֶר
+
+Nature : personne

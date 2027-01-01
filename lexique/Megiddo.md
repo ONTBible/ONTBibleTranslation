@@ -24,15 +24,15 @@ Les rois de [[Kenaʿan|Kənaʿan]] y combattent contre [[Devorah|Dəvōřāh]] e
 
 [[Shelomoh|Shəlomoh]] la bâtit, avec [[Ḥātsōř]] et [[Gezer|Gèzèř]] (*1 Rois* 9:15).
 
-Deux rois de [[Yehudah|Yəhūdāh]] y sont frappés, ou y meurent. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], blessé, s'y enfuit et y meurt (*2 Rois* 9:27). Et [[Yoʾshiyyāhū]] y monte à la rencontre du [[Pařʿoh]] [[Nekho|Nəkhō]], ==qui lui fait dire de ne pas se mettre en travers==. Il y va quand même, déguisé, et les archers l'atteignent ==dans la plaine de Məgiddō== (*2 Chroniques* 35:21-23).
+Deux rois de [[Yehudah|Yəhūdāh]] y sont frappés, ou y meurent. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], blessé, s'y enfuit et y meurt (*2 Rois* 9:27). Et [[YoʾshiYYāhū]] y monte à la rencontre du [[Pařʿoh]] [[Nekho|Nəkhō]], ==qui lui fait dire de ne pas se mettre en travers==. Il y va quand même, déguisé, et les archers l'atteignent ==dans la plaine de Məgiddō== (*2 Chroniques* 35:21-23).
 
 Les deux récits ne disent pas la même fin. *2 Rois* 23:29-30 le fait mourir à Məgiddō, et ramener mort. *2 Chroniques* 35:24 le ramène blessé à [[Yerushalayim|Yəřūshālayim]], où il meurt, et tout [[Yehudah|Yəhūdāh]] le pleure.
 
 ### La plaine du deuil
 
-Le **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] annonce un jour où l'on pleurera à [[Yerushalayim|Yəřūshālayim]] ==comme le deuil de [[Hadad-Rimmon|Hădad-Řimmōn]] dans la plaine de Məgiddōn== (*Zacharie* 12:11), avec la forme en *n*. De quel deuil s'agit-il ? ==Le texte ne le dit pas.==
+Le **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] annonce un jour où l'on pleurera à [[Yerushalayim|Yəřūshālayim]] ==comme le deuil de [[Hadad-Rimmon|Hădad-Řimmōn]] dans la plaine de Məgiddōn== (*Zacharie* 12:11), avec la forme en *n*. De quel deuil s'agit-il ? ==Le texte ne le dit pas.==
 
-Le Targum y met deux deuils : celui du roi [[ʾAḥʾav|ʾAḥʾāv]], tué par un homme nommé [[Hadad-Rimmon|Hădad-Řimmōn]], et celui de [[Yoʾshiyyāhū]], tué dans la plaine de Məgiddō. D'autres pensent à un rite pour un dieu, parce que le nom assemble deux noms de dieux de l'orage : Hădad, et *Rammânu*, comme les Assyriens l'appelaient.
+Le Targum y met deux deuils : celui du roi [[ʾAḥʾav|ʾAḥʾāv]], tué par un homme nommé [[Hadad-Rimmon|Hădad-Řimmōn]], et celui de [[YoʾshiYYāhū]], tué dans la plaine de Məgiddō. D'autres pensent à un rite pour un dieu, parce que le nom assemble deux noms de dieux de l'orage : Hădad, et *Rammânu*, comme les Assyriens l'appelaient.
 
 ### Har Məgiddō
 
@@ -50,7 +50,7 @@ Le *n* de la fin n'est pas dans la forme *Məgiddō*, mais *Zacharie* l'écrit l
 
 ## Voir aussi
 
-Ceux qui y combattent : [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. Celui qui la bâtit : [[Shelomoh|Shəlomoh]], avec [[Ḥātsōř]].
+Ceux qui y combattent : [[Devorah|Dəvōřāh]], [[YoʾshiYYāhū]]. Celui qui la bâtit : [[Shelomoh|Shəlomoh]], avec [[Ḥātsōř]].
 
 ## D'où nous le savons
 
@@ -68,3 +68,5 @@ Megiddon
 
 4023 · מְגִדּוֹ
 G717 · Ἁρμαγεδών
+
+Nature : lieu

@@ -15,7 +15,7 @@ Later, the Greek historian Herodotus knows of *Tibarenians*, who pay tax to the 
 
 ## Two names that go together
 
-Tūvāl and [[Meshekh|Mèshèkh]] almost always go in a pair: in the table of the peoples (*Genesis* 10:2), then in *Yəḥèzqéʾl*. And Herodotus, who was Greek, also names the Moschians and the Tibarenians side by side. ==The Hebrew text and the Greek historian saw the same neighbors.==
+Tūvāl and [[Meshekh|Mèshèkh]] almost always go in a pair: in the table of the peoples (*Genesis* 10:2), then in *YəḥèzqÉʾl*. And Herodotus, who was Greek, also names the Moschians and the Tibarenians side by side. ==The Hebrew text and the Greek historian saw the same neighbors.==
 
 *Ezekiel* 27:13 shows them at the market of [[Tsor|Tsoř]], with [[Yawan|Yāwān]]. There they trade objects of bronze, and human beings: the text says *nèfèsh ʾādām*, “a **nèfèsh** of **ʾādām**”. In 32:26, they are lying among the dead, they who made the living tremble. In 38:2, they march behind [[Gog-du-pays-de-Magog|Gōg]].
 
@@ -40,3 +40,5 @@ The name that resembles it, before the **mabbūl**: [[Tuval-Qayin|Tūval-Qayin]]
 ## Source
 
 8422 · תֻּבַל
+
+Nature : personne · peuple

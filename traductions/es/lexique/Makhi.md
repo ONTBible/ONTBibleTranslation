@@ -12,13 +12,13 @@
 
 ## De la tribu de Gād
 
-Mākhī es el último padre nombrado en la lista de los doce exploradores. Su hijo [[Geʾuʾel|Gəʾūʾél]] representa en ella a [[Gad-fils-de-Yaʿaqov|Gād]] (*Números* 13:15).
+Mākhī es el último padre nombrado en la lista de los doce exploradores. Su hijo [[Geʾuʾel|GəʾūʾÉl]] representa en ella a [[Gad-fils-de-Yaʿaqov|Gād]] (*Números* 13:15).
 
 Más tarde, esta tribu no se instalará en [[Kenaʿan|Kənaʿan]] mismo. Pedirá quedarse al otro lado del [[Yarden|Yařdén]], a oriente, porque la tierra es allí buena para los rebaños (*Números* 32:1-5). Del propio Mākhī solo se conoce el nombre. Nadie más lo lleva en la Biblia.
 
 ## Ver también
 
-Su hijo: [[Geʾuʾel|Gəʾūʾél]].
+Su hijo: [[Geʾuʾel|GəʾūʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su hijo: [[Geʾuʾel|Gəʾūʾél]].
 ## Source
 
 4352 · מָכִי
+
+Nature : personne

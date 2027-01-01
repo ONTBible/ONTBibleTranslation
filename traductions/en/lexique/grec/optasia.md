@@ -10,7 +10,7 @@
 
 Something shows itself, and someone sees it. The (*optasia* / ὀπτασία) belongs to the family of “to see”. It names an apparition, a vision, sometimes simply an appearance.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] comes out of the sanctuary and can no longer speak. The people who were waiting for him understand “*that he had seen an* optasian *in the sanctuary*” (*Luke* 1:22). Some women come back from the tomb saying that they “*had seen an* optasian *of* **malʾākhīm**” (*Luke* 24:23).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] comes out of the sanctuary and can no longer speak. The people who were waiting for him understand “*that he had seen an* optasian *in the sanctuary*” (*Luke* 1:22). Some women come back from the tomb saying that they “*had seen an* optasian *of* **malʾākhīm**” (*Luke* 24:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], before King [[Agrippas]], uses this word for the light and the voice that stopped him on the road: “*I did not disobey the* optasia *from heaven*” (*Acts of the Apostles* 26:19). Elsewhere he puts the word in the plural, next to the unveilings: “*I will come to the* optasias *and unveilings of the Lord*” (*2 Corinthians* 12:1).
 

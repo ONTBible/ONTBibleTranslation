@@ -22,7 +22,7 @@ Diese beiden benachbarten Namen sind auch die von zwei Ländern des Goldes. Das 
 
 Das Haus: [[Yoqtan|Yoqtān]], der Vater.
 
-Die Brüder: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] und [[Yovav|Yōvāv]].
+Die Brüder: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾÉl]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] und [[Yovav|Yōvāv]].
 
 ## Derselbe Name
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · חֲוִילָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2341 gehört ihnen allen.
+
+Nature : personne

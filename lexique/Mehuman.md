@@ -28,3 +28,5 @@ Məhūmān est le premier des sept serviteurs à recevoir l'ordre : amener la re
 ## Source
 
 4104 · מְהוּמָן
+
+Nature : personne

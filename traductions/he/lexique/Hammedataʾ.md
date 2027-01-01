@@ -37,3 +37,5 @@
 ## Source
 
 4099 · הַמְּדָתָא
+
+Nature : personne

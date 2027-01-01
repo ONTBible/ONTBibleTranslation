@@ -12,7 +12,7 @@
 
 ## “Qəʿīlāh（客依¯拉¯°）的父亲”
 
-[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派的名单提到 [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（荷¯迪伊雅¯°）的 **ʾishshāh**（以什沙¯°）所生的儿子，她是 [[Naḥam-fils-de-Hodiyyah|Naḥam]]（纳海姆）的姐妹：“[[Qeʿilah|Qəʿīlāh]]（客依¯拉¯°）*的父亲，那个 Gařmī（加尔米¯），和 [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（艾什忒摩娅鄂），那个 [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*（玛亚˘桦¯锡¯）”（*历代志上* 4:19）。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派的名单提到 [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（荷¯迪伊雅¯°）的 **ʾishshāh**（以什沙¯°）所生的儿子，她是 [[Naḥam-fils-de-Hodiyyah|Naḥam]]（纳海姆）的姐妹：“[[Qeʿilah|Qəʿīlāh]]（客依¯拉¯°）*的父亲，那个 Gařmī（加尔米¯），和 [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（艾什忒摩娅鄂），那个 [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*（玛亚˘桦¯锡¯）”（*历代志上* 4:19）。
 
 [[Qeʿilah|Qəʿīlāh]]（客依¯拉¯°）是一座城。在这些名单里，一座城的“父亲”，指的是建城的人，或者城里居民的祖先。
 
@@ -20,7 +20,7 @@
 
 ## 另见
 
-他的母亲：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（荷¯迪伊雅¯°），或者 [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（荷¯迪伊雅¯°）的 **ʾishshāh**（以什沙¯°）。
+他的母亲：[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（荷¯迪伊雅¯°），或者 [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（荷¯迪伊雅¯°）的 **ʾishshāh**（以什沙¯°）。
 
 他母亲的兄弟：[[Naḥam-fils-de-Hodiyyah|Naḥam]]（纳海姆）。
 
@@ -34,3 +34,5 @@
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

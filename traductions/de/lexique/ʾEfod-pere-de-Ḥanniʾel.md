@@ -11,15 +11,15 @@
 
 (*ʾÉfod* / אֵפֹד). Es ist dasselbe Wort wie das Gewand aus Leinen und Gold, das der Hohe **kohén** auf den Schultern trägt, das Efod (*Exodus* 28:6).
 
-## Vater von Ḥannīʾél
+## Vater von ḤannīʾÉl
 
-ʾÉfod ist aus [[Menashsheh|Mənashshèh]], einem der beiden Stämme, die von [[Yosef-fils-de-Yaʿaqov|Yōséf]] kommen. Sein Sohn [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]] wird ausgewählt, um mit neun anderen Oberhäuptern [[Kenaʿan|Kənaʿan]] aufzuteilen (*Numeri* 34:23).
+ʾÉfod ist aus [[Menashsheh|Mənashshèh]], einem der beiden Stämme, die von [[Yosef-fils-de-Yaʿaqov|Yōséf]] kommen. Sein Sohn [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl]] wird ausgewählt, um mit neun anderen Oberhäuptern [[Kenaʿan|Kənaʿan]] aufzuteilen (*Numeri* 34:23).
 
 Nichts verbindet den Mann mit dem Gewand, außer dem Wort. Der Text erzählt nicht, warum er so hieß, und er nennt ihn sonst nirgends.
 
 ## Siehe auch
 
-Der Sohn: [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
+Der Sohn: [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Der Sohn: [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
 ## Source
 
 641 · אֵפֹד
+
+Nature : personne

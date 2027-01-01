@@ -25,14 +25,14 @@ Bařzillay a quatre-vingts ans. Il ne sent plus le goût de ce qu'il mange et n'
 
 [[Dawid|Dāwid]] mourant demande encore à son fils d'agir avec **ḥèsèd**, avec fidélité, envers les fils de Bařzillay : qu'ils mangent à sa table (*1 Rois* 2:7).
 
-Des siècles plus tard, une famille de **kohănīm** porte son nom. [[Barzillay-le-kohen|Leur ancêtre]] avait épousé une de ses filles et pris le nom de cette maison (*Esdras* 2:61).
+Des siècles plus tard, une famille de **kohănīm** porte son nom. [[Barzillay-le-kohen|Leur ancêtre]] avait épousé [[La-fille-de-Barzillay-epouse-d-un-kohen|une de ses filles]] et pris le nom de cette maison (*Esdras* 2:61).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
 - [[Barzillay-le-kohen|Bařzillay, le kohén]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, père de ʿAdřīʾÉl]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Deux autres personnes le portent.
 — · בַּרְזִלַּי
 
 Plusieurs personnes portent ce nom ; le numéro 1271 est le leur à toutes.
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Guardar lo que no se toca
 
-El arca de **YHWH** viaja en medio del pueblo. En el primer viaje, un hombre había extendido la mano para sujetarla, y había muerto (*1 Crónicas* 13:9-10). Esta vez se ponen porteros junto a ella. ʾÈlqānāh es uno de ellos, con Bèřèkhyāh (*1 Crónicas* 15:23). El versículo siguiente añade otros dos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]. ʾÈlqānāh es un nombre frecuente entre los [[Lewi|Ləwiyyim]]. De este no se indica ni padre ni familia.
+El arca de **YHWH** viaja en medio del pueblo. En el primer viaje, un hombre había extendido la mano para sujetarla, y había muerto (*1 Crónicas* 13:9-10). Esta vez se ponen porteros junto a ella. ʾÈlqānāh es uno de ellos, con BèřèkhYāh (*1 Crónicas* 15:23). El versículo siguiente añade otros dos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y [[Yeʿiʾel-portier-et-joueur-de-lyre|YəḥiYYāh]]. ʾÈlqānāh es un nombre frecuente entre los [[Lewi|Ləwiyyim]]. De este no se indica ni padre ni familia.
 
 ## El mismo nombre
 
@@ -39,3 +39,5 @@ Otras siete personas lo llevan.
 — · אֶלְקָנָה
 
 Varias personas llevan este nombre; el número 511 es el de todas ellas.
+
+Nature : personne

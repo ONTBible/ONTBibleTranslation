@@ -36,3 +36,5 @@ The woman who builds it: [[Sheʾerah|Shèʾĕřāh]]. The other town she builds:
 ## Source
 
 242 · אֻזֵּן שֶׁאֱרָה
+
+Nature : lieu

@@ -16,15 +16,15 @@
 
 ## L'invitation
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a presque fini la muraille de [[Yerushalayim|Yəřūshālayim]]. Il ne manque que les portes. Ses ennemis, [[Sanvallat]] et [[Geshem|Gèshèm]], lui envoient un message aimable : viens, rencontrons-nous dans la plaine d'ʾŌnō.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] a presque fini la muraille de [[Yerushalayim|Yəřūshālayim]]. Il ne manque que les portes. Ses ennemis, [[Sanvallat]] et [[Geshem|Gèshèm]], lui envoient un message aimable : viens, rencontrons-nous dans la plaine d'ʾŌnō.
 
-C'est loin de la ville, loin de ses hommes. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] comprend : « *ils pensaient à me faire du mal* » (*Néhémie* 6:2). Il ne les accuse pas. Il répond : « *Je fais un grand travail, et je ne peux pas descendre* » (*Néhémie* 6:3).
+C'est loin de la ville, loin de ses hommes. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] comprend : « *ils pensaient à me faire du mal* » (*Néhémie* 6:2). Il ne les accuse pas. Il répond : « *Je fais un grand travail, et je ne peux pas descendre* » (*Néhémie* 6:3).
 
 ==Ils envoient ce message quatre fois. Quatre fois, il donne la même réponse== (*Néhémie* 6:4).
 
 ## Voir aussi
 
-Celui qui n'y va pas : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ceux qui l'invitent : [[Sanvallat]] et [[Geshem|Gèshèm]]. La famille qui l'a bâtie : [[ʾElpaʿal|ʾÈlpaʿal]].
+Celui qui n'y va pas : [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Ceux qui l'invitent : [[Sanvallat]] et [[Geshem|Gèshèm]]. La famille qui l'a bâtie : [[ʾElpaʿal|ʾÈlpaʿal]].
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Celui qui n'y va pas : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ceux qu
 ## Source
 
 207 · אוֹנוֹ
+
+Nature : lieu

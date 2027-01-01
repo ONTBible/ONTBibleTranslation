@@ -26,3 +26,5 @@ Dort bleibt sie. Sie wird den König nur wiedersehen, wenn er Lust dazu hat und 
 ## Source
 
 8190 · שַׁעֲשְׁגַז
+
+Nature : personne

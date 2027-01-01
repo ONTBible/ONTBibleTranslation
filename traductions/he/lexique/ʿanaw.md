@@ -55,7 +55,7 @@
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+ʿanaw · ʿanayw
 
 ## Source
 

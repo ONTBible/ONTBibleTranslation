@@ -37,3 +37,5 @@ One other person bears it.
 — · יָפִיעַ
 
 Several people bear this name; the number 3309 belongs to all of them.
+
+Nature : personne

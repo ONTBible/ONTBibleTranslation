@@ -25,3 +25,5 @@ Thirteen chiefs of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] are named one after a
 ## Source
 
 4877 · מְשׁוֹבָב
+
+Nature : personne

@@ -34,7 +34,7 @@ Mattān（玛特塔¯恩）是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（�
 另有两个人也叫这个名字。
 
 - [[Mattan-kohen-du-Baʿal|Mattān（玛特塔¯恩），Baʿal（巴亚勒）的 kohén（科亥恩）]]
-- [[Mattan-pere-de-Shefatyah|Mattān（玛特塔¯恩），Shəfatyāh（舍法特雅¯°）的父亲]]
+- [[Mattan-pere-de-Shefatyah|Mattān（玛特塔¯恩），ShəfatYāh（舍法特雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@ Mattān（玛特塔¯恩）是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]（�
 G3157 · Ματθάν
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

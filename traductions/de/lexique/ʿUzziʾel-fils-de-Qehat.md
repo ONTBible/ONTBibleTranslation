@@ -1,4 +1,4 @@
-# ʿUzzīʾél, Sohn von Qəhāth
+# ʿUzzīʾÉl, Sohn von Qəhāth
 
 ## Aussprache
 
@@ -11,27 +11,27 @@
 
 ## Der **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל). Der Name bedeutet „Meine Kraft ist **ʾÉl**“.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל). Der Name bedeutet „Meine Kraft ist **ʾÉl**“.
 
 ## Zwei Söhne, zu einer schrecklichen Arbeit gerufen
 
-ʿUzzīʾél ist der letzte der vier Söhne von [[Qehat|Qəhāth]] und der Onkel von [[ʾAharon|ʾAhăřon]].
+ʿUzzīʾÉl ist der letzte der vier Söhne von [[Qehat|Qəhāth]] und der Onkel von [[ʾAharon|ʾAhăřon]].
 
 In der Wüste trifft ein Unglück das Haus von [[ʾAharon|ʾAhăřon]]. Zwei seiner Söhne bringen ein Feuer vor **YHWH**, das er nicht verlangt hatte. Ein Feuer geht aus und tötet sie. Man muss die Leichname wegbringen, und ihr Vater darf das Zelt nicht verlassen.
 
-Da ruft [[Mosheh|Moshèh]] [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] und [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]], „*Söhne von ʿUzzīʾél, dem Onkel von [[ʾAharon|ʾAhăřon]]*“ (*Levitikus* 10:4). Die beiden Cousins treten heran und tragen die Toten aus dem Lager hinaus, in ihren Gewändern.
+Da ruft [[Mosheh|Moshèh]] [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]] und [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]], „*Söhne von ʿUzzīʾÉl, dem Onkel von [[ʾAharon|ʾAhăřon]]*“ (*Levitikus* 10:4). Die beiden Cousins treten heran und tragen die Toten aus dem Lager hinaus, in ihren Gewändern.
 
 ## Der jüngste Zweig an der Spitze der anderen
 
 Die Nachkommen der vier Brüder bilden eine einzige Gruppe, die von [[Qehat|Qəhāth]]. Sie lagern im Süden des Zeltes von **YHWH**. Bei jedem Aufbruch tragen sie die Lade, den Tisch und den Leuchter.
 
-An ihrer Spitze würde man einen Sohn des Erstgeborenen erwarten. Doch es ist [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], „*Sohn von ʿUzzīʾél*“ (*Numeri* 3:30), der sie befehligt. Er ist derselbe Mann wie [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: Sein Name wird auf zwei Weisen geschrieben. Der Text erklärt diese Wahl nicht.
+An ihrer Spitze würde man einen Sohn des Erstgeborenen erwarten. Doch es ist [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], „*Sohn von ʿUzzīʾÉl*“ (*Numeri* 3:30), der sie befehligt. Er ist derselbe Mann wie [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: Sein Name wird auf zwei Weisen geschrieben. Der Text erklärt diese Wahl nicht.
 
 ## Hundertzwölf Männer für die Lade
 
 Zur Zeit von [[Dawid|Dāwid]] gibt es die Familie noch immer. Als die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, schickt sie [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]], ihren **sař**, ihr Oberhaupt, mit hundertzwölf Männern (*1. Chronik* 15:10). Die Leute von [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] werden getrennt gezählt: Es sind zweihundert.
 
-Dann verteilt [[Dawid|Dāwid]] die Arbeit für das Haus, das sein Sohn bauen wird. Zwei Oberhäupter sind für ʿUzzīʾél eingetragen: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], der erste, und [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]], der zweite (*1. Chronik* 23:20).
+Dann verteilt [[Dawid|Dāwid]] die Arbeit für das Haus, das sein Sohn bauen wird. Zwei Oberhäupter sind für ʿUzzīʾÉl eingetragen: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], der erste, und [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]], der zweite (*1. Chronik* 23:20).
 
 ## Siehe auch
 
@@ -39,17 +39,17 @@ Das Haus: [[Qehat|Qəhāth]], der Vater.
 
 Die Brüder: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]] und [[Ḥevron-fils-de-Qehat|Ḥèvřōn]].
 
-Die Kinder: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] und [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Die Kinder: [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] und [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, Nachkomme von Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, Sohn von Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, Sohn von Hémān]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, Sohn von Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, Sohn von Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, Nachkomme von Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, Sohn von Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, Sohn von Hémān]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, Sohn von Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, Sohn von ḤařhăYāh]]
 
 ## Woher wir das wissen
 
@@ -62,3 +62,5 @@ Fünf weitere Personen tragen ihn.
 — · עֻזִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5816 gehört ihnen allen.
+
+Nature : personne

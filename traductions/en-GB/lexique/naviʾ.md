@@ -11,7 +11,7 @@
 
 A man stands at the gate of a city and announces what is going to happen. English calls him a “prophet”, and many of us hear “someone who predicts the future”. That picture is incomplete.
 
-Watch what the **nəvīʾīm** do, page after page. They look at ==what is there now==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] sees merchants who tamper with their scales (Amos 8:5). [[Yirmeyahu|Yiřməyāhū]] sees a king building his palace with work he does not pay for (Jeremiah 22:13). [[Yeshaʿyahu|Yəshaʿyāhū]] sees a widow being robbed, while the worship goes on without a single mistake (Isaiah 1:13-17 and 10:2).
+Watch what the **nəvīʾīm** do, page after page. They look at ==what is there now==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] sees merchants who tamper with their scales (Amos 8:5). [[Yirmeyahu|YiřməYāhū]] sees a king building his palace with work he does not pay for (Jeremiah 22:13). [[Yeshaʿyahu|YəshaʿYāhū]] sees a widow being robbed, while the worship goes on without a single mistake (Isaiah 1:13-17 and 10:2).
 
 Then they pronounce **mishpāt** on what they see. They say where the **bəřīth** is being kept, and where it is being betrayed.
 
@@ -21,7 +21,7 @@ They speak of it too, and often. But it comes ==as a consequence==.
 
 ==Think less of a fortune-teller, and more of someone who reads an X-ray.== She tells you what is there, and what will happen if you do nothing. She tells you so that you will do something.
 
-**YHWH** says so to [[Yirmeyahu|Yiřməyāhū]]. If he has spoken of destroying a **gōy**, and that **gōy** turns back from its evil, then he too turns back from what he had said (Jeremiah 18:7-8). That is what happens at [[Ninweh|Nīnəwéh]] (Jonah 3:10).
+**YHWH** says so to [[Yirmeyahu|YiřməYāhū]]. If he has spoken of destroying a **gōy**, and that **gōy** turns back from its evil, then he too turns back from what he had said (Jeremiah 18:7-8). That is what happens at [[Ninweh|Nīnəwéh]] (Jonah 3:10).
 
 So the ==nāvīʾ== (*nāvīʾ* / נָבִיא) tells people where the road they are on leads. He tells them ==so that they can take another one==.
 
@@ -55,7 +55,7 @@ It is also why the ONT gives the name *Gəvūřōth ha-Nəvīʾīm* to the book 
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 316 times, including 95 in Yiřməyāhū; *nəvīʾāh*, 6 times.
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 316 times, including 95 in YiřməYāhū; *nəvīʾāh*, 6 times.
 - [T. Jonathan Stökl, “נָבִיא/נְבִיאָה”](https://sahd-online.com/words/nabi2/), *Semantics of Ancient Hebrew Database*, 2010, revised in 2024. He sets out the debate between “the one who calls” (Fleming) and “the one who is called” (Huehnergard). He adds that the word did not keep a single meaning from one book to another.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נָבִיא. They translate it first of all as ==spokesman==.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N/1, pages 31 and 32, under the entries *nabû*: to call, to name to a charge, to proclaim. The inscription of Ḥammurapi is cited there.
@@ -65,7 +65,7 @@ It is also why the ONT gives the name *Gəvūřōth ha-Nəvīʾīm* to the book 
 
 ## Formes
 
-naviʾ · neviʾim · Neviʾim · nəvīʾīm
+naviʾ
 
 ## Source
 

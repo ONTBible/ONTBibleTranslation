@@ -30,3 +30,5 @@ Sus hermanos: [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]] 
 ## Source
 
 593 · אֲנִיעָם
+
+Nature : personne

@@ -17,7 +17,7 @@ In der Septuaginta geben 34 von 38 verglichenen Stellen dieselbe hebräische Wur
 
 So lässt sich auch anderes messen als ein Weg. Zu einem Schreiber, der gut geantwortet hat, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Du bist nicht* makran *von der Königsherrschaft von* **ʾĔlohīm**“ (*Markus* 12:34).
 
-Schließlich bezeichnet das Wort Menschen. An die Epheser heißt es: „*Ihr, die ihr einst* makran *wart, seid nah geworden*“ (*Epheser* 2:13). Dahinter kann man [[Yeshaʿyahu|Yəshaʿyāhū]] hören: „**Shālōm**, **shālōm** *dem Fernen und dem Nahen*“ (*Jesaja* 57:19).
+Schließlich bezeichnet das Wort Menschen. An die Epheser heißt es: „*Ihr, die ihr einst* makran *wart, seid nah geworden*“ (*Epheser* 2:13). Dahinter kann man [[Yeshaʿyahu|YəshaʿYāhū]] hören: „**Shālōm**, **shālōm** *dem Fernen und dem Nahen*“ (*Jesaja* 57:19).
 
 ## Woher wir das wissen
 

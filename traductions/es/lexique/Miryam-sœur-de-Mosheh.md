@@ -46,9 +46,9 @@ El corpus se acuerda de ella dos veces más: «*acuérdate de lo que* **YHWH**, 
 
 El mismo **shém**, llevado por otras: [[Miryam-mère-de-Yeshuaʿ|Miřyām, madre de Yéshūaʿ]], [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]], [[Miryam-de-Migdal|Miřyām de Migdāl]]. Las *Bəsōřōth* nombran a otras más — la madre de Yaʿăqov y de Yose (*Marcos* 15:40), una Miřyām al pie de la ejecución (*Juan* 19:25), la madre de [[Markos|Yōḥānān]], a quien llaman [[Markos|Mařqūs]] (*Hechos de los Apóstoles* 12:12) —, una Miřyām recibe el saludo de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romanos* 16:6), y otra aparece en una genealogía de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:17), en un versículo demasiado oscuro para decir si es un hombre o una mujer.
 
-Su casa: [[Moshèh]] y [[ʾAhăřon]], sus hermanos. [[Ḥur-de-Yehudah|Ḥūř]], a quien *Yōséf bén Mattithyāhū* (Josefo) hace su marido. El lugar de su muerte: [[Qādésh]]. La fuente amarga: [[Māřāh]].
+Su casa: [[Moshèh]] y [[ʾAhăřon]], sus hermanos. [[Ḥur-de-Yehudah|Ḥūř]], a quien *Yōséf bén MattithYāhū* (Josefo) hace su marido. El lugar de su muerte: [[Qādésh]]. La fuente amarga: [[Māřāh]].
 
-Las otras mujeres a las que el texto hebreo llama *nəvīʾāh*: [[Devorah|Dəvōřāh]] (*Jueces* 4:4), [[Ḥuldāh]] (*2 Reyes* 22:14), la mujer de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 8:3) y [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]] (*Nehemías* 6:14). **nāvīʾ**, por lo que la llaman.
+Las otras mujeres a las que el texto hebreo llama *nəvīʾāh*: [[Devorah|Dəvōřāh]] (*Jueces* 4:4), [[Ḥuldāh]] (*2 Reyes* 22:14), la mujer de [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaías* 8:3) y [[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh]] (*Nehemías* 6:14). **nāvīʾ**, por lo que la llaman.
 
 ## El mismo nombre
 
@@ -77,3 +77,5 @@ Otras siete personas lo llevan.
 Varias personas llevan este nombre; el número 4813 es el de todas ellas.
 
 Doce de los trece versículos donde el texto hebreo escribe este nombre son suyos; el decimotercero es la Miřyām de la genealogía de Yəhūdāh (*1 Crónicas* 4:17). Todas las Miřyām comparten este número.
+
+Nature : personne

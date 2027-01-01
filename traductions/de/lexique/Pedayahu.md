@@ -1,4 +1,4 @@
-# Pədāyāhū
+# PədāYāhū
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*Pədāyāhū* / פְּדָיָהוּ) bedeutet „**YHWH** hat losgekauft“, so wie man bezahlt, damit jemand frei wird.
+(*PədāYāhū* / פְּדָיָהוּ) bedeutet „**YHWH** hat losgekauft“, so wie man bezahlt, damit jemand frei wird.
 
-## Vater von Yōʾél
+## Vater von YōʾÉl
 
-Pədāyāhū ist aus dem Stamm [[Menashsheh|Mənashshèh]]. Sein Sohn [[Yoʾel-fils-de-Pedayahu|Yōʾél]] führt zur Zeit von [[Dawid|Dāwid]] die Hälfte dieses Stammes, die westlich des [[Yarden|Yařdén]] lebt (*1. Chronik* 27:20). Andere Männer haben fast denselben Namen, in seiner Kurzform, [[Pedayah-pere-de-Zevudah|Pədāyāh]]. Einer von ihnen ist der Großvater eines **mèlèkh** von [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2. Könige* 23:36). Dieser hier ist der einzige, dessen Name auf *-yāhū* endet.
+PədāYāhū ist aus dem Stamm [[Menashsheh|Mənashshèh]]. Sein Sohn [[Yoʾel-fils-de-Pedayahu|YōʾÉl]] führt zur Zeit von [[Dawid|Dāwid]] die Hälfte dieses Stammes, die westlich des [[Yarden|Yařdén]] lebt (*1. Chronik* 27:20). Andere Männer haben fast denselben Namen, in seiner Kurzform, [[Pedayah-pere-de-Zevudah|PədāYāh]]. Einer von ihnen ist der Großvater eines **mèlèkh** von [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2. Könige* 23:36). Dieser hier ist der einzige, dessen Name auf *-yāhū* endet.
 
 ## Siehe auch
 
-Der Sohn: [[Yoʾel-fils-de-Pedayahu|Yōʾél]].
+Der Sohn: [[Yoʾel-fils-de-Pedayahu|YōʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Sohn: [[Yoʾel-fils-de-Pedayahu|Yōʾél]].
 — · פְּדָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6305 gehört ihnen allen.
+
+Nature : personne

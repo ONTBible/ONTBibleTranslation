@@ -35,3 +35,5 @@ Two other people bear it.
 — · יְהוֹרָם
 
 Several people bear this name; the number 3088 belongs to all of them.
+
+Nature : personne

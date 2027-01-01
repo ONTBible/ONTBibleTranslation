@@ -31,3 +31,5 @@ House: [[Sharar|Shāřāř]], the father.
 ## Source
 
 279 · אֲחִיאָם
+
+Nature : personne

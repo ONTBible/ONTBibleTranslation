@@ -1,4 +1,4 @@
-# Mattithyāh（マッティㇲ゚ヤー）、くじで選ばれた人
+# MattithYāh（マッティㇲ゚ヤー）、くじで選ばれた人
 
 ## 発音
 
@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mattithyāh* / מַתִּתְיָה | *Maththias* / Μαθθίας)（マッティㇲ゚ヤー）。ギリシア語は、「Yāhの贈り物」というヘブライ語の名を縮めています。Yāhは**YHWH**の短い形です。
+(*MattithYāh* / מַתִּתְיָה | *Maththias* / Μαθθίας)（マッティㇲ゚ヤー）。ギリシア語は、「Yāhの贈り物」というヘブライ語の名を縮めています。Yāhは**YHWH**の短い形です。
 
 ## 十二人目
 
@@ -32,11 +32,11 @@
 
 ほかに5人がこの名を持っています。
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh（マッティㇲ゚ヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh（マッティㇲ゚ヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の右に立つ人]]
+- [[Mattityah-fils-de-Shallum|MattithYāh（マッティㇲ゚ヤー）、Shallūm（シャッル゚ーㇺ）の息子]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh（マッティㇲ゚ヤー）、Shimʿī（シㇺʿイー）の息子]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh（マッティㇲ゚ヤー）、ʿĀmōs（ʿアーモーㇲ）の息子]]
 
 ## どうして分かるのか
 
@@ -50,3 +50,5 @@
 G3159 · Μαθθίας
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

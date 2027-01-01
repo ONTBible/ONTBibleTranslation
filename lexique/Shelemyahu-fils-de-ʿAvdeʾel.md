@@ -1,4 +1,4 @@
-# Shèlèmyāhū, fils de ʿAvdəʾél
+# ShèlèmYāhū, fils de ʿAvdəʾÉl
 
 ## Prononciation
 
@@ -11,24 +11,24 @@
 
 ## Le **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) réunit *Yāhū*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Son sens exact reste incertain.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) réunit *Yāhū*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Son sens exact reste incertain.
 
 ## Le troisième homme
 
-Trois hommes partent sur l'ordre du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] : le fils du **mèlèkh**, le fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], et Shèlèmyāhū, fils de [[ʿAvdeʾel|ʿAvdəʾél]]. Ils doivent ramener le scribe [[Barukh|Bāřūkh]] et le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:26).
+Trois hommes partent sur l'ordre du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] : le fils du **mèlèkh**, le fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]], et ShèlèmYāhū, fils de [[ʿAvdeʾel|ʿAvdəʾÉl]]. Ils doivent ramener le scribe [[Barukh|Bāřūkh]] et le **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 36:26).
 
-Ils reviennent sans personne. Caché, [[Yirmeyahu|Yiřməyāhū]] dicte de nouveau tout le rouleau, et [[Barukh|Bāřūkh]] l'écrit une seconde fois (*Jérémie* 36:32).
+Ils reviennent sans personne. Caché, [[Yirmeyahu|YiřməYāhū]] dicte de nouveau tout le rouleau, et [[Barukh|Bāřūkh]] l'écrit une seconde fois (*Jérémie* 36:32).
 
 ## Voir aussi
 
-Sa maison : [[ʿAvdeʾel|ʿAvdəʾél]] son père.
+Sa maison : [[ʿAvdeʾel|ʿAvdəʾÉl]] son père.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū de la seconde famille de Bānī]]
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū, fils de Kūshī]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū de la seconde famille de Bānī]]
+- [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū, fils de Kūshī]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · שֶׁלֶמְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 8018 est le leur à toutes.
+
+Nature : personne

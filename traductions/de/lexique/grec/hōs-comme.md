@@ -31,7 +31,7 @@ Vor einer Zahl heißt es „ungefähr“: Die Schweineherde zählt „hōs *zwei
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 1.227 Stellen vergleichen. An 1.033 davon hat das Hebräische (*kə-* / כְּ | *hōs* / ὡς). ==Es ist ein Buchstabe, der am folgenden Wort klebt==, und er reicht aus, um „wie“ zu sagen.
 
-Auch er bedeutet vor einer Zahl „ungefähr“. Der König von [[Yisraʾel|Yisřāʾél]] versammelt **nəvīʾīm**, „kə-*vierhundert Mann*“ (*1. Könige* 22:6).
+Auch er bedeutet vor einer Zahl „ungefähr“. Der König von [[Yisraʾel|YisřāʾÉl]] versammelt **nəvīʾīm**, „kə-*vierhundert Mann*“ (*1. Könige* 22:6).
 
 ## Woher wir das wissen
 

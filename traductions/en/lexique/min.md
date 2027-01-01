@@ -30,7 +30,7 @@ Everything is about to run together, the water above and the water below. The li
 
 ## At the table, and in the fields
 
-The lists of permitted and forbidden animals use the word again for birds and locusts: this falcon “*and its kind*”, that grasshopper “*and its kind*” (Leviticus 11:14 and 11:22). [[Yeḥezqeʾl|Yəḥèzqéʾl]] uses it for the fish of a healed Dead Sea, as varied as those of the Great Sea (Ezekiel 47:10).
+The lists of permitted and forbidden animals use the word again for birds and locusts: this falcon “*and its kind*”, that grasshopper “*and its kind*” (Leviticus 11:14 and 11:22). [[Yeḥezqeʾl|YəḥèzqÉʾl]] uses it for the fish of a healed Dead Sea, as varied as those of the Great Sea (Ezekiel 47:10).
 
 A nearby law forbids crossing two kinds of livestock, or sowing two kinds of seed in the same field (Leviticus 19:19). It uses another word, *kilʾayim*, “two together”. Ramban, in the thirteenth century, explains it by our refrain: each living thing was made *according to its kind*, and whoever crosses them changes the work of the beginning.
 

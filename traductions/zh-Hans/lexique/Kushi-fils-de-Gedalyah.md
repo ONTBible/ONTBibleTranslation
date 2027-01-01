@@ -1,4 +1,4 @@
-# Kūshī（库¯席¯），Gədalyāh（葛达勒雅¯°）的儿子
+# Kūshī（库¯席¯），GədalYāh（葛达勒雅¯°）的儿子
 
 ## 读音
 
@@ -11,17 +11,17 @@
 
 （*Kūshī* / כּוּשִׁי）（库¯席¯）。这个名字的意思是“[[Koush|Kūsh]]（库¯什）人”。[[Koush|Kūsh]]（库¯什）在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的南边，沿着尼罗河。
 
-## Tsəfanyāh（策法恩雅¯°）的父亲
+## TsəfanYāh（策法恩雅¯°）的父亲
 
-Kūshī（库¯席¯）是 [[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）的父亲。[[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）在 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的时候传达 **YHWH** 的话（*西番雅书* 1:1）。
+Kūshī（库¯席¯）是 [[Tsefanyah|TsəfanYāh]]（策法恩雅¯°）的父亲。[[Tsefanyah|TsəfanYāh]]（策法恩雅¯°）在 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的时候传达 **YHWH** 的话（*西番雅书* 1:1）。
 
 他的名字会让人以为他是外族出身。可是他父亲和祖父的名字都是地道的希伯来名字，以 *Yāh* 结尾。他是从母亲那边出自 [[Koush|Kūsh]]（库¯什），还是这不过是人们喜欢取的一个名字？这一节没有说。再往后，同一卷书讲到了 [[Koush|Kūsh]]（库¯什）的人（*西番雅书* 2:12）。
 
 ## 另见
 
-家人：父亲 [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]（葛达勒雅¯°）。
+家人：父亲 [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]]（葛达勒雅¯°）。
 
-儿子：[[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）。
+儿子：[[Tsefanyah|TsəfanYāh]]（策法恩雅¯°）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@ Kūshī（库¯席¯）是 [[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）的父
 — · כּוּשִׁי
 
 编号 3569 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

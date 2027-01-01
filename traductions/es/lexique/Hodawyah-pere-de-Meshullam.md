@@ -1,4 +1,4 @@
-# Hōdawyāh, padre de Məshullām
+# HōdawYāh, padre de Məshullām
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). El nombre termina con *Yāh*, una forma corta de **YHWH**. El principio hace pensar en *hōd*, «el brillo», «la majestad».
+(*HōdawYāh* / הוֹדַוְיָה). El nombre termina con *Yāh*, una forma corta de **YHWH**. El principio hace pensar en *hōd*, «el brillo», «la majestad».
 
 ## El abuelo de Sallūʾ
 
-[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], vive en [[Yerushalayim|Yəřūshālayim]] después del regreso de [[Bavel|Bāvèl]]. Para presentarlo, el texto se remonta a su padre [[Meshullam-fils-de-Hodawyah|Məshullām]], y luego a Hōdawyāh, «*hijo de ha-Sənuʾāh*» (*1 Crónicas* 9:7). Este último nombre es quizá el de un grupo más que el de un hombre. [[Senaʾah|Los hijos de ha-Sənāʾāh]] construyen una de las puertas de la ciudad (*Nehemías* 3:3), y los dos nombres son muy parecidos.
+[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], vive en [[Yerushalayim|Yəřūshālayim]] después del regreso de [[Bavel|Bāvèl]]. Para presentarlo, el texto se remonta a su padre [[Meshullam-fils-de-Hodawyah|Məshullām]], y luego a HōdawYāh, «*hijo de ha-Sənuʾāh*» (*1 Crónicas* 9:7). Este último nombre es quizá el de un grupo más que el de un hombre. [[Senaʾah|Los hijos de ha-Sənāʾāh]] construyen una de las puertas de la ciudad (*Nehemías* 3:3), y los dos nombres son muy parecidos.
 
 ## Ver también
 
@@ -25,9 +25,9 @@ Su hijo: [[Meshullam-fils-de-Hodawyah|Məshullām]].
 
 Otras tres personas lo llevan.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh de la tribu de Mənashshèh]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, hijo de ʾÈlyōʿénay]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, el Léwī]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh de la tribu de Mənashshèh]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, hijo de ʾÈlYōʿénay]]
+- [[Hodawyah-le-Lewi|HōdawYāh, el Léwī]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · הוֹדַוְיָה
 
 Varias personas llevan este nombre; el número 1938 es el de todas ellas.
+
+Nature : personne

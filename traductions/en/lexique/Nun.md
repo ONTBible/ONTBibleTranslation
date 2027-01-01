@@ -51,3 +51,5 @@ Those who stand with his son: [[Moshèh]], [[Kālév]].
 5126 · נוּן
 
 The Hebrew text once has the form *Nōn* (נוֹן), in *1 Chronicles* 7:27.
+
+Nature : personne

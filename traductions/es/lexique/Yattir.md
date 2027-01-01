@@ -39,3 +39,5 @@ El que envía el regalo: [[Dawid|Dāwid]]. La ciudad de donde sale: [[Tsiqlag]].
 ## Source
 
 3492 · יַתִּיר
+
+Nature : lieu

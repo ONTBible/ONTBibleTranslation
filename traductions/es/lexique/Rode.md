@@ -26,3 +26,5 @@ Reconoce la voz de [[Kefaʾ|Kéfāʾ]]. ==De alegría, no abre: corre a anunciar
 G4498 · Ῥόδη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ῥόδη.
+
+Nature : personne

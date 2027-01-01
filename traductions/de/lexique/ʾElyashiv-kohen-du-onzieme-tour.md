@@ -14,7 +14,7 @@
 
 ## Die elfte Dienstabteilung
 
-Ein **kohén** dient am Altar. Aber sie sind zu viele, um alle gleichzeitig dort zu sein. Das Los legt also die Reihenfolge von vierundzwanzig Gruppen fest, und die von ʾÈlyāshīv ist die elfte (*1. Chronik* 24:12). Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist viel bekannter. Er ist Hoher **kohén** zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], und er baut mit seinen Brüdern das Schaftor in [[Yerushalayim|Yəřūshālayim]] wieder auf (*Nehemia* 3:1). Jahrhunderte trennen die beiden, und nichts sagt, dass sie verwandt sind.
+Ein **kohén** dient am Altar. Aber sie sind zu viele, um alle gleichzeitig dort zu sein. Das Los legt also die Reihenfolge von vierundzwanzig Gruppen fest, und die von ʾÈlyāshīv ist die elfte (*1. Chronik* 24:12). Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist viel bekannter. Er ist Hoher **kohén** zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], und er baut mit seinen Brüdern das Schaftor in [[Yerushalayim|Yəřūshālayim]] wieder auf (*Nehemia* 3:1). Jahrhunderte trennen die beiden, und nichts sagt, dass sie verwandt sind.
 
 ## Derselbe Name
 
@@ -24,7 +24,7 @@ Acht weitere Personen tragen ihn.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv aus der zweiten Familie von Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, Sänger, verheiratet mit einer Fremden]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, Sohn von Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén, zuständig für die Vorratskammern]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, Vater von Yəhōḥānān]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, der das Schaftor baut]]
@@ -40,3 +40,5 @@ Acht weitere Personen tragen ihn.
 — · אֶלְיָשִׁיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.
+
+Nature : personne

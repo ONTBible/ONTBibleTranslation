@@ -19,7 +19,7 @@ La forma del verbo ayuda a elegir. En voz activa, *arkhō*, quiere decir aquí g
 
 Solo dos versículos tienen este sentido. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de «*los que pasan por gobernar a los* **gōyim**» (*Marcos* 10:42), y añade enseguida que entre sus discípulos no es así.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: la raíz de [[Yishai|Yishay]] es «*el que se levanta para* arkhein *a los* **gōyim**; *en él esperarán los* **gōyim**» (*Romanos* 15:12). El hebreo de *Isaías* 11:10 muestra esa raíz alzada como un estandarte para los pueblos.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: la raíz de [[Yishai|Yishay]] es «*el que se levanta para* arkhein *a los* **gōyim**; *en él esperarán los* **gōyim**» (*Romanos* 15:12). El hebreo de *Isaías* 11:10 muestra esa raíz alzada como un estandarte para los pueblos.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la activa corresponde ante todo a (*māshal* / מָשַׁל | *arkhō* / ἄρχω), «gobernar», 9 de los 26 usos. Es el verbo de las luminarias, puestas en su sitio «*para gobernar el día y la noche*» (*Génesis* 1:18).
 

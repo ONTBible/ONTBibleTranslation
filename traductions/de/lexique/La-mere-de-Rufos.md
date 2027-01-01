@@ -17,3 +17,5 @@ Sie ist nicht die wirkliche Mutter von [[Shaʾul-de-Tarsos|Shāʾūl]]. Eines Ta
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -13,13 +13,13 @@
 
 ## Vater oder Bruder
 
-Nāthān gehört nicht selbst zur Elitetruppe von [[Dawid|Dāwid]]. Er wird dort wegen eines Verwandten genannt. Eine Liste führt „[[Yigʾal-fils-de-Natan|Yigʾāl]]*, Sohn von Nāthān, aus [[Tsovah|Tsovāh]]*“ auf (*2. Samuel* 23:36). Die andere nennt „[[Yoʾel-frere-de-Natan|Yōʾél]]*, Bruder von Nāthān*“ (*1. Chronik* 11:38).
+Nāthān gehört nicht selbst zur Elitetruppe von [[Dawid|Dāwid]]. Er wird dort wegen eines Verwandten genannt. Eine Liste führt „[[Yigʾal-fils-de-Natan|Yigʾāl]]*, Sohn von Nāthān, aus [[Tsovah|Tsovāh]]*“ auf (*2. Samuel* 23:36). Die andere nennt „[[Yoʾel-frere-de-Natan|YōʾÉl]]*, Bruder von Nāthān*“ (*1. Chronik* 11:38).
 
 Entweder sind es zwei Verwandte desselben Nāthān, oder es ist ein einziger Kämpfer, dessen Name auf zwei Arten abgeschrieben wurde. Nichts erlaubt es auch, ihn mit [[Natan-le-naviʾ|Nāthān, dem nāvīʾ]], gleichzusetzen, der im Namen von **YHWH** zu [[Dawid|Dāwid]] sprach.
 
 ## Siehe auch
 
-Der Bruder: [[Yoʾel-frere-de-Natan|Yōʾél]].
+Der Bruder: [[Yoʾel-frere-de-Natan|YōʾÉl]].
 
 Der Sohn: [[Yigʾal-fils-de-Natan|Yigʾāl]].
 
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · נָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5416 gehört ihnen allen.
+
+Nature : personne

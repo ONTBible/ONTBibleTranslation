@@ -14,7 +14,7 @@ In ihrem Lied nimmt sie das Wort wieder auf: **ʾĔlohīm** „*hat auf die Nied
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur wenige Stellen vergleichen: *doulē* gibt dort viermal *shifḥāh* wieder und dreimal *ʾāmāh*. Das ist wenig, aber es sind die beiden hebräischen Namen für die Dienerin.
 
-An dem Tag, an dem die **Řūaḥ** ausgegossen wird, zitiert [[Kefaʾ|Kéfāʾ]] [[Yoʾel|Yōʾél]]: „*auf meine Sklaven und auf meine* doulas“ (*Apostelgeschichte* 2:18). Das Hebräische sagte „die Dienerinnen“, ohne „meine“ (*Joel* 3:2).
+An dem Tag, an dem die **Řūaḥ** ausgegossen wird, zitiert [[Kefaʾ|Kéfāʾ]] [[Yoʾel|YōʾÉl]]: „*auf meine Sklaven und auf meine* doulas“ (*Apostelgeschichte* 2:18). Das Hebräische sagte „die Dienerinnen“, ohne „meine“ (*Joel* 3:2).
 
 ## Woher wir das wissen
 

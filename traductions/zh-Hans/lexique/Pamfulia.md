@@ -39,3 +39,5 @@ Pamfulia 在今天土耳其的南部，安塔利亚一带。它是沿海的一�
 ## Source
 
 G3828 · Παμφυλία
+
+Nature : lieu

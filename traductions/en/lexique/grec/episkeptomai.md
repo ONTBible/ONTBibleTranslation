@@ -18,7 +18,7 @@ This look can also serve to choose. The Twelve ask the disciples: “episkepsast
 
 The Septuagint, the Greek translation of the Hebrew Bible, gave this verb great weight. Of 103 uses compared, 80 stand for (*pāqad* / פָּקַד | *episkeptomai* / ἐπισκέπτομαι). *Pāqad* is to pass in review: to count men, to notice that someone is absent, to entrust a duty, to step in to help or to punish.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] speaks this language when he blesses the Lord, “*because he* epeskepsato *and brought about a redemption for his people*” (*Luke* 1:68). And the letter to the Hebrews takes up a psalm where the Hebrew does have *pāqad*: “*What is a man, that you remember him, or a son of man, that you* episkeptē *him?*” (*Hebrews* 2:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] speaks this language when he blesses the Lord, “*because he* epeskepsato *and brought about a redemption for his people*” (*Luke* 1:68). And the letter to the Hebrews takes up a psalm where the Hebrew does have *pāqad*: “*What is a man, that you remember him, or a son of man, that you* episkeptē *him?*” (*Hebrews* 2:6).
 
 ## How we know this
 

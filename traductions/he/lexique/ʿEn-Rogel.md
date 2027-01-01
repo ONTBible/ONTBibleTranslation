@@ -43,3 +43,5 @@
 ## Source
 
 5883 · עֵין רֹגֵל
+
+Nature : lieu

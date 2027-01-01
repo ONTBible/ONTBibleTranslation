@@ -11,7 +11,7 @@
 
 In Delphi spricht die Pythia die Orakel: Sie ist eine Frau, und die Griechen nennen sie (*profētis* / προφῆτις). Das Wort ist die weibliche Form von *profētēs*. Es kann auch die Frau eines *profētēs* bezeichnen.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es fünfmal für (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), die weibliche Form von **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] trägt diesen Titel, als sie nach dem Zug durch das Meer zur Handtrommel greift (*Exodus* 15:20). [[Devorah|Dəvōřāh]] auch, die [[Yisraʾel|Yisřāʾél]] richtet (*Richter* 4:4).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es fünfmal für (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), die weibliche Form von **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] trägt diesen Titel, als sie nach dem Zug durch das Meer zur Handtrommel greift (*Exodus* 15:20). [[Devorah|Dəvōřāh]] auch, die [[Yisraʾel|YisřāʾÉl]] richtet (*Richter* 4:4).
 
 „*Und da war* [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], profētis“ (*Lukas* 2:36). Sie ist Witwe, sehr alt, und verlässt den Tempel nicht. Sie spricht von dem Kind zu allen, die auf die Befreiung von [[Yerushalayim|Yəřūshālayim]] warten (2:38).
 

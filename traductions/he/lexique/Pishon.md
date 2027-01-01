@@ -47,3 +47,5 @@
 ## Source
 
 6376 · פִּישׁוֹן
+
+Nature : lieu

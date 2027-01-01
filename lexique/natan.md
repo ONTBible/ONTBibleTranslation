@@ -23,7 +23,7 @@ Avec ce verbe, on fait aussi de quelqu'un ce qu'il n'était pas.
 
 - À [[ʾAvřāhām]] : « *je t'ai ==établi== père d'une multitude de **gōyim*** » (*Genèse* 17:5).
 - À [[Mosheh|Moshèh]] : « *vois, je t'ai ==établi== **ʾĕlohīm** pour [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* » (*Exode* 7:1).
-- À [[Yirmeyahu|Yiřməyāhū]] : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
+- À [[Yirmeyahu|YiřməYāhū]] : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
 
 L'homme est le même, et ==sa place a changé==.
 

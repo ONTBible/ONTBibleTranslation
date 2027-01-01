@@ -18,7 +18,7 @@
 
 家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）和 [[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（榭玛鄂）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）和 [[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@
 — · יוֹבָב
 
 叫这个名字的不止一个人；编号 3103 是他们共用的。
+
+Nature : personne

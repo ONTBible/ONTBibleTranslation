@@ -23,3 +23,5 @@ Die Liste der Bewohner von [[Yerushalayim|Yəřūshālayim]] hat gerade [[Sallu�
 ## Source
 
 1373 · גַּבַּי
+
+Nature : personne

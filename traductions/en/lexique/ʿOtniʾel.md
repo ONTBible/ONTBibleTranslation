@@ -1,4 +1,4 @@
-# ʿOthnīʾél
+# ʿOthnīʾÉl
 
 ## Pronunciation
 
@@ -10,27 +10,27 @@
 
 ## The **Shém**
 
-(*ʿOthnīʾél* / עׇתְנִיאֵל). We are not sure of the meaning of this name. It ends with **ʾÉl**, God.
+(*ʿOthnīʾÉl* / עׇתְנִיאֵל). We are not sure of the meaning of this name. It ends with **ʾÉl**, God.
 
 ## A city for a marriage
 
-[[Kalev|Kālév]] promises his daughter [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] to the man who takes [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. ʿOthnīʾél, son of [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], takes it (*Joshua* 15:17). With his wife, he receives dry land, then, because she asks for them, springs.
+[[Kalev|Kālév]] promises his daughter [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] to the man who takes [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. ʿOthnīʾÉl, son of [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], takes it (*Joshua* 15:17). With his wife, he receives dry land, then, because she asks for them, springs.
 
 ## The first judge
 
-After the death of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Yisraʾel|Yisřāʾél]] turns to other gods. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], a king from far away, holds it for eight years. The people cry out, and **YHWH** raises up ʿOthnīʾél (*Judges* 3:9).
+After the death of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Yisraʾel|YisřāʾÉl]] turns to other gods. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], a king from far away, holds it for eight years. The people cry out, and **YHWH** raises up ʿOthnīʾÉl (*Judges* 3:9).
 
-“*The **řūaḥ** of **YHWH** was upon him*”: his breath, his strength. He judges [[Yisraʾel|Yisřāʾél]], goes out to battle and wins. The story fits in three verses. It describes neither the battle nor the weapons. The land is then quiet for forty years, until the death of ʿOthnīʾél (*Judges* 3:11).
+“*The **řūaḥ** of **YHWH** was upon him*”: his breath, his strength. He judges [[Yisraʾel|YisřāʾÉl]], goes out to battle and wins. The story fits in three verses. It describes neither the battle nor the weapons. The land is then quiet for forty years, until the death of ʿOthnīʾÉl (*Judges* 3:11).
 
 ## His name, much later
 
-In the time of [[Dawid|Dāwid]], the commander of the troops of the twelfth month, [[Ḥelev|Ḥèlday]], is “*of ʿOthnīʾél*” (*1 Chronicles* 27:15). So the family still existed.
+In the time of [[Dawid|Dāwid]], the commander of the troops of the twelfth month, [[Ḥelev|Ḥèlday]], is “*of ʿOthnīʾÉl*” (*1 Chronicles* 27:15). So the family still existed.
 
 ## See also
 
 House: [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], the father.
 
-Brother: [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Brother: [[Serayah-fils-de-Qenaz|SəřāYāh]].
 
 **ʾishshāh**: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]].
 
@@ -45,3 +45,5 @@ Children: [[Ḥatat|Ḥăthath]] and [[Meʿonotay|Məʿōnothay]].
 ## Source
 
 6274 · עׇתְנִיאֵל
+
+Nature : personne

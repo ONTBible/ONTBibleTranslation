@@ -23,3 +23,5 @@ Die Antwort geht über seine Bitte hinaus: „*Ja, ich sage es dir: Heute wirst 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

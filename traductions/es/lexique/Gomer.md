@@ -16,7 +16,7 @@ Heródoto cuenta que los escitas los expulsaron de su país, al septentrión del
 
 ## Lo que el corpus hace con él
 
-Es el primer hijo de [[Yafet|Yèfèth]] (Génesis 10:2). Mucho más tarde, *Yəḥèzqéʾl* lo coloca en el ejército de [[Gog-du-pays-de-Magog|Gōg]]: «*Gomèř y todas sus tropas, la casa de* [[Togařmāh]], *en el fondo del septentrión*» (Ezequiel 38:6). Unas líneas más adelante, los muestra a todos «*montados en caballos*» (Ezequiel 38:15). El pueblo de la tabla se ha convertido en una amenaza que baja del septentrión.
+Es el primer hijo de [[Yafet|Yèfèth]] (Génesis 10:2). Mucho más tarde, *YəḥèzqÉʾl* lo coloca en el ejército de [[Gog-du-pays-de-Magog|Gōg]]: «*Gomèř y todas sus tropas, la casa de* [[Togařmāh]], *en el fondo del septentrión*» (Ezequiel 38:6). Unas líneas más adelante, los muestra a todos «*montados en caballos*» (Ezequiel 38:15). El pueblo de la tabla se ha convertido en una amenaza que baja del septentrión.
 
 El mismo **shém** es también el de una **ʾishshāh**: [[Gomer-fille-de-Divlayim|Gomèř]], hija de [[Divlayim]], a la que toma *Hōshéaʿ* (Oseas 1:3). Nada la relaciona con el hijo de [[Yafet|Yèfèth]].
 
@@ -26,7 +26,7 @@ Su casa: [[Yafet|Yèfèth]], su padre; [[Noaḥ]], su abuelo; sus hermanos [[Mā
 
 Sus hijos: [[ʾAshkenaz|ʾAshkənaz]], [[Rifat|Řīfath]], [[Togařmāh]].
 
-Dónde lo retoma el corpus: la reunión de [[Gog-du-pays-de-Magog|Gōg]] en *Yəḥèzqéʾl* 38.
+Dónde lo retoma el corpus: la reunión de [[Gog-du-pays-de-Magog|Gōg]] en *YəḥèzqÉʾl* 38.
 
 ## El mismo nombre
 
@@ -44,3 +44,5 @@ Un hombre también lo lleva.
 ## Source
 
 1586 · גֹּמֶר
+
+Nature : personne · peuple

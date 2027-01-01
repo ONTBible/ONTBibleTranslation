@@ -36,3 +36,5 @@
 ## Source
 
 G1148 · Δαλμανουθά
+
+Nature : lieu

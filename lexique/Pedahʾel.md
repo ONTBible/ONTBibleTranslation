@@ -1,4 +1,4 @@
-# Pədahʾél
+# PədahʾÉl
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Pədahʾél* / פְּדַהְאֵל). Le nom veut dire « **ʾÉl** a racheté » : Dieu a payé pour libérer.
+(*PədahʾÉl* / פְּדַהְאֵל). Le nom veut dire « **ʾÉl** a racheté » : Dieu a payé pour libérer.
 
 ## La liste se ferme
 
-Pədahʾél, fils de [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], est le dernier des dix chefs désignés. Il représente [[Naftali|Naftālī]] (*Nombres* 34:28).
+PədahʾÉl, fils de [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], est le dernier des dix chefs désignés. Il représente [[Naftali|Naftālī]] (*Nombres* 34:28).
 
-Le verset suivant résume leur tâche : « *Voilà ceux à qui **YHWH** a ordonné de partager l'héritage aux fils de [[Yisraʾel|Yisřāʾél]], dans la terre de [[Kenaʿan|Kənaʿan]]* » (*Nombres* 34:29). Au tirage, le lot de [[Naftali|Naftālī]] sortira lui aussi vers la fin, l'avant-dernier (*Josué* 19:32).
+Le verset suivant résume leur tâche : « *Voilà ceux à qui **YHWH** a ordonné de partager l'héritage aux fils de [[Yisraʾel|YisřāʾÉl]], dans la terre de [[Kenaʿan|Kənaʿan]]* » (*Nombres* 34:29). Au tirage, le lot de [[Naftali|Naftālī]] sortira lui aussi vers la fin, l'avant-dernier (*Josué* 19:32).
 
 ## Voir aussi
 
@@ -30,3 +30,5 @@ Sa maison : [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] son père.
 ## Source
 
 6300 · פְּדַהְאֵל
+
+Nature : personne

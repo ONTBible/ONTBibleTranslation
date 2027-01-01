@@ -22,15 +22,15 @@ Auch [[Mitsrayim|Mitsřayim]] erinnert sich an sie. An den Wänden des Tempels v
 
 ## Nachbarn, denen man nicht ausweicht
 
-Sie ziehen sich durch die ganze Erzählung, von [[Shimshon|Shimshōn]] bis zu [[Shaʾul-fils-de-Qish|Shāʾūl]] und zu [[Dawid|Dāwid]]. Mehr als die Hälfte ihrer Erwähnungen steht im ersten Buch Samuel, in der Zeit, als [[Yisraʾel|Yisřāʾél]] einen König sucht.
+Sie ziehen sich durch die ganze Erzählung, von [[Shimshon|Shimshōn]] bis zu [[Shaʾul-fils-de-Qish|Shāʾūl]] und zu [[Dawid|Dāwid]]. Mehr als die Hälfte ihrer Erwähnungen steht im ersten Buch Samuel, in der Zeit, als [[Yisraʾel|YisřāʾÉl]] einen König sucht.
 
 Man hält sie immer für Feinde, und das stimmt nicht genau. Ihr König [[ʾAvimelekh|ʾĂvīmèlèkh]] schließt eine **bəřīth** mit [[ʾAvraham|ʾAvřāhām]], dann mit [[Yitsḥaq|Yitsḥāq]] (Genesis 21:32; 26:28). Und als [[Dawid|Dāwid]] vor [[Shaʾul-fils-de-Qish|Shāʾūl]] flieht, findet er mit seinen sechshundert Männern Zuflucht bei [[ʾAkhish|ʾĀkhīsh]], dem König von [[Gat|Gath]] (1. Samuel 27:2).
 
 ## Der Satz bei ʿĀmōs
 
-„*Habe ich nicht [[Yisraʾel|Yisřāʾél]] heraufgeführt aus dem Land [[Mitsřayim]], und die Pəlishtīm aus [[Kaftorim|Kaftōř]], und [[ʾAram|ʾĂřām]] aus [[Qir|Qīř]]?*“ (Amos 9:7).
+„*Habe ich nicht [[Yisraʾel|YisřāʾÉl]] heraufgeführt aus dem Land [[Mitsřayim]], und die Pəlishtīm aus [[Kaftorim|Kaftōř]], und [[ʾAram|ʾĂřām]] aus [[Qir|Qīř]]?*“ (Amos 9:7).
 
-**YHWH** spricht von sich selbst, und er stellt ==drei Auszüge in dieselbe Reihe==. Der, der [[Yisraʾel|Yisřāʾél]] geführt hat, hat auch dessen Gegner geführt. Der Vers richtet sich an [[Yisraʾel|Yisřāʾél]], und er beginnt mit einem anderen Vergleich: „*Seid ihr für mich nicht wie die Söhne von [[Koush|Kūsh]]?*“
+**YHWH** spricht von sich selbst, und er stellt ==drei Auszüge in dieselbe Reihe==. Der, der [[Yisraʾel|YisřāʾÉl]] geführt hat, hat auch dessen Gegner geführt. Der Vers richtet sich an [[Yisraʾel|YisřāʾÉl]], und er beginnt mit einem anderen Vergleich: „*Seid ihr für mich nicht wie die Söhne von [[Koush|Kūsh]]?*“
 
 ## Siehe auch
 
@@ -47,3 +47,5 @@ Wo das Korpus sie wieder aufnimmt: *Amos* 9 und die ganze Erzählung von den Ric
 ## Source
 
 6430 · פְּלִשְׁתִּים
+
+Nature : peuple

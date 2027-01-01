@@ -36,9 +36,9 @@ Eine davon ist [[Qedesh-de-Naftali|Qèdèsh]] in [[Galil|Gālīl]]. Es ist eine 
 
 ## Sänger und Hüter des Schatzes
 
-Zur Zeit von [[Dawid|Dāwid]] kommen hundertdreißig von ihnen mit ihrem **sař** [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél]], um die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufzubringen (*1. Chronik* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], ein großer Sänger, stammt aus dieser Familie (*1. Chronik* 6:24-28 (6:39-43)).
+Zur Zeit von [[Dawid|Dāwid]] kommen hundertdreißig von ihnen mit ihrem **sař** [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl]], um die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] hinaufzubringen (*1. Chronik* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], ein großer Sänger, stammt aus dieser Familie (*1. Chronik* 6:24-28 (6:39-43)).
 
-Andere hüten die Schätze des Hauses von **YHWH**. Als das Volk Edelsteine gibt, um es zu bauen, übergibt man sie einem von ihnen, [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] (*1. Chronik* 29:8). Lange danach, unter dem **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], helfen noch zwei Männer aus Géřəshōn, dieses Haus zu reinigen (*2. Chronik* 29:12).
+Andere hüten die Schätze des Hauses von **YHWH**. Als das Volk Edelsteine gibt, um es zu bauen, übergibt man sie einem von ihnen, [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]] (*1. Chronik* 29:8). Lange danach, unter dem **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], helfen noch zwei Männer aus Géřəshōn, dieses Haus zu reinigen (*2. Chronik* 29:12).
 
 ## Siehe auch
 
@@ -57,3 +57,5 @@ Die Kinder: [[Livni-fils-de-Gereshon|Livnī]] und [[Shimʿi-fils-de-Gereshon|Shi
 ## Source
 
 1648 · גֵּרְשׁוֹן
+
+Nature : personne

@@ -44,3 +44,5 @@ Ceux qui y séjournent : [[ʾAvraham|ʾAvřāhām]], [[Sarah|Sāřāh]] et [[Yit
 ## Source
 
 1642 · גְּרָר
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Yəhōʾāḥāz（イェ˘ホーアーʿハーㇲ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子
+# Yəhōʾāḥāz（イェ˘ホーアーʿハーㇲ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子
 
 ## 発音
 
@@ -15,7 +15,7 @@
 
 ## 民に選ばれて
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）が、[[Megiddo|Məgiddō]]（メ˘ギッドー）で、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王[[Nekho|Nəkhō]]（ネ˘ッホー）に殺されたところです。遺体は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ運ばれます。すると、この地の民がYəhōʾāḥāz（イェ˘ホーアーʿハーㇲ゙）を連れて来て、油を注ぎ、**mèlèkh**（メレ゚ッㇸ）にします（*列王記下* 23:30）。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）が、[[Megiddo|Məgiddō]]（メ˘ギッドー）で、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の王[[Nekho|Nəkhō]]（ネ˘ッホー）に殺されたところです。遺体は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ運ばれます。すると、この地の民がYəhōʾāḥāz（イェ˘ホーアーʿハーㇲ゙）を連れて来て、油を注ぎ、**mèlèkh**（メレ゚ッㇸ）にします（*列王記下* 23:30）。
 
 彼は二十三歳です。兄の[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）は二つ年上ですが、選ばれたのは兄ではありませんでした。
 
@@ -25,15 +25,15 @@
 
 ## 泣いてやるべき人
 
-*エレミヤ書*は、[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の息子で、父の後に治め、遠くへ連れて行かれた[[Shallum-fils-de-Yoʾshiyyahu|Shallum]]（シャッル゚ㇺ）という人のことを語ります。おそらく、別の名で呼ばれた彼のことです。「*去って行く者のために泣け。彼はもう帰って来ないのだから*」（*エレミヤ書* 22:10-11）。
+*エレミヤ書*は、[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の息子で、父の後に治め、遠くへ連れて行かれた[[Shallum-fils-de-Yoʾshiyyahu|Shallum]]（シャッル゚ㇺ）という人のことを語ります。おそらく、別の名で呼ばれた彼のことです。「*去って行く者のために泣け。彼はもう帰って来ないのだから*」（*エレミヤ書* 22:10-11）。
 
 王家の一覧も、[[Shallum-fils-de-Yoʾshiyyahu|Shallūm]]（シャッル゚ーㇺ）という人を、兄弟の四番目に挙げています（*歴代誌上* 3:15）。
 
 ## あわせて読む
 
-両親：父[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）、母[[Ḥamutal|Ḥămūtal]]（ʿハ˘ムータㇽ゚）。
+両親：父[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）、母[[Ḥamutal|Ḥămūtal]]（ʿハ˘ムータㇽ゚）。
 
-兄弟：[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）、[[Shallum-fils-de-Yoʾshiyyahu|Shallūm]]（シャッル゚ーㇺ）。
+兄弟：[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）、[[Shallum-fils-de-Yoʾshiyyahu|Shallūm]]（シャッル゚ーㇺ）。
 
 ## 同じ名の人
 
@@ -52,3 +52,5 @@
 — · יְהוֹאָחָז
 
 この名を持つ人は何人もいます。3059番は、その全員に共通の番号です。
+
+Nature : personne

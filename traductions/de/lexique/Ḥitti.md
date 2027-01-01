@@ -31,7 +31,7 @@ In Kapitel 23 der *Genesis* wird den *bəné [[Ḥet|Ḥéth]]* die erste Bitte 
 
 Schau, was die Erzählung gerade getan hat: ==Das einzige Stück des versprochenen Landes, das der Stammvater wirklich besitzt, ist ein Grab, und er hat es bezahlt==. Das Versprechen gilt dem ganzen Land; was er zu Lebzeiten davon in der Hand hat, passt in eine Gruft, gekauft von genau diesem Volk.
 
-Man begegnet ihnen auch später. [[ʿEsaw|ʿÉsāw]] nimmt zwei Frauen von ihnen (*Genesis* 26:34). Und der Mann, den [[Dawid|Dāwid]] in den Tod schickt, um ihm die seine zu nehmen, ist einer von ihnen: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] ha-ḥittī (*2. Samuel* 11:3).
+Man begegnet ihnen auch später. [[ʿEsaw|ʿÉsāw]] nimmt zwei Frauen von ihnen (*Genesis* 26:34). Und der Mann, den [[Dawid|Dāwid]] in den Tod schickt, um ihm die seine zu nehmen, ist einer von ihnen: [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] ha-ḥittī (*2. Samuel* 11:3).
 
 ## Siehe auch
 
@@ -51,3 +51,5 @@ Der Ort, an dem man ihnen begegnen wird: [[Ḥèvřōn]], die erste dauerhafte S
 ## Source
 
 2850 · הַחִתִּי
+
+Nature : peuple

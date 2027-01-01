@@ -45,3 +45,5 @@ Die anderen Stationen: [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], [[Hām]]
 7740 + 7156 · שָׁוֵה קִרְיָתַיִם
 
 Der Name besteht aus zwei Wörtern, und jedes hat in den Wörterbüchern seine eigene Nummer: שָׁוֵה (7740), dann קִרְיָתַיִם (7156) (*Genesis* 14:5).
+
+Nature : lieu

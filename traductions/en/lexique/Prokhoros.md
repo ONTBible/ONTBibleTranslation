@@ -28,3 +28,5 @@ It is all the disciples together who make this choice. They present the seven to
 G4402 · Πρόχορος
 
 This name comes to us only from the Greek of the New Testament: Πρόχορος.
+
+Nature : personne

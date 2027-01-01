@@ -40,3 +40,5 @@ Three other people bear it.
 — · יִשְׁעִי
 
 Several people bear this name; the number 3469 belongs to all of them.
+
+Nature : personne

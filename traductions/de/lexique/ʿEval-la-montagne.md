@@ -43,3 +43,5 @@ Die Stadt zwischen den beiden Bergen: [[Shekhem|Shəkhèm]]. Der Berg gegenüber
 — · עֵיבָל
 
 Die Nummer 5858 dient auch für ʿÉvāl, einen Sohn von Shōvāl, und für eine zweite Form des Namens von ʿŌvāl.
+
+Nature : lieu

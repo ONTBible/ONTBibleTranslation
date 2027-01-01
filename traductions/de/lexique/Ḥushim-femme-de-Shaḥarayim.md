@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · חוּשִׁים
 
 Mehrere Personen tragen diesen Namen; die Nummer 2366 gehört ihnen allen.
+
+Nature : personne

@@ -26,7 +26,7 @@ Und ein drittes Mal: „*die Folge der **ʿănāwāh**, der **yiřʾath YHWH**, 
 
 ## Sucht sie
 
-Die vierte und letzte Stelle ist ein Aufruf. Vor dem Tag des Zorns spricht [[Tsefanyah|Tsəfanyāh]] zu denen, die schon gebeugt sind: „*sucht **YHWH**, ihr alle, die **ʿănāwīm** der Erde… sucht den **tsèdèq**, sucht die **ʿănāwāh**; vielleicht werdet ihr verborgen sein*“ (*Zefanja* 2:3).
+Die vierte und letzte Stelle ist ein Aufruf. Vor dem Tag des Zorns spricht [[Tsefanyah|TsəfanYāh]] zu denen, die schon gebeugt sind: „*sucht **YHWH**, ihr alle, die **ʿănāwīm** der Erde… sucht den **tsèdèq**, sucht die **ʿănāwāh**; vielleicht werdet ihr verborgen sein*“ (*Zefanja* 2:3).
 
 ==Selbst wer schon gebeugt ist, soll diese Haltung noch suchen.== Ein Schicksal, das man nur erleidet, müsste niemand suchen. Die **ʿănāwāh** ist ein Platz, und man stellt sich selbst dorthin.
 

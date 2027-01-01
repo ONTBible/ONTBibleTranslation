@@ -22,7 +22,7 @@
 
 Sa maison : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] son père.
 
-Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] et [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Ses frères : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bè
 ## Source
 
 7220 · רֹאשׁ
+
+Nature : personne

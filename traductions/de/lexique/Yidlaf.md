@@ -8,15 +8,15 @@
 
 (*Yidlāf* / יִדְלָף). Man weiß nicht, was dieser Name bedeutet.
 
-## Gleich vor Bəthūʾél
+## Gleich vor BəthūʾÉl
 
-Yidlāf ist der siebte der acht Söhne, die [[Milkah|Milkāh]] [[Naḥor-fils-de-Teraḥ|Nāḥōř]] schenkt (*Genesis* 22:22). Der achte ist [[Betuʾel|Bəthūʾél]], und die Erzählung folgt der Familie dieses Jüngsten: Dessen Tochter [[Rivqah|Řivqāh]] wird [[Yitsḥaq|Yitsḥāq]] heiraten. Yidlāf ist also ein Onkel von [[Rivqah|Řivqāh]]. In der Geschichte der Hochzeit kommt er nicht vor.
+Yidlāf ist der siebte der acht Söhne, die [[Milkah|Milkāh]] [[Naḥor-fils-de-Teraḥ|Nāḥōř]] schenkt (*Genesis* 22:22). Der achte ist [[Betuʾel|BəthūʾÉl]], und die Erzählung folgt der Familie dieses Jüngsten: Dessen Tochter [[Rivqah|Řivqāh]] wird [[Yitsḥaq|Yitsḥāq]] heiraten. Yidlāf ist also ein Onkel von [[Rivqah|Řivqāh]]. In der Geschichte der Hochzeit kommt er nicht vor.
 
 ## Siehe auch
 
 Die Eltern: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], der Vater, und [[Milkah|Milkāh]], die Mutter.
 
-Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## Woher wir das wissen
 
@@ -27,3 +27,5 @@ Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Q
 ## Source
 
 3044 · יִדְלָף
+
+Nature : personne

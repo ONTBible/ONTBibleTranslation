@@ -13,7 +13,7 @@
 
 ## In the middle of the eleven
 
-ʿAttay is “*the sixth*” (*1 Chronicles* 12:12 (12:11)). There are five leaders ahead of him and five behind. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél]] follows him.
+ʿAttay is “*the sixth*” (*1 Chronicles* 12:12 (12:11)). There are five leaders ahead of him and five behind. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl]] follows him.
 
 On coming from the [[Yarden|Yařdén]], the band of [[Gad-fils-de-Yaʿaqov|Gād]] put to flight the people of the valleys, “*to the east and to the west*” (*1 Chronicles* 12:16 (12:15)). So [[Dawid|Dāwid]] sees them coming with a reputation already made. Another [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], an older one, had as his father a servant from [[Mitsrayim|Mitsřayim]] (*1 Chronicles* 2:34-35).
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · עַתַּי
 
 Several people bear this name; the number 6262 belongs to all of them.
+
+Nature : personne

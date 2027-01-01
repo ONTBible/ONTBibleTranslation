@@ -26,7 +26,7 @@ People often think that these four names refer to the same man, or the same fami
 
 House: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the father.
 
-Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhè
 ## Source
 
 4649 · מֻפִּים
+
+Nature : personne

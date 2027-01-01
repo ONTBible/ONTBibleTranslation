@@ -38,3 +38,5 @@ Much later, the king of [[ʾAssur|ʾAshshūř]] settles people from ʿAwwā in t
 5761 · עַוִּים
 
 The number 5757 serves for the people from ʿAwwā, and also for those of *Joshua* 13:3.
+
+Nature : peuple

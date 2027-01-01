@@ -22,3 +22,5 @@ Gāmūl ist **kohén**, ein Mann, der am Altar dient. Bei der Auslosung bekommt 
 ## Source
 
 1577 · גָּמוּל
+
+Nature : personne

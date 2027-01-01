@@ -31,7 +31,7 @@ Before a number, it means “about”: the herd of pigs numbers “hōs *two tho
 
 The Septuagint, the Greek translation of the Hebrew Bible, lets us compare 1,227 uses. In 1,033 of them, the Hebrew has (*kə-* / כְּ | *hōs* / ὡς). ==It is one letter attached to the word that follows==, and it is enough to say “like”.
 
-It too says “about” before a number. The king of [[Yisraʾel|Yisřāʾél]] gathers some **nəvīʾīm**, “kə-*four hundred men*” (*1 Kings* 22:6).
+It too says “about” before a number. The king of [[Yisraʾel|YisřāʾÉl]] gathers some **nəvīʾīm**, “kə-*four hundred men*” (*1 Kings* 22:6).
 
 ## How we know this
 

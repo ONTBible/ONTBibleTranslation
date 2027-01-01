@@ -27,7 +27,7 @@ Su hijo [[Yitsḥaq|Yitsḥāq]] vuelve a encontrar agua en el mismo lugar, y ju
 
 ==Aquí termina la tierra donde se siembra.== Más allá solo queda el desierto, y varios entran en él por aquí, solos.
 
-[[Hagar|Hāgāř]] se pierde allí con su hijo [[Yishmaʿeʾl|Yishmāʿéʾl]]. Lleva al hombro un odre de agua, y el odre se vacía (21:14-15). [[ʾEliyyahu|ʾÉliyyāhū]], amenazado por [[ʾIzevel|ʾĪzèvèl]], deja a su servidor en Bəʾéř Shèvaʿ y sigue solo, una jornada de camino, para pedir la muerte (*1 Reyes* 19:3-4).
+[[Hagar|Hāgāř]] se pierde allí con su hijo [[Yishmaʿeʾl|YishmāʿÉʾl]]. Lleva al hombro un odre de agua, y el odre se vacía (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], amenazado por [[ʾIzevel|ʾĪzèvèl]], deja a su servidor en Bəʾéř Shèvaʿ y sigue solo, una jornada de camino, para pedir la muerte (*1 Reyes* 19:3-4).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] también se detiene allí, ya viejo, antes de dejar el país. De noche, una voz lo llama: «*No temas bajar a [[Mitsrayim|Mitsřayim]]*» (*Génesis* 46:3).
 
@@ -35,7 +35,7 @@ Su hijo [[Yitsḥaq|Yitsḥāq]] vuelve a encontrar agua en el mismo lugar, y ju
 
 Para decir «todo el país», se nombran sus dos extremos: [[Dan|Dān]] al septentrión, Bəʾéř Shèvaʿ al mediodía (*Jueces* 20:1).
 
-Los hijos de [[Shemuʾel|Shəmūʾél]], [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] y [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], son jueces allí, y aceptan dinero para torcer el **mishpāt** (*1 Samuel* 8:2-3). De allí viene una reina, [[Tsivyah|Tsivyāh]], madre de [[Yoʾash|Yōʾāsh]]. Y [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] pide que se deje de ir allí en peregrinación: «*No pasen a Bəʾéř Shèvaʿ*» (*Amós* 5:5).
+Los hijos de [[Shemuʾel|ShəmūʾÉl]], [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] y [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]], son jueces allí, y aceptan dinero para torcer el **mishpāt** (*1 Samuel* 8:2-3). De allí viene una reina, [[Tsivyah|Tsivyāh]], madre de [[Yoʾash|Yōʾāsh]]. Y [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] pide que se deje de ir allí en peregrinación: «*No pasen a Bəʾéř Shèvaʿ*» (*Amós* 5:5).
 
 ## Lo que devolvió la colina
 
@@ -55,3 +55,5 @@ Otro pozo del mediodía: [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]].
 ## Source
 
 884 · בְּאֵר שֶׁבַע
+
+Nature : lieu

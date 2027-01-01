@@ -33,3 +33,5 @@ The large neighbouring island: [[Krete|Krētē]]. The danger they feared: [[Surt
 ## Source
 
 G2802 · Καῦδα
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 “*And if you greet only your brothers, what more are you doing? Do not the* ethnikoi *do the same?*” (*Matthew* 5:47).
 
-The (*ethnikos* / ἐθνικός) is the man of the **gōyim**, the one who is not of [[Yisraʾel|Yisřāʾél]]. In Greek, the adjective first means “national”, then “foreign”. It comes from *ethnos*, the people. “Pagan” makes it a matter of religion; the Greek word starts ==from the people==. Abbott-Smith notes, however, that here it is aimed at a way of being more than at simply belonging.
+The (*ethnikos* / ἐθνικός) is the man of the **gōyim**, the one who is not of [[Yisraʾel|YisřāʾÉl]]. In Greek, the adjective first means “national”, then “foreign”. It comes from *ethnos*, the people. “Pagan” makes it a matter of religion; the Greek word starts ==from the people==. Abbott-Smith notes, however, that here it is aimed at a way of being more than at simply belonging.
 
 *Matthew* uses it three times, as a point of comparison. You must not babble on when you pray “*like the* ethnikoi” (*Matthew* 6:7). The brother who will not listen even to the **qāhāl**, “*let him be to you like the* ethnikos *and the tax collector*” (*Matthew* 18:17).
 

@@ -18,7 +18,7 @@ Der Mann greift ein Gebot auf: „*Sechs Tage sollst du dienen*“ (*Exodus* 20:
 
 In [[Qanah-de-Galil|Qānāh]] stehen „hex *Krüge aus Stein*“ für die Reinigung der [[Ioudaioi|Yəhūdīm]], von denen jeder zwei oder drei Maß fasst (*Johannes* 2:6). In der *Offenbarung* haben die vier Lebewesen jeweils „hex *Flügel*“ (*Offenbarung* 4:8). Sechs Brüder begleiten [[Kefaʾ|Kéfāʾ]] zu einem Mann aus den **gōyim** (*Apostelgeschichte* 11:12).
 
-Zwei Bücher geben für die Zeit ohne Regen in den Tagen von [[ʾEliyyahu|ʾÉliyyāhū]] dieselbe Dauer an: „*drei Jahre und* hex *Monate*“ (*Lukas* 4:25; *Jakobus* 5:17).
+Zwei Bücher geben für die Zeit ohne Regen in den Tagen von [[ʾEliyyahu|ʾÉliYYāhū]] dieselbe Dauer an: „*drei Jahre und* hex *Monate*“ (*Lukas* 4:25; *Jakobus* 5:17).
 
 ### Eine genaue Angabe
 

@@ -19,7 +19,7 @@ El perro de los pastores, el que guarda la puerta, el de la caza: a todos los ll
 
 En otros lugares, la palabra apunta sobre todo a hombres. «*Cuidado con los* kunas, *cuidado con los malos obreros*» (*Filipenses* 3:2). «*No les den a los* kusin *lo que es* **qādōsh**» (*Mateo* 7:6): aquí, el animal y la imagen van juntos.
 
-El hebreo tiene detrás el mismo animal. En la Septuaginta, la traducción griega de la Biblia hebrea, *kuōn* traduce (*kèlèv* / כֶּלֶב | *kuōn* / κύων) 19 de las 22 veces. En los relatos de los reyes, unos perros lamen la sangre de [[Navot|Nāvōth]], un hombre asesinado (*1 Reyes* 21:19). Y [[Golyat|Golyāth]], que desafía a [[Yisraʾel|Yisřāʾél]], le pregunta a [[Dawid|Dāwid]]: «*¿Soy yo un* kèlèv, *para que vengas a mí con palos?*» (*1 Samuel* 17:43).
+El hebreo tiene detrás el mismo animal. En la Septuaginta, la traducción griega de la Biblia hebrea, *kuōn* traduce (*kèlèv* / כֶּלֶב | *kuōn* / κύων) 19 de las 22 veces. En los relatos de los reyes, unos perros lamen la sangre de [[Navot|Nāvōth]], un hombre asesinado (*1 Reyes* 21:19). Y [[Golyat|Golyāth]], que desafía a [[Yisraʾel|YisřāʾÉl]], le pregunta a [[Dawid|Dāwid]]: «*¿Soy yo un* kèlèv, *para que vengas a mí con palos?*» (*1 Samuel* 17:43).
 
 ## Cómo lo sabemos
 

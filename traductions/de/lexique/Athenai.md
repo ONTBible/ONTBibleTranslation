@@ -37,3 +37,5 @@ Die ihm folgen: [[Dionusios|Dionusios]] und [[Damaris|Damaris]]. Auf die er wart
 G116 · Ἀθῆναι
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

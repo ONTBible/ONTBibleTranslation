@@ -1,4 +1,4 @@
-# Zèřaḥ（ゼラʿㇵ）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子
+# Zèřaḥ（ゼラʿㇵ）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子
 
 ## 発音
 
@@ -13,7 +13,7 @@
 
 ## 同じ名の二人の親族
 
-[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）と[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は双子です。そのどちらの側にも、Zèřaḥ（ゼラʿㇵ）という名の孫がいます。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の側でいちばん知られているのは、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の息子の[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）です。[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の側がこの人で、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）の二番目の息子です（*創世記* 36:13）。
+[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）と[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は双子です。そのどちらの側にも、Zèřaḥ（ゼラʿㇵ）という名の孫がいます。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の側でいちばん知られているのは、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）の息子の[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）です。[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）の側がこの人で、[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）の二番目の息子です（*創世記* 36:13）。
 
 彼は[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）の地で*ʾallūf*、氏族の長になります（*創世記* 36:17）。*歴代誌上* 1:37も、[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（ナʿハㇲ゚）と[[Shammah-fils-de-Reʿuʾel|Shammāh]]（シャㇺマー）の間に彼の名を挙げています。
 
@@ -23,7 +23,7 @@
 
 ## あわせて読む
 
-家：父[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）。
+家：父[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）。
 
 兄弟：[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（ナʿハㇲ゚）、[[Shammah-fils-de-Reʿuʾel|Shammāh]]（シャㇺマー）、[[Mizzah|Mizzāh]]（ミッザー）。
 
@@ -49,3 +49,5 @@
 — · זֶרַח
 
 この名を持つ人は何人もいます。2226番は、その全員に共通の番号です。
+
+Nature : personne

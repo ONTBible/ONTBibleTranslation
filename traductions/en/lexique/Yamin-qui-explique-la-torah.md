@@ -12,7 +12,7 @@
 
 ## The first after the three known ones
 
-The list of those who explain the *tōřāh* opens with three [[Lewi|Ləwiyyim]] who are often found in the book: [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Bani-qui-explique-la-torah|Bānī]] and [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]. Yāmīn comes fourth (*Nehemiah* 8:7). He does not appear again.
+The list of those who explain the *tōřāh* opens with three [[Lewi|Ləwiyyim]] who are often found in the book: [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Bani-qui-explique-la-torah|Bānī]] and [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]. Yāmīn comes fourth (*Nehemiah* 8:7). He does not appear again.
 
 Three verses earlier, the same word, *yāmīn*, said on which side of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] six men were standing: on his right (*Nehemiah* 8:4). Yāmīn himself is in the other group, the one that explains.
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · יָמִין
 
 Several people bear this name; the number 3226 belongs to all of them.
+
+Nature : personne

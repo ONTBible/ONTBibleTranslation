@@ -58,3 +58,5 @@ Drei weitere Personen tragen ihn.
 — · חֲנוֹךְ
 
 Die Wörterbücher geben diesem Namen eine einzige Nummer, 2585, und in der *Genesis* tragen vier Männer diesen Namen. Die Nummer gehört ihnen allen.
+
+Nature : personne

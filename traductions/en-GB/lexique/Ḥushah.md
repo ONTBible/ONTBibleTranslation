@@ -32,3 +32,5 @@ House: [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]], the father.
 ## Source
 
 2364 · חוּשָׁה
+
+Nature : personne · lieu

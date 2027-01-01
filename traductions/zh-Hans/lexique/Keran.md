@@ -33,3 +33,5 @@
 ## Source
 
 3763 · כְּרָן
+
+Nature : personne

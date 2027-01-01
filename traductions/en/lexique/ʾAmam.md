@@ -30,3 +30,5 @@ Its neighbors on the list: [[Shemaʿ-ville-de-Yehudah|Shəmaʿ]], [[Moladah|Mōl
 ## Source
 
 538 · אֲמָם
+
+Nature : lieu

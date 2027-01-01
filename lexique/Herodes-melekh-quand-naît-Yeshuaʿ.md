@@ -34,7 +34,7 @@ L'enfant qu'il visait n'est plus là. [[Yosef-epoux-de-Miryam|Yōséf]], averti 
 
 ## Un nom qui sert de date
 
-*Luc* aussi commence son récit « *aux jours de Hērōdēs, roi de [[Yehudah|Yəhūdāh]]* » (*Luc* 1:5). C'est le temps où [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén**, sert au Temple.
+*Luc* aussi commence son récit « *aux jours de Hērōdēs, roi de [[Yehudah|Yəhūdāh]]* » (*Luc* 1:5). C'est le temps où [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], un **kohén**, sert au Temple.
 
 Une soixantaine d'années après sa mort, un bâtiment porte encore son nom : le prétoire de Hērōdēs, à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], au bord de la mer. [[Shaʾul-de-Tarsos|Shāʾūl]] y est gardé en attendant que le gouverneur l'écoute (*Actes* 23:35).
 
@@ -60,3 +60,5 @@ Deux autres personnes le portent.
 G2264 · Ἡρῴδης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἡρώδης.
+
+Nature : personne

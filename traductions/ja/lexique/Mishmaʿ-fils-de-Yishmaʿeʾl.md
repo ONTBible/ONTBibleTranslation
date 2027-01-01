@@ -1,4 +1,4 @@
-# Mishmāʿ（ミㇱマーʿァ）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子
+# Mishmāʿ（ミㇱマーʿァ）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子
 
 ## 発音
 
@@ -13,15 +13,15 @@
 
 ## 父と同じ動詞
 
-*shāmaʿ*は、息子の名の中にも、父の名の中にも聞き取れます。[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）は「**ʾÉl**（エーㇽ゚）は聞く」という意味です（*創世記* 16:11）。
+*shāmaʿ*は、息子の名の中にも、父の名の中にも聞き取れます。[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）は「**ʾÉl**（エーㇽ゚）は聞く」という意味です（*創世記* 16:11）。
 
 Mishmāʿ（ミㇱマーʿァ）は、十二人兄弟の五番目です。三つの名だけでできた節の、初めに来ます。「*Mishmāʿ（ミㇱマーʿァ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*（マッサーʾ）」（*創世記* 25:14）。別の[[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（ミㇱマーʿァ）が、もっと後に[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の部族にいます（*歴代誌上* 4:25）。
 
 ## あわせて読む
 
-家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）。
+家：父[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）。
 
-兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾél]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
+兄弟姉妹：[[Nevayot|Nəvāyōth]]（ネ˘ヴァーヨーㇲ゚）、[[Qedar|Qédāř]]（ʿケーダーㇽ）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（アㇳ゙ベ˘エーㇽ゚）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（ミヴサーㇺ）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（ドゥーマー）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（マッサーʾ）、[[Ḥadad|Ḥădad]]（ʿハ˘ダㇳ゙）、[[Temaʾ|Témāʾ]]（テーマーʾ）、[[Yetur|Yətūř]]（イェ˘トゥーㇽ）、[[Nafish|Nāfīsh]]（ナーフィーㇱ）、[[Qedmah|Qédmāh]]（ʿケーㇳ゙マー）、[[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（マʿハ˘ラ゚ㇲ゚）。
 
 ## 同じ名の人
 
@@ -41,3 +41,5 @@ Mishmāʿ（ミㇱマーʿァ）は、十二人兄弟の五番目です。三つ
 — · מִשְׁמָע
 
 この名を持つ人は何人もいます。4927番は、その全員に共通の番号です。
+
+Nature : personne

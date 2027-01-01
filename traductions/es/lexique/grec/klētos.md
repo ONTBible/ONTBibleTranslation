@@ -12,7 +12,7 @@
 
 Un rey casa a su hijo, y sus servidores van a llamar a los invitados. (*klētos* / κλητός) se dice del que ha sido llamado: el invitado a un banquete, el hombre citado ante el tribunal. La parábola termina así: «*Muchos son* klētoi, *pero pocos son escogidos*» (*Mateo* 22:14). ==Aquí, ser llamado todavía no basta.== Los primeros invitados no quisieron venir (*Mateo* 22:3).
 
-La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece tres usos comparados. Dos designan a los convidados de [[ʾAdoniyyah|ʾĂdoniyyāhū]], que están terminando de comer cuando suena el cuerno (*1 Reyes* 1:41).
+La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece tres usos comparados. Dos designan a los convidados de [[ʾAdoniyyah|ʾĂdoniYYāhū]], que están terminando de comer cuando suena el cuerno (*1 Reyes* 1:41).
 
 ### En las cartas
 

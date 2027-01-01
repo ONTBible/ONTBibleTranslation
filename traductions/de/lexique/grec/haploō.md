@@ -10,7 +10,7 @@
 
 Man entfaltet ein Segel, man breitet ein Netz aus, man öffnet die Finger: Das ist (*haploō* / ἁπλόω). Das Verb kommt von *haplous*, „einfach“. Ein gefalteter Stoff liegt doppelt; entfaltet liegt er wieder einfach. Ein Kaiser, der Philosoph war, sagt es sogar zum Menschen: Sei einfach.
 
-[[ʾadam|ʾĀdām]] ist tot und hat drei Stunden dagelegen. Da „breitete *der Herr aller Dinge, auf seinem* **qādōsh** *Thron sitzend, seine Hände* aus *und richtete* [[ʾadam|ʾĀdām]] *auf*“ (*Apokalypse des Mose*, Kapitel 37). Dann übergibt er ihn [[Mikhaʾel|Mīkhāʾél]].
+[[ʾadam|ʾĀdām]] ist tot und hat drei Stunden dagelegen. Da „breitete *der Herr aller Dinge, auf seinem* **qādōsh** *Thron sitzend, seine Hände* aus *und richtete* [[ʾadam|ʾĀdām]] *auf*“ (*Apokalypse des Mose*, Kapitel 37). Dann übergibt er ihn [[Mikhaʾel|MīkhāʾÉl]].
 
 ## Woher wir das wissen
 

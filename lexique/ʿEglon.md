@@ -13,9 +13,9 @@
 
 ## Dix-huit ans de tribut
 
-ʿÈglōn est **mèlèkh**, roi, de [[Moʾav|Mōʾāv]], à l'orient de la mer de Sel. [[Yisraʾel|Yisřāʾél]] recommence à faire ce qui est **řaʿ**, mauvais, aux yeux de **YHWH**, et **YHWH** rend ce roi plus fort que lui. ʿÈglōn s'allie à [[ʿAmmon|ʿAmmōn]] et à [[ʿAmaleq|ʿĂmāléq]]. Il prend « *la ville des palmiers* », près du [[Yarden|Yařdén]] (*Juges* 3:13).
+ʿÈglōn est **mèlèkh**, roi, de [[Moʾav|Mōʾāv]], à l'orient de la mer de Sel. [[Yisraʾel|YisřāʾÉl]] recommence à faire ce qui est **řaʿ**, mauvais, aux yeux de **YHWH**, et **YHWH** rend ce roi plus fort que lui. ʿÈglōn s'allie à [[ʿAmmon|ʿAmmōn]] et à [[ʿAmaleq|ʿĂmāléq]]. Il prend « *la ville des palmiers* », près du [[Yarden|Yařdén]] (*Juges* 3:13).
 
-Pendant dix-huit ans, [[Yisraʾel|Yisřāʾél]] lui apporte un tribut. Le texte note en passant qu'ʿÈglōn était un homme très gros (*Juges* 3:17).
+Pendant dix-huit ans, [[Yisraʾel|YisřāʾÉl]] lui apporte un tribut. Le texte note en passant qu'ʿÈglōn était un homme très gros (*Juges* 3:17).
 
 ## La chambre fraîche
 
@@ -36,3 +36,5 @@ Les serviteurs trouvent les portes fermées. Ils croient que leur maître est au
 — · עֶגְלוֹן
 
 Le numéro 5700 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

@@ -33,3 +33,5 @@ El guerrero: [[Paʿaray|Paʿăřay]]. La gran ciudad vecina: [[Ḥevron|Ḥèvř
 ## Source
 
 694 · אֲרַב
+
+Nature : lieu

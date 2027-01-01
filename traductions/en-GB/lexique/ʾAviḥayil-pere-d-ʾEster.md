@@ -29,7 +29,7 @@ Four other people bear it.
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil, wife of ʾĂvīshūř]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil, daughter of ʾĔlīʾāv]]
 - [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil, son of Ḥūřī]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, father of Tsūřīʾél]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, father of TsūřīʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Four other people bear it.
 — · אֲבִיחַיִל
 
 Several people bear this name; the number 32 belongs to all of them.
+
+Nature : personne

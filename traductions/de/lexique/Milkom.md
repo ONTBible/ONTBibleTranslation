@@ -16,9 +16,9 @@ Dieses Volk hat ihn vielleicht selbst genannt. Ein beschrifteter Stein, der in d
 
 Er kommt durch [[Shelomoh|Shəlomoh]] in den Text. Der König wird alt, seine Frauen aus den Völkern wenden seinen **lév**, und er geht ==[[ʿAshtoret|ʿAshtořèth]] nach, dem **ʾĕlohīm** der [[Tsidon|Tsīdonīm]], und Milkom, dem Abscheu der [[ʿAmmon|ʿAmmōnīm]]== (*1. Könige* 11:5).
 
-Der Erzähler wählt sein Wort: *shiqquts* (שִׁקֻּץ), ==das, wovon man sich mit Ekel abwendet==. Er widerlegt den Gott nicht; er bewertet ihn. Weiter hinten, in dem Wort von **YHWH**, das [[ʾĂḥiyyāh]] überbringt, heißt derselbe Gott *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, der **ʾĕlohīm** der Söhne von [[ʿAmmōn]] (11:33) — der Text kennt beide Wörter, und er verwendet sie beide.
+Der Erzähler wählt sein Wort: *shiqquts* (שִׁקֻּץ), ==das, wovon man sich mit Ekel abwendet==. Er widerlegt den Gott nicht; er bewertet ihn. Weiter hinten, in dem Wort von **YHWH**, das [[ʾĂḥiYYāh]] überbringt, heißt derselbe Gott *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, der **ʾĕlohīm** der Söhne von [[ʿAmmōn]] (11:33) — der Text kennt beide Wörter, und er verwendet sie beide.
 
-Die Höhe, die [[Shelomoh|Shəlomoh]] ihm gebaut hat, besteht etwa drei Jahrhunderte, gegenüber von [[Yerushalayim|Yəřūshālayim]], rechts von einem Berg, den der Text *hař ha-mashḥīth* nennt, ==den Berg des Verderbens==. Dort ändert sich das Wort noch einmal: Milkom ist *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, der Gräuel der Söhne von [[ʿAmmōn]]. [[Yoʾshiyyāhū]] macht den Ort unrein (*2. Könige* 23:13).
+Die Höhe, die [[Shelomoh|Shəlomoh]] ihm gebaut hat, besteht etwa drei Jahrhunderte, gegenüber von [[Yerushalayim|Yəřūshālayim]], rechts von einem Berg, den der Text *hař ha-mashḥīth* nennt, ==den Berg des Verderbens==. Dort ändert sich das Wort noch einmal: Milkom ist *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, der Gräuel der Söhne von [[ʿAmmōn]]. [[YoʾshiYYāhū]] macht den Ort unrein (*2. Könige* 23:13).
 
 ## Ein Vokal zwischen dem Gott und dem König
 
@@ -48,3 +48,5 @@ Die anderen Götter des alternden [[Shelomoh|Shəlomoh]]: [[ʿAshtoret|ʿAshtoř
 4445 b · מִלְכֹּם
 
 Die Wörterbücher trennen ein gleich geschriebenes Wort ab, *4445 a*: *Malkām*, ein Mann aus [[Binyāmin]] (*1. Chronik* 8:9). Sie ordnen *Zefanja* 1:5 dem Gott zu; an den anderen Stellen steht *malkām* unter *mèlèkh* (4428).
+
+Nature : dieu

@@ -54,11 +54,11 @@ With “prince”, we hear a birth where the text says ==a charge==. The differe
 
 ### The same word for what no one sees
 
-In the first chapter of *Daniel*, a court official gives new names to [[Daniyyeʾl|Dāniyyéʾl]] and his companions. He is the **sař** of the eunuchs (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. The book calls him this six times.
+In the first chapter of *Daniel*, a court official gives new names to [[Daniyyeʾl|DāniyyÉʾl]] and his companions. He is the **sař** of the eunuchs (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. The book calls him this six times.
 
-In the tenth chapter, an envoy speaks to [[Daniyyeʾl|Dāniyyéʾl]]: “*the **sař** of the **malkhūth** of [[Paras|Pāřas]] stood against me twenty-one days; and look, [[Mikhaʾel|Mīkhāʾél]], one of the first **sāřīm**, came to help me*” (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
+In the tenth chapter, an envoy speaks to [[Daniyyeʾl|DāniyyÉʾl]]: “*the **sař** of the **malkhūth** of [[Paras|Pāřas]] stood against me twenty-one days; and look, [[Mikhaʾel|MīkhāʾÉl]], one of the first **sāřīm**, came to help me*” (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
 
-Then: “*I am going back to fight the **sař** of [[Paras|Pāřas]]; and when I go out, look, the **sař** of [[Yawan|Yāwān]] will come*”, *Daniel* 10:20. And [[Mikhaʾel|Mīkhāʾél]] receives two titles: “*your **sař***” (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, and “*the great **sař**, who stands over the sons of your people*” (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
+Then: “*I am going back to fight the **sař** of [[Paras|Pāřas]]; and when I go out, look, the **sař** of [[Yawan|Yāwān]] will come*”, *Daniel* 10:20. And [[Mikhaʾel|MīkhāʾÉl]] receives two titles: “*your **sař***” (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, and “*the great **sař**, who stands over the sons of your people*” (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
 
 ==The book goes up a floor and keeps the same word.== What the **sař** of [[Paras|Pāřas]] is, the text does not say: neither his nature, nor what ties him to the kings of [[Paras|Pāřas]] whom the same verse names. It says only what the word always says: a charge over a domain. Here, the domain is a people.
 
@@ -90,7 +90,7 @@ The verse begins with a birth and ends with a charge. The child is born, but the
 
 ## Formes
 
-sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
+sar · ha-sar · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
 
 ## Source
 

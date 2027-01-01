@@ -40,3 +40,5 @@ Hērōdias（ヘーローディアㇲ′）は[[Filippos-premier-mari-de-Herodia
 G2266 · Ἡρῳδιάς
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Ἡρωδιάς。
+
+Nature : personne

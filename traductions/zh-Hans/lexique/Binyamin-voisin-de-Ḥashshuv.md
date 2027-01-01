@@ -34,3 +34,5 @@ Binyāmin（比恩雅¯米恩）和 [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]
 — · בִּנְיָמִן
 
 叫这个名字的不止一个人；编号 1144 是他们共用的。
+
+Nature : personne

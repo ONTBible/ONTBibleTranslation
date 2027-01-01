@@ -22,7 +22,7 @@ In *Revelation*, five uses out of six speak of stones. They adorn the woman dres
 
 ### A fruit, a man, a blood
 
-The farmer “*waits for the* timion *fruit of the* **ʾèřèts**” (*James* 5:7). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] is a teacher of the *Tōřāh* “timios *to all the people*” (*Acts of the Apostles* 5:34). Marriage, too, is to be so, “*among all*” (*Hebrews* 13:4); the sentence has no verb, and you can read it as a statement or as a request.
+The farmer “*waits for the* timion *fruit of the* **ʾèřèts**” (*James* 5:7). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] is a teacher of the *Tōřāh* “timios *to all the people*” (*Acts of the Apostles* 5:34). Marriage, too, is to be so, “*among all*” (*Hebrews* 13:4); the sentence has no verb, and you can read it as a statement or as a request.
 
 The first letter of [[Kefaʾ|Kéfāʾ]] turns the price scale upside down. In it, silver and gold are things that decay. What has paid the ransom is “*a* timiō *blood, like that of a lamb without defect and without stain*” (*1 Peter* 1:19).
 

@@ -16,7 +16,7 @@ El resto de la Biblia, en cambio, hace de la paloma ==el ave que huye y que gime
 
 ## Una frase en los anales
 
-Aparece primero ==en una sola frase==, en los anales de un rey. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[Yisřāʾél]], restablece la frontera del reino «*según la palabra de* **YHWH**… *por mano de su servidor Yōnāh hijo de [[ʾAmittay|ʾĂmittay]], el* **nāvīʾ**, *de [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]*» (*2 Reyes* 14:25).
+Aparece primero ==en una sola frase==, en los anales de un rey. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[YisřāʾÉl]], restablece la frontera del reino «*según la palabra de* **YHWH**… *por mano de su servidor Yōnāh hijo de [[ʾAmittay|ʾĂmittay]], el* **nāvīʾ**, *de [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]*» (*2 Reyes* 14:25).
 
 Un **nāvīʾ** del septentrión, de un pueblo de [[Zevulun|Zəvūlun]], en [[Gālīl]], que se sitúa a pocos kilómetros de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** cuya palabra se cumplió==, y para bien de su país.
 
@@ -56,7 +56,7 @@ En hebreo, el nombre significa «paloma». El griego conserva el sonido y pierde
 
 Adónde va, adónde huye: [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
 
-El libro que lleva la misma fórmula, casi palabra por palabra: [[Yōʾél]].
+El libro que lleva la misma fórmula, casi palabra por palabra: [[YōʾÉl]].
 
 El ave de su nombre: [[Noaḥ]] y la **tévāh**.
 
@@ -70,3 +70,5 @@ El ave de su nombre: [[Noaḥ]] y la **tévāh**.
 
 3124 · יוֹנָה
 G2495 · Ἰωνᾶς
+
+Nature : personne

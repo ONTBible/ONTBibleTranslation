@@ -1,4 +1,4 @@
-# Mattithyāh, standing to the right of ʿÈzřāʾ
+# MattithYāh, standing to the right of ʿÈzřāʾ
 
 ## Pronunciation
 
@@ -10,23 +10,23 @@
 
 ## The **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The first beside the reader
 
-A wooden platform has been built especially for the reading. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up on it. The text then names those who are standing “*beside him*”, and Mattithyāh is the first (*Nehemiah* 8:4). He is on the right.
+A wooden platform has been built especially for the reading. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up on it. The text then names those who are standing “*beside him*”, and MattithYāh is the first (*Nehemiah* 8:4). He is on the right.
 
-In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], another [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] had married a foreign woman (*Ezra* 10:43). A third, [[Mattityah-fils-de-Shallum|a Léwī]], takes care of the cakes baked on the griddle for the temple (*1 Chronicles* 9:31). Nothing allows us to say that one of them is this one.
+In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], another [[Mattityah-de-la-famille-de-Nevo|MattithYāh]] had married a foreign woman (*Ezra* 10:43). A third, [[Mattityah-fils-de-Shallum|a Léwī]], takes care of the cakes baked on the griddle for the temple (*1 Chronicles* 9:31). Nothing allows us to say that one of them is this one.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh of the family of Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, chosen by lot]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, son of Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, son of Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, son of ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh of the family of Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, chosen by lot]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, son of Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, son of Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, son of ʿĀmōs]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Five other people bear it.
 — · מַתִּתְיָה
 
 Several people bear this name; the number 4993 belongs to all of them.
+
+Nature : personne

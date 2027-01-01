@@ -20,7 +20,7 @@ Son nom est fait de deux mots. C'est le seul dans ce cas parmi les fils de [[Hem
 
 Sa maison : [[Heman-le-chanteur|Hémān]] son père.
 
-Ses frères : [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] et [[Hotir|Hōthīř]], et d'autres.
+Ses frères : [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] et [[Hotir|Hōthīř]], et d'autres.
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Ses frères : [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāh
 ## Source
 
 7320 · רֹמַמְתִּי עֶזֶר
+
+Nature : personne

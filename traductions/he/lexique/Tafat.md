@@ -33,3 +33,5 @@
 ## Source
 
 2955 · טָפַת
+
+Nature : personne

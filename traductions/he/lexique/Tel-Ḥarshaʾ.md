@@ -34,3 +34,5 @@
 ## Source
 
 8521 · תֵּל חַרְשָׁא
+
+Nature : lieu

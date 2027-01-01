@@ -16,7 +16,7 @@
 
 よその国の女性をめとった男たちの一覧には、Bānī（バーニー）の者が六人います。最初は[[Meshullam-de-la-famille-de-Bani|Məshullām]]（メ˘シュッラ゚ーㇺ）です（*エズラ記* 10:29）。五節あとで、一覧はもう一度[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（バーニー）の一族を挙げます。こちらのほうが長い列です（*エズラ記* 10:34）。両者がどうつながるのか、この書は言っていません。
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに行われた二度目の帰還では、ある行が「[[Yosifyah|Yōsifyāh]]（ヨースィㇷヤー）*の息子[[Shelomit-fils-de-Yosifyah|Shəlōmīth]]（シェ˘ロ゚ーミーㇲ゚）の子らから*」、160人、と言っています（*エズラ記* 8:10）。ほかの行は、まず一族の名を挙げます。ここではそれが欠けていて、Bānī（バーニー）だったと考える人もいます。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに行われた二度目の帰還では、ある行が「[[Yosifyah|YōsifYāh]]（ヨースィㇷヤー）*の息子[[Shelomit-fils-de-Yosifyah|Shəlōmīth]]（シェ˘ロ゚ーミーㇲ゚）の子らから*」、160人、と言っています（*エズラ記* 8:10）。ほかの行は、まず一族の名を挙げます。ここではそれが欠けていて、Bānī（バーニー）だったと考える人もいます。
 
 ## 同じ名の人
 
@@ -24,9 +24,9 @@
 
 - [[Bani-de-la-seconde-famille-de-Bani|Bānī（バーニー）、Bānī（バーニー）の第二の一族の人]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（バーニー）、Maʿăday（マʿア˘ダィ）の一族の先祖]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（バーニー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Bani-fils-de-Shemer|Bānī（バーニー）、Shèmèř（シェメㇽ）の息子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、Ḥăshavyāh（ʿハ˘シャヴヤー）の息子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（バーニー）、ḤăshavYāh（ʿハ˘シャヴヤー）の息子]]
 - [[Bani-le-Gadi|Bānī（バーニー）、Gādī（ガーディー）]]
 - [[Bani-pere-d-ʾImri|Bānī（バーニー）、ʾImřī（イㇺリー）の父]]
 - [[Bani-pere-de-Reḥum|Bānī（バーニー）、Řəḥūm（レ˘ʿフーㇺ）の父]]
@@ -45,3 +45,5 @@
 — · בָּנִי
 
 この名を持つ人は何人もいます。1137番は、その全員に共通の番号です。
+
+Nature : personne

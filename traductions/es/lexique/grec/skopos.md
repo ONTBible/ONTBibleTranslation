@@ -10,7 +10,7 @@
 
 Un hombre está en lo alto y vigila el país. Es el (*skopos* / σκοπός), el centinela. La misma palabra designa también aquello en lo que se clava la vista: la marca, el blanco.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, conoce sobre todo al hombre. En 17 de los 19 usos comparados, el hebreo tiene (*tsāfāh* / צָפָה | *skopos* / σκοπός), vigilar. Así el centinela «*de pie en la torre*» de [[Yizreʿeʾl|Yizřəʿèʾl]] (*2 Reyes* 9:17).
+La Septuaginta, la traducción griega de la Biblia hebrea, conoce sobre todo al hombre. En 17 de los 19 usos comparados, el hebreo tiene (*tsāfāh* / צָפָה | *skopos* / σκοπός), vigilar. Así el centinela «*de pie en la torre*» de [[Yizreʿeʾl|YizřəʿÈʾl]] (*2 Reyes* 9:17).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] toma el otro sentido. Olvida lo que queda atrás, se estira hacia adelante: «*corro en dirección al* skopon, *hacia el premio*» (*Filipenses* 3:14).
 

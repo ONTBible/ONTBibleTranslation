@@ -33,3 +33,5 @@ Sus hermanos: [[ʿAlwan|ʿAlwān]], [[Manaḥat|Mānaḥath]], [[Shefo|Shəfō]]
 — · עֵיבָל
 
 El número 5858 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

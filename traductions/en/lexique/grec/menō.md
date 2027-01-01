@@ -18,7 +18,7 @@ A thing *menei* when it lasts. What someone has built stands the test, or does n
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 14 of the 33 uses compared stand for (*ʿāmad* / עָמַד | *menō* / μένω), “to stand”. Eight others stand for *qūm*, “to get up, to rise”. ==Where the Greek stays, the Hebrew is often on its feet.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] writes that the grass dries up, and that the **dāvāř** of our **ʾĔlohīm** *yāqūm*, rises and stands, forever (*Isaiah* 40:8). The first letter of [[Kefaʾ|Kéfāʾ]] takes up this verse in Greek: “*the word of the Lord* menei” (*1 Peter* 1:25).
+[[Yeshaʿyahu|YəshaʿYāhū]] writes that the grass dries up, and that the **dāvāř** of our **ʾĔlohīm** *yāqūm*, rises and stands, forever (*Isaiah* 40:8). The first letter of [[Kefaʾ|Kéfāʾ]] takes up this verse in Greek: “*the word of the Lord* menei” (*1 Peter* 1:25).
 
 ### Staying in someone
 

@@ -11,9 +11,9 @@
 
 （*Zāvād* / זָבָד）（扎¯瓦¯德）的意思是“他给了”，或者“一件礼物”。
 
-## 先是 Mattithyāh（玛特提思雅¯°），然后是 Zāvād（扎¯瓦¯德）
+## 先是 MattithYāh（玛特提思雅¯°），然后是 Zāvād（扎¯瓦¯德）
 
-在 [[Nevo|Nəvō]]（讷沃¯）人里，两个讲“礼物”的名字挨在一起：先是 [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]]（玛特提思雅¯°），“Yāh 的礼物”，然后是 Zāvād（扎¯瓦¯德；*以斯拉记* 10:43）。[[Nevo|Nəvō]]（讷沃¯）有七个男人从别的民族里娶了妻子，Zāvād（扎¯瓦¯德）是第三个。名单上另外两个 Zāvād（扎¯瓦¯德）来自人数更多的家族，[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）和 [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（海¯舒姆）。这一个来自一个小群体：第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，只有 52 个男人（*以斯拉记* 2:29）。
+在 [[Nevo|Nəvō]]（讷沃¯）人里，两个讲“礼物”的名字挨在一起：先是 [[Mattityah-de-la-famille-de-Nevo|MattithYāh]]（玛特提思雅¯°），“Yāh 的礼物”，然后是 Zāvād（扎¯瓦¯德；*以斯拉记* 10:43）。[[Nevo|Nəvō]]（讷沃¯）有七个男人从别的民族里娶了妻子，Zāvād（扎¯瓦¯德）是第三个。名单上另外两个 Zāvād（扎¯瓦¯德）来自人数更多的家族，[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（扎特图¯′）和 [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]（海¯舒姆）。这一个来自一个小群体：第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，只有 52 个男人（*以斯拉记* 2:29）。
 
 ## 同名的人
 
@@ -36,3 +36,5 @@
 — · זָבָד
 
 叫这个名字的不止一个人；编号 2066 是他们共用的。
+
+Nature : personne

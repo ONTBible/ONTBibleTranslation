@@ -1,4 +1,4 @@
-# Paḥath Mōʾāv, leader of the people under Nəḥèmyāh
+# Paḥath Mōʾāv, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · פַּחַת מוֹאָב
 
 Several people bear this name; the number 6355 belongs to all of them.
+
+Nature : personne · peuple

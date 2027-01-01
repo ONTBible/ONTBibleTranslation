@@ -44,3 +44,5 @@ His house: [[Kenaʿan|Kənaʿan]] his father, [[Ḥām]] his grandfather. The ot
 1622 · גִּרְגָּשִׁי
 
 In the Hebrew text, this name always has the article, “the”: הַגִּרְגָּשִׁי, in *Genesis* 10:16 for example. The form without the article, given here, is the one in the dictionary. No verse writes it that way.
+
+Nature : peuple

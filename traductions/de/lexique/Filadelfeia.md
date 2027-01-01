@@ -18,7 +18,7 @@ Aber die Erde bebt dort oft. Im Jahr 17 wird die Stadt schwer getroffen. Der Kai
 
 In der *Offenbarung* schreibt [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] an sieben Versammlungen, was [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihm diktiert. Diese hier bekommt keinen einzigen Vorwurf.
 
-Der, der spricht, hat „*den Schlüssel von* [[Dawid|Dāwid]]“: Er öffnet, und niemand wird schließen (3:7). Diese Worte kommen von [[Yeshaʿyahu|Yəshaʿyāhū]]. Er sprach von [[ʾElyaqim|ʾÈlyāqīm]], dem man den Schlüssel zum Haus von [[Dawid|Dāwid]] anvertrauen würde (*Jesaja* 22:20-22).
+Der, der spricht, hat „*den Schlüssel von* [[Dawid|Dāwid]]“: Er öffnet, und niemand wird schließen (3:7). Diese Worte kommen von [[Yeshaʿyahu|YəshaʿYāhū]]. Er sprach von [[ʾElyaqim|ʾÈlyāqīm]], dem man den Schlüssel zum Haus von [[Dawid|Dāwid]] anvertrauen würde (*Jesaja* 22:20-22).
 
 „*Ich habe eine offene Tür vor dich gestellt, die niemand schließen kann*“, sagt er. ==„*Du hast wenig Kraft, und du hast mein Wort bewahrt*“== (3:8).
 
@@ -45,3 +45,5 @@ Die andere Versammlung ohne Vorwurf: [[Smurna]]. Die Stadt davor in der Liste: [
 ## Source
 
 G5359 · Φιλαδέλφεια
+
+Nature : lieu

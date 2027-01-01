@@ -48,3 +48,5 @@ Die Nachbarstadt: [[Sokho|Sōkhoh]]. Die andere der beiden letzten Städte: [[La
 ## Source
 
 5825 · עֲזֵקָה
+
+Nature : lieu

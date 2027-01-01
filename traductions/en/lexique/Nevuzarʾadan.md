@@ -23,17 +23,17 @@ Nəvūzařʾădān is *řav tabbāḥīm*, commander of the guard, in the servic
 
 ## Those who leave, those who stay
 
-He takes to [[Bavel|Bāvèl]] the inhabitants who were left in the city (*2 Kings* 25:11). He also picks out some officials, among them [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], the first of the **kohănīm**. He brings them to his master, at [[Rivlah|Řivlāh]], and they are put to death.
+He takes to [[Bavel|Bāvèl]] the inhabitants who were left in the city (*2 Kings* 25:11). He also picks out some officials, among them [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], the first of the **kohănīm**. He brings them to his master, at [[Rivlah|Řivlāh]], and they are put to death.
 
 For the poorest, who owned nothing, he does something else: “*he gave them vineyards and fields, on that day*” (*Jeremiah* 39:10). Someone has to work the land.
 
-## He unties Yiřməyāhū
+## He unties YiřməYāhū
 
-His **mèlèkh** has given him an order about [[Yirmeyahu|Yiřməyāhū]]: do him no harm, and deal with him as he tells you (*Jeremiah* 39:12).
+His **mèlèkh** has given him an order about [[Yirmeyahu|YiřməYāhū]]: do him no harm, and deal with him as he tells you (*Jeremiah* 39:12).
 
 At [[Ramah|Řāmāh]], the **nāvīʾ** is in chains among the prisoners. Nəvūzařʾădān has him brought. He, the foreigner, tells him that **YHWH** has done what he had announced. Then: “*I untie you today from the chains that are on your hands*” (*Jeremiah* 40:4).
 
-He leaves him the choice. To come to [[Bavel|Bāvèl]], where he will watch over him, or to stay. [[Yirmeyahu|Yiřməyāhū]] stays. The commander of the guard gives him food and a gift, and lets him go to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremiah* 40:5).
+He leaves him the choice. To come to [[Bavel|Bāvèl]], where he will watch over him, or to stay. [[Yirmeyahu|YiřməYāhū]] stays. The commander of the guard gives him food and a gift, and lets him go to [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] (*Jeremiah* 40:5).
 
 ## He comes back
 
@@ -47,3 +47,5 @@ Four years later, we find him again in the country. He takes away seven hundred 
 ## Source
 
 5018 · נְבוּזַרְאֲדָן
+
+Nature : personne

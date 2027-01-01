@@ -24,3 +24,5 @@
 ## Source
 
 2411 · חַטִּיל
+
+Nature : personne

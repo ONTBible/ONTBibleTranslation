@@ -22,7 +22,7 @@ Der Mann in *Johannes* 9 hatte noch nie etwas gesehen, er war blind geboren. Tro
 
 Manche Verse lassen beide Bedeutungen offen. Ein halb geheilter Blinder, *anablepsas*, „der die Augen gehoben hat“ oder „der zu sehen beginnt“, sagt, er erkenne Menschen wie Bäume (*Markus* 8:24).
 
-So erzählt [[Shaʾul-de-Tarsos|Shāʾūl]] auch seine eigene Heilung. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] sagt zu ihm: „anablepson“; „*und ich hob zur selben Stunde die Augen zu ihm*“ oder „*ich bekam das Augenlicht wieder und schaute ihn an*“ (*Apostelgeschichte* 22:13). ==Der erste Blick, den er wiederhat, fällt auf den Mann, der zu ihm gekommen ist.==
+So erzählt [[Shaʾul-de-Tarsos|Shāʾūl]] auch seine eigene Heilung. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] sagt zu ihm: „anablepson“; „*und ich hob zur selben Stunde die Augen zu ihm*“ oder „*ich bekam das Augenlicht wieder und schaute ihn an*“ (*Apostelgeschichte* 22:13). ==Der erste Blick, den er wiederhat, fällt auf den Mann, der zu ihm gekommen ist.==
 
 ## Woher wir das wissen
 

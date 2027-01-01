@@ -33,3 +33,5 @@
 ## Source
 
 694 · אֲרַב
+
+Nature : lieu

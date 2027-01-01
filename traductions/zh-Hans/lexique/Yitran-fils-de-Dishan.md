@@ -16,7 +16,7 @@
 
 [[Ḥorim|Ḥořī]]（豁哩¯）是住在山里的一群人，分成七个宗族。[[Dishan-pere-de-Ḥemdan|Dīshān]]（迪¯沙¯恩）带领其中一个。他有四个儿子，Yithřān（易思喇¯恩）是第三个（*创世记* 36:26；*历代志上* 1:41）。
 
-在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派里也有[[Yitran-fils-de-Tsofaḥ|一个 Yithřān（易思喇¯恩）]]（*历代志上* 7:37）。这两个人只有名字相同。
+在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）支派里也有[[Yitran-fils-de-Tsofaḥ|一个 Yithřān（易思喇¯恩）]]（*历代志上* 7:37）。这两个人只有名字相同。
 
 ## 另见
 
@@ -42,3 +42,5 @@
 — · יִתְרָן
 
 叫这个名字的不止一个人；编号 3506 是他们共用的。
+
+Nature : personne

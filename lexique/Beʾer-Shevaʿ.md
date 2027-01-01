@@ -27,7 +27,7 @@ Son fils [[Yitsḥaq|Yitsḥāq]] retrouve de l'eau au même endroit, et jure lu
 
 ==Ici finit la terre où l'on sème.== Après, il n'y a plus que le désert, et plusieurs y entrent par là, seuls.
 
-[[Hagar|Hāgāř]] s'y perd avec son fils [[Yishmaʿeʾl|Yishmāʿéʾl]]. Elle a une outre d'eau sur l'épaule, et l'outre se vide (21:14-15). [[ʾEliyyahu|ʾÉliyyāhū]], menacé par [[ʾIzevel|ʾĪzèvèl]], laisse son serviteur à Bəʾéř Shèvaʿ et continue seul, une journée de marche, pour demander à mourir (*1 Rois* 19:3-4).
+[[Hagar|Hāgāř]] s'y perd avec son fils [[Yishmaʿeʾl|YishmāʿÉʾl]]. Elle a une outre d'eau sur l'épaule, et l'outre se vide (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], menacé par [[ʾIzevel|ʾĪzèvèl]], laisse [[Le-serviteur-d-ʾEliyyahu|son serviteur]] à Bəʾéř Shèvaʿ et continue seul, une journée de marche, pour demander à mourir (*1 Rois* 19:3-4).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'y arrête aussi, déjà vieux, avant de quitter le pays. La nuit, une voix l'appelle : « *Ne crains pas de descendre en [[Mitsrayim|Mitsřayim]]* » (*Genèse* 46:3).
 
@@ -35,7 +35,7 @@ Son fils [[Yitsḥaq|Yitsḥāq]] retrouve de l'eau au même endroit, et jure lu
 
 Pour dire « tout le pays », on nomme ses deux bouts : [[Dan|Dān]] au septentrion, Bəʾéř Shèvaʿ au midi (*Juges* 20:1).
 
-Les fils de [[Shemuʾel|Shəmūʾél]], [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] et [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], y sont juges, et ils prennent de l'argent pour tordre le **mishpāt** (*1 Samuel* 8:2-3). Une reine en vient, [[Tsivyah|Tsivyāh]], mère de [[Yoʾash|Yōʾāsh]]. Et [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] demande qu'on cesse d'y aller en pèlerinage : « *Ne passez pas à Bəʾéř Shèvaʿ* » (*Amos* 5:5).
+Les fils de [[Shemuʾel|ShəmūʾÉl]], [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] et [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]], y sont juges, et ils prennent de l'argent pour tordre le **mishpāt** (*1 Samuel* 8:2-3). Une reine en vient, [[Tsivyah|Tsivyāh]], mère de [[Yoʾash|Yōʾāsh]]. Et [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] demande qu'on cesse d'y aller en pèlerinage : « *Ne passez pas à Bəʾéř Shèvaʿ* » (*Amos* 5:5).
 
 ## Ce que la colline a rendu
 
@@ -55,3 +55,5 @@ Un autre puits du midi : [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]].
 ## Source
 
 884 · בְּאֵר שֶׁבַע
+
+Nature : lieu

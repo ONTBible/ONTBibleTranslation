@@ -23,7 +23,7 @@ La forma más frecuente es *gegraptai*. En español se traduce por «está escri
 
 ### Una mano que escribe
 
-El verbo conserva también su sentido de todos los días. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ya no puede hablar: pide una tablilla y *egrapsen* el nombre de su hijo (*Lucas* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] termina una carta con un saludo de su mano y añade: «*así es como* grafō» (*2 Tesalonicenses* 3:17). *Lucas*, al principio de su libro, quiere «grapsai» para [[Teofilos|Theofilos]], con orden (*Lucas* 1:3).
+El verbo conserva también su sentido de todos los días. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ya no puede hablar: pide una tablilla y *egrapsen* el nombre de su hijo (*Lucas* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] termina una carta con un saludo de su mano y añade: «*así es como* grafō» (*2 Tesalonicenses* 3:17). *Lucas*, al principio de su libro, quiere «grapsai» para [[Teofilos|Theofilos]], con orden (*Lucas* 1:3).
 
 El *Apocalipsis* es el que más usos tiene, 29. El que ve recibe allí una orden: «Grapson, *porque estas palabras son seguras y verdaderas*» (*Apocalipsis* 21:5). *Juan*, en cambio, termina con lo que no se puso por escrito. Si se quisiera escribirlo todo, dice, en el mundo no cabrían «*los libros* grafomena» (*Juan* 21:25).
 

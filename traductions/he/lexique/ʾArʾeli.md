@@ -32,3 +32,5 @@
 ## Source
 
 692 · אַרְאֵלִי
+
+Nature : personne · peuple

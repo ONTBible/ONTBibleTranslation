@@ -26,3 +26,5 @@ Blastos ist für die Kammer des **mèlèkh** [[Herodes-roi-qui-arrête-Kefaʾ|H�
 G986 · Βλάστος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Βλάστος.
+
+Nature : personne

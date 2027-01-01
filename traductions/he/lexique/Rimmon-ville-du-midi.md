@@ -38,3 +38,5 @@
 ## Source
 
 7417 c · רִמּוֹן
+
+Nature : lieu

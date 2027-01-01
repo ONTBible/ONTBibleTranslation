@@ -28,3 +28,5 @@
 ## Source
 
 8310 · שַׂרְ־סְכִים
+
+Nature : personne

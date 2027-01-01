@@ -8,7 +8,7 @@
 
 Ganz Ohr sein: Das Deutsche hat ein ähnliches Bild. In (*enōtizomai* / ἐνωτίζομαι) stecken *en*, „in“, und *ous*, „das Ohr“. Man lässt etwas in sein Ohr hinein.
 
-[[Kefaʾ|Kéfāʾ]] steht auf und spricht zu der Menge von [[Yerushalayim|Yəřūshālayim]]: „*Das sollt ihr wissen, und* enōtisasthe *meine Worte*“ (*Apostelgeschichte* 2:14). Ein **nāvīʾ** hatte genauso begonnen: *Joel* 1:2 sagt auf Hebräisch „hört“ und dann „leiht euer Ohr“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort dieses Verb. Wenige Sätze später zitiert [[Kefaʾ|Kéfāʾ]] eben [[Yoʾel|Yōʾél]].
+[[Kefaʾ|Kéfāʾ]] steht auf und spricht zu der Menge von [[Yerushalayim|Yəřūshālayim]]: „*Das sollt ihr wissen, und* enōtisasthe *meine Worte*“ (*Apostelgeschichte* 2:14). Ein **nāvīʾ** hatte genauso begonnen: *Joel* 1:2 sagt auf Hebräisch „hört“ und dann „leiht euer Ohr“. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort dieses Verb. Wenige Sätze später zitiert [[Kefaʾ|Kéfāʾ]] eben [[Yoʾel|YōʾÉl]].
 
 ## Woher wir das wissen
 

@@ -44,3 +44,5 @@ Otras dos personas lo llevan.
 — · חוּשִׁים
 
 Varias personas llevan este nombre; el número 2366 es el de todas ellas.
+
+Nature : personne

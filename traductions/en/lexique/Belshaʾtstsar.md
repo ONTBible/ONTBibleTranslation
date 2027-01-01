@@ -23,7 +23,7 @@ Bélshaʾtstsař is **mèlèkh**, king, in [[Bavel|Bāvèl]]. He gives a great f
 
 The fingers of a man's hand then appear, and they write on the plaster of the wall, opposite the lamp. The king turns pale. His knees knock against each other. None of his wise men knows how to read the words.
 
-[[Daniyyeʾl|Dāniyyéʾl]] is brought in. He reads: counted, weighed, divided. The days of the reign are counted. The king has been weighed on the scales, and he is too light. His kingdom is divided (*Daniel* 5:25-28). Bélshaʾtstsař keeps his promise: he clothes [[Daniyyeʾl|Dāniyyéʾl]] in purple and puts a gold collar on him. ==He is killed that very night== (*Daniel* 5:29-30).
+[[Daniyyeʾl|DāniyyÉʾl]] is brought in. He reads: counted, weighed, divided. The days of the reign are counted. The king has been weighed on the scales, and he is too light. His kingdom is divided (*Daniel* 5:25-28). Bélshaʾtstsař keeps his promise: he clothes [[Daniyyeʾl|DāniyyÉʾl]] in purple and puts a gold collar on him. ==He is killed that very night== (*Daniel* 5:29-30).
 
 ## Whose son is he?
 
@@ -42,3 +42,5 @@ House: [[Nevukhadnettsar|Nəvūkhadnètstsař]], the father.
 ## Source
 
 1112 · בֵּלְשַׁאצַּר
+
+Nature : personne

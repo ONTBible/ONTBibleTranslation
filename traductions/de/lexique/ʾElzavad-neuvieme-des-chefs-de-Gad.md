@@ -22,7 +22,7 @@ Er ist aus [[Gad-fils-de-Yaʿaqov|Gād]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov
 
 Eine weitere Person trägt ihn.
 
-- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, Sohn von Shəmaʿyāh]]
+- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād, Sohn von ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · אֶלְזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 443 gehört ihnen allen.
+
+Nature : personne

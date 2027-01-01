@@ -1,4 +1,4 @@
-# Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟
+# ShəmaʿYāhū（シェ˘マʿァヤーフー）、KōnanYāhū（コーナンヤーフー）の兄弟
 
 ## 発音
 
@@ -12,20 +12,20 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。Yāhūは**YHWH**の短い形です。
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。Yāhūは**YHWH**の短い形です。
 
 ## 長たちからの贈り物
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の*pèsaḥ*の祭りのために、誰もが差し出します。王は民に、神殿の長たちは**kohănīm**（コハ˘ニーㇺ）に、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長たちは[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に贈ります。Shəmaʿyāhū（シェ˘マʿァヤーフー）は、この最後の人々の一人です。兄弟の[[Konanyahu|Kōnanyāhū]]（コーナンヤーフー）のすぐ次、[[Netanʾel-frere-de-Konanyahu|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）の前、二番目に名が挙がります（*歴代誌下* 35:9）。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の*pèsaḥ*の祭りのために、誰もが差し出します。王は民に、神殿の長たちは**kohănīm**（コハ˘ニーㇺ）に、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長たちは[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に贈ります。ShəmaʿYāhū（シェ˘マʿァヤーフー）は、この最後の人々の一人です。兄弟の[[Konanyahu|KōnanYāhū]]（コーナンヤーフー）のすぐ次、[[Netanʾel-frere-de-Konanyahu|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）の前、二番目に名が挙がります（*歴代誌下* 35:9）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、ʾŪřiYYāhū（ウーリッヤーフー）の父]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、DəlāYāhū（デ˘ラ゚ーヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 — · שְׁמַעְיָהוּ
 
 この名を持つ人は何人もいます。8098番は、その全員に共通の番号です。
+
+Nature : personne

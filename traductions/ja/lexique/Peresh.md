@@ -32,3 +32,5 @@
 ## Source
 
 6570 · פֶּרֶשׁ
+
+Nature : personne

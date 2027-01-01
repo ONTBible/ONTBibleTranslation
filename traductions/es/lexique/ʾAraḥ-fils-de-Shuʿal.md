@@ -22,14 +22,14 @@ Una gran familia lleva también este nombre, la de [[ʾAraḥ-ancêtre-d-une-fam
 
 Su casa: [[ʿUllaʾ|ʿUllāʾ]], su padre, quizá [[Shuʿal|Shūʿāl]].
 
-Sus hermanos: [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] y [[Ritsyaʾ|Řitsyāʾ]].
+Sus hermanos: [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] y [[Ritsyaʾ|Řitsyāʾ]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ, antepasado de una familia del primer regreso]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, padre de Shəkhanyāh]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, padre de ShəkhanYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · אָרַח
 
 Varias personas llevan este nombre; el número 733 es el de todas ellas.
+
+Nature : personne

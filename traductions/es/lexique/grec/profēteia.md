@@ -22,7 +22,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, apenas ayuda aquí: t
 
 ### En un libro
 
-La palabra puede estar escrita. En *Mateo*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita la *profēteia* de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Mateo* 13:14). El *Apocalipsis*, donde la palabra vuelve siete veces, se presenta así a sí mismo: «*Feliz el que lee, y los que escuchan las palabras de la* profēteia» (*Apocalipsis* 1:3).
+La palabra puede estar escrita. En *Mateo*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita la *profēteia* de [[Yeshaʿyahu|YəshaʿYāhū]] (*Mateo* 13:14). El *Apocalipsis*, donde la palabra vuelve siete veces, se presenta así a sí mismo: «*Feliz el que lee, y los que escuchan las palabras de la* profēteia» (*Apocalipsis* 1:3).
 
 Una frase queda abierta: ninguna *profēteia* de la Escritura «*es asunto de explicación privada*» (*2 Pedro* 1:20). Puede tratarse del que la lee, o del que la dijo.
 

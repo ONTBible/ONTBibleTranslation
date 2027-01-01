@@ -35,7 +35,7 @@ The lists of generations in *Genesis* keep coming back to one sentence: “*and 
 
 Now and then a name gets through. The last one in [[Lamekh-fils-de-Metoushael|Lèmèkh]]'s house is called [[Naʿămāh]], “*the sister of* [[Tuval-Qayin|Tūval-Qayin]]” (4:22). The text says nothing else about her.
 
-Another daughter has no name, and yet what happens to her is not forgotten. [[Yiftaḥ|Yiftāḥ]] made a vow too quickly. She comes out of the house to meet him, with tambourines. “*He had only her, neither son nor* bath” (*Judges* 11:34). Every year, the daughters of [[Yisraʾel|Yisřāʾél]] will go and weep over her for four days (11:40).
+Another daughter has no name, and yet what happens to her is not forgotten. [[Yiftaḥ|Yiftāḥ]] made a vow too quickly. She comes out of the house to meet him, with tambourines. “*He had only her, neither son nor* bath” (*Judges* 11:34). Every year, the daughters of [[Yisraʾel|YisřāʾÉl]] will go and weep over her for four days (11:40).
 
 ## Five sisters
 
@@ -72,7 +72,7 @@ Hebrew has another *bath*, a measure for liquids, oil or wine (*Isaiah* 5:10). S
 
 ## Formes
 
-bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+bat · bat-tishʿim shanah
 
 ## Source
 

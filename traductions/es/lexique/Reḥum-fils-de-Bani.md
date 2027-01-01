@@ -16,7 +16,7 @@
 
 ## Un hombre de Léwī en la muralla
 
-Řəḥūm es de la tribu de [[Lewi|Léwī]]. Sus hermanos y él sirven de ordinario en el Templo. Aquí reparan un trozo de la muralla, después de la parte que bordea las tumbas de [[Dawid|Dāwid]] (*Nehemías* 3:17). Su vecino es [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], un jefe venido de [[Qeʿilah|Qəʿīlāh]]. Un [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] firma más tarde el compromiso de seguir la Tōřāh, pero entre los jefes del pueblo, y no entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:26 (10:25)). Probablemente es, pues, otro.
+Řəḥūm es de la tribu de [[Lewi|Léwī]]. Sus hermanos y él sirven de ordinario en el Templo. Aquí reparan un trozo de la muralla, después de la parte que bordea las tumbas de [[Dawid|Dāwid]] (*Nehemías* 3:17). Su vecino es [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]], un jefe venido de [[Qeʿilah|Qəʿīlāh]]. Un [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] firma más tarde el compromiso de seguir la Tōřāh, pero entre los jefes del pueblo, y no entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:26 (10:25)). Probablemente es, pues, otro.
 
 ## Ver también
 
@@ -26,7 +26,7 @@ Su casa: [[Bani-pere-de-Reḥum|Bānī]], su padre.
 
 Otras tres personas lo llevan.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, jefe del pueblo bajo NəḥèmYāh]]
 - [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm, que escribe contra Yəřūshālayim]]
 - [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm, que volvió con Zəřubbāvèl]]
 
@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · רְחוּם
 
 Varias personas llevan este nombre; el número 7348 es el de todas ellas.
+
+Nature : personne

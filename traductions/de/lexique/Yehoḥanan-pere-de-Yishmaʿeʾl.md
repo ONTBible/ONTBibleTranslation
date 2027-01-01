@@ -1,4 +1,4 @@
-# Yəhōḥānān, Vater von Yishmāʿéʾl
+# Yəhōḥānān, Vater von YishmāʿÉʾl
 
 ## Aussprache
 
@@ -15,26 +15,26 @@
 
 ## Ein Name in der Liste der Offiziere
 
-Yəhōḥānān ist der Vater von [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], einem der fünf Anführer von hundert Mann, die dem **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] helfen, dem jungen [[Yoʾash|Yōʾāsh]] das Königreich zurückzugeben (*2. Chronik* 23:1).
+Yəhōḥānān ist der Vater von [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]], einem der fünf Anführer von hundert Mann, die dem **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] helfen, dem jungen [[Yoʾash|Yōʾāsh]] das Königreich zurückzugeben (*2. Chronik* 23:1).
 
 Ein [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] befehligte schon unter dem **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] eine große Truppe, ungefähr eine Generation früher (*2. Chronik* 17:15). Der Sohn eines Offiziers, der selbst Offizier wird, das wäre möglich. Der Text sagt nicht, ob es derselbe Mann ist.
 
 ## Siehe auch
 
-Der Sohn: [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]].
+Der Sohn: [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]].
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān aus der Familie von ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān aus der Familie von Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, Heerführer von Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, Sohn von ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, Sohn von Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, Sohn von MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, Sohn von TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, dabei beim Fest der Mauer]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, Vater von ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Acht weitere Personen tragen ihn.
 — · יְהוֹחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3076 gehört ihnen allen.
+
+Nature : personne

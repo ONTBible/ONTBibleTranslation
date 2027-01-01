@@ -37,3 +37,5 @@ The one who draws water: [[La-Samaritaine|the woman at the well]]. The large cit
 G4965 · Συχάρ
 
 This name comes to us only from the Greek.
+
+Nature : lieu

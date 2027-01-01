@@ -15,7 +15,7 @@
 
 ## The heap of stones
 
-[[Yeriḥo|Yəřīḥō]] has fallen. Nothing was to be taken from it. One man, [[ʿAkhan|ʿĀkhān]], has hidden a cloak, some silver and some gold under his tent. Because of him, [[Yisraʾel|Yisřāʾél]] loses the next battle, at [[ʿAi|ʿAy]].
+[[Yeriḥo|Yəřīḥō]] has fallen. Nothing was to be taken from it. One man, [[ʿAkhan|ʿĀkhān]], has hidden a cloak, some silver and some gold under his tent. Because of him, [[Yisraʾel|YisřāʾÉl]] loses the next battle, at [[ʿAi|ʿAy]].
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has him brought up into this valley, with his family and everything he owns. He says to him: “*Why have you troubled us? **YHWH** will trouble you on this day*” (*Joshua* 7:25). He is stoned. The text adds that they burn “*them*” and stone “*them*”: his family too, it seems. A great heap of stones is raised over him. ==The verb becomes the name of the place.==
 
@@ -40,3 +40,5 @@ The one who dies there: [[ʿAkhan|ʿĀkhān]]. The neighboring city: [[Yeriḥo|
 ## Source
 
 5911 · עָכוֹר
+
+Nature : lieu

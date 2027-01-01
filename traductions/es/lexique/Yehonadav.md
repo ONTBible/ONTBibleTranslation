@@ -24,7 +24,7 @@ Entran juntos en la casa del [[Baʿal]], llena de gente. [[Yehuʾ|Yéhūʾ]] hac
 
 Mucho más tarde se sabe lo que él había pedido a sus hijos. No beber vino. No construir casa, no sembrar, no plantar viña. Vivir siempre en tiendas (*Jeremías* 35:6-7).
 
-En tiempos de [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yirmeyahu|Yiřməyāhū]] invita a toda la familia y pone delante de ella copas de vino. ==Ella se niega, porque Yōnādāv lo prohibió.== **YHWH** la pone como ejemplo a [[Yehudah|Yəhūdāh]], que no escucha. Promete que siempre habrá un descendiente de Yōnādāv para estar de pie ante él (*Jeremías* 35:19).
+En tiempos de [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yirmeyahu|YiřməYāhū]] invita a toda la familia y pone delante de ella copas de vino. ==Ella se niega, porque Yōnādāv lo prohibió.== **YHWH** la pone como ejemplo a [[Yehudah|Yəhūdāh]], que no escucha. Promete que siempre habrá un descendiente de Yōnādāv para estar de pie ante él (*Jeremías* 35:19).
 
 ## Ver también
 
@@ -38,3 +38,5 @@ Su casa: [[Rekhav-pere-de-Yehonadav|Řékhāv]], su padre.
 ## Source
 
 3082 · יְהוֹנָדָב
+
+Nature : personne

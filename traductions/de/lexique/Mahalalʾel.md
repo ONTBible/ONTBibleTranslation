@@ -1,4 +1,4 @@
-# Mahălalʾél, Sohn von Qénān
+# MahălalʾÉl, Sohn von Qénān
 
 ## Aussprache
 
@@ -9,29 +9,29 @@
 
 ## Der **Shém**
 
-*Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) verbindet zwei Wörter: *mahălāl*, das Lob, und **ʾÉl**. ==„Das Lob von **ʾÉl**“==. Man kann auch wie die Septuaginta verstehen: „der, der **ʾÉl** lobt“.
+*MahălalʾÉl* (*MahălalʾÉl* / מַהֲלַלְאֵל) verbindet zwei Wörter: *mahălāl*, das Lob, und **ʾÉl**. ==„Das Lob von **ʾÉl**“==. Man kann auch wie die Septuaginta verstehen: „der, der **ʾÉl** lobt“.
 
 Die Wurzel kennst du schon, *hālal*. Es ist die von *haləlū-Yāh*, „lobt *Yāh*“, dem Ruf, mit dem mehrere Psalmen beginnen (*Psalmen* 113:1). Das Wort *mahălāl* selbst ist selten: Man liest es nur einmal, in einem Sprichwort, in dem der Mensch geprüft wird „*durch das Lob, das er empfängt*“ (*Sprichwörter* 27:21).
 
 ## Zwei Generationen nach dem Anrufen
 
-Zur Zeit von [[ʾĔnōsh]] „*begann man, den **Shém** von* **YHWH** anzurufen“ (*Genesis* 4:26). [[ʾĔnōsh]] zeugt [[Qénān]], und [[Qénān]] zeugt Mahălalʾél. ==Zwei Generationen nach dem Anrufen wird ein Mann geboren, dessen Name ein Lob ist.==
+Zur Zeit von [[ʾĔnōsh]] „*begann man, den **Shém** von* **YHWH** anzurufen“ (*Genesis* 4:26). [[ʾĔnōsh]] zeugt [[Qénān]], und [[Qénān]] zeugt MahălalʾÉl. ==Zwei Generationen nach dem Anrufen wird ein Mann geboren, dessen Name ein Lob ist.==
 
 Der Text verbindet die beiden Dinge nicht. Die ONT stellt sie nebeneinander, weil dieselbe Linie sie trägt.
 
-Auch die andere Linie kennt Namen mit **ʾÉl**: [[Meḥouyaʾel|Məḥūyāʾél]] und [[Metoushaʾel|Məthūshāʾél]]. Ein Name genügt also nicht, um zu sagen, auf welcher Seite man steht.
+Auch die andere Linie kennt Namen mit **ʾÉl**: [[Meḥouyaʾel|MəḥūyāʾÉl]] und [[Metoushaʾel|MəthūshāʾÉl]]. Ein Name genügt also nicht, um zu sagen, auf welcher Seite man steht.
 
 ## Was man über ihn weiß
 
 Er zeugt [[Yèřèd]] mit fünfundsechzig Jahren und stirbt mit achthundertfünfundneunzig Jahren (*Genesis* 5:15-17). Der Text fügt nichts hinzu.
 
-Sein Name hat weitergelebt. Viel später, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], hat ein Mann aus [[Yehudah|Yəhūdāh]] einen Vorfahren, der ebenfalls [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] heißt (*Nehemia* 11:4).
+Sein Name hat weitergelebt. Viel später, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], hat ein Mann aus [[Yehudah|Yəhūdāh]] einen Vorfahren, der ebenfalls [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl]] heißt (*Nehemia* 11:4).
 
 ## Auf Griechisch
 
 *ma-lé-lé-ÄL* — betont wird *ÄL*.
 
-*Lukas* 3:37 nennt ihn (*Maleleēl* / Μαλελεήλ). Das Griechische schreibt mitten im Wort kein *h*: Das von (*Mahălalʾél* / מַהֲלַלְאֵל) ist weggefallen. Auch das *ʾ* ist weg, und an seiner Stelle folgen zwei Vokale aufeinander. Die drei *l* sind geblieben. Aber weder das Lob noch **ʾÉl** hört man noch heraus.
+*Lukas* 3:37 nennt ihn (*Maleleēl* / Μαλελεήλ). Das Griechische schreibt mitten im Wort kein *h*: Das von (*MahălalʾÉl* / מַהֲלַלְאֵל) ist weggefallen. Auch das *ʾ* ist weg, und an seiner Stelle folgen zwei Vokale aufeinander. Die drei *l* sind geblieben. Aber weder das Lob noch **ʾÉl** hört man noch heraus.
 
 ## Siehe auch
 
@@ -43,7 +43,7 @@ Der, zu dessen Zeit man begann anzurufen: [[ʾĔnōsh]].
 
 Eine weitere Person trägt ihn.
 
-- [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél, Vater von Shəfatyāh]]
+- [[Mahalalʾel-pere-de-Shefatyah|MahălalʾÉl, Vater von ShəfatYāh]]
 
 ## Woher wir das wissen
 
@@ -58,3 +58,5 @@ Eine weitere Person trägt ihn.
 G3121 · Μαλελεήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4111 gehört ihnen allen.
+
+Nature : personne

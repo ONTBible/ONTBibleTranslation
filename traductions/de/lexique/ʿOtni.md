@@ -13,13 +13,13 @@
 
 ## Der Erste der Enkel
 
-[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] ist der Erstgeborene von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], einem Torhüter des Hauses von **YHWH**. Er hat selbst Söhne, und ʿOthnī wird an erster Stelle genannt (*1. Chronik* 26:7). Der Satz, der sie vorstellt, sagt zwei Dinge. Sie leiten das Haus ihres Vaters, und sie sind tüchtige **gibbōřīm**, starke Männer (*1. Chronik* 26:6). Ein Tor zu bewachen verlangt also ebenso viel Kraft wie Vertrauen. Den Namen von ʿOthnī liest man nirgendwo sonst.
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] ist der Erstgeborene von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], einem Torhüter des Hauses von **YHWH**. Er hat selbst Söhne, und ʿOthnī wird an erster Stelle genannt (*1. Chronik* 26:7). Der Satz, der sie vorstellt, sagt zwei Dinge. Sie leiten das Haus ihres Vaters, und sie sind tüchtige **gibbōřīm**, starke Männer (*1. Chronik* 26:6). Ein Tor zu bewachen verlangt also ebenso viel Kraft wie Vertrauen. Den Namen von ʿOthnī liest man nirgendwo sonst.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] und [[Semakhyahu|Səmakhyāhū]].
+Die Brüder: [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] und [[Semakhyahu|SəmakhYāhū]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Brüder: [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], 
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

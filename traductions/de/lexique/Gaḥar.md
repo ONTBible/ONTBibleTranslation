@@ -11,9 +11,9 @@
 
 (*Gaḥař* / גַּחַר): Man weiß nicht, was dieser Name bedeutet.
 
-## Zwischen Giddél und Řəʾāyāh
+## Zwischen Giddél und ŘəʾāYāh
 
-Gaḥař ist der Vorfahr einer Familie von Tempeldienern, die aus [[Bavel|Bāvèl]] zurückgekehrt ist. Sein Name kommt nach dem von [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] und vor dem von [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Esra* 2:47; *Nehemia* 7:49-50). Diese Familien werden später ihr Viertel in [[Yerushalayim|Yəřūshālayim]] haben, auf dem Hügel [[ʿOfel|ʿOfèl]], gegenüber dem Wassertor (*Nehemia* 3:26). Über Gaḥař hat niemand etwas anderes geschrieben.
+Gaḥař ist der Vorfahr einer Familie von Tempeldienern, die aus [[Bavel|Bāvèl]] zurückgekehrt ist. Sein Name kommt nach dem von [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] und vor dem von [[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh]] (*Esra* 2:47; *Nehemia* 7:49-50). Diese Familien werden später ihr Viertel in [[Yerushalayim|Yəřūshālayim]] haben, auf dem Hügel [[ʿOfel|ʿOfèl]], gegenüber dem Wassertor (*Nehemia* 3:26). Über Gaḥař hat niemand etwas anderes geschrieben.
 
 ## Woher wir das wissen
 
@@ -24,3 +24,5 @@ Gaḥař ist der Vorfahr einer Familie von Tempeldienern, die aus [[Bavel|Bāvè
 ## Source
 
 1515 · גַּחַר
+
+Nature : personne

@@ -30,7 +30,7 @@ La segunda vez, en el versículo 22, ʾAshshūř es ==un hijo de [[Shem-fils-de-
 
 ## Lo que llegará a ser
 
-El *Génesis* no dice más. El resto vendrá mucho después, y será duro. En *2 Reyes* 17:6, el **mèlèkh** de ʾAshshūř toma [[Shomron|Shoməřōn]] y ==se lleva a [[Yisraʾel|Yisřāʾél]] lejos de su país==.
+El *Génesis* no dice más. El resto vendrá mucho después, y será duro. En *2 Reyes* 17:6, el **mèlèkh** de ʾAshshūř toma [[Shomron|Shoməřōn]] y ==se lleva a [[Yisraʾel|YisřāʾÉl]] lejos de su país==.
 
 Sin embargo, *Isaías* 10:5 le da un nombre extraño: «*ʾAshshūř, vara de mi ira*» (*shévèt ʾappī* / שֵׁבֶט אַפִּי). El imperio cree marchar para sí mismo. En boca de **YHWH**, no es más que una vara en una mano.
 
@@ -54,3 +54,5 @@ Las ciudades: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[K
 ## Source
 
 804 · אַשּׁוּר
+
+Nature : personne · peuple · lieu

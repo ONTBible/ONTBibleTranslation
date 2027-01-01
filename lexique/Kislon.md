@@ -29,3 +29,5 @@ Son fils : [[ʾElidad|ʾĔlīdād]].
 ## Source
 
 3692 · כִּסְלוֹן
+
+Nature : personne

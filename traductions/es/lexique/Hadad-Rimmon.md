@@ -16,15 +16,15 @@
 
 ## Un duelo que quedó en la memoria
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] anuncia un día en que toda [[Yerushalayim|Yəřūshālayim]] llorará. Busca una comparación que todos conozcan: «*como el duelo de Hădad-Řimmōn, en la llanura de* [[Megiddo|Məgiddōn]]» (*Zacarías* 12:11). No la explica. Hoy, ==ya no sabemos de qué duelo hablaba==.
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] anuncia un día en que toda [[Yerushalayim|Yəřūshālayim]] llorará. Busca una comparación que todos conozcan: «*como el duelo de Hădad-Řimmōn, en la llanura de* [[Megiddo|Məgiddōn]]» (*Zacarías* 12:11). No la explica. Hoy, ==ya no sabemos de qué duelo hablaba==.
 
-- Quizá sea un lugar. Al **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lo mataron cerca de [[Megiddo|Məgiddō]], y lo lloraron durante mucho tiempo.
+- Quizá sea un lugar. Al **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] lo mataron cerca de [[Megiddo|Məgiddō]], y lo lloraron durante mucho tiempo.
 - Quizá sea un rito, un llanto por un dios.
-- Una vieja traducción al arameo ve ahí a un hombre, el que habría matado al **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]]. Cuenta entonces dos duelos: el de [[ʾAḥʾav|ʾAḥʾāv]], y el de [[Yoʾshiyyahu|Yoʾshiyyāhū]] en la llanura.
+- Una vieja traducción al arameo ve ahí a un hombre, el que habría matado al **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]]. Cuenta entonces dos duelos: el de [[ʾAḥʾav|ʾAḥʾāv]], y el de [[Yoʾshiyyahu|YoʾshiYYāhū]] en la llanura.
 
 ## Ver también
 
-La llanura: [[Megiddo|Məgiddō]]. Aquel a quien quizá se llora allí: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+La llanura: [[Megiddo|Məgiddō]]. Aquel a quien quizá se llora allí: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## Cómo lo sabemos
 

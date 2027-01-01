@@ -13,13 +13,13 @@
 
 ## The first of eleven brothers
 
-Yishpān is named at the head of the sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). The text does not say that he is the eldest, but in these lists the first one named often is. After him come ten brothers, down to [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. The whole family is of the tribe of [[Binyamin|Binyāmin]]. It is counted among those that settled at [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
+Yishpān is named at the head of the sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). The text does not say that he is the eldest, but in these lists the first one named often is. After him come ten brothers, down to [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]. The whole family is of the tribe of [[Binyamin|Binyāmin]]. It is counted among those that settled at [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
 ## See also
 
 House: [[Shashaq|Shāshāq]], the father.
 
-Brothers: [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Brothers: [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] and [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers: [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔ
 ## Source
 
 3473 · יִשְׁפָּן
+
+Nature : personne

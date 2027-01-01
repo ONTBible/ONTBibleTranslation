@@ -29,7 +29,7 @@ Der erste Vers spricht von einem Paar, der zweite von einem Volk und von **YHWH*
 
 Im Hebräischen klingt da nichts feierlich. ==Es ist das Wort für die trockene Zunge und den Lehm.==
 
-Das Bild vom Gürtel zeigt, was gemeint ist. **YHWH** sagt zu [[Yirmeyahu|Yiřməyāhū]]: „*Wie der Gürtel* **dāvaq** *an den Hüften eines Mannes, so hatte ich das ganze Haus von [[Yisraʾel|Yisřāʾél]] an mir* **dāvaq** *lassen*“ (Jeremia 13:11).
+Das Bild vom Gürtel zeigt, was gemeint ist. **YHWH** sagt zu [[Yirmeyahu|YiřməYāhū]]: „*Wie der Gürtel* **dāvaq** *an den Hüften eines Mannes, so hatte ich das ganze Haus von [[Yisraʾel|YisřāʾÉl]] an mir* **dāvaq** *lassen*“ (Jeremia 13:11).
 
 ## Lieben und nicht weggehen
 
@@ -40,7 +40,7 @@ Aber **dāvaq** fügt der Liebe etwas hinzu: Man bleibt. Als [[Naʿomi|Noʿŏmī
 Das Buch der Könige beurteilt zwei Könige mit fast demselben Satz.
 
 - [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] **dāvaq** an den Verfehlungen von [[Yarovʿam|Yāřovʿām]]: „*Er wich nicht davon ab*“ (*loʾ sāř mimmènnāh* / לֹא סָר מִמֶּנָּה), 2. Könige 3:3.
-- [[Ḥizqiyyahu|Ḥizqiyyāhū]] **dāvaq** an **YHWH**: „*Er wich nicht davon ab, hinter ihm zu gehen*“ (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2. Könige 18:6.
+- [[Ḥizqiyyahu|ḤizqiYYāhū]] **dāvaq** an **YHWH**: „*Er wich nicht davon ab, hinter ihm zu gehen*“ (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2. Könige 18:6.
 
 Man kann am Besten kleben und am Schlimmsten. ==Das Wort nennt den Halt, und der Rest des Satzes sagt, woran.==
 
@@ -48,7 +48,7 @@ Man kann am Besten kleben und am Schlimmsten. ==Das Wort nennt den Halt, und der
 
 [[Lot|Lōt]] muss in die Berge fliehen, und er hat Angst, es nicht zu schaffen: „*damit nicht das* **řaʿ** *an mir* **dāvaq** *und ich sterbe*“ (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Genesis 19:19. Das Unglück läuft ihm nach.
 
-[[Yirmeyahu|Yiřməyāhū]] nimmt dasselbe Bild für die, die nach [[Mitsrayim|Mitsřayim]] flüchten wollen: Der Hunger „**dāvaq** *hinter euch*“, bis dorthin (Jeremia 42:16).
+[[Yirmeyahu|YiřməYāhū]] nimmt dasselbe Bild für die, die nach [[Mitsrayim|Mitsřayim]] flüchten wollen: Der Hunger „**dāvaq** *hinter euch*“, bis dorthin (Jeremia 42:16).
 
 „Der klebt mir an den Hacken“, sagt man im Deutschen von einem Verfolger. Das Hebräische geht noch einen Schritt weiter: In einer Form, die „kleben lassen“ bedeutet, wird aus **dāvaq** ==einholen==. [[Lavan|Lāvān]] verfolgt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sieben Tage lang, und im Bergland von [[Gilʿad|Gilʿād]] holt er ihn ein (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Genesis 31:23.
 

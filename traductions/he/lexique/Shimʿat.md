@@ -32,3 +32,5 @@
 ## Source
 
 8100 · שִׁמְעָת
+
+Nature : personne

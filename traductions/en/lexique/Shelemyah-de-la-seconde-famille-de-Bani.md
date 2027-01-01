@@ -1,4 +1,4 @@
-# Shèlèmyāh of the second family of Bānī
+# ShèlèmYāh of the second family of Bānī
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) contains Yāh, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is not certain.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) contains Yāh, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is not certain.
 
 ## Two in the same family
 
-The family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] has two men of this name married to foreign women, two verses apart. This one is the sixteenth on the list (*Ezra* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|The other]] is the twenty-third, and his name is written in its long form, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]] (*Ezra* 10:41). It is the same name. This small difference helps us not to confuse them.
+The family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] has two men of this name married to foreign women, two verses apart. This one is the sixteenth on the list (*Ezra* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|The other]] is the twenty-third, and his name is written in its long form, [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū]] (*Ezra* 10:41). It is the same name. This small difference helps us not to confuse them.
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, son of Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, the kohén, keeper of the storerooms]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, father of Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, father of Ḥănanyāh]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, son of ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, the kohén, keeper of the storerooms]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, father of Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, father of ḤănanYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Four other people bear it.
 — · שֶׁלֶמְיָה
 
 Several people bear this name; the number 8018 belongs to all of them.
+
+Nature : personne

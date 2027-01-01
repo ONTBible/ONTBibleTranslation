@@ -27,3 +27,5 @@ Puřāh（プラー）は、[[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）に仕
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

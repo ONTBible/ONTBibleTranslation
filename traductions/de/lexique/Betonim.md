@@ -30,3 +30,5 @@ Der Stamm, der sie bekommt: [[Gad-fils-de-Yaʿaqov|Gād]]. Die Städte im selben
 ## Source
 
 993 · בְּטֹנִים
+
+Nature : lieu

@@ -13,7 +13,7 @@
 
 ## Der in Erinnerung ruft
 
-Yōʾāḥ trägt den Titel *mazkīř*, „der in Erinnerung ruft“: Er führt wohl das Archiv des Königs. Der **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] schickt ihn, zusammen mit [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] und [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], den Tempel ausbessern zu lassen (*2. Chronik* 34:8). Während dieser Arbeiten findet man das Buch der *tōřāh* wieder (*2. Chronik* 34:14). Rund neunzig Jahre früher, unter [[Ḥizqiyyahu|Ḥizqiyyāhū]], hatte ein anderer [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] schon genau diesen Titel (*2. Könige* 18:18).
+Yōʾāḥ trägt den Titel *mazkīř*, „der in Erinnerung ruft“: Er führt wohl das Archiv des Königs. Der **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] schickt ihn, zusammen mit [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] und [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū]], den Tempel ausbessern zu lassen (*2. Chronik* 34:8). Während dieser Arbeiten findet man das Buch der *tōřāh* wieder (*2. Chronik* 34:14). Rund neunzig Jahre früher, unter [[Ḥizqiyyahu|ḤizqiYYāhū]], hatte ein anderer [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] schon genau diesen Titel (*2. Könige* 18:18).
 
 ## Siehe auch
 
@@ -40,3 +40,5 @@ Fünf weitere Personen tragen ihn.
 — · יוֹאָח
 
 Mehrere Personen tragen diesen Namen; die Nummer 3098 gehört ihnen allen.
+
+Nature : personne

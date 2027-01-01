@@ -1,4 +1,4 @@
-# Shəvūʾél（シェ˘ヴゥーエーㇽ゚）、Hémān（ヘーマーン）の息子
+# ShəvūʾÉl（シェ˘ヴゥーエーㇽ゚）、Hémān（ヘーマーン）の息子
 
 ## 発音
 
@@ -12,23 +12,23 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəvūʾél* / שְׁבוּאֵל)（シェ˘ヴゥーエーㇽ゚）：この名の意味は分かっていません。分かるのは、**ʾÉl**（エーㇽ゚）、神、が入っていることだけです。
+(*ShəvūʾÉl* / שְׁבוּאֵל)（シェ˘ヴゥーエーㇽ゚）：この名の意味は分かっていません。分かるのは、**ʾÉl**（エーㇽ゚）、神、が入っていることだけです。
 
 ## 二人の男、二つの書き方
 
-[[Heman-le-chanteur|Hémān]]（ヘーマーン）の四番目の息子は、兄弟の一覧ではShəvūʾél（シェ˘ヴゥーエーㇽ゚）という名です（*歴代誌上* 25:4）。それが、歌い手の十三番目の組では[[Shevuʾel-fils-de-Gereshom|Shūvāʾél]]（シューヴァーエーㇽ゚）になります（*歴代誌上* 25:20）。同じことが、もう一人の[[Lewi|Léwī]]（レ゚ーウィー）の人にも起こります。[[Mosheh|Moshèh]]（モシェ）の子孫の[[Shevuʾel-fils-de-Gereshom|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）です。*歴代誌上* 23:16では一方の形で、24:20ではもう一方の形で書かれています。つまり、一つの名に二つの形があったのです。
+[[Heman-le-chanteur|Hémān]]（ヘーマーン）の四番目の息子は、兄弟の一覧ではShəvūʾél（シェ˘ヴゥーエーㇽ゚）という名です（*歴代誌上* 25:4）。それが、歌い手の十三番目の組では[[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]]（シューヴァーエーㇽ゚）になります（*歴代誌上* 25:20）。同じことが、もう一人の[[Lewi|Léwī]]（レ゚ーウィー）の人にも起こります。[[Mosheh|Moshèh]]（モシェ）の子孫の[[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]]（シェ˘ヴゥーエーㇽ゚）です。*歴代誌上* 23:16では一方の形で、24:20ではもう一方の形で書かれています。つまり、一つの名に二つの形があったのです。
 
 ## あわせて読む
 
 家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Buqqiyyahu|Buqqiyyāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
+兄弟：[[Buqqiyyahu|BuqqiYYāhū]]（ブッʿキッヤーフー）、[[Mattanyahu-fils-de-Heman|MattanYāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## 同じ名の人
 
 ほかに1人がこの名を持っています。
 
-- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél（シェ˘ヴゥーエーㇽ゚）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
+- [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl（シェ˘ヴゥーエーㇽ゚）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · שְׁבוּאֵל
 
 この名を持つ人は何人もいます。7619番は、その全員に共通の番号です。
+
+Nature : personne

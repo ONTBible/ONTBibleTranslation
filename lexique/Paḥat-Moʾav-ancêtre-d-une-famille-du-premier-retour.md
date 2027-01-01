@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de [[Moʾav|Mōʾāv]] ». [[Moʾav|Mōʾāv]] est un pays voisin de [[Yisraʾel|Yisřāʾél]], de l'autre côté de la mer Morte. Le texte n'explique pas ce nom étrange.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de [[Moʾav|Mōʾāv]] ». [[Moʾav|Mōʾāv]] est un pays voisin de [[Yisraʾel|YisřāʾÉl]], de l'autre côté de la mer Morte. Le texte n'explique pas ce nom étrange.
 
 ## Une des plus grandes familles
 
-La liste du retour de [[Bavel|Bāvèl]] compte 2 812 hommes chez les fils de Paḥath Mōʾāv (*Esdras* 2:6). *Néhémie* en compte six de plus, 2 818 (*Néhémie* 7:11). La famille a deux branches, celle de [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] et celle de [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Plus tard, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] en ramène encore deux cents hommes, avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
+La liste du retour de [[Bavel|Bāvèl]] compte 2 812 hommes chez les fils de Paḥath Mōʾāv (*Esdras* 2:6). *Néhémie* en compte six de plus, 2 818 (*Néhémie* 7:11). La famille a deux branches, celle de [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] et celle de [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Plus tard, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] en ramène encore deux cents hommes, avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
 
 ## Huit mariages
 
@@ -29,7 +29,7 @@ Ses enfants : [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] et [[Yoʾa
 
 Deux autres personnes le portent.
 
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, chef du peuple sous Nəḥèmyāh]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, chef du peuple sous NəḥèmYāh]]
 - [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv, père de Ḥashshūv]]
 
 ## D'où nous le savons
@@ -44,3 +44,5 @@ Deux autres personnes le portent.
 — · פַּחַת מוֹאָב
 
 Plusieurs personnes portent ce nom ; le numéro 6355 est le leur à toutes.
+
+Nature : personne · peuple

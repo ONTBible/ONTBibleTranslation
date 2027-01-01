@@ -22,7 +22,7 @@ El texto los sitúa en [[Shekhem|Shəkhèm]], en [[Givʿon|Givʿōn]], y más ar
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hace la paz con ellos y les da una **bəřīth** (*Josué* 9:15). Tres días más tarde se descubre que viven al lado.
 
-¿Y ahora? Mintieron. Pero se les juró por **YHWH**, y ==la palabra se mantiene==. Vivirán, como cortadores de leña y aguadores para el altar (9:27). *Josué* 11:19 lo recuerda: ninguna otra ciudad hizo la paz con [[Yisraʾel|Yisřāʾél]].
+¿Y ahora? Mintieron. Pero se les juró por **YHWH**, y ==la palabra se mantiene==. Vivirán, como cortadores de leña y aguadores para el altar (9:27). *Josué* 11:19 lo recuerda: ninguna otra ciudad hizo la paz con [[Yisraʾel|YisřāʾÉl]].
 
 ## La otra astucia
 
@@ -49,3 +49,5 @@ Una de sus ciudades: [[Shekhem|Shəkhèm]].
 2340 · חִוִּי
 
 En el texto hebreo, este nombre lleva siempre el artículo, «el»: הַחִוִּי, en *Génesis* 10:17 por ejemplo. La forma sin artículo que se da aquí es la del diccionario. Ningún versículo la escribe tal cual.
+
+Nature : peuple

@@ -23,7 +23,7 @@ Nach jedem dieser Namen schreibt der Text „*sein Sohn*“. Man kann lesen, das
 
 Gleich danach spricht die Liste von „[[ʿEsheq|ʿÉshèq]]*, seinem Bruder*“, dem Bruder von [[ʾAtsel|ʾĀtsél]] (*1. Chronik* 8:39). Wenn ʾÈlʿāsāh wirklich der Vater von [[ʾAtsel|ʾĀtsél]] ist, ist auch [[ʿEsheq|ʿÉshèq]] sein Sohn. Dann wäre er der Großvater von [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], dessen Söhne als Bogenschützen bekannt sind.
 
-Denselben Namen trägt [[ʾElʿasah-fils-de-Shafan|ein Bote]]. Er brachte den Brief nach [[Bavel|Bāvèl]], den [[Yirmeyahu|Yiřməyāhū]] an die Verschleppten schrieb (*Jeremia* 29:3).
+Denselben Namen trägt [[ʾElʿasah-fils-de-Shafan|ein Bote]]. Er brachte den Brief nach [[Bavel|Bāvèl]], den [[Yirmeyahu|YiřməYāhū]] an die Verschleppten schrieb (*Jeremia* 29:3).
 
 ## Siehe auch
 
@@ -52,3 +52,5 @@ Drei weitere Personen tragen ihn.
 — · אֶלְעָשָׂה
 
 Mehrere Personen tragen diesen Namen; die Nummer 501 gehört ihnen allen.
+
+Nature : personne

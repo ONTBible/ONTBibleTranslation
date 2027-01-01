@@ -11,7 +11,7 @@
 
 This is a fermented drink that makes people drunk, named next to wine and distinct from it. (*Sikera* / σίκερα) is not a Greek word by origin: it is the Hebrew *shékhāř* (שֵׁכָר), which probably came through Aramaic. The Septuagint, the Greek translation of the Hebrew Bible, had already kept it this way.
 
-A **malʾākh** announces a son to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: “*he will drink neither wine nor* sikera” (*Luke* 1:15). Wine and *shékhāř* go together in the rule of the *nāzīř*, the one who sets himself apart for **YHWH** (*Numbers* 6:3).
+A **malʾākh** announces a son to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: “*he will drink neither wine nor* sikera” (*Luke* 1:15). Wine and *shékhāř* go together in the rule of the *nāzīř*, the one who sets himself apart for **YHWH** (*Numbers* 6:3).
 
 ## How we know this
 

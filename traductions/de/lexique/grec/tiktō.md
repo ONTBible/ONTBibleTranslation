@@ -16,7 +16,7 @@ Ein Vers stellt zwei Verben nebeneinander: „*Wenn die Frau* tiktē, *hat sie S
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *tiktō* (*yālad* / יָלַד | *tiktō* / τίκτω) wieder, an 127 von 129 Stellen. Das Hebräische hat nur dieses eine Verb für die Mutter, die gebiert, und für den Vater, der zeugt.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Freu dich, Unfruchtbare, du, die nicht* tiktousa“ (*Galater* 4:27). Im Hebräischen steht tatsächlich *yālad* (*Jesaja* 54:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Freu dich, Unfruchtbare, du, die nicht* tiktousa“ (*Galater* 4:27). Im Hebräischen steht tatsächlich *yālad* (*Jesaja* 54:1).
 
 ### Die ʾèřèts und das Verlangen
 

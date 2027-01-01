@@ -24,3 +24,5 @@
 ## Source
 
 3279 · יַעְלָה
+
+Nature : personne

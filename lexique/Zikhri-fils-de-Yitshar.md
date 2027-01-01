@@ -27,7 +27,7 @@ Ses frères : [[Qoraḥ|Qořaḥ]], [[Nefeg-fils-de-Yitshar|Nèfèg]] et [[Shelo
 
 Onze autres personnes le portent.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la famille d'ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, fils d'ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, fils de Shimʿī]]
@@ -36,8 +36,8 @@ Onze autres personnes le portent.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, fils de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř d'ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, père d'ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, père de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, père de ʿĂmasYāh]]
 
 ## D'où nous le savons
 
@@ -51,3 +51,5 @@ Onze autres personnes le portent.
 — · זִכְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2147 est le leur à toutes.
+
+Nature : personne

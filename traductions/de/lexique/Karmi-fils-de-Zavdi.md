@@ -18,7 +18,7 @@ Man sucht den Schuldigen durch das Los: den Stamm, dann die Sippe, dann das Haus
 
 ## Ein Name, um einen Buchstaben geändert
 
-*1. Chronik* 2:7 nennt den Sohn [[ʿAkhan|ʿĀkhāř]], „*der [[Yisraʾel|Yisřāʾél]] ins Unglück stürzte*“: Der Name ähnelt dem Verb *ʿākhař*, ins Unglück stürzen. Der Vers nennt Kařmī, ohne zu sagen, wessen Sohn er ist.
+*1. Chronik* 2:7 nennt den Sohn [[ʿAkhan|ʿĀkhāř]], „*der [[Yisraʾel|YisřāʾÉl]] ins Unglück stürzte*“: Der Name ähnelt dem Verb *ʿākhař*, ins Unglück stürzen. Der Vers nennt Kařmī, ohne zu sagen, wessen Sohn er ist.
 
 ## Siehe auch
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · כַּרְמִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 3756 gehört ihnen allen.
+
+Nature : personne

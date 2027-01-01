@@ -13,7 +13,7 @@
 
 ## Two brothers in the troop
 
-Shāmāʿ and [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]] are “*the sons of [[Ḥotam-de-ʿAroʿer|Ḥōthām]], the man from [[ʿAroʿer|ʿĂřoʿéř]]*” (*1 Chronicles* 11:44). The name of their town was known to [[Dawid|Dāwid]]. After a victory, he sent a share of the plunder to the people of a town called [[ʿAroʿer|ʿĂřoʿéř]], among those who had helped him (*1 Samuel* 30:26-28). We do not know whether it is the same town: several bore this name.
+Shāmāʿ and [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]] are “*the sons of [[Ḥotam-de-ʿAroʿer|Ḥōthām]], the man from [[ʿAroʿer|ʿĂřoʿéř]]*” (*1 Chronicles* 11:44). The name of their town was known to [[Dawid|Dāwid]]. After a victory, he sent a share of the plunder to the people of a town called [[ʿAroʿer|ʿĂřoʿéř]], among those who had helped him (*1 Samuel* 30:26-28). We do not know whether it is the same town: several bore this name.
 
 One of the two brothers has a name that speaks of listening. The other has a name that is no longer understood.
 
@@ -21,7 +21,7 @@ One of the two brothers has a name that speaks of listening. The other has a nam
 
 House: [[Ḥotam-de-ʿAroʿer|Ḥōthām]], the father.
 
-Brother: [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]].
+Brother: [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brother: [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]].
 ## Source
 
 8091 · שָׁמָע
+
+Nature : personne

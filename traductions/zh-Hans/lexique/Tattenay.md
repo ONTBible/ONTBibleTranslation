@@ -34,3 +34,5 @@ Tattənay（塔特忒纳伊）替 [[Paras|Pāřas]]（帕¯喇斯）王治理大
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

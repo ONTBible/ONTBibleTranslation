@@ -32,3 +32,5 @@ One other person bears it.
 — · יָקִים
 
 Several people bear this name; the number 3356 belongs to all of them.
+
+Nature : personne

@@ -13,9 +13,9 @@
 
 ## 十二个里最小的
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）儿子们的名单，以 Qédmāh（楷德玛¯°）收尾（*创世记* 25:15）。在他之后，文本算了总数：“*十二个首领，按着他们的民族*”（*创世记* 25:16）。对 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的许诺兑现了（*创世记* 17:20）。
+[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）儿子们的名单，以 Qédmāh（楷德玛¯°）收尾（*创世记* 25:15）。在他之后，文本算了总数：“*十二个首领，按着他们的民族*”（*创世记* 25:16）。对 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的许诺兑现了（*创世记* 17:20）。
 
-*历代志上* 1:31 也把他放在最后，然后总结说：“*这些就是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的儿子*”。
+*历代志上* 1:31 也把他放在最后，然后总结说：“*这些就是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的儿子*”。
 
 ## 不在那场战争里
 
@@ -25,9 +25,9 @@
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
+家人：父亲 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

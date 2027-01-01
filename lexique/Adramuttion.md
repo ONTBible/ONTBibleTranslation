@@ -35,3 +35,5 @@ Sa région : [[Musia]]. Sa province : [[Asia]]. Le port où l'on quitte le batea
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

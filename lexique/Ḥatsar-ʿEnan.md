@@ -18,7 +18,7 @@
 
 **YHWH** décrit à [[Mosheh|Moshèh]] les bords du pays de [[Kenaʿan|Kənaʿan]]. La ligne du septentrion part de la grande mer et finit à Ḥătsař ʿÉnān. Là, elle tourne. La ligne de l'orient part du même point et descend vers [[Shefam|Shəfām]] (*Nombres* 34:9-10). ==Ce lieu est l'angle du pays.==
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]], en exil, revoit ce tracé dans une vision. Il place le lieu à la limite de [[Dammeseq|Dammèsèq]], du côté de [[Ḥamat|Ḥămāth]] (*Ézéchiel* 48:1). Une fois, il écrit le nom un peu autrement, Ḥătsař ʿÉnōn (47:17).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]], en exil, revoit ce tracé dans une vision. Il place le lieu à la limite de [[Dammeseq|Dammèsèq]], du côté de [[Ḥamat|Ḥămāth]] (*Ézéchiel* 48:1). Une fois, il écrit le nom un peu autrement, Ḥătsař ʿÉnōn (47:17).
 
 On ne sait pas où il se trouvait.
 
@@ -30,3 +30,5 @@ On ne sait pas où il se trouvait.
 ## Source
 
 2704 · חֲצַר עֵינָן
+
+Nature : lieu

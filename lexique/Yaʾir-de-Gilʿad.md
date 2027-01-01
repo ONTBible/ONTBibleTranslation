@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Yāʾīř* / יָאִיר) — de *ʾōř* (*ʾōř* / אוֹר), ==la lumière==. La forme est celle d'un verbe : ==il fait luire==, ou ==il éclairera==. Le **shém** est ancien en [[Yisřāʾél]], et il appartient surtout à ==l'orient du [[Yařdén]]==. Le texte nomme celui-ci par son pays : *Yāʾīř ha-[[Gilʿad|Gilʿādī]]*, Yāʾīř le [[Gilʿad|Gilʿādī]] (*Juges* 10:3) — comme les Hébreux distinguaient un homme d'un autre du même nom.
+(*Yāʾīř* / יָאִיר) — de *ʾōř* (*ʾōř* / אוֹר), ==la lumière==. La forme est celle d'un verbe : ==il fait luire==, ou ==il éclairera==. Le **shém** est ancien en [[YisřāʾÉl]], et il appartient surtout à ==l'orient du [[Yařdén]]==. Le texte nomme celui-ci par son pays : *Yāʾīř ha-[[Gilʿad|Gilʿādī]]*, Yāʾīř le [[Gilʿad|Gilʿādī]] (*Juges* 10:3) — comme les Hébreux distinguaient un homme d'un autre du même nom.
 
 ==C'est le même **shém**== que celui du chef de synagogue des *Bəsōřōth*, [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Le français a écrit « Jaïr » pour l'un et « Jaïrus » pour l'autre ; c'est un seul nom.
 
 ## Vingt-deux ans
 
-Après [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], ==se leva Yāʾīř le [[Gilʿad|Gilʿādī]]==, et il exerça la fonction de **shofét** en [[Yisraʾel|Yisřāʾél]] vingt-deux ans (*Juges* 10:3). Le texte ne lui prête ni guerre, ni délivrance, ni parole. Il dit ce qu'il avait :
+Après [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], ==se leva Yāʾīř le [[Gilʿad|Gilʿādī]]==, et il exerça la fonction de **shofét** en [[Yisraʾel|YisřāʾÉl]] vingt-deux ans (*Juges* 10:3). Le texte ne lui prête ni guerre, ni délivrance, ni parole. Il dit ce qu'il avait :
 
 « *Il eut trente fils, montés sur trente ânons, et ils avaient trente villes* » (*Juges* 10:4).
 
@@ -27,7 +27,7 @@ Les villes ==portent son nom jusqu'à ce jour== : (*Ḥawwoth Yāʾīř* / חַ�
 
 ## Le même nom de villages, deux fois
 
-Les *Ḥawwoth Yāʾīř* ont été nommées bien avant lui. *Nombres* 32:41 et *Deutéronome* 3:14 les donnent à un Yāʾīř ==fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]==. Il prend les campements quand Yisřāʾél s'installe à l'orient du Yařdén, et leur donne son nom. *1 Chroniques* 2:22 parle d'un Yāʾīř fils de Səgūv, qui avait vingt-trois villes au pays de Gilʿād. Et *Juges* 10:4 donne le même nom aux villes du **shofét**.
+Les *Ḥawwoth Yāʾīř* ont été nommées bien avant lui. *Nombres* 32:41 et *Deutéronome* 3:14 les donnent à un Yāʾīř ==fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]==. Il prend les campements quand YisřāʾÉl s'installe à l'orient du Yařdén, et leur donne son nom. *1 Chroniques* 2:22 parle d'un Yāʾīř fils de Səgūv, qui avait vingt-trois villes au pays de Gilʿād. Et *Juges* 10:4 donne le même nom aux villes du **shofét**.
 
 Le texte ne dit pas comment les deux se tiennent : deux hommes du même **shém** sur la même terre, le second reprenant le nom du premier ; ou deux récits d'un même nom de lieu. ==L'ONT ne tranche pas.==
 
@@ -49,3 +49,5 @@ Son pays : [[Gilʿād]], et [[Bāshān]] au septentrion. **shofét**, pour la fo
 — · יָאִיר
 
 Ce nom a le numéro 2971. Sur ses neuf emplois, six vont à Yāʾīř fils de Mənashshèh ou fils de Səgūv, un au père de Mořdŏkhay, et deux seulement au **shofét** (*Juges* 10:3, 5).
+
+Nature : personne

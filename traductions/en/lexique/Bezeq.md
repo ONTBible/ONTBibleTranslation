@@ -42,3 +42,5 @@ The defeated man: [[ʾAdoni-Vezeq|ʾĂdonī-Vèzèq]]. The one who counts his me
 ## Source
 
 966 · בֶּזֶק
+
+Nature : lieu

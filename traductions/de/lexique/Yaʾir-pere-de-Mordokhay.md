@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · יָאִיר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2971 gehört ihnen allen.
+
+Nature : personne

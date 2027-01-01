@@ -20,7 +20,7 @@ So verwendet es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Jeder, der eine Frau ans
 
 ### Der Stein und das Holz
 
-Das Hebräische sagt dasselbe auch von einem Volk. Bei [[Yirmeyahu|Yiřməyāhū]] ist [[Yehudah|Yəhūdāh]] eine untreue Frau: Sie hat *nāʾaf* begangen „*mit dem Stein und mit dem Holz*“ (*Jeremia* 3:9). Gemeint sind die Götter, die man daraus schnitzt und haut. Auch das griechische Verb hat dann diese Verwendung bekommen.
+Das Hebräische sagt dasselbe auch von einem Volk. Bei [[Yirmeyahu|YiřməYāhū]] ist [[Yehudah|Yəhūdāh]] eine untreue Frau: Sie hat *nāʾaf* begangen „*mit dem Stein und mit dem Holz*“ (*Jeremia* 3:9). Gemeint sind die Götter, die man daraus schnitzt und haut. Auch das griechische Verb hat dann diese Verwendung bekommen.
 
 ## Woher wir das wissen
 

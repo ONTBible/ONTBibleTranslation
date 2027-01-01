@@ -1,4 +1,4 @@
-# Yōʾél, hijo de Yizřaḥyāh
+# YōʾÉl, hijo de YizřaḥYāh
 
 ## Pronunciación
 
@@ -8,37 +8,37 @@
 
 ## El **Shém**
 
-(*Yōʾél* / יוֹאֵל). Este nombre se suele entender así: «**YHWH** es Dios».
+(*YōʾÉl* / יוֹאֵל). Este nombre se suele entender así: «**YHWH** es Dios».
 
 ## Un jefe de guerra de Yissākhāř
 
-Yōʾél es el tercer hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. Su abuelo es [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], de la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Es jefe, como sus hermanos. Juntos tienen a sus órdenes «*tropas de ejército para la guerra*» (*1 Crónicas* 7:4).
+YōʾÉl es el tercer hijo de [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]. Su abuelo es [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], de la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Es jefe, como sus hermanos. Juntos tienen a sus órdenes «*tropas de ejército para la guerra*» (*1 Crónicas* 7:4).
 
 El nombre es uno de los más extendidos: catorce hombres de la Biblia lo llevan.
 
 ## Ver también
 
-Su casa: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], su padre.
+Su casa: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], su padre.
 
-Sus hermanos: [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]] y [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]].
+Sus hermanos: [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]] y [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]].
 
 ## El mismo nombre
 
 Otras trece personas lo llevan.
 
-- [[Yoʾel-de-la-famille-de-Nevo|Yōʾél de la familia de Nəvō]]
-- [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél, jefe en la tribu de Gād]]
-- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|Yōʾél, jefe en la tribu de Shimʿōn]]
-- [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél, jefe de los hijos de Géřəshōm]]
-- [[Yoʾel-fils-de-Pedayahu|Yōʾél, hijo de Pədāyāhū]]
-- [[Yoʾel|Yōʾél, hijo de Pəthūʾél]]
-- [[Yoʾel-fils-de-Shemuʾel|Yōʾél, hijo de Shəmūʾél]]
-- [[Yoʾel-fils-de-Zikhri|Yōʾél, hijo de Zikhřī]]
-- [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél, hijo de ʿĂzařyāhū]]
-- [[Yoʾel-frere-de-Natan|Yōʾél, hermano de Nāthān]]
-- [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél, guardián de los tesoros con Zéthām]]
-- [[Yoʾel-pere-de-Shemaʿ|Yōʾél, padre de Shèmaʿ]]
-- [[Yoʾel-pere-de-Shemaʿyah|Yōʾél, padre de Shəmaʿyāh]]
+- [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl de la familia de Nəvō]]
+- [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl, jefe en la tribu de Gād]]
+- [[Yoʾel-chef-dans-la-tribu-de-Shimʿon|YōʾÉl, jefe en la tribu de Shimʿōn]]
+- [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl, jefe de los hijos de Géřəshōm]]
+- [[Yoʾel-fils-de-Pedayahu|YōʾÉl, hijo de PədāYāhū]]
+- [[Yoʾel|YōʾÉl, hijo de PəthūʾÉl]]
+- [[Yoʾel-fils-de-Shemuʾel|YōʾÉl, hijo de ShəmūʾÉl]]
+- [[Yoʾel-fils-de-Zikhri|YōʾÉl, hijo de Zikhřī]]
+- [[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl, hijo de ʿĂzařYāhū]]
+- [[Yoʾel-frere-de-Natan|YōʾÉl, hermano de Nāthān]]
+- [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl, guardián de los tesoros con Zéthām]]
+- [[Yoʾel-pere-de-Shemaʿ|YōʾÉl, padre de Shèmaʿ]]
+- [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl, padre de ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras trece personas lo llevan.
 — · יוֹאֵל
 
 Varias personas llevan este nombre; el número 3100 es el de todas ellas.
+
+Nature : personne

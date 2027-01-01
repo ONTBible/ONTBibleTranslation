@@ -1,4 +1,4 @@
-# ʿĂzařyāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子
+# ʿĂzařYāh（ʿア˘ザㇽヤー）、最初に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子
 
 ## 発音
 
@@ -10,34 +10,34 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）は「**YHWH**は助けた」という意味です。
+(*ʿĂzařYāh* / עֲזַרְיָה)（ʿア˘ザㇽヤー）は「**YHWH**は助けた」という意味です。
 
 ## 贈り物と町々
 
-**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）には七人の息子がいます。長子[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）は王国を受け取ります。ほかの六人は、銀、金、貴重な品々と、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の城壁のある町々を受け取ります。ʿĂzařyāh（ʿア˘ザㇽヤー）は、六人の中で最初に名が挙がります（*歴代誌下* 21:2-3）。
+**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）には七人の息子がいます。長子[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）は王国を受け取ります。ほかの六人は、銀、金、貴重な品々と、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の城壁のある町々を受け取ります。ʿĂzařYāh（ʿア˘ザㇽヤー）は、六人の中で最初に名が挙がります（*歴代誌下* 21:2-3）。
 
-父が死にます。==[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）は、地位が固まるとすぐ、兄弟をみな剣で殺します==（*歴代誌下* 21:4）。なぜなのか、本文は語っていません。ʿĂzařyāh（ʿア˘ザㇽヤー）の死について、ほかには何も分かっていません。
+父が死にます。==[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）は、地位が固まるとすぐ、兄弟をみな剣で殺します==（*歴代誌下* 21:4）。なぜなのか、本文は語っていません。ʿĂzařYāh（ʿア˘ザㇽヤー）の死について、ほかには何も分かっていません。
 
 ## あわせて読む
 
 家：父[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）。
 
-兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）、[[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）、[[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]]（ʿア˘ザㇽヤー）、[[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]]（シェ˘ファㇳヤーフー）。
+兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）、[[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）、[[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]]（ʿア˘ザㇽヤー）、[[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]]（シェ˘ファㇳヤーフー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh（ʿア˘ザㇽヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh（ʿア˘ザㇽヤー）、Ḥilqiyyāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh（ʿア˘ザㇽヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾÉthān（エーサ゚ーン）の息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh（ʿア˘ザㇽヤー）、ʾĂḥīmaʿats（ア˘ʿヒーマʿアツ）の息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yéhūʾ（イェーフーʾ）の息子]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh（ʿア˘ザㇽヤー）、Yōḥānān（ヨーʿハーナーン）の息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh（ʿア˘ザㇽヤー）、四番目に挙げられる、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh（ʿア˘ザㇽヤー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh（ʿア˘ザㇽヤー）、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh（ʿア˘ザㇽヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh（ʿア˘ザㇽヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰る人]]
 
 ## どうして分かるのか
 
@@ -50,3 +50,5 @@
 — · עֲזַרְיָה
 
 この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。
+
+Nature : personne

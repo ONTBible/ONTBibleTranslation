@@ -28,9 +28,9 @@ La borne est immense. *Deutéronome* 11:24 et *Josué* 1:4 la répètent. Et il 
 
 ## Une pierre au milieu de l'eau
 
-Bien plus tard, [[Yirmeyahu|Yiřməyāhū]] écrit sur un rouleau tout le malheur qui viendra sur [[Bāvèl]]. Celui qui l'emporte doit le lire là-bas à voix haute. Puis il y attachera une pierre, et ==il le jettera au milieu de Pəřāth== (*Jérémie* 51:63). Ainsi coulera la ville.
+Bien plus tard, [[Yirmeyahu|YiřməYāhū]] écrit sur un rouleau tout le malheur qui viendra sur [[Bāvèl]]. Celui qui l'emporte doit le lire là-bas à voix haute. Puis il y attachera une pierre, et ==il le jettera au milieu de Pəřāth== (*Jérémie* 51:63). Ainsi coulera la ville.
 
-C'est le même nom, Pəřāth, qu'au jardin (*Genèse* 2:14). ==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== [[Yirmeyahu|Yiřməyāhū]] ne le souligne pas. Mais il connaît la première page : ailleurs, pour dire un pays ruiné, il en reprend les mots, *thohū wā-vohū* (*Jérémie* 4:23).
+C'est le même nom, Pəřāth, qu'au jardin (*Genèse* 2:14). ==Le fleuve du commencement est aussi celui où l'on noie une parole de fin.== [[Yirmeyahu|YiřməYāhū]] ne le souligne pas. Mais il connaît la première page : ailleurs, pour dire un pays ruiné, il en reprend les mots, *thohū wā-vohū* (*Jérémie* 4:23).
 
 ## En grec
 
@@ -60,3 +60,5 @@ Pəřāth
 
 6578 · פְּרָת
 G2166 · Εὐφράτης
+
+Nature : lieu

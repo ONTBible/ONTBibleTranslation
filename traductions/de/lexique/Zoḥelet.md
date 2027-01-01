@@ -13,7 +13,7 @@
 
 ## Ein Festmahl zu viel
 
-[[Dawid|Dāwid]] ist alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniyyāhū]] wartet nicht, er sagt schon: „*Ich werde herrschen*“ (*1. Könige* 1:5). Er sucht sich einen Stein aus, außerhalb der Stadt, neben der Quelle von [[ʿEn-Rogel|ʿÉn-Řogél]]. Dort schlachtet er Schafe, Rinder und Mastvieh. Er lädt seine Brüder ein und die Männer von [[Yehudah|Yəhūdāh]], die dem **mèlèkh** dienen (*1. Könige* 1:9).
+[[Dawid|Dāwid]] ist alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniYYāhū]] wartet nicht, er sagt schon: „*Ich werde herrschen*“ (*1. Könige* 1:5). Er sucht sich einen Stein aus, außerhalb der Stadt, neben der Quelle von [[ʿEn-Rogel|ʿÉn-Řogél]]. Dort schlachtet er Schafe, Rinder und Mastvieh. Er lädt seine Brüder ein und die Männer von [[Yehudah|Yəhūdāh]], die dem **mèlèkh** dienen (*1. Könige* 1:9).
 
 Einige „vergisst“ er mit Absicht einzuladen, darunter seinen Bruder [[Shelomoh|Shəlomoh]] (*1. Könige* 1:10). ==Als das Mahl zu Ende geht, ist schon [[Shelomoh|Shəlomoh]] König== (*1. Könige* 1:39-41).
 
@@ -23,7 +23,7 @@ Am Fuß von [[Yerushalayim|Yəřūshālayim]], nahe bei der Quelle. Den Stein ha
 
 ## Siehe auch
 
-Die Quelle ganz in der Nähe: [[ʿEn-Rogel|ʿÉn-Řogél]]. Der einlädt: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+Die Quelle ganz in der Nähe: [[ʿEn-Rogel|ʿÉn-Řogél]]. Der einlädt: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Quelle ganz in der Nähe: [[ʿEn-Rogel|ʿÉn-Řogél]]. Der einlädt: [[ʾAd
 ## Source
 
 2120 · זֹחֶלֶת
+
+Nature : lieu

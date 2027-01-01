@@ -16,9 +16,9 @@ Ese pueblo quizá lo nombró él mismo. Una piedra grabada, encontrada en los a�
 
 Entra en el texto por [[Shelomoh|Shəlomoh]]. El rey envejece, sus mujeres venidas de las naciones desvían su **lév**, y él va ==tras [[ʿAshtoret|ʿAshtořèth]], el **ʾĕlohīm** de los [[Tsidon|Tsīdonīm]], y tras Milkom, el horror de los [[ʿAmmon|ʿAmmōnīm]]== (*1 Reyes* 11:5).
 
-El narrador elige su palabra: *shiqquts* (שִׁקֻּץ), ==aquello de lo que uno se aparta con asco==. No refuta al dios; lo califica. Más adelante, en la palabra de **YHWH** que lleva [[ʾĂḥiyyāh]], al mismo dios se lo llama *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, el **ʾĕlohīm** de los hijos de [[ʿAmmōn]] (11:33) — el texto conoce las dos palabras, y emplea ambas.
+El narrador elige su palabra: *shiqquts* (שִׁקֻּץ), ==aquello de lo que uno se aparta con asco==. No refuta al dios; lo califica. Más adelante, en la palabra de **YHWH** que lleva [[ʾĂḥiYYāh]], al mismo dios se lo llama *ʾĕlohé vəné [[ʿAmmon|ʿAmmōn]]*, el **ʾĕlohīm** de los hijos de [[ʿAmmōn]] (11:33) — el texto conoce las dos palabras, y emplea ambas.
 
-El lugar alto que [[Shelomoh|Shəlomoh]] le edificó se mantiene unos tres siglos, frente a [[Yerushalayim|Yəřūshālayim]], a la derecha de una altura que el texto llama *hař ha-mashḥīth*, ==la montaña de la ruina==. Allí, la palabra cambia otra vez: Milkom es *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, la abominación de los hijos de [[ʿAmmōn]]. [[Yoʾshiyyāhū]] vuelve impuro el lugar (*2 Reyes* 23:13).
+El lugar alto que [[Shelomoh|Shəlomoh]] le edificó se mantiene unos tres siglos, frente a [[Yerushalayim|Yəřūshālayim]], a la derecha de una altura que el texto llama *hař ha-mashḥīth*, ==la montaña de la ruina==. Allí, la palabra cambia otra vez: Milkom es *tōʿăvath bəné [[ʿAmmon|ʿAmmōn]]*, la abominación de los hijos de [[ʿAmmōn]]. [[YoʾshiYYāhū]] vuelve impuro el lugar (*2 Reyes* 23:13).
 
 ## Una vocal entre el dios y el rey
 
@@ -48,3 +48,5 @@ Los otros dioses de [[Shelomoh|Shəlomoh]] en su vejez: [[ʿAshtoret|ʿAshtořè
 4445 b · מִלְכֹּם
 
 Los diccionarios separan un homógrafo, *4445 a*: *Malkām*, un hombre de [[Binyāmin]] (*1 Crónicas* 8:9). Colocan *Sofonías* 1:5 bajo el dios; en otros lugares, *malkām* está bajo *mèlèkh* (4428).
+
+Nature : dieu

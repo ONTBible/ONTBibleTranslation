@@ -20,15 +20,15 @@
 
 ## Ein kohén mit demselben Namen
 
-Eine andere Liste gibt die Oberhäupter der **kohănīm** an, derer, die im Heiligtum dienen und ebenfalls mit [[Zerubbavel|Zəřubbāvèl]] heraufgezogen sind. Man findet dort einen Řəḥūm, zwischen Shəkhanyāh und Məřémōth (*Nehemia* 12:3). Ist es derselbe Mann? Das ist möglich. Der Text sagt es nicht.
+Eine andere Liste gibt die Oberhäupter der **kohănīm** an, derer, die im Heiligtum dienen und ebenfalls mit [[Zerubbavel|Zəřubbāvèl]] heraufgezogen sind. Man findet dort einen Řəḥūm, zwischen ShəkhanYāh und Məřémōth (*Nehemia* 12:3). Ist es derselbe Mann? Das ist möglich. Der Text sagt es nicht.
 
-Die nächste Generation wirft eine andere Frage auf. Als das Buch diese Familien eine nach der anderen wieder aufnimmt, erwartet man Řəḥūm. Man liest [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], mit [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] als Oberhaupt (*Nehemia* 12:15). Im Hebräischen haben die beiden Namen dieselben Buchstaben, רחם und חרם. ==Die ersten beiden haben den Platz getauscht.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] ist auch der Name, den man unter den **kohănīm** liest, die zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] eine Verpflichtung unterschreiben (*Nehemia* 10:6 (10:5)). Die Familie hieß also vielleicht [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], und Řəḥūm wäre ein Abschreibfehler.
+Die nächste Generation wirft eine andere Frage auf. Als das Buch diese Familien eine nach der anderen wieder aufnimmt, erwartet man Řəḥūm. Man liest [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], mit [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] als Oberhaupt (*Nehemia* 12:15). Im Hebräischen haben die beiden Namen dieselben Buchstaben, רחם und חרם. ==Die ersten beiden haben den Platz getauscht.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] ist auch der Name, den man unter den **kohănīm** liest, die zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] eine Verpflichtung unterschreiben (*Nehemia* 10:6 (10:5)). Die Familie hieß also vielleicht [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], und Řəḥūm wäre ein Abschreibfehler.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Reḥum-fils-de-Bani|Řəḥūm, Sohn von Bānī]]
 - [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm, der gegen Yəřūshālayim schreibt]]
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · רְחוּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7348 gehört ihnen allen.
+
+Nature : personne

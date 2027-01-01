@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, son of Yəhōḥānān
+# YishmāʿÉʾl, son of Yəhōḥānān
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is the name of God in the singular.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is the name of God in the singular.
 
 ## Commitment before action
 
-Son of [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], Yishmāʿéʾl is an officer: he has a hundred soldiers under his orders. He is the second of the five whom the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] brings “*with him into the **bəřīth***”, the commitment (*2 Chronicles* 23:1).
+Son of [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], YishmāʿÉʾl is an officer: he has a hundred soldiers under his orders. He is the second of the five whom the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] brings “*with him into the **bəřīth***”, the commitment (*2 Chronicles* 23:1).
 
-The affair is dangerous. [[ʿAtalyah|ʿĂthalyāhū]] is reigning, and they want to put in her place a hidden child, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] divides the guards into three groups: one at the gates of the Temple, one at the house of the **mèlèkh**, one at another gate (*2 Chronicles* 23:4-5).
+The affair is dangerous. [[ʿAtalyah|ʿĂthalYāhū]] is reigning, and they want to put in her place a hidden child, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] divides the guards into three groups: one at the gates of the Temple, one at the house of the **mèlèkh**, one at another gate (*2 Chronicles* 23:4-5).
 
 ## See also
 
@@ -26,11 +26,11 @@ House: [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], the father.
 
 Five other people bear it.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, son of ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, son of ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, son of Nəthanyāh]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén of the family of Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, father of Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, son of ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, son of ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, son of NəthanYāh]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén of the family of Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, father of ZəvadYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · יִשְׁמָעֵאל
 
 Several people bear this name; the number 3458 belongs to all of them.
+
+Nature : personne

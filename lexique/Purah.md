@@ -16,7 +16,7 @@
 
 Puřāh est le jeune serviteur de [[Gidʿon|Gidʿōn]]. Le camp de [[Midyan|Midyān]] remplit la vallée. [[Gidʿon|Gidʿōn]] n'a que trois cents hommes, et il doit attaquer.
 
-**YHWH** lui dit : « *Si tu as peur de descendre, descends avec Puřāh, ton serviteur* » (*Juges* 7:10). Les deux hommes vont donc jusqu'au bord du camp ennemi. Là, ils entendent un soldat raconter à un autre un rêve qui annonce la défaite de [[Midyan|Midyān]]. [[Gidʿon|Gidʿōn]] remonte rassuré. De Puřāh, le récit ne rapporte aucune parole.
+**YHWH** lui dit : « *Si tu as peur de descendre, descends avec Puřāh, ton serviteur* » (*Juges* 7:10). Les deux hommes vont donc jusqu'au bord du camp ennemi. Là, ils entendent [[Le-soldat-au-songe-du-pain|un soldat]] raconter à [[Le-compagnon-qui-explique-le-songe|un autre]] un rêve qui annonce la défaite de [[Midyan|Midyān]]. [[Gidʿon|Gidʿōn]] remonte rassuré. De Puřāh, le récit ne rapporte aucune parole.
 
 ## D'où nous le savons
 
@@ -27,3 +27,5 @@ Puřāh est le jeune serviteur de [[Gidʿon|Gidʿōn]]. Le camp de [[Midyan|Midy
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

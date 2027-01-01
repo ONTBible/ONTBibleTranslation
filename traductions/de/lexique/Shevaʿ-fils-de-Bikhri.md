@@ -16,7 +16,7 @@
 
 [[ʾAvshalom|ʾAvshālōm]] ist tot, und [[Dawid|Dāwid]] kommt zurück. Schon streiten sich die Stämme um ihn. Shèvaʿ, ein Mann aus [[Binyamin|Binyāmin]], den der Text einen Taugenichts nennt, bläst das Horn: „*Wir haben keinen Anteil an [[Dawid|Dāwid]]*“. Und er ruft jeden auf, nach Hause zu gehen, „*zu seinen Zelten*“ (*2. Samuel* 20:1).
 
-Die Männer von [[Yisraʾel|Yisřāʾél]] folgen ihm. Nur die von [[Yehudah|Yəhūdāh]] halten zu ihrem König.
+Die Männer von [[Yisraʾel|YisřāʾÉl]] folgen ihm. Nur die von [[Yehudah|Yəhūdāh]] halten zu ihrem König.
 
 ## Die Verfolgung
 
@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 — · שֶׁבַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 7652 gehört ihnen allen.
+
+Nature : personne

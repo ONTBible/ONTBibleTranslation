@@ -15,13 +15,13 @@
 
 ## 六兄弟的第一个
 
-名单这一部分的最后一家，是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）家。他有六个儿子，Shamshəřay（沙姆舍喇伊）排在头一个（*历代志上* 8:26）。下一个叫 [[Sheḥaryah|Shəḥařyāh]]（舍海尔雅¯°），这名字让人想到黎明。所以两个孩子的名字也许都和光有关，但这只是猜想。
+名单这一部分的最后一家，是 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）家。他有六个儿子，Shamshəřay（沙姆舍喇伊）排在头一个（*历代志上* 8:26）。下一个叫 [[Sheḥaryah|ShəḥařYāh]]（舍海尔雅¯°），这名字让人想到黎明。所以两个孩子的名字也许都和光有关，但这只是猜想。
 
 ## 另见
 
 家人：父亲 [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]（耶啰海¯姆）。
 
-兄弟：[[Sheḥaryah|Shəḥařyāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]]（亚˘撒勒雅¯°）、[[Yaʿareshyah|Yaʿăřèshyāh]]（雅亚˘咧什雅¯°）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]]（埃利伊雅¯°）和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）。
+兄弟：[[Sheḥaryah|ShəḥařYāh]]（舍海尔雅¯°）、[[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]]（亚˘撒勒雅¯°）、[[Yaʿareshyah|YaʿăřèshYāh]]（雅亚˘咧什雅¯°）、[[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]]（埃利伊雅¯°）和 [[Zikhri-fils-de-Yeroḥam|Zikhřī]]（济赫哩¯）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 8125 · שַׁמְשְׁרַי
+
+Nature : personne

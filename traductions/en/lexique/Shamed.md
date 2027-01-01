@@ -15,13 +15,13 @@
 
 Shāmèd is a son of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of [[Binyamin|Binyāmin]]. The list stops on him for the space of a sentence: “*it was he who built [[ʾOno|ʾŌnō]], and [[Lod]] and its villages*” (*1 Chronicles* 8:12).
 
-==These two towns will last.== After the return from [[Bavel|Bāvèl]], the people of [[Lod]], of [[Ḥadid|Ḥādīd]] and of [[ʾOno|ʾŌnō]] are counted together: there are 721 of them (*Nehemiah* 7:37). It is also in the plain of [[ʾOno|ʾŌnō]] that the enemies of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ask him to meet them, in order to do him harm (*Nehemiah* 6:2).
+==These two towns will last.== After the return from [[Bavel|Bāvèl]], the people of [[Lod]], of [[Ḥadid|Ḥādīd]] and of [[ʾOno|ʾŌnō]] are counted together: there are 721 of them (*Nehemiah* 7:37). It is also in the plain of [[ʾOno|ʾŌnō]] that the enemies of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ask him to meet them, in order to do him harm (*Nehemiah* 6:2).
 
 ## See also
 
 House: [[ʾElpaʿal|ʾÈlpaʿal]], the father.
 
-Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Beri
 — · שָׁמֶד
 
 Several people bear this name; the number 8106 belongs to all of them.
+
+Nature : personne

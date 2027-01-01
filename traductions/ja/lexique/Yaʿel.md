@@ -39,3 +39,5 @@
 ## Source
 
 3278 · יָעֵל
+
+Nature : personne

@@ -10,7 +10,7 @@ Tout ce qui est plat et large peut être une (*plax* / πλάξ) : une plaine, 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les dix emplois comparés rendent tous (*lūaḥ* / לוּחַ | *plax* / πλάξ), la tablette. Les plus connues sont « *des* luḥoth *de pierre, écrites du doigt* d'**ʾĔlohīm** » (*Exode* 31:18). La lettre aux Hébreux les place dans le coffre couvert d'or : « *les* plakes *de la* **bəřīth** » (*Hébreux* 9:4).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] change la matière. Les Corinthiens sont une lettre écrite « *non sur des* plaxin *de pierre, mais sur des* plaxin, *des* **lév** *de* **bāsāř** » (*2 Corinthiens* 3:3). [[Yeḥezqeʾl|Yəḥèzqéʾl]] avait annoncé un **lév** de pierre ôté, et un **lév** de **bāsāř** donné (*Ézéchiel* 36:26).
+[[Shaʾul-de-Tarsos|Shāʾūl]] change la matière. Les Corinthiens sont une lettre écrite « *non sur des* plaxin *de pierre, mais sur des* plaxin, *des* **lév** *de* **bāsāř** » (*2 Corinthiens* 3:3). [[Yeḥezqeʾl|YəḥèzqÉʾl]] avait annoncé un **lév** de pierre ôté, et un **lév** de **bāsāř** donné (*Ézéchiel* 36:26).
 
 ## D'où nous le savons
 

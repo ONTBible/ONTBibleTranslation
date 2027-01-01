@@ -48,7 +48,7 @@
 
 ## Formes
 
-deveq · devaqim · ha-devaqim
+deveq
 
 ## Source
 

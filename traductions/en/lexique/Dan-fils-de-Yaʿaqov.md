@@ -18,19 +18,19 @@ So she gives him [[Bilhah|Bilhāh]], her **shifḥāh**: “*let her give birth 
 
 ## What his father says of him
 
-On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] takes up the verb of the name: “*Dān will judge his people, as one of the tribes of [[Yisraʾel|Yisřāʾél]]*” (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genesis* 49:16. Then the image turns around: “*let Dān be a snake on the road, a viper on the path, that bites the heels of the horse, and its rider falls backward*” (49:17). The word for the snake is *nāḥāsh* (נָחָשׁ), the one from the Garden.
+On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] takes up the verb of the name: “*Dān will judge his people, as one of the tribes of [[Yisraʾel|YisřāʾÉl]]*” (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genesis* 49:16. Then the image turns around: “*let Dān be a snake on the road, a viper on the path, that bites the heels of the horse, and its rider falls backward*” (49:17). The word for the snake is *nāḥāsh* (נָחָשׁ), the one from the Garden.
 
 And right after Dān, the old man breaks off for a prayer: “*your deliverance, I have waited for it,* **YHWH**” (49:18). It is the only time that **YHWH** is named in this whole chapter. The text does not say what brings it on.
 
 ## What the corpus keeps of him
 
-He goes down to [[Mitsřayim]] with only one son, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Genesis* 46:23). And his name outlives him in a city. When his descendants take [[Dan|Layish]], in the far north, “*they called the city Dān, after the name of Dān their father, who was born to [[Yisraʾel|Yisřāʾél]]*” (*Judges* 18:29). When the corpus wants to say “the whole country”, it will say “from [[Dān]] to [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]” (*Judges* 20:1). ==The name of a child received on someone's knees has become a boundary marker.==
+He goes down to [[Mitsřayim]] with only one son, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Genesis* 46:23). And his name outlives him in a city. When his descendants take [[Dan|Layish]], in the far north, “*they called the city Dān, after the name of Dān their father, who was born to [[Yisraʾel|YisřāʾÉl]]*” (*Judges* 18:29). When the corpus wants to say “the whole country”, it will say “from [[Dān]] to [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]” (*Judges* 20:1). ==The name of a child received on someone's knees has become a boundary marker.==
 
 ## See also
 
 His house: [[Řāḥél]], who names him; [[Bilhah|Bilhāh]], who gives birth to him; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] his father; Naftali, his brother by the same mother, born right after him.
 
-The same root, with the name of the one who judges at the end: [[Dāniyyéʾl]].
+The same root, with the name of the one who judges at the end: [[DāniyyÉʾl]].
 
 What his name will become: [[Dān]], the city of the north, and the tribe that takes it.
 
@@ -45,3 +45,5 @@ What his name will become: [[Dān]], the city of the north, and the tribe that t
 — · דָּן
 
 The dictionaries put this name under number 1835, that of Dan: there the Hebrew text names the tribe and its city far more often than the man they take their name from.
+
+Nature : personne · peuple · lieu

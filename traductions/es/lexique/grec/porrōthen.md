@@ -12,7 +12,7 @@
 
 Diez hombres leprosos salen al encuentro de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a la entrada de una aldea. «*Se detuvieron* porrōthen» (*Lucas* 17:12); desde allí levantan la voz (*Lucas* 17:13). (*porrōthen* / πόρρωθεν) está hecho de *porrō*, «lejos», y de una terminación que marca el punto de partida: ==«desde lejos»==.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 8 de los 14 usos comparados tienen (*řāḥōq* / רָחוֹק | *porrōthen* / πόρρωθεν), «lejano». Así dice [[Ḥizqiyyahu|Ḥizqiyyāhū]] de sus visitantes que vienen «*de un país lejano*» (*2 Reyes* 20:14).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 8 de los 14 usos comparados tienen (*řāḥōq* / רָחוֹק | *porrōthen* / πόρρωθεν), «lejano». Así dice [[Ḥizqiyyahu|ḤizqiYYāhū]] de sus visitantes que vienen «*de un país lejano*» (*2 Reyes* 20:14).
 
 La carta a los Hebreos lo usa para una mirada. [[ʾAvraham|ʾAvřāhām]] y los suyos murieron sin haber recibido las promesas, «*pero las vieron y las saludaron* porrōthen» (*Hebreos* 11:13).
 

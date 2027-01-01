@@ -21,7 +21,7 @@ Mit dem Mantel ist es ähnlich. Etwas war in Schieflage geraten; ==jemand hat es
 
 Oft steht die **tsədāqāh** neben dem **mishpāt**, in fast jedem dritten Vers. Man kann die beiden so verstehen: Die **tsədāqāh** ist ==die Ordnung, die stimmt==, der **mishpāt** ist ==die Entscheidung, die sie wiederherstellt==. Im Deutschen fließt beides leicht in dem Wort „Gerechtigkeit“ zusammen.
 
-*Yəshaʿyāhū* spielt mit dem Klang. **YHWH** erwartete von seinem Weinberg **mishpāt**, und was kam, war *mispāḥ*, vermutlich Blutvergießen. Er erwartete **tsədāqāh**, und was kam, war *tsəʿāqāh*, ==der Schrei== (Jesaja 5:7). Im Hebräischen ist nur ein einziger Buchstabe anders, und alles ist verloren.
+*YəshaʿYāhū* spielt mit dem Klang. **YHWH** erwartete von seinem Weinberg **mishpāt**, und was kam, war *mispāḥ*, vermutlich Blutvergießen. Er erwartete **tsədāqāh**, und was kam, war *tsəʿāqāh*, ==der Schrei== (Jesaja 5:7). Im Hebräischen ist nur ein einziger Buchstabe anders, und alles ist verloren.
 
 ## Was ʾAvřām angerechnet wird
 

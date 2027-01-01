@@ -45,10 +45,6 @@
 - [תרגום השבעים, *דברים* 17](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=17), שם כתוב בפסוק 18 τὸ δευτερονόμιον τοῦτο.
 - מילוג, בערכים ["דבר"](https://milog.co.il/%D7%93%D7%91%D7%A8) ו־["דיבר"](https://milog.co.il/%D7%93%D7%99%D7%91%D7%A8): שתי המילים כפי שהן היום.
 
-## Formes
-
-dəvāřīm
-
 ## Source
 
 1697 · דָּבָר

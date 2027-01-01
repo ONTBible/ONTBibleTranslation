@@ -36,3 +36,5 @@ Celui qui y part plus tard : [[Kreskes|Krēskēs]]. Les villes du midi : [[Antio
 ## Source
 
 G1053 · Γαλατία
+
+Nature : lieu

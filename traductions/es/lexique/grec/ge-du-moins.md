@@ -18,7 +18,7 @@ Un hombre va a pedirle pan a su amigo en mitad de la noche. Este quizá no se le
 
 Se engancha con gusto a otras palabritas. *Ei de mē ge* significa «si no»: «*si no, no tienen salario*» (*Mateo* 6:1). *Ara ge* abre una pregunta: «¿Ara ge *entiendes lo que lees?*» (*Hechos de los Apóstoles* 8:30). Con otro acento, saca una conclusión, «así pues» (*Mateo* 7:20).
 
-*Kai ge* significa «e incluso», «y también». La Septuaginta, la traducción griega de la Biblia hebrea, puso *ge* sobre (*gam* / גַּם | *ge* / γέ), «también», en 125 de los 130 usos comparados. [[Kefaʾ|Kéfāʾ]] cita así a [[Yoʾel|Yōʾél]]: «*Y,* ge, *sobre mis servidores y sobre mis servidoras, en aquellos días, derramaré de mi* **Řūaḥ**» (*Hechos de los Apóstoles* 2:18). El hebreo tiene *wə-gam*, «y también» (*Joel* 3:2 (2:29)).
+*Kai ge* significa «e incluso», «y también». La Septuaginta, la traducción griega de la Biblia hebrea, puso *ge* sobre (*gam* / גַּם | *ge* / γέ), «también», en 125 de los 130 usos comparados. [[Kefaʾ|Kéfāʾ]] cita así a [[Yoʾel|YōʾÉl]]: «*Y,* ge, *sobre mis servidores y sobre mis servidoras, en aquellos días, derramaré de mi* **Řūaḥ**» (*Hechos de los Apóstoles* 2:18). El hebreo tiene *wə-gam*, «y también» (*Joel* 3:2 (2:29)).
 
 ## Cómo lo sabemos
 

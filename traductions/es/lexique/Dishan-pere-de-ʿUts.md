@@ -46,3 +46,5 @@ Otra persona lo lleva.
 ## Source
 
 1789 · דִּישָׁן
+
+Nature : personne

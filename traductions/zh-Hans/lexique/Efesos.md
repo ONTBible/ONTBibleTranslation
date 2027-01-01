@@ -50,3 +50,5 @@ Efesos（皑˘费˘索斯）是 [[Asia]]（娅西娅）的一个大港口，[[As
 ## Source
 
 G2181 · Ἔφεσος
+
+Nature : lieu

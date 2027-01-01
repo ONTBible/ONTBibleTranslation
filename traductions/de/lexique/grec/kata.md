@@ -20,7 +20,7 @@ Mit derselben Form schwört man „bei“ jemandem. **ʾĔlohīm** hatte keinen 
 
 ### Gemäß
 
-Bei der anderen Form folgt *kata* einer Linie: „entlang“, „gemäß“. So wird es bei Weitem am häufigsten verwendet. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] wird durch das Los bestimmt, „kata *dem Brauch*“ der **kohănīm** (*Lukas* 1:9).
+Bei der anderen Form folgt *kata* einer Linie: „entlang“, „gemäß“. So wird es bei Weitem am häufigsten verwendet. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] wird durch das Los bestimmt, „kata *dem Brauch*“ der **kohănīm** (*Lukas* 1:9).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] macht daraus eine Art, die Dinge zu sehen. Unter den Korinthern, die gerufen wurden, sind wenige weise „kata **bāsāř**“, mit menschlichen Augen gesehen (*1. Korinther* 1:26). Der Sohn ist aus der **zèřaʿ** von [[Dawid|Dāwid]] geboren „kata **bāsāř**“ (*Römer* 1:3): Hier spricht derselbe Ausdruck von der Abstammung.
 

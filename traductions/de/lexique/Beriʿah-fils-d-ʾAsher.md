@@ -15,7 +15,7 @@
 
 ## Schon Vater beim Aufbruch
 
-Bəřīʿāh ist der vierte Sohn von [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Als die Familie nach [[Mitsrayim|Mitsřayim]] aufbricht, hat er schon zwei Jungen, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] und [[Malkiʾel|Malkīʾél]]. Die Liste nennt sie mit ihm (*Genesis* 46:17). Das ist selten: Von allen Enkeln von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] haben nur [[Perets-fils-de-Yehudah|Pèřèts]] und Bəřīʿāh dort Kinder.
+Bəřīʿāh ist der vierte Sohn von [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Als die Familie nach [[Mitsrayim|Mitsřayim]] aufbricht, hat er schon zwei Jungen, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] und [[Malkiʾel|MalkīʾÉl]]. Die Liste nennt sie mit ihm (*Genesis* 46:17). Das ist selten: Von allen Enkeln von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] haben nur [[Perets-fils-de-Yehudah|Pèřèts]] und Bəřīʿāh dort Kinder.
 
 ## Drei Sippen aus einer Familie
 
@@ -29,7 +29,7 @@ Das Haus: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], der Vater.
 
 Die Geschwister: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fils-d-ʾAsher|Yishwī]] und [[Seraḥ|Sèřaḥ]].
 
-Die Kinder: [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] und [[Malkiʾel|Malkīʾél]].
+Die Kinder: [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] und [[Malkiʾel|MalkīʾÉl]].
 
 ## Derselbe Name
 
@@ -51,3 +51,5 @@ Drei weitere Personen tragen ihn.
 — · בְּרִיעָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1283 gehört ihnen allen.
+
+Nature : personne

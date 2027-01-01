@@ -11,7 +11,7 @@
 
 Ein Kind ist acht Tage alt. Das Griechische kann das mit einem Wort sagen, (*oktaēmeros* / ὀκταήμερος), aus *oktō*, „acht“, und *hēmera*, „Tag“.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zählt seine Vorzüge auf, und dieser steht an erster Stelle: „*bei der* **mīlāh** oktaēmeros, *aus dem Geschlecht von* [[Yisraʾel|Yisřāʾél]], *aus dem Stamm von* [[Binyamin|Binyāmin]]“ (*Philipper* 3:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] zählt seine Vorzüge auf, und dieser steht an erster Stelle: „*bei der* **mīlāh** oktaēmeros, *aus dem Geschlecht von* [[Yisraʾel|YisřāʾÉl]], *aus dem Stamm von* [[Binyamin|Binyāmin]]“ (*Philipper* 3:5).
 
 Dieses Alter legt **ʾĔlohīm** gegenüber [[ʾAvraham|ʾAvřāhām]] für die **mīlāh** fest (*Genesis* 17:12). Im Hebräischen steht dort „ein Sohn von acht Tagen“. [[Shaʾul-de-Tarsos|Shāʾūl]] hat sie also als Säugling bekommen, am vorgeschriebenen Tag.
 

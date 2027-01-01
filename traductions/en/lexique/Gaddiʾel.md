@@ -1,4 +1,4 @@
-# Gaddīʾél
+# GaddīʾÉl
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Gaddīʾél* / גַּדִּיאֵל). The name means “**ʾÉl** is my luck”.
+(*GaddīʾÉl* / גַּדִּיאֵל). The name means “**ʾÉl** is my luck”.
 
 ## A cluster carried by two
 
-Gaddīʾél goes to see [[Kenaʿan|Kənaʿan]] for the tribe of [[Zevulun|Zəvūlun]] (*Numbers* 13:10). It is the season of the first grapes.
+GaddīʾÉl goes to see [[Kenaʿan|Kənaʿan]] for the tribe of [[Zevulun|Zəvūlun]] (*Numbers* 13:10). It is the season of the first grapes.
 
 In a valley near [[Ḥevron|Ḥèvřōn]], the envoys cut a branch with a single cluster. ==Two of them carry it, hanging from a pole.== They also take pomegranates and figs (*Numbers* 13:23). The place will keep the name of valley of [[ʾEshkol-la-vallee|ʾÈshkōl]], “the cluster”. The text does not say which of the twelve held the pole.
 
@@ -29,3 +29,5 @@ House: [[Sodi|Sōdī]], the father.
 ## Source
 
 1427 · גַּדִּיאֵל
+
+Nature : personne

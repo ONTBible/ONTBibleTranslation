@@ -4,7 +4,7 @@
 
 Vive en [[Tsorʿah|Tsořʿāh]]. Su marido se llama [[Manoaḥ|Mānōaḥ]]. De ella, el texto no da el nombre. Dice que no puede tener hijos.
 
-El **malʾākh** de **YHWH**, su enviado, se muestra a ella, y solo a ella: «*Quedarás encinta y darás a luz un hijo*» (*Jueces* 13:3). Le da instrucciones precisas. Nada de vino, ninguna comida prohibida. Y la navaja no pasará por la cabeza del niño, porque será puesto aparte para **ʾĔlohīm** desde el vientre. Él empezará a liberar a [[Yisraʾel|Yisřāʾél]] de la mano de los [[Pelishtim|Pəlishtīm]].
+El **malʾākh** de **YHWH**, su enviado, se muestra a ella, y solo a ella: «*Quedarás encinta y darás a luz un hijo*» (*Jueces* 13:3). Le da instrucciones precisas. Nada de vino, ninguna comida prohibida. Y la navaja no pasará por la cabeza del niño, porque será puesto aparte para **ʾĔlohīm** desde el vientre. Él empezará a liberar a [[Yisraʾel|YisřāʾÉl]] de la mano de los [[Pelishtim|Pəlishtīm]].
 
 Ella va a contárselo todo a su marido. Dice con claridad lo que no sabe: «*No le pregunté de dónde era, y no me dijo su nombre*» (*Jueces* 13:6). Añade incluso un detalle que el enviado no había dicho: el niño será puesto aparte «*hasta el día de su muerte*» (*Jueces* 13:7).
 
@@ -33,3 +33,5 @@ Cuando él es mayor, quiere casarse con [[La-femme-de-Timnah-epouse-de-Shimshon|
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

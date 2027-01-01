@@ -1,4 +1,4 @@
-# Zəvadyāh, son of ʿĂsāhʾél
+# ZəvadYāh, son of ʿĂsāhʾÉl
 
 ## Pronunciation
 
@@ -10,25 +10,25 @@
 
 ## The **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) means “Yāh has made a gift”. *Yāh* is a short form of **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) means “Yāh has made a gift”. *Yāh* is a short form of **YHWH**.
 
 ## In his father's place
 
-His father [[ʿAsahʾel|ʿĂsāhʾél]] ran fast, “*like a gazelle in the fields*” (*2 Samuel* 2:18). He died young. He was chasing [[ʾAvner|ʾAvnéř]], the enemy general, who struck him with a spear (*2 Samuel* 2:23). Yet [[ʿAsahʾel|ʿĂsāhʾél]]'s name stays on the list of army commanders, for the fourth month. The text adds: “*and Zəvadyāh, his son, after him*” (*1 Chronicles* 27:7). So it is the son who commands the 24,000 men.
+His father [[ʿAsahʾel|ʿĂsāhʾÉl]] ran fast, “*like a gazelle in the fields*” (*2 Samuel* 2:18). He died young. He was chasing [[ʾAvner|ʾAvnéř]], the enemy general, who struck him with a spear (*2 Samuel* 2:23). Yet [[ʿAsahʾel|ʿĂsāhʾÉl]]'s name stays on the list of army commanders, for the fourth month. The text adds: “*and ZəvadYāh, his son, after him*” (*1 Chronicles* 27:7). So it is the son who commands the 24,000 men.
 
 ## See also
 
-House: [[ʿAsahʾel|ʿĂsāhʾél]], the father.
+House: [[ʿAsahʾel|ʿĂsāhʾÉl]], the father.
 
 ## The same name
 
 Five other people bear it.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, son of ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, son of Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, son of Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, son of Yəřoḥām]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén of the family of ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, son of ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, son of Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, son of MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, son of Yəřoḥām]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén of the family of ʾImméř]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Five other people bear it.
 — · זְבַדְיָה
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

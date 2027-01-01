@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · יְרֵמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3406 gehört ihnen allen.
+
+Nature : personne

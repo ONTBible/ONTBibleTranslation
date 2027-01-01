@@ -19,7 +19,7 @@ Er hat keine eigene Geschichte, aber seine Nachkommen haben eine. Sein Enkel [[N
 
 ## Zwischen zwei Brüdern
 
-*1. Chronik* 2:9 gibt [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] drei Söhne: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], Řām und [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām ist also nicht der Erstgeborene. Trotzdem geht die Familie von [[Dawid|Dāwid]] über ihn, und das Buch beginnt mit seinen Nachkommen. Der Erstgeborene, [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], hat ebenfalls einen Sohn, den er [[Ram-fils-de-Yeraḥmeʾel|Řām]] nennt (*1. Chronik* 2:25). Onkel und Neffe tragen denselben Namen.
+*1. Chronik* 2:9 gibt [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] drei Söhne: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], Řām und [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām ist also nicht der Erstgeborene. Trotzdem geht die Familie von [[Dawid|Dāwid]] über ihn, und das Buch beginnt mit seinen Nachkommen. Der Erstgeborene, [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], hat ebenfalls einen Sohn, den er [[Ram-fils-de-Yeraḥmeʾel|Řām]] nennt (*1. Chronik* 2:25). Onkel und Neffe tragen denselben Namen.
 
 ## Bis zu Yéshūaʿ
 
@@ -39,7 +39,7 @@ Der Name hat zwei Formen. *Matthäus* 1:3-4 schreibt (*Aram* / Ἀράμ): Die L
 
 Das Haus: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], der Vater.
 
-Die Brüder: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] und [[ʾAshḥur|ʾAshḥūř]].
+Die Brüder: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] und [[ʾAshḥur|ʾAshḥūř]].
 
 Der Sohn: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 
@@ -48,7 +48,7 @@ Der Sohn: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 Zwei weitere Personen tragen ihn.
 
 - [[Ram-de-la-famille-d-ʾElihuʾ|Řām aus der Familie von ʾĔlīhūʾ]]
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, Sohn von Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, Sohn von YəřaḥməʾÉl]]
 
 ## Woher wir das wissen
 
@@ -64,3 +64,5 @@ Zwei weitere Personen tragen ihn.
 G689 · Ἀράμ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7410 gehört ihnen allen.
+
+Nature : personne

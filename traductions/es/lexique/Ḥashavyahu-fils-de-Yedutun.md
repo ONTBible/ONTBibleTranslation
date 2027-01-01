@@ -1,4 +1,4 @@
-# Ḥăshavyāhū, hijo de Yədūthūn
+# ḤăshavYāhū, hijo de Yədūthūn
 
 ## Pronunciación
 
@@ -12,24 +12,24 @@
 
 ## El **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) significa «Yāhū ha tenido en cuenta». *Yāhū* es una forma corta de **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) significa «Yāhū ha tenido en cuenta». *Yāhū* es una forma corta de **YHWH**.
 
 ## Se anuncian seis, se leen cinco
 
-La lista de los hijos de [[Yedutun|Yədūthūn]] termina con «*seis*». Pero el hebreo solo da cinco nombres, y Ḥăshavyāhū es el cuarto (*1 Crónicas* 25:3). Falta alguien. Más adelante, en el décimo turno, aparece un tal [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] al que el capítulo no había nombrado todavía (*1 Crónicas* 25:17). Quizá sea él el sexto hijo. Ḥăshavyāhū, por su parte, recibe el duodécimo turno, justo en la mitad de los veinticuatro (*1 Crónicas* 25:19).
+La lista de los hijos de [[Yedutun|Yədūthūn]] termina con «*seis*». Pero el hebreo solo da cinco nombres, y ḤăshavYāhū es el cuarto (*1 Crónicas* 25:3). Falta alguien. Más adelante, en el décimo turno, aparece un tal [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] al que el capítulo no había nombrado todavía (*1 Crónicas* 25:17). Quizá sea él el sexto hijo. ḤăshavYāhū, por su parte, recibe el duodécimo turno, justo en la mitad de los veinticuatro (*1 Crónicas* 25:19).
 
 ## Ver también
 
 Su casa: [[Yedutun|Yədūthūn]], su padre.
 
-Sus hermanos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]] y [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]].
+Sus hermanos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]] y [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū de la familia de Ḥèvřōn]]
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū, jefe de los Ləwiyyim bajo Yoʾshiyyāhū]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū de la familia de Ḥèvřōn]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|ḤăshavYāhū, jefe de los Ləwiyyim bajo YoʾshiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · חֲשַׁבְיָהוּ
 
 Varias personas llevan este nombre; el número 2811 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂḥīnoʿam of Yizřəʿèʾl
+# ʾĂḥīnoʿam of YizřəʿÈʾl
 
 ## Pronunciation
 
@@ -13,9 +13,9 @@
 
 (*ʾĂḥīnoʿam* / אֲחִינֹעַם) This name means “my brother is delight”. The wife of [[Shaʾul-fils-de-Qish|Shāʾūl]] also bore it.
 
-## A woman from Yizřəʿèʾl
+## A woman from YizřəʿÈʾl
 
-[[Dawid|Dāwid]] marries her when he is still living in the desert, pursued by [[Shaʾul-fils-de-Qish|Shāʾūl]]. A single verse tells of it, just after his marriage to [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). We know neither her father nor her family, only her town. Several places are called Yizřəʿèʾl. One of them is in the mountains of [[Yehudah|Yəhūdāh]], in the same list as [[Karmel|Kařmèl]], the town of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Joshua* 15:55-56). It may be hers.
+[[Dawid|Dāwid]] marries her when he is still living in the desert, pursued by [[Shaʾul-fils-de-Qish|Shāʾūl]]. A single verse tells of it, just after his marriage to [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). We know neither her father nor her family, only her town. Several places are called YizřəʿÈʾl. One of them is in the mountains of [[Yehudah|Yəhūdāh]], in the same list as [[Karmel|Kařmèl]], the town of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Joshua* 15:55-56). It may be hers.
 
 ## Carried off, then taken back
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · אֲחִינֹעַם
 
 Several people bear this name; the number 293 belongs to all of them.
+
+Nature : personne

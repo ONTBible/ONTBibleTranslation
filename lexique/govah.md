@@ -17,7 +17,7 @@ Le chiffre de [[Golyat|Golyāth]] a d'ailleurs bougé en route. La Bible grecque
 
 ## La hauteur du rocher, à Yəřūshālayim
 
-Vers 700 avant notre ère, des ouvriers creusent un tunnel pour amener l'eau dans la ville. C'est sans doute l'ouvrage du roi [[Ḥizqiyyahu|Ḥizqiyyāhū]], dont parle *2 Rois* 20:20. Deux équipes partent des deux bouts et se rejoignent. Quelqu'un grave alors le récit dans la paroi.
+Vers 700 avant notre ère, des ouvriers creusent un tunnel pour amener l'eau dans la ville. C'est sans doute l'ouvrage du roi [[Ḥizqiyyahu|ḤizqiYYāhū]], dont parle *2 Rois* 20:20. Deux équipes partent des deux bouts et se rejoignent. Quelqu'un grave alors le récit dans la paroi.
 
 La dernière ligne dit : cent coudées était ==la hauteur== du rocher au-dessus de la tête des tailleurs de pierre. Le mot gravé là est le nôtre. ==On peut encore lire, écrit par des mains de ce temps, un **govah** de rocher.==
 
@@ -29,7 +29,7 @@ Comment ce mot de chantier devient-il, ailleurs, le nom d'une ruine ? ==Par le m
 
 > « *Avant la brisure, l'orgueil ; avant la chute, la hauteur de **řūaḥ**.* »
 
-C'est *Proverbes* 16:18 (*govah řūaḥ* / גֹּבַהּ רוּחַ). Le texte parle de même de la hauteur du **lév** de [[Ḥizqiyyahu|Ḥizqiyyāhū]], qu'il finit par abaisser (*2 Chroniques* 32:26), et de la hauteur du nez du **řāshāʿ**, celui qui ne cherche pas **ʾĔlohīm** (*Psaumes* 10:4). Nous disons encore de quelqu'un qu'il prend les autres de haut.
+C'est *Proverbes* 16:18 (*govah řūaḥ* / גֹּבַהּ רוּחַ). Le texte parle de même de la hauteur du **lév** de [[Ḥizqiyyahu|ḤizqiYYāhū]], qu'il finit par abaisser (*2 Chroniques* 32:26), et de la hauteur du nez du **řāshāʿ**, celui qui ne cherche pas **ʾĔlohīm** (*Psaumes* 10:4). Nous disons encore de quelqu'un qu'il prend les autres de haut.
 
 ==Le mot mesure ce qu'on lui donne à mesurer.== Sur dix-sept emplois, il compte surtout des arbres, des bâtiments et le ciel. Cinq ou six fois, il dit l'orgueil.
 

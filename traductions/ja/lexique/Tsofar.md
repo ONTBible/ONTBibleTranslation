@@ -30,3 +30,5 @@ Tsofař（ツォファㇽ）は、[[ʾIyyov|ʾIyyōv]]（イッヨーヴ）と�
 ## Source
 
 6691 · צֹפַר
+
+Nature : personne

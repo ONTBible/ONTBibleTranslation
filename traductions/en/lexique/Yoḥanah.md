@@ -42,3 +42,5 @@ In [[Yerushalayim|Yəřūshālayim]], at daybreak, women carry spices to the tom
 G2489 · Ἰωάννα
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

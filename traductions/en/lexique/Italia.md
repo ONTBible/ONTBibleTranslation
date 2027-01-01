@@ -39,3 +39,5 @@ Its great city: [[Rome|Rōmē]]. Those who come from it: [[Akulas]] and [[Priski
 ## Source
 
 G2482 · Ἰταλία
+
+Nature : lieu

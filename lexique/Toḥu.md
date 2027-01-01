@@ -11,9 +11,9 @@
 
 (*Toḥū* / תֹּחוּ). On ne sait pas ce que ce nom veut dire.
 
-## Dans la famille de Shəmūʾél
+## Dans la famille de ShəmūʾÉl
 
-Toḥū est l'un des ancêtres de [[Shemuʾel|Shəmūʾél]]. Le récit présente d'abord cette famille, qui vit dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il remonte de père en fils jusqu'à [[Tsuf|Tsūf]]. Toḥū est le fils de [[Tsuf|Tsūf]] et le père d'[[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). [[Shemuʾel|Shəmūʾél]] naîtra quatre générations après lui.
+Toḥū est l'un des ancêtres de [[Shemuʾel|ShəmūʾÉl]]. Le récit présente d'abord cette famille, qui vit dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il remonte de père en fils jusqu'à [[Tsuf|Tsūf]]. Toḥū est le fils de [[Tsuf|Tsūf]] et le père d'[[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). [[Shemuʾel|ShəmūʾÉl]] naîtra quatre générations après lui.
 
 ## Un nom, trois écritures
 
@@ -36,3 +36,5 @@ Son fils : [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]].
 ## Source
 
 8459 · תֹּחוּ
+
+Nature : personne

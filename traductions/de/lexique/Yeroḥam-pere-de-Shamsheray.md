@@ -21,7 +21,7 @@ Etwas fällt auf. Weiter oben folgen zwei Brüder aufeinander: [[Shashaq|Shāsh�
 
 ## Siehe auch
 
-Die Kinder: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Die Kinder: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|ShəḥařYāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## Derselbe Name
 
@@ -30,9 +30,9 @@ Sechs weitere Personen tragen ihn.
 - [[Yeroḥam-de-Gedor|Yəřoḥām von Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām aus dem Stamm Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, Sohn von ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von Pəlalyāh]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařyāhū]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von PəlalYāh]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרֹחָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3395 gehört ihnen allen.
+
+Nature : personne

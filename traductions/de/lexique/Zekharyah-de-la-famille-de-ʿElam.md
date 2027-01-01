@@ -1,4 +1,4 @@
-# Zəkhařyāh aus der Familie von ʿÉlām
+# ZəkhařYāh aus der Familie von ʿÉlām
 
 ## Aussprache
 
@@ -11,33 +11,33 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. Yāh ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. Yāh ist eine Kurzform von **YHWH**.
 
-## Drei Zəkhařyāh um ʿÈzřāʾ
+## Drei ZəkhařYāh um ʿÈzřāʾ
 
-Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] von [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, gehen zwei Zəkhařyāh mit ihm. [[Zekharyah-de-la-famille-de-Parʿosh|Der eine]] bringt 150 Männer aus der Familie von [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] mit, [[Zekharyah-fils-de-Bevay|der andere]] 28 Männer aus der von [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] (*Esra* 8:3 und 8:11). Der Zəkhařyāh dieses Eintrags ist aus einer dritten Familie, der von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. Er kommt nur einmal vor, als zweiter der sechs Männer von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], die mit fremden Frauen verheiratet sind (*Esra* 10:26).
+Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] von [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, gehen zwei ZəkhařYāh mit ihm. [[Zekharyah-de-la-famille-de-Parʿosh|Der eine]] bringt 150 Männer aus der Familie von [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] mit, [[Zekharyah-fils-de-Bevay|der andere]] 28 Männer aus der von [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] (*Esra* 8:3 und 8:11). Der ZəkhařYāh dieses Eintrags ist aus einer dritten Familie, der von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. Er kommt nur einmal vor, als zweiter der sechs Männer von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], die mit fremden Frauen verheiratet sind (*Esra* 10:26).
 
 ## Derselbe Name
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] von [[Bavel|Bāvèl]] nach [[Yerush
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

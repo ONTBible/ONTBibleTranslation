@@ -1,4 +1,4 @@
-# Naḥath, overseer under Ḥizqiyyāhū
+# Naḥath, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## The third overseer
 
-Naḥath is placed between [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] and [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] in the list of the ten men who watch over the storerooms of the Temple (*2 Chronicles* 31:13). Another [[Naḥat-fils-de-Reʿuʾel|Naḥath]] in the Bible is not of [[Yisraʾel|Yisřāʾél]]: he is a grandson of [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:13). This one serves under [[Ḥizqiyyahu|Ḥizqiyyāhū]], in a Temple that has just reopened. His family is not known.
+Naḥath is placed between [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū]] and [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] in the list of the ten men who watch over the storerooms of the Temple (*2 Chronicles* 31:13). Another [[Naḥat-fils-de-Reʿuʾel|Naḥath]] in the Bible is not of [[Yisraʾel|YisřāʾÉl]]: he is a grandson of [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:13). This one serves under [[Ḥizqiyyahu|ḤizqiYYāhū]], in a Temple that has just reopened. His family is not known.
 
 ## The same name
 
 One other person bears it.
 
-- [[Naḥat-fils-de-Reʿuʾel|Naḥath, son of Řəʿūʾél]]
+- [[Naḥat-fils-de-Reʿuʾel|Naḥath, son of ŘəʿūʾÉl]]
 
 ## How we know this
 
@@ -33,3 +33,5 @@ One other person bears it.
 — · נַחַת
 
 Several people bear this name; the number 5184 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mattanyāh aus der Familie von Zattūʾ
+# MattanYāh aus der Familie von Zattūʾ
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) bedeutet „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) bedeutet „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Dritte von Zattūʾ
 
-Im Abstand von einem Vers haben zwei Familien jeweils einen Mattanyāh. Die von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] nennt [[Mattanyah-de-la-famille-de-ʿElam|den ihren]] als Ersten. Die von [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] nennt diesen hier als Dritten, nach [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] und [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] (*Esra* 10:26-27). Auch er hat eine fremde Frau geheiratet. Familienoberhäupter, mit Namen ausgewählt, tagen mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ab dem ersten Tag des zehnten Monats, um diese Ehen zu prüfen (*Esra* 10:16).
+Im Abstand von einem Vers haben zwei Familien jeweils einen MattanYāh. Die von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] nennt [[Mattanyah-de-la-famille-de-ʿElam|den ihren]] als Ersten. Die von [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] nennt diesen hier als Dritten, nach [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]] und [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] (*Esra* 10:26-27). Auch er hat eine fremde Frau geheiratet. Familienoberhäupter, mit Namen ausgewählt, tagen mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ab dem ersten Tag des zehnten Monats, um diese Ehen zu prüfen (*Esra* 10:16).
 
 ## Derselbe Name
 
 Sieben weitere Personen tragen ihn.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh aus der Familie von Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh aus der Familie von ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh aus der zweiten Familie von Bānī]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, Urgroßvater von ʿUzzī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, Großvater von Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, Vater von Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, der den Lobgesang anstimmt]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh aus der Familie von Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh aus der Familie von ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh aus der zweiten Familie von Bānī]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, Urgroßvater von ʿUzzī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, Großvater von Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, Vater von YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, der den Lobgesang anstimmt]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Sieben weitere Personen tragen ihn.
 — · מַתַּנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4983 gehört ihnen allen.
+
+Nature : personne

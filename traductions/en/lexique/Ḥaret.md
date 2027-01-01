@@ -33,3 +33,5 @@ The one who sends him there: [[Gad-le-naviʾ|Gād]]. The one who hides there: [[
 ## Source
 
 2802 · חֶרֶת
+
+Nature : lieu

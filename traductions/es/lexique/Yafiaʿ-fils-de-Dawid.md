@@ -21,7 +21,7 @@ El nombre existía en el país mucho antes que él. Lo llevaba un **mèlèkh** d
 
 Su casa: [[Dawid|Dāwid]], su padre.
 
-Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] y [[ʾElishuaʿ|ʾĔlīshūaʿ]], y otros.
+Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] y [[ʾElishuaʿ|ʾĔlīshūaʿ]], y otros.
 
 ## El mismo nombre
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · יָפִיעַ
 
 Varias personas llevan este nombre; el número 3309 es el de todas ellas.
+
+Nature : personne

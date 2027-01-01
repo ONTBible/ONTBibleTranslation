@@ -26,3 +26,5 @@
 ## Source
 
 7472 · רֵעִי
+
+Nature : personne

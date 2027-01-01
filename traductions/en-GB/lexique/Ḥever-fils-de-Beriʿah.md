@@ -14,7 +14,7 @@
 
 ## A great-grandson on the journey
 
-When [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] leaves for [[Mitsrayim|Mitsřayim]], he takes his sons and his grandsons with him. Ḥèvèř is one generation further on: he is the son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], himself the son of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The list names only four people of this generation: him, his brother [[Malkiʾel|Malkīʾél]] and the two sons of [[Perets-fils-de-Yehudah|Pèřèts]] (*Genesis* 46:12 and 46:17).
+When [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] leaves for [[Mitsrayim|Mitsřayim]], he takes his sons and his grandsons with him. Ḥèvèř is one generation further on: he is the son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], himself the son of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The list names only four people of this generation: him, his brother [[Malkiʾel|MalkīʾÉl]] and the two sons of [[Perets-fils-de-Yehudah|Pèřèts]] (*Genesis* 46:12 and 46:17).
 
 ## His house
 
@@ -26,7 +26,7 @@ Beside the [[Yarden|Yařdén]], his descendants form a clan of the tribe of [[ʾ
 
 House: [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], the father.
 
-Brother: [[Malkiʾel|Malkīʾél]].
+Brother: [[Malkiʾel|MalkīʾÉl]].
 
 Children: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]], [[Ḥotam-fils-de-Ḥever|Ḥōthām]] and [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]].
 
@@ -50,3 +50,5 @@ Three other people bear it.
 — · חֶבֶר
 
 Several people bear this name; the number 2268 belongs to all of them.
+
+Nature : personne

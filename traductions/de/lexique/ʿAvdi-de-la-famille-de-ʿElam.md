@@ -13,7 +13,7 @@
 
 ## Sechs Männer von ʿÉlām
 
-ʿAvdī ist der vierte der sechs Männer aus der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], die Frauen aus anderen Völkern geheiratet haben (*Esra* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] ist hier der Name einer Familie von [[Yisraʾel|Yisřāʾél]]: 1.254 Männer bei der ersten Rückkehr aus [[Bavel|Bāvèl]] (*Esra* 2:7). Die beiden anderen ʿAvdī der Bibel sind älter. Sie sind [[Lewi|Ləwiyyim]], mit dem Dienst im Heiligtum beauftragt. [[ʿAvdi-fils-de-Mallukh|Der eine]] ist der Vorfahre eines Sängers (*1. Chronik* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|der andere]] ist der Vater von [[Qish-fils-de-ʿAvdi|Qīsh]] (*2. Chronik* 29:12).
+ʿAvdī ist der vierte der sechs Männer aus der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], die Frauen aus anderen Völkern geheiratet haben (*Esra* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] ist hier der Name einer Familie von [[Yisraʾel|YisřāʾÉl]]: 1.254 Männer bei der ersten Rückkehr aus [[Bavel|Bāvèl]] (*Esra* 2:7). Die beiden anderen ʿAvdī der Bibel sind älter. Sie sind [[Lewi|Ləwiyyim]], mit dem Dienst im Heiligtum beauftragt. [[ʿAvdi-fils-de-Mallukh|Der eine]] ist der Vorfahre eines Sängers (*1. Chronik* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|der andere]] ist der Vater von [[Qish-fils-de-ʿAvdi|Qīsh]] (*2. Chronik* 29:12).
 
 ## Derselbe Name
 
@@ -33,3 +33,5 @@ Zwei weitere Personen tragen ihn.
 — · עַבְדִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 5660 gehört ihnen allen.
+
+Nature : personne

@@ -13,15 +13,15 @@
 
 ## While a king is in prison
 
-Malkīřām opens a group of six names from the house of [[Dawid|Dāwid]] (*1 Chronicles* 3:18). He is a son of [[Yehoyakhin|Yəhōyākhīn]], also called [[Yehoyakhin|Yəkhonyāh]], or else a son of [[Sheʾaltiʾel|Shəʾaltīʾél]]: the list allows both.
+Malkīřām opens a group of six names from the house of [[Dawid|Dāwid]] (*1 Chronicles* 3:18). He is a son of [[Yehoyakhin|Yəhōyākhīn]], also called [[Yehoyakhin|YəkhonYāh]], or else a son of [[Sheʾaltiʾel|ShəʾaltīʾÉl]]: the list allows both.
 
 [[Yehoyakhin|Yəhōyākhīn]] was **mèlèkh** for three months in [[Yerushalayim|Yəřūshālayim]]. Then he remained a captive in [[Bavel|Bāvèl]]. In the thirty-seventh year, a new king of [[Bavel|Bāvèl]] brings him out of prison and has him eat at his table (*2 Kings* 25:27-29). In the family of this king without a throne, a boy is called “my king is lifted up”.
 
 ## See also
 
-House: [[Sheʾaltiʾel|Shəʾaltīʾél]], the father.
+House: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], the father.
 
-Brothers: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|Nədavyāh]].
+Brothers: [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|NədavYāh]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatst
 ## Source
 
 4443 · מַלְכִּירָם
+
+Nature : personne

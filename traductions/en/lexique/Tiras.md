@@ -34,3 +34,5 @@ House: [[Yafet|Yèfèth]], the father; the brothers [[Gomer|Gomèř]], [[Magog|M
 8494 · תִּירָס
 
 This name is found in *Genesis* 10:2.
+
+Nature : personne · peuple

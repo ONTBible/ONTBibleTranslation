@@ -14,22 +14,22 @@
 
 ## The same name as a king
 
-[[Yehuʾ|A king of Yisřāʾél]] is named Yéhūʾ. He is known for driving his chariot like a madman (*2 Kings* 9:20). This one has no chariot and no story.
+[[Yehuʾ|A king of YisřāʾÉl]] is named Yéhūʾ. He is known for driving his chariot like a madman (*2 Kings* 9:20). This one has no chariot and no story.
 
-He is the son of [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] and the father of [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], in a family of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:38). His name and that of his son both speak of **YHWH**. Until then, no name in this line had done so since [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
+He is the son of [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] and the father of [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]], in a family of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:38). His name and that of his son both speak of **YHWH**. Until then, no name in this line had done so since [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 
 ## See also
 
 House: [[ʿOved-fils-d-ʾEflal|ʿŌvéd]], the father.
 
-Son: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]].
+Son: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]].
 
 ## The same name
 
 Four other people bear it.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ of ʿĂnāthōth]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, son of Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, son of YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, son of Yəhōshāfāt]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ son of Ḥănānī]]
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · יֵהוּא
 
 Several people bear this name; the number 3058 belongs to all of them.
+
+Nature : personne

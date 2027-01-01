@@ -11,7 +11,7 @@
 
 Se quita casi todo, y algo queda: es el (*hupoleimma* / ὑπόλειμμα), el resto, del verbo *hupoleipō*, «dejar».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: aunque los hijos de [[Yisraʾel|Yisřāʾél]] sean como la arena del mar, «*el* hupoleimma *será salvado*» (*Romanos* 9:27). El versículo hebreo dice (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), «un resto», y ese resto «volverá» (*Isaías* 10:22). El griego habla de ser salvado allí donde el hebreo habla de volver.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: aunque los hijos de [[Yisraʾel|YisřāʾÉl]] sean como la arena del mar, «*el* hupoleimma *será salvado*» (*Romanos* 9:27). El versículo hebreo dice (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), «un resto», y ese resto «volverá» (*Isaías* 10:22). El griego habla de ser salvado allí donde el hebreo habla de volver.
 
 La frase puede oírse de dos maneras: solo un resto, o bien al menos un resto.
 

@@ -42,3 +42,5 @@ Su ciudad: [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]. Su pueblo: los [[Qeni|Qīnī
 ## Source
 
 8654 + 8101 + 7756 · תִּרְעָתִים שִׁמְעָתִים שׂוּכָתִים
+
+Nature : peuple

@@ -13,7 +13,7 @@
 
 ## 家族的坟墓
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫），第一位王，他和儿子 [[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）一起阵亡了。他们的骨头葬在远离家乡的地方，在 [[Yarden|Yařdén]]（雅尔代恩）的另一边，在 [[Yavesh-Gilʿad|Yāvésh Gilʿād]]（雅¯韦什·吉勒亚¯德）。
+[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫），第一位王，他和儿子 [[Yehonatan|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）一起阵亡了。他们的骨头葬在远离家乡的地方，在 [[Yarden|Yařdén]]（雅尔代恩）的另一边，在 [[Yavesh-Gilʿad|Yāvésh Gilʿād]]（雅¯韦什·吉勒亚¯德）。
 
 [[Dawid|Dāwid]]（达¯威德）去把它们取回来。人们把他们葬“*在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）地的 Tsélāʿ（采拉¯鄂），在他父亲 [[Qish|Qīsh]]（季¯什）的坟墓里*”（*撒母耳记下* 21:14）。这位王就这样回到了自己家人中间。
 
@@ -33,3 +33,5 @@
 ## Source
 
 6762 · צֵלַע
+
+Nature : lieu

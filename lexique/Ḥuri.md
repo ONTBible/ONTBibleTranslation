@@ -33,3 +33,5 @@ Son fils : [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]].
 ## Source
 
 2359 · חוּרִי
+
+Nature : personne

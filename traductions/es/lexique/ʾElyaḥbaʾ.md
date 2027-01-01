@@ -25,3 +25,5 @@ Viene, pues, probablemente de [[Shaʿalvim|Shaʿalvīm]], o [[Shaʿalvim|Shaʿă
 ## Source
 
 455 · אֶלְיַחְבָּא
+
+Nature : personne

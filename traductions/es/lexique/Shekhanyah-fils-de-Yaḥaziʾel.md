@@ -1,4 +1,4 @@
-# Shəkhanyāh, hijo de Yaḥăzīʾél
+# ShəkhanYāh, hijo de YaḥăzīʾÉl
 
 ## Pronunciación
 
@@ -12,22 +12,22 @@
 
 ## El **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) significa «Yāh ha establecido su morada». Yāh es una forma corta de **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) significa «Yāh ha establecido su morada». Yāh es una forma corta de **YHWH**.
 
 ## El grupo más numeroso
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] cuenta los hombres de cada familia que vuelve con él de [[Bavel|Bāvèl]]. ==La familia de Shəkhanyāh da trescientos: ninguna otra tiene tantos== (*Esdras* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] cuenta los hombres de cada familia que vuelve con él de [[Bavel|Bāvèl]]. ==La familia de ShəkhanYāh da trescientos: ninguna otra tiene tantos== (*Esdras* 8:5).
 
-El versículo lo llama hijo de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. Pero puede que Shəkhanyāh sea solo el nombre de la familia, y que el del jefe haya desaparecido de la frase. Dos versículos más arriba, otro [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] es citado, también sin nombre de jefe.
+El versículo lo llama hijo de [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]. Pero puede que ShəkhanYāh sea solo el nombre de la familia, y que el del jefe haya desaparecido de la frase. Dos versículos más arriba, otro [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]] es citado, también sin nombre de jefe.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendiente de Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, hijo de ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, hijo de Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, nombrado con Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendiente de Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, hijo de ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, hijo de YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, nombrado con Pařʿosh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras cuatro personas lo llevan.
 — · שְׁכַנְיָה
 
 Varias personas llevan este nombre; el número 7935 es el de todas ellas.
+
+Nature : personne

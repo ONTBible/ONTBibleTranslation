@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-Ein Stummer hat gerade seine Stimme wiedergefunden: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] spricht wieder. Und nun redet eine ganze Gegend. „*Im ganzen Bergland von* [[Yehudah|Yəhūdāh]] dielaleito *man all diese Dinge*“ (*Lukas* 1:65): Man erzählte sie einander, überall wurde darüber gesprochen.
+Ein Stummer hat gerade seine Stimme wiedergefunden: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] spricht wieder. Und nun redet eine ganze Gegend. „*Im ganzen Bergland von* [[Yehudah|Yəhūdāh]] dielaleito *man all diese Dinge*“ (*Lukas* 1:65): Man erzählte sie einander, überall wurde darüber gesprochen.
 
 Das Verb (*dialaleō* / διαλαλέω) besteht aus *laleō*, reden, und *dia*, das hier die Rede vom einen zum anderen gehen lässt. ==Es heißt, mit mehreren über etwas zu reden.==
 

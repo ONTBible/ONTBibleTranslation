@@ -78,3 +78,5 @@ Qayin（喀易恩）在 [[Nōd]]（诺¯德）地住下来。然后他建了一�
 
 7014 b · קַיִן
 G2535 · Κάϊν
+
+Nature : personne · peuple

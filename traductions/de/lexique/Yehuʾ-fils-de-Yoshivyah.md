@@ -1,4 +1,4 @@
-# Yéhūʾ, Sohn von Yōshivyāh
+# Yéhūʾ, Sohn von YōshivYāh
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Ein Oberhaupt von Hirten
 
-[[Yehuʾ|Der bekannteste Yéhūʾ]] ist ein König, mit Waffengewalt auf den Thron gelangt. Dieser hier führt eine Familie und ihre Herden. Er ist aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], Sohn von [[Yoshivyah|Yōshivyāh]] (*1. Chronik* 4:35).
+[[Yehuʾ|Der bekannteste Yéhūʾ]] ist ein König, mit Waffengewalt auf den Thron gelangt. Dieser hier führt eine Familie und ihre Herden. Er ist aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], Sohn von [[Yoshivyah|YōshivYāh]] (*1. Chronik* 4:35).
 
-Er gehört zu den Oberhäuptern, die zur Zeit des Königs [[Ḥizqiyyahu|Ḥizqiyyāhū]] ihr zu enges Land verlassen haben. Sie vertrieben die Bewohner eines Tals, das reich an Gras war, und blieben dort (*1. Chronik* 4:39-41).
+Er gehört zu den Oberhäuptern, die zur Zeit des Königs [[Ḥizqiyyahu|ḤizqiYYāhū]] ihr zu enges Land verlassen haben. Sie vertrieben die Bewohner eines Tals, das reich an Gras war, und blieben dort (*1. Chronik* 4:39-41).
 
 ## Siehe auch
 
-Das Haus: [[Yoshivyah|Yōshivyāh]], der Vater.
+Das Haus: [[Yoshivyah|YōshivYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Vier weitere Personen tragen ihn.
 — · יֵהוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 3058 gehört ihnen allen.
+
+Nature : personne

@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*ʿÈqřōn* / עֶקְרוֹן) — Ékron dans nos Bibles. On ne sait pas d'où vient ce nom ; les Assyriens l'écrivaient *Amqarruna*. Mais une oreille hébraïque y entend *ʿāqař* (עָקַר), ==déraciner==, et le texte en joue : [[Tsefanyah|Tsəfanyāh]] écrit *wə-ʿÈqřōn təʿaqqéř* — « *et ʿÈqřōn sera déracinée* » (*Sophonie* 2:4).
+(*ʿÈqřōn* / עֶקְרוֹן) — Ékron dans nos Bibles. On ne sait pas d'où vient ce nom ; les Assyriens l'écrivaient *Amqarruna*. Mais une oreille hébraïque y entend *ʿāqař* (עָקַר), ==déraciner==, et le texte en joue : [[Tsefanyah|TsəfanYāh]] écrit *wə-ʿÈqřōn təʿaqqéř* — « *et ʿÈqřōn sera déracinée* » (*Sophonie* 2:4).
 
 ## Ce que le récit en fait
 
 Elle est la plus septentrionale des cinq villes des [[Pelishtim|Pəlishtīm]], au bord de la frontière de [[Yehudah|Yəhūdāh]] (*Josué* 13:3 ; 15:11).
 
-Quand le coffre de **YHWH**, pris à [[Yisraʾel|Yisřāʾél]], arrive à ʿÈqřōn, après [[ʾAshdōd]] et [[Gat|Gath]], la ville crie : « *Ils ont fait venir chez moi le coffre du **ʾĔlohīm** d'[[Yisřāʾél]], pour me faire mourir, moi et mon peuple !* » (*1 Samuel* 5:10).
+Quand le coffre de **YHWH**, pris à [[Yisraʾel|YisřāʾÉl]], arrive à ʿÈqřōn, après [[ʾAshdōd]] et [[Gat|Gath]], la ville crie : « *Ils ont fait venir chez moi le coffre du **ʾĔlohīm** d'[[YisřāʾÉl]], pour me faire mourir, moi et mon peuple !* » (*1 Samuel* 5:10).
 
 Les chefs des [[Pelishtim|Pəlishtīm]] la renvoient alors sur un chariot neuf, tiré par deux vaches qui allaitent, leurs veaux enfermés derrière elles. Les vaches prennent tout droit la route de [[Bet-Shemesh|Béth-Shèmèsh]], ==en mugissant tout le long du chemin==, sans s'écarter ni à droite ni à gauche. Les chefs les suivent jusqu'à la frontière, regardent, et rentrent à ʿÈqřōn le jour même (*1 Samuel* 6:12, 16).
 
-Après la chute de [[Golyat|Golyāth]], les hommes de [[Yisraʾel|Yisřāʾél]] poursuivent les [[Pelishtim|Pəlishtīm]] jusqu'aux portes d'ʿÈqřōn (*1 Samuel* 17:52).
+Après la chute de [[Golyat|Golyāth]], les hommes de [[Yisraʾel|YisřāʾÉl]] poursuivent les [[Pelishtim|Pəlishtīm]] jusqu'aux portes d'ʿÈqřōn (*1 Samuel* 17:52).
 
-Le dieu de la ville porte un nom : [[Baʿal-Zevuv|Baʿal Zəvūv]], « *le **ʾĕlohīm** d'ʿÈqřōn* ». [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], tombé de sa chambre haute, envoie des messagers le consulter ; [[ʾÉliyyāhū]] les arrête en chemin (*2 Rois* 1:2-6).
+Le dieu de la ville porte un nom : [[Baʿal-Zevuv|Baʿal Zəvūv]], « *le **ʾĕlohīm** d'ʿÈqřōn* ». [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], tombé de sa chambre haute, envoie des messagers le consulter ; [[ʾÉliYYāhū]] les arrête en chemin (*2 Rois* 1:2-6).
 
-Le dernier mot des **nəvīʾīm** sur elle est inattendu. [[Zekharyah-le-naviʾ|Zəkhařyāh]] annonce que le [[Pelishtim|Pəlishtī]] sera purifié, qu'il restera lui aussi « *pour notre **ʾĔlohīm*** », qu'il sera comme un chef de clan en [[Yehudah|Yəhūdāh]] — « *et ʿÈqřōn sera comme le [[Yevousi|Yəvūsī]]* » (*Zacharie* 9:7). Le [[Yevousi|Yəvūsī]] est l'ancien habitant de [[Yerushalayim|Yəřūshālayim]], resté dans la ville. On lit d'ordinaire ce verset ainsi : ==la ville ennemie sera reçue au dedans==, comme lui l'a été. Le texte ne développe pas.
+Le dernier mot des **nəvīʾīm** sur elle est inattendu. [[Zekharyah-le-naviʾ|ZəkhařYāh]] annonce que le [[Pelishtim|Pəlishtī]] sera purifié, qu'il restera lui aussi « *pour notre **ʾĔlohīm*** », qu'il sera comme un chef de clan en [[Yehudah|Yəhūdāh]] — « *et ʿÈqřōn sera comme le [[Yevousi|Yəvūsī]]* » (*Zacharie* 9:7). Le [[Yevousi|Yəvūsī]] est l'ancien habitant de [[Yerushalayim|Yəřūshālayim]], resté dans la ville. On lit d'ordinaire ce verset ainsi : ==la ville ennemie sera reçue au dedans==, comme lui l'a été. Le texte ne développe pas.
 
 ## La pierre du temple
 
@@ -35,7 +35,7 @@ Le nom de la ville est dessus, et ==ce sont ses propres habitants qui l'ont écr
 
 ## Voir aussi
 
-Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshqəlōn]] et ʿÈqřōn. Son dieu : [[Baʿal-Zevuv|Baʿal Zəvūv]]. Ce qu'elle deviendra selon [[Zekharyah-le-naviʾ|Zəkhařyāh]] : comme le [[Yevousi|Yəvūsī]].
+Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshqəlōn]] et ʿÈqřōn. Son dieu : [[Baʿal-Zevuv|Baʿal Zəvūv]]. Ce qu'elle deviendra selon [[Zekharyah-le-naviʾ|ZəkhařYāh]] : comme le [[Yevousi|Yəvūsī]].
 
 ## D'où nous le savons
 
@@ -46,3 +46,5 @@ Les cinq villes : [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshq
 ## Source
 
 6138 · עֶקְרוֹן
+
+Nature : lieu

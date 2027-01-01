@@ -12,7 +12,7 @@
 
 A king answers a petition, a judge gives his decision, a god answers someone who questions him: all three answers are called (*khrēmatismos* / χρηματισμός). It is an official word, one that has been waited for, and it settles a matter.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] recalls the complaint of [[ʾEliyyahu|ʾÉliyyāhū]]: they have killed the **nəvīʾīm**, and he alone is left. “*But what does the* khrēmatismos *say to him? I have kept for myself seven thousand men, who have not bent the knee before* [[Baʿal]]” (*Romans* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] does not name the one who speaks. In *1 Kings* 19:18, it is **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] recalls the complaint of [[ʾEliyyahu|ʾÉliYYāhū]]: they have killed the **nəvīʾīm**, and he alone is left. “*But what does the* khrēmatismos *say to him? I have kept for myself seven thousand men, who have not bent the knee before* [[Baʿal]]” (*Romans* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] does not name the one who speaks. In *1 Kings* 19:18, it is **YHWH**.
 
 ## How we know this
 

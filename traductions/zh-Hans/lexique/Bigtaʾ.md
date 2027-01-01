@@ -26,3 +26,5 @@
 ## Source
 
 903 · בִּגְתָא
+
+Nature : personne

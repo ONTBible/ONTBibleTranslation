@@ -15,13 +15,13 @@
 
 ## Was der Text daraus macht
 
-Er ist der dritte Sohn von [[Dāwid]], geboren in [[Ḥèvřōn]]. Der Text sagt, dass man in ganz [[Yisřāʾél]] keinen so schönen Mann fand. Sein Haar, das er einmal im Jahr schnitt, ==wog== zweihundert Schekel — es war ihm *kāvéd*, schwer, das Wort für das Gewicht (*2. Samuel* 14:25-26).
+Er ist der dritte Sohn von [[Dāwid]], geboren in [[Ḥèvřōn]]. Der Text sagt, dass man in ganz [[YisřāʾÉl]] keinen so schönen Mann fand. Sein Haar, das er einmal im Jahr schnitt, ==wog== zweihundert Schekel — es war ihm *kāvéd*, schwer, das Wort für das Gewicht (*2. Samuel* 14:25-26).
 
 Seine Schwester [[Tamar-fille-de-Dawid|Tāmāř]] wird von ihrem Halbbruder [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] vergewaltigt. ʾAvshālōm sagt nichts zu ihm, „*weder **řaʿ** noch **tōv***“ (*2. Samuel* 13:22) — die beiden Enden werden genannt, um zu sagen: gar nichts. Er wartet zwei Jahre.
 
 Dann kommt das Fest der Schafschur, bei dem eine Herde ihre Wolle hergibt. ʾAvshālōm hat Scherer in [[Baʿal-Ḥatsor|Baʿal-Ḥātsōř]], er lädt alle Söhne des **mèlèkh** dorthin ein, und [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] stirbt dort (*2. Samuel* 13:23-29). Der Mord geschieht ==mitten in einem Schurfest== — das Verb ist **gāzaz**.
 
-Er flieht für drei Jahre nach [[Geshur|Gəshūř]]. Eine Frau aus [[Teqoaʿ|Təqōaʿ]], von [[Yōʾāv]] geschickt, erreicht seine Rückkehr. Dann setzt er sich jeden Morgen neben das Tor. Jedem Mann, der für einen **mishpāt** zum **mèlèkh** kommt, sagt er, dass er ihm recht geben würde, wenn er Richter wäre. „*Und ʾAvshālōm stahl den **lév** der Männer von [[Yisraʾel|Yisřāʾél]]*“ (*2. Samuel* 15:6).
+Er flieht für drei Jahre nach [[Geshur|Gəshūř]]. Eine Frau aus [[Teqoaʿ|Təqōaʿ]], von [[Yōʾāv]] geschickt, erreicht seine Rückkehr. Dann setzt er sich jeden Morgen neben das Tor. Jedem Mann, der für einen **mishpāt** zum **mèlèkh** kommt, sagt er, dass er ihm recht geben würde, wenn er Richter wäre. „*Und ʾAvshālōm stahl den **lév** der Männer von [[Yisraʾel|YisřāʾÉl]]*“ (*2. Samuel* 15:6).
 
 Der Aufstand bricht in [[Ḥevron|Ḥèvřōn]] aus. [[Dāwid]] verlässt die Stadt zu Fuß, mit verhülltem Kopf und weinend, über den Aufstieg der Ölbäume (*2. Samuel* 15:30).
 
@@ -51,3 +51,5 @@ Sein Vater: [[Dāwid]]. Der, der ihn zurückholt, und der, der ihn tötet: [[Yō
 ## Source
 
 53 · אַבְשָׁלוֹם
+
+Nature : personne

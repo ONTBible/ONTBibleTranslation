@@ -12,7 +12,7 @@ Der Mond. Sein griechischer Name, (*selēnē* / σελήνη), ist mit *selas* v
 
 Die Septuaginta verwendet es für die beiden hebräischen Namen des Mondes: an den verglichenen Stellen zehnmal *yāřéaḥ* (יָרֵחַ) und zweimal *ləvānāh*.
 
-Im Neuen Testament ist die *selēnē* ein Licht, das ausfallen kann. „*Die* selēnē *wird ihren Schein nicht geben*“ (*Matthäus* 24:29). [[Kefaʾ|Kéfāʾ]] führt [[Yoʾel|Yōʾél]] an: Sie wird in Blut verwandelt, bevor der Tag von **YHWH** kommt (*Apostelgeschichte* 2:20). Die Stadt der Offenbarung braucht sie nicht mehr: Die **Kāvōd** von **ʾĔlohīm** gibt ihr Licht (*Offenbarung* 21:23).
+Im Neuen Testament ist die *selēnē* ein Licht, das ausfallen kann. „*Die* selēnē *wird ihren Schein nicht geben*“ (*Matthäus* 24:29). [[Kefaʾ|Kéfāʾ]] führt [[Yoʾel|YōʾÉl]] an: Sie wird in Blut verwandelt, bevor der Tag von **YHWH** kommt (*Apostelgeschichte* 2:20). Die Stadt der Offenbarung braucht sie nicht mehr: Die **Kāvōd** von **ʾĔlohīm** gibt ihr Licht (*Offenbarung* 21:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lässt ihr trotzdem ihren Teil: „*Anders ist die* **kāvōd** *der Sonne, anders die* **kāvōd** *der* selēnēs“ (*1. Korinther* 15:41).
 

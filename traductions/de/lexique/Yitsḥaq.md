@@ -28,7 +28,7 @@ Später spielt das Wort noch einmal. Ein König schaut aus dem Fenster und sieht
 
 Sein Leben ist ruhiger als das seines Vaters. Er verlässt das Land nicht. Er sät in [[Gerar|Gəřāř]] während einer Hungersnot und erntet das Hundertfache dessen, was er gesät hat (26:12). Er öffnet die Brunnen wieder, die sein Vater gegraben und die man zugeschüttet hatte (26:18). ==Er gibt dem wieder Wasser, was man ihm hinterlassen hat.==
 
-Und als [[ʾAvřāhām]] stirbt, begräbt er ihn in [[Makhpelah|Makhpélāh]], zusammen mit [[Yishmāʿéʾl]] (25:9). An diesem Tag sind die beiden Brüder beieinander.
+Und als [[ʾAvřāhām]] stirbt, begräbt er ihn in [[Makhpelah|Makhpélāh]], zusammen mit [[YishmāʿÉʾl]] (25:9). An diesem Tag sind die beiden Brüder beieinander.
 
 ## Auf Griechisch
 
@@ -40,7 +40,7 @@ Das Hebräische sagt „er lacht“. In *Isaak* hört man das Lachen nicht mehr.
 
 ## Siehe auch
 
-Das Haus: [[ʾAvřāhām]], der Vater, [[Sāřāh]], die Mutter, [[Yishmāʿéʾl]], der Bruder. Der Sohn: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+Das Haus: [[ʾAvřāhām]], der Vater, [[Sāřāh]], die Mutter, [[YishmāʿÉʾl]], der Bruder. Der Sohn: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Das Haus: [[ʾAvřāhām]], der Vater, [[Sāřāh]], die Mutter, [[Yishmāʿéʾ
 
 3327 · יִצְחָק
 G2464 · Ἰσαάκ
+
+Nature : personne

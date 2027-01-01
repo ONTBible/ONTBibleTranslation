@@ -14,7 +14,7 @@ Here, it is above all ==the verb of the one in command==. [[Yosef-de-Harimataia|
 
 ### The book of orders
 
-Out of 25 uses, 17 are in *Acts of the Apostles*. Orders are given there before the council, in the barracks, on a ship. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] stands up in the council and “ekeleusen *that the men be taken outside for a moment*” (*Acts of the Apostles* 5:34). At the shipwreck, the commander of a hundred “ekeleusen” those who can swim to jump into the water first (*Acts of the Apostles* 27:43).
+Out of 25 uses, 17 are in *Acts of the Apostles*. Orders are given there before the council, in the barracks, on a ship. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] stands up in the council and “ekeleusen *that the men be taken outside for a moment*” (*Acts of the Apostles* 5:34). At the shipwreck, the commander of a hundred “ekeleusen” those who can swim to jump into the water first (*Acts of the Apostles* 27:43).
 
 ### Simple orders
 

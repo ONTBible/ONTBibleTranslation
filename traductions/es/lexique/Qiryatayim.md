@@ -45,3 +45,5 @@ Los que la construyen: [[Reʾuven|Řəʾūvén]], [[Meshaʿ-roi-de-Moʾav|Mésha
 ## Source
 
 7156 · קִרְיָתַיִם
+
+Nature : lieu

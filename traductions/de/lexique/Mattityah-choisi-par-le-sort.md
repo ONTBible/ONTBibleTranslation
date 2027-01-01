@@ -1,4 +1,4 @@
-# Mattithyāh, durch das Los gewählt
+# MattithYāh, durch das Los gewählt
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה | *Maththias* / Μαθθίας). Das Griechische verkürzt einen hebräischen Namen, „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*MattithYāh* / מַתִּתְיָה | *Maththias* / Μαθθίας). Das Griechische verkürzt einen hebräischen Namen, „Gabe von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Zwölfte
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hatte zwölf **shəlīḥīm** ausgewählt, zwölf Gesandte. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] hat ihn ausgeliefert, dann ist er gestorben. In [[Yerushalayim|Yəřūshālayim]] sind etwa hundertzwanzig Jünger versammelt. [[Kefaʾ|Kéfāʾ]] steht auf: Jemand muss den leeren Platz einnehmen. Es muss ein Mann sein, der von Anfang an dabei war und der mit ihnen sagen kann, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aufgestanden ist.
 
-Man stellt zwei vor, [[Yosef-appele-Barsabbas|Yōséf]] und Mattithyāh. Sie stimmen nicht ab. Sie beten: „*Du, Herr, der du die Herzen aller kennst, zeige, welchen von diesen beiden du ausgewählt hast*“ (*Apostelgeschichte* 1:24).
+Man stellt zwei vor, [[Yosef-appele-Barsabbas|Yōséf]] und MattithYāh. Sie stimmen nicht ab. Sie beten: „*Du, Herr, der du die Herzen aller kennst, zeige, welchen von diesen beiden du ausgewählt hast*“ (*Apostelgeschichte* 1:24).
 
-Dann werfen sie das Los. ==„*Das Los fiel auf Mattithyāh, und er wurde zu den elf **shəlīḥīm** gezählt*“== (*Apostelgeschichte* 1:26). Danach kommt sein Name nicht mehr vor. Es ist das einzige Mal, dass die Jünger jemanden auf diese Weise auswählen.
+Dann werfen sie das Los. ==„*Das Los fiel auf MattithYāh, und er wurde zu den elf **shəlīḥīm** gezählt*“== (*Apostelgeschichte* 1:26). Danach kommt sein Name nicht mehr vor. Es ist das einzige Mal, dass die Jünger jemanden auf diese Weise auswählen.
 
 ## Auf Griechisch
 
@@ -26,17 +26,17 @@ Dann werfen sie das Los. ==„*Das Los fiel auf Mattithyāh, und er wurde zu den
 
 Die *Apostelgeschichte* nennt ihn (*Maththias* / Μαθθίας); man findet auch die Form *Matthias* (Ματθίας). Der Name ist kürzer: Nach dem doppelten *t* hat das Hebräische noch ein *th*, und das Griechische hat nur noch zwei *th* hintereinander. Das Ende *-yāh* ist zu *-ias* geworden, das gebeugt wird: Der Text schreibt *Maththian*.
 
-Derselbe hebräische Name hat bei *Lukas* eine längere Form, *Mattathias*, für [[Mattityah-fils-de-ʿAmos|Mattithyāh, Sohn von ʿĀmōs]].
+Derselbe hebräische Name hat bei *Lukas* eine längere Form, *Mattathias*, für [[Mattityah-fils-de-ʿAmos|MattithYāh, Sohn von ʿĀmōs]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh aus der Familie von Nəvō]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, steht rechts von ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, Sohn von Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, Sohn von Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, Sohn von ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh aus der Familie von Nəvō]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, steht rechts von ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, Sohn von Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, Sohn von Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, Sohn von ʿĀmōs]]
 
 ## Woher wir das wissen
 
@@ -50,3 +50,5 @@ Fünf weitere Personen tragen ihn.
 G3159 · Μαθθίας
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

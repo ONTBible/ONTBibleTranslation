@@ -42,3 +42,5 @@
 1294 · בְּרָכָה
 
 המספר 1294 משמש גם את [[Berakhah-archer-de-Binyamin|הקשת]].
+
+Nature : lieu

@@ -13,7 +13,7 @@
 
 ## Vor aller Augen
 
-Im Lager von [[Shittim|Shittīm]] haben sich Männer von [[Yisraʾel|Yisřāʾél]] an den Gott [[Peʿor|Baʿal Pəʿōř]] gebunden. Eine Plage tötet Tausende von Menschen. Das Volk weint vor dem Zelt von **YHWH**.
+Im Lager von [[Shittim|Shittīm]] haben sich Männer von [[Yisraʾel|YisřāʾÉl]] an den Gott [[Peʿor|Baʿal Pəʿōř]] gebunden. Eine Plage tötet Tausende von Menschen. Das Volk weint vor dem Zelt von **YHWH**.
 
 In diesem Augenblick geht Zimřī, ein Oberhaupt aus [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], vor ihren Augen mit [[Kozbi|Kozbī]] vorbei, einer Frau aus [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], der Enkel von [[ʾAharon|ʾAhăřon]], nimmt eine Lanze, folgt ihnen und tötet sie beide. ==Die Plage hört auf== (*Numeri* 25:6-8).
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · זִמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2174 gehört ihnen allen.
+
+Nature : personne

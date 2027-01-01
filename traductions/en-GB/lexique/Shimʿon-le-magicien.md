@@ -74,3 +74,5 @@ Eleven other people bear it.
 G4613 · Σίμων
 
 This man appears in no Hebrew verse; he comes to us only from the Greek, Σίμων. The dictionaries place the name under the number 8095, that of the son of Yaʿăqov: it is he, and the tribe that comes from him, that the Hebrew text names under this number.
+
+Nature : personne

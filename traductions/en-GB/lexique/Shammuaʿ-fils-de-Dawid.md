@@ -24,7 +24,7 @@ Another list puts Shimʿāʾ in this place, and gives him [[Bat-Shevaʿ|Bath-Sh�
 
 Parents: [[Dawid|Dāwid]], the father, and [[Bat-Shevaʿ|Bath-Shèvaʿ]], the mother.
 
-Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
+Brothers and sisters: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
 
 ## The same name
 
@@ -45,3 +45,5 @@ Two other people bear it.
 — · שַׁמּוּעַ
 
 Several people bear this name; the number 8051 belongs to all of them.
+
+Nature : personne

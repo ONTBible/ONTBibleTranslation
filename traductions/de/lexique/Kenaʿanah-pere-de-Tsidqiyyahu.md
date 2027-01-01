@@ -1,4 +1,4 @@
-# Kənaʿănāh, Vater von Tsidqiyyāhū
+# Kənaʿănāh, Vater von TsidqiYYāhū
 
 ## Aussprache
 
@@ -14,7 +14,7 @@
 
 ## Hörner aus Eisen
 
-Man kennt Kənaʿănāh nur durch seinen Sohn [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. Dieser gehört zu den vierhundert **nəvīʾīm**, die vor [[ʾAḥʾav|ʾAḥʾāv]] am Tor von [[Shomron|Shoməřōn]] versammelt sind. Er hat sich Hörner aus Eisen gemacht. Er verspricht dem **mèlèkh**, dass er [[ʾAram|ʾĂřām]] damit stoßen wird, wie ein Stier, bis zum Ende (*1. Könige* 22:11).
+Man kennt Kənaʿănāh nur durch seinen Sohn [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]]. Dieser gehört zu den vierhundert **nəvīʾīm**, die vor [[ʾAḥʾav|ʾAḥʾāv]] am Tor von [[Shomron|Shoməřōn]] versammelt sind. Er hat sich Hörner aus Eisen gemacht. Er verspricht dem **mèlèkh**, dass er [[ʾAram|ʾĂřām]] damit stoßen wird, wie ein Stier, bis zum Ende (*1. Könige* 22:11).
 
 ## Eine Ohrfeige
 
@@ -24,7 +24,7 @@ Da tritt der Sohn von Kənaʿănāh heran und schlägt ihn auf die Wange. Er fra
 
 ## Siehe auch
 
-Der Sohn: [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+Der Sohn: [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · כְּנַעֲנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3668 gehört ihnen allen.
+
+Nature : personne

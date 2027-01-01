@@ -34,7 +34,7 @@ Hădad（ハ˘ダㇳ゙）が死ぬと、[[Samlah|Samlāh]]（サㇺラ゚ー）
 ほかに2人がこの名を持っています。
 
 - [[Hadad-adversaire-de-Shelomoh|Hădad（ハ˘ダㇳ゙）、Shəlomoh（シェ˘ロ゚モ）の敵]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad（ハ˘ダㇳ゙）、Məhétavʾél（メ˘ヘータヴエーㇽ゚）の夫]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad（ハ˘ダㇳ゙）、MəhétavʾÉl（メ˘ヘータヴエーㇽ゚）の夫]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@ Hădad（ハ˘ダㇳ゙）が死ぬと、[[Samlah|Samlāh]]（サㇺラ゚ー）
 — · הֲדַד
 
 この名を持つ人は何人もいます。1908番は、その全員に共通の番号です。
+
+Nature : personne

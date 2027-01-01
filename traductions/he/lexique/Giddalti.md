@@ -29,3 +29,5 @@
 ## Source
 
 1437 · גִּדַּלְתִּי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī marié à une étrangère
+# PəthaḥYāh, Léwī marié à une étrangère
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) veut dire « Yāh a ouvert », de *pāthaḥ*, ouvrir. Yāh est une forme courte de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) veut dire « Yāh a ouvert », de *pāthaḥ*, ouvrir. Yāh est une forme courte de **YHWH**.
 
 ## Peut-être sur l'estrade, plus tard
 
-Pəthaḥyāh est un homme de la tribu de [[Lewi|Léwī]]. L'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le trouve marié à une étrangère. Il est nommé entre [[Qelayah|Qélāyāh]] et [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
+PəthaḥYāh est un homme de la tribu de [[Lewi|Léwī]]. L'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le trouve marié à une étrangère. Il est nommé entre [[Qelayah|Qélāyāh]] et [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
 
-Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le peuple jeûne et reconnaît ses fautes. Un [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], [[Lewi|Léwī]] lui aussi, est de ceux qui l'appellent à se lever et à bénir Dieu (*Néhémie* 9:5). Il peut s'agir du même homme.
+Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le peuple jeûne et reconnaît ses fautes. Un [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh]], [[Lewi|Léwī]] lui aussi, est de ceux qui l'appellent à se lever et à bénir Dieu (*Néhémie* 9:5). Il peut s'agir du même homme.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī qui appelle à bénir]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, fils de Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén du dix-neuvième tour]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī qui appelle à bénir]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, fils de MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén du dix-neuvième tour]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Trois autres personnes le portent.
 — · פְּתַחְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6611 est le leur à toutes.
+
+Nature : personne

@@ -34,3 +34,5 @@
 ## Source
 
 7842 · שַׁחֲרַיִם
+
+Nature : personne

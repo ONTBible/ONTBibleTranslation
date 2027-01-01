@@ -13,13 +13,13 @@
 
 ## Inscrit par son nom
 
-Yōshāh, fils de [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], est de ceux que le texte appelle « *ceux qui sont venus par leurs noms, des chefs dans leurs familles* » (*1 Chroniques* 4:34 et 4:38). Il y avait donc un registre, et Yōshāh y était écrit.
+Yōshāh, fils de [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh]], est de ceux que le texte appelle « *ceux qui sont venus par leurs noms, des chefs dans leurs familles* » (*1 Chroniques* 4:34 et 4:38). Il y avait donc un registre, et Yōshāh y était écrit.
 
 Ces chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] cherchaient de l'herbe pour leurs troupeaux. Ils ont pris de force une vallée près de [[Gedor-ville-de-Yehudah|Gədoř]] et s'y sont installés, « *car il y avait là un pâturage pour leur troupeau* » (*1 Chroniques* 4:41).
 
 ## Voir aussi
 
-Sa maison : [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]] son père.
+Sa maison : [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh]] son père.
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Sa maison : [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]] son père.
 ## Source
 
 3144 · יוֹשָׁה
+
+Nature : personne

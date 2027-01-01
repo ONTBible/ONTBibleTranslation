@@ -46,3 +46,5 @@ Die Stadt davor in der Liste: [[Thuateira]]. Die danach: [[Filadelfeia]].
 ## Source
 
 G4554 · Σάρδεις
+
+Nature : lieu

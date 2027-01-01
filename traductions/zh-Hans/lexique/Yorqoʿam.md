@@ -32,3 +32,5 @@
 ## Source
 
 3421 · יָרְקֳעָם
+
+Nature : personne

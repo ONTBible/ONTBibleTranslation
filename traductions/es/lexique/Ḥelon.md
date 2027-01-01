@@ -36,3 +36,5 @@ Su hijo: [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]].
 ## Source
 
 2497 · חֵלֹן
+
+Nature : personne

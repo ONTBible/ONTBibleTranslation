@@ -1,4 +1,4 @@
-# Yaʿăsīʾél, el Mətsovāyāh
+# YaʿăsīʾÉl, el Mətsovāyāh
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) significa «**ʾÉl** hace», Dios actúa. Viene del verbo *ʿāsāh*, «hacer».
+(*YaʿăsīʾÉl* / יַעֲשִׂיאֵל) significa «**ʾÉl** hace», Dios actúa. Viene del verbo *ʿāsāh*, «hacer».
 
 ## El último nombre de todos
 
-La lista de los hombres fuertes de [[Dawid|Dāwid]] empieza por [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] y su lanza. Termina con Yaʿăsīʾél (*1 Crónicas* 11:47). De los tres hombres del versículo, es el único que tiene un apodo, «*ha-[[Metsovayah|Mətsovāyāh]]*». La palabra es oscura. Se ha buscado en ella el nombre de [[Tsovah|Tsovāh]], un país al septentrión. Nada es seguro.
+La lista de los hombres fuertes de [[Dawid|Dāwid]] empieza por [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] y su lanza. Termina con YaʿăsīʾÉl (*1 Crónicas* 11:47). De los tres hombres del versículo, es el único que tiene un apodo, «*ha-[[Metsovayah|Mətsovāyāh]]*». La palabra es oscura. Se ha buscado en ella el nombre de [[Tsovah|Tsovāh]], un país al septentrión. Nada es seguro.
 
-Más tarde, un [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] manda la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 27:21). Aquel tiene un padre conocido, [[ʾAvner|ʾAvnéř]].
+Más tarde, un [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl]] manda la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 27:21). Aquel tiene un padre conocido, [[ʾAvner|ʾAvnéř]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél, hijo de ʾAvnéř]]
+- [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl, hijo de ʾAvnéř]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · יַעֲשִׂיאֵל
 
 Varias personas llevan este nombre; el número 3300 es el de todas ellas.
+
+Nature : personne

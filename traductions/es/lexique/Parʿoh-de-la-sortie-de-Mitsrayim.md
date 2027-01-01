@@ -44,7 +44,7 @@ Pařʿoh se levanta y manda llamar a [[Mosheh|Moshèh]] y a [[ʾAharon|ʾAhăřo
 
 El pueblo está en camino, y Pařʿoh se arrepiente: «*¿Qué hemos hecho?*» (*Éxodo* 14:5). Sus esclavos se han ido. Engancha su carro, reúne seiscientos carros escogidos, y alcanza al pueblo acampado a la orilla del mar.
 
-El mar se abre, [[Yisraʾel|Yisřāʾél]] pasa a pie seco. Los carros entran detrás de él. Por la mañana, el agua vuelve. Del ejército de Pařʿoh, «*no quedó ni uno solo*» (*Éxodo* 14:28).
+El mar se abre, [[Yisraʾel|YisřāʾÉl]] pasa a pie seco. Los carros entran detrás de él. Por la mañana, el agua vuelve. Del ejército de Pařʿoh, «*no quedó ni uno solo*» (*Éxodo* 14:28).
 
 ¿Y él? El relato habla de sus caballos, de sus carros, de sus jinetes. No dice claramente que el **mèlèkh** muriera con ellos. Un salmo canta que **YHWH** «*sacudió a Pařʿoh y a su ejército en el mar*» (*Salmos* 136:15).
 
@@ -63,11 +63,11 @@ Otras ocho personas lo llevan.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, en tiempos de ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, en tiempos de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, en tiempos de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, el de la copa de vino]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, que arroja a los niños al río]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -83,3 +83,5 @@ Otras ocho personas lo llevan.
 G5328 · Φαραώ
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.
+
+Nature : personne

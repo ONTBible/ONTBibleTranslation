@@ -15,7 +15,7 @@ Ten young women are waiting for a bridegroom who is late. Matthew separates the 
 
 The other use is a threat. Some men deceive the believers with made-up words, and “*their ruin does not* nustazei” (*2 Peter* 2:3).
 
-A psalm uses the same image to reassure. The one who keeps [[Yisraʾel|Yisřāʾél]] “*does not doze and does not sleep*” (*Psalms* 121:4). The first Hebrew verb there is *nūm*, the one for which the Septuagint, the Greek translation of the Hebrew Bible, uses *nustazō* in *Nahum* 3:18.
+A psalm uses the same image to reassure. The one who keeps [[Yisraʾel|YisřāʾÉl]] “*does not doze and does not sleep*” (*Psalms* 121:4). The first Hebrew verb there is *nūm*, the one for which the Septuagint, the Greek translation of the Hebrew Bible, uses *nustazō* in *Nahum* 3:18.
 
 ## How we know this
 

@@ -15,7 +15,7 @@
 
 Yōʾāḥ gehört zum Stamm [[Lewi|Léwī]] und ist der Sohn von [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1. Chronik* 6:6 (6:21)). In der Liste, die vom Sänger [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] aus zurückgeht, heißt der Sohn von [[Zimmah-fils-de-Shimʿi|Zimmāh]] [[ʾEtan-fils-de-Zimmah|ʾÉthān]] (*1. Chronik* 6:27 (6:42)). Man weiß nicht, ob es derselbe Mann ist.
 
-Viel später, unter dem **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], ist ein [[Yoʾaḥ-fils-de-Zimmah|anderer Yōʾāḥ]] ebenfalls „*Sohn von [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*“. Er hilft, den Tempel zu reinigen (*2. Chronik* 29:12). Die Namen kehrten in der Familie wieder.
+Viel später, unter dem **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], ist ein [[Yoʾaḥ-fils-de-Zimmah|anderer Yōʾāḥ]] ebenfalls „*Sohn von [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*“. Er hilft, den Tempel zu reinigen (*2. Chronik* 29:12). Die Namen kehrten in der Familie wieder.
 
 ## Siehe auch
 
@@ -44,3 +44,5 @@ Fünf weitere Personen tragen ihn.
 — · יוֹאָח
 
 Mehrere Personen tragen diesen Namen; die Nummer 3098 gehört ihnen allen.
+
+Nature : personne

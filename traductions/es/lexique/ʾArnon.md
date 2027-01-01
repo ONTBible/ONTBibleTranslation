@@ -20,13 +20,13 @@ Un tajo así es una buena frontera: «*el ʾAřnōn es el límite de [[Moʾav|M�
 
 ## El día en que se cruza
 
-[[Yisraʾel|Yisřāʾél]] ha rodeado [[Moʾav|Mōʾāv]]. Delante de él, al otro lado de la garganta, reina [[Siḥon|Sīḥōn]]. **YHWH** dice: «*Levántense, partan, crucen el torrente del ʾAřnōn*» (*Deuteronomio* 2:24). [[Siḥon|Sīḥōn]] es derrotado, y su país queda tomado, desde el ʾAřnōn hasta el [[Yabboq]], otro torrente más al septentrión (*Números* 21:24).
+[[Yisraʾel|YisřāʾÉl]] ha rodeado [[Moʾav|Mōʾāv]]. Delante de él, al otro lado de la garganta, reina [[Siḥon|Sīḥōn]]. **YHWH** dice: «*Levántense, partan, crucen el torrente del ʾAřnōn*» (*Deuteronomio* 2:24). [[Siḥon|Sīḥōn]] es derrotado, y su país queda tomado, desde el ʾAřnōn hasta el [[Yabboq]], otro torrente más al septentrión (*Números* 21:24).
 
 Es también allí donde [[Balaq|Bālāq]], inquieto, sale al encuentro de [[Bilʿam|Bilʿām]] (*Números* 22:36).
 
 ## Trescientos años después
 
-El rey de [[ʿAmmon|ʿAmmōn]] reclama esta tierra. [[Yiftaḥ|Yiftāḥ]] le responde que [[Yisraʾel|Yisřāʾél]] vive en las ciudades a orillas del ʾAřnōn desde hace trescientos años: «*¿por qué no las recuperaron ustedes en todo ese tiempo?*» (*Jueces* 11:26).
+El rey de [[ʿAmmon|ʿAmmōn]] reclama esta tierra. [[Yiftaḥ|Yiftāḥ]] le responde que [[Yisraʾel|YisřāʾÉl]] vive en las ciudades a orillas del ʾAřnōn desde hace trescientos años: «*¿por qué no las recuperaron ustedes en todo ese tiempo?*» (*Jueces* 11:26).
 
 La tierra volverá a cambiar de manos. El rey [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], de [[Moʾav|Mōʾāv]], hizo grabar en una piedra: «hice el camino del ʾAřnōn». Esa piedra está hoy en París, en el museo del Louvre.
 
@@ -46,3 +46,5 @@ El país al mediodía: [[Moʾav|Mōʾāv]]. El rey derrotado: [[Siḥon|Sīḥō
 ## Source
 
 769 · אַרְנוֹן
+
+Nature : lieu

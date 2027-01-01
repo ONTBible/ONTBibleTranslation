@@ -59,3 +59,5 @@ El que se instala en ella: [[Lot|Lōt]]. El que intercede: [[ʾAvraham|ʾAvřāh
 
 5467 · סְדֹם
 G4670 · Σόδομα
+
+Nature : lieu

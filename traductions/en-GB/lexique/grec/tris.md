@@ -21,7 +21,7 @@
 
 In [[Yafo|Yāfō]], a great sheet comes down from the **shāmayim**, full of animals, and a voice tells [[Kefaʾ|Kéfāʾ]] to eat. “*This happened up to* tris” (*Acts of the Apostles* 10:16).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the five uses compared stand for (*paʿam* / פַּעַם | *tris* / τρίς), the stroke, the beat. That is how Hebrew counts how many times. [[ʾEliyyahu|ʾÉliyyāhū]] stretches himself out three *pəʿāmīm* over the dead child and calls to **YHWH** (*1 Kings* 17:21).
+In the Septuagint, the Greek translation of the Hebrew Bible, the five uses compared stand for (*paʿam* / פַּעַם | *tris* / τρίς), the stroke, the beat. That is how Hebrew counts how many times. [[ʾEliyyahu|ʾÉliYYāhū]] stretches himself out three *pəʿāmīm* over the dead child and calls to **YHWH** (*1 Kings* 17:21).
 
 ## How we know this
 

@@ -36,3 +36,5 @@ Ein Vers spricht von Töpfern, „*den Bewohnern von [[Netaʿim|Nətāʿīm]] un
 ## Source
 
 1449 · גְּדֵרָה
+
+Nature : lieu

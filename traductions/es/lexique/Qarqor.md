@@ -32,3 +32,5 @@ Los que se esconden allí: [[Zevaḥ|Zèvaḥ]] y [[Tsalmunnaʿ|Tsalmunnāʿ]]. 
 ## Source
 
 7174 · קַרְקֹר
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Yəřoḥām, Vater von Yivnəyāh
+# Yəřoḥām, Vater von YivnəYāh
 
 ## Aussprache
 
@@ -15,13 +15,13 @@
 
 ## Bekannt durch seinen Sohn
 
-Yəřoḥām ist der Vater von [[Yivneyah|Yivnəyāh]], einem der Oberhäupter von Familien aus [[Binyamin|Binyāmin]], die nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] leben (*1. Chronik* 9:8). Bei den beiden Männern, die danach genannt werden, geht der Text weiter in den Vorfahren zurück. Bei [[Yivneyah|Yivnəyāh]] bleibt er beim Vater stehen.
+Yəřoḥām ist der Vater von [[Yivneyah|YivnəYāh]], einem der Oberhäupter von Familien aus [[Binyamin|Binyāmin]], die nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] leben (*1. Chronik* 9:8). Bei den beiden Männern, die danach genannt werden, geht der Text weiter in den Vorfahren zurück. Bei [[Yivneyah|YivnəYāh]] bleibt er beim Vater stehen.
 
-Ein Kapitel vorher hat [[Yeroḥam-pere-de-Shamsheray|ein anderer Yəřoḥām]] aus [[Binyamin|Binyāmin]] sechs Söhne, in derselben Stadt. Keiner heißt [[Yivneyah|Yivnəyāh]].
+Ein Kapitel vorher hat [[Yeroḥam-pere-de-Shamsheray|ein anderer Yəřoḥām]] aus [[Binyamin|Binyāmin]] sechs Söhne, in derselben Stadt. Keiner heißt [[Yivneyah|YivnəYāh]].
 
 ## Siehe auch
 
-Der Sohn: [[Yivneyah|Yivnəyāh]].
+Der Sohn: [[Yivneyah|YivnəYāh]].
 
 ## Derselbe Name
 
@@ -30,9 +30,9 @@ Sechs weitere Personen tragen ihn.
 - [[Yeroḥam-de-Gedor|Yəřoḥām von Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām aus dem Stamm Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, Sohn von ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, Vater von Shamshəřay]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרֹחָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3395 gehört ihnen allen.
+
+Nature : personne

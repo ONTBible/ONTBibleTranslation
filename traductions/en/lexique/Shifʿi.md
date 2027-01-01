@@ -32,3 +32,5 @@ Son: [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]].
 ## Source
 
 8230 · שִׁפְעִי
+
+Nature : personne

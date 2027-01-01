@@ -38,3 +38,5 @@ Die Städte derselben Klage: [[Ḥeshbon|Ḥèshbōn]], [[Yaʿzer|Yaʿzéř]]. D
 ## Source
 
 7643 · שִׂבְמָה
+
+Nature : lieu

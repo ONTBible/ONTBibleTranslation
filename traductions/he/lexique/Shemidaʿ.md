@@ -38,3 +38,5 @@
 ## Source
 
 8061 · שְׁמִידָע
+
+Nature : personne

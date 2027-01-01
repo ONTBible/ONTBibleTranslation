@@ -12,7 +12,7 @@ El sol está ahí, y deja de alumbrar. (*skotizomai* / σκοτίζομαι) es 
 
 ### El cielo
 
-«*El sol* skotisthēsetai, *y la luna no dará su claridad*» (*Marcos* 13:24). [[Yeshaʿyahu|Yəshaʿyāhū]] había dicho casi lo mismo del sol y de la luna, para el día de **YHWH** (*Isaías* 13:10). El hebreo emplea ahí un verbo emparentado con *ḥoshèkh*, la oscuridad. Es el que se encuentra bajo los tres usos comparados de la Septuaginta, la traducción griega de la Biblia hebrea. En el *Apocalipsis*, solo queda herido un tercio del sol, de la luna y de las estrellas (*Apocalipsis* 8:12).
+«*El sol* skotisthēsetai, *y la luna no dará su claridad*» (*Marcos* 13:24). [[Yeshaʿyahu|YəshaʿYāhū]] había dicho casi lo mismo del sol y de la luna, para el día de **YHWH** (*Isaías* 13:10). El hebreo emplea ahí un verbo emparentado con *ḥoshèkh*, la oscuridad. Es el que se encuentra bajo los tres usos comparados de la Septuaginta, la traducción griega de la Biblia hebrea. En el *Apocalipsis*, solo queda herido un tercio del sol, de la luna y de las estrellas (*Apocalipsis* 8:12).
 
 ### Por dentro
 

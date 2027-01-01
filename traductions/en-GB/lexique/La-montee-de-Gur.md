@@ -13,7 +13,7 @@
 
 ## A chariot pursued
 
-[[Yehuʾ|Yéhūʾ]] has just killed [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], the king of [[Yisraʾel|Yisřāʾél]], with an arrow. Another king was with him: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], king of [[Yehudah|Yəhūdāh]]. He sees it and flees in his chariot.
+[[Yehuʾ|Yéhūʾ]] has just killed [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], the king of [[Yisraʾel|YisřāʾÉl]], with an arrow. Another king was with him: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], king of [[Yehudah|Yəhūdāh]]. He sees it and flees in his chariot.
 
 [[Yehuʾ|Yéhūʾ]] pursues him and shouts: “*Him too, strike him down!*” It is “*at the ascent of [[Gur|Gūř]], which is near* [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]” (*2 Kings* 9:27). The Hebrew keeps the order, and does not tell of the blow. But what follows makes it clear: the king flees on as far as [[Megiddo|Məgiddō]], and ==there he dies==.
 
@@ -25,7 +25,7 @@ Near [[Bilʿam-ville-de-Menashsheh|Yivləʿām]], which is placed less than a ki
 
 ## See also
 
-The one who flees: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. The one who pursues him: [[Yehuʾ|Yéhūʾ]]. The neighbouring town: [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. A river bears the same name in the *Ḥăzōn ʾAvřāhām*: [[Gur|the Gūř]].
+The one who flees: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]. The one who pursues him: [[Yehuʾ|Yéhūʾ]]. The neighbouring town: [[Bilʿam-ville-de-Menashsheh|Yivləʿām]]. A river bears the same name in the *Ḥăzōn ʾAvřāhām*: [[Gur|the Gūř]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ The one who flees: [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. The one who purs
 ## Source
 
 1483 · גּוּר
+
+Nature : lieu

@@ -26,7 +26,7 @@ Son: [[Yonatan-le-Harari|Yōnāthān]].
 
 Two other people bear it.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, son of Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, son of ŘəʿūʾÉl]]
 - [[Shammah-le-Ḥarodi|Shammāh, the Ḥăřodī]]
 
 ## How we know this
@@ -41,3 +41,5 @@ Two other people bear it.
 — · שַׁמָּה
 
 Several people bear this name; the number 8048 belongs to all of them.
+
+Nature : personne

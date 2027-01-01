@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*Shəlomoh* / שְׁלֹמֹה) — gebaut auf der Wurzel ש־ל־ם, der von **shālōm**: was ganz ist, wem nichts fehlt. Das Korpus liest den Namen selbst so. Vor der Geburt sagt **YHWH** zu [[Dāwid]]: Sein Sohn wird ein **ʾīsh** der Ruhe sein, ==denn Shəlomoh wird sein Name sein, und ich werde [[Yisraʾel|Yisřāʾél]] in seinen Tagen **shālōm** und Stille geben== (*1. Chronik* 22:9).
+(*Shəlomoh* / שְׁלֹמֹה) — gebaut auf der Wurzel ש־ל־ם, der von **shālōm**: was ganz ist, wem nichts fehlt. Das Korpus liest den Namen selbst so. Vor der Geburt sagt **YHWH** zu [[Dāwid]]: Sein Sohn wird ein **ʾīsh** der Ruhe sein, ==denn Shəlomoh wird sein Name sein, und ich werde [[Yisraʾel|YisřāʾÉl]] in seinen Tagen **shālōm** und Stille geben== (*1. Chronik* 22:9).
 
 Eine andere Lesart wurde vorgeschlagen, ausgehend vom Verb derselben Wurzel, *shillém* — ==zurückgeben, ersetzen==. Das Kind kommt nach dem Tod des ersten Sohnes von [[Bat-Shevaʿ|Bath-Shèvaʿ]] zur Welt, und sein Name würde sagen, ==was diesen Verlust ersetzt==. Die Erzählung von der Geburt sagt es nicht.
 
@@ -20,7 +20,7 @@ Das Kind wird aus einer Trauer geboren. Der erste Sohn ist tot; [[Dāwid]] trös
 
 ==Wer gibt ihm den Namen?== Der Text schreibt ==er nannte== (ויקרא), und die Lesetradition lässt ==sie nannte== sprechen (וַתִּקְרָא). Die Handschrift bewahrt beides: Die geschriebenen Konsonanten sagen *er*, die am Rand vermerkte Lesung sagt *sie*. Die ONT wählt nicht an ihrer Stelle.
 
-Dann der kürzeste Satz: ==und **YHWH** liebte ihn==. **YHWH** schickt [[Natan-le-naviʾ|Nāthān]], und der gibt ihm einen zweiten Namen, *Yədīdəyāh* (*Yədīdəyāh* / יְדִידְיָהּ) — ==von Yāh geliebt== (12:25). Das Korpus wird ihn nie wieder verwenden.
+Dann der kürzeste Satz: ==und **YHWH** liebte ihn==. **YHWH** schickt [[Natan-le-naviʾ|Nāthān]], und der gibt ihm einen zweiten Namen, *YədīdəYāh* (*YədīdəYāh* / יְדִידְיָהּ) — ==von Yāh geliebt== (12:25). Das Korpus wird ihn nie wieder verwenden.
 
 ## Worum er bittet
 
@@ -28,7 +28,7 @@ Er ist jung, und er ist König. In [[Givʿōn]] spricht **YHWH** nachts im Traum
 
 Zwei Frauen kommen zu ihm, mit einem lebenden und einem toten Kind. Jede sagt: Das lebende ist meins. Er verlangt ein Schwert und befiehlt, das Kind in zwei Teile zu schneiden. Die eine schreit auf, weil ==ihr Innerstes für ihren Sohn brennt==: Gebt es ihr, aber tötet es nicht (3:26).
 
-Ganz [[Yisraʾel|Yisřāʾél]] erfährt davon und sieht, ==dass die **ḥokhmāh** von **ʾĔlohīm** in ihm ist, um den **mishpāt** zu tun== (3:28). Die **ḥokhmāh** ist hier kein Wissen: Sie ist ==das, was ein Urteil ans Ziel bringt==.
+Ganz [[Yisraʾel|YisřāʾÉl]] erfährt davon und sieht, ==dass die **ḥokhmāh** von **ʾĔlohīm** in ihm ist, um den **mishpāt** zu tun== (3:28). Die **ḥokhmāh** ist hier kein Wissen: Sie ist ==das, was ein Urteil ans Ziel bringt==.
 
 ## Das Haus, das er baut
 
@@ -42,11 +42,11 @@ Die **malkāh** von [[Shevaʾ|Shəvāʾ]] hört von ihm und kommt, um ihn mit R�
 
 Als er alt ist, ==wenden seine **nāshīm** seinen **lévāv** ab==, hin zu anderen **ʾĕlohīm**. Er baut eine Kulthöhe für [[Kemosh|Kəmōsh]], den Gott von [[Mōʾāv]], und für [[Molèkh]], den von [[ʿAmmōn]], auf dem Berg gegenüber von [[Yerushalayim|Yəřūshālayim]] (*1. Könige* 11:7); er folgt [[ʿAshtoret|ʿAshtořèth]] und [[Milkom]] (11:5). Da sagt der Text: ==Sein **lévāv** war nicht *shālém* mit **YHWH**==, wie es der von [[Dāwid]] gewesen war (11:4). *Shālém* — ganz — ==ist die Wurzel seines eigenen Namens==. Der Text hebt es nicht hervor; er schreibt es.
 
-Nach ihm zerreißt die **mamlākhāh**. [[ʾĂḥiyyāh]], der **nāvīʾ**, zerreißt seinen neuen Mantel in zwölf Stücke und gibt [[Yarovʿam|Yāřovʿām]] zehn davon (11:29-31).
+Nach ihm zerreißt die **mamlākhāh**. [[ʾĂḥiYYāh]], der **nāvīʾ**, zerreißt seinen neuen Mantel in zwölf Stücke und gibt [[Yarovʿam|Yāřovʿām]] zehn davon (11:29-31).
 
 ## Was man ihm zuschreibt
 
-*Mishlé* beginnt mit ==den Sprüchen von Shəlomoh, Sohn von [[Dawid|Dāwid]]== (*Sprichwörter* 1:1), und einen Teil davon haben die Leute von [[Ḥizqiyyāhū]] abgeschrieben (25:1). Das Hohelied heißt ==von Shəlomoh== (*Hoheslied* 1:1), und zwei Psalmen tragen seinen Namen (*Psalmen* 72 und 127). [[Qohelet|Qohèlèth]] nennt sich ==Sohn von [[Dawid|Dāwid]], König in [[Yerushalayim|Yəřūshālayim]]== (*Kohelet* 1:1). ==Er sagt seinen Namen nicht.== Die Überlieferung hat ihn als Shəlomoh gelesen; der Text nennt ihn nicht.
+*Mishlé* beginnt mit ==den Sprüchen von Shəlomoh, Sohn von [[Dawid|Dāwid]]== (*Sprichwörter* 1:1), und einen Teil davon haben die Leute von [[ḤizqiYYāhū]] abgeschrieben (25:1). Das Hohelied heißt ==von Shəlomoh== (*Hoheslied* 1:1), und zwei Psalmen tragen seinen Namen (*Psalmen* 72 und 127). [[Qohelet|Qohèlèth]] nennt sich ==Sohn von [[Dawid|Dāwid]], König in [[Yerushalayim|Yəřūshālayim]]== (*Kohelet* 1:1). ==Er sagt seinen Namen nicht.== Die Überlieferung hat ihn als Shəlomoh gelesen; der Text nennt ihn nicht.
 
 ## In den Bəsōřōth
 
@@ -64,7 +64,7 @@ Der Name wird gebeugt, und zwar auf zwei Arten: „von Shəlomoh“ heißt in de
 
 ## Siehe auch
 
-Das Haus: [[Dāwid]], der Vater, [[Bat-Shevaʿ|Bath-Shèvaʿ]], die Mutter, [[ʾĂdoniyyāh]], der Bruder, der König werden wollte.
+Das Haus: [[Dāwid]], der Vater, [[Bat-Shevaʿ|Bath-Shèvaʿ]], die Mutter, [[ʾĂdoniYYāh]], der Bruder, der König werden wollte.
 
 Wer ihn salbt: [[Natan-le-naviʾ|Nāthān]], an der Quelle des [[Gīḥōn]] (*1. Könige* 1:38).
 
@@ -72,7 +72,7 @@ Die Orte: [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Was e
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 293-mal, davon 158-mal in *1. Könige* und 85-mal in *2. Chronik*. *Yədīdəyāh* steht dort nur einmal.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 293-mal, davon 158-mal in *1. Könige* und 85-mal in *2. Chronik*. *YədīdəYāh* steht dort nur einmal.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/solomon), 2. Aufl., 2007, im Artikel „Solomon“: die beiden Namen des Kindes, die Übersetzungen mit „sie nannte“ und die phönizischen Namen, die genauso gebaut sind.
 - [„Solomon“, *Abarim Publications*](https://abarim-publications.com/Meaning/Solomon.html), für die Lesart mit *shillém*; sie ist ein Vorschlag, keine Gewissheit.
 - ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 12-mal.
@@ -82,3 +82,5 @@ Die Orte: [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Was e
 8010 · שְׁלֹמֹה
 G4672 · Σολομών
 G4672 · Σολομῶν
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Una orden que viene de una mujer
 
-Desde hace veinte años, [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** de [[Kenaʿan|Kənaʿan]], oprime a los hijos de [[Yisraʾel|Yisřāʾél]]. Tiene novecientos carros de hierro. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] es el **sař** de su ejército, su comandante.
+Desde hace veinte años, [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** de [[Kenaʿan|Kənaʿan]], oprime a los hijos de [[Yisraʾel|YisřāʾÉl]]. Tiene novecientos carros de hierro. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] es el **sař** de su ejército, su comandante.
 
 [[Devorah|Dəvōřāh]] lleva la palabra de **YHWH** y resuelve los asuntos del pueblo, sentada bajo una palmera. Hace venir a Bāřāq de [[Qedesh-de-Naftali|Qèdèsh]], una ciudad de la tribu de [[Naftali|Naftālī]]. **YHWH** le manda tomar diez mil hombres y subir a la montaña de [[Tavor|Tāvōř]]. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] vendrá al torrente de [[Qishon|Qīshōn]] con sus carros, y será entregado en sus manos (*Jueces* 4:6-7).
 
@@ -59,3 +59,5 @@ Su casa: [[ʾAvinoʿam|ʾĂvīnoʿam]], su padre.
 
 1301 · בָּרָק
 G913 · Βαράκ
+
+Nature : personne

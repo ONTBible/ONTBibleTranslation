@@ -17,7 +17,7 @@
 
 ### 等一个人
 
-百姓等着 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°），奇怪他在圣殿里耽搁了那么久（*路加福音* 1:21）。[[Kornelios|Kornēlios]]（科洱内¯利欧斯）等着 [[Kefaʾ|Kéfāʾ]]（凯法¯′）和同他来的人，亲戚朋友都已经请到了家里（*使徒行传* 10:24）。
+百姓等着 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°），奇怪他在圣殿里耽搁了那么久（*路加福音* 1:21）。[[Kornelios|Kornēlios]]（科洱内¯利欧斯）等着 [[Kefaʾ|Kéfāʾ]]（凯法¯′）和同他来的人，亲戚朋友都已经请到了家里（*使徒行传* 10:24）。
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）从监牢里托人问 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）：“*要来的那一位是你吗？还是我们该* prosdokōmen *另一位？*”（*马太福音* 11:3）
 

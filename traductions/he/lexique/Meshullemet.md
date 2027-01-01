@@ -37,3 +37,5 @@
 ## Source
 
 4922 · מְשֻׁלֶּמֶת
+
+Nature : personne

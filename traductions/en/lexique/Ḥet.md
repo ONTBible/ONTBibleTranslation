@@ -27,7 +27,7 @@ And so ==the man to whom the whole land is promised buys only a tomb in it==. It
 
 [[ʿEsaw|ʿÉsāw]], for his part, marries among them (*Genesis* 26:34). His mother cannot bear it any longer: “*I am disgusted with living, because of the daughters of Ḥéth*” (*Genesis* 27:46). The next chapter calls them “*daughters of [[Kenaʿan|Kənaʿan]]*” (*Genesis* 28:1). For the story, it is all one.
 
-We will find some [[Ḥitti|Ḥittī]] even in [[Dawid|Dāwid]]'s army: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], the husband of Bath-shèvaʿ, is one (*2 Samuel* 11:3).
+We will find some [[Ḥitti|Ḥittī]] even in [[Dawid|Dāwid]]'s army: [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], the husband of Bath-shèvaʿ, is one (*2 Samuel* 11:3).
 
 ## See also
 
@@ -42,3 +42,5 @@ His house: [[Kenaʿan|Kənaʿan]] his father, [[Ḥām]] his grandfather, [[Tsid
 ## Source
 
 2845 · חֵת
+
+Nature : personne

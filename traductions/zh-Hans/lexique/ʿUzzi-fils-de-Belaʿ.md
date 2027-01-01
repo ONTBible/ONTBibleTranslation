@@ -14,7 +14,7 @@
 
 ## 名字几乎一样的两兄弟
 
-ʿUzzī（伍兹济¯）是 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）的第二个儿子。第三个叫 [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）：是同一个词，后面再加上帝的名字（*历代志上* 7:7）。他们家属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，有 22034 名战士。
+ʿUzzī（伍兹济¯）是 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）的第二个儿子。第三个叫 [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（伍兹济¯埃勒）：是同一个词，后面再加上帝的名字（*历代志上* 7:7）。他们家属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，有 22034 名战士。
 
 往上几行，另一个 [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）是 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）一个家族的首领（*历代志上* 7:2）。
 
@@ -22,13 +22,13 @@
 
 家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|YədaʿYāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī（伍兹济¯），Buqqī（布刻季¯）的儿子]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī（伍兹济¯），Bānī（巴¯尼¯）的儿子]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī（伍兹济¯），Mikhřī（米赫哩¯）的儿子]]
@@ -47,3 +47,5 @@
 — · עֻזִּי
 
 叫这个名字的不止一个人；编号 5813 是他们共用的。
+
+Nature : personne

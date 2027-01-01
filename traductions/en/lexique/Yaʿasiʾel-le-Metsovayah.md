@@ -1,4 +1,4 @@
-# Yaʿăsīʾél, the Mətsovāyāh
+# YaʿăsīʾÉl, the Mətsovāyāh
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) means “**ʾÉl** makes”, God acts. It comes from the verb *ʿāsāh*, “to make”.
+(*YaʿăsīʾÉl* / יַעֲשִׂיאֵל) means “**ʾÉl** makes”, God acts. It comes from the verb *ʿāsāh*, “to make”.
 
 ## The very last name
 
-The list of [[Dawid|Dāwid]]'s strong men begins with [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] and his spear. It ends with Yaʿăsīʾél (*1 Chronicles* 11:47). He is the only one of the three men in the verse to have a byname, “*ha-[[Metsovayah|Mətsovāyāh]]*”. The word is obscure. Some have looked in it for the name of [[Tsovah|Tsovāh]], a country in the north. Nothing is certain.
+The list of [[Dawid|Dāwid]]'s strong men begins with [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] and his spear. It ends with YaʿăsīʾÉl (*1 Chronicles* 11:47). He is the only one of the three men in the verse to have a byname, “*ha-[[Metsovayah|Mətsovāyāh]]*”. The word is obscure. Some have looked in it for the name of [[Tsovah|Tsovāh]], a country in the north. Nothing is certain.
 
-Later, a [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commands the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 27:21). That one has a known father, [[ʾAvner|ʾAvnéř]].
+Later, a [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl]] commands the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 27:21). That one has a known father, [[ʾAvner|ʾAvnéř]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél, son of ʾAvnéř]]
+- [[Yaʿasiʾel-fils-d-ʾAvner|YaʿăsīʾÉl, son of ʾAvnéř]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · יַעֲשִׂיאֵל
 
 Several people bear this name; the number 3300 belongs to all of them.
+
+Nature : personne

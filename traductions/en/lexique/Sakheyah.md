@@ -31,3 +31,5 @@ Brothers: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Mesh
 ## Source
 
 7634 · שָׂכְיָה
+
+Nature : personne

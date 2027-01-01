@@ -36,3 +36,5 @@ Der Text nennt ihn „Vater“ von [[Makhbenah|Makhbénāh]] und von [[Givʿaʾ|
 ## Source
 
 7724 · שְׁוָא
+
+Nature : personne

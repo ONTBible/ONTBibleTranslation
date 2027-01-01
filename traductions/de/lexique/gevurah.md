@@ -21,7 +21,7 @@ Das Wort kommt von **gāvař**, die Oberhand gewinnen. Der **gibbōř** ist der 
 
 ## Ein Wort für die Annalen
 
-Wenn eine Herrschaft endet, verweist das Buch der Könige auf Archive. Bei zehn Königen nennt es ihre **gəvūřāh**, ihre großen Taten, und manchmal wird es genauer: „*wie er Krieg führte*“ (*2. Könige* 14:28). Bei [[Ḥizqiyyahu|Ḥizqiyyāhū]] geht es um etwas anderes: „*seine ganze **gəvūřāh**, und wie er das Becken und den Kanal machte und das Wasser in die Stadt leitete*“ (*2. Könige* 20:20).
+Wenn eine Herrschaft endet, verweist das Buch der Könige auf Archive. Bei zehn Königen nennt es ihre **gəvūřāh**, ihre großen Taten, und manchmal wird es genauer: „*wie er Krieg führte*“ (*2. Könige* 14:28). Bei [[Ḥizqiyyahu|ḤizqiYYāhū]] geht es um etwas anderes: „*seine ganze **gəvūřāh**, und wie er das Becken und den Kanal machte und das Wasser in die Stadt leitete*“ (*2. Könige* 20:20).
 
 Ein Weiser hat gesehen, wo diese Kraft endet. Eine kleine Stadt, wenige Männer darin; ein großer König belagert sie. Ein Armer rettet sie durch seine **ḥokhmāh**, und niemand erinnert sich an ihn. „*Besser die **ḥokhmāh** als die **gəvūřāh***“, folgert der Weise, und er fügt hinzu, dass die **ḥokhmāh** des Armen verachtet wird (*Kohelet* 9:14-16).
 
@@ -45,7 +45,7 @@ Und als dieses Volk Pferde und Bündnisse sucht, antwortet ihm **YHWH**:
 
 So steht es in *Jesaja* 30:15. ==Die Kraft liegt da, wo niemand sie suchen würde: bei Menschen, die nicht mehr rennen.== Der nächste Vers bringt die Antwort: Nein, wir fliehen auf Pferden.
 
-„*Der **gibbōř** soll sich nicht seiner **gəvūřāh** rühmen*“, sagt [[Yirmeyahu|Yiřməyāhū]] (*Jeremia* 9:22 (9:23)). Wenn er sich schon rühmen will, dann dafür, dass er den kennt, der den **ḥèsèd**, den **mishpāt** und die **tsədāqāh** tut.
+„*Der **gibbōř** soll sich nicht seiner **gəvūřāh** rühmen*“, sagt [[Yirmeyahu|YiřməYāhū]] (*Jeremia* 9:22 (9:23)). Wenn er sich schon rühmen will, dann dafür, dass er den kennt, der den **ḥèsèd**, den **mishpāt** und die **tsədāqāh** tut.
 
 ## Im Plural: was sie getan hat
 
@@ -66,7 +66,7 @@ Daher kommt der Name, den die ONT der Apostelgeschichte gibt: *Gəvūřōth ha-N
 
 ## Formes
 
-gəvūřāh · gəvūřōth
+gəvūřāh
 
 ## Source
 

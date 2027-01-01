@@ -18,7 +18,7 @@ The Arameans enter the archives at the end of the second millennium BCE. A king 
 
 The Bible remembers them as relatives. ʾĂřām is a son of [[Shem-fils-de-Noaḥ|Shém]] (Genesis 10:22). It is in [[Paddan-ʾAram|Paddan ʾĂřām]] that [[Yitsḥaq|Yitsḥāq]] takes a wife, and then [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (Genesis 25:20 and 28:2).
 
-And the man of [[Yisraʾel|Yisřāʾél]] who brings his first fruits to the Temple must say: “*my father was* ==a wandering Aramean==” (Deuteronomy 26:5). The Hebrew word *ʾovéd* also means “who is lost”, “close to perishing”, and readers hesitate. The owner of a field remembers before **YHWH** that he comes from people without a field.
+And the man of [[Yisraʾel|YisřāʾÉl]] who brings his first fruits to the Temple must say: “*my father was* ==a wandering Aramean==” (Deuteronomy 26:5). The Hebrew word *ʾovéd* also means “who is lost”, “close to perishing”, and readers hesitate. The owner of a field remembers before **YHWH** that he comes from people without a field.
 
 ## The language that passes through walls
 
@@ -46,7 +46,7 @@ His sons: [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]], [[Mash]].
 
 Two other people bear it.
 
-- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, son of Qəmūʾél]]
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, son of QəmūʾÉl]]
 - [[ʾAram-fils-de-Shomer|ʾĂřām, son of Shōméř]]
 
 ## How we know this
@@ -61,3 +61,5 @@ Two other people bear it.
 
 758 · אֲרָם
 G4947 · Συρία
+
+Nature : personne · peuple

@@ -19,13 +19,13 @@ El narrador no condena, no excusa. ==Cuenta, y da los nombres.== El que elige la
 
 ## El vecino de enfrente
 
-El niño se convierte en un pueblo, instalado al oriente del mar de la Sal. Con [[Yisraʾel|Yisřāʾél]], la historia está entremezclada:
+El niño se convierte en un pueblo, instalado al oriente del mar de la Sal. Con [[Yisraʾel|YisřāʾÉl]], la historia está entremezclada:
 
 - **YHWH** prohíbe atacarlo, porque ha dado ese país «*a los hijos de [[Lōt]]*» (*Deuteronomio* 2:9);
-- un rey de Mōʾāv domina a [[Yisraʾel|Yisřāʾél]] dieciocho años (*Jueces* 3:14);
+- un rey de Mōʾāv domina a [[Yisraʾel|YisřāʾÉl]] dieciocho años (*Jueces* 3:14);
 - [[Dawid|Dāwid]], cuando huye, confía a su padre y a su madre al rey de Mōʾāv (*1 Samuel* 22:3).
 
-Mōʾāv también habló, con su propia voz. ==Una gran piedra grabada por su rey [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== cuenta cómo le recuperó sus ciudades a [[Yisraʾel|Yisřāʾél]], en el siglo IX antes de nuestra era. Está en el Louvre. Su lengua es pariente cercana del hebreo.
+Mōʾāv también habló, con su propia voz. ==Una gran piedra grabada por su rey [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== cuenta cómo le recuperó sus ciudades a [[Yisraʾel|YisřāʾÉl]], en el siglo IX antes de nuestra era. Está en el Louvre. Su lengua es pariente cercana del hebreo.
 
 Y además está [[Rut|Řūth]]. Es de Mōʾāv, sigue a su suegra hasta [[Beit-Leḥem|Béth Lèḥèm]], y su hijo será ==el abuelo de [[Dawid|Dāwid]]== (*Rut* 4:17).
 
@@ -46,3 +46,5 @@ Los que vivían allí antes que él: los [[ʾÉmīm]].
 ## Source
 
 4124 · מוֹאָב
+
+Nature : personne · peuple · lieu

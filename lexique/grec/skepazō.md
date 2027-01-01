@@ -10,7 +10,7 @@
 
 Une couverture sur quelqu'un, un abri contre la chaleur, une armure sur le corps : couvrir pour mettre à l'abri, c'est (*skepazō* / σκεπάζω). Le verbe s'emploie aussi pour un homme puissant qui en protège un autre.
 
-**ʾĔlohīm** a fait chercher dans le Jardin trois draps de lin fin et de soie. Il dit à [[Mikhaʾel|Mīkhāʾél]] et à trois autres **malʾākhīm** : « Couvrez *avec les draps le corps* d'[[ʾadam|ʾĀdām]] » (*Apocalypse de Moïse*, chapitre 40). Ils doivent aussi verser sur lui une huile parfumée. On apporte ensuite le corps de [[Hevel|Hèvèl]], et d'autres draps servent pour lui.
+**ʾĔlohīm** a fait chercher dans le Jardin trois draps de lin fin et de soie. Il dit à [[Mikhaʾel|MīkhāʾÉl]] et à trois autres **malʾākhīm** : « Couvrez *avec les draps le corps* d'[[ʾadam|ʾĀdām]] » (*Apocalypse de Moïse*, chapitre 40). Ils doivent aussi verser sur lui une huile parfumée. On apporte ensuite le corps de [[Hevel|Hèvèl]], et d'autres draps servent pour lui.
 
 ## D'où nous le savons
 

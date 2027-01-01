@@ -32,7 +32,7 @@ Todo va a mezclarse, el agua de arriba y el agua de abajo. Los animales suben a 
 
 ## En la mesa y en el campo
 
-Las listas de animales permitidos y prohibidos usan la palabra para las aves y los saltamontes: tal halcón «*y su clase*», tal saltamontes «*y su clase*» (Levítico 11:14 y 11:22). [[Yeḥezqeʾl|Yəḥèzqéʾl]] la usa para los peces de un mar Muerto sanado, tan variados como los del Mar Grande (Ezequiel 47:10).
+Las listas de animales permitidos y prohibidos usan la palabra para las aves y los saltamontes: tal halcón «*y su clase*», tal saltamontes «*y su clase*» (Levítico 11:14 y 11:22). [[Yeḥezqeʾl|YəḥèzqÉʾl]] la usa para los peces de un mar Muerto sanado, tan variados como los del Mar Grande (Ezequiel 47:10).
 
 Una ley vecina pide no cruzar dos especies de ganado, ni sembrar dos semillas en el mismo campo (Levítico 19:19). Emplea otra palabra, *kilʾayim*, «dos juntos». Ramban, en el siglo XIII, la explica con nuestro estribillo: cada ser vivo fue hecho *según su clase*, y el que los cruza cambia la obra del comienzo.
 

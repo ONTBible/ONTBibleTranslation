@@ -22,7 +22,7 @@ In the next verse, a son of [[Bekher-fils-de-Binyamin|Bèkhèř]], [[Belaʿ-fils
 
 House: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the father.
 
-Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] and [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## The same name
 
@@ -32,8 +32,8 @@ Six other people bear it.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, son of Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, son of Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, son of Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, son of ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, overseer under Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, son of ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Six other people bear it.
 — · יְרִימוֹת
 
 Several people bear this name; the number 3406 belongs to all of them.
+
+Nature : personne

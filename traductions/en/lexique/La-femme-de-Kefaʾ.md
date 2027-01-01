@@ -15,3 +15,5 @@ She reappears years later, in a letter from [[Shaʾul-de-Tarsos|Shāʾūl]] to t
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

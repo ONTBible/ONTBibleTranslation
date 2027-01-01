@@ -49,3 +49,5 @@ Smurna（ㇲムㇽナ′）は、[[Asia]]（アスィア′）の大きな港の
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

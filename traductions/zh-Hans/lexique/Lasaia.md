@@ -35,3 +35,5 @@ Lasaia 在 [[Krete|Krētē]]（克唻¯泰¯）的南岸。别的古代作者，
 ## Source
 
 G2996 · Λασαία
+
+Nature : lieu

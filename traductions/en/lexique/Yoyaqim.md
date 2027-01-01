@@ -17,9 +17,9 @@
 
 ## A time that bears his name
 
-Yet a whole list is dated by him. “*In the days of Yōyāqīm*”, each family of **kohănīm** has a new head, and the book names them one after another (*Nehemiah* 12:12). [[Merayah|Məřāyāh]] and [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] are the first. The fathers had come back from [[Bavel|Bāvèl]], and now it is the sons who serve.
+Yet a whole list is dated by him. “*In the days of Yōyāqīm*”, each family of **kohănīm** has a new head, and the book names them one after another (*Nehemiah* 12:12). [[Merayah|Məřāyāh]] and [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]] are the first. The fathers had come back from [[Bavel|Bāvèl]], and now it is the sons who serve.
 
-Further down, the book brings his days close to those of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] the governor and [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the scribe (*Nehemiah* 12:26). His son, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], succeeds him.
+Further down, the book brings his days close to those of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] the governor and [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the scribe (*Nehemiah* 12:26). His son, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], succeeds him.
 
 ## See also
 
@@ -35,3 +35,5 @@ Son: [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]].
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

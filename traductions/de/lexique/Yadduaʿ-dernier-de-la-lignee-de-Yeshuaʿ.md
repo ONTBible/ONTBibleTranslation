@@ -27,7 +27,7 @@ Das Haus: [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יַדּוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3037 gehört ihnen allen.
+
+Nature : personne

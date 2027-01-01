@@ -19,7 +19,7 @@
 
 Die Eltern: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], der Vater, und [[Reʾumah|Řəʾūmāh]], die Mutter.
 
-Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Taḥash-fils-de-Naḥor|Taḥash]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Taḥash-fils-de-Naḥor|Taḥash]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Q
 ## Source
 
 1514 · גַּחַם
+
+Nature : personne

@@ -21,7 +21,7 @@ Als der Krieg gegen die [[Pelishtim|Pəlishtīm]] ausbricht, ziehen die drei äl
 
 Das Haus: [[Yishai|Yishay]], der Vater.
 
-Die Geschwister: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] und [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Die Geschwister: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] und [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Geschwister: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[
 ## Source
 
 7288 · רַדַּי
+
+Nature : personne

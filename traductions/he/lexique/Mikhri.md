@@ -28,3 +28,5 @@
 ## Source
 
 4381 · מִכְרִי
+
+Nature : personne

@@ -22,7 +22,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, no le da una correspo
 
 A alguien se lo puede sorprender en un *paraptōma*. [[Shaʾul-de-Tarsos|Shāʾūl]] pide entonces enderezar a esa persona «*con una* **řūaḥ** *de dulzura*» (*Gálatas* 6:1). Y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une dos gestos: «*si ustedes les perdonan a los hombres sus* paraptōmata, *su Padre del* **shāmayim** *también los perdonará a ustedes*» (*Mateo* 6:14).
 
-Nueve de los diecinueve usos están en la carta a los Romanos. A propósito de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] pregunta en ella: «*¿tropezaron para caer? ¡De ninguna manera! Pero por su* paraptōmati, *la liberación les llega a los* **gōyim**» (*Romanos* 11:11).
+Nueve de los diecinueve usos están en la carta a los Romanos. A propósito de [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] pregunta en ella: «*¿tropezaron para caer? ¡De ninguna manera! Pero por su* paraptōmati, *la liberación les llega a los* **gōyim**» (*Romanos* 11:11).
 
 ## Cómo lo sabemos
 

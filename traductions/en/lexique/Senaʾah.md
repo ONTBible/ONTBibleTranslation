@@ -18,15 +18,15 @@ The list of the return from [[Bavel|Bāvèl]] counts “*the sons of Sənāʾāh
 
 ## The Fish Gate
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the sons of Sənāʾāh work on the wall of [[Yerushalayim|Yəřūshālayim]]. They build the Fish Gate. They set the beams in place, then the doors, the bolts and the bars (*Nehemiah* 3:3).
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the sons of Sənāʾāh work on the wall of [[Yerushalayim|Yəřūshālayim]]. They build the Fish Gate. They set the beams in place, then the doors, the bolts and the bars (*Nehemiah* 3:3).
 
 ## A name among the sons of Binyāmin
 
-Two men of the tribe of [[Binyamin|Binyāmin]] are linked to an almost identical name, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] is one of them (*1 Chronicles* 9:7). The other, [[Yehudah-second-sur-la-ville|Yəhūdāh]], is second in charge of the city (*Nehemiah* 11:9). We do not know whether Sənāʾāh and Sənūʾāh are the same name.
+Two men of the tribe of [[Binyamin|Binyāmin]] are linked to an almost identical name, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|HōdawYāh]] is one of them (*1 Chronicles* 9:7). The other, [[Yehudah-second-sur-la-ville|Yəhūdāh]], is second in charge of the city (*Nehemiah* 11:9). We do not know whether Sənāʾāh and Sənūʾāh are the same name.
 
 ## See also
 
-Children: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] and [[Yehudah-second-sur-la-ville|Yəhūdāh]].
+Children: [[Hodawyah-pere-de-Meshullam|HōdawYāh]] and [[Yehudah-second-sur-la-ville|Yəhūdāh]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Children: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] and [[Yehudah-second-sur-la-
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

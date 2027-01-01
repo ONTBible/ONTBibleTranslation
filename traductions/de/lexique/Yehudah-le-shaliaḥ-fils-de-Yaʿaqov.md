@@ -71,3 +71,5 @@ G2455 · Ἰούδας
 G2280 · Θαδδαῖος
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

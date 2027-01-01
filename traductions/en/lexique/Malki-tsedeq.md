@@ -65,3 +65,5 @@ His city: [[Shālém]].
 G3198 · Μελχισέδεκ
 
 The name is written in two words, but the dictionaries count it as a single name, with a single number (*Genesis* 14:18).
+
+Nature : personne

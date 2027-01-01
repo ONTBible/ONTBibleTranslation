@@ -27,3 +27,5 @@ Años más tarde, en [[Kaisareia-au-bord-de-la-mer|Kaisareia]], toma el cinturó
 G13 · Ἅγαβος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἄγαβος.
+
+Nature : personne

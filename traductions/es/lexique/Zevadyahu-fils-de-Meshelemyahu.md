@@ -1,4 +1,4 @@
-# Zəvadyāhū, hijo de Məshèlèmyāhū
+# ZəvadYāhū, hijo de MəshèlèmYāhū
 
 ## Pronunciación
 
@@ -11,24 +11,24 @@
 
 ## El **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) significa «Yāhū ha hecho un don». *Yāhū* es una forma corta de **YHWH**.
+(*ZəvadYāhū* / זְבַדְיָהוּ) significa «Yāhū ha hecho un don». *Yāhū* es una forma corta de **YHWH**.
 
 ## Guardar una puerta
 
-Un portero del santuario duerme muy cerca, por la noche. Tiene la llave. Abre cada mañana (*1 Crónicas* 9:27). Es el oficio de la familia de [[Qoraḥ|Qořaḥ]], donde nació Zəvadyāhū. Es el tercero de los siete hijos de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Crónicas* 26:2). Su casa guarda el lado del oriente, allí donde sale el sol.
+Un portero del santuario duerme muy cerca, por la noche. Tiene la llave. Abre cada mañana (*1 Crónicas* 9:27). Es el oficio de la familia de [[Qoraḥ|Qořaḥ]], donde nació ZəvadYāhū. Es el tercero de los siete hijos de [[Meshelemyahu|MəshèlèmYāhū]] (*1 Crónicas* 26:2). Su casa guarda el lado del oriente, allí donde sale el sol.
 
 ## Ver también
 
-Su casa: [[Meshelemyahu|Məshèlèmyāhū]], su padre.
+Su casa: [[Meshelemyahu|MəshèlèmYāhū]], su padre.
 
-Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] y [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] y [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī enviado por Yəhōshāfāt]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, hijo de Yishmāʿéʾl]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī enviado por Yəhōshāfāt]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, hijo de YishmāʿÉʾl]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · זְבַדְיָהוּ
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-En el desierto, una mañana, el suelo está cubierto de algo fino. Los hijos de [[Yisraʾel|Yisřāʾél]] se preguntan: «*mān hūʾ*», «¿qué es?», porque «*no sabían lo que era*» (*Éxodo* 16:15). Lo llaman (*mān* / מָן | *manna* / μάννα). El griego conservó la palabra sin traducirla.
+En el desierto, una mañana, el suelo está cubierto de algo fino. Los hijos de [[Yisraʾel|YisřāʾÉl]] se preguntan: «*mān hūʾ*», «¿qué es?», porque «*no sabían lo que era*» (*Éxodo* 16:15). Lo llaman (*mān* / מָן | *manna* / μάννα). El griego conservó la palabra sin traducirla.
 
 Ya tenía un *manna* propio: el polvo, los pequeños granos del incienso. Las dos palabras se parecen, pero la del desierto viene del hebreo.
 

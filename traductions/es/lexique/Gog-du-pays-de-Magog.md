@@ -10,15 +10,15 @@
 
 ## El ejército que viene como una nube
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] vive exiliado en [[Bavel|Bāvèl]]. Recibe una visión. En ella, Gōg manda sobre [[Meshekh|Mèshèkh]] y [[Tuval|Tūvāl]], dos pueblos lejanos. Con él marchan [[Paras|Pāřas]], [[Koush|Kūsh]], [[Put|Pūt]], [[Gomer|Gomèř]] y [[Togarmah|la casa de Togařmāh]], «*caballos y jinetes*» (*Ezequiel* 38:4-6).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] vive exiliado en [[Bavel|Bāvèl]]. Recibe una visión. En ella, Gōg manda sobre [[Meshekh|Mèshèkh]] y [[Tuval|Tūvāl]], dos pueblos lejanos. Con él marchan [[Paras|Pāřas]], [[Koush|Kūsh]], [[Put|Pūt]], [[Gomer|Gomèř]] y [[Togarmah|la casa de Togařmāh]], «*caballos y jinetes*» (*Ezequiel* 38:4-6).
 
-Viene del fondo del septentrión contra [[Yisraʾel|Yisřāʾél]], gente tranquila, que vive sin muros, sin cerrojos y sin puertas. Cree que la presa es fácil: «*Vendrás como una nube para cubrir el país*» (*Ezequiel* 38:9-11).
+Viene del fondo del septentrión contra [[Yisraʾel|YisřāʾÉl]], gente tranquila, que vive sin muros, sin cerrojos y sin puertas. Cree que la presa es fácil: «*Vendrás como una nube para cubrir el país*» (*Ezequiel* 38:9-11).
 
 Pero **YHWH** dice que es él quien lo hace venir: «*Pondré garfios en tus mandíbulas*» (*Ezequiel* 38:4). La tierra tiembla, caen el granizo y el fuego (*Ezequiel* 38:19-22).
 
 ## Siete años de leña, siete meses de tumbas
 
-Gōg cae en las montañas de [[Yisraʾel|Yisřāʾél]] (*Ezequiel* 39:4). Entonces los habitantes salen de sus ciudades y recogen las armas. ==Con ellas hacen fuego durante siete años, sin cortar un solo árbol== (*Ezequiel* 39:9-10).
+Gōg cae en las montañas de [[Yisraʾel|YisřāʾÉl]] (*Ezequiel* 39:4). Entonces los habitantes salen de sus ciudades y recogen las armas. ==Con ellas hacen fuego durante siete años, sin cortar un solo árbol== (*Ezequiel* 39:9-10).
 
 Hacen falta siete meses para enterrar a los muertos. El valle se llamará *Gé Hămōn Gōg*, «el valle de la multitud de Gōg» (*Ezequiel* 39:11-12).
 
@@ -30,11 +30,11 @@ La visión no da ninguna fecha. Habla de «el fin de los años» (*Ezequiel* 38:
 
 El Nuevo Testamento lo llama (*Gōg* / Γώγ), en *Apocalipsis* 20:8. El griego tiene una letra para cada sonido de (*Gōg* / גּוֹג), y el nombre pasa sin cambiar.
 
-Lo que cambia es la frase. En *Yəḥèzqéʾl*, Gōg es un jefe y [[Magog|Māgōg]] una tierra. El *Apocalipsis* pone los dos nombres uno al lado del otro: «*Gōg y Māgōg*».
+Lo que cambia es la frase. En *YəḥèzqÉʾl*, Gōg es un jefe y [[Magog|Māgōg]] una tierra. El *Apocalipsis* pone los dos nombres uno al lado del otro: «*Gōg y Māgōg*».
 
 ## Ver también
 
-Su país: [[Magog|Māgōg]]. El que lo ve: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+Su país: [[Magog|Māgōg]]. El que lo ve: [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 Otro hombre lleva este nombre: [[Gog|Gōg]], de la familia de [[Reʾuven|Řəʾūvén]].
 
@@ -49,3 +49,5 @@ Otro hombre lleva este nombre: [[Gog|Gōg]], de la familia de [[Reʾuven|Řəʾ�
 
 1463 · גּוֹג
 G1136 · Γώγ
+
+Nature : personne

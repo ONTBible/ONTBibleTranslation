@@ -43,3 +43,5 @@ Der Stamm an dieser Küste: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Die andere
 
 5910 · עַכּוֹ
 G4424 · Πτολεμαΐς
+
+Nature : lieu

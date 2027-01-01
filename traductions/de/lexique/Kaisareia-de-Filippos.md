@@ -17,7 +17,7 @@ Sie liegt ganz im Norden des Landes, am Fuß des [[Ḥermon|Ḥèřmōn]]. Ganz 
 
 ## Die Frage unterwegs
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht mit seinen Jüngern zu den Dörfern der Umgebung. Unterwegs fragt er sie: „*Was sagen die Leute, wer ich bin?*“ Die einen sagen [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute untertauchte. Andere sagen [[ʾEliyyahu|ʾÉliyyāhū]].
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht mit seinen Jüngern zu den Dörfern der Umgebung. Unterwegs fragt er sie: „*Was sagen die Leute, wer ich bin?*“ Die einen sagen [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute untertauchte. Andere sagen [[ʾEliyyahu|ʾÉliYYāhū]].
 
 „*Und ihr, was sagt ihr, wer ich bin?*“ [[Kefaʾ|Kéfāʾ]] antwortet: ==„*Du bist der Gesalbte*“== (*Markus* 8:27-29). Der Gesalbte, das ist der König, auf den man wartet, der, auf den das Öl gegossen wurde.
 
@@ -36,3 +36,5 @@ Der ihr seinen Namen gibt: [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Der an
 
 G2542 · Καισάρεια
 G5376 · Φίλιππος
+
+Nature : lieu

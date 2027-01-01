@@ -13,7 +13,7 @@
 
 ## Una de las seis madres de Ḥèvřōn
 
-[[Dawid|Dāwid]] tiene seis hijos en [[Ḥevron|Ḥèvřōn]], y cada uno tiene una madre distinta. ʾĂvītāl es la quinta de esas mujeres. Su hijo es [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2 Samuel* 3:4).
+[[Dawid|Dāwid]] tiene seis hijos en [[Ḥevron|Ḥèvřōn]], y cada uno tiene una madre distinta. ʾĂvītāl es la quinta de esas mujeres. Su hijo es [[Shefatyah-fils-de-Dawid|ShəfatYāh]] (*2 Samuel* 3:4).
 
 Para las tres primeras madres, la lista añade un detalle: una ciudad, un antiguo marido, un padre que reina. Para ʾĂvītāl, solo escribe su nombre. *1 Crónicas* 3:3 lo repite sin añadir nada.
 
@@ -21,7 +21,7 @@ Para las tres primeras madres, la lista añade un detalle: una ciudad, un antigu
 
 Su **ʾīsh**: [[Dawid|Dāwid]].
 
-Su hijo: [[Shefatyah-fils-de-Dawid|Shəfatyāh]].
+Su hijo: [[Shefatyah-fils-de-Dawid|ShəfatYāh]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Su hijo: [[Shefatyah-fils-de-Dawid|Shəfatyāh]].
 ## Source
 
 37 · אֲבִיטָל
+
+Nature : personne

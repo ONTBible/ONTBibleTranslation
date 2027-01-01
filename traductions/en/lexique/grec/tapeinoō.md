@@ -14,7 +14,7 @@ Applied to someone, it means to humiliate, to put down. It is also said of fasti
 
 ### What the Hebrew put into it
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it first of all for (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), “to afflict”: 21 of the 55 uses compared. The Hebrew verb is harsh. It is the one that tells what the overseers of forced labor do to [[Yisraʾel|Yisřāʾél]] in [[Mitsrayim|Mitsřayim]] (*Exodus* 1:11). There, it is someone else who bends you down.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it first of all for (*ʿānāh* / עָנָה | *tapeinoō* / ταπεινόω), “to afflict”: 21 of the 55 uses compared. The Hebrew verb is harsh. It is the one that tells what the overseers of forced labor do to [[Yisraʾel|YisřāʾÉl]] in [[Mitsrayim|Mitsřayim]] (*Exodus* 1:11). There, it is someone else who bends you down.
 
 ### Lowering yourself
 

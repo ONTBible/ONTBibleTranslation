@@ -29,7 +29,7 @@ Das Wort entscheidet also nicht zwischen einem Menschen und einem Wesen von oben
 
 ### Wo das Griechische etwas verschoben hat
 
-An vier Stellen übersetzt *angeloi* ein ganz anderes Wort: *bəné*, ==die Söhne==. Dreimal in *ʾIyyōv*, für die Söhne von **ʾĔlohīm**, die vor **YHWH** treten (*Ijob* 1:6; 2:1) und bei der Gründung der **ʾèřèts** vor Freude jubeln (*Ijob* 38:7). Die vierte Stelle ist *Deuteronomium* 32:8. Der hebräische Text, den wir lesen, hat dort *bəné Yisřāʾél*, „die Söhne von Yisřāʾél“, und der griechische sagt „*die* angeloi *von* theos“. ==Ein hebräisches Fragment aus Qumran gibt dem Griechischen recht==: Dort steht „die Söhne von **ʾĔlohīm**“. Der Übersetzer hatte also wohl einen anderen Text vor Augen.
+An vier Stellen übersetzt *angeloi* ein ganz anderes Wort: *bəné*, ==die Söhne==. Dreimal in *ʾIyyōv*, für die Söhne von **ʾĔlohīm**, die vor **YHWH** treten (*Ijob* 1:6; 2:1) und bei der Gründung der **ʾèřèts** vor Freude jubeln (*Ijob* 38:7). Die vierte Stelle ist *Deuteronomium* 32:8. Der hebräische Text, den wir lesen, hat dort *bəné YisřāʾÉl*, „die Söhne von YisřāʾÉl“, und der griechische sagt „*die* angeloi *von* theos“. ==Ein hebräisches Fragment aus Qumran gibt dem Griechischen recht==: Dort steht „die Söhne von **ʾĔlohīm**“. Der Übersetzer hatte also wohl einen anderen Text vor Augen.
 
 Das Hebräische hielt hier zweierlei auseinander: Gesandte, bestimmt durch einen Auftrag, und Söhne, bestimmt durch ihre Zugehörigkeit. Das Griechische hat beide unter ein einziges Wort gestellt. Und als aus *angelos* das deutsche „Engel“ wurde, wurde daraus ==eine Art von Wesen==, eine himmlische Natur, wo das Hebräische eine Aufgabe nannte.
 
@@ -49,3 +49,4 @@ angelos · angelou · angelō · angelon · angeloi · angelōn · angelois · a
 
 G32 · ἄγγελος
 Thème : Temple et offrande
+

@@ -44,3 +44,5 @@ Malkī（玛勒基¯）是 [[Ianna]]（怡娅恩纳）的儿子，[[Lewi-fils-de
 G3197 · Μελχί
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

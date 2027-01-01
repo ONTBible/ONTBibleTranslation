@@ -45,3 +45,5 @@ Three other people bear it.
 ## Source
 
 1106 b · בֶּלַע
+
+Nature : lieu

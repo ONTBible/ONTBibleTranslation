@@ -14,11 +14,11 @@ Faced with something greater than himself, a person stops and does not dare. Tha
 
 ### Lip service
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up the words of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*It is in vain that they* sebontai *me, teaching as their teachings the commandments* of **ʾănāshīm**” (*Matthew* 15:9; *Mark* 7:7). The Hebrew of the verse speaks of **yiřʾāh**: their **yiřʾāh** toward **YHWH** is only a human commandment that has been learned (*Isaiah* 29:13). It does not say “in vain”: that comes from the Greek text.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up the words of [[Yeshaʿyahu|YəshaʿYāhū]]: “*It is in vain that they* sebontai *me, teaching as their teachings the commandments* of **ʾănāshīm**” (*Matthew* 15:9; *Mark* 7:7). The Hebrew of the verse speaks of **yiřʾāh**: their **yiřʾāh** toward **YHWH** is only a human commandment that has been learned (*Isaiah* 29:13). It does not say “in vain”: that comes from the Greek text.
 
 ### Those who venerate ʾĔlohīm
 
-The eight other uses are in Acts. Six times, the word refers to people, women and men, by what they venerate. [[Ludia]], a dealer in purple, is “sebomenē **ʾĔlohīm**” (*Acts of the Apostles* 16:14). In [[Thessalonike|Thessalonikē]], there is “*a great crowd of* sebomenōn [[Hellenes|Hellēnes]]” (*Acts of the Apostles* 17:4). They are usually taken to be **gōyim** drawn to the **ʾĔlohīm** of [[Yisraʾel|Yisřāʾél]]. But one verse speaks of “sebomenōn *proselytes*” (*Acts of the Apostles* 13:43), and the line between the two groups is not clear.
+The eight other uses are in Acts. Six times, the word refers to people, women and men, by what they venerate. [[Ludia]], a dealer in purple, is “sebomenē **ʾĔlohīm**” (*Acts of the Apostles* 16:14). In [[Thessalonike|Thessalonikē]], there is “*a great crowd of* sebomenōn [[Hellenes|Hellēnes]]” (*Acts of the Apostles* 17:4). They are usually taken to be **gōyim** drawn to the **ʾĔlohīm** of [[Yisraʾel|YisřāʾÉl]]. But one verse speaks of “sebomenōn *proselytes*” (*Acts of the Apostles* 13:43), and the line between the two groups is not clear.
 
 The same verb works for other forms of worship. In [[Efesos]], a silversmith is worried for [[Artemis|Artémis]], “*whom all* [[Asia]] *and the inhabited world* sebetai” (*Acts of the Apostles* 19:27).
 

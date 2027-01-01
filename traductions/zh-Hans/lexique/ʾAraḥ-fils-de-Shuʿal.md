@@ -22,14 +22,14 @@
 
 家人：父亲 [[ʿUllaʾ|ʿUllāʾ]]（伍勒拉¯′），也许是 [[Shuʿal|Shūʿāl]]（舒¯亚¯勒）。
 
-兄弟：[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]（哩茨雅¯′）。
+兄弟：[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（海恩尼¯埃勒）和 [[Ritsyaʾ|Řitsyāʾ]]（哩茨雅¯′）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ（阿¯喇合），第一批回归者中一个家族的祖先]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ（阿¯喇合），Shəkhanyāh（舍桦恩雅¯°）的父亲]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ（阿¯喇合），ShəkhanYāh（舍桦恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · אָרַח
 
 叫这个名字的不止一个人；编号 733 是他们共用的。
+
+Nature : personne

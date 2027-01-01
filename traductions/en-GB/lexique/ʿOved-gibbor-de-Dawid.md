@@ -24,8 +24,8 @@ Four other people bear it.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, son of ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, son of Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of Shəmaʿyāh]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařyāhū]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of ShəmaʿYāh]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Four other people bear it.
 — · עוֹבֵד
 
 Several people bear this name; the number 5744 belongs to all of them.
+
+Nature : personne

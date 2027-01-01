@@ -13,11 +13,11 @@
 
 ## 二つの一覧が分かれるところ
 
-Yōʿéd（ヨーʿエーㇳ゙）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の祖父で、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です（*ネヘミヤ記* 11:7）。*歴代誌*の書も、よく似た一覧の中に、[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の息子[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）を挙げています。けれどもそこでは、祖父の名は[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（ホーダゥヤー）です（*歴代誌上* 9:7）。同じ[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）で、別の先祖が選ばれたのでしょうか。それとも別の人なのでしょうか。本文は説明していません。Yōʿéd（ヨーʿエーㇳ゙）の名は、ほかのどこにも出てきません。
+Yōʿéd（ヨーʿエーㇳ゙）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の祖父で、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です（*ネヘミヤ記* 11:7）。*歴代誌*の書も、よく似た一覧の中に、[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の息子[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）を挙げています。けれどもそこでは、祖父の名は[[Hodawyah-pere-de-Meshullam|HōdawYāh]]（ホーダゥヤー）です（*歴代誌上* 9:7）。同じ[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]（サッル゚ーʾ）で、別の先祖が選ばれたのでしょうか。それとも別の人なのでしょうか。本文は説明していません。Yōʿéd（ヨーʿエーㇳ゙）の名は、ほかのどこにも出てきません。
 
 ## あわせて読む
 
-家：父[[Pedayah-fils-de-Qolayah|Pədāyāh]]（ペ˘ダーヤー）。
+家：父[[Pedayah-fils-de-Qolayah|PədāYāh]]（ペ˘ダーヤー）。
 
 息子：[[Meshullam-fils-de-Yoʿed|Məshullām]]（メ˘シュッラ゚ーㇺ）。
 
@@ -29,3 +29,5 @@ Yōʿéd（ヨーʿエーㇳ゙）は、[[Yerushalayim|Yəřūshālayim]]（イ�
 ## Source
 
 3133 · יוֹעֵד
+
+Nature : personne

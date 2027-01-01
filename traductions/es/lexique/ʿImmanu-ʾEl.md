@@ -15,7 +15,7 @@
 
 ## Un niño anunciado durante una guerra
 
-Dos reyes marchan sobre [[Yerushalayim|Yəřūshālayim]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]], y [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*Isaías* 7:1). El **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] tiene miedo, y todo su pueblo tiembla con él «*como los árboles del bosque ante el viento*» (*Isaías* 7:2). [[Yeshaʿyahu|Yəshaʿyāhū]] le ofrece una señal. [[ʾAḥaz|ʾĀḥāz]] se niega a pedirla.
+Dos reyes marchan sobre [[Yerushalayim|Yəřūshālayim]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]], y [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*Isaías* 7:1). El **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] tiene miedo, y todo su pueblo tiembla con él «*como los árboles del bosque ante el viento*» (*Isaías* 7:2). [[Yeshaʿyahu|YəshaʿYāhū]] le ofrece una señal. [[ʾAḥaz|ʾĀḥāz]] se niega a pedirla.
 
 La señal llega de todos modos: «*Mira, la joven está encinta, da a luz un hijo, y lo llama ʿImmānū-ʾÉl*» (*Isaías* 7:14). Antes de que ese niño sepa rechazar el **řaʿ** y elegir el **tōv**, la tierra de los dos reyes que asustan a [[ʾAḥaz|ʾĀḥāz]] quedará abandonada (*Isaías* 7:16).
 
@@ -25,7 +25,7 @@ El nombre vuelve en el capítulo siguiente. El ejército de [[ʾAssur|ʾAshshū�
 
 ## ¿Quién es?
 
-El texto no nombra ni a su padre ni a su madre, y no cuenta su nacimiento. Se ha pensado en un hijo de [[Yeshaʿyahu|Yəshaʿyāhū]], cuyos otros hijos llevan también nombres que son mensajes, como [[Sheʾar-Yashuv|Shəʾāř Yāshūv]] y [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]]. Se ha pensado en un hijo del **mèlèkh**. Nada permite decidir.
+El texto no nombra ni a su padre ni a su madre, y no cuenta su nacimiento. Se ha pensado en un hijo de [[Yeshaʿyahu|YəshaʿYāhū]], cuyos otros hijos llevan también nombres que son mensajes, como [[Sheʾar-Yashuv|Shəʾāř Yāshūv]] y [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]]. Se ha pensado en un hijo del **mèlèkh**. Nada permite decidir.
 
 El hebreo dice *ʿalmāh*, una joven. La traducción griega puso *parthenos*, una virgen. Es esa la que cita *Mateo* cuando cuenta el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y explica el nombre a sus lectores: «*con nosotros Dios*» (*Mateo* 1:23).
 
@@ -39,7 +39,7 @@ El griego conserva el sonido, no el sentido. Por eso *Mateo* traduce enseguida: 
 
 ## Ver también
 
-El que lo anuncia: [[Yeshaʿyahu|Yəshaʿyāhū]].
+El que lo anuncia: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 El que recibe la señal: [[ʾAḥaz|ʾĀḥāz]].
 
@@ -55,3 +55,5 @@ El que recibe la señal: [[ʾAḥaz|ʾĀḥāz]].
 
 6005 · עִמָּנוּ אֵל
 G1694 · Ἐμμανουήλ
+
+Nature : personne

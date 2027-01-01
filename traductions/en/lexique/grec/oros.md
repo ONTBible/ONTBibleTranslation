@@ -29,7 +29,7 @@ At other times, no name is given. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*goes up
 
 A mountain is what no one can move. That is why the picture serves for the impossible. [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*If I have all trust, enough to move* orē, *but do not have love, I am nothing*” (*1 Corinthians* 13:2).
 
-In [[Yeshaʿyahu|Yəshaʿyāhū]], it is the mountains that bow. [[Loukas|Lūqās]] quotes him when he speaks of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: “*every* oros *and every hill will be brought low*” (*Luke* 3:5), to open a road for **YHWH**.
+In [[Yeshaʿyahu|YəshaʿYāhū]], it is the mountains that bow. [[Loukas|Lūqās]] quotes him when he speaks of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: “*every* oros *and every hill will be brought low*” (*Luke* 3:5), to open a road for **YHWH**.
 
 ## How we know this
 

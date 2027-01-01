@@ -14,7 +14,7 @@
 
 ## Eine Station in der Wüste
 
-[[Yisraʾel|Yisřāʾél]] zieht von [[Mitsrayim|Mitsřayim]] bis in die Ebenen von [[Moʾav|Mōʾāv]]. Das Buch *Numeri* hält jede Station fest, eine nach der anderen. Zu dieser schreibt es: „*Sie brachen von [[Ḥaradah|Ḥăřādāh]] auf und lagerten in Maqhéloth*“ (*Numeri* 33:25). Im nächsten Vers sind sie schon wieder unterwegs nach [[Taḥat-etape-du-desert|Taḥath]].
+[[Yisraʾel|YisřāʾÉl]] zieht von [[Mitsrayim|Mitsřayim]] bis in die Ebenen von [[Moʾav|Mōʾāv]]. Das Buch *Numeri* hält jede Station fest, eine nach der anderen. Zu dieser schreibt es: „*Sie brachen von [[Ḥaradah|Ḥăřādāh]] auf und lagerten in Maqhéloth*“ (*Numeri* 33:25). Im nächsten Vers sind sie schon wieder unterwegs nach [[Taḥat-etape-du-desert|Taḥath]].
 
 ==Drei Stationen vorher sagt ein anderer Name fast dasselbe==: [[Qehelatah|Qəhélāthāh]], der ebenfalls vom Wort „Versammlung“ kommt (*Numeri* 33:22-23). Das Buch erzählt nichts über diese beiden Stationen. Man weiß nicht, wo Maqhéloth lag.
 
@@ -31,3 +31,5 @@ Die nächste Station: [[Taḥat-etape-du-desert|Taḥath]]. Zwei Stationen weite
 ## Source
 
 4722 · מַקְהֵלֹת
+
+Nature : lieu

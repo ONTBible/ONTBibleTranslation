@@ -1,4 +1,4 @@
-# Shəmaʿyāh, descendant of Yədūthūn
+# ShəmaʿYāh, descendant of Yədūthūn
 
 ## Pronunciation
 
@@ -11,42 +11,42 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”, from *shāmaʿ*, to hear. Yāh is a short form of **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה) means “Yāh has heard”, from *shāmaʿ*, to hear. Yāh is a short form of **YHWH**.
 
 ## The last family called
 
-[[Yedutun|Yədūthūn]] was one of [[Dawid|Dāwid]]'s three song leaders, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Heman-le-chanteur|Hémān]]. His descendants close the list of those who come to clean the Temple: Shəmaʿyāh, then [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]] (*2 Chronicles* 29:14). So the three families of singers are all present. At the end, the group goes to tell the **mèlèkh**: “*We have purified the whole house of **YHWH***” (*2 Chronicles* 29:18).
+[[Yedutun|Yədūthūn]] was one of [[Dawid|Dāwid]]'s three song leaders, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Heman-le-chanteur|Hémān]]. His descendants close the list of those who come to clean the Temple: ShəmaʿYāh, then [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl]] (*2 Chronicles* 29:14). So the three families of singers are all present. At the end, the group goes to tell the **mèlèkh**: “*We have purified the whole house of **YHWH***” (*2 Chronicles* 29:18).
 
 ## See also
 
 House: [[Yedutun|Yədūthūn]], the father.
 
-Brother: [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]].
+Brother: [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl]].
 
 ## The same name
 
 20 other people bear it.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh of the family of ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh of the second family of Ḥāřim]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh, leader of the sons of ʾĔlītsāfān]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, sent to ʾIddō]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh, son of Dəlāyāh]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, son of Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, son of Mattanyāh]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh, son of Yōʾél]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, son of ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, son of Ḥashshūv]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh, keeper of the East Gate]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén of the family of Ḥāřim]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh, kohén returned from Bāvèl]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, the Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh, the scribe of the twenty-four divisions]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, musician at the celebration of the wall]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ in the time of Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, present at the celebration of the wall]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, father of Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, father of Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh of the family of ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh of the second family of Ḥāřim]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh, leader of the sons of ʾĔlītsāfān]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, sent to ʾIddō]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh, son of DəlāYāh]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, son of Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, son of MattanYāh]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh, son of YōʾÉl]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, son of ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, son of Ḥashshūv]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh, keeper of the East Gate]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén of the family of Ḥāřim]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh, kohén returned from Bāvèl]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, the Nèḥĕlāmī]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh, the scribe of the twenty-four divisions]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, musician at the celebration of the wall]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ in the time of Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, present at the celebration of the wall]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, father of Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, father of Ḥattūsh]]
 
 ## How we know this
 
@@ -60,3 +60,5 @@ Brother: [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]].
 — · שְׁמַעְיָה
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

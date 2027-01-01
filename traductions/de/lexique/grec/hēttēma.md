@@ -12,7 +12,7 @@ Wer den Kürzeren gezogen hat, dem bleibt ein Ergebnis: eine Niederlage, ein Ver
 
 Mitglieder des **qāhāl** von [[Korinthos]] zerren einander vor die Richter. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt ihnen: „*Es ist schon ganz und gar ein* hēttēma *für euch, dass ihr Prozesse gegeneinander führt*“ (*1. Korinther* 6:7). Gleich darauf fragt er: „*Warum lasst ihr euch nicht lieber Unrecht tun?*“
 
-Im Brief an die Römer spricht er von denen aus [[Yisraʾel|Yisřāʾél]], die gestolpert sind: „*wenn ihr Fehltritt der Reichtum der Welt ist und ihr* hēttēma *der Reichtum der* **gōyim**“ (*Römer* 11:12). „*Wie viel mehr*“, fährt er fort, ihr *plērōma*, ihre Fülle. Wegen dieses Wortes hören manche hier „Verminderung“, andere bleiben bei „Niederlage“.
+Im Brief an die Römer spricht er von denen aus [[Yisraʾel|YisřāʾÉl]], die gestolpert sind: „*wenn ihr Fehltritt der Reichtum der Welt ist und ihr* hēttēma *der Reichtum der* **gōyim**“ (*Römer* 11:12). „*Wie viel mehr*“, fährt er fort, ihr *plērōma*, ihre Fülle. Wegen dieses Wortes hören manche hier „Verminderung“, andere bleiben bei „Niederlage“.
 
 ## Woher wir das wissen
 

@@ -47,3 +47,5 @@ Woher sie kommen: [[Antiokheia-de-Pisidia|Antiokheia]]. Wohin sie fliehen: [[Lus
 G2430 · Ἰκόνιον
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

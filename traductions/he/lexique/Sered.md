@@ -32,3 +32,5 @@
 ## Source
 
 5624 · סֶרֶד
+
+Nature : personne

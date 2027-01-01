@@ -17,17 +17,17 @@
 
 ʿÈvèd Mèlèkh kommt aus [[Koush|Kūsh]], südlich von [[Mitsrayim|Mitsřayim]]. Er ist *sāřīs*, ein Vertrauensmann im Haus des **mèlèkh**; das Wort bezeichnet oft einen Eunuchen.
 
-Er erfährt, dass man [[Yirmeyahu|Yiřməyāhū]] in eine Zisterne geworfen hat. Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sitzt zu dieser Zeit am Tor von [[Binyamin|Binyāmin]]. ʿÈvèd Mèlèkh verlässt den Palast und spricht vor allen mit ihm: Diese Männer haben schlecht gehandelt, und [[Yirmeyahu|Yiřməyāhū]] wird dort unten verhungern (*Jeremia* 38:9).
+Er erfährt, dass man [[Yirmeyahu|YiřməYāhū]] in eine Zisterne geworfen hat. Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] sitzt zu dieser Zeit am Tor von [[Binyamin|Binyāmin]]. ʿÈvèd Mèlèkh verlässt den Palast und spricht vor allen mit ihm: Diese Männer haben schlecht gehandelt, und [[Yirmeyahu|YiřməYāhū]] wird dort unten verhungern (*Jeremia* 38:9).
 
 ## Lumpen unter den Armen
 
 Der **mèlèkh** gibt ihm dreißig Männer. ʿÈvèd Mèlèkh geht zuerst in eine Vorratskammer des Palastes. Er nimmt dort alte Lumpen und abgetragene Kleider und lässt sie an Seilen in die Zisterne hinunter.
 
-„*Leg doch diese alten Lumpen unter deine Achseln, unter die Seile*“ (*Jeremia* 38:12). ==Er hat daran gedacht, dass die Seile ihm in die Haut schneiden würden.== Man zieht, und [[Yirmeyahu|Yiřməyāhū]] kommt aus dem Schlamm herauf.
+„*Leg doch diese alten Lumpen unter deine Achseln, unter die Seile*“ (*Jeremia* 38:12). ==Er hat daran gedacht, dass die Seile ihm in die Haut schneiden würden.== Man zieht, und [[Yirmeyahu|YiřməYāhū]] kommt aus dem Schlamm herauf.
 
 ## Eine Zusage für ihn allein
 
-Da empfängt [[Yirmeyahu|Yiřməyāhū]] ein Wort für diesen Mann. Die Stadt wird fallen, und ʿÈvèd Mèlèkh wird es sehen. Aber er wird nicht denen ausgeliefert, die er fürchtet, und er wird nicht durch das Schwert sterben. „*Deine **nèfèsh** wird deine Beute sein, weil du mir vertraut hast*“ (*Jeremia* 39:18). Die **nèfèsh**, das ist das Leben selbst: Er wird es behalten.
+Da empfängt [[Yirmeyahu|YiřməYāhū]] ein Wort für diesen Mann. Die Stadt wird fallen, und ʿÈvèd Mèlèkh wird es sehen. Aber er wird nicht denen ausgeliefert, die er fürchtet, und er wird nicht durch das Schwert sterben. „*Deine **nèfèsh** wird deine Beute sein, weil du mir vertraut hast*“ (*Jeremia* 39:18). Die **nèfèsh**, das ist das Leben selbst: Er wird es behalten.
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Da empfängt [[Yirmeyahu|Yiřməyāhū]] ein Wort für diesen Mann. Die Stadt wi
 ## Source
 
 5663 · עֶבֶד מֶלֶךְ
+
+Nature : personne

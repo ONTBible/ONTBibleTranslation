@@ -12,15 +12,15 @@
 
 (*Tīřəyāʾ* / תִּירְיָא). Man weiß nicht, was dieser Name bedeutet.
 
-## Zwischen Zīfāh und ʾĂsařʾél
+## Zwischen Zīfāh und ʾĂsařʾÉl
 
-Tīřəyāʾ ist der dritte der vier Söhne von [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], im Stamm [[Yehudah|Yəhūdāh]] (*1. Chronik* 4:16). In dieser Ecke der Liste ist die Darstellung sehr knapp: ein Vater, vier Namen, und schon geht es zu einer anderen Familie. Man findet kein Alter, keine Stadt, keinen Beruf. Von Tīřəyāʾ wird kein Kind genannt, und niemand sonst in der Bibel heißt so.
+Tīřəyāʾ ist der dritte der vier Söhne von [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]], im Stamm [[Yehudah|Yəhūdāh]] (*1. Chronik* 4:16). In dieser Ecke der Liste ist die Darstellung sehr knapp: ein Vater, vier Namen, und schon geht es zu einer anderen Familie. Man findet kein Alter, keine Stadt, keinen Beruf. Von Tīřəyāʾ wird kein Kind genannt, und niemand sonst in der Bibel heißt so.
 
 ## Siehe auch
 
-Das Haus: [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], der Vater.
+Das Haus: [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]], der Vater.
 
-Die Brüder: [[Zif|Zīf]], [[Zifah|Zīfāh]] und [[ʾAsarʾel|ʾĂsařʾél]].
+Die Brüder: [[Zif|Zīf]], [[Zifah|Zīfāh]] und [[ʾAsarʾel|ʾĂsařʾÉl]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Brüder: [[Zif|Zīf]], [[Zifah|Zīfāh]] und [[ʾAsarʾel|ʾĂsařʾél]].
 ## Source
 
 8493 · תִּירְיָא
+
+Nature : personne

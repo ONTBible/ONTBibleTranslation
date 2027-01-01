@@ -8,7 +8,7 @@
 
 ### Asking in order to receive
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] can no longer speak. He asks for a tablet, and he writes (*Luke* 1:63). A man who has never walked is set down every day at the gate of the Temple “*to* ask for *alms*” (*Acts of the Apostles* 3:2). A son asks his father for bread (*Matthew* 7:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] can no longer speak. He asks for a tablet, and he writes (*Luke* 1:63). A man who has never walked is set down every day at the gate of the Temple “*to* ask for *alms*” (*Acts of the Apostles* 3:2). A son asks his father for bread (*Matthew* 7:9).
 
 This is (*aiteō* / αἰτέω). You do not have the thing, someone else has it, and you hold out your hand. English also says “ask” for putting a question. Here the point is ==to get something==. Greek has another verb, *erōtaō*, for asking questions; but in this period the two draw closer together, and you find one used for the other.
 

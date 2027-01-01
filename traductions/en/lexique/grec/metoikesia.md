@@ -8,7 +8,7 @@
 
 ## What the word says
 
-Changing houses, leaving to live somewhere else: the word (*metoikesia* / μετοικεσία) is built on *oikos*, the house. It can name a simple move. In [[Mattityahu|Mattithyāhū]], it names one thing only, the exile to [[Bavel|Bāvèl]].
+Changing houses, leaving to live somewhere else: the word (*metoikesia* / μετοικεσία) is built on *oikos*, the house. It can name a simple move. In [[Mattityahu|MattithYāhū]], it names one thing only, the exile to [[Bavel|Bāvèl]].
 
 The list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it as a milestone: “*from* [[Dawid|Dāwid]] *to the* metoikesia *of* [[Bavel|Bāvèl]], *fourteen generations*” (*Matthew* 1:17). Four uses in all, every one of them in this first chapter.
 

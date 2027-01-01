@@ -16,7 +16,7 @@ Die Pferde scharren hinter der Schranke. Sie geht auf, und sie laufen los: Das i
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es vor allem für (*yōvél* / יוֹבֵל), das Jubeljahr: an 20 von 37 Stellen. In diesem fünfzigsten Jahr kehrt jeder zu seinem Land und zu seiner Familie zurück (*Levitikus* 25:10). Das Übrige geht in dieselbe Richtung: *dəřōř*, die Freilassung, und *shəmittāh*, der Erlass der Schulden alle sieben Jahre. ==Zur *afesis* der griechischen Bibel gehören Felder, Schulden und Sklaven.==
 
-In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Schriftrolle von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*den Gefangenen die* afesis *zu verkünden*“ (*Lukas* 4:18). Im Hebräischen dieser Stelle steht tatsächlich *dəřōř* (*Jesaja* 61:1).
+In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Schriftrolle von [[Yeshaʿyahu|YəshaʿYāhū]]: „*den Gefangenen die* afesis *zu verkünden*“ (*Lukas* 4:18). Im Hebräischen dieser Stelle steht tatsächlich *dəřōř* (*Jesaja* 61:1).
 
 ### Die **ḥattāʾth**, die man gehen lässt
 

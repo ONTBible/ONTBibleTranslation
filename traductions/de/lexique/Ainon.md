@@ -36,3 +36,5 @@ Der Nachbarort: [[Saleim]]. Der, der untertaucht: [[Yoḥanan-fils-de-Zekharyah|
 ## Source
 
 G137 · Αἰνών
+
+Nature : lieu

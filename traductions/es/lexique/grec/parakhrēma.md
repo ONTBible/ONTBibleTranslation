@@ -15,7 +15,7 @@
 
 ### Cuerpos que responden
 
-*Lucas* lo emplea diez veces, *Hechos de los Apóstoles* seis; fuera de ahí, solo se encuentra dos veces, en *Mateo*, a propósito de una higuera que se seca. En *Lucas*, ocho de los diez usos acompañan a un cuerpo restablecido. La boca de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se abre, una mujer encorvada se endereza, un ciego ve. En *Hechos de los Apóstoles*, [[Kefaʾ|Kéfāʾ]] levanta a un hombre por la mano derecha: «parakhrēma *se le afirmaron los pies y los tobillos*» (*Hechos de los Apóstoles* 3:7).
+*Lucas* lo emplea diez veces, *Hechos de los Apóstoles* seis; fuera de ahí, solo se encuentra dos veces, en *Mateo*, a propósito de una higuera que se seca. En *Lucas*, ocho de los diez usos acompañan a un cuerpo restablecido. La boca de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se abre, una mujer encorvada se endereza, un ciego ve. En *Hechos de los Apóstoles*, [[Kefaʾ|Kéfāʾ]] levanta a un hombre por la mano derecha: «parakhrēma *se le afirmaron los pies y los tobillos*» (*Hechos de los Apóstoles* 3:7).
 
 La muerte puede ir igual de rápido. [[Shappiraʾ|Shappīřāʾ]] cae *parakhrēma* a los pies de [[Kefaʾ|Kéfāʾ]] y expira (*Hechos de los Apóstoles* 5:10).
 

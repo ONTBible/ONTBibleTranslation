@@ -31,13 +31,13 @@ Le **kohén** [[ʾEvyatar|ʾÈvyāthāř]] est là. [[Dawid|Dāwid]] pose encore
 
 ## Après l'exil
 
-Quand on relève le mur de [[Yerushalayim|Yəřūshālayim]], le district de Qəʿīlāh est partagé en deux moitiés. Leurs deux chefs viennent y travailler, [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] et [[Bawway]] (*Néhémie* 3:17-18).
+Quand on relève le mur de [[Yerushalayim|Yəřūshālayim]], le district de Qəʿīlāh est partagé en deux moitiés. Leurs deux chefs viennent y travailler, [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]] et [[Bawway]] (*Néhémie* 3:17-18).
 
 La ville est placée à Khirbet Qeila, au septentrion-occident de [[Ḥevron|Ḥèvřōn]].
 
 ## Voir aussi
 
-Celui qui la sauve : [[Dawid|Dāwid]]. Celui qui l'y cherche : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Le **kohén** : [[ʾEvyatar|ʾÈvyāthāř]]. Ses chefs : [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], [[Bawway]].
+Celui qui la sauve : [[Dawid|Dāwid]]. Celui qui l'y cherche : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Le **kohén** : [[ʾEvyatar|ʾÈvyāthāř]]. Ses chefs : [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]], [[Bawway]].
 
 ## D'où nous le savons
 
@@ -48,3 +48,5 @@ Celui qui la sauve : [[Dawid|Dāwid]]. Celui qui l'y cherche : [[Shaʾul-fils-de
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

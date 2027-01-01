@@ -1,4 +1,4 @@
-# Yèḥdəyāhū, Hüter der Eselinnen von Dāwid
+# YèḥdəYāhū, Hüter der Eselinnen von Dāwid
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yèḥdəyāhū* / יֶחְדְּיָהוּ) ist wohl ein Wunsch: „Möge **YHWH** Freude geben!“
+(*YèḥdəYāhū* / יֶחְדְּיָהוּ) ist wohl ein Wunsch: „Möge **YHWH** Freude geben!“
 
 ## Die Eselinnen des Königs
 
-Der Esel trägt Lasten, und die Leute reiten auf ihm. Die Eselin ist viel wert, weil sie Junge bekommt. Yèḥdəyāhū hütet die Eselinnen von [[Dawid|Dāwid]] (*1. Chronik* 27:30). Man nennt ihn den [[Meronot|Méřonothī]]. Viel später wird ein anderer Mann aus demselben Ort helfen, die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufzurichten, neben den Leuten von [[Givʿon|Givʿōn]] (*Nehemia* 3:7). Ihr Dorf muss also in der Nähe dieser Stadt gelegen haben.
+Der Esel trägt Lasten, und die Leute reiten auf ihm. Die Eselin ist viel wert, weil sie Junge bekommt. YèḥdəYāhū hütet die Eselinnen von [[Dawid|Dāwid]] (*1. Chronik* 27:30). Man nennt ihn den [[Meronot|Méřonothī]]. Viel später wird ein anderer Mann aus demselben Ort helfen, die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufzurichten, neben den Leuten von [[Givʿon|Givʿōn]] (*Nehemia* 3:7). Ihr Dorf muss also in der Nähe dieser Stadt gelegen haben.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū, Sohn von Shəvūʾél]]
+- [[Yeḥdeyahu-fils-de-Shevuʾel|YèḥdəYāhū, Sohn von ShəvūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · יֶחְדְּיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3165 gehört ihnen allen.
+
+Nature : personne

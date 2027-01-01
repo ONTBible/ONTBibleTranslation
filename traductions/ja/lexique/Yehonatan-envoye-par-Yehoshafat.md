@@ -22,10 +22,10 @@ Yəhōnāthān（イェ˘ホーナーサ゚ーン）は[[Lewi|Léwī]]（レ゚�
 ほかに6人がこの名を持っています。
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān（ヨーナーサ゚ーン）、ʾÈvyāthāř（エヴヤーサ゚ーㇽ）の息子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の一族の人]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の一族の人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
 - [[Yehonatan|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shāʾūl（シャーウーㇽ゚）の息子]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziYYāhū（ʿウッズィッヤーフー）の息子]]
 - [[Yehonatan-le-scribe|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、書記]]
 
 ## どうして分かるのか
@@ -39,3 +39,5 @@ Yəhōnāthān（イェ˘ホーナーサ゚ーン）は[[Lewi|Léwī]]（レ゚�
 — · יְהוֹנָתָן
 
 この名を持つ人は何人もいます。3083番は、その全員に共通の番号です。
+
+Nature : personne

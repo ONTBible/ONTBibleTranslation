@@ -12,7 +12,7 @@
 
 She is the **malkāh** of [[Koush|Kūsh]], the queen of a country south of [[Mitsrayim|Mitsřayim]]. The book of *Acts* speaks of her only because of one of her men: “*a high official of Kandakē, queen of the people of [[Koush|Kūsh]], in charge of all her treasure*” (*Acts of the Apostles* 8:27).
 
-[[Le-ministre-venu-de-Kush|This man]] has made a very long journey. He went to bow down in [[Yerushalayim|Yəřūshālayim]], and he is on his way home, reading [[Yeshaʿyahu|Yəshaʿyāhū]] in his chariot. So the queen who trusts him with her riches has let him be away for a long time. The text says nothing more about her.
+[[Le-ministre-venu-de-Kush|This man]] has made a very long journey. He went to bow down in [[Yerushalayim|Yəřūshālayim]], and he is on his way home, reading [[Yeshaʿyahu|YəshaʿYāhū]] in his chariot. So the queen who trusts him with her riches has let him be away for a long time. The text says nothing more about her.
 
 ## See also
 
@@ -30,3 +30,5 @@ The one who keeps her treasure: [[Le-ministre-venu-de-Kush|the minister from Kū
 G2582 · Κανδάκη
 
 This name comes to us only from the Greek of the New Testament: Κανδάκη.
+
+Nature : personne

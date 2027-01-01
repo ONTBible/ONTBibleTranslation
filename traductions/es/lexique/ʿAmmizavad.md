@@ -15,11 +15,11 @@
 
 ## El hijo del matador del león
 
-Su padre [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] es un combatiente famoso. Un día de nieve bajó a una fosa y mató allí a un león (*2 Samuel* 23:20). [[Dawid|Dāwid]] le confía la tropa del tercer mes, 24 000 hombres. Pero [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] tiene otros cargos, y el versículo añade: «*y en su tropa, ʿAmmīzāvād, su hijo*» (*1 Crónicas* 27:6). Probablemente la dirige con él, o en su lugar.
+Su padre [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] es un combatiente famoso. Un día de nieve bajó a una fosa y mató allí a un león (*2 Samuel* 23:20). [[Dawid|Dāwid]] le confía la tropa del tercer mes, 24 000 hombres. Pero [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] tiene otros cargos, y el versículo añade: «*y en su tropa, ʿAmmīzāvād, su hijo*» (*1 Crónicas* 27:6). Probablemente la dirige con él, o en su lugar.
 
 ## Ver también
 
-Su casa: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], su padre.
+Su casa: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], su padre.
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su casa: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], su padre.
 ## Source
 
 5990 · עַמִּיזָבָד
+
+Nature : personne

@@ -34,7 +34,7 @@
 
 另有两个人也叫这个名字。
 
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv（嘞桦¯弗），Malkiyyāh（玛勒基伊雅¯°）的父亲]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv（嘞桦¯弗），MalkiYYāh（玛勒基伊雅¯°）的父亲]]
 - [[Rekhav-pere-de-Yehonadav|Řékhāv（嘞桦¯弗），Yəhōnādāv（耶荷¯纳¯达¯弗）的父亲]]
 
 ## 我们从哪里知道
@@ -48,3 +48,5 @@
 — · רֵכָב
 
 叫这个名字的不止一个人；编号 7394 是他们共用的。
+
+Nature : personne

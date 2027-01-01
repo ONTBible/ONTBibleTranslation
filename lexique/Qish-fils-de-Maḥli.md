@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Qīsh* / קִישׁ) : on ne sait pas ce que ce nom veut dire. Le père de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** (roi) de [[Yisraʾel|Yisřāʾél]], s'appelle aussi [[Qish|Qīsh]].
+(*Qīsh* / קִישׁ) : on ne sait pas ce que ce nom veut dire. Le père de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** (roi) de [[Yisraʾel|YisřāʾÉl]], s'appelle aussi [[Qish|Qīsh]].
 
 ## Deux frères, une seule suite
 
@@ -19,7 +19,7 @@ Le frère meurt sans fils. Il laisse des filles, et elles se marient avec leurs 
 
 ## Un nom pour le tirage
 
-[[Dawid|Dāwid]] fait tirer au sort l'ordre du service entre les familles de [[Lewi|Ləwiyyim]]. La liste passe d'abord par [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] et note qu'il n'avait pas de fils. Puis vient Qīsh, avec [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chroniques* 24:29). Le verset annonce « *les fils de Qīsh* », au pluriel, mais il n'en nomme qu'un.
+[[Dawid|Dāwid]] fait tirer au sort l'ordre du service entre les familles de [[Lewi|Ləwiyyim]]. La liste passe d'abord par [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] et note qu'il n'avait pas de fils. Puis vient Qīsh, avec [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]] (*1 Chroniques* 24:29). Le verset annonce « *les fils de Qīsh* », au pluriel, mais il n'en nomme qu'un.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Sa maison : [[Maḥli-fils-de-Merari|Maḥlī]] son père.
 
 Ses frères : [[Livni-fils-de-Maḥli|Livnī]] et [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]].
 
-Son fils : [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]].
+Son fils : [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]].
 
 ## Le même nom
 
@@ -49,3 +49,5 @@ Trois autres personnes le portent.
 — · קִישׁ
 
 Plusieurs personnes portent ce nom ; le numéro 7027 est le leur à toutes.
+
+Nature : personne

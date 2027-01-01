@@ -29,3 +29,5 @@ Danach geht er mit ihr fort, um einer Hungersnot von sieben Jahren zu entkommen.
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

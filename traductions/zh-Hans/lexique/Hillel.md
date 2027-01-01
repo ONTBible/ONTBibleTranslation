@@ -13,7 +13,7 @@
 
 ## 七十头驴驹那位审判官的父亲
 
-提到 Hillél（熙勒莱勒），只是为了说明 [[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（亚弗多¯恩）是谁的儿子。书里写了两次：[[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（亚弗多¯恩）开始审判 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的时候，和他死的时候（*士师记* 12:13 和 12:15）。
+提到 Hillél（熙勒莱勒），只是为了说明 [[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（亚弗多¯恩）是谁的儿子。书里写了两次：[[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（亚弗多¯恩）开始审判 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的时候，和他死的时候（*士师记* 12:13 和 12:15）。
 
 这家人出自 [[Pirʿaton|Piřʿāthōn]]（皮尔亚¯梭¯恩），[[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）地的一座城。Hillél（熙勒莱勒）从 [[ʿAvdon-fils-de-Hillel|ʿAvdōn]]（亚弗多¯恩）得了四十个孙子。关于他，我们知道的就是这些。
 
@@ -29,3 +29,5 @@
 ## Source
 
 1985 · הִלֵּל
+
+Nature : personne

@@ -54,3 +54,5 @@ G966 · Βηθσαϊδά
 G966 · Βηθσαϊδάν
 
 The village comes to us only from the Greek of the Bəsōřōth, Βηθσαϊδά. No book of the Hebrew text names it. The Aramaic form that scholars suppose for it is attested nowhere: ==to give it here would be to reconstruct it==.
+
+Nature : lieu

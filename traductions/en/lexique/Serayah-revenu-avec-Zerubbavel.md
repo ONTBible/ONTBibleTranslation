@@ -1,4 +1,4 @@
-# Səřāyāh, returned with Zəřubbāvèl
+# SəřāYāh, returned with Zəřubbāvèl
 
 ## Pronunciation
 
@@ -10,28 +10,28 @@
 
 ## The **Shém**
 
-(*Səřāyāh* / שְׂרָיָה) means “Yāh holds firm”. Yāh is a short form of **YHWH**.
+(*SəřāYāh* / שְׂרָיָה) means “Yāh holds firm”. Yāh is a short form of **YHWH**.
 
 ## Among the first
 
-Səřāyāh is the fourth of the eleven men who lead the first return from [[Bavel|Bāvèl]] (*Ezra* 2:2). In the copy in *Nehemiah*, another name holds this place: [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] (*Nehemiah* 7:7). We do not know whether it is a second name of the same man or a mistake.
+SəřāYāh is the fourth of the eleven men who lead the first return from [[Bavel|Bāvèl]] (*Ezra* 2:2). In the copy in *Nehemiah*, another name holds this place: [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh]] (*Nehemiah* 7:7). We do not know whether it is a second name of the same man or a mistake.
 
 ## A family of kohănīm
 
-A Səřāyāh also opens the list of the **kohănīm**, those who serve at the sanctuary, who came up with [[Zerubbavel|Zəřubbāvèl]] (*Nehemiah* 12:1). He may be the same man. In the next generation, his family bears his name, and [[Merayah|Məřāyāh]] is its leader (*Nehemiah* 12:12).
+A SəřāYāh also opens the list of the **kohănīm**, those who serve at the sanctuary, who came up with [[Zerubbavel|Zəřubbāvèl]] (*Nehemiah* 12:1). He may be the same man. In the next generation, his family bears his name, and [[Merayah|Məřāyāh]] is its leader (*Nehemiah* 12:12).
 
-Later still, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] the governor, the people pledge themselves in writing. The leaders put their seal on it. Among the **kohănīm**, the first name is Səřāyāh (*Nehemiah* 10:3 (10:2)). Many years have passed since the return. The seal is probably that of the family, and not that of the man who came back from [[Bavel|Bāvèl]].
+Later still, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] the governor, the people pledge themselves in writing. The leaders put their seal on it. Among the **kohănīm**, the first name is SəřāYāh (*Nehemiah* 10:3 (10:2)). Many years have passed since the return. The seal is probably that of the family, and not that of the man who came back from [[Bavel|Bāvèl]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, son of ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, son of Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, son of Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, son of Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, son of ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, the secretary of Dāwid]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, son of ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, son of NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, son of Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, son of Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, son of ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, the secretary of Dāwid]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Six other people bear it.
 — · שְׂרָיָה
 
 Several people bear this name; the number 8304 belongs to all of them.
+
+Nature : personne

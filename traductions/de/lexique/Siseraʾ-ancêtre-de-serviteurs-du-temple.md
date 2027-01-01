@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · סִיסְרָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5516 gehört ihnen allen.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 El pie choca con algo, y se pierde el equilibrio. Eso es (*ptaiō* / πταίω): tropezar, dar un paso en falso. Los griegos lo decían también de un médico que se equivoca, de una lengua que tartamudea, de un país derrotado en la guerra.
 
-Aquí es siempre una imagen. [[Shaʾul-de-Tarsos|Shāʾūl]] pregunta, a propósito de [[Yisraʾel|Yisřāʾél]]: «*¿acaso* eptaisan *para caer? ¡Que no ocurra eso!*» (*Romanos* 11:11). ==Tropezar y caer son dos cosas.==
+Aquí es siempre una imagen. [[Shaʾul-de-Tarsos|Shāʾūl]] pregunta, a propósito de [[Yisraʾel|YisřāʾÉl]]: «*¿acaso* eptaisan *para caer? ¡Que no ocurra eso!*» (*Romanos* 11:11). ==Tropezar y caer son dos cosas.==
 
 La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] emplea el verbo tres veces. Quien guarda toda la *Tōřāh* «*pero* ptaisē *en un solo punto se ha hecho deudor de todos*» (*Santiago* 2:10). Luego, el que escribe se incluye a sí mismo: «*Porque todos* ptaiomen *mucho. Si alguien no* ptaiei *en palabra, ese es un hombre cabal*» (*Santiago* 3:2).
 

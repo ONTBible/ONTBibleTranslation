@@ -15,7 +15,7 @@
 
 ## Déjà père au départ
 
-Bəřīʿāh est le quatrième fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Quand la famille part pour [[Mitsrayim|Mitsřayim]], il a déjà deux garçons, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] et [[Malkiʾel|Malkīʾél]]. La liste les nomme avec lui (*Genèse* 46:17). C'est rare : de tous les petits-fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], seuls [[Perets-fils-de-Yehudah|Pèřèts]] et Bəřīʿāh y ont des enfants.
+Bəřīʿāh est le quatrième fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Quand la famille part pour [[Mitsrayim|Mitsřayim]], il a déjà deux garçons, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] et [[Malkiʾel|MalkīʾÉl]]. La liste les nomme avec lui (*Genèse* 46:17). C'est rare : de tous les petits-fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], seuls [[Perets-fils-de-Yehudah|Pèřèts]] et Bəřīʿāh y ont des enfants.
 
 ## Trois clans pour une famille
 
@@ -29,7 +29,7 @@ Sa maison : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] son père.
 
 Ses frères et sœurs : [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fils-d-ʾAsher|Yishwī]] et [[Seraḥ|Sèřaḥ]].
 
-Ses enfants : [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] et [[Malkiʾel|Malkīʾél]].
+Ses enfants : [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] et [[Malkiʾel|MalkīʾÉl]].
 
 ## Le même nom
 
@@ -51,3 +51,5 @@ Trois autres personnes le portent.
 — · בְּרִיעָה
 
 Plusieurs personnes portent ce nom ; le numéro 1283 est le leur à toutes.
+
+Nature : personne

@@ -28,3 +28,5 @@ He is in the middle of a group of five men, between [[Flegon|Flegōn]] and [[Pat
 G2060 · Ἑρμῆς
 
 This name comes to us only from the Greek of the New Testament: Ἑρμῆς.
+
+Nature : personne

@@ -20,7 +20,7 @@
 
 ## 另见
 
-家人：父亲 [[Yedayah-fils-de-Shimri|Yədāyāh]]（耶达¯雅¯°）。
+家人：父亲 [[Yedayah-fils-de-Shimri|YədāYāh]]（耶达¯雅¯°）。
 
 儿子：[[Shifʿi|Shifʿī]]（席夫依¯）。
 
@@ -34,3 +34,5 @@
 — · אַלּוֹן
 
 编号 438 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

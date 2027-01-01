@@ -16,7 +16,7 @@ Die Griechen verwenden es für den Mut und für die Dreistigkeit. Sie verwenden 
 
 Neun von sechzehn Stellen stehen in einem verneinten Satz. Man wagt nicht mehr, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] etwas zu fragen (*Markus* 12:34). Am Ufer des Sees „etolma *keiner der Jünger ihn zu fragen: Wer bist du?*“ (*Johannes* 21:12). Sie wussten, dass es der Herr war.
 
-[[Mosheh|Moshèh]] zittert vor dem Dornbusch und „etolma *nicht hinzusehen*“ (*Apostelgeschichte* 7:32). Sogar [[Mikhaʾel|Mīkhāʾél]], der mit dem *diabolos* streitet, „etolmēsen *nicht, ein beleidigendes Urteil gegen ihn auszusprechen*“ (*Judas* 1:9).
+[[Mosheh|Moshèh]] zittert vor dem Dornbusch und „etolma *nicht hinzusehen*“ (*Apostelgeschichte* 7:32). Sogar [[Mikhaʾel|MīkhāʾÉl]], der mit dem *diabolos* streitet, „etolmēsen *nicht, ein beleidigendes Urteil gegen ihn auszusprechen*“ (*Judas* 1:9).
 
 ### Wie weit man geht
 

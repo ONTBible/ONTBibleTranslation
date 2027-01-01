@@ -1,4 +1,4 @@
-# Pənūʾél（珀努¯埃勒），Shāshāq（沙¯沙¯刻）的儿子
+# PənūʾÉl（珀努¯埃勒），Shāshāq（沙¯沙¯刻）的儿子
 
 ## 读音
 
@@ -10,26 +10,26 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Pənūʾél* / פְּנוּאֵל）（珀努¯埃勒）。这个名字的意思是“上帝的脸”。
+（*PənūʾÉl* / פְּנוּאֵל）（珀努¯埃勒）。这个名字的意思是“上帝的脸”。
 
 ## Yaʿăqov（雅亚˘廓弗）起的名字
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）曾经这样称呼 [[Yarden|Yařdén]]（雅尔代恩）附近的一个地方，他在那里摔跤摔了一整夜：“*我面对面看见了* **ʾĔlohīm**（艾˘罗熙¯姆）”（*创世记* 32:31 (32:30)）。
 
-在这里，它是一个人的名字，[[Shashaq|Shāshāq]]（沙¯沙¯刻）十一个儿子里的最后一个（*历代志上* 8:25）。古代的抄写人保留了两种写法，Pənīʾél（珀尼¯埃勒）和 Pənūʾél（珀努¯埃勒）。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的故事里也有这两种形式。
+在这里，它是一个人的名字，[[Shashaq|Shāshāq]]（沙¯沙¯刻）十一个儿子里的最后一个（*历代志上* 8:25）。古代的抄写人保留了两种写法，PənīʾÉl（珀尼¯埃勒）和 PənūʾÉl（珀努¯埃勒）。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的故事里也有这两种形式。
 
 ## 另见
 
 家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）和 [[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）。
+兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）和 [[Yifdeyah|YifdəYāh]]（易夫得雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Penuʾel-pere-de-Gedor|Pənūʾél（珀努¯埃勒），Gədoř（葛多尔）的父亲]]
-- [[Penuʾel|Pənūʾél（珀努¯埃勒），Ḥannāh（海恩纳¯°）的父亲]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl（珀努¯埃勒），Gədoř（葛多尔）的父亲]]
+- [[Penuʾel|PənūʾÉl（珀努¯埃勒），Ḥannāh（海恩纳¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · פְּנוּאֵל
 
 叫这个名字的不止一个人；编号 6439 是他们共用的。
+
+Nature : personne

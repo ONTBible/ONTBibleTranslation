@@ -20,7 +20,7 @@ Das Wort kann eine Grenze ziehen. Seinen Jüngern sagt [[Yeshuaʿ-de-Natsrat|Yé
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich dreizehn Stellen vergleichen. Sechs geben (*yèthèř* / יֶתֶר | *loipos* / λοιπός) wieder, das, was übrig bleibt, und vier das Verb aus derselben Familie.
 
-Man begegnet ihm in der Formel, die die Erzählung von einem König abschließt: „*Der Rest der* **dəvāřīm** *von* [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]“ ist anderswo aufgeschrieben (*2. Chronik* 13:22). So sagt das Buch, dass es nicht alles erzählt hat.
+Man begegnet ihm in der Formel, die die Erzählung von einem König abschließt: „*Der Rest der* **dəvāřīm** *von* [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]“ ist anderswo aufgeschrieben (*2. Chronik* 13:22). So sagt das Buch, dass es nicht alles erzählt hat.
 
 ### Die Zeit, die bleibt
 

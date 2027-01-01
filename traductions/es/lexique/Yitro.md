@@ -17,11 +17,11 @@ La misma raíz dice también ==lo que queda==: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿ
 
 El texto llama al suegro de [[Mosheh|Moshèh]] de varias maneras:
 
-- *Řəʿūʾél* — «amigo de **ʾÉl**» — cuando [[Mosheh|Moshèh]] llega a su casa (*Éxodo* 2:18);
+- *ŘəʿūʾÉl* — «amigo de **ʾÉl**» — cuando [[Mosheh|Moshèh]] llega a su casa (*Éxodo* 2:18);
 - *Yèthèř* y luego *Yithřō*, en el mismo versículo (*Éxodo* 4:18), y *Yithřō* después (*Éxodo* 3:1; 18);
-- y *Números* 10:29 nombra a un [[Ḥovav|Ḥovāv]], «*hijo de Řəʿūʾél, el [[Midyan|Midyānī]], suegro de [[Mosheh|Moshèh]]*».
+- y *Números* 10:29 nombra a un [[Ḥovav|Ḥovāv]], «*hijo de ŘəʿūʾÉl, el [[Midyan|Midyānī]], suegro de [[Mosheh|Moshèh]]*».
 
-¿Es un solo hombre con varios nombres, un título y un nombre, o dos hombres de una misma familia? La palabra *ḥothén* dice normalmente el padre de la **ʾishshāh**; una palabra árabe emparentada dice, en sentido más amplio, un pariente por matrimonio. *Jueces* 4:11 da ese título a [[Ḥovav|Ḥovāv]]. Los antiguos ya estaban divididos. Rashi cuenta siete nombres para un solo hombre, y luego recoge otra opinión: *Řəʿūʾél* sería el padre de *Yithřō*, porque los niños también llaman «padre» al padre de su padre. Ibn Ezra sigue esa opinión, a causa de *Números* 10:29. ==El texto no lo resuelve.==
+¿Es un solo hombre con varios nombres, un título y un nombre, o dos hombres de una misma familia? La palabra *ḥothén* dice normalmente el padre de la **ʾishshāh**; una palabra árabe emparentada dice, en sentido más amplio, un pariente por matrimonio. *Jueces* 4:11 da ese título a [[Ḥovav|Ḥovāv]]. Los antiguos ya estaban divididos. Rashi cuenta siete nombres para un solo hombre, y luego recoge otra opinión: *ŘəʿūʾÉl* sería el padre de *Yithřō*, porque los niños también llaman «padre» al padre de su padre. Ibn Ezra sigue esa opinión, a causa de *Números* 10:29. ==El texto no lo resuelve.==
 
 ## El pozo, luego el rebaño
 
@@ -37,7 +37,7 @@ Luego viene el versículo que lo abre todo: «[[Mosheh|Moshèh]] *era* **řoʿè
 
 Yithřō es ==**kohén** de [[Midyan|Midyān]]==. [[Midyan|Midyān]] es un hijo de [[ʾAvřāhām]] por [[Qeturah|Qətūřāh]] (*Génesis* 25:2): un pariente, pero fuera de la promesa.
 
-Se entera de todo lo que **YHWH** ha hecho por [[Yisraʾel|Yisřāʾél]]. Viene al desierto, le trae a [[Mosheh|Moshèh]] a su mujer y a sus dos hijos. Los dos hombres se preguntan el uno al otro ==si hay **shālōm**== (*Éxodo* 18:7). [[Mosheh|Moshèh]] cuenta. Y Yithřō dice:
+Se entera de todo lo que **YHWH** ha hecho por [[Yisraʾel|YisřāʾÉl]]. Viene al desierto, le trae a [[Mosheh|Moshèh]] a su mujer y a sus dos hijos. Los dos hombres se preguntan el uno al otro ==si hay **shālōm**== (*Éxodo* 18:7). [[Mosheh|Moshèh]] cuenta. Y Yithřō dice:
 
 «*Dotado sea* **YHWH**, *que los ha librado de la mano de [[Mitsrayim|Mitsřayim]]. Ahora sé que* **YHWH** *es más grande que todos los* **ʾĕlohīm**» (*Éxodo* 18:10-11).
 
@@ -74,10 +74,12 @@ El otro **kohén** venido de otra parte: [[Malkī-Tsèdèq]]. Su descendencia: l
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Yithřō* aparece allí nueve veces, todas en el *Éxodo*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas יֶתֶר y חֹתֵן: el resto, el excedente, la excelencia; el padre de la esposa, y la palabra árabe emparentada.
 - [El Talmud de Babilonia, *Zevaḥim* 116a](https://www.halakhah.com/pdf/kodoshim/Zevachim.pdf): la discusión sobre el momento en que llega Yithřō.
-- [Rashi, sobre *Éxodo* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1): los siete nombres, y la opinión de quienes hacen de Řəʿūʾél el padre de Yithřō. [Ibn Ezra, sobre *Éxodo* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18): Řəʿūʾél es el abuelo de las hijas, y Yithřō es Ḥovāv.
+- [Rashi, sobre *Éxodo* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1): los siete nombres, y la opinión de quienes hacen de ŘəʿūʾÉl el padre de Yithřō. [Ibn Ezra, sobre *Éxodo* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18): ŘəʿūʾÉl es el abuelo de las hijas, y Yithřō es Ḥovāv.
 
 ## Source
 
 3503 · יִתְרוֹ
 
 Los diccionarios cuentan con otro número (3500) la forma *Yèthèř* de *Éxodo* 4:18, junto con los otros hombres llamados Yèthèř.
+
+Nature : personne

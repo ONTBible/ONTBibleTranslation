@@ -22,7 +22,7 @@ Esta palabrita griega cargó con un cuerpo hebreo. En la Septuaginta, la traducc
 
 ### Ante el que reina
 
-La palabra sirve así para quien se presenta ante alguien más grande. «*Yo soy* [[Gavriʾel|Gavřīʾél]], *el que está* enōpion *de* **ʾĔlohīm**» (*Lucas* 1:19). En el Apocalipsis, siete lámparas arden «enōpion *del trono*» (*Apocalipsis* 4:5), y los veinticuatro ancianos arrojan allí sus coronas.
+La palabra sirve así para quien se presenta ante alguien más grande. «*Yo soy* [[Gavriʾel|GavřīʾÉl]], *el que está* enōpion *de* **ʾĔlohīm**» (*Lucas* 1:19). En el Apocalipsis, siete lámparas arden «enōpion *del trono*» (*Apocalipsis* 4:5), y los veinticuatro ancianos arrojan allí sus coronas.
 
 Cuando [[Dawid|Dāwid]] dice «*veía a* **YHWH** enōpion *de mí sin cesar*» (*Hechos de los Apóstoles* 2:25), cita *Salmos* 16:8. El hebreo emplea allí una tercera palabra, *nègèd*, «enfrente».
 

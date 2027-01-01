@@ -1,4 +1,4 @@
-# Yaḥzəyāh
+# YaḥzəYāh
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Yaḥzəyāh* / יַחְזְיָה) bedeutet „Yāh sieht“. Yāh ist eine Kurzform von **YHWH**.
+(*YaḥzəYāh* / יַחְזְיָה) bedeutet „Yāh sieht“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Dafür oder dagegen?
 
-Es regnet auf [[Yerushalayim|Yəřūshālayim]]. Die Menge, die draußen sitzt, ist bereit, die fremden Frauen fortzuschicken, bittet aber um Zeit. Da „*traten*“ Yaḥzəyāh, Sohn von [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], und [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] „*zu dieser Sache auf*“ (*Esra* 10:15).
+Es regnet auf [[Yerushalayim|Yəřūshālayim]]. Die Menge, die draußen sitzt, ist bereit, die fremden Frauen fortzuschicken, bittet aber um Zeit. Da „*traten*“ YaḥzəYāh, Sohn von [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], und [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] „*zu dieser Sache auf*“ (*Esra* 10:15).
 
 ==Das Hebräische lässt sich auf zwei Arten verstehen==: Sie haben sich gegen die Entscheidung gestellt, oder sie haben die Sache in die Hand genommen. Das kleine Wort am Anfang des Satzes, „aber“, lässt eher an eine Ablehnung denken. Der Text entscheidet es nicht.
 
@@ -30,3 +30,5 @@ Das Haus: [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], der Vater.
 ## Source
 
 3167 · יַחְזְיָה
+
+Nature : personne

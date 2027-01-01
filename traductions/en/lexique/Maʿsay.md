@@ -12,13 +12,13 @@
 
 ## Five ancestors behind him
 
-Maʿsay is a **kohén** of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. His line goes back five steps, from [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] to [[ʾImmer-pere-de-Meshillemit|ʾImméř]] (*1 Chronicles* 9:12).
+Maʿsay is a **kohén** of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. His line goes back five steps, from [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]] to [[ʾImmer-pere-de-Meshillemit|ʾImméř]] (*1 Chronicles* 9:12).
 
 In the same place in the list, *Nehemiah* 11:13 names a man with a similar name, ʿĂmashsay, whose line also ends with [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. It is probably him. His brothers number 128, **gibbōřīm**, men of strength (*Nehemiah* 11:14). They are needed: the service of the house of God calls for strong arms.
 
 ## See also
 
-House: [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]], the father.
+House: [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]], the father.
 
 ## How we know this
 
@@ -28,3 +28,5 @@ House: [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]], the father.
 ## Source
 
 4640 · מַעְשַׂי
+
+Nature : personne

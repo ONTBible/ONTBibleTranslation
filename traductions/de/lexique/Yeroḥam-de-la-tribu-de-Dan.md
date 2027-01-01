@@ -15,11 +15,11 @@
 
 ## Vater des Oberhaupts von Dān
 
-Der Sohn von Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], führt zur Zeit von [[Dawid|Dāwid]] den Stamm [[Dan|Dān]] (*1. Chronik* 27:22). Sieben Männer der Bibel heißen Yəřoḥām. Der bekannteste ist [[Yeroḥam-fils-d-ʾElihuʾ|der Großvater]] von [[Shemuʾel|Shəmūʾél]], der [[Dawid|Dāwid]] das Öl auf den Kopf goss (*1. Samuel* 1:1). Dieser hier lebt ein oder zwei Generationen später, in einem anderen Stamm.
+Der Sohn von Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]], führt zur Zeit von [[Dawid|Dāwid]] den Stamm [[Dan|Dān]] (*1. Chronik* 27:22). Sieben Männer der Bibel heißen Yəřoḥām. Der bekannteste ist [[Yeroḥam-fils-d-ʾElihuʾ|der Großvater]] von [[Shemuʾel|ShəmūʾÉl]], der [[Dawid|Dāwid]] das Öl auf den Kopf goss (*1. Samuel* 1:1). Dieser hier lebt ein oder zwei Generationen später, in einem anderen Stamm.
 
 ## Siehe auch
 
-Der Sohn: [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]].
+Der Sohn: [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]].
 
 ## Derselbe Name
 
@@ -27,10 +27,10 @@ Sechs weitere Personen tragen ihn.
 
 - [[Yeroḥam-de-Gedor|Yəřoḥām von Gədōř]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, Sohn von ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, Vater von Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרֹחָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3395 gehört ihnen allen.
+
+Nature : personne

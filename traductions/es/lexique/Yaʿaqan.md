@@ -16,7 +16,7 @@
 
 Yaʿăqān es el tercer hijo de [[ʾEtser|ʾÉtsèř]], uno de los jefes que vivían en el país de [[Seʿir|Séʿīř]] antes que los hijos de [[ʿEsaw|ʿÉsāw]] (*1 Crónicas* 1:42).
 
-Mucho más tarde, el pueblo de [[Yisraʾel|Yisřāʾél]] atraviesa el desierto después de su salida de [[Mitsrayim|Mitsřayim]]. Una de sus etapas se llama [[Bene-Yaʿaqan|Bəné Yaʿăqān]], «los hijos de Yaʿăqān» (*Números* 33:31). Había allí unos pozos (*Deuteronomio* 10:6). Es quizá el lugar de su familia. El texto no lo dice.
+Mucho más tarde, el pueblo de [[Yisraʾel|YisřāʾÉl]] atraviesa el desierto después de su salida de [[Mitsrayim|Mitsřayim]]. Una de sus etapas se llama [[Bene-Yaʿaqan|Bəné Yaʿăqān]], «los hijos de Yaʿăqān» (*Números* 33:31). Había allí unos pozos (*Deuteronomio* 10:6). Es quizá el lugar de su familia. El texto no lo dice.
 
 ## Ver también
 
@@ -33,3 +33,5 @@ Sus hermanos: [[Bilhan-fils-de-ʾEtser|Bilhān]] y [[Zaʿawan|Zaʿăwān]].
 ## Source
 
 3292 · יַעֲקָן
+
+Nature : personne

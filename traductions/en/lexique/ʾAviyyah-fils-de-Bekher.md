@@ -1,4 +1,4 @@
-# ʾĂviyyāh, son of Bèkhèř
+# ʾĂviYYāh, son of Bèkhèř
 
 ## Pronunciation
 
@@ -11,30 +11,30 @@
 
 ## The **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. Yāh is a short form of **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). The name means “Yāh is my father”. Yāh is a short form of **YHWH**.
 
 ## The seventh out of nine
 
-[[Bekher-fils-de-Binyamin|Bèkhèř]], son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], has nine sons in this list. ʾĂviyyāh is the seventh (*1 Chronicles* 7:8). Among them all, they are the origin of 20,200 fighting men (*1 Chronicles* 7:9).
+[[Bekher-fils-de-Binyamin|Bèkhèř]], son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], has nine sons in this list. ʾĂviYYāh is the seventh (*1 Chronicles* 7:8). Among them all, they are the origin of 20,200 fighting men (*1 Chronicles* 7:9).
 
-This name was given to very different people: a [[ʾAviyyah-fils-de-Reḥavʿam|mèlèkh of Yəhūdāh]], that is, a king, a [[ʾAviyyah-fils-de-Shemuʾel|son of Shəmūʾél]], and a [[ʾAviyyah-femme-de-Ḥetsron|woman]].
+This name was given to very different people: a [[ʾAviyyah-fils-de-Reḥavʿam|mèlèkh of Yəhūdāh]], that is, a king, a [[ʾAviyyah-fils-de-Shemuʾel|son of ShəmūʾÉl]], and a [[ʾAviyyah-femme-de-Ḥetsron|woman]].
 
 ## See also
 
 House: [[Bekher-fils-de-Binyamin|Bèkhèř]], the father.
 
-Brothers: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Brothers: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, wife of Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, son of Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, son of Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, son of Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén of the eighth division]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén returned from Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, wife of Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, son of ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, son of Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, son of Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén of the eighth division]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén returned from Bāvèl]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Six other people bear it.
 — · אֲבִיָּה
 
 Several people bear this name; the number 29 belongs to all of them.
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 One man is missing from the Twelve, for [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] the [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] is dead. [[Kefaʾ|Kéfāʾ]] proposes to replace him. It must be someone who followed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] from the **təvīlāh** of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the immersion in water, until the last day.
 
-Two men are suitable: Yōséf and [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Acts of the Apostles* 1:23). They pray, then they cast lots. The lot falls on the other. So Yōséf had seen everything from the beginning. No book speaks of him before that day, or after.
+Two men are suitable: Yōséf and [[Mattityah-choisi-par-le-sort|MattithYāh]] (*Acts of the Apostles* 1:23). They pray, then they cast lots. The lot falls on the other. So Yōséf had seen everything from the beginning. No book speaks of him before that day, or after.
 
 ## In Greek
 
@@ -31,11 +31,11 @@ A single verse gives his three names (*Acts of the Apostles* 1:23), and Greek do
 Nine other people bear it.
 
 - [[Yosef-de-Harimataia|Yōséf of Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf of the second family of Bānī]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, son of ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, son of Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, son of Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, son of MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, son of Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, father of Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, husband of Miřyām]]
@@ -54,3 +54,5 @@ G923 · Βαρσαββᾶς
 G2459 · Ἰοῦστος
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

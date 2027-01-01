@@ -19,7 +19,7 @@ The lot gives [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] the south gate. To his sons, it
 
 House: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], the father.
 
-Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
+Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ Five other people bear it.
 — · יוֹאָח
 
 Several people bear this name; the number 3098 belongs to all of them.
+
+Nature : personne

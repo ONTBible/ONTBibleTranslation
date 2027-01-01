@@ -38,3 +38,5 @@ Vier weitere Personen tragen ihn.
 — · אֶלְנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 494 gehört ihnen allen.
+
+Nature : personne

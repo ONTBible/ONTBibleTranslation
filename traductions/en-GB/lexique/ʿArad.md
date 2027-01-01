@@ -14,13 +14,13 @@
 
 ## A man with the name of a city
 
-When [[Yisraʾel|Yisřāʾél]] was arriving from the desert, the king of the city of ʿĂřād attacked it and took prisoners (*Numbers* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
+When [[Yisraʾel|YisřāʾÉl]] was arriving from the desert, the king of the city of ʿĂřād attacked it and took prisoners (*Numbers* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
 
 ## See also
 
 House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
 
-Brothers: [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Brothers: [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brothers: [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yere
 — · עֲרָד
 
 The number 6166 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

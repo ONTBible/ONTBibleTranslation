@@ -32,3 +32,5 @@ Auch [[Shekhem|Shəkhèm]] hatte sein Béth Millōʾ. Dessen Leute machen zusamm
 ## Source
 
 4407 · בֵּית מִלֹּא
+
+Nature : lieu

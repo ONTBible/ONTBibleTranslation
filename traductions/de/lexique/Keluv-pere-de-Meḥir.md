@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · כְּלוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3620 gehört ihnen allen.
+
+Nature : personne

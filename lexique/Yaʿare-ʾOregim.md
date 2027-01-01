@@ -34,3 +34,5 @@ Son fils : [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]].
 ## Source
 
 3296 · יַעֲרֵי אֹרְגִים
+
+Nature : personne

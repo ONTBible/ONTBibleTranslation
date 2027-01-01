@@ -29,3 +29,5 @@
 ## Source
 
 8204 · שִׁפְטָן
+
+Nature : personne

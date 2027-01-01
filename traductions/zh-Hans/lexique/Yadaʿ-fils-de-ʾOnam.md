@@ -32,3 +32,5 @@ Yādāʿ（雅¯达¯鄂）是 [[Shammay-fils-d-ʾOnam|Shammay]]（沙姆玛伊�
 ## Source
 
 3047 · יָדָע
+
+Nature : personne

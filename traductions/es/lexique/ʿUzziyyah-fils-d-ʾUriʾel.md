@@ -1,4 +1,4 @@
-# ʿUzziyyāh, hijo de ʾŪřīʾél
+# ʿUzziYYāh, hijo de ʾŪřīʾÉl
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה). El nombre significa «mi fuerza es Yāh». *Yāh* es una forma corta de **YHWH**.
+(*ʿUzziYYāh* / עֻזִּיָּה). El nombre significa «mi fuerza es Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos nombres, como el mèlèkh
 
-ʿUzziyyāh es de la tribu de [[Lewi|Léwī]], hijo de [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] y padre de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Crónicas* 6:9 (6:24)). En la lista que remonta desde [[Heman-le-chanteur|Hémān]], el hombre colocado allí se llama ʿĂzařyāh (*1 Crónicas* 6:21 (6:36)).
+ʿUzziYYāh es de la tribu de [[Lewi|Léwī]], hijo de [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]] y padre de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Crónicas* 6:9 (6:24)). En la lista que remonta desde [[Heman-le-chanteur|Hémān]], el hombre colocado allí se llama ʿĂzařYāh (*1 Crónicas* 6:21 (6:36)).
 
-Hay un caso semejante, y es seguro. A un **mèlèkh** de [[Yehudah|Yəhūdāh]] se lo nombra unas veces [[ʿUzziyyahu|ʿUzziyyāh]], otras [[ʿUzziyyahu|ʿĂzařyāh]]. Los dos nombres se parecen y pudieron servir para una sola persona.
+Hay un caso semejante, y es seguro. A un **mèlèkh** de [[Yehudah|Yəhūdāh]] se lo nombra unas veces [[ʿUzziyyahu|ʿUzziYYāh]], otras [[ʿUzziyyahu|ʿĂzařYāh]]. Los dos nombres se parecen y pudieron servir para una sola persona.
 
 ## Ver también
 
-Su casa: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]], su padre.
+Su casa: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]], su padre.
 
 Su hijo: [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
@@ -29,8 +29,8 @@ Su hijo: [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
 Otras dos personas lo llevan.
 
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh, hijo de Zəkhařyāh]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh, kohén de la familia de Ḥāřim]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh, hijo de ZəkhařYāh]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh, kohén de la familia de Ḥāřim]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · עֻזִּיָּה
 
 Varias personas llevan este nombre; el número 5818 es el de todas ellas.
+
+Nature : personne

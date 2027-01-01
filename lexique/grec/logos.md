@@ -18,7 +18,7 @@ Les philosophes ont bâti là-dessus. Pour Aristote, l'homme est le seul vivant 
 
 ### Neuf fois sur dix, un dāvāř
 
-Quand on compare la Septante à l'hébreu, *logos* se trouve 738 fois face à un mot hébreu, et 668 fois c'est **dāvāř** : ==neuf fois sur dix==. Quand [[Yirmeyahu|Yiřməyāhū]] raconte son appel, « *il advint, le* **dāvāř** *de* **YHWH**, *vers moi* » (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jérémie* 1:4, le grec écrit *logos kuriou*.
+Quand on compare la Septante à l'hébreu, *logos* se trouve 738 fois face à un mot hébreu, et 668 fois c'est **dāvāř** : ==neuf fois sur dix==. Quand [[Yirmeyahu|YiřməYāhū]] raconte son appel, « *il advint, le* **dāvāř** *de* **YHWH**, *vers moi* » (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jérémie* 1:4, le grec écrit *logos kuriou*.
 
 [[Mikhah|Mīkhāh]] l'emploie à côté de la *tōřāh*, dans un parallèle parfait : « *de* [[Tsiyyon|Tsiyyōn]] *sortira la* torah *et le* **dāvāř** *de* **YHWH** *de* [[Yerushalayim|Yəřūshālayim]] » (*kī mi-Tsiyyōn tétséʾ thōřāh ū-dəvař YHWH mīřūshālayim* / כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר יְהוָה מִירוּשָׁלִָם), *Michée* 4:2. Le grec y met *nomos* et *logos*.
 

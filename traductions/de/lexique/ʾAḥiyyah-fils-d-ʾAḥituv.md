@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, Sohn von ʾĂḥitūv
+# ʾĂḥiYYāh, Sohn von ʾĂḥitūv
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). Der Name bedeutet „Yāh ist mein Bruder“. Yāh ist eine Kurzform von **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). Der Name bedeutet „Yāh ist mein Bruder“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der kohén im Lager
 
-Es ist Krieg, und [[Shaʾul-fils-de-Qish|Shāʾūl]] wartet mit sechshundert Mann unter einem Baum. ʾĂḥiyyāh ist bei ihm. Er trägt den *ʾéfōd*, das Gewand, mit dem man **YHWH** befragt (*1. Samuel* 14:3).
+Es ist Krieg, und [[Shaʾul-fils-de-Qish|Shāʾūl]] wartet mit sechshundert Mann unter einem Baum. ʾĂḥiYYāh ist bei ihm. Er trägt den *ʾéfōd*, das Gewand, mit dem man **YHWH** befragt (*1. Samuel* 14:3).
 
 Er kommt aus einer verwundeten Familie. Sein Urgroßvater ist [[ʿEli-kohen-à-Shiloh|ʿÉlī]], der alte **kohén** von [[Shiloh]]. Sein Großvater [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] ist an dem Tag gestorben, an dem man die Lade von **YHWH** verloren hat.
 
@@ -35,14 +35,14 @@ Das Haus: [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]], der Vater.
 
 Acht weitere Personen tragen ihn.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh von Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, Sohn von ʾÉhūd]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, Sohn von Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, Hüter der Schätze]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, der Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, Vater von Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, Schreiber von Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh von Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, Sohn von ʾÉhūd]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, Sohn von YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, Hüter der Schätze]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, der Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, Vater von Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, Schreiber von Shəlomoh]]
 
 ## Woher wir das wissen
 
@@ -55,3 +55,5 @@ Acht weitere Personen tragen ihn.
 — · אֲחִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 281 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Məhétavʾél, padre de Dəlāyāh
+# MəhétavʾÉl, padre de DəlāYāh
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Məhétavʾél* / מְהֵיטַבְאֵל) significa «**ʾÉl** hace bien». **ʾÉl** significa Dios.
+(*MəhétavʾÉl* / מְהֵיטַבְאֵל) significa «**ʾÉl** hace bien». **ʾÉl** significa Dios.
 
 ## El abuelo
 
-Cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] habla de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], el hombre pagado para asustarlo, da el nombre de su padre, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], y el de su abuelo, Məhétavʾél (*Nehemías* 6:10). Lo señala así con precisión, porque muchos hombres se llaman Shəmaʿyāh en esa época. El nombre de Məhétavʾél, en cambio, es muy raro. La única otra persona que lo lleva es [[Mehetavʾel-fille-de-Matred|una mujer]], la esposa de un rey de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:39).
+Cuando [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] habla de [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]], el hombre pagado para asustarlo, da el nombre de su padre, [[Delayah-pere-de-Shemaʿyah|DəlāYāh]], y el de su abuelo, MəhétavʾÉl (*Nehemías* 6:10). Lo señala así con precisión, porque muchos hombres se llaman ShəmaʿYāh en esa época. El nombre de MəhétavʾÉl, en cambio, es muy raro. La única otra persona que lo lleva es [[Mehetavʾel-fille-de-Matred|una mujer]], la esposa de un rey de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:39).
 
 ## Ver también
 
-Su hijo: [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]].
+Su hijo: [[Delayah-pere-de-Shemaʿyah|DəlāYāh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Mehetavʾel-fille-de-Matred|Məhétavʾél, hija de Matřéd]]
+- [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl, hija de Matřéd]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · מְהֵיטַבְאֵל
 
 Varias personas llevan este nombre; el número 4105 es el de todas ellas.
+
+Nature : personne

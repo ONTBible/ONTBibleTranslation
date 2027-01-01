@@ -10,7 +10,7 @@
 
 ### A sheet, a scroll
 
-In the synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is handed the (*biblion* / βιβλίον) of the **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]. He unrolls it and finds the passage (*Luke* 4:17). Then he rolls it up and gives it back (*Luke* 4:20). ==There are no pages to turn.== *Revelation* makes an image of this: the **shāmayim** draw back “*like a* biblion *being rolled up*” (*Revelation* 6:14).
+In the synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is handed the (*biblion* / βιβλίον) of the **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]. He unrolls it and finds the passage (*Luke* 4:17). Then he rolls it up and gives it back (*Luke* 4:20). ==There are no pages to turn.== *Revelation* makes an image of this: the **shāmayim** draw back “*like a* biblion *being rolled up*” (*Revelation* 6:14).
 
 The word is a diminutive of *biblos*. It first names a piece of papyrus, and so also a simple paper: a petition, a legal document. Some [[Farisaioi|Pəřūshīm]] ask why [[Mosheh|Moshèh]] commanded “*to give a* biblion *of dismissal*” to the wife who is sent away (*Matthew* 19:7).
 

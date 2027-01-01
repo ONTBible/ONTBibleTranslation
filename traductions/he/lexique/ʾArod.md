@@ -33,3 +33,5 @@
 ## Source
 
 720 · אֲרוֹד
+
+Nature : personne

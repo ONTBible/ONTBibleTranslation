@@ -30,3 +30,5 @@
 ## Source
 
 1118 · בִּמְהָל
+
+Nature : personne

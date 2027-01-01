@@ -35,3 +35,5 @@ Der Hafen davor: [[Assos]]. Die Insel danach: [[Khios]].
 ## Source
 
 G3412 · Μιτυλήνη
+
+Nature : lieu

@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], preso en [[Rome|Rōmē]], recibe a los principales de los [[Ioudaioi|Yəhūdīm]] de la ciudad. «*Es por la esperanza* de [[Yisraʾel|Yisřāʾél]] *por lo que* perikeimai *esta cadena*» (*Hechos de los Apóstoles* 28:20): la llevo alrededor de mí.
+[[Shaʾul-de-Tarsos|Shāʾūl]], preso en [[Rome|Rōmē]], recibe a los principales de los [[Ioudaioi|Yəhūdīm]] de la ciudad. «*Es por la esperanza* de [[Yisraʾel|YisřāʾÉl]] *por lo que* perikeimai *esta cadena*» (*Hechos de los Apóstoles* 28:20): la llevo alrededor de mí.
 
 El verbo (*perikeimai* / περίκειμαι) dice una cosa puesta todo alrededor, o a la persona que la lleva. *Keimai* es «estar tendido, estar puesto». Así puede una piedra de molino rodear un cuello. Más valdría eso, y el mar, que hacer tropezar a uno de estos pequeños (*Marcos* 9:42).
 

@@ -14,7 +14,7 @@ She takes the word up again in her song: **ʾĔlohīm** “*has looked upon the 
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers only a few uses to compare: there *doulē* stands for *shifḥāh* four times and for *ʾāmāh* three times. That is not many, but these are the two Hebrew nouns for the servant woman.
 
-For the day when the **Řūaḥ** is poured out, [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|Yōʾél]]: “*on my slaves and on my* doulas” (*Acts of the Apostles* 2:18). The Hebrew said “the servant women”, without “my” (*Joel* 3:2).
+For the day when the **Řūaḥ** is poured out, [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|YōʾÉl]]: “*on my slaves and on my* doulas” (*Acts of the Apostles* 2:18). The Hebrew said “the servant women”, without “my” (*Joel* 3:2).
 
 ## How we know this
 

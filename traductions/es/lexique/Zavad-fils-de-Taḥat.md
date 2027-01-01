@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · זָבָד
 
 Varias personas llevan este nombre; el número 2066 es el de todas ellas.
+
+Nature : personne

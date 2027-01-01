@@ -12,7 +12,7 @@
 
 ## Ein Urenkel von Yəhūdāh
 
-Die Familie von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] eröffnet die großen Listen der *1. Chronik*. [[Perets-fils-de-Yehudah|Pèřèts]], einer seiner Söhne, hat als Sohn [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Und [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] hat drei Söhne: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], den Erstgeborenen, [[Ram-fils-de-Ḥetsron|Řām]], von dem [[Dawid|Dāwid]] kommen wird, und Kālév.
+Die Familie von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] eröffnet die großen Listen der *1. Chronik*. [[Perets-fils-de-Yehudah|Pèřèts]], einer seiner Söhne, hat als Sohn [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Und [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] hat drei Söhne: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], den Erstgeborenen, [[Ram-fils-de-Ḥetsron|Řām]], von dem [[Dawid|Dāwid]] kommen wird, und Kālév.
 
 Man erzählt von ihm weder einen Kampf noch eine Reise. Aber keiner der drei Brüder hat so viele Frauen, Kinder und Dörfer, die mit seinem Namen verbunden sind.
 
@@ -20,7 +20,7 @@ Man erzählt von ihm weder einen Kampf noch eine Reise. Aber keiner der drei Br�
 
 Seine erste genannte **ʾishshāh** ist [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]. Sie stirbt. Da heiratet Kālév [[ʾEfratah|ʾÈfřāth]], die ihm [[Ḥur-de-Yehudah|Ḥūř]] schenkt (*1. Chronik* 2:19).
 
-==[[Ḥur-de-Yehudah|Ḥūř]] ist der Großvater von [[Betsalʾel|Bətsalʾél]]==, dem Kunsthandwerker, der in der Wüste das Zelt von **YHWH** anfertigen wird, mit Gold, Silber, Stein und Holz (*Exodus* 35:30-33).
+==[[Ḥur-de-Yehudah|Ḥūř]] ist der Großvater von [[Betsalʾel|BətsalʾÉl]]==, dem Kunsthandwerker, der in der Wüste das Zelt von **YHWH** anfertigen wird, mit Gold, Silber, Stein und Holz (*Exodus* 35:30-33).
 
 Kālév hat noch Kinder von zwei Nebenfrauen, Frauen, die mit niedrigerem Rang mit ihm verbunden sind: [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] und [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] (*1. Chronik* 2:46-48).
 
@@ -36,13 +36,13 @@ Ein anderer [[Kalev|Kālév]] ist viel berühmter. Er ist der Sohn von [[Yefunne
 
 Die beiden ähneln sich. Beide sind aus [[Yehudah|Yəhūdāh]], beide haben mit [[Ḥevron|Ḥèvřōn]] zu tun. Und die Liste endet mit diesen Worten: „*Die Tochter von Kālév ist [[ʿAkhsah-fille-de-Kalev-fils-de-Ḥetsron|ʿAkhsāh]]*“ (*1. Chronik* 2:49). Nun ist [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] auch die Tochter des [[Kalev|Kālév]] aus *Josua* 15:16.
 
-Trotzdem sind die Väter nicht dieselben, und der Urgroßvater von [[Betsalʾel|Bətsalʾél]] kann kaum der Kundschafter sein, der zur Zeit von [[Betsalʾel|Bətsalʾél]] lebt. Vielleicht hat das Buch zwei Familien mit demselben Namen zusammengerückt. Es gibt keine Erklärung.
+Trotzdem sind die Väter nicht dieselben, und der Urgroßvater von [[Betsalʾel|BətsalʾÉl]] kann kaum der Kundschafter sein, der zur Zeit von [[Betsalʾel|BətsalʾÉl]] lebt. Vielleicht hat das Buch zwei Familien mit demselben Namen zusammengerückt. Es gibt keine Erklärung.
 
 ## Siehe auch
 
 Das Haus: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], der Vater.
 
-Die Brüder: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Seguv-fils-de-Ḥetsron|Səgūv]] und [[ʾAshḥur|ʾAshḥūř]].
+Die Brüder: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Seguv-fils-de-Ḥetsron|Səgūv]] und [[ʾAshḥur|ʾAshḥūř]].
 
 Die Frauen: [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], [[Yeriʿot|Yəřīʿōth]], [[ʾEfratah|ʾÈfřāthāh]], [[ʿEfah-concubine-de-Kalev|ʿÉfāh]], [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] und vielleicht [[Yohday]].
 
@@ -66,3 +66,5 @@ Eine weitere Person trägt ihn.
 — · כָּלֵב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3612 gehört ihnen allen.
+
+Nature : personne

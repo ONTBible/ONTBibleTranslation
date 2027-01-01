@@ -29,3 +29,5 @@ Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] hat in [[Yerushalayim|Yəřūshā
 — · עַדְנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5734 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bətsalʾél, hijo de ʾŪřī
+# BətsalʾÉl, hijo de ʾŪřī
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-Tres piezas, y una frase: *b-* (בְּ), ==en==; *tsél* (צֵל), ==la sombra==; y **ʾÉl**. *Bətsalʾél*: ==en la sombra de **ʾÉl**==.
+Tres piezas, y una frase: *b-* (בְּ), ==en==; *tsél* (צֵל), ==la sombra==; y **ʾÉl**. *BətsalʾÉl*: ==en la sombra de **ʾÉl**==.
 
 Hay que estar en el desierto para oírlo. En mitad del día, la sombra no es una falta de luz: es ==el lugar donde se puede vivir==. Estar en la sombra de alguien es estar bajo su custodia. «*El que habita en el* **séthèř** *de ʿÈlyōn pasa la noche a la sombra de Shadday*» (*Salmos* 91:1); «**YHWH** *es tu sombra, a tu mano derecha*» (*Salmos* 121:5).
 
 ## Llamado por su nombre
 
-**YHWH** dice a [[Mosheh|Moshèh]]: «*mira: he llamado por su* **shém** *a Bətsalʾél, hijo de [[ʾUri-fils-de-Ḥur|ʾŪřī]], hijo de [[Ḥur-de-Yehudah|Ḥūř]], de la tribu de [[Yehudah|Yəhūdāh]]*» (*Éxodo* 31:2). No es un **nāvīʾ**, ni un **kohén**, ni un jefe. Es ==un artesano==. Y la fórmula es la que *Isaías* empleará para [[Yisřāʾél]] (43:1) y para [[Kōřèsh]] (45:3-4): llamar por el **shém** (*qāřāʾ və-shém*).
+**YHWH** dice a [[Mosheh|Moshèh]]: «*mira: he llamado por su* **shém** *a BətsalʾÉl, hijo de [[ʾUri-fils-de-Ḥur|ʾŪřī]], hijo de [[Ḥur-de-Yehudah|Ḥūř]], de la tribu de [[Yehudah|Yəhūdāh]]*» (*Éxodo* 31:2). No es un **nāvīʾ**, ni un **kohén**, ni un jefe. Es ==un artesano==. Y la fórmula es la que *Isaías* empleará para [[YisřāʾÉl]] (43:1) y para [[Kōřèsh]] (45:3-4): llamar por el **shém** (*qāřāʾ və-shém*).
 
 «*Lo he llenado de la* **řūaḥ** de **ʾĔlohīm**, *de* **ḥokhmāh**, *de discernimiento, de* **daʿath** *y de toda obra*» (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Éxodo* 31:3.
 
@@ -32,9 +32,9 @@ Hace con sus manos el arca de la **bəřīth**, de madera de acacia, dos codos y
 
 ## Lo que queda de él
 
-Varios siglos más tarde, el altar de bronce ==que Bətsalʾél había hecho== está todavía allí, delante del *Mishkān*, en [[Givʿōn]]. [[Shelomoh|Shəlomoh]] y todo el **qāhāl** vienen a buscarlo allí (*2 Crónicas* 1:5). El texto ==designa el altar por el que lo hizo==: no el altar de [[Mosheh|Moshèh]], ni el altar del desierto, sino el altar que hizo Bətsalʾél.
+Varios siglos más tarde, el altar de bronce ==que BətsalʾÉl había hecho== está todavía allí, delante del *Mishkān*, en [[Givʿōn]]. [[Shelomoh|Shəlomoh]] y todo el **qāhāl** vienen a buscarlo allí (*2 Crónicas* 1:5). El texto ==designa el altar por el que lo hizo==: no el altar de [[Mosheh|Moshèh]], ni el altar del desierto, sino el altar que hizo BətsalʾÉl.
 
-Otro [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] aparece a la vuelta del exilio, en una lista (*Esdras* 10:30).
+Otro [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] aparece a la vuelta del exilio, en una lista (*Esdras* 10:30).
 
 ## Ver también
 
@@ -48,7 +48,7 @@ El que recibe la orden: [[Mosheh|Moshèh]]. El que vuelve a encontrar su altar: 
 
 Otra persona lo lleva.
 
-- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél de la familia de Paḥath Mōʾāv]]
+- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl de la familia de Paḥath Mōʾāv]]
 
 ## Cómo lo sabemos
 
@@ -60,3 +60,5 @@ Otra persona lo lleva.
 — · בְּצַלְאֵל
 
 Varias personas llevan este nombre; el número 1212 es el de todas ellas.
+
+Nature : personne

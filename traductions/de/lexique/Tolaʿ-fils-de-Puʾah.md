@@ -12,9 +12,9 @@
 
 ## Dreiundzwanzig Jahre in zwei Versen
 
-Nach der blutigen Herrschaft von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] „*stand* Tōlāʿ *auf, um [[Yisraʾel|Yisřāʾél]] zu retten*“ (*Richter* 10:1). Der Text sagt nicht, vor welchem Feind. Er ist aus dem Stamm [[Yissakhar|Yissākhāř]], wohnt aber in [[Shamir-ville-d-ʾEfrayim|Shāmīř]], im Bergland von [[ʾEfrayim|ʾÈfřayim]].
+Nach der blutigen Herrschaft von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] „*stand* Tōlāʿ *auf, um [[Yisraʾel|YisřāʾÉl]] zu retten*“ (*Richter* 10:1). Der Text sagt nicht, vor welchem Feind. Er ist aus dem Stamm [[Yissakhar|Yissākhāř]], wohnt aber in [[Shamir-ville-d-ʾEfrayim|Shāmīř]], im Bergland von [[ʾEfrayim|ʾÈfřayim]].
 
-==Er richtet [[Yisraʾel|Yisřāʾél]] dreiundzwanzig Jahre lang==: Er entscheidet die Streitfälle und führt das Volk. Er stirbt, und man begräbt ihn in [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Richter* 10:2). Keine Schlacht, kein Wort wird erzählt.
+==Er richtet [[Yisraʾel|YisřāʾÉl]] dreiundzwanzig Jahre lang==: Er entscheidet die Streitfälle und führt das Volk. Er stirbt, und man begräbt ihn in [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Richter* 10:2). Keine Schlacht, kein Wort wird erzählt.
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · תּוֹלָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 8439 gehört ihnen allen.
+
+Nature : personne

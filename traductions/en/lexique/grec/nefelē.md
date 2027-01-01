@@ -18,7 +18,7 @@ On the mountain, three disciples enter it in their turn: “*a* nefelē *came an
 
 ### The one that carries
 
-[[Daniyyeʾl|Dāniyyéʾl]] saw someone coming with the clouds of the **shāmayim**, “*like a son of man*” (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up these words: “*They will see the son of man coming in* nefelais” (*Mark* 13:26). And when he is lifted up, “*a* nefelē *took him from their sight*” (*Acts of the Apostles* 1:9).
+[[Daniyyeʾl|DāniyyÉʾl]] saw someone coming with the clouds of the **shāmayim**, “*like a son of man*” (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up these words: “*They will see the son of man coming in* nefelais” (*Mark* 13:26). And when he is lifted up, “*a* nefelē *took him from their sight*” (*Acts of the Apostles* 1:9).
 
 ## How we know this
 

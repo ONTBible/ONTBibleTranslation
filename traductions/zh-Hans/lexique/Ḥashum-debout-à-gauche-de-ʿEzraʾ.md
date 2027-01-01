@@ -24,7 +24,7 @@
 另有两个人也叫这个名字。
 
 - [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum（海¯舒姆），第一批回归者中一个家族的祖先]]
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（海¯舒姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（海¯舒姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · חָשֻׁם
 
 叫这个名字的不止一个人；编号 2828 是他们共用的。
+
+Nature : personne

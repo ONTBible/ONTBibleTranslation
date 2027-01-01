@@ -24,3 +24,5 @@
 ## Source
 
 1515 · גַּחַר
+
+Nature : personne

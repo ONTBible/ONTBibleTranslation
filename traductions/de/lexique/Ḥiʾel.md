@@ -1,4 +1,4 @@
-# Ḥīʾél
+# ḤīʾÉl
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Ḥīʾél* / חִיאֵל). Der Name bedeutet „**ʾÉl** lebt“. **ʾÉl** ist ein Name Gottes.
+(*ḤīʾÉl* / חִיאֵל). Der Name bedeutet „**ʾÉl** lebt“. **ʾÉl** ist ein Name Gottes.
 
 ## Der, der Yəřīḥoh wieder aufbaut
 
-Ḥīʾél ist aus [[Bet-ʾEl|Béth ʾÉl]]. Zur Zeit von [[ʾAḥʾav|ʾAḥʾāv]] baut er [[Yeriḥo|Yəřīḥoh]] wieder auf. Jahrhunderte zuvor hatte [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] diese Stadt eingenommen und verbrannt. Damals hatte er den gewarnt, der sie wieder aufbauen würde: „*Um den Preis seines Erstgeborenen wird er ihre Fundamente legen, um den Preis seines Jüngsten wird er ihre Tore aufrichten*“ (*Josua* 6:26).
+ḤīʾÉl ist aus [[Bet-ʾEl|Béth ʾÉl]]. Zur Zeit von [[ʾAḥʾav|ʾAḥʾāv]] baut er [[Yeriḥo|Yəřīḥoh]] wieder auf. Jahrhunderte zuvor hatte [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] diese Stadt eingenommen und verbrannt. Damals hatte er den gewarnt, der sie wieder aufbauen würde: „*Um den Preis seines Erstgeborenen wird er ihre Fundamente legen, um den Preis seines Jüngsten wird er ihre Tore aufrichten*“ (*Josua* 6:26).
 
-So geschieht es. Ḥīʾél verliert [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] am Anfang der Arbeiten und [[Seguv-fils-de-Ḥiʾel|Səgūv]] am Ende (*1. Könige* 16:34). Der Text sagt nicht, ob er das Wort von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kannte.
+So geschieht es. ḤīʾÉl verliert [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] am Anfang der Arbeiten und [[Seguv-fils-de-Ḥiʾel|Səgūv]] am Ende (*1. Könige* 16:34). Der Text sagt nicht, ob er das Wort von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kannte.
 
 ## Siehe auch
 
@@ -29,3 +29,5 @@ Die Kinder: [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] und [[Seguv-fils-de-Ḥi�
 ## Source
 
 2419 · חִיאֵל
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 Man prüft einen Bewerber, stellt fest, dass ihm das Nötige fehlt, und schließt ihn aus. (*apodokimazō* / ἀποδοκιμάζω) bedeutet ablehnen, ==nachdem man geprüft hat==. Jemand hat hingesehen und dann Nein gesagt.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben alle acht verglichenen Stellen dasselbe Verb wieder: (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), verwerfen. [[Yirmeyahu|Yiřməyāhū]] verwendet es für ein Metall, das der Schmelzer nicht rein bekommt: „*Verworfenes Silber hat man sie genannt, denn* **YHWH** *hat sie verworfen*“ (*Jeremia* 6:30).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben alle acht verglichenen Stellen dasselbe Verb wieder: (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), verwerfen. [[Yirmeyahu|YiřməYāhū]] verwendet es für ein Metall, das der Schmelzer nicht rein bekommt: „*Verworfenes Silber hat man sie genannt, denn* **YHWH** *hat sie verworfen*“ (*Jeremia* 6:30).
 
 *Māʾas* steht im Hebräischen auch im Psalm der Bauleute (*Psalmen* 118:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert ihn: „*Der Stein, den die Bauleute* apedokimasan, *gerade er ist zum Kopf der Ecke geworden*“ (*Matthäus* 21:42). Die ihn ablehnen, sind Leute vom Fach.
 

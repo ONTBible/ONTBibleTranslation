@@ -19,7 +19,7 @@ Das Griechische lässt das Verb gern im Plural und stellt *hekastos* daneben, im
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist die Übereinstimmung sehr deutlich: An 215 von 228 verglichenen Stellen hat das Hebräische (**ʾīsh** / אִישׁ | *hekastos* / ἕκαστος). Das Hebräische sagt **ʾīsh**, „ein Mann“, wo wir „jeder“ sagen. Als [[Naʿomi|Noʿŏmī]] ihre beiden Schwiegertöchter fortschickt, sagt sie ihnen, sie sollen zurückkehren, **ʾishshāh**, „*in das Haus ihrer Mutter*“ (*Rut* 1:8): eine Frau, das heißt jede.
 
-Diese Redeweise geht in das Griechisch der Briefe über. „*Redet die Wahrheit,* hekastos *mit seinem Nächsten*“ (*Epheser* 4:25) nimmt ein Wort von [[Zekharyah-le-naviʾ|Zəkhařyāh]] auf, wo im Hebräischen „**ʾīsh** *mit seinem Nächsten*“ steht (*Sacharja* 8:16).
+Diese Redeweise geht in das Griechisch der Briefe über. „*Redet die Wahrheit,* hekastos *mit seinem Nächsten*“ (*Epheser* 4:25) nimmt ein Wort von [[Zekharyah-le-naviʾ|ZəkhařYāh]] auf, wo im Hebräischen „**ʾīsh** *mit seinem Nächsten*“ steht (*Sacharja* 8:16).
 
 ### Jedem sein Teil
 

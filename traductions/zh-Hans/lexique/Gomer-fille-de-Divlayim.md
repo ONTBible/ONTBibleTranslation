@@ -22,7 +22,7 @@
 
 **ʾīsh**（以¯什）：[[Hosheaʿ|Hōshéaʿ]]（荷¯谢娅鄂）。
 
-儿女：[[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]]（易兹叻爱′勒）和 [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]]（罗′·噜海¯玛¯°）。
+儿女：[[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]]（易兹叻爱′勒）和 [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]]（罗′·噜海¯玛¯°）。
 
 ## 同名的人
 
@@ -42,3 +42,5 @@
 — · גֹּמֶר
 
 叫这个名字的不止一个人；编号 1586 是他们共用的。
+
+Nature : personne

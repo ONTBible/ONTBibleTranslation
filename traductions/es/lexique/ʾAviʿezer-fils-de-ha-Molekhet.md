@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · אֲבִיעֶזֶר
 
 Varias personas llevan este nombre; el número 44 es el de todas ellas.
+
+Nature : personne

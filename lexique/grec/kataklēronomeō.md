@@ -10,7 +10,7 @@
 
 Une terre est prise, puis elle devient la part de quelqu'un. (*kataklēronomeō* / κατακληρονομέω) contient *klēros*, le lot, la part qui revient à chacun. Le verbe va dans les deux sens. Il peut dire « recevoir en héritage », et il peut dire « donner en héritage ».
 
-Le seul emploi va dans le second sens. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ce qu'**ʾĔlohīm** a fait pour [[Yisraʾel|Yisřāʾél]] après le désert : « *ayant abattu sept* **gōyim** *en* **ʾèřèts** *de* [[Kenaʿan|Kənaʿan]], *il* kateklēronomēsen *leur* **ʾèřèts** » (*Actes* 13:19). La phrase ne redit pas à qui. Le récit parle du peuple depuis le début.
+Le seul emploi va dans le second sens. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ce qu'**ʾĔlohīm** a fait pour [[Yisraʾel|YisřāʾÉl]] après le désert : « *ayant abattu sept* **gōyim** *en* **ʾèřèts** *de* [[Kenaʿan|Kənaʿan]], *il* kateklēronomēsen *leur* **ʾèřèts** » (*Actes* 13:19). La phrase ne redit pas à qui. Le récit parle du peuple depuis le début.
 
 ## D'où nous le savons
 

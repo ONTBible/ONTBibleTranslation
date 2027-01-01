@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · צִיחָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 6727 gehört ihnen allen.
+
+Nature : personne

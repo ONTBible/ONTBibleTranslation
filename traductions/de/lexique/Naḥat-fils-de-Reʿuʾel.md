@@ -1,4 +1,4 @@
-# Naḥath, Sohn von Řəʿūʾél
+# Naḥath, Sohn von ŘəʿūʾÉl
 
 ## Aussprache
 
@@ -11,19 +11,19 @@
 
 (*Naḥath* / נַחַת). Dasselbe Wort gibt es im Hebräischen, und es bedeutet „Stille“, „Ruhe“. Man liest es in *Kohelet* 4:6 — besser eine Handvoll Ruhe als zwei Handvoll Mühe.
 
-## An der Spitze der Söhne von Řəʿūʾél
+## An der Spitze der Söhne von ŘəʿūʾÉl
 
-[[ʿEsaw|ʿÉsāw]] hat zwei Söhne, die ihm viele Enkel schenken, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath wird bei [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] als Erster genannt (*Genesis* 36:13). Seine Großmutter ist [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], Tochter von [[Yishmaʿeʾl|Yishmāʿéʾl]].
+[[ʿEsaw|ʿÉsāw]] hat zwei Söhne, die ihm viele Enkel schenken, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]. Naḥath wird bei [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] als Erster genannt (*Genesis* 36:13). Seine Großmutter ist [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], Tochter von [[Yishmaʿeʾl|YishmāʿÉʾl]].
 
 ## Eine Sippe mit seinem Namen
 
 *Genesis* 36:17 nennt ihn *ʾallūf*, das heißt Sippenoberhaupt. Seine drei Brüder sind es auch, „*im Land [[ʾEdom|ʾĔdōm]]*“. In dieser Familie hat jeder Sohn seine eigene Gruppe gebildet.
 
-Die Liste in *1. Chronik* 1:37 behält dieselbe Reihenfolge und beginnt auch mit ihm. Männer aus [[Lewi|Léwī]] werden viel später in [[Yisraʾel|Yisřāʾél]] seinen Namen tragen. Sie sind aus einer anderen Familie.
+Die Liste in *1. Chronik* 1:37 behält dieselbe Reihenfolge und beginnt auch mit ihm. Männer aus [[Lewi|Léwī]] werden viel später in [[Yisraʾel|YisřāʾÉl]] seinen Namen tragen. Sie sind aus einer anderen Familie.
 
 ## Siehe auch
 
-Das Haus: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], der Vater.
+Das Haus: [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], der Vater.
 
 Die Brüder: [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] und [[Mizzah|Mizzāh]].
 
@@ -31,7 +31,7 @@ Die Brüder: [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾe
 
 Eine weitere Person trägt ihn.
 
-- [[Naḥat-surveillant-sous-Ḥizqiyyahu|Naḥath, Aufseher unter Ḥizqiyyāhū]]
+- [[Naḥat-surveillant-sous-Ḥizqiyyahu|Naḥath, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · נַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5184 gehört ihnen allen.
+
+Nature : personne

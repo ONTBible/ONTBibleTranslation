@@ -1,4 +1,4 @@
-# Bətsalʾél, Sohn von ʾŪřī
+# BətsalʾÉl, Sohn von ʾŪřī
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-Drei Teile und ein Satz: *b-* (בְּ), ==in==; *tsél* (צֵל), ==der Schatten==; und **ʾÉl**. *Bətsalʾél*: ==im Schatten von **ʾÉl**==.
+Drei Teile und ein Satz: *b-* (בְּ), ==in==; *tsél* (צֵל), ==der Schatten==; und **ʾÉl**. *BətsalʾÉl*: ==im Schatten von **ʾÉl**==.
 
 Man muss in der Wüste stehen, um es zu hören. Mitten am Tag ist der Schatten kein Mangel an Licht: Er ist ==der Ort, an dem man leben kann==. Im Schatten von jemandem stehen heißt, unter seinem Schutz sein. „*Wer im* **séthèř** *von ʿÈlyōn wohnt, verbringt die Nacht im Schatten von Shadday*“ (*Psalmen* 91:1); „**YHWH** *ist dein Schatten, zu deiner rechten Hand*“ (*Psalmen* 121:5).
 
 ## Bei seinem Namen gerufen
 
-**YHWH** sagt zu [[Mosheh|Moshèh]]: „*Sieh: Ich habe bei seinem* **shém** *gerufen Bətsalʾél, Sohn von [[ʾUri-fils-de-Ḥur|ʾŪřī]], Sohn von [[Ḥur-de-Yehudah|Ḥūř]], aus dem Stamm [[Yehudah|Yəhūdāh]]*“ (*Exodus* 31:2). Er ist kein **nāvīʾ**, kein **kohén**, kein Oberhaupt. Er ist ==ein Handwerker==. Und die Formel ist die, die *Jesaja* für [[Yisřāʾél]] (43:1) und für [[Kōřèsh]] (45:3-4) verwenden wird: beim **shém** rufen (*qāřāʾ və-shém*).
+**YHWH** sagt zu [[Mosheh|Moshèh]]: „*Sieh: Ich habe bei seinem* **shém** *gerufen BətsalʾÉl, Sohn von [[ʾUri-fils-de-Ḥur|ʾŪřī]], Sohn von [[Ḥur-de-Yehudah|Ḥūř]], aus dem Stamm [[Yehudah|Yəhūdāh]]*“ (*Exodus* 31:2). Er ist kein **nāvīʾ**, kein **kohén**, kein Oberhaupt. Er ist ==ein Handwerker==. Und die Formel ist die, die *Jesaja* für [[YisřāʾÉl]] (43:1) und für [[Kōřèsh]] (45:3-4) verwenden wird: beim **shém** rufen (*qāřāʾ və-shém*).
 
 „*Ich habe ihn erfüllt mit der* **řūaḥ** von **ʾĔlohīm**, *mit* **ḥokhmāh**, *mit Unterscheidungsvermögen, mit* **daʿath** *und mit jedem Werk*“ (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Exodus* 31:3.
 
@@ -32,9 +32,9 @@ Er macht mit seinen Händen die Lade der **bəřīth**, aus Akazienholz, zweiein
 
 ## Was von ihm bleibt
 
-Mehrere Jahrhunderte später steht der bronzene Altar, ==den Bətsalʾél gemacht hatte==, noch immer da, vor dem *Mishkān*, in [[Givʿōn]]. [[Shelomoh|Shəlomoh]] und der ganze **qāhāl** suchen ihn dort auf (*2. Chronik* 1:5). Der Text ==bezeichnet den Altar nach dem, der ihn gemacht hat==: nicht der Altar von [[Mosheh|Moshèh]], nicht der Altar der Wüste, sondern der Altar, den Bətsalʾél gemacht hat.
+Mehrere Jahrhunderte später steht der bronzene Altar, ==den BətsalʾÉl gemacht hatte==, noch immer da, vor dem *Mishkān*, in [[Givʿōn]]. [[Shelomoh|Shəlomoh]] und der ganze **qāhāl** suchen ihn dort auf (*2. Chronik* 1:5). Der Text ==bezeichnet den Altar nach dem, der ihn gemacht hat==: nicht der Altar von [[Mosheh|Moshèh]], nicht der Altar der Wüste, sondern der Altar, den BətsalʾÉl gemacht hat.
 
-Ein anderer [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] kommt bei der Rückkehr aus dem Exil vor, in einer Liste (*Esra* 10:30).
+Ein anderer [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] kommt bei der Rückkehr aus dem Exil vor, in einer Liste (*Esra* 10:30).
 
 ## Siehe auch
 
@@ -48,7 +48,7 @@ Der den Befehl empfängt: [[Mosheh|Moshèh]]. Der seinen Altar wiederfindet: [[S
 
 Eine weitere Person trägt ihn.
 
-- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél aus der Familie von Paḥath Mōʾāv]]
+- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl aus der Familie von Paḥath Mōʾāv]]
 
 ## Woher wir das wissen
 
@@ -60,3 +60,5 @@ Eine weitere Person trägt ihn.
 — · בְּצַלְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 1212 gehört ihnen allen.
+
+Nature : personne

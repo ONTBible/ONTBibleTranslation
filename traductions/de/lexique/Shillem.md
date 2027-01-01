@@ -26,7 +26,7 @@ In *1. Chronik* 7:13 kehrt dieselbe Liste wieder, aber der vierte Sohn heißt do
 
 Das Haus: [[Naftali|Naftālī]], der Vater.
 
-Die Brüder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] und [[Yetser-fils-de-Naftali|Yétsèř]].
+Die Brüder: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]] und [[Yetser-fils-de-Naftali|Yétsèř]].
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Die Brüder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] un
 ## Source
 
 8006 · שִׁלֵּם
+
+Nature : personne

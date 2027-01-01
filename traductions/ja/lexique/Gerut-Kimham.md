@@ -17,7 +17,7 @@
 
 ## 最後の休み場所
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は滅ぼされました。[[Bavel|Bāvèl]]（バーヴェㇽ゚）が総督に立てた[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）を、[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）が暗殺したところです。残った人々は、罰を受けるのを恐れています。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（ヨーʿハーナーン）が彼らを連れて行きます。兵士たち、女たち、子どもたちです。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）は滅ぼされました。[[Bavel|Bāvèl]]（バーヴェㇽ゚）が総督に立てた[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）を、[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）が暗殺したところです。残った人々は、罰を受けるのを恐れています。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（ヨーʿハーナーン）が彼らを連れて行きます。兵士たち、女たち、子どもたちです。
 
 「*彼らは行って、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）のそばのGéřūth Kimhām（ゲールーㇲ゚・キㇺハーㇺ）にとどまった。[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ行くためである*」（*エレミヤ書* 41:17）。道の途中の宿屋なのかもしれません。
 
@@ -36,3 +36,5 @@
 ## Source
 
 1628 · גֵּרוּת כִּמְהָם
+
+Nature : lieu

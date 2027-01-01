@@ -50,3 +50,5 @@ The one named with him: [[Hermes-dieu-des-Grecs|Hermēs]]. His sons, on a ship: 
 G2203 · Ζεύς
 
 This name comes to us only from the Greek.
+
+Nature : dieu

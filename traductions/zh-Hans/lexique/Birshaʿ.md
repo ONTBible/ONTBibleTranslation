@@ -36,3 +36,5 @@
 ## Source
 
 1306 · בִּרְשַׁע
+
+Nature : personne

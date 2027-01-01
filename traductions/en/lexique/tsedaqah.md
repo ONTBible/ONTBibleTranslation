@@ -23,7 +23,7 @@ English Bibles often say “righteousness” for this word, and “justice” fo
 
 In Hebrew they still sit at the same table: one verse out of three that has **tsədāqāh** has **mishpāt** too. You can hear them this way. **tsədāqāh** is ==the just order==, and **mishpāt** is ==the decision that restores it==. And **tsədāqāh** is less *in* someone than *between* people. You see it when the cloak goes home.
 
-*Yəshaʿyāhū* plays on their sound. **YHWH** expected **mishpāt** from his vineyard, and what he got was *mispāḥ*, probably bloodshed. He expected **tsədāqāh**, and what he got was *tsəʿāqāh*, ==the cry== (Isaiah 5:7). In Hebrew, a single letter changes in that last pair, and all is lost.
+*YəshaʿYāhū* plays on their sound. **YHWH** expected **mishpāt** from his vineyard, and what he got was *mispāḥ*, probably bloodshed. He expected **tsədāqāh**, and what he got was *tsəʿāqāh*, ==the cry== (Isaiah 5:7). In Hebrew, a single letter changes in that last pair, and all is lost.
 
 ## What is counted to ʾAvřām
 

@@ -23,3 +23,5 @@ Der Erzähler berichtet seinen Tod zweimal und wiederholt Wort für Wort das Ges
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

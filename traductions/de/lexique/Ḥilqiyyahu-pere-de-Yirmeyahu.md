@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, Vater von Yiřməyāhū
+# ḤilqiYYāhū, Vater von YiřməYāhū
 
 ## Aussprache
 
@@ -12,25 +12,25 @@
 
 ## Der **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ) bedeutet „mein Anteil ist **YHWH**“. Ein Anteil, das ist das Stück Land oder Besitz, das jedem zufällt.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ) bedeutet „mein Anteil ist **YHWH**“. Ein Anteil, das ist das Stück Land oder Besitz, das jedem zufällt.
 
 ## Ein Dorf von kohănīm
 
-Das Buch *Jeremia* beginnt mit seinem Namen: „*Worte von [[Yirmeyahu|Yiřməyāhū]], Sohn von Ḥilqiyyāhū, einem der **kohănīm**, die in [[ʿAnatot|ʿĂnāthōth]] waren*“ (*Jeremia* 1:1). Die **kohănīm** dienen im Heiligtum. Ihr Dorf liegt im Land von [[Binyamin|Binyāmin]].
+Das Buch *Jeremia* beginnt mit seinem Namen: „*Worte von [[Yirmeyahu|YiřməYāhū]], Sohn von ḤilqiYYāhū, einem der **kohănīm**, die in [[ʿAnatot|ʿĂnāthōth]] waren*“ (*Jeremia* 1:1). Die **kohănīm** dienen im Heiligtum. Ihr Dorf liegt im Land von [[Binyamin|Binyāmin]].
 
-Zur selben Zeit ist ein anderer [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] **kohén gādōl**, der erste der **kohănīm**, in [[Yerushalayim|Yəřūshālayim]]. Er trägt denselben Namen, aber nichts sagt, dass es derselbe Mann ist. Der Vater von [[Yirmeyahu|Yiřməyāhū]] wird als ein Mann aus [[ʿAnatot|ʿĂnāthōth]] vorgestellt, ohne weiteren Titel.
+Zur selben Zeit ist ein anderer [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]] **kohén gādōl**, der erste der **kohănīm**, in [[Yerushalayim|Yəřūshālayim]]. Er trägt denselben Namen, aber nichts sagt, dass es derselbe Mann ist. Der Vater von [[Yirmeyahu|YiřməYāhū]] wird als ein Mann aus [[ʿAnatot|ʿĂnāthōth]] vorgestellt, ohne weiteren Titel.
 
 ## Siehe auch
 
-Der Sohn: [[Yirmeyahu|Yiřməyāhū]].
+Der Sohn: [[Yirmeyahu|YiřməYāhū]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, Sohn von Shallūm]]
-- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū, Sohn von Ḥosāh]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū, Vater von ʾÈlyāqīm]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū, Sohn von Shallūm]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū, Sohn von Ḥosāh]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū, Vater von ʾÈlyāqīm]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · חִלְקִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2518 gehört ihnen allen.
+
+Nature : personne

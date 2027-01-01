@@ -15,7 +15,7 @@
 
 ## The one who makes others remember
 
-When [[Dawid|Dāwid]] reigns over all [[Yisraʾel|Yisřāʾél]], the text draws up the list of the men around him. [[Yoʾav|Yōʾāv]] commands the army. Yəhōshāfāt is *mazkīř* (*2 Samuel* 8:16).
+When [[Dawid|Dāwid]] reigns over all [[Yisraʾel|YisřāʾÉl]], the text draws up the list of the men around him. [[Yoʾav|Yōʾāv]] commands the army. Yəhōshāfāt is *mazkīř* (*2 Samuel* 8:16).
 
 This word comes from the verb “to remember”. The *mazkīř* is the one who reminds. The Bible does not describe his work. It is thought that he kept the **mèlèkh** informed of affairs, or that he kept the written record of what was done.
 
@@ -50,3 +50,5 @@ Three other people bear it.
 — · יְהוֹשָׁפָט
 
 Several people bear this name; the number 3092 belongs to all of them.
+
+Nature : personne

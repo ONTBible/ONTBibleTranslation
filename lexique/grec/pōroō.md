@@ -12,7 +12,7 @@ Un os cassé se ressoude : une matière dure se forme et joint les deux bouts. L
 
 Dans ces textes, c'est surtout le **lév** qui durcit. Les disciples « *n'avaient pas compris au sujet des pains, mais leur* **lév** *était* pepōrōmenē » (*Marc* 6:52). Le français « cœur endurci » fait penser à la méchanceté. Chez *Marc*, il s'agit de ne pas saisir.
 
-*Jean* cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Il a aveuglé leurs yeux et* epōrōsen *leur* **lév** » (*Jean* 12:40). L'hébreu avait une autre image, celle de la graisse : « *rends gras le* **lév** *de ce peuple* » (*Ésaïe* 6:10).
+*Jean* cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Il a aveuglé leurs yeux et* epōrōsen *leur* **lév** » (*Jean* 12:40). L'hébreu avait une autre image, celle de la graisse : « *rends gras le* **lév** *de ce peuple* » (*Ésaïe* 6:10).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le dit une fois des pensées : « *leurs pensées* epōrōthē » (*2 Corinthiens* 3:14), se sont durcies.
 

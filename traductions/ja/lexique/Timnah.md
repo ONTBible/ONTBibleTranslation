@@ -49,3 +49,5 @@ Timnāh（ティㇺナー）は[[Soreq|Sořéq]]（ソレーʿㇰ）の谷の中
 ## Source
 
 8553 · תִּמְנָה
+
+Nature : lieu

@@ -20,7 +20,7 @@ Die andere Bedeutung greift in die Sache selbst ein: ähnlich machen oder ähnli
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur acht verglichene Stellen. An sechs davon hat das Hebräische (*dāmāh* / דָּמָה | *homoioō* / ὁμοιόω), „ähnlich sein“.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert einen dieser Verse, aus [[Yeshaʿyahu|Yəshaʿyāhū]]. Hätte **YHWH** uns nicht einen Samen übrig gelassen, „*wie* [[Sedom|Sədom]] *wären wir geworden, und wie* [[ʿAmorah|ʿĂmořāh]] hōmoiōthēmen *wir*“ (*Römer* 9:29). Im Hebräischen endet der Vers mit *dāmīnū*, „wir wären ähnlich“ (*Jesaja* 1:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert einen dieser Verse, aus [[Yeshaʿyahu|YəshaʿYāhū]]. Hätte **YHWH** uns nicht einen Samen übrig gelassen, „*wie* [[Sedom|Sədom]] *wären wir geworden, und wie* [[ʿAmorah|ʿĂmořāh]] hōmoiōthēmen *wir*“ (*Römer* 9:29). Im Hebräischen endet der Vers mit *dāmīnū*, „wir wären ähnlich“ (*Jesaja* 1:9).
 
 ## Woher wir das wissen
 

@@ -23,7 +23,7 @@ Tsilləthay is a son of [[Shimʿi-pere-de-Yaqim|Shimʿī]], from the tribe of [[
 
 House: [[Shimʿi-pere-de-Yaqim|Shimʿī]], the father.
 
-Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]].
+Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]].
 
 ## The same name
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · צִלְּתַי
 
 Several people bear this name; the number 6769 belongs to all of them.
+
+Nature : personne

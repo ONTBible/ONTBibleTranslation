@@ -37,7 +37,7 @@ De esta tribu vienen ==las hijas de [[Tselofḥad|Tsəlofḥād]]==, de la casa 
 
 ## Un nombre que los libros retoman
 
-Los *Təhillīm* ponen la tribu en boca de **ʾĔlohīm**: «*mío es [[Gilʿad|Gilʿād]], mío es Mənashshèh*» (*Salmos* 60:9 (60:7)). Y *Yəshaʿyāhū* muestra a los dos hermanos uno contra el otro: «*Mənashshèh contra [[ʾEfrayim|ʾÈfřayim]], y [[ʾEfrayim|ʾÈfřayim]] contra Mənashshèh; juntos, están contra [[Yehudah|Yəhūdāh]]*» (*Isaías* 9:20 (9:21)). En el reparto de *Yəḥèzqéʾl*, cada tribu recibe una franja de oriente a occidente, y Mənashshèh ==una sola== (*Ezequiel* 48:4).
+Los *Təhillīm* ponen la tribu en boca de **ʾĔlohīm**: «*mío es [[Gilʿad|Gilʿād]], mío es Mənashshèh*» (*Salmos* 60:9 (60:7)). Y *YəshaʿYāhū* muestra a los dos hermanos uno contra el otro: «*Mənashshèh contra [[ʾEfrayim|ʾÈfřayim]], y [[ʾEfrayim|ʾÈfřayim]] contra Mənashshèh; juntos, están contra [[Yehudah|Yəhūdāh]]*» (*Isaías* 9:20 (9:21)). En el reparto de *YəḥèzqÉʾl*, cada tribu recibe una franja de oriente a occidente, y Mənashshèh ==una sola== (*Ezequiel* 48:4).
 
 ## En griego
 
@@ -49,7 +49,7 @@ El *Apocalipsis* llama a la tribu (*Manassēs* / Μανασσῆς). El griego n
 
 ## Ver también
 
-Aquel de quien sale: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]]. El mismo **shém**, llevado por un rey de [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]].
+Aquel de quien sale: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]]. El mismo **shém**, llevado por un rey de [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de ḤizqiYYāhū]].
 
 La tribu hermana y vecina: [[ʾÈfřayim]]. Sus países más allá del [[Yařdén]]: [[Gilʿād]], [[Bāshān]]. De su tribu: [[Gidʿōn]].
 
@@ -71,3 +71,5 @@ Los maestros del Talmud explicaron esa letra. El hombre era en verdad el nieto d
 G3128 · Μανασσῆς
 
 Este número sigue al nombre, no a la persona. De sus ciento cuarenta y seis empleos, la tribu y su país tienen casi dos tercios; el hijo de Yōséf y el rey, alrededor de un sexto cada uno. Por eso el número va a la tribu.
+
+Nature : peuple · lieu

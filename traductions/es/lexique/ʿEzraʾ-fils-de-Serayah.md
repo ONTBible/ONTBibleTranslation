@@ -1,4 +1,4 @@
-# ʿÈzřāʾ, hijo de Səřāyāh
+# ʿÈzřāʾ, hijo de SəřāYāh
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Un escriba hábil
 
-ʿÈzřāʾ vive en [[Bavel|Bāvèl]], en una familia de **kohănīm**, los que sirven en el santuario. El libro remonta de padre en padre, a lo largo de dieciséis nombres, hasta [[ʾAharon|ʾAhăřon]], el primero de ellos. Lo llama hijo de [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]; la palabra también puede querer decir descendiente.
+ʿÈzřāʾ vive en [[Bavel|Bāvèl]], en una familia de **kohănīm**, los que sirven en el santuario. El libro remonta de padre en padre, a lo largo de dieciséis nombres, hasta [[ʾAharon|ʾAhăřon]], el primero de ellos. Lo llama hijo de [[Serayah-fils-d-ʿAzaryah|SəřāYāh]]; la palabra también puede querer decir descendiente.
 
 Es «*escriba hábil en la* tōřāh *de [[Mosheh|Moshèh]]*» (*Esdras* 7:6). La *tōřāh* son las instrucciones que **YHWH** dio a su pueblo. ʿÈzřāʾ decidió tres cosas: buscarla, hacerla y enseñarla (*Esdras* 7:10). El **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] lo deja partir hacia [[Yerushalayim|Yəřūshālayim]], con oro, plata y una carta. Le encarga también nombrar jueces.
 
@@ -28,7 +28,7 @@ Entonces ayunan, y parten. Cuatro meses después de la salida de [[Bavel|Bāvèl
 
 Allí le cuentan que unos hombres se han casado con mujeres de otros pueblos, incluso **kohănīm** y jefes. Desgarra su ropa y su manto. Se arranca cabellos y barba, y luego se queda sentado, abatido, hasta la tarde (*Esdras* 9:3-4).
 
-Reza llorando delante de la casa de Dios, y una multitud llora con él. [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] propone despedir a esas mujeres y a sus hijos. ʿÈzřāʾ hace jurar a los jefes. Luego se retira a una sala, sin comer ni beber (*Esdras* 10:6). Se llama a todos a venir en un plazo de tres días. Los hombres de [[Yehudah|Yəhūdāh]] están pronto en la plaza, temblando, bajo la lluvia. Él les habla de pie, y ellos aceptan.
+Reza llorando delante de la casa de Dios, y una multitud llora con él. [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]] propone despedir a esas mujeres y a sus hijos. ʿÈzřāʾ hace jurar a los jefes. Luego se retira a una sala, sin comer ni beber (*Esdras* 10:6). Se llama a todos a venir en un plazo de tres días. Los hombres de [[Yehudah|Yəhūdāh]] están pronto en la plaza, temblando, bajo la lluvia. Él les habla de pie, y ellos aceptan.
 
 ## Sobre el estrado de madera
 
@@ -44,7 +44,7 @@ Cuando la muralla está terminada, dos cortejos le dan la vuelta por lo alto, ca
 
 ## Ver también
 
-Su casa: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], su padre.
+Su casa: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], su padre.
 
 Su hermano: [[Yehotsadaq|Yəhōtsādāq]].
 
@@ -66,3 +66,5 @@ Otra persona lo lleva.
 — · עֶזְרָא
 
 Varias personas llevan este nombre; el número 5830 es el de todas ellas.
+
+Nature : personne

@@ -27,3 +27,5 @@
 ## Source
 
 2437 · חִירָה
+
+Nature : personne

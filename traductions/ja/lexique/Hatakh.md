@@ -35,3 +35,5 @@ Hăthākh（ハ˘サ゚ーッㇵ）は宮殿のしもべで、王が[[ʾEster|ʾ
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

@@ -35,3 +35,5 @@ Adramuttionは[[Musia]]（ムスィァ）の港町でした。湾の奥にあり
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

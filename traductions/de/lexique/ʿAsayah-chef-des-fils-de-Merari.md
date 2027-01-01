@@ -1,4 +1,4 @@
-# ʿĂsāyāh, Oberhaupt der Söhne von Məřāřī
+# ʿĂsāYāh, Oberhaupt der Söhne von Məřāřī
 
 ## Aussprache
 
@@ -10,20 +10,20 @@
 
 ## Der **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה) bedeutet „Yāh hat gemacht“. Yāh ist eine Kurzform von **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה) bedeutet „Yāh hat gemacht“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Die größte Truppe
 
-Sechs Oberhäupter der [[Lewi|Ləwiyyim]] kommen mit ihren Männern, um die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] zu tragen. ʿĂsāyāh bringt zweihundertzwanzig Männer mit, mehr als alle anderen (*1. Chronik* 15:6). Es sind die Söhne von [[Merari|Məřāřī]]. Ihre Vorfahren hatten in der Wüste die schwerste Last: die Bretter, die Säulen und die Sockel des Zeltes von **YHWH** (*Numeri* 4:31-32). [[Dawid|Dāwid]] ruft ʿĂsāyāh bei seinem Namen, mit den fünf anderen Oberhäuptern (*1. Chronik* 15:11).
+Sechs Oberhäupter der [[Lewi|Ləwiyyim]] kommen mit ihren Männern, um die Lade von **YHWH** nach [[Yerushalayim|Yəřūshālayim]] zu tragen. ʿĂsāYāh bringt zweihundertzwanzig Männer mit, mehr als alle anderen (*1. Chronik* 15:6). Es sind die Söhne von [[Merari|Məřāřī]]. Ihre Vorfahren hatten in der Wüste die schwerste Last: die Bretter, die Säulen und die Sockel des Zeltes von **YHWH** (*Numeri* 4:31-32). [[Dawid|Dāwid]] ruft ʿĂsāYāh bei seinem Namen, mit den fünf anderen Oberhäuptern (*1. Chronik* 15:11).
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh aus dem Stamm Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, der Älteste der Shīlōnī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, Sohn von Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, Knecht von Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh aus dem Stamm Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, der Älteste der Shīlōnī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, Sohn von ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, Knecht von YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Vier weitere Personen tragen ihn.
 — · עֲשָׂיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6222 gehört ihnen allen.
+
+Nature : personne

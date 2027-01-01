@@ -19,7 +19,7 @@ In [[Lustra]] ist gerade ein Gelähmter aufgestanden und geht. Die Menge ruft au
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dieses gewöhnliche Wort für (**ʾĔlohīm** / אֱלֹהִים | *theos* / θεός) genommen: an 2.153 von 2.677 verglichenen Stellen. Sie verwendet es auch für **ʾÉl**, 142-mal. Der Name dagegen, **YHWH**, wird nur selten zu *theos*: an ungefähr vier von hundert Stellen.
 
-In einem Punkt ähneln sich die beiden Wörter. **ʾĔlohīm** kann wie *theos* den von [[Yisraʾel|Yisřāʾél]] meinen oder die **ʾĕlohīm** der **gōyim**. Das Hebräische hat allerdings in beiden Fällen eine Form der Mehrzahl. Das Griechische muss wählen: *theos* oder *theoi*.
+In einem Punkt ähneln sich die beiden Wörter. **ʾĔlohīm** kann wie *theos* den von [[Yisraʾel|YisřāʾÉl]] meinen oder die **ʾĕlohīm** der **gōyim**. Das Hebräische hat allerdings in beiden Fällen eine Form der Mehrzahl. Das Griechische muss wählen: *theos* oder *theoi*.
 
 ### „Ihr seid theoi“
 

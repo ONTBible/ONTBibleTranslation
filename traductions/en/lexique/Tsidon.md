@@ -29,7 +29,7 @@ They are known first of all by their work. Homer, among the Greeks, speaks of ri
 
 From the same coast comes something else. [[Shelomoh|Shəlomoh]], grown old, walks after [[ʿAshtoret|ʿAshtořèth]], the **ʾĕlohīm** of the Tsīdonīm (*1 Kings* 11:5). [[ʾAḥʾav|ʾAḥʾāv]] marries [[ʾIzevel|ʾĪzèvèl]] and serves the [[Baʿal]] (*1 Kings* 16:31). *Ezekiel* 28:22 receives a word against the city: “*see, I am against you, Tsīdon*”.
 
-And yet, when hunger covers the land, it is there that **YHWH** sends [[ʾEliyyahu|ʾÉliyyāhū]], to a widow of [[Tsarefat|Tsāřəfath]], “*which is at Tsīdon*” (*1 Kings* 17:9). It is she who feeds him.
+And yet, when hunger covers the land, it is there that **YHWH** sends [[ʾEliyyahu|ʾÉliYYāhū]], to a widow of [[Tsarefat|Tsāřəfath]], “*which is at Tsīdon*” (*1 Kings* 17:9). It is she who feeds him.
 
 ==The text keeps all of this together==: the wood of the Temple, the gods that are brought into it, and the widow's bread.
 
@@ -57,3 +57,5 @@ Its house: [[Kenaʿan|Kənaʿan]] its father, [[Ḥām]] its grandfather, [[Ḥe
 
 6721 · צִידֹן
 G4605 · Σιδών
+
+Nature : lieu

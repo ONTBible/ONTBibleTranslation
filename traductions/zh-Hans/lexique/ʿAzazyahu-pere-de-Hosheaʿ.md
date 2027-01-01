@@ -1,4 +1,4 @@
-# ʿĂzazyāhū（亚˘扎兹雅¯胡¯），Hōshéaʿ（荷¯谢娅鄂）的父亲
+# ʿĂzazYāhū（亚˘扎兹雅¯胡¯），Hōshéaʿ（荷¯谢娅鄂）的父亲
 
 ## 读音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂzazyāhū* / עֲזַזְיָהוּ）（亚˘扎兹雅¯胡¯）的意思是“**YHWH** 是强壮的”。
+（*ʿĂzazYāhū* / עֲזַזְיָהוּ）（亚˘扎兹雅¯胡¯）的意思是“**YHWH** 是强壮的”。
 
 ## ʾÈfřayim（艾夫喇易姆）支派的人
 
-[[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）是国中的一个大支派。[[Dawid|Dāwid]]（达¯威德）作王的时候，它的首领是 [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]]（荷¯谢娅鄂），“[[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]]（亚˘扎兹雅¯胡¯）*的儿子*”（*历代志上* 27:20）。这位父亲只在这里出现。同一个时代还有[[ʿAzazyahu-joueur-de-lyre-sous-Dawid|另一个 ʿĂzazyāhū（亚˘扎兹雅¯胡¯）]]：[[Dawid|Dāwid]]（达¯威德）把 **YHWH** 神圣的约柜抬上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的那天，他在约柜前面弹里拉琴（*历代志上* 15:21）。
+[[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）是国中的一个大支派。[[Dawid|Dāwid]]（达¯威德）作王的时候，它的首领是 [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]]（荷¯谢娅鄂），“[[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]]（亚˘扎兹雅¯胡¯）*的儿子*”（*历代志上* 27:20）。这位父亲只在这里出现。同一个时代还有[[ʿAzazyahu-joueur-de-lyre-sous-Dawid|另一个 ʿĂzazYāhū（亚˘扎兹雅¯胡¯）]]：[[Dawid|Dāwid]]（达¯威德）把 **YHWH** 神圣的约柜抬上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的那天，他在约柜前面弹里拉琴（*历代志上* 15:21）。
 
 ## 另见
 
@@ -24,8 +24,8 @@
 
 另有两个人也叫这个名字。
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū（亚˘扎兹雅¯胡¯），Dāwid（达¯威德）时期弹琴的人]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū（亚˘扎兹雅¯胡¯），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū（亚˘扎兹雅¯胡¯），Dāwid（达¯威德）时期弹琴的人]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū（亚˘扎兹雅¯胡¯），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · עֲזַזְיָהוּ
 
 叫这个名字的不止一个人；编号 5812 是他们共用的。
+
+Nature : personne

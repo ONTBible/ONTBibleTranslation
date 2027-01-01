@@ -19,13 +19,13 @@
 
 Zwei Könige ziehen gegen [[Yerushalayim|Yəřūshālayim]]. Der **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] und sein Volk zittern „*wie die Bäume des Waldes vor dem Wind*“ (*Jesaja* 7:2).
 
-**YHWH** schickt ihm [[Yeshaʿyahu|Yəshaʿyāhū]] entgegen, ans Ende des Kanals vom oberen Teich, an der Straße zum Feld, auf dem man die Stoffe wäscht. Er sagt genau: „*du, und Shəʾāř Yāshūv, dein Sohn*“. Das Kind sagt nichts, und der Text erklärt nicht, warum es mitkommen soll.
+**YHWH** schickt ihm [[Yeshaʿyahu|YəshaʿYāhū]] entgegen, ans Ende des Kanals vom oberen Teich, an der Straße zum Feld, auf dem man die Stoffe wäscht. Er sagt genau: „*du, und Shəʾāř Yāshūv, dein Sohn*“. Das Kind sagt nichts, und der Text erklärt nicht, warum es mitkommen soll.
 
 Sein Name kehrt weiter hinten wie eine Ankündigung wieder: „*Ein Rest wird zurückkehren, ein Rest von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*“ (*Jesaja* 10:21).
 
 ## Siehe auch
 
-Das Haus: [[Yeshaʿyahu|Yəshaʿyāhū]], der Vater.
+Das Haus: [[Yeshaʿyahu|YəshaʿYāhū]], der Vater.
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Das Haus: [[Yeshaʿyahu|Yəshaʿyāhū]], der Vater.
 ## Source
 
 7610 · שְׁאָר יָשׁוּב
+
+Nature : personne

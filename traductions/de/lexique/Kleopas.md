@@ -26,3 +26,5 @@ Kleopas antwortet: „*Bist du der Einzige, der sich in [[Yerushalayim|Yəřūsh
 G2810 · Κλεοπᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κλεόπας.
+
+Nature : personne

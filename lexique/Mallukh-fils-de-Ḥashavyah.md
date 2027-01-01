@@ -1,4 +1,4 @@
-# Mallūkh, fils de Ḥăshavyāh
+# Mallūkh, fils de ḤăshavYāh
 
 ## Prononciation
 
@@ -20,7 +20,7 @@ Les quatre autres Mallūkh de la Bible vivent tous après le retour de [[Bavel|B
 
 ## Voir aussi
 
-Sa maison : [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]] son père.
+Sa maison : [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh]] son père.
 
 Son fils : [[ʿAvdi-fils-de-Mallukh|ʿAvdī]].
 
@@ -45,3 +45,5 @@ Quatre autres personnes le portent.
 — · מַלּוּךְ
 
 Plusieurs personnes portent ce nom ; le numéro 4409 est le leur à toutes.
+
+Nature : personne

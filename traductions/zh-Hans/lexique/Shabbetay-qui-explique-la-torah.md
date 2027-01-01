@@ -15,7 +15,7 @@
 
 ## 在讲解的人中间
 
-有十三个人使百姓听懂 *tōřāh*（托¯喇¯°），Shabbəthay（沙卜伯撒伊）是第六个，排在 [[ʿAqquv-qui-explique-la-torah|ʿAqqūv]]（亚刻窟¯弗）和 [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]（荷¯迪伊雅¯°）之间（*尼希米记* 8:7）。
+有十三个人使百姓听懂 *tōřāh*（托¯喇¯°），Shabbəthay（沙卜伯撒伊）是第六个，排在 [[ʿAqquv-qui-explique-la-torah|ʿAqqūv]]（亚刻窟¯弗）和 [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]]（荷¯迪伊雅¯°）之间（*尼希米记* 8:7）。
 
 在娶外族女子这件事上，已经出现过一个 [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]（沙卜伯撒伊），“*那个 [[Lewi|Léwī]]（莱威¯）族的人*”（*以斯拉记* 10:15）。[[Shabbetay-charge-des-travaux-du-dehors|还有一个]]是 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领，管理圣殿外面的工程（*尼希米记* 11:16）。这个名字很少见，三个人又生活在同一个时代。有可能是一个人，但文本没有这样说。
 
@@ -38,3 +38,5 @@
 — · שַׁבְּתַי
 
 叫这个名字的不止一个人；编号 7678 是他们共用的。
+
+Nature : personne

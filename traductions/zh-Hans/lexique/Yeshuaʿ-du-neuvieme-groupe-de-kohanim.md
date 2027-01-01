@@ -19,7 +19,7 @@
 
 ## 从 Bāvèl（巴¯苇勒）归来以后
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，最先数到的 **kohănīm**（科哈˘尼¯姆）家族，是 [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]]（耶达鄂雅¯°）家，“*属 Yéshūaʿ（叶舒¯娅鄂）家的*”：973 人（*以斯拉记* 2:36；*尼希米记* 7:39）。这个家也许就是第九组的家。不过，名字也可能来自大 **kohén**（科亥恩） [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂），他和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起带领百姓归来。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来时，最先数到的 **kohănīm**（科哈˘尼¯姆）家族，是 [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]]（耶达鄂雅¯°）家，“*属 Yéshūaʿ（叶舒¯娅鄂）家的*”：973 人（*以斯拉记* 2:36；*尼希米记* 7:39）。这个家也许就是第九组的家。不过，名字也可能来自大 **kohén**（科亥恩） [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂），他和 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）一起带领百姓归来。
 
 后来，同样的问题又出现了。有四位 **kohănīm**（科哈˘尼¯姆）娶了外族女人，书里说他们“*出自 [[Yehotsadaq|Yōtsādāq]]（约¯察¯达¯刻）的儿子 Yéshūaʿ（叶舒¯娅鄂）的子孙*”（*以斯拉记* 10:18）。归来时的那位大 **kohén**（科亥恩），父亲正好叫这个名字（*以斯拉记* 3:8）。所以文本想的大概就是他。四个人答应把妻子送走，又为自己的过错献上一只公绵羊（*以斯拉记* 10:19）。
 
@@ -29,9 +29,9 @@
 
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Yéshūaʿ（叶舒¯娅鄂）]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（叶舒¯娅鄂），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanyāh（阿˘扎恩雅¯°）的儿子]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（叶舒¯娅鄂），ʾĂzanYāh（阿˘扎恩雅¯°）的儿子]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（叶舒¯娅鄂），ʾĔlīʿèzèř（艾˘利¯爱择尔）的儿子]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），Qadmīʾél（喀德米¯埃勒）的儿子]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ（叶舒¯娅鄂），QadmīʾÉl（喀德米¯埃勒）的儿子]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（叶舒¯娅鄂），Yōzāvād（约¯扎¯瓦¯德）的父亲]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（叶舒¯娅鄂），ʿÉzèř（蔼择尔）的父亲]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ（耶荷¯舒娅鄂），Yəhōtsādāq（耶荷¯察¯达¯刻）的儿子]]
@@ -47,3 +47,5 @@
 — · יֵשׁוּעַ
 
 叫这个名字的不止一个人；编号 3442 是他们共用的。
+
+Nature : personne

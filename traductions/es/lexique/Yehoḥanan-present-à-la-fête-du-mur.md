@@ -21,14 +21,14 @@ Se cita a ocho hombres después de los que tocan la trompeta, en la casa de Dios
 
 Otras ocho personas lo llevan.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de Tōviyyāh]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařyāhū]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de TōviYYāh]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras ocho personas lo llevan.
 — · יְהוֹחָנָן
 
 Varias personas llevan este nombre; el número 3076 es el de todas ellas.
+
+Nature : personne

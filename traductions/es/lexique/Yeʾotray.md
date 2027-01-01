@@ -23,7 +23,7 @@ La lista de los antepasados del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] pa
 
 Su casa: [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]], su padre.
 
-Su hijo: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
+Su hijo: [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Su hijo: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

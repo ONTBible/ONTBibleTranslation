@@ -40,10 +40,6 @@ Then **YHWH** “*breathed in the soothing smell*” (*Genesis* 8:21). Listen to
 - ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *holokautōma*, “burned whole”, 158 times out of the 165 aligned uses.
 - For “holocaust”: [*The American Heritage Dictionary*, *holocaust*](https://www.ahdictionary.com/word/search.html?q=holocaust), for its Greek and Latin origin and its meanings today; [the preface of the King James Version](https://en.wikisource.org/wiki/Bible_%28King_James%29/Preface), 1611, for the words its translators avoided; [*Trésor de la langue française*, under “holocauste”](https://www.cnrtl.fr/definition/holocauste), for the same history in French.
 
-## Formes
-
-ʿoloth
-
 ## Source
 
 5930 a · עֹלָה

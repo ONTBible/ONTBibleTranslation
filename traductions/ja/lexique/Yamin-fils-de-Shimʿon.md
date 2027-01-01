@@ -24,7 +24,7 @@
 
 家：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（イェ˘ムーエーㇽ゚）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（イェ˘ムーエーㇽ゚）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
 
 ## 同じ名の人
 
@@ -45,3 +45,5 @@
 — · יָמִין
 
 この名を持つ人は何人もいます。3226番は、その全員に共通の番号です。
+
+Nature : personne

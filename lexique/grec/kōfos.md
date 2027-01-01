@@ -16,7 +16,7 @@ Une flèche dont la pointe ne perce plus est (*kōfos* / κωφός), « émous
 
 Appliqué à une personne, le mot laisse une question. Est-ce l'oreille, ou la bouche ? Le français doit choisir ; le grec non. La suite de la phrase décide. Quand le *daimonion* est chassé, « *le* kōfos *parla* » (*Matthieu* 9:33) : il était muet. Dans la réponse envoyée à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « *les* kōfoi *entendent* » (*Luc* 7:22) : ils étaient sourds.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sort du Temple sans pouvoir parler ; il fait des signes, « *et il restait* kōfos » (*Luc* 1:22). Plus loin, ce sont les autres qui lui font des signes pour l'interroger (*Luc* 1:62). On peut donc se demander s'il entendait.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sort du Temple sans pouvoir parler ; il fait des signes, « *et il restait* kōfos » (*Luc* 1:22). Plus loin, ce sont les autres qui lui font des signes pour l'interroger (*Luc* 1:62). On peut donc se demander s'il entendait.
 
 ### Du côté de l'hébreu
 

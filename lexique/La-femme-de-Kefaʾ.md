@@ -15,3 +15,5 @@ Elle reparaît des années plus tard, dans une lettre de [[Shaʾul-de-Tarsos|Sh�
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

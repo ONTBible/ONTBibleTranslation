@@ -51,7 +51,7 @@ In the plural, *yāmīm*, the word gives the length of a life: “*all the days 
 
 ## Formes
 
-yom · be-yom · yamim · yāmīm
+yom · be-yom
 
 ## Source
 

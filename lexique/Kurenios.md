@@ -28,3 +28,5 @@
 G2958 · Κυρήνιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κυρήνιος.
+
+Nature : personne

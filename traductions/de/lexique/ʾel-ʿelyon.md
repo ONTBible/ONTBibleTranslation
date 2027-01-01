@@ -39,4 +39,4 @@ In deutschen Bibeln heißt er „der Höchste“ oder „der höchste Gott“. D
 
 410 + 5945 b · אֵל עֶלְיוֹן
 
-Nature : mot
+Nature : nom divin

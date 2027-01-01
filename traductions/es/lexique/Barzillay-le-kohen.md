@@ -22,7 +22,7 @@ A la vuelta de [[Bavel|Bāvèl]], sus descendientes buscan sus nombres en los re
 Otras dos personas lo llevan.
 
 - [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay de Řogəlīm en Gilʿād]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, padre de ʿAdřīʾél]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay, padre de ʿAdřīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras dos personas lo llevan.
 — · בַּרְזִלַּי
 
 Varias personas llevan este nombre; el número 1271 es el de todas ellas.
+
+Nature : personne

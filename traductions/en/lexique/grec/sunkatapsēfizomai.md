@@ -11,7 +11,7 @@
 
 The Greeks used a small pebble, *psēfos*, to vote and to count. It is there inside the word (*sunkatapsēfizomai* / συγκαταψηφίζομαι). Elsewhere, this verb means “to condemn along with others”. In its only use in the New Testament, it means “to be counted with”.
 
-The Twelve are one man short. Two names are put forward, people pray, then lots are cast. “*The lot fell on* [[Mattityah-choisi-par-le-sort|Mattithyāh]], *and he was* counted with *the eleven* **shəlīḥīm**” (*Acts of the Apostles* 1:26). The pebble is now only in the verb: the story speaks of lots, not of a vote.
+The Twelve are one man short. Two names are put forward, people pray, then lots are cast. “*The lot fell on* [[Mattityah-choisi-par-le-sort|MattithYāh]], *and he was* counted with *the eleven* **shəlīḥīm**” (*Acts of the Apostles* 1:26). The pebble is now only in the verb: the story speaks of lots, not of a vote.
 
 ## How we know this
 

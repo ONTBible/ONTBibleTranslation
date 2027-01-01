@@ -34,3 +34,5 @@ Der Sohn: [[Mareshah-fils-de-Laʿdah|Māřéshāh]].
 ## Source
 
 3935 · לַעְדָּה
+
+Nature : personne

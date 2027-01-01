@@ -47,3 +47,5 @@
 ## Source
 
 3324 · יִצְהָר
+
+Nature : personne

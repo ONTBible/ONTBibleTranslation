@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲחִימֶלֶךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 288 gehört ihnen allen.
+
+Nature : personne

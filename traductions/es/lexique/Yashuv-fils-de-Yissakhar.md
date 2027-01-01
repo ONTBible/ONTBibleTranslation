@@ -46,3 +46,5 @@ Otra persona lo lleva.
 — · יָשׁוּב
 
 Varias personas llevan este nombre; el número 3437 es el de todas ellas.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ### Eine ganze Generation
 
-Schreiber und [[Farisaioi|Pəřūshīm]] verlangen ein Zeichen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet: „*Eine böse und* moikhalis *Generation fordert ein Zeichen*“ (*Matthäus* 12:39). Er redet nicht von ihren Ehen. Bei den **nəvīʾīm** ist das Volk an **YHWH** gebunden ==wie eine Frau an ihren Mann==, und anderen **ʾĕlohīm** nachzulaufen heißt, ihn zu betrügen. [[Hosheaʿ|Hōshéaʿ]] bekommt den Auftrag, eine Ehebrecherin zu lieben, „*so wie* **YHWH** *die Söhne von* [[Yisraʾel|Yisřāʾél]] *liebt, während sie sich anderen* **ʾĕlohīm** *zuwenden*“ (*Hosea* 3:1).
+Schreiber und [[Farisaioi|Pəřūshīm]] verlangen ein Zeichen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet: „*Eine böse und* moikhalis *Generation fordert ein Zeichen*“ (*Matthäus* 12:39). Er redet nicht von ihren Ehen. Bei den **nəvīʾīm** ist das Volk an **YHWH** gebunden ==wie eine Frau an ihren Mann==, und anderen **ʾĕlohīm** nachzulaufen heißt, ihn zu betrügen. [[Hosheaʿ|Hōshéaʿ]] bekommt den Auftrag, eine Ehebrecherin zu lieben, „*so wie* **YHWH** *die Söhne von* [[Yisraʾel|YisřāʾÉl]] *liebt, während sie sich anderen* **ʾĕlohīm** *zuwenden*“ (*Hosea* 3:1).
 
 Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht dieselbe Sprache. „Moikhalides, *wisst ihr nicht, dass die Freundschaft mit der Welt Feindschaft gegen* **ʾĔlohīm** *ist?*“ (*Jakobus* 4:4). Die weibliche Form überrascht, denn der Brief spricht zur ganzen Gemeinschaft; das Bild von der untreuen Ehefrau erklärt sie.
 

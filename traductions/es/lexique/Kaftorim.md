@@ -11,13 +11,13 @@
 
 La gente de Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). Y Kaftōř es ==casi con seguridad Creta==. Los [[Mitsrayim|Mitsřīm]] decían *Keftiu*, los escribas de Mari, junto al Éufrates, *kaptaru*: lenguas muy alejadas conservaron el mismo nombre para la misma isla.
 
-[[Yirmeyahu|Yiřməyāhū]] lo sabe: dice «*la isla de Kaftōř*», o su costa, porque la palabra hebrea vale para las dos (*Jeremías* 47:4).
+[[Yirmeyahu|YiřməYāhū]] lo sabe: dice «*la isla de Kaftōř*», o su costa, porque la palabra hebrea vale para las dos (*Jeremías* 47:4).
 
 ## Los que vienen del mar
 
 Llegan en barco, y no vuelven a irse. La *Tōřāh* lo cuenta en una línea: unos aldeanos, los [[ʿAwwim|ʿAwwīm]], vivían hasta [[ʿAzzah|ʿAzzāh]]. «*Los Kaftořīm, salidos de Kaftōř, los destruyeron y se establecieron en su lugar*» (*Deuteronomio* 2:23).
 
-*Amós* les da un nombre más conocido. **YHWH** pregunta allí: «*¿no hice subir a [[Yisraʾel|Yisřāʾél]] del país de [[Mitsřayim]], y a los [[Pelishtim|Pəlishtīm]] de Kaftōř?*» (*Amós* 9:7). La frase debía de doler. ==Cada pueblo tiene su camino, y es el mismo quien los abre todos.==
+*Amós* les da un nombre más conocido. **YHWH** pregunta allí: «*¿no hice subir a [[Yisraʾel|YisřāʾÉl]] del país de [[Mitsřayim]], y a los [[Pelishtim|Pəlishtīm]] de Kaftōř?*» (*Amós* 9:7). La frase debía de doler. ==Cada pueblo tiene su camino, y es el mismo quien los abre todos.==
 
 ## Una frase que se resiste
 
@@ -45,3 +45,5 @@ Los que suben de allí: [[Pelishtim|Pəlishtīm]], según *Amós* 9.
 ## Source
 
 3732 · כַּפְתֹּרִים
+
+Nature : peuple

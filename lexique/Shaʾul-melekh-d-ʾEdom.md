@@ -12,9 +12,9 @@
 
 (*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé ». On imagine des parents qui ont demandé un enfant.
 
-## Le même nom que le premier mèlèkh de Yisřāʾél
+## Le même nom que le premier mèlèkh de YisřāʾÉl
 
-La liste des rois d'ʾĔdōm précise qu'ils ont régné « *avant qu'un **mèlèkh** règne pour les fils de Yisřāʾél* » (*Genèse* 36:31). Or le premier roi de Yisřāʾél s'appellera [[Shaʾul-fils-de-Qish|Shāʾūl]]. ==ʾĔdōm a donc eu son roi Shāʾūl avant lui.==
+La liste des rois d'ʾĔdōm précise qu'ils ont régné « *avant qu'un **mèlèkh** règne pour les fils de YisřāʾÉl* » (*Genèse* 36:31). Or le premier roi de YisřāʾÉl s'appellera [[Shaʾul-fils-de-Qish|Shāʾūl]]. ==ʾĔdōm a donc eu son roi Shāʾūl avant lui.==
 
 Celui d'ʾĔdōm est le sixième de la liste. Il succède à [[Samlah|Samlāh]] (*Genèse* 36:37).
 
@@ -31,7 +31,7 @@ Quatre autres personnes le portent.
 - [[Shaʾul-de-Tarsos|Shāʾūl de Tarsos]]
 - [[Shaʾul-fils-de-Qish|Shāʾūl, fils de Qīsh]]
 - [[Shaʾul-fils-de-Shimʿon|Shāʾūl, fils de Shimʿōn]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, fils de ʿUzziyyāh]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, fils de ʿUzziYYāh]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · שָׁאוּל
 
 Plusieurs personnes portent ce nom ; le numéro 7586 est le leur à toutes.
+
+Nature : personne

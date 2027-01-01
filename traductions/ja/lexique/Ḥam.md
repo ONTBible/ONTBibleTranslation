@@ -47,3 +47,5 @@
 ## Source
 
 2526 · חָם
+
+Nature : personne · lieu

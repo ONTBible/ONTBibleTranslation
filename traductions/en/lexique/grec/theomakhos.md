@@ -10,7 +10,7 @@
 
 ## What the word says
 
-The council wants to put the **shəlīḥīm** to death. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], who teaches the *Tōřāh*, stands up and advises them to let the men go. If this business comes from human beings, it will come apart. If it comes from **ʾĔlohīm**, no one will be able to undo it. And he adds a fear: “*that you may not be found to be* theomakhoi” (*Acts of the Apostles* 5:39).
+The council wants to put the **shəlīḥīm** to death. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], who teaches the *Tōřāh*, stands up and advises them to let the men go. If this business comes from human beings, it will come apart. If it comes from **ʾĔlohīm**, no one will be able to undo it. And he adds a fear: “*that you may not be found to be* theomakhoi” (*Acts of the Apostles* 5:39).
 
 (*theomakhos* / θεομάχος) joins *theos* and *makhomai*, “to fight”: someone who fights against **ʾĔlohīm**. The Greeks had this word for the Giants.
 

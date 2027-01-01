@@ -1,4 +1,4 @@
-# Shəfatyāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子
+# ShəfatYāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəfatyāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“**YHWH** 审判了”，说的是他为某个人主持公道。
+（*ShəfatYāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“**YHWH** 审判了”，说的是他为某个人主持公道。
 
 ## Shimʿōn（席姆俄¯恩）的首领
 
-在 [[Dawid|Dāwid]]（达¯威德）的时代，带领 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的是 Shəfatyāhū（舍法特雅¯胡¯；*历代志上* 27:16）。他在名单里排第二，紧跟在 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）的首领 [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）后面。这是按出生先后排的：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）和 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的头两个儿子。名单用这句话结束：“*这些就是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）各支派的 **sāřīm***（萨¯哩¯姆）”，也就是他们的首领（*历代志上* 27:22）。
+在 [[Dawid|Dāwid]]（达¯威德）的时代，带领 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的是 ShəfatYāhū（舍法特雅¯胡¯；*历代志上* 27:16）。他在名单里排第二，紧跟在 [[Reʾuven|Řəʾūvén]]（叻乌¯韦恩）的首领 [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）后面。这是按出生先后排的：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）和 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的头两个儿子。名单用这句话结束：“*这些就是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）各支派的 **sāřīm***（萨¯哩¯姆）”，也就是他们的首领（*历代志上* 27:22）。
 
 ## 另见
 
@@ -25,8 +25,8 @@
 
 另有两个人也叫这个名字。
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 — · שְׁפַטְיָהוּ
 
 叫这个名字的不止一个人；编号 8203 是他们共用的。
+
+Nature : personne

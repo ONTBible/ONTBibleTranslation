@@ -42,3 +42,5 @@
 1294 · בְּרָכָה
 
 1294番は、[[Berakhah-archer-de-Binyamin|射手]]にも使われます。
+
+Nature : lieu

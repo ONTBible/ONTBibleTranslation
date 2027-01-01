@@ -22,3 +22,5 @@ Gāmūl（加¯穆¯勒）是 **kohén**（科亥恩），在祭坛供职的人�
 ## Source
 
 1577 · גָּמוּל
+
+Nature : personne

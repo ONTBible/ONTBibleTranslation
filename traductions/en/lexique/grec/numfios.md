@@ -17,7 +17,7 @@ At a wedding, the master of the feast tastes the water that has become wine and 
 
 In Greek, the word can also mean the son-in-law. The Hebrew *ḥāthān* has the same two sides, and the Septuagint, the Greek translation of the Hebrew Bible, shows it: (*ḥāthān* / חָתָן | *numfios* / νυμφίος), ten times out of ten uses compared.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] makes an image of it. The joy of the *ḥāthān* over the bride is the joy that **ʾĔlohīm** will have over [[Yerushalayim|Yəřūshālayim]] (*Isaiah* 62:5).
+[[Yeshaʿyahu|YəshaʿYāhū]] makes an image of it. The joy of the *ḥāthān* over the bride is the joy that **ʾĔlohīm** will have over [[Yerushalayim|Yəřūshālayim]] (*Isaiah* 62:5).
 
 ### The one people wait for
 

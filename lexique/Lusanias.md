@@ -27,3 +27,5 @@ Lusanias est le troisième. Il tient l'[[Abilene|Abilēnē]] (*Luc* 3:1), une r�
 G3078 · Λυσανίας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λυσανίας.
+
+Nature : personne

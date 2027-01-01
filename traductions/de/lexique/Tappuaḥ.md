@@ -36,3 +36,5 @@ Die Brüder: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Reqem-fils-de-Ḥevron|Ř�
 — · תַּפֻּחַ
 
 Die Nummer 8599 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

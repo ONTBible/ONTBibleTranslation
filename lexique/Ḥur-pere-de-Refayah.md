@@ -1,4 +1,4 @@
-# Ḥūř, père de Řəfāyāh
+# Ḥūř, père de ŘəfāYāh
 
 ## Prononciation
 
@@ -14,11 +14,11 @@
 
 ## Le même nom qu'au désert
 
-Au temps de Moshèh, un [[Ḥur-de-Yehudah|Ḥūř]] est resté célèbre : pendant une bataille, il soutient avec ʾAhăřon les bras de Moshèh, jusqu'au coucher du soleil (*Exode* 17:12). Celui-ci vit bien plus tard. Il est le père de [[Refayah-fils-de-Ḥur|Řəfāyāh]], un chef qui répare la muraille de Yəřūshālayim (*Néhémie* 3:9). La Bible ne dit rien de plus de lui.
+Au temps de Moshèh, un [[Ḥur-de-Yehudah|Ḥūř]] est resté célèbre : pendant une bataille, il soutient avec ʾAhăřon les bras de Moshèh, jusqu'au coucher du soleil (*Exode* 17:12). Celui-ci vit bien plus tard. Il est le père de [[Refayah-fils-de-Ḥur|ŘəfāYāh]], un chef qui répare la muraille de Yəřūshālayim (*Néhémie* 3:9). La Bible ne dit rien de plus de lui.
 
 ## Voir aussi
 
-Son fils : [[Refayah-fils-de-Ḥur|Řəfāyāh]].
+Son fils : [[Refayah-fils-de-Ḥur|ŘəfāYāh]].
 
 ## Le même nom
 
@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · חוּר
 
 Plusieurs personnes portent ce nom ; le numéro 2354 est le leur à toutes.
+
+Nature : personne

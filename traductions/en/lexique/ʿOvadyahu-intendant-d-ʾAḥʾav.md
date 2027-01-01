@@ -1,4 +1,4 @@
-# ʿOvadyāhū, steward of ʾAḥʾāv
+# ʿOvadYāhū, steward of ʾAḥʾāv
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ). The name means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ). The name means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## A hundred hidden men
 
-ʿOvadyāhū runs the palace of [[ʾAḥʾav|ʾAḥʾāv]]. He has respected **YHWH** since his youth. But the queen, [[ʾIzevel|ʾĪzèvèl]], is having the **nəvīʾīm** of **YHWH** killed, those who carry his word.
+ʿOvadYāhū runs the palace of [[ʾAḥʾav|ʾAḥʾāv]]. He has respected **YHWH** since his youth. But the queen, [[ʾIzevel|ʾĪzèvèl]], is having the **nəvīʾīm** of **YHWH** killed, those who carry his word.
 
 He takes a hundred of them and hides them in caves, fifty at a time. He brings them bread and water (*1 Kings* 18:4). And he keeps his post with the **mèlèkh**.
 
@@ -23,20 +23,20 @@ He takes a hundred of them and hides them in caves, fifty at a time. He brings t
 
 It has not rained for a long time. [[ʾAḥʾav|ʾAḥʾāv]] and he divide the land between them to look for grass and save the horses. Each sets out alone, in his own direction.
 
-On his road, ʿOvadyāhū comes upon [[ʾEliyyahu|ʾÉliyyāhū]], for whom the **mèlèkh** is having people search everywhere. He throws himself face down on the ground: “*Is it really you, my master [[ʾEliyyahu|ʾÉliyyāhū]]?*” (*1 Kings* 18:7).
+On his road, ʿOvadYāhū comes upon [[ʾEliyyahu|ʾÉliYYāhū]], for whom the **mèlèkh** is having people search everywhere. He throws himself face down on the ground: “*Is it really you, my master [[ʾEliyyahu|ʾÉliYYāhū]]?*” (*1 Kings* 18:7).
 
 ## “He will kill me”
 
-The **nāvīʾ** asks him to go and announce him to [[ʾAḥʾav|ʾAḥʾāv]]. ʿOvadyāhū takes fright. If I leave you, he says, the **řūaḥ** of **YHWH**, his breath, will carry you I do not know where. [[ʾAḥʾav|ʾAḥʾāv]] will not find you, and “*he will kill me*” (*1 Kings* 18:12).
+The **nāvīʾ** asks him to go and announce him to [[ʾAḥʾav|ʾAḥʾāv]]. ʿOvadYāhū takes fright. If I leave you, he says, the **řūaḥ** of **YHWH**, his breath, will carry you I do not know where. [[ʾAḥʾav|ʾAḥʾāv]] will not find you, and “*he will kill me*” (*1 Kings* 18:12).
 
-[[ʾEliyyahu|ʾÉliyyāhū]] swears to him that he will show himself that very day. So ʿOvadyāhū goes to tell the **mèlèkh** (*1 Kings* 18:16). The story does not speak of him again.
+[[ʾEliyyahu|ʾÉliYYāhū]] swears to him that he will show himself that very day. So ʿOvadYāhū goes to tell the **mèlèkh** (*1 Kings* 18:16). The story does not speak of him again.
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū of the tribe of Zəvūlun]]
-- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū, overseer of the work on the Temple]]
+- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadYāhū of the tribe of Zəvūlun]]
+- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū, overseer of the work on the Temple]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Two other people bear it.
 — · עֹבַדְיָהוּ
 
 Several people bear this name; the number 5662 belongs to all of them.
+
+Nature : personne

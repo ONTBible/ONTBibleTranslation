@@ -1,4 +1,4 @@
-# Yifdəyāh
+# YifdəYāh
 
 ## Pronunciation
 
@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*Yifdəyāh* / יִפְדְּיָה). The name means “Yāh sets free”. *Yāh* is a short form of **YHWH**.
+(*YifdəYāh* / יִפְדְּיָה). The name means “Yāh sets free”. *Yāh* is a short form of **YHWH**.
 
 ## Paying to set someone free
 
-The verb in this name, *pādāh*, is often used when someone pays for a living being to go free. The Bible also uses it for the departure from [[Mitsrayim|Mitsřayim]], where [[Yisraʾel|Yisřāʾél]] was a slave (*Deuteronomy* 7:8).
+The verb in this name, *pādāh*, is often used when someone pays for a living being to go free. The Bible also uses it for the departure from [[Mitsrayim|Mitsřayim]], where [[Yisraʾel|YisřāʾÉl]] was a slave (*Deuteronomy* 7:8).
 
-Yifdəyāh is the next to last of the eleven sons of [[Shashaq|Shāshāq]], just before [[Penuʾel-fils-de-Shashaq|Pənūʾél]] (*1 Chronicles* 8:25). No one else has this name in the Bible.
+YifdəYāh is the next to last of the eleven sons of [[Shashaq|Shāshāq]], just before [[Penuʾel-fils-de-Shashaq|PənūʾÉl]] (*1 Chronicles* 8:25). No one else has this name in the Bible.
 
 ## See also
 
 House: [[Shashaq|Shāshāq]], the father.
 
-Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] and [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾe
 ## Source
 
 3301 · יִפְדְּיָה
+
+Nature : personne

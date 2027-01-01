@@ -30,3 +30,5 @@ Der hebräische Satz beginnt mit „*Und es sandte Béth ʾÉl Sař-ʾÈtsèř*�
 — · שַׂר־אֶצֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 8272 gehört ihnen allen.
+
+Nature : personne

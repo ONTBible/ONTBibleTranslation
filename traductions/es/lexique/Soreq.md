@@ -15,7 +15,7 @@
 
 El texto dice *naḥal Sořéq*: un *naḥal* es un valle donde el agua corre después de la lluvia. Este baja de las montañas cercanas a [[Yerushalayim|Yəřūshālayim]] y llega hasta el mar.
 
-[[Yisraʾel|Yisřāʾél]] vive en las alturas; los [[Pelishtim|Pəlishtīm]], en la llanura. El valle va de unos a otros. [[Tsorʿah|Tsořʿāh]], el pueblo de [[Shimshon|Shimshōn]], está en el borde; [[Bet-Shemesh|Béth Shèmèsh]] y [[Timnah|Timnāh]] no quedan lejos.
+[[Yisraʾel|YisřāʾÉl]] vive en las alturas; los [[Pelishtim|Pəlishtīm]], en la llanura. El valle va de unos a otros. [[Tsorʿah|Tsořʿāh]], el pueblo de [[Shimshon|Shimshōn]], está en el borde; [[Bet-Shemesh|Béth Shèmèsh]] y [[Timnah|Timnāh]] no quedan lejos.
 
 ## Dəlīlāh
 
@@ -37,3 +37,5 @@ La que vive allí: [[Delilah|Dəlīlāh]]. El que baja allí: [[Shimshon|Shimsh�
 ## Source
 
 7796 · שֹׂרֵק
+
+Nature : lieu

@@ -14,7 +14,7 @@ Idols are like that, “*the* afōna *idols*” toward which the people of [[Kor
 
 ### Keeping silent when you have a voice
 
-A traveler in his chariot is reading a passage of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*as a lamb before the one who shears it is* afōnos, *so he does not open his mouth*” (*Acts of the Apostles* 8:32). The lamb has a voice. It does not use it.
+A traveler in his chariot is reading a passage of [[Yeshaʿyahu|YəshaʿYāhū]]: “*as a lamb before the one who shears it is* afōnos, *so he does not open his mouth*” (*Acts of the Apostles* 8:32). The lamb has a voice. It does not use it.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] plays with the word when he speaks of languages. There are many in the world, “*and none is* afōnon” (*1 Corinthians* 14:10). None is empty noise: each one says something to whoever understands it.
 

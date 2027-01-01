@@ -14,7 +14,7 @@
 
 ## Ein Wort gegen Baʿshāʾ
 
-[[Baʿshaʾ|Baʿshāʾ]] regiert über [[Yisraʾel|Yisřāʾél]]. Er hat den Thron an sich gerissen, indem er das ganze Haus des vorigen **mèlèkh** tötete. Yéhūʾ empfängt ein Wort von **YHWH** für ihn: Du warst im Staub, ich habe dich erhoben, und du bist denselben Weg gegangen wie [[Yarovʿam|Yāřovʿām]]. Dein Haus wird weggefegt werden wie das seine (*1. Könige* 16:1-4).
+[[Baʿshaʾ|Baʿshāʾ]] regiert über [[Yisraʾel|YisřāʾÉl]]. Er hat den Thron an sich gerissen, indem er das ganze Haus des vorigen **mèlèkh** tötete. Yéhūʾ empfängt ein Wort von **YHWH** für ihn: Du warst im Staub, ich habe dich erhoben, und du bist denselben Weg gegangen wie [[Yarovʿam|Yāřovʿām]]. Dein Haus wird weggefegt werden wie das seine (*1. Könige* 16:1-4).
 
 Was folgt, gibt ihm recht. Einige Jahre später lässt [[Zimri-melekh-pendant-sept-jours|Zimřī]] diese ganze Familie töten, „*nach dem Wort von **YHWH**, das er zu [[Baʿshaʾ|Baʿshāʾ]] gesprochen hatte durch Yéhūʾ, den **nāvīʾ***“ (*1. Könige* 16:12).
 
@@ -40,7 +40,7 @@ Vier weitere Personen tragen ihn.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ von ʿĂnāthōth]]
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, Sohn von ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, Sohn von Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, Sohn von YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, Sohn von Yəhōshāfāt]]
 
 ## Woher wir das wissen
@@ -55,3 +55,5 @@ Vier weitere Personen tragen ihn.
 — · יֵהוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 3058 gehört ihnen allen.
+
+Nature : personne

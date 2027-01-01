@@ -30,3 +30,5 @@ El hombre que lleva este sobrenombre: [[Tsofar|Tsofař]]. Aquel a quien viene a 
 ## Source
 
 5284 · נַעֲמָתִי
+
+Nature : peuple

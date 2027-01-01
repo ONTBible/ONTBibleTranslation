@@ -23,3 +23,5 @@ Entre [[Makhnadvay]] y [[Sharay|Shāřāy]], se lee el nombre de Shāshay (*Esdr
 ## Source
 
 8343 · שָׁשַׁי
+
+Nature : personne

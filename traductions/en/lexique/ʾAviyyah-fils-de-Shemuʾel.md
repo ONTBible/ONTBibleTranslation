@@ -1,4 +1,4 @@
-# ʾĂviyyāh, son of Shəmūʾél
+# ʾĂviYYāh, son of ShəmūʾÉl
 
 ## Pronunciation
 
@@ -11,36 +11,36 @@
 
 ## The **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). The name means “*Yāh* is my father”. *Yāh* is a short form of **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). The name means “*Yāh* is my father”. *Yāh* is a short form of **YHWH**.
 
 ## Judge in Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] has grown old. He appoints his two sons judges in [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh is the second, after [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. They sit in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], in the far south of the land (*1 Samuel* 8:2).
+[[Shemuʾel|ShəmūʾÉl]] has grown old. He appoints his two sons judges in [[Yisraʾel|YisřāʾÉl]]. ʾĂviYYāh is the second, after [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]. They sit in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], in the far south of the land (*1 Samuel* 8:2).
 
 They do not live as their father did. They run after gain, “*they took presents and twisted the **mishpāt***”, the right judgment (*1 Samuel* 8:3).
 
 ## The elders' request
 
-The elders of [[Yisraʾel|Yisřāʾél]] come to find [[Shemuʾel|Shəmūʾél]]. ==You are old, they say, and your sons do not follow your ways: give us a **mèlèkh**== (*1 Samuel* 8:5). This is how [[Yisraʾel|Yisřāʾél]] will have its first king, [[Shaʾul-fils-de-Qish|Shāʾūl]].
+The elders of [[Yisraʾel|YisřāʾÉl]] come to find [[Shemuʾel|ShəmūʾÉl]]. ==You are old, they say, and your sons do not follow your ways: give us a **mèlèkh**== (*1 Samuel* 8:5). This is how [[Yisraʾel|YisřāʾÉl]] will have its first king, [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-ʾĂviyyāh appears again in the list of the sons of [[Shemuʾel|Shəmūʾél]] (*1 Chronicles* 6:13 (6:28)). Nothing is said there about this matter.
+ʾĂviYYāh appears again in the list of the sons of [[Shemuʾel|ShəmūʾÉl]] (*1 Chronicles* 6:13 (6:28)). Nothing is said there about this matter.
 
 ## See also
 
-House: [[Shemuʾel|Shəmūʾél]], the father.
+House: [[Shemuʾel|ShəmūʾÉl]], the father.
 
-Brother: [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Brother: [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, wife of Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, son of Bèkhèř]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, son of Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, son of Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén of the eighth division]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén returned from Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, wife of Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, son of Bèkhèř]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, son of Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, son of Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén of the eighth division]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén returned from Bāvèl]]
 
 ## How we know this
 
@@ -54,3 +54,5 @@ Six other people bear it.
 — · אֲבִיָּה
 
 Several people bear this name; the number 29 belongs to all of them.
+
+Nature : personne

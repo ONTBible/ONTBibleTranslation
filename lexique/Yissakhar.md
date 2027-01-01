@@ -24,9 +24,9 @@ C'est d'abord le nom d'un fils de [[Léʾāh]], né d'un marché entre deux sœu
 
 ==Ceux qui viennent.== Dans le chant de [[Devorah|Dəvōřāh]], « *les chefs de Yissākhāř étaient avec [[Devorah|Dəvōřāh]]* » (*Juges* 5:15) — quand [[Reʾuven|Řəʾūvén]], dans le même verset, délibère et reste entre les enclos.
 
-==Les noms des premiers fils.== Après [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], se lève pour délivrer [[Yisřāʾél]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] fils de [[Puʾah-fils-de-Dodo|Pūʾāh]], ==un homme de Yissākhāř==, qui sera **shofét** vingt-trois ans (*Juges* 10:1-2). Tōlāʿ et [[Puwwah|Puwwāh]] — écrit ici [[Puʾah-fils-de-Dodo|Pūʾāh]] — sont les noms que *Genèse* 46:13 donne aux fils de Yissākhāř : des siècles plus tard, la tribu nomme encore ses enfants comme ses premiers pères.
+==Les noms des premiers fils.== Après [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], se lève pour délivrer [[YisřāʾÉl]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] fils de [[Puʾah-fils-de-Dodo|Pūʾāh]], ==un homme de Yissākhāř==, qui sera **shofét** vingt-trois ans (*Juges* 10:1-2). Tōlāʿ et [[Puwwah|Puwwāh]] — écrit ici [[Puʾah-fils-de-Dodo|Pūʾāh]] — sont les noms que *Genèse* 46:13 donne aux fils de Yissākhāř : des siècles plus tard, la tribu nomme encore ses enfants comme ses premiers pères.
 
-==Ceux qui savent les temps.== Quand les tribus viennent faire [[Dāwid]] roi, *1 Chroniques* nomme « *les fils de Yissākhāř, qui savaient discerner les temps, pour savoir ce que devait faire [[Yisřāʾél]]* » (*yodəʿé vīnāh la-ʿittīm*, *1 Chroniques* 12:33 (12:32)). Le mot est **bīnāh** : ==séparer entre==, ici entre les heures.
+==Ceux qui savent les temps.== Quand les tribus viennent faire [[Dāwid]] roi, *1 Chroniques* nomme « *les fils de Yissākhāř, qui savaient discerner les temps, pour savoir ce que devait faire [[YisřāʾÉl]]* » (*yodəʿé vīnāh la-ʿittīm*, *1 Chroniques* 12:33 (12:32)). Le mot est **bīnāh** : ==séparer entre==, ici entre les heures.
 
 Et elle donne un roi au septentrion : [[Baʿshaʾ|Baʿshāʾ]], ==de la maison de Yissākhāř==, qui conspire et prend le trône (*1 Rois* 15:27).
 
@@ -59,3 +59,5 @@ Le mot de son verset le plus cité : **bīnāh**.
 G2466 · Ἰσσαχάρ
 
 Ce numéro vaut aussi pour l'homme, sept fois, et un portier de la maison d'ʿOved-ʾEdom (*1 Chroniques* 26:5) ; le texte hébreu y nomme la tribu bien plus souvent, trente-cinq fois.
+
+Nature : personne · peuple

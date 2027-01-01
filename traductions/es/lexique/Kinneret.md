@@ -16,7 +16,7 @@
 
 Kinnèřèth es primero una ciudad fortificada de la tribu de [[Naftali|Naftālī]] (*Josué* 19:35). El lago que está a sus pies tomó su nombre: *yām Kinnèřèth*, «el mar de Kinnèřèth». ==El hebreo dice «mar» incluso para el agua dulce.== Su orilla marca la frontera del país por el lado del oriente (*Números* 34:11).
 
-El nombre se extiende también a toda la región. Cuando [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] ataca el septentrión de [[Yisraʾel|Yisřāʾél]], golpea a [[Dan|Dān]] y a «*todo Kinřōth*» (*1 Reyes* 15:20).
+El nombre se extiende también a toda la región. Cuando [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] ataca el septentrión de [[Yisraʾel|YisřāʾÉl]], golpea a [[Dan|Dān]] y a «*todo Kinřōth*» (*1 Reyes* 15:20).
 
 ## El mismo lago, más tarde
 
@@ -49,3 +49,5 @@ Se reconocen ahí la *nn*, la *r* y la *t* de (*Kinnèřèth* / כִּנֶּרֶ
 
 3672 · כִּנֶּרֶת
 G1082 · Γεννησαρέτ
+
+Nature : lieu

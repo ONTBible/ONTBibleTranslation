@@ -25,7 +25,7 @@ You have to see what such a name does. ==It will be spoken every day== — and e
 
 The verse says: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. The *kī* can be read ==for== — he had to cross his hands, since the eldest had been placed on the right — or ==although== — he crossed them, even though Mənashshèh was the eldest. The text does not decide.
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]] wants to correct the gesture. The father refuses: “*I know, my son, I know; he too will become a people, and he too will be great; but his brother, the smaller one, will be greater than he*” (48:19). Then he endows them, and the endowment becomes a set phrase: “*by you [[Yisraʾel|Yisřāʾél]] will endow, saying: may **ʾĔlohīm** place you like [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] and like Mənashshèh*” — ==and he put [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] before Mənashshèh== (48:20).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] wants to correct the gesture. The father refuses: “*I know, my son, I know; he too will become a people, and he too will be great; but his brother, the smaller one, will be greater than he*” (48:19). Then he endows them, and the endowment becomes a set phrase: “*by you [[Yisraʾel|YisřāʾÉl]] will endow, saying: may **ʾĔlohīm** place you like [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] and like Mənashshèh*” — ==and he put [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] before Mənashshèh== (48:20).
 
 ## On the knees of Yōséf
 
@@ -37,7 +37,7 @@ The verse says: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. The *kī
 
 ## See also
 
-The tribe that comes from him: [[Menashsheh|Mənashshèh]]. The same **shém**, borne by a king of [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]].
+The tribe that comes from him: [[Menashsheh|Mənashshèh]]. The same **shém**, borne by a king of [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of ḤizqiYYāhū]].
 
 His brother: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. The one who crosses his hands: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The land where he is born: [[Mitsřayim]].
 
@@ -47,7 +47,7 @@ Three other people bear it.
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh of the family of Paḥath Mōʾāv]]
 - [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh of the family of Ḥāshum]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -59,3 +59,5 @@ Three other people bear it.
 — · מְנַשֶּׁה
 
 The dictionaries place this name under number 4519, that of the tribe, Mənashshèh: of a hundred and forty-six uses, the tribe and its land have close to two thirds, the man himself about a sixth.
+
+Nature : personne

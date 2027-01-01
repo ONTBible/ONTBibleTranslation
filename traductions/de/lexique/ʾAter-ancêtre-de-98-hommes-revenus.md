@@ -13,17 +13,17 @@
 
 ## Eine kleine Familie
 
-Bis hierher zählt in der Liste der Rückkehr aus [[Bavel|Bāvèl]] jede Familie Hunderte oder Tausende von Männern. Die von ʾĀtéř hat nur 98 (*Esra* 2:16; *Nehemia* 7:21). Der Text fügt einen Namen hinzu: „*die Söhne von ʾĀtéř, von [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*“. Es handelt sich wohl um den Zweig von [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]] in der Familie von ʾĀtéř. Eine andere Familie von [[ʾAter-le-portier|ʾĀtéř]] kehrt zur selben Zeit zurück, die [[ʾAter-le-portier|der Torhüter]] (*Esra* 2:42).
+Bis hierher zählt in der Liste der Rückkehr aus [[Bavel|Bāvèl]] jede Familie Hunderte oder Tausende von Männern. Die von ʾĀtéř hat nur 98 (*Esra* 2:16; *Nehemia* 7:21). Der Text fügt einen Namen hinzu: „*die Söhne von ʾĀtéř, von [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*“. Es handelt sich wohl um den Zweig von [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]] in der Familie von ʾĀtéř. Eine andere Familie von [[ʾAter-le-portier|ʾĀtéř]] kehrt zur selben Zeit zurück, die [[ʾAter-le-portier|der Torhüter]] (*Esra* 2:42).
 
 ## Siehe auch
 
-Der Sohn: [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]].
+Der Sohn: [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[ʾAter-le-portier|ʾĀtéř, der Torhüter]]
 
 ## Woher wir das wissen
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · אָטֵר
 
 Mehrere Personen tragen diesen Namen; die Nummer 333 gehört ihnen allen.
+
+Nature : personne

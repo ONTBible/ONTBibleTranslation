@@ -34,3 +34,5 @@ One other person bears it.
 — · יָרִיב
 
 Several people bear this name; the number 3402 belongs to all of them.
+
+Nature : personne

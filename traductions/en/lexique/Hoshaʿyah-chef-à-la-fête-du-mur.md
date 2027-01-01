@@ -1,4 +1,4 @@
-# Hōshaʿyāh, leader at the celebration of the wall
+# HōshaʿYāh, leader at the celebration of the wall
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) means “Yāh has saved”. *Yāh* is a short form of **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) means “Yāh has saved”. *Yāh* is a short form of **YHWH**.
 
 ## Behind the first choir
 
-The wall of [[Yerushalayim|Yəřūshālayim]] is repaired, and it is going to be celebrated. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has everyone go up on top of the wall. He forms two large choirs, which set off in opposite directions. The singers of the first go toward the Dung Gate. Hōshaʿyāh walks just behind them, with “*half of the **sāřīm** of [[Yehudah|Yəhūdāh]]*”, the chiefs of the country (*Nehemiah* 12:32). ==In the other procession, this place is that of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] himself== (*Nehemiah* 12:38).
+The wall of [[Yerushalayim|Yəřūshālayim]] is repaired, and it is going to be celebrated. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] has everyone go up on top of the wall. He forms two large choirs, which set off in opposite directions. The singers of the first go toward the Dung Gate. HōshaʿYāh walks just behind them, with “*half of the **sāřīm** of [[Yehudah|Yəhūdāh]]*”, the chiefs of the country (*Nehemiah* 12:32). ==In the other procession, this place is that of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] himself== (*Nehemiah* 12:38).
 
 ## The same name
 
 One other person bears it.
 
-- [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh, father of Yəzanyāh]]
+- [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh, father of YəzanYāh]]
 
 ## How we know this
 
@@ -33,3 +33,5 @@ One other person bears it.
 — · הוֹשַׁעְיָה
 
 Several people bear this name; the number 1955 belongs to all of them.
+
+Nature : personne

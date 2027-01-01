@@ -1,4 +1,4 @@
-# Nəʿařyāh, fils de Yishʿī
+# NəʿařYāh, fils de Yishʿī
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Nəʿařyāh* / נְעַרְיָה). Le nom veut dire « serviteur de Yāh ». Il réunit *naʿař*, jeune homme ou serviteur, et *Yāh*, une forme courte de **YHWH**.
+(*NəʿařYāh* / נְעַרְיָה). Le nom veut dire « serviteur de Yāh ». Il réunit *naʿař*, jeune homme ou serviteur, et *Yāh*, une forme courte de **YHWH**.
 
 ## Vers la montagne de Séʿīř
 
-Nəʿařyāh et ses trois frères conduisent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Ils marchent sur [[Seʿir|Séʿīř]], un massif montagneux à l'orient de leur désert, au pays d'[[ʾEdom|ʾĔdōm]] (*1 Chroniques* 4:42).
+NəʿařYāh et ses trois frères conduisent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Ils marchent sur [[Seʿir|Séʿīř]], un massif montagneux à l'orient de leur désert, au pays d'[[ʾEdom|ʾĔdōm]] (*1 Chroniques* 4:42).
 
-Là vivent des gens de [[ʿAmaleq|ʿĂmāléq]], échappés à des guerres plus anciennes. [[ʿAmaleq|ʿĂmāléq]] était un vieil ennemi : il avait attaqué [[Yisraʾel|Yisřāʾél]] à la sortie de [[Mitsrayim|Mitsřayim]] (*Exode* 17:8). La troupe de Nəʿařyāh les frappe et prend leur place.
+Là vivent des gens de [[ʿAmaleq|ʿĂmāléq]], échappés à des guerres plus anciennes. [[ʿAmaleq|ʿĂmāléq]] était un vieil ennemi : il avait attaqué [[Yisraʾel|YisřāʾÉl]] à la sortie de [[Mitsrayim|Mitsřayim]] (*Exode* 17:8). La troupe de NəʿařYāh les frappe et prend leur place.
 
 ## Voir aussi
 
 Sa maison : [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] son père.
 
-Ses frères : [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Ses frères : [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh, fils de Shəmaʿyāh]]
+- [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh, fils de ShəmaʿYāh]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · נְעַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5294 est le leur à toutes.
+
+Nature : personne

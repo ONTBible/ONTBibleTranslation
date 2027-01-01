@@ -52,3 +52,5 @@ What he sees go up in the flame: the **malʾākh**, and the **ʿolāh**.
 4495 · מָנוֹחַ
 
 The dictionaries separate the **shém** from the ordinary word: *mānōaḥ*, the place where one settles, has the number 4494 (*Genesis* 8:9, *Ruth* 3:1). Same letters, same vowels; only the number tells them apart.
+
+Nature : personne

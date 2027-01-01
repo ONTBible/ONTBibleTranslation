@@ -30,3 +30,5 @@ Danach teilt [[Dawid|Dāwid]] sein Heer in zwölf Truppen, die jeweils einen Mon
 ## Source
 
 4121 · מַהְרַי
+
+Nature : personne

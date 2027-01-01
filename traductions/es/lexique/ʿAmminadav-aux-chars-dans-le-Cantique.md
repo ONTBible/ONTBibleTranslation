@@ -22,7 +22,7 @@ Algunos leen un nombre de hombre: los carros de ʿAmmīnādāv, un desconocido f
 
 Otras dos personas lo llevan.
 
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, jefe de los hijos de ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, jefe de los hijos de ʿUzzīʾÉl]]
 - [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv, hijo de Řām]]
 
 ## Cómo lo sabemos
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

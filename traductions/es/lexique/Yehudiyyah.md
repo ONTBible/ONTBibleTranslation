@@ -17,13 +17,13 @@
 
 [[Mered|Mèřèd]] tenía dos mujeres. Una venía de [[Mitsrayim|Mitsřayim]], y la otra era del país. Para no confundirlas, el texto escribe «*su **ʾishshāh**, la Yəhudiyyāh*» (*1 Crónicas* 4:18). El artículo «la» muestra que probablemente no es su verdadero nombre. Ese no se ha conservado.
 
-Tiene tres hijos, [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|Yəqūthīʾél]]. De cada uno se dice que es padre de una ciudad.
+Tiene tres hijos, [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|YəqūthīʾÉl]]. De cada uno se dice que es padre de una ciudad.
 
 ## Ver también
 
 Su **ʾīsh**: [[Mered|Mèřèd]].
 
-Sus hijos: [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|Yəqūthīʾél]].
+Sus hijos: [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hijos: [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]
 ## Source
 
 3057 · יְהֻדִיָּה
+
+Nature : personne

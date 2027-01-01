@@ -44,7 +44,7 @@ Beim ersten Mal wird eine Mühsal angekündigt, bei den beiden anderen etwas ver
 
 ## Ein König hat Angst
 
-Am Anfang des *Exodus* ist die Formel wahr geworden: Die Söhne von [[Yisraʾel|Yisřāʾél]] „*trugen Frucht, wimmelten, mehrten sich*“ (*Exodus* 1:7). [[Parʿoh|Pařʿoh]] sieht das und wird unruhig. Man muss sie aufhalten, „*damit sie sich nicht mehren*“ (1:10). Er erdrückt sie mit Arbeit.
+Am Anfang des *Exodus* ist die Formel wahr geworden: Die Söhne von [[Yisraʾel|YisřāʾÉl]] „*trugen Frucht, wimmelten, mehrten sich*“ (*Exodus* 1:7). [[Parʿoh|Pařʿoh]] sieht das und wird unruhig. Man muss sie aufhalten, „*damit sie sich nicht mehren*“ (1:10). Er erdrückt sie mit Arbeit.
 
 „*Je mehr man sie beugte, desto mehr wurden sie*“ (1:12). ==Der König kämpft gegen ein Verb.==
 

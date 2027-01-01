@@ -13,7 +13,7 @@ You climb a step, and you stand a little higher. The (*bathmos* / βαθμός) 
 
 One letter says it of those who have served well: “*they gain for themselves a fine* bathmon, *and much boldness*” (*1 Timothy* 3:13). A higher rank, or a firm standing? The verse does not say.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, it answers five times out of six to (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), the step. Such are the steps on which the shadow goes back, ten steps, in the time of [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Kings* 20:11).
+In the Septuagint, the Greek translation of the Hebrew Bible, it answers five times out of six to (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), the step. Such are the steps on which the shadow goes back, ten steps, in the time of [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Kings* 20:11).
 
 ## How we know this
 

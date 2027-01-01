@@ -46,7 +46,7 @@ A court that condemns everyone in one stroke has stopped judging. ==Someone has 
 
 ## He can come back
 
-The word does not name a nature that a person carries for good. **YHWH** says so to [[Yeḥezqeʾl|Yəḥèzqéʾl]]: “*I take no pleasure in the death of the **řāshāʿ**, but in the **řāshāʿ** coming back from his path, and living*” (*Ezekiel* 33:11).
+The word does not name a nature that a person carries for good. **YHWH** says so to [[Yeḥezqeʾl|YəḥèzqÉʾl]]: “*I take no pleasure in the death of the **řāshāʿ**, but in the **řāshāʿ** coming back from his path, and living*” (*Ezekiel* 33:11).
 
 The ONT keeps this image of the path. ==The **řāshāʿ** is a man walking the wrong way, and he can turn around.==
 
@@ -60,10 +60,6 @@ The ONT keeps this image of the path. ==The **řāshāʿ** is a man walking the 
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָשָׁע: most often, the one who is guilty of a crime and deserves a penalty; the opposite of צַדִּיק; and also the wicked man, the enemy of God.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under רשׁע: wicked; guilty.
 - [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=wicked), fifth edition, under “wicked”: first of all, “evil or immoral”.
-
-## Formes
-
-řəshāʿīm · reshaʿim
 
 ## Source
 

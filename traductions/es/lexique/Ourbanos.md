@@ -28,3 +28,5 @@ El Ungido es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La palabra griega empleada aqu�
 G3773 · Οὐρβανός
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Οὐρβανός.
+
+Nature : personne

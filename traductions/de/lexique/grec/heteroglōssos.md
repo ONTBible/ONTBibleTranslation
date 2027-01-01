@@ -13,7 +13,7 @@
 
 *Glōssa* ist die Zunge, die im Mund, und auch die Sprache, die man spricht. Wer (*heteroglōssos* / ἑτερόγλωσσος) ist, hat eine andere Zunge: Er spricht eine fremde Sprache.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Durch* heteroglōssois *und durch die Lippen anderer werde ich zu diesem Volk reden, und selbst so werden sie nicht auf mich hören*“ (*1. Korinther* 14:21). Im Hebräischen steht *lāshōn ʾaḥèřèth*, „eine andere Zunge“ (*Jesaja* 28:11). Das Zitat dient hier dazu, über die „Sprachen“ zu reden, die die Versammlung von [[Korinthos]] hört, ohne sie zu verstehen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Durch* heteroglōssois *und durch die Lippen anderer werde ich zu diesem Volk reden, und selbst so werden sie nicht auf mich hören*“ (*1. Korinther* 14:21). Im Hebräischen steht *lāshōn ʾaḥèřèth*, „eine andere Zunge“ (*Jesaja* 28:11). Das Zitat dient hier dazu, über die „Sprachen“ zu reden, die die Versammlung von [[Korinthos]] hört, ohne sie zu verstehen.
 
 ## Woher wir das wissen
 

@@ -25,3 +25,5 @@
 ## Source
 
 7041 · קֵלָיָה
+
+Nature : personne

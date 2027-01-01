@@ -19,7 +19,7 @@
 
 家人：父亲 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）。
 
-兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（叻法¯雅¯°）、[[Yeriʾel|Yəřīʾél]]（耶哩¯埃勒）、[[Yaḥmay]]（雅合玛伊）和 [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（舍穆¯埃勒）。
+兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|ŘəfāYāh]]（叻法¯雅¯°）、[[Yeriʾel|YəřīʾÉl]]（耶哩¯埃勒）、[[Yaḥmay]]（雅合玛伊）和 [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]]（舍穆¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -30,3 +30,5 @@
 ## Source
 
 3005 · יִבְשָׂם
+
+Nature : personne

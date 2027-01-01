@@ -22,7 +22,7 @@ At the beginning of the work on the wall, a high **kohén** named [[ʾElyashiv-q
 
 ## A marriage that angers the governor
 
-One of his grandsons marries the daughter of [[Sanvallat]], the man who had mocked the builders of the wall. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] does not accept it: “*I drove him away from me*” (*Nehemiah* 13:28). The verse does not say what ʾÈlyāshīv thought of it.
+One of his grandsons marries the daughter of [[Sanvallat]], the man who had mocked the builders of the wall. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] does not accept it: “*I drove him away from me*” (*Nehemiah* 13:28). The verse does not say what ʾÈlyāshīv thought of it.
 
 ## See also
 
@@ -37,7 +37,7 @@ Eight other people bear it.
 - [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv of the family of Zattūʾ]]
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv of the second family of Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, singer married to a foreign woman]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén in charge of the storerooms]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén of the eleventh division]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, father of Yəhōḥānān]]
@@ -54,3 +54,5 @@ Eight other people bear it.
 — · אֶלְיָשִׁיב
 
 Several people bear this name; the number 475 belongs to all of them.
+
+Nature : personne

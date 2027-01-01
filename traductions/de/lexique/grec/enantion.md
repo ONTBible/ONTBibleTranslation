@@ -12,7 +12,7 @@ Wer (*enantion* / ἐναντίον) von jemandem ist, steht ihm gegenüber, dor
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt es für das Gesicht, (*pānīm* / פָּנִים | *enantion* / ἐναντίον), an 123 von 249 verglichenen Stellen, und fast an jeder vierten für das Auge, *ʿayin*. ==Vor jemandem sein heißt, gesehen werden.==
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sind „*alle beide* **tsaddīqīm** enantion von **ʾĔlohīm**“ (*Lukas* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] bekommt Gunst und **ḥokhmāh** „enantion *von* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]“ (*Apostelgeschichte* 7:10).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sind „*alle beide* **tsaddīqīm** enantion von **ʾĔlohīm**“ (*Lukas* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] bekommt Gunst und **ḥokhmāh** „enantion *von* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]“ (*Apostelgeschichte* 7:10).
 
 Man kann auch vor dem stehen, der einen in der Hand hat: „*wie ein Lamm, das stumm ist* enantion *von dem, der es schert*“ (*Apostelgeschichte* 8:32, ein Zitat aus *Jesaja* 53:7). Im Hebräischen ist es dort ein Mutterschaf „vor dem Gesicht“ derer, die es scheren.
 

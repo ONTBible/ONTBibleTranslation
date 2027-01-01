@@ -1,4 +1,4 @@
-# Bənāyāhū, padre del consejero Yəhōyādāʿ
+# BənāYāhū, padre del consejero Yəhōyādāʿ
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». *Yāhū* es una forma corta de **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». *Yāhū* es una forma corta de **YHWH**.
 
 ## Una cuestión de nombres
 
-El Bənāyāhū más célebre es un [[Benayahu-fils-de-Yehoyadaʿ|combatiente de Dāwid]], «hijo de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]». Aquí es al revés. El consejero [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] es llamado «*hijo de Bənāyāhū*» (*1 Crónicas* 27:34). Hay dos explicaciones posibles. El combatiente quizá tuvo un hijo, y le dio el nombre de su propio padre. O bien los dos nombres se intercambiaron por error al copiar el texto. No se puede decidir.
+El BənāYāhū más célebre es un [[Benayahu-fils-de-Yehoyadaʿ|combatiente de Dāwid]], «hijo de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]». Aquí es al revés. El consejero [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] es llamado «*hijo de BənāYāhū*» (*1 Crónicas* 27:34). Hay dos explicaciones posibles. El combatiente quizá tuvo un hijo, y le dio el nombre de su propio padre. O bien los dos nombres se intercambiaron por error al copiar el texto. No se puede decidir.
 
 ## Ver también
 
@@ -24,10 +24,10 @@ Su hijo: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]].
 
 Otras cuatro personas lo llevan.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, hijo de Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, músico delante del arca]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, padre de Pəlatyāhū]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū, supervisor bajo Ḥizqiyyāhū]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, hijo de Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, músico delante del arca]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, padre de PəlatYāhū]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|BənāYāhū, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras cuatro personas lo llevan.
 — · בְּנָיָהוּ
 
 Varias personas llevan este nombre; el número 1141 es el de todas ellas.
+
+Nature : personne

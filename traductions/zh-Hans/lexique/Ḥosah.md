@@ -26,7 +26,7 @@
 
 ## 另见
 
-儿女：[[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）、[[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]]（希勒季伊雅¯胡¯）、[[Tevalyahu|Təvalyāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
+儿女：[[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯）、[[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]]（希勒季伊雅¯胡¯）、[[Tevalyahu|TəvalYāhū]]（忒瓦勒雅¯胡¯）和 [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]]（泽桦尔雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · חֹסָה
 
 编号 2621 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

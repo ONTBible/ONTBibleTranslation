@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, hijo de Qīsh
+# YəřaḥməʾÉl, hijo de Qīsh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga ternura». **ʾÉl** es el nombre de Dios en singular.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga ternura». **ʾÉl** es el nombre de Dios en singular.
 
 ## La casa de al lado solo tenía hijas
 
-Su padre [[Qish-fils-de-Maḥli|Qīsh]] tenía un hermano, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. Este murió sin hijos varones, con solo hijas. Los hijos de [[Qish-fils-de-Maḥli|Qīsh]], sus primos, las tomaron por mujeres (*1 Crónicas* 23:22). Yəřaḥməʾél es el único hijo de [[Qish-fils-de-Maḥli|Qīsh]] cuyo nombre se conoce. Se lo cita cuando [[Dawid|Dāwid]] reparte a los hombres de [[Lewi|Léwī]] por familias, y se echa a suertes su turno de servicio (*1 Crónicas* 24:29-31).
+Su padre [[Qish-fils-de-Maḥli|Qīsh]] tenía un hermano, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. Este murió sin hijos varones, con solo hijas. Los hijos de [[Qish-fils-de-Maḥli|Qīsh]], sus primos, las tomaron por mujeres (*1 Crónicas* 23:22). YəřaḥməʾÉl es el único hijo de [[Qish-fils-de-Maḥli|Qīsh]] cuyo nombre se conoce. Se lo cita cuando [[Dawid|Dāwid]] reparte a los hombres de [[Lewi|Léwī]] por familias, y se echa a suertes su turno de servicio (*1 Crónicas* 24:29-31).
 
 ## Ver también
 
@@ -25,8 +25,8 @@ Su casa: [[Qish-fils-de-Maḥli|Qīsh]], su padre.
 
 Otras dos personas lo llevan.
 
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, hijo de Ḥètsřōn]]
-- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél, hijo del mèlèkh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, hijo de Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-du-melekh|YəřaḥməʾÉl, hijo del mèlèkh]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · יְרַחְמְאֵל
 
 Varias personas llevan este nombre; el número 3396 es el de todas ellas.
+
+Nature : personne

@@ -36,3 +36,5 @@
 ## Source
 
 G3465 · Μυσία
+
+Nature : lieu

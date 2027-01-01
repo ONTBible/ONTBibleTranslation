@@ -22,7 +22,7 @@ Gèvaʿ liegt im Land [[Binyamin|Binyāmin]], rund zehn Kilometer nördlich von 
 
 ## Die Grenze
 
-Als das Königreich in zwei Teile zerfällt, liegt Gèvaʿ an der Grenze. [[Baʿshaʾ|Baʿshāʾ]], König von [[Yisraʾel|Yisřāʾél]], befestigt [[Ramah|Řāmāh]], um die Straße zu sperren. [[ʾAsaʾ|ʾĀsāʾ]], König von [[Yehudah|Yəhūdāh]], bezahlt den König von [[ʾAram|ʾĂřām]], damit er [[Baʿshaʾ|Baʿshāʾ]] angreift, und der muss abziehen. [[ʾAsaʾ|ʾĀsāʾ]] nimmt die Steine und das Holz, die dort liegen geblieben sind, und baut damit Gèvaʿ und [[Mitspah|Mitspāh]] aus (*1. Könige* 15:22).
+Als das Königreich in zwei Teile zerfällt, liegt Gèvaʿ an der Grenze. [[Baʿshaʾ|Baʿshāʾ]], König von [[Yisraʾel|YisřāʾÉl]], befestigt [[Ramah|Řāmāh]], um die Straße zu sperren. [[ʾAsaʾ|ʾĀsāʾ]], König von [[Yehudah|Yəhūdāh]], bezahlt den König von [[ʾAram|ʾĂřām]], damit er [[Baʿshaʾ|Baʿshāʾ]] angreift, und der muss abziehen. [[ʾAsaʾ|ʾĀsāʾ]] nimmt die Steine und das Holz, die dort liegen geblieben sind, und baut damit Gèvaʿ und [[Mitspah|Mitspāh]] aus (*1. Könige* 15:22).
 
 Um „das ganze Königreich [[Yehudah|Yəhūdāh]]“ zu sagen, sagt man nun „*von Gèvaʿ bis [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]*“ (*2. Könige* 23:8).
 
@@ -43,3 +43,5 @@ Gegenüber: [[Mikhmas|Mikhmās]]. Die, die dort lagern: [[Shaʾul-fils-de-Qish|S
 ## Source
 
 1387 · גֶּבַע
+
+Nature : lieu

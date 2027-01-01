@@ -13,7 +13,7 @@
 
 ## One of the last on the list
 
-The book of *Nehemiah* keeps the names of the leaders of the **kohănīm** who came back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq is in the last group, between [[Sallu|Sallū]] and [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemiah* 12:7). No one else has this name in the Bible.
+The book of *Nehemiah* keeps the names of the leaders of the **kohănīm** who came back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq is in the last group, between [[Sallu|Sallū]] and [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] (*Nehemiah* 12:7). No one else has this name in the Bible.
 
 His family is found again in the next generation. Its leader is then called [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]] (*Nehemiah* 12:20). After that, we hear no more of it.
 
@@ -26,3 +26,5 @@ His family is found again in the next generation. Its leader is then called [[ʿ
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

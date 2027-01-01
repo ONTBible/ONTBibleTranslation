@@ -32,3 +32,5 @@ Brothers: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān]] a
 ## Source
 
 1862 · דַּרְדַּע
+
+Nature : personne

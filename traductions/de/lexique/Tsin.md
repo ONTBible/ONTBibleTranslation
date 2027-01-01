@@ -19,7 +19,7 @@ Tsin liegt im Süden von [[Kenaʿan|Kənaʿan]], zu [[ʾEdom|ʾĔdōm]] hin. Hie
 
 ## Ein Tod und ein Durst
 
-[[Yisraʾel|Yisřāʾél]] kommt dorthin zurück, und das Volk lässt sich in [[Qadesh|Qādésh]] nieder. [[Miryam-sœur-de-Mosheh|Miřyām]] „*starb dort, und sie wurde dort begraben*“ (*Numeri* 20:1).
+[[Yisraʾel|YisřāʾÉl]] kommt dorthin zurück, und das Volk lässt sich in [[Qadesh|Qādésh]] nieder. [[Miryam-sœur-de-Mosheh|Miřyām]] „*starb dort, und sie wurde dort begraben*“ (*Numeri* 20:1).
 
 Gleich danach fehlt das Wasser. Das Volk geht auf [[Mosheh|Moshèh]] und [[ʾAharon|ʾAhăřon]] los. Das Wasser wird aus dem Felsen kommen, aber die beiden Brüder werden anders gehandelt haben, als **YHWH** es verlangt hatte. Er wird [[Mosheh|Moshèh]] daran erinnern: „*Ihr habt euch meinem Mund widersetzt in der Wüste Tsin*“ (*Numeri* 27:14). Sich seinem Mund widersetzen heißt, nicht zu tun, was er gesagt hat.
 
@@ -42,3 +42,5 @@ Die große Station: [[Qadesh|Qādésh]]. Das Wasser des Streits: [[Merivah|Məř
 ## Source
 
 6790 · צִן
+
+Nature : lieu

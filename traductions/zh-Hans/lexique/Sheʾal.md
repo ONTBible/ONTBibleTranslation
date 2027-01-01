@@ -25,3 +25,5 @@ Shəʾāl（舍阿¯勒）属于 [[Bani-ancêtre-d-une-famille-du-premier-retour
 ## Source
 
 7594 · שְׁאָל
+
+Nature : personne

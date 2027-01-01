@@ -28,7 +28,7 @@ Ein Sprichwort zählt auf, was die **ʾèřèts** zittern lässt. Am Ende der Li
 
 Und ein Psalm macht daraus ein Gebet: „*Wie die Augen einer* **shifḥāh** *auf die Hand ihrer* **gəvèřèth**, *so unsere Augen auf* **YHWH**“ (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Psalmen 123:2. Die Dienerin wartet auf eine Handbewegung und lässt die Hand nicht aus den Augen. So aufmerksam will der Psalm sein.
 
-Die siebte Stelle ist zarter. Ein kleines Mädchen, aus [[Yisraʾel|Yisřāʾél]] verschleppt, dient der Frau von [[Naʿaman|Naʿămān]], einem kranken Befehlshaber. Sie sagt zu ihrer **gəvèřèth**: Ach, ginge mein Herr doch zu dem **nāvīʾ** von [[Shomron|Shoməřōn]]! (2. Könige 5:3). Die Geringste im Haus zeigt den Weg zur Heilung.
+Die siebte Stelle ist zarter. Ein kleines Mädchen, aus [[Yisraʾel|YisřāʾÉl]] verschleppt, dient der Frau von [[Naʿaman|Naʿămān]], einem kranken Befehlshaber. Sie sagt zu ihrer **gəvèřèth**: Ach, ginge mein Herr doch zu dem **nāvīʾ** von [[Shomron|Shoməřōn]]! (2. Könige 5:3). Die Geringste im Haus zeigt den Weg zur Heilung.
 
 ## Wenn eine Stadt so heißt
 

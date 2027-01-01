@@ -31,3 +31,5 @@
 ## Source
 
 3224 · יְמִימָה
+
+Nature : personne

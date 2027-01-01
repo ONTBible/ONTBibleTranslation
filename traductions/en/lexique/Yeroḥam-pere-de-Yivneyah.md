@@ -1,4 +1,4 @@
-# Yəřoḥām, father of Yivnəyāh
+# Yəřoḥām, father of YivnəYāh
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## Known through a son
 
-Yəřoḥām is the father of [[Yivneyah|Yivnəyāh]], one of the heads of families of [[Binyamin|Binyāmin]] who live at [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:8). For the two men named next, the text goes further back in their ancestors. For [[Yivneyah|Yivnəyāh]], it stops at the father.
+Yəřoḥām is the father of [[Yivneyah|YivnəYāh]], one of the heads of families of [[Binyamin|Binyāmin]] who live at [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:8). For the two men named next, the text goes further back in their ancestors. For [[Yivneyah|YivnəYāh]], it stops at the father.
 
-One chapter earlier, [[Yeroḥam-pere-de-Shamsheray|another Yəřoḥām]] of [[Binyamin|Binyāmin]] has six sons, in the same city. None of them is called [[Yivneyah|Yivnəyāh]].
+One chapter earlier, [[Yeroḥam-pere-de-Shamsheray|another Yəřoḥām]] of [[Binyamin|Binyāmin]] has six sons, in the same city. None of them is called [[Yivneyah|YivnəYāh]].
 
 ## See also
 
-Son: [[Yivneyah|Yivnəyāh]].
+Son: [[Yivneyah|YivnəYāh]].
 
 ## The same name
 
@@ -30,9 +30,9 @@ Six other people bear it.
 - [[Yeroḥam-de-Gedor|Yəřoḥām of Gədōř]]
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām of the tribe of Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, son of ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, father of Shamshəřay]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Six other people bear it.
 — · יְרֹחָם
 
 Several people bear this name; the number 3395 belongs to all of them.
+
+Nature : personne

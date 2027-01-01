@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Nəthanyāh（ネ˘サ゚ンヤー）の父
+# ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、NəthanYāh（ネ˘サ゚ンヤー）の父
 
 ## 発音
 
@@ -14,20 +14,20 @@
 
 ## 王家の子孫から
 
-彼の名が挙がるのは、孫の[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）を紹介するためだけです。総督[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）を[[Mitspah|Mitspāh]]（ミツパー）で殺す男です。ふつうは父の名だけで足ります。ここで本文は、ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）の名を加え、それから「*王家の子孫から*」と書いています（*列王記下* 25:25）。
+彼の名が挙がるのは、孫の[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）を紹介するためだけです。総督[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）を[[Mitspah|Mitspāh]]（ミツパー）で殺す男です。ふつうは父の名だけで足ります。ここで本文は、ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）の名を加え、それから「*王家の子孫から*」と書いています（*列王記下* 25:25）。
 
 つまり殺した人は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王たちの血筋でした。[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子にも[[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]]（エ˘リ゚ーシャーマーʿァ）という人がいて、[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）王の書記にも同じ名の人がいました。本文は、この人をどちらにも結びつけていません。
 
 ## あわせて読む
 
-息子：[[Netanyah-fils-d-ʾElishamaʿ|Nəthanyāh]]（ネ˘サ゚ンヤー）。
+息子：[[Netanyah-fils-d-ʾElishamaʿ|NəthanYāh]]（ネ˘サ゚ンヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Dāwid（ダーウィㇳ゙）の息子]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəqamyāh（イェ˘ʿカㇺヤー）の息子]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、YəqamYāh（イェ˘ʿカㇺヤー）の息子]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、ʿAmmīhūd（ʿアㇺミーフーㇳ゙）の息子]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代のkohén（コヘーン）]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（エ˘リ゚ーシャーマーʿァ）、Yəhōyāqīm（イェ˘ホーヤーʿキーㇺ）の書記]]
@@ -43,3 +43,5 @@
 — · אֱלִישָׁמָע
 
 この名を持つ人は何人もいます。476番は、その全員に共通の番号です。
+
+Nature : personne

@@ -34,3 +34,5 @@ Gidʿonī（吉德俄尼¯）属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩�
 ## Source
 
 1441 · גִּדְעֹנִי
+
+Nature : personne

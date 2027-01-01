@@ -17,7 +17,7 @@
 
 [[Sanḥeriv|Sanḥéřīv]] has come back to [[Ninweh|Nīnəwéh]] after failing before [[Yerushalayim|Yəřūshālayim]]. He is bowed down in the house of [[Nisrokh|Nisřokh]], his god. ʾAdřammèlèkh and his brother [[Sarʾetser|Sařʾètsèř]] “*struck him with the sword*” (*2 Kings* 19:37).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] had announced it: this man would fall by the sword in his own land (*2 Kings* 19:7). The two sons escape to the land of [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh does not become **mèlèkh**: it is another brother who reigns.
+[[Yeshaʿyahu|YəshaʿYāhū]] had announced it: this man would fall by the sword in his own land (*2 Kings* 19:7). The two sons escape to the land of [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh does not become **mèlèkh**: it is another brother who reigns.
 
 ## See also
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · אַדְרַמֶּלֶךְ
 
 Several people bear this name; the number 152 belongs to all of them.
+
+Nature : personne

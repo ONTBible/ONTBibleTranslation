@@ -15,3 +15,5 @@ It is the night when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is arrested. All the dis
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

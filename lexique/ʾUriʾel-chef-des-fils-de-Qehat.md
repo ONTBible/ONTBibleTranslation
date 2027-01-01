@@ -1,4 +1,4 @@
-# ʾŪřīʾél, chef des fils de Qəhāth
+# ʾŪřīʾÉl, chef des fils de Qəhāth
 
 ## Prononciation
 
@@ -10,18 +10,18 @@
 
 ## Le **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל) veut dire « flamme d'**ʾÉl** », ou « ma lumière est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
+(*ʾŪřīʾÉl* / אוּרִיאֵל) veut dire « flamme d'**ʾÉl** », ou « ma lumière est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## Ceux qui portent sur l'épaule
 
-[[Dawid|Dāwid]] a déjà essayé de faire venir à [[Yerushalayim|Yəřūshālayim]] le coffre de **YHWH**. On l'avait mis sur un chariot, et un homme en est mort. Cette fois, les [[Lewi|Ləwiyyim]] le porteront sur l'épaule, avec des barres. ʾŪřīʾél est le **sař**, le chef, des fils de [[Qehat|Qəhāth]] : cent vingt hommes (*1 Chroniques* 15:5). Il est nommé le premier. Au désert, c'était déjà la famille de [[Qehat|Qəhāth]] qui avait la garde du coffre (*Nombres* 3:31).
+[[Dawid|Dāwid]] a déjà essayé de faire venir à [[Yerushalayim|Yəřūshālayim]] le coffre de **YHWH**. On l'avait mis sur un chariot, et un homme en est mort. Cette fois, les [[Lewi|Ləwiyyim]] le porteront sur l'épaule, avec des barres. ʾŪřīʾÉl est le **sař**, le chef, des fils de [[Qehat|Qəhāth]] : cent vingt hommes (*1 Chroniques* 15:5). Il est nommé le premier. Au désert, c'était déjà la famille de [[Qehat|Qəhāth]] qui avait la garde du coffre (*Nombres* 3:31).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾUriʾel-de-Givʿah|ʾŪřīʾél de Givʿāh]]
-- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél, fils de Taḥath]]
+- [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl de Givʿāh]]
+- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl, fils de Taḥath]]
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 — · אוּרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 222 est le leur à toutes.
+
+Nature : personne

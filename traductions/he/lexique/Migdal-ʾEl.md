@@ -29,3 +29,5 @@
 ## Source
 
 4027 · מִגְדַּל־אֵל
+
+Nature : lieu

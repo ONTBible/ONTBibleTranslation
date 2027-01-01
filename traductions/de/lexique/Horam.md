@@ -27,3 +27,5 @@ Der Text sagt nicht, dass [[Gezer|Gèzèř]] selbst an diesem Tag eingenommen wu
 ## Source
 
 2036 · הֹרָם
+
+Nature : personne

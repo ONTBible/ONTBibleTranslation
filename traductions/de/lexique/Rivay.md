@@ -30,3 +30,5 @@ Der Sohn: [[ʾIttay-fils-de-Rivay|ʾIttay]].
 ## Source
 
 7380 · רִיבַי
+
+Nature : personne

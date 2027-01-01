@@ -1,4 +1,4 @@
-# Bənāyāh von Piřʿāthōn
+# BənāYāh von Piřʿāthōn
 
 ## Aussprache
 
@@ -9,28 +9,28 @@
 
 ## Der **Shém**
 
-(*Bənāyāh* / בְּנָיָה). Der Name bedeutet „*Yāh* hat gebaut“. *Yāh* ist eine Kurzform von **YHWH**.
+(*BənāYāh* / בְּנָיָה). Der Name bedeutet „*Yāh* hat gebaut“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Eine Stadt von ʾÈfřayim
 
-Bənāyāh ist einer der Dreißig, der Elitetruppe von [[Dawid|Dāwid]] (*2. Samuel* 23:30). Er kommt aus [[Pirʿaton|Piřʿāthōn]], einer Stadt des Stammes [[ʾEfrayim|ʾÈfřayim]]. Ein Oberhaupt aus früherer Zeit, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], war dort begraben (*Richter* 12:15).
+BənāYāh ist einer der Dreißig, der Elitetruppe von [[Dawid|Dāwid]] (*2. Samuel* 23:30). Er kommt aus [[Pirʿaton|Piřʿāthōn]], einer Stadt des Stammes [[ʾEfrayim|ʾÈfřayim]]. Ein Oberhaupt aus früherer Zeit, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], war dort begraben (*Richter* 12:15).
 
-Ein anderer, viel berühmterer [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāh]] lebt zur selben Zeit: [[Benayahu-fils-de-Yehoyadaʿ|der Sohn von Yəhōyādāʿ]], Befehlshaber der Leibwache des Königs. Durch die Stadt verwechselt man sie nicht.
+Ein anderer, viel berühmterer [[Benayahu-fils-de-Yehoyadaʿ|BənāYāh]] lebt zur selben Zeit: [[Benayahu-fils-de-Yehoyadaʿ|der Sohn von Yəhōyādāʿ]], Befehlshaber der Leibwache des Königs. Durch die Stadt verwechselt man sie nicht.
 
 ## Der elfte Monat
 
-Das Heer von [[Dawid|Dāwid]] ist in zwölf Truppen zu vierundzwanzigtausend Mann geteilt. Jede tritt einen Monat im Jahr ihren Dienst an. Bənāyāh aus [[Pirʿaton|Piřʿāthōn]] befehligt die des elften Monats. Die Liste wiederholt, dass er „*von den Söhnen von [[ʾEfrayim|ʾÈfřayim]]*“ ist (*1. Chronik* 27:14).
+Das Heer von [[Dawid|Dāwid]] ist in zwölf Truppen zu vierundzwanzigtausend Mann geteilt. Jede tritt einen Monat im Jahr ihren Dienst an. BənāYāh aus [[Pirʿaton|Piřʿāthōn]] befehligt die des elften Monats. Die Liste wiederholt, dass er „*von den Söhnen von [[ʾEfrayim|ʾÈfřayim]]*“ ist (*1. Chronik* 27:14).
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh aus der Familie von Nəvō]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh aus der Familie von Pařʿosh]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh aus der Familie von Paḥath Mōʾāv]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh aus der zweiten Familie von Bānī]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh aus dem Stamm Shimʿōn]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh, Sohn von Yəʿīʾél]]
+- [[Benayah-de-la-famille-de-Nevo|BənāYāh aus der Familie von Nəvō]]
+- [[Benayah-de-la-famille-de-Parʿosh|BənāYāh aus der Familie von Pařʿosh]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|BənāYāh aus der Familie von Paḥath Mōʾāv]]
+- [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh aus der zweiten Familie von Bānī]]
+- [[Benayah-de-la-tribu-de-Shimʿon|BənāYāh aus dem Stamm Shimʿōn]]
+- [[Benayah-fils-de-Yeʿiʾel|BənāYāh, Sohn von YəʿīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Sechs weitere Personen tragen ihn.
 — · בְּנָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1141 gehört ihnen allen.
+
+Nature : personne

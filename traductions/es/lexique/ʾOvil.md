@@ -11,9 +11,9 @@
 
 (*ʾŌvīl* / אוֹבִיל). El nombre significa quizá «conductor de camellos».
 
-## Un Yishməʿéʾlī y sus camellos
+## Un YishməʿÉʾlī y sus camellos
 
-Para sus camellos, [[Dawid|Dāwid]] elige a un hombre que los conoce. ʾŌvīl es un [[Yishmaʿeʾl|Yishməʿéʾlī]], un descendiente de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*1 Crónicas* 27:30). Este pueblo del desierto comercia con camellos desde hace mucho tiempo. Es una de sus caravanas la que ven los hermanos de [[Yosef-fils-de-Yaʿaqov|Yōséf]], cargada de resinas perfumadas, en la ruta de [[Mitsrayim|Mitsřayim]] (*Génesis* 37:25). Si su nombre significa realmente «conductor de camellos», era quizá también el nombre de su oficio.
+Para sus camellos, [[Dawid|Dāwid]] elige a un hombre que los conoce. ʾŌvīl es un [[Yishmaʿeʾl|YishməʿÉʾlī]], un descendiente de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*1 Crónicas* 27:30). Este pueblo del desierto comercia con camellos desde hace mucho tiempo. Es una de sus caravanas la que ven los hermanos de [[Yosef-fils-de-Yaʿaqov|Yōséf]], cargada de resinas perfumadas, en la ruta de [[Mitsrayim|Mitsřayim]] (*Génesis* 37:25). Si su nombre significa realmente «conductor de camellos», era quizá también el nombre de su oficio.
 
 ## Cómo lo sabemos
 
@@ -23,3 +23,5 @@ Para sus camellos, [[Dawid|Dāwid]] elige a un hombre que los conoce. ʾŌvīl e
 ## Source
 
 179 · אוֹבִיל
+
+Nature : personne

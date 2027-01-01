@@ -47,3 +47,5 @@ Then it was cut down with an axe. “*It fell from the height to the ground, it 
 The name comes to us only from Church Slavonic, through a lost Greek text. ==No Strong's number can be assigned to it==, and no absolute Hebrew form can be given without inventing it.
 
 And passing through Greek has erased what we would like to know: that language ==has no pharyngeal sound==, none made deep in the throat, so the letters het and khaf fall together into a single sign there, when they do not disappear. [[Zucheus]] lays out this whole chain.
+
+Nature : dieu

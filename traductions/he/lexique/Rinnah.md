@@ -31,3 +31,5 @@
 ## Source
 
 7441 · רִנָּה
+
+Nature : personne

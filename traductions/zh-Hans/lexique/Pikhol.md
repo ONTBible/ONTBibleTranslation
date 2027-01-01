@@ -33,3 +33,5 @@ Pīkhol（皮¯霍勒）是军队的 **sař**（萨尔），就是统领，在 [
 ## Source
 
 6369 · פִּיכֹל
+
+Nature : personne

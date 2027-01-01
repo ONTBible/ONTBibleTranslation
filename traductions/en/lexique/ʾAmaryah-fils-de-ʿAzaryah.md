@@ -1,4 +1,4 @@
-# ʾĂmařyāh, son of ʿĂzařyāh
+# ʾĂmařYāh, son of ʿĂzařYāh
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). The name means “Yāh has promised”, from the verb *ʾāmař*, to say. *Yāh* is a short form of **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). The name means “Yāh has promised”, from the verb *ʾāmař*, to say. *Yāh* is a short form of **YHWH**.
 
 ## Perhaps the head of the judges
 
-ʾĂmařyāh is the son of [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], in the family of the **kohănīm** (*1 Chronicles* 5:37 (6:11)). He is also an ancestor of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 7:3).
+ʾĂmařYāh is the son of [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], in the family of the **kohănīm** (*1 Chronicles* 5:37 (6:11)). He is also an ancestor of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 7:3).
 
-The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sets up judges in [[Yerushalayim|Yəřūshālayim]]. Over them he puts an “[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*, head **kohén***”, for all the affairs of **YHWH** (*2 Chronicles* 19:11). The period may fit. But this verse does not give the name of his father, and one cannot be sure that it is he.
+The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sets up judges in [[Yerushalayim|Yəřūshālayim]]. Over them he puts an “[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]]*, head **kohén***”, for all the affairs of **YHWH** (*2 Chronicles* 19:11). The period may fit. But this verse does not give the name of his father, and one cannot be sure that it is he.
 
 ## See also
 
-House: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], the father.
+House: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], the father.
 
 Son: [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]].
 
@@ -28,12 +28,12 @@ Son: [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]].
 
 Six other people bear it.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh of the second family of Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, son of Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, son of Shəfatyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, son of Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, son of Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén, head of a family]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh of the second family of Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, son of Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, son of ShəfatYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, son of ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, son of Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén, head of a family]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Six other people bear it.
 — · אֲמַרְיָה
 
 Several people bear this name; the number 568 belongs to all of them.
+
+Nature : personne

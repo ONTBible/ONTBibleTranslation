@@ -1,4 +1,4 @@
-# Shəmaʿyāh（舍玛鄂雅¯°），Nèḥĕlāmī（聂鹤˘拉¯米¯）
+# ShəmaʿYāh（舍玛鄂雅¯°），Nèḥĕlāmī（聂鹤˘拉¯米¯）
 
 ## 读音
 
@@ -11,44 +11,44 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāh* / שְׁמַעְיָה）（舍玛鄂雅¯°）的意思是“Yāh 听见了”。*Yāh* 是 **YHWH** 的简短形式。他又叫 [[Neḥelami|Nèḥĕlāmī]]（聂鹤˘拉¯米¯），出自他的地方或家族的名字，那是哪里、哪一家，我们不知道。
+（*ShəmaʿYāh* / שְׁמַעְיָה）（舍玛鄂雅¯°）的意思是“Yāh 听见了”。*Yāh* 是 **YHWH** 的简短形式。他又叫 [[Neḥelami|Nèḥĕlāmī]]（聂鹤˘拉¯米¯），出自他的地方或家族的名字，那是哪里、哪一家，我们不知道。
 
 ## 从 Bāvèl（巴¯苇勒）寄来的控诉
 
-[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）写信给被流放的人：日子还长，你们盖房子吧。在 [[Bavel|Bāvèl]]（巴¯苇勒），Shəmaʿyāh（舍玛鄂雅¯°）听了很气愤。他用自己的名义往 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）写信，写给全体百姓，也写给 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）。
+[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）写信给被流放的人：日子还长，你们盖房子吧。在 [[Bavel|Bāvèl]]（巴¯苇勒），ShəmaʿYāh（舍玛鄂雅¯°）听了很气愤。他用自己的名义往 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）写信，写给全体百姓，也写给 **kohén**（科亥恩） [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（策法恩雅¯°）。
 
-他提醒对方别忘了职责：凡是疯癫的人自称 **nāvīʾ**（纳¯维¯′），说自己带着 **YHWH** 的话，就该给他上足枷，套上颈锁。“*那么，你为什么没有斥责 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）呢？*”（*耶利米书* 29:27）。
+他提醒对方别忘了职责：凡是疯癫的人自称 **nāvīʾ**（纳¯维¯′），说自己带着 **YHWH** 的话，就该给他上足枷，套上颈锁。“*那么，你为什么没有斥责 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）呢？*”（*耶利米书* 29:27）。
 
 ## 信反过来对付他自己
 
-[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）谁也没有抓。他当着 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的面，把信大声念了出来。于是有一封回信发给所有被流放的人。
+[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（策法恩雅¯°）谁也没有抓。他当着 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的面，把信大声念了出来。于是有一封回信发给所有被流放的人。
 
-**YHWH** 没有派遣 Shəmaʿyāh（舍玛鄂雅¯°），他却让他们信了谎话。他的后代，没有一个会留在百姓中间。**YHWH** 为自己的人预备的那份好，那份 **tōv**（托¯弗），他也看不到（*耶利米书* 29:32）。
+**YHWH** 没有派遣 ShəmaʿYāh（舍玛鄂雅¯°），他却让他们信了谎话。他的后代，没有一个会留在百姓中间。**YHWH** 为自己的人预备的那份好，那份 **tōv**（托¯弗），他也看不到（*耶利米书* 29:32）。
 
 ## 同名的人
 
 另有 20 个人也叫这个名字。
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 Shəmaʿyāh（舍玛鄂雅¯°）]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|第二个 Ḥāřim（海¯哩姆）家族的 Shəmaʿyāh（舍玛鄂雅¯°）]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh（舍玛鄂雅¯°），ʾĔlītsāfān（艾˘利¯察¯法¯恩）子孙的首领]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh（舍玛鄂雅¯°），Yədūthūn（耶杜¯素¯恩）的后代]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh（舍玛鄂雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh（舍玛鄂雅¯°），Dəlāyāh（得拉¯雅¯°）的儿子]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh（舍玛鄂雅¯°），Gālāl（加¯拉¯勒）的儿子]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh（舍玛鄂雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh（舍玛鄂雅¯°），Yōʾél（约¯埃勒）的儿子]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh（舍玛鄂雅¯°），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh（舍玛鄂雅¯°），Ḥashshūv（海什舒¯弗）的儿子]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh（舍玛鄂雅¯°），看守东门的人]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh（舍玛鄂雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh（舍玛鄂雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh（舍玛鄂雅¯°），记录二十四个班次的文士]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh（舍玛鄂雅¯°），城墙庆典上的乐手]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh（舍玛鄂雅¯°），Řəḥavʿām（叻海弗亚¯姆）时代的 nāvīʾ（纳¯维¯′）]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh（舍玛鄂雅¯°），出席城墙庆典的人]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh（舍玛鄂雅¯°），Shimřī（席姆哩¯）的父亲]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh（舍玛鄂雅¯°），Ḥattūsh（海特图¯什）的父亲]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 ShəmaʿYāh（舍玛鄂雅¯°）]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|第二个 Ḥāřim（海¯哩姆）家族的 ShəmaʿYāh（舍玛鄂雅¯°）]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh（舍玛鄂雅¯°），ʾĔlītsāfān（艾˘利¯察¯法¯恩）子孙的首领]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh（舍玛鄂雅¯°），Yədūthūn（耶杜¯素¯恩）的后代]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh（舍玛鄂雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh（舍玛鄂雅¯°），DəlāYāh（得拉¯雅¯°）的儿子]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh（舍玛鄂雅¯°），Gālāl（加¯拉¯勒）的儿子]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh（舍玛鄂雅¯°），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh（舍玛鄂雅¯°），YōʾÉl（约¯埃勒）的儿子]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh（舍玛鄂雅¯°），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh（舍玛鄂雅¯°），Ḥashshūv（海什舒¯弗）的儿子]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh（舍玛鄂雅¯°），看守东门的人]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh（舍玛鄂雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh（舍玛鄂雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh（舍玛鄂雅¯°），记录二十四个班次的文士]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh（舍玛鄂雅¯°），城墙庆典上的乐手]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh（舍玛鄂雅¯°），Řəḥavʿām（叻海弗亚¯姆）时代的 nāvīʾ（纳¯维¯′）]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh（舍玛鄂雅¯°），出席城墙庆典的人]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh（舍玛鄂雅¯°），Shimřī（席姆哩¯）的父亲]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh（舍玛鄂雅¯°），Ḥattūsh（海特图¯什）的父亲]]
 
 ## 我们从哪里知道
 
@@ -62,3 +62,5 @@
 — · שְׁמַעְיָה
 
 叫这个名字的不止一个人；编号 8098 是他们共用的。
+
+Nature : personne

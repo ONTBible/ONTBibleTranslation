@@ -39,3 +39,5 @@
 ## Source
 
 3065 · יְהוּדִי
+
+Nature : personne

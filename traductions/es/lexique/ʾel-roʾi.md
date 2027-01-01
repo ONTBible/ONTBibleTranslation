@@ -14,7 +14,7 @@ Una criada traída de [[Mitsrayim|Mitsřayim]], embarazada, que se ha escapado. 
 
 Mira qué lugar tiene en este relato. La llaman **shifḥāh**, criada de [[Sarai|Sāřay]]. Un poco más arriba, a las criadas se las cuenta entre los asnos y las asnas, en la lista de los bienes de [[ʾAvram|ʾAvřām]] (Génesis 12:16).
 
-Y a ella la encuentra el **malʾākh** de **YHWH**. La llama por su nombre: «[[Hagar|Hāgāř]], *¿de dónde vienes?*» (Génesis 16:8). Le promete una descendencia que nadie podrá contar, y un hijo, [[Yishmaʿeʾl|Yishmāʿéʾl]]: «**ʾÉl** *oye*».
+Y a ella la encuentra el **malʾākh** de **YHWH**. La llama por su nombre: «[[Hagar|Hāgāř]], *¿de dónde vienes?*» (Génesis 16:8). Le promete una descendencia que nadie podrá contar, y un hijo, [[Yishmaʿeʾl|YishmāʿÉʾl]]: «**ʾÉl** *oye*».
 
 ## Ella le pone nombre
 
@@ -50,4 +50,4 @@ El pozo toma el nombre de [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]], «
 
 410 + 7210 · אֵל רֳאִי
 
-Nature : mot
+Nature : nom divin

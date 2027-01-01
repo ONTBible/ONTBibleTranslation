@@ -13,7 +13,7 @@
 
 ## Ein Weiser, den alle kennen
 
-Hémān ist der zweite der vier Weisen, mit denen man [[Shelomoh|Shəlomoh]] vergleicht (*1. Könige* 5:11 (4:31)). Sein Nachbar in der Liste ist [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Auch ein Sänger zur Zeit von [[Dawid|Dāwid]] heißt [[Heman-le-chanteur|Hémān]], aber sein Vater heißt [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Hémān ist der zweite der vier Weisen, mit denen man [[Shelomoh|Shəlomoh]] vergleicht (*1. Könige* 5:11 (4:31)). Sein Nachbar in der Liste ist [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Auch ein Sänger zur Zeit von [[Dawid|Dāwid]] heißt [[Heman-le-chanteur|Hémān]], aber sein Vater heißt [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## Der Psalm der Nacht
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · הֵימָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1968 gehört ihnen allen.
+
+Nature : personne

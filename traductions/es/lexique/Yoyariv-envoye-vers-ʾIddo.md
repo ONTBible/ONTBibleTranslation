@@ -22,7 +22,7 @@ La misión exigía saber hablar. Había que conseguir de [[ʾIddo|ʾIddō]], jef
 Otras dos personas lo llevan.
 
 - [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv, jefe de familia de kohănīm]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, hijo de Zəkhařyāh]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, hijo de ZəkhařYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras dos personas lo llevan.
 — · יוֹיָרִיב
 
 Varias personas llevan este nombre; el número 3114 es el de todas ellas.
+
+Nature : personne

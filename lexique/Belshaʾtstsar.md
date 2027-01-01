@@ -23,7 +23,7 @@ Bélshaʾtstsař est **mèlèkh**, roi, à [[Bavel|Bāvèl]]. Il donne un grand 
 
 Les doigts d'une main d'homme apparaissent alors, et ils écrivent sur le plâtre du mur, en face de la lampe. Le roi pâlit. Ses genoux se cognent l'un contre l'autre. Aucun de ses sages ne sait lire les mots.
 
-On fait venir [[Daniyyeʾl|Dāniyyéʾl]]. Il lit : compté, pesé, divisé. Les jours du règne sont comptés. Le roi a été pesé sur la balance, et il est trop léger. Son royaume est divisé (*Daniel* 5:25-28). Bélshaʾtstsař tient sa promesse : il habille [[Daniyyeʾl|Dāniyyéʾl]] de pourpre et lui met un collier d'or. ==Il est tué la nuit même== (*Daniel* 5:29-30).
+On fait venir [[Daniyyeʾl|DāniyyÉʾl]]. Il lit : compté, pesé, divisé. Les jours du règne sont comptés. Le roi a été pesé sur la balance, et il est trop léger. Son royaume est divisé (*Daniel* 5:25-28). Bélshaʾtstsař tient sa promesse : il habille [[Daniyyeʾl|DāniyyÉʾl]] de pourpre et lui met un collier d'or. ==Il est tué la nuit même== (*Daniel* 5:29-30).
 
 ## De qui est-il le fils ?
 
@@ -35,10 +35,12 @@ Sa maison : [[Nevukhadnettsar|Nəvūkhadnètstsař]] son père.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît huit fois.
+- ==Le texte== du codex de Leningrad, l'an 1008 environ : en araméen dans *Daniel* 5 et 7, en hébreu dans *Daniel* 8. Le nom de cette personne y paraît huit fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בֵּלְשַׁאצַּר.
 - [« Belshazzar », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html) : ce que les tablettes de Bāvèl disent de lui.
 
 ## Source
 
 1112 · בֵּלְשַׁאצַּר
+
+Nature : personne

@@ -53,3 +53,5 @@ Miřyām（米尔雅¯姆）住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯�
 G3137 · Μαρία
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

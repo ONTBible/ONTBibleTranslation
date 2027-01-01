@@ -26,3 +26,5 @@ Klēmēs is the only one of these companions to be named. Of the others, [[Shaʾ
 G2815 · Κλήμης
 
 This name comes to us only from the Greek of the New Testament: Κλήμης.
+
+Nature : personne

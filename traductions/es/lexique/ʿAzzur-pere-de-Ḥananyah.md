@@ -1,4 +1,4 @@
-# ʿAzzūř, padre de Ḥănanyāh
+# ʿAzzūř, padre de ḤănanYāh
 
 ## Pronunciación
 
@@ -15,20 +15,20 @@
 
 ## Un hombre de Givʿōn
 
-ʿAzzūř es el padre de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], de la ciudad de [[Givʿon|Givʿōn]] (*Jeremías* 28:1). Ese hijo anuncia, en nombre de **YHWH**, que el yugo de [[Bavel|Bāvèl]] está roto y que los exiliados volverán dentro de dos años.
+ʿAzzūř es el padre de [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]], de la ciudad de [[Givʿon|Givʿōn]] (*Jeremías* 28:1). Ese hijo anuncia, en nombre de **YHWH**, que el yugo de [[Bavel|Bāvèl]] está roto y que los exiliados volverán dentro de dos años.
 
-[[Yirmeyahu|Yiřməyāhū]] llevaba un yugo de madera sobre el cuello. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] se lo arranca y lo rompe delante de todos. [[Yirmeyahu|Yiřməyāhū]] le responde que **YHWH** no lo ha enviado, y [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] muere ese mismo año. Del padre solo se sabe el nombre.
+[[Yirmeyahu|YiřməYāhū]] llevaba un yugo de madera sobre el cuello. [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] se lo arranca y lo rompe delante de todos. [[Yirmeyahu|YiřməYāhū]] le responde que **YHWH** no lo ha enviado, y [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] muere ese mismo año. Del padre solo se sabe el nombre.
 
 ## Ver también
 
-Su hijo: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]].
+Su hijo: [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, padre de Yaʾăzanyāh]]
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, jefe del pueblo bajo Nəḥèmyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, padre de YaʾăzanYāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · עַזּוּר
 
 Varias personas llevan este nombre; el número 5809 es el de todas ellas.
+
+Nature : personne

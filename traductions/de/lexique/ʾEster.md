@@ -45,3 +45,5 @@ Der sie aufzieht: [[Mordekhai|Mořdŏkhay]]. Den sie beim Namen nennt: [[Hāmān
 ## Source
 
 635 · אֶסְתֵּר
+
+Nature : personne

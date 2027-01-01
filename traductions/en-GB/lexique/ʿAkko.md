@@ -43,3 +43,5 @@ The tribe of this coast: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The other por
 
 5910 · עַכּוֹ
 G4424 · Πτολεμαΐς
+
+Nature : lieu

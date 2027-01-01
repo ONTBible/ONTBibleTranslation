@@ -13,7 +13,7 @@
 
 ## はかりのそばで
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）の金と銀は、出発のとき、**kohănīm**（コハ˘ニーㇺ）と[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に託されました。着いたときも同じです。**kohén**（コヘーン）の[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）と[[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）が荷を受けとり、二人の[[Lewi|Léwī]]（レ゚ーウィー）の人が一緒にいます。[[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]]（イェーシューァʿ）の息子Yōzāvād（ヨーザーヴァーㇳ゙）と、[[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]]（ノーʿアㇳ゙ヤー）です（*エズラ記* 8:33）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）の金と銀は、出発のとき、**kohănīm**（コハ˘ニーㇺ）と[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に託されました。着いたときも同じです。**kohén**（コヘーン）の[[Meremot-fils-d-ʾUriyyah|Məřémōth]]（メ˘レーモーㇲ゚）と[[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）が荷を受けとり、二人の[[Lewi|Léwī]]（レ゚ーウィー）の人が一緒にいます。[[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]]（イェーシューァʿ）の息子Yōzāvād（ヨーザーヴァーㇳ゙）と、[[Noʿadyah-fils-de-Binnuy|NōʿadYāh]]（ノーʿアㇳ゙ヤー）です（*エズラ記* 8:33）。
 
 [[Lewi|Léwī]]（レ゚ーウィー）の[[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]]（ヨーザーヴァーㇳ゙）という人が、少し後に、よその国の女性をめとった男たちの中に挙げられています（*エズラ記* 10:23）。同じ人なのかもしれません。
 
@@ -28,13 +28,13 @@
 - [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（ヨーザーヴァーㇳ゙）、外の仕事を受け持つ人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（ヨーザーヴァーㇳ゙）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の二人目]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@
 — · יוֹזָבָד
 
 この名を持つ人は何人もいます。3107番は、その全員に共通の番号です。
+
+Nature : personne

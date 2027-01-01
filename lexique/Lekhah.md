@@ -28,3 +28,5 @@ Sa maison : [[ʿEr-fils-de-Shelah|ʿÉř]] son père.
 ## Source
 
 3922 · לֵכָה
+
+Nature : lieu

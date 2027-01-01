@@ -1,4 +1,4 @@
-# ʾĂviyyāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）
+# ʾĂviYYāh（阿˘维伊雅¯°），第八班的 kohén（科亥恩）
 
 ## 读音
 
@@ -11,32 +11,32 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°）的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂviYYāh* / אֲבִיָּה）（阿˘维伊雅¯°）的意思是“Yāh 是我的父亲”。Yāh 是 **YHWH** 的简短形式。
 
 ## 一千年以后
 
-在 [[Dawid|Dāwid]]（达¯威德）的时代，ʾĂviyyāh（阿˘维伊雅¯°）抽签得到 **kohănīm**（科哈˘尼¯姆）的第八个班次（*历代志上* 24:10）。看上去，他不过是二十四个名字里的一个。
+在 [[Dawid|Dāwid]]（达¯威德）的时代，ʾĂviYYāh（阿˘维伊雅¯°）抽签得到 **kohănīm**（科哈˘尼¯姆）的第八个班次（*历代志上* 24:10）。看上去，他不过是二十四个名字里的一个。
 
-大约一千年后，在希律的时代，这些班次还在。*路加福音* 1:5 这样介绍一位名叫 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）的 **kohén**（科亥恩）：他属于“*ʾĂviyyāh（阿˘维伊雅¯°）的班次*”。他将成为 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的父亲，就是把人浸在 [[Yarden|Yařdén]]（雅尔代恩）里的那一位。正是轮到他那一班供职的时候，他走进 **YHWH** 的殿里烧香（*路加福音* 1:8-9）。
+大约一千年后，在希律的时代，这些班次还在。*路加福音* 1:5 这样介绍一位名叫 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）的 **kohén**（科亥恩）：他属于“*ʾĂviYYāh（阿˘维伊雅¯°）的班次*”。他将成为 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的父亲，就是把人浸在 [[Yarden|Yařdén]]（雅尔代恩）里的那一位。正是轮到他那一班供职的时候，他走进 **YHWH** 的殿里烧香（*路加福音* 1:8-9）。
 
 ## 在希腊文里
 
 *a-bi-A*——重音在 *A*。
 
-希伯来文的（*ʾĂviyyāh* / אֲבִיָּה）（阿˘维伊雅¯°），*路加福音* 1:5 写作（*Abia* / Ἀβιά）。*v* 变成 *b*，末尾不发音的 *h* 不见了。
+希伯来文的（*ʾĂviYYāh* / אֲבִיָּה）（阿˘维伊雅¯°），*路加福音* 1:5 写作（*Abia* / Ἀβιά）。*v* 变成 *b*，末尾不发音的 *h* 不见了。
 
-同一节也提到 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）。这两个名字在希伯来文里都以 *-yāh* 结尾，在希腊文里结尾却不一样：*Zakharias* 接上了一个 *s*，*Abia* 什么也没接。
+同一节也提到 [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）。这两个名字在希伯来文里都以 *-yāh* 结尾，在希腊文里结尾却不一样：*Zakharias* 接上了一个 *s*，*Abia* 什么也没接。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh（阿˘维伊雅¯°），Shəmūʾél（舍穆¯埃勒）的儿子]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh（阿˘维伊雅¯°），Ḥètsřōn（鹤茨啰¯恩）的妻子]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh（阿˘维伊雅¯°），Bèkhèř（别淮尔）的儿子]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh（阿˘维伊雅¯°），ShəmūʾÉl（舍穆¯埃勒）的儿子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh（阿˘维伊雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh（阿˘维伊雅¯°），Řəḥavʿām（叻海弗亚¯姆）的儿子]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh（阿˘维伊雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -52,3 +52,5 @@
 G7 · Ἀβιά
 
 叫这个名字的不止一个人；编号 29 是他们共用的。
+
+Nature : personne

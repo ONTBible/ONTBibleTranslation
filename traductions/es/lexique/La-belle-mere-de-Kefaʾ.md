@@ -23,3 +23,5 @@ No se recoge ninguna palabra suya. No vuelve a aparecer en los relatos.
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -20,9 +20,9 @@ Als die [[Pelishtim|Pəlishtīm]] die Lade von **YHWH** erbeuten, schicken sie s
 
 Und nach Gath flieht [[Dāwid]], als [[Shaʾul-fils-de-Qish|Shāʾūl]] ihn jagt — mit dem Schwert von [[Golyat|Golyāth]] in der Hand (*1. Samuel* 21:10-11 (21:9-10)). Die Diener des **mèlèkh** [[ʾAkhish|ʾĀkhīsh]] erkennen ihn: Ist das nicht der, von dem man singt? Er hat Angst. Er stellt sich verrückt: Er kratzt an den Flügeln des Tores, er lässt seinen Speichel in den Bart laufen. [[ʾAkhish|ʾĀkhīsh]] sagt: „*Fehlt es mir etwa an Verrückten?*“ (*1. Samuel* 21:13-16 (21:12-15)).
 
-Später kommt er mit sechshundert Männern wieder, und [[ʾAkhish|ʾĀkhīsh]] gibt ihm [[Tsiqlag|Tsīqəlag]] (*1. Samuel* 27:2-6). ==Der Flüchtling aus [[Yisraʾel|Yisřāʾél]] lebt beim **mèlèkh** der Stadt von [[Golyat|Golyāth]].==
+Später kommt er mit sechshundert Männern wieder, und [[ʾAkhish|ʾĀkhīsh]] gibt ihm [[Tsiqlag|Tsīqəlag]] (*1. Samuel* 27:2-6). ==Der Flüchtling aus [[Yisraʾel|YisřāʾÉl]] lebt beim **mèlèkh** der Stadt von [[Golyat|Golyāth]].==
 
-Als [[ʾAvshālōm]] sich auflehnt und [[Dawid|Dāwid]] aus [[Yerushalayim|Yəřūshālayim]] flieht, ziehen sechshundert Männer aus Gath an ihm vorbei. Ihr Anführer, [[ʾIttay-de-Gat|ʾIttay]], weigert sich umzukehren: „*Wo mein Herr, der **mèlèkh**, sein wird, zum Tod oder zum Leben, dort wird dein Knecht sein*“ (*2. Samuel* 15:18-21). Ein Mann aus Gath sagt zum **mèlèkh** von [[Yisraʾel|Yisřāʾél]], was [[Rut|Řūth]] die [[Moʾav|Mōʾăviyyāh]] zu [[Naʿomi|Noʿŏmī]] gesagt hatte (*Rut* 1:16-17).
+Als [[ʾAvshālōm]] sich auflehnt und [[Dawid|Dāwid]] aus [[Yerushalayim|Yəřūshālayim]] flieht, ziehen sechshundert Männer aus Gath an ihm vorbei. Ihr Anführer, [[ʾIttay-de-Gat|ʾIttay]], weigert sich umzukehren: „*Wo mein Herr, der **mèlèkh**, sein wird, zum Tod oder zum Leben, dort wird dein Knecht sein*“ (*2. Samuel* 15:18-21). Ein Mann aus Gath sagt zum **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], was [[Rut|Řūth]] die [[Moʾav|Mōʾăviyyāh]] zu [[Naʿomi|Noʿŏmī]] gesagt hatte (*Rut* 1:16-17).
 
 Ein anderer Mann, „der Gittī“ genannt, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], bewahrt die Lade drei Monate in seinem Haus auf, und **YHWH** stattet ihn aus, ihn und sein ganzes Haus (*2. Samuel* 6:10-11). Die Lade hatte in Gath Panik verbreitet; bei einem Gittī ist sie eine Quelle des Lebens. Der Text sagt nicht, ob er aus diesem Gath ist oder aus einem anderen: Auch [[Gat-Rimmon|Gath-Řimmōn]], eine Stadt der *ləwiyyīm*, trägt das Wort (*Josua* 21:24-25).
 
@@ -30,9 +30,9 @@ Die Stadt geht in einen Satz ein, der zum Sprichwort geworden ist. Als [[Shaʾul
 
 ## Das Ende der Stadt
 
-Das Buch der Könige erzählt es in einem halben Satz: [[Ḥazaʾel|Ḥăzāʾél]], **mèlèkh** von [[ʾĂřām]], zog herauf, „*er kämpfte gegen Gath und nahm es ein*“ (*2. Könige* 12:18 (12:17)). Der Boden sagt mehr. In Tell es-Safi, in dem man heute Gath erkennt, haben die Ausgrabungen eine niedergebrannte Stadt gefunden, Tote unter den Häusern und einen langen Graben, den die Belagerer ringsum ausgehoben hatten. Das alles stammt aus der Zeit um 830 vor unserer Zeitrechnung, aus den Tagen von [[Ḥazaʾel|Ḥăzāʾél]].
+Das Buch der Könige erzählt es in einem halben Satz: [[Ḥazaʾel|ḤăzāʾÉl]], **mèlèkh** von [[ʾĂřām]], zog herauf, „*er kämpfte gegen Gath und nahm es ein*“ (*2. Könige* 12:18 (12:17)). Der Boden sagt mehr. In Tell es-Safi, in dem man heute Gath erkennt, haben die Ausgrabungen eine niedergebrannte Stadt gefunden, Tote unter den Häusern und einen langen Graben, den die Belagerer ringsum ausgehoben hatten. Das alles stammt aus der Zeit um 830 vor unserer Zeitrechnung, aus den Tagen von [[Ḥazaʾel|ḤăzāʾÉl]].
 
-Noch später reißt [[ʿUzziyyāhū]] die Mauer von Gath ein (*2. Chronik* 26:6), und [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] fordert auf, nach „*Gath der [[Pelishtim|Pəlishtīm]]*“ hinabzugehen, um es mit [[Yisraʾel|Yisřāʾél]] zu vergleichen (*Amos* 6:2), zusammen mit [[Kalnéh]].
+Noch später reißt [[ʿUzziYYāhū]] die Mauer von Gath ein (*2. Chronik* 26:6), und [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] fordert auf, nach „*Gath der [[Pelishtim|Pəlishtīm]]*“ hinabzugehen, um es mit [[Yisraʾel|YisřāʾÉl]] zu vergleichen (*Amos* 6:2), zusammen mit [[Kalnéh]].
 
 ## Siehe auch
 
@@ -49,3 +49,5 @@ Die fünf Städte: [[ʿAzzāh]], [[ʾAshdōd]], [[ʿÈqřōn]], und Gath mit [[�
 ## Source
 
 1661 · גַּת
+
+Nature : lieu

@@ -27,7 +27,7 @@ It returns with [[ʾAvraham|ʾAvřām]], who leaves “*as* **YHWH** *had spoken
 
 *Dibbèř* shares its letters with **dāvāř**, the word and the thing. Where those letters come from, we do not really know. Some have thought of the noise of a voice, a hum, the same one that would be in the name of the bee, *dəvōřāh*.
 
-The fifth book of the Bible opens with both: “*these are the* **dəvāřīm** *that* [[Mosheh|Moshèh]] *spoke to all [[Yisraʾel|Yisřāʾél]]*” (Deuteronomy 1:1). That is where its Hebrew name comes from, *Dəvāřīm*. ==A man speaks to a people, before he dies.==
+The fifth book of the Bible opens with both: “*these are the* **dəvāřīm** *that* [[Mosheh|Moshèh]] *spoke to all [[Yisraʾel|YisřāʾÉl]]*” (Deuteronomy 1:1). That is where its Hebrew name comes from, *Dəvāřīm*. ==A man speaks to a people, before he dies.==
 
 The English name, *Deuteronomy*, has another story. The text asks the king to make himself “*a copy of this* tōřāh” (Deuteronomy 17:18). The Greek translators understood “this second law”, *deuteronomion*, and the word stayed. Behind a title that sounds like a law code, there is a man talking.
 

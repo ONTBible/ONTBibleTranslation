@@ -1,4 +1,4 @@
-# Ḥāshum, Oberhaupt des Volkes unter Nəḥèmyāh
+# Ḥāshum, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · חָשֻׁם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2828 gehört ihnen allen.
+
+Nature : personne

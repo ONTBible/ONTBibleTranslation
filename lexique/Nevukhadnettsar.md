@@ -27,7 +27,7 @@ C'est le roi qui prend [[Yerushalayim|Yəřūshālayim]]. Une chronique de Babyl
 
 Le récit hébreu raconte la suite. Il assiège la ville, emmène le roi et les artisans, puis, la dix-neuvième année de son règne, son chef des gardes brûle la maison de **YHWH** (2 Rois 25:8). Le texte date la ruine par les années du roi qui la fait.
 
-Et c'est de lui que **YHWH** dit, par [[Yirmeyahu|Yiřməyāhū]] : ==« *mon serviteur* »== (Jérémie 25:9 ; 27:6). Il lui donne les pays, et jusqu'aux bêtes des champs. Le destructeur est ==un instrument nommé==, et il ne le sait pas.
+Et c'est de lui que **YHWH** dit, par [[Yirmeyahu|YiřməYāhū]] : ==« *mon serviteur* »== (Jérémie 25:9 ; 27:6). Il lui donne les pays, et jusqu'aux bêtes des champs. Le destructeur est ==un instrument nommé==, et il ne le sait pas.
 
 Le corpus lui tient même ses comptes. Son armée s'use contre [[Tsoř]] — ==chaque tête rasée, chaque épaule écorchée== — et ne reçoit aucun salaire. Alors **YHWH** lui donne [[Mitsřayim]] en paiement, ==« *parce qu'ils ont travaillé pour moi* »== (Ézéchiel 29:18-20).
 
@@ -41,7 +41,7 @@ Au bout du compte, ==il lève les yeux vers les **shāmayim**, et l'intelligence
 
 ## Voir aussi
 
-Son empire : [[Bāvèl]], les [[Kasdīm]]. Ceux qui le croisent : [[Dāniyyéʾl]], [[Yirmeyahu|Yiřməyāhū]], [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Ce qu'il assiège : [[Yerushalayim|Yəřūshālayim]] et [[Tsoř]]. Celui qui rend les **kélīm** qu'il a pris : [[Kōřèsh]].
+Son empire : [[Bāvèl]], les [[Kasdīm]]. Ceux qui le croisent : [[DāniyyÉʾl]], [[Yirmeyahu|YiřməYāhū]], [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Ce qu'il assiège : [[Yerushalayim|Yəřūshālayim]] et [[Tsoř]]. Celui qui rend les **kélīm** qu'il a pris : [[Kōřèsh]].
 
 ## D'où nous le savons
 
@@ -58,3 +58,5 @@ Nevukhadneʾttsar · Nevukhadreʾttsar · Nevukhadnetsar
 ## Source
 
 5019 + 5020 · נְבוּכַדְנֶאצַּר
+
+Nature : personne

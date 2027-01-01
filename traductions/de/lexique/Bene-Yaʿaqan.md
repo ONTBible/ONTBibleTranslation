@@ -15,7 +15,7 @@
 
 ## Eine Station in der Wüste
 
-[[Yisraʾel|Yisřāʾél]] zieht und lagert, zieht und lagert. *Numeri* 33 bewahrt die Liste der Lagerplätze. Dort steht: „*Sie brachen von [[Moserot|Moséřōth]] auf und lagerten in Bəné Yaʿăqān*“ (*Numeri* 33:31). Dann ziehen sie weiter.
+[[Yisraʾel|YisřāʾÉl]] zieht und lagert, zieht und lagert. *Numeri* 33 bewahrt die Liste der Lagerplätze. Dort steht: „*Sie brachen von [[Moserot|Moséřōth]] auf und lagerten in Bəné Yaʿăqān*“ (*Numeri* 33:31). Dann ziehen sie weiter.
 
 Das *Deuteronomium* gibt den vollen Namen: Bəʾéřoth Bəné Yaʿăqān, „die Brunnen der Söhne von [[Yaʿaqan|Yaʿăqān]]“ (*Deuteronomium* 10:6). ==Man lagerte also dort, wo eine Sippe Wasser hatte.==
 
@@ -32,3 +32,5 @@ Der Ort ist nicht wiedergefunden.
 ## Source
 
 1142 · בְּנֵי יַעֲקָן
+
+Nature : peuple · lieu

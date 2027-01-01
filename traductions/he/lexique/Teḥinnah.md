@@ -32,3 +32,5 @@
 ## Source
 
 8468 · תְּחִנָּה
+
+Nature : personne

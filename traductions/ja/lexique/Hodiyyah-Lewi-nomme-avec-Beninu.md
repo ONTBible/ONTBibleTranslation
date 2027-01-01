@@ -1,4 +1,4 @@
-# Hōdiyyāh（ホーディッヤー）、Bənīnū（ベ˘ニーヌー）とともに名を挙げられるLéwī（レ゚ーウィー）
+# HōdiYYāh（ホーディッヤー）、Bənīnū（ベ˘ニーヌー）とともに名を挙げられるLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -9,7 +9,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Hōdiyyāh* / הוֹדִיָּה)（ホーディッヤー）は「わたしの輝きはYāh」という意味です。Yāhは**YHWH**の短い形です。
+(*HōdiYYāh* / הוֹדִיָּה)（ホーディッヤー）は「わたしの輝きはYāh」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 同じ印のもとに三人のHōdiyyāh（ホーディッヤー）
 
@@ -21,9 +21,9 @@
 
 ほかに3人がこの名を持っています。
 
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh（ホーディッヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh（ホーディッヤー）、tōřāh（トーラー）を説き明かす人]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh（ホーディッヤー）、Naḥam（ナʿハㇺ）の姉妹]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh（ホーディッヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh（ホーディッヤー）、tōřāh（トーラー）を説き明かす人]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh（ホーディッヤー）、Naḥam（ナʿハㇺ）の姉妹]]
 
 ## どうして分かるのか
 
@@ -36,3 +36,5 @@
 — · הוֹדִיָּה
 
 この名を持つ人は何人もいます。1941番は、その全員に共通の番号です。
+
+Nature : personne

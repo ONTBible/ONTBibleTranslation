@@ -26,3 +26,5 @@ Another servant of the same palace is called [[Bigtan|Bigthān]]. He will guard 
 ## Source
 
 903 · בִּגְתָא
+
+Nature : personne

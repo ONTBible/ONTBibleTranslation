@@ -19,7 +19,7 @@
 
 ## 在两兄弟之间
 
-*历代志上* 2:9 给 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）三个儿子：[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）、Řām（喇¯姆）和 [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]（柯鲁¯瓦¯伊）。所以 Řām（喇¯姆）不是长子。[[Dawid|Dāwid]]（达¯威德）的家族却是从他传下来的，这卷书也先讲他的后代。长子 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）也有一个儿子，给他起名叫 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆；*历代志上* 2:25）。叔叔和侄子同名。
+*历代志上* 2:9 给 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）三个儿子：[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）、Řām（喇¯姆）和 [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]（柯鲁¯瓦¯伊）。所以 Řām（喇¯姆）不是长子。[[Dawid|Dāwid]]（达¯威德）的家族却是从他传下来的，这卷书也先讲他的后代。长子 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）也有一个儿子，给他起名叫 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆；*历代志上* 2:25）。叔叔和侄子同名。
 
 ## 一直到 Yéshūaʿ（叶舒¯娅鄂）
 
@@ -39,7 +39,7 @@
 
 家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩）。
 
-兄弟：[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
+兄弟：[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）和 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
 儿子：[[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]（亚姆米¯纳¯达¯弗）。
 
@@ -48,7 +48,7 @@
 另有两个人也叫这个名字。
 
 - [[Ram-de-la-famille-d-ʾElihuʾ|ʾĔlīhūʾ（艾˘利¯胡¯′）家族的 Řām（喇¯姆）]]
-- [[Ram-fils-de-Yeraḥmeʾel|Řām（喇¯姆），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām（喇¯姆），YəřaḥməʾÉl（耶喇合默埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -64,3 +64,5 @@
 G689 · Ἀράμ
 
 叫这个名字的不止一个人；编号 7410 是他们共用的。
+
+Nature : personne

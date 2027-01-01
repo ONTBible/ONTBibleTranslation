@@ -18,7 +18,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce
 
 ### De dos, uno solo
 
-La carta a los Efesios habla de los **gōyim** y de [[Yisraʾel|Yisřāʾél]], separados mucho tiempo. El Ungido es aquel «*que de los* amfotera *hizo uno solo*» y que deshizo el muro levantado entre ellos (*Efesios* 2:14). La palabra deja ver a los dos en el momento mismo en que se hacen uno.
+La carta a los Efesios habla de los **gōyim** y de [[Yisraʾel|YisřāʾÉl]], separados mucho tiempo. El Ungido es aquel «*que de los* amfotera *hizo uno solo*» y que deshizo el muro levantado entre ellos (*Efesios* 2:14). La palabra deja ver a los dos en el momento mismo en que se hacen uno.
 
 ### Cuando son más de dos
 

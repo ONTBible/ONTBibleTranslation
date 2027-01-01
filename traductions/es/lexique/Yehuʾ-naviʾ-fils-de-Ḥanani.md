@@ -14,7 +14,7 @@
 
 ## Una palabra contra Baʿshāʾ
 
-[[Baʿshaʾ|Baʿshāʾ]] reina sobre [[Yisraʾel|Yisřāʾél]]. Tomó el trono matando a toda la casa del **mèlèkh** anterior. Yéhūʾ recibe una palabra de **YHWH** para él: estabas en el polvo, te levanté, y seguiste el mismo camino que [[Yarovʿam|Yāřovʿām]]. Tu casa será barrida como la suya (*1 Reyes* 16:1-4).
+[[Baʿshaʾ|Baʿshāʾ]] reina sobre [[Yisraʾel|YisřāʾÉl]]. Tomó el trono matando a toda la casa del **mèlèkh** anterior. Yéhūʾ recibe una palabra de **YHWH** para él: estabas en el polvo, te levanté, y seguiste el mismo camino que [[Yarovʿam|Yāřovʿām]]. Tu casa será barrida como la suya (*1 Reyes* 16:1-4).
 
 Lo que sigue le da la razón. Unos años más tarde, [[Zimri-melekh-pendant-sept-jours|Zimřī]] hace morir a toda esa familia, «*según la palabra de **YHWH**, que había dicho a [[Baʿshaʾ|Baʿshāʾ]] por Yéhūʾ el **nāvīʾ***» (*1 Reyes* 16:12).
 
@@ -40,7 +40,7 @@ Otras cuatro personas lo llevan.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ de ʿĂnāthōth]]
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, hijo de ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, hijo de Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, hijo de YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, hijo de Yəhōshāfāt]]
 
 ## Cómo lo sabemos
@@ -55,3 +55,5 @@ Otras cuatro personas lo llevan.
 — · יֵהוּא
 
 Varias personas llevan este nombre; el número 3058 es el de todas ellas.
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 2127 · זִיעַ
+
+Nature : personne

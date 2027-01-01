@@ -32,3 +32,5 @@ Der Mann, der diesen Beinamen trägt: [[Ḥefer-le-Mekherati|Ḥéfèř]]. Der v
 ## Source
 
 4382 · מְכֵרָתִי
+
+Nature : peuple

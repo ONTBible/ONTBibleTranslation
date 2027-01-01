@@ -37,3 +37,5 @@ Se propone el Tell ʿAsur, una altura de más de mil metros, a unos ocho kilóme
 ## Source
 
 1178 · בַּעַל חָצוֹר
+
+Nature : lieu

@@ -10,7 +10,7 @@
 
 ## Lo que el texto hace con él
 
-Es ==el país alto del septentrión==. Se extiende entre el lago de [[Kinneret|Kinnèřèth]] al oriente y la costa al occidente, desde el pie del [[Levanon|Ləvānōn]] hasta la llanura de [[Yizreʿeʾl|Yizřəʿèʾl]] al mediodía. Colinas, fuentes, y un lago rico en peces más abajo.
+Es ==el país alto del septentrión==. Se extiende entre el lago de [[Kinneret|Kinnèřèth]] al oriente y la costa al occidente, desde el pie del [[Levanon|Ləvānōn]] hasta la llanura de [[Yizreʿeʾl|YizřəʿÈʾl]] al mediodía. Colinas, fuentes, y un lago rico en peces más abajo.
 
 En la Biblia hebrea, es ==una marca==, una tierra de frontera que se da y que se pierde:
 
@@ -20,7 +20,7 @@ En la Biblia hebrea, es ==una marca==, una tierra de frontera que se da y que se
 
 ### La luz sobre el círculo de los gōyim
 
-Un solo versículo hace de este distrito otra cosa que una frontera, y es de [[Yeshaʿyahu|Yəshaʿyāhū]]. Después de las deportaciones, dice de esa tierra humillada: ==«el pueblo que caminaba en las tinieblas ha visto una gran luz»== (*Isaías* 8:23 – 9:1 (9:1-2)). *Mateo* 4:13-16 cita ese versículo cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deja [[Natsrat|Nātsəřath]] para vivir en [[Kefar-Naḥum|Kəfař-Naḥūm]], ==a orillas del lago, en la tierra de [[Zevulun|Zəvūlun]] y de [[Naftali|Naftālī]]==. El propio relato dice que se instala allí para que se cumpla ese versículo.
+Un solo versículo hace de este distrito otra cosa que una frontera, y es de [[Yeshaʿyahu|YəshaʿYāhū]]. Después de las deportaciones, dice de esa tierra humillada: ==«el pueblo que caminaba en las tinieblas ha visto una gran luz»== (*Isaías* 8:23 – 9:1 (9:1-2)). *Mateo* 4:13-16 cita ese versículo cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deja [[Natsrat|Nātsəřath]] para vivir en [[Kefar-Naḥum|Kəfař-Naḥūm]], ==a orillas del lago, en la tierra de [[Zevulun|Zəvūlun]] y de [[Naftali|Naftālī]]==. El propio relato dice que se instala allí para que se cumpla ese versículo.
 
 El Gālīl se convierte entonces en ==el país de las Bəsōřōth==. Allí es donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crece, llama a unos pescadores en la orilla, y hace la mayor parte de lo que ellas cuentan. En [[Yerushalayim|Yəřūshālayim]] se sabe, y se dice sin benevolencia. Cuando [[Naqdimon]] pide que lo escuchen antes de juzgarlo, le responden: «examina, y ve: ==del Gālīl no se levanta ningún **nāvīʾ**==» (*Juan* 7:52).
 
@@ -50,3 +50,5 @@ Lo que lo bordea: el [[Levanon|Ləvānōn]] al septentrión, el [[Yařdén]] que
 
 1551 · גָּלִיל
 G1056 · Γαλιλαία
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʾĂřīʾél, enviado a ʾIddō
+# ʾĂřīʾÉl, enviado a ʾIddō
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*ʾĂřīʾél* / אֲרִיאֵל) significa «león de **ʾÉl**». **ʾÉl** es un nombre de Dios. El libro de *Isaías* da también este nombre a [[Yerushalayim|Yəřūshālayim]] (*Isaías* 29:1).
+(*ʾĂřīʾÉl* / אֲרִיאֵל) significa «león de **ʾÉl**». **ʾÉl** es un nombre de Dios. El libro de *Isaías* da también este nombre a [[Yerushalayim|Yəřūshālayim]] (*Isaías* 29:1).
 
 ## Una misión en la partida
 
 Los que vuelven de [[Bavel|Bāvèl]] acampan a la orilla de un río. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] pasa revista a la gente. Encuentra **kohănīm**, pero ni un solo hombre de la tribu de [[Lewi|Léwī]] para ayudarlos en el santuario.
 
-Envía, pues, a once hombres a buscarlos, a casa de un tal [[ʾIddo|ʾIddō]]. ʾĂřīʾél es el segundo nombrado, justo después de [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. Forma parte de los nueve a los que el texto llama jefes (*Esdras* 8:16).
+Envía, pues, a once hombres a buscarlos, a casa de un tal [[ʾIddo|ʾIddō]]. ʾĂřīʾÉl es el segundo nombrado, justo después de [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. Forma parte de los nueve a los que el texto llama jefes (*Esdras* 8:16).
 
 ## Cómo lo sabemos
 
@@ -27,3 +27,5 @@ Envía, pues, a once hombres a buscarlos, a casa de un tal [[ʾIddo|ʾIddō]]. �
 — · אֲרִיאֵל
 
 El número 740 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

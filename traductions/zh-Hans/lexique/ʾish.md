@@ -50,10 +50,6 @@
 - [信望爱圣经工具](https://bible.fhl.net/)，和合本，创世记 2:23。
 - [费孝通，《乡土中国·家族》](https://www.aisixiang.com/data/29033.html)，1948 年，关于家的主轴和配轴。
 
-## Formes
-
-ʾanshé
-
 ## Source
 
 376 · אִישׁ

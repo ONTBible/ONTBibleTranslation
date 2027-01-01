@@ -1,4 +1,4 @@
-# Shāfān, Vater von Yaʾăzanyāhū
+# Shāfān, Vater von YaʾăzanYāhū
 
 ## Aussprache
 
@@ -13,19 +13,19 @@
 
 ## Der Name eines Vaters in einer Vision
 
-Shāfān kommt hier nur vor, um zu sagen, wessen Sohn [[Yaʾazanyahu|Yaʾăzanyāhū]] ist. Dieser Sohn verbrennt Weihrauch vor eingeritzten Bildern, in einem dunklen Raum des Tempels (*Ezechiel* 8:11).
+Shāfān kommt hier nur vor, um zu sagen, wessen Sohn [[Yaʾazanyahu|YaʾăzanYāhū]] ist. Dieser Sohn verbrennt Weihrauch vor eingeritzten Bildern, in einem dunklen Raum des Tempels (*Ezechiel* 8:11).
 
-Ein bekannter [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] hatte eine Generation früher gelebt: der Sekretär des **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], der ihm das im Tempel wiedergefundene Buch der *tōřāh* vorgelesen hatte (*2. Könige* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] ist vielleicht sein Sohn. Der Text sagt es nicht genauer.
+Ein bekannter [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] hatte eine Generation früher gelebt: der Sekretär des **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], der ihm das im Tempel wiedergefundene Buch der *tōřāh* vorgelesen hatte (*2. Könige* 22:8-10). [[Yaʾazanyahu|YaʾăzanYāhū]] ist vielleicht sein Sohn. Der Text sagt es nicht genauer.
 
 ## Siehe auch
 
-Der Sohn: [[Yaʾazanyahu|Yaʾăzanyāhū]].
+Der Sohn: [[Yaʾazanyahu|YaʾăzanYāhū]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, Sohn von ʾĂtsalyāhū]]
+- [[Shafan-fils-d-ʾAtsalyahu|Shāfān, Sohn von ʾĂtsalYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · שָׁפָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 8227 gehört ihnen allen.
+
+Nature : personne

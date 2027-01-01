@@ -36,3 +36,5 @@
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

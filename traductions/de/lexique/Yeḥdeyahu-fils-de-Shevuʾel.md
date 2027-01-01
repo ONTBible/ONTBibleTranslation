@@ -1,4 +1,4 @@
-# Yèḥdəyāhū, Sohn von Shəvūʾél
+# YèḥdəYāhū, Sohn von ShəvūʾÉl
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Yèḥdəyāhū* / יֶחְדְּיָהוּ) bedeutet „möge **YHWH** Freude geben“. Er endet auf Yāhū, eine Kurzform von **YHWH**.
+(*YèḥdəYāhū* / יֶחְדְּיָהוּ) bedeutet „möge **YHWH** Freude geben“. Er endet auf Yāhū, eine Kurzform von **YHWH**.
 
 ## Bei den Nachkommen von Moshèh
 
-Die **kohănīm** haben ihre Dienstabteilungen bekommen. Nun kommt der „*Rest der Söhne von [[Lewi|Léwī]]*“ an die Reihe. Yèḥdəyāhū ist der erste neue Name. Er ist aus der Familie von [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], der von [[Mosheh|Moshèh]] abstammt (*1. Chronik* 24:20). „Sohn“ kann hier Nachkomme bedeuten. Ein [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|anderer Yèḥdəyāhū]] lebt zur selben Zeit. Er kümmert sich um die Eselinnen von [[Dawid|Dāwid]] (*1. Chronik* 27:30).
+Die **kohănīm** haben ihre Dienstabteilungen bekommen. Nun kommt der „*Rest der Söhne von [[Lewi|Léwī]]*“ an die Reihe. YèḥdəYāhū ist der erste neue Name. Er ist aus der Familie von [[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]], der von [[Mosheh|Moshèh]] abstammt (*1. Chronik* 24:20). „Sohn“ kann hier Nachkomme bedeuten. Ein [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|anderer YèḥdəYāhū]] lebt zur selben Zeit. Er kümmert sich um die Eselinnen von [[Dawid|Dāwid]] (*1. Chronik* 27:30).
 
 ## Siehe auch
 
-Das Haus: [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], der Vater.
+Das Haus: [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū, Hüter der Eselinnen von Dāwid]]
+- [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū, Hüter der Eselinnen von Dāwid]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · יֶחְדְּיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3165 gehört ihnen allen.
+
+Nature : personne

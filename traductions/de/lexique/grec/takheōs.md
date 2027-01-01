@@ -17,7 +17,7 @@ Ein Hausherr erlebt, wie seine Gäste sich drücken. Zornig sagt er zu seinem Sk
 
 ### Die Eile im Hebräischen
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur acht Stellen vergleichen. Fünf geben (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως) wieder, „in Eile“. So lautet der Befehl, den ein König [[ʾEliyyahu|ʾÉliyyāhū]] überbringen lässt: „*In Eile, komm herunter!*“ (*2. Könige* 1:11).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur acht Stellen vergleichen. Fünf geben (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως) wieder, „in Eile“. So lautet der Befehl, den ein König [[ʾEliyyahu|ʾÉliYYāhū]] überbringen lässt: „*In Eile, komm herunter!*“ (*2. Könige* 1:11).
 
 ### Zu schnell
 

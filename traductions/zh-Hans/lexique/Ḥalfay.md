@@ -18,7 +18,7 @@
 
 *马可福音* 讲，有一天 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）经过收税的地方。那里坐着一个人：“*Ḥalfay（海勒法伊）的儿子 [[Lewi-fils-de-Ḥalfay|Léwī]]*（莱威¯）”。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）对他说：“*跟我来*”。他就起来，跟着走了（*马可福音* 2:14）。
 
-同一幕里，*马太福音* 管这个人叫 [[Mattityahu|Mattithyāhū]]（玛特提思雅¯胡¯）。他是 [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]（雅亚˘廓弗）的兄弟，还是两个人的父亲只是同名？文本没有说明。十二人的名单，没有一份说这两个人是兄弟；别的兄弟，名单却是写明的。
+同一幕里，*马太福音* 管这个人叫 [[Mattityahu|MattithYāhū]]（玛特提思雅¯胡¯）。他是 [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]（雅亚˘廓弗）的兄弟，还是两个人的父亲只是同名？文本没有说明。十二人的名单，没有一份说这两个人是兄弟；别的兄弟，名单却是写明的。
 
 ## 在希腊文里
 
@@ -32,7 +32,7 @@
 
 也许是他的 **ʾishshāh**（以什沙¯°）：[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]（米尔雅¯姆）。
 
-他的孩子：[[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]（雅亚˘廓弗），也许还有 [[Mattityahu|Mattithyāhū]]（玛特提思雅¯胡¯）。
+他的孩子：[[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]（雅亚˘廓弗），也许还有 [[Mattityahu|MattithYāhū]]（玛特提思雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 G256 · Ἁλφαῖος
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

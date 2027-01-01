@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, son of ha-Qōts
+# ʾŪřiYYāh, son of ha-Qōts
 
 ## Pronunciation
 
@@ -12,17 +12,17 @@
 
 ## The **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה) means “flame of Yāh”, or else “my light is Yāh”. Yāh is a short form of **YHWH**.
+(*ʾŪřiYYāh* / אוּרִיָּה) means “flame of Yāh”, or else “my light is Yāh”. Yāh is a short form of **YHWH**.
 
 ## The father of the one who receives the gold
 
-ʾŪřiyyāh is always named because of his son, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. The first time, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has just arrived from [[Bavel|Bāvèl]]. The silver and the gold are weighed in the house of God, and they are handed over to “[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, son of ʾŪřiyyāh*”, with the title of **kohén** (*Ezra* 8:33). This title may go with the father or with the son. In a family of **kohănīm**, it suits both.
+ʾŪřiYYāh is always named because of his son, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. The first time, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has just arrived from [[Bavel|Bāvèl]]. The silver and the gold are weighed in the house of God, and they are handed over to “[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, son of ʾŪřiYYāh*”, with the title of **kohén** (*Ezra* 8:33). This title may go with the father or with the son. In a family of **kohănīm**, it suits both.
 
 ## In the accounts of the building work
 
-We find his name again on the list of those who rebuild the wall of [[Yerushalayim|Yəřūshālayim]]. His son repairs one stretch of it, then a second (*Nehemiah* 3:4; 3:21). Both times, the list goes further back: [[Meremot-fils-d-ʾUriyyah|Məřémōth]], son of ʾŪřiyyāh, son of [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
+We find his name again on the list of those who rebuild the wall of [[Yerushalayim|Yəřūshālayim]]. His son repairs one stretch of it, then a second (*Nehemiah* 3:4; 3:21). Both times, the list goes further back: [[Meremot-fils-d-ʾUriyyah|Məřémōth]], son of ʾŪřiYYāh, son of [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
 
-This [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] is either the father of ʾŪřiyyāh, or the ancestor whose name the family bears. The text does not say if ʾŪřiyyāh was still alive during the work.
+This [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] is either the father of ʾŪřiYYāh, or the ancestor whose name the family bears. The text does not say if ʾŪřiYYāh was still alive during the work.
 
 ## See also
 
@@ -34,9 +34,9 @@ Son: [[Meremot-fils-d-ʾUriyyah|Məřémōth]].
 
 Three other people bear it.
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, standing to the right of ʿÈzřāʾ]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén in the time of ʾĀḥāz]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, the Ḥittī]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiYYāh, standing to the right of ʿÈzřāʾ]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh, kohén in the time of ʾĀḥāz]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh, the Ḥittī]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Three other people bear it.
 — · אוּרִיָּה
 
 Several people bear this name; the number 223 belongs to all of them.
+
+Nature : personne

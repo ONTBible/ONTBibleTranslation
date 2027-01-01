@@ -1,4 +1,4 @@
-# Yəhallèlʾél, Vater von ʿĂzařyāhū
+# YəhallèlʾÉl, Vater von ʿĂzařYāhū
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל) bedeutet „er wird Gott loben“. Man hört darin *hallél*, loben, das Verb von *haləlū-Yāh*.
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל) bedeutet „er wird Gott loben“. Man hört darin *hallél*, loben, das Verb von *haləlū-Yāh*.
 
 ## Ein Name, der singt
 
-Yəhallèlʾél gehört zum Zweig von [[Merari|Məřāřī]]. Sein Sohn [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] hilft, das Haus von **YHWH** zu reinigen (*2. Chronik* 29:12). Als die Arbeit getan ist, bittet der König die [[Lewi|Ləwiyyim]], mit den Worten von [[Dawid|Dāwid]] „***YHWH** zu loben*“. Der Text verwendet dabei zweimal das Verb *hallél* (*2. Chronik* 29:30). Man weiß nicht, ob Yəhallèlʾél noch lebte, um es zu hören.
+YəhallèlʾÉl gehört zum Zweig von [[Merari|Məřāřī]]. Sein Sohn [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]] hilft, das Haus von **YHWH** zu reinigen (*2. Chronik* 29:12). Als die Arbeit getan ist, bittet der König die [[Lewi|Ləwiyyim]], mit den Worten von [[Dawid|Dāwid]] „***YHWH** zu loben*“. Der Text verwendet dabei zweimal das Verb *hallél* (*2. Chronik* 29:30). Man weiß nicht, ob YəhallèlʾÉl noch lebte, um es zu hören.
 
 ## Siehe auch
 
-Der Sohn: [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]].
+Der Sohn: [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél, Vater von Zīf]]
+- [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl, Vater von Zīf]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · יְהַלֶּלְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3094 gehört ihnen allen.
+
+Nature : personne

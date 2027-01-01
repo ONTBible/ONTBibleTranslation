@@ -30,3 +30,5 @@
 ## Source
 
 3472 · יִשְׁפָּה
+
+Nature : personne

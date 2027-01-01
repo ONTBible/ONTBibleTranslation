@@ -31,3 +31,5 @@ En la siega del trigo, [[Shimshon|Shimshōn]] vuelve con un cabrito: «*Quiero e
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

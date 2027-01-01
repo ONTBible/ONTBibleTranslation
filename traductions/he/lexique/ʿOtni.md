@@ -30,3 +30,5 @@
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

@@ -27,3 +27,5 @@ Mařsənāʾ is the sixth of the seven nobles of [[Paras|Pāřas]] and [[Madai|M
 ## Source
 
 4826 · מַרְסְנָא
+
+Nature : personne

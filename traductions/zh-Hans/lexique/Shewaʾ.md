@@ -36,3 +36,5 @@ Shəwāʾ（舍娃¯′）是 [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]]（玛
 ## Source
 
 7724 · שְׁוָא
+
+Nature : personne

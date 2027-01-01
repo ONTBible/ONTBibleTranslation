@@ -15,13 +15,13 @@
 
 ## Der seine Söhne fortgehen sieht
 
-Yəřoḥām ist aus [[Gedor-ville-de-Yehudah|Gədōř]]. Er hat zwei Söhne, [[Yoʿeʾlah|Yōʿéʾlāh]] und [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], und beide haben sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] angeschlossen (*1. Chronik* 12:8 (12:7)). Es sind die letzten Namen der Truppe.
+Yəřoḥām ist aus [[Gedor-ville-de-Yehudah|Gədōř]]. Er hat zwei Söhne, [[Yoʿeʾlah|Yōʿéʾlāh]] und [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]], und beide haben sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] angeschlossen (*1. Chronik* 12:8 (12:7)). Es sind die letzten Namen der Truppe.
 
-Eine Stadt [[Gedor-ville-de-Yehudah|Gədōř]] liegt in den Bergen von [[Yehudah|Yəhūdāh]] (*Josua* 15:58). Die Truppe aber ist aus [[Binyamin|Binyāmin]]. Vielleicht ist es also ein anderer Ort. Ein Vater desselben Namens, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], ist der Großvater von [[Shemuʾel|Shəmūʾél]].
+Eine Stadt [[Gedor-ville-de-Yehudah|Gədōř]] liegt in den Bergen von [[Yehudah|Yəhūdāh]] (*Josua* 15:58). Die Truppe aber ist aus [[Binyamin|Binyāmin]]. Vielleicht ist es also ein anderer Ort. Ein Vater desselben Namens, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], ist der Großvater von [[Shemuʾel|ShəmūʾÉl]].
 
 ## Siehe auch
 
-Die Kinder: [[Yoʿeʾlah|Yōʿéʾlāh]] und [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
+Die Kinder: [[Yoʿeʾlah|Yōʿéʾlāh]] und [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]].
 
 ## Derselbe Name
 
@@ -29,10 +29,10 @@ Sechs weitere Personen tragen ihn.
 
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām aus dem Stamm Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, Sohn von ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, Sohn von PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, Vater von Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, Vater von YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרֹחָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3395 gehört ihnen allen.
+
+Nature : personne

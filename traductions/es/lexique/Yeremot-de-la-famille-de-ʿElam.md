@@ -12,7 +12,7 @@
 
 (*Yəřémōth* / יְרֵמוֹת): no se sabe qué significa este nombre.
 
-## Entre ʿAvdī y ʾÉliyyāh
+## Entre ʿAvdī y ʾÉliYYāh
 
 Yəřémōth es el penúltimo de los seis hombres de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] que tomaron mujeres extranjeras (*Esdras* 10:26). No se conoce ni a su padre, ni su ciudad, ni el pueblo de su mujer. En el versículo siguiente, se cita a otro [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] en otra familia, la de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]. Un [[Yeremot-de-la-famille-de-Bani|tercero]] sigue en la de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]. Son tres hombres distintos, anotados por la misma investigación, después de la vuelta de [[Bavel|Bāvèl]].
 
@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · יְרֵמוֹת
 
 Varias personas llevan este nombre; el número 3406 es el de todas ellas.
+
+Nature : personne

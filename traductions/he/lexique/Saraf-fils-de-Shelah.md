@@ -29,3 +29,5 @@
 ## Source
 
 8315 · שָׂרָף
+
+Nature : personne

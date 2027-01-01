@@ -16,7 +16,7 @@ Er ist neunundneunzig Jahre alt, als man ihm seinen Namen ändert. „*Man wird 
 
 Der Vers erklärt den Namen selbst (*ʾAvřāhām* / אַבְרָהָם), und er spielt dabei mit den Klängen: *ʾav*, der Vater, und *hămōn*, ==die Menge==. *ʾAvřām* sprach von einem erhabenen Vater. Der neue Name spricht von denen, die kommen werden. Über die genaue Herkunft des Wortes streiten die Gelehrten; ==der Sinn, den die Erzählung ihm gibt, ist klar==.
 
-Stell ihn dir am nächsten Tag vor. Jemand ruft ihn vom anderen Ende des Lagers: „Vater einer Menge!“ Und er hat nur einen Sohn, [[Yishmaʿeʾl|Yishmāʿéʾl]], geboren von [[Hāgāř]], der **shifḥāh**. ==Jedes Mal, wenn man ihn ruft, sagt man, was noch nicht da ist.== [[Yitsḥaq|Yitsḥāq]] wird ein Jahr später geboren (*Genesis* 21:5).
+Stell ihn dir am nächsten Tag vor. Jemand ruft ihn vom anderen Ende des Lagers: „Vater einer Menge!“ Und er hat nur einen Sohn, [[Yishmaʿeʾl|YishmāʿÉʾl]], geboren von [[Hāgāř]], der **shifḥāh**. ==Jedes Mal, wenn man ihn ruft, sagt man, was noch nicht da ist.== [[Yitsḥaq|Yitsḥāq]] wird ein Jahr später geboren (*Genesis* 21:5).
 
 Am selben Tag wird aus [[Sarai|Sāřay]], seiner **ʾishshāh**, [[Sāřāh]].
 
@@ -50,7 +50,7 @@ Das Griechische nennt ihn (*Abraam* / Ἀβραάμ). Gegenüber dem Hebräische
 
 Was er war: [[ʾAvřām]].
 
-Das Haus: [[Sāřāh]], seine **ʾishshāh**, [[Hāgāř]], die **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] und [[Yitsḥaq|Yitsḥāq]].
+Das Haus: [[Sāřāh]], seine **ʾishshāh**, [[Hāgāř]], die **shifḥāh**, [[Yishmaʿeʾl|YishmāʿÉʾl]] und [[Yitsḥaq|Yitsḥāq]].
 
 Die Linie: Er stammt über [[ʿEver|ʿÉvèř]] von [[Shem-fils-de-Noaḥ|Shém]] ab.
 
@@ -66,3 +66,5 @@ Was sein **shém** berührt: die **Bəřīth**, die **mīlāh**, **ʾÉl Shadday
 
 85 · אַבְרָהָם
 G11 · Ἀβραάμ
+
+Nature : personne

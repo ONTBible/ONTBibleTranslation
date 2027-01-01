@@ -26,7 +26,7 @@ Agrippas and [[Bernike|Bernikē]] enter the hall in full splendour, among the of
 
 ## A question the king does not answer
 
-[[Festos|Fēstos]] cries out that [[Shaʾul-de-Tarsos|Shāʾūl]] is mad. [[Shaʾul-de-Tarsos|Shāʾūl]] turns to Agrippas. The king knows all this, he says, because “*this was not done in a corner*” (*Acts of the Apostles* 26:26). And he asks him to his face: “*Do you lean on the **nəvīʾīm**, King Agrippas? I know that you lean on them*” (*Acts of the Apostles* 26:27). The **nəvīʾīm** are those who carried the word of **YHWH** to [[Yisraʾel|Yisřāʾél]].
+[[Festos|Fēstos]] cries out that [[Shaʾul-de-Tarsos|Shāʾūl]] is mad. [[Shaʾul-de-Tarsos|Shāʾūl]] turns to Agrippas. The king knows all this, he says, because “*this was not done in a corner*” (*Acts of the Apostles* 26:26). And he asks him to his face: “*Do you lean on the **nəvīʾīm**, King Agrippas? I know that you lean on them*” (*Acts of the Apostles* 26:27). The **nəvīʾīm** are those who carried the word of **YHWH** to [[Yisraʾel|YisřāʾÉl]].
 
 ==Agrippas says neither yes nor no.== He answers: “*A little more, and you would persuade me to play the* khristianos” (*Acts of the Apostles* 26:28). This Greek word means those who follow the Anointed One. You can hear mockery in it, or a man who has been moved. The text does not decide. [[Shaʾul-de-Tarsos|Shāʾūl]] answers that he wishes that all who are listening would become like him, “*except for these chains*” (*Acts of the Apostles* 26:29).
 
@@ -45,3 +45,5 @@ The king rises, and everyone with him. Off to the side, they tell one another th
 G67 · Ἀγρίππας
 
 This name comes to us only from the Greek of the New Testament: Ἀγρίππας.
+
+Nature : personne

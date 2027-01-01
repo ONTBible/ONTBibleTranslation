@@ -14,9 +14,9 @@
 
 ## Die zerbrochenen Schiffe
 
-[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** von [[Yehudah|Yəhūdāh]], verbündet sich mit [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]]. Sie lassen im Hafen von [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]] Schiffe bauen, um nach [[Tarshish|Tařshīsh]] zu fahren, sehr weit weg über das Meer.
+[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** von [[Yehudah|Yəhūdāh]], verbündet sich mit [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]]. Sie lassen im Hafen von [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]] Schiffe bauen, um nach [[Tarshish|Tařshīsh]] zu fahren, sehr weit weg über das Meer.
 
-ʾĔlīʿèzèř kommt aus der Stadt [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Er bringt [[Yehoshafat|Yəhōshāfāt]] ein Wort des Vorwurfs: „*Weil du dich mit ʾĂḥazyāhū verbunden hast, hat **YHWH** zerbrochen, was du gemacht hast*“ (*2. Chronik* 20:37). ==Die Schiffe zerbrechen, und keines fährt nach [[Tarshish|Tařshīsh]].== Danach spricht das Buch nicht mehr von ʾĔlīʿèzèř.
+ʾĔlīʿèzèř kommt aus der Stadt [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Er bringt [[Yehoshafat|Yəhōshāfāt]] ein Wort des Vorwurfs: „*Weil du dich mit ʾĂḥazYāhū verbunden hast, hat **YHWH** zerbrochen, was du gemacht hast*“ (*2. Chronik* 20:37). ==Die Schiffe zerbrechen, und keines fährt nach [[Tarshish|Tařshīsh]].== Danach spricht das Buch nicht mehr von ʾĔlīʿèzèř.
 
 ## Siehe auch
 
@@ -48,3 +48,5 @@ Zehn weitere Personen tragen ihn.
 — · אֱלִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 461 gehört ihnen allen.
+
+Nature : personne

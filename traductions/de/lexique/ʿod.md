@@ -21,7 +21,7 @@ Nur wenn eine Verneinung dazukommt, gehen die Sprachen auseinander.
 
 Die großen Verheißungen werden mit diesen zwei kleinen Wörtern gebaut. Nach dem Wasser sagt **ʾĔlohīm** zu [[Noaḥ]]: „*Alles Fleisch wird nicht mehr abgeschnitten durch das Wasser des **mabbūl**, und es wird keinen **mabbūl** mehr geben, um die **ʾèřèts** zu zerstören*“ (*wə-loʾ yihyèh ʿōd mabbūl* / וְלֹא יִהְיֶה עוֹד מַבּוּל, *Genesis* 9:11). ==Zweimal *loʾ… ʿōd* in einem einzigen Vers==, und ein drittes Mal vier Verse weiter.
 
-Dieselbe Wendung ändert einen Namen: „*Man wird deinen **shém** nicht mehr [[ʾAvram|ʾAvřām]] nennen, dein **shém** wird [[ʾAvraham|ʾAvřāhām]] sein*“ (17:5). Und [[Yeshaʿyahu|Yəshaʿyāhū]] gebraucht sie für die Waffen: „*Ein **gōy** wird nicht mehr das Schwert gegen einen **gōy** erheben, und sie werden den Krieg nicht mehr lernen*“ (*Jesaja* 2:4).
+Dieselbe Wendung ändert einen Namen: „*Man wird deinen **shém** nicht mehr [[ʾAvram|ʾAvřām]] nennen, dein **shém** wird [[ʾAvraham|ʾAvřāhām]] sein*“ (17:5). Und [[Yeshaʿyahu|YəshaʿYāhū]] gebraucht sie für die Waffen: „*Ein **gōy** wird nicht mehr das Schwert gegen einen **gōy** erheben, und sie werden den Krieg nicht mehr lernen*“ (*Jesaja* 2:4).
 
 ## Ohne Verneinung: was dauert
 

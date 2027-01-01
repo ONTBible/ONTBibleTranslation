@@ -40,3 +40,5 @@ The one who camps there: [[Gidʿon|Gidʿōn]]. The hill across from it: [[Moreh|
 ## Source
 
 5878 · עֵין חֲרֹד
+
+Nature : lieu

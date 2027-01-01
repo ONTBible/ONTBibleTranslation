@@ -27,7 +27,7 @@ Four other people bear it.
 
 - [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancestor of ʾĀsāf]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, son of Shəlomīth]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath, son of Řəʾāyāh]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath, son of ŘəʾāYāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, overseer of the work on the Temple]]
 
 ## How we know this
@@ -42,3 +42,5 @@ Four other people bear it.
 — · יַחַת
 
 Several people bear this name; the number 3189 belongs to all of them.
+
+Nature : personne

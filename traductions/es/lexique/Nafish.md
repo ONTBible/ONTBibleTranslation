@@ -10,21 +10,21 @@
 
 (*Nāfīsh* / נָפִישׁ). No se sabe qué significa este nombre. Tiene las mismas consonantes que **nèfèsh**, el aliento de vida de un ser.
 
-## Undécimo hijo de Yishmāʿéʾl
+## Undécimo hijo de YishmāʿÉʾl
 
-Nāfīsh es el penúltimo de los doce hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:15). Su nombre está escrito siempre justo después del de [[Yetur|Yətūř]], en las dos listas y también en el relato de guerra.
+Nāfīsh es el penúltimo de los doce hijos de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 25:15). Su nombre está escrito siempre justo después del de [[Yetur|Yətūř]], en las dos listas y también en el relato de guerra.
 
 ## Cuando las tribus rezan en el combate
 
-La gente de Nāfīsh vive en tiendas, al oriente del [[Gilʿad|Gilʿād]], con camellos y ovejas por millares. Unas tribus de [[Yisraʾel|Yisřāʾél]] les hacen la guerra, a ellos y a sus aliados (*1 Crónicas* 5:19).
+La gente de Nāfīsh vive en tiendas, al oriente del [[Gilʿad|Gilʿād]], con camellos y ovejas por millares. Unas tribus de [[Yisraʾel|YisřāʾÉl]] les hacen la guerra, a ellos y a sus aliados (*1 Crónicas* 5:19).
 
 En plena batalla, los atacantes claman a **ʾĔlohīm**, y él los escucha (*1 Crónicas* 5:20). Nāfīsh pierde sus animales y su tierra. Los vencedores viven en ella «*hasta el exilio*» (*1 Crónicas* 5:22).
 
 ## Ver también
 
-Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+Su casa: [[Yishmaʿeʾl|YishmāʿÉʾl]], su padre.
 
-Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾ
 ## Source
 
 5305 · נָפִישׁ
+
+Nature : personne

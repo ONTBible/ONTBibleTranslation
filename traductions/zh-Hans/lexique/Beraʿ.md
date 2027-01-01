@@ -32,3 +32,5 @@
 ## Source
 
 1298 · בֶּרַע
+
+Nature : personne

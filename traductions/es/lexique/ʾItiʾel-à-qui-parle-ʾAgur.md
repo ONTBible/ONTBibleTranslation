@@ -1,4 +1,4 @@
-# ʾĪthīʾél, a quien habla ʾĀgūř
+# ʾĪthīʾÉl, a quien habla ʾĀgūř
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*ʾĪthīʾél* / אִיתִיאֵל). No se está seguro de lo que significa este nombre. Termina en **ʾÉl**, Dios.
+(*ʾĪthīʾÉl* / אִיתִיאֵל). No se está seguro de lo que significa este nombre. Termina en **ʾÉl**, Dios.
 
 ## Llamado dos veces
 
-[[ʾAgur|ʾĀgūř]] toma la palabra en los *Proverbios*. Se dirige «*a ʾĪthīʾél, a ʾĪthīʾél y [[ʾUkhal|ʾUkhāl]]*» (*Proverbios* 30:1). El primer nombre se dice dos veces. Se piensa en un hijo o en un discípulo.
+[[ʾAgur|ʾĀgūř]] toma la palabra en los *Proverbios*. Se dirige «*a ʾĪthīʾÉl, a ʾĪthīʾÉl y [[ʾUkhal|ʾUkhāl]]*» (*Proverbios* 30:1). El primer nombre se dice dos veces. Se piensa en un hijo o en un discípulo.
 
 Lo que oye es sorprendente en un maestro: «*Soy demasiado torpe para ser un hombre*», y no he aprendido la sabiduría (*Proverbios* 30:2-3). Pero algunos cortan las letras de otra manera y ya no leen un nombre. Sería una queja, «estoy cansado, oh Dios». El versículo es oscuro.
 
@@ -21,7 +21,7 @@ Lo que oye es sorprendente en un maestro: «*Soy demasiado torpe para ser un hom
 
 Otra persona lo lleva.
 
-- [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél, hijo de Yəshaʿyāh]]
+- [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾÉl, hijo de YəshaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · אִיתִיאֵל
 
 Varias personas llevan este nombre; el número 384 es el de todas ellas.
+
+Nature : personne

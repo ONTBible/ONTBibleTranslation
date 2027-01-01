@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sort enfin du Temple, où il s'est attardé. Le peuple l'attendait, et il ne peut pas leur parler. « *Et lui, il leur était* dianeuōn, *et il restait muet* » (*Luc* 1:22) : il leur faisait des signes. La tournure grecque montre un geste qui dure ou se répète.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sort enfin du Temple, où il s'est attardé. Le peuple l'attendait, et il ne peut pas leur parler. « *Et lui, il leur était* dianeuōn, *et il restait muet* » (*Luc* 1:22) : il leur faisait des signes. La tournure grecque montre un geste qui dure ou se répète.
 
 Le verbe (*dianeuō* / διανεύω) se dit d'un signe de la tête, ou d'un clin d'œil. Le verset ne précise pas lequel. Les gens, eux, comprennent qu'il a eu une vision.
 

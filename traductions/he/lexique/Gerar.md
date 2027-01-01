@@ -44,3 +44,5 @@
 ## Source
 
 1642 · גְּרָר
+
+Nature : lieu

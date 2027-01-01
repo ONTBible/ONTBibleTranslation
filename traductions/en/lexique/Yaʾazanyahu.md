@@ -1,4 +1,4 @@
-# Yaʾăzanyāhū
+# YaʾăzanYāhū
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). The name means “Yāhū hears”. *Yāhū* is a short form of **YHWH**.
+(*YaʾăzanYāhū* / יַאֲזַנְיָהוּ). The name means “Yāhū hears”. *Yāhū* is a short form of **YHWH**.
 
 ## In the dark room
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] is in [[Bavel|Bāvèl]], and he sees himself carried to the temple of [[Yerushalayim|Yəřūshālayim]]. He digs a hole in a wall, he finds a door, he goes in. All around, crawling creatures and idols are carved on the wall.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] is in [[Bavel|Bāvèl]], and he sees himself carried to the temple of [[Yerushalayim|Yəřūshālayim]]. He digs a hole in a wall, he finds a door, he goes in. All around, crawling creatures and idols are carved on the wall.
 
-Seventy elders of [[Yisraʾel|Yisřāʾél]] are standing before these images, each with his censer in his hand. Among them, only one is named: Yaʾăzanyāhū (*Ezekiel* 8:11). They say to one another: “**YHWH** *does not see us*” (*Ezekiel* 8:12). ==The man whose name says that **YHWH** hears is standing among them.==
+Seventy elders of [[Yisraʾel|YisřāʾÉl]] are standing before these images, each with his censer in his hand. Among them, only one is named: YaʾăzanYāhū (*Ezekiel* 8:11). They say to one another: “**YHWH** *does not see us*” (*Ezekiel* 8:12). ==The man whose name says that **YHWH** hears is standing among them.==
 
 ## See also
 
@@ -34,3 +34,5 @@ House: [[Shafan-pere-de-Yaʾazanyahu|Shāfān]], the father.
 — · יַאֲזַנְיָהוּ
 
 Several people bear this name; the number 2970 belongs to all of them.
+
+Nature : personne

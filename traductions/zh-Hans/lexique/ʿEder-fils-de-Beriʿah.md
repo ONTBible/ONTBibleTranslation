@@ -13,7 +13,7 @@
 
 ## 第六个儿子
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的儿子，名单是三个一组往下写的。第二组最后一个是 ʿÈdèř（爱戴尔），前面是 [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）和 [[ʿArad|ʿĂřād]]（亚˘喇¯德；*历代志上* 8:15）。他属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派。
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的儿子，名单是三个一组往下写的。第二组最后一个是 ʿÈdèř（爱戴尔），前面是 [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）和 [[ʿArad|ʿĂřād]]（亚˘喇¯德；*历代志上* 8:15）。他属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派。
 
 叫这个名字的[[ʿEder-fils-de-Mushi|另一个人]]属于 [[Lewi|Léwī]]（莱威¯）支派。他是 [[Mushi|Mūshī]]（穆¯席¯）的三个儿子之一，他的家族负责搬运圣所的器材（*历代志上* 23:23）。
 
@@ -21,7 +21,7 @@
 
 家人：父亲 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）。
 
-兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
+兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
 
 ## 同名的人
 
@@ -38,3 +38,5 @@
 ## Source
 
 5738 · עֶדֶר
+
+Nature : personne

@@ -59,11 +59,11 @@ Eight other people bear it.
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh of the departure from Mitsřayim]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, in the time of ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, in the time of Shəlomoh]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, the one of the cup of wine]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, who throws the boys into the river]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of TsidqiYYāhū]]
 
 ## How we know this
 
@@ -79,3 +79,5 @@ Eight other people bear it.
 G5328 · Φαραώ
 
 Several people bear this name; the number 6547 belongs to all of them.
+
+Nature : personne

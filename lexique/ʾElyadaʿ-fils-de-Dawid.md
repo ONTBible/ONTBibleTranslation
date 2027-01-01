@@ -27,7 +27,7 @@ La même liste revient deux fois dans *1 Chroniques*. La première fois, on y li
 
 Sa maison : [[Dawid|Dāwid]] son père.
 
-Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[ʾElishuaʿ|ʾĔlīshūaʿ]], et d'autres.
+Ses frères et sœurs : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] et [[ʾElishuaʿ|ʾĔlīshūaʿ]], et d'autres.
 
 ## Le même nom
 
@@ -47,3 +47,5 @@ Deux autres personnes le portent.
 — · אֶלְיָדָע
 
 Plusieurs personnes portent ce nom ; le numéro 450 est le leur à toutes.
+
+Nature : personne

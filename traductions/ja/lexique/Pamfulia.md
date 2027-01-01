@@ -39,3 +39,5 @@ Pamfuliaは今のトルコの南部、アンタルヤのあたりです。海に
 ## Source
 
 G3828 · Παμφυλία
+
+Nature : lieu

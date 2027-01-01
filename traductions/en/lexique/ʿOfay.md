@@ -12,7 +12,7 @@
 
 ## The father of several commanders
 
-ʿŌfay comes from [[Netofah|Nətofāh]], a small town near [[Beit-Leḥem|Béth Lèḥèm]]. His sons command armed men who stayed in the countryside after the fall of [[Yerushalayim|Yəřūshālayim]]. They come to [[Mitspah|Mitspāh]] to see the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremiah* 40:8).
+ʿŌfay comes from [[Netofah|Nətofāh]], a small town near [[Beit-Leḥem|Béth Lèḥèm]]. His sons command armed men who stayed in the countryside after the fall of [[Yerushalayim|Yəřūshālayim]]. They come to [[Mitspah|Mitspāh]] to see the governor [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] (*Jeremiah* 40:8).
 
 The text does not say their names, or how many they were. *2 Kings* 25:23 tells of the same visit without mentioning ʿŌfay.
 
@@ -25,3 +25,5 @@ The text does not say their names, or how many they were. *2 Kings* 25:23 tells 
 ## Source
 
 5778 · עוֹפַי
+
+Nature : personne

@@ -30,3 +30,5 @@
 ## Source
 
 641 · אֵפֹד
+
+Nature : personne

@@ -21,7 +21,7 @@ Tener (*nous* / νοῦς), para un griego, es tener buen juicio. Tenerlo «vuel
 
 ### Debajo del griego, una **řūaḥ**
 
-«¿*Quién ha conocido el* nous *de* **YHWH**?», pregunta citando a [[Yeshaʿyahu|Yəshaʿyāhū]] (*1 Corintios* 2:16). El hebreo de *Isaías* 40:13 pregunta: ¿quién ha medido la **Řūaḥ** de **YHWH**? Es la Septuaginta, la traducción griega de la Biblia hebrea, la que puso ahí *nous*.
+«¿*Quién ha conocido el* nous *de* **YHWH**?», pregunta citando a [[Yeshaʿyahu|YəshaʿYāhū]] (*1 Corintios* 2:16). El hebreo de *Isaías* 40:13 pregunta: ¿quién ha medido la **Řūaḥ** de **YHWH**? Es la Septuaginta, la traducción griega de la Biblia hebrea, la que puso ahí *nous*.
 
 Por lo demás, usa poco esta palabra. De los ocho usos comparados, cuatro traducen el **lév**, el lugar donde el hebreo sitúa la decisión. Es demasiado poco para hacer de ello una regla.
 

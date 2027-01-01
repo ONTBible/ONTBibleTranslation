@@ -39,3 +39,5 @@
 ## Source
 
 1533 · גִּלְבֹּעַ
+
+Nature : lieu

@@ -16,7 +16,7 @@
 
 ## El hijo expulsado
 
-Otro de sus hijos se casa en la familia de [[Sanvallat]] el [[Ḥoroni|Ḥořonī]]. Ese hombre lo había hecho todo para detener las obras del muro. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el gobernador, expulsa al recién casado (*Nehemías* 13:28).
+Otro de sus hijos se casa en la familia de [[Sanvallat]] el [[Ḥoroni|Ḥořonī]]. Ese hombre lo había hecho todo para detener las obras del muro. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el gobernador, expulsa al recién casado (*Nehemías* 13:28).
 
 Para él es grave, porque la familia del gran **kohén** no es una familia como las demás. La *tōřāh* le pide que elija una esposa en su pueblo (*Levítico* 21:14). El texto no conserva ninguna palabra de Yōyādāʿ.
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · יוֹיָדָע
 
 Varias personas llevan este nombre; el número 3111 es el de todas ellas.
+
+Nature : personne

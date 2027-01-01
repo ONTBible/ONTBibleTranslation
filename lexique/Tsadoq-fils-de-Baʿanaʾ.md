@@ -15,7 +15,7 @@
 
 Tsādōq répare un morceau de la muraille, à la suite de [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Néhémie* 3:4). De l'autre côté de lui, ce sont les gens de [[Teqoaʿ|Təqōaʿ]], une petite ville. Leurs chefs ont refusé de baisser la nuque et de travailler (*Néhémie* 3:5). Tsādōq, lui, a fait sa part.
 
-Plus tard, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] signe l'engagement du peuple, juste après un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Néhémie* 10:22 (10:21)). C'est aussi le nom du grand-père de [[Meshullam-fils-de-Berekhyah|Məshullām]]. Est-ce la même famille de voisins ? On ne peut pas le savoir.
+Plus tard, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] signe l'engagement du peuple, juste après un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] (*Néhémie* 10:22 (10:21)). C'est aussi le nom du grand-père de [[Meshullam-fils-de-Berekhyah|Məshullām]]. Est-ce la même famille de voisins ? On ne peut pas le savoir.
 
 ## Voir aussi
 
@@ -25,7 +25,7 @@ Sa maison : [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]] son père.
 
 Sept autres personnes le portent.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, fils d'Azōr]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, fils de ʾImméř]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, le kohén de Dāwid]]
@@ -44,3 +44,5 @@ Sept autres personnes le portent.
 — · צָדוֹק
 
 Plusieurs personnes portent ce nom ; le numéro 6659 est le leur à toutes.
+
+Nature : personne

@@ -21,7 +21,7 @@ Die Zählung dient dazu, das Land aufzuteilen: „*Das Land wird verteilt werden
 
 Das Haus: [[Gilʿad-fils-de-Makhir|Gilʿād]], der Vater.
 
-Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]], [[Shemidaʿ|Shəmīdāʿ]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[ʾAsriʾel-fils
 ## Source
 
 2507 · חֵלֶק
+
+Nature : personne

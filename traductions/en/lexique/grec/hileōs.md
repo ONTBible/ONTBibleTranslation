@@ -11,7 +11,7 @@
 
 A god leans your way, he is well disposed: he is (*hileōs* / ἵλεως), “favorable”. The Greeks said it mostly of the gods, sometimes of men.
 
-The letter to the Hebrews quotes a promise from [[Yirmeyahu|Yiřməyāhū]]: “*I will be* hileōs *toward their injustices, and their* **ḥattāʾth** *I will remember no more*” (*Hebrews* 8:12). Here the Hebrew has *ʾèslaḥ*, “I will forgive” (*Jeremiah* 31:34).
+The letter to the Hebrews quotes a promise from [[Yirmeyahu|YiřməYāhū]]: “*I will be* hileōs *toward their injustices, and their* **ḥattāʾth** *I will remember no more*” (*Hebrews* 8:12). Here the Hebrew has *ʾèslaḥ*, “I will forgive” (*Jeremiah* 31:34).
 
 The other use is a surprise. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] announces that he must suffer and be killed. [[Kefaʾ|Kéfāʾ]] takes him aside: “Hileōs *to you, Lord! No, this will not happen to you*” (*Matthew* 16:22). The words left out are “may **ʾĔlohīm** be favorable to you”. It is an exclamation: “far be it from you!” The Septuagint, the Greek translation, several times uses this phrase for the Hebrew *ḥālīlāh*, the cry of someone pushing an idea away, as in *2 Samuel* 20:20.
 

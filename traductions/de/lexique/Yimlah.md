@@ -13,7 +13,7 @@
 
 ## Der Vater dessen, den man nicht hören will
 
-Yimlāh ist nur durch seinen Sohn bekannt, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Zwei Könige wollen gemeinsam in den Krieg ziehen: [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]], und [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** von [[Yehudah|Yəhūdāh]]. Bevor sie aufbrechen, suchen sie das Wort von **YHWH**.
+Yimlāh ist nur durch seinen Sohn bekannt, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Zwei Könige wollen gemeinsam in den Krieg ziehen: [[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], und [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** von [[Yehudah|Yəhūdāh]]. Bevor sie aufbrechen, suchen sie das Wort von **YHWH**.
 
 [[ʾAḥʾav|ʾAḥʾāv]] kennt einen Mann, der es geben kann. Aber er gesteht ohne Umschweife: „*Ich hasse ihn, denn er kündigt über mich nichts **tōv** an, sondern **řaʿ***“ (*1. Könige* 22:8). Er spricht von Gutem und von Unglück. Der Name, den er dann nennt, ist „[[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], Sohn von Yimlāh“.
 
@@ -34,3 +34,5 @@ Der Sohn: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]].
 ## Source
 
 3229 · יִמְלָה
+
+Nature : personne

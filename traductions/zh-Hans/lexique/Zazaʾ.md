@@ -12,9 +12,9 @@
 
 ## 结尾之前的最后一个
 
-Zāzāʾ（扎¯扎¯′）是 [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（约¯纳¯撒¯恩）的第二个儿子。他的名字刚写完，就是给这一家收尾的句子：“*这些是 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的子孙*”（*历代志上* 2:33）。
+Zāzāʾ（扎¯扎¯′）是 [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（约¯纳¯撒¯恩）的第二个儿子。他的名字刚写完，就是给这一家收尾的句子：“*这些是 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）的子孙*”（*历代志上* 2:33）。
 
-所以他是这头一份名单里最后写出的人，属于 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）之后的第四代。他的名字在圣经里再也没有出现。
+所以他是这头一份名单里最后写出的人，属于 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）之后的第四代。他的名字在圣经里再也没有出现。
 
 ## 另见
 
@@ -31,3 +31,5 @@ Zāzāʾ（扎¯扎¯′）是 [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]（约¯纳
 ## Source
 
 2117 · זָזָא
+
+Nature : personne

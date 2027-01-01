@@ -17,7 +17,7 @@
 
 ʾÉḥūd is of the tribe of [[Binyamin|Binyāmin]]. His sons are the leaders of the families that live in [[Gevaʿ|Gèvaʿ]], north of [[Yerushalayim|Yəřūshālayim]]. They are taken away to [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Chronicles* 8:6). The text does not say why.
 
-It names [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] and [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. It is the last of these, it seems, who leads the move (*1 Chronicles* 8:7).
+It names [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] and [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. It is the last of these, it seems, who leads the move (*1 Chronicles* 8:7).
 
 ## Is he the left-handed man?
 
@@ -27,7 +27,7 @@ In Hebrew, only one letter changes: a *ḥ* for one, an *h* for the other. Some 
 
 ## See also
 
-His sons: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] and [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
+His sons: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] and [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
 
 ## How we know this
 
@@ -39,3 +39,5 @@ His sons: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾ�
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

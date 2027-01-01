@@ -32,3 +32,5 @@ La parada con el nombre casi igual: [[Qadesh|Qādésh]]. La tribu: [[Yehudah|Yə
 — · קֶדֶשׁ
 
 El número 6943 sirve también para [[Qedesh-de-Naftali|Qèdèsh]] de [[Naftali|Naftālī]].
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʾĔlīhū, son of Shəmaʿyāh
+# ʾĔlīhū, son of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## Brother or son?
 
-The verse first gives four sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. It adds: “*his brothers, men of worth, ʾĔlīhū and [[Semakhyahu|Səmakhyāhū]]*” (*1 Chronicles* 26:7). The sentence is tightly packed, and it can be understood in two ways. ʾĔlīhū may be another son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], a brother of the first four. He may also be a more distant relative. In both cases, he is of the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], and he guards the gates of the sanctuary.
+The verse first gives four sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]. It adds: “*his brothers, men of worth, ʾĔlīhū and [[Semakhyahu|SəmakhYāhū]]*” (*1 Chronicles* 26:7). The sentence is tightly packed, and it can be understood in two ways. ʾĔlīhū may be another son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], a brother of the first four. He may also be a more distant relative. In both cases, he is of the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], and he guards the gates of the sanctuary.
 
 ## See also
 
-House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], the father.
 
-Brothers: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]] and [[Semakhyahu|Səmakhyāhū]].
+Brothers: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]] and [[Semakhyahu|SəmakhYāhū]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · אֱלִיהוּ
 
 Several people bear this name; the number 453 belongs to all of them.
+
+Nature : personne

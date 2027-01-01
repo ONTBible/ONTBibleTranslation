@@ -22,7 +22,7 @@ Shèkhèm（シェッヘㇺ）は、[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ
 
 家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
 
-兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
+兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
 
 ## 同じ名の人
 
@@ -43,3 +43,5 @@ Shèkhèm（シェッヘㇺ）は、[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ
 — · שֶׁכֶם
 
 この名を持つ人は何人もいます。7928番は、その全員に共通の番号です。
+
+Nature : personne

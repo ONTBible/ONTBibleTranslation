@@ -35,3 +35,5 @@ Der Sohn: [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]].
 ## Source
 
 1075 · בִּכְרִי
+
+Nature : personne

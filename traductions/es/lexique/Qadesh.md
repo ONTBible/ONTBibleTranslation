@@ -43,3 +43,5 @@ Lo que delimita: el pozo de [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], 
 ## Source
 
 6946 · קָדֵשׁ
+
+Nature : lieu

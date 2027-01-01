@@ -13,11 +13,11 @@
 
 ## Le deuxième à passer
 
-[[Shemuʾel|Shəmūʾél]] est venu à [[Beit-Leḥem|Béth Lèḥèm]] chercher le futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. L'aîné vient d'être écarté. [[Yishai|Yishay]] appelle alors ʾĂvīnādāv et le fait passer devant lui. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:8). La phrase sera répétée pour le frère suivant.
+[[Shemuʾel|ShəmūʾÉl]] est venu à [[Beit-Leḥem|Béth Lèḥèm]] chercher le futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. L'aîné vient d'être écarté. [[Yishai|Yishay]] appelle alors ʾĂvīnādāv et le fait passer devant lui. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:8). La phrase sera répétée pour le frère suivant.
 
 ## Soldat de Shāʾūl
 
-Les trois aînés de [[Yishai|Yishay]] partent à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾĂvīnādāv est l'un d'eux (*1 Samuel* 17:13). Il campe donc dans la vallée où le géant des [[Pelishtim|Pəlishtīm]] vient chaque jour défier l'armée. C'est pour porter du grain grillé, des pains et des fromages à ses frères et à leur chef que le jeune [[Dawid|Dāwid]] arrive sur les lieux.
+Les trois aînés de [[Yishai|Yishay]] partent à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾĂvīnādāv est l'un d'eux (*1 Samuel* 17:13). Il campe donc dans la vallée où le géant des [[Pelishtim|Pəlishtīm]] vient chaque jour défier l'armée. C'est pour porter du grain grillé, des pains et des fromages à ses frères et à [[Le-chef-de-mille-des-freres-de-Dawid|leur chef]] que le jeune [[Dawid|Dāwid]] arrive sur les lieux.
 
 ʾĂvīnādāv ne parle pas dans cette scène. La liste de la famille le range à la même place, « *le deuxième* » (*1 Chroniques* 2:13).
 
@@ -25,7 +25,7 @@ Les trois aînés de [[Yishai|Yishay]] partent à la guerre avec [[Shaʾul-fils-
 
 Sa maison : [[Yishai|Yishay]] son père.
 
-Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Ses frères et sœurs : [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] et [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## Le même nom
 
@@ -46,3 +46,5 @@ Trois autres personnes le portent.
 — · אֲבִינָדָב
 
 Plusieurs personnes portent ce nom ; le numéro 41 est le leur à toutes.
+
+Nature : personne

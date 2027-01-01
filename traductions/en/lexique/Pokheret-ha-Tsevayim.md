@@ -29,3 +29,5 @@ This name looks like a trade: catching gazelles and tying them up. It has the fo
 ## Source
 
 6380 · פֹּכֶרֶת הַצְּבָיִם
+
+Nature : personne

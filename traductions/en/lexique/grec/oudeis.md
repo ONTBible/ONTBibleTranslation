@@ -25,7 +25,7 @@ The word shuts the door, and a short phrase sometimes opens it again. To the man
 
 ### A man, and not
 
-The Septuagint, the Greek translation of the Hebrew Bible, offers 109 uses to compare, and the Hebrew varies in them. The most frequent Hebrew word, 24 times, is **ʾīsh**, “a man”, in a sentence that denies. Then comes *məʾūmāh*, “something”, 18 times. So the people tell [[Shemuʾel|Shəmūʾél]] that he has not taken “*from the hand of an* **ʾīsh** *anything at all*” (*1 Samuel* 12:4). The Hebrew names the man and the thing, then denies them. The Greek says “from no one” and “nothing”.
+The Septuagint, the Greek translation of the Hebrew Bible, offers 109 uses to compare, and the Hebrew varies in them. The most frequent Hebrew word, 24 times, is **ʾīsh**, “a man”, in a sentence that denies. Then comes *məʾūmāh*, “something”, 18 times. So the people tell [[Shemuʾel|ShəmūʾÉl]] that he has not taken “*from the hand of an* **ʾīsh** *anything at all*” (*1 Samuel* 12:4). The Hebrew names the man and the thing, then denies them. The Greek says “from no one” and “nothing”.
 
 ### Being nothing
 

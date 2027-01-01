@@ -1,4 +1,4 @@
-# Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長
+# Yōzāvād（ヨーザーヴァーㇳ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長
 
 ## 発音
 
@@ -13,7 +13,7 @@
 
 ## 六人目の贈り手
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の第十八年、*pèsaḥ*のために[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に家畜を贈る長たちの一覧は、Yōzāvād（ヨーザーヴァーㇳ゙）で終わります（*歴代誌下* 35:9）。それより百年ほど前の神殿の一覧にも、[[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（ヨーザーヴァーㇳ゙）と[[Konanyahu|Kōnanyāhū]]（コーナンヤーフー）という人がもう一緒にいました（*歴代誌下* 31:13）。ですから、別の人々です。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の間で、同じ名がまた使われたのです。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の第十八年、*pèsaḥ*のために[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に家畜を贈る長たちの一覧は、Yōzāvād（ヨーザーヴァーㇳ゙）で終わります（*歴代誌下* 35:9）。それより百年ほど前の神殿の一覧にも、[[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（ヨーザーヴァーㇳ゙）と[[Konanyahu|KōnanYāhū]]（コーナンヤーフー）という人がもう一緒にいました（*歴代誌下* 31:13）。ですから、別の人々です。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の間で、同じ名がまた使われたのです。
 
 ## 同じ名の人
 
@@ -28,7 +28,7 @@
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の二人目]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · יוֹזָבָד
 
 この名を持つ人は何人もいます。3107番は、その全員に共通の番号です。
+
+Nature : personne

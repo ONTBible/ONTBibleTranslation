@@ -45,3 +45,5 @@ El constructor, en una de las dos lecturas: [[Nimrod|Nimřod]].
 7344 + 5892 b · רְחֹבֹת עִיר
 
 El nombre está hecho de dos palabras, y cada una tiene su número en los diccionarios: רְחֹבֹת (7344), y luego עִיר (5892 b), «ciudad» (*Génesis* 10:11).
+
+Nature : lieu

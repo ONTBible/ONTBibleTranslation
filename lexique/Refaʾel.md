@@ -1,4 +1,4 @@
-# Řəfāʾél
+# ŘəfāʾÉl
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Řəfāʾél* / רְפָאֵל) veut dire « Dieu a guéri », de *řāfāʾ*, guérir.
+(*ŘəfāʾÉl* / רְפָאֵל) veut dire « Dieu a guéri », de *řāfāʾ*, guérir.
 
-## Un portier nommé Řəfāʾél
+## Un portier nommé ŘəfāʾÉl
 
-Beaucoup de gens connaissent ce nom sans savoir qu'un portier l'a porté. Řəfāʾél est le deuxième fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). Il appartient à une grande maison de soixante-deux hommes, celle de son grand-père [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le sort leur a donné la porte du midi et les réserves (*1 Chroniques* 26:15). De ce Řəfāʾél, le livre ne dit rien de plus.
+Beaucoup de gens connaissent ce nom sans savoir qu'un portier l'a porté. ŘəfāʾÉl est le deuxième fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1 Chroniques* 26:7). Il appartient à une grande maison de soixante-deux hommes, celle de son grand-père [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le sort leur a donné la porte du midi et les réserves (*1 Chroniques* 26:15). De ce ŘəfāʾÉl, le livre ne dit rien de plus.
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] son père.
 
-Ses frères : [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|Səmakhyāhū]].
+Ses frères : [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|SəmakhYāhū]].
 
 ## D'où nous le savons
 
@@ -31,3 +31,5 @@ Ses frères : [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾE
 ## Source
 
 7501 · רְפָאֵל
+
+Nature : personne

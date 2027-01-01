@@ -1,4 +1,4 @@
-# Yəřoḥām（イェ˘ロʿハーㇺ）、Pəlalyāh（ペ˘ラ゚ㇽ゚ヤー）の息子
+# Yəřoḥām（イェ˘ロʿハーㇺ）、PəlalYāh（ペ˘ラ゚ㇽ゚ヤー）の息子
 
 ## 発音
 
@@ -15,15 +15,15 @@
 
 ## 父の名はページによって違う
 
-*歴代誌上* 9:12では、Yəřoḥām（イェ˘ロʿハーㇺ）は「[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）*の息子*」です。*ネヘミヤ記* 11:12では「[[Pelalyah|Pəlalyāh]]（ペ˘ラ゚ㇽ゚ヤー）*の息子*」で、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）は三つ先にやっと出てきます。一つ目の一覧は、おそらく縮めてあります。父を飛ばして、名の知られた先祖へつないだのです。
+*歴代誌上* 9:12では、Yəřoḥām（イェ˘ロʿハーㇺ）は「[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）*の息子*」です。*ネヘミヤ記* 11:12では「[[Pelalyah|PəlalYāh]]（ペ˘ラ゚ㇽ゚ヤー）*の息子*」で、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）は三つ先にやっと出てきます。一つ目の一覧は、おそらく縮めてあります。父を飛ばして、名の知られた先祖へつないだのです。
 
-息子の[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（ʿア˘ダーヤー）は**kohén**（コヘーン）で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みます。Yəřoḥām（イェ˘ロʿハーㇺ）自身のことを、聖書は何も語っていません。
+息子の[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）は**kohén**（コヘーン）で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みます。Yəřoḥām（イェ˘ロʿハーㇺ）自身のことを、聖書は何も語っていません。
 
 ## あわせて読む
 
-家：父[[Pelalyah|Pəlalyāh]]（ペ˘ラ゚ㇽ゚ヤー）。
+家：父[[Pelalyah|PəlalYāh]]（ペ˘ラ゚ㇽ゚ヤー）。
 
-息子：[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（ʿア˘ダーヤー）。
+息子：[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）。
 
 ## 同じ名の人
 
@@ -33,8 +33,8 @@
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām（イェ˘ロʿハーㇺ）、Dān（ダーン）の部族の人]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（イェ˘ロʿハーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の息子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（イェ˘ロʿハーㇺ）、Shamshəřay（シャㇺシェ˘ラィ）の父]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Yivnəyāh（イィヴネ˘ヤー）の父]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、YivnəYāh（イィヴネ˘ヤー）の父]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@
 — · יְרֹחָם
 
 この名を持つ人は何人もいます。3395番は、その全員に共通の番号です。
+
+Nature : personne

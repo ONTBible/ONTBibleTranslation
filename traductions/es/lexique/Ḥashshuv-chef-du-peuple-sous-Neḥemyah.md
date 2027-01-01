@@ -1,4 +1,4 @@
-# Ḥashshūv, jefe del pueblo bajo Nəḥèmyāh
+# Ḥashshūv, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -16,7 +16,7 @@
 
 ## Hombres de la obra
 
-Ḥashshūv es el trigésimo segundo de los jefes del pueblo, al lado de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemías* 10:24 (10:23)).
+Ḥashshūv es el trigésimo segundo de los jefes del pueblo, al lado de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Nehemías* 10:24 (10:23)).
 
 Dos Ḥashshūv trabajaron en la muralla. [[Ḥashshuv-fils-de-Paḥat-Moʾav|Uno]], de la familia de [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], reparó también la torre de los Hornos (*Nehemías* 3:11). [[Ḥashshuv-voisin-de-Binyamin|El otro]], con [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], reparó el muro delante de su casa (*Nehemías* 3:23). El jefe del documento es quizá uno de los dos. El texto no da un padre para comprobarlo.
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · חַשּׁוּב
 
 Varias personas llevan este nombre; el número 2815 es el de todas ellas.
+
+Nature : personne

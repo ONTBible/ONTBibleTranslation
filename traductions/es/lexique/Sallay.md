@@ -12,7 +12,7 @@
 
 ## Novecientos veintiocho
 
-Sallāy viene justo antes de un número: 928. Es el total de los hombres de [[Binyamin|Binyāmin]] que viven en [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 11:8). Son casi el doble que los de [[Perets-fils-de-Yehudah|Pèřèts]], de la tribu de [[Yehudah|Yəhūdāh]], que son 468 (*Nehemías* 11:6).
+Sallāy viene justo antes de un número: 928. Es el total de los hombres de [[Binyamin|Binyāmin]] que viven en [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 11:8). Son casi el doble que los de [[Perets-fils-de-Yehudah|Pèřèts]], de la tribu de [[Yehudah|Yəhūdāh]], que son 468 (*Nehemías* 11:6).
 
 El nombre de Sallāy se parece al de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], en el versículo anterior. Está pegado al de [[Gabbay]], sin «y». El texto no permite saber si se trata de dos hombres o de uno solo.
 
@@ -28,3 +28,5 @@ El nombre de Sallāy se parece al de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], 
 — · סַלָּי
 
 Varias personas llevan este nombre; el número 5543 es el de todas ellas.
+
+Nature : personne

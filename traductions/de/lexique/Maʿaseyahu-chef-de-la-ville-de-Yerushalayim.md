@@ -1,4 +1,4 @@
-# Maʿăséyāhū, Oberhaupt der Stadt Yəřūshālayim
+# MaʿăséYāhū, Oberhaupt der Stadt Yəřūshālayim
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Mit dem Geld geschickt
 
-Maʿăséyāhū ist „*der **sař** der Stadt*“, das Oberhaupt von [[Yerushalayim|Yəřūshālayim]]. Im achtzehnten Jahr seiner Herrschaft will [[Yoʾshiyyahu|Yoʾshiyyāhū]] den Tempel ausbessern. Er schickt drei Vertraute: den Schreiber [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], das Oberhaupt der Stadt und [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], den Mann der Archive (*2. Chronik* 34:8). Sie gehen zum **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. Das Geld, das das Volk gegeben hat, geht dann an die Handwerker, die behauene Steine und Holz kaufen (*2. Chronik* 34:9-11).
+MaʿăséYāhū ist „*der **sař** der Stadt*“, das Oberhaupt von [[Yerushalayim|Yəřūshālayim]]. Im achtzehnten Jahr seiner Herrschaft will [[Yoʾshiyyahu|YoʾshiYYāhū]] den Tempel ausbessern. Er schickt drei Vertraute: den Schreiber [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], das Oberhaupt der Stadt und [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], den Mann der Archive (*2. Chronik* 34:8). Sie gehen zum **kohén** [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū]]. Das Geld, das das Volk gegeben hat, geht dann an die Handwerker, die behauene Steine und Holz kaufen (*2. Chronik* 34:9-11).
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, Sohn von ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, Sohn von Shallum, dem Hüter der Schwelle]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, Sohn von ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, Harfenspieler unter Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, Beamter von ʿUzziyyāhū]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, Sohn von ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, Sohn von Shallum, dem Hüter der Schwelle]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, Sohn von ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, Harfenspieler unter Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, Beamter von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Fünf weitere Personen tragen ihn.
 — · מַעֲשֵׂיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4641 gehört ihnen allen.
+
+Nature : personne

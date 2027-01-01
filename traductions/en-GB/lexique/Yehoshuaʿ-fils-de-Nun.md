@@ -84,3 +84,5 @@ Two other people bear it.
 G2424 · Ἰησοῦς
 
 Several people bear this name; the number 3091 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿOvadyāh, kohén, der die Verpflichtung besiegelt
+# ʿOvadYāh, kohén, der die Verpflichtung besiegelt
 
 ## Aussprache
 
@@ -10,26 +10,26 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) bedeutet „Knecht von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) bedeutet „Knecht von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Das Holz für das Feuer
 
-ʿOvadyāh ist der zwölfte der einundzwanzig **kohănīm**, die ihr Siegel auf die Verpflichtung des Volkes setzen. Er kommt nach [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemia* 10:6 (10:5)).
+ʿOvadYāh ist der zwölfte der einundzwanzig **kohănīm**, die ihr Siegel auf die Verpflichtung des Volkes setzen. Er kommt nach [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemia* 10:6 (10:5)).
 
-Eines der Versprechen geht die **kohănīm** besonders an. Man braucht das ganze Jahr über Holz für das Feuer des Altars. Man lost also unter den **kohănīm**, den [[Lewi|Ləwiyyim]] und dem Volk aus, wer es bringt und wann (*Nehemia* 10:35 (10:34)). Mehr sagt die Bibel über diesen ʿOvadyāh nicht.
+Eines der Versprechen geht die **kohănīm** besonders an. Man braucht das ganze Jahr über Holz für das Feuer des Altars. Man lost also unter den **kohănīm**, den [[Lewi|Ləwiyyim]] und dem Volk aus, wer es bringt und wann (*Nehemia* 10:35 (10:34)). Mehr sagt die Bibel über diesen ʿOvadYāh nicht.
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, Nachkomme von Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, das zweite der Oberhäupter von Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, Sohn von ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, Sohn von Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, Sohn von Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, Sohn von Yəḥīʾél]]
-- [[ʿOvadyah|ʿOvadyāh, der nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, Nachkomme von Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, das zweite der Oberhäupter von Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, Sohn von ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, Sohn von ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, Sohn von YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, Sohn von YəḥīʾÉl]]
+- [[ʿOvadyah|ʿOvadYāh, der nāvīʾ]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Acht weitere Personen tragen ihn.
 — · עֹבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

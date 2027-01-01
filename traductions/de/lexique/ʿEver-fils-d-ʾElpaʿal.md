@@ -22,7 +22,7 @@ Diesen Namen trug schon ein viel älterer Mann: [[ʿEver|ʿÉvèř]], ein Nachko
 
 Das Haus: [[ʾElpaʿal|ʾÈlpaʿal]], der Vater.
 
-Die Brüder: [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
+Die Brüder: [[Mishʿam|Mishʿām]], [[Shamed|Shāmèd]], [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]], [[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]], [[Yishmeray|Yishməřay]], [[Yizliʾah|Yizlīʾāh]] und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]].
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Vier weitere Personen tragen ihn.
 — · עֵבֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5677 gehört ihnen allen.
+
+Nature : personne

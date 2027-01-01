@@ -43,3 +43,5 @@ Die Kinder: [[Gereshom-fils-de-Mosheh|Géřəshom]] und [[ʾEliʿezer-fils-de-Mo
 ## Source
 
 6855 · צִפֹּרָה
+
+Nature : personne

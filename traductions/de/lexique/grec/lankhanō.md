@@ -10,7 +10,7 @@
 
 Soldaten haben ein Untergewand ohne Naht vor sich. „*Zerreißen wir es nicht, sondern* lakhōmen *darum, wem es gehören soll*“ (*Johannes* 19:24), das heißt: Losen wir es aus. Das ist (*lankhanō* / λαγχάνω). Meistens schaut das Verb auf das Ergebnis: ==durch das Los bekommen, als Anteil erhalten==. Die Griechen sagen es vom Anteil an der Beute.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ist **kohén**. Wie es beim Dienst üblich war, „elakhe *er, in das Heiligtum des Herrn zu gehen und das Räucherwerk zu verbrennen*“ (*Lukas* 1:9). Das Los hat ihn bestimmt.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ist **kohén**. Wie es beim Dienst üblich war, „elakhe *er, in das Heiligtum des Herrn zu gehen und das Räucherwerk zu verbrennen*“ (*Lukas* 1:9). Das Los hat ihn bestimmt.
 
 An zwei anderen Stellen ist kein Losen zu sehen. [[Kefaʾ|Kéfāʾ]] sagt von [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: „*Er* elakhen *den Anteil an diesem Dienst*“ (*Apostelgeschichte* 1:17). Und ein Brief wendet sich „*an die, die ein Vertrauen* lakhousin, *das ebenso kostbar ist wie unseres*“ (*2. Petrus* 1:1): Auch das Vertrauen bekommt man hier als Anteil.
 

@@ -26,3 +26,5 @@ Aineas（娅怡内˘娅斯）住在 [[Lod]]（罗德），一座在 [[Yerushalay
 G132 · Αἰνέας
 
 这个名字只经由新约的希腊文传到我们手里：Αἰνέας。
+
+Nature : personne

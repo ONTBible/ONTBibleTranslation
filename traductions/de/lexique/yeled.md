@@ -74,7 +74,7 @@ Ein Mann kehrt zu seinem Bruder zurück. Zwanzig Jahre haben sie sich nicht gese
 
 ## Formes
 
-yeled · ha-yeled · yeladim · ha-yeladim · yaldeihen · yeladaw
+yeled · ha-yeled
 
 ## Source
 

@@ -44,3 +44,5 @@ El que se esconde allí: [[Dawid|Dāwid]]. El amigo de [[Yehudah-fils-de-Yaʿaqo
 ## Source
 
 5725 · עֲדֻלָּם
+
+Nature : lieu

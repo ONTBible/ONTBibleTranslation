@@ -22,7 +22,7 @@ Su nombre tiene una larga historia. Antes que él, ya lo llevaba el [[ʾEliʿeze
 
 Su casa: [[Bekher-fils-de-Binyamin|Bèkhèř]], su padre.
 
-Sus hermanos: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Sus hermanos: [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## El mismo nombre
 
@@ -50,3 +50,5 @@ Otras diez personas lo llevan.
 — · אֱלִיעֶזֶר
 
 Varias personas llevan este nombre; el número 461 es el de todas ellas.
+
+Nature : personne

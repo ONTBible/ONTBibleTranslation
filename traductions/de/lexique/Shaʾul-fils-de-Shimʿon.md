@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*Shāʾūl* / שָׁאוּל). Der Name bedeutet „erbeten“. So heißt auch der erste **mèlèkh** von [[Yisraʾel|Yisřāʾél]].
+(*Shāʾūl* / שָׁאוּל). Der Name bedeutet „erbeten“. So heißt auch der erste **mèlèkh** von [[Yisraʾel|YisřāʾÉl]].
 
 ## Der Sohn der Frau aus Kənaʿan
 
@@ -26,7 +26,7 @@ Drei Generationen weiter unten kommt ein gewisser [[Shimʿi-fils-de-Zakkur|Shim�
 
 Die Eltern: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], der Vater, und [[ha-Kenaʿanit-mere-de-Shaʾul|ha-Kənaʿănīth]], die Mutter.
 
-Die Brüder: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] und [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]].
+Die Brüder: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] und [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]].
 
 Der Sohn: [[Shallum-fils-de-Shaʾul|Shallum]].
 
@@ -36,7 +36,7 @@ Vier weitere Personen tragen ihn.
 
 - [[Shaʾul-de-Tarsos|Shāʾūl von Tarsos]]
 - [[Shaʾul-fils-de-Qish|Shāʾūl, Sohn von Qīsh]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, Sohn von ʿUzziyyāh]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl, Sohn von ʿUzziYYāh]]
 - [[Shaʾul-melekh-d-ʾEdom|Shāʾūl, mèlèkh von ʾĔdōm]]
 
 ## Woher wir das wissen
@@ -50,3 +50,5 @@ Vier weitere Personen tragen ihn.
 — · שָׁאוּל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7586 gehört ihnen allen.
+
+Nature : personne

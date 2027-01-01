@@ -10,19 +10,19 @@
 
 ## Der **Shém**
 
-(*Ḥèshbōn* / חֶשְׁבּוֹן). Dasselbe Wort bedeutet „das Rechnen, die Berechnung“. Man weiß nicht, warum die Stadt so heißt. [[Yirmeyahu|Yiřməyāhū]] spielt damit: „*In Ḥèshbōn hat man Unheil gegen sie berechnet*“ (*Jeremia* 48:2). „Sie“, das ist [[Moʾav|Mōʾāv]], zu dem die Stadt damals gehört. Im Hebräischen klingen die Stadt und das Verb fast gleich.
+(*Ḥèshbōn* / חֶשְׁבּוֹן). Dasselbe Wort bedeutet „das Rechnen, die Berechnung“. Man weiß nicht, warum die Stadt so heißt. [[Yirmeyahu|YiřməYāhū]] spielt damit: „*In Ḥèshbōn hat man Unheil gegen sie berechnet*“ (*Jeremia* 48:2). „Sie“, das ist [[Moʾav|Mōʾāv]], zu dem die Stadt damals gehört. Im Hebräischen klingen die Stadt und das Verb fast gleich.
 
 ## Die Stadt von Sīḥōn
 
 [[Siḥon|Sīḥōn]], König der [[ʾEmori|ʾĔmořī]], wohnt dort. Er hat sie [[Moʾav|Mōʾāv]] abgenommen. Man hat ein Lied daraus gemacht: „*Ein Feuer ging aus von Ḥèshbōn, eine Flamme aus der Stadt von [[Siḥon|Sīḥōn]]*“ (*Numeri* 21:28).
 
-[[Mosheh|Moshèh]] bittet darum, durch das Land ziehen zu dürfen. [[Siḥon|Sīḥōn]] lehnt ab und kommt zum Kampf. Er verliert, und [[Yisraʾel|Yisřāʾél]] lässt sich in seiner Stadt nieder (21:25). Das Volk hat den [[Yarden|Yařdén]] noch nicht überquert. ==Auf der anderen Seite hat man davon gehört, und man hat Angst== (*Josua* 2:10-11).
+[[Mosheh|Moshèh]] bittet darum, durch das Land ziehen zu dürfen. [[Siḥon|Sīḥōn]] lehnt ab und kommt zum Kampf. Er verliert, und [[Yisraʾel|YisřāʾÉl]] lässt sich in seiner Stadt nieder (21:25). Das Volk hat den [[Yarden|Yařdén]] noch nicht überquert. ==Auf der anderen Seite hat man davon gehört, und man hat Angst== (*Josua* 2:10-11).
 
 ## Eine Stadt wechselt den Besitzer
 
-Die Leute von [[Reʾuven|Řəʾūvén]] bauen sie wieder auf (*Numeri* 32:37). Danach wird sie Leuten von [[Lewi-fils-de-Yaʿaqov|Léwī]] gegeben (*Josua* 21:39). [[Yiftaḥ|Yiftāḥ]] erinnert den König von [[ʿAmmon|ʿAmmōn]] daran, dass [[Yisraʾel|Yisřāʾél]] seit dreihundert Jahren dort lebt (*Richter* 11:26).
+Die Leute von [[Reʾuven|Řəʾūvén]] bauen sie wieder auf (*Numeri* 32:37). Danach wird sie Leuten von [[Lewi-fils-de-Yaʿaqov|Léwī]] gegeben (*Josua* 21:39). [[Yiftaḥ|Yiftāḥ]] erinnert den König von [[ʿAmmon|ʿAmmōn]] daran, dass [[Yisraʾel|YisřāʾÉl]] seit dreihundert Jahren dort lebt (*Richter* 11:26).
 
-Dann wird sie wieder eine Stadt von [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|Yəshaʿyāhū]] hört sie schreien (*Jesaja* 15:4), und ihre Felder sind verwelkt (16:8).
+Dann wird sie wieder eine Stadt von [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāhū]] hört sie schreien (*Jesaja* 15:4), und ihre Felder sind verwelkt (16:8).
 
 ## Die Teiche
 
@@ -42,3 +42,5 @@ Es ist Tell Hesban, etwa zwanzig Kilometer südwestlich von Amman, in Jordanien.
 ## Source
 
 2809 · חֶשְׁבּוֹן
+
+Nature : lieu

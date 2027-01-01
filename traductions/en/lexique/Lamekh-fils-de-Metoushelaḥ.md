@@ -10,7 +10,7 @@
 
 The name is written (*Lèmèkh* / לֶמֶךְ), and its etymology slips away — the roots proposed remain conjectures. It is the same **shém** that [[Lamekh-fils-de-Metoushael|Lèmèkh]] bears, in the other line. The text does not comment on the meeting.
 
-But it is not the only one. The two lists also have a Ḥănōkh each (*Genesis* 4:17 and 5:18). And other names in them resemble each other: [[Qayin]] and [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] and [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] and [[Metoushelaḥ|Məthūshèlaḥ]]. ==The line of [[Shet|Shéth]] does not have names of its own kind: several sound like those of the other.==
+But it is not the only one. The two lists also have a Ḥănōkh each (*Genesis* 4:17 and 5:18). And other names in them resemble each other: [[Qayin]] and [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] and [[Yered|Yèřèd]], [[Metoushaʾel|MəthūshāʾÉl]] and [[Metoushelaḥ|Məthūshèlaḥ]]. ==The line of [[Shet|Shéth]] does not have names of its own kind: several sound like those of the other.==
 
 ## The one who names rest
 
@@ -48,7 +48,7 @@ What his word touches: **nāḥam**, of which this is the first use in the corpu
 
 One other person bears it.
 
-- [[Lamekh-fils-de-Metoushael|Lèmèkh, son of Məthūshāʾél]]
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, son of MəthūshāʾÉl]]
 
 ## How we know this
 
@@ -63,3 +63,5 @@ One other person bears it.
 G2984 · Λάμεχ
 
 The dictionaries give this name a single number, 3929, and two men bear it in *Genesis*. Neither of the two pages has the number, because it refers to one as much as to the other.
+
+Nature : personne

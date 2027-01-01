@@ -10,7 +10,7 @@
 
 ## Die Tochter eines Oberhaupts
 
-Kozbī ist eine Frau aus [[Midyan|Midyān]]. Ihr Vater, [[Tsur-pere-de-Kozbi|Tsūř]], ist dort das Oberhaupt mehrerer Sippen. [[Zimri-fils-de-Saluʾ|Zimřī]], ein Oberhaupt aus [[Yisraʾel|Yisřāʾél]], bringt sie ins Lager, und sie sterben zusammen, von einem Lanzenstoß durchbohrt (*Numeri* 25:8; 25:15).
+Kozbī ist eine Frau aus [[Midyan|Midyān]]. Ihr Vater, [[Tsur-pere-de-Kozbi|Tsūř]], ist dort das Oberhaupt mehrerer Sippen. [[Zimri-fils-de-Saluʾ|Zimřī]], ein Oberhaupt aus [[Yisraʾel|YisřāʾÉl]], bringt sie ins Lager, und sie sterben zusammen, von einem Lanzenstoß durchbohrt (*Numeri* 25:8; 25:15).
 
 Die Erzählung gibt kein einziges Wort von ihr wieder. Aber ihr Name kehrt gleich danach wieder: **YHWH** befiehlt, gegen [[Midyan|Midyān]] zu kämpfen, wegen dem, was in [[Peʿor|Pəʿōř]] geschehen ist, und „*wegen Kozbī*“ (*Numeri* 25:18).
 
@@ -27,3 +27,5 @@ Das Haus: [[Tsur-pere-de-Kozbi|Tsūř]], der Vater.
 ## Source
 
 3579 · כָּזְבִּי
+
+Nature : personne

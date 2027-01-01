@@ -15,7 +15,7 @@
 
 Ioulios, un centurion, est chargé de conduire [[Shaʾul-de-Tarsos|Shāʾūl]] et d'autres prisonniers en Italie, par bateau (*Actes* 27:1). Dès la première escale, à [[Tsidon|Tsīdon]], il le laisse aller chez ses amis pour qu'on prenne soin de lui (*Actes* 27:3).
 
-Plus tard, il croit le pilote plutôt que [[Shaʾul-de-Tarsos|Shāʾūl]], et la tempête les prend. Le bateau se brise près d'une île. Les soldats veulent tuer les prisonniers pour qu'aucun ne s'enfuie. ==Ioulios les en empêche, parce qu'il veut sauver [[Shaʾul-de-Tarsos|Shāʾūl]]== (*Actes* 27:43). Tous arrivent vivants à terre.
+Plus tard, il croit [[Le-pilote-du-bateau-de-Shaʾul|le pilote]] plutôt que [[Shaʾul-de-Tarsos|Shāʾūl]], et la tempête les prend. Le bateau se brise près d'une île. Les soldats veulent tuer les prisonniers pour qu'aucun ne s'enfuie. ==Ioulios les en empêche, parce qu'il veut sauver [[Shaʾul-de-Tarsos|Shāʾūl]]== (*Actes* 27:43). Tous arrivent vivants à terre.
 
 ## D'où nous le savons
 
@@ -27,3 +27,5 @@ Plus tard, il croit le pilote plutôt que [[Shaʾul-de-Tarsos|Shāʾūl]], et la
 G2457 · Ἰούλιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰούλιος.
+
+Nature : personne

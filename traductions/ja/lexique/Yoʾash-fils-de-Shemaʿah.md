@@ -28,7 +28,7 @@ Yōʾāsh（ヨーアーㇱ）は[[Givʿah-de-Binyamin|Givʿāh]]（ギヴʿア�
 ほかに5人がこの名を持っています。
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh（ヨーアーㇱ）、ʾAḥʾāv（アʿㇵアーヴ）の息子]]
-- [[Yoʾash|Yōʾāsh（ヨーアーㇱ）、ʾĂḥazyāhū（ア˘ʿハㇲ゙ヤーフー）の息子]]
+- [[Yoʾash|Yōʾāsh（ヨーアーㇱ）、ʾĂḥazYāhū（ア˘ʿハㇲ゙ヤーフー）の息子]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh（ヨーアーㇱ）、Shélāh（シェーラ゚ー）の息子]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh（ヨーアーㇱ）、Yəhōʾāḥāz（イェ˘ホーアーʿハーㇲ゙）の息子]]
 - [[Yoʾash-pere-de-Gidʿon|Yōʾāsh（ヨーアーㇱ）、Gidʿōn（ギㇳ゙ʿオーン）の父]]
@@ -44,3 +44,5 @@ Yōʾāsh（ヨーアーㇱ）は[[Givʿah-de-Binyamin|Givʿāh]]（ギヴʿア�
 — · יוֹאָשׁ
 
 この名を持つ人は何人もいます。3101番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bařakhʾél
+# BařakhʾÉl
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Bařakhʾél* / בַּרַכְאֵל). The name means “**ʾÉl** blesses”.
+(*BařakhʾÉl* / בַּרַכְאֵל). The name means “**ʾÉl** blesses”.
 
 ## A well-placed father
 
-Bařakhʾél is the father of [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], the young man who speaks when the three friends of [[ʾIyyov|ʾIyyōv]] have nothing more to say. For the friends, the book gives only their country. For [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], it gives the father, the people and the clan: “*son of Bařakhʾél, the [[Buz-fils-de-Naḥor|Būzī]], of the family of [[Ram-de-la-famille-d-ʾElihuʾ|Řām]]*” (*Job* 32:2).
+BařakhʾÉl is the father of [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], the young man who speaks when the three friends of [[ʾIyyov|ʾIyyōv]] have nothing more to say. For the friends, the book gives only their country. For [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], it gives the father, the people and the clan: “*son of BařakhʾÉl, the [[Buz-fils-de-Naḥor|Būzī]], of the family of [[Ram-de-la-famille-d-ʾElihuʾ|Řām]]*” (*Job* 32:2).
 
-[[Buz-fils-de-Naḥor|Būz]] is a nephew of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). Bařakhʾél's family may have been connected to him. The name comes back once, at the moment his son begins to speak (*Job* 32:6).
+[[Buz-fils-de-Naḥor|Būz]] is a nephew of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). BařakhʾÉl's family may have been connected to him. The name comes back once, at the moment his son begins to speak (*Job* 32:6).
 
 ## See also
 
@@ -30,3 +30,5 @@ Son: [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 ## Source
 
 1292 · בַּרַכְאֵל
+
+Nature : personne

@@ -43,3 +43,5 @@ Was sein **shém** berührt: die **gibbořīm** und die **nəfīlīm** aus *Bə-
 Langue : araméen
 
 Der Name ist mesopotamisch und in Qumran mit aramäischen Buchstaben geschrieben, ohne Vokale. Ein Fragment endet mit einem *shin*, das andere mit einem *samekh* (גלגמיס, 4Q530). Er steht in keinem Buch des hebräischen Textes: Er hat keine Nummer.
+
+Nature : personne

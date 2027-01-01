@@ -38,3 +38,5 @@
 ## Source
 
 6063 · עָנֵר
+
+Nature : personne

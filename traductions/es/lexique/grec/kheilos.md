@@ -13,7 +13,7 @@ El labio, (*kheilos* / χεῖλος), es también un borde. El griego lo dice d
 
 Los tres sentidos llegan hasta aquí. El borde: una descendencia numerosa «*como la arena que está en el* kheilos *del mar*» (*Hebreos* 11:12), como en la promesa hecha a [[ʾAvraham|ʾAvřāhām]], donde el hebreo dice también «la *sāfāh* del mar» (*Génesis* 22:17). La lengua: «*con* kheilesin *de otros hablaré a este pueblo*» (*1 Corintios* 14:21).
 
-La boca, por último, cuando habla sola. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Este pueblo me honra con los* kheilesin, *pero su* **lév** *está lejos de mí*» (*Mateo* 15:8). El hebreo tiene, en efecto, *sāfāh* en ese lugar (*Isaías* 29:13).
+La boca, por último, cuando habla sola. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Este pueblo me honra con los* kheilesin, *pero su* **lév** *está lejos de mí*» (*Mateo* 15:8). El hebreo tiene, en efecto, *sāfāh* en ese lugar (*Isaías* 29:13).
 
 ## Cómo lo sabemos
 

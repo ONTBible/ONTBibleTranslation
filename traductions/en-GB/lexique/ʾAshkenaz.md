@@ -40,3 +40,5 @@ Those with whom he goes up: [[ʾĂřāřāt]], against [[Bāvèl]].
 813 · אַשְׁכְּנַז
 
 This name is found in *Genesis* 10:3.
+
+Nature : personne · peuple

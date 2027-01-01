@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · שׁוֹבָב
 
 Varias personas llevan este nombre; el número 7727 es el de todas ellas.
+
+Nature : personne

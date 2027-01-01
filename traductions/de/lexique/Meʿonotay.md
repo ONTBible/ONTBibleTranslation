@@ -14,11 +14,11 @@
 
 ## Ein Name ohne Vater
 
-Vers 13 sagt: „*die Söhne von [[ʿOtniʾel|ʿOthnīʾél]]: [[Ḥatat|Ḥăthath]]*“. Vers 14 fährt fort: „*und Məʿōnothay zeugte [[ʿOfrah|ʿOfřāh]]*“ (*1. Chronik* 4:14). Woher kommt Məʿōnothay? Er ist vielleicht ein zweiter Sohn von [[ʿOtniʾel|ʿOthnīʾél]], der im Vers davor vergessen wurde. Das Hebräische schreibt übrigens „die Söhne“, in der Mehrzahl, und nennt nur einen. Er kann auch ein Sohn von [[Ḥatat|Ḥăthath]] sein. Der Text sagt es nicht.
+Vers 13 sagt: „*die Söhne von [[ʿOtniʾel|ʿOthnīʾÉl]]: [[Ḥatat|Ḥăthath]]*“. Vers 14 fährt fort: „*und Məʿōnothay zeugte [[ʿOfrah|ʿOfřāh]]*“ (*1. Chronik* 4:14). Woher kommt Məʿōnothay? Er ist vielleicht ein zweiter Sohn von [[ʿOtniʾel|ʿOthnīʾÉl]], der im Vers davor vergessen wurde. Das Hebräische schreibt übrigens „die Söhne“, in der Mehrzahl, und nennt nur einen. Er kann auch ein Sohn von [[Ḥatat|Ḥăthath]] sein. Der Text sagt es nicht.
 
 ## Siehe auch
 
-Das Haus: [[ʿOtniʾel|ʿOthnīʾél]], der Vater.
+Das Haus: [[ʿOtniʾel|ʿOthnīʾÉl]], der Vater.
 
 Der Bruder: [[Ḥatat|Ḥăthath]].
 
@@ -33,3 +33,5 @@ Der Sohn: [[ʿOfrah|ʿOfřāh]].
 ## Source
 
 4587 · מְעוֹנֹתַי
+
+Nature : personne

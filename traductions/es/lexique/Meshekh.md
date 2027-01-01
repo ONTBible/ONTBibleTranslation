@@ -11,7 +11,7 @@
 
 (*Mèshèkh* / מֶשֶׁךְ) es ==un pueblo de Anatolia==, en la Turquía de hoy. Los asirios lo llaman *Mushki* y lo combaten desde el siglo XII antes de nuestra era. Los griegos dicen *Moskhoi*, los moscos. En su época viven más al oriente, cerca del mar Negro.
 
-Aparece casi siempre con [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* los ve en el mercado de [[Tsor|Tsoř]] (*Ezequiel* 27:13), entre los muertos (32:26), y en el ejército de [[Gog-du-pays-de-Magog|Gōg]] (38:2).
+Aparece casi siempre con [[Tuval|Tūvāl]]. *YəḥèzqÉʾl* los ve en el mercado de [[Tsor|Tsoř]] (*Ezequiel* 27:13), entre los muertos (32:26), y en el ejército de [[Gog-du-pays-de-Magog|Gōg]] (38:2).
 
 ## Demasiado tiempo lejos
 
@@ -37,3 +37,5 @@ Su compañero de camino: [[Tuval|Tūvāl]].
 ## Source
 
 4902 · מֶשֶׁךְ
+
+Nature : personne · peuple · lieu

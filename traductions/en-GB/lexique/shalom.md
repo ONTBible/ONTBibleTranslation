@@ -27,7 +27,7 @@ People asked it every day, of someone arriving or someone met on the road (*Gene
 
 ## The **shālōm** of the war
 
-One verse shows best why “peace” is not enough. [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] comes back from the front. [[Dawid|Dāwid]] asks him about “*the **shālōm** of [[Yoʾav|Yōʾāv]], the **shālōm** of the people and the **shālōm** of the war*” (*2 Samuel* 11:7).
+One verse shows best why “peace” is not enough. [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] comes back from the front. [[Dawid|Dāwid]] asks him about “*the **shālōm** of [[Yoʾav|Yōʾāv]], the **shālōm** of the people and the **shālōm** of the war*” (*2 Samuel* 11:7).
 
 “The peace of the war” would make no sense. In the King James Version, [[Dawid|Dāwid]] asks “how the war prospered”. He wants to know ==how the war is going==, and whether everything there is holding as it should. The word speaks of the state of a thing, and you can say it even of a battle.
 

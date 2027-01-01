@@ -16,7 +16,7 @@ Demande à quelqu'un de quoi il est fier : il montre une chose, un travail, une 
 
 ### L'hébreu dit « louange »
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que 11 emplois comparés. Dans 5, l'hébreu a (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), la louange. [[Mosheh|Moshèh]] dit à [[Yisraʾel|Yisřāʾél]] que **YHWH** est sa *təhillāh* (*Deutéronome* 10:21). [[Yirmeyahu|Yiřməyāhū]] prie de même : « *ma* təhillāh, *c'est toi* » (*Jérémie* 17:14). Ce qu'on loue et ce dont on est fier portent là un seul nom.
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que 11 emplois comparés. Dans 5, l'hébreu a (*təhillāh* / תְּהִלָּה | *kaukhēma* / καύχημα), la louange. [[Mosheh|Moshèh]] dit à [[Yisraʾel|YisřāʾÉl]] que **YHWH** est sa *təhillāh* (*Deutéronome* 10:21). [[Yirmeyahu|YiřməYāhū]] prie de même : « *ma* təhillāh, *c'est toi* » (*Jérémie* 17:14). Ce qu'on loue et ce dont on est fier portent là un seul nom.
 
 ### Une fierté partagée
 

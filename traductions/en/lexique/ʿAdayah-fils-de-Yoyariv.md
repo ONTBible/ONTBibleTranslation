@@ -1,4 +1,4 @@
-# ʿĂdāyāh, son of Yōyāřīv
+# ʿĂdāYāh, son of Yōyāřīv
 
 ## Pronunciation
 
@@ -9,27 +9,27 @@
 
 ## The **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) means “**YHWH** has adorned himself”, as one puts on jewels.
+(*ʿĂdāYāh* / עֲדָיָה) means “**YHWH** has adorned himself”, as one puts on jewels.
 
 ## An ancestor halfway along
 
-[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], of the tribe of [[Yehudah|Yəhūdāh]], is one of the leaders who live in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The verse traces his family back over seven names. ʿĂdāyāh is the fourth, starting from him (*Nehemiah* 11:5). A [[ʿAdayah-fils-de-Yeroḥam|kohén of the same name]] lives in [[Yerushalayim|Yəřūshālayim]] at that time and appears in the same chapter (*Nehemiah* 11:12). It is neither the same tribe nor the same generation.
+[[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], of the tribe of [[Yehudah|Yəhūdāh]], is one of the leaders who live in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The verse traces his family back over seven names. ʿĂdāYāh is the fourth, starting from him (*Nehemiah* 11:5). A [[ʿAdayah-fils-de-Yeroḥam|kohén of the same name]] lives in [[Yerushalayim|Yəřūshālayim]] at that time and appears in the same chapter (*Nehemiah* 11:12). It is neither the same tribe nor the same generation.
 
 ## See also
 
 House: [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]], the father.
 
-Son: [[Ḥazayah|Ḥăzāyāh]].
+Son: [[Ḥazayah|ḤăzāYāh]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh of the first family of Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh of the second family of Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, son of Shimʿī]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, son of Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, father of Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh of the first family of Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh of the second family of Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, son of Shimʿī]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, son of Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, father of Yədīdāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Five other people bear it.
 — · עֲדָיָה
 
 Several people bear this name; the number 5718 belongs to all of them.
+
+Nature : personne

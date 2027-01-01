@@ -14,7 +14,7 @@
 
 Nikolaos schließt die Liste der sieben Männer, die ausgewählt wurden, um den Witwen von [[Yerushalayim|Yəřūshālayim]] das Essen zu verteilen. Er ist der einzige, von dem gesagt wird, woher er kommt: „*ein Proselyt aus [[Antiokheia-de-Syrie|Antiokheia]]*“ (*Apostelgeschichte* 6:5).
 
-Ein Proselyt ist ein Mann, der bei den **gōyim** geboren ist, den anderen Völkern, und der in das Volk [[Yisraʾel|Yisřāʾél]] eingetreten ist. ==Nikolaos hatte also schon das Volk gewechselt, bevor er zu den Jüngern kam.== [[Antiokheia-de-Syrie|Antiokheia]], seine Stadt, liegt in Syrien, weit im Norden. Die Botschaft wird etwas später dort ankommen (*Apostelgeschichte* 11:19-20).
+Ein Proselyt ist ein Mann, der bei den **gōyim** geboren ist, den anderen Völkern, und der in das Volk [[Yisraʾel|YisřāʾÉl]] eingetreten ist. ==Nikolaos hatte also schon das Volk gewechselt, bevor er zu den Jüngern kam.== [[Antiokheia-de-Syrie|Antiokheia]], seine Stadt, liegt in Syrien, weit im Norden. Die Botschaft wird etwas später dort ankommen (*Apostelgeschichte* 11:19-20).
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Ein Proselyt ist ein Mann, der bei den **gōyim** geboren ist, den anderen Völk
 G3532 · Νικόλαος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νικόλαος.
+
+Nature : personne

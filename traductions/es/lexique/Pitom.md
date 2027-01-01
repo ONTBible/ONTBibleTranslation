@@ -13,11 +13,11 @@
 
 ## La ciudad de los ladrillos
 
-Reina un nuevo [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]. Le parece que los hijos de [[Yisraʾel|Yisřāʾél]] son demasiado numerosos. Pone sobre el pueblo capataces de trabajo forzado, «*para doblegarlo bajo sus cargas*». El pueblo construye para él dos ciudades de almacenes, Pithom y [[Raʿamses|Řaʿamsés]] (*Éxodo* 1:11).
+Reina un nuevo [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]. Le parece que los hijos de [[Yisraʾel|YisřāʾÉl]] son demasiado numerosos. Pone sobre el pueblo capataces de trabajo forzado, «*para doblegarlo bajo sus cargas*». El pueblo construye para él dos ciudades de almacenes, Pithom y [[Raʿamses|Řaʿamsés]] (*Éxodo* 1:11).
 
 La vida se les vuelve amarga: la mezcla de barro, los ladrillos, el trabajo del campo (*Éxodo* 1:14).
 
-Pero el cálculo fracasa. «*Cuanto más lo doblegaban, más se multiplicaba*» (*Éxodo* 1:12). ==La ciudad lleva el nombre de un dios de [[Mitsrayim|Mitsřayim]], y son los hijos de [[Yisraʾel|Yisřāʾél]] quienes la construyeron.== La Biblia no vuelve a nombrarla.
+Pero el cálculo fracasa. «*Cuanto más lo doblegaban, más se multiplicaba*» (*Éxodo* 1:12). ==La ciudad lleva el nombre de un dios de [[Mitsrayim|Mitsřayim]], y son los hijos de [[Yisraʾel|YisřāʾÉl]] quienes la construyeron.== La Biblia no vuelve a nombrarla.
 
 ## Dónde se encuentra
 
@@ -37,3 +37,5 @@ La otra ciudad: [[Raʿamses|Řaʿamsés]]. El que la manda construir: [[Parʿoh-
 ## Source
 
 6619 · פִּתֹם
+
+Nature : lieu

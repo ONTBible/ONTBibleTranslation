@@ -24,7 +24,7 @@ La lettre aux Éphésiens demande de ne pas prendre part aux œuvres des ténèb
 
 ### Un mot de juge
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), « reprendre » : 11 emplois sur les 15 comparés. Chez [[Yeshaʿyahu|Yəshaʿyāhū]], ce verbe marche avec « juger ». **YHWH** jugera entre les **gōyim** « *et* hōkhīaḥ *pour des peuples nombreux* », et de leurs épées ils forgeront des socs (*Ésaïe* 2:4).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), « reprendre » : 11 emplois sur les 15 comparés. Chez [[Yeshaʿyahu|YəshaʿYāhū]], ce verbe marche avec « juger ». **YHWH** jugera entre les **gōyim** « *et* hōkhīaḥ *pour des peuples nombreux* », et de leurs épées ils forgeront des socs (*Ésaïe* 2:4).
 
 ## D'où nous le savons
 

@@ -13,13 +13,13 @@
 
 ## Around ʿÉtām
 
-Yishmāʾ is named between his brothers [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] and [[Yidbash|Yidbāsh]], with their sister (*1 Chronicles* 4:3). All four are linked to [[ʿEtam|ʿÉtām]], a place in [[Yehudah|Yəhūdāh]]. It was in the cleft of a rock at [[ʿEtam|ʿÉtām]] that [[Shimshon|Shimshōn]], the man of immense strength, went to hide from the [[Pelishtim|Pəlishtīm]] (*Judges* 15:8). It is perhaps the same place. Of Yishmāʾ, we have only the name.
+Yishmāʾ is named between his brothers [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]] and [[Yidbash|Yidbāsh]], with their sister (*1 Chronicles* 4:3). All four are linked to [[ʿEtam|ʿÉtām]], a place in [[Yehudah|Yəhūdāh]]. It was in the cleft of a rock at [[ʿEtam|ʿÉtām]] that [[Shimshon|Shimshōn]], the man of immense strength, went to hide from the [[Pelishtim|Pəlishtīm]] (*Judges* 15:8). It is perhaps the same place. Of Yishmāʾ, we have only the name.
 
 ## See also
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|S
 ## Source
 
 3457 · יִשְׁמָא
+
+Nature : personne

@@ -44,3 +44,5 @@
 ## Source
 
 5725 · עֲדֻלָּם
+
+Nature : lieu

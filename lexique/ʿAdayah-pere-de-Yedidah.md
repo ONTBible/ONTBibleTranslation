@@ -1,4 +1,4 @@
-# ʿĂdāyāh, père de Yədīdāh
+# ʿĂdāYāh, père de Yədīdāh
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה). Le nom veut dire « Yāh s'est paré », comme on met un bijou. *Yāh* est une forme courte de **YHWH**.
+(*ʿĂdāYāh* / עֲדָיָה). Le nom veut dire « Yāh s'est paré », comme on met un bijou. *Yāh* est une forme courte de **YHWH**.
 
 ## L'homme de Botsqath
 
-ʿĂdāyāh habite [[Botsqat|Botsqath]]. C'est une ville de [[Yehudah|Yəhūdāh]], citée ailleurs entre [[Lakhish|Lākhīsh]] et [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Sa fille [[Yedidah|Yədīdāh]] a épousé le **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāYāh habite [[Botsqat|Botsqath]]. C'est une ville de [[Yehudah|Yəhūdāh]], citée ailleurs entre [[Lakhish|Lākhīsh]] et [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Sa fille [[Yedidah|Yədīdāh]] a épousé le **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
-Leur fils [[Yoʾshiyyahu|Yoʾshiyyāhū]] devient **mèlèkh** à huit ans. ʿĂdāyāh est donc le grand-père d'un roi enfant. On ne le connaît que par cette phrase (*2 Rois* 22:1).
+Leur fils [[Yoʾshiyyahu|YoʾshiYYāhū]] devient **mèlèkh** à huit ans. ʿĂdāYāh est donc le grand-père d'un roi enfant. On ne le connaît que par cette phrase (*2 Rois* 22:1).
 
 ## Voir aussi
 
@@ -25,11 +25,11 @@ Sa fille : [[Yedidah|Yədīdāh]].
 
 Cinq autres personnes le portent.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh de la première famille de Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh de la seconde famille de Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, fils de Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, fils de Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, fils de Yəřoḥām]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh de la première famille de Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh de la seconde famille de Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, fils de Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, fils de Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, fils de Yəřoḥām]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Cinq autres personnes le portent.
 — · עֲדָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5718 est le leur à toutes.
+
+Nature : personne

@@ -37,3 +37,5 @@
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

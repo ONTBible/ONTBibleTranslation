@@ -49,3 +49,5 @@ Une autre personne le porte.
 G3158 · Μαθθάτ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

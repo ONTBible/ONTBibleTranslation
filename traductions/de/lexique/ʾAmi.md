@@ -23,3 +23,5 @@ Die Familie von ʾĀmī stammt von den Knechten des Königs [[Shelomoh|Shəlomoh
 ## Source
 
 532 · אָמִי
+
+Nature : personne

@@ -27,3 +27,5 @@ Un muchacho corre a decírselo a [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Y�
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

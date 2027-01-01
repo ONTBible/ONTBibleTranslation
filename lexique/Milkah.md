@@ -18,7 +18,7 @@ Son père [[Hāřān]] est mort. Son oncle [[Naḥor-fils-de-Teraḥ|Nāḥōř]
 
 Les années passent. Un jour, on apporte une nouvelle à [[ʾAvřāhām]] : « *voici, Milkāh a enfanté, elle aussi, des fils à [[Naḥor-fils-de-Teraḥ|Nāḥōř]] ton frère* » (*Genèse* 22:20). ==« Elle aussi. »== [[ʾAvřāhām]] vient de revenir de la montagne, où il a failli perdre le sien.
 
-Ils sont huit. Le dernier, [[Betuʾel|Bəthūʾél]], est le père de [[Rivqah|Řivqāh]] (*Genèse* 22:23). Quand la jeune fille sortira avec sa cruche sur l'épaule, le texte la présentera ainsi : fille de [[Betuʾel|Bəthūʾél]], « *fils de Milkāh* » (*Genèse* 24:15). ==On nomme la grand-mère avant le grand-père.==
+Ils sont huit. Le dernier, [[Betuʾel|BəthūʾÉl]], est le père de [[Rivqah|Řivqāh]] (*Genèse* 22:23). Quand la jeune fille sortira avec sa cruche sur l'épaule, le texte la présentera ainsi : fille de [[Betuʾel|BəthūʾÉl]], « *fils de Milkāh* » (*Genèse* 24:15). ==On nomme la grand-mère avant le grand-père.==
 
 Milkāh ne dit pas un mot dans tout le livre. Mais [[Rivqah|Řivqāh]], [[Yitsḥaq|Yitsḥāq]] et toute la suite passent par elle.
 
@@ -47,3 +47,5 @@ Une autre personne le porte.
 — · מִלְכָּה
 
 Plusieurs personnes portent ce nom ; le numéro 4435 est le leur à toutes.
+
+Nature : personne

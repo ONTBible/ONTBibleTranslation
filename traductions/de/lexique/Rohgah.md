@@ -30,3 +30,5 @@ Die Brüder: [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Ḥubbah|Ḥubbāh]] und [[
 ## Source
 
 7303 · רָהְגָּה
+
+Nature : personne

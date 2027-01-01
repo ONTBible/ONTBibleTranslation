@@ -12,7 +12,7 @@ Im Haus des Synagogenvorstehers herrscht Lärm, da sind Leute, „klaiontas *und
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es fast nur für ein einziges hebräisches Verb: (*bākhāh* / בָּכָה | *klaiō* / κλαίω), an 70 von 82 verglichenen Stellen.
 
-*Matthäus* zitiert [[Yirmeyahu|Yiřməyāhū]], der dieses Verb gebraucht: „[[Raḥel|Řāḥél]] klaiousa *um ihre Kinder, und sie wollte sich nicht trösten lassen, denn sie sind nicht mehr*“ (*Matthäus* 2:18). Im Griechischen steht „ihre Kinder“ ohne „um“ direkt beim Verb, so wie man im Deutschen jemanden beweint.
+*Matthäus* zitiert [[Yirmeyahu|YiřməYāhū]], der dieses Verb gebraucht: „[[Raḥel|Řāḥél]] klaiousa *um ihre Kinder, und sie wollte sich nicht trösten lassen, denn sie sind nicht mehr*“ (*Matthäus* 2:18). Im Griechischen steht „ihre Kinder“ ohne „um“ direkt beim Verb, so wie man im Deutschen jemanden beweint.
 
 ### Um wen man weint
 

@@ -78,3 +78,5 @@ Das Volk, das denselben Namen trägt: die [[Qeni|Keniter]].
 
 7014 b · קַיִן
 G2535 · Κάϊν
+
+Nature : personne · peuple

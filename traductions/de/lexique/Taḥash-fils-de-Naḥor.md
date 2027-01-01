@@ -21,7 +21,7 @@ Er ist also der Neffe von [[ʾAvraham|ʾAvřāhām]] und der Onkel von [[Rivqah|
 
 Die Eltern: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], der Vater, und [[Reʾumah|Řəʾūmāh]], die Mutter.
 
-Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]] und [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Q
 ## Source
 
 8477 · תַּחַשׁ
+
+Nature : personne

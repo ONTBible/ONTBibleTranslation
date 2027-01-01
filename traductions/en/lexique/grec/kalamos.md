@@ -20,9 +20,9 @@ You can see it here. Soldiers put a *kalamos* in the right hand of [[Yeshuaʿ-de
 
 ### The qānèh
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*qānèh* / קָנֶה | *kalamos* / κάλαμος) in 8 of the 10 uses compared. This Hebrew word is just as flexible: the stem, and the surveyor's rod. [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees a man standing in the gate, “*the measuring reed*” in his hand (*Ezekiel* 40:3).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*qānèh* / קָנֶה | *kalamos* / κάλαμος) in 8 of the 10 uses compared. This Hebrew word is just as flexible: the stem, and the surveyor's rod. [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees a man standing in the gate, “*the measuring reed*” in his hand (*Ezekiel* 40:3).
 
-It is also the reed of [[Yeshaʿyahu|Yəshaʿyāhū]], whom *Matthew* quotes: “*He will not break a crushed* kalamon” (*Matthew* 12:20).
+It is also the reed of [[Yeshaʿyahu|YəshaʿYāhū]], whom *Matthew* quotes: “*He will not break a crushed* kalamon” (*Matthew* 12:20).
 
 ## How we know this
 

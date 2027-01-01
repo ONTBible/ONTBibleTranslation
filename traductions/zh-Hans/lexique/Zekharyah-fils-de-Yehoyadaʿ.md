@@ -1,4 +1,4 @@
-# Zəkhařyāh（泽桦尔雅¯°），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子
+# ZəkhařYāh（泽桦尔雅¯°），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子
 
 ## 读音
 
@@ -11,27 +11,27 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Zəkhařyāh* / זְכַרְיָה）（泽桦尔雅¯°）——*zākhař*（זָכַר），==记起==，加上 *Yāh*。==**YHWH** 记起了。==他的整个故事都装在这个动词里。==这个 **shém**（谢姆）== 和归来时代的那位 **nāvīʾ**（纳¯维¯′）相同，[[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]（纳¯维¯′·泽桦尔雅¯°）；也和 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的父亲、那位 **kohén**（科亥恩）相同，[[Zekharyah-père-de-Yoḥanan|Yōḥānān（约¯海¯纳¯恩）的父亲 Zəkhařyāh（泽桦尔雅¯°）]]。
+（*ZəkhařYāh* / זְכַרְיָה）（泽桦尔雅¯°）——*zākhař*（זָכַר），==记起==，加上 *Yāh*。==**YHWH** 记起了。==他的整个故事都装在这个动词里。==这个 **shém**（谢姆）== 和归来时代的那位 **nāvīʾ**（纳¯维¯′）相同，[[Zekharyah-le-naviʾ|nāvīʾ ZəkhařYāh]]（纳¯维¯′·泽桦尔雅¯°）；也和 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的父亲、那位 **kohén**（科亥恩）相同，[[Zekharyah-père-de-Yoḥanan|Yōḥānān（约¯海¯纳¯恩）的父亲 ZəkhařYāh（泽桦尔雅¯°）]]。
 
 ## 救过王的那个人的儿子
 
-Zəkhařyāh（泽桦尔雅¯°），[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）的儿子，那位 **kohén**（科亥恩）。他生活在流放以前很久，在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 [[Yōʾāsh]]（约¯阿¯什）王手下。
+ZəkhařYāh（泽桦尔雅¯°），[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）的儿子，那位 **kohén**（科亥恩）。他生活在流放以前很久，在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 [[Yōʾāsh]]（约¯阿¯什）王手下。
 
 他的父亲救过这位王。[[Yoʾash|Yōʾāsh]]（约¯阿¯什）还小的时候，王室的后代遭到屠杀，他在 **YHWH** 的殿里藏了六年；后来 [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂）立他作王（*列王纪下* 11；*历代志下* 22-23）。老 **kohén**（科亥恩）活着的时候，王做的都是正直的事（*历代志下* 24:2）。他一死，王就转身走了别的路（*历代志下* 24:15-18）。
 
 ## 穿上了 Řūaḥ（噜¯娅合）
 
-**YHWH** 差遣 **nəvīʾīm**（讷维¯以¯姆）去叫百姓回来，没有人听（*历代志下* 24:19）。于是==**ʾĔlohīm**（艾˘罗熙¯姆）的 **Řūaḥ**（噜¯娅合）穿在 Zəkhařyāh（泽桦尔雅¯°）身上==——用的是穿衣服的那个动词（*历代志下* 24:20）。他站在高过百姓的地方，对他们说：“**ʾĔlohīm**（艾˘罗熙¯姆）*这样说：你们为什么违背* **YHWH** *的命令？你们不会顺利的。因为你们离弃了* **YHWH**，*他也离弃你们。*”
+**YHWH** 差遣 **nəvīʾīm**（讷维¯以¯姆）去叫百姓回来，没有人听（*历代志下* 24:19）。于是==**ʾĔlohīm**（艾˘罗熙¯姆）的 **Řūaḥ**（噜¯娅合）穿在 ZəkhařYāh（泽桦尔雅¯°）身上==——用的是穿衣服的那个动词（*历代志下* 24:20）。他站在高过百姓的地方，对他们说：“**ʾĔlohīm**（艾˘罗熙¯姆）*这样说：你们为什么违背* **YHWH** *的命令？你们不会顺利的。因为你们离弃了* **YHWH**，*他也离弃你们。*”
 
 文本称他为 *ha-kohén*。可是他说话用的是 **nəvīʾīm**（讷维¯以¯姆）的那句老话，而叫他开口的，是穿在他身上的 **Řūaḥ**（噜¯娅合）：==论出身是 **kohén**（科亥恩），那一天却是 **nāvīʾ**（纳¯维¯′）的口==。
 
-人们照王的命令，==在 **YHWH** 殿的院子里==，用石头打死他（*历代志下* 24:21）。Zəkhařyāh（泽桦尔雅¯°）的父亲待王的那份 **ḥèsèd**（鹤赛德），王没有记起——*loʾ zākhař*（罗′·扎¯桦尔），==正是他名字里的那个动词==（*历代志下* 24:22）。他临死的时候说：“**YHWH** *会看见，也会追讨。*”
+人们照王的命令，==在 **YHWH** 殿的院子里==，用石头打死他（*历代志下* 24:21）。ZəkhařYāh（泽桦尔雅¯°）的父亲待王的那份 **ḥèsèd**（鹤赛德），王没有记起——*loʾ zākhař*（罗′·扎¯桦尔），==正是他名字里的那个动词==（*历代志下* 24:22）。他临死的时候说：“**YHWH** *会看见，也会追讨。*”
 
-## 从 Hèvèl（禾苇勒）的血到 Zəkhařyāh（泽桦尔雅¯°）的血
+## 从 Hèvèl（禾苇勒）的血到 ZəkhařYāh（泽桦尔雅¯°）的血
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）提到他的名字：==从 [[Hèvèl]]（禾苇勒）的血，直到 Zəkhařyāh（泽桦尔雅¯°）的血==，他是在祭坛和圣殿之间被杀的（*路加福音* 11:51）。*路加福音* 把他算在 **nəvīʾīm**（讷维¯以¯姆）里面，他们的血都要向这一代人追讨（*路加福音* 11:49-51）；他临死时说过：**YHWH** 会追讨。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）提到他的名字：==从 [[Hèvèl]]（禾苇勒）的血，直到 ZəkhařYāh（泽桦尔雅¯°）的血==，他是在祭坛和圣殿之间被杀的（*路加福音* 11:51）。*路加福音* 把他算在 **nəvīʾīm**（讷维¯以¯姆）里面，他们的血都要向这一代人追讨（*路加福音* 11:49-51）；他临死时说过：**YHWH** 会追讨。
 
-[[Mattityahu|Mattithyāhū]]（玛特提思雅¯胡¯）的 *bəsōřāh* 说到这位 **kohén**（科亥恩）被杀，称他为 [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（别咧赫雅¯°）*的儿子*——那是那位 **nāvīʾ**（纳¯维¯′）的父亲（*马太福音* 23:35）。==这可以有两种理解。==一种是把两个父亲弄混了。*路加福音* 没有写出父亲的名字，而被杀的地点正是 *历代志* 说的那个地方。另一种，说的是别的人。约瑟夫斯讲过，有一个撒迦利亚，“*巴录的儿子*”，在对罗马作战期间，被奋锐党人杀死在圣殿当中。
+[[Mattityahu|MattithYāhū]]（玛特提思雅¯胡¯）的 *bəsōřāh* 说到这位 **kohén**（科亥恩）被杀，称他为 [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]]（别咧赫雅¯°）*的儿子*——那是那位 **nāvīʾ**（纳¯维¯′）的父亲（*马太福音* 23:35）。==这可以有两种理解。==一种是把两个父亲弄混了。*路加福音* 没有写出父亲的名字，而被杀的地点正是 *历代志* 说的那个地方。另一种，说的是别的人。约瑟夫斯讲过，有一个撒迦利亚，“*巴录的儿子*”，在对罗马作战期间，被奋锐党人杀死在圣殿当中。
 
 ## 沸腾的血
 
@@ -41,13 +41,13 @@ Zəkhařyāh（泽桦尔雅¯°），[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyād
 
 *za-kha-RI-as*——重音在 *RI*。
 
-他的希腊文名字是（*Zakharias* / Ζαχαρίας）。希伯来文的末尾 *-yāh* 变成 *-ias*，可以跟着句子变。提到他的两节用的是同一个形式，*Zakhariou*，因为说的都是“Zəkhařyāh（泽桦尔雅¯°）的”血（*马太福音* 23:35；*路加福音* 11:51）。
+他的希腊文名字是（*Zakharias* / Ζαχαρίας）。希伯来文的末尾 *-yāh* 变成 *-ias*，可以跟着句子变。提到他的两节用的是同一个形式，*Zakhariou*，因为说的都是“ZəkhařYāh（泽桦尔雅¯°）的”血（*马太福音* 23:35；*路加福音* 11:51）。
 
 在希伯来文里，这个名字说的是 **YHWH** 记起了。到了希腊文里，就听不出来了。
 
 ## 另见
 
-叫同一个 **shém**（谢姆）的人：[[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]（纳¯维¯′·泽桦尔雅¯°），*马太福音* 给他写的就是这一位的父亲；[[Zekharyah-père-de-Yoḥanan|Yōḥānān（约¯海¯纳¯恩）的父亲 Zəkhařyāh（泽桦尔雅¯°）]]。
+叫同一个 **shém**（谢姆）的人：[[Zekharyah-le-naviʾ|nāvīʾ ZəkhařYāh]]（纳¯维¯′·泽桦尔雅¯°），*马太福音* 给他写的就是这一位的父亲；[[Zekharyah-père-de-Yoḥanan|Yōḥānān（约¯海¯纳¯恩）的父亲 ZəkhařYāh（泽桦尔雅¯°）]]。
 
 下令用石头打死他的王：[[Yōʾāsh]]（约¯阿¯什）。最早流的血：[[Hèvèl]]（禾苇勒）。提到他名字的：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。
 
@@ -55,23 +55,23 @@ Zəkhařyāh（泽桦尔雅¯°），[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyād
 
 另有 17 个人也叫这个名字。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ʿIddōʾ（依德多¯′）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
-- [[Zekharyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（泽桦尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（泽桦尔雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（泽桦尔雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（泽桦尔雅¯°），ʾĂmařyāh（阿˘玛尔雅¯°）的儿子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（泽桦尔雅¯°），Bévay（贝瓦伊）的儿子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（泽桦尔雅¯°），Pashḥūř（帕什户¯尔）的儿子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（泽桦尔雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（泽桦尔雅¯°），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（泽桦尔雅¯°），那个 Shilonī（席罗尼¯）的儿子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（泽桦尔雅¯°），庆典上的吹号人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh（泽桦尔雅¯°），nāvīʾ（纳¯维¯′）]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（泽桦尔雅¯°），ʾĂvī（阿˘维¯）的父亲]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（泽桦尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的父亲]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（泽桦尔雅¯°），圣殿工地的监督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ʿIddōʾ（依德多¯′）家族的 ZəkhařYāh（泽桦尔雅¯°）]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 ZəkhařYāh（泽桦尔雅¯°）]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 ZəkhařYāh（泽桦尔雅¯°）]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh（泽桦尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（泽桦尔雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（泽桦尔雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（泽桦尔雅¯°），ʾĂmařYāh（阿˘玛尔雅¯°）的儿子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（泽桦尔雅¯°），Bévay（贝瓦伊）的儿子]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh（泽桦尔雅¯°），Pashḥūř（帕什户¯尔）的儿子]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh（泽桦尔雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（泽桦尔雅¯°），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（泽桦尔雅¯°），那个 Shilonī（席罗尼¯）的儿子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（泽桦尔雅¯°），庆典上的吹号人]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh（泽桦尔雅¯°），nāvīʾ（纳¯维¯′）]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh（泽桦尔雅¯°），ʾĂvī（阿˘维¯）的父亲]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（泽桦尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的父亲]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（泽桦尔雅¯°），圣殿工地的监督]]
 
 ## 我们从哪里知道
 
@@ -87,3 +87,5 @@ Zəkhařyāh（泽桦尔雅¯°），[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyād
 G2197 · Ζαχαρίας
 
 希伯来文本提到他的名字一次（*历代志下* 24:20）。他和那位 **nāvīʾ** 同名，词典的编号是 2148。
+
+Nature : personne

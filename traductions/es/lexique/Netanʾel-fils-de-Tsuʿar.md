@@ -1,4 +1,4 @@
-# Nəthanʾél, hijo de Tsūʿāř
+# NəthanʾÉl, hijo de Tsūʿāř
 
 ## Pronunciación
 
@@ -11,19 +11,19 @@
 
 ## El **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל). El nombre significa «**ʾÉl** ha dado». Viene del verbo *nāthan*, dar.
+(*NəthanʾÉl* / נְתַנְאֵל). El nombre significa «**ʾÉl** ha dado». Viene del verbo *nāthan*, dar.
 
 ## El segundo día
 
-[[Mosheh|Moshèh]] ha derramado el aceite sobre el altar. Durante doce días, un jefe por día viene a traer una ofrenda. [[Naḥshon|Naḥshōn]], de la tribu de [[Yehudah|Yəhūdāh]], abre la serie. Nəthanʾél viene al día siguiente, en nombre de [[Yissakhar|Yissākhāř]] (*Números* 7:18).
+[[Mosheh|Moshèh]] ha derramado el aceite sobre el altar. Durante doce días, un jefe por día viene a traer una ofrenda. [[Naḥshon|Naḥshōn]], de la tribu de [[Yehudah|Yəhūdāh]], abre la serie. NəthanʾÉl viene al día siguiente, en nombre de [[Yissakhar|Yissākhāř]] (*Números* 7:18).
 
 Trae un plato de plata y una copa de plata, llenos de harina fina mezclada con aceite, y una pequeña copa de oro llena de incienso. Trae también animales. Los otros once traen exactamente lo mismo, y el texto vuelve a copiar la lista cada vez.
 
 ## Entre los primeros en partir
 
-Nəthanʾél ayudó primero a [[Mosheh|Moshèh]] a contar a los hombres de su tribu: son 54 400 (*Números* 1:29). En el campamento, levantan sus tiendas al oriente, al lado de [[Yehudah|Yəhūdāh]] (*Números* 2:5).
+NəthanʾÉl ayudó primero a [[Mosheh|Moshèh]] a contar a los hombres de su tribu: son 54 400 (*Números* 1:29). En el campamento, levantan sus tiendas al oriente, al lado de [[Yehudah|Yəhūdāh]] (*Números* 2:5).
 
-Ese lado parte siempre el primero. Cuando la nube se levanta y el pueblo deja el desierto de [[Sinai|Sīnay]], Nəthanʾél camina, pues, a la cabeza, justo detrás de la gente de [[Yehudah|Yəhūdāh]] (*Números* 10:15).
+Ese lado parte siempre el primero. Cuando la nube se levanta y el pueblo deja el desierto de [[Sinai|Sīnay]], NəthanʾÉl camina, pues, a la cabeza, justo detrás de la gente de [[Yehudah|Yəhūdāh]] (*Números* 10:15).
 
 ## Ver también
 
@@ -33,16 +33,16 @@ Su casa: [[Tsuʿar|Tsūʿāř]], su padre.
 
 Otras diez personas lo llevan.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél de Kana en Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la segunda familia de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, jefe bajo Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, hijo de Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, hijo de ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, hermano de Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén de la familia de Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén con la trompeta]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, músico en la fiesta de la muralla]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, padre del escriba Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la segunda familia de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, jefe bajo Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, hijo de Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, hijo de ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, hermano de KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén de la familia de Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén con la trompeta]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, músico en la fiesta de la muralla]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, padre del escriba ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Otras diez personas lo llevan.
 — · נְתַנְאֵל
 
 Varias personas llevan este nombre; el número 5417 es el de todas ellas.
+
+Nature : personne

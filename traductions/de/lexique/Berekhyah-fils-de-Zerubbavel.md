@@ -1,4 +1,4 @@
-# Bèřèkhyāh, Sohn von Zəřubbāvèl
+# BèřèkhYāh, Sohn von Zəřubbāvèl
 
 ## Aussprache
 
@@ -10,25 +10,25 @@
 
 ## Der **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה). Der Name bedeutet „Yāh segnet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה). Der Name bedeutet „Yāh segnet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## In der Mitte der fünf
 
-Die Kinder von [[Zerubbavel|Zəřubbāvèl]] werden in zwei Gruppen angegeben. Zuerst kommen zwei Söhne und ihre Schwester. Dann folgen fünf weitere Namen, getrennt gezählt: „*fünf*“, sagt das Ende des Verses (*1. Chronik* 3:20). Bèřèkhyāh ist der dritte dieser fünf. Der Text sagt nicht, warum man sie trennt. Sie hatten vielleicht eine andere Mutter. Zur selben Zeit lebt ein anderer [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], der Vater des **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Sacharja* 1:1).
+Die Kinder von [[Zerubbavel|Zəřubbāvèl]] werden in zwei Gruppen angegeben. Zuerst kommen zwei Söhne und ihre Schwester. Dann folgen fünf weitere Namen, getrennt gezählt: „*fünf*“, sagt das Ende des Verses (*1. Chronik* 3:20). BèřèkhYāh ist der dritte dieser fünf. Der Text sagt nicht, warum man sie trennt. Sie hatten vielleicht eine andere Mutter. Zur selben Zeit lebt ein anderer [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]], der Vater des **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Sacharja* 1:1).
 
 ## Siehe auch
 
 Das Haus: [[Zerubbavel|Zəřubbāvèl]], der Vater.
 
-Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] und [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Die Geschwister: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] und [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, Sohn von ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, Sohn von Məshézavʾél]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, Sohn von ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, Sohn von ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, Sohn von MəshézavʾÉl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, Sohn von ʿIddōʾ]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · בֶּרֶכְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1296 gehört ihnen allen.
+
+Nature : personne

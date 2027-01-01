@@ -13,9 +13,9 @@
 
 ## El más joven de los doce
 
-Qédmāh cierra la lista de los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:15). Después de él, el texto hace la cuenta: «*doce jefes, según sus pueblos*» (*Génesis* 25:16). La promesa hecha a [[ʾAvraham|ʾAvřāhām]] se ha cumplido (*Génesis* 17:20).
+Qédmāh cierra la lista de los hijos de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 25:15). Después de él, el texto hace la cuenta: «*doce jefes, según sus pueblos*» (*Génesis* 25:16). La promesa hecha a [[ʾAvraham|ʾAvřāhām]] se ha cumplido (*Génesis* 17:20).
 
-*1 Crónicas* 1:31 lo nombra también en último lugar, antes de concluir: «*Estos son los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]]*».
+*1 Crónicas* 1:31 lo nombra también en último lugar, antes de concluir: «*Estos son los hijos de [[Yishmaʿeʾl|YishmāʿÉʾl]]*».
 
 ## Ausente de la guerra
 
@@ -25,9 +25,9 @@ Tres hermanos van seguidos al final de la lista: [[Yetur|Yətūř]], [[Nafish|N�
 
 ## Ver también
 
-Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+Su casa: [[Yishmaʿeʾl|YishmāʿÉʾl]], su padre.
 
-Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾ
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

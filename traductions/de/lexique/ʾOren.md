@@ -16,13 +16,13 @@
 
 Man liest das Wort noch ein anderes Mal in der Bibel, für den Baum selbst. Ein Mann will Holz, um sich einen Gott zu machen: „*Er pflanzt einen ʾořèn, und der Regen lässt ihn wachsen*“ (*Jesaja* 44:14).
 
-Der Mann, der diesen Namen trägt, ist der dritte Sohn von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], im Stamm [[Yehudah|Yəhūdāh]] (*1. Chronik* 2:25). Über sein Leben weiß man nichts.
+Der Mann, der diesen Namen trägt, ist der dritte Sohn von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], im Stamm [[Yehudah|Yəhūdāh]] (*1. Chronik* 2:25). Über sein Leben weiß man nichts.
 
 ## Siehe auch
 
-Das Haus: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], der Vater.
+Das Haus: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], der Vater.
 
-Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-f
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

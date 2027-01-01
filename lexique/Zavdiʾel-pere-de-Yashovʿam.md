@@ -1,4 +1,4 @@
-# Zavdīʾél, père de Yāshovʿām
+# ZavdīʾÉl, père de Yāshovʿām
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Zavdīʾél* / זַבְדִּיאֵל) veut dire « mon cadeau est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
+(*ZavdīʾÉl* / זַבְדִּיאֵל) veut dire « mon cadeau est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le père du premier mois
 
-L'armée de [[Dawid|Dāwid]] est partagée en douze troupes. Chacune sert un mois, puis rentre chez elle. La première troupe, celle du premier mois, a pour chef [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], « *fils de Zavdīʾél* » (*1 Chroniques* 27:2). Elle compte 24 000 hommes. Zavdīʾél n'est connu que par ce fils. Le verset suivant ajoute que la famille descend de [[Perets-fils-de-Yehudah|Pèřèts]], un fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Dawid|Dāwid]] en descend aussi.
+L'armée de [[Dawid|Dāwid]] est partagée en douze troupes. Chacune sert un mois, puis rentre chez elle. La première troupe, celle du premier mois, a pour chef [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], « *fils de ZavdīʾÉl* » (*1 Chroniques* 27:2). Elle compte 24 000 hommes. ZavdīʾÉl n'est connu que par ce fils. Le verset suivant ajoute que la famille descend de [[Perets-fils-de-Yehudah|Pèřèts]], un fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Dawid|Dāwid]] en descend aussi.
 
 ## Voir aussi
 
@@ -23,7 +23,7 @@ Son fils : [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]].
 
 Une autre personne le porte.
 
-- [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél, fils de ha-Gədōlīm]]
+- [[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl, fils de ha-Gədōlīm]]
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · זַבְדִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 2068 est le leur à toutes.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 “To finish a job”, “to finish an oath”, “to finish the day”: (*teleutaō* / τελευτάω) is first of all to bring to an end. In the same way, the Greeks said “to finish one's life”. Then they dropped the word “life”, and “to finish” all by itself came to mean “to die”. English does something similar with “she passed away” or “his end is near”.
 
-A father comes to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*My daughter has just now* eteleutēsen” (*Matthew* 9:18). [[Kefaʾ|Kéfāʾ]] says of [[Dawid|Dāwid]] that he “eteleutēsen *and was buried*”, and that his tomb is still there (*Acts of the Apostles* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]], “teleutōn”, speaks of the departure of the sons of [[Yisraʾel|Yisřāʾél]], and gives orders about his bones (*Hebrews* 11:22).
+A father comes to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*My daughter has just now* eteleutēsen” (*Matthew* 9:18). [[Kefaʾ|Kéfāʾ]] says of [[Dawid|Dāwid]] that he “eteleutēsen *and was buried*”, and that his tomb is still there (*Acts of the Apostles* 2:29). [[Yosef-fils-de-Yaʿaqov|Yōséf]], “teleutōn”, speaks of the departure of the sons of [[Yisraʾel|YisřāʾÉl]], and gives orders about his bones (*Hebrews* 11:22).
 
 ### Hebrew says “die”
 

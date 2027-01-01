@@ -32,7 +32,7 @@ El salmo toma, pues, ==el nombre de la montaña del dios vecino==, y se lo da al
 
 ### El nombre que se canta lejos de ella
 
-El nombre no está ==ni una sola vez en la *Tōřāh*==. Vive en los salmos, en los **nəvīʾīm** — cuarenta y seis veces en [[Yeshaʿyahu|Yəshaʿyāhū]] — y en las *Lamentaciones*, donde vuelve quince veces sobre una ciudad en ruinas.
+El nombre no está ==ni una sola vez en la *Tōřāh*==. Vive en los salmos, en los **nəvīʾīm** — cuarenta y seis veces en [[Yeshaʿyahu|YəshaʿYāhū]] — y en las *Lamentaciones*, donde vuelve quince veces sobre una ciudad en ruinas.
 
 Y sobrevive al exilio como un canto que uno se niega a cantar: «*a orillas de los ríos de* [[Bāvèl]]… *llorábamos al acordarnos de Tsiyyōn*». Los vencedores piden: «*cántennos uno de los cantos de Tsiyyōn*» (*Salmos* 137:1-3).
 
@@ -64,3 +64,5 @@ El que la toma: [[Dāwid]]. Los que la tenían: los [[Yevousi|Yəvūsī]].
 
 6726 · צִיּוֹן
 G4622 · Σιών
+
+Nature : lieu

@@ -18,7 +18,7 @@ This name says whose son he is. He may also have had a name of his own, which th
 
 Bař-Talmay is one of the Twelve whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chooses to be with him and to send out to speak in his name. Three lists place him right after [[Filippos-l-un-des-Douze|Filippos]] (*Matthew* 10:3; *Mark* 3:18; *Luke* 6:14).
 
-The fourth list comes after [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has gone up to heaven. The eleven disciples who remain gather at [[Yerushalayim|Yəřūshālayim]], in the upper room. There, Bař-Talmay is named with [[Mattityahu|Mattithyāhū]] (*Acts of the Apostles* 1:13). No book reports a word or a deed of his.
+The fourth list comes after [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has gone up to heaven. The eleven disciples who remain gather at [[Yerushalayim|Yəřūshālayim]], in the upper room. There, Bař-Talmay is named with [[Mattityahu|MattithYāhū]] (*Acts of the Apostles* 1:13). No book reports a word or a deed of his.
 
 ## In Greek
 
@@ -41,3 +41,5 @@ G918 · Βαρθολομαῖος
 Langue : araméen
 
 The Hebrew letters given here write the Aramaic name that stands behind it.
+
+Nature : personne

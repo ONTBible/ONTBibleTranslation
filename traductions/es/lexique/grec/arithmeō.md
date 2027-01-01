@@ -15,7 +15,7 @@ Un jefe pasa revista a sus tropas y las cuenta. El que paga cuenta las monedas a
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo pone sobre todo para (*sāfař* / סָפַר | *arithmeō* / ἀριθμέω), 8 de los 14 usos. El hebreo *sāfař* dice contar, y también contar una historia. **YHWH** saca a [[ʾAvraham|ʾAvřām]] bajo el cielo: «*cuenta las estrellas, si puedes contarlas*» (*Génesis* 15:5).
 
-El Apocalipsis muestra «*una muchedumbre numerosa que nadie podía contar, de todo* **gōy**» (*Apocalipsis* 7:9). Justo antes, las tribus de [[Yisraʾel|Yisřāʾél]] se contaban a doce mil cada una.
+El Apocalipsis muestra «*una muchedumbre numerosa que nadie podía contar, de todo* **gōy**» (*Apocalipsis* 7:9). Justo antes, las tribus de [[Yisraʾel|YisřāʾÉl]] se contaban a doce mil cada una.
 
 ## Cómo lo sabemos
 

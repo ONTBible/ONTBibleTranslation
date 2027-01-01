@@ -13,7 +13,7 @@
 
 ## The king's guard
 
-The Pəléthī are never named alone. The text always says “*the [[Kereti|Kəřéthī]] and the Pəléthī*”. They are the soldiers attached to the person of [[Dawid|Dāwid]]. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] commands them (*2 Samuel* 8:18).
+The Pəléthī are never named alone. The text always says “*the [[Kereti|Kəřéthī]] and the Pəléthī*”. They are the soldiers attached to the person of [[Dawid|Dāwid]]. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] commands them (*2 Samuel* 8:18).
 
 Many ancient kings entrusted their guard to foreigners: such men depend on no tribe, only on the king. That is probably the case here.
 
@@ -27,7 +27,7 @@ And when [[Dawid|Dāwid]], very old, chooses his successor, they are the ones wh
 
 ## See also
 
-Their commander: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Their king: [[Dawid|Dāwid]].
+Their commander: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. Their king: [[Dawid|Dāwid]].
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Their commander: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Their king: [[Daw
 ## Source
 
 6432 · פְּלֵתִי
+
+Nature : peuple

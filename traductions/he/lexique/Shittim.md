@@ -45,3 +45,5 @@
 ## Source
 
 7851 · שִׁטִּים
+
+Nature : lieu

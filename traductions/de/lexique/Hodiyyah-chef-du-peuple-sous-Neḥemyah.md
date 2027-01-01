@@ -1,4 +1,4 @@
-# Hōdiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh
+# HōdiYYāh, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -9,21 +9,21 @@
 
 ## Der **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) bedeutet „mein Glanz ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) bedeutet „mein Glanz ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Außerhalb der Ləwiyyim
 
-Zwei [[Lewi|Ləwiyyim]] namens Hōdiyyāh haben die Verpflichtung schon besiegelt, wenn man zu den Oberhäuptern des Volkes kommt. Dieser hier ist der fünfzehnte dieser Oberhäupter, vor [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemia* 10:19 (10:18)).
+Zwei [[Lewi|Ləwiyyim]] namens HōdiYYāh haben die Verpflichtung schon besiegelt, wenn man zu den Oberhäuptern des Volkes kommt. Dieser hier ist der fünfzehnte dieser Oberhäupter, vor [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemia* 10:19 (10:18)).
 
-Seine beiden Nachbarn tragen Namen von Familien, die aus [[Bavel|Bāvèl]] zurückgekehrt sind. Er nicht: Bei der ersten Rückkehr wird im Volk keine Familie Hōdiyyāh gezählt. Es ist also wohl sein eigener Name.
+Seine beiden Nachbarn tragen Namen von Familien, die aus [[Bavel|Bāvèl]] zurückgekehrt sind. Er nicht: Bei der ersten Rückkehr wird im Volk keine Familie HōdiYYāh gezählt. Es ist also wohl sein eigener Name.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī, zusammen mit Bənīnū genannt]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, der die tōřāh erklärt]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, Schwester von Naḥam]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī, zusammen mit Bənīnū genannt]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, der die tōřāh erklärt]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, Schwester von Naḥam]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Drei weitere Personen tragen ihn.
 — · הוֹדִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1941 gehört ihnen allen.
+
+Nature : personne

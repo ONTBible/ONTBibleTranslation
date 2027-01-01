@@ -15,9 +15,9 @@
 
 ## Der Ort
 
-Es liegt ==östlich vom [[Yařdén]]==, im [[Gilʿād]], an der Grenze zwischen Gad und [[Menashsheh|Mənashshèh]] (*Josua* 13:26, 30). Auf dem Rückweg liegt es zwischen dem Steinhaufen, der mit [[Lāvān]] errichtet wurde, und der Furt von [[Peniʾel|Pənīʾél]]: ==zuerst die **malʾākhīm**, danach der **ʾīsh** der Nacht==.
+Es liegt ==östlich vom [[Yařdén]]==, im [[Gilʿād]], an der Grenze zwischen Gad und [[Menashsheh|Mənashshèh]] (*Josua* 13:26, 30). Auf dem Rückweg liegt es zwischen dem Steinhaufen, der mit [[Lāvān]] errichtet wurde, und der Furt von [[Peniʾel|PənīʾÉl]]: ==zuerst die **malʾākhīm**, danach der **ʾīsh** der Nacht==.
 
-==Man weiß nicht sicher, wo es war.== Zwei Archäologen, Israel Finkelstein und Tallay Ornan, haben 2024 einen Hügel in Jordanien vorgeschlagen, Tall adh-Dhahab al-Gharbi. Ein anderer, kleinerer Hügel erhebt sich ganz in der Nähe; das wäre [[Peniʾel|Pənīʾél]]. Auf dem ersten hat man Steinblöcke mit eingeritzten Bildern gefunden: einen Löwen, eine Palme, Leierspieler. Sie sehen darin die Residenz eines Königs von [[Yisraʾel|Yisřāʾél]], im 8. Jahrhundert vor unserer Zeitrechnung.
+==Man weiß nicht sicher, wo es war.== Zwei Archäologen, Israel Finkelstein und Tallay Ornan, haben 2024 einen Hügel in Jordanien vorgeschlagen, Tall adh-Dhahab al-Gharbi. Ein anderer, kleinerer Hügel erhebt sich ganz in der Nähe; das wäre [[Peniʾel|PənīʾÉl]]. Auf dem ersten hat man Steinblöcke mit eingeritzten Bildern gefunden: einen Löwen, eine Palme, Leierspieler. Sie sehen darin die Residenz eines Königs von [[Yisraʾel|YisřāʾÉl]], im 8. Jahrhundert vor unserer Zeitrechnung.
 
 ## Was das Korpus daraus macht
 
@@ -33,7 +33,7 @@ Später, unter [[Shelomoh|Shəlomoh]], ist die Stadt der Sitz eines seiner zwöl
 
 Der, der den Ort benennt: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-Die Stationen derselben Rückkehr: der Steinhaufen von [[Lāvān]], dann die Furt von [[Peniʾel|Pənīʾél]].
+Die Stationen derselben Rückkehr: der Steinhaufen von [[Lāvān]], dann die Furt von [[Peniʾel|PənīʾÉl]].
 
 Wer sich dorthin flüchtet: [[Dāwid]], auf der Flucht vor [[ʾAvshālōm]].
 
@@ -46,3 +46,5 @@ Wer sich dorthin flüchtet: [[Dāwid]], auf der Flucht vor [[ʾAvshālōm]].
 ## Source
 
 4266 · מַחֲנַיִם
+
+Nature : lieu

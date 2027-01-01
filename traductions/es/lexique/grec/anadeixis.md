@@ -10,7 +10,7 @@
 
 Entre los griegos, hay un día en que la elección de un magistrado se proclama ante todos. Ese momento se llama (*anadeixis* / ἀνάδειξις). La palabra sirve también para la ceremonia de una coronación y para la dedicación de un templo.
 
-[[Loukas|Lūqās]] la usa una vez, para [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], que acaba de nacer unas líneas más arriba. El niño crece, «*y estuvo en los desiertos hasta el día de su* anadeixis *ante* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 1:80).
+[[Loukas|Lūqās]] la usa una vez, para [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], que acaba de nacer unas líneas más arriba. El niño crece, «*y estuvo en los desiertos hasta el día de su* anadeixis *ante* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 1:80).
 
 Se puede entender simplemente el día en que se muestra. Se puede entender algo más: el día en que es presentado al pueblo, como alguien que asume un cargo.
 

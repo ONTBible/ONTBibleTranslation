@@ -1,4 +1,4 @@
-# ʿĂzařʾél, Musiker beim Fest der Mauer
+# ʿĂzařʾÉl, Musiker beim Fest der Mauer
 
 ## Aussprache
 
@@ -10,25 +10,25 @@
 
 ## Der **Shém**
 
-(*ʿĂzařʾél* / עֲזַרְאֵל) bedeutet „**ʾÉl** hat geholfen“. **ʾÉl** ist ein Name Gottes.
+(*ʿĂzařʾÉl* / עֲזַרְאֵל) bedeutet „**ʾÉl** hat geholfen“. **ʾÉl** ist ein Name Gottes.
 
 ## Die Instrumente von Dāwid
 
-ʿĂzařʾél ist einer der acht Musiker des ersten Zuges, an dem Tag, an dem man die Mauer von [[Yerushalayim|Yəřūshālayim]] feiert. Sie spielen „*mit den Gesangsinstrumenten von [[Dawid|Dāwid]]*“ (*Nehemia* 12:36). [[Dawid|Dāwid]] ist seit mehr als fünfhundert Jahren tot. Gemeint sind wohl Instrumente wie seine: Zimbeln, Harfen und Leiern werden am Anfang des Festes genannt (*Nehemia* 12:27).
+ʿĂzařʾÉl ist einer der acht Musiker des ersten Zuges, an dem Tag, an dem man die Mauer von [[Yerushalayim|Yəřūshālayim]] feiert. Sie spielen „*mit den Gesangsinstrumenten von [[Dawid|Dāwid]]*“ (*Nehemia* 12:36). [[Dawid|Dāwid]] ist seit mehr als fünfhundert Jahren tot. Gemeint sind wohl Instrumente wie seine: Zimbeln, Harfen und Leiern werden am Anfang des Festes genannt (*Nehemia* 12:27).
 
 ## Siehe auch
 
 Das Haus: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], der Vater.
 
-Die Brüder: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Die Brüder: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél aus der zweiten Familie von Bānī]]
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél, Qořḥī, nach Tsīqəlag gekommen]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél, Sohn von Yəřoḥām]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾÉl aus der zweiten Familie von Bānī]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl, Qořḥī, nach Tsīqəlag gekommen]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl, Sohn von Yəřoḥām]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · עֲזַרְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5832 gehört ihnen allen.
+
+Nature : personne

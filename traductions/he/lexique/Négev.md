@@ -40,3 +40,5 @@
 ## Source
 
 5045 · נֶגֶב
+
+Nature : lieu

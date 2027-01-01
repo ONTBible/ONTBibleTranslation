@@ -26,3 +26,5 @@ Entre *Esdras* et *Néhémie*, beaucoup de noms de la liste du retour s'écriven
 ## Source
 
 2709 · חֲקוּפָא
+
+Nature : personne

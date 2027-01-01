@@ -56,7 +56,7 @@ El origen: «*¿No es él tu padre? Él es quien te hizo*» (Deuteronomio 32:6).
 
 ## Formes
 
-ʾav · ʾavi · ʾavot · ʾavotekha · ʾav hamon goyim
+ʾav · ʾavi · ʾav hamon goyim
 
 ## Source
 

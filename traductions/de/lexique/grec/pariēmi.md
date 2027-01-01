@@ -10,7 +10,7 @@
 
 Ein Vogel lässt die Flügel am Körper herabsinken, ein Faden hängt bis zum Boden. Das Verb (*pariēmi* / παρίημι) meint diese Geste: ==an der Seite herabfallen lassen==. Von da aus heißt es: beiseitelassen, vernachlässigen.
 
-Der Brief an die Hebräer spricht von Händen, die man hat sinken lassen, weil die Kraft zu Ende ist: „*Richtet die* pareimenas *Hände und die erschlafften Knie wieder auf*“ (*Hebräer* 12:12). Das Bild steht schon bei [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Stärkt die schwachen Hände*“ (*Jesaja* 35:3).
+Der Brief an die Hebräer spricht von Händen, die man hat sinken lassen, weil die Kraft zu Ende ist: „*Richtet die* pareimenas *Hände und die erschlafften Knie wieder auf*“ (*Hebräer* 12:12). Das Bild steht schon bei [[Yeshaʿyahu|YəshaʿYāhū]]: „*Stärkt die schwachen Hände*“ (*Jesaja* 35:3).
 
 Die andere Bedeutung liest man bei *Lukas*. Man hätte das eine tun müssen „*und das andere nicht* pareinai“ (*Lukas* 11:42), es nicht unterlassen. Diese Form schreibt sich wie die des Verbs *pareimi*, „da sein“; nur der Satz unterscheidet sie.
 

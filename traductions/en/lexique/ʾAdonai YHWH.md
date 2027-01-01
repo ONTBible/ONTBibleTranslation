@@ -40,7 +40,7 @@ The first time is the night of a promise. [[ʾAvřām]] has no child. He answers
 
 *ʾĂdonāy* comes from the servant's word, *ʾādōn*, the master. Your own master is someone you can ask: what will you give me? [[ʾAvram|ʾAvřām]] questions him, and he does not walk away.
 
-## The voice of Yəḥèzqéʾl
+## The voice of YəḥèzqÉʾl
 
 More than two thirds of the uses are in a single book: 217 times in *Ezekiel*. Most often, the **nāvīʾ** opens like this: *koh ʾāmař **ʾĂdonāy** **YHWH***, “thus speaks **ʾĂdonāy** **YHWH**”. The formula comes back there 122 times.
 

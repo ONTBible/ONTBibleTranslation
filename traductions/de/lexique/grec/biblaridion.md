@@ -13,7 +13,7 @@ Eine kleine Rolle, die ein Mann essen wird: Das ist der (*biblaridion* / βιβ�
 
 Ein mächtiger **malʾākh** steigt aus den **shāmayim** herab. Er hat einen Fuß auf dem Meer, den anderen auf der **ʾèřèts** und „*in seiner Hand einen geöffneten* biblaridion“ (*Offenbarung* 10:2). Der, der die Vision erzählt, bittet ihn darum. Der **malʾākh** antwortet: „*Nimm und verschling ihn. Deinem Bauch wird er bitter sein, aber in deinem Mund wird er süß sein wie Honig*“ (*Offenbarung* 10:9). Der Mann isst ihn, und genau so kommt es.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] hatte einen ähnlichen Auftrag bekommen: eine *məgillāh* (מְגִלָּה) zu essen, eine Rolle, bevor er zum Haus von [[Yisraʾel|Yisřāʾél]] spricht. Auch in seinem Mund war sie süß wie Honig (*Ezechiel* 3:3). Von Bitterkeit spricht jener Vers nicht.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] hatte einen ähnlichen Auftrag bekommen: eine *məgillāh* (מְגִלָּה) zu essen, eine Rolle, bevor er zum Haus von [[Yisraʾel|YisřāʾÉl]] spricht. Auch in seinem Mund war sie süß wie Honig (*Ezechiel* 3:3). Von Bitterkeit spricht jener Vers nicht.
 
 ## Woher wir das wissen
 

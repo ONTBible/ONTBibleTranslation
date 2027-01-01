@@ -23,3 +23,5 @@ The leader of the synagogue is angry. The Shabbāth is the day when people stop 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

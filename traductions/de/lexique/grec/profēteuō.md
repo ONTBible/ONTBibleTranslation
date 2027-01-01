@@ -16,7 +16,7 @@ Das deutsche „prophezeien“ lässt an die Zukunft denken. Das Verb kann bis d
 
 ### Das Verb des nāvīʾ
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 64 von 67 Stellen (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω) wieder, das Verb des **nāvīʾ**. In der Wüste lässt sich die **Řūaḥ** auf siebzig Älteste nieder, und sie beginnen, als **nəvīʾīm** zu handeln (*Numeri* 11:25). ==Zuerst kommt die **Řūaḥ**, dann folgt das Wort.== Auch die Ankündigung von [[Yoʾel|Yōʾél]] hält diese Reihenfolge ein: „*Ich werde von meiner* **Řūaḥ** *ausgießen über allen* **bāsāř**, *und eure Söhne und eure Töchter* profēteusousin“ (*Apostelgeschichte* 2:17).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 64 von 67 Stellen (*nāvāʾ* / נָבָא | *profēteuō* / προφητεύω) wieder, das Verb des **nāvīʾ**. In der Wüste lässt sich die **Řūaḥ** auf siebzig Älteste nieder, und sie beginnen, als **nəvīʾīm** zu handeln (*Numeri* 11:25). ==Zuerst kommt die **Řūaḥ**, dann folgt das Wort.== Auch die Ankündigung von [[Yoʾel|YōʾÉl]] hält diese Reihenfolge ein: „*Ich werde von meiner* **Řūaḥ** *ausgießen über allen* **bāsāř**, *und eure Söhne und eure Töchter* profēteusousin“ (*Apostelgeschichte* 2:17).
 
 ### Ohne es zu wissen, oder zum Spott
 

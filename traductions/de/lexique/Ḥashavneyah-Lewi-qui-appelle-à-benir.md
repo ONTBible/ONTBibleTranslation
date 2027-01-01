@@ -1,4 +1,4 @@
-# Ḥăshavnəyāh, Léwī, der zum Segnen aufruft
+# ḤăshavnəYāh, Léwī, der zum Segnen aufruft
 
 ## Aussprache
 
@@ -12,19 +12,19 @@
 
 ## Der **Shém**
 
-(*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) bedeutet vielleicht „Gedanke von Yāh“, von *ḥāshav*, denken, rechnen. Yāh ist eine Kurzform von **YHWH**.
+(*ḤăshavnəYāh* / חֲשַׁבְנְיָה) bedeutet vielleicht „Gedanke von Yāh“, von *ḥāshav*, denken, rechnen. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein langes Gebet
 
-Ḥăshavnəyāh ist der vierte der acht [[Lewi|Ləwiyyim]], die zum Volk sagen: „*Steht auf, segnet **YHWH**, euren Gott*“ (*Nehemia* 9:5). Das Gebet, das folgt, füllt den ganzen Rest des Kapitels. Es beginnt bei Himmel und Erde, geht über [[ʾAvraham|ʾAvřāhām]] und den Auszug aus [[Mitsrayim|Mitsřayim]] und endet in der Gegenwart: „*Siehe, wir sind heute Knechte*“ (*Nehemia* 9:36).
+ḤăshavnəYāh ist der vierte der acht [[Lewi|Ləwiyyim]], die zum Volk sagen: „*Steht auf, segnet **YHWH**, euren Gott*“ (*Nehemia* 9:5). Das Gebet, das folgt, füllt den ganzen Rest des Kapitels. Es beginnt bei Himmel und Erde, geht über [[ʾAvraham|ʾAvřāhām]] und den Auszug aus [[Mitsrayim|Mitsřayim]] und endet in der Gegenwart: „*Siehe, wir sind heute Knechte*“ (*Nehemia* 9:36).
 
-Man weiß nicht, welcher der acht es spricht und ob sie es gemeinsam sagen. Der andere [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] ist der Vater eines Mannes, der die Mauer ausgebessert hat.
+Man weiß nicht, welcher der acht es spricht und ob sie es gemeinsam sagen. Der andere [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]] ist der Vater eines Mannes, der die Mauer ausgebessert hat.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh, Vater von Ḥattūsh]]
+- [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh, Vater von Ḥattūsh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · חֲשַׁבְנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2813 gehört ihnen allen.
+
+Nature : personne

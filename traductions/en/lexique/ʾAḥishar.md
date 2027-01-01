@@ -27,3 +27,5 @@ In the list, almost all the men have their father's name. ʾĂḥīshāř does n
 ## Source
 
 301 · אֲחִישָׁר
+
+Nature : personne

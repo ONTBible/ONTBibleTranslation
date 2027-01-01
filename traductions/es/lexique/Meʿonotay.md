@@ -14,11 +14,11 @@
 
 ## Un nombre sin padre
 
-El versículo 13 dice: «*los hijos de [[ʿOtniʾel|ʿOthnīʾél]]: [[Ḥatat|Ḥăthath]]*». El versículo 14 prosigue: «*y Məʿōnothay engendró a [[ʿOfrah|ʿOfřāh]]*» (*1 Crónicas* 4:14). ¿De dónde sale Məʿōnothay? Quizá sea un segundo hijo de [[ʿOtniʾel|ʿOthnīʾél]], olvidado en el versículo anterior. El hebreo escribe, además, «los hijos», en plural, y solo nombra a uno. También puede ser hijo de [[Ḥatat|Ḥăthath]]. El texto no lo dice.
+El versículo 13 dice: «*los hijos de [[ʿOtniʾel|ʿOthnīʾÉl]]: [[Ḥatat|Ḥăthath]]*». El versículo 14 prosigue: «*y Məʿōnothay engendró a [[ʿOfrah|ʿOfřāh]]*» (*1 Crónicas* 4:14). ¿De dónde sale Məʿōnothay? Quizá sea un segundo hijo de [[ʿOtniʾel|ʿOthnīʾÉl]], olvidado en el versículo anterior. El hebreo escribe, además, «los hijos», en plural, y solo nombra a uno. También puede ser hijo de [[Ḥatat|Ḥăthath]]. El texto no lo dice.
 
 ## Ver también
 
-Su casa: [[ʿOtniʾel|ʿOthnīʾél]], su padre.
+Su casa: [[ʿOtniʾel|ʿOthnīʾÉl]], su padre.
 
 Su hermano: [[Ḥatat|Ḥăthath]].
 
@@ -33,3 +33,5 @@ Su hijo: [[ʿOfrah|ʿOfřāh]].
 ## Source
 
 4587 · מְעוֹנֹתַי
+
+Nature : personne

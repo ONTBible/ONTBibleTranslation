@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, son of ʾÉhūd
+# ʾĂḥiYYāh, son of ʾÉhūd
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). The name means “brother of *Yāh*”. *Yāh* is a short form of **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). The name means “brother of *Yāh*”. *Yāh* is a short form of **YHWH**.
 
 ## A family that changes towns
 
 *1 Chronicles* 8 draws up the list of the families of the tribe of [[Binyamin|Binyāmin]]. The family of [[ʾEḥud|ʾÉḥūd]] lives in [[Gevaʿ|Gèvaʿ]]. Then it has to leave: it is taken away to [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]], and the text does not say who forces it to go (*1 Chronicles* 8:6).
 
-ʾĂḥiyyāh is named just after, between [[Naʿaman-fils-d-ʾEhud|Naʿămān]] and [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Chronicles* 8:7). The text says nothing else about him.
+ʾĂḥiYYāh is named just after, between [[Naʿaman-fils-d-ʾEhud|Naʿămān]] and [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Chronicles* 8:7). The text says nothing else about him.
 
 ## See also
 
@@ -29,14 +29,14 @@ Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[Geraʾ-fils-d-ʾEhud|Géřā�
 
 Eight other people bear it.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh of Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, leader of the people under Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, son of ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, son of Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, keeper of the treasuries]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, the Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, father of Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe of Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh of Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, leader of the people under NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, son of ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, son of YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, keeper of the treasuries]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, the Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, father of Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe of Shəlomoh]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eight other people bear it.
 — · אֲחִיָּה
 
 Several people bear this name; the number 281 belongs to all of them.
+
+Nature : personne

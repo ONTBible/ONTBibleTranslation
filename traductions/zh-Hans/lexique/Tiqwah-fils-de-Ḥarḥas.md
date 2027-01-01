@@ -28,7 +28,7 @@ Tiqwāh（提刻娃¯°）是 [[Shallum-fils-de-Tiqwah|Shallum]]（沙勒鲁姆�
 
 另有一个人也叫这个名字。
 
-- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh（提刻娃¯°），Yaḥzəyāh（雅合泽雅¯°）的父亲]]
+- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh（提刻娃¯°），YaḥzəYāh（雅合泽雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@ Tiqwāh（提刻娃¯°）是 [[Shallum-fils-de-Tiqwah|Shallum]]（沙勒鲁姆�
 — · תִּקְוָה
 
 叫这个名字的不止一个人；编号 8616 是他们共用的。
+
+Nature : personne

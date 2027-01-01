@@ -8,7 +8,7 @@
 
 To dare, in Greek, is *tolmaō*. With *apo* in front, (*apotolmaō* / ἀποτολμάω) says that you dare all the way, that you take the plunge.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] has two witnesses speak, one after the other. [[Mosheh|Moshèh]] first. Then: “[[Yeshaʿyahu|Yəshaʿyāhū]] *dares, and he says: I was found by those who were not looking for me*” (*Romans* 10:20). The sentence comes from *Isaiah* 65:1, where the Hebrew then speaks of a **gōy** that was not called by the **shém** of the one who is speaking.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has two witnesses speak, one after the other. [[Mosheh|Moshèh]] first. Then: “[[Yeshaʿyahu|YəshaʿYāhū]] *dares, and he says: I was found by those who were not looking for me*” (*Romans* 10:20). The sentence comes from *Isaiah* 65:1, where the Hebrew then speaks of a **gōy** that was not called by the **shém** of the one who is speaking.
 
 ## How we know this
 

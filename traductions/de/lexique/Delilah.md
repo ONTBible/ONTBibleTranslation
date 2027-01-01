@@ -44,3 +44,5 @@ Der, den sie ausliefert: [[Shimshōn]]. Die, die sie bezahlen: die [[Pelishtim|P
 ## Source
 
 1807 · דְּלִילָה
+
+Nature : personne

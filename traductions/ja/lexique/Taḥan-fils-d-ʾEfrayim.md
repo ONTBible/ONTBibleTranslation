@@ -41,3 +41,5 @@ Taḥan（タʿハン）は、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷ�
 — · תַּחַן
 
 この名を持つ人は何人もいます。8465番は、その全員に共通の番号です。
+
+Nature : personne

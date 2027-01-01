@@ -66,3 +66,5 @@ Otras tres personas lo llevan.
 G2383 · Ἰάϊρος
 
 Los diccionarios ponen este nombre bajo el número 2971: seis de sus nueve usos son Yāʾīř hijo de Mənashshèh. El jefe de sinagoga no aparece en ningún versículo hebreo; solo nos llega por el griego, Ἰάϊρος. La identificación con *Yāʾīř* es la lectura ordinaria, pero el griego no distingue la alef de la ayin, y *Yāʿīř*, él despertará, sigue siendo posible.
+
+Nature : personne

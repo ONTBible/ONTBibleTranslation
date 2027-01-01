@@ -21,23 +21,23 @@ La palabra *zəvul*, la elevación, la morada alta, es también hebrea: es la de
 
 El texto la introduce con una gradación: ==como si fuera poca cosa== seguir las faltas de [[Yarovʿam|Yāřovʿām]], [[ʾAḥʾāv]] toma por mujer a ʾĪzèvèl, hija de [[ʾEtbaʿal|ʾÈthbaʿal]], rey de la gente de [[Tsīdon]] — y se pone a servir a [[Baʿal]]. ==El matrimonio es la etapa siguiente.==
 
-No lleva la corona, y lo tiene casi todo en su mano. Elimina a los **nəvīʾīm** de **YHWH**; el administrador [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] esconde a cien, de cincuenta en cincuenta, en una cueva, con pan y agua. Cuatrocientos cincuenta **nəvīʾīm** de [[Baʿal]], y cuatrocientos de la [[ʾĂshéřāh]] ==que comen a su mesa==.
+No lleva la corona, y lo tiene casi todo en su mano. Elimina a los **nəvīʾīm** de **YHWH**; el administrador [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] esconde a cien, de cincuenta en cincuenta, en una cueva, con pan y agua. Cuatrocientos cincuenta **nəvīʾīm** de [[Baʿal]], y cuatrocientos de la [[ʾĂshéřāh]] ==que comen a su mesa==.
 
-Después del [[Kařmèl]], envía un solo mensaje a [[ʾÉliyyāhū]]: «Que los **ʾĕlohīm** me hagan esto, y más aún, si mañana a esta hora no hago de tu **nèfèsh** lo que ha sido de la de ellos». El hombre que se mantuvo solo ante cuatrocientos cincuenta ==huye ante una frase==, y camina hasta [[Ḥořév]].
+Después del [[Kařmèl]], envía un solo mensaje a [[ʾÉliYYāhū]]: «Que los **ʾĕlohīm** me hagan esto, y más aún, si mañana a esta hora no hago de tu **nèfèsh** lo que ha sido de la de ellos». El hombre que se mantuvo solo ante cuatrocientos cincuenta ==huye ante una frase==, y camina hasta [[Ḥořév]].
 
-La viña de [[Navot|Nāvōth]] la muestra en acción. [[ʾAḥʾav|ʾAḥʾāv]] está enfurruñado en su cama; ella se levanta: «¿Eres tú quien ejerce ahora la **məlūkhāh** sobre [[Yisraʾel|Yisřāʾél]]?». Escribe cartas ==en nombre del rey==, las sella ==con su sello==, ordena un ayuno, coloca a dos falsos testigos. Acusan a [[Navot|Nāvōth]] de haber hecho *bāřakh* sobre **ʾĔlohīm** y sobre el rey: el verbo que dota, puesto por eufemismo ==allí donde se quiere decir maldecir==, para no escribirlo. A [[Navot|Nāvōth]] lo lapidan fuera de la ciudad. Ella vuelve: «Levántate, toma posesión de la viña: ==[[Navot|Nāvōth]] ya no está vivo, ha muerto==».
+La viña de [[Navot|Nāvōth]] la muestra en acción. [[ʾAḥʾav|ʾAḥʾāv]] está enfurruñado en su cama; ella se levanta: «¿Eres tú quien ejerce ahora la **məlūkhāh** sobre [[Yisraʾel|YisřāʾÉl]]?». Escribe cartas ==en nombre del rey==, las sella ==con su sello==, ordena un ayuno, coloca a dos falsos testigos. Acusan a [[Navot|Nāvōth]] de haber hecho *bāřakh* sobre **ʾĔlohīm** y sobre el rey: el verbo que dota, puesto por eufemismo ==allí donde se quiere decir maldecir==, para no escribirlo. A [[Navot|Nāvōth]] lo lapidan fuera de la ciudad. Ella vuelve: «Levántate, toma posesión de la viña: ==[[Navot|Nāvōth]] ya no está vivo, ha muerto==».
 
 Luego viene [[Yéhūʾ]]. Ella se entera, se pinta los ojos, adorna su cabeza y se pone ==en la ventana==. Cuando él pasa la puerta, le lanza: «*hă-shālōm*, [[Zimri-melekh-pendant-sept-jours|Zimřī]], ¿asesino de tu señor?» — [[Zimri-melekh-pendant-sept-jours|Zimřī]] había matado a su rey y solo había reinado siete días. Llama al usurpador con el nombre de un usurpador de una semana.
 
 «¿Quién está conmigo?», pregunta [[Yehuʾ|Yéhūʾ]]. Dos o tres eunucos se asoman. «Tírenla». Él entra a comer y a beber, y luego cambia de idea: entiérrenla, ==es hija de rey==. Ya no encuentran más que el cráneo, los pies y las palmas de las manos.
 
-El relato se cierra sobre su nombre. Su cuerpo será como estiércol en el campo de [[Yizreʿeʾl|Yizřəʿèʾl]], ==de modo que ya no se pueda decir: es ʾĪzèvèl==. Un **shém** que ya no puede posarse sobre nada.
+El relato se cierra sobre su nombre. Su cuerpo será como estiércol en el campo de [[Yizreʿeʾl|YizřəʿÈʾl]], ==de modo que ya no se pueda decir: es ʾĪzèvèl==. Un **shém** que ya no puede posarse sobre nada.
 
 En el *Maḥăzéh Yōḥānān*, el nombre vuelve como una figura. En la ciudad de [[Thuateira|Thuateira]], ==una mujer se dice *profētis*== — en hebreo *nəvīʾāh*, **nāvīʾ** en femenino. Extravía a los servidores, y el texto la llama ʾĪzèvèl (*Apocalipsis* 2:20).
 
 ## Ver también
 
-Su padre: [[ʾEtbaʿal|ʾÈthbaʿal]]. Su esposo: [[ʾAḥʾāv]]. De la casa de su esposo: [[ʿAtalyah|ʿĂthalyāh]] — el texto no dice que sea hija suya. Aquellos a quienes persigue: [[ʾÉliyyāhū]], [[Navot|Nāvōth]]. El que la hace caer: [[Yéhūʾ]].
+Su padre: [[ʾEtbaʿal|ʾÈthbaʿal]]. Su esposo: [[ʾAḥʾāv]]. De la casa de su esposo: [[ʿAtalyah|ʿĂthalYāh]] — el texto no dice que sea hija suya. Aquellos a quienes persigue: [[ʾÉliYYāhū]], [[Navot|Nāvōth]]. El que la hace caer: [[Yéhūʾ]].
 
 Los dioses a los que sirve: [[Baʿal]], [[ʾĂshéřāh]].
 
@@ -55,3 +55,5 @@ Los dioses a los que sirve: [[Baʿal]], [[ʾĂshéřāh]].
 ## Source
 
 348 · אִיזֶבֶל
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay de la familia de Zattūʾ
+# ʾÈlYōʿénay de la familia de Zattūʾ
 
 ## Pronunciación
 
@@ -9,21 +9,21 @@
 
 ## El **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos».
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos».
 
 ## A la cabeza de los suyos
 
-La familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] contaba 945 hombres en el primer regreso de [[Bavel|Bāvèl]] (*Esdras* 2:8). A seis de ellos se los señala más tarde porque se casaron con extranjeras. ʾÈlyōʿénay es el primero nombrado (*Esdras* 10:27). Unas líneas más arriba, otro [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] está en el mismo caso. Aquel es un **kohén**, un hombre que sirve en el santuario (*Esdras* 10:22). Nada une a los dos hombres, salvo su nombre y su matrimonio.
+La familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] contaba 945 hombres en el primer regreso de [[Bavel|Bāvèl]] (*Esdras* 2:8). A seis de ellos se los señala más tarde porque se casaron con extranjeras. ʾÈlYōʿénay es el primero nombrado (*Esdras* 10:27). Unas líneas más arriba, otro [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]] está en el mismo caso. Aquel es un **kohén**, un hombre que sirve en el santuario (*Esdras* 10:22). Nada une a los dos hombres, salvo su nombre y su matrimonio.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay de la tribu de Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, hijo de Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, hijo de Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, trompetista en la fiesta]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén de la familia de Pashḥūř]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay de la tribu de Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, hijo de Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, hijo de NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, trompetista en la fiesta]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén de la familia de Pashḥūř]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras cinco personas lo llevan.
 — · אֶלְיוֹעֵינַי
 
 Varias personas llevan este nombre; el número 454 es el de todas ellas.
+
+Nature : personne

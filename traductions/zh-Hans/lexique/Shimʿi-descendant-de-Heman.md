@@ -14,13 +14,13 @@
 
 ## 乐手的手
 
-[[Heman-le-chanteur|Hémān]]（亥玛¯恩）和他的儿子们在 **YHWH** 的殿里敲钹弹琴（*历代志上* 25:6）。Shimʿī（席姆依¯）就出自这一家。这一次，他和 [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]]（耶希¯埃勒）一起来，做的是搬运和清扫（*历代志下* 29:14）。稍后，有一个 [[Shimʿi-frere-de-Konanyahu|Shimʿī]]（席姆依¯）管理圣殿的库房（*历代志下* 31:12）。是不是同一个人，文本没有说。
+[[Heman-le-chanteur|Hémān]]（亥玛¯恩）和他的儿子们在 **YHWH** 的殿里敲钹弹琴（*历代志上* 25:6）。Shimʿī（席姆依¯）就出自这一家。这一次，他和 [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]]（耶希¯埃勒）一起来，做的是搬运和清扫（*历代志下* 29:14）。稍后，有一个 [[Shimʿi-frere-de-Konanyahu|Shimʿī]]（席姆依¯）管理圣殿的库房（*历代志下* 31:12）。是不是同一个人，文本没有说。
 
 ## 另见
 
 家人：父亲 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）。
 
-兄弟：[[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]]（耶希¯埃勒）。
+兄弟：[[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]]（耶希¯埃勒）。
 
 ## 同名的人
 
@@ -37,9 +37,9 @@
 - [[Shimʿi-fils-de-Gog|Shimʿī（席姆依¯），Gōg（戈¯格）的儿子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
@@ -56,3 +56,5 @@
 — · שִׁמְעִי
 
 叫这个名字的不止一个人；编号 8096 是他们共用的。
+
+Nature : personne

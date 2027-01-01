@@ -28,3 +28,5 @@
 ## Source
 
 — · *(הכתוב אינו מוסר את השם)*
+
+Nature : personne

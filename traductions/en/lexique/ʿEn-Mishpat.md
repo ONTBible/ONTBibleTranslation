@@ -41,3 +41,5 @@ The stop before: [[ʾÉl Pāʾřān]]. The one after: [[Ḥatsatson-Tamar|Ḥats
 ## Source
 
 5880 · עֵין מִשְׁפָּט
+
+Nature : lieu

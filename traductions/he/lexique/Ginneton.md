@@ -33,3 +33,5 @@
 ## Source
 
 1599 · גִּנְּתוֹן
+
+Nature : personne

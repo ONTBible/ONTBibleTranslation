@@ -8,7 +8,7 @@
 
 Faire la guerre, ou livrer un combat : c'est (*polemeō* / πολεμέω). En grec, *polemein* se dit aussi d'une simple querelle avec quelqu'un.
 
-Ce verbe appartient surtout à l'*Apocalypse* : six emplois sur sept. Dans le **shāmayim**, [[Mikhaʾel|Mīkhāʾél]] et ses **malʾākhīm** combattent le dragon (*Apocalypse* 12:7). Devant la bête, on demande : « *Qui peut* polemēsai *contre elle ?* » (*Apocalypse* 13:4). Et le cavalier du cheval blanc « *juge et* polemei » avec **tsədāqāh** (*Apocalypse* 19:11).
+Ce verbe appartient surtout à l'*Apocalypse* : six emplois sur sept. Dans le **shāmayim**, [[Mikhaʾel|MīkhāʾÉl]] et ses **malʾākhīm** combattent le dragon (*Apocalypse* 12:7). Devant la bête, on demande : « *Qui peut* polemēsai *contre elle ?* » (*Apocalypse* 13:4). Et le cavalier du cheval blanc « *juge et* polemei » avec **tsədāqāh** (*Apocalypse* 19:11).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a pris 34 fois sur 41 pour (*lāḥam* / לָחַם | *polemeō* / πολεμέω), combattre. Devant la mer, [[Mosheh|Moshèh]] emploie ce verbe hébreu : « **YHWH** *combattra pour vous* » (*Exode* 14:14).
 

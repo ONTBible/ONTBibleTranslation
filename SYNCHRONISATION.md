@@ -14531,3 +14531,394 @@ Dans une rangée d'Android, le titre se sert d'abord, sans jamais prendre au mot
 | `ONTBibleTranslation` | ==un titre de fiche dont la transcription dépasserait 24 graphèmes ne serait plus soudé==. Aucun ne les dépasse aujourd'hui. Dans le corps des fiches, quelques phrases entières transcrites les dépassent, et c'est voulu : elles doivent pouvoir se couper |
 | `ONTBibleApp` | Android fait — #1020. iOS — #1018, ouverte. La remarque sur la ponctuation fermante ne concerne pas Android : il pose un joint, pas des blocs séparés |
 | `ONTBibleWebapp` | rien. Sa forme propre est dans l'entrée précédente (#431) |
+
+## 25 décembre 2026 — les apps savent montrer un témoin découpé en chapitres, avec sa phrase de transmission
+
+Le livre 36, *Tōlədōth*, doit montrer un grec qui n'a que des chapitres. Le pipeline et les apps Apple l'ont appris d'abord (app #1008), Android ensuite (app #1005, issue #1004). Les deux PR sont fusionnées dans `device`. ==Le texte grec n'est pas encore publié== : il attend sur la branche `grec-de-toledot`, qui porte sa propre entrée de journal.
+
+**Ce que le contrat de `dist/sources/` gagne :**
+
+- **dans le manifeste**, un livre peut porter à la fois ses témoins et sa phrase de `transmission`. Les apps affichent la phrase dans les deux cas ;
+- **dans les fichiers d'unité**, le champ facultatif `bloc` nomme le chapitre du témoin placé en face d'un verset ;
+- **un verset sans vis-à-vis garde son rang**, avec un texte vide. Le retirer décalerait tous les suivants.
+
+**Deux défauts trouvés en chemin, qui peuvent se reproduire ailleurs :**
+
+- **La direction de l'écriture était imposée.** La feuille du verset source écrivait tout témoin de droite à gauche, dans la police hébraïque. Rien ne se voyait tant que seul l'hébreu était publié ; le grec se serait affiché à l'envers. La direction et la police suivent maintenant la langue du témoin.
+- **Une cause se compare en NFC**, la forme composée d'Unicode. Swift tient « é » et « e » suivi d'un accent pour égaux ; Kotlin compare point de code par point de code, et lisait une cause décomposée comme une cause inconnue.
+
+L'épreuve du manifeste d'Android lit désormais un fichier écrit dans le test, et non le corpus, qui se complète livre par livre.
+
+Et une suite à l'entrée du 24 décembre sur les transcriptions : le pendant d'iOS (app #1018) est fusionné à son tour.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ==`grec-de-toledot` (vault #351) n'entre dans `lambda-corpus` que quand #1008 et #1005 sont à la fois sur `webapp` et dans la version des testeurs (`beta-test`)==. Le détail et la raison sont dans l'entrée suivante, sur le grec lui-même |
+| `ONTBibleApp` | fait — #1008 et #1005, dans `device` |
+| `ONTBibleWebapp` | rien ne casse, `bloc` étant facultatif. Le site n'affiche pas les témoins ; le jour où il le fera, il lira `transmission` au manifeste et `bloc` dans les fichiers d'unité |
+
+## 25 décembre 2026 — le grec de l'Apocalypse de Moïse pour Tōlədōth, et la table de vis-à-vis
+
+Décision de l'auteur, au sélecteur du Vault : « Oui, avec l'avertissement ». Le
+livre 36 montre le grec, et la phrase qui dit pourquoi le témoin est tardif reste
+affichée au-dessus.
+
+- **Le texte.** Le grec de l'*Apocalypse de Moïse* d'après Tischendorf
+  (Leipzig, 1866, domaine public), dans la saisie de l'Online Critical
+  Pseudepigrapha (`AdamEve.xml`). Licence CC BY 4.0, et permission écrite de Ken
+  Penner du 2 septembre 2026. Clé `grc-tischendorf`, 44 chapitres, 4460 mots.
+- **Un témoin sans versets.** Le grec n'est découpé qu'en chapitres, et l'ONT
+  restitue le livre en unités qui ne suivent aucun découpage reçu. Le JSONL porte
+  donc une ligne par chapitre (`v: 0`, le prologue en `c: 0`), et le lien passe
+  par une forme nouvelle.
+- **La table de vis-à-vis.** `sources/vis-a-vis/<témoin>/<slug>.json` :
+  `{ "<unite-id>": ["12", null, …] }`, une entrée par verset ONT, dans l'ordre
+  du texte. La valeur nomme un chapitre du témoin, et `null` dit que le verset
+  n'a pas de vis-à-vis. Aucun drapeau au manifeste : c'est l'existence de la
+  table qui suffit. Celle de Tōlədōth a 48 vis-à-vis sur 106 versets ; le Vault
+  l'a relue, et `context/toledot-adam-ve-chavah/vis-a-vis-du-grec.md` en donne
+  les raisons verset par verset.
+- **L'épreuve.** `eprouver-les-sources.py` refuse une table dont le témoin, le
+  livre ou une unité est inconnu, ou dont une valeur ne nomme aucun chapitre.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleApp` | fait — #1008 (issue #1007) et #1005, dans `device` ; le contrat est dans l'entrée précédente. Côté pipeline : une clé de table inconnue du livre, ou un chapitre absent du témoin, arrête le build. Les apps annoncent « Chapitre 12 · Apocalypse de Moïse » |
+| `ONTBibleWebapp` | rien aujourd'hui. Mais `bloc` est un champ neuf du contrat de `dist/sources/` : à lire le jour où le site affichera les témoins |
+| `ONTBibleTranslation` | vault #351, branche `grec-de-toledot`. ==Elle n'entre dans `lambda-corpus` que quand #1008 et #1005 sont à la fois sur `webapp` et dans la version des testeurs (`beta-test`)== — décision du Vault du 25 décembre. Les apps des testeurs téléchargent les sources du site (#963, #975) : sans #1008, elles montreraient le grec à l'envers et sans la phrase de transmission, alors que Gloire a voulu l'avertissement. `app-store` n'est pas attendue : l'app publiée ne télécharge pas les sources, et l'ancien pipeline ignore la table (mesuré : code 0, le livre 36 garde sa phrase seule). Ceux qui n'auront pas mis à jour l'app des testeurs restent un cas accepté. Voir l'entrée précédente pour le contrat des apps |
+
+## 25 décembre 2026 — le pipeline ne dépend plus de la forme Unicode des noms de fichiers, et le verset du jour du workshop couvre toutes ses unités
+
+Deux changements du pipeline, fusionnés dans `device`. ==Aucun ne change le corpus publié.==
+
+**Les noms de fichiers et de dossiers sont composés en NFC** (app #1026, issue #1013). Un vault copié par certains outils arrive avec des noms décomposés, en NFD : `ḥ` y devient un `h` suivi d'un point souscrit. Le pipeline ôtait alors ce point comme un accent, `Ḥam` et `Ham` tombaient sur la même clé, et il refusait le corpus. Il compose maintenant les noms dès leur lecture sur le disque.
+
+==Le texte des unités n'est jamais composé==, et c'est voulu : la composition réordonne les points de l'hébreu biblique, donc changerait les octets de ce qui est publié.
+
+**`daily.json` admet toutes les unités dans le paquet du workshop** (app #1052, issue #1051), sur décision de l'auteur. La liste n'y prenait que les unités verrouillées, comme dans le corpus publié. La fenêtre de longueur, de 110 à 300 caractères, vaut partout, et les ḥuqqōth n'y entrent pas.
+
+La liste devient bien plus longue : ==un lecteur ne la décode ni ne la parcourt sur le fil principal==. Le correctif d'iOS et celui d'Android (app #1053) sont en cours à l'heure où ceci s'écrit.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ==aucun paquet du workshop n'est publié avant le signal d'iOS==, et un canal ne le reçoit qu'une fois le correctif de lancement dans la version de ses lecteurs |
+| `ONTBibleApp` | pipeline fait — #1026 et #1052. Restent les deux correctifs de lecture, iOS et Android |
+| `ONTBibleWebapp` | rien. Le corpus publié est identique, octet pour octet, avant et après #1026, et garde la règle « verrouillées seulement » pour le verset du jour |
+
+## 25 décembre 2026 — le texte du corpus sort du programme du site, vers S3
+
+Le programme du site portait tout le texte, 8,6 Mo, et chaque livre l'alourdissait. Il ne porte plus que les noms des livres, des unités et des fiches. Le texte se lit sur S3 quand une page en a besoin, puis reste en mémoire (site #478, issue #475).
+
+- **Un morceau par unité et par fiche**, nommé par l'empreinte de son contenu, dans `/shelves/`. Une correction est un fichier de plus, jamais un fichier changé : une version du site lit toujours le texte avec lequel elle a été compilée.
+- ==`/shelves/` n'est pas un format public.== Il est fermé au web et peut changer à chaque version. Ce que les apps et Pinkha lisent est `/corpus/`, et il n'a pas bougé.
+- **Un texte qui ne vient pas répond 503**, « réessayez », jamais « introuvable ».
+- Vérifié : 549 réponses comparées avant et après, toutes identiques.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien. Une correction arrive en ligne par le même chemin, au même moment |
+| `ONTBibleApp` | rien. Le contrat du pipeline et `dist/` sont lus comme avant |
+| `ONTBibleWebapp` | fait. Le droit de lecture et l'adresse sont posés par `infra/`, que la CI n'applique pas : `deployer.yml` refuse de livrer sans eux |
+
+## 30 décembre 2026 — le témoin hébreu garde les grandes, petites et suspendues lettres du codex
+
+Le codex écrit certaines lettres hors du gabarit ordinaire : le ע et le ד de *Dəvāřīm* 6:4 en grand, le נ de *Shofətīm* 18:30 suspendu au-dessus de la ligne, neuf nun retournés entre deux versets. `sources/he-wlc/` ne les gardait pas. Il les garde maintenant (vault, issue #358) : vingt marques en tout, celles que le Westminster Leningrad Codex écrit.
+
+- **Sur le mot**, un champ `lettres` : `[{"forme":"grande","debut":6,"fin":7}]`, en points de code dans `t`. Il est hors de l'îlot `oshb`, parce que c'est une marque du codex et non une analyse.
+- **Sur le verset**, `"nun_inverse": true` après lequel le nun est écrit.
+- ==Rien d'autre ne change== : le texte est le même, octet pour octet, sur les 23 213 versets, et l'import régénéré depuis le commit amont épinglé n'a ajouté que ces deux champs.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. `eprouver-les-sources.py` refuse une lettre placée hors de son mot. Le maqqef et le paseq restent perdus à l'import, et c'est une question à part |
+| `ONTBibleApp` | rien d'obligatoire : le pipeline ignore les deux champs. S'il veut les montrer dans l'appui long, la forme est dans `sources/README.md` |
+| `ONTBibleWebapp` | rien. Le site n'affiche pas les témoins |
+
+## 30 décembre 2026 — le témoin hébreu garde le maqqef et le paseq
+
+`sources/he-wlc/` perdait aussi ce que le scribe écrit entre deux mots : **42 570 maqqef** (`־`, qui lie deux mots en une seule unité d'accent) et **2 273 paseq** (`׀`, une courte pause). Les mots liés s'affichaient donc séparés par une espace. Il les garde maintenant (vault, issue #360), dans la forme convenue avec iOS (app #1093).
+
+- **Sur le mot qui précède le signe**, `"apres": "maqqef"` ou `"paseq"`. ==`t` ne change pas== : les places de `lettres` et les correspondances s'y comptent.
+- Régénéré depuis le commit amont épinglé : le texte est le même, octet pour octet, et le diff n'ajoute que ce champ.
+- Les douze signes qui sont à l'intérieur d'une lecture *qere* restent dans `oshb.qere`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. `eprouver-les-sources.py` refuse une autre valeur |
+| `ONTBibleApp` | l'import est fait ; restent le pipeline puis l'affichage (app #1093), sans urgence, après le lexique grec |
+| `ONTBibleWebapp` | rien. Le site n'affiche pas les témoins |
+
+## 30 décembre 2026 — le lexique grec arrive, et les fiches disent leur nature
+
+**Ce qui traverse** : les 4 952 mots du Nouveau Testament ont chacun leur fiche,
+dans `lexique/grec/<clé>.md`. Décision de l'auteur du 25 décembre : un lexique
+grec aussi complet que l'hébreu.
+
+| point | ce que ça engage |
+|---|---|
+| le lexique grec | le site le lit (site #502) ; les apps installées téléchargent `ontbible.com/corpus/`, que le site bâtit avec le pipeline de `webapp`. Les versions `app-store` (1.0.10) et `beta-test` lisent sans erreur les fichiers publiés ; le grec n'est lu que par les apps bâties depuis `device` |
+| `natures` et `theme` (app #1109, #1112, #1114 ; site #504 et #506) | elle part dans une **seconde fusion**, à cause du poids : les noms publiés passeraient de 220 à 3 755 et `shemot.json` de 1,6 à environ 21 Mo, que la 1.0.10, qui ne lit pas les parts, retéléchargerait à chaque changement d'un nom. Elle attend que les lecteurs aient une version qui lit les parts, sur décision de l'auteur (mesures de la session iOS, 30 décembre) |
+| « Noms de YHWH » | le Nom s'écrit YHWH, jamais « l'Éternel », sauf quand on parle de ce mot-là |
+| les comptes | le site compte les fiches hébraïques et grecques à part (site #508) |
+
+Les fiches grecques traduites attendent sur `traductions-essai`, sous
+`traductions/<langue>/lexique/grec/` ; le pipeline ne les lit pas encore
+(app #1125). Les tables mot → fiche (`sources/fiches-grecques/`) viendront avec
+les fiches « une par personne ».
+
+## 30 décembre 2026 — un mot doré sans fiche dans une ḥuqqah fait échouer la construction
+
+Les ḥuqqot passent maintenant par les mêmes étapes que les chapitres et les
+fiches (app #1173) : une forme fléchie mène à la fiche qui la déclare, et une
+translittération entre parenthèses s'ouvre quand sa fiche existe. Avant, ces
+mots étaient dorés et n'ouvraient rien, et aucun contrôle ne le voyait.
+
+==Qui écrit une ḥuqqah doit le savoir== : un `**mot**` ou un `[[nom]]` dont la
+fiche n'existe pas arrête la construction du corpus. Il faut écrire la fiche, ou
+déclarer la forme dans les `## Formes` de celle qui existe.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien à reprendre : le corpus public sort identique, octet pour octet |
+| `ONTBibleApp` | fusionné sur `device`, à promouvoir avec la suite |
+| `ONTBibleWebapp` | rien. Il n'appelle pas le contrôle dont la signature a changé |
+
+## 30 décembre 2026 — tout mot translittéré s'ouvre
+
+**Ce qui traverse** : Gloire a lu un *ha-Māshīaḥ* en italique, qui n'ouvrait
+rien, et a posé la règle : un mot écrit directement en translittération a sa
+fiche et s'ouvre (`CLAUDE.md` §2.5). Une unité peut donc porter bien plus de
+mots d'or qu'avant.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | la règle, et des marques à poser dans les textes publics quand la prochaine version de l'app sera en vente |
+| `ONTBibleApp` | #1175 : `**clé|mot**` nomme la fiche d'une forme que plusieurs revendiquent. #1180 : `**grec/psukhē|psukhē**` donne le lemme `grc-psukhe`, que l'app ouvre depuis #1177 |
+| `ONTBibleWebapp` | un mot d'or peut porter un lemme `grc-…` : il ouvre la fiche du lexique grec. Aucun n'est publié avant la 1.1.0 |
+
+## 30 décembre 2026 — les notes de fin quittent les textes en draft et en locked
+
+Décision de l'auteur : les notes de fin servent à écrire. Elles restent tant que
+le texte est en in-writing, et partent quand il passe en draft ou en locked.
+Trente-deux unités déjà publiées en portaient ; elles n'en portent plus.
+
+- **Ce qui part** : les « Décisions terminologiques » du pied, et les sections
+  « Notes… » qui suivent le dernier verset.
+- **Ce qui reste** : la ligne d'état, et ce qui relie le texte au corpus —
+  « Ancrages dans le corpus ONT », « Parallèles bibliques », et dans une ḥuqqah
+  « Ce que la ḥuqqāh engage dans le corpus ».
+- **Comment** : `scripts/end_notes.py` garde d'abord une copie complète dans une
+  archive privée, puis retire. Sans argument, il contrôle, et la CI le lance.
+
+L'introduction de *Tōlədōth ʾĀdām wə-Ḥawwāh* était lue tout entière comme un pied
+de page, parce qu'elle contient le mot « versions » : ses titres et ses tableaux
+sortaient en petit, sous « Décisions terminologiques ». Son filet est retiré, elle
+redevient le corps de la feuille.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. Une unité qui passe en draft ou en locked passe d'abord par le script |
+| `ONTBibleApp` | rien d'obligatoire : un pied sans notes n'affiche déjà que l'état. Le mot « version » ne devrait compter pour un pied que suivi d'un numéro |
+| `ONTBibleWebapp` | rien |
+
+## 31 décembre 2026 — le site montre l'historique des versions de l'app
+
+**Ce qui traverse** : un nouveau fichier de l'app, `app/AppStore/updates.json`
+(ONTBibleApp#1201), que la page `ontbible.com/<langue>/updates` lit
+(ONTBibleWebapp#525). Le site le prend sur la branche `webapp` de l'app, à la
+compilation. Tant qu'il n'y est pas, la page dit que l'historique arrive.
+
+- **La forme** : une liste JSON. `channel` vaut `app-store` ou `beta` ;
+  `version` ; `date` en AAAA-MM-JJ ; `platforms` vaut `ios` ou `macos` ;
+  `highlights` porte `title` et `text`, en français, sans Markdown.
+- **La date** peut manquer, pour `app-store` seulement : le site montre alors
+  la version quand Apple la donne.
+- **Un fichier présent et mal formé arrête la construction du site.**
+- **Une phrase neuve** reste cachée, en français aussi, tant que le site ne l'a
+  pas traduite dans `i18n/releases.json` (corrigé le jour même : ce journal
+  disait qu'elle s'affichait en français).
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien |
+| `ONTBibleApp` | tenir le fichier à chaque version, dans cette forme, et le porter jusqu'à la branche `webapp` |
+| `ONTBibleWebapp` | traduire les phrases neuves |
+
+## 31 décembre 2026 — les mises à jour du corpus ont leur fichier
+
+**Ce qui traverse** : Gloire veut que la page des mises à jour du site montre
+aussi celles du corpus public, depuis le début. Le vault tient
+`context/mises-a-jour-du-corpus.json`, et le site le lit sur `lambda-corpus`
+(ONTBibleWebapp#527).
+
+- **La forme** : une liste JSON, le jour le plus récent d'abord. `date` en
+  AAAA-MM-JJ, puis `highlights`, chacun avec `title` et `text`, en français et
+  sans Markdown.
+- **Ce qui y entre** : ce qu'un lecteur du corpus public voit. Ni outillage, ni
+  convention interne, ni rien qui ne soit pas dans ce dépôt.
+- **La date** est celle où le changement est arrivé sur la branche par défaut du
+  dépôt. Avant le 13 août 2026, le site n'existait pas : ces dates disent quand
+  le texte est entré dans le corpus, non quand on a pu le lire en ligne.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | ajouter une entrée dans la pull request qui change ce qu'un lecteur voit |
+| `ONTBibleApp` | rien |
+| `ONTBibleWebapp` | lire le fichier, et traduire les phrases neuves |
+
+## 31 décembre 2026 — chaque livre montre le texte dont il se sert : araméen, latin, slavon
+
+**Ce qui traverse** : quatre témoins neufs dans `sources/`. Gloire l'a demandé :
+tout texte dont l'ONT se sert est récupéré dans sa langue.
+
+| clé | livre | langue | licence |
+|---|---|---|---|
+| `arc-abegg` | *Sefar Gibbarayaʾ* | `arc` | CC BY-NC 4.0 |
+| `lat-meyer` | *Tōlədōth ʾĀdām wə-Ḥawwāh*, second témoin | `lat` | domaine public, saisie CC BY 4.0 |
+| `cu-silvestre` | *Ḥăzōn ʾAvřāhām* | `cu` | domaine public |
+| `cu-volokolamsk` | *Ḥăzōn ʾAvřāhām*, seconde recension | `cu` | domaine public |
+
+- **La forme** est celle du grec de *Tōlədōth* : une ligne par bloc (`v: 0`) et une
+  table dans `sources/vis-a-vis/`.
+- **La clause non commerciale de l'araméen** est acceptée par Gloire pour l'app, le
+  site et ce dépôt. ==Le jour où l'app ou le site deviendrait payant, ce témoin est
+  à retirer ou à renégocier.==
+- **Le slavon** a été transcrit par l'ONT, faute d'édition libre lisible par
+  machine : `context/chazon-avraham/slavon-de-tikhonravov/`.
+- **`cu` est une langue neuve**, avec sa police. Huit fiches du *Ḥăzōn* écrivent
+  « Langue : slavon » et donnent le nom slavon à la place du nom hébreu.
+- **La table passe avant le sous-titre** : les unités du *Ḥăzōn* annoncent des
+  chapitres (« 1-4 »), et un pipeline qui ne lit que cette plage les écarte.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | allonger la table quand une unité s'écrit |
+| `ONTBibleApp` | fait : ONTBibleApp#1215, sur `webapp` et `app-store` depuis le 31 décembre |
+| `ONTBibleWebapp` | fait : `sourceForms` déclaré et police servie ; traduire la phrase neuve des mises à jour |
+## 31 décembre 2026 — chaque pluriel a sa fiche
+
+**Ce qui traverse** : Gloire veut une fiche pour chaque pluriel hébreu, même
+courte. **nāshīm** n'ouvre plus la fiche de **ʾishshāh** : il ouvre la sienne, et
+les deux se renvoient l'une à l'autre (`CLAUDE.md` §2.5 ter). Soixante et une
+fiches s'ajoutent.
+
+- Un pluriel n'a pas de numéro de Strong à lui. Sa section `## Source` écrit
+  `— · נָשִׁים`, puis « Pluriel de 802 · *ʾishshāh*. » : cette forme est stable.
+- L'ancienne adresse `keruvim` renvoyait à `keruv`. Elle porte maintenant sa propre
+  fiche : la redirection sort de `context/renommages-de-la-graphie.json`.
+- Un pluriel n'est plus listé au §2.5. Le pipeline doit donc savoir ouvrir une
+  fiche qu'aucune puce ne déclare.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | fait. Un pluriel neuf suit la même forme |
+| `ONTBibleApp` | #1200 : dans « Verset d'origine », un mot au pluriel pourra ouvrir la fiche du pluriel |
+| `ONTBibleWebapp` | rien : la branche `webapp` ouvre déjà ces fiches, 0 lien mort |
+## 31 décembre 2026 — trois livres récrits dans la méthode ONT, et repassés en draft
+
+**Ce qui traverse** : *Tōlədōth ʾĀdām wə-Ḥawwāh* (n° 36), *Sefar Gibbaraya*
+(n° 37) et *Ḥăzōn ʾAvřāhām* (n° 39, unités 1 à 3) sont récrits d'après leurs
+témoins : le grec, l'araméen de Qumrân, le slavon. Décision de l'auteur : ils
+sont publics, **en draft**, jusqu'à sa relecture.
+
+- **Les livres 36 et 37 quittent `locked/` pour `brouillons/`.** Leurs
+  identifiants ne changent pas ; leur drapeau `locked` devient faux.
+- **La règle suivie** est le §4.18 : la phrase s'écrit sur une tournure attestée
+  de la Bible hébraïque ou de l'araméen biblique, et la glose dit d'où elle
+  vient et ce qui est de nous.
+- **Un verset a changé de place** : dans *Sefar Gibbaraya* 5, le songe d'ʾOhyah
+  devient le verset 16, et les anciens versets 16 et 17 n'en font plus qu'un,
+  le 17.
+- **Des mots et des noms restent sans lien** : leur fiche n'est pas encore
+  publique. Ils s'ouvriront quand elle le sera.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | verrouiller chaque livre après la relecture de l'auteur |
+| `ONTBibleApp` | rien : les deux arbres sont déjà lus |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
+
+## 31 décembre 2026 — les textes du vault passent sous `corpus/`, et les ḥuqqot suivent
+
+Décisions de l'auteur des 10, 24 et 30 décembre. Seuls les dossiers changent,
+aucun texte :
+
+    locked/              →  corpus/locked/
+    brouillons/          →  corpus/drafts/
+    in-writing/          →  corpus/in-writing/
+    huqqot/brouillons/   →  huqqot/drafts/
+
+Le corpus construit avant et après, par les pipelines d'`app-store` et de
+`device`, ne diffère que par le champ `source` des unités à valider :
+`brouillons/…` y devient `drafts/…`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | `app-store` lit ces noms depuis le 31 décembre, et la CI du vault juge avec son pipeline. Une branche ouverte avant le déplacement y porte ses nouveaux textes, sinon le pipeline refuse de construire et nomme les fichiers |
+| `ONTBibleApp` | rien de plus : #926 et #928 lisent les deux rangements |
+
+## 31 décembre 2026 — une fiche pour chaque personne, et la nature de chaque fiche
+
+**Ce qui traverse** : plus de 3 000 personnes ont leur fiche, et chaque fiche de nom dit
+sa nature (`Nature : personne`, `lieu`, `peuple`, `messager`, `dieu`). La carte
+`sources/personnes/he-wlc/` rattache chaque nom du texte hébreu à la bonne
+personne. Les tables `sources/fiches-grecques/` font de même pour le grec.
+
+La version 1.1.0 est en vente sur iPhone et iPad ; le Mac lit encore avec la
+1.0.10. Le corpus a donc été lu avec le vrai décodeur de la 1.0.10 : tout se
+lit. Sur les fichiers en ligne, tout s'ouvre dans les livres et dans les fiches
+de mots. ==Dans les fiches de noms, 1 734 noms ne s'ouvrent pas== : le site
+n'envoie à cette version que les noms cités dans les livres et le glossaire (419
+sur 3 755), et leurs fiches en citent d'autres. La 1.1.0 n'est pas touchée.
+
+| forme | avec la 1.0.10 |
+|---|---|
+| natures, fiches de personnes | se lisent |
+| un mot doré qui nomme sa fiche (`clé`, barre, `mot`) | se lit |
+| un mot grec doré, vers `lexique/grec/` | ==ne s'ouvre pas== : la 1.0.10 ne connaît pas le lexique grec. À garder hors du corpus publié tant que des lecteurs l'emploient |
+
+==Une mesure sur `dist/` ne dit pas ce qu'un lecteur reçoit== : le site choisit ce
+qu'il publie. Elle se refait sur les fichiers en ligne.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | une fiche de nom neuve déclare sa nature ; `scripts/verifier-les-personnes.py` est dans la CI |
+| `ONTBibleApp` | rien |
+| `ONTBibleWebapp` | fait le jour même (#560) : dans `shemot.json`, un nom sans fiche est publié en texte simple. Relu en ligne : aucun lien mort. Reste à traduire la phrase neuve des mises à jour du corpus |
+
+## 31 décembre 2026 — les noms de YHWH ont leur fiche
+
+**Ce qui traverse** : vingt et une fiches neuves, en or, avec `Nature : nom divin` :
+*Shadday*, *ʿÈlyōn*, *YHWH Tsəvāʾōth*, *ʾÉl Ḥay*… Gloire a donné son accord.
+
+- Leur clé est en minuscules (`yhwh-tsevaʾot`) : avec une majuscule, le pipeline
+  les rangerait parmi les noms propres.
+- *Shadday* et *ʿÈlyōn* employés seuls ouvrent leur propre fiche, non plus celle
+  de `ʾel-shaddai` ou de `ʾel-ʿelyon`.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien de plus |
+| `ONTBibleApp` | rien : la 1.0.10 et la 1.1.0 lisent ces fiches |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus |
+
+## 1er janvier 2027 — le nom de Dieu prend sa majuscule dans les noms qui le portent
+
+**Ce qui traverse** : *Řāfāʾél* s'écrit *ŘāfāʾÉl*, *Yəshaʿyāhū* *YəshaʿYāhū*,
+*ʾÉliyyāhū* *ʾÉliYYāhū*. Décision de Gloire, au sélecteur ; la règle est au §2.10
+de `CLAUDE.md`. 300 noms, 15 000 emplois, titres de livres compris, et les tables
+de translittération du texte hébreu avec eux.
+
+- ==Aucun identifiant ne bouge== : fichiers, clés, adresses. Seule la casse du
+  texte affiché change, vérifié champ par champ sur deux constructions.
+- La liste vient du sens des noms, pas de leur finale. Les exceptions et les noms
+  discutés sont dans `scripts/theophoric-exceptions.json`.
+- Dans les occurrences, l'extrait de **ʾÉl** se cale parfois sur le *ʾÉl* d'un nom
+  voisin (*MəḥūyāʾÉl*) : le pipeline cherche la forme sans regarder où le mot
+  commence. 25 extraits glissent de quelques mots, aucun lien n'est touché.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | les noms discutés gardent leur casse, et leur fiche donne les sens proposés ; *BəthūʾÉl* et *NəmūʾÉl* ont la majuscule ; l'atelier et les autres langues suivent |
+| `ONTBibleApp` | les noms écrits en dur et les épreuves ; l'extrait d'occurrence, à caler sur un mot entier |
+| `ONTBibleWebapp` | traduire la phrase neuve des mises à jour du corpus ; les noms écrits en dur |

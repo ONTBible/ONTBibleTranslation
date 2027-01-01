@@ -37,7 +37,7 @@ One of Mūshī's descendants sings before the tent of **YHWH**: this is [[ʾEtan
 
 House: [[Merari|Məřāřī]], the father.
 
-Brothers: [[Maḥli-fils-de-Merari|Maḥlī]] and [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Brothers: [[Maḥli-fils-de-Merari|Maḥlī]] and [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Children: [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř]] and [[Yerimot-fils-de-Mushi|Yəřīmōth]].
 
@@ -50,3 +50,5 @@ Children: [[Maḥli-fils-de-Mushi|Maḥlī]], [[ʿEder-fils-de-Mushi|ʿÉdèř]]
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

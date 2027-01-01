@@ -21,7 +21,7 @@
 
 家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
 
-兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
+兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
 
 ## どうして分かるのか
 
@@ -31,3 +31,5 @@
 ## Source
 
 2507 · חֵלֶק
+
+Nature : personne

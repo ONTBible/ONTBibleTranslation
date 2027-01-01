@@ -18,15 +18,15 @@
 
 ## 这个家族后来怎样
 
-不是所有的人都走了。后来，又有 150 个 Pařʿosh（帕尔俄什）家的男子和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起上路，由 [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]（泽桦尔雅¯°）带领（*以斯拉记* 8:3）。在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），调查娶外族女子的事，查出这一家有七个人。[[Ramyah|Řamyāh]]（喇姆雅¯°）是第一个写出名字的（*以斯拉记* 10:25）。Pařʿosh（帕尔俄什）的一个儿子 [[Pedayah-fils-de-Parʿosh|Pədāyāh]]（珀达¯雅¯°）也参加了重建城墙的工作（*尼希米记* 3:25）。他也许就是这个家族的人。
+不是所有的人都走了。后来，又有 150 个 Pařʿosh（帕尔俄什）家的男子和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起上路，由 [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]]（泽桦尔雅¯°）带领（*以斯拉记* 8:3）。在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），调查娶外族女子的事，查出这一家有七个人。[[Ramyah|ŘamYāh]]（喇姆雅¯°）是第一个写出名字的（*以斯拉记* 10:25）。Pařʿosh（帕尔俄什）的一个儿子 [[Pedayah-fils-de-Parʿosh|PədāYāh]]（珀达¯雅¯°）也参加了重建城墙的工作（*尼希米记* 3:25）。他也许就是这个家族的人。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（帕尔俄什），Zəkhařyāh（泽桦尔雅¯°）的祖先]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（帕尔俄什），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh（帕尔俄什），Pədāyāh（珀达¯雅¯°）的父亲]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（帕尔俄什），ZəkhařYāh（泽桦尔雅¯°）的祖先]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（帕尔俄什），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh（帕尔俄什），PədāYāh（珀达¯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · פַּרְעֹשׁ
 
 叫这个名字的不止一个人；编号 6551 是他们共用的。
+
+Nature : personne · peuple

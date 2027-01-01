@@ -6,7 +6,7 @@
 
 ## What the word says
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] finally comes out of the Temple, where he has stayed a long time. The people were waiting for him, and he cannot speak to them. “*And he was* dianeuōn *to them, and he remained unable to speak*” (*Luke* 1:22): he was making signs to them. The Greek phrasing shows a gesture that goes on or is repeated.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] finally comes out of the Temple, where he has stayed a long time. The people were waiting for him, and he cannot speak to them. “*And he was* dianeuōn *to them, and he remained unable to speak*” (*Luke* 1:22): he was making signs to them. The Greek phrasing shows a gesture that goes on or is repeated.
 
 The verb (*dianeuō* / διανεύω) is said of a nod of the head, or of a wink. The verse does not say which. But the people understand that he has had a vision.
 

@@ -12,7 +12,7 @@ Ein Offizier hält [[Shaʾul-de-Tarsos|Shāʾūl]] für einen anderen, einen Auf
 
 Der (*politēs* / πολίτης) ist der Mann der *polis*: der Bürger. Ist vom *politēs* eines anderen die Rede, dann ist es ==der Mitbürger==. Im Gleichnis von den Minen bricht ein Mann auf, um die Königswürde zu empfangen, und „*seine* politai *hassten ihn*“ (*Lukas* 19:14). Sie lassen ausrichten, dass sie ihn nicht als König wollen.
 
-Der Brief an die Hebräer zitiert [[Yirmeyahu|Yiřməyāhū]]: „*Keiner wird mehr seinen* politēn *lehren und keiner seinen Bruder*“ (*Hebräer* 8:11). Das Hebräische hat an dieser Stelle *réaʿ*, der Nächste (*Jeremia* 31:34). Das Griechische hat daraus einen Mann aus derselben Stadt gemacht.
+Der Brief an die Hebräer zitiert [[Yirmeyahu|YiřməYāhū]]: „*Keiner wird mehr seinen* politēn *lehren und keiner seinen Bruder*“ (*Hebräer* 8:11). Das Hebräische hat an dieser Stelle *réaʿ*, der Nächste (*Jeremia* 31:34). Das Griechische hat daraus einen Mann aus derselben Stadt gemacht.
 
 ## Woher wir das wissen
 

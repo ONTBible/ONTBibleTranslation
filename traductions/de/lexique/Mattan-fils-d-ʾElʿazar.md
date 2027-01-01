@@ -34,7 +34,7 @@ Das Haus: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], der Vater.
 Zwei weitere Personen tragen ihn.
 
 - [[Mattan-kohen-du-Baʿal|Mattān, kohén des Baʿal]]
-- [[Mattan-pere-de-Shefatyah|Mattān, Vater von Shəfatyāh]]
+- [[Mattan-pere-de-Shefatyah|Mattān, Vater von ShəfatYāh]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Zwei weitere Personen tragen ihn.
 G3157 · Ματθάν
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

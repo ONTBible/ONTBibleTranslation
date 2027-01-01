@@ -1,4 +1,4 @@
-# Yizřəʿèʾl, Sohn von Hōshéaʿ
+# YizřəʿÈʾl, Sohn von Hōshéaʿ
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). Der Name bedeutet „**ʾÉl** sät“. So heißen auch eine Stadt und ihr Tal.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). Der Name bedeutet „**ʾÉl** sät“. So heißen auch eine Stadt und ihr Tal.
 
 ## Ein Name, befleckt mit Blut, dann voller Korn
 
-[[Hosheaʿ|Hōshéaʿ]] hat einen ersten Sohn, und **YHWH** wählt dessen Namen. In [[Yizreʿeʾl|Yizřəʿèʾl]] hatte der Befehlshaber [[Yehuʾ|Yéhūʾ]] das ganze Haus des **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] getötet (*2. Könige* 10:11). Dieses Blut wird von seinen Nachkommen gefordert werden, die noch herrschen (*Hosea* 1:4). Das Kind trägt den Namen des Ortes.
+[[Hosheaʿ|Hōshéaʿ]] hat einen ersten Sohn, und **YHWH** wählt dessen Namen. In [[Yizreʿeʾl|YizřəʿÈʾl]] hatte der Befehlshaber [[Yehuʾ|Yéhūʾ]] das ganze Haus des **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] getötet (*2. Könige* 10:11). Dieses Blut wird von seinen Nachkommen gefordert werden, die noch herrschen (*Hosea* 1:4). Das Kind trägt den Namen des Ortes.
 
-Weiter hinten findet derselbe Name zu seiner Bedeutung zurück, der Aussaat. Die Erde wird dem Korn, dem Wein und dem Öl antworten, „*und sie werden Yizřəʿèʾl antworten*“. Dann verspricht **YHWH**: „*Ich werde sie für mich im Land aussäen*“ (*Hosea* 2:24-25, in anderen Bibeln 2:22-23).
+Weiter hinten findet derselbe Name zu seiner Bedeutung zurück, der Aussaat. Die Erde wird dem Korn, dem Wein und dem Öl antworten, „*und sie werden YizřəʿÈʾl antworten*“. Dann verspricht **YHWH**: „*Ich werde sie für mich im Land aussäen*“ (*Hosea* 2:24-25, in anderen Bibeln 2:22-23).
 
 ## Siehe auch
 
@@ -29,7 +29,7 @@ Die Geschwister: [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] und [[Loʾ-ʿAmmi|Loʾ ʿA
 
 Eine weitere Person trägt ihn.
 
-- [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl von ʿÉtām]]
+- [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl von ʿÉtām]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · יִזְרְעֶאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3157 gehört ihnen allen.
+
+Nature : personne

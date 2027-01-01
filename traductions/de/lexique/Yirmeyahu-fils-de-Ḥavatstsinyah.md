@@ -1,4 +1,4 @@
-# Yiřməyāhū, Sohn von Ḥăvatstsinyāh
+# YiřməYāhū, Sohn von Ḥăvatstsinyāh
 
 ## Aussprache
 
@@ -11,28 +11,28 @@
 
 ## Der **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) bedeutet vielleicht „Yāhū löst“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ) bedeutet vielleicht „Yāhū löst“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Derselbe Name wie der nāvīʾ
 
-Der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], der die Szene erzählt, holt „*Yaʾăzanyāh, Sohn von Yiřməyāhū, Sohn von Ḥăvatstsinyāh*“ (*Jeremia* 35:3). Dieser zweite Yiřməyāhū hat nichts mit ihm zu tun. Er ist aus der Sippe der Řékhāvīm, Leuten, die in Zelten wohnen und keinen Wein trinken.
+Der **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], der die Szene erzählt, holt „*YaʾăzanYāh, Sohn von YiřməYāhū, Sohn von Ḥăvatstsinyāh*“ (*Jeremia* 35:3). Dieser zweite YiřməYāhū hat nichts mit ihm zu tun. Er ist aus der Sippe der Řékhāvīm, Leuten, die in Zelten wohnen und keinen Wein trinken.
 
-Es ist sein Sohn [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]], den man in das Haus von **YHWH** einlädt. Von ihm selbst bewahrt der Text nur den Namen.
+Es ist sein Sohn [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]], den man in das Haus von **YHWH** einlädt. Von ihm selbst bewahrt der Text nur den Namen.
 
 ## Siehe auch
 
 Das Haus: [[Ḥavatstsinyah|Ḥăvatstsinyāh]], der Vater.
 
-Der Sohn: [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]].
+Der Sohn: [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū von Livnāh]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, Bogenschütze aus Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, das zehnte der Oberhäupter von Gād]]
-- [[Yirmeyahu|Yiřməyāhū, Sohn von Ḥilqiyyāhū]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū von Livnāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, Bogenschütze aus Binyāmin]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, das zehnte der Oberhäupter von Gād]]
+- [[Yirmeyahu|YiřməYāhū, Sohn von ḤilqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · יִרְמְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.
+
+Nature : personne

@@ -38,3 +38,5 @@ Le village voisin : [[Beit-Anyah|Béth-ʿAnyāh]]. La hauteur : le [[Mont-des-Ol
 — · בֵּית פַּגִּי
 
 G967 · Βηθφαγή
+
+Nature : lieu

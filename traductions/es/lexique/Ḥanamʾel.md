@@ -1,4 +1,4 @@
-# Ḥănamʾél
+# ḤănamʾÉl
 
 ## Pronunciación
 
@@ -10,21 +10,21 @@
 
 ## El **Shém**
 
-(*Ḥănamʾél* / חֲנַמְאֵל). No se sabe qué significa este nombre. Solo se reconoce, al final, la palabra **ʾÉl**.
+(*ḤănamʾÉl* / חֲנַמְאֵל). No se sabe qué significa este nombre. Solo se reconoce, al final, la palabra **ʾÉl**.
 
 ## Un campo en venta en plena guerra
 
-El ejército de [[Bavel|Bāvèl]] rodea [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|Yiřməyāhū]] está encerrado en el patio de la guardia. **YHWH** lo avisa: tu primo va a venir a ofrecerte su campo.
+El ejército de [[Bavel|Bāvèl]] rodea [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|YiřməYāhū]] está encerrado en el patio de la guardia. **YHWH** lo avisa: tu primo va a venir a ofrecerte su campo.
 
-Ḥănamʾél llega, en efecto. Tiene una tierra en [[ʿAnatot|ʿĂnāthōth]], el pueblo de la familia, en el país de [[Binyamin|Binyāmin]]. Cuando un hombre debe vender, su pariente más cercano tiene derecho a rescatar, para que la tierra se quede en la familia. «*Compra mi campo, te lo ruego*» (*Jeremías* 32:8).
+ḤănamʾÉl llega, en efecto. Tiene una tierra en [[ʿAnatot|ʿĂnāthōth]], el pueblo de la familia, en el país de [[Binyamin|Binyāmin]]. Cuando un hombre debe vender, su pariente más cercano tiene derecho a rescatar, para que la tierra se quede en la familia. «*Compra mi campo, te lo ruego*» (*Jeremías* 32:8).
 
 ## Diecisiete piezas de plata
 
-[[Yirmeyahu|Yiřməyāhū]] pesa la plata, diecisiete siclos. Escribe el documento, lo sella y toma testigos. Ḥănamʾél está allí cuando entrega el documento a [[Barukh|Bāřūkh]], que debe guardarlo en una vasija de barro.
+[[Yirmeyahu|YiřməYāhū]] pesa la plata, diecisiete siclos. Escribe el documento, lo sella y toma testigos. ḤănamʾÉl está allí cuando entrega el documento a [[Barukh|Bāřūkh]], que debe guardarlo en una vasija de barro.
 
 La compra parece absurda: el enemigo va a tomarlo todo. Ahí está su sentido. «*Todavía se comprarán casas, campos y viñas en este país*» (*Jeremías* 32:15).
 
-En el versículo 12, el hebreo dice «*Ḥănamʾél mi tío*», y no «*el hijo de mi tío*» como en los versículos 8 y 9. Quizá se cayó una palabra al copiar.
+En el versículo 12, el hebreo dice «*ḤănamʾÉl mi tío*», y no «*el hijo de mi tío*» como en los versículos 8 y 9. Quizá se cayó una palabra al copiar.
 
 ## Ver también
 
@@ -39,3 +39,5 @@ Su casa: [[Shallum-oncle-de-Yirmeyahu|Shallum]], su padre.
 ## Source
 
 2601 · חֲנַמְאֵל
+
+Nature : personne

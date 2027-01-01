@@ -25,3 +25,5 @@ The sons of Tabbāʿōth are [[Netinim|nəthīnīm]], “given ones”: families
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

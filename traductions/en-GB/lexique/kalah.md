@@ -16,7 +16,7 @@ The next verse uses the verb again, for **ʾĔlohīm**: he **kālāh** his work,
 
 ## The same word in the tent of the desert
 
-Long afterwards, another work is completed: the tent that the sons of [[Yisraʾel|Yisřāʾél]] built in the desert. Put the two sentences one under the other.
+Long afterwards, another work is completed: the tent that the sons of [[Yisraʾel|YisřāʾÉl]] built in the desert. Put the two sentences one under the other.
 
 - Genesis 2:2 — *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, “*and* **ʾĔlohīm** **kālāh** *… his work*”.
 - Exodus 40:33 — *wa-yəkhal [[Mosheh|Moshèh]] ʾèth ha-məlāʾkhāh*, “*and* [[Mosheh|Moshèh]] **kālāh** *the work*”.
@@ -29,7 +29,7 @@ A little earlier, [[Mosheh|Moshèh]] saw the whole work, “*and look*”, and h
 
 So far, everything is bright. Now turn the word over. You are in the desert again, with a mother and her child: “*the water in the skin was* **kālāh**” (Genesis 21:15). There is no more water. [[Hagar|Hāgāř]] lays the little one under a bush.
 
-A starving widow hears the same verb, in the time of [[ʾEliyyahu|ʾÉliyyāhū]]: the jar of flour “*will not be* **kālāh**” (1 Kings 17:14). And it is the same verb again when **YHWH**, in anger, says of his people: I will **kālāh** them (Exodus 32:10). There, you have to translate “wipe out”.
+A starving widow hears the same verb, in the time of [[ʾEliyyahu|ʾÉliYYāhū]]: the jar of flour “*will not be* **kālāh**” (1 Kings 17:14). And it is the same verb again when **YHWH**, in anger, says of his people: I will **kālāh** them (Exodus 32:10). There, you have to translate “wipe out”.
 
 ## Finish
 
@@ -39,7 +39,7 @@ But try it in those verses. “I will finish them” sounds like a threat in a f
 
 ## The noun, and a neighbouring word
 
-There is also a noun, *kālāh*, written the same way. It names the end that has been reached, and almost always a complete destruction. [[Yirmeyahu|Yiřməyāhū]] promises that his people will be spared it: **YHWH** will make *kālāh* of all the **gōyim**, “*but of you, I will not make* kālāh” (Jeremiah 30:11).
+There is also a noun, *kālāh*, written the same way. It names the end that has been reached, and almost always a complete destruction. [[Yirmeyahu|YiřməYāhū]] promises that his people will be spared it: **YHWH** will make *kālāh* of all the **gōyim**, “*but of you, I will not make* kālāh” (Jeremiah 30:11).
 
 A word of the same family, *killāyōn*, speaks of wearing out and ruin: eyes that grow dim from waiting (Deuteronomy 28:65), an end that has been decided (Isaiah 10:22).
 

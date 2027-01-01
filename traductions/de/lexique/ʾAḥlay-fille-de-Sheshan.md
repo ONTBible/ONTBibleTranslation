@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · אַחְלָי
 
 Mehrere Personen tragen diesen Namen; die Nummer 304 gehört ihnen allen.
+
+Nature : personne

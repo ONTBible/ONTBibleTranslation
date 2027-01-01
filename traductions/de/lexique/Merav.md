@@ -19,13 +19,13 @@ Die Erzählung sagt, was [[Shaʾul-fils-de-Qish|Shāʾūl]] im Sinn hat. Er hoff
 
 ## Einem anderen gegeben
 
-[[Dawid|Dāwid]] antwortet, er sei zu gering, um der Schwiegersohn des **mèlèkh** zu werden. Als es so weit ist, wird Méřav [[ʿAdriʾel|ʿAdřīʾél]] gegeben (*1. Samuel* 18:19). Niemand erklärt, warum, und man weiß nicht, was sie darüber denkt. [[Dawid|Dāwid]] heiratet ihre Schwester [[Mikhal|Mīkhal]].
+[[Dawid|Dāwid]] antwortet, er sei zu gering, um der Schwiegersohn des **mèlèkh** zu werden. Als es so weit ist, wird Méřav [[ʿAdriʾel|ʿAdřīʾÉl]] gegeben (*1. Samuel* 18:19). Niemand erklärt, warum, und man weiß nicht, was sie darüber denkt. [[Dawid|Dāwid]] heiratet ihre Schwester [[Mikhal|Mīkhal]].
 
 ## Fünf Söhne, die getötet werden
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] hatte Leute aus [[Givʿon|Givʿōn]] töten lassen. Jahre später fordern sie sieben Männer aus seiner Familie. [[Dawid|Dāwid]] liefert ihnen zwei Söhne von [[Shaʾul-fils-de-Qish|Shāʾūl]] aus und fünf seiner Enkel, deren Vater [[ʿAdriʾel|ʿAdřīʾél]] ist (*2. Samuel* 21:8).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] hatte Leute aus [[Givʿon|Givʿōn]] töten lassen. Jahre später fordern sie sieben Männer aus seiner Familie. [[Dawid|Dāwid]] liefert ihnen zwei Söhne von [[Shaʾul-fils-de-Qish|Shāʾūl]] aus und fünf seiner Enkel, deren Vater [[ʿAdriʾel|ʿAdřīʾÉl]] ist (*2. Samuel* 21:8).
 
-Das Hebräische sagt, ihre Mutter sei [[Mikhal|Mīkhal]]. Aber [[Mikhal|Mīkhal]] hatte kein Kind (*2. Samuel* 6:23), und [[ʿAdriʾel|ʿAdřīʾél]] ist der Mann von Méřav. Mehrere Übersetzungen schreiben hier deshalb „Méřav“.
+Das Hebräische sagt, ihre Mutter sei [[Mikhal|Mīkhal]]. Aber [[Mikhal|Mīkhal]] hatte kein Kind (*2. Samuel* 6:23), und [[ʿAdriʾel|ʿAdřīʾÉl]] ist der Mann von Méřav. Mehrere Übersetzungen schreiben hier deshalb „Méřav“.
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Die Eltern: [[Shaʾul-fils-de-Qish|Shāʾūl]], der Vater, und [[ʾAḥinoʿam-f
 
 Die Geschwister: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]], [[Malki-Shuaʿ|Malkī-Shūaʿ]], [[Mikhal|Mīkhal]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]], [[ʾArmoni|ʾAřmonī]] und [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]].
 
-Der **ʾīsh**: [[ʿAdriʾel|ʿAdřīʾél]].
+Der **ʾīsh**: [[ʿAdriʾel|ʿAdřīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Der **ʾīsh**: [[ʿAdriʾel|ʿAdřīʾél]].
 ## Source
 
 4764 · מֵרַב
+
+Nature : personne

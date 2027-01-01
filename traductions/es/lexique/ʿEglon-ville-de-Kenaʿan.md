@@ -13,7 +13,7 @@
 
 ## Tomada en un día
 
-ʿÈglōn es una ciudad de las colinas, entre la montaña de [[Yehudah|Yəhūdāh]] y el mar. Su rey se llama [[Devir-melekh-de-ʿEglon|Dəvīř]]. Se une a otros cuatro reyes para castigar a [[Givʿon|Givʿōn]], que ha hecho la paz con [[Yisraʾel|Yisřāʾél]] (*Josué* 10:3-5).
+ʿÈglōn es una ciudad de las colinas, entre la montaña de [[Yehudah|Yəhūdāh]] y el mar. Su rey se llama [[Devir-melekh-de-ʿEglon|Dəvīř]]. Se une a otros cuatro reyes para castigar a [[Givʿon|Givʿōn]], que ha hecho la paz con [[Yisraʾel|YisřāʾÉl]] (*Josué* 10:3-5).
 
 Los cinco reyes son derrotados. Se esconden en una cueva, en [[Maqqedah|Maqqédāh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] los hace salir de ella y les da muerte (*Josué* 10:16-26).
 
@@ -40,3 +40,5 @@ Su rey: [[Devir-melekh-de-ʿEglon|Dəvīř]]. Las ciudades tomadas con ella: [[L
 5700 · עֶגְלוֹן
 
 El número 5700 sirve también para el rey de Mōʾāv.
+
+Nature : lieu

@@ -10,7 +10,7 @@
 
 „Aus welchem Land kommst du?“ Das fragte die alte Form dieses Wortes, *podapos*. Später fragte (*potapos* / ποταπός) etwas anderes: „Von welcher Art?“ ==Aus der Herkunft ist die Beschaffenheit geworden.==
 
-Das Wort kommt gern zusammen mit dem Staunen. Der Wind hat sich gelegt, das Meer ist ruhig geworden, und die Männer sagen: „Potapos *ist dieser, dass sogar die Winde und das Meer ihm gehorchen?*“ (*Matthäus* 8:27). Ein Jünger zeigt auf den Tempel: „*Lehrer, sieh nur,* potapoi *Steine und* potapai *Bauten!*“ (*Markus* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] erschrickt, als [[Gavriʾel|Gavřīʾél]] sie grüßt, und fragt sich, „potapos *dieser Gruß wohl sei*“ (*Lukas* 1:29).
+Das Wort kommt gern zusammen mit dem Staunen. Der Wind hat sich gelegt, das Meer ist ruhig geworden, und die Männer sagen: „Potapos *ist dieser, dass sogar die Winde und das Meer ihm gehorchen?*“ (*Matthäus* 8:27). Ein Jünger zeigt auf den Tempel: „*Lehrer, sieh nur,* potapoi *Steine und* potapai *Bauten!*“ (*Markus* 13:1). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] erschrickt, als [[Gavriʾel|GavřīʾÉl]] sie grüßt, und fragt sich, „potapos *dieser Gruß wohl sei*“ (*Lukas* 1:29).
 
 Ein Brief fordert damit zu einer bestimmten Lebensweise auf: Da sich all das auflösen soll, „potapous *müsst ihr dann sein*“ (*2. Petrus* 3:11).
 

@@ -14,16 +14,16 @@
 
 ## Between two lists
 
-Bāřūkh is the fifteenth of the **kohănīm** who seal the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:7 (10:6)). His neighbor [[Ginneton|Ginnəthōn]] is known from other lists of **kohănīm**. He is not.
+Bāřūkh is the fifteenth of the **kohănīm** who seal the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemiah* 10:7 (10:6)). His neighbor [[Ginneton|Ginnəthōn]] is known from other lists of **kohănīm**. He is not.
 
-A [[Barukh-fils-de-Zabbay|Bāřūkh]], son of [[Zabbay-pere-de-Barukh|Zabbay]], repaired the wall with ardor, as far as the door of the house of the high **kohén** (*Nehemiah* 3:20). It could be him. Nothing proves it. The [[Barukh|Bāřūkh]] who wrote at the dictation of [[Yirmeyahu|Yiřməyāhū]], for his part, lived long before.
+A [[Barukh-fils-de-Zabbay|Bāřūkh]], son of [[Zabbay-pere-de-Barukh|Zabbay]], repaired the wall with ardor, as far as the door of the house of the high **kohén** (*Nehemiah* 3:20). It could be him. Nothing proves it. The [[Barukh|Bāřūkh]] who wrote at the dictation of [[Yirmeyahu|YiřməYāhū]], for his part, lived long before.
 
 ## The same name
 
 Three other people bear it.
 
 - [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh, son of Kol-Ḥozèh]]
-- [[Barukh|Bāřūkh, son of Néřiyyāhū]]
+- [[Barukh|Bāřūkh, son of NéřiYYāhū]]
 - [[Barukh-fils-de-Zabbay|Bāřūkh, son of Zabbay]]
 
 ## How we know this
@@ -37,3 +37,5 @@ Three other people bear it.
 — · בָּרוּךְ
 
 Several people bear this name; the number 1263 belongs to all of them.
+
+Nature : personne

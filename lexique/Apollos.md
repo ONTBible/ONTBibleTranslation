@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Apollōs* / Ἀπολλῶς) est un nom grec. Il vient sans doute d'Apollōn, le nom d'un dieu des Grecs. Celui qui le porte est pourtant un Yəhūdī, un homme du peuple de [[Yisraʾel|Yisřāʾél]].
+(*Apollōs* / Ἀπολλῶς) est un nom grec. Il vient sans doute d'Apollōn, le nom d'un dieu des Grecs. Celui qui le porte est pourtant un Yəhūdī, un homme du peuple de [[Yisraʾel|YisřāʾÉl]].
 
 ## Un homme d'Alexandreia arrive à Efesos
 
@@ -44,3 +44,5 @@ Son nom revient une dernière fois dans la lettre à Tite. Il est en voyage avec
 G625 · Ἀπολλῶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀπολλῶς.
+
+Nature : personne

@@ -15,13 +15,13 @@
 
 ## Aus Nətofāh oder vielleicht nicht
 
-Tanḥumèth ist ein Elternteil von [[Serayah-fils-de-Tanḥumet|Səřāyāh]], einem der Befehlshaber, die sich in [[Mitspah|Mitspāh]] beim Statthalter [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] einfinden.
+Tanḥumèth ist ein Elternteil von [[Serayah-fils-de-Tanḥumet|SəřāYāh]], einem der Befehlshaber, die sich in [[Mitspah|Mitspāh]] beim Statthalter [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] einfinden.
 
-Zwei Bücher geben die Liste dieser Befehlshaber, und sie sagen nicht ganz dasselbe. In *2. Könige* 25:23 liest man „[[Serayah-fils-de-Tanḥumet|Səřāyāh]]*, Sohn von Tanḥumèth, der [[Netofah|Nətofāthī]]*“: der Mann aus der Stadt [[Netofah|Nətofāh]]. In *Jeremia* 40:8 schieben sich andere Wörter dazwischen, „*und die Söhne von [[ʿOfay|ʿŌfay]]*“. Dann ist es [[ʿOfay|ʿŌfay]], der aus [[Netofah|Nətofāh]] kommt. Man weiß also nicht, woher die Familie von Tanḥumèth stammte.
+Zwei Bücher geben die Liste dieser Befehlshaber, und sie sagen nicht ganz dasselbe. In *2. Könige* 25:23 liest man „[[Serayah-fils-de-Tanḥumet|SəřāYāh]]*, Sohn von Tanḥumèth, der [[Netofah|Nətofāthī]]*“: der Mann aus der Stadt [[Netofah|Nətofāh]]. In *Jeremia* 40:8 schieben sich andere Wörter dazwischen, „*und die Söhne von [[ʿOfay|ʿŌfay]]*“. Dann ist es [[ʿOfay|ʿŌfay]], der aus [[Netofah|Nətofāh]] kommt. Man weiß also nicht, woher die Familie von Tanḥumèth stammte.
 
 ## Siehe auch
 
-Der Sohn: [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
+Der Sohn: [[Serayah-fils-de-Tanḥumet|SəřāYāh]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Der Sohn: [[Serayah-fils-de-Tanḥumet|Səřāyāh]].
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

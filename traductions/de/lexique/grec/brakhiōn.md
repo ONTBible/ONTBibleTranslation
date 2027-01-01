@@ -18,7 +18,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] erzählt von demselben Auszug: „*Mit erhobenem* brakhiōn *führte er sie von dort heraus*“ (*Apostelgeschichte* 13:17). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sagt: „*Er hat mit seinem* brakhiōn *eine starke Tat getan*“ (*Lukas* 1:51).
 
-Die dritte Stelle zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Und der* brakhiōn *von* **YHWH**, *wem ist er enthüllt worden?*“ (*Johannes* 12:38). Im Hebräischen von *Jesaja* 53:1 steht tatsächlich *zəřōaʿ*. Vor den Augen der Menge sind Zeichen geschehen, und sie vertraut nicht.
+Die dritte Stelle zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Und der* brakhiōn *von* **YHWH**, *wem ist er enthüllt worden?*“ (*Johannes* 12:38). Im Hebräischen von *Jesaja* 53:1 steht tatsächlich *zəřōaʿ*. Vor den Augen der Menge sind Zeichen geschehen, und sie vertraut nicht.
 
 ## Woher wir das wissen
 

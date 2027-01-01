@@ -19,7 +19,7 @@ Bigway（ビㇰ゙ワィ）は、民が[[Bavel|Bāvèl]]（バーヴェㇽ゚）
 ほかに2人がこの名を持っています。
 
 - [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（ビㇰ゙ワィ）、最初に帰還した一族の先祖]]
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（ビㇰ゙ワィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（ビㇰ゙ワィ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Bigway（ビㇰ゙ワィ）は、民が[[Bavel|Bāvèl]]（バーヴェㇽ゚）
 — · בִּגְוַי
 
 この名を持つ人は何人もいます。902番は、その全員に共通の番号です。
+
+Nature : personne

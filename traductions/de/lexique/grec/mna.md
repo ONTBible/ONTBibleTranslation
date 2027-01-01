@@ -12,7 +12,7 @@ Die *mna*, auf Deutsch die Mine, ist ein Gewicht und auch ==eine Geldsumme: hund
 
 ### Ein Wort aus dem semitischen Raum
 
-Die Griechen haben diesen Namen nicht erfunden, sie haben ihn aus der semitischen Welt übernommen. Das Hebräische hat denselben: (*mānèh* / מָנֶה | *mna* / μνᾶ). Das Buch von [[Yeḥezqeʾl|Yəḥèzqéʾl]] legt fest, wie viel sie wiegt (*Ezechiel* 45:12).
+Die Griechen haben diesen Namen nicht erfunden, sie haben ihn aus der semitischen Welt übernommen. Das Hebräische hat denselben: (*mānèh* / מָנֶה | *mna* / μνᾶ). Das Buch von [[Yeḥezqeʾl|YəḥèzqÉʾl]] legt fest, wie viel sie wiegt (*Ezechiel* 45:12).
 
 ### In einem Tuch
 

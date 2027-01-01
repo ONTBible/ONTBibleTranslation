@@ -35,3 +35,5 @@ Der Halt davor: [[Surakousai]]. Der Halt danach: [[Potioloi]]. Das Land: [[Itali
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

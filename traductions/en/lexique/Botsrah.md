@@ -16,7 +16,7 @@
 
 It gave [[ʾEdom|ʾĔdōm]] a king very early: [[Yovav-fils-de-Zeraḥ|Yōvāv]], son of [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], “*from Botsřāh*” (*Genesis* 36:33). After that, when people want to speak of the whole country, this is the city they name.
 
-[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] announces a fire that “*will devour the palaces of Botsřāh*” (*Amos* 1:12). [[Yirmeyahu|Yiřməyāhū]] sees an eagle spreading its wings over it (*Jeremiah* 49:22).
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] announces a fire that “*will devour the palaces of Botsřāh*” (*Amos* 1:12). [[Yirmeyahu|YiřməYāhū]] sees an eagle spreading its wings over it (*Jeremiah* 49:22).
 
 ## The one who comes from Botsřāh
 
@@ -42,3 +42,5 @@ South and east of the Salt Sea, on a spur surrounded by ravines, the village of 
 ## Source
 
 1224 · בָּצְרָה
+
+Nature : lieu

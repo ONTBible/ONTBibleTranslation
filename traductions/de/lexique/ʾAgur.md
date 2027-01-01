@@ -20,11 +20,11 @@ Die rabbinischen Ausleger sehen darin später einen anderen Namen für [[Shelomo
 
 Der erste Vers ist einer der umstrittensten des Buches, und man muss sehen, warum.
 
-Nach dem Namen kommt *ha-massāʾ*. Das ist ==„der Orakelspruch“== — wörtlich die Last, die man trägt — oder es ist ==„der Massaʾiter“==: [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] ist ein Sohn von [[Yishmāʿéʾl]] (*Genesis* 25:14). ʾĀgūř wäre dann ein Weiser, der nicht aus [[Yisřāʾél]] stammt. Das nächste Kapitel stellt dieselbe Frage: Es beginnt mit den Worten von [[Lemuʾel|Ləmūʾél]], *mèlèkh massāʾ*, „König, ein Orakelspruch“ oder „König von [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]“ (*Sprichwörter* 31:1). Beide Lesarten sind möglich, und der Text entscheidet es nicht.
+Nach dem Namen kommt *ha-massāʾ*. Das ist ==„der Orakelspruch“== — wörtlich die Last, die man trägt — oder es ist ==„der Massaʾiter“==: [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] ist ein Sohn von [[YishmāʿÉʾl]] (*Genesis* 25:14). ʾĀgūř wäre dann ein Weiser, der nicht aus [[YisřāʾÉl]] stammt. Das nächste Kapitel stellt dieselbe Frage: Es beginnt mit den Worten von [[Lemuʾel|LəmūʾÉl]], *mèlèkh massāʾ*, „König, ein Orakelspruch“ oder „König von [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]“ (*Sprichwörter* 31:1). Beide Lesarten sind möglich, und der Text entscheidet es nicht.
 
 Dann: *nəʾum ha-gèvèř* — „Wort des Mannes“. Das ist die Formel, mit der die Orakelsprüche von [[Bilʿām]] beginnen (*Numeri* 24:3) und die letzten Worte von [[Dāwid]] (*2. Samuel* 23:1). Der Text gibt ʾĀgūř denselben Auftakt wie ihnen und dasselbe Wort: **gèvèř**.
 
-Schließlich: *lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]] wə-[[ʾUkhal|ʾUkhāl]]*. Das sind zwei Namen, die Leute, an die er sich wendet — oder, wenn man dieselben Buchstaben anders trennt, „*ich habe mich erschöpft, o* **ʾÉl**, *ich habe mich erschöpft, und ich bin am Ende*“. ==Die Buchstaben tragen beides.==
+Schließlich: *lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]], lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]] wə-[[ʾUkhal|ʾUkhāl]]*. Das sind zwei Namen, die Leute, an die er sich wendet — oder, wenn man dieselben Buchstaben anders trennt, „*ich habe mich erschöpft, o* **ʾÉl**, *ich habe mich erschöpft, und ich bin am Ende*“. ==Die Buchstaben tragen beides.==
 
 ## Der Mann, der nicht weiß
 
@@ -53,3 +53,5 @@ Was er nicht zu haben gesteht: **ḥokhmāh**. Der, den die Überlieferung in ih
 ## Source
 
 94 · אָגוּר
+
+Nature : personne

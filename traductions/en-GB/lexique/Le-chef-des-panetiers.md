@@ -31,3 +31,5 @@ On the third day, [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] gives a feast for his s
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

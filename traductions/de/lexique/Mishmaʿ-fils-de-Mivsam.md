@@ -13,21 +13,21 @@
 
 ## Ein Ausgangspunkt
 
-Die Liste von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] geht von Sohn zu Sohn hinab, nur einer pro Generation: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Dort hält sie an und beginnt neu bei ihm: „*und die Söhne von Mishmāʿ*“ (*1. Chronik* 4:25-26). Es folgen [[Ḥammuʾel|Ḥammūʾél]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] und [[Shimʿi-fils-de-Zakkur|Shimʿī]].
+Die Liste von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] geht von Sohn zu Sohn hinab, nur einer pro Generation: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Dort hält sie an und beginnt neu bei ihm: „*und die Söhne von Mishmāʿ*“ (*1. Chronik* 4:25-26). Es folgen [[Ḥammuʾel|ḤammūʾÉl]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] und [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
-Mishmāʿ war also wohl der Vorfahr, auf den sich ein Zweig des Stammes berief. Ein Sohn von [[Yishmaʿeʾl|Yishmāʿéʾl]] trägt denselben Namen (*Genesis* 25:14).
+Mishmāʿ war also wohl der Vorfahr, auf den sich ein Zweig des Stammes berief. Ein Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] trägt denselben Namen (*Genesis* 25:14).
 
 ## Siehe auch
 
 Das Haus: [[Mivsam-fils-de-Shallum|Mivsām]], der Vater.
 
-Der Sohn: [[Ḥammuʾel|Ḥammūʾél]].
+Der Sohn: [[Ḥammuʾel|ḤammūʾÉl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ, Sohn von Yishmāʿéʾl]]
+- [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ, Sohn von YishmāʿÉʾl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · מִשְׁמָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 4927 gehört ihnen allen.
+
+Nature : personne

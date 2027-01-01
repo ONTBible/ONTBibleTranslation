@@ -1,4 +1,4 @@
-# Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子
+# Zakkūř（ザックーㇽ）、MattanYāh（マッタンヤー）の息子
 
 ## 発音
 
@@ -16,11 +16,11 @@
 
 Zakkūř（ザックーㇽ）は、この物語では何もしません。名が挙がるのは、[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）が誰の息子なのかを言うためです。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、神の家の倉を守る三人を選んだところです。[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）は彼らを助けることになります。父と祖父の名を添えて紹介されるのは、彼だけです。「[[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]（マッタンヤー）*の息子Zakkūř（ザックーㇽ）の息子、[[Ḥanan-fils-de-Zakkur|Ḥānān]]*（ʿハーナーン）」（*ネヘミヤ記* 13:13）。節は、この人選全体の理由を挙げています。信頼できる人々と見られていたからです。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は、神の家の倉を守る三人を選んだところです。[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）は彼らを助けることになります。父と祖父の名を添えて紹介されるのは、彼だけです。「[[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]（マッタンヤー）*の息子Zakkūř（ザックーㇽ）の息子、[[Ḥanan-fils-de-Zakkur|Ḥānān]]*（ʿハーナーン）」（*ネヘミヤ記* 13:13）。節は、この人選全体の理由を挙げています。信頼できる人々と見られていたからです。
 
 ## あわせて読む
 
-家：父[[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]（マッタンヤー）。
+家：父[[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]（マッタンヤー）。
 
 息子：[[Ḥanan-fils-de-Zakkur|Ḥānān]]（ʿハーナーン）。
 
@@ -32,8 +32,8 @@ Zakkūř（ザックーㇽ）は、この物語では何もしません。名が
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（ザックーㇽ）、YaʿăziYYāhū（ヤʿア˘ズィッヤーフー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、ḤammūʾÉl（ʿハㇺムーエーㇽ゚）の息子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
@@ -48,3 +48,5 @@ Zakkūř（ザックーㇽ）は、この物語では何もしません。名が
 — · זַכּוּר
 
 この名を持つ人は何人もいます。2139番は、その全員に共通の番号です。
+
+Nature : personne

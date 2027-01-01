@@ -16,7 +16,7 @@
 
 hā-Řoʾèh es un hijo de [[Shoval-fils-de-Ḥur|Shōvāl]], el padre de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Crónicas* 2:52). Su nombre empieza por el artículo: *hā-*, «el». En algunos países se oye *el Juan*, *la María*; en hebreo, un nombre de persona casi nunca lo lleva.
 
-Dos capítulos más adelante, [[Shoval-fils-de-Ḥur|Shōvāl]] tiene un hijo llamado Řəʾāyāh, «Yāh ha visto» (*1 Crónicas* 4:2). Los dos nombres vienen del mismo verbo, ver. Por eso se piensa que es el mismo hombre. El final del primer versículo, «*la mitad de los [[Menuḥot|Mənuḥōth]]*», designa probablemente una parte de un clan. Sigue siendo oscuro.
+Dos capítulos más adelante, [[Shoval-fils-de-Ḥur|Shōvāl]] tiene un hijo llamado ŘəʾāYāh, «Yāh ha visto» (*1 Crónicas* 4:2). Los dos nombres vienen del mismo verbo, ver. Por eso se piensa que es el mismo hombre. El final del primer versículo, «*la mitad de los [[Menuḥot|Mənuḥōth]]*», designa probablemente una parte de un clan. Sigue siendo oscuro.
 
 ## Ver también
 
@@ -33,3 +33,5 @@ Su hijo: [[Yaḥat-fils-de-Reʾayah|Yaḥath]].
 ## Source
 
 7204 · הָרֹאֶה
+
+Nature : personne

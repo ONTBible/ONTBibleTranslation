@@ -1,4 +1,4 @@
-# Gədalyāhū, son of Pashḥūř
+# GədalYāhū, son of Pashḥūř
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Gədalyāhū* / גְּדַלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
+(*GədalYāhū* / גְּדַלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
 
 ## He wants the death of the nāvīʾ
 
-[[Yirmeyahu|Yiřməyāhū]] keeps telling the crowd that the city will be taken, and that only those who surrender will live. Four men hear him. Gədalyāhū, son of [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], is the second (*Jeremiah* 38:1).
+[[Yirmeyahu|YiřməYāhū]] keeps telling the crowd that the city will be taken, and that only those who surrender will live. Four men hear him. GədalYāhū, son of [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], is the second (*Jeremiah* 38:1).
 
-They go to the **mèlèkh** to ask for his death, then they throw [[Yirmeyahu|Yiřməyāhū]] into a cistern. This man must not be confused with another [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the one whom [[Bavel|Bāvèl]] will name governor and with whom [[Yirmeyahu|Yiřməyāhū]] will go to live.
+They go to the **mèlèkh** to ask for his death, then they throw [[Yirmeyahu|YiřməYāhū]] into a cistern. This man must not be confused with another [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], the one whom [[Bavel|Bāvèl]] will name governor and with whom [[Yirmeyahu|YiřməYāhū]] will go to live.
 
 ## See also
 
@@ -27,8 +27,8 @@ House: [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], the father.
 
 Two other people bear it.
 
-- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū, son of ʾĂḥīqām]]
-- [[Gedalyahu-fils-de-Yedutun|Gədalyāhū, son of Yədūthūn]]
+- [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū, son of ʾĂḥīqām]]
+- [[Gedalyahu-fils-de-Yedutun|GədalYāhū, son of Yədūthūn]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · גְּדַלְיָהוּ
 
 Several people bear this name; the number 1436 belongs to all of them.
+
+Nature : personne

@@ -28,9 +28,9 @@ El límite es inmenso. *Deuteronomio* 11:24 y *Josué* 1:4 lo repiten. Y está e
 
 ## Una piedra en medio del agua
 
-Mucho más tarde, [[Yirmeyahu|Yiřməyāhū]] escribe en un rollo toda la desgracia que vendrá sobre [[Bāvèl]]. El que se lo lleva debe leerlo allí en voz alta. Luego le atará una piedra, y ==lo arrojará en medio de Pəřāth== (*Jeremías* 51:63). Así se hundirá la ciudad.
+Mucho más tarde, [[Yirmeyahu|YiřməYāhū]] escribe en un rollo toda la desgracia que vendrá sobre [[Bāvèl]]. El que se lo lleva debe leerlo allí en voz alta. Luego le atará una piedra, y ==lo arrojará en medio de Pəřāth== (*Jeremías* 51:63). Así se hundirá la ciudad.
 
-Es el mismo nombre, Pəřāth, que en el jardín (*Génesis* 2:14). ==El río del comienzo es también aquel donde se ahoga una palabra de final.== [[Yirmeyahu|Yiřməyāhū]] no lo subraya. Pero conoce la primera página: en otro lugar, para decir un país en ruinas, retoma sus palabras, *thohū wā-vohū* (*Jeremías* 4:23).
+Es el mismo nombre, Pəřāth, que en el jardín (*Génesis* 2:14). ==El río del comienzo es también aquel donde se ahoga una palabra de final.== [[Yirmeyahu|YiřməYāhū]] no lo subraya. Pero conoce la primera página: en otro lugar, para decir un país en ruinas, retoma sus palabras, *thohū wā-vohū* (*Jeremías* 4:23).
 
 ## En griego
 
@@ -60,3 +60,5 @@ Pəřāth
 
 6578 · פְּרָת
 G2166 · Εὐφράτης
+
+Nature : lieu

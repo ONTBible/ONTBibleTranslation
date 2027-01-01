@@ -26,3 +26,5 @@
 ## Source
 
 6401 · פִּלְחָא
+
+Nature : personne

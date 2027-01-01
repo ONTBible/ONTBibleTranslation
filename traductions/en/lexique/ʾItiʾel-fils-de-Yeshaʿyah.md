@@ -1,4 +1,4 @@
-# ʾĪthīʾél, son of Yəshaʿyāh
+# ʾĪthīʾÉl, son of YəshaʿYāh
 
 ## Pronunciation
 
@@ -9,23 +9,23 @@
 
 ## The **Shém**
 
-(*ʾĪthīʾél* / אִיתִיאֵל). It is not certain what this name means. It ends with **ʾÉl**, God.
+(*ʾĪthīʾÉl* / אִיתִיאֵל). It is not certain what this name means. It ends with **ʾÉl**, God.
 
 ## A name that Proverbs repeats
 
-ʾĪthīʾél is an ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], a man of [[Binyamin|Binyāmin]] who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*Nehemiah* 11:7). The name is read in only one other place. In the book of *Proverbs*, a certain [[ʾAgur|ʾĀgūř]] addresses his words “*to ʾĪthīʾél, to ʾĪthīʾél*” (*Proverbs* 30:1). This [[ʾItiʾel-à-qui-parle-ʾAgur|other ʾĪthīʾél]] is just as little known, and nothing connects them.
+ʾĪthīʾÉl is an ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], a man of [[Binyamin|Binyāmin]] who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*Nehemiah* 11:7). The name is read in only one other place. In the book of *Proverbs*, a certain [[ʾAgur|ʾĀgūř]] addresses his words “*to ʾĪthīʾÉl, to ʾĪthīʾÉl*” (*Proverbs* 30:1). This [[ʾItiʾel-à-qui-parle-ʾAgur|other ʾĪthīʾÉl]] is just as little known, and nothing connects them.
 
 ## See also
 
-House: [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh]], the father.
+House: [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh]], the father.
 
-Son: [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]].
+Son: [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél, to whom ʾĀgūř speaks]]
+- [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl, to whom ʾĀgūř speaks]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · אִיתִיאֵל
 
 Several people bear this name; the number 384 belongs to all of them.
+
+Nature : personne

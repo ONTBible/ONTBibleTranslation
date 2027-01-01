@@ -30,7 +30,7 @@ La seconde fois, au verset 22, ʾAshshūř est ==un fils de [[Shem-fils-de-Noa�
 
 ## Ce qu'il deviendra
 
-La *Genèse* n'en dit pas plus. Le reste viendra bien après, et ce sera dur. En *2 Rois* 17:6, le **mèlèkh** d'ʾAshshūř prend [[Shomron|Shoməřōn]] et ==emmène [[Yisraʾel|Yisřāʾél]] loin de son pays==.
+La *Genèse* n'en dit pas plus. Le reste viendra bien après, et ce sera dur. En *2 Rois* 17:6, le **mèlèkh** d'ʾAshshūř prend [[Shomron|Shoməřōn]] et ==emmène [[Yisraʾel|YisřāʾÉl]] loin de son pays==.
 
 *Ésaïe* 10:5 lui donne pourtant un nom étrange : « *ʾAshshūř, bâton de ma colère* » (*shévèt ʾappī* / שֵׁבֶט אַפִּי). L'empire croit marcher pour lui-même. Dans la bouche de **YHWH**, il n'est qu'un bâton dans une main.
 
@@ -54,3 +54,5 @@ Les villes : [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[K�
 ## Source
 
 804 · אַשּׁוּר
+
+Nature : personne · peuple · lieu

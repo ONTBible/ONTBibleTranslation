@@ -20,7 +20,7 @@ This is the most frequent use here. A paralysed man picks up his bed and goes ou
 
 ### Trembling
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it 9 times out of 27 for (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), “to tremble”. The guests of [[ʾAdoniyyah|ʾĂdoniyyāh]] tremble, get up and go off, each his own way (*1 Kings* 1:49). The Hebrew sees the body that shudders; the Greek, the man who has gone out of himself.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it 9 times out of 27 for (*ḥāřad* / חָרַד | *existēmi* / ἐξίστημι), “to tremble”. The guests of [[ʾAdoniyyah|ʾĂdoniYYāh]] tremble, get up and go off, each his own way (*1 Kings* 1:49). The Hebrew sees the body that shudders; the Greek, the man who has gone out of himself.
 
 ### Mad?
 

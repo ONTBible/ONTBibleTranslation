@@ -1,4 +1,4 @@
-# ʿAmmīʾél, Sohn von Gəmallī
+# ʿAmmīʾÉl, Sohn von Gəmallī
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל). Der Name bedeutet „mein Verwandter ist **ʾÉl**“.
+(*ʿAmmīʾÉl* / עַמִּיאֵל). Der Name bedeutet „mein Verwandter ist **ʾÉl**“.
 
 ## Wie Heuschrecken
 
-ʿAmmīʾél wird vom Stamm [[Dan|Dān]] nach [[Kenaʿan|Kənaʿan]] geschickt (*Numeri* 13:12).
+ʿAmmīʾÉl wird vom Stamm [[Dan|Dān]] nach [[Kenaʿan|Kənaʿan]] geschickt (*Numeri* 13:12).
 
-Bei der Rückkehr erzählen er und seine Gefährten, was sie erschreckt hat. Sie haben sehr große Männer gesehen, die Söhne von [[ʿAnaq|ʿĂnāq]]: „*Wir waren in unseren Augen wie Heuschrecken, und wir waren es auch in ihren Augen*“ (*Numeri* 13:33). [[Kalev|Kālév]] und [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sagen, dass man keine Angst haben soll. ʿAmmīʾél und die neun anderen folgen ihnen nicht. Das Volk weint die ganze Nacht.
+Bei der Rückkehr erzählen er und seine Gefährten, was sie erschreckt hat. Sie haben sehr große Männer gesehen, die Söhne von [[ʿAnaq|ʿĂnāq]]: „*Wir waren in unseren Augen wie Heuschrecken, und wir waren es auch in ihren Augen*“ (*Numeri* 13:33). [[Kalev|Kālév]] und [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sagen, dass man keine Angst haben soll. ʿAmmīʾÉl und die neun anderen folgen ihnen nicht. Das Volk weint die ganze Nacht.
 
 ## Siehe auch
 
@@ -26,8 +26,8 @@ Das Haus: [[Gemalli|Gəmallī]], der Vater.
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél, Sohn von ʿOvéd ʾĔdōm]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél, Vater von Mākhīř]]
+- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl, Sohn von ʿOvéd ʾĔdōm]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl, Vater von Mākhīř]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · עַמִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5988 gehört ihnen allen.
+
+Nature : personne

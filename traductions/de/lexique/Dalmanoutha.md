@@ -36,3 +36,5 @@ Das Land: [[Galil|Gālīl]]. Die Stadt, an die man oft denkt: [[Migdal|Migdāl]]
 ## Source
 
 G1148 · Δαλμανουθά
+
+Nature : lieu

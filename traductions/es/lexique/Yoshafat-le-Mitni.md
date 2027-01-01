@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · יוֹשָׁפָט
 
 Varias personas llevan este nombre; el número 3146 es el de todas ellas.
+
+Nature : personne

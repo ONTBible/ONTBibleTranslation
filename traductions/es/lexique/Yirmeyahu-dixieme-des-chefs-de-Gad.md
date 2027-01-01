@@ -1,4 +1,4 @@
-# Yiřməyāhū, décimo de los jefes de Gād
+# YiřməYāhū, décimo de los jefes de Gād
 
 ## Pronunciación
 
@@ -11,22 +11,22 @@
 
 ## El **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**.
 
 ## El décimo
 
-«*Yiřməyāhū, el décimo; [[Makhbannay]], el undécimo*» (*1 Crónicas* 12:14 (12:13)). La lista de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]] termina con estos dos nombres.
+«*YiřməYāhū, el décimo; [[Makhbannay]], el undécimo*» (*1 Crónicas* 12:14 (12:13)). La lista de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]] termina con estos dos nombres.
 
-El quinto jefe ya se llamaba [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]. El hebreo escribe el nombre corto para uno y el nombre largo para el otro. ¿Es una casualidad, o una manera de no confundirlos? El texto no lo dice. A los dos los llaman «*comandantes del ejército*» (*1 Crónicas* 12:15 (12:14)).
+El quinto jefe ya se llamaba [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]]. El hebreo escribe el nombre corto para uno y el nombre largo para el otro. ¿Es una casualidad, o una manera de no confundirlos? El texto no lo dice. A los dos los llaman «*comandantes del ejército*» (*1 Crónicas* 12:15 (12:14)).
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū de Livnāh]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, arquero de Binyāmin]]
-- [[Yirmeyahu|Yiřməyāhū, hijo de Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, hijo de Ḥăvatstsinyāh]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū de Livnāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, arquero de Binyāmin]]
+- [[Yirmeyahu|YiřməYāhū, hijo de ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, hijo de Ḥăvatstsinyāh]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras cuatro personas lo llevan.
 — · יִרְמְיָהוּ
 
 Varias personas llevan este nombre; el número 3414 es el de todas ellas.
+
+Nature : personne

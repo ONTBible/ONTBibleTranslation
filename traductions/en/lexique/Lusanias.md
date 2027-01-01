@@ -27,3 +27,5 @@ Lusanias is the third. He holds [[Abilene|Abilēnē]] (*Luke* 3:1), a mountain r
 G3078 · Λυσανίας
 
 This name comes to us only from the Greek of the New Testament: Λυσανίας.
+
+Nature : personne

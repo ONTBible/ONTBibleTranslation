@@ -10,7 +10,7 @@ Eine Frau liegt in den Wehen, und sie schreit. Das ist die Szene in der Offenbar
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt es für sich selbst. Er schreibt an die Leute in [[Galatia]]: „*Meine Kinder, um die ich von Neuem* ōdinō, *bis der Gesalbte in euch Gestalt gewinnt*“ (*Galater* 4:19). ==Ein Mann sagt, er liege in den Wehen==, und das zum zweiten Mal.
 
-Etwas später zitiert er [[Yeshaʿyahu|Yəshaʿyāhū]], der zu einer unfruchtbaren Frau spricht: „*Brich los und schrei, die du nicht* ōdinousa“ (*Galater* 4:27). Das Hebräische von *Jesaja* 54:1 sagt hier *loʾ ḥālāh*, „sie lag nicht in den Wehen“.
+Etwas später zitiert er [[Yeshaʿyahu|YəshaʿYāhū]], der zu einer unfruchtbaren Frau spricht: „*Brich los und schrei, die du nicht* ōdinousa“ (*Galater* 4:27). Das Hebräische von *Jesaja* 54:1 sagt hier *loʾ ḥālāh*, „sie lag nicht in den Wehen“.
 
 ## Woher wir das wissen
 

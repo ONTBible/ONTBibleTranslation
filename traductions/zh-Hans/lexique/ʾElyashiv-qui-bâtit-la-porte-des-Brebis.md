@@ -14,9 +14,9 @@
 
 ## 头一个动手的人
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）说动了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民，要把城墙重新立起来。书里就绕着工地走了一圈，一座门接一座门，写下修建的人。第一个就是 ʾÈlyāshīv（艾勒雅¯席¯弗），**kohén gādōl**（科亥恩·加¯多¯勒），全体 **kohănīm**（科哈˘尼¯姆）的首领。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）说动了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民，要把城墙重新立起来。书里就绕着工地走了一圈，一座门接一座门，写下修建的人。第一个就是 ʾÈlyāshīv（艾勒雅¯席¯弗），**kohén gādōl**（科亥恩·加¯多¯勒），全体 **kohănīm**（科哈˘尼¯姆）的首领。
 
-他和自己的弟兄们动手，建起羊门。他们把门分别为圣，再装上门扇（*尼希米记* 3:1）。他们接着修下去，一直修到两座塔楼，Méʾāh（梅阿¯°）楼和 [[Ḥananʾel|Ḥănanʾél]]（海˘纳恩埃勒）楼。
+他和自己的弟兄们动手，建起羊门。他们把门分别为圣，再装上门扇（*尼希米记* 3:1）。他们接着修下去，一直修到两座塔楼，Méʾāh（梅阿¯°）楼和 [[Ḥananʾel|ḤănanʾÉl]]（海˘纳恩埃勒）楼。
 
 ## 一座很长的房子
 
@@ -32,7 +32,7 @@
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾÈlyāshīv（艾勒雅¯席¯弗）]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（艾勒雅¯席¯弗），娶了外族女人的歌手]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv（艾勒雅¯席¯弗），Yōyāqīm（约¯雅¯季¯姆）的儿子]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（艾勒雅¯席¯弗），负责库房的 kohén（科亥恩）]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（艾勒雅¯席¯弗），第十一班的 kohén（科亥恩）]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv（艾勒雅¯席¯弗），Yəhōḥānān（耶荷¯海¯纳¯恩）的父亲]]
@@ -48,3 +48,5 @@
 — · אֶלְיָשִׁיב
 
 叫这个名字的不止一个人；编号 475 是他们共用的。
+
+Nature : personne

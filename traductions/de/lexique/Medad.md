@@ -27,3 +27,5 @@ Ein Junge läuft, um es [[Mosheh|Moshèh]] zu sagen. [[Yehoshuaʿ-fils-de-Nun|Y�
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

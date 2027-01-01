@@ -14,13 +14,13 @@
 
 ## 另一位妻子
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）已经有了几个儿子，文本又加上一句：“*他另有一位 **ʾishshāh**（以什沙¯°），名叫 ʿĂtāřāh（亚˘塔¯喇¯°）；她是 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）的母亲*”（*历代志上* 2:26）。
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）已经有了几个儿子，文本又加上一句：“*他另有一位 **ʾishshāh**（以什沙¯°），名叫 ʿĂtāřāh（亚˘塔¯喇¯°）；她是 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）的母亲*”（*历代志上* 2:26）。
 
 写出名字的儿子，她只有一个，[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。但名单追这个儿子的家族，比追别的儿子远得多。ʿĂtāřāh（亚˘塔¯喇¯°）的名字靠他留了下来，第一位妻子却没有清楚地写出名字。
 
 ## 另见
 
-**ʾīsh**（以¯什）：[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）。
+**ʾīsh**（以¯什）：[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）。
 
 儿子：[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）。
 
@@ -33,3 +33,5 @@
 ## Source
 
 5851 · עֲטָרָה
+
+Nature : personne

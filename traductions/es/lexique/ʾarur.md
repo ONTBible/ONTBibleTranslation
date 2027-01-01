@@ -35,7 +35,7 @@ Esas cosas se hacen a menudo en secreto, contra alguien que no puede defenderse.
 
 ## Bendito, maldito: ¿quién decide?
 
-Un rey le paga a un adivino para que maldiga a [[Yisraʾel|Yisřāʾél]]: «*Aquel a quien tú maldices queda maldito*» (Números 22:6). Confía en que la palabra actúe sola. **ʾĔlohīm** le responde al adivino: «*No maldecirás a este pueblo, porque es bendito*» (22:12). ==La última palabra no la tiene el que sabe la fórmula.==
+Un rey le paga a un adivino para que maldiga a [[Yisraʾel|YisřāʾÉl]]: «*Aquel a quien tú maldices queda maldito*» (Números 22:6). Confía en que la palabra actúe sola. **ʾĔlohīm** le responde al adivino: «*No maldecirás a este pueblo, porque es bendito*» (22:12). ==La última palabra no la tiene el que sabe la fórmula.==
 
 La promesa hecha a [[ʾAvřām]] ya lo decía: «*Bendeciré a los que te bendigan; al que te rebaje, lo maldeciré*» (Génesis 12:3). En este versículo hay dos verbos. *Qallél*, que se traduce también por «maldecir», es tomar a alguien a la ligera, rebajarlo. *ʾĀřař* es la respuesta de **YHWH**.
 

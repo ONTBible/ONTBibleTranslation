@@ -1,4 +1,4 @@
-# Nəʿařyāh, son of Shəmaʿyāh
+# NəʿařYāh, son of ShəmaʿYāh
 
 ## Pronunciation
 
@@ -11,25 +11,25 @@
 
 ## The **Shém**
 
-(*Nəʿařyāh* / נְעַרְיָה). The name means “boy of Yāh”, in the sense of a young servant: *naʿař* is the boy. *Yāh* is a short form of **YHWH**.
+(*NəʿařYāh* / נְעַרְיָה). The name means “boy of Yāh”, in the sense of a young servant: *naʿař* is the boy. *Yāh* is a short form of **YHWH**.
 
 ## The fourth son, and the rest of the line
 
-[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] has several sons, and Nəʿařyāh is only the fourth (*1 Chronicles* 3:22). Yet it is his branch that the list chooses to follow. It gives him three sons and counts them: “*three*” (*1 Chronicles* 3:23). Then the eldest of the three, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], will have seven sons. We are then two generations from the end of the list, which began with [[Dawid|Dāwid]].
+[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] has several sons, and NəʿařYāh is only the fourth (*1 Chronicles* 3:22). Yet it is his branch that the list chooses to follow. It gives him three sons and counts them: “*three*” (*1 Chronicles* 3:23). Then the eldest of the three, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], will have seven sons. We are then two generations from the end of the list, which began with [[Dawid|Dāwid]].
 
 ## See also
 
-House: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], the father.
 
 Brothers: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] and [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
-Children: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]] and [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Children: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]] and [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh, son of Yishʿī]]
+- [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh, son of Yishʿī]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · נְעַרְיָה
 
 Several people bear this name; the number 5294 belongs to all of them.
+
+Nature : personne

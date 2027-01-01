@@ -38,3 +38,5 @@ Die Insel, von der der Wind das Schiff fortgetrieben hat: [[Krete|Krētē]]. Die
 ## Source
 
 G99 · Ἀδρίας
+
+Nature : lieu

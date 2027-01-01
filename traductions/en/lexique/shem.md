@@ -50,10 +50,6 @@ An ancient master, Rabbi Aḥa, was puzzled by this, with the verse from Job in 
 - [*The American Heritage Dictionary of the English Language*, under “name”](https://www.ahdictionary.com/word/search.html?q=name), fifth edition: “made a name for himself”.
 - [The King James Version of the Bible](https://www.gutenberg.org/cache/epub/10/pg10.txt), for “men of renown”.
 
-## Formes
-
-shémōth
-
 ## Source
 
 8034 · שֵׁם

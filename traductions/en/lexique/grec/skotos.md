@@ -14,11 +14,11 @@ At midday, “*there was* skotos *over all the* **ʾèřèts** *until the ninth 
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it very consistently. Out of 87 uses compared, 68 have (*ḥoshèkh* / חֹשֶׁךְ | *skotos* / σκότος). ==This is the darkness that lay over the deep before the first word== (*Genesis* 1:2).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] seems to have this scene in mind when he speaks of **ʾĔlohīm** “*who said: out of* skotous *light will shine*” (*2 Corinthians* 4:6). The Hebrew of [[Yoʾel|Yōʾél]], quoted by [[Kefaʾ|Kéfāʾ]], also has *ḥoshèkh*: “*the sun will be changed into* skotos” (*Acts of the Apostles* 2:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] seems to have this scene in mind when he speaks of **ʾĔlohīm** “*who said: out of* skotous *light will shine*” (*2 Corinthians* 4:6). The Hebrew of [[Yoʾel|YōʾÉl]], quoted by [[Kefaʾ|Kéfāʾ]], also has *ḥoshèkh*: “*the sun will be changed into* skotos” (*Acts of the Apostles* 2:20).
 
 ### A darkness people live in
 
-The word also describes a situation. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] announces a light coming from above, “*to shine on those who are sitting in the* skotei *and the shadow of death*” (*Luke* 1:79). Elsewhere, people choose it: “*human beings loved the* skotos *more than the light*” (*John* 3:19).
+The word also describes a situation. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] announces a light coming from above, “*to shine on those who are sitting in the* skotei *and the shadow of death*” (*Luke* 1:79). Elsewhere, people choose it: “*human beings loved the* skotos *more than the light*” (*John* 3:19).
 
 The letter to the Ephesians does not even say “in” anymore: “*you were once* skotos, *and now you are light in the Lord*” (*Ephesians* 5:8).
 

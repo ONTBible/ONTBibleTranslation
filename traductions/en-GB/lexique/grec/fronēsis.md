@@ -13,7 +13,7 @@ To know what has to be done, here and now: that is (*fronēsis* / φρόνησι
 
 The Septuagint, the Greek translation of the Hebrew Bible, turns to it for several Hebrew words for intelligence, among them *təvūnāh* and **ḥokhmāh**. The uses compared are too few to single out one of them.
 
-The word appears only twice in the New Testament. A **malʾākh** announces to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] what his son will do: bring back “*rebels into the* fronēsis *of the* **tsaddīqīm**” (*Luke* 1:17). The other use places the word next to *sofia*, wisdom. **ʾĔlohīm** has made his favour overflow towards us “*in all wisdom and* fronēsis” (*Ephesians* 1:8). Is this the wisdom of the one who gives, or the wisdom that the others receive? The sentence allows both.
+The word appears only twice in the New Testament. A **malʾākh** announces to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] what his son will do: bring back “*rebels into the* fronēsis *of the* **tsaddīqīm**” (*Luke* 1:17). The other use places the word next to *sofia*, wisdom. **ʾĔlohīm** has made his favour overflow towards us “*in all wisdom and* fronēsis” (*Ephesians* 1:8). Is this the wisdom of the one who gives, or the wisdom that the others receive? The sentence allows both.
 
 ## How we know this
 

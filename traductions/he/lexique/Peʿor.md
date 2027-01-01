@@ -41,3 +41,5 @@
 ## Source
 
 6465 · פְּעוֹר
+
+Nature : lieu

@@ -19,11 +19,11 @@ Con Yōséf termina la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bān
 Otras nueve personas lo llevan.
 
 - [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de ShəvanYāh]]
 - [[Yosef-appele-Barsabbas|Yōséf, llamado Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, hijo de ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, hijo de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, hijo de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, hijo de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, hijo de Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, padre de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, esposo de Miřyām]]
@@ -39,3 +39,5 @@ Otras nueve personas lo llevan.
 — · יוֹסֵף
 
 Varias personas llevan este nombre; el número 3130 es el de todas ellas.
+
+Nature : personne

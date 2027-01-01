@@ -20,7 +20,7 @@ Una ciudad del [[Bāshān]], la alta meseta de basalto ==al oriente del [[Yařd�
 
 ## La batalla
 
-Cuando [[Yisřāʾél]] sube por el camino del [[Bāshān]], [[ʿŌg]] sale a su encuentro, él y todo su pueblo, ==para la batalla en ʾÈdřèʿī== (*Números* 21:33). Y **YHWH** dice a [[Moshèh]]: «*no le temas, porque lo he entregado en tus manos, a él, a todo su pueblo y su país*» (21:34). [[ʿŌg]] es vencido allí, y son tomadas sesenta ciudades fortificadas (*Deuteronomio* 3:4-5).
+Cuando [[YisřāʾÉl]] sube por el camino del [[Bāshān]], [[ʿŌg]] sale a su encuentro, él y todo su pueblo, ==para la batalla en ʾÈdřèʿī== (*Números* 21:33). Y **YHWH** dice a [[Moshèh]]: «*no le temas, porque lo he entregado en tus manos, a él, a todo su pueblo y su país*» (21:34). [[ʿŌg]] es vencido allí, y son tomadas sesenta ciudades fortificadas (*Deuteronomio* 3:4-5).
 
 El texto dice por qué pesaba este rey: «*solo* [[ʿŌg]]*, rey del* [[Bāshān]]*, quedaba del resto de los* **řəfāʾīm**». Todavía se mostraba su lecho de hierro en [[Rabbah|Řabbāh]], entre los hijos de [[ʿAmmōn]]: nueve codos de largo (*Deuteronomio* 3:11). ==ʾÈdřèʿī es el lugar donde cae el último rey salido de los **řəfāʾīm**.==
 
@@ -44,3 +44,5 @@ Lo que fue [[ʿŌg]]: el último rey salido de los **řəfāʾīm**.
 ## Source
 
 154 · אֶדְרֶעִי
+
+Nature : lieu

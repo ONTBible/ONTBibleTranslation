@@ -1,4 +1,4 @@
-# Nəḥèmyāh, Sohn von ʿAzbūq
+# NəḥèmYāh, Sohn von ʿAzbūq
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) bedeutet „Yāh tröstet“. Yāh ist eine Kurzform von **YHWH**.
+(*NəḥèmYāh* / נְחֶמְיָה) bedeutet „Yāh tröstet“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Bei den Gräbern
 
-Dieser Nəḥèmyāh ist nicht [[Neḥemyah-fils-de-Ḥakhalyah|der, der die Baustelle leitet]]. Er ist der **sař**, der Vorsteher, des halben Bezirks von [[Bet-Tsur|Béth Tsūř]], einer Stadt in den Bergen von [[Yehudah|Yəhūdāh]]. Sein Mauerstück verläuft durch ein altes Viertel. Es reicht bis gegenüber den Gräbern der Familie von [[Dawid|Dāwid]], dann bis zum „*Becken, das man angelegt hat*“, und bis zum „*Haus der **gibbōřīm***“, der Krieger (*Nehemia* 3:16). Das Buch erklärt nicht, was dieses Haus war.
+Dieser NəḥèmYāh ist nicht [[Neḥemyah-fils-de-Ḥakhalyah|der, der die Baustelle leitet]]. Er ist der **sař**, der Vorsteher, des halben Bezirks von [[Bet-Tsur|Béth Tsūř]], einer Stadt in den Bergen von [[Yehudah|Yəhūdāh]]. Sein Mauerstück verläuft durch ein altes Viertel. Es reicht bis gegenüber den Gräbern der Familie von [[Dawid|Dāwid]], dann bis zum „*Becken, das man angelegt hat*“, und bis zum „*Haus der **gibbōřīm***“, der Krieger (*Nehemia* 3:16). Das Buch erklärt nicht, was dieses Haus war.
 
 ## Siehe auch
 
@@ -25,8 +25,8 @@ Das Haus: [[ʿAzbuq|ʿAzbūq]], der Vater.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh, Sohn von Ḥăkhalyāh]]
-- [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh, mit Zəřubbāvèl gekommen]]
+- [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh, Sohn von ḤăkhalYāh]]
+- [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh, mit Zəřubbāvèl gekommen]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · נְחֶמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5166 gehört ihnen allen.
+
+Nature : personne

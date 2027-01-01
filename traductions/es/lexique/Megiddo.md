@@ -24,15 +24,15 @@ Los reyes de [[Kenaʿan|Kənaʿan]] combaten allí contra [[Devorah|Dəvōřāh]
 
 [[Shelomoh|Shəlomoh]] la edifica, con [[Ḥātsōř]] y [[Gezer|Gèzèř]] (*1 Reyes* 9:15).
 
-Dos reyes de [[Yehudah|Yəhūdāh]] son heridos allí, o mueren allí. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], herido, huye a la ciudad y muere en ella (*2 Reyes* 9:27). Y [[Yoʾshiyyāhū]] sube al encuentro del [[Pařʿoh]] [[Nekho|Nəkhō]], ==que le manda decir que no se ponga en medio==. Va de todos modos, disfrazado, y los arqueros lo alcanzan ==en la llanura de Məgiddō== (*2 Crónicas* 35:21-23).
+Dos reyes de [[Yehudah|Yəhūdāh]] son heridos allí, o mueren allí. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], herido, huye a la ciudad y muere en ella (*2 Reyes* 9:27). Y [[YoʾshiYYāhū]] sube al encuentro del [[Pařʿoh]] [[Nekho|Nəkhō]], ==que le manda decir que no se ponga en medio==. Va de todos modos, disfrazado, y los arqueros lo alcanzan ==en la llanura de Məgiddō== (*2 Crónicas* 35:21-23).
 
 Los dos relatos no cuentan el mismo final. *2 Reyes* 23:29-30 lo hace morir en Məgiddō, y lo traen ya muerto. *2 Crónicas* 35:24 lo trae herido a [[Yerushalayim|Yəřūshālayim]], donde muere, y todo [[Yehudah|Yəhūdāh]] lo llora.
 
 ### La llanura del duelo
 
-El **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] anuncia un día en que se llorará en [[Yerushalayim|Yəřūshālayim]] ==como el duelo de [[Hadad-Rimmon|Hădad-Řimmōn]] en la llanura de Məgiddōn== (*Zacarías* 12:11), con la forma en *n*. ¿De qué duelo se trata? ==El texto no lo dice.==
+El **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] anuncia un día en que se llorará en [[Yerushalayim|Yəřūshālayim]] ==como el duelo de [[Hadad-Rimmon|Hădad-Řimmōn]] en la llanura de Məgiddōn== (*Zacarías* 12:11), con la forma en *n*. ¿De qué duelo se trata? ==El texto no lo dice.==
 
-El Targum pone aquí dos duelos: el del rey [[ʾAḥʾav|ʾAḥʾāv]], muerto a manos de un hombre llamado [[Hadad-Rimmon|Hădad-Řimmōn]], y el de [[Yoʾshiyyāhū]], muerto en la llanura de Məgiddō. Otros piensan en un rito para un dios, porque el nombre junta dos nombres de dioses de la tormenta: Hădad, y *Rammânu*, como lo llamaban los asirios.
+El Targum pone aquí dos duelos: el del rey [[ʾAḥʾav|ʾAḥʾāv]], muerto a manos de un hombre llamado [[Hadad-Rimmon|Hădad-Řimmōn]], y el de [[YoʾshiYYāhū]], muerto en la llanura de Məgiddō. Otros piensan en un rito para un dios, porque el nombre junta dos nombres de dioses de la tormenta: Hădad, y *Rammânu*, como lo llamaban los asirios.
 
 ### Har Məgiddō
 
@@ -50,7 +50,7 @@ La *n* del final no está en la forma *Məgiddō*, pero *Zacarías* la escribe t
 
 ## Ver también
 
-Los que combaten allí: [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. El que la edifica: [[Shelomoh|Shəlomoh]], con [[Ḥātsōř]].
+Los que combaten allí: [[Devorah|Dəvōřāh]], [[YoʾshiYYāhū]]. El que la edifica: [[Shelomoh|Shəlomoh]], con [[Ḥātsōř]].
 
 ## Cómo lo sabemos
 
@@ -68,3 +68,5 @@ Megiddon
 
 4023 · מְגִדּוֹ
 G717 · Ἁρμαγεδών
+
+Nature : lieu

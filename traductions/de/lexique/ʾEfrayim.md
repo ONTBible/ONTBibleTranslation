@@ -16,7 +16,7 @@ Es ist zuerst der Name des zweiten Sohnes von [[Yosef-fils-de-Yaʿaqov|Yōséf]]
 
 ## Der Stamm im Herzen der Hügel
 
-Der Stamm bekommt das Herz der Hügel — *hař ʾÈfřayim*, ==das Gebirge von ʾÈfřayim== —, und darauf [[Shiloh]], wo sich die ganze Versammlung der Söhne von [[Yisřāʾél]] trifft, um das Zelt der Begegnung aufzuschlagen (*Josua* 18:1). Das Verb ist das des **qāhāl**. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nūn]], gehört zu ihm (*Numeri* 13:8), und er ist ==auf seinem Anteil begraben, auf dem Gebirge von ʾÈfřayim== (*Josua* 24:30).
+Der Stamm bekommt das Herz der Hügel — *hař ʾÈfřayim*, ==das Gebirge von ʾÈfřayim== —, und darauf [[Shiloh]], wo sich die ganze Versammlung der Söhne von [[YisřāʾÉl]] trifft, um das Zelt der Begegnung aufzuschlagen (*Josua* 18:1). Das Verb ist das des **qāhāl**. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nūn]], gehört zu ihm (*Numeri* 13:8), und er ist ==auf seinem Anteil begraben, auf dem Gebirge von ʾÈfřayim== (*Josua* 24:30).
 
 *Deuteronomium* 33:17 nennt ihn mit seinem Bruderstamm in einer einzigen Zeile: „*Das sind die Zehntausende von ʾÈfřayim, und das sind die Tausende von [[Menashsheh|Mənashshèh]]*“. ==Die Zehntausende vor den Tausenden==: Wieder geht der Jüngere vor, wie auf den Knien des alten Mannes.
 
@@ -32,7 +32,7 @@ Die **nəvīʾīm** sprechen von ʾÈfřayim wie von einem Kind.
 
 [[Hōshéaʿ]] hört **YHWH** sagen: „*Wie könnte ich dich ausliefern, ʾÈfřayim? ... Mein **lév** wendet sich in mir um*“ (*Hosea* 11:8). Und der Rest des Verses sagt, dass seine *niḥūmīm* (נִחוּמִים), von der Wurzel von **nāḥam**, ==alle zusammen heiß geworden sind== — *nikhməřū* (נִכְמְרוּ), dasselbe Verb wie für das Innerste von [[Yosef-fils-de-Yaʿaqov|Yōséf]] vor seinem Bruder (*Genesis* 43:30).
 
-Und [[Yirmeyahu|Yiřməyāhū]]: „*Ist ʾÈfřayim für mich ein kostbarer Sohn, ein Kind der Wonne? Jedes Mal, wenn ich gegen ihn spreche, denke ich wieder an ihn; darum bebt mein Innerstes für ihn*“ (*Jeremia* 31:20). Einige Verse weiter oben hat der Jüngere den Rang bekommen, den man ihm bei der Geburt nicht gegeben hatte: „*ʾÈfřayim ist mein Erstgeborener*“ (*Jeremia* 31:9).
+Und [[Yirmeyahu|YiřməYāhū]]: „*Ist ʾÈfřayim für mich ein kostbarer Sohn, ein Kind der Wonne? Jedes Mal, wenn ich gegen ihn spreche, denke ich wieder an ihn; darum bebt mein Innerstes für ihn*“ (*Jeremia* 31:20). Einige Verse weiter oben hat der Jüngere den Rang bekommen, den man ihm bei der Geburt nicht gegeben hatte: „*ʾÈfřayim ist mein Erstgeborener*“ (*Jeremia* 31:9).
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ Der Mann, dessen Namen er trägt: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
 Sein Bruderstamm: [[Menashsheh|Mənashshèh]]. Sein Nachbar im Süden: [[Binyāmin]]. Das Reich, dem er gegenübersteht: [[Yehudah|Yəhūdāh]].
 
-Die, die von ihm wie von einem Sohn sprechen: [[Hōshéaʿ]], [[Yirmeyahu|Yiřməyāhū]].
+Die, die von ihm wie von einem Sohn sprechen: [[Hōshéaʿ]], [[Yirmeyahu|YiřməYāhū]].
 
 Das Wort, das sein **shém** trägt: **ʿŏnī**, die Beugung des Landes, in dem die Frucht gekommen ist.
 
@@ -59,3 +59,5 @@ Efrayim
 669 · אֶפְרַיִם
 
 Dieselbe Nummer gilt für den Mann, den zweiten Sohn von Yōséf.
+
+Nature : personne · peuple · lieu

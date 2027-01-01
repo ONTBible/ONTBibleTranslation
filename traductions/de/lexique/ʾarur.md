@@ -36,7 +36,7 @@ Solche Dinge geschehen oft heimlich, und sie treffen jemanden, der sich nicht we
 
 ## Gesegnet, verflucht: Wer entscheidet?
 
-Ein König bezahlt einen Wahrsager, damit er [[Yisraʾel|Yisřāʾél]] verflucht: „*Wen du verfluchst, der ist verflucht*“ (Numeri 22:6). Er verlässt sich auf die Macht des Wortes. Aber **ʾĔlohīm** sagt zu dem Wahrsager: „*Du wirst dieses Volk nicht verfluchen, denn es ist gesegnet*“ (22:12).
+Ein König bezahlt einen Wahrsager, damit er [[Yisraʾel|YisřāʾÉl]] verflucht: „*Wen du verfluchst, der ist verflucht*“ (Numeri 22:6). Er verlässt sich auf die Macht des Wortes. Aber **ʾĔlohīm** sagt zu dem Wahrsager: „*Du wirst dieses Volk nicht verfluchen, denn es ist gesegnet*“ (22:12).
 
 Das stand schon in dem Versprechen an [[ʾAvřām]]: „*Ich werde segnen, die dich segnen; wer dich herabsetzt, den werde ich verfluchen*“ (Genesis 12:3).
 

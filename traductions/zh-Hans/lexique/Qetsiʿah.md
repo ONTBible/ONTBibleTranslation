@@ -34,3 +34,5 @@
 ## Source
 
 7103 · קְצִיעָה
+
+Nature : personne

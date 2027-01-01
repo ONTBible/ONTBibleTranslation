@@ -44,3 +44,5 @@ Otra persona lo lleva.
 — · יִתְרָן
 
 Varias personas llevan este nombre; el número 3506 es el de todas ellas.
+
+Nature : personne

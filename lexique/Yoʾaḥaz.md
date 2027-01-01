@@ -13,7 +13,7 @@
 
 ## Deux noms presque pareils
 
-Yōʾāḥāz a appelé son fils [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. Les deux noms commencent par les mêmes lettres et ne disent pas la même chose : dans celui du fils, *ʾāḥ* veut dire « frère ». Le fils travaille à la cour du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], et il est envoyé réparer le Temple (*2 Chroniques* 34:8). Le père n'est nommé que là. Trois rois ont aussi porté ce nom, sous une forme ou une autre.
+Yōʾāḥāz a appelé son fils [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. Les deux noms commencent par les mêmes lettres et ne disent pas la même chose : dans celui du fils, *ʾāḥ* veut dire « frère ». Le fils travaille à la cour du **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]], et il est envoyé réparer le Temple (*2 Chroniques* 34:8). Le père n'est nommé que là. Trois rois ont aussi porté ce nom, sous une forme ou une autre.
 
 ## Voir aussi
 
@@ -29,3 +29,5 @@ Son fils : [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]].
 — · יוֹאָחָז
 
 Le numéro 3099 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

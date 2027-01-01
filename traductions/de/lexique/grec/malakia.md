@@ -8,9 +8,9 @@
 
 Der Körper wird schlaff, die Kräfte schwinden. Die (*malakia* / μαλακία) ist zuerst die Weichheit, von *malakos*, „weich“. Die Griechen sagen es von einem Charakter, der nachgibt, und sogar vom Meer, wenn es ruhig ist. Dann geht das Wort auf die Gesundheit über: ==die Schwäche eines Körpers, der nicht mehr standhält==.
 
-Nur [[Mattityahu|Mattithyāhū]] verwendet es, dreimal, und immer in derselben Formel. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zieht durch den [[Galil|Gālīl]] und „*heilt jede Krankheit und jede* malakia *im Volk*“ (*Matthäus* 4:23). Der Satz kehrt in *Matthäus* 9:35 wieder. Dann bekommen auch die Zwölf die Macht, beides zu heilen (*Matthäus* 10:1).
+Nur [[Mattityahu|MattithYāhū]] verwendet es, dreimal, und immer in derselben Formel. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zieht durch den [[Galil|Gālīl]] und „*heilt jede Krankheit und jede* malakia *im Volk*“ (*Matthäus* 4:23). Der Satz kehrt in *Matthäus* 9:35 wieder. Dann bekommen auch die Zwölf die Macht, beides zu heilen (*Matthäus* 10:1).
 
-Das erste Wort des Paares, *nosos*, ist die Krankheit. Das zweite scheint den Zustand dessen zu bezeichnen, der geschwächt ist, aber [[Mattityahu|Mattithyāhū]] unterscheidet die beiden nicht. In der Septuaginta geben alle vier verglichenen Stellen ein hebräisches Wort für Krankheit wieder; das ist wenig, aber einheitlich.
+Das erste Wort des Paares, *nosos*, ist die Krankheit. Das zweite scheint den Zustand dessen zu bezeichnen, der geschwächt ist, aber [[Mattityahu|MattithYāhū]] unterscheidet die beiden nicht. In der Septuaginta geben alle vier verglichenen Stellen ein hebräisches Wort für Krankheit wieder; das ist wenig, aber einheitlich.
 
 ## Woher wir das wissen
 

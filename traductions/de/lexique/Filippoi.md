@@ -40,3 +40,5 @@ Ihre Leute: [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|der Gefängniswärt
 ## Source
 
 G5375 · Φίλιπποι
+
+Nature : lieu

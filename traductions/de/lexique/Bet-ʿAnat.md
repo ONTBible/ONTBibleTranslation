@@ -34,3 +34,5 @@ Ein Männername, der dem der Göttin gleicht: [[ʿAnat|ʿĂnāth]]; [[Shamgar|Sh
 ## Source
 
 1043 · בֵּית עֲנָת
+
+Nature : lieu

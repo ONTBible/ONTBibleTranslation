@@ -8,7 +8,7 @@
 
 Una cosa estaba reservada. Alguien la trata como cualquier otra, y el límite se borra. Eso es (*bebēloō* / βεβηλόω), «profanar», volver *bebēlos*, ordinario.
 
-El hebreo que hay debajo es casi siempre el mismo en la Septuaginta, la traducción griega antigua: 37 de las 42 veces, (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|Yəḥèzqéʾl]] transmite este reproche: los **kohănīm** han profanado lo que es **qodèsh**, y «*entre* **qodèsh** *y* ḥol *no han separado*» (*Ezequiel* 22:26).
+El hebreo que hay debajo es casi siempre el mismo en la Septuaginta, la traducción griega antigua: 37 de las 42 veces, (*ḥālal* / חָלַל | *bebēloō* / βεβηλόω). [[Yeḥezqeʾl|YəḥèzqÉʾl]] transmite este reproche: los **kohănīm** han profanado lo que es **qodèsh**, y «*entre* **qodèsh** *y* ḥol *no han separado*» (*Ezequiel* 22:26).
 
 A [[Shaʾul-de-Tarsos|Shāʾūl]] lo acusan de haber querido hacerlo: «*hasta intentó* bebēlōsai *el Templo*» (*Hechos de los Apóstoles* 24:6). El acusador es [[Tertullos]].
 

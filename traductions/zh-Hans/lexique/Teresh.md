@@ -26,3 +26,5 @@ Tèřèsh（帖咧什）和 [[Bigtan|Bigthān]]（比格撒¯恩）是 [[Shushan
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

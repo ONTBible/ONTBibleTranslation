@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · עָלֶמֶת
 
 Varias personas llevan este nombre; el número 5964 es el de todas ellas.
+
+Nature : personne

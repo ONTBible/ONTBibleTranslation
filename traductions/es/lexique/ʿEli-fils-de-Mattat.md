@@ -8,7 +8,7 @@
 
 ## El **Shém**
 
-(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). El griego escribe aquí un nombre hebreo. No se sabe qué significa. Se parece al verbo *ʿālāh*, subir. El [[ʿEli-kohen-à-Shiloh|kohén]] que crio al pequeño [[Shemuʾel|Shəmūʾél]] se llamaba igual.
+(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). El griego escribe aquí un nombre hebreo. No se sabe qué significa. Se parece al verbo *ʿālāh*, subir. El [[ʿEli-kohen-à-Shiloh|kohén]] que crio al pequeño [[Shemuʾel|ShəmūʾÉl]] se llamaba igual.
 
 ## El abuelo, según Lucas
 
@@ -44,3 +44,5 @@ Otra persona lo lleva.
 G2242 · Ἠλί
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

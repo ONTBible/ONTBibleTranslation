@@ -35,7 +35,7 @@ En [[Beit-Anyah|Béth-ʿAnyāh]], seis días antes del Pèsaḥ, [[Miryam-de-Bei
 
 Va a ver a los grandes **kohănīm** para entregárselo, y ellos le prometen dinero (Marcos 14:10-11). Mateo dice la cuenta: «*¿qué me quieren dar?*» — y ellos le ==pesan== treinta monedas de plata (Mateo 26:15).
 
-Es el precio que nombra [[Zekharyah-le-naviʾ|Zəkhařyāh]]: «*pesaron mi salario: treinta monedas de plata*» (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Zacarías 11:12. Y el versículo siguiente las hace arrojar ==en la casa de **YHWH**, al alfarero==.
+Es el precio que nombra [[Zekharyah-le-naviʾ|ZəkhařYāh]]: «*pesaron mi salario: treinta monedas de plata*» (*wa-yishqəlū ʾèth-səkhāřī shəloshīm kāsèf* / וַיִּשְׁקְלוּ אֶת־שְׂכָרִי שְׁלֹשִׁים כָּסֶף), Zacarías 11:12. Y el versículo siguiente las hace arrojar ==en la casa de **YHWH**, al alfarero==.
 
 ## El bocado, y la noche
 
@@ -53,7 +53,7 @@ Lucas lo presenta con un verbo: ==se volvió== traidor (*hos egeneto prodotēs*,
 
 Mateo cuenta uno. Al ver condenado a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le entra el pesar, devuelve las treinta monedas y dice: «*he* **ḥātāʾ** *al entregar sangre inocente*» — el griego dice *hēmarton*, el verbo con el que la Septuaginta traduce **ḥātāʾ** en la gran mayoría de los casos. Le responden: «*¿qué nos importa? Allá tú.*»
 
-Arroja el dinero en el santuario, se va y se ahorca. Los grandes **kohănīm** no pueden echarlo en el tesoro — el griego dice *korbanas*, del hebreo *qořbān* — porque es ==precio de sangre==; compran con él el campo del alfarero, para enterrar allí a los extranjeros, y lo llaman ==el campo de sangre== (Mateo 27:3-8). Mateo refiere la palabra a [[Yirmeyahu|Yiřməyāhū]]; las palabras que cita son, en lo esencial, las de Zacarías 11:12-13.
+Arroja el dinero en el santuario, se va y se ahorca. Los grandes **kohănīm** no pueden echarlo en el tesoro — el griego dice *korbanas*, del hebreo *qořbān* — porque es ==precio de sangre==; compran con él el campo del alfarero, para enterrar allí a los extranjeros, y lo llaman ==el campo de sangre== (Mateo 27:3-8). Mateo refiere la palabra a [[Yirmeyahu|YiřməYāhū]]; las palabras que cita son, en lo esencial, las de Zacarías 11:12-13.
 
 Los *Gəvūřōth ha-Nəvīʾīm* cuentan otro. Es él quien adquiere un campo con el salario de la injusticia; cae de cabeza, se revienta por el medio, y se derraman sus entrañas. Los habitantes de [[Yerushalayim|Yəřūshālayim]] llaman a ese campo, en su lengua, Ἁκελδαμάχ, *Hakeldamakh* — ==el campo de sangre== (Hechos de los Apóstoles 1:18-19).
 
@@ -77,7 +77,7 @@ Su apodo tiene dos formas. (*Iskariōth* / Ἰσκαριώθ), en *Marcos*, cons
 
 Los que lo rodean: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a quien entrega; [[Miryam-de-Beit-Anyah|Miřyām]], cuyo perfume juzga desperdiciado. Los lugares: [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Shemanim|Gath-Shəmānīm]], [[Yerushalayim|Yəřūshālayim]].
 
-Lo que recuerda su relato: [[Zekharyah-le-naviʾ|Zəkhařyāh]] y sus treinta monedas; **ḥātāʾ**, la palabra que dice al final.
+Lo que recuerda su relato: [[Zekharyah-le-naviʾ|ZəkhařYāh]] y sus treinta monedas; **ḥātāʾ**, la palabra que dice al final.
 
 ## El mismo nombre
 
@@ -109,3 +109,5 @@ G2469 · Ἰσκαριώτης
 G2469 · Ἰσκαριώθ
 
 En un versículo hebreo, יְהוּדָה designa al hijo de Yaʿăqov, a su tribu o a su país, o a otro hombre. Este solo nos llega por el griego, Ἰούδας.
+
+Nature : personne

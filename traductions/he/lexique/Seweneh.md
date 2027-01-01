@@ -36,3 +36,5 @@
 ## Source
 
 5482 · סְוֵנֵה
+
+Nature : lieu

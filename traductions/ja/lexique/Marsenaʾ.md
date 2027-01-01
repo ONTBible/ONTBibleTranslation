@@ -27,3 +27,5 @@ Mařsənāʾ（マㇽセ˘ナーʾ）は、[[Paras|Pāřas]]（パーラㇲ）�
 ## Source
 
 4826 · מַרְסְנָא
+
+Nature : personne

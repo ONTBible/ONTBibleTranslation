@@ -49,3 +49,5 @@
 ## Source
 
 1390 · גִּבְעָה
+
+Nature : lieu

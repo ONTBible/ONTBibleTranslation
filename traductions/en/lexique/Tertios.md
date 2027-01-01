@@ -27,3 +27,5 @@ Almost the whole letter to the *Romans* says “I”, and this “I” is [[Sha�
 G5060 · Τέρτιος
 
 This name comes to us only from the Greek of the New Testament: Τέρτιος.
+
+Nature : personne

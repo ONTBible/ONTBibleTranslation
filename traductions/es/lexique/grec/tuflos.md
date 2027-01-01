@@ -21,7 +21,7 @@ Los griegos la decían también de las cosas. Un callejón *tuflē* no tiene sal
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone *tuflos* por (*ʿiwwéř* / עִוֵּר | *tuflos* / τυφλός) en diecinueve de los veintitrés usos comparados. La *Tōřāh* lo protege: «*delante de un* ʿiwwéř *no pondrás un obstáculo*» (*Levítico* 19:14). *Deuteronomio* 27:18 maldice a quien lo extravía en el camino.
 
-Un versículo cambia al pasar de una lengua a la otra. En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] encuentra en el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]] este anuncio: «*a los* tuflois, *la vuelta de la vista*» (*Lucas* 4:18). El hebreo habla en ese lugar de los que están atados, y de una apertura (*Isaías* 61:1).
+Un versículo cambia al pasar de una lengua a la otra. En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] encuentra en el rollo de [[Yeshaʿyahu|YəshaʿYāhū]] este anuncio: «*a los* tuflois, *la vuelta de la vista*» (*Lucas* 4:18). El hebreo habla en ese lugar de los que están atados, y de una apertura (*Isaías* 61:1).
 
 ### Ver poco a poco
 

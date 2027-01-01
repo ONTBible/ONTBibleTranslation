@@ -1,4 +1,4 @@
-# Yishshiyyāhū
+# YishshiYYāhū
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Yishshiyyāhū* / יִשִּׁיָּהוּ). Man weiß nicht, was dieser Name bedeutet. Er endet auf *Yāhū*, eine Kurzform von **YHWH**.
+(*YishshiYYāhū* / יִשִּׁיָּהוּ). Man weiß nicht, was dieser Name bedeutet. Er endet auf *Yāhū*, eine Kurzform von **YHWH**.
 
 ## Auf dem Weg nach Tsīqəlag
 
-Yishshiyyāhū ist der zweite der fünf [[Qoraḥ|Qořḥīm]], die zu [[Dawid|Dāwid]] kommen (*1. Chronik* 12:7 (12:6)). [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh]] steht vor ihm, [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] dahinter. Der Text sagt von der ganzen Truppe, dass sie „*zu den **gibbōřīm***“ zählt, den starken Männern (*1. Chronik* 12:1).
+YishshiYYāhū ist der zweite der fünf [[Qoraḥ|Qořḥīm]], die zu [[Dawid|Dāwid]] kommen (*1. Chronik* 12:7 (12:6)). [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh]] steht vor ihm, [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl]] dahinter. Der Text sagt von der ganzen Truppe, dass sie „*zu den **gibbōřīm***“ zählt, den starken Männern (*1. Chronik* 12:1).
 
-Mehrere [[Lewi|Ləwiyyim]] heißen auch Yishshiyyāh, eine etwas kürzere Form desselben Namens. Die [[Qoraḥ|Qořḥīm]] des Heiligtums sind [[Lewi|Ləwiyyim]]. Das reicht nicht aus, um zu sagen, wer er war.
+Mehrere [[Lewi|Ləwiyyim]] heißen auch YishshiYYāh, eine etwas kürzere Form desselben Namens. Die [[Qoraḥ|Qořḥīm]] des Heiligtums sind [[Lewi|Ləwiyyim]]. Das reicht nicht aus, um zu sagen, wer er war.
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Mehrere [[Lewi|Ləwiyyim]] heißen auch Yishshiyyāh, eine etwas kürzere Form d
 — · יִשִּׁיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3449 gehört ihnen allen.
+
+Nature : personne

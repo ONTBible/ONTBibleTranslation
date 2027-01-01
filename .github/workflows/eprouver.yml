@@ -161,6 +161,13 @@ jobs:
           python3 scripts/translitterer-les-sources.py --verifier
           python3 scripts/eprouver-la-translitteration.py
 
+      # ŘāfāʾÉl, YəshaʿYāhū : un texte écrit à l'ancienne casse donnerait deux
+      # graphies au même nom. Gloire, 1er janvier 2027.
+      - name: Le nom de Dieu a sa majuscule dans les noms
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/theophoric.py --verifier
+
       # Un « (§2.12) » lu dans l'app ne dit rien à personne : c'est un numéro de
       # notre document de référence. Gloire, 23 décembre 2026.
       - name: Aucun lecteur ne voit nos règles internes
@@ -174,6 +181,13 @@ jobs:
         run: |
           cd ONTBibleTranslation
           python3 scripts/verifier-les-personnes.py
+
+      # Les notes de fin servent à écrire : elles partent quand le texte passe en
+      # draft ou en locked. Gloire, 30 décembre 2026.
+      - name: Aucune note de fin dans un texte publié
+        run: |
+          cd ONTBibleTranslation
+          python3 scripts/end_notes.py
 
       # Une valeur recopiée qu'aucun contrôle ne rapproche de sa source finit
       # toujours par diverger. Ce pas la rapproche.
@@ -197,9 +211,20 @@ jobs:
           vault = pathlib.Path("ONTBibleTranslation")
           lus = set()
 
-          trees = re.search(r"TREES[^=]*=\s*\[(.*?)\];", config, re.S)
-          if trees:
-              lus.update(re.findall(r'"[^"]+",\s*"([^"]+)"', trees.group(1)))
+          # Le dossier est la dernière chaîne de chaque tuple : le statut qui le
+          # précède est une chaîne dans l'ancien pipeline, une énumération dans
+          # le nouveau. Il se cherche sous `corpus/`, puis à la racine.
+          trees = re.search(r"pub const TREES[^=]*=\s*\[(.*?)\];", config, re.S)
+          if not trees:
+              sys.exit("TREES introuvable dans config.rs — le relevé est cassé")
+          for arbre in re.findall(r'"([^"]+)"\s*\)', trees.group(1)):
+              range_ = f"corpus/{arbre}"
+              if (vault / range_).exists():
+                  lus.add(range_)
+              elif (vault / arbre).exists():
+                  lus.add(arbre)
+              else:
+                  sys.exit(f"::error::le pipeline lit l'arbre {arbre}, absent du vault")
 
           # Toute constante de chaîne dont la valeur **existe dans le vault**.
           #
@@ -223,7 +248,7 @@ jobs:
 
           def couvert(cible: str) -> bool:
               return any(
-                  c == cible or c == f"{cible}/**" or c.rstrip("/*") == cible
+                  c == cible or (c.endswith("/**") and f"{cible}/".startswith(c[:-2]))
                   for c in surveilles
               )
 

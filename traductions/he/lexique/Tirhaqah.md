@@ -27,3 +27,5 @@
 ## Source
 
 8640 · תִּרְהָקָה
+
+Nature : personne

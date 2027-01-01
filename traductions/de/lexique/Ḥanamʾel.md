@@ -1,4 +1,4 @@
-# Ḥănamʾél
+# ḤănamʾÉl
 
 ## Aussprache
 
@@ -10,21 +10,21 @@
 
 ## Der **Shém**
 
-(*Ḥănamʾél* / חֲנַמְאֵל). Man weiß nicht, was dieser Name bedeutet. Man erkennt nur, am Ende, das Wort **ʾÉl**.
+(*ḤănamʾÉl* / חֲנַמְאֵל). Man weiß nicht, was dieser Name bedeutet. Man erkennt nur, am Ende, das Wort **ʾÉl**.
 
 ## Ein Feld zu verkaufen, mitten im Krieg
 
-Das Heer von [[Bavel|Bāvèl]] umzingelt [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|Yiřməyāhū]] ist im Hof der Wache eingesperrt. **YHWH** kündigt ihm an: Dein Vetter wird kommen und dir sein Feld anbieten.
+Das Heer von [[Bavel|Bāvèl]] umzingelt [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|YiřməYāhū]] ist im Hof der Wache eingesperrt. **YHWH** kündigt ihm an: Dein Vetter wird kommen und dir sein Feld anbieten.
 
-Ḥănamʾél kommt tatsächlich. Er hat ein Stück Land in [[ʿAnatot|ʿĂnāthōth]], dem Dorf der Familie, im Land [[Binyamin|Binyāmin]]. Wenn ein Mann verkaufen muss, hat sein nächster Verwandter das Recht, es zu kaufen, damit das Land in der Familie bleibt. „*Kauf mein Feld, ich bitte dich*“ (*Jeremia* 32:8).
+ḤănamʾÉl kommt tatsächlich. Er hat ein Stück Land in [[ʿAnatot|ʿĂnāthōth]], dem Dorf der Familie, im Land [[Binyamin|Binyāmin]]. Wenn ein Mann verkaufen muss, hat sein nächster Verwandter das Recht, es zu kaufen, damit das Land in der Familie bleibt. „*Kauf mein Feld, ich bitte dich*“ (*Jeremia* 32:8).
 
 ## Siebzehn Silberstücke
 
-[[Yirmeyahu|Yiřməyāhū]] wiegt das Silber ab, siebzehn Schekel. Er schreibt die Urkunde, versiegelt sie und nimmt Zeugen. Ḥănamʾél ist dabei, als er die Urkunde [[Barukh|Bāřūkh]] übergibt, der sie in einem Tonkrug aufbewahren soll.
+[[Yirmeyahu|YiřməYāhū]] wiegt das Silber ab, siebzehn Schekel. Er schreibt die Urkunde, versiegelt sie und nimmt Zeugen. ḤănamʾÉl ist dabei, als er die Urkunde [[Barukh|Bāřūkh]] übergibt, der sie in einem Tonkrug aufbewahren soll.
 
 Der Kauf wirkt unsinnig: Der Feind wird alles nehmen. Genau das ist sein Sinn. „*Man wird noch Häuser, Felder und Weinberge kaufen in diesem Land*“ (*Jeremia* 32:15).
 
-In Vers 12 sagt das Hebräische „*Ḥănamʾél, mein Onkel*“ und nicht „*der Sohn meines Onkels*“ wie in den Versen 8 und 9. Vielleicht ist beim Abschreiben ein Wort ausgefallen.
+In Vers 12 sagt das Hebräische „*ḤănamʾÉl, mein Onkel*“ und nicht „*der Sohn meines Onkels*“ wie in den Versen 8 und 9. Vielleicht ist beim Abschreiben ein Wort ausgefallen.
 
 ## Siehe auch
 
@@ -39,3 +39,5 @@ Das Haus: [[Shallum-oncle-de-Yirmeyahu|Shallum]], der Vater.
 ## Source
 
 2601 · חֲנַמְאֵל
+
+Nature : personne

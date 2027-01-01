@@ -21,3 +21,5 @@ He guides them. The raiders are there, scattered about, eating, drinking and dan
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

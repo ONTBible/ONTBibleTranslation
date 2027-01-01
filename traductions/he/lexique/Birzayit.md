@@ -30,3 +30,5 @@
 ## Source
 
 1269 · בִּרְזָיִת
+
+Nature : personne · lieu

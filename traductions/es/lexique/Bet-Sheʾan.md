@@ -24,7 +24,7 @@ Años más tarde, [[Dawid|Dāwid]] irá a buscar esos huesos, y hará que los po
 
 ## Una ciudad que nadie toma
 
-Domina el paso entre el valle del [[Yarden|Yařdén]] y el de [[Yizreʿeʾl|Yizřəʿèʾl]]. Se la dan a [[Menashsheh|Mənashshèh]]. Pero sus habitantes, gente de [[Kenaʿan|Kənaʿan]], tienen carros guarnecidos de hierro (*Josué* 17:16), y [[Menashsheh|Mənashshèh]] no los expulsa (*Jueces* 1:27). Bajo [[Shelomoh|Shəlomoh]], forma parte del reino, en el distrito de [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1 Reyes* 4:12).
+Domina el paso entre el valle del [[Yarden|Yařdén]] y el de [[Yizreʿeʾl|YizřəʿÈʾl]]. Se la dan a [[Menashsheh|Mənashshèh]]. Pero sus habitantes, gente de [[Kenaʿan|Kənaʿan]], tienen carros guarnecidos de hierro (*Josué* 17:16), y [[Menashsheh|Mənashshèh]] no los expulsa (*Jueces* 1:27). Bajo [[Shelomoh|Shəlomoh]], forma parte del reino, en el distrito de [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]] (*1 Reyes* 4:12).
 
 ## Lo que devolvió la colina
 
@@ -44,3 +44,5 @@ El hijo muerto con [[Shaʾul-fils-de-Qish|Shāʾūl]]: [[Yehonatan|Yəhōnāthā
 ## Source
 
 1052 · בֵּית שְׁאָן
+
+Nature : lieu

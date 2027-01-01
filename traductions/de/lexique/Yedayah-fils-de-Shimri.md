@@ -1,4 +1,4 @@
-# Yədāyāh, Sohn von Shimřī
+# YədāYāh, Sohn von Shimřī
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Yədāyāh* / יְדָיָה). Der Name bedeutet vielleicht „Yāh ist gelobt“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YədāYāh* / יְדָיָה). Der Name bedeutet vielleicht „Yāh ist gelobt“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Urgroßvater von Zīzāʾ
 
-Als das Buch der *Chronik* [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] vorstellt, das Oberhaupt einer Sippe von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], bleibt es nicht bei seinem Vater stehen. Es geht vom Sohn zum Vater immer weiter zurück. Yədāyāh ist der dritte Vorfahr in der Reihe (*1. Chronik* 4:37).
+Als das Buch der *Chronik* [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] vorstellt, das Oberhaupt einer Sippe von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], bleibt es nicht bei seinem Vater stehen. Es geht vom Sohn zum Vater immer weiter zurück. YədāYāh ist der dritte Vorfahr in der Reihe (*1. Chronik* 4:37).
 
-Ein anderer [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] lebt nach der Rückkehr aus [[Bavel|Bāvèl]]. Der bessert ein Stück der Mauer von [[Yerushalayim|Yəřūshālayim]] aus, genau gegenüber seinem Haus (*Nehemia* 3:10).
+Ein anderer [[Yedayah-fils-de-Ḥarumaf|YədāYāh]] lebt nach der Rückkehr aus [[Bavel|Bāvèl]]. Der bessert ein Stück der Mauer von [[Yerushalayim|Yəřūshālayim]] aus, genau gegenüber seinem Haus (*Nehemia* 3:10).
 
 ## Siehe auch
 
@@ -27,7 +27,7 @@ Der Sohn: [[ʾAllon|ʾAllōn]].
 
 Eine weitere Person trägt ihn.
 
-- [[Yedayah-fils-de-Ḥarumaf|Yədāyāh, Sohn von Ḥăřūmaf]]
+- [[Yedayah-fils-de-Ḥarumaf|YədāYāh, Sohn von Ḥăřūmaf]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יְדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3042 gehört ihnen allen.
+
+Nature : personne

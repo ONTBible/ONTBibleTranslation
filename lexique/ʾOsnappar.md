@@ -27,3 +27,5 @@ Ils parlent avec respect du roi qui les a arrachés à leur pays. Ils écrivent 
 ## Source
 
 620 · אָסְנַפַּר
+
+Nature : personne

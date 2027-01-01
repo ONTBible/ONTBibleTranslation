@@ -1,4 +1,4 @@
-# Yəřiyyāh
+# YəřiYYāh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yəřiyyāh* / יְרִיָּה): Man weiß nicht genau, was dieser Name bedeutet. Er endet mit *Yāh*, einer Kurzform von **YHWH**.
+(*YəřiYYāh* / יְרִיָּה): Man weiß nicht genau, was dieser Name bedeutet. Er endet mit *Yāh*, einer Kurzform von **YHWH**.
 
 ## Eine Suche, im vierzigsten Jahr
 
-Es ist das vierzigste Regierungsjahr von [[Dawid|Dāwid]], das letzte. Man stellt Nachforschungen in den Familien von [[Lewi|Léwī]] an. In [[Yaʿzer|Yaʿzéř]], im Land [[Gilʿad|Gilʿād]], findet man tüchtige **gibbōřīm**, starke Männer, aus der Familie von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1. Chronik* 26:31). Yəřiyyāh ist ihr Oberhaupt. [[Dawid|Dāwid]] vertraut ihm, mit 2.700 der Seinen, die Stämme an, die im Osten des [[Yarden|Yařdén]] wohnen (*1. Chronik* 26:32). Es ist wohl der Mann, der anderswo [[Yeriyyahu|Yəřiyyāhū]] heißt (*1. Chronik* 23:19).
+Es ist das vierzigste Regierungsjahr von [[Dawid|Dāwid]], das letzte. Man stellt Nachforschungen in den Familien von [[Lewi|Léwī]] an. In [[Yaʿzer|Yaʿzéř]], im Land [[Gilʿad|Gilʿād]], findet man tüchtige **gibbōřīm**, starke Männer, aus der Familie von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1. Chronik* 26:31). YəřiYYāh ist ihr Oberhaupt. [[Dawid|Dāwid]] vertraut ihm, mit 2.700 der Seinen, die Stämme an, die im Osten des [[Yarden|Yařdén]] wohnen (*1. Chronik* 26:32). Es ist wohl der Mann, der anderswo [[Yeriyyahu|YəřiYYāhū]] heißt (*1. Chronik* 23:19).
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Es ist das vierzigste Regierungsjahr von [[Dawid|Dāwid]], das letzte. Man stell
 — · יְרִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3404 gehört ihnen allen.
+
+Nature : personne

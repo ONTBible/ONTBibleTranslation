@@ -15,7 +15,7 @@ Die beiden Stellen zeigen beide Seiten. Eine unreine **řūaḥ** hat einen **ʾ
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dagegen spricht zu Eheleuten. Sie sollen sich einander nicht entziehen, außer wenn beide einverstanden sind und nur für eine Zeit, „*damit ihr für das Gebet* skholasēte“ (*1. Korinther* 7:5). Es geht darum, sich dafür frei zu machen.
 
-Die Septuaginta, die griechische Übersetzung, legt es [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] in den Mund, gegen die Söhne von [[Yisraʾel|Yisřāʾél]], die zum Opfern ausziehen wollen (*Exodus* 5:17). Das Hebräische sagt *nirpīm*, schlaff geworden: In seinen Augen sind sie faul.
+Die Septuaginta, die griechische Übersetzung, legt es [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] in den Mund, gegen die Söhne von [[Yisraʾel|YisřāʾÉl]], die zum Opfern ausziehen wollen (*Exodus* 5:17). Das Hebräische sagt *nirpīm*, schlaff geworden: In seinen Augen sind sie faul.
 
 ## Woher wir das wissen
 

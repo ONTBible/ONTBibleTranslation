@@ -35,3 +35,5 @@ Aquel a quien se espera allí: [[Titos]]. Aquellos que se le envían: [[Artemas]
 ## Source
 
 G3533 · Νικόπολις
+
+Nature : lieu

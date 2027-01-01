@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, hijo de Dəʿūʾél
+# ʾÈlyāsāf, hijo de DəʿūʾÉl
 
 ## Pronunciación
 
@@ -21,17 +21,17 @@
 
 A la salida del [[Sinai|Sīnay]], conduce a su tribu. Ella marcha entre dos cargas preciosas. Delante de su grupo avanzan los carros que llevan la tienda desmontada. Detrás de él viene la gente de [[Qehat|Qəhāth]], con los objetos del santuario al hombro (*Números* 10:17-21).
 
-Otro [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], hijo de [[Laʾel|Lāʾél]], es justamente uno de los jefes de los que se ocupan de la tienda.
+Otro [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], hijo de [[Laʾel|LāʾÉl]], es justamente uno de los jefes de los que se ocupan de la tienda.
 
 ## Ver también
 
-Su casa: [[Deʿuʾel|Dəʿūʾél]], su padre.
+Su casa: [[Deʿuʾel|DəʿūʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, hijo de Lāʾél]]
+- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, hijo de LāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otra persona lo lleva.
 — · אֶלְיָסָף
 
 Varias personas llevan este nombre; el número 460 es el de todas ellas.
+
+Nature : personne

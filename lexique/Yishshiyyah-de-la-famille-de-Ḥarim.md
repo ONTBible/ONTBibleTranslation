@@ -1,4 +1,4 @@
-# Yishshiyyāh de la famille de Ḥāřim
+# YishshiYYāh de la famille de Ḥāřim
 
 ## Prononciation
 
@@ -10,19 +10,19 @@
 
 ## Le **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
 
 ## Le deuxième de Ḥāřim
 
-Yishshiyyāh suit [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Cette famille était petite au premier retour de [[Bavel|Bāvèl]] : 320 hommes (*Esdras* 2:32). Huit des siens ont pourtant épousé des étrangères, autant que dans la grande famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Bien avant lui, un homme du même nom avait rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]], quand [[Dawid|Dāwid]] fuyait [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 12:1-7).
+YishshiYYāh suit [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Cette famille était petite au premier retour de [[Bavel|Bāvèl]] : 320 hommes (*Esdras* 2:32). Huit des siens ont pourtant épousé des étrangères, autant que dans la grande famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Bien avant lui, un homme du même nom avait rejoint [[Dawid|Dāwid]] à [[Tsiqlag|Tsīqəlag]], quand [[Dawid|Dāwid]] fuyait [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 12:1-7).
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, fils de Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, fils de Řəḥavyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, fils de ʿUzzīʾél]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, fils de YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, fils de ŘəḥavYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Trois autres personnes le portent.
 — · יִשִּׁיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 3449 est le leur à toutes.
+
+Nature : personne

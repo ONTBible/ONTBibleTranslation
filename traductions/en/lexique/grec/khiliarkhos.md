@@ -20,7 +20,7 @@ Seventeen of the twenty-one uses are in Acts, and almost all of them follow this
 
 ### The *sārīm* of thousands
 
-The Septuagint, the Greek translation of the Hebrew Bible, offers only twelve uses that have been compared. Eight times, the Hebrew has (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), “a thousand”. When [[Shemuʾel|Shəmūʾél]] warns the people about what a king will do, he announces *sārīm*, commanders “*of thousands*” and “*of fifties*” (*1 Samuel* 8:12). The Greek packs the two Hebrew words into one.
+The Septuagint, the Greek translation of the Hebrew Bible, offers only twelve uses that have been compared. Eight times, the Hebrew has (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), “a thousand”. When [[Shemuʾel|ShəmūʾÉl]] warns the people about what a king will do, he announces *sārīm*, commanders “*of thousands*” and “*of fifties*” (*1 Samuel* 8:12). The Greek packs the two Hebrew words into one.
 
 In Revelation, these commanders hide in the caves with the kings, the rich and the slaves (*Revelation* 6:15).
 

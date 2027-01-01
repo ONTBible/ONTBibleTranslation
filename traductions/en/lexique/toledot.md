@@ -24,7 +24,7 @@ The words “these are the *tōlədoth* of” come back all through *Genesis*, l
 - **ʾĀdām**, with a small change: “*This is the book of the* tōlədoth *of **ʾĀdām***” (5:1).
 - [[Noaḥ]] (6:9), then his sons (10:1).
 - [[Shem-fils-de-Noaḥ|Shém]] (11:10), then [[Teraḥ|Tèřaḥ]] (11:27).
-- [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), then [[Yitsḥaq|Yitsḥāq]] (25:19).
+- [[Yishmaʿeʾl|YishmāʿÉʾl]] (25:12), then [[Yitsḥaq|Yitsḥāq]] (25:19).
 - [[ʿEsaw|ʿÉsāw]] (36:1 and 36:9), then [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 Look at who is standing behind each door. [[Teraḥ|Tèřaḥ]]'s opens onto the story of [[ʾAvraham|ʾAvřāhām]]. [[Yitsḥaq|Yitsḥāq]]'s opens onto the story of his twins. ==The father's name is on the door, and the children are in the room.==
 

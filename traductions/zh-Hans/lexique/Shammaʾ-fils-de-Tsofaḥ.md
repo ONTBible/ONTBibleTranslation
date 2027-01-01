@@ -42,3 +42,5 @@ Shammāʾ（沙姆玛¯′）是 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿�
 — · שַׁמָּא
 
 叫这个名字的不止一个人；编号 8037 是他们共用的。
+
+Nature : personne

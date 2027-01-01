@@ -1,4 +1,4 @@
-# Ḥattūsh（ʿハットゥーㇱ）、Ḥăshavnəyāh（ʿハ˘シャヴネ˘ヤー）の息子
+# Ḥattūsh（ʿハットゥーㇱ）、ḤăshavnəYāh（ʿハ˘シャヴネ˘ヤー）の息子
 
 ## 発音
 
@@ -15,17 +15,17 @@
 
 ## 場所の書かれていない受け持ち
 
-ネヘミヤ記は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を一区間ずつたどり、誰がどこを直すかを言います。隣の[[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（イェ˘ダーヤー）は、自分の家の向かいで働いています。Ḥattūsh（ʿハットゥーㇱ）については、節は父の名[[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（ʿハ˘シャヴネ˘ヤー）を挙げるだけです（*ネヘミヤ記* 3:10）。ですから、どこに住んでいたのかは分かっていません。後に、誓約に署名する**kohănīm**（コハ˘ニーㇺ）の中に[[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（ʿハットゥーㇱ）という人が出てきます（*ネヘミヤ記* 10:5 (10:4)）。それが彼だと言えるものは、何もありません。
+ネヘミヤ記は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を一区間ずつたどり、誰がどこを直すかを言います。隣の[[Yedayah-fils-de-Ḥarumaf|YədāYāh]]（イェ˘ダーヤー）は、自分の家の向かいで働いています。Ḥattūsh（ʿハットゥーㇱ）については、節は父の名[[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]]（ʿハ˘シャヴネ˘ヤー）を挙げるだけです（*ネヘミヤ記* 3:10）。ですから、どこに住んでいたのかは分かっていません。後に、誓約に署名する**kohănīm**（コハ˘ニーㇺ）の中に[[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（ʿハットゥーㇱ）という人が出てきます（*ネヘミヤ記* 10:5 (10:4)）。それが彼だと言えるものは、何もありません。
 
 ## あわせて読む
 
-家：父[[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（ʿハ˘シャヴネ˘ヤー）。
+家：父[[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]]（ʿハ˘シャヴネ˘ヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（ʿハットゥーㇱ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（ʿハットゥーㇱ）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（ʿハットゥーㇱ）、一族の長であるkohén（コヘーン）]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（ʿハットゥーㇱ）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）とともに上る人]]
 
@@ -41,3 +41,5 @@
 — · חַטּוּשׁ
 
 この名を持つ人は何人もいます。2407番は、その全員に共通の番号です。
+
+Nature : personne

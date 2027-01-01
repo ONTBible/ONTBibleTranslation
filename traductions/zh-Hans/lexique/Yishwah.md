@@ -33,3 +33,5 @@
 ## Source
 
 3438 · יִשְׁוָה
+
+Nature : personne

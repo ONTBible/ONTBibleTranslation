@@ -38,3 +38,5 @@ Su hijo no se atreve a golpear. Los prisioneros dicen entonces a [[Gidʿon|Gidʿ
 ## Source
 
 6759 · צַלְמֻנָּע
+
+Nature : personne

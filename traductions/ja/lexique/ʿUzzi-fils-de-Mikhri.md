@@ -28,7 +28,7 @@
 
 ほかに6人がこの名を持っています。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、Yədaʿyāh（イェ˘ダʿァヤー）の一族の人]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、YədaʿYāh（イェ˘ダʿァヤー）の一族の人]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī（ʿウッズィー）、Buqqī（ブッʿキー）の息子]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（ʿウッズィー）、Bèlaʿ（ベラ゚ʿァ）の息子]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī（ʿウッズィー）、Bānī（バーニー）の息子]]
@@ -47,3 +47,5 @@
 — · עֻזִּי
 
 この名を持つ人は何人もいます。5813番は、その全員に共通の番号です。
+
+Nature : personne

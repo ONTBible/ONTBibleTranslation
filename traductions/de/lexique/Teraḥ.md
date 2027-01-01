@@ -52,3 +52,5 @@ Was seine Geschichte berührt: Ur der [[Kasdīm]] und die Verehrung des Mondes u
 
 8646 · תֶּרַח
 G2291 · Θάρα
+
+Nature : personne

@@ -38,3 +38,5 @@
 ## Source
 
 3089 · יְהוֹשֶׁבַע
+
+Nature : personne

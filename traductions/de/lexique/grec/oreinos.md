@@ -13,7 +13,7 @@ Alles, was zum Gebirge gehört, kann (*oreinos* / ὀρεινός) heißen: ein 
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] geht nach dem Besuch des **malʾākh** dorthin: Sie „*ging eilig in die* oreinēn, *in eine Stadt von* [[Yehudah|Yəhūdāh]]“ (*Lukas* 1:39). Die Stadt wird nicht genannt. Dort wohnt [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]].
 
-Später, als sich die Zunge von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] löst, spricht es sich „*in der ganzen* oreinē *von* [[Yehudah|Yəhūdāh]]“ herum (*Lukas* 1:65).
+Später, als sich die Zunge von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] löst, spricht es sich „*in der ganzen* oreinē *von* [[Yehudah|Yəhūdāh]]“ herum (*Lukas* 1:65).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat nur fünf Stellen zum Vergleich. Drei geben *hař* wieder, das den Berg meint und auch das Hügelland (*Josua* 11:16).
 

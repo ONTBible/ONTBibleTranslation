@@ -27,3 +27,5 @@ Shamhūth est le **sař**, le chef, de la troupe du cinquième mois : 24 000 hom
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

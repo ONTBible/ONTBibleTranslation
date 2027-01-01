@@ -34,3 +34,5 @@ Su casa: [[Yafet|Yèfèth]], su padre; sus hermanos [[Gomer|Gomèř]], [[Magog|M
 8494 · תִּירָס
 
 Este nombre se lee en *Génesis* 10:2.
+
+Nature : personne · peuple

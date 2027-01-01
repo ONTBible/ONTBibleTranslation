@@ -25,3 +25,5 @@
 ## Source
 
 3662 · כְּנָנִי
+
+Nature : personne

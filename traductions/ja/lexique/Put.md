@@ -44,3 +44,5 @@
 ## Source
 
 6316 · פּוּט
+
+Nature : personne · peuple

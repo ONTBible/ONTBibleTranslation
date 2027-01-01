@@ -30,7 +30,7 @@
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] et [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
+Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] et [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
 
 Son fils : [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]].
 
@@ -52,3 +52,5 @@ Une autre personne le porte.
 G10 · Ἀβιούδ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

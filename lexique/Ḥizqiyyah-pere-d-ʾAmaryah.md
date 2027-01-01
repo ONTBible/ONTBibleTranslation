@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, père d'ʾĂmařyāh
+# ḤizqiYYāh, père d'ʾĂmařYāh
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה). Le nom veut dire « Yāh a fortifié ». *Yāh* est une forme courte de **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה). Le nom veut dire « Yāh a fortifié ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le roi, ou un autre ?
 
-Ḥizqiyyāh est le plus ancien des quatre pères que nomme le livre de [[Tsefanyah|Tsəfanyāh]] (*Sophonie* 1:1). Remonter si loin n'est pas habituel. On en a tiré une idée : ce Ḥizqiyyāh serait le **mèlèkh** de [[Yehudah|Yəhūdāh]], celui qui a tenu tête à [[ʾAssur|ʾAshshūř]], et [[Tsefanyah|Tsəfanyāh]] serait de sang royal.
+ḤizqiYYāh est le plus ancien des quatre pères que nomme le livre de [[Tsefanyah|TsəfanYāh]] (*Sophonie* 1:1). Remonter si loin n'est pas habituel. On en a tiré une idée : ce ḤizqiYYāh serait le **mèlèkh** de [[Yehudah|Yəhūdāh]], celui qui a tenu tête à [[ʾAssur|ʾAshshūř]], et [[Tsefanyah|TsəfanYāh]] serait de sang royal.
 
-Le temps écoulé le permet. Mais le verset ne l'appelle pas **mèlèkh**, alors qu'il donne ce titre à [[Yoʾshiyyahu|Yoʾshiyyāhū]] juste après. La question reste ouverte.
+Le temps écoulé le permet. Mais le verset ne l'appelle pas **mèlèkh**, alors qu'il donne ce titre à [[Yoʾshiyyahu|YoʾshiYYāhū]] juste après. La question reste ouverte.
 
 ## Voir aussi
 
-Son fils : [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]].
+Son fils : [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh de la famille d'ʾĀtéř]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, fils de Nəʿařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh de la famille d'ʾĀtéř]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, fils de NəʿařYāh]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · חִזְקִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 2396 est le leur à toutes.
+
+Nature : personne

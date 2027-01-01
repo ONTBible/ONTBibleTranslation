@@ -46,10 +46,6 @@ Er schickt sie zu ihrer Herrin zurück. Aber er verspricht ihr auch etwas, und =
 - [*The Code of Hammurabi*, Übersetzung von Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, Gesetze 144 bis 147.
 - [*Genesis* 16 in fünf deutschen Bibeln](https://www.bibleserver.com/LUT.EU.ELB.GNB.ZB/1.Mose16%2C4): „Magd“ in der Lutherbibel, der Elberfelder und der Zürcher Bibel, „Sklavin“ in der Einheitsübersetzung und der Guten Nachricht.
 
-## Formes
-
-shəfāḥōth
-
 ## Source
 
 8198 · שִׁפְחָה

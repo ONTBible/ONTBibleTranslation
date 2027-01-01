@@ -45,3 +45,5 @@
 ## Source
 
 6943 · קֶדֶשׁ
+
+Nature : lieu

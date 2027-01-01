@@ -1,4 +1,4 @@
-# ʾAmtsī, hijo de Zəkhařyāh
+# ʾAmtsī, hijo de ZəkhařYāh
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## En la familia de un kohén
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] es uno de los **kohănīm**, los que sirven en el santuario. Vive en [[Yerushalayim|Yəřūshālayim]], con 242 hombres de su familia (*Nehemías* 11:13). El libro de *Nehemías* da seis de sus antepasados, y ʾAmtsī es el tercero (*Nehemías* 11:12). El libro de las *Crónicas* presenta al mismo [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] saltándose varios nombres: pasa de [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] a [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Crónicas* 9:12). ʾAmtsī es uno de los olvidados.
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] es uno de los **kohănīm**, los que sirven en el santuario. Vive en [[Yerushalayim|Yəřūshālayim]], con 242 hombres de su familia (*Nehemías* 11:13). El libro de *Nehemías* da seis de sus antepasados, y ʾAmtsī es el tercero (*Nehemías* 11:12). El libro de las *Crónicas* presenta al mismo [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] saltándose varios nombres: pasa de [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] a [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Crónicas* 9:12). ʾAmtsī es uno de los olvidados.
 
 ## Ver también
 
-Su casa: [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]], su padre.
+Su casa: [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]], su padre.
 
-Su hijo: [[Pelalyah|Pəlalyāh]].
+Su hijo: [[Pelalyah|PəlalYāh]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · אַמְצִי
 
 Varias personas llevan este nombre; el número 557 es el de todas ellas.
+
+Nature : personne

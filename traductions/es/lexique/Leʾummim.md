@@ -33,3 +33,5 @@ El padre: [[Dedan-fils-de-Yoqshan|Dədān]]. Los otros dos grupos: [[ʾAshshurim
 ## Source
 
 3817 · לְאֻמִּים
+
+Nature : peuple

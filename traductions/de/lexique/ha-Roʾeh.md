@@ -16,7 +16,7 @@
 
 Mitten in einer langen Liste von Vätern und Söhnen steht jemand, der einfach „der Seher“ heißt. hā-Řoʾèh ist ein Sohn von [[Shoval-fils-de-Ḥur|Shōvāl]], dem Vater von [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1. Chronik* 2:52). Sein Name beginnt mit dem Artikel, „der“. Im Hebräischen ist das bei einem Personennamen selten.
 
-Zwei Kapitel weiter hat [[Shoval-fils-de-Ḥur|Shōvāl]] einen Sohn namens Řəʾāyāh, „Yāh hat gesehen“ (*1. Chronik* 4:2). Beide Namen kommen vom selben Verb, sehen. Man nimmt deshalb an, dass es derselbe Mann ist. Am Ende des Verses steht noch „*die Hälfte der [[Menuḥot|Mənuḥōth]]*“. Das meint wohl einen Teil einer Sippe, aber klar ist es nicht.
+Zwei Kapitel weiter hat [[Shoval-fils-de-Ḥur|Shōvāl]] einen Sohn namens ŘəʾāYāh, „Yāh hat gesehen“ (*1. Chronik* 4:2). Beide Namen kommen vom selben Verb, sehen. Man nimmt deshalb an, dass es derselbe Mann ist. Am Ende des Verses steht noch „*die Hälfte der [[Menuḥot|Mənuḥōth]]*“. Das meint wohl einen Teil einer Sippe, aber klar ist es nicht.
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Der Sohn: [[Yaḥat-fils-de-Reʾayah|Yaḥath]].
 ## Source
 
 7204 · הָרֹאֶה
+
+Nature : personne

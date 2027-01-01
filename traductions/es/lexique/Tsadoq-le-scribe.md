@@ -13,7 +13,7 @@
 
 ## El que sabe contar y escribir
 
-A los almacenes de la casa de Dios llegan trigo, vino nuevo y aceite. Hay que guardarlos y luego dar a cada uno su parte. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] pone a tres hombres al frente de ese trabajo: un **kohén**, un escriba y un hombre de [[Lewi|Léwī]] (*Nehemías* 13:13).
+A los almacenes de la casa de Dios llegan trigo, vino nuevo y aceite. Hay que guardarlos y luego dar a cada uno su parte. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] pone a tres hombres al frente de ese trabajo: un **kohén**, un escriba y un hombre de [[Lewi|Léwī]] (*Nehemías* 13:13).
 
 Tsādōq es el escriba, el hombre de la escritura. El versículo no detalla su tarea. Dice solamente que todos esos guardianes eran considerados dignos de confianza. Varios otros Tsādōq viven en la misma época. Nada dice si es uno de ellos.
 
@@ -21,7 +21,7 @@ Tsādōq es el escriba, el hombre de la escritura. El versículo no detalla su t
 
 Otras siete personas lo llevan.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, hijo de Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, hijo de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, hijo de ʾImméř]]
@@ -40,3 +40,5 @@ Otras siete personas lo llevan.
 — · צָדוֹק
 
 Varias personas llevan este nombre; el número 6659 es el de todas ellas.
+
+Nature : personne

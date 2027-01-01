@@ -26,23 +26,23 @@ Lo que es seguro es que el texto la llama ya ==la montaña del **ʾĔlohīm**== 
 
 Más tarde, el pueblo tiene sed. **YHWH** dice a [[Mosheh|Moshèh]]: «*yo estaré de pie ante ti, allí, sobre la roca, en Ḥořév*»; golpea la roca, y saldrá el agua (*Éxodo* 17:6). ==La seca da de beber.==
 
-Luego viene el día que el *Deuteronomio* llama ==el día del **qāhāl**==: el pueblo está al pie de la montaña, y **YHWH** habla desde en medio del fuego. «*Ustedes oían una voz de palabras, y forma, no veían ninguna: solo una voz*» (*Deuteronomio* 4:12). La **bəřīth** se concierta allí (5:2). Es allí también donde se hace el becerro, y donde, al volverse de la falta, los hijos de [[Yisraʾel|Yisřāʾél]] se despojan de sus adornos, «*desde la montaña de Ḥořév*» (*Éxodo* 33:6). Las tablas de piedra que se reciben allí son, siglos más tarde, ==lo único== que contiene el arca de la **bəřīth** (*1 Reyes* 8:9).
+Luego viene el día que el *Deuteronomio* llama ==el día del **qāhāl**==: el pueblo está al pie de la montaña, y **YHWH** habla desde en medio del fuego. «*Ustedes oían una voz de palabras, y forma, no veían ninguna: solo una voz*» (*Deuteronomio* 4:12). La **bəřīth** se concierta allí (5:2). Es allí también donde se hace el becerro, y donde, al volverse de la falta, los hijos de [[Yisraʾel|YisřāʾÉl]] se despojan de sus adornos, «*desde la montaña de Ḥořév*» (*Éxodo* 33:6). Las tablas de piedra que se reciben allí son, siglos más tarde, ==lo único== que contiene el arca de la **bəřīth** (*1 Reyes* 8:9).
 
 ### El hombre que vuelve allí
 
-Siglos después de [[Mosheh|Moshèh]], [[ʾÉliyyāhū]] huye de [[ʾĪzèvèl]]. Camina ==cuarenta días y cuarenta noches== hasta Ḥořév, la montaña del **ʾĔlohīm** — la cuenta de los días de [[Mosheh|Moshèh]] en la montaña. Entra en ==la== cueva: el texto pone el artículo, como si se la conociera, y no dice cuál.
+Siglos después de [[Mosheh|Moshèh]], [[ʾÉliYYāhū]] huye de [[ʾĪzèvèl]]. Camina ==cuarenta días y cuarenta noches== hasta Ḥořév, la montaña del **ʾĔlohīm** — la cuenta de los días de [[Mosheh|Moshèh]] en la montaña. Entra en ==la== cueva: el texto pone el artículo, como si se la conociera, y no dice cuál.
 
-«*¿Qué haces aquí, [[ʾEliyyahu|ʾÉliyyāhū]]?*» Él responde. **YHWH** pasa — el mismo verbo de *Éxodo* 33:22, donde su **kāvōd** pasa ante el hueco de la roca que resguarda a [[Mosheh|Moshèh]]. Un gran viento parte las montañas: el hebreo dice **řūaḥ**, ==y **YHWH** no está en la **řūaḥ**==. Un temblor de tierra: **YHWH** no está en él. Un fuego: ==**YHWH** no está en el fuego==.
+«*¿Qué haces aquí, [[ʾEliyyahu|ʾÉliYYāhū]]?*» Él responde. **YHWH** pasa — el mismo verbo de *Éxodo* 33:22, donde su **kāvōd** pasa ante el hueco de la roca que resguarda a [[Mosheh|Moshèh]]. Un gran viento parte las montañas: el hebreo dice **řūaḥ**, ==y **YHWH** no está en la **řūaḥ**==. Un temblor de tierra: **YHWH** no está en él. Un fuego: ==**YHWH** no está en el fuego==.
 
 En ese mismo lugar, el pueblo había oído a **YHWH** hablar desde en medio del fuego. ==Aquí el fuego pasa, y está vacío.==
 
-Luego *qōl dəmāmāh daqqāh* — palabra por palabra, ==una voz de silencio fino==. Las tres palabras encajan mal, y las traducciones eligen: un murmullo, un silencio o, en la Septuaginta, «*la voz de una brisa ligera*». La ONT deja las tres juntas. [[ʾEliyyahu|ʾÉliyyāhū]] se cubre el rostro con su manto, sale a ponerse a la entrada de la cueva, y la misma pregunta vuelve, palabra por palabra.
+Luego *qōl dəmāmāh daqqāh* — palabra por palabra, ==una voz de silencio fino==. Las tres palabras encajan mal, y las traducciones eligen: un murmullo, un silencio o, en la Septuaginta, «*la voz de una brisa ligera*». La ONT deja las tres juntas. [[ʾEliyyahu|ʾÉliYYāhū]] se cubre el rostro con su manto, sale a ponerse a la entrada de la cueva, y la misma pregunta vuelve, palabra por palabra.
 
-El libro de [[Malʾākhī]] se cierra sobre este lugar: «*acuérdense de la tōřāh de [[Mosheh|Moshèh]], mi servidor, que le prescribí en Ḥořév*», y he aquí que les envío a ʾÉliyyāh, el **nāvīʾ** (*Malaquías* 3:22-23 (4:4-5)). Los dos hombres de la montaña, uno al lado del otro, ==en sus últimos versículos==.
+El libro de [[Malʾākhī]] se cierra sobre este lugar: «*acuérdense de la tōřāh de [[Mosheh|Moshèh]], mi servidor, que le prescribí en Ḥořév*», y he aquí que les envío a ʾÉliYYāh, el **nāvīʾ** (*Malaquías* 3:22-23 (4:4-5)). Los dos hombres de la montaña, uno al lado del otro, ==en sus últimos versículos==.
 
 ## Ver también
 
-El otro nombre de la montaña: [[Sinai|Sīnay]]. Los que suben a ella: [[Moshèh]], [[ʾÉliyyāhū]]. El camino que sale de ella: once días hasta [[Qadesh|Qādésh-Bařnéaʿ]], por la montaña de [[Séʿīř]] (*Deuteronomio* 1:2).
+El otro nombre de la montaña: [[Sinai|Sīnay]]. Los que suben a ella: [[Moshèh]], [[ʾÉliYYāhū]]. El camino que sale de ella: once días hasta [[Qadesh|Qādésh-Bařnéaʿ]], por la montaña de [[Séʿīř]] (*Deuteronomio* 1:2).
 
 La palabra del día que transcurre allí: **qāhāl**. Lo que se concierta allí: **bəřīth**.
 
@@ -56,3 +56,5 @@ La palabra del día que transcurre allí: **qāhāl**. Lo que se concierta allí
 ## Source
 
 2722 · חֹרֵב
+
+Nature : lieu

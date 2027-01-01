@@ -31,7 +31,7 @@ Au chapitre 23 de *Genèse*, les *bəné [[Ḥet|Ḥéth]]* reçoivent la premi�
 
 Regarde ce que le récit vient de faire : ==le seul morceau de la terre promise que le patriarche possède réellement est un tombeau, et il l'a payé==. La promesse porte sur tout le pays ; ce qu'il en tient de son vivant tient dans un caveau acheté à ce peuple-là.
 
-On les croise encore plus loin. [[ʿEsaw|ʿÉsāw]] prend deux femmes chez eux (*Genèse* 26:34). Et l'homme que [[Dawid|Dāwid]] envoie mourir pour lui prendre la sienne est l'un d'eux : [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] ha-ḥittī (*2 Samuel* 11:3).
+On les croise encore plus loin. [[ʿEsaw|ʿÉsāw]] prend deux femmes chez eux (*Genèse* 26:34). Et l'homme que [[Dawid|Dāwid]] envoie mourir pour lui prendre la sienne est l'un d'eux : [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] ha-ḥittī (*2 Samuel* 11:3).
 
 ## Voir aussi
 
@@ -51,3 +51,5 @@ Le lieu où on les rencontrera : [[Ḥèvřōn]], premier ancrage durable d'[[ʾ
 ## Source
 
 2850 · הַחִתִּי
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Verteiler in den Städten der kohănīm
+# ShəmaʿYāhū, Verteiler in den Städten der kohănīm
 
 ## Aussprache
 
@@ -12,20 +12,20 @@
 
 ## Der **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“, von *shāmaʿ*, hören. Yāhū ist eine Kurzform von **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“, von *shāmaʿ*, hören. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Der vierte Name
 
-Unter [[Ḥizqiyyahu|Ḥizqiyyāhū]] ordnet man die Verteilung der Gaben Stadt für Stadt. Shəmaʿyāhū ist der vierte der sechs Männer, die damit beauftragt sind; vor ihm stehen [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] und [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] (*2. Chronik* 31:15). Sie geben Leuten, die der Vers „*ihre Brüder*“ nennt. Sie selbst sind also wohl **kohănīm** oder [[Lewi|Ləwiyyim]].
+Unter [[Ḥizqiyyahu|ḤizqiYYāhū]] ordnet man die Verteilung der Gaben Stadt für Stadt. ShəmaʿYāhū ist der vierte der sechs Männer, die damit beauftragt sind; vor ihm stehen [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] und [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] (*2. Chronik* 31:15). Sie geben Leuten, die der Vers „*ihre Brüder*“ nennt. Sie selbst sind also wohl **kohănīm** oder [[Lewi|Ləwiyyim]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī, von Yəhōshāfāt gesandt]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, Bruder von Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, Vater von ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, Vater von Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī, von Yəhōshāfāt gesandt]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, Bruder von KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, Vater von ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, Vater von DəlāYāhū]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁמַעְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8098 gehört ihnen allen.
+
+Nature : personne

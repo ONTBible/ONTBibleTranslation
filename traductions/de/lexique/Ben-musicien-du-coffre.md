@@ -12,7 +12,7 @@
 
 ## Ein Mann oder ein Wort zu viel?
 
-Um die Lade von **YHWH** zu begleiten, wählen die [[Lewi|Ləwiyyim]] Musiker aus. Bén wird gleich nach [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] genannt (*1. Chronik* 15:18). Aber auf „Sohn“ folgt gewöhnlich der Name eines Vaters, und hier folgt nichts. Zwei Verse weiter kehren dieselben Musiker mit ihren Instrumenten wieder, und Bén ist nicht mehr dabei (*1. Chronik* 15:20-21). ==Der Text hat vielleicht einen Namen verloren: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], Sohn von jemandem.== Bén wäre dann keine Person.
+Um die Lade von **YHWH** zu begleiten, wählen die [[Lewi|Ləwiyyim]] Musiker aus. Bén wird gleich nach [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]] genannt (*1. Chronik* 15:18). Aber auf „Sohn“ folgt gewöhnlich der Name eines Vaters, und hier folgt nichts. Zwei Verse weiter kehren dieselben Musiker mit ihren Instrumenten wieder, und Bén ist nicht mehr dabei (*1. Chronik* 15:20-21). ==Der Text hat vielleicht einen Namen verloren: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], Sohn von jemandem.== Bén wäre dann keine Person.
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Um die Lade von **YHWH** zu begleiten, wählen die [[Lewi|Ləwiyyim]] Musiker au
 ## Source
 
 1122 · בֵּן
+
+Nature : personne

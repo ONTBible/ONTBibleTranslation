@@ -21,7 +21,7 @@
 
 家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（伍兹济¯埃勒）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（耶哩¯摩¯思）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 5901 · עִירִי
+
+Nature : personne

@@ -22,7 +22,7 @@ La Septuaginta traduce *zāqén* por *presbuteros* ==noventa de las ciento diez 
 
 *Zāqén* viene de *zāqān*, ==la barba==. El anciano es ante todo aquel cuya cara dice los años. A la puerta de [[Beit-Leḥem|Béth Lèḥèm]], [[Boʿaz]] «*tomó a diez **ʾănāshīm** de entre los ancianos de la ciudad, y dijo: siéntense aquí; y se sentaron*» (*wa-yiqqaḥ ʿăsāřāh ʾănāshīm mi-ziqné hā-ʿīř wa-yoʾmèř shəvū foh wa-yéshévū* / וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ פֹה וַיֵּשֵׁבוּ), *Rut* 4:2. ==Que estén allí sentados basta para que el acto sea válido.==
 
-A ellos debe ir primero [[Mosheh|Moshèh]]: «*ve, reúne a los ancianos de [[Yisraʾel|Yisřāʾél]]*» (*lékh wə-ʾāsaftā ʾèth ziqné Yisřāʾél* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Éxodo* 3:16. Y ante ellos, «*a la puerta de su lugar*», unos padres llevan al hijo que ya no los escucha (*Deuteronomio* 21:19).
+A ellos debe ir primero [[Mosheh|Moshèh]]: «*ve, reúne a los ancianos de [[Yisraʾel|YisřāʾÉl]]*» (*lékh wə-ʾāsaftā ʾèth ziqné YisřāʾÉl* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Éxodo* 3:16. Y ante ellos, «*a la puerta de su lugar*», unos padres llevan al hijo que ya no los escucha (*Deuteronomio* 21:19).
 
 ### Lo que el griego desplaza
 

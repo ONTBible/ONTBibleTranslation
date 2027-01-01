@@ -1,4 +1,4 @@
-# Hōdawyāh, Vater von Məshullām
+# HōdawYāh, Vater von Məshullām
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). Der Name endet auf *Yāh*, eine Kurzform von **YHWH**. Der Anfang lässt an *hōd* denken, „der Glanz“, „die Hoheit“.
+(*HōdawYāh* / הוֹדַוְיָה). Der Name endet auf *Yāh*, eine Kurzform von **YHWH**. Der Anfang lässt an *hōd* denken, „der Glanz“, „die Hoheit“.
 
 ## Der Großvater von Sallūʾ
 
-[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], aus dem Stamm [[Binyamin|Binyāmin]], wohnt nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]]. Um ihn vorzustellen, geht der Text zu seinem Vater [[Meshullam-fils-de-Hodawyah|Məshullām]] zurück und dann zu Hōdawyāh, „*Sohn von ha-Sənuʾāh*“ (*1. Chronik* 9:7). Dieser letzte Name ist vielleicht eher der einer Gruppe als der eines Mannes. [[Senaʾah|Die Söhne von ha-Sənāʾāh]] bauen eines der Tore der Stadt (*Nehemia* 3:3), und die beiden Namen sind sich sehr ähnlich.
+[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], aus dem Stamm [[Binyamin|Binyāmin]], wohnt nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]]. Um ihn vorzustellen, geht der Text zu seinem Vater [[Meshullam-fils-de-Hodawyah|Məshullām]] zurück und dann zu HōdawYāh, „*Sohn von ha-Sənuʾāh*“ (*1. Chronik* 9:7). Dieser letzte Name ist vielleicht eher der einer Gruppe als der eines Mannes. [[Senaʾah|Die Söhne von ha-Sənāʾāh]] bauen eines der Tore der Stadt (*Nehemia* 3:3), und die beiden Namen sind sich sehr ähnlich.
 
 ## Siehe auch
 
@@ -25,9 +25,9 @@ Der Sohn: [[Meshullam-fils-de-Hodawyah|Məshullām]].
 
 Drei weitere Personen tragen ihn.
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh aus dem Stamm Mənashshèh]]
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, Sohn von ʾÈlyōʿénay]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, der Léwī]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh aus dem Stamm Mənashshèh]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, Sohn von ʾÈlYōʿénay]]
+- [[Hodawyah-le-Lewi|HōdawYāh, der Léwī]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · הוֹדַוְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1938 gehört ihnen allen.
+
+Nature : personne

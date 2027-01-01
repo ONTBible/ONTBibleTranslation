@@ -35,3 +35,5 @@
 ## Source
 
 G4544 · Σάμος
+
+Nature : lieu

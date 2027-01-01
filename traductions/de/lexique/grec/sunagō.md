@@ -26,7 +26,7 @@ Das Gegenteil ist „zerstreuen“. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stellt be
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 227 Stellen vergleichen. Zwei Verben überwiegen: (*ʾāsaf* / אָסַף | *sunagō* / συνάγω) 96-mal und (*qāvats* / קָבַץ | *sunagō* / συνάγω) 62-mal. Beide bedeuten „sammeln“.
 
-Das erste steht für die Ernte, die man von den Feldern einbringt (*Exodus* 23:10). Das zweite steht in einem Versprechen an [[Yisraʾel|Yisřāʾél]]: **YHWH** wird es ==sammeln== aus allen Völkern, unter die er es zerstreut hat (*Deuteronomium* 30:3).
+Das erste steht für die Ernte, die man von den Feldern einbringt (*Exodus* 23:10). Das zweite steht in einem Versprechen an [[Yisraʾel|YisřāʾÉl]]: **YHWH** wird es ==sammeln== aus allen Völkern, unter die er es zerstreut hat (*Deuteronomium* 30:3).
 
 Bei *Johannes* klingt es ebenso. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sollte sterben, „*nicht für die Nation allein, sondern damit er auch die zerstreuten Kinder* von **ʾĔlohīm** sunagagē *in eins*“ (*Johannes* 11:52).
 

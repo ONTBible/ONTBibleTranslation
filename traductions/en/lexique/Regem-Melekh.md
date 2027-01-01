@@ -28,3 +28,5 @@ The question is simple. The first temple burned in the fifth month (*2 Kings* 25
 ## Source
 
 7278 · רֶגֶם מֶלֶךְ
+
+Nature : personne

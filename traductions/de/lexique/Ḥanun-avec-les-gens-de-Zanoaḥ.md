@@ -14,7 +14,7 @@
 
 ## Ein Tor und tausend Ellen
 
-Ḥānūn kommt mit den Bewohnern von [[Zanoaḥ|Zānōaḥ]], einer kleinen Stadt in [[Yehudah|Yəhūdāh]]. Sie bauen das Taltor. Sie setzen seine Türflügel, seine Riegel und seine Querbalken ein. Dann führen sie die Mauer über tausend Ellen weiter, bis zum Misttor (*Nehemia* 3:13). Das sind fast fünfhundert Meter. Es ist der längste Teil, dessen Maß das Buch angibt. Durch eben dieses Taltor war [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] eines Nachts hinausgegangen, um die Trümmer zu sehen (*Nehemia* 2:13).
+Ḥānūn kommt mit den Bewohnern von [[Zanoaḥ|Zānōaḥ]], einer kleinen Stadt in [[Yehudah|Yəhūdāh]]. Sie bauen das Taltor. Sie setzen seine Türflügel, seine Riegel und seine Querbalken ein. Dann führen sie die Mauer über tausend Ellen weiter, bis zum Misttor (*Nehemia* 3:13). Das sind fast fünfhundert Meter. Es ist der längste Teil, dessen Maß das Buch angibt. Durch eben dieses Taltor war [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] eines Nachts hinausgegangen, um die Trümmer zu sehen (*Nehemia* 2:13).
 
 ## Derselbe Name
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · חָנוּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2586 gehört ihnen allen.
+
+Nature : personne

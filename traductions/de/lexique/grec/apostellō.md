@@ -20,11 +20,11 @@ Die Grenze ist nicht immer scharf. „*Wie der Vater mich* apestalken, *so schic
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 476 Stellen vergleichen. An 454 davon steht im Hebräischen (*shālaḥ* / שָׁלַח | *apostellō* / ἀποστέλλω), „schicken“. Das ist in mehr als neun von zehn Fällen so.
 
-Das hebräische Verb bedeutet auch ==gehen lassen==. In der Synagoge von [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus [[Yeshaʿyahu|Yəshaʿyāhū]], und das griechische Verb kommt zweimal im selben Satz vor: „*Er hat mich* apestalken, *den Gefangenen die Freilassung zu verkünden* […], *die Zerbrochenen freigelassen zu* aposteilai“ (*Lukas* 4:18). Beim ersten Mal wird er geschickt. Beim zweiten Mal lässt er andere frei ziehen. An der Stelle des ersten Verbs hat *Jesaja* 61:1 tatsächlich *shālaḥ*. Der zweite Satz erinnert an *Jesaja* 58:6, wo im Hebräischen wieder *shālaḥ* steht, um Niedergedrückte frei gehen zu lassen.
+Das hebräische Verb bedeutet auch ==gehen lassen==. In der Synagoge von [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus [[Yeshaʿyahu|YəshaʿYāhū]], und das griechische Verb kommt zweimal im selben Satz vor: „*Er hat mich* apestalken, *den Gefangenen die Freilassung zu verkünden* […], *die Zerbrochenen freigelassen zu* aposteilai“ (*Lukas* 4:18). Beim ersten Mal wird er geschickt. Beim zweiten Mal lässt er andere frei ziehen. An der Stelle des ersten Verbs hat *Jesaja* 61:1 tatsächlich *shālaḥ*. Der zweite Satz erinnert an *Jesaja* 58:6, wo im Hebräischen wieder *shālaḥ* steht, um Niedergedrückte frei gehen zu lassen.
 
 ### Die geschickt werden
 
-Ein **malʾākh** stellt sich [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] so vor: „*Ich bin* [[Gavriʾel|Gavřīʾél]], *der vor* **ʾĔlohīm** *steht, und ich bin* apestalēn *worden, um mit dir zu sprechen*“ (*Lukas* 1:19). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ist „*ein Mann,* apestalmenos *von* **ʾĔlohīm** *her*“ (*Johannes* 1:6).
+Ein **malʾākh** stellt sich [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] so vor: „*Ich bin* [[Gavriʾel|GavřīʾÉl]], *der vor* **ʾĔlohīm** *steht, und ich bin* apestalēn *worden, um mit dir zu sprechen*“ (*Lukas* 1:19). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ist „*ein Mann,* apestalmenos *von* **ʾĔlohīm** *her*“ (*Johannes* 1:6).
 
 Von diesem Verb kommt *apostolos*, der **shālīaḥ**, derjenige, den man schickt. [[Shaʾul-de-Tarsos|Shāʾūl]] misst seine Aufgabe an seinem Auftrag: „*Der Gesalbte hat mich nicht* apesteilen, *um andere unterzutauchen, sondern um die gute Nachricht zu verkünden*“ (*1. Korinther* 1:17). Und er fragt: „*Wie sollen sie ausrufen, wenn sie nicht* apostalōsin *sind?*“ (*Römer* 10:15).
 

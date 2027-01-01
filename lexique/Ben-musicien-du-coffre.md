@@ -12,7 +12,7 @@
 
 ## Un homme, ou un mot en trop ?
 
-Pour accompagner le coffre de **YHWH**, les [[Lewi|Ləwiyyim]] choisissent des musiciens. Bén est nommé juste après [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] (*1 Chroniques* 15:18). Mais « fils » appelle d'ordinaire le nom d'un père, et ici rien ne suit. Deux versets plus loin, les mêmes musiciens reviennent avec leurs instruments, et Bén n'y est plus (*1 Chroniques* 15:20-21). ==Le texte a peut-être perdu un nom : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], fils de quelqu'un.== Bén ne serait alors pas une personne.
+Pour accompagner le coffre de **YHWH**, les [[Lewi|Ləwiyyim]] choisissent des musiciens. Bén est nommé juste après [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]] (*1 Chroniques* 15:18). Mais « fils » appelle d'ordinaire le nom d'un père, et ici rien ne suit. Deux versets plus loin, les mêmes musiciens reviennent avec leurs instruments, et Bén n'y est plus (*1 Chroniques* 15:20-21). ==Le texte a peut-être perdu un nom : [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], fils de quelqu'un.== Bén ne serait alors pas une personne.
 
 ## D'où nous le savons
 
@@ -23,3 +23,5 @@ Pour accompagner le coffre de **YHWH**, les [[Lewi|Ləwiyyim]] choisissent des m
 ## Source
 
 1122 · בֵּן
+
+Nature : personne

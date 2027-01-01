@@ -12,7 +12,7 @@ A clay figurine, an object made of wax: anything shaped by hand is a (*plasma* /
 
 “*Will the* plasma *say to the* plasanti, *‘Why did you make me like this?’*” (*Romans* 9:20). The second word means the one who did the shaping. ==In Greek, the object and the maker are named with two words from the same root.== The next verse names the potter and the clay.
 
-The picture is already there in [[Yeshaʿyahu|Yəshaʿyāhū]], and the Septuagint, the Greek translation of the Hebrew Bible, puts the same two Greek words there. The Hebrew does likewise: the *yétsèř* (יֵצֶר), the thing shaped, speaks of its *yōtséř*, the one who shapes (*Isaiah* 29:16).
+The picture is already there in [[Yeshaʿyahu|YəshaʿYāhū]], and the Septuagint, the Greek translation of the Hebrew Bible, puts the same two Greek words there. The Hebrew does likewise: the *yétsèř* (יֵצֶר), the thing shaped, speaks of its *yōtséř*, the one who shapes (*Isaiah* 29:16).
 
 ## How we know this
 

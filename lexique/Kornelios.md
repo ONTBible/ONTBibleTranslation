@@ -13,13 +13,13 @@
 
 ## Un officier romain qui prie
 
-Kornēlios est centurion à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un port au bord de la mer. Il commande une centaine de soldats dans une troupe appelée l'Italique. Il n'est pas de [[Yisraʾel|Yisřāʾél]]. Pourtant il craint **ʾĔlohīm**, avec toute sa maison. Il donne beaucoup aux pauvres et prie sans cesse (*Actes* 10:2).
+Kornēlios est centurion à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un port au bord de la mer. Il commande une centaine de soldats dans une troupe appelée l'Italique. Il n'est pas de [[Yisraʾel|YisřāʾÉl]]. Pourtant il craint **ʾĔlohīm**, avec toute sa maison. Il donne beaucoup aux pauvres et prie sans cesse (*Actes* 10:2).
 
 Un jour, vers trois heures de l'après-midi, il voit clairement un **malʾākh**, un envoyé d'**ʾĔlohīm**, entrer chez lui et l'appeler par son nom. Il a peur. L'envoyé le rassure : ses prières et ses dons sont montés jusqu'à **ʾĔlohīm**. Puis il lui donne un ordre : faire venir de [[Yafo|Yāfō]] un homme appelé [[Kefaʾ|Shimʿōn]], qu'on surnomme [[Kefaʾ|Kéfāʾ]].
 
 ## Trois hommes en route
 
-Kornēlios appelle deux serviteurs et un soldat pieux. Il leur raconte tout et les envoie à [[Yafo|Yāfō]] (*Actes* 10:7-8).
+Kornēlios appelle deux serviteurs et [[Le-soldat-de-Kornelios|un soldat pieux]]. Il leur raconte tout et les envoie à [[Yafo|Yāfō]] (*Actes* 10:7-8).
 
 [[Kefaʾ|Kéfāʾ]] loge là, chez [[Shimʿon-le-tanneur|Shimʿōn]] le tanneur. Les hommes lui présentent leur maître comme un **tsaddīq**, un homme droit, dont tout le peuple des [[Ioudaioi|Yəhūdīm]] dit du bien (*Actes* 10:22).
 
@@ -49,3 +49,5 @@ Les [[Ioudaioi|Yəhūdīm]] venus avec lui n'en reviennent pas : elle est donné
 G2883 · Κορνήλιος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κορνήλιος.
+
+Nature : personne

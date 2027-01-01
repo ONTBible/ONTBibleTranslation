@@ -31,3 +31,5 @@ The *Farisaioi*, who are attached to keeping the *tōřāh* in all its details, 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

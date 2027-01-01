@@ -30,3 +30,5 @@
 ## Source
 
 7380 · רִיבַי
+
+Nature : personne

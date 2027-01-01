@@ -43,3 +43,5 @@ Yəʿūsh（耶伍¯什）是 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（席姆依�
 — · יְעוּשׁ
 
 叫这个名字的不止一个人；编号 3266 是他们共用的。
+
+Nature : personne

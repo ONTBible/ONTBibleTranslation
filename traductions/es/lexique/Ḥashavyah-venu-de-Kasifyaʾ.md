@@ -1,4 +1,4 @@
-# Ḥăshavyāh, venido de Kāsifyāʾ
+# ḤăshavYāh, venido de Kāsifyāʾ
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta». Yāh es una forma corta de **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta». Yāh es una forma corta de **YHWH**.
 
 ## Un refuerzo en el camino
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] acampa con los suyos a orillas de un río, de camino a [[Yerushalayim|Yəřūshālayim]]. No tiene hombres de [[Lewi|Léwī]] para el servicio del santuario. Sus enviados los encuentran en [[Kasifyaʾ|Kāsifyāʾ]]. Ḥăshavyāh llega con [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] y veinte hombres de su parentela, de la familia de [[Merari|Məřāřī]] (*Esdras* 8:19).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] acampa con los suyos a orillas de un río, de camino a [[Yerushalayim|Yəřūshālayim]]. No tiene hombres de [[Lewi|Léwī]] para el servicio del santuario. Sus enviados los encuentran en [[Kasifyaʾ|Kāsifyāʾ]]. ḤăshavYāh llega con [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] y veinte hombres de su parentela, de la familia de [[Merari|Məřāřī]] (*Esdras* 8:19).
 
-Con [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], recibe la custodia de la plata, el oro y los objetos ofrecidos para la casa de Dios, hasta el final del viaje (*Esdras* 8:24).
+Con [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], recibe la custodia de la plata, el oro y los objetos ofrecidos para la casa de Dios, hasta el final del viaje (*Esdras* 8:24).
 
 ## Cantar por turnos
 
-Más tarde, un Ḥăshavyāh pone su sello en el compromiso escrito del pueblo, entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:12 (10:11)).
+Más tarde, un ḤăshavYāh pone su sello en el compromiso escrito del pueblo, entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:12 (10:11)).
 
 Lo encontramos también a la cabeza de los jefes de los [[Lewi|Ləwiyyim]]. Dos grupos se colocan frente a frente para alabar y dar gracias a Dios, como lo había pedido [[Dawid|Dāwid]], «*guardia tras guardia*» (*Nehemías* 12:24). Se trata probablemente del mismo hombre, pero esas listas no dan su padre.
 
@@ -29,12 +29,12 @@ Lo encontramos también a la cabeza de los jefes de los [[Lewi|Ləwiyyim]]. Dos 
 
 Otras seis personas lo llevan.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la familia de Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, jefe en Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, hijo de ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, hijo de Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, hijo de Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, hijo de Qəmūʾél]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh de la familia de ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, jefe en Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, hijo de ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, hijo de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, hijo de MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, hijo de QəmūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras seis personas lo llevan.
 — · חֲשַׁבְיָה
 
 Varias personas llevan este nombre; el número 2811 es el de todas ellas.
+
+Nature : personne

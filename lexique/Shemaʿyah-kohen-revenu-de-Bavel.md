@@ -1,4 +1,4 @@
-# Shəmaʿyāh, kohén revenu de Bāvèl
+# ShəmaʿYāh, kohén revenu de Bāvèl
 
 ## Prononciation
 
@@ -11,19 +11,19 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Une maison de kohănīm
 
-Shəmaʿyāh est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de [[Bavel|Bāvèl]] au premier retour. Son nom est le seizième de la liste, devant [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). À la génération suivante, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] dirige sa famille (*Néhémie* 12:18).
+ShəmaʿYāh est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de [[Bavel|Bāvèl]] au premier retour. Son nom est le seizième de la liste, devant [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). À la génération suivante, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] dirige sa famille (*Néhémie* 12:18).
 
 ## Le dernier sceau des kohănīm
 
-Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le peuple met ses promesses par écrit. Les **kohănīm** scellent les premiers, après le gouverneur. Shəmaʿyāh ferme leur rang : « *ce sont les **kohănīm*** », dit le texte juste après son nom (*Néhémie* 10:9 (10:8)).
+Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le peuple met ses promesses par écrit. Les **kohănīm** scellent les premiers, après le gouverneur. ShəmaʿYāh ferme leur rang : « *ce sont les **kohănīm*** », dit le texte juste après son nom (*Néhémie* 10:9 (10:8)).
 
 ## Sur la muraille
 
-Un Shəmaʿyāh marche aussi dans la fête de la muraille achevée, entre [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 12:34).
+Un ShəmaʿYāh marche aussi dans la fête de la muraille achevée, entre [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] et [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]] (*Néhémie* 12:34).
 
 Du retour à cette fête, deux générations ont passé. Il y a donc sans doute plusieurs hommes derrière ce nom, le premier et un ou deux descendants. Le texte ne les distingue pas.
 
@@ -31,26 +31,26 @@ Du retour à cette fête, deux générations ont passé. Il y a donc sans doute 
 
 20 autres personnes le portent.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh de la famille d'ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh de la seconde famille de Ḥāřim]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh, chef des fils d'ʾĔlītsāfān]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh, descendant de Yədūthūn]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, envoyé vers ʾIddō]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh, fils de Dəlāyāh]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, fils de Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, fils de Mattanyāh]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh, fils de Yōʾél]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, fils de ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, fils de Ḥashshūv]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh, gardien de la porte de l'Orient]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén de la famille de Ḥāřim]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, le Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh, le scribe des vingt-quatre tours]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, musicien à la fête du mur]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ au temps de Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, présent à la fête du mur]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, père de Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, père de Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh de la famille d'ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh de la seconde famille de Ḥāřim]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh, chef des fils d'ʾĔlītsāfān]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh, descendant de Yədūthūn]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, envoyé vers ʾIddō]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh, fils de DəlāYāh]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, fils de Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, fils de MattanYāh]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh, fils de YōʾÉl]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, fils de ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, fils de Ḥashshūv]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh, gardien de la porte de l'Orient]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén de la famille de Ḥāřim]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, le Nèḥĕlāmī]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh, le scribe des vingt-quatre tours]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, musicien à la fête du mur]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ au temps de Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, présent à la fête du mur]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, père de Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, père de Ḥattūsh]]
 
 ## D'où nous le savons
 
@@ -64,3 +64,5 @@ Du retour à cette fête, deux générations ont passé. Il y a donc sans doute 
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

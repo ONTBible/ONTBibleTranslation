@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī que llama a bendecir
+# PəthaḥYāh, Léwī que llama a bendecir
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) significa «Yāh ha abierto», de *pāthaḥ*, abrir. Yāh es una forma corta de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) significa «Yāh ha abierto», de *pāthaḥ*, abrir. Yāh es una forma corta de **YHWH**.
 
 ## El último de los ocho
 
-El pueblo está en ayunas y acaba de confesar sus faltas. Ocho [[Lewi|Ləwiyyim]] lo invitan a ponerse en pie y a bendecir el **shém** de Dios, su nombre, lleno de **kāvōd**. Pəthaḥyāh es el octavo (*Nehemías* 9:5).
+El pueblo está en ayunas y acaba de confesar sus faltas. Ocho [[Lewi|Ləwiyyim]] lo invitan a ponerse en pie y a bendecir el **shém** de Dios, su nombre, lleno de **kāvōd**. PəthaḥYāh es el octavo (*Nehemías* 9:5).
 
-Poco antes, en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un hombre de [[Lewi|Léwī]] llamado [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] se había casado con una extranjera (*Esdras* 10:23). El día del ayuno, los presentes se habían separado precisamente de los extranjeros (*Nehemías* 9:2). Quizá es el mismo hombre. El texto no lo dice.
+Poco antes, en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un hombre de [[Lewi|Léwī]] llamado [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]] se había casado con una extranjera (*Esdras* 10:23). El día del ayuno, los presentes se habían separado precisamente de los extranjeros (*Nehemías* 9:2). Quizá es el mismo hombre. El texto no lo dice.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī casado con una extranjera]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, hijo de Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén del decimonoveno turno]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī casado con una extranjera]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, hijo de MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén del decimonoveno turno]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · פְּתַחְיָה
 
 Varias personas llevan este nombre; el número 6611 es el de todas ellas.
+
+Nature : personne

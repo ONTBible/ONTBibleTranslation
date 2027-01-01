@@ -51,7 +51,7 @@ Es *Génesis* 9:16, y habla **ʾĔlohīm**. Cuando llueve y sale el arco, levant
 
 Una es dada; la otra pide que la guarden. ==Pero en los dos casos empieza **YHWH**.==
 
-Y cuando se rompe, **YHWH** no se va. Anuncia otra: «*vienen días […] en que cortaré con la casa de [[Yisraʾel|Yisřāʾél]] y con la casa de [[Yehudah|Yəhūdāh]] una **bəřīth** nueva*». ¿Dónde estará escrita? «*En su **lév***» (*Jeremías* 31:31, 33).
+Y cuando se rompe, **YHWH** no se va. Anuncia otra: «*vienen días […] en que cortaré con la casa de [[Yisraʾel|YisřāʾÉl]] y con la casa de [[Yehudah|Yəhūdāh]] una **bəřīth** nueva*». ¿Dónde estará escrita? «*En su **lév***» (*Jeremías* 31:31, 33).
 
 Otro lo dijo con montañas: «*las montañas pueden apartarse, […] mi **bəřīth** de **shālōm** no se tambaleará*» (*Isaías* 54:10).
 

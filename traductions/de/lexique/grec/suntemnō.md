@@ -11,7 +11,7 @@
 
 Kurz abschneiden: (*suntemnō* / συντέμνω) verbindet *sun* und *temnō*, „schneiden“. So kürzen die Griechen den Bug eines Schiffes, eine Ehrung, die Ausgaben. Sie schneiden so auch Gewänder zu.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]] auf Griechisch: „*Denn ein Wort vollendend und* suntemnōn *wird* **YHWH** *es auf der* **ʾèřèts** *ausführen*“ (*Römer* 9:28). Man schwankt zwischen „abkürzen“ und „entscheiden“. Das Hebräische von *Jesaja* 10:23 spricht von einem beschlossenen Ende, mit dem Verb *ḥārats*, „beschließen“. Wo die Septuaginta, die griechische Übersetzung der hebräischen Bibel, *suntemnō* verwendet, steht es vor allem für dieses Verb.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]] auf Griechisch: „*Denn ein Wort vollendend und* suntemnōn *wird* **YHWH** *es auf der* **ʾèřèts** *ausführen*“ (*Römer* 9:28). Man schwankt zwischen „abkürzen“ und „entscheiden“. Das Hebräische von *Jesaja* 10:23 spricht von einem beschlossenen Ende, mit dem Verb *ḥārats*, „beschließen“. Wo die Septuaginta, die griechische Übersetzung der hebräischen Bibel, *suntemnō* verwendet, steht es vor allem für dieses Verb.
 
 ## Woher wir das wissen
 

@@ -26,3 +26,5 @@
 ## Source
 
 112 · אִדּוֹ
+
+Nature : personne

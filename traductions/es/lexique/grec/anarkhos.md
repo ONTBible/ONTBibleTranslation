@@ -12,7 +12,7 @@
 
 *Arkhē* tiene dos sentidos en griego: el comienzo y el mando. Con *an-*, que niega, (*anarkhos* / ἄναρχος) tiene, pues, otros dos. En la *Ilíada*, es una tropa sin jefe. En otra parte, es lo que ==no ha tenido comienzo==. «Anarquía» viene de la falta de jefe.
 
-El relato se cierra con una alabanza de [[Mikhaʾel|Mīkhāʾél]]. La **kāvōd**, el honor y el homenaje corresponden a **ʾĔlohīm**, «*con su* **Řūaḥ** anarkhō *y que da vida*» (*Apocalipsis de Moisés*, capítulo 43). Aquí, lo que la palabra niega es el comienzo. La frase, en cambio, termina con «*ahora y siempre, y en las eras de las eras*».
+El relato se cierra con una alabanza de [[Mikhaʾel|MīkhāʾÉl]]. La **kāvōd**, el honor y el homenaje corresponden a **ʾĔlohīm**, «*con su* **Řūaḥ** anarkhō *y que da vida*» (*Apocalipsis de Moisés*, capítulo 43). Aquí, lo que la palabra niega es el comienzo. La frase, en cambio, termina con «*ahora y siempre, y en las eras de las eras*».
 
 ## Cómo lo sabemos
 

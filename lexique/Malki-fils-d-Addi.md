@@ -44,3 +44,5 @@ Une autre personne le porte.
 G3197 · Μελχί
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

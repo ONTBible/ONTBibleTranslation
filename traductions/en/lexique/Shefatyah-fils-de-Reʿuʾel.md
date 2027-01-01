@@ -1,4 +1,4 @@
-# Shəfatyāh, son of Řəʿūʾél
+# ShəfatYāh, son of ŘəʿūʾÉl
 
 ## Pronunciation
 
@@ -10,15 +10,15 @@
 
 ## The **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה). The name means “Yāh has judged”, in the sense of giving someone justice. *Yāh* is a short form of **YHWH**.
+(*ShəfatYāh* / שְׁפַטְיָה). The name means “Yāh has judged”, in the sense of giving someone justice. *Yāh* is a short form of **YHWH**.
 
 ## A father in the list of the return
 
-Shəfatyāh is the father of [[Meshullam-fils-de-Shefatyah|Məshullām]], a leader of a family of [[Binyamin|Binyāmin]] in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 9:8). [[Dawid|Dāwid]] had already given this name to [[Shefatyah-fils-de-Dawid|one of his sons]], born at [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:4). In the parallel list, a family of [[Yehudah|Yəhūdāh]] also counts [[Shefatyah-fils-de-Mahalalʾel|a Shəfatyāh]] among its ancestors (*Nehemiah* 11:4).
+ShəfatYāh is the father of [[Meshullam-fils-de-Shefatyah|Məshullām]], a leader of a family of [[Binyamin|Binyāmin]] in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 9:8). [[Dawid|Dāwid]] had already given this name to [[Shefatyah-fils-de-Dawid|one of his sons]], born at [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:4). In the parallel list, a family of [[Yehudah|Yəhūdāh]] also counts [[Shefatyah-fils-de-Mahalalʾel|a ShəfatYāh]] among its ancestors (*Nehemiah* 11:4).
 
 ## See also
 
-House: [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], the father.
+House: [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl]], the father.
 
 Son: [[Meshullam-fils-de-Shefatyah|Məshullām]].
 
@@ -26,11 +26,11 @@ Son: [[Meshullam-fils-de-Shefatyah|Məshullām]].
 
 Five other people bear it.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, ancestor of 372 men who returned]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, ancestor of servants of Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, son of Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, son of Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, son of Mattān]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, ancestor of 372 men who returned]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, ancestor of servants of Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, son of Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, son of MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, son of Mattān]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · שְׁפַטְיָה
 
 Several people bear this name; the number 8203 belongs to all of them.
+
+Nature : personne

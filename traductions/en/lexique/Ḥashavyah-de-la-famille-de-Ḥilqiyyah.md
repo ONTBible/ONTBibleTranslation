@@ -1,4 +1,4 @@
-# Ḥăshavyāh of the family of Ḥilqiyyāh
+# ḤăshavYāh of the family of ḤilqiYYāh
 
 ## Pronunciation
 
@@ -11,22 +11,22 @@
 
 ## The **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
 
 ## Toward the end of the list
 
-Under the high **kohén** [[Yoyaqim|Yōyāqīm]], each family that serves in the sanctuary has its leader. Ḥăshavyāh leads that of [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemiah* 12:21). He is the last but one to be named. After him comes [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], and the list stops. Three verses further on, another [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] is mentioned, but he is a leader among the [[Lewi|Ləwiyyim]] (*Nehemiah* 12:24).
+Under the high **kohén** [[Yoyaqim|Yōyāqīm]], each family that serves in the sanctuary has its leader. ḤăshavYāh leads that of [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] (*Nehemiah* 12:21). He is the last but one to be named. After him comes [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]], and the list stops. Three verses further on, another [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] is mentioned, but he is a leader among the [[Lewi|Ləwiyyim]] (*Nehemiah* 12:24).
 
 ## The same name
 
 Six other people bear it.
 
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, leader in Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, son of ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, son of Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, son of Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, son of Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, who came from Kāsifyāʾ]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, leader in Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, son of ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, son of Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, son of MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, son of QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, who came from Kāsifyāʾ]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Six other people bear it.
 — · חֲשַׁבְיָה
 
 Several people bear this name; the number 2811 belongs to all of them.
+
+Nature : personne

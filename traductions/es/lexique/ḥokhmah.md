@@ -12,7 +12,7 @@
 
 Hay gente que *tiene buena mano*. Mete las manos en la masa, y sube. Planta un esqueje, y prende. Le preguntas cómo lo hace, y a lo mejor ni sabe explicarlo. Pero le sale.
 
-Ahora, un campamento en el desierto. Hay que construir la Morada adonde **YHWH** vendrá en medio del pueblo: tablones de acacia, cortinas de lino, **kəřūvīm** de oro, una lámpara con cálices en flor de almendro. ¿A quién se le encarga algo así? A [[Betsalʾel|Bətsalʾél]]. Es un artesano.
+Ahora, un campamento en el desierto. Hay que construir la Morada adonde **YHWH** vendrá en medio del pueblo: tablones de acacia, cortinas de lino, **kəřūvīm** de oro, una lámpara con cálices en flor de almendro. ¿A quién se le encarga algo así? A [[Betsalʾel|BətsalʾÉl]]. Es un artesano.
 
 **YHWH** dice de él a [[Mosheh|Moshèh]]: «*lo he llenado de **Řūaḥ** de **ʾĔlohīm**, en ḥokhmāh, en təvūnāh y en **daʿath***». Y va nombrando los trabajos: el oro, la plata y el bronce, la piedra que se talla, la madera que se esculpe (Éxodo 31:3-5).
 
@@ -21,7 +21,7 @@ Esa ḥokhmāh es la palabra que casi siempre se traduce por «sabiduría». Y a
 ## Quién la tiene
 
 - ==Las mujeres que hilan.== Para esa misma Morada, hilan «*en ḥokhmāh*» el pelo de cabra (Éxodo 35:26).
-- ==El fundidor de bronce.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de una viuda, viene de [[Tsor|Tsoř]] a trabajar para [[Shelomoh|Shəlomoh]]. Está lleno de ḥokhmāh, de *təvūnāh* y de **daʿath** (1 Reyes 7:14), las tres palabras de [[Betsalʾel|Bətsalʾél]], en el mismo orden.
+- ==El fundidor de bronce.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de una viuda, viene de [[Tsor|Tsoř]] a trabajar para [[Shelomoh|Shəlomoh]]. Está lleno de ḥokhmāh, de *təvūnāh* y de **daʿath** (1 Reyes 7:14), las tres palabras de [[Betsalʾel|BətsalʾÉl]], en el mismo orden.
 - ==Los marineros.== En plena tempestad dan vueltas y se tambalean como borrachos, «*y toda su ḥokhmāh es tragada*» (Salmos 107:27). El oficio ya no les sirve de nada.
 - ==Una mujer en una ciudad sitiada.== Les habla a todos «*con su ḥokhmāh*», y el ejército levanta el sitio (2 Samuel 20:22).
 
@@ -31,7 +31,7 @@ Esa ḥokhmāh es la palabra que casi siempre se traduce por «sabiduría». Y a
 
 Donde más sale la palabra es en *Mishlé*, los Proverbios: 39 veces de 149. El libro habla de justicia y de rectitud. También habla de cuentas, de trabajo, de enojos, de la lengua que hay que saber callar.
 
-Léelo pensando en [[Betsalʾel|Bətsalʾél]], y cambia de color: ==llevar la propia vida se vuelve un oficio==. Se aprende, y uno va mejorando.
+Léelo pensando en [[Betsalʾel|BətsalʾÉl]], y cambia de color: ==llevar la propia vida se vuelve un oficio==. Se aprende, y uno va mejorando.
 
 La ḥokhmāh queda entonces muy cerca de **tōv**. Una es el gesto. Lo otro es lo que se ve cuando el gesto ha salido bien. Este lazo no lo hace el texto; lo propone la ONT.
 

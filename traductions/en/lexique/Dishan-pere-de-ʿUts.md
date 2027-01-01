@@ -46,3 +46,5 @@ One other person bears it.
 ## Source
 
 1789 · דִּישָׁן
+
+Nature : personne

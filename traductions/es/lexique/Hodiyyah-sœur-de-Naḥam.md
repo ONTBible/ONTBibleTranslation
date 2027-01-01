@@ -1,4 +1,4 @@
-# Hōdiyyāh, hermana de Naḥam
+# HōdiYYāh, hermana de Naḥam
 
 ## Pronunciación
 
@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה). El nombre significa «Yāh es mi esplendor». *Yāh* es una forma corta de **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה). El nombre significa «Yāh es mi esplendor». *Yāh* es una forma corta de **YHWH**.
 
 ## Una frase que se lee de dos maneras
 
-El versículo dice: «*y los hijos de la **ʾishshāh** de Hōdiyyāh, hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]*» (*1 Crónicas* 4:19). Se puede entender que Hōdiyyāh es un hombre, y que su mujer, sin nombre, es la hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]. Se puede entender también que Hōdiyyāh es la mujer misma. En todas las demás partes, este nombre lo llevan hombres.
+El versículo dice: «*y los hijos de la **ʾishshāh** de HōdiYYāh, hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]*» (*1 Crónicas* 4:19). Se puede entender que HōdiYYāh es un hombre, y que su mujer, sin nombre, es la hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]. Se puede entender también que HōdiYYāh es la mujer misma. En todas las demás partes, este nombre lo llevan hombres.
 
 Dos ciudades de [[Yehudah|Yəhūdāh]] están ligadas a sus hijos: [[Qeʿilah|Qəʿīlāh]] y [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]].
 
@@ -29,9 +29,9 @@ Su hijo: [[Garmi|Gařmī]].
 
 Otras tres personas lo llevan.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī nombrado con Bənīnū]]
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, que explica la tōřāh]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī nombrado con Bənīnū]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, que explica la tōřāh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · הוֹדִיָּה
 
 El número 1940 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

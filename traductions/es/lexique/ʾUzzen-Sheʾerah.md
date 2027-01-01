@@ -36,3 +36,5 @@ La que la construye: [[Sheʾerah|Shèʾĕřāh]]. La otra ciudad que construye: 
 ## Source
 
 242 · אֻזֵּן שֶׁאֱרָה
+
+Nature : lieu

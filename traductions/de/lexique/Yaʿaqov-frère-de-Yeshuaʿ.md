@@ -32,7 +32,7 @@ In der Versammlung von [[Yerushalayim|Yəřūshālayim]] ist er es, der als letz
 
 Josephus, ein jüdischer Geschichtsschreiber vom Ende des Jahrhunderts, erzählt seinen Tod. Um das Jahr 62, zwischen dem Tod eines römischen Statthalters und der Ankunft des nächsten, lässt der **kohén gādōl** [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]], Sohn von [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]], „*den Bruder von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], den man Khristos nennt — Yaʿăqov war sein Name*“ vor Gericht bringen und steinigen. Bewohner der Stadt, die an der *tōřāh* hängen, empören sich darüber, und der **kohén gādōl** verliert sein Amt.
 
-Die Erinnerung der ersten Generationen nannte ihn ==den Gerechten==; auf Griechisch *ho dikaios*. Mit diesem Wort gibt die Septuaginta fast immer **tsaddīq** wieder, den, der in die Ordnung eingepasst ist: so bei [[Noaḥ]] (Genesis 6:9). Und Hegesippus liest seinen Tod in einem Vers von [[Yeshaʿyahu|Yəshaʿyāhū]], in dem das Hebräische **tsaddīq** hat (Jesaja 3:10). Derselbe Hegesippus zeigt ihn im zweiten Jahrhundert so oft auf den Knien im Tempel, um Vergebung für das Volk bittend, dass seine Knie hart geworden waren „*wie die eines Kamels*“. Er erzählt auch einen anderen Tod: vom Tempel hinabgestürzt und dann mit Stockschlägen getötet.
+Die Erinnerung der ersten Generationen nannte ihn ==den Gerechten==; auf Griechisch *ho dikaios*. Mit diesem Wort gibt die Septuaginta fast immer **tsaddīq** wieder, den, der in die Ordnung eingepasst ist: so bei [[Noaḥ]] (Genesis 6:9). Und Hegesippus liest seinen Tod in einem Vers von [[Yeshaʿyahu|YəshaʿYāhū]], in dem das Hebräische **tsaddīq** hat (Jesaja 3:10). Derselbe Hegesippus zeigt ihn im zweiten Jahrhundert so oft auf den Knien im Tempel, um Vergebung für das Volk bittend, dass seine Knie hart geworden waren „*wie die eines Kamels*“. Er erzählt auch einen anderen Tod: vom Tempel hinabgestürzt und dann mit Stockschlägen getötet.
 
 Einer der *ʾIggəřōth* trägt den Namen von Yaʿăqov, und die Überlieferung schreibt ihn ihm zu. Er wendet sich „*an die zwölf Stämme, die in der Zerstreuung sind*“ (Jakobus 1:1). Über sein Datum und seinen Verfasser wird gestritten. Die ONT ordnet ihn vor dem *Ḥurban* ein, der Zerstörung des Tempels.
 
@@ -74,3 +74,5 @@ Vier weitere Personen tragen ihn.
 G2385 · Ἰάκωβος
 
 In einem hebräischen Vers bezeichnet יַעֲקֹב den Stammvater. Diesen Mann hier kennen wir nur aus dem Griechischen, Ἰάκωβος.
+
+Nature : personne

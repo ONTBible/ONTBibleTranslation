@@ -15,7 +15,7 @@
 
 文本说的是 *naḥal Sořéq*（纳海勒·索嘞刻）。*naḥal* 是一种山谷，下过雨才有水流。这一条从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）附近的山上下来，一直通到海边。
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）住在高处，[[Pelishtim|Pəlishtīm]]（珀利什提¯姆）住在平原。山谷把两边连起来。[[Shimshon|Shimshōn]]（席姆硕¯恩）的村子 [[Tsorʿah|Tsořʿāh]]（措尔亚¯°）就在谷边；[[Bet-Shemesh|Béth Shèmèsh]]（贝思·榭麦什）和 [[Timnah|Timnāh]]（提姆纳¯°）也不远。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）住在高处，[[Pelishtim|Pəlishtīm]]（珀利什提¯姆）住在平原。山谷把两边连起来。[[Shimshon|Shimshōn]]（席姆硕¯恩）的村子 [[Tsorʿah|Tsořʿāh]]（措尔亚¯°）就在谷边；[[Bet-Shemesh|Béth Shèmèsh]]（贝思·榭麦什）和 [[Timnah|Timnāh]]（提姆纳¯°）也不远。
 
 ## Dəlīlāh（得利¯拉¯°）
 
@@ -37,3 +37,5 @@
 ## Source
 
 7796 · שֹׂרֵק
+
+Nature : lieu

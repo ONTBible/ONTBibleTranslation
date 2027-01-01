@@ -32,7 +32,7 @@ Their name makes the fault heavier. ==Those who were never to close their eyes l
 
 From them are born the **gibbarayaʾ**, the subject of the *Sefar Gibbaraya*. An old Hebrew text, the Damascus Document, sums up the matter in one line: because they walked in the stubbornness of their heart, those of heaven who were awake fell.
 
-Not all of them failed. The same book of Enoch names seven holy **malʾākhīm** who keep watch, among them [[Rafaʾel|Řāfāʾél]] and [[Mikhaʾel|Mīkhāʾél]].
+Not all of them failed. The same book of Enoch names seven holy **malʾākhīm** who keep watch, among them [[Rafaʾel|ŘāfāʾÉl]] and [[Mikhaʾel|MīkhāʾÉl]].
 
 ## How we know this
 

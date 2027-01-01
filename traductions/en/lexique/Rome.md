@@ -44,3 +44,5 @@ Those who are driven out of it: [[Akulas]], [[Priskilla]]. The one who drives th
 ## Source
 
 G4516 · Ῥώμη
+
+Nature : lieu

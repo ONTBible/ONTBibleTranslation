@@ -20,7 +20,7 @@
 
 ### [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）的那一条
 
-[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）在 [[Rome|Rōmē]]（喽¯梅¯）身上带着一条，他对来看他的 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）说起它：“*我是为了* [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*的盼望，才被这* halusin *捆着的*”（*使徒行传* 28:20）。写给以弗所人的信说，他是“*带着* halusei *的使节*”（*以弗所书* 6:20）。写给 [[Timoteos|Timotheos]]（提摩协˘欧斯）的第二封信，求主怜悯 [[Onesiforos|Onēsiforos]]（欧内¯西福喽斯）一家：“*他不因我的* halusin *觉得羞耻*”（*提摩太后书* 1:16）。
+[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）在 [[Rome|Rōmē]]（喽¯梅¯）身上带着一条，他对来看他的 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）说起它：“*我是为了* [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*的盼望，才被这* halusin *捆着的*”（*使徒行传* 28:20）。写给以弗所人的信说，他是“*带着* halusei *的使节*”（*以弗所书* 6:20）。写给 [[Timoteos|Timotheos]]（提摩协˘欧斯）的第二封信，求主怜悯 [[Onesiforos|Onēsiforos]]（欧内¯西福喽斯）一家：“*他不因我的* halusin *觉得羞耻*”（*提摩太后书* 1:16）。
 
 ### 锁那条龙的
 

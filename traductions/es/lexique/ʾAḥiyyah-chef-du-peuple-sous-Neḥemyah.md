@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, jefe del pueblo bajo Nəḥèmyāh
+# ʾĂḥiYYāh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) significa «hermano de Yāh». Yāh es una forma corta de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) significa «hermano de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## La única «y» de la lista
 
-Cuarenta y cuatro jefes del pueblo se siguen, sin una palabra entre sus nombres. ==Una sola vez, el hebreo escribe «y»: «*y ʾĂḥiyyāh*»== (*Nehemías* 10:27 (10:26)). Es el trigésimo noveno, antes de [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]].
+Cuarenta y cuatro jefes del pueblo se siguen, sin una palabra entre sus nombres. ==Una sola vez, el hebreo escribe «y»: «*y ʾĂḥiYYāh*»== (*Nehemías* 10:27 (10:26)). Es el trigésimo noveno, antes de [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]].
 
 El texto no explica esta palabrita. Quizá abría un último grupo. Quizá un copista la añadió sin pensar. Sobre el hombre mismo, la Biblia no dice nada más.
 
@@ -23,14 +23,14 @@ El texto no explica esta palabrita. Quizá abría un último grupo. Quizá un co
 
 Otras ocho personas lo llevan.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, hijo de ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, hijo de ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, hijo de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, guardián de los tesoros]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, el Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, padre de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, escriba de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, hijo de ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, hijo de ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, hijo de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, guardián de los tesoros]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, el Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, padre de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, escriba de Shəlomoh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras ocho personas lo llevan.
 — · אֲחִיָּה
 
 Varias personas llevan este nombre; el número 281 es el de todas ellas.
+
+Nature : personne

@@ -26,7 +26,7 @@ Siete de cada diez veces, cuando la Septuaginta escribe *ferō*, la palabra hebr
 
 ### La řūaḥ que levanta
 
-El hebreo conoce la imagen de 2 Pedro, y es *nāsāʾ* el verbo que la lleva. [[Yeḥezqeʾl|Yəḥèzqéʾl]] cuenta: «*wa-tissāʾénī řūaḥ*», «*y una* **řūaḥ** *me levantó*» (*Ezequiel* 3:12), y otra vez «*wə-řūaḥ nəsāʾathnī*» dos versículos más adelante. El griego escribe ahí otro verbo, *analambanō*, «recoger, llevarse».
+El hebreo conoce la imagen de 2 Pedro, y es *nāsāʾ* el verbo que la lleva. [[Yeḥezqeʾl|YəḥèzqÉʾl]] cuenta: «*wa-tissāʾénī řūaḥ*», «*y una* **řūaḥ** *me levantó*» (*Ezequiel* 3:12), y otra vez «*wə-řūaḥ nəsāʾathnī*» dos versículos más adelante. El griego escribe ahí otro verbo, *analambanō*, «recoger, llevarse».
 
 La carta y el **nāvīʾ** no dicen, pues, lo mismo con las mismas palabras. Pero dicen la misma escena: ==un hombre que no se mueve por sí mismo==, y un soplo que lo toma.
 

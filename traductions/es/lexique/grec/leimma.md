@@ -8,7 +8,7 @@
 
 Se ha cortado, tomado, perdido; todavía queda algo: es el (*leimma* / λεῖμμα), el resto. El nombre viene de *leipō*, «dejar». Los griegos lo usan también en música, para un intervalo pequeño que queda cuando se han quitado los tonos enteros.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de recordar la respuesta dada a [[ʾEliyyahu|ʾÉliyyāhū]]: siete mil hombres no han doblado la rodilla ante [[Baʿal]]. Y sigue: «*Así pues, también en el tiempo presente hay un* leimma, *según una elección de favor*» (*Romanos* 11:5). ==Ese resto ha sido guardado a propósito.== En el versículo anterior, **ʾĔlohīm** decía: «*he dejado para mí*», con un verbo de la misma familia.
+[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de recordar la respuesta dada a [[ʾEliyyahu|ʾÉliYYāhū]]: siete mil hombres no han doblado la rodilla ante [[Baʿal]]. Y sigue: «*Así pues, también en el tiempo presente hay un* leimma, *según una elección de favor*» (*Romanos* 11:5). ==Ese resto ha sido guardado a propósito.== En el versículo anterior, **ʾĔlohīm** decía: «*he dejado para mí*», con un verbo de la misma familia.
 
 ## Cómo lo sabemos
 

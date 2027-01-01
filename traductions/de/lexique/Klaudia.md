@@ -24,3 +24,5 @@ In seinem letzten Gruß an [[Timoteos|Timotheos]] richtet [[Shaʾul-de-Tarsos|Sh
 G2803 · Κλαυδία
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κλαυδία.
+
+Nature : personne

@@ -32,3 +32,5 @@ L'ancêtre : [[Reʿu|Řəʿū]]. Le grand peuple : [[ʾAram|ʾĂřām]]. Le pays
 ## Source
 
 — · Ruʾua
+
+Nature : peuple

@@ -30,3 +30,5 @@ Daughter: [[Eunike|Eunikē]].
 G3090 · Λωΐς
 
 This name comes to us only from the Greek of the New Testament: Λωΐς.
+
+Nature : personne

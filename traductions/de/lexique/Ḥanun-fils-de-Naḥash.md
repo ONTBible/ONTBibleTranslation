@@ -53,3 +53,5 @@ Zwei weitere Personen tragen ihn.
 — · חָנוּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2586 gehört ihnen allen.
+
+Nature : personne

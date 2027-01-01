@@ -1,4 +1,4 @@
-# ʿĂnāyāh, leader of the people under Nəḥèmyāh
+# ʿĂnāYāh, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*ʿĂnāyāh* / עֲנָיָה) means “Yāh has answered”, from *ʿānāh*, to answer. Yāh is a short form of **YHWH**.
+(*ʿĂnāYāh* / עֲנָיָה) means “Yāh has answered”, from *ʿānāh*, to answer. Yāh is a short form of **YHWH**.
 
 ## Perhaps the man on the platform
 
-ʿĂnāyāh is the twenty-ninth of the leaders of the people, after [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemiah* 10:23 (10:22)).
+ʿĂnāYāh is the twenty-ninth of the leaders of the people, after [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemiah* 10:23 (10:22)).
 
-This name appears only twice in the Bible, and only a few weeks apart. On the first day of the seventh month, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|an ʿĂnāyāh]] stands to the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who reads the *tōřāh* before the whole people (*Nehemiah* 8:4). Then comes the written pledge to follow this *tōřāh*. It is tempting to see the same man there. The text does not say so.
+This name appears only twice in the Bible, and only a few weeks apart. On the first day of the seventh month, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|an ʿĂnāYāh]] stands to the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who reads the *tōřāh* before the whole people (*Nehemiah* 8:4). Then comes the written pledge to follow this *tōřāh*. It is tempting to see the same man there. The text does not say so.
 
 ## The same name
 
 One other person bears it.
 
-- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh, standing to the right of ʿÈzřāʾ]]
+- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh, standing to the right of ʿÈzřāʾ]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · עֲנָיָה
 
 Several people bear this name; the number 6043 belongs to all of them.
+
+Nature : personne

@@ -29,3 +29,5 @@
 ## Source
 
 4413 · מַלּוֹתִי
+
+Nature : personne

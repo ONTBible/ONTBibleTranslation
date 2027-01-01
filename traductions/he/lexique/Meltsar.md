@@ -26,3 +26,5 @@
 ## Source
 
 4453 · מֶּלְצַר
+
+Nature : personne

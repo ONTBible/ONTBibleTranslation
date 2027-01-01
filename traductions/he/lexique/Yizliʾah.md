@@ -30,3 +30,5 @@
 ## Source
 
 3152 · יִזְלִיאָה
+
+Nature : personne

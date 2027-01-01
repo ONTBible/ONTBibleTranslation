@@ -12,7 +12,7 @@ On a fait un choix, et l'on se dit après coup : « je n'aurais pas dû ». Ce
 
 Une lettre sévère de [[Shaʾul-de-Tarsos|Shāʾūl]] avait peiné les Corinthiens. Il l'a d'abord regretté, il le dit avec ce verbe, puis il s'en est réjoui. Car la peine selon **ʾĔlohīm**, écrit-il, produit « *un changement de pensée qui mène à une délivrance* ametamelēton » (*2 Corinthiens* 7:10). Est-ce la délivrance qu'on ne regrette pas, ou le changement ? La forme grecque permet les deux.
 
-L'autre emploi regarde **ʾĔlohīm**. À propos d'[[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « ametamelēta *sont les dons et l'appel* d'**ʾĔlohīm** » (*Romains* 11:29). Le mot vient en tête de la phrase. **ʾĔlohīm** ne revient pas sur ce qu'il a donné.
+L'autre emploi regarde **ʾĔlohīm**. À propos d'[[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « ametamelēta *sont les dons et l'appel* d'**ʾĔlohīm** » (*Romains* 11:29). Le mot vient en tête de la phrase. **ʾĔlohīm** ne revient pas sur ce qu'il a donné.
 
 ## D'où nous le savons
 

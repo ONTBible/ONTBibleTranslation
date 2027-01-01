@@ -22,7 +22,7 @@ Un village de pêcheurs ==sur la rive septentrionale du lac de [[Kinneret|Kinnè
 
 C'est là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'installe en quittant [[Natsrat|Nātsəřath]] (*Matthieu* 4:13). Les Bəsōřōth l'appellent ==« sa ville »== (*Matthieu* 9:1), et quand il y rentre, on dit qu'il est ==« à la maison »== (*Marc* 2:1).
 
-Tout y commence. Un Shabbat, dans la maison de réunion, un homme pris par un esprit impur se met à crier ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit de se taire, et l'esprit sort (*Marc* 1:21-28). En sortant, il entre chez [[Kéfāʾ]], dont la belle-mère est couchée avec la fièvre ; il la prend par la main et la relève (*Marc* 1:29-31). Le soir, ==toute la ville est rassemblée devant la porte==.
+Tout y commence. Un Shabbat, dans la maison de réunion, [[L-homme-possede-de-la-synagogue-de-Kefar-Naḥum|un homme]] tenu par une **řūaḥ** qui n'est pas **tāhōř** se met à crier ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit de se taire, et elle sort (*Marc* 1:21-28). En sortant, il entre chez [[Kéfāʾ]], dont la belle-mère est couchée avec la fièvre ; il la prend par la main et la relève (*Marc* 1:29-31). Le soir, ==toute la ville est rassemblée devant la porte==.
 
 Puis la foule est telle qu'on ne peut plus entrer : quatre hommes ouvrent le toit et descendent un paralysé sur sa natte (*Marc* 2:1-12). Un centurion, qui a bâti la maison de réunion du village (*Luc* 7:5), demande seulement ==une parole==, de loin (*Luc* 7:1-10).
 
@@ -30,7 +30,7 @@ Puis la foule est telle qu'on ne peut plus entrer : quatre hommes ouvrent le toi
 
 Et c'est à ce village, le plus favorisé, que la parole la plus dure est adressée : « et toi, Kəfař-Naḥūm, seras-tu élevée jusqu'aux **shāmayim** ? ==Tu descendras jusqu'au *Hadēs*.== » Et le verset continue : si les actes de puissance faits chez elle l'avaient été à [[Sedom|Sədom]], ==[[Sedom|Sədom]] serait encore debout== (*Matthieu* 11:23).
 
-La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|Yəshaʿyāhū]] adresse au roi de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
+La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|YəshaʿYāhū]] adresse au roi de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
 
 ### Le long discours sur le pain
 
@@ -40,7 +40,7 @@ C'est encore là, ==dans la maison de réunion==, que [[Yeshuaʿ-de-Natsrat|Yés
 
 Sa région : [[Gālīl]]. Ses voisines sur le lac : [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
 
-Ceux qu'il y trouve : [[Kéfāʾ]], dans sa maison, et le péager [[Mattityahu|Mattithyāhū]], appelé depuis son poste (*Matthieu* 9:9).
+Ceux qu'il y trouve : [[Kéfāʾ]], dans sa maison, et le péager [[Mattityahu|MattithYāhū]], appelé depuis son poste (*Matthieu* 9:9).
 
 ## D'où nous le savons
 
@@ -55,3 +55,5 @@ Ceux qu'il y trouve : [[Kéfāʾ]], dans sa maison, et le péager [[Mattityahu|M
 G2584 · Καφαρναούμ
 
 La ville ne nous vient que du grec des Bəsōřōth, Καφαρναούμ. Aucun livre de la Bible hébraïque ne la nomme. Ses deux mots sont hébreux, et le second y est comme nom de personne ; un recueil des sages écrit plus tard le nom de la ville, כפר נחום, sans voyelles. ==Aucune forme pointée ne peut donc être donnée sans la reconstruire.==
+
+Nature : lieu

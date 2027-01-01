@@ -23,7 +23,7 @@ A man had a *sukē* planted in his vineyard. He “*came looking for fruit on it
 
 When its branch grows tender and the leaves come out, “*you know that summer is near*” (*Mark* 13:28).
 
-And under a *sukē*, a man was seen before he was called. “*When you were under the* sukēn, *I saw you*”, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*John* 1:48). The story does not say what he was doing there.
+And under a *sukē*, a man was seen before he was called. “*When you were under the* sukēn, *I saw you*”, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*John* 1:48). The story does not say what he was doing there.
 
 ## How we know this
 

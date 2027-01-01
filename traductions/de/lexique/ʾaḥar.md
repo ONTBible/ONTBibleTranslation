@@ -61,7 +61,8 @@ Viermal datiert die *Genesis* ein Ereignis mit diesen Worten: *ʾaḥař ha-**ma
 
 ## Formes
 
-ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
+ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
 
 ## Source
 

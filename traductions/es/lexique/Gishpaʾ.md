@@ -14,7 +14,7 @@
 
 ## En la colina de ʿOfèl
 
-En el santuario hay unos servidores a los que se llama los [[Netinim|nəthīnīm]], «los dados»: [[Dawid|Dāwid]] y sus **sāřīm**, sus altos responsables, los habían dado a los [[Lewi|Ləwiyyim]] para ayudarlos (*Esdras* 8:20). En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], viven en [[ʿOfel|ʿOfèl]], un barrio de [[Yerushalayim|Yəřūshālayim]]. Dos hombres están a su cabeza, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] y Gishpāʾ (*Nehemías* 11:21).
+En el santuario hay unos servidores a los que se llama los [[Netinim|nəthīnīm]], «los dados»: [[Dawid|Dāwid]] y sus **sāřīm**, sus altos responsables, los habían dado a los [[Lewi|Ləwiyyim]] para ayudarlos (*Esdras* 8:20). En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], viven en [[ʿOfel|ʿOfèl]], un barrio de [[Yerushalayim|Yəřūshālayim]]. Dos hombres están a su cabeza, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] y Gishpāʾ (*Nehemías* 11:21).
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ En el santuario hay unos servidores a los que se llama los [[Netinim|nəthīnīm
 ## Source
 
 1658 · גִּשְׁפָּא
+
+Nature : personne

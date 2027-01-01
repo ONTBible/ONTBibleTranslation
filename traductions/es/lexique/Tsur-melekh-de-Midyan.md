@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · צוּר
 
 Varias personas llevan este nombre; el número 6698 es el de todas ellas.
+
+Nature : personne

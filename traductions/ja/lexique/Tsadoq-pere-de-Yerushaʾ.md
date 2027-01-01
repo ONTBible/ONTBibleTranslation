@@ -13,7 +13,7 @@
 
 ## 王の義理の父
 
-Tsādōq（ツァードーʿㇰ）には、[[Yerushaʾ|Yəřūshāʾ]]（イェ˘ルーシャーʾ）という娘がいます。娘は**mèlèkh**（メレ゚ッㇸ）の[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）の妻になり、二人の息子[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で16年治めます（*列王記下* 15:33、*歴代誌下* 27:1）。
+Tsādōq（ツァードーʿㇰ）には、[[Yerushaʾ|Yəřūshāʾ]]（イェ˘ルーシャーʾ）という娘がいます。娘は**mèlèkh**（メレ゚ッㇸ）の[[ʿUzziyyahu|ʿUzziYYāhū]]（ʿウッズィッヤーフー）の妻になり、二人の息子[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で16年治めます（*列王記下* 15:33、*歴代誌下* 27:1）。
 
 [[Dawid|Dāwid]]（ダーウィㇳ゙）の時代の名高い**kohén**（コヘーン）も、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）という名でした。その名は彼の一族の中に残りました。[[Yerushaʾ|Yəřūshāʾ]]（イェ˘ルーシャーʾ）の父も、その一族の出かもしれません。本文は語っていません。名を挙げるだけで、仕事も先祖も書いていません。
 
@@ -25,7 +25,7 @@ Tsādōq（ツァードーʿㇰ）には、[[Yerushaʾ|Yəřūshāʾ]]（イェ�
 
 ほかに7人がこの名を持っています。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（ツァードーʿㇰ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Tsadoq-fils-d-Azor|Tsādōq（ツァードーʿㇰ）、Azōr（アゾーㇽ′）の息子]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（ツァードーʿㇰ）、Baʿănāʾ（バʿア˘ナーʾ）の息子]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq（ツァードーʿㇰ）、ʾImméř（イㇺメーㇽ）の息子]]
@@ -44,3 +44,5 @@ Tsādōq（ツァードーʿㇰ）には、[[Yerushaʾ|Yəřūshāʾ]]（イェ�
 — · צָדוֹק
 
 この名を持つ人は何人もいます。6659番は、その全員に共通の番号です。
+
+Nature : personne

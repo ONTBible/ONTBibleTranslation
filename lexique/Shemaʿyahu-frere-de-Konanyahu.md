@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, frère de Kōnanyāhū
+# ShəmaʿYāhū, frère de KōnanYāhū
 
 ## Prononciation
 
@@ -12,20 +12,20 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. Yāhū est une forme courte de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. Yāhū est une forme courte de **YHWH**.
 
 ## Un don venu des chefs
 
-Pour la fête de *pèsaḥ* de [[Yoʾshiyyahu|Yoʾshiyyāhū]], tout le monde donne. Le roi donne au peuple, les chefs du Temple donnent aux **kohănīm**, les chefs des [[Lewi|Ləwiyyim]] aux [[Lewi|Ləwiyyim]]. Shəmaʿyāhū est de ces derniers. Il est nommé le deuxième, juste après son frère [[Konanyahu|Kōnanyāhū]] et avant [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chroniques* 35:9).
+Pour la fête de *pèsaḥ* de [[Yoʾshiyyahu|YoʾshiYYāhū]], tout le monde donne. Le roi donne au peuple, les chefs du Temple donnent aux **kohănīm**, les chefs des [[Lewi|Ləwiyyim]] aux [[Lewi|Ləwiyyim]]. ShəmaʿYāhū est de ces derniers. Il est nommé le deuxième, juste après son frère [[Konanyahu|KōnanYāhū]] et avant [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl]] (*2 Chroniques* 35:9).
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī envoyé par Yəhōshāfāt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributeur dans les villes des kohănīm]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, père d'ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, père de Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī envoyé par Yəhōshāfāt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributeur dans les villes des kohănīm]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, père d'ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, père de DəlāYāhū]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Quatre autres personnes le portent.
 — · שְׁמַעְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

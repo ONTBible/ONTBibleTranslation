@@ -25,7 +25,7 @@ L'autel était à lui, et pourtant il prend le parti de son fils. Est-ce à vous
 
 ## La tombe du père
 
-On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], dans la tombe de son père (*Juges* 8:32).
+On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même [[Le-compagnon-qui-explique-le-songe|un soldat ennemi]], qui explique un rêve à [[Le-soldat-au-songe-du-pain|son camarade]], parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], dans la tombe de son père (*Juges* 8:32).
 
 ## Voir aussi
 
@@ -36,7 +36,7 @@ Son fils : [[Gidʿon|Gidʿōn]].
 Cinq autres personnes le portent.
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh, fils d'ʾAḥʾāv]]
-- [[Yoʾash|Yōʾāsh, fils d'ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, fils d'ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, fils de Shélāh]]
 - [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh, fils de Shəmāʿāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, fils de Yəhōʾāḥāz]]
@@ -52,3 +52,5 @@ Cinq autres personnes le portent.
 — · יוֹאָשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 3101 est le leur à toutes.
+
+Nature : personne

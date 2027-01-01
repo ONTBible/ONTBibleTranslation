@@ -1,4 +1,4 @@
-# Səřāyāh, Sohn von Néřiyyāh
+# SəřāYāh, Sohn von NéřiYYāh
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Der Name bedeutet „Yāh bleibt beständig“. *Yāh* ist eine Kurzform von **YHWH**. [[Barukh|Bāřūkh]], der schreibt, was [[Yirmeyahu|Yiřməyāhū]] ihm diktiert, ist sein Bruder.
+(*SəřāYāh* / שְׂרָיָה). Der Name bedeutet „Yāh bleibt beständig“. *Yāh* ist eine Kurzform von **YHWH**. [[Barukh|Bāřūkh]], der schreibt, was [[Yirmeyahu|YiřməYāhū]] ihm diktiert, ist sein Bruder.
 
 ## Ein Stein im Pəřāth
 
-Səřāyāh ist der **sař** der Rastplätze: Er ist für die Etappen der Reise zuständig. Er begleitet [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] nach [[Bavel|Bāvèl]], im vierten Jahr von dessen Herrschaft (*Jeremia* 51:59).
+SəřāYāh ist der **sař** der Rastplätze: Er ist für die Etappen der Reise zuständig. Er begleitet [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] nach [[Bavel|Bāvèl]], im vierten Jahr von dessen Herrschaft (*Jeremia* 51:59).
 
-[[Yirmeyahu|Yiřməyāhū]] vertraut ihm eine Schriftrolle an, in die er das ganze Unglück geschrieben hat, das über [[Bavel|Bāvèl]] kommen wird. Dort angekommen, soll Səřāyāh sie lesen, einen Stein daran binden, sie mitten in den Fluss [[Prat|Pəřāth]] werfen und sagen: „*So wird [[Bavel|Bāvèl]] versinken, und es wird nicht wieder aufstehen*“ (*Jeremia* 51:64). Die Erzählung endet mit diesem Befehl. Sie erzählt nicht, wie Səřāyāh ihn ausgeführt hat.
+[[Yirmeyahu|YiřməYāhū]] vertraut ihm eine Schriftrolle an, in die er das ganze Unglück geschrieben hat, das über [[Bavel|Bāvèl]] kommen wird. Dort angekommen, soll SəřāYāh sie lesen, einen Stein daran binden, sie mitten in den Fluss [[Prat|Pəřāth]] werfen und sagen: „*So wird [[Bavel|Bāvèl]] versinken, und es wird nicht wieder aufstehen*“ (*Jeremia* 51:64). Die Erzählung endet mit diesem Befehl. Sie erzählt nicht, wie SəřāYāh ihn ausgeführt hat.
 
 ## Siehe auch
 
-Das Haus: [[Neriyyahu|Néřiyyāh]], der Vater.
+Das Haus: [[Neriyyahu|NéřiYYāh]], der Vater.
 
 Der Bruder: [[Barukh|Bāřūkh]].
 
@@ -28,12 +28,12 @@ Der Bruder: [[Barukh|Bāřūkh]].
 
 Sechs weitere Personen tragen ihn.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, Sohn von ʿĂzařyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, Sohn von Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, Sohn von Tanḥumèth]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, Sohn von ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, der Sekretär von Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, mit Zəřubbāvèl zurückgekehrt]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, Sohn von ʿĂzařYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, Sohn von Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, Sohn von Tanḥumèth]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, Sohn von ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, der Sekretär von Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Sechs weitere Personen tragen ihn.
 — · שְׂרָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8304 gehört ihnen allen.
+
+Nature : personne

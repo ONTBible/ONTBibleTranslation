@@ -13,7 +13,7 @@
 
 ## 两次出征
 
-在 **mèlèkh**（麦列赫） [[Sargon-melekh-d-ʾAshshur|Sařgōn]]（萨尔戈¯恩）手下，有一个 Tařtān（塔尔塔¯恩）攻打 [[ʾAshdod|ʾAshdōd]]（阿什多¯德）城，把它拿下。那一年，[[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）接到命令，要不穿衣服、不穿鞋子行走（*以赛亚书* 20:1-2）。
+在 **mèlèkh**（麦列赫） [[Sargon-melekh-d-ʾAshshur|Sařgōn]]（萨尔戈¯恩）手下，有一个 Tařtān（塔尔塔¯恩）攻打 [[ʾAshdod|ʾAshdōd]]（阿什多¯德）城，把它拿下。那一年，[[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）接到命令，要不穿衣服、不穿鞋子行走（*以赛亚书* 20:1-2）。
 
 在 [[Sanḥeriv|Sanḥéřīv]]（萨恩黑哩¯弗）手下，有一个 Tařtān（塔尔塔¯恩）带着大军来到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城下。三个使者里他排第一，却让 [[Ravshaqeh|Řavshāqéh]]（喇弗沙¯楷°）说话（*列王纪下* 18:17）。因为这是官衔，有可能是两个人。文本没有说明。
 
@@ -26,3 +26,5 @@
 ## Source
 
 8661 · תַּרְתָּן
+
+Nature : personne

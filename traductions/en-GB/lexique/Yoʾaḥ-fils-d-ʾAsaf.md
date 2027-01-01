@@ -13,7 +13,7 @@
 
 ## The one who keeps a record
 
-Yōʾāḥ is the *mazkīř* of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]: the man whose task is to recall events and keep a record of them. The word comes from the verb “to remember”.
+Yōʾāḥ is the *mazkīř* of the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]]: the man whose task is to recall events and keep a record of them. The word comes from the verb “to remember”.
 
 The army of [[ʾAssur|ʾAshshūř]] is in front of [[Yerushalayim|Yəřūshālayim]]. Three men go out to hear it: the head of the palace, the scribe, and Yōʾāḥ (*2 Kings* 18:18). He is always named third.
 
@@ -50,3 +50,5 @@ Five other people bear it.
 — · יוֹאָח
 
 Several people bear this name; the number 3098 belongs to all of them.
+
+Nature : personne

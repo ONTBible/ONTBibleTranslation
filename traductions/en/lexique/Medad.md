@@ -27,3 +27,5 @@ A boy runs to tell [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] w
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

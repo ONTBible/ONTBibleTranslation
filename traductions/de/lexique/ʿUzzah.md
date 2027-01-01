@@ -37,3 +37,5 @@ Der Sohn: [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]].
 — · עֻזָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5798 gehört ihnen allen.
+
+Nature : personne

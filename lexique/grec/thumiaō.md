@@ -11,7 +11,7 @@
 
 Brûler une chose pour qu'elle fume : voilà (*thumiaō* / θυμιάω). Les Grecs le disent d'une résine parfumée, de graines jetées sur le feu, et même des abeilles qu'on enfume. Sans complément, c'est brûler de l'encens.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est **kohén**. « *Selon la coutume du service des* **kohănīm**, *le sort le désigna pour* thumiasai, *en entrant dans le Temple du Seigneur* » (*Luc* 1:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] est **kohén**. « *Selon la coutume du service des* **kohănīm**, *le sort le désigna pour* thumiasai, *en entrant dans le Temple du Seigneur* » (*Luc* 1:9).
 
 La Septante, la traduction grecque de la Bible hébraïque, emploie surtout ce verbe, ou une forme voisine, pour l'hébreu *qātař*, brûler en offrande, faire fumer l'encens.
 

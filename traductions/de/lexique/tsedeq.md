@@ -35,7 +35,7 @@ Für den Richter gilt dasselbe wie für den Händler: „*Mit **tsèdèq** solls
 
 Oft steht der **mishpāt** daneben, die Entscheidung des Richters: Dreißig Verse haben beide Wörter. Achte darauf, wie sie zusammenpassen. Man spricht „*einen* **mishpāt** *des* **tsèdèq**“ (*Deuteronomium* 16:18). Gleich der nächste Vers warnt, dass der **mishpāt** kippen kann: „*Du sollst den* **mishpāt** *nicht beugen*“ (16:19). Ein Psalm hofft auf die Gegenbewegung: „*Bis zum* **tsèdèq** *wird der* **mishpāt** *zurückkehren*“ (*Psalmen* 94:15). ==Der **tsèdèq** ist das Maß, der **mishpāt** ist die Entscheidung, die man daran misst.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] schaut auf [[Yerushalayim|Yəřūshālayim]] und erinnert sich: „*Der **tsèdèq** blieb dort über Nacht, und jetzt sind da Mörder!*“ (*Jesaja* 1:21) Es klingt, als wäre ein Bewohner ausgezogen. Eines Tages, sagt er, wird die Stadt wieder „*Stadt des* **tsèdèq**“ heißen (*Jesaja* 1:26).
+[[Yeshaʿyahu|YəshaʿYāhū]] schaut auf [[Yerushalayim|Yəřūshālayim]] und erinnert sich: „*Der **tsèdèq** blieb dort über Nacht, und jetzt sind da Mörder!*“ (*Jesaja* 1:21) Es klingt, als wäre ein Bewohner ausgezogen. Eines Tages, sagt er, wird die Stadt wieder „*Stadt des* **tsèdèq**“ heißen (*Jesaja* 1:26).
 
 ## Ein König, der diesen Namen trägt
 

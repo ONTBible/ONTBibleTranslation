@@ -14,7 +14,7 @@
 
 ## The sweet and the bitter
 
-At the start of the journey, [[Yisraʾel|Yisřāʾél]] arrives thirsty at [[Marah|Māřāh]], “the bitter one”. The water there cannot be drunk. **YHWH** shows a piece of wood to [[Mosheh|Moshèh]], who throws it in, “*and the waters became sweet*” (*Exodus* 15:25). The verb is from the same family as Mithqāh.
+At the start of the journey, [[Yisraʾel|YisřāʾÉl]] arrives thirsty at [[Marah|Māřāh]], “the bitter one”. The water there cannot be drunk. **YHWH** shows a piece of wood to [[Mosheh|Moshèh]], who throws it in, “*and the waters became sweet*” (*Exodus* 15:25). The verb is from the same family as Mithqāh.
 
 Much further along the road, the list of camps gives this name: “*They set out from* [[Teraḥ-etape-du-desert|Tāřaḥ]] *and camped at Mithqāh*” (*Numbers* 33:28). ==One stage is called the bitter one, another the sweet one.== In the next verse, the people have already moved on.
 
@@ -33,3 +33,5 @@ The stage before: [[Teraḥ-etape-du-desert|Tāřaḥ]]. The bitter water: [[Mar
 ## Source
 
 4989 · מִתְקָה
+
+Nature : lieu

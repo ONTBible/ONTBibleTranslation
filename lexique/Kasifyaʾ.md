@@ -17,7 +17,7 @@
 
 Il envoie des hommes « *vers [[ʾIddo|ʾIddō]], le chef, à Kāsifyāʾ, le lieu* ». Il leur met les mots dans la bouche : amenez-nous des gens pour servir (8:17).
 
-Ils reviennent avec [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] et dix-huit des siens, puis [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] et vingt autres, et deux cent vingt serviteurs du temple. ==Sans ce lieu, la caravane partait sans eux.==
+Ils reviennent avec [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] et dix-huit des siens, puis [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]], [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] et vingt autres, et deux cent vingt serviteurs du temple. ==Sans ce lieu, la caravane partait sans eux.==
 
 Le texte dit deux fois « *le lieu* ». C'était peut-être un endroit où l'on se réunissait. Il ne l'explique pas. Kāsifyāʾ était dans la région de [[Bavel|Bāvèl]], on ne sait pas où.
 
@@ -30,3 +30,5 @@ Le texte dit deux fois « *le lieu* ». C'était peut-être un endroit où l'o
 ## Source
 
 3703 · כָּסִפְיָא
+
+Nature : lieu

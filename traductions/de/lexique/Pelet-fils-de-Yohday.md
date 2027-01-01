@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · פֶּלֶט
 
 Mehrere Personen tragen diesen Namen; die Nummer 6404 gehört ihnen allen.
+
+Nature : personne

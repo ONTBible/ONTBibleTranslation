@@ -9,17 +9,17 @@
 
 ## El **Shém**
 
-(*Pèqaḥ* / פֶּקַח). El nombre viene de un verbo que significa «abrir», sobre todo abrir los ojos. El **mèlèkh** al que asesina se llama casi como él, [[Peqaḥyah|Pəqaḥyāh]].
+(*Pèqaḥ* / פֶּקַח). El nombre viene de un verbo que significa «abrir», sobre todo abrir los ojos. El **mèlèkh** al que asesina se llama casi como él, [[Peqaḥyah|PəqaḥYāh]].
 
 ## El oficial que toma el trono
 
-Pèqaḥ, hijo de [[Remalyahu|Řəmalyāhū]], es oficial de [[Peqaḥyah|Pəqaḥyāh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Con cincuenta hombres de [[Gilʿad|Gilʿād]], lo mata en su palacio, en [[Shomron|Shoməřōn]]. Luego reina. El libro le cuenta veinte años de reinado y dice que hizo lo que es **řaʿ** (*2 Reyes* 15:25-28).
+Pèqaḥ, hijo de [[Remalyahu|ŘəmalYāhū]], es oficial de [[Peqaḥyah|PəqaḥYāh]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Con cincuenta hombres de [[Gilʿad|Gilʿād]], lo mata en su palacio, en [[Shomron|Shoməřōn]]. Luego reina. El libro le cuenta veinte años de reinado y dice que hizo lo que es **řaʿ** (*2 Reyes* 15:25-28).
 
 ## Dos trozos de leña que humean
 
 Se alía con [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]]. Juntos marchan contra [[Yerushalayim|Yəřūshālayim]], donde reina [[ʾAḥaz|ʾĀḥāz]]. Quieren poner en su lugar a un hombre suyo, el hijo de [[Taveʾal|Tāvəʾal]] (*Isaías* 7:6).
 
-En la ciudad, la gente tiembla como los árboles del bosque bajo el viento. El **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] le dice a [[ʾAḥaz|ʾĀḥāz]] que conserve la calma. ==Llama a los dos reyes «*dos cabos de tizones que humean*»==, trozos de leña casi apagados (*Isaías* 7:4). Sitian la ciudad y no la toman (*2 Reyes* 16:5).
+En la ciudad, la gente tiembla como los árboles del bosque bajo el viento. El **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] le dice a [[ʾAḥaz|ʾĀḥāz]] que conserve la calma. ==Llama a los dos reyes «*dos cabos de tizones que humean*»==, trozos de leña casi apagados (*Isaías* 7:4). Sitian la ciudad y no la toman (*2 Reyes* 16:5).
 
 ## Los prisioneros devueltos
 
@@ -35,7 +35,7 @@ Pèqaḥ termina como había empezado. Un hombre conspira contra él, lo mata y 
 
 ## Ver también
 
-Su casa: [[Remalyahu|Řəmalyāhū]], su padre.
+Su casa: [[Remalyahu|ŘəmalYāhū]], su padre.
 
 ## Cómo lo sabemos
 
@@ -46,3 +46,5 @@ Su casa: [[Remalyahu|Řəmalyāhū]], su padre.
 ## Source
 
 6492 · פֶּקַח
+
+Nature : personne

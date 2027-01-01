@@ -1,4 +1,4 @@
-# Zikhřī, father of ʿĂmasyāh
+# Zikhřī, father of ʿĂmasYāh
 
 ## Pronunciation
 
@@ -13,19 +13,19 @@
 
 ## The only father named
 
-The book of *Chronicles* lists the five commanders of the army of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. For four of them, it does not say whose sons they are. The third is the exception: he is [[ʿAmasyah|ʿĂmasyāh]], “*son of Zikhřī*” (*2 Chronicles* 17:16).
+The book of *Chronicles* lists the five commanders of the army of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. For four of them, it does not say whose sons they are. The third is the exception: he is [[ʿAmasyah|ʿĂmasYāh]], “*son of Zikhřī*” (*2 Chronicles* 17:16).
 
 Zikhřī is known only from this line. About a generation later, another commander of troops also has a father called [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Chronicles* 23:1). The text makes no link between the two.
 
 ## See also
 
-Son: [[ʿAmasyah|ʿĂmasyāh]].
+Son: [[ʿAmasyah|ʿĂmasYāh]].
 
 ## The same name
 
 Eleven other people bear it.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, son of ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, son of Shimʿī]]
@@ -35,7 +35,7 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

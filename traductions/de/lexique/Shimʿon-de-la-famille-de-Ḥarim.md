@@ -15,7 +15,7 @@
 
 ## Der Name eines Vorfahren
 
-Der erste Shimʿōn ist der zweite Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], und ein Stamm von [[Yisraʾel|Yisřāʾél]] trägt seinen Namen. Dieser hier lebt viel später, in der Familie von [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. Er hat nach der Rückkehr aus [[Bavel|Bāvèl]] eine Fremde geheiratet. Er kommt nach [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], als fünfter der acht Männer seiner Familie (*Esra* 10:31). In den hebräischen Büchern der Bibel heißen nur er und der Vorfahr so.
+Der erste Shimʿōn ist der zweite Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], und ein Stamm von [[Yisraʾel|YisřāʾÉl]] trägt seinen Namen. Dieser hier lebt viel später, in der Familie von [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. Er hat nach der Rückkehr aus [[Bavel|Bāvèl]] eine Fremde geheiratet. Er kommt nach [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh]], als fünfter der acht Männer seiner Familie (*Esra* 10:31). In den hebräischen Büchern der Bibel heißen nur er und der Vorfahr so.
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Elf weitere Personen tragen ihn.
 — · שִׁמְעוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 8095 gehört ihnen allen.
+
+Nature : personne

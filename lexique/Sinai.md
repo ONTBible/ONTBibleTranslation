@@ -36,7 +36,7 @@ Les deux scènes sont écrites avec les mêmes mots. Au Sīnay, la **kāvōd** *
 
 Et bien plus tard, dans la *Bəřīth Ḥădāshāh*, l'assemblée du désert et celle des disciples porteront le même mot grec, *ekklēsia*. C'est celui que la Septante emploie le plus souvent pour **qāhāl**.
 
-Une montagne, puis une tente. Le but, lui, avait été dit : « *je demeurerai au milieu des fils de [[Yisraʾel|Yisřāʾél]]* » (*Exode* 29:45). ==Le sommet n'était pas le terme.==
+Une montagne, puis une tente. Le but, lui, avait été dit : « *je demeurerai au milieu des fils de [[Yisraʾel|YisřāʾÉl]]* » (*Exode* 29:45). ==Le sommet n'était pas le terme.==
 
 ## En grec
 
@@ -66,3 +66,5 @@ Sīnay
 
 5514 · סִינַי
 G4614 · Σινᾶ
+
+Nature : lieu

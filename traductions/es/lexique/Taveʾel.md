@@ -1,4 +1,4 @@
-# Tāvəʾél
+# TāvəʾÉl
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Tāvəʾél* / טָבְאֵל). Se oye en él la palabra *tāv*, «bueno» en arameo, y **ʾÉl**, un nombre de Dios: «**ʾÉl** es bueno».
+(*TāvəʾÉl* / טָבְאֵל). Se oye en él la palabra *tāv*, «bueno» en arameo, y **ʾÉl**, un nombre de Dios: «**ʾÉl** es bueno».
 
 ## Con sus compañeros
 
-Tāvəʾél es el tercer nombre de una carta enviada al **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Los dos primeros son [[Bishlam|Bishlām]] y [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]]. Después de él, el versículo dice solo «*y el resto de sus compañeros*» (*Esdras* 4:7).
+TāvəʾÉl es el tercer nombre de una carta enviada al **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Los dos primeros son [[Bishlam|Bishlām]] y [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]]. Después de él, el versículo dice solo «*y el resto de sus compañeros*» (*Esdras* 4:7).
 
 Es la época en que se reconstruye [[Yerushalayim|Yəřūshālayim]], y en que los vecinos se quejan de ello al rey de [[Paras|Pāřas]]. No se tiene el texto de esta carta.
 
@@ -31,3 +31,5 @@ Es la época en que se reconstruye [[Yerushalayim|Yəřūshālayim]], y en que l
 Langue : araméen
 
 Varias personas llevan este nombre; el número 2870 es el de todas ellas.
+
+Nature : personne

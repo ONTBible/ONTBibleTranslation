@@ -12,7 +12,7 @@
 
 ## 头一个捐献的人
 
-有几个人从 [[Bavel|Bāvèl]]（巴¯苇勒）来到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），带着金银。**YHWH** 吩咐 [[Zekharyah-le-naviʾ|Zəkhařyāh]]（泽桦尔雅¯°），当天就从 Ḥèlday（鹤勒达伊）、[[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]]（托¯维伊雅¯°）和 [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]]（耶达鄂雅¯°）那里收下一些（*撒迦利亚书* 6:10）。他要用这些金银做冠冕，戴在 **kohén gādōl**（科亥恩·加¯多¯勒） [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]（耶荷¯舒娅鄂）头上，他是在圣殿供职的人里为首的。
+有几个人从 [[Bavel|Bāvèl]]（巴¯苇勒）来到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），带着金银。**YHWH** 吩咐 [[Zekharyah-le-naviʾ|ZəkhařYāh]]（泽桦尔雅¯°），当天就从 Ḥèlday（鹤勒达伊）、[[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh]]（托¯维伊雅¯°）和 [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh]]（耶达鄂雅¯°）那里收下一些（*撒迦利亚书* 6:10）。他要用这些金银做冠冕，戴在 **kohén gādōl**（科亥恩·加¯多¯勒） [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]（耶荷¯舒娅鄂）头上，他是在圣殿供职的人里为首的。
 
 再过四节，捐献人的名单又写了一遍。Ḥèlday（鹤勒达伊）的位置上，读到的是 *Ḥélèm*（*撒迦利亚书* 6:14）。这大概是同一个人，写法不同。
 
@@ -25,3 +25,5 @@
 ## Source
 
 2469 · חֶלְדַּי
+
+Nature : personne

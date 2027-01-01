@@ -59,3 +59,5 @@ Su casa: [[Yitsḥāq]], su **ʾīsh**; [[ʿÉsāw]] y [[Yaʿaqov-fils-de-Yits�
 
 7259 · רִבְקָה
 G4479 · Ῥεβέκκα
+
+Nature : personne

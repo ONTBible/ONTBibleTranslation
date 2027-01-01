@@ -38,3 +38,5 @@ The one they take their name from: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōd
 ## Source
 
 G2265 · Ἡρῳδιανοί
+
+Nature : peuple

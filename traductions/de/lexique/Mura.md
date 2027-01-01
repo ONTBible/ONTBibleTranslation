@@ -36,3 +36,5 @@ Das Land: [[Lukia]]. Der andere Hafen dieses Landes: [[Patara]]. Der Halt davor:
 ## Source
 
 G3460 · Μύρα
+
+Nature : lieu

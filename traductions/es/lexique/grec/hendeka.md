@@ -14,7 +14,7 @@ Uno y diez, *hen* y *deka*: (*hendeka* / ἕνδεκα), once. El griego suelda 
 
 En la *Bəřīth Ḥădāshāh*, este número cuenta una sola cosa: los discípulos, una vez que se fue [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]. Eran doce. Ahora «*los* hendeka *discípulos*» van a [[Galil|Gālīl]] (*Mateo* 28:16). Se dice incluso «los Once», sin añadir nada: las mujeres que vuelven de la tumba lo cuentan todo «*a los* hendeka *y a todos los demás*» (*Lucas* 24:9).
 
-El hueco se llena poco después. La suerte cae sobre [[Mattityah-choisi-par-le-sort|Mattithyāh]], «*y fue contado con los* hendeka **shəlīḥīm**» (*Hechos de los Apóstoles* 1:26).
+El hueco se llena poco después. La suerte cae sobre [[Mattityah-choisi-par-le-sort|MattithYāh]], «*y fue contado con los* hendeka **shəlīḥīm**» (*Hechos de los Apóstoles* 1:26).
 
 También en [[Athenai|Athēnai]] «los Once» era un título: el de los magistrados encargados de la policía.
 

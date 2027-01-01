@@ -20,7 +20,7 @@ People were shown an astonishing thing there, the iron bed of [[ʿOg|ʿŌg]], th
 
 ## The siege
 
-In spring, the season when kings go to war, [[Dawid|Dāwid]] sends [[Yoʾav|Yōʾāv]] to besiege Řabbāh. He himself stays at [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 11:1). That is the spring when he sees [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Her husband, [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], is at the siege. [[Dawid|Dāwid]] has him placed where the fighting is hardest, and [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] dies in front of the city.
+In spring, the season when kings go to war, [[Dawid|Dāwid]] sends [[Yoʾav|Yōʾāv]] to besiege Řabbāh. He himself stays at [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 11:1). That is the spring when he sees [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Her husband, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], is at the siege. [[Dawid|Dāwid]] has him placed where the fighting is hardest, and [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] dies in front of the city.
 
 [[Yoʾav|Yōʾāv]] finally takes “*the city of waters*” (12:27). He sends word to the king to gather the rest of the people and come, “*or else I will take the city myself, and it will be called by my name*” (12:28). [[Dawid|Dāwid]] comes, and takes it.
 
@@ -36,7 +36,7 @@ The **nəvīʾīm** announce its fall. “*And I will light a fire in the wall o
 
 ## See also
 
-The people: [[ʿAmmon|ʿAmmōn]]. The siege: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. The man who helps: [[Shovi|Shovī]]. The iron bed: [[ʿOg|ʿŌg]].
+The people: [[ʿAmmon|ʿAmmōn]]. The siege: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. The man who helps: [[Shovi|Shovī]]. The iron bed: [[ʿOg|ʿŌg]].
 
 ## How we know this
 
@@ -47,3 +47,5 @@ The people: [[ʿAmmon|ʿAmmōn]]. The siege: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv
 ## Source
 
 7237 · רַבָּה
+
+Nature : lieu

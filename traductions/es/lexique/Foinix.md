@@ -33,3 +33,5 @@ El puerto que dejaron: [[Kaloi-Limenes|Kaloi Limenes]]. La isla adonde los empuj
 ## Source
 
 G5405 · Φοῖνιξ
+
+Nature : lieu

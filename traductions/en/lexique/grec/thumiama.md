@@ -13,7 +13,7 @@ You throw it on the coals, and it turns into smoke and fragrance. The (*thumiama
 
 In the Septuagint, the Greek translation of the Hebrew Bible, it is the word for the (*qətořèth* / קְטֹרֶת | *thumiama* / θυμίαμα), in 42 of the 52 uses compared. That incense smokes morning and evening before **YHWH**, by the hands of [[ʾAharon|ʾAhăřon]] (*Exodus* 30:7-8).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] performs this service in the Temple, while all the people “*were praying outside, at the hour of the* thumiamatos” (*Luke* 1:10). ==Smoke inside, prayer outside, at the same hour.==
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] performs this service in the Temple, while all the people “*were praying outside, at the hour of the* thumiamatos” (*Luke* 1:10). ==Smoke inside, prayer outside, at the same hour.==
 
 *Revelation* brings the two even closer. Elders hold golden bowls “*full of* thumiamatōn, *which are the prayers of the* **qədōshīm**” (*Revelation* 5:8). Later on, the smoke goes up with those prayers (*Revelation* 8:4). The same book also puts *thumiama* in the merchants' cargo, between spices and perfume (*Revelation* 18:13).
 

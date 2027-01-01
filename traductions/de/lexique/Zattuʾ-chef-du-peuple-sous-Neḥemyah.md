@@ -1,4 +1,4 @@
-# Zattūʾ, Oberhaupt des Volkes unter Nəḥèmyāh
+# Zattūʾ, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · זַתּוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 2240 gehört ihnen allen.
+
+Nature : personne

@@ -46,3 +46,5 @@ Sardeis 是一座内陆城，在 [[Asia]]（娅西娅），今天的土耳其。
 ## Source
 
 G4554 · Σάρδεις
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Nōʿadyāh, who wants to frighten Nəḥèmyāh
+# NōʿadYāh, who wants to frighten NəḥèmYāh
 
 ## Pronunciation
 
@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*Nōʿadyāh* / נוֹעַדְיָה) means “meeting with Yāh”. Yāh is a short form of **YHWH**.
+(*NōʿadYāh* / נוֹעַדְיָה) means “meeting with Yāh”. Yāh is a short form of **YHWH**.
 
 ## A woman against the governor
 
-Nōʿadyāh is called *nəvīʾāh*. It is the feminine of **nāvīʾ**: someone who carries the word of God. Her name is found in a prayer of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], who is rebuilding the wall of [[Yerushalayim|Yəřūshālayim]]. He asks God to remember what [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] and [[Sanvallat]] have done. He adds Nōʿadyāh and “*the rest of the **nəvīʾīm** who were making me afraid*” (*Nehemiah* 6:14).
+NōʿadYāh is called *nəvīʾāh*. It is the feminine of **nāvīʾ**: someone who carries the word of God. Her name is found in a prayer of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], who is rebuilding the wall of [[Yerushalayim|Yəřūshālayim]]. He asks God to remember what [[Toviyyah-l-ʿAmmoni|TōviYYāh]] and [[Sanvallat]] have done. He adds NōʿadYāh and “*the rest of the **nəvīʾīm** who were making me afraid*” (*Nehemiah* 6:14).
 
-We do not know what she said or did. In all this group, she is the only one [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] names.
+We do not know what she said or did. In all this group, she is the only one [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] names.
 
 ## The same name
 
 One other person bears it.
 
-- [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh, son of Binnūy]]
+- [[Noʿadyah-fils-de-Binnuy|NōʿadYāh, son of Binnūy]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · נוֹעַדְיָה
 
 Several people bear this name; the number 5129 belongs to all of them.
+
+Nature : personne

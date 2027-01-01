@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · הַקּוֹץ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6976 gehört ihnen allen.
+
+Nature : personne · peuple

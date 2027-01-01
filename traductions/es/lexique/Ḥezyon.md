@@ -15,7 +15,7 @@
 
 Ḥèzyōn solo aparece en el momento en que se presenta a su nieto. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]], envía plata y oro a [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], «*hijo de [[Tavrimmon|Tavřimmon]], hijo de Ḥèzyōn, **mèlèkh** de [[ʾAram|ʾĂřām]], que vivía en [[Dammeseq|Dammèsèq]]*» (*1 Reyes* 15:18).
 
-Así se nombran tres generaciones de una vez. El texto no dice claramente si Ḥèzyōn también reinó. [[ʾAram|ʾĂřām]] es el país vecino de [[Yisraʾel|Yisřāʾél]], al septentrión.
+Así se nombran tres generaciones de una vez. El texto no dice claramente si Ḥèzyōn también reinó. [[ʾAram|ʾĂřām]] es el país vecino de [[Yisraʾel|YisřāʾÉl]], al septentrión.
 
 ## Ver también
 
@@ -29,3 +29,5 @@ Su hijo: [[Tavrimmon|Tavřimmon]].
 ## Source
 
 2383 · חֶזְיוֹן
+
+Nature : personne

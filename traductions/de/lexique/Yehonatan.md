@@ -27,7 +27,7 @@ Als [[Dāwid]] aus dem Tal zurückkommt, „*band sich die **nèfèsh** von Yəh
 
 Als [[Shaʾul-fils-de-Qish|Shāʾūl]] den Tod von [[Dawid|Dāwid]] will, bittet Yəhōnāthān diesen nur um eines: „*Schneide deinen **ḥèsèd** nicht von meinem Haus ab, **ʿad-ʿōlām***“ (*1. Samuel* 20:15). Das Zeichen, das sie ausgemacht haben, gibt er mit dem Bogen: Pfeile, über den Jungen hinausgeschossen, der sie aufsammelt, und [[Dawid|Dāwid]] weiß, dass er fliehen muss (*1. Samuel* 20:35-42).
 
-Ein letztes Mal kommt er zu ihm in die Wüste. „*Er stärkte seine Hand in **ʾĔlohīm***“, und er sagt zu ihm: „*Du wirst über [[Yisřāʾél]] herrschen, und ich werde dein Zweiter sein*“ (*1. Samuel* 23:16-17). Er wird es nicht sein. Er stirbt mit seinem Vater und zweien seiner Brüder auf dem [[Gilboaʿ]] (*1. Samuel* 31:2).
+Ein letztes Mal kommt er zu ihm in die Wüste. „*Er stärkte seine Hand in **ʾĔlohīm***“, und er sagt zu ihm: „*Du wirst über [[YisřāʾÉl]] herrschen, und ich werde dein Zweiter sein*“ (*1. Samuel* 23:16-17). Er wird es nicht sein. Er stirbt mit seinem Vater und zweien seiner Brüder auf dem [[Gilboaʿ]] (*1. Samuel* 31:2).
 
 Das Klagelied von [[Dawid|Dāwid]] heißt ==der Bogen==: Man soll es die Söhne von [[Yehudah|Yəhūdāh]] lehren (*2. Samuel* 1:18). „*Der Bogen von Yəhōnāthān wich nicht zurück*“; „[[Shaʾul-fils-de-Qish|Shāʾūl]] *und Yəhōnāthān, geliebt und liebenswert in ihrem Leben, wurden in ihrem Tod nicht getrennt*“; „*Deine Liebe war mir wunderbar*“ (*2. Samuel* 1:22-26).
 
@@ -42,10 +42,10 @@ Sein Vater: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Seine Schwester: [[Mīkhal]]. Se
 Sechs weitere Personen tragen ihn.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, Sohn von ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, von Yəhōshāfāt gesandt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, Sohn von Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, der Schreiber]]
 
 ## Woher wir das wissen
@@ -58,3 +58,5 @@ Sechs weitere Personen tragen ihn.
 — · יְהוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3083 gehört ihnen allen.
+
+Nature : personne

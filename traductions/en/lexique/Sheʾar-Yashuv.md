@@ -19,13 +19,13 @@
 
 Two kings are marching against [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] and his people tremble “*like the trees of the forest before the wind*” (*Isaiah* 7:2).
 
-**YHWH** sends [[Yeshaʿyahu|Yəshaʿyāhū]] to meet him, at the end of the channel of the upper pool, on the road to the field where cloth is washed. He is precise: “*you, and Shəʾāř Yāshūv your son*”. The child says nothing, and the text does not explain why he must come.
+**YHWH** sends [[Yeshaʿyahu|YəshaʿYāhū]] to meet him, at the end of the channel of the upper pool, on the road to the field where cloth is washed. He is precise: “*you, and Shəʾāř Yāshūv your son*”. The child says nothing, and the text does not explain why he must come.
 
 His name comes back later as an announcement: “*A remnant will return, a remnant of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*” (*Isaiah* 10:21).
 
 ## See also
 
-House: [[Yeshaʿyahu|Yəshaʿyāhū]], the father.
+House: [[Yeshaʿyahu|YəshaʿYāhū]], the father.
 
 ## How we know this
 
@@ -35,3 +35,5 @@ House: [[Yeshaʿyahu|Yəshaʿyāhū]], the father.
 ## Source
 
 7610 · שְׁאָר יָשׁוּב
+
+Nature : personne

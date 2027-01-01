@@ -12,11 +12,11 @@
 
 ## Der erste mèlèkh von ʾĔdōm
 
-*Genesis* 36 enthält eine Liste von acht Königen. Sie beginnt so: „*Das sind die Könige, die im Land [[ʾEdom|ʾĔdōm]] geherrscht haben, bevor ein **mèlèkh** für die Söhne von [[Yisraʾel|Yisřāʾél]] herrschte*“ (*Genesis* 36:31).
+*Genesis* 36 enthält eine Liste von acht Königen. Sie beginnt so: „*Das sind die Könige, die im Land [[ʾEdom|ʾĔdōm]] geherrscht haben, bevor ein **mèlèkh** für die Söhne von [[Yisraʾel|YisřāʾÉl]] herrschte*“ (*Genesis* 36:31).
 
 ==Bèlaʿ ist der erste von allen.== Man kennt seinen Vater, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], und seine Stadt, [[Dinhavah|Dinhāvāh]] (*Genesis* 36:32). Die Bibel spricht sonst nirgends von dieser Stadt, und man weiß nicht, wo sie lag.
 
-Das Volk von [[ʾEdom|ʾĔdōm]] stammt von [[ʿEsaw|ʿÉsāw]] ab und [[Yisraʾel|Yisřāʾél]] von dessen Zwillingsbruder [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Die Vettern hatten also lange vorher einen König.
+Das Volk von [[ʾEdom|ʾĔdōm]] stammt von [[ʿEsaw|ʿÉsāw]] ab und [[Yisraʾel|YisřāʾÉl]] von dessen Zwillingsbruder [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Die Vettern hatten also lange vorher einen König.
 
 ## Ein Thron ohne Erben
 
@@ -47,3 +47,5 @@ Zwei weitere Personen tragen ihn.
 — · בֶּלַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 1106 gehört ihnen allen.
+
+Nature : personne

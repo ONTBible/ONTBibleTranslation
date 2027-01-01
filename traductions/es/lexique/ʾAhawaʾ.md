@@ -37,3 +37,5 @@ El que conduce el viaje: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. El que envía
 ## Source
 
 163 · אַהֲוָא
+
+Nature : lieu

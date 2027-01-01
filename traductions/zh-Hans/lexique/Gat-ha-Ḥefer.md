@@ -39,3 +39,5 @@
 ## Source
 
 1662 · גַּת הַחֵפֶר
+
+Nature : lieu

@@ -41,3 +41,5 @@ A warrior of [[Dawid|Dāwid]] who probably came from there: [[ʿAzmawet-de-Baḥ
 ## Source
 
 980 · בַּחֻרִים
+
+Nature : lieu

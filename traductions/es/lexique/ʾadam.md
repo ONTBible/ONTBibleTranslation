@@ -43,7 +43,7 @@ Comerá de ella con esfuerzo. Y un día volverá a ella, «*porque de ella fuist
 
 ## Hijo de ʾādām
 
-Para decir «un humano», el hebreo dice también *bèn ʾādām*, «hijo de **ʾādām**». Así llama **YHWH** a [[Yeḥezqeʾl|Yəḥèzqéʾl]], noventa y tres veces.
+Para decir «un humano», el hebreo dice también *bèn ʾādām*, «hijo de **ʾādām**». Así llama **YHWH** a [[Yeḥezqeʾl|YəḥèzqÉʾl]], noventa y tres veces.
 
 Un salmo se asombra: «*¿Qué es el hijo* de **ʾādām**, *para que cuides de él?*» (Salmos 8:5 (8:4)). La palabra recuerda de dónde venimos. El salmo se maravilla de que, aun así, alguien se acuerde de nosotros.
 

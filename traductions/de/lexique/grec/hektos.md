@@ -21,7 +21,7 @@ An dem Tag, an dem [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] getötet wird, heißt es: 
 
 ### Ein Monat, ein Siegel
 
-„*Im Monat* hektō“ wird [[Gavriʾel|Gavřīʾél]] nach [[Natsrat|Nātsəřath]] gesandt (*Lukas* 1:26). Es ist der sechste Monat der Schwangerschaft von [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] (*Lukas* 1:36).
+„*Im Monat* hektō“ wird [[Gavriʾel|GavřīʾÉl]] nach [[Natsrat|Nātsəřath]] gesandt (*Lukas* 1:26). Es ist der sechste Monat der Schwangerschaft von [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] (*Lukas* 1:36).
 
 In der *Offenbarung* wird das Siegel geöffnet, das *hektos* ist, und die Erde bebt; die Sonne wird schwarz „*wie ein Sack aus Haaren*“ (*Offenbarung* 6:12).
 

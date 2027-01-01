@@ -17,7 +17,7 @@
 
 ## Un nom presque pareil
 
-Dans le désert, [[Yisraʾel|Yisřāʾél]] campe à Yotvāthāh, « *un pays de torrents d'eau* » (*Deutéronome* 10:7 ; *Nombres* 33:33-34). Le nom a le même sens. Certains pensent au même endroit. Le texte ne le dit pas.
+Dans le désert, [[Yisraʾel|YisřāʾÉl]] campe à Yotvāthāh, « *un pays de torrents d'eau* » (*Deutéronome* 10:7 ; *Nombres* 33:33-34). Le nom a le même sens. Certains pensent au même endroit. Le texte ne le dit pas.
 
 ## Voir aussi
 
@@ -34,3 +34,5 @@ Le fils : [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 ## Source
 
 3192 · יָטְבָה
+
+Nature : lieu

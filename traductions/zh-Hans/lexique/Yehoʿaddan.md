@@ -16,15 +16,15 @@
 
 ## 一位 mèlèkh（麦列赫）的母亲
 
-Yəhōʿaddān（耶荷¯亚德达¯恩）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）人。她的儿子 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]（阿˘玛茨雅¯胡¯）二十五岁时作了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫；*历代志下* 25:1）。书里在儿子旁边写上母亲的名字，说到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **məlākhīm**（默拉¯辉¯姆），多半都是这样写的。
+Yəhōʿaddān（耶荷¯亚德达¯恩）是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）人。她的儿子 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]]（阿˘玛茨雅¯胡¯）二十五岁时作了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫；*历代志下* 25:1）。书里在儿子旁边写上母亲的名字，说到 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **məlākhīm**（默拉¯辉¯姆），多半都是这样写的。
 
-这一朝是从一场谋杀开始的。父亲 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）在床上被自己的仆人杀了。[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]（阿˘玛茨雅¯胡¯）处死了凶手，但是留下了他们孩子的性命（*历代志下* 25:3-4）。*列王纪下* 14:2 也写了 Yəhōʿaddān（耶荷¯亚德达¯恩），拼法稍有不同。
+这一朝是从一场谋杀开始的。父亲 [[Yoʾash|Yōʾāsh]]（约¯阿¯什）在床上被自己的仆人杀了。[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]]（阿˘玛茨雅¯胡¯）处死了凶手，但是留下了他们孩子的性命（*历代志下* 25:3-4）。*列王纪下* 14:2 也写了 Yəhōʿaddān（耶荷¯亚德达¯恩），拼法稍有不同。
 
 ## 另见
 
 **ʾīsh**（以¯什）：[[Yoʾash|Yōʾāsh]]（约¯阿¯什）。
 
-儿子：[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]（阿˘玛茨雅¯胡¯）。
+儿子：[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]]（阿˘玛茨雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@ Yəhōʿaddān（耶荷¯亚德达¯恩）是 [[Yerushalayim|Yəřūshālayim]]�
 ## Source
 
 3086 · יְהוֹעַדָּן
+
+Nature : personne

@@ -42,3 +42,5 @@ Shammay（シャㇺマィ）は、[[Reqem-fils-de-Ḥevron|Řèqèm]]（レʿケ
 — · שַׁמַּי
 
 この名を持つ人は何人もいます。8060番は、その全員に共通の番号です。
+
+Nature : personne

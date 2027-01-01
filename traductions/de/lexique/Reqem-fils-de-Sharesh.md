@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · רֶקֶם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7552 gehört ihnen allen.
+
+Nature : personne

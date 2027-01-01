@@ -25,3 +25,5 @@ En *Nehemías* 7:48, el nombre se escribe Shalmay. En *Esdras* 2:46, el texto ll
 ## Source
 
 8014 · שַׁלְמָי
+
+Nature : personne

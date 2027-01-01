@@ -47,3 +47,5 @@
 ## Source
 
 5018 · נְבוּזַרְאֲדָן
+
+Nature : personne

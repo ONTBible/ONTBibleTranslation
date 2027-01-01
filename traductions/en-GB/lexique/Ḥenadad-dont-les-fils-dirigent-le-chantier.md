@@ -13,7 +13,7 @@
 
 ## Ləwiyyim with a surprising name
 
-In the second year after the return from [[Bavel|Bāvèl]], people begin to rebuild the house of God. Some [[Lewi|Ləwiyyim]], who help with the service of the sanctuary, oversee the workers. The sons of Ḥénādād are among them, with [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] and [[Qadmiʾel|Qadmīʾél]] (*Ezra* 3:9). ==Their ancestor had the name of a foreign god, and they work on the Temple of **YHWH**.== Later, [[Binnuy-fils-de-Ḥenadad|Binnūy]], “*of the sons of Ḥénādād*”, signs the people's pledge (*Nehemiah* 10:10 (10:9)).
+In the second year after the return from [[Bavel|Bāvèl]], people begin to rebuild the house of God. Some [[Lewi|Ləwiyyim]], who help with the service of the sanctuary, oversee the workers. The sons of Ḥénādād are among them, with [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] and [[Qadmiʾel|QadmīʾÉl]] (*Ezra* 3:9). ==Their ancestor had the name of a foreign god, and they work on the Temple of **YHWH**.== Later, [[Binnuy-fils-de-Ḥenadad|Binnūy]], “*of the sons of Ḥénādād*”, signs the people's pledge (*Nehemiah* 10:10 (10:9)).
 
 ## The same name
 
@@ -33,3 +33,5 @@ Two other people bear it.
 — · חֵנָדָד
 
 Several people bear this name; the number 2582 belongs to all of them.
+
+Nature : personne

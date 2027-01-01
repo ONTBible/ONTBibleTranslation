@@ -57,3 +57,5 @@ Tařshīsh（タㇽシーㇱ）は、何よりもその積み荷で知られて�
 ## Source
 
 8659 · תַּרְשִׁישׁ
+
+Nature : personne · lieu

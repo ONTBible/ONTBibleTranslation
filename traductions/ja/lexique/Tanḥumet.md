@@ -15,13 +15,13 @@
 
 ## Nətofāh（ネ˘トファー）の人、ではないかもしれない
 
-Tanḥumèth（タンʿフメㇲ゚）は、[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（セ˘ラーヤー）の親です。[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（セ˘ラーヤー）は、[[Mitspah|Mitspāh]]（ミツパー）にいる総督[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）の前に現れた長の一人です。
+Tanḥumèth（タンʿフメㇲ゚）は、[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（セ˘ラーヤー）の親です。[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（セ˘ラーヤー）は、[[Mitspah|Mitspāh]]（ミツパー）にいる総督[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）の前に現れた長の一人です。
 
-二つの書がこの長たちの一覧を記していますが、言っていることが少し違います。*列王記下* 25:23には「[[Netofah|Nətofāthī]]（ネ˘トファース゚ィー）*の、Tanḥumèth（タンʿフメㇲ゚）の子[[Serayah-fils-de-Tanḥumet|Səřāyāh]]*（セ˘ラーヤー）」とあります。[[Netofah|Nətofāh]]（ネ˘トファー）の町の人ということです。*エレミヤ書* 40:8では、その間に別の言葉が入ります。「*そして[[ʿOfay|ʿŌfay]]（ʿオーファィ）の子ら*」。すると、[[Netofah|Nətofāh]]（ネ˘トファー）の人なのは[[ʿOfay|ʿŌfay]]（ʿオーファィ）のほうになります。ですから、Tanḥumèth（タンʿフメㇲ゚）の一族がどこの出なのかは分かっていません。
+二つの書がこの長たちの一覧を記していますが、言っていることが少し違います。*列王記下* 25:23には「[[Netofah|Nətofāthī]]（ネ˘トファース゚ィー）*の、Tanḥumèth（タンʿフメㇲ゚）の子[[Serayah-fils-de-Tanḥumet|SəřāYāh]]*（セ˘ラーヤー）」とあります。[[Netofah|Nətofāh]]（ネ˘トファー）の町の人ということです。*エレミヤ書* 40:8では、その間に別の言葉が入ります。「*そして[[ʿOfay|ʿŌfay]]（ʿオーファィ）の子ら*」。すると、[[Netofah|Nətofāh]]（ネ˘トファー）の人なのは[[ʿOfay|ʿŌfay]]（ʿオーファィ）のほうになります。ですから、Tanḥumèth（タンʿフメㇲ゚）の一族がどこの出なのかは分かっていません。
 
 ## あわせて読む
 
-息子：[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（セ˘ラーヤー）。
+息子：[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（セ˘ラーヤー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Tanḥumèth（タンʿフメㇲ゚）は、[[Serayah-fils-de-Tanḥumet|Səřā
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

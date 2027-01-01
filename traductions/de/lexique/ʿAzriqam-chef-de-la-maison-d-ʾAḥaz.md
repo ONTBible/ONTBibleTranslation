@@ -22,8 +22,8 @@ Zur Zeit des **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] dringen die Heere des Nordreic
 Drei weitere Personen tragen ihn.
 
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām, Sohn von ʾĀtsél]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, Sohn von Nəʿařyāh]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, Sohn von Ḥăshavyāh]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, Sohn von NəʿařYāh]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, Sohn von ḤăshavYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · עַזְרִיקָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 5840 gehört ihnen allen.
+
+Nature : personne

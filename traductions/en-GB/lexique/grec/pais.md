@@ -18,11 +18,11 @@ The context decides, or does not decide. [[Herodes-melekh-quand-naît-Yeshuaʿ|H
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the servant wins by far. *Pais* there stands for (*ʿèvèd* / עֶבֶד | *pais* / παῖς), “servant, slave”, in 166 of the 193 uses compared.
 
-This Hebrew passes into the songs of *Luke*: **ʾĔlohīm** “*has come to the help of* [[Yisraʾel|Yisřāʾél]] *his* paidos” (*Luke* 1:54), and he has raised up a horn of deliverance “*in the house of* [[Dawid|Dāwid]] *his* paidos” (*Luke* 1:69).
+This Hebrew passes into the songs of *Luke*: **ʾĔlohīm** “*has come to the help of* [[Yisraʾel|YisřāʾÉl]] *his* paidos” (*Luke* 1:54), and he has raised up a horn of deliverance “*in the house of* [[Dawid|Dāwid]] *his* paidos” (*Luke* 1:69).
 
 ### “My servant”
 
-*Matthew* applies to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] some words of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Look, my* pais, *whom I have chosen*” (*Matthew* 12:18). The Hebrew of *Isaiah* 42:1 says *ʿavdī* (עַבְדִּי), “my servant”.
+*Matthew* applies to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] some words of [[Yeshaʿyahu|YəshaʿYāhū]]: “*Look, my* pais, *whom I have chosen*” (*Matthew* 12:18). The Hebrew of *Isaiah* 42:1 says *ʿavdī* (עַבְדִּי), “my servant”.
 
 [[Kefaʾ|Kéfāʾ]] likewise says that the **ʾĔlohīm** of the fathers “*has given* **kāvōd** *to his* paida [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” (*Acts of the Apostles* 3:13). It has been translated “his child” or “his servant”. The Greek allows both; the Hebrew behind it lets you hear the servant.
 

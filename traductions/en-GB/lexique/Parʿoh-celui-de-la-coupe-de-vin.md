@@ -14,7 +14,7 @@
 
 ## The cup that is passed around
 
-**YHWH** holds out to [[Yirmeyahu|Yiřməyāhū]] a cup of wine: it is his anger. All the nations must drink from it. They will stagger, because of the sword that is coming (*Jeremiah* 25:15-16).
+**YHWH** holds out to [[Yirmeyahu|YiřməYāhū]] a cup of wine: it is his anger. All the nations must drink from it. They will stagger, because of the sword that is coming (*Jeremiah* 25:15-16).
 
 [[Yerushalayim|Yəřūshālayim]] drinks first. Right after it comes “*Pařʿoh, **mèlèkh** of [[Mitsrayim|Mitsřayim]], his servants, his **sāřīm** and all his people*” (*Jeremiah* 25:19). The **sāřīm** are his high officials. The text does not give the name of this king.
 
@@ -26,10 +26,10 @@ Eight other people bear it.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, in the time of ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, in the time of Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, in the time of Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of Ḥizqiyyāhū]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of Bithyāh]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of ḤizqiYYāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, who throws the boys into the river]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ in the time of TsidqiYYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Eight other people bear it.
 — · פַּרְעֹה
 
 Several people bear this name; the number 6547 belongs to all of them.
+
+Nature : personne

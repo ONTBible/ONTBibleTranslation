@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · שׁוֹמֵר
 
 Mehrere Personen tragen diesen Namen; die Nummer 7763 gehört ihnen allen.
+
+Nature : personne

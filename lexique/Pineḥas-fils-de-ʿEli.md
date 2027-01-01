@@ -15,7 +15,7 @@
 
 Pīnəḥās sert dans la maison de **YHWH** avec son frère [[Ḥofni|Ḥofnī]]. Tous deux prennent la viande des sacrifices avant l'heure et de force. Leur père leur fait des reproches. Ils ne l'écoutent pas (*1 Samuel* 2:25).
 
-Quand [[Yisraʾel|Yisřāʾél]] se bat contre les [[Pelishtim|Pəlishtīm]], le peuple de la côte, ils suivent le coffre de **YHWH** jusque sur le champ de bataille. Ils y meurent le même jour.
+Quand [[Yisraʾel|YisřāʾÉl]] se bat contre les [[Pelishtim|Pəlishtīm]], le peuple de la côte, ils suivent le coffre de **YHWH** jusque sur le champ de bataille. Ils y meurent le même jour.
 
 ## La naissance d'un fils
 
@@ -53,3 +53,5 @@ Deux autres personnes le portent.
 — · פִּינְחָס
 
 Plusieurs personnes portent ce nom ; le numéro 6372 est le leur à toutes.
+
+Nature : personne

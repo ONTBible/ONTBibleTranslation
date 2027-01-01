@@ -33,3 +33,5 @@
 ## Source
 
 8647 · תִּרְחֲנָה
+
+Nature : personne

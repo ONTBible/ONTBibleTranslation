@@ -37,3 +37,5 @@
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

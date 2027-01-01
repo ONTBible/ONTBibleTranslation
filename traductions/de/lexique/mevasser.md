@@ -25,7 +25,7 @@ Der erste ruft: **shālōm**! Der zweite meldet den Sieg. Der König stellt beid
 
 Der Junge ist tot. ==Ein und derselbe Lauf brachte den Sieg und die Trauer.== Ein Befehlshaber hatte den Läufer gewarnt: Heute bist du kein Mann der guten Nachricht, „*denn der Sohn des Königs ist tot*“ (18:20).
 
-Das Verb, *bissař*, bedeutet fast immer ==etwas Gutes melden==. Fast. Einmal kommt der **məvasséř** im Heiligtum von [[Shiloh]] an und sagt: [[Yisraʾel|Yisřāʾél]] ist geflohen, deine beiden Söhne sind tot, und die Lade von **ʾĔlohīm** ist genommen (*1. Samuel* 4:17). Eine Hiobsbotschaft, und trotzdem steht dort dasselbe Wort.
+Das Verb, *bissař*, bedeutet fast immer ==etwas Gutes melden==. Fast. Einmal kommt der **məvasséř** im Heiligtum von [[Shiloh]] an und sagt: [[Yisraʾel|YisřāʾÉl]] ist geflohen, deine beiden Söhne sind tot, und die Lade von **ʾĔlohīm** ist genommen (*1. Samuel* 4:17). Eine Hiobsbotschaft, und trotzdem steht dort dasselbe Wort.
 
 ## Füße auf den Bergen
 

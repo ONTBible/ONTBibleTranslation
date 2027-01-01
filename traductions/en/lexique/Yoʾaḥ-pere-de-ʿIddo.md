@@ -15,7 +15,7 @@
 
 Yōʾāḥ is from the tribe of [[Lewi|Léwī]], son of [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chronicles* 6:6 (6:21)). In the list that goes back from the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the son of [[Zimmah-fils-de-Shimʿi|Zimmāh]] is called [[ʾEtan-fils-de-Zimmah|ʾÉthān]] (*1 Chronicles* 6:27 (6:42)). We do not know whether he is the same man.
 
-Much later, under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], [[Yoʾaḥ-fils-de-Zimmah|another Yōʾāḥ]] is also “*son of [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*”. He helps to clean the temple (*2 Chronicles* 29:12). Names came back in the family.
+Much later, under the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], [[Yoʾaḥ-fils-de-Zimmah|another Yōʾāḥ]] is also “*son of [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*”. He helps to clean the temple (*2 Chronicles* 29:12). Names came back in the family.
 
 ## See also
 
@@ -44,3 +44,5 @@ Five other people bear it.
 — · יוֹאָח
 
 Several people bear this name; the number 3098 belongs to all of them.
+
+Nature : personne

@@ -59,3 +59,5 @@
 ## Source
 
 7614 · שְׁבָא
+
+Nature : personne · peuple · lieu

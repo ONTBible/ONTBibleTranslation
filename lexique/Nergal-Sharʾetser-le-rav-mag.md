@@ -13,11 +13,11 @@
 
 (*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]], formé sur celui du dieu [[Nergal|Néřgal]]. Il demande sans doute à ce dieu de protéger le roi.
 
-## Un chef qui fait sortir Yiřməyāhū
+## Un chef qui fait sortir YiřməYāhū
 
 Néřgal Shařʾètsèř porte le titre de *řav-māg*, une haute charge à la cour de [[Bavel|Bāvèl]]. Il s'assoit avec les autres chefs à la porte du Milieu, le jour où [[Yerushalayim|Yəřūshālayim]] est prise (*Jérémie* 39:3).
 
-On le retrouve peu après. Le **mèlèkh** de [[Bavel|Bāvèl]] a donné un ordre au sujet de [[Yirmeyahu|Yiřməyāhū]] : ne lui faites aucun mal. Néřgal Shařʾètsèř est de ceux qui l'envoient chercher dans la cour où il était gardé (*Jérémie* 39:13-14).
+On le retrouve peu après. Le **mèlèkh** de [[Bavel|Bāvèl]] a donné un ordre au sujet de [[Yirmeyahu|YiřməYāhū]] : ne lui faites aucun mal. Néřgal Shařʾètsèř est de ceux qui l'envoient chercher dans la cour où il était gardé (*Jérémie* 39:13-14).
 
 ## Le même nom
 
@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · נֵרְגַּל שַׁרְאֶצֶר
 
 Plusieurs personnes portent ce nom ; le numéro 5371 est le leur à toutes.
+
+Nature : personne

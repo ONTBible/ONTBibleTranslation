@@ -11,13 +11,13 @@
 
 (*Mořdŏkhay* / מָרְדֳּכַי) — le Mardochée des traductions françaises. Le nom n'est pas hébreu : on y reconnaît d'ordinaire ==[[Merodakh|Marduk]], le dieu de [[Bāvèl]]==. La forme *Marduka* était un nom d'homme en ce temps-là : une tablette de l'époque de Darius Iᵉʳ ou de Xerxès nomme ainsi un fonctionnaire perse. Certains ont voulu y voir ce Mořdŏkhay ; rien ne le prouve.
 
-Un fils de l'exil porterait donc le nom du dieu de l'empire qui a déporté son peuple. Ce n'est pas un cas isolé : [[Dāniyyéʾl]] reçoit lui aussi, à [[Bavel|Bāvèl]], un nouveau nom (*Daniel* 1:7) — « *selon le nom de mon dieu* », dira le roi (*Daniel* 4:5 (4:8)). ==L'exil passe jusque dans les noms.==
+Un fils de l'exil porterait donc le nom du dieu de l'empire qui a déporté son peuple. Ce n'est pas un cas isolé : [[DāniyyÉʾl]] reçoit lui aussi, à [[Bavel|Bāvèl]], un nouveau nom (*Daniel* 1:7) — « *selon le nom de mon dieu* », dira le roi (*Daniel* 4:5 (4:8)). ==L'exil passe jusque dans les noms.==
 
 ## Ce que le texte en fait
 
-« *Il y avait à [[Shushan|Shūshan]], la citadelle, un Yəhūdī ; son nom était Mořdŏkhay, fils de [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], fils de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], fils de [[Qish-ancêtre-de-Mordokhay|Qīsh]], un [[Binyamin|Yəmīnī]]* » (*Esther* 2:5) — c'est-à-dire un homme de [[Binyamin|Binyāmin]]. Le verset suivant poursuit : « *qui avait été exilé de* [[Yerushalayim|Yəřūshālayim]] *avec [[Yehoyakhin|Yəkhonyāh]]* », au temps de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Esther* 2:6). La phrase hébraïque peut rattacher ce « qui » à Mořdŏkhay ou à son ancêtre [[Qish-ancêtre-de-Mordokhay|Qīsh]]. La grammaire permet les deux. Le calcul penche pour [[Qish-ancêtre-de-Mordokhay|Qīsh]] : l'exil de [[Yehoyakhin|Yəkhonyāh]] est de 597, et le roi d'*Esther* est d'ordinaire reconnu en Xerxès, qui règne à partir de 486.
+« *Il y avait à [[Shushan|Shūshan]], la citadelle, un Yəhūdī ; son nom était Mořdŏkhay, fils de [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], fils de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], fils de [[Qish-ancêtre-de-Mordokhay|Qīsh]], un [[Binyamin|Yəmīnī]]* » (*Esther* 2:5) — c'est-à-dire un homme de [[Binyamin|Binyāmin]]. Le verset suivant poursuit : « *qui avait été exilé de* [[Yerushalayim|Yəřūshālayim]] *avec [[Yehoyakhin|YəkhonYāh]]* », au temps de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Esther* 2:6). La phrase hébraïque peut rattacher ce « qui » à Mořdŏkhay ou à son ancêtre [[Qish-ancêtre-de-Mordokhay|Qīsh]]. La grammaire permet les deux. Le calcul penche pour [[Qish-ancêtre-de-Mordokhay|Qīsh]] : l'exil de [[Yehoyakhin|YəkhonYāh]] est de 597, et le roi d'*Esther* est d'ordinaire reconnu en Xerxès, qui règne à partir de 486.
 
-Il élève [[ʾÈstéř]], la fille de son oncle, restée sans père ni mère, et la prend pour fille.
+Il élève [[ʾÈstéř]], la fille de son oncle, restée sans père ni [[La-mere-d-ʾEster|mère]], et la prend pour fille.
 
 ### L'homme qui ne s'incline pas
 
@@ -37,7 +37,7 @@ Et il ajoute : « *qui sait si ce n'est pas pour un temps comme celui-ci que tu
 
 Une nuit, le roi ne dort pas. On lui lit le livre des chroniques, et il tombe sur le complot dénoncé par Mořdŏkhay, ==jamais récompensé== (*Esther* 6:1-3). Le lendemain, c'est [[Haman|Hāmān]] qui doit conduire Mořdŏkhay à cheval à travers la ville.
 
-Il finit avec l'anneau du roi au doigt, vêtu de bleu et de blanc, une grande couronne d'or sur la tête (*Esther* 8:2, 15). Il écrit pour fixer les jours de Purim. Le livre se clôt sur lui : ==il cherche le **tōv** de son peuple et parle **shālōm** à toute sa descendance== (*Esther* 10:3).
+Il finit avec l'anneau du roi au doigt, vêtu de bleu et de blanc, une grande couronne d'or sur la tête (*Esther* 8:2, 15). Il écrit pour fixer les jours de Pūřīm. Le livre se clôt sur lui : ==il cherche le **tōv** de son peuple et parle **shālōm** à toute sa descendance== (*Esther* 10:3).
 
 ## L'autre Mořdŏkhay
 
@@ -69,3 +69,5 @@ Mořdŏkhay
 — · מָרְדֳּכַי
 
 Plusieurs personnes portent ce nom ; le numéro 4782 est le leur à toutes.
+
+Nature : personne

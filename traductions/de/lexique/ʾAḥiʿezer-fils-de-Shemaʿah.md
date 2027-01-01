@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אֲחִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 295 gehört ihnen allen.
+
+Nature : personne

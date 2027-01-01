@@ -16,9 +16,9 @@
 
 ## He delivers a prisoner
 
-Nəvūshazbān is *řav-sāřīs*, chief of the trusted men of the palace. [[Yerushalayim|Yəřūshālayim]] is burning, and the captives are being sorted. With [[Nevuzarʾadan|Nəvūzařʾădān]] and other leaders, he sends for [[Yirmeyahu|Yiřməyāhū]] in the courtyard of the guard (*Jeremiah* 39:13-14).
+Nəvūshazbān is *řav-sāřīs*, chief of the trusted men of the palace. [[Yerushalayim|Yəřūshālayim]] is burning, and the captives are being sorted. With [[Nevuzarʾadan|Nəvūzařʾădān]] and other leaders, he sends for [[Yirmeyahu|YiřməYāhū]] in the courtyard of the guard (*Jeremiah* 39:13-14).
 
-They entrust him to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], so that he may go home. [[Yirmeyahu|Yiřməyāhū]], whom his own people had locked up, is set free by the conquerors.
+They entrust him to [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], so that he may go home. [[Yirmeyahu|YiřməYāhū]], whom his own people had locked up, is set free by the conquerors.
 
 ## How we know this
 
@@ -28,3 +28,5 @@ They entrust him to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], so that he may
 ## Source
 
 5021 · נְבוּשַׁזְבָּן
+
+Nature : personne

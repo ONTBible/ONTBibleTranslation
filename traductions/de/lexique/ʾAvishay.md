@@ -20,7 +20,7 @@ Sie kommen bis zu [[Shaʾul-fils-de-Qish|Shāʾūl]], der schläft. Seine Lanze 
 
 ## Drei Brüder
 
-ʾĂvīshay hat zwei Brüder, [[Yoʾav|Yōʾāv]] und [[ʿAsahʾel|ʿĂsāhʾél]]. In der Schlacht von [[Givʿon|Givʿōn]] tötet [[ʾAvner|ʾAvnéř]] den [[ʿAsahʾel|ʿĂsāhʾél]]. ʾĂvīshay und [[Yoʾav|Yōʾāv]] verfolgen ihn bis zum Sonnenuntergang. Später lockt [[Yoʾav|Yōʾāv]] ihn beiseite und tötet ihn. Die Erzählung schreibt diesen Mord beiden Brüdern zu (*2. Samuel* 3:30).
+ʾĂvīshay hat zwei Brüder, [[Yoʾav|Yōʾāv]] und [[ʿAsahʾel|ʿĂsāhʾÉl]]. In der Schlacht von [[Givʿon|Givʿōn]] tötet [[ʾAvner|ʾAvnéř]] den [[ʿAsahʾel|ʿĂsāhʾÉl]]. ʾĂvīshay und [[Yoʾav|Yōʾāv]] verfolgen ihn bis zum Sonnenuntergang. Später lockt [[Yoʾav|Yōʾāv]] ihn beiseite und tötet ihn. Die Erzählung schreibt diesen Mord beiden Brüdern zu (*2. Samuel* 3:30).
 
 Gegen die [[ʿAmmon|ʿAmmōn]] teilen sich die beiden Männer das Heer. Jeder verspricht, dem anderen zu helfen, wenn der Feind zu stark ist. An diesem Tag fliehen die [[ʿAmmon|ʿAmmōn]] vor ʾĂvīshay (*2. Samuel* 10:14).
 
@@ -28,7 +28,7 @@ Gegen die [[ʿAmmon|ʿAmmōn]] teilen sich die beiden Männer das Heer. Jeder ve
 
 Von seinem Sohn [[ʾAvshalom|ʾAvshālōm]] vertrieben, verlässt [[Dawid|Dāwid]] [[Yerushalayim|Yəřūshālayim]]. Ein Mann aus der Familie von [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Shimʿi-fils-de-Geraʾ|Shimʿī]], läuft ihm nach und wirft ihm Steine und Schimpfworte hinterher. ʾĂvīshay empört sich: „*Warum darf dieser tote Hund meinen Herrn, den **mèlèkh**, verfluchen? Lass mich hinübergehen und ihm den Kopf abschlagen*“ (*2. Samuel* 16:9). [[Dawid|Dāwid]] hält ihn zurück.
 
-Auf dem Rückweg kommt [[Shimʿi-fils-de-Geraʾ|Shimʿī]] und bittet um Verzeihung. ʾĂvīshay will noch immer seinen Tod. [[Dawid|Dāwid]] lehnt ein zweites Mal ab: Heute wird in [[Yisraʾel|Yisřāʾél]] niemand getötet (*2. Samuel* 19:22-23 (19:21-22)).
+Auf dem Rückweg kommt [[Shimʿi-fils-de-Geraʾ|Shimʿī]] und bittet um Verzeihung. ʾĂvīshay will noch immer seinen Tod. [[Dawid|Dāwid]] lehnt ein zweites Mal ab: Heute wird in [[Yisraʾel|YisřāʾÉl]] niemand getötet (*2. Samuel* 19:22-23 (19:21-22)).
 
 In der Schlacht gegen [[ʾAvshalom|ʾAvshālōm]] befehligt er ein Drittel des Heeres. Wie die anderen Befehlshaber bekommt er den Auftrag, den jungen Mann zu schonen. [[Yoʾav|Yōʾāv]] ist es, der nicht gehorcht.
 
@@ -42,7 +42,7 @@ Die Liste der **gibbōřīm**, der besten Kämpfer, bewahrt noch eine andere Tat
 
 Das Haus: [[Tseruyah|Tsəřūyāh]], die Mutter.
 
-Die Brüder: [[Yoʾav|Yōʾāv]] und [[ʿAsahʾel|ʿĂsāhʾél]].
+Die Brüder: [[Yoʾav|Yōʾāv]] und [[ʿAsahʾel|ʿĂsāhʾÉl]].
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Die Brüder: [[Yoʾav|Yōʾāv]] und [[ʿAsahʾel|ʿĂsāhʾél]].
 ## Source
 
 52 · אֲבִישַׁי
+
+Nature : personne

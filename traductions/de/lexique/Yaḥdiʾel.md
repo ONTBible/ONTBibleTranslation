@@ -1,4 +1,4 @@
-# Yaḥdīʾél
+# YaḥdīʾÉl
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Yaḥdīʾél* / יַחְדִּיאֵל). Der Name bedeutet „**ʾÉl** schenkt Freude“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YaḥdīʾÉl* / יַחְדִּיאֵל). Der Name bedeutet „**ʾÉl** schenkt Freude“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Das letzte der sieben Oberhäupter
 
-Yaḥdīʾél schließt die Liste der Oberhäupter des halben Stammes [[Menashsheh|Mənashshèh]], der im Osten des [[Yarden|Yařdén]] lebt (*1. Chronik* 5:24). Gleich nach seinem Namen kommt das Lob, für alle sieben: starke und bekannte Männer.
+YaḥdīʾÉl schließt die Liste der Oberhäupter des halben Stammes [[Menashsheh|Mənashshèh]], der im Osten des [[Yarden|Yařdén]] lebt (*1. Chronik* 5:24). Gleich nach seinem Namen kommt das Lob, für alle sieben: starke und bekannte Männer.
 
-Was folgt, ist weniger fröhlich als sein Name. Der halbe Stamm wird von [[ʾAssur|ʾAshshūř]] ins Exil geführt, bis zum Fluss von [[Gozan|Gōzān]] (*1. Chronik* 5:26). Niemand sonst heißt in der Bibel Yaḥdīʾél.
+Was folgt, ist weniger fröhlich als sein Name. Der halbe Stamm wird von [[ʾAssur|ʾAshshūř]] ins Exil geführt, bis zum Fluss von [[Gozan|Gōzān]] (*1. Chronik* 5:26). Niemand sonst heißt in der Bibel YaḥdīʾÉl.
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Was folgt, ist weniger fröhlich als sein Name. Der halbe Stamm wird von [[ʾAss
 ## Source
 
 3164 · יַחְדִּיאֵל
+
+Nature : personne

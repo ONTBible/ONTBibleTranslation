@@ -32,7 +32,7 @@
 
 ## だれかのもとへ帰る
 
-**nəvīʾīm**（ネ˘ヴィーイーㇺ）は、道を歩くためのこの動詞で、民全体に呼びかけました。「[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）*よ、あなたの**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）、**YHWH**のもとまで戻れ*」（*ホセア書* 14:2 (14:1)）。*アモス書* 4章では、同じ嘆きが五度、歌の繰り返しのように響きます。「*それでもあなたたちは、わたしのもとまで戻らなかった*」。
+**nəvīʾīm**（ネ˘ヴィーイーㇺ）は、道を歩くためのこの動詞で、民全体に呼びかけました。「[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）*よ、あなたの**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）、**YHWH**のもとまで戻れ*」（*ホセア書* 14:2 (14:1)）。*アモス書* 4章では、同じ嘆きが五度、歌の繰り返しのように響きます。「*それでもあなたたちは、わたしのもとまで戻らなかった*」。
 
 帰る道は、一方通行ではありません。「*わたしのもとに戻れ。そうすればわたしもあなたたちのもとに戻る*」（*マラキ書* 3:7）。
 
@@ -53,7 +53,7 @@
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 

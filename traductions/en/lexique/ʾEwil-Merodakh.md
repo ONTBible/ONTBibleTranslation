@@ -32,3 +32,5 @@ The text does not say why. *Jeremiah* 52:31 tells the same scene, with a differe
 ## Source
 
 192 · אֱוִיל מְרֹדַךְ
+
+Nature : personne

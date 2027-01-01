@@ -16,13 +16,13 @@
 
 ## Le premier nommé
 
-Məshullām vient en tête des enfants de [[Zerubbavel|Zəřubbāvèl]] (*1 Chroniques* 3:19). D'ordinaire, cette place est celle de l'aîné. Le verset ne le dit pas, et il ne lui donne aucun enfant. La suite de la liste passe par son frère [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. Son père a dirigé [[Yehudah|Yəhūdāh]] pour le roi de [[Paras|Pāřas]], mais il n'a pas régné. Məshullām, descendant de rois, n'est donc pas fils de roi.
+Məshullām vient en tête des enfants de [[Zerubbavel|Zəřubbāvèl]] (*1 Chroniques* 3:19). D'ordinaire, cette place est celle de l'aîné. Le verset ne le dit pas, et il ne lui donne aucun enfant. La suite de la liste passe par son frère [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]. Son père a dirigé [[Yehudah|Yəhūdāh]] pour le roi de [[Paras|Pāřas]], mais il n'a pas régné. Məshullām, descendant de rois, n'est donc pas fils de roi.
 
 ## Voir aussi
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères et sœurs : [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Le même nom
 
@@ -31,16 +31,16 @@ Ses frères et sœurs : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelom
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām de la famille d'ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām de la famille de Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām de la famille de Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, chef du peuple sous NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, debout à gauche de ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, envoyé vers ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, fils d'ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, fils d'ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, fils de BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, fils de BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, fils de HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, fils de Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, fils de ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, fils de Yōʿéd]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grand-père de Shāfān]]
 - [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām, kohén qui scelle l'engagement]]
@@ -60,3 +60,5 @@ Ses frères et sœurs : [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelom
 — · מְשֻׁלָּם
 
 Plusieurs personnes portent ce nom ; le numéro 4918 est le leur à toutes.
+
+Nature : personne

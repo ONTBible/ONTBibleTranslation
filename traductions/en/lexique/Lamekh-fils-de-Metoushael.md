@@ -1,4 +1,4 @@
-# Lèmèkh, son of Məthūshāʾél
+# Lèmèkh, son of MəthūshāʾÉl
 
 ## Pronunciation
 
@@ -39,7 +39,7 @@ The corpus does not say that one causes the other. It sets them side by side, an
 
 The same **shém**, borne by another: the [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] of the line of [[Shet|Shéth]], father of [[Noaḥ]] — the one who names his son by saying that he will **nāḥam** them. The Hebrew text says nothing about the meeting of the two names. But the numbers answer each other: one wants to be avenged “*seventy-seven times*”, the other lives seven hundred seventy-seven years (*Genesis* 5:31). And an ancient teacher had the two houses join. Rabbi Abba bar Kahana says that [[Naʿamah|Naʿămāh]], the daughter of this one, became the **ʾishshāh** of [[Noaḥ]], the son of the other. Other teachers did not agree. ==For Rabbi Abba, the two lines end up in the same ark.==
 
-His house: [[Metoushaʾel|Məthūshāʾél]] his father, [[ʿĀdāh]] and [[Tsillāh]] his **ʾishshāh**, and their four children.
+His house: [[Metoushaʾel|MəthūshāʾÉl]] his father, [[ʿĀdāh]] and [[Tsillāh]] his **ʾishshāh**, and their four children.
 
 What his song touches: the sign placed on [[Qayin]], and the *ḥāmās* that will fill the Earth before the **mabbūl**.
 
@@ -61,3 +61,5 @@ One other person bears it.
 — · לֶמֶךְ
 
 The dictionaries give this name a single number, 3929, and two men bear it in *Genesis*. Neither of the two pages has the number, because it refers to one as much as to the other.
+
+Nature : personne

@@ -20,7 +20,7 @@ Un homme vit parmi les tombeaux, et « *même avec une* halusei *personne ne po
 
 ### Celle de [[Shaʾul-de-Tarsos|Shāʾūl]]
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en porte une à [[Rome|Rōmē]], et il en parle aux [[Ioudaioi|Yəhūdīm]] venus le voir : « *c'est à cause de l'espérance* d'[[Yisraʾel|Yisřāʾél]] *que je suis entouré de cette* halusin » (*Actes* 28:20). La lettre aux Éphésiens dit qu'il est « *ambassadeur dans une* halusei » (*Éphésiens* 6:20). La seconde lettre à [[Timoteos|Timotheos]] demande de la pitié pour la maison d'[[Onesiforos|Onēsiforos]] : « *il n'a pas eu honte de ma* halusin » (*2 Timothée* 1:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] en porte une à [[Rome|Rōmē]], et il en parle aux [[Ioudaioi|Yəhūdīm]] venus le voir : « *c'est à cause de l'espérance* d'[[Yisraʾel|YisřāʾÉl]] *que je suis entouré de cette* halusin » (*Actes* 28:20). La lettre aux Éphésiens dit qu'il est « *ambassadeur dans une* halusei » (*Éphésiens* 6:20). La seconde lettre à [[Timoteos|Timotheos]] demande de la pitié pour la maison d'[[Onesiforos|Onēsiforos]] : « *il n'a pas eu honte de ma* halusin » (*2 Timothée* 1:16).
 
 ### Celle du dragon
 

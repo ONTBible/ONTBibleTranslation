@@ -27,7 +27,7 @@ House: [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]], the father.
 
 One other person bears it.
 
-- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ, leader of the people under Nəḥèmyāh]]
+- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · יַדּוּעַ
 
 Several people bear this name; the number 3037 belongs to all of them.
+
+Nature : personne

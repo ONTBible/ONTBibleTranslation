@@ -16,7 +16,7 @@
 
 ## La ciudad ausente
 
-Las tribus de [[Yisraʾel|Yisřāʾél]] han hecho la guerra a una de ellas, [[Binyamin|Binyāmin]], y casi la han destruido. Nadie de [[Yavesh|Yāvésh]] vino a unirse a ellas. Para castigarla, envían a doce mil hombres a matar a sus habitantes. Perdonan la vida a cuatrocientas muchachas. Se las dan a los hombres de [[Binyamin|Binyāmin]] que quedan (*Jueces* 21:8-14).
+Las tribus de [[Yisraʾel|YisřāʾÉl]] han hecho la guerra a una de ellas, [[Binyamin|Binyāmin]], y casi la han destruido. Nadie de [[Yavesh|Yāvésh]] vino a unirse a ellas. Para castigarla, envían a doce mil hombres a matar a sus habitantes. Perdonan la vida a cuatrocientas muchachas. Se las dan a los hombres de [[Binyamin|Binyāmin]] que quedan (*Jueces* 21:8-14).
 
 ## El ojo derecho
 
@@ -51,3 +51,5 @@ Un hombre llamado [[Yavesh|Yāvésh]], padre de [[Shallum-fils-de-Yavesh|Shallū
 ## Source
 
 3003 · יָבֵשׁ גִּלְעָד
+
+Nature : lieu

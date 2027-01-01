@@ -12,7 +12,7 @@ Una cosa estaba ahí, no se la veía, y de pronto la tienes ante los ojos. Es (*
 
 [[Kefaʾ|Kéfāʾ]] dice de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que **ʾĔlohīm** lo levantó al tercer día «*y le concedió hacerse* emfanēs» (*Hechos de los Apóstoles* 10:40). ==No a todo el pueblo==, precisa enseguida, sino a unos testigos que comieron y bebieron con él.
 
-El otro uso cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*me hice* emfanēs *para los que no preguntaban por mí*» (*Romanos* 10:20). El hebreo tiene aquí *nidřashtī*, del verbo «buscar»: me dejé buscar (*Isaías* 65:1). El griego pasa de la búsqueda a la vista.
+El otro uso cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*me hice* emfanēs *para los que no preguntaban por mí*» (*Romanos* 10:20). El hebreo tiene aquí *nidřashtī*, del verbo «buscar»: me dejé buscar (*Isaías* 65:1). El griego pasa de la búsqueda a la vista.
 
 ## Cómo lo sabemos
 

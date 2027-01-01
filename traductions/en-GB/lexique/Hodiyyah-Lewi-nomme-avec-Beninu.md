@@ -1,4 +1,4 @@
-# Hōdiyyāh, Léwī named with Bənīnū
+# HōdiYYāh, Léwī named with Bənīnū
 
 ## Pronunciation
 
@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) means “my splendour is Yāh”. Yāh is a short form of **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) means “my splendour is Yāh”. Yāh is a short form of **YHWH**.
 
 ## Three Hōdiyyāhs under the same seal
 
@@ -21,9 +21,9 @@ None of them is introduced by his father. You have to look at which part of the 
 
 Three other people bear it.
 
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, leader of the people under Nəḥèmyāh]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, who explains the tōřāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, sister of Naḥam]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, leader of the people under NəḥèmYāh]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, who explains the tōřāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, sister of Naḥam]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Three other people bear it.
 — · הוֹדִיָּה
 
 Several people bear this name; the number 1941 belongs to all of them.
+
+Nature : personne

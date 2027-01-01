@@ -35,3 +35,5 @@ Its domain: [[Nimřod]] who holds it, with [[Bāvèl]] and [[ʾAkkad]], in [[Shi
 ## Source
 
 751 · אֶרֶךְ
+
+Nature : lieu

@@ -23,7 +23,7 @@ Con *pote*, «cuándo», hace una pregunta, «¿hasta cuándo?»: «¿heōs *cu�
 
 ### La palabrita hebrea de debajo
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, el vínculo es muy firme: 1006 de los 1087 usos comparados tienen (*ʿad* / עַד | *heōs* / ἕως), «hasta». También ella sirve para el lugar y para el tiempo. [[Shemuʾel|Shəmūʾél]] levanta una piedra y dice: «ʿad *aquí,* **YHWH** *nos ha socorrido*» (*1 Samuel* 7:12). Se puede entender del sitio tanto como del momento.
+En la Septuaginta, la traducción griega de la Biblia hebrea, el vínculo es muy firme: 1006 de los 1087 usos comparados tienen (*ʿad* / עַד | *heōs* / ἕως), «hasta». También ella sirve para el lugar y para el tiempo. [[Shemuʾel|ShəmūʾÉl]] levanta una piedra y dice: «ʿad *aquí,* **YHWH** *nos ha socorrido*» (*1 Samuel* 7:12). Se puede entender del sitio tanto como del momento.
 
 ### Una medida
 

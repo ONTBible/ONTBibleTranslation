@@ -18,7 +18,7 @@ Die Aramäer treten am Ende des zweiten Jahrtausends vor unserer Zeitrechnung in
 
 Die Bibel erinnert sich an sie wie an Verwandte. ʾĂřām ist ein Sohn von [[Shem-fils-de-Noaḥ|Shém]] (Genesis 10:22). Aus [[Paddan-ʾAram|Paddan-ʾĂřām]] nimmt sich [[Yitsḥaq|Yitsḥāq]] seine Frau, dann auch [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (Genesis 25:20 und 28:2).
 
-Und der Mann aus [[Yisraʾel|Yisřāʾél]], der seine ersten Früchte zum Tempel bringt, muss sagen: „*Mein Vater war* ==ein umherirrender Aramäer==“ (Deuteronomium 26:5). Das hebräische Wort *ʾovéd* bedeutet auch „der verloren geht“, „dem Untergang nahe“, und die Leser zögern. Der Besitzer eines Feldes erinnert sich vor **YHWH** daran, dass er von Leuten ohne Feld kommt.
+Und der Mann aus [[Yisraʾel|YisřāʾÉl]], der seine ersten Früchte zum Tempel bringt, muss sagen: „*Mein Vater war* ==ein umherirrender Aramäer==“ (Deuteronomium 26:5). Das hebräische Wort *ʾovéd* bedeutet auch „der verloren geht“, „dem Untergang nahe“, und die Leser zögern. Der Besitzer eines Feldes erinnert sich vor **YHWH** daran, dass er von Leuten ohne Feld kommt.
 
 ## Die Sprache, die über die Mauern geht
 
@@ -46,7 +46,7 @@ Seine Söhne: [[ʿOuts|ʿŪts]], [[Ḥoul|Ḥūl]], [[Geter|Gèthèř]], [[Mash]
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, Sohn von Qəmūʾél]]
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, Sohn von QəmūʾÉl]]
 - [[ʾAram-fils-de-Shomer|ʾĂřām, Sohn von Shōméř]]
 
 ## Woher wir das wissen
@@ -61,3 +61,5 @@ Zwei weitere Personen tragen ihn.
 
 758 · אֲרָם
 G4947 · Συρία
+
+Nature : personne · peuple

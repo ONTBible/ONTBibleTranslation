@@ -22,7 +22,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the 96 uses compar
 
 The letter to the Hebrews uses it four times for what comes around again. The **kohén gādōl** goes in alone behind the veil “*only once* the eniautou” (*Hebrews* 9:7). *Leviticus* already said it: once in the year (*Leviticus* 16:34).
 
-Another year is proclaimed. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]] that he is sent “*to proclaim an* eniauton *of favor from* **YHWH**” (*Luke* 4:19). The Hebrew has *shānāh* (*Isaiah* 61:2).
+Another year is proclaimed. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads in the scroll of [[Yeshaʿyahu|YəshaʿYāhū]] that he is sent “*to proclaim an* eniauton *of favor from* **YHWH**” (*Luke* 4:19). The Hebrew has *shānāh* (*Isaiah* 61:2).
 
 ## How we know this
 

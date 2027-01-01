@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · שֶׁמֶר
 
 Varias personas llevan este nombre; el número 8106 es el de todas ellas.
+
+Nature : personne

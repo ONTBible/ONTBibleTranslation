@@ -13,7 +13,7 @@
 
 ## Ein Befehl von einer Frau
 
-Seit zwanzig Jahren unterdrückt [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** von [[Kenaʿan|Kənaʿan]], die Söhne von [[Yisraʾel|Yisřāʾél]]. Er hat neunhundert eiserne Wagen. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] ist der **sař** seines Heeres, sein Befehlshaber.
+Seit zwanzig Jahren unterdrückt [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** von [[Kenaʿan|Kənaʿan]], die Söhne von [[Yisraʾel|YisřāʾÉl]]. Er hat neunhundert eiserne Wagen. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] ist der **sař** seines Heeres, sein Befehlshaber.
 
 [[Devorah|Dəvōřāh]] trägt das Wort von **YHWH** weiter und entscheidet die Streitfälle des Volkes, unter einer Palme sitzend. Sie lässt Bāřāq aus [[Qedesh-de-Naftali|Qèdèsh]] kommen, einer Stadt des Stammes [[Naftali|Naftālī]]. **YHWH** befiehlt ihm, zehntausend Männer zu nehmen und auf den Berg [[Tavor|Tāvōř]] zu steigen. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] wird mit seinen Wagen an den Bach [[Qishon|Qīshōn]] kommen, und er wird in seine Hände gegeben werden (*Richter* 4:6-7).
 
@@ -59,3 +59,5 @@ Das Haus: [[ʾAvinoʿam|ʾĂvīnoʿam]], der Vater.
 
 1301 · בָּרָק
 G913 · Βαράκ
+
+Nature : personne

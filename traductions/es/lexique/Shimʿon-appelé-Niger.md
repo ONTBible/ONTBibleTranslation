@@ -68,3 +68,5 @@ G4826 · Συμεών
 G3526 · Νίγερ
 
 Este hombre no aparece en ningún versículo hebreo; solo nos llega por el griego, Συμεών. El nombre tiene el número 8095, que corresponde al hijo de Yaʿăqov y a su tribu.
+
+Nature : personne

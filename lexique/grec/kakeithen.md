@@ -23,7 +23,7 @@ Ailleurs aussi, le mot tourne la page. « Kakeithen *étant sortis, ils travers
 
 ### Du lieu au temps
 
-Une fois, il n'y a pas de route. [[Shaʾul-de-Tarsos|Shāʾūl]] résume l'histoire d'[[Yisraʾel|Yisřāʾél]] : il y eut des juges, jusqu'à [[Shemuʾel|Shəmūʾél]]. « Kakeithen *ils demandèrent un roi* » (*Actes* 13:21). « De là » veut dire ici « à partir de ce moment ».
+Une fois, il n'y a pas de route. [[Shaʾul-de-Tarsos|Shāʾūl]] résume l'histoire d'[[Yisraʾel|YisřāʾÉl]] : il y eut des juges, jusqu'à [[Shemuʾel|ShəmūʾÉl]]. « Kakeithen *ils demandèrent un roi* » (*Actes* 13:21). « De là » veut dire ici « à partir de ce moment ».
 
 ## D'où nous le savons
 

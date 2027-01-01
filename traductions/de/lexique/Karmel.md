@@ -24,15 +24,15 @@ Der zweite ist ==eine kleine Stadt auf den Höhen von [[Yehudah|Yəhūdāh]]== (
 
 ## Was das Korpus daraus macht
 
-Drei Jahre ohne Regen. [[ʾÉliyyāhū]] lässt ganz [[Yisřāʾél]] auf dem Kařmèl versammeln, mit vierhundertfünfzig **nəvīʾīm** von [[Baʿal]] und vierhundert der [[ʾAsherah|ʾĂshéřāh]] (*1. Könige* 18:19). Er sagt zum Volk: „Wie lange ==werdet ihr auf zwei Zweigen hinken==? Wenn **YHWH** der **ʾĔlohīm** ist, folgt ihm; wenn es [[Baʿal]] ist, folgt ihm.“ Und das Volk ==antwortet ihm kein Wort==.
+Drei Jahre ohne Regen. [[ʾÉliYYāhū]] lässt ganz [[YisřāʾÉl]] auf dem Kařmèl versammeln, mit vierhundertfünfzig **nəvīʾīm** von [[Baʿal]] und vierhundert der [[ʾAsherah|ʾĂshéřāh]] (*1. Könige* 18:19). Er sagt zum Volk: „Wie lange ==werdet ihr auf zwei Zweigen hinken==? Wenn **YHWH** der **ʾĔlohīm** ist, folgt ihm; wenn es [[Baʿal]] ist, folgt ihm.“ Und das Volk ==antwortet ihm kein Wort==.
 
 Die **nəvīʾīm** von [[Baʿal]] schreien vom Morgen bis zum Mittag: „[[Baʿal]], antworte uns!“ ==Keine Stimme, niemand, der antwortet.== Sie ==hinken== um ihren Altar — dasselbe Verb, *pāsaḥ*, das vom Volk sagte, dass es auf zwei Zweigen hinkt. Der Mittag geht vorbei. ==Keine Stimme, niemand, der antwortet, niemand, der hinhört.==
 
-Auf diesem Berg stand schon ein Altar von **YHWH**, ==und er war niedergerissen worden==. [[ʾEliyyahu|ʾÉliyyāhū]] richtet ihn mit zwölf Steinen wieder auf, ==nach der Zahl der Stämme der Söhne von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, zu dem der **dāvāř** gesagt hatte: [[Yisraʾel|Yisřāʾél]] wird dein **shém** sein. Er lässt einen Graben ziehen und gießt dreimal Wasser aus.
+Auf diesem Berg stand schon ein Altar von **YHWH**, ==und er war niedergerissen worden==. [[ʾEliyyahu|ʾÉliYYāhū]] richtet ihn mit zwölf Steinen wieder auf, ==nach der Zahl der Stämme der Söhne von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, zu dem der **dāvāř** gesagt hatte: [[Yisraʾel|YisřāʾÉl]] wird dein **shém** sein. Er lässt einen Graben ziehen und gießt dreimal Wasser aus.
 
 Zur Stunde, in der die *minḥāh* des Abends aufsteigt, spricht er. Das Feuer von **YHWH** fällt und verzehrt die **ʿolāh**, das Holz, ==die Steine, den Staub==, und leckt das Wasser aus dem Graben. Das Volk fällt mit dem Gesicht zur Erde: „*YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, er ist der **ʾĔlohīm**==!“ Zweimal.
 
-Dann steigt [[ʾEliyyahu|ʾÉliyyāhū]] wieder auf den Gipfel. Er beugt sich zur Erde, das Gesicht zwischen den Knien, und schickt seinen Knecht, ==zum Meer hin== zu schauen. Siebenmal. Beim siebten Mal steigt eine kleine Wolke aus dem Meer auf, ==so groß wie eine Handfläche==. Der Regen kommt.
+Dann steigt [[ʾEliyyahu|ʾÉliYYāhū]] wieder auf den Gipfel. Er beugt sich zur Erde, das Gesicht zwischen den Knien, und schickt seinen Knecht, ==zum Meer hin== zu schauen. Siebenmal. Beim siebten Mal steigt eine kleine Wolke aus dem Meer auf, ==so groß wie eine Handfläche==. Der Regen kommt.
 
 Danach hält sich [[ʾĔlīshāʿ]] dort auf. Zum Kařmèl kommt die Frau aus [[Shunem|Shūném]], um ihn zu holen, als ihr Sohn gestorben ist (*2. Könige* 4:25).
 
@@ -42,9 +42,9 @@ Danach hält sich [[ʾĔlīshāʿ]] dort auf. Zum Kařmèl kommt die Frau aus [[
 
 ## Siehe auch
 
-Der dort das Feuer herabkommen lässt: [[ʾÉliyyāhū]]. Der nach ihm dort bleibt: [[ʾĔlīshāʿ]], und sein Knecht [[Géḥăzī]]. Der Gott, der nicht antwortet: [[Baʿal]]. Die seine **nəvīʾīm** ernährt hatte: [[ʾĪzèvèl]].
+Der dort das Feuer herabkommen lässt: [[ʾÉliYYāhū]]. Der nach ihm dort bleibt: [[ʾĔlīshāʿ]], und sein Knecht [[Géḥăzī]]. Der Gott, der nicht antwortet: [[Baʿal]]. Die seine **nəvīʾīm** ernährt hatte: [[ʾĪzèvèl]].
 
-Wohin [[ʾEliyyahu|ʾÉliyyāhū]] danach flieht: [[Ḥořév]].
+Wohin [[ʾEliyyahu|ʾÉliYYāhū]] danach flieht: [[Ḥořév]].
 
 ## Woher wir das wissen
 
@@ -56,3 +56,5 @@ Wohin [[ʾEliyyahu|ʾÉliyyāhū]] danach flieht: [[Ḥořév]].
 ## Source
 
 3760 · כַּרְמֶל
+
+Nature : lieu

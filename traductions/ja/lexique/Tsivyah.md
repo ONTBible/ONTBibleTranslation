@@ -30,3 +30,5 @@ Tsivyāh（ツィヴヤー）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー
 ## Source
 
 6645 · צִבְיָה
+
+Nature : personne

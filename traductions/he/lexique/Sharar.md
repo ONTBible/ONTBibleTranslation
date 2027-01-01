@@ -30,3 +30,5 @@
 ## Source
 
 8325 · שָׁרָר
+
+Nature : personne

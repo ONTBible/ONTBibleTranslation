@@ -1,4 +1,4 @@
-# Yədīʿăʾél, chef de mille de Mənashshèh
+# YədīʿăʾÉl, chef de mille de Mənashshèh
 
 ## Prononciation
 
@@ -10,21 +10,21 @@
 
 ## Le **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל). On y reconnaît le verbe *yādaʿ*, « connaître », et **ʾÉl**, « Dieu ». Le nom veut sans doute dire « connu de Dieu ».
+(*YədīʿăʾÉl* / יְדִיעֲאֵל). On y reconnaît le verbe *yādaʿ*, « connaître », et **ʾÉl**, « Dieu ». Le nom veut sans doute dire « connu de Dieu ».
 
 ## Chaque jour, des hommes de plus
 
-Yədīʿăʾél est chef de mille hommes dans la tribu de [[Menashsheh|Mənashshèh]]. Il passe du côté de [[Dawid|Dāwid]] avec [[ʿAdnaḥ]] et cinq autres (*1 Chroniques* 12:21 (12:20)). Peu après, [[Shaʾul-fils-de-Qish|Shāʾūl]] meurt au combat.
+YədīʿăʾÉl est chef de mille hommes dans la tribu de [[Menashsheh|Mənashshèh]]. Il passe du côté de [[Dawid|Dāwid]] avec [[ʿAdnaḥ]] et cinq autres (*1 Chroniques* 12:21 (12:20)). Peu après, [[Shaʾul-fils-de-Qish|Shāʾūl]] meurt au combat.
 
-Le récit montre la troupe qui grossit : « *jour après jour, on venait à [[Dawid|Dāwid]] pour l'aider* », jusqu'à former un camp immense (*1 Chroniques* 12:23 (12:22)). Un des hommes forts de [[Dawid|Dāwid]] s'appelle aussi [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. C'est peut-être lui.
+Le récit montre la troupe qui grossit : « *jour après jour, on venait à [[Dawid|Dāwid]] pour l'aider* », jusqu'à former un camp immense (*1 Chroniques* 12:23 (12:22)). Un des hommes forts de [[Dawid|Dāwid]] s'appelle aussi [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]. C'est peut-être lui.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, fils de Binyāmin]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél, fils de Məshèlèmyāhū]]
-- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, fils de Shimřī]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, fils de Binyāmin]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl, fils de MəshèlèmYāhū]]
+- [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl, fils de Shimřī]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Trois autres personnes le portent.
 — · יְדִיעֲאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3043 est le leur à toutes.
+
+Nature : personne

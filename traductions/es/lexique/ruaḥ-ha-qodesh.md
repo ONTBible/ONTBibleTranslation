@@ -22,7 +22,7 @@ Vamos despacio, palabra por palabra.
 
 **Řūaḥ ha-Qodèsh** es, pues, ==la **Řūaḥ** de lo apartado==. El hebreo no dice que esté hecha de una materia más pura. La nombra por aquello a lo que pertenece.
 
-Y un relato muestra lo que hace. [[Shemuʾel|Shəmūʾél]] derrama el aceite sobre [[Dawid|Dāwid]] en medio de sus hermanos, «*y la* **Řūaḥ** *de* **YHWH** *vino con ímpetu sobre [[Dawid|Dāwid]], a partir de ese día*» (1 Samuel 16:13). Derramar aceite sobre alguien es apartarlo: «*los ungirás, y los apartarás*», dice la ley de los **kohănīm** (Éxodo 30:30). ==El aceite y la **Řūaḥ** llegan juntos, sobre un hombre sacado de entre sus hermanos.==
+Y un relato muestra lo que hace. [[Shemuʾel|ShəmūʾÉl]] derrama el aceite sobre [[Dawid|Dāwid]] en medio de sus hermanos, «*y la* **Řūaḥ** *de* **YHWH** *vino con ímpetu sobre [[Dawid|Dāwid]], a partir de ese día*» (1 Samuel 16:13). Derramar aceite sobre alguien es apartarlo: «*los ungirás, y los apartarás*», dice la ley de los **kohănīm** (Éxodo 30:30). ==El aceite y la **Řūaḥ** llegan juntos, sobre un hombre sacado de entre sus hermanos.==
 
 ## Tres versículos, y una palabrita más
 

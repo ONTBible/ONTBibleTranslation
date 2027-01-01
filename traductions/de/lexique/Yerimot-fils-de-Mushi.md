@@ -30,8 +30,8 @@ Sechs weitere Personen tragen ihn.
 - [[Yerimot-fils-de-Belaʿ|Yəřīmōth, Sohn von Bèlaʿ]]
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, Sohn von Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, Sohn von Hémān]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, Sohn von ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, Aufseher unter Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, Sohn von ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יְרִימוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 3406 gehört ihnen allen.
+
+Nature : personne

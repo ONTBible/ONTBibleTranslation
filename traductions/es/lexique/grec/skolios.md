@@ -10,7 +10,7 @@
 
 Un río que serpentea, un sendero tortuoso, un hierro torcido: el griego dice (*skolios* / σκολιός), curvo, torcido. Lo contrario es *euthus*, derecho. Los griegos lo dijeron también de una sentencia injusta.
 
-*Lucas* conserva la imagen del camino. Cita a [[Yeshaʿyahu|Yəshaʿyāhū]] sobre el camino que hay que preparar en el desierto: «*los lugares* skolia *se volverán una vía recta*» (*Lucas* 3:5).
+*Lucas* conserva la imagen del camino. Cita a [[Yeshaʿyahu|YəshaʿYāhū]] sobre el camino que hay que preparar en el desierto: «*los lugares* skolia *se volverán una vía recta*» (*Lucas* 3:5).
 
 En los demás casos son personas. [[Kefaʾ|Kéfāʾ]] apremia a los que lo escuchan: «*Sean salvados de esta generación* skolias» (*Hechos de los Apóstoles* 2:40). [[Shaʾul-de-Tarsos|Shāʾūl]] les escribe casi lo mismo a los filipenses, que viven «*en medio de una generación* skolias *y pervertida*» (*Filipenses* 2:15). La expresión viene del canto de [[Mosheh|Moshèh]], donde el hebreo dice *dōř ʿiqqésh*, una generación torcida (*Deuteronomio* 32:5).
 

@@ -13,7 +13,7 @@
 
 ## Un país que no se toca
 
-ʿĀř está en [[Moʾav|Mōʾāv]], al oriente del mar Muerto, cerca del torrente del [[ʾArnon|ʾAřnōn]]. Cuando [[Yisraʾel|Yisřāʾél]] se acerca, al final del desierto, **YHWH** le dice a [[Mosheh|Moshèh]] que no ataque. Ese país ya tiene dueño: «*A los hijos de [[Lot|Lōt]] les he dado ʿĀř*» (*Deuteronomio* 2:9). El pueblo pasa sin combatir.
+ʿĀř está en [[Moʾav|Mōʾāv]], al oriente del mar Muerto, cerca del torrente del [[ʾArnon|ʾAřnōn]]. Cuando [[Yisraʾel|YisřāʾÉl]] se acerca, al final del desierto, **YHWH** le dice a [[Mosheh|Moshèh]] que no ataque. Ese país ya tiene dueño: «*A los hijos de [[Lot|Lōt]] les he dado ʿĀř*» (*Deuteronomio* 2:9). El pueblo pasa sin combatir.
 
 ## Lo que dicen los cantos
 
@@ -39,3 +39,5 @@ El país: [[Moʾav|Mōʾāv]]. Su antepasado: [[Lot|Lōt]]. El torrente: el [[ʾ
 ## Source
 
 6144 · עָר
+
+Nature : lieu

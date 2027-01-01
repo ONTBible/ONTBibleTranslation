@@ -18,7 +18,7 @@ Vor einem Vokal verkürzt es sich zu *met'* oder, wenn der Vokal gehaucht ist, z
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, zeigt es gut. An 657 von 1157 verglichenen Stellen gibt es (*ʿim* / עִם | *meta* / μετά) wieder, „mit“, und an 253 (*ʾaḥař* / אַחַר | *meta* / μετά), „nach“. Im Hebräischen ==sind das zwei verschiedene Wörter==.
 
-[[Mattityahu|Mattithyāhū]] zitiert einen Namen, in dem das erste steckt, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], und er übersetzt ihn: „meth' *uns* **ʾĔlohīm**“ (*Matthäus* 1:23). Sein Buch schließt mit demselben Wort, in der ersten Person: „*Ich bin* meth' *euch alle Tage*“ (*Matthäus* 28:20).
+[[Mattityahu|MattithYāhū]] zitiert einen Namen, in dem das erste steckt, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], und er übersetzt ihn: „meth' *uns* **ʾĔlohīm**“ (*Matthäus* 1:23). Sein Buch schließt mit demselben Wort, in der ersten Person: „*Ich bin* meth' *euch alle Tage*“ (*Matthäus* 28:20).
 
 ### Am Tisch, im Krieg
 

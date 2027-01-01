@@ -15,13 +15,13 @@
 
 ## Né le jour du désastre
 
-L'armée de [[Yisraʾel|Yisřāʾél]] est battue. Ses ennemis, les [[Pelishtim|Pəlishtīm]], ont pris le coffre de **YHWH**. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], le père de l'enfant, est mort au combat. Son grand-père [[ʿEli-kohen-à-Shiloh|ʿÉlī]] vient de mourir aussi.
+L'armée de [[Yisraʾel|YisřāʾÉl]] est battue. Ses ennemis, les [[Pelishtim|Pəlishtīm]], ont pris le coffre de **YHWH**. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], le père de l'enfant, est mort au combat. Son grand-père [[ʿEli-kohen-à-Shiloh|ʿÉlī]] vient de mourir aussi.
 
 Sa mère accouche au moment où on lui dit tout cela. Les femmes l'encouragent : « *N'aie pas peur, c'est un fils que tu as mis au monde* » (*1 Samuel* 4:20). Elle ne répond pas.
 
 ## Le nom donné par sa mère
 
-Avant de mourir, elle nomme le garçon et dit pourquoi : ==« *La **kāvōd** est partie en exil loin de [[Yisraʾel|Yisřāʾél]], car le coffre de **ʾĔlohīm** est pris* »== (*1 Samuel* 4:22).
+Avant de mourir, elle nomme le garçon et dit pourquoi : ==« *La **kāvōd** est partie en exil loin de [[Yisraʾel|YisřāʾÉl]], car le coffre de **ʾĔlohīm** est pris* »== (*1 Samuel* 4:22).
 
 On ne sait rien de sa vie. Son nom revient une fois, pour situer son frère [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]] (*1 Samuel* 14:3).
 
@@ -39,3 +39,5 @@ Son frère : [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]].
 ## Source
 
 350 · אִי־כָבוֹד
+
+Nature : personne

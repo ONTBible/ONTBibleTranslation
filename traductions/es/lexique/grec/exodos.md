@@ -16,19 +16,19 @@ Los griegos le dieron este nombre al segundo libro de la *Tōřāh*. El hebreo l
 
 ### El hebreo dice: salir
 
-Cuando la Septuaginta escribe *exodos*, el hebreo tiene la mayoría de las veces *yātsāʾ*, salir: siete de las once veces. ==Para decir el acontecimiento, el hebreo guarda el verbo==, en infinitivo. «*En el tercer mes de la salida de los hijos de* [[Yisraʾel|Yisřāʾél]] *de la tierra de* [[Mitsrayim|Mitsřayim]]» (*ba-ḥodèsh ha-shəlīshī lə-tséʾth bəné Yisřāʾél mé-ʾèřèts Mitsřāyim* / בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם), *Éxodo* 19:1.
+Cuando la Septuaginta escribe *exodos*, el hebreo tiene la mayoría de las veces *yātsāʾ*, salir: siete de las once veces. ==Para decir el acontecimiento, el hebreo guarda el verbo==, en infinitivo. «*En el tercer mes de la salida de los hijos de* [[Yisraʾel|YisřāʾÉl]] *de la tierra de* [[Mitsrayim|Mitsřayim]]» (*ba-ḥodèsh ha-shəlīshī lə-tséʾth bəné YisřāʾÉl mé-ʾèřèts Mitsřāyim* / בַּחֹדֶשׁ הַשְּׁלִישִׁי לְצֵאת בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרָיִם), *Éxodo* 19:1.
 
-El mismo infinitivo le sirve de fecha al Templo: se construye «*en el año cuatrocientos ochenta de la salida de los hijos de* [[Yisraʾel|Yisřāʾél]]», *1 Reyes* 6:1. El griego escribe *exodos* en los dos lugares, aunque cuente cuatrocientos cuarenta años en vez de cuatrocientos ochenta. Hizo ==de un movimiento un acontecimiento== — una cosa que se fecha, que se nombra, que se cuenta. El hebreo sigue contando desde un gesto: salieron.
+El mismo infinitivo le sirve de fecha al Templo: se construye «*en el año cuatrocientos ochenta de la salida de los hijos de* [[Yisraʾel|YisřāʾÉl]]», *1 Reyes* 6:1. El griego escribe *exodos* en los dos lugares, aunque cuente cuatrocientos cuarenta años en vez de cuatrocientos ochenta. Hizo ==de un movimiento un acontecimiento== — una cosa que se fecha, que se nombra, que se cuenta. El hebreo sigue contando desde un gesto: salieron.
 
 ### Yōséf y sus huesos
 
-La *ʾIggèřèth hā-ʿIvřīm* dice que Yōséf, al morir, «*hizo mención del* exodos *de los hijos de* [[Yisraʾel|Yisřāʾél]]», *Hebreos* 11:22. Ahora bien, el hebreo de *Bə-řéʾshīth* no le hace decir «salir». Le hace decir: «**ʾĔlohīm** *los visitará, sí, los visitará, y los hará subir de esta tierra*» (*pāqod yifqod ʾèthkhèm wə-hèʿĕlāh ʾèthkhèm min hā-ʾāřèts ha-zoʾth* / פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן הָאָרֶץ הַזֹּאת), *Génesis* 50:24.
+La *ʾIggèřèth hā-ʿIvřīm* dice que Yōséf, al morir, «*hizo mención del* exodos *de los hijos de* [[Yisraʾel|YisřāʾÉl]]», *Hebreos* 11:22. Ahora bien, el hebreo de *Bə-řéʾshīth* no le hace decir «salir». Le hace decir: «**ʾĔlohīm** *los visitará, sí, los visitará, y los hará subir de esta tierra*» (*pāqod yifqod ʾèthkhèm wə-hèʿĕlāh ʾèthkhèm min hā-ʾāřèts ha-zoʾth* / פָּקֹד יִפְקֹד אֶתְכֶם וְהֶעֱלָה אֶתְכֶם מִן הָאָרֶץ הַזֹּאת), *Génesis* 50:24.
 
 Yōséf no habla de salida: habla de ==subida==, y de una visita. Después hace jurar que harán subir de aquí sus huesos (*wə-haʿălithèm ʾèth ʿatsmothay mi-zèh* / וְהַעֲלִתֶם אֶת עַצְמֹתַי מִזֶּה), versículo 25. El griego de la *ʾIggèřèth* puso en su boca la palabra que la Septuaginta había fijado para todo el acontecimiento.
 
 ### En la montaña
 
-La palabra vuelve en una escena de *Lūqās*. En la montaña, [[Mosheh|Moshèh]] y [[ʾEliyyahu|ʾÉliyyāhū]] hablan con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «*de su* exodos, *que iba a cumplir en* [[Yerushalayim|Yəřūshālayim]]» (*elegon tēn exodon autou hēn emellen plēroun* / ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἔμελλεν πληροῦν), *Lucas* 9:31.
+La palabra vuelve en una escena de *Lūqās*. En la montaña, [[Mosheh|Moshèh]] y [[ʾEliyyahu|ʾÉliYYāhū]] hablan con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «*de su* exodos, *que iba a cumplir en* [[Yerushalayim|Yəřūshālayim]]» (*elegon tēn exodon autou hēn emellen plēroun* / ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἔμελλεν πληροῦν), *Lucas* 9:31.
 
 ==Uno de los que hablan es Moshèh==, el hombre de la primera salida. Y la palabra lleva dos sentidos griegos a la vez: la ruta hacia afuera, y la salida de la vida. En otro lugar, [[Kefaʾ|Kéfāʾ]] llama a su propia muerte *tēn emēn exodon*, *2 Pedro* 1:15. El versículo de *Lūqās* deja abiertos los dos, y la ONT no elige.
 
@@ -47,3 +47,4 @@ exodon · exodou · exodō
 
 G1841 · ἔξοδος
 Thème : mouvement et geste
+

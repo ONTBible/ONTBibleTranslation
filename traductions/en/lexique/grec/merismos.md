@@ -25,7 +25,7 @@ This verse leaves ==two readings open==. The *merismos* may separate **nèfèsh*
 
 ### Sharing out, in Hebrew
 
-No Hebrew word matches *merismos* exactly. But its family has one: for *ḥélèq* (חֵלֶק), the share, the Septuagint almost always uses *meris*. And the Hebrew share is not a piece that has come off: it is ==what falls to someone==. At [[Shiloh]], before **YHWH**, the lot is cast, “*and there Yəhōshuaʿ shared out the **ʾèřèts** among the sons of Yisřāʾél*” (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Joshua* 18:10. Each tribe receives its place.
+No Hebrew word matches *merismos* exactly. But its family has one: for *ḥélèq* (חֵלֶק), the share, the Septuagint almost always uses *meris*. And the Hebrew share is not a piece that has come off: it is ==what falls to someone==. At [[Shiloh]], before **YHWH**, the lot is cast, “*and there Yəhōshuaʿ shared out the **ʾèřèts** among the sons of YisřāʾÉl*” (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Joshua* 18:10. Each tribe receives its place.
 
 There can even be a share without any land. **YHWH** says to [[ʾAharon|ʾAhăřon]]: “*in their country you will have no inheritance* […]*; I am your share and your inheritance*” (*ʾănī ḥèlqəkhā wə-naḥălāthəkhā* / אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ), *Numbers* 18:20. ==To divide, in Hebrew, is to assign== — and what falls to someone can be **YHWH** himself.
 

@@ -36,3 +36,5 @@
 ## Source
 
 6142 · עִקֵּשׁ
+
+Nature : personne

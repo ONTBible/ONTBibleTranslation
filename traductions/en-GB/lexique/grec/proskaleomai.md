@@ -21,7 +21,7 @@ In the stories, the verb can lead up to a word or a mission. [[Yeshuaʿ-de-Natsr
 
 Three passages in *Acts of the Apostles* give this verb to **ʾĔlohīm** or to his **Řūaḥ**. The **Řūaḥ ha-Qodèsh** asks that [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] be set apart “*for the work to which I* proskeklēmai *them*” (*Acts of the Apostles* 13:2). Later, a vision leads the group to conclude that it is called to [[Makedonia]] (*Acts of the Apostles* 16:10).
 
-In [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] tells the crowd that the promise is also for those who are far away, “*all those whom the Lord our* **ʾĔlohīm** proskalesētai” (*Acts of the Apostles* 2:39). He had just quoted [[Yoʾel|Yōʾél]]. His quotation stops before the end of the verse, which speaks of “*those whom* **YHWH** *calls*” (*Joel* 3:5 (2:32)). The Hebrew has *qāřāʾ* there, the ordinary verb for calling; the Septuagint, the Greek translation of the Hebrew Bible, already puts *proskaleomai*.
+In [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] tells the crowd that the promise is also for those who are far away, “*all those whom the Lord our* **ʾĔlohīm** proskalesētai” (*Acts of the Apostles* 2:39). He had just quoted [[Yoʾel|YōʾÉl]]. His quotation stops before the end of the verse, which speaks of “*those whom* **YHWH** *calls*” (*Joel* 3:5 (2:32)). The Hebrew has *qāřāʾ* there, the ordinary verb for calling; the Septuagint, the Greek translation of the Hebrew Bible, already puts *proskaleomai*.
 
 ## How we know this
 

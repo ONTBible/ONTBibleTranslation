@@ -1,4 +1,4 @@
-# Bařakhʾél
+# BařakhʾÉl
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Bařakhʾél* / בַּרַכְאֵל). Der Name bedeutet „**ʾÉl** segnet“.
+(*BařakhʾÉl* / בַּרַכְאֵל). Der Name bedeutet „**ʾÉl** segnet“.
 
 ## Ein Vater, den man genau einordnet
 
-Bařakhʾél ist der Vater von [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], dem jungen Mann, der das Wort ergreift, als die drei Freunde von [[ʾIyyov|ʾIyyōv]] nichts mehr zu sagen haben. Bei den Freunden gibt das Buch nur ihr Land an. Bei [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] gibt es den Vater, das Volk und die Sippe an: „*Sohn von Bařakhʾél, dem [[Buz-fils-de-Naḥor|Būzī]], aus der Familie von [[Ram-de-la-famille-d-ʾElihuʾ|Řām]]*“ (*Ijob* 32:2).
+BařakhʾÉl ist der Vater von [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], dem jungen Mann, der das Wort ergreift, als die drei Freunde von [[ʾIyyov|ʾIyyōv]] nichts mehr zu sagen haben. Bei den Freunden gibt das Buch nur ihr Land an. Bei [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] gibt es den Vater, das Volk und die Sippe an: „*Sohn von BařakhʾÉl, dem [[Buz-fils-de-Naḥor|Būzī]], aus der Familie von [[Ram-de-la-famille-d-ʾElihuʾ|Řām]]*“ (*Ijob* 32:2).
 
-[[Buz-fils-de-Naḥor|Būz]] ist ein Neffe von [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). Die Familie von Bařakhʾél führte sich vielleicht auf ihn zurück. Der Name kehrt einmal wieder, in dem Augenblick, als sein Sohn zu sprechen beginnt (*Ijob* 32:6).
+[[Buz-fils-de-Naḥor|Būz]] ist ein Neffe von [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). Die Familie von BařakhʾÉl führte sich vielleicht auf ihn zurück. Der Name kehrt einmal wieder, in dem Augenblick, als sein Sohn zu sprechen beginnt (*Ijob* 32:6).
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Der Sohn: [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 ## Source
 
 1292 · בַּרַכְאֵל
+
+Nature : personne

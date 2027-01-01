@@ -33,3 +33,5 @@ At the end, **YHWH** is angry with the three friends. They have not spoken of hi
 ## Source
 
 1085 · בִּלְדַּד
+
+Nature : personne

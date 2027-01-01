@@ -25,3 +25,5 @@ Justo antes, él había advertido contra unos escribas, hombres instruidos y res
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

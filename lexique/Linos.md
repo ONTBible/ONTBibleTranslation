@@ -26,3 +26,5 @@ La Bible ne donne de lui que ce salut. Elle ne dit ni son métier, ni sa place p
 G3044 · Λίνος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λίνος.
+
+Nature : personne

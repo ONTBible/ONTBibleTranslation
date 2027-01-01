@@ -21,7 +21,7 @@ Es el último de los cuatro hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], uno
 
 Su casa: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], su padre.
 
-Sus hermanos: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] y [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]].
+Sus hermanos: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] y [[Netanyah-fils-d-ʾAsaf|NəthanYāh]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]]
 ## Source
 
 841 · אֲשַׂרְאֵלָה
+
+Nature : personne

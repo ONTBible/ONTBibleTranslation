@@ -15,7 +15,7 @@
 
 [[Yehoʿaddah|Yəhōʿaddāh]] a trois fils : [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] et Zimřī. C'est par le dernier que la famille de [[Shaʾul-fils-de-Qish|Shāʾūl]] continue dans la liste, avec son fils [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Chroniques* 8:36 et 9:42).
 
-Un Zimřī plus célèbre a pris le trône de [[Yisraʾel|Yisřāʾél]] par la force. [[Zimri-melekh-pendant-sept-jours|Ce roi]] n'a régné que sept jours (*1 Rois* 16:15). Il n'est pas de cette famille.
+Un Zimřī plus célèbre a pris le trône de [[Yisraʾel|YisřāʾÉl]] par la force. [[Zimri-melekh-pendant-sept-jours|Ce roi]] n'a régné que sept jours (*1 Rois* 16:15). Il n'est pas de cette famille.
 
 ## Voir aussi
 
@@ -44,3 +44,5 @@ Deux autres personnes le portent.
 — · זִמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2174 est le leur à toutes.
+
+Nature : personne

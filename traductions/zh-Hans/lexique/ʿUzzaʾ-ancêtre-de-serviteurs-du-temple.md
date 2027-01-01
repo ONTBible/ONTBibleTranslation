@@ -36,3 +36,5 @@ Dāwid（达¯威德）的时代，有一个 [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzz�
 — · עֻזָּא
 
 叫这个名字的不止一个人；编号 5798 是他们共用的。
+
+Nature : personne

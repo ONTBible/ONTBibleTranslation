@@ -10,7 +10,7 @@ Alle Bewohner, Männer und Frauen, schließen sich in dem festen Turm ein und st
 
 „*Eine Frau warf einen Mühlstein auf den Kopf von [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] und zerschmetterte ihm den Schädel*“ (*Richter* 9:53). Es ist der obere Stein, den man auf dem anderen dreht, um das Korn zu mahlen. Mahlen war in den Häusern die Arbeit jedes Tages. Der Text erklärt nicht, wie der Stein dort hinaufgekommen war.
 
-Er ist noch nicht tot. Er ruft schnell den Jungen, der seine Waffen trägt: „*Zieh dein Schwert und töte mich, damit man nicht von mir sagt: Eine Frau hat ihn getötet*“ (*Richter* 9:54). Der Junge gehorcht. Die Männer von [[Yisraʾel|Yisřāʾél]] gehen nach Hause.
+Er ist noch nicht tot. Er ruft schnell den Jungen, der seine Waffen trägt: „*Zieh dein Schwert und töte mich, damit man nicht von mir sagt: Eine Frau hat ihn getötet*“ (*Richter* 9:54). Der Junge gehorcht. Die Männer von [[Yisraʾel|YisřāʾÉl]] gehen nach Hause.
 
 ## Man sagt es trotzdem
 
@@ -23,3 +23,5 @@ Generationen später erwähnt ein Heerführer diesen Tod, um daran zu erinnern, 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

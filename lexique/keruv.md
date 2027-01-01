@@ -31,7 +31,7 @@ Garder le seuil, porter celui qui est derrière : c'est toujours ==se tenir au p
 
 ## À quoi ressemblent-ils ?
 
-Le texte ne donne pas partout la même figure. Ils ont des ailes. Sur les murs de la maison que voit [[Yeḥezqeʾl|Yəḥèzqéʾl]], ils ont ==deux visages== (Ézéchiel 41:18). Dans sa grande vision, ils en ont ==quatre== (Ézéchiel 10:14), et il lui faut du temps pour comprendre ce qu'il regarde : « *et je sus que c'étaient des* kəřuvīm » (Ézéchiel 10:20).
+Le texte ne donne pas partout la même figure. Ils ont des ailes. Sur les murs de la maison que voit [[Yeḥezqeʾl|YəḥèzqÉʾl]], ils ont ==deux visages== (Ézéchiel 41:18). Dans sa grande vision, ils en ont ==quatre== (Ézéchiel 10:14), et il lui faut du temps pour comprendre ce qu'il regarde : « *et je sus que c'étaient des* kəřuvīm » (Ézéchiel 10:20).
 
 Les peuples voisins connaissaient des êtres semblables, faits de plusieurs vivants à la fois, et les postaient aux portes de leurs temples.
 
@@ -51,9 +51,13 @@ Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), e
 
 [[ʿEden|ʿÉdèn]] et [[gan|le Jardin]], dont ils gardent le chemin. **Malʾākh**, une autre catégorie d'êtres, qui se définit par l'envoi et non par la garde.
 
+## Le pluriel
+
+Au pluriel : **kəřūvīm**.
+
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 91 fois, dont 31 chez Yəḥèzqéʾl.
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 91 fois, dont 31 chez YəḥèzqÉʾl.
 - [Alice Wood, « כְּרוּב »](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revu en 2026. Elle tient l'origine pour incertaine, le lien avec *kurību* pour possible, et la garde de l'espace consacré pour leur fonction première.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, à l'entrée *kurību* : « figure d'un génie protecteur, aux traits non humains ». Les inscriptions d'Assarhaddon y sont citées.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כְּרוּב, pour le classement des emplois.
@@ -61,7 +65,7 @@ Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), e
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

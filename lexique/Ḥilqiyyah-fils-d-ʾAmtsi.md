@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, fils d'ʾAmtsī
+# ḤilqiYYāh, fils d'ʾAmtsī
 
 ## Prononciation
 
@@ -11,26 +11,26 @@
 
 ## Le **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה). Le nom veut dire « ma part est Yāh ». Yāh est une forme courte de **YHWH**.
+(*ḤilqiYYāh* / חִלְקִיָּה). Le nom veut dire « ma part est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Un nom qui va bien à un Léwī
 
-Ḥilqiyyāh est de la tribu de [[Lewi|Léwī]], parmi les ancêtres du chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]]. Il est le fils d'[[ʾAmtsi-fils-de-Bani|ʾAmtsī]] et le père d'[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] (*1 Chroniques* 6:30 (6:45)).
+ḤilqiYYāh est de la tribu de [[Lewi|Léwī]], parmi les ancêtres du chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]]. Il est le fils d'[[ʾAmtsi-fils-de-Bani|ʾAmtsī]] et le père d'[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]] (*1 Chroniques* 6:30 (6:45)).
 
-Quand le pays a été partagé, la tribu de [[Lewi|Léwī]] n'a pas reçu de territoire comme les autres. « *C'est moi ta part* », avait dit **YHWH** à [[ʾAharon|ʾAhăřon]] (*Nombres* 18:20). Le nom de Ḥilqiyyāh emploie ce même mot, *ḥélèq*, la part. Le texte ne dit pas que ses parents y pensaient.
+Quand le pays a été partagé, la tribu de [[Lewi|Léwī]] n'a pas reçu de territoire comme les autres. « *C'est moi ta part* », avait dit **YHWH** à [[ʾAharon|ʾAhăřon]] (*Nombres* 18:20). Le nom de ḤilqiYYāh emploie ce même mot, *ḥélèq*, la part. Le texte ne dit pas que ses parents y pensaient.
 
 ## Voir aussi
 
 Sa maison : [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] son père.
 
-Son fils : [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]].
+Son fils : [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh, debout à droite de ʿÈzřāʾ]]
-- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh, revenu avec Zəřubbāvèl]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|ḤilqiYYāh, debout à droite de ʿÈzřāʾ]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh, revenu avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Deux autres personnes le portent.
 — · חִלְקִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 2518 est le leur à toutes.
+
+Nature : personne

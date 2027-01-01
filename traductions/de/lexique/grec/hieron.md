@@ -14,7 +14,7 @@
 
 Man betritt ihn durch Tore, man geht darin umher, man lehrt dort, man verkauft dort Tiere. Der (*hieron* / ἱερόν) ist der gesamte geweihte Ort mit seinen Höfen. Das Wort ist das Adjektiv *hieros*, „geweiht“, das zum Nomen geworden ist.
 
-Das Griechische des Neuen Testaments hat ein zweites Wort, *naos*, für das Gebäude des Heiligtums. Auf Deutsch heißt beides oft „Tempel“, und man kommt leicht durcheinander. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] geht in den *naos* hinein, um das Räucherwerk zu verbrennen, und das Volk bleibt draußen (*Lukas* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dagegen „*ging in den* hieron *und warf alle hinaus, die im* hierō *verkauften und kauften*“ (*Matthäus* 21:12). Die Tische und Sitze der Händler stehen also im Bezirk, nicht im Heiligtum.
+Das Griechische des Neuen Testaments hat ein zweites Wort, *naos*, für das Gebäude des Heiligtums. Auf Deutsch heißt beides oft „Tempel“, und man kommt leicht durcheinander. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] geht in den *naos* hinein, um das Räucherwerk zu verbrennen, und das Volk bleibt draußen (*Lukas* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dagegen „*ging in den* hieron *und warf alle hinaus, die im* hierō *verkauften und kauften*“ (*Matthäus* 21:12). Die Tische und Sitze der Händler stehen also im Bezirk, nicht im Heiligtum.
 
 ### Man lehrt dort, man betet dort
 

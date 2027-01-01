@@ -12,7 +12,7 @@ You travel from Ugarit, on the coast of Syria, to Babylon. The languages change,
 
 At Ugarit, it also became ==someone's name==. The tablets there show **ʾÉl** as an old father with a grey beard. He is called “*father of the gods*” and “*creator of creatures*”. He has a companion, [[ʾAsherah|ʾAthirat]]. He presides over the council of the gods, and when another god is to reign, he is the one who consents.
 
-==So the word can name a kind of being, or one alone.== English settles this with a letter: “a god”, or “God”. Hebrew has no capitals, and it inherited both uses. It says *ʾÉl* of the God of [[Yisraʾel|Yisřāʾél]], and it also says it of the statue that a craftsman has just cast (Isaiah 44:10). The sentence tells you which.
+==So the word can name a kind of being, or one alone.== English settles this with a letter: “a god”, or “God”. Hebrew has no capitals, and it inherited both uses. It says *ʾÉl* of the God of [[Yisraʾel|YisřāʾÉl]], and it also says it of the statue that a craftsman has just cast (Isaiah 44:10). The sentence tells you which.
 
 Where the word itself comes from, no one knows. People have proposed “to be strong”, “to be in front”, “the one towards whom we reach”. None of these readings has won out.
 
@@ -28,7 +28,7 @@ A text that had made up a term of its own could have done nothing with this scen
 
 ## **ʾĔlohīm**, and why it is not the same word
 
-**ʾĔlohīm** has the form of a plural, and the text most often makes it agree in the singular when it speaks of the God of [[Yisraʾel|Yisřāʾél]]. Its singular is *ʾĕlōah*, and not *ʾÉl*. The two words look alike; people still debate whether they come from the same root.
+**ʾĔlohīm** has the form of a plural, and the text most often makes it agree in the singular when it speaks of the God of [[Yisraʾel|YisřāʾÉl]]. Its singular is *ʾĕlōah*, and not *ʾÉl*. The two words look alike; people still debate whether they come from the same root.
 
 They do not live in the same places. *ʾÉl* appears 245 times. It likes poetry: 77 times in the *Psalms*, 56 times in *Job*. In stories, it almost always comes with a second word that makes it more precise: **ʾÉl ʿÈlyōn**, **ʾÉl Shadday**, **ʾÉl Řŏʾī**. **ʾĔlohīm** is the everyday word.
 
@@ -36,9 +36,9 @@ They do not live in the same places. *ʾÉl* appears 245 times. It likes poetry:
 
 *ʾÉl* lives above all in the **shémōth**. A name that carries a god's name is often a short sentence. Some readers of this page have one themselves. The Yoruba name *Olúwatiṣé* means “the Lord has done it”, and it tells of a child who was prayed for. The **shémōth** of the Bible are built in that way:
 
-- [[Mīkhāʾél]], ==who is like **ʾÉl**?== It is a question, and it expects the answer “no one”.
-- [[Řāfāʾél]], ==**ʾÉl** heals==.
-- [[Yishmāʿéʾl]], ==**ʾÉl** hears==. The story of [[Hāgāř]] in the desert proves it even before the child is born.
+- [[MīkhāʾÉl]], ==who is like **ʾÉl**?== It is a question, and it expects the answer “no one”.
+- [[ŘāfāʾÉl]], ==**ʾÉl** heals==.
+- [[YishmāʿÉʾl]], ==**ʾÉl** hears==. The story of [[Hāgāř]] in the desert proves it even before the child is born.
 - [[Bařaqel]], ==lightning of **ʾÉl**==. A father of **gibbarayaʾ** bears it.
 - [[Bet-ʾEl|Béth-ʾÉl]], ==house of **ʾÉl**==, a place and not a person.
 
@@ -46,7 +46,7 @@ Each time someone is called by name in these stories, ==a sentence about **ʾÉl
 
 ## The nothings
 
-One word sounds like it: *ʾĕlīlīm*, the false gods, “the nothings”. *Yəshaʿyāhū* uses it ten times. To the ear, it is close to *ʾÉl* and to **ʾĔlohīm**: “*for all the* **ʾĕlohīm** *of the peoples are* ʾĕlīlīm” (Psalms 96:5). Say it aloud in Hebrew, and the two words echo each other. English can only say that the gods are nothings, and the echo is lost.
+One word sounds like it: *ʾĕlīlīm*, the false gods, “the nothings”. *YəshaʿYāhū* uses it ten times. To the ear, it is close to *ʾÉl* and to **ʾĔlohīm**: “*for all the* **ʾĕlohīm** *of the peoples are* ʾĕlīlīm” (Psalms 96:5). Say it aloud in Hebrew, and the two words echo each other. English can only say that the gods are nothings, and the echo is lost.
 
 ## See also
 
@@ -54,7 +54,7 @@ The compounds, each of which has its own entry: **ʾÉl ʿÈlyōn**, the one on 
 
 The plural: **ʾĔlohīm**, and the distance between them.
 
-Those who bear it: [[Mīkhāʾél]], [[Řāfāʾél]], [[Yishmāʿéʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]], and all those whose name ends in this syllable.
+Those who bear it: [[MīkhāʾÉl]], [[ŘāfāʾÉl]], [[YishmāʿÉʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]], and all those whose name ends in this syllable.
 
 What it is not: *ʾĕlīlīm*, the nothings.
 
@@ -71,4 +71,4 @@ What it is not: *ʾĕlīlīm*, the nothings.
 
 410 · אֵל
 
-Nature : mot
+Nature : nom divin

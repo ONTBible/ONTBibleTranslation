@@ -38,3 +38,5 @@ G3496 · Νέα
 G4172 · Πόλις
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

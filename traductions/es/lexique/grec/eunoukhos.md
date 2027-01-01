@@ -14,7 +14,7 @@ Cerca de las habitaciones de las mujeres, en los palacios, vela un hombre. La pa
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la pone para (*sāřīs* / סָרִיס | *eunoukhos* / εὐνοῦχος), 9 de los 10 usos comparados. El *sāřīs* es un hombre de corte. [[Potifar|Pōtīfař]], que tiene una **ʾishshāh**, es *sāřīs* de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Génesis* 39:1): por eso cabe preguntarse si todos estaban castrados.
 
-El de *Hechos de los Apóstoles* viene de [[Koush|Kūsh]]. Tiene a su cargo todo el tesoro de la reina [[Kandake|Kandakē]] y vuelve de [[Yerushalayim|Yəřūshālayim]], leyendo a [[Yeshaʿyahu|Yəshaʿyāhū]] en su carro. [[Filippos-un-des-Sept|Filippos]] lo alcanza. Más adelante, «*el* eunoukhos *dice: aquí hay agua; ¿qué impide que yo sea sumergido?*» (*Hechos de los Apóstoles* 8:36).
+El de *Hechos de los Apóstoles* viene de [[Koush|Kūsh]]. Tiene a su cargo todo el tesoro de la reina [[Kandake|Kandakē]] y vuelve de [[Yerushalayim|Yəřūshālayim]], leyendo a [[Yeshaʿyahu|YəshaʿYāhū]] en su carro. [[Filippos-un-des-Sept|Filippos]] lo alcanza. Más adelante, «*el* eunoukhos *dice: aquí hay agua; ¿qué impide que yo sea sumergido?*» (*Hechos de los Apóstoles* 8:36).
 
 ## Cómo lo sabemos
 

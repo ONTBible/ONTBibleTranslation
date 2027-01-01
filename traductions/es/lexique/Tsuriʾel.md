@@ -1,4 +1,4 @@
-# Tsūřīʾél
+# TsūřīʾÉl
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Tsūřīʾél* / צוּרִיאֵל). El nombre significa «mi roca es **ʾÉl**».
+(*TsūřīʾÉl* / צוּרִיאֵל). El nombre significa «mi roca es **ʾÉl**».
 
 ## El armazón de la tienda
 
-Tsūřīʾél es el jefe de las familias de [[Merari|Məřāřī]], en la tribu de [[Lewi|Léwī]]. Acampan al septentrión de la tienda de **YHWH** (*Números* 3:35).
+TsūřīʾÉl es el jefe de las familias de [[Merari|Məřāřī]], en la tribu de [[Lewi|Léwī]]. Acampan al septentrión de la tienda de **YHWH** (*Números* 3:35).
 
 Su carga es pesada: son los tablones, las barras, las columnas y sus bases, con las estacas y las cuerdas del patio (*Números* 3:36-37). Cuando se reparten los carros ofrecidos por los jefes, [[Mosheh|Moshèh]] les da cuatro, con ocho bueyes: el doble que a la gente de [[Gereshon|Géřəshōn]], que lleva las telas (*Números* 7:7-8).
 
@@ -31,3 +31,5 @@ Su casa: [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil]], su padre.
 ## Source
 
 6700 · צוּרִיאֵל
+
+Nature : personne

@@ -37,7 +37,7 @@ Mūshī（ムーシー）の子孫の一人が、**YHWH**の天幕の前で歌�
 
 家：父[[Merari|Məřāřī]]（メ˘ラーリー）。
 
-兄弟：[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）、[[Yaʿaziyyahu|Yaʿăziyyāhū]]（ヤʿア˘ズィッヤーフー）。
+兄弟：[[Maḥli-fils-de-Merari|Maḥlī]]（マʿㇵリ゚ー）、[[Yaʿaziyyahu|YaʿăziYYāhū]]（ヤʿア˘ズィッヤーフー）。
 
 子ども：[[Maḥli-fils-de-Mushi|Maḥlī]]（マʿㇵリ゚ー）、[[ʿEder-fils-de-Mushi|ʿÉdèř]]（ʿエーデㇽ）、[[Yerimot-fils-de-Mushi|Yəřīmōth]]（イェ˘リーモーㇲ゚）。
 
@@ -50,3 +50,5 @@ Mūshī（ムーシー）の子孫の一人が、**YHWH**の天幕の前で歌�
 ## Source
 
 4187 · מוּשִׁי
+
+Nature : personne

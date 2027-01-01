@@ -16,7 +16,7 @@ Ein Schiff fährt die Küste entlang. [[Shaʾul-de-Tarsos|Shāʾūl]] will die E
 
 Im Passiv wird jemand genommen und nach oben getragen. So wird [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*von euch weg zum* **shāmayim** *hinaufgenommen*“ (*Apostelgeschichte* 1:11). ==Die Form des Verbs sagt, dass er genommen wird.== Das Ende desselben Verses sagt auch, dass man ihn „*gehen*“ sah. Das eine löscht das andere nicht aus.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dieses Verb schon für [[ʾEliyyahu|ʾÉliyyāhū]], der im Sturm fortgetragen wird. Das Hebräische sagt dort einfach „genommen“ (*2. Könige* 2:10), vom Verb *lāqaḥ*.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dieses Verb schon für [[ʾEliyyahu|ʾÉliYYāhū]], der im Sturm fortgetragen wird. Das Hebräische sagt dort einfach „genommen“ (*2. Könige* 2:10), vom Verb *lāqaḥ*.
 
 ### Das Hebräische hebt und trägt
 

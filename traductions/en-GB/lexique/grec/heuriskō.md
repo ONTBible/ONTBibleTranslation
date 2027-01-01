@@ -14,7 +14,7 @@
 
 A man has a hundred sheep. He loses one, leaves the others and goes after it “*until he* heurē *it*” (*Luke* 15:4). Then he puts it on his shoulders, full of joy. To find is (*heuriskō* / εὑρίσκω). Our “eureka” comes from it: “I have found it”.
 
-The verb first of all answers a search. “*Seek, and you* heurēsete” (*Matthew* 7:7). But you can also find without having looked, and the same word will do. [[Shaʾul-de-Tarsos|Shāʾūl]] has **YHWH** speak this way, following [[Yeshaʿyahu|Yəshaʿyāhū]]: “Heurethēn *among those who were not seeking me*”, that is, “I was found” (*Romans* 10:20).
+The verb first of all answers a search. “*Seek, and you* heurēsete” (*Matthew* 7:7). But you can also find without having looked, and the same word will do. [[Shaʾul-de-Tarsos|Shāʾūl]] has **YHWH** speak this way, following [[Yeshaʿyahu|YəshaʿYāhū]]: “Heurethēn *among those who were not seeking me*”, that is, “I was found” (*Romans* 10:20).
 
 ### The Hebrew verb
 

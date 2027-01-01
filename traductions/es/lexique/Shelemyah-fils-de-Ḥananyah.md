@@ -1,4 +1,4 @@
-# Shèlèmyāh, hijo de Ḥănanyāh
+# ShèlèmYāh, hijo de ḤănanYāh
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) une *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto se discute.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) une *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto se discute.
 
 ## Entre un abuelo y un guardia
 
-Shèlèmyāh es nombrado en la presentación de su hijo [[Yirʾiyyayh|Yiřʾiyyāyh]], el oficial de guardia en la puerta de [[Binyamin|Binyāmin]] (*Jeremías* 37:13). Es ese hijo quien toma a [[Yirmeyahu|Yiřməyāhū]] por un traidor y lo detiene.
+ShèlèmYāh es nombrado en la presentación de su hijo [[Yirʾiyyayh|Yiřʾiyyāyh]], el oficial de guardia en la puerta de [[Binyamin|Binyāmin]] (*Jeremías* 37:13). Es ese hijo quien toma a [[Yirmeyahu|YiřməYāhū]] por un traidor y lo detiene.
 
-En [[Yerushalayim|Yəřūshālayim]] había entonces varios hombres de este nombre. El texto añade, pues, al abuelo, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], para que se sepa de cuál habla.
+En [[Yerushalayim|Yəřūshālayim]] había entonces varios hombres de este nombre. El texto añade, pues, al abuelo, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]], para que se sepa de cuál habla.
 
 ## Ver también
 
-Su casa: [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], su padre.
+Su casa: [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]], su padre.
 
 Su hijo: [[Yirʾiyyayh|Yiřʾiyyāyh]].
 
@@ -28,10 +28,10 @@ Su hijo: [[Yirʾiyyayh|Yiřʾiyyāyh]].
 
 Otras cuatro personas lo llevan.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh de la segunda familia de Bānī]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, el kohén guardián de los almacenes]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, padre de Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, padre de Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh de la segunda familia de Bānī]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, el kohén guardián de los almacenes]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, padre de Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, padre de ḤănanYāh]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras cuatro personas lo llevan.
 — · שֶׁלֶמְיָה
 
 Varias personas llevan este nombre; el número 8018 es el de todas ellas.
+
+Nature : personne

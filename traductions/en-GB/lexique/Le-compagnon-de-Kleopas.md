@@ -10,7 +10,7 @@ As they walk, they talk again about everything that has just happened. A strange
 
 The stranger asks what they are talking about. They stop, looking gloomy. [[Kleopas]] answers first. Then *Luke* has the two speak together. They tell about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] of [[Natsrat|Nātsəřath]], “*a **nāvīʾ** powerful in deeds and in words*”, handed over by the leaders and put on a cross (*Luke* 24:19-20).
 
-“*And we, we were hoping that he was the one who was going to free [[Yisraʾel|Yisřāʾél]]*” (*Luke* 24:21). They use the past tense. Yet they know that some women found the tomb empty, that very morning, and that they were told he was alive. Others went to check. “*But him, they did not see*” (*Luke* 24:24).
+“*And we, we were hoping that he was the one who was going to free [[Yisraʾel|YisřāʾÉl]]*” (*Luke* 24:21). They use the past tense. Yet they know that some women found the tomb empty, that very morning, and that they were told he was alive. Others went to check. “*But him, they did not see*” (*Luke* 24:24).
 
 The stranger finds them very slow to lean on what the **nəvīʾīm** said. He begins with [[Mosheh|Moshèh]] and explains to them, book after book, what concerns him.
 
@@ -35,3 +35,5 @@ They in turn tell about the road, and how they recognized him when he broke the 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

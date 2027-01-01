@@ -62,3 +62,5 @@ Pèřèts（ペレツ）には二人の息子がいます。[[Ḥetsron-fils-de-
 
 6557 · פֶּרֶץ
 G5329 · Φαρές
+
+Nature : personne

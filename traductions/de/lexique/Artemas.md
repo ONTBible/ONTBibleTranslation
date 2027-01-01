@@ -27,3 +27,5 @@ Er schwankt also zwischen zwei Männern, Artemas und [[Tukhikos]]. Er vertraute 
 G734 · Ἀρτεμᾶς
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀρτεμάς.
+
+Nature : personne

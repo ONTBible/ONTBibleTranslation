@@ -29,3 +29,5 @@
 ## Source
 
 5147 · נַחְבִּי
+
+Nature : personne

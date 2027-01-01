@@ -14,7 +14,7 @@
 
 ## Una vara de boyero
 
-Toda su historia cabe en un versículo. Shamgař derrota a seiscientos [[Pelishtim|Pəlishtīm]] con una aguijada de bueyes, la larga vara puntiaguda con que se empuja a los animales. «*También él salvó a [[Yisraʾel|Yisřāʾél]]*» (*Jueces* 3:31).
+Toda su historia cabe en un versículo. Shamgař derrota a seiscientos [[Pelishtim|Pəlishtīm]] con una aguijada de bueyes, la larga vara puntiaguda con que se empuja a los animales. «*También él salvó a [[Yisraʾel|YisřāʾÉl]]*» (*Jueces* 3:31).
 
 ## Caminos vacíos
 
@@ -33,3 +33,5 @@ Su casa: [[ʿAnat|ʿĂnāth]], su padre.
 ## Source
 
 8044 · שַׁמְגַּר
+
+Nature : personne

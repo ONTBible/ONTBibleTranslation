@@ -37,3 +37,5 @@
 ## Source
 
 6619 · פִּתֹם
+
+Nature : lieu

@@ -36,3 +36,5 @@
 ## Source
 
 G2568 · Καλοὶ Λιμένες
+
+Nature : lieu

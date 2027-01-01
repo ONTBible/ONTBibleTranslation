@@ -17,13 +17,13 @@
 
 ## Schiffe in der Wüste
 
-Dieser Hafen liegt an der Spitze des Roten Meeres, im Land [[ʾEdom|ʾĔdōm]], neben [[ʾElat|ʾÉlath]]. [[Yisraʾel|Yisřāʾél]] hat dort gelagert, als es aus [[Mitsrayim|Mitsřayim]] kam (*Numeri* 33:35).
+Dieser Hafen liegt an der Spitze des Roten Meeres, im Land [[ʾEdom|ʾĔdōm]], neben [[ʾElat|ʾÉlath]]. [[Yisraʾel|YisřāʾÉl]] hat dort gelagert, als es aus [[Mitsrayim|Mitsřayim]] kam (*Numeri* 33:35).
 
 [[Shelomoh|Shəlomoh]] baut dort Schiffe. Seine Leute kennen das Meer nicht. [[Ḥiram-roi-de-Tsor|Ḥīřām]], der König von [[Tsor|Tsoř]], schickt ihm Seeleute (*1. Könige* 9:26-27). Sie fahren nach [[ʾOfir|ʾŌfīř]] und bringen vierhundertzwanzig *kikkāř* Gold zurück. Ein *kikkāř* wiegt mehr als dreißig Kilo: Das sind viele Tonnen (*1. Könige* 9:28).
 
 ## Die Schiffe, die nie ausliefen
 
-Ein Jahrhundert später will [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], es noch einmal versuchen. *2. Chronik* 20:35-37 erzählt, dass er sich mit [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]] zusammentut, dem König von [[Yisraʾel|Yisřāʾél]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] kommt und sagt ihm, dass **YHWH** dieses Werk zerbricht, weil er sich mit diesem König zusammengetan hat.
+Ein Jahrhundert später will [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], es noch einmal versuchen. *2. Chronik* 20:35-37 erzählt, dass er sich mit [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]] zusammentut, dem König von [[Yisraʾel|YisřāʾÉl]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] kommt und sagt ihm, dass **YHWH** dieses Werk zerbricht, weil er sich mit diesem König zusammengetan hat.
 
 „*Die Schiffe zerbrachen, und sie konnten nicht nach [[Tarshish|Tařshīsh]] fahren*“ (*2. Chronik* 20:37). *1. Könige* 22:49 (22:48) sagt es auch: ==Sie zerbrachen in ʿÈtsyōn Gèvèř, noch im Hafen.==
 
@@ -45,3 +45,5 @@ Die Nachbarstadt: [[ʾElat|ʾÉlath]]. Wohin die Schiffe fahren: [[ʾOfir|ʾŌf�
 ## Source
 
 6100 · עֶצְיוֹן גֶּבֶר
+
+Nature : lieu

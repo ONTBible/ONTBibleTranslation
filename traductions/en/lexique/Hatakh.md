@@ -35,3 +35,5 @@ After that, the story says only that [[ʾEster|ʾÈstéř]]'s words “*were rep
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

@@ -11,11 +11,11 @@
 
 (*ʿIddō* / עִדּוֹ). We do not know exactly what this name means.
 
-## ʿIddō or ʿĂdāyāh?
+## ʿIddō or ʿĂdāYāh?
 
 ʿIddō is from the tribe of [[Lewi|Léwī]], in the family of [[Gereshon|Géřəshōn]]. A list goes down from father to son: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]], ʿIddō, [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Chronicles* 6:6 (6:21)).
 
-Twenty verses later, the same family is given going back up. Before [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]], we read ʿĂdāyāh there, and not ʿIddō (*1 Chronicles* 6:26 (6:41)). It may be the same man, whose name was written down in two ways. The text does not say.
+Twenty verses later, the same family is given going back up. Before [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]], we read ʿĂdāYāh there, and not ʿIddō (*1 Chronicles* 6:26 (6:41)). It may be the same man, whose name was written down in two ways. The text does not say.
 
 ## See also
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · עִדּוֹ
 
 Several people bear this name; the number 5714 belongs to all of them.
+
+Nature : personne

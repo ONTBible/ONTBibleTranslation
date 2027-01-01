@@ -44,3 +44,5 @@ One other person bears it.
 — · יִתְרָן
 
 Several people bear this name; the number 3506 belongs to all of them.
+
+Nature : personne

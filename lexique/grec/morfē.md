@@ -10,7 +10,7 @@
 
 La silhouette d'une plante, le teint d'un visage, les figures qui passent dans un rêve : les Grecs disent (*morfē* / μορφή) pour l'aspect sous lequel une chose se montre. Ils le disent volontiers de la beauté.
 
-Un artisan, chez [[Yeshaʿyahu|Yəshaʿyāhū]], taille le bois « *selon la* tavnīth *d'un* **ʾīsh** » (*Ésaïe* 44:13). La Septante, la traduction grecque, y met *morfē*. Le mot y est rare.
+Un artisan, chez [[Yeshaʿyahu|YəshaʿYāhū]], taille le bois « *selon la* tavnīth *d'un* **ʾīsh** » (*Ésaïe* 44:13). La Septante, la traduction grecque, y met *morfē*. Le mot y est rare.
 
 ### Deux formes dans une phrase
 

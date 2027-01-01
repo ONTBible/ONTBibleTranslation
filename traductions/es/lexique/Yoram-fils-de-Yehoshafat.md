@@ -15,15 +15,15 @@
 
 ## Dos reyes al mismo tiempo
 
-Es rey de [[Yehudah|Yəhūdāh]], en [[Yerushalayim|Yəřūshālayim]]: hijo de [[Yehoshafat|Yəhōshāfāt]], ocho años en el trono. Y ==durante ese tiempo, otro [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reina en [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], rey de [[Yisřāʾél]]. Son cuñados: el rey de [[Yehudah|Yəhūdāh]] se casó con [[ʿAtalyah|ʿĂthalyāh]], una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]] — «*hija de [[ʾAḥʾav|ʾAḥʾāv]]*» en *2 Reyes* 8:18, «*hija de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*», el padre de [[ʾAḥʾav|ʾAḥʾāv]], en 8:26. El texto los nombra ==en el mismo versículo==: en el quinto año de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|Yisřāʾél]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
+Es rey de [[Yehudah|Yəhūdāh]], en [[Yerushalayim|Yəřūshālayim]]: hijo de [[Yehoshafat|Yəhōshāfāt]], ocho años en el trono. Y ==durante ese tiempo, otro [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reina en [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], rey de [[YisřāʾÉl]]. Son cuñados: el rey de [[Yehudah|Yəhūdāh]] se casó con [[ʿAtalyah|ʿĂthalYāh]], una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]] — «*hija de [[ʾAḥʾav|ʾAḥʾāv]]*» en *2 Reyes* 8:18, «*hija de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*», el padre de [[ʾAḥʾav|ʾAḥʾāv]], en 8:26. El texto los nombra ==en el mismo versículo==: en el quinto año de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
 
 ## El rey de Yəřūshālayim
 
-Cuando se afianza en la **mamlākhāh** de su padre, mata ==a todos sus hermanos== a espada, y con ellos a algunos jefes de [[Yisraʾel|Yisřāʾél]] (*2 Crónicas* 21:4). Anda en el camino de los reyes de [[Yisraʾel|Yisřāʾél]], ==como la casa de [[ʾAḥʾav|ʾAḥʾāv]]==, «*porque la hija de [[ʾAḥʾav|ʾAḥʾāv]] era su mujer*». Y sin embargo **YHWH** no quiere destruir la casa de [[Dāwid]], ==a causa de la **bəřīth**==: prometió dejarle una lámpara, a él y a sus hijos, para siempre (21:7).
+Cuando se afianza en la **mamlākhāh** de su padre, mata ==a todos sus hermanos== a espada, y con ellos a algunos jefes de [[Yisraʾel|YisřāʾÉl]] (*2 Crónicas* 21:4). Anda en el camino de los reyes de [[Yisraʾel|YisřāʾÉl]], ==como la casa de [[ʾAḥʾav|ʾAḥʾāv]]==, «*porque la hija de [[ʾAḥʾav|ʾAḥʾāv]] era su mujer*». Y sin embargo **YHWH** no quiere destruir la casa de [[Dāwid]], ==a causa de la **bəřīth**==: prometió dejarle una lámpara, a él y a sus hijos, para siempre (21:7).
 
-Luego le llega un escrito — ==un escrito de [[ʾÉliyyāhū]] el **nāvīʾ**==. Has matado a tus hermanos, la casa de tu padre, ==que valían más que tú==; tu pueblo será golpeado, y tú con un mal de entrañas, ==hasta que tus entrañas se salgan==. En los *Məlākhīm*, el relato de cómo [[ʾEliyyahu|ʾÉliyyāhū]] fue llevado viene ==antes== que el de este reinado (*2 Reyes* 2; 8:16). El texto no dice cuándo se trazó el escrito, ni cómo llegó, y la ONT no llena ese silencio.
+Luego le llega un escrito — ==un escrito de [[ʾÉliYYāhū]] el **nāvīʾ**==. Has matado a tus hermanos, la casa de tu padre, ==que valían más que tú==; tu pueblo será golpeado, y tú con un mal de entrañas, ==hasta que tus entrañas se salgan==. En los *Məlākhīm*, el relato de cómo [[ʾEliyyahu|ʾÉliYYāhū]] fue llevado viene ==antes== que el de este reinado (*2 Reyes* 2; 8:16). El texto no dice cuándo se trazó el escrito, ni cómo llegó, y la ONT no llena ese silencio.
 
-**YHWH** despierta contra él la **řūaḥ** de los [[Pelishtim|Pəlishtīm]] y de los árabes (21:16). Suben, saquean la casa del rey, se llevan a sus hijos y a sus mujeres; solo le queda el más pequeño, a quien el texto llama aquí [[ʾAḥazyah-fils-de-Yoram|Yəhōʾāḥāz]]: es [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], con otra forma de su nombre. Luego **YHWH** lo golpea en las entrañas, con un mal sin remedio. Al cabo de dos años se le salen, y muere entre sufrimientos que el texto llama **řāʿīm**.
+**YHWH** despierta contra él la **řūaḥ** de los [[Pelishtim|Pəlishtīm]] y de los árabes (21:16). Suben, saquean la casa del rey, se llevan a sus hijos y a sus mujeres; solo le queda el más pequeño, a quien el texto llama aquí [[ʾAḥazyah-fils-de-Yoram|Yəhōʾāḥāz]]: es [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], con otra forma de su nombre. Luego **YHWH** lo golpea en las entrañas, con un mal sin remedio. Al cabo de dos años se le salen, y muere entre sufrimientos que el texto llama **řāʿīm**.
 
 No se hace fuego por él, como se había hecho por sus padres. ==Se va sin que nadie lo eche de menos== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Crónicas* 21:20 lo entierra en la ciudad de [[Dawid|Dāwid]], pero no en las tumbas de los reyes; *2 Reyes* 8:24 dice que fue sepultado «*con sus padres, en la ciudad de [[Dawid|Dāwid]]*». Se conservan los dos relatos.
 
@@ -35,9 +35,9 @@ No se hace fuego por él, como se había hecho por sus padres. ==Se va sin que n
 
 ## Ver también
 
-Su casa: [[Yehoshafat|Yəhōshāfāt]], su padre; [[ʿAtalyah|ʿĂthalyāh]], su mujer; [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], su hijo. El que le escribe: [[ʾÉliyyāhū]].
+Su casa: [[Yehoshafat|Yəhōshāfāt]], su padre; [[ʿAtalyah|ʿĂthalYāh]], su mujer; [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], su hijo. El que le escribe: [[ʾÉliYYāhū]].
 
-El mismo **shém**, llevado por otro, y en los mismos años: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], rey de [[Yisraʾel|Yisřāʾél]], su cuñado.
+El mismo **shém**, llevado por otro, y en los mismos años: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], rey de [[Yisraʾel|YisřāʾÉl]], su cuñado.
 
 ## El mismo nombre
 
@@ -65,3 +65,5 @@ G2496 · Ἰωράμ
 Varias personas llevan este nombre; el número 3088 es el de todas ellas.
 
 Con esta forma larga es como más lo nombra el texto, quince veces. La forma breve, *Yōřām*, designa más a menudo al otro rey, el hijo de ʾAḥʾāv: trece veces, contra cinco para este.
+
+Nature : personne

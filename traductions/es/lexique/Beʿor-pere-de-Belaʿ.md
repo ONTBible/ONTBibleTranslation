@@ -16,7 +16,7 @@
 
 A Bəʿōř se lo nombra para decir de quién nació [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], el primer **mèlèkh** de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:32; *1 Crónicas* 1:43). Él mismo no es rey.
 
-Otro [[Beʿor-pere-de-Bilʿam|Bəʿōř]] tiene por hijo a [[Bilʿam|Bilʿām]], el hombre al que el **mèlèkh** de [[Moʾav|Mōʾāv]] hace venir para maldecir a [[Yisraʾel|Yisřāʾél]] (*Números* 22:5). [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] hijo de Bəʿōř, [[Bilʿam|Bilʿām]] hijo de Bəʿōř: los nombres se parecen mucho. Pero uno reina en [[Dinhavah|Dinhāvāh]], y el otro vive en [[Petor|Pəthōř]], cerca del río. El texto no hace de ellos una sola familia.
+Otro [[Beʿor-pere-de-Bilʿam|Bəʿōř]] tiene por hijo a [[Bilʿam|Bilʿām]], el hombre al que el **mèlèkh** de [[Moʾav|Mōʾāv]] hace venir para maldecir a [[Yisraʾel|YisřāʾÉl]] (*Números* 22:5). [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] hijo de Bəʿōř, [[Bilʿam|Bilʿām]] hijo de Bəʿōř: los nombres se parecen mucho. Pero uno reina en [[Dinhavah|Dinhāvāh]], y el otro vive en [[Petor|Pəthōř]], cerca del río. El texto no hace de ellos una sola familia.
 
 ## Ver también
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · בְּעוֹר
 
 Varias personas llevan este nombre; el número 1160 es el de todas ellas.
+
+Nature : personne

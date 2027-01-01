@@ -10,7 +10,7 @@
 
 Se abre la vela, el pájaro despliega las alas, el pescador extiende la red. Para todo eso, el griego dice (*ekpetannumi* / ἐκπετάννυμι): extender a lo ancho lo que estaba plegado.
 
-Aquí son unas manos. [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]], y oye en sus palabras a **YHWH** que le habla a [[Yisraʾel|Yisřāʾél]]: «*Todo el día* exepetasa *las manos hacia un pueblo que no obedece y que contradice*» (*Romanos* 10:21). El hebreo de *Isaías* 65:2 usa *pāřas*, «extender», y habla de «*un pueblo rebelde*».
+Aquí son unas manos. [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]], y oye en sus palabras a **YHWH** que le habla a [[Yisraʾel|YisřāʾÉl]]: «*Todo el día* exepetasa *las manos hacia un pueblo que no obedece y que contradice*» (*Romanos* 10:21). El hebreo de *Isaías* 65:2 usa *pāřas*, «extender», y habla de «*un pueblo rebelde*».
 
 ## Cómo lo sabemos
 

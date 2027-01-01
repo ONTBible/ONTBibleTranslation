@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 G3493 · Ναχώρ
 
 Die Wörterbücher geben diesem Namen eine einzige Nummer, 5152, und zwei Männer tragen ihn in der *Genesis*. Keine der beiden Seiten führt sie, weil sie den einen ebenso bezeichnet wie den anderen.
+
+Nature : personne

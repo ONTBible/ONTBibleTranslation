@@ -35,3 +35,5 @@ Son domaine : [[Nimřod]] qui la tient, avec [[Bāvèl]] et [[ʾAkkad]], dans [[
 ## Source
 
 751 · אֶרֶךְ
+
+Nature : lieu

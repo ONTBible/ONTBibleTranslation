@@ -23,7 +23,7 @@ Fehlt der Hirte, löst sich alles auf. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sieht 
 
 ### Zum Schlachten
 
-Das Tier ist auch das, das man tötet. [[Shaʾul-de-Tarsos|Shāʾūl]] führt einen Psalm an: „*Wir wurden gerechnet wie* probata *zum Schlachten*“ (*Römer* 8:36). Und ein hoher Beamter liest bei [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Wie ein* probaton *wurde er zum Schlachten geführt*“ (*Apostelgeschichte* 8:32). Das Hebräische hat dort *sèh*, ein einzelnes Tier (*Jesaja* 53:7).
+Das Tier ist auch das, das man tötet. [[Shaʾul-de-Tarsos|Shāʾūl]] führt einen Psalm an: „*Wir wurden gerechnet wie* probata *zum Schlachten*“ (*Römer* 8:36). Und ein hoher Beamter liest bei [[Yeshaʿyahu|YəshaʿYāhū]]: „*Wie ein* probaton *wurde er zum Schlachten geführt*“ (*Apostelgeschichte* 8:32). Das Hebräische hat dort *sèh*, ein einzelnes Tier (*Jesaja* 53:7).
 
 ## Woher wir das wissen
 

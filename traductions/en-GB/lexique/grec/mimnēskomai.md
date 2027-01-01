@@ -18,7 +18,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses this verb for th
 
 When he is the one who remembers, an act may follow. During the **mabbūl**, “**ʾĔlohīm** *remembered* [[Noaḥ]]”; in the same sentence he makes a **řūaḥ** pass over the **ʾèřèts**, and the waters go down (*Genesis* 8:1). **YHWH** remembers [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], and she conceives a son (*1 Samuel* 1:19-20). Nothing says that he had forgotten them: ==to remember someone is to turn towards that person and act==.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] sings in this language: “*He has come to the help of* [[Yisraʾel|Yisřāʾél]] *his servant,* mnēsthēnai *of his goodness*”, that is, remembering it (*Luke* 1:54).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] sings in this language: “*He has come to the help of* [[Yisraʾel|YisřāʾÉl]] *his servant,* mnēsthēnai *of his goodness*”, that is, remembering it (*Luke* 1:54).
 
 ### “Remember me”
 

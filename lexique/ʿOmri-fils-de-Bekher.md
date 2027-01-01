@@ -16,21 +16,21 @@
 
 ʿOmřī est le cinquième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], un fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chroniques* 7:8). Il est chef d'une maison de sa tribu.
 
-Bien plus tard, un commandant d'armée appelé [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] devient **mèlèkh**, roi, de [[Yisraʾel|Yisřāʾél]]. C'est lui qui bâtit la ville de [[Shomron|Shoməřōn]] (*1 Rois* 16:24). La Bible ne dit pas de quelle tribu il était, et rien ne le relie à celui-ci.
+Bien plus tard, un commandant d'armée appelé [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] devient **mèlèkh**, roi, de [[Yisraʾel|YisřāʾÉl]]. C'est lui qui bâtit la ville de [[Shomron|Shoməřōn]] (*1 Rois* 16:24). La Bible ne dit pas de quelle tribu il était, et rien ne le relie à celui-ci.
 
 ## Voir aussi
 
 Sa maison : [[Bekher-fils-de-Binyamin|Bèkhèř]] son père.
 
-Ses frères : [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] et [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Ses frères : [[Zemirah|Zəmīřāh]], [[Yoʿash-fils-de-Bekher|Yōʿāsh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] et [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, fils d'ʾImřī]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, fils de Mīkhāʾél]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de Yisřāʾél]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, fils de MīkhāʾÉl]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de YisřāʾÉl]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · עׇמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 6018 est le leur à toutes.
+
+Nature : personne

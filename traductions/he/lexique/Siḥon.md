@@ -52,3 +52,5 @@
 ## Source
 
 5511 · סִיחוֹן
+
+Nature : personne

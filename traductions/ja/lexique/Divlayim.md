@@ -30,3 +30,5 @@ Divlayim（ディヴラ゚イィㇺ）は、[[Hosheaʿ|Hōshéaʿ]]（ホーシ�
 ## Source
 
 1691 · דִּבְלַיִם
+
+Nature : personne

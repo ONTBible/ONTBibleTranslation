@@ -16,7 +16,7 @@
 
 Seize autres hommes de la Bible s'appellent Shimʿī. Il y a parmi eux des hommes du sanctuaire, un gardien de vignes, et celui qui jetait des pierres à [[Dawid|Dāwid]] en l'insultant (*2 Samuel* 16:5-6).
 
-Celui-ci descend de [[Dawid|Dāwid]], d'après *Luc*. Son père est [[Iosekh|Iōsēkh]] et son fils [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luc* 3:26).
+Celui-ci descend de [[Dawid|Dāwid]], d'après *Luc*. Son père est [[Iosekh|Iōsēkh]] et son fils [[Mattityah-fils-de-Shimʿi|MattithYāh]] (*Luc* 3:26).
 
 ## En grec
 
@@ -30,7 +30,7 @@ Le *n* de la fin n'est pas dans l'hébreu.
 
 Sa maison : [[Iosekh|Iōsēkh]] son père.
 
-Son fils : [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
+Son fils : [[Mattityah-fils-de-Shimʿi|MattithYāh]].
 
 ## Le même nom
 
@@ -47,9 +47,9 @@ Son fils : [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
 - [[Shimʿi-fils-de-Gereshon|Shimʿī, fils de Géřəshōn]]
 - [[Shimʿi-fils-de-Gog|Shimʿī, fils de Gōg]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, fils de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, fils de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, gardien des vignes de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grand-père de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, père de Yāqīm]]
@@ -66,3 +66,5 @@ Son fils : [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
 G4584 · Σεμεΐν
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

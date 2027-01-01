@@ -49,3 +49,5 @@
 ## Source
 
 6881 · צָרְעָה
+
+Nature : lieu

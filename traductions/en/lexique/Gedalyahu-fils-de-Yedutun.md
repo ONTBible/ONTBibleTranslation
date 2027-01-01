@@ -1,4 +1,4 @@
-# Gədalyāhū, son of Yədūthūn
+# GədalYāhū, son of Yədūthūn
 
 ## Pronunciation
 
@@ -11,24 +11,24 @@
 
 ## The **Shém**
 
-(*Gədalyāhū* / גְּדַלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
+(*GədalYāhū* / גְּדַלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
 
 ## The second division
 
-His father [[Yedutun|Yədūthūn]] plays the lyre to thank and to praise **YHWH**. Six sons play under his direction, and Gədalyāhū is named first (*1 Chronicles* 25:3). When lots are drawn for the order of the singers, he comes out second, just after [[Yosef-fils-d-ʾAsaf|Yōséf]], of the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. The text adds: “*he, his brothers and his sons, twelve*” (*1 Chronicles* 25:9). It is the first time that this number appears. It will be the same for all the groups that follow.
+His father [[Yedutun|Yədūthūn]] plays the lyre to thank and to praise **YHWH**. Six sons play under his direction, and GədalYāhū is named first (*1 Chronicles* 25:3). When lots are drawn for the order of the singers, he comes out second, just after [[Yosef-fils-d-ʾAsaf|Yōséf]], of the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. The text adds: “*he, his brothers and his sons, twelve*” (*1 Chronicles* 25:9). It is the first time that this number appears. It will be the same for all the groups that follow.
 
 ## See also
 
 House: [[Yedutun|Yədūthūn]], the father.
 
-Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]] and [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Tseri|Tsəřī]], [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]] and [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū, son of ʾĂḥīqām]]
-- [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū, son of Pashḥūř]]
+- [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū, son of ʾĂḥīqām]]
+- [[Gedalyahu-fils-de-Pashḥur|GədalYāhū, son of Pashḥūř]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · גְּדַלְיָהוּ
 
 Several people bear this name; the number 1436 belongs to all of them.
+
+Nature : personne

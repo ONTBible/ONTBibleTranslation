@@ -25,3 +25,5 @@
 ## Source
 
 6420 · פָּלָל
+
+Nature : personne

@@ -16,7 +16,7 @@ El texto no lo presenta primero por su nombre, sino por su lugar: «*salió el h
 
 Es de [[Gat|Gath]]. El texto hebreo le da seis codos y un palmo; otros textos antiguos, un manuscrito hebreo de Qumrán (4QSamᵃ), la Septuaginta y el historiador Josefo, cuentan cuatro codos y un palmo. El relato, por su parte, ==lo pesa más de lo que lo mide==: una coraza de escamas de cinco mil siclos de bronce, un asta de lanza como un rodillo de telar, una punta de hierro de seiscientos siclos (*1 Samuel* 17:5-7).
 
-Cuarenta días, mañana y tarde, se planta allí y desafía a las filas de [[Yisřāʾél]] (*1 Samuel* 17:16). Cuarenta días es también lo que duró la lluvia en tiempos de [[Noaḥ]], y lo que [[Mosheh|Moshèh]] pasó en la montaña.
+Cuarenta días, mañana y tarde, se planta allí y desafía a las filas de [[YisřāʾÉl]] (*1 Samuel* 17:16). Cuarenta días es también lo que duró la lluvia en tiempos de [[Noaḥ]], y lo que [[Mosheh|Moshèh]] pasó en la montaña.
 
 El que viene no es un soldado. Es el hijo menor de [[Yishai|Yishay]], enviado por su padre a llevar pan a sus hermanos. Rechaza la armadura de [[Shaʾul-fils-de-Qish|Shāʾūl]], toma su bastón, elige cinco piedras lisas en el torrente y las pone en su bolsa de pastor — su **kəlī** (*1 Samuel* 17:40).
 
@@ -43,3 +43,5 @@ Su ciudad: [[Gat|Gath]]. Su pueblo: [[Pelishtim|Pəlishtīm]]. El que lo mata: [
 ## Source
 
 1555 · גָּלְיָת
+
+Nature : personne

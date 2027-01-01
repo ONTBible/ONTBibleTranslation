@@ -33,7 +33,7 @@ Sie hören, was im Palast gesprochen wird. Ihre Söhne, [[ʾAḥimaʿats-fils-de
 
 ## Die falsche Wahl
 
-[[Dawid|Dāwid]] ist alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniyyāh]] will herrschen und bereitet ein großes Mahl vor. ʾÈvyāthāř unterstützt ihn, zusammen mit [[Yoʾav|Yōʾāv]], dem Befehlshaber des Heeres. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] bleibt auf der anderen Seite (*1. Könige* 1:7-8). **mèlèkh** wird [[Shelomoh|Shəlomoh]].
+[[Dawid|Dāwid]] ist alt. Sein Sohn [[ʾAdoniyyah|ʾĂdoniYYāh]] will herrschen und bereitet ein großes Mahl vor. ʾÈvyāthāř unterstützt ihn, zusammen mit [[Yoʾav|Yōʾāv]], dem Befehlshaber des Heeres. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] bleibt auf der anderen Seite (*1. Könige* 1:7-8). **mèlèkh** wird [[Shelomoh|Shəlomoh]].
 
 [[Shelomoh|Shəlomoh]] sagt zu ʾÈvyāthāř, dass er den Tod verdient. Doch er lässt ihn am Leben, weil er die Lade vor [[Dawid|Dāwid]] getragen und all seine Leiden geteilt hat. Er schickt ihn auf seine Felder, nach [[ʿAnatot|ʿĂnāthōth]], und gibt seinen Platz an [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Die Erzählung sieht darin ein Wort von **YHWH** gegen das Haus von [[ʿEli-kohen-à-Shiloh|ʿÉlī]] in Erfüllung gehen (*1. Könige* 2:26-27).
 
@@ -65,3 +65,5 @@ Die Kinder: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] und [[Yonatan-f
 
 54 · אֶבְיָתָר
 G8 · Ἀβιαθάρ
+
+Nature : personne

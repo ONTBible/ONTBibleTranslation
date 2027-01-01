@@ -10,7 +10,7 @@
 
 «*Rápido,* exenenkate *la túnica más hermosa, y vístanlo*» (*Lucas* 15:22). El hijo ha vuelto, y el padre habla a sus servidores. (*ekferō* / ἐκφέρω) es llevar afuera, de *ek*, «fuera de», y *ferō*, «llevar».
 
-También se saca a alguien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toma a un ciego de la mano y lo lleva fuera de la aldea (*Marcos* 8:23). Y se saca a los muertos: es la palabra griega de la salida hacia la tumba. Los jóvenes envuelven a [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], «*y,* exenenkantes, *lo sepultaron*», «habiéndolo llevado afuera» (*Hechos de los Apóstoles* 5:6).
+También se saca a alguien. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toma a un ciego de la mano y lo lleva fuera de la aldea (*Marcos* 8:23). Y se saca a los muertos: es la palabra griega de la salida hacia la tumba. Los jóvenes envuelven a [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], «*y,* exenenkantes, *lo sepultaron*», «habiéndolo llevado afuera» (*Hechos de los Apóstoles* 5:6).
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo traduce 39 de las 44 veces (*yātsāʾ* / יָצָא | *ekferō* / ἐκφέρω), «salir», en la forma que significa «hacer salir».
 

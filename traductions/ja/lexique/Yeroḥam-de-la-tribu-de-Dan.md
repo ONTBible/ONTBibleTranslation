@@ -15,11 +15,11 @@
 
 ## Dān（ダーン）の長の父
 
-Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Dan|Dān]]（ダーン）部族を導きます（*歴代誌上* 27:22）。聖書には、Yəřoḥām（イェ˘ロʿハーㇺ）という人が七人います。いちばんよく知られているのは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の頭に油を注いだ[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の[[Yeroḥam-fils-d-ʾElihuʾ|祖父]]です（*サムエル記上* 1:1）。こちらの人は、一世代か二世代後の、別の部族の人です。
+Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]]（ʿア˘ザㇽエーㇽ゚）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に[[Dan|Dān]]（ダーン）部族を導きます（*歴代誌上* 27:22）。聖書には、Yəřoḥām（イェ˘ロʿハーㇺ）という人が七人います。いちばんよく知られているのは、[[Dawid|Dāwid]]（ダーウィㇳ゙）の頭に油を注いだ[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）の[[Yeroḥam-fils-d-ʾElihuʾ|祖父]]です（*サムエル記上* 1:1）。こちらの人は、一世代か二世代後の、別の部族の人です。
 
 ## あわせて読む
 
-息子：[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]]（ʿア˘ザㇽエーㇽ゚）。
+息子：[[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl]]（ʿア˘ザㇽエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -27,10 +27,10 @@ Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzarʾel-fils-de-Yeroḥam|
 
 - [[Yeroḥam-de-Gedor|Gədōř（ゲ˘ドーㇽ）のYəřoḥām（イェ˘ロʿハーㇺ）]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（イェ˘ロʿハーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の息子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Pəlalyāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（イェ˘ロʿハーㇺ）、PəlalYāh（ペ˘ラ゚ㇽ゚ヤー）の息子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（イェ˘ロʿハーㇺ）、Shamshəřay（シャㇺシェ˘ラィ）の父]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、Yivnəyāh（イィヴネ˘ヤー）の父]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（イェ˘ロʿハーㇺ）、YivnəYāh（イィヴネ˘ヤー）の父]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（イェ˘ロʿハーㇺ）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Yəřoḥām（イェ˘ロʿハーㇺ）の息子[[ʿAzarʾel-fils-de-Yeroḥam|
 — · יְרֹחָם
 
 この名を持つ人は何人もいます。3395番は、その全員に共通の番号です。
+
+Nature : personne

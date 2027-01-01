@@ -14,7 +14,7 @@
 
 ## A lion in the sentence
 
-The officer [[Peqaḥ|Pèqaḥ]] attacks the **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] in his palace in [[Shomron|Shoməřōn]] and kills him. The verse then names [[ʾArgov|ʾAřgov]] and “the Lion”, with the article (*2 Kings* 15:25). It may be a nickname.
+The officer [[Peqaḥ|Pèqaḥ]] attacks the **mèlèkh** [[Peqaḥyah|PəqaḥYāh]] in his palace in [[Shomron|Shoməřōn]] and kills him. The verse then names [[ʾArgov|ʾAřgov]] and “the Lion”, with the article (*2 Kings* 15:25). It may be a nickname.
 
 We do not know which side he was on. He may have died defending the **mèlèkh**, or he may have helped [[Peqaḥ|Pèqaḥ]], with the fifty men from [[Gilʿad|Gilʿād]]. The Hebrew leaves both readings open. The name does not come back in any other story.
 
@@ -27,3 +27,5 @@ We do not know which side he was on. He may have died defending the **mèlèkh**
 ## Source
 
 745 · אַרְיֵה
+
+Nature : personne

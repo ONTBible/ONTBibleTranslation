@@ -64,3 +64,5 @@ Nine other people bear it.
 G2976 · Λάζαρος
 
 The name comes to us only from the Greek of *Luke*, Λάζαρος. The Hebrew of the name is that of ʾAhăřon's son, 499.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿAzzuř（亚兹祖尔），Yaʾăzanyāh（雅阿˘扎恩雅¯°）的父亲
+# ʿAzzuř（亚兹祖尔），YaʾăzanYāh（雅阿˘扎恩雅¯°）的父亲
 
 ## 读音
 
@@ -15,20 +15,20 @@
 
 ## 在东门
 
-我们知道 ʿAzzuř（亚兹祖尔），只因为他的儿子。[[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）在异象中被带到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），看见二十五个人聚在圣殿的东门口。他认出了两个，把他们连同父亲的名字一起写下：ʿAzzuř（亚兹祖尔）的儿子 [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]]（雅阿˘扎恩雅¯°），和 [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]]（伯纳¯雅¯胡¯）的儿子 [[Pelatyahu|Pəlatyāhū]]（珀拉特雅¯胡¯；*以西结书* 11:1）。
+我们知道 ʿAzzuř（亚兹祖尔），只因为他的儿子。[[Yeḥezqeʾl|YəḥèzqÉʾl]]（耶鹤兹楷′勒）在异象中被带到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），看见二十五个人聚在圣殿的东门口。他认出了两个，把他们连同父亲的名字一起写下：ʿAzzuř（亚兹祖尔）的儿子 [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]]（雅阿˘扎恩雅¯°），和 [[Benayahu-pere-de-Pelatyahu|BənāYāhū]]（伯纳¯雅¯胡¯）的儿子 [[Pelatyahu|PəlatYāhū]]（珀拉特雅¯胡¯；*以西结书* 11:1）。
 
 这些人带领百姓，出的却是坏主意。ʿAzzuř（亚兹祖尔）自己做过什么，文本没有说。
 
 ## 另见
 
-儿子：[[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]]（雅阿˘扎恩雅¯°）。
+儿子：[[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]]（雅阿˘扎恩雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř（亚兹祖¯尔），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř（亚兹祖¯尔），Ḥănanyāh（海˘纳恩雅¯°）的父亲]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř（亚兹祖¯尔），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř（亚兹祖¯尔），ḤănanYāh（海˘纳恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · עַזֻּר
 
 叫这个名字的不止一个人；编号 5809 是他们共用的。
+
+Nature : personne

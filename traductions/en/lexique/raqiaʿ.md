@@ -45,7 +45,7 @@ The word *řāqīaʿ* is not in this verse. But you recognize the two stores of 
 
 ## Above
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] saw a *řāqīaʿ* up close. It was stretched above four living beings, “*like the gleam of a fearsome ice*” (*Ezekiel* 1:22). And on that ice, there was a throne (1:26).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] saw a *řāqīaʿ* up close. It was stretched above four living beings, “*like the gleam of a fearsome ice*” (*Ezekiel* 1:22). And on that ice, there was a throne (1:26).
 
 ==What is a ceiling for us is a floor for another.==
 

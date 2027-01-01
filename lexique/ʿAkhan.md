@@ -12,7 +12,7 @@
 
 (*ʿĀkhān* / עָכָן) — ==l'étymologie n'est pas connue==, et l'ONT ne lui en prête pas une.
 
-Mais le nom a ==une seconde forme==. *1 Chroniques* 2:7 ne l'appelle pas ʿĀkhān : il l'appelle *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|Yisřāʾél]]*, ==celui qui a troublé [[Yisřāʾél]]==. D'une forme à l'autre, une seule lettre change, et le **shém** dit ce que l'homme a fait.
+Mais le nom a ==une seconde forme==. *1 Chroniques* 2:7 ne l'appelle pas ʿĀkhān : il l'appelle *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|YisřāʾÉl]]*, ==celui qui a troublé [[YisřāʾÉl]]==. D'une forme à l'autre, une seule lettre change, et le **shém** dit ce que l'homme a fait.
 
 Laquelle des deux est la première ? On ne le sait pas. Le grec de *Josué* l'appelle déjà *Akhar*, là où l'hébreu écrit ʿĀkhān.
 
@@ -20,7 +20,7 @@ Laquelle des deux est la première ? On ne le sait pas. Le grec de *Josué* l'ap
 
 [[Yeriḥo|Yəřīḥō]] vient de tomber. Tout ce qu'elle contenait était *ḥéřèm* (*ḥéřèm* / חֵרֶם) : ==retiré de tout usage humain et remis à **YHWH**==, l'argent et l'or pour le trésor, le reste à la destruction. Rien ne devait en sortir dans une tente.
 
-Le texte ne commence pas par l'homme. Il commence par ==le peuple== : « les fils de [[Yisřāʾél]] commirent une infidélité dans le *ḥéřèm* ». Puis il nomme celui par qui c'est arrivé : ʿĀkhān, fils de [[Karmi-fils-de-Zavdi|Kařmī]], fils de [[Zavdi-fils-de-Zeraḥ|Zavdī]], fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]] — ==quatre générations==, pour que personne ne doute de qui il s'agit.
+Le texte ne commence pas par l'homme. Il commence par ==le peuple== : « les fils de [[YisřāʾÉl]] commirent une infidélité dans le *ḥéřèm* ». Puis il nomme celui par qui c'est arrivé : ʿĀkhān, fils de [[Karmi-fils-de-Zavdi|Kařmī]], fils de [[Zavdi-fils-de-Zeraḥ|Zavdī]], fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]] — ==quatre générations==, pour que personne ne doute de qui il s'agit.
 
 L'assaut suivant, contre [[ʿAi|ʿAy]], échoue. Trente-six hommes tombent, et le **lév** du peuple ==fond et devient de l'eau==.
 
@@ -57,3 +57,5 @@ La ville d'où vient le butin : [[Yeriḥo|Yəřīḥō]]. La ville où l'on éc
 5912 · עָכָן
 
 L'autre forme, ʿĀkhāř, porte le numéro 5917, et c'est le même homme. Le verbe *ʿākhāř*, troubler, est le 5916.
+
+Nature : personne

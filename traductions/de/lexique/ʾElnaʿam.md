@@ -16,11 +16,11 @@
 
 Eine Frau aus [[Beit-Leḥem|Béth Lèḥèm]] hat einen Namen vom selben Wort: [[Naʿomi|Noʿŏmī]], die Schwiegermutter von [[Rut|Řūth]]. Als sie ohne Mann und ohne Söhne in ihr Land zurückkommt, will sie nicht mehr so genannt werden (*Rut* 1:20).
 
-ʾÈlnāʿam dagegen hat zwei Söhne, [[Yerivay|Yəřīvay]] und [[Yoshawyah|Yōshawyāh]]. Sie gehören zu den starken Männern von [[Dawid|Dāwid]] (*1. Chronik* 11:46). Durch sie ist der Name des Vaters bis zu uns gekommen.
+ʾÈlnāʿam dagegen hat zwei Söhne, [[Yerivay|Yəřīvay]] und [[Yoshawyah|YōshawYāh]]. Sie gehören zu den starken Männern von [[Dawid|Dāwid]] (*1. Chronik* 11:46). Durch sie ist der Name des Vaters bis zu uns gekommen.
 
 ## Siehe auch
 
-Die Kinder: [[Yerivay|Yəřīvay]] und [[Yoshawyah|Yōshawyāh]].
+Die Kinder: [[Yerivay|Yəřīvay]] und [[Yoshawyah|YōshawYāh]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Kinder: [[Yerivay|Yəřīvay]] und [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 493 · אֶלְנָעַם
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 “Of forty years”: (*tesserakontaetēs* / τεσσερακονταετής) joins *tesserakonta*, “forty”, and *etos*, “the year”. Greek makes a single adjective of it, said of a person of that age or of a length of time. In the two verses where it appears, it describes “a time”.
 
-[[Stefanos]] tells the life of [[Mosheh|Moshèh]]: “*When a* tesserakontaetēs *time was completed for him, it rose up in his* **lév** *to visit his brothers, the sons of* [[Yisraʾel|Yisřāʾél]]” (*Acts of the Apostles* 7:23). He had just said that [[Mosheh|Moshèh]] had been trained in the wisdom of [[Mitsrayim|Mitsřayim]].
+[[Stefanos]] tells the life of [[Mosheh|Moshèh]]: “*When a* tesserakontaetēs *time was completed for him, it rose up in his* **lév** *to visit his brothers, the sons of* [[Yisraʾel|YisřāʾÉl]]” (*Acts of the Apostles* 7:23). He had just said that [[Mosheh|Moshèh]] had been trained in the wisdom of [[Mitsrayim|Mitsřayim]].
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of the people who came out of [[Mitsrayim|Mitsřayim]]: **ʾĔlohīm** “*put up with them in the wilderness for a time of about* tesserakontaetē” (*Acts of the Apostles* 13:18). Here the length of time is that of the stay in the wilderness.
 

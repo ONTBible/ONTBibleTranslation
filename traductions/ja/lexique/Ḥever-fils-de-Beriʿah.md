@@ -14,7 +14,7 @@
 
 ## 旅の中の曾孫
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ出発するとき、息子たちと孫たちを連れて行きます。Ḥèvèř（ʿヘヴェㇽ）は、そのもう一つ後の世代です。[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）の息子で、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）は[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）の息子です。一覧がこの世代で挙げるのは四人だけです。彼と、兄弟の[[Malkiʾel|Malkīʾél]]（マㇽ゚キーエーㇽ゚）、そして[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）の二人の息子です（*創世記* 46:12と46:17）。
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）は[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ出発するとき、息子たちと孫たちを連れて行きます。Ḥèvèř（ʿヘヴェㇽ）は、そのもう一つ後の世代です。[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）の息子で、[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）は[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）の息子です。一覧がこの世代で挙げるのは四人だけです。彼と、兄弟の[[Malkiʾel|MalkīʾÉl]]（マㇽ゚キーエーㇽ゚）、そして[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）の二人の息子です（*創世記* 46:12と46:17）。
 
 ## 彼の家
 
@@ -26,7 +26,7 @@
 
 家：父[[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]（ベ˘リーʿアー）。
 
-兄弟：[[Malkiʾel|Malkīʾél]]（マㇽ゚キーエーㇽ゚）。
+兄弟：[[Malkiʾel|MalkīʾÉl]]（マㇽ゚キーエーㇽ゚）。
 
 子ども：[[Yaflet|Yaflét]]（ヤㇷレ゚ーㇳ）、[[Shomer-fils-de-Ḥever|Shōméř]]（ショーメーㇽ）、[[Ḥotam-fils-de-Ḥever|Ḥōthām]]（ʿホーサ゚ーㇺ）、[[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]]（シューʿアーʾ）。
 
@@ -50,3 +50,5 @@
 — · חֶבֶר
 
 この名を持つ人は何人もいます。2268番は、その全員に共通の番号です。
+
+Nature : personne

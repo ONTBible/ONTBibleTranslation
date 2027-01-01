@@ -18,7 +18,7 @@ Others have thought of Sin, a ruined city that Jerome knew near Arqa. Others sti
 
 ## A name, and that is all
 
-In the ninth century, a king of *Siannu* fought against Assyria beside [[ʾAḥʾav|ʾAḥʾāv]] of [[Yisraʾel|Yisřāʾél]]. If it is indeed they, this small people once counted among “twelve kings”. Genesis keeps its name, ==in its place, among its neighbours==.
+In the ninth century, a king of *Siannu* fought against Assyria beside [[ʾAḥʾav|ʾAḥʾāv]] of [[Yisraʾel|YisřāʾÉl]]. If it is indeed they, this small people once counted among “twelve kings”. Genesis keeps its name, ==in its place, among its neighbours==.
 
 ## See also
 
@@ -36,3 +36,5 @@ House: [[Kenaʿan|Kənaʿan]], the father; [[Ḥām]], the grandfather; the brot
 5513 · סִינִי
 
 In the Hebrew text, this name always has the article, “the”: הַסִּינִי, in *Genesis* 10:17 for example. The form without the article, given here, is the one in the dictionary. No verse writes it that way.
+
+Nature : peuple

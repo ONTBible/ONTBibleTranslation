@@ -26,9 +26,9 @@ This is the point that gives this **shém** all its weight, and it must be set d
 
 [[ʾAvřām]] comes out of [[ʾŪř Kasdīm]]. The whole history of his people begins with this departure, and **YHWH** will appeal to it as a founding act: “*I am **YHWH** who brought you out of [[ʾUr Kasdim|ʾŪř Kasdīm]]*” (*Genesis* 15:7).
 
-And centuries later, in the same corpus, this name comes back — but as ==the empire==. The Kasdīm are then the Neo-Babylonian power: the one that goes up against [[Yerushalayim|Yəřūshālayim]], burns the Bayith and tears down the walls (*2 Kings* 25:9-10), and takes the people away to the land that [[ʾAvram|ʾAvřām]] had left. The name appears eighty times in the corpus, and *Yiřməyāhū* alone has forty-six of them. *Ḥăvaqqūq* is astonished before **YHWH**, who answers by raising up “*the Kasdīm, the bitter and hasty people*” (*Habakkuk* 1:6).
+And centuries later, in the same corpus, this name comes back — but as ==the empire==. The Kasdīm are then the Neo-Babylonian power: the one that goes up against [[Yerushalayim|Yəřūshālayim]], burns the Bayith and tears down the walls (*2 Kings* 25:9-10), and takes the people away to the land that [[ʾAvram|ʾAvřām]] had left. The name appears eighty times in the corpus, and *YiřməYāhū* alone has forty-six of them. *Ḥăvaqqūq* is astonished before **YHWH**, who answers by raising up “*the Kasdīm, the bitter and hasty people*” (*Habakkuk* 1:6).
 
-*Yəḥèzqéʾl* receives his vision “*in the land of the Kasdīm*”, among the deported (*Ezekiel* 1:3). And in *Daniel*, the word changes again: there the *kasdīm* are also ==those whom a king calls to read his dreams== (*Daniel* 2:2). The Greeks will use it in the same way, to mean astrologers.
+*YəḥèzqÉʾl* receives his vision “*in the land of the Kasdīm*”, among the deported (*Ezekiel* 1:3). And in *Daniel*, the word changes again: there the *kasdīm* are also ==those whom a king calls to read his dreams== (*Daniel* 2:2). The Greeks will use it in the same way, to mean astrologers.
 
 Put the two ends side by side: ==the family of the promise comes out of the land that, one day, will deport it==. They leave Ur, they receive a land, they lose it, and they are brought back to the land of the rivers, where they came from.
 
@@ -59,3 +59,5 @@ The other name given too early: [[ʿĂmāléqīm]], by the same device of the na
 
 3778 · כַּשְׂדִּים
 G5466 · Χαλδαῖος
+
+Nature : peuple

@@ -45,3 +45,5 @@ Drei weitere Personen tragen ihn.
 ## Source
 
 1106 b · בֶּלַע
+
+Nature : lieu

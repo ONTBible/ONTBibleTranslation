@@ -13,7 +13,7 @@
 
 Cuando muere alguien cercano, está la pena, y está el duelo que se lleva delante de todos. (*penthos* / πένθος) dice la pena, y sobre todo la que se siente por un muerto. En griego, «hacer un *penthos*» es guardar un duelo público. Los diccionarios lo relacionan con *paskhō*, «padecer».
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo usa casi siempre, doce de las catorce veces, para (*ʾévèl* / אֵבֶל | *penthos* / πένθος), el duelo. Es el tiempo que pasa antes de que [[Dawid|Dāwid]] haga venir a su casa a la mujer de [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] (*2 Samuel* 11:27).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo usa casi siempre, doce de las catorce veces, para (*ʾévèl* / אֵבֶל | *penthos* / πένθος), el duelo. Es el tiempo que pasa antes de que [[Dawid|Dāwid]] haga venir a su casa a la mujer de [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] (*2 Samuel* 11:27).
 
 ### La que no lo verá
 

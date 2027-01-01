@@ -1,4 +1,4 @@
-# ʾĂvīřām, hijo de Ḥīʾél
+# ʾĂvīřām, hijo de ḤīʾÉl
 
 ## Pronunciación
 
@@ -15,13 +15,13 @@
 
 ## El primogénito de Yəřīḥoh
 
-[[Ḥiʾel|Ḥīʾél]] reconstruye la ciudad de [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām es su hijo mayor. «*Al precio de ʾĂvīřām, su primogénito, puso sus cimientos*» (*1 Reyes* 16:34).
+[[Ḥiʾel|ḤīʾÉl]] reconstruye la ciudad de [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām es su hijo mayor. «*Al precio de ʾĂvīřām, su primogénito, puso sus cimientos*» (*1 Reyes* 16:34).
 
 El muchacho muere, pues, al comienzo de las obras. ¿Fue un accidente, una enfermedad? ¿Lo mataron para la obra? El texto no lo dice. Solo recuerda una palabra antigua de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que lo había anunciado.
 
 ## Ver también
 
-Su casa: [[Ḥiʾel|Ḥīʾél]], su padre.
+Su casa: [[Ḥiʾel|ḤīʾÉl]], su padre.
 
 Su hermano: [[Seguv-fils-de-Ḥiʾel|Səgūv]].
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אֲבִירָם
 
 Varias personas llevan este nombre; el número 48 es el de todas ellas.
+
+Nature : personne

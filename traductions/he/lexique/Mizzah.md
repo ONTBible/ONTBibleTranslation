@@ -38,3 +38,5 @@
 ## Source
 
 4199 · מִזָּה
+
+Nature : personne

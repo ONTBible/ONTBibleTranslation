@@ -15,13 +15,13 @@
 
 ## 看着儿子们离开的人
 
-Yəřoḥām（耶啰海¯姆）是 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）人。他有两个儿子，[[Yoʿeʾlah|Yōʿéʾlāh]]（约¯蔼′拉¯°）和 [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]]（泽瓦德雅¯°），两个都到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）去投奔 [[Dawid|Dāwid]]（达¯威德）了（*历代志上* 12:8 (12:7)）。这队人的名字，写到他们就完了。
+Yəřoḥām（耶啰海¯姆）是 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）人。他有两个儿子，[[Yoʿeʾlah|Yōʿéʾlāh]]（约¯蔼′拉¯°）和 [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]]（泽瓦德雅¯°），两个都到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）去投奔 [[Dawid|Dāwid]]（达¯威德）了（*历代志上* 12:8 (12:7)）。这队人的名字，写到他们就完了。
 
-[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的山地里有一座 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）城（*约书亚记* 15:58）。可是这队人是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人。所以也许是另一个地方。还有一位父亲也叫这个名字，[[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]]（耶啰海¯姆），他是 [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）的祖父。
+[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的山地里有一座 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）城（*约书亚记* 15:58）。可是这队人是 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人。所以也许是另一个地方。还有一位父亲也叫这个名字，[[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]]（耶啰海¯姆），他是 [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）的祖父。
 
 ## 另见
 
-儿女：[[Yoʿeʾlah|Yōʿéʾlāh]]（约¯蔼′拉¯°）和 [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]]（泽瓦德雅¯°）。
+儿女：[[Yoʿeʾlah|Yōʿéʾlāh]]（约¯蔼′拉¯°）和 [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]]（泽瓦德雅¯°）。
 
 ## 同名的人
 
@@ -29,10 +29,10 @@ Yəřoḥām（耶啰海¯姆）是 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多
 
 - [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām（耶啰海¯姆），PəlalYāh（珀拉勒雅¯°）的儿子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），YivnəYāh（易弗讷雅¯°）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@ Yəřoḥām（耶啰海¯姆）是 [[Gedor-ville-de-Yehudah|Gədōř]]（葛多
 — · יְרֹחָם
 
 叫这个名字的不止一个人；编号 3395 是他们共用的。
+
+Nature : personne

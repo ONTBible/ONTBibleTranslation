@@ -41,3 +41,5 @@ La tribu de la ciudad: [[Gad-fils-de-Yaʿaqov|Gād]].
 ## Source
 
 6829 · צָפוֹן
+
+Nature : lieu

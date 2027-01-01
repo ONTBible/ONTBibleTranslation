@@ -17,7 +17,7 @@ Dahinter kann ==eine Hoffnung oder eine Furcht== stehen. Auf [[Melite|Melitē]] 
 
 ### Auf jemanden warten
 
-Das Volk wartet auf [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und wundert sich, dass er so lange im Tempel bleibt (*Lukas* 1:21). [[Kornelios|Kornēlios]] wartet auf [[Kefaʾ|Kéfāʾ]] und seine Begleiter und hat schon seine Verwandten und Freunde versammelt (*Apostelgeschichte* 10:24).
+Das Volk wartet auf [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und wundert sich, dass er so lange im Tempel bleibt (*Lukas* 1:21). [[Kornelios|Kornēlios]] wartet auf [[Kefaʾ|Kéfāʾ]] und seine Begleiter und hat schon seine Verwandten und Freunde versammelt (*Apostelgeschichte* 10:24).
 
 Aus dem Gefängnis lässt [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragen: „*Bist du der, der kommt, oder* prosdokōmen *wir einen anderen?*“ (*Matthäus* 11:3).
 

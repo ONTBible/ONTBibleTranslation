@@ -1,4 +1,4 @@
-# Řəfāyāh, hijo de Yishʿī
+# ŘəfāYāh, hijo de Yishʿī
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Řəfāyāh* / רְפָיָה). El nombre significa «Yāh ha curado». *Yāh* es una forma corta de **YHWH**, y *řāfāʾ* significa curar.
+(*ŘəfāYāh* / רְפָיָה). El nombre significa «Yāh ha curado». *Yāh* es una forma corta de **YHWH**, y *řāfāʾ* significa curar.
 
 ## Instalados «hasta el día de hoy»
 
-Řəfāyāh es el tercero de los cuatro hermanos que mandan a quinientos hombres de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:42).
+ŘəfāYāh es el tercero de los cuatro hermanos que mandan a quinientos hombres de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:42).
 
 No hacen una simple incursión. Después de derrotar a la gente de [[ʿAmaleq|ʿĂmāléq]], se quedan: «*habitaron allí hasta el día de hoy*» (*1 Crónicas* 4:43). «El día de hoy» es aquel en que se escribieron estas líneas. Unas familias de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivían, pues, todavía en la montaña de [[Seʿir|Séʿīř]].
 
@@ -22,15 +22,15 @@ No hacen una simple incursión. Después de derrotar a la gente de [[ʿAmaleq|ʿ
 
 Su casa: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], su padre.
 
-Sus hermanos: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] y [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Sus hermanos: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]] y [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendiente de Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, hijo de Tōlāʿ]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, hijo de Ḥūř]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendiente de Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, hijo de Tōlāʿ]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, hijo de Ḥūř]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · רְפָיָה
 
 Varias personas llevan este nombre; el número 7509 es el de todas ellas.
+
+Nature : personne

@@ -28,3 +28,5 @@ The king asks them what the law says (*Esther* 1:15). We would expect an answer 
 ## Source
 
 3771 · כַּרְשְׁנָא
+
+Nature : personne

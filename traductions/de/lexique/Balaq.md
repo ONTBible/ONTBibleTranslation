@@ -14,7 +14,7 @@ Sein Vater heißt [[Tsippor|Tsippōř]] — ==der Vogel==.
 
 ## Ein König, der Angst hat
 
-Er ist **mèlèkh** von [[Mōʾāv]] „*zu jener Zeit*“ (*Numeri* 22:4). [[Yisřāʾél]] lagert in den Ebenen, gegenüber von [[Yeriḥo|Yəřīḥō]]. [[Moʾav|Mōʾāv]] hat gesehen, was den [[ʾĔmořī]] geschehen ist, und der Text sagt es mit zwei Verben der Angst: [[Moʾav|Mōʾāv]] ==erschrickt==, [[Moʾav|Mōʾāv]] ==wird es übel== vor diesem Volk (22:3). Und das Bild kommt von [[Moʾav|Mōʾāv]] selbst, der zu den Ältesten von [[Midyan|Midyān]] sagt: „*Jetzt wird dieser* **qāhāl** *alles abfressen, was um uns herum ist, wie das Rind das Gras des Feldes abfrisst*“ (22:4).
+Er ist **mèlèkh** von [[Mōʾāv]] „*zu jener Zeit*“ (*Numeri* 22:4). [[YisřāʾÉl]] lagert in den Ebenen, gegenüber von [[Yeriḥo|Yəřīḥō]]. [[Moʾav|Mōʾāv]] hat gesehen, was den [[ʾĔmořī]] geschehen ist, und der Text sagt es mit zwei Verben der Angst: [[Moʾav|Mōʾāv]] ==erschrickt==, [[Moʾav|Mōʾāv]] ==wird es übel== vor diesem Volk (22:3). Und das Bild kommt von [[Moʾav|Mōʾāv]] selbst, der zu den Ältesten von [[Midyan|Midyān]] sagt: „*Jetzt wird dieser* **qāhāl** *alles abfressen, was um uns herum ist, wie das Rind das Gras des Feldes abfrisst*“ (22:4).
 
 Bālāq stellt nicht zuerst ein Heer auf. ==Er sucht ein Wort.==
 
@@ -22,7 +22,7 @@ Bālāq stellt nicht zuerst ein Heer auf. ==Er sucht ein Wort.==
 
 Er lässt [[Bilʿām]] von weit her holen, und er will ihn bezahlen — „*er hat gegen dich [[Bilʿam|Bilʿām]] gemietet*“, wird *Deuteronomium* 23:5 (23:4) sagen. Seine Botschaft ist kurz: „*Komm, schlage mir dieses Volk, denn es ist stärker als ich*“ (22:6). Und als [[Bilʿam|Bilʿām]] auf sich warten lässt, wundert er sich: „*Kann ich dich denn nicht ehren?*“ (22:37). Das Verb ist *kabbéd* — ==Gewicht geben==, von der Wurzel der **kāvōd**.
 
-Er führt ihn auf drei Höhen, von denen man das Lager sieht: Bamot-[[Baʿal]], dann das Feld der Späher ==auf dem Gipfel des [[Pisgah]]==, dann den Gipfel des [[Peʿor|Pəʿōř]]. Auf jeder sieben Altäre, ein Stier und ein Widder auf jedem Altar (*Numeri* 22:41; 23:14, 28). *Deuteronomium* 34:1 nennt denselben Gipfel: den [[Nevo|Nəvō]], „*auf dem Gipfel des [[Pisgah]]*“. ==Von dort, von wo aus Bālāq [[Yisraʾel|Yisřāʾél]] vernichten lassen wollte, wird [[Mosheh|Moshèh]] das Land sehen, das [[Yisraʾel|Yisřāʾél]] gegeben wird.==
+Er führt ihn auf drei Höhen, von denen man das Lager sieht: Bamot-[[Baʿal]], dann das Feld der Späher ==auf dem Gipfel des [[Pisgah]]==, dann den Gipfel des [[Peʿor|Pəʿōř]]. Auf jeder sieben Altäre, ein Stier und ein Widder auf jedem Altar (*Numeri* 22:41; 23:14, 28). *Deuteronomium* 34:1 nennt denselben Gipfel: den [[Nevo|Nəvō]], „*auf dem Gipfel des [[Pisgah]]*“. ==Von dort, von wo aus Bālāq [[Yisraʾel|YisřāʾÉl]] vernichten lassen wollte, wird [[Mosheh|Moshèh]] das Land sehen, das [[Yisraʾel|YisřāʾÉl]] gegeben wird.==
 
 ## Was er bekommt
 
@@ -32,9 +32,9 @@ Dreimal stattet [[Bilʿam|Bilʿām]] aus, statt zu schlagen. Bālāq braust auf:
 
 ## Wie das Korpus sich daran erinnert
 
-*Josua* 24:9 sagt, dass er „*aufstand und gegen [[Yisraʾel|Yisřāʾél]] Krieg führte*“ — durch [[Bilʿam|Bilʿām]]. *Richter* 11:25 fragt dagegen, durch den Mund von [[Yiftaḥ|Yiftāḥ]]: „*Hat er jemals gegen [[Yisraʾel|Yisřāʾél]] gekämpft?*“ ==Die beiden Erinnerungen bleiben nebeneinander stehen==, und der Text bringt sie nicht in Einklang.
+*Josua* 24:9 sagt, dass er „*aufstand und gegen [[Yisraʾel|YisřāʾÉl]] Krieg führte*“ — durch [[Bilʿam|Bilʿām]]. *Richter* 11:25 fragt dagegen, durch den Mund von [[Yiftaḥ|Yiftāḥ]]: „*Hat er jemals gegen [[Yisraʾel|YisřāʾÉl]] gekämpft?*“ ==Die beiden Erinnerungen bleiben nebeneinander stehen==, und der Text bringt sie nicht in Einklang.
 
-*Micha* 6:5 — „*Mein Volk, erinnere dich, was Bālāq, **mèlèkh** von [[Moʾav|Mōʾāv]], beschlossen hatte und was [[Bilʿam|Bilʿām]] ihm antwortete*“. Das Verb, *yāʿats*, ist das der **ʿétsāh**, des gefassten Beschlusses. Und *Offenbarung* 2:14 erinnert an die Lehre von [[Bilʿam|Bilʿām]], „*der Bālāq lehrte, den Söhnen von [[Yisraʾel|Yisřāʾél]] einen Stolperstein in den Weg zu legen*“.
+*Micha* 6:5 — „*Mein Volk, erinnere dich, was Bālāq, **mèlèkh** von [[Moʾav|Mōʾāv]], beschlossen hatte und was [[Bilʿam|Bilʿām]] ihm antwortete*“. Das Verb, *yāʿats*, ist das der **ʿétsāh**, des gefassten Beschlusses. Und *Offenbarung* 2:14 erinnert an die Lehre von [[Bilʿam|Bilʿām]], „*der Bālāq lehrte, den Söhnen von [[Yisraʾel|YisřāʾÉl]] einen Stolperstein in den Weg zu legen*“.
 
 ## Auf Griechisch
 
@@ -44,7 +44,7 @@ Das Neue Testament nennt ihn (*Balak* / Βαλάκ), nur ein einziges Mal, in *O
 
 ## Siehe auch
 
-Der, den er bezahlt: [[Bilʿām]]. Die, die er vernichten lassen will: [[Yisřāʾél]]. Sein Land: [[Mōʾāv]].
+Der, den er bezahlt: [[Bilʿām]]. Die, die er vernichten lassen will: [[YisřāʾÉl]]. Sein Land: [[Mōʾāv]].
 
 Der gemeinsame Gipfel: [[Nevo|Nəvō]].
 
@@ -61,3 +61,5 @@ Der gemeinsame Gipfel: [[Nevo|Nəvō]].
 
 1111 · בָּלָק
 G904 · Βαλάκ
+
+Nature : personne

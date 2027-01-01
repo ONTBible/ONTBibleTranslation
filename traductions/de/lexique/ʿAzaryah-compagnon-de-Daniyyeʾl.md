@@ -1,4 +1,4 @@
-# ʿĂzařyāh, Gefährte von Dāniyyéʾl
+# ʿĂzařYāh, Gefährte von DāniyyÉʾl
 
 ## Aussprache
 
@@ -10,19 +10,19 @@
 
 ## Der **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Der Name bedeutet „Yāh hat geholfen“. *Yāh* ist eine Kurzform von **YHWH**. In [[Bavel|Bāvèl]] wird man ihn ʿĂvéd Nəgō nennen. Im ersten Wort hört man „Diener“.
+(*ʿĂzařYāh* / עֲזַרְיָה). Der Name bedeutet „Yāh hat geholfen“. *Yāh* ist eine Kurzform von **YHWH**. In [[Bavel|Bāvèl]] wird man ihn ʿĂvéd Nəgō nennen. Im ersten Wort hört man „Diener“.
 
 ## Ein geänderter Name
 
-ʿĂzařyāh ist ein Junge aus [[Yehudah|Yəhūdāh]]. Der König [[Nevukhadnettsar|Nəvūkhadnètstsař]] hat [[Yerushalayim|Yəřūshālayim]] eingenommen und junge Leute aus gutem Haus wegbringen lassen. Man wird sie drei Jahre ausbilden, dann werden sie im Palast dienen.
+ʿĂzařYāh ist ein Junge aus [[Yehudah|Yəhūdāh]]. Der König [[Nevukhadnettsar|Nəvūkhadnètstsař]] hat [[Yerushalayim|Yəřūshālayim]] eingenommen und junge Leute aus gutem Haus wegbringen lassen. Man wird sie drei Jahre ausbilden, dann werden sie im Palast dienen.
 
-Sie sind vier Freunde: [[Daniyyeʾl|Dāniyyéʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] und ʿĂzařyāh (*Daniel* 1:6). Der Oberste der Diener ersetzt als Erstes ihre Namen. Der von ʿĂzařyāh sprach von **YHWH**. Der neue spricht nicht mehr von ihm (*Daniel* 1:7).
+Sie sind vier Freunde: [[Daniyyeʾl|DāniyyÉʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]] und ʿĂzařYāh (*Daniel* 1:6). Der Oberste der Diener ersetzt als Erstes ihre Namen. Der von ʿĂzařYāh sprach von **YHWH**. Der neue spricht nicht mehr von ihm (*Daniel* 1:7).
 
 ## Eine Nacht, um ihren Kopf zu retten
 
 Der König hat einen Traum, der ihn erschreckt. Er verlangt, dass seine Gelehrten ihn erraten. Sie können es nicht, und er befiehlt, alle Gelehrten von [[Bavel|Bāvèl]] zu töten. Die vier Freunde gehören dazu.
 
-[[Daniyyeʾl|Dāniyyéʾl]] geht nach Hause und verständigt seine drei Gefährten. Er bittet sie, mit ihm den Gott des Himmels anzuflehen (*Daniel* 2:17-18). Die Antwort kommt in der Nacht. [[Daniyyeʾl|Dāniyyéʾl]] erreicht danach, dass seinen Freunden die Angelegenheiten der Provinz [[Bavel|Bāvèl]] übertragen werden (*Daniel* 2:49).
+[[Daniyyeʾl|DāniyyÉʾl]] geht nach Hause und verständigt seine drei Gefährten. Er bittet sie, mit ihm den Gott des Himmels anzuflehen (*Daniel* 2:17-18). Die Antwort kommt in der Nacht. [[Daniyyeʾl|DāniyyÉʾl]] erreicht danach, dass seinen Freunden die Angelegenheiten der Provinz [[Bavel|Bāvèl]] übertragen werden (*Daniel* 2:49).
 
 ## Die goldene Statue
 
@@ -42,16 +42,16 @@ Der Mann, dessen Name „**YHWH** hat geholfen“ sagte, kehrt zu seiner Arbeit 
 
 Zehn weitere Personen tragen ihn.
 
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, Sohn von ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, Sohn von ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, Sohn von Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, Sohn von Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, Sohn von Yəhōshāfāt, als Erster genannt]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, Sohn von Yəhōshāfāt, als Vierter genannt]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, Sohn von Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, der neben seinem Haus baut]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, der die tōřāh erklärt]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, der mit Zəřubbāvèl zurückkehrt]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, Sohn von ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, Sohn von ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, Sohn von Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, Sohn von Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, Sohn von Yəhōshāfāt, als Erster genannt]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, Sohn von Yəhōshāfāt, als Vierter genannt]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, Sohn von ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, der neben seinem Haus baut]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, der die tōřāh erklärt]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, der mit Zəřubbāvèl zurückkehrt]]
 
 ## Woher wir das wissen
 
@@ -65,3 +65,5 @@ Zehn weitere Personen tragen ihn.
 — · עֲזַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5838 gehört ihnen allen.
+
+Nature : personne

@@ -57,3 +57,5 @@ Zehn weitere Personen tragen ihn.
 G1663 · Ἐλιέζερ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

@@ -27,3 +27,5 @@
 ## Source
 
 5933 · עַלְוָה
+
+Nature : personne

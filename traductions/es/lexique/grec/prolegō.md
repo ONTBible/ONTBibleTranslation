@@ -23,7 +23,7 @@ A veces, «antes» solo quiere decir «más arriba», o «ya». «*Lo he* proeir
 
 ### La Escritura
 
-También la Escritura habló de antemano. [[Kefaʾ|Kéfāʾ]] cita lo que «*la* **Řūaḥ ha-Qodèsh** proeipe *por boca de* [[Dawid|Dāwid]]» (*Hechos de los Apóstoles* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] dice lo mismo: «*como lo ha* proeirēken [[Yeshaʿyahu|Yəshaʿyāhū]]» (*Romanos* 9:29).
+También la Escritura habló de antemano. [[Kefaʾ|Kéfāʾ]] cita lo que «*la* **Řūaḥ ha-Qodèsh** proeipe *por boca de* [[Dawid|Dāwid]]» (*Hechos de los Apóstoles* 1:16). [[Shaʾul-de-Tarsos|Shāʾūl]] dice lo mismo: «*como lo ha* proeirēken [[Yeshaʿyahu|YəshaʿYāhū]]» (*Romanos* 9:29).
 
 ## Cómo lo sabemos
 

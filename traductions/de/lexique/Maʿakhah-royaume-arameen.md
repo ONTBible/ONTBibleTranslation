@@ -20,7 +20,7 @@ Das ist ein kleines Königreich von [[ʾAram|ʾĂřām]], am Fuß des [[Ḥermon
 
 ## Ein Königreich, das mittendrin geblieben ist
 
-Lange vorher hatte [[Yisraʾel|Yisřāʾél]] das Land rings um Maʿăkhāh eingenommen. Aber die Leute dort hatte es nicht vertrieben. Das Königreich [[Geshur|Gəshūř]] und das von Maʿăkhāh, sagt der Text, wohnen „*mitten in* [[Yisraʾel|Yisřāʾél]] *bis auf diesen Tag*“ (*Josua* 13:13).
+Lange vorher hatte [[Yisraʾel|YisřāʾÉl]] das Land rings um Maʿăkhāh eingenommen. Aber die Leute dort hatte es nicht vertrieben. Das Königreich [[Geshur|Gəshūř]] und das von Maʿăkhāh, sagt der Text, wohnen „*mitten in* [[Yisraʾel|YisřāʾÉl]] *bis auf diesen Tag*“ (*Josua* 13:13).
 
 Einen Mann aus Maʿăkhāh nennt man „den Maʿăkhāthī“. Einer der Krieger von [[Dawid|Dāwid]] kommt aus einer Familie von dort (*2. Samuel* 23:34).
 
@@ -39,3 +39,5 @@ Das Volk: [[ʾAram|ʾĂřām]]. Das Nachbarkönigreich: [[Geshur|Gəshūř]]. De
 — · מַעֲכָה
 
 Die Nummer 4601 gehört auch zu den Personen, die diesen Namen tragen.
+
+Nature : lieu

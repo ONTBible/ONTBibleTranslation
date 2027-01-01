@@ -1,4 +1,4 @@
-# ʾĂvīḥayil, father of Tsūřīʾél
+# ʾĂvīḥayil, father of TsūřīʾÉl
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## A name for a man and for a woman
 
-ʾĂvīḥayil is from the tribe of [[Lewi|Léwī]], in the branch of [[Merari|Məřāřī]]. A single verse names him, because his son [[Tsuriʾel|Tsūřīʾél]] leads this whole branch in the time of [[Mosheh|Moshèh]] (*Numbers* 3:35).
+ʾĂvīḥayil is from the tribe of [[Lewi|Léwī]], in the branch of [[Merari|Məřāřī]]. A single verse names him, because his son [[Tsuriʾel|TsūřīʾÉl]] leads this whole branch in the time of [[Mosheh|Moshèh]] (*Numbers* 3:35).
 
 The name was used for men and for women. Four other people bear it in the Bible. Among them are the father of [[ʾEster|ʾÈstéř]] (*Esther* 2:15) and a woman of the house of [[Dawid|Dāwid]], in the story of the marriages of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chronicles* 11:18).
 
 ## See also
 
-Son: [[Tsuriʾel|Tsūřīʾél]].
+Son: [[Tsuriʾel|TsūřīʾÉl]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ Four other people bear it.
 — · אֲבִיחַיִל
 
 Several people bear this name; the number 32 belongs to all of them.
+
+Nature : personne

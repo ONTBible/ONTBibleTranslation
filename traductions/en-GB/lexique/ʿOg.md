@@ -26,7 +26,7 @@ The word *ʿèřès* is the couch one sleeps on. Some see in it ==a tomb==: the 
 
 ## The battle, and the memory
 
-ʿŌg goes out with all his people to meet [[Yisraʾel|Yisřāʾél]], at [[ʾÈdřèʿī]]. And **YHWH** says to [[Mosheh|Moshèh]]: “*do not fear him, for I have given him over into your hand*” (*Numbers* 21:34). They strike him, him, his sons and all his people, ==without leaving him one survivor==. The sixty cities of his **mamlākhāh**, with their high ramparts, are taken (*Deuteronomy* 3:3-5).
+ʿŌg goes out with all his people to meet [[Yisraʾel|YisřāʾÉl]], at [[ʾÈdřèʿī]]. And **YHWH** says to [[Mosheh|Moshèh]]: “*do not fear him, for I have given him over into your hand*” (*Numbers* 21:34). They strike him, him, his sons and all his people, ==without leaving him one survivor==. The sixty cities of his **mamlākhāh**, with their high ramparts, are taken (*Deuteronomy* 3:3-5).
 
 Then the name becomes ==a refrain==. [[Siḥon|Sīḥōn]] and ʿŌg, almost always together, are both counted among the [[ʾĔmořī]]: [[Řāḥāv]] cites them at [[Yeriḥo|Yəřīḥō]] to say what the land has heard (*Joshua* 2:10), the people of [[Givʿon|Givʿōn]] to explain their fear (*Joshua* 9:10). And praise keeps them: “*and ʿŌg,* **mèlèkh** *of [[Bashan|Bāshān]] — for* **lə-ʿolām** *is his* **ḥèsèd**” (*Psalms* 136:20).
 
@@ -57,3 +57,5 @@ Those who remember him: [[Řāḥāv]]. The steward who will govern his former l
 ## Source
 
 5747 · עוֹג
+
+Nature : personne

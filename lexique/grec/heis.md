@@ -19,7 +19,7 @@ Il compte, et il isole. « hen *iota ou* mia *corne de lettre ne passera pas de
 
 L'hébreu dit (**ʾèḥād** / אֶחָד | *heis* / εἷς). Dans la Septante, la traduction grecque de la Bible hébraïque, les deux se répondent 437 fois sur 464 emplois comparés. Sous le « un » grec de ces pages, il y a presque toujours **ʾèḥād**.
 
-Or l'**ʾèḥād** peut réunir. L'**ʾīsh** et son **ʾishshāh** deviennent **bāsāř** **ʾèḥād** (*Genèse* 2:24), ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] redit en grec : « *ils ne sont plus deux, mais* **bāsāř** mia » (*Matthieu* 19:6). Quand un scribe lui demande le premier des commandements, il cite la phrase qui commence par « Écoute » : « **YHWH** *notre* **ʾĔlohīm**, **YHWH** *est* heis » (*Marc* 12:29).
+Or l'**ʾèḥād** peut réunir. L'**ʾīsh** et sa **ʾishshāh** deviennent **bāsāř** **ʾèḥād** (*Genèse* 2:24), ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] redit en grec : « *ils ne sont plus deux, mais* **bāsāř** mia » (*Matthieu* 19:6). Quand un scribe lui demande le premier des commandements, il cite la phrase qui commence par « Écoute » : « **YHWH** *notre* **ʾĔlohīm**, **YHWH** *est* heis » (*Marc* 12:29).
 
 ### Un, au neutre
 

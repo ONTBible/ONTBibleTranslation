@@ -16,7 +16,7 @@
 
 ## 止まった貢ぎ物
 
-Shalmanʾèsèř（シャㇽ゚マンエセㇽ）は、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の**mèlèkh**（メレ゚ッㇸ）です。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（ホーシェーァʿ）に向かって攻め上ります。[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（ホーシェーァʿ）は彼のしもべとなり、貢ぎ物を納めます（*列王記下* 17:3）。ある年、貢ぎ物が来ません。[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（ホーシェーァʿ）が、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）に助けを求めたと知り、彼を閉じ込めさせます。
+Shalmanʾèsèř（シャㇽ゚マンエセㇽ）は、[[ʾAssur|ʾAshshūř]]（アッシューㇽ）の**mèlèkh**（メレ゚ッㇸ）です。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（ホーシェーァʿ）に向かって攻め上ります。[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（ホーシェーァʿ）は彼のしもべとなり、貢ぎ物を納めます（*列王記下* 17:3）。ある年、貢ぎ物が来ません。[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]（ホーシェーァʿ）が、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）に助けを求めたと知り、彼を閉じ込めさせます。
 
 ## Shoməřōn（ショメ˘ローン）の前で三年
 
@@ -33,3 +33,5 @@ Shalmanʾèsèř（シャㇽ゚マンエセㇽ）は、[[ʾAssur|ʾAshshūř]]�
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

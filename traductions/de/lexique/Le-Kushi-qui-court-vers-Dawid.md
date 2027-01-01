@@ -21,3 +21,5 @@ Er antwortet behutsam: „*Mögen deine Feinde sein wie dieser junge Mann*“ (*
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

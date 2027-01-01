@@ -4,7 +4,7 @@
 
 Viene de [[Yehudah|Yəhūdāh]]. El relato lo llama «el hombre de **ʾĔlohīm**» y no da su nombre. En [[Bet-ʾEl|Béth-ʾÉl]], el rey [[Yarovʿam|Yāřovʿām]] está de pie cerca del altar que ha mandado construir.
 
-El hombre no le habla al rey. Le habla a la piedra: «*¡Altar, altar!*» (*1 Reyes* 13:2). Un día nacerá un hijo en la casa de [[Dawid|Dāwid]], y sobre ti se quemarán huesos humanos. Dice incluso su nombre: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+El hombre no le habla al rey. Le habla a la piedra: «*¡Altar, altar!*» (*1 Reyes* 13:2). Un día nacerá un hijo en la casa de [[Dawid|Dāwid]], y sobre ti se quemarán huesos humanos. Dice incluso su nombre: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 El rey extiende la mano para hacerlo detener. Su mano se seca, y ya no puede recogerla. El altar se parte. El rey le pide entonces que ore por él. El hombre ora, y la mano se cura.
 
@@ -24,7 +24,7 @@ El anciano viene a buscarlo, lo llora y lo pone en su propia tumba: «*¡Ay, her
 
 ## Muchos reinados después
 
-El rey [[Yoʾshiyyahu|Yoʾshiyyāhū]] nace, como él había dicho. Destruye el altar de [[Bet-ʾEl|Béth-ʾÉl]] y quema en él los huesos de las tumbas vecinas. Luego ve un monumento y pregunta qué es. Es la tumba del hombre venido de [[Yehudah|Yəhūdāh]], responde la gente, el que había anunciado todo eso. «*Déjenlo, que nadie mueva sus huesos*» (*2 Reyes* 23:18).
+El rey [[Yoʾshiyyahu|YoʾshiYYāhū]] nace, como él había dicho. Destruye el altar de [[Bet-ʾEl|Béth-ʾÉl]] y quema en él los huesos de las tumbas vecinas. Luego ve un monumento y pregunta qué es. Es la tumba del hombre venido de [[Yehudah|Yəhūdāh]], responde la gente, el que había anunciado todo eso. «*Déjenlo, que nadie mueva sus huesos*» (*2 Reyes* 23:18).
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ El rey [[Yoʾshiyyahu|Yoʾshiyyāhū]] nace, como él había dicho. Destruye el 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bèřèkhyāh, Sohn von Məshézavʾél
+# BèřèkhYāh, Sohn von MəshézavʾÉl
 
 ## Aussprache
 
@@ -10,19 +10,19 @@
 
 ## Der **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) bedeutet „Yāh segnet“. Yāh ist eine Kurzform von **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) bedeutet „Yāh segnet“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Dreimal genannt, immer wegen seines Sohnes
 
-Man liest den Namen von Bèřèkhyāh nur neben dem seines Sohnes, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Als [[Meshullam-fils-de-Berekhyah|Məshullām]] die Mauer von [[Yerushalayim|Yəřūshālayim]] nahe beim Fischtor ausbessert, ist er „*Sohn von Bèřèkhyāh, Sohn von [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]*“ (*Nehemia* 3:4). Als er einen anderen Teil ausbessert, vor seiner eigenen Kammer, ist er wieder „*Sohn von Bèřèkhyāh*“ (*Nehemia* 3:30).
+Man liest den Namen von BèřèkhYāh nur neben dem seines Sohnes, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Als [[Meshullam-fils-de-Berekhyah|Məshullām]] die Mauer von [[Yerushalayim|Yəřūshālayim]] nahe beim Fischtor ausbessert, ist er „*Sohn von BèřèkhYāh, Sohn von [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]*“ (*Nehemia* 3:4). Als er einen anderen Teil ausbessert, vor seiner eigenen Kammer, ist er wieder „*Sohn von BèřèkhYāh*“ (*Nehemia* 3:30).
 
 ## Eine Enkelin, verheiratet beim Gegner
 
-Beim dritten Mal geht es um eine Heirat. Die Tochter von [[Meshullam-fils-de-Berekhyah|Məshullām]] hat [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] geheiratet, den Sohn von [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemia* 6:18). [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] aber versucht, die Bauarbeiten aufzuhalten. Die Enkelin von Bèřèkhyāh lebt also in der Familie eines Mannes, den ihr Vater auf der Mauer gegen sich hat. Das Buch sagt nicht, ob Bèřèkhyāh zu dieser Zeit noch lebte.
+Beim dritten Mal geht es um eine Heirat. Die Tochter von [[Meshullam-fils-de-Berekhyah|Məshullām]] hat [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] geheiratet, den Sohn von [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Nehemia* 6:18). [[Toviyyah-l-ʿAmmoni|TōviYYāh]] aber versucht, die Bauarbeiten aufzuhalten. Die Enkelin von BèřèkhYāh lebt also in der Familie eines Mannes, den ihr Vater auf der Mauer gegen sich hat. Das Buch sagt nicht, ob BèřèkhYāh zu dieser Zeit noch lebte.
 
 ## Siehe auch
 
-Das Haus: [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]], der Vater.
+Das Haus: [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]], der Vater.
 
 Der Sohn: [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
@@ -30,9 +30,9 @@ Der Sohn: [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
 Drei weitere Personen tragen ihn.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, Sohn von ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, Sohn von Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, Sohn von ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, Sohn von ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, Sohn von Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, Sohn von ʿIddōʾ]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Drei weitere Personen tragen ihn.
 — · בֶּרֶכְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1296 gehört ihnen allen.
+
+Nature : personne

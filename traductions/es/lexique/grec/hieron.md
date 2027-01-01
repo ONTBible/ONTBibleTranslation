@@ -14,7 +14,7 @@
 
 Se entra en él por unas puertas, se camina, se enseña, se venden animales. El (*hieron* / ἱερόν) es el lugar consagrado entero, con sus patios. La palabra es el adjetivo *hieros*, «consagrado», convertido en nombre.
 
-El griego del Nuevo Testamento tiene una segunda palabra, *naos*, para el edificio del santuario. En español se suele decir «templo» para los dos, y uno se pierde. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] entra en el *naos* a quemar el incienso, y el pueblo se queda fuera (*Lucas* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], en cambio, «*entró en el* hieron *y echó fuera a todos los que vendían y compraban en el* hierō» (*Mateo* 21:12). Las mesas y los asientos de los vendedores están, pues, en el recinto, no en el santuario.
+El griego del Nuevo Testamento tiene una segunda palabra, *naos*, para el edificio del santuario. En español se suele decir «templo» para los dos, y uno se pierde. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] entra en el *naos* a quemar el incienso, y el pueblo se queda fuera (*Lucas* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], en cambio, «*entró en el* hieron *y echó fuera a todos los que vendían y compraban en el* hierō» (*Mateo* 21:12). Las mesas y los asientos de los vendedores están, pues, en el recinto, no en el santuario.
 
 ### Allí se enseña, allí se ora
 

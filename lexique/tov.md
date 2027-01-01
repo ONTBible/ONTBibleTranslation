@@ -33,6 +33,10 @@ En français, « le bien » fait aussitôt penser à la morale. En hébreu, le
 
 Son contraire est **řaʿ**, qui suit le même chemin : de la figue immangeable jusqu'au crime.
 
+## Le pluriel
+
+Au pluriel : **tōvīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'adjectif et le nom y paraissent environ 500 fois.

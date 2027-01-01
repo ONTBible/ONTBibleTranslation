@@ -15,7 +15,7 @@ Un nombre, un terreno, un rebaño: se escriben en una lista, y detrás vendrá e
 
 Así se fecha un nacimiento: «*esta fue la primera* apografē*, cuando* [[Kurenios|Kurēnios]] *gobernaba Siria*» (*Lucas* 2:2).
 
-En *Hechos de los Apóstoles*, [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] le recuerda al consejo que «*en los días de la* apografē» se levantó [[Yehudah-de-Galil|Yəhūdāh de Gālīl]] y arrastró gente tras de sí. Pereció, y sus partidarios fueron dispersados (*Hechos de los Apóstoles* 5:37).
+En *Hechos de los Apóstoles*, [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] le recuerda al consejo que «*en los días de la* apografē» se levantó [[Yehudah-de-Galil|Yəhūdāh de Gālīl]] y arrastró gente tras de sí. Pereció, y sus partidarios fueron dispersados (*Hechos de los Apóstoles* 5:37).
 
 ## Cómo lo sabemos
 

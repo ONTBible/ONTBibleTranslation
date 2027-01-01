@@ -13,7 +13,7 @@ Uno sube un escalón y queda un poco más alto. El (*bathmos* / βαθμός) es
 
 Una carta lo dice de los que han servido bien: «*adquieren para sí mismos un hermoso* bathmon, *y mucha seguridad*» (*1 Timoteo* 3:13). ¿Un rango más alto, o una posición firme? El versículo no lo precisa.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, corresponde cinco de las seis veces a (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), el escalón. Son, por ejemplo, los escalones en los que la sombra vuelve atrás, diez escalones, en tiempos de [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Reyes* 20:11).
+En la Septuaginta, la traducción griega de la Biblia hebrea, corresponde cinco de las seis veces a (*maʿălāh* / מַעֲלָה | *bathmos* / βαθμός), el escalón. Son, por ejemplo, los escalones en los que la sombra vuelve atrás, diez escalones, en tiempos de [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Reyes* 20:11).
 
 ## Cómo lo sabemos
 

@@ -15,7 +15,7 @@ Später kennt der griechische Geschichtsschreiber Herodot *Tibarener*, die dem K
 
 ## Zwei Namen, die zusammen gehen
 
-Tūvāl und [[Meshekh|Mèshèkh]] treten fast immer zu zweit auf: in der Völkertafel (*Genesis* 10:2), dann bei *Yəḥèzqéʾl*. Und Herodot, der Grieche war, nennt die Moscher und die Tibarener ebenfalls nebeneinander. ==Der hebräische Text und der griechische Geschichtsschreiber haben dieselben Nachbarn gesehen.==
+Tūvāl und [[Meshekh|Mèshèkh]] treten fast immer zu zweit auf: in der Völkertafel (*Genesis* 10:2), dann bei *YəḥèzqÉʾl*. Und Herodot, der Grieche war, nennt die Moscher und die Tibarener ebenfalls nebeneinander. ==Der hebräische Text und der griechische Geschichtsschreiber haben dieselben Nachbarn gesehen.==
 
 *Ezechiel* 27:13 zeigt sie auf dem Markt von [[Tsor|Tsoř]], zusammen mit [[Yawan|Yāwān]]. Sie tauschen dort Gegenstände aus Bronze und Menschen: Der Text sagt *nèfèsh ʾādām*, „eine **nèfèsh** von **ʾādām**“. In 32:26 liegen sie unter den Toten, sie, die die Lebenden zittern ließen. In 38:2 ziehen sie hinter [[Gog-du-pays-de-Magog|Gōg]] her.
 
@@ -40,3 +40,5 @@ Der Name, der ihm ähnelt, vor dem **mabbūl**: [[Tuval-Qayin|Tūval-Qayin]].
 ## Source
 
 8422 · תֻּבַל
+
+Nature : personne · peuple

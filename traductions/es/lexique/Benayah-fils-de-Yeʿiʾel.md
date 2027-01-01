@@ -1,4 +1,4 @@
-# Bənāyāh, hijo de Yəʿīʾél
+# BənāYāh, hijo de YəʿīʾÉl
 
 ## Pronunciación
 
@@ -9,30 +9,30 @@
 
 ## El **Shém**
 
-(*Bənāyāh* / בְּנָיָה) significa «Yāh ha construido». Yāh es una forma corta de **YHWH**.
+(*BənāYāh* / בְּנָיָה) significa «Yāh ha construido». Yāh es una forma corta de **YHWH**.
 
 ## El abuelo del que habla
 
 Un gran ejército marcha contra [[Yehudah|Yəhūdāh]]. Todo el pueblo está de pie delante del Templo, con las mujeres y los niños pequeños, y espera una respuesta de **YHWH**.
 
-Es un hombre de [[Lewi|Léwī]] quien la da: [[Yaḥaziʾel|Yaḥăzīʾél]], el nieto de Bənāyāh. Antes de referir sus palabras, el libro remonta su familia cuatro generaciones (*2 Crónicas* 20:14). Bənāyāh está en medio, entre su hijo [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] y su padre [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]]. No se sabe nada más de él.
+Es un hombre de [[Lewi|Léwī]] quien la da: [[Yaḥaziʾel|YaḥăzīʾÉl]], el nieto de BənāYāh. Antes de referir sus palabras, el libro remonta su familia cuatro generaciones (*2 Crónicas* 20:14). BənāYāh está en medio, entre su hijo [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū]] y su padre [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl]]. No se sabe nada más de él.
 
 ## Ver también
 
-Su casa: [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]], su padre.
+Su casa: [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl]], su padre.
 
-Su hijo: [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]].
+Su hijo: [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū]].
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[Benayah-de-Pirʿaton|Bənāyāh de Piřʿāthōn]]
-- [[Benayah-de-la-famille-de-Nevo|Bənāyāh de la familia de Nəvō]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh de la familia de Pařʿosh]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh de la familia de Paḥath Mōʾāv]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh de la segunda familia de Bānī]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh de la tribu de Shimʿōn]]
+- [[Benayah-de-Pirʿaton|BənāYāh de Piřʿāthōn]]
+- [[Benayah-de-la-famille-de-Nevo|BənāYāh de la familia de Nəvō]]
+- [[Benayah-de-la-famille-de-Parʿosh|BənāYāh de la familia de Pařʿosh]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|BənāYāh de la familia de Paḥath Mōʾāv]]
+- [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh de la segunda familia de Bānī]]
+- [[Benayah-de-la-tribu-de-Shimʿon|BənāYāh de la tribu de Shimʿōn]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras seis personas lo llevan.
 — · בְּנָיָה
 
 Varias personas llevan este nombre; el número 1141 es el de todas ellas.
+
+Nature : personne

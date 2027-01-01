@@ -1,4 +1,4 @@
-# Yəʿūʾél
+# YəʿūʾÉl
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Yəʿūʾél* / יְעוּאֵל). We do not know exactly what this name means. It ends with **ʾÉl**, a name of God.
+(*YəʿūʾÉl* / יְעוּאֵל). We do not know exactly what this name means. It ends with **ʾÉl**, a name of God.
 
 ## Six hundred and ninety people
 
-Yəʿūʾél is the head of a family of the tribe of [[Yehudah|Yəhūdāh]]. He descends from [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], one of the two twins that [[Tamar-belle-fille-de-Yehudah|Tāmāř]] had given to [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. The other twin is [[Perets-fils-de-Yehudah|Pèřèts]], and his descendants are named two verses earlier.
+YəʿūʾÉl is the head of a family of the tribe of [[Yehudah|Yəhūdāh]]. He descends from [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], one of the two twins that [[Tamar-belle-fille-de-Yehudah|Tāmāř]] had given to [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. The other twin is [[Perets-fils-de-Yehudah|Pèřèts]], and his descendants are named two verses earlier.
 
-Back from [[Bavel|Bāvèl]], Yəʿūʾél and his people settle at [[Yerushalayim|Yəřūshālayim]]: “*and their brothers, six hundred and ninety*” (*1 Chronicles* 9:6). A single name is enough for the text to stand for this whole group.
+Back from [[Bavel|Bāvèl]], YəʿūʾÉl and his people settle at [[Yerushalayim|Yəřūshālayim]]: “*and their brothers, six hundred and ninety*” (*1 Chronicles* 9:6). A single name is enough for the text to stand for this whole group.
 
 ## How we know this
 
@@ -28,3 +28,5 @@ Back from [[Bavel|Bāvèl]], Yəʿūʾél and his people settle at [[Yerushalayi
 ## Source
 
 3262 · יְעוּאֵל
+
+Nature : personne

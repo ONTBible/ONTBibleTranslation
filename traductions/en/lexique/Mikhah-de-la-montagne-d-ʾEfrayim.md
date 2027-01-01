@@ -19,7 +19,7 @@ He gives it all back. His mother had promised this silver to **YHWH**, to make a
 
 ## A sanctuary at home
 
-Mīkhāh has a house of **ʾĕlohīm**, a place of worship of his own. He makes an *ʾéfōd*, an object used to consult God, and *tərāfīm*, figures that people keep at home. He takes one of his sons as **kohén** (*Judges* 17:5). The story comments: “*In those days, there was no **mèlèkh** in [[Yisraʾel|Yisřāʾél]]; each one did what was right in his own eyes*” (*Judges* 17:6).
+Mīkhāh has a house of **ʾĕlohīm**, a place of worship of his own. He makes an *ʾéfōd*, an object used to consult God, and *tərāfīm*, figures that people keep at home. He takes one of his sons as **kohén** (*Judges* 17:5). The story comments: “*In those days, there was no **mèlèkh** in [[Yisraʾel|YisřāʾÉl]]; each one did what was right in his own eyes*” (*Judges* 17:6).
 
 A young man of [[Lewi|Léwī]] from [[Beit-Leḥem|Béth Lèḥèm]] passes that way. He is looking for a place to settle. Mīkhāh offers him ten pieces of silver a year, clothes and food. Mīkhāh is delighted: “*Now I know that **YHWH** will do me good, since I have the man of [[Lewi|Léwī]] as **kohén***” (*Judges* 17:13).
 
@@ -44,7 +44,7 @@ Four other people bear it.
 - [[Mikhah|Mīkhāh of Mōřèshèth]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh, son of Məfīvoshèth]]
 - [[Mikhah-fils-de-Shimʿi|Mīkhāh, son of Shimʿī]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, son of ʿUzzīʾél]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh, son of ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -57,3 +57,5 @@ Four other people bear it.
 — · מִיכָה
 
 Several people bear this name; the number 4318 belongs to all of them.
+
+Nature : personne

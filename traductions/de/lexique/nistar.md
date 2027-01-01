@@ -48,7 +48,7 @@ So haben es auch die griechischen Übersetzer gehört. Wir haben vierundvierzig 
 
 Die ONT ordnet die Bücher der Kənèsèth in vier Modi. Einer davon heißt **Nistāřōth**. Er durchquert, was man nicht sieht: den göttlichen Rat, die himmlischen Ordnungen, die Mächte hinter den Reichen. Man könnte also meinen, dass hier der Schleier ==fällt== und der Name das bezeichnet, was nun offen daliegt. ==Es ist umgekehrt.==
 
-Der Vers behauptet nicht, dass das Verhüllte immer verhüllt bleibt. Er sagt, ==wem es gehört==, und das ==bleibt wahr, auch nachdem jemand es gesehen hat==. Wer sieht, geht hindurch und kommt zurück. ==Übergeben== wird ihm nichts. Er trägt danach schwer an dem, was er gesehen hat, aber es ist nicht seins. [[Daniyyeʾl|Dāniyyéʾl]] erzählt es nach einer Vision so: „*Ich war ganze Tage lang krank* […] *und niemand verstand*“ (Daniel 8:27).
+Der Vers behauptet nicht, dass das Verhüllte immer verhüllt bleibt. Er sagt, ==wem es gehört==, und das ==bleibt wahr, auch nachdem jemand es gesehen hat==. Wer sieht, geht hindurch und kommt zurück. ==Übergeben== wird ihm nichts. Er trägt danach schwer an dem, was er gesehen hat, aber es ist nicht seins. [[Daniyyeʾl|DāniyyÉʾl]] erzählt es nach einer Vision so: „*Ich war ganze Tage lang krank* […] *und niemand verstand*“ (Daniel 8:27).
 
 Auch deshalb heißt der Modus nicht „Apokalypse“. Im Deutschen klingt das nach Weltuntergang. Im Griechischen bedeutet es ==Enthüllung==: Etwas war zu und ist jetzt offen. **Nistāřōth** nennt das, ==was bleibt, wie es ist, auch wenn man es ansieht==.
 
@@ -72,7 +72,7 @@ Ein Lied, zwei Stellen: Dem Menschen entgeht etwas an sich selbst, der Sonne auf
 
 ## Formes
 
-nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+nistar
 
 ## Source
 

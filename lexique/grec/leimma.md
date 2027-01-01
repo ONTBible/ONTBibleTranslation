@@ -8,7 +8,7 @@
 
 On a coupé, pris, perdu ; il y a encore quelque chose : c'est le (*leimma* / λεῖμμα), le reste. Le nom vient de *leipō*, « laisser ». Les Grecs l'emploient aussi en musique, pour un petit intervalle qui demeure quand on a ôté les tons entiers.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de rappeler la réponse faite à [[ʾEliyyahu|ʾÉliyyāhū]] : sept mille hommes n'ont pas plié le genou devant [[Baʿal]]. Il enchaîne : « *Ainsi donc, dans le temps présent aussi, il y a un* leimma, *selon un choix de faveur* » (*Romains* 11:5). ==Ce reste a été gardé exprès.== Au verset d'avant, **ʾĔlohīm** disait : « *j'ai laissé pour moi* », avec un verbe de la même famille.
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de rappeler la réponse faite à [[ʾEliyyahu|ʾÉliYYāhū]] : sept mille hommes n'ont pas plié le genou devant [[Baʿal]]. Il enchaîne : « *Ainsi donc, dans le temps présent aussi, il y a un* leimma, *selon un choix de faveur* » (*Romains* 11:5). ==Ce reste a été gardé exprès.== Au verset d'avant, **ʾĔlohīm** disait : « *j'ai laissé pour moi* », avec un verbe de la même famille.
 
 ## D'où nous le savons
 

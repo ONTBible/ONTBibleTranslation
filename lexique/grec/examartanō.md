@@ -10,7 +10,7 @@
 
 Le tireur vise, et le trait passe à côté. Le grec dit *hamartanō*, manquer la cible. Le verbe (*examartanō* / ἐξαμαρτάνω) ajoute *ex-* devant. Il se dit du coup manqué, et aussi de la faute commise envers quelqu'un.
 
-[[Mikhaʾel|Mīkhāʾél]] annonce à [[Shet|Shéth]] ce qui viendra à la fin des temps, quand se relèvera un peuple **qādōsh** : « *ils ne* manqueront *plus la cible devant lui, car le* **lév** *mauvais sera ôté d'eux* » (*Apocalypse de Moïse*, chapitre 13). Un autre **lév** leur sera donné, instruit de ce qui est bon.
+[[Mikhaʾel|MīkhāʾÉl]] annonce à [[Shet|Shéth]] ce qui viendra à la fin des temps, quand se relèvera un peuple **qādōsh** : « *ils ne* manqueront *plus la cible devant lui, car le* **lév** *mauvais sera ôté d'eux* » (*Apocalypse de Moïse*, chapitre 13). Un autre **lév** leur sera donné, instruit de ce qui est bon.
 
 ## D'où nous le savons
 

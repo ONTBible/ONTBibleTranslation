@@ -1,4 +1,4 @@
-# Zəkhařyāh, Aufseher der Bauarbeiten am Tempel
+# ZəkhařYāh, Aufseher der Bauarbeiten am Tempel
 
 ## Aussprache
 
@@ -11,33 +11,33 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. Yāh ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. Yāh ist eine Kurzform von **YHWH**.
 
 ## Die Zimmerleute und die Maurer
 
-Das Gebälk der Gebäude, die die Könige von [[Yehudah|Yəhūdāh]] haben verfallen lassen, muss erneuert werden (*2. Chronik* 34:11). Zəkhařyāh leitet einen Teil der Arbeit. Er ist aus dem Zweig von [[Qehat|Qəhāth]], wie [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2. Chronik* 34:12). Im selben Jahr ist ein [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] einer der Vorsteher des Tempels (*2. Chronik* 35:8). Der Name ist fast derselbe, aber es handelt sich wohl um einen anderen Mann.
+Das Gebälk der Gebäude, die die Könige von [[Yehudah|Yəhūdāh]] haben verfallen lassen, muss erneuert werden (*2. Chronik* 34:11). ZəkhařYāh leitet einen Teil der Arbeit. Er ist aus dem Zweig von [[Qehat|Qəhāth]], wie [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2. Chronik* 34:12). Im selben Jahr ist ein [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū]] einer der Vorsteher des Tempels (*2. Chronik* 35:8). Der Name ist fast derselbe, aber es handelt sich wohl um einen anderen Mann.
 
 ## Derselbe Name
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, Sohn von ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, Sohn von ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Das Gebälk der Gebäude, die die Könige von [[Yehudah|Yəhūdāh]] haben verfa
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

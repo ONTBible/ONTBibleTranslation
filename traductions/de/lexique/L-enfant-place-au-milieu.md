@@ -29,3 +29,5 @@ Keine Erzählung schreibt ihm ein Wort oder eine abwehrende Geste zu. Man sieht 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

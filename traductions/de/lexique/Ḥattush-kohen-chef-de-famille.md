@@ -15,7 +15,7 @@
 
 ## Da, dann nicht mehr da
 
-Ḥattūsh ist ein Oberhaupt von **kohănīm**, das bei der ersten Rückkehr aus [[Bavel|Bāvèl]] heraufgekommen ist, der sechste der Liste (*Nehemia* 12:2). Ein Ḥattūsh setzt auch sein Siegel unter die Verpflichtung des Volkes, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemia* 10:5 (10:4)). Zwei Generationen trennen die beiden Listen: Vielleicht ist es ein Nachkomme.
+Ḥattūsh ist ein Oberhaupt von **kohănīm**, das bei der ersten Rückkehr aus [[Bavel|Bāvèl]] heraufgekommen ist, der sechste der Liste (*Nehemia* 12:2). Ein Ḥattūsh setzt auch sein Siegel unter die Verpflichtung des Volkes, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemia* 10:5 (10:4)). Zwei Generationen trennen die beiden Listen: Vielleicht ist es ein Nachkomme.
 
 Eine dritte Liste nennt, Familie für Familie, die Oberhäupter der nächsten Generation (*Nehemia* 12:12-21). [[Mallukh-kohen-chef-de-famille|Mallūkh]], sein Nachbar, steht darin. Ḥattūsh nicht. Der Text sagt nicht, warum.
 
@@ -23,8 +23,8 @@ Eine dritte Liste nennt, Familie für Familie, die Oberhäupter der nächsten Ge
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, Sohn von Shəmaʿyāh]]
-- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, Sohn von Ḥăshavnəyāh]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh, Sohn von ShəmaʿYāh]]
+- [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh, Sohn von ḤăshavnəYāh]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh, der mit ʿÈzřāʾ hinaufzieht]]
 
 ## Woher wir das wissen
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · חַטּוּשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2407 gehört ihnen allen.
+
+Nature : personne

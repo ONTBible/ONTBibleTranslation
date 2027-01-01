@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · שַׁמָּא
 
 Varias personas llevan este nombre; el número 8037 es el de todas ellas.
+
+Nature : personne

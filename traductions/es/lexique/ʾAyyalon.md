@@ -22,7 +22,7 @@ Si se los lee en su sitio, [[Givʿon|Givʿōn]] al oriente y ʾAyyālōn al occi
 
 El valle sigue siendo disputado. Los [[ʾĔmořī]] se obstinan en quedarse allí, hasta que la casa de [[Yosef-fils-de-Yaʿaqov|Yōséf]] los somete a trabajos forzados (*Jueces* 1:35). El reparto lo da a [[Dan|Dān]] (*Josué* 19:42), luego a los *ləwiyyīm* (*Josué* 21:24).
 
-El día de [[Mikhmas|Mikhmās]], aquel en que [[Yehonatan|Yəhōnāthān]] trepó por la roca, [[Yisraʾel|Yisřāʾél]] golpea a los [[Pelishtim|Pəlishtīm]] «*desde [[Mikhmas|Mikhmās]] hasta ʾAyyālōn*», y el pueblo está ==sin fuerzas==: se lanza sobre el botín y come la carne con la sangre (*1 Samuel* 14:31-32). Más tarde, [[Reḥavʿam|Řəḥavʿām]] la fortifica (*2 Crónicas* 11:10), y los [[Pelishtim|Pəlishtīm]] la recuperan en tiempos de [[ʾĀḥāz]] (*2 Crónicas* 28:18). Quien tiene ʾAyyālōn tiene el camino.
+El día de [[Mikhmas|Mikhmās]], aquel en que [[Yehonatan|Yəhōnāthān]] trepó por la roca, [[Yisraʾel|YisřāʾÉl]] golpea a los [[Pelishtim|Pəlishtīm]] «*desde [[Mikhmas|Mikhmās]] hasta ʾAyyālōn*», y el pueblo está ==sin fuerzas==: se lanza sobre el botín y come la carne con la sangre (*1 Samuel* 14:31-32). Más tarde, [[Reḥavʿam|Řəḥavʿām]] la fortifica (*2 Crónicas* 11:10), y los [[Pelishtim|Pəlishtīm]] la recuperan en tiempos de [[ʾĀḥāz]] (*2 Crónicas* 28:18). Quien tiene ʾAyyālōn tiene el camino.
 
 Otro ʾAyyālōn, en la tierra de [[Zevulun|Zəvūlun]], es el lugar donde entierran a [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], el **shofét** (*Jueces* 12:12).
 
@@ -43,3 +43,5 @@ Ayalon
 ## Source
 
 357 · אַיָּלוֹן
+
+Nature : lieu

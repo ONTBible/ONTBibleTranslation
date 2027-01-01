@@ -22,7 +22,7 @@ Zu Beginn der Arbeiten an der Mauer steht ein Hoher **kohén** namens [[ʾElyash
 
 ## Eine Heirat, die den Statthalter erzürnt
 
-Einer seiner Enkel heiratet die Tochter von [[Sanvallat]], dem Mann, der über die Erbauer der Mauer gespottet hatte. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] nimmt das nicht hin: „*Ich jagte ihn weg von mir*“ (*Nehemia* 13:28). Der Vers sagt nicht, was ʾÈlyāshīv davon hielt.
+Einer seiner Enkel heiratet die Tochter von [[Sanvallat]], dem Mann, der über die Erbauer der Mauer gespottet hatte. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] nimmt das nicht hin: „*Ich jagte ihn weg von mir*“ (*Nehemia* 13:28). Der Vers sagt nicht, was ʾÈlyāshīv davon hielt.
 
 ## Siehe auch
 
@@ -37,7 +37,7 @@ Acht weitere Personen tragen ihn.
 - [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv aus der Familie von Zattūʾ]]
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv aus der zweiten Familie von Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, Sänger, verheiratet mit einer Fremden]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén, zuständig für die Vorratskammern]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén der elften Dienstabteilung]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, Vater von Yəhōḥānān]]
@@ -54,3 +54,5 @@ Acht weitere Personen tragen ihn.
 — · אֶלְיָשִׁיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.
+
+Nature : personne

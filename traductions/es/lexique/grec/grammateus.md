@@ -14,13 +14,13 @@ En [[Efesos]], la multitud lleva dos horas gritando. Un hombre la calma y toma l
 
 ### El soféř y el shotéř
 
-En casi todos los demás lugares de aquí, el *grammateus* es un hombre de [[Yisraʾel|Yisřāʾél]], y se traduce «escriba». La Septuaginta, la traducción griega de la Biblia hebrea, había preparado ese sentido. En 24 de los 42 usos comparados, emplea la palabra para (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), el secretario. El *soféř* puede servir a un rey. También puede servir a un texto: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] es «*un* soféř *hábil en la* Tōřāh *de* [[Mosheh|Moshèh]]» (*Esdras* 7:6).
+En casi todos los demás lugares de aquí, el *grammateus* es un hombre de [[Yisraʾel|YisřāʾÉl]], y se traduce «escriba». La Septuaginta, la traducción griega de la Biblia hebrea, había preparado ese sentido. En 24 de los 42 usos comparados, emplea la palabra para (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), el secretario. El *soféř* puede servir a un rey. También puede servir a un texto: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] es «*un* soféř *hábil en la* Tōřāh *de* [[Mosheh|Moshèh]]» (*Esdras* 7:6).
 
 Otras once veces, el hebreo tiene *shotéř*, un responsable del pueblo. Antes de una batalla, son ellos los que hablan a los hombres y mandan a su casa al que acaba de construirla (*Deuteronomio* 20:5). ==Debajo del escriba griego hay, pues, dos oficios hebreos.==
 
 ### Aquellos a quienes se consulta
 
-[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] quiere saber dónde ha de nacer el Ungido: reúne a los jefes de los **kohănīm** y a los *grammateis* del pueblo (*Mateo* 2:4). Los discípulos citan lo que dicen los *grammateis* sobre la venida de [[ʾEliyyahu|ʾÉliyyāhū]] (*Marcos* 9:11). La palabra «escriba» hace pensar en un copista. Aquellos hombres son sobre todo conocedores de la *Tōřāh*, y enseñan.
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] quiere saber dónde ha de nacer el Ungido: reúne a los jefes de los **kohănīm** y a los *grammateis* del pueblo (*Mateo* 2:4). Los discípulos citan lo que dicen los *grammateis* sobre la venida de [[ʾEliyyahu|ʾÉliYYāhū]] (*Marcos* 9:11). La palabra «escriba» hace pensar en un copista. Aquellos hombres son sobre todo conocedores de la *Tōřāh*, y enseñan.
 
 La multitud compara. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseña «*como quien tiene autoridad, y no como los* grammateis» (*Marcos* 1:22).
 

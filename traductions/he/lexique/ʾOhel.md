@@ -30,3 +30,5 @@
 ## Source
 
 169 · אֹהֶל
+
+Nature : personne

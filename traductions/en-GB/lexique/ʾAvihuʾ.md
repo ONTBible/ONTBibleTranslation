@@ -21,7 +21,7 @@ He is the second son of [[ʾAhăřon]] and of [[ʾElishevaʿ-fille-d-ʿAmminadav
 
 ## What he saw
 
-They go up together with [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] and seventy elders, and the text says what they see: under the feet of the **ʾĔlohīm** of [[Yisraʾel|Yisřāʾél]], ==like a work of sapphire paving==, like the **shāmayim** for clearness. **ʾĔlohīm** does not stretch out his hand against them. “*They beheld* **ʾĔlohīm** *and they ate, and they drank*” (*Exodus* 24:9-11).
+They go up together with [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] and seventy elders, and the text says what they see: under the feet of the **ʾĔlohīm** of [[Yisraʾel|YisřāʾÉl]], ==like a work of sapphire paving==, like the **shāmayim** for clearness. **ʾĔlohīm** does not stretch out his hand against them. “*They beheld* **ʾĔlohīm** *and they ate, and they drank*” (*Exodus* 24:9-11).
 
 A son called *He is my father* is one of those who ==saw== — and who came back down.
 
@@ -46,3 +46,5 @@ His brother, with whom he always appears: [[Nādāv]]. His house: [[ʾAhăřon]]
 ## Source
 
 30 · אֲבִיהוּא
+
+Nature : personne

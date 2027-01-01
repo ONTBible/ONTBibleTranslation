@@ -27,3 +27,5 @@
 ## Source
 
 5724 · עַדְלָי
+
+Nature : personne

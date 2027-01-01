@@ -27,3 +27,5 @@ Einige Menschen schließen sich ihm trotzdem an. Der Text nennt zwei von ihnen: 
 G1152 · Δάμαρις
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Δάμαρις.
+
+Nature : personne

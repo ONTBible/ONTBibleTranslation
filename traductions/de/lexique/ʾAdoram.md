@@ -16,13 +16,13 @@
 
 Unter [[Dawid|Dāwid]] hat ʾĂdořām ein gefürchtetes Amt: Er ist „*über die Fronarbeit*“ gesetzt (*2. Samuel* 20:24). Er befehligt die Männer, die für den König arbeiten müssen.
 
-Er behält es unter [[Shelomoh|Shəlomoh]], der viel baut. Dreißigtausend Mann werden in ganz [[Yisraʾel|Yisřāʾél]] ausgehoben. Sie gehen in Gruppen zu zehntausend in den [[Levanon|Ləvānōn]], wo man die Bäume fällt: einen Monat dort, zwei Monate zu Hause (*1. Könige* 5:28 (5:14)).
+Er behält es unter [[Shelomoh|Shəlomoh]], der viel baut. Dreißigtausend Mann werden in ganz [[Yisraʾel|YisřāʾÉl]] ausgehoben. Sie gehen in Gruppen zu zehntausend in den [[Levanon|Ləvānōn]], wo man die Bäume fällt: einen Monat dort, zwei Monate zu Hause (*1. Könige* 5:28 (5:14)).
 
 ## Die Steine
 
 [[Shelomoh|Shəlomoh]] stirbt. Die Stämme bitten seinen Sohn [[Reḥavʿam|Řəḥavʿām]], ihre Last zu erleichtern. Er antwortet, dass er sie schwerer machen wird. Sie trennen sich von ihm.
 
-[[Reḥavʿam|Řəḥavʿām]] schickt ihnen daraufhin ʾĂdořām, ausgerechnet den Mann der Fronarbeit. Der Text sagt nicht, zu welchem Zweck. ==Ganz [[Yisraʾel|Yisřāʾél]] wirft Steine auf ihn, und er stirbt.== Der König steigt eilig auf seinen Wagen und flieht nach [[Yerushalayim|Yəřūshālayim]] (*1. Könige* 12:18).
+[[Reḥavʿam|Řəḥavʿām]] schickt ihnen daraufhin ʾĂdořām, ausgerechnet den Mann der Fronarbeit. Der Text sagt nicht, zu welchem Zweck. ==Ganz [[Yisraʾel|YisřāʾÉl]] wirft Steine auf ihn, und er stirbt.== Der König steigt eilig auf seinen Wagen und flieht nach [[Yerushalayim|Yəřūshālayim]] (*1. Könige* 12:18).
 
 ## Siehe auch
 
@@ -36,3 +36,5 @@ Das Haus: [[ʿAvdaʾ|ʿAvdāʾ]], der Vater.
 ## Source
 
 151 · אֲדֹרָם
+
+Nature : personne

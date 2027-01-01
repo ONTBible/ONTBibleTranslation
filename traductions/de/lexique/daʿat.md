@@ -23,7 +23,7 @@ Man könnte meinen, da traut sich jemand nicht, es zu sagen. Aber das Hebräisch
 
 ## Ein Wissen in den Händen
 
-So innig ist die **daʿath** nicht immer. Man kann jemanden „*ohne* **daʿath**“ töten, ohne es gewollt zu haben, und das Gesetz öffnet dann eine Stadt, in die man fliehen kann (Deuteronomium 4:42). Und es gibt ==ein Wissen der Hände==. [[Betsalʾel|Bətsalʾél]] ist davon erfüllt, um das Gold, das Holz und den Stein des Heiligtums zu bearbeiten (Exodus 31:3).
+So innig ist die **daʿath** nicht immer. Man kann jemanden „*ohne* **daʿath**“ töten, ohne es gewollt zu haben, und das Gesetz öffnet dann eine Stadt, in die man fliehen kann (Deuteronomium 4:42). Und es gibt ==ein Wissen der Hände==. [[Betsalʾel|BətsalʾÉl]] ist davon erfüllt, um das Gold, das Holz und den Stein des Heiligtums zu bearbeiten (Exodus 31:3).
 
 Aber immer verändert sie den, der sie hat. Eine Auskunft, die man für sich behält, ist damit selten gemeint. Gemeint ist, ==was einem begegnet ist, was man erfahren hat, was man zu tun gelernt hat==.
 

@@ -12,7 +12,7 @@
 
 A stiff neck does not bend and does not turn. (*sklērotrakhēlos* / σκληροτράχηλος) puts together *sklēros*, hard, and *trakhēlos*, the neck. It is ==the copy of a Hebrew expression==, *qəshéh ʿořèf*, “hard of neck”.
 
-**YHWH** says it of [[Yisraʾel|Yisřāʾél]] to [[Mosheh|Moshèh]], after the calf of molten metal: this is “*a people hard of neck*” (*Exodus* 32:9).
+**YHWH** says it of [[Yisraʾel|YisřāʾÉl]] to [[Mosheh|Moshèh]], after the calf of molten metal: this is “*a people hard of neck*” (*Exodus* 32:9).
 
 [[Stefanos]] turns the phrase against those who are judging him. “Sklērotrakhēloi *and uncircumcised in* **lév** *and ears, you always resist the* **Řūaḥ ha-Qodèsh**, *you as well as your fathers*” (*Acts of the Apostles* 7:51).
 

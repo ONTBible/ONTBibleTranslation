@@ -22,7 +22,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet nur
 
 ### Das Lob, das sticht
 
-Dasselbe Wort kann beißen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu denen, die ihn befragen: „Kalōs *hat* [[Yeshaʿyahu|Yəshaʿyāhū]] *als* **nāvīʾ** *über euch gesprochen*“ (*Markus* 7:6). Drei Verse später setzt er neu an: „Kalōs *verwerft ihr das Gebot* von **ʾĔlohīm**, *um eure Überlieferung zu bewahren*“ (*Markus* 7:9). Das erste Lob ist ernst gemeint und gilt [[Yeshaʿyahu|Yəshaʿyāhū]]. Das zweite ist ironisch.
+Dasselbe Wort kann beißen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu denen, die ihn befragen: „Kalōs *hat* [[Yeshaʿyahu|YəshaʿYāhū]] *als* **nāvīʾ** *über euch gesprochen*“ (*Markus* 7:6). Drei Verse später setzt er neu an: „Kalōs *verwerft ihr das Gebot* von **ʾĔlohīm**, *um eure Überlieferung zu bewahren*“ (*Markus* 7:9). Das erste Lob ist ernst gemeint und gilt [[Yeshaʿyahu|YəshaʿYāhū]]. Das zweite ist ironisch.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es allein, um seinem Gesprächspartner in einem Punkt recht zu geben, bevor er ihn warnt: „Kalōs; *aus Mangel an Vertrauen wurden sie abgebrochen* […] *Denk nicht hochmütig, sondern fürchte dich*“ (*Römer* 11:20).
 

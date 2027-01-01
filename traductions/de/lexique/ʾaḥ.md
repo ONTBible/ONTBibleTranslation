@@ -50,7 +50,7 @@ Nach der Flut wird diese Antwort zu einer Regel für alle: Das Leben des **ʾĀd
 
 ## Formes
 
-ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
+ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
 
 ## Source
 

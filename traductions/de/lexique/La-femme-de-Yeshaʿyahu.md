@@ -1,8 +1,8 @@
-# Die Frau von Yəshaʿyāhū
+# Die Frau von YəshaʿYāhū
 
 ## Eine Zeile über sie
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] schreibt, dass er sich „der *nəvīʾāh*“ näherte und dass „*sie schwanger wurde und einen Sohn zur Welt brachte*“ (*Jesaja* 8:3). Das ist alles, was man von ihr liest. Er gibt ihren Namen nicht an.
+[[Yeshaʿyahu|YəshaʿYāhū]] schreibt, dass er sich „der *nəvīʾāh*“ näherte und dass „*sie schwanger wurde und einen Sohn zur Welt brachte*“ (*Jesaja* 8:3). Das ist alles, was man von ihr liest. Er gibt ihren Namen nicht an.
 
 *Nəvīʾāh* ist die weibliche Form von **nāvīʾ**, dem, der das Wort von **YHWH** trägt. Trug sie selbst dieses Wort, oder nennt man sie so, weil sie mit einem **nāvīʾ** verheiratet ist? Der Text entscheidet es nicht.
 
@@ -17,3 +17,5 @@
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

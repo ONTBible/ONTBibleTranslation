@@ -25,15 +25,15 @@ Zwölf weitere Personen tragen ihn.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, Sohn von Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, Sohn von Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, Onkel von Yiřməyāhū]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, Vater von Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, Vater von Yəḥizqiyyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, Onkel von YiřməYāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, Vater von MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, Vater von YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm aus der zweiten Familie von Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, Sohn von Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, Sohn von Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, Sohn von Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, Sohn von Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, Sohn von Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, Sohn von YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, Sohn von Yāvésh]]
 
 ## Woher wir das wissen
@@ -47,3 +47,5 @@ Zwölf weitere Personen tragen ihn.
 — · שַׁלֻּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7967 gehört ihnen allen.
+
+Nature : personne

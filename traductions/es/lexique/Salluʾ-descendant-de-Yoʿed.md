@@ -26,7 +26,7 @@ Su casa: [[Meshullam-fils-de-Yoʿed|Məshullām]], su padre.
 
 Otra persona lo lleva.
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, nieto de Hōdawyāh]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, nieto de HōdawYāh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · סַלֻּא
 
 Varias personas llevan este nombre; el número 5543 es el de todas ellas.
+
+Nature : personne

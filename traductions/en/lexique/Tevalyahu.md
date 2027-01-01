@@ -1,4 +1,4 @@
-# Təvalyāhū
+# TəvalYāhū
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Təvalyāhū* / טְבַלְיָהוּ) means “**YHWH** has dipped in water”, that is, washed, purified.
+(*TəvalYāhū* / טְבַלְיָהוּ) means “**YHWH** has dipped in water”, that is, washed, purified.
 
 ## Third son of Ḥosāh
 
-This name is read only once in the Bible. It is in the middle of a short list: the sons of [[Ḥosah|Ḥosāh]], gatekeepers of the family of [[Merari|Məřāřī]]. Təvalyāhū is the third (*1 Chronicles* 26:11). The lot gave this house the west gate, near the road that goes up (*1 Chronicles* 26:16). Four guards stand on that road, and two at a place called [[Parbar|Pařbāř]], whose location is no longer known (*1 Chronicles* 26:18).
+This name is read only once in the Bible. It is in the middle of a short list: the sons of [[Ḥosah|Ḥosāh]], gatekeepers of the family of [[Merari|Məřāřī]]. TəvalYāhū is the third (*1 Chronicles* 26:11). The lot gave this house the west gate, near the road that goes up (*1 Chronicles* 26:16). Four guards stand on that road, and two at a place called [[Parbar|Pařbāř]], whose location is no longer known (*1 Chronicles* 26:18).
 
 ## See also
 
 House: [[Ḥosah|Ḥosāh]], the father.
 
-Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]] and [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]] and [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|�
 ## Source
 
 2882 · טְבַלְיָהוּ
+
+Nature : personne

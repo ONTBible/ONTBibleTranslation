@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 — · יִשְׁעִי
 
 Varias personas llevan este nombre; el número 3469 es el de todas ellas.
+
+Nature : personne

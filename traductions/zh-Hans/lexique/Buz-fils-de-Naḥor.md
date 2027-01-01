@@ -14,13 +14,13 @@
 
 Būz（布¯兹）是 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）和 [[Milkah|Milkāh]]（米勒卡¯°）的第二个儿子。这一节是借着哥哥来介绍他的：“*他的长子 [[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨），和 [[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）的弟弟 Būz*（布¯兹）”（*创世记* 22:21）。
 
-这个名字又出现在 *约伯记* 里。对 [[ʾIyyov|ʾIyyōv]]（以伊约¯弗）发怒的那个年轻人叫 [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]（艾˘利¯胡¯′），是 [[Barakhʾel|Bařakhʾél]]（巴喇赫埃勒）的儿子，“*Būzī*（布¯济¯）”，就是 Būz（布¯兹）人（*约伯记* 32:2）。他是这个 Būz（布¯兹）的后代吗？文本没有说明。
+这个名字又出现在 *约伯记* 里。对 [[ʾIyyov|ʾIyyōv]]（以伊约¯弗）发怒的那个年轻人叫 [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]（艾˘利¯胡¯′），是 [[Barakhʾel|BařakhʾÉl]]（巴喇赫埃勒）的儿子，“*Būzī*（布¯济¯）”，就是 Būz（布¯兹）人（*约伯记* 32:2）。他是这个 Būz（布¯兹）的后代吗？文本没有说明。
 
 ## 另见
 
 父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Milkah|Milkāh]]（米勒卡¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|BəthūʾÉl]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@ Būz（布¯兹）是 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）�
 — · בּוּז
 
 叫这个名字的不止一个人；编号 938 是他们共用的。
+
+Nature : personne

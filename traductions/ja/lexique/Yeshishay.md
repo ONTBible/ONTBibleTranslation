@@ -15,13 +15,13 @@
 
 生まれたばかりの子にこの名をつけるのは、意外に思えます。両親は、長生きしてほしいと願ったのかもしれません。本文は何も説明していません。
 
-Yəshīshay（イェ˘シーシャィ）は、[[Yarden|Yařdén]]（ヤㇽデーン）の東に住む[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）部族の人です。[[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]]（ミーッハーエーㇽ゚）の父で、[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）の名の挙がる七人の先祖の一人です（*歴代誌上* 5:14）。聖書の中で、この名の人は彼だけです。
+Yəshīshay（イェ˘シーシャィ）は、[[Yarden|Yařdén]]（ヤㇽデーン）の東に住む[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）部族の人です。[[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]]（ミーッハーエーㇽ゚）の父で、[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）の名の挙がる七人の先祖の一人です（*歴代誌上* 5:14）。聖書の中で、この名の人は彼だけです。
 
 ## あわせて読む
 
 家：父[[Yaḥdo|Yaḥdō]]（ヤʿㇵドー）。
 
-息子：[[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]]（ミーッハーエーㇽ゚）。
+息子：[[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]]（ミーッハーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Yəshīshay（イェ˘シーシャィ）は、[[Yarden|Yařdén]]（ヤㇽデー
 ## Source
 
 3454 · יְשִׁישַׁי
+
+Nature : personne

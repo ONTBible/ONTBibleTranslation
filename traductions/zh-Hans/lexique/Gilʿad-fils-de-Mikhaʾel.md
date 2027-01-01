@@ -1,4 +1,4 @@
-# Gilʿād（吉勒亚¯德），Mīkhāʾél（米¯桦¯埃勒）的儿子
+# Gilʿād（吉勒亚¯德），MīkhāʾÉl（米¯桦¯埃勒）的儿子
 
 ## 读音
 
@@ -20,7 +20,7 @@ Gilʿād（吉勒亚¯德）的家族属于 [[Gad-fils-de-Yaʿaqov|Gād]]（加�
 
 ## 另见
 
-家人：父亲 [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]]（米¯桦¯埃勒）。
+家人：父亲 [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]]（米¯桦¯埃勒）。
 
 儿子：[[Yaroaḥ|Yāřōaḥ]]（雅¯啰¯娅合）。
 
@@ -42,3 +42,5 @@ Gilʿād（吉勒亚¯德）的家族属于 [[Gad-fils-de-Yaʿaqov|Gād]]（加�
 — · גִּלְעָד
 
 叫这个名字的不止一个人；编号 1568 是他们共用的。
+
+Nature : personne

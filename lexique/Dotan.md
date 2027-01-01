@@ -13,7 +13,7 @@
 
 ## Le lieu
 
-Une ville du septentrion, à une vingtaine de kilomètres au-delà de [[Shekhem|Shəkhèm]], près d'un des passages qui traversent les hauteurs du [[Kařmèl]]. Au quatrième siècle, Eusèbe la situe encore à douze milles au septentrion de Samarie. On la reconnaît à Tell Dothan, où des fouilles ont dégagé de grands remparts bien plus anciens que les rois d'[[Yisřāʾél]].
+Une ville du septentrion, à une vingtaine de kilomètres au-delà de [[Shekhem|Shəkhèm]], près d'un des passages qui traversent les hauteurs du [[Kařmèl]]. Au quatrième siècle, Eusèbe la situe encore à douze milles au septentrion de Samarie. On la reconnaît à Tell Dothan, où des fouilles ont dégagé de grands remparts bien plus anciens que les rois d'[[YisřāʾÉl]].
 
 ==Les caravanes y passent== — et c'est ce qui décide de la première scène.
 
@@ -49,3 +49,5 @@ Dotaynah
 ## Source
 
 1886 · דֹּתָן
+
+Nature : lieu

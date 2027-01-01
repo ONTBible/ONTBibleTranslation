@@ -19,3 +19,5 @@ The verse says it twice: “*for he had taken a woman of [[Koush|Kūsh]]*”. Wh
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

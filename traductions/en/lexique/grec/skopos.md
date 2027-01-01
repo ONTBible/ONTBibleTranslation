@@ -10,7 +10,7 @@
 
 A man stands on high ground and watches over the country. He is the (*skopos* / σκοπός), the lookout. The same word also means what the eye is fixed on: the mark, the goal.
 
-The Septuagint, the Greek translation of the Hebrew Bible, knows mostly the man. In 17 of the 19 uses compared, the Hebrew has (*tsāfāh* / צָפָה | *skopos* / σκοπός), to keep watch. One example is the lookout “*standing on the tower*” of [[Yizreʿeʾl|Yizřəʿèʾl]] (*2 Kings* 9:17).
+The Septuagint, the Greek translation of the Hebrew Bible, knows mostly the man. In 17 of the 19 uses compared, the Hebrew has (*tsāfāh* / צָפָה | *skopos* / σκοπός), to keep watch. One example is the lookout “*standing on the tower*” of [[Yizreʿeʾl|YizřəʿÈʾl]] (*2 Kings* 9:17).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] takes the other meaning. He forgets what is behind, he strains toward what is ahead: “*I press on in the direction of the* skopon, *toward the prize*” (*Philippians* 3:14).
 

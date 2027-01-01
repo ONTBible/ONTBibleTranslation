@@ -29,7 +29,7 @@ In der Septuaginta findet man *analusis* bei keinem hebräischen Wort. Und wenn 
 
 Der griechische Blick sieht den, der aufbricht und löst, was ihn festhielt. Der hebräische sieht die, die auf ihn warten, und die Bewegung, die ihn mit ihnen verbindet. Die beiden Bilder widersprechen sich nicht, und Shāʾūl hält sie in einem anderen Brief zusammen, mit dem Verb derselben Familie: Er wünscht sich, „*aufzubrechen und bei* Khristos *zu sein*“ (*eis to analusai kai sun Khristō einai* / εἰς τὸ ἀναλῦσαι καὶ σὺν Χριστῷ εἶναι), *Philipper* 1:23. ==Ein einziger Satz sagt den Aufbruch und die Ankunft.==
 
-Und doch kennt auch das Hebräische das Bild vom Zelt, das man abbricht. [[Ḥizqiyyahu|Ḥizqiyyāhū]] sagt in seiner Krankheit von seinem Leben: „*dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī*“, „*meine Wohnung ist ausgerissen, von mir fortgetragen wie ein Hirtenzelt*“ (*Jesaja* 38:12).
+Und doch kennt auch das Hebräische das Bild vom Zelt, das man abbricht. [[Ḥizqiyyahu|ḤizqiYYāhū]] sagt in seiner Krankheit von seinem Leben: „*dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī*“, „*meine Wohnung ist ausgerissen, von mir fortgetragen wie ein Hirtenzelt*“ (*Jesaja* 38:12).
 
 ## Woher wir das wissen
 

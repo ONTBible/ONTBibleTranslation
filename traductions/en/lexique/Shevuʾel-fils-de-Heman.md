@@ -1,4 +1,4 @@
-# Shəvūʾél, son of Hémān
+# ShəvūʾÉl, son of Hémān
 
 ## Pronunciation
 
@@ -12,23 +12,23 @@
 
 ## The **Shém**
 
-(*Shəvūʾél* / שְׁבוּאֵל): we do not know what this name means. We only recognize **ʾÉl**, God, in it.
+(*ShəvūʾÉl* / שְׁבוּאֵל): we do not know what this name means. We only recognize **ʾÉl**, God, in it.
 
 ## Two men, two spellings
 
-The fourth son of [[Heman-le-chanteur|Hémān]] is called Shəvūʾél in the list of the brothers (*1 Chronicles* 25:4). He becomes [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]] at the thirteenth turn of singing (*1 Chronicles* 25:20). The same thing happens to another man of [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], a descendant of [[Mosheh|Moshèh]]. He is written one way in *1 Chronicles* 23:16, and the other way in 24:20. So these were two forms of a single name.
+The fourth son of [[Heman-le-chanteur|Hémān]] is called ShəvūʾÉl in the list of the brothers (*1 Chronicles* 25:4). He becomes [[Shevuʾel-fils-de-Gereshom|ShūvāʾÉl]] at the thirteenth turn of singing (*1 Chronicles* 25:20). The same thing happens to another man of [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], a descendant of [[Mosheh|Moshèh]]. He is written one way in *1 Chronicles* 23:16, and the other way in 24:20. So these were two forms of a single name.
 
 ## See also
 
 House: [[Heman-le-chanteur|Hémān]], the father.
 
-Brothers: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] and [[Hotir|Hōthīř]], and others.
+Brothers: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] and [[Hotir|Hōthīř]], and others.
 
 ## The same name
 
 One other person bears it.
 
-- [[Shevuʾel-fils-de-Gereshom|Shəvūʾél, son of Géřəshom]]
+- [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl, son of Géřəshom]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · שְׁבוּאֵל
 
 Several people bear this name; the number 7619 belongs to all of them.
+
+Nature : personne

@@ -23,3 +23,5 @@ Man trägt ihn hinaus, um ihn zu begraben. Die Gräber liegen außerhalb, und de
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

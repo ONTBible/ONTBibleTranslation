@@ -22,7 +22,7 @@
 
 両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Milkah|Milkāh]]（ミㇽ゚カー）。
 
-兄弟：[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
+兄弟：[[Buz-fils-de-Naḥor|Būz]]（ブーㇲ゙）、[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|BəthūʾÉl]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
@@ -42,3 +42,5 @@
 — · עוּץ
 
 この名を持つ人は何人もいます。5780番は、その全員に共通の番号です。
+
+Nature : personne

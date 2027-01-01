@@ -1,4 +1,4 @@
-# Gamlīʾél, Sohn von Pədāh-Tsūř
+# GamlīʾÉl, Sohn von Pədāh-Tsūř
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Gamlīʾél* / גַּמְלִיאֵל). Der Name bedeutet „Belohnung von **ʾÉl**“.
+(*GamlīʾÉl* / גַּמְלִיאֵל). Der Name bedeutet „Belohnung von **ʾÉl**“.
 
 ## Der kleinste Stamm
 
-Gamlīʾél ist das Oberhaupt von [[Menashsheh|Mənashshèh]], einem der beiden Stämme, die aus [[Yosef-fils-de-Yaʿaqov|Yōséf]] hervorgegangen sind (*Numeri* 1:10). Als man die Männer des Lagers zählt, ist seiner der kleinste an Zahl: 32.200. Bei der nächsten Zählung, am Ende der Jahre in der Wüste, wird er 52.700 haben (*Numeri* 26:34).
+GamlīʾÉl ist das Oberhaupt von [[Menashsheh|Mənashshèh]], einem der beiden Stämme, die aus [[Yosef-fils-de-Yaʿaqov|Yōséf]] hervorgegangen sind (*Numeri* 1:10). Als man die Männer des Lagers zählt, ist seiner der kleinste an Zahl: 32.200. Bei der nächsten Zählung, am Ende der Jahre in der Wüste, wird er 52.700 haben (*Numeri* 26:34).
 
 ## Eine kleine Schale aus Gold
 
@@ -21,7 +21,7 @@ Am achten Tag der Gaben ist er an der Reihe (*Numeri* 7:54). Er stellt silberne 
 
 ## Sein Platz auf dem Marsch
 
-[[Menashsheh|Mənashshèh]] lagert im Westen, neben [[ʾEfrayim|ʾÈfřayim]], dem Bruderstamm (*Numeri* 2:20). Unterwegs folgt Gamlīʾél also auf [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], das Oberhaupt von [[ʾEfrayim|ʾÈfřayim]] (*Numeri* 10:23). Nach diesem Aufbruch spricht die Bibel nicht mehr von ihm.
+[[Menashsheh|Mənashshèh]] lagert im Westen, neben [[ʾEfrayim|ʾÈfřayim]], dem Bruderstamm (*Numeri* 2:20). Unterwegs folgt GamlīʾÉl also auf [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], das Oberhaupt von [[ʾEfrayim|ʾÈfřayim]] (*Numeri* 10:23). Nach diesem Aufbruch spricht die Bibel nicht mehr von ihm.
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ Das Haus: [[Pedah-Tsur|Pədāh-Tsūř]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél, Herr von Shāʾūl]]
+- [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl, Herr von Shāʾūl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 1583 · גַּמְלִיאֵל
+
+Nature : personne

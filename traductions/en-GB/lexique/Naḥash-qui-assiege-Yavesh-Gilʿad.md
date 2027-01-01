@@ -15,13 +15,13 @@
 
 Nāḥāsh is **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]], east of the river [[Yarden|Yařdén]]. He camps before the town of [[Yavesh|Yāvésh]], in the land of [[Gilʿad|Gilʿād]]. The inhabitants are ready to submit: conclude a **bəřīth** with us, a commitment, and we will serve you.
 
-He sets one condition: ==“*that I put out the right eye of every one of you*”==. He wants to humiliate all [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 11:2). The elders ask for seven days to look for help, and he lets them do it.
+He sets one condition: ==“*that I put out the right eye of every one of you*”==. He wants to humiliate all [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 11:2). The elders ask for seven days to look for help, and he lets them do it.
 
 ## Beaten before noon
 
 The messengers reach [[Shaʾul-fils-de-Qish|Shāʾūl]], who is coming home from the fields behind his oxen. He gathers the people. In the morning, he enters the camp of Nāḥāsh and strikes [[ʿAmmon|ʿAmmōn]] until the heat of the day (*1 Samuel* 11:11).
 
-Later, [[Shemuʾel|Shəmūʾél]] will say that it was when they saw Nāḥāsh coming that the people demanded a king (*1 Samuel* 12:12).
+Later, [[Shemuʾel|ShəmūʾÉl]] will say that it was when they saw Nāḥāsh coming that the people demanded a king (*1 Samuel* 12:12).
 
 ## A friend of Dāwid?
 
@@ -47,3 +47,5 @@ Three other people bear it.
 — · נָחָשׁ
 
 Several people bear this name; the number 5176 belongs to all of them.
+
+Nature : personne

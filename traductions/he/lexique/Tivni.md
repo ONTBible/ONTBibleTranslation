@@ -29,3 +29,5 @@
 ## Source
 
 8402 · תִּבְנִי
+
+Nature : personne

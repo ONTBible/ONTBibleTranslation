@@ -8,7 +8,7 @@
 
 A movement of the head, and the other person understands. The verb (*enneuō* / ἐννεύω) adds *en* to *neuō*, “to nod”. It is used for any sign you make to someone without speaking.
 
-The child of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] is eight days old. She wants to name him [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], and the family is surprised. So “*they* eneneuon *to his father, to find out what he would like him to be called*” (*Luke* 1:62). The father, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], can no longer speak. He asks for a tablet and answers in writing.
+The child of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] is eight days old. She wants to name him [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], and the family is surprised. So “*they* eneneuon *to his father, to find out what he would like him to be called*” (*Luke* 1:62). The father, [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], can no longer speak. He asks for a tablet and answers in writing.
 
 ## How we know this
 

@@ -1,4 +1,4 @@
-# Mishmāʿ, hijo de Yishmāʿéʾl
+# Mishmāʿ, hijo de YishmāʿÉʾl
 
 ## Pronunciación
 
@@ -13,15 +13,15 @@
 
 ## El mismo verbo que su padre
 
-Se oye *shāmaʿ* en el nombre del hijo, y también en el del padre: [[Yishmaʿeʾl|Yishmāʿéʾl]] significa «**ʾÉl** oye» (*Génesis* 16:11).
+Se oye *shāmaʿ* en el nombre del hijo, y también en el del padre: [[Yishmaʿeʾl|YishmāʿÉʾl]] significa «**ʾÉl** oye» (*Génesis* 16:11).
 
 Mishmāʿ es el quinto de los doce hermanos. Abre un versículo hecho de solo tres nombres: «*Mishmāʿ, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*» (*Génesis* 25:14). Otro [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] vive más tarde en la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:25).
 
 ## Ver también
 
-Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+Su casa: [[Yishmaʿeʾl|YishmāʿÉʾl]], su padre.
 
-Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## El mismo nombre
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · מִשְׁמָע
 
 Varias personas llevan este nombre; el número 4927 es el de todas ellas.
+
+Nature : personne

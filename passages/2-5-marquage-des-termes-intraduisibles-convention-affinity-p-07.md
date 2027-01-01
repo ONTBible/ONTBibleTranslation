@@ -1,14 +1,14 @@
 # 2.5 Marquage des termes intraduisibles — convention Affinity Publisher
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `121a7d2650b638c4`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 Marquage des termes intraduisibles — convention Affinity Publisher », partie 7. Empreinte de la section : `150dfd829ce28063`. Régénérer : `python3 knowledge/decouper.py`.*
 
 - `**ḥokhmah**` — intraduisible : la compétence qui fait aboutir (חָכְמָה). Non « sagesse » (contemplation, catégorie grecque) : la **ḥokhmah** est ==opératoire==. C'est elle dont Betsalel est rempli pour bâtir le Mishkan, elle qu'ont le tisserand, le marin, le forgeron. Elle ajuste une chose à sa destination — l'opération dont **tov** est le résultat. Locus définitif *Ésaïe* 11:2.
 - `**binah**` — intraduisible : le discernement qui ==sépare entre== (בִּינָה). De *bin*, apparenté à *bein* (בֵּין) — « entre ». Non « intelligence » ni « compréhension » : la **binah** ne saisit pas un contenu, elle trace une frontière — le geste même par lequel **ʾElohim** sépare en *Bereshit* 1. Elle est à la **ḥokhmah** ce que distinguer est à réussir. Locus définitif *Ésaïe* 11:2.
 - `**ʿetsah**` — intraduisible : le dessein arrêté (עֵצָה). De *yaʿats* (יָעַץ) — délibérer, résoudre. Non « conseil » au sens d'un avis qu'on donne et qu'on peut ne pas suivre : l'**ʿetsah** est le plan qu'on a ==résolu== de tenir. C'est le terme du Conseil Divin. Locus définitif *Ésaïe* 11:2.
-- `**gevurah**` / `**gevurot**` — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **gevurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel `**gevurot**` : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
+- `**gevurah**` (pluriel *gevurot*, qui a sa fiche) — intraduisible : la capacité d'accomplir (גְּבוּרָה). De *gabar* (גָּבַר) — l'emporter, prévaloir ; même racine que **gibbor**, et c'est la distinction à tenir : le **gibbor** est celui qui pèse, la **gevurah** est le pouvoir de faire aboutir. Non « force » (physique) ni « puissance » (domination). Pluriel *gevurot* : les actes où elle se manifeste — d'où *Gevurot ha-Neviʾim*, le nom ONT du n° 44. Locus définitif *Ésaïe* 11:2.
 - `**daʿat**` — intraduisible : le connaître par participation (דַּעַת). De *yada* (יָדַע). Non « connaissance » (un regard extérieur posé sur un objet) : la **daʿat** suppose d'être ==à l'intérieur== de ce que l'on connaît — d'où son emploi pour l'union conjugale en *Genèse* 4:1. C'est la **daʿat** de l'arbre de *Genèse* 2:9 (*etz hadaʿat tov vara*). Locus définitif *Ésaïe* 11:2.
 - `**yirʾah**` / `**yirʾat YHWH**` — intraduisible : la reconnaissance de sa place devant ce qui dépasse (יִרְאָה). De *yare* (יָרֵא). Le mot part de la peur (*Psaumes* 55:6, *Jonas* 1:10) et l'ONT y lit surtout une ==posture== : se tenir au rang qui est le sien devant **YHWH**. Même logique fonctionnelle qu'**ʾemunah** et **teshuvah**. *Ésaïe* 11:3 la scelle par un jeu de racines que la traduction perd : *vahariḥo* (וַהֲרִיחוֹ) — « il respirera » — vient de רו״ח, les consonnes mêmes de **ruaḥ**. Les six capacités se referment sur le souffle qui les portait. Locus définitif *Ésaïe* 11:3.
-- `**ʿanaw**` / `**ʿanawim**` — intraduisible depuis le 12 septembre 2026 :
+- `**ʿanaw**` (pluriel *ʿanawim*, qui a sa fiche) — intraduisible depuis le 12 septembre 2026 :
   ==celui qui est courbé== (עָנָו). Non « humble » : le français en a fait une
   vertu qu'on cultive et une modestie qu'on affiche, quand l'hébreu dit
   ==une position du corps sous une charge==. Même logique que **yirʾah**, qui
@@ -24,7 +24,7 @@
   Non « l'humilité », qui nomme une disposition morale. Quatre occurrences
   seulement dans tout le témoin, ==aucune dans la Torah== : le mot abstrait est
   tardif, la chose est ancienne.
-- `**ʿani**` / `**ʿaniyyim**` — intraduisible : ==celui que l'on a courbé== (עָנִי).
+- `**ʿani**` (pluriel *ʿaniyyim*, qui a sa fiche) — intraduisible : ==celui que l'on a courbé== (עָנִי).
   Non « le pauvre » ni « l'affligé », qui nomment une condition économique ou un
   état d'âme.
   ==C'est la même racine que **ʿanaw**, et c'est tout l'enjeu.== Le français
@@ -78,7 +78,7 @@
   1404== — le profil exact de la faute qui a fondu [[Haran]] et [[Ḥaran]] le
   8 septembre. Relevé et corrigé le 12 septembre 2026 par l'agent qui écrivait la
   fiche.
-- `**melekh**` / `**melakhim**` — intraduisible depuis le 12 septembre 2026 :
+- `**melekh**` (pluriel *melakhim*, qui a sa fiche) — intraduisible depuis le 12 septembre 2026 :
   ==celui qui règne sur un domaine== (מֶלֶךְ). ==2522 emplois== — l'un des mots
   les plus fréquents du corpus. Non « roi » au sens que le français a pris : le
   **melekh** du Proche-Orient ancien n'est pas Charlemagne, c'est ==le chef d'une
@@ -100,4 +100,5 @@
   et le domaine de la royauté== (מַלְכוּת · מַמְלָכָה · מְלוּכָה). Trois mots
   pour ce que le français dit par « royaume » et « royauté ». ==La répartition est mesurée, et
   elle est grammaticale avant d'être sémantique== — relevée sur les 232 emplois
-  du témoin le 12 septembre 2026 :
+  du témoin le 12 septembre 2026, les pluriels recomptés le 30 décembre sur la
+  morphologie du témoin (un seul sur 91, et 49 sur 117) :

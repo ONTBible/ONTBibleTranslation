@@ -22,7 +22,7 @@
 
 家：父[[Ḥuri|Ḥūřī]]（ʿフーリー）。
 
-子ども：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
+子ども：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
 
 ## 同じ名の人
 
@@ -31,7 +31,7 @@
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、ʾĂvīshūř（ア˘ヴィーシューㇽ）の妻]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、ʾĔlīʾāv（エ˘リ゚ーアーヴ）の娘]]
 - [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、ʾÈstéř（エㇲテーㇽ）の父]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、Tsūřīʾél（ツゥーリーエーㇽ゚）の父]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、TsūřīʾÉl（ツゥーリーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · אֲבִיחַיִל
 
 この名を持つ人は何人もいます。32番は、その全員に共通の番号です。
+
+Nature : personne

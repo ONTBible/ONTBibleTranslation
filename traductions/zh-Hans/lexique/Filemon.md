@@ -28,3 +28,5 @@ Filēmōn（菲莱¯摩¯恩）的奴隶 [[Onesimos|Onēsimos]]（欧内¯西摩
 G5371 · Φιλήμων
 
 这个名字只在新约的希腊文里传给我们：Φιλήμων。
+
+Nature : personne

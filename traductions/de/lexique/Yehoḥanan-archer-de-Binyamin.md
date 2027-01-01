@@ -25,12 +25,12 @@ Zwölf weitere Personen tragen ihn.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, Sohn von Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, Sohn von Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, Sohn von Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, Sohn von Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, Sohn von YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, Sohn von ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, Sohn von ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, Sohn von ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, das achte der Oberhäupter von Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, Vater von Kéfāʾ]]
 
@@ -46,3 +46,5 @@ Zwölf weitere Personen tragen ihn.
 — · יוֹחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3076 gehört ihnen allen.
+
+Nature : personne

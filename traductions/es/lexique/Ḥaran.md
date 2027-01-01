@@ -63,3 +63,5 @@ De dónde venían: [[ʾŪř Kasdīm]]. Adónde iban: [[Kenaʿan|Kənaʿan]]. No 
 
 2771 a · חָרָן
 G5488 · Χαρράν
+
+Nature : lieu

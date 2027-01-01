@@ -34,3 +34,5 @@ Tattənay（タッテ˘ナィ）は、[[Paras|Pāřas]]（パーラㇲ）の王�
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

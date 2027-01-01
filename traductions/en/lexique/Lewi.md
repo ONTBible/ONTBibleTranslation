@@ -12,7 +12,7 @@
 
 ## The scattering turned into an office
 
-Their father had said of Léwī and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: “*I will divide them up in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|Yisřāʾél]]*” (*Genesis* 49:7). The scattering does take place, but in another form.
+Their father had said of Léwī and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: “*I will divide them up in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|YisřāʾÉl]]*” (*Genesis* 49:7). The scattering does take place, but in another form.
 
 At the foot of the mountain, after the golden calf, [[Moshèh]] stands at the gate of the camp and cries: “*whoever is for **YHWH**, to me!*” — and ==all the sons of Léwī== gather around him (*Exodus* 32:26).
 
@@ -22,7 +22,7 @@ Léwī will not receive a territory. “*it is **YHWH** who is his inheritance*�
 
 When **YHWH** entrusts the service to [[ʾAhăřon]], he tells him to bring his brothers near, the tribe of Léwī: *wə-yillāwū ʿālèkhā* — ==let them attach themselves to you== (*Numbers* 18:2). It is the verb of the birth, *yillāwèh*. The text does not point it out; it repeats it.
 
-And *Numbers* 3:12 says what they replace: **YHWH** takes the Ləwiyyim ==in place of every firstborn== of [[Yisřāʾél]]. The whole tribe stands in for the eldest sons of all the others.
+And *Numbers* 3:12 says what they replace: **YHWH** takes the Ləwiyyim ==in place of every firstborn== of [[YisřāʾÉl]]. The whole tribe stands in for the eldest sons of all the others.
 
 [[Moshèh]] and [[ʾAhăřon]] are themselves of this house (*Exodus* 6:16-20).
 
@@ -59,3 +59,5 @@ The other house of the sons of [[Leʾah|Léʾāh]], that of the kings: [[Yehudah
 G3017 · Λευί
 
 This number also covers the man, about twenty times. The Hebrew text names the tribe more often, about forty times. The *léwī*, “the one of Léwī”, is another word for the Hebrew text, 3881.
+
+Nature : personne · peuple

@@ -11,9 +11,9 @@
 
 （*Gaḥař* / גַּחַר）（加海尔）：我们不知道这个名字是什么意思。
 
-## 在 Giddél（吉德代勒）和 Řəʾāyāh（叻阿¯雅¯°）中间
+## 在 Giddél（吉德代勒）和 ŘəʾāYāh（叻阿¯雅¯°）中间
 
-Gaḥař（加海尔）是圣殿一个仆役家族的祖先，这个家族从 [[Bavel|Bāvèl]]（巴¯苇勒）回来了。他的名字在 [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]]（吉德代勒）之后，[[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]]（叻阿¯雅¯°）之前（*以斯拉记* 2:47；*尼希米记* 7:49-50）。这些家族后来在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）有了自己的住区，在 [[ʿOfel|ʿOfèl]]（俄斐勒）山坡上，对着水门（*尼希米记* 3:26）。关于 Gaḥař（加海尔），没有人写过别的什么。
+Gaḥař（加海尔）是圣殿一个仆役家族的祖先，这个家族从 [[Bavel|Bāvèl]]（巴¯苇勒）回来了。他的名字在 [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]]（吉德代勒）之后，[[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh]]（叻阿¯雅¯°）之前（*以斯拉记* 2:47；*尼希米记* 7:49-50）。这些家族后来在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）有了自己的住区，在 [[ʿOfel|ʿOfèl]]（俄斐勒）山坡上，对着水门（*尼希米记* 3:26）。关于 Gaḥař（加海尔），没有人写过别的什么。
 
 ## 我们从哪里知道
 
@@ -24,3 +24,5 @@ Gaḥař（加海尔）是圣殿一个仆役家族的祖先，这个家族从 [[
 ## Source
 
 1515 · גַּחַר
+
+Nature : personne

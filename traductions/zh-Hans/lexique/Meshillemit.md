@@ -34,3 +34,5 @@ Məshillémīth（默席勒莱米¯思）是 [[ʾImmer-pere-de-Meshillemit|ʾImm
 ## Source
 
 4921 · מְשִׁלֵּמִית
+
+Nature : personne

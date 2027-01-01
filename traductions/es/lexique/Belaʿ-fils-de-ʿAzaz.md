@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · בֶּלַע
 
 Varias personas llevan este nombre; el número 1106 es el de todas ellas.
+
+Nature : personne

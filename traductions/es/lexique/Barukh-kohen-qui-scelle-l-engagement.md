@@ -14,16 +14,16 @@
 
 ## Entre dos listas
 
-Bāřūkh es el decimoquinto de los **kohănīm** que sellan el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:7 (10:6)). Su vecino [[Ginneton|Ginnəthōn]] es conocido por otras listas de **kohănīm**. Él no lo es.
+Bāřūkh es el decimoquinto de los **kohănīm** que sellan el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 10:7 (10:6)). Su vecino [[Ginneton|Ginnəthōn]] es conocido por otras listas de **kohănīm**. Él no lo es.
 
-Un [[Barukh-fils-de-Zabbay|Bāřūkh]], hijo de [[Zabbay-pere-de-Barukh|Zabbay]], reparó la muralla con ardor, hasta la puerta de la casa del gran **kohén** (*Nehemías* 3:20). Podría ser él. Nada lo demuestra. El [[Barukh|Bāřūkh]] que escribía al dictado de [[Yirmeyahu|Yiřməyāhū]], en cambio, vivía mucho antes.
+Un [[Barukh-fils-de-Zabbay|Bāřūkh]], hijo de [[Zabbay-pere-de-Barukh|Zabbay]], reparó la muralla con ardor, hasta la puerta de la casa del gran **kohén** (*Nehemías* 3:20). Podría ser él. Nada lo demuestra. El [[Barukh|Bāřūkh]] que escribía al dictado de [[Yirmeyahu|YiřməYāhū]], en cambio, vivía mucho antes.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
 - [[Barukh-fils-de-Kol-Ḥozeh|Bāřūkh, hijo de Kol-Ḥozèh]]
-- [[Barukh|Bāřūkh, hijo de Néřiyyāhū]]
+- [[Barukh|Bāřūkh, hijo de NéřiYYāhū]]
 - [[Barukh-fils-de-Zabbay|Bāřūkh, hijo de Zabbay]]
 
 ## Cómo lo sabemos
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · בָּרוּךְ
 
 Varias personas llevan este nombre; el número 1263 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂsāyāh aus dem Stamm Shimʿōn
+# ʿĂsāYāh aus dem Stamm Shimʿōn
 
 ## Aussprache
 
@@ -10,22 +10,22 @@
 
 ## Der **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein weit offenes Land
 
-ʿĂsāyāh ist ein Familienoberhaupt aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1. Chronik* 4:36). Mit zwölf anderen führt er die Seinen aus ihrem Land hinaus, das zu eng geworden ist.
+ʿĂsāYāh ist ein Familienoberhaupt aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1. Chronik* 4:36). Mit zwölf anderen führt er die Seinen aus ihrem Land hinaus, das zu eng geworden ist.
 
-Sie finden „*eine fette und **tōv** Weide*“, reiches und gutes Gras. Das Land ist weit, ruhig, friedlich (*1. Chronik* 4:40). Aber es leben schon Leute dort. Zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] reißen die Männer von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] deren Zelte nieder und nehmen ihren Platz ein (*1. Chronik* 4:41).
+Sie finden „*eine fette und **tōv** Weide*“, reiches und gutes Gras. Das Land ist weit, ruhig, friedlich (*1. Chronik* 4:40). Aber es leben schon Leute dort. Zur Zeit des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] reißen die Männer von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] deren Zelte nieder und nehmen ihren Platz ein (*1. Chronik* 4:41).
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, der Älteste der Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, Oberhaupt der Söhne von Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, Sohn von Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, Knecht von Yoʾshiyyāhū]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, der Älteste der Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, Oberhaupt der Söhne von Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, Sohn von ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, Knecht von YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · עֲשָׂיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6222 gehört ihnen allen.
+
+Nature : personne

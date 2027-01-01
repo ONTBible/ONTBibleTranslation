@@ -16,15 +16,15 @@
 
 ## Eine Trauer, die berühmt geblieben ist
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] kündigt einen Tag an, an dem ganz [[Yerushalayim|Yəřūshālayim]] weinen wird. Er sucht einen Vergleich, den jeder kennt: „*wie die Trauer von Hădad-Řimmōn, in der Ebene von* [[Megiddo|Məgiddōn]]“ (*Sacharja* 12:11). Er erklärt ihn nicht. Heute ==wissen wir nicht mehr, von welcher Trauer er sprach==.
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] kündigt einen Tag an, an dem ganz [[Yerushalayim|Yəřūshālayim]] weinen wird. Er sucht einen Vergleich, den jeder kennt: „*wie die Trauer von Hădad-Řimmōn, in der Ebene von* [[Megiddo|Məgiddōn]]“ (*Sacharja* 12:11). Er erklärt ihn nicht. Heute ==wissen wir nicht mehr, von welcher Trauer er sprach==.
 
-- Vielleicht ist es ein Ort. Der **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] wurde bei [[Megiddo|Məgiddō]] getötet, und man hat lange um ihn geweint.
+- Vielleicht ist es ein Ort. Der **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] wurde bei [[Megiddo|Məgiddō]] getötet, und man hat lange um ihn geweint.
 - Vielleicht ist es ein Ritus, Klagen um einen Gott.
-- Eine alte aramäische Übersetzung sieht darin einen Mann, den, der den **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] getötet haben soll. Sie zählt dann zwei Trauerfälle: den um [[ʾAḥʾav|ʾAḥʾāv]] und den um [[Yoʾshiyyahu|Yoʾshiyyāhū]] in der Ebene.
+- Eine alte aramäische Übersetzung sieht darin einen Mann, den, der den **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] getötet haben soll. Sie zählt dann zwei Trauerfälle: den um [[ʾAḥʾav|ʾAḥʾāv]] und den um [[Yoʾshiyyahu|YoʾshiYYāhū]] in der Ebene.
 
 ## Siehe auch
 
-Die Ebene: [[Megiddo|Məgiddō]]. Der, um den man dort vielleicht weint: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Die Ebene: [[Megiddo|Məgiddō]]. Der, um den man dort vielleicht weint: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## Woher wir das wissen
 

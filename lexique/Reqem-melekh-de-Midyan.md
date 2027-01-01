@@ -14,7 +14,7 @@
 
 ## Tué avec quatre autres
 
-Řèqèm est nommé le deuxième des cinq **məlākhīm**, les rois, que [[Yisraʾel|Yisřāʾél]] tue en [[Midyan|Midyān]] (*Nombres* 31:8). L'armée n'était pas partie seule. [[Pinḥas|Pīnəḥās]], le fils du **kohén**, marchait avec elle et portait les trompettes (*Nombres* 31:6).
+Řèqèm est nommé le deuxième des cinq **məlākhīm**, les rois, que [[Yisraʾel|YisřāʾÉl]] tue en [[Midyan|Midyān]] (*Nombres* 31:8). L'armée n'était pas partie seule. [[Pinḥas|Pīnəḥās]], le fils du **kohén**, marchait avec elle et portait les trompettes (*Nombres* 31:6).
 
 Après leur mort, on brûle leurs villes et leurs camps. Le pays où vivaient ces chefs passe à la tribu de [[Reʾuven|Řəʾūvén]] (*Josué* 13:21).
 
@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · רֶקֶם
 
 Plusieurs personnes portent ce nom ; le numéro 7552 est le leur à toutes.
+
+Nature : personne

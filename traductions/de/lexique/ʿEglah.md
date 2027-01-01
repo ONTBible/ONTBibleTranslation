@@ -32,3 +32,5 @@ Der Sohn: [[Yitreʿam|Yithřəʿām]].
 ## Source
 
 5698 · עֶגְלָה
+
+Nature : personne

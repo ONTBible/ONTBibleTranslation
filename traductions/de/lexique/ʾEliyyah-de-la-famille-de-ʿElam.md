@@ -1,4 +1,4 @@
-# ʾÉliyyāh aus der Familie von ʿÉlām
+# ʾÉliYYāh aus der Familie von ʿÉlām
 
 ## Aussprache
 
@@ -10,18 +10,18 @@
 
 ## Der **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) bedeutet „Yāh ist Gott“. Yāh ist eine Kurzform von **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) bedeutet „Yāh ist Gott“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Derselbe Name wie der nāvīʾ
 
-Jahrhunderte früher lebte ʾÉliyyāhū, dessen Name eine Langform desselben Namens ist. Er war ein **nāvīʾ**: Er trug das Wort von **YHWH**. Raben haben ihn an einem Bach ernährt (*1. Könige* 17:6). Dieser hier lebt nach der Rückkehr aus Bāvèl. Er ist aus der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], und er hat eine fremde Frau geheiratet. Sein Name schließt die Zeile seiner Familie, an sechster Stelle (*Esra* 10:26). Ein **kohén**, der ebenfalls [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] heißt, wird bei derselben Untersuchung genannt (*Esra* 10:21).
+Jahrhunderte früher lebte ʾÉliYYāhū, dessen Name eine Langform desselben Namens ist. Er war ein **nāvīʾ**: Er trug das Wort von **YHWH**. Raben haben ihn an einem Bach ernährt (*1. Könige* 17:6). Dieser hier lebt nach der Rückkehr aus Bāvèl. Er ist aus der Familie von [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], und er hat eine fremde Frau geheiratet. Sein Name schließt die Zeile seiner Familie, an sechster Stelle (*Esra* 10:26). Ein **kohén**, der ebenfalls [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]] heißt, wird bei derselben Untersuchung genannt (*Esra* 10:21).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh, Sohn von Yəřoḥām]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh, kohén aus der Familie von Ḥāřim]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh, Sohn von Yəřoḥām]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh, kohén aus der Familie von Ḥāřim]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · אֵלִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 452 gehört ihnen allen.
+
+Nature : personne

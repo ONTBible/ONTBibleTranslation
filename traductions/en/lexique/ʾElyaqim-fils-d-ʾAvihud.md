@@ -16,7 +16,7 @@
 
 A single verse carries three generations: [[Zerubbavel|Zəřubbāvèl]], then [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], then ʾÈlyāqīm, who in turn fathers [[Azor|Azōr]] (*Matthew* 1:13).
 
-His grandfather was governor of [[Yehudah|Yəhūdāh]] under the kings of [[Paras|Pāřas]]. Of him, we know neither the office, nor the city, nor the exact period. A much better-known [[ʾElyaqim|ʾÈlyāqīm]] was in charge of the palace in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+His grandfather was governor of [[Yehudah|Yəhūdāh]] under the kings of [[Paras|Pāřas]]. Of him, we know neither the office, nor the city, nor the exact period. A much better-known [[ʾElyaqim|ʾÈlyāqīm]] was in charge of the palace in the time of the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## In Greek
 
@@ -35,7 +35,7 @@ Son: [[Azor|Azōr]].
 Three other people bear it.
 
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, son of Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, son of Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, son of ḤilqiYYāhū]]
 - [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm, trumpet player at the celebration]]
 
 ## How we know this
@@ -50,3 +50,5 @@ Three other people bear it.
 G1662 · Ἐλιακίμ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

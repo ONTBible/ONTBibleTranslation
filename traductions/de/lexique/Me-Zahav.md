@@ -13,7 +13,7 @@
 
 ## Am Ende einer Familie
 
-Die Liste der Könige von [[ʾEdom|ʾĔdōm]] endet mit einer Frau, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. Sie ist Tochter von [[Matred|Matřéd]], und [[Matred|Matřéd]] ist „*Tochter von Mé Zāhāv*“ (*Genesis* 36:39; *1. Chronik* 1:50).
+Die Liste der Könige von [[ʾEdom|ʾĔdōm]] endet mit einer Frau, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]. Sie ist Tochter von [[Matred|Matřéd]], und [[Matred|Matřéd]] ist „*Tochter von Mé Zāhāv*“ (*Genesis* 36:39; *1. Chronik* 1:50).
 
 Gewöhnlich versteht man, dass Mé Zāhāv der Vater von [[Matred|Matřéd]] ist. Aber „Wasser aus Gold“ klingt auch wie ein Ortsname, und im Hebräischen kann man „Tochter“ einer Stadt sein. Der Text gibt nichts an, um es zu entscheiden.
 
@@ -30,3 +30,5 @@ Die Tochter: [[Matred|Matřéd]].
 ## Source
 
 4314 · מֵי זָהָב
+
+Nature : personne

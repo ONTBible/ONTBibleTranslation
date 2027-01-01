@@ -18,7 +18,7 @@ Two men are fighting, and [[Mosheh|Moshèh]] wants to make peace between them: t
 
 In the Septuagint, it chiefly stands for (*māʾas* / מָאַס | *apōtheomai* / ἀπωθέομαι), to reject, in 18 of the 53 uses compared, and then for another verb of rejection, in 11.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] asks: “*Has* **ʾĔlohīm** *pushed his people away? Certainly not!*” (*Romans* 11:1). His answer, in the next verse, takes up almost word for word a sentence of [[Shemuʾel|Shəmūʾél]]: **YHWH** will not abandon his people (*1 Samuel* 12:22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] asks: “*Has* **ʾĔlohīm** *pushed his people away? Certainly not!*” (*Romans* 11:1). His answer, in the next verse, takes up almost word for word a sentence of [[Shemuʾel|ShəmūʾÉl]]: **YHWH** will not abandon his people (*1 Samuel* 12:22).
 
 ## How we know this
 

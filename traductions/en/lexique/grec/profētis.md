@@ -11,7 +11,7 @@
 
 At Delphi, the Pythia gives the oracles. She is a woman, and the Greeks call her (*profētis* / προφῆτις). The word is the feminine of *profētēs*. It can also refer to the wife of a *profētēs*.
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it five times for (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), the feminine of **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] bears this title when she takes up the tambourine after the crossing of the sea (*Exodus* 15:20). So does [[Devorah|Dəvōřāh]], who judges [[Yisraʾel|Yisřāʾél]] (*Judges* 4:4).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it five times for (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), the feminine of **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] bears this title when she takes up the tambourine after the crossing of the sea (*Exodus* 15:20). So does [[Devorah|Dəvōřāh]], who judges [[Yisraʾel|YisřāʾÉl]] (*Judges* 4:4).
 
 “*And there was* [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], profētis” (*Luke* 2:36). She is a widow, very old, and she never leaves the Temple. She speaks about the child to all who are waiting for the deliverance of [[Yerushalayim|Yəřūshālayim]] (2:38).
 

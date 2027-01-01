@@ -10,7 +10,7 @@
 
 Für „die Augen schließen“ genügt ein einziges Verb, (*kammuō* / καμμύω). Es ist die verkürzte Form von *katamuō*.
 
-Es steht zweimal, beide Male im selben Wort von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Ihre Augen haben sie* geschlossen, *damit sie mit ihren Augen nicht sehen*“ (*Matthäus* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert es noch einmal in [[Rome|Rōmē]] (*Apostelgeschichte* 28:27).
+Es steht zweimal, beide Male im selben Wort von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Ihre Augen haben sie* geschlossen, *damit sie mit ihren Augen nicht sehen*“ (*Matthäus* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert es noch einmal in [[Rome|Rōmē]] (*Apostelgeschichte* 28:27).
 
 Das Hebräische sagte etwas anderes. **YHWH** gibt dort dem **nāvīʾ** einen Befehl: „*Seine Augen, verklebe sie*“ (*Jesaja* 6:10). Das hebräische Verb spricht vom Bestreichen, vom Zukleben der Lider. ==Im Griechischen ist der Befehl verschwunden: Die Leute selbst schließen die Augen.== Schon die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dieses Verb gewählt, und die beiden Bücher folgen ihr.
 

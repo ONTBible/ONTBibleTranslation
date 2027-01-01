@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay, fils de Nəʿařyāh
+# ʾÈlYōʿénay, fils de NəʿařYāh
 
 ## Prononciation
 
@@ -9,31 +9,31 @@
 
 ## Le **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). Le nom veut dire « vers **YHWH** sont mes yeux ».
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי). Le nom veut dire « vers **YHWH** sont mes yeux ».
 
 ## Père de sept fils
 
 Un chant dit la même chose que ce nom : les serviteurs regardent la main de leur maître, « *ainsi nos yeux vers **YHWH*** » (*Psaumes* 123:2).
 
-ʾÈlyōʿénay est l'aîné, ou du moins le premier nommé, des trois fils de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] (*1 Chroniques* 3:23). Il a lui-même sept fils, de [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]] à [[ʿAnani|ʿĂnānī]] (*1 Chroniques* 3:24). ==Avec eux finit la liste des descendants de [[Dawid|Dāwid]].== Ce sont les derniers que l'auteur des *Chroniques* connaît, ou veut nommer.
+ʾÈlYōʿénay est l'aîné, ou du moins le premier nommé, des trois fils de [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] (*1 Chroniques* 3:23). Il a lui-même sept fils, de [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]] à [[ʿAnani|ʿĂnānī]] (*1 Chroniques* 3:24). ==Avec eux finit la liste des descendants de [[Dawid|Dāwid]].== Ce sont les derniers que l'auteur des *Chroniques* connaît, ou veut nommer.
 
 ## Voir aussi
 
-Sa maison : [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] son père.
+Sa maison : [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] son père.
 
-Ses frères : [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]] et [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Ses frères : [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]] et [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
-Ses enfants : [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] et [[ʿAnani|ʿĂnānī]].
+Ses enfants : [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] et [[ʿAnani|ʿĂnānī]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay de la famille de Zattūʾ]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay de la tribu de Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, fils de Bèkhèř]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, joueur de trompette à la fête]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén de la famille de Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay de la famille de Zattūʾ]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay de la tribu de Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, fils de Bèkhèř]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, joueur de trompette à la fête]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén de la famille de Pashḥūř]]
 
 ## D'où nous le savons
 
@@ -46,3 +46,5 @@ Cinq autres personnes le portent.
 — · אֶלְיוֹעֵינַי
 
 Plusieurs personnes portent ce nom ; le numéro 454 est le leur à toutes.
+
+Nature : personne

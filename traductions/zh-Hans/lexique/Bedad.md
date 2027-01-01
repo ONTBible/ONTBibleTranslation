@@ -30,3 +30,5 @@ Bədad（伯达德）是 [[Hadad-fils-de-Bedad|Hădad]]（哈˘达德）的父�
 ## Source
 
 911 · בְּדַד
+
+Nature : personne

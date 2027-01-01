@@ -40,3 +40,5 @@
 ## Source
 
 G4499 · Ῥόδος
+
+Nature : lieu

@@ -31,3 +31,5 @@
 ## Source
 
 1199 · בַּעֲרָא
+
+Nature : personne

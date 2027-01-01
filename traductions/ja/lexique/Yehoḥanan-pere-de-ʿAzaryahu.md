@@ -1,4 +1,4 @@
-# Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父
+# Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父
 
 ## 発音
 
@@ -15,24 +15,24 @@
 
 ## ʾÈfřayim（エㇷライィㇺ）のある父
 
-息子の[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）は、[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）部族の長の一人です。この息子は、捕虜を連れて帰って来る勝ち戦の軍に、いけないと言う勇気を持っていました（*歴代誌下* 28:12）。Yəhōḥānān（イェ˘ホーʿハーナーン）が出てくるのは、[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）が誰の息子かを示すためだけです。北の王国はずっと前に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）と別れましたが、そこでもまだ、**YHWH**の名が聞こえる名を子どもにつけているのです。
+息子の[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]]（ʿア˘ザㇽヤーフー）は、[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ）部族の長の一人です。この息子は、捕虜を連れて帰って来る勝ち戦の軍に、いけないと言う勇気を持っていました（*歴代誌下* 28:12）。Yəhōḥānān（イェ˘ホーʿハーナーン）が出てくるのは、[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]]（ʿア˘ザㇽヤーフー）が誰の息子かを示すためだけです。北の王国はずっと前に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）と別れましたが、そこでもまだ、**YHWH**の名が聞こえる名を子どもにつけているのです。
 
 ## あわせて読む
 
-息子：[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]]（ʿア˘ザㇽヤーフー）。
+息子：[[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū]]（ʿア˘ザㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařyāh（ア˘マㇽヤー）の一族の人]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařYāh（ア˘マㇽヤー）の一族の人]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān（イェ˘ホーʿハーナーン）、Bévay（ベーヴァィ）の一族の人]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の軍の長]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の息子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、Tōviyyāh（トーヴィッヤー）の息子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、TōviYYāh（トーヴィッヤー）の息子]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（イェ˘ホーʿハーナーン）、城壁の祝いにいた人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の父]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（イェ˘ホーʿハーナーン）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -46,3 +46,5 @@
 — · יְהוֹחָנָן
 
 この名を持つ人は何人もいます。3076番は、その全員に共通の番号です。
+
+Nature : personne

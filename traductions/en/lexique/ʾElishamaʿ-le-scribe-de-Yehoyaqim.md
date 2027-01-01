@@ -16,7 +16,7 @@
 
 ʾĔlīshāmāʿ is the scribe of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: he keeps the kingdom's writings. The **sāřīm**, the high officials, meet in his room, in the palace.
 
-It is there that people come to tell them that [[Barukh|Bāřūkh]] is reading in public a scroll by [[Yirmeyahu|Yiřməyāhū]]. He is sent for, he reads, and they are all afraid. They advise him to hide with [[Yirmeyahu|Yiřməyāhū]], and to let no one know where (*Jeremiah* 36:19).
+It is there that people come to tell them that [[Barukh|Bāřūkh]] is reading in public a scroll by [[Yirmeyahu|YiřməYāhū]]. He is sent for, he reads, and they are all afraid. They advise him to hide with [[Yirmeyahu|YiřməYāhū]], and to let no one know where (*Jeremiah* 36:19).
 
 ## The scroll put aside
 
@@ -29,10 +29,10 @@ Before going to speak to the **mèlèkh**, they leave the scroll with ʾĔlīsh�
 Five other people bear it.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, son of Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, son of Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, son of YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, son of ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén under Yəhōshāfāt]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, father of Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, father of NəthanYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Five other people bear it.
 — · אֱלִישָׁמָע
 
 Several people bear this name; the number 476 belongs to all of them.
+
+Nature : personne

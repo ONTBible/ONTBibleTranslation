@@ -2,9 +2,9 @@
 
 ## Un officier au bord du lac
 
-Il est centurion : il commande une centaine de soldats. Il vit à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac de [[Galil|Gālīl]]. Il n'est pas de [[Yisraʾel|Yisřāʾél]], mais il a fait bâtir la synagogue de la ville (*Luc* 7:5). Aucun des deux récits ne dit son nom.
+Il est centurion : il commande une centaine de soldats. Il vit à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac de [[Galil|Gālīl]]. Il n'est pas de [[Yisraʾel|YisřāʾÉl]], mais il a fait bâtir la synagogue de la ville (*Luc* 7:5). Aucun des deux récits ne dit son nom.
 
-Chez lui, quelqu'un est couché et va mourir. *Luc* 7:2 dit que c'est un serviteur, et que le centurion tient à lui. *Matthieu* 8:6 emploie un mot grec, *pais*, qui veut dire « enfant » ou « serviteur ». Il est paralysé et souffre beaucoup.
+Chez lui, [[Le-serviteur-du-centurion-de-Kefar-Naḥum|quelqu'un]] est couché et va mourir. *Luc* 7:2 dit que c'est un serviteur, et que le centurion tient à lui. *Matthieu* 8:6 emploie un mot grec, *pais*, qui veut dire « enfant » ou « serviteur ». Il est paralysé et souffre beaucoup.
 
 ## Deux façons de raconter
 
@@ -20,7 +20,7 @@ Il s'explique avec ce qu'il connaît, l'armée. Il a des chefs au-dessus de lui 
 
 ## Yéshūaʿ étonné
 
-Les récits montrent rarement [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] surpris. Ici, il l'est. Il se tourne vers la foule qui le suit : « *Même en [[Yisraʾel|Yisřāʾél]], je n'ai pas trouvé une si grande **ʾĕmūnāh*** » (*Luc* 7:9). L'**ʾĕmūnāh**, c'est s'appuyer sur quelqu'un de tout son poids. ==L'homme qu'il donne en exemple est un étranger, un officier.==
+Les récits montrent rarement [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] surpris. Ici, il l'est. Il se tourne vers la foule qui le suit : « *Même en [[Yisraʾel|YisřāʾÉl]], je n'ai pas trouvé une si grande **ʾĕmūnāh*** » (*Luc* 7:9). L'**ʾĕmūnāh**, c'est s'appuyer sur quelqu'un de tout son poids. ==L'homme qu'il donne en exemple est un étranger, un officier.==
 
 Dans *Matthieu*, il ajoute que beaucoup viendront de l'orient et de l'occident pour s'asseoir à table avec [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Matthieu* 8:11).
 
@@ -33,3 +33,5 @@ Le malade guérit à l'heure même. Les amis rentrent et le trouvent en bonne sa
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

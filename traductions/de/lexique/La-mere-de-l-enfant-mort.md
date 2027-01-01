@@ -23,3 +23,5 @@ Der Text erklärt es nicht. Er sagt nicht, ob es die Eifersucht oder der Schmerz
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

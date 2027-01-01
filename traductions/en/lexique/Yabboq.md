@@ -17,19 +17,19 @@
 
 He is left alone. “*And a man wrestled with him until the coming up of the dawn*” (*Genesis* 32:25 (32:24)).
 
-“He wrestled” is *wa-yéʾāvéq*. ==The stream, the wrestling and the man answer one another in the ear: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== In the morning, he limps, and he has a new name: [[Yisraʾel|Yisřāʾél]].
+“He wrestled” is *wa-yéʾāvéq*. ==The stream, the wrestling and the man answer one another in the ear: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== In the morning, he limps, and he has a new name: [[Yisraʾel|YisřāʾÉl]].
 
 ## A border
 
 The Yabboq flows east of the [[Yarden|Yařdén]]. It rises near [[Rabbah|Řabbāh]], the city of the sons of [[ʿAmmon|ʿAmmōn]]. It makes a wide loop, then goes down to the [[Yarden|Yařdén]] through a deep gorge, which cuts the land of [[Gilʿad|Gilʿād]] in two.
 
-So it serves as a border. [[Yisraʾel|Yisřāʾél]] defeats King [[Siḥon|Sīḥōn]] and takes his land, “*from the [[ʾArnon|ʾAřnōn]] to the Yabboq*” (*Numbers* 21:24). Later, the king of [[ʿAmmon|ʿAmmōn]] claims this same land from [[Yiftaḥ|Yiftāḥ]] (*Judges* 11:13).
+So it serves as a border. [[Yisraʾel|YisřāʾÉl]] defeats King [[Siḥon|Sīḥōn]] and takes his land, “*from the [[ʾArnon|ʾAřnōn]] to the Yabboq*” (*Numbers* 21:24). Later, the king of [[ʿAmmon|ʿAmmōn]] claims this same land from [[Yiftaḥ|Yiftāḥ]] (*Judges* 11:13).
 
 Today it is called the Zarqa, “the blue one”. We do not know at which ford [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] crossed.
 
 ## See also
 
-The one who crosses it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The place of the wrestling: [[Peniʾel|Pənīʾél]]. The other stream: [[ʾArnon|ʾAřnōn]].
+The one who crosses it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The place of the wrestling: [[Peniʾel|PənīʾÉl]]. The other stream: [[ʾArnon|ʾAřnōn]].
 
 ## How we know this
 
@@ -41,3 +41,5 @@ The one who crosses it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The place of t
 ## Source
 
 2999 · יַבֹּק
+
+Nature : lieu

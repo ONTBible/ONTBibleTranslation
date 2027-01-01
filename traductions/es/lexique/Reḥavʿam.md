@@ -17,7 +17,7 @@
 
 ## «Aligera nuestra carga»
 
-[[Shelomoh|Shəlomoh]] ha muerto. Su hijo Řəḥavʿām tiene cuarenta y un años. Va a [[Shekhem|Shəkhèm]], adonde todo [[Yisraʾel|Yisřāʾél]] ha venido para hacerlo **mèlèkh**.
+[[Shelomoh|Shəlomoh]] ha muerto. Su hijo Řəḥavʿām tiene cuarenta y un años. Va a [[Shekhem|Shəkhèm]], adonde todo [[Yisraʾel|YisřāʾÉl]] ha venido para hacerlo **mèlèkh**.
 
 El pueblo pone una condición. [[Shelomoh|Shəlomoh]] les impuso duros trabajos: «*Tu padre hizo penoso nuestro yugo*». Que lo aligere, y lo servirán (*1 Reyes* 12:4). Un yugo es la pieza de madera que se pone sobre el cuello de los bueyes. Řəḥavʿām pide tres días.
 
@@ -27,15 +27,15 @@ Consulta primero a los ancianos, que aconsejaban a su padre. Respóndeles con pa
 
 Al tercer día, [[Yarovʿam|Yāřovʿām]] y el pueblo vuelven. Řəḥavʿām habla como los jóvenes: «*Mi padre los corrigió con látigos; yo los corregiré con escorpiones*» (*1 Reyes* 12:14).
 
-La respuesta es inmediata: «*¿Qué parte tenemos en [[Dawid|Dāwid]]? ¡A tus tiendas, [[Yisraʾel|Yisřāʾél]]!*» (*1 Reyes* 12:16). Y cada uno vuelve a su casa.
+La respuesta es inmediata: «*¿Qué parte tenemos en [[Dawid|Dāwid]]? ¡A tus tiendas, [[Yisraʾel|YisřāʾÉl]]!*» (*1 Reyes* 12:16). Y cada uno vuelve a su casa.
 
 Řəḥavʿām les envía a [[ʾAdoram|ʾĂdořām]], el jefe de los trabajos forzados. Lo matan a pedradas. ==El **mèlèkh** salta a su carro y huye a [[Yerushalayim|Yəřūshālayim]].== Ya solo le queda [[Yehudah|Yəhūdāh]], con [[Binyamin|Binyāmin]]. El relato añade que eso venía de **YHWH**, que se lo había anunciado a [[Yarovʿam|Yāřovʿām]].
 
 ## Una guerra detenida con una palabra
 
-Reúne a ciento ochenta mil hombres para recuperar lo que ha perdido. Un hombre de **ʾĔlohīm**, [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]], viene a decirle que no combata contra sus hermanos. Řəḥavʿām escucha, y todos vuelven a sus casas (*1 Reyes* 12:24).
+Reúne a ciento ochenta mil hombres para recuperar lo que ha perdido. Un hombre de **ʾĔlohīm**, [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]], viene a decirle que no combata contra sus hermanos. Řəḥavʿām escucha, y todos vuelven a sus casas (*1 Reyes* 12:24).
 
-Fortifica entonces quince ciudades, entre ellas [[Beit-Leḥem|Béth Lèḥèm]] y [[Ḥevron|Ḥèvřōn]]. Pone en ellas jefes, víveres y armas (*2 Crónicas* 11:5-12). Tiene dieciocho mujeres y sesenta concubinas. A la que más ama es a [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. Prepara a su hijo [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] para reinar después de él.
+Fortifica entonces quince ciudades, entre ellas [[Beit-Leḥem|Béth Lèḥèm]] y [[Ḥevron|Ḥèvřōn]]. Pone en ellas jefes, víveres y armas (*2 Crónicas* 11:5-12). Tiene dieciocho mujeres y sesenta concubinas. A la que más ama es a [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. Prepara a su hijo [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] para reinar después de él.
 
 ## Escudos de bronce
 
@@ -61,7 +61,7 @@ Sus hermanas: [[Tafat|Tāfath]] y [[Basemat|Bāsəmath]].
 
 Sus mujeres: [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] y [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 
-Sus hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Sus hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Cómo lo sabemos
 
@@ -74,3 +74,5 @@ Sus hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Re�
 
 7346 · רְחַבְעָם
 G4497 · Ῥοβοάμ
+
+Nature : personne

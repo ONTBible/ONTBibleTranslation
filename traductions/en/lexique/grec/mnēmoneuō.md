@@ -22,7 +22,7 @@ A woman giving birth is in pain. Once the child is born, “*she no longer* mnē
 
 ### To recall or to mention
 
-The verb also means “to make mention”. [[Yosef-fils-de-Yaʿaqov|Yōséf]], as he was dying, “emnēmoneusen *about the going out of the sons of* [[Yisraʾel|Yisřāʾél]]” (*Hebrews* 11:22). He spoke of it, for it had not yet taken place.
+The verb also means “to make mention”. [[Yosef-fils-de-Yaʿaqov|Yōséf]], as he was dying, “emnēmoneusen *about the going out of the sons of* [[Yisraʾel|YisřāʾÉl]]” (*Hebrews* 11:22). He spoke of it, for it had not yet taken place.
 
 ## How we know this
 

@@ -15,13 +15,13 @@
 
 ## A name also given to a city
 
-Ḥèftsī-Vāh is the **ʾishshāh** of [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Her son [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] becomes **mèlèkh** at twelve years old and reigns fifty-five years in [[Yerushalayim|Yəřūshālayim]]. It is on this occasion that the text gives the mother's name (*2 Kings* 21:1). It says nothing else about her.
+Ḥèftsī-Vāh is the **ʾishshāh** of [[Ḥizqiyyahu|ḤizqiYYāhū]]. Her son [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] becomes **mèlèkh** at twelve years old and reigns fifty-five years in [[Yerushalayim|Yəřūshālayim]]. It is on this occasion that the text gives the mother's name (*2 Kings* 21:1). It says nothing else about her.
 
 The book of *Isaiah* takes up these words for [[Yerushalayim|Yəřūshālayim]]. She will no longer be called “Abandoned”. “*You will be called Ḥèftsī-Vāh*”, for **YHWH** takes delight in you (*Isaiah* 62:4).
 
 ## See also
 
-**ʾīsh**: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+**ʾīsh**: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 Son: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]].
 
@@ -35,3 +35,5 @@ Son: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]].
 — · חֶפְצִי־בָהּ
 
 The number 2657 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

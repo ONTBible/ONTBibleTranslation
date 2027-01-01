@@ -13,7 +13,7 @@
 
 ## Una familia con el nombre de Mōʾāv
 
-ʿAdnāʾ es el primero de los ocho hombres de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] casados con extranjeras (*Esdras* 10:30). [[Moʾav|Mōʾāv]] es también el nombre de un pueblo vecino. Figura entre aquellos de los que [[Yisraʾel|Yisřāʾél]], según dicen los jefes a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], no se ha separado (*Esdras* 9:1). Sin embargo, esta familia es de verdad de [[Yisraʾel|Yisřāʾél]], y volvió de [[Bavel|Bāvèl]] con las demás. El libro no explica de dónde le viene el nombre. El otro [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] de la Biblia es un **kohén** (*Nehemías* 12:15).
+ʿAdnāʾ es el primero de los ocho hombres de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] casados con extranjeras (*Esdras* 10:30). [[Moʾav|Mōʾāv]] es también el nombre de un pueblo vecino. Figura entre aquellos de los que [[Yisraʾel|YisřāʾÉl]], según dicen los jefes a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], no se ha separado (*Esdras* 9:1). Sin embargo, esta familia es de verdad de [[Yisraʾel|YisřāʾÉl]], y volvió de [[Bavel|Bāvèl]] con las demás. El libro no explica de dónde le viene el nombre. El otro [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] de la Biblia es un **kohén** (*Nehemías* 12:15).
 
 ## El mismo nombre
 
@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · עַדְנָא
 
 Varias personas llevan este nombre; el número 5733 es el de todas ellas.
+
+Nature : personne

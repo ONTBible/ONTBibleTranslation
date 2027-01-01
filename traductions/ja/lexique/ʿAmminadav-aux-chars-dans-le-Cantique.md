@@ -22,7 +22,7 @@
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（ʿアㇺミーナーダーヴ）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の子らの長]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（ʿアㇺミーナーダーヴ）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の子らの長]]
 - [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv（ʿアㇺミーナーダーヴ）、Řām（ラーㇺ）の息子]]
 
 ## どうして分かるのか
@@ -34,3 +34,5 @@
 ## Source
 
 5993 · עַמִּינָדָב
+
+Nature : personne

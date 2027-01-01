@@ -42,3 +42,5 @@ Three other people bear it.
 — · יְהוֹשָׁפָט
 
 Several people bear this name; the number 3092 belongs to all of them.
+
+Nature : personne

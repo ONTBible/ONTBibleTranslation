@@ -37,3 +37,5 @@ Es Creta, la mayor de las islas griegas, de 260 kilómetros de largo. Allí viv�
 ## Source
 
 G2914 · Κρήτη
+
+Nature : lieu

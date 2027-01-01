@@ -38,3 +38,5 @@ Yōkhèvèd（ヨーッヘヴェㇳ゙）は[[Mitsrayim|Mitsřayim]]（ミツラ
 ## Source
 
 3115 · יוֹכֶבֶד
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Es una bebida fermentada que embriaga, nombrada al lado del vino y distinta de él. (*Sikera* / σίκερα) no es una palabra griega de origen: es el hebreo *shékhāř* (שֵׁכָר), probablemente pasado por el arameo. La Septuaginta, la traducción griega de la Biblia hebrea, ya la había conservado así.
 
-Un **malʾākh** le anuncia a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] un hijo: «*no beberá vino ni* sikera» (*Lucas* 1:15). El vino y el *shékhāř* van juntos en la regla del *nāzīř*, el que se pone aparte para **YHWH** (*Números* 6:3).
+Un **malʾākh** le anuncia a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] un hijo: «*no beberá vino ni* sikera» (*Lucas* 1:15). El vino y el *shékhāř* van juntos en la regla del *nāzīř*, el que se pone aparte para **YHWH** (*Números* 6:3).
 
 ## Cómo lo sabemos
 

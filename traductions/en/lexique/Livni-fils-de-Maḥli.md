@@ -42,3 +42,5 @@ One other person bears it.
 — · לִבְנִי
 
 Several people bear this name; the number 3845 belongs to all of them.
+
+Nature : personne

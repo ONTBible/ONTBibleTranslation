@@ -42,3 +42,5 @@ Two other people bear it.
 — · שַׁמַּי
 
 Several people bear this name; the number 8060 belongs to all of them.
+
+Nature : personne

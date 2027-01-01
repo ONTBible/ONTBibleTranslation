@@ -24,9 +24,9 @@ C'est la haute plaine autour du grand coude du [[Prat|Pəřāth]], l'Euphrate, b
 
 ## Des ennemis venus de là
 
-[[Bilʿam|Bilʿām]] est de ce pays. [[Moʾav|Mōʾāv]] l'a payé pour qu'il maudisse [[Yisraʾel|Yisřāʾél]] (*Deutéronome* 23:5 (23:4)).
+[[Bilʿam|Bilʿām]] est de ce pays. [[Moʾav|Mōʾāv]] l'a payé pour qu'il maudisse [[Yisraʾel|YisřāʾÉl]] (*Deutéronome* 23:5 (23:4)).
 
-Un de ses rois, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], tient [[Yisraʾel|Yisřāʾél]] huit ans, jusqu'à ce qu'[[ʿOtniʾel|ʿOthnīʾél]] le batte (*Juges* 3:8-10).
+Un de ses rois, [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], tient [[Yisraʾel|YisřāʾÉl]] huit ans, jusqu'à ce qu'[[ʿOtniʾel|ʿOthnīʾÉl]] le batte (*Juges* 3:8-10).
 
 Et quand [[Ḥanun-fils-de-Naḥash|Ḥānūn]], roi d'[[ʿAmmon|ʿAmmōn]], se fâche avec [[Dawid|Dāwid]], il envoie mille talents d'argent, là-bas, à [[Maʿakhah-royaume-arameen|Maʿăkhāh]] et à [[Tsovah|Tsōvāh]], pour louer des chars et des cavaliers (*1 Chroniques* 19:6).
 
@@ -51,3 +51,5 @@ Le peuple : [[ʾAram|ʾĂřām]]. Celle qui part de là pour toujours : [[Rivqah
 
 763 · אֲרַם נַהֲרַיִם
 G3318 · Μεσοποταμία
+
+Nature : lieu

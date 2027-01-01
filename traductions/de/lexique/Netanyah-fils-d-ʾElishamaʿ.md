@@ -1,4 +1,4 @@
-# Nəthanyāh, Sohn von ʾĔlīshāmāʿ
+# NəthanYāh, Sohn von ʾĔlīshāmāʿ
 
 ## Aussprache
 
@@ -11,35 +11,35 @@
 
 ## Der **Shém**
 
-(*Nəthanyāh* / נְתַנְיָה) bedeutet „Yāh hat gegeben“, von *nāthan*, geben. *Yāh* ist eine Kurzform von **YHWH**.
+(*NəthanYāh* / נְתַנְיָה) bedeutet „Yāh hat gegeben“, von *nāthan*, geben. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Vater eines Mörders
 
-Nəthanyāh spricht nicht und tut nichts in der Erzählung. Man nennt ihn, weil sein Sohn, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] getötet hat, den Statthalter, den [[Bavel|Bāvèl]] an die Spitze des Landes gestellt hatte.
+NəthanYāh spricht nicht und tut nichts in der Erzählung. Man nennt ihn, weil sein Sohn, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] getötet hat, den Statthalter, den [[Bavel|Bāvèl]] an die Spitze des Landes gestellt hatte.
 
-Der Text schreibt fast überall „[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]*, Sohn von Nəthanyāh*“. Man liest es, als er in [[Mitspah|Mitspāh]] ankommt, als er am Tisch des Statthalters isst, als er aufsteht, um ihn niederzuschlagen. Man liest es noch, als er zu den Söhnen von [[ʿAmmon|ʿAmmōn]] flieht (*Jeremia* 41:15).
+Der Text schreibt fast überall „[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]]*, Sohn von NəthanYāh*“. Man liest es, als er in [[Mitspah|Mitspāh]] ankommt, als er am Tisch des Statthalters isst, als er aufsteht, um ihn niederzuschlagen. Man liest es noch, als er zu den Söhnen von [[ʿAmmon|ʿAmmōn]] flieht (*Jeremia* 41:15).
 
 ## Eine königliche Familie
 
-Eine Einzelheit erklärt vielleicht, warum diese Familie wichtig ist. Zweimal geht der Text weiter zurück als bis zu Nəthanyāh: „[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]]*, Sohn von Nəthanyāh, Sohn von [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], aus königlicher Nachkommenschaft*“ (*2. Könige* 25:25; *Jeremia* 41:1).
+Eine Einzelheit erklärt vielleicht, warum diese Familie wichtig ist. Zweimal geht der Text weiter zurück als bis zu NəthanYāh: „[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]]*, Sohn von NəthanYāh, Sohn von [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], aus königlicher Nachkommenschaft*“ (*2. Könige* 25:25; *Jeremia* 41:1).
 
-Nəthanyāh gehörte also zum Haus der Könige von [[Yehudah|Yəhūdāh]]. [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] dagegen wird nicht als Verwandter der Könige vorgestellt: Sein Vater [[ʾAḥiqam|ʾĂḥīqām]] und sein Großvater [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] dienten am Hof. Diesem Mann hat [[Bavel|Bāvèl]] das Land anvertraut. Der Text stellt die beiden Familien nebeneinander. Er sagt nicht, dass das der Grund für den Mord ist.
+NəthanYāh gehörte also zum Haus der Könige von [[Yehudah|Yəhūdāh]]. [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] dagegen wird nicht als Verwandter der Könige vorgestellt: Sein Vater [[ʾAḥiqam|ʾĂḥīqām]] und sein Großvater [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] dienten am Hof. Diesem Mann hat [[Bavel|Bāvèl]] das Land anvertraut. Der Text stellt die beiden Familien nebeneinander. Er sagt nicht, dass das der Grund für den Mord ist.
 
 ## Was man über ihn nicht weiß
 
-War er noch am Leben, als sein Sohn mit zehn Männern nach [[Mitspah|Mitspāh]] kam? War er nach [[Bavel|Bāvèl]] verschleppt worden? Nichts sagt es. Ein anderer [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]], ein Musiker, lebte zur Zeit von [[Dawid|Dāwid]].
+War er noch am Leben, als sein Sohn mit zehn Männern nach [[Mitspah|Mitspāh]] kam? War er nach [[Bavel|Bāvèl]] verschleppt worden? Nichts sagt es. Ein anderer [[Netanyah-fils-d-ʾAsaf|NəthanYāh]], ein Musiker, lebte zur Zeit von [[Dawid|Dāwid]].
 
 ## Siehe auch
 
 Das Haus: [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], der Vater.
 
-Der Sohn: [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]].
+Der Sohn: [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Netanyah-fils-d-ʾAsaf|Nəthanyāh, Sohn von ʾĀsāf]]
+- [[Netanyah-fils-d-ʾAsaf|NəthanYāh, Sohn von ʾĀsāf]]
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Eine weitere Person trägt ihn.
 — · נְתַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5418 gehört ihnen allen.
+
+Nature : personne

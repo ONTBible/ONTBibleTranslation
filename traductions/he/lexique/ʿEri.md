@@ -32,3 +32,5 @@
 ## Source
 
 6179 · עֵרִי
+
+Nature : personne

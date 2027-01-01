@@ -33,3 +33,5 @@ The one who goes there: [[Titos|Titos]]. The others who are absent: [[Demas|Dēm
 G1149 · Δαλματία
 
 This name comes to us only from the Greek.
+
+Nature : lieu

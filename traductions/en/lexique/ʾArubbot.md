@@ -34,3 +34,5 @@ The steward: [[Ben-Ḥesed|Bèn-Ḥèsèd]]. The king: [[Shelomoh|Shəlomoh]].
 ## Source
 
 700 · אֲרֻבּוֹת
+
+Nature : lieu

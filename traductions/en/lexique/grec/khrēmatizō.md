@@ -11,7 +11,7 @@
 
 At first, (*khrēmatizō* / χρηματίζω) was a business verb: to negotiate, to deal with a question in an assembly. Then it came to be said of the magistrate or the king who gives his answer, and of the god who answers the person consulting him.
 
-Here, seven uses out of nine speak of an instruction or a warning from a divine source. The magi leave by another road, “khrēmatisthentes *in a dream not to go back to* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]” (*Matthew* 2:12). In the Septuagint, the Greek translation of the Hebrew Bible, five uses out of eight stand for (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω), “to speak”. You read it in the book of [[Yirmeyahu|Yiřməyāhū]], when **YHWH** speaks to him (*Jeremiah* 30:2), or when he has to tell the people what **YHWH** has commanded (*Jeremiah* 26:2).
+Here, seven uses out of nine speak of an instruction or a warning from a divine source. The magi leave by another road, “khrēmatisthentes *in a dream not to go back to* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]” (*Matthew* 2:12). In the Septuagint, the Greek translation of the Hebrew Bible, five uses out of eight stand for (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω), “to speak”. You read it in the book of [[Yirmeyahu|YiřməYāhū]], when **YHWH** speaks to him (*Jeremiah* 30:2), or when he has to tell the people what **YHWH** has commanded (*Jeremiah* 26:2).
 
 The other two uses are a surprise: there the verb means “to bear a name”, perhaps the name under which someone does business. It was in [[Antiokheia-de-Syrie|Antiokheia]] that the disciples first bore the name of [[Khristianoi]] (*Acts of the Apostles* 11:26).
 

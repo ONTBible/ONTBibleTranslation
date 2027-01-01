@@ -12,7 +12,7 @@ One step, then another: (*probainō* / προβαίνω) is to go further on. At
 
 ### Going forward in days
 
-You go forward in age too. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] had no child, and both of them were “probebēkotes *in their days*” (*Luke* 1:7). The same expression is used for [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], “*well along in many days*” (*Luke* 2:36).
+You go forward in age too. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] had no child, and both of them were “probebēkotes *in their days*” (*Luke* 1:7). The same expression is used for [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], “*well along in many days*” (*Luke* 2:36).
 
 It comes from the Hebrew Bible. In the Septuagint, its Greek translation, the six uses compared all stand for (*bōʾ* / בּוֹא | *probainō* / προβαίνω), “to come”, “to go in”. There [[ʾAvraham|ʾAvřāhām]] and [[Sarah|Sāřāh]] are old, “*bāʾīm ba-yāmīm*” (*Genesis* 18:11): word for word, ==come into the days==. The story in *Luke* speaks of this old couple in the words used for the other one.
 

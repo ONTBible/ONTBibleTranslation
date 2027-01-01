@@ -41,3 +41,5 @@
 ## Source
 
 2999 · יַבֹּק
+
+Nature : lieu

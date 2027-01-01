@@ -32,3 +32,5 @@ Khouzas（ッフーザㇲ′）は[[Herodes-le-tetrarque-de-Galil|Hērōdēs]]�
 G5529 · Χουζᾶς
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Χουζᾶς。
+
+Nature : personne

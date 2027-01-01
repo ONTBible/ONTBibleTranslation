@@ -13,7 +13,7 @@ Das Blatt eines Baumes ist ein (*fullon* / φύλλον). Das Griechische sprich
 
 Fünf von sechs Stellen handeln von einem Feigenbaum. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat Hunger. Von weitem sieht er einen, „*der* fulla *hatte*“; er geht hin, und „*er fand nichts als* fulla, *denn es war nicht die Zeit der Feigen*“ (*Markus* 11:13). Anderswo kündigen dieselben Blätter eine Jahreszeit an: Wenn sie herauskommen, „*wisst ihr, dass der Sommer nahe ist*“ (*Matthäus* 24:32).
 
-Die letzte Stelle führt an den Fluss der kommenden Stadt. Der Baum des Lebens trägt dort jeden Monat Frucht, „*und die* fulla *des Baumes sind für die Heilung der* **gōyim**“ (*Offenbarung* 22:2). Schon [[Yeḥezqeʾl|Yəḥèzqéʾl]] hatte an einem Wasser, das aus dem Heiligtum kam, Bäume gesehen, deren Blatt heilt (*Ezechiel* 47:12).
+Die letzte Stelle führt an den Fluss der kommenden Stadt. Der Baum des Lebens trägt dort jeden Monat Frucht, „*und die* fulla *des Baumes sind für die Heilung der* **gōyim**“ (*Offenbarung* 22:2). Schon [[Yeḥezqeʾl|YəḥèzqÉʾl]] hatte an einem Wasser, das aus dem Heiligtum kam, Bäume gesehen, deren Blatt heilt (*Ezechiel* 47:12).
 
 ## Woher wir das wissen
 

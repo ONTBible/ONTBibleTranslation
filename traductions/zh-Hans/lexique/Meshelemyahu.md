@@ -1,4 +1,4 @@
-# Məshèlèmyāhū（默榭列姆雅¯胡¯）
+# MəshèlèmYāhū（默榭列姆雅¯胡¯）
 
 ## 读音
 
@@ -12,21 +12,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ）（默榭列姆雅¯胡¯）。里面可以认出 *Yāhū*，那是 **YHWH** 的一个简短形式，还有一个意思是“归还”“补足”的动词。确切的意思不能确定。这个名字也写成 Məshèlèmyāh。
+（*MəshèlèmYāhū* / מְשֶׁלֶמְיָהוּ）（默榭列姆雅¯胡¯）。里面可以认出 *Yāhū*，那是 **YHWH** 的一个简短形式，还有一个意思是“归还”“补足”的动词。确切的意思不能确定。这个名字也写成 MəshèlèmYāh。
 
 ## 一道门，十八个人
 
-在 [[Dawid|Dāwid]]（达¯威德）的时代，圣所的守门人编成了班次。名单的开头是 Məshèlèmyāhū（默榭列姆雅¯胡¯）。他是 [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]]（廓¯嘞′）的儿子，属于 [[Qoraḥ|Qořaḥ]]（廓喇合）家（*历代志上* 26:1）。他有七个儿子，连同他的兄弟，一共十八个“*有力气的*”人（*历代志上* 26:9）。要守住一道门、挡住人群，没有力气不行。
+在 [[Dawid|Dāwid]]（达¯威德）的时代，圣所的守门人编成了班次。名单的开头是 MəshèlèmYāhū（默榭列姆雅¯胡¯）。他是 [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]]（廓¯嘞′）的儿子，属于 [[Qoraḥ|Qořaḥ]]（廓喇合）家（*历代志上* 26:1）。他有七个儿子，连同他的兄弟，一共十八个“*有力气的*”人（*历代志上* 26:9）。要守住一道门、挡住人群，没有力气不行。
 
 ## 抽签
 
-岗位不是自己挑的，要抽签。“*东边的签落在 Shèlèmyāhū（榭列姆雅¯胡¯）身上*”（*历代志上* 26:14）。这还是他，名字缩短了。东边是太阳升起的那一边。那里有六个 [[Lewi|Ləwiyyim]]（乐威伊易姆）站岗，北边和南边每天只有四个（*历代志上* 26:17）。
+岗位不是自己挑的，要抽签。“*东边的签落在 ShèlèmYāhū（榭列姆雅¯胡¯）身上*”（*历代志上* 26:14）。这还是他，名字缩短了。东边是太阳升起的那一边。那里有六个 [[Lewi|Ləwiyyim]]（乐威伊易姆）站岗，北边和南边每天只有四个（*历代志上* 26:17）。
 
-他的大儿子 [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）早已看守帐幕的入口（*历代志上* 9:21）。他分到的是北门。
+他的大儿子 [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（泽桦尔雅¯胡¯）早已看守帐幕的入口（*历代志上* 9:21）。他分到的是北门。
 
 ## 另见
 
-儿女：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（耶迪¯亚˘埃勒）、[[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]]（泽瓦德雅¯胡¯）、[[Yatniʾel|Yathnīʾél]]（雅思尼¯埃勒）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（蔼拉¯姆）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（耶荷¯海¯纳¯恩）和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
+儿女：[[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（泽桦尔雅¯胡¯）、[[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）、[[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]]（泽瓦德雅¯胡¯）、[[Yatniʾel|YathnīʾÉl]]（雅思尼¯埃勒）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（蔼拉¯姆）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（耶荷¯海¯纳¯恩）和 [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]]（艾勒耶荷¯蔼纳伊）。
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 ## Source
 
 4920 · מְשֶׁלֶמְיָהוּ
+
+Nature : personne

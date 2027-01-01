@@ -17,19 +17,19 @@
 
 Er bleibt allein zurück. „*Und ein Mann rang mit ihm, bis die Morgenröte heraufkam*“ (*Genesis* 32:25 (32:24)).
 
-„Er rang“ heißt *wa-yéʾāvéq*. ==Der Fluss, der Ringkampf und der Mann antworten einander im Klang: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== Am Morgen hinkt er, und er hat einen neuen Namen: [[Yisraʾel|Yisřāʾél]].
+„Er rang“ heißt *wa-yéʾāvéq*. ==Der Fluss, der Ringkampf und der Mann antworten einander im Klang: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== Am Morgen hinkt er, und er hat einen neuen Namen: [[Yisraʾel|YisřāʾÉl]].
 
 ## Eine Grenze
 
 Der Yabboq fließt östlich des [[Yarden|Yařdén]]. Er entspringt in der Nähe von [[Rabbah|Řabbāh]], der Stadt der Söhne von [[ʿAmmon|ʿAmmōn]]. Er macht einen großen Bogen und fließt dann durch eine tiefe Schlucht zum [[Yarden|Yařdén]] hinab. Diese Schlucht schneidet das Land [[Gilʿad|Gilʿād]] in zwei Teile.
 
-Deshalb dient er als Grenze. [[Yisraʾel|Yisřāʾél]] schlägt den König [[Siḥon|Sīḥōn]] und nimmt sein Land ein, „*vom [[ʾArnon|ʾAřnōn]] bis zum Yabboq*“ (*Numeri* 21:24). Später fordert der König von [[ʿAmmon|ʿAmmōn]] dasselbe Land von [[Yiftaḥ|Yiftāḥ]] zurück (*Richter* 11:13).
+Deshalb dient er als Grenze. [[Yisraʾel|YisřāʾÉl]] schlägt den König [[Siḥon|Sīḥōn]] und nimmt sein Land ein, „*vom [[ʾArnon|ʾAřnōn]] bis zum Yabboq*“ (*Numeri* 21:24). Später fordert der König von [[ʿAmmon|ʿAmmōn]] dasselbe Land von [[Yiftaḥ|Yiftāḥ]] zurück (*Richter* 11:13).
 
 Heute heißt er Zarqa, „die Blaue“. Man weiß nicht, an welcher Furt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hinübergegangen ist.
 
 ## Siehe auch
 
-Der ihn überquert: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Der Ort des Ringkampfs: [[Peniʾel|Pənīʾél]]. Der andere Fluss: [[ʾArnon|ʾAřnōn]].
+Der ihn überquert: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Der Ort des Ringkampfs: [[Peniʾel|PənīʾÉl]]. Der andere Fluss: [[ʾArnon|ʾAřnōn]].
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Der ihn überquert: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Der Ort des Ringka
 ## Source
 
 2999 · יַבֹּק
+
+Nature : lieu

@@ -15,7 +15,7 @@
 
 The ark of **YHWH** comes back from the [[Pelishtim|Pəlishtīm]], who had taken it in battle. At [[Bet-Shemesh|Béth Shèmèsh]], people die for having looked at it, and the town no longer wants it. The men of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] come to fetch it. They set it down in the house of ʾĂvīnādāv, on the hill. His son [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] is set apart to guard it (*1 Samuel* 7:1).
 
-Twenty years pass, and all [[Yisraʾel|Yisřāʾél]] sighs for **YHWH** (*1 Samuel* 7:2).
+Twenty years pass, and all [[Yisraʾel|YisřāʾÉl]] sighs for **YHWH** (*1 Samuel* 7:2).
 
 ## The departure
 
@@ -46,3 +46,5 @@ Three other people bear it.
 — · אֲבִינָדָב
 
 Several people bear this name; the number 41 belongs to all of them.
+
+Nature : personne

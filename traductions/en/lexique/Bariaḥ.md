@@ -14,13 +14,13 @@
 
 ## A word also used of the serpent
 
-Elsewhere, *bāřīaḥ* describes a serpent, the “*fleeing serpent*” that the hand of God has pierced (*Job* 26:13). Why give this name to a child? The text does not explain. Bāřīaḥ is the third named son of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], in the house of [[Dawid|Dāwid]], several generations after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 3:22). The list gives him no child: it continues with his brother [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+Elsewhere, *bāřīaḥ* describes a serpent, the “*fleeing serpent*” that the hand of God has pierced (*Job* 26:13). Why give this name to a child? The text does not explain. Bāřīaḥ is the third named son of [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], in the house of [[Dawid|Dāwid]], several generations after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 3:22). The list gives him no child: it continues with his brother [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]].
 
 ## See also
 
-House: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], the father.
 
-Brothers: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] and [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
+Brothers: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] and [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿ
 ## Source
 
 1282 · בָּרִיחַ
+
+Nature : personne

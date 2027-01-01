@@ -1,4 +1,4 @@
-# Səřāyāh, Sohn von ʿĂsīʾél
+# SəřāYāh, Sohn von ʿĂsīʾÉl
 
 ## Aussprache
 
@@ -10,30 +10,30 @@
 
 ## Der **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Der Name bedeutet „Yāh hält stand“. *Yāh* ist eine Kurzform von **YHWH**.
+(*SəřāYāh* / שְׂרָיָה). Der Name bedeutet „Yāh hält stand“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Großvater von Yéhūʾ
 
-Dieser Səřāyāh ist aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Sein Name dient dazu, seinen Enkel vorzustellen: „[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]*, Sohn von [[Yoshivyah|Yōshivyāh]], Sohn von Səřāyāh, Sohn von [[ʿAsiʾel|ʿĂsīʾél]]*“ (*1. Chronik* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] ist eines der Oberhäupter des Stammes zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Dieser SəřāYāh ist aus dem Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Sein Name dient dazu, seinen Enkel vorzustellen: „[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]*, Sohn von [[Yoshivyah|YōshivYāh]], Sohn von SəřāYāh, Sohn von [[ʿAsiʾel|ʿĂsīʾÉl]]*“ (*1. Chronik* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] ist eines der Oberhäupter des Stammes zur Zeit des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
-Səřāyāh hat also zwei Generationen früher gelebt, im Süden des Landes, wo die Städte von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] liegen. Der Text sagt nicht, in welcher er wohnte.
+SəřāYāh hat also zwei Generationen früher gelebt, im Süden des Landes, wo die Städte von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] liegen. Der Text sagt nicht, in welcher er wohnte.
 
 ## Siehe auch
 
-Das Haus: [[ʿAsiʾel|ʿĂsīʾél]], der Vater.
+Das Haus: [[ʿAsiʾel|ʿĂsīʾÉl]], der Vater.
 
-Der Sohn: [[Yoshivyah|Yōshivyāh]].
+Der Sohn: [[Yoshivyah|YōshivYāh]].
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, Sohn von ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, Sohn von Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, Sohn von Qənaz]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh, Sohn von Tanḥumèth]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, der Sekretär von Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, mit Zəřubbāvèl zurückgekehrt]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, Sohn von ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, Sohn von NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, Sohn von Qənaz]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh, Sohn von Tanḥumèth]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, der Sekretär von Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Sechs weitere Personen tragen ihn.
 — · שְׂרָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8304 gehört ihnen allen.
+
+Nature : personne

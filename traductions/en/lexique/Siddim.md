@@ -40,3 +40,5 @@ Those who fight there: [[Kedorlaʿomer|Kədořlāʿomèř]] and his allies, agai
 ## Source
 
 7708 · שִׂדִּים
+
+Nature : lieu

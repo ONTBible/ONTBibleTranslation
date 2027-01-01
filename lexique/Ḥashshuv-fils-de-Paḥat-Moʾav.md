@@ -16,7 +16,7 @@
 
 ## La tour des Fours
 
-Ḥashshūv travaille avec [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]]. À deux, ils réparent un morceau de la muraille et une tour, qu'on appelait la tour des Fours (*Néhémie* 3:11). On cuisait peut-être le pain dans ce quartier. Quand la muraille est finie, un cortège marche dessus en chantant, et il passe au-dessus de cette tour (*Néhémie* 12:38). Un autre [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] bâtit de l'autre côté de la ville, devant sa maison.
+Ḥashshūv travaille avec [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]]. À deux, ils réparent un morceau de la muraille et une tour, qu'on appelait la tour des Fours (*Néhémie* 3:11). On cuisait peut-être le pain dans ce quartier. Quand la muraille est finie, un cortège marche dessus en chantant, et il passe au-dessus de cette tour (*Néhémie* 12:38). Un autre [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] bâtit de l'autre côté de la ville, devant sa maison.
 
 ## Voir aussi
 
@@ -26,7 +26,7 @@ Sa maison : [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]] son père.
 
 Trois autres personnes le portent.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, chef du peuple sous Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, chef du peuple sous NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, fils de ʿAzřīqām]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv, voisin de Binyāmin]]
 
@@ -41,3 +41,5 @@ Trois autres personnes le portent.
 — · חַשּׁוּב
 
 Plusieurs personnes portent ce nom ; le numéro 2815 est le leur à toutes.
+
+Nature : personne

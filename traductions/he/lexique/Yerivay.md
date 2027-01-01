@@ -33,3 +33,5 @@
 ## Source
 
 3403 · יְרִיבַי
+
+Nature : personne

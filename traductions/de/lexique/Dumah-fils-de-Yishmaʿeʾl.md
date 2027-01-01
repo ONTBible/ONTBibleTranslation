@@ -13,15 +13,15 @@
 
 ## Eine Stimme in der Nacht
 
-Dūmāh ist der sechste Sohn von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:14). Er ist das Oberhaupt eines Volkes in Arabien, über das man nichts erfährt.
+Dūmāh ist der sechste Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). Er ist das Oberhaupt eines Volkes in Arabien, über das man nichts erfährt.
 
-Der Name kommt bei [[Yeshaʿyahu|Yəshaʿyāhū]] wieder vor, am Anfang eines kurzen und dunklen Wortes. Jemand ruft aus [[Seʿir|Séʿīř]]: „*Wächter, wie weit ist die Nacht?*“ (*Jesaja* 21:11). [[Seʿir|Séʿīř]] ist das Land von [[ʾEdom|ʾĔdōm]]. Ist es das Land dieses Sohnes von [[Yishmaʿeʾl|Yishmāʿéʾl]] oder ein anderer Name für [[ʾEdom|ʾĔdōm]], „Stille“? Der Text entscheidet es nicht.
+Der Name kommt bei [[Yeshaʿyahu|YəshaʿYāhū]] wieder vor, am Anfang eines kurzen und dunklen Wortes. Jemand ruft aus [[Seʿir|Séʿīř]]: „*Wächter, wie weit ist die Nacht?*“ (*Jesaja* 21:11). [[Seʿir|Séʿīř]] ist das Land von [[ʾEdom|ʾĔdōm]]. Ist es das Land dieses Sohnes von [[Yishmaʿeʾl|YishmāʿÉʾl]] oder ein anderer Name für [[ʾEdom|ʾĔdōm]], „Stille“? Der Text entscheidet es nicht.
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdb
 — · דּוּמָה
 
 Die Nummer 1746 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

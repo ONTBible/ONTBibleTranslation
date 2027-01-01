@@ -17,7 +17,7 @@
 
 娶了外族女人的人，名单上有十七个是 **kohănīm**（科哈˘尼¯姆）。ʾÈlʿāsāh（艾勒亚¯萨¯°）是第十七个。他属于 [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（帕什户¯尔）家族，排在 [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]]（约¯扎¯瓦¯德）后面（*以斯拉记* 10:22）。写完他，文本就转到 [[Lewi|Ləwiyyim]]（乐威伊易姆）了。
 
-在 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）的时代，另一个 [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）曾经把一封信从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）带给 [[Bavel|Bāvèl]]（巴¯苇勒）的被流放的人（*耶利米书* 29:3）。
+在 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）的时代，另一个 [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）曾经把一封信从 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）带给 [[Bavel|Bāvèl]]（巴¯苇勒）的被流放的人（*耶利米书* 29:3）。
 
 ## 同名的人
 
@@ -38,3 +38,5 @@
 — · אֶלְעָשָׂה
 
 叫这个名字的不止一个人；编号 501 是他们共用的。
+
+Nature : personne

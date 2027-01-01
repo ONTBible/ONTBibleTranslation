@@ -26,7 +26,7 @@ Le *mèlèkh* n'est pas là pour lui-même. Quand le peuple en réclame un, il d
 
 Les voisins disaient la même attente. Un texte de Cyrus raconte que le dieu de Babylone chercha dans tous les pays « *un roi droit* ». L'akkadien emploie là *malku*, le même mot.
 
-Un nom porte cette charge. Le roi de [[Shālém]] s'appelle [[Malkī-Tsèdèq]] : « mon roi est **tsèdèq** ». Il est *mèlèkh* ==et== **kohén** dans la même personne. Plus tard, quand le roi [[ʿUzziyyahu|ʿUzziyyāhū]] entre au Temple pour brûler l'encens, les **kohănīm** le font sortir : ce n'est pas son office (2 Chroniques 26:18). Un psaume dira pourtant au roi : « *tu es* **kohén**, *à la manière de* [[Malki-tsedeq|Malkī-Tsèdèq]] » (Psaumes 110:4).
+Un nom porte cette charge. Le roi de [[Shālém]] s'appelle [[Malkī-Tsèdèq]] : « mon roi est **tsèdèq** ». Il est *mèlèkh* ==et== **kohén** dans la même personne. Plus tard, quand le roi [[ʿUzziyyahu|ʿUzziYYāhū]] entre au Temple pour brûler l'encens, les **kohănīm** le font sortir : ce n'est pas son office (2 Chroniques 26:18). Un psaume dira pourtant au roi : « *tu es* **kohén**, *à la manière de* [[Malki-tsedeq|Malkī-Tsèdèq]] » (Psaumes 110:4).
 
 ## Un royaume se dit comme une liste de villes
 
@@ -40,13 +40,17 @@ La promesse ne décrit donc pas ce qui est. ==Elle institue ce qui sera.==
 
 ## Le jour où le peuple en veut un
 
-Les anciens viennent trouver [[Shemuʾel|Shəmūʾél]] : « *Établis-nous un roi pour nous juger, comme tous les* **gōyim** » (1 Samuel 8:5). Il les prévient de ce que cela coûtera : leurs fils pour ses chars, leurs filles pour ses cuisines, la dîme de leurs grains.
+Les anciens viennent trouver [[Shemuʾel|ShəmūʾÉl]] : « *Établis-nous un roi pour nous juger, comme tous les* **gōyim** » (1 Samuel 8:5). Il les prévient de ce que cela coûtera : leurs fils pour ses chars, leurs filles pour ses cuisines, la dîme de leurs grains.
 
 Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère parmi ses frères==, sans trop de chevaux, de femmes ni d'argent, et il lira la *Tōřāh* tous les jours de sa vie (Deutéronome 17:14-20).
 
 ## Voir aussi
 
 **tsèdèq**, l'ordre juste. **kohén**, l'autre office, que [[Malkī-Tsèdèq]] tient avec celui-ci. *māshal* et *řādāh*, les deux verbes qui disent « gouverner ».
+
+## Le pluriel
+
+Au pluriel : **məlākhīm**.
 
 ## D'où nous le savons
 
@@ -57,7 +61,7 @@ Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère p
 
 ## Formes
 
-melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

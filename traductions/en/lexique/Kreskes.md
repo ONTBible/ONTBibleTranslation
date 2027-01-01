@@ -27,3 +27,5 @@ For Krēskēs, there is no reproach. He has probably gone to work, perhaps at [[
 G2913 · Κρήσκης
 
 This name comes to us only from the Greek of the New Testament: Κρήσκης.
+
+Nature : personne

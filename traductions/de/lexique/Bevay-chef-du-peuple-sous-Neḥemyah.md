@@ -1,4 +1,4 @@
-# Bévay, Oberhaupt des Volkes unter Nəḥèmyāh
+# Bévay, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -21,7 +21,7 @@ Die Familie [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] war mit 62
 Zwei weitere Personen tragen ihn.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, Vorfahr einer Familie der ersten Rückkehr]]
-- [[Bevay-pere-de-Zekharyah|Bévay, Vater von Zəkhařyāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, Vater von ZəkhařYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · בֵּבַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 893 gehört ihnen allen.
+
+Nature : personne

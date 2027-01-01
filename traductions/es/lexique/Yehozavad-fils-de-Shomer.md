@@ -19,7 +19,7 @@ Yəhōzāvād es un servidor del **mèlèkh** [[Yoʾash|Yōʾāsh]]. Con [[Yozav
 
 *2 Crónicas* 24:25-26 da la razón. El **mèlèkh** había hecho matar al hijo del **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el hombre que lo había salvado de niño. Herido en la guerra, está acostado. Sus dos servidores vengan esa sangre y lo matan en su cama.
 
-El hijo del **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], espera a tener el poder bien firme en la mano. Luego da muerte a los asesinos, pero deja vivir a sus hijos (*2 Reyes* 14:5-6). *2 Crónicas* llama a Yəhōzāvād «*hijo de [[Shimrit|Shimřīth]], la [[Moʾav|Mōʾāvīth]]*», una mujer de [[Moʾav|Mōʾāv]].
+El hijo del **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], espera a tener el poder bien firme en la mano. Luego da muerte a los asesinos, pero deja vivir a sus hijos (*2 Reyes* 14:5-6). *2 Crónicas* llama a Yəhōzāvād «*hijo de [[Shimrit|Shimřīth]], la [[Moʾav|Mōʾāvīth]]*», una mujer de [[Moʾav|Mōʾāv]].
 
 ## Ver también
 
@@ -44,3 +44,5 @@ Otras dos personas lo llevan.
 — · יְהוֹזָבָד
 
 Varias personas llevan este nombre; el número 3075 es el de todas ellas.
+
+Nature : personne

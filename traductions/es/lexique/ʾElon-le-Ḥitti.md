@@ -15,7 +15,7 @@
 
 ʾÉlon es un [[Ḥitti|Ḥittī]], un hombre de [[Kenaʿan|Kənaʿan]]. Una de sus hijas se casa con [[ʿEsaw|ʿÉsāw]]. Pero la Biblia le da a ella dos nombres.
 
-Primero es [[Basemat-fille-d-ʾElon|Bāsəmath]], «*hija de ʾÉlon el [[Ḥitti|Ḥittī]]*» (*Génesis* 26:34). Diez capítulos más adelante, la hija de ʾÉlon se llama [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], y [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] es una hija de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 36:2-3). ¿Es una sola mujer con dos nombres, o son dos hermanas? El texto no lo explica.
+Primero es [[Basemat-fille-d-ʾElon|Bāsəmath]], «*hija de ʾÉlon el [[Ḥitti|Ḥittī]]*» (*Génesis* 26:34). Diez capítulos más adelante, la hija de ʾÉlon se llama [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], y [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] es una hija de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 36:2-3). ¿Es una sola mujer con dos nombres, o son dos hermanas? El texto no lo explica.
 
 ## Ver también
 
@@ -26,7 +26,7 @@ Su hija: [[ʿAdah-fille-d-ʾElon|ʿĀdāh]].
 Otras dos personas lo llevan.
 
 - [[ʾElon-fils-de-Zevulun|ʾÉlōn, hijo de Zəvūlun]]
-- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, que juzga a Yisřāʾél]]
+- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, que juzga a YisřāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · אֵילֹן
 
 Varias personas llevan este nombre; el número 356 es el de todas ellas.
+
+Nature : personne

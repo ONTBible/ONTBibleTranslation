@@ -1,4 +1,4 @@
-# ʾĔlīʾél de la tribu de Mənashshèh
+# ʾĔlīʾÉl de la tribu de Mənashshèh
 
 ## Pronunciación
 
@@ -8,11 +8,11 @@
 
 ## El **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל). El nombre significa «mi Dios es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
+(*ʾĔlīʾÉl* / אֱלִיאֵל). El nombre significa «mi Dios es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## Al pie del Ḥèřmōn
 
-La tribu de [[Menashsheh|Mənashshèh]] está cortada en dos por el [[Yarden|Yařdén]]. ʾĔlīʾél es un jefe de la mitad que vive al oriente. Se extiende desde el país de [[Bashan|Bāshān]] hasta el monte [[Ḥermon|Ḥèřmōn]], la alta montaña del septentrión (*1 Crónicas* 5:23).
+La tribu de [[Menashsheh|Mənashshèh]] está cortada en dos por el [[Yarden|Yařdén]]. ʾĔlīʾÉl es un jefe de la mitad que vive al oriente. Se extiende desde el país de [[Bashan|Bāshān]] hasta el monte [[Ḥermon|Ḥèřmōn]], la alta montaña del septentrión (*1 Crónicas* 5:23).
 
 Es el tercero de los siete jefes. El texto dice que son «*hombres de renombre*» (*1 Crónicas* 5:24). Sin embargo, no cuenta ninguna de sus hazañas.
 
@@ -20,13 +20,13 @@ Es el tercero de los siete jefes. El texto dice que son «*hombres de renombre*�
 
 Otras siete personas lo llevan.
 
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, jefe de los hijos de Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, hijo de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, hijo de Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř nombrado con ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, el Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, séptimo de los jefes de Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, jefe de los hijos de Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, hijo de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, hijo de Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř nombrado con ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, el Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, séptimo de los jefes de Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras siete personas lo llevan.
 — · אֱלִיאֵל
 
 Varias personas llevan este nombre; el número 447 es el de todas ellas.
+
+Nature : personne

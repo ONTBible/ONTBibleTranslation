@@ -33,3 +33,5 @@ The stop before: [[Region|Rēgion]]. On the road to [[Rome|Rōmē]]: [[Appiou-Fo
 ## Source
 
 G4223 · Ποτίολοι
+
+Nature : lieu

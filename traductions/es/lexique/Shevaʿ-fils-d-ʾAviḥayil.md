@@ -22,7 +22,7 @@ Otro [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] ha quedado en los relatos. Aquel toca e
 
 Su casa: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], su padre.
 
-Sus hermanos: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] y [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Sus hermanos: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] y [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · שֶׁבַע
 
 Varias personas llevan este nombre; el número 7652 es el de todas ellas.
+
+Nature : personne

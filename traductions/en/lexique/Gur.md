@@ -43,3 +43,5 @@ The book has reached us only in Slavonic. We do not know the name the river had 
 — · *(no Hebrew text has it)*
 
 The name comes to us only from Church Slavonic, through a lost Greek text. No Hebrew form is attested, and no number can be assigned to it.
+
+Nature : lieu

@@ -12,7 +12,7 @@ Eine kleine Figur aus Ton, ein Gegenstand aus Wachs: Was mit der Hand geformt is
 
 „*Wird der* plasma *zum* plasanti *sagen: ‚Warum hast du mich so gemacht?‘*“ (*Römer* 9:20). Das zweite Wort meint den, der geformt hat. ==Das Geformte und der Former tragen im Griechischen zwei Wörter derselben Wurzel.== Der nächste Vers nennt den Töpfer und den Ton.
 
-Das Bild steht schon bei [[Yeshaʿyahu|Yəshaʿyāhū]], und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort dieselben zwei griechischen Wörter. Das Hebräische macht es ebenso: Der *yétsèř* (יֵצֶר), das Geformte, spricht von seinem *yōtséř*, dem, der formt (*Jesaja* 29:16).
+Das Bild steht schon bei [[Yeshaʿyahu|YəshaʿYāhū]], und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort dieselben zwei griechischen Wörter. Das Hebräische macht es ebenso: Der *yétsèř* (יֵצֶר), das Geformte, spricht von seinem *yōtséř*, dem, der formt (*Jesaja* 29:16).
 
 ## Woher wir das wissen
 

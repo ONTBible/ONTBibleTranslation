@@ -1,4 +1,4 @@
-# Pəthaḥyāh, kohén del decimonoveno turno
+# PəthaḥYāh, kohén del decimonoveno turno
 
 ## Pronunciación
 
@@ -11,19 +11,19 @@
 
 ## El **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) significa «Yāh ha abierto». Yāh es una forma corta de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) significa «Yāh ha abierto». Yāh es una forma corta de **YHWH**.
 
 ## El decimonoveno turno
 
-El sorteo de los **kohănīm** se acerca a su fin. El nombre de Pəthaḥyāh sale en decimonoveno lugar (*1 Crónicas* 24:16). Estar lejos en la lista no cambia nada en el trabajo: cada grupo entra en la casa de **YHWH** cuando llega su turno, y sigue la misma regla, recibida de [[ʾAharon|ʾAhăřon]] (*1 Crónicas* 24:19). Después del exilio, un [[Petaḥyah-Lewi-marie-à-une-etrangere|hombre de Léwī]] lleva también este nombre (*Esdras* 10:23). No es **kohén**.
+El sorteo de los **kohănīm** se acerca a su fin. El nombre de PəthaḥYāh sale en decimonoveno lugar (*1 Crónicas* 24:16). Estar lejos en la lista no cambia nada en el trabajo: cada grupo entra en la casa de **YHWH** cuando llega su turno, y sigue la misma regla, recibida de [[ʾAharon|ʾAhăřon]] (*1 Crónicas* 24:19). Después del exilio, un [[Petaḥyah-Lewi-marie-à-une-etrangere|hombre de Léwī]] lleva también este nombre (*Esdras* 10:23). No es **kohén**.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī casado con una extranjera]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī que llama a bendecir]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, hijo de Məshézavʾél]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī casado con una extranjera]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī que llama a bendecir]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, hijo de MəshézavʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · פְּתַחְיָה
 
 Varias personas llevan este nombre; el número 6611 es el de todas ellas.
+
+Nature : personne

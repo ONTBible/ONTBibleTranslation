@@ -22,7 +22,7 @@
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim（海¯哩姆），回归的 320 个男人的祖先]]
 - [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim（海¯哩姆），第三班的 kohén（科亥恩）]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim（海¯哩姆），Malkiyyāh（玛勒基伊雅¯°）的父亲]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim（海¯哩姆），MalkiYYāh（玛勒基伊雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · חָרִם
 
 叫这个名字的不止一个人；编号 2766 是他们共用的。
+
+Nature : personne

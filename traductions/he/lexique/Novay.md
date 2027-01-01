@@ -25,3 +25,5 @@
 ## Source
 
 5109 · נוֹבָי
+
+Nature : personne

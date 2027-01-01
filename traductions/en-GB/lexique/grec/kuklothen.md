@@ -14,7 +14,7 @@
 
 At the centre, a throne. A rainbow is “kuklothen *the throne*” (*Revelation* 4:3). Twenty-four other thrones are set out in the same way (*Revelation* 4:4). ==Everything takes its place from the centre.== Then the word is applied to the four living beings: “kuklothen *and within, they are full of eyes*” (*Revelation* 4:8).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, it almost always stands for (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν), “around”: 60 times out of 65. [[Yeḥezqeʾl|Yəḥèzqéʾl]] uses this Hebrew word in his own vision, for wheels “*full of eyes* sāvīv” (*Ezekiel* 1:18).
+In the Septuagint, the Greek translation of the Hebrew Bible, it almost always stands for (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν), “around”: 60 times out of 65. [[Yeḥezqeʾl|YəḥèzqÉʾl]] uses this Hebrew word in his own vision, for wheels “*full of eyes* sāvīv” (*Ezekiel* 1:18).
 
 ## How we know this
 

@@ -26,3 +26,5 @@ Səʿořīm（セ˘ʿオリーㇺ）は、祭壇で仕える人々、**kohănīm
 ## Source
 
 8188 · שְׂעֹרִים
+
+Nature : personne

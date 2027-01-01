@@ -1,4 +1,4 @@
-# ʾŪřīʾél von Givʿāh
+# ʾŪřīʾÉl von Givʿāh
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל) bedeutet „Flamme von **ʾÉl**“ oder „mein Licht ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʾŪřīʾÉl* / אוּרִיאֵל) bedeutet „Flamme von **ʾÉl**“ oder „mein Licht ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Großvater eines Königs
 
-Die Mutter des **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] heißt hier „[[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, Tochter von ʾŪřīʾél, aus [[Givʿah-de-Binyamin|Givʿāh]]*“ (*2. Chronik* 13:2). Anderswo heißt sie [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], Tochter von [[ʾAvshalom|ʾAvshālōm]] (*2. Chronik* 11:20). Man erklärt den Unterschied oft so: ʾŪřīʾél hätte eine Tochter von [[ʾAvshalom|ʾAvshālōm]] geheiratet, und die Mutter des Königs wäre dessen Enkelin. Auf Hebräisch kann „Tochter“ diesen Sinn haben. Aber kein Vers sagt es.
+Die Mutter des **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] heißt hier „[[Maʿakhah-mere-d-ʾAviyyah|MīkhāYāhū]]*, Tochter von ʾŪřīʾÉl, aus [[Givʿah-de-Binyamin|Givʿāh]]*“ (*2. Chronik* 13:2). Anderswo heißt sie [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], Tochter von [[ʾAvshalom|ʾAvshālōm]] (*2. Chronik* 11:20). Man erklärt den Unterschied oft so: ʾŪřīʾÉl hätte eine Tochter von [[ʾAvshalom|ʾAvshālōm]] geheiratet, und die Mutter des Königs wäre dessen Enkelin. Auf Hebräisch kann „Tochter“ diesen Sinn haben. Aber kein Vers sagt es.
 
 ## Siehe auch
 
@@ -24,8 +24,8 @@ Die Tochter: [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél, Oberhaupt der Söhne von Qəhāth]]
-- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél, Sohn von Taḥath]]
+- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl, Oberhaupt der Söhne von Qəhāth]]
+- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl, Sohn von Taḥath]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · אוּרִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 222 gehört ihnen allen.
+
+Nature : personne

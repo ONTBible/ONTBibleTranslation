@@ -26,7 +26,7 @@ Dieser Vers steht für sich, nach der Familie einer Schwester von [[Gilʿad-fils
 
 Das Haus: [[Gilʿad-fils-de-Makhir|Gilʿād]], der Vater.
 
-Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Die Brüder: [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] und [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 Die Kinder: [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], [[Liqḥi|Liqḥī]] und [[ʾAniʿam|ʾĂnīʿām]].
 
@@ -38,3 +38,5 @@ Die Kinder: [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], [
 ## Source
 
 8061 · שְׁמִידָע
+
+Nature : personne

@@ -29,8 +29,8 @@ Die Brüder: [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]] und [[Zimri-fils-de-Y
 Drei weitere Personen tragen ihn.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth von Baḥūřīm]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, Sohn von ʿĂdīʾél]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, Vater von Yəzīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, Sohn von ʿĂdīʾÉl]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, Vater von YəzīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · עַזְמָוֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5820 gehört ihnen allen.
+
+Nature : personne

@@ -20,7 +20,7 @@
 另有两个人也叫这个名字。
 
 - [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř（阿¯泰尔），回归的 98 个男人的祖先]]
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř（阿¯泰尔），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř（阿¯泰尔），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@
 — · אָטֵר
 
 叫这个名字的不止一个人；编号 333 是他们共用的。
+
+Nature : personne

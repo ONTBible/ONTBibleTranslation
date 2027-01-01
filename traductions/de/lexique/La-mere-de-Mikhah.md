@@ -19,3 +19,5 @@ Sie nimmt zweihundert Stücke und bringt sie zum Gießer. Von den neunhundert an
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

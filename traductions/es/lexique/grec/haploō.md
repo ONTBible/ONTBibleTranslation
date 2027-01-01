@@ -10,7 +10,7 @@
 
 Se despliega una vela, se extiende una red, se abren los dedos: eso es (*haploō* / ἁπλόω). El verbo viene de *haplous*, «simple». Una tela doblada es doble; desdoblada, vuelve a ser simple. Un emperador filósofo lo usa incluso para el hombre: sé simple.
 
-[[ʾadam|ʾĀdām]], muerto, quedó tendido tres horas. Entonces, «*habiendo* extendido *las manos, el Dueño de todas las cosas, sentado en su trono* **qādōsh**, *levantó a* [[ʾadam|ʾĀdām]]» (*Apocalipsis de Moisés*, capítulo 37). Después se lo confía a [[Mikhaʾel|Mīkhāʾél]].
+[[ʾadam|ʾĀdām]], muerto, quedó tendido tres horas. Entonces, «*habiendo* extendido *las manos, el Dueño de todas las cosas, sentado en su trono* **qādōsh**, *levantó a* [[ʾadam|ʾĀdām]]» (*Apocalipsis de Moisés*, capítulo 37). Después se lo confía a [[Mikhaʾel|MīkhāʾÉl]].
 
 ## Cómo lo sabemos
 

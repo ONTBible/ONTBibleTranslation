@@ -31,3 +31,5 @@ Der Bruder: [[ʾAppayim|ʾAppāyim]].
 ## Source
 
 5540 · סֶלֶד
+
+Nature : personne

@@ -26,7 +26,7 @@
 
 另有两个人也叫这个名字。
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh（沙姆玛¯°），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh（沙姆玛¯°），ŘəʿūʾÉl（叻伍¯埃勒）的儿子]]
 - [[Shammah-le-Ḥarodi|Shammāh（沙姆玛¯°），Ḥăřodī（海˘啰迪¯）]]
 
 ## 我们从哪里知道
@@ -41,3 +41,5 @@
 — · שַׁמָּה
 
 叫这个名字的不止一个人；编号 8048 是他们共用的。
+
+Nature : personne

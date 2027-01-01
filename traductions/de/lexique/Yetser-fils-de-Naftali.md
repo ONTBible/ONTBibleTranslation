@@ -25,7 +25,7 @@ Das erste Buch der *Chronik* widmet den Stämmen ganze Kapitel. Für [[Naftali|N
 
 Das Haus: [[Naftali|Naftālī]], der Vater.
 
-Die Brüder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] und [[Shillem|Shillém]].
+Die Brüder: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]] und [[Shillem|Shillém]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Die Brüder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]] un
 ## Source
 
 3337 · יֵצֶר
+
+Nature : personne

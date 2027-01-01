@@ -15,7 +15,7 @@ Del oído, el verbo pasa a todo lo que concuerda. Un remiendo nuevo «*no* sumf�
 
 También se ponen de acuerdo sobre un precio. El dueño de la viña contrata «sumfōnēsas *con los obreros por un denario al día*» (*Mateo* 20:2).
 
-El acuerdo puede ser bueno o malo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promete que, si dos de ellos «sumfōnēsōsin *en la tierra sobre cualquier cosa que pidan*», les vendrá de su Padre (*Mateo* 18:19). [[Kefaʾ|Kéfāʾ]], en cambio, le pregunta a [[Shappiraʾ|Shappīřāʾ]], la mujer de [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]]: «*¿Por qué* sunefōnēthē *entre ustedes poner a prueba a la* **Řūaḥ** *del Señor?*» (*Hechos de los Apóstoles* 5:9).
+El acuerdo puede ser bueno o malo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promete que, si dos de ellos «sumfōnēsōsin *en la tierra sobre cualquier cosa que pidan*», les vendrá de su Padre (*Mateo* 18:19). [[Kefaʾ|Kéfāʾ]], en cambio, le pregunta a [[Shappiraʾ|Shappīřāʾ]], la mujer de [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: «*¿Por qué* sunefōnēthē *entre ustedes poner a prueba a la* **Řūaḥ** *del Señor?*» (*Hechos de los Apóstoles* 5:9).
 
 ## Cómo lo sabemos
 

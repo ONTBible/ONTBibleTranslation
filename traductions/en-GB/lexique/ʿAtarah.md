@@ -14,13 +14,13 @@
 
 ## The other wife
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] already had sons when the text adds: “*He had another **ʾishshāh**, by the name of ʿĂtāřāh; she is the mother of [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]*” (*1 Chronicles* 2:26).
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] already had sons when the text adds: “*He had another **ʾishshāh**, by the name of ʿĂtāřāh; she is the mother of [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]*” (*1 Chronicles* 2:26).
 
 She has only one son who is named, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. But the list follows this son's family much further than that of the others. It is through him that the name of ʿĂtāřāh has remained, while the first wife is not clearly named.
 
 ## See also
 
-**ʾīsh**: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]].
+**ʾīsh**: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]].
 
 Son: [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
@@ -33,3 +33,5 @@ Son: [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 ## Source
 
 5851 · עֲטָרָה
+
+Nature : personne

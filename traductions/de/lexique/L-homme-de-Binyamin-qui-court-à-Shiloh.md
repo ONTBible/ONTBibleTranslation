@@ -2,7 +2,7 @@
 
 ## Er läuft vom Schlachtfeld her
 
-[[Yisraʾel|Yisřāʾél]] ist gerade von den [[Pelishtim|Pəlishtīm]] geschlagen worden. Ein Mann aus dem Stamm [[Binyamin|Binyāmin]] verlässt die Reihen und läuft noch am selben Tag bis nach [[Shiloh]]. Seine Kleider sind zerrissen, und er hat Erde auf dem Kopf (*1. Samuel* 4:12). Das sind Zeichen der Trauer. Der Text sagt seinen Namen nicht.
+[[Yisraʾel|YisřāʾÉl]] ist gerade von den [[Pelishtim|Pəlishtīm]] geschlagen worden. Ein Mann aus dem Stamm [[Binyamin|Binyāmin]] verlässt die Reihen und läuft noch am selben Tag bis nach [[Shiloh]]. Seine Kleider sind zerrissen, und er hat Erde auf dem Kopf (*1. Samuel* 4:12). Das sind Zeichen der Trauer. Der Text sagt seinen Namen nicht.
 
 ## Der, der nicht sieht
 
@@ -12,7 +12,7 @@ Da kommt der Mann schnell zu ihm. Er stellt sich vor: „*Ich bin es, der aus de
 
 ## Vier Nachrichten
 
-[[ʿEli-kohen-à-Shiloh|ʿÉlī]] fragt: „*Wie war die Sache, mein Sohn?*“ Der Mann sagt alles in einem Zug. [[Yisraʾel|Yisřāʾél]] ist geflohen. Das Volk hat ein großes Blutbad erlitten. „*Auch deine beiden Söhne sind tot, [[Ḥofni|Ḥofnī]] und [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], und die Lade von **ʾĔlohīm** ist genommen worden*“ (*1. Samuel* 4:17).
+[[ʿEli-kohen-à-Shiloh|ʿÉlī]] fragt: „*Wie war die Sache, mein Sohn?*“ Der Mann sagt alles in einem Zug. [[Yisraʾel|YisřāʾÉl]] ist geflohen. Das Volk hat ein großes Blutbad erlitten. „*Auch deine beiden Söhne sind tot, [[Ḥofni|Ḥofnī]] und [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], und die Lade von **ʾĔlohīm** ist genommen worden*“ (*1. Samuel* 4:17).
 
 Der alte Mann hört bis zum Ende zu. ==Erst bei dem Wort „Lade“ fällt er von seinem Sitz==, nach hinten, und bricht sich das Genick (*1. Samuel* 4:18). Der Text nennt den Läufer *məvasséř*, „den, der die Botschaft bringt“. Gewöhnlich dient dieses Wort eher für eine gute Nachricht. Man weiß nicht, was danach aus dem Mann wird.
 
@@ -23,3 +23,5 @@ Der alte Mann hört bis zum Ende zu. ==Erst bei dem Wort „Lade“ fällt er vo
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

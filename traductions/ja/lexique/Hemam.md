@@ -32,3 +32,5 @@ Hémām（ヘーマーㇺ）は、[[Ḥorim|Ḥořī]]（ʿホリー）の長[[L
 ## Source
 
 1950 · הֵימָם
+
+Nature : personne

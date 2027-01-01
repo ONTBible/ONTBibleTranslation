@@ -35,3 +35,5 @@ Patara 是 [[Lukia]]（鲁基娅）的大港口，在今天土耳其的南部。
 ## Source
 
 G3959 · Πάταρα
+
+Nature : lieu

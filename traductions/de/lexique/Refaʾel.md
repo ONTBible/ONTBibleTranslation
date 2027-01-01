@@ -1,4 +1,4 @@
-# Řəfāʾél
+# ŘəfāʾÉl
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*Řəfāʾél* / רְפָאֵל) bedeutet „Gott hat geheilt“, von *řāfāʾ*, heilen.
+(*ŘəfāʾÉl* / רְפָאֵל) bedeutet „Gott hat geheilt“, von *řāfāʾ*, heilen.
 
-## Ein Torhüter namens Řəfāʾél
+## Ein Torhüter namens ŘəfāʾÉl
 
-Viele Leute kennen diesen Namen, ohne zu wissen, dass ein Torhüter ihn getragen hat. Řəfāʾél ist der zweite Sohn von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1. Chronik* 26:7). Er gehört zu einem großen Haus von zweiundsechzig Männern, dem seines Großvaters [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Das Los hat ihnen das Tor des Südens und die Vorratskammern gegeben (*1. Chronik* 26:15). Von diesem Řəfāʾél sagt das Buch nichts weiter.
+Viele Leute kennen diesen Namen, ohne zu wissen, dass ein Torhüter ihn getragen hat. ŘəfāʾÉl ist der zweite Sohn von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] (*1. Chronik* 26:7). Er gehört zu einem großen Haus von zweiundsechzig Männern, dem seines Großvaters [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Das Los hat ihnen das Tor des Südens und die Vorratskammern gegeben (*1. Chronik* 26:15). Von diesem ŘəfāʾÉl sagt das Buch nichts weiter.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] und [[Semakhyahu|Səmakhyāhū]].
+Die Brüder: [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] und [[Semakhyahu|SəmakhYāhū]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[ʿOtni|ʿOthnī]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾEl
 ## Source
 
 7501 · רְפָאֵל
+
+Nature : personne

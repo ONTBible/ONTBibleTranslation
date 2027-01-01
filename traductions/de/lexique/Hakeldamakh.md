@@ -42,3 +42,5 @@ Der Mann: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]. Das Tal: [[
 G184 · Ἁκελδαμάχ
 
 Langue : araméen
+
+Nature : lieu

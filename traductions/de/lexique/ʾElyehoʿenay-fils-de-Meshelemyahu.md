@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay, Sohn von Məshèlèmyāhū
+# ʾÈlYəhōʿénay, Sohn von MəshèlèmYāhū
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) bedeutet „auf **YHWH** sind meine Augen gerichtet“.
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי) bedeutet „auf **YHWH** sind meine Augen gerichtet“.
 
 ## Der Letzte der sieben
 
-Sieben Söhne umgeben [[Meshelemyahu|Məshèlèmyāhū]], und ʾÈlyəhōʿénay ist der jüngste (*1. Chronik* 26:3). Sein Name spricht von den Augen. Seine Arbeit verlangt, sie offen zu halten: Die Familie wacht an den Toren des Hauses von **YHWH**. Ein anderer [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] lebt Jahrhunderte später. Er bringt mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zweihundert Männer aus [[Bavel|Bāvèl]] zurück (*Esra* 8:4).
+Sieben Söhne umgeben [[Meshelemyahu|MəshèlèmYāhū]], und ʾÈlYəhōʿénay ist der jüngste (*1. Chronik* 26:3). Sein Name spricht von den Augen. Seine Arbeit verlangt, sie offen zu halten: Die Familie wacht an den Toren des Hauses von **YHWH**. Ein anderer [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] lebt Jahrhunderte später. Er bringt mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zweihundert Männer aus [[Bavel|Bāvèl]] zurück (*Esra* 8:4).
 
 ## Siehe auch
 
-Das Haus: [[Meshelemyahu|Məshèlèmyāhū]], der Vater.
+Das Haus: [[Meshelemyahu|MəshèlèmYāhū]], der Vater.
 
-Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] und [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
+Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] und [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay, Sohn von Zəřaḥyāh]]
+- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay, Sohn von ZəřaḥYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · אֶלְיְהוֹעֵינַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 454 gehört ihnen allen.
+
+Nature : personne

@@ -47,7 +47,7 @@ En español no estamos tan lejos. *Casa* es donde duermes, y también de quién 
 
 El hebreo oye quizá todavía más. *Bānāh*, construir; *bén*, el hijo; *bath*, la hija; *bayith*, la casa: las palabras suenan juntas. Los estudiosos no están seguros de que sean parientes. La gente de [[Beit-Leḥem|Béth Lèḥèm]], en cambio, jugaba con ellas. A la puerta de la ciudad, bendicen a la mujer que llega:
 
-> «*Que **YHWH** haga que la mujer que entra en tu casa sea como [[Raḥel|Řāḥél]] y como [[Leʾah|Léʾāh]], que entre las dos construyeron la casa de [[Yisraʾel|Yisřāʾél]].*»
+> «*Que **YHWH** haga que la mujer que entra en tu casa sea como [[Raḥel|Řāḥél]] y como [[Leʾah|Léʾāh]], que entre las dos construyeron la casa de [[Yisraʾel|YisřāʾÉl]].*»
 
 Es *Rut* 4:11. ==Dos mujeres, dos hermanas rivales. Y se dice de ellas lo que se dice de los grandes constructores.==
 

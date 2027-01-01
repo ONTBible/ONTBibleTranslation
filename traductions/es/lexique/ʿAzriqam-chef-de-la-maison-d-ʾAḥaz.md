@@ -22,8 +22,8 @@ En tiempos del **mèlèkh** [[ʾAḥaz|ʾĀḥāz]], los ejércitos del reino de
 Otras tres personas lo llevan.
 
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām, hijo de ʾĀtsél]]
-- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, hijo de Nəʿařyāh]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, hijo de Ḥăshavyāh]]
+- [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām, hijo de NəʿařYāh]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, hijo de ḤăshavYāh]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · עַזְרִיקָם
 
 Varias personas llevan este nombre; el número 5840 es el de todas ellas.
+
+Nature : personne

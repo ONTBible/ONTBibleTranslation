@@ -13,7 +13,7 @@ The bear: (*arkos* / ἄρκος). The older Greek form is *arktos*; *arkos* is 
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers ten uses to compare, and all of them stand for (*dov* / דֹּב | *arkos* / ἄρκος). This is the animal that [[Dawid|Dāwid]], as a shepherd, used to see coming, along with the lion, to take a sheep from the flock (*1 Samuel* 17:34).
 
-In Revelation, a beast comes up out of the sea. It looks like a panther, “*its feet like those of an* arkou, *and its mouth like a lion's mouth*” (*Revelation* 13:2). In [[Daniyyeʾl|Dāniyyéʾl]], the lion, the bear and the panther were three separate beasts (*Daniel* 7:4-6).
+In Revelation, a beast comes up out of the sea. It looks like a panther, “*its feet like those of an* arkou, *and its mouth like a lion's mouth*” (*Revelation* 13:2). In [[Daniyyeʾl|DāniyyÉʾl]], the lion, the bear and the panther were three separate beasts (*Daniel* 7:4-6).
 
 ## How we know this
 

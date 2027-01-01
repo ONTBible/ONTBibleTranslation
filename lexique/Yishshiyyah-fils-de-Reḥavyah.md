@@ -1,4 +1,4 @@
-# Yishshiyyāh, fils de Řəḥavyāh
+# YishshiYYāh, fils de ŘəḥavYāh
 
 ## Prononciation
 
@@ -10,15 +10,15 @@
 
 ## Le **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
 
 ## Le chef d'une grande famille
 
-[[Mosheh|Moshèh]] a un petit-fils, [[Reḥavyah|Řəḥavyāh]], dont les descendants sont « *très nombreux* » (*1 Chroniques* 23:17). Yishshiyyāh est leur chef quand on répartit le service entre les [[Lewi|Ləwiyyim]] (*1 Chroniques* 24:21). Une autre liste donne à [[Reḥavyah|Řəḥavyāh]] un fils au nom assez proche, Yəshaʿyāhū (*1 Chroniques* 26:25). Était-ce le même homme ? Les deux noms ont un sens différent, et le texte ne les rapproche pas.
+[[Mosheh|Moshèh]] a un petit-fils, [[Reḥavyah|ŘəḥavYāh]], dont les descendants sont « *très nombreux* » (*1 Chroniques* 23:17). YishshiYYāh est leur chef quand on répartit le service entre les [[Lewi|Ləwiyyim]] (*1 Chroniques* 24:21). Une autre liste donne à [[Reḥavyah|ŘəḥavYāh]] un fils au nom assez proche, YəshaʿYāhū (*1 Chroniques* 26:25). Était-ce le même homme ? Les deux noms ont un sens différent, et le texte ne les rapproche pas.
 
 ## Voir aussi
 
-Sa maison : [[Reḥavyah|Řəḥavyāh]] son père.
+Sa maison : [[Reḥavyah|ŘəḥavYāh]] son père.
 
 Peut-être son fils : [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
@@ -26,9 +26,9 @@ Peut-être son fils : [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
 Trois autres personnes le portent.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh de la famille de Ḥāřim]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, fils de Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, fils de ʿUzzīʾél]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh de la famille de Ḥāřim]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, fils de YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, fils de ʿUzzīʾÉl]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Trois autres personnes le portent.
 — · יִשִּׁיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 3449 est le leur à toutes.
+
+Nature : personne

@@ -26,3 +26,5 @@ Is this a woman or a man? The ancient copies do not agree: some write “her hou
 G3564 · Νύμφας
 
 This name comes to us only from the Greek of the New Testament: Νύμφα.
+
+Nature : personne

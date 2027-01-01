@@ -16,7 +16,7 @@
 
 [[Yehudah|Yəhūdāh]] ist der Name eines Stammes, dann eines ganzen Landes. Der Mann, um den es hier geht, gehört aber nicht zu diesem Stamm. Er ist aus dem von [[Lewi|Léwī]], und er dient im Heiligtum.
 
-Er ist einer der sechs [[Lewi|Ləwiyyim]], die zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] mit Fremden verheiratet sind, zwischen [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] und [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Esra* 10:23).
+Er ist einer der sechs [[Lewi|Ləwiyyim]], die zur Zeit von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] mit Fremden verheiratet sind, zwischen [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]] und [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Esra* 10:23).
 
 ## Derselbe Name
 
@@ -46,3 +46,5 @@ Elf weitere Personen tragen ihn.
 — · יְהוּדָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3063 gehört ihnen allen.
+
+Nature : personne

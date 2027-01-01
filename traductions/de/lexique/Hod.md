@@ -29,3 +29,5 @@ Die Brüder: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿ
 ## Source
 
 1936 · הוֹד
+
+Nature : personne

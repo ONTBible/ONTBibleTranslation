@@ -20,7 +20,7 @@ To take another man's wife: in Greek, a man can do this verb, (*moikheuō* / μ�
 
 ### Stone and wood
 
-Hebrew says the same thing of a people. In [[Yirmeyahu|Yiřməyāhū]], [[Yehudah|Yəhūdāh]] is an unfaithful wife: she committed *nāʾaf* “*with stone and with wood*” (*Jeremiah* 3:9). This is about the gods that are carved out of them. The Greek verb took on this use in its turn.
+Hebrew says the same thing of a people. In [[Yirmeyahu|YiřməYāhū]], [[Yehudah|Yəhūdāh]] is an unfaithful wife: she committed *nāʾaf* “*with stone and with wood*” (*Jeremiah* 3:9). This is about the gods that are carved out of them. The Greek verb took on this use in its turn.
 
 ## How we know this
 

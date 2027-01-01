@@ -1,4 +1,4 @@
-# Zəvadyāhū, Sohn von Məshèlèmyāhū
+# ZəvadYāhū, Sohn von MəshèlèmYāhū
 
 ## Aussprache
 
@@ -11,24 +11,24 @@
 
 ## Der **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) bedeutet „Yāhū hat ein Geschenk gemacht“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ZəvadYāhū* / זְבַדְיָהוּ) bedeutet „Yāhū hat ein Geschenk gemacht“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Ein Tor bewachen
 
-Ein Torhüter des Heiligtums schläft nachts ganz in der Nähe. Er hat den Schlüssel. Er öffnet jeden Morgen (*1. Chronik* 9:27). Das ist der Beruf der Familie von [[Qoraḥ|Qořaḥ]], in der Zəvadyāhū geboren ist. Er ist der dritte der sieben Söhne von [[Meshelemyahu|Məshèlèmyāhū]] (*1. Chronik* 26:2). Sein Haus bewacht die Ostseite, dort, wo die Sonne aufgeht.
+Ein Torhüter des Heiligtums schläft nachts ganz in der Nähe. Er hat den Schlüssel. Er öffnet jeden Morgen (*1. Chronik* 9:27). Das ist der Beruf der Familie von [[Qoraḥ|Qořaḥ]], in der ZəvadYāhū geboren ist. Er ist der dritte der sieben Söhne von [[Meshelemyahu|MəshèlèmYāhū]] (*1. Chronik* 26:2). Sein Haus bewacht die Ostseite, dort, wo die Sonne aufgeht.
 
 ## Siehe auch
 
-Das Haus: [[Meshelemyahu|Məshèlèmyāhū]], der Vater.
+Das Haus: [[Meshelemyahu|MəshèlèmYāhū]], der Vater.
 
-Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Die Brüder: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī, von Yəhōshāfāt gesandt]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, Sohn von Yishmāʿéʾl]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī, von Yəhōshāfāt gesandt]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, Sohn von YishmāʿÉʾl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · זְבַדְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

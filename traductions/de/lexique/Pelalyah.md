@@ -1,4 +1,4 @@
-# Pəlalyāh
+# PəlalYāh
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Pəlalyāh* / פְּלַלְיָה) bedeutet „**YHWH** hat sich dazwischengestellt“: Er ist zwischen zwei Parteien getreten. Niemand sonst trägt diesen Namen in der Bibel.
+(*PəlalYāh* / פְּלַלְיָה) bedeutet „**YHWH** hat sich dazwischengestellt“: Er ist zwischen zwei Parteien getreten. Niemand sonst trägt diesen Namen in der Bibel.
 
-## Großvater von ʿĂdāyāh
+## Großvater von ʿĂdāYāh
 
-Pəlalyāh stammt von einem [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] ab. So heißt auch eine der vier Familien von **kohănīm**, die mit den ersten Verbannten aus [[Bavel|Bāvèl]] zurückgekehrt sind: 1.247 Männer (*Esra* 2:38). Sein Enkel [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] dient am Heiligtum von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:12). Das ist der einzige Vers, in dem man Pəlalyāh begegnet. Die ähnliche Liste im Buch der *Chronik* erwähnt ihn nicht (*1. Chronik* 9:12).
+PəlalYāh stammt von einem [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] ab. So heißt auch eine der vier Familien von **kohănīm**, die mit den ersten Verbannten aus [[Bavel|Bāvèl]] zurückgekehrt sind: 1.247 Männer (*Esra* 2:38). Sein Enkel [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] dient am Heiligtum von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:12). Das ist der einzige Vers, in dem man PəlalYāh begegnet. Die ähnliche Liste im Buch der *Chronik* erwähnt ihn nicht (*1. Chronik* 9:12).
 
 ## Siehe auch
 
@@ -29,3 +29,5 @@ Der Sohn: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]].
 ## Source
 
 6421 · פְּלַלְיָה
+
+Nature : personne

@@ -20,15 +20,15 @@
 
 Su casa: [[Ḥosah|Ḥosāh]], su padre.
 
-Sus hermanos: [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]], [[Tevalyahu|Təvalyāhū]] y [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Sus hermanos: [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]], [[Tevalyahu|TəvalYāhū]] y [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī, descendiente de ʾĔlītsāfān]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī, hijo de Shəmaʿyāh]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī, padre de Yədīʿăʾél]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī, hijo de ShəmaʿYāh]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī, padre de YədīʿăʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · שִׁמְרִי
 
 Varias personas llevan este nombre; el número 8113 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yiřməyāh, kohén, head of a family
+# YiřməYāh, kohén, head of a family
 
 ## Pronunciation
 
@@ -10,26 +10,26 @@
 
 ## The **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה). The meaning is debated. The name perhaps means “Yāh unties, lets go”. Yāh is a short form of **YHWH**.
+(*YiřməYāh* / יִרְמְיָה). The meaning is debated. The name perhaps means “Yāh unties, lets go”. Yāh is a short form of **YHWH**.
 
 ## At the return from Bāvèl
 
-Yiřməyāh is a **kohén**, a man who serves at the sanctuary. He comes up from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], at the first return. His name is the second in a list of twenty-two leaders of the **kohănīm** (*Nehemiah* 12:1).
+YiřməYāh is a **kohén**, a man who serves at the sanctuary. He comes up from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], at the first return. His name is the second in a list of twenty-two leaders of the **kohănīm** (*Nehemiah* 12:1).
 
-One generation later, his family still bears his name. The man who leads it is called [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]]: “*for Yiřməyāh, [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]]*” (*Nehemiah* 12:12).
+One generation later, his family still bears his name. The man who leads it is called [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]]: “*for YiřməYāh, [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]]*” (*Nehemiah* 12:12).
 
 ## A seal and a procession
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the name comes back. A Yiřməyāh puts his seal on the people's written pledge, the third of the **kohănīm** (*Nehemiah* 10:3 (10:2)). And a Yiřməyāh walks on the wall, on the day when its completion is celebrated. He is in the first of the two choirs (*Nehemiah* 12:34).
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the name comes back. A YiřməYāh puts his seal on the people's written pledge, the third of the **kohănīm** (*Nehemiah* 10:3 (10:2)). And a YiřməYāh walks on the wall, on the day when its completion is celebrated. He is in the first of the two choirs (*Nehemiah* 12:34).
 
-From [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] to [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], two generations have passed. It is probably not the same man from beginning to end. The head of a family could sign with the ancestor's name. This Yiřməyāh is not the **nāvīʾ** of the book of *Jeremiah*, who lived before the exile.
+From [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] to [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], two generations have passed. It is probably not the same man from beginning to end. The head of a family could sign with the ancestor's name. This YiřməYāh is not the **nāvīʾ** of the book of *Jeremiah*, who lived before the exile.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Yirmeyah-de-la-tribu-de-Menashsheh|Yiřməyāh of the tribe of Mənashshèh]]
-- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh, fifth of the leaders of Gād]]
+- [[Yirmeyah-de-la-tribu-de-Menashsheh|YiřməYāh of the tribe of Mənashshèh]]
+- [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh, fifth of the leaders of Gād]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · יִרְמְיָה
 
 Several people bear this name; the number 3414 belongs to all of them.
+
+Nature : personne

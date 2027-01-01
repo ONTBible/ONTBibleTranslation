@@ -23,3 +23,5 @@ Seine Tochter wird am Ende nicht ausgeliefert. Die Frau des Reisenden schon. Von
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

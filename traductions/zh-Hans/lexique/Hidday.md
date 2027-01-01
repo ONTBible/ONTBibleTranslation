@@ -26,3 +26,5 @@ Hidday（熙德达伊）是“三十人”中的一员，那是 [[Dawid|Dāwid]]
 ## Source
 
 1914 · הִדַּי
+
+Nature : personne

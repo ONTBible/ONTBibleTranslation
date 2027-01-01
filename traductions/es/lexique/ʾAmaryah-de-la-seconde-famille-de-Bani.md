@@ -1,4 +1,4 @@
-# ʾĂmařyāh de la segunda familia de Bānī
+# ʾĂmařYāh de la segunda familia de Bānī
 
 ## Pronunciación
 
@@ -10,22 +10,22 @@
 
 ## El **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה) significa «Yāh ha prometido», del verbo *ʾāmař*, decir. Yāh es una forma corta de **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה) significa «Yāh ha prometido», del verbo *ʾāmař*, decir. Yāh es una forma corta de **YHWH**.
 
 ## El penúltimo de Bānī
 
-La larga línea de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] termina con tres nombres: [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Esdras* 10:42). ʾĂmařyāh es el vigésimo sexto. Varios **kohănīm** llevaron este nombre, y es también el de un antepasado del **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] (*Sofonías* 1:1). Él es del resto del pueblo. Solo se conocen su familia y su matrimonio con una extranjera.
+La larga línea de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] termina con tres nombres: [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařYāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Esdras* 10:42). ʾĂmařYāh es el vigésimo sexto. Varios **kohănīm** llevaron este nombre, y es también el de un antepasado del **nāvīʾ** [[Tsefanyah|TsəfanYāh]] (*Sofonías* 1:1). Él es del resto del pueblo. Solo se conocen su familia y su matrimonio con una extranjera.
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, hijo de Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, hijo de Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, hijo de ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, hijo de Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, hijo de Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén jefe de familia]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, hijo de Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, hijo de ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, hijo de ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, hijo de ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, hijo de Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén jefe de familia]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras seis personas lo llevan.
 — · אֲמַרְיָה
 
 Varias personas llevan este nombre; el número 568 es el de todas ellas.
+
+Nature : personne

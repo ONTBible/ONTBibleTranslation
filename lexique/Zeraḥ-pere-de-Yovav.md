@@ -28,7 +28,7 @@ Cinq autres personnes le portent.
 - [[Zeraḥ-de-Kush|Zèřaḥ de Kūsh]]
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, fils de Shimʿōn]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, fils de Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, fils de ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, fils de ʿIddō]]
 
 ## D'où nous le savons
@@ -43,3 +43,5 @@ Cinq autres personnes le portent.
 — · זֶרַח
 
 Plusieurs personnes portent ce nom ; le numéro 2226 est le leur à toutes.
+
+Nature : personne

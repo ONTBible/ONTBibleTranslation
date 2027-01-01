@@ -14,7 +14,7 @@
 
 ## The third lot
 
-Ḥāřim is a **kohén**: he serves at the altar. In the time of [[Dawid|Dāwid]], families like his are divided into twenty-four divisions. The lot gives him the third, after [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]] (*1 Chronicles* 24:8).
+Ḥāřim is a **kohén**: he serves at the altar. In the time of [[Dawid|Dāwid]], families like his are divided into twenty-four divisions. The lot gives him the third, after [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]] (*1 Chronicles* 24:8).
 
 ## One thousand and seventeen
 
@@ -22,9 +22,9 @@ The family comes through the exile. At the return from [[Bavel|Bāvèl]], one th
 
 ## A list of married men
 
-Later, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has a list drawn up of the men who have married women from other peoples. Five of them are sons of Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] and [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Ezra* 10:21).
+Later, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has a list drawn up of the men who have married women from other peoples. Five of them are sons of Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl]] and [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh]] (*Ezra* 10:21).
 
-Ten verses further on, the name of Ḥāřim comes back with other men (*Ezra* 10:31). But by then the list has reached the ordinary people of [[Yisraʾel|Yisřāʾél]], and no longer the **kohănīm**. It is probably another family. The return from [[Bavel|Bāvèl]] does know two of them that bear this name.
+Ten verses further on, the name of Ḥāřim comes back with other men (*Ezra* 10:31). But by then the list has reached the ordinary people of [[Yisraʾel|YisřāʾÉl]], and no longer the **kohănīm**. It is probably another family. The return from [[Bavel|Bāvèl]] does know two of them that bear this name.
 
 ## The same name
 
@@ -32,7 +32,7 @@ Three other people bear it.
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim, ancestor of 320 men who returned]]
 - [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim, leader of the people who signs the pledge]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, father of Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, father of MalkiYYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Three other people bear it.
 — · חָרִם
 
 Several people bear this name; the number 2766 belongs to all of them.
+
+Nature : personne

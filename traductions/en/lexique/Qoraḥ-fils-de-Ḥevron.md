@@ -43,3 +43,5 @@ Three other people bear it.
 — · קֹרַח
 
 Several people bear this name; the number 7141 belongs to all of them.
+
+Nature : personne

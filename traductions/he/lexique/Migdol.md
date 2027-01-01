@@ -38,3 +38,5 @@
 ## Source
 
 4024 · מִגְדֹּל
+
+Nature : lieu

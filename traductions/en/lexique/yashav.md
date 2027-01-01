@@ -9,7 +9,7 @@
 
 ## What the word says
 
-Old people are sitting in a square, each with a staff in hand. Around them, children are playing. This is how [[Zekharyah-le-naviʾ|Zəkhařyāh]] imagines [[Yerushalayim|Yəřūshālayim]] at peace: “*old men and old women will sit again in its squares*” (Zechariah 8:4).
+Old people are sitting in a square, each with a staff in hand. Around them, children are playing. This is how [[Zekharyah-le-naviʾ|ZəkhařYāh]] imagines [[Yerushalayim|Yəřūshālayim]] at peace: “*old men and old women will sit again in its squares*” (Zechariah 8:4).
 
 The verb is *yāshav* (יָשַׁב). It means ==to sit down==, and it also means ==to stay, to live somewhere==. English needs different verbs for these. ==In Hebrew, to live in a land is to sit down in it.==
 

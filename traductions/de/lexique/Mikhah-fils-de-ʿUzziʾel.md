@@ -1,4 +1,4 @@
-# Mīkhāh, Sohn von ʿUzzīʾél
+# Mīkhāh, Sohn von ʿUzzīʾÉl
 
 ## Aussprache
 
@@ -9,25 +9,25 @@
 
 ## Der **Shém**
 
-(*Mīkhāh* / מִיכָה) ist eine Kurzform von Mīkhāyāh: „Wer ist wie Yāh?“ Yāh ist eine Kurzform von **YHWH**.
+(*Mīkhāh* / מִיכָה) ist eine Kurzform von MīkhāYāh: „Wer ist wie Yāh?“ Yāh ist eine Kurzform von **YHWH**.
 
 ## Söhne, die das Buch Exodus nicht kennt
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] ist ein Sohn von [[Qehat|Qəhāth]] und ein Enkel von [[Lewi-fils-de-Yaʿaqov|Léwī]]. Das Buch *Exodus* gibt ihm drei Söhne: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] und [[Sitri|Sithřī]] (*Exodus* 6:22). Mīkhāh ist nicht darunter.
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] ist ein Sohn von [[Qehat|Qəhāth]] und ein Enkel von [[Lewi-fils-de-Yaʿaqov|Léwī]]. Das Buch *Exodus* gibt ihm drei Söhne: [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] und [[Sitri|Sithřī]] (*Exodus* 6:22). Mīkhāh ist nicht darunter.
 
-Er kommt zur Zeit von [[Dawid|Dāwid]] vor, als man die [[Lewi|Ləwiyyim]] zählt. Er ist da „*das Oberhaupt*“ der Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], und [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] ist der zweite (*1. Chronik* 23:20). Seit [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] sind Jahrhunderte vergangen. Mīkhāh ist also wohl ein ferner Nachkomme, an der Spitze der Familie.
+Er kommt zur Zeit von [[Dawid|Dāwid]] vor, als man die [[Lewi|Ləwiyyim]] zählt. Er ist da „*das Oberhaupt*“ der Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]], und [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]] ist der zweite (*1. Chronik* 23:20). Seit [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] sind Jahrhunderte vergangen. Mīkhāh ist also wohl ein ferner Nachkomme, an der Spitze der Familie.
 
 ## Ausgelost
 
-Im nächsten Kapitel wird die Reihenfolge des Dienstes ausgelost. Jedes Haus wird durch einen Namen vertreten. Für das von Mīkhāh ist es [[Shamir|Shāmīř]] (*1. Chronik* 24:24). Für das seines Bruders ist es [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]] (*1. Chronik* 24:25).
+Im nächsten Kapitel wird die Reihenfolge des Dienstes ausgelost. Jedes Haus wird durch einen Namen vertreten. Für das von Mīkhāh ist es [[Shamir|Shāmīř]] (*1. Chronik* 24:24). Für das seines Bruders ist es [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]] (*1. Chronik* 24:25).
 
 Die Auslosung findet vor [[Dawid|Dāwid]] statt, vor [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] und vor den Familienoberhäuptern der **kohănīm** und der [[Lewi|Ləwiyyim]] (*1. Chronik* 24:31).
 
 ## Siehe auch
 
-Das Haus: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], der Vater.
+Das Haus: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]], der Vater.
 
-Die Brüder: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]] und [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Die Brüder: [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]] und [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 Der Sohn: [[Shamir|Shāmīř]].
 
@@ -51,3 +51,5 @@ Vier weitere Personen tragen ihn.
 — · מִיכָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4318 gehört ihnen allen.
+
+Nature : personne

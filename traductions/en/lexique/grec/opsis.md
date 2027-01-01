@@ -12,7 +12,7 @@ The look of someone, as it meets the eye: that is the (*opsis* / ὄψις). The
 
 When [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] comes out of the tomb, it is indeed the face: “*his* opsis *was wrapped in a cloth*” (*John* 11:44). But when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers those who blame him for a healing done on the day of *shabbāth*, it is the appearance: “*Do not judge by the* opsin” (*John* 7:24).
 
-The Septuagint, the Greek translation of the Hebrew Bible, most often puts this word for (*mařʾèh* / מַרְאֶה | *opsis* / ὄψις), in 18 of the 24 uses compared. ==The *mařʾèh* is what can be seen of someone.== **YHWH** warns [[Shemuʾel|Shəmūʾél]] in front of a tall man: “*Do not look at his* mařʾèh” (*1 Samuel* 16:7).
+The Septuagint, the Greek translation of the Hebrew Bible, most often puts this word for (*mařʾèh* / מַרְאֶה | *opsis* / ὄψις), in 18 of the 24 uses compared. ==The *mařʾèh* is what can be seen of someone.== **YHWH** warns [[Shemuʾel|ShəmūʾÉl]] in front of a tall man: “*Do not look at his* mařʾèh” (*1 Samuel* 16:7).
 
 ## How we know this
 

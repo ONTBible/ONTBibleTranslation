@@ -33,3 +33,5 @@ In the 4th century, Eusebius writes that the place is pointed out, and that brot
 ## Source
 
 G963 · Βηθανία
+
+Nature : lieu

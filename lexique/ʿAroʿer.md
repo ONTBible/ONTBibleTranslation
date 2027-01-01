@@ -42,3 +42,5 @@ La gorge : l'[[ʾArnon|ʾAřnōn]]. Ceux qui y vivent : la maison de [[Belaʿ-fi
 ## Source
 
 6177 · עֲרֹעֵר
+
+Nature : lieu

@@ -43,3 +43,5 @@ Aquellos a quienes ayudan: los [[Lewi|Ləwiyyim]]. Su barrio: [[ʿOfel|ʿOfèl]]
 ## Source
 
 5411 · נְתִינִים
+
+Nature : peuple

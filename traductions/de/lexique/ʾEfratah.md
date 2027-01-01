@@ -44,3 +44,5 @@ Der Sohn: [[Ḥur-de-Yehudah|Ḥūř]].
 — · אֶפְרָתָה
 
 Die Nummer 672 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

@@ -1,4 +1,4 @@
-# Yaḥtsəʾél
+# YaḥtsəʾÉl
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yaḥtsəʾél* / יַחְצְאֵל). Der Name bedeutet „**ʾÉl** gibt einen Anteil“. Das Verb sagt man von dem, der ein Gut unter mehreren Menschen aufteilt.
+(*YaḥtsəʾÉl* / יַחְצְאֵל). Der Name bedeutet „**ʾÉl** gibt einen Anteil“. Das Verb sagt man von dem, der ein Gut unter mehreren Menschen aufteilt.
 
 ## Der Erstgeborene von Naftālī
 
-Yaḥtsəʾél wird als erster der vier Söhne von [[Naftali|Naftālī]] genannt. Er zieht mit seinem Bruder [[Guni-fils-de-Naftali|Gūnī]] und den beiden anderen nach [[Mitsrayim|Mitsřayim]] hinab (*Genesis* 46:24).
+YaḥtsəʾÉl wird als erster der vier Söhne von [[Naftali|Naftālī]] genannt. Er zieht mit seinem Bruder [[Guni-fils-de-Naftali|Gūnī]] und den beiden anderen nach [[Mitsrayim|Mitsřayim]] hinab (*Genesis* 46:24).
 
-*1. Chronik* 7:13 schreibt ihn etwas anders, Yaḥătsīʾél. Der Mann und der Platz sind dieselben: Immer eröffnet er die Liste.
+*1. Chronik* 7:13 schreibt ihn etwas anders, YaḥătsīʾÉl. Der Mann und der Platz sind dieselben: Immer eröffnet er die Liste.
 
 ## Zur Zeit der Verteilung
 
-Am Ufer des [[Yarden|Yařdén]] wird seine Familie „*die Sippe des Yaḥtsəʾélī*“ (*Numeri* 26:48). Der Stamm [[Naftali|Naftālī]] hat fünfundvierzigtausendvierhundert Männer (*Numeri* 26:50).
+Am Ufer des [[Yarden|Yařdén]] wird seine Familie „*die Sippe des YaḥtsəʾÉlī*“ (*Numeri* 26:48). Der Stamm [[Naftali|Naftālī]] hat fünfundvierzigtausendvierhundert Männer (*Numeri* 26:50).
 
 Gleich nach dieser Zählung erklärt **YHWH** [[Mosheh|Moshèh]], wie das Land aufzuteilen ist: ein großer Anteil für einen großen Stamm, ein kleiner für einen kleinen, und das Los für die Orte (*Numeri* 26:52-56). Der Name des Vorfahren sprach schon von einem gegebenen Anteil. Der Text stellt diese Verbindung nicht her.
 
@@ -39,3 +39,5 @@ Die Brüder: [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř
 ## Source
 
 3183 · יַחְצְאֵל
+
+Nature : personne

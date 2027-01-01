@@ -8,7 +8,7 @@
 
 Things have been cut off, taken, lost, and something is still there: that is the (*leimma* / λεῖμμα), what is left. The noun comes from *leipō*, “leave”. The Greeks also use it in music, for a small interval that remains when the whole tones have been taken away.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] has just recalled the answer given to [[ʾEliyyahu|ʾÉliyyāhū]]: seven thousand men have not bent the knee to [[Baʿal]]. He goes on: “*So then, in the present time too, there is a* leimma, *by a choice of favour*” (*Romans* 11:5). ==What is left was kept on purpose.== In the verse before, **ʾĔlohīm** said: “*I have left for myself*”, with a verb of the same family.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has just recalled the answer given to [[ʾEliyyahu|ʾÉliYYāhū]]: seven thousand men have not bent the knee to [[Baʿal]]. He goes on: “*So then, in the present time too, there is a* leimma, *by a choice of favour*” (*Romans* 11:5). ==What is left was kept on purpose.== In the verse before, **ʾĔlohīm** said: “*I have left for myself*”, with a verb of the same family.
 
 ## How we know this
 

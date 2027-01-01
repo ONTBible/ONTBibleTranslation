@@ -14,9 +14,9 @@
 
 ## Ləwiyyim（乐威伊易姆）中的第十二个
 
-Zakkūř（扎克库¯尔）在百姓的誓约上盖了印，排在 [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]（谢嘞伏雅¯°）前面（*尼希米记* 10:13 (10:12)）。
+Zakkūř（扎克库¯尔）在百姓的誓约上盖了印，排在 [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]（谢嘞伏雅¯°）前面（*尼希米记* 10:13 (10:12)）。
 
-另一个 [[Zakkur-fils-de-Mattanyah|Zakkūř]]（扎克库¯尔）是 [[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）的父亲；[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）靠得住，[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）派他把谷物、酒和油分给 [[Lewi|Ləwiyyim]]（乐威伊易姆；*尼希米记* 13:13）。两个 Zakkūř（扎克库¯尔）差不多生活在同一个时代。文本没有把他们连在一起，而且这个名字很常见：还有第三个，重修过一段城墙（*尼希米记* 3:2）。
+另一个 [[Zakkur-fils-de-Mattanyah|Zakkūř]]（扎克库¯尔）是 [[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）的父亲；[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）靠得住，[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）派他把谷物、酒和油分给 [[Lewi|Ləwiyyim]]（乐威伊易姆；*尼希米记* 13:13）。两个 Zakkūř（扎克库¯尔）差不多生活在同一个时代。文本没有把他们连在一起，而且这个名字很常见：还有第三个，重修过一段城墙（*尼希米记* 3:2）。
 
 ## 同名的人
 
@@ -25,9 +25,9 @@ Zakkūř（扎克库¯尔）在百姓的誓约上盖了印，排在 [[Shereveyah
 - [[Zakkur-de-la-famille-de-Bigway|Bigway（比格娃伊）家族的 Zakkūř（扎克库¯尔）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），YaʿăziYYāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），ḤammūʾÉl（海姆穆¯埃勒）的儿子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
@@ -42,3 +42,5 @@ Zakkūř（扎克库¯尔）在百姓的誓约上盖了印，排在 [[Shereveyah
 — · זַכּוּר
 
 叫这个名字的不止一个人；编号 2139 是他们共用的。
+
+Nature : personne

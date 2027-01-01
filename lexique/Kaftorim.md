@@ -11,13 +11,13 @@
 
 Les gens de Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). Et Kaftōř, c'est ==presque sûrement la Crète==. Les [[Mitsrayim|Mitsřīm]] disaient *Keftiu*, les scribes de Mari, sur l'Euphrate, *kaptaru* : des langues très éloignées ont gardé le même nom pour la même île.
 
-[[Yirmeyahu|Yiřməyāhū]] le sait : il dit « *l'île de Kaftōř* », ou sa côte, car le mot hébreu vaut pour les deux (*Jérémie* 47:4).
+[[Yirmeyahu|YiřməYāhū]] le sait : il dit « *l'île de Kaftōř* », ou sa côte, car le mot hébreu vaut pour les deux (*Jérémie* 47:4).
 
 ## Ceux qui viennent de la mer
 
 Ils arrivent par bateau, et ils ne repartent pas. La *Tōřāh* le raconte en une ligne : des villageois, les [[ʿAwwim|ʿAwwīm]], vivaient jusqu'à [[ʿAzzah|ʿAzzāh]]. « *Les Kaftořīm, sortis de Kaftōř, les détruisirent et s'établirent à leur place* » (*Deutéronome* 2:23).
 
-*Amos* leur donne un nom plus connu. **YHWH** y demande : « *n'ai-je pas fait monter [[Yisraʾel|Yisřāʾél]] du pays de [[Mitsřayim]], et les [[Pelishtim|Pəlishtīm]] de Kaftōř ?* » (*Amos* 9:7). La phrase devait faire mal. ==Chaque peuple a sa route, et c'est le même qui les ouvre toutes.==
+*Amos* leur donne un nom plus connu. **YHWH** y demande : « *n'ai-je pas fait monter [[Yisraʾel|YisřāʾÉl]] du pays de [[Mitsřayim]], et les [[Pelishtim|Pəlishtīm]] de Kaftōř ?* » (*Amos* 9:7). La phrase devait faire mal. ==Chaque peuple a sa route, et c'est le même qui les ouvre toutes.==
 
 ## Une phrase qui résiste
 
@@ -45,3 +45,5 @@ Ceux qui en montent : [[Pelishtim|Pəlishtīm]], selon *Amos* 9.
 ## Source
 
 3732 · כַּפְתֹּרִים
+
+Nature : peuple

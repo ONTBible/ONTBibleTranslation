@@ -42,3 +42,5 @@ Die beiden, die unterwegs sind: [[Kleopas|Kleopas]] und [[Le-compagnon-de-Kleopa
 G1695 · Ἐμμαοῦς
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

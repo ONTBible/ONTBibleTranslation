@@ -11,7 +11,7 @@
 
 Escoger a alguien y tomarlo como suyo: (*hairetizō* / αἱρετίζω) es pariente cercano de *haireomai*, «escoger».
 
-*Mateo* 12:18 es su único uso aquí. El relato cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Este es mi siervo, al que* hēretisa, *mi amado, en quien mi* **nèfèsh** *se ha complacido*». El hebreo de *Isaías* 42:1 dice primero «*lo sostengo*», y luego «*mi escogido*».
+*Mateo* 12:18 es su único uso aquí. El relato cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Este es mi siervo, al que* hēretisa, *mi amado, en quien mi* **nèfèsh** *se ha complacido*». El hebreo de *Isaías* 42:1 dice primero «*lo sostengo*», y luego «*mi escogido*».
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo traduce la mayoría de las veces (*bāḥař* / בָּחַר | *hairetizō* / αἱρετίζω), «escoger»: 11 de los 17 usos comparados. El «escogido» de *Isaías* es de esa familia.
 

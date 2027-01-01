@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, father of Yōnāthān
+# ʿĂsāhʾÉl, father of Yōnāthān
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is a name of God.
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is a name of God.
 
 ## The name of a runner
 
-In the time of [[Dawid|Dāwid]], a warrior named [[ʿAsahʾel|ʿĂsāhʾél]] ran as fast as a gazelle (*2 Samuel* 2:18). Five hundred years later, his name is still in use in [[Yerushalayim|Yəřūshālayim]].
+In the time of [[Dawid|Dāwid]], a warrior named [[ʿAsahʾel|ʿĂsāhʾÉl]] ran as fast as a gazelle (*2 Samuel* 2:18). Five hundred years later, his name is still in use in [[Yerushalayim|Yəřūshālayim]].
 
 This one is known only through his son, [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]. When the crowd decides to look into the marriages with foreign women, this son is one of the four men whom the story names separately (*Ezra* 10:15).
 
@@ -27,9 +27,9 @@ Son: [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]].
 
 Three other people bear it.
 
-- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾél, sent by Yəhōshāfāt]]
-- [[ʿAsahʾel|ʿĂsāhʾél, son of Tsəřūyāh]]
-- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél, overseer under Ḥizqiyyāhū]]
+- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾÉl, sent by Yəhōshāfāt]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, son of Tsəřūyāh]]
+- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · עֲשָׂהאֵל
 
 Several people bear this name; the number 6214 belongs to all of them.
+
+Nature : personne

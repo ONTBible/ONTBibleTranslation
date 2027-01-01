@@ -29,3 +29,5 @@ Otra persona lo lleva.
 ## Source
 
 2140 · זַכַּי
+
+Nature : personne

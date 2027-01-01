@@ -13,7 +13,7 @@
 
 ## Der Schwiegersohn von Pařʿoh
 
-Mèřèd ist der Sohn von [[ʿEzrah|ʿÈzřāh]]. Er hat zwei Frauen. Die eine wird „*die [[Yehudiyyah|Yəhudiyyāh]]*“ genannt, die Frau aus [[Yehudah|Yəhūdāh]]. Die andere ist [[Bityah|Bithyāh]], „*Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]], die Mèřèd genommen hatte*“ (*1. Chronik* 4:18). [[Parʿoh|Pařʿoh]] ist der Titel des Königs von [[Mitsrayim|Mitsřayim]]. Wie konnte ein Mann aus [[Yehudah|Yəhūdāh]] dessen Tochter heiraten? Keine Erzählung berichtet davon.
+Mèřèd ist der Sohn von [[ʿEzrah|ʿÈzřāh]]. Er hat zwei Frauen. Die eine wird „*die [[Yehudiyyah|Yəhudiyyāh]]*“ genannt, die Frau aus [[Yehudah|Yəhūdāh]]. Die andere ist [[Bityah|BithYāh]], „*Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]], die Mèřèd genommen hatte*“ (*1. Chronik* 4:18). [[Parʿoh|Pařʿoh]] ist der Titel des Königs von [[Mitsrayim|Mitsřayim]]. Wie konnte ein Mann aus [[Yehudah|Yəhūdāh]] dessen Tochter heiraten? Keine Erzählung berichtet davon.
 
 Aus diesem Haus gehen mehrere Städte hervor: [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], [[Gedor-ville-de-Yehudah|Gədōř]], [[Sokho|Sōkhō]], [[Zanoaḥ|Zānōaḥ]]. Die Söhne werden deren „Väter“ genannt.
 
@@ -25,9 +25,9 @@ Das Haus: [[ʿEzrah|ʿÈzřāh]], der Vater.
 
 Die Brüder: [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]] und [[Yalon|Yālōn]].
 
-Die Frauen: [[Bityah|Bithyāh]] und [[Yehudiyyah|Yəhudiyyāh]].
+Die Frauen: [[Bityah|BithYāh]] und [[Yehudiyyah|Yəhudiyyāh]].
 
-Die Kinder: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|Yəqūthīʾél]].
+Die Kinder: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Die Kinder: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de
 ## Source
 
 4778 · מֶרֶד
+
+Nature : personne

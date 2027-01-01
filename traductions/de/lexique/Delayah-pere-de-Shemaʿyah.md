@@ -1,4 +1,4 @@
-# Dəlāyāh, Vater von Shəmaʿyāh
+# DəlāYāh, Vater von ShəmaʿYāh
 
 ## Aussprache
 
@@ -9,24 +9,24 @@
 
 ## Der **Shém**
 
-(*Dəlāyāh* / דְּלָיָה) bedeutet „Yāh hat geschöpft“, so wie man einen Eimer aus dem Brunnen heraufzieht. Yāh ist eine Kurzform von **YHWH**.
+(*DəlāYāh* / דְּלָיָה) bedeutet „Yāh hat geschöpft“, so wie man einen Eimer aus dem Brunnen heraufzieht. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Vater des bezahlten Mannes
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] erzählt, dass er eines Tages zu [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] ging, dem Sohn von Dəlāyāh. Dieser rät ihm, sich im Tempel zu verstecken, weil man in der Nacht kommen werde, um ihn zu töten (*Nehemia* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] begreift, dass seine Feinde ihn bezahlt haben, damit er so redet (*Nehemia* 6:12). Dəlāyāh wird nur genannt, um zu sagen, wessen Sohn [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] ist. Nichts zeigt, dass er von der Sache wusste.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] erzählt, dass er eines Tages zu [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] ging, dem Sohn von DəlāYāh. Dieser rät ihm, sich im Tempel zu verstecken, weil man in der Nacht kommen werde, um ihn zu töten (*Nehemia* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] begreift, dass seine Feinde ihn bezahlt haben, damit er so redet (*Nehemia* 6:12). DəlāYāh wird nur genannt, um zu sagen, wessen Sohn [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] ist. Nichts zeigt, dass er von der Sache wusste.
 
 ## Siehe auch
 
-Das Haus: [[Mehetavʾel-pere-de-Delayah|Məhétavʾél]], der Vater.
+Das Haus: [[Mehetavʾel-pere-de-Delayah|MəhétavʾÉl]], der Vater.
 
-Der Sohn: [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]].
+Der Sohn: [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh, Vorfahr einer Familie von ungewisser Herkunft]]
-- [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh, Sohn von ʾÈlyōʿénay]]
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh, Vorfahr einer Familie von ungewisser Herkunft]]
+- [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh, Sohn von ʾÈlYōʿénay]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · דְּלָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1806 gehört ihnen allen.
+
+Nature : personne

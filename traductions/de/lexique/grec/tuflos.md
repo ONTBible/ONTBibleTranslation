@@ -21,7 +21,7 @@ Die Griechen sagten es auch von Dingen. Eine *tuflē* Gasse hat keinen Ausgang. 
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *tuflos* an neunzehn von dreiundzwanzig verglichenen Stellen für (*ʿiwwéř* / עִוֵּר | *tuflos* / τυφλός). Die *Tōřāh* schützt ihn: „*Vor einen* ʿiwwéř *sollst du kein Hindernis legen*“ (*Levitikus* 19:14). *Deuteronomium* 27:18 verflucht den, der ihn auf dem Weg in die Irre führt.
 
-Ein Vers verändert sich beim Übergang von einer Sprache in die andere. In [[Natsrat|Nātsəřath]] findet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]] diese Ankündigung: „*den* tuflois, *dass sie wieder sehen*“ (*Lukas* 4:18). Das Hebräische spricht an dieser Stelle von Gebundenen und von einem Öffnen (*Jesaja* 61:1).
+Ein Vers verändert sich beim Übergang von einer Sprache in die andere. In [[Natsrat|Nātsəřath]] findet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Rolle von [[Yeshaʿyahu|YəshaʿYāhū]] diese Ankündigung: „*den* tuflois, *dass sie wieder sehen*“ (*Lukas* 4:18). Das Hebräische spricht an dieser Stelle von Gebundenen und von einem Öffnen (*Jesaja* 61:1).
 
 ### Nach und nach sehen
 

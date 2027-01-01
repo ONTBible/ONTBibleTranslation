@@ -16,7 +16,7 @@ Von da aus bedeutet es auch ==jedem geben, was ihm zusteht==. [[ʾAvraham|ʾAvř
 
 ### In Stücke brechen
 
-Ein Teil setzt ein Ganzes voraus, das man zerschnitten hat. Wenn dieses Ganze eigentlich heil bleiben sollte, spricht das Verb von einem Zusammenbruch: „*Wenn ein Königreich gegen sich selbst* meristhē, *kann dieses Königreich nicht bestehen*“ (*Markus* 3:24). Sechs der vierzehn Stellen gehören zu dieser Antwort, bei [[Mattityahu|Mattithyāhū]] und [[Markos|Mařqūs]].
+Ein Teil setzt ein Ganzes voraus, das man zerschnitten hat. Wenn dieses Ganze eigentlich heil bleiben sollte, spricht das Verb von einem Zusammenbruch: „*Wenn ein Königreich gegen sich selbst* meristhē, *kann dieses Königreich nicht bestehen*“ (*Markus* 3:24). Sechs der vierzehn Stellen gehören zu dieser Antwort, bei [[Mattityahu|MattithYāhū]] und [[Markos|Mařqūs]].
 
 In [[Korinthos]] beruft sich der eine auf [[Shaʾul-de-Tarsos|Shāʾūl]], der andere auf [[Apollos|Apollōs]], wieder ein anderer auf [[Kefaʾ|Kéfāʾ]]. [[Shaʾul-de-Tarsos|Shāʾūl]] fragt, ob der Gesalbte in Stücke geteilt worden ist: „Memeristai *der Gesalbte? Ist etwa* [[Shaʾul-de-Tarsos|Shāʾūl]] *für euch gekreuzigt worden?*“ (*1. Korinther* 1:13).
 

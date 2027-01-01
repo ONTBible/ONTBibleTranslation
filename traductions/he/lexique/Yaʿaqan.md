@@ -33,3 +33,5 @@
 ## Source
 
 3292 · יַעֲקָן
+
+Nature : personne

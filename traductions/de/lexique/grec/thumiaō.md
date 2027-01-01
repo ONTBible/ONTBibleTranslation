@@ -11,7 +11,7 @@
 
 Etwas verbrennen, damit es raucht: Das ist (*thumiaō* / θυμιάω). Die Griechen verwenden das Verb für ein duftendes Harz, für Samen, die man ins Feuer wirft, und sogar für Bienen, die man ausräuchert. Steht nichts dabei, geht es um Räucherwerk.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ist **kohén**. „*Nach dem Brauch beim Dienst der* **kohănīm** *bestimmte ihn das Los dazu, in den Tempel des Herrn zu gehen und dort zu* thumiasai“ (*Lukas* 1:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ist **kohén**. „*Nach dem Brauch beim Dienst der* **kohănīm** *bestimmte ihn das Los dazu, in den Tempel des Herrn zu gehen und dort zu* thumiasai“ (*Lukas* 1:9).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet dieses Verb oder eine verwandte Form vor allem für das hebräische *qātař*: als Gabe verbrennen, Räucherwerk in Rauch aufgehen lassen.
 

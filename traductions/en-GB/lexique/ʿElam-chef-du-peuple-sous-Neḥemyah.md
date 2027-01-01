@@ -1,4 +1,4 @@
-# ʿÉlām, leader of the people under Nəḥèmyāh
+# ʿÉlām, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -23,7 +23,7 @@ Five other people bear it.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancestor of a family of the first return]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of Məshèlèmyāhū]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, son of Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, present at the celebration of the wall]]
 
@@ -39,3 +39,5 @@ Five other people bear it.
 — · עֵילָם
 
 Several people bear this name; the number 5867 belongs to all of them.
+
+Nature : personne

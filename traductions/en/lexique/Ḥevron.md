@@ -27,7 +27,7 @@ Much later, he buys a field and a cave there, at [[Makhpelah|Makhpélāh]], to b
 
 *Numbers* 13:22 says that it was built seven years before [[Tsoʿan]], in [[Mitsřayim]]. It was a way of saying: it is very old. The excavations agree. On the hill of Tell er-Rumeida, a fortified city has been found from as early as the Bronze Age.
 
-It is in Ḥèvřōn that [[Dawid|Dāwid]] reigns at first, for seven years and six months (*2 Samuel* 2:11). And it is there that all [[Yisraʾel|Yisřāʾél]] comes to him. “*King [[Dawid|Dāwid]] cut a **bəřīth** for them in Ḥèvřōn*” (5:3). ==Once again, people bind themselves together there.==
+It is in Ḥèvřōn that [[Dawid|Dāwid]] reigns at first, for seven years and six months (*2 Samuel* 2:11). And it is there that all [[Yisraʾel|YisřāʾÉl]] comes to him. “*King [[Dawid|Dāwid]] cut a **bəřīth** for them in Ḥèvřōn*” (5:3). ==Once again, people bind themselves together there.==
 
 ## See also
 
@@ -46,3 +46,5 @@ Those from whom the cave is bought: the sons of [[Ḥet|Ḥéth]].
 ## Source
 
 2275 a · חֶבְרוֹן
+
+Nature : lieu

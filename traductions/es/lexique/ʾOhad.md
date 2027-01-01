@@ -22,7 +22,7 @@ Después, nada más. A orillas del [[Yarden|Yařdén]], cada hijo de [[Shimʿon-
 
 Su casa: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], su padre.
 
-Sus hermanos: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] y [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Sus hermanos: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] y [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Sus hermanos: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Ya
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

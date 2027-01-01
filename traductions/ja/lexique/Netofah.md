@@ -21,15 +21,15 @@ Nətofāh（ネ˘トファー）は、ほとんどいつも[[Beit-Leḥem|Béth 
 
 こんなに小さな村なのに、すぐ近くで育った[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに、多くの兵を出しています。[[Mahray|Mahřay]]（マㇵラィ）と[[Ḥelev|Ḥélèv]]（ʿヘーレ゚ヴ）は、選びぬかれた戦士の一隊に入っています（*サムエル記下* 23:28-29）。[[Mahray|Mahřay]]（マㇵラィ）と[[Ḥelday|Ḥèlday]]（ʿヘㇽ゚ダィ）は、それぞれ二万四千人の組を、一年に一か月のあいだ指揮します（*歴代誌上* 27:13-15）。
 
-何世紀も後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が落ちたときにも、兵の長たちの中にはNətofāh（ネ˘トファー）の人がいます。[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（セ˘ラーヤー）が、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の立てた総督[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）のもとへ来るのです（*列王記下* 25:23）。
+何世紀も後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）が落ちたときにも、兵の長たちの中にはNətofāh（ネ˘トファー）の人がいます。[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（セ˘ラーヤー）が、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の立てた総督[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）のもとへ来るのです（*列王記下* 25:23）。
 
 ## 歌い手たちも
 
-帰還のあと、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の部族の[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（ベレッㇸヤー）が、「*Nətofāthī（ネ˘トファース゚ィー）の村々に*」住んでいます（*歴代誌上* 9:16）。建て直された[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を祝うとき、歌い手たちが呼び寄せられる場所の一つも、ここです（*ネヘミヤ記* 12:28）。
+帰還のあと、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の部族の[[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]（ベレッㇸヤー）が、「*Nətofāthī（ネ˘トファース゚ィー）の村々に*」住んでいます（*歴代誌上* 9:16）。建て直された[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を祝うとき、歌い手たちが呼び寄せられる場所の一つも、ここです（*ネヘミヤ記* 12:28）。
 
 ## あわせて読む
 
-隣の村：[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）。ここの男たち：[[Mahray|Mahřay]]（マㇵラィ）、[[Ḥelev|Ḥélèv]]（ʿヘーレ゚ヴ）、[[Ḥelday|Ḥèlday]]（ʿヘㇽ゚ダィ）、[[Serayah-fils-de-Tanḥumet|Səřāyāh]]（セ˘ラーヤー）。その村々に住む人：[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（ベレッㇸヤー）。
+隣の村：[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）。ここの男たち：[[Mahray|Mahřay]]（マㇵラィ）、[[Ḥelev|Ḥélèv]]（ʿヘーレ゚ヴ）、[[Ḥelday|Ḥèlday]]（ʿヘㇽ゚ダィ）、[[Serayah-fils-de-Tanḥumet|SəřāYāh]]（セ˘ラーヤー）。その村々に住む人：[[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]（ベレッㇸヤー）。
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Nətofāh（ネ˘トファー）は、ほとんどいつも[[Beit-Leḥem|Béth 
 5199 · נְטֹפָה
 
 そこに住む人の呼び名*Nətofāthī*には、別の番号があります。5200番です。
+
+Nature : lieu

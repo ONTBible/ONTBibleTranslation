@@ -32,3 +32,5 @@
 ## Source
 
 2291 · חַגִּי
+
+Nature : personne

@@ -32,3 +32,5 @@ Su hijo: [[Yitreʿam|Yithřəʿām]].
 ## Source
 
 5698 · עֶגְלָה
+
+Nature : personne

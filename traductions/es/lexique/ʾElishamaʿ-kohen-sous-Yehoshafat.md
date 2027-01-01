@@ -21,10 +21,10 @@ En el grupo enviado por el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], solo hay 
 Otras cinco personas lo llevan.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, hijo de Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, hijo de Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, hijo de YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, hijo de ʿAmmīhūd]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, el escriba de Yəhōyāqīm]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, padre de Nəthanyāh]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ, padre de NəthanYāh]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras cinco personas lo llevan.
 — · אֱלִישָׁמָע
 
 Varias personas llevan este nombre; el número 476 es el de todas ellas.
+
+Nature : personne

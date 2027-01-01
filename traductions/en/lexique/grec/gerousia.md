@@ -13,7 +13,7 @@
 
 Old men sit together and decide for everyone. The Greeks called this council the (*gerousia* / γερουσία), from *gerōn*, an old man. They gave this name to the senate of [[Rome|Rōmē]] as well.
 
-In [[Yerushalayim|Yəřūshālayim]], the **kohén gādōl** and his people call together “*the Sanhedrin and all the* gerousian *of the sons* of [[Yisraʾel|Yisřāʾél]]” and send to the prison for the **shəlīḥīm** (*Acts of the Apostles* 5:21). The Greek puts “and” between the two nouns, but the dictionaries see a single assembly in them, named in two ways.
+In [[Yerushalayim|Yəřūshālayim]], the **kohén gādōl** and his people call together “*the Sanhedrin and all the* gerousian *of the sons* of [[Yisraʾel|YisřāʾÉl]]” and send to the prison for the **shəlīḥīm** (*Acts of the Apostles* 5:21). The Greek puts “and” between the two nouns, but the dictionaries see a single assembly in them, named in two ways.
 
 The Septuagint, the Greek translation of the Hebrew Bible, sometimes has this word for the *zəqénīm*, the elders of the people: four uses compared, which is not many.
 

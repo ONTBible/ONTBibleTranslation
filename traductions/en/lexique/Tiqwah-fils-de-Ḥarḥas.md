@@ -28,7 +28,7 @@ Son: [[Shallum-fils-de-Tiqwah|Shallum]].
 
 One other person bears it.
 
-- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh, father of Yaḥzəyāh]]
+- [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh, father of YaḥzəYāh]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · תִּקְוָה
 
 Several people bear this name; the number 8616 belongs to all of them.
+
+Nature : personne

@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · בּוּז
 
 Varias personas llevan este nombre; el número 938 es el de todas ellas.
+
+Nature : personne

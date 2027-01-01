@@ -38,3 +38,5 @@ The one who comes from there: [[Mikhah|Mīkhāh]]. The neighboring towns: [[Gat|
 4182 · מוֹרֶשֶׁת גַּת
 
 The name of the inhabitant, *Mōřashtī*, has the number 4183.
+
+Nature : lieu

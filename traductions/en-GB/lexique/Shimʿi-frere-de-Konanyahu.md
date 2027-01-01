@@ -1,4 +1,4 @@
-# Shimʿī, brother of Kōnanyāhū
+# Shimʿī, brother of KōnanYāhū
 
 ## Pronunciation
 
@@ -14,11 +14,11 @@
 
 ## Second to his brother
 
-Two brothers are in charge of the storerooms of the Temple. [[Konanyahu|Kōnanyāhū]] commands. Shimʿī is “*second*” (*2 Chronicles* 31:12). They are entrusted with what the people have brought: the gifts, the tenth part of the harvests, the things set apart for **YHWH**. Ten overseers are “*under the hand of [[Konanyahu|Kōnanyāhū]] and of Shimʿī his brother*” (*2 Chronicles* 31:13). So the verse always names the two together.
+Two brothers are in charge of the storerooms of the Temple. [[Konanyahu|KōnanYāhū]] commands. Shimʿī is “*second*” (*2 Chronicles* 31:12). They are entrusted with what the people have brought: the gifts, the tenth part of the harvests, the things set apart for **YHWH**. Ten overseers are “*under the hand of [[Konanyahu|KōnanYāhū]] and of Shimʿī his brother*” (*2 Chronicles* 31:13). So the verse always names the two together.
 
 ## See also
 
-Brother: [[Konanyahu|Kōnanyāhū]].
+Brother: [[Konanyahu|KōnanYāhū]].
 
 ## The same name
 
@@ -36,7 +36,7 @@ Brother: [[Konanyahu|Kōnanyāhū]].
 - [[Shimʿi-fils-de-Gog|Shimʿī, son of Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, son of Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, son of Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, son of Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, son of PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, son of Zakkūř]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, keeper of the vineyards of Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grandfather of Mořdŏkhay]]
@@ -54,3 +54,5 @@ Brother: [[Konanyahu|Kōnanyāhū]].
 — · שִׁמְעִי
 
 Several people bear this name; the number 8096 belongs to all of them.
+
+Nature : personne

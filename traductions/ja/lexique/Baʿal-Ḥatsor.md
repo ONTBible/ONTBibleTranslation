@@ -37,3 +37,5 @@
 ## Source
 
 1178 · בַּעַל חָצוֹר
+
+Nature : lieu

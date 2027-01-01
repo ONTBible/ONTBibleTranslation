@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · אֱלִיפֶלֶט
 
 Varias personas llevan este nombre; el número 467 es el de todas ellas.
+
+Nature : personne

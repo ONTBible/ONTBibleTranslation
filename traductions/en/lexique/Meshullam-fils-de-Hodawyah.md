@@ -1,4 +1,4 @@
-# Məshullām, son of Hōdawyāh
+# Məshullām, son of HōdawYāh
 
 ## Pronunciation
 
@@ -16,13 +16,13 @@
 
 ## One father, two lists
 
-Məshullām is the father of [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], a man of [[Binyamin|Binyāmin]] settled in [[Yerushalayim|Yəřūshālayim]]. Here, he is the son of [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chronicles* 9:7).
+Məshullām is the father of [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], a man of [[Binyamin|Binyāmin]] settled in [[Yerushalayim|Yəřūshālayim]]. Here, he is the son of [[Hodawyah-pere-de-Meshullam|HōdawYāh]] (*1 Chronicles* 9:7).
 
 The book of Nehemiah also gives a [[Salluʾ-descendant-de-Yoʿed|Sallūʾ, son of Məshullām]], in the same tribe and the same city. But the ancestors before them are not the same: there, Məshullām is the son of [[Yoʿed|Yōʿéd]] (*Nehemiah* 11:7). One of the lists may have skipped some names. They may also be two families.
 
 ## See also
 
-House: [[Hodawyah-pere-de-Meshullam|Hōdawyāh]], the father.
+House: [[Hodawyah-pere-de-Meshullam|HōdawYāh]], the father.
 
 Son: [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]].
 
@@ -33,15 +33,15 @@ Son: [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]].
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -62,3 +62,5 @@ Son: [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]].
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

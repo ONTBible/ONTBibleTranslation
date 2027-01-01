@@ -25,7 +25,7 @@ Die zweite ist die aus dem Buch *Richter*. Sie ==sitzt unter einer Palme== — d
 
 ## Was der Text daraus macht
 
-Der Vers, der sie vorstellt, häuft ihre Titel: *ʾishshāh nəvīʾāh*, eine **ʾishshāh**, die **nāvīʾ** ist — das Wort steht hier in seiner weiblichen Form; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==sie übt das Amt des **shofét** aus== über [[Yisřāʾél]] in jener Zeit. Und die Söhne von [[Yisřāʾél]] ==steigen zu ihr hinauf für den **mishpāt**== (*Richter* 4:4-5).
+Der Vers, der sie vorstellt, häuft ihre Titel: *ʾishshāh nəvīʾāh*, eine **ʾishshāh**, die **nāvīʾ** ist — das Wort steht hier in seiner weiblichen Form; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==sie übt das Amt des **shofét** aus== über [[YisřāʾÉl]] in jener Zeit. Und die Söhne von [[YisřāʾÉl]] ==steigen zu ihr hinauf für den **mishpāt**== (*Richter* 4:4-5).
 
 Sie kämpft nicht. Sie ==ruft herbei==: Sie lässt [[Baraq|Bāřāq]] holen und gibt ihm den Befehl von **YHWH** weiter. Er antwortet: Wenn du mit mir kommst, gehe ich. Sie kommt mit — und sie kündigt ihm an, dass die Ehre dieses Weges nicht ihm gehören wird, ==denn **YHWH** wird Sisera in die Hand einer **ʾishshāh** verkaufen== (*Richter* 4:8-9).
 
@@ -35,7 +35,7 @@ Man könnte glauben, sie spreche von sich selbst. Es wird [[Yaʿel|Yāʿél]] se
 
 *Richter* 5 ist das Lied, das sie mit [[Baraq|Bāřāq]] singt. Die Könige von [[Kenaʿan|Kənaʿan]] kämpfen darin bei [[Taʿnakh]], ==an den Wassern von [[Megiddo|Məgiddō]]==; die Sterne kämpfen von ihren Bahnen aus; der Bach [[Qishon|Qīshōn]] schwemmt den Feind fort.
 
-Das Lied nennt sie: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|Yisřāʾél]]* — das Verb ist **qūm**, aufstehen, aufrecht stehen. Die Form auf *-tī* ist gewöhnlich die erste Person: ==ich bin aufgestanden, ich, Dəvōřāh, Mutter in [[Yisřāʾél]]==. So liest sie Rashi. Aber das Hebräische bewahrt manchmal ein altes *-tī*, um zu einer Frau „du“ zu sagen: ==du bist aufgestanden==, würde das Lied dann zu der sagen, die es gerade gerufen hat. Die Septuaginta sagt „sie ist aufgestanden“. Der Vers (5:7) lässt sich auf beide Arten lesen.
+Das Lied nennt sie: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|YisřāʾÉl]]* — das Verb ist **qūm**, aufstehen, aufrecht stehen. Die Form auf *-tī* ist gewöhnlich die erste Person: ==ich bin aufgestanden, ich, Dəvōřāh, Mutter in [[YisřāʾÉl]]==. So liest sie Rashi. Aber das Hebräische bewahrt manchmal ein altes *-tī*, um zu einer Frau „du“ zu sagen: ==du bist aufgestanden==, würde das Lied dann zu der sagen, die es gerade gerufen hat. Die Septuaginta sagt „sie ist aufgestanden“. Der Vers (5:7) lässt sich auf beide Arten lesen.
 
 Dann hat das Land vierzig Jahre lang Ruhe (*Richter* 5:31).
 
@@ -63,3 +63,5 @@ Eine weitere Person trägt ihn.
 — · דְּבוֹרָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1683 gehört ihnen allen.
+
+Nature : personne

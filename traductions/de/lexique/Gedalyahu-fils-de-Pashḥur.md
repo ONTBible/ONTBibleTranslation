@@ -1,4 +1,4 @@
-# Gədalyāhū, Sohn von Pashḥūř
+# GədalYāhū, Sohn von Pashḥūř
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Gədalyāhū* / גְּדַלְיָהוּ) bedeutet „Yāhū ist groß“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*GədalYāhū* / גְּדַלְיָהוּ) bedeutet „Yāhū ist groß“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Er will den Tod des nāvīʾ
 
-[[Yirmeyahu|Yiřməyāhū]] sagt der Menge immer wieder, dass die Stadt eingenommen wird und dass nur die leben werden, die sich ergeben. Vier Männer hören ihn. Gədalyāhū, Sohn von [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], ist der zweite (*Jeremia* 38:1).
+[[Yirmeyahu|YiřməYāhū]] sagt der Menge immer wieder, dass die Stadt eingenommen wird und dass nur die leben werden, die sich ergeben. Vier Männer hören ihn. GədalYāhū, Sohn von [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], ist der zweite (*Jeremia* 38:1).
 
-Sie gehen zum **mèlèkh** und fordern seinen Tod, dann werfen sie [[Yirmeyahu|Yiřməyāhū]] in eine Zisterne. Man darf diesen Mann nicht mit einem anderen [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] verwechseln, dem, den [[Bavel|Bāvèl]] zum Statthalter machen und bei dem [[Yirmeyahu|Yiřməyāhū]] leben wird.
+Sie gehen zum **mèlèkh** und fordern seinen Tod, dann werfen sie [[Yirmeyahu|YiřməYāhū]] in eine Zisterne. Man darf diesen Mann nicht mit einem anderen [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] verwechseln, dem, den [[Bavel|Bāvèl]] zum Statthalter machen und bei dem [[Yirmeyahu|YiřməYāhū]] leben wird.
 
 ## Siehe auch
 
@@ -27,8 +27,8 @@ Das Haus: [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], der Vater.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū, Sohn von ʾĂḥīqām]]
-- [[Gedalyahu-fils-de-Yedutun|Gədalyāhū, Sohn von Yədūthūn]]
+- [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū, Sohn von ʾĂḥīqām]]
+- [[Gedalyahu-fils-de-Yedutun|GədalYāhū, Sohn von Yədūthūn]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · גְּדַלְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1436 gehört ihnen allen.
+
+Nature : personne

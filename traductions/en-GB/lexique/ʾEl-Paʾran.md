@@ -39,3 +39,5 @@ The neighbouring stages: [[Séʿīř]] before, [[ʿÉn Mishpāt]] after.
 ## Source
 
 364 · אֵיל פָּארָן
+
+Nature : lieu

@@ -17,7 +17,7 @@ Le français choisit entre « maladie » et « faiblesse ». Le grec n'a pas
 
 ### Portée par un autre
 
-*Matthieu* 8:17 cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Lui, il a pris nos* astheneias *et il a porté les maladies* ». L'hébreu d'*Ésaïe* 53:4 a là *ḥŏlī*, la maladie. Le verset vient juste après des guérisons.
+*Matthieu* 8:17 cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Lui, il a pris nos* astheneias *et il a porté les maladies* ». L'hébreu d'*Ésaïe* 53:4 a là *ḥŏlī*, la maladie. Le verset vient juste après des guérisons.
 
 ### S'en vanter
 

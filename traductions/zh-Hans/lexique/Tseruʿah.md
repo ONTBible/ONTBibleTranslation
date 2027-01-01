@@ -36,3 +36,5 @@ Tsəřūʿāh（策噜¯亚¯°）是 [[Nevat|Nəvāt]]（讷瓦¯特）的遗�
 ## Source
 
 6871 · צְרוּעָה
+
+Nature : personne

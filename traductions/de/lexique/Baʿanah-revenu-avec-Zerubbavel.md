@@ -13,7 +13,7 @@
 
 ## Der Letzte der Führungsgruppe
 
-Leute aus [[Yehudah|Yəhūdāh]], die man gewaltsam nach [[Bavel|Bāvèl]] gebracht hatte, dürfen endlich heimkehren. *Esra* nennt elf Männer an der Spitze des Zuges. [[Zerubbavel|Zəřubbāvèl]] ist der Erste, Baʿănāh der Elfte (*Esra* 2:2). Gleich nach seinem Namen beginnt die Zählung des Volkes, Familie für Familie. Viel später findet [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] diese Liste aufgeschrieben wieder und schreibt sie ab. Diesmal sind es zwölf Namen, und Baʿănāh ist noch immer der letzte (*Nehemia* 7:7).
+Leute aus [[Yehudah|Yəhūdāh]], die man gewaltsam nach [[Bavel|Bāvèl]] gebracht hatte, dürfen endlich heimkehren. *Esra* nennt elf Männer an der Spitze des Zuges. [[Zerubbavel|Zəřubbāvèl]] ist der Erste, Baʿănāh der Elfte (*Esra* 2:2). Gleich nach seinem Namen beginnt die Zählung des Volkes, Familie für Familie. Viel später findet [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] diese Liste aufgeschrieben wieder und schreibt sie ab. Diesmal sind es zwölf Namen, und Baʿănāh ist noch immer der letzte (*Nehemia* 7:7).
 
 ## Derselbe Name
 
@@ -35,3 +35,5 @@ Drei weitere Personen tragen ihn.
 — · בַּעֲנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1196 gehört ihnen allen.
+
+Nature : personne

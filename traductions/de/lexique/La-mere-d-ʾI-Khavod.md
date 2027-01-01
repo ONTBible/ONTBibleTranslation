@@ -14,7 +14,7 @@ Sie liegt im Sterben. Die Frauen, die bei ihr stehen, sagen ihr, was man zum Tro
 
 Sie spricht aber doch, um dem Kind seinen Namen zu geben: [[ʾI-Khavod|ʾĪ-Khāvōd]], „keine **kāvōd**“ oder „wo ist die **kāvōd**?“. Die **kāvōd**, das ist das Gewicht einer Gegenwart, das, was macht, dass sie zählt.
 
-Sie erklärt: „*Die **kāvōd** ist ins Exil gegangen, weg von [[Yisraʾel|Yisřāʾél]], denn die Lade von **ʾĔlohīm** ist genommen worden*“ (*1. Samuel* 4:22). Der Erzähler sagt, dass sie auch an ihren Schwiegervater und an ihren Mann dachte. In ihrem eigenen letzten Satz bleibt nur die Lade.
+Sie erklärt: „*Die **kāvōd** ist ins Exil gegangen, weg von [[Yisraʾel|YisřāʾÉl]], denn die Lade von **ʾĔlohīm** ist genommen worden*“ (*1. Samuel* 4:22). Der Erzähler sagt, dass sie auch an ihren Schwiegervater und an ihren Mann dachte. In ihrem eigenen letzten Satz bleibt nur die Lade.
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Sie erklärt: „*Die **kāvōd** ist ins Exil gegangen, weg von [[Yisraʾel|Yis
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

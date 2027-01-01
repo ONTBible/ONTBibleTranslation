@@ -10,7 +10,7 @@
 
 Among the Greeks, there is a day when the election of a public official is proclaimed in front of everyone. That moment is called (*anadeixis* / ἀνάδειξις). The word is also used for the ceremony of a coronation and for the dedication of a temple.
 
-[[Loukas|Lūqās]] uses it once, for [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], who was born only a few lines earlier. The child grows, “*and he was in the wilderness until the day of his* anadeixis *before* [[Yisraʾel|Yisřāʾél]]” (*Luke* 1:80).
+[[Loukas|Lūqās]] uses it once, for [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], who was born only a few lines earlier. The child grows, “*and he was in the wilderness until the day of his* anadeixis *before* [[Yisraʾel|YisřāʾÉl]]” (*Luke* 1:80).
 
 You can simply hear in it the day when he shows himself. You can hear more: the day when he is presented to the people, like someone taking up an office.
 

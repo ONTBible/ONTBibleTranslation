@@ -18,7 +18,7 @@ Tāmāř is the daughter of [[Dawid|Dāwid]] and the sister of [[ʾAvshalom|ʾAv
 
 ## What she says
 
-She refuses, and she speaks clearly. “*No, my brother, do not do violence to me, for this is not done in [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 13:12). She asks where she would carry her shame. She tells him to speak to their father, the **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] will not listen to her. ==He is stronger than she is, and he rapes her== (*2 Samuel* 13:14).
+She refuses, and she speaks clearly. “*No, my brother, do not do violence to me, for this is not done in [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 13:12). She asks where she would carry her shame. She tells him to speak to their father, the **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] will not listen to her. ==He is stronger than she is, and he rapes her== (*2 Samuel* 13:14).
 
 Right afterward, he begins to hate her. He orders her to leave. She protests again: to drive her out would be worse than what he has just done (*2 Samuel* 13:16). He has her thrown out, and a servant bolts the door.
 
@@ -38,7 +38,7 @@ We do not see her again. [[ʾAvshalom|ʾAvshālōm]] will have a daughter, who w
 
 House: [[Dawid|Dāwid]], the father.
 
-Brothers: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] and [[ʾElishuaʿ|ʾĔlīshūaʿ]], and others.
+Brothers: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]] and [[ʾElishuaʿ|ʾĔlīshūaʿ]], and others.
 
 ## The same name
 
@@ -59,3 +59,5 @@ Two other people bear it.
 — · תָּמָר
 
 Several people bear this name; the number 8559 belongs to all of them.
+
+Nature : personne

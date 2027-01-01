@@ -16,7 +16,7 @@
 
 [[ʾAvshalom|ʾAvshālōm]] is dead and [[Dawid|Dāwid]] is coming back. The tribes are already quarreling around him. Shèvaʿ, a man of [[Binyamin|Binyāmin]] whom the text calls a scoundrel, blows the horn: “*We have no share with [[Dawid|Dāwid]]*”. And he calls on everyone to go home, “*to his tents*” (*2 Samuel* 20:1).
 
-The men of [[Yisraʾel|Yisřāʾél]] follow him. Only those of [[Yehudah|Yəhūdāh]] stay loyal to their king.
+The men of [[Yisraʾel|YisřāʾÉl]] follow him. Only those of [[Yehudah|Yəhūdāh]] stay loyal to their king.
 
 ## The pursuit
 
@@ -52,3 +52,5 @@ One other person bears it.
 — · שֶׁבַע
 
 Several people bear this name; the number 7652 belongs to all of them.
+
+Nature : personne

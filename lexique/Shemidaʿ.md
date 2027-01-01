@@ -26,7 +26,7 @@ Ce verset arrive seul, après la famille d'une sœur de [[Gilʿad-fils-de-Makhir
 
 Sa maison : [[Gilʿad-fils-de-Makhir|Gilʿād]] son père.
 
-Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] et [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
+Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-de-Gilʿad|Ḥélèq]], [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]], [[Shekhem-fils-de-Gilʿad|Shèkhèm]] et [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]].
 
 Ses enfants : [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], [[Liqḥi|Liqḥī]] et [[ʾAniʿam|ʾĂnīʿām]].
 
@@ -38,3 +38,5 @@ Ses enfants : [[ʾAḥyan|ʾAḥyān]], [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]],
 ## Source
 
 8061 · שְׁמִידָע
+
+Nature : personne

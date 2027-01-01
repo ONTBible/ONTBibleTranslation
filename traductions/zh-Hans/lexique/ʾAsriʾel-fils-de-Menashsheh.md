@@ -1,4 +1,4 @@
-# ʾAsřīʾél（阿斯哩¯埃勒），Mənashshèh（默纳什榭°）的儿子
+# ʾAsřīʾÉl（阿斯哩¯埃勒），Mənashshèh（默纳什榭°）的儿子
 
 ## 读音
 
@@ -9,13 +9,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾAsřīʾél* / אַשְׂרִיאֵל）（阿斯哩¯埃勒）。我们不知道这个名字是什么意思。它的结尾是 **ʾÉl**（埃勒），上帝。
+（*ʾAsřīʾÉl* / אַשְׂרִיאֵל）（阿斯哩¯埃勒）。我们不知道这个名字是什么意思。它的结尾是 **ʾÉl**（埃勒），上帝。
 
 ## 是儿子，还是曾孙？
 
-在这里，ʾAsřīʾél（阿斯哩¯埃勒）是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的儿子。他的母亲是[[ha-ʾArammiyyah-mere-de-Makhir|一个 ʾĂřām（阿˘喇¯姆）女子]]，他父亲的妾（*历代志上* 7:14）。
+在这里，ʾAsřīʾÉl（阿斯哩¯埃勒）是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的儿子。他的母亲是[[ha-ʾArammiyyah-mere-de-Makhir|一个 ʾĂřām（阿˘喇¯姆）女子]]，他父亲的妾（*历代志上* 7:14）。
 
-*民数记*把一个 [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（阿斯哩¯埃勒）放在低两代的地方：他是 [[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）的儿子，[[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）是 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）的儿子，[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的儿子（*民数记* 26:29-31）。也许是同一个家族，两份名单排法不同。没有什么能让我们选定哪一个。
+*民数记*把一个 [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（阿斯哩¯埃勒）放在低两代的地方：他是 [[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）的儿子，[[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）是 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）的儿子，[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的儿子（*民数记* 26:29-31）。也许是同一个家族，两份名单排法不同。没有什么能让我们选定哪一个。
 
 ## 另见
 
@@ -27,7 +27,7 @@
 
 另有一个人也叫这个名字。
 
-- [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél（阿斯哩¯埃勒），Gilʿād（吉勒亚¯德）的儿子]]
+- [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl（阿斯哩¯埃勒），Gilʿād（吉勒亚¯德）的儿子]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · אַשְׂרִיאֵל
 
 叫这个名字的不止一个人；编号 844 是他们共用的。
+
+Nature : personne

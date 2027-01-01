@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, father of Hōshéaʿ
+# ʿĂzazYāhū, father of Hōshéaʿ
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”.
 
 ## From the tribe of ʾÈfřayim
 
-[[ʾEfrayim|ʾÈfřayim]] is one of the great tribes of the land. Its leader, under [[Dawid|Dāwid]], is [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], “*son of ʿĂzazyāhū*” (*1 Chronicles* 27:20). The father appears only there. In the same period, another [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] plays the lyre before the sacred ark of **YHWH**, on the day when [[Dawid|Dāwid]] brings it up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:21).
+[[ʾEfrayim|ʾÈfřayim]] is one of the great tribes of the land. Its leader, under [[Dawid|Dāwid]], is [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], “*son of ʿĂzazYāhū*” (*1 Chronicles* 27:20). The father appears only there. In the same period, another [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]] plays the lyre before the sacred ark of **YHWH**, on the day when [[Dawid|Dāwid]] brings it up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:21).
 
 ## See also
 
@@ -24,8 +24,8 @@ Son: [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]].
 
 Two other people bear it.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, lyre player under Dāwid]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, overseer under Ḥizqiyyāhū]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, lyre player under Dāwid]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · עֲזַזְיָהוּ
 
 Several people bear this name; the number 5812 belongs to all of them.
+
+Nature : personne

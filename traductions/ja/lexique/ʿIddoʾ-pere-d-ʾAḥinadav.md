@@ -24,7 +24,7 @@
 
 ほかに2人がこの名を持っています。
 
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ（ʿイッドーʾ）、nāvīʾ Zəkhařyāh（ナーヴィーʾ・ゼ˘ッハㇽヤー）の祖父]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ（ʿイッドーʾ）、nāvīʾ ZəkhařYāh（ナーヴィーʾ・ゼ˘ッハㇽヤー）の祖父]]
 - [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ（ʿイッドーʾ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
@@ -39,3 +39,5 @@
 — · עִדֹּא
 
 この名を持つ人は何人もいます。5714番は、その全員に共通の番号です。
+
+Nature : personne

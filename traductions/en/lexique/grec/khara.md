@@ -19,7 +19,7 @@ The noun comes from *khairō*, “to rejoice”, which also served to say hello.
 
 The Septuagint, the Greek translation of the Hebrew Bible, does not use it much: 19 uses could be compared. Six times, the Hebrew has (*simḥāh* / שִׂמְחָה | *khara* / χαρά), joy. Four times, it has *sāsōn*, gladness. In fact, *simḥāh* is far more often given another name in Greek.
 
-[[Yirmeyahu|Yiřməyāhū]] brings the two Hebrew words together when he speaks to **YHWH**: “*Your* **dəvāřīm** *were found, and I ate them; they became for me the* sāsōn *and the* simḥāh *of my* **lév**” (*Jeremiah* 15:16).
+[[Yirmeyahu|YiřməYāhū]] brings the two Hebrew words together when he speaks to **YHWH**: “*Your* **dəvāřīm** *were found, and I ate them; they became for me the* sāsōn *and the* simḥāh *of my* **lév**” (*Jeremiah* 15:16).
 
 ### Along with sorrow
 

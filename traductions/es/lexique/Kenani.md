@@ -25,3 +25,5 @@ En el versículo siguiente, ocho [[Lewi|Ləwiyyim]] llaman a la multitud a levan
 ## Source
 
 3662 · כְּנָנִי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yèřèd, hijo de Mahălalʾél
+# Yèřèd, hijo de MahălalʾÉl
 
 ## Pronunciación
 
@@ -25,7 +25,7 @@ Estos relatos releen *Génesis* 6:1-4. El *Génesis*, por su parte, no sitúa es
 
 De ese hijo, el texto dice una cosa extraña: «*ya no estuvo, porque **ʾĔlohīm** lo había tomado*» (*Génesis* 5:24). ==El padre tiene por nombre el descenso. El hijo no desciende al **Shəʾōl**: es tomado.== El texto no hace notar este contraste. Salta al oído cuando se conoce el verbo.
 
-En la Biblia hebrea, otro hombre parte así: [[ʾEliyyahu|ʾÉliyyāhū]], que sube en la tempestad (*2 Reyes* 2:11).
+En la Biblia hebrea, otro hombre parte así: [[ʾEliyyahu|ʾÉliYYāhū]], que sube en la tempestad (*2 Reyes* 2:11).
 
 ## Lo que se sabe de él
 
@@ -41,7 +41,7 @@ El verbo «descender», que el hebreo hace oír, ya no se oye.
 
 ## Ver también
 
-Su línea: [[Mahălalʾél]], su padre; [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], su hijo.
+Su línea: [[MahălalʾÉl]], su padre; [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], su hijo.
 
 Adonde se desciende: el **Shəʾōl**.
 
@@ -65,3 +65,5 @@ Otra persona lo lleva.
 G2391 · Ἰάρετ
 
 Varias personas llevan este nombre; el número 3382 es el de todas ellas.
+
+Nature : personne

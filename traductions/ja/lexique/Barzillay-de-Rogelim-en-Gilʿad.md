@@ -32,7 +32,7 @@ Bařzillay（バㇽズィッラ゚ィ）は八十歳です。食べるものの�
 ほかに2人がこの名を持っています。
 
 - [[Barzillay-le-kohen|Bařzillay（バㇽズィッラ゚ィ）、kohén（コヘーン）]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay（バㇽズィッラ゚ィ）、ʿAdřīʾél（ʿアㇳ゙リーエーㇽ゚）の父]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay（バㇽズィッラ゚ィ）、ʿAdřīʾÉl（ʿアㇳ゙リーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Bařzillay（バㇽズィッラ゚ィ）は八十歳です。食べるものの�
 — · בַּרְזִלַּי
 
 この名を持つ人は何人もいます。1271番は、その全員に共通の番号です。
+
+Nature : personne

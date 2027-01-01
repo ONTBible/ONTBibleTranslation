@@ -1,4 +1,4 @@
-# ʿAmmīhūd, father of Pədahʾél
+# ʿAmmīhūd, father of PədahʾÉl
 
 ## Pronunciation
 
@@ -16,13 +16,13 @@
 
 ## The last father on the list
 
-The list of the men who will divide up [[Kenaʿan|Kənaʿan]] ends with the tribe of [[Naftali|Naftālī]]: “*a leader: [[Pedahʾel|Pədahʾél]], son of ʿAmmīhūd*” (*Numbers* 34:28).
+The list of the men who will divide up [[Kenaʿan|Kənaʿan]] ends with the tribe of [[Naftali|Naftālī]]: “*a leader: [[Pedahʾel|PədahʾÉl]], son of ʿAmmīhūd*” (*Numbers* 34:28).
 
-The same name has already come up earlier, for the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: that other [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] is the father of [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]. A third, in [[ʾEfrayim|ʾÈfřayim]], is the grandfather of [[Nun|Nūn]], the father of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. So the name was common in that period.
+The same name has already come up earlier, for the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: that other [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] is the father of [[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]. A third, in [[ʾEfrayim|ʾÈfřayim]], is the grandfather of [[Nun|Nūn]], the father of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. So the name was common in that period.
 
 ## See also
 
-Son: [[Pedahʾel|Pədahʾél]].
+Son: [[Pedahʾel|PədahʾÉl]].
 
 ## The same name
 
@@ -30,7 +30,7 @@ Four other people bear it.
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd, son of Laʿdān]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd, son of ʿOmřī]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, father of Shəmūʾél]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, father of ShəmūʾÉl]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd, father of Talmay]]
 
 ## How we know this
@@ -44,3 +44,5 @@ Four other people bear it.
 — · עַמִּיהוּד
 
 Several people bear this name; the number 5989 belongs to all of them.
+
+Nature : personne

@@ -54,3 +54,5 @@ Was ihr **shém** berührt: das *bālal* und der **shém**, den die Menschen sic
 
 894 · בָּבֶל
 G897 · Βαβυλών
+
+Nature : lieu

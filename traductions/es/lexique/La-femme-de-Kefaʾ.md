@@ -15,3 +15,5 @@ Vuelve a aparecer años más tarde, en una carta de [[Shaʾul-de-Tarsos|Shāʾū
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

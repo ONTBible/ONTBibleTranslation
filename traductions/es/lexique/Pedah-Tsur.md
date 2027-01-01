@@ -20,13 +20,13 @@ En la lista de los doce jefes que ayudan a [[Mosheh|Moshèh]], tres nombres cont
 
 Una roca, en el desierto, da sombra y un abrigo. Familias de varias tribus eligieron esta palabra para hablar de su Dios.
 
-## El padre de Gamlīʾél
+## El padre de GamlīʾÉl
 
-El propio Pədāh-Tsūř no hace nada en el relato. Se lo cita cinco veces, porque su hijo [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]] es el jefe de la tribu. El hebreo escribe su nombre unas veces en una palabra (*Números* 1:10; 2:20), otras en dos (*Números* 7:54; 10:23).
+El propio Pədāh-Tsūř no hace nada en el relato. Se lo cita cinco veces, porque su hijo [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]] es el jefe de la tribu. El hebreo escribe su nombre unas veces en una palabra (*Números* 1:10; 2:20), otras en dos (*Números* 7:54; 10:23).
 
 ## Ver también
 
-Su hijo: [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
+Su hijo: [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Su hijo: [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél]].
 ## Source
 
 6301 · פְּדָה־צוּר
+
+Nature : personne

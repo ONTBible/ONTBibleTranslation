@@ -11,7 +11,7 @@
 
 On appuie une chose contre une autre, ou l'on fait pencher le plateau d'une balance. Quand ce sont des personnes, elles penchent vers quelqu'un et se rangent de son côté : (*prosklinomai* / προσκλίνομαι).
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] conseille la prudence à ceux qui veulent tuer les **shəlīḥīm**. Il rappelle [[Teudas|Theudas]], qui se disait quelqu'un, « *à qui* proseklithē *un nombre d'hommes, environ quatre cents* » (*Actes* 5:36). [[Teudas|Theudas]] fut tué, et tous ceux qui l'écoutaient furent dispersés.
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] conseille la prudence à ceux qui veulent tuer les **shəlīḥīm**. Il rappelle [[Teudas|Theudas]], qui se disait quelqu'un, « *à qui* proseklithē *un nombre d'hommes, environ quatre cents* » (*Actes* 5:36). [[Teudas|Theudas]] fut tué, et tous ceux qui l'écoutaient furent dispersés.
 
 ## D'où nous le savons
 

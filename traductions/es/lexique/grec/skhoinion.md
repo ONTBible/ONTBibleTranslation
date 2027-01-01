@@ -12,7 +12,7 @@
 
 Se trenzan unos juncos, y sale una cuerda. (*skhoinion* / σχοινίον) es un diminutivo de *skhoinos*, el junco. El uso lo extendió a toda cuerda, la que amarra un barco y la que sirve para medir un campo.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea en nueve de los diez usos comparados para (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), la cuerda. Los siervos de un rey vencido se ponen cuerdas en la cabeza para ir a pedirle al rey de [[Yisraʾel|Yisřāʾél]] que lo deje vivir (*1 Reyes* 20:31-32).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea en nueve de los diez usos comparados para (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), la cuerda. Los siervos de un rey vencido se ponen cuerdas en la cabeza para ir a pedirle al rey de [[Yisraʾel|YisřāʾÉl]] que lo deje vivir (*1 Reyes* 20:31-32).
 
 En el Templo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] encuentra a unos vendedores de bueyes, de ovejas y de palomas. «*Hizo un látigo de* skhoiniōn *y los echó a todos del Templo, y las ovejas y los bueyes*» (*Juan* 2:15).
 

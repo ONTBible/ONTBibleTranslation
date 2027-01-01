@@ -49,3 +49,5 @@
 ## Source
 
 378 · אִישׁ־בֹּשֶׁת
+
+Nature : personne

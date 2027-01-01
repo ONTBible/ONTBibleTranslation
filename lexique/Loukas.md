@@ -15,7 +15,7 @@
 
 « *Loukas vous salue, le médecin, le bien-aimé* » (*Colossiens* 4:14). C'est le seul verset qui donne son métier. Un médecin auprès d'un homme en prison, cela compte. Le texte ne dit pourtant pas qu'il soignait [[Shaʾul-de-Tarsos|Shāʾūl]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de nommer ses seuls compagnons issus de [[Yisraʾel|Yisřāʾél]], et Loukas n'en fait pas partie. On pense donc souvent qu'il venait d'un autre peuple.
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de nommer ses seuls compagnons issus de [[Yisraʾel|YisřāʾÉl]], et Loukas n'en fait pas partie. On pense donc souvent qu'il venait d'un autre peuple.
 
 ## Le dernier qui reste
 
@@ -37,3 +37,5 @@ Depuis très longtemps, on attribue à Loukas deux livres : celui qui s'appelle 
 G3065 · Λουκᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Λουκᾶς.
+
+Nature : personne

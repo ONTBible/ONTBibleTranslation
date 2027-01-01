@@ -1,4 +1,4 @@
-# Pənūʾél, Vater von Gədoř
+# PənūʾÉl, Vater von Gədoř
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל). Der Name bedeutet „das Gesicht von **ʾÉl**“, von Gott.
+(*PənūʾÉl* / פְּנוּאֵל). Der Name bedeutet „das Gesicht von **ʾÉl**“, von Gott.
 
 ## Derselbe Name wie am Ufer des Flusses
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte eine ganze Nacht am Ufer eines Flusses gerungen. Am Morgen gab er dem Ort einen fast gleichen Namen, Pənīʾél, „*denn ich habe **ʾĔlohīm** gesehen, Gesicht zu Gesicht*“ (*Genesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte eine ganze Nacht am Ufer eines Flusses gerungen. Am Morgen gab er dem Ort einen fast gleichen Namen, PənīʾÉl, „*denn ich habe **ʾĔlohīm** gesehen, Gesicht zu Gesicht*“ (*Genesis* 32:31 (32:30)).
 
 Der Mann dieses Eintrags lebt im Stamm [[Yehudah|Yəhūdāh]]. Er ist „*Vater von Gədoř*“, einer Stadt in den Bergen, und er zählt zu den Söhnen von [[Ḥur-de-Yehudah|Ḥūř]] (*1. Chronik* 4:4). Er ist also ihr Gründer oder ihr Vorfahr.
 
@@ -22,14 +22,14 @@ Der Mann dieses Eintrags lebt im Stamm [[Yehudah|Yəhūdāh]]. Er ist „*Vater 
 
 Das Haus: [[Ḥur-de-Yehudah|Ḥūř]], der Vater.
 
-Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Penuʾel-fils-de-Shashaq|Pənūʾél, Sohn von Shāshāq]]
-- [[Penuʾel|Pənūʾél, Vater von Ḥannāh]]
+- [[Penuʾel-fils-de-Shashaq|PənūʾÉl, Sohn von Shāshāq]]
+- [[Penuʾel|PənūʾÉl, Vater von Ḥannāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · פְּנוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 6439 gehört ihnen allen.
+
+Nature : personne

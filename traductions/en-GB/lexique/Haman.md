@@ -46,3 +46,5 @@ The one who does not bow: [[Mordekhai|Mořdŏkhay]]. The one who names him: [[ʾ
 ## Source
 
 2001 · הָמָן
+
+Nature : personne

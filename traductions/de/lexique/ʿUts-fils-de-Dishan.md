@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · עוּץ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5780 gehört ihnen allen.
+
+Nature : personne

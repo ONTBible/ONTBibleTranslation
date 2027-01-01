@@ -17,7 +17,7 @@
 
 ʾÉḥūd（埃户¯德）属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派。他的儿子们是各家族的首领，住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）以北的 [[Gevaʿ|Gèvaʿ]]（革瓦鄂）。有人把他们带到 [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]（玛¯纳¯海思）去（*历代志上* 8:6）。文本没有说为什么。
 
-文本写出了 [[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（阿˘希伊雅¯°）和 [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）的名字。带领这次迁移的，似乎就是最后这一位（*历代志上* 8:7）。
+文本写出了 [[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（阿˘希伊雅¯°）和 [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）的名字。带领这次迁移的，似乎就是最后这一位（*历代志上* 8:7）。
 
 ## 他就是那个左撇子吗？
 
@@ -27,7 +27,7 @@
 
 ## 另见
 
-他的儿子：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（阿˘希伊雅¯°）和 [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）。
+他的儿子：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（纳亚˘玛¯恩）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（阿˘希伊雅¯°）和 [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（盖喇¯′）。
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

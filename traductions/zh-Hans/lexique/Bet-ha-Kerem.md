@@ -15,9 +15,9 @@
 
 ## 高处的一把火
 
-[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）看见一支军队来了。他向 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人呼喊，叫他们逃出 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）：“*在 [[Teqoaʿ|Təqōaʿ]]（忒廓¯娅鄂）吹响号角。在 Béth ha-Kèřèm（贝思·哈-开咧姆）上举起信号。因为灾祸从北方俯身望下来*”（*耶利米书* 6:1）。==可见这处高地，从很远就看得见。==
+[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）看见一支军队来了。他向 [[Binyamin|Binyāmin]]（比恩雅¯米恩）人呼喊，叫他们逃出 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）：“*在 [[Teqoaʿ|Təqōaʿ]]（忒廓¯娅鄂）吹响号角。在 Béth ha-Kèřèm（贝思·哈-开咧姆）上举起信号。因为灾祸从北方俯身望下来*”（*耶利米书* 6:1）。==可见这处高地，从很远就看得见。==
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）被攻下，夷为平地。一百多年以后，人们重修它的城墙。[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]]（玛勒基伊雅¯°）是 Béth ha-Kāřèm（贝思·哈-卡¯咧姆）区的 **sař**（萨尔），就是长官，他修理 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一座城门：粪门。他安上门扇、门闩和门杠（*尼希米记* 3:14）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）被攻下，夷为平地。一百多年以后，人们重修它的城墙。[[Malkiyyah-fils-de-Rekhav|MalkiYYāh]]（玛勒基伊雅¯°）是 Béth ha-Kāřèm（贝思·哈-卡¯咧姆）区的 **sař**（萨尔），就是长官，他修理 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一座城门：粪门。他安上门扇、门闩和门杠（*尼希米记* 3:14）。
 
 ## 它在哪里
 
@@ -33,3 +33,5 @@
 ## Source
 
 1021 · בֵּית הַכֶּרֶם
+
+Nature : lieu

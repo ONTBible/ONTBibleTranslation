@@ -12,19 +12,19 @@
 
 ## Two brothers, almost the same name
 
-In the list of the sons of [[Heman-le-chanteur|Hémān]], Ḥănānī follows [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Their names come from the same verb. That of his brother also says who bends toward someone: Yāh, that is, **YHWH** (*1 Chronicles* 25:4). The drawing of lots keeps them almost neighbors. [[Ḥananyah-fils-de-Heman|Ḥănanyāh]] has the sixteenth turn of singing, and Ḥănānī the eighteenth (*1 Chronicles* 25:25). Between them comes another of their brothers.
+In the list of the sons of [[Heman-le-chanteur|Hémān]], Ḥănānī follows [[Ḥananyah-fils-de-Heman|ḤănanYāh]]. Their names come from the same verb. That of his brother also says who bends toward someone: Yāh, that is, **YHWH** (*1 Chronicles* 25:4). The drawing of lots keeps them almost neighbors. [[Ḥananyah-fils-de-Heman|ḤănanYāh]] has the sixteenth turn of singing, and Ḥănānī the eighteenth (*1 Chronicles* 25:25). Between them comes another of their brothers.
 
 ## See also
 
 House: [[Heman-le-chanteur|Hémān]], the father.
 
-Brothers: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] and [[Hotir|Hōthīř]], and others.
+Brothers: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] and [[Hotir|Hōthīř]], and others.
 
 ## The same name
 
 Four other people bear it.
 
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, brother of Nəḥèmyāh]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, brother of NəḥèmYāh]]
 - [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī, kohén of the family of ʾImméř]]
 - [[Ḥanani|Ḥănānī, the seer]]
 - [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī, musician at the celebration of the wall]]
@@ -41,3 +41,5 @@ Four other people bear it.
 — · חֲנָנִי
 
 Several people bear this name; the number 2607 belongs to all of them.
+
+Nature : personne

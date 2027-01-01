@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · יֶתֶר
 
 Varias personas llevan este nombre; el número 3500 es el de todas ellas.
+
+Nature : personne

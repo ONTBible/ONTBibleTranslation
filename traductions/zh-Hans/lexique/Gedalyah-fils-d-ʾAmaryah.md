@@ -1,4 +1,4 @@
-# Gədalyāh（葛达勒雅¯°），ʾĂmařyāh（阿˘玛尔雅¯°）的儿子
+# GədalYāh（葛达勒雅¯°），ʾĂmařYāh（阿˘玛尔雅¯°）的儿子
 
 ## 读音
 
@@ -10,17 +10,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Gədalyāh* / גְּדַלְיָה）（葛达勒雅¯°）。这个名字的意思是“Yāh 为大”。*Yāh* 是 **YHWH** 的简短形式。
+（*GədalYāh* / גְּדַלְיָה）（葛达勒雅¯°）。这个名字的意思是“Yāh 为大”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 祖父
 
-Gədalyāh（葛达勒雅¯°）是 [[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）的祖父。他只被提到一次，在那卷书的第一行，在他儿子 [[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）和他父亲 [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（阿˘玛尔雅¯°）之间（*西番雅书* 1:1）。
+GədalYāh（葛达勒雅¯°）是 [[Tsefanyah|TsəfanYāh]]（策法恩雅¯°）的祖父。他只被提到一次，在那卷书的第一行，在他儿子 [[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）和他父亲 [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]]（阿˘玛尔雅¯°）之间（*西番雅书* 1:1）。
 
-[[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°）说话时，是 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）在位。所以他的祖父大概生活在 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）漫长的统治之下，那是往前数的第二个王。这是推算出来的：文本没有给出他的年代、城，也没有说他做什么。
+[[Tsefanyah|TsəfanYāh]]（策法恩雅¯°）说话时，是 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）在位。所以他的祖父大概生活在 [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]（默纳什榭°）漫长的统治之下，那是往前数的第二个王。这是推算出来的：文本没有给出他的年代、城，也没有说他做什么。
 
 ## 另见
 
-家人：父亲 [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（阿˘玛尔雅¯°）。
+家人：父亲 [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]]（阿˘玛尔雅¯°）。
 
 儿子：[[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）。
 
@@ -28,7 +28,7 @@ Gədalyāh（葛达勒雅¯°）是 [[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°
 
 另有一个人也叫这个名字。
 
-- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh（葛达勒雅¯°），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）]]
+- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh（葛达勒雅¯°），Yéshūaʿ（叶舒¯娅鄂）家族的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@ Gədalyāh（葛达勒雅¯°）是 [[Tsefanyah|Tsəfanyāh]]（策法恩雅¯°
 — · גְּדַלְיָה
 
 叫这个名字的不止一个人；编号 1436 是他们共用的。
+
+Nature : personne

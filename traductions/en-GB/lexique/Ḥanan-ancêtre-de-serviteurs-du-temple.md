@@ -20,11 +20,11 @@ At least nine men are called Ḥānān in the Bible. [[Ḥanan-enfant-de-Maʿakh
 Nine other people bear it.
 
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, father-in-law of Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, child of Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, son of ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, son of Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, son of Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, who explains the tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, who signs before ʿĀnān]]
@@ -40,3 +40,5 @@ Nine other people bear it.
 — · חָנָן
 
 Several people bear this name; the number 2605 belongs to all of them.
+
+Nature : personne

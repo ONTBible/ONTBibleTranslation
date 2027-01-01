@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · קֹרַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 7141 gehört ihnen allen.
+
+Nature : personne

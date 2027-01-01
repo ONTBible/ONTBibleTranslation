@@ -17,7 +17,7 @@ Some Greek verses show men who each mark an object of their own and throw it int
 
 The soldiers divide the clothes of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “*by throwing the* klēros” (*Matthew* 27:35). *John* 19:24 sees a psalm in it, and the Hebrew there has *gōřāl* (*Psalms* 22:19).
 
-Later, [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] has to be replaced among the twelve. “*And the* klēros *fell on* [[Mattityah-choisi-par-le-sort|Mattithyāh]]” (*Acts of the Apostles* 1:26). Shortly before, [[Kefaʾ|Kéfāʾ]] had said of [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] that he had received “*the* klēros *of this service*” (*Acts of the Apostles* 1:17): there, it is already the share.
+Later, [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] has to be replaced among the twelve. “*And the* klēros *fell on* [[Mattityah-choisi-par-le-sort|MattithYāh]]” (*Acts of the Apostles* 1:26). Shortly before, [[Kefaʾ|Kéfāʾ]] had said of [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] that he had received “*the* klēros *of this service*” (*Acts of the Apostles* 1:17): there, it is already the share.
 
 ### Two Hebrew words
 

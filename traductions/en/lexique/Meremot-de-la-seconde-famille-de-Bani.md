@@ -20,7 +20,7 @@ At the same time there lives a better-known [[Meremot-fils-d-ʾUriyyah|Məřém�
 
 One other person bears it.
 
-- [[Meremot-fils-d-ʾUriyyah|Məřémōth, son of ʾŪřiyyāh]]
+- [[Meremot-fils-d-ʾUriyyah|Məřémōth, son of ʾŪřiYYāh]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · מְרֵמוֹת
 
 Several people bear this name; the number 4822 belongs to all of them.
+
+Nature : personne

@@ -32,3 +32,5 @@ It is usually understood that [[Kalev-fils-de-Ḥetsron|Kālév]] had children b
 ## Source
 
 3408 · יְרִיעוֹת
+
+Nature : personne

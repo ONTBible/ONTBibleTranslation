@@ -25,7 +25,7 @@ La palabra cierra la puerta, y a veces una frase corta la vuelve a abrir. A quie
 
 ### Un hombre, y no
 
-La Septuaginta, la traducción griega de la Biblia hebrea, ofrece 109 usos comparados, y el hebreo varía en ellos. La palabra hebrea más frecuente, 24 veces, es **ʾīsh**, «un hombre», en una frase que niega. Luego viene *məʾūmāh*, «alguna cosa», 18 veces. El pueblo le dice así a [[Shemuʾel|Shəmūʾél]] que no ha tomado «*de la mano de un* **ʾīsh** *cosa alguna*» (*1 Samuel* 12:4). El hebreo nombra al hombre y la cosa, y luego los niega. El griego dice «de nadie» y «nada».
+La Septuaginta, la traducción griega de la Biblia hebrea, ofrece 109 usos comparados, y el hebreo varía en ellos. La palabra hebrea más frecuente, 24 veces, es **ʾīsh**, «un hombre», en una frase que niega. Luego viene *məʾūmāh*, «alguna cosa», 18 veces. El pueblo le dice así a [[Shemuʾel|ShəmūʾÉl]] que no ha tomado «*de la mano de un* **ʾīsh** *cosa alguna*» (*1 Samuel* 12:4). El hebreo nombra al hombre y la cosa, y luego los niega. El griego dice «de nadie» y «nada».
 
 ### No ser nada
 

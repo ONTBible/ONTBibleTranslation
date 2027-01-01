@@ -27,3 +27,5 @@ Aucun autre homme de la Bible ne s'appelle ainsi. Mais c'est aussi le nom d'une 
 — · טֶלֶם
 
 Le numéro 2928 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

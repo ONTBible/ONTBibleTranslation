@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · יָרִיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3402 gehört ihnen allen.
+
+Nature : personne

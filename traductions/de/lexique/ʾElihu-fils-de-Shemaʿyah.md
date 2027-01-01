@@ -1,4 +1,4 @@
-# ʾĔlīhū, Sohn von Shəmaʿyāh
+# ʾĔlīhū, Sohn von ShəmaʿYāh
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Bruder oder Sohn?
 
-Der Vers nennt zuerst vier Söhne von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. Er fügt hinzu: „*seine Brüder, tüchtige Männer, ʾĔlīhū und [[Semakhyahu|Səmakhyāhū]]*“ (*1. Chronik* 26:7). Der Satz ist knapp, und man versteht ihn auf zwei Weisen. ʾĔlīhū kann ein weiterer Sohn von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] sein, ein Bruder der ersten vier. Er kann auch ein entfernterer Verwandter sein. In beiden Fällen ist er aus dem Haus von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], und er bewacht die Tore des Heiligtums.
+Der Vers nennt zuerst vier Söhne von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]. Er fügt hinzu: „*seine Brüder, tüchtige Männer, ʾĔlīhū und [[Semakhyahu|SəmakhYāhū]]*“ (*1. Chronik* 26:7). Der Satz ist knapp, und man versteht ihn auf zwei Weisen. ʾĔlīhū kann ein weiterer Sohn von [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] sein, ein Bruder der ersten vier. Er kann auch ein entfernterer Verwandter sein. In beiden Fällen ist er aus dem Haus von [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], und er bewacht die Tore des Heiligtums.
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]] und [[Semakhyahu|Səmakhyāhū]].
+Die Brüder: [[ʿOtni|ʿOthnī]], [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]] und [[Semakhyahu|SəmakhYāhū]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · אֱלִיהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 453 gehört ihnen allen.
+
+Nature : personne

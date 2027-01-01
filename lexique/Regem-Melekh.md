@@ -28,3 +28,5 @@ La question est simple. Le premier temple a brûlé au cinquième mois (*2 Rois*
 ## Source
 
 7278 · רֶגֶם מֶלֶךְ
+
+Nature : personne

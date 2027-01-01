@@ -1,4 +1,4 @@
-# Bévay, jefe del pueblo bajo Nəḥèmyāh
+# Bévay, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -21,7 +21,7 @@ La familia [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] había vuel
 Otras dos personas lo llevan.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, antepasado de una familia del primer regreso]]
-- [[Bevay-pere-de-Zekharyah|Bévay, padre de Zəkhařyāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, padre de ZəkhařYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras dos personas lo llevan.
 — · בֵּבַי
 
 Varias personas llevan este nombre; el número 893 es el de todas ellas.
+
+Nature : personne

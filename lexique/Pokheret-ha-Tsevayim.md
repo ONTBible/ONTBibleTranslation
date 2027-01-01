@@ -29,3 +29,5 @@ Ce nom ressemble à un métier : attraper les gazelles et les lier. Il a la form
 ## Source
 
 6380 · פֹּכֶרֶת הַצְּבָיִם
+
+Nature : personne

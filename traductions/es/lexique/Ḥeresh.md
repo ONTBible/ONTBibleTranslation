@@ -25,3 +25,5 @@ Cuando [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envía a dos hombres a espiar [[Y
 ## Source
 
 2792 · חֶרֶשׁ
+
+Nature : personne

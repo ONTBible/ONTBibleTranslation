@@ -1,4 +1,4 @@
-# Məshullām, Sohn von Bèřèkhyāh
+# Məshullām, Sohn von BèřèkhYāh
 
 ## Aussprache
 
@@ -18,15 +18,15 @@
 
 Məshullām nimmt zuerst seinen Platz nahe beim Fischtor ein, zwischen [[Meremot-fils-d-ʾUriyyah|Məřémōth]] und [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]] (*Nehemia* 3:4). Man findet ihn gegen Ende der Runde wieder, im Osten der Stadt. Dort bessert er die Mauer „*gegenüber seiner Kammer*“ aus (*Nehemia* 3:30). Das Wort bezeichnet an anderer Stelle einen Raum im Tempel (*Nehemia* 13:7). Məshullām hatte dort also vielleicht ein Amt.
 
-## Seine Tochter bei Tōviyyāh
+## Seine Tochter bei TōviYYāh
 
-[[Toviyyah-l-ʿAmmoni|Tōviyyāh]], der [[ʿAmmon|ʿAmmonī]], tut alles, damit die Mauer nicht fertig wird. ==Nun hat aber sein Sohn [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] die Tochter von Məshullām geheiratet== (*Nehemia* 6:18).
+[[Toviyyah-l-ʿAmmoni|TōviYYāh]], der [[ʿAmmon|ʿAmmonī]], tut alles, damit die Mauer nicht fertig wird. ==Nun hat aber sein Sohn [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] die Tochter von Məshullām geheiratet== (*Nehemia* 6:18).
 
-Das Buch erwähnt diese Ehe, um zu erklären, warum so viele Leute aus [[Yehudah|Yəhūdāh]] mit [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] verbunden bleiben, ihm schreiben und zu seinen Gunsten reden. Es sagt nicht, was Məshullām darüber dachte. Man weiß nur, dass er seinen Teil gebaut hat, zweimal.
+Das Buch erwähnt diese Ehe, um zu erklären, warum so viele Leute aus [[Yehudah|Yəhūdāh]] mit [[Toviyyah-l-ʿAmmoni|TōviYYāh]] verbunden bleiben, ihm schreiben und zu seinen Gunsten reden. Es sagt nicht, was Məshullām darüber dachte. Man weiß nur, dass er seinen Teil gebaut hat, zweimal.
 
 ## Siehe auch
 
-Das Haus: [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], der Vater.
+Das Haus: [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -35,15 +35,15 @@ Das Haus: [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], der Vater.
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām aus der Familie von Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -64,3 +64,5 @@ Das Haus: [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], der Vater.
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

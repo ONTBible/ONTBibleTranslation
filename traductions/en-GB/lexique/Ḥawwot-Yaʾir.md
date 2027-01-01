@@ -19,7 +19,7 @@
 
 [[Yaʾir-fils-de-Seguv|Yāʾīř]], of the tribe of [[Menashsheh|Mənashshèh]], “*went and took their villages, and he called them Ḥawwoth Yāʾīř*” (*Numbers* 32:41). ==They bear his name “*to this day*”== (*Deuteronomy* 3:14).
 
-Later, another [[Yaʾir-de-Gilʿad|Yāʾīř]] judges [[Yisraʾel|Yisřāʾél]]. He has thirty sons, who ride thirty young donkeys and hold thirty towns. These towns too are called Ḥawwoth Yāʾīř (*Judges* 10:4). That man is [[Yaʾir-de-Gilʿad|Yāʾīř]], from [[Gilʿad|Gilʿād]].
+Later, another [[Yaʾir-de-Gilʿad|Yāʾīř]] judges [[Yisraʾel|YisřāʾÉl]]. He has thirty sons, who ride thirty young donkeys and hold thirty towns. These towns too are called Ḥawwoth Yāʾīř (*Judges* 10:4). That man is [[Yaʾir-de-Gilʿad|Yāʾīř]], from [[Gilʿad|Gilʿād]].
 
 ## How many, and where?
 
@@ -36,3 +36,5 @@ Under [[Shelomoh|Shəlomoh]], they answer to [[Ben-Gever|Bèn-Gèvèř]], who se
 ## Source
 
 2334 · חַוֺּת יָאִיר
+
+Nature : lieu

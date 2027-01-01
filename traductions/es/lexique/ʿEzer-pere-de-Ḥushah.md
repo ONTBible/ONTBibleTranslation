@@ -15,13 +15,13 @@
 
 «*Y ʿÉzèř, padre de [[Ḥushah|Ḥūshāh]]*»: el versículo no dice más (*1 Crónicas* 4:4). [[Ḥushah|Ḥūshāh]] es un lugar de [[Yehudah|Yəhūdāh]]. «Padre» quiere decir aquí, pues, probablemente, el que fundó el pueblo, o el antepasado de los que viven en él.
 
-ʿÉzèř está colocado entre los hijos de [[Ḥur-de-Yehudah|Ḥūř]], que se relacionan todos con la región de [[Beit-Leḥem|Béth Lèḥèm]]. Su hermano [[Penuʾel-pere-de-Gedor|Pənūʾél]] se presenta de la misma manera, como padre de [[Gedor-ville-de-Yehudah|Gədoř]].
+ʿÉzèř está colocado entre los hijos de [[Ḥur-de-Yehudah|Ḥūř]], que se relacionan todos con la región de [[Beit-Leḥem|Béth Lèḥèm]]. Su hermano [[Penuʾel-pere-de-Gedor|PənūʾÉl]] se presenta de la misma manera, como padre de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Ver también
 
 Su casa: [[Ḥur-de-Yehudah|Ḥūř]], su padre.
 
-Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] y [[Penuʾel-pere-de-Gedor|Pənūʾél]].
+Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] y [[Penuʾel-pere-de-Gedor|PənūʾÉl]].
 
 Su hijo: [[Ḥushah|Ḥūshāh]].
 
@@ -45,3 +45,5 @@ Otras tres personas lo llevan.
 — · עֵזֶר
 
 Varias personas llevan este nombre; el número 5829 es el de todas ellas.
+
+Nature : personne

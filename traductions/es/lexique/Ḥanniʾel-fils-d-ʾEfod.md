@@ -1,4 +1,4 @@
-# Ḥannīʾél, hijo de ʾÉfod
+# ḤannīʾÉl, hijo de ʾÉfod
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Ḥannīʾél* / חַנִּיאֵל). El nombre significa «favor de **ʾÉl**», favor de Dios.
+(*ḤannīʾÉl* / חַנִּיאֵל). El nombre significa «favor de **ʾÉl**», favor de Dios.
 
 ## Por la mitad de una tribu
 
-Ḥannīʾél es el jefe elegido en [[Menashsheh|Mənashshèh]] para repartir [[Kenaʿan|Kənaʿan]] (*Números* 34:23). Su situación es un poco aparte: la mitad de su tribu ya tiene su tierra, al otro lado del [[Yarden|Yařdén]] (*Números* 34:14).
+ḤannīʾÉl es el jefe elegido en [[Menashsheh|Mənashshèh]] para repartir [[Kenaʿan|Kənaʿan]] (*Números* 34:23). Su situación es un poco aparte: la mitad de su tribu ya tiene su tierra, al otro lado del [[Yarden|Yařdén]] (*Números* 34:14).
 
 Representa, pues, a la otra mitad. Es en ese reparto donde cinco hermanas de su tribu, las hijas de [[Tselofḥad|Tsəlofḥād]], vendrán a reclamar su parte (*Josué* 17:4).
 
@@ -26,7 +26,7 @@ Su casa: [[ʾEfod-pere-de-Ḥanniʾel|ʾÉfod]], su padre.
 
 Otra persona lo lleva.
 
-- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, hijo de ʿUllāʾ]]
+- [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl, hijo de ʿUllāʾ]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · חַנִּיאֵל
 
 Varias personas llevan este nombre; el número 2592 es el de todas ellas.
+
+Nature : personne

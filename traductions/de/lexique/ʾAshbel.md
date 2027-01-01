@@ -27,7 +27,7 @@ Eine andere Liste gibt [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] allerdings nur dr
 
 Das Haus: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], der Vater.
 
-Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] und [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] und [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Die Brüder: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèk
 ## Source
 
 788 · אַשְׁבֵּל
+
+Nature : personne

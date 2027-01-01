@@ -32,3 +32,5 @@ La frontera se describe dos veces, una desde cada tribu (*Josué* 15:6 y 18:19).
 ## Source
 
 1031 · בֵּית חָגְלָה
+
+Nature : lieu

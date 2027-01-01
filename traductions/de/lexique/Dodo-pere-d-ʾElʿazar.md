@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · דּוֹדוֹ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1734 gehört ihnen allen.
+
+Nature : personne

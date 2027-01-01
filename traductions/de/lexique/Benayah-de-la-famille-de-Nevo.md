@@ -1,4 +1,4 @@
-# Bənāyāh aus der Familie von Nəvō
+# BənāYāh aus der Familie von Nəvō
 
 ## Aussprache
 
@@ -9,22 +9,22 @@
 
 ## Der **Shém**
 
-(*Bənāyāh* / בְּנָיָה) bedeutet „Yāh hat gebaut“. Yāh ist eine Kurzform von **YHWH**.
+(*BənāYāh* / בְּנָיָה) bedeutet „Yāh hat gebaut“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der allerletzte Name
 
-==Die Liste der Männer, die mit fremden Frauen verheiratet sind, zählt mehr als hundert Namen, und sie endet mit dem von Bənāyāh== (*Esra* 10:43). Er ist der siebte der Männer von [[Nevo|Nəvō]], nach [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]. Der Satz, der folgt, beendet auch das Buch *Esra*: Alle diese Männer hatten fremde Frauen genommen, und einige der Frauen hatten Kinder bekommen (*Esra* 10:44). Das Buch schließt dort, ohne zu sagen, was aus ihnen geworden ist.
+==Die Liste der Männer, die mit fremden Frauen verheiratet sind, zählt mehr als hundert Namen, und sie endet mit dem von BənāYāh== (*Esra* 10:43). Er ist der siebte der Männer von [[Nevo|Nəvō]], nach [[Yoʾel-de-la-famille-de-Nevo|YōʾÉl]]. Der Satz, der folgt, beendet auch das Buch *Esra*: Alle diese Männer hatten fremde Frauen genommen, und einige der Frauen hatten Kinder bekommen (*Esra* 10:44). Das Buch schließt dort, ohne zu sagen, was aus ihnen geworden ist.
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Benayah-de-Pirʿaton|Bənāyāh von Piřʿāthōn]]
-- [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh aus der Familie von Pařʿosh]]
-- [[Benayah-de-la-famille-de-Paḥat-Moʾav|Bənāyāh aus der Familie von Paḥath Mōʾāv]]
-- [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh aus der zweiten Familie von Bānī]]
-- [[Benayah-de-la-tribu-de-Shimʿon|Bənāyāh aus dem Stamm Shimʿōn]]
-- [[Benayah-fils-de-Yeʿiʾel|Bənāyāh, Sohn von Yəʿīʾél]]
+- [[Benayah-de-Pirʿaton|BənāYāh von Piřʿāthōn]]
+- [[Benayah-de-la-famille-de-Parʿosh|BənāYāh aus der Familie von Pařʿosh]]
+- [[Benayah-de-la-famille-de-Paḥat-Moʾav|BənāYāh aus der Familie von Paḥath Mōʾāv]]
+- [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh aus der zweiten Familie von Bānī]]
+- [[Benayah-de-la-tribu-de-Shimʿon|BənāYāh aus dem Stamm Shimʿōn]]
+- [[Benayah-fils-de-Yeʿiʾel|BənāYāh, Sohn von YəʿīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Sechs weitere Personen tragen ihn.
 — · בְּנָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1141 gehört ihnen allen.
+
+Nature : personne

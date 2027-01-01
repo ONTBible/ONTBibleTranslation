@@ -16,7 +16,7 @@
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht das Wort (*naḥălāh* / נַחֲלָה | *klēronomia* / κληρονομία), „dem Erbe“, an 119 von 141 verglichenen Stellen. Die *naḥălāh* ist der Anteil am Land, den jeder Stamm bekommt, groß oder klein, je nachdem, wie viele Leute er zählt (*Numeri* 26:54).
 
-Das Hebräische dreht das Bild auch um. [[Shelomoh|Shəlomoh]] bittet **YHWH** für [[Yisraʾel|Yisřāʾél]]: „*Sie sind dein Volk und deine* naḥălāh“ (*1. Könige* 8:51). ==Das Volk, das einen Anteil bekommt, ist selbst ein Anteil.==
+Das Hebräische dreht das Bild auch um. [[Shelomoh|Shəlomoh]] bittet **YHWH** für [[Yisraʾel|YisřāʾÉl]]: „*Sie sind dein Volk und deine* naḥălāh“ (*1. Könige* 8:51). ==Das Volk, das einen Anteil bekommt, ist selbst ein Anteil.==
 
 ### Versprochen, noch nicht in der Hand
 

@@ -27,3 +27,5 @@ Of Narkissos, the master of this house in [[Rome|Rōmē]], we learn nothing. The
 G3488 · Νάρκισσος
 
 This name comes to us only from the Greek of the New Testament: Νάρκισσος.
+
+Nature : personne

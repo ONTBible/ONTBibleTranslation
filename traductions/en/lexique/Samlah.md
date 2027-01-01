@@ -30,3 +30,5 @@ At his death, it is [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] who reigns (*Genesis* 
 ## Source
 
 8072 · שַׂמְלָה
+
+Nature : personne

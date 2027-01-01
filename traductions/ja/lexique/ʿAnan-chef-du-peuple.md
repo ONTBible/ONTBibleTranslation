@@ -26,3 +26,5 @@
 ## Source
 
 6052 · עָנָן
+
+Nature : personne

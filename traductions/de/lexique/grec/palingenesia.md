@@ -21,7 +21,7 @@ In der Septuaginta ==steht es nirgends==. Das Wort kommt also nicht aus dem Übe
 
 ### Ein Thron und zwölf Stämme
 
-Die erste findet sich bei *Mattithyāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt denen, die ihm gefolgt sind, dass „*in der* palingenesia“ (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), wenn der Menschensohn auf dem Thron seiner **kāvōd** sitzt, auch sie auf zwölf Thronen sitzen und die zwölf Stämme von [[Yisraʾel|Yisřāʾél]] richten werden, *Matthäus* 19:28.
+Die erste findet sich bei *MattithYāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt denen, die ihm gefolgt sind, dass „*in der* palingenesia“ (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), wenn der Menschensohn auf dem Thron seiner **kāvōd** sitzt, auch sie auf zwölf Thronen sitzen und die zwölf Stämme von [[Yisraʾel|YisřāʾÉl]] richten werden, *Matthäus* 19:28.
 
 Der Vers bindet das Wort an einen Thron, an ein Gericht und an die Stämme eines Volkes. ==Von einem Kreislauf ist nirgends die Rede.== Welches hebräische oder aramäische Wort hinter diesem Griechisch steht, weiß man nicht.
 

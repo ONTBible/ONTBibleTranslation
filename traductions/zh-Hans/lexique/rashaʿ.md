@@ -42,7 +42,7 @@
 
 ## 他可以回头
 
-这个词不是贴在人身上、一辈子揭不下来的标签。**YHWH** 对 [[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）说：“*我不喜欢 **řāshāʿ**（喇¯沙¯鄂）死，只喜欢 **řāshāʿ**（喇¯沙¯鄂）从他的路上回转，活下去*”（*以西结书* 33:11）。
+这个词不是贴在人身上、一辈子揭不下来的标签。**YHWH** 对 [[Yeḥezqeʾl|YəḥèzqÉʾl]]（耶鹤兹楷′勒）说：“*我不喜欢 **řāshāʿ**（喇¯沙¯鄂）死，只喜欢 **řāshāʿ**（喇¯沙¯鄂）从他的路上回转，活下去*”（*以西结书* 33:11）。
 
 ONT 留住了这幅走路的画面。==**Řāshāʿ**（喇¯沙¯鄂）是一个走歪了的人，他还可以回头。==
 
@@ -56,10 +56,6 @@ ONT 留住了这幅走路的画面。==**Řāshāʿ**（喇¯沙¯鄂）是一�
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רָשָׁע 条：多半指犯了罪、应当受罚的人；和 צַדִּיק 相反；也指恶人、与上帝为敌的人。
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 רשׁע 条：恶的；有罪的。
 - [信望爱，中文圣经版本对照](https://bible.fhl.net/)：和合本（1919 年），*申命记* 25:1。
-
-## Formes
-
-řəshāʿīm · reshaʿim
 
 ## Source
 

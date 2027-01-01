@@ -14,7 +14,7 @@
 
 ## Una mujer de la montaña
 
-ʾOhŏlīvāmāh es la hija de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. Su familia vive en la montaña de [[Seʿir|Séʿīř]]. [[ʿEsaw|ʿÉsāw]] la toma por **ʾishshāh**, con [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] y la hija de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 36:2-3).
+ʾOhŏlīvāmāh es la hija de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. Su familia vive en la montaña de [[Seʿir|Séʿīř]]. [[ʿEsaw|ʿÉsāw]] la toma por **ʾishshāh**, con [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] y la hija de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 36:2-3).
 
 Cuando el libro contaba los primeros matrimonios de [[ʿEsaw|ʿÉsāw]], no hablaba de ella. Nombraba a una tal [[Yehudit|Yəhūdīth]] (*Génesis* 26:34). ¿Es otra mujer, o la misma con otro nombre? No se sabe.
 
@@ -46,3 +46,5 @@ Sus hijos: [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]], [[Yaʿlam|Yaʿlām]] y [[Qora�
 ## Source
 
 173 · אׇהֳלִיבָמָה
+
+Nature : personne

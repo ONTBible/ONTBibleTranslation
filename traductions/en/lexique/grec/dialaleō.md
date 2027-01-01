@@ -6,7 +6,7 @@
 
 ## What the word says
 
-A man who could not speak has just found his voice again: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is talking. And now a whole region starts talking too. “*In all the hill country of* [[Yehudah|Yəhūdāh]], *all these things* dielaleito” (*Luke* 1:65): people told them to one another and discussed them everywhere.
+A man who could not speak has just found his voice again: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is talking. And now a whole region starts talking too. “*In all the hill country of* [[Yehudah|Yəhūdāh]], *all these things* dielaleito” (*Luke* 1:65): people told them to one another and discussed them everywhere.
 
 The verb (*dialaleō* / διαλαλέω) is made of *laleō*, to speak, and *dia*, which here passes the talk from one person to the next. ==It is talking something over among several people.==
 

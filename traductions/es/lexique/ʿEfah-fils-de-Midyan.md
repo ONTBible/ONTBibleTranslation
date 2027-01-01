@@ -15,7 +15,7 @@
 
 ʿÉfāh es el mayor de los cinco hijos de [[Midyan|Midyān]] (*Génesis* 25:4). Es el único de los cinco cuyo nombre vuelve más tarde, en boca de un **nāvīʾ**.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] habla a [[Yerushalayim|Yəřūshālayim]], que va a levantarse. Ve llegar a ella una multitud de camellos, «*los camellos jóvenes de [[Midyan|Midyān]] y de ʿÉfāh*». Otros vienen de [[Shevaʾ|Shəvāʾ]], con oro e incienso (*Isaías* 60:6). ʿÉfāh es entonces el nombre de una tribu de Arabia, al lado del de su padre.
+[[Yeshaʿyahu|YəshaʿYāhū]] habla a [[Yerushalayim|Yəřūshālayim]], que va a levantarse. Ve llegar a ella una multitud de camellos, «*los camellos jóvenes de [[Midyan|Midyān]] y de ʿÉfāh*». Otros vienen de [[Shevaʾ|Shəvāʾ]], con oro e incienso (*Isaías* 60:6). ʿÉfāh es entonces el nombre de una tribu de Arabia, al lado del de su padre.
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · עֵיפָה
 
 Varias personas llevan este nombre; el número 5891 es el de todas ellas.
+
+Nature : personne · peuple

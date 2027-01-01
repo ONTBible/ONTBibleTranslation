@@ -22,7 +22,7 @@
 
 House: [[Ḥuri|Ḥūřī]], the father.
 
-Children: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] and [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Children: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] and [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## The same name
 
@@ -31,7 +31,7 @@ Four other people bear it.
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil, wife of ʾĂvīshūř]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil, daughter of ʾĔlīʾāv]]
 - [[ʾAviḥayil-pere-d-ʾEster|ʾĂvīḥayil, father of ʾÈstéř]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, father of Tsūřīʾél]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, father of TsūřīʾÉl]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Four other people bear it.
 — · אֲבִיחַיִל
 
 Several people bear this name; the number 32 belongs to all of them.
+
+Nature : personne

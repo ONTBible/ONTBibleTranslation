@@ -31,3 +31,5 @@ El otro lugar de exilio: [[Gozan|Gōzān]]. El **mèlèkh** vencido: [[Hosheaʿ-
 ## Source
 
 2477 · חֲלַח
+
+Nature : lieu

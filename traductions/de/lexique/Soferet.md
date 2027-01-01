@@ -26,3 +26,5 @@ In *Esra* 2:55 trägt der Name einen Artikel: *ha-Sofèřèth*, als würde man �
 ## Source
 
 5618 · סוֹפֶרֶת
+
+Nature : personne

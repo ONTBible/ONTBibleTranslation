@@ -31,3 +31,5 @@ Binʿāʾ（比恩亚¯′）是 [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]（摩¯察�
 ## Source
 
 1150 · בִּנְעָא
+
+Nature : personne

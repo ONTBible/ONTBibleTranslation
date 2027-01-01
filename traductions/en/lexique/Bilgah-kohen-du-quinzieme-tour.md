@@ -31,3 +31,5 @@ One other person bears it.
 — · בִּלְגָּה
 
 Several people bear this name; the number 1083 belongs to all of them.
+
+Nature : personne

@@ -44,3 +44,5 @@ Los que residen allí: [[ʾAvraham|ʾAvřāhām]], [[Sarah|Sāřāh]] y [[Yits�
 ## Source
 
 1642 · גְּרָר
+
+Nature : lieu

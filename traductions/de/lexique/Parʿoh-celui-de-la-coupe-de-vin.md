@@ -14,7 +14,7 @@
 
 ## Der Becher, den man weiterreicht
 
-**YHWH** reicht [[Yirmeyahu|Yiřməyāhū]] einen Becher Wein: Es ist sein Zorn. Alle Völker müssen daraus trinken. Sie werden taumeln, wegen des Schwertes, das kommt (*Jeremia* 25:15-16).
+**YHWH** reicht [[Yirmeyahu|YiřməYāhū]] einen Becher Wein: Es ist sein Zorn. Alle Völker müssen daraus trinken. Sie werden taumeln, wegen des Schwertes, das kommt (*Jeremia* 25:15-16).
 
 [[Yerushalayim|Yəřūshālayim]] trinkt als erste. Gleich danach kommt „*Pařʿoh, **mèlèkh** von [[Mitsrayim|Mitsřayim]], seine Knechte, seine **sāřīm** und sein ganzes Volk*“ (*Jeremia* 25:19). Die **sāřīm** sind seine hohen Beamten. Der Text gibt den Namen dieses Königs nicht an.
 
@@ -26,10 +26,10 @@ Acht weitere Personen tragen ihn.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, zur Zeit von ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, zur Zeit von Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, zur Zeit von Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von Ḥizqiyyāhū]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von Bithyāh]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von ḤizqiYYāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, der die Jungen in den Fluss wirft]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von TsidqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Acht weitere Personen tragen ihn.
 — · פַּרְעֹה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6547 gehört ihnen allen.
+
+Nature : personne

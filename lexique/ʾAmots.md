@@ -13,27 +13,27 @@
 
 ## Treize fois le père de quelqu'un
 
-ʾĀmōts est nommé treize fois. ==Les treize fois, c'est dans les mots « [[Yeshaʿyahu|Yəshaʿyāhū]]*, fils d'ʾĀmōts* ».== La Bible ne dit ni son métier, ni sa ville, ni sa famille.
+ʾĀmōts est nommé treize fois. ==Les treize fois, c'est dans les mots « [[Yeshaʿyahu|YəshaʿYāhū]]*, fils d'ʾĀmōts* ».== La Bible ne dit ni son métier, ni sa ville, ni sa famille.
 
-Son fils [[Yeshaʿyahu|Yəshaʿyāhū]] est un **nāvīʾ** : il porte la parole de **YHWH**. Il parle au temps de quatre **məlākhīm**, quatre rois de [[Yehudah|Yəhūdāh]] : [[ʿUzziyyahu|ʿUzziyyāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾAḥaz|ʾĀḥāz]] et [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*Ésaïe* 1:1). Le livre d'*Ésaïe* s'ouvre donc sur le nom du père, à côté de celui du fils.
+Son fils [[Yeshaʿyahu|YəshaʿYāhū]] est un **nāvīʾ** : il porte la parole de **YHWH**. Il parle au temps de quatre **məlākhīm**, quatre rois de [[Yehudah|Yəhūdāh]] : [[ʿUzziyyahu|ʿUzziYYāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾAḥaz|ʾĀḥāz]] et [[Ḥizqiyyahu|ḤizqiYYāhū]] (*Ésaïe* 1:1). Le livre d'*Ésaïe* s'ouvre donc sur le nom du père, à côté de celui du fils.
 
 ## Dans les heures graves
 
-Le nom d'ʾĀmōts revient quand la ville a peur. [[ʾAssur|ʾAshshūř]] est aux portes. Le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] envoie ses hommes, couverts de toile de sac, « *vers [[Yeshaʿyahu|Yəshaʿyāhū]], le **nāvīʾ**, fils d'ʾĀmōts* » (*2 Rois* 19:2).
+Le nom d'ʾĀmōts revient quand la ville a peur. [[ʾAssur|ʾAshshūř]] est aux portes. Le **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] envoie ses hommes, couverts de toile de sac, « *vers [[Yeshaʿyahu|YəshaʿYāhū]], le **nāvīʾ**, fils d'ʾĀmōts* » (*2 Rois* 19:2).
 
-La réponse part de la même façon : [[Yeshaʿyahu|Yəshaʿyāhū]], fils d'ʾĀmōts, fait dire au **mèlèkh** que sa prière est entendue (*2 Rois* 19:20).
+La réponse part de la même façon : [[Yeshaʿyahu|YəshaʿYāhū]], fils d'ʾĀmōts, fait dire au **mèlèkh** que sa prière est entendue (*2 Rois* 19:20).
 
-Plus tard, [[Ḥizqiyyahu|Ḥizqiyyāhū]] est malade à mourir. [[Yeshaʿyahu|Yəshaʿyāhū]], fils d'ʾĀmōts, entre et lui dit de mettre ses affaires en ordre (*2 Rois* 20:1).
+Plus tard, [[Ḥizqiyyahu|ḤizqiYYāhū]] est malade à mourir. [[Yeshaʿyahu|YəshaʿYāhū]], fils d'ʾĀmōts, entre et lui dit de mettre ses affaires en ordre (*2 Rois* 20:1).
 
 ## En tête des textes
 
 On lit aussi ce nom comme une signature. Il est au début des paroles sur [[Yehudah|Yəhūdāh]] et [[Yerushalayim|Yəřūshālayim]] (*Ésaïe* 2:1), et au début de celles sur [[Bavel|Bāvèl]] (*Ésaïe* 13:1).
 
-Le livre des *Chroniques* fait de même quand il cite ses sources. L'histoire de [[ʿUzziyyahu|ʿUzziyyāhū]], dit-il, « [[Yeshaʿyahu|Yəshaʿyāhū]]*, fils d'ʾĀmōts, le **nāvīʾ**, l'a écrite* » (*2 Chroniques* 26:22). Celle de [[Ḥizqiyyahu|Ḥizqiyyāhū]] se trouve dans sa vision (*2 Chroniques* 32:32).
+Le livre des *Chroniques* fait de même quand il cite ses sources. L'histoire de [[ʿUzziyyahu|ʿUzziYYāhū]], dit-il, « [[Yeshaʿyahu|YəshaʿYāhū]]*, fils d'ʾĀmōts, le **nāvīʾ**, l'a écrite* » (*2 Chroniques* 26:22). Celle de [[Ḥizqiyyahu|ḤizqiYYāhū]] se trouve dans sa vision (*2 Chroniques* 32:32).
 
 ## Voir aussi
 
-Son fils : [[Yeshaʿyahu|Yəshaʿyāhū]].
+Son fils : [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Son fils : [[Yeshaʿyahu|Yəshaʿyāhū]].
 ## Source
 
 531 · אָמוֹץ
+
+Nature : personne

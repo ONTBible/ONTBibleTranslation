@@ -18,9 +18,9 @@
 
 Dann gibt Léwī in seinem Haus ein großes Essen. Viele Steuereintreiber sind mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und seinen Jüngern bei Tisch (*Markus* 2:15; *Lukas* 5:29). Manche beschweren sich: Warum isst er mit denen? [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] antwortet: „*Nicht die Gesunden brauchen einen Arzt, sondern die Kranken*“ (*Markus* 2:17).
 
-## Léwī oder Mattithyāhū?
+## Léwī oder MattithYāhū?
 
-*Matthäus* erzählt dieselbe Szene, an derselben Zollstelle, mit demselben Wort: „*Folge mir.*“ Aber der Mann heißt [[Mattityahu|Mattithyāhū]] (*Matthäus* 9:9). Man hat oft gedacht, dass ein einziger Mann beide Namen trug. Kein Text sagt es. *Markus* und *Lukas* zählen [[Mattityahu|Mattithyāhū]] unter den Zwölf auf, ohne an die Zollstelle oder an Léwī zu erinnern.
+*Matthäus* erzählt dieselbe Szene, an derselben Zollstelle, mit demselben Wort: „*Folge mir.*“ Aber der Mann heißt [[Mattityahu|MattithYāhū]] (*Matthäus* 9:9). Man hat oft gedacht, dass ein einziger Mann beide Namen trug. Kein Text sagt es. *Markus* und *Lukas* zählen [[Mattityahu|MattithYāhū]] unter den Zwölf auf, ohne an die Zollstelle oder an Léwī zu erinnern.
 
 Auch einer der Zwölf ist „*Sohn von [[Ḥalfay|Ḥalfay]]*“: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] (*Markus* 3:18). Waren sie Brüder? Man weiß es nicht.
 
@@ -50,7 +50,7 @@ Drei weitere Personen tragen ihn.
 
 - ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/).
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, griechisches Wörterbuch, Nummer 3018.
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste macht aus Léwī und Mattithyāhū einen einzigen Mann.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste macht aus Léwī und MattithYāhū einen einzigen Mann.
 
 ## Source
 
@@ -59,3 +59,5 @@ G3017 · Λευί
 G3018 · Λευίς
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

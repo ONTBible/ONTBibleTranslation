@@ -29,3 +29,5 @@
 ## Source
 
 3873 · הַלּוֹחֵשׁ
+
+Nature : personne

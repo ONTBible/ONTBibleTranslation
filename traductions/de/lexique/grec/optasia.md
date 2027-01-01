@@ -10,7 +10,7 @@
 
 Etwas zeigt sich, und jemand sieht es. Die (*optasia* / ὀπτασία) gehört zur Familie von „sehen“. Sie meint eine Erscheinung, eine Vision, manchmal einfach ein Aussehen.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kommt aus dem Heiligtum und kann nicht mehr sprechen. Das Volk, das auf ihn gewartet hat, versteht, „*dass er im Heiligtum eine* optasian *gesehen hatte*“ (*Lukas* 1:22). Frauen kommen vom Grab zurück und sagen, sie hätten „*eine* optasian *von* **malʾākhīm** *gesehen*“ (*Lukas* 24:23).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kommt aus dem Heiligtum und kann nicht mehr sprechen. Das Volk, das auf ihn gewartet hat, versteht, „*dass er im Heiligtum eine* optasian *gesehen hatte*“ (*Lukas* 1:22). Frauen kommen vom Grab zurück und sagen, sie hätten „*eine* optasian *von* **malʾākhīm** *gesehen*“ (*Lukas* 24:23).
 
 Vor dem König [[Agrippas]] nennt [[Shaʾul-de-Tarsos|Shāʾūl]] so das Licht und die Stimme, die ihn unterwegs aufgehalten haben: „*Ich war der himmlischen* optasia *nicht ungehorsam*“ (*Apostelgeschichte* 26:19). An anderer Stelle setzt er das Wort in die Mehrzahl, neben die Enthüllungen: „*Ich komme nun zu den* optasias *und zu den Enthüllungen des Herrn*“ (*2. Korinther* 12:1).
 

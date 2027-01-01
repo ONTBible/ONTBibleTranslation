@@ -1,4 +1,4 @@
-# ʿAzřīʾél of the tribe of Naftālī
+# ʿAzřīʾÉl of the tribe of Naftālī
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל) means “my help is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
+(*ʿAzřīʾÉl* / עַזְרִיאֵל) means “my help is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## In the north of the land
 
-The tribe of [[Naftali|Naftālī]] lives in the north, toward the mountains. Its leader, under [[Dawid|Dāwid]], is [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], “*son of ʿAzřīʾél*” (*1 Chronicles* 27:19). We know ʿAzřīʾél only through this son. Another [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] is the leader of a family in the tribe of [[Menashsheh|Mənashshèh]], east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24).
+The tribe of [[Naftali|Naftālī]] lives in the north, toward the mountains. Its leader, under [[Dawid|Dāwid]], is [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], “*son of ʿAzřīʾÉl*” (*1 Chronicles* 27:19). We know ʿAzřīʾÉl only through this son. Another [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl]] is the leader of a family in the tribe of [[Menashsheh|Mənashshèh]], east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24).
 
 ## See also
 
@@ -24,8 +24,8 @@ Son: [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]].
 
 Two other people bear it.
 
-- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél of the tribe of Mənashshèh]]
-- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél, father of Səřāyāhū]]
+- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl of the tribe of Mənashshèh]]
+- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl, father of SəřāYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · עַזְרִיאֵל
 
 Several people bear this name; the number 5837 belongs to all of them.
+
+Nature : personne

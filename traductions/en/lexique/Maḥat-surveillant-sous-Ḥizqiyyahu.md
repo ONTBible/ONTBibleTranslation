@@ -1,4 +1,4 @@
-# Maḥath, overseer under Ḥizqiyyāhū
+# Maḥath, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -33,3 +33,5 @@ One other person bears it.
 — · מַחַת
 
 Several people bear this name; the number 4287 belongs to all of them.
+
+Nature : personne

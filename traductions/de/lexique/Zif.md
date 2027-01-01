@@ -10,15 +10,15 @@
 
 ## Eine Stadt am Rand der Wüste
 
-Zīf ist der Erstgeborene oder der zuerst Genannte der Söhne von [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1. Chronik* 4:16). Es ist auch eine Stadt von [[Yehudah|Yəhūdāh]], südlich von [[Ḥevron|Ḥèvřōn]] (*Josua* 15:55). Der Sohn und die Stadt sind vielleicht ein und dasselbe: eine Familie, die sich niederlässt und dem Ort ihren Namen gibt.
+Zīf ist der Erstgeborene oder der zuerst Genannte der Söhne von [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]] (*1. Chronik* 4:16). Es ist auch eine Stadt von [[Yehudah|Yəhūdāh]], südlich von [[Ḥevron|Ḥèvřōn]] (*Josua* 15:55). Der Sohn und die Stadt sind vielleicht ein und dasselbe: eine Familie, die sich niederlässt und dem Ort ihren Namen gibt.
 
 Später versteckt sich [[Dawid|Dāwid]] in der Wüste von Zīf. Die Leute der Stadt gehen und sagen es dem König [[Shaʾul-fils-de-Qish|Shāʾūl]], der ihn sucht, um ihn zu töten (*1. Samuel* 23:14 und 23:19).
 
 ## Siehe auch
 
-Das Haus: [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], der Vater.
+Das Haus: [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]], der Vater.
 
-Die Brüder: [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂsařʾél]].
+Die Brüder: [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂsařʾÉl]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] und [[ʾAsarʾel|ʾĂs
 — · זִיף
 
 Die Nummer 2128 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

@@ -1,4 +1,4 @@
-# Malkiyyāh, kohén of the fifth division
+# MalkiYYāh, kohén of the fifth division
 
 ## Pronunciation
 
@@ -9,28 +9,28 @@
 
 ## The **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
 ## The fifth division
 
-A name like this one is spoken in a country that has a king. On the day the lots are drawn, that king is present: [[Dawid|Dāwid]] watches as the **kohănīm**, those who serve at the altar, are divided up. Malkiyyāh receives the fifth of the twenty-four divisions (*1 Chronicles* 24:9). [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin]] comes right after, in the same verse. Much later, in [[Yerushalayim|Yəřūshālayim]], a **kohén** traces his family back to a Malkiyyāh (*1 Chronicles* 9:12). It may be this one.
+A name like this one is spoken in a country that has a king. On the day the lots are drawn, that king is present: [[Dawid|Dāwid]] watches as the **kohănīm**, those who serve at the altar, are divided up. MalkiYYāh receives the fifth of the twenty-four divisions (*1 Chronicles* 24:9). [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin]] comes right after, in the same verse. Much later, in [[Yerushalayim|Yəřūshālayim]], a **kohén** traces his family back to a MalkiYYāh (*1 Chronicles* 9:12). It may be this one.
 
 ## The same name
 
 Twelve other people bear it.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, ancestor of ʾĀsāf]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, ancestor of ʿĂdāyāh]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, standing to the left of ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, son of Řékhāv]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, son of Ḥāřim]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh, kohén who seals the pledge]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, the goldsmith]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, husband of a foreign woman in the family of Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, first of the name in the family of Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, present at the celebration of the wall]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh, father of the Pashḥūř sent by Tsidqiyyāhū]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, second of the name in the family of Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, ancestor of ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh, ancestor of ʿĂdāYāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, standing to the left of ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh, son of Řékhāv]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh, son of Ḥāřim]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh, kohén who seals the pledge]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, the goldsmith]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, husband of a foreign woman in the family of Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, first of the name in the family of Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, present at the celebration of the wall]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh, father of the Pashḥūř sent by TsidqiYYāhū]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, second of the name in the family of Pařʿosh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Twelve other people bear it.
 — · מַלְכִּיָּה
 
 Several people bear this name; the number 4441 belongs to all of them.
+
+Nature : personne

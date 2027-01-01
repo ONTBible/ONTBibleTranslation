@@ -16,7 +16,7 @@ From there, it also means ==to give each one what falls to him==. [[ʾAvraham|ʾ
 
 ### Breaking into pieces
 
-A share supposes a whole that has been cut. When that whole was meant to stay in one piece, the verb speaks of ruin: “*if a kingdom is* meristhē *against itself, that kingdom cannot stand*” (*Mark* 3:24). Six of the fourteen uses are in this answer, in [[Mattityahu|Mattithyāhū]] and [[Markos|Mařqūs]].
+A share supposes a whole that has been cut. When that whole was meant to stay in one piece, the verb speaks of ruin: “*if a kingdom is* meristhē *against itself, that kingdom cannot stand*” (*Mark* 3:24). Six of the fourteen uses are in this answer, in [[Mattityahu|MattithYāhū]] and [[Markos|Mařqūs]].
 
 In [[Korinthos]], one says he belongs to [[Shaʾul-de-Tarsos|Shāʾūl]], another to [[Apollos|Apollōs]], another to [[Kefaʾ|Kéfāʾ]]. [[Shaʾul-de-Tarsos|Shāʾūl]] asks whether the Anointed One has been broken into pieces: “Memeristai *the Anointed One? Was it* [[Shaʾul-de-Tarsos|Shāʾūl]] *who was crucified for you?*” (*1 Corinthians* 1:13).
 

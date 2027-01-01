@@ -32,3 +32,5 @@ Die Stadt, die direkt davor genannt wird: [[Devir-ville-de-Yehudah|Dəvīř]]. D
 ## Source
 
 1445 · גֶּדֶר
+
+Nature : lieu

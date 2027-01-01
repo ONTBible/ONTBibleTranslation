@@ -1,4 +1,4 @@
-# Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子
+# Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子
 
 ## 读音
 
@@ -14,11 +14,11 @@
 
 ## Zəřubbāvèl（泽噜卜巴¯苇勒）的兄弟
 
-[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）生了两个儿子，都属于 [[Dawid|Dāwid]]（达¯威德）家。[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）把一批被掳的人带回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），至少有四卷书提到他。Shimʿī（席姆依¯）只在一节里有一个名字（*历代志上* 3:19）。他是跟着兄弟动身了，还是留在了 [[Bavel|Bāvèl]]（巴¯苇勒）？没有人说。名单接下来写了 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的孩子，他的一个也没有写。
+[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（珀达¯雅¯°）生了两个儿子，都属于 [[Dawid|Dāwid]]（达¯威德）家。[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）把一批被掳的人带回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆），至少有四卷书提到他。Shimʿī（席姆依¯）只在一节里有一个名字（*历代志上* 3:19）。他是跟着兄弟动身了，还是留在了 [[Bavel|Bāvèl]]（巴¯苇勒）？没有人说。名单接下来写了 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的孩子，他的一个也没有写。
 
 ## 另见
 
-家人：父亲 [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）。
+家人：父亲 [[Pedayah-pere-de-Zerubbavel|PədāYāh]]（珀达¯雅¯°）。
 
 兄弟：[[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
@@ -39,7 +39,7 @@
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（席姆依¯），Yāqīm（雅¯季¯姆）的父亲]]
@@ -56,3 +56,5 @@
 — · שִׁמְעִי
 
 叫这个名字的不止一个人；编号 8096 是他们共用的。
+
+Nature : personne

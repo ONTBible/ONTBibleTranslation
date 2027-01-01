@@ -14,17 +14,17 @@
 
 ## A hundred men apart
 
-The sons of Zattūʾ come home from [[Bavel|Bāvèl]] with the first convoy. *Ezra* counts 945 of them (*Ezra* 2:8), *Nehemiah* counts 845 (*Nehemiah* 7:13). The difference is exactly a hundred. One copy must have written “nine hundred” where the other writes “eight hundred”. Later, six men of the family are recorded because they married foreign women. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] is the first (*Ezra* 10:27).
+The sons of Zattūʾ come home from [[Bavel|Bāvèl]] with the first convoy. *Ezra* counts 945 of them (*Ezra* 2:8), *Nehemiah* counts 845 (*Nehemiah* 7:13). The difference is exactly a hundred. One copy must have written “nine hundred” where the other writes “eight hundred”. Later, six men of the family are recorded because they married foreign women. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]] is the first (*Ezra* 10:27).
 
 ## A name that may have dropped out
 
-The list of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s companions follows a regular pattern: the name of the family, then the name of the man who leads it, then his father's. One line has only two names out of three: “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], son of [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]*”, with three hundred men (*Ezra* 8:5). One name is missing. Some think it was Zattūʾ. The Hebrew does not have it.
+The list of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s companions follows a regular pattern: the name of the family, then the name of the man who leads it, then his father's. One line has only two names out of three: “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], son of [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]*”, with three hundred men (*Ezra* 8:5). One name is missing. Some think it was Zattūʾ. The Hebrew does not have it.
 
 ## The same name
 
 One other person bears it.
 
-- [[Zattuʾ-chef-du-peuple-sous-Neḥemyah|Zattūʾ, leader of the people under Nəḥèmyāh]]
+- [[Zattuʾ-chef-du-peuple-sous-Neḥemyah|Zattūʾ, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · זַתּוּא
 
 Several people bear this name; the number 2240 belongs to all of them.
+
+Nature : personne

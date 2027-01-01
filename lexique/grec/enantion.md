@@ -12,7 +12,7 @@
 
 La Septante, la traduction grecque de la Bible hébraïque, le met sur la face, (*pānīm* / פָּנִים | *enantion* / ἐναντίον), 123 fois sur 249 emplois comparés, et près d'une fois sur quatre sur l'œil, *ʿayin*. ==Être devant quelqu'un, c'est être vu.==
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sont « *tous deux* **tsaddīqīm** enantion d'**ʾĔlohīm** » (*Luc* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] reçoit faveur et **ḥokhmāh** « enantion *de* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] » (*Actes* 7:10).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] sont « *tous deux* **tsaddīqīm** enantion d'**ʾĔlohīm** » (*Luc* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] reçoit faveur et **ḥokhmāh** « enantion *de* [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] » (*Actes* 7:10).
 
 On peut aussi être devant celui qui a la main sur vous : « *comme un agneau muet* enantion *de celui qui le tond* » (*Actes* 8:32, qui cite *Ésaïe* 53:7). L'hébreu y parle d'une brebis « à la face » de ceux qui la tondent.
 

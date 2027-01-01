@@ -11,7 +11,7 @@
 
 Ein Gott neigt sich dir freundlich zu, er meint es gut: Er ist (*hileōs* / ἵλεως), „günstig gestimmt“. Die Griechen sagten es vor allem von den Göttern, manchmal von Menschen.
 
-Der Brief an die Hebräer zitiert ein Versprechen aus [[Yirmeyahu|Yiřməyāhū]]: „*Ich werde* hileōs *sein gegenüber ihrem Unrecht, und an ihre* **ḥattāʾth** *werde ich nicht mehr denken*“ (*Hebräer* 8:12). Im Hebräischen steht hier *ʾèslaḥ*, „ich werde verzeihen“ (*Jeremia* 31:34).
+Der Brief an die Hebräer zitiert ein Versprechen aus [[Yirmeyahu|YiřməYāhū]]: „*Ich werde* hileōs *sein gegenüber ihrem Unrecht, und an ihre* **ḥattāʾth** *werde ich nicht mehr denken*“ (*Hebräer* 8:12). Im Hebräischen steht hier *ʾèslaḥ*, „ich werde verzeihen“ (*Jeremia* 31:34).
 
 Die andere Stelle überrascht. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kündigt an, dass er leiden und getötet werden muss. [[Kefaʾ|Kéfāʾ]] nimmt ihn beiseite: „Hileōs *dir, Herr! Nein, das wird dir nicht geschehen*“ (*Matthäus* 16:22). Mitzudenken ist „**ʾĔlohīm** sei dir günstig gestimmt“. Es ist ein Ausruf: „Das sei fern von dir!“ Die Septuaginta, die griechische Übersetzung, gibt so mehrmals das hebräische *ḥālīlāh* wieder, den Ausruf dessen, der einen Gedanken von sich weist, wie in *2. Samuel* 20:20.
 

@@ -10,7 +10,7 @@
 
 Llega un ejército dos veces más numeroso. El rey que no puede hacerle frente no espera a que esté encima: «*mientras el otro está todavía* porrō, *envía una embajada*» (*Lucas* 14:32). (*porrō* / πόρρω) significa «lejos». La palabra viene de *pro*, «delante»: entre los griegos dice primero «hacia delante», y luego «a distancia».
 
-Los otros dos usos miden otra distancia. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Este pueblo me honra con los labios, pero su* **lév** *se queda* porrō, *lejos de mí*» (*Marcos* 7:6; igual en *Mateo* 15:8).
+Los otros dos usos miden otra distancia. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Este pueblo me honra con los labios, pero su* **lév** *se queda* porrō, *lejos de mí*» (*Marcos* 7:6; igual en *Mateo* 15:8).
 
 En el versículo de origen, el hebreo no tiene un adverbio sino un verbo: (*řiḥaq* / רִחַק), «alejó» (*Isaías* 29:13). El hebreo muestra un **lév** ==que alguien pone a distancia==; el griego, un **lév** que está lejos.
 

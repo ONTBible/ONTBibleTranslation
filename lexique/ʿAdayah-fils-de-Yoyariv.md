@@ -1,4 +1,4 @@
-# ʿĂdāyāh, fils de Yōyāřīv
+# ʿĂdāYāh, fils de Yōyāřīv
 
 ## Prononciation
 
@@ -9,27 +9,27 @@
 
 ## Le **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) veut dire « **YHWH** s'est paré », comme on met une parure.
+(*ʿĂdāYāh* / עֲדָיָה) veut dire « **YHWH** s'est paré », comme on met une parure.
 
 ## Un ancêtre à mi-chemin
 
-[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de [[Yehudah|Yəhūdāh]], est un des chefs qui habitent [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Le verset remonte sa famille sur sept noms. ʿĂdāyāh est le quatrième en partant de lui (*Néhémie* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén du même nom]] vit à [[Yerushalayim|Yəřūshālayim]] à cette époque et paraît dans le même chapitre (*Néhémie* 11:12). Ce n'est ni la même tribu ni la même génération.
+[[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], de la tribu de [[Yehudah|Yəhūdāh]], est un des chefs qui habitent [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Le verset remonte sa famille sur sept noms. ʿĂdāYāh est le quatrième en partant de lui (*Néhémie* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén du même nom]] vit à [[Yerushalayim|Yəřūshālayim]] à cette époque et paraît dans le même chapitre (*Néhémie* 11:12). Ce n'est ni la même tribu ni la même génération.
 
 ## Voir aussi
 
 Sa maison : [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]] son père.
 
-Son fils : [[Ḥazayah|Ḥăzāyāh]].
+Son fils : [[Ḥazayah|ḤăzāYāh]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh de la première famille de Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh de la seconde famille de Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, fils de Shimʿī]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, fils de Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, père de Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh de la première famille de Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh de la seconde famille de Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, fils de Shimʿī]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, fils de Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, père de Yədīdāh]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Cinq autres personnes le portent.
 — · עֲדָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5718 est le leur à toutes.
+
+Nature : personne

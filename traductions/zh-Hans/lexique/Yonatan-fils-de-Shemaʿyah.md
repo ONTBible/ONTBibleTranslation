@@ -1,4 +1,4 @@
-# Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
+# Yōnāthān（约¯纳¯撒¯恩），ShəmaʿYāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -13,15 +13,15 @@
 
 ## 吹号人的父亲
 
-庆祝 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的那天，Yōnāthān（约¯纳¯撒¯恩）的儿子 [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°）吹号。为了介绍他，文本往上数了六代祖先，一直数到 [[Dawid|Dāwid]]（达¯威德）时代的大歌手 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫；*尼希米记* 12:35）。Yōnāthān（约¯纳¯撒¯恩）是第一代。
+庆祝 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的那天，Yōnāthān（约¯纳¯撒¯恩）的儿子 [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（泽桦尔雅¯°）吹号。为了介绍他，文本往上数了六代祖先，一直数到 [[Dawid|Dāwid]]（达¯威德）时代的大歌手 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫；*尼希米记* 12:35）。Yōnāthān（约¯纳¯撒¯恩）是第一代。
 
 下一节写出八个乐手的名字，说是“*他的兄弟们*”（*尼希米记* 12:36）。照字面讲，他们也都是 Yōnāthān（约¯纳¯撒¯恩）的儿子。不过，“兄弟”在这里也可能是说一同供职的伙伴。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-儿女：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（亚˘扎尔埃勒）、[[Milalay|Milălay]]（米拉˘拉伊）、[[Gilalay|Gilălay]]（吉拉˘拉伊）、[[Maʿay|Māʿay]]（玛¯亚伊）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（讷撒恩埃勒）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（耶胡¯达¯°）和 [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（海˘纳¯尼¯）。
+儿女：[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（泽桦尔雅¯°）、[[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]]（舍玛鄂雅¯°）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]]（亚˘扎尔埃勒）、[[Milalay|Milălay]]（米拉˘拉伊）、[[Gilalay|Gilălay]]（吉拉˘拉伊）、[[Maʿay|Māʿay]]（玛¯亚伊）、[[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]]（讷撒恩埃勒）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（耶胡¯达¯°）和 [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（海˘纳¯尼¯）。
 
 ## 同名的人
 
@@ -30,7 +30,7 @@
 - [[Yonatan-de-la-famille-de-Mallukh|Mallūkh（玛勒鲁¯赫）家族的 Yōnāthān（约¯纳¯撒¯恩）]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（约¯纳¯撒¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（约¯纳¯撒¯恩），Yādāʿ（雅¯达¯鄂）的儿子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾÉl（亚˘萨¯贺埃勒）的儿子]]
 - [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
 
@@ -45,3 +45,5 @@
 — · יוֹנָתָן
 
 叫这个名字的不止一个人；编号 3129 是他们共用的。
+
+Nature : personne

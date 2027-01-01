@@ -1,4 +1,4 @@
-# Hōdiyyāh, Léwī, zusammen mit Bənīnū genannt
+# HōdiYYāh, Léwī, zusammen mit Bənīnū genannt
 
 ## Aussprache
 
@@ -9,9 +9,9 @@
 
 ## Der **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) bedeutet „mein Glanz ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) bedeutet „mein Glanz ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
-## Drei Hōdiyyāh unter demselben Siegel
+## Drei HōdiYYāh unter demselben Siegel
 
 Die geschriebene Verpflichtung des Volkes trägt diesen Namen dreimal. [[Hodiyyah-qui-explique-la-torah|Der erste]] ist ein Mann aus [[Lewi|Léwī]], der der Menge die *tōřāh* erklärt hatte (*Nehemia* 10:11 (10:10)). Dieser hier ist auch ein Mann aus [[Lewi|Léwī]], der fünfzehnte von siebzehn (*Nehemia* 10:14 (10:13)). [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Der dritte]] ist ein Oberhaupt des Volkes (*Nehemia* 10:19 (10:18)).
 
@@ -21,9 +21,9 @@ Bei keinem wird der Vater genannt. Man muss schauen, in welchem Teil der Liste s
 
 Drei weitere Personen tragen ihn.
 
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, der die tōřāh erklärt]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, Schwester von Naḥam]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, der die tōřāh erklärt]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, Schwester von Naḥam]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Drei weitere Personen tragen ihn.
 — · הוֹדִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1941 gehört ihnen allen.
+
+Nature : personne

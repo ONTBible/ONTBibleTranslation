@@ -15,7 +15,7 @@ Aquí, los dos usos hablan del mismo viaje. A la muerte de [[Yeshuaʿ-de-Natsrat
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] recuerda ese viaje en un discurso. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], levantado de entre los muertos, «*se dejó ver durante muchos días por los que* sunanabasin *con él del* [[Galil|Gālīl]] *a* [[Yerushalayim|Yəřūshālayim]], *los que ahora son sus testigos ante el pueblo*» (*Hechos de los Apóstoles* 13:31). ==Los testigos son los que hicieron la subida.==
 
-La Septuaginta, la traducción griega de la Biblia hebrea, tiene el mismo verbo en la salida de [[Mitsrayim|Mitsřayim]], para la multitud mezclada que sube con los hijos de [[Yisraʾel|Yisřāʾél]] (*Éxodo* 12:38).
+La Septuaginta, la traducción griega de la Biblia hebrea, tiene el mismo verbo en la salida de [[Mitsrayim|Mitsřayim]], para la multitud mezclada que sube con los hijos de [[Yisraʾel|YisřāʾÉl]] (*Éxodo* 12:38).
 
 ## Cómo lo sabemos
 

@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · תַּחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 8480 gehört ihnen allen.
+
+Nature : personne

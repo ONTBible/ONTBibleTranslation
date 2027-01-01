@@ -20,7 +20,7 @@ Entre los griegos antiguos, el (*horkos* / ὅρκος) es primero la cosa por l
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí casi siempre (*shəvūʿāh* / שְׁבוּעָה | *horkos* / ὅρκος), el juramento: 20 de los 24 usos comparados. En hebreo, el nombre se parece a su verbo, *nishbaʿ*, «jurar». El griego toma dos palabras distintas.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] recuerda así «*el* horkon *que le juró a* [[ʾAvraham|ʾAvřāhām]] *nuestro padre*» (*Lucas* 1:73).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] recuerda así «*el* horkon *que le juró a* [[ʾAvraham|ʾAvřāhām]] *nuestro padre*» (*Lucas* 1:73).
 
 ### Un rey al que le toman la palabra
 

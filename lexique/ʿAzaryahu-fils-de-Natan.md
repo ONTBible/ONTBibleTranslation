@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, fils de Nāthān
+# ʿĂzařYāhū, fils de Nāthān
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ). Le nom veut dire « *Yāhū* a aidé ». *Yāhū* est une forme courte de **YHWH**.
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ). Le nom veut dire « *Yāhū* a aidé ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le chef des intendants
 
-[[Shelomoh|Shəlomoh]] a douze intendants, un par région. Chacun nourrit la maison du roi pendant un mois de l'année (*1 Rois* 4:7). ʿĂzařyāhū est « *au-dessus des intendants* » (*1 Rois* 4:5). La table du roi dépend donc de lui.
+[[Shelomoh|Shəlomoh]] a douze intendants, un par région. Chacun nourrit la maison du roi pendant un mois de l'année (*1 Rois* 4:7). ʿĂzařYāhū est « *au-dessus des intendants* » (*1 Rois* 4:5). La table du roi dépend donc de lui.
 
 Son père s'appelle Nāthān, comme celui de [[Zavud|Zāvūd]], nommé avec lui. Est-ce [[Natan-le-naviʾ|Nāthān le nāvīʾ]], qui parlait à [[Dawid|Dāwid]] au nom de **YHWH** et qui aida [[Shelomoh|Shəlomoh]] à devenir roi ? On le pense souvent. Mais un fils de [[Dawid|Dāwid]] s'appelait aussi [[Natan-fils-de-Dawid|Nāthān]], et le verset ne précise pas.
 
@@ -29,14 +29,14 @@ Son frère : [[Zavud|Zāvūd]].
 
 Huit autres personnes le portent.
 
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, fils de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, fils de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, fils de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, fils de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, fils de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén en chef sous ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén en chef sous Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, père de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, fils de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, fils de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, fils de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, fils de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, fils de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén en chef sous ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén en chef sous ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, père de YōʾÉl]]
 
 ## D'où nous le savons
 
@@ -49,3 +49,5 @@ Huit autres personnes le portent.
 — · עֲזַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5838 est le leur à toutes.
+
+Nature : personne

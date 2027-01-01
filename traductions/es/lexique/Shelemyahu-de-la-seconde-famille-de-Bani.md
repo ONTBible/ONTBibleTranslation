@@ -1,4 +1,4 @@
-# Shèlèmyāhū de la segunda familia de Bānī
+# ShèlèmYāhū de la segunda familia de Bānī
 
 ## Pronunciación
 
@@ -11,18 +11,18 @@
 
 ## El **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contiene Yāhū, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) contiene Yāhū, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
 
 ## La forma larga del nombre
 
-Dos versículos más arriba, un hombre de la misma familia se llama [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Esdras* 10:39). Es el mismo nombre, más corto. Este, con la forma larga, es el vigésimo tercero de los hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que se casaron con extranjeras (*Esdras* 10:41). Se encuentra la misma forma larga antes del exilio, en tiempos de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:14 y 36:26).
+Dos versículos más arriba, un hombre de la misma familia se llama [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh]] (*Esdras* 10:39). Es el mismo nombre, más corto. Este, con la forma larga, es el vigésimo tercero de los hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que se casaron con extranjeras (*Esdras* 10:41). Se encuentra la misma forma larga antes del exilio, en tiempos de [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 36:14 y 36:26).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū, hijo de Kūshī]]
-- [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū, hijo de ʿAvdəʾél]]
+- [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū, hijo de Kūshī]]
+- [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū, hijo de ʿAvdəʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · שֶׁלֶמְיָהוּ
 
 Varias personas llevan este nombre; el número 8018 es el de todas ellas.
+
+Nature : personne

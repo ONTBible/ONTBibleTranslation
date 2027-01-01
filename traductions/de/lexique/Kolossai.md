@@ -34,3 +34,5 @@ Ihre Leute: [[Epafras]], [[Onesimos|Onēsimos]], [[Arkhippos]] und wohl auch [[F
 ## Source
 
 G2857 · Κολοσσαί
+
+Nature : lieu

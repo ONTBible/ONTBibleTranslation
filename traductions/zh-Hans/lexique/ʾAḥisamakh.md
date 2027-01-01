@@ -33,3 +33,5 @@
 ## Source
 
 294 · אֲחִיסָמָךְ
+
+Nature : personne

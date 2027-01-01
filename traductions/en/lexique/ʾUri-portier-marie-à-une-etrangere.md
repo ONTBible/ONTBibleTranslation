@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʾŪřī* / אוּרִי) means “fiery”. Or else it is a short form of ʾŪřiyyāh, “flame of Yāh”.
+(*ʾŪřī* / אוּרִי) means “fiery”. Or else it is a short form of ʾŪřiYYāh, “flame of Yāh”.
 
 ## The third gatekeeper
 
-The name of ʾŪřī is ancient. In the desert, the father of [[Betsalʾel|Bətsalʾél]], the craftsman of the cloth sanctuary, was already called [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exodus* 31:2).
+The name of ʾŪřī is ancient. In the desert, the father of [[Betsalʾel|BətsalʾÉl]], the craftsman of the cloth sanctuary, was already called [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exodus* 31:2).
 
 This one guards the gates of the sanctuary of [[Yerushalayim|Yəřūshālayim]]. The inquiry into marriages with foreign women names him after [[Telem|Tèlèm]] (*Ezra* 10:24). With him ends the list of the people of the sanctuary. The next verse moves on to the rest of the people.
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · אוּרִי
 
 Several people bear this name; the number 221 belongs to all of them.
+
+Nature : personne

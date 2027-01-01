@@ -18,7 +18,7 @@
 
 ## Une seule bataille
 
-[[Dawid|Dāwid]] réunit tout [[Yisraʾel|Yisřāʾél]], passe le [[Yarden|Yařdén]] et vient en personne. Les [[ʾAram|ʾĂřām]] s'enfuient. Shōvakh est frappé et meurt sur place (*2 Samuel* 10:18). Son armée perdue, les rois qui servaient [[Hadadʿezer|Hădadʿèzèř]] font la paix avec [[Yisraʾel|Yisřāʾél]].
+[[Dawid|Dāwid]] réunit tout [[Yisraʾel|YisřāʾÉl]], passe le [[Yarden|Yařdén]] et vient en personne. Les [[ʾAram|ʾĂřām]] s'enfuient. Shōvakh est frappé et meurt sur place (*2 Samuel* 10:18). Son armée perdue, les rois qui servaient [[Hadadʿezer|Hădadʿèzèř]] font la paix avec [[Yisraʾel|YisřāʾÉl]].
 
 Les deux récits ne comptent pas les pertes de la même façon. *2 Samuel* 10:18 parle de sept cents chars et de quarante mille cavaliers. *1 Chroniques* 19:18 parle de sept mille chars et de quarante mille hommes à pied. Sur la mort du chef, ils sont d'accord.
 
@@ -31,3 +31,5 @@ Les deux récits ne comptent pas les pertes de la même façon. *2 Samuel* 10:18
 ## Source
 
 7731 · שׁוֹבַךְ
+
+Nature : personne

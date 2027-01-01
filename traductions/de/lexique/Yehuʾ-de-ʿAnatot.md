@@ -14,7 +14,7 @@
 
 ## Ein Mann aus ʿĂnāthōth
 
-Yéhūʾ verlässt seine Stadt, im Land [[Binyamin|Binyāmin]], um sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] anzuschließen (*1. Chronik* 12:3). [[ʿAnatot|ʿĂnāthōth]] liegt ganz nah bei [[Yerushalayim|Yəřūshālayim]]. Dort wohnen **kohănīm**, die Männer, die im Heiligtum dienen (*Josua* 21:18). Der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], der das Wort von **YHWH** tragen wird, wird dort Jahrhunderte später geboren (*Jeremia* 1:1).
+Yéhūʾ verlässt seine Stadt, im Land [[Binyamin|Binyāmin]], um sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] anzuschließen (*1. Chronik* 12:3). [[ʿAnatot|ʿĂnāthōth]] liegt ganz nah bei [[Yerushalayim|Yəřūshālayim]]. Dort wohnen **kohănīm**, die Männer, die im Heiligtum dienen (*Josua* 21:18). Der **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], der das Wort von **YHWH** tragen wird, wird dort Jahrhunderte später geboren (*Jeremia* 1:1).
 
 Ein viel bekannterer [[Yehuʾ|Yéhūʾ]] wird eine Familie von Königen stürzen. Dieser hier ist ein einfacher Bogenschütze.
 
@@ -23,7 +23,7 @@ Ein viel bekannterer [[Yehuʾ|Yéhūʾ]] wird eine Familie von Königen stürzen
 Vier weitere Personen tragen ihn.
 
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, Sohn von ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, Sohn von Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, Sohn von YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, Sohn von Yəhōshāfāt]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ, Sohn von Ḥănānī]]
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · יֵהוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 3058 gehört ihnen allen.
+
+Nature : personne

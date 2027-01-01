@@ -1,4 +1,4 @@
-# ʿUzzīʾél, Nachkomme von Yədūthūn
+# ʿUzzīʾÉl, Nachkomme von Yədūthūn
 
 ## Aussprache
 
@@ -11,27 +11,27 @@
 
 ## Der **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** ist ein Name Gottes.
 
 ## Der vierzehnte Name
 
-Die Liste endet mit ihm. ʿUzzīʾél stammt von [[Yedutun|Yədūthūn]] ab, einem Gesangsmeister aus der Zeit von [[Dawid|Dāwid]] (*2. Chronik* 29:14). Die vierzehn Männer arbeiten nicht allein: Jeder holt zuerst seine Brüder (*2. Chronik* 29:15). Sie bringen auch die Gegenstände zurück, die [[ʾAḥaz|ʾĀḥāz]] ausgemustert hatte. Sie richten sie wieder her und stellen sie vor den Altar von **YHWH** (*2. Chronik* 29:19).
+Die Liste endet mit ihm. ʿUzzīʾÉl stammt von [[Yedutun|Yədūthūn]] ab, einem Gesangsmeister aus der Zeit von [[Dawid|Dāwid]] (*2. Chronik* 29:14). Die vierzehn Männer arbeiten nicht allein: Jeder holt zuerst seine Brüder (*2. Chronik* 29:15). Sie bringen auch die Gegenstände zurück, die [[ʾAḥaz|ʾĀḥāz]] ausgemustert hatte. Sie richten sie wieder her und stellen sie vor den Altar von **YHWH** (*2. Chronik* 29:19).
 
 ## Siehe auch
 
 Das Haus: [[Yedutun|Yədūthūn]], der Vater.
 
-Der Bruder: [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh]].
+Der Bruder: [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, Sohn von Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, Sohn von Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, Sohn von Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, Sohn von Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, Sohn von Ḥařhăyāh]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, Sohn von Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, Sohn von Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, Sohn von Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, Sohn von Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, Sohn von ḤařhăYāh]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Fünf weitere Personen tragen ihn.
 — · עֻזִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5816 gehört ihnen allen.
+
+Nature : personne

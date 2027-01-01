@@ -34,3 +34,5 @@
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

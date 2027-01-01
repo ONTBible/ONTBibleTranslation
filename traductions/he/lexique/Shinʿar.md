@@ -46,3 +46,5 @@
 ## Source
 
 8152 · שִׁנְעָר
+
+Nature : lieu

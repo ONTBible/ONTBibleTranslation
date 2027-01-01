@@ -13,7 +13,7 @@
 
 ## The one who recalls
 
-Yōʾāḥ has the title *mazkīř*, “the one who recalls”: he probably keeps the king's records. The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] sends him, with [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] and [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], to have the Temple repaired (*2 Chronicles* 34:8). During this work, the book of the *tōřāh* is found (*2 Chronicles* 34:14). About ninety years earlier, under [[Ḥizqiyyahu|Ḥizqiyyāhū]], another [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] already had exactly this title (*2 Kings* 18:18).
+Yōʾāḥ has the title *mazkīř*, “the one who recalls”: he probably keeps the king's records. The **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] sends him, with [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] and [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū]], to have the Temple repaired (*2 Chronicles* 34:8). During this work, the book of the *tōřāh* is found (*2 Chronicles* 34:14). About ninety years earlier, under [[Ḥizqiyyahu|ḤizqiYYāhū]], another [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] already had exactly this title (*2 Kings* 18:18).
 
 ## See also
 
@@ -40,3 +40,5 @@ Five other people bear it.
 — · יוֹאָח
 
 Several people bear this name; the number 3098 belongs to all of them.
+
+Nature : personne

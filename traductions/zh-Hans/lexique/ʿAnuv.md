@@ -33,3 +33,5 @@
 ## Source
 
 6036 · עָנוּב
+
+Nature : personne

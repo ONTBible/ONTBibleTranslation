@@ -13,7 +13,7 @@ Leute waren zusammen, jetzt gehen sie auseinander: (*diakhōrizomai* / διαχ�
 
 Die Septuaginta verwendet dieses Verb an 5 von 12 verglichenen Stellen für (*bādal* / בָּדַל | *diakhōrizō* / διαχωρίζω), „trennen“. So geschieht es am ersten Tag: „**ʾĔlohīm** *trennte zwischen dem Licht und der Finsternis*“ (*Genesis* 1:4).
 
-*Lukas* setzt es auf den Berg. [[Mosheh|Moshèh]] und [[ʾEliyyahu|ʾÉliyyāhū]] haben mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gesprochen. „*Als sie sich von ihm* diakhōrizesthai“, schlägt [[Kefaʾ|Kéfāʾ]] vor, drei Zelte aufzustellen, und weiß nicht, was er sagt (*Lukas* 9:33).
+*Lukas* setzt es auf den Berg. [[Mosheh|Moshèh]] und [[ʾEliyyahu|ʾÉliYYāhū]] haben mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gesprochen. „*Als sie sich von ihm* diakhōrizesthai“, schlägt [[Kefaʾ|Kéfāʾ]] vor, drei Zelte aufzustellen, und weiß nicht, was er sagt (*Lukas* 9:33).
 
 ## Woher wir das wissen
 

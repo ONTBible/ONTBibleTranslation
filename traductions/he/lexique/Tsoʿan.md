@@ -42,3 +42,5 @@
 ## Source
 
 6814 · צֹעַן
+
+Nature : lieu

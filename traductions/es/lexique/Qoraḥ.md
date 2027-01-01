@@ -38,7 +38,7 @@ Al día siguiente, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] recoge sus inc
 
 ## Lo que queda de él
 
-Un versículo lo dice aparte, y lo cambia todo: «*y los hijos de Qořaḥ no murieron*» (*Números* 26:11). Su descendencia llega a ser una familia de guardianes de las puertas y ==de cantores== del santuario (*1 Crónicas* 9:19; *2 Crónicas* 20:19). Once salmos llevan a la cabeza «*de los hijos de Qořaḥ*» (*Salmos* 42, 44-49, 84-85, 87-88). Y las *Crónicas* hacen descender de él al cantor [[Heman-le-chanteur|Hémān]] y a [[Shemuʾel|Shəmūʾél]] (*1 Crónicas* 6:18-23 (6:33-38)).
+Un versículo lo dice aparte, y lo cambia todo: «*y los hijos de Qořaḥ no murieron*» (*Números* 26:11). Su descendencia llega a ser una familia de guardianes de las puertas y ==de cantores== del santuario (*1 Crónicas* 9:19; *2 Crónicas* 20:19). Once salmos llevan a la cabeza «*de los hijos de Qořaḥ*» (*Salmos* 42, 44-49, 84-85, 87-88). Y las *Crónicas* hacen descender de él al cantor [[Heman-le-chanteur|Hémān]] y a [[Shemuʾel|ShəmūʾÉl]] (*1 Crónicas* 6:18-23 (6:33-38)).
 
 ==Aquel a quien la tierra se tragó deja hijos que cantan.== El texto no lo comenta.
 
@@ -56,7 +56,7 @@ En hebreo se puede oír en él «el calvo», o bien «el hielo». En griego, *Ko
 
 Su tribu: [[Léwī]]. Aquellos a quienes impugna: [[Mosheh|Moshèh]] y [[ʾAhăřon]]. Los que se levantan con él: la tribu de [[Reʾuven|Řəʾūvén]].
 
-Lo que queda de ello: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y los incensarios; [[Shemuʾel|Shəmūʾél]], que desciende de él según las *Crónicas*.
+Lo que queda de ello: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y los incensarios; [[Shemuʾel|ShəmūʾÉl]], que desciende de él según las *Crónicas*.
 
 **qāhāl**, por la asamblea que toma por testigo. **Shəʾōl**, por el lugar adonde baja.
 
@@ -81,3 +81,5 @@ Otras tres personas lo llevan.
 G2879 · Κόρε
 
 Varias personas llevan este nombre; el número 7141 es el de todas ellas.
+
+Nature : personne

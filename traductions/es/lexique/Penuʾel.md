@@ -1,4 +1,4 @@
-# Pənūʾél, padre de Ḥannāh
+# PənūʾÉl, padre de Ḥannāh
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל) — *pəné*, ==la faz de==, y **ʾÉl**: ==Faz de ʾÉl==.
+(*PənūʾÉl* / פְּנוּאֵל) — *pəné*, ==la faz de==, y **ʾÉl**: ==Faz de ʾÉl==.
 
-Es primero el nombre de un lugar: aquel donde [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] luchó toda una noche y dijo haber visto a **ʾĔlohīm** faz a faz. El texto lo escribe [[Peniʾel|Pənīʾél]] cuando se le pone nombre al lugar, y *Pənūʾél* ya en el versículo siguiente (ver [[Peniʾel|Pənīʾél]]). Luego el nombre pasa a unos hombres: las *Crónicas* cuentan dos, uno de [[Yehudah|Yəhūdāh]], el otro de [[Binyāmin]] (*1 Crónicas* 4:4; 8:25, donde lo escrito lleva [[Peniʾel|Pənīʾél]] y la lectura *Pənūʾél*). El de *Lucas* solo aparece en el griego de las *Bəsōřōth*, escrito Φανουήλ.
+Es primero el nombre de un lugar: aquel donde [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] luchó toda una noche y dijo haber visto a **ʾĔlohīm** faz a faz. El texto lo escribe [[Peniʾel|PənīʾÉl]] cuando se le pone nombre al lugar, y *PənūʾÉl* ya en el versículo siguiente (ver [[Peniʾel|PənīʾÉl]]). Luego el nombre pasa a unos hombres: las *Crónicas* cuentan dos, uno de [[Yehudah|Yəhūdāh]], el otro de [[Binyāmin]] (*1 Crónicas* 4:4; 8:25, donde lo escrito lleva [[Peniʾel|PənīʾÉl]] y la lectura *PənūʾÉl*). El de *Lucas* solo aparece en el griego de las *Bəsōřōth*, escrito Φανουήλ.
 
 ## Lo que el corpus hace con él
 
 Se lo nombra una sola vez, y ==para decir de quién es hija su hija==.
 
-La escena está en el Templo de [[Yerushalayim|Yəřūshālayim]]. Una pareja viene a presentar a su primogénito, y un anciano acaba de tomar al niño en brazos. Entonces llega una mujer muy anciana: «*había también una nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], hija de Pənūʾél, de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*» (*Lucas* 2:36).
+La escena está en el Templo de [[Yerushalayim|Yəřūshālayim]]. Una pareja viene a presentar a su primogénito, y un anciano acaba de tomar al niño en brazos. Entonces llega una mujer muy anciana: «*había también una nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], hija de PənūʾÉl, de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*» (*Lucas* 2:36).
 
 [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] es una *nəvīʾāh* — el femenino de **nāvīʾ**, el título de [[Miryam-sœur-de-Mosheh|Miřyām]], de [[Devorah|Dəvōřāh]] y de [[Ḥuldāh]]. No se aparta del Templo; sirve noche y día con ayunos y súplicas. Se acerca en esa misma hora, rinde homenaje, y ==habla del niño== a todos los que esperan la liberación de [[Yerushalayim|Yəřūshālayim]] (*Lucas* 2:37-38).
 
@@ -40,7 +40,7 @@ El griego no añade nada al final. La «faz de **ʾÉl**» ya no se oye. Nuestro
 
 Su hija: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
 
-El lugar cuyo nombre lleva: [[Peniʾel|Pənīʾél]], el vado donde [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se convierte en [[Yisřāʾél]].
+El lugar cuyo nombre lleva: [[Peniʾel|PənīʾÉl]], el vado donde [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se convierte en [[YisřāʾÉl]].
 
 No hay que confundirlo: en *1 Henoc* 40:9, el mismo nombre — escrito Fanuel — es el de uno de los cuatro que están a los cuatro lados del que está sentado. Es un **shém** de función, que nombra un cargo y no a una persona, y no es él.
 
@@ -48,8 +48,8 @@ No hay que confundirlo: en *1 Henoc* 40:9, el mismo nombre — escrito Fanuel �
 
 Otras dos personas lo llevan.
 
-- [[Penuʾel-fils-de-Shashaq|Pənūʾél, hijo de Shāshāq]]
-- [[Penuʾel-pere-de-Gedor|Pənūʾél, padre de Gədoř]]
+- [[Penuʾel-fils-de-Shashaq|PənūʾÉl, hijo de Shāshāq]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl, padre de Gədoř]]
 
 ## Cómo lo sabemos
 
@@ -63,4 +63,6 @@ Otras dos personas lo llevan.
 — · פְּנוּאֵל
 G5323 · Φανουήλ
 
-Este hombre solo nos llega por el griego de *Lucas* 2:36, Φανουήλ. El nombre hebreo es el del lugar de *Génesis* 32, donde se explica [[Peniʾel|Pənīʾél]].
+Este hombre solo nos llega por el griego de *Lucas* 2:36, Φανουήλ. El nombre hebreo es el del lugar de *Génesis* 32, donde se explica [[Peniʾel|PənīʾÉl]].
+
+Nature : personne

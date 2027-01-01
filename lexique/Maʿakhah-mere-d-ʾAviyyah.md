@@ -1,4 +1,4 @@
-# Maʿăkhāh, mère d'ʾĂviyyāh
+# Maʿăkhāh, mère d'ʾĂviYYāh
 
 ## Prononciation
 
@@ -14,25 +14,25 @@
 
 ## La préférée
 
-[[Reḥavʿam|Řəḥavʿām]] a dix-huit femmes et soixante concubines. « *Il aima Maʿăkhāh plus que toutes* » (*2 Chroniques* 11:21). Elle lui donne quatre enfants. L'aîné nommé, [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], est choisi pour régner.
+[[Reḥavʿam|Řəḥavʿām]] a dix-huit femmes et soixante concubines. « *Il aima Maʿăkhāh plus que toutes* » (*2 Chroniques* 11:21). Elle lui donne quatre enfants. L'aîné nommé, [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], est choisi pour régner.
 
 ## De qui est-elle la fille ?
 
-Le texte la dit fille d'[[ʾAvshalom|ʾAvshālōm]]. Mais [[ʾAvshalom|ʾAvshālōm]] n'avait qu'une fille, [[Tamar-fille-d-ʾAvshalom|Tāmāř]] (*2 Samuel* 14:27). Et *2 Chroniques* 13:2 appelle la mère d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] Mīkhāyāhū, fille d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. On pense souvent que Maʿăkhāh était la fille de [[Tamar-fille-d-ʾAvshalom|Tāmāř]] et d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. Elle serait alors la petite-fille d'[[ʾAvshalom|ʾAvshālōm]] : en hébreu, « fille » peut le dire aussi.
+Le texte la dit fille d'[[ʾAvshalom|ʾAvshālōm]]. Mais [[ʾAvshalom|ʾAvshālōm]] n'avait qu'une fille, [[Tamar-fille-d-ʾAvshalom|Tāmāř]] (*2 Samuel* 14:27). Et *2 Chroniques* 13:2 appelle la mère d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] MīkhāYāhū, fille d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl]]. On pense souvent que Maʿăkhāh était la fille de [[Tamar-fille-d-ʾAvshalom|Tāmāř]] et d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl]]. Elle serait alors la petite-fille d'[[ʾAvshalom|ʾAvshālōm]] : en hébreu, « fille » peut le dire aussi.
 
 ## L'objet brûlé au Qidřōn
 
-Maʿăkhāh garde longtemps le titre de *gəvīřāh*, la grande dame, la mère du **mèlèkh**. Elle le porte encore sous [[ʾAsaʾ|ʾĀsāʾ]], dont elle est appelée la mère. C'était plutôt sa grand-mère, si [[ʾAsaʾ|ʾĀsāʾ]] est bien le fils d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]].
+Maʿăkhāh garde longtemps le titre de *gəvīřāh*, la grande dame, la mère du **mèlèkh**. Elle le porte encore sous [[ʾAsaʾ|ʾĀsāʾ]], dont elle est appelée la mère. C'était plutôt sa grand-mère, si [[ʾAsaʾ|ʾĀsāʾ]] est bien le fils d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]].
 
 Elle a fait faire un objet horrible pour [[ʾAsherah|ʾĂshéřāh]], une déesse. [[ʾAsaʾ|ʾĀsāʾ]] lui retire son rang. Il abat l'objet et le brûle dans la vallée du [[Qidron|Qidřōn]] (*1 Rois* 15:13).
 
 ## Voir aussi
 
-Sa maison : [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]] son père.
+Sa maison : [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl]] son père.
 
 Son **ʾīsh** : [[Reḥavʿam|Řəḥavʿām]].
 
-Ses enfants : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Ses enfants : [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] et [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Le même nom
 
@@ -58,3 +58,5 @@ Sept autres personnes le portent.
 — · מַעֲכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4601 est le leur à toutes.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yaʿăzīʾél
+# YaʿăzīʾÉl
 
 ## Pronunciation
 
@@ -9,17 +9,17 @@
 
 ## The **Shém**
 
-(*Yaʿăzīʾél* / יַעֲזִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
+(*YaʿăzīʾÉl* / יַעֲזִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
 
 ## Three verses, three spellings
 
 This [[Lewi|Léwī]] is one of [[Dawid|Dāwid]]'s musicians. We can follow him from verse to verse thanks to his neighbours, for his name changes each time.
 
-When the musicians are chosen, he is called Yaʿăzīʾél (*1 Chronicles* 15:18). Two verses later, he is ʿĂzīʾél, between the same two men, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] and [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 15:20). In the next chapter, we read Yəʿīʾél in this place (*1 Chronicles* 16:5). A copyist may have made a mistake. The real name was perhaps ʿUzzīʾél, which is common among the [[Lewi|Ləwiyyim]].
+When the musicians are chosen, he is called YaʿăzīʾÉl (*1 Chronicles* 15:18). Two verses later, he is ʿĂzīʾÉl, between the same two men, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]] and [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 15:20). In the next chapter, we read YəʿīʾÉl in this place (*1 Chronicles* 16:5). A copyist may have made a mistake. The real name was perhaps ʿUzzīʾÉl, which is common among the [[Lewi|Ləwiyyim]].
 
 ## His work
 
-He plays the harp while the ark of **YHWH** goes up to [[Yerushalayim|Yəřūshālayim]]. Afterwards, [[Dawid|Dāwid]] keeps him among the musicians who serve before the ark, in its tent. If he is indeed the Yəʿīʾél of verse 5, he holds the third place there, after [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]].
+He plays the harp while the ark of **YHWH** goes up to [[Yerushalayim|Yəřūshālayim]]. Afterwards, [[Dawid|Dāwid]] keeps him among the musicians who serve before the ark, in its tent. If he is indeed the YəʿīʾÉl of verse 5, he holds the third place there, after [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ He plays the harp while the ark of **YHWH** goes up to [[Yerushalayim|Yəřūsh�
 ## Source
 
 3268 · יַעֲזִיאֵל
+
+Nature : personne

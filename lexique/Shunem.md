@@ -14,11 +14,11 @@
 
 ## Un village au bord de la plaine
 
-Shūném est à la tribu de [[Yissakhar|Yissākhāř]], à côté de [[Yizreʿeʾl|Yizřəʿèʾl]] (*Josué* 19:18). On la reconnaît dans le village de Sulam, au pied d'une colline, à sept ou huit kilomètres au midi de la montagne de [[Tavor|Tāvōř]]. De là, on voit toute la grande plaine, jusqu'au [[Karmel|Kařmèl]].
+Shūném est à la tribu de [[Yissakhar|Yissākhāř]], à côté de [[Yizreʿeʾl|YizřəʿÈʾl]] (*Josué* 19:18). On la reconnaît dans le village de Sulam, au pied d'une colline, à sept ou huit kilomètres au midi de la montagne de [[Tavor|Tāvōř]]. De là, on voit toute la grande plaine, jusqu'au [[Karmel|Kařmèl]].
 
 ## La peur de Shāʾūl
 
-Les [[Pelishtim|Pəlishtīm]] viennent camper à Shūném. En face, [[Shaʾul-fils-de-Qish|Shāʾūl]] rassemble [[Yisraʾel|Yisřāʾél]] sur la montagne de [[Gilboaʿ|Gilboaʿ]]. Chaque armée voit l'autre. Devant leur camp, « *il eut peur, et son* **lév** *trembla très fort* » (*1 Samuel* 28:5). Il mourra sur cette montagne (*1 Samuel* 31:8).
+Les [[Pelishtim|Pəlishtīm]] viennent camper à Shūném. En face, [[Shaʾul-fils-de-Qish|Shāʾūl]] rassemble [[Yisraʾel|YisřāʾÉl]] sur la montagne de [[Gilboaʿ|Gilboaʿ]]. Chaque armée voit l'autre. Devant leur camp, « *il eut peur, et son* **lév** *trembla très fort* » (*1 Samuel* 28:5). Il mourra sur cette montagne (*1 Samuel* 31:8).
 
 ## La jeune fille
 
@@ -28,7 +28,7 @@ Les [[Pelishtim|Pəlishtīm]] viennent camper à Shūném. En face, [[Shaʾul-fi
 
 Une femme riche de Shūném fait bâtir une petite chambre sur son toit pour [[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Rois* 4:8-10). Un fils lui naît. Un jour, l'enfant meurt sur ses genoux.
 
-Elle fait seller une ânesse et va trouver l'homme d'**ʾĔlohīm** au [[Karmel|Kařmèl]]. ==Il y a vingt-quatre kilomètres environ, d'un bord à l'autre de la plaine.== [[ʾElishaʿ|ʾĔlīshāʿ]] la voit venir de loin : « *Voici cette Shūnammīth* » (*2 Rois* 4:25). Il vient jusqu'à l'enfant, et l'enfant rouvre les yeux (*2 Rois* 4:35).
+Elle selle une ânesse et va trouver l'homme d'**ʾĔlohīm** au [[Karmel|Kařmèl]]. ==Il y a vingt-quatre kilomètres environ, d'un bord à l'autre de la plaine.== [[ʾElishaʿ|ʾĔlīshāʿ]] la voit venir de loin : « *Voici cette Shūnammīth* » (*2 Rois* 4:25). Il vient jusqu'à l'enfant, et l'enfant rouvre les yeux (*2 Rois* 4:35).
 
 ## Voir aussi
 
@@ -44,3 +44,5 @@ Celles qui en viennent : [[La-femme-de-Shunem|la femme de Shūném]], [[ʾAvisha
 ## Source
 
 7766 · שׁוּנֵם
+
+Nature : lieu

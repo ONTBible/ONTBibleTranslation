@@ -1,4 +1,4 @@
-# Tsidqiyyāh aus dem Haus von Yəhōyāqīm
+# TsidqiYYāh aus dem Haus von Yəhōyāqīm
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) bedeutet „**YHWH** ist Gerechtigkeit“: Was recht ist, kommt von ihm.
+(*TsidqiYYāh* / צִדְקִיָּה) bedeutet „**YHWH** ist Gerechtigkeit“: Was recht ist, kommt von ihm.
 
 ## „Sein Sohn“, aber wessen?
 
-Der Vers ist sehr kurz: „*Die Söhne von [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|Yəkhonyāh]] sein Sohn, Tsidqiyyāh sein Sohn*“ (*1. Chronik* 3:16). Das zweite „sein“ kann sich auf [[Yehoyaqim|Yəhōyāqīm]] beziehen oder auf [[Yehoyakhin|Yəkhonyāh]], und das ist ein anderer Name des Königs [[Yehoyakhin|Yəhōyākhīn]].
+Der Vers ist sehr kurz: „*Die Söhne von [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|YəkhonYāh]] sein Sohn, TsidqiYYāh sein Sohn*“ (*1. Chronik* 3:16). Das zweite „sein“ kann sich auf [[Yehoyaqim|Yəhōyāqīm]] beziehen oder auf [[Yehoyakhin|YəkhonYāh]], und das ist ein anderer Name des Königs [[Yehoyakhin|Yəhōyākhīn]].
 
-Auch der letzte König von [[Yehudah|Yəhūdāh]] heißt [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Ein Buch macht ihn zum Onkel von [[Yehoyakhin|Yəhōyākhīn]] (*2. Könige* 24:17), ein anderes zu seinem Bruder (*2. Chronik* 36:10). Wenn „Bruder“ stimmt, könnte er es sein. Wenn nicht, ist es ein Prinz, von dem man nichts weiß.
+Auch der letzte König von [[Yehudah|Yəhūdāh]] heißt [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Ein Buch macht ihn zum Onkel von [[Yehoyakhin|Yəhōyākhīn]] (*2. Könige* 24:17), ein anderes zu seinem Bruder (*2. Chronik* 36:10). Wenn „Bruder“ stimmt, könnte er es sein. Wenn nicht, ist es ein Prinz, von dem man nichts weiß.
 
 ## Siehe auch
 
 Das Haus: [[Yehoyakhin|Yəhōyākhīn]], der Vater.
 
-Der Bruder: [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Der Bruder: [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh, nach Nəḥèmyāh genannt]]
+- [[Tsidqiyyah-nomme-apres-Neḥemyah|TsidqiYYāh, nach NəḥèmYāh genannt]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · צִדְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6667 gehört ihnen allen.
+
+Nature : personne

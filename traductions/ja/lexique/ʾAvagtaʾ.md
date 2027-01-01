@@ -26,3 +26,5 @@
 ## Source
 
 5 · אֲבַגְתָא
+
+Nature : personne

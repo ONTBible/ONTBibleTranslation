@@ -26,3 +26,5 @@ Die andere Liste dieser Kämpfer, im ersten Buch der *Chronik*, nennt [[Shammah-
 ## Source
 
 470 · אֱלִיקָא
+
+Nature : personne

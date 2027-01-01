@@ -33,3 +33,5 @@ Der Text sagt nicht, was von [[Yoʾav|Yōʾāv]] kam und was sie selbst fand, al
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

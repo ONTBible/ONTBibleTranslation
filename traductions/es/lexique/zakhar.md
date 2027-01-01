@@ -34,7 +34,7 @@ La frontera entre las palabras no está del todo cerrada. En la historia del **m
 
 ## «¿Un macho da a luz?»
 
-[[Yirmeyahu|Yiřməyāhū]] quiere decir el pánico de un día terrible, y hace una pregunta absurda: «*Pregunten y vean: ¿da a luz un* zākhāř?» (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremías 30:6. Y sin embargo ve a todos los hombres con las manos en las caderas, pálidos como quien está de parto.
+[[Yirmeyahu|YiřməYāhū]] quiere decir el pánico de un día terrible, y hace una pregunta absurda: «*Pregunten y vean: ¿da a luz un* zākhāř?» (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremías 30:6. Y sin embargo ve a todos los hombres con las manos en las caderas, pálidos como quien está de parto.
 
 ## Un aire de familia con la memoria
 

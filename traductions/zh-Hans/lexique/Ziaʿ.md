@@ -21,7 +21,7 @@ Zīaʿ（济¯娅鄂）是 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿�
 
 家人：父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Yaʿkan|Yaʿkān]]（雅鄂卡¯恩）和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（蔼苇尔）。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（默舒勒拉¯姆）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（榭瓦鄂）、[[Yoray|Yōřay]]（约¯喇伊）、[[Yaʿkan|Yaʿkān]]（雅鄂卡¯恩）和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（蔼苇尔）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@ Zīaʿ（济¯娅鄂）是 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿�
 ## Source
 
 2127 · זִיעַ
+
+Nature : personne

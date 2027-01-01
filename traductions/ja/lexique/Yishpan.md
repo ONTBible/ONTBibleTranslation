@@ -13,13 +13,13 @@
 
 ## 十一人兄弟の最初
 
-Yishpān（イィㇱパーン）は、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の息子たちの先頭に挙げられています（*歴代誌上* 8:22）。長子だとは書かれていませんが、こうした一覧では、最初に挙げられる人はたいてい長子です。その後に、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）まで十人の兄弟が続きます。一家はみな[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住み着いた家々の中に数えられています（*歴代誌上* 8:28）。
+Yishpān（イィㇱパーン）は、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の息子たちの先頭に挙げられています（*歴代誌上* 8:22）。長子だとは書かれていませんが、こうした一覧では、最初に挙げられる人はたいてい長子です。その後に、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）まで十人の兄弟が続きます。一家はみな[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住み着いた家々の中に数えられています（*歴代誌上* 8:28）。
 
 ## あわせて読む
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@ Yishpān（イィㇱパーン）は、[[Shashaq|Shāshāq]]（シャーシャー
 ## Source
 
 3473 · יִשְׁפָּן
+
+Nature : personne

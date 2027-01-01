@@ -30,7 +30,7 @@ Luego la multitud es tanta que ya no se puede entrar: cuatro hombres abren el te
 
 Y es a esta aldea, la más favorecida, a la que se dirige la palabra más dura: «y tú, Kəfař-Naḥūm, ¿serás elevada hasta los **shāmayim**? ==Descenderás hasta el *Hadēs*.==» Y el versículo continúa: si los actos de poder hechos en ella se hubieran hecho en [[Sedom|Sədom]], ==[[Sedom|Sədom]] estaría todavía en pie== (*Mateo* 11:23).
 
-La frase no es nueva. Es la que [[Yeshaʿyahu|Yəshaʿyāhū]] dirige al rey de [[Bāvèl]] que decía «subiré a los **shāmayim**»: «==es al **Shəʾōl** adonde desciendes==» (*Isaías* 14:13-15). El griego de las Bəsōřōth escribe *Hadēs*, la palabra con la que la Septuaginta traduce **Shəʾōl**. Las Bəsōřōth no nombran al rey: ==solo retoman su veredicto==.
+La frase no es nueva. Es la que [[Yeshaʿyahu|YəshaʿYāhū]] dirige al rey de [[Bāvèl]] que decía «subiré a los **shāmayim**»: «==es al **Shəʾōl** adonde desciendes==» (*Isaías* 14:13-15). El griego de las Bəsōřōth escribe *Hadēs*, la palabra con la que la Septuaginta traduce **Shəʾōl**. Las Bəsōřōth no nombran al rey: ==solo retoman su veredicto==.
 
 ### El largo discurso sobre el pan
 
@@ -40,7 +40,7 @@ Es también allí, ==en la casa de reunión==, donde [[Yeshuaʿ-de-Natsrat|Yésh
 
 Su región: [[Gālīl]]. Sus vecinas junto al lago: [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
 
-Los que encuentra allí: [[Kéfāʾ]], en su casa, y el recaudador del peaje [[Mattityahu|Mattithyāhū]], llamado desde su puesto (*Mateo* 9:9).
+Los que encuentra allí: [[Kéfāʾ]], en su casa, y el recaudador del peaje [[Mattityahu|MattithYāhū]], llamado desde su puesto (*Mateo* 9:9).
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Los que encuentra allí: [[Kéfāʾ]], en su casa, y el recaudador del peaje [[M
 G2584 · Καφαρναούμ
 
 La ciudad solo nos llega por el griego de las Bəsōřōth, Καφαρναούμ. Ningún libro de la Biblia hebrea la nombra. Sus dos palabras son hebreas, y la segunda está en ella como nombre de persona; una recopilación de los sabios escribe más tarde el nombre de la ciudad, כפר נחום, sin vocales. ==No se puede, pues, dar ninguna forma con vocales sin reconstruirla.==
+
+Nature : lieu

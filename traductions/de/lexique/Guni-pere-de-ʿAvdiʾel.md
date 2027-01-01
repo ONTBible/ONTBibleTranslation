@@ -1,4 +1,4 @@
-# Gūnī, Vater von ʿAvdīʾél
+# Gūnī, Vater von ʿAvdīʾÉl
 
 ## Aussprache
 
@@ -18,7 +18,7 @@ Der andere [[Guni-fils-de-Naftali|Gūnī]] der Bibel ist ein Sohn von [[Naftali|
 
 ## Siehe auch
 
-Der Sohn: [[ʿAvdiʾel|ʿAvdīʾél]].
+Der Sohn: [[ʿAvdiʾel|ʿAvdīʾÉl]].
 
 ## Derselbe Name
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · גּוּנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1476 gehört ihnen allen.
+
+Nature : personne

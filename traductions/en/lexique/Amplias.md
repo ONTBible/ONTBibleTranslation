@@ -24,3 +24,5 @@ In the long series of greetings that closes the letter to [[Rome|Rōmē]], Ampli
 G291 · Ἀμπλιᾶτος
 
 This name comes to us only from the Greek of the New Testament: Ἀμπλίας.
+
+Nature : personne

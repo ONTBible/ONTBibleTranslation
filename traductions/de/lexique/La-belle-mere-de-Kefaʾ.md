@@ -23,3 +23,5 @@ Kein Wort von ihr wird wiedergegeben. Sie kommt in den Erzählungen nicht mehr v
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

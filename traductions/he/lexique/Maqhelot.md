@@ -31,3 +31,5 @@
 ## Source
 
 4722 · מַקְהֵלֹת
+
+Nature : lieu

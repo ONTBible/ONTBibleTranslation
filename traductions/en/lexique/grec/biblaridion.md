@@ -13,7 +13,7 @@ A small scroll, which a man is going to eat: that is the (*biblaridion* / βιβ
 
 A mighty **malʾākh** comes down from the **shāmayim**. He has one foot on the sea, the other on the **ʾèřèts**, and “*in his hand an open* biblaridion” (*Revelation* 10:2). The man who is telling the vision asks him for it. The **malʾākh** answers: “*Take it, and devour it. It will be bitter to your belly, but in your mouth it will be sweet as honey*” (*Revelation* 10:9). He eats it, and so it happens.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] had received a similar order: to eat a *məgillāh* (מְגִלָּה), a scroll, before speaking to the house of [[Yisraʾel|Yisřāʾél]]. In his mouth too, it was sweet as honey (*Ezekiel* 3:3). That verse does not speak of bitterness.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] had received a similar order: to eat a *məgillāh* (מְגִלָּה), a scroll, before speaking to the house of [[Yisraʾel|YisřāʾÉl]]. In his mouth too, it was sweet as honey (*Ezekiel* 3:3). That verse does not speak of bitterness.
 
 ## How we know this
 

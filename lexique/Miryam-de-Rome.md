@@ -49,3 +49,5 @@ Sept autres personnes le portent.
 G3137 · Μαριάμ
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

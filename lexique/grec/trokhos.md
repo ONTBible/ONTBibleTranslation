@@ -12,7 +12,7 @@
 
 Le verbe *trekhō* veut dire « courir » : la (*trokhos* / τροχός), c'est la roue, celle qui court. Roue de char, tour du potier, cerceau d'enfant, roue de supplice, le grec les nomme toutes ainsi.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 21 emplois sur 25 rendent (*ʾōfān* / אוֹפָן | *trokhos* / τροχός), le mot des roues que voit [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ézéchiel* 1:16).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 21 emplois sur 25 rendent (*ʾōfān* / אוֹפָן | *trokhos* / τροχός), le mot des roues que voit [[Yeḥezqeʾl|YəḥèzqÉʾl]] (*Ézéchiel* 1:16).
 
 La langue, écrit [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], « *enflamme la* trokhon *de la* geneseōs » (*Jacques* 3:6). *Genesis* dit la naissance, l'existence. On comprend le cours d'une vie, ou le cercle de tout ce qui naît.
 

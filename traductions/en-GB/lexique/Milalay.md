@@ -16,7 +16,7 @@ Milălay is named just before [[Gilalay|Gilălay]] (*Nehemiah* 12:36). A single 
 
 House: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], the father.
 
-Brothers: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Brothers: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## How we know this
 
@@ -27,3 +27,5 @@ Brothers: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-l
 ## Source
 
 4450 · מִלֲלַי
+
+Nature : personne

@@ -44,3 +44,5 @@ Celui qui la bâtit : [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. Ceux q
 ## Source
 
 G2542 · Καισάρεια
+
+Nature : lieu

@@ -20,7 +20,7 @@ The word can draw a line. To his disciples, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers thirteen uses that could be compared. Six stand for (*yèthèř* / יֶתֶר | *loipos* / λοιπός), what is left, and four the verb of the same family.
 
-You meet it in the formula that closes the story of a reign: “*the rest of the* **dəvāřīm** *of* [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]” is written elsewhere (*2 Chronicles* 13:22). In this way the book says that it has not told everything.
+You meet it in the formula that closes the story of a reign: “*the rest of the* **dəvāřīm** *of* [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]” is written elsewhere (*2 Chronicles* 13:22). In this way the book says that it has not told everything.
 
 ### The time that is left
 

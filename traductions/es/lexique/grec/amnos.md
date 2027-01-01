@@ -12,7 +12,7 @@ Una cría de oveja, de menos de un año, que se esquila o se ofrece: (*amnos* / 
 
 El Nuevo Testamento solo tiene la palabra cuatro veces, y cada vez la imagen sirve para hablar de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lo ve venir y dice: «*Aquí está el* amnos de **ʾĔlohīm**, *el que quita la* **ḥattāʾth** *del mundo*» (*Juan* 1:29). El verbo puede decir «quitar» o «llevar encima». Y nada precisa en qué cordero piensa.
 
-El ministro venido de [[Koush|Kūsh]] lee un pasaje de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*como un* amnos *sin voz ante el que lo esquila*» (*Hechos de los Apóstoles* 8:32). El hebreo habla ahí de una oveja, *řāḥél* (*Isaías* 53:7). El Cordero del Apocalipsis, en cambio, lleva otro nombre griego, *arnion* (*Apocalipsis* 5:6).
+El ministro venido de [[Koush|Kūsh]] lee un pasaje de [[Yeshaʿyahu|YəshaʿYāhū]]: «*como un* amnos *sin voz ante el que lo esquila*» (*Hechos de los Apóstoles* 8:32). El hebreo habla ahí de una oveja, *řāḥél* (*Isaías* 53:7). El Cordero del Apocalipsis, en cambio, lleva otro nombre griego, *arnion* (*Apocalipsis* 5:6).
 
 ## Cómo lo sabemos
 

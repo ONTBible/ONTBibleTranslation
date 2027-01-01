@@ -35,3 +35,5 @@ Su casa: [[ʾĂřām]], su padre; [[Shem-fils-de-Noaḥ|Shém]], su abuelo; sus 
 1666 · גֶּתֶר
 
 Este nombre se lee en *Génesis* 10:23.
+
+Nature : personne · peuple

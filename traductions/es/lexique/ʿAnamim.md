@@ -33,3 +33,5 @@ Su casa: [[Mitsrayim|Mitsřayim]], su padre; [[Ḥam|Ḥām]], su abuelo; sus he
 ## Source
 
 6047 · עֲנָמִים
+
+Nature : peuple

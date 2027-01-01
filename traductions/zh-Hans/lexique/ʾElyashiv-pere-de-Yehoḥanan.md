@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）离开上帝的家前面的广场，退到一个房间里。那是 ʾÈlyāshīv（艾勒雅¯席¯弗）的儿子 [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]]（耶荷¯海¯纳¯恩）的房间（*以斯拉记* 10:6）。关于这位父亲，我们只知道这些。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）时代的大 **kohén**（科亥恩）也叫 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（艾勒雅¯席¯弗），他的后代里有一个 [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]]（约¯海¯纳¯恩）。很多人认为是同一家。不过这个名字很常见，这一节也没有写任何头衔。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）时代的大 **kohén**（科亥恩）也叫 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（艾勒雅¯席¯弗），他的后代里有一个 [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]]（约¯海¯纳¯恩）。很多人认为是同一家。不过这个名字很常见，这一节也没有写任何头衔。
 
 ## 另见
 
@@ -30,7 +30,7 @@
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾÈlyāshīv（艾勒雅¯席¯弗）]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（艾勒雅¯席¯弗），娶了外族女人的歌手]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv（艾勒雅¯席¯弗），Yōyāqīm（约¯雅¯季¯姆）的儿子]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（艾勒雅¯席¯弗），负责库房的 kohén（科亥恩）]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（艾勒雅¯席¯弗），第十一班的 kohén（科亥恩）]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv（艾勒雅¯席¯弗），修建羊门的人]]
@@ -46,3 +46,5 @@
 — · אֶלְיָשִׁיב
 
 叫这个名字的不止一个人；编号 475 是他们共用的。
+
+Nature : personne

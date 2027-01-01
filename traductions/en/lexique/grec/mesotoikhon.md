@@ -12,7 +12,7 @@
 
 Two houses touch, and a single wall separates them. It belongs to both sides at once. This is the (*mesotoikhon* / μεσότοιχον): *mesos*, “in the middle”, and *toikhos*, “the wall”. Builders and lawyers call it a “party wall”.
 
-The letter to the Ephesians uses it for [[Yisraʾel|Yisřāʾél]] and the **gōyim**, those who were near and those who were far away. The Anointed One is “*the one who made the two into one single thing and who undid the* mesotoikhon *of the fence*” (*Ephesians* 2:14). The same verse names at once what falls: hostility.
+The letter to the Ephesians uses it for [[Yisraʾel|YisřāʾÉl]] and the **gōyim**, those who were near and those who were far away. The Anointed One is “*the one who made the two into one single thing and who undid the* mesotoikhon *of the fence*” (*Ephesians* 2:14). The same verse names at once what falls: hostility.
 
 ## How we know this
 

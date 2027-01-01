@@ -32,3 +32,5 @@ Brother: [[Molid|Mōlīd]].
 ## Source
 
 257 · אַחְבָּן
+
+Nature : personne

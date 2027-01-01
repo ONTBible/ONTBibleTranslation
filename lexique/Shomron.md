@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — le texte en donne lui-même l'origine. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[Yisřāʾél]], achète une colline à un homme nommé [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux talents d'argent ; il y bâtit une ville, ==et l'appelle du nom de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], le maître de la colline== (*1 Rois* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — le texte en donne lui-même l'origine. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[YisřāʾÉl]], achète une colline à un homme nommé [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux talents d'argent ; il y bâtit une ville, ==et l'appelle du nom de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], le maître de la colline== (*1 Rois* 16:24).
 
 Sous le nom de l'homme, il y a une racine : *shāmař* (שָׁמַר), ==garder, veiller==. *Shoməřōn*, c'est aussi ==le lieu de garde, le poste de guet==. Les deux ne s'excluent pas — un homme qui s'appelait *garde* a vendu la colline qui garde.
 
@@ -27,7 +27,7 @@ Les **nəvīʾīm** y voient l'assurance d'un peuple qui ne craint rien. ==Les v
 
 Un siège l'affame au temps d'[[ʾĔlīshāʿ]]. Une tête d'âne s'y vend quatre-vingts pièces d'argent. Le **nāvīʾ** annonce que demain, ==à la porte de Shoməřōn==, la fleur de farine se vendra un sicle la mesure ; et ce sont quatre hommes atteints de *tsāřaʿath*, assis dehors devant la porte, qui découvrent le camp araméen vide.
 
-Puis le roi d'[[ʾAssur|ʾAshshūř]] monte, assiège la ville trois ans et la prend. [[Yisraʾel|Yisřāʾél]] est emmené en exil : le roi Sargon se vante, dans ses inscriptions, d'en avoir déporté 27 290 habitants. On fait venir à sa place des gens de [[Bāvèl]], de [[Kutah|Kūthāh]], de [[Ḥamat|Ḥămāth]] et d'ailleurs, et on les installe ==dans les villes de Shoməřōn==. Le texte les décrit d'une phrase : ils craignaient **YHWH** — le verbe de la **yiřʾāh** — ==et servaient leurs propres **ʾĕlohīm**==. C'est là, et une seule fois dans toute la Bible hébraïque, que paraît le mot *ha-Shoməřonīm*, ==les gens de Shoməřōn== (*2 Rois* 17:29).
+Puis le roi d'[[ʾAssur|ʾAshshūř]] monte, assiège la ville trois ans et la prend. [[Yisraʾel|YisřāʾÉl]] est emmené en exil : le roi Sargon se vante, dans ses inscriptions, d'en avoir déporté 27 290 habitants. On fait venir à sa place des gens de [[Bāvèl]], de [[Kutah|Kūthāh]], de [[Ḥamat|Ḥămāth]] et d'ailleurs, et on les installe ==dans les villes de Shoməřōn==. Le texte les décrit d'une phrase : ils craignaient **YHWH** — le verbe de la **yiřʾāh** — ==et servaient leurs propres **ʾĕlohīm**==. C'est là, et une seule fois dans toute la Bible hébraïque, que paraît le mot *ha-Shoməřonīm*, ==les gens de Shoməřōn== (*2 Rois* 17:29).
 
 ## Ce que les Bəsōřōth en font
 
@@ -47,7 +47,7 @@ En hébreu, on y entend « garder ». En grec, on ne l'entend plus. Notre « 
 
 ## Voir aussi
 
-Ses rois : [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Le **nāvīʾ** qui y demeure : [[ʾĔlīshāʿ]], où [[Naʿămān]] vient le chercher. L'empire qui la prend : [[ʾAssur|ʾAshshūř]].
+Ses rois : [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Le **nāvīʾ** qui y demeure : [[ʾĔlīshāʿ]], où [[Naʿămān]] vient le chercher. L'empire qui la prend : [[ʾAssur|ʾAshshūř]].
 
 ## D'où nous le savons
 
@@ -66,3 +66,5 @@ Shoməřōn
 
 8111 · שֹׁמְרוֹן
 G4540 · Σαμάρεια
+
+Nature : lieu

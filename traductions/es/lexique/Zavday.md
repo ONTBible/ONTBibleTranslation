@@ -57,3 +57,5 @@ Sus hijos: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Y�
 G2199 · Ζεβεδαῖος
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

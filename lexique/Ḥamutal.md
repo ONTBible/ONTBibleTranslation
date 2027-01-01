@@ -13,11 +13,11 @@
 
 ## Mère de deux rois
 
-Ḥămūtal vient de [[Livnah|Livnāh]]. Elle est l'**ʾishshāh** de [[Yoʾshiyyahu|Yoʾshiyyāhū]], et deux de ses fils deviennent **mèlèkh**. Le premier, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], règne trois mois (*2 Rois* 23:31). Le roi de [[Mitsrayim|Mitsřayim]] l'emmène, et il meurt là-bas.
+Ḥămūtal vient de [[Livnah|Livnāh]]. Elle est l'**ʾishshāh** de [[Yoʾshiyyahu|YoʾshiYYāhū]], et deux de ses fils deviennent **mèlèkh**. Le premier, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], règne trois mois (*2 Rois* 23:31). Le roi de [[Mitsrayim|Mitsřayim]] l'emmène, et il meurt là-bas.
 
-Le second, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], règne onze ans (*2 Rois* 24:18). C'est le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]].
+Le second, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], règne onze ans (*2 Rois* 24:18). C'est le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]].
 
-## La fin de Tsidqiyyāhū
+## La fin de TsidqiYYāhū
 
 Il se révolte contre [[Bavel|Bāvèl]] et il est pris. On tue ses fils devant lui, puis on lui crève les yeux et on l'enchaîne (*2 Rois* 25:7). Le texte ne dit pas si Ḥămūtal a vécu jusque-là.
 
@@ -25,11 +25,11 @@ Il se révolte contre [[Bavel|Bāvèl]] et il est pris. On tue ses fils devant l
 
 ## Voir aussi
 
-Sa maison : [[Yirmeyahu-de-Livnah|Yiřməyāhū]] son père.
+Sa maison : [[Yirmeyahu-de-Livnah|YiřməYāhū]] son père.
 
-Son **ʾīsh** : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Son **ʾīsh** : [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-Ses enfants : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
+Ses enfants : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]].
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Ses enfants : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] et [[Tsidqi
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

@@ -13,13 +13,13 @@
 
 ## Two names that follow each other
 
-Ḥānān is the sixth of the eleven sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). The next name is that of his brother [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]. It is almost the same one: only *Yāh*, the short form of **YHWH**, has been added. The second says who bends toward someone; the first lets it be guessed. The chapter ends with [[Ḥanan-fils-d-ʾAtsel|another Ḥānān]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:38).
+Ḥānān is the sixth of the eleven sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). The next name is that of his brother [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]. It is almost the same one: only *Yāh*, the short form of **YHWH**, has been added. The second says who bends toward someone; the first lets it be guessed. The chapter ends with [[Ḥanan-fils-d-ʾAtsel|another Ḥānān]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:38).
 
 ## See also
 
 House: [[Shashaq|Shāshāq]], the father.
 
-Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] and [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## The same name
 
@@ -27,10 +27,10 @@ Nine other people bear it.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancestor of temple servants]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, father-in-law of Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, child of Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, son of ʾĀtsél]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, son of Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, who explains the tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, who signs before ʿĀnān]]
@@ -46,3 +46,5 @@ Nine other people bear it.
 — · חָנָן
 
 Several people bear this name; the number 2605 belongs to all of them.
+
+Nature : personne

@@ -41,3 +41,5 @@ Otras tres personas lo llevan.
 — · בַּעֲנָה
 
 Varias personas llevan este nombre; el número 1196 es el de todas ellas.
+
+Nature : personne

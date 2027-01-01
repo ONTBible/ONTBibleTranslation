@@ -27,3 +27,5 @@
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

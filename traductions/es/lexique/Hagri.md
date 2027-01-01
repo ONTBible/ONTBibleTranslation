@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Hagřī* / הַגְרִי) es ante todo el nombre de un pueblo. En plural se dice los Hagřīʾīm. El nombre recuerda al de [[Hagar|Hāgāř]], la madre de [[Yishmaʿeʾl|Yishmāʿéʾl]]. No se sabe si viene de él.
+(*Hagřī* / הַגְרִי) es ante todo el nombre de un pueblo. En plural se dice los Hagřīʾīm. El nombre recuerda al de [[Hagar|Hāgāř]], la madre de [[Yishmaʿeʾl|YishmāʿÉʾl]]. No se sabe si viene de él.
 
 ## Tiendas al oriente
 
@@ -19,7 +19,7 @@ Otro relato describe la batalla. En pleno combate, los hombres de [[Reʾuven|Ř�
 
 ## Enemigos, luego al servicio de Dāwid
 
-Un salmo coloca a los Hagřīm entre los pueblos aliados contra [[Yisraʾel|Yisřāʾél]] (*Salmos* 83:7 (83:6)). Y sin embargo, [[Yaziz|Yāzīz]] el Hagřī guarda las ovejas del rey [[Dawid|Dāwid]] (*1 Crónicas* 27:31). ¿Quién podía hacerlo mejor que un hombre de ese pueblo?
+Un salmo coloca a los Hagřīm entre los pueblos aliados contra [[Yisraʾel|YisřāʾÉl]] (*Salmos* 83:7 (83:6)). Y sin embargo, [[Yaziz|Yāzīz]] el Hagřī guarda las ovejas del rey [[Dawid|Dāwid]] (*1 Crónicas* 27:31). ¿Quién podía hacerlo mejor que un hombre de ese pueblo?
 
 Por último, de un combatiente de [[Dawid|Dāwid]], [[Mivḥar|Mivḥāř]], se dice que es «*hijo de Hagřī*» (*1 Crónicas* 11:38). ¿Es el nombre de su padre, o el de su pueblo? Las dos cosas son posibles.
 
@@ -35,3 +35,5 @@ Su hijo: [[Mivḥar|Mivḥāř]].
 ## Source
 
 1905 · הַגְרִי
+
+Nature : personne · peuple

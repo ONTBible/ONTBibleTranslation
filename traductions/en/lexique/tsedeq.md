@@ -34,7 +34,7 @@ The judge is held to the same rule as the merchant: “*It is with **tsèdèq** 
 
 The word often goes along with **mishpāt**, the judge's decision: thirty verses have them together. See how they fit. The judges give “*a* **mishpāt** *of* **tsèdèq**” (*Deuteronomy* 16:18). The next verse warns that the **mishpāt** can tilt: “*you will not make the* **mishpāt** *tilt*” (16:19). And a psalm waits for it to swing back: “*the* **mishpāt** *will come back all the way to* **tsèdèq**” (*Psalms* 94:15). ==**tsèdèq** is the measure, and **mishpāt** is the decision you weigh with it.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] looks at [[Yerushalayim|Yəřūshālayim]] and remembers: “*There **tsèdèq** used to spend the night, and now murderers!*” (*Isaiah* 1:21) He speaks of it as of someone who lived there and has moved out. One day, he says, the city will again be called “*city of* **tsèdèq**” (*Isaiah* 1:26).
+[[Yeshaʿyahu|YəshaʿYāhū]] looks at [[Yerushalayim|Yəřūshālayim]] and remembers: “*There **tsèdèq** used to spend the night, and now murderers!*” (*Isaiah* 1:21) He speaks of it as of someone who lived there and has moved out. One day, he says, the city will again be called “*city of* **tsèdèq**” (*Isaiah* 1:26).
 
 ## A king who bears this name
 

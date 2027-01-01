@@ -51,3 +51,5 @@ Un de ceux qui y rejoignent [[Dawid|Dāwid]] : [[Berakhah-archer-de-Binyamin|Bə
 ## Source
 
 6860 · צִקְלַג
+
+Nature : lieu

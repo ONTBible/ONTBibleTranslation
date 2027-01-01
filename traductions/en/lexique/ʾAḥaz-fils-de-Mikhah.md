@@ -46,3 +46,5 @@ One other person bears it.
 — · אָחָז
 
 Several people bear this name; the number 271 belongs to all of them.
+
+Nature : personne

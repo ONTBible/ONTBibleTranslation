@@ -1,4 +1,4 @@
-# Tsəfanyāh（策法恩雅¯°），Kūshī（库¯席¯）的儿子
+# TsəfanYāh（策法恩雅¯°），Kūshī（库¯席¯）的儿子
 
 ## 读音
 
@@ -11,13 +11,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Tsəfanyāh* / צְפַנְיָה）（策法恩雅¯°）——*tsāfan*（צָפַן）加上 *Yāh*。*Tsāfan* 就是==把想留住的东西藏起来==，放到安全的地方。[[Moshèh]]（摩榭°）的母亲把儿子 *tsāfan* 了三个月，不让他落进死亡手里（*出埃及记* 2:2）。诗篇也说：“*我把你的话藏在我的* **lév**（莱弗）*里*”（*诗篇* 119:11）。所以这个名字说的是==**YHWH** 收藏起来了==。
+（*TsəfanYāh* / צְפַנְיָה）（策法恩雅¯°）——*tsāfan*（צָפַן）加上 *Yāh*。*Tsāfan* 就是==把想留住的东西藏起来==，放到安全的地方。[[Moshèh]]（摩榭°）的母亲把儿子 *tsāfan* 了三个月，不让他落进死亡手里（*出埃及记* 2:2）。诗篇也说：“*我把你的话藏在我的* **lév**（莱弗）*里*”（*诗篇* 119:11）。所以这个名字说的是==**YHWH** 收藏起来了==。
 
 词典把 *tsāfōn*（察¯福¯恩），北方，也归在同一个词根下，也许那是==被遮住的一边==，暗的一边。在一些古老的希伯来印章上也找到了这个名字。腓尼基语里有一个一模一样的，只是 *Yāh* 的位置上换成了 [[Baʿal]]（巴亚勒）：“[[Baʿal]]（巴亚勒）收藏起来了”。
 
 ## 经书里怎么写
 
-他说话是==在王 [[Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的时代==。在所有留下书卷的 **nəvīʾīm**（讷维¯以¯姆）里，他那卷书的第一节给出的==家谱最长==——四代：[[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）的儿子，[[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）是 [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]（葛达勒雅¯°）的儿子，[[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]（葛达勒雅¯°）是 [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（阿˘玛尔雅¯°）的儿子，[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]]（阿˘玛尔雅¯°）是 [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]（希兹季伊雅¯°）的儿子（*西番雅书* 1:1）。最后这个名字，和一位王同名。==文本没有说就是那位王。==家谱追溯得这么远，叫人往这边想，因为别人的都只写到父亲，或者祖父。但是有一处沉默对它不利：同一节里，[[Yoʾshiyyāhū]]（约′席伊雅¯胡¯）后面写了“[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）*的王*”，[[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]]（希兹季伊雅¯°）后面什么也没写。
+他说话是==在王 [[YoʾshiYYāhū]]（约′席伊雅¯胡¯）的时代==。在所有留下书卷的 **nəvīʾīm**（讷维¯以¯姆）里，他那卷书的第一节给出的==家谱最长==——四代：[[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）的儿子，[[Kushi-fils-de-Gedalyah|Kūshī]]（库¯席¯）是 [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]]（葛达勒雅¯°）的儿子，[[Gedalyah-fils-d-ʾAmaryah|GədalYāh]]（葛达勒雅¯°）是 [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]]（阿˘玛尔雅¯°）的儿子，[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]]（阿˘玛尔雅¯°）是 [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]]（希兹季伊雅¯°）的儿子（*西番雅书* 1:1）。最后这个名字，和一位王同名。==文本没有说就是那位王。==家谱追溯得这么远，叫人往这边想，因为别人的都只写到父亲，或者祖父。但是有一处沉默对它不利：同一节里，[[YoʾshiYYāhū]]（约′席伊雅¯胡¯）后面写了“[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）*的王*”，[[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]]（希兹季伊雅¯°）后面什么也没写。
 
 ### YHWH 的日子
 
@@ -39,15 +39,15 @@
 
 ## 另一个叫这个名字的人
 
-[[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]]（玛亚˘塞雅¯°）的儿子 [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°），王 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）时代==排第二的 **kohén**（科亥恩）==。王通过他去问 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯；*耶利米书* 21:1；37:3）；有人从 [[Bāvèl]]（巴¯苇勒）写信告 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯），也是他把信念给本人听（*耶利米书* 29:29）。城陷落以后，[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）在 [[Rivlah|Řivlāh]]（哩弗拉¯°）把他处死（*耶利米书* 52:24-27）。==这是另一个人，生活在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）最后一位王的时代。==
+[[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh]]（玛亚˘塞雅¯°）的儿子 [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（策法恩雅¯°），王 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）时代==排第二的 **kohén**（科亥恩）==。王通过他去问 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯；*耶利米书* 21:1；37:3）；有人从 [[Bāvèl]]（巴¯苇勒）写信告 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯），也是他把信念给本人听（*耶利米书* 29:29）。城陷落以后，[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）在 [[Rivlah|Řivlāh]]（哩弗拉¯°）把他处死（*耶利米书* 52:24-27）。==这是另一个人，生活在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）最后一位王的时代。==
 
 ## 以他的名字命名的书
 
-*Tsəfanyāh*（策法恩雅¯°），在 **Nəvīʾīm**（讷维¯以¯姆）里，属于那十二卷。
+*TsəfanYāh*（策法恩雅¯°），在 **Nəvīʾīm**（讷维¯以¯姆）里，属于那十二卷。
 
 ## 另见
 
-他那个时代的王：[[Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
+他那个时代的王：[[YoʾshiYYāhū]]（约′席伊雅¯胡¯）。
 
 他向弯下腰的人宣告的：**ʿănāwāh**（亚˘纳¯娃¯°）、**ʿānāw**（亚¯纳¯邬）、**ʿānī**（亚¯尼¯），还有 **séthèř**（塞噻尔）。
 
@@ -57,12 +57,12 @@
 
 另有两个人也叫这个名字。
 
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh（策法恩雅¯°），Maʿăséyāh（玛亚˘塞雅¯°）的儿子]]
-- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh（策法恩雅¯°），Yoʾshiyyāh（约′席伊雅¯°）的父亲]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh（策法恩雅¯°），MaʿăséYāh（玛亚˘塞雅¯°）的儿子]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh（策法恩雅¯°），YoʾshiYYāh（约′席伊雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现十次：一次是这位 **nāvīʾ**（纳¯维¯′），其余多半是 Yiřməyāhū（易尔默雅¯胡¯）时代的那位 **kohén**（科亥恩）。**nəvīʾīm**（讷维¯以¯姆）其他各卷的头几节，也拿来作了比较。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现十次：一次是这位 **nāvīʾ**（纳¯维¯′），其余多半是 YiřməYāhū（易尔默雅¯胡¯）时代的那位 **kohén**（科亥恩）。**nəvīʾīm**（讷维¯以¯姆）其他各卷的头几节，也拿来作了比较。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 צְפַנְיָה 条：“**YHWH** 存放好了”，以及希伯来印章和腓尼基名字。词根 צפן 下：藏，存放，还有 *tsāfōn*（察¯福¯恩），北方。
 
 ## Formes
@@ -74,3 +74,5 @@ Tsefanyahu
 — · צְפַנְיָה
 
 叫这个名字的不止一个人；编号 6846 是他们共用的。
+
+Nature : personne

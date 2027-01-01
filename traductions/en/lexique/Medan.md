@@ -21,7 +21,7 @@ The story of [[Yosef-fils-de-Yaʿaqov|Yōséf]] brings them closer still. Those 
 
 Parents: [[ʾAvraham|ʾAvřāhām]], the father, and [[Qeturah|Qətūřāh]], the mother.
 
-Brothers: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] and [[Shuaḥ|Shūaḥ]].
+Brothers: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] and [[Shuaḥ|Shūaḥ]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zi
 ## Source
 
 4091 · מְדָן
+
+Nature : personne · peuple

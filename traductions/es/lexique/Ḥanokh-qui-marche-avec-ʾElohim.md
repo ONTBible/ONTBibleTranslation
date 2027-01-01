@@ -25,7 +25,7 @@ Luego llega el séptimo desde el **ʾĀdām**, y un verbo rompe el ritmo. Él *i
 
 Camina así trescientos años. Al final, el texto rechaza su propio estribillo. No escribe *wa-yāmoth*, murió. Escribe ==ya no estaba== — (*wə-ʾénènnū* / וְאֵינֶנּוּ), palabra por palabra *y él no está ahí* — porque **ʾĔlohīm** lo había tomado (Génesis 5:24). El verbo es *lāqaḥ* (*lāqaḥ* / לָקַח), tomar, llevarse.
 
-El texto no dice ni dónde ni cómo. En esta lista, ==es el único de quien no se dice que murió==. Solo otro hombre será tomado así: [[ʾEliyyahu|ʾÉliyyāhū]], con el mismo verbo (2 Reyes 2:3), y sube en la tempestad (2 Reyes 2:11).
+El texto no dice ni dónde ni cómo. En esta lista, ==es el único de quien no se dice que murió==. Solo otro hombre será tomado así: [[ʾEliyyahu|ʾÉliYYāhū]], con el mismo verbo (2 Reyes 2:3), y sube en la tempestad (2 Reyes 2:11).
 
 ## El escriba de los sueños
 
@@ -86,3 +86,5 @@ Otras tres personas lo llevan.
 G1802 · Ἑνώχ
 
 Los diccionarios dan un solo número a este nombre, 2585, y cuatro hombres llevan este nombre en el *Génesis*. El número es el de todos ellos.
+
+Nature : personne

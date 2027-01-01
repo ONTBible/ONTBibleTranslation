@@ -26,3 +26,5 @@ Sie und ihr Haus empfangen die **təvīlāh**, das Untertauchen. ==Dann zwingt s
 G3070 · Λυδία
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λυδία.
+
+Nature : personne

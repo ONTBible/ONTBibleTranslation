@@ -19,7 +19,7 @@ Sākhāř is one of the eight sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chr
 
 House: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], the father.
 
-Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
+Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] and [[Peʿulletay|Pəʿulləthay]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de
 — · שָׂכָר
 
 The number 7940 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

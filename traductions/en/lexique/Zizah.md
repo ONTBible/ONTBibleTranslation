@@ -29,3 +29,5 @@ Brothers: [[Yaḥat-fils-de-Shimʿi|Yaḥath]], [[Yeʿush-fils-de-Shimʿi|Yəʿ�
 ## Source
 
 2125 · זִיזָה
+
+Nature : personne

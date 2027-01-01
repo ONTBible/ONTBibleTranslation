@@ -16,7 +16,7 @@ Two men are following [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He turns around and as
 
 ### Who says it, and to whom
 
-Eight of the fifteen uses are in *John*. Disciples say it, and so does [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: “Rabbi, *you are the son* of **ʾĔlohīm**” (*John* 1:49). Once, it goes to someone other than [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: the disciples of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immerses, call their master by it (*John* 3:26).
+Eight of the fifteen uses are in *John*. Disciples say it, and so does [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: “Rabbi, *you are the son* of **ʾĔlohīm**” (*John* 1:49). Once, it goes to someone other than [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: the disciples of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immerses, call their master by it (*John* 3:26).
 
 In *Matthew*, only one man says it to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who hands him over. He says it at the table (*Matthew* 26:25), then at the moment of the kiss: “*Rejoice,* rabbi” (*Matthew* 26:49).
 

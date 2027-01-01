@@ -26,13 +26,13 @@ Luego sube a la azotea y habla.
 
 *Sé que **YHWH** les ha dado el país.* Ha oído lo que pasó en el mar de los Juncos, y lo que les ocurrió a los dos reyes del [[ʾĔmořī]], [[Siḥon|Sīḥōn]] y [[ʿŌg]]. *Nuestro **lév** se ha derretido*, dice. Y concluye: «porque **YHWH**, el **ʾĔlohīm** de ustedes, él es **ʾĔlohīm** en los **shāmayim** arriba y sobre la **ʾèřèts** abajo». ==Es la fórmula misma que *Deuteronomio* 4:39 pone en boca de [[Moshèh]]==, pronunciada aquí por una mujer del país que vienen a tomar.
 
-Y pide ==lo que ella ha dado==: *he actuado con ustedes con **ḥèsèd**; actúen, también ustedes, con **ḥèsèd** con la casa de mi padre*. Una *zōnāh* de [[Kenaʿan|Kənaʿan]] habla a los enviados de [[Yisřāʾél]] ==en la lengua de la **bəřīth**==.
+Y pide ==lo que ella ha dado==: *he actuado con ustedes con **ḥèsèd**; actúen, también ustedes, con **ḥèsèd** con la casa de mi padre*. Una *zōnāh* de [[Kenaʿan|Kənaʿan]] habla a los enviados de [[YisřāʾÉl]] ==en la lengua de la **bəřīth**==.
 
 ### El cordón
 
 Los hace bajar por la ventana, con una cuerda, a lo largo de la muralla. Ellos le dejan una señal: *tiqwath ḥūt ha-shānī* (*tiqwath ḥūt ha-shānī* / תִּקְוַת חוּט הַשָּׁנִי), ==este cordón de hilo escarlata==, que debe atar a la ventana. La palabra del cordón, *tiqwāh*, es en otros lugares la de ==la espera que se tiende hacia lo que viene==.
 
-Cuando la ciudad cae, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la hace salir con toda la casa de su padre. «Ella vive en medio de [[Yisřāʾél]] hasta el día de hoy», dice el texto, porque escondió ==a los **malʾākhīm**== — la palabra designa aquí a unos enviados humanos, los que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había mandado.
+Cuando la ciudad cae, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la hace salir con toda la casa de su padre. «Ella vive en medio de [[YisřāʾÉl]] hasta el día de hoy», dice el texto, porque escondió ==a los **malʾākhīm**== — la palabra designa aquí a unos enviados humanos, los que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había mandado.
 
 ## Lo que las Bəsōřōth y las ʾIggəřōth hacen de ella
 
@@ -52,7 +52,7 @@ Las dos formas acaban en *b*. El hebreo escribe con la misma letra la *b* y la *
 
 ## Ver también
 
-La ciudad: [[Yeriḥo|Yəřīḥō]]. El que le perdona la vida: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Su hijo según *Mattithyāhū*: [[Boʿaz]].
+La ciudad: [[Yeriḥo|Yəřīḥō]]. El que le perdona la vida: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Su hijo según *MattithYāhū*: [[Boʿaz]].
 
 No hay que confundirla con *řahav*, el monstruo de las aguas, con una he.
 
@@ -71,3 +71,5 @@ G4460 · Ῥαάβ
 G4477 · Ῥαχάβ
 
 El monstruo de las aguas es otra palabra, y los diccionarios lo numeran aparte (7294, y 7293 en *ʾIyyōv* y en *Isaías* 30:7): una he, no una het.
+
+Nature : personne

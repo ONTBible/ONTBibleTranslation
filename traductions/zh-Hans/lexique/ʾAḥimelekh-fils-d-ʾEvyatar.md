@@ -16,7 +16,7 @@
 
 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）和 ʾĂḥīmèlèkh（阿˘希¯麦列赫）是 [[Dawid|Dāwid]]（达¯威德）的 **kohănīm**（科哈˘尼¯姆），在圣所供职（*撒母耳记下* 8:17）。两人都是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代，但出自他两个不同的儿子：[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）出自 [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔），ʾĂḥīmèlèkh（阿˘希¯麦列赫）出自 [[ʾItamar|ʾĪthāmāř]]（以¯撒¯玛¯尔；*历代志上* 24:3）。
 
-他们一起帮 [[Dawid|Dāwid]]（达¯威德）给各家族分派职务。两边都一样，由抽签决定。文士 [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]]（舍玛鄂雅¯°）当着他们的面写下名字（*历代志上* 24:6）。
+他们一起帮 [[Dawid|Dāwid]]（达¯威德）给各家族分派职务。两边都一样，由抽签决定。文士 [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]]（舍玛鄂雅¯°）当着他们的面写下名字（*历代志上* 24:6）。
 
 ## 父亲和儿子
 
@@ -48,3 +48,5 @@
 — · אֲחִימֶלֶךְ
 
 叫这个名字的不止一个人；编号 288 是他们共用的。
+
+Nature : personne

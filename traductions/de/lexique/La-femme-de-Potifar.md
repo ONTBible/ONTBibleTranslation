@@ -33,3 +33,5 @@ Sie taucht nicht wieder auf. Man weiß nicht, ob ihr Mann ihr bis zum Ende gegla
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

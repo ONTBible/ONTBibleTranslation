@@ -1,4 +1,4 @@
-# Ḥannīʾél, Sohn von ʾÉfod
+# ḤannīʾÉl, Sohn von ʾÉfod
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Ḥannīʾél* / חַנִּיאֵל). Der Name bedeutet „Gunst von **ʾÉl**“, Gunst Gottes.
+(*ḤannīʾÉl* / חַנִּיאֵל). Der Name bedeutet „Gunst von **ʾÉl**“, Gunst Gottes.
 
 ## Für die Hälfte eines Stammes
 
-Ḥannīʾél ist das Oberhaupt, das aus [[Menashsheh|Mənashshèh]] ausgewählt wird, um [[Kenaʿan|Kənaʿan]] zu verteilen (*Numeri* 34:23). Seine Lage ist etwas besonders: Die Hälfte seines Stammes hat ihr Land schon, auf der anderen Seite des [[Yarden|Yařdén]] (*Numeri* 34:14).
+ḤannīʾÉl ist das Oberhaupt, das aus [[Menashsheh|Mənashshèh]] ausgewählt wird, um [[Kenaʿan|Kənaʿan]] zu verteilen (*Numeri* 34:23). Seine Lage ist etwas besonders: Die Hälfte seines Stammes hat ihr Land schon, auf der anderen Seite des [[Yarden|Yařdén]] (*Numeri* 34:14).
 
 Er vertritt also die andere Hälfte. Bei eben dieser Verteilung werden fünf Schwestern aus seinem Stamm, die Töchter von [[Tselofḥad|Tsəlofḥād]], ihren Teil einfordern (*Josua* 17:4).
 
@@ -26,7 +26,7 @@ Das Haus: [[ʾEfod-pere-de-Ḥanniʾel|ʾÉfod]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, Sohn von ʿUllāʾ]]
+- [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl, Sohn von ʿUllāʾ]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · חַנִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 2592 gehört ihnen allen.
+
+Nature : personne

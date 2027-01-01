@@ -1,4 +1,4 @@
-# Nəthanʾél, Oberhaupt unter Yəhōshāfāt
+# NəthanʾÉl, Oberhaupt unter Yəhōshāfāt
 
 ## Aussprache
 
@@ -11,26 +11,26 @@
 
 ## Der **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) bedeutet „**ʾÉl** hat gegeben“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*NəthanʾÉl* / נְתַנְאֵל) bedeutet „**ʾÉl** hat gegeben“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Von Stadt zu Stadt
 
-Nəthanʾél ist einer der fünf **sāřīm**, der Verantwortlichen, die der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] auswählt, um das Volk zu lehren (*2. Chronik* 17:7). Sie lassen die Leute nicht in die Hauptstadt kommen. Sie selbst machen sich auf den Weg: „*Sie zogen durch alle Städte von [[Yehudah|Yəhūdāh]]*“ (*2. Chronik* 17:9). Nəthanʾél ist der vierte in der Liste. Seine Familie und seine Stadt sind nicht angegeben.
+NəthanʾÉl ist einer der fünf **sāřīm**, der Verantwortlichen, die der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] auswählt, um das Volk zu lehren (*2. Chronik* 17:7). Sie lassen die Leute nicht in die Hauptstadt kommen. Sie selbst machen sich auf den Weg: „*Sie zogen durch alle Städte von [[Yehudah|Yəhūdāh]]*“ (*2. Chronik* 17:9). NəthanʾÉl ist der vierte in der Liste. Seine Familie und seine Stadt sind nicht angegeben.
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél von Kana in Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél aus der zweiten Familie von Yədaʿyāh]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, Sohn von Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, Sohn von Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, Sohn von ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, Bruder von Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén aus der Familie von Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén mit der Trompete]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, Musiker beim Fest der Mauer]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, Vater des Schreibers Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Kana in Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl aus der zweiten Familie von YədaʿYāh]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, Sohn von Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, Sohn von Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, Sohn von ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, Bruder von KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén aus der Familie von Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén mit der Trompete]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, Musiker beim Fest der Mauer]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, Vater des Schreibers ShəmaʿYāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Zehn weitere Personen tragen ihn.
 — · נְתַנְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5417 gehört ihnen allen.
+
+Nature : personne

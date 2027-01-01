@@ -30,3 +30,5 @@ Sa maison : [[Naḥash-pere-de-Shovi|Nāḥāsh]] son père.
 ## Source
 
 7629 · שֹׁבִי
+
+Nature : personne

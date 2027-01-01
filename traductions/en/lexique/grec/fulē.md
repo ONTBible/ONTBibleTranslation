@@ -10,7 +10,7 @@
 
 ### People of one stock
 
-[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] is very old. *Luke* introduces her by her father and by her tribe: daughter of [[Penuʾel|Pənūʾél]], “*of the* fulēs *of* [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]” (*Luke* 2:36). The (*fulē* / φυλή) is the tribe, a group held together by blood or by place. The word is connected with *fuō*, “to grow”. Among the Greeks, a whole city was divided into *fulai*, each with its own representatives and its own soldiers.
+[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] is very old. *Luke* introduces her by her father and by her tribe: daughter of [[Penuʾel|PənūʾÉl]], “*of the* fulēs *of* [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]” (*Luke* 2:36). The (*fulē* / φυλή) is the tribe, a group held together by blood or by place. The word is connected with *fuō*, “to grow”. Among the Greeks, a whole city was divided into *fulai*, each with its own representatives and its own soldiers.
 
 ### A staff, in Hebrew
 
@@ -20,7 +20,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, used *fulē* mainly f
 
 ### All the tribes of the earth
 
-*Revelation* has 21 of the 31 uses. In chapter 7, it names twelve tribes of [[Yisraʾel|Yisřāʾél]], one by one. Then the word widens. A song tells the lamb that he has redeemed people “*from every* fulēs *and language and people and* **gōy**” (*Revelation* 5:9).
+*Revelation* has 21 of the 31 uses. In chapter 7, it names twelve tribes of [[Yisraʾel|YisřāʾÉl]], one by one. Then the word widens. A song tells the lamb that he has redeemed people “*from every* fulēs *and language and people and* **gōy**” (*Revelation* 5:9).
 
 ## How we know this
 

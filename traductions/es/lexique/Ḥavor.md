@@ -14,7 +14,7 @@
 
 ## El río de los deportados
 
-En el año nueve de [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], el rey de [[ʾAssur|ʾAshshūř]] toma [[Shomron|Shoməřōn]]. Se lleva a [[Yisraʾel|Yisřāʾél]] lejos de su tierra y lo instala «*en [[Ḥalaḥ|Ḥălaḥ]], y junto al Ḥāvōř, el río de [[Gozan|Gōzān]], y en las ciudades de [[Madai|Māday]]*» (*2 Reyes* 17:6). La misma frase vuelve en el capítulo siguiente (18:11).
+En el año nueve de [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], el rey de [[ʾAssur|ʾAshshūř]] toma [[Shomron|Shoməřōn]]. Se lleva a [[Yisraʾel|YisřāʾÉl]] lejos de su tierra y lo instala «*en [[Ḥalaḥ|Ḥălaḥ]], y junto al Ḥāvōř, el río de [[Gozan|Gōzān]], y en las ciudades de [[Madai|Māday]]*» (*2 Reyes* 17:6). La misma frase vuelve en el capítulo siguiente (18:11).
 
 Otros estaban ya allí. Un rey anterior, [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], había tomado las tribus del otro lado del [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] y la mitad de [[Menashsheh|Mənashshèh]]. Las había llevado al mismo río (*1 Crónicas* 5:26). ==Allí siguen «*hasta el día de hoy*»==, dice el libro.
 
@@ -32,3 +32,5 @@ Es el Jabur. Nace en la Turquía de hoy, baja hacia el mediodía a través de Si
 ## Source
 
 2249 · חָבוֹר
+
+Nature : lieu

@@ -66,3 +66,5 @@
 ## Source
 
 2265 · חֲבַקּוּק
+
+Nature : personne

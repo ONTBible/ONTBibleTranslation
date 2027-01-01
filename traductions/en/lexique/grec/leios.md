@@ -10,7 +10,7 @@
 
 Your hand passes over it and nothing catches. A cloth without embroidery, a cheek without a beard, a calm sea, flat ground: all of these are (*leios* / λεῖος), smooth, even.
 
-*Luke* takes it up in a saying of [[Yeshaʿyahu|Yəshaʿyāhū]] about the road of **YHWH**: “*the rough roads will become* leias *roads*” (*Luke* 3:5). The Hebrew saw the landscape itself change: there the rugged places become a *biqʿāh*, a valley (*Isaiah* 40:4).
+*Luke* takes it up in a saying of [[Yeshaʿyahu|YəshaʿYāhū]] about the road of **YHWH**: “*the rough roads will become* leias *roads*” (*Luke* 3:5). The Hebrew saw the landscape itself change: there the rugged places become a *biqʿāh*, a valley (*Isaiah* 40:4).
 
 ## How we know this
 

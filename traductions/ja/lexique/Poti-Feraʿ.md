@@ -19,7 +19,7 @@ Pōtī-Fèřaʿ（ポーティー＝フェラʿァ）は**kohén**（コヘー�
 
 ## 二つの部族の祖父
 
-こうしてPōtī-Fèřaʿ（ポーティー＝フェラʿァ）は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）の義理の父になります。少し前まで牢にいたヘブライ人です。孫の[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）と[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）は、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の二つの部族に名を与えます（*創世記* 46:20）。
+こうしてPōtī-Fèřaʿ（ポーティー＝フェラʿァ）は、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）の義理の父になります。少し前まで牢にいたヘブライ人です。孫の[[Menashsheh-fils-de-Yosef|Mənashshèh]]（メ˘ナッシェ）と[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）は、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の二つの部族に名を与えます（*創世記* 46:20）。
 
 のちに飢えのため、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の人々は畑を[[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（パㇽʿオ）に売らなければならなくなります。けれども、この国の**kohănīm**（コハ˘ニーㇺ）は自分の畑を手放しません。[[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（パㇽʿオ）が食べ物を与えていたからです（*創世記* 47:22）。Pōtī-Fèřaʿ（ポーティー＝フェラʿァ）がまだ生きていたのかどうか、本文は語っていません。
 
@@ -36,3 +36,5 @@ Pōtī-Fèřaʿ（ポーティー＝フェラʿァ）は**kohén**（コヘー�
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

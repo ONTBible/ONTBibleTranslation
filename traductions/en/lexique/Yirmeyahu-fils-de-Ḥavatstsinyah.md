@@ -1,4 +1,4 @@
-# Yiřməyāhū, son of Ḥăvatstsinyāh
+# YiřməYāhū, son of Ḥăvatstsinyāh
 
 ## Pronunciation
 
@@ -11,28 +11,28 @@
 
 ## The **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) perhaps means “Yāhū unties”. *Yāhū* is a short form of **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ) perhaps means “Yāhū unties”. *Yāhū* is a short form of **YHWH**.
 
 ## The same name as the nāvīʾ
 
-The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], who tells the scene, goes to fetch “*Yaʾăzanyāh son of Yiřməyāhū, son of Ḥăvatstsinyāh*” (*Jeremiah* 35:3). This second Yiřməyāhū has nothing to do with him. He is from the clan of the Řékhāvīm, people who live in tents and do not drink wine.
+The **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], who tells the scene, goes to fetch “*YaʾăzanYāh son of YiřməYāhū, son of Ḥăvatstsinyāh*” (*Jeremiah* 35:3). This second YiřməYāhū has nothing to do with him. He is from the clan of the Řékhāvīm, people who live in tents and do not drink wine.
 
-It is his son [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] who is invited into the house of **YHWH**. Of the father, the text keeps only the name.
+It is his son [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] who is invited into the house of **YHWH**. Of the father, the text keeps only the name.
 
 ## See also
 
 House: [[Ḥavatstsinyah|Ḥăvatstsinyāh]], the father.
 
-Son: [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]].
+Son: [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū of Livnāh]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, archer of Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, tenth of the leaders of Gād]]
-- [[Yirmeyahu|Yiřməyāhū, son of Ḥilqiyyāhū]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū of Livnāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, archer of Binyāmin]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, tenth of the leaders of Gād]]
+- [[Yirmeyahu|YiřməYāhū, son of ḤilqiYYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · יִרְמְיָהוּ
 
 Several people bear this name; the number 3414 belongs to all of them.
+
+Nature : personne

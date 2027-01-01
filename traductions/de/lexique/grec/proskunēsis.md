@@ -12,7 +12,7 @@
 
 Der Körper geht bis auf den Boden, vor jemandem, der größer ist als man selbst. Diese Geste ist die (*proskunēsis* / προσκύνησις). Für Aristoteles war sie ein Brauch von Barbaren. „Anbetung“ nennt das Gefühl und verliert die Geste. Das verwandte Verb zeigt sie in dieser Erzählung: Die **malʾākhīm** „*fielen zu Boden und warfen sich nieder*“ (*Apokalypse des Mose*, Kapitel 27).
 
-Das Nomen kommt im letzten Satz. [[Mikhaʾel|Mīkhāʾél]] steigt wieder hinauf zu den **shāmayim** und lobt dabei: „*Ihm gebühren* **Kāvōd**, *Ehre und* proskunēsis“ (*Apokalypse des Mose*, Kapitel 43).
+Das Nomen kommt im letzten Satz. [[Mikhaʾel|MīkhāʾÉl]] steigt wieder hinauf zu den **shāmayim** und lobt dabei: „*Ihm gebühren* **Kāvōd**, *Ehre und* proskunēsis“ (*Apokalypse des Mose*, Kapitel 43).
 
 ## Woher wir das wissen
 

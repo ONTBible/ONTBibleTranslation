@@ -69,3 +69,5 @@ Otra persona lo lleva.
 — · הָרָן
 
 Varias personas llevan este nombre; el número 2039 es el de todas ellas.
+
+Nature : personne

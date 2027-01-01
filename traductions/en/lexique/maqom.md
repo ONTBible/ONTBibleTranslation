@@ -37,7 +37,7 @@ Long after the Hebrew Bible, the rabbis made the word a title of **YHWH**: *ha-M
 
 The Bible itself never calls him that. It even seems to say the opposite: “*look, **YHWH** is coming out of his* **māqōm**” (*Isaiah* 26:21). So the title is ==a reading==, made by men who had listened to the word for a long time.
 
-But it rests on something true. Through the mouth of [[Yirmeyahu|Yiřməyāhū]], **YHWH** asks: “*am I an **ʾĔlohīm** from near, and not an **ʾĔlohīm** from far away?*” (*Jeremiah* 23:23). And he answers in the next verse: the **shāmayim** and the **ʾèřèts**, ==he fills them==.
+But it rests on something true. Through the mouth of [[Yirmeyahu|YiřməYāhū]], **YHWH** asks: “*am I an **ʾĔlohīm** from near, and not an **ʾĔlohīm** from far away?*” (*Jeremiah* 23:23). And he answers in the next verse: the **shāmayim** and the **ʾèřèts**, ==he fills them==.
 
 ## The Greek word
 

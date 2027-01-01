@@ -11,7 +11,7 @@
 
 Entre los griegos, la (*spongos* / σπόγγος) sirve para lavar las mesas, para el baño y para frotar los zapatos. Es la esponja, un objeto de todos los días. Nuestra palabra «esponjoso» es de la misma familia.
 
-En los relatos, solo sirve una vez, en el suplicio de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Algunos creen que llama a [[ʾEliyyahu|ʾÉliyyāhū]]. Uno de ellos corre a tomar «*una* spongon, *la llenó de vinagre, la puso alrededor de una caña, y le daba de beber*» (*Mateo* 27:48). *Marcos* cuenta la misma carrera (*Marcos* 15:36).
+En los relatos, solo sirve una vez, en el suplicio de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Algunos creen que llama a [[ʾEliyyahu|ʾÉliYYāhū]]. Uno de ellos corre a tomar «*una* spongon, *la llenó de vinagre, la puso alrededor de una caña, y le daba de beber*» (*Mateo* 27:48). *Marcos* cuenta la misma carrera (*Marcos* 15:36).
 
 *Juan* lo cuenta de otro modo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de decir: «*Tengo sed*» (*Juan* 19:28). Hay allí puesta una vasija llena de vinagre. La esponja se pone esta vez sobre hisopo, y ellos «*la acercaron a su boca*» (*Juan* 19:29).
 

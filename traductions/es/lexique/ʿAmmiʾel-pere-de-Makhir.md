@@ -1,4 +1,4 @@
-# ʿAmmīʾél, padre de Mākhīř
+# ʿAmmīʾÉl, padre de Mākhīř
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל). El nombre significa «**ʾÉl** es mi pariente»: **ʾÉl** es un nombre de Dios, y el principio habla de la familia, de los allegados.
+(*ʿAmmīʾÉl* / עַמִּיאֵל). El nombre significa «**ʾÉl** es mi pariente»: **ʾÉl** es un nombre de Dios, y el principio habla de la familia, de los allegados.
 
 ## Una casa en Lō Dəvāř
 
-A ʿAmmīʾél se lo conoce por su hijo, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Cada vez que este hijo aparece, lo presentan de la misma manera: «[[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]*, hijo de ʿAmmīʾél*», de [[Lo-Devar|Lō Dəvāř]] (*2 Samuel* 9:4-5).
+A ʿAmmīʾÉl se lo conoce por su hijo, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Cada vez que este hijo aparece, lo presentan de la misma manera: «[[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]*, hijo de ʿAmmīʾÉl*», de [[Lo-Devar|Lō Dəvāř]] (*2 Samuel* 9:4-5).
 
-En esa casa vive escondido el nieto de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Mefivoshet|Məfīvoshèth]], cuando [[Dawid|Dāwid]] manda buscarlo. El texto no dice si ʿAmmīʾél vivía todavía cuando su hijo le abrió la puerta al joven.
+En esa casa vive escondido el nieto de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Mefivoshet|Məfīvoshèth]], cuando [[Dawid|Dāwid]] manda buscarlo. El texto no dice si ʿAmmīʾÉl vivía todavía cuando su hijo le abrió la puerta al joven.
 
 ## Un nombre que llevan otros
 
 Su nombre vuelve una última vez cuando [[Dawid|Dāwid]], en fuga, recibe comida. [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]] es uno de los tres hombres que lo ayudan (*2 Samuel* 17:27).
 
-Otro versículo habla de un ʿAmmīʾél, padre de [[Bat-Shevaʿ|Bath-Shūaʿ]], una **ʾishshāh** de [[Dawid|Dāwid]] (*1 Crónicas* 3:5). Nada indica que sea el de [[Lo-Devar|Lō Dəvāř]]. *2 Samuel* 11:3 llama, por cierto, [[ʾEliʿam-pere-de-Bat-Shevaʿ|ʾĔlīʿām]] a ese padre.
+Otro versículo habla de un ʿAmmīʾÉl, padre de [[Bat-Shevaʿ|Bath-Shūaʿ]], una **ʾishshāh** de [[Dawid|Dāwid]] (*1 Crónicas* 3:5). Nada indica que sea el de [[Lo-Devar|Lō Dəvāř]]. *2 Samuel* 11:3 llama, por cierto, [[ʾEliʿam-pere-de-Bat-Shevaʿ|ʾĔlīʿām]] a ese padre.
 
 ## Ver también
 
@@ -32,8 +32,8 @@ Su hijo: [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]].
 
 Otras dos personas lo llevan.
 
-- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél, hijo de Gəmallī]]
-- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél, hijo de ʿOvéd ʾĔdōm]]
+- [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾÉl, hijo de Gəmallī]]
+- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl, hijo de ʿOvéd ʾĔdōm]]
 
 ## Cómo lo sabemos
 
@@ -46,3 +46,5 @@ Otras dos personas lo llevan.
 — · עַמִּיאֵל
 
 Varias personas llevan este nombre; el número 5988 es el de todas ellas.
+
+Nature : personne

@@ -52,7 +52,7 @@ A lost book bore their two names. The *Shepherd* of Hermas, a Greek writing of t
 
 The one from whom **YHWH** takes the **řūaḥ**: [[Moshèh]]. The one who worries: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nūn]].
 
-The one who announces the wish fulfilled: [[Yōʾél]].
+The one who announces the wish fulfilled: [[YōʾÉl]].
 
 **nāvīʾ** and **řūaḥ**, for what rests on them.
 
@@ -67,3 +67,5 @@ The one who announces the wish fulfilled: [[Yōʾél]].
 ## Source
 
 419 · אֶלְדָּד
+
+Nature : personne

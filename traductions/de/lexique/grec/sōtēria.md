@@ -15,9 +15,9 @@ Das Schiff ist im Sturm. Seit vierzehn Tagen wartet man, ohne zu essen. [[Shaʾu
 
 ### Im Hebräischen ein Sieg
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dieses Wort für mehrere Namen aus einer einzigen Familie: (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) an 36 von 89 verglichenen Stellen, *təshūʿāh* 27-mal, *yéshaʿ* 12-mal. Diese Wörter sagt man auch von einer Schlacht. Das Volk verteidigt [[Yehonatan|Yəhōnāthān]] vor seinem Vater: Er ist es, „*der diese große* yəshūʿāh *in* [[Yisraʾel|Yisřāʾél]] *vollbracht hat*“ (*1. Samuel* 14:45).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dieses Wort für mehrere Namen aus einer einzigen Familie: (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) an 36 von 89 verglichenen Stellen, *təshūʿāh* 27-mal, *yéshaʿ* 12-mal. Diese Wörter sagt man auch von einer Schlacht. Das Volk verteidigt [[Yehonatan|Yəhōnāthān]] vor seinem Vater: Er ist es, „*der diese große* yəshūʿāh *in* [[Yisraʾel|YisřāʾÉl]] *vollbracht hat*“ (*1. Samuel* 14:45).
 
-So spricht auch noch [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] nach der Geburt seines Sohnes, von einer „sōtēria *vor unseren Feinden und aus der Hand aller, die uns hassen*“ (*Lukas* 1:71).
+So spricht auch noch [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] nach der Geburt seines Sohnes, von einer „sōtēria *vor unseren Feinden und aus der Hand aller, die uns hassen*“ (*Lukas* 1:71).
 
 ### Was „Heil“ vergessen lässt
 

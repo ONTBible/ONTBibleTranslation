@@ -12,7 +12,7 @@
 
 Le papyrus pousse en [[Mitsrayim|Mitsřayim]]. De ses fibres on tire de quoi écrire. La plante, *bublos*, a donné son nom au livre : (*biblos* / βίβλος).
 
-Le mot est bien plus rare que son diminutif *biblion* : dix emplois contre trente-quatre. Abbott-Smith lui trouve un ton de respect. C'est « *le* biblos *de* [[Mosheh|Moshèh]] » (*Marc* 12:26), celui des paroles de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Luc* 3:4), celui des Psaumes (*Actes* 1:20). Mais à [[Efesos]], des gens qui pratiquaient la magie apportent leurs *bibloi* et les brûlent devant tout le monde (*Actes* 19:19). Le mot n'est donc pas réservé aux livres vénérés.
+Le mot est bien plus rare que son diminutif *biblion* : dix emplois contre trente-quatre. Abbott-Smith lui trouve un ton de respect. C'est « *le* biblos *de* [[Mosheh|Moshèh]] » (*Marc* 12:26), celui des paroles de [[Yeshaʿyahu|YəshaʿYāhū]] (*Luc* 3:4), celui des Psaumes (*Actes* 1:20). Mais à [[Efesos]], des gens qui pratiquaient la magie apportent leurs *bibloi* et les brûlent devant tout le monde (*Actes* 19:19). Le mot n'est donc pas réservé aux livres vénérés.
 
 ### Le premier mot de *Matthieu*
 

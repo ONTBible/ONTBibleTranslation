@@ -26,3 +26,5 @@ Timōn is the fifth of the seven men put in charge of feeding the widows of [[Ye
 G5096 · Τίμων
 
 This name comes to us only from the Greek of the New Testament: Τίμων.
+
+Nature : personne

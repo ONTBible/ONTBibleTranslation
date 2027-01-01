@@ -18,7 +18,7 @@ It also serves to tell the people apart from those who lead them. Some leaders w
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *laos* almost always stands for (*ʿam* / עַם | *laos* / λαός), the people: 1,495 times out of 1,548. **Gōy** becomes *laos* there only twelve times. So Greek has two drawers: *laos* for *ʿam*, *ethnos* for **gōy**.
 
-Usage gave weight to the difference. The *laos* is ordinarily [[Yisraʾel|Yisřāʾél]]; the *ethnē* are the others. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], with the child in his arms, speaks of a light “*for the unveiling of the* **gōyim**, *and* **kāvōd** *of your* laou [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:32). The border stays loose: the verse before says “*all the* laōn”, in the plural (*Luke* 2:31).
+Usage gave weight to the difference. The *laos* is ordinarily [[Yisraʾel|YisřāʾÉl]]; the *ethnē* are the others. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], with the child in his arms, speaks of a light “*for the unveiling of the* **gōyim**, *and* **kāvōd** *of your* laou [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:32). The border stays loose: the verse before says “*all the* laōn”, in the plural (*Luke* 2:31).
 
 ### “My people”
 

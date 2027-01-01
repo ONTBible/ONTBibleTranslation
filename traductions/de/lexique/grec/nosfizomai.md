@@ -10,7 +10,7 @@
 
 Ein Feld wird verkauft. Der Mann behält einen Teil des Geldes ein und bringt dann den Rest. Das Verb (*nosfizomai* / νοσφίζομαι) meint dieses Einbehalten: ==für sich auf die Seite schaffen==, unterschlagen. Es kommt von *nosfi*, „abseits, für sich“. Bei den alten griechischen Dichtern bedeutete es, sich von jemandem abzuwenden, ihn zu verlassen.
 
-Der Mann mit dem Feld heißt [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]]: „*Er* enosfisato *einen Teil des Preises, und seine Frau wusste es auch*“ (*Apostelgeschichte* 5:2). Der nächste Vers nimmt das Verb in der Frage von [[Kefaʾ|Kéfāʾ]] wieder auf. Dieser stellt dann klar, dass der Verkäufer über das Geld frei verfügen konnte. Er wirft ihm vor, gelogen zu haben.
+Der Mann mit dem Feld heißt [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: „*Er* enosfisato *einen Teil des Preises, und seine Frau wusste es auch*“ (*Apostelgeschichte* 5:2). Der nächste Vers nimmt das Verb in der Frage von [[Kefaʾ|Kéfāʾ]] wieder auf. Dieser stellt dann klar, dass der Verkäufer über das Geld frei verfügen konnte. Er wirft ihm vor, gelogen zu haben.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Verb in der Geschichte von [[ʿAkhan|ʿĀkhān]], der sich von dem genommen hatte, was **YHWH** geweiht war (*Josua* 7:1).
 

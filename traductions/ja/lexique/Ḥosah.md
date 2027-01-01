@@ -26,7 +26,7 @@
 
 ## あわせて読む
 
-子ども：[[Shimri-fils-de-Ḥosah|Shimřī]]（シㇺリー）、[[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）、[[Tevalyahu|Təvalyāhū]]（テ˘ヴァㇽ゚ヤーフー）、[[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）。
+子ども：[[Shimri-fils-de-Ḥosah|Shimřī]]（シㇺリー）、[[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）、[[Tevalyahu|TəvalYāhū]]（テ˘ヴァㇽ゚ヤーフー）、[[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）。
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@
 — · חֹסָה
 
 2621番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne

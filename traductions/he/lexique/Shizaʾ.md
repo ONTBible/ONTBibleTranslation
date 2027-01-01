@@ -30,3 +30,5 @@
 ## Source
 
 7877 · שִׁיזָא
+
+Nature : personne

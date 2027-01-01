@@ -1,4 +1,4 @@
-# Yōḥānān, hijo de ʾÈlyōʿénay
+# Yōḥānān, hijo de ʾÈlYōʿénay
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## Un nombre ya leído más arriba
 
-La lista de los descendientes de [[Dawid|Dāwid]] contiene dos Yōḥānān. Uno es el primogénito del rey [[Yoʾshiyyahu|Yoʾshiyyāhū]], y nunca se lo ve reinar (*1 Crónicas* 3:15). El otro, este, viene nueve versículos más adelante, varias generaciones después del cautiverio en [[Bavel|Bāvèl]]. Es el quinto de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], entre [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] y [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] (*1 Crónicas* 3:24).
+La lista de los descendientes de [[Dawid|Dāwid]] contiene dos Yōḥānān. Uno es el primogénito del rey [[Yoʾshiyyahu|YoʾshiYYāhū]], y nunca se lo ve reinar (*1 Crónicas* 3:15). El otro, este, viene nueve versículos más adelante, varias generaciones después del cautiverio en [[Bavel|Bāvèl]]. Es el quinto de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], entre [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] y [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] (*1 Crónicas* 3:24).
 
 ## Ver también
 
-Su casa: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], su padre.
+Su casa: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], su padre.
 
-Sus hermanos: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] y [[ʿAnani|ʿĂnānī]].
+Sus hermanos: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] y [[ʿAnani|ʿĂnānī]].
 
 ## El mismo nombre
 
@@ -30,11 +30,11 @@ Otras doce personas lo llevan.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, octavo de los jefes de Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]]
 
@@ -50,3 +50,5 @@ Otras doce personas lo llevan.
 — · יוֹחָנָן
 
 Varias personas llevan este nombre; el número 3110 es el de todas ellas.
+
+Nature : personne

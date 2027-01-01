@@ -19,7 +19,7 @@ It can also be used for a choice that takes discernment. [[Yitro|Yithřō]] tell
 
 ## Three words in one verse
 
-At the end of [[Dawid|Dāwid]]'s life, the chronicler names his sources, and he gives each man his title: “*the words of [[Shemuʾel|Shəmūʾél]] the **řoʾèh**, the words of [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ**, the words of [[Gad-le-naviʾ|Gād]] the **ḥozèh***” (*1 Chronicles* 29:29).
+At the end of [[Dawid|Dāwid]]'s life, the chronicler names his sources, and he gives each man his title: “*the words of [[Shemuʾel|ShəmūʾÉl]] the **řoʾèh**, the words of [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ**, the words of [[Gad-le-naviʾ|Gād]] the **ḥozèh***” (*1 Chronicles* 29:29).
 
 Now open an English Bible at the same verse. In many of them you will find Samuel the seer, Nathan the prophet, and Gad the seer. ==Three titles have become two==, and nothing on the page tells you that the two seers are different words.
 
@@ -32,7 +32,7 @@ The text does not say, and people disagree.
 - ==Perhaps nothing.== *Isaiah* 30:10 puts them in parallel, like two neighbors: “*they say to the* řoʾīm*: do not see; and to the* ḥozīm*: do not contemplate right things for us*”. The modern dictionaries take them for synonyms.
 - ==Perhaps the way they look.== Malbim, in the nineteenth century, starts from the two verbs. *Ḥāzāh* is said of what is seen with the inner eyes, and the **ḥozèh** contemplates what **YHWH** shows. The **řoʾèh** sees, with the eyes in his head, what goes on between people.
 
-Many verses point Malbim's way. *Ḥāzāh* gives *ḥāzōn*, the vision, the first word of the book of [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 1:1). [[Bilʿam|Bilʿām]] contemplates “*fallen, his eyes uncovered*” (*Numbers* 24:4). And when people come to the **řoʾèh**, it can be to ask where some lost donkeys are (*1 Samuel* 9:6-11).
+Many verses point Malbim's way. *Ḥāzāh* gives *ḥāzōn*, the vision, the first word of the book of [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaiah* 1:1). [[Bilʿam|Bilʿām]] contemplates “*fallen, his eyes uncovered*” (*Numbers* 24:4). And when people come to the **řoʾèh**, it can be to ask where some lost donkeys are (*1 Samuel* 9:6-11).
 
 If you want to hear this in English, “seer” is close to **řoʾèh**, since it is simply someone who sees. For **ḥozèh**, think of “visionary”, in its old meaning: one who has visions. Today a visionary is often a person with bold ideas about the future. The word **ḥozèh** says nothing of the kind. ==It speaks of someone who looks at what he is shown.==
 

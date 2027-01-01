@@ -35,3 +35,5 @@ Die Kinder: [[Baʿanah-fils-de-Rimmon|Baʿănāh]] und [[Rekhav-fils-de-Rimmon|�
 — · רִמּוֹן
 
 Die Nummer 7417 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

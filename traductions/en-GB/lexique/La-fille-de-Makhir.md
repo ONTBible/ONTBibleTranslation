@@ -19,3 +19,5 @@ The book does not say what she is called. It names her by her father, “*the da
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 1031 · בֵּית חָגְלָה
+
+Nature : lieu

@@ -21,9 +21,9 @@ El texto no lo subraya. Pero los rabinos del Talmud lo escuchaban con ese oído.
 
 Una batalla en el desierto. [[Mosheh|Moshèh]] está en la colina, con el bastón en la mano.
 
-> «*Cuando [[Mosheh|Moshèh]] levantaba la mano, [[Yisraʾel|Yisřāʾél]] prevalecía; y cuando bajaba la mano, [[ʿAmaleq|ʿĂmāléq]] prevalecía.*»
+> «*Cuando [[Mosheh|Moshèh]] levantaba la mano, [[Yisraʾel|YisřāʾÉl]] prevalecía; y cuando bajaba la mano, [[ʿAmaleq|ʿĂmāléq]] prevalecía.*»
 
-Es *Éxodo* 17:11, y el verbo es el mismo para los dos bandos (*wə-gāvař [[Yisraʾel|Yisřāʾél]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Dice quién va ganando en ese instante==, como cuando miras una balanza y un platillo baja mientras el otro sube.
+Es *Éxodo* 17:11, y el verbo es el mismo para los dos bandos (*wə-gāvař [[Yisraʾel|YisřāʾÉl]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Dice quién va ganando en ese instante==, como cuando miras una balanza y un platillo baja mientras el otro sube.
 
 A [[Mosheh|Moshèh]] empiezan a pesarle las manos. Le ponen una piedra para que se siente, y dos hombres le sostienen los brazos, uno a cada lado, hasta que se pone el sol. Aquel día, prevalecer dependió de unos brazos cansados que otros sostuvieron.
 

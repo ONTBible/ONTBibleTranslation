@@ -1,4 +1,4 @@
-# Pəlatyāh, son of Ḥănanyāh
+# PəlatYāh, son of ḤănanYāh
 
 ## Pronunciation
 
@@ -9,24 +9,24 @@
 
 ## The **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה). The name means “Yāh has let escape”, he has pulled out of danger. *Yāh* is a short form of **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה). The name means “Yāh has let escape”, he has pulled out of danger. *Yāh* is a short form of **YHWH**.
 
 ## A survivor's name
 
-His grandfather [[Zerubbavel|Zəřubbāvèl]] was born to a captive family and came home to [[Yerushalayim|Yəřūshālayim]]. Pəlatyāh, the first son named of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], grows up after this return (*1 Chronicles* 3:21). He bears a name that speaks of escaping. Later, among the leaders who sign the pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], there is also a [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]. Nothing says that it is him.
+His grandfather [[Zerubbavel|Zəřubbāvèl]] was born to a captive family and came home to [[Yerushalayim|Yəřūshālayim]]. PəlatYāh, the first son named of [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], grows up after this return (*1 Chronicles* 3:21). He bears a name that speaks of escaping. Later, among the leaders who sign the pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], there is also a [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh]]. Nothing says that it is him.
 
 ## See also
 
-House: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], the father.
+House: [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], the father.
 
-Brothers: [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] and [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Brothers: [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] and [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh, leader of the people under Nəḥèmyāh]]
-- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh, son of Yishʿī]]
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh, leader of the people under NəḥèmYāh]]
+- [[Pelatyah-fils-de-Yishʿi|PəlatYāh, son of Yishʿī]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · פְּלַטְיָה
 
 Several people bear this name; the number 6410 belongs to all of them.
+
+Nature : personne

@@ -16,9 +16,9 @@ Greek tradition tells that Pythagoras was the first to give this name to the sum
 
 ### In the Septuagint, it adorns
 
-The Septuagint uses this word little, and most often for *ʿădī* (עֲדִי), finery. At the foot of [[Ḥorev|Ḥořév]], after the golden calf, “*the sons of Yisřāʾél stripped off their finery*” (*wa-yithnattsəlū vəné Yisřāʾél ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Exodus* 33:6. And in [[Yeḥezqeʾl|Yəḥèzqéʾl]], **YHWH** says to the city he has taken in: “*I adorned you with finery*” (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ezekiel* 16:11.
+The Septuagint uses this word little, and most often for *ʿădī* (עֲדִי), finery. At the foot of [[Ḥorev|Ḥořév]], after the golden calf, “*the sons of YisřāʾÉl stripped off their finery*” (*wa-yithnattsəlū vəné YisřāʾÉl ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Exodus* 33:6. And in [[Yeḥezqeʾl|YəḥèzqÉʾl]], **YHWH** says to the city he has taken in: “*I adorned you with finery*” (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ezekiel* 16:11.
 
-So the Greek translator kept Homer's meaning. For him, the *kosmos* of [[Yisraʾel|Yisřāʾél]] is its jewels.
+So the Greek translator kept Homer's meaning. For him, the *kosmos* of [[Yisraʾel|YisřāʾÉl]] is its jewels.
 
 One exception deserves to be mentioned. When the work is finished, the Hebrew writes that the **shāmayim** and the **ʾèřèts** were brought to their completion “*and all their army*” (*wə-khol tsəvāʾām* / וְכָל צְבָאָם), *Genesis* 2:1. There the Septuagint writes *pas ho kosmos autōn*, “*and all their* kosmos”. An army neatly drawn up, an adornment: the Greek lets you hear both.
 

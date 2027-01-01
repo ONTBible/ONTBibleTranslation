@@ -39,3 +39,5 @@ Los que salen de él, según este versículo: [[Pelishtim|Pəlishtīm]].
 ## Source
 
 3695 · כַּסְלֻחִים
+
+Nature : peuple

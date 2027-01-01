@@ -13,15 +13,15 @@
 
 ## Le troisième frère
 
-Sithřī est nommé une seule fois, avec ses frères : « *Les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] et Sithřī* » (*Exode* 6:22). Son père est l'oncle de [[Mosheh|Moshèh]].
+Sithřī est nommé une seule fois, avec ses frères : « *Les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] : [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] et Sithřī* » (*Exode* 6:22). Son père est l'oncle de [[Mosheh|Moshèh]].
 
-Les deux aînés reparaissent au désert : ils emportent les corps des fils d'[[ʾAharon|ʾAhăřon]]. Le récit ne parle pas de Sithřī. Plus tard, quand les *Chroniques* donnent les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], elles citent deux autres noms, et pas le sien (*1 Chroniques* 23:20).
+Les deux aînés reparaissent au désert : ils emportent les corps des fils d'[[ʾAharon|ʾAhăřon]]. Le récit ne parle pas de Sithřī. Plus tard, quand les *Chroniques* donnent les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]], elles citent deux autres noms, et pas le sien (*1 Chroniques* 23:20).
 
 ## Voir aussi
 
-Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] son père.
+Sa maison : [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] son père.
 
-Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Ses frères : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-
 ## Source
 
 5644 · סִתְרִי
+
+Nature : personne

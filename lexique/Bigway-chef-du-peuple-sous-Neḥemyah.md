@@ -1,4 +1,4 @@
-# Bigway, chef du peuple sous Nəḥèmyāh
+# Bigway, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -12,9 +12,9 @@
 
 ## Le dixième chef
 
-Bigway pose son sceau sur l'engagement du peuple, entre [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniyyāh]] et [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Néhémie* 10:17 (10:16)).
+Bigway pose son sceau sur l'engagement du peuple, entre [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniYYāh]] et [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Néhémie* 10:17 (10:16)).
 
-Le nom est déjà deux fois sur la liste du premier retour. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] y est l'un des hommes qui conduisent le peuple avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Une famille Bigway]] compte 2 056 hommes (*Esdras* 2:14). Le chef du temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vient peut-être d'elle.
+Le nom est déjà deux fois sur la liste du premier retour. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] y est l'un des hommes qui conduisent le peuple avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Une famille Bigway]] compte 2 056 hommes (*Esdras* 2:14). Le chef du temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] vient peut-être d'elle.
 
 ## Le même nom
 
@@ -34,3 +34,5 @@ Deux autres personnes le portent.
 — · בִּגְוַי
 
 Plusieurs personnes portent ce nom ; le numéro 902 est le leur à toutes.
+
+Nature : personne

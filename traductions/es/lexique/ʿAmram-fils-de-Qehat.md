@@ -30,13 +30,13 @@ Más tarde, las palabras recibidas por [[Mosheh|Moshèh]] prohibirán a un hombr
 
 Sus descendientes forman una de las cuatro familias de [[Qehat|Qəhāth]] (*Números* 3:27). En el desierto, esas familias llevan al hombro lo más precioso que hay: el arca de **YHWH**, la mesa, el candelabro.
 
-[[ʾAharon|ʾAhăřon]] y sus hijos son puestos aparte para quemar el incienso delante de **YHWH** y bendecir en su nombre (*1 Crónicas* 23:13). Los hijos de [[Mosheh|Moshèh]], en cambio, no tienen ese papel: se los cuenta con el resto de la tribu de [[Lewi|Léwī]]. Uno de sus descendientes, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], guarda los tesoros en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 26:24).
+[[ʾAharon|ʾAhăřon]] y sus hijos son puestos aparte para quemar el incienso delante de **YHWH** y bendecir en su nombre (*1 Crónicas* 23:13). Los hijos de [[Mosheh|Moshèh]], en cambio, no tienen ese papel: se los cuenta con el resto de la tribu de [[Lewi|Léwī]]. Uno de sus descendientes, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], guarda los tesoros en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 26:24).
 
 ## Ver también
 
 Su casa: [[Qehat|Qəhāth]], su padre.
 
-Sus hermanos: [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] y [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Sus hermanos: [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] y [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 Su **ʾishshāh**: [[Yokheved|Yōkhèvèd]].
 
@@ -60,3 +60,5 @@ Otra persona lo lleva.
 — · עַמְרָם
 
 Varias personas llevan este nombre; el número 6019 es el de todas ellas.
+
+Nature : personne

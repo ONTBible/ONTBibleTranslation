@@ -26,7 +26,7 @@ House: [[Meshullam-fils-de-Yoʿed|Məshullām]], the father.
 
 One other person bears it.
 
-- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, grandson of Hōdawyāh]]
+- [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ, grandson of HōdawYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · סַלֻּא
 
 Several people bear this name; the number 5543 belongs to all of them.
+
+Nature : personne

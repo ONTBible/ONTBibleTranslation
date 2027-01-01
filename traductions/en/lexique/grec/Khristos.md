@@ -12,7 +12,7 @@
 
 ### The oil poured out
 
-[[Shemuʾel|Shəmūʾél]] takes the horn of oil and anoints [[Dawid|Dāwid]] in the middle of his brothers. The **Řūaḥ** of **YHWH** then rushes upon [[Dawid|Dāwid]], “*from that day on*” (*1 Samuel* 16:13). The man who has received this oil is called in Hebrew *māshīaḥ*, the Anointed One. Greek says (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
+[[Shemuʾel|ShəmūʾÉl]] takes the horn of oil and anoints [[Dawid|Dāwid]] in the middle of his brothers. The **Řūaḥ** of **YHWH** then rushes upon [[Dawid|Dāwid]], “*from that day on*” (*1 Samuel* 16:13). The man who has received this oil is called in Hebrew *māshīaḥ*, the Anointed One. Greek says (*māshīaḥ* / מָשִׁיחַ | *Khristos* / Χριστός).
 
 The Greek word comes from the verb *khriō*, “to smear, to anoint”. Outside Scripture, it is said first of a product: something you rub on, like an ointment. It was the Septuagint, the Greek translation of the Hebrew Bible, that made it a word for human beings. Of 27 uses compared, 24 stand for *māshīaḥ*.
 

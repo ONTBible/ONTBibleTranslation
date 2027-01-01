@@ -33,3 +33,5 @@ Zwei weitere Personen tragen ihn.
 — · יָכִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 3199 gehört ihnen allen.
+
+Nature : personne

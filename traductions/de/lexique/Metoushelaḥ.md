@@ -22,7 +22,7 @@ Man schlägt auch vor: ==wenn er stirbt, wird es kommen==, indem man *mūth*, st
 
 Neunhundertneunundsechzig Jahre (*Genesis* 5:27). Kein Alter, das die hebräische Bibel angibt, ist höher.
 
-Und diese Dauer ist keine Kuriosität: Sie ist ==ein Platz in einer Rechnung==. Er ist der Sohn von [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], von dem der Text nicht sagt „*und er starb*“, sondern: „*er war nicht mehr da, denn **ʾĔlohīm** hatte ihn genommen*“ (*Genesis* 5:24). Nur [[ʾEliyyahu|ʾÉliyyāhū]] wird viel später so gehen wie er, lebend weggetragen (*2. Könige* 2:11). Der Vater wird genommen, ohne zu sterben; der Sohn ist der, der am längsten lebt, bevor er stirbt.
+Und diese Dauer ist keine Kuriosität: Sie ist ==ein Platz in einer Rechnung==. Er ist der Sohn von [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], von dem der Text nicht sagt „*und er starb*“, sondern: „*er war nicht mehr da, denn **ʾĔlohīm** hatte ihn genommen*“ (*Genesis* 5:24). Nur [[ʾEliyyahu|ʾÉliYYāhū]] wird viel später so gehen wie er, lebend weggetragen (*2. Könige* 2:11). Der Vater wird genommen, ohne zu sterben; der Sohn ist der, der am längsten lebt, bevor er stirbt.
 
 Er zeugt [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], und dieser zeugt [[Noaḥ]]. Zähl die Jahre: 187 Jahre bis zu [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], weitere 182 bis zu [[Noaḥ]], weitere 600 bis zu den Wassern (*Genesis* 5:25, 5:28 und 7:6). Das macht 969. Er stirbt ==genau im Jahr des **mabbūl**==. Der Text hebt es nicht hervor; er gibt die Zahlen und lässt zählen.
 
@@ -40,7 +40,7 @@ Eine Endung wird nicht angehängt. Das französische „Mathusalem“ hat den An
 
 Das Haus: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], sein Vater, [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], sein Sohn, [[Noaḥ]], sein Enkel.
 
-Der benachbarte **shém**, den man nicht verwechseln darf: [[Metoushaʾel|Məthūshāʾél]], aus der Linie von [[Qayin]] — ein ähnlicher Name, eine andere Abstammung.
+Der benachbarte **shém**, den man nicht verwechseln darf: [[Metoushaʾel|MəthūshāʾÉl]], aus der Linie von [[Qayin]] — ein ähnlicher Name, eine andere Abstammung.
 
 Was sein **shém** berührt: der **mabbūl**, dessen Jahr das Kapitel ausrechnen lässt, und der Tod, dem sein Vater entgangen ist.
 
@@ -59,3 +59,5 @@ Məthūshèlaḥ
 
 4968 · מְתוּשֶׁלַח
 G3103 · Μαθουσαλά
+
+Nature : personne

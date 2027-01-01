@@ -1,4 +1,4 @@
-# Ḥăsadyāh（海˘萨德雅¯°）
+# ḤăsadYāh（海˘萨德雅¯°）
 
 ## 读音
 
@@ -10,17 +10,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥăsadyāh* / חֲסַדְיָה）（海˘萨德雅¯°）。这个名字的意思是“Yāh 是善意而忠诚的”。里面听得出 **ḥèsèd**（鹤赛德）这个词，说话算数的善意。*Yāh* 是 **YHWH** 的一种简短形式。
+（*ḤăsadYāh* / חֲסַדְיָה）（海˘萨德雅¯°）。这个名字的意思是“Yāh 是善意而忠诚的”。里面听得出 **ḥèsèd**（鹤赛德）这个词，说话算数的善意。*Yāh* 是 **YHWH** 的一种简短形式。
 
 ## 两个兄弟，同一个词
 
-Ḥăsadyāh（海˘萨德雅¯°）是 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的儿子，他父亲就是把被掳的人从 [[Bavel|Bāvèl]]（巴¯苇勒）带回来的首领。写在一起的五个儿子里，他是第四个（*历代志上* 3:20）。第五个紧跟着他，叫 [[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）。可见父亲把 **ḥèsèd**（鹤赛德）这个词放进了两个孩子的名字。圣经里没有别人叫 Ḥăsadyāh（海˘萨德雅¯°）。
+ḤăsadYāh（海˘萨德雅¯°）是 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）的儿子，他父亲就是把被掳的人从 [[Bavel|Bāvèl]]（巴¯苇勒）带回来的首领。写在一起的五个儿子里，他是第四个（*历代志上* 3:20）。第五个紧跟着他，叫 [[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）。可见父亲把 **ḥèsèd**（鹤赛德）这个词放进了两个孩子的名字。圣经里没有别人叫 ḤăsadYāh（海˘萨德雅¯°）。
 
 ## 另见
 
 家人：父亲 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）。
 
-兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（别咧赫雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
+兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（默舒勒拉¯姆）、[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（舍罗米¯思）、[[Ḥashuvah|Ḥăshuvāh]]（海˘舒瓦¯°）、[[ʾOhel|ʾOhèl]]（奥禾勒）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（别咧赫雅¯°）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（尤¯沙弗·鹤赛德）和 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（阿˘维¯胡¯德）。
 
 ## 我们从哪里知道
 
@@ -30,3 +30,5 @@
 ## Source
 
 2619 · חֲסַדְיָה
+
+Nature : personne

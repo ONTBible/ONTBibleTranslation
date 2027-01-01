@@ -16,7 +16,7 @@
 
 Tiřhāqāh ist **mèlèkh** von [[Koush|Kūsh]], dem Land südlich von [[Mitsrayim|Mitsřayim]]. Er kommt nur in einem Gerücht vor. [[Sanḥeriv|Sanḥéřīv]] führt in [[Yehudah|Yəhūdāh]] Krieg, als man ihm sagt: „*Sieh, er ist ausgezogen, um gegen dich zu kämpfen*“ (*2. Könige* 19:9).
 
-Sofort schickt [[Sanḥeriv|Sanḥéřīv]] wieder Boten zu [[Ḥizqiyyahu|Ḥizqiyyāhū]], um ihn zur Übergabe zu drängen. Die Bibel erzählt von keiner Schlacht zwischen Tiřhāqāh und [[ʾAssur|ʾAshshūř]]. *Jesaja* 37:9 berichtet dieselbe Nachricht.
+Sofort schickt [[Sanḥeriv|Sanḥéřīv]] wieder Boten zu [[Ḥizqiyyahu|ḤizqiYYāhū]], um ihn zur Übergabe zu drängen. Die Bibel erzählt von keiner Schlacht zwischen Tiřhāqāh und [[ʾAssur|ʾAshshūř]]. *Jesaja* 37:9 berichtet dieselbe Nachricht.
 
 ## Woher wir das wissen
 
@@ -27,3 +27,5 @@ Sofort schickt [[Sanḥeriv|Sanḥéřīv]] wieder Boten zu [[Ḥizqiyyahu|Ḥiz
 ## Source
 
 8640 · תִּרְהָקָה
+
+Nature : personne

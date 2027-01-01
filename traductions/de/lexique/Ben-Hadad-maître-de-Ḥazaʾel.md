@@ -1,4 +1,4 @@
-# Bèn-Hădad, Herr von Ḥăzāʾél
+# Bèn-Hădad, Herr von ḤăzāʾÉl
 
 ## Aussprache
 
@@ -20,16 +20,16 @@ Eines Nachts glauben seine Soldaten, Wagen und Pferde zu hören. Sie denken, ein
 
 ## „Werde ich leben?“
 
-Später liegt Bèn-Hădad krank in [[Dammeseq|Dammèsèq]]. Er erfährt, dass [[ʾElishaʿ|ʾĔlīshāʿ]] in der Stadt ist. Er schickt [[Ḥazaʾel|Ḥăzāʾél]] zu ihm, mit vierzig Kamelen voller Geschenke und dieser Frage: „*Werde ich leben, nach dieser Krankheit?*“ (*2. Könige* 8:9).
+Später liegt Bèn-Hădad krank in [[Dammeseq|Dammèsèq]]. Er erfährt, dass [[ʾElishaʿ|ʾĔlīshāʿ]] in der Stadt ist. Er schickt [[Ḥazaʾel|ḤăzāʾÉl]] zu ihm, mit vierzig Kamelen voller Geschenke und dieser Frage: „*Werde ich leben, nach dieser Krankheit?*“ (*2. Könige* 8:9).
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] antwortet zwei Dinge. Der **mèlèkh** kann von seiner Krankheit genesen, und doch hat **YHWH** gezeigt, dass er sterben wird. [[Ḥazaʾel|Ḥăzāʾél]] überbringt nur den ersten Teil. ==Am nächsten Tag wird eine in Wasser getauchte Decke über das Gesicht des Kranken gebreitet==, und er stirbt. [[Ḥazaʾel|Ḥăzāʾél]] herrscht an seiner Stelle (*2. Könige* 8:15).
+[[ʾElishaʿ|ʾĔlīshāʿ]] antwortet zwei Dinge. Der **mèlèkh** kann von seiner Krankheit genesen, und doch hat **YHWH** gezeigt, dass er sterben wird. [[Ḥazaʾel|ḤăzāʾÉl]] überbringt nur den ersten Teil. ==Am nächsten Tag wird eine in Wasser getauchte Decke über das Gesicht des Kranken gebreitet==, und er stirbt. [[Ḥazaʾel|ḤăzāʾÉl]] herrscht an seiner Stelle (*2. Könige* 8:15).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
 - [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad, Sohn von Tavřimmon]]
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, Sohn von Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, Sohn von ḤăzāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · בֶּן־הֲדַד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1130 gehört ihnen allen.
+
+Nature : personne

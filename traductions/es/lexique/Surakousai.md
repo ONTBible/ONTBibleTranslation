@@ -38,3 +38,5 @@ La isla de antes: [[Melite|Melitē]]. La parada siguiente: [[Region|Rēgion]].
 ## Source
 
 G4946 · Συράκουσαι
+
+Nature : lieu

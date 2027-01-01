@@ -1,4 +1,4 @@
-# Yəhallèlʾél, père de Zīf
+# YəhallèlʾÉl, père de Zīf
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל). Le nom veut dire « il louera **ʾÉl** », il chantera Dieu. Le verbe est celui de *halləlū Yāh*, « louez Yāh » (*Psaumes* 113:1).
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל). Le nom veut dire « il louera **ʾÉl** », il chantera Dieu. Le verbe est celui de *halləlū Yāh*, « louez Yāh » (*Psaumes* 113:1).
 
 ## Quatre fils, et pas de père nommé
 
-La ligne commence avec lui : « *et les fils de Yəhallèlʾél : [[Zif|Zīf]] et [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾél]]* » (*1 Chroniques* 4:16). Le verset précédent parle de [[ʾElah-fils-de-Kalev|ʾÉlāh]], fils de [[Kalev|Kālév]]. Yəhallèlʾél est peut-être de cette maison, mais le lien n'est pas écrit. L'autre [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] de la Bible est de la tribu de [[Lewi|Léwī]] (*2 Chroniques* 29:12).
+La ligne commence avec lui : « *et les fils de YəhallèlʾÉl : [[Zif|Zīf]] et [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾÉl]]* » (*1 Chroniques* 4:16). Le verset précédent parle de [[ʾElah-fils-de-Kalev|ʾÉlāh]], fils de [[Kalev|Kālév]]. YəhallèlʾÉl est peut-être de cette maison, mais le lien n'est pas écrit. L'autre [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl]] de la Bible est de la tribu de [[Lewi|Léwī]] (*2 Chroniques* 29:12).
 
 ## Voir aussi
 
@@ -23,13 +23,13 @@ Sa maison : [[ʾElah-fils-de-Kalev|ʾÉlāh]], peut-être son père.
 
 Peut-être son frère : [[Qenaz-fils-de-ʾElah|Qənaz]].
 
-Ses enfants : [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾél]].
+Ses enfants : [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾÉl]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél, père de ʿĂzařyāhū]]
+- [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl, père de ʿĂzařYāhū]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · יְהַלֶּלְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3094 est le leur à toutes.
+
+Nature : personne

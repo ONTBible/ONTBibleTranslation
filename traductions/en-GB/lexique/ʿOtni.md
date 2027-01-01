@@ -13,13 +13,13 @@
 
 ## First of the grandsons
 
-[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] is the eldest son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], a gatekeeper of the house of **YHWH**. He has sons himself, and ʿOthnī is named first (*1 Chronicles* 26:7). The sentence that introduces them says two things. They lead their father's house, and they are **gibbōřīm** of worth, strong men (*1 Chronicles* 26:6). So keeping a gate takes strength as much as trust. The name of ʿOthnī is not read anywhere else.
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]] is the eldest son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], a gatekeeper of the house of **YHWH**. He has sons himself, and ʿOthnī is named first (*1 Chronicles* 26:7). The sentence that introduces them says two things. They lead their father's house, and they are **gibbōřīm** of worth, strong men (*1 Chronicles* 26:6). So keeping a gate takes strength as much as trust. The name of ʿOthnī is not read anywhere else.
 
 ## See also
 
-House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], the father.
+House: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], the father.
 
-Brothers: [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|Səmakhyāhū]].
+Brothers: [[Refaʾel|ŘəfāʾÉl]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|SəmakhYāhū]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers: [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]], [[�
 ## Source
 
 6273 · עׇתְנִי
+
+Nature : personne

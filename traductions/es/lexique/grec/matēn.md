@@ -10,9 +10,9 @@
 
 Llevar una carga para nada, tener un sueño que no dice nada: el griego añade (*matēn* / μάτην), «en vano, sin resultado». Lo dice también de lo que se hace sin razón, o de lo que se afirma falsamente. *Mataios*, «vano», es de la misma familia.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo usa sobre todo para (*shāwʾ* / שָׁוְא | *matēn* / μάτην), lo vano, lo falso: 6 de los 18 casos comparados. **YHWH** dice así en [[Yirmeyahu|Yiřməyāhū]]: «*En vano golpeé a sus hijos, no recibieron la lección*» (*Jeremías* 2:30).
+La Septuaginta, la traducción griega de la Biblia hebrea, lo usa sobre todo para (*shāwʾ* / שָׁוְא | *matēn* / μάτην), lo vano, lo falso: 6 de los 18 casos comparados. **YHWH** dice así en [[Yirmeyahu|YiřməYāhū]]: «*En vano golpeé a sus hijos, no recibieron la lección*» (*Jeremías* 2:30).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «Matēn *me veneran, enseñando como enseñanzas mandamientos de hombres*» (*Marcos* 7:7; *Mateo* 15:9). La cita sigue al griego. El hebreo que leemos no tiene una palabra para «en vano»: dice que su **yiřʾāh** hacia **YHWH** es «*un mandamiento de hombres, aprendido*» (*Isaías* 29:13).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «Matēn *me veneran, enseñando como enseñanzas mandamientos de hombres*» (*Marcos* 7:7; *Mateo* 15:9). La cita sigue al griego. El hebreo que leemos no tiene una palabra para «en vano»: dice que su **yiřʾāh** hacia **YHWH** es «*un mandamiento de hombres, aprendido*» (*Isaías* 29:13).
 
 ## Cómo lo sabemos
 

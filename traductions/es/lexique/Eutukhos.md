@@ -28,3 +28,5 @@ En [[Troas|Trōas]], una sala en el piso de arriba, muchas lámparas. [[Shaʾul-
 G2161 · Εὔτυχος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Εὔτυχος.
+
+Nature : personne

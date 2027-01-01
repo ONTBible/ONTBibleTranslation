@@ -29,3 +29,5 @@ Su hijo: [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]].
 ## Source
 
 89 · אָגֵא
+
+Nature : personne

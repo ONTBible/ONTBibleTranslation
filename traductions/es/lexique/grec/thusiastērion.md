@@ -20,13 +20,13 @@ Corresponde pieza por pieza al hebreo (*mizbéaḥ* / מִזְבֵּחַ | *thus
 
 ### En el patio, en el Templo, allá arriba
 
-Es el altar del patio, adonde uno lleva su ofrenda. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice que la dejes allí si un hermano tiene algo contra ti, y que vayas primero a hacer las paces con él (*Mateo* 5:23-24). Es también, en el interior, el altar del incienso. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ve allí a un **malʾākh** «*de pie a la derecha del* thusiastēriou» (*Lucas* 1:11).
+Es el altar del patio, adonde uno lleva su ofrenda. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice que la dejes allí si un hermano tiene algo contra ti, y que vayas primero a hacer las paces con él (*Mateo* 5:23-24). Es también, en el interior, el altar del incienso. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ve allí a un **malʾākh** «*de pie a la derecha del* thusiastēriou» (*Lucas* 1:11).
 
 El *Apocalipsis* ve uno en el **shāmayim**. Debajo están las **nèfèsh** «*de los que fueron degollados por causa del* **dāvāř** de **ʾĔlohīm**» (*Apocalipsis* 6:9).
 
 ### Los de antaño
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] recuerda a [[ʾAvraham|ʾAvřāhām]], que hizo subir a «[[Yitsḥaq|Yitsḥāq]] *su hijo sobre el* thusiastērion» (*Santiago* 2:21). Y [[Shaʾul-de-Tarsos|Shāʾūl]] cita la queja de [[ʾEliyyahu|ʾÉliyyāhū]]: «*tus* thusiastēria, *los han derribado, y yo me he quedado solo*» (*Romanos* 11:3).
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] recuerda a [[ʾAvraham|ʾAvřāhām]], que hizo subir a «[[Yitsḥaq|Yitsḥāq]] *su hijo sobre el* thusiastērion» (*Santiago* 2:21). Y [[Shaʾul-de-Tarsos|Shāʾūl]] cita la queja de [[ʾEliyyahu|ʾÉliYYāhū]]: «*tus* thusiastēria, *los han derribado, y yo me he quedado solo*» (*Romanos* 11:3).
 
 ## Cómo lo sabemos
 

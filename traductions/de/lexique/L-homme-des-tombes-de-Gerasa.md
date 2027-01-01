@@ -31,3 +31,5 @@ Die Hirten laufen weg und erzählen es. Die Leute kommen, um zu sehen. Sie finde
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

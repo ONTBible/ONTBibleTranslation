@@ -37,3 +37,5 @@
 ## Source
 
 G3934 · Πάρθος
+
+Nature : peuple

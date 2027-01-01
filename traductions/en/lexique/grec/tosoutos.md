@@ -21,7 +21,7 @@ A price: [[Kefaʾ|Kéfāʾ]] asks [[Shappiraʾ|Shappīřāʾ]] whether the field
 
 A time: “tosoutō *time I am with you, and you do not know me,* [[Filippos-l-un-des-Douze|Filippos]]?” (*John* 14:9). The older son counts in the same way before his father: “*look,* tosauta *years I have been serving you*” (*Luke* 15:29).
 
-A trust: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is amazed at a commander of a hundred. “*In no one in* [[Yisraʾel|Yisřāʾél]] *have I found* tosautēn *trust*” (*Matthew* 8:10).
+A trust: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is amazed at a commander of a hundred. “*In no one in* [[Yisraʾel|YisřāʾÉl]] *have I found* tosautēn *trust*” (*Matthew* 8:10).
 
 ### All the more
 

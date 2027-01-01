@@ -18,7 +18,7 @@
 
 **YHWH** dit à [[Mosheh|Moshèh]] d'envoyer des hommes voir le pays de [[Kenaʿan|Kənaʿan]] avant que le peuple y entre. Il en faut un par tribu, et chacun doit être un chef.
 
-La liste commence par la tribu de [[Reʾuven|Řəʾūvén]], l'aîné des fils de [[Yisraʾel|Yisřāʾél]]. Elle a choisi Shammūaʿ (*Nombres* 13:4). Il part du désert de [[Paʾran|Pāʾřān]] avec onze compagnons et marche quarante jours. À son retour, il est de ceux qui déconseillent d'entrer dans le pays : seuls [[Kalev|Kālév]] et [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] disent le contraire.
+La liste commence par la tribu de [[Reʾuven|Řəʾūvén]], l'aîné des fils de [[Yisraʾel|YisřāʾÉl]]. Elle a choisi Shammūaʿ (*Nombres* 13:4). Il part du désert de [[Paʾran|Pāʾřān]] avec onze compagnons et marche quarante jours. À son retour, il est de ceux qui déconseillent d'entrer dans le pays : seuls [[Kalev|Kālév]] et [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] disent le contraire.
 
 ## Voir aussi
 
@@ -43,3 +43,5 @@ Deux autres personnes le portent.
 — · שַׁמּוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 8051 est le leur à toutes.
+
+Nature : personne

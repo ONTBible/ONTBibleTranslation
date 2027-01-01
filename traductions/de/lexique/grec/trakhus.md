@@ -13,7 +13,7 @@
 
 Ein Stein voller Kanten, eine felsige Küste, eine kratzige Wolle, eine harte Stimme: All das ist (*trakhus* / τραχύς), „rau“. Es ist das, woran man hängen bleibt, statt darüberzugleiten.
 
-Bei *Lukas* sind es Wege. Wo er von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] erzählt, zitiert er [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Die* trakheiai *werden zu ebenen Wegen*“ (*Lukas* 3:5). Im Hebräischen spricht *Jesaja* 40:4 von holprigem Gelände, das zu einem Tal wird.
+Bei *Lukas* sind es Wege. Wo er von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] erzählt, zitiert er [[Yeshaʿyahu|YəshaʿYāhū]]: „*Die* trakheiai *werden zu ebenen Wegen*“ (*Lukas* 3:5). Im Hebräischen spricht *Jesaja* 40:4 von holprigem Gelände, das zu einem Tal wird.
 
 In der *Apostelgeschichte* sind es wohl Felsen. Es ist Nacht. Die Seeleute haben das Lot ausgeworfen, und der Grund steigt an. „*Aus Furcht, wir könnten auf* trakheis *Stellen geraten*“, werfen sie vom Heck vier Anker aus und warten auf den Tag (*Apostelgeschichte* 27:29).
 

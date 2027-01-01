@@ -20,7 +20,7 @@ Diecisiete de los veintiún usos están en Hechos, y casi todos siguen este asun
 
 ### Los *sārīm* de millares
 
-La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece doce usos comparados. Ocho veces, el hebreo tiene (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), «mil». Cuando [[Shemuʾel|Shəmūʾél]] le advierte al pueblo lo que hará un rey, anuncia unos *sārīm*, unos jefes «*de millares*» y «*de cincuentenas*» (*1 Samuel* 8:12). El griego aprieta las dos palabras hebreas en una sola.
+La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece doce usos comparados. Ocho veces, el hebreo tiene (*ʾèlèf* / אֶלֶף | *khiliarkhos* / χιλίαρχος), «mil». Cuando [[Shemuʾel|ShəmūʾÉl]] le advierte al pueblo lo que hará un rey, anuncia unos *sārīm*, unos jefes «*de millares*» y «*de cincuentenas*» (*1 Samuel* 8:12). El griego aprieta las dos palabras hebreas en una sola.
 
 En el Apocalipsis, esos jefes se esconden en las cuevas con los reyes, los ricos y los esclavos (*Apocalipsis* 6:15).
 

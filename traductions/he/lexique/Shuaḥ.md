@@ -34,3 +34,5 @@
 ## Source
 
 7744 · שׁוּחַ
+
+Nature : personne

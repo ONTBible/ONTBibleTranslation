@@ -24,9 +24,9 @@ The text adds a remark that seems harmless: “*That is why the **kohănīm** of
 
 Then “*the hand of **YHWH** was heavy*” on the city (*1 Samuel* 5:6), and the ark leaves for [[Gat|Gath]].
 
-The city remains in the words of the **nəvīʾīm**. When the general of [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** of [[ʾAssur|ʾAshshūř]], comes to take it, [[Yeshaʿyahu|Yəshaʿyāhū]] walks for three years naked and barefoot, like a captive, ==a living sign== of what awaits [[Mitsřayim]] and [[Koush|Kūsh]], in whom people were putting their trust (*Isaiah* 20:1-6). [[Sargon-melekh-d-ʾAshshur|Sařgōn]]'s inscriptions tell of the same campaign. Azuru, the king of the city, had stopped paying the tribute. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] besieged ʾAshdōd, took it, and ==set a governor over it==. That was about 712 BCE. Earlier, [[ʿUzziyyāhū]] had torn down its wall (*2 Chronicles* 26:6). [[Tsefanyah|Tsəfanyāh]] announces that it will be driven out at high noon (*Zephaniah* 2:4).
+The city remains in the words of the **nəvīʾīm**. When the general of [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** of [[ʾAssur|ʾAshshūř]], comes to take it, [[Yeshaʿyahu|YəshaʿYāhū]] walks for three years naked and barefoot, like a captive, ==a living sign== of what awaits [[Mitsřayim]] and [[Koush|Kūsh]], in whom people were putting their trust (*Isaiah* 20:1-6). [[Sargon-melekh-d-ʾAshshur|Sařgōn]]'s inscriptions tell of the same campaign. Azuru, the king of the city, had stopped paying the tribute. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] besieged ʾAshdōd, took it, and ==set a governor over it==. That was about 712 BCE. Earlier, [[ʿUzziYYāhū]] had torn down its wall (*2 Chronicles* 26:6). [[Tsefanyah|TsəfanYāh]] announces that it will be driven out at high noon (*Zephaniah* 2:4).
 
-On the return from exile, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] finds men of [[Yehudah|Yəhūdāh]] married to women of ʾAshdōd. “*Half of their sons spoke ʾashdōdīth, and they did not know how to speak yəhūdīth*” (*Nehemiah* 13:23-24). The verb rendered as “know” is **nākhař**, the one by which ==a thing is placed inside or outside==. The city has entered the houses through the mouths of the children.
+On the return from exile, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] finds men of [[Yehudah|Yəhūdāh]] married to women of ʾAshdōd. “*Half of their sons spoke ʾashdōdīth, and they did not know how to speak yəhūdīth*” (*Nehemiah* 13:23-24). The verb rendered as “know” is **nākhař**, the one by which ==a thing is placed inside or outside==. The city has entered the houses through the mouths of the children.
 
 In the *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], after leaving the eunuch on the road to [[ʿAzzāh]], “*was found at Azōtos*”, and he announced the good news from town to town along the coast (*Acts of the Apostles* 8:40).
 
@@ -38,7 +38,7 @@ Next to (*ʾAshdōd* / אַשְׁדּוֹד), the Greek (*Azōtos* / Ἄζωτο
 
 ## See also
 
-The five cities: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] and ʾAshdōd. The champion who falls in the same way, on his face: [[Golyat|Golyāth]]. The **nāvīʾ** who walks naked because of it: [[Yeshaʿyahu|Yəshaʿyāhū]].
+The five cities: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] and ʾAshdōd. The champion who falls in the same way, on his face: [[Golyat|Golyāth]]. The **nāvīʾ** who walks naked because of it: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## How we know this
 
@@ -52,3 +52,5 @@ The five cities: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshq
 
 795 · אַשְׁדּוֹד
 G108 · Ἄζωτος
+
+Nature : lieu

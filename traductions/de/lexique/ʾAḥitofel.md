@@ -38,7 +38,7 @@ Aber [[ʾAvshalom|ʾAvshālōm]] will auch [[Ḥushay|Ḥūshay]] hören. Der sc
 
 Der Text erklärt seine Tat nicht. Vielleicht hatte er verstanden, dass der Aufstand verloren war und dass [[Dawid|Dāwid]] zurückkommen würde. Sein Sohn [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] wird zu den besten Kämpfern von [[Dawid|Dāwid]] gezählt (*2. Samuel* 23:34).
 
-Beim **mèlèkh** nehmen andere den Platz des Ratgebers ein: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], Sohn von [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], und [[ʾEvyatar|ʾÈvyāthāř]] (*1. Chronik* 27:34).
+Beim **mèlèkh** nehmen andere den Platz des Ratgebers ein: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], Sohn von [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], und [[ʾEvyatar|ʾÈvyāthāř]] (*1. Chronik* 27:34).
 
 ## Siehe auch
 
@@ -52,3 +52,5 @@ Der Sohn: [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]].
 ## Source
 
 302 · אֲחִיתֹפֶל
+
+Nature : personne

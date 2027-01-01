@@ -32,3 +32,5 @@
 ## Source
 
 8477 · תַּחַשׁ
+
+Nature : personne

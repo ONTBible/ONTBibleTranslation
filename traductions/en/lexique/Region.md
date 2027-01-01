@@ -35,3 +35,5 @@ The stop before: [[Surakousai]]. The stop after: [[Potioloi]]. The country: [[It
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

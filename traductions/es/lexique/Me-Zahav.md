@@ -13,7 +13,7 @@
 
 ## Al final de una familia
 
-La lista de los reyes de [[ʾEdom|ʾĔdōm]] termina con una mujer, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. Es hija de [[Matred|Matřéd]], y [[Matred|Matřéd]] es «*hija de Mé Zāhāv*» (*Génesis* 36:39; *1 Crónicas* 1:50).
+La lista de los reyes de [[ʾEdom|ʾĔdōm]] termina con una mujer, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]. Es hija de [[Matred|Matřéd]], y [[Matred|Matřéd]] es «*hija de Mé Zāhāv*» (*Génesis* 36:39; *1 Crónicas* 1:50).
 
 De costumbre se entiende que Mé Zāhāv es el padre de [[Matred|Matřéd]]. Pero «aguas de oro» se parece también a un nombre de lugar, y en hebreo se puede ser «hija» de una ciudad. El texto no da nada para decidir.
 
@@ -30,3 +30,5 @@ Su hija: [[Matred|Matřéd]].
 ## Source
 
 4314 · מֵי זָהָב
+
+Nature : personne

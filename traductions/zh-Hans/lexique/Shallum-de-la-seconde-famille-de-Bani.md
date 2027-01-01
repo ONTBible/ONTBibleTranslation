@@ -15,7 +15,7 @@
 
 ## 一个守门人，还有他
 
-名单上有两个 Shallūm（沙勒鲁¯姆），都是因为娶了外族女子。[[Shallum-portier-marie-à-une-etrangere|一个]]看守圣殿的门（*以斯拉记* 10:24）。另一个就是这一位，[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族的第二十五个（*以斯拉记* 10:42）。这是圣经里最常见的名字之一：有十三个人叫这个名字，其中有 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆），[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的一位 **mèlèkh**（麦列赫），这位王只作了一个月（*列王纪下* 15:13）。
+名单上有两个 Shallūm（沙勒鲁¯姆），都是因为娶了外族女子。[[Shallum-portier-marie-à-une-etrangere|一个]]看守圣殿的门（*以斯拉记* 10:24）。另一个就是这一位，[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族的第二十五个（*以斯拉记* 10:42）。这是圣经里最常见的名字之一：有十三个人叫这个名字，其中有 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆），[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的一位 **mèlèkh**（麦列赫），这位王只作了一个月（*列王纪下* 15:13）。
 
 ## 同名的人
 
@@ -23,15 +23,15 @@
 
 - [[Shallum-fils-de-Shaʾul|Shallum（沙勒鲁姆），Shāʾūl（沙¯乌¯勒）的儿子]]
 - [[Shallum-fils-de-Tiqwah|Shallum（沙勒鲁姆），Tiqwāh（提刻娃¯°）的儿子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），Yiřməyāhū（易尔默雅¯胡¯）父亲的兄弟]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），YiřməYāhū（易尔默雅¯胡¯）父亲的兄弟]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum（沙勒鲁姆），娶了外族女人的守门人]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），Maʿăséyāhū（玛亚˘塞雅¯胡¯）的父亲]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），Yəḥizqiyyāhū（耶希兹季伊雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），MaʿăséYāhū（玛亚˘塞雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），YəḥizqiYYāhū（耶希兹季伊雅¯胡¯）的父亲]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm（沙勒鲁¯姆），Hallōḥésh（哈勒罗¯黑什）的儿子]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm（沙勒鲁¯姆），Qōřéʾ（廓¯嘞′）的儿子]]
 - [[Shallum-fils-de-Sismay|Shallūm（沙勒鲁¯姆），Sismay（西斯玛伊）的儿子]]
 - [[Shallum-fils-de-Tsadoq|Shallūm（沙勒鲁¯姆），Tsādōq（察¯多¯刻）的儿子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Shallum-fils-de-Yavesh|Shallūm（沙勒鲁¯姆），Yāvésh（雅¯韦什）的儿子]]
 
 ## 我们从哪里知道
@@ -45,3 +45,5 @@
 — · שַׁלּוּם
 
 叫这个名字的不止一个人；编号 7967 是他们共用的。
+
+Nature : personne

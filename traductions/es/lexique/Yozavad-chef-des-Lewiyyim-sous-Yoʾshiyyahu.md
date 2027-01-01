@@ -1,4 +1,4 @@
-# Yōzāvād, jefe de los Ləwiyyim bajo Yoʾshiyyāhū
+# Yōzāvād, jefe de los Ləwiyyim bajo YoʾshiYYāhū
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## El sexto donante
 
-Yōzāvād cierra la lista de los jefes que dan animales a los [[Lewi|Ləwiyyim]] para *pèsaḥ*, el año dieciocho de [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Crónicas* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] y un [[Konanyahu|Kōnanyāhū]] se encontraban ya juntos en una lista del Templo, unos cien años antes (*2 Crónicas* 31:13). Son, pues, otros hombres. Los mismos nombres volvían a servir entre los [[Lewi|Ləwiyyim]].
+Yōzāvād cierra la lista de los jefes que dan animales a los [[Lewi|Ləwiyyim]] para *pèsaḥ*, el año dieciocho de [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2 Crónicas* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] y un [[Konanyahu|KōnanYāhū]] se encontraban ya juntos en una lista del Templo, unos cien años antes (*2 Crónicas* 31:13). Son, pues, otros hombres. Los mismos nombres volvían a servir entre los [[Lewi|Ləwiyyim]].
 
 ## El mismo nombre
 
@@ -28,7 +28,7 @@ Otras diez personas lo llevan.
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, primero de ese nombre entre los de Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, que explica la tōřāh]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, segundo de ese nombre entre los de Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, supervisor bajo Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras diez personas lo llevan.
 — · יוֹזָבָד
 
 Varias personas llevan este nombre; el número 3107 es el de todas ellas.
+
+Nature : personne

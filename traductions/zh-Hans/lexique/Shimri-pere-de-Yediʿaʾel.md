@@ -1,4 +1,4 @@
-# Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲
+# Shimřī（席姆哩¯），YədīʿăʾÉl（耶迪¯亚˘埃勒）的父亲
 
 ## 读音
 
@@ -14,20 +14,20 @@
 
 ## 两个儿子去打仗
 
-Shimřī（席姆哩¯）看着两个儿子离家，[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]（耶迪¯亚˘埃勒）和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。他们两个都算在 [[Dawid|Dāwid]]（达¯威德）的勇猛的人里（*历代志上* 11:45）。
+Shimřī（席姆哩¯）看着两个儿子离家，[[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。他们两个都算在 [[Dawid|Dāwid]]（达¯威德）的勇猛的人里（*历代志上* 11:45）。
 
 至于他自己，我们只知道他的名字，也许还有他的来历：这一家被称为“Tītsī”，这个词现在没有人能解释。圣所的一个守门人也叫 [[Shimri-fils-de-Ḥosah|Shimřī]]（席姆哩¯；*历代志上* 26:10）。守门人，名字出自“看守”这个动词：真是人如其名。
 
 ## 另见
 
-儿女：[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]（耶迪¯亚˘埃勒）和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。
+儿女：[[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）和 [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]（约海¯′）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī（席姆哩¯），ʾĔlītsāfān（艾˘利¯察¯法¯恩）的后代]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Shimri-fils-de-Ḥosah|Shimřī（席姆哩¯），Ḥosāh（豁萨¯°）的儿子]]
 
 ## 我们从哪里知道
@@ -42,3 +42,5 @@ Shimřī（席姆哩¯）看着两个儿子离家，[[Yediʿaʾel-fils-de-Shimri
 — · שִׁמְרִי
 
 叫这个名字的不止一个人；编号 8113 是他们共用的。
+
+Nature : personne

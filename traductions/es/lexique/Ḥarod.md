@@ -40,3 +40,5 @@ El que acampa allí: [[Gidʿon|Gidʿōn]]. La colina de enfrente: [[Moreh|Mōř�
 ## Source
 
 5878 · עֵין חֲרֹד
+
+Nature : lieu

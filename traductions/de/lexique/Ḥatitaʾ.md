@@ -24,3 +24,5 @@ Die Söhne von Ḥătītāʾ sind Torhüter. Sie kommen aus [[Bavel|Bāvèl]] zu
 ## Source
 
 2410 · חֲטִיטָא
+
+Nature : personne

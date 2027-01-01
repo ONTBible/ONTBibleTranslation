@@ -27,3 +27,5 @@ Su territorio está en el mediodía, alrededor de [[Beʾer-Shevaʿ|Bəʾéř Sh�
 ## Source
 
 3439 · יְשׁוֹחָיָה
+
+Nature : personne

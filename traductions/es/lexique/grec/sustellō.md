@@ -13,7 +13,7 @@ Arrecia el viento, y el marinero recoge vela. Una serpiente se encoge sobre sí 
 
 ### Un muerto, y el tiempo
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] acaba de caer muerto al oír las palabras de [[Kefaʾ|Kéfāʾ]]. «*Los más jóvenes se levantaron y lo* sunesteilan, *luego se lo llevaron y lo enterraron*» (*Hechos de los Apóstoles* 5:6). Se suele entender que envuelven el cuerpo, apretado en una tela; el versículo no nombra la tela.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] acaba de caer muerto al oír las palabras de [[Kefaʾ|Kéfāʾ]]. «*Los más jóvenes se levantaron y lo* sunesteilan, *luego se lo llevaron y lo enterraron*» (*Hechos de los Apóstoles* 5:6). Se suele entender que envuelven el cuerpo, apretado en una tela; el versículo no nombra la tela.
 
 A los corintios, [[Shaʾul-de-Tarsos|Shāʾūl]] les escribe: «*el momento está* sunestalmenos» (*1 Corintios* 7:29). En español decimos que el tiempo es «corto». El griego hace ver ==un tiempo que alguien ha recogido==, como la vela.
 

@@ -14,7 +14,7 @@
 
 ## At the head of the servants of the sanctuary
 
-The [[Netinim|nəthīnīm]], “the given ones”, help the [[Lewi|Ləwiyyim]] in the house of God. In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], they live in the [[ʿOfel|ʿOfèl]], very close to the Water Gate (*Nehemiah* 3:26). Tsīḥāʾ and [[Gishpaʾ|Gishpāʾ]] lead them (*Nehemiah* 11:21).
+The [[Netinim|nəthīnīm]], “the given ones”, help the [[Lewi|Ləwiyyim]] in the house of God. In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], they live in the [[ʿOfel|ʿOfèl]], very close to the Water Gate (*Nehemiah* 3:26). Tsīḥāʾ and [[Gishpaʾ|Gishpāʾ]] lead them (*Nehemiah* 11:21).
 
 In the list of the [[Netinim|nəthīnīm]] back from [[Bavel|Bāvèl]], the first family is that of the [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|sons of Tsīḥāʾ]] (*Ezra* 2:43). He is perhaps its head, called by the name of his family. The text does not say.
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · צִיחָא
 
 Several people bear this name; the number 6727 belongs to all of them.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 Méshāʾ is the third of the seven sons that [[Shaḥarayim|Shaḥăřayim]] has by [[Ḥodesh|Ḥodèsh]], in the country of [[Moʾav|Mōʾāv]] (*1 Chronicles* 8:9).
 
-That land had a **mèlèkh**, a king, called [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. He raised sheep and had to deliver a hundred thousand of them to the king of [[Yisraʾel|Yisřāʾél]] (*2 Kings* 3:4). The two names sound alike, but they do not end with the same letter. The Bible makes no link between the two men.
+That land had a **mèlèkh**, a king, called [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. He raised sheep and had to deliver a hundred thousand of them to the king of [[Yisraʾel|YisřāʾÉl]] (*2 Kings* 3:4). The two names sound alike, but they do not end with the same letter. The Bible makes no link between the two men.
 
 ## See also
 
@@ -32,3 +32,5 @@ Brothers: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Malk
 ## Source
 
 4331 · מֵישָׁא
+
+Nature : personne

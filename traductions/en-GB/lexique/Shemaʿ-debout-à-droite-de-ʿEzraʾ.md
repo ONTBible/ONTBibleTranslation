@@ -15,14 +15,14 @@
 
 Everything, that morning, happens through the ear. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads before all those who are able “*to understand by listening*”, men and women, “*and the ears of all the people towards the book*” (*Nehemiah* 8:2-3).
 
-Shèmaʿ is the second on the reader's right, between [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] and [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh]] (*Nehemiah* 8:4). The text does not stop on his name. That is all we know about him.
+Shèmaʿ is the second on the reader's right, between [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh]] and [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh]] (*Nehemiah* 8:4). The text does not stop on his name. That is all we know about him.
 
 ## The same name
 
 Three other people bear it.
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ, leader in ʾAyyālōn]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, son of Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, son of YōʾÉl]]
 - [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ, son of Ḥèvřōn]]
 
 ## How we know this
@@ -37,3 +37,5 @@ Three other people bear it.
 — · שֶׁמַע
 
 Several people bear this name; the number 8087 belongs to all of them.
+
+Nature : personne

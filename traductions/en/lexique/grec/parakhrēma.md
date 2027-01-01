@@ -15,7 +15,7 @@
 
 ### Bodies that answer
 
-*Luke* uses it ten times, *Acts of the Apostles* six; elsewhere it is found only twice, in *Matthew*, for a fig tree that withers. In *Luke*, eight uses out of ten go with a body restored. The mouth of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] opens, a bent woman straightens up, a blind man sees. In *Acts of the Apostles*, [[Kefaʾ|Kéfāʾ]] lifts a man by the right hand: “parakhrēma *his feet and his ankles were made firm*” (*Acts of the Apostles* 3:7).
+*Luke* uses it ten times, *Acts of the Apostles* six; elsewhere it is found only twice, in *Matthew*, for a fig tree that withers. In *Luke*, eight uses out of ten go with a body restored. The mouth of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] opens, a bent woman straightens up, a blind man sees. In *Acts of the Apostles*, [[Kefaʾ|Kéfāʾ]] lifts a man by the right hand: “parakhrēma *his feet and his ankles were made firm*” (*Acts of the Apostles* 3:7).
 
 Death can move just as fast. [[Shappiraʾ|Shappīřāʾ]] falls *parakhrēma* at the feet of [[Kefaʾ|Kéfāʾ]] and breathes her last (*Acts of the Apostles* 5:10).
 

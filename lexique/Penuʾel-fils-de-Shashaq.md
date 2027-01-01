@@ -1,4 +1,4 @@
-# Pənūʾél, fils de Shāshāq
+# PənūʾÉl, fils de Shāshāq
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל). Le nom veut dire « face de Dieu ».
+(*PənūʾÉl* / פְּנוּאֵל). Le nom veut dire « face de Dieu ».
 
 ## Le nom donné par Yaʿăqov
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait appelé ainsi un lieu près du [[Yarden|Yařdén]], après y avoir lutté toute une nuit : « *j'ai vu* **ʾĔlohīm** *face à face* » (*Genèse* 32:31 (32:30)).
 
-Ici, c'est le nom d'un homme, le dernier des onze fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:25). Les anciens scribes ont gardé deux façons de l'écrire, Pənīʾél et Pənūʾél. Le récit de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] connaît aussi ces deux formes.
+Ici, c'est le nom d'un homme, le dernier des onze fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:25). Les anciens scribes ont gardé deux façons de l'écrire, PənīʾÉl et PənūʾÉl. Le récit de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] connaît aussi ces deux formes.
 
 ## Voir aussi
 
 Sa maison : [[Shashaq|Shāshāq]] son père.
 
-Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] et [[Yifdeyah|Yifdəyāh]].
+Ses frères : [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] et [[Yifdeyah|YifdəYāh]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Penuʾel-pere-de-Gedor|Pənūʾél, père de Gədoř]]
-- [[Penuʾel|Pənūʾél, père de Ḥannāh]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl, père de Gədoř]]
+- [[Penuʾel|PənūʾÉl, père de Ḥannāh]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · פְּנוּאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 6439 est le leur à toutes.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 La phrase vient de *Psaumes* 102:27 (102:26). L'hébreu y a le verbe (*ʿāmad* / עָמַד | *diamenō* / διαμένω), se tenir debout. Dans la Septante, la traduction grecque de la Bible hébraïque, ce verbe est derrière cinq emplois sur dix.
 
-Le mot vaut aussi pour des hommes : « *Vous, vous êtes ceux qui sont* diamemenēkotes *avec moi dans mes épreuves* » (*Luc* 22:28). Il vaut pour un état : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sort du Temple et reste muet (*Luc* 1:22). Et des moqueurs s'en servent pour dire que rien ne bouge : « *tout* diamenei *ainsi depuis le commencement de la création* » (*2 Pierre* 3:4).
+Le mot vaut aussi pour des hommes : « *Vous, vous êtes ceux qui sont* diamemenēkotes *avec moi dans mes épreuves* » (*Luc* 22:28). Il vaut pour un état : [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sort du Temple et reste muet (*Luc* 1:22). Et des moqueurs s'en servent pour dire que rien ne bouge : « *tout* diamenei *ainsi depuis le commencement de la création* » (*2 Pierre* 3:4).
 
 ## D'où nous le savons
 

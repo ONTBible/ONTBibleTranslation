@@ -39,3 +39,5 @@ Gadaraは[[Dekapolis]]（デカポリ゚ㇲ′）の町の一つです。遺跡�
 ## Source
 
 G1046 · Γαδαρηνός
+
+Nature : lieu

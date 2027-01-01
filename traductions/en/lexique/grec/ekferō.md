@@ -10,7 +10,7 @@
 
 “*Quick,* exenenkate *the finest robe, and dress him*” (*Luke* 15:22). The son has come back, and the father is speaking to his servants. (*ekferō* / ἐκφέρω) is to carry outside, from *ek*, “out of”, and *ferō*, “to carry”.
 
-People can be brought out too. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes a blind man by the hand and leads him out of the village (*Mark* 8:23). And the dead are carried out: this is the Greek word for the departure to the grave. The young men wrap up [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], “*and,* exenenkantes, *they buried him*”, “having carried him out” (*Acts of the Apostles* 5:6).
+People can be brought out too. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes a blind man by the hand and leads him out of the village (*Mark* 8:23). And the dead are carried out: this is the Greek word for the departure to the grave. The young men wrap up [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], “*and,* exenenkantes, *they buried him*”, “having carried him out” (*Acts of the Apostles* 5:6).
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the verb stands 39 times out of 44 for (*yātsāʾ* / יָצָא | *ekferō* / ἐκφέρω), “to go out”, in the form that means “to make go out”.
 

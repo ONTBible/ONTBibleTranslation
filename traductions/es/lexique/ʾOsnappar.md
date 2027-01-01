@@ -27,3 +27,5 @@ Hablan con respeto del rey que los arrancó de su país. Escriben al rey de [[Pa
 ## Source
 
 620 · אָסְנַפַּר
+
+Nature : personne

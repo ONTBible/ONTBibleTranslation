@@ -20,7 +20,7 @@
 
 然后 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）把他们领到他面前：大的，[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°），对着老人的右手；小的，ʾÈfřayim（艾夫喇易姆），对着他的左手。老人==把两手交叉==（*sikkél ʾèth（艾思）-yādāw*）。他把右手放在 ʾÈfřayim（艾夫喇易姆）头上，“*他是小的*”，把左手放在 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）头上（创世记 48:14）。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）想把手挪正。父亲不肯：“*我知道，我儿，我知道*”（创世记 48:19）。
 
-他就赋予他们能力：“[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）*要指着你来赋予人能力，说：愿 **ʾĔlohīm**（艾˘罗熙¯姆）使你像 ʾÈfřayim（艾夫喇易姆），像 [[Menashsheh-fils-de-Yosef|Mənashshèh]]*（默纳什榭°）”（创世记 48:20）。==他把 ʾÈfřayim（艾夫喇易姆）放在前面。==又是小的走到了前头——就像 [[Yitsḥāq]]（易茨海¯刻）在 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）前面，[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）在 [[ʿÉsāw]]（蔼萨¯邬）前面。
+他就赋予他们能力：“[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）*要指着你来赋予人能力，说：愿 **ʾĔlohīm**（艾˘罗熙¯姆）使你像 ʾÈfřayim（艾夫喇易姆），像 [[Menashsheh-fils-de-Yosef|Mənashshèh]]*（默纳什榭°）”（创世记 48:20）。==他把 ʾÈfřayim（艾夫喇易姆）放在前面。==又是小的走到了前头——就像 [[Yitsḥāq]]（易茨海¯刻）在 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）前面，[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）在 [[ʿÉsāw]]（蔼萨¯邬）前面。
 
 ## 一位哀哭的父亲
 
@@ -32,7 +32,7 @@
 
 他的哥哥：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）。
 
-交叉双手的人：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），故事在这里叫他 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）。
+交叉双手的人：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗），故事在这里叫他 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）。
 
 他的名字后来成了什么：[[ʾÈfřayim]]（艾夫喇易姆），那个支派，后来是北方的王国。
 
@@ -48,3 +48,5 @@
 — · אֶפְרַיִם
 
 这个名字说的多半是支派和王国，说到给它们名字的那个人，要少得多。
+
+Nature : personne · peuple

@@ -1,4 +1,4 @@
-# Nəʿařyāh, hijo de Shəmaʿyāh
+# NəʿařYāh, hijo de ShəmaʿYāh
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*Nəʿařyāh* / נְעַרְיָה). El nombre significa «muchacho de Yāh», en el sentido de joven servidor: *naʿař* es el muchacho. *Yāh* es una forma corta de **YHWH**.
+(*NəʿařYāh* / נְעַרְיָה). El nombre significa «muchacho de Yāh», en el sentido de joven servidor: *naʿař* es el muchacho. *Yāh* es una forma corta de **YHWH**.
 
 ## El cuarto hijo, y la continuación del linaje
 
-[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] tiene varios hijos, y Nəʿařyāh es solo el cuarto (*1 Crónicas* 3:22). Sin embargo, es su rama la que la lista elige seguir. Le da tres hijos y los cuenta: «*tres*» (*1 Crónicas* 3:23). Luego el mayor de los tres, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], tendrá siete hijos. Estamos así a dos generaciones del final de la lista, que comenzó con [[Dawid|Dāwid]].
+[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] tiene varios hijos, y NəʿařYāh es solo el cuarto (*1 Crónicas* 3:22). Sin embargo, es su rama la que la lista elige seguir. Le da tres hijos y los cuenta: «*tres*» (*1 Crónicas* 3:23). Luego el mayor de los tres, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], tendrá siete hijos. Estamos así a dos generaciones del final de la lista, que comenzó con [[Dawid|Dāwid]].
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], su padre.
 
 Sus hermanos: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]] y [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
-Sus hijos: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]] y [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Sus hijos: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]] y [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh, hijo de Yishʿī]]
+- [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh, hijo de Yishʿī]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · נְעַרְיָה
 
 Varias personas llevan este nombre; el número 5294 es el de todas ellas.
+
+Nature : personne

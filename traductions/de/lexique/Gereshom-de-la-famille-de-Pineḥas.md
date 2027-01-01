@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · גֵּרְשֹׁם
 
 Mehrere Personen tragen diesen Namen; die Nummer 1647 gehört ihnen allen.
+
+Nature : personne

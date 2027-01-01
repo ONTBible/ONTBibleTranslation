@@ -17,21 +17,21 @@ Taḥpanḥés guarda la entrada de [[Mitsrayim|Mitsřayim]], por el lado del or
 
 ## Los que huyen
 
-[[Yerushalayim|Yəřūshālayim]] acaba de ser destruida. [[Bavel|Bāvèl]] dejó un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], y acaban de matarlo. Los que quedan tienen miedo del castigo (*Jeremías* 41:18). [[Yirmeyahu|Yiřməyāhū]] les dice que no se vayan. Se van de todos modos, y ==se lo llevan con ellos==, a él y a [[Barukh|Bāřūkh]]. «*Llegaron hasta* Taḥpanḥés» (*Jeremías* 43:5-7).
+[[Yerushalayim|Yəřūshālayim]] acaba de ser destruida. [[Bavel|Bāvèl]] dejó un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], y acaban de matarlo. Los que quedan tienen miedo del castigo (*Jeremías* 41:18). [[Yirmeyahu|YiřməYāhū]] les dice que no se vayan. Se van de todos modos, y ==se lo llevan con ellos==, a él y a [[Barukh|Bāřūkh]]. «*Llegaron hasta* Taḥpanḥés» (*Jeremías* 43:5-7).
 
 ## Las piedras bajo el pavimento
 
-[[Parʿoh|Pařʿoh]] tiene una casa en la ciudad. **YHWH** le dice a [[Yirmeyahu|Yiřməyāhū]] que tome piedras grandes y las entierre delante de la entrada, bajo el pavimento de ladrillos. Unos hombres de [[Yehudah|Yəhūdāh]] tienen que ver cómo lo hace.
+[[Parʿoh|Pařʿoh]] tiene una casa en la ciudad. **YHWH** le dice a [[Yirmeyahu|YiřməYāhū]] que tome piedras grandes y las entierre delante de la entrada, bajo el pavimento de ladrillos. Unos hombres de [[Yehudah|Yəhūdāh]] tienen que ver cómo lo hace.
 
 Luego tiene que hablar: [[Nevukhadnettsar|Nəvūkhadnètstsař]] vendrá hasta aquí, y «*pondré su trono encima de estas piedras*» (*Jeremías* 43:8-10). Creyeron poner una frontera entre ellos y [[Bavel|Bāvèl]]. [[Bavel|Bāvèl]] cruzará la frontera.
 
 ## La terraza de ladrillos
 
-En 1886, el arqueólogo Flinders Petrie excavó el montículo. Encontró allí un fuerte, y delante del fuerte una gran terraza de ladrillos. Pensó que era el pavimento de [[Yirmeyahu|Yiřməyāhū]]. Es posible, no está probado. La gente del lugar llamaba a la ruina «el castillo de la hija del [[Ioudaioi|Yəhūdī]]».
+En 1886, el arqueólogo Flinders Petrie excavó el montículo. Encontró allí un fuerte, y delante del fuerte una gran terraza de ladrillos. Pensó que era el pavimento de [[Yirmeyahu|YiřməYāhū]]. Es posible, no está probado. La gente del lugar llamaba a la ruina «el castillo de la hija del [[Ioudaioi|Yəhūdī]]».
 
 ## Ver también
 
-Los que llegan allí: [[Yirmeyahu|Yiřməyāhū]], [[Barukh|Bāřūkh]], [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. Aquel de quien huyen: [[Nevukhadnettsar|Nəvūkhadnètstsař]].
+Los que llegan allí: [[Yirmeyahu|YiřməYāhū]], [[Barukh|Bāřūkh]], [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. Aquel de quien huyen: [[Nevukhadnettsar|Nəvūkhadnètstsař]].
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Los que llegan allí: [[Yirmeyahu|Yiřməyāhū]], [[Barukh|Bāřūkh]], [[Yoḥ
 ## Source
 
 8471 · תַּחְפַּנְחֵס
+
+Nature : lieu

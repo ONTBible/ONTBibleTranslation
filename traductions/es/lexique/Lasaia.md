@@ -35,3 +35,5 @@ El puerto vecino: [[Kaloi-Limenes|Kaloi Limenes]]. La isla: [[Krete|Krētē]].
 ## Source
 
 G2996 · Λασαία
+
+Nature : lieu

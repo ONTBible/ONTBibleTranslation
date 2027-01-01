@@ -22,7 +22,7 @@ Los discípulos lo emplean a su vez, y fuera de lugar, contra los que traen niñ
 
 ### Dejarle el reproche al Señor
 
-Frente al *diabolos*, el acusador, [[Mikhaʾel|Mīkhāʾél]] no se atreve a pronunciar un juicio injurioso. Solo dice: «*Que el Señor te* epitimēsai» (*Judas* 1:9). La frase se parece mucho a la de *Zacarías* 3:2, dirigida a **ha-sātān**, donde el hebreo tiene *gāʿař*.
+Frente al *diabolos*, el acusador, [[Mikhaʾel|MīkhāʾÉl]] no se atreve a pronunciar un juicio injurioso. Solo dice: «*Que el Señor te* epitimēsai» (*Judas* 1:9). La frase se parece mucho a la de *Zacarías* 3:2, dirigida a **ha-sātān**, donde el hebreo tiene *gāʿař*.
 
 ## Cómo lo sabemos
 

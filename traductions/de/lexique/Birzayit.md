@@ -13,13 +13,13 @@
 
 ## Ein Mann, eine Frau oder ein Dorf?
 
-Ein kleiner Satz und sonst nichts: [[Malkiʾel|Malkīʾél]], aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], ist „*der Vater von Biřzāyith*“ (*1. Chronik* 7:31).
+Ein kleiner Satz und sonst nichts: [[Malkiʾel|MalkīʾÉl]], aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], ist „*der Vater von Biřzāyith*“ (*1. Chronik* 7:31).
 
 In diesen Listen kann „Vater“ auch Gründer bedeuten: Man sagt von jemandem, er sei der Vater einer Stadt. Biřzāyith ist also vielleicht ein Ort. Übrigens haben auch die Abschreiber gezögert. Die geschriebenen Buchstaben ergeben ein anderes Wort, Biřzōth oder etwas Ähnliches, und die Überlieferung verlangt, Biřzāyith zu lesen.
 
 ## Siehe auch
 
-Das Haus: [[Malkiʾel|Malkīʾél]], der Vater.
+Das Haus: [[Malkiʾel|MalkīʾÉl]], der Vater.
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Das Haus: [[Malkiʾel|Malkīʾél]], der Vater.
 ## Source
 
 1269 · בִּרְזָיִת
+
+Nature : personne · lieu

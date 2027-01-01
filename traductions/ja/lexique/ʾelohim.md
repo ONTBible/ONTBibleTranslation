@@ -21,7 +21,7 @@
 
 日本語の聖書は、この語を「神」と訳します。日本語の「神」は広いことばです。社に祀られるもの、雷、亡くなって祀られた人。人を超えて、おそれ敬われるものを、そう呼びます。
 
-ヘブライ語の*ʾĕlohīm*（エ˘ロ゚ヒーㇺ）も広い語です。最初の言葉が禁じるのは「*ほかのʾĕlohīm*（エ˘ロ゚ヒーㇺ）」です（出エジプト記 20:3）。[[La-femme-de-ʿEn-Dor|ʿÉn-Dōř（ʿエーン＝ドーㇽ）の女]]は、死者の中から[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）が上って来るのを見て言います。「*ʾĕlohīm（エ˘ロ゚ヒーㇺ）が地から上って来るのが見える*」（サムエル記上 28:13）。この語はたいてい、==人間の身の上を超えるもの==を指します。それが誰なのかは、動詞と物語が教えてくれます。
+ヘブライ語の*ʾĕlohīm*（エ˘ロ゚ヒーㇺ）も広い語です。最初の言葉が禁じるのは「*ほかのʾĕlohīm*（エ˘ロ゚ヒーㇺ）」です（出エジプト記 20:3）。[[La-femme-de-ʿEn-Dor|ʿÉn-Dōř（ʿエーン＝ドーㇽ）の女]]は、死者の中から[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）が上って来るのを見て言います。「*ʾĕlohīm（エ˘ロ゚ヒーㇺ）が地から上って来るのが見える*」（サムエル記上 28:13）。この語はたいてい、==人間の身の上を超えるもの==を指します。それが誰なのかは、動詞と物語が教えてくれます。
 
 ここまでは、似ています。違うのは、最初のページが語ることです。どんなに並はずれているか、どんな姿か、とは語りません。==何をするか==を語ります。
 
@@ -64,7 +64,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は約2600回現れます。*bāřāʾ*（バーラーʾ）の用例は、すべて一つずつ見ました。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֱלֹהִיםの項。諸国の神々、天の存在、[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の影、それから[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の神を、この項に並べています。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֱלֹהִיםの項。諸国の神々、天の存在、[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）の影、それから[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の神を、この項に並べています。
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form)、第124節、この複数形について。多くの神々を拝んでいたころの名残だとは、とても考えにくいと見ています。第145節は、動詞が複数になるいくつかの例を扱っています。
 - John H. Walton、「Creation in Genesis 1:1–2:3 and the Ancient Near East」、*Calvin Theological Journal* 43、2008年、48ページから63ページ。存在するとは働きを持つこと：56-57ページ。神殿での神々の休み：60-61ページ。
 - [*Enūma eliš*、バビロニアの創造の詩](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI)、第6の書板、51行から54行、Electronic Babylonian Libraryの版。
@@ -76,4 +76,4 @@
 
 430 · אֱלֹהִים
 
-Nature : mot
+Nature : nom divin

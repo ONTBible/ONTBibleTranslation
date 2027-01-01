@@ -1,4 +1,4 @@
-# Yiřməyāh, das fünfte der Oberhäupter von Gād
+# YiřməYāh, das fünfte der Oberhäupter von Gād
 
 ## Aussprache
 
@@ -10,20 +10,20 @@
 
 ## Der **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה) bedeutet vielleicht „Yāh löst“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YiřməYāh* / יִרְמְיָה) bedeutet vielleicht „Yāh löst“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Fluss führt Hochwasser
 
-Yiřməyāh ist „*der fünfte*“ der elf Anführer von [[Gad-fils-de-Yaʿaqov|Gād]] (*1. Chronik* 12:11 (12:10)). Um zu kommen, hat seine Truppe den [[Yarden|Yařdén]] im ersten Monat des Jahres überquert. Es ist Frühling: Der Schnee schmilzt, und der Fluss „*füllt alle seine Ufer*“ (*1. Chronik* 12:16 (12:15)). In dieser Jahreszeit ist die Überquerung gefährlich. Sie sind hinübergekommen.
+YiřməYāh ist „*der fünfte*“ der elf Anführer von [[Gad-fils-de-Yaʿaqov|Gād]] (*1. Chronik* 12:11 (12:10)). Um zu kommen, hat seine Truppe den [[Yarden|Yařdén]] im ersten Monat des Jahres überquert. Es ist Frühling: Der Schnee schmilzt, und der Fluss „*füllt alle seine Ufer*“ (*1. Chronik* 12:16 (12:15)). In dieser Jahreszeit ist die Überquerung gefährlich. Sie sind hinübergekommen.
 
-Der zehnte Anführer hat fast denselben Namen, mit einer Silbe mehr: [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. An der Zahl kann man sie unterscheiden.
+Der zehnte Anführer hat fast denselben Namen, mit einer Silbe mehr: [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū]]. An der Zahl kann man sie unterscheiden.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Yirmeyah-de-la-tribu-de-Menashsheh|Yiřməyāh aus dem Stamm Mənashshèh]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén und Familienoberhaupt]]
+- [[Yirmeyah-de-la-tribu-de-Menashsheh|YiřməYāh aus dem Stamm Mənashshèh]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · יִרְמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.
+
+Nature : personne

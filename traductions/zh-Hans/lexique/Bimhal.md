@@ -30,3 +30,5 @@ Bimhāl（比姆哈¯勒）是 [[Yaflet|Yaflét]]（雅夫莱特）的第二个�
 ## Source
 
 1118 · בִּמְהָל
+
+Nature : personne

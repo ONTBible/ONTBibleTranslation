@@ -16,13 +16,13 @@
 
 Zāvūd, Sohn von Nāthān, hat zwei Titel in der Liste der Männer von [[Shelomoh|Shəlomoh]]: Er ist **kohén** und „*Freund des **mèlèkh***“ (*1. Könige* 4:5). Freund des Königs scheint ein richtiges Amt zu sein, das eines Vertrauten, auf den man hört. [[Ḥushay|Ḥūshay]] hatte es bei [[Dawid|Dāwid]] gehabt.
 
-[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], das Oberhaupt der Verwalter, hat ebenfalls einen Vater namens Nāthān. Sie sind wohl Brüder. Ihr Vater ist vielleicht [[Natan-le-naviʾ|der nāvīʾ]], der [[Shelomoh|Shəlomoh]] geholfen hatte, König zu werden. Der Text sagt es nicht.
+[[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū]], das Oberhaupt der Verwalter, hat ebenfalls einen Vater namens Nāthān. Sie sind wohl Brüder. Ihr Vater ist vielleicht [[Natan-le-naviʾ|der nāvīʾ]], der [[Shelomoh|Shəlomoh]] geholfen hatte, König zu werden. Der Text sagt es nicht.
 
 ## Siehe auch
 
 Das Haus: [[Natan-le-naviʾ|Nāthān]], der Vater.
 
-Der Bruder: [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
+Der Bruder: [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Der Bruder: [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
 ## Source
 
 2071 · זָבוּד
+
+Nature : personne

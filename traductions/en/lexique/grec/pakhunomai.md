@@ -11,7 +11,7 @@
 
 A body puts on fat, fruit juice boils down, oil thickens. Greek says all of this with (*pakhunomai* / παχύνομαι), “to become thick”, from *pakhus*, “thick”. It also says it of a mind that grows heavy, for example from too much eating.
 
-The two uses here are the same sentence, taken from [[Yeshaʿyahu|Yəshaʿyāhū]]: “*For the* **lév** *of this people* epakhunthē, *and with their ears they have heard heavily*” (*Matthew* 13:15, *Acts of the Apostles* 28:27). The **lév** is the place where you understand and where you decide. ==Once it has grown thick, it no longer understands.==
+The two uses here are the same sentence, taken from [[Yeshaʿyahu|YəshaʿYāhū]]: “*For the* **lév** *of this people* epakhunthē, *and with their ears they have heard heavily*” (*Matthew* 13:15, *Acts of the Apostles* 28:27). The **lév** is the place where you understand and where you decide. ==Once it has grown thick, it no longer understands.==
 
 The Hebrew of *Isaiah* 6:10 is harsher. It is an order, given to the one who is being sent to speak: “*Make the* **lév** *of this people fat*”. The Septuagint, the Greek translation, had already turned it into a statement of fact, and that is the version the two accounts follow: the Hebrew commands, the Greek says what has happened.
 

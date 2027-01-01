@@ -1,4 +1,4 @@
-# Gəʾūʾél
+# GəʾūʾÉl
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Gəʾūʾél* / גְּאוּאֵל). The name means “majesty of **ʾÉl**”.
+(*GəʾūʾÉl* / גְּאוּאֵל). The name means “majesty of **ʾÉl**”.
 
 ## The twelfth name
 
-The list of the explorers ends with Gəʾūʾél, from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*Numbers* 13:15). Just after, the text adds that [[Mosheh|Moshèh]] changes the name of one of the twelve: [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] will be called [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
+The list of the explorers ends with GəʾūʾÉl, from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*Numbers* 13:15). Just after, the text adds that [[Mosheh|Moshèh]] changes the name of one of the twelve: [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] will be called [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
-Gəʾūʾél goes to the very end of the journey, but he gains nothing from it. The ten men who frightened the people die all at once, struck down before **YHWH** (*Numbers* 14:37). Only [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and [[Kalev|Kālév]] remain alive.
+GəʾūʾÉl goes to the very end of the journey, but he gains nothing from it. The ten men who frightened the people die all at once, struck down before **YHWH** (*Numbers* 14:37). Only [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and [[Kalev|Kālév]] remain alive.
 
 ## See also
 
@@ -31,3 +31,5 @@ House: [[Makhi|Mākhī]], the father.
 ## Source
 
 1345 · גְּאוּאֵל
+
+Nature : personne

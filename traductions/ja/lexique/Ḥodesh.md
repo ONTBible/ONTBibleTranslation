@@ -32,3 +32,5 @@
 ## Source
 
 2321 · חֹדֶשׁ
+
+Nature : personne

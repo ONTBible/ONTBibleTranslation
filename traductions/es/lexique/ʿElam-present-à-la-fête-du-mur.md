@@ -13,7 +13,7 @@
 
 ## El nombre de un país lejano
 
-ʿÉlām es también un país, al oriente de [[Bavel|Bāvèl]]. Su ciudad, [[Shushan|Shūshan]], es aquella donde [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] servía al rey antes de venir a reparar el muro (*Nehemías* 1:1). Un hombre de este nombre está ahora en la casa de Dios, en [[Yerushalayim|Yəřūshālayim]], el día de la fiesta. Es el séptimo de una lista de ocho, que sigue a la de los trompetistas (*Nehemías* 12:42). Nada dice que su familia viniera de allá.
+ʿÉlām es también un país, al oriente de [[Bavel|Bāvèl]]. Su ciudad, [[Shushan|Shūshan]], es aquella donde [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] servía al rey antes de venir a reparar el muro (*Nehemías* 1:1). Un hombre de este nombre está ahora en la casa de Dios, en [[Yerushalayim|Yəřūshālayim]], el día de la fiesta. Es el séptimo de una lista de ocho, que sigue a la de los trompetistas (*Nehemías* 12:42). Nada dice que su familia viniera de allá.
 
 ## El mismo nombre
 
@@ -21,8 +21,8 @@ Otras cinco personas lo llevan.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, antepasado de una familia del primer regreso]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, hijo de Shāshāq]]
 
 ## Cómo lo sabemos
@@ -37,3 +37,5 @@ Otras cinco personas lo llevan.
 — · עֵילָם
 
 Varias personas llevan este nombre; el número 5867 es el de todas ellas.
+
+Nature : personne

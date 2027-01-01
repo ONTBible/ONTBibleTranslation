@@ -31,13 +31,13 @@ Qəʿīlāh（客依¯拉¯°）在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）�
 
 ## 流放以后
 
-重修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的时候，Qəʿīlāh（客依¯拉¯°）区分成两半。两半的首领都来干活，[[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]（海˘沙弗雅¯°）和 [[Bawway]]（巴邬娃伊；*尼希米记* 3:17-18）。
+重修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城墙的时候，Qəʿīlāh（客依¯拉¯°）区分成两半。两半的首领都来干活，[[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]]（海˘沙弗雅¯°）和 [[Bawway]]（巴邬娃伊；*尼希米记* 3:17-18）。
 
 一般认为这座城在 Khirbet Qeila，[[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩）的西北。
 
 ## 另见
 
-救它的人：[[Dawid|Dāwid]]（达¯威德）。到那里找他的人：[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。那位 **kohén**（科亥恩）：[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）。它的首领：[[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]（海˘沙弗雅¯°）、[[Bawway]]（巴邬娃伊）。
+救它的人：[[Dawid|Dāwid]]（达¯威德）。到那里找他的人：[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）。那位 **kohén**（科亥恩）：[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）。它的首领：[[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]]（海˘沙弗雅¯°）、[[Bawway]]（巴邬娃伊）。
 
 ## 我们从哪里知道
 
@@ -48,3 +48,5 @@ Qəʿīlāh（客依¯拉¯°）在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）�
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

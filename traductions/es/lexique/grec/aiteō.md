@@ -8,7 +8,7 @@
 
 ### Pedir para recibir
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ya no puede hablar. Pide una tablilla y escribe (*Lucas* 1:63). A un hombre que nunca ha caminado lo ponen cada día a la puerta del Templo «*para* pedir *limosna*» (*Hechos de los Apóstoles* 3:2). Un hijo le pide pan a su padre (*Mateo* 7:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ya no puede hablar. Pide una tablilla y escribe (*Lucas* 1:63). A un hombre que nunca ha caminado lo ponen cada día a la puerta del Templo «*para* pedir *limosna*» (*Hechos de los Apóstoles* 3:2). Un hijo le pide pan a su padre (*Mateo* 7:9).
 
 Eso es (*aiteō* / αἰτέω). Uno no tiene la cosa, otro la tiene, y se tiende la mano. El español separa *pedir* y *preguntar*; este verbo está del lado de *pedir*: se trata de ==conseguir algo==. Para preguntar, el griego tiene otro verbo, *erōtaō*; pero en esa época los dos se acercan, y se encuentra uno en lugar del otro.
 

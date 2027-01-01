@@ -38,3 +38,5 @@
 ## Source
 
 7643 · שִׂבְמָה
+
+Nature : lieu

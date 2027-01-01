@@ -36,3 +36,5 @@ Where the name comes back: the words of [[Bilʿam|Bilʿām]], *Daniel*, and the 
 ## Source
 
 3794 · כִּתִּים
+
+Nature : peuple · lieu

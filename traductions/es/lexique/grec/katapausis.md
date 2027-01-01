@@ -12,7 +12,7 @@ Se puede nombrar así la parada misma, o el lugar donde uno se para: (*katapausi
 
 ### Un reposo en el que se entra
 
-En la carta a los Hebreos, se «entra» en la *katapausis*. El autor parte de un salmo donde **YHWH** habla de la generación del desierto: «*no entrarán en mi* katapausis» (*Hebreos* 3:11). El hebreo de *Salmos* 95:11 dice (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), el reposo. *Deuteronomio* 12:9 usa esa palabra para el país al que [[Yisraʾel|Yisřāʾél]] todavía no ha llegado.
+En la carta a los Hebreos, se «entra» en la *katapausis*. El autor parte de un salmo donde **YHWH** habla de la generación del desierto: «*no entrarán en mi* katapausis» (*Hebreos* 3:11). El hebreo de *Salmos* 95:11 dice (*mənūḥāh* / מְנוּחָה | *katapausis* / κατάπαυσις), el reposo. *Deuteronomio* 12:9 usa esa palabra para el país al que [[Yisraʾel|YisřāʾÉl]] todavía no ha llegado.
 
 La carta concluye que la promesa de entrar en él sigue en pie (*Hebreos* 4:1).
 

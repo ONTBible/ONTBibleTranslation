@@ -26,7 +26,7 @@ Only *Luke* 3:25 names him: (*Amōs* / Ἀμώς). Just one thing is missing, th
 
 House: [[Naḥum-fils-d-Esli|Naḥūm]], the father.
 
-Son: [[Mattityah-fils-de-ʿAmos|Mattithyāh]].
+Son: [[Mattityah-fils-de-ʿAmos|MattithYāh]].
 
 ## The same name
 
@@ -46,3 +46,5 @@ One other person bears it.
 G301 · Ἀμώς
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

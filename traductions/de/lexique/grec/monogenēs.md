@@ -15,7 +15,7 @@ Die Tradition hat oft „eingeboren“ übersetzt, also „als einziger gezeugt�
 
 ### Der Einzige
 
-Der Brief an die Hebräer sagt es von [[Yitsḥaq|Yitsḥāq]], den [[ʾAvraham|ʾAvřāhām]] darbrachte (*Hebräer* 11:17). Dabei hatte der schon einen ersten Sohn, [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 16:15). In der *Genesis* nennt das Hebräische [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), den Einzigen (*Genesis* 22:2). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dort ein anderes Wort, *agapētos*, „geliebt“. Aber an allen vier Stellen, an denen man *monogenēs* in dieser Übersetzung vergleichen konnte, liegt *yāḥīd* zugrunde. Vier, das ist wenig.
+Der Brief an die Hebräer sagt es von [[Yitsḥaq|Yitsḥāq]], den [[ʾAvraham|ʾAvřāhām]] darbrachte (*Hebräer* 11:17). Dabei hatte der schon einen ersten Sohn, [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 16:15). In der *Genesis* nennt das Hebräische [[Yitsḥaq|Yitsḥāq]] *yāḥīd* (יָחִיד), den Einzigen (*Genesis* 22:2). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dort ein anderes Wort, *agapētos*, „geliebt“. Aber an allen vier Stellen, an denen man *monogenēs* in dieser Übersetzung vergleichen konnte, liegt *yāḥīd* zugrunde. Vier, das ist wenig.
 
 In den Schriften von Johannes gilt das Wort dem Sohn: „**ʾĔlohīm** *hat seinen Sohn, den* monogenē, *in die Welt gesandt, damit wir durch ihn leben*“ (*1. Johannes* 4:9).
 

@@ -21,7 +21,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it 263 times in 
 
 ### Fear, joy, sadness
 
-[[Mattityahu|Mattithyāhū]] has seven of the eleven uses. The magi, when they see the star, “*rejoiced with a* sfodra *great joy*” (*Matthew* 2:10). The disciples fall on their faces and “*were* sfodra *afraid*” (*Matthew* 17:6).
+[[Mattityahu|MattithYāhū]] has seven of the eleven uses. The magi, when they see the star, “*rejoiced with a* sfodra *great joy*” (*Matthew* 2:10). The disciples fall on their faces and “*were* sfodra *afraid*” (*Matthew* 17:6).
 
 In [[Loukas|Lūqās]], a man becomes very sad, “*for he was* sfodra *rich*” (*Luke* 18:23).
 

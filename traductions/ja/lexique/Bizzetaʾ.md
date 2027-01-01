@@ -28,3 +28,5 @@
 ## Source
 
 968 · בִּזְּתָא
+
+Nature : personne

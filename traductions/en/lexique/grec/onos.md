@@ -12,7 +12,7 @@ The donkey, male or female: Greek says (*onos* / ὄνος) for both, and only t
 
 Hebrew has two words. In the Septuagint, the Greek translation of the Hebrew Bible, *onos* answers thirty times out of thirty-five to (*ḥămōř* / חֲמוֹר | *onos* / ὄνος), the donkey, and five times to *ʾāthōn*, the female donkey, like the one that belongs to [[Bilʿam|Bilʿām]] (*Numbers* 22:23).
 
-It is an everyday animal. People untie it from the manger and take it to drink, even on the day of *shabbāth* (*Luke* 13:15). It is also ==the mount of the king who is coming== in [[Zekharyah-le-naviʾ|Zəkhařyāh]], and *Matthew* quotes him: “*Look, your king is coming to you, gentle and mounted on an* onon” (*Matthew* 21:5).
+It is an everyday animal. People untie it from the manger and take it to drink, even on the day of *shabbāth* (*Luke* 13:15). It is also ==the mount of the king who is coming== in [[Zekharyah-le-naviʾ|ZəkhařYāh]], and *Matthew* quotes him: “*Look, your king is coming to you, gentle and mounted on an* onon” (*Matthew* 21:5).
 
 ## How we know this
 

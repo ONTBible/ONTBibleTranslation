@@ -14,14 +14,14 @@
 
 ## Zwei Zahlen für eine Familie
 
-Die Familie von ʾĀřaḥ ist die dritte in der Liste der Rückkehr aus [[Bavel|Bāvèl]]. *Esra* zählt 775 Männer (*Esra* 2:5). *Nehemia* schreibt dieselbe Liste ab und findet nur 652 (*Nehemia* 7:10). Es fehlen 123 Männer, und keines der beiden Bücher erklärt, warum. Später ist eine Tochter von [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], dem Sohn von [[ʾAraḥ-pere-de-Shekhanyah|einem ʾĀřaḥ]], mit [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] verheiratet, dem Gegner von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemia* 6:18). Vielleicht gehörte sie zu dieser Familie.
+Die Familie von ʾĀřaḥ ist die dritte in der Liste der Rückkehr aus [[Bavel|Bāvèl]]. *Esra* zählt 775 Männer (*Esra* 2:5). *Nehemia* schreibt dieselbe Liste ab und findet nur 652 (*Nehemia* 7:10). Es fehlen 123 Männer, und keines der beiden Bücher erklärt, warum. Später ist eine Tochter von [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]], dem Sohn von [[ʾAraḥ-pere-de-Shekhanyah|einem ʾĀřaḥ]], mit [[Toviyyah-l-ʿAmmoni|TōviYYāh]] verheiratet, dem Gegner von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemia* 6:18). Vielleicht gehörte sie zu dieser Familie.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
 - [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, Sohn von ʿUllāʾ]]
-- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, Vater von Shəkhanyāh]]
+- [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, Vater von ShəkhanYāh]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · אָרַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 733 gehört ihnen allen.
+
+Nature : personne

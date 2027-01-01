@@ -1,4 +1,4 @@
-# Bəʿalyāh
+# BəʿalYāh
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Bəʿalyāh* / בְּעַלְיָה) significa «Yāh es señor». *Yāh* es una forma corta de **YHWH**.
+(*BəʿalYāh* / בְּעַלְיָה) significa «Yāh es señor». *Yāh* es una forma corta de **YHWH**.
 
 ## Una palabra peligrosa
 
 «Señor», «dueño», se dice *baʿal*. Es también el nombre de un dios del país, [[Baʿal]], aquel a quien se pedía la lluvia. En tiempos de [[Dawid|Dāwid]], todavía se podía decir de **YHWH** que es *baʿal*, el señor. Más tarde, el libro de *Oseas* ya no querrá esa palabra: «*ya no me llamarás: mi baʿal*» (*Oseas* 2:18 (2:16)).
 
-Bəʿalyāh es uno de los hombres de [[Binyamin|Binyāmin]] que llegaron a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:6 (12:5)). Se lo cita entre [[Yerimot-archer-de-Binyamin|Yəřīmōth]] y [[Shemaryahu|Shəmařyāhū]].
+BəʿalYāh es uno de los hombres de [[Binyamin|Binyāmin]] que llegaron a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:6 (12:5)). Se lo cita entre [[Yerimot-archer-de-Binyamin|Yəřīmōth]] y [[Shemaryahu|ShəmařYāhū]].
 
 ## Cómo lo sabemos
 
@@ -26,3 +26,5 @@ Bəʿalyāh es uno de los hombres de [[Binyamin|Binyāmin]] que llegaron a [[Tsi
 ## Source
 
 1183 · בְּעַלְיָה
+
+Nature : personne

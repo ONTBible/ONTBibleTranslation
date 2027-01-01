@@ -1,4 +1,4 @@
-# ʾÉliyyāh de la familia de ʿÉlām
+# ʾÉliYYāh de la familia de ʿÉlām
 
 ## Pronunciación
 
@@ -10,18 +10,18 @@
 
 ## El **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) significa «Yāh es Dios». Yāh es una forma corta de **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) significa «Yāh es Dios». Yāh es una forma corta de **YHWH**.
 
 ## El mismo nombre que el nāvīʾ
 
-Siglos antes vivía ʾÉliyyāhū, cuyo nombre es una forma larga del mismo nombre. Era un **nāvīʾ**: llevaba la palabra de **YHWH**. Unos cuervos lo alimentaron cerca de un torrente (*1 Reyes* 17:6). Este vive después del regreso de Bāvèl. Es de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], y se casó con una extranjera. Su nombre cierra la línea de su familia, en sexto lugar (*Esdras* 10:26). Un **kohén** llamado también [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] cae en la misma investigación (*Esdras* 10:21).
+Siglos antes vivía ʾÉliYYāhū, cuyo nombre es una forma larga del mismo nombre. Era un **nāvīʾ**: llevaba la palabra de **YHWH**. Unos cuervos lo alimentaron cerca de un torrente (*1 Reyes* 17:6). Este vive después del regreso de Bāvèl. Es de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], y se casó con una extranjera. Su nombre cierra la línea de su familia, en sexto lugar (*Esdras* 10:26). Un **kohén** llamado también [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]] cae en la misma investigación (*Esdras* 10:21).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh, hijo de Yəřoḥām]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh, kohén de la familia de Ḥāřim]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh, hijo de Yəřoḥām]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh, kohén de la familia de Ḥāřim]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras dos personas lo llevan.
 — · אֵלִיָּה
 
 Varias personas llevan este nombre; el número 452 es el de todas ellas.
+
+Nature : personne

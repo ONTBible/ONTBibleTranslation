@@ -8,7 +8,7 @@
 
 Jemand stirbt, und die Seinen kümmern sich um ihn. Diese Sorge um den Toten und die Bestattung, das ist die (*kēdeia* / κηδεία). Dasselbe Wort sagt man auch für die Trauer. Es hat noch eine andere, überraschendere Verwendung: ==die Verbindung, die eine Heirat zwischen zwei Familien schafft==.
 
-[[ʾadam|ʾĀdām]] ist gestorben. [[Mikhaʾel|Mīkhāʾél]] bittet **ʾĔlohīm** „*wegen der* kēdeia *des Leichnams*“ (*Apokalypse des Mose*, Kapitel 38). Daraufhin befiehlt **ʾĔlohīm**, dass sich alle **malʾākhīm** versammeln, jeder nach seinem Rang. Die einen haben Räuchergefäße, die anderen Trompeten, und sie gehen den Leichnam holen.
+[[ʾadam|ʾĀdām]] ist gestorben. [[Mikhaʾel|MīkhāʾÉl]] bittet **ʾĔlohīm** „*wegen der* kēdeia *des Leichnams*“ (*Apokalypse des Mose*, Kapitel 38). Daraufhin befiehlt **ʾĔlohīm**, dass sich alle **malʾākhīm** versammeln, jeder nach seinem Rang. Die einen haben Räuchergefäße, die anderen Trompeten, und sie gehen den Leichnam holen.
 
 ## Woher wir das wissen
 

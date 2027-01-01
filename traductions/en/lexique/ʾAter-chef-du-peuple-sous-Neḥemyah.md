@@ -1,4 +1,4 @@
-# ʾĀtéř, leader of the people under Nəḥèmyāh
+# ʾĀtéř, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## Two names stuck together
 
-At the first return from [[Bavel|Bāvèl]], there were 98 “*sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*” (*Nehemiah* 7:21). ==On the people's pledge, the same two names still follow one another: ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Nehemiah* 10:18 (10:17)).
+At the first return from [[Bavel|Bāvèl]], there were 98 “*sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*” (*Nehemiah* 7:21). ==On the people's pledge, the same two names still follow one another: ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh]]== (*Nehemiah* 10:18 (10:17)).
 
 Is this chance? Perhaps they are two leaders of the same family. Or it is a single double name, counted as two when the list was copied. The text does not allow us to choose.
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · אָטֵר
 
 Several people bear this name; the number 333 belongs to all of them.
+
+Nature : personne

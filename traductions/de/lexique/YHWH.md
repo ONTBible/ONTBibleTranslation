@@ -17,7 +17,7 @@ Das ist spät geschehen, aber nicht erst in der Neuzeit. Die tiberische Traditio
 
 ==Hier tut das waw aber noch etwas anderes==: In den **shémōth**, in denen der Name steckt, klingt es gar nicht wie ein Konsonant. Es trägt ==einen Vokal==.
 
-- 841-mal trägt es den Laut „u“: *Yiřməyāhū*, *Yəshaʿyāhū*.
+- 841-mal trägt es den Laut „u“: *YiřməYāhū*, *YəshaʿYāhū*.
 - 586-mal trägt es den Laut „o“: *Yəhōshuaʿ*, *Yəhōnāthān*.
 
 Das *o* in *Yəhō-* und das *u* in *-yahu* kommen also nicht zu den Konsonanten hinzu. ==Sie sind der dritte Buchstabe selbst.== Es sieht aus wie ein Gerüst aus vier Konsonanten. In Wirklichkeit sind es ==zwei, die klingen==, das yod und das erste he; ==einer, der zum Vokal geworden ist==, das waw; und ==einer, der schweigt==, das he am Ende.
@@ -68,12 +68,12 @@ Mit diesen Vokalen, יְהוִה, steht der Name 306-mal da; 301-mal geht אֲד
 
 ==Ein Name ändert seine Vokale nicht, weil neben ihm ein anderer steht.== Eine Leseanweisung schon. Für diesen Beweis braucht es kein Lehrbuch. Er steht im Text, man muss nur zählen.
 
-Es gibt aber einen Ort, an dem ==niemand daran dachte, den Namen zu verdecken==: die **shémōth**. Ein Vater ruft seinen Sohn *Yiřməyāhū*. Er spricht damit nicht den Namen aus, nur ein Stück davon. Und dieses Stück ist unverhüllt durch die Jahrhunderte gegangen, weil alle es im Mund hatten.
+Es gibt aber einen Ort, an dem ==niemand daran dachte, den Namen zu verdecken==: die **shémōth**. Ein Vater ruft seinen Sohn *YiřməYāhū*. Er spricht damit nicht den Namen aus, nur ein Stück davon. Und dieses Stück ist unverhüllt durch die Jahrhunderte gegangen, weil alle es im Mund hatten.
 
 - Am Anfang, *yəhō-*, 586-mal: *Yəhōshuaʿ*, *Yəhōnāthān*, *Yəhōshāfāt*.
 - Am Anfang, *yō-*, fast 400-mal: *Yōnāthān*, *Yōʾāv*.
-- Am Ende, *-yāhū*, 841-mal: *Yiřməyāhū*, *Yəshaʿyāhū*.
-- Am Ende, *-yāh*, mehr als 700-mal: *Shəmaʿyāh*.
+- Am Ende, *-yāhū*, 841-mal: *YiřməYāhū*, *YəshaʿYāhū*.
+- Am Ende, *-yāh*, mehr als 700-mal: *ShəmaʿYāh*.
 
 Achte auf die Vokale. Am Ende steht ein klares ==a==, *yah*. Am Anfang steht ein ==e==, *yeho*. Man könnte meinen, es seien zwei Namen.
 
@@ -116,7 +116,7 @@ Der Punkt im letzten he heißt ==mappiq==: Er zeigt an, dass man den Buchstaben 
 
 ### Was dafür spricht
 
-- ==*Yāhū* steht in den **shémōth**.== Fällt das letzte he weg, wird auch das kleine *a* nicht mehr gebraucht: Aus *Yāhūah* wird *Yāhū*, genau die Form in *Yiřməyāhū* und *Yəshaʿyāhū*.
+- ==*Yāhū* steht in den **shémōth**.== Fällt das letzte he weg, wird auch das kleine *a* nicht mehr gebraucht: Aus *Yāhūah* wird *Yāhū*, genau die Form in *YiřməYāhū* und *YəshaʿYāhū*.
 - ==Diese Endung gibt es.== Im hebräischen Text stehen 68 Wörter, die auf ein hörbares he mit seinem kleinen *a* enden.
 - ==Ein bekannter **shém** scheint diesen Weg gegangen zu sein.== Neben *Yéshūaʿ* (יֵשׁוּעַ) findet man *Yéshū* (ישו), ohne das ayin und ohne sein kleines *a*. Auf einem Ossuar, einem Kasten für Gebeine, stehen beide Formen nebeneinander. Er kommt aus der Gegend von Jerusalem und aus der Zeit vor dem Jahr 70. Der Vergleich mit dem Namen ist ein Gedanke der ONT.
 - ==*Yāhū* könnte eine vollständige Form sein.== A. Cowley, der die Papyri von Elephantine herausgegeben hat, hält ihr יהו für eine ältere Form des Namens und nicht für seine Abkürzung.
@@ -161,4 +161,4 @@ la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH ·
 
 3068 · יְהוָה
 
-Nature : mot
+Nature : nom divin

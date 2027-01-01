@@ -11,7 +11,7 @@
 
 El pie da contra una piedra, y uno tropieza. El tropezón, el obstáculo que lo causa y hasta el moretón que deja: todo eso puede llamarse (*proskomma* / πρόσκομμα).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita una piedra puesta en [[Tsiyyon|Tsiyyōn]], «*una piedra de* proskommatos» (*Romanos* 9:33). Junta dos pasajes de [[Yeshaʿyahu|Yəshaʿyāhū]]. Uno pone en [[Tsiyyon|Tsiyyōn]] una piedra de cimiento (*Isaías* 28:16). En el otro, el hebreo tiene *ʾèvèn nègèf*, una piedra con la que uno se golpea. Allí es el propio **YHWH** quien será esa piedra, y será también un santuario (*Isaías* 8:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita una piedra puesta en [[Tsiyyon|Tsiyyōn]], «*una piedra de* proskommatos» (*Romanos* 9:33). Junta dos pasajes de [[Yeshaʿyahu|YəshaʿYāhū]]. Uno pone en [[Tsiyyon|Tsiyyōn]] una piedra de cimiento (*Isaías* 28:16). En el otro, el hebreo tiene *ʾèvèn nègèf*, una piedra con la que uno se golpea. Allí es el propio **YHWH** quien será esa piedra, y será también un santuario (*Isaías* 8:14).
 
 En otro lugar, ==el obstáculo soy yo para otro==. En [[Korinthos]], algunos comen sin temor la carne ofrecida a los ídolos, y uno más débil puede verse arrastrado a imitarlos. «*Tengan cuidado de que este derecho que ustedes tienen no se vuelva un* proskomma *para los débiles*» (*1 Corintios* 8:9). La carta a los Romanos pide igualmente no ponerlo delante de un hermano (*Romanos* 14:13).
 

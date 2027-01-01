@@ -36,3 +36,5 @@ Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [
 ## Source
 
 1306 · בִּרְשַׁע
+
+Nature : personne

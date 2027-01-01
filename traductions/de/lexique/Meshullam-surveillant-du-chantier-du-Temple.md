@@ -16,7 +16,7 @@
 
 ## Der vierte Leiter der Baustelle
 
-Məshullām ist ein Mann aus [[Lewi|Léwī]], aus dem Zweig von [[Qehat|Qəhāth]]. Zusammen mit [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]] leitet er die Ausbesserung des Tempels unter [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2. Chronik* 34:12). Ein anderer [[Meshullam-grand-pere-de-Shafan|Məshullām]] hat mit derselben Geschichte zu tun: der Großvater von [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], dem Schreiber, der das Geld für die Arbeiten bringt (*2. Könige* 22:3). Nichts sagt, dass die beiden Männer verwandt sind.
+Məshullām ist ein Mann aus [[Lewi|Léwī]], aus dem Zweig von [[Qehat|Qəhāth]]. Zusammen mit [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh]] leitet er die Ausbesserung des Tempels unter [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2. Chronik* 34:12). Ein anderer [[Meshullam-grand-pere-de-Shafan|Məshullām]] hat mit derselben Geschichte zu tun: der Großvater von [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], dem Schreiber, der das Geld für die Arbeiten bringt (*2. Könige* 22:3). Nichts sagt, dass die beiden Männer verwandt sind.
 
 ## Derselbe Name
 
@@ -25,16 +25,16 @@ Məshullām ist ein Mann aus [[Lewi|Léwī]], aus dem Zweig von [[Qehat|Qəhāth
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām aus der Familie von Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -54,3 +54,5 @@ Məshullām ist ein Mann aus [[Lewi|Léwī]], aus dem Zweig von [[Qehat|Qəhāth
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

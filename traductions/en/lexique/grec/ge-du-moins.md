@@ -18,7 +18,7 @@ A man goes to ask his friend for bread in the middle of the night. The friend ma
 
 It readily joins up with other little words. *Ei de mē ge* means “otherwise”: “*otherwise, you have no wages*” (*Matthew* 6:1). *Ara ge* opens a question: “Ara ge *do you understand what you are reading?*” (*Acts of the Apostles* 8:30). With a different accent, it draws a conclusion, “so then” (*Matthew* 7:20).
 
-*Kai ge* means “and even”, “and also”. The Septuagint, the Greek translation of the Hebrew Bible, put *ge* for (*gam* / גַּם | *ge* / γέ), “also”, in 125 of the 130 uses compared. This is how [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|Yōʾél]]: “*And,* ge, *on my servants, men and women, in those days, I will pour out from my* **Řūaḥ**” (*Acts of the Apostles* 2:18). The Hebrew has *wə-gam*, “and also” (*Joel* 3:2 (2:29)).
+*Kai ge* means “and even”, “and also”. The Septuagint, the Greek translation of the Hebrew Bible, put *ge* for (*gam* / גַּם | *ge* / γέ), “also”, in 125 of the 130 uses compared. This is how [[Kefaʾ|Kéfāʾ]] quotes [[Yoʾel|YōʾÉl]]: “*And,* ge, *on my servants, men and women, in those days, I will pour out from my* **Řūaḥ**” (*Acts of the Apostles* 2:18). The Hebrew has *wə-gam*, “and also” (*Joel* 3:2 (2:29)).
 
 ## How we know this
 

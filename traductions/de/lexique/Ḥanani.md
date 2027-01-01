@@ -8,11 +8,11 @@
 
 ## Der **Shém**
 
-(*Ḥănānī* / חֲנָנִי) — von *ḥānan* (חָנַן), ==sich zuneigen==, dem Verb des *ḥén*. Der Name sagt: ==er hat sich mir zugeneigt==, oder ==der, dem man sich zugeneigt hat==. Vielleicht ist es die Kurzform von Ḥănanyāh, das den nennt, der sich zuneigt: *Yāh*. Hier ist das Subjekt weggefallen. ==Es bleibt die Bewegung.==
+(*Ḥănānī* / חֲנָנִי) — von *ḥānan* (חָנַן), ==sich zuneigen==, dem Verb des *ḥén*. Der Name sagt: ==er hat sich mir zugeneigt==, oder ==der, dem man sich zugeneigt hat==. Vielleicht ist es die Kurzform von ḤănanYāh, das den nennt, der sich zuneigt: *Yāh*. Hier ist das Subjekt weggefallen. ==Es bleibt die Bewegung.==
 
 ## Der Seher und der König
 
-Die Chronik erzählt die Szene. [[ʾĀsāʾ]], König von [[Yehudah|Yəhūdāh]], wird vom König von [[Yisřāʾél]] bedroht. Er nimmt das Silber und das Gold aus dem Schatz des Hauses von **YHWH**, und ==er kauft den König von [[ʾĂřām]]==, damit dieser seinen Feind vom Norden her angreift. Die Rechnung geht auf (2. Chronik 16:1-6). Da kommt Ḥănānī, ==*hā-řoʾèh*==, der Seher, der Titel des **řoʾèh** (2. Chronik 16:7).
+Die Chronik erzählt die Szene. [[ʾĀsāʾ]], König von [[Yehudah|Yəhūdāh]], wird vom König von [[YisřāʾÉl]] bedroht. Er nimmt das Silber und das Gold aus dem Schatz des Hauses von **YHWH**, und ==er kauft den König von [[ʾĂřām]]==, damit dieser seinen Feind vom Norden her angreift. Die Rechnung geht auf (2. Chronik 16:1-6). Da kommt Ḥănānī, ==*hā-řoʾèh*==, der Seher, der Titel des **řoʾèh** (2. Chronik 16:7).
 
 Was er dem König vorwirft, liegt in einem einzigen Verb, zweimal: ==Du hast dich gestützt== auf den König von [[ʾAram|ʾĂřām]], und ==du hast dich nicht gestützt== auf **YHWH**, deinen **ʾĔlohīm**. Das Verb ist *nishʿān* (נִשְׁעַן) — sein Gewicht auf etwas legen. Der König kennt dieses Verb. Angesichts des Heeres der [[Koush|Kūshīm]] hatte er selbst gerufen: „*Auf dich haben wir uns gestützt*“ (2. Chronik 14:10 (14:11)), und der Seher erinnert ihn an diesen Tag (16:8). Jesaja sagt, was eine solche Stütze wert ist: „*Er wird sich stützen auf* **YHWH** *…* bè-ʾĕmèth“ (Jesaja 10:20), mit einem Wort aus der Familie der **ʾĕmūnāh**, das, was hält, wenn man sich darauf stützt. ==[[ʾAsaʾ|ʾĀsāʾ]] hat sich diesmal anderswo gestützt.==
 
@@ -26,7 +26,7 @@ Er fügt nur dies hinzu: Am Ende seiner Regierungszeit erkrankt der König an de
 
 ## Der Sohn
 
-Ein [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ]], Sohn von Ḥănānī, ist ebenfalls **nāvīʾ**. Er bringt den **dāvāř** von **YHWH** gegen [[Baʿshaʾ|Baʿshāʾ]], den König von [[Yisřāʾél]] (1. Könige 16:1-7). Und er geht [[Yehoshafat|Yəhōshāfāt]] entgegen, ==dem Sohn von [[ʾĀsāʾ]]==, um ihm vorzuwerfen, dass er einem **řāshāʿ** geholfen hat (2. Chronik 19:2).
+Ein [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ]], Sohn von Ḥănānī, ist ebenfalls **nāvīʾ**. Er bringt den **dāvāř** von **YHWH** gegen [[Baʿshaʾ|Baʿshāʾ]], den König von [[YisřāʾÉl]] (1. Könige 16:1-7). Und er geht [[Yehoshafat|Yəhōshāfāt]] entgegen, ==dem Sohn von [[ʾĀsāʾ]]==, um ihm vorzuwerfen, dass er einem **řāshāʿ** geholfen hat (2. Chronik 19:2).
 
 ==Der Vater hat den Vater zurechtgewiesen, der Sohn weist den Sohn zurecht.== Der Text sagt nicht ausdrücklich, dass dieser Ḥănānī der Seher ist. Ein Hinweis: In 2. Chronik 19:2 steht der Titel *ha-ḥozèh*, „der, der sieht“, direkt nach dem Namen Ḥănānī. Er kann sich auf ihn beziehen oder auf seinen Sohn. ==Der Text entscheidet es nicht.==
 
@@ -34,13 +34,13 @@ Dieser [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ]] ist nicht [[Yéhūʾ]], der K
 
 ## Weitere Namensträger
 
-Ḥănānī, ==der Bruder von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]==, der aus [[Yehudah|Yəhūdāh]] nach [[Shushan|Shūshan]] kommt und ihm meldet, dass die Mauer von [[Yerushalayim|Yəřūshālayim]] niedergerissen ist und ihre Tore verbrannt sind (Nehemia 1:2-3). Mit ihm beginnt das ganze Buch von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], und ihm wird [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] später die Stadt anvertrauen (Nehemia 7:2).
+Ḥănānī, ==der Bruder von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]==, der aus [[Yehudah|Yəhūdāh]] nach [[Shushan|Shūshan]] kommt und ihm meldet, dass die Mauer von [[Yerushalayim|Yəřūshālayim]] niedergerissen ist und ihre Tore verbrannt sind (Nehemia 1:2-3). Mit ihm beginnt das ganze Buch von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], und ihm wird [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] später die Stadt anvertrauen (Nehemia 7:2).
 
 Ein Sänger, Sohn von [[Heman-le-chanteur|Hémān]] (1. Chronik 25:4); ein **kohén** der Rückkehr (Esra 10:20); ein Musiker an dem Tag, an dem man die Mauer einweiht (Nehemia 12:36). ==Keiner von ihnen ist der Seher.==
 
 ## Siehe auch
 
-Sein voller Name: Ḥănanyāh.
+Sein voller Name: ḤănanYāh.
 
 Der König, den er zurechtweist: [[ʾĀsāʾ]]. Der, den sein Sohn zurechtweist: [[Yehoshafat|Yəhōshāfāt]].
 
@@ -51,14 +51,14 @@ Was er fordert: die **ʾĕmūnāh**, einen ganzen **lév**.
 Vier weitere Personen tragen ihn.
 
 - [[Ḥanani-fils-de-Heman|Ḥănānī, Sohn von Hémān]]
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, Bruder von Nəḥèmyāh]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, Bruder von NəḥèmYāh]]
 - [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī, kohén aus der Familie von ʾImméř]]
 - [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī, Musiker beim Fest der Mauer]]
 
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort elfmal. 2. Chronik 16 und 19:2, 1. Könige 16:1-7, Nehemia 1:2 und 7:2.
-- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort חֲנָנִי. Vielleicht die Kurzform von Ḥănanyāh, „Yāh hat sich mit Gunst zugeneigt“; dazu die Liste der Männer mit diesem Namen.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort חֲנָנִי. Vielleicht die Kurzform von ḤănanYāh, „Yāh hat sich mit Gunst zugeneigt“; dazu die Liste der Männer mit diesem Namen.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort מַהְפֶּכֶת: ein Block, ein Pranger, von der Wurzel „umdrehen“.
 
 ## Source
@@ -66,3 +66,5 @@ Vier weitere Personen tragen ihn.
 — · חֲנָנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2607 gehört ihnen allen.
+
+Nature : personne

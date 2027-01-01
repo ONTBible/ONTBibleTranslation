@@ -36,3 +36,5 @@ Two other people bear it.
 — · הַקּוֹץ
 
 Several people bear this name; the number 6976 belongs to all of them.
+
+Nature : personne · peuple

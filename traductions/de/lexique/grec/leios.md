@@ -10,7 +10,7 @@
 
 Die Hand fährt darüber, und nichts hakt. Ein Stoff ohne Stickerei, eine Wange ohne Bart, ein ruhiges Meer, ein ebenes Gelände: All das ist (*leios* / λεῖος), glatt, eben.
 
-*Lukas* nimmt das Wort aus einem Spruch von [[Yeshaʿyahu|Yəshaʿyāhū]] über den Weg von **YHWH**: „*Die holprigen Wege werden zu* leias *Wegen*“ (*Lukas* 3:5). Das Hebräische sah die ganze Landschaft sich verändern: Dort wird aus dem unebenen Gelände eine *biqʿāh*, ein Tal (*Jesaja* 40:4).
+*Lukas* nimmt das Wort aus einem Spruch von [[Yeshaʿyahu|YəshaʿYāhū]] über den Weg von **YHWH**: „*Die holprigen Wege werden zu* leias *Wegen*“ (*Lukas* 3:5). Das Hebräische sah die ganze Landschaft sich verändern: Dort wird aus dem unebenen Gelände eine *biqʿāh*, ein Tal (*Jesaja* 40:4).
 
 ## Woher wir das wissen
 

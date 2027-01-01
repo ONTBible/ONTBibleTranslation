@@ -1,4 +1,4 @@
-# ʿOmřī, Sohn von Mīkhāʾél
+# ʿOmřī, Sohn von MīkhāʾÉl
 
 ## Aussprache
 
@@ -14,11 +14,11 @@
 
 ## Vor dem mèlèkh mit demselben Namen
 
-Einige Generationen nach [[Dawid|Dāwid]] wird ein Heerführer namens [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] die Macht ergreifen und **mèlèkh** von [[Yisraʾel|Yisřāʾél]] werden (*1. Könige* 16:16). Der ʿOmřī aus diesem Eintrag ist älter und viel weniger bekannt. Er ist das Oberhaupt des Stammes [[Yissakhar|Yissākhāř]] zur Zeit von [[Dawid|Dāwid]] und der Sohn von [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] (*1. Chronik* 27:18). Das Buch nennt seinen Namen und seinen Stamm, ohne etwas von ihm zu erzählen.
+Einige Generationen nach [[Dawid|Dāwid]] wird ein Heerführer namens [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] die Macht ergreifen und **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] werden (*1. Könige* 16:16). Der ʿOmřī aus diesem Eintrag ist älter und viel weniger bekannt. Er ist das Oberhaupt des Stammes [[Yissakhar|Yissākhāř]] zur Zeit von [[Dawid|Dāwid]] und der Sohn von [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl]] (*1. Chronik* 27:18). Das Buch nennt seinen Namen und seinen Stamm, ohne etwas von ihm zu erzählen.
 
 ## Siehe auch
 
-Das Haus: [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]], der Vater.
+Das Haus: [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl]], der Vater.
 
 ## Derselbe Name
 
@@ -26,7 +26,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, Sohn von ʾImřī]]
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, Sohn von Bèkhèř]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh von Yisřāʾél]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh von YisřāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · עׇמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6018 gehört ihnen allen.
+
+Nature : personne

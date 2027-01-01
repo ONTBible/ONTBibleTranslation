@@ -1,4 +1,4 @@
-# Pədāyāh, padre de Zəřubbāvèl
+# PədāYāh, padre de Zəřubbāvèl
 
 ## Pronunciación
 
@@ -9,19 +9,19 @@
 
 ## El **Shém**
 
-(*Pədāyāh* / פְּדָיָה). El nombre significa «Yāh ha rescatado», como se paga para dejar libre a alguien. *Yāh* es una forma corta de **YHWH**.
+(*PədāYāh* / פְּדָיָה). El nombre significa «Yāh ha rescatado», como se paga para dejar libre a alguien. *Yāh* es una forma corta de **YHWH**.
 
 ## El padre a quien los otros libros no nombran
 
-Pədāyāh es de la casa de [[Dawid|Dāwid]], en el tiempo en que está cautiva en [[Bavel|Bāvèl]]. Tiene dos hijos: [[Zerubbavel|Zəřubbāvèl]] y [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Crónicas* 3:19).
+PədāYāh es de la casa de [[Dawid|Dāwid]], en el tiempo en que está cautiva en [[Bavel|Bāvèl]]. Tiene dos hijos: [[Zerubbavel|Zəřubbāvèl]] y [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Crónicas* 3:19).
 
-El primero llegará a ser el jefe de la vuelta a [[Yerushalayim|Yəřūshālayim]]. Ahora bien, en todas las demás partes se lo llama «*hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]*» (*Esdras* 3:2). ==Un solo versículo de la Biblia le da a Pədāyāh por padre.== Pədāyāh tuvo quizá ese hijo en nombre de [[Sheʾaltiʾel|Shəʾaltīʾél]], muerto sin hijos, como lo permitía la costumbre. El texto no lo dice.
+El primero llegará a ser el jefe de la vuelta a [[Yerushalayim|Yəřūshālayim]]. Ahora bien, en todas las demás partes se lo llama «*hijo de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]*» (*Esdras* 3:2). ==Un solo versículo de la Biblia le da a PədāYāh por padre.== PədāYāh tuvo quizá ese hijo en nombre de [[Sheʾaltiʾel|ShəʾaltīʾÉl]], muerto sin hijos, como lo permitía la costumbre. El texto no lo dice.
 
 ## Ver también
 
-Su casa: [[Sheʾaltiʾel|Shəʾaltīʾél]], su padre.
+Su casa: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], su padre.
 
-Sus hermanos: [[Malkiram|Malkīřām]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|Nədavyāh]].
+Sus hermanos: [[Malkiram|Malkīřām]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|NədavYāh]].
 
 Sus hijos: [[Zerubbavel|Zəřubbāvèl]] y [[Shimʿi-fils-de-Pedayah|Shimʿī]].
 
@@ -29,11 +29,11 @@ Sus hijos: [[Zerubbavel|Zəřubbāvèl]] y [[Shimʿi-fils-de-Pedayah|Shimʿī]].
 
 Otras cinco personas lo llevan.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī guardián de los almacenes]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, de pie a la izquierda de ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, hijo de Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, hijo de Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, padre de Zəvūdāh]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī guardián de los almacenes]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, hijo de Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, hijo de QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, padre de Zəvūdāh]]
 
 ## Cómo lo sabemos
 
@@ -46,3 +46,5 @@ Otras cinco personas lo llevan.
 — · פְּדָיָה
 
 Varias personas llevan este nombre; el número 6305 es el de todas ellas.
+
+Nature : personne

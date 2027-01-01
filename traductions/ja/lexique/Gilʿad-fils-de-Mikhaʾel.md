@@ -1,4 +1,4 @@
-# Gilʿād（ギㇽ゚ʿアーㇳ゙）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子
+# Gilʿād（ギㇽ゚ʿアーㇳ゙）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子
 
 ## 発音
 
@@ -20,7 +20,7 @@ Gilʿād（ギㇽ゚ʿアーㇳ゙）の一族は[[Gad-fils-de-Yaʿaqov|Gād]]�
 
 ## あわせて読む
 
-家：父[[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]]（ミーッハーエーㇽ゚）。
+家：父[[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]]（ミーッハーエーㇽ゚）。
 
 息子：[[Yaroaḥ|Yāřōaḥ]]（ヤーローァʿㇵ）。
 
@@ -42,3 +42,5 @@ Gilʿād（ギㇽ゚ʿアーㇳ゙）の一族は[[Gad-fils-de-Yaʿaqov|Gād]]�
 — · גִּלְעָד
 
 この名を持つ人は何人もいます。1568番は、その全員に共通の番号です。
+
+Nature : personne

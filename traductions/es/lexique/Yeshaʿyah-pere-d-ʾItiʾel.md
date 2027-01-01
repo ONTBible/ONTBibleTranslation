@@ -1,4 +1,4 @@
-# Yəshaʿyāh, padre de ʾĪthīʾél
+# YəshaʿYāh, padre de ʾĪthīʾÉl
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) significa «socorro de Yāh»: Yāh salva. *Yāh* es una forma corta de **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) significa «socorro de Yāh»: Yāh salva. *Yāh* es una forma corta de **YHWH**.
 
 ## En lo más alto de la línea
 
-A [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], lo presentan con siete antepasados. Yəshaʿyāh es el séptimo, el más lejano (*Nehemías* 11:7). La lista se detiene en él. Su nombre es una forma corta del nombre del **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], que llevaba la palabra de **YHWH** en tiempos de los reyes de [[Yehudah|Yəhūdāh]]. Son dos hombres distintos: el **nāvīʾ** era hijo de [[ʾAmots|ʾĀmōts]] (*Isaías* 1:1).
+A [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], lo presentan con siete antepasados. YəshaʿYāh es el séptimo, el más lejano (*Nehemías* 11:7). La lista se detiene en él. Su nombre es una forma corta del nombre del **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], que llevaba la palabra de **YHWH** en tiempos de los reyes de [[Yehudah|Yəhūdāh]]. Son dos hombres distintos: el **nāvīʾ** era hijo de [[ʾAmots|ʾĀmōts]] (*Isaías* 1:1).
 
 ## Ver también
 
-Su hijo: [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél]].
+Su hijo: [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾÉl]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh de la familia de Məřāřī]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, hijo de ʿĂthalyāh]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, hijo de Ḥănanyāh]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh de la familia de Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, hijo de ʿĂthalYāh]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, hijo de ḤănanYāh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · יְשַׁעְיָה
 
 Varias personas llevan este nombre; el número 3470 es el de todas ellas.
+
+Nature : personne

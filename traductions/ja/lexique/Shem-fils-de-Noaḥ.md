@@ -61,3 +61,5 @@ Shém（シェーㇺ）と[[Yafet|Yèfèth]]（イェフェㇲ゚）は上着を
 
 8035 · שֵׁם
 G4590 · Σήμ
+
+Nature : personne

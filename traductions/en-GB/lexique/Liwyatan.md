@@ -20,9 +20,9 @@ Then comes the portrait. His eyes are “*like the eyelids of the dawn*” (41:1
 
 ## An old story, told differently
 
-The neighbours of [[Yisraʾel|Yisřāʾél]] knew this monster. In Ugarit, on the coast, people told how the god [[Baʿal]] had beaten Lôtān, a monster in the service of the god of the sea. ==It is almost the same name.==
+The neighbours of [[Yisraʾel|YisřāʾÉl]] knew this monster. In Ugarit, on the coast, people told how the god [[Baʿal]] had beaten Lôtān, a monster in the service of the god of the sea. ==It is almost the same name.==
 
-The Hebrew poets take up the image. In one psalm, **ʾĔlohīm** has crushed “*the heads of Liwyāthān*” (*Psalms* 74:14). [[Yeshaʿyahu|Yəshaʿyāhū]] announces the day when **YHWH** will strike “*Liwyāthān, fleeing serpent, and Liwyāthān, twisting serpent*” (*Isaiah* 27:1).
+The Hebrew poets take up the image. In one psalm, **ʾĔlohīm** has crushed “*the heads of Liwyāthān*” (*Psalms* 74:14). [[Yeshaʿyahu|YəshaʿYāhū]] announces the day when **YHWH** will strike “*Liwyāthān, fleeing serpent, and Liwyāthān, twisting serpent*” (*Isaiah* 27:1).
 
 Another psalm looks at the sea, wide, full of ships, and is no longer afraid: “*Liwyāthān, whom you shaped to play with him*” (*Psalms* 104:26). Here the monster is one creature among the others. The Hebrew can also be read “so that he may play in it”, in the sea.
 

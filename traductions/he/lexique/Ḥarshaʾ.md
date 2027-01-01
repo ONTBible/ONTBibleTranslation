@@ -26,3 +26,5 @@
 ## Source
 
 2797 · חַרְשָׁא
+
+Nature : personne

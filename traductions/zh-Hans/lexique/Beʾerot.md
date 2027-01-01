@@ -43,3 +43,5 @@
 ## Source
 
 881 · בְּאֵרוֹת
+
+Nature : lieu

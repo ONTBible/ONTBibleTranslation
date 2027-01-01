@@ -27,7 +27,7 @@
 
 兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]（ヨーヴァーヴ）、[[Tsivyaʾ|Tsivyāʾ]]（ツィヴヤーʾ）、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]（メーシャーʾ）、[[Malkam|Malkām]]（マㇽ゚カーㇺ）、[[Yeʿuts|Yəʿūts]]（イェ˘ʿウーツ）、[[Sakheyah|Sākhəyāh]]（サーッヘ˘ヤー）、[[Mirmah|Miřmāh]]（ミㇽマー）、[[ʾAvituv|ʾĂvītūv]]（ア˘ヴィートゥーヴ）。
 
-子どもたち：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
+子どもたち：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）、[[Mishʿam|Mishʿām]]（ミㇱʿアーㇺ）、[[Shamed|Shāmèd]]（シャーメㇳ゙）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）、[[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]]（シェマʿァ）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥizqi|Ḥizqī]]（ʿヒㇲ゙ʿキー）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yishmeray|Yishməřay]]（イィㇱメ˘ラィ）、[[Yizliʾah|Yizlīʾāh]]（イィㇲ゙リ゚ーアー）、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（ヨーヴァーヴ）。
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@
 ## Source
 
 508 · אֶלְפַּעַל
+
+Nature : personne

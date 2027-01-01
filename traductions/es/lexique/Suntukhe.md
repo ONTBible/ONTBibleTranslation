@@ -28,3 +28,5 @@ Dice también por qué ellas cuentan: «*Han combatido conmigo por el anuncio*»
 G4941 · Συντύχη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Συντύχη.
+
+Nature : personne

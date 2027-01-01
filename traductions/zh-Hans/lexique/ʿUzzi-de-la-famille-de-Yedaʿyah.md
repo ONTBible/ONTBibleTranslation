@@ -1,4 +1,4 @@
-# Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）
+# YədaʿYāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）
 
 ## 读音
 
@@ -14,9 +14,9 @@
 
 ## 近千人的一个家族
 
-[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]（耶达鄂雅¯°）家有很多 **kohănīm**（科哈˘尼¯姆），就是在圣所供职的人。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的有 973 个（*以斯拉记* 2:36）。过了一代，大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，ʿUzzī（伍兹济¯）作他们的首领（*尼希米记* 12:19）。
+[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]（耶达鄂雅¯°）家有很多 **kohănīm**（科哈˘尼¯姆），就是在圣所供职的人。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的有 973 个（*以斯拉记* 2:36）。过了一代，大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时候，ʿUzzī（伍兹济¯）作他们的首领（*尼希米记* 12:19）。
 
-这份名单上有两个家族都叫 Yədaʿyāh（耶达鄂雅¯°）。ʿUzzī（伍兹济¯）的是第一个。[[Yedaʿyah-dernier-des-vingt-deux-chefs|第二个]]的首领是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]（讷撒恩埃勒），写在两节之后（*尼希米记* 12:21）。
+这份名单上有两个家族都叫 YədaʿYāh（耶达鄂雅¯°）。ʿUzzī（伍兹济¯）的是第一个。[[Yedaʿyah-dernier-des-vingt-deux-chefs|第二个]]的首领是 [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]]（讷撒恩埃勒），写在两节之后（*尼希米记* 12:21）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@
 — · עֻזִּי
 
 叫这个名字的不止一个人；编号 5813 是他们共用的。
+
+Nature : personne

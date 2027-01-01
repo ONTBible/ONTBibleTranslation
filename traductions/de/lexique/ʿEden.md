@@ -54,3 +54,5 @@ Die nach dem Tor leben: [[Ḥawwāh]], [[Qayin]] im Land [[Nōd]].
 ## Source
 
 5731 b · עֵדֶן
+
+Nature : lieu

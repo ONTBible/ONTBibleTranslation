@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Se puede tener oídos y oír con dificultad. El adverbio (*bareōs* / βαρέως) viene de *barus*, «pesado»: pesadamente, a duras penas. Aparece dos veces, en la misma frase de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Porque el* **lév** *de este pueblo se engrosó, y con sus oídos oyeron* bareōs» (*Mateo* 13:15).
+Se puede tener oídos y oír con dificultad. El adverbio (*bareōs* / βαρέως) viene de *barus*, «pesado»: pesadamente, a duras penas. Aparece dos veces, en la misma frase de [[Yeshaʿyahu|YəshaʿYāhū]]: «*Porque el* **lév** *de este pueblo se engrosó, y con sus oídos oyeron* bareōs» (*Mateo* 13:15).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se la cita a sus discípulos, que le preguntan por qué habla en parábolas. [[Shaʾul-de-Tarsos|Shāʾūl]] la cita en [[Rome|Rōmē]], ante unos [[Ioudaioi|Yəhūdīm]] que se separan sin ponerse de acuerdo entre ellos (*Hechos de los Apóstoles* 28:27).
 

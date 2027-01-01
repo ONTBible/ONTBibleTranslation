@@ -28,3 +28,5 @@ Su casa: [[Harum|Hāřūm]], su padre.
 ## Source
 
 316 · אֲחַרְחֵל
+
+Nature : personne

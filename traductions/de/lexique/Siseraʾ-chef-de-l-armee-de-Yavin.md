@@ -15,7 +15,7 @@
 
 ## Neunhundert Wagen
 
-Sīsəřāʾ ist der **sař**, der Befehlshaber, des Heeres von [[Yavin-maître-de-Siseraʾ|Yāvīn]], der in [[Ḥatsor|Ḥātsōř]] herrscht. Er wohnt in [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Er befehligt neunhundert eiserne Wagen, und [[Yisraʾel|Yisřāʾél]] hat nichts dergleichen. Die Unterdrückung dauert schon zwanzig Jahre (*Richter* 4:3).
+Sīsəřāʾ ist der **sař**, der Befehlshaber, des Heeres von [[Yavin-maître-de-Siseraʾ|Yāvīn]], der in [[Ḥatsor|Ḥātsōř]] herrscht. Er wohnt in [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Er befehligt neunhundert eiserne Wagen, und [[Yisraʾel|YisřāʾÉl]] hat nichts dergleichen. Die Unterdrückung dauert schon zwanzig Jahre (*Richter* 4:3).
 
 Eine Frau, [[Devorah|Dəvōřāh]], spricht unter einer Palme Recht. Sie lässt [[Baraq|Bāřāq]] kommen und sagt ihm, er soll zehntausend Mann auf dem Berg [[Tavor|Tāvōř]] sammeln. Er will nicht ohne sie hingehen. Sie wird mitgehen, antwortet sie, aber die Ehre wird nicht ihm gehören: „*Durch die Hand einer Frau wird **YHWH** Sīsəřāʾ ausliefern*“ (*Richter* 4:9).
 
@@ -43,7 +43,7 @@ Die Frauen um sie herum beruhigen sie, und sie sagt es sich selbst immer wieder.
 
 ## Ein Name, den man nicht vergisst
 
-[[Shemuʾel|Shəmūʾél]] nennt ihn noch in seiner letzten großen Rede an das Volk (*1. Samuel* 12:9). Ein Psalm bittet **ʾĔlohīm**, andere Feinde so zu behandeln wie ihn (*Psalmen* 83:10 (83:9)).
+[[Shemuʾel|ShəmūʾÉl]] nennt ihn noch in seiner letzten großen Rede an das Volk (*1. Samuel* 12:9). Ein Psalm bittet **ʾĔlohīm**, andere Feinde so zu behandeln wie ihn (*Psalmen* 83:10 (83:9)).
 
 ## Derselbe Name
 
@@ -63,3 +63,5 @@ Eine weitere Person trägt ihn.
 — · סִיסְרָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5516 gehört ihnen allen.
+
+Nature : personne

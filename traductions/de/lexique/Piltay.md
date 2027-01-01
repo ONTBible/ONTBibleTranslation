@@ -10,7 +10,7 @@
 
 ## Gleich nach einer Lücke im Text
 
-Die Liste der Oberhäupter der **kohănīm** folgt einem einfachen Rhythmus: für diese Familie dieser Mann. Plötzlich fehlt ein Name: „*Für [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]; für [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]; für [[Maʿazyah|Mōʿadyāh]], Piltāy*“ (*Nehemia* 12:17). Das Oberhaupt von [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ist verschwunden, wohl von einem Abschreiber vergessen. Piltāy kommt gleich danach. Er leitet die Familie von [[Maʿazyah|Mōʿadyāh]], die anderswo [[Maʿazyah|Maʿadyāh]] heißt (*Nehemia* 12:5).
+Die Liste der Oberhäupter der **kohănīm** folgt einem einfachen Rhythmus: für diese Familie dieser Mann. Plötzlich fehlt ein Name: „*Für [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]; für [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]; für [[Maʿazyah|MōʿadYāh]], Piltāy*“ (*Nehemia* 12:17). Das Oberhaupt von [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ist verschwunden, wohl von einem Abschreiber vergessen. Piltāy kommt gleich danach. Er leitet die Familie von [[Maʿazyah|MōʿadYāh]], die anderswo [[Maʿazyah|MaʿadYāh]] heißt (*Nehemia* 12:5).
 
 ## Woher wir das wissen
 
@@ -21,3 +21,5 @@ Die Liste der Oberhäupter der **kohănīm** folgt einem einfachen Rhythmus: fü
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

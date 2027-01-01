@@ -15,7 +15,7 @@
 
 Der Grund kann ein Mensch sein. Man verliert seine **nèfèsh** „heneken *mir und der guten Nachricht*“ (*Markus* 8:35). Man verlässt Häuser, Brüder oder Äcker „heneken *meines Namens*“ (*Matthäus* 19:29).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ist gefangen und verwendet es, während er auf das zeigt, was er trägt: „Heneken *der Hoffnung von* [[Yisraʾel|Yisřāʾél]] *habe ich diese Kette um mich*“ (*Apostelgeschichte* 28:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] ist gefangen und verwendet es, während er auf das zeigt, was er trägt: „Heneken *der Hoffnung von* [[Yisraʾel|YisřāʾÉl]] *habe ich diese Kette um mich*“ (*Apostelgeschichte* 28:20).
 
 ### Hinter uns oder vor uns
 

@@ -30,9 +30,9 @@ Eight other people bear it.
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ of the family of Paḥath Mōʾāv]]
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ of the ninth group of kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, distributor in the towns of the kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, son of ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, son of ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, son of ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, son of Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, son of QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, father of ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, son of Yəhōtsādāq]]
 
@@ -47,3 +47,5 @@ Eight other people bear it.
 — · יֵשׁוּעַ
 
 Several people bear this name; the number 3442 belongs to all of them.
+
+Nature : personne

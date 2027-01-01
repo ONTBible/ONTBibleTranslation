@@ -39,3 +39,5 @@ Brothers: [[Teman|Témān]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]], [[Qenaz-fi
 ## Source
 
 201 · אוֹמָר
+
+Nature : personne

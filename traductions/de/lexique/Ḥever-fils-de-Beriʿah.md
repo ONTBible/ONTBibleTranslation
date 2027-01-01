@@ -14,7 +14,7 @@
 
 ## Ein Urenkel auf der Reise
 
-Als [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] nach [[Mitsrayim|Mitsřayim]] aufbricht, nimmt er seine Söhne und seine Enkel mit. Ḥèvèř gehört noch eine Generation weiter: Er ist Sohn von [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], und der ist Sohn von [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Die Liste nennt nur vier Personen dieser Generation: ihn, seinen Bruder [[Malkiʾel|Malkīʾél]] und die beiden Söhne von [[Perets-fils-de-Yehudah|Pèřèts]] (*Genesis* 46:12 und 46:17).
+Als [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] nach [[Mitsrayim|Mitsřayim]] aufbricht, nimmt er seine Söhne und seine Enkel mit. Ḥèvèř gehört noch eine Generation weiter: Er ist Sohn von [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], und der ist Sohn von [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Die Liste nennt nur vier Personen dieser Generation: ihn, seinen Bruder [[Malkiʾel|MalkīʾÉl]] und die beiden Söhne von [[Perets-fils-de-Yehudah|Pèřèts]] (*Genesis* 46:12 und 46:17).
 
 ## Sein Haus
 
@@ -26,7 +26,7 @@ Am Ufer des [[Yarden|Yařdén]] bilden seine Nachkommen eine Sippe des Stammes [
 
 Das Haus: [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], der Vater.
 
-Der Bruder: [[Malkiʾel|Malkīʾél]].
+Der Bruder: [[Malkiʾel|MalkīʾÉl]].
 
 Die Kinder: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]], [[Ḥotam-fils-de-Ḥever|Ḥōthām]] und [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]].
 
@@ -50,3 +50,5 @@ Drei weitere Personen tragen ihn.
 — · חֶבֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2268 gehört ihnen allen.
+
+Nature : personne

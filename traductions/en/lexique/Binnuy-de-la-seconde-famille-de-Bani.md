@@ -21,7 +21,7 @@ Three other people bear it.
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy of the family of Paḥath Mōʾāv]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy, son of Ḥénādād]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, father of Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, father of NōʿadYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Three other people bear it.
 — · בִּנּוּי
 
 Several people bear this name; the number 1131 belongs to all of them.
+
+Nature : personne

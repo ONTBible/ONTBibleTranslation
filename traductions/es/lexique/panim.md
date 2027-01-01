@@ -36,7 +36,7 @@ Nueve versículos más adelante, ese mismo hombre pide ver, y oye: «*No podrás
 
 El mismo capítulo dice, pues, las dos cosas. ==El texto no las pone de acuerdo.== Quizá hablar de frente y ver de frente no sean lo mismo. Al lector le queda la pregunta.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ya había creído pasar ese límite. Después de una noche de lucha, llama al lugar [[Peniʾel|Pənīʾél]], rostro de Dios: «*Vi a **ʾĔlohīm*** pānīm ʾèl pānīm, *y mi vida está a salvo*» (*Génesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ya había creído pasar ese límite. Después de una noche de lucha, llama al lugar [[Peniʾel|PənīʾÉl]], rostro de Dios: «*Vi a **ʾĔlohīm*** pānīm ʾèl pānīm, *y mi vida está a salvo*» (*Génesis* 32:31 (32:30)).
 
 ## Ver también
 

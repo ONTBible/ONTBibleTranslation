@@ -20,9 +20,9 @@ Yōnāthān is the head of a family of **kohănīm**, in the time of the high **
 Six other people bear it.
 
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, son of Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, son of Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, son of ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, son of Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, son of ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, son of ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, the Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, father of ʿÈvèd]]
 
@@ -37,3 +37,5 @@ Six other people bear it.
 — · יוֹנָתָן
 
 Several people bear this name; the number 3129 belongs to all of them.
+
+Nature : personne

@@ -22,7 +22,7 @@ Se ve con [[ʾAvraham|ʾAvřāhām]], a quien **YHWH** promete una descendencia 
 
 ### Creer a alguien, creer hacia alguien
 
-El griego construye este verbo de varias maneras. Se cree a una persona: se tiene por verdadero lo que dice. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se queda mudo «*porque* no episteusas *mis palabras*», le dice el **malʾākh** (*Lucas* 1:20).
+El griego construye este verbo de varias maneras. Se cree a una persona: se tiene por verdadero lo que dice. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se queda mudo «*porque* no episteusas *mis palabras*», le dice el **malʾākh** (*Lucas* 1:20).
 
 También se cree «hacia» alguien, con la palabrita *eis*. Este giro se lee, entre otros, en [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], donde están 98 de los 241 usos del verbo: «*muchos* episteusan *en él*» (*Juan* 8:30).
 

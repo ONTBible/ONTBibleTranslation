@@ -1,4 +1,4 @@
-# Yaḥath, hijo de Řəʾāyāh
+# Yaḥath, hijo de ŘəʾāYāh
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## Un antepasado de la gente de Tsořʿāh
 
-Los primeros capítulos de *1 Crónicas* ordenan cada tribu en familias, y a menudo cada familia en aldeas. Yaḥath es de la tribu de [[Yehudah|Yəhūdāh]]. Su padre, [[ha-Roʾeh|Řəʾāyāh]], es hijo de [[Shoval-fils-de-Ḥur|Shōvāl]]. Él mismo tiene dos hijos, [[ʾAḥumay|ʾĂḥūmay]] y [[Lahad|Lāhad]]. De ellos salen «*las familias del [[Tsorʿah|Tsāřəʿāthī]]*», la gente de [[Tsorʿah|Tsořʿāh]] (*1 Crónicas* 4:2). Los otros Yaḥath de la Biblia son de la tribu de [[Lewi|Léwī]].
+Los primeros capítulos de *1 Crónicas* ordenan cada tribu en familias, y a menudo cada familia en aldeas. Yaḥath es de la tribu de [[Yehudah|Yəhūdāh]]. Su padre, [[ha-Roʾeh|ŘəʾāYāh]], es hijo de [[Shoval-fils-de-Ḥur|Shōvāl]]. Él mismo tiene dos hijos, [[ʾAḥumay|ʾĂḥūmay]] y [[Lahad|Lāhad]]. De ellos salen «*las familias del [[Tsorʿah|Tsāřəʿāthī]]*», la gente de [[Tsorʿah|Tsořʿāh]] (*1 Crónicas* 4:2). Los otros Yaḥath de la Biblia son de la tribu de [[Lewi|Léwī]].
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Otras cuatro personas lo llevan.
 — · יַחַת
 
 Varias personas llevan este nombre; el número 3189 es el de todas ellas.
+
+Nature : personne

@@ -22,7 +22,7 @@
 
 ほかに3人がこの名を持っています。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（ʿハッシューヴ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（ʿハッシューヴ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv（ʿハッシューヴ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の息子]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv（ʿハッシューヴ）、ʿAzřīqām（ʿアㇲ゙リーʿカーㇺ）の息子]]
 
@@ -37,3 +37,5 @@
 — · חַשּׁוּב
 
 この名を持つ人は何人もいます。2815番は、その全員に共通の番号です。
+
+Nature : personne

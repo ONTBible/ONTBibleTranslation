@@ -16,11 +16,11 @@
 
 Viven al mediodía, cerca de los [[Pelishtim|Pəlishtīm]]. Un día, unos saqueadores de [[ʿAmaleq|ʿĂmāléq]] arrasan «*el mediodía de los Kəřéthī*» (*1 Samuel* 30:14).
 
-[[Tsefanyah|Tsəfanyāh]] los nombra junto con la costa: «*¡Ay de los habitantes de la orilla del mar, nación de los Kəřéthīm!*» (*Sofonías* 2:5). [[Yeḥezqeʾl|Yəḥèzqéʾl]] juega con su nombre: *hikhřattī ʾèth Kəřéthīm*, «cercenaré a los Kəřéthīm» (*Ezequiel* 25:16). Se oyen dos veces las mismas letras.
+[[Tsefanyah|TsəfanYāh]] los nombra junto con la costa: «*¡Ay de los habitantes de la orilla del mar, nación de los Kəřéthīm!*» (*Sofonías* 2:5). [[Yeḥezqeʾl|YəḥèzqÉʾl]] juega con su nombre: *hikhřattī ʾèth Kəřéthīm*, «cercenaré a los Kəřéthīm» (*Ezequiel* 25:16). Se oyen dos veces las mismas letras.
 
 ## La guardia de Dāwid
 
-Y sin embargo, ==son ellos quienes guardan al rey==. Con los [[Peleti|Pəléthī]] forman su tropa personal, a las órdenes de [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] (*2 Samuel* 8:18; *1 Crónicas* 18:17).
+Y sin embargo, ==son ellos quienes guardan al rey==. Con los [[Peleti|Pəléthī]] forman su tropa personal, a las órdenes de [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] (*2 Samuel* 8:18; *1 Crónicas* 18:17).
 
 [[Dawid|Dāwid]] había vivido entre los [[Pelishtim|Pəlishtīm]] cuando huía. Pudo conocerlos allí. Cuando su hijo [[ʾAvshalom|ʾAvshālōm]] lo echa de [[Yerushalayim|Yəřūshālayim]], ellos se van con él (*2 Samuel* 15:18). Y el día en que [[Shelomoh|Shəlomoh]] se convierte en rey, están entre los que lo hacen montar en la mula del rey y lo conducen (*1 Reyes* 1:38).
 
@@ -34,3 +34,5 @@ Y sin embargo, ==son ellos quienes guardan al rey==. Con los [[Peleti|Pəléthī
 ## Source
 
 3774 · כְּרֵתִי
+
+Nature : peuple

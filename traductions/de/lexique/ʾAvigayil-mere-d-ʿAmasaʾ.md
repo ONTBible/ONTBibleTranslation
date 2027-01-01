@@ -19,7 +19,7 @@ Nach den sieben Söhnen von [[Yishai|Yishay]] nennt *1. Chronik* „*ihre Schwes
 
 ## Zwei Cousins stehen sich gegenüber
 
-Ihr Sohn [[ʿAmasaʾ|ʿĂmāsāʾ]] hat [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]] zum Vater. Ein Buch nennt diesen einen Nachkommen von [[Yishmaʿeʾl|Yishmāʿéʾl]], das andere nennt ihn einen Mann aus [[Yisraʾel|Yisřāʾél]].
+Ihr Sohn [[ʿAmasaʾ|ʿĂmāsāʾ]] hat [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]] zum Vater. Ein Buch nennt diesen einen Nachkommen von [[Yishmaʿeʾl|YishmāʿÉʾl]], das andere nennt ihn einen Mann aus [[Yisraʾel|YisřāʾÉl]].
 
 Als [[ʾAvshalom|ʾAvshālōm]] sich gegen seinen Vater [[Dawid|Dāwid]] erhebt, setzt er [[ʿAmasaʾ|ʿĂmāsāʾ]] an die Spitze seines Heeres. Auf der anderen Seite gehorcht das Heer von [[Dawid|Dāwid]] [[Yoʾav|Yōʾāv]], dem Sohn von [[Tseruyah|Tsəřūyāh]]. ==Die Söhne der beiden Schwestern befehligen also die beiden Lager.== Später fasst [[Yoʾav|Yōʾāv]] [[ʿAmasaʾ|ʿĂmāsāʾ]] am Bart, als wollte er ihn küssen, und tötet ihn (*2. Samuel* 20:9-10).
 
@@ -27,7 +27,7 @@ Als [[ʾAvshalom|ʾAvshālōm]] sich gegen seinen Vater [[Dawid|Dāwid]] erhebt,
 
 Die Eltern: [[Yishai|Yishay]], der Vater, und [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], die Mutter.
 
-Die Geschwister: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]] und [[Tseruyah|Tsəřūyāh]].
+Die Geschwister: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]] und [[Tseruyah|Tsəřūyāh]].
 
 Der **ʾīsh**: [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]].
 
@@ -50,3 +50,5 @@ Eine weitere Person trägt ihn.
 — · אֲבִיגַיִל
 
 Mehrere Personen tragen diesen Namen; die Nummer 26 gehört ihnen allen.
+
+Nature : personne

@@ -18,7 +18,7 @@ But the earth often shakes there. In the year 17, the city is badly hit. The emp
 
 In *Revelation*, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] writes to seven assemblies what [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dictates to him. This one receives no reproach.
 
-The one who speaks has “*the key of* [[Dawid|Dāwid]]”: he opens, and no one will shut (3:7). These words come from [[Yeshaʿyahu|Yəshaʿyāhū]]. He was speaking of [[ʾElyaqim|ʾÈlyāqīm]], who would be entrusted with the key of the house of [[Dawid|Dāwid]] (*Isaiah* 22:20-22).
+The one who speaks has “*the key of* [[Dawid|Dāwid]]”: he opens, and no one will shut (3:7). These words come from [[Yeshaʿyahu|YəshaʿYāhū]]. He was speaking of [[ʾElyaqim|ʾÈlyāqīm]], who would be entrusted with the key of the house of [[Dawid|Dāwid]] (*Isaiah* 22:20-22).
 
 “*I have set before you an open door, which no one can shut*”, he says. ==“*You have little strength, and you have kept my word*”== (3:8).
 
@@ -45,3 +45,5 @@ The other assembly without reproach: [[Smurna]]. The city before it in the list:
 ## Source
 
 G5359 · Φιλαδέλφεια
+
+Nature : lieu

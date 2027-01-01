@@ -10,7 +10,7 @@
 
 Reñir, plantarle cara a alguien: eso es (*erizō* / ἐρίζω). El verbo viene de *eris*, la disputa.
 
-Aparece una sola vez, y para decir lo que no va a pasar. *Mateo* le aplica a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] unas palabras de [[Yeshaʿyahu|Yəshaʿyāhū]] sobre el siervo de **ʾĔlohīm**: «*No* erisei *ni gritará, y nadie oirá su voz en las calles*» (*Mateo* 12:19).
+Aparece una sola vez, y para decir lo que no va a pasar. *Mateo* le aplica a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] unas palabras de [[Yeshaʿyahu|YəshaʿYāhū]] sobre el siervo de **ʾĔlohīm**: «*No* erisei *ni gritará, y nadie oirá su voz en las calles*» (*Mateo* 12:19).
 
 El hebreo del pasaje no habla de riña, y la Septuaginta, su traducción griega, tampoco. El hebreo dice que el siervo no gritará, no alzará la voz ni la hará oír afuera (*Isaías* 42:2). De dónde viene la riña en el griego de *Mateo*, no se sabe.
 

@@ -1,4 +1,4 @@
-# Nəthanʾél（讷撒恩埃勒），Yishay（易沙伊）的儿子
+# NəthanʾÉl（讷撒恩埃勒），Yishay（易沙伊）的儿子
 
 ## 读音
 
@@ -11,13 +11,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Nəthanʾél* / נְתַנְאֵל）（讷撒恩埃勒）。这个名字的意思是“**ʾÉl**（埃勒）给了”。它来自动词 *nāthan*，给。
+（*NəthanʾÉl* / נְתַנְאֵל）（讷撒恩埃勒）。这个名字的意思是“**ʾÉl**（埃勒）给了”。它来自动词 *nāthan*，给。
 
-## 在 Shəmūʾél（舍穆¯埃勒）面前没有名字
+## 在 ShəmūʾÉl（舍穆¯埃勒）面前没有名字
 
-**nāvīʾ**（纳¯维¯′） [[Shemuʾel|Shəmūʾél]]（舍穆¯埃勒）来到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），要在 [[Yishai|Yishay]]（易沙伊）的儿子里选一个王。父亲叫他们一个一个走过去。前三个写出了名字。其余的也走了过去，故事却没有说他们叫什么（*撒母耳记上* 16:6-10）。
+**nāvīʾ**（纳¯维¯′） [[Shemuʾel|ShəmūʾÉl]]（舍穆¯埃勒）来到 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆），要在 [[Yishai|Yishay]]（易沙伊）的儿子里选一个王。父亲叫他们一个一个走过去。前三个写出了名字。其余的也走了过去，故事却没有说他们叫什么（*撒母耳记上* 16:6-10）。
 
-有一份名单补上了这个空缺：“*第四个是 Nəthanʾél*（讷撒恩埃勒）”（*历代志上* 2:14）。所以，在故事没有写出名字的那几个里，他是第一个。被选中的是他们的小弟弟 [[Dawid|Dāwid]]（达¯威德）。
+有一份名单补上了这个空缺：“*第四个是 NəthanʾÉl*（讷撒恩埃勒）”（*历代志上* 2:14）。所以，在故事没有写出名字的那几个里，他是第一个。被选中的是他们的小弟弟 [[Dawid|Dāwid]]（达¯威德）。
 
 ## 另见
 
@@ -29,16 +29,16 @@
 
 另有十个人也叫这个名字。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Kana（卡纳）的 Nəthanʾél（讷撒恩埃勒）]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 Yədaʿyāh（耶达鄂雅¯°）家族的 Nəthanʾél（讷撒恩埃勒）]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（讷撒恩埃勒），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（讷撒恩埃勒），城墙庆典上的乐手]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（讷撒恩埃勒），文士 Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Kana（卡纳）的 NəthanʾÉl（讷撒恩埃勒）]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 YədaʿYāh（耶达鄂雅¯°）家族的 NəthanʾÉl（讷撒恩埃勒）]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl（讷撒恩埃勒），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（讷撒恩埃勒），城墙庆典上的乐手]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（讷撒恩埃勒），文士 ShəmaʿYāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -51,3 +51,5 @@
 — · נְתַנְאֵל
 
 叫这个名字的不止一个人；编号 5417 是他们共用的。
+
+Nature : personne

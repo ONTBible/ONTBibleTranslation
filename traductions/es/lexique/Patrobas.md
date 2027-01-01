@@ -27,3 +27,5 @@ Estaban con otros hermanos, a quienes la carta saluda sin nombrarlos. No se sabe
 G3969 · Πατροβᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πατροβᾶς.
+
+Nature : personne

@@ -36,3 +36,5 @@ The one who goes there later: [[Kreskes|Krēskēs]]. The cities of the south: [[
 ## Source
 
 G1053 · Γαλατία
+
+Nature : lieu

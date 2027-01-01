@@ -39,3 +39,5 @@ One other person bears it.
 — · אֶלְחָנָן
 
 Several people bear this name; the number 445 belongs to all of them.
+
+Nature : personne

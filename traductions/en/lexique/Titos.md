@@ -12,7 +12,7 @@
 
 ## A Greek in Yəřūshālayim
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] goes up to [[Yerushalayim|Yəřūshālayim]] with [[Barnabas]], and he takes Titos along (*Galatians* 2:1). Titos is Greek. He has not received the **mīlāh**, the sign cut in the flesh that the men of [[Yisraʾel|Yisřāʾél]] bear.
+[[Shaʾul-de-Tarsos|Shāʾūl]] goes up to [[Yerushalayim|Yəřūshālayim]] with [[Barnabas]], and he takes Titos along (*Galatians* 2:1). Titos is Greek. He has not received the **mīlāh**, the sign cut in the flesh that the men of [[Yisraʾel|YisřāʾÉl]] bear.
 
 Some would like to force him to receive it. [[Shaʾul-de-Tarsos|Shāʾūl]] refuses to give in, “*not even for an hour*” (*Galatians* 2:5). ==Titos is not forced to receive it.== For [[Shaʾul-de-Tarsos|Shāʾūl]], this is proof that people from the **gōyim**, the other peoples, can attach themselves to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] without going through that.
 
@@ -46,3 +46,5 @@ In another letter, [[Shaʾul-de-Tarsos|Shāʾūl]] is in prison and almost alone
 G5103 · Τίτος
 
 This name comes to us only from the Greek of the New Testament: Τίτος.
+
+Nature : personne

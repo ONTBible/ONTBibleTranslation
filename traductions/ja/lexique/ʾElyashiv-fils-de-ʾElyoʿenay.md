@@ -1,4 +1,4 @@
-# ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子
+# ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子
 
 ## 発音
 
@@ -14,13 +14,13 @@
 
 ## 王座を失った家族の中で
 
-ʾÈlyāshīv（エㇽ゚ヤーシーヴ）は、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）の七人の息子の二番目です（*歴代誌上* 3:24）。先祖たちは、捕囚のときまで[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で王として治めました。彼が生まれるのは、[[Paras|Pāřas]]（パーラㇲ）の王たちのもとです。この名は、当時好まれていました。そのころの大**kohén**（コヘーン）、聖所で仕える人々の第一の人も、別の[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）です。羊の門から城壁を建て直しはじめるのは、その人です（*ネヘミヤ記* 3:1）。
+ʾÈlyāshīv（エㇽ゚ヤーシーヴ）は、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）の七人の息子の二番目です（*歴代誌上* 3:24）。先祖たちは、捕囚のときまで[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で王として治めました。彼が生まれるのは、[[Paras|Pāřas]]（パーラㇲ）の王たちのもとです。この名は、当時好まれていました。そのころの大**kohén**（コヘーン）、聖所で仕える人々の第一の人も、別の[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）です。羊の門から城壁を建て直しはじめるのは、その人です（*ネヘミヤ記* 3:1）。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（ホーダゥヤー）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（ホーダゥヤー）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
 
 ## 同じ名の人
 
@@ -46,3 +46,5 @@
 — · אֶלְיָשִׁיב
 
 この名を持つ人は何人もいます。475番は、その全員に共通の番号です。
+
+Nature : personne

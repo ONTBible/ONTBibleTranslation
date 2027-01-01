@@ -1,4 +1,4 @@
-# Yəqamyāh, Sohn von Shallūm
+# YəqamYāh, Sohn von Shallūm
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Yəqamyāh* / יְקַמְיָה) bedeutet „Yāh wird sich erheben“, von *qūm*, sich erheben, aufrecht stehen. *Yāh* ist eine Kurzform von **YHWH**.
+(*YəqamYāh* / יְקַמְיָה) bedeutet „Yāh wird sich erheben“, von *qūm*, sich erheben, aufrecht stehen. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Vater des Letzten
 
-Yəqamyāh ist Sohn von [[Shallum-fils-de-Sismay|Shallūm]] und Vater von [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]], dem letzten Namen der Ahnenreihe (*1. Chronik* 2:41).
+YəqamYāh ist Sohn von [[Shallum-fils-de-Sismay|Shallūm]] und Vater von [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]], dem letzten Namen der Ahnenreihe (*1. Chronik* 2:41).
 
-Nur ein einziger anderer Mann heißt wie er: [[Yeqamyah-de-la-maison-de-Dawid|ein Nachkomme des Königs Yəkhonyāh]], der gefangen nach [[Bavel|Bāvèl]] weggeführt wurde. Er wird im nächsten Kapitel genannt (*1. Chronik* 3:18). Beide sind aus dem Stamm [[Yehudah|Yəhūdāh]], aber aus zwei verschiedenen Zweigen.
+Nur ein einziger anderer Mann heißt wie er: [[Yeqamyah-de-la-maison-de-Dawid|ein Nachkomme des Königs YəkhonYāh]], der gefangen nach [[Bavel|Bāvèl]] weggeführt wurde. Er wird im nächsten Kapitel genannt (*1. Chronik* 3:18). Beide sind aus dem Stamm [[Yehudah|Yəhūdāh]], aber aus zwei verschiedenen Zweigen.
 
 ## Siehe auch
 
@@ -29,7 +29,7 @@ Der Sohn: [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]].
 
 Eine weitere Person trägt ihn.
 
-- [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh aus dem Haus von Dāwid]]
+- [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh aus dem Haus von Dāwid]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · יְקַמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3359 gehört ihnen allen.
+
+Nature : personne

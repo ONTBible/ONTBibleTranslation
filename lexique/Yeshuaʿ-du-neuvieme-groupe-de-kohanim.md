@@ -19,7 +19,7 @@ Du temps de [[Dawid|Dāwid]], les **kohănīm**, ceux qui servent au sanctuaire,
 
 ## Après Bāvèl
 
-Au retour de [[Bavel|Bāvèl]], la première famille de **kohănīm** comptée est celle de [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], « *de la maison de Yéshūaʿ* » : 973 hommes (*Esdras* 2:36 ; *Néhémie* 7:39). Cette maison est peut-être celle du neuvième groupe. Mais elle peut aussi tenir son nom de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], le grand **kohén** qui conduit le retour avec [[Zerubbavel|Zəřubbāvèl]].
+Au retour de [[Bavel|Bāvèl]], la première famille de **kohănīm** comptée est celle de [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]], « *de la maison de Yéshūaʿ* » : 973 hommes (*Esdras* 2:36 ; *Néhémie* 7:39). Cette maison est peut-être celle du neuvième groupe. Mais elle peut aussi tenir son nom de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], le grand **kohén** qui conduit le retour avec [[Zerubbavel|Zəřubbāvèl]].
 
 La même question se pose plus tard. Quatre **kohănīm** ont épousé des étrangères, et le livre les dit « *des fils de Yéshūaʿ, fils de [[Yehotsadaq|Yōtsādāq]]* » (*Esdras* 10:18). Or le grand **kohén** du retour a justement un père de ce nom (*Esdras* 3:8). Le texte pense donc sans doute à lui. Les quatre hommes promettent de renvoyer leurs femmes, et ils donnent un bélier pour leur faute (*Esdras* 10:19).
 
@@ -29,9 +29,9 @@ Huit autres personnes le portent.
 
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ de la famille de Paḥath Mōʾāv]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, distributeur dans les villes des kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, fils d'ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, fils d'ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, fils d'ʾĔlīʿèzèř]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, fils de Qadmīʾél]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, fils de QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, père de Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, père de ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, fils de Yəhōtsādāq]]
@@ -47,3 +47,5 @@ Huit autres personnes le portent.
 — · יֵשׁוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3442 est le leur à toutes.
+
+Nature : personne

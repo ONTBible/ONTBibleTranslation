@@ -44,3 +44,5 @@ Not to be confused with: [[Ḥām]], son of [[Noaḥ]].
 1990 · הָם
 
 This name is found in *Genesis* 14:5.
+
+Nature : lieu

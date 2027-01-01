@@ -15,7 +15,7 @@ Zehn junge Frauen warten auf einen Bräutigam, der auf sich warten lässt. Matth
 
 Die andere Stelle ist eine Drohung. Männer täuschen die, die vertrauen, mit erfundenen Worten, und „*ihr Untergang* nustazei *nicht*“ (*2. Petrus* 2:3).
 
-Ein Psalm verwendet dasselbe Bild, um zu beruhigen. Der, der [[Yisraʾel|Yisřāʾél]] behütet, „*nickt nicht ein und schläft nicht*“ (*Psalmen* 121:4). Das erste hebräische Verb ist dort *nūm*, dasselbe, das die Septuaginta, die griechische Übersetzung der hebräischen Bibel, in *Nahum* 3:18 mit *nustazō* wiedergibt.
+Ein Psalm verwendet dasselbe Bild, um zu beruhigen. Der, der [[Yisraʾel|YisřāʾÉl]] behütet, „*nickt nicht ein und schläft nicht*“ (*Psalmen* 121:4). Das erste hebräische Verb ist dort *nūm*, dasselbe, das die Septuaginta, die griechische Übersetzung der hebräischen Bibel, in *Nahum* 3:18 mit *nustazō* wiedergibt.
 
 ## Woher wir das wissen
 

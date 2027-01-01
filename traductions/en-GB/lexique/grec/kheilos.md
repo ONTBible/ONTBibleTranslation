@@ -13,7 +13,7 @@ The lip, (*kheilos* / χεῖλος), is also an edge. Greek uses it of the mout
 
 These three meanings come through here. The edge: descendants as many “*as the sand that is on the* kheilos *of the sea*” (*Hebrews* 11:12), as in the promise made to [[ʾAvraham|ʾAvřāhām]], where the Hebrew also says “the *sāfāh* of the sea” (*Genesis* 22:17). The language: “*by the* kheilesin *of others I will speak to this people*” (*1 Corinthians* 14:21).
 
-And last, the mouth, when it speaks on its own. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*This people honours me with their* kheilesin, *but their* **lév** *is far from me*” (*Matthew* 15:8). The Hebrew does have *sāfāh* in this place (*Isaiah* 29:13).
+And last, the mouth, when it speaks on its own. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*This people honours me with their* kheilesin, *but their* **lév** *is far from me*” (*Matthew* 15:8). The Hebrew does have *sāfāh* in this place (*Isaiah* 29:13).
 
 ## How we know this
 

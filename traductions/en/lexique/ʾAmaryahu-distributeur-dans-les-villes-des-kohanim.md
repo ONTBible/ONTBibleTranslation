@@ -1,4 +1,4 @@
-# ʾĂmařyāhū, distributor in the towns of the kohănīm
+# ʾĂmařYāhū, distributor in the towns of the kohănīm
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*ʾĂmařyāhū* / אֲמַרְיָהוּ) means “Yāhū has promised”, from *ʾāmař*, to say. Yāhū is a short form of **YHWH**.
+(*ʾĂmařYāhū* / אֲמַרְיָהוּ) means “Yāhū has promised”, from *ʾāmař*, to say. Yāhū is a short form of **YHWH**.
 
 ## Each one receives his share
 
-Not all the **kohănīm** live near the Temple. Many live in their own cities. ʾĂmařyāhū and five other men bring them what is due to them from the gifts of the people (*2 Chronicles* 31:15). He is the fifth of the six. Their leader is [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], the gatekeeper. An older [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]] had been chief **kohén**, under the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chronicles* 19:11).
+Not all the **kohănīm** live near the Temple. Many live in their own cities. ʾĂmařYāhū and five other men bring them what is due to them from the gifts of the people (*2 Chronicles* 31:15). He is the fifth of the six. Their leader is [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], the gatekeeper. An older [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]] had been chief **kohén**, under the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chronicles* 19:11).
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū, head kohén under Yəhōshāfāt]]
+- [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū, head kohén under Yəhōshāfāt]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · אֲמַרְיָהוּ
 
 Several people bear this name; the number 568 belongs to all of them.
+
+Nature : personne

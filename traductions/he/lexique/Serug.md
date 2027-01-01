@@ -52,3 +52,5 @@
 
 8286 · שְׂרוּג
 G4562 · Σερούχ
+
+Nature : personne · lieu

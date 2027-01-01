@@ -14,7 +14,7 @@
 
 ## At the head of the tribes
 
-After the commanders of the army, the book gives one leader for each tribe of [[Yisraʾel|Yisřāʾél]]. The list begins with [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s eldest son. Its leader is ʾĔlīʿèzèř, son of [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Chronicles* 27:16). This tribe lives east of the [[Yarden|Yařdén]]. The list is placed near a count of the people that [[Yoʾav|Yōʾāv]] began and never finished (*1 Chronicles* 27:24).
+After the commanders of the army, the book gives one leader for each tribe of [[Yisraʾel|YisřāʾÉl]]. The list begins with [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s eldest son. Its leader is ʾĔlīʿèzèř, son of [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Chronicles* 27:16). This tribe lives east of the [[Yarden|Yařdén]]. The list is placed near a count of the people that [[Yoʾav|Yōʾāv]] began and never finished (*1 Chronicles* 27:24).
 
 ## See also
 
@@ -46,3 +46,5 @@ Ten other people bear it.
 — · אֱלִיעֶזֶר
 
 Several people bear this name; the number 461 belongs to all of them.
+
+Nature : personne

@@ -20,7 +20,7 @@ A la vuelta de [[Bavel|Bāvèl]], a los porteros del templo se los cuenta aparte
 Otras dos personas lo llevan.
 
 - [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř, antepasado de 98 hombres que volvieron]]
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, jefe del pueblo bajo Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Otras dos personas lo llevan.
 — · אָטֵר
 
 Varias personas llevan este nombre; el número 333 es el de todas ellas.
+
+Nature : personne

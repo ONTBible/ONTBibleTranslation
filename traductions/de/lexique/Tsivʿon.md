@@ -37,3 +37,5 @@ Die Kinder: [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] und [[ʾAyyah-fils-de-Tsivʿon|
 — · צִבְעוֹן
 
 Die Nummer 6649 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

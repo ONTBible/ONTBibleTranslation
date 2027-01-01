@@ -26,3 +26,5 @@ Aineas（アイネアㇲ′）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘
 G132 · Αἰνέας
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Αἰνέας。
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 ## Yōthām（约¯撒¯姆）的母亲
 
-Yəřūshāʾ（耶噜¯沙¯′）是 [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（察¯多¯刻）的女儿。她的丈夫 **mèlèkh**（麦列赫） [[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）得了一种皮肤病，到死都得和别人隔开住。王宫就由他们的儿子 [[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（约¯撒¯姆）掌管。
+Yəřūshāʾ（耶噜¯沙¯′）是 [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（察¯多¯刻）的女儿。她的丈夫 **mèlèkh**（麦列赫） [[ʿUzziyyahu|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）得了一种皮肤病，到死都得和别人隔开住。王宫就由他们的儿子 [[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（约¯撒¯姆）掌管。
 
 他二十五岁作了 **mèlèkh**（麦列赫），书里就在这时写了他母亲的名字（*列王纪下* 15:33）。丈夫生病的那些年，她在做什么？两节都没有提。
 
@@ -24,7 +24,7 @@ Yəřūshāʾ（耶噜¯沙¯′）是 [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（�
 
 家人：父亲 [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（察¯多¯刻）。
 
-**ʾīsh**（以¯什）：[[ʿUzziyyahu|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）。
+**ʾīsh**（以¯什）：[[ʿUzziyyahu|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）。
 
 儿子：[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（约¯撒¯姆）。
 
@@ -36,3 +36,5 @@ Yəřūshāʾ（耶噜¯沙¯′）是 [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]（�
 ## Source
 
 3388 · יְרוּשָׁא
+
+Nature : personne

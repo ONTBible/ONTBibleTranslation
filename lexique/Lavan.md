@@ -49,3 +49,5 @@ Celui qu'il accueille et qui le quitte : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]
 ## Source
 
 3837 a · לָבָן
+
+Nature : personne

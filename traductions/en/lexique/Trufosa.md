@@ -28,3 +28,5 @@ The same sentence goes on with [[Persis]], a third woman, greeted for the same r
 G5173 · Τρυφῶσα
 
 This name comes to us only from the Greek of the New Testament: Τρυφῶσα.
+
+Nature : personne

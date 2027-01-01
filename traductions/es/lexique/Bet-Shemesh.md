@@ -29,7 +29,7 @@ Luego **YHWH** golpea a hombres de la ciudad, porque miraron el arca, o miraron 
 
 ## Dos reyes cara a cara
 
-Más tarde, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], rey de [[Yehudah|Yəhūdāh]], desafía a [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[Yisraʾel|Yisřāʾél]]. Se encuentran aquí. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] pierde la batalla, lo capturan, y el vencedor va a abrir una brecha en la muralla de [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 14:11-13).
+Más tarde, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], rey de [[Yehudah|Yəhūdāh]], desafía a [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[Yisraʾel|YisřāʾÉl]]. Se encuentran aquí. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]] pierde la batalla, lo capturan, y el vencedor va a abrir una brecha en la muralla de [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 14:11-13).
 
 Bajo el rey [[ʾAḥaz|ʾĀḥāz]], los [[Pelishtim|Pəlishtīm]] se apoderan de la ciudad (*2 Crónicas* 28:18).
 
@@ -41,7 +41,7 @@ En las colinas, a unos treinta kilómetros de [[Yerushalayim|Yəřūshālayim]] 
 
 - Una en la parte de [[Naftali|Naftālī]], al septentrión. La tribu no expulsa de ella a la gente de [[Kenaʿan|Kənaʿan]]: se quedan allí, sometidos a trabajos forzados (*Josué* 19:38; *Jueces* 1:33).
 - Una en el límite de [[Yissakhar|Yissākhāř]], cerca del [[Yarden|Yařdén]] (*Josué* 19:22).
-- Una en [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|Yiřməyāhū]] anuncia que sus piedras levantadas serán quebradas (*Jeremías* 43:13). Es probablemente [[ʾOn-ville-de-Mitsrayim|ʾŌn]], la ciudad del sol.
+- Una en [[Mitsrayim|Mitsřayim]]. [[Yirmeyahu|YiřməYāhū]] anuncia que sus piedras levantadas serán quebradas (*Jeremías* 43:13). Es probablemente [[ʾOn-ville-de-Mitsrayim|ʾŌn]], la ciudad del sol.
 
 ## Ver también
 
@@ -57,3 +57,5 @@ El campo donde se detiene el carro: [[Yehoshuaʿ-de-Bet-Shemesh|Yəhōshuaʿ]]. 
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

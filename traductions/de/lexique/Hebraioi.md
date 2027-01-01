@@ -33,7 +33,7 @@ Ein Brief heißt *Hebräer*. Aber das Wort steht nur in seinem Titel: Der Text s
 
 ## Siehe auch
 
-Der Vorfahre: [[ʿEver|ʿÉvèř]]. Ein Mann, der dieses Wort als Namen trägt: [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. Die anderen Namen des Volkes: [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|Yisřāʾél]].
+Der Vorfahre: [[ʿEver|ʿÉvèř]]. Ein Mann, der dieses Wort als Namen trägt: [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. Die anderen Namen des Volkes: [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|YisřāʾÉl]].
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Der Vorfahre: [[ʿEver|ʿÉvèř]]. Ein Mann, der dieses Wort als Namen trägt: 
 5680 · עִבְרִים
 
 G1445 · Ἑβραῖος
+
+Nature : peuple

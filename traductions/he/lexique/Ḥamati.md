@@ -37,3 +37,5 @@
 ## Source
 
 2577 · הַחֲמָתִי
+
+Nature : peuple

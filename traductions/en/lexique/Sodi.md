@@ -12,11 +12,11 @@
 
 In the book of *Job*, these same letters mean “my circle of close friends”. Job complains that all those who were close to him in this way detest him (*Job* 19:19).
 
-The man who bears it is of the tribe of [[Zevulun|Zəvūlun]]. He is mentioned only once, as the father of [[Gaddiʾel|Gaddīʾél]], on the list of the twelve explorers of [[Kenaʿan|Kənaʿan]] (*Numbers* 13:10). No one else is called this in the Bible.
+The man who bears it is of the tribe of [[Zevulun|Zəvūlun]]. He is mentioned only once, as the father of [[Gaddiʾel|GaddīʾÉl]], on the list of the twelve explorers of [[Kenaʿan|Kənaʿan]] (*Numbers* 13:10). No one else is called this in the Bible.
 
 ## See also
 
-Son: [[Gaddiʾel|Gaddīʾél]].
+Son: [[Gaddiʾel|GaddīʾÉl]].
 
 ## How we know this
 
@@ -27,3 +27,5 @@ Son: [[Gaddiʾel|Gaddīʾél]].
 ## Source
 
 5476 · סוֹדִי
+
+Nature : personne

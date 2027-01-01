@@ -36,3 +36,5 @@
 ## Source
 
 8137 · שֶׁנְאַצַּר
+
+Nature : personne

@@ -34,3 +34,5 @@ Der Sohn: [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]].
 — · לַעְדָּן
 
 Die Nummer 3936 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

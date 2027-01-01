@@ -1,4 +1,4 @@
-# Yəřoḥām（耶啰海¯姆），Pəlalyāh（珀拉勒雅¯°）的儿子
+# Yəřoḥām（耶啰海¯姆），PəlalYāh（珀拉勒雅¯°）的儿子
 
 ## 读音
 
@@ -15,15 +15,15 @@
 
 ## 换一页，换一个父亲
 
-在 *历代志上* 9:12，Yəřoḥām（耶啰海¯姆）是“[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（帕什户¯尔）*的儿子*”。在 *尼希米记* 11:12，他是“[[Pelalyah|Pəlalyāh]]（珀拉勒雅¯°）*的儿子*”，再往上三个名字，才到 [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（帕什户¯尔）。第一份名单大概写得简略：它跳过父亲，直接写到一位有名的祖先。
+在 *历代志上* 9:12，Yəřoḥām（耶啰海¯姆）是“[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（帕什户¯尔）*的儿子*”。在 *尼希米记* 11:12，他是“[[Pelalyah|PəlalYāh]]（珀拉勒雅¯°）*的儿子*”，再往上三个名字，才到 [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（帕什户¯尔）。第一份名单大概写得简略：它跳过父亲，直接写到一位有名的祖先。
 
-他的儿子 [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（亚˘达¯雅¯°）是 **kohén**（科亥恩），从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。关于 Yəřoḥām（耶啰海¯姆）自己，圣经什么也没有讲。
+他的儿子 [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（亚˘达¯雅¯°）是 **kohén**（科亥恩），从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后住在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。关于 Yəřoḥām（耶啰海¯姆）自己，圣经什么也没有讲。
 
 ## 另见
 
-家人：父亲 [[Pelalyah|Pəlalyāh]]（珀拉勒雅¯°）。
+家人：父亲 [[Pelalyah|PəlalYāh]]（珀拉勒雅¯°）。
 
-儿子：[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（亚˘达¯雅¯°）。
+儿子：[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（亚˘达¯雅¯°）。
 
 ## 同名的人
 
@@ -33,8 +33,8 @@
 - [[Yeroḥam-de-la-tribu-de-Dan|Dān（达¯恩）支派的 Yəřoḥām（耶啰海¯姆）]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām（耶啰海¯姆），ʾĔlīhūʾ（艾˘利¯胡¯′）的儿子]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām（耶啰海¯姆），Shamshəřay（沙姆舍喇伊）的父亲]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），Yivnəyāh（易弗讷雅¯°）的父亲]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām（耶啰海¯姆），YivnəYāh（易弗讷雅¯°）的父亲]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām（耶啰海¯姆），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · יְרֹחָם
 
 叫这个名字的不止一个人；编号 3395 是他们共用的。
+
+Nature : personne

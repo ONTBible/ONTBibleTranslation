@@ -10,7 +10,7 @@
 
 ## Cómo decir «el más»
 
-[[Shemuʾel|Shəmūʾél]] busca un rey entre ocho hermanos. Falta uno: «*queda* ha-qātān», dice el padre, «*el pequeño*» (1 Samuel 16:11). En muchas casas todavía se dice así: *el pequeño*, y todos saben que es el menor de todos.
+[[Shemuʾel|ShəmūʾÉl]] busca un rey entre ocho hermanos. Falta uno: «*queda* ha-qātān», dice el padre, «*el pequeño*» (1 Samuel 16:11). En muchas casas todavía se dice así: *el pequeño*, y todos saben que es el menor de todos.
 
 El hebreo bíblico no tiene una forma especial para «más» ni para «el más». Se las arregla de otro modo:
 
@@ -24,7 +24,7 @@ Y tiene *məʾod* (מְאֹד), que se pone detrás de una cosa para decir que l
 
 *Məʾod* se traduce casi siempre por «muy». Pero dos versículos muestran lo que era al principio.
 
-El *Shəmaʿ* pide amar a **YHWH** con todo el **lévāv**, con toda la **nèfèsh**, y *bə-khol məʾodèkhā*, «*con todo tu* məʾod» (Deuteronomio 6:5). De un solo rey, [[Yoʾshiyyahu|Yoʾshiyyāhū]], se dirá que lo hizo, con las mismas tres palabras (2 Reyes 23:25).
+El *Shəmaʿ* pide amar a **YHWH** con todo el **lévāv**, con toda la **nèfèsh**, y *bə-khol məʾodèkhā*, «*con todo tu* məʾod» (Deuteronomio 6:5). De un solo rey, [[Yoʾshiyyahu|YoʾshiYYāhū]], se dirá que lo hizo, con las mismas tres palabras (2 Reyes 23:25).
 
 «Con todo tu muy» no se puede decir. Y sin embargo *muy* sale de *mucho*, y «lo mucho que tienes» sí se entiende. Por ahí va el hebreo. Aquí *məʾod* es un nombre: ==la abundancia, la fuerza==, todo aquello de lo que alguien dispone. Muchas Biblias en español escriben «*con todas tus fuerzas*». Las lenguas vecinas han conservado este sentido: en acadio, *maʾādu* significa «ser numerosos».
 
@@ -40,7 +40,7 @@ Cuando *məʾod* no basta, se dice dos veces, como cuando decimos *muy, muy lejo
 
 - Las aguas del **mabbūl** suben *məʾod məʾod*, y desaparecen las montañas altas (Génesis 7:19).
 - **ʾÉl Shadday** promete a [[ʾAvram|ʾAvřām]] multiplicarlo *bi-mʾod məʾod* (Génesis 17:2).
-- En [[Mitsrayim|Mitsřayim]], los hijos de [[Yisraʾel|Yisřāʾél]] se vuelven tantos que el país se llena de ellos (Éxodo 1:7).
+- En [[Mitsrayim|Mitsřayim]], los hijos de [[Yisraʾel|YisřāʾÉl]] se vuelven tantos que el país se llena de ellos (Éxodo 1:7).
 
 La palabra no es buena ni mala. Mide.
 

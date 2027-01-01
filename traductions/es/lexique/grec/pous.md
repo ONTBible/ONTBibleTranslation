@@ -19,7 +19,7 @@ El pie es también ==alguien que llega==. «*Mira, los* podes *de los que han en
 
 Uno se echa a los pies de aquel a quien suplica. [[Yaʾir-chef-de-synagogue|Yāʾīř]], un jefe de sinagoga, ve a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y «*cae a sus* podes» (*Marcos* 5:22).
 
-A los pies se sienta uno para aprender. [[Miryam-de-Beit-Anyah|Miřyām]], «*sentada a los* podes *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *escuchaba su palabra*» (*Lucas* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] dice que se crio en [[Yerushalayim|Yəřūshālayim]] «*a los* podes *de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]» (*Hechos de los Apóstoles* 22:3).
+A los pies se sienta uno para aprender. [[Miryam-de-Beit-Anyah|Miřyām]], «*sentada a los* podes *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *escuchaba su palabra*» (*Lucas* 10:39). [[Shaʾul-de-Tarsos|Shāʾūl]] dice que se crio en [[Yerushalayim|Yəřūshālayim]] «*a los* podes *de* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]» (*Hechos de los Apóstoles* 22:3).
 
 Durante una comida, el movimiento se invierte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] echa agua en una palangana y se pone «*a lavar los* podes *de los discípulos*» (*Juan* 13:5).
 

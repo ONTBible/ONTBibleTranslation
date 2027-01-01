@@ -24,13 +24,13 @@ You can count kingdoms. The text often says “*all the **mamlākhāh** of the E
 
 ## It goes with the **gōy**
 
-Twenty-two verses put the **mamlākhāh** beside the **gōy**, a people with its land and its ancestors. [[Yirmeyahu|Yiřməyāhū]] is set “*over the **gōyim** and over the **mamlākhāh**, to uproot and to tear down, to build and to plant*” (*Jeremiah* 1:10). A song says: “*the **gōyim** roared, the **mamlākhāh** tottered*” (*Psalms* 46:7 (46:6)).
+Twenty-two verses put the **mamlākhāh** beside the **gōy**, a people with its land and its ancestors. [[Yirmeyahu|YiřməYāhū]] is set “*over the **gōyim** and over the **mamlākhāh**, to uproot and to tear down, to build and to plant*” (*Jeremiah* 1:10). A song says: “*the **gōyim** roared, the **mamlākhāh** tottered*” (*Psalms* 46:7 (46:6)).
 
 The two words look at the same reality from two sides. The **gōy** is the people; the **mamlākhāh** is what their king holds. ==Together, they draw the map of the world==, the one on which countries rise and fall.
 
 ## It is also the reign that is torn away
 
-Do not leave it flat on the map, though. The word also names kingship itself, especially in the books of *Samuel* and *Kings*. [[Shemuʾel|Shəmūʾél]] tells [[Shaʾul-fils-de-Qish|Shāʾūl]]: “*your **mamlākhāh** will not stand*” (*1 Samuel* 13:14). The land stays where it is. The reign is what goes.
+Do not leave it flat on the map, though. The word also names kingship itself, especially in the books of *Samuel* and *Kings*. [[Shemuʾel|ShəmūʾÉl]] tells [[Shaʾul-fils-de-Qish|Shāʾūl]]: “*your **mamlākhāh** will not stand*” (*1 Samuel* 13:14). The land stays where it is. The reign is what goes.
 
 And **YHWH** says to [[Shelomoh|Shəlomoh]]: “*to tear away, I will tear away the **mamlākhāh** from upon you, and I will give it to your servant*” (*1 Kings* 11:11). ==No one can tear a country off a man's shoulders.== Power can be torn off, like a coat. Hebrew holds the two in one word, and English does too when it says that a king “lost his kingdom”.
 
@@ -58,7 +58,7 @@ A **kohén** holds open the passage between human beings and **YHWH**. Usually, 
 
 ## Formes
 
-mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha · mamlakhot · mamlekhot · ha-mamlakhot
+mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha
 
 ## Source
 

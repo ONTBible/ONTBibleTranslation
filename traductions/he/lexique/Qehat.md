@@ -58,3 +58,5 @@
 ## Source
 
 6955 · קְהָת
+
+Nature : personne

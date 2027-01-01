@@ -13,13 +13,13 @@
 
 ## El turno decimoséptimo
 
-El cerdo es un animal que [[Yisraʾel|Yisřāʾél]] no come (*Levítico* 11:7). Si el nombre de Ḥézīř viene de ahí, es sorprendente para un **kohén**, un hombre del altar. No se puede estar seguro. Lo que sí es seguro es su lugar: el decimoséptimo turno de veinticuatro (*1 Crónicas* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Otro Ḥézīř]] firma un compromiso en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], entre los jefes del pueblo (*Nehemías* 10:21 (10:20)).
+El cerdo es un animal que [[Yisraʾel|YisřāʾÉl]] no come (*Levítico* 11:7). Si el nombre de Ḥézīř viene de ahí, es sorprendente para un **kohén**, un hombre del altar. No se puede estar seguro. Lo que sí es seguro es su lugar: el decimoséptimo turno de veinticuatro (*1 Crónicas* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Otro Ḥézīř]] firma un compromiso en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], entre los jefes del pueblo (*Nehemías* 10:21 (10:20)).
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Ḥézīř, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · חֵזִיר
 
 Varias personas llevan este nombre; el número 2387 es el de todas ellas.
+
+Nature : personne

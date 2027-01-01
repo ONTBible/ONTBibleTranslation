@@ -23,7 +23,7 @@ Una parte de la familia se había quedado en [[Bavel|Bāvèl]]. Ciento diez homb
 
 Otra persona lo lleva.
 
-- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, jefe del pueblo bajo Nəḥèmyāh]]
+- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otra persona lo lleva.
 — · עַזְגָּד
 
 Varias personas llevan este nombre; el número 5803 es el de todas ellas.
+
+Nature : personne

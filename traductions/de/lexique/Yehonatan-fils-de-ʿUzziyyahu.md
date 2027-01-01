@@ -1,4 +1,4 @@
-# Yəhōnāthān, Sohn von ʿUzziyyāhū
+# Yəhōnāthān, Sohn von ʿUzziYYāhū
 
 ## Aussprache
 
@@ -15,18 +15,18 @@
 
 ## Die Vorratskammern außerhalb der Hauptstadt
 
-Der **mèlèkh** [[Dawid|Dāwid]] besitzt Vorratskammern an vielen Orten. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] hütet die Schätze des Königs. Yəhōnāthān, Sohn von [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], kümmert sich um die anderen: die „*auf dem Land, in den Städten, in den Dörfern und in den Türmen*“ (*1. Chronik* 27:25). Dort lagert man wohl das Korn, den Wein und das Öl. Von den Türmen aus bewacht man die Felder und die Herden. Um diese Arbeit gut zu machen, muss man im ganzen Land herumkommen.
+Der **mèlèkh** [[Dawid|Dāwid]] besitzt Vorratskammern an vielen Orten. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] hütet die Schätze des Königs. Yəhōnāthān, Sohn von [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziYYāhū]], kümmert sich um die anderen: die „*auf dem Land, in den Städten, in den Dörfern und in den Türmen*“ (*1. Chronik* 27:25). Dort lagert man wohl das Korn, den Wein und das Öl. Von den Türmen aus bewacht man die Felder und die Herden. Um diese Arbeit gut zu machen, muss man im ganzen Land herumkommen.
 
 ## Siehe auch
 
-Das Haus: [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], der Vater.
+Das Haus: [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziYYāhū]], der Vater.
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, Sohn von ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, von Yəhōshāfāt gesandt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, Sohn von Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, Sohn von Shāʾūl]]
@@ -43,3 +43,5 @@ Sechs weitere Personen tragen ihn.
 — · יְהוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3083 gehört ihnen allen.
+
+Nature : personne

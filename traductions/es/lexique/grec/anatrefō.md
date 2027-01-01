@@ -12,7 +12,7 @@ A un niño hay que alimentarlo, y eso dura años. (*anatrefō* / ἀνατρέφ
 
 [[Stefanos]] cuenta así los comienzos de [[Mosheh|Moshèh]], en dos casas. «*Fue alimentado tres meses en la casa de su padre*» (*Hechos de los Apóstoles* 7:20). Después lo dejan abandonado, y la hija de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] lo recoge «*y lo crió para ella, como hijo suyo*» (*Hechos de los Apóstoles* 7:21). ==El mismo verbo sirve para las dos.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se presenta a la multitud de [[Yerushalayim|Yəřūshālayim]] con tres verbos seguidos: nacido en [[Tarsos]], «*criado en esta ciudad*», instruido según la ley de los padres (*Hechos de los Apóstoles* 22:3). El nombre de [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] viene entre los dos últimos.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se presenta a la multitud de [[Yerushalayim|Yəřūshālayim]] con tres verbos seguidos: nacido en [[Tarsos]], «*criado en esta ciudad*», instruido según la ley de los padres (*Hechos de los Apóstoles* 22:3). El nombre de [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] viene entre los dos últimos.
 
 ## Cómo lo sabemos
 

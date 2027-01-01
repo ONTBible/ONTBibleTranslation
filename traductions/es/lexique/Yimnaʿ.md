@@ -29,3 +29,5 @@ Sus hermanos: [[Tsofaḥ|Tsōfaḥ]], [[Shelesh|Shélèsh]] y [[ʿAmal|ʿĀmāl]
 ## Source
 
 3234 · יִמְנָע
+
+Nature : personne

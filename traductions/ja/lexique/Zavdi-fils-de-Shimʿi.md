@@ -20,7 +20,7 @@ Zavdī（ザヴディー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）�
 
 家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（ʿア˘ダーヤー）、[[Beraʾyah|Bəřāʾyāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（ヤーʿキーㇺ）、[[Zikhri-fils-de-Shimʿi|Zikhřī]]（ズィッㇶリー）、[[ʾEliʿenay|ʾĔlīʿénay]]（エ˘リ゚ーʿエーナィ）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（ツィッレ゚˘サ゚ィ）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（ʿア˘ダーヤー）、[[Beraʾyah|BəřāʾYāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）。
 
 ## 同じ名の人
 
@@ -41,3 +41,5 @@ Zavdī（ザヴディー）は、[[Binyamin|Binyāmin]]（ビンヤーミン）�
 — · זַבְדִּי
 
 この名を持つ人は何人もいます。2067番は、その全員に共通の番号です。
+
+Nature : personne

@@ -11,13 +11,13 @@
 
 (*Timotheos* / Τιμόθεος). Das ist ein griechischer Name, gebildet aus *timē*, der Ehre, und *theos*, Gott: „der, der Gott ehrt“.
 
-## Eine Mutter aus Yisřāʾél, ein griechischer Vater
+## Eine Mutter aus YisřāʾÉl, ein griechischer Vater
 
-Timotheos lebt in [[Lustra]]. Seine Mutter, [[Eunike|Eunikē]], ist aus dem Volk [[Yisraʾel|Yisřāʾél]] und hat sich den Jüngern angeschlossen. Sein Vater ist Grieche. In den Städten der Umgebung spricht man gut von ihm.
+Timotheos lebt in [[Lustra]]. Seine Mutter, [[Eunike|Eunikē]], ist aus dem Volk [[Yisraʾel|YisřāʾÉl]] und hat sich den Jüngern angeschlossen. Sein Vater ist Grieche. In den Städten der Umgebung spricht man gut von ihm.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] will ihn mitnehmen. Aber alle [[Ioudaioi|Yəhūdīm]] der Gegend wissen, dass sein Vater Grieche ist. [[Shaʾul-de-Tarsos|Shāʾūl]] lässt ihn also die **mīlāh** empfangen, das Zeichen, das in das Fleisch eingeschnitten wird (*Apostelgeschichte* 16:3). Dann brechen sie auf.
 
-Ein Brief geht weiter zurück. Vor ihm stützten sich schon seine Großmutter [[Lois|Lōis]] und seine Mutter auf **ʾĔlohīm** (*2. Timotheus* 1:5). Von klein auf kennt er die Texte von [[Yisraʾel|Yisřāʾél]] (*2. Timotheus* 3:15).
+Ein Brief geht weiter zurück. Vor ihm stützten sich schon seine Großmutter [[Lois|Lōis]] und seine Mutter auf **ʾĔlohīm** (*2. Timotheus* 1:5). Von klein auf kennt er die Texte von [[Yisraʾel|YisřāʾÉl]] (*2. Timotheus* 3:15).
 
 ## Der, den man schickt
 
@@ -53,3 +53,5 @@ Das Haus: [[Eunike|Eunikē]], die Mutter.
 G5095 · Τιμόθεος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τιμόθεος.
+
+Nature : personne

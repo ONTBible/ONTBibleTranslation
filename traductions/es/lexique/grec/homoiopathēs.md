@@ -14,7 +14,7 @@ En [[Lustra]] traen toros y guirnaldas. La multitud toma a [[Barnabas]] por [[Ze
 
 La palabra (*homoiopathēs* / ὁμοιοπαθής) junta *homoios*, «parecido», y la familia de *paskhō*, «sufrir, experimentar». Dice ==aquel a quien le pasa lo mismo que a los demás==. «De la misma naturaleza» es más abstracto que el griego, que habla de lo que uno siente y de lo que uno aguanta.
 
-La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] la usa a propósito de un **nāvīʾ**: «[[ʾEliyyahu|ʾÉliyyāhū]] *era un hombre* homoiopathēs *a nosotros*» (*Santiago* 5:17). Oró para que no lloviera, y no llovió sobre la **ʾèřèts** durante tres años y seis meses.
+La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] la usa a propósito de un **nāvīʾ**: «[[ʾEliyyahu|ʾÉliYYāhū]] *era un hombre* homoiopathēs *a nosotros*» (*Santiago* 5:17). Oró para que no lloviera, y no llovió sobre la **ʾèřèts** durante tres años y seis meses.
 
 ## Cómo lo sabemos
 

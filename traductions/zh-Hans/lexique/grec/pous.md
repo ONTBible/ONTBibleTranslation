@@ -19,7 +19,7 @@
 
 求人的时候，会扑倒在他脚前。会堂的一个首领 [[Yaʾir-chef-de-synagogue|Yāʾīř]]（雅¯以¯尔）看见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），就“*扑倒在他* podes *前*”（*马可福音* 5:22）。
 
-人也坐在脚前学东西。[[Miryam-de-Beit-Anyah|Miřyām]]（米尔雅¯姆）“*坐在* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）*的* podes *前，听他的话*”（*路加福音* 10:39）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）说自己是在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）长大受教的，“*在* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]（加姆利¯埃勒）*的* podes *前*”（*使徒行传* 22:3）。
+人也坐在脚前学东西。[[Miryam-de-Beit-Anyah|Miřyām]]（米尔雅¯姆）“*坐在* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）*的* podes *前，听他的话*”（*路加福音* 10:39）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）说自己是在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）长大受教的，“*在* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]（加姆利¯埃勒）*的* podes *前*”（*使徒行传* 22:3）。
 
 有一次吃饭，这个动作倒了过来。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）把水倒进盆里，动手“*洗门徒的* podes”（*约翰福音* 13:5）。
 

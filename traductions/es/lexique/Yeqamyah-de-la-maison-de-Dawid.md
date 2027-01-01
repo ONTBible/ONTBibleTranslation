@@ -1,4 +1,4 @@
-# Yəqamyāh de la casa de Dāwid
+# YəqamYāh de la casa de Dāwid
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*Yəqamyāh* / יְקַמְיָה). El nombre significa «Yāh se levantará». Viene de *qūm*, levantarse, mantenerse en pie. *Yāh* es una forma corta de **YHWH**.
+(*YəqamYāh* / יְקַמְיָה). El nombre significa «Yāh se levantará». Viene de *qūm*, levantarse, mantenerse en pie. *Yāh* es una forma corta de **YHWH**.
 
 ## Hijo o nieto del rey cautivo
 
-Se cita a Yəqamyāh entre [[Shenʾatstsar|Shènʾatstsař]] y [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Crónicas* 3:18). La lista no escribe «hijo de» delante de él. Se lo puede leer, pues, como hijo de [[Yehoyakhin|Yəkhonyāh]], el último rey joven llevado a [[Bavel|Bāvèl]], o como hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Otro [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] aparece en el capítulo anterior, en otra rama de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:41).
+Se cita a YəqamYāh entre [[Shenʾatstsar|Shènʾatstsař]] y [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Crónicas* 3:18). La lista no escribe «hijo de» delante de él. Se lo puede leer, pues, como hijo de [[Yehoyakhin|YəkhonYāh]], el último rey joven llevado a [[Bavel|Bāvèl]], o como hijo de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. Otro [[Yeqamyah-fils-de-Shallum|YəqamYāh]] aparece en el capítulo anterior, en otra rama de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:41).
 
 ## Ver también
 
-Su casa: [[Sheʾaltiʾel|Shəʾaltīʾél]], su padre.
+Su casa: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], su padre.
 
-Sus hermanos: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|Nədavyāh]].
+Sus hermanos: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|NədavYāh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yeqamyah-fils-de-Shallum|Yəqamyāh, hijo de Shallūm]]
+- [[Yeqamyah-fils-de-Shallum|YəqamYāh, hijo de Shallūm]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · יְקַמְיָה
 
 Varias personas llevan este nombre; el número 3359 es el de todas ellas.
+
+Nature : personne

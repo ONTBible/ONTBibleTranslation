@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, el Pəlonī
+# ʾĂḥiYYāh, el Pəlonī
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El Pəlonī
 
-ʾĂḥiyyāh combate por [[Dawid|Dāwid]]. Figura en la lista de los hombres fuertes que lo ayudaron a llegar a ser rey. Una sola palabra lo acompaña: «*el [[Peloni|Pəlonī]]*» (*1 Crónicas* 11:36). Es el nombre de un lugar o de una familia, y ya no se sabe cuál.
+ʾĂḥiYYāh combate por [[Dawid|Dāwid]]. Figura en la lista de los hombres fuertes que lo ayudaron a llegar a ser rey. Una sola palabra lo acompaña: «*el [[Peloni|Pəlonī]]*» (*1 Crónicas* 11:36). Es el nombre de un lugar o de una familia, y ya no se sabe cuál.
 
 Otro hombre de la lista, [[Ḥelets-le-Peloni|Ḥèlèts]], lleva el mismo sobrenombre (*1 Crónicas* 11:27). Quizá los dos venían del mismo lugar. En hebreo, una palabra muy cercana significa «fulano», aquel cuyo nombre no se dice.
 
@@ -23,14 +23,14 @@ Otro hombre de la lista, [[Ḥelets-le-Peloni|Ḥèlèts]], lleva el mismo sobre
 
 Otras ocho personas lo llevan.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, hijo de ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, hijo de ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, hijo de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, guardián de los tesoros]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, padre de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, escriba de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, hijo de ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, hijo de ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, hijo de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, guardián de los tesoros]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, padre de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, escriba de Shəlomoh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras ocho personas lo llevan.
 — · אֲחִיָּה
 
 Varias personas llevan este nombre; el número 281 es el de todas ellas.
+
+Nature : personne

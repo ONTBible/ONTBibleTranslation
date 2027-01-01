@@ -29,3 +29,5 @@ Der Mann in der anderen Liste: [[Yashen|Yāshén]]. Der nach ihm kommt: [[Yonata
 ## Source
 
 1493 · גִּזוֹנִי
+
+Nature : peuple

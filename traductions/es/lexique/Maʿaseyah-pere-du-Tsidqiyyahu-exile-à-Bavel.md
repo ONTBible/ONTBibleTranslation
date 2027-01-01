@@ -1,4 +1,4 @@
-# Maʿăséyāh, padre del Tsidqiyyāhū exiliado en Bāvèl
+# MaʿăséYāh, padre del TsidqiYYāhū exiliado en Bāvèl
 
 ## Pronunciación
 
@@ -10,35 +10,35 @@
 
 ## El **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) significa «obra de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Nombrado en una carta
 
-Una carta sale de [[Yerushalayim|Yəřūshālayim]] para los exiliados de [[Bavel|Bāvèl]]. Apunta a dos hombres que hablan falsamente en nombre de **YHWH**, y los designa por el nombre de su padre, para que nadie se equivoque. Uno de ellos es [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], «*hijo de Maʿăséyāh*» (*Jeremías* 29:21).
+Una carta sale de [[Yerushalayim|Yəřūshālayim]] para los exiliados de [[Bavel|Bāvèl]]. Apunta a dos hombres que hablan falsamente en nombre de **YHWH**, y los designa por el nombre de su padre, para que nadie se equivoque. Uno de ellos es [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]], «*hijo de MaʿăséYāh*» (*Jeremías* 29:21).
 
-Había que ser preciso: el **mèlèkh** de [[Yehudah|Yəhūdāh]] se llamaba también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. No se sabe nada más de Maʿăséyāh.
+Había que ser preciso: el **mèlèkh** de [[Yehudah|Yəhūdāh]] se llamaba también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. No se sabe nada más de MaʿăséYāh.
 
 ## Ver también
 
-Su hijo: [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+Su hijo: [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]].
 
 ## El mismo nombre
 
 Otras trece personas lo llevan.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh de la familia de Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh, de pie a la derecha de ʿÈzřāʾ]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, hijo de ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh, hijo de Bāřūkh]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, hijo de ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, trompetista en la fiesta]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh, kohén de la familia de Pashḥūř]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén de la familia de Yéshūaʿ]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh, kohén de la familia de Ḥāřim]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh, presente en la fiesta de la muralla]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh, padre de Tsəfanyāh]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, que explica la tōřāh]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh de la familia de Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, hijo de ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh, hijo de Bāřūkh]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, hijo de ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, trompetista en la fiesta]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh, kohén de la familia de Pashḥūř]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén de la familia de Yéshūaʿ]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh, kohén de la familia de Ḥāřim]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh, presente en la fiesta de la muralla]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh, padre de TsəfanYāh]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, que explica la tōřāh]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras trece personas lo llevan.
 — · מַעֲשֵׂיָה
 
 Varias personas llevan este nombre; el número 4641 es el de todas ellas.
+
+Nature : personne

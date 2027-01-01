@@ -32,3 +32,5 @@ Son fils : [[Yosef-fils-de-Ionan|Yōséf]].
 G2494 · Ἰωνάμ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰωνάν.
+
+Nature : personne

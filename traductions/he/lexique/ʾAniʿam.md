@@ -30,3 +30,5 @@
 ## Source
 
 593 · אֲנִיעָם
+
+Nature : personne

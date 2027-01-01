@@ -16,13 +16,13 @@
 
 ## The first name of a family of scribes
 
-Məshullām is mentioned only once, at the end of the introduction of his grandson: “[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, son of [[ʾAtsalyahu|ʾĂtsalyāhū]], son of Məshullām, the scribe*” (*2 Kings* 22:3). It is [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] who is the scribe, the man who writes and reads for the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Məshullām is mentioned only once, at the end of the introduction of his grandson: “[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, son of [[ʾAtsalyahu|ʾĂtsalYāhū]], son of Məshullām, the scribe*” (*2 Kings* 22:3). It is [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] who is the scribe, the man who writes and reads for the **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 To name the father and the grandfather is to show where a man comes from. The text does not say whether Məshullām was already a scribe.
 
 ## See also
 
-Son: [[ʾAtsalyahu|ʾĂtsalyāhū]].
+Son: [[ʾAtsalyahu|ʾĂtsalYāhū]].
 
 ## The same name
 
@@ -31,16 +31,16 @@ Son: [[ʾAtsalyahu|ʾĂtsalyāhū]].
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, son of Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, son of BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām, kohén who seals the pledge]]
@@ -60,3 +60,5 @@ Son: [[ʾAtsalyahu|ʾĂtsalyāhū]].
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

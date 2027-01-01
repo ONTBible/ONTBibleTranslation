@@ -1,4 +1,4 @@
-# ʿÉlām, jefe del pueblo bajo Nəḥèmyāh
+# ʿÉlām, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -23,7 +23,7 @@ Otras cinco personas lo llevan.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, antepasado de una familia del primer regreso]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de Məshèlèmyāhū]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, hijo de Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, presente en la fiesta de la muralla]]
 
@@ -39,3 +39,5 @@ Otras cinco personas lo llevan.
 — · עֵילָם
 
 Varias personas llevan este nombre; el número 5867 es el de todas ellas.
+
+Nature : personne

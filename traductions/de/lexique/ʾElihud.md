@@ -42,3 +42,5 @@ Der Sohn: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]].
 G1664 · Ἐλιούδ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

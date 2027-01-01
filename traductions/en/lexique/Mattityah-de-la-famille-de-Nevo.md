@@ -1,4 +1,4 @@
-# Mattithyāh of the family of Nəvō
+# MattithYāh of the family of Nəvō
 
 ## Pronunciation
 
@@ -10,21 +10,21 @@
 
 ## The **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## Another one stands near ʿÈzřāʾ
 
-On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh to the people, standing on a wooden platform, a [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] is on his right (*Nehemiah* 8:4). It is not known whether he is the same man. The one in this entry comes from [[Nevo|Nəvō]]. He is the second of the seven men of that place who married foreign women, after [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Ezra* 10:43).
+On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh to the people, standing on a wooden platform, a [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh]] is on his right (*Nehemiah* 8:4). It is not known whether he is the same man. The one in this entry comes from [[Nevo|Nəvō]]. He is the second of the seven men of that place who married foreign women, after [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl]] (*Ezra* 10:43).
 
 ## The same name
 
 Five other people bear it.
 
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, chosen by lot]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, standing to the right of ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, son of Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, son of Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, son of ʿĀmōs]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, chosen by lot]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, standing to the right of ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, son of Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, son of Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, son of ʿĀmōs]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Five other people bear it.
 — · מַתִּתְיָה
 
 Several people bear this name; the number 4993 belongs to all of them.
+
+Nature : personne

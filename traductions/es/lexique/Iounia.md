@@ -26,3 +26,5 @@ Dice también que son «*notables*» entre los **shəlīḥīm**, los enviados. 
 G2458 · Ἰουνία
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰουνία.
+
+Nature : personne

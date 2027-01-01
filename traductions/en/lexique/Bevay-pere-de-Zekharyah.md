@@ -1,4 +1,4 @@
-# Bévay, father of Zəkhařyāh
+# Bévay, father of ZəkhařYāh
 
 ## Pronunciation
 
@@ -12,20 +12,20 @@
 
 ## The same name as his family
 
-“*Of the sons of Bévay: Zəkhařyāh, son of Bévay*” (*Ezra* 8:11). The name comes back twice in the sentence. The first time, it is [[Bevay-ancêtre-d-une-famille-du-premier-retour|the ancestor]] of the whole family. The second, it is the father of the leader, [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+“*Of the sons of Bévay: ZəkhařYāh, son of Bévay*” (*Ezra* 8:11). The name comes back twice in the sentence. The first time, it is [[Bevay-ancêtre-d-une-famille-du-premier-retour|the ancestor]] of the whole family. The second, it is the father of the leader, [[Zekharyah-fils-de-Bevay|ZəkhařYāh]].
 
 The father may have borne the name of the ancestor. Or else “son of Bévay” says the same thing twice: descendant of Bévay. The text does not decide.
 
 ## See also
 
-Son: [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+Son: [[Zekharyah-fils-de-Bevay|ZəkhařYāh]].
 
 ## The same name
 
 Two other people bear it.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, ancestor of a family of the first return]]
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, leader of the people under Nəḥèmyāh]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Two other people bear it.
 — · בֵּבַי
 
 Several people bear this name; the number 893 belongs to all of them.
+
+Nature : personne

@@ -31,7 +31,7 @@ These lists cover several generations. So ʿAqqūv is perhaps a man in one of th
 Three other people bear it.
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv, ancestor of temple servants]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, son of ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, son of ʾÈlYōʿénay]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv, who explains the tōřāh]]
 
 ## How we know this
@@ -46,3 +46,5 @@ Three other people bear it.
 — · עַקּוּב
 
 Several people bear this name; the number 6126 belongs to all of them.
+
+Nature : personne

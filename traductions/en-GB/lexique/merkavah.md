@@ -16,11 +16,11 @@ That is what the word names: ==a chariot==, with horses in front of it, for the 
 
 ## The chariots of **YHWH**
 
-The **nəvīʾīm** give **YHWH** chariots too. “*Look, **YHWH** comes in fire, and his **mèřkāvāh** are like the whirlwind*” (*Isaiah* 66:15). [[Zekharyah-le-naviʾ|Zəkhařyāh]] sees four **mèřkāvāh** come out from between two mountains, with their horses of four colours (*Zechariah* 6:1-3).
+The **nəvīʾīm** give **YHWH** chariots too. “*Look, **YHWH** comes in fire, and his **mèřkāvāh** are like the whirlwind*” (*Isaiah* 66:15). [[Zekharyah-le-naviʾ|ZəkhařYāh]] sees four **mèřkāvāh** come out from between two mountains, with their horses of four colours (*Zechariah* 6:1-3).
 
 And there is one in the House of **YHWH**. When [[Dawid|Dāwid]] hands [[Shelomoh|Shəlomoh]] the plans of the House, there is gold “*for the model of the **mèřkāvāh**, the **kəřuvīm***” that spread their wings over the ark of the **bəřīth** (*1 Chronicles* 28:18). ==The golden **kəřuvīm** are a chariot==: they carry **YHWH**.
 
-## What Yəḥèzqéʾl saw
+## What YəḥèzqÉʾl saw
 
 A man is standing on the bank of a river, the [[Kevar|Kəvāř]], among people deported to Babylon. The **shāmayim** open. He sees living beings, then wheels, “*as if the wheel were in the middle of the wheel*”, and their rims full of eyes. Above, something stretched out, shining like ice. Higher still, “*the likeness of a throne*”, and on the throne “*a likeness, like the appearance of an **ʾādām***” (*Ezekiel* 1).
 
@@ -30,7 +30,7 @@ What the vision teaches him is in the wheels. English speaks of a “seat of pow
 
 ## How the vision got this name
 
-The name came later, and we can follow how. At the beginning of the second century BCE, Ben Sira draws up a list of the great men of his people. He writes: “[[Yeḥezqeʾl|Yəḥèzqéʾl]] *saw a vision, and he told of the kinds of **mèřkāvāh***” (*Sirach* 49:8). The word for a war chariot has become ==the name of a vision==.
+The name came later, and we can follow how. At the beginning of the second century BCE, Ben Sira draws up a list of the great men of his people. He writes: “[[Yeḥezqeʾl|YəḥèzqÉʾl]] *saw a vision, and he told of the kinds of **mèřkāvāh***” (*Sirach* 49:8). The word for a war chariot has become ==the name of a vision==.
 
 Three or four centuries later, the teachers of Israel protect it. The Mishnah forbids explaining “*the **mèřkāvāh***” even to a single student, “*unless he is wise and understands by himself*” (*Ḥagigah* 2:1). You do not go near it out of curiosity.
 

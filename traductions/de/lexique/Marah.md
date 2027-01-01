@@ -13,7 +13,7 @@ Von *mař* (מַר) — ==bitter==. *Māřāh*: ==die Bittere==. Der Text sagt s
 
 ## Drei Tage ohne Wasser
 
-Man hat gerade das Meer durchquert. Man hat auf der anderen Seite gesungen. Und [[Mosheh|Moshèh]] lässt [[Yisraʾel|Yisřāʾél]] aufbrechen, in Richtung der Wüste [[Shūř]]. „*Sie gingen drei Tage durch die Wüste, und sie fanden kein Wasser*“ (*Exodus* 15:22).
+Man hat gerade das Meer durchquert. Man hat auf der anderen Seite gesungen. Und [[Mosheh|Moshèh]] lässt [[Yisraʾel|YisřāʾÉl]] aufbrechen, in Richtung der Wüste [[Shūř]]. „*Sie gingen drei Tage durch die Wüste, und sie fanden kein Wasser*“ (*Exodus* 15:22).
 
 Drei Tage Fußweg mit Kindern und Herden, und die Wasserschläuche leeren sich. Und da ist eine Quelle. Man beugt sich hinunter, man trinkt — und man kann nicht trinken.
 
@@ -57,3 +57,5 @@ Die, die den Namen wieder aufnimmt: [[Naʿomi|Noʿŏmī]]. Vielleicht eine weite
 ## Source
 
 4785 · מָרָה
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 To cut short: (*suntemnō* / συντέμνω) joins *sun* and *temnō*, “to cut”. In this way the Greeks cut down the prow of a ship, an honour, expenses. They also cut out tunics.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]] in Greek: “*for, bringing to its end and* suntemnōn *a word,* **YHWH** *will accomplish it on the* **ʾèřèts**” (*Romans* 9:28). Scholars hesitate between “cut short” and “decide”. The Hebrew of *Isaiah* 10:23 speaks of an end that has been decided, with the verb *ḥārats*, “to decide”. When the Septuagint, the Greek translation of the Hebrew Bible, uses *suntemnō*, it is mostly for that verb.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]] in Greek: “*for, bringing to its end and* suntemnōn *a word,* **YHWH** *will accomplish it on the* **ʾèřèts**” (*Romans* 9:28). Scholars hesitate between “cut short” and “decide”. The Hebrew of *Isaiah* 10:23 speaks of an end that has been decided, with the verb *ḥārats*, “to decide”. When the Septuagint, the Greek translation of the Hebrew Bible, uses *suntemnō*, it is mostly for that verb.
 
 ## How we know this
 

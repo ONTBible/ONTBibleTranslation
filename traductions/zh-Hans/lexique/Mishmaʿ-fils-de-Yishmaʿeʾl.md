@@ -1,4 +1,4 @@
-# Mishmāʿ（米什玛¯鄂），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子
+# Mishmāʿ（米什玛¯鄂），YishmāʿÉʾl（易什玛¯蔼′勒）的儿子
 
 ## 读音
 
@@ -13,15 +13,15 @@
 
 ## 和父亲同一个动词
 
-儿子的名字里听得见 *shāmaʿ*，父亲的名字里也听得见：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的意思是“**ʾÉl**（埃勒）听见”（*创世记* 16:11）。
+儿子的名字里听得见 *shāmaʿ*，父亲的名字里也听得见：[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的意思是“**ʾÉl**（埃勒）听见”（*创世记* 16:11）。
 
 Mishmāʿ（米什玛¯鄂）是十二兄弟里的第五个。有一节经文只有三个名字，开头的就是他：“*Mishmāʿ（米什玛¯鄂）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*（玛斯萨¯′）”（*创世记* 25:14）。后来，[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派里也有一个 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂；*历代志上* 4:25）。
 
 ## 另见
 
-家人：父亲 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
+家人：父亲 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）。
 
-兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾél]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
+兄弟姐妹：[[Nevayot|Nəvāyōth]]（讷瓦¯约¯思）、[[Qedar|Qédāř]]（楷达¯尔）、[[ʾAdbeʾel|ʾAdbəʾÉl]]（阿德伯埃勒）、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]（米弗萨¯姆）、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]（杜¯玛¯°）、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]（玛斯萨¯′）、[[Ḥadad|Ḥădad]]（海˘达德）、[[Temaʾ|Témāʾ]]（泰玛¯′）、[[Yetur|Yətūř]]（耶图¯尔）、[[Nafish|Nāfīsh]]（纳¯菲¯什）、[[Qedmah|Qédmāh]]（楷德玛¯°）和 [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]]（玛海˘拉思）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@ Mishmāʿ（米什玛¯鄂）是十二兄弟里的第五个。有一节经文只
 — · מִשְׁמָע
 
 叫这个名字的不止一个人；编号 4927 是他们共用的。
+
+Nature : personne

@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · תַּחַת
 
 Plusieurs personnes portent ce nom ; le numéro 8480 est le leur à toutes.
+
+Nature : personne

@@ -30,3 +30,5 @@ Bèn-Dèqèř（ベン＝デʿケㇽ）は、[[Shelomoh|Shəlomoh]]（シェ˘�
 ## Source
 
 1128 · בֶּן־דֶּקֶר
+
+Nature : personne

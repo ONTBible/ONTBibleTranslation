@@ -14,7 +14,7 @@ El texto lo nombra por su padre, y por su rango: *ʾĔlīfaz bén [[ʿEsaw|ʿÉs
 
 ## El hijo primogénito
 
-Nace de [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], hija de [[ʾElon-le-Ḥitti|ʾÉlōn]] el [[Ḥitti|Ḥittī]], una de las **nāshīm** que [[ʿÉsāw]] tomó entre las hijas de [[Kenaʿan|Kənaʿan]] (*Génesis* 36:2, 4). Su hermano [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] nace de Basmat, la hija de [[Yishmāʿéʾl]] (36:3-4). Sus hijos se llaman [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] y [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Y de [[Timnaʿ|Timnāʿ]], una concubina — una *pīlègèsh* —, nace [[ʿĂmāléq]] (36:12).
+Nace de [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], hija de [[ʾElon-le-Ḥitti|ʾÉlōn]] el [[Ḥitti|Ḥittī]], una de las **nāshīm** que [[ʿÉsāw]] tomó entre las hijas de [[Kenaʿan|Kənaʿan]] (*Génesis* 36:2, 4). Su hermano [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] nace de Basmat, la hija de [[YishmāʿÉʾl]] (36:3-4). Sus hijos se llaman [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] y [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Y de [[Timnaʿ|Timnāʿ]], una concubina — una *pīlègèsh* —, nace [[ʿĂmāléq]] (36:12).
 
 ==Es todo lo que el texto dice de él==: un nombre, una madre, unos hijos. No se le presta ninguna palabra, ningún acto, ningún fin.
 
@@ -24,7 +24,7 @@ Unos versículos más adelante, la misma lista vuelve bajo otro título. Ya no s
 
 ==El nombre de un hijo se ha convertido en el nombre de una casa.== Y la lista de los jefes cuenta un nombre que la de los hijos no tenía, [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]]. El mismo nombre es en otra parte el de un hijo de [[ʿEsaw|ʿÉsāw]] y de [[ʾOholivamah|ʾOhŏlīvāmāh]] (36:5, 14, 18); el texto no lo explica. Las *Crónicas* retoman la genealogía, escriben [[Tsefo|Tsəfī]] por [[Tsefo|Tsəfō]], y ponen a la propia [[Timnaʿ|Timnāʿ]] entre los hijos (*1 Crónicas* 1:36).
 
-[[Teman|Témān]], el mayor, da también su nombre a una comarca de [[ʾEdom|ʾĔdōm]]. [[Yirmeyahu|Yiřməyāhū]] la nombra por su reputación: «*¿Ya no hay **ḥokhmāh** en [[Teman|Témān]]?*» (*Jeremías* 49:7).
+[[Teman|Témān]], el mayor, da también su nombre a una comarca de [[ʾEdom|ʾĔdōm]]. [[Yirmeyahu|YiřməYāhū]] la nombra por su reputación: «*¿Ya no hay **ḥokhmāh** en [[Teman|Témān]]?*» (*Jeremías* 49:7).
 
 ## Ver también
 
@@ -53,3 +53,5 @@ Otra persona lo lleva.
 Varias personas llevan este nombre; el número 464 es el de todas ellas.
 
 El hijo de ʿÉsāw aparece allí nueve veces, el amigo de ʾIyyōv seis.
+
+Nature : personne

@@ -21,9 +21,9 @@ Der Text weist nicht eigens darauf hin. Aber die Rabbinen des Talmud hatten ein 
 
 Eine Schlacht in der Wüste. [[Mosheh|Moshèh]] steht auf dem Hügel, den Stab in der Hand.
 
-> „*Wenn [[Mosheh|Moshèh]] seine Hand hob, gewann [[Yisraʾel|Yisřāʾél]] die Oberhand; und wenn er seine Hand ruhen ließ, gewann [[ʿAmaleq|ʿĂmāléq]] die Oberhand.*“
+> „*Wenn [[Mosheh|Moshèh]] seine Hand hob, gewann [[Yisraʾel|YisřāʾÉl]] die Oberhand; und wenn er seine Hand ruhen ließ, gewann [[ʿAmaleq|ʿĂmāléq]] die Oberhand.*“
 
-So steht es in *Exodus* 17:11, und das Verb ist für beide Lager dasselbe (*wə-gāvař [[Yisraʾel|Yisřāʾél]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Es sagt, wer in diesem Augenblick die Oberhand hat.== Wie bei einer Waage: Die eine Schale sinkt, die andere steigt, und gleich kann es umgekehrt sein.
+So steht es in *Exodus* 17:11, und das Verb ist für beide Lager dasselbe (*wə-gāvař [[Yisraʾel|YisřāʾÉl]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Es sagt, wer in diesem Augenblick die Oberhand hat.== Wie bei einer Waage: Die eine Schale sinkt, die andere steigt, und gleich kann es umgekehrt sein.
 
 In der deutschen „Oberhand“ steckt eine Hand. Das hebräische Verb kennt sie nicht, das ist ein Zufall unserer Sprache. Aber selten passt ein Zufall so gut: Auf diesem Hügel hängt alles daran, ob eine Hand oben ist.
 

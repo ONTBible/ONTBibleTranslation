@@ -31,3 +31,5 @@ Brothers: [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ]] and [[Teḥinnah|Təḥinnāh
 ## Source
 
 1051 · בֵּית רָפָא
+
+Nature : peuple · lieu

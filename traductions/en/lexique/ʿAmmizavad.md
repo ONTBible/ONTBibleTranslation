@@ -15,11 +15,11 @@
 
 ## The son of the lion killer
 
-His father [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] is a famous fighter. On a day of snow, he went down into a pit and killed a lion there (*2 Samuel* 23:20). [[Dawid|Dāwid]] entrusts him with the troop of the third month, 24,000 men. But [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] has other duties, and the verse adds: “*and in his troop, ʿAmmīzāvād, his son*” (*1 Chronicles* 27:6). He probably leads it with him, or in his place.
+His father [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] is a famous fighter. On a day of snow, he went down into a pit and killed a lion there (*2 Samuel* 23:20). [[Dawid|Dāwid]] entrusts him with the troop of the third month, 24,000 men. But [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] has other duties, and the verse adds: “*and in his troop, ʿAmmīzāvād, his son*” (*1 Chronicles* 27:6). He probably leads it with him, or in his place.
 
 ## See also
 
-House: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], the father.
+House: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], the father.
 
 ## How we know this
 
@@ -29,3 +29,5 @@ House: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], the father.
 ## Source
 
 5990 · עַמִּיזָבָד
+
+Nature : personne

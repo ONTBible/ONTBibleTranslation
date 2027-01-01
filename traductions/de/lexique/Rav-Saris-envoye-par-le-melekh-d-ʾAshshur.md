@@ -29,3 +29,5 @@ Sie bleiben beim Kanal des oberen Teiches stehen, an der Straße zu dem Feld, au
 — · רַב־סָרִיס
 
 Mehrere Personen tragen diesen Namen; die Nummer 7249 gehört ihnen allen.
+
+Nature : personne

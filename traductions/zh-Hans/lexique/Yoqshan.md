@@ -28,7 +28,7 @@
 
 父母：父亲 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆），母亲 [[Qeturah|Qətūřāh]]（客图¯喇¯°）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Zimran|Zimřān]]（济姆喇¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Midyan|Midyān]]（米德雅¯恩）、[[Yishbaq|Yishbāq]]（易什巴¯刻）和 [[Shuaḥ|Shūaḥ]]（舒¯娅合）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Zimran|Zimřān]]（济姆喇¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Midyan|Midyān]]（米德雅¯恩）、[[Yishbaq|Yishbāq]]（易什巴¯刻）和 [[Shuaḥ|Shūaḥ]]（舒¯娅合）。
 
 儿女：[[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]]（舍瓦¯′）和 [[Dedan-fils-de-Yoqshan|Dədān]]（得达¯恩）。
 
@@ -41,3 +41,5 @@
 ## Source
 
 3370 · יׇקְשָׁן
+
+Nature : personne

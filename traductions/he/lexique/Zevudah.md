@@ -36,3 +36,5 @@
 ## Source
 
 2080 · זְבוּדָה
+
+Nature : personne

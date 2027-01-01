@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, hijo de ʾĀtsél
+# YishmāʿÉʾl, hijo de ʾĀtsél
 
 ## Pronunciación
 
@@ -10,29 +10,29 @@
 
 ## El **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es un nombre de Dios.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es un nombre de Dios.
 
 ## El nombre del primer hijo de ʾAvřāhām
 
 Una sirvienta embarazada, [[Hagar|Hāgāř]], había huido al desierto. Allí se le dio este nombre a [[Yishmaʿeʾl|su hijo]], porque **YHWH** había oído su pena (*Génesis* 16:11).
 
-Mucho más tarde, una familia de [[Binyamin|Binyāmin]] lo retoma. Este Yishmāʿéʾl es el tercer hijo de [[ʾAtsel|ʾĀtsél]], un descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:38 y 9:44).
+Mucho más tarde, una familia de [[Binyamin|Binyāmin]] lo retoma. Este YishmāʿÉʾl es el tercer hijo de [[ʾAtsel|ʾĀtsél]], un descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:38 y 9:44).
 
 ## Ver también
 
 Su casa: [[ʾAtsel|ʾĀtsél]], su padre.
 
-Sus hermanos: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Sus hermanos: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, hijo de ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, hijo de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, hijo de Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la familia de Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, padre de Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, hijo de ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, hijo de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, hijo de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén de la familia de Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, padre de ZəvadYāhū]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras cinco personas lo llevan.
 — · יִשְׁמָעֵאל
 
 Varias personas llevan este nombre; el número 3458 es el de todas ellas.
+
+Nature : personne

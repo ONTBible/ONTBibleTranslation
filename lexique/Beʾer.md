@@ -14,7 +14,7 @@
 
 ## Le puits qu'on chante
 
-[[Yisraʾel|Yisřāʾél]] marche dans le désert, à l'orient de la mer de Sel, un peu après le torrent d'[[ʾArnon|ʾAřnōn]]. Cette fois, personne ne se plaint de la soif. **YHWH** dit à [[Mosheh|Moshèh]] : « *Rassemble le peuple, que je leur donne de l'eau* » (*Nombres* 21:16). Et le peuple chante. Il parle au puits comme à quelqu'un :
+[[Yisraʾel|YisřāʾÉl]] marche dans le désert, à l'orient de la mer de Sel, un peu après le torrent d'[[ʾArnon|ʾAřnōn]]. Cette fois, personne ne se plaint de la soif. **YHWH** dit à [[Mosheh|Moshèh]] : « *Rassemble le peuple, que je leur donne de l'eau* » (*Nombres* 21:16). Et le peuple chante. Il parle au puits comme à quelqu'un :
 
 « *Monte, puits ! Répondez-lui !* » (21:17).
 
@@ -39,3 +39,5 @@ Un homme dont le nom vient du même mot : [[Beʾeraʾ|Bəʾéřāʾ]]. Le puits 
 ## Source
 
 876 · בְּאֵר
+
+Nature : lieu

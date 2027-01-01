@@ -14,9 +14,9 @@
 
 ## El primero en el trabajo
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ha convencido a los habitantes de [[Yerushalayim|Yəřūshālayim]] de levantar de nuevo la muralla. El libro recorre entonces la obra, puerta tras puerta, y nombra a los que construyen. El primero es ʾÈlyāshīv, el **kohén gādōl**, jefe de todos los **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ha convencido a los habitantes de [[Yerushalayim|Yəřūshālayim]] de levantar de nuevo la muralla. El libro recorre entonces la obra, puerta tras puerta, y nombra a los que construyen. El primero es ʾÈlyāshīv, el **kohén gādōl**, jefe de todos los **kohănīm**.
 
-Se levanta con los suyos, y construyen la Puerta de las Ovejas. La consagran, y luego colocan sus hojas (*Nehemías* 3:1). Continúan hasta dos torres, la de Méʾāh y la de [[Ḥananʾel|Ḥănanʾél]].
+Se levanta con los suyos, y construyen la Puerta de las Ovejas. La consagran, y luego colocan sus hojas (*Nehemías* 3:1). Continúan hasta dos torres, la de Méʾāh y la de [[Ḥananʾel|ḤănanʾÉl]].
 
 ## Una casa larga
 
@@ -32,7 +32,7 @@ Otras ocho personas lo llevan.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv de la segunda familia de Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, cantor casado con una extranjera]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, hijo de Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, hijo de ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén encargado de los almacenes]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén del undécimo turno]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, padre de Yəhōḥānān]]
@@ -48,3 +48,5 @@ Otras ocho personas lo llevan.
 — · אֶלְיָשִׁיב
 
 Varias personas llevan este nombre; el número 475 es el de todas ellas.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 The army of [[ʾAssur|ʾAshshūř]] threatens [[Yerushalayim|Yəřūshālayim]]. Its [[Ravshaqeh|envoy]] stands before the wall and shouts, so that everyone will hear him. Other towns had their gods, he says. Did those gods save them? “*Where are the **ʾĕlohīm** of* [[Sefarwayim|Səfařwayim]]*, of Hénaʿ and of* [[ʿAwwaʾ|ʿIwwāh]]*?*” (*2 Kings* 18:34).
 
-A letter repeats the threat to King [[Ḥizqiyyahu|Ḥizqiyyāhū]]. This time it asks where the kings of those towns are (*2 Kings* 19:13). [[Ḥizqiyyahu|Ḥizqiyyāhū]] goes up to the house of **YHWH** and spreads the letter out before him (19:14).
+A letter repeats the threat to King [[Ḥizqiyyahu|ḤizqiYYāhū]]. This time it asks where the kings of those towns are (*2 Kings* 19:13). [[Ḥizqiyyahu|ḤizqiYYāhū]] goes up to the house of **YHWH** and spreads the letter out before him (19:14).
 
 The book of *Isaiah* tells the same scene. There Hénaʿ is in the letter (*Isaiah* 37:13), but it is missing from the speech before the wall (36:19).
 
@@ -27,7 +27,7 @@ The name is always followed by [[ʿAwwaʾ|ʿIwwāh]]. Some ancient translators d
 
 ## See also
 
-The towns mentioned with it: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. The one who shouts: [[Ravshaqeh|Řavshāqéh]]. The one who receives the letter: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+The towns mentioned with it: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. The one who shouts: [[Ravshaqeh|Řavshāqéh]]. The one who receives the letter: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## How we know this
 
@@ -38,3 +38,5 @@ The towns mentioned with it: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]],
 ## Source
 
 2012 · הֵנַע
+
+Nature : lieu

@@ -16,7 +16,7 @@ Then a detail that translation erases. For [[Reʾuven-fils-de-Yaʿaqov|Řəʾūv
 
 The corpus first shows him ==in violence==. Their sister [[Dinah|Dīnāh]] has been taken by the son of the prince of [[Shekhem|Shəkhèm]]. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demand that all the men of the city receive the **mīlāh**; on the third day, when they are in pain, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] and Léwī go in sword in hand and kill all the males (*Genesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tells them that they have made him hateful to the inhabitants of the land (*Genesis* 34:30). They answer with a single question: “*was our sister to be treated like a prostitute?*” (34:31).
 
-On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has not forgotten it: “[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *and Léwī are brothers; their weapons are instruments of violence*” (*kəlé ḥāmās*). And he declares: “*I will divide them up in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|Yisřāʾél]]*” (*Genesis* 49:5-7). This scattering will become an office: that of the tribe, [[Léwī]].
+On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has not forgotten it: “[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *and Léwī are brothers; their weapons are instruments of violence*” (*kəlé ḥāmās*). And he declares: “*I will divide them up in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|YisřāʾÉl]]*” (*Genesis* 49:5-7). This scattering will become an office: that of the tribe, [[Léwī]].
 
 The text counts his years, which it does not do for all his brothers: ==a hundred and thirty-seven years== (*Exodus* 6:16). And it names a daughter, [[Yokheved|Yōkhèvèd]], ==born to Léwī in [[Mitsřayim]]==, who will be the mother of [[ʾAhăřon]], of [[Moshèh]] and of [[Miryam-sœur-de-Mosheh|Miřyām]] (*Numbers* 26:59).
 
@@ -58,3 +58,5 @@ Two other people bear it.
 G3017 · Λευί
 
 The dictionaries place this name under the number 3878, that of Léwī, the tribe: the Hebrew text names the tribe there more often than the man from whom it takes its name.
+
+Nature : personne

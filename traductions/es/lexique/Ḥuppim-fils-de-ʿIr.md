@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · חֻפִּם
 
 Varias personas llevan este nombre; el número 2650 es el de todas ellas.
+
+Nature : personne

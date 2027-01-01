@@ -32,7 +32,7 @@ El Cantar pone la palabra en plural: «*sesenta son las* **məlākhōth**, *y oc
 
 ## La que reinó sin la palabra
 
-Una mujer ocupó sola el trono de [[Yehudah|Yəhūdāh]]. Se llama [[ʿAtalyah|ʿĂthalyāhū]]. Se le ha muerto el hijo; manda matar a la familia real, y durante seis años está «molèkhèth, *reinando, sobre el país*» (2 Reyes 11:1-3).
+Una mujer ocupó sola el trono de [[Yehudah|Yəhūdāh]]. Se llama [[ʿAtalyah|ʿĂthalYāhū]]. Se le ha muerto el hijo; manda matar a la familia real, y durante seis años está «molèkhèth, *reinando, sobre el país*» (2 Reyes 11:1-3).
 
 Los relatos la nombran quince veces. ==Ni una sola vez la llaman **malkāh**.== El verbo, sí; el título, no. La Reina-Valera escribe ahí que «fue reina», y la diferencia ya no se ve. El texto hebreo no dice por qué calla el título. Quizá no la tenía por legítima.
 
@@ -56,14 +56,14 @@ La *gəvīřāh* tiene un rango de verdad. El rey [[ʾAsaʾ|ʾĀsāʾ]] se lo qu
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 35 veces: ocho para Shəvāʾ, veinticinco en Ester, dos en el Cantar, ninguna en la *Tōřāh*. El nombre de ʿĂthalyāhū se ha seguido en 2 Reyes y 2 Crónicas.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 35 veces: ocho para Shəvāʾ, veinticinco en Ester, dos en el Cantar, ninguna en la *Tōřāh*. El nombre de ʿĂthalYāhū se ha seguido en 2 Reyes y 2 Crónicas.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas מַלְכָּה, גְּבֶרֶת y גְּבִירָה: la reina que reina y la esposa real; la señora; la gran dama y la madre del rey.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada מַלְכָּה: el femenino de *mèlèkh*.
 - [Reina-Valera de 1960, 2 Reyes 11:3](https://www.biblegateway.com/passage/?search=2+Reyes+11%3A3&version=RVR1960): «Atalía fue reina sobre el país». La Nueva Versión Internacional escribe «reinaba».
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

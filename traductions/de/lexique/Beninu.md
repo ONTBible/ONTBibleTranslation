@@ -15,7 +15,7 @@
 
 Siebzehn [[Lewi|Ləwiyyim]] verpflichten sich schriftlich mit dem Volk von [[Yerushalayim|Yəřūshālayim]]. Bənīnū ist der siebzehnte (*Nehemia* 10:14 (10:13)). Gleich nach ihm beginnt die Liste der Oberhäupter des Volkes.
 
-In seinem Vers sind die drei Namen kurz und folgen ohne Erklärung aufeinander: [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Niemand sonst trägt seinen Namen in der Bibel.
+In seinem Vers sind die drei Namen kurz und folgen ohne Erklärung aufeinander: [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Niemand sonst trägt seinen Namen in der Bibel.
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ In seinem Vers sind die drei Namen kurz und folgen ohne Erklärung aufeinander: 
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*ʿĀdīn* / עָדִין) se parece a una palabra hebrea que significa «delicado, que ama la comodidad». [[Yeshaʿyahu|Yəshaʿyāhū]] la emplea, en femenino, para la ciudad de [[Bavel|Bāvèl]] (*Isaías* 47:8).
+(*ʿĀdīn* / עָדִין) se parece a una palabra hebrea que significa «delicado, que ama la comodidad». [[Yeshaʿyahu|YəshaʿYāhū]] la emplea, en femenino, para la ciudad de [[Bavel|Bāvèl]] (*Isaías* 47:8).
 
 ## Doscientos hombres de diferencia
 
@@ -17,13 +17,13 @@
 
 ## El grupo de ʿÈvèd
 
-No todos habían partido la primera vez. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] deja a su vez [[Bavel|Bāvèl]], cincuenta hombres de la familia de ʿĀdīn lo acompañan. Su jefe es [[ʿEved-fils-de-Yonatan|ʿÈvèd]], hijo de [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esdras* 8:6). Más tarde, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] pone su sello en el compromiso escrito del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:17 (10:16)). Quizá sea el jefe de la misma familia, que firma con el nombre del antepasado.
+No todos habían partido la primera vez. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] deja a su vez [[Bavel|Bāvèl]], cincuenta hombres de la familia de ʿĀdīn lo acompañan. Su jefe es [[ʿEved-fils-de-Yonatan|ʿÈvèd]], hijo de [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esdras* 8:6). Más tarde, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] pone su sello en el compromiso escrito del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 10:17 (10:16)). Quizá sea el jefe de la misma familia, que firma con el nombre del antepasado.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn, jefe del pueblo bajo Nəḥèmyāh]]
+- [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn, jefe del pueblo bajo NəḥèmYāh]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otra persona lo lleva.
 — · עָדִין
 
 Varias personas llevan este nombre; el número 5720 es el de todas ellas.
+
+Nature : personne

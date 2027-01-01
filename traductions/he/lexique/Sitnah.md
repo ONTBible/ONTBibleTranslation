@@ -35,3 +35,5 @@
 ## Source
 
 7856 · שִׂטְנָה
+
+Nature : lieu

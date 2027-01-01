@@ -10,13 +10,13 @@
 
 ### Davor stehen bleiben
 
-Das Volk wartet auf [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der ins Heiligtum hineingegangen ist, „*und sie* ethaumazon, *dass er so lange blieb*“ (*Lukas* 1:21). (*thaumazō* / θαυμάζω) heißt sich wundern, staunen. Das Verb umfasst den ganzen Weg von der Frage bis zur Bewunderung. Ob man die Sache gutheißt, sagt es nicht.
+Das Volk wartet auf [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], der ins Heiligtum hineingegangen ist, „*und sie* ethaumazon, *dass er so lange blieb*“ (*Lukas* 1:21). (*thaumazō* / θαυμάζω) heißt sich wundern, staunen. Das Verb umfasst den ganzen Weg von der Frage bis zur Bewunderung. Ob man die Sache gutheißt, sagt es nicht.
 
 Am häufigsten steht es bei *Lukas*, an dreizehn von dreiundvierzig Stellen. Man staunt über das, was Hirten erzählen (*Lukas* 2:18). [[Kefaʾ|Kéfāʾ]] geht vom leeren Grab nach Hause, „thaumazōn *über das, was geschehen war*“ (*Lukas* 24:12).
 
 ### Auch er staunt
 
-Auch [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] staunt. Vor einem Offizier „ethaumasen *er und sagte zu denen, die ihm folgten* […]*: Bei niemandem in* [[Yisraʾel|Yisřāʾél]] *habe ich ein solches Vertrauen gefunden*“ (*Matthäus* 8:10). Und in seiner eigenen Heimat „ethaumazen *er über ihren Mangel an Vertrauen*“ (*Markus* 6:6).
+Auch [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] staunt. Vor einem Offizier „ethaumasen *er und sagte zu denen, die ihm folgten* […]*: Bei niemandem in* [[Yisraʾel|YisřāʾÉl]] *habe ich ein solches Vertrauen gefunden*“ (*Matthäus* 8:10). Und in seiner eigenen Heimat „ethaumazen *er über ihren Mangel an Vertrauen*“ (*Markus* 6:6).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] macht daraus einen Vorwurf: „Thaumazō, *dass ihr euch so schnell abwendet* […] *zu einer anderen guten Nachricht*“ (*Galater* 1:6).
 

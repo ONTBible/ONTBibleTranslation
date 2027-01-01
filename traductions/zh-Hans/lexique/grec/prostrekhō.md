@@ -14,7 +14,7 @@
 
 再早一点，整群人也这样跑过。众人一看见他，都吃了一惊，“*就* prostrekhontes，*向他问好*”（*马可福音* 9:15）。
 
-第三次，是挨着一辆车跑。**Řūaḥ**（噜¯娅合）叫 [[Filippos-un-des-Sept|Filippos]]（菲利普波斯）赶上去。“[[Filippos-un-des-Sept|Filippos]]（菲利普波斯） prosdramōn，*听见他在念* **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）*的书，就说：你念的，你明白吗？*”（*使徒行传* 8:30）可见那个人是念出声来的。
+第三次，是挨着一辆车跑。**Řūaḥ**（噜¯娅合）叫 [[Filippos-un-des-Sept|Filippos]]（菲利普波斯）赶上去。“[[Filippos-un-des-Sept|Filippos]]（菲利普波斯） prosdramōn，*听见他在念* **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）*的书，就说：你念的，你明白吗？*”（*使徒行传* 8:30）可见那个人是念出声来的。
 
 ## 我们从哪里知道
 

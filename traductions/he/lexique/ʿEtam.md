@@ -38,3 +38,5 @@
 ## Source
 
 5862 · עֵיטָם
+
+Nature : lieu

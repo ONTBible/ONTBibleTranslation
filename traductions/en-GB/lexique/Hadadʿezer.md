@@ -14,7 +14,7 @@
 
 ## Defeated near the river
 
-Hădadʿèzèř, son of [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], is **mèlèkh** of [[Tsovah|Tsōvāh]], a country of [[ʾAram|ʾĂřām]], to the north of [[Yisraʾel|Yisřāʾél]]. [[Dawid|Dāwid]] defeats him just as one of the two sets out to extend his power towards the great river (*2 Samuel* 8:3). The sentence does not say clearly which one.
+Hădadʿèzèř, son of [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], is **mèlèkh** of [[Tsovah|Tsōvāh]], a country of [[ʾAram|ʾĂřām]], to the north of [[Yisraʾel|YisřāʾÉl]]. [[Dawid|Dāwid]] defeats him just as one of the two sets out to extend his power towards the great river (*2 Samuel* 8:3). The sentence does not say clearly which one.
 
 [[Dawid|Dāwid]] takes from him one thousand seven hundred horsemen and twenty thousand men on foot. He cuts the hamstrings of the chariot horses and keeps only enough of them for a hundred chariots (*2 Samuel* 8:4).
 
@@ -36,11 +36,11 @@ Another account tells of a new war. Men of [[Tsovah|Tsōvāh]], paid by the sons
 
 [[Dawid|Dāwid]] crosses the [[Yarden|Yařdén]] and faces them at [[Ḥelam|Ḥélām]]. The [[ʾAram|ʾĂřām]] flee, and [[Shovakh|Shōvakh]] dies.
 
-The other kings who served Hădadʿèzèř understand that he has lost. They make peace with [[Yisraʾel|Yisřāʾél]] and change masters (*2 Samuel* 10:19).
+The other kings who served Hădadʿèzèř understand that he has lost. They make peace with [[Yisraʾel|YisřāʾÉl]] and change masters (*2 Samuel* 10:19).
 
 ## The servant who ran away
 
-Hădadʿèzèř is mentioned again in [[Shelomoh|Shəlomoh]]'s time. One of his men, [[Rezon|Řəzōn]], had run away from him (*1 Kings* 11:23). He gathered a band, settled in [[Dammeseq|Dammèsèq]] and reigns there. He becomes the adversary of [[Yisraʾel|Yisřāʾél]] for all of [[Shelomoh|Shəlomoh]]'s life. Of the end of Hădadʿèzèř himself, the text says nothing.
+Hădadʿèzèř is mentioned again in [[Shelomoh|Shəlomoh]]'s time. One of his men, [[Rezon|Řəzōn]], had run away from him (*1 Kings* 11:23). He gathered a band, settled in [[Dammeseq|Dammèsèq]] and reigns there. He becomes the adversary of [[Yisraʾel|YisřāʾÉl]] for all of [[Shelomoh|Shəlomoh]]'s life. Of the end of Hădadʿèzèř himself, the text says nothing.
 
 ## See also
 
@@ -55,3 +55,5 @@ House: [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], the father.
 ## Source
 
 1909 · הֲדַדְעֶזֶר
+
+Nature : personne

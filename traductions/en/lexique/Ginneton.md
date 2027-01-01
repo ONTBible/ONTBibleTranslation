@@ -16,13 +16,13 @@
 
 ## One letter less
 
-Ginnəthōn is a **kohén**, a man who serves in the sanctuary. In the list of the chiefs of the **kohănīm** who came back up from [[Bavel|Bāvèl]] at the first return, the name is written Ginnəthōy (*Nehemiah* 12:4). Everywhere else, we read Ginnəthōn. He is eleventh, between [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] and [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]].
+Ginnəthōn is a **kohén**, a man who serves in the sanctuary. In the list of the chiefs of the **kohănīm** who came back up from [[Bavel|Bāvèl]] at the first return, the name is written Ginnəthōy (*Nehemiah* 12:4). Everywhere else, we read Ginnəthōn. He is eleventh, between [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] and [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]].
 
 In the next generation, the family keeps his name and [[Meshullam-de-la-famille-de-Ginneton|Məshullām]] leads it (*Nehemiah* 12:16).
 
-## With Dāniyyéʾl and Bāřūkh
+## With DāniyyÉʾl and Bāřūkh
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], a Ginnəthōn puts his seal on the people's written pledge. His verse contains only three names: [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]], Ginnəthōn, [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh]] (*Nehemiah* 10:7 (10:6)). Two generations have passed since the return. He is perhaps a descendant of the first, or it is the whole family under the name of the ancestor.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], a Ginnəthōn puts his seal on the people's written pledge. His verse contains only three names: [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]], Ginnəthōn, [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh]] (*Nehemiah* 10:7 (10:6)). Two generations have passed since the return. He is perhaps a descendant of the first, or it is the whole family under the name of the ancestor.
 
 ## How we know this
 
@@ -33,3 +33,5 @@ In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], a Ginnəthōn p
 ## Source
 
 1599 · גִּנְּתוֹן
+
+Nature : personne

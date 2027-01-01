@@ -14,7 +14,7 @@ Das Korn fällt darauf, die Menge setzt sich darauf, ein Volk wohnt darin. Dem G
 
 Zuerst ist es das, was man unter den Füßen hat. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lässt die Menge sich „*auf die* gēs“ setzen, bevor er die Brote verteilt (*Markus* 8:6). Es ist auch die Erde, in die man sät: Einige Körner fallen „*in die* gēn, *die gute, und sie brachten Frucht*“ (*Markus* 4:8).
 
-Es ist das Ufer gegenüber dem Wasser: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lehrt von einem Boot aus, und die Menge ist „*auf der* gēs“ (*Markus* 4:1). Und es ist ein Land, das einen Namen trägt, „*die* gēn von [[Yisraʾel|Yisřāʾél]]“ (*Matthäus* 2:20).
+Es ist das Ufer gegenüber dem Wasser: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lehrt von einem Boot aus, und die Menge ist „*auf der* gēs“ (*Markus* 4:1). Und es ist ein Land, das einen Namen trägt, „*die* gēn von [[Yisraʾel|YisřāʾÉl]]“ (*Matthäus* 2:20).
 
 ### Zwei hebräische Wörter unter einem einzigen
 

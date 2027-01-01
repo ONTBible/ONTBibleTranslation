@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-[[Yirmeyahu|Yiřməyāhū]] baja a la casa del alfarero. El hombre trabaja en el torno. La vasija se le estropea en la mano. No tira el barro: «*hizo con él otra vasija, como a él le parecía bien*» (Jeremías 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] baja a la casa del alfarero. El hombre trabaja en el torno. La vasija se le estropea en la mano. No tira el barro: «*hizo con él otra vasija, como a él le parecía bien*» (Jeremías 18:3-4).
 
 En hebreo, ese alfarero se llama *yōtsér*, y su nombre viene de nuestro verbo: *yātsař* (יָצַר), ==modelar==, dar una forma con las manos.
 
@@ -35,9 +35,9 @@ También se modela con el pensamiento, como cuando decimos que un plan *va toman
 
 ## En la mano del alfarero
 
-«*Como el barro en la mano del alfarero, así están ustedes en mi mano, casa de [[Yisraʾel|Yisřāʾél]]*» (Jeremías 18:6). La frase avisa: el alfarero puede deshacer. Y deja una puerta abierta, porque la vasija que salió mal ==volvió al torno==; nadie la tiró.
+«*Como el barro en la mano del alfarero, así están ustedes en mi mano, casa de [[Yisraʾel|YisřāʾÉl]]*» (Jeremías 18:6). La frase avisa: el alfarero puede deshacer. Y deja una puerta abierta, porque la vasija que salió mal ==volvió al torno==; nadie la tiró.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] se ríe: ¿va a decirle el barro al que lo modela «*¿qué haces?*» (Isaías 45:9)? Y más adelante hace de ello una oración: «*nosotros somos el barro, y tú eres nuestro alfarero*» (Isaías 64:7 (64:8)).
+[[Yeshaʿyahu|YəshaʿYāhū]] se ríe: ¿va a decirle el barro al que lo modela «*¿qué haces?*» (Isaías 45:9)? Y más adelante hace de ello una oración: «*nosotros somos el barro, y tú eres nuestro alfarero*» (Isaías 64:7 (64:8)).
 
 ## Cómo lo sabemos
 

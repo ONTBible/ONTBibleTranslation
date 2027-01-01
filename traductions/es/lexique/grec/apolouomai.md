@@ -10,7 +10,7 @@
 
 Quitarse de los hombros la sal del mar: los griegos dicen (*apolouomai* / ἀπολούομαι). Es lavarse haciendo que algo ==se vaya==, la sal o la sangre. *Louō* significa lavar, *apo* dice que la suciedad se va.
 
-El Nuevo Testamento lo usa dos veces, y lo que se va no es barro. A [[Shaʾul-de-Tarsos|Shāʾūl]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] le dice: «*levántate, hazte sumergir y* apolousai *tus yerros*» (*Hechos de los Apóstoles* 22:16).
+El Nuevo Testamento lo usa dos veces, y lo que se va no es barro. A [[Shaʾul-de-Tarsos|Shāʾūl]], [[Ḥananyah-de-Dammaseq|ḤănanYāh]] le dice: «*levántate, hazte sumergir y* apolousai *tus yerros*» (*Hechos de los Apóstoles* 22:16).
 
 En otro lugar, [[Shaʾul-de-Tarsos|Shāʾūl]] les recuerda a los corintios lo que fueron algunos de ellos: ladrones, borrachos, rapaces. «*Pero ustedes se* apelousasthe, *pero fueron apartados, pero fueron declarados* **tsaddīqīm**» (*1 Corintios* 6:11). La forma del verbo dice que uno actúa sobre sí mismo. A veces se traduce «fueron lavados», como los dos verbos que siguen; el griego permite también «se lavaron».
 

@@ -57,3 +57,5 @@ G1115 · Γολγοθᾶ
 Langue : araméen
 
 The Aramaic form is given without its vowels.
+
+Nature : lieu

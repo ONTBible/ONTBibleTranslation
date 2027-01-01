@@ -14,7 +14,7 @@
 
 ## Un jefe de Midyān
 
-Tsūř está a la cabeza de varios clanes de [[Midyan|Midyān]]. A su hija [[Kozbi|Kozbī]] la matan en el campamento de [[Yisraʾel|Yisřāʾél]], al mismo tiempo que a [[Zimri-fils-de-Saluʾ|Zimřī]] (*Números* 25:15).
+Tsūř está a la cabeza de varios clanes de [[Midyan|Midyān]]. A su hija [[Kozbi|Kozbī]] la matan en el campamento de [[Yisraʾel|YisřāʾÉl]], al mismo tiempo que a [[Zimri-fils-de-Saluʾ|Zimřī]] (*Números* 25:15).
 
 Poco después estalla la guerra. Cinco **məlākhīm** de [[Midyan|Midyān]], hombres que reinan allí, mueren en combate, y uno de ellos se llama [[Tsur-melekh-de-Midyan|Tsūř]] (*Números* 31:8). ¿Es el padre de [[Kozbi|Kozbī]]? Es muy posible, porque el país, el nombre y el momento son los mismos. Pero el texto no establece el vínculo.
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · צוּר
 
 Varias personas llevan este nombre; el número 6698 es el de todas ellas.
+
+Nature : personne

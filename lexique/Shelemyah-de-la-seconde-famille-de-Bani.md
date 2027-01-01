@@ -1,4 +1,4 @@
-# Shèlèmyāh de la seconde famille de Bānī
+# ShèlèmYāh de la seconde famille de Bānī
 
 ## Prononciation
 
@@ -10,20 +10,20 @@
 
 ## Le **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) contient Yāh, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact n'est pas sûr.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) contient Yāh, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact n'est pas sûr.
 
 ## Deux dans la même famille
 
-La famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] compte deux hommes de ce nom mariés à des étrangères, à deux versets l'un de l'autre. Celui-ci est le seizième de la liste (*Esdras* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|L'autre]] est le vingt-troisième, et son nom est écrit dans sa forme longue, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]] (*Esdras* 10:41). C'est le même nom. Cette petite différence aide à ne pas les confondre.
+La famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] compte deux hommes de ce nom mariés à des étrangères, à deux versets l'un de l'autre. Celui-ci est le seizième de la liste (*Esdras* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|L'autre]] est le vingt-troisième, et son nom est écrit dans sa forme longue, [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū]] (*Esdras* 10:41). C'est le même nom. Cette petite différence aide à ne pas les confondre.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, fils de Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, le kohén gardien des réserves]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, père de Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, père de Ḥănanyāh]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, fils de ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, le kohén gardien des réserves]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, père de Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, père de ḤănanYāh]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Quatre autres personnes le portent.
 — · שֶׁלֶמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8018 est le leur à toutes.
+
+Nature : personne

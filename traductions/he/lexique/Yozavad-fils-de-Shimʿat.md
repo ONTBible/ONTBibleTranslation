@@ -44,3 +44,5 @@
 ## Source
 
 3108 · יוֹזָבָד
+
+Nature : personne

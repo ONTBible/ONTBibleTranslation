@@ -8,7 +8,7 @@ Er ist ein Nachkomme von [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], dem
 
 ## Er spottet, und er fällt
 
-„*Er beschimpfte [[Yisraʾel|Yisřāʾél]]*“ (*2. Samuel* 21:21). Mehr sagt die Erzählung nicht über ihn. Seine Worte werden nicht wiedergegeben.
+„*Er beschimpfte [[Yisraʾel|YisřāʾÉl]]*“ (*2. Samuel* 21:21). Mehr sagt die Erzählung nicht über ihn. Seine Worte werden nicht wiedergegeben.
 
 Der Mann, der ihn tötet, heißt [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]], Sohn von [[Shimʿah-fils-de-Yishay|Shimʿāh]], einem Bruder von [[Dawid|Dāwid]]. Er ist also ein Neffe des Königs. Jahre zuvor war [[Dawid|Dāwid]] gegen [[Golyat|Golyāth]] angetreten, der ebenfalls aus [[Gat|Gath]] kam.
 
@@ -21,3 +21,5 @@ Das Kapitel endet mit einer Zählung: Diese vier „*fielen durch die Hand von [
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

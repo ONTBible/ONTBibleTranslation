@@ -24,3 +24,5 @@
 ## Source
 
 3139 · יוֹרָה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Gəmařyāh
+# GəmařYāh
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Gəmařyāh* / גְּמַרְיָה) bedeutet „Yāh hat zu Ende geführt“. *Yāh* ist eine Kurzform von **YHWH**.
+(*GəmařYāh* / גְּמַרְיָה) bedeutet „Yāh hat zu Ende geführt“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Zwei Gesandte nach Bāvèl
 
-Gəmařyāh ist mit [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] unterwegs. Ihr **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], schickt sie zu [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Zugleich tragen sie einen Brief von [[Yirmeyahu|Yiřməyāhū]] an die Verbannten bei sich (*Jeremia* 29:3). Darin steht, dass die Verbannung siebzig Jahre dauern wird und dass man sich niederlassen soll.
+GəmařYāh ist mit [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] unterwegs. Ihr **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], schickt sie zu [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Zugleich tragen sie einen Brief von [[Yirmeyahu|YiřməYāhū]] an die Verbannten bei sich (*Jeremia* 29:3). Darin steht, dass die Verbannung siebzig Jahre dauern wird und dass man sich niederlassen soll.
 
-Sein Vater heißt [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]. So hieß der **kohén gādōl**, der erste der **kohănīm**, der etwa dreißig Jahre zuvor das Buch im Haus von **YHWH** gefunden hatte. So heißt auch der Vater von [[Yirmeyahu|Yiřməyāhū]]. Der Text sagt nicht, um welchen Ḥilqiyyāh es sich handelt.
+Sein Vater heißt [[Ḥilqiyyah-pere-de-Gemaryah|ḤilqiYYāh]]. So hieß der **kohén gādōl**, der erste der **kohănīm**, der etwa dreißig Jahre zuvor das Buch im Haus von **YHWH** gefunden hatte. So heißt auch der Vater von [[Yirmeyahu|YiřməYāhū]]. Der Text sagt nicht, um welchen ḤilqiYYāh es sich handelt.
 
 ## Siehe auch
 
-Das Haus: [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]], der Vater.
+Das Haus: [[Ḥilqiyyah-pere-de-Gemaryah|ḤilqiYYāh]], der Vater.
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Das Haus: [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]], der Vater.
 — · גְּמַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1587 gehört ihnen allen.
+
+Nature : personne

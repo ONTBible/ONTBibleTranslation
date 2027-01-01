@@ -20,19 +20,19 @@
 
 Puis [[Yosef-fils-de-Yaʿaqov|Yōséf]] les amène devant lui : l'aîné, [[Menashsheh-fils-de-Yosef|Mənashshèh]], vers la main droite du vieil homme ; le cadet, ʾÈfřayim, vers sa gauche. Le vieil homme ==croise les mains== (*sikkél ʾèth-yādāw*). Il pose la droite sur la tête d'ʾÈfřayim, « *qui était le plus jeune* », et la gauche sur [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Genèse 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] veut corriger le geste. Le père refuse : « *je sais, mon fils, je sais* » (Genèse 48:19).
 
-Et il les dote : « *c'est par toi que [[Yisraʾel|Yisřāʾél]] dotera, en disant : qu'**ʾĔlohīm** te place comme ʾÈfřayim et comme [[Menashsheh-fils-de-Yosef|Mənashshèh]]* » (Genèse 48:20). ==Il met ʾÈfřayim devant.== C'est encore le cadet qui passe — comme [[Yitsḥāq]] devant [[Yishmaʿeʾl|Yishmāʿéʾl]], comme [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devant [[ʿÉsāw]].
+Et il les dote : « *c'est par toi que [[Yisraʾel|YisřāʾÉl]] dotera, en disant : qu'**ʾĔlohīm** te place comme ʾÈfřayim et comme [[Menashsheh-fils-de-Yosef|Mənashshèh]]* » (Genèse 48:20). ==Il met ʾÈfřayim devant.== C'est encore le cadet qui passe — comme [[Yitsḥāq]] devant [[Yishmaʿeʾl|YishmāʿÉʾl]], comme [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devant [[ʿÉsāw]].
 
 ## Un père en deuil
 
-Le texte le suit au-delà de cette scène. [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des fils d'ʾÈfřayim descendent prendre le bétail des hommes de [[Gat|Gath]], et ceux-ci les tuent. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
+Le texte le suit au-delà de cette scène. [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des hommes de [[Gat|Gath]] tuent des fils d'ʾÈfřayim : les uns étaient descendus prendre le bétail des autres, et la phrase ne dit pas lesquels. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
 
-Puis il va vers sa femme, un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et sa fille, [[Sheʾerah|Shèʾĕřāh]], bâtit les deux [[Bet-Ḥoron|Béth-Ḥōřōn]], celle d'en bas et celle d'en haut (1 Chroniques 7:24).
+Puis il va vers [[La-femme-d-ʾEfrayim|sa femme]], un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et [[Sheʾerah|Shèʾĕřāh]], sa fille ou celle de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], bâtit les deux [[Bet-Ḥoron|Béth-Ḥōřōn]], celle d'en bas et celle d'en haut (1 Chroniques 7:24).
 
 ## Voir aussi
 
 Son frère aîné : [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-Celui qui croise les mains : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que le récit nomme ici [[Yisraʾel|Yisřāʾél]].
+Celui qui croise les mains : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que le récit nomme ici [[Yisraʾel|YisřāʾÉl]].
 
 Ce que son nom deviendra : [[ʾÈfřayim]], la tribu, puis le royaume du septentrion.
 
@@ -48,3 +48,5 @@ Le mot que son **shém** porte : **ʿŏnī**, la courbure du pays où le fruit e
 — · אֶפְרַיִם
 
 Le nom désigne bien plus souvent la tribu et le royaume que l'homme dont ils le tiennent.
+
+Nature : personne · peuple

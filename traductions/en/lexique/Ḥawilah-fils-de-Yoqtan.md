@@ -22,7 +22,7 @@ These two neighboring names are also those of two lands of gold. The gold is in 
 
 House: [[Yoqtan|Yoqtān]], the father.
 
-Brothers: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] and [[Yovav|Yōvāv]].
+Brothers: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾÉl]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] and [[Yovav|Yōvāv]].
 
 ## The same name
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · חֲוִילָה
 
 Several people bear this name; the number 2341 belongs to all of them.
+
+Nature : personne

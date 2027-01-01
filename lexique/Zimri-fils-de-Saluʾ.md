@@ -13,7 +13,7 @@
 
 ## Devant tout le monde
 
-Au camp de [[Shittim|Shittīm]], des hommes de [[Yisraʾel|Yisřāʾél]] se sont attachés au dieu [[Peʿor|Baʿal Pəʿōř]]. Un fléau tue des milliers de gens. Le peuple pleure devant la tente de **YHWH**.
+Au camp de [[Shittim|Shittīm]], des hommes de [[Yisraʾel|YisřāʾÉl]] se sont attachés au dieu [[Peʿor|Baʿal Pəʿōř]]. Un fléau tue des milliers de gens. Le peuple pleure devant la tente de **YHWH**.
 
 À ce moment-là, Zimřī, un chef de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], passe sous leurs yeux avec [[Kozbi|Kozbī]], une femme de [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], le petit-fils d'[[ʾAharon|ʾAhăřon]], prend une lance, les suit et les tue tous les deux. ==Le fléau s'arrête== (*Nombres* 25:6-8).
 
@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · זִמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2174 est le leur à toutes.
+
+Nature : personne

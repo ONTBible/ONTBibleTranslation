@@ -55,3 +55,5 @@
 ## Source
 
 1909 · הֲדַדְעֶזֶר
+
+Nature : personne

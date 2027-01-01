@@ -32,3 +32,5 @@
 ## Source
 
 8576 · תַּנְחֻמֶת
+
+Nature : personne

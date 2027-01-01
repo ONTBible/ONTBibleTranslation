@@ -14,7 +14,7 @@
 
 ## Quinta arpa
 
-ʿUnnī es un hombre de [[Lewi|Léwī]]. Lo eligen para tocar mientras se lleva a [[Yerushalayim|Yəřūshālayim]] el arca de **YHWH** (*1 Crónicas* 15:18). Le dan un arpa. Es el quinto de los ocho, entre [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]] y [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Crónicas* 15:20). A esos dos vecinos los conservan después al servicio del arca. A ʿUnnī, no (*1 Crónicas* 16:5). [[ʿUnni-en-face-des-chanteurs|Otro ʿUnnī]], también hombre de [[Lewi|Léwī]], vive después del regreso de [[Bavel|Bāvèl]] (*Nehemías* 12:9).
+ʿUnnī es un hombre de [[Lewi|Léwī]]. Lo eligen para tocar mientras se lleva a [[Yerushalayim|Yəřūshālayim]] el arca de **YHWH** (*1 Crónicas* 15:18). Le dan un arpa. Es el quinto de los ocho, entre [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl]] y [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Crónicas* 15:20). A esos dos vecinos los conservan después al servicio del arca. A ʿUnnī, no (*1 Crónicas* 16:5). [[ʿUnni-en-face-des-chanteurs|Otro ʿUnnī]], también hombre de [[Lewi|Léwī]], vive después del regreso de [[Bavel|Bāvèl]] (*Nehemías* 12:9).
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · עֻנִּי
 
 Varias personas llevan este nombre; el número 6042 es el de todas ellas.
+
+Nature : personne

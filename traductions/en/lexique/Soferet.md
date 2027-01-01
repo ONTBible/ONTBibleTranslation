@@ -26,3 +26,5 @@ In *Ezra* 2:55, the name has an article: *ha-Sofèřèth*, as we would say “th
 ## Source
 
 5618 · סוֹפֶרֶת
+
+Nature : personne

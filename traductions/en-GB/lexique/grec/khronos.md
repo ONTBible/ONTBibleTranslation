@@ -26,7 +26,7 @@ The Greek of the *Bəřīth Ḥădāshāh* keeps something of this way of speaki
 
 ### The closest Hebrew word comes late
 
-Hebrew does have a word that resembles *khronos*: (*zəmān* / זְמָן), the fixed time. It appears only four times, and always in books from after the exile — *Qohèlèth*, *ʾÈstéř*, *Nəḥèmyāh*. It was probably received from Aramaic, which had it from the Akkadian *simānu*, the fixed date. The older language spoke of days.
+Hebrew does have a word that resembles *khronos*: (*zəmān* / זְמָן), the fixed time. It appears only four times, and always in books from after the exile — *Qohèlèth*, *ʾÈstéř*, *NəḥèmYāh*. It was probably received from Aramaic, which had it from the Akkadian *simānu*, the fixed date. The older language spoke of days.
 
 And this is the word for which the Septuagint chooses *khronos* in the verse that opens the poem of the times: “*la-kol zəmān wə-ʿéth lə-khol ḥéfèts taḥath ha-shāmāyim*”, “*for everything, a time; and a moment for every thing desired under the* **shāmayim**” (*Ecclesiastes* 3:1). *Zəmān* becomes *khronos*, and *ʿéth* becomes *kairos*.
 

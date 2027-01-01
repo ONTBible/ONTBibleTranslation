@@ -1,4 +1,4 @@
-# Gədalyāh, kohén de la famille de Yéshūaʿ
+# GədalYāh, kohén de la famille de Yéshūaʿ
 
 ## Prononciation
 
@@ -10,19 +10,19 @@
 
 ## Le **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה) veut dire « Yāh est grand ». Yāh est une forme courte de **YHWH**.
+(*GədalYāh* / גְּדַלְיָה) veut dire « Yāh est grand ». Yāh est une forme courte de **YHWH**.
 
 ## Le quatrième de la maison
 
-Gədalyāh est un **kohén** du temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dans la famille de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Il a épousé une femme étrangère. L'enquête trouve quatre hommes dans cette maison, et il est nommé le dernier, après [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esdras* 10:18).
+GədalYāh est un **kohén** du temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dans la famille de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Il a épousé une femme étrangère. L'enquête trouve quatre hommes dans cette maison, et il est nommé le dernier, après [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esdras* 10:18).
 
-Ils promettent de renvoyer leurs femmes et donnent un bélier de leur troupeau. Un autre [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāh]], bien plus connu, avait gouverné le pays juste après la chute de [[Yerushalayim|Yəřūshālayim]], et fut assassiné (*2 Rois* 25:22-25).
+Ils promettent de renvoyer leurs femmes et donnent un bélier de leur troupeau. Un autre [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāh]], bien plus connu, avait gouverné le pays juste après la chute de [[Yerushalayim|Yəřūshālayim]], et fut assassiné (*2 Rois* 25:22-25).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh, fils d'ʾĂmařyāh]]
+- [[Gedalyah-fils-d-ʾAmaryah|GədalYāh, fils d'ʾĂmařYāh]]
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Une autre personne le porte.
 — · גְּדַלְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1436 est le leur à toutes.
+
+Nature : personne

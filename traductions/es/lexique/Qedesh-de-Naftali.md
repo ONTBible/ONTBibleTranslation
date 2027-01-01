@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Qèdèsh* / קֶדֶשׁ). El nombre viene de la misma raíz que **qodèsh**, «puesto aparte». Era probablemente un lugar puesto aparte para un dios, antes incluso de la llegada de [[Yisraʾel|Yisřāʾél]].
+(*Qèdèsh* / קֶדֶשׁ). El nombre viene de la misma raíz que **qodèsh**, «puesto aparte». Era probablemente un lugar puesto aparte para un dios, antes incluso de la llegada de [[Yisraʾel|YisřāʾÉl]].
 
 ## Una ciudad donde se está a salvo
 
@@ -27,7 +27,7 @@ Ella se levanta y lo acompaña a Qèdèsh. Es allí donde él reúne a sus hombr
 
 ## El final
 
-En tiempos de [[Peqaḥ|Pèqaḥ]], rey de [[Yisraʾel|Yisřāʾél]], [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], rey de [[ʾAssur|ʾAshshūř]], toma Qèdèsh con todo el país de [[Naftali|Naftālī]]. Se lleva a los habitantes a su tierra (*2 Reyes* 15:29).
+En tiempos de [[Peqaḥ|Pèqaḥ]], rey de [[Yisraʾel|YisřāʾÉl]], [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], rey de [[ʾAssur|ʾAshshūř]], toma Qèdèsh con todo el país de [[Naftali|Naftālī]]. Se lleva a los habitantes a su tierra (*2 Reyes* 15:29).
 
 Se la reconoce en Tel Kedesh, un montículo muy cerca de la frontera del Líbano. Unas excavaciones sacaron allí a la luz un edificio muy grande, mucho más reciente que estos relatos.
 
@@ -45,3 +45,5 @@ El que vive allí: [[Baraq|Bāřāq]]. La que lo llama: [[Devorah|Dəvōřāh]].
 ## Source
 
 6943 · קֶדֶשׁ
+
+Nature : lieu

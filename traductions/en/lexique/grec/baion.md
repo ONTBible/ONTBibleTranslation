@@ -10,7 +10,7 @@
 
 The palm branch: (*baion* / βάϊον). The word comes from [[Mitsrayim|Mitsřayim]], where it is common in the papyri. It was also used as the name of a measuring rod.
 
-A crowd has gone up to [[Yerushalayim|Yəřūshālayim]] for the feast. They learn that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is coming. “*They took the* baia *of the palm trees and went out to meet him*” (*John* 12:13). They shout “Hōsanna” and call him king of [[Yisraʾel|Yisřāʾél]]. The New Testament uses the word only there.
+A crowd has gone up to [[Yerushalayim|Yəřūshālayim]] for the feast. They learn that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is coming. “*They took the* baia *of the palm trees and went out to meet him*” (*John* 12:13). They shout “Hōsanna” and call him king of [[Yisraʾel|YisřāʾÉl]]. The New Testament uses the word only there.
 
 ## How we know this
 

@@ -17,7 +17,7 @@
 
 ### La palabra de quien reconoce
 
-Sale a menudo de la boca de alguien que acaba de comprender a quién tiene delante. En la barca, después de la tormenta: «Alēthōs, *tú eres hijo de* **ʾĔlohīm**» (*Mateo* 14:33). Cuando [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] se acerca, es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quien lo dice de él: «*Aquí está* alēthōs *un hombre de* [[Yisraʾel|Yisřāʾél]], *en quien no hay engaño*» (*Juan* 1:47).
+Sale a menudo de la boca de alguien que acaba de comprender a quién tiene delante. En la barca, después de la tormenta: «Alēthōs, *tú eres hijo de* **ʾĔlohīm**» (*Mateo* 14:33). Cuando [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] se acerca, es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quien lo dice de él: «*Aquí está* alēthōs *un hombre de* [[Yisraʾel|YisřāʾÉl]], *en quien no hay engaño*» (*Juan* 1:47).
 
 También puede acusar. En el patio, la noche del arresto, le dicen a [[Kefaʾ|Kéfāʾ]]: «Alēthōs *tú eres de ellos*» (*Marcos* 14:70). Su manera de hablar lo ha delatado. Los acusadores tienen razón, y es él quien miente.
 

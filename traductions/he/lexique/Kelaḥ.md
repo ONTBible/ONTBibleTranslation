@@ -33,3 +33,5 @@
 ## Source
 
 3625 · כֶּלַח
+
+Nature : lieu

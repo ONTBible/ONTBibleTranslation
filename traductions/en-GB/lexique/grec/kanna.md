@@ -14,13 +14,13 @@
 
 In the Hebrew text, the *qānèh* is first of all the marsh plant, the one that bends without breaking: “*he will not break the crushed* qānèh” (*qānèh řātsūts loʾ yishbōř* / קָנֶה רָצוּץ לֹא יִשְׁבּוֹר), *Isaiah* 42:3. It is also the stalk of the wheat — seven ears come up “*on a single* qānèh” (*bə-qānèh ʾèḥād* / בְּקָנֶה אֶחָד), *Genesis* 41:5 — and it is the name of the branches of the lampstand of the Mishkān: “*six* qānīm *coming out of its sides*”, *Exodus* 25:32.
 
-Then it becomes an instrument. In a vision, [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees a man “*whose appearance was like the appearance of bronze, a linen cord in his hand, and the measuring* qānèh; *and he was standing at the gate*” (*ū-qənéh ha-middāh* / וּקְנֵה הַמִּדָּה), *Ezekiel* 40:3. The reed is six cubits long, and with it the man measures the whole house, verse 5. ==The plant that grows straight is used to tell what is straight.==
+Then it becomes an instrument. In a vision, [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees a man “*whose appearance was like the appearance of bronze, a linen cord in his hand, and the measuring* qānèh; *and he was standing at the gate*” (*ū-qənéh ha-middāh* / וּקְנֵה הַמִּדָּה), *Ezekiel* 40:3. The reed is six cubits long, and with it the man measures the whole house, verse 5. ==The plant that grows straight is used to tell what is straight.==
 
 ### Two journeys for one word
 
 The Septuagint did not take *kanna*: for the *qānèh* it most often used the Greek word for the reed, *kalamos*. A *kalamos* again is given to the seer to measure the sanctuary, *Revelation* 11:1, and a golden *kalamos* to measure the city, *Revelation* 21:15.
 
-But the Semitic word had already travelled by another road, as a loanword: this is *kanna*, and perhaps *kanōn*. And *kanōn* is the word [[Shaʾul-de-Tarsos|Shāʾūl]] uses for the rule that people walk by: “*and all those who will walk by this* kanōn, **shālōm** *upon them*” (*tō kanoni toutō* / τῷ κανόνι τούτῳ), *Galatians* 6:16. If the link is right, ==the reed of [[Yeḥezqeʾl|Yəḥèzqéʾl]] arrived in Greek twice==, translated and borrowed.
+But the Semitic word had already travelled by another road, as a loanword: this is *kanna*, and perhaps *kanōn*. And *kanōn* is the word [[Shaʾul-de-Tarsos|Shāʾūl]] uses for the rule that people walk by: “*and all those who will walk by this* kanōn, **shālōm** *upon them*” (*tō kanoni toutō* / τῷ κανόνι τούτῳ), *Galatians* 6:16. If the link is right, ==the reed of [[Yeḥezqeʾl|YəḥèzqÉʾl]] arrived in Greek twice==, translated and borrowed.
 
 ## How we know this
 

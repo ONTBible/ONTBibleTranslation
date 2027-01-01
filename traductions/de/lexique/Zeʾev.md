@@ -14,13 +14,13 @@
 
 ## In einer Kelter getötet
 
-Zəʾév ist ein **sař** von [[Midyan|Midyān]], einer seiner Befehlshaber. Er befehligt zusammen mit [[ʿOrev|ʿOřév]], „Rabe“. Sieben Jahre lang haben die Leute von [[Midyan|Midyān]] die Ernten von [[Yisraʾel|Yisřāʾél]] geplündert. Um ihnen zu entgehen, drosch [[Gidʿon|Gidʿōn]] seinen Weizen versteckt in einer Weinkelter (*Richter* 6:11).
+Zəʾév ist ein **sař** von [[Midyan|Midyān]], einer seiner Befehlshaber. Er befehligt zusammen mit [[ʿOrev|ʿOřév]], „Rabe“. Sieben Jahre lang haben die Leute von [[Midyan|Midyān]] die Ernten von [[Yisraʾel|YisřāʾÉl]] geplündert. Um ihnen zu entgehen, drosch [[Gidʿon|Gidʿōn]] seinen Weizen versteckt in einer Weinkelter (*Richter* 6:11).
 
 Nach ihrer Niederlage holen die Männer von [[ʾEfrayim|ʾÈfřayim]] Zəʾév ein. ==Sie töten ihn, auch ihn in einer Kelter==, „*an der Kelter von Zəʾév*“ (*Richter* 7:25). Der Ort trägt seinen Namen. Sein Kopf wird zu [[Gidʿon|Gidʿōn]] gebracht.
 
 ## Immer zu zweit
 
-Die Bibel nennt ihn nie ohne seinen Gefährten. [[Gidʿon|Gidʿōn]] erwähnt sie zusammen, um [[ʾEfrayim|ʾÈfřayim]] zu beruhigen (*Richter* 8:3). Ein Psalm nennt sie noch einmal, mit den beiden **məlākhīm** von [[Midyan|Midyān]], [[Zevaḥ|Zèvaḥ]] und [[Tsalmunnaʿ|Tsalmunnāʿ]]. Er bittet **ʾĔlohīm**, die gegen [[Yisraʾel|Yisřāʾél]] verbündeten Völker genauso zu behandeln (*Psalmen* 83:12 (83:11)).
+Die Bibel nennt ihn nie ohne seinen Gefährten. [[Gidʿon|Gidʿōn]] erwähnt sie zusammen, um [[ʾEfrayim|ʾÈfřayim]] zu beruhigen (*Richter* 8:3). Ein Psalm nennt sie noch einmal, mit den beiden **məlākhīm** von [[Midyan|Midyān]], [[Zevaḥ|Zèvaḥ]] und [[Tsalmunnaʿ|Tsalmunnāʿ]]. Er bittet **ʾĔlohīm**, die gegen [[Yisraʾel|YisřāʾÉl]] verbündeten Völker genauso zu behandeln (*Psalmen* 83:12 (83:11)).
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Bibel nennt ihn nie ohne seinen Gefährten. [[Gidʿon|Gidʿōn]] erwähnt si
 ## Source
 
 2062 · זְאֵב
+
+Nature : personne

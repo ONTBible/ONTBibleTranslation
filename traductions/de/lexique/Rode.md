@@ -26,3 +26,5 @@ Sie erkennt die Stimme von [[Kefaʾ|Kéfāʾ]]. ==Vor Freude öffnet sie nicht: 
 G4498 · Ῥόδη
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments bekannt: Ῥόδη.
+
+Nature : personne

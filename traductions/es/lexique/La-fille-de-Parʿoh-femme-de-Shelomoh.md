@@ -12,7 +12,7 @@ Su dote es una ciudad. Su padre tomó [[Gezer|Gèzèř]], la quemó, mató a sus
 
 [[Shelomoh|Shəlomoh]] manda construirle una casa, con el mismo trabajo que la sala de su propio palacio (*1 Reyes* 7:8). Ella deja entonces la ciudad de [[Dawid|Dāwid]] por «*su casa, que él había construido para ella*» (*1 Reyes* 9:24).
 
-Otro libro da la razón del traslado, en boca de [[Shelomoh|Shəlomoh]]: «*Ninguna mujer mía vivirá en la casa de [[Dawid|Dāwid]], rey de [[Yisraʾel|Yisřāʾél]], porque esos lugares son **qodèsh***» (*2 Crónicas* 8:11). Eso quiere decir puestos aparte, porque el arca de **YHWH** entró allí.
+Otro libro da la razón del traslado, en boca de [[Shelomoh|Shəlomoh]]: «*Ninguna mujer mía vivirá en la casa de [[Dawid|Dāwid]], rey de [[Yisraʾel|YisřāʾÉl]], porque esos lugares son **qodèsh***» (*2 Crónicas* 8:11). Eso quiere decir puestos aparte, porque el arca de **YHWH** entró allí.
 
 Más tarde, el relato la pone a la cabeza de las muchas extranjeras que el rey amó (*1 Reyes* 11:1). Ella misma no dice nada en ninguna parte.
 
@@ -23,3 +23,5 @@ Más tarde, el relato la pone a la cabeza de las muchas extranjeras que el rey a
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

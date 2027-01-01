@@ -16,7 +16,7 @@
 
 Es una de las cuatro ciudades de los [[Ḥiwwi|Ḥiwwī]] que tienen miedo de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. La más conocida es [[Givʿon|Givʿōn]]. Sus mensajeros se ponen ropa gastada y llevan pan seco: hacen creer que vienen de muy lejos. Les juran que les dejarán la vida.
 
-Tres días después se descubre que son vecinos. Los hijos de [[Yisraʾel|Yisřāʾél]] llegan ante sus ciudades: «[[Givʿon|Givʿōn]], *Kəfīřāh*, [[Beʾerot|Bəʾéřōth]] *y* [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]» (*Josué* 9:17). Pero el juramento está hecho, y ==los dejan vivir==. Cortarán la leña y sacarán el agua para todo el pueblo (9:21).
+Tres días después se descubre que son vecinos. Los hijos de [[Yisraʾel|YisřāʾÉl]] llegan ante sus ciudades: «[[Givʿon|Givʿōn]], *Kəfīřāh*, [[Beʾerot|Bəʾéřōth]] *y* [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]» (*Josué* 9:17). Pero el juramento está hecho, y ==los dejan vivir==. Cortarán la leña y sacarán el agua para todo el pueblo (9:21).
 
 La ciudad pasa a la tribu de [[Binyamin|Binyāmin]] (*Josué* 18:26). Después del exilio, su gente vuelve de [[Bavel|Bāvèl]]. La cuentan junto con la de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] y la de [[Beʾerot|Bəʾéřōth]]: setecientos cuarenta y tres (*Esdras* 2:25; *Nehemías* 7:29).
 
@@ -38,3 +38,5 @@ Las otras tres ciudades: [[Givʿon|Givʿōn]], [[Beʾerot|Bəʾéřōth]], [[Qir
 ## Source
 
 3716 · כְּפִירָה
+
+Nature : lieu

@@ -25,13 +25,13 @@
 
 ### Das Grab, an zwei Orten
 
-Der Text legt es an den Weg nach [[ʾEfratah|ʾÈfřāth]], „*das ist [[Beit-Leḥem|Béth Lèḥèm]]*“ (*Genesis* 35:19; 48:7). *1. Samuel* 10:2 legt es „*in das Gebiet von [[Binyāmin]]*“, nach [[Tseltsaḥ|Tsèltsaḥ]]. ==Der Text gibt beides an==, und jedes hat seine Stütze. Für den Süden gibt es diese beiden Verse der *Genesis*, die die Stadt nennen. Für den Norden gibt es [[Yirmeyahu|Yiřməyāhū]], der Řāḥél in [[Ramah|Řāmāh]] weinen hört (*Jeremia* 31:15); nun ist [[Ramah|Řāmāh]] eine Stadt in [[Binyamin|Binyāmin]] (*Josua* 18:25).
+Der Text legt es an den Weg nach [[ʾEfratah|ʾÈfřāth]], „*das ist [[Beit-Leḥem|Béth Lèḥèm]]*“ (*Genesis* 35:19; 48:7). *1. Samuel* 10:2 legt es „*in das Gebiet von [[Binyāmin]]*“, nach [[Tseltsaḥ|Tsèltsaḥ]]. ==Der Text gibt beides an==, und jedes hat seine Stütze. Für den Süden gibt es diese beiden Verse der *Genesis*, die die Stadt nennen. Für den Norden gibt es [[Yirmeyahu|YiřməYāhū]], der Řāḥél in [[Ramah|Řāmāh]] weinen hört (*Jeremia* 31:15); nun ist [[Ramah|Řāmāh]] eine Stadt in [[Binyamin|Binyāmin]] (*Josua* 18:25).
 
 ## Die um ihre Söhne weint
 
-Jahrhunderte später, als die Söhne ins Exil geführt werden, hört [[Yirmeyahu|Yiřməyāhū]] sie noch: „*Eine Stimme ist in [[Ramah|Řāmāh]] zu hören ... Řāḥél weint um ihre Söhne, sie will sich nicht trösten lassen, denn sie sind nicht mehr*“ (*Jeremia* 31:15). *Matthäus* 2:18 greift den Vers in [[Beit-Leḥem|Béth Lèḥèm]] auf.
+Jahrhunderte später, als die Söhne ins Exil geführt werden, hört [[Yirmeyahu|YiřməYāhū]] sie noch: „*Eine Stimme ist in [[Ramah|Řāmāh]] zu hören ... Řāḥél weint um ihre Söhne, sie will sich nicht trösten lassen, denn sie sind nicht mehr*“ (*Jeremia* 31:15). *Matthäus* 2:18 greift den Vers in [[Beit-Leḥem|Béth Lèḥèm]] auf.
 
-Und als am Tor von [[Beit-Leḥem|Béth Lèḥèm]] die Ältesten ihren Wunsch für das Haus von [[Boʿaz]] und [[Rut|Řūth]] aussprechen, nennen sie die beiden Schwestern zusammen: „*wie Řāḥél und wie [[Leʾah|Léʾāh]], die beide das Haus von [[Yisřāʾél]] gebaut haben*“ (*Rut* 4:11).
+Und als am Tor von [[Beit-Leḥem|Béth Lèḥèm]] die Ältesten ihren Wunsch für das Haus von [[Boʿaz]] und [[Rut|Řūth]] aussprechen, nennen sie die beiden Schwestern zusammen: „*wie Řāḥél und wie [[Leʾah|Léʾāh]], die beide das Haus von [[YisřāʾÉl]] gebaut haben*“ (*Rut* 4:11).
 
 ## Auf Griechisch
 
@@ -59,3 +59,5 @@ Das Verb für die, die Schafe scheren: **gāzaz**.
 
 7354 · רָחֵל
 G4478 · Ῥαχήλ
+
+Nature : personne

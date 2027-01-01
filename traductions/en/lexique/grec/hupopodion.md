@@ -14,7 +14,7 @@ A low little bench in front of a seat, to rest your feet on: the (*hupopodion* /
 
 Only one verse speaks of the piece of furniture. In the assembly, the well-dressed man is offered a good seat, and the poor man is told: “*sit there, under my* hupopodion” (*James* 2:3).
 
-Everywhere else it belongs to a throne, and the word comes from Scripture. The Hebrew there says *hădom*, “footstool”. Four times, the psalm is quoted or taken up: “*until I make your enemies a* hupopodion *for your feet*” (*Luke* 20:43, from *Psalms* 110:1). Twice, it is the word of **YHWH** in [[Yeshaʿyahu|Yəshaʿyāhū]]: “*The* **shāmayim** *is my throne, and the* **ʾèřèts** *the* hupopodion *of my feet*” (*Acts of the Apostles* 7:49, from *Isaiah* 66:1).
+Everywhere else it belongs to a throne, and the word comes from Scripture. The Hebrew there says *hădom*, “footstool”. Four times, the psalm is quoted or taken up: “*until I make your enemies a* hupopodion *for your feet*” (*Luke* 20:43, from *Psalms* 110:1). Twice, it is the word of **YHWH** in [[Yeshaʿyahu|YəshaʿYāhū]]: “*The* **shāmayim** *is my throne, and the* **ʾèřèts** *the* hupopodion *of my feet*” (*Acts of the Apostles* 7:49, from *Isaiah* 66:1).
 
 ## How we know this
 

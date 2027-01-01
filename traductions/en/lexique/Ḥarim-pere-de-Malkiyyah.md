@@ -1,4 +1,4 @@
-# Ḥāřim, father of Malkiyyāh
+# Ḥāřim, father of MalkiYYāh
 
 ## Pronunciation
 
@@ -14,11 +14,11 @@
 
 ## A father, or an ancestor
 
-Near the Tower of the Ovens, one of the builders is [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], son of Ḥāřim (*Nehemiah* 3:11). Ḥāřim may be his father. But it is also the name of [[Ḥarim-ancêtre-de-320-hommes-revenus|a family]] that came back from [[Bavel|Bāvèl]], three hundred and twenty people strong (*Ezra* 2:32). “Son of Ḥāřim” would then mean “of the family of Ḥāřim”. Hebrew uses the same word in both cases, and the verse says no more about it.
+Near the Tower of the Ovens, one of the builders is [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]], son of Ḥāřim (*Nehemiah* 3:11). Ḥāřim may be his father. But it is also the name of [[Ḥarim-ancêtre-de-320-hommes-revenus|a family]] that came back from [[Bavel|Bāvèl]], three hundred and twenty people strong (*Ezra* 2:32). “Son of Ḥāřim” would then mean “of the family of Ḥāřim”. Hebrew uses the same word in both cases, and the verse says no more about it.
 
 ## See also
 
-Son: [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]].
+Son: [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]].
 
 ## The same name
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · חָרִם
 
 Several people bear this name; the number 2766 belongs to all of them.
+
+Nature : personne

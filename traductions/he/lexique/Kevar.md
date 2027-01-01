@@ -48,3 +48,5 @@
 ## Source
 
 3529 · כְּבָר
+
+Nature : lieu

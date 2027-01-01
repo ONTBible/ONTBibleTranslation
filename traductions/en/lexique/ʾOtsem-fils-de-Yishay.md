@@ -22,13 +22,13 @@ Another book counts differently. There [[Yishai|Yishay]] has eight sons, and [[D
 
 House: [[Yishai|Yishay]], the father.
 
-Brothers and sisters: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[Tseruyah|Tsəřūyāh]] and [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Brothers and sisters: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[Tseruyah|Tsəřūyāh]] and [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm, son of Yəřaḥməʾél]]
+- [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm, son of YəřaḥməʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · אֹצֶם
 
 Several people bear this name; the number 684 belongs to all of them.
+
+Nature : personne

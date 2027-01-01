@@ -18,13 +18,13 @@ In der Septuaginta, der alten griechischen Übersetzung, ist *ekballō* ==das ge
 
 *Gāřash* sagt, dass jemand aus einem Ort hinausgebracht wird, ==zu dem er gehörte==. [[Qayin]]: „*Siehe, du hast mich heute vertrieben*“ (*hén géřashtā ʾothī ha-yōm* / הֵן גֵּרַשְׁתָּ אֹתִי הַיּוֹם), *Genesis* 4:14. [[Sarah|Sāřāh]]: „*Vertreib diese Dienerin und ihren Sohn*“ (*gāřésh hā-ʾāmāh ha-zoʾth wə-ʾèth bənāh* / גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת בְּנָהּ), *Genesis* 21:10 — was *Galater* 4:30 mit demselben griechischen Verb zitiert. Und die verstoßene Frau heißt „*eine **ʾishshāh**, vertrieben von ihrem **ʾīsh***“ (*ʾishshāh gəřūshāh mé-ʾīshāh* / אִשָּׁה גְּרוּשָׁה מֵאִישָׁהּ), *Levitikus* 21:7.
 
-Dasselbe Verb bringt [[Yisraʾel|Yisřāʾél]] aus [[Mitsrayim|Mitsřayim]] heraus: „*Vertreiben, vertreiben wird er euch von hier*“ (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Exodus* 11:1. Das verdoppelte Verb drückt Gewissheit aus. ==Es sagt nicht, ob man seinen Platz verliert oder befreit wird: Es sagt, dass man hinausgebracht wird.==
+Dasselbe Verb bringt [[Yisraʾel|YisřāʾÉl]] aus [[Mitsrayim|Mitsřayim]] heraus: „*Vertreiben, vertreiben wird er euch von hier*“ (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Exodus* 11:1. Das verdoppelte Verb drückt Gewissheit aus. ==Es sagt nicht, ob man seinen Platz verliert oder befreit wird: Es sagt, dass man hinausgebracht wird.==
 
 ### Der pneuma, der in die Wüste wirft
 
 Markus verwendet das Verb für die *daimonia*, die ausgetrieben werden (*Markus* 1:34). Und einige Verse davor für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] selbst: „*Und sofort wirft ihn der* pneuma *in die Wüste hinaus*“ (*kai euthus to pneuma auton ekballei eis tēn erēmon* / καὶ εὐθὺς τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον), *Markus* 1:12.
 
-Matthäus und Lukas erzählen dieselbe Szene mit sanfteren Verben: Er wurde in die Wüste „*geführt*“ (*Matthäus* 4:1), er wurde dort „*umhergeführt*“ (*Lukas* 4:1). Markus behält das raue Verb, das die Septuaginta verwendet, als Yisřāʾél aus Mitsřayim *vertrieben* wird (*Exodus* 12:39) — und auch an jenem Tag ==findet sich der, den man hinausbringt, in der Wüste wieder==. Markus stellt die Verbindung nicht selbst her. Er sagt auch nicht, ob es Zwang ist oder eine Sendung, und die ONT legt sich nicht fest.
+Matthäus und Lukas erzählen dieselbe Szene mit sanfteren Verben: Er wurde in die Wüste „*geführt*“ (*Matthäus* 4:1), er wurde dort „*umhergeführt*“ (*Lukas* 4:1). Markus behält das raue Verb, das die Septuaginta verwendet, als YisřāʾÉl aus Mitsřayim *vertrieben* wird (*Exodus* 12:39) — und auch an jenem Tag ==findet sich der, den man hinausbringt, in der Wüste wieder==. Markus stellt die Verbindung nicht selbst her. Er sagt auch nicht, ob es Zwang ist oder eine Sendung, und die ONT legt sich nicht fest.
 
 ## Woher wir das wissen
 

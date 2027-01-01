@@ -34,3 +34,5 @@
 ## Source
 
 2679 · מְנֻחוֹת
+
+Nature : peuple

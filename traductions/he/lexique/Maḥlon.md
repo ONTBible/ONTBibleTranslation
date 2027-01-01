@@ -40,3 +40,5 @@
 ## Source
 
 4248 · מַחְלוֹן
+
+Nature : personne

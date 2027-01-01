@@ -1,4 +1,4 @@
-# Yiřməyāhū of Livnāh
+# YiřməYāhū of Livnāh
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ). The meaning is debated. The name perhaps means “Yāh unties, lets go”. *Yāhū*, at the end, is a form of **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ). The meaning is debated. The name perhaps means “Yāh unties, lets go”. *Yāhū*, at the end, is a form of **YHWH**.
 
 ## The same name as the nāvīʾ
 
-This man is not the famous **nāvīʾ**, the one who speaks in the book of *Jeremiah*. The other is from [[ʿAnatot|ʿĂnāthōth]]. This one is from Livnāh, a town of [[Yehudah|Yəhūdāh]] that the army of ʾAshshūř had attacked in the time of Ḥizqiyyāhū (*2 Kings* 19:8). The two men may have crossed paths: they belong to the same period.
+This man is not the famous **nāvīʾ**, the one who speaks in the book of *Jeremiah*. The other is from [[ʿAnatot|ʿĂnāthōth]]. This one is from Livnāh, a town of [[Yehudah|Yəhūdāh]] that the army of ʾAshshūř had attacked in the time of ḤizqiYYāhū (*2 Kings* 19:8). The two men may have crossed paths: they belong to the same period.
 
 ## Two grandsons on the throne
 
-His daughter [[Ḥamutal|Ḥămūtal]] married the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Through her, he is the grandfather of two kings: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], who reigns three months (*2 Kings* 23:31), and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], who reigns eleven years (*2 Kings* 24:18).
+His daughter [[Ḥamutal|Ḥămūtal]] married the **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]]. Through her, he is the grandfather of two kings: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], who reigns three months (*2 Kings* 23:31), and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], who reigns eleven years (*2 Kings* 24:18).
 
-Each time, the text repeats the same phrase: “[[Ḥamutal|Ḥămūtal]]*, daughter of Yiřməyāhū, from [[Livnah|Livnāh]]*”. That is all it tells about him.
+Each time, the text repeats the same phrase: “[[Ḥamutal|Ḥămūtal]]*, daughter of YiřməYāhū, from [[Livnah|Livnāh]]*”. That is all it tells about him.
 
 ## See also
 
@@ -31,10 +31,10 @@ Daughter: [[Ḥamutal|Ḥămūtal]].
 
 Four other people bear it.
 
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, archer of Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, tenth of the leaders of Gād]]
-- [[Yirmeyahu|Yiřməyāhū, son of Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, son of Ḥăvatstsinyāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, archer of Binyāmin]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, tenth of the leaders of Gād]]
+- [[Yirmeyahu|YiřməYāhū, son of ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, son of Ḥăvatstsinyāh]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Four other people bear it.
 — · יִרְמְיָהוּ
 
 Several people bear this name; the number 3414 belongs to all of them.
+
+Nature : personne

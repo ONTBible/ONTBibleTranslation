@@ -12,13 +12,13 @@
 
 ## Zwischen zwei unbekannten Generationen
 
-Maath ist der dreizehnte Name, wenn man von [[Yosef-epoux-de-Miryam|Yōséf]], dem Mann von [[Miryam-mère-de-Yeshuaʿ|Miřyām]], zurückgeht. Sein Sohn ist [[Nangai]], sein Vater [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lukas* 3:25-26).
+Maath ist der dreizehnte Name, wenn man von [[Yosef-epoux-de-Miryam|Yōséf]], dem Mann von [[Miryam-mère-de-Yeshuaʿ|Miřyām]], zurückgeht. Sein Sohn ist [[Nangai]], sein Vater [[Mattityah-fils-de-Shimʿi|MattithYāh]] (*Lukas* 3:25-26).
 
 Er muss zwischen der Rückkehr aus [[Bavel|Bāvèl]] und der Geburt von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gelebt haben. Für diese Zeit gibt *Matthäus* eine völlig andere Liste. Ein Maath kommt darin nicht vor.
 
 ## Siehe auch
 
-Das Haus: [[Mattityah-fils-de-Shimʿi|Mattithyāh]], der Vater.
+Das Haus: [[Mattityah-fils-de-Shimʿi|MattithYāh]], der Vater.
 
 Der Sohn: [[Nangai]].
 
@@ -32,3 +32,5 @@ Der Sohn: [[Nangai]].
 G3092 · Μάαθ
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Μαάθ.
+
+Nature : personne

@@ -41,3 +41,5 @@ Brothers: [[ʿEr-fils-de-Yehudah|ʿÉř]], [[Shelah|Shélāh]], [[Perets-fils-de
 ## Source
 
 209 · אוֹנָן
+
+Nature : personne

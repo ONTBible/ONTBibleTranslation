@@ -32,3 +32,5 @@ Su hijo: [[ʾElifal|ʾĔlīfal]].
 — · אוּר
 
 El número 218 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne · lieu

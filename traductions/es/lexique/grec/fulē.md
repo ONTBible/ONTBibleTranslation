@@ -10,7 +10,7 @@
 
 ### Gente de un mismo tronco
 
-[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] es muy anciana. *Lucas* la presenta por su padre y por su tribu: hija de [[Penuʾel|Pənūʾél]], «*de la* fulēs de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]» (*Lucas* 2:36). La (*fulē* / φυλή) es la tribu, un grupo unido por la sangre o por el lugar. La palabra está emparentada con *fuō*, «brotar». Entre los griegos, una ciudad entera se dividía en *fulai*, y cada una tenía sus representantes y sus soldados.
+[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] es muy anciana. *Lucas* la presenta por su padre y por su tribu: hija de [[Penuʾel|PənūʾÉl]], «*de la* fulēs de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]» (*Lucas* 2:36). La (*fulē* / φυλή) es la tribu, un grupo unido por la sangre o por el lugar. La palabra está emparentada con *fuō*, «brotar». Entre los griegos, una ciudad entera se dividía en *fulai*, y cada una tenía sus representantes y sus soldados.
 
 ### Un bastón en hebreo
 
@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, puso *fulē* sobre to
 
 ### Todas las tribus de la tierra
 
-El *Apocalipsis* tiene 21 de los 31 usos. En el capítulo 7 nombra una por una doce tribus de [[Yisraʾel|Yisřāʾél]]. Después la palabra se ensancha. Un canto le dice al cordero que ha rescatado a gente «*de toda* fulēs *y lengua y pueblo y* **gōy**» (*Apocalipsis* 5:9).
+El *Apocalipsis* tiene 21 de los 31 usos. En el capítulo 7 nombra una por una doce tribus de [[Yisraʾel|YisřāʾÉl]]. Después la palabra se ensancha. Un canto le dice al cordero que ha rescatado a gente «*de toda* fulēs *y lengua y pueblo y* **gōy**» (*Apocalipsis* 5:9).
 
 ## Cómo lo sabemos
 

@@ -33,3 +33,5 @@ En el siglo IV, Eusebio escribe que se muestra el lugar, y que unos hermanos tod
 ## Source
 
 G963 · Βηθανία
+
+Nature : lieu

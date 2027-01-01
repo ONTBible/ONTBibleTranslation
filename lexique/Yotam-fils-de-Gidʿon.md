@@ -13,7 +13,7 @@
 
 ## Celui qui s'est caché
 
-[[Gidʿon|Gidʿōn]], qu'on appelle aussi [[Gidʿon|Yəřubbaʿal]], laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'une femme de [[Shekhem|Shəkhèm]]. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
+[[Gidʿon|Gidʿōn]], qu'on appelle aussi [[Gidʿon|Yəřubbaʿal]], laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'[[La-concubine-de-Gidʿon|une femme]] de [[Shekhem|Shəkhèm]]. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
 
 ## Les arbres cherchent un roi
 
@@ -38,7 +38,7 @@ Ses frères : [[Yeter-fils-de-Gidʿon|Yèthèř]] et [[ʾAvimelekh-fils-de-Gidʿ
 Deux autres personnes le portent.
 
 - [[Yotam-fils-de-Yohday|Yōthām, fils de Yohday]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, fils de ʿUzziyyāhū]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, fils de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -51,3 +51,5 @@ Deux autres personnes le portent.
 — · יוֹתָם
 
 Plusieurs personnes portent ce nom ; le numéro 3147 est le leur à toutes.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ### Une feuille, un rouleau
 
-Dans la synagogue, on donne à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le (*biblion* / βιβλίον) du **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]. Il le déroule et trouve le passage (*Luc* 4:17). Puis il le roule et le rend (*Luc* 4:20). ==Il n'y a pas de pages à tourner.== L'*Apocalypse* s'en sert pour une image : le **shāmayim** se retire « *comme un* biblion *qu'on enroule* » (*Apocalypse* 6:14).
+Dans la synagogue, on donne à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le (*biblion* / βιβλίον) du **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]. Il le déroule et trouve le passage (*Luc* 4:17). Puis il le roule et le rend (*Luc* 4:20). ==Il n'y a pas de pages à tourner.== L'*Apocalypse* s'en sert pour une image : le **shāmayim** se retire « *comme un* biblion *qu'on enroule* » (*Apocalypse* 6:14).
 
 Le mot est un diminutif de *biblos*. Il désigne d'abord un morceau de papyrus, donc aussi un simple papier : une requête, un acte. Des [[Farisaioi|Pəřūshīm]] demandent pourquoi [[Mosheh|Moshèh]] a commandé « *de donner un* biblion *de renvoi* » à la femme qu'on répudie (*Matthieu* 19:7).
 

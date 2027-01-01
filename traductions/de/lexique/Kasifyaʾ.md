@@ -17,7 +17,7 @@
 
 Er schickt Männer „*zu [[ʾIddo|ʾIddō]], dem Oberhaupt, in Kāsifyāʾ, dem Ort*“. Er legt ihnen die Worte in den Mund: Bringt uns Leute, die dienen (8:17).
 
-Sie kommen zurück mit [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] und achtzehn von seinen Leuten, dann mit [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] und zwanzig anderen und mit zweihundertzwanzig Tempeldienern. ==Ohne diesen Ort wäre die Karawane ohne sie aufgebrochen.==
+Sie kommen zurück mit [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] und achtzehn von seinen Leuten, dann mit [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]], [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] und zwanzig anderen und mit zweihundertzwanzig Tempeldienern. ==Ohne diesen Ort wäre die Karawane ohne sie aufgebrochen.==
 
 Zweimal sagt der Text „*der Ort*“. Vielleicht war es eine Stelle, an der man sich versammelte. Er erklärt es nicht. Kāsifyāʾ lag in der Gegend von [[Bavel|Bāvèl]], man weiß nicht wo.
 
@@ -30,3 +30,5 @@ Zweimal sagt der Text „*der Ort*“. Vielleicht war es eine Stelle, an der man
 ## Source
 
 3703 · כָּסִפְיָא
+
+Nature : lieu

@@ -26,3 +26,5 @@ Nach den Dienern des Tempels zählt die Liste der Rückkehr „*die Söhne der K
 ## Source
 
 6514 · פְּרוּדָא
+
+Nature : personne

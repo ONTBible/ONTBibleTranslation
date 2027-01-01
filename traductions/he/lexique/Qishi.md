@@ -32,3 +32,5 @@
 ## Source
 
 7029 · קִישִׁי
+
+Nature : personne

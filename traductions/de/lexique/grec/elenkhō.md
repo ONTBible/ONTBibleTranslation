@@ -24,7 +24,7 @@ Der Brief an die Epheser verlangt, sich an den Taten der Finsternis nicht zu bet
 
 ### Ein Wort für den Richter
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), „zurechtweisen“: an 11 von 15 verglichenen Stellen. Bei [[Yeshaʿyahu|Yəshaʿyāhū]] steht dieses Verb neben „richten“. **YHWH** wird zwischen den **gōyim** richten „*und* hōkhīaḥ *für viele Völker*“, und aus ihren Schwertern werden sie Pflugscharen schmieden (*Jesaja* 2:4).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*yākhaḥ* / יָכַח | *elenkhō* / ἐλέγχω), „zurechtweisen“: an 11 von 15 verglichenen Stellen. Bei [[Yeshaʿyahu|YəshaʿYāhū]] steht dieses Verb neben „richten“. **YHWH** wird zwischen den **gōyim** richten „*und* hōkhīaḥ *für viele Völker*“, und aus ihren Schwertern werden sie Pflugscharen schmieden (*Jesaja* 2:4).
 
 ## Woher wir das wissen
 

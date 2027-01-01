@@ -28,3 +28,5 @@
 ## Source
 
 78 · אִבְצָן
+
+Nature : personne

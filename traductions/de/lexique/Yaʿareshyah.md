@@ -1,4 +1,4 @@
-# Yaʿăřèshyāh
+# YaʿăřèshYāh
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה). Der Name endet auf *Yāh*, die Kurzform von **YHWH**. Was der Anfang bedeutet, weiß man nicht.
+(*YaʿăřèshYāh* / יַעֲרֶשְׁיָה). Der Name endet auf *Yāh*, die Kurzform von **YHWH**. Was der Anfang bedeutet, weiß man nicht.
 
 ## Der vierte Sohn
 
-Yaʿăřèshyāh ist ein Sohn von [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], zusammen mit [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]] im selben Vers (*1. Chronik* 8:27). Der nächste Satz schließt diesen ganzen Teil ab: Diese Männer sind Familienoberhäupter, und sie wohnen in [[Yerushalayim|Yəřūshālayim]] (*1. Chronik* 8:28). Sein Name, lang und selten, steht sonst nirgends.
+YaʿăřèshYāh ist ein Sohn von [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], zusammen mit [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]] im selben Vers (*1. Chronik* 8:27). Der nächste Satz schließt diesen ganzen Teil ab: Diese Männer sind Familienoberhäupter, und sie wohnen in [[Yerushalayim|Yəřūshālayim]] (*1. Chronik* 8:28). Sein Name, lang und selten, steht sonst nirgends.
 
 ## Siehe auch
 
 Das Haus: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], der Vater.
 
-Die Brüder: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Die Brüder: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|ShəḥařYāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[ʿAt
 ## Source
 
 3298 · יַעֲרֶשְׁיָה
+
+Nature : personne

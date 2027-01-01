@@ -50,10 +50,6 @@ Einen alten Meister, Rabbi Aḥa, hat das gewundert. Er hält den Vers aus Ijob 
 - [Johann Wolfgang von Goethe, *Faust I*](https://de.wikisource.org/wiki/Faust_I), Vers 3457, für „Name ist Schall und Rauch“.
 - [*Digitales Wörterbuch der deutschen Sprache*, unter dem Stichwort „Name“](https://www.dwds.de/wb/Name), für „sich einen Namen machen“.
 
-## Formes
-
-shémōth
-
 ## Source
 
 8034 · שֵׁם

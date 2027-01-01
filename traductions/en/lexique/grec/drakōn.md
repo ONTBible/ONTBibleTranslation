@@ -21,7 +21,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, eight times out of
 
 ### Given four names
 
-The word appears thirteen times, all of them in Revelation. After the battle against [[Mikhaʾel|Mīkhāʾél]] and his **malʾākhīm**, the text says who he is: “*And he was thrown down, the great* drakōn, *the ancient snake, the one called* diabolos *and* **ha-sātān**, *the one who leads the whole inhabited earth astray*” (*Revelation* 12:9).
+The word appears thirteen times, all of them in Revelation. After the battle against [[Mikhaʾel|MīkhāʾÉl]] and his **malʾākhīm**, the text says who he is: “*And he was thrown down, the great* drakōn, *the ancient snake, the one called* diabolos *and* **ha-sātān**, *the one who leads the whole inhabited earth astray*” (*Revelation* 12:9).
 
 ## How we know this
 

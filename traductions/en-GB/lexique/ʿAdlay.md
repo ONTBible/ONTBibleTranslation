@@ -12,7 +12,7 @@
 
 ## Father of a keeper of cattle
 
-ʿAdlāy is known through his son [[Shafat-fils-de-ʿAdlay|Shāfāt]], who keeps part of the cattle of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:29). His name is read only in this place in the Bible, and it does not resemble any known Hebrew word. The text does not give his tribe. The list mixes people of various origins: for the camels, for example, [[Dawid|Dāwid]] chose a [[Yishmaʿeʾl|Yishməʿéʾlī]].
+ʿAdlāy is known through his son [[Shafat-fils-de-ʿAdlay|Shāfāt]], who keeps part of the cattle of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:29). His name is read only in this place in the Bible, and it does not resemble any known Hebrew word. The text does not give his tribe. The list mixes people of various origins: for the camels, for example, [[Dawid|Dāwid]] chose a [[Yishmaʿeʾl|YishməʿÉʾlī]].
 
 ## See also
 
@@ -27,3 +27,5 @@ Son: [[Shafat-fils-de-ʿAdlay|Shāfāt]].
 ## Source
 
 5724 · עַדְלָי
+
+Nature : personne

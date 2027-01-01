@@ -36,3 +36,5 @@ Sus habitantes: los [[Qeni|Qīnīm]]. La casa citada con ellos: [[Rekhav-pere-de
 — · יַעְבֵּץ
 
 El número 3258 sirve también para el hombre del mismo nombre: no es solo de esta ciudad.
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, padre de ʾÈlyāqīm
+# ḤilqiYYāhū, padre de ʾÈlyāqīm
 
 ## Pronunciación
 
@@ -12,19 +12,19 @@
 
 ## El **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ). El nombre significa «mi parte es Yāh». *Yāh* es una forma corta de **YHWH**. La parte es lo que le toca a alguien en un reparto.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ). El nombre significa «mi parte es Yāh». *Yāh* es una forma corta de **YHWH**. La parte es lo que le toca a alguien en un reparto.
 
 ## Conocido por su hijo
 
-De Ḥilqiyyāhū, la Biblia no cuenta nada. Su nombre sirve para decir quién es su hijo: «[[ʾElyaqim|ʾÈlyāqīm]]*, hijo de Ḥilqiyyāhū, que estaba sobre la casa*» (*2 Reyes* 18:18). Estar sobre la casa es dirigir el palacio.
+De ḤilqiYYāhū, la Biblia no cuenta nada. Su nombre sirve para decir quién es su hijo: «[[ʾElyaqim|ʾÈlyāqīm]]*, hijo de ḤilqiYYāhū, que estaba sobre la casa*» (*2 Reyes* 18:18). Estar sobre la casa es dirigir el palacio.
 
 [[ʾElyaqim|ʾÈlyāqīm]] sale de [[Yerushalayim|Yəřūshālayim]] con otros dos hombres para oír las amenazas de [[ʾAssur|ʾAshshūř]]. Vuelve con las vestiduras rasgadas (*2 Reyes* 18:37). En cada etapa, o casi, el relato repite el nombre del padre.
 
 ## En la boca de YHWH
 
-El libro de *Isaías* lo nombra una vez más, y esta vez es **YHWH** quien habla: «*Llamaré a mi servidor, [[ʾElyaqim|ʾÈlyāqīm]] hijo de Ḥilqiyyāhū*» (*Isaías* 22:20).
+El libro de *Isaías* lo nombra una vez más, y esta vez es **YHWH** quien habla: «*Llamaré a mi servidor, [[ʾElyaqim|ʾÈlyāqīm]] hijo de ḤilqiYYāhū*» (*Isaías* 22:20).
 
-==Ese hijo recibirá sobre el hombro la llave de la casa de [[Dawid|Dāwid]].== Lo que él abra, nadie lo cerrará (*Isaías* 22:22). Nada se dice del oficio de Ḥilqiyyāhū, ni de sus antepasados.
+==Ese hijo recibirá sobre el hombro la llave de la casa de [[Dawid|Dāwid]].== Lo que él abra, nadie lo cerrará (*Isaías* 22:22). Nada se dice del oficio de ḤilqiYYāhū, ni de sus antepasados.
 
 ## Ver también
 
@@ -34,9 +34,9 @@ Su hijo: [[ʾElyaqim|ʾÈlyāqīm]].
 
 Otras tres personas lo llevan.
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, hijo de Shallūm]]
-- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū, hijo de Ḥosāh]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū, padre de Yiřməyāhū]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū, hijo de Shallūm]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū, hijo de Ḥosāh]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū, padre de YiřməYāhū]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras tres personas lo llevan.
 — · חִלְקִיָּהוּ
 
 Varias personas llevan este nombre; el número 2518 es el de todas ellas.
+
+Nature : personne

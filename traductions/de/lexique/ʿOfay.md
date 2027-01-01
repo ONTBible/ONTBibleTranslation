@@ -12,7 +12,7 @@
 
 ## Der Vater mehrerer Befehlshaber
 
-ʿŌfay kommt aus [[Netofah|Nətofāh]], einem Ort nahe bei [[Beit-Leḥem|Béth Lèḥèm]]. Seine Söhne befehligen bewaffnete Männer, die nach dem Fall von [[Yerushalayim|Yəřūshālayim]] auf dem Land geblieben sind. Sie kommen nach [[Mitspah|Mitspāh]], um den Statthalter [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] zu sehen (*Jeremia* 40:8).
+ʿŌfay kommt aus [[Netofah|Nətofāh]], einem Ort nahe bei [[Beit-Leḥem|Béth Lèḥèm]]. Seine Söhne befehligen bewaffnete Männer, die nach dem Fall von [[Yerushalayim|Yəřūshālayim]] auf dem Land geblieben sind. Sie kommen nach [[Mitspah|Mitspāh]], um den Statthalter [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] zu sehen (*Jeremia* 40:8).
 
 Der Text sagt weder ihre Namen noch, wie viele sie waren. *2. Könige* 25:23 erzählt denselben Besuch, ohne von ʿŌfay zu sprechen.
 
@@ -25,3 +25,5 @@ Der Text sagt weder ihre Namen noch, wie viele sie waren. *2. Könige* 25:23 erz
 ## Source
 
 5778 · עוֹפַי
+
+Nature : personne

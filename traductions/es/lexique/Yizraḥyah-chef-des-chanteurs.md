@@ -1,4 +1,4 @@
-# Yizřaḥyāh, jefe de los cantores
+# YizřaḥYāh, jefe de los cantores
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Yizřaḥyāh* / יִזְרַחְיָה) significa «Yāh brillará». El verbo *zāřaḥ* se dice del sol que sale. *Yāh* es una forma corta de **YHWH**.
+(*YizřaḥYāh* / יִזְרַחְיָה) significa «Yāh brillará». El verbo *zāřaḥ* se dice del sol que sale. *Yāh* es una forma corta de **YHWH**.
 
 ## El que dirige las voces
 
-Las trompetas están en su sitio. Entonces «*los cantores se hicieron oír, y Yizřaḥyāh, el responsable*» (*Nehemías* 12:42). Esos cantores venían de aldeas construidas alrededor de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 12:29). Hacía falta alguien que los guiara, y es él.
+Las trompetas están en su sitio. Entonces «*los cantores se hicieron oír, y YizřaḥYāh, el responsable*» (*Nehemías* 12:42). Esos cantores venían de aldeas construidas alrededor de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 12:29). Hacía falta alguien que los guiara, y es él.
 
-Lo que él dirige se oye más allá de los muros que acaban de festejarse: la alegría de la ciudad llega muy lejos (*Nehemías* 12:43). A Yizřaḥyāh solo se lo nombra ese día.
+Lo que él dirige se oye más allá de los muros que acaban de festejarse: la alegría de la ciudad llega muy lejos (*Nehemías* 12:43). A YizřaḥYāh solo se lo nombra ese día.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh, hijo de ʿUzzī]]
+- [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh, hijo de ʿUzzī]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · יִזְרַחְיָה
 
 Varias personas llevan este nombre; el número 3156 es el de todas ellas.
+
+Nature : personne

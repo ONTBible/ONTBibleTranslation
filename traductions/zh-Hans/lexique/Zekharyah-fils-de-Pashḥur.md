@@ -1,4 +1,4 @@
-# Zəkhařyāh（泽桦尔雅¯°），Pashḥūř（帕什户¯尔）的儿子
+# ZəkhařYāh（泽桦尔雅¯°），Pashḥūř（帕什户¯尔）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Zəkhařyāh* / זְכַרְיָה）（泽桦尔雅¯°）的意思是“Yāh 记起了”，来自 *zākhař*，记起。*Yāh* 是 **YHWH** 的简短形式。
+（*ZəkhařYāh* / זְכַרְיָה）（泽桦尔雅¯°）的意思是“Yāh 记起了”，来自 *zākhař*，记起。*Yāh* 是 **YHWH** 的简短形式。
 
-## 同一份名单里的第三个 Zəkhařyāh（泽桦尔雅¯°）
+## 同一份名单里的第三个 ZəkhařYāh（泽桦尔雅¯°）
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）居民的名单，给每个人都写了祖先。[[Zekharyah-fils-d-ʾAmaryah|第一个]] Zəkhařyāh（泽桦尔雅¯°）出现在第 4 节，[[Zekharyah-fils-du-Shiloni|第二个]]在第 5 节，两个都属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。这一个出自 **kohănīm**（科哈˘尼¯姆）的家族，就是在圣所供职的人。他是 [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（亚˘达¯雅¯°）往上四代的祖先（*尼希米记* 11:12）。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）居民的名单，给每个人都写了祖先。[[Zekharyah-fils-d-ʾAmaryah|第一个]] ZəkhařYāh（泽桦尔雅¯°）出现在第 4 节，[[Zekharyah-fils-du-Shiloni|第二个]]在第 5 节，两个都属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。这一个出自 **kohănīm**（科哈˘尼¯姆）的家族，就是在圣所供职的人。他是 [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（亚˘达¯雅¯°）往上四代的祖先（*尼希米记* 11:12）。
 
 ## 另见
 
@@ -27,23 +27,23 @@
 
 另有 17 个人也叫这个名字。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ʿIddōʾ（依德多¯′）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
-- [[Zekharyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 Zəkhařyāh（泽桦尔雅¯°）]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（泽桦尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（泽桦尔雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（泽桦尔雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（泽桦尔雅¯°），ʾĂmařyāh（阿˘玛尔雅¯°）的儿子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（泽桦尔雅¯°），Bévay（贝瓦伊）的儿子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（泽桦尔雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（泽桦尔雅¯°），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（泽桦尔雅¯°），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（泽桦尔雅¯°），那个 Shilonī（席罗尼¯）的儿子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（泽桦尔雅¯°），庆典上的吹号人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh（泽桦尔雅¯°），nāvīʾ（纳¯维¯′）]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（泽桦尔雅¯°），ʾĂvī（阿˘维¯）的父亲]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（泽桦尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的父亲]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（泽桦尔雅¯°），圣殿工地的监督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ʿIddōʾ（依德多¯′）家族的 ZəkhařYāh（泽桦尔雅¯°）]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Pařʿosh（帕尔俄什）家族的 ZəkhařYāh（泽桦尔雅¯°）]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ʿÉlām（蔼拉¯姆）家族的 ZəkhařYāh（泽桦尔雅¯°）]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh（泽桦尔雅¯°），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（泽桦尔雅¯°），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（泽桦尔雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（泽桦尔雅¯°），ʾĂmařYāh（阿˘玛尔雅¯°）的儿子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（泽桦尔雅¯°），Bévay（贝瓦伊）的儿子]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh（泽桦尔雅¯°），Yāřovʿām（雅¯啰弗亚¯姆）的儿子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（泽桦尔雅¯°），Yōnāthān（约¯纳¯撒¯恩）的儿子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh（泽桦尔雅¯°），Yəhōyādāʿ（耶荷¯雅¯达¯鄂）的儿子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（泽桦尔雅¯°），那个 Shilonī（席罗尼¯）的儿子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（泽桦尔雅¯°），庆典上的吹号人]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh（泽桦尔雅¯°），nāvīʾ（纳¯维¯′）]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh（泽桦尔雅¯°），ʾĂvī（阿˘维¯）的父亲]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（泽桦尔雅¯°），Yōḥānān（约¯海¯纳¯恩）的父亲]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（泽桦尔雅¯°），圣殿工地的监督]]
 
 ## 我们从哪里知道
 
@@ -57,3 +57,5 @@
 — · זְכַרְיָה
 
 叫这个名字的不止一个人；编号 2148 是他们共用的。
+
+Nature : personne

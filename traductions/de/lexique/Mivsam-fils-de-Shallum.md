@@ -13,9 +13,9 @@
 
 ## Zwei Namen aus der Wüste?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|Ein Sohn]] von [[Yishmaʿeʾl|Yishmāʿéʾl]] heißt Mivsām, und der nächste heißt [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genesis* 25:13-14). Nun findet man im Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] diese beiden Namen wieder zusammen: Mivsām, Sohn von [[Shallum-fils-de-Shaʾul|Shallum]], dann sein Sohn [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1. Chronik* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|Ein Sohn]] von [[Yishmaʿeʾl|YishmāʿÉʾl]] heißt Mivsām, und der nächste heißt [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genesis* 25:13-14). Nun findet man im Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] diese beiden Namen wieder zusammen: Mivsām, Sohn von [[Shallum-fils-de-Shaʾul|Shallum]], dann sein Sohn [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1. Chronik* 4:25).
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lebte im Süden, am Rand der Wüste, durch die die Leute von [[Yishmaʿeʾl|Yishmāʿéʾl]] zogen. Vielleicht haben sich Familien vermischt. Der Text sagt es nicht.
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lebte im Süden, am Rand der Wüste, durch die die Leute von [[Yishmaʿeʾl|YishmāʿÉʾl]] zogen. Vielleicht haben sich Familien vermischt. Der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -27,7 +27,7 @@ Der Sohn: [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]].
 
 Eine weitere Person trägt ihn.
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, Sohn von Yishmāʿéʾl]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, Sohn von YishmāʿÉʾl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · מִבְשָׂם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4017 gehört ihnen allen.
+
+Nature : personne

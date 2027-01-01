@@ -40,3 +40,5 @@ The one who gave the order: [[Koresh|Kōřèsh]]. The one who has it searched fo
 307 · אַחְמְתָא
 
 Langue : araméen
+
+Nature : lieu

@@ -30,3 +30,5 @@ Die Brüder: [[Suaḥ|Sūaḥ]], [[Shuʿal|Shūʿāl]], [[Beri|Béřī]], [[Yimr
 ## Source
 
 2774 · חַרְנֶפֶר
+
+Nature : personne

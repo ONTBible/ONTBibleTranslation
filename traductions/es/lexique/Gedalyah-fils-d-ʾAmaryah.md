@@ -1,4 +1,4 @@
-# Gədalyāh, hijo de ʾĂmařyāh
+# GədalYāh, hijo de ʾĂmařYāh
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Gədalyāh* / גְּדַלְיָה). El nombre significa «Yāh es grande». *Yāh* es una forma corta de **YHWH**.
+(*GədalYāh* / גְּדַלְיָה). El nombre significa «Yāh es grande». *Yāh* es una forma corta de **YHWH**.
 
 ## El abuelo
 
-Gədalyāh es el abuelo de [[Tsefanyah|Tsəfanyāh]]. Se lo nombra una sola vez, en la primera línea del libro, entre su hijo [[Kushi-fils-de-Gedalyah|Kūshī]] y su padre [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]] (*Sofonías* 1:1).
+GədalYāh es el abuelo de [[Tsefanyah|TsəfanYāh]]. Se lo nombra una sola vez, en la primera línea del libro, entre su hijo [[Kushi-fils-de-Gedalyah|Kūshī]] y su padre [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]] (*Sofonías* 1:1).
 
-[[Tsefanyah|Tsəfanyāh]] habla bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Su abuelo vivió, pues, probablemente bajo el largo reinado de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], dos reyes antes. Es un cálculo: el texto no da para él ni fecha, ni ciudad, ni oficio.
+[[Tsefanyah|TsəfanYāh]] habla bajo [[Yoʾshiyyahu|YoʾshiYYāhū]]. Su abuelo vivió, pues, probablemente bajo el largo reinado de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], dos reyes antes. Es un cálculo: el texto no da para él ni fecha, ni ciudad, ni oficio.
 
 ## Ver también
 
-Su casa: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], su padre.
+Su casa: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]], su padre.
 
 Su hijo: [[Kushi-fils-de-Gedalyah|Kūshī]].
 
@@ -28,7 +28,7 @@ Su hijo: [[Kushi-fils-de-Gedalyah|Kūshī]].
 
 Otra persona lo lleva.
 
-- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh, kohén de la familia de Yéshūaʿ]]
+- [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh, kohén de la familia de Yéshūaʿ]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · גְּדַלְיָה
 
 Varias personas llevan este nombre; el número 1436 es el de todas ellas.
+
+Nature : personne

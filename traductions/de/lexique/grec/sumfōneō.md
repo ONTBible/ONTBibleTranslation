@@ -15,7 +15,7 @@ Vom Ohr geht das Verb auf alles über, was zueinander passt. Ein neues Stück St
 
 Man wird sich auch über einen Preis einig. Der Herr des Weinbergs stellt Leute ein, „sumfōnēsas *mit den Arbeitern über einen Denar für den Tag*“ (*Matthäus* 20:2).
 
-Einigkeit kann gut oder schlecht sein. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verspricht: Wenn zwei von ihnen „sumfōnēsōsin *auf der Erde über irgendeine Sache, um die sie bitten*“, dann wird sie ihnen von seinem Vater zuteil (*Matthäus* 18:19). [[Kefaʾ|Kéfāʾ]] dagegen fragt [[Shappiraʾ|Shappīřāʾ]], die Frau von [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]]: „*Warum* sunefōnēthē *unter euch, die* **Řūaḥ** *des Herrn auf die Probe zu stellen?*“ (*Apostelgeschichte* 5:9).
+Einigkeit kann gut oder schlecht sein. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verspricht: Wenn zwei von ihnen „sumfōnēsōsin *auf der Erde über irgendeine Sache, um die sie bitten*“, dann wird sie ihnen von seinem Vater zuteil (*Matthäus* 18:19). [[Kefaʾ|Kéfāʾ]] dagegen fragt [[Shappiraʾ|Shappīřāʾ]], die Frau von [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]]: „*Warum* sunefōnēthē *unter euch, die* **Řūaḥ** *des Herrn auf die Probe zu stellen?*“ (*Apostelgeschichte* 5:9).
 
 ## Woher wir das wissen
 

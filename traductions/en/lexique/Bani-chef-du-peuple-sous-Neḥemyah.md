@@ -1,4 +1,4 @@
-# Bānī, leader of the people under Nəḥèmyāh
+# Bānī, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -22,7 +22,7 @@ Ten other people bear it.
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī, ancestor of a family of the first return]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī, ancestor of the family of Maʿăday]]
 - [[Bani-fils-de-Shemer|Bānī, son of Shèmèř]]
-- [[Bani-fils-de-Ḥashavyah|Bānī, son of Ḥăshavyāh]]
+- [[Bani-fils-de-Ḥashavyah|Bānī, son of ḤăshavYāh]]
 - [[Bani-le-Gadi|Bānī, the Gādī]]
 - [[Bani-pere-d-ʾImri|Bānī, father of ʾImřī]]
 - [[Bani-pere-de-Reḥum|Bānī, father of Řəḥūm]]
@@ -41,3 +41,5 @@ Ten other people bear it.
 — · בָּנִי
 
 Several people bear this name; the number 1137 belongs to all of them.
+
+Nature : personne

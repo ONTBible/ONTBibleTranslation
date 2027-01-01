@@ -31,3 +31,5 @@ Binʿāʾ（ビンʿアーʾ）は、王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シ
 ## Source
 
 1150 · בִּנְעָא
+
+Nature : personne

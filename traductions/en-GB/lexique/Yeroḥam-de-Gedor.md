@@ -15,13 +15,13 @@
 
 ## The one who sees his sons leave
 
-Yəřoḥām is from [[Gedor-ville-de-Yehudah|Gədōř]]. He has two sons, [[Yoʿeʾlah|Yōʿéʾlāh]] and [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], and both went to join [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:8 (12:7)). They are the last names of the band.
+Yəřoḥām is from [[Gedor-ville-de-Yehudah|Gədōř]]. He has two sons, [[Yoʿeʾlah|Yōʿéʾlāh]] and [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]], and both went to join [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:8 (12:7)). They are the last names of the band.
 
-There is a town called [[Gedor-ville-de-Yehudah|Gədōř]] in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:58). The band, however, is from [[Binyamin|Binyāmin]]. So it is perhaps another place. A father with the same name, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], is the grandfather of [[Shemuʾel|Shəmūʾél]].
+There is a town called [[Gedor-ville-de-Yehudah|Gədōř]] in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:58). The band, however, is from [[Binyamin|Binyāmin]]. So it is perhaps another place. A father with the same name, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], is the grandfather of [[Shemuʾel|ShəmūʾÉl]].
 
 ## See also
 
-Children: [[Yoʿeʾlah|Yōʿéʾlāh]] and [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
+Children: [[Yoʿeʾlah|Yōʿéʾlāh]] and [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]].
 
 ## The same name
 
@@ -29,10 +29,10 @@ Six other people bear it.
 
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām of the tribe of Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, son of ʾĔlīhūʾ]]
-- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of Pəlalyāh]]
+- [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām, son of PəlalYāh]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, father of Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Six other people bear it.
 — · יְרֹחָם
 
 Several people bear this name; the number 3395 belongs to all of them.
+
+Nature : personne

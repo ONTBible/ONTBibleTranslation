@@ -27,3 +27,5 @@ Andere Personen sind bei ihnen. Der Vers sagt nicht, ob sie sich bei ihm trafen.
 G5378 · Φιλόλογος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φιλόλογος.
+
+Nature : personne

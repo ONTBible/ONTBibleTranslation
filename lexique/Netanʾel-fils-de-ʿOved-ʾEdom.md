@@ -1,4 +1,4 @@
-# Nəthanʾél, fils de ʿOvéd ʾĔdōm
+# NəthanʾÉl, fils de ʿOvéd ʾĔdōm
 
 ## Prononciation
 
@@ -11,32 +11,32 @@
 
 ## Le **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) veut dire « **ʾÉl** a donné ». **ʾÉl** est le nom de Dieu au singulier.
+(*NəthanʾÉl* / נְתַנְאֵל) veut dire « **ʾÉl** a donné ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Donné, donné, donné
 
-Le deuxième, le quatrième et le cinquième fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] ont des noms qui parlent de ce qu'on reçoit. [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]] : « **YHWH** a fait un don ». [[Sakhar|Sākhāř]] : « salaire ». Et Nəthanʾél, le cinquième : « **ʾÉl** a donné » (*1 Chroniques* 26:4). La liste se ferme sur la raison de tant de fils : « *car **ʾĔlohīm** l'avait béni* » (*1 Chroniques* 26:5). Nəthanʾél est portier, comme toute la famille.
+Le deuxième, le quatrième et le cinquième fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] ont des noms qui parlent de ce qu'on reçoit. [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]] : « **YHWH** a fait un don ». [[Sakhar|Sākhāř]] : « salaire ». Et NəthanʾÉl, le cinquième : « **ʾÉl** a donné » (*1 Chroniques* 26:4). La liste se ferme sur la raison de tant de fils : « *car **ʾĔlohīm** l'avait béni* » (*1 Chroniques* 26:5). NəthanʾÉl est portier, comme toute la famille.
 
 ## Voir aussi
 
 Sa maison : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] son père.
 
-Ses frères : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] et [[Peʿulletay|Pəʿulləthay]].
+Ses frères : [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] et [[Peʿulletay|Pəʿulləthay]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél de Kana en Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la seconde famille de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, chef sous Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, fils de Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, fils de Yishay]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, frère de Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén de la famille de Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén à la trompette]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, musicien à la fête du mur]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, père du scribe Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la seconde famille de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, chef sous Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, fils de Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, fils de Yishay]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, frère de KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén de la famille de Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén à la trompette]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, musicien à la fête du mur]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, père du scribe ShəmaʿYāh]]
 
 ## D'où nous le savons
 
@@ -49,3 +49,5 @@ Dix autres personnes le portent.
 — · נְתַנְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5417 est le leur à toutes.
+
+Nature : personne

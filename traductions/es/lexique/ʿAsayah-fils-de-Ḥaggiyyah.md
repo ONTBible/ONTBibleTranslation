@@ -1,4 +1,4 @@
-# ʿĂsāyāh, hijo de Ḥaggiyyāh
+# ʿĂsāYāh, hijo de ḤaggiYYāh
 
 ## Pronunciación
 
@@ -10,26 +10,26 @@
 
 ## El **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
 
 ## Quizá un hombre del tiempo de Dāwid
 
-ʿĂsāyāh es el último de una lista de siete hombres de la familia de [[Merari|Məřāřī]], en la tribu de [[Lewi|Léwī]] (*1 Crónicas* 6:15 (6:30)). Su padre es [[Ḥaggiyyah|Ḥaggiyyāh]].
+ʿĂsāYāh es el último de una lista de siete hombres de la familia de [[Merari|Məřāřī]], en la tribu de [[Lewi|Léwī]] (*1 Crónicas* 6:15 (6:30)). Su padre es [[Ḥaggiyyah|ḤaggiYYāh]].
 
-Cuando [[Dawid|Dāwid]] hace subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]], el jefe de la familia de [[Merari|Məřāřī]] se llama justamente [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Lo acompañan doscientos veinte parientes (*1 Crónicas* 15:6). La lista se detiene quizá en él porque es el mismo hombre. El texto no lo dice.
+Cuando [[Dawid|Dāwid]] hace subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]], el jefe de la familia de [[Merari|Məřāřī]] se llama justamente [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]. Lo acompañan doscientos veinte parientes (*1 Crónicas* 15:6). La lista se detiene quizá en él porque es el mismo hombre. El texto no lo dice.
 
 ## Ver también
 
-Su casa: [[Ḥaggiyyah|Ḥaggiyyāh]], su padre.
+Su casa: [[Ḥaggiyyah|ḤaggiYYāh]], su padre.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh de la tribu de Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, el mayor de los Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, jefe de los hijos de Məřāřī]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, siervo de Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh de la tribu de Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, el mayor de los Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, jefe de los hijos de Məřāřī]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, siervo de YoʾshiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras cuatro personas lo llevan.
 — · עֲשָׂיָה
 
 Varias personas llevan este nombre; el número 6222 es el de todas ellas.
+
+Nature : personne

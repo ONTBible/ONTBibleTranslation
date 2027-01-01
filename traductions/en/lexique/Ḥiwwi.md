@@ -22,7 +22,7 @@ The text places them at [[Shekhem|Shəkhèm]], at [[Givʿon|Givʿōn]], and high
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] makes peace with them, and gives them a **bəřīth** (*Joshua* 9:15). Three days later, it is discovered that they live next door.
 
-And now? They lied. But an oath was sworn to them by **YHWH**, and ==the word holds==. They will live, as cutters of wood and carriers of water for the altar (9:27). *Joshua* 11:19 remembers it: no other city made peace with [[Yisraʾel|Yisřāʾél]].
+And now? They lied. But an oath was sworn to them by **YHWH**, and ==the word holds==. They will live, as cutters of wood and carriers of water for the altar (9:27). *Joshua* 11:19 remembers it: no other city made peace with [[Yisraʾel|YisřāʾÉl]].
 
 ## The other trick
 
@@ -49,3 +49,5 @@ One of their cities: [[Shekhem|Shəkhèm]].
 2340 · חִוִּי
 
 In the Hebrew text, this name always has the article, “the”: הַחִוִּי, in *Genesis* 10:17 for example. The form without the article, given here, is the one in the dictionary. No verse writes it that way.
+
+Nature : peuple

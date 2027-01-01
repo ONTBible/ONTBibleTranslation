@@ -25,3 +25,5 @@ Everything this young slave does goes well, and his master sees it. He entrusts 
 ## Source
 
 6318 · פּוֹטִיפַר
+
+Nature : personne

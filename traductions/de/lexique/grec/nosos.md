@@ -20,7 +20,7 @@ Mehrere Verse nennen daneben die bösen **řūaḥ** oder die *daimonia*, ohne s
 
 ### Die Krankheiten tragen
 
-*Matthäus* 8:17 zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Er hat unsere Schwächen genommen, und die* nosoi *hat er getragen*“. Das Hebräische von *Jesaja* 53:4 hat zwei Wörter, erst die Krankheit, dann den Schmerz, und getragen wird an zweiter Stelle der Schmerz. Das Zitat folgt dem Hebräischen also nicht Wort für Wort. Es folgt auch nicht der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wo er „unsere Verfehlungen“ trägt.
+*Matthäus* 8:17 zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Er hat unsere Schwächen genommen, und die* nosoi *hat er getragen*“. Das Hebräische von *Jesaja* 53:4 hat zwei Wörter, erst die Krankheit, dann den Schmerz, und getragen wird an zweiter Stelle der Schmerz. Das Zitat folgt dem Hebräischen also nicht Wort für Wort. Es folgt auch nicht der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wo er „unsere Verfehlungen“ trägt.
 
 In dieser ließen sich für *nosos* nur sieben Stellen vergleichen, und sie verteilen sich auf mehrere hebräische Wörter für Krankheit.
 

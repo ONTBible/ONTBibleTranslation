@@ -15,7 +15,7 @@
 
 ## “He and his daughters”
 
-Shallūm is the **sař**, the leader, of half the district of [[Yerushalayim|Yəřūshālayim]]. He repairs his part of the wall, and the verse adds: “*he and his daughters*” (*Nehemiah* 3:12). ==In the whole list of the builders, these are the only women spoken of.== Their names are not given. The leader of the other half of the district, [[Refayah-fils-de-Ḥur|Řəfāyāh]], works a little higher up. Elsewhere, “daughters” sometimes means the villages around a city, and some understand it that way. But here, the word follows a man's name.
+Shallūm is the **sař**, the leader, of half the district of [[Yerushalayim|Yəřūshālayim]]. He repairs his part of the wall, and the verse adds: “*he and his daughters*” (*Nehemiah* 3:12). ==In the whole list of the builders, these are the only women spoken of.== Their names are not given. The leader of the other half of the district, [[Refayah-fils-de-Ḥur|ŘəfāYāh]], works a little higher up. Elsewhere, “daughters” sometimes means the villages around a city, and some understand it that way. But here, the word follows a man's name.
 
 ## See also
 
@@ -27,15 +27,15 @@ Twelve other people bear it.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, son of Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, son of Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, gatekeeper married to a foreign woman]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, father of Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, father of MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm of the second family of Bānī]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, son of Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, son of Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, son of Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, son of Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, son of YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, son of Yāvésh]]
 
 ## How we know this
@@ -49,3 +49,5 @@ Twelve other people bear it.
 — · שַׁלּוּם
 
 Several people bear this name; the number 7967 belongs to all of them.
+
+Nature : personne

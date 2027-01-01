@@ -8,7 +8,7 @@
 
 ## What the word says
 
-The word is not Greek. It is Aramaic, *māmōnāʾ*, what you own, wealth. [[Mattityahu|Mattithyāhū]] and [[Loukas|Lūqās]] leave it as it is, with a Greek ending: (*mamōnas* / μαμωνᾶς).
+The word is not Greek. It is Aramaic, *māmōnāʾ*, what you own, wealth. [[Mattityahu|MattithYāhū]] and [[Loukas|Lūqās]] leave it as it is, with a Greek ending: (*mamōnas* / μαμωνᾶς).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts it in the place of a master: “*You cannot serve* **ʾĔlohīm** *and* mamōna” (*Matthew* 6:24). ==Money becomes someone you obey.== [[Loukas|Lūqās]] reports the same saying (*Luke* 16:13). “Mammon” has sometimes been made into the name of a god; the text does not say that any such god existed.
 

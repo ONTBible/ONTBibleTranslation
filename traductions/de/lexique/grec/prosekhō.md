@@ -20,7 +20,7 @@ An einem Fluss bei [[Filippoi]] öffnet der Herr den **lév** von [[Ludia]], „
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet dieses Verb für (*shāmař* / שָׁמַר | *prosekhō* / προσέχω), „hüten“, an 16 von 50 verglichenen Stellen. Das Hebräische sagt: „*Hüte dich*“, (*hishshāmèř ləkhā* / הִשָּׁמֶר לְךָ), „*damit du nicht vergisst*“ (*Deuteronomium* 4:9).
 
-Dieselbe Wendung kehrt auf Griechisch im Mund von [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] wieder, vor seinen zornigen Kollegen: „prosekhete *auf euch selbst*“ (*Apostelgeschichte* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verwendet sie gegen den Sauerteig der [[Farisaioi|Pəřūshīm]], nämlich die Heuchelei (*Lukas* 12:1).
+Dieselbe Wendung kehrt auf Griechisch im Mund von [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] wieder, vor seinen zornigen Kollegen: „prosekhete *auf euch selbst*“ (*Apostelgeschichte* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verwendet sie gegen den Sauerteig der [[Farisaioi|Pəřūshīm]], nämlich die Heuchelei (*Lukas* 12:1).
 
 ### Sich an etwas hängen
 

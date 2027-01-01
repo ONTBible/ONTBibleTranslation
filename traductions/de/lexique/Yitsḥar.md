@@ -33,3 +33,5 @@ Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéf�
 ## Source
 
 3328 · יִצְחַר
+
+Nature : personne

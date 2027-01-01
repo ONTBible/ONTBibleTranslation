@@ -13,7 +13,7 @@
 
 Des petits chiens mangent les miettes « hupokatō *de la table* » (*Marc* 7:28). Le mot (*hupokatō* / ὑποκάτω) réunit *hupo*, « sous », et *katō*, « en bas ». Il dit la même chose que *hupo* quand celui-ci veut dire « sous ». Aucun de ses onze emplois ne veut dire « par ».
 
-Les deux mots peuvent s'échanger. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a vu [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] « hupo *le figuier* » (*Jean* 1:48). Deux versets plus loin, c'est « hupokatō *du figuier* » (*Jean* 1:50).
+Les deux mots peuvent s'échanger. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a vu [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] « hupo *le figuier* » (*Jean* 1:48). Deux versets plus loin, c'est « hupokatō *du figuier* » (*Jean* 1:50).
 
 ### Sous les pieds
 

@@ -4,11 +4,11 @@
 
 Se conoce el nombre de su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], hija de [[Divri|Divřī]], de la tribu de [[Dan|Dān]]. Se sabe que su padre es un hombre de [[Mitsrayim|Mitsřayim]]. De él, el texto no da el nombre.
 
-El pueblo está en el desierto. Él sale en medio de los hijos de [[Yisraʾel|Yisřāʾél]] y se pelea en el campamento con un hombre de [[Yisraʾel|Yisřāʾél]] (*Levítico* 24:10). No se sabe sobre qué es la disputa.
+El pueblo está en el desierto. Él sale en medio de los hijos de [[Yisraʾel|YisřāʾÉl]] y se pelea en el campamento con un hombre de [[Yisraʾel|YisřāʾÉl]] (*Levítico* 24:10). No se sabe sobre qué es la disputa.
 
 ## El **Shém**
 
-En plena pelea, «*el hijo de la mujer de [[Yisraʾel|Yisřāʾél]] pronunció el **Shém** y lo maldijo*» (*Levítico* 24:11). El **Shém** es el nombre de **YHWH**. El versículo no repite sus palabras.
+En plena pelea, «*el hijo de la mujer de [[Yisraʾel|YisřāʾÉl]] pronunció el **Shém** y lo maldijo*» (*Levítico* 24:11). El **Shém** es el nombre de **YHWH**. El versículo no repite sus palabras.
 
 Lo llevan ante [[Mosheh|Moshèh]] y lo encierran. Nadie sabe qué hacer con él: se espera a que **YHWH** lo diga.
 
@@ -25,3 +25,5 @@ Lo sacan del campamento, y lo matan a pedradas (*Levítico* 24:23).
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

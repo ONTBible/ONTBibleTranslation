@@ -17,7 +17,7 @@
 
 ## The name explained
 
-[[Yoʾav-fils-de-Serayah|Yōʾāv]], son of [[Serayah-fils-de-Qenaz|Səřāyāh]], is called “*father of Gé Ḥăřāshīm, for they were craftsmen*” (*1 Chronicles* 4:14). The “father” of a place is probably the ancestor of the people who live there. ==A whole valley lives by the same trade, and the trade becomes its name.==
+[[Yoʾav-fils-de-Serayah|Yōʾāv]], son of [[Serayah-fils-de-Qenaz|SəřāYāh]], is called “*father of Gé Ḥăřāshīm, for they were craftsmen*” (*1 Chronicles* 4:14). The “father” of a place is probably the ancestor of the people who live there. ==A whole valley lives by the same trade, and the trade becomes its name.==
 
 Centuries later, people come back from [[Bavel|Bāvèl]]. Those of [[Binyamin|Binyāmin]] settle in their old villages. The last on the list is “[[Lod]] *and [[ʾOno|ʾŌnō]], the valley of the craftsmen*” (*Nehemiah* 11:35). [[Lod]] is in the plain, between [[Yerushalayim|Yəřūshālayim]] and the sea. The valley must be in that area.
 
@@ -34,3 +34,5 @@ The one who is called its father: [[Yoʾav-fils-de-Serayah|Yōʾāv]]. The neigh
 ## Source
 
 2798 · גֵּיא חֲרָשִׁים
+
+Nature : lieu

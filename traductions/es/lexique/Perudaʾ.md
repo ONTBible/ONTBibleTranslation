@@ -26,3 +26,5 @@ Después de los servidores del templo, la lista de la vuelta cuenta a «*los hij
 ## Source
 
 6514 · פְּרוּדָא
+
+Nature : personne

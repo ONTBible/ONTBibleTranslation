@@ -12,7 +12,7 @@
 
 Dos casas se tocan, y las separa un solo muro. Pertenece a los dos lados a la vez. Es el (*mesotoikhon* / μεσότοιχον): *mesos*, «en medio», y *toikhos*, «el muro». En español se dice «pared medianera».
 
-La carta a los Efesios lo usa para [[Yisraʾel|Yisřāʾél]] y los **gōyim**, los que estaban cerca y los que estaban lejos. El Ungido es «*el que de los dos hizo una sola cosa y deshizo el* mesotoikhon *de la cerca*» (*Efesios* 2:14). El mismo versículo nombra enseguida lo que cae: la hostilidad.
+La carta a los Efesios lo usa para [[Yisraʾel|YisřāʾÉl]] y los **gōyim**, los que estaban cerca y los que estaban lejos. El Ungido es «*el que de los dos hizo una sola cosa y deshizo el* mesotoikhon *de la cerca*» (*Efesios* 2:14). El mismo versículo nombra enseguida lo que cae: la hostilidad.
 
 ## Cómo lo sabemos
 

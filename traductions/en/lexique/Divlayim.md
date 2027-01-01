@@ -30,3 +30,5 @@ Daughter: [[Gomer-fille-de-Divlayim|Gomèř]].
 ## Source
 
 1691 · דִּבְלַיִם
+
+Nature : personne

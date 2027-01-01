@@ -22,7 +22,7 @@ La femme de [[Shomron|Shoməřōn]], au puits, attend l'Oint : « *quand il vie
 
 La Septante, la traduction grecque de la Bible hébraïque, prend ce verbe 145 fois sur 191 pour (*nāgad* / נָגַד | *anangellō* / ἀναγγέλλω), « dire, raconter ». Les deux verbes font le même travail : quelqu'un sait, et il met l'autre au courant.
 
-Dans le verset d'[[Yeshaʿyahu|Yəshaʿyāhū]] que cite *Romains* 15:21, « *ceux à qui rien n'a été* anēngelē *à son sujet verront* », l'hébreu a un autre verbe, *sāfař* (*Ésaïe* 52:15).
+Dans le verset d'[[Yeshaʿyahu|YəshaʿYāhū]] que cite *Romains* 15:21, « *ceux à qui rien n'a été* anēngelē *à son sujet verront* », l'hébreu a un autre verbe, *sāfař* (*Ésaïe* 52:15).
 
 ## D'où nous le savons
 

@@ -1,4 +1,4 @@
-# Řəfāyāh, son of Yishʿī
+# ŘəfāYāh, son of Yishʿī
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Řəfāyāh* / רְפָיָה). The name means “Yāh has healed”. *Yāh* is a short form of **YHWH**, and *řāfāʾ* means to heal.
+(*ŘəfāYāh* / רְפָיָה). The name means “Yāh has healed”. *Yāh* is a short form of **YHWH**, and *řāfāʾ* means to heal.
 
 ## Settled “to this day”
 
-Řəfāyāh is the third of the four brothers who command five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:42).
+ŘəfāYāh is the third of the four brothers who command five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:42).
 
 Theirs is not a simple raid. After defeating the people of [[ʿAmaleq|ʿĂmāléq]], they stay: “*they lived there to this day*” (*1 Chronicles* 4:43). “This day” is the day when these lines were written. So families of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] were still living in the mountain of [[Seʿir|Séʿīř]].
 
@@ -22,15 +22,15 @@ Theirs is not a simple raid. After defeating the people of [[ʿAmaleq|ʿĂmālé
 
 House: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], the father.
 
-Brothers: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Brothers: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendant of Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, son of Tōlāʿ]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, son of Ḥūř]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendant of Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, son of Tōlāʿ]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, son of Ḥūř]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Three other people bear it.
 — · רְפָיָה
 
 Several people bear this name; the number 7509 belongs to all of them.
+
+Nature : personne

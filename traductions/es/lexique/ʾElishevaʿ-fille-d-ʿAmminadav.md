@@ -26,7 +26,7 @@ No tiene ==más que un versículo== en todo el texto hebreo (*Éxodo* 6:23). Per
 
 ## Otra mujer de kohén, y el mismo nombre
 
-El mismo **shém** reaparece en las Bəsōřōth, y reaparece ==en una de sus hijas==. *Lucas* 1:5 presenta a la mujer de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén**, como una mujer que es ella misma «*de las hijas de [[ʾAharon|ʾAhăřon]]*» — y se llama ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==La primera mujer de **kohén** y la madre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] llevan el mismo nombre==, y la segunda desciende de la primera. También en griego es un solo nombre: la Septuaginta escribe *Elisabeth* para la primera, y [[Loukas|Lūqās]] *Elisabet* para la segunda.
+El mismo **shém** reaparece en las Bəsōřōth, y reaparece ==en una de sus hijas==. *Lucas* 1:5 presenta a la mujer de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], un **kohén**, como una mujer que es ella misma «*de las hijas de [[ʾAharon|ʾAhăřon]]*» — y se llama ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==La primera mujer de **kohén** y la madre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] llevan el mismo nombre==, y la segunda desciende de la primera. También en griego es un solo nombre: la Septuaginta escribe *Elisabeth* para la primera, y [[Loukas|Lūqās]] *Elisabet* para la segunda.
 
 Entre las dos, *2 Reyes* 11:2 nombra a [[Yehoshevaʿ|Yəhōshèvaʿ]] — ==**YHWH** es juramento== —, y *2 Crónicas* 22:11, que escribe su nombre [[Yehoshevaʿ|Yəhōshavʿath]], la llama mujer de otro **kohén**, [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]. Es ella quien esconde al niño [[Yoʾash|Yōʾāsh]] cuando se masacra a la descendencia real. ==Otra vez una mujer de **kohén**, y otra vez un niño al que ella guarda.== El texto no une a estas mujeres; les da nombres cercanos.
 
@@ -55,3 +55,5 @@ Otra persona lo lleva.
 — · אֱלִישֶׁבַע
 
 Varias personas llevan este nombre; el número 472 es el de todas ellas.
+
+Nature : personne

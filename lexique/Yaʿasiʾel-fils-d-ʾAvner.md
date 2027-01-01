@@ -1,4 +1,4 @@
-# Yaʿăsīʾél, fils d'ʾAvnéř
+# YaʿăsīʾÉl, fils d'ʾAvnéř
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) réunit le verbe *ʿāsāh*, faire, et **ʾÉl**, Dieu : « Dieu fait ».
+(*YaʿăsīʾÉl* / יַעֲשִׂיאֵל) réunit le verbe *ʿāsāh*, faire, et **ʾÉl**, Dieu : « Dieu fait ».
 
 ## Le fils de l'ancien ennemi ?
 
-Yaʿăsīʾél, « *fils d'[[ʾAvner|ʾAvnéř]]* », est le chef de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 27:21). On pense aussitôt au grand [[ʾAvner|ʾAvnéř]]. Il était de cette tribu, et il commandait l'armée de [[Shaʾul-fils-de-Qish|Shāʾūl]] contre [[Dawid|Dāwid]]. Il a fini par faire la paix avec lui, puis [[Yoʾav|Yōʾāv]] l'a tué. Si c'est bien son père, [[Dawid|Dāwid]] a donné une charge au fils de son ancien adversaire. Le verset ne le précise pas.
+YaʿăsīʾÉl, « *fils d'[[ʾAvner|ʾAvnéř]]* », est le chef de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 27:21). On pense aussitôt au grand [[ʾAvner|ʾAvnéř]]. Il était de cette tribu, et il commandait l'armée de [[Shaʾul-fils-de-Qish|Shāʾūl]] contre [[Dawid|Dāwid]]. Il a fini par faire la paix avec lui, puis [[Yoʾav|Yōʾāv]] l'a tué. Si c'est bien son père, [[Dawid|Dāwid]] a donné une charge au fils de son ancien adversaire. Le verset ne le précise pas.
 
 ## Voir aussi
 
@@ -24,7 +24,7 @@ Sa maison : [[ʾAvner|ʾAvnéř]] son père.
 
 Une autre personne le porte.
 
-- [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél, le Mətsovāyāh]]
+- [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl, le Mətsovāyāh]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · יַעֲשִׂיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3300 est le leur à toutes.
+
+Nature : personne

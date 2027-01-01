@@ -1,4 +1,4 @@
-# Ḥănanyāhū, sař of ʿUzziyyāhū
+# ḤănanYāhū, sař of ʿUzziYYāhū
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Ḥănanyāhū* / חֲנַנְיָהוּ) means “**YHWH** has shown his favor”.
+(*ḤănanYāhū* / חֲנַנְיָהוּ) means “**YHWH** has shown his favor”.
 
 ## Above the scribe and the officer
 
-The army of [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]], is well organized. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] counts the men, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] is their officer. Both work under the direction of Ḥănanyāhū, “*one of the **sāřīm** of the **mèlèkh***”, one of his high commanders (*2 Chronicles* 26:11).
+The army of [[ʿUzziyyahu|ʿUzziYYāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]], is well organized. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl]] counts the men, [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū]] is their officer. Both work under the direction of ḤănanYāhū, “*one of the **sāřīm** of the **mèlèkh***”, one of his high commanders (*2 Chronicles* 26:11).
 
 The army numbers 307,500 men. The **mèlèkh** supplies them with shields, spears, helmets, coats of armor, bows and stones for slings (*2 Chronicles* 26:13-14).
 
@@ -23,7 +23,7 @@ The army numbers 307,500 men. The **mèlèkh** supplies them with shields, spear
 
 One other person bears it.
 
-- [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū, father of Tsidqiyyāhū]]
+- [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū, father of TsidqiYYāhū]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · חֲנַנְיָהוּ
 
 Several people bear this name; the number 2608 belongs to all of them.
+
+Nature : personne

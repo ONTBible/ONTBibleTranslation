@@ -55,7 +55,7 @@ Until then, he had been looking at one thing after another. ==It took this littl
 
 ## Formes
 
-kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz
 
 ## Source
 

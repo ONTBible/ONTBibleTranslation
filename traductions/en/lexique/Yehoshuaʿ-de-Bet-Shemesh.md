@@ -39,3 +39,5 @@ Two other people bear it.
 — · יְהוֹשֻׁעַ
 
 Several people bear this name; the number 3091 belongs to all of them.
+
+Nature : personne

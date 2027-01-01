@@ -30,3 +30,5 @@ La tribu que la recibe: [[Gad-fils-de-Yaʿaqov|Gād]]. Las ciudades del mismo ve
 ## Source
 
 993 · בְּטֹנִים
+
+Nature : lieu

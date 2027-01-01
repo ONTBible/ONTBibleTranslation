@@ -30,3 +30,5 @@
 ## Source
 
 3457 · יִשְׁמָא
+
+Nature : personne

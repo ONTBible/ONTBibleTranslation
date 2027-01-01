@@ -35,3 +35,5 @@
 ## Source
 
 8339 · שֵׁשְׁבַּצַּר
+
+Nature : personne

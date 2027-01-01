@@ -19,7 +19,7 @@
 
 ## あわせて読む
 
-姉妹：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（ホーディッヤー）。
+姉妹：[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（ホーディッヤー）。
 
 ## どうして分かるのか
 
@@ -29,3 +29,5 @@
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

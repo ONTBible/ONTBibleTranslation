@@ -19,7 +19,7 @@ Auch ein **shālōm** kann zurückkommen. Wenn das Haus seiner nicht wert ist, �
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht im Hebräischen an 230 von 284 Stellen (*shūv* / שׁוּב | *epistrefō* / ἐπιστρέφω), „zurückkehren“. Es ist die Wurzel der **təshūvāh**, der Umkehr. Wenn *Markus* 4:12 den Vers *Jesaja* 6:10 aufgreift, „*damit sie nicht* epistrepsōsin“, dann steht im Hebräischen dieses Verb.
 
-==Wer zurückkehrt, muss fortgegangen sein.== So kündigt der **malʾākh** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] an: „*Viele der Söhne von* [[Yisraʾel|Yisřāʾél]] epistrepsei *er zum Herrn, ihrem* **ʾĔlohīm**“ (*Lukas* 1:16).
+==Wer zurückkehrt, muss fortgegangen sein.== So kündigt der **malʾākh** [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] an: „*Viele der Söhne von* [[Yisraʾel|YisřāʾÉl]] epistrepsei *er zum Herrn, ihrem* **ʾĔlohīm**“ (*Lukas* 1:16).
 
 ### Die Richtung muss man dazusagen
 

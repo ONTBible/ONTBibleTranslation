@@ -1,4 +1,4 @@
-# Yaʾăzanyāh, son of Yiřməyāhū the Řékhāvī
+# YaʾăzanYāh, son of YiřməYāhū the Řékhāvī
 
 ## Pronunciation
 
@@ -10,23 +10,23 @@
 
 ## The **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה) means “Yāh listens”. We hear in it the word *ʾozèn*, “ear”. *Yāh* is a short form of **YHWH**.
+(*YaʾăzanYāh* / יַאֲזַנְיָה) means “Yāh listens”. We hear in it the word *ʾozèn*, “ear”. *Yāh* is a short form of **YHWH**.
 
 ## Full cups in front of him
 
-Yaʾăzanyāh is one of the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], a clan that lives in tents and drinks no wine. The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] takes him with his brothers and his sons into a room of the house of **YHWH**. He sets full jugs and cups in front of them: “*Drink wine*” (*Jeremiah* 35:5).
+YaʾăzanYāh is one of the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], a clan that lives in tents and drinks no wine. The **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] takes him with his brothers and his sons into a room of the house of **YHWH**. He sets full jugs and cups in front of them: “*Drink wine*” (*Jeremiah* 35:5).
 
-They refuse. Their ancestor [[Yehonadav|Yōnādāv]] forbade it, and they have obeyed him for generations. [[Yirmeyahu|Yiřməyāhū]] holds them up as an example to the whole city. ==They listen to a man long dead, and [[Yehudah|Yəhūdāh]] does not listen to **YHWH**.==
+They refuse. Their ancestor [[Yehonadav|Yōnādāv]] forbade it, and they have obeyed him for generations. [[Yirmeyahu|YiřməYāhū]] holds them up as an example to the whole city. ==They listen to a man long dead, and [[Yehudah|Yəhūdāh]] does not listen to **YHWH**.==
 
 ## See also
 
-House: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]], the father.
+House: [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]], the father.
 
 ## The same name
 
 One other person bears it.
 
-- [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh, son of ʿAzzuř]]
+- [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh, son of ʿAzzuř]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · יַאֲזַנְיָה
 
 Several people bear this name; the number 2970 belongs to all of them.
+
+Nature : personne

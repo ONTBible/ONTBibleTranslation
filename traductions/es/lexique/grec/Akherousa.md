@@ -13,7 +13,7 @@
 
 Es el nombre de un lago, (*Akherousa* / Ἀχέρουσα). [[ʾadam|ʾĀdām]] acaba de morir. Los **malʾākhīm** gritan que **ʾĔlohīm** ha tenido piedad de él. Entonces uno de los *Serafim* de seis alas «*se llevó a* [[ʾadam|ʾĀdām]] *al lago* Akherousa *y lo lavó delante de* **ʾĔlohīm**» (*Apocalipsis de Moisés*, capítulo 37).
 
-[[ʾadam|ʾĀdām]] queda tendido tres horas. Luego el Dueño de todas las cosas extiende las manos, lo levanta y se lo confía a [[Mikhaʾel|Mīkhāʾél]], para que lo lleve al Jardín.
+[[ʾadam|ʾĀdām]] queda tendido tres horas. Luego el Dueño de todas las cosas extiende las manos, lo levanta y se lo confía a [[Mikhaʾel|MīkhāʾÉl]], para que lo lleve al Jardín.
 
 El relato no dice ni dónde está ese lago ni de dónde viene su nombre.
 

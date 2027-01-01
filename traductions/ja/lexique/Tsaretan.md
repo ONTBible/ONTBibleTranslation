@@ -44,3 +44,5 @@
 ## Source
 
 6891 · צָרְתָן
+
+Nature : lieu

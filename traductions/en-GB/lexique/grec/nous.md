@@ -21,7 +21,7 @@ To have (*nous* / νοῦς), for a Greek, is to have good sense. To have it “
 
 ### Under the Greek, a **řūaḥ**
 
-“*Who has known the* nous *of* **YHWH**?” he asks, quoting [[Yeshaʿyahu|Yəshaʿyāhū]] (*1 Corinthians* 2:16). The Hebrew of *Isaiah* 40:13 asks who has measured the **Řūaḥ** of **YHWH**. It was the Septuagint, the Greek translation of the Hebrew Bible, that used *nous* there.
+“*Who has known the* nous *of* **YHWH**?” he asks, quoting [[Yeshaʿyahu|YəshaʿYāhū]] (*1 Corinthians* 2:16). The Hebrew of *Isaiah* 40:13 asks who has measured the **Řūaḥ** of **YHWH**. It was the Septuagint, the Greek translation of the Hebrew Bible, that used *nous* there.
 
 In fact it does not use this word much. Out of eight uses compared, four stand for the **lév**, the place where Hebrew puts decision. That is too few to make a rule of it.
 

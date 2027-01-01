@@ -25,7 +25,7 @@
 
 另有两个人也叫这个名字。
 
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（海¯舒姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum（海¯舒姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum（海¯舒姆），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
 
 ## 我们从哪里知道
@@ -40,3 +40,5 @@
 — · חָשֻׁם
 
 叫这个名字的不止一个人；编号 2828 是他们共用的。
+
+Nature : personne

@@ -18,7 +18,7 @@ Mit *mē*, „nicht“, bedeutet es „wenn nicht“, „außer“. Schreiber em
 
 ### Fragen
 
-*Ei* leitet auch eine berichtete Frage ein, wie unser „ob“: „sehen, ob“, „fragen, ob“. Man findet es aber auch am Anfang einer direkten Frage, wo das Deutsche nichts setzen würde. Die Jünger fragen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Herr,* ei *stellst du in dieser Zeit die Königsherrschaft für* [[Yisraʾel|Yisřāʾél]] *wieder her?*“ (*Apostelgeschichte* 1:6).
+*Ei* leitet auch eine berichtete Frage ein, wie unser „ob“: „sehen, ob“, „fragen, ob“. Man findet es aber auch am Anfang einer direkten Frage, wo das Deutsche nichts setzen würde. Die Jünger fragen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Herr,* ei *stellst du in dieser Zeit die Königsherrschaft für* [[Yisraʾel|YisřāʾÉl]] *wieder her?*“ (*Apostelgeschichte* 1:6).
 
 Das Hebräische hat ein kleines Zeichen, um eine Frage zu eröffnen, *hă*, das am ersten Wort klebt. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *ei* es 155-mal wieder, bei 483 verglichenen Stellen. ==Hinter diesem seltsamen „ob“ kann man eine hebräische Frage hören.==
 

@@ -1,4 +1,4 @@
-# Shèlèmyāh, padre de Yəhūkhal
+# ShèlèmYāh, padre de Yəhūkhal
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) asocia *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. No se está seguro del sentido exacto.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) asocia *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. No se está seguro del sentido exacto.
 
-## Su hijo ante Yiřməyāhū
+## Su hijo ante YiřməYāhū
 
-Shèlèmyāh tiene un hijo al servicio del **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]: [[Yehukhal|Yəhūkhal]]. Primero envían a ese hijo a pedirle a [[Yirmeyahu|Yiřməyāhū]] que ore por la ciudad (*Jeremías* 37:3). Reaparece después entre los que quieren hacerlo morir (*Jeremías* 38:1).
+ShèlèmYāh tiene un hijo al servicio del **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]: [[Yehukhal|Yəhūkhal]]. Primero envían a ese hijo a pedirle a [[Yirmeyahu|YiřməYāhū]] que ore por la ciudad (*Jeremías* 37:3). Reaparece después entre los que quieren hacerlo morir (*Jeremías* 38:1).
 
-En el capítulo 37, el oficial que detiene a [[Yirmeyahu|Yiřməyāhū]] es también hijo de un [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. Ese otro [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] es presentado como hijo de [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], y el texto no dice que sea el mismo hombre.
+En el capítulo 37, el oficial que detiene a [[Yirmeyahu|YiřməYāhū]] es también hijo de un [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]]. Ese otro [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]] es presentado como hijo de [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]], y el texto no dice que sea el mismo hombre.
 
 ## Ver también
 
@@ -26,10 +26,10 @@ Su hijo: [[Yehukhal|Yəhūkhal]].
 
 Otras cuatro personas lo llevan.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh de la segunda familia de Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, hijo de Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, el kohén guardián de los almacenes]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, padre de Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh de la segunda familia de Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, hijo de ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, el kohén guardián de los almacenes]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, padre de ḤănanYāh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras cuatro personas lo llevan.
 — · שֶׁלֶמְיָה
 
 Varias personas llevan este nombre; el número 8018 es el de todas ellas.
+
+Nature : personne

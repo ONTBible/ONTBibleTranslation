@@ -12,7 +12,7 @@ Le berger a retrouvé sa bête perdue. « *L'ayant trouvée, il la met sur ses*
 
 C'est là qu'on porte. L'autre emploi le montre aussi : des scribes et des [[Farisaioi|Pəřūshīm]] lient de lourds fardeaux « *et les posent sur les* ōmous *des hommes, mais eux-mêmes ne veulent pas les remuer du doigt* » (*Matthieu* 23:4).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord pour (*kāthéf* / כָּתֵף | *ōmos* / ὦμος), « épaule » : 14 fois sur 22 emplois comparés. En *Exode* 28:12, [[ʾAharon|ʾAhăřon]] doit porter devant **YHWH**, sur ses deux épaules, deux pierres avec les noms des fils de [[Yisraʾel|Yisřāʾél]].
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord pour (*kāthéf* / כָּתֵף | *ōmos* / ὦμος), « épaule » : 14 fois sur 22 emplois comparés. En *Exode* 28:12, [[ʾAharon|ʾAhăřon]] doit porter devant **YHWH**, sur ses deux épaules, deux pierres avec les noms des fils de [[Yisraʾel|YisřāʾÉl]].
 
 ## D'où nous le savons
 

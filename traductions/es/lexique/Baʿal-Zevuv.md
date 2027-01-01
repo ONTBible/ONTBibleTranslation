@@ -22,9 +22,9 @@ El texto no dice cuál de las dos entiende. En la misma [[ʿEqron|ʿÈqřōn]] s
 
 ## Lo que el texto hace con él
 
-[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], rey de [[Yisřāʾél]], se ha caído por la celosía de su habitación alta, en [[Shomron|Shoməřōn]]. Está enfermo. Envía mensajeros: vayan a consultar a Baʿal Zəvūv, el **ʾĕlohīm** de [[ʿÈqřōn]], para saber si sobreviviré a este mal (*2 Reyes* 1:2). [[ʿÈqřōn]] es una ciudad de los [[Pelishtim|Pəlishtīm]], hacia el mediodía-occidente, en la llanura costera. El rey de un pueblo que tiene a **YHWH** manda preguntar al dios de otro pueblo.
+[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], rey de [[YisřāʾÉl]], se ha caído por la celosía de su habitación alta, en [[Shomron|Shoməřōn]]. Está enfermo. Envía mensajeros: vayan a consultar a Baʿal Zəvūv, el **ʾĕlohīm** de [[ʿÈqřōn]], para saber si sobreviviré a este mal (*2 Reyes* 1:2). [[ʿÈqřōn]] es una ciudad de los [[Pelishtim|Pəlishtīm]], hacia el mediodía-occidente, en la llanura costera. El rey de un pueblo que tiene a **YHWH** manda preguntar al dios de otro pueblo.
 
-Un **malʾākh** de **YHWH** envía a [[ʾÉliyyāhū]] al encuentro de los mensajeros, con una pregunta que vuelve tres veces en el capítulo: ==«¿Es porque no hay **ʾĔlohīm** en [[Yisřāʾél]] por lo que van a consultar a Baʿal Zəvūv, el **ʾĕlohīm** de [[ʿÈqřōn]]?»== (1:3, 6, 16). El reproche no recae sobre el deseo de sanar. Recae sobre ==la dirección==: a quién se pregunta. Y el veredicto cae sobre esa elección — el rey no bajará de la cama a la que subió (1:4). Muere (1:17).
+Un **malʾākh** de **YHWH** envía a [[ʾÉliYYāhū]] al encuentro de los mensajeros, con una pregunta que vuelve tres veces en el capítulo: ==«¿Es porque no hay **ʾĔlohīm** en [[YisřāʾÉl]] por lo que van a consultar a Baʿal Zəvūv, el **ʾĕlohīm** de [[ʿÈqřōn]]?»== (1:3, 6, 16). El reproche no recae sobre el deseo de sanar. Recae sobre ==la dirección==: a quién se pregunta. Y el veredicto cae sobre esa elección — el rey no bajará de la cama a la que subió (1:4). Muere (1:17).
 
 Una cosa más, que el texto no subraya. Los mensajeros describen al hombre que los detuvo: *ʾīsh baʿal séʿāř* (אִישׁ בַּעַל שֵׂעָר), ==un hombre señor de pelo== — un hombre velludo, o vestido con una piel de pelo: el hebreo permite las dos cosas —, con un cinturón de cuero en la cintura (1:8). El capítulo emplea *baʿal* cuatro veces para el dios, y una vez para este **nāvīʾ** a quien el rey reconoce enseguida. Se puede oír ahí un juego; el texto no lo dice.
 
@@ -45,3 +45,5 @@ El título solo: [[Baʿal]].
 ## Source
 
 1176 · בַּעַל זְבוּב
+
+Nature : dieu

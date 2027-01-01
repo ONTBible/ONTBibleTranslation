@@ -18,7 +18,7 @@ Among the Greeks, to be “in the number” was also to have a rank. Cowards, sa
 
 ### The sand of the sea
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός) almost everywhere: 111 of the 125 uses compared. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Even if the number of the sons* of [[Yisraʾel|Yisřāʾél]] *were like the sand of the sea, it is the remnant that will be saved*” (*Romans* 9:27). The beginning is closer to *Hosea* 2:1 (1:10), where the Hebrew does have *mispāř*, for sand that can be neither measured nor counted.
+In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός) almost everywhere: 111 of the 125 uses compared. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Even if the number of the sons* of [[Yisraʾel|YisřāʾÉl]] *were like the sand of the sea, it is the remnant that will be saved*” (*Romans* 9:27). The beginning is closer to *Hosea* 2:1 (1:10), where the Hebrew does have *mispāř*, for sand that can be neither measured nor counted.
 
 ### A number to work out
 

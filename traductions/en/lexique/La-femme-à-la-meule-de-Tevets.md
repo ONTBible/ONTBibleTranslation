@@ -10,7 +10,7 @@ All the inhabitants, men and women, shut themselves in the strong tower and go u
 
 “*A woman threw a millstone on the head of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] and crushed his skull*” (*Judges* 9:53). It is the upper stone, the one that is turned on the other to grind the grain. Grinding was everyday work in the houses. The text does not explain how the stone came to be up there.
 
-He is not yet dead. He quickly calls the boy who carries his weapons: “*Draw your sword and kill me, so that no one will say of me: a woman killed him*” (*Judges* 9:54). The boy obeys. The men of [[Yisraʾel|Yisřāʾél]] go home.
+He is not yet dead. He quickly calls the boy who carries his weapons: “*Draw your sword and kill me, so that no one will say of me: a woman killed him*” (*Judges* 9:54). The boy obeys. The men of [[Yisraʾel|YisřāʾÉl]] go home.
 
 ## People say it all the same
 
@@ -23,3 +23,5 @@ Generations later, a commander cites this death to recall that you must not go n
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

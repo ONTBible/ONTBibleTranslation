@@ -24,3 +24,5 @@ The [[Netinim|nəthīnīm]], the servants “given” to the Temple, are counted
 ## Source
 
 2412 · חֲטִיפָא
+
+Nature : personne

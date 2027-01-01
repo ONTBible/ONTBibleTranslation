@@ -14,7 +14,7 @@
 
 ## 十一个兄弟里的第二个
 
-[[Shashaq|Shāshāq]]（沙¯沙¯刻）有十一个儿子。ʿÉvèř（蔼苇尔）写在 [[Yishpan|Yishpān]]（易什帕¯恩）和 [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）中间（*历代志上* 8:22）。
+[[Shashaq|Shāshāq]]（沙¯沙¯刻）有十一个儿子。ʿÉvèř（蔼苇尔）写在 [[Yishpan|Yishpān]]（易什帕¯恩）和 [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）中间（*历代志上* 8:22）。
 
 同在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，[[ʿEver-fils-d-ʾElpaʿal|ʾÈlpaʿal（艾勒帕亚勒）的一个儿子]]也叫 [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔；*历代志上* 8:12）。最早叫这个名字的人，比 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）还早得多：他是 [[Noaḥ]]（诺娅合）的儿子 [[ʿEver|Shém（谢姆）的后代]]（*创世记* 10:21）。
 
@@ -22,7 +22,7 @@
 
 家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
+兄弟：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|YifdəYāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒）。
 
 ## 同名的人
 
@@ -44,3 +44,5 @@
 — · עֵבֶר
 
 叫这个名字的不止一个人；编号 5677 是他们共用的。
+
+Nature : personne

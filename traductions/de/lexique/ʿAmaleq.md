@@ -19,15 +19,15 @@ Er ist der Enkel von [[ʿÉsāw]]. Sein Vater ist [[ʾElifaz-fils-de-ʿEsaw|ʾĔ
 
 ## Das Volk, beim ersten Schritt aus Mitsřayim
 
-Die Söhne von [[Yisřāʾél]] haben gerade das Meer durchquert und lagern in [[Refidim|Řəfīdīm]], in der Wüste. „*Und ʿĂmāléq kam und kämpfte gegen [[Yisřāʾél]]*“ (*Exodus* 17:8).
+Die Söhne von [[YisřāʾÉl]] haben gerade das Meer durchquert und lagern in [[Refidim|Řəfīdīm]], in der Wüste. „*Und ʿĂmāléq kam und kämpfte gegen [[YisřāʾÉl]]*“ (*Exodus* 17:8).
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geht hinunter, um zu kämpfen; [[Moshèh]] steigt auf den Hügel, den Stab von **ʾĔlohīm** in der Hand. „*Wenn [[Moshèh]] die Hand hob, siegte [[Yisřāʾél]]; wenn er sie ruhen ließ, siegte ʿĂmāléq*“ (17:11). Das Verb ist **gāvař**. Seine Hände werden schwer; [[ʾAhăřon]] und [[Ḥur-de-Yehudah|Ḥūř]] stützen sie, jeder auf einer Seite, bis zum Sonnenuntergang.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geht hinunter, um zu kämpfen; [[Moshèh]] steigt auf den Hügel, den Stab von **ʾĔlohīm** in der Hand. „*Wenn [[Moshèh]] die Hand hob, siegte [[YisřāʾÉl]]; wenn er sie ruhen ließ, siegte ʿĂmāléq*“ (17:11). Das Verb ist **gāvař**. Seine Hände werden schwer; [[ʾAhăřon]] und [[Ḥur-de-Yehudah|Ḥūř]] stützen sie, jeder auf einer Seite, bis zum Sonnenuntergang.
 
 Dann lässt **YHWH** in ein Buch schreiben, zur Erinnerung: „*Auslöschen, ich werde auslöschen unter den **shāmayim** das Andenken an ʿĂmāléq*“ (17:14). [[Moshèh]] baut einen Altar (*mizbéaḥ*).
 
 Und er sagt einen schwierigen Satz: *kī-yād ʿal-kés Yāh* — ==eine Hand auf dem *kés* von *Yāh*== (17:16). *Kés* steht nur hier. Gewöhnlich erkennt man darin *kissēʾ*, den Thron, ohne seinen letzten Buchstaben. Rashi schließt daraus, dass **YHWH** schwört, die Hand auf seinem Thron, und dass weder der Thron noch der Name vollständig sein werden, solange der Name von ʿĂmāléq nicht ausgelöscht ist.
 
-Andere lesen *nés*, das Feldzeichen: Die beiden Anfangsbuchstaben, *k* und *n*, ähneln einander im Hebräischen, und [[Moshèh]] hat gerade seinen Altar „**YHWH** *ist mein Feldzeichen*“ genannt (17:15). Die Hand wäre dann die von [[Yisřāʾél]].
+Andere lesen *nés*, das Feldzeichen: Die beiden Anfangsbuchstaben, *k* und *n*, ähneln einander im Hebräischen, und [[Moshèh]] hat gerade seinen Altar „**YHWH** *ist mein Feldzeichen*“ genannt (17:15). Die Hand wäre dann die von [[YisřāʾÉl]].
 
 ## Sich daran erinnern, auszulöschen
 
@@ -39,7 +39,7 @@ Und das Gebot schließt mit zwei Befehlen, die einander zu widersprechen scheine
 
 [[Bilʿām]] sieht von der Höhe eines Hügels ʿĂmāléq und sagt: „*Der erste der **gōyim** ist ʿĂmāléq; und sein Ende, bis zum Untergang*“ (*Numeri* 24:20). *Řéʾshīth* und *ʾaḥăřīth*: der Anfang und das Ende in einem einzigen Vers.
 
-Der erste König, [[Shaʾul-fils-de-Qish|Shāʾūl]], Sohn von [[Qīsh]], bekommt den Befehl, ʿĂmāléq der Vernichtung zu weihen. Er verschont den König [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] und das Beste der Herde (*1. Samuel* 15:9) — und [[Shemuʾel|Shəmūʾél]] kündigt ihm an, dass ihm das Königtum genommen wird.
+Der erste König, [[Shaʾul-fils-de-Qish|Shāʾūl]], Sohn von [[Qīsh]], bekommt den Befehl, ʿĂmāléq der Vernichtung zu weihen. Er verschont den König [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] und das Beste der Herde (*1. Samuel* 15:9) — und [[Shemuʾel|ShəmūʾÉl]] kündigt ihm an, dass ihm das Königtum genommen wird.
 
 Jahrhunderte später heißt am Hof von [[Paras|Pāřas]] der Feind der Söhne von [[Yehudah|Yəhūdāh]] [[Hāmān]], „*der ʾĂgāgī*“ (*Ester* 3:1); und der, der ihm die Stirn bietet, [[Mordekhai|Mořdŏkhay]], stammt von [[Qīsh]] ab (*Ester* 2:5). ==Das Buch spricht den Namen von ʿĂmāléq nicht aus.== Es stellt nur den Namen von [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] und das Haus von [[Qīsh]] einander gegenüber. Die alten Leser haben die Verbindung hergestellt: Im ersten Jahrhundert schreibt Josephus, dass [[Hāmān]] ==von Geburt Amalekiter== war.
 
@@ -49,7 +49,7 @@ Das Volk in *Genesis* 14 — [[ʿĂmāléqīm]], der Name, der vor dem Mann anko
 
 Das Haus: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], sein Vater, [[ʿÉsāw]], sein Großvater, [[ʾĔdōm]], wo er Oberhaupt ist.
 
-Die, die gegen ihn stehen: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] und [[Ḥur-de-Yehudah|Ḥūř]]; später [[Shemuʾel|Shəmūʾél]], und [[Mordekhai|Mořdŏkhay]] gegen [[Hāmān]].
+Die, die gegen ihn stehen: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] und [[Ḥur-de-Yehudah|Ḥūř]]; später [[Shemuʾel|ShəmūʾÉl]], und [[Mordekhai|Mořdŏkhay]] gegen [[Hāmān]].
 
 ## Woher wir das wissen
 
@@ -61,3 +61,5 @@ Die, die gegen ihn stehen: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]],
 ## Source
 
 6002 · עֲמָלֵק
+
+Nature : personne · peuple

@@ -27,3 +27,5 @@
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

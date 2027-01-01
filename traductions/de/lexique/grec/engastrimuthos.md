@@ -30,7 +30,7 @@ Der **nāvīʾ** lässt die Stimme des *ʾōv* hören: „*Deine Stimme wird, au
 
 ### Was die Sprache offenlässt
 
-Im hebräischen Text ist der *ʾōv* nie ganz dasselbe. Er ist in jemandem: „*ein* **ʾīsh** *oder eine* **ʾishshāh**, *wenn in ihnen ein* ʾōv *ist*“ (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Levitikus* 20:27. Er ist das, was man befragt: „*wer einen* ʾōv *befragt*“, *Deuteronomium* 18:11. Er ist die Stimme selbst, bei *Yəshaʿyāhū*.
+Im hebräischen Text ist der *ʾōv* nie ganz dasselbe. Er ist in jemandem: „*ein* **ʾīsh** *oder eine* **ʾishshāh**, *wenn in ihnen ein* ʾōv *ist*“ (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Levitikus* 20:27. Er ist das, was man befragt: „*wer einen* ʾōv *befragt*“, *Deuteronomium* 18:11. Er ist die Stimme selbst, bei *YəshaʿYāhū*.
 
 ==Das Wort schwankt zwischen dem Geist, dem Menschen und dem, was man da tut==, und der Text legt es auf keines der drei fest. Das Griechische dagegen neigt fast immer zum Menschen und zu der Art, wie seine Stimme herauskommt. Einmal aber gerät auch das griechische Wort ins Rutschen: „*Wahrsage mir durch den* engastrimuthos“, sagt Shāʾūl zu der Frau (*1. Samuel* 28:8), und dort meint das Wort das, was in ihr spricht.
 

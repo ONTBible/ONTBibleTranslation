@@ -13,13 +13,13 @@
 
 ## The city of the last king
 
-Pāʿū is in [[ʾEdom|ʾĔdōm]], the land south and east of the Dead Sea. Eight kings follow one another there, and the throne never passes from father to son. The list gives the city of several of them. The last, [[Hadad-mari-de-Mehetavʾel|Hădad]], is at Pāʿū. *Genesis* writes his name [[Hadad-mari-de-Mehetavʾel|Hădař]], with a different letter at the end. The text also names his **ʾishshāh**, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]] (*Genesis* 36:39).
+Pāʿū is in [[ʾEdom|ʾĔdōm]], the land south and east of the Dead Sea. Eight kings follow one another there, and the throne never passes from father to son. The list gives the city of several of them. The last, [[Hadad-mari-de-Mehetavʾel|Hădad]], is at Pāʿū. *Genesis* writes his name [[Hadad-mari-de-Mehetavʾel|Hădař]], with a different letter at the end. The text also names his **ʾishshāh**, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]] (*Genesis* 36:39).
 
 After him, the list gives no more kings, only clan chiefs. No other story passes through Pāʿū, and no one has found it.
 
 ## See also
 
-Those who live there: [[Hadad-mari-de-Mehetavʾel|Hădad]] and [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. The land: [[ʾEdom|ʾĔdōm]].
+Those who live there: [[Hadad-mari-de-Mehetavʾel|Hădad]] and [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]. The land: [[ʾEdom|ʾĔdōm]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Those who live there: [[Hadad-mari-de-Mehetavʾel|Hădad]] and [[Mehetavʾel-fil
 ## Source
 
 6464 · פָּעוּ
+
+Nature : lieu

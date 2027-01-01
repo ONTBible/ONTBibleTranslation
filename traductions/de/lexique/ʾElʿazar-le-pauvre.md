@@ -64,3 +64,5 @@ Neun weitere Personen tragen ihn.
 G2976 · Λάζαρος
 
 Der Name kommt zu uns nur aus dem Griechischen von *Lukas*, Λάζαρος. Das Hebräische des Namens ist das des Sohnes von ʾAhăřon, 499.
+
+Nature : personne

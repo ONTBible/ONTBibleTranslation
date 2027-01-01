@@ -22,7 +22,7 @@ Por su madre, está unido al [[Gilʿad|Gilʿād]], al oriente del [[Yarden|Yařd
 
 Su casa: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], su padre.
 
-Sus hermanos: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]] y [[ʾAshḥur|ʾAshḥūř]].
+Sus hermanos: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]] y [[ʾAshḥur|ʾAshḥūř]].
 
 Su hijo: [[Yaʾir-fils-de-Seguv|Yāʾīř]].
 
@@ -30,7 +30,7 @@ Su hijo: [[Yaʾir-fils-de-Seguv|Yāʾīř]].
 
 Otra persona lo lleva.
 
-- [[Seguv-fils-de-Ḥiʾel|Səgūv, hijo de Ḥīʾél]]
+- [[Seguv-fils-de-Ḥiʾel|Səgūv, hijo de ḤīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · שְׂגוּב
 
 Varias personas llevan este nombre; el número 7687 es el de todas ellas.
+
+Nature : personne

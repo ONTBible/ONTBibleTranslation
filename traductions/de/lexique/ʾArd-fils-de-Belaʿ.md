@@ -22,7 +22,7 @@ Die *Genesis* gibt dieselben beiden Namen, aber unter den Söhnen von [[Binyamin
 
 Das Haus: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], der Vater.
 
-Die Brüder: [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] und [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Die Brüder: [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] und [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אַרְדְּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 714 gehört ihnen allen.
+
+Nature : personne

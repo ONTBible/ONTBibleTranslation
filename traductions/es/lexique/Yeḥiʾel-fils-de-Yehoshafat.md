@@ -1,4 +1,4 @@
-# Yəḥīʾél, hijo de Yəhōshāfāt
+# YəḥīʾÉl, hijo de Yəhōshāfāt
 
 ## Pronunciación
 
@@ -10,34 +10,34 @@
 
 ## El **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es el nombre de Dios en singular.
+(*YəḥīʾÉl* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es el nombre de Dios en singular.
 
 ## Una carta habla de estos hermanos
 
-Yəḥīʾél es el segundo de los seis hijos que [[Yehoshafat|Yəhōshāfāt]] tuvo después del primogénito (*2 Crónicas* 21:2). Ese primogénito, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], llega a ser **mèlèkh** y los mata a todos.
+YəḥīʾÉl es el segundo de los seis hijos que [[Yehoshafat|Yəhōshāfāt]] tuvo después del primogénito (*2 Crónicas* 21:2). Ese primogénito, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], llega a ser **mèlèkh** y los mata a todos.
 
-Más tarde, [[Yoram-fils-de-Yehoshafat|Yəhōřām]] recibe una carta de [[ʾEliyyahu|ʾÉliyyāhū]], el **nāvīʾ**, el hombre que lleva la palabra de **YHWH**. La carta le recuerda lo que hizo: «*A tus hermanos, la casa de tu padre, mejores que tú, los mataste*» (*2 Crónicas* 21:13). Es todo lo que se sabe del carácter de Yəḥīʾél y de los demás.
+Más tarde, [[Yoram-fils-de-Yehoshafat|Yəhōřām]] recibe una carta de [[ʾEliyyahu|ʾÉliYYāhū]], el **nāvīʾ**, el hombre que lleva la palabra de **YHWH**. La carta le recuerda lo que hizo: «*A tus hermanos, la casa de tu padre, mejores que tú, los mataste*» (*2 Crónicas* 21:13). Es todo lo que se sabe del carácter de YəḥīʾÉl y de los demás.
 
 ## Ver también
 
 Su casa: [[Yehoshafat|Yəhōshāfāt]], su padre.
 
-Sus hermanos: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]], [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]] y [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]].
+Sus hermanos: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]], [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]] y [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]].
 
 ## El mismo nombre
 
 Otras diez personas lo llevan.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, jefe del Templo bajo Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendiente de Hémān]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél, hijo de Ḥakhmōnī]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, arpista bajo Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén de la familia de Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, el guardián del tesoro]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, marido de una extranjera, entre los de ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, padre de Shəkhanyāh]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, padre de ʿOvadyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, jefe del Templo bajo YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendiente de Hémān]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl, hijo de Ḥakhmōnī]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, arpista bajo Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén de la familia de Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, el guardián del tesoro]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, marido de una extranjera, entre los de ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, padre de ShəkhanYāh]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, padre de ʿOvadYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -50,3 +50,5 @@ Otras diez personas lo llevan.
 — · יְחִיאֵל
 
 Varias personas llevan este nombre; el número 3171 es el de todas ellas.
+
+Nature : personne

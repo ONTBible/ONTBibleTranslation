@@ -26,7 +26,7 @@
 
 家人：父亲 [[Naḥum-fils-d-Esli|Naḥūm]]（纳户¯姆）。
 
-儿子：[[Mattityah-fils-de-ʿAmos|Mattithyāh]]（玛特提思雅¯°）。
+儿子：[[Mattityah-fils-de-ʿAmos|MattithYāh]]（玛特提思雅¯°）。
 
 ## 同名的人
 
@@ -46,3 +46,5 @@
 G301 · Ἀμώς
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

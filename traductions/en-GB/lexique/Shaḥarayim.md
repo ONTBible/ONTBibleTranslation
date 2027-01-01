@@ -34,3 +34,5 @@ Children: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Mesh
 ## Source
 
 7842 · שַׁחֲרַיִם
+
+Nature : personne

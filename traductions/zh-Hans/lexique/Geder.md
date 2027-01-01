@@ -32,3 +32,5 @@ Gèdèř（革戴尔）在哪里，我们不知道。它和 [[Bet-Gader|Béth G�
 ## Source
 
 1445 · גֶּדֶר
+
+Nature : lieu

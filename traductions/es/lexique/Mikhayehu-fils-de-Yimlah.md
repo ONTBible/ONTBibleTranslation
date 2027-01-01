@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, ¿quién? *kha*, como. Y *Yāhū*. ==¿Quién es como **YHWH**?== La misma pregunta que [[Mīkhāʾél]] hace con **ʾÉl**, y que [[Mīkhāh]] hace con un nombre divino caído. Una pregunta que no espera respuesta: nadie.
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, ¿quién? *kha*, como. Y *Yāhū*. ==¿Quién es como **YHWH**?== La misma pregunta que [[MīkhāʾÉl]] hace con **ʾÉl**, y que [[Mīkhāh]] hace con un nombre divino caído. Una pregunta que no espera respuesta: nadie.
 
 ## Lo que el texto hace con él
 
@@ -18,7 +18,7 @@ Es ==hijo de [[Yimlah|Yimlāh]]==, **nāvīʾ** en el reino del septentrión, en
 
 ### Cuatrocientos contra uno
 
-[[ʾAḥʾāv]] quiere recuperar [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]] de manos de [[ʾĂřām]], y [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], ha venido a unirse a él. Antes de subir, [[Yehoshafat|Yəhōshāfāt]] pide que se consulte a **YHWH**. Reúnen a ==cuatrocientos **nəvīʾīm**==. Todos dicen: sube, y triunfa. Uno de ellos, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]], hijo de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], se ha hecho ==unos cuernos de hierro==: con esto embestirás a [[ʾAram|ʾĂřām]] hasta acabar con él.
+[[ʾAḥʾāv]] quiere recuperar [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]] de manos de [[ʾĂřām]], y [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], ha venido a unirse a él. Antes de subir, [[Yehoshafat|Yəhōshāfāt]] pide que se consulte a **YHWH**. Reúnen a ==cuatrocientos **nəvīʾīm**==. Todos dicen: sube, y triunfa. Uno de ellos, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]], hijo de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], se ha hecho ==unos cuernos de hierro==: con esto embestirás a [[ʾAram|ʾĂřām]] hasta acabar con él.
 
 [[Yehoshafat|Yəhōshāfāt]] pregunta si no hay otro. [[ʾAḥʾav|ʾAḥʾāv]] responde que queda uno, ==y que lo odia==: «*nunca hace sobre mí de* **nāvīʾ** *para el* **tōv**, *sino para el* **řaʿ**» (*1 Reyes* 22:8).
 
@@ -28,7 +28,7 @@ Van a buscarlo, y el mensajero le aconseja que hable como todos. Él responde: =
 
 Ante los dos reyes, dice primero… ==exactamente lo que dicen los cuatrocientos==: sube, y triunfa. El rey oye que es falso. «*¿Cuántas veces te haré jurar que no me digas más que la verdad?*»
 
-Entonces dice lo que ve: «*vi a todo* [[Yisřāʾél]] *disperso por las montañas, como ovejas que no tienen* **řoʿèh**» (*1 Reyes* 22:17). Un rebaño sin pastor. ==Un pueblo sin rey.==
+Entonces dice lo que ve: «*vi a todo* [[YisřāʾÉl]] *disperso por las montañas, como ovejas que no tienen* **řoʿèh**» (*1 Reyes* 22:17). Un rebaño sin pastor. ==Un pueblo sin rey.==
 
 ### El consejo de los shāmayim
 
@@ -40,7 +40,7 @@ Luego dice lo que ha visto más arriba. «*Vi a* **YHWH** *sentado en su trono, 
 
 ### La bofetada y la prisión
 
-[[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] se acerca y lo golpea en la mejilla: «*¿por dónde pasó la* **řūaḥ** *de* **YHWH** *de mí a ti para hablarte?*» (*1 Reyes* 22:24). Lo encierran a pan y agua ==de angustia==, hasta que el rey vuelva en **shālōm**.
+[[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]] se acerca y lo golpea en la mejilla: «*¿por dónde pasó la* **řūaḥ** *de* **YHWH** *de mí a ti para hablarte?*» (*1 Reyes* 22:24). Lo encierran a pan y agua ==de angustia==, hasta que el rey vuelva en **shālōm**.
 
 Su última palabra: «*si vuelves en* **shālōm**, **YHWH** *no ha hablado por mí*». Y añade: «*Escuchen, pueblos, todos ustedes*» (*1 Reyes* 22:28) — ==las primeras palabras del oráculo de [[Mīkhāh]]==, palabra por palabra (*Miqueas* 1:2). El texto no dice por qué.
 
@@ -52,19 +52,19 @@ En la batalla, [[ʾAḥʾav|ʾAḥʾāv]] se disfraza. Pero ==un hombre tira con
 
 No confundir: [[Mīkhāh]], de [[Moreshet-Gat|Mōřèshèth]].
 
-El mismo **shém**, llevado por otro: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], que oye a [[Bāřūkh]] leer el rollo de [[Yirmeyahu|Yiřməyāhū]], dos siglos y medio más tarde. Un hombre de [[ʾÈfřayim]], en tiempos de los jueces, se llama también dos veces [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]] antes de pasar a ser [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Jueces* 17:1-4). Y el libro de las *Crónicas* escribe una vez el nombre del hijo de [[Yimlah|Yimlāh]] *Mīkhāh*, sin más (*2 Crónicas* 18:14).
+El mismo **shém**, llevado por otro: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], que oye a [[Bāřūkh]] leer el rollo de [[Yirmeyahu|YiřməYāhū]], dos siglos y medio más tarde. Un hombre de [[ʾÈfřayim]], en tiempos de los jueces, se llama también dos veces [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]] antes de pasar a ser [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Jueces* 17:1-4). Y el libro de las *Crónicas* escribe una vez el nombre del hijo de [[Yimlah|Yimlāh]] *Mīkhāh*, sin más (*2 Crónicas* 18:14).
 
-Los reyes ante quienes habla: [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. El que lo golpea: [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+Los reyes ante quienes habla: [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. El que lo golpea: [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]].
 
 Lo que ve: la **řūaḥ**, los **shāmayim**, y un pueblo sin **řoʿèh**.
 
-La misma pregunta en otro nombre: [[Mīkhāʾél]].
+La misma pregunta en otro nombre: [[MīkhāʾÉl]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū, hijo de Gəmařyāhū]]
+- [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū, hijo de GəmařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -81,4 +81,6 @@ Mīkhāyhū, hijo de Yimlah
 
 Varias personas llevan este nombre; el número 4321 es el de todas ellas.
 
-Dos empleos de *Jeremías* 36 llevan el mismo nombre, y nombran a otro hombre: Mīkhāyhū, hijo de Gəmařyāhū.
+Dos empleos de *Jeremías* 36 llevan el mismo nombre, y nombran a otro hombre: Mīkhāyhū, hijo de GəmařYāhū.
+
+Nature : personne

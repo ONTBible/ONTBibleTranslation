@@ -15,7 +15,7 @@ A soldier leaves the thick of the fight and draws back toward his own side. In t
 
 ### When danger comes near
 
-[[Mattityahu|Mattithyāhū]] has ten of the fourteen uses, and with him the verb often follows a threat. The magi withdraw by another road (*Matthew* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] gets up in the night and withdraws to [[Mitsrayim|Mitsřayim]] with the child and his mother (*Matthew* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] learns that people want to destroy him, and “*he withdrew from there*” (*Matthew* 12:15).
+[[Mattityahu|MattithYāhū]] has ten of the fourteen uses, and with him the verb often follows a threat. The magi withdraw by another road (*Matthew* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] gets up in the night and withdraws to [[Mitsrayim|Mitsřayim]] with the child and his mother (*Matthew* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] learns that people want to destroy him, and “*he withdrew from there*” (*Matthew* 12:15).
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers few cases: eight compared, five of them for verbs that mean “to flee”. [[Mosheh|Moshèh]] goes away in this manner when the **mèlèkh** of [[Mitsrayim|Mitsřayim]] wants to kill him (*Exodus* 2:15).
 

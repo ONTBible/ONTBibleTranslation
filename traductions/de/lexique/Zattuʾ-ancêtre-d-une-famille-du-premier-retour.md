@@ -14,17 +14,17 @@
 
 ## Hundert Männer Unterschied
 
-Die Söhne von Zattūʾ kehren mit dem ersten Zug aus [[Bavel|Bāvèl]] zurück. *Esra* zählt 945 (*Esra* 2:8), *Nehemia* zählt 845 (*Nehemia* 7:13). Der Unterschied beträgt genau hundert. Eine Abschrift muss „neunhundert“ geschrieben haben, wo die andere „achthundert“ schreibt. Später werden sechs Männer der Familie aufgeschrieben, weil sie fremde Frauen geheiratet haben. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] ist der erste (*Esra* 10:27).
+Die Söhne von Zattūʾ kehren mit dem ersten Zug aus [[Bavel|Bāvèl]] zurück. *Esra* zählt 945 (*Esra* 2:8), *Nehemia* zählt 845 (*Nehemia* 7:13). Der Unterschied beträgt genau hundert. Eine Abschrift muss „neunhundert“ geschrieben haben, wo die andere „achthundert“ schreibt. Später werden sechs Männer der Familie aufgeschrieben, weil sie fremde Frauen geheiratet haben. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]] ist der erste (*Esra* 10:27).
 
 ## Ein vielleicht ausgefallener Name
 
-Die Liste der Gefährten von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] folgt einem festen Muster: der Name der Familie, dann der des Mannes, der sie führt, dann der seines Vaters. Eine Zeile hat nur zwei von drei Namen: „*von den Söhnen von [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], Sohn von [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]*“, mit dreihundert Männern (*Esra* 8:5). Es fehlt ein Name. Manche meinen, dass es Zattūʾ war. Im Hebräischen steht er nicht.
+Die Liste der Gefährten von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] folgt einem festen Muster: der Name der Familie, dann der des Mannes, der sie führt, dann der seines Vaters. Eine Zeile hat nur zwei von drei Namen: „*von den Söhnen von [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], Sohn von [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]*“, mit dreihundert Männern (*Esra* 8:5). Es fehlt ein Name. Manche meinen, dass es Zattūʾ war. Im Hebräischen steht er nicht.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Zattuʾ-chef-du-peuple-sous-Neḥemyah|Zattūʾ, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Zattuʾ-chef-du-peuple-sous-Neḥemyah|Zattūʾ, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · זַתּוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 2240 gehört ihnen allen.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 Una seña con la cabeza, y el otro entiende. El verbo (*enneuō* / ἐννεύω) añade *en* a *neuō*, «inclinar la cabeza». Se dice de cualquier seña que se le hace a alguien sin hablar.
 
-El hijo de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] tiene ocho días. Ella quiere llamarlo [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], y la familia se extraña. Entonces «*le* eneneuon *a su padre, para saber cómo quería que lo llamaran*» (*Lucas* 1:62). El padre, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], ya no puede hablar. Pide una tablilla y responde por escrito.
+El hijo de [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] tiene ocho días. Ella quiere llamarlo [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], y la familia se extraña. Entonces «*le* eneneuon *a su padre, para saber cómo quería que lo llamaran*» (*Lucas* 1:62). El padre, [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], ya no puede hablar. Pide una tablilla y responde por escrito.
 
 ## Cómo lo sabemos
 

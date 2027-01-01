@@ -1,4 +1,4 @@
-# ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Yishʿī（イィㇱʿイー）の息子
+# ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）、Yishʿī（イィㇱʿイー）の息子
 
 ## 発音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿUzzīʾél* / עֻזִּיאֵל)（ʿウッズィーエーㇽ゚）。この名は「わたしの力は**ʾÉl**（エーㇽ゚）」という意味です。**ʾÉl**（エーㇽ゚）は、神を指す名の単数形です。
+(*ʿUzzīʾÉl* / עֻזִּיאֵל)（ʿウッズィーエーㇽ゚）。この名は「わたしの力は**ʾÉl**（エーㇽ゚）」という意味です。**ʾÉl**（エーㇽ゚）は、神を指す名の単数形です。
 
 ## 四人目の長
 
-ʿUzzīʾél（ʿウッズィーエーㇽ゚）は、[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）の四人の息子の中で、最後に名が挙がります。彼らは、[[Seʿir|Séʿīř]]（セーʿイーㇽ）へ戦いに出る[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の五百人の「*先頭に*」立っています（*歴代誌上* 4:42）。
+ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）は、[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）の四人の息子の中で、最後に名が挙がります。彼らは、[[Seʿir|Séʿīř]]（セーʿイーㇽ）へ戦いに出る[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の五百人の「*先頭に*」立っています（*歴代誌上* 4:42）。
 
 四人の兄弟が指揮をどう分け合ったのか、本文は語っていません。示しているのは、名の順番と、結果だけです。部隊は勝ち、山地に住みつきます。
 
@@ -23,17 +23,17 @@
 
 家：父[[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]（イィㇱʿイー）。
 
-兄弟：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（レ˘ファーヤー）。
+兄弟：[[Pelatyah-fils-de-Yishʿi|PəlatYāh]]（ペ˘ラ゚ㇳヤー）、[[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]]（ネ˘ʿアㇽヤー）、[[Refayah-fils-de-Yishʿi|ŘəfāYāh]]（レ˘ファーヤー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Hémān（ヘーマーン）の息子]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Qəhāth（ʿケ˘ハーㇲ゚）の息子]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél（ʿウッズィーエーㇽ゚）、Ḥařhăyāh（ʿハㇽハ˘ヤー）の息子]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）、Yədūthūn（イェ˘ドゥース゚ーン）の子孫]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）、Bèlaʿ（ベラ゚ʿァ）の息子]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）、Hémān（ヘーマーン）の息子]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）、Qəhāth（ʿケ˘ハーㇲ゚）の息子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）、ḤařhăYāh（ʿハㇽハ˘ヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -46,3 +46,5 @@
 — · עֻזִּיאֵל
 
 この名を持つ人は何人もいます。5816番は、その全員に共通の番号です。
+
+Nature : personne

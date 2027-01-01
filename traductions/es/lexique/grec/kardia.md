@@ -24,7 +24,7 @@ Ese **lév** no es sobre todo el lugar de los sentimientos. Es ahí donde se ref
 
 Unos escribas están sentados, «*razonando en sus* kardiais» (*Marcos* 2:6). Acaban de oír a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] perdonar yerros, y se preguntan quién puede hacerlo sino **ʾĔlohīm** (*Marcos* 2:7). Es un debate, llevado por dentro.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]], citado por [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], une los ojos que ven y la *kardia* que comprende (*Juan* 12:40). En [[Shaʾul-de-Tarsos|Shāʾūl]], puede faltarle inteligencia: «*su* kardia *sin inteligencia se oscureció*» (*Romanos* 1:21).
+[[Yeshaʿyahu|YəshaʿYāhū]], citado por [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], une los ojos que ven y la *kardia* que comprende (*Juan* 12:40). En [[Shaʾul-de-Tarsos|Shāʾūl]], puede faltarle inteligencia: «*su* kardia *sin inteligencia se oscureció*» (*Romanos* 1:21).
 
 ### Ahí se guarda, ahí se alegra uno
 

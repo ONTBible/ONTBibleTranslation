@@ -19,7 +19,7 @@ No la recibió de sus padres. Hizo la guerra a un **mèlèkh** de [[Moʾav|Mōʾ
 
 ## «Déjame pasar»
 
-Después de años en el desierto, [[Yisraʾel|Yisřāʾél]] llega a su frontera. [[Mosheh|Moshèh]] le envía mensajeros con «*palabras de **shālōm***», palabras de paz (*Deuteronomio* 2:26).
+Después de años en el desierto, [[Yisraʾel|YisřāʾÉl]] llega a su frontera. [[Mosheh|Moshèh]] le envía mensajeros con «*palabras de **shālōm***», palabras de paz (*Deuteronomio* 2:26).
 
 La petición es modesta. El pueblo se quedará en el camino principal. No entrará ni en los campos ni en las viñas. Pagará lo que coma, e incluso el agua que beba (*Deuteronomio* 2:27-28).
 
@@ -52,3 +52,5 @@ Un salmo canta también esta victoria. Cada línea termina en él con el mismo e
 ## Source
 
 5511 · סִיחוֹן
+
+Nature : personne

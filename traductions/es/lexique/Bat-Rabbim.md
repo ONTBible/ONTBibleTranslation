@@ -33,3 +33,5 @@ La ciudad de los estanques: [[Ḥeshbon|Ḥèshbōn]].
 ## Source
 
 1337 · בַּת רַבִּים
+
+Nature : lieu

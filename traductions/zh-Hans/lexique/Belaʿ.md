@@ -45,3 +45,5 @@
 ## Source
 
 1106 b · בֶּלַע
+
+Nature : lieu

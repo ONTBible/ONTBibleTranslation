@@ -1,4 +1,4 @@
-# Yəřīmōth（耶哩¯摩¯思），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督
+# Yəřīmōth（耶哩¯摩¯思），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督
 
 ## 读音
 
@@ -14,7 +14,7 @@
 
 ## 队里的第五个
 
-Yəřīmōth（耶哩¯摩¯思）和另外九个监督一起，在圣殿的库房做事。他排第五，在 [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]]（亚˘萨¯贺埃勒）后面，[[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（约¯扎¯瓦¯德）前面（*历代志下* 31:13）。他们看管的房间刚刚预备好。[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）看见礼物一堆一堆的，就下令预备（*历代志下* 31:11）。
+Yəřīmōth（耶哩¯摩¯思）和另外九个监督一起，在圣殿的库房做事。他排第五，在 [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）后面，[[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]]（约¯扎¯瓦¯德）前面（*历代志下* 31:13）。他们看管的房间刚刚预备好。[[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）看见礼物一堆一堆的，就下令预备（*历代志下* 31:11）。
 
 ## 同名的人
 
@@ -25,7 +25,7 @@ Yəřīmōth（耶哩¯摩¯思）和另外九个监督一起，在圣殿的库�
 - [[Yerimot-fils-de-Dawid|Yəřīmōth（耶哩¯摩¯思），Dāwid（达¯威德）的儿子]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth（耶哩¯摩¯思），Hémān（亥玛¯恩）的儿子]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth（耶哩¯摩¯思），Mūshī（穆¯席¯）的儿子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾél（亚兹哩¯埃勒）的儿子]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾÉl（亚兹哩¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@ Yəřīmōth（耶哩¯摩¯思）和另外九个监督一起，在圣殿的库�
 — · יְרִימוֹת
 
 叫这个名字的不止一个人；编号 3406 是他们共用的。
+
+Nature : personne

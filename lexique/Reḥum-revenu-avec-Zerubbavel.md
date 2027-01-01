@@ -20,15 +20,15 @@
 
 ## Un kohén du même nom
 
-Une autre liste donne les chefs des **kohănīm**, ceux qui servent au sanctuaire, montés eux aussi avec [[Zerubbavel|Zəřubbāvèl]]. On y trouve un Řəḥūm, entre Shəkhanyāh et Məřémōth (*Néhémie* 12:3). Est-ce le même homme ? C'est possible. Le texte ne le dit pas.
+Une autre liste donne les chefs des **kohănīm**, ceux qui servent au sanctuaire, montés eux aussi avec [[Zerubbavel|Zəřubbāvèl]]. On y trouve un Řəḥūm, entre ShəkhanYāh et Məřémōth (*Néhémie* 12:3). Est-ce le même homme ? C'est possible. Le texte ne le dit pas.
 
-La génération suivante ouvre une autre question. Quand le livre reprend ces familles une par une, on attend Řəḥūm. On lit [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] pour chef (*Néhémie* 12:15). En hébreu, les deux noms ont les mêmes lettres, רחם et חרם. ==Les deux premières ont changé de place.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est aussi le nom qu'on lit parmi les **kohănīm** qui signent un engagement au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:6 (10:5)). La famille s'appelait donc peut-être [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], et Řəḥūm serait une erreur de copie.
+La génération suivante ouvre une autre question. Quand le livre reprend ces familles une par une, on attend Řəḥūm. On lit [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] pour chef (*Néhémie* 12:15). En hébreu, les deux noms ont les mêmes lettres, רחם et חרם. ==Les deux premières ont changé de place.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est aussi le nom qu'on lit parmi les **kohănīm** qui signent un engagement au temps de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Néhémie* 10:6 (10:5)). La famille s'appelait donc peut-être [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], et Řəḥūm serait une erreur de copie.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, chef du peuple sous Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, chef du peuple sous NəḥèmYāh]]
 - [[Reḥum-fils-de-Bani|Řəḥūm, fils de Bānī]]
 - [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm, qui écrit contre Yəřūshālayim]]
 
@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · רְחוּם
 
 Plusieurs personnes portent ce nom ; le numéro 7348 est le leur à toutes.
+
+Nature : personne

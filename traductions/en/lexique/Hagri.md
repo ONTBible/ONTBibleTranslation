@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Hagřī* / הַגְרִי) is first of all the name of a people. In the plural, it is the Hagřīʾīm. The name recalls that of [[Hagar|Hāgāř]], the mother of [[Yishmaʿeʾl|Yishmāʿéʾl]]. We do not know whether it comes from her.
+(*Hagřī* / הַגְרִי) is first of all the name of a people. In the plural, it is the Hagřīʾīm. The name recalls that of [[Hagar|Hāgāř]], the mother of [[Yishmaʿeʾl|YishmāʿÉʾl]]. We do not know whether it comes from her.
 
 ## Tents in the east
 
@@ -19,7 +19,7 @@ Another account describes the battle. In the middle of the fighting, the men of 
 
 ## Enemies, then in Dāwid's service
 
-A psalm places the Hagřīm among the peoples allied against [[Yisraʾel|Yisřāʾél]] (*Psalms* 83:7 (83:6)). Yet [[Yaziz|Yāzīz]] the Hagřī keeps the sheep of King [[Dawid|Dāwid]] (*1 Chronicles* 27:31). Who could do it better than a man of this people?
+A psalm places the Hagřīm among the peoples allied against [[Yisraʾel|YisřāʾÉl]] (*Psalms* 83:7 (83:6)). Yet [[Yaziz|Yāzīz]] the Hagřī keeps the sheep of King [[Dawid|Dāwid]] (*1 Chronicles* 27:31). Who could do it better than a man of this people?
 
 Finally, one of [[Dawid|Dāwid]]'s fighters, [[Mivḥar|Mivḥāř]], is called “*son of Hagřī*” (*1 Chronicles* 11:38). Is it the name of his father, or that of his people? Both are possible.
 
@@ -35,3 +35,5 @@ Son: [[Mivḥar|Mivḥāř]].
 ## Source
 
 1905 · הַגְרִי
+
+Nature : personne · peuple

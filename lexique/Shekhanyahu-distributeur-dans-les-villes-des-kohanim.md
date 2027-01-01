@@ -1,4 +1,4 @@
-# Shəkhanyāhū, distributeur dans les villes des kohănīm
+# ShəkhanYāhū, distributeur dans les villes des kohănīm
 
 ## Prononciation
 
@@ -13,17 +13,17 @@
 
 ## Le **Shém**
 
-(*Shəkhanyāhū* / שְׁכַנְיָהוּ) veut dire « **YHWH** a fait sa demeure », de *shākhan*, habiter.
+(*ShəkhanYāhū* / שְׁכַנְיָהוּ) veut dire « **YHWH** a fait sa demeure », de *shākhan*, habiter.
 
 ## Le dernier des six
 
-Shəkhanyāhū termine la liste des hommes envoyés dans les villes des **kohănīm** (*2 Chroniques* 31:15). Ils ne donnent pas au hasard. Des registres disent qui a droit à une part : les **kohănīm** par famille, les [[Lewi|Ləwiyyim]] à partir de vingt ans, et aussi leurs femmes, leurs fils et leurs filles (*2 Chroniques* 31:17-18). Même ceux qui vivent aux champs, autour des villes, reçoivent la leur (*2 Chroniques* 31:19).
+ShəkhanYāhū termine la liste des hommes envoyés dans les villes des **kohănīm** (*2 Chroniques* 31:15). Ils ne donnent pas au hasard. Des registres disent qui a droit à une part : les **kohănīm** par famille, les [[Lewi|Ləwiyyim]] à partir de vingt ans, et aussi leurs femmes, leurs fils et leurs filles (*2 Chroniques* 31:17-18). Même ceux qui vivent aux champs, autour des villes, reçoivent la leur (*2 Chroniques* 31:19).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Shekhanyahu-kohen-du-dixieme-tour|Shəkhanyāhū, kohén du dixième tour]]
+- [[Shekhanyahu-kohen-du-dixieme-tour|ShəkhanYāhū, kohén du dixième tour]]
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · שְׁכַנְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 7935 est le leur à toutes.
+
+Nature : personne

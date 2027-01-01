@@ -32,3 +32,5 @@ Der, der von dort kommt: [[Palti-fils-de-Layish|Paltī]]. Das Nachbardorf: [[ʿA
 ## Source
 
 1554 · גַּלִּים
+
+Nature : lieu

@@ -37,3 +37,5 @@ Vorgeschlagen wird der Tell ʿAsur, eine Anhöhe von mehr als tausend Metern, et
 ## Source
 
 1178 · בַּעַל חָצוֹר
+
+Nature : lieu

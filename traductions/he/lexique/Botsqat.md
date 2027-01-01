@@ -34,3 +34,5 @@
 ## Source
 
 1218 · בָּצְקַת
+
+Nature : lieu

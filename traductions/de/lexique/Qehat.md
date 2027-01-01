@@ -47,7 +47,7 @@ Das Haus: [[Lewi-fils-de-Yaʿaqov|Léwī]], der Vater.
 
 Die Geschwister: [[Gereshon|Géřəshōn]], [[Merari|Məřāřī]] und [[Yokheved|Yōkhèvèd]].
 
-Die Kinder: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] und [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Die Kinder: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] und [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -58,3 +58,5 @@ Die Kinder: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Yitshar|Yitshāř]], [[Ḥevr
 ## Source
 
 6955 · קְהָת
+
+Nature : personne

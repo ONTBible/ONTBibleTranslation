@@ -13,7 +13,7 @@
 
 ## The very last seal
 
-The list of those who sign begins with [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor. Then come the **kohănīm**, the [[Lewi|Ləwiyyim]] and forty-four leaders of the people. Baʿănāh closes the list (*Nehemiah* 10:28 (10:27)). After him, the text gives no more names: the rest of the people, with the women, the sons and the daughters, make the pledge in their turn. A [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] was also the last of the leaders who came back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] (*Nehemiah* 7:7). Nothing says that the two men are connected.
+The list of those who sign begins with [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the governor. Then come the **kohănīm**, the [[Lewi|Ləwiyyim]] and forty-four leaders of the people. Baʿănāh closes the list (*Nehemiah* 10:28 (10:27)). After him, the text gives no more names: the rest of the people, with the women, the sons and the daughters, make the pledge in their turn. A [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] was also the last of the leaders who came back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] (*Nehemiah* 7:7). Nothing says that the two men are connected.
 
 ## The same name
 
@@ -35,3 +35,5 @@ Three other people bear it.
 — · בַּעֲנָה
 
 Several people bear this name; the number 1196 belongs to all of them.
+
+Nature : personne

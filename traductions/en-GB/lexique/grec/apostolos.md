@@ -20,7 +20,7 @@ The word says that a thing was sent, and by whom. ==It says nothing about the on
 
 The Hebrew verb for sending is *shālaḥ*. The Greek translators usually use *apostellō* for it (in 454 of the 678 uses compared) or *exapostellō*, “to send out” (161 times). It is the verb of *Isaiah* 6:8, “*whom shall I send?*” (*ʾèth mī ʾèshlaḥ* / אֶת מִי אֶשְׁלַח), and the answer, “*send me*” (*shəlāḥénī* / שְׁלָחֵנִי).
 
-The noun, though, is ==almost absent from the Septuagint==. The dictionaries point to a single use, in *1 Kings* 14:6, in a passage that is missing from many editions. There [[ʾAḥiyyah|ʾĂḥiyyāh]] says in Hebrew: “*I am sent to you with a hard thing*” (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). The Hebrew has a participle, *shālūaḥ*, “sent”; the Greek made a noun of it.
+The noun, though, is ==almost absent from the Septuagint==. The dictionaries point to a single use, in *1 Kings* 14:6, in a passage that is missing from many editions. There [[ʾAḥiyyah|ʾĂḥiYYāh]] says in Hebrew: “*I am sent to you with a hard thing*” (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). The Hebrew has a participle, *shālūaḥ*, “sent”; the Greek made a noun of it.
 
 The noun **shālīaḥ** is not in the Hebrew Bible. You read it among the sages. The one who prays for the assembly is its **shālīaḥ**; if he makes a mistake, it is a bad sign for those who send him, because “*a man's envoy is like the man himself*” (*Mishnah*, *Berakhot* 5:5). This is the one to whom the *apostolos* of the Letters is closest (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος).
 

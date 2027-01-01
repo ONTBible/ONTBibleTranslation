@@ -10,7 +10,7 @@ Es ist ein Schrei, und er ist nicht griechisch. In der neunten Stunde ruft [[Yes
 
 (*elōi* / ἐλωΐ) schreibt mit griechischen Buchstaben das aramäische „mein **ʾĔlohīm**“. Der Satz stammt aus einem Psalm, der auf Hebräisch mit *ʾélī ʾélī* beginnt (*Psalmen* 22:2). Bei *Matthäus* wird der Schrei *ēli* geschrieben, näher an diesem Hebräisch (*Matthäus* 27:46).
 
-Einige, die dabeistehen, hören etwas anderes: „*Seht, er ruft* [[ʾEliyyahu|ʾÉliyyāhū]]“ (*Markus* 15:35).
+Einige, die dabeistehen, hören etwas anderes: „*Seht, er ruft* [[ʾEliyyahu|ʾÉliYYāhū]]“ (*Markus* 15:35).
 
 ## Woher wir das wissen
 

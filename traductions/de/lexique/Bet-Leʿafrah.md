@@ -33,3 +33,5 @@ Man weiß nicht, wo diese Stadt lag. Man sucht sie in der Gegend der Ebene der [
 ## Source
 
 1036 · בֵּית לְעַפְרָה
+
+Nature : lieu

@@ -11,9 +11,9 @@
 
 Bevor das Verb schreibt, ritzt es: (*epigrafō* / ἐπιγράφω) meinte zuerst die Spitze, die auf einer Fläche eine Spur hinterlässt. Dann diente es für die Inschrift eines Grabes, die Anschrift eines Briefes, die Unterschrift. *Epi* bedeutet „auf“: Man schreibt auf etwas, das schon da war.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] geht durch [[Athenai|Athēnai]] und findet einen Altar, auf dem „epegegrapto: *Einem unbekannten* **ʾĕlohīm**“ (*Apostelgeschichte* 17:23). In der *Offenbarung* 21:12 sind es die Namen der zwölf Stämme von [[Yisraʾel|Yisřāʾél]] auf den Toren der Stadt.
+[[Shaʾul-de-Tarsos|Shāʾūl]] geht durch [[Athenai|Athēnai]] und findet einen Altar, auf dem „epegegrapto: *Einem unbekannten* **ʾĕlohīm**“ (*Apostelgeschichte* 17:23). In der *Offenbarung* 21:12 sind es die Namen der zwölf Stämme von [[Yisraʾel|YisřāʾÉl]] auf den Toren der Stadt.
 
-Im Brief an die Hebräer wird auf etwas anderem geschrieben. Er zitiert [[Yirmeyahu|Yiřməyāhū]]: „*Ich gebe meine Gesetze in ihr Denken, und auf ihre* **lév** epigrapsō *ich sie*“ (*Hebräer* 8:10). Das Hebräische hat dort *kāthav*, „schreiben“, und spricht von der *Tōřāh*, in der Einzahl (*Jeremia* 31:33). Der Brief nimmt diesen Satz weiter hinten noch einmal auf (10:16).
+Im Brief an die Hebräer wird auf etwas anderem geschrieben. Er zitiert [[Yirmeyahu|YiřməYāhū]]: „*Ich gebe meine Gesetze in ihr Denken, und auf ihre* **lév** epigrapsō *ich sie*“ (*Hebräer* 8:10). Das Hebräische hat dort *kāthav*, „schreiben“, und spricht von der *Tōřāh*, in der Einzahl (*Jeremia* 31:33). Der Brief nimmt diesen Satz weiter hinten noch einmal auf (10:16).
 
 ## Woher wir das wissen
 

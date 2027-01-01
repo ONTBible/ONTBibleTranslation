@@ -24,7 +24,7 @@
 
 ## Öl auf einem Kopf
 
-Eine Erzählung zeigt, was sie tut. [[Shemuʾel|Shəmūʾél]] gießt das Öl auf [[Dawid|Dāwid]], mitten unter seinen Brüdern, „*und die* **Řūaḥ** *von* **YHWH** *kam über [[Dawid|Dāwid]], von diesem Tag an*“ (1. Samuel 16:13).
+Eine Erzählung zeigt, was sie tut. [[Shemuʾel|ShəmūʾÉl]] gießt das Öl auf [[Dawid|Dāwid]], mitten unter seinen Brüdern, „*und die* **Řūaḥ** *von* **YHWH** *kam über [[Dawid|Dāwid]], von diesem Tag an*“ (1. Samuel 16:13).
 
 Wer auf jemanden Öl gießt, stellt ihn beiseite: „*Du sollst sie salben, und du sollst sie beiseitestellen*“, sagt das Gesetz über die **kohănīm** (Exodus 30:30). Das heißt nicht: abschieben. Es heißt: für eine Aufgabe freihalten. ==Das Öl und die **Řūaḥ** kommen zusammen, auf einen Mann, der aus seinen Brüdern genommen ist.==
 

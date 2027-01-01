@@ -24,7 +24,7 @@ Su casa: [[ʿAdlay|ʿAdlāy]], su padre.
 Otras cuatro personas lo llevan.
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt de la tribu de Gād]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, hijo de Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, hijo de ShəmaʿYāh]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, hijo de Ḥōřī]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt, padre de ʾĔlīshāʿ]]
 
@@ -39,3 +39,5 @@ Otras cuatro personas lo llevan.
 — · שָׁפָט
 
 Varias personas llevan este nombre; el número 8202 es el de todas ellas.
+
+Nature : personne

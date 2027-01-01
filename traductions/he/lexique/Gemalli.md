@@ -31,3 +31,5 @@
 ## Source
 
 1582 · גְּמַלִּי
+
+Nature : personne

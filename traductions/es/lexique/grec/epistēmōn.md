@@ -13,7 +13,7 @@ Un marinero que conoce el mar, un artesano que conoce su oficio: el griego lo ll
 
 Solo aparece una vez, en una pregunta: «*¿Quién es sabio y* epistēmōn *entre ustedes? Que muestre, por su buena conducta, sus obras en la suavidad de la sabiduría*» (*Santiago* 3:13). Al que entiende se le pide que lo haga ver.
 
-El hebreo ya une esas dos cualidades en *Deuteronomio* 4:6, donde se dice que los pueblos dirán de [[Yisraʾel|Yisřāʾél]] que es un pueblo «*sabio y que discierne*». La Septuaginta, la traducción griega, emplea allí *epistēmōn*.
+El hebreo ya une esas dos cualidades en *Deuteronomio* 4:6, donde se dice que los pueblos dirán de [[Yisraʾel|YisřāʾÉl]] que es un pueblo «*sabio y que discierne*». La Septuaginta, la traducción griega, emplea allí *epistēmōn*.
 
 ## Cómo lo sabemos
 

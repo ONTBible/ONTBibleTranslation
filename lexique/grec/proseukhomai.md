@@ -18,7 +18,7 @@
 
 La Septante, la traduction grecque de la Bible hébraïque, a donné ce verbe à (*pālal* / פָּלַל | *proseukhomai* / προσεύχομαι), « prier », 34 fois sur 39 emplois comparés. C'est le verbe de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], qui n'a pas d'enfant : « *amère de* **nèfèsh**, *elle pria* **YHWH**, *et pleurer, elle pleura* » (*1 Samuel* 1:10).
 
-L'hébreu tire du même verbe le nom de la prière, *təfillāh*. Le grec fait de même avec *proseukhē*. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] met les deux ensemble pour parler d'[[ʾEliyyahu|ʾÉliyyāhū]] : « proseukhē prosēuxato », mot à mot « *par une prière il pria* » (*Jacques* 5:17). Doubler ainsi un verbe par son nom est ==une façon hébraïque d'appuyer==.
+L'hébreu tire du même verbe le nom de la prière, *təfillāh*. Le grec fait de même avec *proseukhē*. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] met les deux ensemble pour parler d'[[ʾEliyyahu|ʾÉliYYāhū]] : « proseukhē prosēuxato », mot à mot « *par une prière il pria* » (*Jacques* 5:17). Doubler ainsi un verbe par son nom est ==une façon hébraïque d'appuyer==.
 
 ### Debout, à genoux, face contre terre
 

@@ -44,3 +44,5 @@ Los que son expulsados de ella: [[Akulas]], [[Priskilla]]. El que los expulsa: [
 ## Source
 
 G4516 · Ῥώμη
+
+Nature : lieu

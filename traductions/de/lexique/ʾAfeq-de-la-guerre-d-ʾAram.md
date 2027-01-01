@@ -15,7 +15,7 @@
 
 [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], König von [[ʾAram|ʾĂřām]], ist gerade im Gebirge geschlagen worden. Seine Ratgeber haben eine Erklärung: Der, dem ihre Feinde dienen, sei „*ein **ʾĕlohīm** der Berge*“, ein Gott, der nur dort oben stark ist (*1. Könige* 20:23). Man brauche also nur in ebenem Gelände zu kämpfen.
 
-Im nächsten Jahr zieht er deshalb nach ʾĂféq hinauf. Gegenüber lagern die Söhne von [[Yisraʾel|Yisřāʾél]] „*wie zwei kleine Ziegenherden*“, und [[ʾAram|ʾĂřām]] füllt das Land (*1. Könige* 20:27). Sieben Tage liegen sich die beiden Lager gegenüber. Am siebten beginnt die Schlacht, und [[ʾAram|ʾĂřām]] verliert sie (*1. Könige* 20:29).
+Im nächsten Jahr zieht er deshalb nach ʾĂféq hinauf. Gegenüber lagern die Söhne von [[Yisraʾel|YisřāʾÉl]] „*wie zwei kleine Ziegenherden*“, und [[ʾAram|ʾĂřām]] füllt das Land (*1. Könige* 20:27). Sieben Tage liegen sich die beiden Lager gegenüber. Am siebten beginnt die Schlacht, und [[ʾAram|ʾĂřām]] verliert sie (*1. Könige* 20:29).
 
 Die Übrigen fliehen in die Stadt. Die Mauer stürzt auf siebenundzwanzigtausend Mann. [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] versteckt sich, von Kammer zu Kammer (*1. Könige* 20:30). Am Ende bittet er König [[ʾAḥʾav|ʾAḥʾāv]], ihm das Leben zu lassen, und der verschont ihn (*1. Könige* 20:32-34).
 
@@ -40,3 +40,5 @@ Die beiden Könige: [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] und [[ʾAḥʾav
 ## Source
 
 663 · אֲפֵק
+
+Nature : lieu

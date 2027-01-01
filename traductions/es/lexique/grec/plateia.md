@@ -10,7 +10,7 @@
 
 Allí ponen a los enfermos, en lechos y camillas, para que al pasar [[Kefaʾ|Kéfāʾ]] «*al menos la sombra cubra a alguno de ellos*» (*Hechos de los Apóstoles* 5:15). Allí tienen que salir unos enviados mal recibidos, para decir que se sacuden hasta el polvo de la ciudad (*Lucas* 10:10 y *Lucas* 10:11).
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la usa 20 de las 25 veces para (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), la calle o la plaza. ==También el hebreo la nombró por su anchura.== En [[Zekharyah-le-naviʾ|Zəkhařyāh]], **YHWH** promete que las de [[Yerushalayim|Yəřūshālayim]] «*se llenarán de niños y niñas que juegan*» (*Zacarías* 8:5).
+La Septuaginta, la traducción griega de la Biblia hebrea, la usa 20 de las 25 veces para (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), la calle o la plaza. ==También el hebreo la nombró por su anchura.== En [[Zekharyah-le-naviʾ|ZəkhařYāh]], **YHWH** promete que las de [[Yerushalayim|Yəřūshālayim]] «*se llenarán de niños y niñas que juegan*» (*Zacarías* 8:5).
 
 La última ciudad del *Apocalipsis* tiene una *plateia*, en singular. Es de oro puro, «*como vidrio transparente*» (*Apocalipsis* 21:21).
 

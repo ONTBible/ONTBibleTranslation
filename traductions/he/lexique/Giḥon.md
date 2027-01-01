@@ -45,3 +45,5 @@
 ## Source
 
 1521 · גִּיחוֹן
+
+Nature : lieu

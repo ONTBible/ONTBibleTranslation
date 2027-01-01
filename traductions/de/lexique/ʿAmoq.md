@@ -13,7 +13,7 @@
 
 ## Einer der Letzten der Liste
 
-Das Buch *Nehemia* bewahrt die Namen der Oberhäupter der **kohănīm**, die mit [[Zerubbavel|Zəřubbāvèl]] und [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] aus [[Bavel|Bāvèl]] heimgekehrt sind. ʿĀmōq steht in der letzten Gruppe, zwischen [[Sallu|Sallū]] und [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemia* 12:7). Niemand sonst trägt diesen Namen in der Bibel.
+Das Buch *Nehemia* bewahrt die Namen der Oberhäupter der **kohănīm**, die mit [[Zerubbavel|Zəřubbāvèl]] und [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] aus [[Bavel|Bāvèl]] heimgekehrt sind. ʿĀmōq steht in der letzten Gruppe, zwischen [[Sallu|Sallū]] und [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] (*Nehemia* 12:7). Niemand sonst trägt diesen Namen in der Bibel.
 
 Seine Familie findet man in der nächsten Generation wieder. Ihr Oberhaupt heißt dann [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]] (*Nehemia* 12:20). Danach hört man nichts mehr von ihr.
 
@@ -26,3 +26,5 @@ Seine Familie findet man in der nächsten Generation wieder. Ihr Oberhaupt heiß
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

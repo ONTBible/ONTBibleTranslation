@@ -18,7 +18,7 @@
 
 Le même mot porte parfois beaucoup plus lourd.
 
-À l'**ʾādām**, dans le Jardin : tu mangeras ton pain « *jusqu'à ce que tu retournes à l'* **ʾădāmāh**, *car c'est d'elle que tu as été pris* » (*Genèse* 3:19). ==Mourir, c'est refaire le chemin à l'envers.==
+À l'**ʾādām**, dans le Jardin : tu mangeras ton pain « *jusqu'à ce que tu retournes à* l'**ʾădāmāh**, *car c'est d'elle que tu as été pris* » (*Genèse* 3:19). ==Mourir, c'est refaire le chemin à l'envers.==
 
 À [[Hagar|Hāgāř]], enceinte, qui s'est enfuie de chez sa maîtresse : « *Retourne* » (16:9). Un seul mot, le mot de la colombe. Il demande à une femme de rentrer là où elle a souffert.
 
@@ -32,7 +32,7 @@ Et à la fin, le texte dit de [[Rut|Řūth]] qu'elle « *revint* » de [[Moʾa
 
 ## Revenir vers quelqu'un
 
-Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, [[Yisraʾel|Yisřāʾél]], jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 (14:1)). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
+Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, [[Yisraʾel|YisřāʾÉl]], jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 (14:1)). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
 
 Le retour va dans les deux sens : « *Revenez vers moi, et je reviendrai vers vous* » (*Malachie* 3:7).
 
@@ -53,7 +53,7 @@ Un visiteur annonce un fils à [[ʾAvraham|ʾAvřāhām]] : *shōv ʾāshūv*, �
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 

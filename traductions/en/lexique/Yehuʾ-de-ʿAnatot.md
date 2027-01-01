@@ -14,7 +14,7 @@
 
 ## A man from ʿĂnāthōth
 
-Yéhūʾ leaves his town, in the land of [[Binyamin|Binyāmin]], to join [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:3). [[ʿAnatot|ʿĂnāthōth]] is very near [[Yerushalayim|Yəřūshālayim]]. Some **kohănīm**, those who serve in the sanctuary, live there (*Joshua* 21:18). The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], who will carry the word of **YHWH**, will be born there centuries later (*Jeremiah* 1:1).
+Yéhūʾ leaves his town, in the land of [[Binyamin|Binyāmin]], to join [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:3). [[ʿAnatot|ʿĂnāthōth]] is very near [[Yerushalayim|Yəřūshālayim]]. Some **kohănīm**, those who serve in the sanctuary, live there (*Joshua* 21:18). The **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], who will carry the word of **YHWH**, will be born there centuries later (*Jeremiah* 1:1).
 
 A much better known [[Yehuʾ|Yéhūʾ]] will overthrow a family of kings. This one is a simple archer.
 
@@ -23,7 +23,7 @@ A much better known [[Yehuʾ|Yéhūʾ]] will overthrow a family of kings. This o
 Four other people bear it.
 
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, son of ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, son of Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, son of YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, son of Yəhōshāfāt]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ son of Ḥănānī]]
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · יֵהוּא
 
 Several people bear this name; the number 3058 belongs to all of them.
+
+Nature : personne

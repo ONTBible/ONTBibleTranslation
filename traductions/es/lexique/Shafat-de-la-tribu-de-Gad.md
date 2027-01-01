@@ -21,7 +21,7 @@ La tribu ocupaba ese país hasta [[Salkhah|Salkhāh]], una ciudad al borde del d
 
 Otras cuatro personas lo llevan.
 
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, hijo de Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, hijo de ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, hijo de ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, hijo de Ḥōřī]]
 - [[Shafat-pere-d-ʾElishaʿ|Shāfāt, padre de ʾĔlīshāʿ]]
@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · שָׁפָט
 
 Varias personas llevan este nombre; el número 8202 es el de todas ellas.
+
+Nature : personne

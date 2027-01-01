@@ -20,7 +20,7 @@ Tōlāʿ is the eldest of the sons of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]
 
 ==In the time of [[Dawid|Dāwid]], twenty-two thousand six hundred men descended from Tōlāʿ are counted.== Centuries separate him from [[Dawid|Dāwid]]: his “sons” here are all those who claim him as their ancestor.
 
-Another [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], from the same tribe, led [[Yisraʾel|Yisřāʾél]] for twenty-three years (*Judges* 10:1-2).
+Another [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], from the same tribe, led [[Yisraʾel|YisřāʾÉl]] for twenty-three years (*Judges* 10:1-2).
 
 ## See also
 
@@ -28,7 +28,7 @@ House: [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], the father.
 
 Brothers: [[Puwwah|Puwwāh]], [[Yashuv-fils-de-Yissakhar|Yāshūv]] and [[Shimron|Shimřōn]].
 
-Children: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]], [[Yivsam|Yivsām]] and [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Children: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]], [[Yivsam|Yivsām]] and [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## The same name
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · תּוֹלָע
 
 Several people bear this name; the number 8439 belongs to all of them.
+
+Nature : personne

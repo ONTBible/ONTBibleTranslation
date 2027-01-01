@@ -17,7 +17,7 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Yehonatan|Yəhōnāthān]] are dead. One grandson is left, [[Mefivoshet|Məfīvoshèth]], lame in both feet. When a king takes the throne, the family of the former king has everything to fear. So he lives far away, in Lō Dəvāř, in the house of [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]].
 
-[[Dawid|Dāwid]] asks if anyone is left from that house. [[Tsivaʾ|Tsīvāʾ]] answers: “*Look, he is in the house of [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], son of [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], in Lō Dəvāř*” (*2 Samuel* 9:4). [[Dawid|Dāwid]] sends for him. ==From the place called “nothing”, he goes to the king's table.==
+[[Dawid|Dāwid]] asks if anyone is left from that house. [[Tsivaʾ|Tsīvāʾ]] answers: “*Look, he is in the house of [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]], son of [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], in Lō Dəvāř*” (*2 Samuel* 9:4). [[Dawid|Dāwid]] sends for him. ==From the place called “nothing”, he goes to the king's table.==
 
 ## The same man opens his door
 
@@ -39,3 +39,5 @@ East of the [[Yarden|Yařdén]], in the [[Gilʿad|Gilʿād]]. Several places hav
 ## Source
 
 3810 · לֹא דְבָר
+
+Nature : lieu

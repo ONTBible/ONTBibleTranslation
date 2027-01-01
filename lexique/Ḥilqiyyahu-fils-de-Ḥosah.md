@@ -1,4 +1,4 @@
-# Ḥilqiyyāhū, fils de Ḥosāh
+# ḤilqiYYāhū, fils de Ḥosāh
 
 ## Prononciation
 
@@ -12,25 +12,25 @@
 
 ## Le **Shém**
 
-(*Ḥilqiyyāhū* / חִלְקִיָּהוּ) veut dire « ma part est Yāhū ». *Yāhū* est une forme courte de **YHWH**.
+(*ḤilqiYYāhū* / חִלְקִיָּהוּ) veut dire « ma part est Yāhū ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le deuxième, derrière Shimřī
 
-Ḥilqiyyāhū est le deuxième fils de [[Ḥosah|Ḥosāh]] (*1 Chroniques* 26:11). Son frère [[Shimri-fils-de-Ḥosah|Shimřī]] passe devant lui, parce que leur père en a décidé ainsi. La maison compte treize hommes. C'est la plus petite des familles de portiers. Elle garde le côté de l'occident (*1 Chroniques* 26:16). D'autres hommes de ce nom sont plus connus, comme le chef des **kohănīm** qui trouvera le livre de la loi, des siècles plus tard (*2 Rois* 22:8).
+ḤilqiYYāhū est le deuxième fils de [[Ḥosah|Ḥosāh]] (*1 Chroniques* 26:11). Son frère [[Shimri-fils-de-Ḥosah|Shimřī]] passe devant lui, parce que leur père en a décidé ainsi. La maison compte treize hommes. C'est la plus petite des familles de portiers. Elle garde le côté de l'occident (*1 Chroniques* 26:16). D'autres hommes de ce nom sont plus connus, comme le chef des **kohănīm** qui trouvera le livre de la loi, des siècles plus tard (*2 Rois* 22:8).
 
 ## Voir aussi
 
 Sa maison : [[Ḥosah|Ḥosāh]] son père.
 
-Ses frères : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Tevalyahu|Təvalyāhū]] et [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Ses frères : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Tevalyahu|TəvalYāhū]] et [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, fils de Shallūm]]
-- [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū, père d'ʾÈlyāqīm]]
-- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū, père de Yiřməyāhū]]
+- [[Ḥilqiyyahu-fils-de-Shallum|ḤilqiYYāhū, fils de Shallūm]]
+- [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū, père d'ʾÈlyāqīm]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|ḤilqiYYāhū, père de YiřməYāhū]]
 
 ## D'où nous le savons
 
@@ -43,3 +43,5 @@ Trois autres personnes le portent.
 — · חִלְקִיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2518 est le leur à toutes.
+
+Nature : personne

@@ -21,7 +21,7 @@ Es **shifḥāh** — está unida a la esfera de [[Sarai|Sāřay]], y es esa per
 
 El derecho de Babilonia conoce este caso, e incluso lo que sigue. Una ley de Hammurabi prevé que una esposa dé su sirvienta a su marido, que esta tenga hijos, y que luego ==se ponga al nivel de su señora==. La señora no podrá venderla, pero podrá devolverla a su lugar entre las sirvientas.
 
-Es lo que ocurre aquí. Ella concibe, y la jerarquía se da la vuelta: su señora ==se vuelve ligera== a sus ojos (16:4), pierde **kāvōd**. [[Sarai|Sāřay]] la doblega (16:6), y el verbo es **ʿānāh**, ==el mismo que dirá la opresión de [[Yisraʾel|Yisřāʾél]] en [[Mitsřayim]]== (15:13; Éxodo 1:11-12). El eco está construido al revés: la [[Mitsrayim|Mitsřīth]] es doblegada por la casa de la promesa antes de que la casa de la promesa lo sea por [[Mitsrayim|Mitsřayim]].
+Es lo que ocurre aquí. Ella concibe, y la jerarquía se da la vuelta: su señora ==se vuelve ligera== a sus ojos (16:4), pierde **kāvōd**. [[Sarai|Sāřay]] la doblega (16:6), y el verbo es **ʿānāh**, ==el mismo que dirá la opresión de [[Yisraʾel|YisřāʾÉl]] en [[Mitsřayim]]== (15:13; Éxodo 1:11-12). El eco está construido al revés: la [[Mitsrayim|Mitsřīth]] es doblegada por la casa de la promesa antes de que la casa de la promesa lo sea por [[Mitsrayim|Mitsřayim]].
 
 Y ella huye.
 
@@ -49,7 +49,7 @@ En español, «Agar» ha perdido ese soplo.
 
 ## Ver también
 
-Su casa: [[Sarai|Sāřay]], de quien es la **shifḥāh**; [[ʾAvřāhām]]; y [[Yishmaʿeʾl|Yishmāʿéʾl]], su hijo, cuyo **shém** dice *ʾÉl oye*.
+Su casa: [[Sarai|Sāřay]], de quien es la **shifḥāh**; [[ʾAvřāhām]]; y [[Yishmaʿeʾl|YishmāʿÉʾl]], su hijo, cuyo **shém** dice *ʾÉl oye*.
 
 Lo que toca su **shém**: **ʾÉl Řŏʾī**, a quien ella nombra; el **malʾākh** que la encuentra; el *géř*, cuya condición lleva; y [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], el pozo del Viviente que me ve.
 
@@ -65,3 +65,5 @@ Lo que toca su **shém**: **ʾÉl Řŏʾī**, a quien ella nombra; el **malʾāk
 
 1904 · הָגָר
 G28 · Ἁγάρ
+
+Nature : personne

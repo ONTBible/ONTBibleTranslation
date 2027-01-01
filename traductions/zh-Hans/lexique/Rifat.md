@@ -34,3 +34,5 @@
 7384 b · רִיפַת
 
 这个名字见于 *创世记* 10:3。
+
+Nature : personne · peuple

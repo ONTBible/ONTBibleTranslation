@@ -22,7 +22,7 @@ Und doch ist sie gefallen. Um 663 vor unserer Zeitrechnung hat das Heer von [[ʾ
 
 [[Naḥum-le-naviʾ|Naḥūm]] erzählt das der Stadt [[Ninweh|Nīnəwéh]], der Hauptstadt von [[ʾAssur|ʾAshshūř]]. Er fragt sie: „*Bist du besser als Noʾ ʾĀmōn?*“ (*Nahum* 3:8). Was du ihr angetan hast, wird man dir antun.
 
-[[Yirmeyahu|Yiřməyāhū]] und [[Yeḥezqeʾl|Yəḥèzqéʾl]] kündigen noch weitere Schläge gegen sie an. [[Yirmeyahu|Yiřməyāhū]] nennt ihren Gott gleich mit: „*Ich werde gegen [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] von Noʾ vorgehen*“ (*Jeremia* 46:25).
+[[Yirmeyahu|YiřməYāhū]] und [[Yeḥezqeʾl|YəḥèzqÉʾl]] kündigen noch weitere Schläge gegen sie an. [[Yirmeyahu|YiřməYāhū]] nennt ihren Gott gleich mit: „*Ich werde gegen [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] von Noʾ vorgehen*“ (*Jeremia* 46:25).
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Das Land: [[Mitsrayim|Mitsřayim]]. Die Verbündeten: [[Koush|Kūsh]] und [[Put|
 ## Source
 
 4996 · נֹא
+
+Nature : lieu

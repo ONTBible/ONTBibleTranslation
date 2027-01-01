@@ -14,7 +14,7 @@
 
 Pařbāř is a place in the temple of [[Yerushalayim|Yəřūshālayim]], on the west side. *1 Chronicles* 26 sets the posts of the gatekeepers, like a duty roster: “*At the Pařbāř, on the west: four for the road, two for the Pařbāř*” (*1 Chronicles* 26:18). This side falls to [[Shuppim-le-portier|Shuppīm]] and [[Ḥosah|Ḥosāh]] (*1 Chronicles* 26:16).
 
-A very similar word, *Pařwāřīm*, is in the book of *Kings*. The room of [[Netan-Melekh|Nəthan-Mèlèkh]], a man of the palace, was there. Close by, at the entrance to the temple, stood horses offered to the sun. The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has them taken away and burns the chariots of the sun (*2 Kings* 23:11). It is probably the same place.
+A very similar word, *Pařwāřīm*, is in the book of *Kings*. The room of [[Netan-Melekh|Nəthan-Mèlèkh]], a man of the palace, was there. Close by, at the entrance to the temple, stood horses offered to the sun. The **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] has them taken away and burns the chariots of the sun (*2 Kings* 23:11). It is probably the same place.
 
 ## See also
 
@@ -29,3 +29,5 @@ Those who guard this side: [[Shuppim-le-portier|Shuppīm]] and [[Ḥosah|Ḥosā
 ## Source
 
 6503 · פַּרְבָּר
+
+Nature : lieu

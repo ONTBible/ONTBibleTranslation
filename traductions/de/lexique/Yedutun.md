@@ -31,7 +31,7 @@ Am Tag, an dem [[Shelomoh|Shəlomoh]] das Haus weiht, sind die [[Lewi|Ləwiyyim]
 
 ### Der ḥozèh des Königs
 
-Beim großen Pèsaḥ von [[Yoʾshiyyāhū]] stehen die Sänger auf ihrem Posten, ==nach der Ordnung von [[Dawid|Dāwid]], von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], von [[Heman-le-chanteur|Hémān]] und von Yədūthūn, dem **ḥozèh** des Königs== (2. Chronik 35:15). Der Titel folgt auf seinen Namen; im Hebräischen kann man ihn auf ihn allein beziehen oder auf alle drei. [[Heman-le-chanteur|Hémān]] heißt an anderer Stelle ==**ḥozèh** des Königs== (1. Chronik 25:5) und [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] ==der **ḥozèh**== (2. Chronik 29:30).
+Beim großen Pèsaḥ von [[YoʾshiYYāhū]] stehen die Sänger auf ihrem Posten, ==nach der Ordnung von [[Dawid|Dāwid]], von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], von [[Heman-le-chanteur|Hémān]] und von Yədūthūn, dem **ḥozèh** des Königs== (2. Chronik 35:15). Der Titel folgt auf seinen Namen; im Hebräischen kann man ihn auf ihn allein beziehen oder auf alle drei. [[Heman-le-chanteur|Hémān]] heißt an anderer Stelle ==**ḥozèh** des Königs== (1. Chronik 25:5) und [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] ==der **ḥozèh**== (2. Chronik 29:30).
 
 ### Die Psalmen
 
@@ -41,7 +41,7 @@ Der Psalm 39 trägt auch den Namen von [[Dāwid]], und er beginnt mit einem Schw
 
 ## Siehe auch
 
-Mit ihm: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Dāwid]], [[Shelomoh|Shəlomoh]]. Beim Pèsaḥ: [[Yoʾshiyyāhū]].
+Mit ihm: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Dāwid]], [[Shelomoh|Shəlomoh]]. Beim Pèsaḥ: [[YoʾshiYYāhū]].
 
 Was er ist: **ḥozèh**. Was er besingt: **ḥèsèd**.
 
@@ -62,3 +62,5 @@ Eine weitere Person trägt ihn.
 — · יְדוּתוּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3038 gehört ihnen allen.
+
+Nature : personne

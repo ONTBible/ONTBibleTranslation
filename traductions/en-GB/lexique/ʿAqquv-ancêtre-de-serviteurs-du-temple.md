@@ -23,7 +23,7 @@ The sons of ʿAqqūv are servants of the temple, counted at the return from [[Ba
 Three other people bear it.
 
 - [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv, head of a family of gatekeepers]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, son of ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, son of ʾÈlYōʿénay]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv, who explains the tōřāh]]
 
 ## How we know this
@@ -38,3 +38,5 @@ Three other people bear it.
 — · עַקּוּב
 
 Several people bear this name; the number 6126 belongs to all of them.
+
+Nature : personne

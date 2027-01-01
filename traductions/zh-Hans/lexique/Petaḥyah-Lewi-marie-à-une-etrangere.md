@@ -1,4 +1,4 @@
-# Pəthaḥyāh（珀撒合雅¯°），娶了外族女人的 Léwī（莱威¯）
+# PəthaḥYāh（珀撒合雅¯°），娶了外族女人的 Léwī（莱威¯）
 
 ## 读音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Pəthaḥyāh* / פְּתַחְיָה）（珀撒合雅¯°）的意思是“Yāh 打开了”，来自 *pāthaḥ*，打开。Yāh 是 **YHWH** 的简短形式。
+（*PəthaḥYāh* / פְּתַחְיָה）（珀撒合雅¯°）的意思是“Yāh 打开了”，来自 *pāthaḥ*，打开。Yāh 是 **YHWH** 的简短形式。
 
 ## 后来，也许站在台上
 
-Pəthaḥyāh（珀撒合雅¯°）是 [[Lewi|Léwī]]（莱威¯）支派的人。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）查问的时候，发现他娶了外族女人。他的名字排在 [[Qelayah|Qélāyāh]]（楷拉¯雅¯°）和 [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]]（耶胡¯达¯°）之间（*以斯拉记* 10:23）。
+PəthaḥYāh（珀撒合雅¯°）是 [[Lewi|Léwī]]（莱威¯）支派的人。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）查问的时候，发现他娶了外族女人。他的名字排在 [[Qelayah|Qélāyāh]]（楷拉¯雅¯°）和 [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]]（耶胡¯达¯°）之间（*以斯拉记* 10:23）。
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，百姓禁食，承认自己的过错。有几个人招呼他们站起来称颂上帝，其中有一个 [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]]（珀撒合雅¯°），也是 [[Lewi|Léwī]]（莱威¯）族的人（*尼希米记* 9:5）。可能就是同一个人。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时代，百姓禁食，承认自己的过错。有几个人招呼他们站起来称颂上帝，其中有一个 [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh]]（珀撒合雅¯°），也是 [[Lewi|Léwī]]（莱威¯）族的人（*尼希米记* 9:5）。可能就是同一个人。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh（珀撒合雅¯°），呼吁众人称颂的 Léwī（莱威¯）]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh（珀撒合雅¯°），Məshézavʾél（默谢扎弗埃勒）的儿子]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh（珀撒合雅¯°），第十九班的 kohén（科亥恩）]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh（珀撒合雅¯°），呼吁众人称颂的 Léwī（莱威¯）]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh（珀撒合雅¯°），MəshézavʾÉl（默谢扎弗埃勒）的儿子]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh（珀撒合雅¯°），第十九班的 kohén（科亥恩）]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@ Pəthaḥyāh（珀撒合雅¯°）是 [[Lewi|Léwī]]（莱威¯）支派的人
 — · פְּתַחְיָה
 
 叫这个名字的不止一个人；编号 6611 是他们共用的。
+
+Nature : personne

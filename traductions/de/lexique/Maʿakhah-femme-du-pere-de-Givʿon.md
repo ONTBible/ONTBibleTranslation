@@ -14,13 +14,13 @@
 
 ## Eine Mutter, genannt in Givʿōn
 
-„*In [[Givʿon|Givʿōn]] wohnte der Vater von [[Givʿon|Givʿōn]], und der Name seiner* **ʾishshāh** *war Maʿăkhāh*“ (*1. Chronik* 8:29). „Vater“ einer Stadt bedeutet hier der, der sie gegründet hat oder der sie leitet. Die erste Stelle gibt seinen Namen nicht an. Die zweite nennt ihn [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] (*1. Chronik* 9:35).
+„*In [[Givʿon|Givʿōn]] wohnte der Vater von [[Givʿon|Givʿōn]], und der Name seiner* **ʾishshāh** *war Maʿăkhāh*“ (*1. Chronik* 8:29). „Vater“ einer Stadt bedeutet hier der, der sie gegründet hat oder der sie leitet. Die erste Stelle gibt seinen Namen nicht an. Die zweite nennt ihn [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] (*1. Chronik* 9:35).
 
 Ihr Erstgeborener ist [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Unter den anderen Söhnen sind ein Qīsh und ein [[Ner-fils-de-ʾAviʾel|Néř]]: Das sind Namen aus der Familie des Königs [[Shaʾul-fils-de-Qish|Shāʾūl]]. Maʿăkhāh ist also vielleicht eine seiner Vorfahrinnen, aber der Text verbindet die beiden Familien nicht klar.
 
 ## Siehe auch
 
-Der **ʾīsh**: [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]].
+Der **ʾīsh**: [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]].
 
 Die Kinder: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] und [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -32,7 +32,7 @@ Sieben weitere Personen tragen ihn.
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh, Nebenfrau von Kālév]]
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh, Kind von Nāḥōř]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, Tochter von Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, Mutter von ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, Mutter von ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, Elternteil von Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh von Mākhīř]]
 
@@ -48,3 +48,5 @@ Sieben weitere Personen tragen ihn.
 — · מַעֲכָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4601 gehört ihnen allen.
+
+Nature : personne

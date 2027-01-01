@@ -18,9 +18,9 @@ Most often, the word helps to name a place, the [[Mont-des-Oliviers|Mount of Oli
 
 ### The grafted tree
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] speaks to someone from the **gōyim** as to a wild branch, grafted in among the others: now he has a share “*in the root, in the richness of the* elaia” (*Romans* 11:17). The natural branches are those of [[Yisraʾel|Yisřāʾél]]. ==He does not carry the root; the root carries him== (*Romans* 11:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] speaks to someone from the **gōyim** as to a wild branch, grafted in among the others: now he has a share “*in the root, in the richness of the* elaia” (*Romans* 11:17). The natural branches are those of [[Yisraʾel|YisřāʾÉl]]. ==He does not carry the root; the root carries him== (*Romans* 11:18).
 
-In *Revelation*, two witnesses are called “*the two* elaiai *and the two lampstands*” that stand before the Lord of the **ʾèřèts** (*Revelation* 11:4). [[Zekharyah-le-naviʾ|Zəkhařyāh]] had seen two olive trees, one on each side of a golden lampstand (*Zechariah* 4:3).
+In *Revelation*, two witnesses are called “*the two* elaiai *and the two lampstands*” that stand before the Lord of the **ʾèřèts** (*Revelation* 11:4). [[Zekharyah-le-naviʾ|ZəkhařYāh]] had seen two olive trees, one on each side of a golden lampstand (*Zechariah* 4:3).
 
 ## How we know this
 

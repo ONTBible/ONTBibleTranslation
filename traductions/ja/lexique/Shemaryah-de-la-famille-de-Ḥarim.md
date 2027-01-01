@@ -1,4 +1,4 @@
-# Shəmařyāh（シェ˘マㇽヤー）、Ḥāřim（ʿハーリㇺ）の一族の人
+# ShəmařYāh（シェ˘マㇽヤー）、Ḥāřim（ʿハーリㇺ）の一族の人
 
 ## 発音
 
@@ -11,18 +11,18 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmařyāh* / שְׁמַרְיָה)（シェ˘マㇽヤー）は「**YHWH**は守った」という意味です。
+(*ShəmařYāh* / שְׁמַרְיָה)（シェ˘マㇽヤー）は「**YHWH**は守った」という意味です。
 
 ## 八番目、最後の人
 
-[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）で、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族が終わります。ほかの民の女をめとった、合わせて八人です（*エズラ記* 10:31-32）。九節先では、もう一人の[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）が同じことをしています（*エズラ記* 10:41）。何世紀も前、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王である**mèlèkh**（メレ゚ッㇸ）の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の[[Shemaryah-fils-de-Reḥavʿam|息子の一人]]も、この名でした（*歴代誌下* 11:19）。こちらの[[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]（シェ˘マㇽヤー）について分かっているのは、一族と結婚のことだけです。
+[[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh]]（シェ˘マㇽヤー）で、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族が終わります。ほかの民の女をめとった、合わせて八人です（*エズラ記* 10:31-32）。九節先では、もう一人の[[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh]]（シェ˘マㇽヤー）が同じことをしています（*エズラ記* 10:41）。何世紀も前、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王である**mèlèkh**（メレ゚ッㇸ）の[[Reḥavʿam|Řəḥavʿām]]（レ˘ʿハヴʿアーㇺ）の[[Shemaryah-fils-de-Reḥavʿam|息子の一人]]も、この名でした（*歴代誌下* 11:19）。こちらの[[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh]]（シェ˘マㇽヤー）について分かっているのは、一族と結婚のことだけです。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh（シェ˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh（シェ˘マㇽヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh（シェ˘マㇽヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh（シェ˘マㇽヤー）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の息子]]
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@
 — · שְׁמַרְיָה
 
 この名を持つ人は何人もいます。8114番は、その全員に共通の番号です。
+
+Nature : personne

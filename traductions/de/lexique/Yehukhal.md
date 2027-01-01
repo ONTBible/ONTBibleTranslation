@@ -15,17 +15,17 @@
 
 ## Bete für uns
 
-Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] hört nicht auf [[Yirmeyahu|Yiřməyāhū]], aber er braucht ihn. Er schickt Yəhūkhal und den **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] zu ihm, mit dieser Bitte: „*Bete doch für uns zu **YHWH**, unserem **ʾĔlohīm***“ (*Jeremia* 37:3). Das Heer von [[Mitsrayim|Mitsřayim]] rückt heran, und das von [[Bavel|Bāvèl]] hat gerade die Belagerung aufgehoben. Man hofft, dass die Gefahr vorüber ist.
+Der **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] hört nicht auf [[Yirmeyahu|YiřməYāhū]], aber er braucht ihn. Er schickt Yəhūkhal und den **kohén** [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]] zu ihm, mit dieser Bitte: „*Bete doch für uns zu **YHWH**, unserem **ʾĔlohīm***“ (*Jeremia* 37:3). Das Heer von [[Mitsrayim|Mitsřayim]] rückt heran, und das von [[Bavel|Bāvèl]] hat gerade die Belagerung aufgehoben. Man hofft, dass die Gefahr vorüber ist.
 
 Die Antwort enttäuscht: Die Leute von [[Bavel|Bāvèl]] werden zurückkommen und die Stadt verbrennen.
 
 ## Er soll sterben
 
-Später hört Yəhūkhal wieder [[Yirmeyahu|Yiřməyāhū]] zu, der dem ganzen Volk sagt, es solle hinausgehen und sich ergeben. Er ist einer der vier Männer, die vom **mèlèkh** seinen Tod verlangen (*Jeremia* 38:1-4). Sie erreichen, dass man ihn ihnen ausliefert, und lassen ihn in eine Zisterne voll Schlamm hinab.
+Später hört Yəhūkhal wieder [[Yirmeyahu|YiřməYāhū]] zu, der dem ganzen Volk sagt, es solle hinausgehen und sich ergeben. Er ist einer der vier Männer, die vom **mèlèkh** seinen Tod verlangen (*Jeremia* 38:1-4). Sie erreichen, dass man ihn ihnen ausliefert, und lassen ihn in eine Zisterne voll Schlamm hinab.
 
 ## Siehe auch
 
-Das Haus: [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]], der Vater.
+Das Haus: [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh]], der Vater.
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Das Haus: [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]], der Vater.
 ## Source
 
 3081 · יְהוּכַל
+
+Nature : personne

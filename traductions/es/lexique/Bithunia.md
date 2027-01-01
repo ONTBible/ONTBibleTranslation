@@ -40,3 +40,5 @@ Los otros cuatro países de la carta: [[Pontos]], [[Galatia]], [[Kappadokia]], [
 ## Source
 
 G978 · Βιθυνία
+
+Nature : lieu

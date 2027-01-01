@@ -22,7 +22,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hilft hier
 
 ### In einem Buch
 
-Das Wort kann auch geschrieben sein. Bei *Matthäus* zitiert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die *profēteia* von [[Yeshaʿyahu|Yəshaʿyāhū]] (*Matthäus* 13:14). Die *Offenbarung*, in der das Wort siebenmal vorkommt, stellt sich selbst so vor: „*Glücklich, wer die Worte der* profēteia *liest, und die, die sie hören*“ (*Offenbarung* 1:3).
+Das Wort kann auch geschrieben sein. Bei *Matthäus* zitiert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die *profēteia* von [[Yeshaʿyahu|YəshaʿYāhū]] (*Matthäus* 13:14). Die *Offenbarung*, in der das Wort siebenmal vorkommt, stellt sich selbst so vor: „*Glücklich, wer die Worte der* profēteia *liest, und die, die sie hören*“ (*Offenbarung* 1:3).
 
 Ein Satz bleibt offen: Keine *profēteia* der Schrift „*ist Sache einer eigenen Deutung*“ (*2. Petrus* 1:20). Gemeint sein kann der, der sie liest, oder der, der sie gesprochen hat.
 

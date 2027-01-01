@@ -29,3 +29,5 @@ Yōqīm（约¯季¯姆）排在 [[Shelah|Shélāh]]（谢拉¯°）的儿子里
 ## Source
 
 3137 · יוֹקִים
+
+Nature : personne

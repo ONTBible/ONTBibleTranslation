@@ -14,7 +14,7 @@
 
 ## La ciudad del primer rey
 
-Antes de que un rey reine en [[Yisraʾel|Yisřāʾél]], [[ʾEdom|ʾĔdōm]] ya ha tenido ocho. *Génesis* 36 da la lista. El primero es [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], hijo de [[Beʿor-pere-de-Belaʿ|Bəʿōř]], «*y el nombre de su ciudad era Dinhāvāh*» (*Génesis* 36:32).
+Antes de que un rey reine en [[Yisraʾel|YisřāʾÉl]], [[ʾEdom|ʾĔdōm]] ya ha tenido ocho. *Génesis* 36 da la lista. El primero es [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], hijo de [[Beʿor-pere-de-Belaʿ|Bəʿōř]], «*y el nombre de su ciudad era Dinhāvāh*» (*Génesis* 36:32).
 
 El país de [[ʾEdom|ʾĔdōm]] se extiende al mediodía del mar de la Sal. Nadie ha encontrado la ciudad. Se ha propuesto un lugar a oriente del mar de la Sal, en el antiguo país de [[Moʾav|Mōʾāv]], pero parece demasiado lejos hacia el septentrión.
 
@@ -33,3 +33,5 @@ Su rey: [[Belaʿ-fils-de-Beʿor|Bèlaʿ]]. Su país: [[ʾEdom|ʾĔdōm]].
 ## Source
 
 1838 · דִּנְהָבָה
+
+Nature : lieu

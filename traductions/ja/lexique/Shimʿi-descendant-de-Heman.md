@@ -14,13 +14,13 @@
 
 ## 楽を奏でる手
 
-[[Heman-le-chanteur|Hémān]]（ヘーマーン）とその息子たちは、**YHWH**の家でシンバルと竪琴を奏でていました（*歴代誌上* 25:6）。Shimʿī（シㇺʿイー）はその一族の人です。こんどは[[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）とともに、運び出し、清めるために来ます（*歴代誌下* 29:14）。その少し後、[[Shimʿi-frere-de-Konanyahu|Shimʿī]]（シㇺʿイー）という人が神殿の倉の世話をしています（*歴代誌下* 31:12）。同じ人かどうか、本文は語っていません。
+[[Heman-le-chanteur|Hémān]]（ヘーマーン）とその息子たちは、**YHWH**の家でシンバルと竪琴を奏でていました（*歴代誌上* 25:6）。Shimʿī（シㇺʿイー）はその一族の人です。こんどは[[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）とともに、運び出し、清めるために来ます（*歴代誌下* 29:14）。その少し後、[[Shimʿi-frere-de-Konanyahu|Shimʿī]]（シㇺʿイー）という人が神殿の倉の世話をしています（*歴代誌下* 31:12）。同じ人かどうか、本文は語っていません。
 
 ## あわせて読む
 
 家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）。
+兄弟：[[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -37,9 +37,9 @@
 - [[Shimʿi-fils-de-Gog|Shimʿī（シㇺʿイー）、Gōg（ゴーㇰ゙）の息子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（シㇺʿイー）、Iōsēkh（イオーセーッㇸ′）の息子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（シㇺʿイー）、Livnī（リ゚ヴニー）の息子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、Pədāyāh（ペ˘ダーヤー）の息子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、PədāYāh（ペ˘ダーヤー）の息子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（シㇺʿイー）、Zakkūř（ザックーㇽ）の息子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（シㇺʿイー）、Dāwid（ダーウィㇳ゙）のぶどう畑の番人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（シㇺʿイー）、Mořdŏkhay（モㇽド˘ッハィ）の祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（シㇺʿイー）、Yāqīm（ヤーʿキーㇺ）の父]]
@@ -56,3 +56,5 @@
 — · שִׁמְעִי
 
 この名を持つ人は何人もいます。8096番は、その全員に共通の番号です。
+
+Nature : personne

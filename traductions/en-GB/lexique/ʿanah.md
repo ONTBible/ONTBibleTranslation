@@ -23,7 +23,7 @@ English Bibles need several words here, and so the thread disappears. In the Kin
 
 ## A king's word
 
-A neighbour of [[Yisraʾel|Yisřāʾél]] had it carved in stone. About 840 BCE, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Moʾav|Mōʾāv]], sets up a basalt stele. On it he tells that [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[Yisraʾel|Yisřāʾél]], had “*bent [[Moʾav|Mōʾāv]] down for long days*”. ==It is our verb==, in a sister language of Hebrew. This time, [[Yisraʾel|Yisřāʾél]] is the one doing it.
+A neighbour of [[Yisraʾel|YisřāʾÉl]] had it carved in stone. About 840 BCE, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Moʾav|Mōʾāv]], sets up a basalt stele. On it he tells that [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[Yisraʾel|YisřāʾÉl]], had “*bent [[Moʾav|Mōʾāv]] down for long days*”. ==It is our verb==, in a sister language of Hebrew. This time, [[Yisraʾel|YisřāʾÉl]] is the one doing it.
 
 ## In the sleeper's own house
 

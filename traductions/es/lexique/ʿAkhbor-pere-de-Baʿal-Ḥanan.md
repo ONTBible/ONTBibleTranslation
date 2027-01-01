@@ -20,7 +20,7 @@ La lista dice de dónde venían todos los demás reyes. Para ʿAkhbōř y su hij
 
 ## Otro ʿAkhbōř
 
-*1 Crónicas* 1:49 lo nombra una última vez. Siglos después, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servirá al **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 22:12). Es de [[Yehudah|Yəhūdāh]] y no tiene nada que ver con el padre de [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*1 Crónicas* 1:49 lo nombra una última vez. Siglos después, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servirá al **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 22:12). Es de [[Yehudah|Yəhūdāh]] y no tiene nada que ver con el padre de [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Ver también
 
@@ -30,7 +30,7 @@ Su hijo: [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 Otra persona lo lleva.
 
-- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř, hijo de Mīkhāyāh]]
+- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř, hijo de MīkhāYāh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · עַכְבּוֹר
 
 Varias personas llevan este nombre; el número 5907 es el de todas ellas.
+
+Nature : personne

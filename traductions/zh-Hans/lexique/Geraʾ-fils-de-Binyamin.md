@@ -20,7 +20,7 @@
 
 ## “Géřāʾ（盖喇¯′）的儿子”
 
-在 **shofətīm**（硕孚提¯姆）的时代，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）向 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的 **mèlèkh**（麦列赫） [[ʿEglon|ʿÈglōn]]（爱格罗¯恩）进贡。送贡物的人是“*Géřāʾ（盖喇¯′）的儿子* [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]（埃胡¯德）”，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的一个左撇子。他把一把剑藏在衣服底下，杀了那个王（*士师记* 3:15-21）。
+在 **shofətīm**（硕孚提¯姆）的时代，[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）向 [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的 **mèlèkh**（麦列赫） [[ʿEglon|ʿÈglōn]]（爱格罗¯恩）进贡。送贡物的人是“*Géřāʾ（盖喇¯′）的儿子* [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]（埃胡¯德）”，[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派的一个左撇子。他把一把剑藏在衣服底下，杀了那个王（*士师记* 3:15-21）。
 
 这两个人相隔好几百年。“Géřāʾ（盖喇¯′）的儿子”在这里也许是说“Géřāʾ（盖喇¯′）家族的人”，除非 [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]（埃胡¯德）的父亲正好和祖先同名。到了 [[Dawid|Dāwid]]（达¯威德）的时代，支派里还有一个 Géřāʾ（盖喇¯′）：他的儿子 [[Shimʿi-fils-de-Geraʾ|Shimʿī]]（席姆依¯）辱骂正在逃难的 **mèlèkh**（麦列赫；*撒母耳记下* 16:5）。
 
@@ -28,7 +28,7 @@
 
 家人：父亲 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）、[[ʾAshbel|ʾAshbél]]（阿什贝勒）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（纳亚˘玛¯恩）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（啰′什）、[[Muppim|Muppīm]]（穆普皮¯姆）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（户普皮¯姆）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（阿尔德）、[[ʾAḥiram|ʾĂḥīřām]]（阿˘希¯喇¯姆）和 [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（耶迪¯亚˘埃勒）。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）、[[ʾAshbel|ʾAshbél]]（阿什贝勒）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（纳亚˘玛¯恩）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（啰′什）、[[Muppim|Muppīm]]（穆普皮¯姆）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（户普皮¯姆）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（阿尔德）、[[ʾAḥiram|ʾĂḥīřām]]（阿˘希¯喇¯姆）和 [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）。
 
 也许是他的后代：[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]（埃胡¯德）。
 
@@ -52,3 +52,5 @@
 — · גֵּרָא
 
 叫这个名字的不止一个人；编号 1617 是他们共用的。
+
+Nature : personne

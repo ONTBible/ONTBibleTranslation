@@ -28,3 +28,5 @@ In der Liste der Könige kommt die Stadt gleich nach [[Tappuaḥ|Tappūaḥ]]. M
 ## Source
 
 2660 b · חֵפֶר
+
+Nature : lieu

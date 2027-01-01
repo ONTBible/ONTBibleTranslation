@@ -30,3 +30,5 @@
 ## Source
 
 8493 · תִּירְיָא
+
+Nature : personne

@@ -31,3 +31,5 @@ Sus hermanos: [[Golyat|Golyath]], [[Yishbo-Benov|Yishbō Bənov]] y [[Saf]].
 ## Source
 
 3902 · לַחְמִי
+
+Nature : personne

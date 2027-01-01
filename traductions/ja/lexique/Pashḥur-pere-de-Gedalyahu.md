@@ -1,4 +1,4 @@
-# Pashḥūř（パㇱʿフーㇽ）、Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）の父
+# Pashḥūř（パㇱʿフーㇽ）、GədalYāhū（ゲ˘ダㇽ゚ヤーフー）の父
 
 ## 発音
 
@@ -15,13 +15,13 @@
 
 ## 一つの節に二人のPashḥūř（パㇱʿフーㇽ）
 
-*エレミヤ書* 38:1は「*Pashḥūř（パㇱʿフーㇽ）の息子[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]*（ゲ˘ダㇽ゚ヤーフー）」の名を挙げ、少し先で「[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（マㇽ゚キッヤー）*の息子[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*（パㇱʿフーㇽ）」の名を挙げます。一人目は[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）の父です。二人目は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の死を望む一団の一人です。
+*エレミヤ書* 38:1は「*Pashḥūř（パㇱʿフーㇽ）の息子[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]*（ゲ˘ダㇽ゚ヤーフー）」の名を挙げ、少し先で「[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]（マㇽ゚キッヤー）*の息子[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*（パㇱʿフーㇽ）」の名を挙げます。一人目は[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）の父です。二人目は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の死を望む一団の一人です。
 
-[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）の父は、[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）に枷をはめた**kohén**（コヘーン）、[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（イㇺメーㇽ）の息子[[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（パㇱʿフーㇽ）でしょうか。そうだとすれば、息子は父の争いを引き継いだことになります。ありうることですが、本文は語っていません。
+[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）の父は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）に枷をはめた**kohén**（コヘーン）、[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（イㇺメーㇽ）の息子[[Pashḥur-fils-d-ʾImmer|Pashḥūř]]（パㇱʿフーㇽ）でしょうか。そうだとすれば、息子は父の争いを引き継いだことになります。ありうることですが、本文は語っていません。
 
 ## あわせて読む
 
-息子：[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]（ゲ˘ダㇽ゚ヤーフー）。
+息子：[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]（ゲ˘ダㇽ゚ヤーフー）。
 
 ## 同じ名の人
 
@@ -29,7 +29,7 @@
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř（パㇱʿフーㇽ）、kohănīm（コハ˘ニーㇺ）の一族の先祖]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř（パㇱʿフーㇽ）、ʾImméř（イㇺメーㇽ）の息子]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（パㇱʿフーㇽ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、Malkiyyāh（マㇽ゚キッヤー）の息子]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（パㇱʿフーㇽ）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、MalkiYYāh（マㇽ゚キッヤー）の息子]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（パㇱʿフーㇽ）、誓約に印を押したkohén（コヘーン）]]
 
 ## どうして分かるのか
@@ -44,3 +44,5 @@
 — · פַּשְׁחוּר
 
 この名を持つ人は何人もいます。6583番は、その全員に共通の番号です。
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## Del lado bueno
 
-Cuando [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclama rey antes de la muerte de [[Dawid|Dāwid]], un Shimʿī está entre los que no lo siguen (*1 Reyes* 1:8).
+Cuando [[ʾAdoniyyah|ʾĂdoniYYāhū]] se proclama rey antes de la muerte de [[Dawid|Dāwid]], un Shimʿī está entre los que no lo siguen (*1 Reyes* 1:8).
 
 Bajo [[Shelomoh|Shəlomoh]], doce administradores alimentan la casa del rey, cada uno un mes al año. El de [[Binyamin|Binyāmin]] es «*Shimʿī, hijo de [[ʾElaʾ|ʾÉlāʾ]]*» (*1 Reyes* 4:18). Es quizá el mismo hombre, recompensado por su fidelidad. El primer versículo no da el nombre de su padre.
 
@@ -39,9 +39,9 @@ Otras 17 personas lo llevan.
 - [[Shimʿi-fils-de-Gog|Shimʿī, hijo de Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, hijo de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, hijo de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, hijo de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, hijo de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, hijo de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, hermano de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, guardián de las viñas de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, abuelo de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, padre de Yāqīm]]
@@ -58,3 +58,5 @@ Otras 17 personas lo llevan.
 — · שִׁמְעִי
 
 Varias personas llevan este nombre; el número 8096 es el de todas ellas.
+
+Nature : personne

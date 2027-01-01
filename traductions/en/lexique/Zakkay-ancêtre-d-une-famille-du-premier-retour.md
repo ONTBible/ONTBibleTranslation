@@ -29,3 +29,5 @@ One other person bears it.
 ## Source
 
 2140 · זַכַּי
+
+Nature : personne

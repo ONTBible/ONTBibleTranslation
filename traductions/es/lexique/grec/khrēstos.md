@@ -16,7 +16,7 @@ El que ha bebido vino añejo no quiere del nuevo: «*El añejo es* khrēstos» (
 
 De una persona, la palabra dice la bondad que hace bien. El Altísimo «*es* khrēstos *con los ingratos y los malos*» (*Lucas* 6:35).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 22 de los 24 usos traducen (**tōv** / טוֹב | *khrēstos* / χρηστός), «bueno, agradable». Así, [[Yirmeyahu|Yiřməyāhū]] ve una cesta de higos muy buenos, y otra de higos que no se pueden comer (*Jeremías* 24:2).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 22 de los 24 usos traducen (**tōv** / טוֹב | *khrēstos* / χρηστός), «bueno, agradable». Así, [[Yirmeyahu|YiřməYāhū]] ve una cesta de higos muy buenos, y otra de higos que no se pueden comer (*Jeremías* 24:2).
 
 ## Cómo lo sabemos
 

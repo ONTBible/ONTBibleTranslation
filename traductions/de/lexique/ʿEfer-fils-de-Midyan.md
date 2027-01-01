@@ -11,11 +11,11 @@
 
 (*ʿÉfèř* / עֵפֶר). Man weiß nicht, was dieser Name bedeutet. Man hat ihn mit *ʿofèř* verbunden, dem jungen Hirsch oder der jungen Gazelle, ohne Gewissheit.
 
-## Ein Name, der in Yisřāʾél wieder auftaucht
+## Ein Name, der in YisřāʾÉl wieder auftaucht
 
 ʿÉfèř ist der zweite Sohn von [[Midyan|Midyān]], gleich nach [[ʿEfah-fils-de-Midyan|ʿÉfāh]] (*Genesis* 25:4). Die beiden Namen beginnen mit demselben Laut.
 
-Er lebt in der Gegend von Arabien, wohin sein Großvater [[ʾAvraham|ʾAvřāhām]] die Söhne von [[Qeturah|Qətūřāh]] geschickt hat. Viel später tragen zwei Männer aus [[Yisraʾel|Yisřāʾél]] denselben Namen, der eine in [[Yehudah|Yəhūdāh]] (*1. Chronik* 4:17), der andere in [[Menashsheh|Mənashshèh]] (*1. Chronik* 5:24).
+Er lebt in der Gegend von Arabien, wohin sein Großvater [[ʾAvraham|ʾAvřāhām]] die Söhne von [[Qeturah|Qətūřāh]] geschickt hat. Viel später tragen zwei Männer aus [[Yisraʾel|YisřāʾÉl]] denselben Namen, der eine in [[Yehudah|Yəhūdāh]] (*1. Chronik* 4:17), der andere in [[Menashsheh|Mənashshèh]] (*1. Chronik* 5:24).
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · עֵפֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6081 gehört ihnen allen.
+
+Nature : personne

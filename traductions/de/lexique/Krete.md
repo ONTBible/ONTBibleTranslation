@@ -37,3 +37,5 @@ Es ist Kreta, die größte der griechischen Inseln, 260 Kilometer lang. [[Ioudai
 ## Source
 
 G2914 · Κρήτη
+
+Nature : lieu

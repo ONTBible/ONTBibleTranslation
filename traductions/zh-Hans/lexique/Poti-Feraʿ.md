@@ -19,7 +19,7 @@ Pōtī-Fèřaʿ（波¯提¯-斐喇鄂）是 **kohén**（科亥恩）：他在 
 
 ## 两个支派的外祖父
 
-这样，Pōtī-Fèřaʿ（波¯提¯-斐喇鄂）就成了 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）的岳父，而这个希伯来人不久以前还关在牢里。他的外孙 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）和 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆），后来成了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）两个支派的名字（*创世记* 46:20）。
+这样，Pōtī-Fèřaʿ（波¯提¯-斐喇鄂）就成了 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）的岳父，而这个希伯来人不久以前还关在牢里。他的外孙 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）和 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆），后来成了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）两个支派的名字（*创世记* 46:20）。
 
 后来，饥荒逼得 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的人把田地卖给 [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°）。那地的 **kohănīm**（科哈˘尼¯姆）却保住了自己的田，因为 [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°）供养他们（*创世记* 47:22）。Pōtī-Fèřaʿ（波¯提¯-斐喇鄂）那时是不是还活着，文本没有说。
 
@@ -36,3 +36,5 @@ Pōtī-Fèřaʿ（波¯提¯-斐喇鄂）是 **kohén**（科亥恩）：他在 
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

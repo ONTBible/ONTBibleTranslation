@@ -46,3 +46,5 @@ Otra persona lo lleva.
 — · חִירָם
 
 Varias personas llevan este nombre; el número 2438 es el de todas ellas.
+
+Nature : personne

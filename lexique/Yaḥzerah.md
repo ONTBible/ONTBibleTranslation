@@ -14,7 +14,7 @@
 
 ## Lu une seule fois
 
-Yaḥzéřāh est au milieu d'une lignée de **kohănīm** : fils de [[Meshullam-fils-de-Meshillemit|Məshullām]], père de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] (*1 Chroniques* 9:12). La lignée appartient à [[Maʿsay]], qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]].
+Yaḥzéřāh est au milieu d'une lignée de **kohănīm** : fils de [[Meshullam-fils-de-Meshillemit|Məshullām]], père de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]] (*1 Chroniques* 9:12). La lignée appartient à [[Maʿsay]], qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]].
 
 *Néhémie* 11:13 recopie à peu près la même suite. Là où l'on attend Yaḥzéřāh, on lit ʾAḥzay. Les deux noms ont des lettres en commun. L'un est peut-être une autre forme de l'autre.
 
@@ -22,7 +22,7 @@ Yaḥzéřāh est au milieu d'une lignée de **kohănīm** : fils de [[Meshulla
 
 Sa maison : [[Meshullam-fils-de-Meshillemit|Məshullām]] son père.
 
-Son fils : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]].
+Son fils : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]].
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Son fils : [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]].
 ## Source
 
 3170 · יַחְזֵרָה
+
+Nature : personne

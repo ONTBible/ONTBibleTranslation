@@ -43,3 +43,5 @@ One other person bears it.
 — · שַׁעַף
 
 Several people bear this name; the number 8174 belongs to all of them.
+
+Nature : personne

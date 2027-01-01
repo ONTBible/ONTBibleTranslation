@@ -25,9 +25,9 @@
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），YaʿăziYYāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），ḤammūʾÉl（海姆穆¯埃勒）的儿子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
@@ -42,3 +42,5 @@
 — · זַכּוּר
 
 叫这个名字的不止一个人；编号 2139 是他们共用的。
+
+Nature : personne

@@ -16,7 +16,7 @@ He is ninety-nine years old when his name is changed. “*You will no longer be 
 
 The verse itself explains the name (*ʾAvřāhām* / אַבְרָהָם) by playing on the sounds: *ʾav*, father, and *hămōn*, ==multitude==. *ʾAvřām* spoke of an exalted father. The new name speaks of those who will come. Scholars debate the exact origin of the word; ==the meaning the story gives it is clear==.
 
-Imagine him the next day. Someone calls him from the other end of the camp: “Father of a multitude!” And he has only one son, [[Yishmaʿeʾl|Yishmāʿéʾl]], born of [[Hāgāř]], the **shifḥāh**. ==Every time someone says his name, they say what is not there yet.== [[Yitsḥaq|Yitsḥāq]] will be born a year later (*Genesis* 21:5).
+Imagine him the next day. Someone calls him from the other end of the camp: “Father of a multitude!” And he has only one son, [[Yishmaʿeʾl|YishmāʿÉʾl]], born of [[Hāgāř]], the **shifḥāh**. ==Every time someone says his name, they say what is not there yet.== [[Yitsḥaq|Yitsḥāq]] will be born a year later (*Genesis* 21:5).
 
 The same day, [[Sarai|Sāřay]] his **ʾishshāh** becomes [[Sāřāh]].
 
@@ -50,7 +50,7 @@ Greek calls him (*Abraam* / Ἀβραάμ). Compared with the Hebrew (*ʾAvřāh
 
 What he was: [[ʾAvřām]].
 
-His house: [[Sāřāh]] his **ʾishshāh**, [[Hāgāř]] the **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] and [[Yitsḥaq|Yitsḥāq]].
+His house: [[Sāřāh]] his **ʾishshāh**, [[Hāgāř]] the **shifḥāh**, [[Yishmaʿeʾl|YishmāʿÉʾl]] and [[Yitsḥaq|Yitsḥāq]].
 
 His line: he descends from [[Shem-fils-de-Noaḥ|Shém]] through [[ʿEver|ʿÉvèř]].
 
@@ -66,3 +66,5 @@ What his **shém** touches: the **Bəřīth**, the **mīlāh**, **ʾÉl Shadday*
 
 85 · אַבְרָהָם
 G11 · Ἀβραάμ
+
+Nature : personne

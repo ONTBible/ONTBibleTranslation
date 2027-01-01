@@ -36,3 +36,5 @@ Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèm�
 ## Source
 
 1306 · בִּרְשַׁע
+
+Nature : personne

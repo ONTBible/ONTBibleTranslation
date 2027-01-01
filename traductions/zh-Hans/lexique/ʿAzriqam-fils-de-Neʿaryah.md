@@ -1,4 +1,4 @@
-# ʿAzřīqām（亚兹哩¯喀¯姆），Nəʿařyāh（讷亚尔雅¯°）的儿子
+# ʿAzřīqām（亚兹哩¯喀¯姆），NəʿařYāh（讷亚尔雅¯°）的儿子
 
 ## 读音
 
@@ -15,13 +15,13 @@
 
 ## 三兄弟里的最后一个
 
-[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）是 [[Dawid|Dāwid]]（达¯威德）的后代，有三个儿子，ʿAzřīqām（亚兹哩¯喀¯姆）排第三（*历代志上* 3:23）。以前还有一个 [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]（亚兹哩¯喀¯姆），就在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王身边：他掌管王宫，死在战争里（*历代志下* 28:7）。这份名单上的这一位要晚得多，那时 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）已经没有王了。
+[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（讷亚尔雅¯°）是 [[Dawid|Dāwid]]（达¯威德）的后代，有三个儿子，ʿAzřīqām（亚兹哩¯喀¯姆）排第三（*历代志上* 3:23）。以前还有一个 [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]]（亚兹哩¯喀¯姆），就在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王身边：他掌管王宫，死在战争里（*历代志下* 28:7）。这份名单上的这一位要晚得多，那时 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）已经没有王了。
 
 ## 另见
 
-家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）。
+家人：父亲 [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（讷亚尔雅¯°）。
 
-兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）和 [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]]（希兹季伊雅¯°）。
+兄弟：[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）和 [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]]（希兹季伊雅¯°）。
 
 ## 同名的人
 
@@ -29,7 +29,7 @@
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀḥāz（阿¯海¯兹）家的总管]]
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām（亚兹哩¯喀¯姆），ʾĀtsél（阿¯采勒）的儿子]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām（亚兹哩¯喀¯姆），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · עַזְרִיקָם
 
 叫这个名字的不止一个人；编号 5840 是他们共用的。
+
+Nature : personne

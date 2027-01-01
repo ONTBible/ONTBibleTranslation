@@ -19,7 +19,7 @@ Puwwāh es el segundo de los cuatro hijos de [[Yissakhar-fils-de-Yaʿaqov|Yissā
 
 ## Dos nombres que vuelven juntos
 
-En todas las listas, Puwwāh viene justo después de su hermano [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Pues bien, mucho más tarde, un hombre de la misma tribu libera a [[Yisraʾel|Yisřāʾél]] y lo dirige durante veintitrés años. Se llama «[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, hijo de [[Puʾah-fils-de-Dodo|Pūʾāh]]*» (*Jueces* 10:1-2).
+En todas las listas, Puwwāh viene justo después de su hermano [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Pues bien, mucho más tarde, un hombre de la misma tribu libera a [[Yisraʾel|YisřāʾÉl]] y lo dirige durante veintitrés años. Se llama «[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, hijo de [[Puʾah-fils-de-Dodo|Pūʾāh]]*» (*Jueces* 10:1-2).
 
 Con los dos nombres de hermanos se hizo un padre y un hijo. La tribu de [[Yissakhar|Yissākhāř]] siguió, pues, dando esos nombres a sus hijos. El libro de los *Jueces* no dice si esta familia descendía de nuestro Puwwāh.
 
@@ -41,3 +41,5 @@ Sus hermanos: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Yashuv-fils-de-Yissakhar|
 — · פֻּוָּה
 
 Varias personas llevan este nombre; el número 6312 es el de todas ellas.
+
+Nature : personne

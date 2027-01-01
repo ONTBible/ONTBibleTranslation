@@ -14,7 +14,7 @@ Elle reprend le mot dans son chant : **ʾĔlohīm** « *a regardé l'abaissemen
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que quelques emplois comparés : *doulē* y rend quatre fois *shifḥāh* et trois fois *ʾāmāh*. C'est peu, mais ce sont les deux noms hébreux de la servante.
 
-Au jour où la **Řūaḥ** est répandue, [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|Yōʾél]] : « *sur mes esclaves et sur mes* doulas » (*Actes* 2:18). L'hébreu disait « les servantes », sans « mes » (*Joël* 3:2).
+Au jour où la **Řūaḥ** est répandue, [[Kefaʾ|Kéfāʾ]] cite [[Yoʾel|YōʾÉl]] : « *sur mes esclaves et sur mes* doulas » (*Actes* 2:18). L'hébreu disait « les servantes », sans « mes » (*Joël* 3:2).
 
 ## D'où nous le savons
 

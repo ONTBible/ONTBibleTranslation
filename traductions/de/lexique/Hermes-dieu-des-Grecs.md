@@ -47,3 +47,5 @@ Der, den man mit ihm nennt: [[Zeus]]. Die Stadt: [[Lustra|Lustra]]. Der Mann, de
 G2060 · Ἑρμῆς
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : dieu

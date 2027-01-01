@@ -24,3 +24,5 @@
 ## Source
 
 2081 · זְבִינָא
+
+Nature : personne

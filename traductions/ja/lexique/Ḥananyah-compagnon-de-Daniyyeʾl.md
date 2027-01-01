@@ -1,4 +1,4 @@
-# Ḥănanyāh（ʿハ˘ナンヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間
+# ḤănanYāh（ʿハ˘ナンヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間
 
 ## 発音
 
@@ -10,23 +10,23 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥănanyāh* / חֲנַנְיָה)（ʿハ˘ナンヤー）— *ḥānan*（ʿハーナン；חָנַן）、==誰かのほうへ身をかがめる==、という*ḥén*（ʿヘーン）の動詞と、*Yāh*。==**YHWH**は身をかがめた。==
+(*ḤănanYāh* / חֲנַנְיָה)（ʿハ˘ナンヤー）— *ḥānan*（ʿハーナン；חָנַן）、==誰かのほうへ身をかがめる==、という*ḥén*（ʿヘーン）の動詞と、*Yāh*。==**YHWH**は身をかがめた。==
 
-==その名が、彼から取り上げられます。==[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）の宦官の長が、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の四人の若者に、別の**shémōth**（シェーモーㇲ゚）を置きます。動詞は*sām*、持ち場に置く、です。Ḥănanyāh（ʿハ˘ナンヤー）には*Shadřakh* (*Shadřakh* / שַׁדְרַךְ)（シャㇳ゙ラッㇵ）が置かれます（*ダニエル書* 1:7）。置かれた名には、もう*Yāh*は入っていません。それがどういう意味かを、本文は語っていません。アッカド語の*Shudur-Aku*、「アクの命令」だという説がありますが、確かなことは何もありません。
+==その名が、彼から取り上げられます。==[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）の宦官の長が、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の四人の若者に、別の**shémōth**（シェーモーㇲ゚）を置きます。動詞は*sām*、持ち場に置く、です。ḤănanYāh（ʿハ˘ナンヤー）には*Shadřakh* (*Shadřakh* / שַׁדְרַךְ)（シャㇳ゙ラッㇵ）が置かれます（*ダニエル書* 1:7）。置かれた名には、もう*Yāh*は入っていません。それがどういう意味かを、本文は語っていません。アッカド語の*Shudur-Aku*、「アクの命令」だという説がありますが、確かなことは何もありません。
 
-それからは、物語は彼をShadřakh（シャㇳ゙ラッㇵ）と呼びます。Ḥănanyāh（ʿハ˘ナンヤー）という名は、最初の章の後、もう一度しか出てきません。==[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）の口から、彼の家で、仲間どうしの間で==です（*ダニエル書* 2:17）。
+それからは、物語は彼をShadřakh（シャㇳ゙ラッㇵ）と呼びます。ḤănanYāh（ʿハ˘ナンヤー）という名は、最初の章の後、もう一度しか出てきません。==[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）の口から、彼の家で、仲間どうしの間で==です（*ダニエル書* 2:17）。
 
 ## Yəhūdāh（イェ˘フーダー）の四人
 
 *ダニエル書* 1は、彼らを数えます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の四人の若者です。==**məlūkhāh**（メ˘ル゚ーッハー）の血を引く者==、または大きな家の者で、==欠けたところがなく、見た目が美しく、あらゆる**ḥokhmāh**（ʿホッㇹマー）を教えこまれ、**daʿath**（ダʿアㇲ゚）を知り==、知識を見分ける者たちです。見分ける、は*məvīné maddāʿ*で、**bīnāh**（ビーナー）の語根から来ています。そして王の宮殿に立つことのできる者たちです（*ダニエル書* 1:3-6）。
 
-王の食卓のもので養われることになります。[[Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は、四人のために、野菜と水だけの十日間を願い出ます。十日が終わると、彼らの顔は、王の食卓のものを食べる若者たちより美しく、==**bāsāř**（バーサーㇽ）はもっと肥えて==いました（1:11-15）。
+王の食卓のもので養われることになります。[[DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は、四人のために、野菜と水だけの十日間を願い出ます。十日が終わると、彼らの顔は、王の食卓のものを食べる若者たちより美しく、==**bāsāř**（バーサーㇽ）はもっと肥えて==いました（1:11-15）。
 
-期間が終わって、王が彼らと話します。==そしてみなの中に、[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）、Ḥănanyāh（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]]（ʿア˘ザㇽヤー）のような者は、一人も見つかりません==（1:19）。**ḥokhmāh**（ʿホッㇹマー）と**bīnāh**（ビーナー）のどんな問いについても、王は彼らが、国じゅうの占い師より==十倍まさっている==のを見いだします（1:20）。
+期間が終わって、王が彼らと話します。==そしてみなの中に、[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、ḤănanYāh（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]（ʿア˘ザㇽヤー）のような者は、一人も見つかりません==（1:19）。**ḥokhmāh**（ʿホッㇹマー）と**bīnāh**（ビーナー）のどんな問いについても、王は彼らが、国じゅうの占い師より==十倍まさっている==のを見いだします（1:20）。
 
 ## 彼の仲間たち
 
-王が夢を見て、[[Bāvèl]]（バーヴェㇽ゚）の知者をみな滅ぼそうとしたとき、[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、==仲間のḤănanyāh（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]]（ʿア˘ザㇽヤー）に、このことを知らせます==。アラム語では*ḥavřōhī*です（*ダニエル書* 2:17）。そして、ほかの知者たちとともに滅びることのないように、*shəmayyāʾ*のʾĔlāhに思いやりを願ってくれと頼みます（2:18）。
+王が夢を見て、[[Bāvèl]]（バーヴェㇽ゚）の知者をみな滅ぼそうとしたとき、[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、==仲間のḤănanyāh（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]（ʿア˘ザㇽヤー）に、このことを知らせます==。アラム語では*ḥavřōhī*です（*ダニエル書* 2:17）。そして、ほかの知者たちとともに滅びることのないように、*shəmayyāʾ*のʾĔlāhに思いやりを願ってくれと頼みます（2:18）。
 
 ## もし、そうでなくても
 
@@ -44,11 +44,11 @@ Shadřakh（シャㇳ゙ラッㇵ）の名で、彼は二人の仲間ととも�
 
 ## あわせて読む
 
-同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-fils-de-ʿAzzur|ʿAzzūř（ʿアッズーㇽ）の息子Ḥănanyāh（ʿハ˘ナンヤー）]]。[[Givʿōn]]（ギヴʿオーン）の**nāvīʾ**（ナーヴィーʾ）で、町が落ちる七年前に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）のくびきを砕きます。そして[[Ḥananyah-ʾish-de-Shappira|Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）、Ḥănanyāh（ʿハ˘ナンヤー）]]。*Gəvūřōth（ゲ˘ヴゥーローㇲ゚） ha-Nəvīʾīm*（ネ˘ヴィーイーㇺ）に出てきます。
+同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-fils-de-ʿAzzur|ʿAzzūř（ʿアッズーㇽ）の息子Ḥănanyāh（ʿハ˘ナンヤー）]]。[[Givʿōn]]（ギヴʿオーン）の**nāvīʾ**（ナーヴィーʾ）で、町が落ちる七年前に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）のくびきを砕きます。そして[[Ḥananyah-ʾish-de-Shappira|Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）、ḤănanYāh（ʿハ˘ナンヤー）]]。*Gəvūřōth（ゲ˘ヴゥーローㇲ゚） ha-Nəvīʾīm*（ネ˘ヴィーイーㇺ）に出てきます。
 
-彼の仲間：[[Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）、[[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]]（ʿア˘ザㇽヤー）。彼とともに名を変えられ、[[Daniyyeʾl|Bélətshaʾttsař]]（ベーレ゚˘ㇳシャʾㇳツァㇽ）、Méshakh、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]（ʿアーヴェㇳ゙・ネ˘ゴー）となります。王：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）。町：[[Bāvèl]]（バーヴェㇽ゚）。
+彼の仲間：[[DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]（ʿア˘ザㇽヤー）。彼とともに名を変えられ、[[Daniyyeʾl|Bélətshaʾttsař]]（ベーレ゚˘ㇳシャʾㇳツァㇽ）、Méshakh、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]（ʿアーヴェㇳ゙・ネ˘ゴー）となります。王：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）。町：[[Bāvèl]]（バーヴェㇽ゚）。
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）が置いたもう一つの名：[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（ツィㇳ゙ʿキッヤーフー）の名。[[Bavel|Bāvèl]]（バーヴェㇽ゚）は、一人には*Yāh*と言う名を与え、もう一人からはそう言う名を取り上げます。本文は、この二つを結びつけてはいません。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）が置いたもう一つの名：[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）の名。[[Bavel|Bāvèl]]（バーヴェㇽ゚）は、一人には*Yāh*と言う名を与え、もう一人からはそう言う名を取り上げます。本文は、この二つを結びつけてはいません。
 
 四人に認められたもの：**ḥokhmāh**（ʿホッㇹマー）、**bīnāh**（ビーナー）、**daʿath**（ダʿアㇲ゚）。
 
@@ -57,20 +57,20 @@ Shadřakh（シャㇳ゙ラッㇵ）の名で、彼は二人の仲間ととも�
 ほかに15人がこの名を持っています。
 
 - [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřməyāh（イィㇽメ˘ヤー）の一族の人]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Shèlèmyāh（シェレ゚ㇺヤー）の息子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh（ʿハ˘ナンヤー）、香料師]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh（ʿハ˘ナンヤー）、ShèlèmYāh（シェレ゚ㇺヤー）の息子]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh（ʿハ˘ナンヤー）、香料師]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
 
 ## どうして分かるのか
 
@@ -84,3 +84,5 @@ Shadřakh（シャㇳ゙ラッㇵ）の名で、彼は二人の仲間ととも�
 この名を持つ人は何人もいます。2608番は、その全員に共通の番号です。
 
 辞典がこの文字を付けているのは、この名がアラム語で一度だけ使われる*ダニエル書* 2:17で、それがこの人です。ヘブライ語での四回（*ダニエル書* 1:6、7、11、19）は、ʿAzzūřの息子Ḥănanyāhの番号、2608 aのもとに並べられています。
+
+Nature : personne

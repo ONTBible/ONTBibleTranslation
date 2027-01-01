@@ -15,7 +15,7 @@
 
 ## Una mañana de pie
 
-Ḥashbaddānāh es uno de los trece hombres colocados alrededor de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] cuando lee la *tōřāh* al pueblo. Está del lado izquierdo, entre [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] y [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh]] (*Nehemías* 8:4).
+Ḥashbaddānāh es uno de los trece hombres colocados alrededor de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] cuando lee la *tōřāh* al pueblo. Está del lado izquierdo, entre [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] y [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh]] (*Nehemías* 8:4).
 
 La lectura dura mucho: «*desde la luz hasta la mitad del día*» (*Nehemías* 8:3). Hombres y mujeres escuchan. Los trece se mantienen cerca del lector, sobre la tarima o al lado. El texto no dice qué tenían que hacer.
 
@@ -28,3 +28,5 @@ La lectura dura mucho: «*desde la luz hasta la mitad del día*» (*Nehemías* 8
 ## Source
 
 2806 · חַשְׁבַּדָּנָה
+
+Nature : personne

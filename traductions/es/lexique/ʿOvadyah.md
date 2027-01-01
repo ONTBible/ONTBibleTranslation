@@ -1,4 +1,4 @@
-# ʿOvadyāh, el nāvīʾ
+# ʿOvadYāh, el nāvīʾ
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==el que sirve==, y *Yāh*. ==El que sirve a **YHWH**.== El verbo es *ʿāvad* (עָבַד), el del servicio del santuario: lo que hacen los [[Lewi|Ləwiyyim]] por la tienda, y el **ʾĀdām** en el Jardín. Un ==servidor== en el sentido de un cargo, no de una condición.
+(*ʿOvadYāh* / עֹבַדְיָה) — *ʿōvéd*, ==el que sirve==, y *Yāh*. ==El que sirve a **YHWH**.== El verbo es *ʿāvad* (עָבַד), el del servicio del santuario: lo que hacen los [[Lewi|Ləwiyyim]] por la tienda, y el **ʾĀdām** en el Jardín. Un ==servidor== en el sentido de un cargo, no de una condición.
 
 ## Una docena de hombres con este nombre
 
-La Biblia hebrea se lo da a ==una docena de hombres==. Uno de ellos, [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]], es el administrador del palacio de [[ʾAḥʾāv]]: esconde a cien **nəvīʾīm** para salvarlos (*1 Reyes* 18:4).
+La Biblia hebrea se lo da a ==una docena de hombres==. Uno de ellos, [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]], es el administrador del palacio de [[ʾAḥʾāv]]: esconde a cien **nəvīʾīm** para salvarlos (*1 Reyes* 18:4).
 
 ## El nāvīʾ del libro
 
-Este es ==el **nāvīʾ**== cuyo nombre lleva el libro: «*visión de ʿOvadyāh*» (*Abdías* 1:1). Ni padre, ni ciudad, ni fecha. ==Veintiún versículos==, el libro más corto de la Biblia hebrea, vuelto entero contra [[ʾĔdōm]] — el hermano que miró caer a [[Yerushalayim|Yəřūshālayim]] y se apostó en los cruces de caminos para cortarles la huida a los sobrevivientes.
+Este es ==el **nāvīʾ**== cuyo nombre lleva el libro: «*visión de ʿOvadYāh*» (*Abdías* 1:1). Ni padre, ni ciudad, ni fecha. ==Veintiún versículos==, el libro más corto de la Biblia hebrea, vuelto entero contra [[ʾĔdōm]] — el hermano que miró caer a [[Yerushalayim|Yəřūshālayim]] y se apostó en los cruces de caminos para cortarles la huida a los sobrevivientes.
 
-Una parte de su oráculo se encuentra casi palabra por palabra en [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 49:7-22). Y el libro termina con una línea corta: ==la **məlūkhāh** será de **YHWH**== (*Abdías* 1:21).
+Una parte de su oráculo se encuentra casi palabra por palabra en [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 49:7-22). Y el libro termina con una línea corta: ==la **məlūkhāh** será de **YHWH**== (*Abdías* 1:21).
 
 ## ¿Un solo hombre?
 
@@ -34,18 +34,18 @@ A quien apunta el libro: [[ʾĔdōm]], [[ʿÉsāw]].
 
 Otras ocho personas lo llevan.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, jefe bajo Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendiente de Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, segundo de los jefes de Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, hijo de ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, hijo de Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, hijo de Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, hijo de Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén que sella el compromiso]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, jefe bajo Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendiente de Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, segundo de los jefes de Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, hijo de ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, hijo de ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, hijo de YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, hijo de YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén que sella el compromiso]]
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veinte veces, bajo una forma larga, *ʿOvadyāhū*, y una forma corta. El administrador lleva siempre la larga, el **nāvīʾ** la corta.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veinte veces, bajo una forma larga, *ʿOvadYāhū*, y una forma corta. El administrador lleva siempre la larga, el **nāvīʾ** la corta.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֹבַדְיָה: «servidor de Yāh». Separan al administrador, al **nāvīʾ** y a una decena de otros hombres. El fenicio tiene nombres construidos igual, «servidor de Baʿal».
 - [El Talmud de Bāvèl, *Sanhédrin* 39b](https://www.come-and-hear.com/sanhedrin/sanhedrin_39.html), en la traducción Soncino, para el hombre de ʾĔdōm y para la parte de **nāvīʾ** dada al administrador.
 
@@ -58,3 +58,5 @@ Otras ocho personas lo llevan.
 — · עֹבַדְיָה
 
 Varias personas llevan este nombre; el número 5662 es el de todas ellas.
+
+Nature : personne

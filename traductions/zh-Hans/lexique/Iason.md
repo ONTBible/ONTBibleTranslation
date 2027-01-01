@@ -33,3 +33,5 @@ Iasōn（怡娅索¯恩）住在 [[Thessalonike|Thessalonikē]]（协˘斯萨罗
 G2394 · Ἰάσων
 
 这个名字只见于新约的希腊文：Ἰάσων。
+
+Nature : personne

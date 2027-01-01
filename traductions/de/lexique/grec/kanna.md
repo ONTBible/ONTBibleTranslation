@@ -14,13 +14,13 @@
 
 Im hebräischen Text ist der *qānèh* zuerst die Pflanze der Sümpfe, die sich biegt, ohne zu brechen: „*Den geknickten* qānèh *wird er nicht zerbrechen*“ (*qānèh řātsūts loʾ yishbōř* / קָנֶה רָצוּץ לֹא יִשְׁבּוֹר), *Jesaja* 42:3. Er ist auch der Halm des Getreides — sieben Ähren wachsen „*an einem einzigen* qānèh“ (*bə-qānèh ʾèḥād* / בְּקָנֶה אֶחָד), *Genesis* 41:5 —, und so heißen die Arme des Leuchters im Mishkān: „*sechs* qānīm, *die aus seinen Seiten herauskommen*“, *Exodus* 25:32.
 
-Dann wird er zum Werkzeug. In einer Vision sieht [[Yeḥezqeʾl|Yəḥèzqéʾl]] einen Mann, „*dessen Aussehen war wie das Aussehen von Bronze, eine leinene Schnur in der Hand und den* qānèh *zum Messen; und er stand am Tor*“ (*ū-qənéh ha-middāh* / וּקְנֵה הַמִּדָּה), *Ezechiel* 40:3. Das Rohr ist sechs Ellen lang, und der Mann misst damit das ganze Haus aus, Vers 5. ==Die Pflanze mit dem geraden Wuchs dient dazu, zu sagen, was gerade ist.==
+Dann wird er zum Werkzeug. In einer Vision sieht [[Yeḥezqeʾl|YəḥèzqÉʾl]] einen Mann, „*dessen Aussehen war wie das Aussehen von Bronze, eine leinene Schnur in der Hand und den* qānèh *zum Messen; und er stand am Tor*“ (*ū-qənéh ha-middāh* / וּקְנֵה הַמִּדָּה), *Ezechiel* 40:3. Das Rohr ist sechs Ellen lang, und der Mann misst damit das ganze Haus aus, Vers 5. ==Die Pflanze mit dem geraden Wuchs dient dazu, zu sagen, was gerade ist.==
 
 ### Zwei Reisen für ein Wort
 
 Die Septuaginta hat nicht *kanna* genommen: Sie hat den *qānèh* meistens mit dem griechischen Wort für das Schilfrohr wiedergegeben, *kalamos*. Ein *kalamos* ist es auch, den man dem Seher gibt, um das Heiligtum zu messen, *Offenbarung* 11:1, und ein goldener *kalamos*, um die Stadt zu messen, *Offenbarung* 21:15.
 
-Aber das semitische Wort war schon auf einem anderen Weg gereist, als Lehnwort: Das ist *kanna* und vielleicht *kanōn*. Und eben diesen *kanōn* verwendet [[Shaʾul-de-Tarsos|Shāʾūl]] für die Regel, nach der man geht: „*Und alle, die nach diesem* kanōn *gehen werden,* **shālōm** *über sie*“ (*tō kanoni toutō* / τῷ κανόνι τούτῳ), *Galater* 6:16. Wenn die Verbindung stimmt, dann ist ==das Schilfrohr von [[Yeḥezqeʾl|Yəḥèzqéʾl]] zweimal im Griechischen angekommen==, übersetzt und entlehnt.
+Aber das semitische Wort war schon auf einem anderen Weg gereist, als Lehnwort: Das ist *kanna* und vielleicht *kanōn*. Und eben diesen *kanōn* verwendet [[Shaʾul-de-Tarsos|Shāʾūl]] für die Regel, nach der man geht: „*Und alle, die nach diesem* kanōn *gehen werden,* **shālōm** *über sie*“ (*tō kanoni toutō* / τῷ κανόνι τούτῳ), *Galater* 6:16. Wenn die Verbindung stimmt, dann ist ==das Schilfrohr von [[Yeḥezqeʾl|YəḥèzqÉʾl]] zweimal im Griechischen angekommen==, übersetzt und entlehnt.
 
 ## Woher wir das wissen
 

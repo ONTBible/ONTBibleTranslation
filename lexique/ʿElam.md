@@ -25,9 +25,9 @@ Dès *Genèse* 14:1, un roi d'Élam, [[Kedorlaʿomer|Kədořlāʿomèř]], condu
 
 Puis vient l'oracle de *Jérémie* 49:34-39. **YHWH** y brise « *l'arc d'Élam, le meilleur de leur **gəvūřāh*** ». Il disperse le peuple aux quatre vents. Et le dernier verset retourne tout : « *dans la suite des jours, je ferai revenir les captifs d'Élam* ».
 
-==La même promesse est faite à [[Moʾav|Mōʾāv]] et aux fils de [[ʿAmmon|ʿAmmōn]]== (*Jérémie* 48:47 et 49:6). Être dispersé, puis ramené : dans ce livre, ce n'est pas réservé à [[Yisraʾel|Yisřāʾél]].
+==La même promesse est faite à [[Moʾav|Mōʾāv]] et aux fils de [[ʿAmmon|ʿAmmōn]]== (*Jérémie* 48:47 et 49:6). Être dispersé, puis ramené : dans ce livre, ce n'est pas réservé à [[Yisraʾel|YisřāʾÉl]].
 
-La dernière image est calme. [[Daniyyeʾl|Dāniyyéʾl]] se voit à [[Shushan|Shūshan]], « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). [[Shushan|Shūshan]], c'est Suse.
+La dernière image est calme. [[Daniyyeʾl|DāniyyÉʾl]] se voit à [[Shushan|Shūshan]], « *la citadelle qui est dans le pays d'Élam* », au bord d'une rivière (*Daniel* 8:2). [[Shushan|Shūshan]], c'est Suse.
 
 ## En grec
 
@@ -48,8 +48,8 @@ Son roi : [[Kedorlaʿomer|Kədořlāʿomèř]].
 Cinq autres personnes le portent.
 
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancêtre d'une famille du premier retour]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, chef du peuple sous Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, fils de Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, chef du peuple sous NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, fils de MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, fils de Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, présent à la fête du mur]]
 
@@ -65,3 +65,5 @@ Cinq autres personnes le portent.
 
 5867 a · עֵילָם
 G1639 · Ἐλαμίτης
+
+Nature : personne · peuple · lieu

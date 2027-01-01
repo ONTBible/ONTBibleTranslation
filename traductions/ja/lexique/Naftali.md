@@ -26,7 +26,7 @@ Naftālī（ナㇷターリ゚ー）は[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]�
 
 彼らはともに[[Tavor|Tāvōř]]（ターヴォーㇽ）山に登り、勝ちます。勝利の歌の中で、Naftālī（ナㇷターリ゚ー）は「*野の高い所に*」立っています（*士師記* 5:18）。命を危険にさらす場所です。
 
-のちに、Naftālī（ナㇷターリ゚ー）の人々は[[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）の呼びかけにも応えます（*士師記* 6:35）。そして、[[Dawid|Dāwid]]（ダーウィㇳ゙）が全[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）とされる日、Naftālī（ナㇷターリ゚ー）の人々は、麦粉といちじくとぶどう酒を積んだろば、らくだ、らばを連れてやって来ます（*歴代誌上* 12:41 (12:40)）。
+のちに、Naftālī（ナㇷターリ゚ー）の人々は[[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）の呼びかけにも応えます（*士師記* 6:35）。そして、[[Dawid|Dāwid]]（ダーウィㇳ゙）が全[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）とされる日、Naftālī（ナㇷターリ゚ー）の人々は、麦粉といちじくとぶどう酒を積んだろば、らくだ、らばを連れてやって来ます（*歴代誌上* 12:41 (12:40)）。
 
 ## 最初に倒れる地
 
@@ -44,11 +44,11 @@ Naftālī（ナㇷターリ゚ー）は地図のいちばん上に住んでい�
 
 ## あわせて読む
 
-両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Bilhah|Bilhāh]]（ビㇽ゚ハー）。
+両親：父[[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（イィㇲラーエーㇽ゚）、母[[Bilhah|Bilhāh]]（ビㇽ゚ハー）。
 
 兄弟姉妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[Dan-fils-de-Yaʿaqov|Dān]]（ダーン）、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）、[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）、[[Dinah|Dīnāh]]（ディーナー）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-子ども：[[Yaḥtseʾel|Yaḥtsəʾél]]（ヤʿㇵツェ˘エーㇽ゚）、[[Guni-fils-de-Naftali|Gūnī]]（グーニー）、[[Yetser-fils-de-Naftali|Yétsèř]]（イェーツェㇽ）、[[Shillem|Shillém]]（シッレ゚ーㇺ）。
+子ども：[[Yaḥtseʾel|YaḥtsəʾÉl]]（ヤʿㇵツェ˘エーㇽ゚）、[[Guni-fils-de-Naftali|Gūnī]]（グーニー）、[[Yetser-fils-de-Naftali|Yétsèř]]（イェーツェㇽ）、[[Shillem|Shillém]]（シッレ゚ーㇺ）。
 
 ## どうして分かるのか
 
@@ -61,3 +61,5 @@ Naftālī（ナㇷターリ゚ー）は地図のいちばん上に住んでい�
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

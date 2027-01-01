@@ -13,7 +13,7 @@
 
 ## Among the people of Shəlomoh
 
-Ten families are placed under the title “*the sons of the servants of [[Shelomoh|Shəlomoh]]*”, at the return from [[Bavel|Bāvèl]]. That of Ḥattīl is the eighth. It follows the family of [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh]], whose name is truly Hebrew and very common (*Ezra* 2:57; *Nehemiah* 7:59). The name Ḥattīl, on the other hand, is read only in these two verses.
+Ten families are placed under the title “*the sons of the servants of [[Shelomoh|Shəlomoh]]*”, at the return from [[Bavel|Bāvèl]]. That of Ḥattīl is the eighth. It follows the family of [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh]], whose name is truly Hebrew and very common (*Ezra* 2:57; *Nehemiah* 7:59). The name Ḥattīl, on the other hand, is read only in these two verses.
 
 ## How we know this
 
@@ -24,3 +24,5 @@ Ten families are placed under the title “*the sons of the servants of [[Shelom
 ## Source
 
 2411 · חַטִּיל
+
+Nature : personne

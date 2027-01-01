@@ -20,15 +20,15 @@
 
 家：父[[Ḥosah|Ḥosāh]]（ʿホサー）。
 
-兄弟：[[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]]（ʿヒㇽ゚ʿキッヤーフー）、[[Tevalyahu|Təvalyāhū]]（テ˘ヴァㇽ゚ヤーフー）、[[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）。
+兄弟：[[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]]（ʿヒㇽ゚ʿキッヤーフー）、[[Tevalyahu|TəvalYāhū]]（テ˘ヴァㇽ゚ヤーフー）、[[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī（シㇺリー）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī（シㇺリー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、Yədīʿăʾél（イェ˘ディーʿア˘エーㇽ゚）の父]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（シㇺリー）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（シㇺリー）、YədīʿăʾÉl（イェ˘ディーʿア˘エーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · שִׁמְרִי
 
 この名を持つ人は何人もいます。8113番は、その全員に共通の番号です。
+
+Nature : personne

@@ -24,7 +24,7 @@ Hebrew kept them apart. Greek brings them together, and this wide word is the on
 
 ### The phrase and its neighbor
 
-“*The* basileia *of the* **shāmayim** *has come near*,” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] announces in [[Mattityahu|Mattithyāhū]] (*Matthew* 4:17). In [[Markos|Mařqūs]], the same announcement says “*the* basileia *of* **ʾĔlohīm**” (*Mark* 1:15). Abbott-Smith takes the two expressions as equivalent, and connects the first with the Hebrew **malkhūth** **shāmayim**. So the **shāmayim** do not necessarily tell us where it is.
+“*The* basileia *of the* **shāmayim** *has come near*,” [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] announces in [[Mattityahu|MattithYāhū]] (*Matthew* 4:17). In [[Markos|Mařqūs]], the same announcement says “*the* basileia *of* **ʾĔlohīm**” (*Mark* 1:15). Abbott-Smith takes the two expressions as equivalent, and connects the first with the Hebrew **malkhūth** **shāmayim**. So the **shāmayim** do not necessarily tell us where it is.
 
 ### Already, and not yet
 

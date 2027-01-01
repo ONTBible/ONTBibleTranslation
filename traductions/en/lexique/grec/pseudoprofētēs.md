@@ -15,7 +15,7 @@
 
 ### Hebrew has only one word
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly in the book of [[Yirmeyahu|Yiřməyāhū]]. Of seven uses compared, five stand for (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==The Hebrew simply writes “the **nəvīʾīm**”==, as in *Jeremiah* 26:7, where they listen to [[Yirmeyahu|Yiřməyāhū]] along with the **kohănīm** and the people. The title is the same for all of them, and the story tells them apart. The Greek translator has already decided: he writes *pseudoprofētai*.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it mostly in the book of [[Yirmeyahu|YiřməYāhū]]. Of seven uses compared, five stand for (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==The Hebrew simply writes “the **nəvīʾīm**”==, as in *Jeremiah* 26:7, where they listen to [[Yirmeyahu|YiřməYāhū]] along with the **kohănīm** and the people. The title is the same for all of them, and the story tells them apart. The Greek translator has already decided: he writes *pseudoprofētai*.
 
 ### Applauded, listened to, followed
 

@@ -32,3 +32,5 @@ Son: [[Naḥum-fils-d-Esli|Naḥūm]].
 G2069 · Ἑσλί
 
 This name comes to us only from the Greek of the New Testament: Ἐσλί.
+
+Nature : personne

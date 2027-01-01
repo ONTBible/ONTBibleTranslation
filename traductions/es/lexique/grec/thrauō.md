@@ -11,7 +11,7 @@
 
 Una piedra que salta en pedazos, un ala de pájaro rota: (*thrauō* / θραύω) es romper en trozos. Los griegos lo dicen también de una esperanza o de un ánimo.
 
-En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]] que es enviado para «*dejar ir libres a los* tethrausmenous» (*Lucas* 4:18), los que han sido quebrantados. Esas palabras vienen de *Isaías* 58:6. El hebreo tiene ahí *řətsūtsīm*, «los aplastados», y el versículo habla de desatar las ligaduras y de romper el yugo.
+En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|YəshaʿYāhū]] que es enviado para «*dejar ir libres a los* tethrausmenous» (*Lucas* 4:18), los que han sido quebrantados. Esas palabras vienen de *Isaías* 58:6. El hebreo tiene ahí *řətsūtsīm*, «los aplastados», y el versículo habla de desatar las ligaduras y de romper el yugo.
 
 ## Cómo lo sabemos
 

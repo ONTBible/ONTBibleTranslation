@@ -34,3 +34,5 @@ Ses enfants : [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de
 ## Source
 
 3085 · יְהוֹעַדָּה
+
+Nature : personne

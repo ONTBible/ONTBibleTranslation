@@ -19,7 +19,7 @@ No tiene historia propia, pero sus descendientes sí la tienen. Su nieto [[Naḥ
 
 ## Entre dos hermanos
 
-*1 Crónicas* 2:9 da a [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] tres hijos: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], Řām y [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām no es, pues, el primogénito. Sin embargo, es por él por quien pasa la familia de [[Dawid|Dāwid]], y el libro comienza por sus descendientes. El primogénito, [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], tiene también un hijo al que llama [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Crónicas* 2:25). El tío y el sobrino llevan el mismo nombre.
+*1 Crónicas* 2:9 da a [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] tres hijos: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], Řām y [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām no es, pues, el primogénito. Sin embargo, es por él por quien pasa la familia de [[Dawid|Dāwid]], y el libro comienza por sus descendientes. El primogénito, [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], tiene también un hijo al que llama [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Crónicas* 2:25). El tío y el sobrino llevan el mismo nombre.
 
 ## Hasta Yéshūaʿ
 
@@ -39,7 +39,7 @@ El nombre tiene dos formas. *Mateo* 1:3-4 escribe (*Aram* / Ἀράμ): los soni
 
 Su casa: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], su padre.
 
-Sus hermanos: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] y [[ʾAshḥur|ʾAshḥūř]].
+Sus hermanos: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] y [[ʾAshḥur|ʾAshḥūř]].
 
 Su hijo: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 
@@ -48,7 +48,7 @@ Su hijo: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 Otras dos personas lo llevan.
 
 - [[Ram-de-la-famille-d-ʾElihuʾ|Řām de la familia de ʾĔlīhūʾ]]
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, hijo de Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, hijo de YəřaḥməʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -64,3 +64,5 @@ Otras dos personas lo llevan.
 G689 · Ἀράμ
 
 Varias personas llevan este nombre; el número 7410 es el de todas ellas.
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Alte Leute sitzen auf einem Platz, den Stock in der Hand. Um sie herum spielen Kinder. So stellt sich [[Zekharyah-le-naviʾ|Zəkhařyāh]] [[Yerushalayim|Yəřūshālayim]] im Frieden vor: „*Alte Männer und alte Frauen werden wieder auf seinen Plätzen sitzen*“ (Sacharja 8:4).
+Alte Leute sitzen auf einem Platz, den Stock in der Hand. Um sie herum spielen Kinder. So stellt sich [[Zekharyah-le-naviʾ|ZəkhařYāh]] [[Yerushalayim|Yəřūshālayim]] im Frieden vor: „*Alte Männer und alte Frauen werden wieder auf seinen Plätzen sitzen*“ (Sacharja 8:4).
 
 Das Verb ist *yāshav* (יָשַׁב). Es bedeutet ==sich setzen, sitzen==, und es bedeutet auch ==bleiben, wohnen==. ==Ein Wohnsitz ist im Hebräischen wirklich ein Sitz: In einem Land wohnt, wer sich dort hingesetzt hat.==
 

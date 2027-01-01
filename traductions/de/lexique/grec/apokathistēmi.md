@@ -13,7 +13,7 @@ Ein Mann hat eine verdorrte Hand. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt ihm, e
 
 In der Septuaginta geben 18 von 27 verglichenen Stellen (*shūv* / שׁוּב | *apokathistēmi* / ἀποκαθίστημι) wieder, zurückkehren. Auch dort gibt es eine Hand: die von [[Mosheh|Moshèh]]. Sie ist krank, „*wie Schnee*“, er legt sie wieder an die Brust, und sie „*war zurückgekehrt wie sein* **bāsāř**“ (*Exodus* 4:7). Das Griechische verwendet dort *apokathistēmi*. ==Für das Hebräische kann Heilen ein Zurückkehren sein.==
 
-Auch ein Volk kann darauf warten. Die Jünger fragen: „*Herr,* apokathistaneis *du in dieser Zeit die Königsherrschaft für* [[Yisraʾel|Yisřāʾél]]*?*“ (*Apostelgeschichte* 1:6).
+Auch ein Volk kann darauf warten. Die Jünger fragen: „*Herr,* apokathistaneis *du in dieser Zeit die Königsherrschaft für* [[Yisraʾel|YisřāʾÉl]]*?*“ (*Apostelgeschichte* 1:6).
 
 ## Woher wir das wissen
 

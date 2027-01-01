@@ -23,3 +23,5 @@ Il publie un ordre avec ses grands. Que personne ne mange et ne boive, ni les ge
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

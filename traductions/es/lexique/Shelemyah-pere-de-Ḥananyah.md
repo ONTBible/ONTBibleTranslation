@@ -1,4 +1,4 @@
-# Shèlèmyāh, padre de Ḥănanyāh
+# ShèlèmYāh, padre de ḤănanYāh
 
 ## Pronunciación
 
@@ -10,24 +10,24 @@
 
 ## El **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) contiene Yāh, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida ofrecida a Dios para darle las gracias. El sentido del conjunto no es seguro.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) contiene Yāh, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida ofrecida a Dios para darle las gracias. El sentido del conjunto no es seguro.
 
 ## Un nombre frecuente
 
-Shèlèmyāh tiene un hijo, [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], que repara la muralla hacia el final de la vuelta a la ciudad (*Nehemías* 3:30). Es todo lo que se sabe de él. Más tarde, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confía los almacenes del Templo a unos hombres considerados de confianza. Uno de ellos es un **kohén** llamado [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] (*Nehemías* 13:13). El texto no relaciona a los dos.
+ShèlèmYāh tiene un hijo, [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]], que repara la muralla hacia el final de la vuelta a la ciudad (*Nehemías* 3:30). Es todo lo que se sabe de él. Más tarde, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] confía los almacenes del Templo a unos hombres considerados de confianza. Uno de ellos es un **kohén** llamado [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh]] (*Nehemías* 13:13). El texto no relaciona a los dos.
 
 ## Ver también
 
-Su hijo: [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]].
+Su hijo: [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]].
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh de la segunda familia de Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, hijo de Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, el kohén guardián de los almacenes]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, padre de Yəhūkhal]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh de la segunda familia de Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, hijo de ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, el kohén guardián de los almacenes]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, padre de Yəhūkhal]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras cuatro personas lo llevan.
 — · שֶׁלֶמְיָה
 
 Varias personas llevan este nombre; el número 8018 es el de todas ellas.
+
+Nature : personne

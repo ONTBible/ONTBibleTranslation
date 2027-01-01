@@ -23,14 +23,14 @@ Zehn weitere Personen tragen ihn.
 
 - [[Yozavad-de-Gederah|Yōzāvād von Gədéřāh]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād, zuständig für die Arbeiten draußen]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād, Sohn von Shimʿāth]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād, Sohn von Yéshūaʿ]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād, kohén aus der Familie von Pashḥūř]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād, der erste dieses Namens bei Mənashshèh]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād, der die tōřāh erklärt]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād, der zweite dieses Namens bei Mənashshèh]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, Aufseher unter Ḥizqiyyāhū]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Zehn weitere Personen tragen ihn.
 — · יוֹזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3107 gehört ihnen allen.
+
+Nature : personne

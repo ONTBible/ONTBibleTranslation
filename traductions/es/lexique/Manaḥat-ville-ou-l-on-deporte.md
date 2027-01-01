@@ -34,3 +34,5 @@ La ciudad que dejan: [[Gevaʿ|Gèvaʿ]]. Una persona que lleva el mismo nombre: 
 — · מָנָחַת
 
 El número 4506 sirve también para una persona.
+
+Nature : lieu

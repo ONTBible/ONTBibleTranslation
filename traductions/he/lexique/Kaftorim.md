@@ -45,3 +45,5 @@
 ## Source
 
 3732 · כַּפְתֹּרִים
+
+Nature : peuple

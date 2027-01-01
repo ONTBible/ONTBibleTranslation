@@ -28,3 +28,5 @@ Prokhoros（ㇷ゚ロッホロㇲ′）は、[[Yerushalayim|Yəřūshālayim]]�
 G4402 · Πρόχορος
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Πρόχορος。
+
+Nature : personne

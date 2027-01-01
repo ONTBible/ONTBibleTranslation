@@ -28,3 +28,5 @@ Məhūmān es el primero de los siete servidores que reciben la orden: traer a l
 ## Source
 
 4104 · מְהוּמָן
+
+Nature : personne

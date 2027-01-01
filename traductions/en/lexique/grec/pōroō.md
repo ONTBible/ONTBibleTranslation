@@ -12,7 +12,7 @@ A broken bone knits: something hard forms and joins the two ends. The verb (*pō
 
 In these texts, what hardens is mostly the **lév**. The disciples “*had not understood about the loaves, but their* **lév** *was* pepōrōmenē” (*Mark* 6:52). In English, a “hardened heart” makes us think of cruelty. In *Mark*, it is a matter of not grasping something.
 
-*John* quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*He has blinded their eyes and* epōrōsen *their* **lév**” (*John* 12:40). The Hebrew had a different picture, that of fat: “*make fat the* **lév** *of this people*” (*Isaiah* 6:10).
+*John* quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*He has blinded their eyes and* epōrōsen *their* **lév**” (*John* 12:40). The Hebrew had a different picture, that of fat: “*make fat the* **lév** *of this people*” (*Isaiah* 6:10).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] says it once of thoughts: “*their thoughts* epōrōthē” (*2 Corinthians* 3:14), grew hard.
 

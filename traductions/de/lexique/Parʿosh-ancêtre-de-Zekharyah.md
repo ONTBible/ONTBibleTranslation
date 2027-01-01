@@ -1,4 +1,4 @@
-# Pařʿosh, Vorfahr von Zəkhařyāh
+# Pařʿosh, Vorfahr von ZəkhařYāh
 
 ## Aussprache
 
@@ -14,7 +14,7 @@
 
 ## Eine Familie, die in zwei Etappen zurückkehrt
 
-Eine Gruppe von hundertfünfzig Männern bricht mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] auf. Ihr Oberhaupt ist [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], „*von den Söhnen von Pařʿosh*“ (*Esra* 8:3). Pařʿosh ist also der Vorfahr, dessen Namen die Familie behält.
+Eine Gruppe von hundertfünfzig Männern bricht mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] auf. Ihr Oberhaupt ist [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]], „*von den Söhnen von Pařʿosh*“ (*Esra* 8:3). Pařʿosh ist also der Vorfahr, dessen Namen die Familie behält.
 
 Eine Familie [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] war schon beim ersten Mal zurückgekehrt, mit [[Zerubbavel|Zəřubbāvèl]]: 2.172 Männer, an der Spitze der Liste des Volkes (*Esra* 2:3). Es ist sehr wahrscheinlich dieselbe. Ein Teil war aufgebrochen, ein anderer war in [[Bavel|Bāvèl]] geblieben.
 
@@ -23,8 +23,8 @@ Eine Familie [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] war
 Drei weitere Personen tragen ihn.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, Vorfahr einer Familie der ersten Rückkehr]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, Vater von Pədāyāh]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, Vater von PədāYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · פַּרְעֹשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6551 gehört ihnen allen.
+
+Nature : personne · peuple

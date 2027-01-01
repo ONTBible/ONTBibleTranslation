@@ -21,7 +21,7 @@ Eine andere Liste, einige Verse weiter oben, geht in die andere Richtung, abwär
 
 Das Haus: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], der Vater.
 
-Vielleicht seine Brüder: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] und [[Haran-fils-de-Shimʿi|Hāřān]].
+Vielleicht seine Brüder: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|ḤăzīʾÉl]] und [[Haran-fils-de-Shimʿi|Hāřān]].
 
 Der Sohn: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]].
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · זִמָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2155 gehört ihnen allen.
+
+Nature : personne

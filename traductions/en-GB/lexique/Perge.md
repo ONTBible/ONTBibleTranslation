@@ -34,3 +34,5 @@ Those who pass through: [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Markos]
 ## Source
 
 G4011 · Πέργη
+
+Nature : lieu

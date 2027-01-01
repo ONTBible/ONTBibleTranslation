@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*Mīkhāʾ* / מִיכָא) is probably a short form of Mīkhāyāh, “who is like Yāh?”. *Yāh* is a short form of **YHWH**.
+(*Mīkhāʾ* / מִיכָא) is probably a short form of MīkhāYāh, “who is like Yāh?”. *Yāh* is a short form of **YHWH**.
 
 ## Three ways of writing a name
 
-Mīkhāʾ is the father of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of [[Lewi|Léwī]] who leads the praise in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:15 writes it Mīkhāʾ, *Nehemiah* 11:17 writes it Mīkhāh: the last letter changes.
+Mīkhāʾ is the father of [[Mattanyah-qui-entonne-la-louange|MattanYāh]], the man of [[Lewi|Léwī]] who leads the praise in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:15 writes it Mīkhāʾ, *Nehemiah* 11:17 writes it Mīkhāh: the last letter changes.
 
-Further on, a trumpet player has as ancestors “[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*, son of [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], son of [[Zakkur-fils-d-ʾAsaf|Zakkūř]], son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*Nehemiah* 12:35). It is probably the same family, with the name written in full.
+Further on, a trumpet player has as ancestors “[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]*, son of [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]], son of [[Zakkur-fils-d-ʾAsaf|Zakkūř]], son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*Nehemiah* 12:35). It is probably the same family, with the name written in full.
 
 ## See also
 
 House: [[Zikhri-fils-d-ʾAsaf|Zikhřī]], the father.
 
-Son: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]].
+Son: [[Mattanyah-qui-entonne-la-louange|MattanYāh]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · מִיכָא
 
 Several people bear this name; the number 4316 belongs to all of them.
+
+Nature : personne

@@ -17,7 +17,7 @@ Ce nom était déjà celui de son grand-père, [[Naḥor-fils-de-Serug|Nāḥō�
 
 [[Tèřaḥ]] quitte [[ʾŪř Kasdīm]]. Le texte nomme ceux qu'il emmène : [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genèse* 11:31). ==Nāḥōř n'est pas dans la phrase.==
 
-Il ne disparaît pas pour autant. Il a pris pour **ʾishshāh** sa nièce [[Milkāh]], et la nouvelle arrive un jour chez son frère : elle lui a donné huit fils (*Genèse* 22:20-23). L'un d'eux, [[Betuʾel|Bəthūʾél]], est le père de [[Rivqah|Řivqāh]].
+Il ne disparaît pas pour autant. Il a pris pour **ʾishshāh** sa nièce [[Milkāh]], et la nouvelle arrive un jour chez son frère : elle lui a donné huit fils (*Genèse* 22:20-23). L'un d'eux, [[Betuʾel|BəthūʾÉl]], est le père de [[Rivqah|Řivqāh]].
 
 Alors on revient vers lui. Le serviteur d'[[ʾAvřāhām]] charge dix chameaux et part pour « *la ville de Nāḥōř* », chercher une **ʾishshāh** pour [[Yitsḥaq|Yitsḥāq]] (*Genèse* 24:10). Plus tard, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande à des bergers : « *connaissez-vous [[Lavan|Lāvān]], fils de Nāḥōř ?* » (*Genèse* 29:5).
 
@@ -33,7 +33,7 @@ Une ville nommée *Naḫur* a vraiment existé, dans la région de [[Ḥāřān]
 
 ## Voir aussi
 
-Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] son **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
+Sa maison : [[Tèřaḥ]] son père, [[ʾAvřāhām]] et [[Hāřān]] ses frères, [[Milkāh]] sa **ʾishshāh**. Son grand-père, du même nom : [[Naḥor-fils-de-Serug|Nāḥōř]].
 
 ## Le même nom
 
@@ -53,3 +53,5 @@ Une autre personne le porte.
 — · נָחוֹר
 
 Les dictionnaires donnent un seul numéro à ce nom, 5152, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+
+Nature : personne

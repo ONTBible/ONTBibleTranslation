@@ -32,3 +32,5 @@ Sus hermanos: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān
 ## Source
 
 1862 · דַּרְדַּע
+
+Nature : personne

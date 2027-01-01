@@ -48,3 +48,5 @@ Lūd
 3865 · לוּד
 
 この名は*創世記* 10:22に出てきます。
+
+Nature : personne · peuple

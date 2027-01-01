@@ -10,7 +10,7 @@
 
 La lana cae bajo la hoja, y el cabello también: (*keirō* / κείρω) es esquilar, cortar al ras. Entre los griegos, uno se cortaba el pelo en señal de duelo.
 
-Un hombre va en su carro y lee un pasaje de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*como un cordero mudo ante el que lo* keirantos, *así no abre la boca*» (*Hechos de los Apóstoles* 8:32). El hebreo tiene ahí *gāzaz*, «esquilar», y el animal es una oveja (*Isaías* 53:7).
+Un hombre va en su carro y lee un pasaje de [[Yeshaʿyahu|YəshaʿYāhū]]: «*como un cordero mudo ante el que lo* keirantos, *así no abre la boca*» (*Hechos de los Apóstoles* 8:32). El hebreo tiene ahí *gāzaz*, «esquilar», y el animal es una oveja (*Isaías* 53:7).
 
 En [[Kenkhreai]], alguien se hizo cortar el pelo, «*porque tenía un voto*» (*Hechos de los Apóstoles* 18:18). [[Shaʾul-de-Tarsos|Shāʾūl]] es el sujeto de la frase, pero justo antes se nombra a [[Akulas]]. Se puede leer lo uno o lo otro.
 

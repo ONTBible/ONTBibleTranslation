@@ -14,7 +14,7 @@ Was man sieht, kann allen vor Augen stehen oder nur dem, dem es gezeigt wird. Di
 
 Das Aussehen: Der auf dem Thron sitzt, ist „*in der* horasei *einem Jaspisstein und einem Sardion ähnlich*“ (*Offenbarung* 4:3).
 
-Die Vision: „*Eure jungen Leute werden* horaseis *sehen*“ (*Apostelgeschichte* 2:17). [[Kefaʾ|Kéfāʾ]] zitiert hier [[Yoʾel|Yōʾél]].
+Die Vision: „*Eure jungen Leute werden* horaseis *sehen*“ (*Apostelgeschichte* 2:17). [[Kefaʾ|Kéfāʾ]] zitiert hier [[Yoʾel|YōʾÉl]].
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, teilt sich das Wort genauso auf. Von 40 verglichenen Stellen geben 13 (*ḥāzōn* / חָזוֹן | *horasis* / ὅρασις) wieder, die Vision, und 12 *mařʾèh* (מַרְאֶה), das Aussehen. ==Zwei hebräische Wörter treffen sich in einem einzigen griechischen.==
 

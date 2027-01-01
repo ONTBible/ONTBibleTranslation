@@ -30,3 +30,5 @@
 ## Source
 
 5284 · נַעֲמָתִי
+
+Nature : peuple

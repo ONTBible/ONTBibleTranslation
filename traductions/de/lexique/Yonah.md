@@ -16,7 +16,7 @@ Der Rest der Bibel dagegen macht aus der Taube ==den Vogel, der flieht und der k
 
 ## Ein Satz in den Annalen
 
-Zuerst erscheint er ==in einem einzigen Satz==, in den Annalen eines Königs. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], Sohn von [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], König von [[Yisřāʾél]], stellt die Grenze des Königreichs wieder her, „*nach dem Wort von* **YHWH** … *durch die Hand seines Knechtes Yōnāh, Sohn von [[ʾAmittay|ʾĂmittay]], des* **nāvīʾ**, *aus [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]*“ (*2. Könige* 14:25).
+Zuerst erscheint er ==in einem einzigen Satz==, in den Annalen eines Königs. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], Sohn von [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], König von [[YisřāʾÉl]], stellt die Grenze des Königreichs wieder her, „*nach dem Wort von* **YHWH** … *durch die Hand seines Knechtes Yōnāh, Sohn von [[ʾAmittay|ʾĂmittay]], des* **nāvīʾ**, *aus [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]*“ (*2. Könige* 14:25).
 
 Ein **nāvīʾ** aus dem Norden, aus einem Ort in [[Zevulun|Zəvūlun]], in [[Gālīl]], den man einige Kilometer von [[Natsrat|Nātsəřath]] entfernt vermutet (*Josua* 19:13). ==Ein **nāvīʾ**, dessen Wort sich erfüllt hat==, und zum Wohl seines Landes.
 
@@ -56,7 +56,7 @@ Auf Hebräisch bedeutet der Name „Taube“. Das Griechische behält den Klang 
 
 Wohin er geht, wohin er flieht: [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
 
-Das Buch, das dieselbe Formel trägt, fast Wort für Wort: [[Yōʾél]].
+Das Buch, das dieselbe Formel trägt, fast Wort für Wort: [[YōʾÉl]].
 
 Der Vogel seines Namens: [[Noaḥ]] und die **tévāh**.
 
@@ -70,3 +70,5 @@ Der Vogel seines Namens: [[Noaḥ]] und die **tévāh**.
 
 3124 · יוֹנָה
 G2495 · Ἰωνᾶς
+
+Nature : personne

@@ -13,15 +13,15 @@
 
 ## The eighth of the twelve
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]], the son that [[ʾAvraham|ʾAvřāhām]] had by [[Hagar|Hāgāř]], has twelve sons. Ḥădad is the eighth (*Genesis* 25:15). Each one gives his name to a group, with its villages and its camps: “*twelve leaders, according to their peoples*” (*Genesis* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]], the son that [[ʾAvraham|ʾAvřāhām]] had by [[Hagar|Hāgāř]], has twelve sons. Ḥădad is the eighth (*Genesis* 25:15). Each one gives his name to a group, with its villages and its camps: “*twelve leaders, according to their peoples*” (*Genesis* 25:16).
 
 The list stops there for him. It is copied again in *1 Chronicles* 1:30. Be careful not to confuse him with the Hădads of [[ʾEdom|ʾĔdōm]]: in Hebrew, the first letter is not the same.
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|
 ## Source
 
 2301 · חֲדַד
+
+Nature : personne · peuple

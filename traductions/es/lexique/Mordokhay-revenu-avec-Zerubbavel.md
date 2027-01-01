@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · מׇרְדֳּכַי
 
 Varias personas llevan este nombre; el número 4782 es el de todas ellas.
+
+Nature : personne

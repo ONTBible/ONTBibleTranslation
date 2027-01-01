@@ -35,3 +35,5 @@ Le port d'avant : [[Assos]]. L'île d'après : [[Khios]].
 ## Source
 
 G3412 · Μιτυλήνη
+
+Nature : lieu

@@ -16,7 +16,7 @@
 
 [[Sheshan|Shéshān]], un hombre de [[Yehudah|Yəhūdāh]], tiene un servidor originario de [[Mitsrayim|Mitsřayim]]: Yařḥāʿ. [[Sheshan|Shéshān]] no tiene hijos varones a quienes dejar su casa. Entonces da su hija a Yařḥāʿ por **ʾishshāh**, por mujer (*1 Crónicas* 2:34-35).
 
-==El pueblo de [[Yisraʾel|Yisřāʾél]] había sido esclavo en [[Mitsrayim|Mitsřayim]]; aquí es el hombre de [[Mitsrayim|Mitsřayim]] quien está al servicio de un hijo de [[Yisraʾel|Yisřāʾél]].== Se convierte en su yerno. El hijo que nace, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], entra en la lista de [[Yehudah|Yəhūdāh]], y a partir de él se inscriben en ella trece generaciones.
+==El pueblo de [[Yisraʾel|YisřāʾÉl]] había sido esclavo en [[Mitsrayim|Mitsřayim]]; aquí es el hombre de [[Mitsrayim|Mitsřayim]] quien está al servicio de un hijo de [[Yisraʾel|YisřāʾÉl]].== Se convierte en su yerno. El hijo que nace, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], entra en la lista de [[Yehudah|Yəhūdāh]], y a partir de él se inscriben en ella trece generaciones.
 
 ## Ver también
 
@@ -33,3 +33,5 @@ Su hijo: [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 ## Source
 
 3398 · יַרְחָע
+
+Nature : personne

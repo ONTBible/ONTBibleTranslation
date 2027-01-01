@@ -37,3 +37,5 @@
 ## Source
 
 1260 · בָּרֶד
+
+Nature : lieu

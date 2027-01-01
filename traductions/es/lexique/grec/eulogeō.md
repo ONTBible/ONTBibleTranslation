@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo tomó para (*bāř
 
 Baja. **ʾĔlohīm** envió a su siervo «eulogounta *a ustedes, apartándolos a cada uno de sus maldades*» (*Hechos de los Apóstoles* 3:26).
 
-También sube. La boca de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se abre, y habla «eulogōn *a* **ʾĔlohīm**» (*Lucas* 1:64). Ante cinco panes y dos peces, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] levanta los ojos hacia el **shāmayim**, y «eulogēsen, *y, después de partir los panes, se los dio a los discípulos*» (*Mateo* 14:19).
+También sube. La boca de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se abre, y habla «eulogōn *a* **ʾĔlohīm**» (*Lucas* 1:64). Ante cinco panes y dos peces, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] levanta los ojos hacia el **shāmayim**, y «eulogēsen, *y, después de partir los panes, se los dio a los discípulos*» (*Mateo* 14:19).
 
 Va, por último, de una persona a otra. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] le grita a [[Miryam-mère-de-Yeshuaʿ|Miřyām]]: «eulogēmenē *eres tú entre las* **nāshīm**» (*Lucas* 1:42). Y [[Shaʾul-de-Tarsos|Shāʾūl]] extiende la cosa a los que hacen daño: «eulogeite *a los que persiguen,* eulogeite *y no maldigan*» (*Romanos* 12:14).
 

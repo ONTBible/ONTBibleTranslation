@@ -62,3 +62,5 @@
 
 3667 a · כְּנָעַן
 G5477 · Χανάαν
+
+Nature : personne · peuple · lieu

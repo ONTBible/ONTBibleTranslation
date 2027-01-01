@@ -19,13 +19,13 @@ Zikhřī is the second son of [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chronicles*
 
 House: [[Shimʿi-pere-de-Yaqim|Shimʿī]], the father.
 
-Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]], [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]].
+Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]], [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]].
 
 ## The same name
 
 Eleven other people bear it.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, son of ʾĀsāf]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī, son of Shāshāq]]
@@ -34,8 +34,8 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasYāh]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

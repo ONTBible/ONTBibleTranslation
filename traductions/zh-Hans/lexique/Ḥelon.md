@@ -36,3 +36,5 @@
 ## Source
 
 2497 · חֵלֹן
+
+Nature : personne

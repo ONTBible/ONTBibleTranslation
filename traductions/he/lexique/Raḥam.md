@@ -32,3 +32,5 @@
 ## Source
 
 7357 · רַחַם
+
+Nature : personne

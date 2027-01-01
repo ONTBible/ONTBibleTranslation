@@ -13,7 +13,7 @@ A gift that you receive gladly is (*euprosdektos* / εὐπρόσδεκτος), 
 
 So does the New Testament. The first letter of [[Kefaʾ|Kéfāʾ]] speaks of “*sacrifices of the* **řūaḥ**, euprosdektous *to* **ʾĔlohīm**” (*1 Peter* 2:5). [[Shaʾul-de-Tarsos|Shāʾūl]] hopes that “*the offering of the* **gōyim** *may be* euprosdektos” (*Romans* 15:16). He also asks people to pray that his service in [[Yerushalayim|Yəřūshālayim]] will be received in this way (*Romans* 15:31).
 
-And the word can be said of a moment. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*At the favourable time I listened to you*”. There the Greek has a simple word, *dektos*. He goes straight on with the compound word: “*Look, now is the* euprosdektos *time, look, now is the day of deliverance*” (*2 Corinthians* 6:2).
+And the word can be said of a moment. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*At the favourable time I listened to you*”. There the Greek has a simple word, *dektos*. He goes straight on with the compound word: “*Look, now is the* euprosdektos *time, look, now is the day of deliverance*” (*2 Corinthians* 6:2).
 
 ## How we know this
 

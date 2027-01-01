@@ -1,4 +1,4 @@
-# Yifdəyāh（イィㇷデ˘ヤー）
+# YifdəYāh（イィㇷデ˘ヤー）
 
 ## 発音
 
@@ -9,19 +9,19 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yifdəyāh* / יִפְדְּיָה)（イィㇷデ˘ヤー）。「Yāhは自由にする」という意味の名です。*Yāh*は**YHWH**の短い形です。
+(*YifdəYāh* / יִפְדְּיָה)（イィㇷデ˘ヤー）。「Yāhは自由にする」という意味の名です。*Yāh*は**YHWH**の短い形です。
 
 ## 代価を払って自由にする
 
-この名の中にある動詞*pādāh*は、誰かが自由になるように代価を払うときに、よく使われます。聖書は、奴隷だった[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）が[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）を出たことについても、この動詞を使います（*申命記* 7:8）。
+この名の中にある動詞*pādāh*は、誰かが自由になるように代価を払うときに、よく使われます。聖書は、奴隷だった[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）が[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）を出たことについても、この動詞を使います（*申命記* 7:8）。
 
-Yifdəyāh（イィㇷデ˘ヤー）は、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の十一人の息子の終わりから二番目で、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）のすぐ前に挙げられています（*歴代誌上* 8:25）。聖書の中で、この名の人はほかにいません。
+YifdəYāh（イィㇷデ˘ヤー）は、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の十一人の息子の終わりから二番目で、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）のすぐ前に挙げられています（*歴代誌上* 8:25）。聖書の中で、この名の人はほかにいません。
 
 ## あわせて読む
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Yifdəyāh（イィㇷデ˘ヤー）は、[[Shashaq|Shāshāq]]（シャーシ�
 ## Source
 
 3301 · יִפְדְּיָה
+
+Nature : personne

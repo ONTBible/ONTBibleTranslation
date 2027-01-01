@@ -32,3 +32,5 @@ Brothers and sisters: [[Gilʿad-fils-de-Makhir|Gilʿād]], [[Sharesh|Shāřèsh]
 ## Source
 
 6570 · פֶּרֶשׁ
+
+Nature : personne

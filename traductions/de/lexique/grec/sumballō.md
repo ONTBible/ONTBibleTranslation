@@ -40,3 +40,4 @@ sumballō · sumballousa · symballousa · sumbalein · sunebalen · suneballon 
 G4820 · συμβάλλω
 Nature : verbe
 Thème : parole
+

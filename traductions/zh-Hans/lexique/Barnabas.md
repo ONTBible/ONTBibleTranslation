@@ -56,3 +56,5 @@ G2501 · Ἰωσήφ
 Langue : araméen
 
 这个名字只经由新约的希腊文传到我们手里：Βαρνάβας。
+
+Nature : personne

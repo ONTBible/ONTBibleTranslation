@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · עַבְדִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 5660 gehört ihnen allen.
+
+Nature : personne

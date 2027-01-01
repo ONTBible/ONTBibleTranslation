@@ -25,3 +25,5 @@ Diese sieben Männer haben eine Frage zu klären: Die Königin [[Washti|Washtī]
 ## Source
 
 4825 · מֶרֶס
+
+Nature : personne

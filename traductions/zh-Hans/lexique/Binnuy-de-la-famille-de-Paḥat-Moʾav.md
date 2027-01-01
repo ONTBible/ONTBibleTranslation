@@ -13,7 +13,7 @@
 
 ## 家族里的倒数第二个
 
-[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家族有八个男人娶了外族女子。Binnūy（比恩努¯伊）是第七个，在 [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]]（伯察勒埃勒）和 [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]]（默纳什榭°）中间（*以斯拉记* 10:30）。往下八节，另一个 [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]]（比恩努¯伊）也为同样的缘故被提到（*以斯拉记* 10:38）。为了查清所有这些婚姻，人们按定好的日期被叫来，和本城的长老、审判官一起到场（*以斯拉记* 10:14）。
+[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（帕海思·摩¯阿¯弗）家族有八个男人娶了外族女子。Binnūy（比恩努¯伊）是第七个，在 [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]]（伯察勒埃勒）和 [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]]（默纳什榭°）中间（*以斯拉记* 10:30）。往下八节，另一个 [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]]（比恩努¯伊）也为同样的缘故被提到（*以斯拉记* 10:38）。为了查清所有这些婚姻，人们按定好的日期被叫来，和本城的长老、审判官一起到场（*以斯拉记* 10:14）。
 
 ## 同名的人
 
@@ -21,7 +21,7 @@
 
 - [[Binnuy-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Binnūy（比恩努¯伊）]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy（比恩努¯伊），Ḥénādād（黑纳¯达¯德）的儿子]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy（比恩努¯伊），Nōʿadyāh（诺¯亚德雅¯°）的父亲]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（比恩努¯伊），NōʿadYāh（诺¯亚德雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · בִּנּוּי
 
 叫这个名字的不止一个人；编号 1131 是他们共用的。
+
+Nature : personne

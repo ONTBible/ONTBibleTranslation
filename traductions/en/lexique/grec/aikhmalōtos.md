@@ -11,7 +11,7 @@
 
 ==“Taken by the spear”: the word tells the story of the battle.== The (*aikhmalōtos* / αἰχμάλωτος) joins *aikhmē*, the point of the spear, and a verb that means “to be taken”. This is the prisoner of war, man or woman, who is led away.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opens the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]] and reads: “*he has sent me to proclaim release to the* aikhmalōtoi” (*Luke* 4:18). The Hebrew here has (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), “to those who have been made captives” (*Isaiah* 61:1). These are not people a court has sentenced: they are the defeated, far from home.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] opens the scroll of [[Yeshaʿyahu|YəshaʿYāhū]] and reads: “*he has sent me to proclaim release to the* aikhmalōtoi” (*Luke* 4:18). The Hebrew here has (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), “to those who have been made captives” (*Isaiah* 61:1). These are not people a court has sentenced: they are the defeated, far from home.
 
 ## How we know this
 

@@ -8,7 +8,7 @@
 
 Una tira de cuero o de tela aprieta la ropa alrededor del cuerpo: es la (*zōnē* / ζώνη), el cinturón. Nuestra palabra «zona» viene de ahí. En él se guardan las monedas, y los Doce deben salir sin ellas: ni oro, ni plata, ni cobre «*en sus* zōnas» (*Mateo* 10:9).
 
-Un cinturón puede servir para reconocer a un hombre. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lleva «*una* zōnēn *de cuero a la cintura*» (*Mateo* 3:4). Un rey había reconocido a [[ʾEliyyahu|ʾÉliyyāhū]] por su pelo y su cinturón de cuero (*2 Reyes* 1:8). [[Agabos]] toma el de [[Shaʾul-de-Tarsos|Shāʾūl]], se ata con él los pies y las manos, y anuncia que al hombre «*de quien es esta* zōnē» lo atarán igual (*Hechos de los Apóstoles* 21:11).
+Un cinturón puede servir para reconocer a un hombre. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lleva «*una* zōnēn *de cuero a la cintura*» (*Mateo* 3:4). Un rey había reconocido a [[ʾEliyyahu|ʾÉliYYāhū]] por su pelo y su cinturón de cuero (*2 Reyes* 1:8). [[Agabos]] toma el de [[Shaʾul-de-Tarsos|Shāʾūl]], se ata con él los pies y las manos, y anuncia que al hombre «*de quien es esta* zōnē» lo atarán igual (*Hechos de los Apóstoles* 21:11).
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce seis de las diez veces (*ʾavnét* / אַבְנֵט | *zōnē* / ζώνη), «el cinturón». Forma parte de la vestidura del **kohén** (*Éxodo* 28:4). En el *Apocalipsis*, es de oro y se lleva sobre el pecho (*Apocalipsis* 1:13).
 

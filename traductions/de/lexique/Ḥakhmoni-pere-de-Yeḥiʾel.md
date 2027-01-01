@@ -1,4 +1,4 @@
-# Ḥakhmōnī, Vater von Yəḥīʾél
+# Ḥakhmōnī, Vater von YəḥīʾÉl
 
 ## Aussprache
 
@@ -13,11 +13,11 @@
 
 ## Ein Mann oder eine Familie?
 
-[[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]], der bei den Söhnen von [[Dawid|Dāwid]] lebt, wird „*Sohn von Ḥakhmōnī*“ genannt (*1. Chronik* 27:32). Ein berühmter Kämpfer, [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], wird ebenso genannt (*1. Chronik* 11:11). Sie haben also vielleicht denselben Vater. Aber dieser Name kann auch der einer Familie sein. „Sohn von Ḥakhmōnī“ würde dann bedeuten: ein Mann aus dieser Familie. Der Text lässt beides offen.
+[[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl]], der bei den Söhnen von [[Dawid|Dāwid]] lebt, wird „*Sohn von Ḥakhmōnī*“ genannt (*1. Chronik* 27:32). Ein berühmter Kämpfer, [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], wird ebenso genannt (*1. Chronik* 11:11). Sie haben also vielleicht denselben Vater. Aber dieser Name kann auch der einer Familie sein. „Sohn von Ḥakhmōnī“ würde dann bedeuten: ein Mann aus dieser Familie. Der Text lässt beides offen.
 
 ## Siehe auch
 
-Der Sohn: [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]].
+Der Sohn: [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Der Sohn: [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]].
 — · חַכְמוֹנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2453 gehört ihnen allen.
+
+Nature : personne · peuple

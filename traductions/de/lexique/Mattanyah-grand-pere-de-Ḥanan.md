@@ -1,4 +1,4 @@
-# Mattanyāh, Großvater von Ḥānān
+# MattanYāh, Großvater von Ḥānān
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) bedeutet „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) bedeutet „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein Name, der gut in die Liste passt
 
-Mattanyāh ist der Großvater von [[Ḥanan-fils-de-Zakkur|Ḥānān]], dem Mann, der ausgewählt wurde, um beim Verteilen der Vorräte an die [[Lewi|Ləwiyyim]] zu helfen (*Nehemia* 13:13). Sein Name spricht von einer Gabe, und sein Enkel verbringt seine Tage mit Austeilen.
+MattanYāh ist der Großvater von [[Ḥanan-fils-de-Zakkur|Ḥānān]], dem Mann, der ausgewählt wurde, um beim Verteilen der Vorräte an die [[Lewi|Ləwiyyim]] zu helfen (*Nehemia* 13:13). Sein Name spricht von einer Gabe, und sein Enkel verbringt seine Tage mit Austeilen.
 
-Man könnte an [[Mattanyah-qui-entonne-la-louange|Mattanyāh]] denken, der zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] das Lob leitete. Aber der Text stellt keine Verbindung zwischen ihnen her. Vom Vater von [[Ḥanan-fils-de-Zakkur|Ḥānān]], [[Zakkur-fils-de-Mattanyah|Zakkūř]], gibt er nur den Namen an.
+Man könnte an [[Mattanyah-qui-entonne-la-louange|MattanYāh]] denken, der zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] das Lob leitete. Aber der Text stellt keine Verbindung zwischen ihnen her. Vom Vater von [[Ḥanan-fils-de-Zakkur|Ḥānān]], [[Zakkur-fils-de-Mattanyah|Zakkūř]], gibt er nur den Namen an.
 
 ## Siehe auch
 
@@ -26,13 +26,13 @@ Der Sohn: [[Zakkur-fils-de-Mattanyah|Zakkūř]].
 
 Sieben weitere Personen tragen ihn.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh aus der Familie von Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh aus der Familie von Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh aus der Familie von ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh aus der zweiten Familie von Bānī]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, Urgroßvater von ʿUzzī]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, Vater von Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, der den Lobgesang anstimmt]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh aus der Familie von Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh aus der Familie von Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh aus der Familie von ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh aus der zweiten Familie von Bānī]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, Urgroßvater von ʿUzzī]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, Vater von YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, der den Lobgesang anstimmt]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Sieben weitere Personen tragen ihn.
 — · מַתַּנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4983 gehört ihnen allen.
+
+Nature : personne

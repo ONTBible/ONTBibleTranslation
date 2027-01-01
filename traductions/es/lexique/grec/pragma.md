@@ -13,7 +13,7 @@
 
 *Lucas* abre su libro hablando de los «pragmata *cumplidos entre nosotros*» (*Lucas* 1:1). El (*pragma* / πρᾶγμα) viene del verbo *prassō*, «hacer»: es la cosa hecha, y luego toda cosa, todo asunto del que uno se ocupa. Los griegos lo oponían a la palabra: de un lado el nombre, del otro la cosa real.
 
-[[Kefaʾ|Kéfāʾ]] le pregunta a [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], que se ha guardado una parte del precio de su campo: «*¿por qué pusiste en tu* **lév** *este* pragma*?*» (*Hechos de los Apóstoles* 5:4).
+[[Kefaʾ|Kéfāʾ]] le pregunta a [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], que se ha guardado una parte del precio de su campo: «*¿por qué pusiste en tu* **lév** *este* pragma*?*» (*Hechos de los Apóstoles* 5:4).
 
 ### La palabra y la cosa
 

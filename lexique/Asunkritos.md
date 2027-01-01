@@ -28,3 +28,5 @@ Ces derniers mots laissent penser à un petit groupe qui se réunissait, quelque
 G799 · Ἀσύγκριτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀσύγκριτος.
+
+Nature : personne

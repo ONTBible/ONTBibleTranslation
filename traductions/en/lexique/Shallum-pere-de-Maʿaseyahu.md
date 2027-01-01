@@ -1,4 +1,4 @@
-# Shallum, father of Maʿăséyāhū
+# Shallum, father of MaʿăséYāhū
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## At the entrance of the house
 
-His son [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] has a room in the house of **YHWH**, just below the one where wine is offered to the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. The words “*keeper of the threshold*” follow the name of Shallum (*Jeremiah* 35:4). They may speak of him, or of his son.
+His son [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū]] has a room in the house of **YHWH**, just below the one where wine is offered to the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. The words “*keeper of the threshold*” follow the name of Shallum (*Jeremiah* 35:4). They may speak of him, or of his son.
 
 A family of keepers of the entrance did in fact bear this name: *1 Chronicles* 9:19 mentions a [[Shallum-fils-de-Qoreʾ|Shallum]] who guards the thresholds of the tent. The text does not connect the two men.
 
 ## See also
 
-Son: [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]].
+Son: [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū]].
 
 ## The same name
 
@@ -29,15 +29,15 @@ Twelve other people bear it.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, son of Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, son of Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, gatekeeper married to a foreign woman]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm of the second family of Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, son of Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, son of Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, son of Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, son of Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, son of Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, son of YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, son of Yāvésh]]
 
 ## How we know this
@@ -51,3 +51,5 @@ Twelve other people bear it.
 — · שַׁלֻּם
 
 Several people bear this name; the number 7967 belongs to all of them.
+
+Nature : personne

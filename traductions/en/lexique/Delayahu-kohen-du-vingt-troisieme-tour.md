@@ -1,4 +1,4 @@
-# Dəlāyāhū, kohén of the twenty-third division
+# DəlāYāhū, kohén of the twenty-third division
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) means “Yāhū has drawn”, as one pulls a bucket up from the well. Yāhū is a short form of **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) means “Yāhū has drawn”, as one pulls a bucket up from the well. Yāhū is a short form of **YHWH**.
 
 ## Next to last
 
-Only two names are left when Dəlāyāhū's is drawn. He will have the twenty-third turn of service of the **kohănīm**, and [[Maʿazyahu|Maʿazyāhū]] the last (*1 Chronicles* 24:18). The verb hidden in his name is the one used by the daughters of [[Midyan|Midyān]]. They tell how a stranger drew water for them and for their animals (*Exodus* 2:19). The stranger was [[Mosheh|Moshèh]].
+Only two names are left when DəlāYāhū's is drawn. He will have the twenty-third turn of service of the **kohănīm**, and [[Maʿazyahu|MaʿazYāhū]] the last (*1 Chronicles* 24:18). The verb hidden in his name is the one used by the daughters of [[Midyan|Midyān]]. They tell how a stranger drew water for them and for their animals (*Exodus* 2:19). The stranger was [[Mosheh|Moshèh]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū, son of Shəmaʿyāhū]]
+- [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū, son of ShəmaʿYāhū]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · דְּלָיָהוּ
 
 Several people bear this name; the number 1806 belongs to all of them.
+
+Nature : personne

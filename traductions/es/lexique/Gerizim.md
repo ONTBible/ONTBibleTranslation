@@ -46,3 +46,5 @@ La montaña de enfrente: [[ʿEval-la-montagne|ʿÉvāl]]. La ciudad al pie: [[Sh
 ## Source
 
 1630 · גְּרִזִים
+
+Nature : lieu

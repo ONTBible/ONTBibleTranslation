@@ -33,3 +33,5 @@
 ## Source
 
 7895 · שִׁישַׁק
+
+Nature : personne

@@ -21,13 +21,13 @@ Im Hebräischen hilft der Name des Vaters zu wissen, von wem man spricht. Viele 
 
 ## Zwei Söhne, Anführer von Truppen
 
-Nach dem Fall von [[Yerushalayim|Yəřūshālayim]] kommen Anführer nach [[Mitspah|Mitspāh]], um [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] zu sehen, den von [[Bavel|Bāvèl]] eingesetzten Statthalter. *Jeremia* 40:8 zählt unter ihnen zwei Söhne von Qāřéaḥ, [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] und [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]. *2. Könige* 25:23 erzählt von demselben Besuch und nennt nur den ersten.
+Nach dem Fall von [[Yerushalayim|Yəřūshālayim]] kommen Anführer nach [[Mitspah|Mitspāh]], um [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] zu sehen, den von [[Bavel|Bāvèl]] eingesetzten Statthalter. *Jeremia* 40:8 zählt unter ihnen zwei Söhne von Qāřéaḥ, [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] und [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]. *2. Könige* 25:23 erzählt von demselben Besuch und nennt nur den ersten.
 
 Von [[Yonatan-fils-de-Qareaḥ|Yōnāthān]] hört man danach nichts mehr. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] aber stellt sich an die Spitze derer, die übrig sind. Er warnt den Statthalter, dass man ihn töten will. Er befreit die Gefangenen, die aus [[Mitspah|Mitspāh]] weggeführt wurden (*Jeremia* 41:13-14).
 
 ## Die letzte Reise
 
-Dann weigert er sich, auf den **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] zu hören, der das Volk auffordert, im Land zu bleiben. Zum letzten Mal liest man hier den Namen von Qāřéaḥ: Sein Sohn sammelt alles, was von [[Yehudah|Yəhūdāh]] übrig ist, und führt es nach [[Mitsrayim|Mitsřayim]] (*Jeremia* 43:5).
+Dann weigert er sich, auf den **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] zu hören, der das Volk auffordert, im Land zu bleiben. Zum letzten Mal liest man hier den Namen von Qāřéaḥ: Sein Sohn sammelt alles, was von [[Yehudah|Yəhūdāh]] übrig ist, und führt es nach [[Mitsrayim|Mitsřayim]] (*Jeremia* 43:5).
 
 ## Siehe auch
 
@@ -41,3 +41,5 @@ Die Kinder: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] und [[Yonatan-fils-de-Qa
 ## Source
 
 7143 · קָרֵחַ
+
+Nature : personne

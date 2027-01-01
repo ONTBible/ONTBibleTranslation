@@ -44,3 +44,5 @@ Dos listas de familias dan su nombre a un hombre: [[Mareshah-fils-de-Laʿdah|Mā
 — · מָרֵשָׁה
 
 El número 4762 sirve también para las personas que llevan este nombre.
+
+Nature : lieu

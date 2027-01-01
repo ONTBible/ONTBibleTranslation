@@ -18,7 +18,7 @@ Entre los griegos, estar «en el número» era también tener un rango. Los coba
 
 ### La arena del mar
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce casi en todas partes (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός): 111 de los 125 usos. [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Aunque el número de los hijos de* [[Yisraʾel|Yisřāʾél]] *fuera como la arena del mar, es el resto el que será salvado*» (*Romanos* 9:27). El comienzo se parece más a *Oseas* 2:1 (1:10), donde el hebreo lleva, en efecto, *mispāř*, para una arena que no se mide ni se cuenta.
+En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce casi en todas partes (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός): 111 de los 125 usos. [[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Aunque el número de los hijos de* [[Yisraʾel|YisřāʾÉl]] *fuera como la arena del mar, es el resto el que será salvado*» (*Romanos* 9:27). El comienzo se parece más a *Oseas* 2:1 (1:10), donde el hebreo lleva, en efecto, *mispāř*, para una arena que no se mide ni se cuenta.
 
 ### Un número que hay que calcular
 

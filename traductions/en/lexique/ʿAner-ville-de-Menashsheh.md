@@ -34,3 +34,5 @@ The man with the same name: [[ʿAner|ʿĀnéř]]. The town given with it: [[Bil�
 — · עָנֵר
 
 The number 6063 is also used for [[ʿAner|ʿĀnéř]], the man.
+
+Nature : lieu

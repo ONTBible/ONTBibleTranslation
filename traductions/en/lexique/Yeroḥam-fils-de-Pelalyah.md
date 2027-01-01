@@ -1,4 +1,4 @@
-# Yəřoḥām, son of Pəlalyāh
+# Yəřoḥām, son of PəlalYāh
 
 ## Pronunciation
 
@@ -15,15 +15,15 @@
 
 ## His father depends on the page
 
-In *1 Chronicles* 9:12, Yəřoḥām is “*son of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*”. In *Nehemiah* 11:12, he is “*son of [[Pelalyah|Pəlalyāh]]*”, and [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] comes only three names further up. The first list has probably been shortened: it jumped from the father to a known ancestor.
+In *1 Chronicles* 9:12, Yəřoḥām is “*son of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*”. In *Nehemiah* 11:12, he is “*son of [[Pelalyah|PəlalYāh]]*”, and [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] comes only three names further up. The first list has probably been shortened: it jumped from the father to a known ancestor.
 
-His son [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is a **kohén** who settles at [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. Of Yəřoḥām himself, the Bible tells nothing.
+His son [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] is a **kohén** who settles at [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. Of Yəřoḥām himself, the Bible tells nothing.
 
 ## See also
 
-House: [[Pelalyah|Pəlalyāh]], the father.
+House: [[Pelalyah|PəlalYāh]], the father.
 
-Son: [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]].
+Son: [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]].
 
 ## The same name
 
@@ -33,8 +33,8 @@ Six other people bear it.
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām of the tribe of Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, son of ʾĔlīhūʾ]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, father of Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, father of YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Six other people bear it.
 — · יְרֹחָם
 
 Several people bear this name; the number 3395 belongs to all of them.
+
+Nature : personne

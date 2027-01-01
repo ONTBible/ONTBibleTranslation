@@ -21,7 +21,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt e
 
 ### Mit vier Namen genannt
 
-Das Wort steht dreizehnmal, immer in der Offenbarung. Nach dem Kampf gegen [[Mikhaʾel|Mīkhāʾél]] und seine **malʾākhīm** sagt der Text, wer er ist: „*Und hinabgeworfen wurde der große* drakōn, *die alte Schlange, die man* diabolos *und* **ha-sātān** *nennt, er, der die ganze bewohnte Erde in die Irre führt*“ (*Offenbarung* 12:9).
+Das Wort steht dreizehnmal, immer in der Offenbarung. Nach dem Kampf gegen [[Mikhaʾel|MīkhāʾÉl]] und seine **malʾākhīm** sagt der Text, wer er ist: „*Und hinabgeworfen wurde der große* drakōn, *die alte Schlange, die man* diabolos *und* **ha-sātān** *nennt, er, der die ganze bewohnte Erde in die Irre führt*“ (*Offenbarung* 12:9).
 
 ## Woher wir das wissen
 

@@ -37,3 +37,5 @@ Those who stand across from them: [[Hebraioi|ʿIvřīm]]. The people their name 
 ## Source
 
 G1675 · Ἑλληνιστής
+
+Nature : peuple

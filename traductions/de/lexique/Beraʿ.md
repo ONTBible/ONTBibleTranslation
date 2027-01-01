@@ -32,3 +32,5 @@ Die vier Könige des Bündnisses: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿo
 ## Source
 
 1298 · בֶּרַע
+
+Nature : personne

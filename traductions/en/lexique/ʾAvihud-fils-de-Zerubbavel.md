@@ -30,7 +30,7 @@ Yet *Matthew* names him right after [[Zerubbavel|Zəřubbāvèl]], in the list t
 
 House: [[Zerubbavel|Zəřubbāvèl]], the father.
 
-Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] and [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
+Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] and [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
 
 Son: [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]].
 
@@ -52,3 +52,5 @@ One other person bears it.
 G10 · Ἀβιούδ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

@@ -23,7 +23,7 @@ Die häufigste Form ist *gegraptai*. Im Deutschen heißt das „es steht geschri
 
 ### Eine Hand, die schreibt
 
-Das Verb behält auch seine alltägliche Bedeutung. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kann nicht mehr sprechen: Er bittet um eine Tafel und *egrapsen* den Namen seines Sohnes (*Lukas* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] beendet einen Brief mit einem Gruß von eigener Hand und fügt hinzu: „*So* grafō *ich*“ (*2. Thessalonicher* 3:17). Am Anfang von *Lukas* will der Verfasser für [[Teofilos|Theofilos]] der Reihe nach „grapsai“ (*Lukas* 1:3).
+Das Verb behält auch seine alltägliche Bedeutung. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kann nicht mehr sprechen: Er bittet um eine Tafel und *egrapsen* den Namen seines Sohnes (*Lukas* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] beendet einen Brief mit einem Gruß von eigener Hand und fügt hinzu: „*So* grafō *ich*“ (*2. Thessalonicher* 3:17). Am Anfang von *Lukas* will der Verfasser für [[Teofilos|Theofilos]] der Reihe nach „grapsai“ (*Lukas* 1:3).
 
 Die meisten Stellen, 29, hat die *Offenbarung*. Der Seher bekommt dort einen Befehl: „Grapson, *denn diese Worte sind zuverlässig und wahr*“ (*Offenbarung* 21:5). *Johannes* dagegen endet mit dem, was nicht aufgeschrieben wurde. Wollte man alles aufschreiben, heißt es dort, dann hätte die Welt keinen Platz für „*die Bücher* grafomena“ (*Johannes* 21:25).
 

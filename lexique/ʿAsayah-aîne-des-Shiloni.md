@@ -1,4 +1,4 @@
-# ʿĂsāyāh, aîné des Shīlōnī
+# ʿĂsāYāh, aîné des Shīlōnī
 
 ## Prononciation
 
@@ -10,22 +10,22 @@
 
 ## Le **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
 
 ## Qui sont les Shīlōnī ?
 
-Parmi les habitants de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]], on trouve « *des [[Shiloh|Shīlōnī]], ʿĂsāyāh, le premier-né, et ses fils* » (*1 Chroniques* 9:5).
+Parmi les habitants de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]], on trouve « *des [[Shiloh|Shīlōnī]], ʿĂsāYāh, le premier-né, et ses fils* » (*1 Chroniques* 9:5).
 
-D'habitude, un [[Shiloh|Shīlōnī]] est un homme de la ville de [[Shiloh]]. Mais les noms qui entourent celui-ci sont ceux de familles de [[Yehudah|Yəhūdāh]]. Il s'agit donc peut-être des descendants de [[Shelah|Shélāh]], un fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. En hébreu, les deux mots se ressemblent. *Néhémie* 11:5 nomme au même endroit un certain [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], peut-être le même homme.
+D'habitude, un [[Shiloh|Shīlōnī]] est un homme de la ville de [[Shiloh]]. Mais les noms qui entourent celui-ci sont ceux de familles de [[Yehudah|Yəhūdāh]]. Il s'agit donc peut-être des descendants de [[Shelah|Shélāh]], un fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. En hébreu, les deux mots se ressemblent. *Néhémie* 11:5 nomme au même endroit un certain [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], peut-être le même homme.
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh de la tribu de Shimʿōn]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, chef des fils de Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, fils de Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, serviteur de Yoʾshiyyāhū]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh de la tribu de Shimʿōn]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, chef des fils de Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, fils de ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, serviteur de YoʾshiYYāhū]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Quatre autres personnes le portent.
 — · עֲשָׂיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6222 est le leur à toutes.
+
+Nature : personne

@@ -18,7 +18,7 @@ It starts as something the hand does. The mother of [[Mosheh|Moshèh]] ==puts== 
 
 It is also ==to set== a thing so that it holds. “*I put the sand as a limit for the sea*”, says **YHWH** (*Jeremiah* 5:22). The waves toss and roar, and they do not get past.
 
-And it is ==to put someone in charge==. English does this too, with the same small verb. The elders come to [[Shemuʾel|Shəmūʾél]]: “*Put a king over us*” (*1 Samuel* 8:5). The word goes from the cradle to the throne.
+And it is ==to put someone in charge==. English does this too, with the same small verb. The elders come to [[Shemuʾel|ShəmūʾÉl]]: “*Put a king over us*” (*1 Samuel* 8:5). The word goes from the cradle to the throne.
 
 ## In the Garden
 
@@ -33,8 +33,8 @@ Hebrew has a verb close to it, *nāthān*, to give. It too can be used for placi
 In English, you give a name. Hebrew can also ==put== a **shém** on someone. You find it when one name replaces another, or when a master gives his own.
 
 - **YHWH** puts on [[ʾAvram|ʾAvřām]] the **shém** of [[ʾAvraham|ʾAvřāhām]] (*Nehemiah* 9:7).
-- In Babylon, an officer puts new names on [[Daniyyeʾl|Dāniyyéʾl]] and his companions (*Daniel* 1:7).
-- The **kohănīm** bless the people, and **YHWH** says: “*They will put my **shém** on the sons of [[Yisraʾel|Yisřāʾél]], and I will bless them*” (*Numbers* 6:27).
+- In Babylon, an officer puts new names on [[Daniyyeʾl|DāniyyÉʾl]] and his companions (*Daniel* 1:7).
+- The **kohănīm** bless the people, and **YHWH** says: “*They will put my **shém** on the sons of [[Yisraʾel|YisřāʾÉl]], and I will bless them*” (*Numbers* 6:27).
 
 In Akkadian, a neighbouring language, the related verb *šâmu* means ==to fix a destiny==: the gods “decree” what each one will be. Hebrew does not say as much. But here too, ==to put a name on someone is to give that person a place==.
 

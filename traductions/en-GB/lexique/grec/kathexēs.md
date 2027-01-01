@@ -17,7 +17,7 @@ The author announces to [[Teofilos|Theofilos]] that he has followed everything c
 
 ### What comes after
 
-The word also serves for a journey: [[Shaʾul-de-Tarsos|Shāʾūl]] passes *kathexēs* through the region of [[Galatia]] and [[Frugia]] (*Acts of the Apostles* 18:23). It serves for people: the **nəvīʾīm**, from [[Shemuʾel|Shəmūʾél]] “*and those who come* kathexēs” (*Acts of the Apostles* 3:24). And for time: “*afterwards*”, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] goes from town to town (*Luke* 8:1).
+The word also serves for a journey: [[Shaʾul-de-Tarsos|Shāʾūl]] passes *kathexēs* through the region of [[Galatia]] and [[Frugia]] (*Acts of the Apostles* 18:23). It serves for people: the **nəvīʾīm**, from [[Shemuʾel|ShəmūʾÉl]] “*and those who come* kathexēs” (*Acts of the Apostles* 3:24). And for time: “*afterwards*”, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] goes from town to town (*Luke* 8:1).
 
 ## How we know this
 

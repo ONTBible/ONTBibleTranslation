@@ -44,3 +44,5 @@ Celui qui s'y cache : [[Dawid|Dāwid]]. L'ami de [[Yehudah-fils-de-Yaʿaqov|Yəh
 ## Source
 
 5725 · עֲדֻלָּם
+
+Nature : lieu

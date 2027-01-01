@@ -10,7 +10,7 @@
 
 ## What the word says
 
-“*I am a* presbutēs, *and my wife is well along in her days*” (*Luke* 1:18). This is how [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] answers the **malʾākh** who tells him he will have a son. The (*presbutēs* / πρεσβύτης) is the old man.
+“*I am a* presbutēs, *and my wife is well along in her days*” (*Luke* 1:18). This is how [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] answers the **malʾākh** who tells him he will have a son. The (*presbutēs* / πρεσβύτης) is the old man.
 
 ### The old man's word
 

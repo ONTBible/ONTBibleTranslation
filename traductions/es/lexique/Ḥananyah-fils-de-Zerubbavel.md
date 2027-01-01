@@ -1,4 +1,4 @@
-# Ḥănanyāh, hijo de Zəřubbāvèl
+# ḤănanYāh, hijo de Zəřubbāvèl
 
 ## Pronunciación
 
@@ -10,41 +10,41 @@
 
 ## El **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה). El nombre significa «**YHWH** ha mostrado su favor».
+(*ḤănanYāh* / חֲנַנְיָה). El nombre significa «**YHWH** ha mostrado su favor».
 
 ## La rama que sigue la lista
 
-[[Zerubbavel|Zəřubbāvèl]], jefe de la vuelta de [[Bavel|Bāvèl]], tiene varios hijos. Ḥănanyāh es el segundo nombrado, después de [[Meshullam-fils-de-Zerubbavel|Məshullām]] (*1 Crónicas* 3:19). Sin embargo, es por él por donde continúa la lista. Tiene por hijos a [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] y [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], y luego vienen otras cuatro casas (*1 Crónicas* 3:21).
+[[Zerubbavel|Zəřubbāvèl]], jefe de la vuelta de [[Bavel|Bāvèl]], tiene varios hijos. ḤănanYāh es el segundo nombrado, después de [[Meshullam-fils-de-Zerubbavel|Məshullām]] (*1 Crónicas* 3:19). Sin embargo, es por él por donde continúa la lista. Tiene por hijos a [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] y [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], y luego vienen otras cuatro casas (*1 Crónicas* 3:21).
 
-La última de esas casas es la de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]. Lleva, de padre a hijo, hasta el final del capítulo. De sus hermanos, solo tenemos los nombres.
+La última de esas casas es la de [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]. Lleva, de padre a hijo, hasta el final del capítulo. De sus hermanos, solo tenemos los nombres.
 
 ## Ver también
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
 
-Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
-Sus hijos: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] y [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Sus hijos: [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] y [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## El mismo nombre
 
 Otras quince personas lo llevan.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, hijo de Shāshāq]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, abuelo de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, el kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la familia de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compañero de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, hijo de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, hijo de Shāshāq]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, abuelo de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, el kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -57,3 +57,5 @@ Otras quince personas lo llevan.
 — · חֲנַנְיָה
 
 Varias personas llevan este nombre; el número 2608 es el de todas ellas.
+
+Nature : personne

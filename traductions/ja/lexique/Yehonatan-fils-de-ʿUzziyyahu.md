@@ -1,4 +1,4 @@
-# Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziyyāhū（ʿウッズィッヤーフー）の息子
+# Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ʿUzziYYāhū（ʿウッズィッヤーフー）の息子
 
 ## 発音
 
@@ -15,18 +15,18 @@
 
 ## 都の外の倉
 
-**mèlèkh**（メレ゚ッㇸ）の[[Dawid|Dāwid]]（ダーウィㇳ゙）は、あちこちに倉を持っています。[[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）は王の宝を守ります。[[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]（ʿウッズィッヤーフー）の息子Yəhōnāthān（イェ˘ホーナーサ゚ーン）は、そのほかの倉を受け持ちます。「*野と、町と、村と、やぐら*」にある倉です（*歴代誌上* 27:25）。そこには、おそらく穀物とぶどう酒と油をしまいます。やぐらは、畑と群れを見張るためのものです。この仕事をきちんとするには、国じゅうを回らなければなりません。
+**mèlèkh**（メレ゚ッㇸ）の[[Dawid|Dāwid]]（ダーウィㇳ゙）は、あちこちに倉を持っています。[[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]]（ʿアㇲ゙マーウェㇲ゚）は王の宝を守ります。[[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziYYāhū]]（ʿウッズィッヤーフー）の息子Yəhōnāthān（イェ˘ホーナーサ゚ーン）は、そのほかの倉を受け持ちます。「*野と、町と、村と、やぐら*」にある倉です（*歴代誌上* 27:25）。そこには、おそらく穀物とぶどう酒と油をしまいます。やぐらは、畑と群れを見張るためのものです。この仕事をきちんとするには、国じゅうを回らなければなりません。
 
 ## あわせて読む
 
-家：父[[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]（ʿウッズィッヤーフー）。
+家：父[[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziYYāhū]]（ʿウッズィッヤーフー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān（ヨーナーサ゚ーン）、ʾÈvyāthāř（エヴヤーサ゚ーㇽ）の息子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shəmaʿyāh（シェ˘マʿァヤー）の一族の人]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、ShəmaʿYāh（シェ˘マʿァヤー）の一族の人]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされた人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Géřəshom（ゲーレ˘ショㇺ）の息子]]
 - [[Yehonatan|Yəhōnāthān（イェ˘ホーナーサ゚ーン）、Shāʾūl（シャーウーㇽ゚）の息子]]
@@ -43,3 +43,5 @@
 — · יְהוֹנָתָן
 
 この名を持つ人は何人もいます。3083番は、その全員に共通の番号です。
+
+Nature : personne

@@ -33,3 +33,5 @@ Le rocher revient chez *Ésaïe*. **YHWH** frappera [[ʾAssur|ʾAshshūř]] comm
 ## Source
 
 6159 · עֹרֵב
+
+Nature : personne

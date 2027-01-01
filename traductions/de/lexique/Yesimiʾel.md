@@ -1,4 +1,4 @@
-# Yəsīmiʾél
+# YəsīmiʾÉl
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Yəsīmiʾél* / יְשִׂימִאֵל). Der Name bedeutet „**ʾÉl** setzt ein“, **ʾÉl** stellt an seinen Platz. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YəsīmiʾÉl* / יְשִׂימִאֵל). Der Name bedeutet „**ʾÉl** setzt ein“, **ʾÉl** stellt an seinen Platz. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Im Tal von Gədoř
 
-Yəsīmiʾél ist der vorletzte der sieben Oberhäupter von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], die in *1. Chronik* 4:36 genannt werden. Er gehört zu denen, die mit ihren Herden ihr Land verlassen und sich bei [[Gedor-ville-de-Yehudah|Gədoř]] niederlassen.
+YəsīmiʾÉl ist der vorletzte der sieben Oberhäupter von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], die in *1. Chronik* 4:36 genannt werden. Er gehört zu denen, die mit ihren Herden ihr Land verlassen und sich bei [[Gedor-ville-de-Yehudah|Gədoř]] niederlassen.
 
 Die Menschen, die vor ihnen dort lebten, waren aus der Familie von [[Ḥam|Ḥām]], einem der Söhne von [[Noaḥ]] (*1. Chronik* 4:40). Der Text erzählt ohne Umschweife, dass sie ausgerottet wurden. Die Sippen von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] wohnten an ihrer Stelle, „*weil es dort Weide für ihr Kleinvieh gab*“ (*1. Chronik* 4:41).
 
@@ -26,3 +26,5 @@ Die Menschen, die vor ihnen dort lebten, waren aus der Familie von [[Ḥam|Ḥā
 ## Source
 
 3450 · יְשִׂימִאֵל
+
+Nature : personne

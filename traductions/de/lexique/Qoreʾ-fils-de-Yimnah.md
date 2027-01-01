@@ -14,7 +14,7 @@
 
 ## Am Tor des Ostens
 
-Qōřéʾ ist Torhüter. Er bewacht das Tor des Tempels, das nach Osten zeigt, zur Seite, an der die Sonne aufgeht. Unter dem **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] vertraut man ihm eine weitere Aufgabe an. Die Leute bringen **ʾĔlohīm** freiwillig Gaben. ==Er ist es, der sie unter denen verteilt, die im Tempel dienen== (*2. Chronik* 31:14). Sechs Männer arbeiten unter seiner Leitung in den Städten, in denen die **kohănīm** leben (*2. Chronik* 31:15). Ein älterer [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] ist ebenfalls aus einer Familie von Torhütern (*1. Chronik* 9:19).
+Qōřéʾ ist Torhüter. Er bewacht das Tor des Tempels, das nach Osten zeigt, zur Seite, an der die Sonne aufgeht. Unter dem **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] vertraut man ihm eine weitere Aufgabe an. Die Leute bringen **ʾĔlohīm** freiwillig Gaben. ==Er ist es, der sie unter denen verteilt, die im Tempel dienen== (*2. Chronik* 31:14). Sechs Männer arbeiten unter seiner Leitung in den Städten, in denen die **kohănīm** leben (*2. Chronik* 31:15). Ein älterer [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] ist ebenfalls aus einer Familie von Torhütern (*1. Chronik* 9:19).
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · קוֹרֵא
 
 Mehrere Personen tragen diesen Namen; die Nummer 6981 gehört ihnen allen.
+
+Nature : personne

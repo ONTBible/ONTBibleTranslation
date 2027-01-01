@@ -28,7 +28,7 @@ Los [[Pelishtim|Pəlishtīm]] han tomado el arca de **YHWH** en la guerra. La po
 
 A la mañana siguiente, Dāgōn está en el suelo, boca abajo, delante del arca. Lo levantan. Al otro día por la mañana ha vuelto a caer. Su cabeza y sus dos manos están cortadas, sobre el umbral (*1 Samuel* 5:2-4). La frase que sigue es extraña: «*solo Dāgōn quedaba sobre él*». Se suele entender: de él no quedaba más que el tronco.
 
-Desde entonces, dice el texto, los que entran en la casa de Dāgōn no pisan ese umbral (5:5). Y la gente de la ciudad dice del dios de [[Yisraʾel|Yisřāʾél]]: «*su mano es dura sobre nosotros y sobre Dāgōn, nuestro dios*» (5:7).
+Desde entonces, dice el texto, los que entran en la casa de Dāgōn no pisan ese umbral (5:5). Y la gente de la ciudad dice del dios de [[Yisraʾel|YisřāʾÉl]]: «*su mano es dura sobre nosotros y sobre Dāgōn, nuestro dios*» (5:7).
 
 ## La cabeza de un rey
 
@@ -48,3 +48,5 @@ Su pueblo: [[Pelishtim|Pəlishtīm]]. Su ciudad: [[ʾAshdod|ʾAshdōd]]. Aquel c
 ## Source
 
 1712 · דָּגוֹן
+
+Nature : dieu

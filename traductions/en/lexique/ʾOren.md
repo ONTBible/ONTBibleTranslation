@@ -16,13 +16,13 @@
 
 The word is read one other time in the Bible, for the tree itself. A man wants wood to make himself a god: “*he plants an ʾořèn, and the rain makes it grow*” (*Isaiah* 44:14).
 
-The man who bears this name is the third son of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:25). We know nothing of his life.
+The man who bears this name is the third son of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:25). We know nothing of his life.
 
 ## See also
 
-House: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], the father.
+House: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], the father.
 
-Brothers: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] and [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Brothers: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] and [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOtsem-fils
 ## Source
 
 767 · אֹרֶן
+
+Nature : personne

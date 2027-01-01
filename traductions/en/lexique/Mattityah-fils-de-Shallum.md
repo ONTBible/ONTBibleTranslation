@@ -1,4 +1,4 @@
-# Mattithyāh, son of Shallūm
+# MattithYāh, son of Shallūm
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
+(*MattithYāh* / מַתִּתְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The man of the flat cakes
 
-His father, [[Shallum-fils-de-Qoreʾ|Shallūm]], is the head of the gatekeepers of [[Yerushalayim|Yəřūshālayim]]. Mattithyāh is the eldest, but his work is not at the gate: he is entrusted with “*the making of the flat cakes baked on the griddle*” (*1 Chronicles* 9:31). So near the sanctuary there is a warm place, which smells of flour and oil.
+His father, [[Shallum-fils-de-Qoreʾ|Shallūm]], is the head of the gatekeepers of [[Yerushalayim|Yəřūshālayim]]. MattithYāh is the eldest, but his work is not at the gate: he is entrusted with “*the making of the flat cakes baked on the griddle*” (*1 Chronicles* 9:31). So near the sanctuary there is a warm place, which smells of flour and oil.
 
 For him the verse uses the word *ʾĕmūnāh*, what is firm, what one can lean on. He was given this charge because he could be relied on.
 
@@ -26,11 +26,11 @@ House: [[Shallum-fils-de-Qoreʾ|Shallūm]], the father.
 
 Five other people bear it.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh of the family of Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, chosen by lot]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, standing to the right of ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, son of Shimʿī]]
-- [[Mattityah-fils-de-ʿAmos|Mattithyāh, son of ʿĀmōs]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh of the family of Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, chosen by lot]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, standing to the right of ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, son of Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|MattithYāh, son of ʿĀmōs]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Five other people bear it.
 — · מַתִּתְיָה
 
 Several people bear this name; the number 4993 belongs to all of them.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Escrito en el libro de las familias
 
-Bařqōs es el antepasado de unos servidores del templo. Su familia se cuenta antes que la de [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] (*Esdras* 2:53). Si la conocemos dos veces, es gracias a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Al reunir al pueblo en [[Yerushalayim|Yəřūshālayim]], encuentra el libro de los que volvieron los primeros, y lo copia (*Nehemías* 7:5 y 7:55).
+Bařqōs es el antepasado de unos servidores del templo. Su familia se cuenta antes que la de [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] (*Esdras* 2:53). Si la conocemos dos veces, es gracias a [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Al reunir al pueblo en [[Yerushalayim|Yəřūshālayim]], encuentra el libro de los que volvieron los primeros, y lo copia (*Nehemías* 7:5 y 7:55).
 
 ## Cómo lo sabemos
 
@@ -23,3 +23,5 @@ Bařqōs es el antepasado de unos servidores del templo. Su familia se cuenta an
 ## Source
 
 1302 · בַּרְקוֹס
+
+Nature : personne

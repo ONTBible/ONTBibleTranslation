@@ -24,3 +24,5 @@ Makhnadvay（マッㇵナㇳ゙ヴァィ）は、聖書のほかのどの名に�
 ## Source
 
 4367 · מַכְנַדְבַי
+
+Nature : personne

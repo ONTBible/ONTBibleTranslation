@@ -45,3 +45,5 @@ Yishwī（イィㇱウィー）は、[[Mitsrayim|Mitsřayim]]（ミツライィ�
 — · יִשְׁוִי
 
 この名を持つ人は何人もいます。3440番は、その全員に共通の番号です。
+
+Nature : personne · peuple

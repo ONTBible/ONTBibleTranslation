@@ -13,7 +13,7 @@
 
 ## Ein Land für die Herden
 
-Yaʿzéř liegt östlich des [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] schickt Kundschafter dorthin. Danach nimmt [[Yisraʾel|Yisřāʾél]] die Dörfer ein, die zu der Stadt gehören, und vertreibt die [[ʾEmori|ʾĔmořī]] (*Numeri* 21:32).
+Yaʿzéř liegt östlich des [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] schickt Kundschafter dorthin. Danach nimmt [[Yisraʾel|YisřāʾÉl]] die Dörfer ein, die zu der Stadt gehören, und vertreibt die [[ʾEmori|ʾĔmořī]] (*Numeri* 21:32).
 
 Zwei Stämme, [[Reʾuven|Řəʾūvén]] und [[Gad-fils-de-Yaʿaqov|Gād]], haben viel Vieh. Sie sehen die Weiden von Yaʿzéř und [[Gilʿad|Gilʿād]]: „*Der Ort war ein Ort für Herden*“ (*Numeri* 32:1). Sie bitten darum, hierbleiben zu dürfen, ohne den Fluss zu überqueren. [[Mosheh|Moshèh]] wird zornig, stimmt dann aber zu, wenn ihre Männer zuerst den anderen helfen, ihr Land zu erobern. [[Gad-fils-de-Yaʿaqov|Gād]] baut die Stadt wieder auf (*Numeri* 32:35).
 
@@ -29,7 +29,7 @@ Der Stamm: [[Gad-fils-de-Yaʿaqov|Gād]]. Die vorher dort lebten: die [[ʾEmori|
 
 Die Leute aus [[Lewi|Léwī]], die sie bekommen: die Familie von [[Merari|Məřāřī]] (*Josua* 21:39).
 
-Das Oberhaupt, dessen Männer man unter [[Dawid|Dāwid]] in Yaʿzéř wiederfindet: [[Yeriyyah|Yəřiyyāh]] (*1. Chronik* 26:31).
+Das Oberhaupt, dessen Männer man unter [[Dawid|Dāwid]] in Yaʿzéř wiederfindet: [[Yeriyyah|YəřiYYāh]] (*1. Chronik* 26:31).
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Das Oberhaupt, dessen Männer man unter [[Dawid|Dāwid]] in Yaʿzéř wiederfind
 ## Source
 
 3270 · יַעְזֵר
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Pəlatyāh, leader of the people under Nəḥèmyāh
+# PəlatYāh, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -9,20 +9,20 @@
 
 ## The **Shém**
 
-(*Pəlatyāh* / פְּלַטְיָה) means “Yāh has let escape”, from *pālat*, to escape. Yāh is a short form of **YHWH**.
+(*PəlatYāh* / פְּלַטְיָה) means “Yāh has let escape”, from *pālat*, to escape. Yāh is a short form of **YHWH**.
 
 ## Perhaps of the house of Dāwid
 
-Pəlatyāh is the twenty-seventh of the leaders of the people who seal the pledge, ahead of [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemiah* 10:23 (10:22)).
+PəlatYāh is the twenty-seventh of the leaders of the people who seal the pledge, ahead of [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemiah* 10:23 (10:22)).
 
-Another [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] descends from [[Dawid|Dāwid]]: he is a grandson of [[Zerubbavel|Zəřubbāvèl]], the man of the first return (*1 Chronicles* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lives about two generations after this return. So the period may fit. But the document does not name this leader's father, and nothing confirms that it is him.
+Another [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] descends from [[Dawid|Dāwid]]: he is a grandson of [[Zerubbavel|Zəřubbāvèl]], the man of the first return (*1 Chronicles* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lives about two generations after this return. So the period may fit. But the document does not name this leader's father, and nothing confirms that it is him.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh, son of Yishʿī]]
-- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh, son of Ḥănanyāh]]
+- [[Pelatyah-fils-de-Yishʿi|PəlatYāh, son of Yishʿī]]
+- [[Pelatyah-fils-de-Ḥananyah|PəlatYāh, son of ḤănanYāh]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · פְּלַטְיָה
 
 Several people bear this name; the number 6410 belongs to all of them.
+
+Nature : personne

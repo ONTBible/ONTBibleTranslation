@@ -15,13 +15,13 @@
 
 Yōḥāʾ（约¯海¯′）是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）九个儿子中的最后一个。写完他，文本才终于说出父亲是谁：“[[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]（伯哩¯亚¯°）*的儿子*”（*历代志上* 8:16）。所以要一直读到 Yōḥāʾ（约¯海¯′），才知道前面那八个是谁的儿子。
 
-叫这个名字的，另外只有一个人，就是 [[Yoḥaʾ-fils-de-Shimri|Dāwid（达¯威德）的一个战士]]，和他的兄弟 [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]（耶迪¯亚˘埃勒）写在一起（*历代志上* 11:45）。
+叫这个名字的，另外只有一个人，就是 [[Yoḥaʾ-fils-de-Shimri|Dāwid（达¯威德）的一个战士]]，和他的兄弟 [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）写在一起（*历代志上* 11:45）。
 
 ## 另见
 
 家人：父亲 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）。
 
-兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（米¯桦¯埃勒）和 [[Yishpah|Yishpāh]]（易什帕¯°）。
+兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（米¯桦¯埃勒）和 [[Yishpah|Yishpāh]]（易什帕¯°）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@ Yōḥāʾ（约¯海¯′）是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（�
 — · יוֹחָא
 
 叫这个名字的不止一个人；编号 3109 是他们共用的。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂnanyāh
+# ʿĂnanYāh
 
 ## Aussprache
 
@@ -10,15 +10,15 @@
 
 ## Der **Shém**
 
-(*ʿĂnanyāh* / עֲנַנְיָה) bedeutet vielleicht „Yāh bedeckt“, wie eine Wolke: *ʿānān* ist das Wort für die Wolke. Yāh ist eine Kurzform von **YHWH**.
+(*ʿĂnanYāh* / עֲנַנְיָה) bedeutet vielleicht „Yāh bedeckt“, wie eine Wolke: *ʿānān* ist das Wort für die Wolke. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein Großvater und eine Stadt
 
-[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] bessert die Mauer neben seinem Haus aus. Der Vers nennt seinen Vater, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], und dann seinen Großvater, ʿĂnanyāh (*Nehemia* 3:23). ʿĂnanyāh ist auch der Name einer Stadt, in der sich Leute aus [[Binyamin|Binyāmin]] niederlassen, nicht weit von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:32). Der Mann und die Stadt haben vielleicht etwas miteinander zu tun. Das Buch sagt es nicht.
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]] bessert die Mauer neben seinem Haus aus. Der Vers nennt seinen Vater, [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]], und dann seinen Großvater, ʿĂnanYāh (*Nehemia* 3:23). ʿĂnanYāh ist auch der Name einer Stadt, in der sich Leute aus [[Binyamin|Binyāmin]] niederlassen, nicht weit von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:32). Der Mann und die Stadt haben vielleicht etwas miteinander zu tun. Das Buch sagt es nicht.
 
 ## Siehe auch
 
-Der Sohn: [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]].
+Der Sohn: [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Sohn: [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]].
 — · עֲנַנְיָה
 
 Die Nummer 6055 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

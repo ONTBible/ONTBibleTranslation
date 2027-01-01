@@ -55,3 +55,5 @@ His house: [[Ḥām]] his father, [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] his
 
 4714 · מִצְרַיִם
 G125 · Αἴγυπτος
+
+Nature : personne · lieu

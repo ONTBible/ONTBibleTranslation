@@ -9,19 +9,19 @@
 
 ## Le **Shém**
 
-(*Mīkhāʾ* / מִיכָא) est sans doute une forme courte de Mīkhāyāh, « qui est comme Yāh ? ». *Yāh* est une forme courte de **YHWH**.
+(*Mīkhāʾ* / מִיכָא) est sans doute une forme courte de MīkhāYāh, « qui est comme Yāh ? ». *Yāh* est une forme courte de **YHWH**.
 
 ## Trois façons d'écrire un nom
 
-Mīkhāʾ est le père de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], le [[Lewi|Léwī]] qui entonne la louange à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:15 l'écrit Mīkhāʾ, *Néhémie* 11:17 l'écrit Mīkhāh : la dernière lettre change.
+Mīkhāʾ est le père de [[Mattanyah-qui-entonne-la-louange|MattanYāh]], le [[Lewi|Léwī]] qui entonne la louange à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:15 l'écrit Mīkhāʾ, *Néhémie* 11:17 l'écrit Mīkhāh : la dernière lettre change.
 
-Plus loin, un joueur de trompette a pour ancêtres « [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*, fils de [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], fils de [[Zakkur-fils-d-ʾAsaf|Zakkūř]], fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » (*Néhémie* 12:35). C'est sans doute la même famille, avec le nom écrit en entier.
+Plus loin, un joueur de trompette a pour ancêtres « [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]*, fils de [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]], fils de [[Zakkur-fils-d-ʾAsaf|Zakkūř]], fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » (*Néhémie* 12:35). C'est sans doute la même famille, avec le nom écrit en entier.
 
 ## Voir aussi
 
 Sa maison : [[Zikhri-fils-d-ʾAsaf|Zikhřī]] son père.
 
-Son fils : [[Mattanyah-qui-entonne-la-louange|Mattanyāh]].
+Son fils : [[Mattanyah-qui-entonne-la-louange|MattanYāh]].
 
 ## Le même nom
 
@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · מִיכָא
 
 Plusieurs personnes portent ce nom ; le numéro 4316 est le leur à toutes.
+
+Nature : personne

@@ -18,11 +18,11 @@ Sie hatte noch zwei andere Namen. Früher hieß sie Qiřyath Séfèř (*Josua* 1
 
 Die Stadt liegt im Bergland von [[Yehudah|Yəhūdāh]], bei [[Ḥevron|Ḥèvřōn]]. Dort wohnen [[ʿAnaqim|ʿĂnāqīm]], sehr große Menschen (*Josua* 11:21).
 
-[[Kalev|Kālév]] gibt ein Versprechen: „*Wer Qiřyath Séfèř schlägt und einnimmt, dem gebe ich [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], meine Tochter, zur **ʾishshāh***“ (*Josua* 15:16). [[ʿOtniʾel|ʿOthnīʾél]] nimmt sie ein, und er heiratet [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Josua* 15:17).
+[[Kalev|Kālév]] gibt ein Versprechen: „*Wer Qiřyath Séfèř schlägt und einnimmt, dem gebe ich [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], meine Tochter, zur **ʾishshāh***“ (*Josua* 15:16). [[ʿOtniʾel|ʿOthnīʾÉl]] nimmt sie ein, und er heiratet [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] (*Josua* 15:17).
 
 Das Land, das sie bekommt, ist trocken. Sie geht zu ihrem Vater und steigt von ihrem Esel. [[Kalev|Kālév]] fragt sie, was sie hat. Sie antwortet: „*Du hast mir ein Land im Süden gegeben. Gib mir auch Wasserquellen*“ (*Richter* 1:15). ==Er gibt ihr die oberen Quellen und die unteren Quellen.==
 
-Eine andere Erzählung sagt, dass [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] die Stadt mit ganz [[Yisraʾel|Yisřāʾél]] eingenommen hat (*Josua* 10:38-39). Der Text behält beides.
+Eine andere Erzählung sagt, dass [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] die Stadt mit ganz [[Yisraʾel|YisřāʾÉl]] eingenommen hat (*Josua* 10:38-39). Der Text behält beides.
 
 Später wird Dəvīř den Söhnen von [[ʾAharon|ʾAhăřon]] gegeben, den **kohănīm** (*Josua* 21:15).
 
@@ -34,7 +34,7 @@ Zwei andere Orte tragen diesen Namen: der eine beim Tal [[ʿEmeq-ʿAkhor|ʿĀkh�
 
 ## Siehe auch
 
-Der, der sie einnimmt: [[ʿOtniʾel|ʿOthnīʾél]]. Die, die um das Wasser bittet: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. Der König mit demselben Namen: [[Devir-melekh-de-ʿEglon|Dəvīř]].
+Der, der sie einnimmt: [[ʿOtniʾel|ʿOthnīʾÉl]]. Die, die um das Wasser bittet: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]. Der König mit demselben Namen: [[Devir-melekh-de-ʿEglon|Dəvīř]].
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Der, der sie einnimmt: [[ʿOtniʾel|ʿOthnīʾél]]. Die, die um das Wasser bitt
 1688 · דְּבִיר
 
 Die Nummer 1688 gilt auch für zwei andere Orte und für den König von ʿÈglōn.
+
+Nature : lieu

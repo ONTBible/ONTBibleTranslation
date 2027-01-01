@@ -22,7 +22,7 @@ Danach werden diese Männer **sāřīm** im Heer: Man vertraut ihnen ein Amt und
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, Sohn von Bařakhʾél]]
+- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, Sohn von BařakhʾÉl]]
 - [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ, Sohn von Toḥū]]
 
 ## Woher wir das wissen
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · אֱלִיהוּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 453 gehört ihnen allen.
+
+Nature : personne

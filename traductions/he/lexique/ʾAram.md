@@ -61,3 +61,5 @@
 
 758 · אֲרָם
 G4947 · Συρία
+
+Nature : personne · peuple

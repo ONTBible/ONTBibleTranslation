@@ -38,3 +38,5 @@ Die Insel, von der man abtreibt: [[Kauda]]. Das Meer, auf dem man treibt: [[Adri
 ## Source
 
 G4950 · Σύρτις
+
+Nature : lieu

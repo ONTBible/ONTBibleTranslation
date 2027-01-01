@@ -1,4 +1,4 @@
-# Shəfatyāh, Vorfahr von 372 zurückgekehrten Männern
+# ShəfatYāh, Vorfahr von 372 zurückgekehrten Männern
 
 ## Aussprache
 
@@ -10,25 +10,25 @@
 
 ## Der **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“: Er hat jemandem Recht verschafft.
+(*ShəfatYāh* / שְׁפַטְיָה) bedeutet „**YHWH** hat gerichtet“: Er hat jemandem Recht verschafft.
 
 ## Die zweite Familie der Liste
 
-Als das Volk mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] heimkehrt, zählt man die Familien. Die von Shəfatyāh kommt an zweiter Stelle, nach den Söhnen von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 Männer (*Esra* 2:4). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der die Liste abschreibt, gibt dieselbe Zahl an (*Nehemia* 7:9). Weiter hinten trägt noch eine andere Familie diesen Namen, unter [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|den Knechten von Shəlomoh]] (*Esra* 2:57).
+Als das Volk mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] heimkehrt, zählt man die Familien. Die von ShəfatYāh kommt an zweiter Stelle, nach den Söhnen von [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 Männer (*Esra* 2:4). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der die Liste abschreibt, gibt dieselbe Zahl an (*Nehemia* 7:9). Weiter hinten trägt noch eine andere Familie diesen Namen, unter [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|den Knechten von Shəlomoh]] (*Esra* 2:57).
 
 ## Achtzig Männer mehr
 
-Ein Teil der Familie ist in [[Bavel|Bāvèl]] geblieben. Viele Jahre danach bereitet [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] einen zweiten Aufbruch vor. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], Sohn von [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], kommt aus der Sippe von Shəfatyāh mit achtzig Männern (*Esra* 8:8). Das Buch erzählt vom Weg: Feinde konnten im Hinterhalt liegen, und doch kommen die Reisenden wohlbehalten in [[Yerushalayim|Yəřūshālayim]] an (*Esra* 8:31-32).
+Ein Teil der Familie ist in [[Bavel|Bāvèl]] geblieben. Viele Jahre danach bereitet [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] einen zweiten Aufbruch vor. [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh]], Sohn von [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], kommt aus der Sippe von ShəfatYāh mit achtzig Männern (*Esra* 8:8). Das Buch erzählt vom Weg: Feinde konnten im Hinterhalt liegen, und doch kommen die Reisenden wohlbehalten in [[Yerushalayim|Yəřūshālayim]] an (*Esra* 8:31-32).
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, Vorfahr von Dienern von Shəlomoh]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh, Sohn von Dāwid]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, Sohn von Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, Sohn von Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, Sohn von Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, Vorfahr von Dienern von Shəlomoh]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh, Sohn von Dāwid]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, Sohn von MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, Sohn von Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, Sohn von ŘəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Fünf weitere Personen tragen ihn.
 — · שְׁפַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

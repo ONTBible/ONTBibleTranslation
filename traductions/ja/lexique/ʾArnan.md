@@ -14,13 +14,13 @@
 
 ## 読みにくい節
 
-*歴代誌上* 3:21は、簡単に始まります。[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）の息子は[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、そして[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）。それから文が変わります。「[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）*の息子たち、ʾAřnān（アㇽナーン）の息子たち、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）の息子たち、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）の息子たち*」。[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）から出た別の四つの家だと取ることができます。はっきりしたつながりのない、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の家族だと見ることもできます。ですからʾAřnān（アㇽナーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫で、一人も名を挙げられていない家族の長です。
+*歴代誌上* 3:21は、簡単に始まります。[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）の息子は[[Pelatyah-fils-de-Ḥananyah|PəlatYāh]]（ペ˘ラ゚ㇳヤー）、そして[[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]]（イェ˘シャʿァヤー）。それから文が変わります。「[[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]]（レ˘ファーヤー）*の息子たち、ʾAřnān（アㇽナーン）の息子たち、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）の息子たち、[[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（シェ˘ッハンヤー）の息子たち*」。[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）から出た別の四つの家だと取ることができます。はっきりしたつながりのない、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の家族だと見ることもできます。ですからʾAřnān（アㇽナーン）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の子孫で、一人も名を挙げられていない家族の長です。
 
 ## あわせて読む
 
-家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）。
+家：父[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（レ˘ファーヤー）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（シェ˘ッハンヤー）。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|PəlatYāh]]（ペ˘ラ゚ㇳヤー）、[[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]]（イェ˘シャʿァヤー）、[[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]]（レ˘ファーヤー）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）、[[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（シェ˘ッハンヤー）。
 
 ## どうして分かるのか
 
@@ -31,3 +31,5 @@
 ## Source
 
 770 · אַרְנָן
+
+Nature : personne

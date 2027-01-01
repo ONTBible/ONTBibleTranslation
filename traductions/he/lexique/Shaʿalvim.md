@@ -43,3 +43,5 @@
 ## Source
 
 8169 · שַׁעַלְבִים
+
+Nature : lieu

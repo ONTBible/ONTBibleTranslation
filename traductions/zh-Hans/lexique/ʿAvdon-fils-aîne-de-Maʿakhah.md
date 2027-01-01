@@ -20,7 +20,7 @@
 
 ## 另见
 
-他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（耶依¯埃勒）。
+他的家：母亲 [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（玛亚˘桦¯°）；父亲 [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（耶依¯埃勒）。
 
 兄弟：[[Qish|Qīsh]]（季¯什）、[[Ner-fils-de-ʾAviʾel|Néř]]（内尔）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（楚¯尔）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（巴亚勒）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（纳¯达¯弗）、[[Gedor|Gədōř]]（葛多¯尔）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（阿合约¯）、[[Zekher|Zèkhèř]]（择淮尔）和 [[Miqlot-pere-de-Shimʾah|Miqlōth]]（米刻罗¯思）。
 
@@ -43,3 +43,5 @@
 — · עַבְדּוֹן
 
 叫这个名字的不止一个人；编号 5658 是他们共用的。
+
+Nature : personne

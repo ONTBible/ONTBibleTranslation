@@ -25,3 +25,5 @@
 ## Source
 
 2286 · חֲגָבָה
+
+Nature : personne

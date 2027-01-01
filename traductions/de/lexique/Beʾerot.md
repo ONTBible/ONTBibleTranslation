@@ -43,3 +43,5 @@ Man sucht Bəʾéřōth nördlich von [[Yerushalayim|Yəřūshālayim]]. Lange h
 ## Source
 
 881 · בְּאֵרוֹת
+
+Nature : lieu

@@ -33,3 +33,5 @@ Sus ciudades: [[Mura]], [[Patara]]. Su vecina: [[Pamfulia]].
 ## Source
 
 G3073 · Λυκία
+
+Nature : lieu

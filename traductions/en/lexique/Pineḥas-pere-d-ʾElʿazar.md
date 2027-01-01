@@ -39,3 +39,5 @@ Two other people bear it.
 — · פִּינְחָס
 
 Several people bear this name; the number 6372 belongs to all of them.
+
+Nature : personne

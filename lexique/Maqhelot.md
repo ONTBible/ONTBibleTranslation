@@ -14,7 +14,7 @@
 
 ## Un arrêt dans le désert
 
-[[Yisraʾel|Yisřāʾél]] marche de [[Mitsrayim|Mitsřayim]] jusqu'aux plaines de [[Moʾav|Mōʾāv]]. Le livre des *Nombres* note chaque arrêt, l'un après l'autre. Pour celui-ci, il écrit : « *Ils partirent de [[Ḥaradah|Ḥăřādāh]], et ils campèrent à Maqhéloth* » (*Nombres* 33:25). Au verset suivant, ils sont déjà repartis pour [[Taḥat-etape-du-desert|Taḥath]].
+[[Yisraʾel|YisřāʾÉl]] marche de [[Mitsrayim|Mitsřayim]] jusqu'aux plaines de [[Moʾav|Mōʾāv]]. Le livre des *Nombres* note chaque arrêt, l'un après l'autre. Pour celui-ci, il écrit : « *Ils partirent de [[Ḥaradah|Ḥăřādāh]], et ils campèrent à Maqhéloth* » (*Nombres* 33:25). Au verset suivant, ils sont déjà repartis pour [[Taḥat-etape-du-desert|Taḥath]].
 
 ==Trois arrêts plus tôt, un autre nom dit presque la même chose== : [[Qehelatah|Qəhélāthāh]], qui vient lui aussi du mot « assemblée » (*Nombres* 33:22-23). Le livre ne raconte rien sur ces deux arrêts. On ne sait pas où était Maqhéloth.
 
@@ -31,3 +31,5 @@ L'arrêt suivant : [[Taḥat-etape-du-desert|Taḥath]]. Deux arrêts plus loin 
 ## Source
 
 4722 · מַקְהֵלֹת
+
+Nature : lieu

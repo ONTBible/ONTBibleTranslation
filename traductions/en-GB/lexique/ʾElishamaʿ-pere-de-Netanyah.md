@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ, father of Nəthanyāh
+# ʾĔlīshāmāʿ, father of NəthanYāh
 
 ## Pronunciation
 
@@ -14,20 +14,20 @@
 
 ## Of royal descent
 
-He is named only to introduce his grandson, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], the man who kills the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] at [[Mitspah|Mitspāh]]. Usually, the father's name is enough. Here, the text adds ʾĔlīshāmāʿ's, then: “*of royal descent*” (*2 Kings* 25:25).
+He is named only to introduce his grandson, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], the man who kills the governor [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] at [[Mitspah|Mitspāh]]. Usually, the father's name is enough. Here, the text adds ʾĔlīshāmāʿ's, then: “*of royal descent*” (*2 Kings* 25:25).
 
 So the murderer was of the blood of the kings of [[Yehudah|Yəhūdāh]]. A son of [[Dawid|Dāwid]] was also called [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]], and a scribe of king [[Yehoyaqim|Yəhōyāqīm]] had this name. The text does not connect this man to either of them.
 
 ## See also
 
-Son: [[Netanyah-fils-d-ʾElishamaʿ|Nəthanyāh]].
+Son: [[Netanyah-fils-d-ʾElishamaʿ|NəthanYāh]].
 
 ## The same name
 
 Five other people bear it.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, son of Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, son of Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, son of YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, son of ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén under Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, the scribe of Yəhōyāqīm]]
@@ -43,3 +43,5 @@ Five other people bear it.
 — · אֱלִישָׁמָע
 
 Several people bear this name; the number 476 belongs to all of them.
+
+Nature : personne

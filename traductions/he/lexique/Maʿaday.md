@@ -22,3 +22,5 @@
 ## Source
 
 4572 · מַעֲדַי
+
+Nature : personne

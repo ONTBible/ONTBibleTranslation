@@ -18,13 +18,13 @@ In [[Yerushalayim|Yəřūshālayim]], seven men are chosen so that the widows ma
 
 ## In Shoməřōn
 
-Filippos goes down to [[Shomron|Shoməřōn]]. The people of that region and those of [[Yerushalayim|Yəřūshālayim]] do not like each other. Yet he announces to them the Anointed, the one whom all [[Yisraʾel|Yisřāʾél]] is waiting for. The crowds listen to him. Paralysed men and lame men are healed, and “*there was great joy in that city*” (*Acts of the Apostles* 8:8).
+Filippos goes down to [[Shomron|Shoməřōn]]. The people of that region and those of [[Yerushalayim|Yəřūshālayim]] do not like each other. Yet he announces to them the Anointed, the one whom all [[Yisraʾel|YisřāʾÉl]] is waiting for. The crowds listen to him. Paralysed men and lame men are healed, and “*there was great joy in that city*” (*Acts of the Apostles* 8:8).
 
 Men and women have themselves immersed. Even [[Shimʿon-le-magicien|Shimʿōn]], a magician known to everyone, receives the **təvīlāh**, the immersion, and no longer leaves Filippos.
 
 ## A chariot on a deserted road
 
-A **malʾākh** of the Lord, an envoy, tells Filippos to take the road that goes down from [[Yerushalayim|Yəřūshālayim]] to [[ʿAzzah|ʿAzzāh]]. It is deserted. A chariot is travelling on it. Inside sits a man from [[Koush|Kūsh]], a eunuch, who keeps the treasury of the queen of his country. He is reading aloud the book of [[Yeshaʿyahu|Yəshaʿyāhū]].
+A **malʾākh** of the Lord, an envoy, tells Filippos to take the road that goes down from [[Yerushalayim|Yəřūshālayim]] to [[ʿAzzah|ʿAzzāh]]. It is deserted. A chariot is travelling on it. Inside sits a man from [[Koush|Kūsh]], a eunuch, who keeps the treasury of the queen of his country. He is reading aloud the book of [[Yeshaʿyahu|YəshaʿYāhū]].
 
 Filippos runs up to the chariot and asks: “*Do you understand what you are reading?*” The man answers: “*How could I, if no one guides me?*” (*Acts of the Apostles* 8:30-31). He invites him to climb up and sit beside him.
 
@@ -57,3 +57,5 @@ Three other people bear it.
 G5376 · Φίλιππος
 
 This name comes to us only from the Greek of the New Testament: Φίλιππος.
+
+Nature : personne

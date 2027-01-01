@@ -22,7 +22,7 @@
 
 Parents: [[Mered|Mèřèd]], the father, and [[Yehudiyyah|Yəhudiyyāh]], the mother.
 
-Brothers and sisters: [[Yered-pere-de-Gedor|Yèřèd]], [[Yequtiʾel|Yəqūthīʾél]], [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] and [[Yishbaḥ]].
+Brothers and sisters: [[Yered-pere-de-Gedor|Yèřèd]], [[Yequtiʾel|YəqūthīʾÉl]], [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] and [[Yishbaḥ]].
 
 Son: [[Sokho|Sōkhō]].
 
@@ -46,3 +46,5 @@ Three other people bear it.
 — · חֶבֶר
 
 Several people bear this name; the number 2268 belongs to all of them.
+
+Nature : personne

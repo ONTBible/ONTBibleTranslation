@@ -14,7 +14,7 @@
 
 ʿÉlī ist **kohén** in [[Shiloh]]: Er dient im Haus von **YHWH**, wo man die Lade aufbewahrt, die die Gegenwart Gottes anzeigt. Man sieht ihn fast immer sitzen.
 
-Eine Frau betet, und nur ihre Lippen bewegen sich. Er hält sie für betrunken und schimpft mit ihr: „*Wie lange willst du betrunken sein?*“ (*1. Samuel* 1:14). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] antwortet ihm, dass sie nichts getrunken hat, dass sie ihre **nèfèsh**, ihr ganzes Sein, vor **YHWH** ausschüttet. ʿÉlī ändert sofort den Ton: „*Geh in **shālōm***“, geh in Frieden (*1. Samuel* 1:17). Sie wird einen Sohn bekommen, [[Shemuʾel|Shəmūʾél]], und sie wird ihn ihm anvertrauen, als er noch ganz klein ist.
+Eine Frau betet, und nur ihre Lippen bewegen sich. Er hält sie für betrunken und schimpft mit ihr: „*Wie lange willst du betrunken sein?*“ (*1. Samuel* 1:14). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] antwortet ihm, dass sie nichts getrunken hat, dass sie ihre **nèfèsh**, ihr ganzes Sein, vor **YHWH** ausschüttet. ʿÉlī ändert sofort den Ton: „*Geh in **shālōm***“, geh in Frieden (*1. Samuel* 1:17). Sie wird einen Sohn bekommen, [[Shemuʾel|ShəmūʾÉl]], und sie wird ihn ihm anvertrauen, als er noch ganz klein ist.
 
 ## Söhne, die er nicht aufhält
 
@@ -24,15 +24,15 @@ Da kommt ein Mann von **ʾĔlohīm** zu ihm. ʿÉlī, sagt er, hat seine Söhne 
 
 ## Die Stimme in der Nacht
 
-ʿÉlī sieht fast nichts mehr. Eines Nachts kommt der kleine [[Shemuʾel|Shəmūʾél]] angelaufen: „*Hier bin ich, du hast mich gerufen*“. ʿÉlī hat nicht gerufen. Das Kind kommt noch zweimal. ==Der alte Mann begreift als Erster, dass es **YHWH** ist, der das Kind ruft==, und er bringt ihm bei, was es antworten soll: „*Sprich, **YHWH**, denn dein Knecht hört*“ (*1. Samuel* 3:9).
+ʿÉlī sieht fast nichts mehr. Eines Nachts kommt der kleine [[Shemuʾel|ShəmūʾÉl]] angelaufen: „*Hier bin ich, du hast mich gerufen*“. ʿÉlī hat nicht gerufen. Das Kind kommt noch zweimal. ==Der alte Mann begreift als Erster, dass es **YHWH** ist, der das Kind ruft==, und er bringt ihm bei, was es antworten soll: „*Sprich, **YHWH**, denn dein Knecht hört*“ (*1. Samuel* 3:9).
 
-Die Botschaft richtet sich gegen ihn: Über sein Haus ist das Urteil gesprochen, weil er es wusste und seine Söhne nicht zurückgehalten hat. Am Morgen zwingt er [[Shemuʾel|Shəmūʾél]], ihm alles zu sagen. Dann antwortet er: „*Er ist **YHWH**; er tue, was **tōv** ist in seinen Augen*“ (*1. Samuel* 3:18).
+Die Botschaft richtet sich gegen ihn: Über sein Haus ist das Urteil gesprochen, weil er es wusste und seine Söhne nicht zurückgehalten hat. Am Morgen zwingt er [[Shemuʾel|ShəmūʾÉl]], ihm alles zu sagen. Dann antwortet er: „*Er ist **YHWH**; er tue, was **tōv** ist in seinen Augen*“ (*1. Samuel* 3:18).
 
 ## Der Tag, an dem die Lade genommen wird
 
-Die [[Pelishtim|Pəlishtīm]], das Volk der Küste, führen Krieg gegen [[Yisraʾel|Yisřāʾél]]. Man nimmt die Lade mit in den Kampf, und die Söhne von ʿÉlī ziehen mit ihr. ʿÉlī ist achtundneunzig Jahre alt und blind. Er sitzt am Rand der Straße und wartet, „*denn sein **lév** zitterte um die Lade von **ʾĔlohīm***“ (*1. Samuel* 4:13).
+Die [[Pelishtim|Pəlishtīm]], das Volk der Küste, führen Krieg gegen [[Yisraʾel|YisřāʾÉl]]. Man nimmt die Lade mit in den Kampf, und die Söhne von ʿÉlī ziehen mit ihr. ʿÉlī ist achtundneunzig Jahre alt und blind. Er sitzt am Rand der Straße und wartet, „*denn sein **lév** zitterte um die Lade von **ʾĔlohīm***“ (*1. Samuel* 4:13).
 
-Ein Mann kommt gelaufen. Das Heer ist auf der Flucht, deine beiden Söhne sind tot, die Lade ist genommen. Bei dem Wort „Lade“ fällt ʿÉlī rücklings von seinem Sitz und bricht sich das Genick. Er hatte [[Yisraʾel|Yisřāʾél]] vierzig Jahre lang gerichtet (*1. Samuel* 4:18).
+Ein Mann kommt gelaufen. Das Heer ist auf der Flucht, deine beiden Söhne sind tot, die Lade ist genommen. Bei dem Wort „Lade“ fällt ʿÉlī rücklings von seinem Sitz und bricht sich das Genick. Er hatte [[Yisraʾel|YisřāʾÉl]] vierzig Jahre lang gerichtet (*1. Samuel* 4:18).
 
 ## Was von seinem Haus bleibt
 
@@ -57,3 +57,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 5941 · עֵלִי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shimʿāʾ（席姆亚¯′），Mīkhāʾél（米¯桦¯埃勒）的儿子
+# Shimʿāʾ（席姆亚¯′），MīkhāʾÉl（米¯桦¯埃勒）的儿子
 
 ## 读音
 
@@ -15,15 +15,15 @@
 
 ## ʾĀsāf（阿¯萨¯夫）的祖父
 
-Shimʿāʾ（席姆亚¯′）是 [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（别咧赫雅¯胡¯）的父亲，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的祖父。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）是 [[Dawid|Dāwid]]（达¯威德）时代的三大歌手之一（*历代志上* 6:24 (6:39)）。
+Shimʿāʾ（席姆亚¯′）是 [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū]]（别咧赫雅¯胡¯）的父亲，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的祖父。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）是 [[Dawid|Dāwid]]（达¯威德）时代的三大歌手之一（*历代志上* 6:24 (6:39)）。
 
 书里介绍 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的时候，把他和父亲、祖父写在同一句里。其他祖先要到后面几节才写。关于 Shimʿāʾ（席姆亚¯′），没有讲别的。
 
 ## 另见
 
-家人：父亲 [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]]（米¯桦¯埃勒）。
+家人：父亲 [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]]（米¯桦¯埃勒）。
 
-儿子：[[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]]（别咧赫雅¯胡¯）。
+儿子：[[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū]]（别咧赫雅¯胡¯）。
 
 ## 同名的人
 
@@ -43,3 +43,5 @@ Shimʿāʾ（席姆亚¯′）是 [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū
 — · שִׁמְעָא
 
 叫这个名字的不止一个人；编号 8092 是他们共用的。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shimřī, Sohn von Shəmaʿyāh
+# Shimřī, Sohn von ShəmaʿYāh
 
 ## Aussprache
 
@@ -20,9 +20,9 @@ Von all diesen Oberhäuptern ist [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] das, dessen
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh]], der Vater.
 
-Der Sohn: [[Yedayah-fils-de-Shimri|Yədāyāh]].
+Der Sohn: [[Yedayah-fils-de-Shimri|YədāYāh]].
 
 ## Derselbe Name
 
@@ -30,7 +30,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī, Nachkomme von ʾĔlītsāfān]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, Sohn von Ḥosāh]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī, Vater von Yədīʿăʾél]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī, Vater von YədīʿăʾÉl]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Drei weitere Personen tragen ihn.
 — · שִׁמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8113 gehört ihnen allen.
+
+Nature : personne

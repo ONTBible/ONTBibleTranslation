@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · שׁוֹבָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7727 gehört ihnen allen.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 To pass out, to gasp for breath, to breathe one's last: (*ekpsukhō* / ἐκψύχω) covers all of this in Greek. In the passive, the verb is said of a body that has gone completely cold.
 
-It appears only in *Acts of the Apostles*, for three deaths. [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] has sold a property, kept back part of the money, and lied. [[Kefaʾ|Kéfāʾ]] tells him so. “*Hearing these words,* [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] *fell and* exepsuxen” (*Acts of the Apostles* 5:5). [[Shappiraʾ|Shappīřāʾ]], his wife, falls the same way a little later (*Acts of the Apostles* 5:10).
+It appears only in *Acts of the Apostles*, for three deaths. [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] has sold a property, kept back part of the money, and lied. [[Kefaʾ|Kéfāʾ]] tells him so. “*Hearing these words,* [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] *fell and* exepsuxen” (*Acts of the Apostles* 5:5). [[Shappiraʾ|Shappīřāʾ]], his wife, falls the same way a little later (*Acts of the Apostles* 5:10).
 
 The third is a king. The crowd shouts to [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] that he has the voice of an **ʾĕlohīm**. A **malʾākh** of the Lord strikes him, “*because he had not given the* **kāvōd** *to* **ʾĔlohīm**; *and, eaten by worms, he* exepsuxen” (*Acts of the Apostles* 12:23).
 

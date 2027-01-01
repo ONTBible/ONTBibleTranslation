@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁבְּתַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 7678 gehört ihnen allen.
+
+Nature : personne

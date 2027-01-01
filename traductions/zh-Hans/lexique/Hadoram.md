@@ -36,3 +36,5 @@
 ## Source
 
 1913 a · הֲדוֹרָם
+
+Nature : personne

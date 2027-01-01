@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · שַׁמַּי
 
 Varias personas llevan este nombre; el número 8060 es el de todas ellas.
+
+Nature : personne

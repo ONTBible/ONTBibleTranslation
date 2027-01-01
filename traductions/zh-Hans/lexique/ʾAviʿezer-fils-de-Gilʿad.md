@@ -31,7 +31,7 @@
 
 家人：父亲 [[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）。
 
-兄弟：[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（黑列刻）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（阿斯哩¯埃勒）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（榭淮姆）、[[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）和 [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（黑斐尔）。
+兄弟：[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（黑列刻）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（阿斯哩¯埃勒）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（榭淮姆）、[[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）和 [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（黑斐尔）。
 
 ## 同名的人
 
@@ -51,3 +51,5 @@
 — · אֲבִיעֶזֶר
 
 叫这个名字的不止一个人；编号 44 是他们共用的。
+
+Nature : personne · peuple

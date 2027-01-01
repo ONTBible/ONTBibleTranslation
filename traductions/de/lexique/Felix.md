@@ -16,7 +16,7 @@ Fünf Tage später kommen die Ankläger. Ihr Anwalt beginnt mit Komplimenten. F�
 
 ## „Für jetzt geh“
 
-Fēlix kommt wieder, mit [[Drousilla]], seiner **ʾishshāh**, die Yəhūdīth ist, aus dem Volk [[Yisraʾel|Yisřāʾél]]. Er lässt [[Shaʾul-de-Tarsos|Shāʾūl]] kommen. Der spricht von der **tsədāqāh**, dem geraden Handeln, von der Selbstbeherrschung und vom kommenden Gericht. ==Der Richter bekommt Angst vor seinem Gefangenen.== Er unterbricht ihn: „*Für jetzt geh*“ (*Apostelgeschichte* 24:25).
+Fēlix kommt wieder, mit [[Drousilla]], seiner **ʾishshāh**, die Yəhūdīth ist, aus dem Volk [[Yisraʾel|YisřāʾÉl]]. Er lässt [[Shaʾul-de-Tarsos|Shāʾūl]] kommen. Der spricht von der **tsədāqāh**, dem geraden Handeln, von der Selbstbeherrschung und vom kommenden Gericht. ==Der Richter bekommt Angst vor seinem Gefangenen.== Er unterbricht ihn: „*Für jetzt geh*“ (*Apostelgeschichte* 24:25).
 
 Trotzdem ruft er ihn oft wieder zu sich. Der Text nennt den Grund: Er hofft, dass [[Shaʾul-de-Tarsos|Shāʾūl]] ihm Geld gibt (*Apostelgeschichte* 24:26).
 
@@ -38,3 +38,5 @@ Die **ʾishshāh**: [[Drousilla]].
 G5344 · Φῆλιξ
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φῆλιξ.
+
+Nature : personne

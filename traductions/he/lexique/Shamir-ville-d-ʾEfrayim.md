@@ -31,3 +31,5 @@
 ## Source
 
 8069 · שָׁמִיר
+
+Nature : lieu

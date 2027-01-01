@@ -32,3 +32,5 @@
 ## Source
 
 8125 · שַׁמְשְׁרַי
+
+Nature : personne

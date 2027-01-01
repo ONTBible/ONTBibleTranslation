@@ -10,7 +10,7 @@ At the ninth hour, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cries out in a loud voice:
 
 The two accounts that keep it translate it at once. *Matthew* puts *hinati*, “why”; *Mark* puts *eis ti*, “to what end” (*Mark* 15:34).
 
-==The cry takes up the beginning of a psalm==: “*My* **ʾÉl**, *my* **ʾÉl**, *why have you abandoned me?*” There the Hebrew says (*lāmāh* / לָמָה), made of *lə-*, “for”, and *māh*, “what” (*Psalms* 22:2 (22:1)). The verb that follows, *sabakhthani*, is Aramaic. Some of those present say that he is calling [[ʾEliyyahu|ʾÉliyyāhū]] (*Matthew* 27:47): *ēli* sounds like that **shém**.
+==The cry takes up the beginning of a psalm==: “*My* **ʾÉl**, *my* **ʾÉl**, *why have you abandoned me?*” There the Hebrew says (*lāmāh* / לָמָה), made of *lə-*, “for”, and *māh*, “what” (*Psalms* 22:2 (22:1)). The verb that follows, *sabakhthani*, is Aramaic. Some of those present say that he is calling [[ʾEliyyahu|ʾÉliYYāhū]] (*Matthew* 27:47): *ēli* sounds like that **shém**.
 
 ## How we know this
 

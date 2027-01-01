@@ -33,3 +33,5 @@ Salūʾ（萨鲁¯′）属于 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆�
 — · סָלוּא
 
 叫这个名字的不止一个人；编号 5543 是他们共用的。
+
+Nature : personne

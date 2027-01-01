@@ -32,3 +32,5 @@
 ## Source
 
 5698 · עֶגְלָה
+
+Nature : personne

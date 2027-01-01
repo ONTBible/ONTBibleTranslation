@@ -25,3 +25,5 @@ Encabezan una larga lista, en una carta enviada al rey de [[Paras|Pāřas]]. [[R
 ## Source
 
 1784 · דִּינָיֵא
+
+Nature : peuple

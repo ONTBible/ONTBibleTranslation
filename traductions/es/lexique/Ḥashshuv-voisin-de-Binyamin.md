@@ -22,7 +22,7 @@ El barrio es el de los **kohănīm**, muy cerca de la casa del **kohén gādōl*
 
 Otras tres personas lo llevan.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, jefe del pueblo bajo NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv, hijo de Paḥath Mōʾāv]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, hijo de ʿAzřīqām]]
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · חַשּׁוּב
 
 Varias personas llevan este nombre; el número 2815 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥănanyāh, der kohén gādōl
+# ḤănanYāh, der kohén gādōl
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). Der griechische Text schreibt diesen hebräischen Namen auf griechische Art. Er bedeutet „Yāh hat Gunst erwiesen“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ḤănanYāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). Der griechische Text schreibt diesen hebräischen Namen auf griechische Art. Er bedeutet „Yāh hat Gunst erwiesen“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## „Schlagt ihn auf den Mund“
 
-Ḥănanyāh ist **kohén gādōl**, der Erste unter denen, die im Tempel dienen. [[Shaʾul-de-Tarsos|Shāʾūl]] beginnt vor dem Rat zu sprechen. Ḥănanyāh befiehlt, ihn auf den Mund zu schlagen. [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet, dass **ʾĔlohīm** nun ihn schlagen wird, und nennt ihn „*getünchte Wand*“ (*Apostelgeschichte* 23:3). Man wirft ihm vor, den **kohén gādōl** zu beleidigen. Er sagt, er habe nicht gewusst, dass er es war.
+ḤănanYāh ist **kohén gādōl**, der Erste unter denen, die im Tempel dienen. [[Shaʾul-de-Tarsos|Shāʾūl]] beginnt vor dem Rat zu sprechen. ḤănanYāh befiehlt, ihn auf den Mund zu schlagen. [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet, dass **ʾĔlohīm** nun ihn schlagen wird, und nennt ihn „*getünchte Wand*“ (*Apostelgeschichte* 23:3). Man wirft ihm vor, den **kohén gādōl** zu beleidigen. Er sagt, er habe nicht gewusst, dass er es war.
 
-Fünf Tage später kommt Ḥănanyāh mit Ältesten und einem Anwalt, [[Tertullos]], nach [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hinab. Er will [[Shaʾul-de-Tarsos|Shāʾūl]] vor dem Statthalter anklagen (*Apostelgeschichte* 24:1).
+Fünf Tage später kommt ḤănanYāh mit Ältesten und einem Anwalt, [[Tertullos]], nach [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hinab. Er will [[Shaʾul-de-Tarsos|Shāʾūl]] vor dem Statthalter anklagen (*Apostelgeschichte* 24:1).
 
 ## Auf Griechisch
 
@@ -28,21 +28,21 @@ Die *Apostelgeschichte* nennt ihn (*Hananias* / Ἁνανίας), in 23:2 und in
 
 Fünfzehn weitere Personen tragen ihn.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh von Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh aus der Familie von Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh aus der Familie von Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, Gefährte von Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, Sohn von Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, Sohn von Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, Sohn von Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, Sohn von Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, Sohn von ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, Großvater von Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, Trompeter beim Fest]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, der Salbenmacher]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař der Festung]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh von Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh von Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh aus der Familie von Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh aus der Familie von YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, Gefährte von DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, Sohn von Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, Sohn von ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, Sohn von Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, Sohn von Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, Sohn von ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, Großvater von Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, Trompeter beim Fest]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, der Salbenmacher]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař der Festung]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh von Shappīřāʾ]]
 
 ## Woher wir das wissen
 
@@ -56,3 +56,5 @@ Fünfzehn weitere Personen tragen ihn.
 G367 · Ἁνανίας
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

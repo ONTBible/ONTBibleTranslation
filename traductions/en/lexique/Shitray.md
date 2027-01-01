@@ -24,3 +24,5 @@ The [[Sharon|Shāřōn]] is a long plain by the sea, with good pastures. Shitřa
 ## Source
 
 7861 · שִׁטְרַי
+
+Nature : personne

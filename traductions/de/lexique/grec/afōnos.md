@@ -14,7 +14,7 @@ So sind die Götzenbilder, „*die* afōna *Götzenbilder*“, zu denen sich die
 
 ### Schweigen, obwohl man eine Stimme hat
 
-Ein Reisender liest auf seinem Wagen eine Stelle aus [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Wie ein Lamm vor dem, der es schert,* afōnos *ist, so öffnet er seinen Mund nicht*“ (*Apostelgeschichte* 8:32). Das Lamm hat eine Stimme. Es gebraucht sie nicht.
+Ein Reisender liest auf seinem Wagen eine Stelle aus [[Yeshaʿyahu|YəshaʿYāhū]]: „*Wie ein Lamm vor dem, der es schert,* afōnos *ist, so öffnet er seinen Mund nicht*“ (*Apostelgeschichte* 8:32). Das Lamm hat eine Stimme. Es gebraucht sie nicht.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] spielt mit dem Wort, wo er über die Sprachen schreibt. Es gibt viele davon auf der Welt, „*und keine ist* afōnon“ (*1. Korinther* 14:10). Keine ist leerer Lärm: Jede sagt dem etwas, der sie versteht.
 

@@ -19,7 +19,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la usa ante todo para
 
 Pero treinta veces el hebreo tiene *dèvèř*, ==la peste==. El griego no tomó el nombre de una enfermedad. Escribió «la muerte».
 
-Eso quizá ayuda a entender a un jinete del *Apocalipsis*. Se llama *Thanatos*, lo sigue el *hadēs*, dominio de los muertos, y reciben el poder de matar «*con la espada, con el hambre, con* thanatō *y por medio de las fieras*» (*Apocalipsis* 6:8). Matar con la muerte es extraño. Ahora bien, la espada, el hambre y la peste van juntas en [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 14:12). Aquí se puede entender, pues, la peste.
+Eso quizá ayuda a entender a un jinete del *Apocalipsis*. Se llama *Thanatos*, lo sigue el *hadēs*, dominio de los muertos, y reciben el poder de matar «*con la espada, con el hambre, con* thanatō *y por medio de las fieras*» (*Apocalipsis* 6:8). Matar con la muerte es extraño. Ahora bien, la espada, el hambre y la peste van juntas en [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 14:12). Aquí se puede entender, pues, la peste.
 
 ### Un país, un amo
 

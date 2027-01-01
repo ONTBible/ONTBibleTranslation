@@ -20,7 +20,7 @@ Allí se mostraba una cosa asombrosa, la cama de hierro de [[ʿOg|ʿŌg]], el ú
 
 ## El asedio
 
-En primavera, en la época en que los reyes salen a la guerra, [[Dawid|Dāwid]] envía a [[Yoʾav|Yōʾāv]] a sitiar Řabbāh. Él se queda en [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 11:1). Es esa primavera cuando ve a [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Su marido, [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], está en el asedio. [[Dawid|Dāwid]] lo manda poner en lo más duro del combate, y [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] muere ante la ciudad.
+En primavera, en la época en que los reyes salen a la guerra, [[Dawid|Dāwid]] envía a [[Yoʾav|Yōʾāv]] a sitiar Řabbāh. Él se queda en [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 11:1). Es esa primavera cuando ve a [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Su marido, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], está en el asedio. [[Dawid|Dāwid]] lo manda poner en lo más duro del combate, y [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] muere ante la ciudad.
 
 [[Yoʾav|Yōʾāv]] acaba por tomar «*la ciudad de las aguas*» (12:27). Manda decir al rey que reúna al resto del pueblo y que venga, «*no sea que tome yo la ciudad, y la llamen por mi nombre*» (12:28). [[Dawid|Dāwid]] viene, y la toma.
 
@@ -36,7 +36,7 @@ Los **nəvīʾīm** anuncian su caída. «*Y encenderé un fuego en la muralla d
 
 ## Ver también
 
-El pueblo: [[ʿAmmon|ʿAmmōn]]. El asedio: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. El hombre que ayuda: [[Shovi|Shovī]]. La cama de hierro: [[ʿOg|ʿŌg]].
+El pueblo: [[ʿAmmon|ʿAmmōn]]. El asedio: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. El hombre que ayuda: [[Shovi|Shovī]]. La cama de hierro: [[ʿOg|ʿŌg]].
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ El pueblo: [[ʿAmmon|ʿAmmōn]]. El asedio: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]
 ## Source
 
 7237 · רַבָּה
+
+Nature : lieu

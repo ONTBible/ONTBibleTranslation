@@ -37,3 +37,5 @@
 ## Source
 
 4649 · מֻפִּים
+
+Nature : personne

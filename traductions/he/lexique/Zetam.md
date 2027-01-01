@@ -29,3 +29,5 @@
 ## Source
 
 2241 · זֵתָם
+
+Nature : personne

@@ -33,7 +33,7 @@ Hay una carta que se llama *Hebreos*. Pero la palabra solo está en el título: 
 
 ## Ver también
 
-El antepasado: [[ʿEver|ʿÉvèř]]. Un hombre que tiene esta palabra por nombre: [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. Los otros nombres del pueblo: [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|Yisřāʾél]].
+El antepasado: [[ʿEver|ʿÉvèř]]. Un hombre que tiene esta palabra por nombre: [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]. Los otros nombres del pueblo: [[Ioudaioi|Yəhūdīm]], [[Yisraʾel|YisřāʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -46,3 +46,5 @@ El antepasado: [[ʿEver|ʿÉvèř]]. Un hombre que tiene esta palabra por nombre
 5680 · עִבְרִים
 
 G1445 · Ἑβραῖος
+
+Nature : peuple

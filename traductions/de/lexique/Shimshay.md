@@ -32,3 +32,5 @@ Der **mèlèkh** lässt suchen, und man findet etwas. Seine Antwort wird vor [[R
 ## Source
 
 8124 · שִׁמְשַׁי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Mənashshèh, Sohn von Ḥizqiyyāhū
+# Mənashshèh, Sohn von ḤizqiYYāhū
 
 ## Aussprache
 
@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) — von *nāshāh* (*nāshāh* / נָשָׁה), ==vergessen==: *der vergessen lässt*. Es ist der Name des ersten Sohnes von [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]], und des Stammes, der aus ihm hervorgeht, [[Menashsheh|Mənashshèh]]. Ein König von [[Yehudah|Yəhūdāh]] bekommt also ==den Namen eines Stammes aus dem Haus von [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. Sein Vater, [[Ḥizqiyyāhū]], hatte [[Shomron|Shoməřōn]] fallen sehen (*2. Könige* 18:9-11), und er hatte an [[ʾEfrayim|ʾÈfřayim]] und an Mənashshèh geschrieben, damit sie zum Pèsaḥ nach [[Yerushalayim|Yəřūshālayim]] hinaufziehen (*2. Chronik* 30:1). Der Text sagt nicht, warum der Sohn diesen Namen trägt.
+(*Mənashshèh* / מְנַשֶּׁה) — von *nāshāh* (*nāshāh* / נָשָׁה), ==vergessen==: *der vergessen lässt*. Es ist der Name des ersten Sohnes von [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]], und des Stammes, der aus ihm hervorgeht, [[Menashsheh|Mənashshèh]]. Ein König von [[Yehudah|Yəhūdāh]] bekommt also ==den Namen eines Stammes aus dem Haus von [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. Sein Vater, [[ḤizqiYYāhū]], hatte [[Shomron|Shoməřōn]] fallen sehen (*2. Könige* 18:9-11), und er hatte an [[ʾEfrayim|ʾÈfřayim]] und an Mənashshèh geschrieben, damit sie zum Pèsaḥ nach [[Yerushalayim|Yəřūshālayim]] hinaufziehen (*2. Chronik* 30:1). Der Text sagt nicht, warum der Sohn diesen Namen trägt.
 
 ## Der König, der am längsten herrscht
 
@@ -19,7 +19,7 @@ Er besteigt den Thron mit zwölf Jahren, und er herrscht ==fünfundfünfzig Jahr
 
 *2. Könige* 21 sagt nichts Gutes über ihn. Er baut die Höhen wieder auf, die sein Vater niedergerissen hatte, errichtet einen Altar für [[Baʿal]] und eine [[ʾĂshéřāh]] und stellt das Bild von *hā-[[ʾAsherah|ʾĂshéřāh]]* in das Haus von **YHWH** (21:7). Er lässt seinen Sohn durch das Feuer gehen (21:6), und er ==vergießt unschuldiges Blut, bis [[Yerushalayim|Yəřūshālayim]] davon voll ist== — *pèh lā-fèh*, von Mund zu Mund (21:16).
 
-Wenn die Stadt fällt, wird das Buch schreiben, es sei „*wegen der* **ḥattāʾth** *von Mənashshèh*“ geschehen (*2. Könige* 24:3). Und *Yiřməyāhū* sagt es noch einmal: „*wegen Mənashshèh, Sohn von [[Ḥizqiyyahu|Yəḥizqiyyāhū]],* **mèlèkh** *von [[Yehudah|Yəhūdāh]], für das, was er in [[Yerushalayim|Yəřūshālayim]] getan hat*“ (*Jeremia* 15:4).
+Wenn die Stadt fällt, wird das Buch schreiben, es sei „*wegen der* **ḥattāʾth** *von Mənashshèh*“ geschehen (*2. Könige* 24:3). Und *YiřməYāhū* sagt es noch einmal: „*wegen Mənashshèh, Sohn von [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *von [[Yehudah|Yəhūdāh]], für das, was er in [[Yerushalayim|Yəřūshālayim]] getan hat*“ (*Jeremia* 15:4).
 
 ## Was *2. Könige* nicht erzählt
 
@@ -49,7 +49,7 @@ Die beiden Formen folgen im selben Vers aufeinander: *Manassē*, wenn sein Vater
 
 Derselbe **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]], der Sohn von [[Yosef-fils-de-Yaʿaqov|Yōséf]], und der Stamm, der aus ihm hervorgeht, [[Menashsheh|Mənashshèh]].
 
-Seine Linie: [[Ḥizqiyyāhū]], sein Vater, [[ʾĀḥāz]], sein Großvater, [[Dāwid]], sein Vorfahr. Der seine Altäre niederreißt: [[Yoʾshiyyāhū]], sein Enkel (*2. Könige* 23:12).
+Seine Linie: [[ḤizqiYYāhū]], sein Vater, [[ʾĀḥāz]], sein Großvater, [[Dāwid]], sein Vorfahr. Der seine Altäre niederreißt: [[YoʾshiYYāhū]], sein Enkel (*2. Könige* 23:12).
 
 Was er aufstellt: [[Baʿal]], [[ʾĂshéřāh]].
 
@@ -74,3 +74,5 @@ Drei weitere Personen tragen ihn.
 G3128 · Μανασσῆς
 
 Der hebräische Text enthält diesen Namen hundertsechsundvierzigmal (4519), für den Sohn von Yōséf, den Stamm und einige andere: Auf den König entfallen vierundzwanzig.
+
+Nature : personne

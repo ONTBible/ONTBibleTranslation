@@ -20,7 +20,7 @@ The list says where all the other kings came from. For ʿAkhbōř and his son, i
 
 ## Another ʿAkhbōř
 
-*1 Chronicles* 1:49 names him one last time. Centuries later, an [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] will serve the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 22:12). He is from [[Yehudah|Yəhūdāh]] and has nothing to do with the father of [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*1 Chronicles* 1:49 names him one last time. Centuries later, an [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] will serve the **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 22:12). He is from [[Yehudah|Yəhūdāh]] and has nothing to do with the father of [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## See also
 
@@ -30,7 +30,7 @@ Son: [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 One other person bears it.
 
-- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř, son of Mīkhāyāh]]
+- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř, son of MīkhāYāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · עַכְבּוֹר
 
 Several people bear this name; the number 5907 belongs to all of them.
+
+Nature : personne

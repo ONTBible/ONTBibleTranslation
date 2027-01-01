@@ -34,3 +34,5 @@ Un nombre de hombre igual al de la diosa: [[ʿAnat|ʿĂnāth]], de quien se dice
 ## Source
 
 1043 · בֵּית עֲנָת
+
+Nature : lieu

@@ -13,7 +13,7 @@
 
 ## Levanta la mano, y nadie escucha
 
-El teatro de [[Efesos]] está lleno de gente enfadada con [[Shaʾul-de-Tarsos|Shāʾūl]]. Los [[Ioudaioi|Yəhūdīm]] de la ciudad, los del pueblo de [[Yisraʾel|Yisřāʾél]], empujan a Alexandros hacia delante. Él hace una seña con la mano: quiere presentar una defensa ante el pueblo (*Hechos de los Apóstoles* 19:33).
+El teatro de [[Efesos]] está lleno de gente enfadada con [[Shaʾul-de-Tarsos|Shāʾūl]]. Los [[Ioudaioi|Yəhūdīm]] de la ciudad, los del pueblo de [[Yisraʾel|YisřāʾÉl]], empujan a Alexandros hacia delante. Él hace una seña con la mano: quiere presentar una defensa ante el pueblo (*Hechos de los Apóstoles* 19:33).
 
 La multitud reconoce entonces que es Yəhūdī. Una sola voz se alza, durante casi dos horas: «*¡Grande es la [[Artemis|Artemisa]] de los efesios!*» (*Hechos de los Apóstoles* 19:34). Alexandros no pudo decir nada. No se sabe qué quería explicar.
 
@@ -36,3 +36,5 @@ Otras tres personas lo llevan.
 G223 · Ἀλέξανδρος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀλέξανδρος.
+
+Nature : personne

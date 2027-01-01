@@ -13,7 +13,7 @@
 
 ## Das Wort, das überall wiederkehrt
 
-*ʿÉzèř*, „Hilfe“, „Beistand“: Das ganze Kapitel ist auf diesem Wort aufgebaut. Die nach [[Tsiqlag|Tsīqəlag]] kommen, „*helfen im Kampf*“ (*1. Chronik* 12:1). Ihr Anführer heißt [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], „mein Bruder ist Hilfe“. [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] trägt dasselbe Verb im Namen. Und bald wird ein Mann zu [[Dawid|Dāwid]] sagen: „*Dein Gott hilft dir*“ (*1. Chronik* 12:19 (12:18)).
+*ʿÉzèř*, „Hilfe“, „Beistand“: Das ganze Kapitel ist auf diesem Wort aufgebaut. Die nach [[Tsiqlag|Tsīqəlag]] kommen, „*helfen im Kampf*“ (*1. Chronik* 12:1). Ihr Anführer heißt [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], „mein Bruder ist Hilfe“. [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl]] trägt dasselbe Verb im Namen. Und bald wird ein Mann zu [[Dawid|Dāwid]] sagen: „*Dein Gott hilft dir*“ (*1. Chronik* 12:19 (12:18)).
 
 Yōʿèzèř ist einer der fünf [[Qoraḥ|Qořḥīm]] der Truppe (*1. Chronik* 12:7 (12:6)). Sein Name sagt, woher die Hilfe kommt.
 
@@ -25,3 +25,5 @@ Yōʿèzèř ist einer der fünf [[Qoraḥ|Qořḥīm]] der Truppe (*1. Chronik*
 ## Source
 
 3134 · יוֹעֶזֶר
+
+Nature : personne

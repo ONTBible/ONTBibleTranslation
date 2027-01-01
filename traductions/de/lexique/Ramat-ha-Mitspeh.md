@@ -36,3 +36,5 @@ Der Stamm: [[Gad-fils-de-Yaʿaqov|Gād]]. Die Orte im selben Vers: [[Ḥeshbon|�
 ## Source
 
 7434 · רָמַת הַמִּצְפֶּה
+
+Nature : lieu

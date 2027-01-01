@@ -1,4 +1,4 @@
-# Shəfatyāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子
+# ShəfatYāhū（舍法特雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəfatyāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“**YHWH** 审判了”，说的是他为某个人主持公道。
+（*ShəfatYāhū* / שְׁפַטְיָהוּ）（舍法特雅¯胡¯）的意思是“**YHWH** 审判了”，说的是他为某个人主持公道。
 
 ## 最后一个提到的名字
 
-[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）有六个弟弟，Shəfatyāhū（舍法特雅¯胡¯）是名单上最后一个（*历代志下* 21:2）。他们的父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）早给每个人安排好了一份：王国归长子，财富和坚固城归年幼的几个。
+[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）有六个弟弟，ShəfatYāhū（舍法特雅¯胡¯）是名单上最后一个（*历代志下* 21:2）。他们的父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）早给每个人安排好了一份：王国归长子，财富和坚固城归年幼的几个。
 
 这样的分法没有保住他们。[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）坐稳了王位，就把他们全都杀了（*历代志下* 21:4）。他只作王八年，死于肚腹的疾病（*历代志下* 21:18-20）。
 
@@ -23,14 +23,14 @@
 
 家人：父亲 [[Yehoshafat|Yəhōshāfāt]]（耶荷¯沙¯法¯特）。
 
-兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]]（亚˘扎尔雅¯°）、[[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]]（耶希¯埃勒）、[[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]]（泽桦尔雅¯胡¯）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]]（亚˘扎尔雅¯°）和 [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]]（米¯桦¯埃勒）。
+兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（耶荷¯喇¯姆）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]]（亚˘扎尔雅¯°）、[[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]]（耶希¯埃勒）、[[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]]（泽桦尔雅¯胡¯）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]]（亚˘扎尔雅¯°）和 [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]]（米¯桦¯埃勒）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū（舍法特雅¯胡¯），Binyāmin（比恩雅¯米恩）的弓箭手]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū（舍法特雅¯胡¯），Maʿăkhāh（玛亚˘桦¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · שְׁפַטְיָהוּ
 
 叫这个名字的不止一个人；编号 8203 是他们共用的。
+
+Nature : personne

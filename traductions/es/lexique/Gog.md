@@ -10,13 +10,13 @@
 
 ## Un nombre que se volvió terrible
 
-Este Gōg es un hombre de la tribu de [[Reʾuven|Řəʾūvén]]. Es nieto de [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], y no se sabe nada de su vida (*1 Crónicas* 5:4).
+Este Gōg es un hombre de la tribu de [[Reʾuven|Řəʾūvén]]. Es nieto de [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]], y no se sabe nada de su vida (*1 Crónicas* 5:4).
 
-Su nombre, en cambio, ha seguido siendo célebre a causa de otro. En el libro de *Ezequiel*, [[Gog-du-pays-de-Magog|Gōg]], «*del país del [[Magog|Māgōg]]*», es un jefe venido del septentrión. Sube con un ejército inmenso contra [[Yisraʾel|Yisřāʾél]] (*Ezequiel* 38:2). Nada une a los dos, salvo el nombre.
+Su nombre, en cambio, ha seguido siendo célebre a causa de otro. En el libro de *Ezequiel*, [[Gog-du-pays-de-Magog|Gōg]], «*del país del [[Magog|Māgōg]]*», es un jefe venido del septentrión. Sube con un ejército inmenso contra [[Yisraʾel|YisřāʾÉl]] (*Ezequiel* 38:2). Nada une a los dos, salvo el nombre.
 
 ## Ver también
 
-Su casa: [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], su padre.
+Su casa: [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]], su padre.
 
 Su hijo: [[Shimʿi-fils-de-Gog|Shimʿī]].
 
@@ -30,3 +30,5 @@ Su hijo: [[Shimʿi-fils-de-Gog|Shimʿī]].
 — · גּוֹג
 
 El número 1463 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

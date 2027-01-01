@@ -27,7 +27,7 @@
 
 再读一遍那份降下来的名单：他们的名字几乎都以 **ʾÉl**（埃勒）结尾。他们离开了自己的位置，==名字却一直在说他们离开的那一位==。
 
-*创世记*还有一个例子，没有加评论。在 [[Qayin]]（喀易恩）的家里，有两个人叫 [[Meḥouyaʾel|Məḥūyāʾél]]（默户¯雅¯埃勒）和 [[Metoushaʾel|Məthūshāʾél]]（默素¯沙¯埃勒；*创世记* 4:18）。他们这一支以一首复仇的歌结束（4:23-24）。古时的一位老师，拉比 Yehoshua ben Lévi，从 [[Meḥouyaʾel|Məḥūyāʾél]]（默户¯雅¯埃勒）里听出了动词 *māḥāh*，抹去，而说话的是上帝：“*我要把他们从世界上抹去*”。这是文字游戏，不是词源。但它说出了这两个故事让人看见的事：==名字里带着 **ʾÉl**（埃勒），没有保住任何人==。
+*创世记*还有一个例子，没有加评论。在 [[Qayin]]（喀易恩）的家里，有两个人叫 [[Meḥouyaʾel|MəḥūyāʾÉl]]（默户¯雅¯埃勒）和 [[Metoushaʾel|MəthūshāʾÉl]]（默素¯沙¯埃勒；*创世记* 4:18）。他们这一支以一首复仇的歌结束（4:23-24）。古时的一位老师，拉比 Yehoshua ben Lévi，从 [[Meḥouyaʾel|MəḥūyāʾÉl]]（默户¯雅¯埃勒）里听出了动词 *māḥāh*，抹去，而说话的是上帝：“*我要把他们从世界上抹去*”。这是文字游戏，不是词源。但它说出了这两个故事让人看见的事：==名字里带着 **ʾÉl**（埃勒），没有保住任何人==。
 
 ## 另见
 
@@ -41,7 +41,7 @@
 - [*The Book of Enoch*，R. H. Charles 译，第 6 章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06)和[第 8 章](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08)，关于首领的名单和他们所教的东西。
 - [James R. Davila，《巨人书》导论，收入 *Old Testament Pseudepigrapha: More Noncanonical Scriptures* 第 2 卷](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf)，2025 年。在那里，Bařaqel（巴喇楷˘勒）是 Mahaway（玛哈娃伊）的父亲，阿拉米语的名字和波斯语的名字都有。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בָּרָק 条，关于闪电和相近的词。
-- [*Bereshit Rabbah*，23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2)，古代老师们讲解创世记的大文集，关于 Məḥūyāʾél（默户¯雅¯埃勒）的文字游戏。
+- [*Bereshit Rabbah*，23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2)，古代老师们讲解创世记的大文集，关于 MəḥūyāʾÉl（默户¯雅¯埃勒）的文字游戏。
 
 ## Source
 
@@ -50,3 +50,5 @@
 Langue : araméen
 
 这个名字是阿拉米语。它见于库姆兰的残片，没有写元音（4Q203，以及阿拉米语以诺书里的首领名单）。希伯来文本的任何一卷书里都没有它：所以它没有编号。
+
+Nature : messager

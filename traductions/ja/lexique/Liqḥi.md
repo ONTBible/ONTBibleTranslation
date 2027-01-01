@@ -30,3 +30,5 @@ Liqḥī（リ゚ʿㇰʿヒー）は[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミー�
 ## Source
 
 3949 · לִקְחִי
+
+Nature : personne

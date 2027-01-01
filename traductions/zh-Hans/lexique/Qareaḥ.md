@@ -21,13 +21,13 @@ Qāřéaḥ（喀¯嘞娅合）在故事里从来没有做过什么。可是他�
 
 ## 两个带兵的儿子
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后，几个统领到 [[Mitspah|Mitspāh]]（米茨帕¯°）去见 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯），[[Bavel|Bāvèl]]（巴¯苇勒）任命的总督。*耶利米书* 40:8 说，其中有 Qāřéaḥ（喀¯嘞娅合）的两个儿子，[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）和 [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]（约¯纳¯撒¯恩）。*列王纪下* 25:23 讲的是同一次拜访，却只提到前一个。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后，几个统领到 [[Mitspah|Mitspāh]]（米茨帕¯°）去见 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯），[[Bavel|Bāvèl]]（巴¯苇勒）任命的总督。*耶利米书* 40:8 说，其中有 Qāřéaḥ（喀¯嘞娅合）的两个儿子，[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）和 [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]（约¯纳¯撒¯恩）。*列王纪下* 25:23 讲的是同一次拜访，却只提到前一个。
 
 [[Yonatan-fils-de-Qareaḥ|Yōnāthān]]（约¯纳¯撒¯恩）后来再没有消息。[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）却成了剩下的人的领头人。他警告总督，有人要杀他。他解救了从 [[Mitspah|Mitspāh]]（米茨帕¯°）被掳走的人（*耶利米书* 41:13-14）。
 
 ## 最后一次上路
 
-后来，**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）要百姓留在那地，他却不肯听。最后一次读到 Qāřéaḥ（喀¯嘞娅合）的名字，就在这里：他的儿子把 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）剩下的人全都聚拢，带到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去了（*耶利米书* 43:5）。
+后来，**nāvīʾ**（纳¯维¯′） [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）要百姓留在那地，他却不肯听。最后一次读到 Qāřéaḥ（喀¯嘞娅合）的名字，就在这里：他的儿子把 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）剩下的人全都聚拢，带到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）去了（*耶利米书* 43:5）。
 
 ## 另见
 
@@ -41,3 +41,5 @@ Qāřéaḥ（喀¯嘞娅合）在故事里从来没有做过什么。可是他�
 ## Source
 
 7143 · קָרֵחַ
+
+Nature : personne

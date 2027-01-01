@@ -14,9 +14,9 @@
 
 ## Battu à l'orient du Gilʿād
 
-Yətūř est le dixième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:15). Son nom devient celui d'un peuple.
+Yətūř est le dixième fils de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genèse* 25:15). Son nom devient celui d'un peuple.
 
-Ce peuple perd une guerre. Les tribus de [[Yisraʾel|Yisřāʾél]] installées à l'orient du [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] et la moitié de [[Menashsheh|Mənashshèh]], attaquent les [[Hagri|Hagřīʾīm]], Yətūř, [[Nafish|Nāfīsh]] et [[Nodav|Nōdāv]] (*1 Chroniques* 5:19). Elles emmènent cinquante mille chameaux et beaucoup de prisonniers, puis s'établissent sur les terres des vaincus.
+Ce peuple perd une guerre. Les tribus de [[Yisraʾel|YisřāʾÉl]] installées à l'orient du [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] et la moitié de [[Menashsheh|Mənashshèh]], attaquent les [[Hagri|Hagřīʾīm]], Yətūř, [[Nafish|Nāfīsh]] et [[Nodav|Nōdāv]] (*1 Chroniques* 5:19). Elles emmènent cinquante mille chameaux et beaucoup de prisonniers, puis s'établissent sur les terres des vaincus.
 
 ## En grec
 
@@ -28,9 +28,9 @@ Le *yə* du début est devenu un simple *i*. Le *t*, le *ū* et le *ř* sont res
 
 ## Voir aussi
 
-Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
+Sa maison : [[Yishmaʿeʾl|YishmāʿÉʾl]] son père.
 
-Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Ses frères et sœurs : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾe
 G2484 · Ἰτουραῖος
 
 Le numéro 3195 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · peuple

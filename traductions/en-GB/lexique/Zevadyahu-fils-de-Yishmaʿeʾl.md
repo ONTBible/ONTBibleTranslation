@@ -1,4 +1,4 @@
-# Zəvadyāhū, son of Yishmāʿéʾl
+# ZəvadYāhū, son of YishmāʿÉʾl
 
 ## Pronunciation
 
@@ -11,24 +11,24 @@
 
 ## The **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) means “**YHWH** has given”.
+(*ZəvadYāhū* / זְבַדְיָהוּ) means “**YHWH** has given”.
 
 ## For the affairs of the mèlèkh
 
-Zəvadyāhū is the leader of the house of [[Yehudah|Yəhūdāh]]. When [[Yehoshafat|Yəhōshāfāt]] opens a court of law in [[Yerushalayim|Yəřūshālayim]], he divides the work between two men. What concerns **YHWH** goes to [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], the chief **kohén**. To Zəvadyāhū goes “*every **dāvāř** of the **mèlèkh***” (*2 Chronicles* 19:11), that is, the affairs of the kingdom.
+ZəvadYāhū is the leader of the house of [[Yehudah|Yəhūdāh]]. When [[Yehoshafat|Yəhōshāfāt]] opens a court of law in [[Yerushalayim|Yəřūshālayim]], he divides the work between two men. What concerns **YHWH** goes to [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]], the chief **kohén**. To ZəvadYāhū goes “*every **dāvāř** of the **mèlèkh***” (*2 Chronicles* 19:11), that is, the affairs of the kingdom.
 
 [[Lewi|Ləwiyyim]] help them as officers. The **mèlèkh** has warned all his judges: **YHWH** accepts neither injustice, nor favouritism, nor a present to buy a decision (*2 Chronicles* 19:7).
 
 ## See also
 
-House: [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]], the father.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū, Léwī sent by Yəhōshāfāt]]
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, son of Məshèlèmyāhū]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū, Léwī sent by Yəhōshāfāt]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, son of MəshèlèmYāhū]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · זְבַדְיָהוּ
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

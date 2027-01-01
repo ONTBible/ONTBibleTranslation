@@ -32,3 +32,5 @@ Brothers: [[Bet-Rafaʾ|Béth Řāfāʾ]] and [[Paseaḥ-fils-de-ʾEshton|Pāséa
 ## Source
 
 8468 · תְּחִנָּה
+
+Nature : personne

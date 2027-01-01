@@ -23,7 +23,7 @@ Deshalb haben auch Menschen eine. Im *Hoheslied* sieht ein Mann die Frau an, die
 
 ## Der Größte in der Familie
 
-[[Shemuʾel|Shəmūʾél]] kommt zu [[Yishai|Yishay]]. Unter dessen Söhnen soll er einen König finden. Der älteste tritt ein, und [[Shemuʾel|Shəmūʾél]] denkt: Der ist es. **YHWH** bremst ihn.
+[[Shemuʾel|ShəmūʾÉl]] kommt zu [[Yishai|Yishay]]. Unter dessen Söhnen soll er einen König finden. Der älteste tritt ein, und [[Shemuʾel|ShəmūʾÉl]] denkt: Der ist es. **YHWH** bremst ihn.
 
 > „*Sieh nicht auf sein Aussehen und nicht auf die Höhe seiner **qōmāh**, denn ich habe ihn verworfen. […] Der **ʾādām** sieht, was vor Augen liegt, und **YHWH** sieht bis in den **lévāv**.*“
 
@@ -33,9 +33,9 @@ Genau für ihn verwendet das Buch das Wort noch einmal. [[Shaʾul-fils-de-Qish|S
 
 ## Qōmāh und govah
 
-Für die Höhe hat das Hebräische noch ein zweites Wort, **govah**. Die beiden stehen oft nebeneinander und meinen manchmal dasselbe. [[Golyat|Golyāth]] hat einen **govah** von sechs Ellen und einer Spanne (*1. Samuel* 17:4). Im Vers von [[Shemuʾel|Shəmūʾél]] heißt es Wort für Wort sogar „*das Hohe seiner **qōmāh***“.
+Für die Höhe hat das Hebräische noch ein zweites Wort, **govah**. Die beiden stehen oft nebeneinander und meinen manchmal dasselbe. [[Golyat|Golyāth]] hat einen **govah** von sechs Ellen und einer Spanne (*1. Samuel* 17:4). Im Vers von [[Shemuʾel|ShəmūʾÉl]] heißt es Wort für Wort sogar „*das Hohe seiner **qōmāh***“.
 
-Den Unterschied siehst du erst im Inneren eines Menschen. Das Deutsche macht ihn auch: *Groß* ist, wer mit dem Kopf an den Türrahmen stößt. In *hochmütig* steckt ebenfalls eine Höhe, aber die misst kein Zollstock. ==So weit kann **govah** steigen, bis in den **lév**==: „[[Ḥizqiyyahu|Yəḥizqiyyāhū]] *beugte sich, weg vom **govah** seines **lév***“ (*2. Chronik* 32:26).
+Den Unterschied siehst du erst im Inneren eines Menschen. Das Deutsche macht ihn auch: *Groß* ist, wer mit dem Kopf an den Türrahmen stößt. In *hochmütig* steckt ebenfalls eine Höhe, aber die misst kein Zollstock. ==So weit kann **govah** steigen, bis in den **lév**==: „[[Ḥizqiyyahu|YəḥizqiYYāhū]] *beugte sich, weg vom **govah** seines **lév***“ (*2. Chronik* 32:26).
 
 Die **qōmāh** bleibt eine Größe. Das gilt sogar für die mächtige Zeder, die gefällt werden soll. Der Vorwurf liegt dort im Verb daneben, nicht in der **qōmāh**: „*Du hast dich in **qōmāh** erhoben*“ (*Ezechiel* 31:10).
 

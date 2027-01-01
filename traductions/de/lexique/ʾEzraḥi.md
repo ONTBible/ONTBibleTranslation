@@ -35,3 +35,5 @@ Die ihn tragen: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] und [[Heman-fils-de-Maḥol|H�
 ## Source
 
 250 · אֶזְרָחִי
+
+Nature : peuple

@@ -14,7 +14,7 @@
 
 « *Saluez [[Filologos]] et Ioulia* » (*Romains* 16:15). Un « et » lie les deux noms. Ioulia était peut-être la **ʾishshāh** de [[Filologos]], ou sa sœur. Le texte ne le dit pas.
 
-La phrase continue avec [[Nereus|Nēreus]] et sa sœur, puis [[Olumpas]], et tous ceux qui sont avec eux. Ce groupe est le dernier que [[Shaʾul-de-Tarsos|Shāʾūl]] salue par des noms.
+La phrase continue avec [[Nereus|Nēreus]] et [[La-soeur-de-Nereus|sa sœur]], puis [[Olumpas]], et tous ceux qui sont avec eux. Ce groupe est le dernier que [[Shaʾul-de-Tarsos|Shāʾūl]] salue par des noms.
 
 ## D'où nous le savons
 
@@ -26,3 +26,5 @@ La phrase continue avec [[Nereus|Nēreus]] et sa sœur, puis [[Olumpas]], et tou
 G2456 · Ἰουλία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰουλία.
+
+Nature : personne

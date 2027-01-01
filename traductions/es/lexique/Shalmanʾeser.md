@@ -16,7 +16,7 @@
 
 ## Un tributo que se detiene
 
-Shalmanʾèsèř es **mèlèkh** de [[ʾAssur|ʾAshshūř]]. Marcha contra [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], que se convierte en su siervo y le lleva un tributo (*2 Reyes* 17:3). Un año, el tributo no llega. Se entera de que [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] ha pedido ayuda a [[Mitsrayim|Mitsřayim]]. Lo hace encerrar.
+Shalmanʾèsèř es **mèlèkh** de [[ʾAssur|ʾAshshūř]]. Marcha contra [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], que se convierte en su siervo y le lleva un tributo (*2 Reyes* 17:3). Un año, el tributo no llega. Se entera de que [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] ha pedido ayuda a [[Mitsrayim|Mitsřayim]]. Lo hace encerrar.
 
 ## Tres años ante Shoməřōn
 
@@ -33,3 +33,5 @@ Después rodea [[Shomron|Shoməřōn]] (*2 Reyes* 18:9). La ciudad cae al cabo d
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

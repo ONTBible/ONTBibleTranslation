@@ -46,3 +46,5 @@ The man who gets up there: [[Aineas]]. The man who passes through: [[Kefaʾ|Kéf
 
 3850 · לֹד
 G3069 · Λύδδα
+
+Nature : lieu

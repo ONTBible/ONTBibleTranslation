@@ -23,7 +23,7 @@ Manchmal hat das Griechische zwei andere hebräische Titel unter denselben Namen
 
 ### Menschen und Bücher
 
-Das Wort bezeichnet zuerst die von früher, durch die **ʾĔlohīm** gesprochen hat: so „*der* profētou [[Yoʾel|Yōʾél]]“ (*Apostelgeschichte* 2:16). Es bezeichnet auch ihre Bücher. Unterwegs erklärt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Schriften, „*angefangen bei* [[Mosheh|Moshèh]] *und bei allen* profētōn“ (*Lukas* 24:27).
+Das Wort bezeichnet zuerst die von früher, durch die **ʾĔlohīm** gesprochen hat: so „*der* profētou [[Yoʾel|YōʾÉl]]“ (*Apostelgeschichte* 2:16). Es bezeichnet auch ihre Bücher. Unterwegs erklärt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Schriften, „*angefangen bei* [[Mosheh|Moshèh]] *und bei allen* profētōn“ (*Lukas* 24:27).
 
 Es gibt auch lebende. [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] und [[Silas]], „*die selbst auch* profētai *waren*“, sprechen den Brüdern lange Mut zu (*Apostelgeschichte* 15:32). In der Liste von [[Shaʾul-de-Tarsos|Shāʾūl]] kommen sie an zweiter Stelle, nach den **shəlīḥīm** (*1. Korinther* 12:28).
 

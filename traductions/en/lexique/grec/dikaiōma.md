@@ -14,7 +14,7 @@ A sentence pronounced, a just act carried out, an ordinance written down: Greek 
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for the words of law. Of the 76 uses compared, 36 stand for (**mishpāt** / מִשְׁפָּט | *dikaiōma* / δικαίωμα), the judgment given. Thirty-two others are divided equally between *ḥoq* and **ḥuqqāh**, the ordinance.
 
-*Luke* speaks this language to introduce [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], “*walking in all the commandments and* dikaiōmasin *of the Lord, without reproach*” (*Luke* 1:6).
+*Luke* speaks this language to introduce [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], “*walking in all the commandments and* dikaiōmasin *of the Lord, without reproach*” (*Luke* 1:6).
 
 ### An act or a verdict
 

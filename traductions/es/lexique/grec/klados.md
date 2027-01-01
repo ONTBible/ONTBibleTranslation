@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece nueve uso
 
 ### El olivo
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] habla de un olivo, en el que se reconoce a [[Yisraʾel|Yisřāʾél]]. Unas ramas fueron quebradas, y el olivo silvestre, los **gōyim**, fue injertado entre ellas. El verbo «quebrar» que usa es de la misma familia que *klados*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] habla de un olivo, en el que se reconoce a [[Yisraʾel|YisřāʾÉl]]. Unas ramas fueron quebradas, y el olivo silvestre, los **gōyim**, fue injertado entre ellas. El verbo «quebrar» que usa es de la misma familia que *klados*.
 
 «*Si la raíz es* **qādōsh**, *los* kladoi *también*» (*Romanos* 11:16). Y le advierte a la rama injertada: «*No presumas a costa de los* kladōn; […] *no eres tú quien sostiene la raíz, sino la raíz la que te sostiene a ti*» (*Romanos* 11:18).
 

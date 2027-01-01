@@ -17,11 +17,11 @@ Dieselbe Wurzel nennt auch ==das, was übrig bleibt==: [[Yaʿaqov-fils-de-Yits�
 
 Der Text nennt den Schwiegervater von [[Mosheh|Moshèh]] auf mehrere Arten:
 
-- *Řəʿūʾél* — „Freund von **ʾÉl**“ — als [[Mosheh|Moshèh]] bei ihm ankommt (*Exodus* 2:18);
+- *ŘəʿūʾÉl* — „Freund von **ʾÉl**“ — als [[Mosheh|Moshèh]] bei ihm ankommt (*Exodus* 2:18);
 - *Yèthèř*, dann *Yithřō*, im selben Vers (*Exodus* 4:18), und sonst *Yithřō* (*Exodus* 3:1; 18);
-- und *Numeri* 10:29 nennt einen [[Ḥovav|Ḥovāv]], „*Sohn von Řəʿūʾél, dem [[Midyan|Midyānī]], dem Schwiegervater von [[Mosheh|Moshèh]]*“.
+- und *Numeri* 10:29 nennt einen [[Ḥovav|Ḥovāv]], „*Sohn von ŘəʿūʾÉl, dem [[Midyan|Midyānī]], dem Schwiegervater von [[Mosheh|Moshèh]]*“.
 
-Ist es ein einziger Mann mit mehreren Namen, ein Titel und ein Name, oder sind es zwei Männer aus einer Familie? Das Wort *ḥothén* nennt gewöhnlich den Vater der **ʾishshāh**; ein verwandtes arabisches Wort nennt in weiterem Sinn einen angeheirateten Verwandten. *Richter* 4:11 gibt [[Ḥovav|Ḥovāv]] diesen Titel. Schon die Alten waren sich nicht einig. Raschi zählt sieben Namen für einen einzigen Mann und gibt dann eine andere Meinung wieder: *Řəʿūʾél* sei der Vater von *Yithřō*, denn Kinder nennen auch den Vater ihres Vaters „Vater“. Ibn Esra folgt dieser Meinung, wegen *Numeri* 10:29. ==Der Text löst es nicht auf.==
+Ist es ein einziger Mann mit mehreren Namen, ein Titel und ein Name, oder sind es zwei Männer aus einer Familie? Das Wort *ḥothén* nennt gewöhnlich den Vater der **ʾishshāh**; ein verwandtes arabisches Wort nennt in weiterem Sinn einen angeheirateten Verwandten. *Richter* 4:11 gibt [[Ḥovav|Ḥovāv]] diesen Titel. Schon die Alten waren sich nicht einig. Raschi zählt sieben Namen für einen einzigen Mann und gibt dann eine andere Meinung wieder: *ŘəʿūʾÉl* sei der Vater von *Yithřō*, denn Kinder nennen auch den Vater ihres Vaters „Vater“. Ibn Esra folgt dieser Meinung, wegen *Numeri* 10:29. ==Der Text löst es nicht auf.==
 
 ## Der Brunnen, dann die Herde
 
@@ -37,7 +37,7 @@ Dann kommt der Vers, der alles eröffnet: „[[Mosheh|Moshèh]] *war* **řoʿèh
 
 Yithřō ist ==**kohén** von [[Midyan|Midyān]]==. [[Midyan|Midyān]] ist ein Sohn von [[ʾAvřāhām]] durch [[Qeturah|Qətūřāh]] (*Genesis* 25:2): ein Verwandter, aber außerhalb der Verheißung.
 
-Er erfährt alles, was **YHWH** für [[Yisraʾel|Yisřāʾél]] getan hat. Er kommt in die Wüste und bringt [[Mosheh|Moshèh]] seine Frau und seine zwei Söhne zurück. Die beiden Männer fragen einander, ==ob der **shālōm** da ist== (*Exodus* 18:7). [[Mosheh|Moshèh]] erzählt. Und Yithřō sagt:
+Er erfährt alles, was **YHWH** für [[Yisraʾel|YisřāʾÉl]] getan hat. Er kommt in die Wüste und bringt [[Mosheh|Moshèh]] seine Frau und seine zwei Söhne zurück. Die beiden Männer fragen einander, ==ob der **shālōm** da ist== (*Exodus* 18:7). [[Mosheh|Moshèh]] erzählt. Und Yithřō sagt:
 
 „*Ausgestattet sei* **YHWH**, *der euch aus der Hand von [[Mitsrayim|Mitsřayim]] gerettet hat. Jetzt weiß ich, dass* **YHWH** *größer ist als alle* **ʾĕlohīm**“ (*Exodus* 18:10-11).
 
@@ -74,10 +74,12 @@ Der andere **kohén**, der von anderswo kam: [[Malkī-Tsèdèq]]. Die Nachkommen
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. *Yithřō* steht dort neunmal, immer im Buch *Exodus*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter den Stichwörtern יֶתֶר und חֹתֵן: der Rest, der Überschuss, die Vortrefflichkeit; der Vater der Ehefrau und das verwandte arabische Wort.
 - [Der Babylonische Talmud, *Zevaḥim* 116a](https://www.halakhah.com/pdf/kodoshim/Zevachim.pdf): die Diskussion darüber, wann Yithřō ankommt.
-- [Raschi zu *Exodus* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1): die sieben Namen und die Meinung derer, die Řəʿūʾél zum Vater von Yithřō machen. [Ibn Esra zu *Exodus* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18): Řəʿūʾél ist der Großvater der Mädchen, und Yithřō ist Ḥovāv.
+- [Raschi zu *Exodus* 18:1](https://www.sefaria.org/Rashi_on_Exodus.18.1): die sieben Namen und die Meinung derer, die ŘəʿūʾÉl zum Vater von Yithřō machen. [Ibn Esra zu *Exodus* 2:18](https://www.sefaria.org/Ibn_Ezra_on_Exodus.2.18): ŘəʿūʾÉl ist der Großvater der Mädchen, und Yithřō ist Ḥovāv.
 
 ## Source
 
 3503 · יִתְרוֹ
 
 Die Wörterbücher zählen unter einer anderen Nummer (3500) die Form *Yèthèř* aus *Exodus* 4:18, mit den anderen Männern namens Yèthèř.
+
+Nature : personne

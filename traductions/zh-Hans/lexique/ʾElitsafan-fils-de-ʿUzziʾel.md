@@ -1,4 +1,4 @@
-# ʾĔlītsāfān（艾˘利¯察¯法¯恩），ʿUzzīʾél（伍兹济¯埃勒）的儿子
+# ʾĔlītsāfān（艾˘利¯察¯法¯恩），ʿUzzīʾÉl（伍兹济¯埃勒）的儿子
 
 ## 读音
 
@@ -16,7 +16,7 @@
 
 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的两个儿子，[[Nadav|Nādāv]]（纳¯达¯弗）和 [[ʾAvihuʾ|ʾĂvīhūʾ]]（阿˘维¯胡¯′），刚刚死了。他们把 **YHWH** 没有吩咐的火献到他面前，就有火把他们烧死了。
 
-[[Mosheh|Moshèh]]（摩榭°）叫来他们的两个亲属，ʾĔlītsāfān（艾˘利¯察¯法¯恩）和他的兄弟 [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（米¯沙¯埃勒）：“*过来，把你们的兄弟从圣所前面抬走*”（*利未记* 10:4）。死者还穿着长衣，他们就这样把人抬到营外去。[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）一声不出。
+[[Mosheh|Moshèh]]（摩榭°）叫来他们的两个亲属，ʾĔlītsāfān（艾˘利¯察¯法¯恩）和他的兄弟 [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（米¯沙¯埃勒）：“*过来，把你们的兄弟从圣所前面抬走*”（*利未记* 10:4）。死者还穿着长衣，他们就这样把人抬到营外去。[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）一声不出。
 
 ## 最贵重的器物
 
@@ -24,13 +24,13 @@
 
 ## 几百年后，他的家族
 
-他的后代一直在供职。[[Dawid|Dāwid]]（达¯威德）把约柜接上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，他们有二百人，带头的是 [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]]（舍玛鄂雅¯°；*历代志上* 15:8）。再往后，在 **mèlèkh**（麦列赫） [[Ḥizqiyyahu|Yəḥizqiyyāhū]]（耶希兹季伊雅¯胡¯）的时代，他们当中有两个人帮着清理圣殿（*历代志下* 29:13）。
+他的后代一直在供职。[[Dawid|Dāwid]]（达¯威德）把约柜接上 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的时候，他们有二百人，带头的是 [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh]]（舍玛鄂雅¯°；*历代志上* 15:8）。再往后，在 **mèlèkh**（麦列赫） [[Ḥizqiyyahu|YəḥizqiYYāhū]]（耶希兹季伊雅¯胡¯）的时代，他们当中有两个人帮着清理圣殿（*历代志下* 29:13）。
 
 ## 另见
 
-家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）。
+家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（米¯沙¯埃勒）、[[Sitri|Sithřī]]（西思哩¯）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）和 [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（易什席伊雅¯°）。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（米¯沙¯埃勒）、[[Sitri|Sithřī]]（西思哩¯）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）和 [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]（易什席伊雅¯°）。
 
 ## 同名的人
 
@@ -49,3 +49,5 @@
 — · אֱלִיצָפָן
 
 叫这个名字的不止一个人；编号 469 是他们共用的。
+
+Nature : personne

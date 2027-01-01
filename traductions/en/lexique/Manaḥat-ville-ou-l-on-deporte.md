@@ -34,3 +34,5 @@ The town they leave: [[Gevaʿ|Gèvaʿ]]. A person who bears the same name: [[Man
 — · מָנָחַת
 
 The number 4506 also serves for a person.
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Ḥănanyāh, son of Zəřubbāvèl
+# ḤănanYāh, son of Zəřubbāvèl
 
 ## Pronunciation
 
@@ -10,41 +10,41 @@
 
 ## The **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה). The name means “**YHWH** has shown his favour”.
+(*ḤănanYāh* / חֲנַנְיָה). The name means “**YHWH** has shown his favour”.
 
 ## The branch the list follows
 
-[[Zerubbavel|Zəřubbāvèl]], leader of the return from [[Bavel|Bāvèl]], has several children. Ḥănanyāh is the second one named, after [[Meshullam-fils-de-Zerubbavel|Məshullām]] (*1 Chronicles* 3:19). Yet it is through him that the list goes on. His sons are [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] and [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], and then come four other houses (*1 Chronicles* 3:21).
+[[Zerubbavel|Zəřubbāvèl]], leader of the return from [[Bavel|Bāvèl]], has several children. ḤănanYāh is the second one named, after [[Meshullam-fils-de-Zerubbavel|Məshullām]] (*1 Chronicles* 3:19). Yet it is through him that the list goes on. His sons are [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]] and [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], and then come four other houses (*1 Chronicles* 3:21).
 
-The last of these houses is that of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]. It leads, from father to son, to the very end of the chapter. Of his brothers, we have only the names.
+The last of these houses is that of [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]. It leads, from father to son, to the very end of the chapter. Of his brothers, we have only the names.
 
 ## See also
 
 House: [[Zerubbavel|Zəřubbāvèl]], the father.
 
-Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] and [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] and [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
-Children: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] and [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Children: [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] and [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## The same name
 
 Fifteen other people bear it.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh of Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh of the family of Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh of the family of Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, leader of the people under Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, companion of Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, son of Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, son of Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, son of Shāshāq]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, grandfather of Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trumpet player at the celebration]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, the kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, the perfumer]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař of the fortress]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh of Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh of Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh of the family of Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh of the family of YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, leader of the people under NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, companion of DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, son of Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, son of ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, son of Shāshāq]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, son of ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, grandfather of Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trumpet player at the celebration]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, the kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, the perfumer]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař of the fortress]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh of Shappīřāʾ]]
 
 ## How we know this
 
@@ -57,3 +57,5 @@ Fifteen other people bear it.
 — · חֲנַנְיָה
 
 Several people bear this name; the number 2608 belongs to all of them.
+
+Nature : personne

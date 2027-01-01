@@ -22,7 +22,7 @@ But some warriors in [[Dawid|Dāwid]]'s time are called “*the ʾĂḥōḥī*�
 
 The best known is [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], son of [[Dodo-pere-d-ʾElʿazar|Dōdō]], “*the ʾĂḥōḥī*” (*1 Chronicles* 11:12). He is one of [[Dawid|Dāwid]]'s first three **gibbōřīm**, his strongest fighters.
 
-One day, the [[Pelishtim|Pəlishtīm]] gather for war, and the men of [[Yisraʾel|Yisřāʾél]] draw back. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] stands up and strikes, until his hand is worn out. ==It stays stuck to the sword.== When the people come back behind him, there is nothing left to do but gather the plunder (*2 Samuel* 23:9-10).
+One day, the [[Pelishtim|Pəlishtīm]] gather for war, and the men of [[Yisraʾel|YisřāʾÉl]] draw back. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] stands up and strikes, until his hand is worn out. ==It stays stuck to the sword.== When the people come back behind him, there is nothing left to do but gather the plunder (*2 Samuel* 23:9-10).
 
 ## Two other warriors
 
@@ -34,7 +34,7 @@ One day, the [[Pelishtim|Pəlishtīm]] gather for war, and the men of [[Yisraʾe
 
 House: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the father.
 
-Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] and [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
+Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] and [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Brothers: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]
 ## Source
 
 265 · אֲחוֹחַ
+
+Nature : personne

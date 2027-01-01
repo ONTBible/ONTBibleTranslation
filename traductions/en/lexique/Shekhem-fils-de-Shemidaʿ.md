@@ -43,3 +43,5 @@ Two other people bear it.
 — · שֶׁכֶם
 
 Several people bear this name; the number 7928 belongs to all of them.
+
+Nature : personne

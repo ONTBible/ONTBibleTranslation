@@ -14,11 +14,11 @@
 
 Nādāv（ナーダーヴ）は[[Givʿon|Givʿōn]]（ギヴʿオーン）で、町を開いた人と[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）の家に育ちます。[[Binyamin|Binyāmin]]（ビンヤーミン）の一覧は、彼の名を二度挙げます。一度目は、兄弟の[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）の次に来ます（*歴代誌上* 8:30）。二度目は、二人の間にもう一つの名が入ります。[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）です（*歴代誌上* 9:36）。
 
-[[Nadav-fils-de-Yarovʿam|Yisřāʾél（イィㇲラーエーㇽ゚）の王の一人]]も、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）といいます。治めたのは二年だけです（*列王記上* 15:25）。
+[[Nadav-fils-de-Yarovʿam|YisřāʾÉl（イィㇲラーエーㇽ゚）の王の一人]]も、[[Nadav-fils-de-Yarovʿam|Nādāv]]（ナーダーヴ）といいます。治めたのは二年だけです（*列王記上* 15:25）。
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）。
 
 兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
@@ -41,3 +41,5 @@ Nādāv（ナーダーヴ）は[[Givʿon|Givʿōn]]（ギヴʿオーン）で、
 — · נָדָב
 
 この名を持つ人は何人もいます。5070番は、その全員に共通の番号です。
+
+Nature : personne

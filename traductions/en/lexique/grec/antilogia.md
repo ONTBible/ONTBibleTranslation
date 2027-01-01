@@ -10,7 +10,7 @@
 
 Two people disagree, and they say so out loud. The (*antilogia* / ἀντιλογία) runs from the objection to the quarrel.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 17 uses have been compared. Seven times, the Hebrew has (*řīv* / רִיב | *antilogia* / ἀντιλογία), the dispute, including the kind that is brought before judges. Six times, it has *məřīvāh*, from the same family. That is the name of the waters where [[Yisraʾel|Yisřāʾél]] quarreled with **YHWH** in the wilderness (*Numbers* 20:13).
+In the Septuagint, the Greek translation of the Hebrew Bible, 17 uses have been compared. Seven times, the Hebrew has (*řīv* / רִיב | *antilogia* / ἀντιλογία), the dispute, including the kind that is brought before judges. Six times, it has *məřīvāh*, from the same family. That is the name of the waters where [[Yisraʾel|YisřāʾÉl]] quarreled with **YHWH** in the wilderness (*Numbers* 20:13).
 
 The letter to the Hebrews knows about legal disputes: among human beings, the oath puts an end “*to every* antilogias” (*Hebrews* 6:16). “*Without any* antilogias” means “beyond dispute” (*Hebrews* 7:7). Further on, the word hardens: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] endured “*such* antilogian” from those who miss the mark (*Hebrews* 12:3).
 

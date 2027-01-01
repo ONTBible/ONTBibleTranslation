@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Sohn von Məshézavʾél
+# PəthaḥYāh, Sohn von MəshézavʾÉl
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) bedeutet „Yāh hat geöffnet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Die Stimme des Volkes beim König
 
-Nach der Rückkehr aus [[Bavel|Bāvèl]] gibt es in [[Yerushalayim|Yəřūshālayim]] keinen König mehr. Das Land gehorcht dem **mèlèkh** von [[Paras|Pāřas]], der sehr weit weg lebt. Pəthaḥyāh ist die Verbindung. Er ist „*zur Hand des **mèlèkh**, für jede Sache des Volkes*“ (*Nehemia* 11:24). „Zur Hand“ bedeutet im Hebräischen: an seiner Seite, in seinem Dienst. Der Text sagt nicht, ob er am Hof lebte oder in [[Yerushalayim|Yəřūshālayim]].
+Nach der Rückkehr aus [[Bavel|Bāvèl]] gibt es in [[Yerushalayim|Yəřūshālayim]] keinen König mehr. Das Land gehorcht dem **mèlèkh** von [[Paras|Pāřas]], der sehr weit weg lebt. PəthaḥYāh ist die Verbindung. Er ist „*zur Hand des **mèlèkh**, für jede Sache des Volkes*“ (*Nehemia* 11:24). „Zur Hand“ bedeutet im Hebräischen: an seiner Seite, in seinem Dienst. Der Text sagt nicht, ob er am Hof lebte oder in [[Yerushalayim|Yəřūshālayim]].
 
 Er ist aus dem Stamm [[Yehudah|Yəhūdāh]], über [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## Siehe auch
 
-Das Haus: [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél]], der Vater.
+Das Haus: [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī, verheiratet mit einer Fremden]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī, der zum Segnen aufruft]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén der neunzehnten Dienstabteilung]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī, verheiratet mit einer Fremden]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī, der zum Segnen aufruft]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén der neunzehnten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · פְּתַחְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6611 gehört ihnen allen.
+
+Nature : personne

@@ -29,3 +29,5 @@ The two women fear **ʾĔlohīm** more than him. They let the boys live.
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

@@ -20,7 +20,7 @@
 
 His house: [[ʿUllaʾ|ʿUllāʾ]] his father, perhaps [[Shuʿal|Shūʿāl]].
 
-Brothers: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]].
+Brothers: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ḥanniʾel-fils-de-Shu�
 ## Source
 
 7525 · רִצְיָא
+
+Nature : personne

@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · מִנְיָמִין
 
 Varias personas llevan este nombre; el número 4509 es el de todas ellas.
+
+Nature : personne

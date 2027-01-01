@@ -1,4 +1,4 @@
-# Hōshéaʿ, son of ʿĂzazyāhū
+# Hōshéaʿ, son of ʿĂzazYāhū
 
 ## Pronunciation
 
@@ -19,13 +19,13 @@ Hōshéaʿ leads the tribe of [[ʾEfrayim|ʾÈfřayim]] in [[Dawid|Dāwid]]'s ti
 
 ## See also
 
-House: [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū]], the father.
+House: [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū]], the father.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, leader of the people under Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, leader of the people under NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, son of ʾÉlāh]]
 - [[Hosheaʿ|Hōshéaʿ, son of Bəʾéřī]]
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · הוֹשֵׁעַ
 
 Several people bear this name; the number 1954 belongs to all of them.
+
+Nature : personne

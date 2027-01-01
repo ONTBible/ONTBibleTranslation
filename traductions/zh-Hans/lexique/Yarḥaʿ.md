@@ -16,7 +16,7 @@
 
 [[Sheshan|Shéshān]]（谢沙¯恩）是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人，有一个从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）来的仆人：Yařḥāʿ（雅尔海¯鄂）。他没有儿子可以继承家业。他就把女儿给了 Yařḥāʿ（雅尔海¯鄂）作 **ʾishshāh**（以什沙¯°），作妻子（*历代志上* 2:34-35）。
 
-==[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）民从前在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）作奴隶；在这里，是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）人给 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙作仆人。==他成了主人的女婿。生下的儿子 [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]]（亚特塔伊）写进了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的名单，从他往下，一连记了十三代。
+==[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）民从前在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）作奴隶；在这里，是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）人给 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙作仆人。==他成了主人的女婿。生下的儿子 [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]]（亚特塔伊）写进了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的名单，从他往下，一连记了十三代。
 
 ## 另见
 
@@ -33,3 +33,5 @@
 ## Source
 
 3398 · יַרְחָע
+
+Nature : personne

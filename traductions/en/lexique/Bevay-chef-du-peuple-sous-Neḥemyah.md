@@ -1,4 +1,4 @@
-# Bévay, leader of the people under Nəḥèmyāh
+# Bévay, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -21,7 +21,7 @@ The family [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] had returne
 Two other people bear it.
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay, ancestor of a family of the first return]]
-- [[Bevay-pere-de-Zekharyah|Bévay, father of Zəkhařyāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, father of ZəkhařYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · בֵּבַי
 
 Several people bear this name; the number 893 belongs to all of them.
+
+Nature : personne

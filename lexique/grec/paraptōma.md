@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, ne lui donne pas un 
 
 On peut être surpris par un *paraptōma*. [[Shaʾul-de-Tarsos|Shāʾūl]] demande alors de redresser la personne « *dans une* **řūaḥ** *de douceur* » (*Galates* 6:1). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lie deux gestes : « *si vous remettez aux hommes leurs* paraptōmata, *votre Père du* **shāmayim** *vous remettra aussi* » (*Matthieu* 6:14).
 
-Neuf des dix-neuf emplois sont dans la lettre aux Romains. À propos d'[[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] y demande : « *ont-ils trébuché pour tomber ? Certainement pas ! Mais par leur* paraptōmati, *la délivrance est aux* **gōyim** » (*Romains* 11:11).
+Neuf des dix-neuf emplois sont dans la lettre aux Romains. À propos d'[[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] y demande : « *ont-ils trébuché pour tomber ? Certainement pas ! Mais par leur* paraptōmati, *la délivrance est aux* **gōyim** » (*Romains* 11:11).
 
 ## D'où nous le savons
 

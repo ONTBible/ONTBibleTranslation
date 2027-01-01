@@ -32,3 +32,5 @@
 ## Source
 
 282 · אֲחִיהוּד
+
+Nature : personne

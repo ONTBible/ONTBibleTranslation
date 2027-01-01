@@ -15,7 +15,7 @@
 
 «*Los saluda Loukas, el médico, el amado*» (*Colosenses* 4:14). Es el único versículo que da su oficio. Un médico al lado de un hombre en la cárcel, eso cuenta. El texto no dice, sin embargo, que cuidara de [[Shaʾul-de-Tarsos|Shāʾūl]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de nombrar a sus únicos compañeros salidos de [[Yisraʾel|Yisřāʾél]], y Loukas no es uno de ellos. Por eso se piensa a menudo que venía de otro pueblo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de nombrar a sus únicos compañeros salidos de [[Yisraʾel|YisřāʾÉl]], y Loukas no es uno de ellos. Por eso se piensa a menudo que venía de otro pueblo.
 
 ## El último que queda
 
@@ -37,3 +37,5 @@ Desde hace muchísimo tiempo se atribuyen a Loukas dos libros: el que se llama *
 G3065 · Λουκᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λουκᾶς.
+
+Nature : personne

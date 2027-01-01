@@ -60,7 +60,7 @@ Den Ursprung: „*Ist nicht er dein Vater? Er hat dich gemacht*“ (Deuteronomiu
 
 ## Formes
 
-ʾav · ʾavi · ʾavot · ʾavotekha · ʾav hamon goyim
+ʾav · ʾavi · ʾav hamon goyim
 
 ## Source
 

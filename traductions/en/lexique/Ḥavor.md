@@ -14,7 +14,7 @@
 
 ## The river of the deported
 
-In year nine of [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], the king of [[ʾAssur|ʾAshshūř]] takes [[Shomron|Shoməřōn]]. He carries [[Yisraʾel|Yisřāʾél]] off far from home and settles it “*at [[Ḥalaḥ|Ḥălaḥ]], and on the Ḥāvōř, the river of [[Gozan|Gōzān]], and in the cities of [[Madai|Māday]]*” (*2 Kings* 17:6). The same sentence comes back in the next chapter (18:11).
+In year nine of [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], the king of [[ʾAssur|ʾAshshūř]] takes [[Shomron|Shoməřōn]]. He carries [[Yisraʾel|YisřāʾÉl]] off far from home and settles it “*at [[Ḥalaḥ|Ḥălaḥ]], and on the Ḥāvōř, the river of [[Gozan|Gōzān]], and in the cities of [[Madai|Māday]]*” (*2 Kings* 17:6). The same sentence comes back in the next chapter (18:11).
 
 Others were there already. An earlier king, [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], had taken the tribes from the other side of the [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] and half of [[Menashsheh|Mənashshèh]]. He had led them to the same river (*1 Chronicles* 5:26). ==They are there “*to this day*”==, says the book.
 
@@ -32,3 +32,5 @@ It is the Khabur. It rises in what is now Turkey, runs south through Syria and f
 ## Source
 
 2249 · חָבוֹר
+
+Nature : lieu

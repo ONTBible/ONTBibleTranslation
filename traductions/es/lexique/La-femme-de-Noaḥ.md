@@ -22,3 +22,5 @@ Cuando la tierra está seca, **ʾĔlohīm** dice que salgan. Esta vez, habla de 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

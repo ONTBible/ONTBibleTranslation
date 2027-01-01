@@ -12,7 +12,7 @@ Jemand hat die Kraft nicht, er schafft es nicht: Dafür haben die Griechen ein V
 
 Die erste richtet sich an Jünger, die gerade gescheitert sind. Mit einer **ʾĕmūnāh**, so groß wie ein Senfkorn, sagt ihnen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], „*wird euch nichts unmöglich sein*“ (*Matthäus* 17:20).
 
-Die andere sagt [[Gavriʾel|Gavřīʾél]] zu [[Miryam-mère-de-Yeshuaʿ|Miřyām]], als er ihr mitteilt, dass die alte [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] schwanger ist: „*Kein Wort, das von* **ʾĔlohīm** *kommt, wird unmöglich sein*“ (*Lukas* 1:37). Eine andere alte Frau hatte fast denselben Satz gehört. Über [[Sarah|Sāřāh]] fragt das Hebräische: „*Ist ein* **dāvāř** *zu erstaunlich für* **YHWH**?“ (*Genesis* 18:14). Der **dāvāř** ist das Wort und die Sache; auch das Griechische von *Lukas*, *rhēma*, kann beides meinen. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dort schon dieses Verb und dieses Wort *rhēma* gesetzt.
+Die andere sagt [[Gavriʾel|GavřīʾÉl]] zu [[Miryam-mère-de-Yeshuaʿ|Miřyām]], als er ihr mitteilt, dass die alte [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] schwanger ist: „*Kein Wort, das von* **ʾĔlohīm** *kommt, wird unmöglich sein*“ (*Lukas* 1:37). Eine andere alte Frau hatte fast denselben Satz gehört. Über [[Sarah|Sāřāh]] fragt das Hebräische: „*Ist ein* **dāvāř** *zu erstaunlich für* **YHWH**?“ (*Genesis* 18:14). Der **dāvāř** ist das Wort und die Sache; auch das Griechische von *Lukas*, *rhēma*, kann beides meinen. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dort schon dieses Verb und dieses Wort *rhēma* gesetzt.
 
 ## Woher wir das wissen
 

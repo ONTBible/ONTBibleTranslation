@@ -33,3 +33,5 @@
 ## Source
 
 6469 · פְּעֻלְּתַי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zəvadyāh, son of Yəřoḥām
+# ZəvadYāh, son of Yəřoḥām
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) means “Yāh has given”. *Yāh* is a short form of **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) means “Yāh has given”. *Yāh* is a short form of **YHWH**.
 
 ## The same meaning as Yōzāvād
 
-Zəvadyāh and [[Yozavad-de-Gederah|Yōzāvād]] are in the same troop. Their names are made of the same two pieces, the name of God and the verb *zāvad*, “to give a present”. One puts God at the end, the other at the beginning.
+ZəvadYāh and [[Yozavad-de-Gederah|Yōzāvād]] are in the same troop. Their names are made of the same two pieces, the name of God and the verb *zāvad*, “to give a present”. One puts God at the end, the other at the beginning.
 
-Zəvadyāh came to [[Tsiqlag|Tsīqəlag]] with his brother [[Yoʿeʾlah|Yōʿéʾlāh]]. They are sons of [[Yeroḥam-de-Gedor|Yəřoḥām]], “*from [[Gedor-ville-de-Yehudah|Gədōř]]*” (*1 Chronicles* 12:8 (12:7)). After him, the story changes place: it moves to the desert.
+ZəvadYāh came to [[Tsiqlag|Tsīqəlag]] with his brother [[Yoʿeʾlah|Yōʿéʾlāh]]. They are sons of [[Yeroḥam-de-Gedor|Yəřoḥām]], “*from [[Gedor-ville-de-Yehudah|Gədōř]]*” (*1 Chronicles* 12:8 (12:7)). After him, the story changes place: it moves to the desert.
 
 ## See also
 
@@ -28,11 +28,11 @@ Brother: [[Yoʿeʾlah|Yōʿéʾlāh]].
 
 Five other people bear it.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, son of ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, son of Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, son of Mīkhāʾél]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, son of ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén of the family of ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, son of ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, son of Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, son of MīkhāʾÉl]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, son of ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén of the family of ʾImméř]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Five other people bear it.
 — · זְבַדְיָה
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ## The casting of lots
 
-[[Yisraʾel|Yisřāʾél]] wants a **mèlèkh**. [[Shemuʾel|Shəmūʾél]] gathers the people at [[Mitspah|Mitspāh]] and draws lots. The tribe of [[Binyamin|Binyāmin]] is picked. In this tribe, it is “*the family of the Matřī*”. Then, in this family, [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qish|Qīsh]] (*1 Samuel* 10:21). They look for him: he has hidden among the baggage.
+[[Yisraʾel|YisřāʾÉl]] wants a **mèlèkh**. [[Shemuʾel|ShəmūʾÉl]] gathers the people at [[Mitspah|Mitspāh]] and draws lots. The tribe of [[Binyamin|Binyāmin]] is picked. In this tribe, it is “*the family of the Matřī*”. Then, in this family, [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qish|Qīsh]] (*1 Samuel* 10:21). They look for him: he has hidden among the baggage.
 
 So Matřī is the name of a family, probably that of an ancestor. It appears nowhere else, not even among the ancestors of [[Shaʾul-fils-de-Qish|Shāʾūl]] given a little earlier (*1 Samuel* 9:1).
 
@@ -25,3 +25,5 @@ So Matřī is the name of a family, probably that of an ancestor. It appears now
 ## Source
 
 4309 · מַטְרִי
+
+Nature : peuple

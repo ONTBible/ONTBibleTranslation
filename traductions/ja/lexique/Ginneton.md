@@ -16,13 +16,13 @@
 
 ## 一文字足りない
 
-Ginnəthōn（ギンネ˘ソ゚ーン）は**kohén**（コヘーン）、聖所で仕える人です。最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た**kohănīm**（コハ˘ニーㇺ）の長たちの一覧では、名はGinnəthōyと書かれています（*ネヘミヤ記* 12:4）。ほかの箇所では、どこでもGinnəthōn（ギンネ˘ソ゚ーン）です。彼は十一番目で、[[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]]（ʿイッドーʾ）と[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（ア˘ヴィッヤー）の間にいます。
+Ginnəthōn（ギンネ˘ソ゚ーン）は**kohén**（コヘーン）、聖所で仕える人です。最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た**kohănīm**（コハ˘ニーㇺ）の長たちの一覧では、名はGinnəthōyと書かれています（*ネヘミヤ記* 12:4）。ほかの箇所では、どこでもGinnəthōn（ギンネ˘ソ゚ーン）です。彼は十一番目で、[[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]]（ʿイッドーʾ）と[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]]（ア˘ヴィッヤー）の間にいます。
 
 次の世代になっても、家族はその名を保ち、[[Meshullam-de-la-famille-de-Ginneton|Məshullām]]（メ˘シュッラ゚ーㇺ）が率いています（*ネヘミヤ記* 12:16）。
 
-## Dāniyyéʾl（ダーニッイェーʾㇽ゚）、Bāřūkh（バールーッㇷ）とともに
+## DāniyyÉʾl（ダーニッイェーʾㇽ゚）、Bāřūkh（バールーッㇷ）とともに
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代、一人のGinnəthōn（ギンネ˘ソ゚ーン）が、書きしるされた民の誓約に印を押します。その節にあるのは三つの名だけです。[[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）、Ginnəthōn（ギンネ˘ソ゚ーン）、[[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh]]（バールーッㇷ；*ネヘミヤ記* 10:7 (10:6)）。帰還から二世代がたっています。最初の人の子孫かもしれず、先祖の名のもとにある家族全体かもしれません。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代、一人のGinnəthōn（ギンネ˘ソ゚ーン）が、書きしるされた民の誓約に印を押します。その節にあるのは三つの名だけです。[[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、Ginnəthōn（ギンネ˘ソ゚ーン）、[[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh]]（バールーッㇷ；*ネヘミヤ記* 10:7 (10:6)）。帰還から二世代がたっています。最初の人の子孫かもしれず、先祖の名のもとにある家族全体かもしれません。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@ Ginnəthōn（ギンネ˘ソ゚ーン）は**kohén**（コヘーン）、聖所
 ## Source
 
 1599 · גִּנְּתוֹן
+
+Nature : personne

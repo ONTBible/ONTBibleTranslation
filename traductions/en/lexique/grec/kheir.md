@@ -27,7 +27,7 @@ To act “by the hand” of someone is to act through him. **YHWH** had spoken �
 
 It can go with someone. People wonder what the child [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] will be, “*for the* kheir *of the Lord was with him*” (*Luke* 1:66). It can strike: “*the* kheir *of the Lord is upon you, and you will be blind*” (*Acts of the Apostles* 13:11), says [[Shaʾul-de-Tarsos|Shāʾūl]] to a man who is opposing him.
 
-It can be held out. [[Shaʾul-de-Tarsos|Shāʾūl]] takes up a saying of [[Yeshaʿyahu|Yəshaʿyāhū]] where the Hebrew does have *yād* (*Isaiah* 65:2): “*All day long I have held out my* kheiras *to a people that refuses and contradicts*” (*Romans* 10:21).
+It can be held out. [[Shaʾul-de-Tarsos|Shāʾūl]] takes up a saying of [[Yeshaʿyahu|YəshaʿYāhū]] where the Hebrew does have *yād* (*Isaiah* 65:2): “*All day long I have held out my* kheiras *to a people that refuses and contradicts*” (*Romans* 10:21).
 
 Last, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of his own and of the Father's, speaking of his sheep: “*no one will snatch them out of my* kheiros” (*John* 10:28).
 

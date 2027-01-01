@@ -20,11 +20,11 @@
 
 Kūshan est le **mèlèkh**, le roi, d'[[ʾAram-Naharayim|ʾĂřam Nahăřāyim]], « [[ʾAram|ʾĂřām]] des deux fleuves ». C'est le pays entre les grands fleuves, bien au septentrion de [[Kenaʿan|Kənaʿan]].
 
-[[Yisraʾel|Yisřāʾél]] s'est mis à servir d'autres dieux. **YHWH** le livre à ce roi, et le peuple le sert huit ans (*Juges* 3:8).
+[[Yisraʾel|YisřāʾÉl]] s'est mis à servir d'autres dieux. **YHWH** le livre à ce roi, et le peuple le sert huit ans (*Juges* 3:8).
 
 ## Huit ans, puis un homme se lève
 
-Le peuple crie vers **YHWH**. Un homme de [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], sort au combat, et Kūshan Řishʿāthayim est livré entre ses mains (*Juges* 3:10).
+Le peuple crie vers **YHWH**. Un homme de [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾÉl]], sort au combat, et Kūshan Řishʿāthayim est livré entre ses mains (*Juges* 3:10).
 
 Le récit est très court. Il ne dit pas où l'on s'est battu, ni ce que le roi est devenu. Mais il répète son nom entier quatre fois en trois versets, avec la « double méchanceté ».
 
@@ -37,3 +37,5 @@ Le récit est très court. Il ne dit pas où l'on s'est battu, ni ce que le roi 
 ## Source
 
 3573 · כּוּשַׁן רִשְׁעָתַיִם
+
+Nature : personne

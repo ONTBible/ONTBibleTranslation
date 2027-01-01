@@ -23,3 +23,5 @@
 ## Source
 
 1134 · בֶּן־חַיִל
+
+Nature : personne

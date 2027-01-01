@@ -50,3 +50,5 @@ Qayyāfāʾ
 G2533 · Καϊάφας
 
 Le nom ne nous vient que du grec, Καϊάφας, de Josèphe et de l'ossuaire. Il ne paraît dans aucun verset hébreu : aucune forme pointée ne peut être donnée sans l'inventer.
+
+Nature : personne

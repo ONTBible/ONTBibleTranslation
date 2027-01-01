@@ -11,7 +11,7 @@
 
 Allein reden genügt nicht, man muss mindestens zu zweit sein. (*Sullaleō* / συλλαλέω) besteht aus *sun*, „mit“, und *laleō*, „reden“. Man unterhält sich, man tauscht sich aus.
 
-Auf dem Berg sehen drei Jünger [[Mosheh|Moshèh]] und [[ʾEliyyahu|ʾÉliyyāhū]] „sullalountes *mit ihm*“, mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 17:3). Nur *Lukas* sagt, worüber sie sprechen: über seinen Weggang, den er in [[Yerushalayim|Yəřūshālayim]] vollenden sollte (*Lukas* 9:31).
+Auf dem Berg sehen drei Jünger [[Mosheh|Moshèh]] und [[ʾEliyyahu|ʾÉliYYāhū]] „sullalountes *mit ihm*“, mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 17:3). Nur *Lukas* sagt, worüber sie sprechen: über seinen Weggang, den er in [[Yerushalayim|Yəřūshālayim]] vollenden sollte (*Lukas* 9:31).
 
 In der Synagoge, nachdem ein *daimonion* ausgefahren ist, „sunelaloun“ die verblüfften Leute „*miteinander*“ (*Lukas* 4:36).
 

@@ -14,11 +14,11 @@
 
 ## Un père, ou une mère ?
 
-Le chef de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], « *fils de Maʿăkhāh* » (*1 Chroniques* 27:16). Dans cette liste, chaque chef est nommé avec son père. On pense donc que Maʿăkhāh est un homme. Mais plusieurs femmes s'appellent ainsi, dont une épouse de [[Dawid|Dāwid]], mère d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). Le verset ne donne aucun autre détail.
+Le chef de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]], « *fils de Maʿăkhāh* » (*1 Chroniques* 27:16). Dans cette liste, chaque chef est nommé avec son père. On pense donc que Maʿăkhāh est un homme. Mais plusieurs femmes s'appellent ainsi, dont une épouse de [[Dawid|Dāwid]], mère d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). Le verset ne donne aucun autre détail.
 
 ## Voir aussi
 
-Son fils : [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]].
+Son fils : [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]].
 
 ## Le même nom
 
@@ -28,7 +28,7 @@ Sept autres personnes le portent.
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh, enfant de Nāḥōř]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh, femme du père de Givʿōn]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh, fille de Talmay]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mère d'ʾĂviyyāh]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh, mère d'ʾĂviYYāh]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh, parent de Ḥānān]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh, ʾishshāh de Mākhīř]]
 
@@ -44,3 +44,5 @@ Sept autres personnes le portent.
 — · מַעֲכָה
 
 Plusieurs personnes portent ce nom ; le numéro 4601 est le leur à toutes.
+
+Nature : personne

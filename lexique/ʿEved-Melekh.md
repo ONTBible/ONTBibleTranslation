@@ -17,17 +17,17 @@
 
 ʿÈvèd Mèlèkh vient de [[Koush|Kūsh]], au midi de [[Mitsrayim|Mitsřayim]]. Il est *sāřīs*, un homme de confiance attaché à la maison du **mèlèkh** ; le mot désigne souvent un eunuque.
 
-Il apprend qu'on a jeté [[Yirmeyahu|Yiřməyāhū]] dans une citerne. Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] siège alors à la porte de [[Binyamin|Binyāmin]]. ʿÈvèd Mèlèkh sort du palais et va lui parler devant tous : ces hommes ont mal agi, et [[Yirmeyahu|Yiřməyāhū]] va mourir de faim là-dessous (*Jérémie* 38:9).
+Il apprend qu'on a jeté [[Yirmeyahu|YiřməYāhū]] dans une citerne. Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] siège alors à la porte de [[Binyamin|Binyāmin]]. ʿÈvèd Mèlèkh sort du palais et va lui parler devant tous : ces hommes ont mal agi, et [[Yirmeyahu|YiřməYāhū]] va mourir de faim là-dessous (*Jérémie* 38:9).
 
 ## Des chiffons sous les bras
 
 Le **mèlèkh** lui donne trente hommes. ʿÈvèd Mèlèkh passe d'abord dans une réserve du palais. Il y prend de vieux chiffons et des vêtements usés, et les fait descendre dans la citerne au bout de cordes.
 
-« *Mets donc ces vieux chiffons sous tes aisselles, par-dessous les cordes* » (*Jérémie* 38:12). ==Il a pensé que les cordes allaient lui couper la peau.== On tire, et [[Yirmeyahu|Yiřməyāhū]] remonte de la boue.
+« *Mets donc ces vieux chiffons sous tes aisselles, par-dessous les cordes* » (*Jérémie* 38:12). ==Il a pensé que les cordes allaient lui couper la peau.== On tire, et [[Yirmeyahu|YiřməYāhū]] remonte de la boue.
 
 ## Une promesse pour lui seul
 
-[[Yirmeyahu|Yiřməyāhū]] reçoit alors une parole pour cet homme. La ville va tomber, et ʿÈvèd Mèlèkh le verra. Mais il ne sera pas livré à ceux qu'il redoute, et il ne mourra pas par l'épée. « *Ta **nèfèsh** sera ton butin, parce que tu as eu confiance en moi* » (*Jérémie* 39:18). La **nèfèsh**, c'est la vie même : il la gardera.
+[[Yirmeyahu|YiřməYāhū]] reçoit alors une parole pour cet homme. La ville va tomber, et ʿÈvèd Mèlèkh le verra. Mais il ne sera pas livré à ceux qu'il redoute, et il ne mourra pas par l'épée. « *Ta **nèfèsh** sera ton butin, parce que tu as eu confiance en moi* » (*Jérémie* 39:18). La **nèfèsh**, c'est la vie même : il la gardera.
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Le **mèlèkh** lui donne trente hommes. ʿÈvèd Mèlèkh passe d'abord dans un
 ## Source
 
 5663 · עֶבֶד מֶלֶךְ
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zəkhařyāhū, fils de Məshèlèmyāhū
+# ZəkhařYāhū, fils de MəshèlèmYāhū
 
 ## Prononciation
 
@@ -12,40 +12,40 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». *Yāhū* est une forme courte de **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». *Yāhū* est une forme courte de **YHWH**.
 
 ## La porte du septentrion
 
-Zəkhařyāhū est le fils aîné de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chroniques* 26:2). Son poste est à l'entrée de la tente de la rencontre, là où l'on vient vers Dieu (*1 Chroniques* 9:21).
+ZəkhařYāhū est le fils aîné de [[Meshelemyahu|MəshèlèmYāhū]] (*1 Chroniques* 26:2). Son poste est à l'entrée de la tente de la rencontre, là où l'on vient vers Dieu (*1 Chroniques* 9:21).
 
 Au temps de [[Dawid|Dāwid]], on tire les portes au sort. Son père reçoit l'orient, lui le septentrion. Le texte ajoute un mot sur le fils, et sur lui seul : c'est un « *conseiller avisé* » (*1 Chroniques* 26:14). ==À cette porte, on trouvait donc quelqu'un à qui demander conseil.==
 
 ## Le même homme, avec une harpe ?
 
-[[Dawid|Dāwid]] fait monter le coffre de Dieu à [[Yerushalayim|Yəřūshālayim]]. Dans la fête, un Zəkhařyāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant le coffre, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
+[[Dawid|Dāwid]] fait monter le coffre de Dieu à [[Yerushalayim|Yəřūshālayim]]. Dans la fête, un ZəkhařYāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant le coffre, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
 
-Un Zəkhařyāhū souffle aussi dans une trompette ce jour-là, mais il est **kohén**, il sert au sanctuaire (*1 Chroniques* 15:24). C'est sans doute quelqu'un d'autre. Le nom était très courant. Et rien ne prouve que le portier et le musicien soient un seul homme.
+Un ZəkhařYāhū souffle aussi dans une trompette ce jour-là, mais il est **kohén**, il sert au sanctuaire (*1 Chroniques* 15:24). C'est sans doute quelqu'un d'autre. Le nom était très courant. Et rien ne prouve que le portier et le musicien soient un seul homme.
 
 ## Voir aussi
 
-Sa maison : [[Meshelemyahu|Məshèlèmyāhū]] son père.
+Sa maison : [[Meshelemyahu|MəshèlèmYāhū]] son père.
 
-Ses frères : [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Ses frères : [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] et [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Le même nom
 
 Dix autres personnes le portent.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, au temps de ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, chef du Temple sous Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant d'ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, fils de Bənāyāh]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, fils de Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, fils de Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, fils de Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, fils de Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, père de Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, au temps de ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, chef du Temple sous YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendant d'ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, fils de BənāYāh]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, fils de YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, fils de Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, fils de YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, fils de Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, père de Yiddō]]
 
 ## D'où nous le savons
 
@@ -59,3 +59,5 @@ Dix autres personnes le portent.
 — · זְכַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

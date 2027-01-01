@@ -1,4 +1,4 @@
-# Zakkūř, hijo de Ḥammūʾél
+# Zakkūř, hijo de ḤammūʾÉl
 
 ## Pronunciación
 
@@ -12,13 +12,13 @@
 
 (*Zakkūř* / זַכּוּר). El nombre viene del verbo *zākhař*, acordarse.
 
-## Entre Ḥammūʾél y Shimʿī
+## Entre ḤammūʾÉl y Shimʿī
 
-Zakkūř pertenece a la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], instalada en el extremo mediodía del país. Es el hijo de [[Ḥammuʾel|Ḥammūʾél]] y el padre de [[Shimʿi-fils-de-Zakkur|Shimʿī]], el hombre de los dieciséis hijos y las seis hijas (*1 Crónicas* 4:26-27). La lista solo nombra a un hijo suyo. Pero habla de los «*hermanos*» de [[Shimʿi-fils-de-Zakkur|Shimʿī]]. Si la palabra se toma en sentido estricto, Zakkūř tenía, pues, otros hijos.
+Zakkūř pertenece a la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], instalada en el extremo mediodía del país. Es el hijo de [[Ḥammuʾel|ḤammūʾÉl]] y el padre de [[Shimʿi-fils-de-Zakkur|Shimʿī]], el hombre de los dieciséis hijos y las seis hijas (*1 Crónicas* 4:26-27). La lista solo nombra a un hijo suyo. Pero habla de los «*hermanos*» de [[Shimʿi-fils-de-Zakkur|Shimʿī]]. Si la palabra se toma en sentido estricto, Zakkūř tenía, pues, otros hijos.
 
 ## Ver también
 
-Su casa: [[Ḥammuʾel|Ḥammūʾél]], su padre.
+Su casa: [[Ḥammuʾel|ḤammūʾÉl]], su padre.
 
 Su hijo: [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
@@ -30,8 +30,8 @@ Otras siete personas lo llevan.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī que sella el compromiso]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, hijo de ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, hijo de ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de Yaʿăziyyāhū]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, hijo de YaʿăziYYāhū]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, padre de Shammūaʿ]]
 
 ## Cómo lo sabemos
@@ -46,3 +46,5 @@ Otras siete personas lo llevan.
 — · זַכּוּר
 
 Varias personas llevan este nombre; el número 2139 es el de todas ellas.
+
+Nature : personne

@@ -37,3 +37,5 @@ Four other people bear it.
 — · אֵלָה
 
 Several people bear this name; the number 425 belongs to all of them.
+
+Nature : personne

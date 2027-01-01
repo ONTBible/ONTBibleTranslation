@@ -22,7 +22,7 @@ El país está arrasado, y la gente huye hacia [[Tsoʿar|Tsoʿař]]. «*En el ca
 
 ## El rey que la recupera
 
-[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Moʾav|Mōʾāv]], hizo grabar sus victorias en una piedra, en tiempos de los reyes de [[Yisraʾel|Yisřāʾél]]. Al final del texto, su dios [[Kemosh|Kəmōsh]] le dice que baje a combatir contra una ciudad de nombre casi igual. Probablemente es esta.
+[[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Moʾav|Mōʾāv]], hizo grabar sus victorias en una piedra, en tiempos de los reyes de [[Yisraʾel|YisřāʾÉl]]. Al final del texto, su dios [[Kemosh|Kəmōsh]] le dice que baje a combatir contra una ciudad de nombre casi igual. Probablemente es esta.
 
 No se sabe dónde estaba. Se la busca en el mediodía de [[Moʾav|Mōʾāv]], por la zona de Kerak.
 
@@ -40,3 +40,5 @@ Un hombre al que a veces se hace venir de aquí: [[Sanvallat]], «el [[Ḥoroni|
 ## Source
 
 2773 · חוֹרֹנַיִם
+
+Nature : lieu

@@ -27,7 +27,7 @@ Luego dice lo que será ese hermano: «*él será para ti una boca, y tú serás
 
 ## El que se mantiene en medio
 
-Llega a ser el primer **kohén** del linaje (*Éxodo* 28-29; *Levítico* 8-9). Sobre sus hombros, dos piedras grabadas con los nombres de los hijos de [[Yisřāʾél]]. Sobre el pectoral del **mishpāt**, los mismos nombres, y el texto precisa dónde reposan: ==sobre su **lév**==, cuando entra en el **qodèsh** (*Éxodo* 28:12, 29). Sobre su frente, una lámina de oro grabada: «**qodèsh** *para* **YHWH**».
+Llega a ser el primer **kohén** del linaje (*Éxodo* 28-29; *Levítico* 8-9). Sobre sus hombros, dos piedras grabadas con los nombres de los hijos de [[YisřāʾÉl]]. Sobre el pectoral del **mishpāt**, los mismos nombres, y el texto precisa dónde reposan: ==sobre su **lév**==, cuando entra en el **qodèsh** (*Éxodo* 28:12, 29). Sobre su frente, una lámina de oro grabada: «**qodèsh** *para* **YHWH**».
 
 No lleva, pues, solamente gestos. ==Lleva nombres== ante aquel que los ha dado.
 
@@ -37,7 +37,7 @@ Al día siguiente de la rebelión de [[Qořaḥ]], el pueblo murmura, y la plaga
 
 ## Lo que el corpus no oculta
 
-El mismo hombre hace el becerro de oro. Toma el oro de los pendientes, lo modela con el buril, y se proclama: «*estos son tus **ʾĕlohīm**, [[Yisraʾel|Yisřāʾél]]*». Construye un altar ante el becerro, y llama: «*fiesta para **YHWH**, mañana*» (*Éxodo* 32:4-5). ==Pone el **Shém** de **YHWH** sobre lo que acaba de fundir.==
+El mismo hombre hace el becerro de oro. Toma el oro de los pendientes, lo modela con el buril, y se proclama: «*estos son tus **ʾĕlohīm**, [[Yisraʾel|YisřāʾÉl]]*». Construye un altar ante el becerro, y llama: «*fiesta para **YHWH**, mañana*» (*Éxodo* 32:4-5). ==Pone el **Shém** de **YHWH** sobre lo que acaba de fundir.==
 
 Luego se defiende ante su hermano: «*lo eché al fuego, y salió de ahí este becerro*» (*Éxodo* 32:24). El texto transmite la frase y no la comenta.
 
@@ -51,9 +51,9 @@ Habla con [[Miryam-sœur-de-Mosheh|Miřyām]] contra [[Mosheh|Moshèh]] (*Númer
 
 Su muerte ocurre en una montaña, [[Hor-ha-Har|Hoř hā-Hāř]]. [[Mosheh|Moshèh]] le quita las vestiduras y se las pone a [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], su hijo. ʾAhăřon muere allí, en la cumbre, y [[Mosheh|Moshèh]] vuelve a bajar con [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] (*Números* 20:28).
 
-==La vestidura baja, el hombre se queda arriba.== El cargo no muere con el que lo llevaba. Y el versículo siguiente dice lo que dejaba: «*toda la casa de [[Yisraʾel|Yisřāʾél]] lo lloró treinta días*» (*Números* 20:29).
+==La vestidura baja, el hombre se queda arriba.== El cargo no muere con el que lo llevaba. Y el versículo siguiente dice lo que dejaba: «*toda la casa de [[Yisraʾel|YisřāʾÉl]] lo lloró treinta días*» (*Números* 20:29).
 
-Deja también una palabra, la que él y sus hijos pronuncian sobre el pueblo (*Números* 6:22-27). Termina así: «*pondrán mi* **Shém** *sobre los hijos de [[Yisraʾel|Yisřāʾél]], y yo los dotaré*».
+Deja también una palabra, la que él y sus hijos pronuncian sobre el pueblo (*Números* 6:22-27). Termina así: «*pondrán mi* **Shém** *sobre los hijos de [[Yisraʾel|YisřāʾÉl]], y yo los dotaré*».
 
 ## En la Bəřīth Ḥădāshāh
 
@@ -87,3 +87,5 @@ Su tribu: [[Léwī]]. El otro **kohén**: [[Malkī-Tsèdèq]].
 
 175 · אַהֲרֹן
 G2 · Ἀαρών
+
+Nature : personne

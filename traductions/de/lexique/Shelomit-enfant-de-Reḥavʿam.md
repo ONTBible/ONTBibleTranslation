@@ -20,7 +20,7 @@ Shəlomīth ist das letzte der vier Kinder von [[Maʿakhah-mere-d-ʾAviyyah|Maʿ
 
 Die Eltern: [[Reḥavʿam|Řəḥavʿām]], der Vater, und [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], die Mutter.
 
-Die Brüder: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] und [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]].
+Die Brüder: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] und [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]].
 
 ## Derselbe Name
 
@@ -29,7 +29,7 @@ Vier weitere Personen tragen ihn.
 - [[Shelomit-fille-de-Divri|Shəlomīth, Tochter von Divřī]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, Tochter von Zəřubbāvèl]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth, Sohn von Yitshāř]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, Sohn von Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, Sohn von YōsifYāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁלֹמִית
 
 Mehrere Personen tragen diesen Namen; die Nummer 8019 gehört ihnen allen.
+
+Nature : personne

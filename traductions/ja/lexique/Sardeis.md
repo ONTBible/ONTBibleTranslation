@@ -46,3 +46,5 @@ Sardeisは、[[Asia]]（アスィア′）の内陸、今のトルコにある�
 ## Source
 
 G4554 · Σάρδεις
+
+Nature : lieu

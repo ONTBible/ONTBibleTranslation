@@ -25,3 +25,5 @@ Da stützt er sich auf [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], er und sein ganzes Ha
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

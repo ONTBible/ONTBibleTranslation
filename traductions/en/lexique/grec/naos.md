@@ -10,7 +10,7 @@
 
 ### The house inside the enclosure
 
-The temple of [[Yerushalayim|Yəřūshālayim]] had courtyards where the crowd moved about: that whole complex is the *hieron*. In the middle stood the building itself, the (*naos* / ναός). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] goes in there to burn the incense. Outside, “*the people were waiting* […] *and they wondered that he was taking so long in the* naō” (*Luke* 1:21).
+The temple of [[Yerushalayim|Yəřūshālayim]] had courtyards where the crowd moved about: that whole complex is the *hieron*. In the middle stood the building itself, the (*naos* / ναός). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] goes in there to burn the incense. Outside, “*the people were waiting* […] *and they wondered that he was taking so long in the* naō” (*Luke* 1:21).
 
 English says “temple” in both cases. *Naos* is usually connected with *naiō*, “to dwell”: it would be the god's home. Among the Greeks, that is where his image stands. The thing can be tiny. In [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes silver *naous* of [[Artemis|Artémis]] (*Acts of the Apostles* 19:24).
 

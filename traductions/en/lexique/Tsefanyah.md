@@ -1,4 +1,4 @@
-# Tsəfanyāh, son of Kūshī
+# TsəfanYāh, son of Kūshī
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) and *Yāh*. *Tsāfan* is ==to hide what you want to keep==, to put it in a safe place. The mother of [[Moshèh]] *tsāfan* her son for three months to save him from death (*Exodus* 2:2). And the psalm says: “*in my* **lév** *I have put your word in a safe place*” (*Psalms* 119:11). So the name says ==**YHWH** has put in a safe place==.
+(*TsəfanYāh* / צְפַנְיָה) — *tsāfan* (צָפַן) and *Yāh*. *Tsāfan* is ==to hide what you want to keep==, to put it in a safe place. The mother of [[Moshèh]] *tsāfan* her son for three months to save him from death (*Exodus* 2:2). And the psalm says: “*in my* **lév** *I have put your word in a safe place*” (*Psalms* 119:11). So the name says ==**YHWH** has put in a safe place==.
 
 The dictionaries place under the same root *tsāfōn*, the north, perhaps ==the hidden side==, the dark side. The same name has been found on ancient Hebrew seals, and Phoenician has one just like it, with [[Baʿal]] in place of *Yāh*: “[[Baʿal]] has put in a safe place”.
 
 ## What the corpus does with it
 
-He speaks ==in the time of king [[Yoʾshiyyāhū]]==, and of all the **nəvīʾīm** who have a book, he is the one whose first verse gives ==the longest genealogy== — four generations: son of [[Kushi-fils-de-Gedalyah|Kūshī]], son of [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], son of [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], son of [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Zephaniah* 1:1). This last name is that of a king. ==The text does not say that it is he.== That the genealogy goes back so far suggests it, for the others stop at the father, or at the grandfather. Against it, there is a silence: the same verse writes “*king of [[Yehudah|Yəhūdāh]]*” for [[Yoʾshiyyāhū]], and nothing for [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]].
+He speaks ==in the time of king [[YoʾshiYYāhū]]==, and of all the **nəvīʾīm** who have a book, he is the one whose first verse gives ==the longest genealogy== — four generations: son of [[Kushi-fils-de-Gedalyah|Kūshī]], son of [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], son of [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]], son of [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] (*Zephaniah* 1:1). This last name is that of a king. ==The text does not say that it is he.== That the genealogy goes back so far suggests it, for the others stop at the father, or at the grandfather. Against it, there is a silence: the same verse writes “*king of [[Yehudah|Yəhūdāh]]*” for [[YoʾshiYYāhū]], and nothing for [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]].
 
 ### The day of YHWH
 
@@ -39,15 +39,15 @@ The book ends with **YHWH** singing. “**YHWH** *your* **ʾĔlohīm** *is in th
 
 ## Another man of this name
 
-[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] son of [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], ==the second **kohén**== under king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. It is through him that the king questions [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 21:1; 37:3), and it is he who reads to [[Yirmeyahu|Yiřməyāhū]] the letter written against him from [[Bāvèl]] (*Jeremiah* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] has him put to death at [[Rivlah|Řivlāh]], after the fall (*Jeremiah* 52:24-27). ==Another man, under the last king of [[Yerushalayim|Yəřūshālayim]].==
+[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]] son of [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh]], ==the second **kohén**== under king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. It is through him that the king questions [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 21:1; 37:3), and it is he who reads to [[Yirmeyahu|YiřməYāhū]] the letter written against him from [[Bāvèl]] (*Jeremiah* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] has him put to death at [[Rivlah|Řivlāh]], after the fall (*Jeremiah* 52:24-27). ==Another man, under the last king of [[Yerushalayim|Yəřūshālayim]].==
 
 ## The book that bears this name
 
-*Tsəfanyāh*, in the **Nəvīʾīm**, among the Twelve.
+*TsəfanYāh*, in the **Nəvīʾīm**, among the Twelve.
 
 ## See also
 
-The king of his time: [[Yoʾshiyyāhū]].
+The king of his time: [[YoʾshiYYāhū]].
 
 What he announces to those who are bent down: **ʿănāwāh**, **ʿānāw**, **ʿānī**, and the **séthèř**.
 
@@ -57,12 +57,12 @@ What he reverses: [[Bāvèl]] and its *sāfāh*.
 
 Two other people bear it.
 
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh, son of Maʿăséyāh]]
-- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh, father of Yoʾshiyyāh]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh, son of MaʿăséYāh]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh, father of YoʾshiYYāh]]
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it ten times: once for the **nāvīʾ**, and mostly for the **kohén** of the time of Yiřməyāhū. The first verses of the other books of the **nəvīʾīm** were compared in it.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it ten times: once for the **nāvīʾ**, and mostly for the **kohén** of the time of YiřməYāhū. The first verses of the other books of the **nəvīʾīm** were compared in it.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under צְפַנְיָה: “**YHWH** has put in store”, the Hebrew seals and the Phoenician name. Under the root צפן: to hide, to put in store, and *tsāfōn*, the north.
 
 ## Formes
@@ -74,3 +74,5 @@ Tsefanyahu
 — · צְפַנְיָה
 
 Several people bear this name; the number 6846 belongs to all of them.
+
+Nature : personne

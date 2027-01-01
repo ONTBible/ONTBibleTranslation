@@ -18,7 +18,7 @@ Zīzāʾ（济¯扎¯′）是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛�
 
 父母：父亲 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），母亲 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛亚˘桦¯°）。
 
-兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思）。
+兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（阿˘维伊雅¯°）、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]（耶伍¯什）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思）。
 
 ## 同名的人
 
@@ -38,3 +38,5 @@ Zīzāʾ（济¯扎¯′）是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]（玛�
 — · זִיזָא
 
 叫这个名字的不止一个人；编号 2124 是他们共用的。
+
+Nature : personne

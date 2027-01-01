@@ -1,4 +1,4 @@
-# Kənaʿănāh, père de Tsidqiyyāhū
+# Kənaʿănāh, père de TsidqiYYāhū
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 ## Des cornes de fer
 
-On ne connaît Kənaʿănāh que par son fils, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. Celui-ci fait partie des quatre cents **nəvīʾīm** réunis devant [[ʾAḥʾav|ʾAḥʾāv]], à la porte de [[Shomron|Shoməřōn]]. Il s'est fabriqué des cornes de fer. Il promet au **mèlèkh** qu'il frappera [[ʾAram|ʾĂřām]] avec elles, comme un taureau, jusqu'à en finir (*1 Rois* 22:11).
+On ne connaît Kənaʿănāh que par son fils, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]]. Celui-ci fait partie des quatre cents **nəvīʾīm** réunis devant [[ʾAḥʾav|ʾAḥʾāv]], à la porte de [[Shomron|Shoməřōn]]. Il s'est fabriqué des cornes de fer. Il promet au **mèlèkh** qu'il frappera [[ʾAram|ʾĂřām]] avec elles, comme un taureau, jusqu'à en finir (*1 Rois* 22:11).
 
 ## Une gifle
 
@@ -24,7 +24,7 @@ Le fils de Kənaʿănāh s'approche alors et le frappe sur la joue. Il lui deman
 
 ## Voir aussi
 
-Son fils : [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+Son fils : [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]].
 
 ## Le même nom
 
@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · כְּנַעֲנָה
 
 Plusieurs personnes portent ce nom ; le numéro 3668 est le leur à toutes.
+
+Nature : personne

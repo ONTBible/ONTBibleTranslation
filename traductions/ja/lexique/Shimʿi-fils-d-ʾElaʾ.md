@@ -14,7 +14,7 @@
 
 ## 正しい側についた人
 
-[[Dawid|Dāwid]]（ダーウィㇳ゙）が死ぬ前に、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（ア˘ドニッヤーフー）が自分は王だと名のったとき、彼につかなかった人々の中にShimʿī（シㇺʿイー）がいます（*列王記上* 1:8）。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）が死ぬ前に、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（ア˘ドニッヤーフー）が自分は王だと名のったとき、彼につかなかった人々の中にShimʿī（シㇺʿイー）がいます（*列王記上* 1:8）。
 
 [[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）のもとでは、十二人の管理人が、一人が年に一か月ずつ、王の家を養います。[[Binyamin|Binyāmin]]（ビンヤーミン）の管理人は「[[ʾElaʾ|ʾÉlāʾ]]（エーラ゚ーʾ）*の子Shimʿī*（シㇺʿイー）」です（*列王記上* 4:18）。同じ人が、忠実さに報いられたのかもしれません。一つ目の節は、彼の父の名を記していません。
 
@@ -39,9 +39,9 @@
 - [[Shimʿi-fils-de-Gog|Shimʿī（シㇺʿイー）、Gōg（ゴーㇰ゙）の息子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（シㇺʿイー）、Iōsēkh（イオーセーッㇸ′）の息子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（シㇺʿイー）、Livnī（リ゚ヴニー）の息子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、Pədāyāh（ペ˘ダーヤー）の息子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（シㇺʿイー）、PədāYāh（ペ˘ダーヤー）の息子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（シㇺʿイー）、Zakkūř（ザックーㇽ）の息子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（シㇺʿイー）、Dāwid（ダーウィㇳ゙）のぶどう畑の番人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（シㇺʿイー）、Mořdŏkhay（モㇽド˘ッハィ）の祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（シㇺʿイー）、Yāqīm（ヤーʿキーㇺ）の父]]
@@ -58,3 +58,5 @@
 — · שִׁמְעִי
 
 この名を持つ人は何人もいます。8096番は、その全員に共通の番号です。
+
+Nature : personne

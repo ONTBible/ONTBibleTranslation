@@ -14,7 +14,7 @@ Lo que se ve puede estar ante los ojos de todos, o solo ante los ojos de aquel a
 
 El aspecto: el que está sentado en el trono es «*semejante, de* horasei, *a una piedra de jaspe y de cornalina*» (*Apocalipsis* 4:3).
 
-La visión: «*sus jóvenes verán* horaseis» (*Hechos de los Apóstoles* 2:17). [[Kefaʾ|Kéfāʾ]] cita ahí a [[Yoʾel|Yōʾél]].
+La visión: «*sus jóvenes verán* horaseis» (*Hechos de los Apóstoles* 2:17). [[Kefaʾ|Kéfāʾ]] cita ahí a [[Yoʾel|YōʾÉl]].
 
 La Septuaginta, la traducción griega de la Biblia hebrea, reparte la palabra del mismo modo. De 40 usos comparados, 13 traducen (*ḥāzōn* / חָזוֹן | *horasis* / ὅρασις), la visión, y 12 traducen *mařʾèh* (מַרְאֶה), la apariencia. ==Dos palabras hebreas se encuentran en una sola palabra griega.==
 

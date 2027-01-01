@@ -16,9 +16,9 @@ Yōvāv ist der zweite **mèlèkh**, der zweite König von [[ʾEdom|ʾĔdōm]]. 
 
 Er ist „*Sohn von [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], aus [[Botsrah|Botsřāh]]*“. Diese Stadt wird einer der großen Plätze des Landes bleiben. Als [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] das Feuer über [[ʾEdom|ʾĔdōm]] ankündigt, nennt er gerade sie: Das Feuer wird „*die Paläste von [[Botsrah|Botsřāh]]*“ fressen (*Amos* 1:12).
 
-## Ein Enkel von Řəʿūʾél?
+## Ein Enkel von ŘəʿūʾÉl?
 
-Etwas weiter oben im selben Kapitel ist ein [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] Sohn von [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] und Enkel von [[ʿEsaw|ʿÉsāw]]. Er ist Sippenoberhaupt. Wenn er der Vater von Yōvāv ist, gehört dieser König zur engsten Familie von [[ʿEsaw|ʿÉsāw]]. Der Text stellt die Verbindung nicht her, und der Name ist recht verbreitet.
+Etwas weiter oben im selben Kapitel ist ein [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] Sohn von [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] und Enkel von [[ʿEsaw|ʿÉsāw]]. Er ist Sippenoberhaupt. Wenn er der Vater von Yōvāv ist, gehört dieser König zur engsten Familie von [[ʿEsaw|ʿÉsāw]]. Der Text stellt die Verbindung nicht her, und der Name ist recht verbreitet.
 
 ## Nach ihm
 
@@ -49,3 +49,5 @@ Vier weitere Personen tragen ihn.
 — · יוֹבָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3103 gehört ihnen allen.
+
+Nature : personne

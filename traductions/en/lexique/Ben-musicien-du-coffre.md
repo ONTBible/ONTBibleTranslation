@@ -12,7 +12,7 @@
 
 ## A man, or one word too many?
 
-To accompany the ark of **YHWH**, the [[Lewi|Ləwiyyim]] choose musicians. Bén is named right after [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] (*1 Chronicles* 15:18). But “son” usually calls for the name of a father, and here nothing follows. Two verses later, the same musicians come back with their instruments, and Bén is no longer among them (*1 Chronicles* 15:20-21). ==The text may have lost a name: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], son of someone.== In that case, Bén would not be a person.
+To accompany the ark of **YHWH**, the [[Lewi|Ləwiyyim]] choose musicians. Bén is named right after [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]] (*1 Chronicles* 15:18). But “son” usually calls for the name of a father, and here nothing follows. Two verses later, the same musicians come back with their instruments, and Bén is no longer among them (*1 Chronicles* 15:20-21). ==The text may have lost a name: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], son of someone.== In that case, Bén would not be a person.
 
 ## How we know this
 
@@ -23,3 +23,5 @@ To accompany the ark of **YHWH**, the [[Lewi|Ləwiyyim]] choose musicians. Bén 
 ## Source
 
 1122 · בֵּן
+
+Nature : personne

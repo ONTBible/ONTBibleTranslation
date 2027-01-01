@@ -31,3 +31,5 @@ Otra lista de los **gibbōřīm** pone en ese lugar «*Məvunnay el [[Ḥushah|�
 ## Source
 
 5444 · סִבְּכַי
+
+Nature : personne

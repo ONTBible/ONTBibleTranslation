@@ -31,3 +31,5 @@
 ## Source
 
 2375 · חֲזוֹ
+
+Nature : personne

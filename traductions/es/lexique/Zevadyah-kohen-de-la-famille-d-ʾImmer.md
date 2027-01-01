@@ -1,4 +1,4 @@
-# Zəvadyāh, kohén de la familia de ʾImméř
+# ZəvadYāh, kohén de la familia de ʾImméř
 
 ## Pronunciación
 
@@ -10,23 +10,23 @@
 
 ## El **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha hecho un regalo». Yāh es una forma corta de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) significa «Yāh ha hecho un regalo». Yāh es una forma corta de **YHWH**.
 
 ## La línea más corta
 
-Entre los **kohănīm**, la lista de los hombres casados con extranjeras va familia por familia. La de [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] cabe en una línea. Solo lleva dos nombres, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] y Zəvadyāh (*Esdras* 10:20).
+Entre los **kohănīm**, la lista de los hombres casados con extranjeras va familia por familia. La de [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] cabe en una línea. Solo lleva dos nombres, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] y ZəvadYāh (*Esdras* 10:20).
 
-Zəvadyāh no es el [[Zevadyah-fils-de-Mikhaʾel|jefe]] del mismo nombre que volvió de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Aquel pertenece a otra familia, que no es una familia de **kohănīm**.
+ZəvadYāh no es el [[Zevadyah-fils-de-Mikhaʾel|jefe]] del mismo nombre que volvió de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Aquel pertenece a otra familia, que no es una familia de **kohănīm**.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, hijo de ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, hijo de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, hijo de Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, hijo de Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, hijo de ʿĂsāhʾél]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, hijo de ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, hijo de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, hijo de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, hijo de Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, hijo de ʿĂsāhʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras cinco personas lo llevan.
 — · זְבַדְיָה
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

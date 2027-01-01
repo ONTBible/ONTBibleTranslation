@@ -1,4 +1,4 @@
-# Shəfatyāhū, son of Yəhōshāfāt
+# ShəfatYāhū, son of Yəhōshāfāt
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) means “**YHWH** has judged”, in the sense that he gives someone justice.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) means “**YHWH** has judged”, in the sense that he gives someone justice.
 
 ## The last one named
 
-Shəfatyāhū ends the list of the six brothers of [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chronicles* 21:2). Their father, [[Yehoshafat|Yəhōshāfāt]], had planned a share for each: the kingdom for the eldest, riches and fortified cities for the younger ones.
+ShəfatYāhū ends the list of the six brothers of [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chronicles* 21:2). Their father, [[Yehoshafat|Yəhōshāfāt]], had planned a share for each: the kingdom for the eldest, riches and fortified cities for the younger ones.
 
 This division does not protect them. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] has them all killed, once his power is secure (*2 Chronicles* 21:4). He reigns only eight years, and he dies of a disease of the bowels (*2 Chronicles* 21:18-20).
 
@@ -23,14 +23,14 @@ This division does not protect them. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] ha
 
 House: [[Yehoshafat|Yəhōshāfāt]], the father.
 
-Brothers: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]], [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]], [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]] and [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél]].
+Brothers: [[Yoram-fils-de-Yehoshafat|Yəhōřām]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]], [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]], [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]], [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]] and [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū, archer of Binyāmin]]
-- [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū, son of Maʿăkhāh]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū, archer of Binyāmin]]
+- [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū, son of Maʿăkhāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · שְׁפַטְיָהוּ
 
 Several people bear this name; the number 8203 belongs to all of them.
+
+Nature : personne

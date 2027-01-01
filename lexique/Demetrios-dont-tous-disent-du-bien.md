@@ -13,7 +13,7 @@
 
 ## Trois témoignages
 
-Un ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] et lui conseille de prendre exemple sur ce qui est **tōv**. Il nomme aussitôt Dēmētrios : « *Tous lui rendent témoignage, et la vérité elle-même ; et nous aussi* » (*3 Jean* 1:12).
+[[L-ancien-qui-ecrit-a-Gaios|Un ancien]] écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] et lui conseille de prendre exemple sur ce qui est **tōv**. Il nomme aussitôt Dēmētrios : « *Tous lui rendent témoignage, et la vérité elle-même ; et nous aussi* » (*3 Jean* 1:12).
 
 Il est peut-être le porteur de la lettre. Ces mots serviraient alors à le recommander, pour qu'on lui ouvre la porte. Ce n'est pas écrit. Un autre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], fabricant d'objets en argent à [[Efesos]], soulève la ville contre [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 19:24). Rien ne dit qu'il s'agit du même homme.
 
@@ -34,3 +34,5 @@ Une autre personne le porte.
 G1216 · Δημήτριος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Δημήτριος.
+
+Nature : personne

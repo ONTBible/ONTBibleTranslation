@@ -50,3 +50,5 @@ The scene where he appears: the quarrel between the shepherds of [[ʾAvřām]] a
 6522 · פְּרִזִּי
 
 In the Hebrew text, this name always has the article, “the”: הַפְּרִזִּי, in *Genesis* 13:7 for example. The form without the article, given here, is the one in the dictionary. No verse writes it that way.
+
+Nature : peuple

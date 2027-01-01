@@ -40,3 +40,5 @@
 ## Source
 
 31 · אֲבִיהוּד
+
+Nature : personne

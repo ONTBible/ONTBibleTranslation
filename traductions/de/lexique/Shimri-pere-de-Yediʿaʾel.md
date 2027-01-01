@@ -1,4 +1,4 @@
-# Shimřī, Vater von Yədīʿăʾél
+# Shimřī, Vater von YədīʿăʾÉl
 
 ## Aussprache
 
@@ -14,20 +14,20 @@
 
 ## Zwei Söhne im Krieg
 
-Shimřī hat zwei Söhne fortziehen sehen, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] und [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Beide werden zu den starken Männern von [[Dawid|Dāwid]] gezählt (*1. Chronik* 11:45).
+Shimřī hat zwei Söhne fortziehen sehen, [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] und [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Beide werden zu den starken Männern von [[Dawid|Dāwid]] gezählt (*1. Chronik* 11:45).
 
 Von ihm selbst erfährt man nur den Namen und vielleicht die Herkunft: Die Familie ist „Tītsī“, ein Wort, das niemand mehr erklären kann. Auch ein Torhüter des Heiligtums heißt [[Shimri-fils-de-Ḥosah|Shimřī]] (*1. Chronik* 26:10). Ein Hüter, der nach dem Verb „hüten“ benannt ist: Der Name passt gut zu ihm.
 
 ## Siehe auch
 
-Die Kinder: [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] und [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]].
+Die Kinder: [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] und [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī, Nachkomme von ʾĔlītsāfān]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī, Sohn von Shəmaʿyāh]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī, Sohn von ShəmaʿYāh]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, Sohn von Ḥosāh]]
 
 ## Woher wir das wissen
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · שִׁמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8113 gehört ihnen allen.
+
+Nature : personne

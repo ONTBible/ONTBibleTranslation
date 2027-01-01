@@ -35,3 +35,5 @@
 ## Source
 
 3507 · יִתְרְעָם
+
+Nature : personne

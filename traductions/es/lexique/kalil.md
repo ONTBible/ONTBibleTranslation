@@ -16,7 +16,7 @@ Nadie se queda con nada. Al que la dio tampoco le vuelve. La harina sube entera,
 
 Esa es la palabra. **Kālīl** (*kālīl* / כָּלִיל) no dice «mucho»; dice ==todo==.
 
-Acompaña a la **ʿolāh**, la ofrenda que sube. [[Shemuʾel|Shəmūʾél]] toma un cordero de leche y lo hace subir en **ʿolāh** **kālīl** para **YHWH** (1 Samuel 7:9). La bendición de [[Lewi|Léwī]] lo nombra al lado del incienso (Deuteronomio 33:10), y un salmo pone las dos palabras una al lado de la otra, «**ʿolāh** *y* **kālīl**» (Salmo 51:21 (51:19)).
+Acompaña a la **ʿolāh**, la ofrenda que sube. [[Shemuʾel|ShəmūʾÉl]] toma un cordero de leche y lo hace subir en **ʿolāh** **kālīl** para **YHWH** (1 Samuel 7:9). La bendición de [[Lewi|Léwī]] lo nombra al lado del incienso (Deuteronomio 33:10), y un salmo pone las dos palabras una al lado de la otra, «**ʿolāh** *y* **kālīl**» (Salmo 51:21 (51:19)).
 
 Sirve también para las telas. El manto del gran **kohén** es **kālīl** de azul violeta (Éxodo 28:31): todo azul, sin un hilo de otro color. El paño que cubre el arca de **YHWH** durante el viaje también (Números 4:6).
 

@@ -17,7 +17,7 @@ Man kann diesen Platz auch ablehnen. Ein Mann beklagt sich wegen eines Erbes üb
 
 ### Der shofét
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 29 von 38 verglichenen Stellen (**shofét** / שֹׁפֵט | *kritēs* / κριτής) wieder. Nun tut ein **shofét** mehr, als Urteile zu sprechen. In der Richterzeit lässt **YHWH** solche Leute aufstehen, „*und sie befreiten sie aus der Hand derer, die sie ausplünderten*“ (*Richter* 2:16). Von ihnen spricht [[Shaʾul-de-Tarsos|Shāʾūl]], wenn er sagt, **ʾĔlohīm** „*gab* kritas *bis zu* [[Shemuʾel|Shəmūʾél]], *dem* **nāvīʾ**“ (*Apostelgeschichte* 13:20).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 29 von 38 verglichenen Stellen (**shofét** / שֹׁפֵט | *kritēs* / κριτής) wieder. Nun tut ein **shofét** mehr, als Urteile zu sprechen. In der Richterzeit lässt **YHWH** solche Leute aufstehen, „*und sie befreiten sie aus der Hand derer, die sie ausplünderten*“ (*Richter* 2:16). Von ihnen spricht [[Shaʾul-de-Tarsos|Shāʾūl]], wenn er sagt, **ʾĔlohīm** „*gab* kritas *bis zu* [[Shemuʾel|ShəmūʾÉl]], *dem* **nāvīʾ**“ (*Apostelgeschichte* 13:20).
 
 ### Gute und schlechte Richter
 

@@ -26,3 +26,5 @@ La otra lista escribe «*los hijos de Hāshém el [[Gizoni|Gizōnī]]*» (*1 Cr�
 ## Source
 
 3464 · יָשֵׁן
+
+Nature : personne

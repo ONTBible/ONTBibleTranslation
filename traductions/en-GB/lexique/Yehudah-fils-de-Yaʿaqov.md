@@ -95,3 +95,5 @@ Eleven other people bear it.
 G2455 · Ἰούδας
 
 In the Hebrew text, this name has the number 3063: there it names the tribe, the country and the kingdom much more often than the man from whom they have their name.
+
+Nature : personne

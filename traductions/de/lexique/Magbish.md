@@ -31,3 +31,5 @@ Ein Name, der ihm ähnelt: [[Magpiʿash|Magpīʿāsh]], ein Oberhaupt des Volkes
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

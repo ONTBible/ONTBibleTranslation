@@ -11,15 +11,15 @@
 
 (*ʾÉfod* / אֵפֹד). Es la misma palabra que la prenda de lino y oro que el gran **kohén** lleva sobre los hombros, el efod (*Éxodo* 28:6).
 
-## Padre de Ḥannīʾél
+## Padre de ḤannīʾÉl
 
-ʾÉfod es de [[Menashsheh|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Su hijo [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]] es elegido para repartir [[Kenaʿan|Kənaʿan]] con otros nueve jefes (*Números* 34:23).
+ʾÉfod es de [[Menashsheh|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Su hijo [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl]] es elegido para repartir [[Kenaʿan|Kənaʿan]] con otros nueve jefes (*Números* 34:23).
 
 Nada une al hombre con la prenda, salvo la palabra. El texto no cuenta por qué se llamaba así, y no lo nombra en otra parte.
 
 ## Ver también
 
-Su hijo: [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
+Su hijo: [[Ḥanniʾel-fils-d-ʾEfod|ḤannīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Su hijo: [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]].
 ## Source
 
 641 · אֵפֹד
+
+Nature : personne

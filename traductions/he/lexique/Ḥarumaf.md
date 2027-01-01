@@ -29,3 +29,5 @@
 ## Source
 
 2739 · חֲרוּמַף
+
+Nature : personne

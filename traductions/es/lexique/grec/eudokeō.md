@@ -20,7 +20,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, ofrece 17 usos compar
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sale del agua, y una voz viene de los **shāmayim**: «*Tú eres mi hijo, el amado; en ti* eudokēsa» (*Marcos* 1:11). El verbo está en pasado: en ti hallé agrado, te acepté.
 
-*Mateo*, por su parte, cita a [[Yeshaʿyahu|Yəshaʿyāhū]] con el mismo verbo: «*mi amado, en quien mi* **Nèfèsh** eudokēsen» (*Mateo* 12:18). El hebreo de ese versículo tiene *řātsāh*, y habla del siervo (*Isaías* 42:1).
+*Mateo*, por su parte, cita a [[Yeshaʿyahu|YəshaʿYāhū]] con el mismo verbo: «*mi amado, en quien mi* **Nèfèsh** eudokēsen» (*Mateo* 12:18). El hebreo de ese versículo tiene *řātsāh*, y habla del siervo (*Isaías* 42:1).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] pone después de este verbo cosas penosas: «eudokō *en las debilidades, en los ultrajes* […] *por el Ungido*» (*2 Corintios* 12:10).
 

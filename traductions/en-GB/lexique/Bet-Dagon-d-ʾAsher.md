@@ -36,3 +36,5 @@ The god: [[Dagon|Dāgōn]]. The other town of the same name: [[Bet-Dagon-de-Yehu
 — · בֵּית דָּגֹן
 
 Number 1016 is also used for [[Bet-Dagon-de-Yehudah|Béth Dāgōn, town of Yəhūdāh]].
+
+Nature : lieu

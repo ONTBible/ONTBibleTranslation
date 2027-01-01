@@ -23,3 +23,5 @@ Der Vorsteher der Synagoge ist verärgert. Der Shabbāth ist der Tag, an dem man
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

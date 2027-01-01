@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay, hijo de Məshèlèmyāhū
+# ʾÈlYəhōʿénay, hijo de MəshèlèmYāhū
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) significa «hacia **YHWH** están mis ojos».
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי) significa «hacia **YHWH** están mis ojos».
 
 ## El último de los siete
 
-Siete hijos rodean a [[Meshelemyahu|Məshèlèmyāhū]], y ʾÈlyəhōʿénay es el más joven (*1 Crónicas* 26:3). Su nombre habla de los ojos. Su trabajo exige tenerlos abiertos: la familia vela en las puertas de la casa de **YHWH**. Otro [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] vive siglos más tarde. Trae a doscientos hombres de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
+Siete hijos rodean a [[Meshelemyahu|MəshèlèmYāhū]], y ʾÈlYəhōʿénay es el más joven (*1 Crónicas* 26:3). Su nombre habla de los ojos. Su trabajo exige tenerlos abiertos: la familia vela en las puertas de la casa de **YHWH**. Otro [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] vive siglos más tarde. Trae a doscientos hombres de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
 
 ## Ver también
 
-Su casa: [[Meshelemyahu|Məshèlèmyāhū]], su padre.
+Su casa: [[Meshelemyahu|MəshèlèmYāhū]], su padre.
 
-Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] y [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
+Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] y [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay, hijo de Zəřaḥyāh]]
+- [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay, hijo de ZəřaḥYāh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · אֶלְיְהוֹעֵינַי
 
 Varias personas llevan este nombre; el número 454 es el de todas ellas.
+
+Nature : personne

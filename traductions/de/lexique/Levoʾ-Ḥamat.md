@@ -43,3 +43,5 @@ Die große Stadt: [[Ḥamat|Ḥămāth]]. Die benachbarten Berge: [[Levanon|Ləv
 — · לְבוֹא חֲמָת
 
 Der Name besteht aus zwei Wörtern, und jedes hat seine Nummer.
+
+Nature : lieu

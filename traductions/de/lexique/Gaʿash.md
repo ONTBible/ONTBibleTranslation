@@ -32,3 +32,5 @@ Der, der ganz in der Nähe ruht: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Der, d
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

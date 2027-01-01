@@ -13,13 +13,13 @@
 
 ## ʿÉtām（ʿエーターㇺ）のあたりで
 
-Yishmāʾ（イィㇱマーʾ）は、兄弟の[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）と[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）の間に、姉妹とともに挙げられています（*歴代誌上* 4:3）。四人とも、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の土地である[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）に結びついています。途方もない力の持ち主[[Shimshon|Shimshōn]]（シㇺショーン）が、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）から身を隠しに行ったのは、[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）の岩の裂け目でした（*士師記* 15:8）。同じ場所のことかもしれません。Yishmāʾ（イィㇱマーʾ）については、名しか残っていません。
+Yishmāʾ（イィㇱマーʾ）は、兄弟の[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）と[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）の間に、姉妹とともに挙げられています（*歴代誌上* 4:3）。四人とも、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の土地である[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）に結びついています。途方もない力の持ち主[[Shimshon|Shimshōn]]（シㇺショーン）が、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）から身を隠しに行ったのは、[[ʿEtam|ʿÉtām]]（ʿエーターㇺ）の岩の裂け目でした（*士師記* 15:8）。同じ場所のことかもしれません。Yishmāʾ（イィㇱマーʾ）については、名しか残っていません。
 
 ## あわせて読む
 
 家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@ Yishmāʾ（イィㇱマーʾ）は、兄弟の[[Yizreʿeʾl-de-ʿEtam|Yizřəʿ
 ## Source
 
 3457 · יִשְׁמָא
+
+Nature : personne

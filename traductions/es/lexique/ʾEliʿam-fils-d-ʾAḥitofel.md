@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · אֱלִיעָם
 
 Varias personas llevan este nombre; el número 463 es el de todas ellas.
+
+Nature : personne

@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · אֲחִימַעַץ
 
 Varias personas llevan este nombre; el número 290 es el de todas ellas.
+
+Nature : personne

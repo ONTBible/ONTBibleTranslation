@@ -23,8 +23,8 @@ De allí salió [[Shimʿi-fils-de-Geraʾ|Shimʿī]], el día en que tiró piedra
 Otras tres personas lo llevan.
 
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, hijo de Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, hijo de ʿĂdīʾél]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, padre de Yəzīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, hijo de ʿĂdīʾÉl]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, padre de YəzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras tres personas lo llevan.
 — · עַזְמָוֶת
 
 Varias personas llevan este nombre; el número 5820 es el de todas ellas.
+
+Nature : personne

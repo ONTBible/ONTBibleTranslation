@@ -25,3 +25,5 @@ Treize chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont nommés à la suite
 ## Source
 
 4877 · מְשׁוֹבָב
+
+Nature : personne

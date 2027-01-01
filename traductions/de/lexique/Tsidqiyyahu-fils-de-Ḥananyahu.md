@@ -1,4 +1,4 @@
-# Tsidqiyyāhū, Sohn von Ḥănanyāhū
+# TsidqiYYāhū, Sohn von ḤănanYāhū
 
 ## Aussprache
 
@@ -12,25 +12,25 @@
 
 ## Der **Shém**
 
-(*Tsidqiyyāhū* / צִדְקִיָּהוּ) bedeutet „meine Gerechtigkeit ist **YHWH**“.
+(*TsidqiYYāhū* / צִדְקִיָּהוּ) bedeutet „meine Gerechtigkeit ist **YHWH**“.
 
 ## Er war da
 
-An einem Fastentag sitzt Tsidqiyyāhū im Palast mit den anderen **sāřīm**, den hohen Verantwortlichen. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] kommt herein und wiederholt ihnen, was [[Barukh|Bāřūkh]] gerade vorgelesen hat (*Jeremia* 36:12).
+An einem Fastentag sitzt TsidqiYYāhū im Palast mit den anderen **sāřīm**, den hohen Verantwortlichen. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] kommt herein und wiederholt ihnen, was [[Barukh|Bāřūkh]] gerade vorgelesen hat (*Jeremia* 36:12).
 
-Sie lassen den Vorleser und seine Rolle holen, und sie bekommen Angst. Danach flehen drei von ihnen den **mèlèkh** an, sie nicht zu verbrennen. Der Name Tsidqiyyāhū steht nicht in dieser Liste. Der künftige **mèlèkh** von [[Yehudah|Yəhūdāh]] wird denselben Namen tragen, aber das ist ein anderer Mann.
+Sie lassen den Vorleser und seine Rolle holen, und sie bekommen Angst. Danach flehen drei von ihnen den **mèlèkh** an, sie nicht zu verbrennen. Der Name TsidqiYYāhū steht nicht in dieser Liste. Der künftige **mèlèkh** von [[Yehudah|Yəhūdāh]] wird denselben Namen tragen, aber das ist ein anderer Mann.
 
 ## Siehe auch
 
-Das Haus: [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū]], der Vater.
+Das Haus: [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū, Sohn von Kənaʿănāh]]
-- [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū, Sohn von Maʿăséyāh]]
-- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū, Sohn von Yoʾshiyyāhū]]
+- [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū, Sohn von Kənaʿănāh]]
+- [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū, Sohn von MaʿăséYāh]]
+- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū, Sohn von YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · צִדְקִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6667 gehört ihnen allen.
+
+Nature : personne

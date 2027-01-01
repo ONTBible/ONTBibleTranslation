@@ -31,3 +31,5 @@ Als er geendet hat, steht der König auf, dann der Statthalter, dann Bernikē (*
 G959 · Βερνίκη
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Βερνίκη.
+
+Nature : personne

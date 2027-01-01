@@ -13,7 +13,7 @@ La lèvre, (*kheilos* / χεῖλος), est aussi un bord. Le grec le dit de la 
 
 Ces trois sens passent ici. Le bord : une descendance nombreuse « *comme le sable qui est au* kheilos *de la mer* » (*Hébreux* 11:12), comme dans la promesse faite à [[ʾAvraham|ʾAvřāhām]], où l'hébreu dit aussi « la *sāfāh* de la mer » (*Genèse* 22:17). La langue : « *par des* kheilesin *d'autres je parlerai à ce peuple* » (*1 Corinthiens* 14:21).
 
-La bouche, enfin, quand elle parle seule. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Ce peuple m'honore des* kheilesin, *mais leur* **lév** *est loin de moi* » (*Matthieu* 15:8). L'hébreu a bien *sāfāh* à cet endroit (*Ésaïe* 29:13).
+La bouche, enfin, quand elle parle seule. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Ce peuple m'honore des* kheilesin, *mais leur* **lév** *est loin de moi* » (*Matthieu* 15:8). L'hébreu a bien *sāfāh* à cet endroit (*Ésaïe* 29:13).
 
 ## D'où nous le savons
 

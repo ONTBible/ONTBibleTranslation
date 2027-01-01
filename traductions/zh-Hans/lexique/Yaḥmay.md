@@ -12,13 +12,13 @@
 
 ## 只留下名字的首领
 
-*历代志上*的名单把各支派一个个数过来，常常写出能打仗的人数。说到 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔），先数的是 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）的儿子。Yaḥmay（雅合玛伊）是第四个，在 [[Yeriʾel|Yəřīʾél]]（耶哩¯埃勒）和 [[Yivsam|Yivsām]]（易弗萨¯姆）之间（*历代志上* 7:2）。这个家族分成几家，他是其中一家的首领。圣经里没有别人叫这个名字。
+*历代志上*的名单把各支派一个个数过来，常常写出能打仗的人数。说到 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔），先数的是 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）的儿子。Yaḥmay（雅合玛伊）是第四个，在 [[Yeriʾel|YəřīʾÉl]]（耶哩¯埃勒）和 [[Yivsam|Yivsām]]（易弗萨¯姆）之间（*历代志上* 7:2）。这个家族分成几家，他是其中一家的首领。圣经里没有别人叫这个名字。
 
 ## 另见
 
 家人：父亲 [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（托¯拉¯鄂）。
 
-兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（叻法¯雅¯°）、[[Yeriʾel|Yəřīʾél]]（耶哩¯埃勒）、[[Yivsam|Yivsām]]（易弗萨¯姆）和 [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（舍穆¯埃勒）。
+兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（伍兹济¯）、[[Refayah-fils-de-Tolaʿ|ŘəfāYāh]]（叻法¯雅¯°）、[[Yeriʾel|YəřīʾÉl]]（耶哩¯埃勒）、[[Yivsam|Yivsām]]（易弗萨¯姆）和 [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]]（舍穆¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@
 ## Source
 
 3181 · יַחְמַי
+
+Nature : personne

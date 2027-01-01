@@ -16,19 +16,19 @@
 
 ## Ein Wort oder zwei
 
-Die Bibel nennt ihn fünfmal, immer auf dieselbe Weise: „[[Shelumiʾel|Shəlumīʾél]]*, Sohn von Tsūřīshaddāy*“. Diese fünf Sätze sprechen von seinem Sohn. Von ihm selbst kennt man weder das Alter noch den Beruf, und man weiß nicht einmal, ob er noch lebte.
+Die Bibel nennt ihn fünfmal, immer auf dieselbe Weise: „[[Shelumiʾel|ShəlumīʾÉl]]*, Sohn von Tsūřīshaddāy*“. Diese fünf Sätze sprechen von seinem Sohn. Von ihm selbst kennt man weder das Alter noch den Beruf, und man weiß nicht einmal, ob er noch lebte.
 
 Sein Name hat trotzdem eine kleine Geschichte im hebräischen Text. Dreimal ist er in einem einzigen Wort geschrieben (*Numeri* 1:6; 7:36; 7:41). Zweimal ist er in zwei Teile getrennt: *Tsūřī Shaddāy* (*Numeri* 2:12; 10:19). Dann sieht man sehr gut, woraus er besteht: „mein Fels“, dann „Shadday“.
 
 ## Der Vater eines Anführers
 
-Sein Sohn [[Shelumiʾel|Shəlumīʾél]] wird im Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ausgewählt, um [[Mosheh|Moshèh]] zu helfen, die Männer des Lagers zu zählen. Danach steht er auf dem Zug durch die Wüste an der Spitze seines Stammes.
+Sein Sohn [[Shelumiʾel|ShəlumīʾÉl]] wird im Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ausgewählt, um [[Mosheh|Moshèh]] zu helfen, die Männer des Lagers zu zählen. Danach steht er auf dem Zug durch die Wüste an der Spitze seines Stammes.
 
 Kein anderer Mann in der Bibel heißt Tsūřīshaddāy.
 
 ## Siehe auch
 
-Der Sohn: [[Shelumiʾel|Shəlumīʾél]].
+Der Sohn: [[Shelumiʾel|ShəlumīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Der Sohn: [[Shelumiʾel|Shəlumīʾél]].
 ## Source
 
 6701 · צוּרִישַׁדָּי
+
+Nature : personne

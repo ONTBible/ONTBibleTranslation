@@ -11,9 +11,9 @@
 
 Before it writes, the verb scratches: (*epigrafō* / ἐπιγράφω) first spoke of the point that marks a surface. Then it was used for the inscription on a tomb, the address on a letter, a signature. *Epi* means “on”: you write on something that already existed.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], as he walks through [[Athenai|Athēnai]], finds an altar on which “epegegrapto: *To an unknown* **ʾĕlohīm**” (*Acts of the Apostles* 17:23). In *Revelation* 21:12, the names of the twelve tribes of [[Yisraʾel|Yisřāʾél]] are written on the gates of the city.
+[[Shaʾul-de-Tarsos|Shāʾūl]], as he walks through [[Athenai|Athēnai]], finds an altar on which “epegegrapto: *To an unknown* **ʾĕlohīm**” (*Acts of the Apostles* 17:23). In *Revelation* 21:12, the names of the twelve tribes of [[Yisraʾel|YisřāʾÉl]] are written on the gates of the city.
 
-The letter to the Hebrews changes the surface. It quotes [[Yirmeyahu|Yiřməyāhū]]: “*putting my laws in their mind, and on their* **lév** *I will* epigrapsō *them*” (*Hebrews* 8:10). The Hebrew has *kāthav* there, “to write”, and speaks of the *Tōřāh*, in the singular (*Jeremiah* 31:33). The letter takes up this sentence again further on (10:16).
+The letter to the Hebrews changes the surface. It quotes [[Yirmeyahu|YiřməYāhū]]: “*putting my laws in their mind, and on their* **lév** *I will* epigrapsō *them*” (*Hebrews* 8:10). The Hebrew has *kāthav* there, “to write”, and speaks of the *Tōřāh*, in the singular (*Jeremiah* 31:33). The letter takes up this sentence again further on (10:16).
 
 ## How we know this
 

@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — der Text gibt die Herkunft selbst an. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], König von [[Yisřāʾél]], kauft von einem Mann namens [[Shemer-proprietaire-de-la-montagne|Shèmèř]] einen Hügel, für zwei Talente Silber; er baut darauf eine Stadt ==und nennt sie nach dem Namen von [[Shemer-proprietaire-de-la-montagne|Shèmèř]], dem Herrn des Hügels== (*1. Könige* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — der Text gibt die Herkunft selbst an. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], König von [[YisřāʾÉl]], kauft von einem Mann namens [[Shemer-proprietaire-de-la-montagne|Shèmèř]] einen Hügel, für zwei Talente Silber; er baut darauf eine Stadt ==und nennt sie nach dem Namen von [[Shemer-proprietaire-de-la-montagne|Shèmèř]], dem Herrn des Hügels== (*1. Könige* 16:24).
 
 Unter dem Namen des Mannes liegt eine Wurzel: *shāmař* (שָׁמַר), ==hüten, wachen==. *Shoməřōn*, das ist auch ==der Wachplatz, der Ausguck==. Das eine schließt das andere nicht aus — ein Mann, der *Wache* hieß, hat den Hügel verkauft, der wacht.
 
@@ -27,7 +27,7 @@ Die **nəvīʾīm** sehen darin die Selbstsicherheit eines Volkes, das nichts f�
 
 Eine Belagerung hungert sie zur Zeit von [[ʾĔlīshāʿ]] aus. Ein Eselskopf kostet dort achtzig Silberstücke. Der **nāvīʾ** kündigt an, dass morgen, ==am Tor von Shoməřōn==, das Maß Feinmehl für einen Schekel verkauft wird; und es sind vier Männer mit *tsāřaʿath*, die draußen vor dem Tor sitzen, die das aramäische Lager leer finden.
 
-Dann zieht der König von [[ʾAssur|ʾAshshūř]] herauf, belagert die Stadt drei Jahre und nimmt sie ein. [[Yisraʾel|Yisřāʾél]] wird ins Exil geführt: König Sargon rühmt sich in seinen Inschriften, 27.290 Einwohner von dort verschleppt zu haben. An ihrer Stelle lässt man Leute aus [[Bāvèl]], aus [[Kutah|Kūthāh]], aus [[Ḥamat|Ḥămāth]] und von anderswo kommen und siedelt sie ==in den Städten von Shoməřōn== an. Der Text beschreibt sie mit einem Satz: Sie fürchteten **YHWH** — das Verb der **yiřʾāh** — ==und dienten ihren eigenen **ʾĕlohīm**==. Dort, und nur ein einziges Mal in der ganzen hebräischen Bibel, steht das Wort *ha-Shoməřonīm*, ==die Leute von Shoməřōn== (*2. Könige* 17:29).
+Dann zieht der König von [[ʾAssur|ʾAshshūř]] herauf, belagert die Stadt drei Jahre und nimmt sie ein. [[Yisraʾel|YisřāʾÉl]] wird ins Exil geführt: König Sargon rühmt sich in seinen Inschriften, 27.290 Einwohner von dort verschleppt zu haben. An ihrer Stelle lässt man Leute aus [[Bāvèl]], aus [[Kutah|Kūthāh]], aus [[Ḥamat|Ḥămāth]] und von anderswo kommen und siedelt sie ==in den Städten von Shoməřōn== an. Der Text beschreibt sie mit einem Satz: Sie fürchteten **YHWH** — das Verb der **yiřʾāh** — ==und dienten ihren eigenen **ʾĕlohīm**==. Dort, und nur ein einziges Mal in der ganzen hebräischen Bibel, steht das Wort *ha-Shoməřonīm*, ==die Leute von Shoməřōn== (*2. Könige* 17:29).
 
 ## Was die Bəsōřōth daraus machen
 
@@ -47,7 +47,7 @@ Im Hebräischen hört man darin „hüten“. Im Griechischen hört man es nicht
 
 ## Siehe auch
 
-Die Könige: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Der **nāvīʾ**, der dort wohnt: [[ʾĔlīshāʿ]], bei dem [[Naʿămān]] ihn aufsucht. Das Reich, das sie einnimmt: [[ʾAssur|ʾAshshūř]].
+Die Könige: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Der **nāvīʾ**, der dort wohnt: [[ʾĔlīshāʿ]], bei dem [[Naʿămān]] ihn aufsucht. Das Reich, das sie einnimmt: [[ʾAssur|ʾAshshūř]].
 
 ## Woher wir das wissen
 
@@ -66,3 +66,5 @@ Shoməřōn
 
 8111 · שֹׁמְרוֹן
 G4540 · Σαμάρεια
+
+Nature : lieu

@@ -36,3 +36,5 @@ Où le nom revient : la parole de [[Bilʿam|Bilʿām]], *Daniel*, et les rouleau
 ## Source
 
 3794 · כִּתִּים
+
+Nature : peuple · lieu

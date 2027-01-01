@@ -1,4 +1,4 @@
-# Ḥănanʾél
+# ḤănanʾÉl
 
 ## Pronunciación
 
@@ -10,23 +10,23 @@
 
 ## El **Shém**
 
-(*Ḥănanʾél* / חֲנַנְאֵל) significa «**ʾÉl** ha mostrado su favor». Es probablemente un nombre de hombre, pero no se sabe nada del que se lo dio a la torre.
+(*ḤănanʾÉl* / חֲנַנְאֵל) significa «**ʾÉl** ha mostrado su favor». Es probablemente un nombre de hombre, pero no se sabe nada del que se lo dio a la torre.
 
 ## Una torre en el muro
 
-La torre de Ḥănanʾél está en el muro de [[Yerushalayim|Yəřūshālayim]], del lado del septentrión.
+La torre de ḤănanʾÉl está en el muro de [[Yerushalayim|Yəřūshālayim]], del lado del septentrión.
 
-El muro está en ruinas desde la guerra. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lo hace levantar de nuevo. [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], el **kohén** de más alto rango, se pone a trabajar el primero con sus hermanos. Construyen la Puerta de las Ovejas, y luego el muro, «*hasta la torre de Ḥănanʾél*» (*Nehemías* 3:1).
+El muro está en ruinas desde la guerra. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lo hace levantar de nuevo. [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], el **kohén** de más alto rango, se pone a trabajar el primero con sus hermanos. Construyen la Puerta de las Ovejas, y luego el muro, «*hasta la torre de ḤănanʾÉl*» (*Nehemías* 3:1).
 
 Cuando todo está terminado, dos coros marchan por lo alto del muro. Uno de los dos pasa ante la torre cantando (*Nehemías* 12:38-39).
 
 ## Un punto de referencia para la ciudad futura
 
-[[Yirmeyahu|Yiřməyāhū]] había anunciado que la ciudad sería reconstruida «*desde la torre de Ḥănanʾél hasta la Puerta del Ángulo*» (*Jeremías* 31:38). [[Zekharyah-le-naviʾ|Zəkhařyāh]] también la nombra (*Zacarías* 14:10).
+[[Yirmeyahu|YiřməYāhū]] había anunciado que la ciudad sería reconstruida «*desde la torre de ḤănanʾÉl hasta la Puerta del Ángulo*» (*Jeremías* 31:38). [[Zekharyah-le-naviʾ|ZəkhařYāh]] también la nombra (*Zacarías* 14:10).
 
 ## Ver también
 
-Los que construyen: [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Un hombre de nombre parecido: [[Ḥanamʾel|Ḥănamʾél]].
+Los que construyen: [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Un hombre de nombre parecido: [[Ḥanamʾel|ḤănamʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Los que construyen: [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]],
 ## Source
 
 2606 · חֲנַנְאֵל
+
+Nature : lieu

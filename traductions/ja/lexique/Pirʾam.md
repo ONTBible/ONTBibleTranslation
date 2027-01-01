@@ -27,3 +27,5 @@ Piřʾām（ピㇽアーㇺ）は、[[Givʿon|Givʿōn]]（ギヴʿオーン）�
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

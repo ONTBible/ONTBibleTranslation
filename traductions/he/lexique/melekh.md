@@ -58,7 +58,7 @@
 
 ## Formes
 
-melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+melekh · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
 
 ## Source
 

@@ -43,3 +43,5 @@
 ## Source
 
 6084 · עָפְרָה
+
+Nature : lieu

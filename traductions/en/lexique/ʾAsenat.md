@@ -23,7 +23,7 @@ She comes from an important house: her father is a **kohén** of the city of [[�
 
 ʾĀsənath gives birth to two boys “*before the year of the famine comes*” (*Genesis* 41:50). It is [[Yosef-fils-de-Yaʿaqov|Yōséf]] who chooses their names. The elder, [[Menashsheh-fils-de-Yosef|Mənashshèh]], has made him forget his trouble. The second, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], says that he has borne fruit in the land of his misfortune.
 
-==So two tribes of [[Yisraʾel|Yisřāʾél]] descend from a woman of [[Mitsrayim|Mitsřayim]].== When the family of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] arrives in its turn, the list again names ʾĀsənath and her father (*Genesis* 46:20).
+==So two tribes of [[Yisraʾel|YisřāʾÉl]] descend from a woman of [[Mitsrayim|Mitsřayim]].== When the family of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] arrives in its turn, the list again names ʾĀsənath and her father (*Genesis* 46:20).
 
 ## See also
 
@@ -42,3 +42,5 @@ Children: [[Menashsheh-fils-de-Yosef|Mənashshèh]] and [[ʾEfrayim-fils-de-Yose
 ## Source
 
 621 · אָסְנַת
+
+Nature : personne

@@ -52,3 +52,5 @@ Səřūg（セ˘ルーㇰ゙）は三十年生き、[[Naḥor-fils-de-Serug|Nā�
 
 8286 · שְׂרוּג
 G4562 · Σερούχ
+
+Nature : personne · lieu

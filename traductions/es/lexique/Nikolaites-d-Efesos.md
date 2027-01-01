@@ -18,7 +18,7 @@ En [[Pergamos]], en cambio, algunos siguen su enseñanza (2:15). Él le pide a l
 
 ## Al lado de [[Bilʿam|Bilʿām]]
 
-En [[Pergamos]], su nombre sigue de cerca al de [[Bilʿam|Bilʿām]]. Este había enseñado a [[Balaq|Bālāq]] a hacer caer a los hijos de [[Yisraʾel|Yisřāʾél]]: comer carne ofrecida a los ídolos y entregarse al desenfreno (2:14). Luego viene la frase: «*Del mismo modo, también tú tienes a algunos que se aferran a la enseñanza de los Nikolaitai*» (2:15).
+En [[Pergamos]], su nombre sigue de cerca al de [[Bilʿam|Bilʿām]]. Este había enseñado a [[Balaq|Bālāq]] a hacer caer a los hijos de [[Yisraʾel|YisřāʾÉl]]: comer carne ofrecida a los ídolos y entregarse al desenfreno (2:14). Luego viene la frase: «*Del mismo modo, también tú tienes a algunos que se aferran a la enseñanza de los Nikolaitai*» (2:15).
 
 ¿Es la misma enseñanza con dos nombres, o son dos grupos que se parecen? La frase se lee de las dos maneras. En [[Thuateira]], una mujer enseña esas mismas dos cosas (2:20). Pero allí no se nombra a los Nikolaitai.
 
@@ -41,3 +41,5 @@ Las dos ciudades donde se los nombra: [[Efesos]] y [[Pergamos]]. La mujer de [[T
 ## Source
 
 G3531 · Νικολαΐτης
+
+Nature : peuple

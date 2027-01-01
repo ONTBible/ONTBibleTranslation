@@ -19,39 +19,39 @@ It is a foreign conqueror who names him, and who gives him a name of **YHWH**.
 
 ## What the corpus does with it
 
-His father [[Yoʾshiyyāhū]] has just died at [[Megiddo|Məgiddō]]. [[Nekho|Pařʿoh]] removes the brother whom the people had chosen, sets this one up, and imposes a tribute; Yəhōyāqīm raises it from the people ==man by man, according to his valuation== (23:35). He is twenty-five years old, and he reigns eleven years (23:36).
+His father [[YoʾshiYYāhū]] has just died at [[Megiddo|Məgiddō]]. [[Nekho|Pařʿoh]] removes the brother whom the people had chosen, sets this one up, and imposes a tribute; Yəhōyāqīm raises it from the people ==man by man, according to his valuation== (23:35). He is twenty-five years old, and he reigns eleven years (23:36).
 
-He builds. [[Yirmeyahu|Yiřməyāhū]] watches him do it: ==woe to him who builds his house without **tsèdèq**, and his upper rooms without **mishpāt**==, who makes his neighbour work for nothing (*Jeremiah* 22:13), panels it with cedar and paints it vermilion (22:14).
+He builds. [[Yirmeyahu|YiřməYāhū]] watches him do it: ==woe to him who builds his house without **tsèdèq**, and his upper rooms without **mishpāt**==, who makes his neighbour work for nothing (*Jeremiah* 22:13), panels it with cedar and paints it vermilion (22:14).
 
 And he speaks to him of his father: ==did your father not eat, did he not drink? He did **mishpāt** and **tsədāqāh**, and it was **tōv** for him. He judged the case of the **ʿānī** and of the poor — is that not what the **daʿath** of me is?== (22:15-16).
 
-He has a **nāvīʾ** brought back from [[Mitsřayim]], [[ʾUriyyahu|ʾŪřiyyāhū]], who had spoken like [[Yirmeyahu|Yiřməyāhū]], and has him struck with the sword (*Jeremiah* 26:23).
+He has a **nāvīʾ** brought back from [[Mitsřayim]], [[ʾUriyyahu|ʾŪřiYYāhū]], who had spoken like [[Yirmeyahu|YiřməYāhū]], and has him struck with the sword (*Jeremiah* 26:23).
 
 ### The scroll and the brazier
 
-In the fourth year of his reign, **YHWH** tells [[Yirmeyahu|Yiřməyāhū]] to write on a scroll ==all the words== received since the days of [[Yoʾshiyyāhū]] (*Jeremiah* 36:1-2). [[Bāřūkh]] writes them at his dictation (36:4). The next year, on a day of fasting, he reads them to the people in the house of **YHWH** (36:9-10).
+In the fourth year of his reign, **YHWH** tells [[Yirmeyahu|YiřməYāhū]] to write on a scroll ==all the words== received since the days of [[YoʾshiYYāhū]] (*Jeremiah* 36:1-2). [[Bāřūkh]] writes them at his dictation (36:4). The next year, on a day of fasting, he reads them to the people in the house of **YHWH** (36:9-10).
 
 The scroll is brought to the king. It is winter, the ninth month; he is sitting in his winter house, ==a lit brazier in front of him== (36:22).
 
 A man reads. Each time three or four columns have been read, ==they are cut off with the scribe's knife and thrown into the fire==, until the whole scroll is burned up (36:23). The verse writes “he”, without saying whether this is the reader or the king; but it is the king who is asked to stop. Three of his men beg him not to burn it; he does not listen (36:25).
 
-The verb for the knife is *qāřaʿ* (קָרַע), ==to tear==. To the ear, it is very close to *qāřāʾ*, ==to read==, which has just appeared in the same verse. *Qāřaʿ* is also his father's verb: when the book that had been found was read before [[Yoʾshiyyāhū]], ==the king had torn his clothes== (*2 Kings* 22:11). Here the text notes: ==they did not tremble, and they did not tear their clothes== (*Jeremiah* 36:24). The father had torn his clothes before a book; before the son, it is the book that is torn.
+The verb for the knife is *qāřaʿ* (קָרַע), ==to tear==. To the ear, it is very close to *qāřāʾ*, ==to read==, which has just appeared in the same verse. *Qāřaʿ* is also his father's verb: when the book that had been found was read before [[YoʾshiYYāhū]], ==the king had torn his clothes== (*2 Kings* 22:11). Here the text notes: ==they did not tremble, and they did not tear their clothes== (*Jeremiah* 36:24). The father had torn his clothes before a book; before the son, it is the book that is torn.
 
-He sends men to look for [[Barukh|Bāřūkh]] and [[Yirmeyahu|Yiřməyāhū]]. ==**YHWH** had hidden them== — the verb is that of **séthèř** (36:26). [[Yirmeyahu|Yiřməyāhū]] takes another scroll, dictates it again to [[Barukh|Bāřūkh]], ==and many other similar words were added to it== (36:32).
+He sends men to look for [[Barukh|Bāřūkh]] and [[Yirmeyahu|YiřməYāhū]]. ==**YHWH** had hidden them== — the verb is that of **séthèř** (36:26). [[Yirmeyahu|YiřməYāhū]] takes another scroll, dictates it again to [[Barukh|Bāřūkh]], ==and many other similar words were added to it== (36:32).
 
 ### The end
 
-He becomes the vassal of [[Nevukhadnettsar|Nəvūkhadnètstsař]], then rebels after three years (*2 Kings* 24:1). The chronicles of [[Bavel|Bāvèl]] give the background: [[Nevukhadnettsar|Nəvūkhadnètstsař]]'s victory at Carchemish in 605 BCE, then, the year after, ==all the kings of the region== who come to bring him their tribute. They do not name Yəhōyāqīm. *Dāniyyéʾl* opens on ==the third year of his reign== (*Daniel* 1:1).
+He becomes the vassal of [[Nevukhadnettsar|Nəvūkhadnètstsař]], then rebels after three years (*2 Kings* 24:1). The chronicles of [[Bavel|Bāvèl]] give the background: [[Nevukhadnettsar|Nəvūkhadnètstsař]]'s victory at Carchemish in 605 BCE, then, the year after, ==all the kings of the region== who come to bring him their tribute. They do not name Yəhōyāqīm. *DāniyyÉʾl* opens on ==the third year of his reign== (*Daniel* 1:1).
 
-[[Yirmeyahu|Yiřməyāhū]] had said that no one would weep for him: neither “*alas, my brother*”, nor “*alas, lord*”. ==He will be buried as a donkey is buried==, dragged and thrown outside the gates of [[Yerushalayim|Yəřūshālayim]] (*Jeremiah* 22:18-19). The book of *Kings* says only that he lay down with his fathers (*2 Kings* 24:6). *Chronicles* says that the king of [[Bavel|Bāvèl]] bound him with bronze chains to take him away (*2 Chronicles* 36:6). ==The three texts do not join up==, and the ONT does not join them in their place.
+[[Yirmeyahu|YiřməYāhū]] had said that no one would weep for him: neither “*alas, my brother*”, nor “*alas, lord*”. ==He will be buried as a donkey is buried==, dragged and thrown outside the gates of [[Yerushalayim|Yəřūshālayim]] (*Jeremiah* 22:18-19). The book of *Kings* says only that he lay down with his fathers (*2 Kings* 24:6). *Chronicles* says that the king of [[Bavel|Bāvèl]] bound him with bronze chains to take him away (*2 Chronicles* 36:6). ==The three texts do not join up==, and the ONT does not join them in their place.
 
-The genealogy of *Matthew* 1:11 passes from [[Yoʾshiyyahu|Yoʾshiyyāhū]] to his grandson ==without naming him==.
+The genealogy of *Matthew* 1:11 passes from [[Yoʾshiyyahu|YoʾshiYYāhū]] to his grandson ==without naming him==.
 
 ## See also
 
-His house: [[Yoʾshiyyāhū]] his father, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] his brother, [[Dāwid]] his ancestor.
+His house: [[YoʾshiYYāhū]] his father, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] his brother, [[Dāwid]] his ancestor.
 
-Facing him: [[Yirmeyahu|Yiřməyāhū]], [[Bāřūkh]], [[Néřiyyāhū]] father of [[Barukh|Bāřūkh]].
+Facing him: [[Yirmeyahu|YiřməYāhū]], [[Bāřūkh]], [[NéřiYYāhū]] father of [[Barukh|Bāřūkh]].
 
 His masters: [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. His earlier name: ʾÈlyāqīm.
 
@@ -65,3 +65,5 @@ His masters: [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. His earlier
 ## Source
 
 3079 · יְהוֹיָקִים
+
+Nature : personne

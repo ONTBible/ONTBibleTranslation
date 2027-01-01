@@ -1,4 +1,4 @@
-# Yədāyāh, son of Shimřī
+# YədāYāh, son of Shimřī
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Yədāyāh* / יְדָיָה). The name may mean “Yāh is praised”. *Yāh* is a short form of **YHWH**.
+(*YədāYāh* / יְדָיָה). The name may mean “Yāh is praised”. *Yāh* is a short form of **YHWH**.
 
 ## Zīzāʾ's great-grandfather
 
-When the book of *Chronicles* introduces [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], leader of a clan of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it does not stop at his father. It goes back from son to father. Yədāyāh is the third ancestor in the series (*1 Chronicles* 4:37).
+When the book of *Chronicles* introduces [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], leader of a clan of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it does not stop at his father. It goes back from son to father. YədāYāh is the third ancestor in the series (*1 Chronicles* 4:37).
 
-Another [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] lives after the return from [[Bavel|Bāvèl]]. That one repairs a piece of the wall of [[Yerushalayim|Yəřūshālayim]], right in front of his house (*Nehemiah* 3:10).
+Another [[Yedayah-fils-de-Ḥarumaf|YədāYāh]] lives after the return from [[Bavel|Bāvèl]]. That one repairs a piece of the wall of [[Yerushalayim|Yəřūshālayim]], right in front of his house (*Nehemiah* 3:10).
 
 ## See also
 
@@ -27,7 +27,7 @@ Son: [[ʾAllon|ʾAllōn]].
 
 One other person bears it.
 
-- [[Yedayah-fils-de-Ḥarumaf|Yədāyāh, son of Ḥăřūmaf]]
+- [[Yedayah-fils-de-Ḥarumaf|YədāYāh, son of Ḥăřūmaf]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · יְדָיָה
 
 Several people bear this name; the number 3042 belongs to all of them.
+
+Nature : personne

@@ -33,3 +33,5 @@ Iasōn（イアソーン′）は[[Thessalonike|Thessalonikē]]（セ゚ッサ�
 G2394 · Ἰάσων
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Ἰάσων。
+
+Nature : personne

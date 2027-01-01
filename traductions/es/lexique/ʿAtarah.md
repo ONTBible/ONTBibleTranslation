@@ -14,13 +14,13 @@
 
 ## La otra mujer
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] tenía ya hijos cuando el texto añade: «*Tuvo otra **ʾishshāh**, de nombre ʿĂtāřāh; ella es la madre de [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]*» (*1 Crónicas* 2:26).
+[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] tenía ya hijos cuando el texto añade: «*Tuvo otra **ʾishshāh**, de nombre ʿĂtāřāh; ella es la madre de [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]*» (*1 Crónicas* 2:26).
 
 Solo se le nombra un hijo, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. Pero la lista sigue a la familia de ese hijo mucho más lejos que a la de los otros. Es por él por quien ha quedado el nombre de ʿĂtāřāh, mientras que a la primera mujer no se la nombra con claridad.
 
 ## Ver también
 
-Su **ʾīsh**: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]].
+Su **ʾīsh**: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]].
 
 Su hijo: [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
@@ -33,3 +33,5 @@ Su hijo: [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 ## Source
 
 5851 · עֲטָרָה
+
+Nature : personne

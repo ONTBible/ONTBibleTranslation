@@ -18,7 +18,7 @@ La carta a los Hebreos tiene la mitad de los usos. Habla de la tienda del desier
 
 ### Tiendas de hombres
 
-[[ʾAvraham|ʾAvřāhām]] vive en *skēnais* en el país prometido (*Hebreos* 11:9). En la montaña, [[Kefaʾ|Kéfāʾ]] le propone a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacer «*tres* skēnas, *una para ti, una para* [[Mosheh|Moshèh]], *una para* [[ʾEliyyahu|ʾÉliyyāhū]]» (*Marcos* 9:5).
+[[ʾAvraham|ʾAvřāhām]] vive en *skēnais* en el país prometido (*Hebreos* 11:9). En la montaña, [[Kefaʾ|Kéfāʾ]] le propone a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacer «*tres* skēnas, *una para ti, una para* [[Mosheh|Moshèh]], *una para* [[ʾEliyyahu|ʾÉliYYāhū]]» (*Marcos* 9:5).
 
 ### La última
 

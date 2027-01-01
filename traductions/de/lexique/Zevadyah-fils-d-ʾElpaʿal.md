@@ -1,4 +1,4 @@
-# Zəvadyāh, Sohn von ʾÈlpaʿal
+# ZəvadYāh, Sohn von ʾÈlpaʿal
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה). Der Name bedeutet „Yāh hat ein Geschenk gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה). Der Name bedeutet „Yāh hat ein Geschenk gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## An der Spitze von sieben Brüdern
 
-Nach den Söhnen von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] geht die Liste zu denen von [[ʾElpaʿal|ʾÈlpaʿal]] über. Zəvadyāh wird als erster genannt und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] als letzter (*1. Chronik* 8:17-18). Zwei Verse weiter oben hieß schon [[Zevadyah-fils-de-Beriʿah|ein Sohn von Bəřiʿāh]] so (*1. Chronik* 8:15).
+Nach den Söhnen von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] geht die Liste zu denen von [[ʾElpaʿal|ʾÈlpaʿal]] über. ZəvadYāh wird als erster genannt und [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] als letzter (*1. Chronik* 8:17-18). Zwei Verse weiter oben hieß schon [[Zevadyah-fils-de-Beriʿah|ein Sohn von Bəřiʿāh]] so (*1. Chronik* 8:15).
 
 Ein dritter Mann dieses Namens schließt sich [[Dawid|Dāwid]] in [[Tsiqlag|Tsīqəlag]] an, als dieser vor dem König [[Shaʾul-fils-de-Qish|Shāʾūl]] flieht. Es ist [[Zevadyah-fils-de-Yeroḥam|der Sohn von Yəřoḥām]] (*1. Chronik* 12:8 (12:7)).
 
@@ -28,11 +28,11 @@ Die Brüder: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[S
 
 Fünf weitere Personen tragen ihn.
 
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, Sohn von Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, Sohn von Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, Sohn von Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, Sohn von ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén aus der Familie von ʾImméř]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, Sohn von Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, Sohn von MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, Sohn von Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, Sohn von ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén aus der Familie von ʾImméř]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · זְבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

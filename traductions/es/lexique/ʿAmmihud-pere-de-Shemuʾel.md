@@ -1,4 +1,4 @@
-# ʿAmmīhūd, padre de Shəmūʾél
+# ʿAmmīhūd, padre de ShəmūʾÉl
 
 ## Pronunciación
 
@@ -16,13 +16,13 @@
 
 ## El padre de un hombre elegido
 
-[[Yisraʾel|Yisřāʾél]] va a entrar en [[Kenaʿan|Kənaʿan]]. Hacen falta hombres para repartir la tierra, uno por tribu, y el propio **YHWH** le da la lista a [[Mosheh|Moshèh]]. Para [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], será «[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*, hijo de ʿAmmīhūd*» (*Números* 34:20).
+[[Yisraʾel|YisřāʾÉl]] va a entrar en [[Kenaʿan|Kənaʿan]]. Hacen falta hombres para repartir la tierra, uno por tribu, y el propio **YHWH** le da la lista a [[Mosheh|Moshèh]]. Para [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], será «[[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]*, hijo de ʿAmmīhūd*» (*Números* 34:20).
 
 A ʿAmmīhūd solo se lo conoce por este versículo. Ocho versículos más adelante, otro [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] es padre del jefe elegido para [[Naftali|Naftālī]]. Nada une a los dos hombres, salvo el nombre.
 
 ## Ver también
 
-Su hijo: [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]].
+Su hijo: [[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]].
 
 ## El mismo nombre
 
@@ -30,7 +30,7 @@ Otras cuatro personas lo llevan.
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd, hijo de Laʿdān]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd, hijo de ʿOmřī]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, padre de Pədahʾél]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, padre de PədahʾÉl]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd, padre de Talmay]]
 
 ## Cómo lo sabemos
@@ -44,3 +44,5 @@ Otras cuatro personas lo llevan.
 — · עַמִּיהוּד
 
 Varias personas llevan este nombre; el número 5989 es el de todas ellas.
+
+Nature : personne

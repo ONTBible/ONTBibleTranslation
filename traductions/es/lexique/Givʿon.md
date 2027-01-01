@@ -23,21 +23,21 @@ Luego el día que no termina. Cinco **məlākhīm** de los [[ʾĔmořī]] atacan
 
 Entre los vecinos, el sol y la luna eran dioses: Shamash en [[Bāvèl]], Yarikh en Ugarit. Aquí, al sol y a la luna ==se les habla como a siervos==, y obedecen. El verbo *dōm* significa callar, detenerse, quedarse inmóvil: ¿el sol deja de avanzar, o de quemar? ==El hebreo deja las dos cosas==. El texto remite al *Səfāř ha-Yāshāř* (*Josué* 10:13) — el mismo libro perdido que guardaba el lamento de [[Dāwid]] por [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]] (*2 Samuel* 1:18).
 
-Después, el estanque. Al borde del estanque de Givʿōn, los hombres de [[ʾAvner|ʾAvnéř]] y los de [[Yōʾāv]] se sientan frente a frente. Doce contra doce se levantan, cada uno agarra la cabeza del otro, y caen juntos (*2 Samuel* 2:12-16). Sigue la batalla, y [[ʿĂsāhʾél]] muere en ella. Más tarde, ==cerca de la gran piedra de Givʿōn==, [[Yoʾav|Yōʾāv]] mata a [[ʿĂmāsāʾ]] (*2 Samuel* 20:8-10).
+Después, el estanque. Al borde del estanque de Givʿōn, los hombres de [[ʾAvner|ʾAvnéř]] y los de [[Yōʾāv]] se sientan frente a frente. Doce contra doce se levantan, cada uno agarra la cabeza del otro, y caen juntos (*2 Samuel* 2:12-16). Sigue la batalla, y [[ʿĂsāhʾÉl]] muere en ella. Más tarde, ==cerca de la gran piedra de Givʿōn==, [[Yoʾav|Yōʾāv]] mata a [[ʿĂmāsāʾ]] (*2 Samuel* 20:8-10).
 
-Luego el juramento roto. Bajo [[Dawid|Dāwid]], tres años de hambre. **YHWH** dice por qué: [[Shaʾul-fils-de-Qish|Shāʾūl]], en su celo, hizo morir a unos Givʿonīm — aquellos a quienes [[Yisraʾel|Yisřāʾél]] había jurado (*2 Samuel* 21:1-2). Los Givʿonīm piden siete descendientes de [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] perdona a [[Mefivoshet|Məfīvoshèth]], ==a causa del juramento de **YHWH** entre él y [[Yehonatan|Yəhōnāthān]]==. Entrega a los otros.
+Luego el juramento roto. Bajo [[Dawid|Dāwid]], tres años de hambre. **YHWH** dice por qué: [[Shaʾul-fils-de-Qish|Shāʾūl]], en su celo, hizo morir a unos Givʿonīm — aquellos a quienes [[Yisraʾel|YisřāʾÉl]] había jurado (*2 Samuel* 21:1-2). Los Givʿonīm piden siete descendientes de [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] perdona a [[Mefivoshet|Məfīvoshèth]], ==a causa del juramento de **YHWH** entre él y [[Yehonatan|Yəhōnāthān]]==. Entrega a los otros.
 
 [[Ritspah|Řitspāh]], la madre de dos de ellos, extiende una tela de saco sobre la roca. Desde el comienzo de la cosecha hasta la lluvia, impide que las aves del cielo se posen sobre los cuerpos de día, y las bestias del campo de noche (*2 Samuel* 21:10). Solo entonces se entierra a [[Shaʾul-fils-de-Qish|Shāʾūl]] y a [[Yehonatan|Yəhōnāthān]] en la tumba de [[Qīsh]], «*y **ʾĔlohīm** se dejó ablandar hacia el país*» (*2 Samuel* 21:14).
 
 Por último, el lugar alto. El *mishkān* de **YHWH**, su Morada, se encuentra ==en la altura de Givʿōn== (*1 Crónicas* 16:39). [[Shelomoh|Shəlomoh]] sube allí a ofrecer mil **ʿoloth**, y por la noche, **YHWH** se le aparece en sueños: «*Pide lo que debo darte*», dice **ʾĔlohīm** (*1 Reyes* 3:4-5).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] se acordará de este lugar para decir que **YHWH** se levantará de nuevo, «*como en el valle de Givʿōn*», para hacer su obra — y añade que esta vez ==la obra es extraña== (*Isaías* 28:21). En el contexto, se volverá contra los de [[Yerushalayim|Yəřūshālayim]].
+[[Yeshaʿyahu|YəshaʿYāhū]] se acordará de este lugar para decir que **YHWH** se levantará de nuevo, «*como en el valle de Givʿōn*», para hacer su obra — y añade que esta vez ==la obra es extraña== (*Isaías* 28:21). En el contexto, se volverá contra los de [[Yerushalayim|Yəřūshālayim]].
 
 Un detalle queda abierto: *Josué* 9:7 hace de los Givʿonīm unos [[Ḥiwwī]], *2 Samuel* 21:2 un resto de los [[ʾĔmořī]]. El texto conserva los dos nombres.
 
 ## Ver también
 
-Sus habitantes: [[Ḥiwwī]]. El valle de debajo: [[ʾAyyālōn]]. El que les jura, y luego los defiende: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Los que mueren allí: [[ʿĂsāhʾél]], [[ʿĂmāsāʾ]]. Aquel a quien el juramento salva: [[Mefivoshet|Məfīvoshèth]].
+Sus habitantes: [[Ḥiwwī]]. El valle de debajo: [[ʾAyyālōn]]. El que les jura, y luego los defiende: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Los que mueren allí: [[ʿĂsāhʾÉl]], [[ʿĂmāsāʾ]]. Aquel a quien el juramento salva: [[Mefivoshet|Məfīvoshèth]].
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Sus habitantes: [[Ḥiwwī]]. El valle de debajo: [[ʾAyyālōn]]. El que les ju
 ## Source
 
 1391 · גִּבְעוֹן
+
+Nature : lieu

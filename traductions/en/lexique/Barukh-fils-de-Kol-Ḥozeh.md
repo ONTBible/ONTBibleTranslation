@@ -14,7 +14,7 @@
 
 ## Father of a new inhabitant
 
-A lot is cast to choose those who will leave their villages to live at [[Yerushalayim|Yəřūshālayim]]. The leaders, for their part, settle there of their own accord (*Nehemiah* 11:1). [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], the son of Bāřūkh, is one of them (*Nehemiah* 11:5).
+A lot is cast to choose those who will leave their villages to live at [[Yerushalayim|Yəřūshālayim]]. The leaders, for their part, settle there of their own accord (*Nehemiah* 11:1). [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], the son of Bāřūkh, is one of them (*Nehemiah* 11:5).
 
 Bāřūkh's father bears a rare name, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]. The father of [[Shallun|Shallūn]], who repaired the Fountain Gate, is called the same (*Nehemiah* 3:15). If it is the same man, Bāřūkh and [[Shallun|Shallūn]] are brothers. The text does not say.
 
@@ -22,13 +22,13 @@ Bāřūkh's father bears a rare name, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥoz�
 
 House: [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]], the father.
 
-Son: [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]].
+Son: [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Barukh|Bāřūkh, son of Néřiyyāhū]]
+- [[Barukh|Bāřūkh, son of NéřiYYāhū]]
 - [[Barukh-fils-de-Zabbay|Bāřūkh, son of Zabbay]]
 - [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh, kohén who seals the pledge]]
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · בָּרוּךְ
 
 Several people bear this name; the number 1263 belongs to all of them.
+
+Nature : personne

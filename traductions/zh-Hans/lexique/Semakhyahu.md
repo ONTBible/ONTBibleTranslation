@@ -1,4 +1,4 @@
-# Səmakhyāhū（瑟玛赫雅¯胡¯）
+# SəmakhYāhū（瑟玛赫雅¯胡¯）
 
 ## 读音
 
@@ -11,17 +11,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Səmakhyāhū* / סְמַכְיָהוּ）（瑟玛赫雅¯胡¯）的意思是“**YHWH** 扶住了”，就像扶住一个人，不让他跌倒。
+（*SəmakhYāhū* / סְמַכְיָהוּ）（瑟玛赫雅¯胡¯）的意思是“**YHWH** 扶住了”，就像扶住一个人，不让他跌倒。
 
 ## 这一节的最后一个
 
-Səmakhyāhū（瑟玛赫雅¯胡¯）和 [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）一起，写在这一节的末尾。文本称他们为“*有本事的人*”（*历代志上* 26:7）。人们把他算在 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的儿子里，但希伯来文说的是“他的兄弟”。这个词可以指兄弟，也可以指更远的亲属。他生活在 [[Dawid|Dāwid]]（达¯威德）的时代，和 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）家的其他人一起看守门户。只有他一个人叫这个名字。
+SəmakhYāhū（瑟玛赫雅¯胡¯）和 [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）一起，写在这一节的末尾。文本称他们为“*有本事的人*”（*历代志上* 26:7）。人们把他算在 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）的儿子里，但希伯来文说的是“他的兄弟”。这个词可以指兄弟，也可以指更远的亲属。他生活在 [[Dawid|Dāwid]]（达¯威德）的时代，和 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）家的其他人一起看守门户。只有他一个人叫这个名字。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|Řəfāʾél]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）和 [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）。
+兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|ŘəfāʾÉl]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）和 [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@ Səmakhyāhū（瑟玛赫雅¯胡¯）和 [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīh�
 ## Source
 
 5565 · סְמַכְיָהוּ
+
+Nature : personne

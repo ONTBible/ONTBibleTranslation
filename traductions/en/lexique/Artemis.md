@@ -47,3 +47,5 @@ Her city: [[Efesos]]. The man who makes his living from her: [[Demetrios-l-orfev
 G735 · Ἄρτεμις
 
 This name comes to us only from the Greek.
+
+Nature : dieu

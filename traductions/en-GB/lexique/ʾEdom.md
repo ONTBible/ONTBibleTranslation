@@ -21,9 +21,9 @@ The name is ancient. A papyrus from [[Mitsrayim|Mitsřayim]], at the end of the 
 
 ## What the corpus does with it
 
-==A brother who has kings before the other.== *Genesis* 36 gives the list of the kings who reigned in ʾĔdōm “*before any king reigned over the sons of [[Yisřāʾél]]*” (36:31). The book does not curse them: it counts them.
+==A brother who has kings before the other.== *Genesis* 36 gives the list of the kings who reigned in ʾĔdōm “*before any king reigned over the sons of [[YisřāʾÉl]]*” (36:31). The book does not curse them: it counts them.
 
-==The road refused.== In the desert, [[Moshèh]] sends messengers (*malʾākhīm*) from [[Qādésh]] to the king of ʾĔdōm: “*thus speaks your brother [[Yisřāʾél]]*” (*Numbers* 20:14). He asks only to pass by the king's road, without touching the wells. ʾĔdōm refuses, and comes out to meet him in arms; [[Yisřāʾél]] goes the long way around.
+==The road refused.== In the desert, [[Moshèh]] sends messengers (*malʾākhīm*) from [[Qādésh]] to the king of ʾĔdōm: “*thus speaks your brother [[YisřāʾÉl]]*” (*Numbers* 20:14). He asks only to pass by the king's road, without touching the wells. ʾĔdōm refuses, and comes out to meet him in arms; [[YisřāʾÉl]] goes the long way around.
 
 ==The law keeps the bond.== “*You shall not loathe the ʾĂdomī, for he is your brother*” (*Deuteronomy* 23:8 (23:7)).
 
@@ -47,7 +47,7 @@ The man whose name it bears: [[ʿÉsāw]].
 
 Its mountain: [[Séʿīř]]. Its houses: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[ʿĂmāléq]].
 
-The brother across from it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]].
+The brother across from it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[YisřāʾÉl]].
 
 ## How we know this
 
@@ -61,3 +61,5 @@ The brother across from it: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřā�
 
 123 · אֱדוֹם
 G2401 · Ἰδουμαία
+
+Nature : personne · peuple · lieu

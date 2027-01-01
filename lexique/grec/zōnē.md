@@ -8,7 +8,7 @@
 
 Une bande de cuir ou d'étoffe serre le vêtement autour du corps : c'est la (*zōnē* / ζώνη), la ceinture. Notre mot « zone » en vient. On y glisse sa monnaie, et les Douze doivent partir sans : ni or, ni argent, ni cuivre « *dans vos* zōnas » (*Matthieu* 10:9).
 
-Une ceinture peut faire reconnaître un homme. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] porte « *une* zōnēn *de cuir autour des reins* » (*Matthieu* 3:4). Un roi avait reconnu [[ʾEliyyahu|ʾÉliyyāhū]] à son poil et à sa ceinture de cuir (*2 Rois* 1:8). [[Agabos]] prend celle de [[Shaʾul-de-Tarsos|Shāʾūl]], s'en lie les pieds et les mains, et annonce que l'homme « *à qui est cette* zōnē » sera lié de même (*Actes* 21:11).
+Une ceinture peut faire reconnaître un homme. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] porte « *une* zōnēn *de cuir autour des reins* » (*Matthieu* 3:4). Un roi avait reconnu [[ʾEliyyahu|ʾÉliYYāhū]] à son poil et à sa ceinture de cuir (*2 Rois* 1:8). [[Agabos]] prend celle de [[Shaʾul-de-Tarsos|Shāʾūl]], s'en lie les pieds et les mains, et annonce que l'homme « *à qui est cette* zōnē » sera lié de même (*Actes* 21:11).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend six fois sur dix (*ʾavnét* / אַבְנֵט | *zōnē* / ζώνη), « la ceinture ». Elle fait partie des vêtements du **kohén** (*Exode* 28:4). Dans l'*Apocalypse*, elle est d'or et se porte sur la poitrine (*Apocalypse* 1:13).
 

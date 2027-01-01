@@ -12,7 +12,7 @@
 
 La (*siagōn* / σιαγών) est d'abord un os : la mâchoire, celle d'un homme, d'un bœuf, d'un chameau. Le mot désigne aussi la joue qui la couvre.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'écrit 7 fois sur 8 pour (*ləḥī* / לְחִי | *siagōn* / σιαγών), la mâchoire. L'hébreu connaît déjà le coup à cet endroit. [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] frappe [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] sur la joue, et lui demande par où la **Řūaḥ** de **YHWH** est passée pour lui parler (*1 Rois* 22:24).
+La Septante, la traduction grecque de la Bible hébraïque, l'écrit 7 fois sur 8 pour (*ləḥī* / לְחִי | *siagōn* / σιαγών), la mâchoire. L'hébreu connaît déjà le coup à cet endroit. [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]] frappe [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] sur la joue, et lui demande par où la **Řūaḥ** de **YHWH** est passée pour lui parler (*1 Rois* 22:24).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'un coup semblable : « *quiconque te gifle sur la* siagona *droite, tourne vers lui aussi l'autre* » (*Matthieu* 5:39). *Luc* 6:29 ne dit pas laquelle : « *À celui qui te frappe sur la* siagona, *présente aussi l'autre* ».
 

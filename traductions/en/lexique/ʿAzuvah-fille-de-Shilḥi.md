@@ -45,3 +45,5 @@ One other person bears it.
 — · עֲזוּבָה
 
 Several people bear this name; the number 5806 belongs to all of them.
+
+Nature : personne

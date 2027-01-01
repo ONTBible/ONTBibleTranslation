@@ -24,3 +24,5 @@ Makhnadvay is like no other name in the Bible, and it is read only here. It open
 ## Source
 
 4367 · מַכְנַדְבַי
+
+Nature : personne

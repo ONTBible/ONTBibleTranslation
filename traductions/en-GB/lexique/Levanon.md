@@ -12,7 +12,7 @@
 
 Ləvānōn (*Ləvānōn* / לְבָנוֹן) is ==Lebanon==. In it you can hear *lāvān*, ==white==, and that is probably the meaning of the name. White with what? The corpus does not say.
 
-Perhaps with its pale cliffs. Perhaps with its snow: “*does the snow of the Ləvānōn leave the rock?*”, asks [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 18:14). In both cases, ==it was named from below==, by people looking at it from far away.
+Perhaps with its pale cliffs. Perhaps with its snow: “*does the snow of the Ləvānōn leave the rock?*”, asks [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 18:14). In both cases, ==it was named from below==, by people looking at it from far away.
 
 [[Moshèh]] too looks at it from far away. At the end of his life, he begs to be allowed to cross over and see “*this good mountain and the Ləvānōn*” (*Deuteronomy* 3:25). He will not cross over.
 
@@ -28,7 +28,7 @@ The whole East wanted it. Ships carried it to [[Mitsrayim|Mitsřayim]]. Kings of
 
 ## The highest, cut down
 
-When people wanted to say “great”, they said cedar of the Ləvānōn. [[Yeḥezqeʾl|Yəḥèzqéʾl]] takes the image and pushes it to the end. [[ʾAssur|ʾAshshūř]] was a cedar of the Ləvānōn, higher than all the trees. The birds nested in its branches, the animals gave birth beneath it, and whole peoples lived in its shade (*Ezekiel* 31:3-6).
+When people wanted to say “great”, they said cedar of the Ləvānōn. [[Yeḥezqeʾl|YəḥèzqÉʾl]] takes the image and pushes it to the end. [[ʾAssur|ʾAshshūř]] was a cedar of the Ləvānōn, higher than all the trees. The birds nested in its branches, the animals gave birth beneath it, and whole peoples lived in its shade (*Ezekiel* 31:3-6).
 
 “*His **lév** rose up with his height*” (*Ezekiel* 31:10). So it is cut down. Its branches fall into the valleys, and ==those who lived in its shade go away== (31:12).
 
@@ -36,7 +36,7 @@ The Psalm does not keep the same lesson. The **tsaddīq**, it says, “*will gro
 
 ## In the Book of Giants
 
-In the *Sefar Gibbaraya*, one of the **gibbarayaʾ** dreams of trees that rise, and wakes up short of breath. Anyone who has read [[Yeḥezqeʾl|Yəḥèzqéʾl]] understands his fear: ==he knows how trees that are too high end up==.
+In the *Sefar Gibbaraya*, one of the **gibbarayaʾ** dreams of trees that rise, and wakes up short of breath. Anyone who has read [[Yeḥezqeʾl|YəḥèzqÉʾl]] understands his fear: ==he knows how trees that are too high end up==.
 
 ## See also
 
@@ -58,3 +58,5 @@ In the *Sefar Gibbaraya*, one of the **gibbarayaʾ** dreams of trees that rise, 
 ## Source
 
 3844 · לְבָנוֹן
+
+Nature : lieu

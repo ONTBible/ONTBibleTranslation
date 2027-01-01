@@ -1,4 +1,4 @@
-# Shəmaʿyāh（舍玛鄂雅¯°），Ḥashshūv（海什舒¯弗）的儿子
+# ShəmaʿYāh（舍玛鄂雅¯°），Ḥashshūv（海什舒¯弗）的儿子
 
 ## 读音
 
@@ -11,13 +11,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāh* / שְׁמַעְיָה）（舍玛鄂雅¯°）的意思是“Yāh 听见了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ShəmaʿYāh* / שְׁמַעְיָה）（舍玛鄂雅¯°）的意思是“Yāh 听见了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 284 人里的第一个
 
 从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）需要有人住。于是抽签：每十个人里，有一个离开自己的村子搬进城（*尼希米记* 11:1）。在圣所周围供职的 [[Lewi|Ləwiyyim]]（乐威伊易姆），城里有 284 人（*尼希米记* 11:18）。
 
-在两份居民名单里，Shəmaʿyāh（舍玛鄂雅¯°）都写在这群人的最前面（*历代志上* 9:14 和 *尼希米记* 11:15）。他出自 [[Merari|Məřāřī]]（默喇¯哩¯）一支。在第一份名单里，再过两节，又有另一个 [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]（舍玛鄂雅¯°），是 [[Galal-fils-de-Yedutun|Gālāl]]（加¯拉¯勒）的儿子。
+在两份居民名单里，ShəmaʿYāh（舍玛鄂雅¯°）都写在这群人的最前面（*历代志上* 9:14 和 *尼希米记* 11:15）。他出自 [[Merari|Məřāřī]]（默喇¯哩¯）一支。在第一份名单里，再过两节，又有另一个 [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]]（舍玛鄂雅¯°），是 [[Galal-fils-de-Yedutun|Gālāl]]（加¯拉¯勒）的儿子。
 
 ## 另见
 
@@ -27,26 +27,26 @@
 
 另有 20 个人也叫这个名字。
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 Shəmaʿyāh（舍玛鄂雅¯°）]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|第二个 Ḥāřim（海¯哩姆）家族的 Shəmaʿyāh（舍玛鄂雅¯°）]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh（舍玛鄂雅¯°），ʾĔlītsāfān（艾˘利¯察¯法¯恩）子孙的首领]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh（舍玛鄂雅¯°），Yədūthūn（耶杜¯素¯恩）的后代]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh（舍玛鄂雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh（舍玛鄂雅¯°），Dəlāyāh（得拉¯雅¯°）的儿子]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh（舍玛鄂雅¯°），Gālāl（加¯拉¯勒）的儿子]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh（舍玛鄂雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh（舍玛鄂雅¯°），Yōʾél（约¯埃勒）的儿子]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh（舍玛鄂雅¯°），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh（舍玛鄂雅¯°），看守东门的人]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh（舍玛鄂雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh（舍玛鄂雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh（舍玛鄂雅¯°），Nèḥĕlāmī（聂鹤˘拉¯米¯）]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh（舍玛鄂雅¯°），记录二十四个班次的文士]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh（舍玛鄂雅¯°），城墙庆典上的乐手]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh（舍玛鄂雅¯°），Řəḥavʿām（叻海弗亚¯姆）时代的 nāvīʾ（纳¯维¯′）]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh（舍玛鄂雅¯°），出席城墙庆典的人]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh（舍玛鄂雅¯°），Shimřī（席姆哩¯）的父亲]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh（舍玛鄂雅¯°），Ḥattūsh（海特图¯什）的父亲]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ʾĂdonīqām（阿˘多尼¯喀¯姆）家族的 ShəmaʿYāh（舍玛鄂雅¯°）]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|第二个 Ḥāřim（海¯哩姆）家族的 ShəmaʿYāh（舍玛鄂雅¯°）]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh（舍玛鄂雅¯°），ʾĔlītsāfān（艾˘利¯察¯法¯恩）子孙的首领]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh（舍玛鄂雅¯°），Yədūthūn（耶杜¯素¯恩）的后代]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh（舍玛鄂雅¯°），被差到 ʾIddō（以德多¯）那里的人]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh（舍玛鄂雅¯°），DəlāYāh（得拉¯雅¯°）的儿子]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh（舍玛鄂雅¯°），Gālāl（加¯拉¯勒）的儿子]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh（舍玛鄂雅¯°），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh（舍玛鄂雅¯°），YōʾÉl（约¯埃勒）的儿子]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh（舍玛鄂雅¯°），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh（舍玛鄂雅¯°），看守东门的人]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh（舍玛鄂雅¯°），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh（舍玛鄂雅¯°），从 Bāvèl（巴¯苇勒）回来的 kohén（科亥恩）]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh（舍玛鄂雅¯°），Nèḥĕlāmī（聂鹤˘拉¯米¯）]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh（舍玛鄂雅¯°），记录二十四个班次的文士]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh（舍玛鄂雅¯°），城墙庆典上的乐手]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh（舍玛鄂雅¯°），Řəḥavʿām（叻海弗亚¯姆）时代的 nāvīʾ（纳¯维¯′）]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh（舍玛鄂雅¯°），出席城墙庆典的人]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh（舍玛鄂雅¯°），Shimřī（席姆哩¯）的父亲]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh（舍玛鄂雅¯°），Ḥattūsh（海特图¯什）的父亲]]
 
 ## 我们从哪里知道
 
@@ -60,3 +60,5 @@
 — · שְׁמַעְיָה
 
 叫这个名字的不止一个人；编号 8098 是他们共用的。
+
+Nature : personne

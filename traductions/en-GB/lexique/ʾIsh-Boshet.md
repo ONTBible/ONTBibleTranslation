@@ -14,7 +14,7 @@
 
 ## Put on the throne by another
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] has died in war with three of his sons. [[ʾAvner|ʾAvnéř]], the commander of his army, takes ʾĪsh-Boshèth, brings him to the other side of the [[Yarden|Yařdén]], to [[Maḥanayim|Maḥănayim]], and makes him **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. He is forty years old. His reign lasts two years (*2 Samuel* 2:10).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] has died in war with three of his sons. [[ʾAvner|ʾAvnéř]], the commander of his army, takes ʾĪsh-Boshèth, brings him to the other side of the [[Yarden|Yařdén]], to [[Maḥanayim|Maḥănayim]], and makes him **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. He is forty years old. His reign lasts two years (*2 Samuel* 2:10).
 
 The tribe of [[Yehudah|Yəhūdāh]] does not recognize him. It follows [[Dawid|Dāwid]], who reigns in [[Ḥevron|Ḥèvřōn]]. The war between the two houses is long.
 
@@ -49,3 +49,5 @@ Brothers and sisters: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul
 ## Source
 
 378 · אִישׁ־בֹּשֶׁת
+
+Nature : personne

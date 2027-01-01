@@ -34,3 +34,5 @@ The tribe: [[Yissakhar|Yissākhāř]]. Those who receive it: [[Lewi|the Ləwiyyi
 — · קֶדֶשׁ
 
 The number 6943 is also used for [[Qedesh-de-Naftali|Qèdèsh]] of [[Naftali|Naftālī]].
+
+Nature : lieu

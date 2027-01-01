@@ -30,3 +30,5 @@ Das Haus: [[Hagri|Hagřī]], der Vater.
 ## Source
 
 4006 · מִבְחָר
+
+Nature : personne

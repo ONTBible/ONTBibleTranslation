@@ -13,7 +13,7 @@
 
 ## El último sello de todos
 
-La lista de los que firman empieza por [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el gobernador. Luego vienen los **kohănīm**, los [[Lewi|Ləwiyyim]] y cuarenta y cuatro jefes del pueblo. Baʿănāh cierra la lista (*Nehemías* 10:28 (10:27)). Después de él, el texto ya no da nombres: el resto del pueblo, con las mujeres, los hijos y las hijas, se compromete a su vez. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] era también el último de los jefes vueltos de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]] (*Nehemías* 7:7). Nada dice que los dos estén vinculados.
+La lista de los que firman empieza por [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el gobernador. Luego vienen los **kohănīm**, los [[Lewi|Ləwiyyim]] y cuarenta y cuatro jefes del pueblo. Baʿănāh cierra la lista (*Nehemías* 10:28 (10:27)). Después de él, el texto ya no da nombres: el resto del pueblo, con las mujeres, los hijos y las hijas, se compromete a su vez. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] era también el último de los jefes vueltos de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]] (*Nehemías* 7:7). Nada dice que los dos estén vinculados.
 
 ## El mismo nombre
 
@@ -35,3 +35,5 @@ Otras tres personas lo llevan.
 — · בַּעֲנָה
 
 Varias personas llevan este nombre; el número 1196 es el de todas ellas.
+
+Nature : personne

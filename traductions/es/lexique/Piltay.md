@@ -10,7 +10,7 @@
 
 ## Justo después de un hueco en el texto
 
-La lista de los jefes de **kohănīm** sigue un ritmo sencillo: para tal familia, tal hombre. De pronto, falta un nombre: «*Para [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]; para [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]; para [[Maʿazyah|Mōʿadyāh]], Piltāy*» (*Nehemías* 12:17). El jefe de [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ha desaparecido, probablemente olvidado por un copista. Piltāy viene justo después. Dirige la familia de [[Maʿazyah|Mōʿadyāh]], llamada en otro lugar [[Maʿazyah|Maʿadyāh]] (*Nehemías* 12:5).
+La lista de los jefes de **kohănīm** sigue un ritmo sencillo: para tal familia, tal hombre. De pronto, falta un nombre: «*Para [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]; para [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]; para [[Maʿazyah|MōʿadYāh]], Piltāy*» (*Nehemías* 12:17). El jefe de [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ha desaparecido, probablemente olvidado por un copista. Piltāy viene justo después. Dirige la familia de [[Maʿazyah|MōʿadYāh]], llamada en otro lugar [[Maʿazyah|MaʿadYāh]] (*Nehemías* 12:5).
 
 ## Cómo lo sabemos
 
@@ -21,3 +21,5 @@ La lista de los jefes de **kohănīm** sigue un ritmo sencillo: para tal familia
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

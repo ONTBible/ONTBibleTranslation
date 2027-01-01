@@ -64,4 +64,4 @@
 
 430 · אֱלֹהִים
 
-Nature : mot
+Nature : nom divin

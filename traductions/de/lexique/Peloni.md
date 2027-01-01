@@ -12,13 +12,13 @@
 
 ## Zwei Kämpfer, ein Beiname
 
-Zwei Männer von [[Dawid|Dāwid]] heißen „der Pəlōnī“: [[Ḥelets-le-Peloni|Ḥèlèts]] (*1. Chronik* 11:27; 27:10) und [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]] (*1. Chronik* 11:36).
+Zwei Männer von [[Dawid|Dāwid]] heißen „der Pəlōnī“: [[Ḥelets-le-Peloni|Ḥèlèts]] (*1. Chronik* 11:27; 27:10) und [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]] (*1. Chronik* 11:36).
 
 Man kennt keinen Ort und keine Familie dieses Namens. Nun nennt die Schwesterliste in *2. Samuel* [[Ḥelets-le-Peloni|Ḥèlèts]] „*den Paltī*“ (*2. Samuel* 23:26). Deshalb denkt man an einen Abschreibfehler. Ein Schreiber, der den Beinamen nicht mehr lesen konnte, hat vielleicht „Soundso“ an seine Stelle gesetzt. Das ist eine Vermutung.
 
 ## Siehe auch
 
-Die diesen Beinamen tragen: [[Ḥelets-le-Peloni|Ḥèlèts]] und [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]].
+Die diesen Beinamen tragen: [[Ḥelets-le-Peloni|Ḥèlèts]] und [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Die diesen Beinamen tragen: [[Ḥelets-le-Peloni|Ḥèlèts]] und [[ʾAḥiyyah-
 ## Source
 
 6397 · פְּלוֹנִי
+
+Nature : personne

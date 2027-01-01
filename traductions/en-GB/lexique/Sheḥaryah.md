@@ -1,4 +1,4 @@
-# Shəḥařyāh
+# ShəḥařYāh
 
 ## Pronunciation
 
@@ -12,17 +12,17 @@
 
 ## The **Shém**
 
-(*Shəḥařyāh* / שְׁחַרְיָה). The name ends with *Yāh*, the short form of **YHWH**. The beginning comes from a verb, *shāḥař*, to seek from early morning. The meaning would be: “Yāh has sought”.
+(*ShəḥařYāh* / שְׁחַרְיָה). The name ends with *Yāh*, the short form of **YHWH**. The beginning comes from a verb, *shāḥař*, to seek from early morning. The meaning would be: “Yāh has sought”.
 
 ## Seeking at dawn
 
-This verb comes from the word “dawn”. It tells of the eagerness of someone who gets up early to find. Shəḥařyāh is the second son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:26). A man on the same list, [[Shaḥarayim|Shaḥăřayim]], also has a name close to dawn. We read nothing else about this son.
+This verb comes from the word “dawn”. It tells of the eagerness of someone who gets up early to find. ShəḥařYāh is the second son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:26). A man on the same list, [[Shaḥarayim|Shaḥăřayim]], also has a name close to dawn. We read nothing else about this son.
 
 ## See also
 
 House: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], the father.
 
-Brothers: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] and [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Brothers: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] and [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brothers: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyā
 ## Source
 
 7841 · שְׁחַרְיָה
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 192 · אֱוִיל מְרֹדַךְ
+
+Nature : personne

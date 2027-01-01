@@ -31,3 +31,5 @@ The other place of exile: [[Gozan|Gōzān]]. The defeated **mèlèkh**: [[Hoshea
 ## Source
 
 2477 · חֲלַח
+
+Nature : lieu

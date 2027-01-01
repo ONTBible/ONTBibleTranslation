@@ -1,4 +1,4 @@
-# Ḥăsadyāh
+# ḤăsadYāh
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Ḥăsadyāh* / חֲסַדְיָה). The name means “Yāh is good and faithful”. In it we hear the word **ḥèsèd**, the kindness that keeps its word. *Yāh* is a short form of **YHWH**.
+(*ḤăsadYāh* / חֲסַדְיָה). The name means “Yāh is good and faithful”. In it we hear the word **ḥèsèd**, the kindness that keeps its word. *Yāh* is a short form of **YHWH**.
 
 ## Two brothers, the same word
 
-Ḥăsadyāh is a son of [[Zerubbavel|Zəřubbāvèl]], the leader who brought captives back from [[Bavel|Bāvèl]]. He is the fourth of the five sons named together (*1 Chronicles* 3:20). The fifth, right after him, is called [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. So the father put the word **ḥèsèd** into the names of two boys. No one else in the Bible is called Ḥăsadyāh.
+ḤăsadYāh is a son of [[Zerubbavel|Zəřubbāvèl]], the leader who brought captives back from [[Bavel|Bāvèl]]. He is the fourth of the five sons named together (*1 Chronicles* 3:20). The fifth, right after him, is called [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. So the father put the word **ḥèsèd** into the names of two boys. No one else in the Bible is called ḤăsadYāh.
 
 ## See also
 
 House: [[Zerubbavel|Zəřubbāvèl]], the father.
 
-Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] and [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] and [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah
 ## Source
 
 2619 · חֲסַדְיָה
+
+Nature : personne

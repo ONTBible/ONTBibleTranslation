@@ -68,3 +68,5 @@
 ## Source
 
 87 · אַבְרָם
+
+Nature : personne

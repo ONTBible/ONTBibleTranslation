@@ -23,7 +23,7 @@ L'ONT ne tranche pas.
 
 Les récits plus tardifs ont choisi : c'est quelqu'un. Chez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], ʿĂzāʾzél est l'un des **ʿīřīn** qui ont quitté leur garde. Il apprend aux hommes à faire des épées et des boucliers, et aussi les bracelets et le fard des yeux (*1 Hénoch* 8:1).
 
-Sa peine ressemble au rite. [[Rafaʾel|Řāfāʾél]] reçoit l'ordre de lui lier les mains et les pieds et de le jeter dans une ouverture du désert, sous des pierres rudes. « *Attribue-lui toute la* **ḥattāʾth** » (*1 Hénoch* 10:4-8). ==Le désert, et la charge de tous sur un seul.== Beaucoup de savants pensent que ce récit relit le bouc du *Lévitique*. Lui-même ne le dit pas.
+Sa peine ressemble au rite. [[Rafaʾel|ŘāfāʾÉl]] reçoit l'ordre de lui lier les mains et les pieds et de le jeter dans une ouverture du désert, sous des pierres rudes. « *Attribue-lui toute la* **ḥattāʾth** » (*1 Hénoch* 10:4-8). ==Le désert, et la charge de tous sur un seul.== Beaucoup de savants pensent que ce récit relit le bouc du *Lévitique*. Lui-même ne le dit pas.
 
 Dans le *Ḥăzōn ʾAvřāhām*, il paraît en oiseau impur, et vient parler à [[ʾAvraham|ʾAvřāhām]] pendant qu'il offre.
 
@@ -36,7 +36,7 @@ Où le **shém** revient : *Wa-yiqřāʾ* 16, le bouc envoyé au désert.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est quatre fois, toutes en Lévitique 16 (versets 8, 10 et 26).
-- [Talmud de Babylone, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), pour la falaise dure. Le même passage rapporte une autre lecture : le bouc répare la faute de deux êtres tombés, ʿUzzāʾ et ʿĂzāʾél.
+- [Talmud de Babylone, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), pour la falaise dure. Le même passage rapporte une autre lecture : le bouc répare la faute de deux êtres tombés, ʿUzzāʾ et ʿĂzāʾÉl.
 - ==Klein==, dictionnaire étymologique de l'hébreu, et ==Ben-Yehuda==, *Thesaurus*, à l'entrée עֲזָאזֵל, pour les autres lectures. Ben-Yehuda note que l'origine n'est pas éclaircie.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917, chapitres 8 et 10.
 - [Andrei Orlov, *Azazel as the Celestial Scapegoat*](https://www.marquette.edu/maqom/azazelscapegoat.html), 2009, pour le rapprochement entre le bouc et l'être tombé, et pour l'oiseau du *Ḥăzōn ʾAvřāhām*.
@@ -46,3 +46,5 @@ Où le **shém** revient : *Wa-yiqřāʾ* 16, le bouc envoyé au désert.
 5799 · עֲזָאזֵל
 
 On lit ce nom en *Lévitique* 16:8.
+
+Nature : messager

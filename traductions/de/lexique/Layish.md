@@ -27,3 +27,5 @@ Der Sohn: [[Palti-fils-de-Layish|Paltī]].
 ## Source
 
 3889 · לַיִשׁ
+
+Nature : personne

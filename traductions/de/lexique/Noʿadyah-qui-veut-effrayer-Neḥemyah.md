@@ -1,4 +1,4 @@
-# Nōʿadyāh, die Nəḥèmyāh Angst machen will
+# NōʿadYāh, die NəḥèmYāh Angst machen will
 
 ## Aussprache
 
@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*Nōʿadyāh* / נוֹעַדְיָה) bedeutet „Begegnung mit Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*NōʿadYāh* / נוֹעַדְיָה) bedeutet „Begegnung mit Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Eine Frau gegen den Statthalter
 
-Nōʿadyāh wird *nəvīʾāh* genannt. Das ist die weibliche Form von **nāvīʾ**: jemand, der das Wort Gottes trägt. Ihr Name steht in einem Gebet von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufbaut. Er bittet Gott, sich an das zu erinnern, was [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] und [[Sanvallat]] getan haben. Er fügt Nōʿadyāh hinzu und „*den Rest der **nəvīʾīm**, die mir Angst machten*“ (*Nehemia* 6:14).
+NōʿadYāh wird *nəvīʾāh* genannt. Das ist die weibliche Form von **nāvīʾ**: jemand, der das Wort Gottes trägt. Ihr Name steht in einem Gebet von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufbaut. Er bittet Gott, sich an das zu erinnern, was [[Toviyyah-l-ʿAmmoni|TōviYYāh]] und [[Sanvallat]] getan haben. Er fügt NōʿadYāh hinzu und „*den Rest der **nəvīʾīm**, die mir Angst machten*“ (*Nehemia* 6:14).
 
-Man weiß nicht, was sie gesagt oder getan hat. Aus dieser ganzen Gruppe ist sie die Einzige, die [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] beim Namen nennt.
+Man weiß nicht, was sie gesagt oder getan hat. Aus dieser ganzen Gruppe ist sie die Einzige, die [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] beim Namen nennt.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh, Sohn von Binnūy]]
+- [[Noʿadyah-fils-de-Binnuy|NōʿadYāh, Sohn von Binnūy]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · נוֹעַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5129 gehört ihnen allen.
+
+Nature : personne

@@ -36,3 +36,5 @@ Seine Städte, die der Text kennt: [[Assos]], [[Pergamos]], [[Adramuttion]]. Man
 ## Source
 
 G3465 · Μυσία
+
+Nature : lieu

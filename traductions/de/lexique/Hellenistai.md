@@ -37,3 +37,5 @@ Die ihnen gegenüberstehen: [[Hebraioi|ʿIvřīm]]. Das Volk, von dem ihr Name k
 ## Source
 
 G1675 · Ἑλληνιστής
+
+Nature : peuple

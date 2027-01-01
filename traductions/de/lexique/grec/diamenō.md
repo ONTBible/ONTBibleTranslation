@@ -12,7 +12,7 @@
 
 Der Satz kommt aus *Psalmen* 102:27 (102:26). Im Hebräischen steht dort das Verb (*ʿāmad* / עָמַד | *diamenō* / διαμένω), stehen. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steckt es hinter fünf von zehn verglichenen Stellen.
 
-Das Wort gilt auch für Menschen: „*Ihr seid es, die in meinen Prüfungen bei mir* diamemenēkotes“ (*Lukas* 22:28). Es gilt für einen Zustand: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kommt aus dem Tempel und bleibt stumm (*Lukas* 1:22). Und Spötter sagen damit, dass sich nichts bewegt: „*Alles* diamenei *so seit dem Anfang der Schöpfung*“ (*2. Petrus* 3:4).
+Das Wort gilt auch für Menschen: „*Ihr seid es, die in meinen Prüfungen bei mir* diamemenēkotes“ (*Lukas* 22:28). Es gilt für einen Zustand: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kommt aus dem Tempel und bleibt stumm (*Lukas* 1:22). Und Spötter sagen damit, dass sich nichts bewegt: „*Alles* diamenei *so seit dem Anfang der Schöpfung*“ (*2. Petrus* 3:4).
 
 ## Woher wir das wissen
 

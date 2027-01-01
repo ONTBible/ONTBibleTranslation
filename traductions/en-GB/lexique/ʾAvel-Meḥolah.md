@@ -20,7 +20,7 @@ It is night. The three hundred men of [[Gidʿon|Gidʿōn]] blow the *shōfāř*,
 
 ## The town of ʾĔlīshāʿ
 
-**YHWH** sends [[ʾEliyyahu|ʾÉliyyāhū]] to anoint a **nāvīʾ** in his own place: “[[ʾElishaʿ|ʾĔlīshāʿ]], *son of [[Shafat-pere-d-ʾElishaʿ|Shāfāt]], from ʾĀvél Məḥōlāh*” (*1 Kings* 19:16). ==This is where [[ʾElishaʿ|ʾĔlīshāʿ]] comes from.== When [[ʾEliyyahu|ʾÉliyyāhū]] finds him, he is ploughing, with twelve pairs of oxen (19:19).
+**YHWH** sends [[ʾEliyyahu|ʾÉliYYāhū]] to anoint a **nāvīʾ** in his own place: “[[ʾElishaʿ|ʾĔlīshāʿ]], *son of [[Shafat-pere-d-ʾElishaʿ|Shāfāt]], from ʾĀvél Məḥōlāh*” (*1 Kings* 19:16). ==This is where [[ʾElishaʿ|ʾĔlīshāʿ]] comes from.== When [[ʾEliyyahu|ʾÉliYYāhū]] finds him, he is ploughing, with twelve pairs of oxen (19:19).
 
 Under [[Shelomoh|Shəlomoh]], the town marks one end of the district of [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], with [[Megiddo|Məgiddō]] and [[Bet-Sheʾan|Béth Shəʾān]] (*1 Kings* 4:12).
 
@@ -30,15 +30,17 @@ In the valley of the [[Yarden|Yařdén]], south of [[Bet-Sheʾan|Béth Shəʾān
 
 ## See also
 
-A man called “the Məḥolāthī”, probably from here: [[ʿAdriʾel|ʿAdřīʾél]], to whom [[Shaʾul-fils-de-Qish|Shāʾūl]] gave his daughter.
+A man called “the Məḥolāthī”, probably from here: [[ʿAdriʾel|ʿAdřīʾÉl]], to whom [[Shaʾul-fils-de-Qish|Shāʾūl]] gave his daughter.
 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name is written in it three times, and the three verses have been reread.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָבֵל: “meadow of the dance”.
-- [“Abel-meholah”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html): the distance given by Eusebius and Jerome, and the probable link with ʿAdřīʾél.
+- [“Abel-meholah”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/abel-meholah.html): the distance given by Eusebius and Jerome, and the probable link with ʿAdřīʾÉl.
 - [“Abel-meholah”, English *Wikipedia*](https://en.wikipedia.org/wiki/Abel-meholah): Tell Abu Sus, and the fact that the location is not certain.
 
 ## Source
 
 65 · אָבֵל מְחוֹלָה
+
+Nature : lieu

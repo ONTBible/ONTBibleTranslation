@@ -16,7 +16,7 @@
 
 ## De dónde viene
 
-Es de la casa de [[Dāwid]]: nieto de [[Yehoyakhin|Yəkhonyāh]], el rey llevado al exilio (*1 Crónicas* 3:17-19). Dos genealogías no dicen exactamente lo mismo. *Esdras* y *Hageo* lo llaman ==hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Esdras* 3:2; *Ageo* 1:1); *1 Crónicas* 3:19 lo llama ==hijo de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, hermano de [[Sheʾaltiʾel|Shəʾaltīʾél]]. El texto conserva las dos, y no las concilia.
+Es de la casa de [[Dāwid]]: nieto de [[Yehoyakhin|YəkhonYāh]], el rey llevado al exilio (*1 Crónicas* 3:17-19). Dos genealogías no dicen exactamente lo mismo. *Esdras* y *Hageo* lo llaman ==hijo de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]== (*Esdras* 3:2; *Ageo* 1:1); *1 Crónicas* 3:19 lo llama ==hijo de [[Pedayah-pere-de-Zerubbavel|PədāYāh]]==, hermano de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]. El texto conserva las dos, y no las concilia.
 
 *Hageo* le da un título: ==*paḥath [[Yehudah|Yəhūdāh]]*, gobernador de [[Yehudah|Yəhūdāh]]== (1:1). La palabra *pèḥāh* viene del acadio; los libros de la época persa la emplean para los gobernadores del rey.
 
@@ -32,7 +32,7 @@ Luego las obras se detienen, durante años (4:24).
 
 [[Ḥaggai|Ḥaggay]] viene a hacer la pregunta que todo el mundo evita: «*¿quién de ustedes vio esta casa en su primera* **kāvōd***? ¿Y cómo la ven ahora? ¿No es como nada a sus ojos?*» (*Ageo* 2:3). Y enseguida: «*sé fuerte, Zəřubbāvèl… y trabajen, porque yo estoy con ustedes*» (2:4).
 
-[[Zekharyah-le-naviʾ|Zəkhařyāh]] recibe para él una palabra: «*ni por el poder, ni por la fuerza, sino por mi* **Řūaḥ**» (*Zacarías* 4:6). Las manos de Zəřubbāvèl fundaron esta casa, ==y sus manos la acabarán== (4:9).
+[[Zekharyah-le-naviʾ|ZəkhařYāh]] recibe para él una palabra: «*ni por el poder, ni por la fuerza, sino por mi* **Řūaḥ**» (*Zacarías* 4:6). Las manos de Zəřubbāvèl fundaron esta casa, ==y sus manos la acabarán== (4:9).
 
 Luego una pregunta: ==¿quién ha despreciado, pues, el día de las cosas pequeñas?== Se alegrarán al ver en la mano de Zəřubbāvèl *hā-ʾèvèn ha-bədīl*, palabra por palabra «la piedra de estaño». Se suele ver en ella una plomada; y esos siete son ==los ojos de **YHWH** que recorren toda la **ʾèřèts**== (4:10) — casi la frase que [[Ḥănānī]] había dicho al rey [[ʾĀsāʾ]] (*2 Crónicas* 16:9).
 
@@ -40,7 +40,7 @@ Luego una pregunta: ==¿quién ha despreciado, pues, el día de las cosas peque�
 
 [[Ḥaggai|Ḥaggay]] termina hablando de él: «*en aquel día te tomaré, Zəřubbāvèl… mi servidor, y haré de ti como un sello, porque te he elegido*» (*Ageo* 2:23). *Te tomaré*: el verbo es **lāqaḥ**.
 
-La palabra *sello* tiene una historia en su familia. A su abuelo [[Yehoyakhin|Konyāhū]], **YHWH** le había dicho: «*aunque fueras el sello de mi mano derecha, te arrancaría de ella*» (*Jeremías* 22:24). El sello quitado al abuelo se pone sobre el nieto. *Hageo* no cita a *Jeremías*; es la misma palabra.
+La palabra *sello* tiene una historia en su familia. A su abuelo [[Yehoyakhin|KonYāhū]], **YHWH** le había dicho: «*aunque fueras el sello de mi mano derecha, te arrancaría de ella*» (*Jeremías* 22:24). El sello quitado al abuelo se pone sobre el nieto. *Hageo* no cita a *Jeremías*; es la misma palabra.
 
 Y luego el texto calla. Cuando la casa queda acabada, el sexto año de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Esdras* 6:15), ==su nombre ya no está==. El relato lo nombró por última vez en *Esdras* 5:2. No se sabe qué fue de él.
 
@@ -56,9 +56,9 @@ El hebreo deja oír en él [[Bavel|Bāvèl]]. Pero *Mateo* 1:12 llama a ese luga
 
 ## Ver también
 
-Los que le hablan: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Los que lo dejan partir: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
+Los que le hablan: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Los que lo dejan partir: [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 
-Su linaje: [[Dāwid]], y [[Yehoyaqim|Yəhōyāqīm]], el bisabuelo. Los que vuelven con él: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], un homónimo del gobernador (*Esdras* 2:2).
+Su linaje: [[Dāwid]], y [[Yehoyaqim|Yəhōyāqīm]], el bisabuelo. Los que vuelven con él: [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], un homónimo del gobernador (*Esdras* 2:2).
 
 Lo que se le promete: **lāqaḥ**, **řūaḥ**.
 
@@ -73,3 +73,5 @@ Lo que se le promete: **lāqaḥ**, **řūaḥ**.
 
 2216 · זְרֻבָּבֶל
 G2216 · Ζοροβαβέλ
+
+Nature : personne

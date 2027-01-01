@@ -30,3 +30,5 @@ This sister has a son, [[Genuvat|Gənuvath]]. It is Taḥpənés who weans him, 
 ## Source
 
 8472 · תַּחְפְּנֵיס
+
+Nature : personne

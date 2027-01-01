@@ -1,4 +1,4 @@
-# Yəqūthīʾél
+# YəqūthīʾÉl
 
 ## Aussprache
 
@@ -12,11 +12,11 @@
 
 ## Der **Shém**
 
-(*Yəqūthīʾél* / יְקוּתִיאֵל). Der Name endet mit **ʾÉl**, Gott. Was der Anfang bedeutet, weiß man nicht.
+(*YəqūthīʾÉl* / יְקוּתִיאֵל). Der Name endet mit **ʾÉl**, Gott. Was der Anfang bedeutet, weiß man nicht.
 
 ## Der Vater von Zānōaḥ
 
-Yəqūthīʾél ist der dritte Sohn von [[Yehudiyyah|der Yəhudiyyāh]] und [[Mered|Mèřèd]]. Er ist „*Vater von [[Zanoaḥ|Zānōaḥ]]*“ (*1. Chronik* 4:18). [[Yehudah|Yəhūdāh]] hat zwei Städte dieses Namens, die eine in den niedrigen Hügeln, die andere in den Bergen (*Josua* 15:34 und 15:56). Man weiß nicht, um welche es geht. Viel später helfen Bewohner von [[Zanoaḥ|Zānōaḥ]], die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufzurichten (*Nehemia* 3:13).
+YəqūthīʾÉl ist der dritte Sohn von [[Yehudiyyah|der Yəhudiyyāh]] und [[Mered|Mèřèd]]. Er ist „*Vater von [[Zanoaḥ|Zānōaḥ]]*“ (*1. Chronik* 4:18). [[Yehudah|Yəhūdāh]] hat zwei Städte dieses Namens, die eine in den niedrigen Hügeln, die andere in den Bergen (*Josua* 15:34 und 15:56). Man weiß nicht, um welche es geht. Viel später helfen Bewohner von [[Zanoaḥ|Zānōaḥ]], die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufzurichten (*Nehemia* 3:13).
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Die Geschwister: [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥè
 ## Source
 
 3354 · יְקוּתִיאֵל
+
+Nature : personne

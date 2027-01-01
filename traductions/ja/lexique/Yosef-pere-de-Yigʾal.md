@@ -25,12 +25,12 @@
 ほかに9人がこの名を持っています。
 
 - [[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、Shəvanyāh（シェ˘ヴァンヤー）の一族の人]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、ShəvanYāh（シェ˘ヴァンヤー）の一族の人]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf（ヨーセーㇷ）、Bānī（バーニー）の第二の一族の人]]
 - [[Yosef-appele-Barsabbas|Yōséf（ヨーセーㇷ）、Barsabbas（バㇽサッバㇲ′）と呼ばれる人]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（ヨーセーㇷ）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Yosef-fils-de-Ionan|Yōséf（ヨーセーㇷ）、Iōnan（イオーナン′）の息子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、Mattithyāh（マッティㇲ゚ヤー）の息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、MattithYāh（マッティㇲ゚ヤー）の息子]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf（ヨーセーㇷ）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
 - [[Yosef-epoux-de-Miryam|Yōséf（ヨーセーㇷ）、Miřyām（ミㇽヤーㇺ）の夫]]
 
@@ -45,3 +45,5 @@
 — · יוֹסֵף
 
 この名を持つ人は何人もいます。3130番は、その全員に共通の番号です。
+
+Nature : personne

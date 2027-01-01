@@ -1,4 +1,4 @@
-# Řamyāh
+# ŘamYāh
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Řamyāh* / רַמְיָה) significa quizá «**YHWH** ha desatado». Este sentido no es seguro.
+(*ŘamYāh* / רַמְיָה) significa quizá «**YHWH** ha desatado». Este sentido no es seguro.
 
 ## El primer nombre del pueblo
 
-La lista de los hombres casados con extranjeras sigue un orden. Empieza por los **kohănīm**, que sirven en el santuario. Luego vienen los [[Lewi|Ləwiyyim]], que los ayudan, los cantores y los porteros. Solo entonces se lee: «*y de [[Yisraʾel|Yisřāʾél]]*» (*Esdras* 10:25). Es el resto del pueblo. Řamyāh, de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], es el primero que se nombra. La Biblia solo habla de él aquí.
+La lista de los hombres casados con extranjeras sigue un orden. Empieza por los **kohănīm**, que sirven en el santuario. Luego vienen los [[Lewi|Ləwiyyim]], que los ayudan, los cantores y los porteros. Solo entonces se lee: «*y de [[Yisraʾel|YisřāʾÉl]]*» (*Esdras* 10:25). Es el resto del pueblo. ŘamYāh, de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], es el primero que se nombra. La Biblia solo habla de él aquí.
 
 ## Cómo lo sabemos
 
@@ -24,3 +24,5 @@ La lista de los hombres casados con extranjeras sigue un orden. Empieza por los 
 ## Source
 
 7422 · רַמְיָה
+
+Nature : personne

@@ -23,3 +23,5 @@ Bilshān（ビㇽ゚シャーン）は、最初の帰還を率いる人々とと
 ## Source
 
 1114 · בִּלְשָׁן
+
+Nature : personne

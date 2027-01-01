@@ -49,3 +49,5 @@ Der, den er aufnimmt und der ihn verlässt: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăq
 ## Source
 
 3837 a · לָבָן
+
+Nature : personne

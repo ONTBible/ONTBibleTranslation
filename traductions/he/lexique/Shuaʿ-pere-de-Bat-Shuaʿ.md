@@ -38,3 +38,5 @@
 ## Source
 
 7770 · שׁוּעַ
+
+Nature : personne

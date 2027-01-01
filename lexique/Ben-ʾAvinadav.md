@@ -32,3 +32,5 @@ Sa **ʾishshāh** : [[Tafat|Tāfath]].
 ## Source
 
 1125 · בֶּן־אֲבִינָדָב
+
+Nature : personne

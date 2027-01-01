@@ -32,3 +32,5 @@ Die Grenze wird zweimal beschrieben, einmal von jedem Stamm aus (*Josua* 15:6 un
 ## Source
 
 1031 · בֵּית חָגְלָה
+
+Nature : lieu

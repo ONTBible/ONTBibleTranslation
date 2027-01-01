@@ -13,7 +13,7 @@
 
 ## La hermana a la que no olvidaron
 
-El versículo cita a tres hermanos, ligados a la ciudad de [[ʿEtam|ʿÉtām]], en [[Yehudah|Yəhūdāh]]: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]] y [[Yidbash|Yidbāsh]]. Luego añade: «*y el **shém** de su hermana era ha-Tslèlpōnī*» (*1 Crónicas* 4:3).
+El versículo cita a tres hermanos, ligados a la ciudad de [[ʿEtam|ʿÉtām]], en [[Yehudah|Yəhūdāh]]: [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]] y [[Yidbash|Yidbāsh]]. Luego añade: «*y el **shém** de su hermana era ha-Tslèlpōnī*» (*1 Crónicas* 4:3).
 
 En estas listas, las mujeres son raras. De ordinario, se las nombra como madres o como esposas. A ella se la nombra sin marido y sin hijos. El texto no da la razón.
 
@@ -21,7 +21,7 @@ En estas listas, las mujeres son raras. De ordinario, se las nombra como madres 
 
 Su casa: [[Ḥur-de-Yehudah|Ḥūř]], su padre.
 
-Sus hermanos: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Sus hermanos: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Sus hermanos: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]
 ## Source
 
 6753 · הַצְלֶלְפּוֹנִי
+
+Nature : personne

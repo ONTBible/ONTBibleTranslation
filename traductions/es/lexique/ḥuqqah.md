@@ -24,9 +24,9 @@ Muchas Biblias en español dicen «estatuto», y suena al reglamento de una asoc
 
 Casi siempre son las reglas del servicio: la Pèsaḥ, el día de la expiación, las lámparas del santuario. Veintitrés veces, el texto añade **ʿōlām**: *ḥuqqath ʿōlām*, una ordenanza a la que no se le ve el final (Éxodo 12:14, Levítico 16:34).
 
-Pero el cielo también tiene las suyas. **YHWH** le pregunta a [[ʾIyyov|ʾIyyōv]]: «*¿conoces las* ḥuqqōth *del cielo?*» (Job 38:33). En [[Yirmeyahu|Yiřməyāhū]], son las de la luna y las estrellas (Jeremías 31:35). El camino de los astros y los gestos del santuario se rigen por la misma palabra.
+Pero el cielo también tiene las suyas. **YHWH** le pregunta a [[ʾIyyov|ʾIyyōv]]: «*¿conoces las* ḥuqqōth *del cielo?*» (Job 38:33). En [[Yirmeyahu|YiřməYāhū]], son las de la luna y las estrellas (Jeremías 31:35). El camino de los astros y los gestos del santuario se rigen por la misma palabra.
 
-Y los otros pueblos tienen sus propias *ḥuqqōth*, que [[Yisraʾel|Yisřāʾél]] no debe seguir (Levítico 18:3). La palabra no juzga lo que está grabado. Solo dice que ==está establecido==.
+Y los otros pueblos tienen sus propias *ḥuqqōth*, que [[Yisraʾel|YisřāʾÉl]] no debe seguir (Levítico 18:3). La palabra no juzga lo que está grabado. Solo dice que ==está establecido==.
 
 ## Su gemelo, ḥoq
 
@@ -37,7 +37,7 @@ El hebreo tiene otra palabra de la misma raíz, en masculino: *ḥoq* (*ḥoq* /
 | *ḥoq* (חֹק) | la parte que le toca a alguien, la tarea fijada, el límite que no se pasa — el mar tiene el suyo (Jeremías 5:22) |
 | **ḥuqqāh** (חֻקָּה) | la regla de un rito, la ordenanza que permanece |
 
-No fuerces la diferencia. Lo que [[Yirmeyahu|Yiřməyāhū]] llama *ḥuqqōth* en un versículo, lo llama *ḥuqqīm* en el siguiente (Jeremías 31:35-36). Y la regla de la Pèsaḥ lleva los dos nombres en el mismo capítulo (Éxodo 12:14 y 12:24).
+No fuerces la diferencia. Lo que [[Yirmeyahu|YiřməYāhū]] llama *ḥuqqōth* en un versículo, lo llama *ḥuqqīm* en el siguiente (Jeremías 31:35-36). Y la regla de la Pèsaḥ lleva los dos nombres en el mismo capítulo (Éxodo 12:14 y 12:24).
 
 ## Por qué la ONT llama así a sus textos
 

@@ -30,3 +30,5 @@ Der Sohn: [[Yehoshafat-fils-de-Paruaḥ|Yəhōshāfāt]].
 ## Source
 
 6515 · פָּרוּחַ
+
+Nature : personne

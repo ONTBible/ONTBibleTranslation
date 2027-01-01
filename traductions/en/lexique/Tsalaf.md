@@ -26,3 +26,5 @@ Son: [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]].
 ## Source
 
 6764 · צָלָף
+
+Nature : personne

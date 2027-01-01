@@ -1,4 +1,4 @@
-# Ḥăshavyāhū, Sohn von Yədūthūn
+# ḤăshavYāhū, Sohn von Yədūthūn
 
 ## Aussprache
 
@@ -12,24 +12,24 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) bedeutet „Yāhū hat beachtet“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) bedeutet „Yāhū hat beachtet“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Sechs angekündigt, fünf zu lesen
 
-Die Liste der Söhne von [[Yedutun|Yədūthūn]] endet mit „*sechs*“. Aber das Hebräische gibt nur fünf Namen, und Ḥăshavyāhū ist der vierte (*1. Chronik* 25:3). Es fehlt jemand. Weiter unten, bei der zehnten Dienstabteilung, erscheint ein gewisser [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]], den das Kapitel noch nicht genannt hatte (*1. Chronik* 25:17). Vielleicht ist er der sechste Sohn. Ḥăshavyāhū selbst bekommt die zwölfte Dienstabteilung, genau die Mitte der vierundzwanzig (*1. Chronik* 25:19).
+Die Liste der Söhne von [[Yedutun|Yədūthūn]] endet mit „*sechs*“. Aber das Hebräische gibt nur fünf Namen, und ḤăshavYāhū ist der vierte (*1. Chronik* 25:3). Es fehlt jemand. Weiter unten, bei der zehnten Dienstabteilung, erscheint ein gewisser [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]], den das Kapitel noch nicht genannt hatte (*1. Chronik* 25:17). Vielleicht ist er der sechste Sohn. ḤăshavYāhū selbst bekommt die zwölfte Dienstabteilung, genau die Mitte der vierundzwanzig (*1. Chronik* 25:19).
 
 ## Siehe auch
 
 Das Haus: [[Yedutun|Yədūthūn]], der Vater.
 
-Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]] und [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]].
+Die Brüder: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]] und [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū aus der Familie von Ḥèvřōn]]
-- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Ḥăshavyāhū, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū aus der Familie von Ḥèvřōn]]
+- [[Ḥashavyahu-chef-des-Lewiyyim-sous-Yoʾshiyyahu|ḤăshavYāhū, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · חֲשַׁבְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

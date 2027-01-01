@@ -37,7 +37,7 @@ Aus diesem Stamm kommen ==die Töchter von [[Tselofḥad|Tsəlofḥād]]==, aus 
 
 ## Ein Name, den die Bücher wieder aufnehmen
 
-Die *Təhillīm* legen den Stamm **ʾĔlohīm** in den Mund: „*mir gehört der [[Gilʿad|Gilʿād]], mir gehört Mənashshèh*“ (*Psalmen* 60:9 (60:7)). Und *Yəshaʿyāhū* zeigt die beiden Brüder gegeneinander: „*Mənashshèh gegen [[ʾEfrayim|ʾÈfřayim]], und [[ʾEfrayim|ʾÈfřayim]] gegen Mənashshèh; zusammen sind sie gegen [[Yehudah|Yəhūdāh]]*“ (*Jesaja* 9:20 (9:21)). Bei der Aufteilung in *Yəḥèzqéʾl* bekommt jeder Stamm einen Streifen von Osten nach Westen, und Mənashshèh ==einen einzigen== (*Ezechiel* 48:4).
+Die *Təhillīm* legen den Stamm **ʾĔlohīm** in den Mund: „*mir gehört der [[Gilʿad|Gilʿād]], mir gehört Mənashshèh*“ (*Psalmen* 60:9 (60:7)). Und *YəshaʿYāhū* zeigt die beiden Brüder gegeneinander: „*Mənashshèh gegen [[ʾEfrayim|ʾÈfřayim]], und [[ʾEfrayim|ʾÈfřayim]] gegen Mənashshèh; zusammen sind sie gegen [[Yehudah|Yəhūdāh]]*“ (*Jesaja* 9:20 (9:21)). Bei der Aufteilung in *YəḥèzqÉʾl* bekommt jeder Stamm einen Streifen von Osten nach Westen, und Mənashshèh ==einen einzigen== (*Ezechiel* 48:4).
 
 ## Auf Griechisch
 
@@ -49,7 +49,7 @@ Die *Offenbarung* nennt den Stamm (*Manassēs* / Μανασσῆς). Das Griechi
 
 ## Siehe auch
 
-Der, aus dem er hervorgeht: [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]]. Derselbe **shém**, getragen von einem König von [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von Ḥizqiyyāhū]].
+Der, aus dem er hervorgeht: [[Menashsheh-fils-de-Yosef|Mənashshèh, Sohn von Yōséf]]. Derselbe **shém**, getragen von einem König von [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, Sohn von ḤizqiYYāhū]].
 
 Der Bruderstamm und Nachbar: [[ʾÈfřayim]]. Seine Gebiete jenseits des [[Yařdén]]: [[Gilʿād]], [[Bāshān]]. Aus seinem Stamm: [[Gidʿōn]].
 
@@ -71,3 +71,5 @@ Die Lehrer des Talmud haben diesen Buchstaben erklärt. Der Mann war sehr wohl d
 G3128 · Μανασσῆς
 
 Diese Nummer folgt dem Namen, nicht der Person. Von den hundertsechsundvierzig Stellen meinen fast zwei Drittel den Stamm und sein Land; der Sohn von Yōséf und der König haben jeweils etwa ein Sechstel. Die Nummer geht also an den Stamm.
+
+Nature : peuple · lieu

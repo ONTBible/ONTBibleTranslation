@@ -1,4 +1,4 @@
-# Zakkūř（ザックーㇽ）、Yaʿăziyyāhū（ヤʿア˘ズィッヤーフー）の息子
+# Zakkūř（ザックーㇽ）、YaʿăziYYāhū（ヤʿア˘ズィッヤーフー）の息子
 
 ## 発音
 
@@ -18,7 +18,7 @@ Zakkūř（ザックーㇽ）は、[[Merari|Məřāřī]]（メ˘ラーリー）
 
 ## あわせて読む
 
-家：父[[Yaʿaziyyahu|Yaʿăziyyāhū]]（ヤʿア˘ズィッヤーフー）。
+家：父[[Yaʿaziyyahu|YaʿăziYYāhū]]（ヤʿア˘ズィッヤーフー）。
 
 兄弟：[[Beno|Bənō]]（ベ˘ノー）、[[Shoham]]（ショハㇺ）、[[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]（ʿイヴリー）。
 
@@ -30,8 +30,8 @@ Zakkūř（ザックーㇽ）は、[[Merari|Məřāřī]]（メ˘ラーリー）
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（ザックーㇽ）、誓約に印を押したLéwī（レ゚ーウィー）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（ザックーㇽ）、ʾImřī（イㇺリー）の息子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（ザックーㇽ）、ʾĀsāf（アーサーㇷ）の息子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、Mattanyāh（マッタンヤー）の息子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、Ḥammūʾél（ʿハㇺムーエーㇽ゚）の息子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（ザックーㇽ）、MattanYāh（マッタンヤー）の息子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（ザックーㇽ）、ḤammūʾÉl（ʿハㇺムーエーㇽ゚）の息子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（ザックーㇽ）、Shammūaʿ（シャㇺムーァʿ）の父]]
 
 ## どうして分かるのか
@@ -46,3 +46,5 @@ Zakkūř（ザックーㇽ）は、[[Merari|Məřāřī]]（メ˘ラーリー）
 — · זַכּוּר
 
 この名を持つ人は何人もいます。2139番は、その全員に共通の番号です。
+
+Nature : personne

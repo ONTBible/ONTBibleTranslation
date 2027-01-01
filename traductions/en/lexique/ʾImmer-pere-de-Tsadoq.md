@@ -39,3 +39,5 @@ Two other people bear it.
 — · אִמֵּר
 
 Several people bear this name; the number 564 belongs to all of them.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 *Arkhē* a deux sens en grec : le commencement et le commandement. Avec *an-*, qui nie, (*anarkhos* / ἄναρχος) en a donc deux aussi. Dans l'*Iliade*, c'est une troupe sans chef. Ailleurs, c'est ce qui ==n'a pas commencé==. Notre « anarchie » vient de l'absence de chef.
 
-Le récit se ferme sur une louange de [[Mikhaʾel|Mīkhāʾél]]. La **kāvōd**, l'honneur et l'hommage reviennent à **ʾĔlohīm**, « *avec sa* **Řūaḥ** anarkhō *et qui fait vivre* » (*Apocalypse de Moïse*, chapitre 43). Ici, c'est le commencement que le mot nie. La phrase finit, elle, par « *maintenant et toujours, et dans les âges des âges* ».
+Le récit se ferme sur une louange de [[Mikhaʾel|MīkhāʾÉl]]. La **kāvōd**, l'honneur et l'hommage reviennent à **ʾĔlohīm**, « *avec sa* **Řūaḥ** anarkhō *et qui fait vivre* » (*Apocalypse de Moïse*, chapitre 43). Ici, c'est le commencement que le mot nie. La phrase finit, elle, par « *maintenant et toujours, et dans les âges des âges* ».
 
 ## D'où nous le savons
 

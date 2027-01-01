@@ -36,9 +36,9 @@ Una de ellas es [[Qedesh-de-Naftali|Qèdèsh]], en [[Galil|Gālīl]]. Es una ciu
 
 ## Cantores y guardianes del tesoro
 
-En tiempos de [[Dawid|Dāwid]], son ciento treinta los que vienen con su **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél]], para hacer subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un gran cantor, es de esta familia (*1 Crónicas* 6:24-28 (6:39-43)).
+En tiempos de [[Dawid|Dāwid]], son ciento treinta los que vienen con su **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl]], para hacer subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un gran cantor, es de esta familia (*1 Crónicas* 6:24-28 (6:39-43)).
 
-Otros guardan los tesoros de la casa de **YHWH**. Cuando el pueblo da piedras preciosas para construirla, se le entregan a uno de ellos, [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] (*1 Crónicas* 29:8). Mucho después, bajo el **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], dos hombres de Géřəshōn ayudan todavía a limpiar esa casa (*2 Crónicas* 29:12).
+Otros guardan los tesoros de la casa de **YHWH**. Cuando el pueblo da piedras preciosas para construirla, se le entregan a uno de ellos, [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]] (*1 Crónicas* 29:8). Mucho después, bajo el **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], dos hombres de Géřəshōn ayudan todavía a limpiar esa casa (*2 Crónicas* 29:12).
 
 ## Ver también
 
@@ -57,3 +57,5 @@ Sus hijos: [[Livni-fils-de-Gereshon|Livnī]] y [[Shimʿi-fils-de-Gereshon|Shimʿ
 ## Source
 
 1648 · גֵּרְשׁוֹן
+
+Nature : personne

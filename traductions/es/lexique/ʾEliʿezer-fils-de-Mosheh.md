@@ -20,7 +20,7 @@ El mayor lleva en su nombre el recuerdo del exilio. El segundo lleva el de la hu
 
 ## Un solo hijo, una multitud de descendientes
 
-ʾĔlīʿèzèř tiene un solo hijo, [[Reḥavyah|Řəḥavyāh]]. Pero «*los hijos de [[Reḥavyah|Řəḥavyāh]] fueron muy numerosos*» (*1 Crónicas* 23:17).
+ʾĔlīʿèzèř tiene un solo hijo, [[Reḥavyah|ŘəḥavYāh]]. Pero «*los hijos de [[Reḥavyah|ŘəḥavYāh]] fueron muy numerosos*» (*1 Crónicas* 23:17).
 
 En tiempos de [[Dawid|Dāwid]], uno de ellos, [[Shelomot-fils-de-Zikhri|Shəlomōth]], guarda con sus hermanos un tesoro particular. Son los botines de guerra que [[Dawid|Dāwid]] y sus jefes reservaron para la casa de **YHWH** (*1 Crónicas* 26:25-27).
 
@@ -30,7 +30,7 @@ Sus padres: [[Mosheh|Moshèh]], su padre, y [[Tsipporah|Tsippořāh]], su madre.
 
 Su hermano: [[Gereshom-fils-de-Mosheh|Géřəshom]].
 
-Su hijo: [[Reḥavyah|Řəḥavyāh]].
+Su hijo: [[Reḥavyah|ŘəḥavYāh]].
 
 ## El mismo nombre
 
@@ -58,3 +58,5 @@ Otras diez personas lo llevan.
 — · אֱלִיעֶזֶר
 
 Varias personas llevan este nombre; el número 461 es el de todas ellas.
+
+Nature : personne

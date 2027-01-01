@@ -22,7 +22,7 @@
 另有两个人也叫这个名字。
 
 - [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv（约¯雅¯哩¯弗），kohănīm（科哈˘尼¯姆）中的家族首领]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv（约¯雅¯哩¯弗），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv（约¯雅¯哩¯弗），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · יוֹיָרִיב
 
 叫这个名字的不止一个人；编号 3114 是他们共用的。
+
+Nature : personne

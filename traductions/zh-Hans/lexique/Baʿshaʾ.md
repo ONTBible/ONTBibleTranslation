@@ -14,7 +14,7 @@
 
 ## 围城时夺来的王位
 
-Baʿshāʾ（巴鄂沙¯′）是 [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]]（阿˘希伊雅¯°）的儿子，出自 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的军队正围攻 [[Gibbeton|Gibbəthōn]]（吉卜伯梭¯恩），那是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）的一座城。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）也在军中。Baʿshāʾ（巴鄂沙¯′）密谋反叛，就地杀了他，接替他作王（*列王纪上* 15:27-28）。
+Baʿshāʾ（巴鄂沙¯′）是 [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]]（阿˘希伊雅¯°）的儿子，出自 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）支派。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的军队正围攻 [[Gibbeton|Gibbəthōn]]（吉卜伯梭¯恩），那是 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）的一座城。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫） [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）也在军中。Baʿshāʾ（巴鄂沙¯′）密谋反叛，就地杀了他，接替他作王（*列王纪上* 15:27-28）。
 
 然后他把 [[Nadav-fils-de-Yarovʿam|Nādāv]]（纳¯达¯弗）的父亲 [[Yarovʿam|Yāřovʿām]]（雅¯啰弗亚¯姆）全家都杀了。曾有一位 **nāvīʾ**（纳¯维¯′）预先宣告这一家要完结。Baʿshāʾ（巴鄂沙¯′）住在 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°），作王二十四年。
 
@@ -44,7 +44,7 @@ Baʿshāʾ（巴鄂沙¯′）死了，葬在 [[Tirtsah-ville-de-Kenaʿan|Tiřts
 
 ## 另见
 
-家人：父亲 [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]]（阿˘希伊雅¯°）。
+家人：父亲 [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh]]（阿˘希伊雅¯°）。
 
 儿子：[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]（埃拉¯°）。
 
@@ -57,3 +57,5 @@ Baʿshāʾ（巴鄂沙¯′）死了，葬在 [[Tirtsah-ville-de-Kenaʿan|Tiřts
 ## Source
 
 1201 · בַּעְשָׁא
+
+Nature : personne

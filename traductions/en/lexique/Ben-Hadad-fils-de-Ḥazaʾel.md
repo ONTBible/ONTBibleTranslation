@@ -1,4 +1,4 @@
-# Bèn-Hădad, son of Ḥăzāʾél
+# Bèn-Hădad, son of ḤăzāʾÉl
 
 ## Pronunciation
 
@@ -14,24 +14,24 @@
 
 ## Three defeats
 
-For years, [[Ḥazaʾel|Ḥăzāʾél]] and then his son Bèn-Hădad hold [[Yisraʾel|Yisřāʾél]] under their hand (*2 Kings* 13:3). Cities change masters, and the army of [[Yisraʾel|Yisřāʾél]] is almost nothing.
+For years, [[Ḥazaʾel|ḤăzāʾÉl]] and then his son Bèn-Hădad hold [[Yisraʾel|YisřāʾÉl]] under their hand (*2 Kings* 13:3). Cities change masters, and the army of [[Yisraʾel|YisřāʾÉl]] is almost nothing.
 
-At the death of his father, Bèn-Hădad becomes **mèlèkh** at [[Dammeseq|Dammèsèq]]. The tide turns. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], beats him three times and retakes the cities that [[Ḥazaʾel|Ḥăzāʾél]] had taken from the father of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Kings* 13:24-25).
+At the death of his father, Bèn-Hădad becomes **mèlèkh** at [[Dammeseq|Dammèsèq]]. The tide turns. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], beats him three times and retakes the cities that [[Ḥazaʾel|ḤăzāʾÉl]] had taken from the father of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Kings* 13:24-25).
 
 ## Palaces on fire
 
-The **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] announces a fire against [[Dammeseq|Dammèsèq]]. **YHWH** says in it: “*I will send a fire into the house of [[Ḥazaʾel|Ḥăzāʾél]], and it will devour the palaces of Bèn-Hădad*” (*Amos* 1:4). He reproaches it for having crushed the land of [[Gilʿad|Gilʿād]] with iron threshing sledges. The verse may be about this **mèlèkh**. It may also speak of all those who bore this name.
+The **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] announces a fire against [[Dammeseq|Dammèsèq]]. **YHWH** says in it: “*I will send a fire into the house of [[Ḥazaʾel|ḤăzāʾÉl]], and it will devour the palaces of Bèn-Hădad*” (*Amos* 1:4). He reproaches it for having crushed the land of [[Gilʿad|Gilʿād]] with iron threshing sledges. The verse may be about this **mèlèkh**. It may also speak of all those who bore this name.
 
 ## See also
 
-House: [[Ḥazaʾel|Ḥăzāʾél]], the father.
+House: [[Ḥazaʾel|ḤăzāʾÉl]], the father.
 
 ## The same name
 
 Two other people bear it.
 
 - [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad, son of Tavřimmon]]
-- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, master of Ḥăzāʾél]]
+- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, master of ḤăzāʾÉl]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Two other people bear it.
 — · בֶּן־הֲדַד
 
 Several people bear this name; the number 1130 belongs to all of them.
+
+Nature : personne

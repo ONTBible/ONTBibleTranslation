@@ -14,7 +14,7 @@
 
 ## Two men for one building site
 
-The people are in the desert. **YHWH** wants a tent where he can dwell in their midst. He first chooses [[Betsalʾel|Bətsalʾél]], of the tribe of [[Yehudah|Yəhūdāh]], then he adds: “*Look, I have put with him ʾOhŏlīʾāv, son of [[ʾAḥisamakh|ʾĂḥīsāmākh]]*” (*Exodus* 31:6).
+The people are in the desert. **YHWH** wants a tent where he can dwell in their midst. He first chooses [[Betsalʾel|BətsalʾÉl]], of the tribe of [[Yehudah|Yəhūdāh]], then he adds: “*Look, I have put with him ʾOhŏlīʾāv, son of [[ʾAḥisamakh|ʾĂḥīsāmākh]]*” (*Exodus* 31:6).
 
 ʾOhŏlīʾāv is of the tribe of [[Dan|Dān]]. He knows how to engrave, to weave patterns and to embroider, with violet, purple and red threads and fine linen (*Exodus* 38:23).
 
@@ -38,3 +38,5 @@ House: [[ʾAḥisamakh|ʾĂḥīsāmākh]], the father.
 ## Source
 
 171 · אׇהֳלִיאָב
+
+Nature : personne

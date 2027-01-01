@@ -28,3 +28,5 @@ Mikhřī（ミッㇶリー）は[[ʿUzzi-fils-de-Mikhri|ʿUzzī]]（ʿウッズ�
 ## Source
 
 4381 · מִכְרִי
+
+Nature : personne

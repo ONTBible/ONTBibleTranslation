@@ -13,7 +13,7 @@
 
 ## Der, den man ausgewählt hätte
 
-**YHWH** schickt [[Shemuʾel|Shəmūʾél]] nach [[Beit-Leḥem|Béth Lèḥèm]], damit er das Öl über einen Sohn von [[Yishai|Yishay]] gießt, den künftigen **mèlèkh**. ʾĔlīʾāv, der Erstgeborene, kommt als Erster herein. Er ist groß. [[Shemuʾel|Shəmūʾél]] denkt, dass er es ist.
+**YHWH** schickt [[Shemuʾel|ShəmūʾÉl]] nach [[Beit-Leḥem|Béth Lèḥèm]], damit er das Öl über einen Sohn von [[Yishai|Yishay]] gießt, den künftigen **mèlèkh**. ʾĔlīʾāv, der Erstgeborene, kommt als Erster herein. Er ist groß. [[Shemuʾel|ShəmūʾÉl]] denkt, dass er es ist.
 
 **YHWH** hält ihn auf: „*Schau nicht auf sein Aussehen und nicht auf seinen hohen Wuchs, denn ich habe ihn beiseitegestellt*“. Der Mensch sieht, was vor seinen Augen ist, und **YHWH** sieht den **lév**, das Innere (*1. Samuel* 16:7). Die Wahl wird auf den Jüngsten fallen.
 
@@ -31,7 +31,7 @@ Einige Zeit später ist ʾĔlīʾāv mit [[Shaʾul-fils-de-Qish|Shāʾūl]] im K
 
 Das Haus: [[Yishai|Yishay]], der Vater.
 
-Die Geschwister: [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] und [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Die Geschwister: [[Dawid|Dāwid]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] und [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 Die Tochter: [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
 
@@ -55,3 +55,5 @@ Vier weitere Personen tragen ihn.
 — · אֱלִיאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 446 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yōthām, Sohn von ʿUzziyyāhū
+# Yōthām, Sohn von ʿUzziYYāhū
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Der Sohn, der seinen Vater vertritt
 
-Der Vater von Yōthām, [[ʿUzziyyahu|ʿUzziyyāhū]], ist ein mächtiger **mèlèkh**. Eines Tages betritt er das Haus von **YHWH**, um selbst Räucherwerk zu verbrennen. Diese Handlung ist den **kohănīm** vorbehalten. Eine Hautkrankheit zeigt sich auf seiner Stirn (*2. Chronik* 26:19).
+Der Vater von Yōthām, [[ʿUzziyyahu|ʿUzziYYāhū]], ist ein mächtiger **mèlèkh**. Eines Tages betritt er das Haus von **YHWH**, um selbst Räucherwerk zu verbrennen. Diese Handlung ist den **kohănīm** vorbehalten. Eine Hautkrankheit zeigt sich auf seiner Stirn (*2. Chronik* 26:19).
 
 Er muss abgesondert leben, in einem eigenen Haus, bis zu seinem Tod. ==Yōthām leitet nun den Palast und spricht an seiner Stelle Recht== (*2. Könige* 15:5). Sein Vater ist weiterhin **mèlèkh**, aber man kommt zum Sohn.
 
 ## Ein Erbauer
 
-Beim Tod von [[ʿUzziyyahu|ʿUzziyyāhū]] ist er fünfundzwanzig Jahre alt. Er herrscht sechzehn Jahre in [[Yerushalayim|Yəřūshālayim]]. Seine Mutter heißt [[Yerushaʾ|Yəřūshāʾ]].
+Beim Tod von [[ʿUzziyyahu|ʿUzziYYāhū]] ist er fünfundzwanzig Jahre alt. Er herrscht sechzehn Jahre in [[Yerushalayim|Yəřūshālayim]]. Seine Mutter heißt [[Yerushaʾ|Yəřūshāʾ]].
 
 Yōthām baut viel. Er erneuert das obere Tor des Hauses von **YHWH**. Er arbeitet an der Mauer des [[ʿOfel|ʿOfèl]], einer Anhöhe von [[Yerushalayim|Yəřūshālayim]]. Er baut Städte im Bergland von [[Yehudah|Yəhūdāh]] und in den Wäldern Festungen und Türme (*2. Chronik* 27:3-4).
 
@@ -33,11 +33,11 @@ Das Volk dagegen ändert sich nicht. Es bringt weiter auf den Höhen Opfer dar u
 
 ## Die Bedrohung kommt
 
-Unter seiner Herrschaft beginnen zwei Nachbarn, [[Yehudah|Yəhūdāh]] anzugreifen: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** von [[ʾAram|ʾĂřām]], und [[Peqaḥ|Pèqaḥ]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]] (*2. Könige* 15:37). Sein Sohn [[ʾAḥaz|ʾĀḥāz]] wird ihnen entgegentreten müssen.
+Unter seiner Herrschaft beginnen zwei Nachbarn, [[Yehudah|Yəhūdāh]] anzugreifen: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** von [[ʾAram|ʾĂřām]], und [[Peqaḥ|Pèqaḥ]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] (*2. Könige* 15:37). Sein Sohn [[ʾAḥaz|ʾĀḥāz]] wird ihnen entgegentreten müssen.
 
 Yōthām wird in der Stadt von [[Dawid|Dāwid]] begraben. *2. Könige* 15:30 spricht von einem zwanzigsten Jahr von Yōthām, während seine Herrschaft sechzehn zählt. Vielleicht hat man die Jahre hinzugerechnet, in denen er seinen Vater vertrat.
 
-Drei **nəvīʾīm** sprechen zu seinen Lebzeiten: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] und [[Mikhah|Mīkhāh]]. Und sein Name steht in der Liste der Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 1:9).
+Drei **nəvīʾīm** sprechen zu seinen Lebzeiten: [[Yeshaʿyahu|YəshaʿYāhū]], [[Hosheaʿ|Hōshéaʿ]] und [[Mikhah|Mīkhāh]]. Und sein Name steht in der Liste der Vorfahren von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthäus* 1:9).
 
 ## Auf Griechisch
 
@@ -47,7 +47,7 @@ Drei **nəvīʾīm** sprechen zu seinen Lebzeiten: [[Yeshaʿyahu|Yəshaʿyāhū]
 
 ## Siehe auch
 
-Die Eltern: [[ʿUzziyyahu|ʿUzziyyāhū]], der Vater, und [[Yerushaʾ|Yəřūshāʾ]], die Mutter.
+Die Eltern: [[ʿUzziyyahu|ʿUzziYYāhū]], der Vater, und [[Yerushaʾ|Yəřūshāʾ]], die Mutter.
 
 Der Sohn: [[ʾAḥaz|ʾĀḥāz]].
 
@@ -71,3 +71,5 @@ Zwei weitere Personen tragen ihn.
 G2488 · Ἰωαθάμ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3147 gehört ihnen allen.
+
+Nature : personne

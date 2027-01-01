@@ -1,4 +1,4 @@
-# Yèḥdəyāhū, keeper of the donkeys of Dāwid
+# YèḥdəYāhū, keeper of the donkeys of Dāwid
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Yèḥdəyāhū* / יֶחְדְּיָהוּ) is probably a wish: “may **YHWH** give joy!”
+(*YèḥdəYāhū* / יֶחְדְּיָהוּ) is probably a wish: “may **YHWH** give joy!”
 
 ## The king's donkeys
 
-The donkey carries loads, and people ride it. The female is worth a great deal, because she gives young. Yèḥdəyāhū keeps those of [[Dawid|Dāwid]] (*1 Chronicles* 27:30). He is called the [[Meronot|Méřonothī]]. Much later, another man from the same place will help to raise the wall of [[Yerushalayim|Yəřūshālayim]] again, beside the people of [[Givʿon|Givʿōn]] (*Nehemiah* 3:7). So their village must have been near that town.
+The donkey carries loads, and people ride it. The female is worth a great deal, because she gives young. YèḥdəYāhū keeps those of [[Dawid|Dāwid]] (*1 Chronicles* 27:30). He is called the [[Meronot|Méřonothī]]. Much later, another man from the same place will help to raise the wall of [[Yerushalayim|Yəřūshālayim]] again, beside the people of [[Givʿon|Givʿōn]] (*Nehemiah* 3:7). So their village must have been near that town.
 
 ## The same name
 
 One other person bears it.
 
-- [[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū, son of Shəvūʾél]]
+- [[Yeḥdeyahu-fils-de-Shevuʾel|YèḥdəYāhū, son of ShəvūʾÉl]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · יֶחְדְּיָהוּ
 
 Several people bear this name; the number 3165 belongs to all of them.
+
+Nature : personne

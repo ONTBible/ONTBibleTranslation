@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, que volvió con Zəřubbāvèl
+# ḤilqiYYāh, que volvió con Zəřubbāvèl
 
 ## Pronunciación
 
@@ -11,20 +11,20 @@
 
 ## El **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה) significa «mi parte es Yāh». *Yāh* es una forma corta de **YHWH**. La parte es lo que le toca a alguien en un reparto.
+(*ḤilqiYYāh* / חִלְקִיָּה) significa «mi parte es Yāh». *Yāh* es una forma corta de **YHWH**. La parte es lo que le toca a alguien en un reparto.
 
 ## Un nombre que le va bien a un kohén
 
 Los **kohănīm** sirven en el santuario. Cuando se repartió el país entre las tribus, ellos no recibieron tierra: **YHWH** le había dicho a [[ʾAharon|ʾAhăřon]] que él mismo sería su parte (*Números* 18:20).
 
-Ḥilqiyyāh es uno de sus jefes a la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 12:7). En la generación siguiente, dirige su familia [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Nehemías* 12:21).
+ḤilqiYYāh es uno de sus jefes a la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 12:7). En la generación siguiente, dirige su familia [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh]] (*Nehemías* 12:21).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh, de pie a la derecha de ʿÈzřāʾ]]
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh, hijo de ʾAmtsī]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|ḤilqiYYāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh, hijo de ʾAmtsī]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · חִלְקִיָּה
 
 Varias personas llevan este nombre; el número 2518 es el de todas ellas.
+
+Nature : personne

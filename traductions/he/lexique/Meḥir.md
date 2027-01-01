@@ -31,3 +31,5 @@
 ## Source
 
 4243 · מְחִיר
+
+Nature : personne

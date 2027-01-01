@@ -36,3 +36,5 @@
 ## Source
 
 3337 · יֵצֶר
+
+Nature : personne

@@ -29,3 +29,5 @@ Die fünf verbündeten Könige werden geschlagen und nahe der Höhle von [[Maqqe
 — · דְּבִיר
 
 Die Nummer 1688 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -33,3 +33,5 @@
 ## Source
 
 5623 · סַרְגוֹן
+
+Nature : personne

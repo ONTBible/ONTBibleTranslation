@@ -14,13 +14,13 @@
 
 Būz es el segundo hijo de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y de [[Milkah|Milkāh]]. El versículo lo presenta por su hermano mayor: «[[ʿUts-fils-de-Naḥor|ʿŪts]]*, su primogénito, y Būz, su hermano*» (*Génesis* 22:21).
 
-El nombre reaparece en el libro de *Job*. El joven que se enoja con [[ʾIyyov|ʾIyyōv]] se llama [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], hijo de [[Barakhʾel|Bařakhʾél]], «*el Būzī*», el hombre de Būz (*Job* 32:2). ¿Desciende de este Būz? El texto no lo precisa.
+El nombre reaparece en el libro de *Job*. El joven que se enoja con [[ʾIyyov|ʾIyyōv]] se llama [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], hijo de [[Barakhʾel|BařakhʾÉl]], «*el Būzī*», el hombre de Būz (*Job* 32:2). ¿Desciende de este Būz? El texto no lo precisa.
 
 ## Ver también
 
 Sus padres: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], su padre, y [[Milkah|Milkāh]], su madre.
 
-Sus hermanos: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] y [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Sus hermanos: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] y [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · בּוּז
 
 Varias personas llevan este nombre; el número 938 es el de todas ellas.
+
+Nature : personne

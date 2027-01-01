@@ -1,4 +1,4 @@
-# Yōshivyāh
+# YōshivYāh
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Yōshivyāh* / יוֹשִׁבְיָה). Le nom veut dire « Yāh fait habiter », Yāh installe quelqu'un quelque part. *Yāh* est une forme courte de **YHWH**.
+(*YōshivYāh* / יוֹשִׁבְיָה). Le nom veut dire « Yāh fait habiter », Yāh installe quelqu'un quelque part. *Yāh* est une forme courte de **YHWH**.
 
 ## Le père d'un chef de Shimʿōn
 
-Treize chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont nommés à la suite, au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Pour presque tous, le texte ne cite aucun parent. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] est une des exceptions : on remonte avec lui jusqu'à son arrière-grand-père. Yōshivyāh est son père (*1 Chroniques* 4:35).
+Treize chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont nommés à la suite, au temps du **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]]. Pour presque tous, le texte ne cite aucun parent. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] est une des exceptions : on remonte avec lui jusqu'à son arrière-grand-père. YōshivYāh est son père (*1 Chroniques* 4:35).
 
-Ces chefs cherchaient de l'herbe pour leurs troupeaux. Ils se sont installés dans une vallée large et calme (*1 Chroniques* 4:39-41). Pour la famille de Yōshivyāh, le nom tombe bien.
+Ces chefs cherchaient de l'herbe pour leurs troupeaux. Ils se sont installés dans une vallée large et calme (*1 Chroniques* 4:39-41). Pour la famille de YōshivYāh, le nom tombe bien.
 
 ## Voir aussi
 
-Sa maison : [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]] son père.
+Sa maison : [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]] son père.
 
 Son fils : [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 
@@ -32,3 +32,5 @@ Son fils : [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 ## Source
 
 3143 · יוֹשִׁבְיָה
+
+Nature : personne

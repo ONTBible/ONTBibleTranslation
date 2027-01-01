@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*ʾĂřām* / אֲרָם). It is the name of a people and of a land, north of [[Yisraʾel|Yisřāʾél]]. We are not sure what it means.
+(*ʾĂřām* / אֲרָם). It is the name of a people and of a land, north of [[Yisraʾel|YisřāʾÉl]]. We are not sure what it means.
 
 ## The name of a land for a child of ʾĀshéř
 
@@ -29,7 +29,7 @@ Brothers: [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Rohgah|Řohgāh]] and [[Ḥubb
 Two other people bear it.
 
 - [[ʾAram|ʾĂřām]]
-- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, son of Qəmūʾél]]
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, son of QəmūʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · אֲרָם
 
 Several people bear this name; the number 758 belongs to all of them.
+
+Nature : personne

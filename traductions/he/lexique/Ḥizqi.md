@@ -30,3 +30,5 @@
 ## Source
 
 2395 · חִזְקִי
+
+Nature : personne

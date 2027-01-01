@@ -14,9 +14,9 @@
 
 ## El día en que Shəlomoh se convierte en **mèlèkh**
 
-[[Dawid|Dāwid]] está muy viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] da un banquete cerca de [[ʿEn-Rogel|ʿÉn-Řogél]], otra fuente, y ya se ve en el trono. [[Dawid|Dāwid]] llama a los suyos: «*Hagan montar a* [[Shelomoh|Shəlomoh]] *mi hijo en mi mula, y háganlo bajar a Giḥōn*» (*1 Reyes* 1:33).
+[[Dawid|Dāwid]] está muy viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāhū]] da un banquete cerca de [[ʿEn-Rogel|ʿÉn-Řogél]], otra fuente, y ya se ve en el trono. [[Dawid|Dāwid]] llama a los suyos: «*Hagan montar a* [[Shelomoh|Shəlomoh]] *mi hijo en mi mula, y háganlo bajar a Giḥōn*» (*1 Reyes* 1:33).
 
-[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén**, [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ** y [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] bajan con él. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] toma el cuerno de aceite y lo derrama sobre [[Shelomoh|Shəlomoh]]. Suena el shofar. El pueblo grita, toca la flauta, vuelve a subir hacia la ciudad, «*y la tierra se hendía con su ruido*» (*1 Reyes* 1:40).
+[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén**, [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ** y [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] bajan con él. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] toma el cuerno de aceite y lo derrama sobre [[Shelomoh|Shəlomoh]]. Suena el shofar. El pueblo grita, toca la flauta, vuelve a subir hacia la ciudad, «*y la tierra se hendía con su ruido*» (*1 Reyes* 1:40).
 
 En el banquete están acabando de comer. [[Yoʾav|Yōʾāv]] oye el shofar: «*¿Por qué ese ruido de la ciudad en tumulto?*» (*1 Reyes* 1:41). Ya es tarde.
 
@@ -24,7 +24,7 @@ En el banquete están acabando de comer. [[Yoʾav|Yōʾāv]] oye el shofar: «*�
 
 La fuente está en el barranco del [[Qidron|Qidřōn]], al oriente de la ciudad antigua, al pie de la ladera. ==Es la única fuente verdadera de [[Yerushalayim|Yəřūshālayim]].== En caso de asedio, el enemigo podía beber de ella.
 
-[[Ḥizqiyyahu|Yəḥizqiyyāhū]] tapa la salida de arriba y conduce el agua por debajo de la ciudad de [[Dawid|Dāwid]], hacia el occidente (*2 Crónicas* 32:30). Todavía hoy se recorre un túnel de quinientos treinta y tres metros, tallado en la roca, desde la fuente hasta el estanque del [[Shiloaḥ|Shiloaḥ]]. De ordinario se atribuye a este **mèlèkh**. Algunos lo creen más antiguo.
+[[Ḥizqiyyahu|YəḥizqiYYāhū]] tapa la salida de arriba y conduce el agua por debajo de la ciudad de [[Dawid|Dāwid]], hacia el occidente (*2 Crónicas* 32:30). Todavía hoy se recorre un túnel de quinientos treinta y tres metros, tallado en la roca, desde la fuente hasta el estanque del [[Shiloaḥ|Shiloaḥ]]. De ordinario se atribuye a este **mèlèkh**. Algunos lo creen más antiguo.
 
 Su hijo [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] construye después un muro exterior, al occidente de Giḥōn, en el barranco (*2 Crónicas* 33:14).
 
@@ -44,3 +44,5 @@ El río del jardín de [[ʿEden|ʿÉdèn]] que lleva el mismo nombre: [[Giḥon|
 — · גִּחוֹן
 
 El número 1521 sirve también para [[Giḥon|Gīḥōn]], el río.
+
+Nature : lieu

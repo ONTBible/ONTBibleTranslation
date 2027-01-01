@@ -44,3 +44,5 @@
 ## Source
 
 G2542 · Καισάρεια
+
+Nature : lieu

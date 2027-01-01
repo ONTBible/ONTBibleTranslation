@@ -1,4 +1,4 @@
-# ʿOvadyāhū, Aufseher der Bauarbeiten am Tempel
+# ʿOvadYāhū, Aufseher der Bauarbeiten am Tempel
 
 ## Aussprache
 
@@ -11,18 +11,18 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ) bedeutet „Knecht von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ) bedeutet „Knecht von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Musiker auf der Baustelle
 
-ʿOvadyāhū ist ein Mann aus [[Lewi|Léwī]] vom Zweig [[Merari|Məřāřī]]. Er beaufsichtigt die Arbeiter, die den Tempel ausbessern, mit [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] und zwei anderen. Derselbe Vers fügt eine erstaunliche Einzelheit hinzu: Dort sind auch [[Lewi|Ləwiyyim]], „*geschickt mit den Musikinstrumenten*“ (*2. Chronik* 34:12). Sie leiten die Träger. Vielleicht gab ihre Musik den Takt an; das Buch sagt es nicht.
+ʿOvadYāhū ist ein Mann aus [[Lewi|Léwī]] vom Zweig [[Merari|Məřāřī]]. Er beaufsichtigt die Arbeiter, die den Tempel ausbessern, mit [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] und zwei anderen. Derselbe Vers fügt eine erstaunliche Einzelheit hinzu: Dort sind auch [[Lewi|Ləwiyyim]], „*geschickt mit den Musikinstrumenten*“ (*2. Chronik* 34:12). Sie leiten die Träger. Vielleicht gab ihre Musik den Takt an; das Buch sagt es nicht.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū aus dem Stamm Zəvūlun]]
-- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū, Verwalter von ʾAḥʾāv]]
+- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadYāhū aus dem Stamm Zəvūlun]]
+- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū, Verwalter von ʾAḥʾāv]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · עֹבַדְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

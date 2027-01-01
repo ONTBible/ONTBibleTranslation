@@ -11,7 +11,7 @@
 
 When feet keep passing over the same place, they wear down the ground and a path appears. That is the (*tribos* / τρίβος), from the verb *tribō*, “to rub”: the beaten path, the one others have made before us.
 
-The word appears in only one sentence, taken up by *Matthew*, *Mark* and *Luke* to speak of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: “*Prepare the way of* **YHWH**, *make his* tribous *straight*” (*Mark* 1:3). It comes from [[Yeshaʿyahu|Yəshaʿyāhū]]. The Hebrew there has a single road, and a big one: (*məsillāh* / מְסִלָּה), the raised highway, to be laid out straight in the wilderness “*for our* **ʾĔlohīm**” (*Isaiah* 40:3).
+The word appears in only one sentence, taken up by *Matthew*, *Mark* and *Luke* to speak of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: “*Prepare the way of* **YHWH**, *make his* tribous *straight*” (*Mark* 1:3). It comes from [[Yeshaʿyahu|YəshaʿYāhū]]. The Hebrew there has a single road, and a big one: (*məsillāh* / מְסִלָּה), the raised highway, to be laid out straight in the wilderness “*for our* **ʾĔlohīm**” (*Isaiah* 40:3).
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *tribos* mostly stands for two other words, each in 8 of the 22 uses compared: (*ʾořaḥ* / אֹרַח | *tribos* / τρίβος), “way”, and (*nəthīvāh* / נְתִיבָה | *tribos* / τρίβος), “path”.
 

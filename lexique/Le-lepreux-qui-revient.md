@@ -25,3 +25,5 @@ Le texte ne dit ni son nom, ni s'il est allé ensuite voir un **kohén**.
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

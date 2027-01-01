@@ -26,7 +26,7 @@ Bilhāh gives birth to a boy. [[Raḥel|Řāḥél]] names him [[Dan-fils-de-Ya�
 
 [[Raḥel|Řāḥél]] dies on the road, giving birth to [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. The family pitches its tents a little further on. It is there that [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], the eldest son of [[Leʾah|Léʾāh]], goes and sleeps with Bilhāh, his father's concubine (*Genesis* 35:22).
 
-The text stops almost at once: “*and [[Yisraʾel|Yisřāʾél]] heard of it*” (*Genesis* 35:22). Nothing about his anger, nothing about what Bilhāh went through.
+The text stops almost at once: “*and [[Yisraʾel|YisřāʾÉl]] heard of it*” (*Genesis* 35:22). Nothing about his anger, nothing about what Bilhāh went through.
 
 He has not forgotten it. Years later, on his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tells [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] that he will not have the first place, “*for you went up onto your father's bed*” (*Genesis* 49:4). His right as the eldest passes to the sons of [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*1 Chronicles* 5:1).
 
@@ -38,7 +38,7 @@ Her sons, for their part, count among the twelve. [[Yosef-fils-de-Yaʿaqov|Yōs�
 
 ## See also
 
-**ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+**ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Children: [[Dan-fils-de-Yaʿaqov|Dān]] and [[Naftali|Naftālī]].
 
@@ -52,3 +52,5 @@ Children: [[Dan-fils-de-Yaʿaqov|Dān]] and [[Naftali|Naftālī]].
 — · בִּלְהָה
 
 The number 1090 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

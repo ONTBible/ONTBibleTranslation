@@ -29,3 +29,5 @@ La tribu: [[Naftali|Naftālī]]. Otro nombre hecho con la misma palabra: [[Migda
 ## Source
 
 4027 · מִגְדַּל־אֵל
+
+Nature : lieu

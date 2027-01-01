@@ -13,7 +13,7 @@
 
 ## La ciudad de un juez
 
-Después de la muerte de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], un hombre se levanta para salvar a [[Yisraʾel|Yisřāʾél]]: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Es de la tribu de [[Yissakhar|Yissākhāř]], pero no vive entre los suyos. Vive en Shāmīř, «*en la montaña de [[ʾEfrayim|ʾÈfřayim]]*» (*Jueces* 10:1).
+Después de la muerte de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], un hombre se levanta para salvar a [[Yisraʾel|YisřāʾÉl]]: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Es de la tribu de [[Yissakhar|Yissākhāř]], pero no vive entre los suyos. Vive en Shāmīř, «*en la montaña de [[ʾEfrayim|ʾÈfřayim]]*» (*Jueces* 10:1).
 
 Allí juzga al pueblo durante veintitrés años. Luego muere, y ==lo entierran en Shāmīř== (*Jueces* 10:2). Es todo lo que se sabe de la ciudad. No se conoce su emplazamiento.
 
@@ -31,3 +31,5 @@ El que vive allí: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Su región: [[ʾEfrayim|�
 ## Source
 
 8069 · שָׁמִיר
+
+Nature : lieu

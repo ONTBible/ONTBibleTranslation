@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, Sohn von Ḥèvřōn
+# YaḥăzīʾÉl, Sohn von Ḥèvřōn
 
 ## Aussprache
 
@@ -9,26 +9,26 @@
 
 ## Der **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“. **ʾÉl** ist ein Name Gottes.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) bedeutet „**ʾÉl** sieht“. **ʾÉl** ist ein Name Gottes.
 
 ## Die Lade reist nicht mehr
 
-Yaḥăzīʾél ist der dritte der vier Söhne von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1. Chronik* 23:19 und 24:23). Seine Familie gehört zur Gruppe von [[Qehat|Qəhāth]], die früher die Gegenstände des Heiligtums auf der Schulter trug. Aber [[Dawid|Dāwid]] kündigt eine Änderung an: Die [[Lewi|Ləwiyyim]] müssen die Wohnung von **YHWH** nicht mehr tragen (*1. Chronik* 23:26). Sie wird in [[Yerushalayim|Yəřūshālayim]] bleiben. Die Männer kümmern sich dann um die Höfe, die Räume, die Brote und den Gesang am Morgen und am Abend.
+YaḥăzīʾÉl ist der dritte der vier Söhne von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1. Chronik* 23:19 und 24:23). Seine Familie gehört zur Gruppe von [[Qehat|Qəhāth]], die früher die Gegenstände des Heiligtums auf der Schulter trug. Aber [[Dawid|Dāwid]] kündigt eine Änderung an: Die [[Lewi|Ləwiyyim]] müssen die Wohnung von **YHWH** nicht mehr tragen (*1. Chronik* 23:26). Sie wird in [[Yerushalayim|Yəřūshālayim]] bleiben. Die Männer kümmern sich dann um die Höfe, die Räume, die Brote und den Gesang am Morgen und am Abend.
 
 ## Siehe auch
 
 Das Haus: [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], der Vater.
 
-Die Brüder: [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]] und [[Yeqamʿam|Yəqamʿām]].
+Die Brüder: [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]] und [[Yeqamʿam|Yəqamʿām]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, Bogenschütze aus Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, Sohn von Zəkhařyāhū]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén mit der Trompete]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, Vater von Shəkhanyāh]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, Bogenschütze aus Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, Sohn von ZəkhařYāhū]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén mit der Trompete]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, Vater von ShəkhanYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Vier weitere Personen tragen ihn.
 — · יַחֲזִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3166 gehört ihnen allen.
+
+Nature : personne

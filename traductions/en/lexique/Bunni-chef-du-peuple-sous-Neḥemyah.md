@@ -1,4 +1,4 @@
-# Bunnī, leader of the people under Nəḥèmyāh
+# Bunnī, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -22,7 +22,7 @@ A [[Lewi|Léwī]] called [[Bunni-Lewi-sur-les-marches|Bunnī]] lives at the same
 Two other people bear it.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī on the steps]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī, father of Ḥăshavyāh]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī, father of ḤăshavYāh]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · בֻּנִּי
 
 Several people bear this name; the number 1138 belongs to all of them.
+
+Nature : personne

@@ -35,3 +35,5 @@ La etapa anterior: [[Surakousai]]. La etapa siguiente: [[Potioloi]]. El país: [
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

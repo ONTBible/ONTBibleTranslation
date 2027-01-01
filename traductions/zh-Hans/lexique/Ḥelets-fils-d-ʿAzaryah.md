@@ -1,4 +1,4 @@
-# Ḥèlèts（鹤列茨），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子
+# Ḥèlèts（鹤列茨），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 同一节里，又是儿子又是父亲
 
-“[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]]（亚˘扎尔雅¯°）*生 Ḥèlèts（鹤列茨），Ḥèlèts（鹤列茨）生 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*（艾勒亚¯萨¯°）”（*历代志上* 2:39）。他只在这一节出现。在这里，他既是 [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]]（亚˘扎尔雅¯°）的儿子，又是 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）的父亲。
+“[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]]（亚˘扎尔雅¯°）*生 Ḥèlèts（鹤列茨），Ḥèlèts（鹤列茨）生 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*（艾勒亚¯萨¯°）”（*历代志上* 2:39）。他只在这一节出现。在这里，他既是 [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]]（亚˘扎尔雅¯°）的儿子，又是 [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）的父亲。
 
 圣经里的[[Ḥelets-le-Peloni|另一个 Ḥèlèts（鹤列茨）]] 是 [[Dawid|Dāwid]]（达¯威德）的战士。“强健”，对一个当兵的正合适。这一个是做什么的，我们不知道。
 
 ## 另见
 
-家人：父亲 [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]]（亚˘扎尔雅¯°）。
+家人：父亲 [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]]（亚˘扎尔雅¯°）。
 
 儿子：[[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）。
 
@@ -40,3 +40,5 @@
 — · חֶלֶץ
 
 叫这个名字的不止一个人；编号 2503 是他们共用的。
+
+Nature : personne

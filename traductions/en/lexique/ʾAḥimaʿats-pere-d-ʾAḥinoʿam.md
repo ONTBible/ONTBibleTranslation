@@ -15,7 +15,7 @@
 
 ## The father-in-law of the mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] has just become **mèlèkh**, and the story introduces those who surround him. His **ʾishshāh** is “[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, daughter of ʾĂḥīmaʿats*” (*1 Samuel* 14:50). This is all we know of this man: his daughter married the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. His town and his tribe are not indicated.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] has just become **mèlèkh**, and the story introduces those who surround him. His **ʾishshāh** is “[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, daughter of ʾĂḥīmaʿats*” (*1 Samuel* 14:50). This is all we know of this man: his daughter married the first **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. His town and his tribe are not indicated.
 
 Another [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] is better known. He is the son of the **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], a swift runner in the service of [[Dawid|Dāwid]].
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · אֲחִימַעַץ
 
 Several people bear this name; the number 290 belongs to all of them.
+
+Nature : personne

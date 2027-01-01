@@ -1,4 +1,4 @@
-# Yishshiyyāh, hijo de Řəḥavyāh
+# YishshiYYāh, hijo de ŘəḥavYāh
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
 
 ## El jefe de una gran familia
 
-[[Mosheh|Moshèh]] tiene un nieto, [[Reḥavyah|Řəḥavyāh]], cuyos descendientes son «*muy numerosos*» (*1 Crónicas* 23:17). Yishshiyyāh es su jefe cuando se reparte el servicio entre los [[Lewi|Ləwiyyim]] (*1 Crónicas* 24:21). Otra lista da a [[Reḥavyah|Řəḥavyāh]] un hijo de nombre bastante parecido, Yəshaʿyāhū (*1 Crónicas* 26:25). ¿Era el mismo hombre? Los dos nombres tienen un sentido distinto, y el texto no los relaciona.
+[[Mosheh|Moshèh]] tiene un nieto, [[Reḥavyah|ŘəḥavYāh]], cuyos descendientes son «*muy numerosos*» (*1 Crónicas* 23:17). YishshiYYāh es su jefe cuando se reparte el servicio entre los [[Lewi|Ləwiyyim]] (*1 Crónicas* 24:21). Otra lista da a [[Reḥavyah|ŘəḥavYāh]] un hijo de nombre bastante parecido, YəshaʿYāhū (*1 Crónicas* 26:25). ¿Era el mismo hombre? Los dos nombres tienen un sentido distinto, y el texto no los relaciona.
 
 ## Ver también
 
-Su casa: [[Reḥavyah|Řəḥavyāh]], su padre.
+Su casa: [[Reḥavyah|ŘəḥavYāh]], su padre.
 
 Quizá su hijo: [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
@@ -26,9 +26,9 @@ Quizá su hijo: [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
 Otras tres personas lo llevan.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh de la familia de Ḥāřim]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, hijo de Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, hijo de ʿUzzīʾél]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh de la familia de Ḥāřim]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, hijo de YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, hijo de ʿUzzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · יִשִּׁיָּה
 
 Varias personas llevan este nombre; el número 3449 es el de todas ellas.
+
+Nature : personne

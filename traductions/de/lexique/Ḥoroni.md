@@ -13,9 +13,9 @@
 
 ## Ein Etikett, das nur an einem Mann klebt
 
-Das Wort wird nur für [[Sanvallat]] verwendet, den Mann, der nicht sehen will, dass [[Yerushalayim|Yəřūshālayim]] sich wieder erhebt. Als [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] mit den Briefen des Königs ankommt, erfährt es „[[Sanvallat]] *der Ḥořonī*“ und nimmt es sehr übel auf (*Nehemia* 2:10). Dann spottet er (2:19).
+Das Wort wird nur für [[Sanvallat]] verwendet, den Mann, der nicht sehen will, dass [[Yerushalayim|Yəřūshālayim]] sich wieder erhebt. Als [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] mit den Briefen des Königs ankommt, erfährt es „[[Sanvallat]] *der Ḥořonī*“ und nimmt es sehr übel auf (*Nehemia* 2:10). Dann spottet er (2:19).
 
-Beim dritten Mal, am Ende des Buches, tut das Wort weh: Ein Enkel des Hohen **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] ist „*Schwiegersohn von [[Sanvallat]] dem Ḥořonī*“ geworden. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] jagt ihn fort (13:28).
+Beim dritten Mal, am Ende des Buches, tut das Wort weh: Ein Enkel des Hohen **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] ist „*Schwiegersohn von [[Sanvallat]] dem Ḥořonī*“ geworden. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] jagt ihn fort (13:28).
 
 ## Woher kommt er?
 
@@ -31,3 +31,5 @@ Zwei Orte kommen in Frage. Die einen denken an [[Bet-Ḥoron|Béth Ḥōřōn]],
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

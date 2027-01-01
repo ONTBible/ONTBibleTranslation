@@ -14,7 +14,7 @@
 
 ## Die beiden Familien nicht verwechseln
 
-Eine Familie von Nəqōdāʾ gehört zu den Dienern des Tempels, die aus [[Bavel|Bāvèl]] zurückgekehrt sind. Sie kommt nach der von [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esra* 2:48; *Nehemia* 7:50). Eine andere Familie von [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] erscheint zwölf Verse weiter. Diese kann nicht beweisen, dass sie zu [[Yisraʾel|Yisřāʾél]] gehört (*Esra* 2:59-60). Das Buch sagt nicht, ob die beiden verwandt waren.
+Eine Familie von Nəqōdāʾ gehört zu den Dienern des Tempels, die aus [[Bavel|Bāvèl]] zurückgekehrt sind. Sie kommt nach der von [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esra* 2:48; *Nehemia* 7:50). Eine andere Familie von [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] erscheint zwölf Verse weiter. Diese kann nicht beweisen, dass sie zu [[Yisraʾel|YisřāʾÉl]] gehört (*Esra* 2:59-60). Das Buch sagt nicht, ob die beiden verwandt waren.
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · נְקוֹדָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5353 gehört ihnen allen.
+
+Nature : personne

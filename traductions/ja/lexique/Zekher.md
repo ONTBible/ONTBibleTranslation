@@ -19,7 +19,7 @@
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）。
 
 兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
@@ -32,3 +32,5 @@
 ## Source
 
 2144 · זֶכֶר
+
+Nature : personne

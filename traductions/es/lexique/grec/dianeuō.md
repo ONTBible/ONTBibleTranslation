@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sale por fin del Templo, donde se ha demorado. El pueblo lo esperaba, y él no puede hablarles. «*Y él les estaba* dianeuōn, *y seguía mudo*» (*Lucas* 1:22): les hacía señas. El giro griego muestra un gesto que dura o que se repite.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sale por fin del Templo, donde se ha demorado. El pueblo lo esperaba, y él no puede hablarles. «*Y él les estaba* dianeuōn, *y seguía mudo*» (*Lucas* 1:22): les hacía señas. El giro griego muestra un gesto que dura o que se repite.
 
 El verbo (*dianeuō* / διανεύω) se dice de una seña con la cabeza, o de un guiño. El versículo no precisa cuál. La gente, por su parte, comprende que ha tenido una visión.
 

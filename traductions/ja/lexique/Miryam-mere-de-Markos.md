@@ -53,3 +53,5 @@ Miřyām（ミㇽヤーㇺ）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ル�
 G3137 · Μαρία
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

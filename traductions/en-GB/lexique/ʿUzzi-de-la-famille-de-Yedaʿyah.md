@@ -1,4 +1,4 @@
-# ʿUzzī of the family of Yədaʿyāh
+# ʿUzzī of the family of YədaʿYāh
 
 ## Pronunciation
 
@@ -14,9 +14,9 @@
 
 ## A house of almost a thousand men
 
-The family of [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] has many **kohănīm**, the men who serve in the sanctuary. There were 973 of them coming home from [[Bavel|Bāvèl]] (*Ezra* 2:36). A generation later, in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], ʿUzzī is at their head (*Nehemiah* 12:19).
+The family of [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]] has many **kohănīm**, the men who serve in the sanctuary. There were 973 of them coming home from [[Bavel|Bāvèl]] (*Ezra* 2:36). A generation later, in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], ʿUzzī is at their head (*Nehemiah* 12:19).
 
-Two families in this list bear the name of Yədaʿyāh. That of ʿUzzī is the first. The [[Yedaʿyah-dernier-des-vingt-deux-chefs|second]] has [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] as its leader, two verses later (*Nehemiah* 12:21).
+Two families in this list bear the name of YədaʿYāh. That of ʿUzzī is the first. The [[Yedaʿyah-dernier-des-vingt-deux-chefs|second]] has [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]] as its leader, two verses later (*Nehemiah* 12:21).
 
 ## The same name
 
@@ -41,3 +41,5 @@ Six other people bear it.
 — · עֻזִּי
 
 Several people bear this name; the number 5813 belongs to all of them.
+
+Nature : personne

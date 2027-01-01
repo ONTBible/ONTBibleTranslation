@@ -32,3 +32,5 @@
 ## Source
 
 3252 · יִסְכָּה
+
+Nature : personne

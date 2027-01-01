@@ -1,4 +1,4 @@
-# Bigway, jefe del pueblo bajo Nəḥèmyāh
+# Bigway, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -12,9 +12,9 @@
 
 ## El décimo jefe
 
-Bigway pone su sello en el compromiso del pueblo, entre [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniyyāh]] y [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemías* 10:17 (10:16)).
+Bigway pone su sello en el compromiso del pueblo, entre [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniYYāh]] y [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemías* 10:17 (10:16)).
 
-El nombre está ya dos veces en la lista de la primera vuelta. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] es allí uno de los hombres que conducen al pueblo con [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Una familia Bigway]] cuenta 2 056 hombres (*Esdras* 2:14). El jefe de tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] viene quizá de ella.
+El nombre está ya dos veces en la lista de la primera vuelta. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] es allí uno de los hombres que conducen al pueblo con [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Una familia Bigway]] cuenta 2 056 hombres (*Esdras* 2:14). El jefe de tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] viene quizá de ella.
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · בִּגְוַי
 
 Varias personas llevan este nombre; el número 902 es el de todas ellas.
+
+Nature : personne

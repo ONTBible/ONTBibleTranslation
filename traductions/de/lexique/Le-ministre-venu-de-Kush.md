@@ -4,7 +4,7 @@
 
 Er kommt aus [[Koush|Kūsh]], dem Land südlich von [[Mitsrayim|Mitsřayim]]. Er verwaltet den ganzen Schatz der [[Kandake|Kandakē]], der **malkāh** von [[Koush|Kūsh]], der Königin. Der Text sagt auch, dass er Eunuch ist: Man hat ihm die Fähigkeit genommen, Kinder zu zeugen, wie oft bei denen, die einer Königin dienten. Seinen Namen nennt er nicht.
 
-Er ist nach [[Yerushalayim|Yəřūshālayim]] hinaufgezogen, um sich vor **ʾĔlohīm** niederzuwerfen. Nun ist er auf dem Rückweg, er sitzt auf seinem Wagen, auf der Straße nach [[ʿAzzah|ʿAzzāh]]. Er liest laut im Buch des **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] (*Apostelgeschichte* 8:28).
+Er ist nach [[Yerushalayim|Yəřūshālayim]] hinaufgezogen, um sich vor **ʾĔlohīm** niederzuwerfen. Nun ist er auf dem Rückweg, er sitzt auf seinem Wagen, auf der Straße nach [[ʿAzzah|ʿAzzāh]]. Er liest laut im Buch des **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] (*Apostelgeschichte* 8:28).
 
 ## „Wie könnte ich verstehen?“
 
@@ -31,3 +31,5 @@ Als sie wieder heraufsteigen, trägt die **Řūaḥ** des Herrn [[Filippos-un-de
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

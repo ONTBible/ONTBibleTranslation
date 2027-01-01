@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Sāřāf* / שָׂרָף). Le nom veut dire « brûlant ». Le même mot désigne le serpent que [[Mosheh|Moshèh]] façonne au désert (*Nombres* 21:8), et les êtres à six ailes que voit [[Yeshaʿyahu|Yəshaʿyāhū]] (*Ésaïe* 6:2).
+(*Sāřāf* / שָׂרָף). Le nom veut dire « brûlant ». Le même mot désigne le serpent que [[Mosheh|Moshèh]] façonne au désert (*Nombres* 21:8), et les êtres à six ailes que voit [[Yeshaʿyahu|YəshaʿYāhū]] (*Ésaïe* 6:2).
 
 ## Avec Yōʾāsh, en Mōʾāv
 
@@ -29,3 +29,5 @@ Ses frères : [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōq
 ## Source
 
 8315 · שָׂרָף
+
+Nature : personne

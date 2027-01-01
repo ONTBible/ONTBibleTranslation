@@ -13,7 +13,7 @@ Ein unterworfenes Volk bringt seinem Sieger, was es ihm schuldet: Das ist der (*
 
 ### In Geld oder in Menschen
 
-In der Septuaginta gibt das Wort an sieben von acht Stellen (*mas* / מַס | *foros* / φόρος) wieder. Der *mas* aber ist die Zwangsarbeit, eine Steuer, die man ==in Menschen== bezahlt. König [[Shelomoh|Shəlomoh]] hebt sie in ganz [[Yisraʾel|Yisřāʾél]] aus, dreißigtausend **ʾīsh** (*1. Könige* 5:27 (5:13)).
+In der Septuaginta gibt das Wort an sieben von acht Stellen (*mas* / מַס | *foros* / φόρος) wieder. Der *mas* aber ist die Zwangsarbeit, eine Steuer, die man ==in Menschen== bezahlt. König [[Shelomoh|Shəlomoh]] hebt sie in ganz [[Yisraʾel|YisřāʾÉl]] aus, dreißigtausend **ʾīsh** (*1. Könige* 5:27 (5:13)).
 
 ### Die Fangfrage
 

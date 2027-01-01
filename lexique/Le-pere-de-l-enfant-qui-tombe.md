@@ -2,7 +2,7 @@
 
 ## Un fils qui ne parle pas
 
-Un homme sort de la foule. Il a amené son fils. Une **řūaḥ**, un souffle mauvais, le rend muet. Quand elle le saisit, elle le jette à terre. Il écume, grince des dents et devient raide (*Marc* 9:18). *Luc* 9:38 dit que c'est son seul enfant. Le père n'a pas de nom dans le texte, le fils non plus.
+Un homme sort de la foule. Il a amené [[L-enfant-qui-tombe|son fils]]. Une **řūaḥ**, un souffle mauvais, le rend muet. Quand elle le saisit, elle le jette à terre. Il écume, grince des dents et devient raide (*Marc* 9:18). *Luc* 9:38 dit que c'est son seul enfant. Le père n'a pas de nom dans le texte, le fils non plus.
 
 Il a demandé de l'aide aux disciples. Ils n'ont rien pu faire. Des scribes sont là, et l'on discute (*Marc* 9:14).
 
@@ -31,3 +31,5 @@ Puis il ajoute : « *Mais si tu peux quelque chose, viens à notre secours, pre
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

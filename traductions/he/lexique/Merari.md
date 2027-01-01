@@ -56,3 +56,5 @@
 ## Source
 
 4847 · מְרָרִי
+
+Nature : personne

@@ -38,7 +38,7 @@
 
 他为什么这样做，文本没有解释。也许他已经明白，造反必定失败，[[Dawid|Dāwid]]（达¯威德）会回来。他的儿子 [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]]（艾˘利¯亚¯姆），算在 [[Dawid|Dāwid]]（达¯威德）的精锐战士里（*撒母耳记下* 23:34）。
 
-在 **mèlèkh**（麦列赫）身边，有别人接替了谋士的位置：[[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]（伯纳¯雅¯胡¯）的儿子 [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂），还有 [[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔；*历代志上* 27:34）。
+在 **mèlèkh**（麦列赫）身边，有别人接替了谋士的位置：[[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]]（伯纳¯雅¯胡¯）的儿子 [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]]（耶荷¯雅¯达¯鄂），还有 [[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔；*历代志上* 27:34）。
 
 ## 另见
 
@@ -52,3 +52,5 @@
 ## Source
 
 302 · אֲחִיתֹפֶל
+
+Nature : personne

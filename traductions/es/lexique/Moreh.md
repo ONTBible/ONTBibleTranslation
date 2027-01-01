@@ -31,7 +31,7 @@ Hay un tercer empleo, y al principio desconcierta.
 
 **Mōřèh** es también ==la lluvia temprana==: la que cae en otoño, la que ablanda una tierra convertida en piedra y ==abre la temporada de la labranza==. Sin ella ni siquiera se puede empezar a abrir el suelo. Todo el resto del año depende de ella.
 
-*Yōʾél* la nombra en un versículo que lleva la palabra dos veces (*Joel* 2:23). La segunda vez no hay ninguna ambigüedad — el hebreo escribe *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): la lluvia, la del comienzo y la del final, los dos límites del año agrícola.
+*YōʾÉl* la nombra en un versículo que lleva la palabra dos veces (*Joel* 2:23). La segunda vez no hay ninguna ambigüedad — el hebreo escribe *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): la lluvia, la del comienzo y la del final, los dos límites del año agrícola.
 
 Mira ahora lo que hace la lluvia. ==Es lanzada desde arriba hacia abajo.== Es el gesto del arquero, vuelto hacia la tierra. El nombre corriente de esa lluvia, *yōřèh* (*yōřèh* / יוֹרֶה), en *Deuteronomio* 11:14, se forma con el mismo verbo.
 
@@ -44,7 +44,7 @@ La relación, en todo caso, es antigua. El Talmud explica el nombre de la lluvia
 
 ### Y la primera mitad del versículo no se decide
 
-La misma frase de *Yōʾél* comienza por *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), y ahí ==el hebreo deja disponibles las dos lecturas==:
+La misma frase de *YōʾÉl* comienza por *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), y ahí ==el hebreo deja disponibles las dos lecturas==:
 
 - ==les ha dado la lluvia temprana para la **tsədāqāh**== — la lluvia como acto de ajuste, lo que devuelve el ciclo de las estaciones a su lugar;
 - ==les ha dado al **mōřèh** de la **tsədāqāh**== — el que muestra por dónde pasa el orden justo.
@@ -67,13 +67,13 @@ No «esto es lo que está prohibido», sino ==«aquí es donde hay que mirar, po
 
 La palabra designa también a una persona. Cuando unos colonos extranjeros pueblan Samaria, les envían a un **kohén** deportado, y él es entre ellos ==*mōřèh*==: les muestra cómo estar ante **YHWH** (*2 Reyes* 17:28).
 
-El pasaje más hermoso está en *Yəshaʿyāhū*. «*Tus ojos verán a tu **mōřèh**, y tus oídos oirán una palabra detrás de ti: este es el camino, caminen por él*» (*Isaías* 30:20-21). El que enseña está primero delante, donde se lo ve. Luego pasa detrás, y solo queda su voz, que dice ==por dónde==. La enseñanza sigue siendo un camino que se muestra.
+El pasaje más hermoso está en *YəshaʿYāhū*. «*Tus ojos verán a tu **mōřèh**, y tus oídos oirán una palabra detrás de ti: este es el camino, caminen por él*» (*Isaías* 30:20-21). El que enseña está primero delante, donde se lo ve. Luego pasa detrás, y solo queda su voz, que dice ==por dónde==. La enseñanza sigue siendo un camino que se muestra.
 
 ## Lo que «doctor» dejó caer
 
 La palabra española dice alguien que ==posee un saber== y lo transmite. Se mide su competencia por lo que sabe, y se puede saber mucho sin haber vivido nada.
 
-El hebreo pone al **mōřèh** al lado de la **daʿath**. «*¿A quién enseñará* (yōřèh) *la* déʿāh*?*», pregunta *Yəshaʿyāhū* (*Isaías* 28:9), con una palabra de la misma familia. Y los labios del **kohén** «*guardan la **daʿath***» cuando se busca la *tōřāh* en su boca (*Malaquías* 2:7). Ahora bien, ese conocer se dice también del **ʾādām** y de [[Ḥawwah|Ḥawwāh]], su **ʾishshāh** (*Génesis* 4:1). Es conocer ==por haberse acercado==, no por haber leído.
+El hebreo pone al **mōřèh** al lado de la **daʿath**. «*¿A quién enseñará* (yōřèh) *la* déʿāh*?*», pregunta *YəshaʿYāhū* (*Isaías* 28:9), con una palabra de la misma familia. Y los labios del **kohén** «*guardan la **daʿath***» cuando se busca la *tōřāh* en su boca (*Malaquías* 2:7). Ahora bien, ese conocer se dice también del **ʾādām** y de [[Ḥawwah|Ḥawwāh]], su **ʾishshāh** (*Génesis* 4:1). Es conocer ==por haberse acercado==, no por haber leído.
 
 Dicho de otro modo:
 
@@ -116,7 +116,7 @@ El nombre vuelve dos veces, y nunca como un simple punto en un mapa.
 
 ## Su lugar entre las cinco
 
-[[Shemuʾel|Shəmūʾél]], en el momento de ceder la conducción del pueblo a un rey, le promete todavía una cosa: «*les enseñaré el camino que es **tōv** y recto*» (*1 Samuel* 12:23). Es el verbo del **mōřèh**, en boca de un **nāvīʾ**.
+[[Shemuʾel|ShəmūʾÉl]], en el momento de ceder la conducción del pueblo a un rey, le promete todavía una cosa: «*les enseñaré el camino que es **tōv** y recto*» (*1 Samuel* 12:23). Es el verbo del **mōřèh**, en boca de un **nāvīʾ**.
 
 La ONT coloca, pues, la enseñanza entre las cinco tareas que cuenta para el **nāvīʾ**, y esta es ==la que queda después de él==. El **məvasséř** lleva hacia afuera, el **ḥozèh** penetra lo que está velado, el **řoʿèh** conduce. El **mōřèh** ==construye lo que durará==: gente capaz de recibir, y por tanto de transmitir a su vez.
 

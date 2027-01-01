@@ -37,3 +37,5 @@
 ## Source
 
 2652 · חׇפְנִי
+
+Nature : personne

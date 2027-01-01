@@ -38,3 +38,5 @@ Lūdīm
 ## Source
 
 3866 · לוּדִים
+
+Nature : peuple

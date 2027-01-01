@@ -11,7 +11,7 @@
 
 A child is eight days old. Greek can say it in one word, (*oktaēmeros* / ὀκταήμερος), made of *oktō*, “eight”, and *hēmera*, “day”.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lists his credentials, and this one comes first: “*for the* **mīlāh**, oktaēmeros, *of the race of* [[Yisraʾel|Yisřāʾél]], *of the tribe of* [[Binyamin|Binyāmin]]” (*Philippians* 3:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] lists his credentials, and this one comes first: “*for the* **mīlāh**, oktaēmeros, *of the race of* [[Yisraʾel|YisřāʾÉl]], *of the tribe of* [[Binyamin|Binyāmin]]” (*Philippians* 3:5).
 
 This is the age that **ʾĔlohīm** sets for [[ʾAvraham|ʾAvřāhām]] for the **mīlāh** (*Genesis* 17:12). The Hebrew there says “a son of eight days”. So [[Shaʾul-de-Tarsos|Shāʾūl]] received it as a baby, on the day prescribed.
 

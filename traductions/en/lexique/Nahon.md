@@ -43,3 +43,5 @@ The manuscript that writes *Naviison* is probably mistaken, and its form would m
 — · *(no Hebrew text has it)*
 
 The name comes to us only from Church Slavonic, through a lost Greek text. No Hebrew form is attested, and no number can be assigned to it.
+
+Nature : dieu

@@ -1,4 +1,4 @@
-# ʾĔlīʾél, gibbōř, zusammen mit ʿŌvéd genannt
+# ʾĔlīʾÉl, gibbōř, zusammen mit ʿŌvéd genannt
 
 ## Aussprache
 
@@ -8,25 +8,25 @@
 
 ## Der **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) bedeutet „**ʾÉl** ist Gott“ oder „mein Gott ist Gott“. Dasselbe Wort steht zweimal darin.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) bedeutet „**ʾÉl** ist Gott“ oder „mein Gott ist Gott“. Dasselbe Wort steht zweimal darin.
 
 ## Nur sein Name
 
-Der letzte Vers der Liste der starken Männer von [[Dawid|Dāwid]] besteht aus vier hebräischen Wörtern: „*ʾĔlīʾél, [[ʿOved-gibbor-de-Dawid|ʿŌvéd]] und [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]] ha-[[Metsovayah|Mətsovāyāh]]*“ (*1. Chronik* 11:47). ʾĔlīʾél ist der erste. Kein Vater, keine Stadt, keine Heldentat.
+Der letzte Vers der Liste der starken Männer von [[Dawid|Dāwid]] besteht aus vier hebräischen Wörtern: „*ʾĔlīʾÉl, [[ʿOved-gibbor-de-Dawid|ʿŌvéd]] und [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl]] ha-[[Metsovayah|Mətsovāyāh]]*“ (*1. Chronik* 11:47). ʾĔlīʾÉl ist der erste. Kein Vater, keine Stadt, keine Heldentat.
 
-Im Vers davor hatte ein anderer [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] einen Beinamen. Ein dritter, aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]], wird zu [[Dawid|Dāwid]] in die Wüste kommen (*1. Chronik* 12:12 (12:11)). Ist es derselbe wie dieser hier? Man kann es nicht sagen.
+Im Vers davor hatte ein anderer [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl]] einen Beinamen. Ein dritter, aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]], wird zu [[Dawid|Dāwid]] in die Wüste kommen (*1. Chronik* 12:12 (12:11)). Ist es derselbe wie dieser hier? Man kann es nicht sagen.
 
 ## Derselbe Name
 
 Sieben weitere Personen tragen ihn.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél aus dem Stamm Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, Oberhaupt der Söhne von Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, Sohn von Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, Sohn von Shāshāq]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, der Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, das siebte der Oberhäupter von Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, Aufseher unter Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl aus dem Stamm Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, Oberhaupt der Söhne von Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, Sohn von Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, Sohn von Shāshāq]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, der Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, das siebte der Oberhäupter von Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Sieben weitere Personen tragen ihn.
 — · אֱלִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 447 gehört ihnen allen.
+
+Nature : personne

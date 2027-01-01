@@ -1,4 +1,4 @@
-# Tsidqiyyāh, nach Nəḥèmyāh genannt
+# TsidqiYYāh, nach NəḥèmYāh genannt
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) bedeutet „**YHWH** ist Gerechtigkeit“. Das hebräische Wort, *tsèdèq*, meint das, was recht ist, an seinem Platz. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*TsidqiYYāh* / צִדְקִיָּה) bedeutet „**YHWH** ist Gerechtigkeit“. Das hebräische Wort, *tsèdèq*, meint das, was recht ist, an seinem Platz. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
 ## Das zweite Siegel
 
-Das Volk von [[Yerushalayim|Yəřūshālayim]] schreibt auf, wozu es sich verpflichtet. Mehr als achtzig Namen stehen unter dem Siegel. Der erste ist [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der Statthalter. ==Der zweite ist Tsidqiyyāh== (*Nehemia* 10:2 (10:1)).
+Das Volk von [[Yerushalayim|Yəřūshālayim]] schreibt auf, wozu es sich verpflichtet. Mehr als achtzig Namen stehen unter dem Siegel. Der erste ist [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der Statthalter. ==Der zweite ist TsidqiYYāh== (*Nehemia* 10:2 (10:1)).
 
 Er muss also in der Stadt etwas gegolten haben. Trotzdem nennt der Text weder seinen Vater noch sein Amt. Die Liste geht mit **kohănīm** weiter, denen, die im Heiligtum dienen. Vielleicht war er einer von ihnen. Der letzte **mèlèkh** von [[Yehudah|Yəhūdāh]] hatte denselben Namen getragen.
 
@@ -23,7 +23,7 @@ Er muss also in der Stadt etwas gegolten haben. Trotzdem nennt der Text weder se
 
 Eine weitere Person trägt ihn.
 
-- [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh aus dem Haus von Yəhōyāqīm]]
+- [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh aus dem Haus von Yəhōyāqīm]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · צִדְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6667 gehört ihnen allen.
+
+Nature : personne

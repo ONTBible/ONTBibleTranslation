@@ -1,4 +1,4 @@
-# Yəʿīʾél, leader of the Ləwiyyim under Yoʾshiyyāhū
+# YəʿīʾÉl, leader of the Ləwiyyim under YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -10,24 +10,24 @@
 
 ## The **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means.
+(*YəʿīʾÉl* / יְעִיאֵל): we do not know what this name means.
 
 ## Until nightfall
 
-Yəʿīʾél is the fifth of the six leaders of the [[Lewi|Ləwiyyim]] who offer animals for *pèsaḥ* (*2 Chronicles* 35:9). On the day of the feast, the **kohănīm** are busy at the altar until nightfall. So the [[Lewi|Ləwiyyim]] prepare their meal as well. They keep some for the singers and for the gatekeepers, who cannot leave their posts (*2 Chronicles* 35:14-15). The book does not say what Yəʿīʾél himself was doing that day.
+YəʿīʾÉl is the fifth of the six leaders of the [[Lewi|Ləwiyyim]] who offer animals for *pèsaḥ* (*2 Chronicles* 35:9). On the day of the feast, the **kohănīm** are busy at the altar until nightfall. So the [[Lewi|Ləwiyyim]] prepare their meal as well. They keep some for the singers and for the gatekeepers, who cannot leave their posts (*2 Chronicles* 35:14-15). The book does not say what YəʿīʾÉl himself was doing that day.
 
 ## The same name
 
 Eight other people bear it.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél of the family of ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél of the family of Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, leader in the tribe of Řəʾūvén]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant of ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, son of Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, son of Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, gatekeeper and lyre player]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe of ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl of the family of ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl of the family of Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, leader in the tribe of Řəʾūvén]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant of ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, son of MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, son of Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, gatekeeper and lyre player]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe of ʿUzziYYāhū]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Eight other people bear it.
 — · יְעִיאֵל
 
 Several people bear this name; the number 3273 belongs to all of them.
+
+Nature : personne

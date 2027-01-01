@@ -25,3 +25,5 @@ Not everyone is allowed to see the king. Further on, we learn that whoever goes 
 ## Source
 
 133 · אַדְמָתָא
+
+Nature : personne

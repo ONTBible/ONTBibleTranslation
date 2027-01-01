@@ -51,3 +51,5 @@ Los que pasan por allí: [[ʾAvřām]], luego [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿ�
 1008 · בֵּית־אֵל
 
 El nombre se escribe en dos palabras, pero los diccionarios lo cuentan como un solo nombre, con un solo número (*Génesis* 12:8).
+
+Nature : lieu

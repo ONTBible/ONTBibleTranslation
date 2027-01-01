@@ -25,3 +25,5 @@ Los hijos de Tabbāʿōth son [[Netinim|nəthīnīm]], «dados»: familias unida
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

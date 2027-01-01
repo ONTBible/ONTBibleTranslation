@@ -1,4 +1,4 @@
-# Pəthaḥyāh, Léwī casado con una extranjera
+# PəthaḥYāh, Léwī casado con una extranjera
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) significa «Yāh ha abierto», de *pāthaḥ*, abrir. Yāh es una forma corta de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) significa «Yāh ha abierto», de *pāthaḥ*, abrir. Yāh es una forma corta de **YHWH**.
 
 ## Quizá en el estrado, más tarde
 
-Pəthaḥyāh es un hombre de la tribu de [[Lewi|Léwī]]. La investigación de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lo encuentra casado con una extranjera. Se lo nombra entre [[Qelayah|Qélāyāh]] y [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
+PəthaḥYāh es un hombre de la tribu de [[Lewi|Léwī]]. La investigación de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lo encuentra casado con una extranjera. Se lo nombra entre [[Qelayah|Qélāyāh]] y [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
 
-En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el pueblo ayuna y reconoce sus faltas. Un [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], también de [[Lewi|Léwī]], es de los que lo llaman a levantarse y a bendecir a Dios (*Nehemías* 9:5). Puede tratarse del mismo hombre.
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el pueblo ayuna y reconoce sus faltas. Un [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh]], también de [[Lewi|Léwī]], es de los que lo llaman a levantarse y a bendecir a Dios (*Nehemías* 9:5). Puede tratarse del mismo hombre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī que llama a bendecir]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, hijo de Məshézavʾél]]
-- [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh, kohén del decimonoveno turno]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī que llama a bendecir]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, hijo de MəshézavʾÉl]]
+- [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh, kohén del decimonoveno turno]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · פְּתַחְיָה
 
 Varias personas llevan este nombre; el número 6611 es el de todas ellas.
+
+Nature : personne

@@ -43,3 +43,5 @@ One other person bears it.
 — · יְפֻנֶּה
 
 Several people bear this name; the number 3312 belongs to all of them.
+
+Nature : personne

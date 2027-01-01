@@ -48,3 +48,5 @@ Um 325 erfährt Kaiser Konstantin, dass Leute aus mehreren Kulten dort opfern. E
 ## Source
 
 4471 · מַמְרֵא
+
+Nature : personne · lieu

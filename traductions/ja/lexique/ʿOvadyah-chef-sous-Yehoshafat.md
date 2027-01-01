@@ -1,4 +1,4 @@
-# ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長
+# ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長
 
 ## 発音
 
@@ -10,24 +10,24 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿOvadyāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ʿOvadYāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 一つの書のために十六人
 
-ʿOvadyāh（ʿオヴァㇳ゙ヤー）は、十六人の一団とともに出発します。王の長が五人で、彼はその二番目、[[Lewi|Léwī]]（レ゚ーウィー）の人が九人、そして祭壇で仕える**kohănīm**（コハ˘ニーㇺ）が二人です（*歴代誌下* 17:7-8）。つまり、宮殿の人々と聖所の人々が、いっしょに旅をするのです。命令は、**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）が、治世の第三年に出しました。彼らは、**YHWH**の教えである*tōřāh*（トーラー）の書を携えています。
+ʿOvadYāh（ʿオヴァㇳ゙ヤー）は、十六人の一団とともに出発します。王の長が五人で、彼はその二番目、[[Lewi|Léwī]]（レ゚ーウィー）の人が九人、そして祭壇で仕える**kohănīm**（コハ˘ニーㇺ）が二人です（*歴代誌下* 17:7-8）。つまり、宮殿の人々と聖所の人々が、いっしょに旅をするのです。命令は、**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）が、治世の第三年に出しました。彼らは、**YHWH**の教えである*tōřāh*（トーラー）の書を携えています。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
-- [[ʿOvadyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[ʿOvadyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · עֹבַדְיָה
 
 この名を持つ人は何人もいます。5662番は、その全員に共通の番号です。
+
+Nature : personne

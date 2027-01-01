@@ -1,4 +1,4 @@
-# ʿŌdéd, padre de ʿĂzařyāhū
+# ʿŌdéd, padre de ʿĂzařYāhū
 
 ## Pronunciación
 
@@ -13,11 +13,11 @@
 
 ## ¿El padre o el hijo?
 
-Es [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū]], «*hijo de ʿŌdéd*», quien habla al **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] (*2 Crónicas* 15:1). Pero unas líneas más adelante, el rey recobra el ánimo al oír «*la palabra de ʿŌdéd, el **nāvīʾ***», aquel a quien **YHWH** envía a hablar (*2 Crónicas* 15:8). Quizá falta el nombre del hijo en esa frase. O bien el padre también había anunciado algo. El hebreo, tal como está escrito, no permite elegir.
+Es [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū]], «*hijo de ʿŌdéd*», quien habla al **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] (*2 Crónicas* 15:1). Pero unas líneas más adelante, el rey recobra el ánimo al oír «*la palabra de ʿŌdéd, el **nāvīʾ***», aquel a quien **YHWH** envía a hablar (*2 Crónicas* 15:8). Quizá falta el nombre del hijo en esa frase. O bien el padre también había anunciado algo. El hebreo, tal como está escrito, no permite elegir.
 
 ## Ver también
 
-Su hijo: [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū]].
+Su hijo: [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū]].
 
 ## El mismo nombre
 
@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · עוֹדֵד
 
 Varias personas llevan este nombre; el número 5752 es el de todas ellas.
+
+Nature : personne

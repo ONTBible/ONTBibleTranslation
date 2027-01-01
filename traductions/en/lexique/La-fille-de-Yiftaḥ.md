@@ -16,7 +16,7 @@ She asks for only one thing, two months. She wants to go into the mountains with
 
 At the end of the two months, she comes back of her own accord. “*He did to her according to the vow he had made*” (*Judges* 11:39). The verse says no more. Most people understand that he killed her. Others think that she was kept without a husband for **YHWH**, because the sentence goes on like this: “*she had not known a man*”. The text describes nothing.
 
-A custom is born from her. Every year, for four days, the daughters of [[Yisraʾel|Yisřāʾél]] go and sing for the daughter of [[Yiftaḥ|Yiftāḥ]] (*Judges* 11:40).
+A custom is born from her. Every year, for four days, the daughters of [[Yisraʾel|YisřāʾÉl]] go and sing for the daughter of [[Yiftaḥ|Yiftāḥ]] (*Judges* 11:40).
 
 ## How we know this
 
@@ -25,3 +25,5 @@ A custom is born from her. Every year, for four days, the daughters of [[Yisraʾ
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

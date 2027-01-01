@@ -31,7 +31,7 @@ In chapter 23 of *Genesis*, the *bəné [[Ḥet|Ḥéth]]* receive the first req
 
 Look at what the story has just done: ==the only piece of the promised land that the patriarch really owns is a tomb, and he paid for it==. The promise is about the whole country; what he holds of it in his lifetime fits into a burial cave bought from that very people.
 
-We meet them again further on. [[ʿEsaw|ʿÉsāw]] takes two wives from among them (*Genesis* 26:34). And the man whom [[Dawid|Dāwid]] sends to his death in order to take his wife is one of them: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] ha-ḥittī (*2 Samuel* 11:3).
+We meet them again further on. [[ʿEsaw|ʿÉsāw]] takes two wives from among them (*Genesis* 26:34). And the man whom [[Dawid|Dāwid]] sends to his death in order to take his wife is one of them: [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] ha-ḥittī (*2 Samuel* 11:3).
 
 ## See also
 
@@ -51,3 +51,5 @@ The place where we will meet them: [[Ḥèvřōn]], the first lasting foothold o
 ## Source
 
 2850 · הַחִתִּי
+
+Nature : peuple

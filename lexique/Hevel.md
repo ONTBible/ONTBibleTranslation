@@ -64,3 +64,5 @@ Ce qui guette à la porte de son frère : la **ḥattāʾth**.
 
 1893 · הֶבֶל
 G6 · Ἅβελ
+
+Nature : personne

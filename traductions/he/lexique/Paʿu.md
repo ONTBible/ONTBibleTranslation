@@ -30,3 +30,5 @@
 ## Source
 
 6464 · פָּעוּ
+
+Nature : lieu

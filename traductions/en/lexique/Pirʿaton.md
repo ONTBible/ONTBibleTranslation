@@ -15,19 +15,19 @@
 
 ## The town of ʿAvdōn
 
-Piřʿāthōn is in the mountains of [[ʾEfrayim|ʾÈfřayim]], in the center of the land. [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], son of [[Hillel|Hillél]], is from there. He leads [[Yisraʾel|Yisřāʾél]] for eight years, in the days when there is no king yet. His family can be seen from a long way off: forty sons and thirty grandsons, “*riding on seventy young donkeys*” (*Judges* 12:14).
+Piřʿāthōn is in the mountains of [[ʾEfrayim|ʾÈfřayim]], in the center of the land. [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], son of [[Hillel|Hillél]], is from there. He leads [[Yisraʾel|YisřāʾÉl]] for eight years, in the days when there is no king yet. His family can be seen from a long way off: forty sons and thirty grandsons, “*riding on seventy young donkeys*” (*Judges* 12:14).
 
 He is buried in his own town, “*at Piřʿāthōn, in the land of [[ʾEfrayim|ʾÈfřayim]], in the mountain of the [[ʿAmaleq|ʿĂmāléqī]]*” (*Judges* 12:15). This last name is surprising, for [[ʿAmaleq|ʿĂmāléq]] is a people of the desert, far to the south. Some of that people may have lived there long ago. The text does not explain it.
 
-## The town of Bənāyāh
+## The town of BənāYāh
 
-Later, another man from Piřʿāthōn fights for [[Dawid|Dāwid]]: [[Benayah-de-Pirʿaton|Bənāyāh]], one of the Thirty (*2 Samuel* 23:30).
+Later, another man from Piřʿāthōn fights for [[Dawid|Dāwid]]: [[Benayah-de-Pirʿaton|BənāYāh]], one of the Thirty (*2 Samuel* 23:30).
 
 The town is looked for at Farʿata, about ten kilometers from [[Shekhem|Shəkhèm]], whose name sounds similar. It is likely, not certain.
 
 ## See also
 
-Its men: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] and [[Benayah-de-Pirʿaton|Bənāyāh]]. The tribe: [[ʾEfrayim|ʾÈfřayim]].
+Its men: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] and [[Benayah-de-Pirʿaton|BənāYāh]]. The tribe: [[ʾEfrayim|ʾÈfřayim]].
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Its men: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], [[Hillel|Hillél]] and [[Benayah-d
 6552 · פִּרְעָתוֹן
 
 The name for a man from there, *Piřʿāthōnī*, has its own number: 6553.
+
+Nature : lieu

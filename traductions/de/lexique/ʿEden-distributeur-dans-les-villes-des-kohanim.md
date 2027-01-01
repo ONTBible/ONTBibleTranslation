@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · עֵדֶן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5731 gehört ihnen allen.
+
+Nature : personne

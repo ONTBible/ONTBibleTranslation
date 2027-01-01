@@ -1,4 +1,4 @@
-# Yəḥīʾél, son of Ḥakhmōnī
+# YəḥīʾÉl, son of Ḥakhmōnī
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Yəḥīʾél* / יְחִיאֵל) is a wish: “may **ʾÉl** live!” **ʾÉl** is the name of God in the singular.
+(*YəḥīʾÉl* / יְחִיאֵל) is a wish: “may **ʾÉl** live!” **ʾÉl** is the name of God in the singular.
 
 ## With the king's sons
 
-Yəḥīʾél is one of those close to [[Dawid|Dāwid]]. The verse has just named an uncle of the king, “*counsellor, a man of understanding and a scribe*”. Then it adds that Yəḥīʾél, son of [[Ḥakhmoni-pere-de-Yeḥiʾel|Ḥakhmōnī]], “*was with the sons of the **mèlèkh***” (*1 Chronicles* 27:32). It does not say what he did with them. It is thought that he was bringing them up, or teaching them. His father's name in fact comes from the word “wise”.
+YəḥīʾÉl is one of those close to [[Dawid|Dāwid]]. The verse has just named an uncle of the king, “*counsellor, a man of understanding and a scribe*”. Then it adds that YəḥīʾÉl, son of [[Ḥakhmoni-pere-de-Yeḥiʾel|Ḥakhmōnī]], “*was with the sons of the **mèlèkh***” (*1 Chronicles* 27:32). It does not say what he did with them. It is thought that he was bringing them up, or teaching them. His father's name in fact comes from the word “wise”.
 
 ## See also
 
@@ -24,16 +24,16 @@ House: [[Ḥakhmoni-pere-de-Yeḥiʾel|Ḥakhmōnī]], the father.
 
 Ten other people bear it.
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél, leader of the Temple under Yoʾshiyyāhū]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél, descendant of Hémān]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél, son of Yəhōshāfāt]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél, harp player under Dāwid]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél, kohén of the family of Ḥāřim]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél, the keeper of the treasury]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél, husband of a foreign woman in the family of ʿÉlām]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél, father of Shəkhanyāh]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél, father of ʿOvadyāh]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél, overseer under Ḥizqiyyāhū]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl, leader of the Temple under YoʾshiYYāhū]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl, descendant of Hémān]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl, son of Yəhōshāfāt]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl, harp player under Dāwid]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl, kohén of the family of Ḥāřim]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl, the keeper of the treasury]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl, husband of a foreign woman in the family of ʿÉlām]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl, father of ShəkhanYāh]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl, father of ʿOvadYāh]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Ten other people bear it.
 — · יְחִיאֵל
 
 Several people bear this name; the number 3171 belongs to all of them.
+
+Nature : personne

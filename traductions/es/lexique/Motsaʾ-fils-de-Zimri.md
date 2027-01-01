@@ -47,3 +47,5 @@ Otra persona lo lleva.
 — · מוֹצָא
 
 Varias personas llevan este nombre; el número 4162 es el de todas ellas.
+
+Nature : personne

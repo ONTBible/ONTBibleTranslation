@@ -10,7 +10,7 @@ You watch over a sick person, you watch over a city: that is the first use of (*
 
 “To bury” would fall short. For laying in the ground, this story has another verb, *thaptō*. The **malʾākhīm** first take care of the body of [[ʾadam|ʾĀdām]]: they cover it with sheets of fine linen and pour fragrant oil on it. That is where *kēdeuō* comes in. The body of [[Hevel|Hèvèl]] receives other sheets and the same verb, for no one had taken care of it since [[Qayin]] had killed him (*Apocalypse of Moses*, chapter 40). Laying in the ground comes afterwards, for both of them.
 
-[[Ḥawwah|Ḥawwāh]] dies in her turn, and she is buried near [[Hevel|Hèvèl]]. [[Mikhaʾel|Mīkhāʾél]] then says to [[Shet|Shéth]]: “kēdeuson *in this way every human being who dies, until the day of the rising*” (*Apocalypse of Moses*, chapter 43). The story calls this a law.
+[[Ḥawwah|Ḥawwāh]] dies in her turn, and she is buried near [[Hevel|Hèvèl]]. [[Mikhaʾel|MīkhāʾÉl]] then says to [[Shet|Shéth]]: “kēdeuson *in this way every human being who dies, until the day of the rising*” (*Apocalypse of Moses*, chapter 43). The story calls this a law.
 
 ## How we know this
 

@@ -17,13 +17,13 @@
 
 ## Barcos en el desierto
 
-Este puerto está en la punta del mar Rojo, en el país de [[ʾEdom|ʾĔdōm]], al lado de [[ʾElat|ʾÉlath]]. [[Yisraʾel|Yisřāʾél]] acampó allí al venir de [[Mitsrayim|Mitsřayim]] (*Números* 33:35).
+Este puerto está en la punta del mar Rojo, en el país de [[ʾEdom|ʾĔdōm]], al lado de [[ʾElat|ʾÉlath]]. [[Yisraʾel|YisřāʾÉl]] acampó allí al venir de [[Mitsrayim|Mitsřayim]] (*Números* 33:35).
 
 [[Shelomoh|Shəlomoh]] construye barcos allí. Su gente no conoce el mar. [[Ḥiram-roi-de-Tsor|Ḥīřām]], el rey de [[Tsor|Tsoř]], le envía marineros (*1 Reyes* 9:26-27). Van a [[ʾOfir|ʾŌfīř]] y traen cuatrocientos veinte *kikkāř* de oro. Un *kikkāř* pesa más de treinta kilos: son toneladas (*1 Reyes* 9:28).
 
 ## Los que nunca partieron
 
-Un siglo más tarde, [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], quiere volver a intentarlo. *2 Crónicas* 20:35-37 cuenta que se asocia con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], rey de [[Yisraʾel|Yisřāʾél]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] viene a decirle que **YHWH** rompe ese trabajo, porque se ha asociado con ese rey.
+Un siglo más tarde, [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], quiere volver a intentarlo. *2 Crónicas* 20:35-37 cuenta que se asocia con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], rey de [[Yisraʾel|YisřāʾÉl]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] viene a decirle que **YHWH** rompe ese trabajo, porque se ha asociado con ese rey.
 
 «*Los barcos se rompieron, y no pudieron ir a [[Tarshish|Tařshīsh]]*» (*2 Crónicas* 20:37). *1 Reyes* 22:49 (22:48) también lo dice: ==se rompieron en ʿÈtsyōn Gèvèř, en el puerto mismo.==
 
@@ -45,3 +45,5 @@ La ciudad vecina: [[ʾElat|ʾÉlath]]. Adonde van los barcos: [[ʾOfir|ʾŌfīř
 ## Source
 
 6100 · עֶצְיוֹן גֶּבֶר
+
+Nature : lieu

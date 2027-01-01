@@ -10,7 +10,7 @@ Man sorgt für einen Kranken, man sorgt für eine Stadt: Das ist die erste Verwe
 
 „Begraben“ wäre zu knapp. Für das Hinablegen in die Erde hat diese Erzählung ein anderes Verb, *thaptō*. Zuerst kümmern sich die **malʾākhīm** um den Leichnam von [[ʾadam|ʾĀdām]]: Sie bedecken ihn mit Tüchern aus feinem Leinen und gießen duftendes Öl über ihn. An dieser Stelle steht *kēdeuō*. Der Leichnam von [[Hevel|Hèvèl]] bekommt andere Tücher und dasselbe Verb, denn seit [[Qayin]] ihn getötet hatte, hatte sich niemand um ihn gekümmert (*Apokalypse des Mose*, Kapitel 40). Das Begräbnis kommt danach, für beide.
 
-Dann stirbt auch [[Ḥawwah|Ḥawwāh]], und sie wird bei [[Hevel|Hèvèl]] begraben. [[Mikhaʾel|Mīkhāʾél]] sagt da zu [[Shet|Shéth]]: „Kēdeuson *so jeden Menschen, der stirbt, bis zum Tag des Aufstehens*“ (*Apokalypse des Mose*, Kapitel 43). Die Erzählung nennt das ein Gesetz.
+Dann stirbt auch [[Ḥawwah|Ḥawwāh]], und sie wird bei [[Hevel|Hèvèl]] begraben. [[Mikhaʾel|MīkhāʾÉl]] sagt da zu [[Shet|Shéth]]: „Kēdeuson *so jeden Menschen, der stirbt, bis zum Tag des Aufstehens*“ (*Apokalypse des Mose*, Kapitel 43). Die Erzählung nennt das ein Gesetz.
 
 ## Woher wir das wissen
 

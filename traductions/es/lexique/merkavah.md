@@ -16,11 +16,11 @@ En muchos países, un carro es lo que está estacionado en la calle. Este lleva 
 
 ## Los carros de **YHWH**
 
-Los **nəvīʾīm** le dan carros también a él. «*Miren, **YHWH** viene en el fuego, y sus **mèřkāvāh** son como el huracán*» (*Isaías* 66:15). [[Zekharyah-le-naviʾ|Zəkhařyāh]] ve salir cuatro **mèřkāvāh** de entre dos montañas, con caballos de cuatro colores (*Zacarías* 6:1-3).
+Los **nəvīʾīm** le dan carros también a él. «*Miren, **YHWH** viene en el fuego, y sus **mèřkāvāh** son como el huracán*» (*Isaías* 66:15). [[Zekharyah-le-naviʾ|ZəkhařYāh]] ve salir cuatro **mèřkāvāh** de entre dos montañas, con caballos de cuatro colores (*Zacarías* 6:1-3).
 
 Y hay una en la Casa de **YHWH**. Cuando [[Dawid|Dāwid]] le entrega a [[Shelomoh|Shəlomoh]] los planos de la Casa, está el oro «*para el modelo de la **mèřkāvāh**, los **kəřuvīm***» que extienden las alas sobre el arca de la **bəřīth** (*1 Crónicas* 28:18). ==Los **kəřuvīm** de oro son un carro==: lo que lleva a **YHWH**.
 
-## Lo que vio Yəḥèzqéʾl
+## Lo que vio YəḥèzqÉʾl
 
 Un hombre está a la orilla de un río, el [[Kevar|Kəvāř]], entre los deportados de Babilonia. Los **shāmayim** se abren. Ve unos vivientes, luego unas ruedas, «*como si la rueda estuviera en medio de la rueda*», con las llantas llenas de ojos. Por encima, una extensión que brilla como el hielo. Más arriba todavía, «*la semejanza de un trono*», y sobre el trono «*una semejanza, como el aspecto de un **ʾādām***» (*Ezequiel* 1).
 
@@ -30,7 +30,7 @@ Lo que la visión le enseña está en las ruedas. ==Ese trono se mueve.== El lib
 
 ## Cómo recibió la visión este nombre
 
-El nombre vino después, y se le puede seguir el rastro. A comienzos del siglo II antes de nuestra era, Ben Sira hace la lista de los grandes hombres de su pueblo. Escribe: «[[Yeḥezqeʾl|Yəḥèzqéʾl]] *vio una visión, y contó las clases de **mèřkāvāh***» (*Eclesiástico* 49:8). Una palabra de la guerra se ha convertido en ==el nombre de una visión==.
+El nombre vino después, y se le puede seguir el rastro. A comienzos del siglo II antes de nuestra era, Ben Sira hace la lista de los grandes hombres de su pueblo. Escribe: «[[Yeḥezqeʾl|YəḥèzqÉʾl]] *vio una visión, y contó las clases de **mèřkāvāh***» (*Eclesiástico* 49:8). Una palabra de la guerra se ha convertido en ==el nombre de una visión==.
 
 Tres o cuatro siglos más tarde, los maestros de Israel la protegen. La Mishná prohíbe explicar «*la **mèřkāvāh***» incluso a un solo alumno, «*a menos que sea sabio y que comprenda por sí mismo*» (*Ḥagigah* 2:1). A ella nadie se acerca por curiosidad.
 

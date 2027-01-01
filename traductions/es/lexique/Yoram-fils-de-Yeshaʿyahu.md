@@ -1,4 +1,4 @@
-# Yořām, hijo de Yəshaʿyāhū
+# Yořām, hijo de YəshaʿYāhū
 
 ## Pronunciación
 
@@ -13,11 +13,11 @@
 
 ## Un descendiente de Moshèh
 
-[[Mosheh|Moshèh]] tuvo dos hijos. Del segundo, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], parte una línea de cinco nombres: [[Reḥavyah|Řəḥavyāhū]], Yəshaʿyāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Crónicas* 26:25). Yořām está en medio. Su padre Yəshaʿyāhū es quizá aquel a quien otro capítulo llama [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Crónicas* 24:21). El libro se remonta por esta línea para presentar al último, [[Shelomot-fils-de-Zikhri|Shəlomōth]], nieto de Yořām. Es él quien guarda los tesoros de **YHWH** en tiempos de [[Dawid|Dāwid]].
+[[Mosheh|Moshèh]] tuvo dos hijos. Del segundo, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], parte una línea de cinco nombres: [[Reḥavyah|ŘəḥavYāhū]], YəshaʿYāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Crónicas* 26:25). Yořām está en medio. Su padre YəshaʿYāhū es quizá aquel a quien otro capítulo llama [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]] (*1 Crónicas* 24:21). El libro se remonta por esta línea para presentar al último, [[Shelomot-fils-de-Zikhri|Shəlomōth]], nieto de Yořām. Es él quien guarda los tesoros de **YHWH** en tiempos de [[Dawid|Dāwid]].
 
 ## Ver también
 
-Su casa: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]], quizá su padre.
+Su casa: [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]], quizá su padre.
 
 Su hijo: [[Zikhri-fils-de-Yoram|Zikhřī]].
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · יֹרָם
 
 Varias personas llevan este nombre; el número 3141 es el de todas ellas.
+
+Nature : personne

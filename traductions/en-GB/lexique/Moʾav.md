@@ -19,13 +19,13 @@ The narrator does not condemn, he does not excuse. ==He tells, and he gives the 
 
 ## The neighbour across the way
 
-The child becomes a people, settled east of the Salt Sea. With [[Yisraʾel|Yisřāʾél]], the history is mixed:
+The child becomes a people, settled east of the Salt Sea. With [[Yisraʾel|YisřāʾÉl]], the history is mixed:
 
 - **YHWH** forbids attacking him, for he has given this land “*to the sons of [[Lōt]]*” (*Deuteronomy* 2:9);
-- a king of Mōʾāv rules over [[Yisraʾel|Yisřāʾél]] for eighteen years (*Judges* 3:14);
+- a king of Mōʾāv rules over [[Yisraʾel|YisřāʾÉl]] for eighteen years (*Judges* 3:14);
 - [[Dawid|Dāwid]], on the run, entrusts his father and mother to the king of Mōʾāv (*1 Samuel* 22:3).
 
-Mōʾāv has also spoken, with its own voice. ==A large stone carved by its king [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== tells how he took his towns back from [[Yisraʾel|Yisřāʾél]], in the ninth century BCE. It is in the Louvre. Its language is a close relative of Hebrew.
+Mōʾāv has also spoken, with its own voice. ==A large stone carved by its king [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== tells how he took his towns back from [[Yisraʾel|YisřāʾÉl]], in the ninth century BCE. It is in the Louvre. Its language is a close relative of Hebrew.
 
 And then there is [[Rut|Řūth]]. She is from Mōʾāv, she follows her mother-in-law to [[Beit-Leḥem|Béth Lèḥèm]], and her son will be ==the grandfather of [[Dawid|Dāwid]]== (*Ruth* 4:17).
 
@@ -46,3 +46,5 @@ Those who lived there before him: the [[ʾÉmīm]].
 ## Source
 
 4124 · מוֹאָב
+
+Nature : personne · peuple · lieu

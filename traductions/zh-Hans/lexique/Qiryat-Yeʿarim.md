@@ -27,13 +27,13 @@
 
 Qiřyath Yəʿāřīm（季尔雅思·耶亚¯哩¯姆）的人来接它。他们把约柜安放在高处，[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）的家里，又把他的儿子 [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）分别出来看守它（*撒母耳记上* 7:1）。“*日子多了起来，成了二十年*”（7:2）。
 
-后来 [[Dawid|Dāwid]]（达¯威德）和全 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）一起上来，要把它接到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去（*历代志上* 13:6）。
+后来 [[Dawid|Dāwid]]（达¯威德）和全 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）一起上来，要把它接到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去（*历代志上* 13:6）。
 
 ## 城里的人
 
 [[Shoval-fils-de-Ḥur|Shōvāl]]（硕¯瓦¯勒）是这座城的父亲（*历代志上* 2:50）。紧接着就列出了城里的各家族，其中有 Yithřī（易思哩¯）人。
 
-**nāvīʾ**（纳¯维¯′） [[ʾUriyyahu|ʾŪřiyyāhū]]（乌¯哩伊雅¯胡¯）也是从这里来的。他像 [[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）一样，说了反对 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）、反对那片土地的话。王 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）叫人把他从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）押回来，用剑杀了他（*耶利米书* 26:20-23）。
+**nāvīʾ**（纳¯维¯′） [[ʾUriyyahu|ʾŪřiYYāhū]]（乌¯哩伊雅¯胡¯）也是从这里来的。他像 [[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）一样，说了反对 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）、反对那片土地的话。王 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）叫人把他从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）押回来，用剑杀了他（*耶利米书* 26:20-23）。
 
 流放以后，三座邻近的城回来的人合在一起数，Qiřyath Yəʿāřīm（季尔雅思·耶亚¯哩¯姆）、[[Kefirah|Kəfīřāh]]（柯菲¯喇¯°）和 [[Beʾerot|Bəʾéřōth]]（伯埃啰¯思）：743 人（*尼希米记* 7:29）。
 
@@ -43,7 +43,7 @@ Qiřyath Yəʿāřīm（季尔雅思·耶亚¯哩¯姆）的人来接它。他�
 
 ## 另见
 
-看守约柜的人：[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）。来接约柜的人：[[Dawid|Dāwid]]（达¯威德）。被杀的 **nāvīʾ**（纳¯维¯′）：[[ʾUriyyahu|ʾŪřiyyāhū]]（乌¯哩伊雅¯胡¯）。
+看守约柜的人：[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]（艾勒亚¯扎¯尔）。来接约柜的人：[[Dawid|Dāwid]]（达¯威德）。被杀的 **nāvīʾ**（纳¯维¯′）：[[ʾUriyyahu|ʾŪřiYYāhū]]（乌¯哩伊雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -54,3 +54,5 @@ Qiřyath Yəʿāřīm（季尔雅思·耶亚¯哩¯姆）的人来接它。他�
 ## Source
 
 7157 · קִרְיַת יְעָרִים
+
+Nature : lieu

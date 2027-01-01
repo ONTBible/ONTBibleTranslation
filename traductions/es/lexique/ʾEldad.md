@@ -52,7 +52,7 @@ Un libro perdido llevaba los nombres de los dos. El *Pastor* de Hermas, un escri
 
 Aquel de quien **YHWH** toma la **řūaḥ**: [[Moshèh]]. El que se inquieta: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nūn]].
 
-El que anuncia el deseo cumplido: [[Yōʾél]].
+El que anuncia el deseo cumplido: [[YōʾÉl]].
 
 **nāvīʾ** y **řūaḥ**, para lo que se posa sobre ellos.
 
@@ -67,3 +67,5 @@ El que anuncia el deseo cumplido: [[Yōʾél]].
 ## Source
 
 419 · אֶלְדָּד
+
+Nature : personne

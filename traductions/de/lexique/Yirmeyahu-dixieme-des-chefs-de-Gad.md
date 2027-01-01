@@ -1,4 +1,4 @@
-# Yiřməyāhū, das zehnte der Oberhäupter von Gād
+# YiřməYāhū, das zehnte der Oberhäupter von Gād
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) bedeutet vielleicht „Yāhū löst“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ) bedeutet vielleicht „Yāhū löst“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Der zehnte
 
-„*Yiřməyāhū, der zehnte; [[Makhbannay]], der elfte*“ (*1. Chronik* 12:14 (12:13)). Die Liste der Anführer von [[Gad-fils-de-Yaʿaqov|Gād]] endet mit diesen beiden Namen.
+„*YiřməYāhū, der zehnte; [[Makhbannay]], der elfte*“ (*1. Chronik* 12:14 (12:13)). Die Liste der Anführer von [[Gad-fils-de-Yaʿaqov|Gād]] endet mit diesen beiden Namen.
 
-Schon der fünfte Anführer hieß [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]. Das Hebräische schreibt für den einen den kurzen und für den anderen den langen Namen. Ist das Zufall oder ein Mittel, sie nicht zu verwechseln? Der Text sagt es nicht. Beide werden „*Befehlshaber des Heeres*“ genannt (*1. Chronik* 12:15 (12:14)).
+Schon der fünfte Anführer hieß [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]]. Das Hebräische schreibt für den einen den kurzen und für den anderen den langen Namen. Ist das Zufall oder ein Mittel, sie nicht zu verwechseln? Der Text sagt es nicht. Beide werden „*Befehlshaber des Heeres*“ genannt (*1. Chronik* 12:15 (12:14)).
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū von Livnāh]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, Bogenschütze aus Binyāmin]]
-- [[Yirmeyahu|Yiřməyāhū, Sohn von Ḥilqiyyāhū]]
-- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, Sohn von Ḥăvatstsinyāh]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū von Livnāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, Bogenschütze aus Binyāmin]]
+- [[Yirmeyahu|YiřməYāhū, Sohn von ḤilqiYYāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū, Sohn von Ḥăvatstsinyāh]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · יִרְמְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3414 gehört ihnen allen.
+
+Nature : personne

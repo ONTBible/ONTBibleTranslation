@@ -25,7 +25,7 @@ So geht es beim Zelt in der Wüste zu: Ein Mann schlachtet sein Tier vor **YHWH*
 
 Die Regel vom [[Sinai|Sīnay]] ist überraschend einfach: aus Erde. Oder aus Steinen, aber unbehauen, „*denn wenn du deinen Meißel darüber geschwungen hast, hast du sie entweiht*“ (Exodus 20:24-25).
 
-Das Zelt zieht umher und hat seinen eigenen: einen Kasten aus Akazienholz, mit Bronze überzogen, mit einem Horn an jeder Ecke (Exodus 27:1-2). Diese Hörner haben Leben gerettet, wenigstens für eine Weile. Als [[ʾAdoniyyah|ʾĂdoniyyāhū]] Angst vor seinem Bruder [[Shelomoh|Shəlomoh]] hat, läuft er hin und hält sich an ihnen fest (1. Könige 1:50).
+Das Zelt zieht umher und hat seinen eigenen: einen Kasten aus Akazienholz, mit Bronze überzogen, mit einem Horn an jeder Ecke (Exodus 27:1-2). Diese Hörner haben Leben gerettet, wenigstens für eine Weile. Als [[ʾAdoniyyah|ʾĂdoniYYāhū]] Angst vor seinem Bruder [[Shelomoh|Shəlomoh]] hat, läuft er hin und hält sich an ihnen fest (1. Könige 1:50).
 
 ## Bekommt dort ein Gott zu essen?
 

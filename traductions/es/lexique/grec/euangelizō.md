@@ -16,7 +16,7 @@
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 12 de los 13 usos comparados traducen un solo verbo, (*bāsař* / בָּשַׂר | *euangelizō* / εὐαγγελίζω), «llevar una noticia». El lazo es estrecho en los dos sentidos: ese verbo hebreo pasa a ser casi siempre *euangelizō*.
 
-Al que lo hace se le llama el **məvasséř**. [[Yeshaʿyahu|Yəshaʿyāhū]] le mira los pies sobre los montes: hace oír el **shālōm**, y le dice a [[Tsiyyon|Tsiyyōn]]: «*Tu* **ʾĔlohīm** *reina*» (*Isaías* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] cita ese versículo en plural: «*¡Qué hermosos son los pies de los que* euangelizomenōn *cosas buenas!*» (*Romanos* 10:15).
+Al que lo hace se le llama el **məvasséř**. [[Yeshaʿyahu|YəshaʿYāhū]] le mira los pies sobre los montes: hace oír el **shālōm**, y le dice a [[Tsiyyon|Tsiyyōn]]: «*Tu* **ʾĔlohīm** *reina*» (*Isaías* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] cita ese versículo en plural: «*¡Qué hermosos son los pies de los que* euangelizomenōn *cosas buenas!*» (*Romanos* 10:15).
 
 ### A los pobres
 

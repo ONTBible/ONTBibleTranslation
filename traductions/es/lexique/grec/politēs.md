@@ -12,7 +12,7 @@ Un oficial toma a [[Shaʾul-de-Tarsos|Shāʾūl]] por otro, un agitador llegado 
 
 El (*politēs* / πολίτης) es el hombre de la *polis*: el ciudadano. Cuando se habla del *politēs* de alguien, es ==el conciudadano==. En la parábola de las minas, un hombre se va a recibir la realeza, y «*sus* politai *lo odiaban*» (*Lucas* 19:14). Mandan a decir que no lo quieren como rey.
 
-La carta a los Hebreos cita a [[Yirmeyahu|Yiřməyāhū]]: «*Ya no enseñará cada uno a su* politēn *y cada uno a su hermano*» (*Hebreos* 8:11). El hebreo dice en ese lugar *réaʿ*, el prójimo (*Jeremías* 31:34). El griego lo convirtió en un hombre de la misma ciudad.
+La carta a los Hebreos cita a [[Yirmeyahu|YiřməYāhū]]: «*Ya no enseñará cada uno a su* politēn *y cada uno a su hermano*» (*Hebreos* 8:11). El hebreo dice en ese lugar *réaʿ*, el prójimo (*Jeremías* 31:34). El griego lo convirtió en un hombre de la misma ciudad.
 
 ## Cómo lo sabemos
 

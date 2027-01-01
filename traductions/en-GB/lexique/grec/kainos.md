@@ -24,7 +24,7 @@ The word also leans another way: towards the unheard-of, sometimes the strange. 
 
 The Septuagint, the Greek translation of the Hebrew Bible, almost always puts it in the same place: 34 of the 36 uses compared stand for (*ḥādāsh* / חָדָשׁ | *kainos* / καινός), “new”.
 
-[[Yirmeyahu|Yiřməyāhū]] announced a *bəřīth ḥădāshāh* (*Jeremiah* 31:31). Those are the words you hear behind the cup: “*This cup is the* kainē **bəřīth** *in my blood*” (*1 Corinthians* 11:25).
+[[Yirmeyahu|YiřməYāhū]] announced a *bəřīth ḥădāshāh* (*Jeremiah* 31:31). Those are the words you hear behind the cup: “*This cup is the* kainē **bəřīth** *in my blood*” (*1 Corinthians* 11:25).
 
 ## How we know this
 

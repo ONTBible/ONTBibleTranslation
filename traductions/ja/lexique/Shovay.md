@@ -24,3 +24,5 @@ Shovāy（ショヴァーィ）の一族は、[[Bavel|Bāvèl]]（バーヴェ�
 ## Source
 
 7630 · שֹׁבָי
+
+Nature : personne

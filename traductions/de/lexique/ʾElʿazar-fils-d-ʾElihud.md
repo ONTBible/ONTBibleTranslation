@@ -58,3 +58,5 @@ Neun weitere Personen tragen ihn.
 G1648 · Ἐλεάζαρ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

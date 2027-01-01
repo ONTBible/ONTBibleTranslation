@@ -23,7 +23,7 @@ When the shepherd is missing, everything falls apart. [[Yeshuaʿ-de-Natsrat|Yés
 
 ### To the slaughterhouse
 
-It is also the animal that is killed. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes a psalm: “*we have been counted as* probata *for slaughter*” (*Romans* 8:36). And a high official is reading in [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Like a* probaton, *he was led to the slaughter*” (*Acts of the Apostles* 8:32). The Hebrew has *sèh* there, a single animal (*Isaiah* 53:7).
+It is also the animal that is killed. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes a psalm: “*we have been counted as* probata *for slaughter*” (*Romans* 8:36). And a high official is reading in [[Yeshaʿyahu|YəshaʿYāhū]]: “*Like a* probaton, *he was led to the slaughter*” (*Acts of the Apostles* 8:32). The Hebrew has *sèh* there, a single animal (*Isaiah* 53:7).
 
 ## How we know this
 

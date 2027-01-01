@@ -34,3 +34,5 @@
 ## Source
 
 3819 · לֹא רֻחָמָה
+
+Nature : personne

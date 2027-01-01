@@ -32,3 +32,5 @@ Su casa: [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], su padre.
 — · מַדְמַנָּה
 
 El número 4089 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : lieu

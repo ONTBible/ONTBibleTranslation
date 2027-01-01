@@ -14,7 +14,7 @@ Man fürchtet jemanden: Der Befehlshaber der Wache führt die Gesandten mit sein
 
 ### „Fürchte dich nicht“
 
-Diese Aufforderung kehrt wieder, im Mund eines **malʾākh** oder von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ein **malʾākh** sagt zu [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: „Mē fobou“, „fürchte dich nicht“, und kündigt ihm einen Sohn an (*Lukas* 1:13). Ein Vater erfährt, dass seine Tochter tot ist. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu ihm: „*Nicht* fobou, *vertraue nur*“ (*Markus* 5:36).
+Diese Aufforderung kehrt wieder, im Mund eines **malʾākh** oder von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ein **malʾākh** sagt zu [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: „Mē fobou“, „fürchte dich nicht“, und kündigt ihm einen Sohn an (*Lukas* 1:13). Ein Vater erfährt, dass seine Tochter tot ist. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu ihm: „*Nicht* fobou, *vertraue nur*“ (*Markus* 5:36).
 
 ### Das hebräische Verb darunter
 

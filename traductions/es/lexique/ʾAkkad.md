@@ -42,3 +42,5 @@ El capítulo no ordena, pues, los pueblos como nuestros estudiosos ordenan las l
 390 · אַכַּד
 
 Este nombre se lee en *Génesis* 10:10.
+
+Nature : lieu

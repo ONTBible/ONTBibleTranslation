@@ -22,7 +22,7 @@ Al otro lado empieza el desierto. En sus laderas hay [[Ioudaioi|Yəhūdīm]] que
 
 [[Dawid|Dāwid]] huye de su hijo [[ʾAvshalom|ʾAvshālōm]]. Cruza el [[Qidron|Qidřōn]] y sube «*la cuesta de los olivos*». Sube llorando, con la cabeza cubierta, descalzo. Todos los que lo acompañan lloran también (*2 Samuel* 15:30).
 
-El **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] anuncia un día en que los pies de **YHWH** se posarán sobre este monte. El monte se partirá por la mitad (*Zacarías* 14:4).
+El **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] anuncia un día en que los pies de **YHWH** se posarán sobre este monte. El monte se partirá por la mitad (*Zacarías* 14:4).
 
 ## Los últimos días antes de la cruz
 
@@ -50,3 +50,5 @@ Las aldeas de sus laderas: [[Bethfage|Bēthfagē]] y [[Beit-Anyah|Béth-ʿAnyāh
 — · הַר הַזֵּיתִים
 
 G1638 · Ἐλαιών
+
+Nature : lieu

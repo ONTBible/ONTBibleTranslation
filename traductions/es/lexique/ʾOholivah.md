@@ -14,7 +14,7 @@
 
 ## La hermana que lo vio todo
 
-En la historia que **YHWH** cuenta a [[Yeḥezqeʾl|Yəḥèzqéʾl]], ʾOhŏlīvāh es la más joven de dos hermanas. La mayor, [[ʾOholah|ʾOhŏlāh]], representa a [[Shomron|Shoməřōn]]. Corrió detrás de los hombres de [[ʾAssur|ʾAshshūř]], y ellos la mataron.
+En la historia que **YHWH** cuenta a [[Yeḥezqeʾl|YəḥèzqÉʾl]], ʾOhŏlīvāh es la más joven de dos hermanas. La mayor, [[ʾOholah|ʾOhŏlāh]], representa a [[Shomron|Shoməřōn]]. Corrió detrás de los hombres de [[ʾAssur|ʾAshshūř]], y ellos la mataron.
 
 ʾOhŏlīvāh lo vio todo. Hace algo peor (*Ezequiel* 23:11).
 
@@ -36,3 +36,5 @@ Su hermana: [[ʾOholah|ʾOhŏlāh]].
 ## Source
 
 172 · אׇהֳלִיבָה
+
+Nature : personne · lieu

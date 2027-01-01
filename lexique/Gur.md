@@ -2,16 +2,18 @@
 
 ## Prononciation
 
+Le plus ancien manuscrit écrit ==гуръ== (*gurŭ*).
+
 *GOUŘ* — une seule syllabe.
 
-- *ou* : comme dans « loup ».
-- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
+- *ou* : comme dans « loup ».
+- *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
 ## Le fleuve où l'on jette ce qui ne remonte pas
 
-Trois dieux se sont brisés en tombant d'un âne. Les marchands ont payé les morceaux au même prix que les entiers. Reste à l'enfant à s'en débarrasser.
+Trois dieux se sont brisés en tombant d'un âne. Les marchands n'ont pris que les deux entiers, et ils les ont payés assez cher pour couvrir les trois autres. Reste à l'enfant à se débarrasser des morceaux.
 
-Il les jette dans les eaux du ==Gūř==, qui coule à cet endroit. Le récit insiste : « *ils s'enfoncèrent dans la profondeur, et il n'y eut plus rien d'eux* ».
+Il les jette dans les eaux du ==Gūř==, qui coule à cet endroit. Le récit insiste : « *ils s'enfoncèrent dans la profondeur, et ils ne furent plus* ».
 
 ## Pourquoi cette insistance
 
@@ -35,11 +37,15 @@ Le livre ne nous est parvenu qu'en slavon. On ne connaît pas le nom que le fleu
 
 ## D'où nous le savons
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tome 1, 1863, page 34. C'est l'édition du texte slavon, d'après deux manuscrits : le recueil de Sylvestre, du quatorzième siècle, et une copie de Volokolamsk, du quinzième. L'ONT l'a transcrite.
 - [G. H. Box, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, chapitres II et III, pages 37 et 38. La note y donne la leçon du manuscrit K, celle de la mer Morte.
 - [*Mishnah*, *ʿAvodah Zarah* 3:3](https://www.sefaria.org/Mishnah_Avodah_Zarah.3.3), pour les objets à emporter à la mer de Sel.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+— · гуръ
 
 Le nom ne nous vient que du slavon d'église, par un grec perdu. Aucune forme hébraïque n'est attestée, et aucun numéro ne peut lui être attribué.
+
+Nature : lieu
+Langue : slavon

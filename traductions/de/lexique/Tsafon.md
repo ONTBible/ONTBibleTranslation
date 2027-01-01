@@ -41,3 +41,5 @@ Der Stamm der Stadt: [[Gad-fils-de-Yaʿaqov|Gād]].
 ## Source
 
 6829 · צָפוֹן
+
+Nature : lieu

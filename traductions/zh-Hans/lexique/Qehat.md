@@ -47,7 +47,7 @@ Qəhāth（客哈¯思）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的�
 
 兄弟姐妹：[[Gereshon|Géřəshōn]]（盖叻硕¯恩）、[[Merari|Məřāřī]]（默喇¯哩¯）和 [[Yokheved|Yōkhèvèd]]（约¯淮苇德）。
 
-儿女：[[ʿAmram-fils-de-Qehat|ʿAmřām]]（亚姆喇¯姆）、[[Yitshar|Yitshāř]]（易茨哈¯尔）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）和 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）。
+儿女：[[ʿAmram-fils-de-Qehat|ʿAmřām]]（亚姆喇¯姆）、[[Yitshar|Yitshāř]]（易茨哈¯尔）、[[Ḥevron-fils-de-Qehat|Ḥèvřōn]]（鹤弗啰¯恩）和 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -58,3 +58,5 @@ Qəhāth（客哈¯思）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的�
 ## Source
 
 6955 · קְהָת
+
+Nature : personne

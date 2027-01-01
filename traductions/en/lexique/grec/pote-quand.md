@@ -14,7 +14,7 @@ The disciples ask the question too: “*Tell us* pote *this will happen*” (*Ma
 
 ### Until when
 
-With *heōs*, “until”, the question becomes a cry of complaint. In the Septuagint, the Greek translation of the Hebrew Bible, *pote* most often has (*mātay* / מָתַי | *pote* / πότε) under it, in 28 of the 39 uses compared. Hebrew has the same turn of phrase: *ʿad mātay*, “until when”. [[ʾEliyyahu|ʾÉliyyāhū]] throws it at the people, who are limping between two sides (*1 Kings* 18:21).
+With *heōs*, “until”, the question becomes a cry of complaint. In the Septuagint, the Greek translation of the Hebrew Bible, *pote* most often has (*mātay* / מָתַי | *pote* / πότε) under it, in 28 of the 39 uses compared. Hebrew has the same turn of phrase: *ʿad mātay*, “until when”. [[ʾEliyyahu|ʾÉliYYāhū]] throws it at the people, who are limping between two sides (*1 Kings* 18:21).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says it in his turn: “*O generation without trust,* heōs pote *will I be with you?*” (*Mark* 9:19). And those who have been slaughtered cry out: “Heōs pote, *Master,* **qādōsh** *and true, do you not judge* […] *?*” (*Revelation* 6:10).
 

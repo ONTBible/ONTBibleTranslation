@@ -1,4 +1,4 @@
-# Mīkhāyāhū
+# MīkhāYāhū
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Mīkhāyāhū* / מִיכָיָהוּ) est une question : « qui est comme Yāhū ? » *Yāhū* est une forme courte de **YHWH**.
+(*MīkhāYāhū* / מִיכָיָהוּ) est une question : « qui est comme Yāhū ? » *Yāhū* est une forme courte de **YHWH**.
 
 ## Le cinquième envoyé
 
-Mīkhāyāhū est le dernier des cinq **sāřīm**, les chefs que [[Yehoshafat|Yəhōshāfāt]] envoie enseigner dans les villes (*2 Chroniques* 17:7). Le même roi rencontrera plus tard un autre [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], un **nāvīʾ**, qui annoncera un malheur que le roi de [[Yisraʾel|Yisřāʾél]] ne voulait pas entendre (*1 Rois* 22:17). Les deux noms sont presque pareils, mais ce ne sont pas les mêmes hommes. Celui-ci sert le roi dans son propre royaume.
+MīkhāYāhū est le dernier des cinq **sāřīm**, les chefs que [[Yehoshafat|Yəhōshāfāt]] envoie enseigner dans les villes (*2 Chroniques* 17:7). Le même roi rencontrera plus tard un autre [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], un **nāvīʾ**, qui annoncera un malheur que le roi de [[Yisraʾel|YisřāʾÉl]] ne voulait pas entendre (*1 Rois* 22:17). Les deux noms sont presque pareils, mais ce ne sont pas les mêmes hommes. Celui-ci sert le roi dans son propre royaume.
 
 ## D'où nous le savons
 
@@ -26,3 +26,5 @@ Mīkhāyāhū est le dernier des cinq **sāřīm**, les chefs que [[Yehoshafat|Y
 — · מִיכָיָהוּ
 
 Le numéro 4322 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

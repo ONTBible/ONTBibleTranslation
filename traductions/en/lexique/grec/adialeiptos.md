@@ -10,7 +10,7 @@
 
 A pain that does not give one moment of rest: that is one of the two uses. *Dialeipō* means to leave a gap, to pause. With an *a-* in front, meaning “not”, (*adialeiptos* / ἀδιάλειπτος) is said of what ==leaves no gap==.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] is thinking of his people, [[Yisraʾel|Yisřāʾél]], and he writes: “*I have a great sadness, and an* adialeiptos *pain in my* **lév**” (*Romans* 9:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] is thinking of his people, [[Yisraʾel|YisřāʾÉl]], and he writes: “*I have a great sadness, and an* adialeiptos *pain in my* **lév**” (*Romans* 9:2).
 
 The other use is tender. He writes to [[Timoteos|Timotheos]]: “*I keep an* adialeiptos *memory of you in my requests, night and day*” (*2 Timothy* 1:3). So the same adjective serves for a grief and for an affection. “Constant” gives the idea; the Greek adds the picture of the gap that is not there.
 

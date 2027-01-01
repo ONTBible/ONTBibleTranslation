@@ -55,3 +55,5 @@ Eine weitere Person trägt ihn.
 — · חִירָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2438 gehört ihnen allen.
+
+Nature : personne

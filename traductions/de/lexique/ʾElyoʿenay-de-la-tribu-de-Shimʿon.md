@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay aus dem Stamm Shimʿōn
+# ʾÈlYōʿénay aus dem Stamm Shimʿōn
 
 ## Aussprache
 
@@ -9,23 +9,23 @@
 
 ## Der **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). Der Name ist ein kleiner Satz: „auf **YHWH** sind meine Augen gerichtet“. *Yō* in der Mitte ist eine Kurzform von **YHWH**.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי). Der Name ist ein kleiner Satz: „auf **YHWH** sind meine Augen gerichtet“. *Yō* in der Mitte ist eine Kurzform von **YHWH**.
 
 ## Hirten, denen es zu eng wird
 
-ʾÈlyōʿénay eröffnet eine Zeile mit sieben Namen, in der Liste der Oberhäupter des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1. Chronik* 4:36). Diese Männer leben von ihren Herden, im Süden des Landes.
+ʾÈlYōʿénay eröffnet eine Zeile mit sieben Namen, in der Liste der Oberhäupter des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1. Chronik* 4:36). Diese Männer leben von ihren Herden, im Süden des Landes.
 
-Ihre Familien „*breiteten sich in großer Zahl aus*“ (*1. Chronik* 4:38). Man muss mehr Tiere ernähren. ʾÈlyōʿénay und die anderen Oberhäupter ziehen also los, um neues Land zu suchen, zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Ihre Familien „*breiteten sich in großer Zahl aus*“ (*1. Chronik* 4:38). Man muss mehr Tiere ernähren. ʾÈlYōʿénay und die anderen Oberhäupter ziehen also los, um neues Land zu suchen, zur Zeit des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay aus der Familie von Zattūʾ]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, Sohn von Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, Sohn von Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, Trompeter beim Fest]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén aus der Familie von Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay aus der Familie von Zattūʾ]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, Sohn von Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, Sohn von NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, Trompeter beim Fest]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén aus der Familie von Pashḥūř]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Fünf weitere Personen tragen ihn.
 — · אֶלְיוֹעֵינַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 454 gehört ihnen allen.
+
+Nature : personne

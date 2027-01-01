@@ -75,7 +75,7 @@ Man hat es mit dem Verb *bānāh*, bauen, zusammengebracht: Ein Sohn würde dann
 
 ## Formes
 
-ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
+ben · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
 
 ## Source
 

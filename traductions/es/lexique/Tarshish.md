@@ -57,3 +57,5 @@ Otras dos personas lo llevan.
 ## Source
 
 8659 · תַּרְשִׁישׁ
+
+Nature : personne · lieu

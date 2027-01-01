@@ -1,4 +1,4 @@
-# Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子
+# ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子
 
 ## 発音
 
@@ -11,24 +11,24 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「Yāhūは贈り物をした」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*ZəvadYāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「Yāhūは贈り物をした」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## 門を守る
 
-聖所の門番は、夜、すぐそばで眠ります。鍵は彼が持っています。毎朝、彼が開けます（*歴代誌上* 9:27）。これが[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の仕事で、Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）はその一族に生まれました。[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）の七人の息子の三番目です（*歴代誌上* 26:2）。その家が守るのは東側、太陽が昇るほうです。
+聖所の門番は、夜、すぐそばで眠ります。鍵は彼が持っています。毎朝、彼が開けます（*歴代誌上* 9:27）。これが[[Qoraḥ|Qořaḥ]]（ʿコラʿㇵ）の一族の仕事で、ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）はその一族に生まれました。[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）の七人の息子の三番目です（*歴代誌上* 26:2）。その家が守るのは東側、太陽が昇るほうです。
 
 ## あわせて読む
 
-家：父[[Meshelemyahu|Məshèlèmyāhū]]（メ˘シェレ゚ㇺヤーフー）。
+家：父[[Meshelemyahu|MəshèlèmYāhū]]（メ˘シェレ゚ㇺヤーフー）。
 
-兄弟：[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）、[[Yatniʾel|Yathnīʾél]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
+兄弟：[[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）、[[Yatniʾel|YathnīʾÉl]]（ヤㇲ゚ニーエーㇽ゚）、[[ʿElam-fils-de-Meshelemyahu|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]]（イェ˘ホーʿハーナーン）、[[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]]（エㇽ゚イェ˘ホーʿエーナィ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
+- [[Zevadyahu-Lewi-envoye-par-Yehoshafat|ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · זְבַדְיָהוּ
 
 この名を持つ人は何人もいます。2069番は、その全員に共通の番号です。
+
+Nature : personne

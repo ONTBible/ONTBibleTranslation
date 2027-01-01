@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, hijo del mèlèkh
+# YəřaḥməʾÉl, hijo del mèlèkh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga compasión».
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga compasión».
 
 ## Busca a dos hombres escondidos
 
-El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] ha quemado el rollo hasta el último trozo. Envía a Yəřaḥməʾél y a otros dos a apresar a [[Barukh|Bāřūkh]] el escriba y a [[Yirmeyahu|Yiřməyāhū]] el **nāvīʾ**. La búsqueda no da nada: «**YHWH** *los escondió*» (*Jeremías* 36:26).
+El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] ha quemado el rollo hasta el último trozo. Envía a YəřaḥməʾÉl y a otros dos a apresar a [[Barukh|Bāřūkh]] el escriba y a [[Yirmeyahu|YiřməYāhū]] el **nāvīʾ**. La búsqueda no da nada: «**YHWH** *los escondió*» (*Jeremías* 36:26).
 
 «Hijo del **mèlèkh**» no quiere decir por fuerza hijo de [[Yehoyaqim|Yəhōyāqīm]], que tenía entonces unos treinta años. Podía ser otro miembro de la familia real, o un título que se llevaba en el palacio.
 
@@ -23,8 +23,8 @@ El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] ha quemado el rollo hasta el último
 
 Otras dos personas lo llevan.
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél, hijo de Qīsh]]
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, hijo de Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl, hijo de Qīsh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, hijo de Ḥètsřōn]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · יְרַחְמְאֵל
 
 Varias personas llevan este nombre; el número 3396 es el de todas ellas.
+
+Nature : personne

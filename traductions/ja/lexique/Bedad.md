@@ -30,3 +30,5 @@ Bədad（ベ˘ダㇳ゙）は、[[Hadad-fils-de-Bedad|Hădad]]（ハ˘ダㇳ゙�
 ## Source
 
 911 · בְּדַד
+
+Nature : personne

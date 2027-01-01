@@ -13,7 +13,7 @@ Die Lippe, (*kheilos* / χεῖλος), ist auch ein Rand. Das Griechische sagt 
 
 Alle drei Bedeutungen findest du hier wieder. Der Rand: Nachkommen, so zahlreich „*wie der Sand, der am* kheilos *des Meeres ist*“ (*Hebräer* 11:12), wie in dem Versprechen an [[ʾAvraham|ʾAvřāhām]], wo es auch im Hebräischen „die *sāfāh* des Meeres“ heißt (*Genesis* 22:17). Die Sprache: „*Durch die* kheilesin *anderer werde ich zu diesem Volk sprechen*“ (*1. Korinther* 14:21).
 
-Schließlich der Mund, wenn er allein redet. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Dieses Volk ehrt mich mit den* kheilesin, *aber ihr* **lév** *ist fern von mir*“ (*Matthäus* 15:8). Im Hebräischen steht an dieser Stelle tatsächlich *sāfāh* (*Jesaja* 29:13).
+Schließlich der Mund, wenn er allein redet. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Dieses Volk ehrt mich mit den* kheilesin, *aber ihr* **lév** *ist fern von mir*“ (*Matthäus* 15:8). Im Hebräischen steht an dieser Stelle tatsächlich *sāfāh* (*Jesaja* 29:13).
 
 ## Woher wir das wissen
 

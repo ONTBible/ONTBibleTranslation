@@ -16,7 +16,7 @@ Les textes ne disent jamais ==de qui il est le jumeau==. Le nom désigne un lien
 
 ## Ce que les Bəsōřōth en font
 
-Il paraît dans les quatre listes des Douze (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:15 ; *Actes des apôtres* 1:13), et dans les trois premières, juste à côté de [[Mattityahu|Mattithyāhū]]. Pour le reste, c'est *Jean* seul qui le fait parler — trois fois, et chaque fois ==pour dire une chose simple, tout haut==.
+Il paraît dans les quatre listes des Douze (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:15 ; *Actes des apôtres* 1:13), et dans les trois premières, juste à côté de [[Mattityahu|MattithYāhū]]. Pour le reste, c'est *Jean* seul qui le fait parler — trois fois, et chaque fois ==pour dire une chose simple, tout haut==.
 
 La première fois, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] décide de retourner en [[Yehudah|Yəhūdāh]], là où l'on a voulu le lapider peu avant. Les autres lui rappellent le danger. Toma dit : « *allons-y nous aussi, pour mourir avec lui* » (*Jean* 11:16).
 
@@ -30,7 +30,7 @@ On le retrouve une dernière fois au bord du lac, parmi ceux qui sont retournés
 
 ## Voir aussi
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Řivqāh]], pour les premiers jumeaux du corpus. [[Mattityahu|Mattithyāhū]], avec qui les listes l'apparient. [[Kéfāʾ]], avec qui il retourne à la pêche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Řivqāh]], pour les premiers jumeaux du corpus. [[Mattityahu|MattithYāhū]], avec qui les listes l'apparient. [[Kéfāʾ]], avec qui il retourne à la pêche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## D'où nous le savons
 
@@ -52,3 +52,5 @@ Langue : araméen
 Le nom ne nous vient que du grec des *Bəsōřōth*, Θωμᾶς, qui transcrit un mot araméen — et *Jean* le traduit aussitôt en grec, Δίδυμος. ==Aucun numéro hébreu ne peut lui être attribué==, et la voyelle exacte de l'araméen ne peut pas être donnée sans l'inventer.
 
 Racine : 8380 · *təʾōm*, le jumeau, que le texte hébreu porte quatre fois : deux en *Genèse* (25:24 ; 38:27), deux dans le *Cantique*, pour les petits jumeaux d'une gazelle.
+
+Nature : personne

@@ -30,7 +30,7 @@ Then the crowd is so great that no one can get in any more: four men open up the
 
 And it is to this village, the most favored one, that the hardest word is spoken: “and you, Kəfař-Naḥūm, will you be raised up to the **shāmayim**? ==You will go down to *Hadēs*.==” And the verse goes on: if the acts of power done in it had been done in [[Sedom|Sədom]], ==[[Sedom|Sədom]] would still be standing== (*Matthew* 11:23).
 
-The sentence is not new. It is the one that [[Yeshaʿyahu|Yəshaʿyāhū]] addresses to the king of [[Bāvèl]], who was saying “I will go up to the **shāmayim**”: “==it is to **Shəʾōl** that you go down==” (*Isaiah* 14:13-15). The Greek of the Bəsōřōth writes *Hadēs*, the word by which the Septuagint translates **Shəʾōl**. The Bəsōřōth do not name the king: ==they only take up the verdict on him==.
+The sentence is not new. It is the one that [[Yeshaʿyahu|YəshaʿYāhū]] addresses to the king of [[Bāvèl]], who was saying “I will go up to the **shāmayim**”: “==it is to **Shəʾōl** that you go down==” (*Isaiah* 14:13-15). The Greek of the Bəsōřōth writes *Hadēs*, the word by which the Septuagint translates **Shəʾōl**. The Bəsōřōth do not name the king: ==they only take up the verdict on him==.
 
 ### The long speech about bread
 
@@ -40,7 +40,7 @@ It is there again, ==in the house of assembly==, that [[Yeshuaʿ-de-Natsrat|Yés
 
 Its region: [[Gālīl]]. Its neighbors on the lake: [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
 
-Those he finds there: [[Kéfāʾ]], in his house, and the tax collector [[Mattityahu|Mattithyāhū]], called from his post (*Matthew* 9:9).
+Those he finds there: [[Kéfāʾ]], in his house, and the tax collector [[Mattityahu|MattithYāhū]], called from his post (*Matthew* 9:9).
 
 ## How we know this
 
@@ -55,3 +55,5 @@ Those he finds there: [[Kéfāʾ]], in his house, and the tax collector [[Mattit
 G2584 · Καφαρναούμ
 
 The city comes to us only from the Greek of the Bəsōřōth, Καφαρναούμ. No book of the Hebrew Bible names it. Its two words are Hebrew, and the second is there as a person's name; a collection of the sages later writes the name of the city, כפר נחום, without vowels. ==So no form with vowel points can be given without reconstructing it.==
+
+Nature : lieu

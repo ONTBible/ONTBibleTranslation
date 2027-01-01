@@ -27,3 +27,5 @@ Hořām（ホラーㇺ）は、[[Gezer|Gèzèř]]（ゲゼㇽ）の**mèlèkh**�
 ## Source
 
 2036 · הֹרָם
+
+Nature : personne

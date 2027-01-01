@@ -27,7 +27,7 @@ Weiter hinten zählt das Buch Shōvāl zu den „*Söhnen von [[Yehudah-fils-de-
 
 Das Haus: [[Ḥur-de-Yehudah|Ḥūř]], der Vater.
 
-Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 Der Sohn: [[ha-Roʾeh|hā-Řoʾèh]].
 
@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 — · שׁוֹבָל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7732 gehört ihnen allen.
+
+Nature : personne

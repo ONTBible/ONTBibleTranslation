@@ -104,7 +104,7 @@ CASES = [
     ("Dan.7.4", 0, "qadmāyəthāʾ"),
     ("Dan.3.2", 8, "gədāvəřayyāʾ"),
     ("1Sam.12.21", 11, "thohū"),
-    ("1Chr.3.1", 13, "Dāniyyéʾl"),
+    ("1Chr.3.1", 13, "DāniyyÉʾl"),
     ("1Chr.2.26", 6, "hīʾ"),
     ("1Kgs.2.15", 19, "hāythāh"),
     ("1Chr.2.19", 2, "wa-yiqqaḥ"),
@@ -115,6 +115,17 @@ CASES = [
     ("Job.3.4", 6, "ʾĔlōah"),
     ("1Chr.12.15", 5, "ʾèḥād"),
     ("Lev.11.42", 3, "gāḥōn"),
+    # Le nom de Dieu prend sa majuscule ; le faucon et la Moabite n'en portent pas.
+    ("1Kgs.17.1", 1, "ʾÉliYYāhū"),
+    ("2Chr.26.22", 6, "YəshaʿYāhū"),
+    ("Gen.32.29", 8, "YisřāʾÉl"),
+    ("Gen.16.11", 10, "YishmāʿÉʾl"),
+    ("1Kgs.4.12", 12, "lə-YizřəʿÈʾl"),
+    ("1Chr.26.3", 4, "ʾÈlYəhōʿénay"),
+    ("Gen.36.24", 3, "wə-ʾAyyāh"),
+    ("1Kgs.1.7", 5, "Tsəřūyāh"),
+    ("Gen.22.22", 9, "BəthūʾÉl"),
+    ("Ruth.1.22", 3, "ha-Mōʾăviyyāh"),
 ]
 
 

@@ -8,7 +8,7 @@
 
 Un hijo le pide de comer a su padre. «*¿Qué hombre entre ustedes, si su hijo le pide pan, le* epidōsei *una piedra?*» (*Mateo* 7:9). (*epididōmi* / ἐπιδίδωμι) dice el don de cerca: ==poner una cosa en la mano== de alguien, entregársela.
 
-Casi todos los usos tienen ese gesto. A [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le entregan el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Lucas* 4:17). Él parte el pan y se lo tiende a dos discípulos, que entonces lo reconocen (*Lucas* 24:30). Le dan un trozo de pescado asado (*Lucas* 24:42). Unos enviados entregan una carta (*Hechos de los Apóstoles* 15:30).
+Casi todos los usos tienen ese gesto. A [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le entregan el rollo de [[Yeshaʿyahu|YəshaʿYāhū]] (*Lucas* 4:17). Él parte el pan y se lo tiende a dos discípulos, que entonces lo reconocen (*Lucas* 24:30). Le dan un trozo de pescado asado (*Lucas* 24:42). Unos enviados entregan una carta (*Hechos de los Apóstoles* 15:30).
 
 Una vez, nadie recibe. El verbo significa «ceder», «abandonarse». A un barco lo atrapa la tormenta y ya no puede hacerle frente al viento: «epidontes, *nos dejábamos llevar*» (*Hechos de los Apóstoles* 27:15).
 

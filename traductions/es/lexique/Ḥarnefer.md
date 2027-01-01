@@ -30,3 +30,5 @@ Sus hermanos: [[Suaḥ|Sūaḥ]], [[Shuʿal|Shūʿāl]], [[Beri|Béřī]], [[Yim
 ## Source
 
 2774 · חַרְנֶפֶר
+
+Nature : personne

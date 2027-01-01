@@ -14,7 +14,7 @@ El racimo entero, tal como se corta de la vid: (*botrus* / βότρυς). Los gr
 
 Un **malʾākh** le grita al que tiene la hoz: «*vendimia los* botruas *de la viña de la* **ʾèřèts**, *porque sus uvas están maduras*» (*Apocalipsis* 14:18).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς), «racimo», 7 de las 12 veces. Los enviados de [[Yisraʾel|Yisřāʾél]] cortaron un racimo y lo llevaron entre dos, colgado de un palo (*Números* 13:23).
+En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς), «racimo», 7 de las 12 veces. Los enviados de [[Yisraʾel|YisřāʾÉl]] cortaron un racimo y lo llevaron entre dos, colgado de un palo (*Números* 13:23).
 
 ## Cómo lo sabemos
 

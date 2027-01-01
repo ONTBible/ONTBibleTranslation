@@ -17,7 +17,7 @@ C'est ==l'absence de gens== qui compte. L'herbe peut y pousser : dans un lieu di
 
 ### Le midbāř
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a (*midbāř* / מִדְבָּר | *erēmos* / ἔρημος) 230 fois sur 296. Et *midbāř* devient presque toujours *erēmos*. C'est le pays que [[Yisraʾel|Yisřāʾél]] a traversé en sortant de [[Mitsrayim|Mitsřayim]]. « *Nos pères ont mangé la manne dans* l'erēmō » (*Jean* 6:31) ; la plupart d'entre eux y sont tombés (*1 Corinthiens* 10:5).
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a (*midbāř* / מִדְבָּר | *erēmos* / ἔρημος) 230 fois sur 296. Et *midbāř* devient presque toujours *erēmos*. C'est le pays que [[Yisraʾel|YisřāʾÉl]] a traversé en sortant de [[Mitsrayim|Mitsřayim]]. « *Nos pères ont mangé la manne dans* l'erēmō » (*Jean* 6:31) ; la plupart d'entre eux y sont tombés (*1 Corinthiens* 10:5).
 
 C'est là qu'on entend « *la voix de quelqu'un qui crie dans* l'erēmō » (*Marc* 1:3). L'hébreu d'*Ésaïe* 40:3 peut se couper autrement : une voix crie, et c'est dans le *midbāř* qu'il faut dégager la route.
 

@@ -16,7 +16,7 @@
 
 ## Der zweite Məshullām der Liste
 
-Zur Zeit des Hohen **kohén** [[Yoyaqim|Yōyāqīm]] ist Məshullām das Oberhaupt der Familie von [[Ginneton|Ginnəthōn]] (*Nehemia* 12:16). Dieses Haus von **kohănīm** war bei der ersten Rückkehr dabei (*Nehemia* 12:4). Den Namen [[Ginneton|Ginnəthōn]] findet man wieder unter der Verpflichtung, die zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] unterschrieben wurde, und den eines [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] gleich danach, mit nur einem Namen dazwischen (*Nehemia* 10:7-8 (10:6-7)). Diese Familien bleiben, auch wenn die Männer wechseln.
+Zur Zeit des Hohen **kohén** [[Yoyaqim|Yōyāqīm]] ist Məshullām das Oberhaupt der Familie von [[Ginneton|Ginnəthōn]] (*Nehemia* 12:16). Dieses Haus von **kohănīm** war bei der ersten Rückkehr dabei (*Nehemia* 12:4). Den Namen [[Ginneton|Ginnəthōn]] findet man wieder unter der Verpflichtung, die zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] unterschrieben wurde, und den eines [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] gleich danach, mit nur einem Namen dazwischen (*Nehemia* 10:7-8 (10:6-7)). Diese Familien bleiben, auch wenn die Männer wechseln.
 
 ## Derselbe Name
 
@@ -24,16 +24,16 @@ Zur Zeit des Hohen **kohén** [[Yoyaqim|Yōyāqīm]] ist Məshullām das Oberhau
 
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām aus der Familie von ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām aus der Familie von Bānī]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, steht links von ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, zu ʾIddō gesandt]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, Sohn von ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, Sohn von ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von Bèřèkhyāh]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von Bəsōdəyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, Sohn von BèřèkhYāh]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām, Sohn von BəsōdəYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, Sohn von HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, Sohn von Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, Sohn von ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, Sohn von Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, Sohn von Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, Großvater von Shāfān]]
@@ -54,3 +54,5 @@ Zur Zeit des Hohen **kohén** [[Yoyaqim|Yōyāqīm]] ist Məshullām das Oberhau
 — · מְשֻׁלָּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4918 gehört ihnen allen.
+
+Nature : personne

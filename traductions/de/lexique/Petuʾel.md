@@ -1,4 +1,4 @@
-# Pəthūʾél
+# PəthūʾÉl
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Pəthūʾél* / פְּתוּאֵל). Das Ende des Namens ist **ʾÉl**, Gott. Man weiß nicht, was der Anfang bedeutet.
+(*PəthūʾÉl* / פְּתוּאֵל). Das Ende des Namens ist **ʾÉl**, Gott. Man weiß nicht, was der Anfang bedeutet.
 
 ## Der einzige Anhaltspunkt des Buches
 
-Pəthūʾél ist der Vater von [[Yoʾel|Yōʾél]]. Das Buch beginnt mit diesen Worten: „*Wort von YHWH, das an [[Yoʾel|Yōʾél]] erging, den Sohn von Pəthūʾél*“ (*Joel* 1:1).
+PəthūʾÉl ist der Vater von [[Yoʾel|YōʾÉl]]. Das Buch beginnt mit diesen Worten: „*Wort von YHWH, das an [[Yoʾel|YōʾÉl]] erging, den Sohn von PəthūʾÉl*“ (*Joel* 1:1).
 
-Andere Bücher dieser Art fügen eine Stadt hinzu oder die Könige der Zeit. Dieses hier gibt nur den Namen des Vaters und geht dann gleich zu den Heuschrecken über, die das Land kahl gefressen haben. Man weiß also nicht, wann Pəthūʾél gelebt hat.
+Andere Bücher dieser Art fügen eine Stadt hinzu oder die Könige der Zeit. Dieses hier gibt nur den Namen des Vaters und geht dann gleich zu den Heuschrecken über, die das Land kahl gefressen haben. Man weiß also nicht, wann PəthūʾÉl gelebt hat.
 
 ## Siehe auch
 
-Der Sohn: [[Yoʾel|Yōʾél]].
+Der Sohn: [[Yoʾel|YōʾÉl]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Der Sohn: [[Yoʾel|Yōʾél]].
 ## Source
 
 6602 · פְּתוּאֵל
+
+Nature : personne

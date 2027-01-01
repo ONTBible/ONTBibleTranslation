@@ -48,3 +48,5 @@
 
 4074 · מָדַי
 G3370 · Μῆδος
+
+Nature : personne · peuple

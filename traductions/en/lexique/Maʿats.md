@@ -13,7 +13,7 @@
 
 ## Three generations of eldest sons
 
-His grandfather [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] is a firstborn. So is his father [[Ram-fils-de-Yeraḥmeʾel|Řām]]. Maʿats is named at the head of the sons of [[Ram-fils-de-Yeraḥmeʾel|Řām]]: he is probably the eldest in his turn (*1 Chronicles* 2:27).
+His grandfather [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] is a firstborn. So is his father [[Ram-fils-de-Yeraḥmeʾel|Řām]]. Maʿats is named at the head of the sons of [[Ram-fils-de-Yeraḥmeʾel|Řām]]: he is probably the eldest in his turn (*1 Chronicles* 2:27).
 
 Usually, the eldest receives the largest share of the inheritance. Yet the list knows of no child of his, and it goes on with the sons of a younger uncle, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
@@ -32,3 +32,5 @@ Brothers: [[Yamin-fils-de-Ram|Yāmīn]] and [[ʿEqer|ʿÉqèř]].
 ## Source
 
 4619 · מַעַץ
+
+Nature : personne

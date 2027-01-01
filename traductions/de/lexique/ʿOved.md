@@ -12,7 +12,7 @@
 
 (*ʿŌvéd* / עוֹבֵד) — das Partizip von *ʿāvad* (*ʿāvad* / עָבַד), ==dienen==. *ʿŌvéd*: ==der, der dient==. Das Verb reicht von der Arbeit am Boden bis zum Dienst im Heiligtum: Der **ʾĀdām** wird in den Garten gesetzt, ==um ihm zu dienen und ihn zu hüten== (*Genesis* 2:15), und die Söhne von [[Lewi|Léwī]] tun den Dienst am Zelt. Von daher versteht das Wörterbuch von Brown, Driver und Briggs den Namen als „der, der anbetet“.
 
-Der Text sagt nicht, wem er dient. Ein anderer Name der Bibel sagt es ganz: [[ʿOvadyāh]], der, der *Yāh* dient.
+Der Text sagt nicht, wem er dient. Ein anderer Name der Bibel sagt es ganz: [[ʿOvadYāh]], der, der *Yāh* dient.
 
 ## Was die Erzählung daraus macht
 
@@ -49,9 +49,9 @@ Das Haus: [[Boʿaz]] und [[Rut|Řūth]], [[Naʿomi|Noʿŏmī]], die ihn trägt, 
 Vier weitere Personen tragen ihn.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, Sohn von ʾÈflāl]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, Sohn von Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, Sohn von ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř von Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, Vater von ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -66,3 +66,5 @@ G5601 · Ἰωβήδ
 G5601 · Ἰωβήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5744 gehört ihnen allen.
+
+Nature : personne

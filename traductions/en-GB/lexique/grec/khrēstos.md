@@ -16,7 +16,7 @@ Someone who has drunk old wine does not want any new: “*The old is* khrēstos�
 
 Of a person, the word tells of the goodness that does people good. The Most High “*is* khrēstos *towards the ungrateful and the wicked*” (*Luke* 6:35).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 22 of the 24 uses compared stand for (**tōv** / טוֹב | *khrēstos* / χρηστός), “good, pleasant”. So [[Yirmeyahu|Yiřməyāhū]] sees one basket of very good figs, and another that no one can eat (*Jeremiah* 24:2).
+In the Septuagint, the Greek translation of the Hebrew Bible, 22 of the 24 uses compared stand for (**tōv** / טוֹב | *khrēstos* / χρηστός), “good, pleasant”. So [[Yirmeyahu|YiřməYāhū]] sees one basket of very good figs, and another that no one can eat (*Jeremiah* 24:2).
 
 ## How we know this
 

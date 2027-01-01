@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ist im Tempel, „*während er vor* **ʾĔlohīm** hierateuein, *als seine Dienstabteilung an der Reihe war*“ (*Lukas* 1:8). Das Verb (*hierateuō* / ἱερατεύω) bedeutet, den Dienst des **kohén** zu tun. Die griechischen Inschriften verwenden es für die Priester und Priesterinnen ihrer Götter.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ist im Tempel, „*während er vor* **ʾĔlohīm** hierateuein, *als seine Dienstabteilung an der Reihe war*“ (*Lukas* 1:8). Das Verb (*hierateuō* / ἱερατεύω) bedeutet, den Dienst des **kohén** zu tun. Die griechischen Inschriften verwenden es für die Priester und Priesterinnen ihrer Götter.
 
 Das Hebräische hat ein ganz ähnliches Verb, *kāhan*, aus derselben Wurzel wie **kohén**. An zehn der dreizehn verglichenen Stellen gibt die Septuaginta, die griechische Übersetzung, es damit wieder. So bei [[ʾAharon|ʾAhăřon]] und seinen Söhnen, die [[Mosheh|Moshèh]] herantreten lassen soll, damit sie diesen Dienst tun (*Exodus* 28:1).
 

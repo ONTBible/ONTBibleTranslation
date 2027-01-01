@@ -21,7 +21,7 @@ The Septuagint ==never uses it==. So the word does not come from the move from H
 
 ### A throne and twelve tribes
 
-The first is in *Mattithyāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells those who have followed him that “*in the* palingenesia” (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), when the son of man sits on the throne of his **kāvōd**, they too will sit on twelve thrones, judging the twelve tribes of [[Yisraʾel|Yisřāʾél]], *Matthew* 19:28.
+The first is in *MattithYāhū*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells those who have followed him that “*in the* palingenesia” (*en tē palingenesia* / ἐν τῇ παλιγγενεσίᾳ), when the son of man sits on the throne of his **kāvōd**, they too will sit on twelve thrones, judging the twelve tribes of [[Yisraʾel|YisřāʾÉl]], *Matthew* 19:28.
 
 The verse ties the word to a throne, to a judgment and to the tribes of a people. ==Nothing in it speaks of a cycle.== We do not know what Hebrew or Aramaic word stands behind this Greek.
 

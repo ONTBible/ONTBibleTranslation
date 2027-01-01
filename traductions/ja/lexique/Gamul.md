@@ -22,3 +22,5 @@ Gāmūl（ガームーㇽ゚）は**kohén**（コヘーン）、祭壇で仕え
 ## Source
 
 1577 · גָּמוּל
+
+Nature : personne

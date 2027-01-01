@@ -20,7 +20,7 @@ La palabra puede trazar una línea. A sus discípulos, [[Yeshuaʿ-de-Natsrat|Yé
 
 La Septuaginta, la traducción griega de la Biblia hebrea, ofrece trece usos comparados. Seis traducen (*yèthèř* / יֶתֶר | *loipos* / λοιπός), lo que queda, y cuatro el verbo de la misma familia.
 
-Se encuentra en la fórmula que cierra el relato de un reinado: «*el resto de los* **dəvāřīm** de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]» está escrito en otra parte (*2 Crónicas* 13:22). El libro dice así que no lo ha contado todo.
+Se encuentra en la fórmula que cierra el relato de un reinado: «*el resto de los* **dəvāřīm** de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]» está escrito en otra parte (*2 Crónicas* 13:22). El libro dice así que no lo ha contado todo.
 
 ### El tiempo que queda
 

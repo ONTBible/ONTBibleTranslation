@@ -51,3 +51,5 @@ Eine weitere Person trägt ihn.
 — · דִּישָׁן
 
 Mehrere Personen tragen diesen Namen; die Nummer 1787 gehört ihnen allen.
+
+Nature : personne

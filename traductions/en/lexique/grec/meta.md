@@ -18,7 +18,7 @@ Before a vowel, it is shortened to *met'*, or to *meth'* if the vowel is breathe
 
 The Septuagint, the Greek translation of the Hebrew Bible, shows it well. Out of 1,157 uses compared, 657 stand for (*ʿim* / עִם | *meta* / μετά), “with”, and 253 stand for (*ʾaḥař* / אַחַר | *meta* / μετά), “after”. In Hebrew, ==these are two separate words==.
 
-[[Mattityahu|Mattithyāhū]] quotes a name that contains the first one, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], and he translates it: “meth' *us* **ʾĔlohīm**” (*Matthew* 1:23). His book closes on the same words, in the first person: “*I am* meth' *you every day*” (*Matthew* 28:20).
+[[Mattityahu|MattithYāhū]] quotes a name that contains the first one, [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]], and he translates it: “meth' *us* **ʾĔlohīm**” (*Matthew* 1:23). His book closes on the same words, in the first person: “*I am* meth' *you every day*” (*Matthew* 28:20).
 
 ### At the table, at war
 

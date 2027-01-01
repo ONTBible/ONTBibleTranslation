@@ -19,9 +19,9 @@ The marker can also be very old: “prin [[ʾAvraham|ʾAvřāhām]] *came to be,
 
 ### The “not yet” of Hebrew
 
-The Septuagint, the Greek translation of the Hebrew Bible, lets us compare twenty-four uses of *prin*. Half of them stand for (*tèřèm* / טֶרֶם | *prin* / πρίν), “before”. This little Hebrew word can say that a thing has not yet taken place. It is the word used for [[Shemuʾel|Shəmūʾél]], at the beginning of his story: he did not yet know **YHWH** (*1 Samuel* 3:7).
+The Septuagint, the Greek translation of the Hebrew Bible, lets us compare twenty-four uses of *prin*. Half of them stand for (*tèřèm* / טֶרֶם | *prin* / πρίν), “before”. This little Hebrew word can say that a thing has not yet taken place. It is the word used for [[Shemuʾel|ShəmūʾÉl]], at the beginning of his story: he did not yet know **YHWH** (*1 Samuel* 3:7).
 
-When [[Kefaʾ|Kéfāʾ]] quotes the **nāvīʾ** [[Yoʾel|Yōʾél]], the Greek has “prin *the day of* **YHWH** *comes*” (*Acts of the Apostles* 2:20). The Hebrew says something else there, *lifné*, “before the face of” (*Joel* 3:4 (2:31)).
+When [[Kefaʾ|Kéfāʾ]] quotes the **nāvīʾ** [[Yoʾel|YōʾÉl]], the Greek has “prin *the day of* **YHWH** *comes*” (*Acts of the Apostles* 2:20). The Hebrew says something else there, *lifné*, “before the face of” (*Joel* 3:4 (2:31)).
 
 ## How we know this
 

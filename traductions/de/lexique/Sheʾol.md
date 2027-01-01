@@ -20,7 +20,7 @@ Im Hebräischen steht nie ein Artikel vor dem Wort. Es heißt einfach ==Shəʾō
 
 Der Text beschreibt diesen Ort vor allem durch das, was fehlt. Niemand lobt dort noch **YHWH** (Psalmen 6:6 (6:5)). Es gibt „*weder Werk noch Berechnung noch* **daʿath** *noch* **ḥokhmāh**“ (Kohelet 9:10). Es ist „*das Land des Vergessens*“ (Psalmen 88:13 (88:12)). Ein Ort der Qualen ist das nicht. ==Alles steht still.==
 
-Manchmal wird dort trotzdem gesprochen. Der König von [[Bavel|Bāvèl]] kommt an, und die Schatten der Könige erheben sich von ihren Thronen: „*Auch du, nun bist du kraftlos wie wir*“ (Jesaja 14:9-10). Das ist ein Spottlied. [[Yeḥezqeʾl|Yəḥèzqéʾl]] hat ein ähnliches (Ezechiel 32:21). In diesen Liedern schweigen die Toten nicht.
+Manchmal wird dort trotzdem gesprochen. Der König von [[Bavel|Bāvèl]] kommt an, und die Schatten der Könige erheben sich von ihren Thronen: „*Auch du, nun bist du kraftlos wie wir*“ (Jesaja 14:9-10). Das ist ein Spottlied. [[Yeḥezqeʾl|YəḥèzqÉʾl]] hat ein ähnliches (Ezechiel 32:21). In diesen Liedern schweigen die Toten nicht.
 
 ## Vier Bibeln, vier Wörter
 

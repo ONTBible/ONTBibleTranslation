@@ -30,3 +30,5 @@ Liqḥī（利刻希¯）是 [[Shemidaʿ|Shəmīdāʿ]]（舍米¯达¯鄂）的
 ## Source
 
 3949 · לִקְחִי
+
+Nature : personne

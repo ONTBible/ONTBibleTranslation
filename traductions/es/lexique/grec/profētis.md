@@ -11,7 +11,7 @@
 
 En Delfos, la Pitia da los oráculos: es una mujer, y los griegos la llaman (*profētis* / προφῆτις). La palabra es el femenino de *profētēs*. También puede nombrar a la mujer de un *profētēs*.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la pone cinco veces para (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), el femenino de **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] lleva ese título cuando toma el pandero después de cruzar el mar (*Éxodo* 15:20). También [[Devorah|Dəvōřāh]], la que juzga a [[Yisraʾel|Yisřāʾél]] (*Jueces* 4:4).
+La Septuaginta, la traducción griega de la Biblia hebrea, la pone cinco veces para (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις), el femenino de **nāvīʾ**. [[Miryam-sœur-de-Mosheh|Miřyām]] lleva ese título cuando toma el pandero después de cruzar el mar (*Éxodo* 15:20). También [[Devorah|Dəvōřāh]], la que juzga a [[Yisraʾel|YisřāʾÉl]] (*Jueces* 4:4).
 
 «*Y estaba* [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], profētis» (*Lucas* 2:36). Es viuda, muy anciana, y no se aparta del Templo. Les habla del niño a todos los que esperan la liberación de [[Yerushalayim|Yəřūshālayim]] (2:38).
 

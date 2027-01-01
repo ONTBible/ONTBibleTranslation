@@ -55,3 +55,5 @@
 ## Source
 
 884 · בְּאֵר שֶׁבַע
+
+Nature : lieu

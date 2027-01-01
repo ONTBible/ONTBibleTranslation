@@ -28,7 +28,7 @@ Su hermano: [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]].
 Otras cinco personas lo llevan.
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh, hijo de ʾAḥʾāv]]
-- [[Yoʾash|Yōʾāsh, hijo de ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, hijo de ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, hijo de Shélāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, hijo de Yəhōʾāḥāz]]
 - [[Yoʾash-pere-de-Gidʿon|Yōʾāsh, padre de Gidʿōn]]
@@ -44,3 +44,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָשׁ
 
 Varias personas llevan este nombre; el número 3101 es el de todas ellas.
+
+Nature : personne

@@ -25,7 +25,7 @@
 
 His name is written in three lists of **kohănīm**. Two go down from father to son, starting from [[ʾAharon|ʾAhăřon]] (*1 Chronicles* 5:30-31 (6:4-5); *1 Chronicles* 6:35 (6:50)). The third goes up in the other direction, to introduce [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who came back from [[Bavel|Bāvèl]] much later (*Ezra* 7:5).
 
-None of them says what ʾĂvīshūaʿ did. He must have lived in the time of the judges, when [[Yisraʾel|Yisřāʾél]] did not yet have a king.
+None of them says what ʾĂvīshūaʿ did. He must have lived in the time of the judges, when [[Yisraʾel|YisřāʾÉl]] did not yet have a king.
 
 ## See also
 
@@ -50,3 +50,5 @@ One other person bears it.
 — · אֲבִישׁוּעַ
 
 Several people bear this name; the number 50 belongs to all of them.
+
+Nature : personne

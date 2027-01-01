@@ -50,3 +50,5 @@ Three other people bear it.
 — · יָאִיר
 
 Several people bear this name; the number 2971 belongs to all of them.
+
+Nature : personne

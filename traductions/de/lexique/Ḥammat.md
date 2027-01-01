@@ -34,3 +34,5 @@ Der Sohn: [[Rekhav-pere-de-Yehonadav|Řékhāv]].
 — · חַמַּת
 
 Die Nummer 2575 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

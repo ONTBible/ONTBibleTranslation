@@ -32,3 +32,5 @@ Its city: [[Tarsos]]. Its man: [[Shaʾul-de-Tarsos|Shāʾūl]]. The great city n
 ## Source
 
 G2791 · Κιλικία
+
+Nature : lieu

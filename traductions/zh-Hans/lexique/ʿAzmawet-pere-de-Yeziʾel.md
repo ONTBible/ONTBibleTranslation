@@ -1,4 +1,4 @@
-# ʿAzmāwèth（亚兹玛¯伟思），Yəzīʾél（耶济¯埃勒）的父亲
+# ʿAzmāwèth（亚兹玛¯伟思），YəzīʾÉl（耶济¯埃勒）的父亲
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 是父亲，还是村子？
 
-有两个弓箭手来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）投奔 [[Dawid|Dāwid]]（达¯威德）：[[Yeziʾel|Yəzīʾél]]（耶济¯埃勒）和 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]（派列特），“*ʿAzmāwèth（亚兹玛¯伟思）的儿子*”（*历代志上* 12:3）。
+有两个弓箭手来到 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格）投奔 [[Dawid|Dāwid]]（达¯威德）：[[Yeziʾel|YəzīʾÉl]]（耶济¯埃勒）和 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]（派列特），“*ʿAzmāwèth（亚兹玛¯伟思）的儿子*”（*历代志上* 12:3）。
 
 ʿAzmāwèth（亚兹玛¯伟思）也许是他们的父亲。这也是 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）附近一个村子的名字：后来有 42 个那里的人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来（*以斯拉记* 2:24）。在希伯来文里，说谁是某个村子的“儿子”，意思就是“那个村子的人”。此外，[[Dawid|Dāwid]]（达¯威德）的一个勇士也叫 [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]]（亚兹玛¯伟思；*撒母耳记下* 23:31）。
 
 ## 另见
 
-儿女：[[Yeziʾel|Yəzīʾél]]（耶济¯埃勒）和 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]（派列特）。
+儿女：[[Yeziʾel|YəzīʾÉl]]（耶济¯埃勒）和 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]（派列特）。
 
 ## 同名的人
 
@@ -28,7 +28,7 @@
 
 - [[ʿAzmawet-de-Baḥurim|Baḥūřīm（巴户¯哩¯姆）的 ʿAzmāwèth（亚兹玛¯伟思）]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth（亚兹玛¯伟思），Yəhōʿaddāh（耶荷¯亚德达¯°）的儿子]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth（亚兹玛¯伟思），ʿĂdīʾél（亚˘迪¯埃勒）的儿子]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth（亚兹玛¯伟思），ʿĂdīʾÉl（亚˘迪¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · עַזְמָוֶת
 
 叫这个名字的不止一个人；编号 5820 是他们共用的。
+
+Nature : personne

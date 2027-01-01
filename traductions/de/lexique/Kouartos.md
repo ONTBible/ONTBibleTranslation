@@ -28,3 +28,5 @@ Bruder von wem? Die, die zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hielten, nannten 
 G2890 · Κούαρτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Κούαρτος.
+
+Nature : personne

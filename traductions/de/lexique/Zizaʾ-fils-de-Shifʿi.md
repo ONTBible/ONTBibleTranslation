@@ -14,7 +14,7 @@
 
 Zīzāʾ ist der letzte der dreizehn Oberhäupter von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Er ist auch der, den der Text am sorgfältigsten vorstellt: Hinter seinem Namen liest man die von fünf Vorfahren (*1. Chronik* 4:37).
 
-Zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] führen diese dreizehn Männer ihre Sippen zum Eingang von [[Gedor-ville-de-Yehudah|Gədoř]]. Sie finden dort fettes Gras, schlagen die Bewohner und bleiben an Ort und Stelle (*1. Chronik* 4:39-41).
+Zur Zeit des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] führen diese dreizehn Männer ihre Sippen zum Eingang von [[Gedor-ville-de-Yehudah|Gədoř]]. Sie finden dort fettes Gras, schlagen die Bewohner und bleiben an Ort und Stelle (*1. Chronik* 4:39-41).
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · זִיזָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 2124 gehört ihnen allen.
+
+Nature : personne

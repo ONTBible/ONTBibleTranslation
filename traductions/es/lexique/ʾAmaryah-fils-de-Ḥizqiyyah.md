@@ -1,4 +1,4 @@
-# ʾĂmařyāh, hijo de Ḥizqiyyāh
+# ʾĂmařYāh, hijo de ḤizqiYYāh
 
 ## Pronunciación
 
@@ -10,30 +10,30 @@
 
 ## El **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). El nombre significa «Yāh ha prometido». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). El nombre significa «Yāh ha prometido». *Yāh* es una forma corta de **YHWH**.
 
 ## En medio de cuatro padres
 
-El libro de [[Tsefanyah|Tsəfanyāh]] empieza con una larga serie de padres: [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], ʾĂmařyāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sofonías* 1:1). ʾĂmařyāh es el bisabuelo. De ordinario, un libro de este tipo nombra al padre y se detiene ahí.
+El libro de [[Tsefanyah|TsəfanYāh]] empieza con una larga serie de padres: [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], ʾĂmařYāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] (*Sofonías* 1:1). ʾĂmařYāh es el bisabuelo. De ordinario, un libro de este tipo nombra al padre y se detiene ahí.
 
-Si su propio padre, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], es el **mèlèkh** que llevaba ese nombre, entonces ʾĂmařyāh era hijo de rey. El texto no lo dice. Ningún otro libro da a ese rey un hijo con ese nombre.
+Si su propio padre, [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]], es el **mèlèkh** que llevaba ese nombre, entonces ʾĂmařYāh era hijo de rey. El texto no lo dice. Ningún otro libro da a ese rey un hijo con ese nombre.
 
 ## Ver también
 
-Su casa: [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], su padre.
+Su casa: [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]], su padre.
 
-Su hijo: [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]].
+Su hijo: [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]].
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh de la segunda familia de Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, hijo de Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, hijo de Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, hijo de ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, hijo de Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén jefe de familia]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh de la segunda familia de Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, hijo de Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, hijo de ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, hijo de ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, hijo de Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén jefe de familia]]
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ Otras seis personas lo llevan.
 — · אֲמַרְיָה
 
 Varias personas llevan este nombre; el número 568 es el de todas ellas.
+
+Nature : personne

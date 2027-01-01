@@ -23,7 +23,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād（ʿアㇲ゙ガーㇳ゙）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād（ʿアㇲ゙ガーㇳ゙）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@
 — · עַזְגָּד
 
 この名を持つ人は何人もいます。5803番は、その全員に共通の番号です。
+
+Nature : personne

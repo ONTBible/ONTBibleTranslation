@@ -36,3 +36,5 @@ The cities of Musia that the text knows: [[Assos]], [[Pergamos]], [[Adramuttion]
 ## Source
 
 G3465 · Μυσία
+
+Nature : lieu

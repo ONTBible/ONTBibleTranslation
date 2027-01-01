@@ -1,4 +1,4 @@
-# Yōḥānān, son of Yoʾshiyyāhū
+# Yōḥānān, son of YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## The eldest son who did not reign
 
-He is the first son of [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. The list says so clearly: “*the eldest, Yōḥānān*” (*1 Chronicles* 3:15).
+He is the first son of [[Yoʾshiyyahu|YoʾshiYYāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. The list says so clearly: “*the eldest, Yōḥānān*” (*1 Chronicles* 3:15).
 
 When the father dies in war, it is usually the eldest who takes his place. Yet another son is made **mèlèkh**, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Kings* 23:30). Then two more of his brothers will reign. Of Yōḥānān, not another word.
 
@@ -21,7 +21,7 @@ Was he already dead? Was he set aside? ==The text gives his place, and says noth
 
 ## See also
 
-House: [[Yoʾshiyyahu|Yoʾshiyyāhū]], the father.
+House: [[Yoʾshiyyahu|YoʾshiYYāhū]], the father.
 
 ## The same name
 
@@ -33,10 +33,10 @@ Twelve other people bear it.
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, son of ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, son of ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, eighth of the leaders of Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]]
 
@@ -52,3 +52,5 @@ Twelve other people bear it.
 — · יוֹחָנָן
 
 Several people bear this name; the number 3110 belongs to all of them.
+
+Nature : personne

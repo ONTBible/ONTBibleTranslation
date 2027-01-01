@@ -1,4 +1,4 @@
-# Maʿăséyāhū, Harfenspieler unter Dāwid
+# MaʿăséYāhū, Harfenspieler unter Dāwid
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Nur für einen Tag?
 
-Maʿăséyāhū ist ein Mann aus [[Lewi|Léwī]], der für die Musik ausgewählt wird, als [[Dawid|Dāwid]] die Lade von **YHWH** kommen lässt (*1. Chronik* 15:18). Er spielt Harfe mit sieben anderen, neben [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1. Chronik* 15:20). Dann kommt die Lade an, und [[Dawid|Dāwid]] nennt die, die von nun an vor ihr spielen werden. Die anderen Harfenspieler sind fast alle dabei. Maʿăséyāhū und [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] sind es nicht (*1. Chronik* 16:5). Der Grund wird nicht angegeben.
+MaʿăséYāhū ist ein Mann aus [[Lewi|Léwī]], der für die Musik ausgewählt wird, als [[Dawid|Dāwid]] die Lade von **YHWH** kommen lässt (*1. Chronik* 15:18). Er spielt Harfe mit sieben anderen, neben [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1. Chronik* 15:20). Dann kommt die Lade an, und [[Dawid|Dāwid]] nennt die, die von nun an vor ihr spielen werden. Die anderen Harfenspieler sind fast alle dabei. MaʿăséYāhū und [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] sind es nicht (*1. Chronik* 16:5). Der Grund wird nicht angegeben.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, Oberhaupt der Stadt Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, Sohn von ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, Sohn von Shallum, dem Hüter der Schwelle]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, Sohn von ʿĂdāyāhū]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, Beamter von ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, Oberhaupt der Stadt Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, Sohn von ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, Sohn von Shallum, dem Hüter der Schwelle]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, Sohn von ʿĂdāYāhū]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, Beamter von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Fünf weitere Personen tragen ihn.
 — · מַעֲשֵׂיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4641 gehört ihnen allen.
+
+Nature : personne

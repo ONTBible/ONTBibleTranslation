@@ -19,7 +19,7 @@
 
 ## The building site of the tent
 
-The word comes back in crowds in Exodus, when the tent of the desert is being made. The chief craftsman, [[Betsalʾel|Bətsalʾél]], is filled with **ḥokhmāh**, with *təvūnāh*, with **daʿath** “*and with every* məlāʾkhāh” (Exodus 31:3). He carves, he casts gold, and **kəřuvīm** are woven into the hangings (Exodus 36:8).
+The word comes back in crowds in Exodus, when the tent of the desert is being made. The chief craftsman, [[Betsalʾel|BətsalʾÉl]], is filled with **ḥokhmāh**, with *təvūnāh*, with **daʿath** “*and with every* məlāʾkhāh” (Exodus 31:3). He carves, he casts gold, and **kəřuvīm** are woven into the hangings (Exodus 36:8).
 
 And at the end, the sentence from Genesis is said again: “*and* [[Mosheh|Moshèh]] **kālāh** *the* məlāʾkhāh” (Exodus 40:33). Those are not the only words that return.
 
@@ -41,7 +41,7 @@ Then Hebrew goes where the English word cannot follow. The *məlāʾkhāh* of [[
 
 “*Six days you shall serve, and you shall do all your* məlāʾkhāh. *And the seventh day is* shabbāth *for* **YHWH**: *you shall do no* məlāʾkhāh” (Exodus 20:9-10). It is the word from the seventh day of the world, and the text says so at once.
 
-What exactly has to be put down? The law gives no complete list. [[Yirmeyahu|Yiřməyāhū]] gives one example: carrying a load through the gates of the city (Jeremiah 17:22). The point is less to avoid getting tired than to leave the job alone for a day. You do, and so do your children, your servants, your animals, and the stranger who is passing through.
+What exactly has to be put down? The law gives no complete list. [[Yirmeyahu|YiřməYāhū]] gives one example: carrying a load through the gates of the city (Jeremiah 17:22). The point is less to avoid getting tired than to leave the job alone for a day. You do, and so do your children, your servants, your animals, and the stranger who is passing through.
 
 ## See also
 

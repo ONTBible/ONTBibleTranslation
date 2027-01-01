@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 4337 · מֵישָׁע
+
+Nature : personne

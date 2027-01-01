@@ -28,7 +28,7 @@ Hinter *pinō* steht in der Septuaginta, der griechischen Übersetzung der hebr�
 
 Man trinkt auch, was einem widerfährt. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bitten darum, neben [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu sitzen. Er antwortet: „*Könnt ihr den Becher* piein, *den ich* pinō?“ (*Markus* 10:38). Der Becher ist das, was er wird erleiden müssen.
 
-Das Hebräische kennt dieses Bild. [[Yirmeyahu|Yiřməyāhū]] soll den **gōyim** einen Becher reichen, den er aus der Hand von **YHWH** empfangen hat, und „*sie werden trinken, sie werden taumeln*“ (*Jeremia* 25:16). Das erste Verb ist tatsächlich *shāthāh*.
+Das Hebräische kennt dieses Bild. [[Yirmeyahu|YiřməYāhū]] soll den **gōyim** einen Becher reichen, den er aus der Hand von **YHWH** empfangen hat, und „*sie werden trinken, sie werden taumeln*“ (*Jeremia* 25:16). Das erste Verb ist tatsächlich *shāthāh*.
 
 Später, am Abend seiner Festnahme, betet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wenn das nicht vorübergehen kann, ohne dass ich es* piō, *dann geschehe dein Wille*“ (*Matthäus* 26:42).
 

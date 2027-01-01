@@ -13,7 +13,7 @@
 
 ## 一个很快被忘掉的兄弟
 
-Yōnāthān（约¯纳¯撒¯恩）和他的兄弟 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）带着手下来到 [[Mitspah|Mitspāh]]（米茨帕¯°）。他们想知道，新总督 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯）要他们做什么。总督请他们留下来，收庄稼（*耶利米书* 40:8-10）。
+Yōnāthān（约¯纳¯撒¯恩）和他的兄弟 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）带着手下来到 [[Mitspah|Mitspāh]]（米茨帕¯°）。他们想知道，新总督 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯）要他们做什么。总督请他们留下来，收庄稼（*耶利米书* 40:8-10）。
 
 往后，就只说 [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]（约¯海¯纳¯恩）了。*列王纪下* 25:23 有同一份名单，里面没有 Yōnāthān（约¯纳¯撒¯恩）。这两个名字在希伯来文里很像，也许是一个名字抄了两遍，也许是漏抄了一个。
 
@@ -28,9 +28,9 @@ Yōnāthān（约¯纳¯撒¯恩）和他的兄弟 [[Yoḥanan-fils-de-Qareaḥ|
 另有六个人也叫这个名字。
 
 - [[Yonatan-de-la-famille-de-Mallukh|Mallūkh（玛勒鲁¯赫）家族的 Yōnāthān（约¯纳¯撒¯恩）]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān（约¯纳¯撒¯恩），Yādāʿ（雅¯达¯鄂）的儿子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾÉl（亚˘萨¯贺埃勒）的儿子]]
 - [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
 
@@ -45,3 +45,5 @@ Yōnāthān（约¯纳¯撒¯恩）和他的兄弟 [[Yoḥanan-fils-de-Qareaḥ|
 — · יוֹנָתָן
 
 叫这个名字的不止一个人；编号 3129 是他们共用的。
+
+Nature : personne

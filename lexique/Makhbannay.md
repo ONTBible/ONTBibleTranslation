@@ -13,7 +13,7 @@
 
 ## Le onzième et dernier
 
-Makhbannay ferme la marche des chefs de [[Gad-fils-de-Yaʿaqov|Gād]], derrière [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]] (*1 Chroniques* 12:14 (12:13)). Le dernier de la liste n'est pas pour autant le plus faible : le texte dit que le plus petit de ces hommes en vaut cent (*1 Chroniques* 12:15 (12:14)).
+Makhbannay ferme la marche des chefs de [[Gad-fils-de-Yaʿaqov|Gād]], derrière [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū]] (*1 Chroniques* 12:14 (12:13)). Le dernier de la liste n'est pas pour autant le plus faible : le texte dit que le plus petit de ces hommes en vaut cent (*1 Chroniques* 12:15 (12:14)).
 
 Après lui, on quitte les noms pour l'action. La troupe passe le [[Yarden|Yařdén]] en crue et chasse devant elle les habitants des vallées. Makhbannay était de cette traversée.
 
@@ -26,3 +26,5 @@ Après lui, on quitte les noms pour l'action. La troupe passe le [[Yarden|Yařd�
 ## Source
 
 4344 · מַכְבַּנַּי
+
+Nature : personne

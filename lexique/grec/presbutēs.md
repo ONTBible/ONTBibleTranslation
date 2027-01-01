@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-« *Moi, je suis un* presbutēs, *et ma femme est avancée dans ses jours* » (*Luc* 1:18). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] répond ainsi au **malʾākh** qui lui annonce un fils. Le (*presbutēs* / πρεσβύτης) est l'homme âgé.
+« *Moi, je suis un* presbutēs, *et ma femme est avancée dans ses jours* » (*Luc* 1:18). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] répond ainsi au **malʾākh** qui lui annonce un fils. Le (*presbutēs* / πρεσβύτης) est l'homme âgé.
 
 ### Le mot du vieillard
 

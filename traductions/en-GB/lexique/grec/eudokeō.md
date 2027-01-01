@@ -20,7 +20,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 17 uses have been 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes up out of the water, and a voice comes from the **shāmayim**: “*You are my son, the beloved; in you* eudokēsa” (*Mark* 1:11). The verb is in the past: I took pleasure, I received you with favour.
 
-*Matthew*, for his part, quotes [[Yeshaʿyahu|Yəshaʿyāhū]] with the same verb: “*my beloved, in whom my* **Nèfèsh** eudokēsen” (*Matthew* 12:18). The Hebrew of that verse has *řātsāh*, and it speaks of the servant (*Isaiah* 42:1).
+*Matthew*, for his part, quotes [[Yeshaʿyahu|YəshaʿYāhū]] with the same verb: “*my beloved, in whom my* **Nèfèsh** eudokēsen” (*Matthew* 12:18). The Hebrew of that verse has *řātsāh*, and it speaks of the servant (*Isaiah* 42:1).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] puts painful things after this verb: “eudokō *in weaknesses, in insults* […] *for the Anointed One*” (*2 Corinthians* 12:10).
 

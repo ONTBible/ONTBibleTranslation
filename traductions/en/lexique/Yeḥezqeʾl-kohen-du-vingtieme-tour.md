@@ -1,4 +1,4 @@
-# Yəḥèzqéʾl, kohén of the twentieth division
+# YəḥèzqÉʾl, kohén of the twentieth division
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Yəḥèzqéʾl* / יְחֶזְקֵאל) means “God strengthens”, he makes strong.
+(*YəḥèzqÉʾl* / יְחֶזְקֵאל) means “God strengthens”, he makes strong.
 
 ## The name of a nāvīʾ
 
-This **kohén** has the same name as [[Yeḥezqeʾl|Yəḥèzqéʾl]], the **nāvīʾ**, the one who carries the word of **YHWH** to the exiles of [[Bavel|Bāvèl]]. The **nāvīʾ** is also from a family of **kohănīm** (*Ezekiel* 1:3). But about four centuries separate them. This one lives in the time of [[Dawid|Dāwid]]. The lot gives him the twentieth division of service, after [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1 Chronicles* 24:16). We do not know whether they are of the same family.
+This **kohén** has the same name as [[Yeḥezqeʾl|YəḥèzqÉʾl]], the **nāvīʾ**, the one who carries the word of **YHWH** to the exiles of [[Bavel|Bāvèl]]. The **nāvīʾ** is also from a family of **kohănīm** (*Ezekiel* 1:3). But about four centuries separate them. This one lives in the time of [[Dawid|Dāwid]]. The lot gives him the twentieth division of service, after [[Petaḥyah-kohen-du-dix-neuvieme-tour|PəthaḥYāh]] (*1 Chronicles* 24:16). We do not know whether they are of the same family.
 
 ## The same name
 
 One other person bears it.
 
-- [[Yeḥezqeʾl|Yəḥèzqéʾl, son of Būzī]]
+- [[Yeḥezqeʾl|YəḥèzqÉʾl, son of Būzī]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · יְחֶזְקֵאל
 
 Several people bear this name; the number 3168 belongs to all of them.
+
+Nature : personne

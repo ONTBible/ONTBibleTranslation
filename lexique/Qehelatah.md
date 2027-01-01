@@ -15,7 +15,7 @@
 
 ## Une halte, deux lignes
 
-[[Mosheh|Moshèh]] met par écrit les étapes de [[Yisraʾel|Yisřāʾél]] depuis la sortie de [[Mitsrayim|Mitsřayim]] (*Nombres* 33:1-2). Qəhélāthāh y tient en deux lignes : le peuple y campe, puis il en part pour camper près d'une montagne (33:22-23).
+[[Mosheh|Moshèh]] met par écrit les étapes de [[Yisraʾel|YisřāʾÉl]] depuis la sortie de [[Mitsrayim|Mitsřayim]] (*Nombres* 33:1-2). Qəhélāthāh y tient en deux lignes : le peuple y campe, puis il en part pour camper près d'une montagne (33:22-23).
 
 ==Trois étapes plus loin, un autre camp porte presque le même nom== : [[Maqhelot|Maqhéloth]], « les rassemblements » (33:25). Le texte ne dit pas si un événement a donné ces noms.
 
@@ -34,3 +34,5 @@ L'autre camp au nom semblable : [[Maqhelot|Maqhéloth]]. Celui qui écrit la lis
 ## Source
 
 6954 · קְהֵלָתָה
+
+Nature : lieu

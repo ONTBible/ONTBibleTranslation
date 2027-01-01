@@ -35,6 +35,10 @@ Le cinquième livre s'ouvre par « *voici les **dəvāřīm*** », *Deutérono
 
 Le nom français a une autre histoire. Le livre demande au roi de se faire écrire « *une copie de cette tōřāh* », *Deutéronome* 17:18. La Bible grecque a traduit « copie » par *deuteronomion*, « seconde loi ». Le mot est passé au titre. L'hébreu, lui, ne parlait que d'un double.
 
+## Le pluriel
+
+Au pluriel : **dəvāřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît plus de 1 400 fois. Les versets cités ici y ont été relus un par un.
@@ -42,9 +46,6 @@ Le nom français a une autre histoire. Le livre demande au roi de se faire écri
 - ==La Bible grecque des Septante==, par l'alignement hébreu-grec du projet MACULA, sur 1 031 emplois : λόγος 668 fois, ῥῆμα 257 fois, deux mots pour la parole ; πρᾶγμα, « l'affaire », 26 fois. L'alignement est automatique : il vaut pour un compte d'ensemble, pas pour un verset seul.
 - [La Septante, *Deutéronome* 17](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=17), où le verset 18 porte τὸ δευτερονόμιον τοῦτο.
 
-## Formes
-
-dəvāřīm
 
 ## Source
 

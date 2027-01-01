@@ -14,7 +14,7 @@
 
 ## Zwei Männer für ein Werk
 
-Das Volk ist in der Wüste. **YHWH** will ein Zelt, in dem er mitten unter ihm wohnt. Er wählt zuerst [[Betsalʾel|Bətsalʾél]], aus dem Stamm [[Yehudah|Yəhūdāh]], dann fügt er hinzu: „*Siehe, ich habe ihm ʾOhŏlīʾāv beigegeben, Sohn von [[ʾAḥisamakh|ʾĂḥīsāmākh]]*“ (*Exodus* 31:6).
+Das Volk ist in der Wüste. **YHWH** will ein Zelt, in dem er mitten unter ihm wohnt. Er wählt zuerst [[Betsalʾel|BətsalʾÉl]], aus dem Stamm [[Yehudah|Yəhūdāh]], dann fügt er hinzu: „*Siehe, ich habe ihm ʾOhŏlīʾāv beigegeben, Sohn von [[ʾAḥisamakh|ʾĂḥīsāmākh]]*“ (*Exodus* 31:6).
 
 ʾOhŏlīʾāv ist aus dem Stamm [[Dan|Dān]]. Er kann gravieren, Muster weben und sticken, mit violetten, purpurnen und roten Fäden und feinem Leinen (*Exodus* 38:23).
 
@@ -38,3 +38,5 @@ Das Haus: [[ʾAḥisamakh|ʾĂḥīsāmākh]], der Vater.
 ## Source
 
 171 · אׇהֳלִיאָב
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəkhanyāh, son of Yaḥăzīʾél
+# ShəkhanYāh, son of YaḥăzīʾÉl
 
 ## Pronunciation
 
@@ -12,22 +12,22 @@
 
 ## The **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
 
 ## The largest group
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] counts the men of each family that comes home with him from [[Bavel|Bāvèl]]. ==The family of Shəkhanyāh gives three hundred of them: no other has as many== (*Ezra* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] counts the men of each family that comes home with him from [[Bavel|Bāvèl]]. ==The family of ShəkhanYāh gives three hundred of them: no other has as many== (*Ezra* 8:5).
 
-The verse calls him son of [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. But it may be that Shəkhanyāh is only the name of the family, and that the leader's name has disappeared from the sentence. Two verses earlier, another [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] is mentioned, he too without a leader's name.
+The verse calls him son of [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]. But it may be that ShəkhanYāh is only the name of the family, and that the leader's name has disappeared from the sentence. Two verses earlier, another [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]] is mentioned, he too without a leader's name.
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant of Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, son of ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, son of Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, named with Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendant of Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, son of ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, son of YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, named with Pařʿosh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Four other people bear it.
 — · שְׁכַנְיָה
 
 Several people bear this name; the number 7935 belongs to all of them.
+
+Nature : personne

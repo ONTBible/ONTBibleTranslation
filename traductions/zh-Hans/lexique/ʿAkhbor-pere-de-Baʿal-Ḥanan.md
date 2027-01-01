@@ -20,7 +20,7 @@
 
 ## 另一个 ʿAkhbōř（亚赫博¯尔）
 
-*历代志上* 1:49 最后一次提到他。几百年以后，有一个 [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（亚赫博¯尔）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）为 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）办事（*列王纪下* 22:12）。那是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人，和 [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]]（巴亚勒·海¯纳¯恩）的父亲没有关系。
+*历代志上* 1:49 最后一次提到他。几百年以后，有一个 [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]]（亚赫博¯尔）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）为 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）办事（*列王纪下* 22:12）。那是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人，和 [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]]（巴亚勒·海¯纳¯恩）的父亲没有关系。
 
 ## 另见
 
@@ -30,7 +30,7 @@
 
 另有一个人也叫这个名字。
 
-- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř（亚赫博¯尔），Mīkhāyāh（米¯桦¯雅¯°）的儿子]]
+- [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř（亚赫博¯尔），MīkhāYāh（米¯桦¯雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · עַכְבּוֹר
 
 叫这个名字的不止一个人；编号 5907 是他们共用的。
+
+Nature : personne

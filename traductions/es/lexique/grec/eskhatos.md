@@ -27,7 +27,7 @@ Los discípulos han discutido por el camino cuál de ellos era el más grande. [
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone *eskhatos* sobre todo para dos palabras emparentadas. Una es (*ʾaḥăřīth* / אַחֲרִית | *eskhatos* / ἔσχατος), el final, 29 de las 86 veces. La otra es *ʾaḥăřōn*, el último, 27 veces.
 
-La primera entra en una expresión conocida del hebreo: *bə-ʾaḥăřīth ha-yāmīm*, «al final de los días». Entonces, dice [[Yeshaʿyahu|Yəshaʿyāhū]], la montaña de la casa de **YHWH** quedará establecida a la cabeza de las montañas (*Isaías* 2:2).
+La primera entra en una expresión conocida del hebreo: *bə-ʾaḥăřīth ha-yāmīm*, «al final de los días». Entonces, dice [[Yeshaʿyahu|YəshaʿYāhū]], la montaña de la casa de **YHWH** quedará establecida a la cabeza de las montañas (*Isaías* 2:2).
 
 Las cartas retoman ese lenguaje, y a veces para su propia época. **ʾĔlohīm** «*nos habló, en el* eskhatou *de estos días, por un hijo*» (*Hebreos* 1:2). El relato de *Juan* dice más bien «*el último día*», en singular: aquel en que uno será levantado de entre los muertos (*Juan* 6:39). Pero la misma expresión designa también allí, sencillamente, el último día de una fiesta (*Juan* 7:37).
 

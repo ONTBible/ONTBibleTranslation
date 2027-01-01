@@ -18,7 +18,7 @@ Das Gegenteil ist bauen. [[Shaʾul-de-Tarsos|Shāʾūl]] stellt beides gegeneina
 
 Das Verb steht auch für ein Gesetz, dem man seine Kraft nimmt. „*Denkt nicht, ich sei gekommen, um die* Tōřāh *oder die* **nəvīʾīm** *zu* katalusai“ (*Matthäus* 5:17). Im selben Satz steht das Gegenstück: füllen.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] wendet das Verb auf das Werk der Jünger an. Kommt es von Menschen, sagt er, dann wird es sich auflösen. Kommt es von **ʾĔlohīm**, „*dann werdet ihr sie nicht* katalusai *können*“ (*Apostelgeschichte* 5:38-39).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] wendet das Verb auf das Werk der Jünger an. Kommt es von Menschen, sagt er, dann wird es sich auflösen. Kommt es von **ʾĔlohīm**, „*dann werdet ihr sie nicht* katalusai *können*“ (*Apostelgeschichte* 5:38-39).
 
 ### Das Gespann lösen
 

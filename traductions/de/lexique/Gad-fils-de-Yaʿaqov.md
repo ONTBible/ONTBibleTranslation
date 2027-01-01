@@ -16,7 +16,7 @@ Gād ist der siebte Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Seine Mut
 
 ## „Und ihr, ihr wollt hier bleiben?“
 
-Als [[Yisraʾel|Yisřāʾél]] in die Nähe des [[Yarden|Yařdén]] kommt, haben die Leute von Gād und von [[Reʾuven|Řəʾūvén]] riesige Herden. Sie sehen sich um: Es ist ein Land voller Gras. Sie bitten darum, sich dort niederzulassen, ohne den Fluss zu überqueren (*Numeri* 32:1-5).
+Als [[Yisraʾel|YisřāʾÉl]] in die Nähe des [[Yarden|Yařdén]] kommt, haben die Leute von Gād und von [[Reʾuven|Řəʾūvén]] riesige Herden. Sie sehen sich um: Es ist ein Land voller Gras. Sie bitten darum, sich dort niederzulassen, ohne den Fluss zu überqueren (*Numeri* 32:1-5).
 
 [[Mosheh|Moshèh]] wird zornig: „*Eure Brüder ziehen in den Krieg, und ihr, ihr wollt hier bleiben?*“ (*Numeri* 32:6). Da versprechen sie etwas. Sie werden Pferche für die Tiere bauen und Städte für die Kinder, dann werden sie bewaffnet hinüberziehen, allen anderen voran. „*Wir kehren nicht in unsere Häuser zurück*“, bevor jeder seinen Anteil hat (*Numeri* 32:18). Sie halten Wort. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] schickt sie erst nach Hause, als das Land verteilt ist (*Josua* 22:1-4).
 
@@ -32,7 +32,7 @@ Auf dieser Seite zu leben heißt ungeschützt leben. [[Mosheh|Moshèh]] vergleic
 
 Als [[Dawid|Dāwid]] sich in der Wüste versteckt, kommen elf Anführer aus Gād zu ihm. „*Ihre Gesichter waren Löwengesichter*“, und sie liefen wie Gazellen über die Berge (*1. Chronik* 12:9 (12:8)). Sie hatten den [[Yarden|Yařdén]] im ersten Monat überquert, wenn er über die Ufer tritt (*1. Chronik* 12:16 (12:15)).
 
-Später führt der **mèlèkh** von [[ʾAssur|ʾAshshūř]] Gād weit fort (*1. Chronik* 5:26). Das Buch *Jeremia* zeigt, wie die Leute von [[ʿAmmon|ʿAmmōn]] in seinen Städten wohnen, und fragt: „*Hat [[Yisraʾel|Yisřāʾél]] keine Söhne? Hat er keinen Erben?*“ (*Jeremia* 49:1).
+Später führt der **mèlèkh** von [[ʾAssur|ʾAshshūř]] Gād weit fort (*1. Chronik* 5:26). Das Buch *Jeremia* zeigt, wie die Leute von [[ʿAmmon|ʿAmmōn]] in seinen Städten wohnen, und fragt: „*Hat [[Yisraʾel|YisřāʾÉl]] keine Söhne? Hat er keinen Erben?*“ (*Jeremia* 49:1).
 
 ## Auf Griechisch
 
@@ -42,7 +42,7 @@ Das Neue Testament nennt ihn (*Gad* / Γάδ), ein einziges Mal, in der Liste de
 
 ## Siehe auch
 
-Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], der Vater, und [[Zilpah|Zilpāh]], die Mutter.
+Die Eltern: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], der Vater, und [[Zilpah|Zilpāh]], die Mutter.
 
 Die Geschwister: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] und [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
@@ -67,3 +67,5 @@ Eine weitere Person trägt ihn.
 G1045 · Γάδ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1410 gehört ihnen allen.
+
+Nature : personne · peuple

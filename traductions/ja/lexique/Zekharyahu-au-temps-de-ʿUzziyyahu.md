@@ -1,4 +1,4 @@
-# Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代の人
+# ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の時代の人
 
 ## 発音
 
@@ -12,28 +12,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ)（ゼ˘ッハㇽヤーフー）は「Yāhūは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhūは**YHWH**の短い形です。
+(*ZəkhařYāhū* / זְכַרְיָהוּ)（ゼ˘ッハㇽヤーフー）は「Yāhūは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhūは**YHWH**の短い形です。
 
 ## 彼がいた間は
 
-[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）は、16歳で[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）になります。初めのうち、彼は**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）を求めます。「*Zəkhařyāhū（ゼ˘ッハㇽヤーフー）の日々に*」です（*歴代誌下* 26:5）。この人は、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）から来る幻を理解することができます。幻を理解することをほかの人に教える、と訳すこともできます。そのころ、**mèlèkh**（メレ゚ッㇸ）はすることすべてに成功します。
+[[ʿUzziyyahu|ʿUzziYYāhū]]（ʿウッズィッヤーフー）は、16歳で[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）になります。初めのうち、彼は**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）を求めます。「*ZəkhařYāhū（ゼ˘ッハㇽヤーフー）の日々に*」です（*歴代誌下* 26:5）。この人は、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）から来る幻を理解することができます。幻を理解することをほかの人に教える、と訳すこともできます。そのころ、**mèlèkh**（メレ゚ッㇸ）はすることすべてに成功します。
 
-Zəkhařyāhū（ゼ˘ッハㇽヤーフー）が彼に助言していたのだろうと察せられますが、この書は、二人が会う場面を一つも語っていません。後に、[[ʿUzziyyahu|ʿUzziyyāhū]]（ʿウッズィッヤーフー）は何をしても許されると思いこみ、神殿に入って自分の手で香をたきます（*歴代誌下* 26:16）。
+ZəkhařYāhū（ゼ˘ッハㇽヤーフー）が彼に助言していたのだろうと察せられますが、この書は、二人が会う場面を一つも語っていません。後に、[[ʿUzziyyahu|ʿUzziYYāhū]]（ʿウッズィッヤーフー）は何をしても許されると思いこみ、神殿に入って自分の手で香をたきます（*歴代誌下* 26:16）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Bənāyāh（ベ˘ナーヤー）の息子]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yishshiyyāh（イィッシッヤー）の息子]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yəvèřèkhyāhū（イェ˘ヴェレッㇸヤーフー）の息子]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Ḥosāh（ʿホサー）の息子]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū（ゼ˘ッハㇽヤーフー）、Yiddō（イィッドー）の父]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、ʾĀsāf（アーサーㇷ）の子孫]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、BənāYāh（ベ˘ナーヤー）の息子]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、YishshiYYāh（イィッシッヤー）の息子]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、YəvèřèkhYāhū（イェ˘ヴェレッㇸヤーフー）の息子]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Ḥosāh（ʿホサー）の息子]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū（ゼ˘ッハㇽヤーフー）、Yiddō（イィッドー）の父]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@ Zəkhařyāhū（ゼ˘ッハㇽヤーフー）が彼に助言していたのだ�
 — · זְכַרְיָהוּ
 
 この名を持つ人は何人もいます。2148番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, kohén principal bajo Ḥizqiyyāhū
+# ʿĂzařYāhū, kohén principal bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -11,24 +11,24 @@
 
 ## El **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Montones y montones
 
-El pueblo lleva al Templo trigo, vino, aceite, miel, animales. Con ello se hacen montones, del tercer mes al séptimo. [[Ḥizqiyyahu|Ḥizqiyyāhū]] pide explicaciones. ʿĂzařyāhū responde: es el **kohén** principal, de la casa de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==«*Se comió, se quedó saciado, y sobró mucho*»== (*2 Crónicas* 31:10). El rey hace entonces preparar salas para guardar lo que queda. ʿĂzařyāhū nombra con él a los supervisores. Allí lleva otro título: «*jefe de la casa de **ʾĔlohīm***», el Templo (*2 Crónicas* 31:13).
+El pueblo lleva al Templo trigo, vino, aceite, miel, animales. Con ello se hacen montones, del tercer mes al séptimo. [[Ḥizqiyyahu|ḤizqiYYāhū]] pide explicaciones. ʿĂzařYāhū responde: es el **kohén** principal, de la casa de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==«*Se comió, se quedó saciado, y sobró mucho*»== (*2 Crónicas* 31:10). El rey hace entonces preparar salas para guardar lo que queda. ʿĂzařYāhū nombra con él a los supervisores. Allí lleva otro título: «*jefe de la casa de **ʾĔlohīm***», el Templo (*2 Crónicas* 31:13).
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, hijo de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, hijo de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, hijo de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, hijo de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, hijo de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, hijo de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén principal bajo ʿUzziyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, padre de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, hijo de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, hijo de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, hijo de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, hijo de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, hijo de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, hijo de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén principal bajo ʿUzziYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, padre de YōʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras ocho personas lo llevan.
 — · עֲזַרְיָהוּ
 
 Varias personas llevan este nombre; el número 5838 es el de todas ellas.
+
+Nature : personne

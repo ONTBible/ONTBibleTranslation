@@ -16,7 +16,7 @@
 
 ʾĔlīshāfāt, Sohn von [[Zikhri-pere-d-ʾElishafat|Zikhřī]], befehligt hundert Mann. Er ist der fünfte Offizier, der sich mit dem **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] verpflichtet, um das Königtum dem jungen [[Yoʾash|Yōʾāsh]] zurückzugeben (*2. Chronik* 23:1).
 
-Der Plan gelingt. Die Königin [[ʿAtalyah|ʿĂthalyāhū]] kommt zum Tempel, sieht das gekrönte Kind und ruft: Verschwörung! [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] gibt diesen Befehlshabern dann einen Befehl: Sie sollen sie zwischen den Reihen hinausführen, denn sie darf nicht im Haus von **YHWH** getötet werden (*2. Chronik* 23:14). Niemand sonst trägt in der Bibel den Namen ʾĔlīshāfāt.
+Der Plan gelingt. Die Königin [[ʿAtalyah|ʿĂthalYāhū]] kommt zum Tempel, sieht das gekrönte Kind und ruft: Verschwörung! [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] gibt diesen Befehlshabern dann einen Befehl: Sie sollen sie zwischen den Reihen hinausführen, denn sie darf nicht im Haus von **YHWH** getötet werden (*2. Chronik* 23:14). Niemand sonst trägt in der Bibel den Namen ʾĔlīshāfāt.
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Das Haus: [[Zikhri-pere-d-ʾElishafat|Zikhřī]], der Vater.
 ## Source
 
 478 · אֱלִישָׁפָט
+
+Nature : personne

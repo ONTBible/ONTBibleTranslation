@@ -14,13 +14,13 @@
 
 ## Father of the leader of Yissākhāř
 
-ʿAzzān belongs to the tribe of [[Yissakhar|Yissākhāř]]. When the men who will divide up [[Kenaʿan|Kənaʿan]] are appointed, his son [[Paltiʾel|Paltīʾél]] is among them (*Numbers* 34:26).
+ʿAzzān belongs to the tribe of [[Yissakhar|Yissākhāř]]. When the men who will divide up [[Kenaʿan|Kənaʿan]] are appointed, his son [[Paltiʾel|PaltīʾÉl]] is among them (*Numbers* 34:26).
 
 The tribe is one of the largest: sixty-four thousand three hundred men at the last count (*Numbers* 26:25). So the leader who represents it must come from a prominent family. About ʿAzzān himself, the text says nothing.
 
 ## See also
 
-Son: [[Paltiʾel|Paltīʾél]].
+Son: [[Paltiʾel|PaltīʾÉl]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Son: [[Paltiʾel|Paltīʾél]].
 ## Source
 
 5821 · עַזָּן
+
+Nature : personne

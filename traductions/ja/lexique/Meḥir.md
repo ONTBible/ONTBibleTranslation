@@ -31,3 +31,5 @@ Məḥīř（メ˘ʿヒーㇽ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダ
 ## Source
 
 4243 · מְחִיר
+
+Nature : personne

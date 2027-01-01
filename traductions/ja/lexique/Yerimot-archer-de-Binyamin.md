@@ -26,8 +26,8 @@
 - [[Yerimot-fils-de-Dawid|Yəřīmōth（イェ˘リーモーㇲ゚）、Dāwid（ダーウィㇳ゙）の息子]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth（イェ˘リーモーㇲ゚）、Hémān（ヘーマーン）の息子]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth（イェ˘リーモーㇲ゚）、Mūshī（ムーシー）の息子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾél（ʿアㇲ゙リーエーㇽ゚）の息子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（イェ˘リーモーㇲ゚）、ʿAzřīʾÉl（ʿアㇲ゙リーエーㇽ゚）の息子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（イェ˘リーモーㇲ゚）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · יְרִימוֹת
 
 この名を持つ人は何人もいます。3406番は、その全員に共通の番号です。
+
+Nature : personne

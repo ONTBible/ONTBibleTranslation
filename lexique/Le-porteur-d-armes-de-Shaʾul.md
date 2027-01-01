@@ -28,3 +28,5 @@ Son maître : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un autre à qui l'on a demand�
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

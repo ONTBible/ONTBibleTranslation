@@ -10,7 +10,7 @@
 
 The moon had disappeared, and it comes back: that is the (*noumēnia* / νουμηνία), from *neos*, “new”, and *mēn*, “month”. ==The word names the new moon and the first day of the month.== When the calendar and the sky no longer agreed, the Greeks were careful to say: “the *noumēnia* by the moon”.
 
-In [[Yisraʾel|Yisřāʾél]], this day had its offerings and its trumpets (*Numbers* 10:10). There the Hebrew speaks of the beginning of the months; the Septuagint, the Greek translation, puts *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*Let no one judge you over eating or drinking, or about a festival, a* noumēnia *or Sabbaths*” (*Colossians* 2:16).
+In [[Yisraʾel|YisřāʾÉl]], this day had its offerings and its trumpets (*Numbers* 10:10). There the Hebrew speaks of the beginning of the months; the Septuagint, the Greek translation, puts *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*Let no one judge you over eating or drinking, or about a festival, a* noumēnia *or Sabbaths*” (*Colossians* 2:16).
 
 ## How we know this
 

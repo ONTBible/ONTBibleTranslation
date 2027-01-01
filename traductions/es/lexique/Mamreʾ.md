@@ -48,3 +48,5 @@ Hacia 325, el emperador Constantino se entera de que gente de varios cultos sacr
 ## Source
 
 4471 · מַמְרֵא
+
+Nature : personne · lieu

@@ -48,3 +48,5 @@
 ## Source
 
 1316 · בָּשָׁן
+
+Nature : lieu

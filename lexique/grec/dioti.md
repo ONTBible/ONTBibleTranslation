@@ -10,7 +10,7 @@
 
 « *Elle le coucha dans une mangeoire,* dioti *il n'y avait pas de place pour eux au gîte* » (*Luc* 2:7). Le fait d'abord, la raison ensuite. Le mot (*dioti* / διότι) condense une petite phrase, *dia touto hoti* : « à cause de ceci, que… ». Il va dans l'autre sens que *dio*, « c'est pourquoi », qui part de la raison.
 
-Il est en général plus appuyé que le simple *hoti*, « parce que ». Parfois il s'allège, et « car » suffit : « *Ne crains pas,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], dioti *ta demande a été entendue* » (*Luc* 1:13).
+Il est en général plus appuyé que le simple *hoti*, « parce que ». Parfois il s'allège, et « car » suffit : « *Ne crains pas,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], dioti *ta demande a été entendue* » (*Luc* 1:13).
 
 ### Le kī de l'hébreu
 

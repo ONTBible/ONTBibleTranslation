@@ -43,3 +43,5 @@
 ## Source
 
 6989 · קְטוּרָה
+
+Nature : personne

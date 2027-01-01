@@ -33,3 +33,5 @@
 ## Source
 
 7276 · רֶגֶם
+
+Nature : personne

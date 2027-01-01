@@ -14,7 +14,7 @@
 
 ## La dulce y la amarga
 
-Al principio del viaje, [[Yisraʾel|Yisřāʾél]] llega sediento a [[Marah|Māřāh]], «la amarga». El agua de allí no se puede beber. **YHWH** muestra un trozo de madera a [[Mosheh|Moshèh]], que lo echa dentro, «*y las aguas se volvieron dulces*» (*Éxodo* 15:25). El verbo es de la misma familia que Mithqāh.
+Al principio del viaje, [[Yisraʾel|YisřāʾÉl]] llega sediento a [[Marah|Māřāh]], «la amarga». El agua de allí no se puede beber. **YHWH** muestra un trozo de madera a [[Mosheh|Moshèh]], que lo echa dentro, «*y las aguas se volvieron dulces*» (*Éxodo* 15:25). El verbo es de la misma familia que Mithqāh.
 
 Mucho más adelante en el camino, la lista de los campamentos da este nombre: «*Partieron de* [[Teraḥ-etape-du-desert|Tāřaḥ]] *y acamparon en Mithqāh*» (*Números* 33:28). ==Una etapa se llama la amarga, otra la dulce.== En el versículo siguiente, el pueblo ya se ha puesto otra vez en camino.
 
@@ -33,3 +33,5 @@ La etapa anterior: [[Teraḥ-etape-du-desert|Tāřaḥ]]. El agua amarga: [[Mara
 ## Source
 
 4989 · מִתְקָה
+
+Nature : lieu

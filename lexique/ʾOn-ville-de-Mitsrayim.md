@@ -19,7 +19,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]] sort de prison, explique les rêves de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]], et reçoit la charge de tout le pays. [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] lui donne un nom égyptien et une **ʾishshāh** : [[ʾAsenat|ʾĀsənath]], fille de [[Poti-Feraʿ|Pōtī-Fèřaʿ]], **kohén** d'ʾŌn (*Genèse* 41:45).
 
-Un berger hébreu, vendu par ses frères, entre ainsi dans l'une des grandes familles du pays. ==Deux tribus de [[Yisraʾel|Yisřāʾél]] descendent de cette fille d'ʾŌn== : [[Menashsheh-fils-de-Yosef|Mənashshèh]] et [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] (*Genèse* 46:20).
+Un berger hébreu, vendu par ses frères, entre ainsi dans l'une des grandes familles du pays. ==Deux tribus de [[Yisraʾel|YisřāʾÉl]] descendent de cette fille d'ʾŌn== : [[Menashsheh-fils-de-Yosef|Mənashshèh]] et [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] (*Genèse* 46:20).
 
 ## Voir aussi
 
@@ -34,3 +34,5 @@ Ceux qui en viennent : [[ʾAsenat|ʾĀsənath]] et [[Poti-Feraʿ|Pōtī-Fèřaʿ
 ## Source
 
 204 · אוֹן
+
+Nature : lieu

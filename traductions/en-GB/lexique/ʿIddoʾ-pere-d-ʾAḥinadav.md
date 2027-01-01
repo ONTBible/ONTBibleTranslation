@@ -24,7 +24,7 @@ Son: [[ʾAḥinadav|ʾĂḥīnādāv]].
 
 Two other people bear it.
 
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, grandfather of the nāvīʾ Zəkhařyāh]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, grandfather of the nāvīʾ ZəkhařYāh]]
 - [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ, returned with Zəřubbāvèl]]
 
 ## How we know this
@@ -39,3 +39,5 @@ Two other people bear it.
 — · עִדֹּא
 
 Several people bear this name; the number 5714 belongs to all of them.
+
+Nature : personne

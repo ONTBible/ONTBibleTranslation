@@ -34,3 +34,5 @@
 — · קֶדֶשׁ
 
 编号 6943 也用于 [[Naftali|Naftālī]] 的 [[Qedesh-de-Naftali|Qèdèsh]]。
+
+Nature : lieu

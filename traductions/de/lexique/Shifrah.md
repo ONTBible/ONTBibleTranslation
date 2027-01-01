@@ -29,3 +29,5 @@ Die beiden Frauen fürchten **ʾĔlohīm** mehr als ihn. Sie lassen die Jungen l
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

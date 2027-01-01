@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay of the tribe of Shimʿōn
+# ʾÈlYōʿénay of the tribe of Shimʿōn
 
 ## Pronunciation
 
@@ -9,23 +9,23 @@
 
 ## The **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). The name is a short sentence: “toward **YHWH** are my eyes”. *Yō*, in the middle, is a short form of **YHWH**.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי). The name is a short sentence: “toward **YHWH** are my eyes”. *Yō*, in the middle, is a short form of **YHWH**.
 
 ## Shepherds short of space
 
-ʾÈlyōʿénay opens a line of seven names, in the list of the leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). These men live from their flocks, in the south of the country.
+ʾÈlYōʿénay opens a line of seven names, in the list of the leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). These men live from their flocks, in the south of the country.
 
-Their families “*spread out in great number*” (*1 Chronicles* 4:38). There are more animals to feed. So ʾÈlyōʿénay and the other leaders go to look for new lands, in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Their families “*spread out in great number*” (*1 Chronicles* 4:38). There are more animals to feed. So ʾÈlYōʿénay and the other leaders go to look for new lands, in the time of the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay of the family of Zattūʾ]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, son of Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, son of Nəʿařyāh]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, trumpet player at the celebration]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén of the family of Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay of the family of Zattūʾ]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, son of Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, son of NəʿařYāh]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, trumpet player at the celebration]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén of the family of Pashḥūř]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Five other people bear it.
 — · אֶלְיוֹעֵינַי
 
 Several people bear this name; the number 454 belongs to all of them.
+
+Nature : personne

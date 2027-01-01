@@ -23,3 +23,5 @@ Long before, a man had brought twenty barley loaves to the **nāvīʾ** [[ʾElis
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

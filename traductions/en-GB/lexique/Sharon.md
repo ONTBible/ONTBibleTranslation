@@ -55,3 +55,5 @@ Its edges: [[Yafo|Yāfō]], the [[Karmel|Kařmèl]]. Its people: [[Shitray|Shit�
 
 8289 · שָׁרוֹן
 G4565 · Σαρών
+
+Nature : lieu

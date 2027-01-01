@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — the text itself gives its origin. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[Yisřāʾél]], buys a hill from a man named [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two talents of silver; he builds a city there, ==and calls it by the name of [[Shemer-proprietaire-de-la-montagne|Shèmèř]], the owner of the hill== (*1 Kings* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — the text itself gives its origin. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[YisřāʾÉl]], buys a hill from a man named [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two talents of silver; he builds a city there, ==and calls it by the name of [[Shemer-proprietaire-de-la-montagne|Shèmèř]], the owner of the hill== (*1 Kings* 16:24).
 
 Beneath the man's name, there is a root: *shāmař* (שָׁמַר), ==to guard, to watch==. *Shoməřōn* is also ==the place of guard, the lookout post==. The two do not exclude each other — a man who was called *guard* sold the hill that guards.
 
@@ -27,7 +27,7 @@ The **nəvīʾīm** see in it the confidence of a people that fears nothing. ==T
 
 A siege starves it in the time of [[ʾĔlīshāʿ]]. A donkey's head sells there for eighty pieces of silver. The **nāvīʾ** announces that tomorrow, ==at the gate of Shoməřōn==, fine flour will sell for one shekel the measure; and it is four men with *tsāřaʿath*, sitting outside in front of the gate, who discover the Aramean camp empty.
 
-Then the king of [[ʾAssur|ʾAshshūř]] comes up, besieges the city for three years and takes it. [[Yisraʾel|Yisřāʾél]] is carried into exile: king Sargon boasts, in his inscriptions, of having deported 27,290 of its inhabitants. In their place people are brought from [[Bāvèl]], from [[Kutah|Kūthāh]], from [[Ḥamat|Ḥămāth]] and elsewhere, and they are settled ==in the cities of Shoməřōn==. The text describes them in one sentence: they feared **YHWH** — the verb of **yiřʾāh** — ==and served their own **ʾĕlohīm**==. It is there, and only once in the whole Hebrew Bible, that the word *ha-Shoməřonīm* appears, ==the people of Shoməřōn== (*2 Kings* 17:29).
+Then the king of [[ʾAssur|ʾAshshūř]] comes up, besieges the city for three years and takes it. [[Yisraʾel|YisřāʾÉl]] is carried into exile: king Sargon boasts, in his inscriptions, of having deported 27,290 of its inhabitants. In their place people are brought from [[Bāvèl]], from [[Kutah|Kūthāh]], from [[Ḥamat|Ḥămāth]] and elsewhere, and they are settled ==in the cities of Shoməřōn==. The text describes them in one sentence: they feared **YHWH** — the verb of **yiřʾāh** — ==and served their own **ʾĕlohīm**==. It is there, and only once in the whole Hebrew Bible, that the word *ha-Shoməřonīm* appears, ==the people of Shoməřōn== (*2 Kings* 17:29).
 
 ## What the Bəsōřōth do with it
 
@@ -47,7 +47,7 @@ In Hebrew, we hear “to guard” in it. In Greek, we no longer hear it. Our “
 
 ## See also
 
-Its kings: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. The **nāvīʾ** who lives there: [[ʾĔlīshāʿ]], where [[Naʿămān]] comes to look for him. The empire that takes it: [[ʾAssur|ʾAshshūř]].
+Its kings: [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. The **nāvīʾ** who lives there: [[ʾĔlīshāʿ]], where [[Naʿămān]] comes to look for him. The empire that takes it: [[ʾAssur|ʾAshshūř]].
 
 ## How we know this
 
@@ -66,3 +66,5 @@ Shoməřōn
 
 8111 · שֹׁמְרוֹן
 G4540 · Σαμάρεια
+
+Nature : lieu

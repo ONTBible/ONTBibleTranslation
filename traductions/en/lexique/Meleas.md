@@ -32,3 +32,5 @@ Son: [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]].
 G3190 · Μελεά
 
 This name comes to us only from the Greek of the New Testament: Μελεᾶς.
+
+Nature : personne

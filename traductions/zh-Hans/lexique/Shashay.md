@@ -23,3 +23,5 @@
 ## Source
 
 8343 · שָׁשַׁי
+
+Nature : personne

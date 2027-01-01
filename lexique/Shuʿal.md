@@ -24,7 +24,7 @@ Sa maison : [[Tsofaḥ|Tsōfaḥ]] son père.
 
 Ses frères : [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Beri|Béřī]], [[Yimrah|Yimřāh]], [[Betser|Bètsèř]], [[Hod|Hōd]], [[Shammaʾ-fils-de-Tsofaḥ|Shammāʾ]], [[Shilshah|Shilshāh]], [[Yitran-fils-de-Tsofaḥ|Yithřān]] et [[Beʾeraʾ|Bəʾéřāʾ]].
 
-Peut-être ses enfants : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] et [[Ritsyaʾ|Řitsyāʾ]].
+Peut-être ses enfants : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] et [[Ritsyaʾ|Řitsyāʾ]].
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Peut-être ses enfants : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-
 ## Source
 
 7777 · שׁוּעָל
+
+Nature : personne · lieu

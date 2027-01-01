@@ -1,4 +1,4 @@
-# ʾŪřīʾél de Givʿāh
+# ʾŪřīʾÉl de Givʿāh
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*ʾŪřīʾél* / אוּרִיאֵל) veut dire « flamme de **ʾÉl** », ou bien « ma lumière est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
+(*ʾŪřīʾÉl* / אוּרִיאֵל) veut dire « flamme de **ʾÉl** », ou bien « ma lumière est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Grand-père d'un roi
 
-La mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] s'appelle ici « [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, fille d'ʾŪřīʾél, de [[Givʿah-de-Binyamin|Givʿāh]]* » (*2 Chroniques* 13:2). Ailleurs, elle s'appelle [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], fille d'[[ʾAvshalom|ʾAvshālōm]] (*2 Chroniques* 11:20). On explique souvent l'écart ainsi : ʾŪřīʾél aurait épousé une fille d'[[ʾAvshalom|ʾAvshālōm]], et la mère du roi serait la petite-fille de celui-ci. En hébreu, « fille » peut avoir ce sens. Mais aucun verset ne le dit.
+La mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] s'appelle ici « [[Maʿakhah-mere-d-ʾAviyyah|MīkhāYāhū]]*, fille d'ʾŪřīʾÉl, de [[Givʿah-de-Binyamin|Givʿāh]]* » (*2 Chroniques* 13:2). Ailleurs, elle s'appelle [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], fille d'[[ʾAvshalom|ʾAvshālōm]] (*2 Chroniques* 11:20). On explique souvent l'écart ainsi : ʾŪřīʾÉl aurait épousé une fille d'[[ʾAvshalom|ʾAvshālōm]], et la mère du roi serait la petite-fille de celui-ci. En hébreu, « fille » peut avoir ce sens. Mais aucun verset ne le dit.
 
 ## Voir aussi
 
@@ -24,8 +24,8 @@ Sa fille : [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]].
 
 Deux autres personnes le portent.
 
-- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél, chef des fils de Qəhāth]]
-- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél, fils de Taḥath]]
+- [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾÉl, chef des fils de Qəhāth]]
+- [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl, fils de Taḥath]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Deux autres personnes le portent.
 — · אוּרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 222 est le leur à toutes.
+
+Nature : personne

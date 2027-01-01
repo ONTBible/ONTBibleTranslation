@@ -8,13 +8,13 @@
 
 ## Er antwortet nicht
 
-Bei *Matthäus* schreit sie hinter ihnen her: „*Hab Mitleid mit mir, Herr, Sohn von [[Dawid|Dāwid]]!*“ (*Matthäus* 15:22). Er antwortet ihr kein Wort. Die Jünger wollen, dass er sie wegschickt, weil sie schreit. Da sagt er, dass er nur zu den verlorenen Schafen des Hauses von [[Yisraʾel|Yisřāʾél]] gesandt worden ist.
+Bei *Matthäus* schreit sie hinter ihnen her: „*Hab Mitleid mit mir, Herr, Sohn von [[Dawid|Dāwid]]!*“ (*Matthäus* 15:22). Er antwortet ihr kein Wort. Die Jünger wollen, dass er sie wegschickt, weil sie schreit. Da sagt er, dass er nur zu den verlorenen Schafen des Hauses von [[Yisraʾel|YisřāʾÉl]] gesandt worden ist.
 
 Sie kommt näher und sagt: „*Herr, hilf mir*“ (*Matthäus* 15:25).
 
 ## Das Brot und die kleinen Hunde
 
-Die Antwort ist hart: „*Lass zuerst die Kinder satt werden. Es ist nicht gut, das Brot der Kinder zu nehmen und es den kleinen Hunden hinzuwerfen*“ (*Markus* 7:27). Die Kinder, das sind die von [[Yisraʾel|Yisřāʾél]]. Die kleinen Hunde, das sind die anderen, und also auch ihre Tochter.
+Die Antwort ist hart: „*Lass zuerst die Kinder satt werden. Es ist nicht gut, das Brot der Kinder zu nehmen und es den kleinen Hunden hinzuwerfen*“ (*Markus* 7:27). Die Kinder, das sind die von [[Yisraʾel|YisřāʾÉl]]. Die kleinen Hunde, das sind die anderen, und also auch ihre Tochter.
 
 Sie wehrt sich nicht gegen das Bild. Sie benutzt es: „*Herr, sogar die kleinen Hunde unter dem Tisch fressen die Krümel der Kinder*“ (*Markus* 7:28). Sie bittet nicht um den Platz der Kinder. Sie bittet um die Krümel, und sie bittet sofort darum.
 
@@ -31,3 +31,5 @@ Sie geht nach Hause, auf dieses Wort hin. Sie findet das Kind auf dem Bett liege
 ## Source
 
 G4949 · Συροφοινίκισσα
+
+Nature : personne

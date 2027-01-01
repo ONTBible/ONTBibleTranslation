@@ -1,4 +1,4 @@
-# Řékhāv, father of Malkiyyāh
+# Řékhāv, father of MalkiYYāh
 
 ## Pronunciation
 
@@ -14,11 +14,11 @@
 
 ## The people of the tents?
 
-[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], son of Řékhāv, rebuilds the Dung Gate (*Nehemiah* 3:14). An older [[Rekhav-pere-de-Yehonadav|Řékhāv]] gave his name to a well-known family. His descendants drank no wine, built no houses and lived in tents (*Jeremiah* 35:6-10). If [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] is of this family, here he is a builder, and chief of a district named “house of the vineyard”. The text does not say if this is the case.
+[[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], son of Řékhāv, rebuilds the Dung Gate (*Nehemiah* 3:14). An older [[Rekhav-pere-de-Yehonadav|Řékhāv]] gave his name to a well-known family. His descendants drank no wine, built no houses and lived in tents (*Jeremiah* 35:6-10). If [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]] is of this family, here he is a builder, and chief of a district named “house of the vineyard”. The text does not say if this is the case.
 
 ## See also
 
-Son: [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]].
+Son: [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]].
 
 ## The same name
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · רֵכָב
 
 Several people bear this name; the number 7394 belongs to all of them.
+
+Nature : personne

@@ -11,9 +11,9 @@
 
 (*Zāvād* / זָבָד) significa «él ha dado», o bien «un don».
 
-## Mattithyāh, luego Zāvād
+## MattithYāh, luego Zāvād
 
-Entre los hombres de [[Nevo|Nəvō]] se siguen dos nombres que hablan de don: [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]], «don de Yāh», y luego Zāvād (*Esdras* 10:43). Zāvād es el tercero de los siete hombres de [[Nevo|Nəvō]] que tomaron mujeres de otros pueblos. Los otros dos Zāvād de la lista vienen de familias más numerosas, [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] y [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Este viene de un grupo pequeño: 52 hombres en la primera vuelta de [[Bavel|Bāvèl]] (*Esdras* 2:29).
+Entre los hombres de [[Nevo|Nəvō]] se siguen dos nombres que hablan de don: [[Mattityah-de-la-famille-de-Nevo|MattithYāh]], «don de Yāh», y luego Zāvād (*Esdras* 10:43). Zāvād es el tercero de los siete hombres de [[Nevo|Nəvō]] que tomaron mujeres de otros pueblos. Los otros dos Zāvād de la lista vienen de familias más numerosas, [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] y [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Este viene de un grupo pequeño: 52 hombres en la primera vuelta de [[Bavel|Bāvèl]] (*Esdras* 2:29).
 
 ## El mismo nombre
 
@@ -36,3 +36,5 @@ Otras cinco personas lo llevan.
 — · זָבָד
 
 Varias personas llevan este nombre; el número 2066 es el de todas ellas.
+
+Nature : personne

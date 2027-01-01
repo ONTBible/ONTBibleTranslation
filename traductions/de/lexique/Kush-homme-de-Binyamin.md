@@ -31,3 +31,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 3568 b · כּוּשׁ
+
+Nature : personne

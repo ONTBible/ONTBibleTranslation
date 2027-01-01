@@ -35,3 +35,5 @@ El que reina hasta allí: [[Shelomoh|Shəlomoh]]. El que la golpea: [[Menaḥem-
 ## Source
 
 8607 · תִּפְסַח
+
+Nature : lieu

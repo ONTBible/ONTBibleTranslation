@@ -27,7 +27,7 @@ Así, ==aquel a quien está prometido todo el país solo compra en él una tumba
 
 [[ʿEsaw|ʿÉsāw]], en cambio, se casa entre ellos (*Génesis* 26:34). Su madre ya no puede más: «*estoy asqueada de vivir, por causa de las hijas de Ḥéth*» (*Génesis* 27:46). El capítulo siguiente las llama «*hijas de [[Kenaʿan|Kənaʿan]]*» (*Génesis* 28:1). Para el relato, es todo uno.
 
-Volveremos a encontrar a los [[Ḥitti|Ḥittī]] hasta en el ejército de [[Dawid|Dāwid]]: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], el marido de Bath-shèvaʿ, es uno de ellos (*2 Samuel* 11:3).
+Volveremos a encontrar a los [[Ḥitti|Ḥittī]] hasta en el ejército de [[Dawid|Dāwid]]: [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], el marido de Bath-shèvaʿ, es uno de ellos (*2 Samuel* 11:3).
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Su casa: [[Kenaʿan|Kənaʿan]] su padre, [[Ḥām]] su abuelo, [[Tsidon|Tsīdon
 ## Source
 
 2845 · חֵת
+
+Nature : personne

@@ -12,7 +12,7 @@ To lay a hand on someone, to bring war to his land, to bring a charge against hi
 
 The two uses here are on the side that weighs. [[Shaʾul-de-Tarsos|Shāʾūl]] asks a question that he himself finds too human: “*Is* **ʾĔlohīm** *unjust, he who* epiferōn *the anger? I am speaking in the manner of a human*” (*Romans* 3:5).
 
-The other use is a refusal. [[Mikhaʾel|Mīkhāʾél]] is disputing with the *diabolos*, the accuser, over the body of [[Mosheh|Moshèh]]. Yet he “*did not dare* epenenkein *a judgment of insult, but he said: May the Lord rebuke you*” (*Jude* 1:9).
+The other use is a refusal. [[Mikhaʾel|MīkhāʾÉl]] is disputing with the *diabolos*, the accuser, over the body of [[Mosheh|Moshèh]]. Yet he “*did not dare* epenenkein *a judgment of insult, but he said: May the Lord rebuke you*” (*Jude* 1:9).
 
 ## How we know this
 

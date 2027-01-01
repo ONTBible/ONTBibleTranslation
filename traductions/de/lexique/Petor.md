@@ -14,7 +14,7 @@
 
 ## Weit weg, nahe am Fluss
 
-[[Balaq|Bālāq]], der König von [[Moʾav|Mōʾāv]], hat Angst vor [[Yisraʾel|Yisřāʾél]]. Er lässt [[Bilʿam|Bilʿām]] holen, „*in Pəthōř, das am Fluss liegt*“ (*Numeri* 22:5). „Der Fluss“, ohne weiteren Namen, ist gewöhnlich der Euphrat. *Deuteronomium* 23:5 (23:4) bestätigt es: Pəthōř liegt in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]], dem Land zwischen den Flüssen.
+[[Balaq|Bālāq]], der König von [[Moʾav|Mōʾāv]], hat Angst vor [[Yisraʾel|YisřāʾÉl]]. Er lässt [[Bilʿam|Bilʿām]] holen, „*in Pəthōř, das am Fluss liegt*“ (*Numeri* 22:5). „Der Fluss“, ohne weiteren Namen, ist gewöhnlich der Euphrat. *Deuteronomium* 23:5 (23:4) bestätigt es: Pəthōř liegt in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]], dem Land zwischen den Flüssen.
 
 Oft sieht man darin Pitru, eine Stadt am Ufer des Euphrat, die die Könige von [[ʾAssur|ʾAshshūř]] erwähnen. Von dort nach [[Moʾav|Mōʾāv]] sind es mehr als sechshundert Kilometer: ==drei oder vier Wochen Weg==. Die Gesandten von [[Balaq|Bālāq]] sind diesen Weg ein erstes Mal umsonst gegangen, dann ein zweites Mal, um [[Bilʿam|Bilʿām]] mitzubringen. Der Text nennt die Angst, die sie trieb: [[Moʾav|Mōʾāv]] „*fürchtete sich sehr vor dem Volk, denn es war zahlreich*“ (*Numeri* 22:3).
 
@@ -32,3 +32,5 @@ Der dort lebt: [[Bilʿam|Bilʿām]], Sohn von [[Beʿor-pere-de-Bilʿam|Bəʿōř
 ## Source
 
 6604 · פְּתוֹר
+
+Nature : lieu

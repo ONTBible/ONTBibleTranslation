@@ -14,7 +14,7 @@ De *thrix*, el pelo o el cabello, el griego saca (*trikhinos* / τρίχινος
 
 Cuando se abre el sexto sello, «*el sol se volvió negro como un saco* trikhinos, *y la luna entera se volvió como sangre*» (*Apocalipsis* 6:12). La tela da el color.
 
-En [[Zekharyah-le-naviʾ|Zəkhařyāh]], el manto de pelo es la ropa de los **nəvīʾīm**. Llega un día, dice, en que ya no se lo pondrán para engañar (*Zacarías* 13:4).
+En [[Zekharyah-le-naviʾ|ZəkhařYāh]], el manto de pelo es la ropa de los **nəvīʾīm**. Llega un día, dice, en que ya no se lo pondrán para engañar (*Zacarías* 13:4).
 
 ## Cómo lo sabemos
 

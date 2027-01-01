@@ -32,3 +32,5 @@ Die Brüder: [[Bet-Rafaʾ|Béth Řāfāʾ]] und [[Paseaḥ-fils-de-ʾEshton|Pās
 ## Source
 
 8468 · תְּחִנָּה
+
+Nature : personne

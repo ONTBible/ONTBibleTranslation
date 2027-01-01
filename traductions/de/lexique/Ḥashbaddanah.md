@@ -15,7 +15,7 @@
 
 ## Einen Vormittag lang stehen
 
-Ḥashbaddānāh ist einer der dreizehn Männer, die um [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stehen, als er dem Volk die *tōřāh* vorliest. Er ist auf der linken Seite, zwischen [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] und [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh]] (*Nehemia* 8:4).
+Ḥashbaddānāh ist einer der dreizehn Männer, die um [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] stehen, als er dem Volk die *tōřāh* vorliest. Er ist auf der linken Seite, zwischen [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] und [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh]] (*Nehemia* 8:4).
 
 Die Lesung dauert lange: „*vom Tageslicht bis zur Mitte des Tages*“ (*Nehemia* 8:3). Männer und Frauen hören zu. Die dreizehn stehen nahe beim Vorleser, auf dem Podest oder daneben. Der Text sagt nicht, was sie zu tun hatten.
 
@@ -28,3 +28,5 @@ Die Lesung dauert lange: „*vom Tageslicht bis zur Mitte des Tages*“ (*Nehemi
 ## Source
 
 2806 · חַשְׁבַּדָּנָה
+
+Nature : personne

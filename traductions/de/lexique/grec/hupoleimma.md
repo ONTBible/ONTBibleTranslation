@@ -11,7 +11,7 @@
 
 Man nimmt fast alles weg, und etwas bleibt: Das ist der (*hupoleimma* / ὑπόλειμμα), der Rest, vom Verb *hupoleipō*, „übrig lassen“.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: Auch wenn die Söhne von [[Yisraʾel|Yisřāʾél]] wie der Sand am Meer sind, „der hupoleimma *wird gerettet werden*“ (*Römer* 9:27). Im hebräischen Vers steht (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), „ein Rest“, und dieser Rest „wird zurückkehren“ (*Jesaja* 10:22). Wo das Hebräische von Rückkehr spricht, spricht das Griechische davon, gerettet zu werden.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: Auch wenn die Söhne von [[Yisraʾel|YisřāʾÉl]] wie der Sand am Meer sind, „der hupoleimma *wird gerettet werden*“ (*Römer* 9:27). Im hebräischen Vers steht (*shəʾāř* / שְׁאָר | *hupoleimma* / ὑπόλειμμα), „ein Rest“, und dieser Rest „wird zurückkehren“ (*Jesaja* 10:22). Wo das Hebräische von Rückkehr spricht, spricht das Griechische davon, gerettet zu werden.
 
 Der Satz lässt sich auf zwei Arten hören: nur ein Rest, oder: wenigstens ein Rest.
 

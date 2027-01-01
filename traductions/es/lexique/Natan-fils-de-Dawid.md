@@ -35,7 +35,7 @@ El nombre no toma terminación griega, y solo el artículo *tou*, «de», lo une
 
 Sus padres: [[Dawid|Dāwid]], su padre, y [[Bat-Shevaʿ|Bath-Shèvaʿ]], su madre.
 
-Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
+Sus hermanos y hermanas: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
 
 Su hijo: [[Mattattah-fils-de-Natan|Mattattāh]].
 
@@ -63,3 +63,5 @@ Otras cinco personas lo llevan.
 G3481 · Ναθάμ
 
 Varias personas llevan este nombre; el número 5416 es el de todas ellas.
+
+Nature : personne

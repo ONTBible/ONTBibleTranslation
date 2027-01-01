@@ -25,3 +25,5 @@ El texto no dice ni su nombre, ni si fue después a ver a un **kohén**.
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

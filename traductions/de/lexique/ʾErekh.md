@@ -35,3 +35,5 @@ Der Bereich: [[Nimřod]], der sie besitzt, mit [[Bāvèl]] und [[ʾAkkad]], in [
 ## Source
 
 751 · אֶרֶךְ
+
+Nature : lieu

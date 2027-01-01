@@ -4,7 +4,7 @@
 
 She lives in [[Tsorʿah|Tsořʿāh]]. Her husband is called [[Manoaḥ|Mānōaḥ]]. As for her, the text does not give her name. It says that she cannot have children.
 
-The **malʾākh** of **YHWH**, the one he sends, shows himself to her, and to her alone: “*You will become pregnant and you will give birth to a son*” (*Judges* 13:3). He gives her precise instructions. No wine, nothing forbidden to eat. And no razor will pass over the boy's head, for he will be set apart for **ʾĔlohīm** from the womb. He will begin to deliver [[Yisraʾel|Yisřāʾél]] from the hand of the [[Pelishtim|Pəlishtīm]].
+The **malʾākh** of **YHWH**, the one he sends, shows himself to her, and to her alone: “*You will become pregnant and you will give birth to a son*” (*Judges* 13:3). He gives her precise instructions. No wine, nothing forbidden to eat. And no razor will pass over the boy's head, for he will be set apart for **ʾĔlohīm** from the womb. He will begin to deliver [[Yisraʾel|YisřāʾÉl]] from the hand of the [[Pelishtim|Pəlishtīm]].
 
 She goes and tells everything to her husband. She states clearly what she does not know: “*I did not ask him where he was from, and he did not tell me his name*” (*Judges* 13:6). She even adds a detail that the one sent had not said: the boy will be set apart “*until the day of his death*” (*Judges* 13:7).
 
@@ -33,3 +33,5 @@ When he is grown, he wants to marry [[La-femme-de-Timnah-epouse-de-Shimshon|a wo
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

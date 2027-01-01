@@ -31,3 +31,5 @@
 ## Source
 
 5900 · עִירוּ
+
+Nature : personne

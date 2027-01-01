@@ -57,3 +57,5 @@
 ## Source
 
 8659 · תַּרְשִׁישׁ
+
+Nature : personne · lieu

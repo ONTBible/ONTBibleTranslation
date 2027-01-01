@@ -53,3 +53,5 @@ Baʿănāh（バʿア˘ナー）と[[Rekhav-fils-de-Rimmon|Řékhāv]]（レー�
 — · בַּעֲנָה
 
 この名を持つ人は何人もいます。1196番は、その全員に共通の番号です。
+
+Nature : personne

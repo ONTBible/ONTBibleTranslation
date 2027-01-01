@@ -36,3 +36,5 @@ The tribe: [[ʾEfrayim|ʾÈfřayim]].
 ## Source
 
 6868 · צְרֵדָה
+
+Nature : lieu

@@ -21,14 +21,14 @@
 
 家人：父亲 [[ʾElpaʿal|ʾÈlpaʿal]]（艾勒帕亚勒）。
 
-兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（蔼苇尔）、[[Mishʿam|Mishʿām]]（米什亚¯姆）、[[Shamed|Shāmèd]]（沙¯麦德）、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）、[[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh]]（泽瓦德雅¯°）、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]（默舒勒拉¯姆）、[[Ḥizqi|Ḥizqī]]（希兹季¯）、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]（鹤苇尔）、[[Yishmeray|Yishməřay]]（易什默喇伊）、[[Yizliʾah|Yizlīʾāh]]（易兹利¯阿¯°）和 [[Yovav-fils-d-ʾElpaʿal|Yōvāv]]（约¯瓦¯弗）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
 - [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ（榭玛鄂），站在 ʿÈzřāʾ（爱兹喇¯′）右边的人]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），Yōʾél（约¯埃勒）的儿子]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），YōʾÉl（约¯埃勒）的儿子]]
 - [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ（榭玛鄂），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
 
 ## 我们从哪里知道
@@ -43,3 +43,5 @@
 — · שֶׁמַע
 
 叫这个名字的不止一个人；编号 8087 是他们共用的。
+
+Nature : personne

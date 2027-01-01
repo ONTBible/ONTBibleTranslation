@@ -42,3 +42,5 @@ The two walkers: [[Kleopas|Kleopas]] and [[Le-compagnon-de-Kleopas|his companion
 G1695 · Ἐμμαοῦς
 
 This name comes to us only from the Greek.
+
+Nature : lieu

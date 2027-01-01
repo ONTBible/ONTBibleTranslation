@@ -18,7 +18,7 @@
 
 En el desierto, el campamento se organiza alrededor del *Mishkān*, y cada tribu tiene su lado. *Números* 2:3 empieza por el oriente: «*los que acampan delante, hacia la salida del sol* (*qédmāh mizřāḥāh*): *el estandarte del campamento de Yəhūdāh*». Cuando se levanta el campamento, ==es ella la que parte primero== (*Números* 10:14). Su jefe se llama [[Naḥshon|Naḥshōn]], hijo de [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]], y su hermana [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] es la **ʾishshāh** de [[ʾAharon|ʾAhăřon]].
 
-Es también ==la más numerosa== de las tribus en el censo del desierto: setenta y cuatro mil seiscientos hombres (*Números* 1:27). De ella es [[Kālév]], uno de los doce enviados a explorar el país (*Números* 13:6), y también [[Betsalʾel|Bətsalʾél]], el constructor del *Mishkān* (*Éxodo* 31:2).
+Es también ==la más numerosa== de las tribus en el censo del desierto: setenta y cuatro mil seiscientos hombres (*Números* 1:27). De ella es [[Kālév]], uno de los doce enviados a explorar el país (*Números* 13:6), y también [[Betsalʾel|BətsalʾÉl]], el constructor del *Mishkān* (*Éxodo* 31:2).
 
 Repartido el país, su lote es el primero que describe *Josué* al occidente del [[Yarden|Yařdén]], y el más detallado: la frontera del mediodía en el desierto de [[Tsin]], la del occidente en el gran mar, y luego las ciudades, distrito por distrito (*Josué* 15). Son las colinas del mediodía. [[Yerushalayim|Yəřūshālayim]] está en su frontera, [[Beit-Leḥem|Béth Lèḥèm]] en sus colinas, y de ella sale [[Dāwid]].
 
@@ -26,17 +26,17 @@ Repartido el país, su lote es el primero que describe *Josué* al occidente del
 
 ## El reino del mediodía
 
-Después de [[Shelomoh|Shəlomoh]], el país se parte en dos. Todo [[Yisraʾel|Yisřāʾél]] hace rey a [[Yarovʿam|Yāřovʿām]], y el texto constata: «*nadie siguió a la casa de [[Dawid|Dāwid]], sino la tribu de Yəhūdāh, sola*» (*lə-vaddō*), *1 Reyes* 12:20. El versículo siguiente cuenta a [[Binyāmin]] con ella (12:21). ==Yəhūdāh pasa a ser el nombre de la casa del mediodía==, la que guarda [[Yerushalayim|Yəřūshālayim]], frente a [[Yisřāʾél]] y a [[ʾÈfřayim]] en el septentrión.
+Después de [[Shelomoh|Shəlomoh]], el país se parte en dos. Todo [[Yisraʾel|YisřāʾÉl]] hace rey a [[Yarovʿam|Yāřovʿām]], y el texto constata: «*nadie siguió a la casa de [[Dawid|Dāwid]], sino la tribu de Yəhūdāh, sola*» (*lə-vaddō*), *1 Reyes* 12:20. El versículo siguiente cuenta a [[Binyāmin]] con ella (12:21). ==Yəhūdāh pasa a ser el nombre de la casa del mediodía==, la que guarda [[Yerushalayim|Yəřūshālayim]], frente a [[YisřāʾÉl]] y a [[ʾÈfřayim]] en el septentrión.
 
-El nombre es también el de una lengua. Cuando el ejército de [[ʾAssur|ʾAshshūř]] acampa ante los muros, los hombres del rey suplican al enviado asirio: «*habla a tus servidores en arameo, lo entendemos; no nos hables* yəhūdīth *a oídos del pueblo que está sobre la muralla*» (*2 Reyes* 18:26). No quieren que el pueblo, sobre el muro, oiga lo que vienen a decirle. Más de un siglo después de la deportación, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] se indigna de que unos niños ya no sepan hablar *yəhūdīth* (*Nehemías* 13:24).
+El nombre es también el de una lengua. Cuando el ejército de [[ʾAssur|ʾAshshūř]] acampa ante los muros, los hombres del rey suplican al enviado asirio: «*habla a tus servidores en arameo, lo entendemos; no nos hables* yəhūdīth *a oídos del pueblo que está sobre la muralla*» (*2 Reyes* 18:26). No quieren que el pueblo, sobre el muro, oiga lo que vienen a decirle. Más de un siglo después de la deportación, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] se indigna de que unos niños ya no sepan hablar *yəhūdīth* (*Nehemías* 13:24).
 
-Los reyes de [[ʾAssur|ʾAshshūř]] conocen este nombre. Al contar su campaña de 701, Senaquerib llama al rey [[Ḥizqiyyāhū]] «*Ezequías, el* Iaudai», el hombre de Yəhūdāh, y se jacta de haberle tomado cuarenta y seis ciudades fuertes.
+Los reyes de [[ʾAssur|ʾAshshūř]] conocen este nombre. Al contar su campaña de 701, Senaquerib llama al rey [[ḤizqiYYāhū]] «*Ezequías, el* Iaudai», el hombre de Yəhūdāh, y se jacta de haberle tomado cuarenta y seis ciudades fuertes.
 
 El reino cae después bajo [[Bāvèl]]. La casa de **YHWH** arde, y el texto dice el final en una línea: «*y Yəhūdāh partió al exilio de sobre su* **ʾădāmāh**» (*2 Reyes* 25:21).
 
 ## El nombre de todo un pueblo
 
-A la vuelta, el país ya no es un reino: es una provincia del imperio persa. El arameo de *Esdras* lo escribe *Yəhūd* (יְהוּד) — «*fuimos a la provincia de Yəhūd*» (*Esdras* 5:8). Y en [[Bāvèl]], presentan a [[Dāniyyéʾl]] al rey como «*un hombre de entre los hijos del exilio de Yəhūd*» (*Daniel* 2:25).
+A la vuelta, el país ya no es un reino: es una provincia del imperio persa. El arameo de *Esdras* lo escribe *Yəhūd* (יְהוּד) — «*fuimos a la provincia de Yəhūd*» (*Esdras* 5:8). Y en [[Bāvèl]], presentan a [[DāniyyÉʾl]] al rey como «*un hombre de entre los hijos del exilio de Yəhūd*» (*Daniel* 2:25).
 
 Luego el nombre se extiende a todos. *Ester* 2:5 presenta a [[Mordekhai|Mořdŏkhay]] como «*un* **ʾīsh** yəhūdī» — y el mismo versículo lo dice ==de la tribu de [[Binyāmin]]==. El nombre de una tribu ha llegado a ser el de todos: de *yəhūdī* viene nuestro «judío».
 
@@ -54,9 +54,9 @@ En las tres, las dos *h* de *Yəhūdāh* han desaparecido: el griego no las escr
 
 El hombre cuyo nombre lleva la tribu: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, hijo de Yaʿăqov]]. El mismo **shém**, llevado por otros: [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, hermano de Yéshūaʿ]], [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]].
 
-Sus ciudades: [[Yerushalayim|Yəřūshālayim]], [[Beit-Leḥem|Béth Lèḥèm]]. Los que salen de ella: [[Dāwid]], [[Kālév]], [[Betsalʾel|Bətsalʾél]].
+Sus ciudades: [[Yerushalayim|Yəřūshālayim]], [[Beit-Leḥem|Béth Lèḥèm]]. Los que salen de ella: [[Dāwid]], [[Kālév]], [[Betsalʾel|BətsalʾÉl]].
 
-Sus vecinos: [[Binyāmin]], que se queda con ella; [[Yisřāʾél]] y [[ʾÈfřayim]], el reino de enfrente. Quien la toma: [[Bāvèl]].
+Sus vecinos: [[Binyāmin]], que se queda con ella; [[YisřāʾÉl]] y [[ʾÈfřayim]], el reino de enfrente. Quien la toma: [[Bāvèl]].
 
 ## Cómo lo sabemos
 
@@ -73,3 +73,5 @@ G2449 · Ἰουδαία
 G2455 · Ἰούδας
 
 Este número vale también para el hombre, el hijo de Yaʿăqov. El arameo de *Daniel* y de *Esdras* escribe el país יְהוּד, *Yəhūd*, con su propio número, 3061.
+
+Nature : personne · peuple · lieu

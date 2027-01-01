@@ -36,3 +36,5 @@ Der Sohn: [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 — · הַכְּנַעֲנִית
 
 Die Nummer 3669 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

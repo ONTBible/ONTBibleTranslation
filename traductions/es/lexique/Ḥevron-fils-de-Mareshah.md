@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · חֶבְרוֹן
 
 Varias personas llevan este nombre; el número 2275 es el de todas ellas.
+
+Nature : personne

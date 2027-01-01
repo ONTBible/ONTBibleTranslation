@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · יָבִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 2985 gehört ihnen allen.
+
+Nature : personne

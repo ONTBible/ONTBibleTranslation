@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · מְפִבֹשֶׁת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4648 gehört ihnen allen.
+
+Nature : personne

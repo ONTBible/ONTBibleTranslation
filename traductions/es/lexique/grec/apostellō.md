@@ -20,11 +20,11 @@ La frontera no siempre es nítida. «*Como el Padre me* apestalken, *también yo
 
 La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar 476 usos. En 454, el hebreo tiene (*shālaḥ* / שָׁלַח | *apostellō* / ἀποστέλλω), «enviar». Son más de nueve de cada diez.
 
-El verbo hebreo dice también ==dejar ir==. En la sinagoga de [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee a [[Yeshaʿyahu|Yəshaʿyāhū]], y el verbo griego aparece dos veces en la misma frase: «*me* apestalken *a proclamar a los cautivos la puesta en libertad* […], *a* aposteilai *libres a los que están quebrantados*» (*Lucas* 4:18). La primera vez, lo envían a él. La segunda, él hace salir libres a otros. En el lugar del primer verbo, *Isaías* 61:1 tiene, en efecto, *shālaḥ*. La segunda frase recuerda a *Isaías* 58:6, donde el hebreo tiene otra vez *shālaḥ*, para dejar ir libres a unos oprimidos.
+El verbo hebreo dice también ==dejar ir==. En la sinagoga de [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee a [[Yeshaʿyahu|YəshaʿYāhū]], y el verbo griego aparece dos veces en la misma frase: «*me* apestalken *a proclamar a los cautivos la puesta en libertad* […], *a* aposteilai *libres a los que están quebrantados*» (*Lucas* 4:18). La primera vez, lo envían a él. La segunda, él hace salir libres a otros. En el lugar del primer verbo, *Isaías* 61:1 tiene, en efecto, *shālaḥ*. La segunda frase recuerda a *Isaías* 58:6, donde el hebreo tiene otra vez *shālaḥ*, para dejar ir libres a unos oprimidos.
 
 ### Los enviados
 
-Un **malʾākh** se presenta así a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: «*Yo soy* [[Gavriʾel|Gavřīʾél]], *el que está de pie delante de* **ʾĔlohīm**, *y fui* apestalēn *para hablarte*» (*Lucas* 1:19). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] es «*un hombre* apestalmenos *de parte de* **ʾĔlohīm**» (*Juan* 1:6).
+Un **malʾākh** se presenta así a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: «*Yo soy* [[Gavriʾel|GavřīʾÉl]], *el que está de pie delante de* **ʾĔlohīm**, *y fui* apestalēn *para hablarte*» (*Lucas* 1:19). [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] es «*un hombre* apestalmenos *de parte de* **ʾĔlohīm**» (*Juan* 1:6).
 
 De este verbo viene *apostolos*, el **shālīaḥ**, aquel a quien se envía. [[Shaʾul-de-Tarsos|Shāʾūl]] mide su tarea por su envío: «*el Ungido no me* apesteilen *a sumergir, sino a anunciar la buena noticia*» (*1 Corintios* 1:17). Y pregunta: «¿*cómo proclamarán, si no son* apostalōsin?» (*Romanos* 10:15).
 

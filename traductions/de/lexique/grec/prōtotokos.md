@@ -15,7 +15,7 @@ Ein Sohn eröffnet die Reihe: Der (*prōtotokos* / πρωτότοκος) ist der
 
 ### Der Erstgeborene, ein Rang
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es fast immer für (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος), an 95 von 106 verglichenen Stellen. Nun kann ==der *bəkhoř* auch ein Rang sein, den man bekommt==. **YHWH** sagt von einem ganzen Volk: „*Mein Sohn, mein* bəkhoř, *das ist* [[Yisraʾel|Yisřāʾél]]“ (*Exodus* 4:22). Und von [[Dawid|Dāwid]]: „*Ich werde ihn zum* bəkhoř *machen*“ (*Psalmen* 89:28).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt es fast immer für (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος), an 95 von 106 verglichenen Stellen. Nun kann ==der *bəkhoř* auch ein Rang sein, den man bekommt==. **YHWH** sagt von einem ganzen Volk: „*Mein Sohn, mein* bəkhoř, *das ist* [[Yisraʾel|YisřāʾÉl]]“ (*Exodus* 4:22). Und von [[Dawid|Dāwid]]: „*Ich werde ihn zum* bəkhoř *machen*“ (*Psalmen* 89:28).
 
 So sprechen die Briefe vom Gesalbten: „prōtotokos *unter vielen Brüdern*“ (*Römer* 8:29), „prōtotokos *der ganzen Schöpfung*“ (*Kolosser* 1:15). Dieser letzte Satz kann bedeuten, dass er vor ihr da ist, oder dass er ihr gegenüber den Rang des Erstgeborenen hat.
 

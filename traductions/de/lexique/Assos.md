@@ -37,3 +37,5 @@ Die Station davor: [[Troas|Trōas]]. Die danach: [[Mitulene|Mitulēnē]]. Das La
 ## Source
 
 G789 · Ἆσσος
+
+Nature : lieu

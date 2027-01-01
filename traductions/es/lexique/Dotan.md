@@ -13,7 +13,7 @@
 
 ## El lugar
 
-Una ciudad del septentrión, a una veintena de kilómetros más allá de [[Shekhem|Shəkhèm]], cerca de uno de los pasos que atraviesan las alturas del [[Kařmèl]]. En el siglo IV, Eusebio la sitúa todavía a doce millas al septentrión de Samaria. Se la reconoce en Tell Dothan, donde unas excavaciones han sacado a la luz grandes murallas mucho más antiguas que los reyes de [[Yisřāʾél]].
+Una ciudad del septentrión, a una veintena de kilómetros más allá de [[Shekhem|Shəkhèm]], cerca de uno de los pasos que atraviesan las alturas del [[Kařmèl]]. En el siglo IV, Eusebio la sitúa todavía a doce millas al septentrión de Samaria. Se la reconoce en Tell Dothan, donde unas excavaciones han sacado a la luz grandes murallas mucho más antiguas que los reyes de [[YisřāʾÉl]].
 
 ==Las caravanas pasan por allí== — y es eso lo que decide la primera escena.
 
@@ -49,3 +49,5 @@ Dotaynah
 ## Source
 
 1886 · דֹּתָן
+
+Nature : lieu

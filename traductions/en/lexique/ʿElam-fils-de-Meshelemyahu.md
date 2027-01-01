@@ -1,4 +1,4 @@
-# ʿÉlām, son of Məshèlèmyāhū
+# ʿÉlām, son of MəshèlèmYāhū
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## A gatekeeper, not a foreigner
 
-In spite of his name, this man is not from the land of ʿÉlām. He is from [[Lewi|Léwī]], in the family of [[Qoraḥ|Qořaḥ]], which guards the gates of the sanctuary. His father [[Meshelemyahu|Məshèlèmyāhū]] has seven sons, and he is the fifth (*1 Chronicles* 26:3). The text gives the rank of each one, the way men are lined up before they are given a post. It does not say why he was given the name of a distant land.
+In spite of his name, this man is not from the land of ʿÉlām. He is from [[Lewi|Léwī]], in the family of [[Qoraḥ|Qořaḥ]], which guards the gates of the sanctuary. His father [[Meshelemyahu|MəshèlèmYāhū]] has seven sons, and he is the fifth (*1 Chronicles* 26:3). The text gives the rank of each one, the way men are lined up before they are given a post. It does not say why he was given the name of a distant land.
 
 ## See also
 
-House: [[Meshelemyahu|Məshèlèmyāhū]], the father.
+House: [[Meshelemyahu|MəshèlèmYāhū]], the father.
 
-Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Brothers: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## The same name
 
@@ -27,7 +27,7 @@ Five other people bear it.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancestor of a family of the first return]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under Nəḥèmyāh]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under NəḥèmYāh]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, son of Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, present at the celebration of the wall]]
 
@@ -43,3 +43,5 @@ Five other people bear it.
 — · עֵילָם
 
 Several people bear this name; the number 5867 belongs to all of them.
+
+Nature : personne

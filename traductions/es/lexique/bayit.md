@@ -42,7 +42,7 @@ Y más adelante: «***YHWH** te anuncia que es **YHWH** quien te hará una casa*
 
 De una frase a la otra, la palabra se ha movido. [[Dawid|Dāwid]] pensaba en cedro y en piedras. **YHWH** habla ==de hijos, y de los hijos de esos hijos==. Después, el hijo construirá la casa de piedra (7:13).
 
-«Casa de [[Dawid|Dāwid]]» quedó como nombre de esa familia, igual que en español se dice «la casa de Borbón». Y no se lee solo en la Biblia. En una piedra que un rey arameo hizo grabar en el siglo IX antes de nuestra era, hallada en [[Dan|Dān]], un vencedor se jacta de haber derrotado a un rey de [[Yisraʾel|Yisřāʾél]] y a un rey de *byt dwd*. ==También para sus enemigos era una casa.==
+«Casa de [[Dawid|Dāwid]]» quedó como nombre de esa familia, igual que en español se dice «la casa de Borbón». Y no se lee solo en la Biblia. En una piedra que un rey arameo hizo grabar en el siglo IX antes de nuestra era, hallada en [[Dan|Dān]], un vencedor se jacta de haber derrotado a un rey de [[Yisraʾel|YisřāʾÉl]] y a un rey de *byt dwd*. ==También para sus enemigos era una casa.==
 
 ## La casa de alguien
 
@@ -65,7 +65,8 @@ Y un salmo vio a alguien más instalarse allí, bajo el techo de la gran casa, c
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
+kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

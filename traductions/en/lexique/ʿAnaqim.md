@@ -26,7 +26,7 @@ On the eve of entering, [[Moshèh]] takes up their name again, and the proverb t
 
 [[Kālév]] is eighty-five years old when he asks for the mountain of [[Ḥèvřōn]]. “*The ʿĂnāqīm are there, with great fortified cities; perhaps* **YHWH** *will be with me, and I will drive them out*” (*Joshua* 14:12). He obtains it.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] cuts off the ʿĂnāqīm from the mountains — from [[Ḥèvřōn]], from [[Devir-ville-de-Yehudah|Dəvīř]], from [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], from all the mountains of [[Yehudah|Yəhūdāh]] and of [[Yisřāʾél]]. The text draws up the count of what is left: ==some remained only in [[ʿAzzāh]], in [[Gat|Gath]] and in [[ʾAshdōd]]==, three cities that the [[Pelishtim|Pəlishtīm]] will hold (*Joshua* 11:21-22). It is from [[Gat|Gath]] that another man beyond all measure will later come, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] cuts off the ʿĂnāqīm from the mountains — from [[Ḥèvřōn]], from [[Devir-ville-de-Yehudah|Dəvīř]], from [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], from all the mountains of [[Yehudah|Yəhūdāh]] and of [[YisřāʾÉl]]. The text draws up the count of what is left: ==some remained only in [[ʿAzzāh]], in [[Gat|Gath]] and in [[ʾAshdōd]]==, three cities that the [[Pelishtim|Pəlishtīm]] will hold (*Joshua* 11:21-22). It is from [[Gat|Gath]] that another man beyond all measure will later come, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
 
 ## See also
 
@@ -43,3 +43,5 @@ Their ancestor: [[ʿĂnāq]]. Those they are compared with: [[ʾÉmīm]], [[Zamz
 6062 · עֲנָקִים
 
 The name of the people (6062) is counted separately from that of its ancestor, [[ʿĂnāq]] (6061).
+
+Nature : peuple

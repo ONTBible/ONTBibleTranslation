@@ -19,7 +19,7 @@ The *Bəřīth Ḥădāshāh* ==never uses it alone==: in the sixteen places whe
 
 The Septuagint most often uses *teras* for *mōféth*, and almost always *sēmeion* for *ʾōth*, the sign. So the Greek pair stands for a Hebrew pair: “*I will multiply my* ʾothōth *and my* mōfəthīm *in the land of* [[Mitsrayim|Mitsřayim]]” (*wə-hiřbéthī ʾèth ʾothothay wə-ʾèth mōfəthay bə-ʾèřèts Mitsřāyim* / וְהִרְבֵּיתִי אֶת אֹתֹתַי וְאֶת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם), *Exodus* 7:3.
 
-But there is not always something wondrous about a *mōféth* (מוֹפֵת). [[Yeshaʿyahu|Yəshaʿyāhū]] walks naked and barefoot for three years, “*a sign and* mōféth *over Mitsřayim and over Kūsh*” (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Isaiah* 20:3. [[Yeḥezqeʾl|Yəḥèzqéʾl]] packs his belongings like an exile, and says: “*I am your* mōféth*; as I have done, so it will be done to them*” (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ezekiel* 12:11. ==A man can be a *mōféth*: he shows ahead of time what is going to happen.==
+But there is not always something wondrous about a *mōféth* (מוֹפֵת). [[Yeshaʿyahu|YəshaʿYāhū]] walks naked and barefoot for three years, “*a sign and* mōféth *over Mitsřayim and over Kūsh*” (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Isaiah* 20:3. [[Yeḥezqeʾl|YəḥèzqÉʾl]] packs his belongings like an exile, and says: “*I am your* mōféth*; as I have done, so it will be done to them*” (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ezekiel* 12:11. ==A man can be a *mōféth*: he shows ahead of time what is going to happen.==
 
 ### A wonder is not enough
 

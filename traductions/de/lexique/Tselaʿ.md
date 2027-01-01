@@ -13,7 +13,7 @@
 
 ## Ein Familiengrab
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], der erste **mèlèkh**, der erste König von [[Yisraʾel|Yisřāʾél]], ist mit seinem Sohn [[Yehonatan|Yəhōnāthān]] in der Schlacht gefallen. Ihre Gebeine wurden weit weg von zu Hause begraben, auf der anderen Seite des [[Yarden|Yařdén]], in [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
+[[Shaʾul-fils-de-Qish|Shāʾūl]], der erste **mèlèkh**, der erste König von [[Yisraʾel|YisřāʾÉl]], ist mit seinem Sohn [[Yehonatan|Yəhōnāthān]] in der Schlacht gefallen. Ihre Gebeine wurden weit weg von zu Hause begraben, auf der anderen Seite des [[Yarden|Yařdén]], in [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 
 [[Dawid|Dāwid]] geht sie holen. Man begräbt sie „*im Land [[Binyamin|Binyāmin]], in Tsélāʿ, im Grab von [[Qish|Qīsh]], seinem Vater*“ (*2. Samuel* 21:14). So kehrt der König zu den Seinen heim.
 
@@ -33,3 +33,5 @@ Wo ihre Gebeine waren: [[Yavesh-Gilʿad|Yāvésh Gilʿād]].
 ## Source
 
 6762 · צֵלַע
+
+Nature : lieu

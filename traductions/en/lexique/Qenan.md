@@ -18,8 +18,8 @@
 - [[Qayin]] and Qénān;
 - [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] and [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]];
 - [[ʿĪřād]] and [[Yèřèd]];
-- [[Meḥouyaʾel|Məḥūyāʾél]] and [[Mahălalʾél]];
-- [[Metoushaʾel|Məthūshāʾél]] and [[Metoushelaḥ|Məthūshèlaḥ]];
+- [[Meḥouyaʾel|MəḥūyāʾÉl]] and [[MahălalʾÉl]];
+- [[Metoushaʾel|MəthūshāʾÉl]] and [[Metoushelaḥ|Məthūshèlaḥ]];
 - [[Lamekh-fils-de-Metoushael|Lèmèkh]] and [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]].
 
 Why? Many researchers think that a single ancient list circulated in two forms, and that *Genesis* kept both. It is possible. The text itself does not explain.
@@ -30,7 +30,7 @@ Yet they come from the same man (*Genesis* 4:1 and 4:25), and an ancient teacher
 
 ## What we know about him
 
-> “*Qénān lived seventy years, and he fathered [[Mahălalʾél]].*” (*Genesis* 5:12)
+> “*Qénān lived seventy years, and he fathered [[MahălalʾÉl]].*” (*Genesis* 5:12)
 
 He dies at nine hundred and ten years old. No word, no action. He is a link, and without him the chain breaks.
 
@@ -44,7 +44,7 @@ He dies at nine hundred and ten years old. No word, no action. He is a link, and
 
 ## See also
 
-Line: [[ʾĔnōsh]], the father; [[Mahălalʾél]], the son.
+Line: [[ʾĔnōsh]], the father; [[MahălalʾÉl]], the son.
 
 The similar name: [[Qayin]].
 
@@ -68,3 +68,5 @@ One other person bears it.
 G2536 · Καϊνάμ
 
 Several people bear this name; the number 7018 belongs to all of them.
+
+Nature : personne

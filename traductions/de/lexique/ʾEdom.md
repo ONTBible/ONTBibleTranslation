@@ -21,9 +21,9 @@ Der Name ist alt. Ein Papyrus aus [[Mitsrayim|Mitsřayim]], vom Ende des 13. Jah
 
 ## Was das Korpus daraus macht
 
-==Ein Bruder, der vor dem anderen Könige hat.== *Genesis* 36 gibt die Liste der Könige, die in ʾĔdōm geherrscht haben, „*bevor irgendein König über die Söhne von [[Yisřāʾél]] herrschte*“ (36:31). Das Buch verflucht sie nicht: Es zählt sie.
+==Ein Bruder, der vor dem anderen Könige hat.== *Genesis* 36 gibt die Liste der Könige, die in ʾĔdōm geherrscht haben, „*bevor irgendein König über die Söhne von [[YisřāʾÉl]] herrschte*“ (36:31). Das Buch verflucht sie nicht: Es zählt sie.
 
-==Die verweigerte Straße.== In der Wüste schickt [[Moshèh]] Boten (*malʾākhīm*) von [[Qādésh]] zum König von ʾĔdōm: „*So spricht dein Bruder [[Yisřāʾél]]*“ (*Numeri* 20:14). Er bittet nur darum, auf der Straße des Königs durchziehen zu dürfen, ohne die Brunnen anzurühren. ʾĔdōm lehnt ab und zieht ihm bewaffnet entgegen; [[Yisřāʾél]] macht den Umweg.
+==Die verweigerte Straße.== In der Wüste schickt [[Moshèh]] Boten (*malʾākhīm*) von [[Qādésh]] zum König von ʾĔdōm: „*So spricht dein Bruder [[YisřāʾÉl]]*“ (*Numeri* 20:14). Er bittet nur darum, auf der Straße des Königs durchziehen zu dürfen, ohne die Brunnen anzurühren. ʾĔdōm lehnt ab und zieht ihm bewaffnet entgegen; [[YisřāʾÉl]] macht den Umweg.
 
 ==Das Gesetz bewahrt die Bindung.== „*Du sollst den ʾĂdomī nicht verabscheuen, denn er ist dein Bruder*“ (*Deuteronomium* 23:8 (23:7)).
 
@@ -47,7 +47,7 @@ Der Mann, dessen Namen es trägt: [[ʿÉsāw]].
 
 Sein Gebirge: [[Séʿīř]]. Seine Häuser: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und [[ʿĂmāléq]].
 
-Der Bruder gegenüber: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]].
+Der Bruder gegenüber: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[YisřāʾÉl]].
 
 ## Woher wir das wissen
 
@@ -61,3 +61,5 @@ Der Bruder gegenüber: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yisřāʾél]
 
 123 · אֱדוֹם
 G2401 · Ἰδουμαία
+
+Nature : personne · peuple · lieu

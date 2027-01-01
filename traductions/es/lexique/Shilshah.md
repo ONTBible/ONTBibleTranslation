@@ -30,3 +30,5 @@ Sus hermanos: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shū�
 ## Source
 
 8030 · שִׁלְשָׁה
+
+Nature : personne

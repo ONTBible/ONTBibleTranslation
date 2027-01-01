@@ -12,7 +12,7 @@ Jemand sieht, wie ein anderer bekommt, was er für das Seine hielt, und es brenn
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt das Verb aus dem Lied von [[Mosheh|Moshèh]]: „*Ich werde euch* parazēlōsō *durch etwas, das kein* **gōy** *ist*“ (*Römer* 10:19). Im Hebräischen steht dort *qānāʾ*, eifersüchtig sein (*Deuteronomium* 32:21). Das Lied zahlt mit gleicher Münze heim: Sie haben mich eifersüchtig gemacht mit etwas, das kein Gott ist, ich werde sie eifersüchtig machen mit etwas, das kein Volk ist.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] legt dann eine Hoffnung hinein. Die Befreiung ist zu den **gōyim** gekommen, „*um sie zu* parazēlōsai“ (*Römer* 11:11), sie, das heißt [[Yisraʾel|Yisřāʾél]]. Er möchte die von seinem **bāsāř** eifersüchtig machen „*und einige von ihnen retten*“ (*Römer* 11:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] legt dann eine Hoffnung hinein. Die Befreiung ist zu den **gōyim** gekommen, „*um sie zu* parazēlōsai“ (*Römer* 11:11), sie, das heißt [[Yisraʾel|YisřāʾÉl]]. Er möchte die von seinem **bāsāř** eifersüchtig machen „*und einige von ihnen retten*“ (*Römer* 11:14).
 
 Das Verb kann auch höher zielen. Die, die an zwei Tischen essen, fragt er: „*Oder* parazēloumen *wir den Herrn? Sind wir stärker als er?*“ (*1. Korinther* 10:22).
 

@@ -32,3 +32,5 @@ Dāřaʿ（ダーラʿァ）は、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラ
 ## Source
 
 1873 · דָּרַע
+
+Nature : personne

@@ -15,3 +15,5 @@ Sie taucht Jahre später wieder auf, in einem Brief von [[Shaʾul-de-Tarsos|Shā
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

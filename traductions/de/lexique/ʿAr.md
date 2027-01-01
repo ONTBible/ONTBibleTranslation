@@ -13,7 +13,7 @@
 
 ## Ein Land, das man nicht anrührt
 
-ʿĀř liegt in [[Moʾav|Mōʾāv]], östlich des Toten Meers, nahe am Wildbach [[ʾArnon|ʾAřnōn]]. Als [[Yisraʾel|Yisřāʾél]] am Ende der Wüstenzeit näher kommt, sagt **YHWH** zu [[Mosheh|Moshèh]], er soll nicht angreifen. Dieses Land hat schon einen Herrn: „*Den Söhnen von [[Lot|Lōt]] habe ich ʿĀř gegeben*“ (*Deuteronomium* 2:9). Das Volk zieht vorbei, ohne zu kämpfen.
+ʿĀř liegt in [[Moʾav|Mōʾāv]], östlich des Toten Meers, nahe am Wildbach [[ʾArnon|ʾAřnōn]]. Als [[Yisraʾel|YisřāʾÉl]] am Ende der Wüstenzeit näher kommt, sagt **YHWH** zu [[Mosheh|Moshèh]], er soll nicht angreifen. Dieses Land hat schon einen Herrn: „*Den Söhnen von [[Lot|Lōt]] habe ich ʿĀř gegeben*“ (*Deuteronomium* 2:9). Das Volk zieht vorbei, ohne zu kämpfen.
 
 ## Was die Lieder sagen
 
@@ -39,3 +39,5 @@ Das Land: [[Moʾav|Mōʾāv]]. Sein Vorfahr: [[Lot|Lōt]]. Der Wildbach: der [[�
 ## Source
 
 6144 · עָר
+
+Nature : lieu

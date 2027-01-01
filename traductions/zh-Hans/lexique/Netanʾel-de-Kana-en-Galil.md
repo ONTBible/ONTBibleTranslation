@@ -1,4 +1,4 @@
-# Gālīl（加¯利¯勒）的 Kana（卡纳）的 Nəthanʾél（讷撒恩埃勒）
+# Gālīl（加¯利¯勒）的 Kana（卡纳）的 NəthanʾÉl（讷撒恩埃勒）
 
 ## 读音
 
@@ -11,23 +11,23 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ）（讷撒恩埃勒）。这是一个希伯来名字，希腊文跟得很紧：“**ʾÉl**（埃勒）给了”。**ʾÉl**（埃勒）是上帝的一个名字。
+（*NəthanʾÉl* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ）（讷撒恩埃勒）。这是一个希伯来名字，希腊文跟得很紧：“**ʾÉl**（埃勒）给了”。**ʾÉl**（埃勒）是上帝的一个名字。
 
 ## “Nātsəřath（纳¯策喇思）来的？”
 
-[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）刚刚遇见了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。他跑去告诉 Nəthanʾél（讷撒恩埃勒）：[[Mosheh|Moshèh]]（摩榭°）和 **nəvīʾīm**（讷维¯以¯姆），就是那些传 **YHWH** 的话的人，他们所说的那一位，我们找到了。他来自 [[Natsrat|Nātsəřath]]（纳¯策喇思）。
+[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）刚刚遇见了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。他跑去告诉 NəthanʾÉl（讷撒恩埃勒）：[[Mosheh|Moshèh]]（摩榭°）和 **nəvīʾīm**（讷维¯以¯姆），就是那些传 **YHWH** 的话的人，他们所说的那一位，我们找到了。他来自 [[Natsrat|Nātsəřath]]（纳¯策喇思）。
 
-Nəthanʾél（讷撒恩埃勒）不大相信：“[[Natsrat|Nātsəřath]]（纳¯策喇思）*能出什么好东西吗？*”（*约翰福音* 1:46）他自己是 Kana（卡纳）人，那也是 [[Galil|Gālīl]]（加¯利¯勒）的一个村子（*约翰福音* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）没有争辩：“*你来看*”。
+NəthanʾÉl（讷撒恩埃勒）不大相信：“[[Natsrat|Nātsəřath]]（纳¯策喇思）*能出什么好东西吗？*”（*约翰福音* 1:46）他自己是 Kana（卡纳）人，那也是 [[Galil|Gālīl]]（加¯利¯勒）的一个村子（*约翰福音* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）没有争辩：“*你来看*”。
 
 ## 在无花果树下
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）看见他走过来，就说：“*看，这真是一个 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）人，他心里没有诡诈*”（*约翰福音* 1:47）。Nəthanʾél（讷撒恩埃勒）很惊讶：你怎么认识我？“[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）*叫你以前，你在无花果树下的时候，我就看见你了*”（*约翰福音* 1:48）。
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）看见他走过来，就说：“*看，这真是一个 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）人，他心里没有诡诈*”（*约翰福音* 1:47）。NəthanʾÉl（讷撒恩埃勒）很惊讶：你怎么认识我？“[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）*叫你以前，你在无花果树下的时候，我就看见你了*”（*约翰福音* 1:48）。
 
-在那棵无花果树下发生过什么，我们不知道。但对 Nəthanʾél（讷撒恩埃勒）来说，这几句话就够了：“*Rabbi，你是上帝的儿子，你是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh***（麦列赫）”，也就是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王（*约翰福音* 1:49）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）许诺他，他还会看见更大的事。
+在那棵无花果树下发生过什么，我们不知道。但对 NəthanʾÉl（讷撒恩埃勒）来说，这几句话就够了：“*Rabbi，你是上帝的儿子，你是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh***（麦列赫）”，也就是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王（*约翰福音* 1:49）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）许诺他，他还会看见更大的事。
 
 ## 在湖边
 
-在书的末尾，他又出现了。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）死了，后来又活着向人显现。Nəthanʾél（讷撒恩埃勒）和 [[Kefaʾ|Kéfāʾ]]（凯法¯′）、[[Toma|Toma]]（托玛）还有另外四个人打了一夜的鱼。他们什么也没有打着。到了早晨，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）在岸上等着他们（*约翰福音* 21:2-4）。
+在书的末尾，他又出现了。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）死了，后来又活着向人显现。NəthanʾÉl（讷撒恩埃勒）和 [[Kefaʾ|Kéfāʾ]]（凯法¯′）、[[Toma|Toma]]（托玛）还有另外四个人打了一夜的鱼。他们什么也没有打着。到了早晨，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）在岸上等着他们（*约翰福音* 21:2-4）。
 
 十二人的各份名单里都没有他的名字。只有 *约翰福音* 说到他。
 
@@ -43,16 +43,16 @@ Nəthanʾél（讷撒恩埃勒）不大相信：“[[Natsrat|Nātsəřath]]（�
 
 另有十个人也叫这个名字。
 
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 Yədaʿyāh（耶达鄂雅¯°）家族的 Nəthanʾél（讷撒恩埃勒）]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél（讷撒恩埃勒），Yishay（易沙伊）的儿子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（讷撒恩埃勒），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（讷撒恩埃勒），城墙庆典上的乐手]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（讷撒恩埃勒），文士 Shəmaʿyāh（舍玛鄂雅¯°）的父亲]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 YədaʿYāh（耶达鄂雅¯°）家族的 NəthanʾÉl（讷撒恩埃勒）]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（讷撒恩埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的首领]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl（讷撒恩埃勒），Yishay（易沙伊）的儿子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl（讷撒恩埃勒），ʿOvéd ʾĔdōm（俄韦德·艾˘多¯姆）的儿子]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl（讷撒恩埃勒），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl（讷撒恩埃勒），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（讷撒恩埃勒），吹号的 kohén（科亥恩）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（讷撒恩埃勒），城墙庆典上的乐手]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（讷撒恩埃勒），文士 ShəmaʿYāh（舍玛鄂雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -66,3 +66,5 @@ Nəthanʾél（讷撒恩埃勒）不大相信：“[[Natsrat|Nātsəřath]]（�
 G3482 · Ναθαναήλ
 
 这里给出的希伯来文，是它背后的那个名字。
+
+Nature : personne

@@ -19,29 +19,29 @@ The name is also borne by a descendant of [[Shaʾul-fils-de-Qish|Shāʾūl]], in
 
 He becomes king at twenty and reigns sixteen years in [[Yerushalayim|Yəřūshālayim]]; ==he did not do what is right in the eyes of **YHWH**, as [[Dāwid]] his father had done== (*2 Kings* 16:2).
 
-Two kings from the north march against him: [[Retsin-roi-d-ʾAram|Řətsīn]] of [[ʾĂřām]], and [[Peqaḥ|Pèqaḥ]] son of [[Remalyahu|Řəmalyāhū]], king of [[Yisřāʾél]]. When the news arrives, ==his **lévāv** and the **lévāv** of his people tremble as the trees of the forest tremble before the **řūaḥ**== (*Isaiah* 7:2).
+Two kings from the north march against him: [[Retsin-roi-d-ʾAram|Řətsīn]] of [[ʾĂřām]], and [[Peqaḥ|Pèqaḥ]] son of [[Remalyahu|ŘəmalYāhū]], king of [[YisřāʾÉl]]. When the news arrives, ==his **lévāv** and the **lévāv** of his people tremble as the trees of the forest tremble before the **řūaḥ**== (*Isaiah* 7:2).
 
 ### At the end of the channel
 
-**YHWH** sends [[Yeshaʿyahu|Yəshaʿyāhū]] to meet him, with his son [[Sheʾar-Yashuv|Shəʾāř-Yāshūv]] — ==a remnant will return==: the child is himself a message. They are to find him ==at the end of the channel of the upper pool, on the road of the fuller's field== (7:3). The **nāvīʾ** asks nothing heroic of him: be careful, stay calm, do not be afraid. These two kings are only ==two stubs of smoking firebrands== (7:4).
+**YHWH** sends [[Yeshaʿyahu|YəshaʿYāhū]] to meet him, with his son [[Sheʾar-Yashuv|Shəʾāř-Yāshūv]] — ==a remnant will return==: the child is himself a message. They are to find him ==at the end of the channel of the upper pool, on the road of the fuller's field== (7:3). The **nāvīʾ** asks nothing heroic of him: be careful, stay calm, do not be afraid. These two kings are only ==two stubs of smoking firebrands== (7:4).
 
 Then a sentence that English cannot render in one piece: *ʾim loʾ taʾămīnū kī loʾ téʾāménū* — ==if you do not lean, you will not be supported== (7:9). Both verbs are from the root of **ʾĕmūnāh**: what holds when you put your weight on it.
 
 ### The sign refused
 
-**YHWH** offers him a sign, as deep or as high as he wishes. ʾĀḥāz refuses, and his answer sounds pious: ==I will not ask, I will not put **YHWH** to the test== (7:12). [[Yeshaʿyahu|Yəshaʿyāhū]] answers the house of [[Dawid|Dāwid]]: ==is it too little for you to weary men, that you also weary my **ʾĔlohīm**?== (7:13). And the sign is given all the same: a child whose name will be [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]] — ==with us **ʾÉl**== (7:14). *Matthew* 1:23 will take up this verse.
+**YHWH** offers him a sign, as deep or as high as he wishes. ʾĀḥāz refuses, and his answer sounds pious: ==I will not ask, I will not put **YHWH** to the test== (7:12). [[Yeshaʿyahu|YəshaʿYāhū]] answers the house of [[Dawid|Dāwid]]: ==is it too little for you to weary men, that you also weary my **ʾĔlohīm**?== (7:13). And the sign is given all the same: a child whose name will be [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]] — ==with us **ʾÉl**== (7:14). *Matthew* 1:23 will take up this verse.
 
 ### The copied altar
 
 He does otherwise. He sends word to the king of [[ʾAssur|ʾAshshūř]]: ==I am your servant and your son; come up, and save me== (*2 Kings* 16:7). He pays with the silver and gold of the house of **YHWH** (16:8).
 
-He goes to [[Dammeseq|Dammèsèq]] to meet his new master. There he sees an altar, and he sends the **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]] ==its model and its plan== — the word is *tavnīth*, that of the plan of the Mishkān shown to [[Moshèh]] (*Exodus* 25:9). The altar is built before the king's return (*2 Kings* 16:10-11), and the bronze altar that stood before **YHWH** is pushed to the side, to the north (16:14).
+He goes to [[Dammeseq|Dammèsèq]] to meet his new master. There he sees an altar, and he sends the **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]] ==its model and its plan== — the word is *tavnīth*, that of the plan of the Mishkān shown to [[Moshèh]] (*Exodus* 25:9). The altar is built before the king's return (*2 Kings* 16:10-11), and the bronze altar that stood before **YHWH** is pushed to the side, to the north (16:14).
 
 He makes his son pass through the fire, according to the abominations of the **gōyim** (16:3) — in the valley of [[Hinnom|Bèn-Hinnom]], adds *2 Chronicles* 28:3, which says “*his sons*”.
 
 ## What he leaves
 
-A stairway bears his name: ==the steps of ʾĀḥāz==. Perhaps the hour was read there, by the shadow that went up and down. It is there that the shadow will go back ten steps for his son [[Ḥizqiyyāhū]] when he is ill (*2 Kings* 20:11). And like his grandfather [[ʿUzziyyāhū]], he serves as a date: ==in the year King ʾĀḥāz died== an oracle came to [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 14:28).
+A stairway bears his name: ==the steps of ʾĀḥāz==. Perhaps the hour was read there, by the shadow that went up and down. It is there that the shadow will go back ten steps for his son [[ḤizqiYYāhū]] when he is ill (*2 Kings* 20:11). And like his grandfather [[ʿUzziYYāhū]], he serves as a date: ==in the year King ʾĀḥāz died== an oracle came to [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaiah* 14:28).
 
 ## In Greek
 
@@ -53,9 +53,9 @@ In Hebrew, the name says “he has seized”. Greek keeps only the sound.
 
 ## See also
 
-His line: [[ʿUzziyyāhū]] his grandfather, [[Ḥizqiyyāhū]] his son, [[Dāwid]] his ancestor.
+His line: [[ʿUzziYYāhū]] his grandfather, [[ḤizqiYYāhū]] his son, [[Dāwid]] his ancestor.
 
-Facing him: [[Yeshaʿyahu|Yəshaʿyāhū]], [[ʾAssur|ʾAshshūř]], [[ʾĂřām]].
+Facing him: [[Yeshaʿyahu|YəshaʿYāhū]], [[ʾAssur|ʾAshshūř]], [[ʾĂřām]].
 
 What was asked of him: **ʾĕmūnāh**.
 
@@ -79,3 +79,5 @@ One other person bears it.
 G881 · Ἀχάζ
 
 Several people bear this name; the number 271 belongs to all of them.
+
+Nature : personne

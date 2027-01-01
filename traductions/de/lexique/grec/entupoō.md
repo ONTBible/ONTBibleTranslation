@@ -10,7 +10,7 @@
 
 Auf einer Münze ist eine Figur ins Metall geprägt. In einen Schild hatte der Bildhauer Pheidias, so erzählt man, sein eigenes Gesicht eingearbeitet. Das Verb (*entupoō* / ἐντυπόω) steht für beides: einem Material eine Form einprägen.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es für die Tafeln von [[Mosheh|Moshèh]]. Er spricht von einem Dienst „*des Todes, in Buchstaben*, entetupōmenē *in Steine*“, der trotzdem mit einer solchen **kāvōd** kam, dass die Söhne von [[Yisraʾel|Yisřāʾél]] nicht in das Gesicht von [[Mosheh|Moshèh]] blicken konnten (*2. Korinther* 3:7). Der Satz davor stellt den Buchstaben, der tötet, der **Řūaḥ** gegenüber, die lebendig macht.
+[[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es für die Tafeln von [[Mosheh|Moshèh]]. Er spricht von einem Dienst „*des Todes, in Buchstaben*, entetupōmenē *in Steine*“, der trotzdem mit einer solchen **kāvōd** kam, dass die Söhne von [[Yisraʾel|YisřāʾÉl]] nicht in das Gesicht von [[Mosheh|Moshèh]] blicken konnten (*2. Korinther* 3:7). Der Satz davor stellt den Buchstaben, der tötet, der **Řūaḥ** gegenüber, die lebendig macht.
 
 ## Woher wir das wissen
 

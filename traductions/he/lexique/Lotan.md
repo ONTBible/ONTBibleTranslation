@@ -41,3 +41,5 @@
 ## Source
 
 3877 · לוֹטָן
+
+Nature : personne

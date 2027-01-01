@@ -35,3 +35,5 @@ Su país: [[Lukia]]. El otro puerto de ese país: [[Mura]]. Las escalas anterior
 ## Source
 
 G3959 · Πάταρα
+
+Nature : lieu

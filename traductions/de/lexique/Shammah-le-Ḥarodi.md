@@ -24,7 +24,7 @@ Ein gewisser [[Shamhut|Shamhūth]] befehligt die Truppe des fünften Monats (*1.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, Sohn von Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, Sohn von ŘəʿūʾÉl]]
 - [[Shammah-le-Harari|Shammāh, der Hăřāřī]]
 
 ## Woher wir das wissen
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁמָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8048 gehört ihnen allen.
+
+Nature : personne

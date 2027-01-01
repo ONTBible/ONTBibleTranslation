@@ -41,7 +41,7 @@ Y *ʿéqèv*, «porque», es de la raíz del talón, la de [[Yaʿaqov-fils-de-Yi
 
 ## Cuarenta y cinco años después
 
-[[Yisraʾel|Yisřāʾél]] ha entrado en el país. Kālév viene a ver a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: «*tengo hoy ochenta y cinco años; mi fuerza es hoy la que era el día en que [[Mosheh|Moshèh]] me envió*» (*Josué* 14:10-11). Y pide ==la montaña misma== que había dado miedo: «*dame esta montaña; los [[ʿAnaqim|ʿĂnāqīm]] están allí, y ciudades grandes y fortificadas; quizá* **YHWH** *estará conmigo*» (14:12).
+[[Yisraʾel|YisřāʾÉl]] ha entrado en el país. Kālév viene a ver a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: «*tengo hoy ochenta y cinco años; mi fuerza es hoy la que era el día en que [[Mosheh|Moshèh]] me envió*» (*Josué* 14:10-11). Y pide ==la montaña misma== que había dado miedo: «*dame esta montaña; los [[ʿAnaqim|ʿĂnāqīm]] están allí, y ciudades grandes y fortificadas; quizá* **YHWH** *estará conmigo*» (14:12).
 
 Recibe [[Ḥevron|Ḥèvřōn]]. Y expulsa de allí ==los mismos tres nombres==: [[Sheshay|Shéshay]], [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] y [[Talmay-fils-de-ʿAnaq|Talmay]], los hijos de [[ʿAnaq|ʿĂnāq]] (*Josué* 15:14). Los nombres que los exploradores habían traído de [[Ḥevron|Ḥèvřōn]], cuarenta y cinco años antes, son los que él expulsa de allí.
 
@@ -78,3 +78,5 @@ Otra persona lo lleva.
 Varias personas llevan este nombre; el número 3612 es el de todas ellas.
 
 El texto hebreo cuenta aparte *kèlèv*, el perro (número 3611), y el lugar llamado Kālév ʾÈfřāthāh en *1 Crónicas* 2:24 (número 3613).
+
+Nature : personne

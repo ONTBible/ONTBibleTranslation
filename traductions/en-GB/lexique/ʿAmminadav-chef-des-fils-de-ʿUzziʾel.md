@@ -1,4 +1,4 @@
-# ʿAmmīnādāv, leader of the sons of ʿUzzīʾél
+# ʿAmmīnādāv, leader of the sons of ʿUzzīʾÉl
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## The last of the six leaders
 
-ʿAmmīnādāv brings one hundred and twelve men, the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Chronicles* 15:10). With him, the count of the bearers is complete: six leaders, and eight hundred and sixty-two men. [[Dawid|Dāwid]] calls them together with the two **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 15:11). An older man has the same name: the [[ʿAmminadav-fils-de-Ram|father-in-law]] of [[ʾAharon|ʾAhăřon]], in the time of the departure from [[Mitsrayim|Mitsřayim]] (*Exodus* 6:23).
+ʿAmmīnādāv brings one hundred and twelve men, the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] (*1 Chronicles* 15:10). With him, the count of the bearers is complete: six leaders, and eight hundred and sixty-two men. [[Dawid|Dāwid]] calls them together with the two **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 15:11). An older man has the same name: the [[ʿAmminadav-fils-de-Ram|father-in-law]] of [[ʾAharon|ʾAhăřon]], in the time of the departure from [[Mitsrayim|Mitsřayim]] (*Exodus* 6:23).
 
 ## The same name
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · עַמִּינָדָב
 
 Several people bear this name; the number 5992 belongs to all of them.
+
+Nature : personne

@@ -21,7 +21,7 @@ The verb follows the movement to its end. The mother-in-law of [[Kefaʾ|Shimʿō
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *egeirō* stands 13 times out of 26 for (*qūm* / קוּם | *egeirō* / ἐγείρω), to get up, to stand. With this verb, Hebrew says that **YHWH** “raises up” **shofətīm** for his people (*Judges* 2:18).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] speaks this way in a synagogue: **ʾĔlohīm** “raised up *for them* [[Dawid|Dāwid]] *as king*” (*Acts of the Apostles* 13:22). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sings that he “*has* raised up *for us a horn of deliverance*” (*Luke* 1:69).
+[[Shaʾul-de-Tarsos|Shāʾūl]] speaks this way in a synagogue: **ʾĔlohīm** “raised up *for them* [[Dawid|Dāwid]] *as king*” (*Acts of the Apostles* 13:22). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sings that he “*has* raised up *for us a horn of deliverance*” (*Luke* 1:69).
 
 ### Raising the dead
 

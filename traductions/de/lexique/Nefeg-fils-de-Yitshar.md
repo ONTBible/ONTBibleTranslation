@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · נֶפֶג
 
 Mehrere Personen tragen diesen Namen; die Nummer 5298 gehört ihnen allen.
+
+Nature : personne

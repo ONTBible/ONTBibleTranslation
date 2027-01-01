@@ -20,7 +20,7 @@ The eldest carries in his name the memory of exile. The second carries that of t
 
 ## A single son, a crowd of descendants
 
-ʾĔlīʿèzèř has only one son, [[Reḥavyah|Řəḥavyāh]]. But “*the sons of [[Reḥavyah|Řəḥavyāh]] were very numerous*” (*1 Chronicles* 23:17).
+ʾĔlīʿèzèř has only one son, [[Reḥavyah|ŘəḥavYāh]]. But “*the sons of [[Reḥavyah|ŘəḥavYāh]] were very numerous*” (*1 Chronicles* 23:17).
 
 In the time of [[Dawid|Dāwid]], one of them, [[Shelomot-fils-de-Zikhri|Shəlomōth]], guards a special treasure with his brothers. It is the spoils of war that [[Dawid|Dāwid]] and his commanders set aside for the house of **YHWH** (*1 Chronicles* 26:25-27).
 
@@ -30,7 +30,7 @@ Parents: [[Mosheh|Moshèh]], the father, and [[Tsipporah|Tsippořāh]], the moth
 
 Brother: [[Gereshom-fils-de-Mosheh|Géřəshom]].
 
-Son: [[Reḥavyah|Řəḥavyāh]].
+Son: [[Reḥavyah|ŘəḥavYāh]].
 
 ## The same name
 
@@ -58,3 +58,5 @@ Ten other people bear it.
 — · אֱלִיעֶזֶר
 
 Several people bear this name; the number 461 belongs to all of them.
+
+Nature : personne

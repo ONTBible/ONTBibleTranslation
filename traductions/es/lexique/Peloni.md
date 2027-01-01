@@ -12,13 +12,13 @@
 
 ## Dos combatientes, un apodo
 
-A dos hombres de [[Dawid|Dāwid]] los llaman «el Pəlōnī»: [[Ḥelets-le-Peloni|Ḥèlèts]] (*1 Crónicas* 11:27; 27:10) y [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]] (*1 Crónicas* 11:36).
+A dos hombres de [[Dawid|Dāwid]] los llaman «el Pəlōnī»: [[Ḥelets-le-Peloni|Ḥèlèts]] (*1 Crónicas* 11:27; 27:10) y [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]] (*1 Crónicas* 11:36).
 
 No se conoce ningún lugar ni ninguna familia de este nombre. Ahora bien, la lista hermana, en *2 Samuel*, dice de [[Ḥelets-le-Peloni|Ḥèlèts]] «*el Paltī*» (*2 Samuel* 23:26). Por eso se piensa en un error de copia. Un escriba que ya no lograba leer el apodo quizá escribió «fulano» en su lugar. Es una hipótesis.
 
 ## Ver también
 
-Los que llevan este apodo: [[Ḥelets-le-Peloni|Ḥèlèts]] y [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]].
+Los que llevan este apodo: [[Ḥelets-le-Peloni|Ḥèlèts]] y [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Los que llevan este apodo: [[Ḥelets-le-Peloni|Ḥèlèts]] y [[ʾAḥiyyah-le-
 ## Source
 
 6397 · פְּלוֹנִי
+
+Nature : personne

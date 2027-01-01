@@ -41,3 +41,5 @@ Sus hermanos: [[ʿEr-fils-de-Yehudah|ʿÉř]], [[Shelah|Shélāh]], [[Perets-fil
 ## Source
 
 209 · אוֹנָן
+
+Nature : personne

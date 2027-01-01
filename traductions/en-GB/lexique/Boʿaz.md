@@ -32,7 +32,7 @@ Before ten elders, Boʿaz explains: the field of [[ʾĔlīmèlèkh]] is to be bo
 
 The man who does not want to keep a dead man's **shém** alive ==has no **shém** in the story==. The corpus does not point it out; it does it.
 
-Boʿaz takes [[Rut|Řūth]] as his **ʾishshāh**, “*so that the **shém** of the dead man may not be cut off from among his brothers*”. All the people and the elders bless him: may the **ʾishshāh** be like [[Řāḥél]] and [[Léʾāh]], who built the house of [[Yisřāʾél]] (*Ruth* 4:11).
+Boʿaz takes [[Rut|Řūth]] as his **ʾishshāh**, “*so that the **shém** of the dead man may not be cut off from among his brothers*”. All the people and the elders bless him: may the **ʾishshāh** be like [[Řāḥél]] and [[Léʾāh]], who built the house of [[YisřāʾÉl]] (*Ruth* 4:11).
 
 ### After him
 
@@ -52,7 +52,7 @@ The name is written in two ways: (*Boes* / Βόες) in *Matthew* 1:5, (*Boos* /
 
 ## See also
 
-His house: [[Rut|Řūth]], his **ʾishshāh**, [[ʿŌvéd]] his son, [[Yishai|Yishay]] and [[Dāwid]] after him. His mother according to *Mattithyāhū*: [[Řāḥāv]].
+His house: [[Rut|Řūth]], his **ʾishshāh**, [[ʿŌvéd]] his son, [[Yishai|Yishay]] and [[Dāwid]] after him. His mother according to *MattithYāhū*: [[Řāḥāv]].
 
 The one who set him in motion: [[Naʿomi|Noʿŏmī]].
 
@@ -68,3 +68,5 @@ The one who set him in motion: [[Naʿomi|Noʿŏmī]].
 1162 · בֹּעַז
 G1003 · Βόες
 G1003 · Βόος
+
+Nature : personne

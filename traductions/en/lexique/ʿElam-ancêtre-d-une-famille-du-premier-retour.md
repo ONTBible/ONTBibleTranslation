@@ -17,15 +17,15 @@ The list of the return from [[Bavel|Bāvèl]] counts 1,254 men among the sons of
 
 ## The one who speaks to ʿÈzřāʾ
 
-Seventy other men of ʿÉlām arrive later with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] (*Ezra* 8:7). It is a man of this family, [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], who breaks the silence when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is weeping in front of the house of God. He admits that the people have married foreign women, and he adds: “*there is still hope for [[Yisraʾel|Yisřāʾél]]*” (*Ezra* 10:2). Six men of ʿÉlām are then named among those who had made such a marriage (*Ezra* 10:26).
+Seventy other men of ʿÉlām arrive later with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh]] (*Ezra* 8:7). It is a man of this family, [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]], who breaks the silence when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is weeping in front of the house of God. He admits that the people have married foreign women, and he adds: “*there is still hope for [[Yisraʾel|YisřāʾÉl]]*” (*Ezra* 10:2). Six men of ʿÉlām are then named among those who had made such a marriage (*Ezra* 10:26).
 
 ## The same name
 
 Five other people bear it.
 
 - [[ʿElam|ʿÉlām]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, son of Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, present at the celebration of the wall]]
 
@@ -41,3 +41,5 @@ Five other people bear it.
 — · עֵילָם
 
 Several people bear this name; the number 5867 belongs to all of them.
+
+Nature : personne

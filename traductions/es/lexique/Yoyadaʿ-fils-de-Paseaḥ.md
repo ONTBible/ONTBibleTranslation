@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · יוֹיָדָע
 
 Varias personas llevan este nombre; el número 3111 es el de todas ellas.
+
+Nature : personne

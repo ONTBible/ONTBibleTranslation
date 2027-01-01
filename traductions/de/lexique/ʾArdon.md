@@ -33,3 +33,5 @@ Die Geschwister: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fi
 ## Source
 
 715 · אַרְדּוֹן
+
+Nature : personne

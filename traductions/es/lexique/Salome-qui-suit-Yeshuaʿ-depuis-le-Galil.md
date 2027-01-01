@@ -45,3 +45,5 @@ Otra persona lo lleva.
 G4539 · Σαλώμη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σαλώμη.
+
+Nature : personne

@@ -29,3 +29,5 @@
 ## Source
 
 5802 · עַזְבּוּק
+
+Nature : personne

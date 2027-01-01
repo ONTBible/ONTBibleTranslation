@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] denkt an [[Timoteos|Timotheos]] und an seine **ʾĕmūnāh**, seine Art, fest zu stehen und sich dabei auf **ʾĔlohīm** zu stützen. Sie hat zuerst gewohnt, sagt er, „*in deiner Großmutter [[Lois|Lōis]] und in deiner Mutter Eunikē*“ (*2. Timotheus* 1:5).
 
-Die *Apostelgeschichte* spricht von dieser Mutter, ohne sie zu nennen. Sie ist eine Frau aus [[Yisraʾel|Yisřāʾél]], die sich [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] angeschlossen hat; ihr Mann ist Grieche (*Apostelgeschichte* 16:1). [[Timoteos|Timotheos]] kennt die Schriften, seit er ganz klein ist (*2. Timotheus* 3:15). Jemand in diesem Haus hat sie ihm also beigebracht.
+Die *Apostelgeschichte* spricht von dieser Mutter, ohne sie zu nennen. Sie ist eine Frau aus [[Yisraʾel|YisřāʾÉl]], die sich [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] angeschlossen hat; ihr Mann ist Grieche (*Apostelgeschichte* 16:1). [[Timoteos|Timotheos]] kennt die Schriften, seit er ganz klein ist (*2. Timotheus* 3:15). Jemand in diesem Haus hat sie ihm also beigebracht.
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Der Sohn: [[Timoteos|Timotheos]].
 G2131 · Εὐνίκη
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Εὐνίκη.
+
+Nature : personne

@@ -13,7 +13,7 @@ Una túnica que cae hasta los pies es (*podērēs* / ποδήρης), de *pous*,
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ve, en medio de siete candelabros de oro, a alguien «*semejante a un hijo de hombre, vestido con un* podērē, *con un cinturón de oro alrededor del pecho*» (*Apocalipsis* 1:13).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, solo hay siete usos comparados. La palabra sirve allí para una prenda de [[ʾAharon|ʾAhăřon]], el **kohén** (*Éxodo* 29:5), y para el hombre vestido de lino que ve [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ezequiel* 9:2).
+En la Septuaginta, la traducción griega de la Biblia hebrea, solo hay siete usos comparados. La palabra sirve allí para una prenda de [[ʾAharon|ʾAhăřon]], el **kohén** (*Éxodo* 29:5), y para el hombre vestido de lino que ve [[Yeḥezqeʾl|YəḥèzqÉʾl]] (*Ezequiel* 9:2).
 
 ## Cómo lo sabemos
 

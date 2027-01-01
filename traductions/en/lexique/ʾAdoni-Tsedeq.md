@@ -14,7 +14,7 @@
 
 ## Fear in Yəřūshālayim
 
-ʾĂdonī-Tsèdèq is the **mèlèkh**, the king, of [[Yerushalayim|Yəřūshālayim]]. He learns that [[Yeriḥo|Yəřīḥō]] and [[ʿAi|ʿAy]] have fallen. Worse: [[Givʿon|Givʿōn]], a great city of warriors, has just made peace with [[Yisraʾel|Yisřāʾél]] (*Joshua* 10:1-2).
+ʾĂdonī-Tsèdèq is the **mèlèkh**, the king, of [[Yerushalayim|Yəřūshālayim]]. He learns that [[Yeriḥo|Yəřīḥō]] and [[ʿAi|ʿAy]] have fallen. Worse: [[Givʿon|Givʿōn]], a great city of warriors, has just made peace with [[Yisraʾel|YisřāʾÉl]] (*Joshua* 10:1-2).
 
 He calls four other kings: “*Come up to me and help me, let us strike [[Givʿon|Givʿōn]]*” (*Joshua* 10:4).
 
@@ -33,3 +33,5 @@ The five kings hide in a cave, at [[Maqqedah|Maqqédāh]]. Large stones are roll
 ## Source
 
 139 · אֲדֹנִי־צֶדֶק
+
+Nature : personne

@@ -33,3 +33,5 @@
 ## Source
 
 6369 · פִּיכֹל
+
+Nature : personne

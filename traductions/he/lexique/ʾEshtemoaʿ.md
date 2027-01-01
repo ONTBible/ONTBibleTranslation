@@ -37,3 +37,5 @@
 ## Source
 
 851 · אֶשְׁתְּמֹעַ
+
+Nature : lieu

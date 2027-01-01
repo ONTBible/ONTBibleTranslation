@@ -12,7 +12,7 @@ El carpintero que conoce todo su oficio tiene (*sofia* / σοφία). El músico
 
 ### La **ḥokhmāh**
 
-El hebreo mantiene las dos cosas juntas. La Septuaginta, la traducción griega de la Biblia hebrea, emplea *sofia* con constancia: en 116 de los 132 usos comparados, el hebreo tiene (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). De **ḥokhmāh** fue llenado [[Betsalʾel|Bətsalʾél]] para trabajar el oro, la plata y el bronce (*Éxodo* 31:3).
+El hebreo mantiene las dos cosas juntas. La Septuaginta, la traducción griega de la Biblia hebrea, emplea *sofia* con constancia: en 116 de los 132 usos comparados, el hebreo tiene (**ḥokhmāh** / חָכְמָה | *sofia* / σοφία). De **ḥokhmāh** fue llenado [[Betsalʾel|BətsalʾÉl]] para trabajar el oro, la plata y el bronce (*Éxodo* 31:3).
 
 Una escena de *Marcos* vuelve a acercar la *sofia* y el oficio. En la sinagoga escuchan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y se asombran: «*¿qué* sofia *es la que se le ha dado a este?*» (*Marcos* 6:2). La pregunta siguiente es: ¿no es el artesano, el hijo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]?
 

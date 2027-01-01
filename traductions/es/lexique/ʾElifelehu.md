@@ -15,7 +15,7 @@
 
 ## Seis liras
 
-Los músicos que acompañan el arca de **YHWH** forman dos grupos. Ocho tienen un arpa, seis tienen una lira. ʾĔlīfəléhū está en el segundo grupo, junto a [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]] y [[Miqneyahu|Miqnéyāhū]] (*1 Crónicas* 15:21). Las liras deben «*conducir*» el canto. Tocan «*sobre la octava*», una indicación musical cuyo sentido se ha perdido. Tras la llegada del arca, su nombre ya no figura en el equipo que se queda (*1 Crónicas* 16:5).
+Los músicos que acompañan el arca de **YHWH** forman dos grupos. Ocho tienen un arpa, seis tienen una lira. ʾĔlīfəléhū está en el segundo grupo, junto a [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]] y [[Miqneyahu|MiqnéYāhū]] (*1 Crónicas* 15:21). Las liras deben «*conducir*» el canto. Tocan «*sobre la octava*», una indicación musical cuyo sentido se ha perdido. Tras la llegada del arca, su nombre ya no figura en el equipo que se queda (*1 Crónicas* 16:5).
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Los músicos que acompañan el arca de **YHWH** forman dos grupos. Ocho tienen u
 ## Source
 
 466 · אֱלִיפְלֵהוּ
+
+Nature : personne

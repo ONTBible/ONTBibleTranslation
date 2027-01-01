@@ -13,7 +13,7 @@
 
 ## Das letzte Tor der Runde
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lässt die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufrichten. Das Buch folgt den Gruppen, Abschnitt für Abschnitt, rund um die Stadt. Das Tor des Mifqād kommt fast am Ende. Ihm gegenüber arbeitet [[Malkiyyah-l-orfevre|Malkiyyāh]], von Beruf Goldschmied. Er bessert die Mauer aus bis zum Haus der Tempeldiener und der Händler, dann bis zum oberen Raum an der Ecke (*Nehemia* 3:31).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lässt die Mauer von [[Yerushalayim|Yəřūshālayim]] wieder aufrichten. Das Buch folgt den Gruppen, Abschnitt für Abschnitt, rund um die Stadt. Das Tor des Mifqād kommt fast am Ende. Ihm gegenüber arbeitet [[Malkiyyah-l-orfevre|MalkiYYāh]], von Beruf Goldschmied. Er bessert die Mauer aus bis zum Haus der Tempeldiener und der Händler, dann bis zum oberen Raum an der Ecke (*Nehemia* 3:31).
 
 Noch ein Abschnitt, und die Runde ist zu Ende: Man ist wieder am Schaftor, wo man begonnen hatte (*Nehemia* 3:32).
 
@@ -21,7 +21,7 @@ Das Tor lag also auf der Ostseite der Stadt, nahe beim Tempel. Seine genaue Lage
 
 ## Siehe auch
 
-Der, der gegenüber die Mauer ausbessert: [[Malkiyyah-l-orfevre|Malkiyyāh]]. Der, der die Arbeiten leitet: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Der, der gegenüber die Mauer ausbessert: [[Malkiyyah-l-orfevre|MalkiYYāh]]. Der, der die Arbeiten leitet: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Der, der gegenüber die Mauer ausbessert: [[Malkiyyah-l-orfevre|Malkiyyāh]]. De
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

@@ -20,7 +20,7 @@ Or un autre [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], dans le même chapitre, est le 
 
 Sa maison : [[Ḥur-de-Yehudah|Ḥūř]] son père.
 
-Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] et [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Ses frères et sœurs : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] et [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Le même nom
 
@@ -40,3 +40,5 @@ Une autre personne le porte.
 — · שַׂלְמָא
 
 Plusieurs personnes portent ce nom ; le numéro 8007 est le leur à toutes.
+
+Nature : personne

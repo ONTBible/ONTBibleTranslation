@@ -14,7 +14,7 @@ Aquí es sobre todo ==el verbo del que manda==. [[Yosef-de-Harimataia|Yōséf]] 
 
 ### El libro de las órdenes
 
-De 25 usos, 17 están en *Hechos de los Apóstoles*. Allí se dan órdenes ante el consejo, en el cuartel, en un barco. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] se levanta en el consejo y «ekeleusen *que hicieran salir un momento a los hombres*» (*Hechos de los Apóstoles* 5:34). En el naufragio, el centurión «ekeleusen» a los que saben nadar que se tiren al agua los primeros (*Hechos de los Apóstoles* 27:43).
+De 25 usos, 17 están en *Hechos de los Apóstoles*. Allí se dan órdenes ante el consejo, en el cuartel, en un barco. [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] se levanta en el consejo y «ekeleusen *que hicieran salir un momento a los hombres*» (*Hechos de los Apóstoles* 5:34). En el naufragio, el centurión «ekeleusen» a los que saben nadar que se tiren al agua los primeros (*Hechos de los Apóstoles* 27:43).
 
 ### Órdenes sencillas
 

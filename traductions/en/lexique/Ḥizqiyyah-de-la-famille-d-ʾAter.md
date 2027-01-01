@@ -1,4 +1,4 @@
-# Ḥizqiyyāh of the family of ʾĀtéř
+# ḤizqiYYāh of the family of ʾĀtéř
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) means “**YHWH** has made strong”. Yāh, at the end, is a short form of **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) means “**YHWH** has made strong”. Yāh, at the end, is a short form of **YHWH**.
 
 ## Ninety-eight men
 
-The list of the families who came back from [[Bavel|Bāvèl]] counts the men by ancestor. One line says: “*Sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of Ḥizqiyyāh: ninety-eight*” (*Ezra* 2:16). It is one of the small groups on the list. *Nehemiah* 7:21 gives the same number.
+The list of the families who came back from [[Bavel|Bāvèl]] counts the men by ancestor. One line says: “*Sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of ḤizqiYYāh: ninety-eight*” (*Ezra* 2:16). It is one of the small groups on the list. *Nehemiah* 7:21 gives the same number.
 
-So Ḥizqiyyāh serves to say which branch of the family of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] is meant. A **mèlèkh** of [[Yehudah|Yəhūdāh]] had borne this name before him. Nothing says that this family comes from him.
+So ḤizqiYYāh serves to say which branch of the family of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] is meant. A **mèlèkh** of [[Yehudah|Yəhūdāh]] had borne this name before him. Nothing says that this family comes from him.
 
 ## See also
 
@@ -27,9 +27,9 @@ House: [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], the father.
 
 Three other people bear it.
 
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, leader of the people under Nəḥèmyāh]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, son of Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, father of ʾĂmařyāh]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, leader of the people under NəḥèmYāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, son of NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, father of ʾĂmařYāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · חִזְקִיָּה
 
 Several people bear this name; the number 2396 belongs to all of them.
+
+Nature : personne

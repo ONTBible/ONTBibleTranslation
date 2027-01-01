@@ -1,4 +1,4 @@
-# ʿĂthalyāh, padre de Yəshaʿyāh
+# ʿĂthalYāh, padre de YəshaʿYāh
 
 ## Pronunciación
 
@@ -10,23 +10,23 @@
 
 ## El **Shém**
 
-(*ʿĂthalyāh* / עֲתַלְיָה). El nombre significa quizá «Yāh es elevado». Yāh es una forma corta de **YHWH**.
+(*ʿĂthalYāh* / עֲתַלְיָה). El nombre significa quizá «Yāh es elevado». Yāh es una forma corta de **YHWH**.
 
 ## El nombre de una reina
 
-Este nombre sirve para los hombres y para las mujeres. La más conocida es una reina de [[Yehudah|Yəhūdāh]], [[ʿAtalyah|ʿĂthalyāh]], que tomó el poder haciendo matar a la familia real (*2 Reyes* 11:1).
+Este nombre sirve para los hombres y para las mujeres. La más conocida es una reina de [[Yehudah|Yəhūdāh]], [[ʿAtalyah|ʿĂthalYāh]], que tomó el poder haciendo matar a la familia real (*2 Reyes* 11:1).
 
-Este es un hombre de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] trae de allí a setenta hombres con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:7). No se sabe nada más de él.
+Este es un hombre de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh]] trae de allí a setenta hombres con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:7). No se sabe nada más de él.
 
 ## Ver también
 
-Su hijo: [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]].
+Su hijo: [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh, hijo de Yəřoḥām]]
+- [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh, hijo de Yəřoḥām]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · עֲתַלְיָה
 
 Varias personas llevan este nombre; el número 6271 es el de todas ellas.
+
+Nature : personne

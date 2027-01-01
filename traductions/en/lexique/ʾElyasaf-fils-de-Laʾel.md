@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, son of Lāʾél
+# ʾÈlyāsāf, son of LāʾÉl
 
 ## Pronunciation
 
@@ -19,13 +19,13 @@ They are in charge of everything that is cloth and leather: the tent cloths, the
 
 ## See also
 
-House: [[Laʾel|Lāʾél]], the father.
+House: [[Laʾel|LāʾÉl]], the father.
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, son of Dəʿūʾél]]
+- [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf, son of DəʿūʾÉl]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · אֶלְיָסָף
 
 Several people bear this name; the number 460 belongs to all of them.
+
+Nature : personne

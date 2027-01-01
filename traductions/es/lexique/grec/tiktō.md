@@ -16,7 +16,7 @@ Un versículo pone dos verbos uno al lado del otro: «*La mujer, cuando* tiktē,
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *tiktō* traduce (*yālad* / יָלַד | *tiktō* / τίκτω) 127 de las 129 veces. Con este solo verbo, el hebreo habla de la madre que da a luz y del padre que engendra.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Alégrate, estéril, tú que no* tiktousa» (*Gálatas* 4:27). El hebreo tiene, en efecto, *yālad* (*Isaías* 54:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Alégrate, estéril, tú que no* tiktousa» (*Gálatas* 4:27). El hebreo tiene, en efecto, *yālad* (*Isaías* 54:1).
 
 ### La ʾèřèts y el deseo
 

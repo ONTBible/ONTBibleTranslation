@@ -31,7 +31,7 @@
 
 家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
 
-兄弟：[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
+兄弟：[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
 
 ## 同じ名の人
 
@@ -51,3 +51,5 @@
 — · אֲבִיעֶזֶר
 
 この名を持つ人は何人もいます。44番は、その全員に共通の番号です。
+
+Nature : personne · peuple

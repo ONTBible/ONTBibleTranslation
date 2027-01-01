@@ -1,8 +1,8 @@
-# La mujer de Yəshaʿyāhū
+# La mujer de YəshaʿYāhū
 
 ## Una línea sobre ella
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] escribe que se acercó a «la *nəvīʾāh*», y que «*ella quedó encinta y dio a luz un hijo*» (*Isaías* 8:3). Es todo lo que se lee de ella. Él no da su nombre.
+[[Yeshaʿyahu|YəshaʿYāhū]] escribe que se acercó a «la *nəvīʾāh*», y que «*ella quedó encinta y dio a luz un hijo*» (*Isaías* 8:3). Es todo lo que se lee de ella. Él no da su nombre.
 
 *Nəvīʾāh* es el femenino de **nāvīʾ**, el que lleva la palabra de **YHWH**. ¿Llevaba ella misma esa palabra, o se la llama así porque está casada con un **nāvīʾ**? El texto no decide.
 
@@ -17,3 +17,5 @@
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

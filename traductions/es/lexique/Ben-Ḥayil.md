@@ -23,3 +23,5 @@ El tercer año de su reinado, [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Y
 ## Source
 
 1134 · בֶּן־חַיִל
+
+Nature : personne

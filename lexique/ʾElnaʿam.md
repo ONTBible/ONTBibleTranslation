@@ -16,11 +16,11 @@
 
 Une femme de [[Beit-Leḥem|Béth Lèḥèm]] a un nom tiré du même mot : [[Naʿomi|Noʿŏmī]], la belle-mère de [[Rut|Řūth]]. Revenue au pays sans mari et sans fils, elle ne veut plus qu'on l'appelle ainsi (*Ruth* 1:20).
 
-ʾÈlnāʿam, lui, a deux fils, [[Yerivay|Yəřīvay]] et [[Yoshawyah|Yōshawyāh]]. Ils sont parmi les hommes forts de [[Dawid|Dāwid]] (*1 Chroniques* 11:46). C'est par eux que le nom du père est arrivé jusqu'à nous.
+ʾÈlnāʿam, lui, a deux fils, [[Yerivay|Yəřīvay]] et [[Yoshawyah|YōshawYāh]]. Ils sont parmi les hommes forts de [[Dawid|Dāwid]] (*1 Chroniques* 11:46). C'est par eux que le nom du père est arrivé jusqu'à nous.
 
 ## Voir aussi
 
-Ses enfants : [[Yerivay|Yəřīvay]] et [[Yoshawyah|Yōshawyāh]].
+Ses enfants : [[Yerivay|Yəřīvay]] et [[Yoshawyah|YōshawYāh]].
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Ses enfants : [[Yerivay|Yəřīvay]] et [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 493 · אֶלְנָעַם
+
+Nature : personne

@@ -64,3 +64,5 @@
 
 1893 · הֶבֶל
 G6 · Ἅβελ
+
+Nature : personne

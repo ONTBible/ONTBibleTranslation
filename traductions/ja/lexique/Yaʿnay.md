@@ -25,3 +25,5 @@
 ## Source
 
 3285 · יַעְנַי
+
+Nature : personne

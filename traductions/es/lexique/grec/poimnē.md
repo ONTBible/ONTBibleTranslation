@@ -8,7 +8,7 @@
 
 Unas ovejas reunidas bajo el cuidado de alguien: la (*poimnē* / ποίμνη) es el rebaño, y su nombre es de la familia de *poimēn*, el pastor. Un autor griego llamaba incluso a la humanidad «el rebaño de dos patas».
 
-Está el rebaño que unos pastores velan de noche (*Lucas* 2:8), y aquel cuyo pastor toma la leche (*1 Corintios* 9:7). Está también el que se deshace. La noche en que van a arrestarlo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Zekharyah-le-naviʾ|Zəkhařyāh]] ante sus discípulos: «*Golpearé al pastor, y las ovejas de la* poimnēs *se dispersarán*» (*Mateo* 26:31).
+Está el rebaño que unos pastores velan de noche (*Lucas* 2:8), y aquel cuyo pastor toma la leche (*1 Corintios* 9:7). Está también el que se deshace. La noche en que van a arrestarlo, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cita a [[Zekharyah-le-naviʾ|ZəkhařYāh]] ante sus discípulos: «*Golpearé al pastor, y las ovejas de la* poimnēs *se dispersarán*» (*Mateo* 26:31).
 
 En otra ocasión habla de ovejas que no son de este redil y que oirán su voz: «*y habrá una sola* poimnē, *un solo* poimēn» (*Juan* 10:16). ==En griego, el rebaño y el pastor suenan casi igual.== El redil lleva otro nombre: *aulē*.
 

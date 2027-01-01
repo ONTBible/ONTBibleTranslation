@@ -14,7 +14,7 @@ Uno se descubre la cabeza. El Nilo se retira y deja la tierra al desnudo, lista 
 
 ### La desnudez, el oído, la palabra
 
-En la Septuaginta, 57 de los 66 usos comparados traducen (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω), descubrir. El hebreo conserva el gesto del cuerpo. La *Tōřāh* prohíbe descubrir la desnudez de un pariente cercano (*Levítico* 18:7). [[Yehonatan|Yəhōnāthān]] está seguro de que su padre no hará nada sin «descubrirle el oído», es decir, sin contárselo (*1 Samuel* 20:2). Y del joven [[Shemuʾel|Shəmūʾél]] está escrito que «*el* **dāvāř** *de* **YHWH** *todavía no le había sido descubierto*» (*1 Samuel* 3:7).
+En la Septuaginta, 57 de los 66 usos comparados traducen (*gālāh* / גָּלָה | *apokaluptō* / ἀποκαλύπτω), descubrir. El hebreo conserva el gesto del cuerpo. La *Tōřāh* prohíbe descubrir la desnudez de un pariente cercano (*Levítico* 18:7). [[Yehonatan|Yəhōnāthān]] está seguro de que su padre no hará nada sin «descubrirle el oído», es decir, sin contárselo (*1 Samuel* 20:2). Y del joven [[Shemuʾel|ShəmūʾÉl]] está escrito que «*el* **dāvāř** *de* **YHWH** *todavía no le había sido descubierto*» (*1 Samuel* 3:7).
 
 ==Un mismo verbo para una prenda que se quita y para una palabra que **YHWH** da.==
 

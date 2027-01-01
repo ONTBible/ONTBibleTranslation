@@ -6,7 +6,7 @@
 
 ## Was das Wort sagt
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kommt endlich aus dem Tempel, in dem er so lange geblieben ist. Das Volk hat auf ihn gewartet, und er kann nicht zu ihnen sprechen. „*Und er war* dianeuōn *zu ihnen, und er blieb stumm*“ (*Lukas* 1:22): Er gab ihnen Zeichen. Die griechische Wendung zeigt eine Geste, die andauert oder sich wiederholt.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kommt endlich aus dem Tempel, in dem er so lange geblieben ist. Das Volk hat auf ihn gewartet, und er kann nicht zu ihnen sprechen. „*Und er war* dianeuōn *zu ihnen, und er blieb stumm*“ (*Lukas* 1:22): Er gab ihnen Zeichen. Die griechische Wendung zeigt eine Geste, die andauert oder sich wiederholt.
 
 Das Verb (*dianeuō* / διανεύω) sagt man von einem Zeichen mit dem Kopf oder von einem Zwinkern. Welches von beiden es ist, sagt der Vers nicht. Die Leute aber verstehen, dass er eine Vision hatte.
 

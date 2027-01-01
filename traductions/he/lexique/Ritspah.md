@@ -43,3 +43,5 @@
 ## Source
 
 7532 · רִצְפָּה
+
+Nature : personne

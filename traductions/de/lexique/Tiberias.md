@@ -46,3 +46,5 @@ Der Kaiser: [[Tiberios]]. Der Gründer: [[Herodes-le-tetrarque-de-Galil|Hērōd�
 G5085 · Τιβεριάς
 
 Die Stadt ist zu jung für die Bücher der hebräischen Bibel: Keines nennt sie.
+
+Nature : lieu

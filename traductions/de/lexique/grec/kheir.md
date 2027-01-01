@@ -27,7 +27,7 @@ Daher kommen Wendungen, die nah am Hebräischen sind. „In der Hand“ von jema
 
 Sie kann jemanden begleiten. Man fragt sich, was aus dem Kind [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wird, „*denn die* kheir *des Herrn war mit ihm*“ (*Lukas* 1:66). Sie kann schlagen: „*Die* kheir *des Herrn liegt auf dir, und du wirst blind sein*“ (*Apostelgeschichte* 13:11), sagt [[Shaʾul-de-Tarsos|Shāʾūl]] zu einem Mann, der sich ihm widersetzt.
 
-Sie kann sich ausstrecken. [[Shaʾul-de-Tarsos|Shāʾūl]] greift ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]] auf, in dem das Hebräische tatsächlich *yād* hat (*Jesaja* 65:2): „*Den ganzen Tag habe ich meine* kheiras *ausgestreckt nach einem Volk, das sich weigert und widerspricht*“ (*Römer* 10:21).
+Sie kann sich ausstrecken. [[Shaʾul-de-Tarsos|Shāʾūl]] greift ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]] auf, in dem das Hebräische tatsächlich *yād* hat (*Jesaja* 65:2): „*Den ganzen Tag habe ich meine* kheiras *ausgestreckt nach einem Volk, das sich weigert und widerspricht*“ (*Römer* 10:21).
 
 Schließlich spricht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] von seiner eigenen und von der des Vaters, wenn es um seine Schafe geht: „*Niemand wird sie aus meiner* kheiros *reißen*“ (*Johannes* 10:28).
 

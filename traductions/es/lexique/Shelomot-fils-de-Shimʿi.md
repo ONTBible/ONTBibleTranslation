@@ -20,7 +20,7 @@ Shəlomōth abre la lista de los tres hijos de [[Shimʿi-ancêtre-d-ʾAsaf|Shim�
 
 Su casa: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], su padre, quizá el antepasado de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Sus hermanos: [[Ḥaziʾel|Ḥăzīʾél]] y [[Haran-fils-de-Shimʿi|Hāřān]].
+Sus hermanos: [[Ḥaziʾel|ḤăzīʾÉl]] y [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## El mismo nombre
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · שְׁלֹמוֹת
 
 Varias personas llevan este nombre; el número 8013 es el de todas ellas.
+
+Nature : personne

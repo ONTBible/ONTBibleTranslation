@@ -12,7 +12,7 @@
 
 Ləvānōn (*Ləvānōn* / לְבָנוֹן) es ==el Líbano==. En él se oye *lāvān*, ==blanco==, y ese es probablemente el sentido del nombre. ¿Blanco de qué? El corpus no lo dice.
 
-Quizá de sus acantilados claros. Quizá de su nieve: «*¿deja la nieve del Ləvānōn la roca?*», pregunta [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 18:14). En los dos casos, ==la nombraron desde abajo==, mirándola de lejos.
+Quizá de sus acantilados claros. Quizá de su nieve: «*¿deja la nieve del Ləvānōn la roca?*», pregunta [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 18:14). En los dos casos, ==la nombraron desde abajo==, mirándola de lejos.
 
 [[Moshèh]] también la mira de lejos. Al final de su vida, suplica que lo dejen pasar para ver «*esa buena montaña y el Ləvānōn*» (*Deuteronomio* 3:25). No pasará.
 
@@ -28,7 +28,7 @@ Todo el Oriente la quería. Los barcos la llevaban a [[Mitsrayim|Mitsřayim]]. U
 
 ## El más alto, derribado
 
-Cuando se quería decir «grande», se decía cedro del Ləvānōn. [[Yeḥezqeʾl|Yəḥèzqéʾl]] toma la imagen y la lleva hasta el final. [[ʾAssur|ʾAshshūř]] era un cedro del Ləvānōn, más alto que todos los árboles. Los pájaros anidaban en sus ramas, los animales parían debajo, y pueblos enteros vivían a su sombra (*Ezequiel* 31:3-6).
+Cuando se quería decir «grande», se decía cedro del Ləvānōn. [[Yeḥezqeʾl|YəḥèzqÉʾl]] toma la imagen y la lleva hasta el final. [[ʾAssur|ʾAshshūř]] era un cedro del Ləvānōn, más alto que todos los árboles. Los pájaros anidaban en sus ramas, los animales parían debajo, y pueblos enteros vivían a su sombra (*Ezequiel* 31:3-6).
 
 «*Su **lév** se elevó con su altura*» (*Ezequiel* 31:10). Entonces lo cortan. Sus ramas caen en los valles, y ==los que vivían a su sombra se van== (31:12).
 
@@ -36,7 +36,7 @@ El Salmo no saca la misma lección. El **tsaddīq**, dice, «*crecerá como un c
 
 ## En el Libro de los Gigantes
 
-En el *Sefar Gibbaraya*, uno de los **gibbarayaʾ** sueña con árboles que suben, y se despierta sin aliento. Quien ha leído a [[Yeḥezqeʾl|Yəḥèzqéʾl]] comprende su miedo: ==sabe cómo acaban los árboles demasiado altos==.
+En el *Sefar Gibbaraya*, uno de los **gibbarayaʾ** sueña con árboles que suben, y se despierta sin aliento. Quien ha leído a [[Yeḥezqeʾl|YəḥèzqÉʾl]] comprende su miedo: ==sabe cómo acaban los árboles demasiado altos==.
 
 ## Ver también
 
@@ -58,3 +58,5 @@ En el *Sefar Gibbaraya*, uno de los **gibbarayaʾ** sueña con árboles que sube
 ## Source
 
 3844 · לְבָנוֹן
+
+Nature : lieu

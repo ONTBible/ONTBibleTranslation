@@ -32,3 +32,5 @@ Die Brüder: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[M
 ## Source
 
 4821 · מִרְמָה
+
+Nature : personne

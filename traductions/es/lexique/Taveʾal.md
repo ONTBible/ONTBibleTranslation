@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Tāvəʾal* / טָבְאַל), escrito así, parece significar «bueno para nada». Una sola vocal lo separa de [[Taveʾel|Tāvəʾél]], un nombre en el que se oye «**ʾÉl** es bueno» (*Esdras* 4:7).
+(*Tāvəʾal* / טָבְאַל), escrito así, parece significar «bueno para nada». Una sola vocal lo separa de [[Taveʾel|TāvəʾÉl]], un nombre en el que se oye «**ʾÉl** es bueno» (*Esdras* 4:7).
 
 ## Un rey de reemplazo
 
-El **mèlèkh** de [[ʾAram|ʾĂřām]] y el de [[Yisraʾel|Yisřāʾél]] tienen un plan: subir contra [[Yehudah|Yəhūdāh]], abrir una brecha, y hacer reinar allí a «*el hijo de Tāvəʾal*» (*Isaías* 7:6). Ocuparía el lugar de [[ʾAḥaz|ʾĀḥāz]], el **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
+El **mèlèkh** de [[ʾAram|ʾĂřām]] y el de [[Yisraʾel|YisřāʾÉl]] tienen un plan: subir contra [[Yehudah|Yəhūdāh]], abrir una brecha, y hacer reinar allí a «*el hijo de Tāvəʾal*» (*Isaías* 7:6). Ocuparía el lugar de [[ʾAḥaz|ʾĀḥāz]], el **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
 
 No se sabe quién es Tāvəʾal, ni siquiera cómo se llama su hijo. Era quizá un hombre de [[ʾAram|ʾĂřām]]. La respuesta de **YHWH** sigue enseguida: «*Eso no se sostendrá, eso no será*» (*Isaías* 7:7).
 
@@ -29,3 +29,5 @@ No se sabe quién es Tāvəʾal, ni siquiera cómo se llama su hijo. Era quizá 
 — · טָבְאַל
 
 Varias personas llevan este nombre; el número 2870 es el de todas ellas.
+
+Nature : personne

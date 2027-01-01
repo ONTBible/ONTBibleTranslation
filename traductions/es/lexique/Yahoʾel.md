@@ -1,4 +1,4 @@
-# Yahōʾél
+# YahōʾÉl
 
 ## Pronunciación
 
@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Yahōʾél* / יַהוֹאֵל). Dos nombres divinos puestos uno contra otro: ==Yaho==, una forma corta de **YHWH**, y ==**ʾÉl**==.
+(*YahōʾÉl* / יַהוֹאֵל). Dos nombres divinos puestos uno contra otro: ==Yaho==, una forma corta de **YHWH**, y ==**ʾÉl**==.
 
 El libro que lo cuenta ya solo existe en eslavo, la vieja lengua de iglesia de los eslavos. Allí se lee *Iaoil*, y son los estudiosos quienes devuelven el nombre al hebreo.
 
@@ -17,7 +17,7 @@ El libro que lo cuenta ya solo existe en eslavo, la vieja lengua de iglesia de l
 
 [[ʾAvřāhām]] acaba de oír una voz, y no hay nadie. Las fuerzas lo abandonan. «*Quedé como una piedra, y caí a tierra.*»
 
-Entonces la voz le habla a otro: ve, Yahōʾél, y fortalece a este hombre. El que viene se parece a un hombre. ==Lo toma por la mano derecha y vuelve a ponerlo de pie.==
+Entonces la voz le habla a otro: ve, YahōʾÉl, y fortalece a este hombre. El que viene se parece a un hombre. ==Lo toma por la mano derecha y vuelve a ponerlo de pie.==
 
 Sus primeras palabras son para tranquilizarlo: «*Levántate,* [[ʾAvřāhām]]*, amigo de Dios que te ama.*» Luego camina con él cuarenta días y cuarenta noches. [[ʾAvřāhām]] no come ni bebe: verlo le sirve de pan, y oírlo le sirve de agua.
 
@@ -27,17 +27,17 @@ Sus primeras palabras son para tranquilizarlo: «*Levántate,* [[ʾAvřāhām]]*
 
 *Shəmōth* había dicho ya algo parecido. **YHWH** anuncia allí al pueblo un **malʾākh** que irá delante de él, y advierte: «*mi **shém** está en él*» (*Éxodo* 23:21).
 
-Pero esto es lo más sorprendente. Un poco más adelante, [[ʾAvřāhām]] canta, y en su canto llama a ==Dios mismo==: **ʾÉl**, **ʾÉl**, **ʾÉl**, **ʾÉl**, Yahōʾél. ==El mismo nombre sirve para el enviado y para el que lo envía.== El libro no lo explica, y la ONT no decide en su lugar.
+Pero esto es lo más sorprendente. Un poco más adelante, [[ʾAvřāhām]] canta, y en su canto llama a ==Dios mismo==: **ʾÉl**, **ʾÉl**, **ʾÉl**, **ʾÉl**, YahōʾÉl. ==El mismo nombre sirve para el enviado y para el que lo envía.== El libro no lo explica, y la ONT no decide en su lugar.
 
 ## Su rostro y su cargo
 
 Tiene el cuerpo de color de zafiro y el rostro como una piedra amarilla que brilla. Sus cabellos son blancos como la nieve. Lleva un turbante con los colores del arcoíris y sostiene un bastón de oro.
 
-Su cargo es ==mantener en paz lo que chocaría entre sí==. Calma a los vivientes que llevan el trono, les enseña el canto de la noche, contiene a los grandes monstruos de las aguas. Y anuncia que [[Mīkhāʾél]] está con él para bendecir a [[ʾAvřāhām]].
+Su cargo es ==mantener en paz lo que chocaría entre sí==. Calma a los vivientes que llevan el trono, les enseña el canto de la noche, contiene a los grandes monstruos de las aguas. Y anuncia que [[MīkhāʾÉl]] está con él para bendecir a [[ʾAvřāhām]].
 
 ## Ver también
 
-Los otros enviados con nombre: [[Mīkhāʾél]], [[Řāfāʾél]], [[Gavřīʾél]].
+Los otros enviados con nombre: [[MīkhāʾÉl]], [[ŘāfāʾÉl]], [[GavřīʾÉl]].
 
 Lo que él es: un **malʾākh**, un enviado. Y el **shém**, para lo que quiere decir llevar un nombre.
 
@@ -52,3 +52,5 @@ Lo que él es: un **malʾākh**, un enviado. Y el **shém**, para lo que quiere 
 — · *(ningún testigo hebreo)*
 
 El nombre solo nos llega por el eslavo de iglesia, a través de un griego perdido. No está atestiguada ninguna forma hebrea, y no se le puede atribuir ningún número. יַהוֹאֵל es una restitución de los estudiosos, a partir del eslavo *Iaoil*.
+
+Nature : messager

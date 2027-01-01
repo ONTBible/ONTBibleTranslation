@@ -1,4 +1,4 @@
-# Pəlāyāh
+# PəlāYāh
 
 ## Pronunciation
 
@@ -9,17 +9,17 @@
 
 ## The **Shém**
 
-(*Pəlāyāh* / פְּלָיָה). The name may mean “Yāh has set apart”, he has done something out of the ordinary. *Yāh* is a short form of **YHWH**.
+(*PəlāYāh* / פְּלָיָה). The name may mean “Yāh has set apart”, he has done something out of the ordinary. *Yāh* is a short form of **YHWH**.
 
 ## The third of the seven
 
-Pəlāyāh is a son of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], of the house of [[Dawid|Dāwid]]. He comes after [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]] and before [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] (*1 Chronicles* 3:24). In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a man with an almost identical name, [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], helps the people understand the law that is being read aloud (*Nehemiah* 8:7). It is written with one more letter, and nothing links the two men.
+PəlāYāh is a son of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], of the house of [[Dawid|Dāwid]]. He comes after [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]] and before [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] (*1 Chronicles* 3:24). In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a man with an almost identical name, [[Pelaʾyah-qui-explique-la-torah|PəlāʾYāh]], helps the people understand the law that is being read aloud (*Nehemiah* 8:7). It is written with one more letter, and nothing links the two men.
 
 ## See also
 
-House: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], the father.
+House: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], the father.
 
-Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] and [[ʿAnani|ʿĂnānī]].
+Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] and [[ʿAnani|ʿĂnānī]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾE
 — · פְּלָיָה
 
 Several people bear this name; the number 6411 belongs to all of them.
+
+Nature : personne

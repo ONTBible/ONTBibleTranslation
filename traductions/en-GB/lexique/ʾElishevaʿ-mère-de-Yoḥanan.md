@@ -13,7 +13,7 @@
 
 Two parts: *ʾÉlī* (אֵלִי), ==my **ʾÉl**==, and *shèvaʿ* (שֶׁבַע) — ==seven==, and it is also the root of ==to swear==. It is most often understood as “my **ʾÉl** is an oath”: the one people swear by. The text does not explain the name.
 
-Greek writes it *Elisabet* (Ἐλισάβετ), and ==it is the same **shém**== as that of the wife of [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. The Septuagint wrote the first one's name in almost the same way, *Elisabeth* (*Exodus* 6:23). *Luke* 1:5 presents [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]'s mother with care: wife of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén** of the division of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], ==and herself “of the daughters of [[ʾAharon|ʾAhăřon]]”==. So she bears the name of [[ʾAharon|ʾAhăřon]]'s wife, and she descends from him.
+Greek writes it *Elisabet* (Ἐλισάβετ), and ==it is the same **shém**== as that of the wife of [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. The Septuagint wrote the first one's name in almost the same way, *Elisabeth* (*Exodus* 6:23). *Luke* 1:5 presents [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]'s mother with care: wife of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], a **kohén** of the division of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]], ==and herself “of the daughters of [[ʾAharon|ʾAhăřon]]”==. So she bears the name of [[ʾAharon|ʾAhăřon]]'s wife, and she descends from him.
 
 ## Advanced in their days
 
@@ -23,7 +23,7 @@ She conceives, and she hides for five months (1:24). Then [[Miryam-mère-de-Yesh
 
 ## The child's name
 
-At the birth, on the eighth day, the relatives want to call the child after his father. ==She refuses==: “*no, he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (1:60). They object that no one among her relatives has this name. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who is mute, writes it on a tablet, and his mouth opens (1:61-64).
+At the birth, on the eighth day, the relatives want to call the child after his father. ==She refuses==: “*no, he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (1:60). They object that no one among her relatives has this name. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], who is mute, writes it on a tablet, and his mouth opens (1:61-64).
 
 ## In Greek
 
@@ -35,7 +35,7 @@ Our “Elizabeth” comes from there. In this form, you no longer hear *shèvaʿ
 
 ## See also
 
-Her house: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] her **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] her son; her relative [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Sāřāh]], whose old age she takes up again.
+Her house: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] her **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] her son; her relative [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Sāřāh]], whose old age she takes up again.
 
 The same **shém**, borne by the woman she descends from: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], the wife of [[ʾAhăřon]].
 
@@ -59,3 +59,5 @@ One other person bears it.
 G1665 · Ἐλισάβετ
 
 She comes to us only through the Greek of the Bəsōřōth, Ἐλισάβετ. In the Hebrew text, this name has the number 472, and it appears there only once, for ʾAhăřon's wife.
+
+Nature : personne

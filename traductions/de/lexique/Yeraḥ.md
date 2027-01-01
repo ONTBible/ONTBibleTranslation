@@ -35,3 +35,5 @@ Das Haus: [[Yoqtān]], der Vater; [[ʿÉvèř]], der Großvater. Die Nachbarn in
 ## Source
 
 3392 · יֶרַח
+
+Nature : personne · peuple

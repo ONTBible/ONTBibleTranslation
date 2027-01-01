@@ -44,3 +44,5 @@ The other end of the foundry: [[Sukkot|Sukkōth]]. The one who casts the bronze:
 ## Source
 
 6891 · צָרְתָן
+
+Nature : lieu

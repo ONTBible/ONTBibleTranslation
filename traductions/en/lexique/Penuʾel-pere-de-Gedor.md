@@ -1,4 +1,4 @@
-# Pənūʾél, father of Gədoř
+# PənūʾÉl, father of Gədoř
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל). The name means “the face of **ʾÉl**”, of God.
+(*PənūʾÉl* / פְּנוּאֵל). The name means “the face of **ʾÉl**”, of God.
 
 ## The same name as beside the river
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had struggled a whole night beside a river. In the morning, he called the spot by an almost identical name, Pənīʾél, “*for I have seen **ʾĔlohīm** face to face*” (*Genesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had struggled a whole night beside a river. In the morning, he called the spot by an almost identical name, PənīʾÉl, “*for I have seen **ʾĔlohīm** face to face*” (*Genesis* 32:31 (32:30)).
 
 The man of this entry lives in the tribe of [[Yehudah|Yəhūdāh]]. He is “*father of Gədoř*”, a town in the mountains, and he counts among the sons of [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chronicles* 4:4). So he is its founder, or its ancestor.
 
@@ -22,14 +22,14 @@ The man of this entry lives in the tribe of [[Yehudah|Yəhūdāh]]. He is “*fa
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] and [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Penuʾel-fils-de-Shashaq|Pənūʾél, son of Shāshāq]]
-- [[Penuʾel|Pənūʾél, father of Ḥannāh]]
+- [[Penuʾel-fils-de-Shashaq|PənūʾÉl, son of Shāshāq]]
+- [[Penuʾel|PənūʾÉl, father of Ḥannāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · פְּנוּאֵל
 
 Several people bear this name; the number 6439 belongs to all of them.
+
+Nature : personne

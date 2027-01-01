@@ -16,7 +16,7 @@ Los textos no dicen nunca ==de quién es gemelo==. El nombre designa un lazo al 
 
 ## Lo que hacen de ella las Bəsōřōth
 
-Aparece en las cuatro listas de los Doce (*Mateo* 10:3; *Marcos* 3:18; *Lucas* 6:15; *Hechos de los Apóstoles* 1:13), y en las tres primeras, justo al lado de [[Mattityahu|Mattithyāhū]]. Por lo demás, solo *Juan* lo hace hablar — tres veces, y cada vez ==para decir una cosa sencilla, en voz alta==.
+Aparece en las cuatro listas de los Doce (*Mateo* 10:3; *Marcos* 3:18; *Lucas* 6:15; *Hechos de los Apóstoles* 1:13), y en las tres primeras, justo al lado de [[Mattityahu|MattithYāhū]]. Por lo demás, solo *Juan* lo hace hablar — tres veces, y cada vez ==para decir una cosa sencilla, en voz alta==.
 
 La primera vez, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] decide volver a [[Yehudah|Yəhūdāh]], donde habían querido apedrearlo poco antes. Los demás le recuerdan el peligro. Toma dice: «*vamos nosotros también, para morir con él*» (*Juan* 11:16).
 
@@ -30,7 +30,7 @@ Lo encontramos una última vez a la orilla del lago, entre los que han vuelto a 
 
 ## Ver también
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Řivqāh]], por los primeros gemelos del corpus. [[Mattityahu|Mattithyāhū]], con quien las listas lo emparejan. [[Kéfāʾ]], con quien vuelve a la pesca. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Řivqāh]], por los primeros gemelos del corpus. [[Mattityahu|MattithYāhū]], con quien las listas lo emparejan. [[Kéfāʾ]], con quien vuelve a la pesca. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Cómo lo sabemos
 
@@ -52,3 +52,5 @@ Langue : araméen
 El nombre solo nos llega por el griego de las *Bəsōřōth*, Θωμᾶς, que transcribe una palabra aramea — y *Juan* la traduce enseguida al griego, Δίδυμος. ==No se le puede atribuir ningún número hebreo==, y la vocal exacta del arameo no se puede dar sin inventarla.
 
 Raíz: 8380 · *təʾōm*, el gemelo, que el texto hebreo trae cuatro veces: dos en el *Génesis* (25:24; 38:27), dos en el *Cantar de los Cantares*, para las crías gemelas de una gacela.
+
+Nature : personne

@@ -30,3 +30,5 @@ Zōḥéth（ゾーʿヘーㇲ゚）は、[[Yehudah|Yəhūdāh]]（イェ˘フ�
 ## Source
 
 2105 · זוֹחֵת
+
+Nature : personne

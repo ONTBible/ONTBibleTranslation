@@ -12,7 +12,7 @@
 
 ## Ein Name wie für Tsīqəlag
 
-In [[Tsiqlag|Tsīqəlag]] ist [[Dawid|Dāwid]] selbst ein Mann, der entkommen ist. [[Shaʾul-fils-de-Qish|Shāʾūl]] hat ihn von Versteck zu Versteck verfolgt. In diese Stadt kommt Pèlèt zu ihm, mit seinem Bruder [[Yeziʾel|Yəzīʾél]] (*1. Chronik* 12:3).
+In [[Tsiqlag|Tsīqəlag]] ist [[Dawid|Dāwid]] selbst ein Mann, der entkommen ist. [[Shaʾul-fils-de-Qish|Shāʾūl]] hat ihn von Versteck zu Versteck verfolgt. In diese Stadt kommt Pèlèt zu ihm, mit seinem Bruder [[Yeziʾel|YəzīʾÉl]] (*1. Chronik* 12:3).
 
 Sie sind Bogenschützen aus dem Stamm [[Binyamin|Binyāmin]]. Der Name [[ʿAzmawet-pere-de-Yeziʾel|ihres Vaters]] enthält das Wort „Tod“. Der des Sohnes spricht davon, mit dem Leben davonzukommen.
 
@@ -20,7 +20,7 @@ Sie sind Bogenschützen aus dem Stamm [[Binyamin|Binyāmin]]. Der Name [[ʿAzmaw
 
 Das Haus: [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]], der Vater.
 
-Der Bruder: [[Yeziʾel|Yəzīʾél]].
+Der Bruder: [[Yeziʾel|YəzīʾÉl]].
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · פֶּלֶט
 
 Mehrere Personen tragen diesen Namen; die Nummer 6404 gehört ihnen allen.
+
+Nature : personne

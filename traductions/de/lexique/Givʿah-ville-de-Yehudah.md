@@ -17,7 +17,7 @@
 
 Das Buch *Josua* führt Givʿāh unter zehn Städten im Bergland von [[Yehudah|Yəhūdāh]] auf, neben [[Maʿon-fils-de-Shammay|Māʿōn]], [[Karmel|Kařmèl]], [[Zif|Zīf]] und [[Timnah|Timnāh]] (*Josua* 15:55-57). Es erzählt nichts über sie.
 
-[[Shewaʾ|Shəwāʾ]] heißt „*Vater von* [[Givʿaʾ|Givʿāʾ]]“ (*1. Chronik* 2:49): Das ist vielleicht diese Stadt, mit einem anderen Buchstaben am Ende. Die **malkāh**, die Mutter des **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ist die Tochter von [[ʾUriʾel-de-Givʿah|ʾŪřīʾél aus Givʿāh]] (*2. Chronik* 13:2). Man weiß nicht, welches Givʿāh gemeint ist.
+[[Shewaʾ|Shəwāʾ]] heißt „*Vater von* [[Givʿaʾ|Givʿāʾ]]“ (*1. Chronik* 2:49): Das ist vielleicht diese Stadt, mit einem anderen Buchstaben am Ende. Die **malkāh**, die Mutter des **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], ist die Tochter von [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl aus Givʿāh]] (*2. Chronik* 13:2). Man weiß nicht, welches Givʿāh gemeint ist.
 
 Wo sie lag, ist nicht bekannt.
 
@@ -36,3 +36,5 @@ Die andere, viel berühmtere Stadt mit demselben Namen: [[Givʿah-de-Binyamin|Gi
 — · גִּבְעָה
 
 Die Nummer 1390 dient auch für [[Givʿah-de-Binyamin|Givʿāh]], die Stadt von [[Binyamin|Binyāmin]].
+
+Nature : lieu

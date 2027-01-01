@@ -44,3 +44,5 @@
 ## Source
 
 1052 · בֵּית שְׁאָן
+
+Nature : lieu

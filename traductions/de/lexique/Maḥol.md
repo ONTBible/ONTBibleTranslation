@@ -31,3 +31,5 @@ Die Kinder: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān]]
 ## Source
 
 4235 · מָחוֹל
+
+Nature : personne

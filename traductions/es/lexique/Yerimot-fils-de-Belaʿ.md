@@ -22,7 +22,7 @@ En el versículo siguiente, un hijo de [[Bekher-fils-de-Binyamin|Bèkhèř]], he
 
 Su casa: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], su padre.
 
-Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+Sus hermanos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
 
 ## El mismo nombre
 
@@ -32,8 +32,8 @@ Otras seis personas lo llevan.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, hijo de Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, hijo de Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, hijo de Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, hijo de ʿAzřīʾél]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, supervisor bajo Ḥizqiyyāhū]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, hijo de ʿAzřīʾÉl]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ Otras seis personas lo llevan.
 — · יְרִימוֹת
 
 Varias personas llevan este nombre; el número 3406 es el de todas ellas.
+
+Nature : personne

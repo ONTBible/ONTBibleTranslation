@@ -22,7 +22,7 @@ Der Name seiner Mutter wird nicht angegeben. Er selbst kommt sonst nirgends vor,
 
 Das Haus: [[Dawid|Dāwid]], der Vater.
 
-Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
+Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾA
 ## Source
 
 2984 · יִבְחָר
+
+Nature : personne

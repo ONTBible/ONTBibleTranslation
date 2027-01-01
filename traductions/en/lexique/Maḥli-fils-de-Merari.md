@@ -26,13 +26,13 @@ The house of [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] stops there. One chap
 
 More centuries pass. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is bringing a group back from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]]. He camps beside the river [[ʾAhawaʾ|ʾAhăwāʾ]], counts his people, and realizes that he has no one from the tribe of [[Lewi|Léwī]] to serve in the house of **ʾĔlohīm**.
 
-He sends for people. They bring him “*a wise man, of the sons of Maḥlī*”: [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], with his sons and his brothers, eighteen people (*Ezra* 8:18). ==The name of Maḥlī still serves, after the exile, to say where a man comes from.==
+He sends for people. They bring him “*a wise man, of the sons of Maḥlī*”: [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], with his sons and his brothers, eighteen people (*Ezra* 8:18). ==The name of Maḥlī still serves, after the exile, to say where a man comes from.==
 
 ## See also
 
 House: [[Merari|Məřāřī]], the father.
 
-Brothers: [[Mushi|Mūshī]] and [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Brothers: [[Mushi|Mūshī]] and [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 Children: [[Livni-fils-de-Maḥli|Livnī]], [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] and [[Qish-fils-de-Maḥli|Qīsh]].
 
@@ -54,3 +54,5 @@ One other person bears it.
 — · מַחְלִי
 
 Several people bear this name; the number 4249 belongs to all of them.
+
+Nature : personne

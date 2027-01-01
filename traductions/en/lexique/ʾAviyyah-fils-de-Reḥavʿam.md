@@ -1,4 +1,4 @@
-# ʾĂviyyāh, son of Řəḥavʿām
+# ʾĂviYYāh, son of Řəḥavʿām
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**. The book of *Kings* calls him *ʾĂviyyām*.
+(*ʾĂviYYāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**. The book of *Kings* calls him *ʾĂviyyām*.
 
 ## Chosen among his brothers
 
-His father [[Reḥavʿam|Řəḥavʿām]] is the king under whom [[Dawid|Dāwid]]'s kingdom was cut in two. He has many wives, but he prefers [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. ʾĂviyyāh is the first son she gives him.
+His father [[Reḥavʿam|Řəḥavʿām]] is the king under whom [[Dawid|Dāwid]]'s kingdom was cut in two. He has many wives, but he prefers [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. ʾĂviYYāh is the first son she gives him.
 
 He is not the eldest of the family. [[Reḥavʿam|Řəḥavʿām]] nevertheless puts him at the head of his brothers, because he wants to make him the **mèlèkh**, the king (*2 Chronicles* 11:22). He sends the others to fortified towns, with plenty of food.
 
-The mother's name raises a difficulty. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], daughter of [[ʾAvshalom|ʾAvshālōm]], in one passage. Two chapters later, she is called [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]], daughter of [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]] (*2 Chronicles* 13:2).
+The mother's name raises a difficulty. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], daughter of [[ʾAvshalom|ʾAvshālōm]], in one passage. Two chapters later, she is called [[Maʿakhah-mere-d-ʾAviyyah|MīkhāYāhū]], daughter of [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl]] (*2 Chronicles* 13:2).
 
 ## The speech on the mountain
 
-ʾĂviyyāh reigns three years in [[Yerushalayim|Yəřūshālayim]]. Facing him, [[Yarovʿam|Yāřovʿām]] governs the tribes of the north. War breaks out. The book counts four hundred thousand men on one side, eight hundred thousand on the other.
+ʾĂviYYāh reigns three years in [[Yerushalayim|Yəřūshālayim]]. Facing him, [[Yarovʿam|Yāřovʿām]] governs the tribes of the north. War breaks out. The book counts four hundred thousand men on one side, eight hundred thousand on the other.
 
-Before the battle, ʾĂviyyāh goes up on a height and shouts to the army facing him. **YHWH**, he says, has given the kingship to [[Dawid|Dāwid]], “*to him and to his sons, a **bəřīth** of salt*” (*2 Chronicles* 13:5). A **bəřīth** is a commitment that binds. Salt preserves: this one is meant to last.
+Before the battle, ʾĂviYYāh goes up on a height and shouts to the army facing him. **YHWH**, he says, has given the kingship to [[Dawid|Dāwid]], “*to him and to his sons, a **bəřīth** of salt*” (*2 Chronicles* 13:5). A **bəřīth** is a commitment that binds. Salt preserves: this one is meant to last.
 
 Then he accuses them. You have golden calves. You have driven out the **kohănīm**, those who serve **YHWH** in his house. He ends with a warning: “*Do not fight against **YHWH**, for you will not succeed*” (*2 Chronicles* 13:12).
 
@@ -33,7 +33,7 @@ Then he accuses them. You have golden calves. You have driven out the **kohănī
 
 While he is speaking, [[Yarovʿam|Yāřovʿām]] sends men behind him. The people of [[Yehudah|Yəhūdāh]] turn around: the enemy is in front and behind. They cry out to **YHWH**, the trumpets sound, the whole army gives a great shout.
 
-==Then **ʾĔlohīm** strikes [[Yarovʿam|Yāřovʿām]], and the army twice as large flees== (*2 Chronicles* 13:13-16). ʾĂviyyāh pursues it. He takes several towns, including [[Bet-ʾEl|Béth ʾÉl]], the very place where one of the golden calves stood.
+==Then **ʾĔlohīm** strikes [[Yarovʿam|Yāřovʿām]], and the army twice as large flees== (*2 Chronicles* 13:13-16). ʾĂviYYāh pursues it. He takes several towns, including [[Bet-ʾEl|Béth ʾÉl]], the very place where one of the golden calves stood.
 
 ## Two books, two portraits
 
@@ -47,7 +47,7 @@ He is buried in the city of [[Dawid|Dāwid]]. His son [[ʾAsaʾ|ʾĀsāʾ]] succ
 
 *ah-bee-AH* — the stress is on *AH*.
 
-*Matthew* 1:7 calls him (*Abia* / Ἀβιά). The Hebrew is (*ʾĂviyyāh* / אֲבִיָּה). The *v* becomes a *b*, and the *h* at the end, which is not heard, disappears. Greek adds nothing.
+*Matthew* 1:7 calls him (*Abia* / Ἀβιά). The Hebrew is (*ʾĂviYYāh* / אֲבִיָּה). The *v* becomes a *b*, and the *h* at the end, which is not heard, disappears. Greek adds nothing.
 
 In Hebrew, the name says “Yāh is my father”. In Greek, you can no longer hear it.
 
@@ -55,7 +55,7 @@ In Hebrew, the name says “Yāh is my father”. In Greek, you can no longer he
 
 Parents: [[Reḥavʿam|Řəḥavʿām]], the father, and [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the mother.
 
-Brothers and sisters: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Brothers and sisters: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 Son: [[ʾAsaʾ|ʾĀsāʾ]].
 
@@ -63,12 +63,12 @@ Son: [[ʾAsaʾ|ʾĀsāʾ]].
 
 Six other people bear it.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, wife of Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, son of Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, son of Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, son of Yāřovʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén of the eighth division]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén returned from Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, wife of Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, son of Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, son of ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, son of Yāřovʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén of the eighth division]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén returned from Bāvèl]]
 
 ## How we know this
 
@@ -84,3 +84,5 @@ Six other people bear it.
 G7 · Ἀβιά
 
 Several people bear this name; the number 29 belongs to all of them.
+
+Nature : personne

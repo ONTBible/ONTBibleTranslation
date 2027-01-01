@@ -27,3 +27,5 @@
 ## Source
 
 4450 · מִלֲלַי
+
+Nature : personne

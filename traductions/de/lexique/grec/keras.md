@@ -13,7 +13,7 @@
 
 Zuerst das Horn des Rindes. (*Keras* / κέρας) nennt auch, was man daraus macht: das Trinkhorn und das Horn, in das man bläst. Außerdem ist es ein Bild für die Kraft.
 
-Das Hebräische macht es genauso. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 51 von 57 verglichenen Stellen (*qèřèn* / קֶרֶן | *keras* / κέρας) wieder, das Horn. Ein Psalm nennt **YHWH** „*das Horn meiner Befreiung*“ (*Psalmen* 18:3 (18:2)). Diese Sprache spricht [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: **ʾĔlohīm** „*hat uns einen* keras *der Befreiung aufgerichtet im Haus von* [[Dawid|Dāwid]]“ (*Lukas* 1:69).
+Das Hebräische macht es genauso. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 51 von 57 verglichenen Stellen (*qèřèn* / קֶרֶן | *keras* / κέρας) wieder, das Horn. Ein Psalm nennt **YHWH** „*das Horn meiner Befreiung*“ (*Psalmen* 18:3 (18:2)). Diese Sprache spricht [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: **ʾĔlohīm** „*hat uns einen* keras *der Befreiung aufgerichtet im Haus von* [[Dawid|Dāwid]]“ (*Lukas* 1:69).
 
 ### Die Hörner der Offenbarung
 
@@ -23,7 +23,7 @@ Das Lamm hat sieben (*Offenbarung* 5:6). Ein anderes Tier hat zwei, „*wie ein 
 
 ### An den Ecken des Altars
 
-Der Altar der *Tōřāh* hat vier Hörner, eines an jeder Ecke (*Exodus* 27:2). Der Prinz [[ʾAdoniyyah|ʾĂdoniyyāhū]], der Angst vor dem König hat, läuft hin und hält sich an ihnen fest (*1. Könige* 1:50). In der Offenbarung kommt eine Stimme aus den *kerata* des goldenen Altars (*Offenbarung* 9:13).
+Der Altar der *Tōřāh* hat vier Hörner, eines an jeder Ecke (*Exodus* 27:2). Der Prinz [[ʾAdoniyyah|ʾĂdoniYYāhū]], der Angst vor dem König hat, läuft hin und hält sich an ihnen fest (*1. Könige* 1:50). In der Offenbarung kommt eine Stimme aus den *kerata* des goldenen Altars (*Offenbarung* 9:13).
 
 ## Woher wir das wissen
 

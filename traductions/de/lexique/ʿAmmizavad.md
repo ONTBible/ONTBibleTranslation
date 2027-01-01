@@ -15,11 +15,11 @@
 
 ## Der Sohn des Löwentöters
 
-Sein Vater [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] ist ein berühmter Kämpfer. An einem Schneetag stieg er in eine Grube hinab und tötete dort einen Löwen (*2. Samuel* 23:20). [[Dawid|Dāwid]] vertraut ihm die Truppe des dritten Monats an, 24.000 Männer. Aber [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] hat noch andere Aufgaben, und der Vers fügt hinzu: „*und in seiner Truppe ʿAmmīzāvād, sein Sohn*“ (*1. Chronik* 27:6). Er leitet sie wohl mit ihm oder an seiner Stelle.
+Sein Vater [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] ist ein berühmter Kämpfer. An einem Schneetag stieg er in eine Grube hinab und tötete dort einen Löwen (*2. Samuel* 23:20). [[Dawid|Dāwid]] vertraut ihm die Truppe des dritten Monats an, 24.000 Männer. Aber [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] hat noch andere Aufgaben, und der Vers fügt hinzu: „*und in seiner Truppe ʿAmmīzāvād, sein Sohn*“ (*1. Chronik* 27:6). Er leitet sie wohl mit ihm oder an seiner Stelle.
 
 ## Siehe auch
 
-Das Haus: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], der Vater.
+Das Haus: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], der Vater.
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Das Haus: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], der Vater.
 ## Source
 
 5990 · עַמִּיזָבָד
+
+Nature : personne

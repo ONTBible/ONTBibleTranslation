@@ -24,3 +24,5 @@ Die Söhne von Yaʿlāh stammen von einem Knecht des Königs [[Shelomoh|Shəlomo
 ## Source
 
 3279 · יַעְלָה
+
+Nature : personne

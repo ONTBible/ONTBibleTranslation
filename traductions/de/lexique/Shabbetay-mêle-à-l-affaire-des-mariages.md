@@ -15,7 +15,7 @@
 
 ## „Der Léwī“
 
-Von den vier Männern, die in diesem Vers genannt werden, ist Shabbəthay der einzige, dessen Stamm man angibt: Er ist „*der [[Lewi|Léwī]]*“. Mit [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] unterstützt er [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] und [[Yaḥzeyah|Yaḥzəyāh]] in der Sache der Ehen mit fremden Frauen (*Esra* 10:15). Man weiß nicht, ob sie sich dagegenstellten oder ob sie die Sache leiteten.
+Von den vier Männern, die in diesem Vers genannt werden, ist Shabbəthay der einzige, dessen Stamm man angibt: Er ist „*der [[Lewi|Léwī]]*“. Mit [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] unterstützt er [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] und [[Yaḥzeyah|YaḥzəYāh]] in der Sache der Ehen mit fremden Frauen (*Esra* 10:15). Man weiß nicht, ob sie sich dagegenstellten oder ob sie die Sache leiteten.
 
 Ein [[Shabbetay-qui-explique-la-torah|Shabbəthay]] erklärt später dem Volk die Weisungen von [[Mosheh|Moshèh]] (*Nehemia* 8:7). Der Name ist selten. Vielleicht ist er es.
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁבְּתַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 7678 gehört ihnen allen.
+
+Nature : personne

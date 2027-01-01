@@ -14,7 +14,7 @@ Der Text nennt ihn nie anders als nach seinem Land: *ʾĔlīfaz ha-[[Teman|Tém�
 
 ## Der Mann aus Témān
 
-[[Teman|Témān]] ist in *Genesis* 36 der Name des ältesten Sohnes des anderen [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], des Sohnes von [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:11), und der einer Gegend von [[ʾĔdōm]], über die [[Yirmeyahu|Yiřməyāhū]] fragt: „*Gibt es keine **ḥokhmāh** mehr in [[Teman|Témān]]?*“ (*Jeremia* 49:7). Das Buch *ʾIyyōv* stellt keine Abstammungsliste auf. Es gibt einen Namen und ein Land an, und ==der Leser von *Genesis* 36 erkennt beide wieder==. Es sagt nicht, dass es derselbe Mann ist.
+[[Teman|Témān]] ist in *Genesis* 36 der Name des ältesten Sohnes des anderen [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], des Sohnes von [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:11), und der einer Gegend von [[ʾĔdōm]], über die [[Yirmeyahu|YiřməYāhū]] fragt: „*Gibt es keine **ḥokhmāh** mehr in [[Teman|Témān]]?*“ (*Jeremia* 49:7). Das Buch *ʾIyyōv* stellt keine Abstammungsliste auf. Es gibt einen Namen und ein Land an, und ==der Leser von *Genesis* 36 erkennt beide wieder==. Es sagt nicht, dass es derselbe Mann ist.
 
 ## Sieben Tage ohne ein Wort
 
@@ -61,3 +61,5 @@ Eine weitere Person trägt ihn.
 — · אֱלִיפַז
 
 Die Wörterbücher führen diesen Namen unter der Nummer 464, der von ʾĔlīfaz, Sohn von ʿÉsāw: Dieser steht dort neunmal, der Freund von ʾIyyōv sechsmal.
+
+Nature : personne

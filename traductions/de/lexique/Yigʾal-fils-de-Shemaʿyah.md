@@ -1,4 +1,4 @@
-# Yigʾāl, Sohn von Shəmaʿyāh
+# Yigʾāl, Sohn von ShəmaʿYāh
 
 ## Aussprache
 
@@ -12,13 +12,13 @@
 
 ## Drei Männer, drei Zeiten
 
-[[Yigʾal-fils-de-Yosef|Der erste]] Yigʾāl ist einer der zwölf, die [[Mosheh|Moshèh]] aussendet, um das Land zu erkunden (*Numeri* 13:7). [[Yigʾal-fils-de-Natan|Der zweite]] ist ein Kämpfer von [[Dawid|Dāwid]] (*2. Samuel* 23:36). Dieser hier ist der letzte. Er stammt von [[Dawid|Dāwid]] ab und lebt nach der Rückkehr aus [[Bavel|Bāvèl]]. Er wird als zweiter Sohn von [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] genannt, nach [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] (*1. Chronik* 3:22).
+[[Yigʾal-fils-de-Yosef|Der erste]] Yigʾāl ist einer der zwölf, die [[Mosheh|Moshèh]] aussendet, um das Land zu erkunden (*Numeri* 13:7). [[Yigʾal-fils-de-Natan|Der zweite]] ist ein Kämpfer von [[Dawid|Dāwid]] (*2. Samuel* 23:36). Dieser hier ist der letzte. Er stammt von [[Dawid|Dāwid]] ab und lebt nach der Rückkehr aus [[Bavel|Bāvèl]]. Er wird als zweiter Sohn von [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]] genannt, nach [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] (*1. Chronik* 3:22).
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], der Vater.
+Das Haus: [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]], der Vater.
 
-Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] und [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
+Die Brüder: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] und [[Shafat-fils-de-Shemaʿyah|Shāfāt]].
 
 ## Derselbe Name
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · יִגְאָל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3008 gehört ihnen allen.
+
+Nature : personne

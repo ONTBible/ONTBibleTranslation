@@ -22,7 +22,7 @@ An vierundzwanzig Stellen steht im Hebräischen **tsèdèq**, die gerechte Ordnu
 
 ### Menschen, und was ihnen zusteht
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] „*waren beide* dikaioi *vor* **ʾĔlohīm**“ (*Lukas* 1:6). Auch [[Yosef-epoux-de-Miryam|Yōséf]] ist es, „*da er* dikaios *war und sie nicht bloßstellen wollte*“: Er will [[Miryam-mère-de-Yeshuaʿ|Miřyām]] heimlich fortschicken (*Matthäus* 1:19). Das Griechische sagt nicht, ob er es tut, weil er **tsaddīq** ist, oder obwohl er es ist.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] „*waren beide* dikaioi *vor* **ʾĔlohīm**“ (*Lukas* 1:6). Auch [[Yosef-epoux-de-Miryam|Yōséf]] ist es, „*da er* dikaios *war und sie nicht bloßstellen wollte*“: Er will [[Miryam-mère-de-Yeshuaʿ|Miřyām]] heimlich fortschicken (*Matthäus* 1:19). Das Griechische sagt nicht, ob er es tut, weil er **tsaddīq** ist, oder obwohl er es ist.
 
 Das Wort gilt auch für eine Sache, die angemessen ist. Der Besitzer eines Weinbergs verspricht Arbeitern: „*Was* dikaion *ist, werde ich euch geben*“ (*Matthäus* 20:4).
 

@@ -36,7 +36,7 @@ Las dos escenas están escritas con las mismas palabras. En el Sīnay, la **kāv
 
 Y mucho más tarde, en la *Bəřīth Ḥădāshāh*, la asamblea del desierto y la de los discípulos llevarán la misma palabra griega, *ekklēsia*. Es la que la Septuaginta emplea más a menudo para **qāhāl**.
 
-Una montaña, luego una tienda. El fin, en cambio, ya se había dicho: «*moraré en medio de los hijos de [[Yisraʾel|Yisřāʾél]]*» (*Éxodo* 29:45). ==La cima no era la meta.==
+Una montaña, luego una tienda. El fin, en cambio, ya se había dicho: «*moraré en medio de los hijos de [[Yisraʾel|YisřāʾÉl]]*» (*Éxodo* 29:45). ==La cima no era la meta.==
 
 ## En griego
 
@@ -66,3 +66,5 @@ Sīnay
 
 5514 · סִינַי
 G4614 · Σινᾶ
+
+Nature : lieu

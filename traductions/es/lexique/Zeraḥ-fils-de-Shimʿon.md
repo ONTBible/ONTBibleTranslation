@@ -27,7 +27,7 @@ Pero su tribu se ha reducido mucho. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] cont
 
 Su casa: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], su padre.
 
-Sus hermanos: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] y [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Sus hermanos: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] y [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## El mismo nombre
 
@@ -35,7 +35,7 @@ Otras cinco personas lo llevan.
 
 - [[Zeraḥ-de-Kush|Zèřaḥ de Kūsh]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, hijo de Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, hijo de Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, hijo de ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, hijo de ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, padre de Yōvāv]]
 
@@ -51,3 +51,5 @@ Otras cinco personas lo llevan.
 — · זֶרַח
 
 Varias personas llevan este nombre; el número 2226 es el de todas ellas.
+
+Nature : personne

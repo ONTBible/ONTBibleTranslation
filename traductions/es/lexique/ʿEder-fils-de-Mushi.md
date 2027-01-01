@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · עֵדֶר
 
 El número 5740 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

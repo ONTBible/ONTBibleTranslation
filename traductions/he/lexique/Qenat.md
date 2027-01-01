@@ -33,3 +33,5 @@
 ## Source
 
 7079 · קְנָת
+
+Nature : lieu

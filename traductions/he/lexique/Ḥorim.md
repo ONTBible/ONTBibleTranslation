@@ -52,3 +52,5 @@
 ## Source
 
 2752 · חֹרִי
+
+Nature : peuple

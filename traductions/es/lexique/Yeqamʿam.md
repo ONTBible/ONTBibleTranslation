@@ -15,13 +15,13 @@
 
 ## Cuarto de cuatro
 
-Yəqamʿām cierra dos veces la misma lista, la de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 23:19 y 24:23). [[Yeriyyahu|Yəřiyyāhū]] la abre. Son [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] inscribe, al final de su vida, para el servicio de la casa de **YHWH**. Ser el cuarto cuenta poco: en el sorteo, «*el jefe está en igualdad con su hermano más joven*» (*1 Crónicas* 24:31). Nadie más lleva su nombre en la Biblia.
+Yəqamʿām cierra dos veces la misma lista, la de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 23:19 y 24:23). [[Yeriyyahu|YəřiYYāhū]] la abre. Son [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] inscribe, al final de su vida, para el servicio de la casa de **YHWH**. Ser el cuarto cuenta poco: en el sorteo, «*el jefe está en igualdad con su hermano más joven*» (*1 Crónicas* 24:31). Nadie más lleva su nombre en la Biblia.
 
 ## Ver también
 
 Su casa: [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], su padre.
 
-Sus hermanos: [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]] y [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]].
+Sus hermanos: [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]] y [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmař
 ## Source
 
 3360 · יְקַמְעָם
+
+Nature : personne

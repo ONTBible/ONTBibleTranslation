@@ -10,7 +10,7 @@
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ist die Verbindung fest: 38 von 41 verglichenen Stellen geben (*dəvash* / דְּבַשׁ | *meli* / μέλι) wieder. Es ist der Honig des versprochenen Landes, „*eine* **ʾèřèts**, *die von Milch und* dəvash *fließt*“ (*Deuteronomium* 6:3).
 
-In der *Offenbarung* wird ein kleines Buch gegessen: „*Es war in meinem Mund süß wie* meli“, und danach bitter im Bauch (*Offenbarung* 10:10). Auch [[Yeḥezqeʾl|Yəḥèzqéʾl]] hatte eine Schriftrolle gegessen und sie süß gefunden „*wie* dəvash“ (*Ezechiel* 3:3).
+In der *Offenbarung* wird ein kleines Buch gegessen: „*Es war in meinem Mund süß wie* meli“, und danach bitter im Bauch (*Offenbarung* 10:10). Auch [[Yeḥezqeʾl|YəḥèzqÉʾl]] hatte eine Schriftrolle gegessen und sie süß gefunden „*wie* dəvash“ (*Ezechiel* 3:3).
 
 ## Woher wir das wissen
 

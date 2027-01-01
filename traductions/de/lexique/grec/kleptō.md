@@ -14,7 +14,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt e
 
 ### Einen Menschen stehlen
 
-Im Hebräischen kann man auch einen Menschen „stehlen“, den man mitnimmt: Die Männer von [[Yisraʾel|Yisřāʾél]] fragen, warum die von [[Yehudah|Yəhūdāh]] den König „gestohlen“ haben (*2. Samuel* 19:42).
+Im Hebräischen kann man auch einen Menschen „stehlen“, den man mitnimmt: Die Männer von [[Yisraʾel|YisřāʾÉl]] fragen, warum die von [[Yehudah|Yəhūdāh]] den König „gestohlen“ haben (*2. Samuel* 19:42).
 
 Bei *Matthäus* geht es um einen Toten. Oberhäupter der **kohănīm** und [[Farisaioi|Pəřūshīm]] fürchten, dass die Jünger kommen und den Leichnam *kleptein* (*Matthäus* 27:64). Hinterher bezahlen die Oberhäupter der **kohănīm** Soldaten, damit sie erzählen, genau das sei geschehen, nachts, während sie schliefen (*Matthäus* 28:13).
 

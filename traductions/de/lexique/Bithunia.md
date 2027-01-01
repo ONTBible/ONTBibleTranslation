@@ -40,3 +40,5 @@ Die vier anderen Länder des Briefes: [[Pontos]], [[Galatia]], [[Kappadokia]], [
 ## Source
 
 G978 · Βιθυνία
+
+Nature : lieu

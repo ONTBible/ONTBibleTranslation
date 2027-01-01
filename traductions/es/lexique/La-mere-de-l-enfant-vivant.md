@@ -14,7 +14,7 @@ El rey manda traer una espada: «*Corten en dos al niño vivo*» (*1 Reyes* 3:25
 
 Solo entonces se la reconoce. «*Sus entrañas ardían por su hijo*» (*1 Reyes* 3:26). Dice: «*Te lo ruego, mi señor, denle a ella el niño vivo, ¡no lo hagan morir!*» ==Prefiere perderlo a que lo maten.==
 
-El rey decide con las palabras de ella: «*Denle a ella el niño vivo, no lo hagan morir. Ella es su madre*» (*1 Reyes* 3:27). Todo [[Yisraʾel|Yisřāʾél]] oye hablar de este **mishpāt**, esa decisión que devuelve las cosas a su lugar. De ella y del pequeño no se sabe qué siguió.
+El rey decide con las palabras de ella: «*Denle a ella el niño vivo, no lo hagan morir. Ella es su madre*» (*1 Reyes* 3:27). Todo [[Yisraʾel|YisřāʾÉl]] oye hablar de este **mishpāt**, esa decisión que devuelve las cosas a su lugar. De ella y del pequeño no se sabe qué siguió.
 
 ## Cómo lo sabemos
 
@@ -23,3 +23,5 @@ El rey decide con las palabras de ella: «*Denle a ella el niño vivo, no lo hag
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

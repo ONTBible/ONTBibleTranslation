@@ -14,13 +14,13 @@
 
 ## From Moshèh down to him
 
-Shəlomōth descends from [[Mosheh|Moshèh]] through his second son, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. The book gives the whole line, from father to son, down to him (*1 Chronicles* 26:25). Another descendant of [[Mosheh|Moshèh]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], is the head of the treasuries. Shəlomōth receives a precise part of this charge: the things set apart for **YHWH**.
+Shəlomōth descends from [[Mosheh|Moshèh]] through his second son, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. The book gives the whole line, from father to son, down to him (*1 Chronicles* 26:25). Another descendant of [[Mosheh|Moshèh]], [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], is the head of the treasuries. Shəlomōth receives a precise part of this charge: the things set apart for **YHWH**.
 
 ## The plunder of four leaders
 
 When a war leader won, he could offer a share of the plunder. These gifts served to keep the house of **YHWH** in good repair (*1 Chronicles* 26:27). [[Dawid|Dāwid]] gave some, and so did his **sāřīm**, the commanders of his army.
 
-The store also keeps older gifts. The text mentions four names: [[Shemuʾel|Shəmūʾél]], the one who sees; [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh**; [[ʾAvner|ʾAvnéř]], his general; [[Yoʾav|Yōʾāv]], the general of [[Dawid|Dāwid]] (*1 Chronicles* 26:28). While they were alive, several of these men fought one another. [[Yoʾav|Yōʾāv]] even killed [[ʾAvner|ʾAvnéř]] (*2 Samuel* 3:27). ==Their gifts are stored together, in the hands of Shəlomōth and his brothers.== In this last verse, his name is written Shəlomīth.
+The store also keeps older gifts. The text mentions four names: [[Shemuʾel|ShəmūʾÉl]], the one who sees; [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh**; [[ʾAvner|ʾAvnéř]], his general; [[Yoʾav|Yōʾāv]], the general of [[Dawid|Dāwid]] (*1 Chronicles* 26:28). While they were alive, several of these men fought one another. [[Yoʾav|Yōʾāv]] even killed [[ʾAvner|ʾAvnéř]] (*2 Samuel* 3:27). ==Their gifts are stored together, in the hands of Shəlomōth and his brothers.== In this last verse, his name is written Shəlomīth.
 
 ## See also
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · שְׁלֹמוֹת
 
 Several people bear this name; the number 8013 belongs to all of them.
+
+Nature : personne

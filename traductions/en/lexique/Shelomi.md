@@ -30,3 +30,5 @@ Son: [[ʾAḥihud|ʾĂḥīhūd]].
 ## Source
 
 8015 · שְׁלֹמִי
+
+Nature : personne

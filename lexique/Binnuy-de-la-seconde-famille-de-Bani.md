@@ -21,7 +21,7 @@ Trois autres personnes le portent.
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy de la famille de Paḥath Mōʾāv]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy, fils de Ḥénādād]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, père de Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, père de NōʿadYāh]]
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Trois autres personnes le portent.
 — · בִּנּוּי
 
 Plusieurs personnes portent ce nom ; le numéro 1131 est le leur à toutes.
+
+Nature : personne

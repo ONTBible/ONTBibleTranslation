@@ -1,4 +1,4 @@
-# Nəthanyāhū, Vater von Yəhūdī
+# NəthanYāhū, Vater von Yəhūdī
 
 ## Aussprache
 
@@ -12,17 +12,17 @@
 
 ## Der **Shém**
 
-(*Nəthanyāhū* / נְתַנְיָהוּ) bedeutet „Yāhū hat gegeben“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*NəthanYāhū* / נְתַנְיָהוּ) bedeutet „Yāhū hat gegeben“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Der Vater des Vorlesers
 
-Nəthanyāhū ist der Vater von [[Yehudi|Yəhūdī]], dem Mann, den man schickt, um die Rolle von [[Yirmeyahu|Yiřməyāhū]] zu holen, und der sie dem **mèlèkh** vorlesen wird, während man sie verbrennt.
+NəthanYāhū ist der Vater von [[Yehudi|Yəhūdī]], dem Mann, den man schickt, um die Rolle von [[Yirmeyahu|YiřməYāhū]] zu holen, und der sie dem **mèlèkh** vorlesen wird, während man sie verbrennt.
 
-Der Text nennt auch den Namen seines eigenen Vaters, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], und den seines Großvaters, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jeremia* 36:14). Die Familie war im Palast wohl bekannt. Mehr weiß man nicht über sie.
+Der Text nennt auch den Namen seines eigenen Vaters, [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], und den seines Großvaters, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jeremia* 36:14). Die Familie war im Palast wohl bekannt. Mehr weiß man nicht über sie.
 
 ## Siehe auch
 
-Das Haus: [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], der Vater.
+Das Haus: [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], der Vater.
 
 Der Sohn: [[Yehudi|Yəhūdī]].
 
@@ -30,7 +30,7 @@ Der Sohn: [[Yehudi|Yəhūdī]].
 
 Eine weitere Person trägt ihn.
 
-- [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū aus dem Stamm Léwī]]
+- [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū aus dem Stamm Léwī]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · נְתַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5418 gehört ihnen allen.
+
+Nature : personne

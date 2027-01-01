@@ -43,3 +43,5 @@ Otras cuatro personas lo llevan.
 — · יוֹבָב
 
 Varias personas llevan este nombre; el número 3103 es el de todas ellas.
+
+Nature : personne

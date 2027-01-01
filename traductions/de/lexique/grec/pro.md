@@ -28,7 +28,7 @@ Das zweite ist *lifné*, ==„vor dem Gesicht von“==. „*Seht, ich schicke me
 
 ### Beide in einem einzigen Vers
 
-Als [[Yirmeyahu|Yiřməyāhū]] berufen wird, stehen beide Wörter beisammen. „*Bevor du aus dem Schoß kamst, habe ich dich abgesondert; zum* **nāvīʾ** *für die* **gōyim** *habe ich dich gegeben*“ (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jeremia* 1:5.
+Als [[Yirmeyahu|YiřməYāhū]] berufen wird, stehen beide Wörter beisammen. „*Bevor du aus dem Schoß kamst, habe ich dich abgesondert; zum* **nāvīʾ** *für die* **gōyim** *habe ich dich gegeben*“ (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jeremia* 1:5.
 
 Ebenso beginnt der Vers: „*Bevor ich dich im Bauch formte, habe ich dich gekannt*“. Das Griechische setzt dort also ==drei *pro*==: zwei für die beiden *tèřèm* und eines, das in *profētēs* steckt, dem Namen des **nāvīʾ**. Das Hebräische hat keines. Es sagt zweimal „noch nicht“ und dann einen Namen, der nicht von Zeit spricht.
 

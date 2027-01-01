@@ -10,7 +10,7 @@
 
 Deux personnes ne sont pas d'accord, et cela se dit à voix haute. L'(*antilogia* / ἀντιλογία) va de l'objection à la querelle.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 17 emplois ont été comparés. Sept fois, l'hébreu a (*řīv* / רִיב | *antilogia* / ἀντιλογία), la dispute, celle aussi que l'on porte devant des juges. Six fois, il a *məřīvāh*, de la même famille. C'est le nom des eaux où [[Yisraʾel|Yisřāʾél]] querella **YHWH** au désert (*Nombres* 20:13).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 17 emplois ont été comparés. Sept fois, l'hébreu a (*řīv* / רִיב | *antilogia* / ἀντιλογία), la dispute, celle aussi que l'on porte devant des juges. Six fois, il a *məřīvāh*, de la même famille. C'est le nom des eaux où [[Yisraʾel|YisřāʾÉl]] querella **YHWH** au désert (*Nombres* 20:13).
 
 La lettre aux Hébreux connaît le litige : entre les hommes, le serment met fin « *à toute* antilogias » (*Hébreux* 6:16). « *Sans aucune* antilogias » veut dire « sans discussion possible » (*Hébreux* 7:7). Plus loin, le mot durcit : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a supporté « *une telle* antilogian » de la part de ceux qui manquent la cible (*Hébreux* 12:3).
 

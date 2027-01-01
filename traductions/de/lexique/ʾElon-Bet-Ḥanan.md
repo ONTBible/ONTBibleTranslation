@@ -34,3 +34,5 @@ Der Verwalter: [[Ben-Deqer|Bèn-Dèqèř]]. Die anderen Städte: [[Maqats|Māqat
 ## Source
 
 358 · אֵילוֹן בֵּית חָנָן
+
+Nature : lieu

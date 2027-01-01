@@ -22,11 +22,11 @@ La pierre est déjà roulée. Un jeune homme en robe blanche leur dit que [[Yesh
 
 ## La mère des fils de Zavday ?
 
-À la même place, *Matthieu* cite une troisième femme sans donner son nom : la mère des fils de [[Zavday]] (*Matthieu* 27:56). C'est elle qui avait demandé pour ses deux fils les places à droite et à gauche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 20:20-21). Beaucoup pensent que c'est Salōmē. Aucun verset ne le dit.
+À la même place, *Matthieu* cite une troisième femme sans donner son nom : [[La-mere-des-fils-de-Zavday|la mère des fils]] de [[Zavday]] (*Matthieu* 27:56). C'est elle qui avait demandé pour ses deux fils les places à droite et à gauche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 20:20-21). Beaucoup pensent que c'est Salōmē. Aucun verset ne le dit.
 
 ## Voir aussi
 
-Son **ʾīsh** : [[Zavday]].
+Son **ʾīsh**, peut-être : [[Zavday]].
 
 ## Le même nom
 
@@ -45,3 +45,5 @@ Une autre personne le porte.
 G4539 · Σαλώμη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σαλώμη.
+
+Nature : personne

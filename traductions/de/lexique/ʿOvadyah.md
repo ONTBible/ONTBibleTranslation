@@ -1,4 +1,4 @@
-# ʿOvadyāh, der nāvīʾ
+# ʿOvadYāh, der nāvīʾ
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==der, der dient==, und *Yāh*. ==Der, der **YHWH** dient.== Das Verb ist *ʿāvad* (עָבַד), das des Dienstes im Heiligtum: was die [[Lewi|Ləwiyyim]] für das Zelt tun und der **ʾĀdām** im Garten. Ein ==Knecht== im Sinn eines Amtes, nicht eines Standes.
+(*ʿOvadYāh* / עֹבַדְיָה) — *ʿōvéd*, ==der, der dient==, und *Yāh*. ==Der, der **YHWH** dient.== Das Verb ist *ʿāvad* (עָבַד), das des Dienstes im Heiligtum: was die [[Lewi|Ləwiyyim]] für das Zelt tun und der **ʾĀdām** im Garten. Ein ==Knecht== im Sinn eines Amtes, nicht eines Standes.
 
 ## Ein Dutzend Männer mit diesem Namen
 
-Die hebräische Bibel gibt ihn ==einem Dutzend Männern==. Einer von ihnen, [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]], ist der Verwalter des Palastes von [[ʾAḥʾāv]]: Er versteckt hundert **nəvīʾīm**, um sie zu retten (*1. Könige* 18:4).
+Die hebräische Bibel gibt ihn ==einem Dutzend Männern==. Einer von ihnen, [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]], ist der Verwalter des Palastes von [[ʾAḥʾāv]]: Er versteckt hundert **nəvīʾīm**, um sie zu retten (*1. Könige* 18:4).
 
 ## Der nāvīʾ des Buches
 
-Dieser hier ist ==der **nāvīʾ**==, dessen Namen das Buch trägt: „*Vision von ʿOvadyāh*“ (*Obadja* 1:1). Kein Vater, keine Stadt, kein Datum. ==Einundzwanzig Verse==, das kürzeste Buch der hebräischen Bibel, ganz gegen [[ʾĔdōm]] gerichtet — den Bruder, der zugesehen hat, wie [[Yerushalayim|Yəřūshālayim]] fiel, und sich an die Wegkreuzungen stellte, um den Entkommenen die Flucht abzuschneiden.
+Dieser hier ist ==der **nāvīʾ**==, dessen Namen das Buch trägt: „*Vision von ʿOvadYāh*“ (*Obadja* 1:1). Kein Vater, keine Stadt, kein Datum. ==Einundzwanzig Verse==, das kürzeste Buch der hebräischen Bibel, ganz gegen [[ʾĔdōm]] gerichtet — den Bruder, der zugesehen hat, wie [[Yerushalayim|Yəřūshālayim]] fiel, und sich an die Wegkreuzungen stellte, um den Entkommenen die Flucht abzuschneiden.
 
-Ein Teil seines Spruchs findet sich fast Wort für Wort bei [[Yirmeyahu|Yiřməyāhū]] (*Jeremia* 49:7-22). Und das Buch endet mit einer kurzen Zeile: ==Die **məlūkhāh** wird **YHWH** gehören== (*Obadja* 1:21).
+Ein Teil seines Spruchs findet sich fast Wort für Wort bei [[Yirmeyahu|YiřməYāhū]] (*Jeremia* 49:7-22). Und das Buch endet mit einer kurzen Zeile: ==Die **məlūkhāh** wird **YHWH** gehören== (*Obadja* 1:21).
 
 ## Ein einziger Mann?
 
@@ -34,18 +34,18 @@ Gegen wen das Buch sich richtet: [[ʾĔdōm]], [[ʿÉsāw]].
 
 Acht weitere Personen tragen ihn.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, Nachkomme von Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, das zweite der Oberhäupter von Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, Sohn von ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, Sohn von Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, Sohn von Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, Sohn von Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén, der die Verpflichtung besiegelt]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, Nachkomme von Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, das zweite der Oberhäupter von Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, Sohn von ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, Sohn von ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, Sohn von YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, Sohn von YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén, der die Verpflichtung besiegelt]]
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zwanzigmal, in einer langen Form, *ʿOvadyāhū*, und einer kurzen. Der Verwalter trägt immer die lange, der **nāvīʾ** die kurze.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zwanzigmal, in einer langen Form, *ʿOvadYāhū*, und einer kurzen. Der Verwalter trägt immer die lange, der **nāvīʾ** die kurze.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עֹבַדְיָה: „Knecht von Yāh“. Sie unterscheiden den Verwalter, den **nāvīʾ** und etwa zehn weitere Männer. Das Phönizische hat Namen, die ebenso gebaut sind, „Knecht von Baʿal“.
 - [Der Talmud von Bāvèl, *Sanhédrin* 39b](https://www.come-and-hear.com/sanhedrin/sanhedrin_39.html), in der Übersetzung von Soncino, für den Mann aus ʾĔdōm und für den Anteil eines **nāvīʾ**, der dem Verwalter gegeben wurde.
 
@@ -58,3 +58,5 @@ Acht weitere Personen tragen ihn.
 — · עֹבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

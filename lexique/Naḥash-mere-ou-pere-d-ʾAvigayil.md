@@ -15,7 +15,7 @@
 
 Le nom vient en passant, pour présenter [[ʿAmasaʾ|ʿĂmāsāʾ]], le nouveau chef de l'armée d'[[ʾAvshalom|ʾAvshālōm]]. Sa mère est « [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]*, fille de Nāḥāsh, sœur de [[Tseruyah|Tsəřūyāh]]* » (*2 Samuel* 17:25).
 
-Ailleurs, [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] et [[Tseruyah|Tsəřūyāh]] sont les sœurs de [[Dawid|Dāwid]], dont le père s'appelle [[Yishai|Yishay]] (*1 Chroniques* 2:16). Comment accorder les deux ? Nāḥāsh est peut-être la **ʾishshāh** de [[Yishai|Yishay]], donc leur mère. Ou bien c'est un homme, le premier mari de leur mère. Le texte ne tranche pas.
+Ailleurs, [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] et [[Tseruyah|Tsəřūyāh]] sont les sœurs de [[Dawid|Dāwid]], dont le père s'appelle [[Yishai|Yishay]] (*1 Chroniques* 2:16). Comment accorder les deux ? Nāḥāsh est peut-être la **ʾishshāh** de [[Yishai|Yishay]], donc [[La-mere-de-Dawid|leur mère]]. Ou bien c'est un homme, le premier mari de leur mère. Le texte ne tranche pas.
 
 ## Voir aussi
 
@@ -41,3 +41,5 @@ Trois autres personnes le portent.
 — · נָחָשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 5176 est le leur à toutes.
+
+Nature : personne

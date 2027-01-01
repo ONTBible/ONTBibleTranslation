@@ -27,3 +27,5 @@ Später glaubt er dem Steuermann mehr als [[Shaʾul-de-Tarsos|Shāʾūl]], und s
 G2457 · Ἰούλιος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰούλιος.
+
+Nature : personne

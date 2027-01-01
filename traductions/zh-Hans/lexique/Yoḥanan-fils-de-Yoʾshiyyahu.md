@@ -1,4 +1,4 @@
-# Yōḥānān（约¯海¯纳¯恩），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子
+# Yōḥānān（约¯海¯纳¯恩），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子
 
 ## 读音
 
@@ -13,7 +13,7 @@
 
 ## 没有作王的长子
 
-他是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的头一个儿子。名单说得很清楚：“*长子 Yōḥānān*（约¯海¯纳¯恩）”（*历代志上* 3:15）。
+他是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的头一个儿子。名单说得很清楚：“*长子 Yōḥānān*（约¯海¯纳¯恩）”（*历代志上* 3:15）。
 
 父亲战死以后，接位的通常是长子。可是被立为 **mèlèkh**（麦列赫）的，是另一个儿子 [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹；*列王纪下* 23:30）。后来他还有两个兄弟作了王。Yōḥānān（约¯海¯纳¯恩）呢，再也没有一个字。
 
@@ -21,7 +21,7 @@
 
 ## 另见
 
-家人：父亲 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
+家人：父亲 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）。
 
 ## 同名的人
 
@@ -33,10 +33,10 @@
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（约¯海¯纳¯恩），Rēsa（唻¯萨）的儿子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（约¯海¯纳¯恩），Yōyādāʿ（约¯雅¯达¯鄂）的儿子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（约¯海¯纳¯恩），Zavday（扎弗达伊）的儿子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），Zəkhařyāh（泽桦尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（约¯海¯纳¯恩），ZəkhařYāh（泽桦尔雅¯°）的儿子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（约¯海¯纳¯恩），ha-Qātān（哈-喀¯塔¯恩）的儿子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（约¯海¯纳¯恩），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（约¯海¯纳¯恩），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（约¯海¯纳¯恩），Gād（加¯德）的第八位首领]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（约¯海¯纳¯恩），Kéfāʾ（凯法¯′）的父亲]]
 
@@ -52,3 +52,5 @@
 — · יוֹחָנָן
 
 叫这个名字的不止一个人；编号 3110 是他们共用的。
+
+Nature : personne

@@ -21,7 +21,7 @@
 
 ## 息子たちの代を待たずに、長となる
 
-腹違いの兄弟[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（エ˘リ゚ーファㇲ゙）と[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）の家では、*ʾallūf*、氏族の長という称号は、その子どもたちのものになります。[[ʾOholivamah|ʾOhŏlīvāmāh]]（オホ˘リ゚ーヴァーマー）の息子たちの場合は、本人がそれを帯びます。「*ʾallūfのYəʿūsh（イェ˘ʿウーㇱ）、ʾallūfの[[Yaʿlam|Yaʿlām]]（ヤʿァラ゚ーㇺ）、ʾallūfの[[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*（ʿコラʿㇵ）」（*創世記* 36:18）。
+腹違いの兄弟[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（エ˘リ゚ーファㇲ゙）と[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）の家では、*ʾallūf*、氏族の長という称号は、その子どもたちのものになります。[[ʾOholivamah|ʾOhŏlīvāmāh]]（オホ˘リ゚ーヴァーマー）の息子たちの場合は、本人がそれを帯びます。「*ʾallūfのYəʿūsh（イェ˘ʿウーㇱ）、ʾallūfの[[Yaʿlam|Yaʿlām]]（ヤʿァラ゚ーㇺ）、ʾallūfの[[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*（ʿコラʿㇵ）」（*創世記* 36:18）。
 
 ## 二通りに書かれる名
 
@@ -31,7 +31,7 @@
 
 両親：父[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）、母[[ʾOholivamah|ʾOhŏlīvāmāh]]（オホ˘リ゚ーヴァーマー）。
 
-兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（エ˘リ゚ーファㇲ゙）、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）、[[Yaʿlam|Yaʿlām]]（ヤʿァラ゚ーㇺ）、[[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]（ʿコラʿㇵ）。
+兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（エ˘リ゚ーファㇲ゙）、[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）、[[Yaʿlam|Yaʿlām]]（ヤʿァラ゚ーㇺ）、[[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]（ʿコラʿㇵ）。
 
 ## 同じ名の人
 
@@ -53,3 +53,5 @@
 — · יְעוּשׁ
 
 この名を持つ人は何人もいます。3266番は、その全員に共通の番号です。
+
+Nature : personne

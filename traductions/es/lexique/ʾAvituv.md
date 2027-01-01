@@ -30,3 +30,5 @@ Sus hermanos: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[
 ## Source
 
 36 · אֲבִיטוּב
+
+Nature : personne

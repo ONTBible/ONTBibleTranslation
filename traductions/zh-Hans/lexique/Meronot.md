@@ -13,15 +13,15 @@
 
 ## 两个从那里来的人
 
-第一个叫 [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]（业合得雅¯胡¯）。他掌管 [[Dawid|Dāwid]]（达¯威德）的母驴（*历代志上* 27:30）。
+第一个叫 [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]（业合得雅¯胡¯）。他掌管 [[Dawid|Dāwid]]（达¯威德）的母驴（*历代志上* 27:30）。
 
-第二个生活在几百年以后。[[Yadon|Yādōn]]（雅¯多¯恩）修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，旁边是 [[Melatyah|Məlatyāh]]（默拉特雅¯°），还有 [[Givʿon|Givʿōn]]（吉弗俄¯恩）和 [[Mitspah|Mitspāh]]（米茨帕¯°）的人（*尼希米记* 3:7）。
+第二个生活在几百年以后。[[Yadon|Yādōn]]（雅¯多¯恩）修 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，旁边是 [[Melatyah|MəlatYāh]]（默拉特雅¯°），还有 [[Givʿon|Givʿōn]]（吉弗俄¯恩）和 [[Mitspah|Mitspāh]]（米茨帕¯°）的人（*尼希米记* 3:7）。
 
 那两座城离得很近，都在 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的地界上。Méřonoth（梅啰诺思）也许就在不远处。它的位置还没有找到。
 
 ## 另见
 
-那里的两个人：[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]（业合得雅¯胡¯）和 [[Yadon|Yādōn]]（雅¯多¯恩）。
+那里的两个人：[[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]（业合得雅¯胡¯）和 [[Yadon|Yādōn]]（雅¯多¯恩）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

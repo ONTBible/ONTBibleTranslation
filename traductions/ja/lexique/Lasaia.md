@@ -35,3 +35,5 @@ Lasaiaは、[[Krete|Krētē]]（ㇰレーテー′）の南の海岸にありま
 ## Source
 
 G2996 · Λασαία
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿUzzīʾél, Sohn von Yishʿī
+# ʿUzzīʾÉl, Sohn von Yishʿī
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל). Der Name bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל). Der Name bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Der vierte Anführer
 
-ʿUzzīʾél wird als Letzter der vier Söhne von [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] genannt. Sie stehen „*an der Spitze*“ von fünfhundert Männern aus [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], die nach [[Seʿir|Séʿīř]] in den Kampf ziehen (*1. Chronik* 4:42).
+ʿUzzīʾÉl wird als Letzter der vier Söhne von [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] genannt. Sie stehen „*an der Spitze*“ von fünfhundert Männern aus [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], die nach [[Seʿir|Séʿīř]] in den Kampf ziehen (*1. Chronik* 4:42).
 
 Der Text sagt nicht, wie die vier Brüder sich den Befehl teilten. Er gibt nur die Reihenfolge ihrer Namen und das Ergebnis: Die Truppe siegt, und sie wohnt im Gebirge.
 
@@ -23,17 +23,17 @@ Der Text sagt nicht, wie die vier Brüder sich den Befehl teilten. Er gibt nur d
 
 Das Haus: [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]], der Vater.
 
-Die Brüder: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] und [[Refayah-fils-de-Yishʿi|Řəfāyāh]].
+Die Brüder: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]] und [[Refayah-fils-de-Yishʿi|ŘəfāYāh]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, Nachkomme von Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, Sohn von Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, Sohn von Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, Sohn von Qəhāth]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, Sohn von Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, Nachkomme von Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, Sohn von Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, Sohn von Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, Sohn von Qəhāth]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, Sohn von ḤařhăYāh]]
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Fünf weitere Personen tragen ihn.
 — · עֻזִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5816 gehört ihnen allen.
+
+Nature : personne

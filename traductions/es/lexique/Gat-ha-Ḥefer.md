@@ -39,3 +39,5 @@ El que viene de allí: [[Yonah|Yōnāh]]. Su padre: [[ʾAmittay|ʾĂmittay]]. Ot
 ## Source
 
 1662 · גַּת הַחֵפֶר
+
+Nature : lieu

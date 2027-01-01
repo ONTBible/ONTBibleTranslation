@@ -10,7 +10,7 @@
 
 La mano pasa y nada la detiene. Una tela sin bordado, una mejilla sin barba, un mar en calma, un terreno llano: todo eso es (*leios* / λεῖος), liso, parejo.
 
-*Lucas* lo toma en una palabra de [[Yeshaʿyahu|Yəshaʿyāhū]] sobre el camino de **YHWH**: «*los caminos ásperos se volverán caminos* leias» (*Lucas* 3:5). El hebreo veía cambiar el paisaje: ahí las asperezas se vuelven una *biqʿāh*, un valle (*Isaías* 40:4).
+*Lucas* lo toma en una palabra de [[Yeshaʿyahu|YəshaʿYāhū]] sobre el camino de **YHWH**: «*los caminos ásperos se volverán caminos* leias» (*Lucas* 3:5). El hebreo veía cambiar el paisaje: ahí las asperezas se vuelven una *biqʿāh*, un valle (*Isaías* 40:4).
 
 ## Cómo lo sabemos
 

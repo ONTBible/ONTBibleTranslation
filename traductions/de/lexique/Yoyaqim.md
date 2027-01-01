@@ -17,9 +17,9 @@
 
 ## Eine Zeit, die seinen Namen trägt
 
-Trotzdem datiert man eine ganze Liste nach ihm. „*In den Tagen von Yōyāqīm*“ hat jede Familie von **kohănīm** ein neues Oberhaupt, und das Buch nennt sie eines nach dem anderen (*Nehemia* 12:12). [[Merayah|Məřāyāh]] und [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] sind die ersten. Die Väter waren aus [[Bavel|Bāvèl]] zurückgekommen, und jetzt dienen die Söhne.
+Trotzdem datiert man eine ganze Liste nach ihm. „*In den Tagen von Yōyāqīm*“ hat jede Familie von **kohănīm** ein neues Oberhaupt, und das Buch nennt sie eines nach dem anderen (*Nehemia* 12:12). [[Merayah|Məřāyāh]] und [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]] sind die ersten. Die Väter waren aus [[Bavel|Bāvèl]] zurückgekommen, und jetzt dienen die Söhne.
 
-Weiter unten rückt das Buch seine Tage neben die von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], dem Statthalter, und von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem Schreiber (*Nehemia* 12:26). Sein Sohn [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] folgt ihm nach.
+Weiter unten rückt das Buch seine Tage neben die von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], dem Statthalter, und von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem Schreiber (*Nehemia* 12:26). Sein Sohn [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] folgt ihm nach.
 
 ## Siehe auch
 
@@ -35,3 +35,5 @@ Der Sohn: [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]].
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

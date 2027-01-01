@@ -42,3 +42,5 @@
 ## Source
 
 65 · אָבֵל מְחוֹלָה
+
+Nature : lieu

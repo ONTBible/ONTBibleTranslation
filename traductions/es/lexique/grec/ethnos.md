@@ -19,7 +19,7 @@ Abejas, pájaros, moscas: en la vieja poesía griega, una multitud de seres seme
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el hebreo es la mayoría de las veces (**gōy** / גּוֹי | *ethnos* / ἔθνος): 491 de las 644 veces. El lazo es muy estrecho, porque **gōy** pasa a ser *ethnos* 96 veces de cada cien.
 
-**Gōy** no es un insulto, y no deja fuera a [[Yisraʾel|Yisřāʾél]]. **YHWH** le promete a [[ʾAvraham|ʾAvřāhām]]: «*haré de ti un gran* **gōy**» (*Génesis* 12:2). En el desierto, le dice al pueblo: «*serán para mí un reino de* **kohănīm** *y un* **gōy** **qādōsh**» (*Éxodo* 19:6). La primera carta de [[Kefaʾ|Kéfāʾ]] retoma esas palabras: «ethnos **qādōsh**» (*1 Pedro* 2:9).
+**Gōy** no es un insulto, y no deja fuera a [[Yisraʾel|YisřāʾÉl]]. **YHWH** le promete a [[ʾAvraham|ʾAvřāhām]]: «*haré de ti un gran* **gōy**» (*Génesis* 12:2). En el desierto, le dice al pueblo: «*serán para mí un reino de* **kohănīm** *y un* **gōy** **qādōsh**» (*Éxodo* 19:6). La primera carta de [[Kefaʾ|Kéfāʾ]] retoma esas palabras: «ethnos **qādōsh**» (*1 Pedro* 2:9).
 
 ### Los otros
 

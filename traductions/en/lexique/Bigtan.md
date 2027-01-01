@@ -25,3 +25,5 @@ The matter is written in the book of the kingdom, then forgotten. One night when
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

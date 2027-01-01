@@ -25,7 +25,7 @@ Su hija: [[Shelomot-fils-de-Zikhri|Shəlomōth]].
 
 Otras once personas lo llevan.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, hijo de ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, hijo de Shimʿī]]
@@ -34,8 +34,8 @@ Otras once personas lo llevan.
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, hijo de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř de ʾÈfřayim]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī, padre de ʾĔlīshāfāt]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasYāh]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras once personas lo llevan.
 — · זִכְרִי
 
 Varias personas llevan este nombre; el número 2147 es el de todas ellas.
+
+Nature : personne

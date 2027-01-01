@@ -1,4 +1,4 @@
-# Ḥăshavyāh aus der Familie von Ḥilqiyyāh
+# ḤăshavYāh aus der Familie von ḤilqiYYāh
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) bedeutet „Yāh hat es angerechnet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) bedeutet „Yāh hat es angerechnet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Gegen Ende der Liste
 
-Unter dem Hohen **kohén** [[Yoyaqim|Yōyāqīm]] hat jede Familie, die im Heiligtum dient, ihr Oberhaupt. Ḥăshavyāh leitet die von [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemia* 12:21). Er ist der Vorletzte, der genannt wird. Nach ihm kommt [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], und die Liste hört auf. Drei Verse weiter wird ein anderer [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] genannt, aber er ist Oberhaupt bei den [[Lewi|Ləwiyyim]] (*Nehemia* 12:24).
+Unter dem Hohen **kohén** [[Yoyaqim|Yōyāqīm]] hat jede Familie, die im Heiligtum dient, ihr Oberhaupt. ḤăshavYāh leitet die von [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] (*Nehemia* 12:21). Er ist der Vorletzte, der genannt wird. Nach ihm kommt [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]], und die Liste hört auf. Drei Verse weiter wird ein anderer [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] genannt, aber er ist Oberhaupt bei den [[Lewi|Ləwiyyim]] (*Nehemia* 12:24).
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, Oberhaupt in Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, Sohn von ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, Sohn von Būnnī]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, Sohn von Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, Sohn von Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, aus Kāsifyāʾ gekommen]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, Oberhaupt in Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, Sohn von ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh, Sohn von Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, Sohn von MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, Sohn von QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, aus Kāsifyāʾ gekommen]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Sechs weitere Personen tragen ihn.
 — · חֲשַׁבְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

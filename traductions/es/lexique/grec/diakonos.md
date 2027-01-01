@@ -22,9 +22,9 @@ Después la palabra se vuelve un cargo. Una carta saluda a una comunidad «*con 
 
 ### El que está al lado
 
-El hebreo tiene una palabra para ese gesto: *məshāřéth* (מְשָׁרֵת), el que sirve a alguien estando a su lado. «[[Mosheh|Moshèh]] *se levantó con* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]*, su* məshāřéth» (*məshāřəthō* / מְשָׁרְתוֹ), *Éxodo* 24:13. Cuando [[Mosheh|Moshèh]] vuelve al campamento, «*su* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *hijo de Nūn, un* naʿař, *no se apartaba de la tienda*», *Éxodo* 33:11. Y [[ʾElishaʿ|ʾĔlīshāʿ]] deja sus bueyes, se va detrás de [[ʾEliyyahu|ʾÉliyyāhū]] «*y le servía*» (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1 Reyes* 19:21.
+El hebreo tiene una palabra para ese gesto: *məshāřéth* (מְשָׁרֵת), el que sirve a alguien estando a su lado. «[[Mosheh|Moshèh]] *se levantó con* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]*, su* məshāřéth» (*məshāřəthō* / מְשָׁרְתוֹ), *Éxodo* 24:13. Cuando [[Mosheh|Moshèh]] vuelve al campamento, «*su* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *hijo de Nūn, un* naʿař, *no se apartaba de la tienda*», *Éxodo* 33:11. Y [[ʾElishaʿ|ʾĔlīshāʿ]] deja sus bueyes, se va detrás de [[ʾEliyyahu|ʾÉliYYāhū]] «*y le servía*» (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1 Reyes* 19:21.
 
-La Septuaginta traduce la mayoría de las veces este verbo, *shāřath*, con *leitourgeō*. Es la palabra del servicio de los **kohănīm** en el santuario, y la escribe también para ʾĔlīshāʿ detrás de ʾÉliyyāhū. ==El hebreo tenía un solo verbo para servir a un hombre y para servir en el santuario==, y la Septuaginta, en este punto, lo sigue.
+La Septuaginta traduce la mayoría de las veces este verbo, *shāřath*, con *leitourgeō*. Es la palabra del servicio de los **kohănīm** en el santuario, y la escribe también para ʾĔlīshāʿ detrás de ʾÉliYYāhū. ==El hebreo tenía un solo verbo para servir a un hombre y para servir en el santuario==, y la Septuaginta, en este punto, lo sigue.
 
 ### La gente del rey
 

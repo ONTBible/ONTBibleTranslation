@@ -10,7 +10,7 @@
 
 You unfold a sail, you spread out a net, you open your fingers: that is (*haploō* / ἁπλόω). The verb comes from *haplous*, “simple”. A folded cloth is double; unfolded, it is simple again. An emperor who was a philosopher even uses it for human beings: be simple.
 
-[[ʾadam|ʾĀdām]], dead, lay there for three hours. Then, “*having* spread out *his hands, the Master of all things, seated on his* **qādōsh** *throne, raised* [[ʾadam|ʾĀdām]] *up*” (*Apocalypse of Moses*, chapter 37). He then hands him over to [[Mikhaʾel|Mīkhāʾél]].
+[[ʾadam|ʾĀdām]], dead, lay there for three hours. Then, “*having* spread out *his hands, the Master of all things, seated on his* **qādōsh** *throne, raised* [[ʾadam|ʾĀdām]] *up*” (*Apocalypse of Moses*, chapter 37). He then hands him over to [[Mikhaʾel|MīkhāʾÉl]].
 
 ## How we know this
 

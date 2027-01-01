@@ -29,3 +29,5 @@ El hombre va a decir a los [[Ioudaioi|Yəhūdīm]] que es [[Yeshuaʿ-de-Natsrat|
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

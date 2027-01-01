@@ -33,3 +33,5 @@ Zəvul（ゼ˘ヴゥㇽ゚）は、[[Shekhem|Shəkhèm]]（シェ˘ッヘㇺ）�
 ## Source
 
 2083 · זְבֻל
+
+Nature : personne

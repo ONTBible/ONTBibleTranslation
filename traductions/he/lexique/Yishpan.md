@@ -30,3 +30,5 @@
 ## Source
 
 3473 · יִשְׁפָּן
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ## La dispersión convertida en un encargo
 
-Su padre había dicho de Léwī y de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|Yisřāʾél]]*» (*Génesis* 49:7). La dispersión sí ocurre, pero de otra forma.
+Su padre había dicho de Léwī y de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|YisřāʾÉl]]*» (*Génesis* 49:7). La dispersión sí ocurre, pero de otra forma.
 
 Al pie de la montaña, después del becerro de oro, [[Moshèh]] se pone a la puerta del campamento y grita: «*¿quién está por **YHWH**? ¡A mí!*» — y ==todos los hijos de Léwī== se reúnen junto a él (*Éxodo* 32:26).
 
@@ -22,7 +22,7 @@ Léwī no recibirá territorio. «*es **YHWH** quien es su herencia*» (*Deutero
 
 Cuando **YHWH** confía el servicio a [[ʾAhăřon]], le dice que haga acercarse a sus hermanos, la tribu de Léwī: *wə-yillāwū ʿālèkhā* — ==que se unan a ti== (*Números* 18:2). Es el verbo del nacimiento, *yillāwèh*. El texto no lo subraya; lo repite.
 
-Y *Números* 3:12 dice a quién sustituyen: **YHWH** toma a los Ləwiyyim ==en lugar de todo primogénito== de [[Yisřāʾél]]. La tribu entera ocupa el lugar de los primogénitos de todas las demás.
+Y *Números* 3:12 dice a quién sustituyen: **YHWH** toma a los Ləwiyyim ==en lugar de todo primogénito== de [[YisřāʾÉl]]. La tribu entera ocupa el lugar de los primogénitos de todas las demás.
 
 [[Moshèh]] y [[ʾAhăřon]] son ellos mismos de esta casa (*Éxodo* 6:16-20).
 
@@ -59,3 +59,5 @@ La otra casa de los hijos de [[Leʾah|Léʾāh]], la de los reyes: [[Yehudah|Yə
 G3017 · Λευί
 
 Este número vale también para el hombre, unas veinte veces. El texto hebreo nombra más a menudo a la tribu, unas cuarenta veces. El *léwī*, «el de Léwī», es otra palabra para él, 3881.
+
+Nature : personne · peuple

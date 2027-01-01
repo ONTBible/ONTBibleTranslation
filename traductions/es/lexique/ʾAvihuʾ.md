@@ -21,7 +21,7 @@ Es el segundo hijo de [[ʾAhăřon]] y de [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾ�
 
 ## Lo que vio
 
-Suben juntos con [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y setenta ancianos, y el texto dice lo que ven: bajo los pies del **ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]], ==como una obra de losas de zafiro==, como los **shāmayim** por la claridad. **ʾĔlohīm** no extiende la mano sobre ellos. «*Contemplaron a* **ʾĔlohīm** *y comieron, y bebieron*» (*Éxodo* 24:9-11).
+Suben juntos con [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y setenta ancianos, y el texto dice lo que ven: bajo los pies del **ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]], ==como una obra de losas de zafiro==, como los **shāmayim** por la claridad. **ʾĔlohīm** no extiende la mano sobre ellos. «*Contemplaron a* **ʾĔlohīm** *y comieron, y bebieron*» (*Éxodo* 24:9-11).
 
 Un hijo que se llama *Él es mi padre* es de los que ==han visto== — y que volvieron a bajar.
 
@@ -46,3 +46,5 @@ Su hermano, con quien aparece siempre: [[Nādāv]]. Su casa: [[ʾAhăřon]], [[�
 ## Source
 
 30 · אֲבִיהוּא
+
+Nature : personne

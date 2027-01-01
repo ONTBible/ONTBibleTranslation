@@ -20,7 +20,7 @@ Er steigt hinauf. **YHWH** zeigt ihm das ganze Land, von [[Gilʿad|Gilʿād]] bi
 
 ## Ein anderer Blick, früher
 
-Vor ihm hat ein anderer Mann von diesem Gipfel geschaut. Der König [[Balaq|Bālāq]] hat [[Bilʿam|Bilʿām]] dorthin geführt, auf das „Feld der Späher“. Er wollte, dass er [[Yisraʾel|Yisřāʾél]] verflucht, das unten lagerte. [[Balaq|Bālāq]] baut dort sieben Altäre (*Numeri* 23:14). Aber [[Bilʿam|Bilʿām]] antwortet, dass er den umgekehrten Auftrag bekommen hat: diesem Volk Worte zu sagen, die ihm Kraft und Leben geben. Er wird nichts daran ändern (*Numeri* 23:20).
+Vor ihm hat ein anderer Mann von diesem Gipfel geschaut. Der König [[Balaq|Bālāq]] hat [[Bilʿam|Bilʿām]] dorthin geführt, auf das „Feld der Späher“. Er wollte, dass er [[Yisraʾel|YisřāʾÉl]] verflucht, das unten lagerte. [[Balaq|Bālāq]] baut dort sieben Altäre (*Numeri* 23:14). Aber [[Bilʿam|Bilʿām]] antwortet, dass er den umgekehrten Auftrag bekommen hat: diesem Volk Worte zu sagen, die ihm Kraft und Leben geben. Er wird nichts daran ändern (*Numeri* 23:20).
 
 ## Der Pisgāh und der Nəvō
 
@@ -39,3 +39,5 @@ Der hinaufsteigt: [[Mosheh|Moshèh]]. Der Gipfel: [[Nevo|Nəvō]]. Die aus der a
 ## Source
 
 6449 · פִּסְגָּה
+
+Nature : lieu

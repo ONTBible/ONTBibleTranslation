@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · פִּינְחָס
 
 Varias personas llevan este nombre; el número 6372 es el de todas ellas.
+
+Nature : personne

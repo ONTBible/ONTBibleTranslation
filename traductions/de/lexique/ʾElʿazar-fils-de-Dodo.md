@@ -14,7 +14,7 @@
 
 ## Die Hand, die am Schwert klebt
 
-ʾÈlʿāzāř, Sohn von [[Dodo-pere-d-ʾElʿazar|Dōdō]], ist einer der drei größten Kämpfer von [[Dawid|Dāwid]]. Eines Tages weichen die Männer von [[Yisraʾel|Yisřāʾél]] vor den [[Pelishtim|Pəlishtīm]] zurück. Er aber bleibt. Er schlägt zu, „*bis seine Hand müde war, und seine Hand blieb am Schwert kleben*“ (*2. Samuel* 23:10).
+ʾÈlʿāzāř, Sohn von [[Dodo-pere-d-ʾElʿazar|Dōdō]], ist einer der drei größten Kämpfer von [[Dawid|Dāwid]]. Eines Tages weichen die Männer von [[Yisraʾel|YisřāʾÉl]] vor den [[Pelishtim|Pəlishtīm]] zurück. Er aber bleibt. Er schlägt zu, „*bis seine Hand müde war, und seine Hand blieb am Schwert kleben*“ (*2. Samuel* 23:10).
 
 **YHWH** gab an jenem Tag einen großen Sieg, sagt die Erzählung. Die Truppe kam hinter ihm zurück, nur um die Beute einzusammeln.
 
@@ -49,3 +49,5 @@ Neun weitere Personen tragen ihn.
 — · אֶלְעָזָר
 
 Mehrere Personen tragen diesen Namen; die Nummer 499 gehört ihnen allen.
+
+Nature : personne

@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*ʾŪřī* / אוּרִי) significa «de fuego». O bien es una forma corta de ʾŪřiyyāh, «llama de Yāh».
+(*ʾŪřī* / אוּרִי) significa «de fuego». O bien es una forma corta de ʾŪřiYYāh, «llama de Yāh».
 
 ## El tercer portero
 
-El nombre de ʾŪřī es antiguo. En el desierto, el padre de [[Betsalʾel|Bətsalʾél]], el artesano del santuario de tela, se llamaba ya [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Éxodo* 31:2).
+El nombre de ʾŪřī es antiguo. En el desierto, el padre de [[Betsalʾel|BətsalʾÉl]], el artesano del santuario de tela, se llamaba ya [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Éxodo* 31:2).
 
 Este guarda las puertas del santuario de [[Yerushalayim|Yəřūshālayim]]. La investigación sobre los matrimonios con extranjeras lo nombra después de [[Telem|Tèlèm]] (*Esdras* 10:24). Con él termina la lista de la gente del santuario. El versículo siguiente pasa al resto del pueblo.
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · אוּרִי
 
 Varias personas llevan este nombre; el número 221 es el de todas ellas.
+
+Nature : personne

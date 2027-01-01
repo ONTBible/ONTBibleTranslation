@@ -15,7 +15,7 @@
 
 [[Mosheh|Moshèh]] sends twelve men to see the land of [[Kenaʿan|Kənaʿan]]. They go up as far as [[Ḥevron|Ḥèvřōn]], then come to this small valley. It is the season of the first grapes.
 
-They cut a branch with a single cluster. ==It takes two men and a pole to carry it.== They also take pomegranates and figs (*Numbers* 13:23). “*That place was called the valley of ʾÈshkōl, because of the cluster that the sons of [[Yisraʾel|Yisřāʾél]] had cut there*” (*Numbers* 13:24).
+They cut a branch with a single cluster. ==It takes two men and a pole to carry it.== They also take pomegranates and figs (*Numbers* 13:23). “*That place was called the valley of ʾÈshkōl, because of the cluster that the sons of [[Yisraʾel|YisřāʾÉl]] had cut there*” (*Numbers* 13:24).
 
 Forty days after setting out, they show the fruit to the people (*Numbers* 13:25-26). The land is good. But they also speak of its fortified cities and its enormous men, and the people no longer want to go there. Later, [[Mosheh|Moshèh]] will recall this valley to tell how courage failed (*Numbers* 32:9).
 
@@ -38,3 +38,5 @@ The neighboring city: [[Ḥevron|Ḥèvřōn]]. The man with the same name: [[ʾ
 — · אֶשְׁכּוֹל
 
 The number 812 is also used for ʾÈshkol, the neighbor of ʾAvřām.
+
+Nature : lieu

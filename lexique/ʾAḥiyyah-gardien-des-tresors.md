@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, gardien des trésors
+# ʾĂḥiYYāh, gardien des trésors
 
 ## Prononciation
 
@@ -11,24 +11,24 @@
 
 ## Le **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux sortes de trésors
 
-Après les portiers, le livre passe aux gardiens des richesses. Le premier nommé est ʾĂḥiyyāh, un homme de [[Lewi|Léwī]]. Il a la charge des trésors de la maison de Dieu, et de ceux des choses données à **YHWH** (*1 Chroniques* 26:20). Ces dernières viennent en partie des guerres, comme le butin offert par [[Dawid|Dāwid]] (*1 Chroniques* 26:26-27). Le verset ne donne ni son père, ni sa ville.
+Après les portiers, le livre passe aux gardiens des richesses. Le premier nommé est ʾĂḥiYYāh, un homme de [[Lewi|Léwī]]. Il a la charge des trésors de la maison de Dieu, et de ceux des choses données à **YHWH** (*1 Chroniques* 26:20). Ces dernières viennent en partie des guerres, comme le butin offert par [[Dawid|Dāwid]] (*1 Chroniques* 26:26-27). Le verset ne donne ni son père, ni sa ville.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh de Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, chef du peuple sous Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, fils d'ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, fils d'ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, fils de Yəřaḥməʾél]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, le Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, père de Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe de Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh de Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, chef du peuple sous NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, fils d'ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, fils d'ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, fils de YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, le Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, père de Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe de Shəlomoh]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Huit autres personnes le portent.
 — · אֲחִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 281 est le leur à toutes.
+
+Nature : personne

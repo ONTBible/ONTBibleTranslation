@@ -40,3 +40,5 @@ Ceux du **qāhāl** : [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-
 ## Source
 
 G490 · Ἀντιόχεια
+
+Nature : lieu

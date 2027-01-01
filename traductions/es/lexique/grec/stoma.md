@@ -12,7 +12,7 @@
 
 La boca de un hombre, las fauces de un león, la boca de un caballo donde se pone el freno: el griego solo tiene una palabra, (*stoma* / στόμα). La usa también para lo que se abre, la desembocadura de un río o la entrada de un callejón.
 
-La boca es también lo que habla. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], que se había quedado mudo, escribe el **shém** de su hijo en una tablilla. Enseguida «*se abrió su boca, y su lengua, y hablaba bendiciendo a* **ʾĔlohīm**» (*Lucas* 1:64).
+La boca es también lo que habla. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], que se había quedado mudo, escribe el **shém** de su hijo en una tablilla. Enseguida «*se abrió su boca, y su lengua, y hablaba bendiciendo a* **ʾĔlohīm**» (*Lucas* 1:64).
 
 ### La palabra hebrea de debajo
 

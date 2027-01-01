@@ -26,7 +26,7 @@ El griego de la *Bəřīth Ḥădāshāh* guarda algo de esa manera. Cuando dice
 
 ### La palabra hebrea más cercana llega tarde
 
-El hebreo sí tiene una palabra que se parece a *khronos*: (*zəmān* / זְמָן), el tiempo fijado. Solo aparece cuatro veces, y siempre en libros posteriores al exilio — *Qohèlèth*, *ʾÈstéř*, *Nəḥèmyāh*. Probablemente se recibió del arameo, que la tenía del acadio *simānu*, la fecha fijada. La lengua más antigua decía los días.
+El hebreo sí tiene una palabra que se parece a *khronos*: (*zəmān* / זְמָן), el tiempo fijado. Solo aparece cuatro veces, y siempre en libros posteriores al exilio — *Qohèlèth*, *ʾÈstéř*, *NəḥèmYāh*. Probablemente se recibió del arameo, que la tenía del acadio *simānu*, la fecha fijada. La lengua más antigua decía los días.
 
 Y esa es la palabra que la Septuaginta traduce por *khronos* en el versículo que abre el poema de los tiempos: «*la-kol zəmān wə-ʿéth lə-khol ḥéfèts taḥath ha-shāmāyim*», «*para todo, un tiempo; y un momento para cada cosa querida bajo los* **shāmayim**» (*Eclesiastés* 3:1). *Zəmān* se vuelve *khronos*, y *ʿéth* se vuelve *kairos*.
 

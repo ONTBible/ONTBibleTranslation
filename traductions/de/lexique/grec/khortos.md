@@ -22,7 +22,7 @@ Hinter dem Griechischen der Septuaginta, der Übersetzung der hebräischen Bibel
 
 ### Was vertrocknet
 
-Den *ḥātsīř* liest man bei [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Aller* **bāsāř** *ist* ḥātsīř“ (*Jesaja* 40:6). Der Brief von [[Kefaʾ|Kéfāʾ]] zitiert diese Stelle: „*Aller* **bāsāř** *ist wie der* khortos […] *Der* khortos *ist vertrocknet, und die Blume ist abgefallen*“ (*1. Petrus* 1:24).
+Den *ḥātsīř* liest man bei [[Yeshaʿyahu|YəshaʿYāhū]]: „*Aller* **bāsāř** *ist* ḥātsīř“ (*Jesaja* 40:6). Der Brief von [[Kefaʾ|Kéfāʾ]] zitiert diese Stelle: „*Aller* **bāsāř** *ist wie der* khortos […] *Der* khortos *ist vertrocknet, und die Blume ist abgefallen*“ (*1. Petrus* 1:24).
 
 An anderer Stelle steht das Gras heute auf dem Feld, und morgen wirft man es in den Ofen. Trotzdem kleidet **ʾĔlohīm** es (*Matthäus* 6:30).
 

@@ -38,3 +38,5 @@ One other person bears it.
 — · כַּלְכֹּל
 
 Several people bear this name; the number 3633 belongs to all of them.
+
+Nature : personne

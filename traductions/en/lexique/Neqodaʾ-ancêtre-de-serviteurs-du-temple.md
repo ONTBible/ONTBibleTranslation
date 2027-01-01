@@ -14,7 +14,7 @@
 
 ## Two families not to be confused
 
-A family of Nəqōdāʾ is among the temple servants who came back from [[Bavel|Bāvèl]]. It comes after that of [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Ezra* 2:48; *Nehemiah* 7:50). Another family of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] appears twelve verses later. That one is not able to prove that it is of [[Yisraʾel|Yisřāʾél]] (*Ezra* 2:59-60). The book does not say whether the two were related.
+A family of Nəqōdāʾ is among the temple servants who came back from [[Bavel|Bāvèl]]. It comes after that of [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Ezra* 2:48; *Nehemiah* 7:50). Another family of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] appears twelve verses later. That one is not able to prove that it is of [[Yisraʾel|YisřāʾÉl]] (*Ezra* 2:59-60). The book does not say whether the two were related.
 
 ## The same name
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · נְקוֹדָא
 
 Several people bear this name; the number 5353 belongs to all of them.
+
+Nature : personne

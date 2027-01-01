@@ -16,7 +16,7 @@ Das Wort *řaʿmāh* gibt es auch in *Ijob* 39:19, für den Hals des Pferdes, vi
 
 ## Was das Korpus daraus macht
 
-*Yəḥèzqéʾl* stellt die Liste derer auf, die mit [[Tsor|Tsoř]] Handel treiben. Er setzt „*die Händler von* [[Shevaʾ|Shəvāʾ]] *und von Řaʿmāh*“ hinein, und er sagt, was sie bringen: „*das Beste von allen Duftstoffen, alle Edelsteine und das Gold*“ (Ezechiel 27:22).
+*YəḥèzqÉʾl* stellt die Liste derer auf, die mit [[Tsor|Tsoř]] Handel treiben. Er setzt „*die Händler von* [[Shevaʾ|Shəvāʾ]] *und von Řaʿmāh*“ hinein, und er sagt, was sie bringen: „*das Beste von allen Duftstoffen, alle Edelsteine und das Gold*“ (Ezechiel 27:22).
 
 In der Völkertafel ist er Sohn von [[Koush|Kūsh]] und Vater von [[Shevaʾ|Shəvāʾ]] und [[Dedan|Dədān]] (Genesis 10:7). ==Die Liste der Familie und die Liste der Waren antworten einander==: Vater und Sohn verkaufen zusammen. Die Tafel ordnet die Völker nach Verwandtschaft, und diese Verwandtschaft gleicht einer Straße.
 
@@ -38,3 +38,5 @@ Seine Söhne: [[Shevaʾ|Shəvāʾ]] und [[Dedan|Dədān]].
 ## Source
 
 7484 · רַעְמָה
+
+Nature : personne · peuple

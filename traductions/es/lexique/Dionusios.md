@@ -27,3 +27,5 @@ Unos hombres curiosos de ideas nuevas llevan allí a [[Shaʾul-de-Tarsos|Shāʾ�
 G1354 · Διονύσιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Διονύσιος.
+
+Nature : personne

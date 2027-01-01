@@ -12,7 +12,7 @@ Man hat sich entschieden, und hinterher sagt man sich: „Hätte ich das bloß n
 
 Ein strenger Brief von [[Shaʾul-de-Tarsos|Shāʾūl]] hatte den Korinthern Kummer gemacht. Erst bereute er ihn, das sagt er mit diesem Verb, dann freute er sich darüber. Denn der Kummer, wie er **ʾĔlohīm** entspricht, schreibt er, bewirkt „*ein Umdenken, das zu einer Befreiung führt,* ametamelēton“ (*2. Korinther* 7:10). Ist es die Befreiung, die man nicht bereut, oder das Umdenken? Die griechische Form lässt beides zu.
 
-Die andere Stelle betrifft **ʾĔlohīm**. Über [[Yisraʾel|Yisřāʾél]] schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: „ametamelēta *sind die Gaben und der Ruf* von **ʾĔlohīm**“ (*Römer* 11:29). Das Wort steht ganz vorn im Satz. **ʾĔlohīm** nimmt nicht zurück, was er gegeben hat.
+Die andere Stelle betrifft **ʾĔlohīm**. Über [[Yisraʾel|YisřāʾÉl]] schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: „ametamelēta *sind die Gaben und der Ruf* von **ʾĔlohīm**“ (*Römer* 11:29). Das Wort steht ganz vorn im Satz. **ʾĔlohīm** nimmt nicht zurück, was er gegeben hat.
 
 ## Woher wir das wissen
 

@@ -41,3 +41,5 @@
 ## Source
 
 7143 · קָרֵחַ
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## La Puerta de la Fuente
 
-Shallūn es el **sař**, el jefe, del distrito de [[Mitspah|Mitspāh]]. En [[Yerushalayim|Yəřūshālayim]], toma una parte difícil, en lo bajo de la ciudad. Construye la Puerta de la Fuente y le pone un techo. Coloca las hojas, los cerrojos y las barras. Rehace también el muro de un estanque, el de [[Shiloaḥ|Shèlaḥ]], cerca del jardín del rey, hasta los escalones que bajan de la ciudad de [[Dawid|Dāwid]] (*Nehemías* 3:15). La noche de su visita, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] no había podido pasar por allí con su montura: había demasiados escombros (*Nehemías* 2:14).
+Shallūn es el **sař**, el jefe, del distrito de [[Mitspah|Mitspāh]]. En [[Yerushalayim|Yəřūshālayim]], toma una parte difícil, en lo bajo de la ciudad. Construye la Puerta de la Fuente y le pone un techo. Coloca las hojas, los cerrojos y las barras. Rehace también el muro de un estanque, el de [[Shiloaḥ|Shèlaḥ]], cerca del jardín del rey, hasta los escalones que bajan de la ciudad de [[Dawid|Dāwid]] (*Nehemías* 3:15). La noche de su visita, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] no había podido pasar por allí con su montura: había demasiados escombros (*Nehemías* 2:14).
 
 ## Ver también
 
@@ -30,3 +30,5 @@ Su casa: [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]], su padre.
 ## Source
 
 7968 · שַׁלּוּן
+
+Nature : personne

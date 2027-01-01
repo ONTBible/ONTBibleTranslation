@@ -1,4 +1,4 @@
-# Ḥézīř, Oberhaupt des Volkes unter Nəḥèmyāh
+# Ḥézīř, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · חֵזִיר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2387 gehört ihnen allen.
+
+Nature : personne

@@ -20,11 +20,11 @@
 
 Kūshan ist der **mèlèkh**, der König, von [[ʾAram-Naharayim|ʾĂřam Nahăřāyim]], „[[ʾAram|ʾĂřām]] der beiden Ströme“. Das ist das Land zwischen den großen Strömen, weit im Norden von [[Kenaʿan|Kənaʿan]].
 
-[[Yisraʾel|Yisřāʾél]] hat angefangen, anderen Göttern zu dienen. **YHWH** liefert es diesem König aus, und das Volk dient ihm acht Jahre (*Richter* 3:8).
+[[Yisraʾel|YisřāʾÉl]] hat angefangen, anderen Göttern zu dienen. **YHWH** liefert es diesem König aus, und das Volk dient ihm acht Jahre (*Richter* 3:8).
 
 ## Acht Jahre, dann steht ein Mann auf
 
-Das Volk schreit zu **YHWH**. Ein Mann aus [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], zieht in den Kampf, und Kūshan Řishʿāthayim wird in seine Hände gegeben (*Richter* 3:10).
+Das Volk schreit zu **YHWH**. Ein Mann aus [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾÉl]], zieht in den Kampf, und Kūshan Řishʿāthayim wird in seine Hände gegeben (*Richter* 3:10).
 
 Die Erzählung ist sehr kurz. Sie sagt nicht, wo gekämpft wurde, und auch nicht, was aus dem König geworden ist. Aber sie wiederholt seinen ganzen Namen viermal in drei Versen, mitsamt der „doppelten Bosheit“.
 
@@ -37,3 +37,5 @@ Die Erzählung ist sehr kurz. Sie sagt nicht, wo gekämpft wurde, und auch nicht
 ## Source
 
 3573 · כּוּשַׁן רִשְׁעָתַיִם
+
+Nature : personne

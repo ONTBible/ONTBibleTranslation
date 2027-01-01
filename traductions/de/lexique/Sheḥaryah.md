@@ -1,4 +1,4 @@
-# Shəḥařyāh
+# ShəḥařYāh
 
 ## Aussprache
 
@@ -12,17 +12,17 @@
 
 ## Der **Shém**
 
-(*Shəḥařyāh* / שְׁחַרְיָה). Der Name endet auf *Yāh*, die Kurzform von **YHWH**. Der Anfang kommt von einem Verb, *shāḥař*, schon am Morgen suchen. Der Sinn wäre: „Yāh hat gesucht“.
+(*ShəḥařYāh* / שְׁחַרְיָה). Der Name endet auf *Yāh*, die Kurzform von **YHWH**. Der Anfang kommt von einem Verb, *shāḥař*, schon am Morgen suchen. Der Sinn wäre: „Yāh hat gesucht“.
 
 ## In der Morgendämmerung suchen
 
-Dieses Verb kommt vom Wort „Morgenröte“. Es sagt den Eifer dessen, der früh aufsteht, um zu finden. Shəḥařyāh ist der zweite Sohn von [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:26). Auch ein Mann derselben Liste, [[Shaḥarayim|Shaḥăřayim]], hat einen Namen, der der Morgenröte nahesteht. Mehr liest man über diesen Sohn nicht.
+Dieses Verb kommt vom Wort „Morgenröte“. Es sagt den Eifer dessen, der früh aufsteht, um zu finden. ShəḥařYāh ist der zweite Sohn von [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:26). Auch ein Mann derselben Liste, [[Shaḥarayim|Shaḥăřayim]], hat einen Namen, der der Morgenröte nahesteht. Mehr liest man über diesen Sohn nicht.
 
 ## Siehe auch
 
 Das Haus: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], der Vater.
 
-Die Brüder: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Die Brüder: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[Shamsheray|Shamshəřay]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthal
 ## Source
 
 7841 · שְׁחַרְיָה
+
+Nature : personne

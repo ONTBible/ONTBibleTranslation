@@ -15,7 +15,7 @@
 
 In the middle of a long list of names, the text stops at one single man. Yaʿbéts is “*more honoured than his brothers*”. We are not told why.
 
-He calls on the **ʾĔlohīm** of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]: bless me, enlarge my territory, may your hand be with me, keep me from harm, “*so that I may have no pain*”. It is the word of his birth that comes back. ==“*And **ʾĔlohīm** brought about what he had asked*”== (*1 Chronicles* 4:10).
+He calls on the **ʾĔlohīm** of [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]: bless me, enlarge my territory, may your hand be with me, keep me from harm, “*so that I may have no pain*”. It is the word of his birth that comes back. ==“*And **ʾĔlohīm** brought about what he had asked*”== (*1 Chronicles* 4:10).
 
 A town of scribes, in [[Yehudah|Yəhūdāh]], is also called [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]] (*1 Chronicles* 2:55).
 
@@ -36,3 +36,5 @@ Brothers: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] and [[Harum|Hāřūm]].
 — · יַעְבֵּץ
 
 The number 3258 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

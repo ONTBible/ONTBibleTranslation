@@ -12,17 +12,17 @@
 
 ## L'éleveur de Təqōaʿ
 
-ʿĀmōs vient de [[Teqoaʿ|Təqōaʿ]], un village au midi de [[Yerushalayim|Yəřūshālayim]]. Il y élève des moutons. Il soigne aussi des sycomores, dont on mange les fruits. Il voit ce qui va arriver à [[Yisraʾel|Yisřāʾél]] au temps de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], « *deux ans avant le tremblement de terre* » (*Amos* 1:1).
+ʿĀmōs vient de [[Teqoaʿ|Təqōaʿ]], un village au midi de [[Yerushalayim|Yəřūshālayim]]. Il y élève des moutons. Il soigne aussi des sycomores, dont on mange les fruits. Il voit ce qui va arriver à [[Yisraʾel|YisřāʾÉl]] au temps de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], « *deux ans avant le tremblement de terre* » (*Amos* 1:1).
 
 ## Une corbeille de fruits
 
-**YHWH** lui montre des choses et lui demande : « *Que vois-tu, ʿĀmōs ?* » Un jour, c'est un objet de métal contre un mur, qu'on traduit souvent par « fil à plomb » (*Amos* 7:8). Un autre jour, c'est une corbeille de fruits d'été, *qayits*. **YHWH** répond avec un mot presque pareil, *qéts*, la fin : « *La fin est venue pour mon peuple [[Yisraʾel|Yisřāʾél]]* » (*Amos* 8:2).
+**YHWH** lui montre des choses et lui demande : « *Que vois-tu, ʿĀmōs ?* » Un jour, c'est un objet de métal contre un mur, qu'on traduit souvent par « fil à plomb » (*Amos* 7:8). Un autre jour, c'est une corbeille de fruits d'été, *qayits*. **YHWH** répond avec un mot presque pareil, *qéts*, la fin : « *La fin est venue pour mon peuple [[Yisraʾel|YisřāʾÉl]]* » (*Amos* 8:2).
 
 ## « Va-t'en »
 
-À [[Bet-ʾEl|Béth ʾÉl]], le **kohén** [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]] le dénonce au **mèlèkh** et le renvoie dans son pays. ʿĀmōs répond : « *Je ne suis pas **nāvīʾ**, je ne suis pas fils de **nāvīʾ*** » (*Amos* 7:14). La phrase n'a pas de verbe en hébreu. On peut aussi comprendre : « je n'étais pas ».
+À [[Bet-ʾEl|Béth ʾÉl]], le **kohén** [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh]] le dénonce au **mèlèkh** et le renvoie dans son pays. ʿĀmōs répond : « *Je ne suis pas **nāvīʾ**, je ne suis pas fils de **nāvīʾ*** » (*Amos* 7:14). La phrase n'a pas de verbe en hébreu. On peut aussi comprendre : « je n'étais pas ».
 
-Il explique alors comment tout a commencé. ==**YHWH** l'a pris derrière ses bêtes et lui a dit d'aller parler à [[Yisraʾel|Yisřāʾél]]== (*Amos* 7:15).
+Il explique alors comment tout a commencé. ==**YHWH** l'a pris derrière ses bêtes et lui a dit d'aller parler à [[Yisraʾel|YisřāʾÉl]]== (*Amos* 7:15).
 
 ## Le même nom
 
@@ -39,3 +39,5 @@ Une autre personne le porte.
 ## Source
 
 5986 · עָמוֹס
+
+Nature : personne

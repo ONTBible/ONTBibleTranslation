@@ -10,7 +10,7 @@
 
 Entre deux doigts écartés, il y a un (*diastēma* / διάστημα). Entre deux notes de musique aussi, et entre le centre d'un cercle et son bord. ==C'est l'espace qui sépare deux points==, et le grec le dit pour le temps comme pour les lieux.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] vient de tomber mort, et on l'a enterré. « *Il y eut comme un* diastēma *de trois heures, et sa* **ʾishshāh**, *qui ne savait pas ce qui était arrivé, entra* » (*Actes* 5:7). Le récit laisse ce temps vide. Il dit seulement que [[Shappiraʾ|Shappīřāʾ]] n'est pas au courant.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] vient de tomber mort, et on l'a enterré. « *Il y eut comme un* diastēma *de trois heures, et sa* **ʾishshāh**, *qui ne savait pas ce qui était arrivé, entra* » (*Actes* 5:7). Le récit laisse ce temps vide. Il dit seulement que [[Shappiraʾ|Shappīřāʾ]] n'est pas au courant.
 
 ## D'où nous le savons
 

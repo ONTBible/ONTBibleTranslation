@@ -33,7 +33,7 @@ Así lo entiende la ONT: ==**shālōm** es cómo está aquello a lo que no le fa
 
 ## El **shālōm** de la guerra
 
-Este versículo lo muestra mejor que ninguno. [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] vuelve del frente. [[Dawid|Dāwid]] le pregunta por «*el **shālōm** de [[Yoʾav|Yōʾāv]], el **shālōm** del pueblo y el **shālōm** de la guerra*» (*2 Samuel* 11:7).
+Este versículo lo muestra mejor que ninguno. [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] vuelve del frente. [[Dawid|Dāwid]] le pregunta por «*el **shālōm** de [[Yoʾav|Yōʾāv]], el **shālōm** del pueblo y el **shālōm** de la guerra*» (*2 Samuel* 11:7).
 
 «La paz de la guerra» no querría decir nada. Pregunta ==cómo va la guerra==, si allí todo está como debe. La palabra habla del estado de una cosa, y sirve incluso para un combate.
 

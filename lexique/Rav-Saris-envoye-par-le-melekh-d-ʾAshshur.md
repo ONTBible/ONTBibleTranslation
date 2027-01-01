@@ -29,3 +29,5 @@ Ils s'arrêtent près du canal du réservoir d'en haut, sur la route du champ o�
 — · רַב־סָרִיס
 
 Plusieurs personnes portent ce nom ; le numéro 7249 est le leur à toutes.
+
+Nature : personne

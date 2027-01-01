@@ -35,3 +35,5 @@ One other person bears it.
 — · יוֹיָדָע
 
 Several people bear this name; the number 3111 belongs to all of them.
+
+Nature : personne

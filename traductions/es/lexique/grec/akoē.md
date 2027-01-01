@@ -14,7 +14,7 @@
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, 33 de los 36 usos comparados traducen palabras de la familia de «oír»: *shāmaʿ*, el verbo; *shémaʿ*, el rumor que corre; y (*shəmūʿāh* / שְׁמוּעָה | *akoē* / ἀκοή), la noticia.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] pregunta: «¿*Quién se fio de nuestra* shəmūʿāh?» (*Isaías* 53:1). La frase se retoma dos veces en griego con *akoē* (*Juan* 12:38, *Romanos* 10:16). ¿Es la noticia que hemos recibido, o la que llevamos? «Nuestra» permite las dos lecturas.
+[[Yeshaʿyahu|YəshaʿYāhū]] pregunta: «¿*Quién se fio de nuestra* shəmūʿāh?» (*Isaías* 53:1). La frase se retoma dos veces en griego con *akoē* (*Juan* 12:38, *Romanos* 10:16). ¿Es la noticia que hemos recibido, o la que llevamos? «Nuestra» permite las dos lecturas.
 
 ### Lo que nace de oír
 

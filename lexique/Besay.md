@@ -23,3 +23,5 @@ La famille de Bésay sert au temple et rentre de [[Bavel|Bāvèl]]. Dans *Esdras
 ## Source
 
 1153 · בֵּסַי
+
+Nature : personne

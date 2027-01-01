@@ -13,7 +13,7 @@
 
 ## A family with the name of Mōʾāv
 
-ʿAdnāʾ is the first of the eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] married to foreign women (*Ezra* 10:30). [[Moʾav|Mōʾāv]] is also the name of a neighboring people. It is among those from whom [[Yisraʾel|Yisřāʾél]], the leaders tell [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], has not separated itself (*Ezra* 9:1). Yet this family is indeed from [[Yisraʾel|Yisřāʾél]], and it came back from [[Bavel|Bāvèl]] with the others. The book does not explain where its name comes from. The other [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] of the Bible is a **kohén** (*Nehemiah* 12:15).
+ʿAdnāʾ is the first of the eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] married to foreign women (*Ezra* 10:30). [[Moʾav|Mōʾāv]] is also the name of a neighboring people. It is among those from whom [[Yisraʾel|YisřāʾÉl]], the leaders tell [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], has not separated itself (*Ezra* 9:1). Yet this family is indeed from [[Yisraʾel|YisřāʾÉl]], and it came back from [[Bavel|Bāvèl]] with the others. The book does not explain where its name comes from. The other [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] of the Bible is a **kohén** (*Nehemiah* 12:15).
 
 ## The same name
 
@@ -33,3 +33,5 @@ One other person bears it.
 — · עַדְנָא
 
 Several people bear this name; the number 5733 belongs to all of them.
+
+Nature : personne

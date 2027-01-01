@@ -23,3 +23,5 @@
 ## Source
 
 532 · אָמִי
+
+Nature : personne

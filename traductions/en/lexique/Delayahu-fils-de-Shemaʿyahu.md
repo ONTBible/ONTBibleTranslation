@@ -1,4 +1,4 @@
-# Dəlāyāhū, son of Shəmaʿyāhū
+# DəlāYāhū, son of ShəmaʿYāhū
 
 ## Pronunciation
 
@@ -10,23 +10,23 @@
 
 ## The **Shém**
 
-(*Dəlāyāhū* / דְּלָיָהוּ) means “Yāhū has drawn”, as one pulls a bucket up from the well. *Yāhū* is a short form of **YHWH**.
+(*DəlāYāhū* / דְּלָיָהוּ) means “Yāhū has drawn”, as one pulls a bucket up from the well. *Yāhū* is a short form of **YHWH**.
 
 ## A voice against the fire
 
-Dəlāyāhū is one of the **sāřīm**, the high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. He is sitting in the scribe's room when someone comes to report what [[Barukh|Bāřūkh]] is reading to the people (*Jeremiah* 36:12).
+DəlāYāhū is one of the **sāřīm**, the high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. He is sitting in the scribe's room when someone comes to report what [[Barukh|Bāřūkh]] is reading to the people (*Jeremiah* 36:12).
 
-Later, the **mèlèkh** throws the scroll into the fire, piece by piece. Most of those around him show no fear. Dəlāyāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] and [[Gemaryahu|Gəmařyāhū]] beg him not to burn it. He refuses (*Jeremiah* 36:24-25).
+Later, the **mèlèkh** throws the scroll into the fire, piece by piece. Most of those around him show no fear. DəlāYāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] and [[Gemaryahu|GəmařYāhū]] beg him not to burn it. He refuses (*Jeremiah* 36:24-25).
 
 ## See also
 
-House: [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū]], the father.
+House: [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū]], the father.
 
 ## The same name
 
 One other person bears it.
 
-- [[Delayahu-kohen-du-vingt-troisieme-tour|Dəlāyāhū, kohén of the twenty-third division]]
+- [[Delayahu-kohen-du-vingt-troisieme-tour|DəlāYāhū, kohén of the twenty-third division]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · דְּלָיָהוּ
 
 Several people bear this name; the number 1806 belongs to all of them.
+
+Nature : personne

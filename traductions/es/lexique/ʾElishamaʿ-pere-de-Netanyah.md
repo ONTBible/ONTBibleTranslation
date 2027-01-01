@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ, padre de Nəthanyāh
+# ʾĔlīshāmāʿ, padre de NəthanYāh
 
 ## Pronunciación
 
@@ -14,20 +14,20 @@
 
 ## De la descendencia real
 
-Solo se lo nombra para presentar a su nieto, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], el hombre que mata al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] en [[Mitspah|Mitspāh]]. De ordinario, basta el nombre del padre. Aquí, el texto añade el de ʾĔlīshāmāʿ, y luego: «*de la descendencia real*» (*2 Reyes* 25:25).
+Solo se lo nombra para presentar a su nieto, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], el hombre que mata al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] en [[Mitspah|Mitspāh]]. De ordinario, basta el nombre del padre. Aquí, el texto añade el de ʾĔlīshāmāʿ, y luego: «*de la descendencia real*» (*2 Reyes* 25:25).
 
 El asesino era, pues, de la sangre de los reyes de [[Yehudah|Yəhūdāh]]. Un hijo de [[Dawid|Dāwid]] se llamaba también [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]], y un escriba del rey [[Yehoyaqim|Yəhōyāqīm]] llevaba este nombre. El texto no une a este ni con uno ni con otro.
 
 ## Ver también
 
-Su hijo: [[Netanyah-fils-d-ʾElishamaʿ|Nəthanyāh]].
+Su hijo: [[Netanyah-fils-d-ʾElishamaʿ|NəthanYāh]].
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, hijo de Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, hijo de Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, hijo de YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, hijo de ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén bajo Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, el escriba de Yəhōyāqīm]]
@@ -43,3 +43,5 @@ Otras cinco personas lo llevan.
 — · אֱלִישָׁמָע
 
 Varias personas llevan este nombre; el número 476 es el de todas ellas.
+
+Nature : personne

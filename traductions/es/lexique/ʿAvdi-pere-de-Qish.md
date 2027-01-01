@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · עַבְדִּי
 
 Varias personas llevan este nombre; el número 5660 es el de todas ellas.
+
+Nature : personne

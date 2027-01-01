@@ -32,3 +32,5 @@ Ses enfants : [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] et [[Yoʾas
 ## Source
 
 8094 · שְׁמָעָה
+
+Nature : personne

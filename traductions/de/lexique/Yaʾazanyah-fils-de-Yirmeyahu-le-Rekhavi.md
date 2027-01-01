@@ -1,4 +1,4 @@
-# Yaʾăzanyāh, Sohn von Yiřməyāhū, dem Řékhāvī
+# YaʾăzanYāh, Sohn von YiřməYāhū, dem Řékhāvī
 
 ## Aussprache
 
@@ -10,23 +10,23 @@
 
 ## Der **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה) bedeutet „Yāh hört zu“. Man hört darin das Wort *ʾozèn*, „Ohr“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YaʾăzanYāh* / יַאֲזַנְיָה) bedeutet „Yāh hört zu“. Man hört darin das Wort *ʾozèn*, „Ohr“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Volle Becher vor ihm
 
-Yaʾăzanyāh ist einer der [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], einer Sippe, die im Zelt lebt und keinen Wein trinkt. Der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] führt ihn mit seinen Brüdern und seinen Söhnen in einen Raum im Haus von **YHWH**. Er stellt volle Krüge und Becher vor sie: „*Trinkt Wein*“ (*Jeremia* 35:5).
+YaʾăzanYāh ist einer der [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], einer Sippe, die im Zelt lebt und keinen Wein trinkt. Der **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] führt ihn mit seinen Brüdern und seinen Söhnen in einen Raum im Haus von **YHWH**. Er stellt volle Krüge und Becher vor sie: „*Trinkt Wein*“ (*Jeremia* 35:5).
 
-Sie weigern sich. Ihr Vorfahr [[Yehonadav|Yōnādāv]] hat es verboten, und sie gehorchen ihm seit Generationen. [[Yirmeyahu|Yiřməyāhū]] stellt sie der ganzen Stadt als Beispiel hin. ==Sie hören auf einen Mann, der seit langem tot ist, und [[Yehudah|Yəhūdāh]] hört nicht auf **YHWH**.==
+Sie weigern sich. Ihr Vorfahr [[Yehonadav|Yōnādāv]] hat es verboten, und sie gehorchen ihm seit Generationen. [[Yirmeyahu|YiřməYāhū]] stellt sie der ganzen Stadt als Beispiel hin. ==Sie hören auf einen Mann, der seit langem tot ist, und [[Yehudah|Yəhūdāh]] hört nicht auf **YHWH**.==
 
 ## Siehe auch
 
-Das Haus: [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]], der Vater.
+Das Haus: [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]], der Vater.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh, Sohn von ʿAzzuř]]
+- [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh, Sohn von ʿAzzuř]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · יַאֲזַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2970 gehört ihnen allen.
+
+Nature : personne

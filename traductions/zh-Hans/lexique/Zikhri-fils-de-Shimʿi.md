@@ -19,13 +19,13 @@ Zikhřī（济赫哩¯）是 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）
 
 家人：父亲 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）。
 
-兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]（亚˘达¯雅¯°）、[[Beraʾyah|Bəřāʾyāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]（雅¯季¯姆）、[[Zavdi-fils-de-Shimʿi|Zavdī]]（扎弗迪¯）、[[ʾEliʿenay|ʾĔlīʿénay]]（艾˘利¯蔼纳伊）、[[Tsilletay-fils-de-Shimʿi|Tsilləthay]]（齐勒乐撒伊）、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh]]（亚˘达¯雅¯°）、[[Beraʾyah|BəřāʾYāh]]（伯喇¯′雅¯°）和 [[Shimrat|Shimřāth]]（席姆喇¯思）。
 
 ## 同名的人
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（济赫哩¯），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī（济赫哩¯），Shāshāq（沙¯沙¯刻）的儿子]]
@@ -34,8 +34,8 @@ Zikhřī（济赫哩¯）是 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@ Zikhřī（济赫哩¯）是 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（席姆依¯）
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

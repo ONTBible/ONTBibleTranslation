@@ -18,19 +18,19 @@ Das deutsche Wort „Beschneidung“ nennt nur den Schnitt. Wozu er geschieht, h
 
 ## Ein Ohr, das nicht hören kann
 
-Das Korpus bleibt nicht beim Körper stehen. Was entfernt wird, heißt die **ʿořlāh**, das, was noch bedeckt ist. Eine **ʿořlāh** können auch ein Herz, Lippen oder eine Frucht haben. Ein Ohr, das *ʿăřélāh* ist, sagt [[Yirmeyahu|Yiřməyāhū]], kann nicht hören (*Jeremia* 6:10). Rashi liest das Wort im elften Jahrhundert deshalb überall so: ==was verschlossen ist==. Die ==mīlāh== schneidet also, und sie öffnet.
+Das Korpus bleibt nicht beim Körper stehen. Was entfernt wird, heißt die **ʿořlāh**, das, was noch bedeckt ist. Eine **ʿořlāh** können auch ein Herz, Lippen oder eine Frucht haben. Ein Ohr, das *ʿăřélāh* ist, sagt [[Yirmeyahu|YiřməYāhū]], kann nicht hören (*Jeremia* 6:10). Rashi liest das Wort im elften Jahrhundert deshalb überall so: ==was verschlossen ist==. Die ==mīlāh== schneidet also, und sie öffnet.
 
-Der Text führt selbst dorthin. [[Mosheh|Moshèh]] verlangt vom Volk, die **ʿořlāh** seines **lév** zu beschneiden (*Deuteronomium* 10:16). Jahrhunderte später muss *Yiřməyāhū* die Männer von [[Yehudah|Yəhūdāh]] noch einmal dazu auffordern, obwohl sie das Zeichen längst am Körper tragen (*Jeremia* 4:4). Und die *Tōřāh* sagt, dass **YHWH** es eines Tages selbst tun wird (*Deuteronomium* 30:6).
+Der Text führt selbst dorthin. [[Mosheh|Moshèh]] verlangt vom Volk, die **ʿořlāh** seines **lév** zu beschneiden (*Deuteronomium* 10:16). Jahrhunderte später muss *YiřməYāhū* die Männer von [[Yehudah|Yəhūdāh]] noch einmal dazu auffordern, obwohl sie das Zeichen längst am Körper tragen (*Jeremia* 4:4). Und die *Tōřāh* sagt, dass **YHWH** es eines Tages selbst tun wird (*Deuteronomium* 30:6).
 
-## Yisřāʾél war nicht allein
+## YisřāʾÉl war nicht allein
 
-Auch die Nachbarn kannten den Brauch. *Yiřməyāhū* zählt sie auf: [[Mitsrayim|Mitsřayim]], [[ʾEdom|ʾĔdōm]], die Söhne von [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] und die aus der Wüste (*Jeremia* 9:24-25 (9:25-26)). Der Grieche Herodot berichtet im 5. Jahrhundert vor unserer Zeitrechnung dasselbe von den [[Mitsrayim|Mitsřīm]]. Die Phönizier und die Syrer von Palästina, fügt er hinzu, geben zu, es von ihnen gelernt zu haben.
+Auch die Nachbarn kannten den Brauch. *YiřməYāhū* zählt sie auf: [[Mitsrayim|Mitsřayim]], [[ʾEdom|ʾĔdōm]], die Söhne von [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] und die aus der Wüste (*Jeremia* 9:24-25 (9:25-26)). Der Grieche Herodot berichtet im 5. Jahrhundert vor unserer Zeitrechnung dasselbe von den [[Mitsrayim|Mitsřīm]]. Die Phönizier und die Syrer von Palästina, fügt er hinzu, geben zu, es von ihnen gelernt zu haben.
 
 ==Neu ist in *Genesis* 17 also nicht der Brauch. Neu ist, was er bedeutet==: „*Er wird das Zeichen der **bəřīth** zwischen mir und euch sein*“ (17:11). Auch das Alter überrascht: acht Tage (17:12). Das Kind bekommt das Zeichen, bevor es irgendetwas versprechen kann.
 
 Geschnitten wurde mit einer Klinge aus Stein. [[Tsipporah|Tsippořāh]] nimmt für ihren Sohn einen Feuerstein (*Exodus* 4:25), und [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] bekommt den Auftrag, Messer aus Feuerstein zu machen (*Josua* 5:2).
 
-Eine Einzelheit überliest man leicht: [[ʾAvraham|ʾAvřāhām]] vollzieht es noch am selben Tag an sich selbst, an [[Yishmaʿeʾl|Yishmāʿéʾl]] und an allen Männern seines Hauses (*Genesis* 17:23). Kein **kohén** ist dabei, es gibt kein Heiligtum und noch kein Gesetz. Zuerst kommt die **Bəřīth**. Die Einrichtungen um sie herum kommen später.
+Eine Einzelheit überliest man leicht: [[ʾAvraham|ʾAvřāhām]] vollzieht es noch am selben Tag an sich selbst, an [[Yishmaʿeʾl|YishmāʿÉʾl]] und an allen Männern seines Hauses (*Genesis* 17:23). Kein **kohén** ist dabei, es gibt kein Heiligtum und noch kein Gesetz. Zuerst kommt die **Bəřīth**. Die Einrichtungen um sie herum kommen später.
 
 ## Woher wir das wissen
 

@@ -13,13 +13,13 @@
 
 ## A father in the tribe of ʾÈfřayim
 
-Before the entry into [[Kenaʿan|Kənaʿan]], **YHWH** names to [[Mosheh|Moshèh]] the men who will share out the land. The list goes tribe by tribe. For [[ʾEfrayim|ʾÈfřayim]], it gives “*a leader: [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]], son of Shiftān*” (*Numbers* 34:24).
+Before the entry into [[Kenaʿan|Kənaʿan]], **YHWH** names to [[Mosheh|Moshèh]] the men who will share out the land. The list goes tribe by tribe. For [[ʾEfrayim|ʾÈfřayim]], it gives “*a leader: [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]], son of Shiftān*” (*Numbers* 34:24).
 
 This is the only time Shiftān is named. We know neither his age, nor his family, nor what he did. Nor does the text say if he was still alive.
 
 ## See also
 
-Son: [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]].
+Son: [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Son: [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]].
 ## Source
 
 8204 · שִׁפְטָן
+
+Nature : personne

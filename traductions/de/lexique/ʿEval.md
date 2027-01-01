@@ -33,3 +33,5 @@ Die Brüder: [[ʿAlwan|ʿAlwān]], [[Manaḥat|Mānaḥath]], [[Shefo|Shəfō]] 
 — · עֵיבָל
 
 Die Nummer 5858 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

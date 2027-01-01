@@ -11,7 +11,7 @@
 
 Al principio, (*khrēmatizō* / χρηματίζω) es un verbo de negocios: negociar, tratar un asunto en una asamblea. Después se dice del magistrado o del rey que da su respuesta, y del dios que le contesta a quien lo consulta.
 
-Aquí, siete de los nueve usos hablan de una instrucción o de una advertencia de origen divino. Los magos regresan por otro camino, «khrēmatisthentes *en sueños de no volver a* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]» (*Mateo* 2:12). En la Septuaginta, la traducción griega de la Biblia hebrea, cinco de los ocho usos traducen (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω), «hablar». Se lee en el libro de [[Yirmeyahu|Yiřməyāhū]], cuando **YHWH** le habla (*Jeremías* 30:2), o cuando él debe decirle al pueblo lo que **YHWH** ha ordenado (*Jeremías* 26:2).
+Aquí, siete de los nueve usos hablan de una instrucción o de una advertencia de origen divino. Los magos regresan por otro camino, «khrēmatisthentes *en sueños de no volver a* [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]» (*Mateo* 2:12). En la Septuaginta, la traducción griega de la Biblia hebrea, cinco de los ocho usos traducen (*dibbèř* / דִּבֶּר | *khrēmatizō* / χρηματίζω), «hablar». Se lee en el libro de [[Yirmeyahu|YiřməYāhū]], cuando **YHWH** le habla (*Jeremías* 30:2), o cuando él debe decirle al pueblo lo que **YHWH** ha ordenado (*Jeremías* 26:2).
 
 Los otros dos usos sorprenden: ahí el verbo significa «llevar un nombre», quizá el nombre con el que uno hace sus negocios. En [[Antiokheia-de-Syrie|Antiokheia]] fue donde los discípulos llevaron por primera vez el nombre de [[Khristianoi]] (*Hechos de los Apóstoles* 11:26).
 

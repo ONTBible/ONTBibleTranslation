@@ -18,7 +18,7 @@ With *mē*, “not”, it means “if not”, “except”. Some scribes are ind
 
 ### Asking
 
-*Ei* also opens a reported question: “to see if”, “to ask if”. But you also find it at the head of a direct question, where English would put nothing. The disciples ask [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Lord,* ei *at this time you are restoring the reign for* [[Yisraʾel|Yisřāʾél]]?” (*Acts of the Apostles* 1:6).
+*Ei* also opens a reported question: “to see if”, “to ask if”. But you also find it at the head of a direct question, where English would put nothing. The disciples ask [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Lord,* ei *at this time you are restoring the reign for* [[Yisraʾel|YisřāʾÉl]]?” (*Acts of the Apostles* 1:6).
 
 Hebrew has a small sign for opening a question, *hă*, attached to the first word. In the Septuagint, the Greek translation of the Hebrew Bible, it is *ei* that stands for it, in 155 of the 483 uses compared. ==Behind this strange “if”, we can hear a Hebrew question.==
 

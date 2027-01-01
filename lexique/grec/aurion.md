@@ -17,7 +17,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque
 
 ### Demain nous mourrons
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reprend une phrase rapportée par [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Mangeons et buvons, car* aurion *nous mourons* » (*1 Corinthiens* 15:32). L'hébreu a bien *māḥāř* : la ville mange et boit au lieu de pleurer (*Ésaïe* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] la reprend pour ceux qui diraient que les morts ne se relèvent pas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] reprend une phrase rapportée par [[Yeshaʿyahu|YəshaʿYāhū]] : « *Mangeons et buvons, car* aurion *nous mourons* » (*1 Corinthiens* 15:32). L'hébreu a bien *māḥāř* : la ville mange et boit au lieu de pleurer (*Ésaïe* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] la reprend pour ceux qui diraient que les morts ne se relèvent pas.
 
 ### Ce qu'on ne tient pas
 

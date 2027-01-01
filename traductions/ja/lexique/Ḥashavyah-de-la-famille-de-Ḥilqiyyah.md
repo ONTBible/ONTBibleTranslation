@@ -1,4 +1,4 @@
-# Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人
+# ḤăshavYāh（ʿハ˘シャヴヤー）、ḤilqiYYāh（ʿヒㇽ゚ʿキッヤー）の一族の人
 
 ## 発音
 
@@ -11,22 +11,22 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ḤăshavYāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心に留めた」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 一覧の終わりのほうで
 
-大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）のもとで、聖所に仕える一族には、それぞれ長がいます。Ḥăshavyāh（ʿハ˘シャヴヤー）は[[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]]（ʿヒㇽ゚ʿキッヤー）の一族を率いています（*ネヘミヤ記* 12:21）。名の挙がる人の、終わりから二番目です。その後に[[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）が来て、一覧は終わります。三節先に別の[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（ʿハ˘シャヴヤー）が出てきますが、そちらは[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長です（*ネヘミヤ記* 12:24）。
+大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）のもとで、聖所に仕える一族には、それぞれ長がいます。ḤăshavYāh（ʿハ˘シャヴヤー）は[[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]]（ʿヒㇽ゚ʿキッヤー）の一族を率いています（*ネヘミヤ記* 12:21）。名の挙がる人の、終わりから二番目です。その後に[[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）が来て、一覧は終わります。三節先に別の[[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（ʿハ˘シャヴヤー）が出てきますが、そちらは[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長です（*ネヘミヤ記* 12:24）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh（ʿハ˘シャヴヤー）、ʾĂmatsYāh（ア˘マツヤー）の息子]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh（ʿハ˘シャヴヤー）、MattanYāh（マッタンヤー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（ʿハ˘シャヴヤー）、QəmūʾÉl（ʿケ˘ムーエーㇽ゚）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · חֲשַׁבְיָה
 
 この名を持つ人は何人もいます。2811番は、その全員に共通の番号です。
+
+Nature : personne

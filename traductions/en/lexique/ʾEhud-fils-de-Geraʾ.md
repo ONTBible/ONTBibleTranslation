@@ -17,7 +17,7 @@
 
 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] means “son of the right hand”. ʾÉhūd is of this tribe, and his right hand is bound, says the text: he uses the left (*Judges* 3:15).
 
-[[Yisraʾel|Yisřāʾél]] has been paying a tribute to [[ʿEglon|ʿÈglōn]], the king of [[Moʾav|Mōʾāv]], for eighteen years. ʾÉhūd is the one given the task of bringing it. He makes himself a short sword, with two edges, and hides it under his garment, on the right thigh. A right-handed man wears his on the other side.
+[[Yisraʾel|YisřāʾÉl]] has been paying a tribute to [[ʿEglon|ʿÈglōn]], the king of [[Moʾav|Mōʾāv]], for eighteen years. ʾÉhūd is the one given the task of bringing it. He makes himself a short sword, with two edges, and hides it under his garment, on the right thigh. A right-handed man wears his on the other side.
 
 ## “I have a secret word”
 
@@ -33,7 +33,7 @@ In the mountain of [[ʾEfrayim|ʾÈfřayim]], he blows the shofar. The men go do
 
 His house: [[Geraʾ-fils-de-Binyamin|Géřāʾ]], his father or his ancestor.
 
-Perhaps his children: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
+Perhaps his children: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## The same name
 
@@ -53,3 +53,5 @@ One other person bears it.
 — · אֵהוּד
 
 Several people bear this name; the number 164 belongs to all of them.
+
+Nature : personne

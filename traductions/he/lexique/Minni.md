@@ -30,3 +30,5 @@
 ## Source
 
 4508 · מִנִּי
+
+Nature : peuple · lieu

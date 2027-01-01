@@ -1,4 +1,4 @@
-# ʾĂviyyāh, hijo de Shəmūʾél
+# ʾĂviYYāh, hijo de ShəmūʾÉl
 
 ## Pronunciación
 
@@ -11,36 +11,36 @@
 
 ## El **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). El nombre significa «*Yāh* es mi padre». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). El nombre significa «*Yāh* es mi padre». *Yāh* es una forma corta de **YHWH**.
 
 ## Juez en Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] ha envejecido. Nombra a sus dos hijos jueces en [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh es el segundo, después de [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Tienen su sede en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], en el extremo mediodía del país (*1 Samuel* 8:2).
+[[Shemuʾel|ShəmūʾÉl]] ha envejecido. Nombra a sus dos hijos jueces en [[Yisraʾel|YisřāʾÉl]]. ʾĂviYYāh es el segundo, después de [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]. Tienen su sede en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], en el extremo mediodía del país (*1 Samuel* 8:2).
 
 No viven como su padre. Corren tras la ganancia, «*tomaron regalos y torcieron el **mishpāt***», el juicio recto (*1 Samuel* 8:3).
 
 ## La petición de los ancianos
 
-Los ancianos de [[Yisraʾel|Yisřāʾél]] vienen a ver a [[Shemuʾel|Shəmūʾél]]. ==Eres viejo, dicen, y tus hijos no siguen tus caminos: danos un **mèlèkh**== (*1 Samuel* 8:5). Así tendrá [[Yisraʾel|Yisřāʾél]] su primer rey, [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Los ancianos de [[Yisraʾel|YisřāʾÉl]] vienen a ver a [[Shemuʾel|ShəmūʾÉl]]. ==Eres viejo, dicen, y tus hijos no siguen tus caminos: danos un **mèlèkh**== (*1 Samuel* 8:5). Así tendrá [[Yisraʾel|YisřāʾÉl]] su primer rey, [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-ʾĂviyyāh reaparece en la lista de los hijos de [[Shemuʾel|Shəmūʾél]] (*1 Crónicas* 6:13 (6:28)). Allí no se habla de este asunto.
+ʾĂviYYāh reaparece en la lista de los hijos de [[Shemuʾel|ShəmūʾÉl]] (*1 Crónicas* 6:13 (6:28)). Allí no se habla de este asunto.
 
 ## Ver también
 
-Su casa: [[Shemuʾel|Shəmūʾél]], su padre.
+Su casa: [[Shemuʾel|ShəmūʾÉl]], su padre.
 
-Su hermano: [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Su hermano: [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, mujer de Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, hijo de Bèkhèř]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, hijo de Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, hijo de Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén del octavo turno]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén que volvió de Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, mujer de Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, hijo de Bèkhèř]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, hijo de Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, hijo de Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén del octavo turno]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén que volvió de Bāvèl]]
 
 ## Cómo lo sabemos
 
@@ -54,3 +54,5 @@ Otras seis personas lo llevan.
 — · אֲבִיָּה
 
 Varias personas llevan este nombre; el número 29 es el de todas ellas.
+
+Nature : personne

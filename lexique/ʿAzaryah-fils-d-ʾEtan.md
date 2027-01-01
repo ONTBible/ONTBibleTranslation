@@ -1,4 +1,4 @@
-# ʿĂzařyāh, fils d'ʾÉthān
+# ʿĂzařYāh, fils d'ʾÉthān
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un verset de trois mots
 
-En hébreu, son verset tient en trois mots : « *Et les fils d'[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] : ʿĂzařyāh* » (*1 Chroniques* 2:8). Le texte écrit « les fils », au pluriel, et n'en donne qu'un.
+En hébreu, son verset tient en trois mots : « *Et les fils d'[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] : ʿĂzařYāh* » (*1 Chroniques* 2:8). Le texte écrit « les fils », au pluriel, et n'en donne qu'un.
 
-C'est un arrière-petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], par [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] et [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Le verset d'avant parle d'un parent bien plus connu, [[ʿAkhan|ʿĀkhāř]], qui a pris pour lui des biens interdits. Sur ʿĂzařyāh, aucune histoire. La liste passe aussitôt aux fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], la branche d'où viendra [[Dawid|Dāwid]].
+C'est un arrière-petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], par [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] et [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Le verset d'avant parle d'un parent bien plus connu, [[ʿAkhan|ʿĀkhāř]], qui a pris pour lui des biens interdits. Sur ʿĂzařYāh, aucune histoire. La liste passe aussitôt aux fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], la branche d'où viendra [[Dawid|Dāwid]].
 
 ## Voir aussi
 
@@ -26,16 +26,16 @@ Sa maison : [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] son père.
 
 Dix autres personnes le portent.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compagnon de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, fils d'ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, fils de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, fils de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, fils de Yəhōshāfāt cité en premier]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, fils de Yəhōshāfāt cité en quatrième]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, fils de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, qui bâtit près de sa maison]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, qui explique la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, qui revient avec Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compagnon de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, fils d'ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, fils de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, fils de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, fils de Yəhōshāfāt cité en premier]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, fils de Yəhōshāfāt cité en quatrième]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, fils de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, qui bâtit près de sa maison]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, qui explique la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, qui revient avec Zəřubbāvèl]]
 
 ## D'où nous le savons
 
@@ -48,3 +48,5 @@ Dix autres personnes le portent.
 — · עֲזַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5838 est le leur à toutes.
+
+Nature : personne

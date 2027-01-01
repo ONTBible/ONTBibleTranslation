@@ -29,7 +29,7 @@ Andere Male wird kein Name genannt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*steig
 
 Einen Berg versetzt man nicht. Deshalb steht das Bild für das Unmögliche. [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Wenn ich alles Vertrauen habe, sodass ich* orē *versetze, aber die Liebe nicht habe, bin ich nichts*“ (*1. Korinther* 13:2).
 
-Bei [[Yeshaʿyahu|Yəshaʿyāhū]] sind es die Berge, die sich neigen. [[Loukas|Lūqās]] zitiert ihn, wo es um [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] geht: „*Jeder* oros *und jeder Hügel wird niedrig gemacht*“ (*Lukas* 3:5), um für **YHWH** einen Weg zu öffnen.
+Bei [[Yeshaʿyahu|YəshaʿYāhū]] sind es die Berge, die sich neigen. [[Loukas|Lūqās]] zitiert ihn, wo es um [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] geht: „*Jeder* oros *und jeder Hügel wird niedrig gemacht*“ (*Lukas* 3:5), um für **YHWH** einen Weg zu öffnen.
 
 ## Woher wir das wissen
 

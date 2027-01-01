@@ -17,7 +17,7 @@ In Athēnai, [[Shaʾul-de-Tarsos|Shāʾūl]] talks every day “*in the* agora *
 
 ### The village squares
 
-In *Mařqūs* and *Mattithyāhū*, the *agora* becomes a village scene. Children sit there and complain to one another that they played the flute and no one danced, *Matthew* 11:16-17. Workers wait there with nothing to do, hoping to be hired, *Matthew* 20:3. The scribes like to be greeted there, *Mark* 12:38. And those who come back from it do not eat without washing, *Mark* 7:4 — the *agora* is the place where everyone mingles.
+In *Mařqūs* and *MattithYāhū*, the *agora* becomes a village scene. Children sit there and complain to one another that they played the flute and no one danced, *Matthew* 11:16-17. Workers wait there with nothing to do, hoping to be hired, *Matthew* 20:3. The scribes like to be greeted there, *Mark* 12:38. And those who come back from it do not eat without washing, *Mark* 7:4 — the *agora* is the place where everyone mingles.
 
 ### What Hebrew had instead
 

@@ -17,7 +17,7 @@ Néřəgal est le dieu d'une ville, [[Kutah|Kūthāh]], près de [[Bavel|Bāvèl
 
 ## Emporté dans les bagages
 
-Le roi d'[[ʾAssur|ʾAshshūř]] a vidé le pays de [[Shomron|Shoməřōn]] et y installe des étrangers. Des lions en tuent plusieurs. On dit au roi : ces gens ne savent pas servir le dieu du pays. Il leur envoie un **kohén** pour le leur apprendre (*2 Rois* 17:25-28).
+Le roi d'[[ʾAssur|ʾAshshūř]] a vidé le pays de [[Shomron|Shoməřōn]] et y installe des étrangers. Des lions en tuent plusieurs. On dit au roi : ces gens ne savent pas servir le dieu du pays. Il leur envoie [[Le-kohen-renvoye-a-Bet-ʾEl|un]] **kohén** pour le leur apprendre (*2 Rois* 17:25-28).
 
 Ils apprennent. Mais chaque groupe refait aussi le dieu de chez lui : « *les hommes de [[Kutah|Kūth]] firent Néřəgal* » (17:30), une image de lui. « *Ils craignaient **YHWH**, et ils servaient leurs dieux* » (17:33).
 
@@ -37,3 +37,5 @@ Sa ville : [[Kutah|Kūthāh]]. Ceux qui portent son nom : [[Nergal-Sharʾetser-l
 ## Source
 
 5370 · נֵרְגַל
+
+Nature : dieu

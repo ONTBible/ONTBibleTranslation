@@ -10,7 +10,7 @@
 
 ## Two men named Gālāl in two verses
 
-This Gālāl is a [[Lewi|Léwī]] who settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. He is mentioned between [[Ḥeresh|Ḥèřèsh]] and [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], without a father and without an office (*1 Chronicles* 9:15). In the next verse, another [[Galal-fils-de-Yedutun|Gālāl]] appears: that one is the son of [[Yedutun-pere-de-Galal|Yədūthūn]], and he is named as an ancestor. No other man bears this name in the Bible, and so the two are almost neighbours on the page.
+This Gālāl is a [[Lewi|Léwī]] who settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. He is mentioned between [[Ḥeresh|Ḥèřèsh]] and [[Mattanyah-qui-entonne-la-louange|MattanYāh]], without a father and without an office (*1 Chronicles* 9:15). In the next verse, another [[Galal-fils-de-Yedutun|Gālāl]] appears: that one is the son of [[Yedutun-pere-de-Galal|Yədūthūn]], and he is named as an ancestor. No other man bears this name in the Bible, and so the two are almost neighbours on the page.
 
 ## The same name
 
@@ -30,3 +30,5 @@ One other person bears it.
 — · גָּלָל
 
 Several people bear this name; the number 1559 belongs to all of them.
+
+Nature : personne

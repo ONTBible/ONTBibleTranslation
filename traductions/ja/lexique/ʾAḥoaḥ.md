@@ -22,7 +22,7 @@
 
 いちばん知られているのは、[[Dodo-pere-d-ʾElʿazar|Dōdō]]（ドードー）の息子[[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）、「*ʾĂḥōḥī*（ア˘ʿホーʿヒー）」です（*歴代誌上* 11:12）。[[Dawid|Dāwid]]（ダーウィㇳ゙）の最も強い戦士である**gibbōřīm**（ギッボーリーㇺ）の、筆頭の三人の一人です。
 
-ある日、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）が戦いに集まり、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の男たちは退きます。[[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）は立ち上がり、手が動かなくなるまで打ちます。==手は剣にはりついたままです。==民が彼の後ろに戻って来たときには、ぶんどり品を拾うだけでした（*サムエル記下* 23:9-10）。
+ある日、[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）が戦いに集まり、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の男たちは退きます。[[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）は立ち上がり、手が動かなくなるまで打ちます。==手は剣にはりついたままです。==民が彼の後ろに戻って来たときには、ぶんどり品を拾うだけでした（*サムエル記下* 23:9-10）。
 
 ## ほかの二人の戦士
 
@@ -34,7 +34,7 @@
 
 家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）。
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 ## Source
 
 265 · אֲחוֹחַ
+
+Nature : personne

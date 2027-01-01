@@ -68,3 +68,5 @@ La palabra de su nacimiento: **ʿŏnī**, el doblegamiento que **YHWH** ha visto
 G4502 · Ῥουβήν
 
 Este número vale también para el hombre, unas veinte veces; el texto hebreo nombra más a la tribu, unas cincuenta veces.
+
+Nature : personne · peuple

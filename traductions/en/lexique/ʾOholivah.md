@@ -14,7 +14,7 @@
 
 ## The sister who saw everything
 
-In the story that **YHWH** tells [[Yeḥezqeʾl|Yəḥèzqéʾl]], ʾOhŏlīvāh is the younger of two sisters. The elder, [[ʾOholah|ʾOhŏlāh]], represents [[Shomron|Shoməřōn]]. She ran after the men of [[ʾAssur|ʾAshshūř]], and they killed her.
+In the story that **YHWH** tells [[Yeḥezqeʾl|YəḥèzqÉʾl]], ʾOhŏlīvāh is the younger of two sisters. The elder, [[ʾOholah|ʾOhŏlāh]], represents [[Shomron|Shoməřōn]]. She ran after the men of [[ʾAssur|ʾAshshūř]], and they killed her.
 
 ʾOhŏlīvāh saw everything. She does worse (*Ezekiel* 23:11).
 
@@ -36,3 +36,5 @@ Sister: [[ʾOholah|ʾOhŏlāh]].
 ## Source
 
 172 · אׇהֳלִיבָה
+
+Nature : personne · lieu

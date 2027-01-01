@@ -40,7 +40,7 @@ El verbo tiene una forma que significa ==ser visto, mostrarse==. Con ella cuenta
 
 ## Lo que ve el hombre
 
-[[Shemuʾel|Shəmūʾél]] busca un rey. Ve a un muchacho alto y hermoso, y cree que ya lo tiene. «*No es lo que ve el **ʾādām**. El **ʾādām** ve lo que está ante los ojos, y **YHWH** ve el* **lévāv**» (*1 Samuel* 16:7).
+[[Shemuʾel|ShəmūʾÉl]] busca un rey. Ve a un muchacho alto y hermoso, y cree que ya lo tiene. «*No es lo que ve el **ʾādām**. El **ʾādām** ve lo que está ante los ojos, y **YHWH** ve el* **lévāv**» (*1 Samuel* 16:7).
 
 ## Ver también
 

@@ -21,3 +21,5 @@ Nadie ha visto nada desde fuera. Ella va a contárselo a [[ʾElishaʿ|ʾĔlīsh�
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

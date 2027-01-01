@@ -45,3 +45,5 @@
 ## Source
 
 3923 · לָכִישׁ
+
+Nature : lieu

@@ -26,3 +26,5 @@ Esas personas son quizá sus servidores, o su familia. Khloē era lo bastante co
 G5514 · Χλόη
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Χλόη.
+
+Nature : personne

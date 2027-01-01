@@ -22,7 +22,7 @@ The man in *John* 9 had never seen anything; he was born blind. And yet he uses 
 
 Some verses leave the two meanings open. A blind man, half healed, *anablepsas*, “having raised his eyes” or “beginning to see”, says that he can make out people like trees (*Mark* 8:24).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] tells of his own healing in this way. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] says to him: “anablepson”; “*and I, at that very hour, raised my eyes to him*”, or else “*I got my sight back and looked at him*” (*Acts of the Apostles* 22:13). ==The first thing he sees when his sight returns is the man who has come to find him.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] tells of his own healing in this way. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] says to him: “anablepson”; “*and I, at that very hour, raised my eyes to him*”, or else “*I got my sight back and looked at him*” (*Acts of the Apostles* 22:13). ==The first thing he sees when his sight returns is the man who has come to find him.==
 
 ## How we know this
 

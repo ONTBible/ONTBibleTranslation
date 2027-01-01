@@ -41,8 +41,8 @@ Beside a spring in the desert, the **malʾākh** shows [[Hagar|Hāgāř]] what s
 - [[ʾAvraham|ʾAvřāhām]] says it three times on the day of the binding: to **ʾĔlohīm**, to his son, then to the **malʾākh** (Genesis 22:1, 22:7 and 22:11).
 
 - [[Mosheh|Moshèh]] says it in front of the burning bush (Exodus 3:4).
-- Little [[Shemuʾel|Shəmūʾél]] says it in the night, and runs to the wrong person (1 Samuel 3:4-5).
-- [[Yeshaʿyahu|Yəshaʿyāhū]] says it when someone is needed for a mission: “*Here I am, send me*” (Isaiah 6:8).
+- Little [[Shemuʾel|ShəmūʾÉl]] says it in the night, and runs to the wrong person (1 Samuel 3:4-5).
+- [[Yeshaʿyahu|YəshaʿYāhū]] says it when someone is needed for a mission: “*Here I am, send me*” (Isaiah 6:8).
 And one day, the answer comes from the other side. “*You will call, and* **YHWH** *will answer. You will cry out, and he will say: here I am*” (Isaiah 58:9). ==What people say when they listen, **YHWH** now says.==
 
 ## With *nāʾ*

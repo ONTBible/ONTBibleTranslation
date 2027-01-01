@@ -17,7 +17,7 @@ Im Deutschen musst du zwischen „Krankheit“ und „Schwäche“ wählen. Das 
 
 ### Von einem anderen getragen
 
-*Matthäus* 8:17 zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Er hat unsere* astheneias *genommen und die Krankheiten getragen*“. Im Hebräischen von *Jesaja* 53:4 steht dort *ḥŏlī*, die Krankheit. Der Vers kommt gleich nach Heilungen.
+*Matthäus* 8:17 zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Er hat unsere* astheneias *genommen und die Krankheiten getragen*“. Im Hebräischen von *Jesaja* 53:4 steht dort *ḥŏlī*, die Krankheit. Der Vers kommt gleich nach Heilungen.
 
 ### Damit prahlen
 

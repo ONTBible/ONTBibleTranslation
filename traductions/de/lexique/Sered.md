@@ -21,7 +21,7 @@ Seine Nachkommen werden zu Fuß aus [[Mitsrayim|Mitsřayim]] zurückkommen, durc
 
 Das Haus: [[Zevulun|Zəvūlun]], der Vater.
 
-Die Brüder: [[ʾElon-fils-de-Zevulun|ʾÉlōn]] und [[Yaḥleʾel|Yaḥləʾél]].
+Die Brüder: [[ʾElon-fils-de-Zevulun|ʾÉlōn]] und [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[ʾElon-fils-de-Zevulun|ʾÉlōn]] und [[Yaḥleʾel|Yaḥləʾél
 ## Source
 
 5624 · סֶרֶד
+
+Nature : personne

@@ -29,3 +29,5 @@ Yālōn（ヤーロ゚ーン）は、[[ʿEzrah|ʿÈzřāh]]（ʿエㇲ゙ラー�
 ## Source
 
 3210 · יָלוֹן
+
+Nature : personne

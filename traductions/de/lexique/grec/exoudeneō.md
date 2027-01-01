@@ -10,7 +10,7 @@
 
 In diesem Verb steckt „nichts“: *ouden*. (*exoudeneō* / ἐξουδενέω) heißt, jemanden für nichts zu halten und ihn auch so zu behandeln. *Exoutheneō* ist eine andere Schreibung davon, im Neuen Testament viel häufiger.
 
-Beim Abstieg vom Berg fragen die Jünger [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nach dem Kommen von [[ʾEliyyahu|ʾÉliyyāhū]]. Er antwortet und fragt dann selbst: „*Wie steht über den Menschensohn geschrieben, dass er viel leidet und* exoudenēthē?“ (*Markus* 9:12). Welche Stelle der Schrift er im Kopf hat, sagt er nicht.
+Beim Abstieg vom Berg fragen die Jünger [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nach dem Kommen von [[ʾEliyyahu|ʾÉliYYāhū]]. Er antwortet und fragt dann selbst: „*Wie steht über den Menschensohn geschrieben, dass er viel leidet und* exoudenēthē?“ (*Markus* 9:12). Welche Stelle der Schrift er im Kopf hat, sagt er nicht.
 
 ## Woher wir das wissen
 

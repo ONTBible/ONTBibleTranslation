@@ -15,13 +15,13 @@
 
 ## A name given far from home
 
-The list of *1 Chronicles* 3 follows the house of [[Dawid|Dāwid]], from father to son, until after the fall of [[Yerushalayim|Yəřūshālayim]]. In it Yəhōshāmāʿ is the fifth of six names, placed after that of [[Sheʾaltiʾel|Shəʾaltīʾél]] (*1 Chronicles* 3:18). His father, or his grandfather, is the king taken captive to [[Bavel|Bāvèl]]: the sentence allows both. In this family that has lost everything, a boy is named “**YHWH** has heard”. The verse says nothing else about him.
+The list of *1 Chronicles* 3 follows the house of [[Dawid|Dāwid]], from father to son, until after the fall of [[Yerushalayim|Yəřūshālayim]]. In it Yəhōshāmāʿ is the fifth of six names, placed after that of [[Sheʾaltiʾel|ShəʾaltīʾÉl]] (*1 Chronicles* 3:18). His father, or his grandfather, is the king taken captive to [[Bavel|Bāvèl]]: the sentence allows both. In this family that has lost everything, a boy is named “**YHWH** has heard”. The verse says nothing else about him.
 
 ## See also
 
-House: [[Sheʾaltiʾel|Shəʾaltīʾél]], the father.
+House: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], the father.
 
-Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]] and [[Nedavyah|Nədavyāh]].
+Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]] and [[Nedavyah|NədavYāh]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Brothers: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [
 ## Source
 
 1953 · יְהוֹשָׁמָע
+
+Nature : personne

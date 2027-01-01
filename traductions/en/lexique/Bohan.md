@@ -25,3 +25,5 @@ Yet the land of [[Reʾuven|Řəʾūvén]] is on the other side of the [[Yarden|Y
 ## Source
 
 932 · בֹּהַן
+
+Nature : personne

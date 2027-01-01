@@ -26,3 +26,5 @@
 ## Source
 
 1914 · הִדַּי
+
+Nature : personne

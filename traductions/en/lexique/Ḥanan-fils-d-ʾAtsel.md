@@ -21,7 +21,7 @@ He must have been born long after the king's death, ten or twelve generations la
 
 House: [[ʾAtsel|ʾĀtsél]], the father.
 
-Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]] and [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]].
+Brothers: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]] and [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]].
 
 ## The same name
 
@@ -29,10 +29,10 @@ Nine other people bear it.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancestor of temple servants]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, father-in-law of Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, child of Maʿăkhāh]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, son of Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, son of Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, who explains the tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, who signs before ʿĀnān]]
@@ -48,3 +48,5 @@ Nine other people bear it.
 — · חָנָן
 
 Several people bear this name; the number 2605 belongs to all of them.
+
+Nature : personne

@@ -12,7 +12,7 @@ Un pas, puis un autre : (*probainō* / προβαίνω), c'est aller plus avant
 
 ### Avancer dans les jours
 
-On avance aussi en âge. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] n'avaient pas d'enfant, et tous deux étaient « probebēkotes *dans leurs jours* » (*Luc* 1:7). La même tournure sert pour [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], « *avancée en jours nombreux* » (*Luc* 2:36).
+On avance aussi en âge. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] n'avaient pas d'enfant, et tous deux étaient « probebēkotes *dans leurs jours* » (*Luc* 1:7). La même tournure sert pour [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], « *avancée en jours nombreux* » (*Luc* 2:36).
 
 Elle vient de la Bible hébraïque. Dans la Septante, sa traduction grecque, les six emplois comparés répondent tous à (*bōʾ* / בּוֹא | *probainō* / προβαίνω), « venir », « entrer ». [[ʾAvraham|ʾAvřāhām]] et [[Sarah|Sāřāh]] y sont vieux, « *bāʾīm ba-yāmīm* » (*Genèse* 18:11) : mot à mot, ==venus dans les jours==. Le récit de *Luc* parle de ce vieux couple avec les mots de l'autre.
 

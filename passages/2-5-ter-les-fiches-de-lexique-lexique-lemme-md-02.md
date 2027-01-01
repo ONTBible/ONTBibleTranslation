@@ -1,6 +1,6 @@
 # 2.5 ter Les fiches de lexique — `lexique/<lemme>.md`
 
-*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 2. Empreinte de la section : `f97379d59ef22960`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `CLAUDE.md`, section « 2.5 ter Les fiches de lexique — `lexique/<lemme>.md` », partie 2. Empreinte de la section : `656aef84e4d6cab1`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Pourquoi dans la fiche, et pas au §2.5.** Le §2.5 est une liste
 d'==intraduisibles== : y déclarer `wayomer` ferait d'`amar` un intraduisible, et
@@ -22,6 +22,23 @@ le mot inerte, elle le rend ==touchable vers la mauvaise fiche==. Le lecteur
 arrive ailleurs sans que rien ne le lui dise. Une déclaration exacte est un gain
 permanent ; une devinette est une substitution silencieuse.
 
+**Chaque pluriel a sa fiche — décision de l'auteur du 31 décembre 2026.** Ses
+mots : *« je veux des fiches aussi pour les pluriels, même si ce sont des fiches
+plus courtes, et dans la fiche évidemment un renvoi vers le singulier »*, puis
+*« dans les fiches singuliers un renvoi aussi vers le pluriel »*. Le lecteur qui
+touche **nashim** apprend d'abord ce que ce pluriel montre, et va de là au
+singulier.
+
+- ==La fiche du pluriel est courte== : ce que la forme a de particulier, un ou
+  deux versets, puis `## Le singulier`, qui ouvre sa fiche. Un duel se traite
+  de même.
+- ==La fiche du singulier== porte `## Le pluriel`, qui ouvre l'autre.
+- ==Chacune déclare ses formes.== Les formes du pluriel, construites et avec
+  suffixe, quittent les `## Formes` du singulier et le §2.5 : une forme déclarée
+  en deux endroits envoie à la mauvaise fiche ou n'ouvre rien.
+- ==Le numéro de Strong reste au singulier.== La Source du pluriel écrit
+  `— · נָשִׁים`, puis « Pluriel de 802 · *ʾishshāh*. »
+
 **Une fiche déclare aussi ce qui l'identifie.** Décision de l'auteur du
 11 septembre 2026. Après les ==Formes==, une section ==Source== porte deux
 choses, et rien d'autre :
@@ -33,20 +50,3 @@ choses, et rien d'autre :
 À gauche le ==numéro de Strong== du lemme, nu. À droite ==sa forme absolue en
 hébreu==, celle du dictionnaire — non une forme fléchie, que les Formes portent
 déjà.
-
-**Ce qu'est un numéro de Strong.** L'identifiant qu'une concordance de 1890 a
-attribué à chaque mot du vocabulaire hébreu, araméen et grec de la Bible — un
-par lemme, 1 à 8674 pour l'hébreu. Ton témoin le porte déjà : `sources/he-wlc/`
-écrit `lem=1254 a` sous בָּרָא et `lem=430` sous אֱלֹהִים.
-
-==Il dit quel mot c'est. Il ne dit pas ce qu'il veut dire.== Le sens reste au §3
-et à la fiche ; le numéro n'est qu'une clé. L'abus classique — *« Strong dit que
-ce mot signifie X »* — confond un index avec une autorité, et l'ONT ne l'emploie
-jamais ainsi.
-
-**Pourquoi la fiche, et non le §3.** Parce que le §3 est un glossaire
-d'==arbitrages de traduction== : il porte les intraduisibles et les rendus
-fixés, et il n'a aucune raison de grossir de huit cents entrées pour accueillir
-le vocabulaire ordinaire du corpus. Mesuré le 11 septembre : ==133 fiches sur
-357== ont une entrée de glossaire. Les 224 autres seraient restées hors
-d'atteinte.

@@ -31,3 +31,5 @@ La ciudad de antes: [[Perge|Pergē]]. Su región: [[Pamfulia]]. La ciudad adonde
 ## Source
 
 G825 · Ἀττάλεια
+
+Nature : lieu

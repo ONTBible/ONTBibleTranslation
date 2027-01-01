@@ -31,17 +31,17 @@ Une nuit, le message est urgent : [[Dawid|Dāwid]] doit passer le [[Yarden|Yařd
 
 ## La corne d'huile
 
-[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se voit déjà **mèlèkh** et donne un grand repas. [[ʾEvyatar|ʾÈvyāthāř]] est de son côté. Tsādōq, non, et il n'est pas invité (*1 Rois* 1:8 ; *1 Rois* 1:26).
+[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniYYāhū]] se voit déjà **mèlèkh** et donne un grand repas. [[ʾEvyatar|ʾÈvyāthāř]] est de son côté. Tsādōq, non, et il n'est pas invité (*1 Rois* 1:8 ; *1 Rois* 1:26).
 
-[[Dawid|Dāwid]] lui donne alors un ordre. Avec [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], il fait monter [[Shelomoh|Shəlomoh]] sur la mule de son père. Ils descendent à la source de [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq prend la corne d'huile dans la tente et la verse sur [[Shelomoh|Shəlomoh]]== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
+[[Dawid|Dāwid]] lui donne alors un ordre. Avec [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], il fait monter [[Shelomoh|Shəlomoh]] sur la mule de son père. Ils descendent à la source de [[Giḥon-source-de-Yerushalayim|Giḥōn]]. ==Tsādōq prend la corne d'huile dans la tente et la verse sur [[Shelomoh|Shəlomoh]]== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
 
 Une fois sur le trône, [[Shelomoh|Shəlomoh]] renvoie [[ʾEvyatar|ʾÈvyāthāř]] et met Tsādōq à sa place (*1 Rois* 2:35).
 
 ## « Les fils de Tsādōq »
 
-Son nom devient celui d'une famille entière. Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], le premier des **kohănīm** est encore « *de la maison de Tsādōq* » (*2 Chroniques* 31:10).
+Son nom devient celui d'une famille entière. Sous [[Ḥizqiyyahu|ḤizqiYYāhū]], le premier des **kohănīm** est encore « *de la maison de Tsādōq* » (*2 Chroniques* 31:10).
 
-Dans le livre d'*Ézéchiel*, une nouvelle maison pour **YHWH** est décrite. Seuls « *les fils de Tsādōq* » pourront s'approcher de lui pour le servir. Ils avaient gardé leur poste quand les fils de [[Yisraʾel|Yisřāʾél]] s'étaient égarés (*Ézéchiel* 44:15).
+Dans le livre d'*Ézéchiel*, une nouvelle maison pour **YHWH** est décrite. Seuls « *les fils de Tsādōq* » pourront s'approcher de lui pour le servir. Ils avaient gardé leur poste quand les fils de [[Yisraʾel|YisřāʾÉl]] s'étaient égarés (*Ézéchiel* 44:15).
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ Son fils : [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]].
 
 Sept autres personnes le portent.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, chef du peuple sous NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, fils d'Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, fils de Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, fils de ʾImméř]]
@@ -72,3 +72,5 @@ Sept autres personnes le portent.
 — · צָדוֹק
 
 Plusieurs personnes portent ce nom ; le numéro 6659 est le leur à toutes.
+
+Nature : personne

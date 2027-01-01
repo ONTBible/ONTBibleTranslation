@@ -33,3 +33,5 @@
 ## Source
 
 2984 · יִבְחָר
+
+Nature : personne

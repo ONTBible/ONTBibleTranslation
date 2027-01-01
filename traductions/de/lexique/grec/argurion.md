@@ -19,7 +19,7 @@
 
 Schon das Hebräische hatte diesen doppelten Sinn. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort fast immer (*kèsèf* / כֶּסֶף | *argurion* / ἀργύριον) wieder: an 273 von 285 verglichenen Stellen. Der *kèsèf* ist Silber, Metall und Preis zugleich, und ==man wiegt ihn ab==.
 
-Bei [[Zekharyah-le-naviʾ|Zəkhařyāh]] zahlen Männer einen Lohn aus: „*Sie wogen meinen Lohn ab, dreißig* kèsèf“ (*Sacharja* 11:12). Als [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] fragt, was man ihm dafür gibt, dass er [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ausliefert, kehrt die Zahl wieder: „*Sie setzten ihm dreißig* arguria *fest*“ (*Matthäus* 26:15). Das griechische Verb, *estēsan*, kann „festsetzen“ oder „abwiegen“ heißen, und die Septuaginta hat dasselbe in *Sacharja*.
+Bei [[Zekharyah-le-naviʾ|ZəkhařYāh]] zahlen Männer einen Lohn aus: „*Sie wogen meinen Lohn ab, dreißig* kèsèf“ (*Sacharja* 11:12). Als [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] fragt, was man ihm dafür gibt, dass er [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ausliefert, kehrt die Zahl wieder: „*Sie setzten ihm dreißig* arguria *fest*“ (*Matthäus* 26:15). Das griechische Verb, *estēsan*, kann „festsetzen“ oder „abwiegen“ heißen, und die Septuaginta hat dasselbe in *Sacharja*.
 
 ### Was man damit nicht kaufen kann
 

@@ -34,3 +34,5 @@ Yəhūdīth（耶胡¯迪¯思）是 [[Beʾeri-le-Ḥitti|Bəʾéřī]]（伯埃
 ## Source
 
 3067 · יְהוּדִית
+
+Nature : personne

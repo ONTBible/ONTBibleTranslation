@@ -44,3 +44,5 @@
 ## Source
 
 2989 · יָבָל
+
+Nature : personne

@@ -44,3 +44,5 @@ El que cava: [[Yitsḥaq|Yitsḥāq]]. Los que reclaman el agua: [[Gerar|Gəřā
 — · רְחֹבוֹת
 
 El número 7344 sirve también para [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]].
+
+Nature : lieu

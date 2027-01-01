@@ -10,7 +10,7 @@
 
 People lay the sick there, on beds and mats, so that when [[Kefaʾ|Kéfāʾ]] passes “*at least his shadow may cover one of them*” (*Acts of the Apostles* 5:15). Messengers who have been badly received are to go out there and say that they are shaking off even the dust of the town (*Luke* 10:10 and *Luke* 10:11).
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it in 20 of the 25 uses compared for (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), the street or the square. ==Hebrew, too, named it for its width.== In [[Zekharyah-le-naviʾ|Zəkhařyāh]], **YHWH** promises that the squares of [[Yerushalayim|Yəřūshālayim]] “*will fill with boys and girls playing*” (*Zechariah* 8:5).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it in 20 of the 25 uses compared for (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), the street or the square. ==Hebrew, too, named it for its width.== In [[Zekharyah-le-naviʾ|ZəkhařYāh]], **YHWH** promises that the squares of [[Yerushalayim|Yəřūshālayim]] “*will fill with boys and girls playing*” (*Zechariah* 8:5).
 
 The last city of *Revelation* has one *plateia*, in the singular. It is of pure gold, “*like transparent glass*” (*Revelation* 21:21).
 

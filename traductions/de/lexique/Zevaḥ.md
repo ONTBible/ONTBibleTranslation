@@ -27,7 +27,7 @@ Zèvaḥ ist **mèlèkh** von [[Midyan|Midyān]], zusammen mit [[Tsalmunnaʿ|Tsa
 
 Er befiehlt seinem erstgeborenen Sohn, sie zu töten. Der Junge hat Angst. Die beiden Gefangenen verlangen, dass [[Gidʿon|Gidʿōn]] es selbst tut, und er tut es (*Richter* 8:21).
 
-Die Beute zeigt ihren Reichtum: goldene Ringe, Anhänger, Purpurgewänder (*Richter* 8:26). Ein Psalm erinnert sich an sie und wünscht den Feinden von [[Yisraʾel|Yisřāʾél]] dasselbe Schicksal (*Psalmen* 83:12 (83:11)).
+Die Beute zeigt ihren Reichtum: goldene Ringe, Anhänger, Purpurgewänder (*Richter* 8:26). Ein Psalm erinnert sich an sie und wünscht den Feinden von [[Yisraʾel|YisřāʾÉl]] dasselbe Schicksal (*Psalmen* 83:12 (83:11)).
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Die Beute zeigt ihren Reichtum: goldene Ringe, Anhänger, Purpurgewänder (*Rich
 ## Source
 
 2078 · זֶבַח
+
+Nature : personne

@@ -41,3 +41,5 @@
 ## Source
 
 3853 · לְהָבִים
+
+Nature : peuple

@@ -43,3 +43,5 @@ Das Haus: [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[ʿĀdāh]] und die Kinder [[
 ## Source
 
 6741 · צִלָּה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pashḥūř, father of Gədalyāhū
+# Pashḥūř, father of GədalYāhū
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## Two Pashḥūřs in a single verse
 
-*Jeremiah* 38:1 names “[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] *son of Pashḥūř*”, and, a little further on, “[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *son of [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]*”. The first is the father of [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]; the second belongs to the group that wants [[Yirmeyahu|Yiřməyāhū]] dead.
+*Jeremiah* 38:1 names “[[Gedalyahu-fils-de-Pashḥur|GədalYāhū]] *son of Pashḥūř*”, and, a little further on, “[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *son of [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]*”. The first is the father of [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]; the second belongs to the group that wants [[Yirmeyahu|YiřməYāhū]] dead.
 
-Is [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]'s father [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] son of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], the **kohén** who had put [[Yirmeyahu|Yiřməyāhū]] in the stocks? The son would then have carried on his father's quarrel. It is possible, but the text does not say so.
+Is [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]]'s father [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] son of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], the **kohén** who had put [[Yirmeyahu|YiřməYāhū]] in the stocks? The son would then have carried on his father's quarrel. It is possible, but the text does not say so.
 
 ## See also
 
-Son: [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]].
+Son: [[Gedalyahu-fils-de-Pashḥur|GədalYāhū]].
 
 ## The same name
 
@@ -29,7 +29,7 @@ Four other people bear it.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, ancestor of a family of kohănīm]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, son of ʾImméř]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of Malkiyyāh sent by Tsidqiyyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of MalkiYYāh sent by TsidqiYYāhū]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén who seals the pledge]]
 
 ## How we know this
@@ -44,3 +44,5 @@ Four other people bear it.
 — · פַּשְׁחוּר
 
 Several people bear this name; the number 6583 belongs to all of them.
+
+Nature : personne

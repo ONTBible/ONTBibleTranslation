@@ -21,7 +21,7 @@ Se lo tenía por hijo de [[Merodakh|Məřodākh]], el gran dios de [[Bavel|Bāv�
 
 Cada año, en el año nuevo, llevaban su estatua desde su ciudad, Borsippa, hasta [[Bavel|Bāvèl]], para que saludara a su padre. Era una fiesta.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] muestra también unas estatuas en camino, pero van al exilio: «[[Merodakh|Bél]] *se ha doblado, Nəvō se desploma*» (*Isaías* 46:1). Las han cargado sobre animales, y los animales están agotados. Los dioses no han podido salvar la carga: a ellos mismos se los llevan (46:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] muestra también unas estatuas en camino, pero van al exilio: «[[Merodakh|Bél]] *se ha doblado, Nəvō se desploma*» (*Isaías* 46:1). Las han cargado sobre animales, y los animales están agotados. Los dioses no han podido salvar la carga: a ellos mismos se los llevan (46:2).
 
 Entonces **YHWH** habla a la casa de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. A ella la lleva él desde el vientre de su madre, y la llevará hasta las canas (46:3-4). ==A ellos los llevan; él lleva.==
 
@@ -40,3 +40,5 @@ El que se nombra con él: [[Merodakh|Məřodākh, o Bél]]. La montaña y las ci
 5015 b · נְבוֹ
 
 La letra *a* del mismo número es para la montaña y las ciudades.
+
+Nature : dieu

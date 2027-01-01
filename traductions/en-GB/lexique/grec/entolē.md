@@ -18,7 +18,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it almost always
 
 It is not the same thing as *nomos*, the Greek word for the *Tōřāh*. The *Tōřāh* is the whole, the *entolē* is one precise request: to honour your father and your mother, for example (*Ephesians* 6:2). The two words come together in “*the* Tōřāh *of the* entolōn” (*Ephesians* 2:15).
 
-A scribe asks which one is the first of all. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers with the call to [[Yisraʾel|Yisřāʾél]], “*Listen*”, and with the love of **YHWH**. Then he adds a second: “*You will love your neighbour as yourself*” (*Mark* 12:28-31).
+A scribe asks which one is the first of all. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers with the call to [[Yisraʾel|YisřāʾÉl]], “*Listen*”, and with the love of **YHWH**. Then he adds a second: “*You will love your neighbour as yourself*” (*Mark* 12:28-31).
 
 ### When the order wakes up what it forbids
 

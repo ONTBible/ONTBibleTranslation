@@ -22,7 +22,7 @@ The word for dwelling is *mōshāv* (מוֹשָׁב), ==the place where one sits
 The other marker, [[Sefar|Səfāř]], is perhaps Zafar, in the south of Arabia. So Méshāʾ would rather be ==towards the north==. Two solutions have been proposed:
 
 - *Mesene*, at the mouth of the Euphrates and the Tigris;
-- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], a desert tribe, descended from [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:14). The consonants are the same; only the vowels are changed.
+- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], a desert tribe, descended from [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). The consonants are the same; only the vowels are changed.
 
 Neither is proven. ==We know the sentence, and we have lost both ends of the line.==
 
@@ -39,3 +39,5 @@ The other marker: [[Sefar|Səfāř]]. Those who live between the two: the sons o
 ## Source
 
 4852 · מֵשָׁא
+
+Nature : lieu

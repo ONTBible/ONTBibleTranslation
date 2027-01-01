@@ -31,7 +31,7 @@ Revelation gives greetings from “*the one who is, and who was, and* ho erkhome
 
 ### Time comes too
 
-Days and hours walk towards us. “*Look, days* erkhontai”, you read in the letter to the Hebrews (*Hebrews* 8:8). It is quoting [[Yirmeyahu|Yiřməyāhū]], and the Hebrew there does use *bōʾ*: *hinnéh yāmīm bāʾīm* (*Jeremiah* 31:31).
+Days and hours walk towards us. “*Look, days* erkhontai”, you read in the letter to the Hebrews (*Hebrews* 8:8). It is quoting [[Yirmeyahu|YiřməYāhū]], and the Hebrew there does use *bōʾ*: *hinnéh yāmīm bāʾīm* (*Jeremiah* 31:31).
 
 A reign can come in the same way: “*Your reign* elthetō” (*Matthew* 6:10). In the last lines of Revelation, the one who bears witness to these things promises: “*I* erkhomai *quickly*”. He is answered with the same verb: “*Amen,* erkhou, *Lord* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” (*Revelation* 22:20).
 

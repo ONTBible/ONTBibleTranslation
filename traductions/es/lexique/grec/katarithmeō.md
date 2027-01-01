@@ -11,7 +11,7 @@
 
 Se cuenta a un grupo, y alguien está dentro. (*katarithmeō* / καταριθμέω) viene de *arithmos*, el número: es contar entre, incluir en el número de.
 
-[[Kefaʾ|Kéfāʾ]] lo dice de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], el que guio a los hombres que vinieron a detener a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*era* katērithmēmenos *entre nosotros, y había recibido su parte de este servicio*» (*Hechos de los Apóstoles* 1:17). Unos versículos después, [[Mattityah-choisi-par-le-sort|Mattithyāh]] es designado por sorteo y contado con los once; el griego usa entonces un verbo diferente (*Hechos de los Apóstoles* 1:26).
+[[Kefaʾ|Kéfāʾ]] lo dice de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], el que guio a los hombres que vinieron a detener a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*era* katērithmēmenos *entre nosotros, y había recibido su parte de este servicio*» (*Hechos de los Apóstoles* 1:17). Unos versículos después, [[Mattityah-choisi-par-le-sort|MattithYāh]] es designado por sorteo y contado con los once; el griego usa entonces un verbo diferente (*Hechos de los Apóstoles* 1:26).
 
 ## Cómo lo sabemos
 

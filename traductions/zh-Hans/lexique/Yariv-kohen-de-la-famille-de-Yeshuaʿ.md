@@ -13,7 +13,7 @@
 
 ## 大 kohén（科亥恩）的家里
 
-Yāřīv（雅¯哩¯弗）是 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）家的后代，从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后重建祭坛的就是那位 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）。过了许多年，这一家有四个人娶了外族女人。Yāřīv（雅¯哩¯弗）是第三个，在 [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）和 [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]]（葛达勒雅¯°）之间（*以斯拉记* 10:18）。
+Yāřīv（雅¯哩¯弗）是 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）家的后代，从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后重建祭坛的就是那位 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（叶舒¯娅鄂）。过了许多年，这一家有四个人娶了外族女人。Yāřīv（雅¯哩¯弗）是第三个，在 [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）和 [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh]]（葛达勒雅¯°）之间（*以斯拉记* 10:18）。
 
 到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）以前，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）曾经派一个首领出去办事，他叫 [[Yariv-envoye-vers-ʾIddo|Yāřīv]]（雅¯哩¯弗）。我们不知道是不是同一个人。
 
@@ -34,3 +34,5 @@ Yāřīv（雅¯哩¯弗）是 [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（�
 — · יָרִיב
 
 叫这个名字的不止一个人；编号 3402 是他们共用的。
+
+Nature : personne

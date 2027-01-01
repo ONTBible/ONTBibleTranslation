@@ -25,7 +25,7 @@
 
 節はこう言います。*sikkél ʾèth（エㇲ゚）-yādāw kī Mənashshèh（メ˘ナッシェ） ha-bəkhōř*。この*kī*は、==なぜなら==とも読めます。長子が右に立たされていたので、手を交差させる必要があった、ということです。==けれども==とも読めます。Mənashshèh（メ˘ナッシェ）が長子なのに、それでも交差させた、ということです。本文は決めていません。
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）は手の位置を直そうとします。父は断ります。「*分かっている、わが子よ、分かっている。彼もまた一つの民となり、彼もまた大きくなる。けれども弟のほうが、彼より大きくなる*」（48:19）。それから彼は二人に力を授け、その授与の言葉は決まり文句になります。「*あなたによって[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）は力を授け、こう言うだろう。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）があなたを、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）のように、Mənashshèh（メ˘ナッシェ）のようにしてくださるように*」 — ==こうして彼は[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）をMənashshèh（メ˘ナッシェ）の前に置いた==（48:20）。
+[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）は手の位置を直そうとします。父は断ります。「*分かっている、わが子よ、分かっている。彼もまた一つの民となり、彼もまた大きくなる。けれども弟のほうが、彼より大きくなる*」（48:19）。それから彼は二人に力を授け、その授与の言葉は決まり文句になります。「*あなたによって[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）は力を授け、こう言うだろう。**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）があなたを、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）のように、Mənashshèh（メ˘ナッシェ）のようにしてくださるように*」 — ==こうして彼は[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）をMənashshèh（メ˘ナッシェ）の前に置いた==（48:20）。
 
 ## Yōséf（ヨーセーㇷ）の膝の上で
 
@@ -37,7 +37,7 @@
 
 ## あわせて読む
 
-彼から出る部族：[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）。同じ**shém**（シェーㇺ）を持つ[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王：[[Menashsheh-fils-de-Ḥizqiyyahu|Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の子Mənashshèh（メ˘ナッシェ）]]。
+彼から出る部族：[[Menashsheh|Mənashshèh]]（メ˘ナッシェ）。同じ**shém**（シェーㇺ）を持つ[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王：[[Menashsheh-fils-de-Ḥizqiyyahu|ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の子Mənashshèh（メ˘ナッシェ）]]。
 
 弟：[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）。両手を交差させる人：[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）。生まれた国：[[Mitsřayim]]（ミツライィㇺ）。
 
@@ -47,7 +47,7 @@
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh（メ˘ナッシェ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh（メ˘ナッシェ）、Ḥāshum（ʿハーシュㇺ）の一族の人]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（メ˘ナッシェ）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の息子]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（メ˘ナッシェ）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の息子]]
 
 ## どうして分かるのか
 
@@ -59,3 +59,5 @@
 — · מְנַשֶּׁה
 
 辞典はこの名を4519番に置いています。部族Mənashshèhの番号です。146回のうち、三分の二近くは部族とその地を指し、この人自身を指すのは六分の一ほどです。
+
+Nature : personne

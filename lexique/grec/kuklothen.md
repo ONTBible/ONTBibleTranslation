@@ -14,7 +14,7 @@
 
 Au centre, un trône. Un arc-en-ciel est « kuklothen *du trône* » (*Apocalypse* 4:3). Vingt-quatre autres trônes sont disposés de la même façon (*Apocalypse* 4:4). ==Tout est placé par rapport au centre.== Puis le mot s'applique aux quatre vivants : « kuklothen *et au-dedans, ils sont pleins d'yeux* » (*Apocalypse* 4:8).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν), « autour » : 60 fois sur 65. [[Yeḥezqeʾl|Yəḥèzqéʾl]] emploie ce mot hébreu dans sa propre vision, pour des roues « *pleines d'yeux* sāvīv » (*Ézéchiel* 1:18).
+Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours (*sāvīv* / סָבִיב | *kuklothen* / κυκλόθεν), « autour » : 60 fois sur 65. [[Yeḥezqeʾl|YəḥèzqÉʾl]] emploie ce mot hébreu dans sa propre vision, pour des roues « *pleines d'yeux* sāvīv » (*Ézéchiel* 1:18).
 
 ## D'où nous le savons
 

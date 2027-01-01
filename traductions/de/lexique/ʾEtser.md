@@ -22,7 +22,7 @@ Die Liste stellt ihn an die sechste Stelle, zwischen zwei Brüder mit fast gleic
 
 Seine Söhne sind [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] und ein dritter, dessen Name von einem Buch zum anderen wechselt: [[Yaʿaqan|ʿĂqān]] in *Genesis* 36:27, [[Yaʿaqan|Yaʿăqān]] in *1. Chronik* 1:42.
 
-Diesen letzten Namen findet man auf dem Weg durch die Wüste wieder. Nach dem Auszug aus [[Mitsrayim|Mitsřayim]] lagert [[Yisraʾel|Yisřāʾél]] in [[Bene-Yaʿaqan|Bəné Yaʿăqān]], „die Söhne von [[Yaʿaqan|Yaʿăqān]]“ (*Numeri* 33:31). Dort gab es Brunnen (*Deuteronomium* 10:6). Vielleicht war es das Gebiet dieser Familie; der Text sagt es nicht.
+Diesen letzten Namen findet man auf dem Weg durch die Wüste wieder. Nach dem Auszug aus [[Mitsrayim|Mitsřayim]] lagert [[Yisraʾel|YisřāʾÉl]] in [[Bene-Yaʿaqan|Bəné Yaʿăqān]], „die Söhne von [[Yaʿaqan|Yaʿăqān]]“ (*Numeri* 33:31). Dort gab es Brunnen (*Deuteronomium* 10:6). Vielleicht war es das Gebiet dieser Familie; der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -40,3 +40,5 @@ Die Kinder: [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] und [[Ya
 ## Source
 
 687 · אֵצֶר
+
+Nature : personne

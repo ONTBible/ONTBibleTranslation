@@ -17,7 +17,7 @@ Un dueño de casa ve que sus invitados se escabullen. Enojado, le dice a su escl
 
 ### La prisa en hebreo
 
-La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece ocho usos comparados. Cinco traducen (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως), «a toda prisa». Es la orden que un rey le hace llegar a [[ʾEliyyahu|ʾÉliyyāhū]]: «*¡a toda prisa, baja!*» (*2 Reyes* 1:11).
+La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece ocho usos comparados. Cinco traducen (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως), «a toda prisa». Es la orden que un rey le hace llegar a [[ʾEliyyahu|ʾÉliYYāhū]]: «*¡a toda prisa, baja!*» (*2 Reyes* 1:11).
 
 ### Demasiado rápido
 

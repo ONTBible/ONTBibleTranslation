@@ -13,7 +13,7 @@
 
 ## Les flèches
 
-Yōʾāsh est **mèlèkh** de [[Yisraʾel|Yisřāʾél]], à [[Shomron|Shoməřōn]], pendant seize ans. [[ʾElishaʿ|ʾĔlīshāʿ]], le vieux **nāvīʾ**, va mourir. Le **mèlèkh** descend chez lui et pleure sur son visage : « *Mon père, mon père ! Char de [[Yisraʾel|Yisřāʾél]] et ses cavaliers !* » (*2 Rois* 13:14).
+Yōʾāsh est **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], à [[Shomron|Shoməřōn]], pendant seize ans. [[ʾElishaʿ|ʾĔlīshāʿ]], le vieux **nāvīʾ**, va mourir. Le **mèlèkh** descend chez lui et pleure sur son visage : « *Mon père, mon père ! Char de [[Yisraʾel|YisřāʾÉl]] et ses cavaliers !* » (*2 Rois* 13:14).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] lui fait prendre un arc. Il pose ses mains sur les mains du **mèlèkh**. La fenêtre s'ouvre vers l'orient, du côté d'[[ʾAram|ʾĂřām]], et la flèche part. C'est, dit [[ʾElishaʿ|ʾĔlīshāʿ]], une flèche de victoire.
 
@@ -21,17 +21,17 @@ Puis il lui demande de frapper la terre avec les autres flèches. ==Yōʾāsh fr
 
 ## Trois victoires
 
-C'est ce qui arrive. Yōʾāsh bat trois fois [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] et rend à [[Yisraʾel|Yisřāʾél]] les villes que son père [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] avait perdues (*2 Rois* 13:25).
+C'est ce qui arrive. Yōʾāsh bat trois fois [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] et rend à [[Yisraʾel|YisřāʾÉl]] les villes que son père [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] avait perdues (*2 Rois* 13:25).
 
 ## L'épine et le cèdre
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], vient de gagner une guerre contre [[ʾEdom|ʾĔdōm]]. Il fait dire à Yōʾāsh : viens, qu'on se voie en face. C'est une provocation.
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], vient de gagner une guerre contre [[ʾEdom|ʾĔdōm]]. Il fait dire à Yōʾāsh : viens, qu'on se voie en face. C'est une provocation.
 
 Yōʾāsh répond par une petite histoire. Une épine du [[Levanon|Ləvānōn]] demande au cèdre sa fille en mariage pour son fils. Une bête sauvage passe et piétine l'épine (*2 Rois* 14:9). Reste chez toi, conclut-il, pourquoi chercher le malheur ?
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] n'écoute pas. Les deux armées se rencontrent à [[Bet-Shemesh|Béth Shèmèsh]], et celle de [[Yehudah|Yəhūdāh]] s'enfuit. Yōʾāsh capture [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], marche sur [[Yerushalayim|Yəřūshālayim]] et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à [[Shomron|Shoməřōn]] (*2 Rois* 14:13-14).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]] n'écoute pas. Les deux armées se rencontrent à [[Bet-Shemesh|Béth Shèmèsh]], et celle de [[Yehudah|Yəhūdāh]] s'enfuit. Yōʾāsh capture [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], marche sur [[Yerushalayim|Yəřūshālayim]] et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à [[Shomron|Shoməřōn]] (*2 Rois* 14:13-14).
 
-Le livre dit pourtant de lui qu'il fit « *ce qui est **řaʿ** aux yeux de **YHWH*** » (*2 Rois* 13:11). On l'enterre à [[Shomron|Shoməřōn]], avec les rois de [[Yisraʾel|Yisřāʾél]]. Son fils [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] lui succède. C'est le nom de Yōʾāsh qui aide à dater deux livres de **nəvīʾīm** : ils ont parlé sous « [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]*, fils de Yōʾāsh* » (*Osée* 1:1 ; *Amos* 1:1).
+Le livre dit pourtant de lui qu'il fit « *ce qui est **řaʿ** aux yeux de **YHWH*** » (*2 Rois* 13:11). On l'enterre à [[Shomron|Shoməřōn]], avec les rois de [[Yisraʾel|YisřāʾÉl]]. Son fils [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] lui succède. C'est le nom de Yōʾāsh qui aide à dater deux livres de **nəvīʾīm** : ils ont parlé sous « [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]*, fils de Yōʾāsh* » (*Osée* 1:1 ; *Amos* 1:1).
 
 ## Voir aussi
 
@@ -44,7 +44,7 @@ Son fils : [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]].
 Cinq autres personnes le portent.
 
 - [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh, fils d'ʾAḥʾāv]]
-- [[Yoʾash|Yōʾāsh, fils d'ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, fils d'ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, fils de Shélāh]]
 - [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh, fils de Shəmāʿāh]]
 - [[Yoʾash-pere-de-Gidʿon|Yōʾāsh, père de Gidʿōn]]
@@ -61,3 +61,5 @@ Cinq autres personnes le portent.
 — · יוֹאָשׁ
 
 Plusieurs personnes portent ce nom ; le numéro 3101 est le leur à toutes.
+
+Nature : personne

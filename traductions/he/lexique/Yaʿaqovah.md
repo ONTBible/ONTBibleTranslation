@@ -28,3 +28,5 @@
 ## Source
 
 3291 · יַעֲקֹבָה
+
+Nature : personne

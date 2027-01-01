@@ -13,9 +13,9 @@
 
 ## Wo man sich versammelt
 
-Wenn ganz [[Yisraʾel|Yisřāʾél]] gemeinsam entscheiden muss, zieht es nach Mitspāh hinauf. In [[Givʿah-de-Binyamin|Givʿāh]] ist eine Frau getötet worden: Alle Stämme kommen dorthin, um über dieses Verbrechen zu richten, und legen dort einen Eid ab (*Richter* 20:1-5; 21:1).
+Wenn ganz [[Yisraʾel|YisřāʾÉl]] gemeinsam entscheiden muss, zieht es nach Mitspāh hinauf. In [[Givʿah-de-Binyamin|Givʿāh]] ist eine Frau getötet worden: Alle Stämme kommen dorthin, um über dieses Verbrechen zu richten, und legen dort einen Eid ab (*Richter* 20:1-5; 21:1).
 
-[[Shemuʾel|Shəmūʾél]] versammelt dort das Volk. Man schöpft Wasser, gießt es vor **YHWH** aus und isst den ganzen Tag nichts. Die [[Pelishtim|Pəlishtīm]] erfahren davon und rücken zum Angriff heran. **YHWH** donnert mit gewaltiger Stimme, und sie fliehen (*1. Samuel* 7:5-11).
+[[Shemuʾel|ShəmūʾÉl]] versammelt dort das Volk. Man schöpft Wasser, gießt es vor **YHWH** aus und isst den ganzen Tag nichts. Die [[Pelishtim|Pəlishtīm]] erfahren davon und rücken zum Angriff heran. **YHWH** donnert mit gewaltiger Stimme, und sie fliehen (*1. Samuel* 7:5-11).
 
 Dort wird auch der erste **mèlèkh** durch das Los bestimmt. Das Los fällt auf [[Shaʾul-fils-de-Qish|Shāʾūl]], und man findet ihn nicht: Er hat sich mitten im Gepäck versteckt. Man läuft hin und holt ihn. Er ist einen Kopf größer als alle anderen. „*Es lebe der **mèlèkh**!*“, ruft das Volk (*1. Samuel* 10:17-24).
 
@@ -25,11 +25,11 @@ Dort wird auch der erste **mèlèkh** durch das Los bestimmt. Das Los fällt auf
 
 ## Das Mahl im siebten Monat
 
-[[Yerushalayim|Yəřūshālayim]] ist zerstört. [[Bavel|Bāvèl]] setzt für die, die übrig sind, einen Statthalter ein, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Er lässt sich in Mitspāh nieder, und [[Yirmeyahu|Yiřməyāhū]] kommt, um in seiner Nähe zu leben. Er sagt den Leuten, sie sollen ihren Wein, ihr Obst und ihr Öl einbringen und bleiben (*Jeremia* 40:6-10).
+[[Yerushalayim|Yəřūshālayim]] ist zerstört. [[Bavel|Bāvèl]] setzt für die, die übrig sind, einen Statthalter ein, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]. Er lässt sich in Mitspāh nieder, und [[Yirmeyahu|YiřməYāhū]] kommt, um in seiner Nähe zu leben. Er sagt den Leuten, sie sollen ihren Wein, ihr Obst und ihr Öl einbringen und bleiben (*Jeremia* 40:6-10).
 
-Im siebten Monat kommt [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], ein Mann aus der Königsfamilie, mit zehn Männern. Man isst zusammen. ==Sie stehen vom Tisch auf und töten den, der sie aufgenommen hat.== Weitere Tote werfen sie in die Zisterne, die [[ʾAsaʾ|ʾĀsāʾ]] hatte graben lassen (*Jeremia* 41:1-9).
+Im siebten Monat kommt [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], ein Mann aus der Königsfamilie, mit zehn Männern. Man isst zusammen. ==Sie stehen vom Tisch auf und töten den, der sie aufgenommen hat.== Weitere Tote werfen sie in die Zisterne, die [[ʾAsaʾ|ʾĀsāʾ]] hatte graben lassen (*Jeremia* 41:1-9).
 
-Die Stadt lebt noch zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ihre Leute kommen, um die Mauer auszubessern (*Nehemia* 3:7, 15, 19).
+Die Stadt lebt noch zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Ihre Leute kommen, um die Mauer auszubessern (*Nehemia* 3:7, 15, 19).
 
 ## Wo es liegt
 
@@ -44,7 +44,7 @@ Meist schlägt man Tell en-Nasbeh vor, zwölf Kilometer nördlich von [[Yerushal
 
 ## Siehe auch
 
-Ihre Oberhäupter zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: [[Shallun|Shallūn]] und [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]. Der, der den Mörder verfolgt: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
+Ihre Oberhäupter zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]: [[Shallun|Shallūn]] und [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]. Der, der den Mörder verfolgt: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
 
 ## Woher wir das wissen
 
@@ -59,3 +59,5 @@ Ihre Oberhäupter zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]:
 4709 · מִצְפָּה
 
 Die andere Form des Namens, *Mitspèh*, hat die Nummer 4708.
+
+Nature : lieu

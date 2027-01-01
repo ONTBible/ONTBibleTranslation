@@ -15,7 +15,7 @@
 
 ʿÉfāh ist der älteste der fünf Söhne von [[Midyan|Midyān]] (*Genesis* 25:4). Er ist der einzige der fünf, dessen Name später wiederkehrt, im Mund eines **nāvīʾ**.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] spricht zu [[Yerushalayim|Yəřūshālayim]], das wieder aufstehen wird. Er sieht eine Menge Kamele zu ihr kommen, „*die jungen Kamele von [[Midyan|Midyān]] und von ʿÉfāh*“. Andere kommen aus [[Shevaʾ|Shəvāʾ]], mit Gold und Weihrauch (*Jesaja* 60:6). ʿÉfāh ist da der Name eines Stammes in Arabien, neben dem seines Vaters.
+[[Yeshaʿyahu|YəshaʿYāhū]] spricht zu [[Yerushalayim|Yəřūshālayim]], das wieder aufstehen wird. Er sieht eine Menge Kamele zu ihr kommen, „*die jungen Kamele von [[Midyan|Midyān]] und von ʿÉfāh*“. Andere kommen aus [[Shevaʾ|Shəvāʾ]], mit Gold und Weihrauch (*Jesaja* 60:6). ʿÉfāh ist da der Name eines Stammes in Arabien, neben dem seines Vaters.
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · עֵיפָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5891 gehört ihnen allen.
+
+Nature : personne · peuple

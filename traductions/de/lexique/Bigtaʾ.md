@@ -26,3 +26,5 @@ Ein anderer Diener desselben Palastes heißt [[Bigtan|Bigthān]]. Er wird die T�
 ## Source
 
 903 · בִּגְתָא
+
+Nature : personne

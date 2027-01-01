@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, Sohn von ʾĀtsél
+# YishmāʿÉʾl, Sohn von ʾĀtsél
 
 ## Aussprache
 
@@ -10,29 +10,29 @@
 
 ## Der **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) bedeutet „**ʾÉl** hört“. **ʾÉl** ist ein Name Gottes.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) bedeutet „**ʾÉl** hört“. **ʾÉl** ist ein Name Gottes.
 
 ## Der Name des ersten Sohnes von ʾAvřāhām
 
 Eine schwangere Dienerin, [[Hagar|Hāgāř]], war in die Wüste geflohen. Dort wurde [[Yishmaʿeʾl|ihrem Kind]] dieser Name gegeben, weil **YHWH** ihr Leid gehört hatte (*Genesis* 16:11).
 
-Viel später nimmt eine Familie aus [[Binyamin|Binyāmin]] ihn wieder auf. Dieser Yishmāʿéʾl ist der dritte Sohn von [[ʾAtsel|ʾĀtsél]], einem Nachkommen des Königs [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1. Chronik* 8:38 und 9:44).
+Viel später nimmt eine Familie aus [[Binyamin|Binyāmin]] ihn wieder auf. Dieser YishmāʿÉʾl ist der dritte Sohn von [[ʾAtsel|ʾĀtsél]], einem Nachkommen des Königs [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1. Chronik* 8:38 und 9:44).
 
 ## Siehe auch
 
 Das Haus: [[ʾAtsel|ʾĀtsél]], der Vater.
 
-Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, Sohn von ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, Sohn von Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, Sohn von Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén aus der Familie von Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, Vater von Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, Sohn von ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, Sohn von NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, Sohn von Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén aus der Familie von Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, Vater von ZəvadYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · יִשְׁמָעֵאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3458 gehört ihnen allen.
+
+Nature : personne

@@ -12,7 +12,7 @@ El (*oiketēs* / οἰκέτης) es el servidor de la casa, *oikos*. La palabra
 
 [[Kornelios|Kornēlios]] llama a dos de sus *oiketai* y a un soldado para mandarlos a buscar a [[Kefaʾ|Kéfāʾ]] (*Hechos de los Apóstoles* 10:7).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 28 de los 32 usos comparados traducen (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης), el servidor o el esclavo. El hebreo usa esa palabra cuando le recuerda a [[Yisraʾel|Yisřāʾél]] lo que era en [[Mitsrayim|Mitsřayim]] (*Deuteronomio* 5:15).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 28 de los 32 usos comparados traducen (*ʿèvèd* / עֶבֶד | *oiketēs* / οἰκέτης), el servidor o el esclavo. El hebreo usa esa palabra cuando le recuerda a [[Yisraʾel|YisřāʾÉl]] lo que era en [[Mitsrayim|Mitsřayim]] (*Deuteronomio* 5:15).
 
 Quien dice *oiketēs* dice un amo al que responder: «*ningún* oiketēs *puede servir a dos amos*» (*Lucas* 16:13). [[Shaʾul-de-Tarsos|Shāʾūl]] se vale de ella para frenar a los que juzgan a otro por lo que come: «¿*Y tú, quién eres para juzgar al* oiketēn *de otro*?» (*Romanos* 14:4).
 

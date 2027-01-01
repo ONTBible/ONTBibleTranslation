@@ -18,7 +18,7 @@ Unos hombres se pelean, y [[Mosheh|Moshèh]] quiere reconciliarlos: son hermanos
 
 En la Septuaginta traduce ante todo (*māʾas* / מָאַס | *apōtheomai* / ἀπωθέομαι), rechazar, 18 de las 53 veces, y después otro verbo de rechazo, 11 veces.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] pregunta: «*¿Acaso rechazó* **ʾĔlohīm** *a su pueblo? ¡Claro que no!*» (*Romanos* 11:1). Su respuesta, en el versículo siguiente, repite casi una frase de [[Shemuʾel|Shəmūʾél]]: **YHWH** no abandonará a su pueblo (*1 Samuel* 12:22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] pregunta: «*¿Acaso rechazó* **ʾĔlohīm** *a su pueblo? ¡Claro que no!*» (*Romanos* 11:1). Su respuesta, en el versículo siguiente, repite casi una frase de [[Shemuʾel|ShəmūʾÉl]]: **YHWH** no abandonará a su pueblo (*1 Samuel* 12:22).
 
 ## Cómo lo sabemos
 

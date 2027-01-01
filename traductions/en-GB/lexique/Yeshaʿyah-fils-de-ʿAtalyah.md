@@ -1,4 +1,4 @@
-# Yəshaʿyāh, son of ʿĂthalyāh
+# YəshaʿYāh, son of ʿĂthalYāh
 
 ## Pronunciation
 
@@ -11,25 +11,25 @@
 
 ## The **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) means “the deliverance of Yāh”. Yāh is a short form of **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) means “the deliverance of Yāh”. Yāh is a short form of **YHWH**.
 
 ## Seventy men of ʿÉlām
 
-Yəshaʿyāh, son of [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], leads the men of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] who leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. There are seventy of them (*Ezra* 8:7). At the first return, long before them, 1,254 men of this family had left.
+YəshaʿYāh, son of [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]], leads the men of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] who leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. There are seventy of them (*Ezra* 8:7). At the first return, long before them, 1,254 men of this family had left.
 
-The **nāvīʾ** whose name a book of the Bible bears is called [[Yeshaʿyahu|Yəshaʿyāhū]]: it is the same name, in a longer form. Another [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] joins the journey on the way.
+The **nāvīʾ** whose name a book of the Bible bears is called [[Yeshaʿyahu|YəshaʿYāhū]]: it is the same name, in a longer form. Another [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] joins the journey on the way.
 
 ## See also
 
-House: [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], the father.
+House: [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh]], the father.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh of the family of Məřāřī]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, son of Ḥănanyāh]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, father of ʾĪthīʾél]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh of the family of Məřāřī]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, son of ḤănanYāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh, father of ʾĪthīʾÉl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · יְשַׁעְיָה
 
 Several people bear this name; the number 3470 belongs to all of them.
+
+Nature : personne

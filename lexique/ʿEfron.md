@@ -30,7 +30,7 @@ Le récit décrit ensuite ce qui change de main, avec la précision d'un acte de
 
 ## Son nom reste attaché au champ
 
-ʿÈfřōn ne reparaît plus, mais on continue de dire « *le champ de ʿÈfřōn* ». [[Yitsḥaq|Yitsḥāq]] et [[Yishmaʿeʾl|Yishmāʿéʾl]] y enterrent leur père [[ʾAvraham|ʾAvřāhām]] (*Genèse* 25:9).
+ʿÈfřōn ne reparaît plus, mais on continue de dire « *le champ de ʿÈfřōn* ». [[Yitsḥaq|Yitsḥāq]] et [[Yishmaʿeʾl|YishmāʿÉʾl]] y enterrent leur père [[ʾAvraham|ʾAvřāhām]] (*Genèse* 25:9).
 
 Bien plus tard, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] va mourir à [[Mitsrayim|Mitsřayim]]. Il demande à ses fils de le porter « *dans la grotte qui est au champ de ʿÈfřōn le [[Ḥitti|Ḥittī]]* » (*Genèse* 49:29). Il énumère ceux qui y reposent : [[ʾAvraham|ʾAvřāhām]] et [[Sarah|Sāřāh]], [[Yitsḥaq|Yitsḥāq]] et [[Rivqah|Řivqāh]], et [[Leʾah|Léʾāh]]. Ses fils font le voyage et l'y déposent à son tour (*Genèse* 50:13).
 
@@ -49,3 +49,5 @@ Sa maison : [[Tsoḥar|Tsoḥař]] son père.
 — · עֶפְרוֹן
 
 Le numéro 6085 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

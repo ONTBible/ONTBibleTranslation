@@ -12,7 +12,7 @@ Ein Schritt, dann noch einer: (*probainō* / προβαίνω) heißt weitergehe
 
 ### In den Tagen vorangehen
 
-Auch im Alter schreitet man voran. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] hatten kein Kind, und beide waren „probebēkotes *in ihren Tagen*“ (*Lukas* 1:7). Dieselbe Wendung steht bei [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], „*vorangeschritten in vielen Tagen*“ (*Lukas* 2:36).
+Auch im Alter schreitet man voran. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] hatten kein Kind, und beide waren „probebēkotes *in ihren Tagen*“ (*Lukas* 1:7). Dieselbe Wendung steht bei [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], „*vorangeschritten in vielen Tagen*“ (*Lukas* 2:36).
 
 Sie kommt aus der hebräischen Bibel. In der Septuaginta, deren griechischer Übersetzung, entsprechen alle sechs verglichenen Stellen (*bōʾ* / בּוֹא | *probainō* / προβαίνω), „kommen“, „hineingehen“. [[ʾAvraham|ʾAvřāhām]] und [[Sarah|Sāřāh]] sind dort alt, „*bāʾīm ba-yāmīm*“ (*Genesis* 18:11): Wort für Wort ==in die Tage gekommen==. Im Deutschen sagt man noch „in die Jahre gekommen“. Die Erzählung bei *Lukas* spricht von diesem alten Paar mit den Worten des anderen.
 

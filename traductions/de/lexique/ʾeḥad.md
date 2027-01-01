@@ -18,7 +18,7 @@ Aber auch im Deutschen kann „eins“ mehr als eine Zahl sein. Zwei streiten la
 
 In der Wüste werden zehn Zeltbahnen gewebt und mit fünfzig Haken aus Gold verbunden. „*Und die Wohnung wird* **ʾèḥād** *sein*“ (Exodus 26:6). ==Keine Bahn ist verschwunden. Und doch steht da nur noch ein Zelt.==
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] nimmt zwei Hölzer, eines für [[Yehudah|Yəhūdāh]], eines für [[Yosef-fils-de-Yaʿaqov|Yōséf]], und hält sie aneinander. **YHWH** sagt: „*Sie werden* **ʾèḥād** *sein in meiner Hand*“ (Ezechiel 37:16-19).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] nimmt zwei Hölzer, eines für [[Yehudah|Yəhūdāh]], eines für [[Yosef-fils-de-Yaʿaqov|Yōséf]], und hält sie aneinander. **YHWH** sagt: „*Sie werden* **ʾèḥād** *sein in meiner Hand*“ (Ezechiel 37:16-19).
 
 Ein Mann und eine Frau werden „*ein* **bāsāř ʾèḥād**“ (Genesis 2:24). Sie bleiben zwei. Aber von nun an sind sie eine Familie, ein Haus. Und am Anfang ergeben ein Abend und ein Morgen *yōm ʾèḥād* (1:5): „Tag eins“.
 
@@ -30,13 +30,13 @@ Das Hebräische hat auch *yāḥīd*, viel seltener: zwölfmal. So heißt der Ei
 
 Von **YHWH** sagt die Bibel nie *yāḥīd*. Sie sagt **ʾèḥād**.
 
-## Höre, Yisřāʾél
+## Höre, YisřāʾÉl
 
-„*Höre, [[Yisraʾel|Yisřāʾél]]:* **YHWH**, *unser* **ʾĔlohīm**, **YHWH** **ʾèḥād**“ (Deuteronomium 6:4).
+„*Höre, [[Yisraʾel|YisřāʾÉl]]:* **YHWH**, *unser* **ʾĔlohīm**, **YHWH** **ʾèḥād**“ (Deuteronomium 6:4).
 
 Der Satz hat kein Verb, und so gehen die deutschen Bibeln auseinander. Bei Luther ist der HERR „einer“, in der Einheitsübersetzung „einzig“, in der Elberfelder steht „der HERR allein“. Das Hebräische trägt sowohl „**YHWH** ist einer“ als auch „**YHWH** allein“. Was daraus folgt, sagt der nächste Satz: **YHWH** lieben mit dem ganzen **lév**, mit der ganzen **nèfèsh**.
 
-Aus der Wahl des Wortes lässt sich allein nichts beweisen, denn **ʾèḥād** ist das gewöhnliche „eins“. Der Vers sagt, dass es keinen anderen gibt. ==Wie== er einer ist, erklärt er nicht. Und [[Zekharyah-le-naviʾ|Zəkhařyāh]] sieht einen Tag kommen, an dem die ganze Erde es sagen wird: „*An jenem Tag wird* **YHWH** **ʾèḥād** *sein und sein* **shém** **ʾèḥād**“ (14:9).
+Aus der Wahl des Wortes lässt sich allein nichts beweisen, denn **ʾèḥād** ist das gewöhnliche „eins“. Der Vers sagt, dass es keinen anderen gibt. ==Wie== er einer ist, erklärt er nicht. Und [[Zekharyah-le-naviʾ|ZəkhařYāh]] sieht einen Tag kommen, an dem die ganze Erde es sagen wird: „*An jenem Tag wird* **YHWH** **ʾèḥād** *sein und sein* **shém** **ʾèḥād**“ (14:9).
 
 ## Siehe auch
 

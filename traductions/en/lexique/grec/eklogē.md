@@ -10,9 +10,9 @@
 
 The (*eklogē* / ἐκλογή) is the act of choosing, and sometimes what has been chosen. The Greeks speak of it for the choice of magistrates or of the best laws, for the raising of troops, for a collection of fine passages taken from books.
 
-Here, the one who chooses is always **ʾĔlohīm**, or the Lord. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] objects, naming all the harm that [[Shaʾul-de-Tarsos|Shāʾūl]] has done. The Lord answers him: “*Go, for this man is for me an instrument of* eklogē” (*Acts of the Apostles* 9:15). The word rendered as “instrument” means a utensil, a vessel.
+Here, the one who chooses is always **ʾĔlohīm**, or the Lord. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] objects, naming all the harm that [[Shaʾul-de-Tarsos|Shāʾūl]] has done. The Lord answers him: “*Go, for this man is for me an instrument of* eklogē” (*Acts of the Apostles* 9:15). The word rendered as “instrument” means a utensil, a vessel.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] uses it mostly when speaking of [[Yisraʾel|Yisřāʾél]]. He recalls the two children that [[Rivqah|Řivqāh]] was carrying. A word decided between them when “*they were not yet born and had done nothing* **tōv** *or bad, so that the purpose of* **ʾĔlohīm** *according to* eklogē *might stand*” (*Romans* 9:11). Further on, the *eklogē* becomes a group of people: it has obtained what [[Yisraʾel|Yisřāʾél]] is seeking; “*the others*” were hardened (*Romans* 11:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] uses it mostly when speaking of [[Yisraʾel|YisřāʾÉl]]. He recalls the two children that [[Rivqah|Řivqāh]] was carrying. A word decided between them when “*they were not yet born and had done nothing* **tōv** *or bad, so that the purpose of* **ʾĔlohīm** *according to* eklogē *might stand*” (*Romans* 9:11). Further on, the *eklogē* becomes a group of people: it has obtained what [[Yisraʾel|YisřāʾÉl]] is seeking; “*the others*” were hardened (*Romans* 11:7).
 
 ## How we know this
 

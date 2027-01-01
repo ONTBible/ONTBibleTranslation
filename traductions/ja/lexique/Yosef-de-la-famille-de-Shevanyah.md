@@ -1,4 +1,4 @@
-# Yōséf（ヨーセーㇷ）、Shəvanyāh（シェ˘ヴァンヤー）の一族の人
+# Yōséf（ヨーセーㇷ）、ShəvanYāh（シェ˘ヴァンヤー）の一族の人
 
 ## 発音
 
@@ -12,7 +12,7 @@
 
 ## kohănīm（コハ˘ニーㇺ）の中のYōséf（ヨーセーㇷ）
 
-いちばんよく知られたYōséf（ヨーセーㇷ）は、兄弟たちに売られ、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）で力ある者となった[[Yosef-fils-de-Yaʿaqov|Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]です。この人が生きたのは、それから千年以上も後です。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の聖所で仕え、自分の家、[[Shevanyah-kohen-chef-de-famille|Shəvanyāh]]（シェ˘ヴァンヤー）の家の長です（*ネヘミヤ記* 12:14）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った長たちの一覧は、この場所にむしろShəkhanyāh（シェ˘ッハンヤー）と書いています（*ネヘミヤ記* 12:3）。ヘブライ語では一文字違うだけで、その二つの文字はとてもよく似ています。
+いちばんよく知られたYōséf（ヨーセーㇷ）は、兄弟たちに売られ、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）で力ある者となった[[Yosef-fils-de-Yaʿaqov|Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]です。この人が生きたのは、それから千年以上も後です。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の聖所で仕え、自分の家、[[Shevanyah-kohen-chef-de-famille|ShəvanYāh]]（シェ˘ヴァンヤー）の家の長です（*ネヘミヤ記* 12:14）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った長たちの一覧は、この場所にむしろShəkhanyāh（シェ˘ッハンヤー）と書いています（*ネヘミヤ記* 12:3）。ヘブライ語では一文字違うだけで、その二つの文字はとてもよく似ています。
 
 ## 同じ名の人
 
@@ -23,7 +23,7 @@
 - [[Yosef-appele-Barsabbas|Yōséf（ヨーセーㇷ）、Barsabbas（バㇽサッバㇲ′）と呼ばれる人]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（ヨーセーㇷ）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Yosef-fils-de-Ionan|Yōséf（ヨーセーㇷ）、Iōnan（イオーナン′）の息子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、Mattithyāh（マッティㇲ゚ヤー）の息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、MattithYāh（マッティㇲ゚ヤー）の息子]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf（ヨーセーㇷ）、Yaʿăqov（ヤʿア˘ʿコヴ）の息子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（ヨーセーㇷ）、Yigʾāl（イィㇰ゙アーㇽ゚）の父]]
 - [[Yosef-epoux-de-Miryam|Yōséf（ヨーセーㇷ）、Miřyām（ミㇽヤーㇺ）の夫]]
@@ -39,3 +39,5 @@
 — · יוֹסֵף
 
 この名を持つ人は何人もいます。3130番は、その全員に共通の番号です。
+
+Nature : personne

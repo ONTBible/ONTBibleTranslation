@@ -41,3 +41,5 @@
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

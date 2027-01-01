@@ -10,7 +10,7 @@ Um die neunte Stunde ruft [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mit lauter Stimme: 
 
 So beginnt ein Psalm, und auch er wiederholt *ʾélī ʾélī* (*Psalmen* 22:2 (22:1)). *Markus* 15:34 schreibt denselben Ruf *elōi*, auf aramäische Art.
 
-Einige von denen, die dort stehen, verstehen etwas anderes: „*Der da ruft* [[ʾEliyyahu|ʾÉliyyāhū]]“ (*Matthäus* 27:47). ==Für das Ohr liegt *ēli* ganz nah bei diesem **shém**.==
+Einige von denen, die dort stehen, verstehen etwas anderes: „*Der da ruft* [[ʾEliyyahu|ʾÉliYYāhū]]“ (*Matthäus* 27:47). ==Für das Ohr liegt *ēli* ganz nah bei diesem **shém**.==
 
 ## Woher wir das wissen
 

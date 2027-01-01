@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, steht rechts von ʿÈzřāʾ
+# ʾŪřiYYāh, steht rechts von ʿÈzřāʾ
 
 ## Aussprache
 
@@ -12,21 +12,21 @@
 
 ## Der **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה) bedeutet „Flamme von Yāh“ oder „mein Licht ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*ʾŪřiYYāh* / אוּרִיָּה) bedeutet „Flamme von Yāh“ oder „mein Licht ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Seit dem Licht des Morgens
 
-ʾŪřiyyāh steht zur Rechten von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], als vierter von sechs (*Nehemia* 8:4). Die Lesung hat bei Tagesanbruch begonnen.
+ʾŪřiYYāh steht zur Rechten von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], als vierter von sechs (*Nehemia* 8:4). Die Lesung hat bei Tagesanbruch begonnen.
 
-In dieser Zeit ist ein anderer [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] der Vater von [[Meremot-fils-d-ʾUriyyah|Məřémōth]], einem **kohén**. Dieser [[Meremot-fils-d-ʾUriyyah|Məřémōth]] nimmt das Silber und das Gold entgegen, die aus [[Bavel|Bāvèl]] gebracht wurden, und wiegt sie ab (*Esra* 8:33), dann bessert er zwei Stücke der Mauer aus (*Nehemia* 3:4 und 3:21). Ist es der Mann auf dem Podest? Der Text gibt nur den Namen an, ohne Vater und ohne Beruf.
+In dieser Zeit ist ein anderer [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]] der Vater von [[Meremot-fils-d-ʾUriyyah|Məřémōth]], einem **kohén**. Dieser [[Meremot-fils-d-ʾUriyyah|Məřémōth]] nimmt das Silber und das Gold entgegen, die aus [[Bavel|Bāvèl]] gebracht wurden, und wiegt sie ab (*Esra* 8:33), dann bessert er zwei Stücke der Mauer aus (*Nehemia* 3:4 und 3:21). Ist es der Mann auf dem Podest? Der Text gibt nur den Namen an, ohne Vater und ohne Beruf.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, Sohn von ha-Qōts]]
-- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén zur Zeit von ʾĀḥāz]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, der Ḥittī]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh, Sohn von ha-Qōts]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh, kohén zur Zeit von ʾĀḥāz]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh, der Ḥittī]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · אוּרִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 223 gehört ihnen allen.
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] verlässt den Platz vor dem Haus Gottes und zieht sich in einen Raum zurück. Er gehört [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], Sohn von ʾÈlyāshīv (*Esra* 10:6). Mehr weiß man über diesen Vater nicht.
 
-Auch der Hohe **kohén** zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] heißt [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], und er hat einen [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] unter seinen Nachkommen. Viele denken, dass es dieselbe Familie ist. Aber der Name ist verbreitet, und der Vers gibt keinen Titel an.
+Auch der Hohe **kohén** zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] heißt [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], und er hat einen [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] unter seinen Nachkommen. Viele denken, dass es dieselbe Familie ist. Aber der Name ist verbreitet, und der Vers gibt keinen Titel an.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Acht weitere Personen tragen ihn.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv aus der zweiten Familie von Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, Sänger, verheiratet mit einer Fremden]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, Sohn von Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén, zuständig für die Vorratskammern]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén der elften Dienstabteilung]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, der das Schaftor baut]]
@@ -46,3 +46,5 @@ Acht weitere Personen tragen ihn.
 — · אֶלְיָשִׁיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.
+
+Nature : personne

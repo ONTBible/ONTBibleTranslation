@@ -34,3 +34,5 @@ One other person bears it.
 — · מִתְרְדָת
 
 Several people bear this name; the number 4990 belongs to all of them.
+
+Nature : personne

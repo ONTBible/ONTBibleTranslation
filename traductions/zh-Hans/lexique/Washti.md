@@ -47,3 +47,5 @@ Washtī（娃什提¯）是 **malkāh**（玛勒卡¯°），王后。这时候�
 ## Source
 
 2060 · וַשְׁתִּי
+
+Nature : personne

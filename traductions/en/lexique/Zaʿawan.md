@@ -32,3 +32,5 @@ Brothers: [[Bilhan-fils-de-ʾEtser|Bilhān]] and [[Yaʿaqan|Yaʿăqān]].
 ## Source
 
 2190 · זַעֲוָן
+
+Nature : personne

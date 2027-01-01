@@ -16,7 +16,7 @@
 
 ## A tribute that stops
 
-Shalmanʾèsèř is **mèlèkh** of [[ʾAssur|ʾAshshūř]]. He marches against [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], who becomes his servant and brings him tribute (*2 Kings* 17:3). One year, the tribute does not come. He learns that [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] has asked [[Mitsrayim|Mitsřayim]] for help. He has him locked up.
+Shalmanʾèsèř is **mèlèkh** of [[ʾAssur|ʾAshshūř]]. He marches against [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], who becomes his servant and brings him tribute (*2 Kings* 17:3). One year, the tribute does not come. He learns that [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] has asked [[Mitsrayim|Mitsřayim]] for help. He has him locked up.
 
 ## Three years before Shoməřōn
 
@@ -33,3 +33,5 @@ He then surrounds [[Shomron|Shoməřōn]] (*2 Kings* 18:9). The city falls after
 ## Source
 
 8022 · שַׁלְמַנְאֶסֶר
+
+Nature : personne

@@ -21,7 +21,7 @@ Səthūř（セ˘ス゚ーㇽ）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]�
 
 ## あわせて読む
 
-家：父[[Mikhaʾel-pere-de-Setur|Mīkhāʾél]]（ミーッハーエーㇽ゚）。
+家：父[[Mikhaʾel-pere-de-Setur|MīkhāʾÉl]]（ミーッハーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@ Səthūř（セ˘ス゚ーㇽ）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]�
 ## Source
 
 5639 · סְתוּר
+
+Nature : personne

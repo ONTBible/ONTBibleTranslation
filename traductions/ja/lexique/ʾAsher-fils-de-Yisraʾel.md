@@ -34,7 +34,7 @@
 
 ## それでも来る者たちがいる
 
-ずっと後、**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|Yəḥizqiyyāhū]]（イェ˘ʿヒㇲ゙ʿキッヤーフー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で過越、Pèsaḥを祝おうと、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）のすべてを招きます。走り使いの者たちが町から町へ行きますが、ほとんどどこでも笑いものにされます。それでもʾĀshéř（アーシェーㇽ）の男たちは、身を低くすることを受け入れ、旅をして来ます（*歴代誌下* 30:10-11）。
+ずっと後、**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|YəḥizqiYYāhū]]（イェ˘ʿヒㇲ゙ʿキッヤーフー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で過越、Pèsaḥを祝おうと、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）のすべてを招きます。走り使いの者たちが町から町へ行きますが、ほとんどどこでも笑いものにされます。それでもʾĀshéř（アーシェーㇽ）の男たちは、身を低くすることを受け入れ、旅をして来ます（*歴代誌下* 30:10-11）。
 
 *ルカ福音書*も、この部族の女を一人知っています。[[Ḥannah-fille-de-Penuʾel|Ḥannāh]]（ʿハンナー）、とても年老いたやもめで、神殿を離れません（*ルカ福音書* 2:36-37）。
 
@@ -48,7 +48,7 @@
 
 ## あわせて読む
 
-両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Zilpah|Zilpāh]]（ズィㇽ゚パー）。
+両親：父[[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（イィㇲラーエーㇽ゚）、母[[Zilpah|Zilpāh]]（ズィㇽ゚パー）。
 
 兄弟姉妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[Dan-fils-de-Yaʿaqov|Dān]]（ダーン）、[[Naftali|Naftālī]]（ナㇷターリ゚ー）、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）、[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）、[[Dinah|Dīnāh]]（ディーナー）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
@@ -64,3 +64,5 @@
 
 836 · אָשֵׁר
 G768 · Ἀσήρ
+
+Nature : personne · peuple

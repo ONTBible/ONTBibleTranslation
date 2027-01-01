@@ -28,3 +28,5 @@ Primero había salido una carta de [[Korinthos]]: [[Shaʾul-de-Tarsos|Shāʾūl]
 G5415 · Φορτουνᾶτος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φορτουνᾶτος.
+
+Nature : personne

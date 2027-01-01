@@ -36,3 +36,5 @@ The tribe: [[Gad-fils-de-Yaʿaqov|Gād]]. The places in the same verse: [[Ḥesh
 ## Source
 
 7434 · רָמַת הַמִּצְפֶּה
+
+Nature : lieu

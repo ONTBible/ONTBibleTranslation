@@ -24,7 +24,7 @@
 
 父母：父亲 [[Dawid|Dāwid]]（达¯威德），母亲 [[Bat-Shevaʿ|Bath-Shèvaʿ]]（巴思-榭瓦鄂）。
 
-兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniyyāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂）、[[Nefeg-fils-de-Dawid|Nèfèg]]（聂斐格），还有其他人。
+兄弟姐妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]（阿姆诺¯恩）、[[Kilʾav|Kilʾāv]]（基勒阿¯弗）、[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）、[[ʾAdoniyyah|ʾĂdoniYYāhū]]（阿˘多尼伊雅¯胡¯）、[[Shefatyah-fils-de-Dawid|ShəfatYāh]]（舍法特雅¯°）、[[Yitreʿam|Yithřəʿām]]（易思叻亚¯姆）、[[Shovav-fils-de-Dawid|Shōvāv]]（硕¯瓦¯弗）、[[Natan-fils-de-Dawid|Nāthān]]（纳¯撒¯恩）、[[Shelomoh|Shəlomoh]]（舍罗摩°）、[[Yivḥar|Yivḥāř]]（易弗海¯尔）、[[ʾElishuaʿ|ʾĔlīshūaʿ]]（艾˘利¯舒¯娅鄂）、[[Nefeg-fils-de-Dawid|Nèfèg]]（聂斐格），还有其他人。
 
 ## 同名的人
 
@@ -45,3 +45,5 @@
 — · שַׁמּוּעַ
 
 叫这个名字的不止一个人；编号 8051 是他们共用的。
+
+Nature : personne

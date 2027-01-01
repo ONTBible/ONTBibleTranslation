@@ -35,3 +35,5 @@ House: [[ʾĂřām]], the father; [[Shem-fils-de-Noaḥ|Shém]], the grandfather
 1666 · גֶּתֶר
 
 This name is found in *Genesis* 10:23.
+
+Nature : personne · peuple

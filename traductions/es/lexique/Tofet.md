@@ -24,9 +24,9 @@ Y hace hablar a **YHWH** justo después: «*lo que yo no había mandado, y que n
 
 ### Lo que hacen de él los reyes y el nāvīʾ
 
-[[Yoʾshiyyāhū]] ==vuelve impropio el Tofèth==, para que nadie haga pasar ya allí a su hijo o a su hija por el fuego para [[Molèkh]] (*2 Reyes* 23:10). No lo destruye: lo vuelve inservible para lo que allí se hacía.
+[[YoʾshiYYāhū]] ==vuelve impropio el Tofèth==, para que nadie haga pasar ya allí a su hijo o a su hija por el fuego para [[Molèkh]] (*2 Reyes* 23:10). No lo destruye: lo vuelve inservible para lo que allí se hacía.
 
-[[Yirmeyahu|Yiřməyāhū]] hace del nombre ==una medida de lo que espera a la ciudad==. Los muertos serán allí tan numerosos que se enterrará en él por falta de sitio (*Jeremías* 7:32). Luego esa ciudad quedará ==como el Tofèth==, y sus casas serán impropias «*como el lugar del Tofèth*» (*Jeremías* 19:12-13). Vuelve de allí para hablar en el patio del Bayith (*Jeremías* 19:14).
+[[Yirmeyahu|YiřməYāhū]] hace del nombre ==una medida de lo que espera a la ciudad==. Los muertos serán allí tan numerosos que se enterrará en él por falta de sitio (*Jeremías* 7:32). Luego esa ciudad quedará ==como el Tofèth==, y sus casas serán impropias «*como el lugar del Tofèth*» (*Jeremías* 19:12-13). Vuelve de allí para hablar en el patio del Bayith (*Jeremías* 19:14).
 
 *Isaías* 30:33 emplea una forma vecina, *toftèh* — ==un hogar preparado de antemano, profundo y ancho==, que la **nəshāmāh** de **YHWH** enciende ==como un torrente de azufre==. Los diccionarios la cuentan como otra palabra, o como la misma, mal copiada.
 
@@ -34,7 +34,7 @@ Y hace hablar a **YHWH** justo después: «*lo que yo no había mandado, y que n
 
 El valle que lo contiene: [[Hinnom]]. El dios para quien se hacía pasar allí a los niños: [[Molèkh]], y [[Baʿal]], a quien *Jeremías* 19:5 nombra también.
 
-El rey que lo manchó: [[Yoʾshiyyāhū]]. El **nāvīʾ** que hizo de él una sentencia: [[Yirmeyahu|Yiřməyāhū]].
+El rey que lo manchó: [[YoʾshiYYāhū]]. El **nāvīʾ** que hizo de él una sentencia: [[Yirmeyahu|YiřməYāhū]].
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ El rey que lo manchó: [[Yoʾshiyyāhū]]. El **nāvīʾ** que hizo de él una s
 ## Source
 
 8612 · תֹּפֶת
+
+Nature : lieu

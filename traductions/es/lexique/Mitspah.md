@@ -13,9 +13,9 @@
 
 ## Donde se reúnen
 
-Cuando todo [[Yisraʾel|Yisřāʾél]] tiene que tomar una decisión en común, sube a Mitspāh. Han matado a una mujer en [[Givʿah-de-Binyamin|Givʿāh]]: todas las tribus acuden para juzgar ese crimen, y hacen allí un juramento (*Jueces* 20:1-5; 21:1).
+Cuando todo [[Yisraʾel|YisřāʾÉl]] tiene que tomar una decisión en común, sube a Mitspāh. Han matado a una mujer en [[Givʿah-de-Binyamin|Givʿāh]]: todas las tribus acuden para juzgar ese crimen, y hacen allí un juramento (*Jueces* 20:1-5; 21:1).
 
-[[Shemuʾel|Shəmūʾél]] reúne allí al pueblo. Sacan agua, la derraman delante de **YHWH**, y no comen en todo el día. Los [[Pelishtim|Pəlishtīm]] se enteran y suben al ataque. **YHWH** truena con gran voz, y ellos huyen (*1 Samuel* 7:5-11).
+[[Shemuʾel|ShəmūʾÉl]] reúne allí al pueblo. Sacan agua, la derraman delante de **YHWH**, y no comen en todo el día. Los [[Pelishtim|Pəlishtīm]] se enteran y suben al ataque. **YHWH** truena con gran voz, y ellos huyen (*1 Samuel* 7:5-11).
 
 Allí también se echa a suertes el primer **mèlèkh**. La suerte cae sobre [[Shaʾul-fils-de-Qish|Shāʾūl]], y no lo encuentran: está escondido entre el equipaje. Corren a buscarlo. Les saca la cabeza a todos. «*¡Viva el **mèlèkh**!*», grita el pueblo (*1 Samuel* 10:17-24).
 
@@ -25,11 +25,11 @@ Allí también se echa a suertes el primer **mèlèkh**. La suerte cae sobre [[S
 
 ## La comida del séptimo mes
 
-[[Yerushalayim|Yəřūshālayim]] está destruida. [[Bavel|Bāvèl]] nombra a un gobernador para los que quedan, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Se instala en Mitspāh, y [[Yirmeyahu|Yiřməyāhū]] viene a vivir cerca de él. Dice a la gente que recoja su vino, sus frutos y su aceite, y que se quede (*Jeremías* 40:6-10).
+[[Yerushalayim|Yəřūshālayim]] está destruida. [[Bavel|Bāvèl]] nombra a un gobernador para los que quedan, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]. Se instala en Mitspāh, y [[Yirmeyahu|YiřməYāhū]] viene a vivir cerca de él. Dice a la gente que recoja su vino, sus frutos y su aceite, y que se quede (*Jeremías* 40:6-10).
 
-En el séptimo mes, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], un hombre de la familia real, llega con diez hombres. Comen juntos. ==Se levantan de la mesa y matan al que los ha recibido.== Arrojan a otros muertos a la cisterna que [[ʾAsaʾ|ʾĀsāʾ]] había cavado (*Jeremías* 41:1-9).
+En el séptimo mes, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], un hombre de la familia real, llega con diez hombres. Comen juntos. ==Se levantan de la mesa y matan al que los ha recibido.== Arrojan a otros muertos a la cisterna que [[ʾAsaʾ|ʾĀsāʾ]] había cavado (*Jeremías* 41:1-9).
 
-La ciudad sigue viva en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Su gente viene a reparar la muralla (*Nehemías* 3:7, 15, 19).
+La ciudad sigue viva en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Su gente viene a reparar la muralla (*Nehemías* 3:7, 15, 19).
 
 ## Dónde está
 
@@ -44,7 +44,7 @@ Se propone sobre todo Tell en-Nasbeh, a doce kilómetros de [[Yerushalayim|Yəř
 
 ## Ver también
 
-Sus jefes en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: [[Shallun|Shallūn]] y [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]. El que persigue al asesino: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
+Sus jefes en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]: [[Shallun|Shallūn]] y [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]]. El que persigue al asesino: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
 
 ## Cómo lo sabemos
 
@@ -59,3 +59,5 @@ Sus jefes en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: [[Shal
 4709 · מִצְפָּה
 
 La otra forma del nombre, *Mitspèh*, tiene el número 4708.
+
+Nature : lieu

@@ -22,9 +22,9 @@ Then the word becomes an office. One letter greets a community “*with its* epi
 
 ### The one who stands close by
 
-Hebrew has a word for this: *məshāřéth* (מְשָׁרֵת), the one who serves someone by staying close to him. “[[Mosheh|Moshèh]] *got up with* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *his* məshāřéth” (*məshāřəthō* / מְשָׁרְתוֹ), *Exodus* 24:13. When [[Mosheh|Moshèh]] goes back to the camp, “*his* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *son of Nūn, a* naʿař, *did not leave the tent*”, *Exodus* 33:11. And [[ʾElishaʿ|ʾĔlīshāʿ]] leaves his oxen, sets out behind [[ʾEliyyahu|ʾÉliyyāhū]] “*and served him*” (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1 Kings* 19:21.
+Hebrew has a word for this: *məshāřéth* (מְשָׁרֵת), the one who serves someone by staying close to him. “[[Mosheh|Moshèh]] *got up with* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *his* məshāřéth” (*məshāřəthō* / מְשָׁרְתוֹ), *Exodus* 24:13. When [[Mosheh|Moshèh]] goes back to the camp, “*his* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *son of Nūn, a* naʿař, *did not leave the tent*”, *Exodus* 33:11. And [[ʾElishaʿ|ʾĔlīshāʿ]] leaves his oxen, sets out behind [[ʾEliyyahu|ʾÉliYYāhū]] “*and served him*” (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1 Kings* 19:21.
 
-The Septuagint most often translates this verb, *shāřath*, with *leitourgeō*. That is the word for the service of the **kohănīm** in the sanctuary, and the Septuagint also writes it for ʾĔlīshāʿ behind ʾÉliyyāhū. ==Hebrew had only one verb for serving a man and for serving in the sanctuary==, and on this point the Septuagint follows it.
+The Septuagint most often translates this verb, *shāřath*, with *leitourgeō*. That is the word for the service of the **kohănīm** in the sanctuary, and the Septuagint also writes it for ʾĔlīshāʿ behind ʾÉliYYāhū. ==Hebrew had only one verb for serving a man and for serving in the sanctuary==, and on this point the Septuagint follows it.
 
 ### The king's people
 

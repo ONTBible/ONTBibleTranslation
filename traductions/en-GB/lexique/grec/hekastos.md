@@ -19,7 +19,7 @@ Greek likes to leave the verb in the plural and set *hekastos* beside it, in the
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the match is very clear: in 215 of the 228 uses compared, the Hebrew has (**ʾīsh** / אִישׁ | *hekastos* / ἕκαστος). Hebrew says **ʾīsh**, “a man”, where we say “each one”. When [[Naʿomi|Noʿŏmī]] sends her two daughters-in-law away, she tells them to go back, **ʾishshāh**, “*to her mother's house*” (*Ruth* 1:8): a woman, that is, each of them.
 
-This way of speaking passes into the Greek of the letters. “*Speak the truth,* hekastos *with his neighbour*” (*Ephesians* 4:25) takes up a saying of [[Zekharyah-le-naviʾ|Zəkhařyāh]], where the Hebrew has “**ʾīsh** *with his neighbour*” (*Zechariah* 8:16).
+This way of speaking passes into the Greek of the letters. “*Speak the truth,* hekastos *with his neighbour*” (*Ephesians* 4:25) takes up a saying of [[Zekharyah-le-naviʾ|ZəkhařYāh]], where the Hebrew has “**ʾīsh** *with his neighbour*” (*Zechariah* 8:16).
 
 ### To each his share
 

@@ -34,3 +34,5 @@ A man's name that is the same as the goddess's: [[ʿAnat|ʿĂnāth]], whose son 
 ## Source
 
 1043 · בֵּית עֲנָת
+
+Nature : lieu

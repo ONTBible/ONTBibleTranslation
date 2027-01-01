@@ -1,4 +1,4 @@
-# Zəvadyāhū, Léwī sent by Yəhōshāfāt
+# ZəvadYāhū, Léwī sent by Yəhōshāfāt
 
 ## Pronunciation
 
@@ -11,20 +11,20 @@
 
 ## The **Shém**
 
-(*Zəvadyāhū* / זְבַדְיָהוּ) means “**YHWH** has given”.
+(*ZəvadYāhū* / זְבַדְיָהוּ) means “**YHWH** has given”.
 
 ## The third of the nine
 
-Zəvadyāhū is a man of [[Lewi|Léwī]], of the tribe that serves in the sanctuary. The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends him with fifteen others to teach the people in the towns of [[Yehudah|Yəhūdāh]]. He is named third among the [[Lewi|Ləwiyyim]], after [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] and [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2 Chronicles* 17:8).
+ZəvadYāhū is a man of [[Lewi|Léwī]], of the tribe that serves in the sanctuary. The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends him with fifteen others to teach the people in the towns of [[Yehudah|Yəhūdāh]]. He is named third among the [[Lewi|Ləwiyyim]], after [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū]] and [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū]] (*2 Chronicles* 17:8).
 
-The same **mèlèkh** also has a high official called [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], son of [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], in charge of the affairs of the kingdom (*2 Chronicles* 19:11). Nothing shows that he is the same man.
+The same **mèlèkh** also has a high official called [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]], son of [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]], in charge of the affairs of the kingdom (*2 Chronicles* 19:11). Nothing shows that he is the same man.
 
 ## The same name
 
 Two other people bear it.
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū, son of Məshèlèmyāhū]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū, son of Yishmāʿéʾl]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū, son of MəshèlèmYāhū]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū, son of YishmāʿÉʾl]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · זְבַדְיָהוּ
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

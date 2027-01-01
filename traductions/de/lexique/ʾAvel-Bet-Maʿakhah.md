@@ -19,7 +19,7 @@
 
 Die Stadt liegt ganz im Norden, nahe bei [[Dan|Dān]]. Ein Aufständischer, [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]], hat sich darin verschanzt. [[Yoʾav|Yōʾāv]] belagert sie. Seine Männer schütten eine Rampe aus Erde gegen die Stadt auf und schlagen auf die Mauer ein, um sie zum Einsturz zu bringen (*2. Samuel* 20:15).
 
-Da ruft eine [[La-femme-sage-de-ʾAvel|weise Frau]] aus der Stadt. Sie erinnert daran, was man früher sagte: „*Man frage doch in ʾĀvél*“, und die Sache war geregelt (20:18). Es war ein Ort, an dem man sich Rat holte. Und sie sagt zu [[Yoʾav|Yōʾāv]]: „*Du willst eine Stadt zu Tode bringen, eine Mutter in [[Yisraʾel|Yisřāʾél]]*“ (20:19).
+Da ruft eine [[La-femme-sage-de-ʾAvel|weise Frau]] aus der Stadt. Sie erinnert daran, was man früher sagte: „*Man frage doch in ʾĀvél*“, und die Sache war geregelt (20:18). Es war ein Ort, an dem man sich Rat holte. Und sie sagt zu [[Yoʾav|Yōʾāv]]: „*Du willst eine Stadt zu Tode bringen, eine Mutter in [[Yisraʾel|YisřāʾÉl]]*“ (20:19).
 
 [[Yoʾav|Yōʾāv]] will nur einen Mann. Man wirft ihm den Kopf von [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] über die Mauer. Er bläst das *shōfāř*, das Widderhorn, und alle gehen nach Hause (20:22). ==Ein Gespräch hat die Stadt gerettet.==
 
@@ -47,3 +47,5 @@ Was mit ihr eingenommen wurde: die Stadt [[Ḥatsor|Ḥātsōř]] und das Land v
 ## Source
 
 62 · אָבֵל בֵּית מַעֲכָה
+
+Nature : lieu

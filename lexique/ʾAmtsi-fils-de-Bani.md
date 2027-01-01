@@ -22,13 +22,13 @@ Un seul autre homme porte ce nom : [[ʾAmtsi-fils-de-Zekharyah|un ʾAmtsī]] plu
 
 Sa maison : [[Bani-fils-de-Shemer|Bānī]] son père.
 
-Son fils : [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]].
+Son fils : [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī, fils de Zəkhařyāh]]
+- [[ʾAmtsi-fils-de-Zekharyah|ʾAmtsī, fils de ZəkhařYāh]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · אַמְצִי
 
 Plusieurs personnes portent ce nom ; le numéro 557 est le leur à toutes.
+
+Nature : personne

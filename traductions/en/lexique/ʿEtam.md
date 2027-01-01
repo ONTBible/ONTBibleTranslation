@@ -21,7 +21,7 @@ The [[Pelishtim|Pəlishtīm]] come up to get him. Then three thousand men of [[Y
 
 A town of the same name is listed between [[Beit-Leḥem|Béth Lèḥèm]] and [[Teqoaʿ|Təqōaʿ]]. King [[Reḥavʿam|Řəḥavʿām]] fortifies it (*2 Chronicles* 11:6). There are good springs there. The rock of [[Shimshon|Shimshōn]] was perhaps very near, perhaps farther west: we do not know.
 
-*1 Chronicles* 4:3 speaks of the “*father of ʿÉtām*”: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] and their sister [[ha-Tslelponi|ha-Tslèlpōnī]] are connected with this place.
+*1 Chronicles* 4:3 speaks of the “*father of ʿÉtām*”: [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]] and their sister [[ha-Tslelponi|ha-Tslèlpōnī]] are connected with this place.
 
 A village of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], farther south, is also called ʿÉtām (*1 Chronicles* 4:32).
 
@@ -38,3 +38,5 @@ The one who hides there: [[Shimshon|Shimshōn]]. The one who fortifies it: [[Re�
 ## Source
 
 5862 · עֵיטָם
+
+Nature : lieu

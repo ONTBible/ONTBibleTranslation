@@ -20,13 +20,13 @@ Er wird *ʾallūf* genannt, Sippenoberhaupt (*Genesis* 36:15). Derselbe Titel ke
 
 ## Ein Land, das einen mèlèkh hervorbringt
 
-[[ʾEdom|ʾĔdōm]] hatte Könige vor [[Yisraʾel|Yisřāʾél]]. Der dritte der Liste, [[Ḥusham|Ḥushām]], kommt „*aus dem Land des Témānī*“, das heißt der Leute von Témān (*Genesis* 36:34). Nach dem Tod von [[Yovav-fils-de-Zeraḥ|Yōvāv]] wird er **mèlèkh**, König.
+[[ʾEdom|ʾĔdōm]] hatte Könige vor [[Yisraʾel|YisřāʾÉl]]. Der dritte der Liste, [[Ḥusham|Ḥushām]], kommt „*aus dem Land des Témānī*“, das heißt der Leute von Témān (*Genesis* 36:34). Nach dem Tod von [[Yovav-fils-de-Zeraḥ|Yōvāv]] wird er **mèlèkh**, König.
 
 ## Der Ruf von Témān
 
-Man kannte dieses Land für seine Ratgeber. [[Yirmeyahu|Yiřməyāhū]] fährt es im Namen von **YHWH** so an: „*Gibt es keine ḥokhmāh mehr in Témān?*“ (*Jeremia* 49:7). Die *ḥokhmāh*, das ist das Können dessen, der die Dinge gelingen lässt.
+Man kannte dieses Land für seine Ratgeber. [[Yirmeyahu|YiřməYāhū]] fährt es im Namen von **YHWH** so an: „*Gibt es keine ḥokhmāh mehr in Témān?*“ (*Jeremia* 49:7). Die *ḥokhmāh*, das ist das Können dessen, der die Dinge gelingen lässt.
 
-Man kannte es auch für seine Kämpfer. [[ʿOvadyah|ʿOvadyāh]] kündigt einen Tag an, an dem selbst sie Angst haben werden: „*Deine **gibbōřīm** werden erschrecken, Témān*“ (*Obadja* 1:9).
+Man kannte es auch für seine Kämpfer. [[ʿOvadyah|ʿOvadYāh]] kündigt einen Tag an, an dem selbst sie Angst haben werden: „*Deine **gibbōřīm** werden erschrecken, Témān*“ (*Obadja* 1:9).
 
 ## Der Mann aus Témān, der mit ʾIyyōv spricht
 
@@ -53,3 +53,5 @@ Die Brüder: [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]], [[Qe
 ## Source
 
 8487 · תֵּימָן
+
+Nature : personne · peuple · lieu

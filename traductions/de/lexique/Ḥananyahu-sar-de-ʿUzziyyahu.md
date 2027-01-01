@@ -1,4 +1,4 @@
-# Ḥănanyāhū, sař von ʿUzziyyāhū
+# ḤănanYāhū, sař von ʿUzziYYāhū
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Ḥănanyāhū* / חֲנַנְיָהוּ) bedeutet „**YHWH** hat Gunst erwiesen“.
+(*ḤănanYāhū* / חֲנַנְיָהוּ) bedeutet „**YHWH** hat Gunst erwiesen“.
 
 ## Über dem Schreiber und dem Offizier
 
-Das Heer von [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** von [[Yehudah|Yəhūdāh]], ist gut organisiert. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] zählt die Männer, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] ist ihr Offizier. Beide arbeiten unter der Leitung von Ḥănanyāhū, „*einem der **sāřīm** des **mèlèkh***“, einem seiner hohen Befehlshaber (*2. Chronik* 26:11).
+Das Heer von [[ʿUzziyyahu|ʿUzziYYāhū]], **mèlèkh** von [[Yehudah|Yəhūdāh]], ist gut organisiert. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl]] zählt die Männer, [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū]] ist ihr Offizier. Beide arbeiten unter der Leitung von ḤănanYāhū, „*einem der **sāřīm** des **mèlèkh***“, einem seiner hohen Befehlshaber (*2. Chronik* 26:11).
 
 Das Heer zählt 307.500 Männer. Der **mèlèkh** stattet sie mit Schilden, Lanzen, Helmen, Panzern, Bögen und Schleudersteinen aus (*2. Chronik* 26:13-14).
 
@@ -23,7 +23,7 @@ Das Heer zählt 307.500 Männer. Der **mèlèkh** stattet sie mit Schilden, Lanz
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥananyahu-pere-de-Tsidqiyyahu|Ḥănanyāhū, Vater von Tsidqiyyāhū]]
+- [[Ḥananyahu-pere-de-Tsidqiyyahu|ḤănanYāhū, Vater von TsidqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · חֲנַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2608 gehört ihnen allen.
+
+Nature : personne

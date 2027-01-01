@@ -1,4 +1,4 @@
-# Zəkhařyāh de la familia de ʿIddōʾ
+# ZəkhařYāh de la familia de ʿIddōʾ
 
 ## Pronunciación
 
@@ -11,35 +11,35 @@
 
 ## El **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Es el nāvīʾ?
 
-La familia de [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] sirve en el santuario. En tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]], Zəkhařyāh es su jefe (*Nehemías* 12:16).
+La familia de [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] sirve en el santuario. En tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]], ZəkhařYāh es su jefe (*Nehemías* 12:16).
 
-Un libro de la Biblia lleva el mismo nombre, el del [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. Él empujaba al pueblo a reconstruir la casa de Dios, y era también de la familia de un [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zacarías* 1:1). El nombre, la familia y la época concuerdan. Es posible, pues, que el **nāvīʾ** y este jefe sean una sola persona. El texto no lo confirma.
+Un libro de la Biblia lleva el mismo nombre, el del [[Zekharyah-le-naviʾ|nāvīʾ ZəkhařYāh]]. Él empujaba al pueblo a reconstruir la casa de Dios, y era también de la familia de un [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zacarías* 1:1). El nombre, la familia y la época concuerdan. Es posible, pues, que el **nāvīʾ** y este jefe sean una sola persona. El texto no lo confirma.
 
 ## El mismo nombre
 
 Otras 17 personas lo llevan.
 
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la familia de Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh de la familia de ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, jefe bajo Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, de pie a la izquierda de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, enviado a ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, hijo de ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, hijo de Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, hijo de Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, hijo de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, hijo de Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, hijo de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, hijo del Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, trompetista en la fiesta]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, padre de ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, supervisor de las obras del Templo]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la familia de Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh de la familia de ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, jefe bajo Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, enviado a ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, hijo de ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, hijo de Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, hijo de Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, hijo de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, hijo de Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, hijo de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, hijo del Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, trompetista en la fiesta]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, el nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, padre de ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, padre de Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, supervisor de las obras del Templo]]
 
 ## Cómo lo sabemos
 
@@ -53,3 +53,5 @@ Otras 17 personas lo llevan.
 — · זְכַרְיָה
 
 Varias personas llevan este nombre; el número 2148 es el de todas ellas.
+
+Nature : personne

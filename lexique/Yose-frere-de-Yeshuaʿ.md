@@ -49,3 +49,5 @@ G2501 · Ἰωσήφ
 G2500 · Ἰωσῆς
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

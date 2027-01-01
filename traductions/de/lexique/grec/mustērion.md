@@ -23,9 +23,9 @@ In den Briefen steht das Wort neben „verbergen“, „enthüllen“, „bekann
 
 Ebenso kündigt [[Shaʾul-de-Tarsos|Shāʾūl]] an: „*Seht, ich sage euch einen* mustērion: *Wir werden nicht alle entschlafen, aber wir werden alle verwandelt werden*“ (*1. Korinther* 15:51). Er spricht ihn sofort aus.
 
-### Der *řāz* bei [[Daniyyeʾl|Dāniyyéʾl]]
+### Der *řāz* bei [[Daniyyeʾl|DāniyyÉʾl]]
 
-Das Buch [[Daniyyeʾl|Dāniyyéʾl]] nennt das Geheimnis im Traum des Königs auf Aramäisch *řāz*. Das Griechische setzt dafür *mustērion*. Die Weisen von [[Bavel|Bāvèl]] können es nicht sagen, „*aber es gibt in den* **shāmayim** *einen* **ʾĔlohīm**, *der die* řāzīn *enthüllt*“ (*Daniel* 2:28).
+Das Buch [[Daniyyeʾl|DāniyyÉʾl]] nennt das Geheimnis im Traum des Königs auf Aramäisch *řāz*. Das Griechische setzt dafür *mustērion*. Die Weisen von [[Bavel|Bāvèl]] können es nicht sagen, „*aber es gibt in den* **shāmayim** *einen* **ʾĔlohīm**, *der die* řāzīn *enthüllt*“ (*Daniel* 2:28).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu seinen Jüngern: „*Euch ist der* mustērion *der Königsherrschaft von* **ʾĔlohīm** *gegeben*“ (*Markus* 4:11).
 

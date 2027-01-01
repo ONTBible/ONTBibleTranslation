@@ -22,7 +22,7 @@ Danach nichts mehr. Am Ufer des [[Yarden|Yařdén]] hat jeder Sohn von [[Shimʿo
 
 Das Haus: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], der Vater.
 
-Die Brüder: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] und [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Die Brüder: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yakhin-fils-de-Shimʿon|Yākhīn]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] und [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[Yak
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

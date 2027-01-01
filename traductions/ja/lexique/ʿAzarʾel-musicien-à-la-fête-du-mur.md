@@ -1,4 +1,4 @@
-# ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、城壁の祝いの奏者
+# ʿĂzařʾÉl（ʿア˘ザㇽエーㇽ゚）、城壁の祝いの奏者
 
 ## 発音
 
@@ -10,25 +10,25 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařʾél* / עֲזַרְאֵל)（ʿア˘ザㇽエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は助けた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*ʿĂzařʾÉl* / עֲזַרְאֵל)（ʿア˘ザㇽエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は助けた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## Dāwid（ダーウィㇳ゙）の楽器
 
-ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を祝う日に、最初の行列で楽器を奏でる八人の一人です。彼らは「[[Dawid|Dāwid]]（ダーウィㇳ゙）*の歌の楽器で*」奏でます（*ネヘミヤ記* 12:36）。[[Dawid|Dāwid]]（ダーウィㇳ゙）が死んで、もう五百年以上たっています。おそらく、彼の楽器と同じような楽器、ということでしょう。祝いの初めには、シンバル、竪琴、琴の名が挙がっています（*ネヘミヤ記* 12:27）。
+ʿĂzařʾÉl（ʿア˘ザㇽエーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を祝う日に、最初の行列で楽器を奏でる八人の一人です。彼らは「[[Dawid|Dāwid]]（ダーウィㇳ゙）*の歌の楽器で*」奏でます（*ネヘミヤ記* 12:36）。[[Dawid|Dāwid]]（ダーウィㇳ゙）が死んで、もう五百年以上たっています。おそらく、彼の楽器と同じような楽器、ということでしょう。祝いの初めには、シンバル、竪琴、琴の名が挙がっています（*ネヘミヤ記* 12:27）。
 
 ## あわせて読む
 
 家：父[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（ヨーナーサ゚ーン）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
+兄弟：[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）、[[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Milalay|Milălay]]（ミラ゚˘ラ゚ィ）、[[Gilalay|Gilălay]]（ギラ゚˘ラ゚ィ）、[[Maʿay|Māʿay]]（マーʿアィ）、[[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（イェ˘フーダー）、[[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（ʿハ˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Bānī（バーニー）の第二の一族の人]]
-- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に来たQořḥī（ʿコㇽʿヒー）]]
-- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél（ʿア˘ザㇽエーㇽ゚）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾÉl（ʿア˘ザㇽエーㇽ゚）、Bānī（バーニー）の第二の一族の人]]
+- [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl（ʿア˘ザㇽエーㇽ゚）、Tsīqəlag（ツィーʿケ˘ラ゚ㇰ゙）に来たQořḥī（ʿコㇽʿヒー）]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾÉl（ʿア˘ザㇽエーㇽ゚）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · עֲזַרְאֵל
 
 この名を持つ人は何人もいます。5832番は、その全員に共通の番号です。
+
+Nature : personne

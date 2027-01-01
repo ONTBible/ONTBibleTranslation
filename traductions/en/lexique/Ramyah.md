@@ -1,4 +1,4 @@
-# Řamyāh
+# ŘamYāh
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Řamyāh* / רַמְיָה) may mean “**YHWH** has untied”. This meaning is not certain.
+(*ŘamYāh* / רַמְיָה) may mean “**YHWH** has untied”. This meaning is not certain.
 
 ## The first name from the people
 
-The list of the men married to foreign women follows an order. It begins with the **kohănīm**, who serve at the sanctuary. Then come the [[Lewi|Ləwiyyim]], who help them, the singers and the gatekeepers. Only then do we read: “*and from [[Yisraʾel|Yisřāʾél]]*” (*Ezra* 10:25). This is the rest of the people. Řamyāh, of the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], is the first named. The Bible speaks of him only here.
+The list of the men married to foreign women follows an order. It begins with the **kohănīm**, who serve at the sanctuary. Then come the [[Lewi|Ləwiyyim]], who help them, the singers and the gatekeepers. Only then do we read: “*and from [[Yisraʾel|YisřāʾÉl]]*” (*Ezra* 10:25). This is the rest of the people. ŘamYāh, of the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], is the first named. The Bible speaks of him only here.
 
 ## How we know this
 
@@ -24,3 +24,5 @@ The list of the men married to foreign women follows an order. It begins with th
 ## Source
 
 7422 · רַמְיָה
+
+Nature : personne

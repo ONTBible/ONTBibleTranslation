@@ -1,4 +1,4 @@
-# Zəkhařyāh de la famille de ʿÉlām
+# ZəkhařYāh de la famille de ʿÉlām
 
 ## Prononciation
 
@@ -11,33 +11,33 @@
 
 ## Le **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
 
-## Trois Zəkhařyāh autour de ʿÈzřāʾ
+## Trois ZəkhařYāh autour de ʿÈzřāʾ
 
-Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] monte de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]], deux Zəkhařyāh font la route avec lui. [[Zekharyah-de-la-famille-de-Parʿosh|L'un]] amène 150 hommes de la famille de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]], [[Zekharyah-fils-de-Bevay|l'autre]] 28 hommes de celle de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] (*Esdras* 8:3 et 8:11). Le Zəkhařyāh de cette fiche est d'une troisième famille, celle de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. Il paraît une seule fois, deuxième des six hommes de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] mariés à des étrangères (*Esdras* 10:26).
+Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] monte de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]], deux ZəkhařYāh font la route avec lui. [[Zekharyah-de-la-famille-de-Parʿosh|L'un]] amène 150 hommes de la famille de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]], [[Zekharyah-fils-de-Bevay|l'autre]] 28 hommes de celle de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] (*Esdras* 8:3 et 8:11). Le ZəkhařYāh de cette fiche est d'une troisième famille, celle de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. Il paraît une seule fois, deuxième des six hommes de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] mariés à des étrangères (*Esdras* 10:26).
 
 ## Le même nom
 
 17 autres personnes le portent.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh de la famille d'ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh de la famille de Pařʿosh]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, chef sous Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, debout à gauche de ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, envoyé vers ʾIddō]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, fils d'ʾĂmařyāh]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, fils de Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, fils de Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, fils de Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, fils de Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, fils de Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, fils du Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, joueur de trompette à la fête]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, le nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, père d'ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, père de Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, surveillant du chantier du Temple]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh de la famille d'ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh de la famille de Pařʿosh]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, chef sous Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, debout à gauche de ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, envoyé vers ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh, fils d'ʾĂmařYāh]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, fils de Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, fils de Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, fils de Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, fils de Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, fils de Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, fils du Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, joueur de trompette à la fête]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, le nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, père d'ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, père de Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, surveillant du chantier du Temple]]
 
 ## D'où nous le savons
 
@@ -51,3 +51,5 @@ Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] monte de [[Bavel|Bāvèl]] à [[Y
 — · זְכַרְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2148 est le leur à toutes.
+
+Nature : personne

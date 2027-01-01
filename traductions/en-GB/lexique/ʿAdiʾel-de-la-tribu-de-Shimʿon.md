@@ -1,4 +1,4 @@
-# ʿĂdīʾél of the tribe of Shimʿōn
+# ʿĂdīʾÉl of the tribe of Shimʿōn
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל). The name means “**ʾÉl** is an ornament”, like a jewel one wears. **ʾÉl** is the name of God in the singular.
+(*ʿĂdīʾÉl* / עֲדִיאֵל). The name means “**ʾÉl** is an ornament”, like a jewel one wears. **ʾÉl** is the name of God in the singular.
 
 ## Fifth in a verse of seven names
 
-One verse of *Chronicles* contains nothing but names: seven leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], one behind the other (*1 Chronicles* 4:36). ʿĂdīʾél is the fifth, after [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
+One verse of *Chronicles* contains nothing but names: seven leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], one behind the other (*1 Chronicles* 4:36). ʿĂdīʾÉl is the fifth, after [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh]].
 
 What follows shows them all together. Their families have grown greatly. The animals are short of grass. So they set out towards the entrance of [[Gedor-ville-de-Yehudah|Gədoř]], to the east of the valley, “*to seek pasture for their flocks*” (*1 Chronicles* 4:39).
 
@@ -21,8 +21,8 @@ What follows shows them all together. Their families have grown greatly. The ani
 
 Two other people bear it.
 
-- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél, son of Yaḥzéřāh]]
-- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél, father of ʿAzmāwèth]]
+- [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl, son of Yaḥzéřāh]]
+- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl, father of ʿAzmāwèth]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · עֲדִיאֵל
 
 Several people bear this name; the number 5717 belongs to all of them.
+
+Nature : personne

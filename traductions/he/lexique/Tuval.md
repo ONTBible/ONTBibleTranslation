@@ -40,3 +40,5 @@
 ## Source
 
 8422 · תֻּבַל
+
+Nature : personne · peuple

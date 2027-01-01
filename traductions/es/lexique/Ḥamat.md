@@ -15,7 +15,7 @@
 
 Ḥămāth es una ciudad de Siria, a orillas del río Orontes. Todavía existe: es Hama, conocida por sus grandes ruedas que suben el agua del río.
 
-Para la gente de [[Yisraʾel|Yisřāʾél]], quedaba lejos. «*La entrada de Ḥămāth*» es el extremo del país, al septentrión (*Números* 34:8). En hebreo es [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]]. Desde allí viene gente hasta [[Yerushalayim|Yəřūshālayim]] para la gran fiesta de [[Shelomoh|Shəlomoh]] (*1 Reyes* 8:65). Más tarde, [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] devuelve la frontera a ese lugar (*2 Reyes* 14:25).
+Para la gente de [[Yisraʾel|YisřāʾÉl]], quedaba lejos. «*La entrada de Ḥămāth*» es el extremo del país, al septentrión (*Números* 34:8). En hebreo es [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]]. Desde allí viene gente hasta [[Yerushalayim|Yəřūshālayim]] para la gran fiesta de [[Shelomoh|Shəlomoh]] (*1 Reyes* 8:65). Más tarde, [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] devuelve la frontera a ese lugar (*2 Reyes* 14:25).
 
 ## Un vecino agradecido
 
@@ -31,7 +31,7 @@ A gente de Ḥămāth la trasladan a las ciudades de [[Shomron|Shoməřōn]], en
 
 [[Rivlah|Řivlāh]] está «*en el país de Ḥămāth*». Dos veces se juzga allí a [[Yehudah|Yəhūdāh]]. [[Nekho|Pařʿoh Nəkhō]] encadena allí al **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Reyes* 23:33). Luego [[Nevuzarʾadan|Nəvūzařʾădān]] lleva allí a los jefes de [[Yerushalayim|Yəřūshālayim]], y les dan muerte (*2 Reyes* 25:20-21).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] la nombra también entre los lugares de donde **YHWH** traerá de vuelta a los suyos (*Isaías* 11:11).
+[[Yeshaʿyahu|YəshaʿYāhū]] la nombra también entre los lugares de donde **YHWH** traerá de vuelta a los suyos (*Isaías* 11:11).
 
 ## Ver también
 
@@ -46,3 +46,5 @@ Su gente: [[Toʿi|Toʿī]], [[Yoram-fils-de-Toʿi|Yōřām]], y en la tabla de l
 ## Source
 
 2574 · חֲמָת
+
+Nature : lieu

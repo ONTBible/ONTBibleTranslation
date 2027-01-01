@@ -17,7 +17,7 @@ Unos versos griegos muestran a unos hombres que marcan cada uno su objeto y lo e
 
 Los soldados se reparten la ropa de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] «*echando el* klēros» (*Mateo* 27:35). *Juan* 19:24 lee ahí un salmo, y el hebreo tiene en él *gōřāl* (*Salmos* 22:19).
 
-Más tarde, hay que reemplazar a [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] entre los doce. «*Y el* klēros *cayó sobre* [[Mattityah-choisi-par-le-sort|Mattithyāh]]» (*Hechos de los Apóstoles* 1:26). Poco antes, [[Kefaʾ|Kéfāʾ]] decía de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] que había recibido «*el* klēros *de este servicio*» (*Hechos de los Apóstoles* 1:17): ahí ya es la parte.
+Más tarde, hay que reemplazar a [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] entre los doce. «*Y el* klēros *cayó sobre* [[Mattityah-choisi-par-le-sort|MattithYāh]]» (*Hechos de los Apóstoles* 1:26). Poco antes, [[Kefaʾ|Kéfāʾ]] decía de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] que había recibido «*el* klēros *de este servicio*» (*Hechos de los Apóstoles* 1:17): ahí ya es la parte.
 
 ### Dos palabras hebreas
 

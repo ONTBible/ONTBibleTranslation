@@ -35,3 +35,5 @@ Die bekanntere Stadt mit demselben Namen: [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]]
 — · עָפְרָה
 
 Die Nummer 6084 dient auch für die Stadt von [[Gidʿon|Gidʿōn]] und für einen Mann.
+
+Nature : lieu

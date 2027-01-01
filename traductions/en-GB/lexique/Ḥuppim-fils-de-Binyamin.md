@@ -27,7 +27,7 @@ Beside the [[Yarden|Yařdén]], we find [[Muppim|Shəfūfām]] and Ḥūfām in 
 
 House: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the father.
 
-Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## The same name
 
@@ -47,3 +47,5 @@ One other person bears it.
 — · חֻפִּים
 
 Several people bear this name; the number 2650 belongs to all of them.
+
+Nature : personne

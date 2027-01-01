@@ -26,7 +26,7 @@ She has ==only one verse== in the whole Hebrew text (*Exodus* 6:23). But this ve
 
 ## Another kohén's wife, and the same name
 
-The same **shém** appears again in the Bəsōřōth, and it appears again ==in one of her daughters==. *Luke* 1:5 presents the wife of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén**, as being herself “*of the daughters of [[ʾAharon|ʾAhăřon]]*” — and she is called ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==The first **kohén**'s wife and the mother of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] have the same name==, and the second descends from the first. In Greek too it is a single name: the Septuagint writes *Elisabeth* for the first, and [[Loukas|Lūqās]] *Elisabet* for the second.
+The same **shém** appears again in the Bəsōřōth, and it appears again ==in one of her daughters==. *Luke* 1:5 presents the wife of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], a **kohén**, as being herself “*of the daughters of [[ʾAharon|ʾAhăřon]]*” — and she is called ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==The first **kohén**'s wife and the mother of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] have the same name==, and the second descends from the first. In Greek too it is a single name: the Septuagint writes *Elisabeth* for the first, and [[Loukas|Lūqās]] *Elisabet* for the second.
 
 Between the two, *2 Kings* 11:2 names [[Yehoshevaʿ|Yəhōshèvaʿ]] — ==**YHWH** is an oath== —, and *2 Chronicles* 22:11, which writes her name [[Yehoshevaʿ|Yəhōshavʿath]], says she is the wife of another **kohén**, [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]. It is she who hides the child [[Yoʾash|Yōʾāsh]] when the royal descendants are being massacred. ==Again a **kohén**'s wife, and again a child she keeps safe.== The text does not connect these women; it gives them similar names.
 
@@ -55,3 +55,5 @@ One other person bears it.
 — · אֱלִישֶׁבַע
 
 Several people bear this name; the number 472 belongs to all of them.
+
+Nature : personne

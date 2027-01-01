@@ -1,4 +1,4 @@
-# ʿOvadyāhū, Verwalter von ʾAḥʾāv
+# ʿOvadYāhū, Verwalter von ʾAḥʾāv
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ). Der Name bedeutet „Knecht von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ). Der Name bedeutet „Knecht von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Hundert versteckte Männer
 
-ʿOvadyāhū leitet den Palast von [[ʾAḥʾav|ʾAḥʾāv]]. Er achtet **YHWH** seit seiner Jugend. Doch die Königin, [[ʾIzevel|ʾĪzèvèl]], lässt die **nəvīʾīm** von **YHWH** töten, die sein Wort tragen.
+ʿOvadYāhū leitet den Palast von [[ʾAḥʾav|ʾAḥʾāv]]. Er achtet **YHWH** seit seiner Jugend. Doch die Königin, [[ʾIzevel|ʾĪzèvèl]], lässt die **nəvīʾīm** von **YHWH** töten, die sein Wort tragen.
 
 Er nimmt hundert von ihnen und versteckt sie in Höhlen, je fünfzig zusammen. Er bringt ihnen Brot und Wasser (*1. Könige* 18:4). Und er behält seinen Posten beim **mèlèkh**.
 
@@ -23,20 +23,20 @@ Er nimmt hundert von ihnen und versteckt sie in Höhlen, je fünfzig zusammen. E
 
 Es hat seit langem nicht geregnet. [[ʾAḥʾav|ʾAḥʾāv]] und er teilen sich das Land auf, um Gras zu suchen und die Pferde zu retten. Jeder zieht allein los, in seine Richtung.
 
-Auf seinem Weg trifft ʿOvadyāhū auf [[ʾEliyyahu|ʾÉliyyāhū]], den der **mèlèkh** überall suchen lässt. Er wirft sich mit dem Gesicht zur Erde: „*Bist du es wirklich, mein Herr [[ʾEliyyahu|ʾÉliyyāhū]]?*“ (*1. Könige* 18:7).
+Auf seinem Weg trifft ʿOvadYāhū auf [[ʾEliyyahu|ʾÉliYYāhū]], den der **mèlèkh** überall suchen lässt. Er wirft sich mit dem Gesicht zur Erde: „*Bist du es wirklich, mein Herr [[ʾEliyyahu|ʾÉliYYāhū]]?*“ (*1. Könige* 18:7).
 
 ## „Er wird mich töten“
 
-Der **nāvīʾ** bittet ihn, ihn bei [[ʾAḥʾav|ʾAḥʾāv]] anzukündigen. ʿOvadyāhū bekommt Angst. Wenn ich dich verlasse, sagt er, wird die **řūaḥ** von **YHWH**, sein Atem, dich forttragen, ich weiß nicht wohin. [[ʾAḥʾav|ʾAḥʾāv]] wird dich nicht finden, und „*er wird mich töten*“ (*1. Könige* 18:12).
+Der **nāvīʾ** bittet ihn, ihn bei [[ʾAḥʾav|ʾAḥʾāv]] anzukündigen. ʿOvadYāhū bekommt Angst. Wenn ich dich verlasse, sagt er, wird die **řūaḥ** von **YHWH**, sein Atem, dich forttragen, ich weiß nicht wohin. [[ʾAḥʾav|ʾAḥʾāv]] wird dich nicht finden, und „*er wird mich töten*“ (*1. Könige* 18:12).
 
-[[ʾEliyyahu|ʾÉliyyāhū]] schwört ihm, dass er sich noch am selben Tag zeigen wird. Also geht ʿOvadyāhū und benachrichtigt den **mèlèkh** (*1. Könige* 18:16). Die Erzählung spricht nicht mehr von ihm.
+[[ʾEliyyahu|ʾÉliYYāhū]] schwört ihm, dass er sich noch am selben Tag zeigen wird. Also geht ʿOvadYāhū und benachrichtigt den **mèlèkh** (*1. Könige* 18:16). Die Erzählung spricht nicht mehr von ihm.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū aus dem Stamm Zəvūlun]]
-- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū, Aufseher der Bauarbeiten am Tempel]]
+- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadYāhū aus dem Stamm Zəvūlun]]
+- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zwei weitere Personen tragen ihn.
 — · עֹבַדְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

@@ -13,13 +13,13 @@
 
 ## Por la parte de ʿÉtām
 
-A Yishmāʾ se lo nombra entre sus hermanos [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] y [[Yidbash|Yidbāsh]], con la hermana de ellos (*1 Crónicas* 4:3). Los cuatro están ligados a [[ʿEtam|ʿÉtām]], un lugar de [[Yehudah|Yəhūdāh]]. En el hueco de una roca de [[ʿEtam|ʿÉtām]] fue a esconderse de los [[Pelishtim|Pəlishtīm]] [[Shimshon|Shimshōn]], el hombre de la fuerza inmensa (*Jueces* 15:8). Quizá se trata del mismo lugar. De Yishmāʾ solo se tiene el nombre.
+A Yishmāʾ se lo nombra entre sus hermanos [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]] y [[Yidbash|Yidbāsh]], con la hermana de ellos (*1 Crónicas* 4:3). Los cuatro están ligados a [[ʿEtam|ʿÉtām]], un lugar de [[Yehudah|Yəhūdāh]]. En el hueco de una roca de [[ʿEtam|ʿÉtām]] fue a esconderse de los [[Pelishtim|Pəlishtīm]] [[Shimshon|Shimshōn]], el hombre de la fuerza inmensa (*Jueces* 15:8). Quizá se trata del mismo lugar. De Yishmāʾ solo se tiene el nombre.
 
 ## Ver también
 
 Su casa: [[Ḥur-de-Yehudah|Ḥūř]], su padre.
 
-Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] y [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos y hermanas: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥu
 ## Source
 
 3457 · יִשְׁמָא
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Řəʿūʾél, son of ʿÉsāw
+# ŘəʿūʾÉl, son of ʿÉsāw
 
 ## Pronunciation
 
@@ -12,19 +12,19 @@
 
 ## The **Shém**
 
-(*Řəʿūʾél* / רְעוּאֵל). “Friend of **ʾÉl**”. **ʾÉl** is a name of God.
+(*ŘəʿūʾÉl* / רְעוּאֵל). “Friend of **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## Grandson of two brothers
 
-Řəʿūʾél is the son of [[ʿEsaw|ʿÉsāw]] and of the daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]]. The book calls this woman [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] in one passage, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] in another (*Genesis* 28:9; 36:4).
+ŘəʿūʾÉl is the son of [[ʿEsaw|ʿÉsāw]] and of the daughter of [[Yishmaʿeʾl|YishmāʿÉʾl]]. The book calls this woman [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] in one passage, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] in another (*Genesis* 28:9; 36:4).
 
-So his two grandfathers are [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|Yishmāʿéʾl]], the sons of [[ʾAvraham|ʾAvřāhām]]. As children, they had been separated. Their families come together again in him.
+So his two grandfathers are [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|YishmāʿÉʾl]], the sons of [[ʾAvraham|ʾAvřāhām]]. As children, they had been separated. Their families come together again in him.
 
 ## Four sons, four chiefs
 
-He has four boys: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] and [[Mizzah|Mizzāh]] (*Genesis* 36:13). None of them is left without a rank: all four are chiefs in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). Of Řəʿūʾél himself, the text tells nothing.
+He has four boys: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] and [[Mizzah|Mizzāh]] (*Genesis* 36:13). None of them is left without a rank: all four are chiefs in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). Of ŘəʿūʾÉl himself, the text tells nothing.
 
-His name appears again in the time of [[Mosheh|Moshèh]]. In [[Midyan|Midyān]], the father of the seven daughters whom [[Mosheh|Moshèh]] helps near the well is also called [[Yitro|Řəʿūʾél]] (*Exodus* 2:18). He is another man.
+His name appears again in the time of [[Mosheh|Moshèh]]. In [[Midyan|Midyān]], the father of the seven daughters whom [[Mosheh|Moshèh]] helps near the well is also called [[Yitro|ŘəʿūʾÉl]] (*Exodus* 2:18). He is another man.
 
 ## See also
 
@@ -38,7 +38,7 @@ Children: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Z�
 
 One other person bears it.
 
-- [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél, son of Yivniyyāh]]
+- [[Reʿuʾel-fils-de-Yivniyyah|ŘəʿūʾÉl, son of YivniYYāh]]
 
 ## How we know this
 
@@ -52,3 +52,5 @@ One other person bears it.
 — · רְעוּאֵל
 
 Several people bear this name; the number 7467 belongs to all of them.
+
+Nature : personne

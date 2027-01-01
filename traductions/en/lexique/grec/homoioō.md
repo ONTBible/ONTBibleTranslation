@@ -20,7 +20,7 @@ The other meaning touches the thing itself: to make alike, or to become alike. I
 
 The Septuagint, the Greek translation of the Hebrew Bible, offers only eight uses to compare. Six times the Hebrew has (*dāmāh* / דָּמָה | *homoioō* / ὁμοιόω), “to resemble”.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes one of these verses, from [[Yeshaʿyahu|Yəshaʿyāhū]]. If **YHWH** had not left us a seed, “*we would have become like* [[Sedom|Sədom]], *and we would* hōmoiōthēmen *to* [[ʿAmorah|ʿĂmořāh]]” (*Romans* 9:29). In Hebrew, the verse ends on *dāmīnū*, “we would resemble” (*Isaiah* 1:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes one of these verses, from [[Yeshaʿyahu|YəshaʿYāhū]]. If **YHWH** had not left us a seed, “*we would have become like* [[Sedom|Sədom]], *and we would* hōmoiōthēmen *to* [[ʿAmorah|ʿĂmořāh]]” (*Romans* 9:29). In Hebrew, the verse ends on *dāmīnū*, “we would resemble” (*Isaiah* 1:9).
 
 ## How we know this
 

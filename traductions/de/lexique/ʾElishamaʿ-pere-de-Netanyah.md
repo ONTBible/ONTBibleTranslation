@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ, Vater von Nəthanyāh
+# ʾĔlīshāmāʿ, Vater von NəthanYāh
 
 ## Aussprache
 
@@ -14,20 +14,20 @@
 
 ## Aus königlicher Nachkommenschaft
 
-Man nennt ihn nur, um seinen Enkel vorzustellen, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], den Mann, der den Statthalter [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] in [[Mitspah|Mitspāh]] tötet. Gewöhnlich genügt der Name des Vaters. Hier fügt der Text den von ʾĔlīshāmāʿ hinzu, dann: „*aus königlicher Nachkommenschaft*“ (*2. Könige* 25:25).
+Man nennt ihn nur, um seinen Enkel vorzustellen, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], den Mann, der den Statthalter [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] in [[Mitspah|Mitspāh]] tötet. Gewöhnlich genügt der Name des Vaters. Hier fügt der Text den von ʾĔlīshāmāʿ hinzu, dann: „*aus königlicher Nachkommenschaft*“ (*2. Könige* 25:25).
 
 Der Mörder war also vom Blut der Könige von [[Yehudah|Yəhūdāh]]. Ein Sohn von [[Dawid|Dāwid]] hieß ebenfalls [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]], und ein Schreiber des Königs [[Yehoyaqim|Yəhōyāqīm]] trug diesen Namen. Der Text verbindet diesen hier weder mit dem einen noch mit dem anderen.
 
 ## Siehe auch
 
-Der Sohn: [[Netanyah-fils-d-ʾElishamaʿ|Nəthanyāh]].
+Der Sohn: [[Netanyah-fils-d-ʾElishamaʿ|NəthanYāh]].
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
 - [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ, Sohn von Dāwid]]
-- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, Sohn von Yəqamyāh]]
+- [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ, Sohn von YəqamYāh]]
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ, Sohn von ʿAmmīhūd]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ, kohén unter Yəhōshāfāt]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ, der Schreiber von Yəhōyāqīm]]
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · אֱלִישָׁמָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 476 gehört ihnen allen.
+
+Nature : personne

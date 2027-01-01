@@ -28,3 +28,5 @@ El versículo justo anterior cuenta el mismo gesto de [[Yaʾir-fils-de-Seguv|Yā
 — · נֹבַח
 
 El número 5025 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne · lieu

@@ -21,11 +21,11 @@ When the kingdom is cut in two, [[Reḥavʿam|Řəḥavʿām]] has only the sout
 
 ## A chief who carries stones
 
-After the exile, the wall of [[Yerushalayim|Yəřūshālayim]] is on the ground. Everyone comes to rebuild a piece of it. Among them, “[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], *son of [[ʿAzbuq|ʿAzbūq]], **sař** of half of the district of Béth Tsūř*” (*Nehemiah* 3:16). He must not be taken for [[Neḥemyah-fils-de-Ḥakhalyah|the other Nəḥèmyāh]], who directs the work.
+After the exile, the wall of [[Yerushalayim|Yəřūshālayim]] is on the ground. Everyone comes to rebuild a piece of it. Among them, “[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], *son of [[ʿAzbuq|ʿAzbūq]], **sař** of half of the district of Béth Tsūř*” (*Nehemiah* 3:16). He must not be taken for [[Neḥemyah-fils-de-Ḥakhalyah|the other NəḥèmYāh]], who directs the work.
 
 ## Where it is found
 
-On the hill of Khirbet et-Tubeiqa, about six kilometres north of [[Ḥevron|Ḥèvřōn]]. Walls have been found there, and a coin with the name of a governor called Yəḥizqiyyāh.
+On the hill of Khirbet et-Tubeiqa, about six kilometres north of [[Ḥevron|Ḥèvřōn]]. Walls have been found there, and a coin with the name of a governor called YəḥizqiYYāh.
 
 ## How we know this
 
@@ -37,3 +37,5 @@ On the hill of Khirbet et-Tubeiqa, about six kilometres north of [[Ḥevron|Ḥ�
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

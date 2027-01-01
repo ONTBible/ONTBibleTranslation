@@ -26,3 +26,5 @@ Only three names are left after his. Then the document moves on to those who hav
 ## Source
 
 6052 · עָנָן
+
+Nature : personne

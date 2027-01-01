@@ -22,7 +22,7 @@
 
 另有两个人也叫这个名字。
 
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（比格娃伊），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（比格娃伊），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Bigway-revenu-avec-Zerubbavel|Bigway（比格娃伊），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
@@ -36,3 +36,5 @@
 — · בִּגְוַי
 
 叫这个名字的不止一个人；编号 902 是他们共用的。
+
+Nature : personne

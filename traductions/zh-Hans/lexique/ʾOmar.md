@@ -39,3 +39,5 @@
 ## Source
 
 201 · אוֹמָר
+
+Nature : personne

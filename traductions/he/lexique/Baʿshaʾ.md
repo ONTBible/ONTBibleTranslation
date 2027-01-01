@@ -57,3 +57,5 @@
 ## Source
 
 1201 · בַּעְשָׁא
+
+Nature : personne

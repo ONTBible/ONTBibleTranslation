@@ -24,9 +24,9 @@ Weiter hinten hält die *Genesis* bei ihnen an. Kapitel 36 gibt ihnen einen Vorf
 
 ## Die, die vorher da waren
 
-Dann werden sie ersetzt. *Deuteronomium* 2:12 sagt es ohne Umschweife: Die Söhne von [[ʿEsaw|ʿÉsāw]] „*nahmen ihnen den Besitz, ließen sie vor sich verschwinden und wohnten an ihrer Stelle*“. Und es fügt hinzu: „*wie [[Yisraʾel|Yisřāʾél]] es mit dem Land seines Besitzes getan hat*“.
+Dann werden sie ersetzt. *Deuteronomium* 2:12 sagt es ohne Umschweife: Die Söhne von [[ʿEsaw|ʿÉsāw]] „*nahmen ihnen den Besitz, ließen sie vor sich verschwinden und wohnten an ihrer Stelle*“. Und es fügt hinzu: „*wie [[Yisraʾel|YisřāʾÉl]] es mit dem Land seines Besitzes getan hat*“.
 
-Der Vergleich steht im Vers. ==[[Yisraʾel|Yisřāʾél]] erzählt seine eigene Ansiedlung mit den Wörtern, die es für seine Nachbarn verwendet==, und es vergisst nicht, dass vorher jemand da war.
+Der Vergleich steht im Vers. ==[[Yisraʾel|YisřāʾÉl]] erzählt seine eigene Ansiedlung mit den Wörtern, die es für seine Nachbarn verwendet==, und es vergisst nicht, dass vorher jemand da war.
 
 ## Siehe auch
 
@@ -52,3 +52,5 @@ Auch ein Mann trägt ihn.
 ## Source
 
 2752 · חֹרִי
+
+Nature : peuple

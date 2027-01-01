@@ -16,7 +16,7 @@ Five days later, the accusers arrive. Their lawyer begins with compliments. Fēl
 
 ## “For now, go away”
 
-Fēlix comes back with [[Drousilla]], his **ʾishshāh**, who is Yəhūdīth, of the people of [[Yisraʾel|Yisřāʾél]]. He sends for [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of **tsədāqāh**, upright conduct, of self-control and of the judgment to come. ==The judge becomes afraid in front of his prisoner.== He stops him: “*For now, go away*” (*Acts of the Apostles* 24:25).
+Fēlix comes back with [[Drousilla]], his **ʾishshāh**, who is Yəhūdīth, of the people of [[Yisraʾel|YisřāʾÉl]]. He sends for [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of **tsədāqāh**, upright conduct, of self-control and of the judgment to come. ==The judge becomes afraid in front of his prisoner.== He stops him: “*For now, go away*” (*Acts of the Apostles* 24:25).
 
 Yet he often calls him back. The text gives the reason: he hopes that [[Shaʾul-de-Tarsos|Shāʾūl]] will give him money (*Acts of the Apostles* 24:26).
 
@@ -38,3 +38,5 @@ Two years go by. Another governor, [[Festos|Fēstos]], takes his place. Fēlix l
 G5344 · Φῆλιξ
 
 This name comes to us only from the Greek of the New Testament: Φῆλιξ.
+
+Nature : personne

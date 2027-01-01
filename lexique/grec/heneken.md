@@ -15,7 +15,7 @@
 
 La raison peut être quelqu'un. On perd sa **nèfèsh** « heneken *moi et la bonne nouvelle* » (*Marc* 8:35). On quitte maisons, frères ou champs « heneken *mon nom* » (*Matthieu* 19:29).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, l'emploie en montrant ce qu'il porte : « heneken *l'espérance* d'[[Yisraʾel|Yisřāʾél]], *j'ai cette chaîne autour de moi* » (*Actes* 28:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, l'emploie en montrant ce qu'il porte : « heneken *l'espérance* d'[[Yisraʾel|YisřāʾÉl]], *j'ai cette chaîne autour de moi* » (*Actes* 28:20).
 
 ### Derrière ou devant
 

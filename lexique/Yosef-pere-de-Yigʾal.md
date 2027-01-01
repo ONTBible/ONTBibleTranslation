@@ -25,12 +25,12 @@ Son fils : [[Yigʾal-fils-de-Yosef|Yigʾāl]].
 Neuf autres personnes le portent.
 
 - [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la famille de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la seconde famille de Bānī]]
 - [[Yosef-appele-Barsabbas|Yōséf, appelé Barsabbas]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, fils d'ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, fils de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, fils de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, fils de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, fils de Yaʿăqov]]
 - [[Yosef-epoux-de-Miryam|Yōséf, époux de Miřyām]]
 
@@ -45,3 +45,5 @@ Neuf autres personnes le portent.
 — · יוֹסֵף
 
 Plusieurs personnes portent ce nom ; le numéro 3130 est le leur à toutes.
+
+Nature : personne

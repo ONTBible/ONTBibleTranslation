@@ -48,7 +48,7 @@ Un tribunal que condena a todos juntos ya no juzga. ==Hace falta que alguien dis
 
 De alguien que se está metiendo en problemas decimos que *anda en malos pasos*. No decimos lo que es: decimos por dónde va. La palabra hebrea también admite esa imagen.
 
-**YHWH** se lo dice a [[Yeḥezqeʾl|Yəḥèzqéʾl]]: «*No me complazco en la muerte del **řāshāʿ**, sino en que el **řāshāʿ** vuelva de su camino, y viva*» (*Ezequiel* 33:11).
+**YHWH** se lo dice a [[Yeḥezqeʾl|YəḥèzqÉʾl]]: «*No me complazco en la muerte del **řāshāʿ**, sino en que el **řāshāʿ** vuelva de su camino, y viva*» (*Ezequiel* 33:11).
 
 La ONT se queda con ese camino. ==El **řāshāʿ** es un hombre que camina torcido, y que puede dar media vuelta.==
 
@@ -62,10 +62,6 @@ La ONT se queda con ese camino. ==El **řāshāʿ** es un hombre que camina torc
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada רָשָׁע: la mayoría de las veces, el que es culpable de un crimen y merece una pena; lo contrario de צַדִּיק; y también el malvado, el enemigo de Dios.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada רשׁע: malvado; culpable.
 - [La Biblia Reina-Valera de 1909](https://api.getbible.net/v2/valera.json), leída en *Éxodo* 2:13 y *Génesis* 18:23.
-
-## Formes
-
-řəshāʿīm · reshaʿim
 
 ## Source
 

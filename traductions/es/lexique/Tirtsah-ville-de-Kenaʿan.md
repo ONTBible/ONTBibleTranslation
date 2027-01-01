@@ -14,7 +14,7 @@
 
 ## La ciudad de los reyes
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] vence primero al rey de esta ciudad (*Josué* 12:24). Mucho más tarde, el reino de [[Yisraʾel|Yisřāʾél]] se separa de [[Yehudah|Yəhūdāh]]. Su primer **mèlèkh**, su rey, es [[Yarovʿam|Yāřovʿām]]. Uno de sus hijos está enfermo. La **ʾishshāh** de [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|su mujer]], va a consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] para saber si vivirá. Regresa a Tiřtsāh. En el momento en que cruza el umbral de la casa, el niño muere (*1 Reyes* 14:17).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] vence primero al rey de esta ciudad (*Josué* 12:24). Mucho más tarde, el reino de [[Yisraʾel|YisřāʾÉl]] se separa de [[Yehudah|Yəhūdāh]]. Su primer **mèlèkh**, su rey, es [[Yarovʿam|Yāřovʿām]]. Uno de sus hijos está enfermo. La **ʾishshāh** de [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|su mujer]], va a consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] para saber si vivirá. Regresa a Tiřtsāh. En el momento en que cruza el umbral de la casa, el niño muere (*1 Reyes* 14:17).
 
 [[Baʿshaʾ|Baʿshāʾ]] reina allí veinticuatro años y allí lo entierran (*1 Reyes* 15:33; 16:6). Su hijo [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] bebe hasta emborracharse en casa de [[ʾArtsaʾ|ʾAřtsāʾ]], el administrador del palacio. [[Zimri-melekh-pendant-sept-jours|Zimřī]], que manda la mitad de los carros, entra y lo mata (*1 Reyes* 16:9-10).
 
@@ -52,3 +52,5 @@ La mujer del mismo nombre: [[Tirtsah|Tiřtsāh]], hija de [[Tselofḥad|Tsəlof�
 ## Source
 
 8656 · תִּרְצָה
+
+Nature : lieu

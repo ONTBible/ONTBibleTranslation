@@ -1,4 +1,4 @@
-# Ḥănanyāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人
+# ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人
 
 ## 発音
 
@@ -10,31 +10,31 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥănanyāh* / חֲנַנְיָה)（ʿハ˘ナンヤー）は「**YHWH**は好意を示した」という意味です。
+(*ḤănanYāh* / חֲנַנְיָה)（ʿハ˘ナンヤー）は「**YHWH**は好意を示した」という意味です。
 
 ## 多くの人が持つ名
 
-聖書には、Ḥănanyāh（ʿハ˘ナンヤー）が大勢います。[[Ḥananyah-fils-de-ʿAzzur|一人]]は、[[Yirmeyahu|Yiřməyāh]]（イィㇽメ˘ヤー）が首にかけていた木のくびきを砕きます（*エレミヤ書* 28:10）。[[Ḥananyah-sar-de-la-forteresse|もう一人]]は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のとりでを指揮します（*ネヘミヤ記* 7:2）。この人が残したのは、名だけです。[[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]]（ベーヴァィ）の一族の人で、四人の男の二番目、[[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]]（イェ˘ホーʿハーナーン）の次に挙げられます。ほかの民の女を妻にしていました（*エズラ記* 10:28）。
+聖書には、ḤănanYāh（ʿハ˘ナンヤー）が大勢います。[[Ḥananyah-fils-de-ʿAzzur|一人]]は、[[Yirmeyahu|YiřməYāh]]（イィㇽメ˘ヤー）が首にかけていた木のくびきを砕きます（*エレミヤ書* 28:10）。[[Ḥananyah-sar-de-la-forteresse|もう一人]]は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）のとりでを指揮します（*ネヘミヤ記* 7:2）。この人が残したのは、名だけです。[[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]]（ベーヴァィ）の一族の人で、四人の男の二番目、[[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]]（イェ˘ホーʿハーナーン）の次に挙げられます。ほかの民の女を妻にしていました（*エズラ記* 10:28）。
 
 ## 同じ名の人
 
 ほかに15人がこの名を持っています。
 
 - [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřməyāh（イィㇽメ˘ヤー）の一族の人]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（ʿハ˘ナンヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Shèlèmyāh（シェレ゚ㇺヤー）の息子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh（ʿハ˘ナンヤー）、香料師]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh（ʿハ˘ナンヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh（ʿハ˘ナンヤー）、ShèlèmYāh（シェレ゚ㇺヤー）の息子]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh（ʿハ˘ナンヤー）、香料師]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
 
 ## どうして分かるのか
 
@@ -47,3 +47,5 @@
 — · חֲנַנְיָה
 
 この名を持つ人は何人もいます。2608番は、その全員に共通の番号です。
+
+Nature : personne

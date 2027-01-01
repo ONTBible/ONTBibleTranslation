@@ -20,13 +20,13 @@ In Athen war das Wort der Name eines bestimmten Amtes. Neun *arkhontes* wurden j
 
 In der Septuaginta entspricht dieses Wort 514-mal einem hebräischen Wort, und es deckt vor allem drei ab: **sař** 231-mal, *řoʾsh* 93-mal, *nāsīʾ* 90-mal. Der **sař** ist ==der, den man über andere gesetzt hat==, ein Amt. Der *řoʾsh* ist ==der Kopf==, der Platz ganz oben in einem Haus oder einer Sippe. Der *nāsīʾ* (נָשִׂיא) kommt von *nāsāʾ*, tragen, heben: ==der, den man emporgehoben hat==.
 
-Die Zählung in der Wüste stellt diese Bezeichnungen nebeneinander. „*Die* nəsiʾīm *von* [[Yisraʾel|Yisřāʾél]] *traten heran, die Köpfe ihrer Vaterhäuser — sie sind die* nəsiʾīm *der Stämme*“ (*nəsīʾé Yisřāʾél řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Numeri* 7:2. Das Hebräische sagt, auf welche Weise jeder oben steht. Das Griechische schreibt an allen drei Stellen *arkhontes*, und der Unterschied verschwindet.
+Die Zählung in der Wüste stellt diese Bezeichnungen nebeneinander. „*Die* nəsiʾīm *von* [[Yisraʾel|YisřāʾÉl]] *traten heran, die Köpfe ihrer Vaterhäuser — sie sind die* nəsiʾīm *der Stämme*“ (*nəsīʾé YisřāʾÉl řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Numeri* 7:2. Das Hebräische sagt, auf welche Weise jeder oben steht. Das Griechische schreibt an allen drei Stellen *arkhontes*, und der Unterschied verschwindet.
 
-### Die sāřīm von Dāniyyéʾl
+### Die sāřīm von DāniyyÉʾl
 
-In Kapitel 10 von [[Daniyyeʾl|Dāniyyéʾl]] bezeichnet das Wort **sař** Mächte. „*Der* **sař** *der* **malkhūth** *von* [[Paras|Pāřas]] *stand mir einundzwanzig Tage lang gegenüber, und siehe,* [[Mikhaʾel|Mīkhāʾél]], *einer der ersten* **sāřīm**, *kam mir zu Hilfe*“ (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. Und in Vers 21: *Mīkhāʾél sařkhèm*, „[[Mikhaʾel|Mīkhāʾél]], euer **sař**“.
+In Kapitel 10 von [[Daniyyeʾl|DāniyyÉʾl]] bezeichnet das Wort **sař** Mächte. „*Der* **sař** *der* **malkhūth** *von* [[Paras|Pāřas]] *stand mir einundzwanzig Tage lang gegenüber, und siehe,* [[Mikhaʾel|MīkhāʾÉl]], *einer der ersten* **sāřīm**, *kam mir zu Hilfe*“ (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. Und in Vers 21: *MīkhāʾÉl sařkhèm*, „[[Mikhaʾel|MīkhāʾÉl]], euer **sař**“.
 
-Das Hebräische verwendet ein einziges Wort für den Gegner und für [[Mikhaʾel|Mīkhāʾél]]. Die älteste griechische Fassung des Buches teilt es auf: *stratēgos*, der Feldherr, für den **sař** von [[Paras|Pāřas]], *arkhontes* für die ersten **sāřīm** und *angelos*, der Bote, in Vers 21. Die andere griechische Fassung, die Theodotion zugeschrieben wird, schreibt von Anfang bis Ende *arkhōn*.
+Das Hebräische verwendet ein einziges Wort für den Gegner und für [[Mikhaʾel|MīkhāʾÉl]]. Die älteste griechische Fassung des Buches teilt es auf: *stratēgos*, der Feldherr, für den **sař** von [[Paras|Pāřas]], *arkhontes* für die ersten **sāřīm** und *angelos*, der Bote, in Vers 21. Die andere griechische Fassung, die Theodotion zugeschrieben wird, schreibt von Anfang bis Ende *arkhōn*.
 
 ### Vom Dorf zum kosmos
 

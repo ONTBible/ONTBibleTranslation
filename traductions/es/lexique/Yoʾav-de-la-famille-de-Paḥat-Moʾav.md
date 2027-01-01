@@ -25,8 +25,8 @@ Su hermano: [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]].
 
 Otras tres personas lo llevan.
 
-- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, antepasado de ʿOvadyāh]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, hijo de Səřāyāh]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv, antepasado de ʿOvadYāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, hijo de SəřāYāh]]
 - [[Yoʾav|Yōʾāv, hijo de Tsəřūyāh]]
 
 ## Cómo lo sabemos
@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · יוֹאָב
 
 Varias personas llevan este nombre; el número 3097 es el de todas ellas.
+
+Nature : personne

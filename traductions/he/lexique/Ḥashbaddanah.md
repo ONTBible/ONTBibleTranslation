@@ -28,3 +28,5 @@
 ## Source
 
 2806 · חַשְׁבַּדָּנָה
+
+Nature : personne

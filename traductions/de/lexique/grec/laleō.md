@@ -26,7 +26,7 @@ Eine hebräische Formel setzt zwei Verben des Sprechens hintereinander: „**YHW
 
 ### Gesandt, um zu sprechen
 
-„*Ich bin* [[Gavriʾel|Gavřīʾél]], *der vor* **ʾĔlohīm** *steht, und ich wurde gesandt, um zu dir zu* lalēsai“ (*Lukas* 1:19). In der *Apostelgeschichte* werden alle mit **Řūaḥ** **qādōsh** erfüllt und fangen an, „*in anderen Sprachen zu* lalein, *so wie die* **Řūaḥ** *es ihnen auszusprechen gab*“ (*Apostelgeschichte* 2:4).
+„*Ich bin* [[Gavriʾel|GavřīʾÉl]], *der vor* **ʾĔlohīm** *steht, und ich wurde gesandt, um zu dir zu* lalēsai“ (*Lukas* 1:19). In der *Apostelgeschichte* werden alle mit **Řūaḥ** **qādōsh** erfüllt und fangen an, „*in anderen Sprachen zu* lalein, *so wie die* **Řūaḥ** *es ihnen auszusprechen gab*“ (*Apostelgeschichte* 2:4).
 
 ## Woher wir das wissen
 

@@ -16,13 +16,13 @@
 
 Der König von [[Bavel|Bāvèl]] hat etwas geträumt, und kein Gelehrter konnte ihm sagen, was. Er verurteilt sie alle. ʾAřyōkh, der Befehlshaber seiner Wachen, geht hinaus, um den Befehl auszuführen (*Daniel* 2:14).
 
-[[Daniyyeʾl|Dāniyyéʾl]] steht auf der Liste. Er redet vorsichtig mit ihm und fragt, warum die Entscheidung so hart ist. ʾAřyōkh könnte zuschlagen, ohne ein Wort zu sagen. Er erklärt ihm die Sache (*Daniel* 2:15). So gewinnt [[Daniyyeʾl|Dāniyyéʾl]] Zeit.
+[[Daniyyeʾl|DāniyyÉʾl]] steht auf der Liste. Er redet vorsichtig mit ihm und fragt, warum die Entscheidung so hart ist. ʾAřyōkh könnte zuschlagen, ohne ein Wort zu sagen. Er erklärt ihm die Sache (*Daniel* 2:15). So gewinnt [[Daniyyeʾl|DāniyyÉʾl]] Zeit.
 
 ## „Ich habe einen Mann gefunden“
 
-In der Nacht bekommt [[Daniyyeʾl|Dāniyyéʾl]] die Antwort. Er geht wieder zu ʾAřyōkh: Töte die Gelehrten nicht, bring mich zum König hinein, ich werde ihm sagen, was sein Traum bedeutet (*Daniel* 2:24).
+In der Nacht bekommt [[Daniyyeʾl|DāniyyÉʾl]] die Antwort. Er geht wieder zu ʾAřyōkh: Töte die Gelehrten nicht, bring mich zum König hinein, ich werde ihm sagen, was sein Traum bedeutet (*Daniel* 2:24).
 
-ʾAřyōkh führt ihn in aller Eile hin. Er meldet dem König: „*Ich habe einen Mann gefunden unter den Verbannten aus [[Yehudah|Yəhūdāh]]*“ (*Daniel* 2:25). Er hatte ihn nicht gesucht: [[Daniyyeʾl|Dāniyyéʾl]] war zu ihm gekommen. Danach spricht das Buch nicht mehr von ʾAřyōkh.
+ʾAřyōkh führt ihn in aller Eile hin. Er meldet dem König: „*Ich habe einen Mann gefunden unter den Verbannten aus [[Yehudah|Yəhūdāh]]*“ (*Daniel* 2:25). Er hatte ihn nicht gesucht: [[Daniyyeʾl|DāniyyÉʾl]] war zu ihm gekommen. Danach spricht das Buch nicht mehr von ʾAřyōkh.
 
 ## Derselbe Name
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אַרְיוֹךְ
 
 Mehrere Personen tragen diesen Namen; die Nummer 746 gehört ihnen allen.
+
+Nature : personne

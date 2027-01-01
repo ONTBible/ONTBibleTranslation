@@ -40,3 +40,5 @@
 ## Source
 
 G978 · Βιθυνία
+
+Nature : lieu

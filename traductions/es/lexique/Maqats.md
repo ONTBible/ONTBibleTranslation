@@ -30,3 +30,5 @@ Su administrador: [[Ben-Deqer|bèn Dèqèř]]. Su **mèlèkh**: [[Shelomoh|Shəl
 ## Source
 
 4739 · מָקַץ
+
+Nature : lieu

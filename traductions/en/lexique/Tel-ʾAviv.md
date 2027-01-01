@@ -15,7 +15,7 @@
 
 It is a village of exiles. People from [[Yehudah|Yəhūdāh]], deported to [[Bavel|Bāvèl]], live there, beside the [[Kevar|Kəvāř]].
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] has just seen the **shāmayim** open. He is sent to speak to his own people. He reaches them, and he does not open his mouth: “*I sat there seven days, stunned, in the midst of them*” (*Ezekiel* 3:15). ==Before he speaks to them, he stays sitting where they sit.==
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] has just seen the **shāmayim** open. He is sent to speak to his own people. He reaches them, and he does not open his mouth: “*I sat there seven days, stunned, in the midst of them*” (*Ezekiel* 3:15). ==Before he speaks to them, he stays sitting where they sit.==
 
 ## The city of today
 
@@ -23,7 +23,7 @@ The large city by the sea, next to [[Yafo|Yāfō]], has had this name since 1910
 
 ## See also
 
-The one who sits down there: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. The water that flows by: the [[Kevar|Kəvāř]]. The land: [[Bavel|Bāvèl]].
+The one who sits down there: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. The water that flows by: the [[Kevar|Kəvāř]]. The land: [[Bavel|Bāvèl]].
 
 ## How we know this
 
@@ -35,3 +35,5 @@ The one who sits down there: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. The water that fl
 ## Source
 
 8512 · תֵּל אָבִיב
+
+Nature : lieu

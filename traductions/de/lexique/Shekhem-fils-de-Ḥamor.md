@@ -53,3 +53,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁכֶם
 
 Die Nummer 7927 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

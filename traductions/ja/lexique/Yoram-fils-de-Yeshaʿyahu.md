@@ -1,4 +1,4 @@
-# Yořām（ヨラーㇺ）、Yəshaʿyāhū（イェ˘シャʿァヤーフー）の息子
+# Yořām（ヨラーㇺ）、YəshaʿYāhū（イェ˘シャʿァヤーフー）の息子
 
 ## 発音
 
@@ -13,11 +13,11 @@
 
 ## Moshèh（モシェ）の子孫
 
-[[Mosheh|Moshèh]]（モシェ）には二人の息子がいました。二番目の[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）から、五つの名の続く線が出ます。[[Reḥavyah|Řəḥavyāhū]]（レ˘ʿハヴヤーフー）、Yəshaʿyāhū（イェ˘シャʿァヤーフー）、Yořām（ヨラーㇺ）、[[Zikhri-fils-de-Yoram|Zikhřī]]（ズィッㇶリー）、[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）です（*歴代誌上* 26:25）。Yořām（ヨラーㇺ）はその真ん中です。父のYəshaʿyāhū（イェ˘シャʿァヤーフー）は、別の章が[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]（イィッシッヤー）と呼ぶ人かもしれません（*歴代誌上* 24:21）。書がこの線をさかのぼるのは、最後の人、Yořām（ヨラーㇺ）の孫[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）を紹介するためです。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に**YHWH**の宝を守るのは、この人です。
+[[Mosheh|Moshèh]]（モシェ）には二人の息子がいました。二番目の[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）から、五つの名の続く線が出ます。[[Reḥavyah|ŘəḥavYāhū]]（レ˘ʿハヴヤーフー）、YəshaʿYāhū（イェ˘シャʿァヤーフー）、Yořām（ヨラーㇺ）、[[Zikhri-fils-de-Yoram|Zikhřī]]（ズィッㇶリー）、[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）です（*歴代誌上* 26:25）。Yořām（ヨラーㇺ）はその真ん中です。父のYəshaʿyāhū（イェ˘シャʿァヤーフー）は、別の章が[[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]]（イィッシッヤー）と呼ぶ人かもしれません（*歴代誌上* 24:21）。書がこの線をさかのぼるのは、最後の人、Yořām（ヨラーㇺ）の孫[[Shelomot-fils-de-Zikhri|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）を紹介するためです。[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に**YHWH**の宝を守るのは、この人です。
 
 ## あわせて読む
 
-家：父かもしれない[[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]]（イィッシッヤー）。
+家：父かもしれない[[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]]（イィッシッヤー）。
 
 息子：[[Zikhri-fils-de-Yoram|Zikhřī]]（ズィッㇶリー）。
 
@@ -38,3 +38,5 @@
 — · יֹרָם
 
 この名を持つ人は何人もいます。3141番は、その全員に共通の番号です。
+
+Nature : personne

@@ -43,7 +43,7 @@ The King James Version has “obtain children”. The New International Version 
 
 A house can be made of people. English knows it when it says “the House of Windsor”. Hebrew perhaps hears it in the sounds as well: *bānāh*, to build; *bén*, the son; *bath*, the daughter; *bayith*, the house. Scholars are not sure that these words are related. The people of [[Beit-Leḥem|Béth Lèḥèm]], for their part, played with them. At the gate of the city, they bless the woman who is arriving:
 
-> “*May **YHWH** grant the woman who is coming into your house to be like [[Raḥel|Řāḥél]] and like [[Leʾah|Léʾāh]], who between the two of them built the house of [[Yisraʾel|Yisřāʾél]].*”
+> “*May **YHWH** grant the woman who is coming into your house to be like [[Raḥel|Řāḥél]] and like [[Leʾah|Léʾāh]], who between the two of them built the house of [[Yisraʾel|YisřāʾÉl]].*”
 
 This is *Ruth* 4:11. ==Two women, two rival sisters. And people say of them what they say of great builders.==
 

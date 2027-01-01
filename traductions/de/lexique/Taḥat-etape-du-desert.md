@@ -13,7 +13,7 @@
 
 ## Eine Nacht oder mehr
 
-[[Yisraʾel|Yisřāʾél]] zieht durch die Wüste, von [[Mitsrayim|Mitsřayim]] bis in die Ebenen von [[Moʾav|Mōʾāv]]. Das Buch *Numeri* bewahrt die Liste der Lagerplätze. Jeder passt in eine Zeile: „*Sie brachen auf von* [[Maqhelot|Maqhéloth]] *und lagerten in* Taḥath. *Sie brachen auf von* Taḥath *und lagerten in* [[Teraḥ-etape-du-desert|Tāřaḥ]]“ (*Numeri* 33:26-27).
+[[Yisraʾel|YisřāʾÉl]] zieht durch die Wüste, von [[Mitsrayim|Mitsřayim]] bis in die Ebenen von [[Moʾav|Mōʾāv]]. Das Buch *Numeri* bewahrt die Liste der Lagerplätze. Jeder passt in eine Zeile: „*Sie brachen auf von* [[Maqhelot|Maqhéloth]] *und lagerten in* Taḥath. *Sie brachen auf von* Taḥath *und lagerten in* [[Teraḥ-etape-du-desert|Tāřaḥ]]“ (*Numeri* 33:26-27).
 
 ==Mehr weiß man nicht==: weder wie lange man dort blieb, noch was dort geschah, noch wo es war.
 
@@ -29,3 +29,5 @@ Auch Männer tragen diesen Namen: [[Taḥat-fils-d-ʾAssir|ein Sohn von ʾAssī�
 — · תַּחַת
 
 Die Nummer 8480 gilt auch für die Männer, die diesen Namen tragen.
+
+Nature : lieu

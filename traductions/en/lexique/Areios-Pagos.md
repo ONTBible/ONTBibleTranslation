@@ -49,3 +49,5 @@ The city: [[Athenai|Athēnai]]. Those who join him: [[Dionusios]] and [[Damaris]
 G697 · Ἄρειος Πάγος
 
 G698 · Ἀρεοπαγίτης
+
+Nature : lieu

@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · לִבְנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 3845 gehört ihnen allen.
+
+Nature : personne

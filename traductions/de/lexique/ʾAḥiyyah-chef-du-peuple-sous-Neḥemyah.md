@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʾĂḥiYYāh, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) bedeutet „Bruder von Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) bedeutet „Bruder von Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Das einzige „und“ der Liste
 
-Vierundvierzig Oberhäupter des Volkes folgen aufeinander, ohne ein Wort zwischen ihren Namen. ==Ein einziges Mal schreibt das Hebräische „und“: „*und ʾĂḥiyyāh*“== (*Nehemia* 10:27 (10:26)). Er ist der neununddreißigste, vor [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]].
+Vierundvierzig Oberhäupter des Volkes folgen aufeinander, ohne ein Wort zwischen ihren Namen. ==Ein einziges Mal schreibt das Hebräische „und“: „*und ʾĂḥiYYāh*“== (*Nehemia* 10:27 (10:26)). Er ist der neununddreißigste, vor [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]].
 
 Der Text erklärt dieses kleine Wort nicht. Vielleicht eröffnete es eine letzte Gruppe. Vielleicht hat ein Abschreiber es hinzugefügt, ohne daran zu denken. Über den Mann selbst sagt die Bibel nichts weiter.
 
@@ -23,14 +23,14 @@ Der Text erklärt dieses kleine Wort nicht. Vielleicht eröffnete es eine letzte
 
 Acht weitere Personen tragen ihn.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh von Shiloh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, Sohn von ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, Sohn von ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, Sohn von Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, Hüter der Schätze]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, der Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, Vater von Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, Schreiber von Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh von Shiloh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, Sohn von ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, Sohn von ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, Sohn von YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, Hüter der Schätze]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, der Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, Vater von Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, Schreiber von Shəlomoh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Acht weitere Personen tragen ihn.
 — · אֲחִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 281 gehört ihnen allen.
+
+Nature : personne

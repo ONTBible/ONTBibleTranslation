@@ -15,13 +15,13 @@
 
 ## Der erste von sechs Brüdern
 
-Die letzte Familie in diesem Teil der Liste ist die von [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]. Sie zählt sechs Söhne, und Shamshəřay eröffnet die Reihe (*1. Chronik* 8:26). Der nächste heißt [[Sheḥaryah|Shəḥařyāh]], ein Name, der an die Morgenröte denken lässt. Die beiden Jungen haben also vielleicht Namen des Lichts bekommen, aber das bleibt eine Vermutung.
+Die letzte Familie in diesem Teil der Liste ist die von [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]]. Sie zählt sechs Söhne, und Shamshəřay eröffnet die Reihe (*1. Chronik* 8:26). Der nächste heißt [[Sheḥaryah|ShəḥařYāh]], ein Name, der an die Morgenröte denken lässt. Die beiden Jungen haben also vielleicht Namen des Lichts bekommen, aber das bleibt eine Vermutung.
 
 ## Siehe auch
 
 Das Haus: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], der Vater.
 
-Die Brüder: [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Die Brüder: [[Sheḥaryah|ShəḥařYāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] und [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂt
 ## Source
 
 8125 · שַׁמְשְׁרַי
+
+Nature : personne

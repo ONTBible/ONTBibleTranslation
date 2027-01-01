@@ -16,7 +16,7 @@
 
 La vuelta de [[Bāvèl]] ya ocurrió, los cimientos de la casa de **YHWH** se pusieron, y la obra se detuvo. Sigue detenida ==hasta el segundo año del reinado de Dāřəyāwèsh, rey de [[Paras|Pāřas]]== (*Esdras* 4:24).
 
-Sus años sirven entonces de calendario a los **nəvīʾīm** de la vuelta: «*el segundo año del rey Dāřəyāwèsh, el sexto mes, el primer día*», el **Dāvāř** de **YHWH** viene por medio de [[Ḥaggai|Ḥaggay]] (*Ageo* 1:1), y luego, en el octavo mes, por medio de [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacarías* 1:1). Veintitrés días después de la primera palabra, el trabajo se reanuda (*Ageo* 1:15). El rey no dice allí una palabra. ==Es una fecha== — y es bajo esa fecha cuando [[Zerubbavel|Zəřubbāvèl]] y [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] se levantan para construir (*Esdras* 5:1-2).
+Sus años sirven entonces de calendario a los **nəvīʾīm** de la vuelta: «*el segundo año del rey Dāřəyāwèsh, el sexto mes, el primer día*», el **Dāvāř** de **YHWH** viene por medio de [[Ḥaggai|Ḥaggay]] (*Ageo* 1:1), y luego, en el octavo mes, por medio de [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zacarías* 1:1). Veintitrés días después de la primera palabra, el trabajo se reanuda (*Ageo* 1:15). El rey no dice allí una palabra. ==Es una fecha== — y es bajo esa fecha cuando [[Zerubbavel|Zəřubbāvèl]] y [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] se levantan para construir (*Esdras* 5:1-2).
 
 ## El rollo encontrado
 
@@ -38,7 +38,7 @@ Los dos reyes de este nombre ponen, sin embargo, cada uno un escrito que nadie d
 
 El texto nombra además a un *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, que sirve para fechar un registro de jefes de familias y de **kohănīm** (*Nehemías* 12:22). El texto no dice si es este; el diccionario de Brown, Driver y Briggs ve en él a un rey más tardío, el último de este nombre.
 
-Su reino: [[Pāřas]], y [[Madai|Māday]], donde se encuentra el rollo. Aquel cuyo decreto encuentra y confirma: [[Kōřèsh]]. Aquellos cuya palabra fecha: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Los que construyen bajo él: [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
+Su reino: [[Pāřas]], y [[Madai|Māday]], donde se encuentra el rollo. Aquel cuyo decreto encuentra y confirma: [[Kōřèsh]]. Aquellos cuya palabra fecha: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Los que construyen bajo él: [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 
 ## El mismo nombre
 
@@ -59,3 +59,5 @@ Otras dos personas lo llevan.
 1867 + 1868 · דָּרְיָוֶשׁ
 
 1867 para el hebreo, 1868 para el arameo. Bajo uno como bajo el otro, es a él a quien el texto nombra más — siete veces de diez bajo 1867, nueve de quince bajo 1868.
+
+Nature : personne

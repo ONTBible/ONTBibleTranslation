@@ -20,7 +20,7 @@ In the New Testament, no *stratēgos* is a general.
 
 In [[Yerushalayim|Yəřūshālayim]], he is the commander of the Temple guard. He arrives with the **kohănīm** while [[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] are speaking to the people (*Acts of the Apostles* 4:1). Later he goes to get the **shəlīḥīm** with his men, without violence, because they are afraid that the people will throw stones at them (*Acts of the Apostles* 5:26).
 
-The Septuagint, the Greek translation of the Hebrew Bible, had taken this word seven times out of thirteen for (*sāgān* / סָגָן | *stratēgos* / στρατηγός), a man in command. In [[Yeḥezqeʾl|Yəḥèzqéʾl]], these are the commanders of the sons of [[ʾAssur|ʾAshshūř]], Assyria (*Ezekiel* 23:12).
+The Septuagint, the Greek translation of the Hebrew Bible, had taken this word seven times out of thirteen for (*sāgān* / סָגָן | *stratēgos* / στρατηγός), a man in command. In [[Yeḥezqeʾl|YəḥèzqÉʾl]], these are the commanders of the sons of [[ʾAssur|ʾAshshūř]], Assyria (*Ezekiel* 23:12).
 
 ### In [[Filippoi]]
 

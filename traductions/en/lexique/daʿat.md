@@ -19,7 +19,7 @@ So when Genesis 4:1 says that the **ʾĀdām** ==knew== [[Ḥawwah|Ḥawwāh]], 
 
 ## A knowledge that touches
 
-**daʿath** is not always so intimate. Someone can kill a man “*without* **daʿath**”, without having meant to, and the law then opens a city where he can flee (Deuteronomy 4:42). It is also ==a knowledge of the hands==, what English calls know-how. [[Betsalʾel|Bətsalʾél]] is filled with it to work the gold, the wood and the stone of the sanctuary (Exodus 31:3).
+**daʿath** is not always so intimate. Someone can kill a man “*without* **daʿath**”, without having meant to, and the law then opens a city where he can flee (Deuteronomy 4:42). It is also ==a knowledge of the hands==, what English calls know-how. [[Betsalʾel|BətsalʾÉl]] is filled with it to work the gold, the wood and the stone of the sanctuary (Exodus 31:3).
 
 But it always changes the one who has it. We can speak of knowledge as something stored in books, whether or not anyone opens them. The Hebrew word rarely means a piece of information that you keep. It means ==what you have met, felt, learned to do==.
 

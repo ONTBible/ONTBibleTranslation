@@ -49,3 +49,5 @@
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

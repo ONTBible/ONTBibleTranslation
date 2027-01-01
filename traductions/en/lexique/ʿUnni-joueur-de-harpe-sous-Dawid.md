@@ -14,7 +14,7 @@
 
 ## Fifth harp
 
-ʿUnnī is a man of [[Lewi|Léwī]]. He is chosen to play while the ark of **YHWH** is carried to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:18). He is given a harp. He is the fifth of the eight, between [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]] and [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Chronicles* 15:20). These two neighbors are then kept in the service of the ark. ʿUnnī is not (*1 Chronicles* 16:5). [[ʿUnni-en-face-des-chanteurs|Another ʿUnnī]], also a man of [[Lewi|Léwī]], lives after the return from [[Bavel|Bāvèl]] (*Nehemiah* 12:9).
+ʿUnnī is a man of [[Lewi|Léwī]]. He is chosen to play while the ark of **YHWH** is carried to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:18). He is given a harp. He is the fifth of the eight, between [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl]] and [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Chronicles* 15:20). These two neighbors are then kept in the service of the ark. ʿUnnī is not (*1 Chronicles* 16:5). [[ʿUnni-en-face-des-chanteurs|Another ʿUnnī]], also a man of [[Lewi|Léwī]], lives after the return from [[Bavel|Bāvèl]] (*Nehemiah* 12:9).
 
 ## The same name
 
@@ -34,3 +34,5 @@ One other person bears it.
 — · עֻנִּי
 
 Several people bear this name; the number 6042 belongs to all of them.
+
+Nature : personne

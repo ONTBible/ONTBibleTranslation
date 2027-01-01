@@ -32,3 +32,5 @@ Die Kinder: [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] und [[Yoʾash
 ## Source
 
 8094 · שְׁמָעָה
+
+Nature : personne

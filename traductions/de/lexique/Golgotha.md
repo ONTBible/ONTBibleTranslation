@@ -57,3 +57,5 @@ G1115 · Γολγοθᾶ
 Langue : araméen
 
 Die aramäische Form ist ohne ihre Vokale angegeben.
+
+Nature : lieu

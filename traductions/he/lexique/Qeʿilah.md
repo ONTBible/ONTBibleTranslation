@@ -48,3 +48,5 @@
 ## Source
 
 7084 · קְעִילָה
+
+Nature : lieu

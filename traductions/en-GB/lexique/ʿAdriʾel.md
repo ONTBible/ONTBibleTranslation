@@ -1,4 +1,4 @@
-# ʿAdřīʾél
+# ʿAdřīʾÉl
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*ʿAdřīʾél* / עַדְרִיאֵל). The end of the name is **ʾÉl**. The beginning resembles the word *ʿédèř*, “flock”: the name would mean “flock of **ʾÉl**”. It is not certain.
+(*ʿAdřīʾÉl* / עַדְרִיאֵל). The end of the name is **ʾÉl**. The beginning resembles the word *ʿédèř*, “flock”: the name would mean “flock of **ʾÉl**”. It is not certain.
 
 ## The husband of the promised daughter
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] had promised his eldest daughter, [[Merav|Méřav]], to [[Dawid|Dāwid]]. When the time comes to give her to him, he gives her to ʿAdřīʾél (*1 Samuel* 18:19). The text does not explain this change. It says only that the man is from [[ʾAvel-Meḥolah|Məḥolāh]].
+[[Shaʾul-fils-de-Qish|Shāʾūl]] had promised his eldest daughter, [[Merav|Méřav]], to [[Dawid|Dāwid]]. When the time comes to give her to him, he gives her to ʿAdřīʾÉl (*1 Samuel* 18:19). The text does not explain this change. It says only that the man is from [[ʾAvel-Meḥolah|Məḥolāh]].
 
-Much later, ʿAdřīʾél loses his five sons on the same day. [[Dawid|Dāwid]] hands them over to the people of [[Givʿon|Givʿōn]], who were demanding justice against the house of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 21:8). We do not know whether he was still alive.
+Much later, ʿAdřīʾÉl loses his five sons on the same day. [[Dawid|Dāwid]] hands them over to the people of [[Givʿon|Givʿōn]], who were demanding justice against the house of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 21:8). We do not know whether he was still alive.
 
 ## See also
 
@@ -33,3 +33,5 @@ House: [[Barzillay-pere-de-ʿAdriʾel|Bařzillay]], the father.
 ## Source
 
 5741 · עַדְרִיאֵל
+
+Nature : personne

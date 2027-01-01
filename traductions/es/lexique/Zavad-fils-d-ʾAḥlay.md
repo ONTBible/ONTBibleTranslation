@@ -13,7 +13,7 @@
 
 ## Después del último nombre
 
-La lista de los hombres fuertes de [[Dawid|Dāwid]] existe en dos copias. La de *2 Samuel* 23 se detiene en [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] el [[Ḥitti|Ḥittī]], el hombre al que [[Dawid|Dāwid]] hará matar para tomar a su mujer. La de *1 Crónicas* continúa, y el primer nombre añadido es «*Zāvād, hijo de [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*» (*1 Crónicas* 11:41).
+La lista de los hombres fuertes de [[Dawid|Dāwid]] existe en dos copias. La de *2 Samuel* 23 se detiene en [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] el [[Ḥitti|Ḥittī]], el hombre al que [[Dawid|Dāwid]] hará matar para tomar a su mujer. La de *1 Crónicas* continúa, y el primer nombre añadido es «*Zāvād, hijo de [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*» (*1 Crónicas* 11:41).
 
 Dieciséis hombres son nombrados así, desde Zāvād hasta el final del capítulo. Sin *1 Crónicas*, nunca habríamos leído sus nombres al lado del de [[Dawid|Dāwid]].
 
@@ -42,3 +42,5 @@ Otras cinco personas lo llevan.
 — · זָבָד
 
 Varias personas llevan este nombre; el número 2066 es el de todas ellas.
+
+Nature : personne

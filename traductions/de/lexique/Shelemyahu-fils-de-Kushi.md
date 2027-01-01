@@ -1,4 +1,4 @@
-# Shèlèmyāhū, Sohn von Kūshī
+# ShèlèmYāhū, Sohn von Kūshī
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) enthält *Yāhū*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Die genaue Bedeutung ist nicht sicher.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) enthält *Yāhū*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Die genaue Bedeutung ist nicht sicher.
 
 ## Zwischen Kūshī und Yəhūdī
 
-Shèlèmyāhū ist der Großvater von [[Yehudi|Yəhūdī]], einem Boten des Palastes zur Zeit des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] (*Jeremia* 36:14).
+ShèlèmYāhū ist der Großvater von [[Yehudi|Yəhūdī]], einem Boten des Palastes zur Zeit des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] (*Jeremia* 36:14).
 
 Sein Vater heißt „Mann aus [[Koush|Kūsh]]“, sein Enkel „Mann aus [[Yehudah|Yəhūdāh]]“. Manche Leser sehen darin die Geschichte einer Familie, die von weit her kam und nach und nach im Land heimisch wurde. Der Text selbst gibt nur die Namen.
 
@@ -23,14 +23,14 @@ Sein Vater heißt „Mann aus [[Koush|Kūsh]]“, sein Enkel „Mann aus [[Yehud
 
 Das Haus: [[Kushi-ancêtre-de-Yehudi|Kūshī]], der Vater.
 
-Der Sohn: [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]].
+Der Sohn: [[Netanyahu-pere-de-Yehudi|NəthanYāhū]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū aus der zweiten Familie von Bānī]]
-- [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū, Sohn von ʿAvdəʾél]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū aus der zweiten Familie von Bānī]]
+- [[Shelemyahu-fils-de-ʿAvdeʾel|ShèlèmYāhū, Sohn von ʿAvdəʾÉl]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · שֶׁלֶמְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8018 gehört ihnen allen.
+
+Nature : personne

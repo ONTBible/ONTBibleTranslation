@@ -1,4 +1,4 @@
-# Tōviyyāh, Vorfahr einer Familie von ungewisser Herkunft
+# TōviYYāh, Vorfahr einer Familie von ungewisser Herkunft
 
 ## Aussprache
 
@@ -10,18 +10,18 @@
 
 ## Der **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה) bedeutet „Yāh ist mein Gut“. Man hört darin das Wort **tōv**, gut. Yāh ist eine Kurzform von **YHWH**.
+(*TōviYYāh* / טוֹבִיָּה) bedeutet „Yāh ist mein Gut“. Man hört darin das Wort **tōv**, gut. Yāh ist eine Kurzform von **YHWH**.
 
-## Ein Name aus Yisřāʾél, eine Herkunft ohne Beweis
+## Ein Name aus YisřāʾÉl, eine Herkunft ohne Beweis
 
-Der Name von Tōviyyāh spricht von **YHWH**. Trotzdem können seine Nachkommen, aus [[Bavel|Bāvèl]] zurückgekehrt, nicht zeigen, dass ihre Familie aus [[Yisraʾel|Yisřāʾél]] ist (*Esra* 2:59-60; *Nehemia* 7:62). Ein anderer [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], der mit dem Volk von [[ʿAmmon|ʿAmmōn]] verbunden ist, wird sich später [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] widersetzen (*Nehemia* 2:10). Man hat sich gefragt, ob er aus dieser Familie kam. Der Text sagt es nicht.
+Der Name von TōviYYāh spricht von **YHWH**. Trotzdem können seine Nachkommen, aus [[Bavel|Bāvèl]] zurückgekehrt, nicht zeigen, dass ihre Familie aus [[Yisraʾel|YisřāʾÉl]] ist (*Esra* 2:59-60; *Nehemia* 7:62). Ein anderer [[Toviyyah-l-ʿAmmoni|TōviYYāh]], der mit dem Volk von [[ʿAmmon|ʿAmmōn]] verbunden ist, wird sich später [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] widersetzen (*Nehemia* 2:10). Man hat sich gefragt, ob er aus dieser Familie kam. Der Text sagt es nicht.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh, der ʿAmmonī]]
-- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh, mit Ḥèlday aus Bāvèl gekommen]]
+- [[Toviyyah-l-ʿAmmoni|TōviYYāh, der ʿAmmonī]]
+- [[Toviyyah-venu-de-Bavel-avec-Ḥelday|TōviYYāh, mit Ḥèlday aus Bāvèl gekommen]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Zwei weitere Personen tragen ihn.
 — · טוֹבִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2900 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bigway（ビㇰ゙ワィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
+# Bigway（ビㇰ゙ワィ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -12,9 +12,9 @@
 
 ## 十人目の長
 
-Bigway（ビㇰ゙ワィ）は、民の誓約に印を押します。名は[[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniyyāh]]（ア˘ドニッヤー）と[[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（ʿアーディーン）の間にあります（*ネヘミヤ記* 10:17 (10:16)）。
+Bigway（ビㇰ゙ワィ）は、民の誓約に印を押します。名は[[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniYYāh]]（ア˘ドニッヤー）と[[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]]（ʿアーディーン）の間にあります（*ネヘミヤ記* 10:17 (10:16)）。
 
-この名は、最初の帰還の一覧にすでに二度出てきます。[[Bigway-revenu-avec-Zerubbavel|一人のBigway（ビㇰ゙ワィ）]]は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに民を率いる人々の一人です（*エズラ記* 2:2）。[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（ビㇰ゙ワィ）という一族]]は2,056人を数えます（*エズラ記* 2:14）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代のこの長は、その一族の出かもしれません。
+この名は、最初の帰還の一覧にすでに二度出てきます。[[Bigway-revenu-avec-Zerubbavel|一人のBigway（ビㇰ゙ワィ）]]は、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに民を率いる人々の一人です（*エズラ記* 2:2）。[[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway（ビㇰ゙ワィ）という一族]]は2,056人を数えます（*エズラ記* 2:14）。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代のこの長は、その一族の出かもしれません。
 
 ## 同じ名の人
 
@@ -34,3 +34,5 @@ Bigway（ビㇰ゙ワィ）は、民の誓約に印を押します。名は[[ʾA
 — · בִּגְוַי
 
 この名を持つ人は何人もいます。902番は、その全員に共通の番号です。
+
+Nature : personne

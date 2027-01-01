@@ -21,7 +21,7 @@ Ein Preis: [[Kefaʾ|Kéfāʾ]] fragt [[Shappiraʾ|Shappīřāʾ]], ob das Feld �
 
 Eine Zeit: „tosoutō *Zeit bin ich bei euch, und du kennst mich nicht,* [[Filippos-l-un-des-Douze|Filippos]]?“ (*Johannes* 14:9). Genauso rechnet der ältere Sohn seinem Vater vor: „*Sieh,* tosauta *Jahre diene ich dir*“ (*Lukas* 15:29).
 
-Ein Vertrauen: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] staunt über einen Zenturio. „*Bei niemandem in* [[Yisraʾel|Yisřāʾél]] *habe ich* tosautēn *Vertrauen gefunden*“ (*Matthäus* 8:10).
+Ein Vertrauen: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] staunt über einen Zenturio. „*Bei niemandem in* [[Yisraʾel|YisřāʾÉl]] *habe ich* tosautēn *Vertrauen gefunden*“ (*Matthäus* 8:10).
 
 ### Umso mehr
 

@@ -13,7 +13,7 @@
 
 ## Ein schnell vergessener Bruder
 
-Yōnāthān und sein Bruder [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] kommen mit ihren Männern nach [[Mitspah|Mitspāh]]. Sie wollen wissen, was der neue Statthalter, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], von ihnen erwartet. Er bittet sie, zu bleiben und die Ernte einzubringen (*Jeremia* 40:8-10).
+Yōnāthān und sein Bruder [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] kommen mit ihren Männern nach [[Mitspah|Mitspāh]]. Sie wollen wissen, was der neue Statthalter, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], von ihnen erwartet. Er bittet sie, zu bleiben und die Ernte einzubringen (*Jeremia* 40:8-10).
 
 Danach ist nur noch von [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] die Rede. *2. Könige* 25:23, das dieselbe Liste gibt, kennt Yōnāthān nicht. Die beiden Namen sehen sich im Hebräischen sehr ähnlich, und der eine kann zweimal abgeschrieben oder einmal übersprungen worden sein.
 
@@ -28,9 +28,9 @@ Der Bruder: [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]].
 Sechs weitere Personen tragen ihn.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān aus der Familie von Mallūkh]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von Shəmaʿyāh]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von ShəmaʿYāh]]
 - [[Yonatan-fils-de-Yadaʿ|Yōnāthān, Sohn von Yādāʿ]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾél]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, der Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, Vater von ʿÈvèd]]
 
@@ -45,3 +45,5 @@ Sechs weitere Personen tragen ihn.
 — · יוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3129 gehört ihnen allen.
+
+Nature : personne

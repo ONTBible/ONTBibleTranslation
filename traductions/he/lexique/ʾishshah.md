@@ -57,7 +57,7 @@
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 

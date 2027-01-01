@@ -10,7 +10,7 @@ Der Wagenbauer biegt das Holz, um daraus den Rand eines Wagens zu machen. Der Le
 
 In der *Bəřīth Ḥădāshāh* werden nur Knie gebeugt, und immer als Huldigung. **ʾĔlohīm** hat sich siebentausend Männer bewahrt, „*die das Knie nicht vor* [[Baʿal]] gebeugt *haben*“ (*Römer* 11:4). [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Ich* beuge *meine Knie vor dem Vater*“ (*Epheser* 3:14).
 
-Zweimal greift er ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]] auf, „*vor mir wird jedes Knie sich* beugen“ (*Römer* 14:11). Das Hebräische hat dort das Verb *kāřaʿ*, „sich niederbeugen“ (*Jesaja* 45:23), dasselbe wie bei den siebentausend (*1. Könige* 19:18). Im Brief an die Philipper ist es der **shém** von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], vor dem sich jedes Knie beugt (*Philipper* 2:10).
+Zweimal greift er ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]] auf, „*vor mir wird jedes Knie sich* beugen“ (*Römer* 14:11). Das Hebräische hat dort das Verb *kāřaʿ*, „sich niederbeugen“ (*Jesaja* 45:23), dasselbe wie bei den siebentausend (*1. Könige* 19:18). Im Brief an die Philipper ist es der **shém** von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], vor dem sich jedes Knie beugt (*Philipper* 2:10).
 
 ## Woher wir das wissen
 

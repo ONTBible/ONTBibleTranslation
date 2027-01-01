@@ -39,7 +39,7 @@ Mucho después de la Biblia hebrea, los rabinos hicieron de la palabra un títul
 
 La Biblia nunca lo llama así. Hasta parece decir lo contrario: «*miren, **YHWH** sale de su* **māqōm**» (*Isaías* 26:21). El título es ==una lectura==, hecha por hombres que habían escuchado la palabra mucho tiempo.
 
-Pero se apoya en algo verdadero. Por boca de [[Yirmeyahu|Yiřməyāhū]], **YHWH** pregunta: «*¿soy yo un **ʾĔlohīm** de cerca, y no un **ʾĔlohīm** de lejos?*» (*Jeremías* 23:23). Y responde en el versículo siguiente: los **shāmayim** y la **ʾèřèts**, ==él los llena==.
+Pero se apoya en algo verdadero. Por boca de [[Yirmeyahu|YiřməYāhū]], **YHWH** pregunta: «*¿soy yo un **ʾĔlohīm** de cerca, y no un **ʾĔlohīm** de lejos?*» (*Jeremías* 23:23). Y responde en el versículo siguiente: los **shāmayim** y la **ʾèřèts**, ==él los llena==.
 
 ## La palabra griega
 

@@ -22,7 +22,7 @@
 
 ほかに2人がこの名を持っています。
 
-- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（ビㇰ゙ワィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway（ビㇰ゙ワィ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Bigway-revenu-avec-Zerubbavel|Bigway（ビㇰ゙ワィ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
@@ -36,3 +36,5 @@
 — · בִּגְוַי
 
 この名を持つ人は何人もいます。902番は、その全員に共通の番号です。
+
+Nature : personne

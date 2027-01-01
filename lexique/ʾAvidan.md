@@ -14,7 +14,7 @@
 
 ## À la tête de Binyāmin
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le plus jeune fils de [[Yisraʾel|Yisřāʾél]]. Sa tribu est l'une des moins nombreuses du camp : 35 400 hommes. ʾĂvīdān en est le chef (*Nombres* 1:11).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le plus jeune fils de [[Yisraʾel|YisřāʾÉl]]. Sa tribu est l'une des moins nombreuses du camp : 35 400 hommes. ʾĂvīdān en est le chef (*Nombres* 1:11).
 
 Il l'installe à l'occident, avec [[ʾEfrayim|ʾÈfřayim]] et [[Menashsheh|Mənashshèh]] (*Nombres* 2:22). Ces trois tribus sont de la même branche : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] et [[Yosef-fils-de-Yaʿaqov|Yōséf]], le père des deux autres, sont les deux fils de [[Raḥel|Řāḥél]].
 
@@ -38,3 +38,5 @@ Sa maison : [[Gidʿoni|Gidʿonī]] son père.
 ## Source
 
 27 · אֲבִידָן
+
+Nature : personne

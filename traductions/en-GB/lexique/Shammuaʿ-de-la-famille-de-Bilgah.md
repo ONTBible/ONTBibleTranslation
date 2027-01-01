@@ -37,3 +37,5 @@ Two other people bear it.
 — · שַׁמּוּעַ
 
 Several people bear this name; the number 8051 belongs to all of them.
+
+Nature : personne

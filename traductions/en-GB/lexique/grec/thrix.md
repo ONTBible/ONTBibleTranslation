@@ -19,7 +19,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, 19 of the 23 uses 
 
 One hair is next to nothing. The Greeks say “within a hair of it”, as we do. And yet you cannot even change its colour: “*you cannot make a single* trikha *white or black*” (*Matthew* 5:36). And those on our heads are all counted (*Matthew* 10:30).
 
-At sea, before the shipwreck, [[Shaʾul-de-Tarsos|Shāʾūl]] urges his companions to eat: “*not one* thrix *of the head of any of you will be lost*” (*Acts of the Apostles* 27:34). The turn of phrase is an old one. [[Shelomoh|Shəlomoh]] was already using it to promise his brother [[ʾAdoniyyah|ʾĂdoniyyāh]] his life, if he behaved well: not one of his hairs would fall to the ground (*1 Kings* 1:52).
+At sea, before the shipwreck, [[Shaʾul-de-Tarsos|Shāʾūl]] urges his companions to eat: “*not one* thrix *of the head of any of you will be lost*” (*Acts of the Apostles* 27:34). The turn of phrase is an old one. [[Shelomoh|Shəlomoh]] was already using it to promise his brother [[ʾAdoniyyah|ʾĂdoniYYāh]] his life, if he behaved well: not one of his hairs would fall to the ground (*1 Kings* 1:52).
 
 ### To wipe someone's feet
 

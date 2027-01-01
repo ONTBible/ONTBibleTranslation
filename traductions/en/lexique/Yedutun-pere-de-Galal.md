@@ -41,3 +41,5 @@ One other person bears it.
 — · יְדוּתוּן
 
 Several people bear this name; the number 3038 belongs to all of them.
+
+Nature : personne

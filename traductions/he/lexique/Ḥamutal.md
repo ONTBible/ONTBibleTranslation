@@ -40,3 +40,5 @@
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

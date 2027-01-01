@@ -21,7 +21,7 @@
 
 家人：父亲 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）。
 
-兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
+兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[Shashaq|Shāshāq]]（沙¯沙¯刻）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@
 — · אַחְיוֹ
 
 叫这个名字的不止一个人；编号 283 是他们共用的。
+
+Nature : personne

@@ -22,7 +22,7 @@
 
 [[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）の息子[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）の時代に、すべてが変わります。彼らは[[Pelishtim|Pəlishtīm]]（ペ˘リ゚ㇱティーㇺ）とともに[[Yehudah|Yəhūdāh]]（イェ˘フーダー）に攻め上り、王の家を空にします。いちばん下の息子だけを残して、王の妻たちと息子たちを連れ去ります（*歴代誌下* 21:16-17）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を建て直すとき、彼らの一人[[Geshem|Gèshèm]]（ゲシェㇺ）は、[[Sanvallat|Sanvallat]]（サンヴァッラ゚ㇳ）や[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]（トーヴィッヤー）といっしょに彼をあざ笑います（*ネヘミヤ記* 2:19）。城壁は高くなり、怒りも高まります（*ネヘミヤ記* 4:1 (4:7)）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を建て直すとき、彼らの一人[[Geshem|Gèshèm]]（ゲシェㇺ）は、[[Sanvallat|Sanvallat]]（サンヴァッラ゚ㇳ）や[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）といっしょに彼をあざ笑います（*ネヘミヤ記* 2:19）。城壁は高くなり、怒りも高まります（*ネヘミヤ記* 4:1 (4:7)）。
 
 ## ギリシア語で
 
@@ -47,3 +47,5 @@
 
 6163 · עַרְבִי
 G688 · Ἀραβία
+
+Nature : peuple

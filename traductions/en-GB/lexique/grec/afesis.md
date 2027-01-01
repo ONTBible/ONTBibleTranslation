@@ -16,7 +16,7 @@ The horses are stamping behind the barrier. It opens, and they are off: that is 
 
 The Septuagint, the Greek translation of the Hebrew Bible, used it mostly for (*yōvél* / יוֹבֵל), the jubilee: 20 uses out of 37. In that fiftieth year, everyone goes back to his land and his family (*Leviticus* 25:10). The rest points the same way: *dəřōř*, setting free, and *shəmittāh*, the cancelling of debts every seven years. ==The *afesis* of the Greek Bible has fields, debts and slaves in it.==
 
-In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads from the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*to proclaim* afesis *to the captives*” (*Luke* 4:18). The Hebrew of that passage does say *dəřōř* (*Isaiah* 61:1).
+In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads from the scroll of [[Yeshaʿyahu|YəshaʿYāhū]]: “*to proclaim* afesis *to the captives*” (*Luke* 4:18). The Hebrew of that passage does say *dəřōř* (*Isaiah* 61:1).
 
 ### The **ḥattāʾth** that is let go
 

@@ -27,3 +27,5 @@ La misma frase vuelve más adelante. [[Mordekhai|Mořdŏkhay]] hace escribir una
 ## Source
 
 1912 · הֹדּוּ
+
+Nature : lieu

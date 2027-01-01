@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · פַּלְטִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 6406 gehört ihnen allen.
+
+Nature : personne

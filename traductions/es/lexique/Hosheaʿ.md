@@ -21,9 +21,9 @@ La apertura recibe un autor. Y el texto, una vez más, lo llamará por el nombre
 
 ## Los que lo llevaron después de él
 
-==El último rey de [[Yisřāʾél]]== se llama así: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] hijo de ʾĔlāh, que toma el trono con un asesinato y bajo quien [[Shomron|Shoməřōn]] cae ante [[ʾAssur|ʾAshshūř]] (*2 Reyes* 15:30; 17:1-6). El reino del septentrión termina bajo un rey llamado «apertura». El texto no lo señala.
+==El último rey de [[YisřāʾÉl]]== se llama así: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] hijo de ʾĔlāh, que toma el trono con un asesinato y bajo quien [[Shomron|Shoməřōn]] cae ante [[ʾAssur|ʾAshshūř]] (*2 Reyes* 15:30; 17:1-6). El reino del septentrión termina bajo un rey llamado «apertura». El texto no lo señala.
 
-Y ==el **nāvīʾ**==, hijo de [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], que habla a ese mismo reino en sus últimas décadas, en tiempos de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[Yisřāʾél]] (*Oseas* 1:1). Es a él a quien seguimos aquí.
+Y ==el **nāvīʾ**==, hijo de [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], que habla a ese mismo reino en sus últimas décadas, en tiempos de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[YisřāʾÉl]] (*Oseas* 1:1). Es a él a quien seguimos aquí.
 
 Otros dos hombres llevan este nombre sin que se cuente nada de ellos: un jefe de [[ʾÈfřayim]] en tiempos de [[Dāwid]] (*1 Crónicas* 27:20), y un firmante del compromiso en tiempos de Nehemías (*Nehemías* 10:24 (10:23)).
 
@@ -31,7 +31,7 @@ Otros dos hombres llevan este nombre sin que se cuente nada de ellos: un jefe de
 
 La primera palabra que recibe no le pide que hable. Le pide ==que tome una **ʾishshāh**== — una mujer de prostituciones, [[Gomer-fille-de-Divlayim|Gomèř]] hija de [[Divlayim]] (*Oseas* 1:2-3). No es [[Gomèř]] hijo de [[Yafet|Yèfèth]]: otro **shém**, otra persona.
 
-Nacen tres hijos, y **YHWH** les pone nombre. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** siembra==, el nombre de un valle donde corrió la sangre. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==aquella que no conmueve las entrañas==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==no mi pueblo== (*Oseas* 1:4-9).
+Nacen tres hijos, y **YHWH** les pone nombre. [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] — ==**ʾÉl** siembra==, el nombre de un valle donde corrió la sangre. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==aquella que no conmueve las entrañas==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==no mi pueblo== (*Oseas* 1:4-9).
 
 Luego los nombres se dan la vuelta. «*Diré a [[Loʾ-ʿAmmi|Loʾ ʿAmmī]]: tú eres mi pueblo. Y él dirá: mi* **ʾĔlohīm**» (*Oseas* 2:25 (2:23)). El hijo no cambia. ==Es la palabra sobre él la que cambia.==
 
@@ -55,19 +55,19 @@ Se beberá de él durante mucho tiempo. «*De* [[Mitsřayim]] *llamé a mi hijo*
 
 ## Ver también
 
-La misma raíz: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que lo llevaba primero; [[Yeshaʿyahu|Yəshaʿyāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+La misma raíz: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que lo llevaba primero; [[Yeshaʿyahu|YəshaʿYāhū]]; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 Las ciudades que nombra para decir lo que **YHWH** no hará: [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
 
-El reino que ve terminar: [[Yisřāʾél]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
+El reino que ve terminar: [[YisřāʾÉl]], [[ʾÈfřayim]], [[Shomron|Shoməřōn]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ, jefe del pueblo bajo NəḥèmYāh]]
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, hijo de ʾÉlāh]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, hijo de ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, hijo de ʿĂzazYāhū]]
 
 ## Cómo lo sabemos
 
@@ -81,3 +81,5 @@ Otras tres personas lo llevan.
 G5617 · Ὡσηέ
 
 Varias personas llevan este nombre; el número 1954 es el de todas ellas.
+
+Nature : personne

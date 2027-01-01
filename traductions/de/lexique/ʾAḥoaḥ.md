@@ -22,7 +22,7 @@ Aber Krieger aus der Zeit von [[Dawid|Dāwid]] werden „*der ʾĂḥōḥī*“
 
 Der bekannteste ist [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], Sohn von [[Dodo-pere-d-ʾElʿazar|Dōdō]], „*der ʾĂḥōḥī*“ (*1. Chronik* 11:12). Er ist einer der drei ersten **gibbōřīm** von [[Dawid|Dāwid]], seiner stärksten Kämpfer.
 
-Eines Tages sammeln sich die [[Pelishtim|Pəlishtīm]] zum Krieg, und die Männer von [[Yisraʾel|Yisřāʾél]] ziehen sich zurück. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] steht auf und schlägt zu, bis seine Hand nicht mehr kann. ==Sie bleibt am Schwert kleben.== Als das Volk hinter ihm zurückkommt, muss es nur noch die Beute einsammeln (*2. Samuel* 23:9-10).
+Eines Tages sammeln sich die [[Pelishtim|Pəlishtīm]] zum Krieg, und die Männer von [[Yisraʾel|YisřāʾÉl]] ziehen sich zurück. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] steht auf und schlägt zu, bis seine Hand nicht mehr kann. ==Sie bleibt am Schwert kleben.== Als das Volk hinter ihm zurückkommt, muss es nur noch die Beute einsammeln (*2. Samuel* 23:9-10).
 
 ## Zwei andere Krieger
 
@@ -34,7 +34,7 @@ Eines Tages sammeln sich die [[Pelishtim|Pəlishtīm]] zum Krieg, und die Männe
 
 Das Haus: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], der Vater.
 
-Die Brüder: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] und [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
+Die Brüder: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] und [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Die Brüder: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿăm�
 ## Source
 
 265 · אֲחוֹחַ
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yoʾshiyyāh
+# YoʾshiYYāh
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Yoʾshiyyāh* / יֹאשִׁיָּה). Der Name bedeutet „Yāh stützt“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YoʾshiYYāh* / יֹאשִׁיָּה). Der Name bedeutet „Yāh stützt“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Das Haus, in dem man sich trifft
 
-Verbannte kehren aus [[Bavel|Bāvèl]] zurück, mit Silber und Gold. [[Zekharyah-le-naviʾ|Zəkhařyāh]] soll zu ihnen gehen, und der Vers gibt die genaue Adresse an: „*das Haus von Yoʾshiyyāh, Sohn von [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]*“ (*Sacharja* 6:10). Dort geschieht alles.
+Verbannte kehren aus [[Bavel|Bāvèl]] zurück, mit Silber und Gold. [[Zekharyah-le-naviʾ|ZəkhařYāh]] soll zu ihnen gehen, und der Vers gibt die genaue Adresse an: „*das Haus von YoʾshiYYāh, Sohn von [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh]]*“ (*Sacharja* 6:10). Dort geschieht alles.
 
-Am Ende werden die genannt, an die der Tempel die Erinnerung bewahren wird. Yoʾshiyyāh ist nicht dabei. Man findet dort einen „*Ḥén, Sohn von [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]*“ (*Sacharja* 6:14). *Ḥén* bedeutet Gunst. Ist das ein zweiter Name von Yoʾshiyyāh, ein Bruder oder eine Art, seine freundliche Aufnahme zu nennen? Der Text lässt die Wahl.
+Am Ende werden die genannt, an die der Tempel die Erinnerung bewahren wird. YoʾshiYYāh ist nicht dabei. Man findet dort einen „*Ḥén, Sohn von [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh]]*“ (*Sacharja* 6:14). *Ḥén* bedeutet Gunst. Ist das ein zweiter Name von YoʾshiYYāh, ein Bruder oder eine Art, seine freundliche Aufnahme zu nennen? Der Text lässt die Wahl.
 
 ## Siehe auch
 
-Das Haus: [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]], der Vater.
+Das Haus: [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh]], der Vater.
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Das Haus: [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]], der Vater.
 — · יֹאשִׁיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2977 gehört ihnen allen.
+
+Nature : personne

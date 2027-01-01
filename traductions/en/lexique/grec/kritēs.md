@@ -17,7 +17,7 @@ You can turn the position down. To a man who complains about his brother over an
 
 ### The shofét
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 29 of the 38 uses compared stand for (**shofét** / שֹׁפֵט | *kritēs* / κριτής). Now a **shofét** does more than hand down rulings. In the time of the Judges, **YHWH** raises some up, “*and they delivered them from the hand of those who were plundering them*” (*Judges* 2:16). [[Shaʾul-de-Tarsos|Shāʾūl]] is speaking of them when he says that **ʾĔlohīm** “*gave* kritas *until* [[Shemuʾel|Shəmūʾél]] *the* **nāvīʾ**” (*Acts of the Apostles* 13:20).
+In the Septuagint, the Greek translation of the Hebrew Bible, 29 of the 38 uses compared stand for (**shofét** / שֹׁפֵט | *kritēs* / κριτής). Now a **shofét** does more than hand down rulings. In the time of the Judges, **YHWH** raises some up, “*and they delivered them from the hand of those who were plundering them*” (*Judges* 2:16). [[Shaʾul-de-Tarsos|Shāʾūl]] is speaking of them when he says that **ʾĔlohīm** “*gave* kritas *until* [[Shemuʾel|ShəmūʾÉl]] *the* **nāvīʾ**” (*Acts of the Apostles* 13:20).
 
 ### Good judges and bad ones
 

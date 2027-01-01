@@ -28,3 +28,5 @@ In [[Troas|Trōas]], ein Raum im oberen Stockwerk, viele Lampen. [[Shaʾul-de-Ta
 G2161 · Εὔτυχος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Εὔτυχος.
+
+Nature : personne

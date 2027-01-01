@@ -28,3 +28,5 @@
 ## Source
 
 3771 · כַּרְשְׁנָא
+
+Nature : personne

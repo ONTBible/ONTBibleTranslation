@@ -26,3 +26,5 @@ Naḥřay（纳合喇伊）是 [[Dawid|Dāwid]]（达¯威德）的三十人之�
 ## Source
 
 5171 · נַחְרַי
+
+Nature : personne

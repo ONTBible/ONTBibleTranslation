@@ -27,7 +27,7 @@ Zèvaḥ es **mèlèkh** de [[Midyan|Midyān]], con [[Tsalmunnaʿ|Tsalmunnāʿ]]
 
 Ordena a su hijo primogénito que los mate. El muchacho tiene miedo. Los dos prisioneros piden que lo haga [[Gidʿon|Gidʿōn]] mismo, y él lo hace (*Jueces* 8:21).
 
-El botín muestra su riqueza: anillos de oro, colgantes, ropa de púrpura (*Jueces* 8:26). Un salmo se acuerda de ellos y desea su suerte a los enemigos de [[Yisraʾel|Yisřāʾél]] (*Salmos* 83:12 (83:11)).
+El botín muestra su riqueza: anillos de oro, colgantes, ropa de púrpura (*Jueces* 8:26). Un salmo se acuerda de ellos y desea su suerte a los enemigos de [[Yisraʾel|YisřāʾÉl]] (*Salmos* 83:12 (83:11)).
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ El botín muestra su riqueza: anillos de oro, colgantes, ropa de púrpura (*Juec
 ## Source
 
 2078 · זֶבַח
+
+Nature : personne

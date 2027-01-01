@@ -19,7 +19,7 @@ Un **shālōm** puede volver. Si la casa no es digna de él, «*que el* **shāl�
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el hebreo que hay debajo es 230 de las 284 veces (*shūv* / שׁוּב | *epistrefō* / ἐπιστρέφω), «volver». Es la raíz de la **təshūvāh**, la vuelta. Cuando *Marcos* 4:12 retoma *Isaías* 6:10, «*no sea que* epistrepsōsin», el hebreo tiene ese verbo.
 
-==Volver supone que uno se había ido.== El **malʾākh** anuncia así de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: «*a muchos de los hijos* de [[Yisraʾel|Yisřāʾél]] *los* epistrepsei *hacia el Señor su* **ʾĔlohīm**» (*Lucas* 1:16).
+==Volver supone que uno se había ido.== El **malʾākh** anuncia así de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: «*a muchos de los hijos* de [[Yisraʾel|YisřāʾÉl]] *los* epistrepsei *hacia el Señor su* **ʾĔlohīm**» (*Lucas* 1:16).
 
 ### Falta decir hacia dónde
 

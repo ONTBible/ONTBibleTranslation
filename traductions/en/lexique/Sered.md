@@ -21,7 +21,7 @@ His descendants will come back from [[Mitsrayim|Mitsřayim]] on foot, across the
 
 House: [[Zevulun|Zəvūlun]], the father.
 
-Brothers: [[ʾElon-fils-de-Zevulun|ʾÉlōn]] and [[Yaḥleʾel|Yaḥləʾél]].
+Brothers: [[ʾElon-fils-de-Zevulun|ʾÉlōn]] and [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brothers: [[ʾElon-fils-de-Zevulun|ʾÉlōn]] and [[Yaḥleʾel|Yaḥləʾél]].
 ## Source
 
 5624 · סֶרֶד
+
+Nature : personne

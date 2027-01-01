@@ -48,3 +48,5 @@ Lūd
 3865 · לוּד
 
 Este nombre se lee en *Génesis* 10:22.
+
+Nature : personne · peuple

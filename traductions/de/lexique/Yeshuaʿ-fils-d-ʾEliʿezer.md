@@ -40,8 +40,8 @@ Acht weitere Personen tragen ihn.
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ aus der Familie von Paḥath Mōʾāv]]
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ aus der neunten Gruppe der kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, Verteiler in den Städten der kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, Sohn von ʾĂzanyāh]]
-- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, Sohn von Qadmīʾél]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, Sohn von ʾĂzanYāh]]
+- [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ, Sohn von QadmīʾÉl]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, Vater von Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, Vater von ʿÉzèř]]
 - [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]
@@ -58,3 +58,5 @@ Acht weitere Personen tragen ihn.
 G2424 · Ἰησοῦς
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

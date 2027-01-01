@@ -19,7 +19,7 @@ Bienen, Vögel, Fliegen: In der alten griechischen Dichtung ist eine Menge gleic
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht hinter ihm im Hebräischen meistens (**gōy** / גּוֹי | *ethnos* / ἔθνος): an 491 von 644 Stellen. Die Bindung ist sehr eng, denn **gōy** wird in 96 von hundert Fällen zu *ethnos*.
 
-**Gōy** ist kein Schimpfwort, und es schließt [[Yisraʾel|Yisřāʾél]] nicht aus. **YHWH** verspricht [[ʾAvraham|ʾAvřāhām]]: „*Ich werde dich zu einem großen* **gōy** *machen*“ (*Genesis* 12:2). In der Wüste sagt er zum Volk: „*Ihr werdet für mich ein Königreich von* **kohănīm** *sein und ein* **gōy** **qādōsh**“ (*Exodus* 19:6). Der erste Brief von [[Kefaʾ|Kéfāʾ]] nimmt diese Worte auf: „ethnos **qādōsh**“ (*1. Petrus* 2:9).
+**Gōy** ist kein Schimpfwort, und es schließt [[Yisraʾel|YisřāʾÉl]] nicht aus. **YHWH** verspricht [[ʾAvraham|ʾAvřāhām]]: „*Ich werde dich zu einem großen* **gōy** *machen*“ (*Genesis* 12:2). In der Wüste sagt er zum Volk: „*Ihr werdet für mich ein Königreich von* **kohănīm** *sein und ein* **gōy** **qādōsh**“ (*Exodus* 19:6). Der erste Brief von [[Kefaʾ|Kéfāʾ]] nimmt diese Worte auf: „ethnos **qādōsh**“ (*1. Petrus* 2:9).
 
 ### Die anderen
 

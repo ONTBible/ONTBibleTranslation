@@ -23,7 +23,7 @@ Con este verbo también se hace de alguien lo que no era.
 
 - A [[ʾAvřāhām]]: «*te ==establecí== padre de una multitud de **gōyim***» (*Génesis* 17:5).
 - A [[Mosheh|Moshèh]]: «*mira, te ==establecí== **ʾĕlohīm** para [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]*» (*Éxodo* 7:1).
-- A [[Yirmeyahu|Yiřməyāhū]]: «*te ==establecí== **nāvīʾ** para los **gōyim***» (*Jeremías* 1:5).
+- A [[Yirmeyahu|YiřməYāhū]]: «*te ==establecí== **nāvīʾ** para los **gōyim***» (*Jeremías* 1:5).
 
 El hombre es el mismo. ==Lo que cambió es su lugar.==
 

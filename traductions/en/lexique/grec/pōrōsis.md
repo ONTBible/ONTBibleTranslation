@@ -15,7 +15,7 @@ In Greek, (*pōrōsis* / πώρωσις) is first of all the work of a body mend
 
 The letter to the Ephesians uses the same words for the **gōyim**, and sets ignorance beside them (*Ephesians* 4:18).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] gives it edges: “*a* pōrōsis *has come in part upon* [[Yisraʾel|Yisřāʾél]], *until the fullness of the* **gōyim** *has come in*” (*Romans* 11:25). Only a part, and only until a certain moment.
+[[Shaʾul-de-Tarsos|Shāʾūl]] gives it edges: “*a* pōrōsis *has come in part upon* [[Yisraʾel|YisřāʾÉl]], *until the fullness of the* **gōyim** *has come in*” (*Romans* 11:25). Only a part, and only until a certain moment.
 
 ## How we know this
 

@@ -35,3 +35,5 @@ Der bis dorthin herrscht: [[Shelomoh|Shəlomoh]]. Der sie schlägt: [[Menaḥem-
 ## Source
 
 8607 · תִּפְסַח
+
+Nature : lieu

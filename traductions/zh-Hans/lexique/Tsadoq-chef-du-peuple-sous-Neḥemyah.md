@@ -1,4 +1,4 @@
-# Tsādōq（察¯多¯刻），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# Tsādōq（察¯多¯刻），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -13,9 +13,9 @@
 
 ## 和修城墙时同一个位置？
 
-Tsādōq（察¯多¯刻）是百姓首领中的第二十五个。排在他旁边的是 [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]]（默谢扎弗埃勒；*尼希米记* 10:22 (10:21)）。
+Tsādōq（察¯多¯刻）是百姓首领中的第二十五个。排在他旁边的是 [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]]（默谢扎弗埃勒；*尼希米记* 10:22 (10:21)）。
 
-修城墙的时候，[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]（巴亚˘纳¯′）的儿子 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻），就在一个 [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]（默谢扎弗埃勒）的孙子旁边干活（*尼希米记* 3:4）。所以两家也许是邻居，那么这就是同一个 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻）。可是还有一个 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻）在自己家门前修墙，第三个则是抄写员（*尼希米记* 3:29 和 13:13）。没有办法下定论。
+修城墙的时候，[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]（巴亚˘纳¯′）的儿子 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻），就在一个 [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]（默谢扎弗埃勒）的孙子旁边干活（*尼希米记* 3:4）。所以两家也许是邻居，那么这就是同一个 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻）。可是还有一个 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻）在自己家门前修墙，第三个则是抄写员（*尼希米记* 3:29 和 13:13）。没有办法下定论。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@ Tsādōq（察¯多¯刻）是百姓首领中的第二十五个。排在他旁�
 — · צָדוֹק
 
 叫这个名字的不止一个人；编号 6659 是他们共用的。
+
+Nature : personne

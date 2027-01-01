@@ -16,7 +16,7 @@ Un jour, l'armée d'[[ʾAssur|ʾAshshūř]] prend [[Shomron|Shoməřōn]]. Les h
 
 D'autres les avaient précédés. [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] avait déjà emmené des familles de [[Reʾuven|Řəʾūvén]], de [[Gad-fils-de-Yaʿaqov|Gād]] et la moitié de [[Menashsheh|Mənashshèh]]. Le livre ajoute : « *jusqu'à ce jour* » (*1 Chroniques* 5:26). Ils ne sont pas revenus.
 
-Gōzān aussi avait perdu sa guerre. [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], s'en vante dans un message à [[Ḥizqiyyahu|Ḥizqiyyāhū]] : ses pères ont détruit Gōzān, et les dieux de Gōzān ne l'ont pas sauvée (*2 Rois* 19:12).
+Gōzān aussi avait perdu sa guerre. [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], s'en vante dans un message à [[Ḥizqiyyahu|ḤizqiYYāhū]] : ses pères ont détruit Gōzān, et les dieux de Gōzān ne l'ont pas sauvée (*2 Rois* 19:12).
 
 ## Ce qu'on a retrouvé
 
@@ -36,3 +36,5 @@ Un chef emmené en exil : [[Beʾerah|Bəʾéřāh]]. Le dernier **mèlèkh** de 
 ## Source
 
 1470 · גּוֹזָן
+
+Nature : lieu

@@ -39,3 +39,5 @@ Desde Josefo, en el siglo I, se muestra la montaña de [[ʾAharon|ʾAhăřon]] c
 ## Source
 
 2023 · הֹר הָהָר
+
+Nature : lieu

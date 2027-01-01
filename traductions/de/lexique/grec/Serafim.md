@@ -11,7 +11,7 @@
 
 Das Griechische hat diesen Namen nicht übersetzt. Es hat ihn aus dem Hebräischen abgeschrieben, mitsamt der Mehrzahl auf *-īm*: (*səřāfīm* / שְׂרָפִים | *Serafim* / Σεραφίμ). Im Hebräischen bedeutet das Verb *sāřaf* brennen: Es sind „die Brennenden“.
 
-In *Jesaja* 6:2 sieht [[Yeshaʿyahu|Yəshaʿyāhū]] den Herrn auf einem Thron sitzen. Die *Serafim* stehen über ihm, und jeder hat sechs Flügel. Einer von ihnen fliegt mit einem glühenden Stück Kohle vom Altar zu dem Seher und berührt ihm damit den Mund.
+In *Jesaja* 6:2 sieht [[Yeshaʿyahu|YəshaʿYāhū]] den Herrn auf einem Thron sitzen. Die *Serafim* stehen über ihm, und jeder hat sechs Flügel. Einer von ihnen fliegt mit einem glühenden Stück Kohle vom Altar zu dem Seher und berührt ihm damit den Mund.
 
 Hier kommen sie, als [[ʾadam|ʾĀdām]] stirbt. Ein Wagen aus Licht hält nahe bei ihm, und die *Serafim* stehen „*zwischen dem Vater und dem Wagen*“ (*Apokalypse des Mose*, Kapitel 33). Dann trägt „*einer der* Serafim *mit sechs Flügeln*“ [[ʾadam|ʾĀdām]] zu einem See und wäscht ihn vor **ʾĔlohīm** (*Apokalypse des Mose*, Kapitel 37).
 

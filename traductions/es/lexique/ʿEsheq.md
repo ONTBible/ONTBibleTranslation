@@ -14,7 +14,7 @@
 
 ## La casa de los arqueros
 
-ʿÉshèq desciende de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. La lista acaba de nombrar a los seis hijos de [[ʾAtsel|ʾĀtsél]], y luego añade: «*los hijos de ʿÉshèq, su hermano*» (*1 Crónicas* 8:39).
+ʿÉshèq desciende de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. La lista acaba de nombrar a los seis hijos de [[ʾAtsel|ʾĀtsél]], y luego añade: «*los hijos de ʿÉshèq, su hermano*» (*1 Crónicas* 8:39).
 
 Son tres, dados en el orden en que nacieron: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] y [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]. Los hijos de [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] son combatientes fuertes, que tiran con arco. Tienen muchos hijos y nietos: ciento cincuenta (*1 Crónicas* 8:40).
 
@@ -36,3 +36,5 @@ Sus hijos: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿ�
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

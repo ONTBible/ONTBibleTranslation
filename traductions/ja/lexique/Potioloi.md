@@ -33,3 +33,5 @@ Potioloiは、ナポリ湾のほとりにあります。[[Rome|Rōmē]]（ロー
 ## Source
 
 G4223 · Ποτίολοι
+
+Nature : lieu

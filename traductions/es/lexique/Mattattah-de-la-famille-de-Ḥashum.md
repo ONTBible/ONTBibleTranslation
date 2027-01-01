@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Mattattāh* / מַתַּתָּה) significa probablemente «don de Yāh». Sería una forma corta de Mattithyāh. Yāh es a su vez una forma corta de **YHWH**.
+(*Mattattāh* / מַתַּתָּה) significa probablemente «don de Yāh». Sería una forma corta de MattithYāh. Yāh es a su vez una forma corta de **YHWH**.
 
 ## Tres nombres que hablan de un don
 
@@ -30,3 +30,5 @@ Otra persona lo lleva.
 ## Source
 
 4992 · מַתַּתָּה
+
+Nature : personne

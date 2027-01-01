@@ -38,3 +38,5 @@ Yōkhèvèd（约¯淮苇德）生在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆
 ## Source
 
 3115 · יוֹכֶבֶד
+
+Nature : personne

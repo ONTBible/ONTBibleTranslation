@@ -1,4 +1,4 @@
-# ʾÉliyyāhū
+# ʾÉliYYāhū
 
 ## Aussprache
 
@@ -11,7 +11,7 @@
 
 ## Ein Name, der ein Satz ist
 
-(*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, dann *ī*, „mein“, dann *Yāhū*, die Kurzform von **YHWH**. ==Mein **ʾÉl** ist **YHWH**.==
+(*ʾÉliYYāhū* / אֵלִיָּהוּ) — **ʾÉl**, dann *ī*, „mein“, dann *Yāhū*, die Kurzform von **YHWH**. ==Mein **ʾÉl** ist **YHWH**.==
 
 Er lebt in einem Reich, in dem der König dem [[Baʿal]] dient. ==Er braucht nur seinen Namen zu sagen, und man weiß, auf welcher Seite er steht.==
 
@@ -29,7 +29,7 @@ Da schwört die Königin, ihn zu töten. Er flieht in die Wüste, setzt sich unt
 
 Er geht bis zum Berg [[Ḥorev|Ḥořév]]. Ein großer Wind zerreißt die Felsen: **YHWH** ist nicht im Wind. Die Erde bebt, und er ist nicht im Beben. Ein Feuer zieht vorbei, und er ist nicht im Feuer.
 
-Nach dem Feuer kommt *qōl dəmāmāh daqqāh*, ==„eine Stimme aus Stille, ganz fein“== (19:12). ʾÉliyyāhū bedeckt sein Gesicht mit seinem Mantel.
+Nach dem Feuer kommt *qōl dəmāmāh daqqāh*, ==„eine Stimme aus Stille, ganz fein“== (19:12). ʾÉliYYāhū bedeckt sein Gesicht mit seinem Mantel.
 
 ## Seine řūaḥ geht auf einen anderen über
 
@@ -37,7 +37,7 @@ An dem Tag, an dem er weggenommen werden soll, durchquert er den [[Yařdén]] mi
 
 Der doppelte Anteil ist das, was das Gesetz dem ==ältesten Sohn== gibt (*Deuteronomium* 21:17). [[ʾElishaʿ|ʾĔlīshāʿ]] bittet darum, der Erbe zu sein.
 
-Ein Wagen aus Feuer und Pferde aus Feuer trennen die beiden, und ʾÉliyyāhū steigt im Sturm auf. Der Mantel ist auf der Erde liegen geblieben. Als [[ʾElishaʿ|ʾĔlīshāʿ]] zurückkommt, sagen die anderen, als sie ihn sehen: „*Die **řūaḥ** von ʾÉliyyāhū hat sich auf [[ʾElishaʿ|ʾĔlīshāʿ]] niedergelassen*“ (2:15).
+Ein Wagen aus Feuer und Pferde aus Feuer trennen die beiden, und ʾÉliYYāhū steigt im Sturm auf. Der Mantel ist auf der Erde liegen geblieben. Als [[ʾElishaʿ|ʾĔlīshāʿ]] zurückkommt, sagen die anderen, als sie ihn sehen: „*Die **řūaḥ** von ʾÉliYYāhū hat sich auf [[ʾElishaʿ|ʾĔlīshāʿ]] niedergelassen*“ (2:15).
 
 Man lernt hier etwas über die **řūaḥ**. ==Sie gehört jemandem, sie kommt von ihm, und doch kann sie sich auf einen anderen niederlassen.==
 
@@ -67,3 +67,5 @@ Das Hebräische endete auf die Kurzform von **YHWH**. Im Griechischen hört man 
 
 452 · אֵלִיָּהוּ
 G2243 · Ἠλίας
+
+Nature : personne

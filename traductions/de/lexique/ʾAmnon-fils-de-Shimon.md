@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · אַמְנוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 550 gehört ihnen allen.
+
+Nature : personne

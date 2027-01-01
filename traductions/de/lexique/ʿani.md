@@ -38,7 +38,7 @@ An einem dieser Verse kannst du das Schwanken auf Deutsch nachlesen: „*Besser 
 
 Warum dieses Schwanken? Die beiden Buchstaben lassen sich leicht verwechseln, und die beiden Wörter sind fast dasselbe.
 
-Vor allem ihr Verb ist dasselbe, und es geht in beide Richtungen. Man beugt jemand anderen, die Witwe oder die Waise (*Exodus* 22:21 (22:22)). Und man beugt sich selbst: „*beuge dich unter ihre Hand*“, sagt der **malʾākh** zu [[Hagar|Hāgāř]] (*Genesis* 16:9), und [[Daniyyeʾl|Dāniyyéʾl]] wollte „*sich beugen vor*“ seinem **ʾĔlohīm** (*Daniel* 10:12).
+Vor allem ihr Verb ist dasselbe, und es geht in beide Richtungen. Man beugt jemand anderen, die Witwe oder die Waise (*Exodus* 22:21 (22:22)). Und man beugt sich selbst: „*beuge dich unter ihre Hand*“, sagt der **malʾākh** zu [[Hagar|Hāgāř]] (*Genesis* 16:9), und [[Daniyyeʾl|DāniyyÉʾl]] wollte „*sich beugen vor*“ seinem **ʾĔlohīm** (*Daniel* 10:12).
 
 Armut erleidet man, Demut wählt man: So trennen wir es. ==Das Hebräische sagt beide mit einem gebeugten Rücken.==
 
@@ -64,7 +64,7 @@ Und der König, den man erwartet? *Sacharja* 9:9 zeigt ihn, wie er in die Stadt 
 
 ## Formes
 
-ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
+ʿani · ʿaniyyah · he-ʿani · le-ʿani · me-ʿani · we-ʿani
 
 ## Source
 

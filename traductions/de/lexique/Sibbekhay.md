@@ -31,3 +31,5 @@ Eine andere Liste der **gibbōřīm** setzt an diese Stelle „*Məvunnay den [[
 ## Source
 
 5444 · סִבְּכַי
+
+Nature : personne

@@ -21,7 +21,7 @@ Der Name sagt *seht*; die Begründung sagt: ==**YHWH** hat gesehen==. Den Blick,
 
 ==Die Alraunen.== Seine erste Tat ist die eines Kindes für seine Mutter: Zur Zeit der Weizenernte bringt er ihr Alraunen von den Feldern mit (*Genesis* 30:14). Alles, was danach zwischen den beiden Schwestern geschieht, geht davon aus — bis zur Geburt von [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
-==Das Lager seines Vaters.== Ein sehr kurzer Vers sagt, dass er hinging und mit [[Bilhah|Bilhāh]] schlief, der Nebenfrau seines Vaters — der, die die **shifḥāh** von [[Řāḥél]] gewesen war —, „*und [[Yisraʾel|Yisřāʾél]] erfuhr es*“ (*Genesis* 35:22). Der Text sagt nichts weiter — in diesem Augenblick.
+==Das Lager seines Vaters.== Ein sehr kurzer Vers sagt, dass er hinging und mit [[Bilhah|Bilhāh]] schlief, der Nebenfrau seines Vaters — der, die die **shifḥāh** von [[Řāḥél]] gewesen war —, „*und [[Yisraʾel|YisřāʾÉl]] erfuhr es*“ (*Genesis* 35:22). Der Text sagt nichts weiter — in diesem Augenblick.
 
 ==Die Zisterne.== In [[Dotan|Dothān]], als die Brüder [[Yosef-fils-de-Yaʿaqov|Yōséf]] töten wollen, sagt er: kein Blut, werft ihn in diese Zisterne — ==mit der Absicht, zurückzukommen und ihn herauszuholen==. Er kommt zurück: Die Zisterne ist leer. Er zerreißt seine Kleider: „*Das Kind ist nicht mehr da; und ich, wohin soll ich gehen, ich?*“ (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genesis* 37:29-30). Jahre später, in [[Mitsřayim]], als das Unglück über die Brüder kommt, erinnert er sie daran: „*Hatte ich euch nicht gesagt: Tut kein **ḥātāʾ** an dem Kind? Und ihr habt nicht zugehört*“ (*Genesis* 42:22).
 
@@ -55,3 +55,5 @@ Das andere *ʾōnī*: [[Bèn-ʾŌnī]].
 — · רְאוּבֵן
 
 Die Wörterbücher führen diesen Namen unter der Nummer 7205, der von Řəʾūvén, dem Stamm: Der hebräische Text nennt dort den Stamm öfter als den Mann, von dem er seinen Namen hat.
+
+Nature : personne

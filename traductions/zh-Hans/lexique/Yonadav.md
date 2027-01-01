@@ -38,3 +38,5 @@ Yōnādāv（约¯纳¯达¯弗）告诉他实情：“*只有 [[ʾAmnon-fils-de
 ## Source
 
 3122 · יוֹנָדָב
+
+Nature : personne

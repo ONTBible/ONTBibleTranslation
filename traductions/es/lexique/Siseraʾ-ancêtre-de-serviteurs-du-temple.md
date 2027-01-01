@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · סִיסְרָא
 
 Varias personas llevan este nombre; el número 5516 es el de todas ellas.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Die (*pardalis* / πάρδαλις) ist eine Raubkatze: der Panther oder der Leopard. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort *nāméř* wieder, den Leoparden. So hört [[Hosheaʿ|Hōshéaʿ]], wie **YHWH** sich mit dem Löwen vergleicht und dann mit dem Leoparden, der am Weg lauert (*Hosea* 13:7).
 
-Hier steigt ein Tier aus dem Meer: Es „*glich einer* pardalei, *und seine Füße waren wie die eines Bären und sein Maul wie das Maul eines Löwen*“ (*Offenbarung* 13:2). ==Drei Raubtiere in einem einzigen Körper.== [[Daniyyeʾl|Dāniyyéʾl]] hatte vier Tiere aus dem Meer steigen sehen, jedes anders als die anderen; eines war „*wie ein Leopard*“ (*Daniel* 7:6).
+Hier steigt ein Tier aus dem Meer: Es „*glich einer* pardalei, *und seine Füße waren wie die eines Bären und sein Maul wie das Maul eines Löwen*“ (*Offenbarung* 13:2). ==Drei Raubtiere in einem einzigen Körper.== [[Daniyyeʾl|DāniyyÉʾl]] hatte vier Tiere aus dem Meer steigen sehen, jedes anders als die anderen; eines war „*wie ein Leopard*“ (*Daniel* 7:6).
 
 ## Woher wir das wissen
 

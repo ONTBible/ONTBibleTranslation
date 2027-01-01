@@ -49,3 +49,5 @@ The one he welcomes and who leaves him: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]
 ## Source
 
 3837 a · לָבָן
+
+Nature : personne

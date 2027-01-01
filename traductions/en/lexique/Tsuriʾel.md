@@ -1,4 +1,4 @@
-# Tsūřīʾél
+# TsūřīʾÉl
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Tsūřīʾél* / צוּרִיאֵל). The name means “my rock is **ʾÉl**”.
+(*TsūřīʾÉl* / צוּרִיאֵל). The name means “my rock is **ʾÉl**”.
 
 ## The framework of the tent
 
-Tsūřīʾél is the leader of the families of [[Merari|Məřāřī]], in the tribe of [[Lewi|Léwī]]. They camp north of the tent of **YHWH** (*Numbers* 3:35).
+TsūřīʾÉl is the leader of the families of [[Merari|Məřāřī]], in the tribe of [[Lewi|Léwī]]. They camp north of the tent of **YHWH** (*Numbers* 3:35).
 
 Their load is heavy: it is the planks, the bars, the columns and their bases, with the pegs and the ropes of the courtyard (*Numbers* 3:36-37). When the wagons offered by the leaders are assigned, [[Mosheh|Moshèh]] gives them four, with eight oxen: twice as many as to the people of [[Gereshon|Géřəshōn]], who carry the cloths (*Numbers* 7:7-8).
 
@@ -31,3 +31,5 @@ House: [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil]], the father.
 ## Source
 
 6700 · צוּרִיאֵל
+
+Nature : personne

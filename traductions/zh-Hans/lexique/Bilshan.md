@@ -23,3 +23,5 @@ Bilshān（比勒沙¯恩）从 [[Bavel|Bāvèl]]（巴¯苇勒）回到 [[Yerus
 ## Source
 
 1114 · בִּלְשָׁן
+
+Nature : personne

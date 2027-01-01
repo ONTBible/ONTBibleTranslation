@@ -1,4 +1,4 @@
-# Shimʿāʾ, fils de Mīkhāʾél
+# Shimʿāʾ, fils de MīkhāʾÉl
 
 ## Prononciation
 
@@ -15,15 +15,15 @@
 
 ## Le grand-père d'ʾĀsāf
 
-Shimʿāʾ est le père de [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] et le grand-père d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], l'un des trois grands chanteurs du temps de [[Dawid|Dāwid]] (*1 Chroniques* 6:24 (6:39)).
+Shimʿāʾ est le père de [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū]] et le grand-père d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], l'un des trois grands chanteurs du temps de [[Dawid|Dāwid]] (*1 Chroniques* 6:24 (6:39)).
 
 Quand le livre présente [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], il écrit son père et son grand-père dans la même phrase que lui. Les autres ancêtres viennent aux versets suivants. Rien d'autre n'est raconté de Shimʿāʾ.
 
 ## Voir aussi
 
-Sa maison : [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]] son père.
+Sa maison : [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]] son père.
 
-Son fils : [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]].
+Son fils : [[Berekhyahu-fils-de-Shimʿaʾ|BèřèkhYāhū]].
 
 ## Le même nom
 
@@ -43,3 +43,5 @@ Une autre personne le porte.
 — · שִׁמְעָא
 
 Plusieurs personnes portent ce nom ; le numéro 8092 est le leur à toutes.
+
+Nature : personne

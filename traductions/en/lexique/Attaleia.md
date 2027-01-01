@@ -31,3 +31,5 @@ The city before: [[Perge|Pergē]]. Its country: [[Pamfulia]]. The city the ship 
 ## Source
 
 G825 · Ἀττάλεια
+
+Nature : lieu

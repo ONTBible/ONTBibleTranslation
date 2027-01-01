@@ -25,3 +25,5 @@ Esos siete hombres tienen una cuestión que resolver: la reina [[Washti|Washtī]
 ## Source
 
 4825 · מֶרֶס
+
+Nature : personne

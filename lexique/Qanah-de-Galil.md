@@ -17,19 +17,19 @@ Le français l'appelle Cana de Galilée. Le village ne nous est connu que par le
 
 ## Le village
 
-Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsəřath]]. ==Deux endroits se disputent son nom== : Kafr Kanna, où l'on montre depuis des siècles l'église des noces, et Khirbet Qana, une colline en ruine plus loin vers le septentrion, où l'on a fouillé un village juif du temps des Romains. L'ONT ne tranche pas. C'est le village de [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Jean* 21:2), celui qui demandait si de [[Natsrat|Nātsəřath]] pouvait sortir quelque chose de bon (*Jean* 1:46).
+Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsəřath]]. ==Deux endroits se disputent son nom== : Kafr Kanna, où l'on montre depuis des siècles l'église des noces, et Khirbet Qana, une colline en ruine plus loin vers le septentrion, où l'on a fouillé un village juif du temps des Romains. L'ONT ne tranche pas. C'est le village de [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*Jean* 21:2), celui qui demandait si de [[Natsrat|Nātsəřath]] pouvait sortir quelque chose de bon (*Jean* 1:46).
 
 ### Les noces
 
 On y célèbre des noces. La mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est là, et lui aussi, avec les siens. ==Le vin vient à manquer== — un embarras pour la maison qui reçoit.
 
-Il y a là six jarres de pierre, ==« pour la purification des [[Ioudaioi|Yəhūdīm]] »==. De pierre, parce que la pierre ==ne reçoit pas l'impureté==, à la différence de l'argile : l'eau qu'elle garde peut servir à se purifier. Les fouilles du pays ont rendu beaucoup de ces vases de pierre, taillés au temps même du récit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « remplissez d'eau les jarres ». On les remplit jusqu'au bord. « Puisez maintenant, et portez-en au maître du repas. »
+Il y a là six jarres de pierre, ==« pour la purification des [[Ioudaioi|Yəhūdīm]] »==. De pierre, parce que la pierre ==ne reçoit pas l'impureté==, à la différence de l'argile : l'eau qu'elle garde peut servir à se purifier. Les fouilles du pays ont rendu beaucoup de ces vases de pierre, taillés au temps même du récit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « remplissez d'eau les jarres ». On les remplit jusqu'au bord. « Puisez maintenant, et portez-en au [[Le-maitre-du-repas-de-Kana|maître du repas]]. »
 
-Celui-ci goûte, ignore d'où cela vient, et appelle l'époux : ==« tout le monde sert d'abord le bon vin ; toi, tu as gardé le bon jusqu'à maintenant. »== *Jean* conclut : ==« ce fut le commencement des signes »==, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y manifesta sa **kāvōd** (*Jean* 2:1-11).
+Celui-ci goûte, ignore d'où cela vient, et appelle [[Le-marie-de-Kana|l'époux]] : ==« tout le monde sert d'abord le bon vin ; toi, tu as gardé le bon jusqu'à maintenant. »== *Jean* conclut : ==« ce fut le commencement des signes »==, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y manifesta sa **kāvōd** (*Jean* 2:1-11).
 
 ### Le second signe, à distance
 
-Il revient à Qānāh. Un officier du roi arrive de [[Kefar-Naḥum|Kəfař-Naḥūm]], où son fils se meurt, et le supplie de ==descendre== — Qānāh est dans les collines, le lac est en bas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne descend pas. Il dit : « va, ton fils vit ». L'homme le croit, et redescend ; ses serviteurs viennent à sa rencontre : le fils est guéri, ==à l'heure même où la parole a été dite== (*Jean* 4:46-54).
+Il revient à Qānāh. Un officier du roi arrive de [[Kefar-Naḥum|Kəfař-Naḥūm]], où [[Le-fils-de-l-officier-du-roi|son fils]] se meurt, et le supplie de ==descendre== — Qānāh est dans les collines, le lac est en bas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne descend pas. Il dit : « va, ton fils vit ». L'homme le croit, et redescend ; ses serviteurs viennent à sa rencontre : le fils est guéri, ==à l'heure même où la parole a été dite== (*Jean* 4:46-54).
 
 ## Voir aussi
 
@@ -48,3 +48,5 @@ Sa région : [[Gālīl]]. Sa voisine : [[Natsrat|Nātsəřath]]. La ville d'en b
 G2580 · Κανά
 
 Le village ne nous vient que du grec de *Jean*, Κανὰ τῆς Γαλιλαίας. Le texte hébreu nomme bien des lieux appelés Qānāh, mais ce sont d'autres lieux.
+
+Nature : lieu

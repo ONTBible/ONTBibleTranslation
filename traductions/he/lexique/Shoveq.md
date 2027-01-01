@@ -27,3 +27,5 @@
 ## Source
 
 7733 · שׁוֹבֵק
+
+Nature : personne

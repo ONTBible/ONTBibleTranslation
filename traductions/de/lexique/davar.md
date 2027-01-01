@@ -54,10 +54,6 @@ In vielen deutschen Bibeln heißt es „5. Mose“, in anderen „Deuteronomium�
 - [Deutsche Bibeln zu *Genesis* 22](https://www.bibleserver.com/LUT.EU.ELB.GNB.ZB/1.Mose22%2C1), Vers 1, nebeneinander: „Geschichten“ bei Luther, „Ereignissen“ in der Einheitsübersetzung, „Dingen“ in der Elberfelder, „Begebenheiten“ in der Zürcher Bibel.
 - Wolfgang Pfeifer, *Etymologisches Wörterbuch des Deutschen*, 1993, unter den Stichwörtern [„Ding“](https://www.dwds.de/wb/etymwb/Ding) und [„Sache“](https://www.dwds.de/wb/etymwb/Sache).
 
-## Formes
-
-dəvāřīm
-
 ## Source
 
 1697 · דָּבָר

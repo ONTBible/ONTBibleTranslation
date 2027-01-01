@@ -40,7 +40,7 @@
 
 [[Dawid|Dāwid]]（达¯威德）的时候，这一支的首领是 [[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）的儿子 [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]（阿˘希¯麦列赫）。[[Shelomoh|Shəlomoh]]（舍罗摩°）作了 **mèlèkh**（麦列赫），就把 [[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）赶走，因为他支持过另一个争王位的人（*列王纪上* 2:27）。从此首位归了另一支。
 
-这一家没有消失。几百年后，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）从 [[Bavel|Bāvèl]]（巴¯苇勒）带一批人回来，有一个叫 [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]]（达¯尼伊叶′勒）的和他同路。他登记在“*ʾĪthāmāř（以¯撒¯玛¯尔）的子孙*”当中（*以斯拉记* 8:2）。
+这一家没有消失。几百年后，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）从 [[Bavel|Bāvèl]]（巴¯苇勒）带一批人回来，有一个叫 [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]]（达¯尼伊叶′勒）的和他同路。他登记在“*ʾĪthāmāř（以¯撒¯玛¯尔）的子孙*”当中（*以斯拉记* 8:2）。
 
 ## 另见
 
@@ -57,3 +57,5 @@
 ## Source
 
 385 · אִיתָמָר
+
+Nature : personne

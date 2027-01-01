@@ -47,3 +47,5 @@ One other person bears it.
 — · אֲחִימַן
 
 Several people bear this name; the number 289 belongs to all of them.
+
+Nature : personne

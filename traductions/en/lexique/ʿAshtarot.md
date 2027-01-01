@@ -45,3 +45,5 @@ Its king: [[ʿŌg]]; its twin city: [[ʾÈdřèʿī]]; its region: [[Bāshān]].
 6252 · עַשְׁתָּרוֹת
 
 The city and the plural of the goddess have the same number (*Judges* 2:13; 10:6; *1 Samuel* 7:3-4; 12:10; 31:10). The man from ʿAshtāřōth, *hā-ʿĂshtəřāthī*, has his own, 6254.
+
+Nature : lieu

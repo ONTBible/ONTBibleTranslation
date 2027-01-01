@@ -13,7 +13,7 @@ Ein Gewand, das bis auf die Füße fällt, ist (*podērēs* / ποδήρης), v
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sieht mitten unter sieben goldenen Leuchtern jemanden, „*einem Menschensohn ähnlich, bekleidet mit einem* podērē, *mit einem goldenen Gürtel um die Brust*“ (*Offenbarung* 1:13).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, sind nur sieben Stellen verglichen. Das Wort steht dort für ein Kleidungsstück von [[ʾAharon|ʾAhăřon]], dem **kohén** (*Exodus* 29:5), und für den in Leinen gekleideten Mann, den [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht (*Ezechiel* 9:2).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, sind nur sieben Stellen verglichen. Das Wort steht dort für ein Kleidungsstück von [[ʾAharon|ʾAhăřon]], dem **kohén** (*Exodus* 29:5), und für den in Leinen gekleideten Mann, den [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht (*Ezechiel* 9:2).
 
 ## Woher wir das wissen
 

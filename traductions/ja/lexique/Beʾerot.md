@@ -43,3 +43,5 @@ Bəʾéřōth（ベ˘エーローㇲ゚）は、[[Yerushalayim|Yəřūshālayim]
 ## Source
 
 881 · בְּאֵרוֹת
+
+Nature : lieu

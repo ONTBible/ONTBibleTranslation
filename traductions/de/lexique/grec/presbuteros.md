@@ -22,7 +22,7 @@ Die Septuaginta gibt *zāqén* ==an neunzig von hundertzehn Stellen== mit *presb
 
 *Zāqén* kommt von *zāqān*, ==der Bart==. Der Älteste ist zuerst der, dem man die Jahre am Gesicht ansieht. Am Tor von [[Beit-Leḥem|Béth Lèḥèm]] „*nahm* [[Boʿaz]] *zehn **ʾănāshīm** von den Ältesten der Stadt und sagte: Setzt euch hierher; und sie setzten sich*“ (*wa-yiqqaḥ ʿăsāřāh ʾănāshīm mi-ziqné hā-ʿīř wa-yoʾmèř shəvū foh wa-yéshévū* / וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ פֹה וַיֵּשֵׁבוּ), *Rut* 4:2. ==Dass sie dasitzen, genügt, um die Handlung gültig zu machen.==
 
-Zu ihnen soll [[Mosheh|Moshèh]] zuerst gehen: „*Geh, versammle die Ältesten von [[Yisraʾel|Yisřāʾél]]*“ (*lékh wə-ʾāsaftā ʾèth ziqné Yisřāʾél* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exodus* 3:16. Und vor sie, „*an das Tor seines Ortes*“, bringen Eltern den Sohn, der nicht mehr auf sie hört (*Deuteronomium* 21:19).
+Zu ihnen soll [[Mosheh|Moshèh]] zuerst gehen: „*Geh, versammle die Ältesten von [[Yisraʾel|YisřāʾÉl]]*“ (*lékh wə-ʾāsaftā ʾèth ziqné YisřāʾÉl* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exodus* 3:16. Und vor sie, „*an das Tor seines Ortes*“, bringen Eltern den Sohn, der nicht mehr auf sie hört (*Deuteronomium* 21:19).
 
 ### Was das Griechische verschiebt
 

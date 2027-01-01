@@ -22,7 +22,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, is of little help her
 
 ### In a book
 
-The spoken word can be written down. In *Matthew*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes the *profēteia* of [[Yeshaʿyahu|Yəshaʿyāhū]] (*Matthew* 13:14). *Revelation*, where the word comes back seven times, introduces itself this way: “*Happy the one who reads, and those who hear the words of the* profēteia” (*Revelation* 1:3).
+The spoken word can be written down. In *Matthew*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes the *profēteia* of [[Yeshaʿyahu|YəshaʿYāhū]] (*Matthew* 13:14). *Revelation*, where the word comes back seven times, introduces itself this way: “*Happy the one who reads, and those who hear the words of the* profēteia” (*Revelation* 1:3).
 
 One sentence stays open: no *profēteia* of Scripture “*is a matter of private explanation*” (*2 Peter* 1:20). It may be about the one who reads it, or about the one who spoke it.
 

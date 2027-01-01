@@ -46,3 +46,5 @@ One other person bears it.
 G2195 · Ζακχαῖος
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

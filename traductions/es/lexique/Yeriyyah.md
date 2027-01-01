@@ -1,4 +1,4 @@
-# Yəřiyyāh
+# YəřiYYāh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Yəřiyyāh* / יְרִיָּה): no se sabe bien qué significa este nombre. Termina en *Yāh*, una forma corta de **YHWH**.
+(*YəřiYYāh* / יְרִיָּה): no se sabe bien qué significa este nombre. Termina en *Yāh*, una forma corta de **YHWH**.
 
 ## Una búsqueda, el cuadragésimo año
 
-Es el cuadragésimo año del reinado de [[Dawid|Dāwid]], el último. Se hacen búsquedas en las familias de [[Lewi|Léwī]]. En [[Yaʿzer|Yaʿzéř]], en la tierra de [[Gilʿad|Gilʿād]], se encuentran **gibbōřīm** de valor, hombres fuertes, de la familia de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 26:31). Yəřiyyāh es su jefe. [[Dawid|Dāwid]] le confía, con 2 700 de los suyos, las tribus establecidas al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 26:32). Es probablemente el hombre llamado en otro lugar [[Yeriyyahu|Yəřiyyāhū]] (*1 Crónicas* 23:19).
+Es el cuadragésimo año del reinado de [[Dawid|Dāwid]], el último. Se hacen búsquedas en las familias de [[Lewi|Léwī]]. En [[Yaʿzer|Yaʿzéř]], en la tierra de [[Gilʿad|Gilʿād]], se encuentran **gibbōřīm** de valor, hombres fuertes, de la familia de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 26:31). YəřiYYāh es su jefe. [[Dawid|Dāwid]] le confía, con 2 700 de los suyos, las tribus establecidas al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 26:32). Es probablemente el hombre llamado en otro lugar [[Yeriyyahu|YəřiYYāhū]] (*1 Crónicas* 23:19).
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Es el cuadragésimo año del reinado de [[Dawid|Dāwid]], el último. Se hacen b
 — · יְרִיָּה
 
 Varias personas llevan este nombre; el número 3404 es el de todas ellas.
+
+Nature : personne

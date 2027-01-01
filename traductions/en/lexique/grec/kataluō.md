@@ -18,7 +18,7 @@ Its opposite is to build. [[Shaʾul-de-Tarsos|Shāʾūl]] sets one against the o
 
 The verb is also used of a law that is stripped of its force. “*Do not think that I have come* katalusai *the* Tōřāh *or the* **nəvīʾīm**” (*Matthew* 5:17). The same sentence gives the other side: to fill.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] applies the verb to the work of the disciples. If it comes from men, he says, it will be undone. If it comes from **ʾĔlohīm**, “*you will not be able* katalusai *them*” (*Acts of the Apostles* 5:38-39).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] applies the verb to the work of the disciples. If it comes from men, he says, it will be undone. If it comes from **ʾĔlohīm**, “*you will not be able* katalusai *them*” (*Acts of the Apostles* 5:38-39).
 
 ### Unhitching for the night
 

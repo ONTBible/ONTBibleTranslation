@@ -39,3 +39,5 @@ One other person bears it.
 ## Source
 
 4337 · מֵישָׁע
+
+Nature : personne

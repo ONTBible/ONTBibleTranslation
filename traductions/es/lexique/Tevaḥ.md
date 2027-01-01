@@ -19,7 +19,7 @@ Tèvaḥ es el primero de los cuatro hijos que [[Reʾumah|Řəʾūmāh]] da a [[
 
 Sus padres: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], su padre, y [[Reʾumah|Řəʾūmāh]], su madre.
 
-Sus hermanos: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] y [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Sus hermanos: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] y [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos: [[ʿUts-fils-de-Naḥor|ʿŪts]], [[Buz-fils-de-Naḥor|Būz]], [[
 ## Source
 
 2875 · טֶבַח
+
+Nature : personne

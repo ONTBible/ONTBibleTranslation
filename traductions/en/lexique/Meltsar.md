@@ -13,7 +13,7 @@
 
 ## He agrees to the test
 
-The chief of the palace servants has put him in charge of watching over four boys from [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|Dāniyyéʾl]] asks him to feed them vegetables and water for ten days, then to judge by how they look (*Daniel* 1:11-13).
+The chief of the palace servants has put him in charge of watching over four boys from [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|DāniyyÉʾl]] asks him to feed them vegetables and water for ten days, then to judge by how they look (*Daniel* 1:11-13).
 
 The chief had been afraid of losing his head. The guardian says yes. The test succeeds, and he goes on: he takes away the king's meat and wine, and gives them vegetables (*Daniel* 1:16).
 
@@ -26,3 +26,5 @@ The chief had been afraid of losing his head. The guardian says yes. The test su
 ## Source
 
 4453 · מֶּלְצַר
+
+Nature : personne

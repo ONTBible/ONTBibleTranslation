@@ -30,3 +30,5 @@ Die Familien: [[Keluv-pere-de-Meḥir|Kəlūv]], [[Meḥir|Məḥīř]], [[ʾEsh
 ## Source
 
 7397 b · רֵכָה
+
+Nature : lieu

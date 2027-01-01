@@ -19,15 +19,15 @@ He is the grandson of [[ʿÉsāw]]. His father is [[ʾElifaz-fils-de-ʿEsaw|ʾĔ
 
 ## The people, at the first step out of Mitsřayim
 
-The sons of [[Yisřāʾél]] have just crossed the sea and are camping at [[Refidim|Řəfīdīm]], in the desert. “*And ʿĂmāléq came, and fought [[Yisřāʾél]]*” (*Exodus* 17:8).
+The sons of [[YisřāʾÉl]] have just crossed the sea and are camping at [[Refidim|Řəfīdīm]], in the desert. “*And ʿĂmāléq came, and fought [[YisřāʾÉl]]*” (*Exodus* 17:8).
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] goes down to fight; [[Moshèh]] goes up the hill, the staff of **ʾĔlohīm** in his hand. “*When [[Moshèh]] raised his hand, [[Yisřāʾél]] had the upper hand; when he let it rest, ʿĂmāléq had the upper hand*” (17:11). The verb is **gāvař**. His hands grow heavy; [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]] hold them up, one on each side, until sunset.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] goes down to fight; [[Moshèh]] goes up the hill, the staff of **ʾĔlohīm** in his hand. “*When [[Moshèh]] raised his hand, [[YisřāʾÉl]] had the upper hand; when he let it rest, ʿĂmāléq had the upper hand*” (17:11). The verb is **gāvař**. His hands grow heavy; [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]] hold them up, one on each side, until sunset.
 
 Then **YHWH** says to write in a book, as a memorial: “*to erase, I will erase from under the **shāmayim** the memory of ʿĂmāléq*” (17:14). [[Moshèh]] builds an altar (*mizbéaḥ*).
 
 And he says a difficult sentence: *kī-yād ʿal-kés Yāh* — ==a hand on the *kés* of *Yāh*== (17:16). *Kés* appears only here. It is usually recognized as *kissēʾ*, the throne, without its last letter. Rashi concludes from it that **YHWH** swears, his hand on his throne, and that neither the throne nor the Name will be whole as long as the name of ʿĂmāléq is not erased.
 
-Others read *nés*, the banner: the two first letters, *k* and *n*, look alike in Hebrew, and [[Moshèh]] has just called his altar “**YHWH** *is my banner*” (17:15). The hand would then be that of [[Yisřāʾél]].
+Others read *nés*, the banner: the two first letters, *k* and *n*, look alike in Hebrew, and [[Moshèh]] has just called his altar “**YHWH** *is my banner*” (17:15). The hand would then be that of [[YisřāʾÉl]].
 
 ## Remembering to erase
 
@@ -39,7 +39,7 @@ And the commandment closes on two orders that seem to contradict each other: “
 
 [[Bilʿām]], from the top of a hill, sees ʿĂmāléq and says: “*the first of the **gōyim** is ʿĂmāléq; and his end, all the way to ruin*” (*Numbers* 24:20). *Řéʾshīth* and *ʾaḥăřīth*: the beginning and the end in a single verse.
 
-The first king, [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qīsh]], is ordered to devote ʿĂmāléq to destruction. He spares king [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the best of the flock (*1 Samuel* 15:9) — and [[Shemuʾel|Shəmūʾél]] announces to him that the kingship is taken away from him.
+The first king, [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qīsh]], is ordered to devote ʿĂmāléq to destruction. He spares king [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the best of the flock (*1 Samuel* 15:9) — and [[Shemuʾel|ShəmūʾÉl]] announces to him that the kingship is taken away from him.
 
 Centuries later, at the court of [[Paras|Pāřas]], the enemy of the sons of [[Yehudah|Yəhūdāh]] is called [[Hāmān]], “*the ʾĂgāgī*” (*Esther* 3:1); and the one who stands up to him, [[Mordekhai|Mořdŏkhay]], descends from [[Qīsh]] (*Esther* 2:5). ==The book does not speak the name of ʿĂmāléq.== It only sets, face to face, the name of [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the house of [[Qīsh]]. The ancient readers made the connection: in the first century, Josephus writes that [[Hāmān]] was ==an Amalekite by birth==.
 
@@ -49,7 +49,7 @@ The people in *Genesis* 14 — [[ʿĂmāléqīm]], the name that arrives before 
 
 His house: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] his father, [[ʿÉsāw]] his grandfather, [[ʾĔdōm]] where he is a chief.
 
-Those who face him: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]]; later [[Shemuʾel|Shəmūʾél]], and [[Mordekhai|Mořdŏkhay]] facing [[Hāmān]].
+Those who face him: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]]; later [[Shemuʾel|ShəmūʾÉl]], and [[Mordekhai|Mořdŏkhay]] facing [[Hāmān]].
 
 ## How we know this
 
@@ -61,3 +61,5 @@ Those who face him: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAh
 ## Source
 
 6002 · עֲמָלֵק
+
+Nature : personne · peuple

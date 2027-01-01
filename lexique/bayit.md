@@ -42,7 +42,7 @@ Et plus loin : « ***YHWH** t'annonce que c'est **YHWH** qui te fera une maison
 
 Le mot a glissé d'une phrase à l'autre. [[Dawid|Dāwid]] pensait à du cèdre et à des pierres. **YHWH** parle ==de fils, et des fils de ces fils==. Le fils, ensuite, bâtira la maison de pierre (7:13).
 
-« Maison de [[Dawid|Dāwid]] » est resté le nom de cette lignée. On le lit aussi hors de la Bible. Sur une pierre gravée par un roi araméen, au 9ᵉ siècle avant notre ère, et retrouvée à [[Dan|Dān]], un vainqueur se vante d'avoir battu un roi de [[Yisraʾel|Yisřāʾél]] et un roi de *byt dwd*. ==Pour ses ennemis aussi, c'était une maison.==
+« Maison de [[Dawid|Dāwid]] » est resté le nom de cette lignée. On le lit aussi hors de la Bible. Sur une pierre gravée par un roi araméen, au 9ᵉ siècle avant notre ère, et retrouvée à [[Dan|Dān]], un vainqueur se vante d'avoir battu un roi de [[Yisraʾel|YisřāʾÉl]] et un roi de *byt dwd*. ==Pour ses ennemis aussi, c'était une maison.==
 
 ## La maison de quelqu'un
 
@@ -64,7 +64,8 @@ Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande mai
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
+kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
 

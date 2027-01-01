@@ -14,11 +14,11 @@
 
 ## In der Linie der kohănīm
 
-Məřāyōth ist der Sohn von [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] und der Vater von [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] (*1. Chronik* 5:32-33 (6:6-7)). Er stammt von [[ʾAharon|ʾAhăřon]] ab, dem ersten **kohén**. Unter seinen Urenkeln ist [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], der **kohén** von [[Dawid|Dāwid]].
+Məřāyōth ist der Sohn von [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] und der Vater von [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] (*1. Chronik* 5:32-33 (6:6-7)). Er stammt von [[ʾAharon|ʾAhăřon]] ab, dem ersten **kohén**. Unter seinen Urenkeln ist [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], der **kohén** von [[Dawid|Dāwid]].
 
 ## Sechs übersprungene Namen
 
-Das Buch *Esra* gibt diese Linie ebenfalls, von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus rückwärts. Dort liest man: „*Sohn von [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], Sohn von Məřāyōth*“ (*Esra* 7:3). In der *Chronik* stehen sechs Männer zwischen diesen beiden.
+Das Buch *Esra* gibt diese Linie ebenfalls, von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus rückwärts. Dort liest man: „*Sohn von [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], Sohn von Məřāyōth*“ (*Esra* 7:3). In der *Chronik* stehen sechs Männer zwischen diesen beiden.
 
 Im Hebräischen kann „Sohn“ auch „Nachkomme“ bedeuten. Die Liste von *Esra* ist kürzer, sie ist nicht unbedingt falsch. Ein Abschreiber kann auch eine Zeile übersprungen haben, denn mehrere Namen wiederholen sich.
 
@@ -30,9 +30,9 @@ Nach der Rückkehr aus [[Bavel|Bāvèl]] trägt noch eine Familie von **kohănī
 
 ## Siehe auch
 
-Das Haus: [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]], der Vater.
+Das Haus: [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]], der Vater.
 
-Der Sohn: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
+Der Sohn: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]].
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Der Sohn: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
 — · מְרָיוֹת
 
 Die Nummer 4812 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -70,7 +70,7 @@
 
 ## Formes
 
-bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+bat · bat-tishʿim shanah
 
 ## Source
 

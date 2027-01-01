@@ -44,3 +44,5 @@
 ## Source
 
 7766 · שׁוּנֵם
+
+Nature : lieu

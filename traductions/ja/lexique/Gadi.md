@@ -27,3 +27,5 @@ Gādī（ガーディー）は[[Menaḥem-fils-de-Gadi|Mənaḥém]]（メ˘ナ�
 ## Source
 
 1424 · גָּדִי
+
+Nature : personne

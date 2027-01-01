@@ -1,4 +1,4 @@
-# ʿAzřīqām, hijo de Nəʿařyāh
+# ʿAzřīqām, hijo de NəʿařYāh
 
 ## Pronunciación
 
@@ -15,13 +15,13 @@
 
 ## El último de tres hermanos
 
-[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], un descendiente de [[Dawid|Dāwid]], tiene tres hijos. ʿAzřīqām viene en tercer lugar (*1 Crónicas* 3:23). Otro [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]] había vivido muy cerca de los reyes de [[Yehudah|Yəhūdāh]]: dirigía la casa del rey, y murió en la guerra (*2 Crónicas* 28:7). El de esta lista vive mucho más tarde, cuando ya no hay rey en [[Yerushalayim|Yəřūshālayim]].
+[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]], un descendiente de [[Dawid|Dāwid]], tiene tres hijos. ʿAzřīqām viene en tercer lugar (*1 Crónicas* 3:23). Otro [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]] había vivido muy cerca de los reyes de [[Yehudah|Yəhūdāh]]: dirigía la casa del rey, y murió en la guerra (*2 Crónicas* 28:7). El de esta lista vive mucho más tarde, cuando ya no hay rey en [[Yerushalayim|Yəřūshālayim]].
 
 ## Ver también
 
-Su casa: [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], su padre.
+Su casa: [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]], su padre.
 
-Sus hermanos: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] y [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]].
+Sus hermanos: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] y [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]].
 
 ## El mismo nombre
 
@@ -29,7 +29,7 @@ Otras tres personas lo llevan.
 
 - [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām, jefe de la casa de ʾĀḥāz]]
 - [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām, hijo de ʾĀtsél]]
-- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, hijo de Ḥăshavyāh]]
+- [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām, hijo de ḤăshavYāh]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · עַזְרִיקָם
 
 Varias personas llevan este nombre; el número 5840 es el de todas ellas.
+
+Nature : personne

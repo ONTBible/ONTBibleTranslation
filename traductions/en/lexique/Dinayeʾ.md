@@ -25,3 +25,5 @@ They come at the head of a long list, in a letter sent to the king of [[Paras|P�
 ## Source
 
 1784 · דִּינָיֵא
+
+Nature : peuple

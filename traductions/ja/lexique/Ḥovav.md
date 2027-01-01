@@ -28,3 +28,5 @@
 ## Source
 
 2246 · חֹבָב
+
+Nature : personne

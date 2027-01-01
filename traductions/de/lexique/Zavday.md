@@ -57,3 +57,5 @@ Die Kinder: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai
 G2199 · Ζεβεδαῖος
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

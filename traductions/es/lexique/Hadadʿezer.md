@@ -14,7 +14,7 @@
 
 ## Vencido cerca del río
 
-Hădadʿèzèř, hijo de [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], es **mèlèkh** de [[Tsovah|Tsōvāh]], un país de [[ʾAram|ʾĂřām]], al septentrión de [[Yisraʾel|Yisřāʾél]]. [[Dawid|Dāwid]] lo vence en el momento en que uno de los dos va a extender su poder hacia el gran río (*2 Samuel* 8:3). La frase no dice claramente cuál.
+Hădadʿèzèř, hijo de [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], es **mèlèkh** de [[Tsovah|Tsōvāh]], un país de [[ʾAram|ʾĂřām]], al septentrión de [[Yisraʾel|YisřāʾÉl]]. [[Dawid|Dāwid]] lo vence en el momento en que uno de los dos va a extender su poder hacia el gran río (*2 Samuel* 8:3). La frase no dice claramente cuál.
 
 [[Dawid|Dāwid]] le toma mil setecientos jinetes y veinte mil hombres de a pie. Corta los corvejones a los caballos de carro y solo conserva los de cien carros (*2 Samuel* 8:4).
 
@@ -36,11 +36,11 @@ Otro relato pone en escena una nueva guerra. Unos hombres de [[Tsovah|Tsōvāh]]
 
 [[Dawid|Dāwid]] pasa el [[Yarden|Yařdén]] y se enfrenta a ellos en [[Ḥelam|Ḥélām]]. Los [[ʾAram|ʾĂřām]] huyen, y [[Shovakh|Shōvakh]] muere.
 
-Los otros reyes que servían a Hădadʿèzèř comprenden que ha perdido. Hacen la paz con [[Yisraʾel|Yisřāʾél]] y cambian de señor (*2 Samuel* 10:19).
+Los otros reyes que servían a Hădadʿèzèř comprenden que ha perdido. Hacen la paz con [[Yisraʾel|YisřāʾÉl]] y cambian de señor (*2 Samuel* 10:19).
 
 ## El servidor que huyó
 
-Se vuelve a hablar de Hădadʿèzèř en tiempos de [[Shelomoh|Shəlomoh]]. Uno de sus hombres, [[Rezon|Řəzōn]], había huido de su lado (*1 Reyes* 11:23). Reunió una banda, se instaló en [[Dammeseq|Dammèsèq]] y reina allí. Se convierte en el adversario de [[Yisraʾel|Yisřāʾél]] durante toda la vida de [[Shelomoh|Shəlomoh]]. Del final del propio Hădadʿèzèř, el texto no dice nada.
+Se vuelve a hablar de Hădadʿèzèř en tiempos de [[Shelomoh|Shəlomoh]]. Uno de sus hombres, [[Rezon|Řəzōn]], había huido de su lado (*1 Reyes* 11:23). Reunió una banda, se instaló en [[Dammeseq|Dammèsèq]] y reina allí. Se convierte en el adversario de [[Yisraʾel|YisřāʾÉl]] durante toda la vida de [[Shelomoh|Shəlomoh]]. Del final del propio Hădadʿèzèř, el texto no dice nada.
 
 ## Ver también
 
@@ -55,3 +55,5 @@ Su casa: [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], su padre.
 ## Source
 
 1909 · הֲדַדְעֶזֶר
+
+Nature : personne

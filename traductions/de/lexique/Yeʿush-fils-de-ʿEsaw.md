@@ -21,7 +21,7 @@ Dann zieht die Familie fort. [[ʿEsaw|ʿÉsāw]] und sein Bruder [[Yaʿaqov-fils
 
 ## Oberhaupt, ohne auf seine Söhne zu warten
 
-Bei seinen Halbbrüdern [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] geht der Titel *ʾallūf*, Sippenoberhaupt, an die Kinder. Bei den Söhnen von [[ʾOholivamah|ʾOhŏlīvāmāh]] tragen sie ihn selbst: „*der ʾallūf Yəʿūsh, der ʾallūf [[Yaʿlam|Yaʿlām]], der ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*“ (*Genesis* 36:18).
+Bei seinen Halbbrüdern [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] und [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] geht der Titel *ʾallūf*, Sippenoberhaupt, an die Kinder. Bei den Söhnen von [[ʾOholivamah|ʾOhŏlīvāmāh]] tragen sie ihn selbst: „*der ʾallūf Yəʿūsh, der ʾallūf [[Yaʿlam|Yaʿlām]], der ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*“ (*Genesis* 36:18).
 
 ## Ein Name in zwei Schreibweisen
 
@@ -31,7 +31,7 @@ Zweimal schreibt der hebräische Text diesen Namen mit den Buchstaben von [[Yeʿ
 
 Die Eltern: [[ʿEsaw|ʿÉsāw]], der Vater, und [[ʾOholivamah|ʾOhŏlīvāmāh]], die Mutter.
 
-Die Brüder: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yaʿlam|Yaʿlām]] und [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
+Die Brüder: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yaʿlam|Yaʿlām]] und [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 
 ## Derselbe Name
 
@@ -53,3 +53,5 @@ Vier weitere Personen tragen ihn.
 — · יְעוּשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3266 gehört ihnen allen.
+
+Nature : personne

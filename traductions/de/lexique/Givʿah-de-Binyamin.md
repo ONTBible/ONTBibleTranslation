@@ -49,3 +49,5 @@ Die von dort kommen: [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Rivay|Řīvay]] und s
 ## Source
 
 1390 · גִּבְעָה
+
+Nature : lieu

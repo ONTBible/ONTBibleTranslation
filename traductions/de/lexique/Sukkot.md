@@ -45,3 +45,5 @@ Der ihr den Namen gibt: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Dem sie Brot v
 ## Source
 
 5523 · סֻכּוֹת
+
+Nature : lieu

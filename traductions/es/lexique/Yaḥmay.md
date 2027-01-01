@@ -12,13 +12,13 @@
 
 ## Un jefe del que solo tenemos el nombre
 
-Las listas de *1 Crónicas* pasan revista a las tribus y dan a menudo el número de hombres capaces de combatir. Para [[Yissakhar|Yissākhāř]], empiezan por los hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay es el cuarto, entre [[Yeriʾel|Yəřīʾél]] y [[Yivsam|Yivsām]] (*1 Crónicas* 7:2). Está a la cabeza de una casa de esa familia. Nadie más se llama así en la Biblia.
+Las listas de *1 Crónicas* pasan revista a las tribus y dan a menudo el número de hombres capaces de combatir. Para [[Yissakhar|Yissākhāř]], empiezan por los hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay es el cuarto, entre [[Yeriʾel|YəřīʾÉl]] y [[Yivsam|Yivsām]] (*1 Crónicas* 7:2). Está a la cabeza de una casa de esa familia. Nadie más se llama así en la Biblia.
 
 ## Ver también
 
 Su casa: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], su padre.
 
-Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yivsam|Yivsām]] y [[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]].
+Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yivsam|Yivsām]] y [[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Sus hermanos: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəf�
 ## Source
 
 3181 · יַחְמַי
+
+Nature : personne

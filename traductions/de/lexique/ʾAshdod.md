@@ -24,9 +24,9 @@ Der Text fügt eine scheinbar harmlose Bemerkung hinzu: „*Darum treten die **k
 
 Dann „*war die Hand von **YHWH** schwer*“ auf der Stadt (*1. Samuel* 5:6), und die Lade zieht weiter nach [[Gat|Gath]].
 
-Die Stadt bleibt im Wort der **nəvīʾīm**. Als der Feldherr von [[Sargon-melekh-d-ʾAshshur|Sařgōn]], dem **mèlèkh** von [[ʾAssur|ʾAshshūř]], kommt, um sie einzunehmen, geht [[Yeshaʿyahu|Yəshaʿyāhū]] drei Jahre lang nackt und barfuß, wie ein Gefangener, ==ein lebendes Zeichen== für das, was [[Mitsřayim]] und [[Koush|Kūsh]] erwartet, auf die man sein Vertrauen setzte (*Jesaja* 20:1-6). Die Inschriften von [[Sargon-melekh-d-ʾAshshur|Sařgōn]] erzählen denselben Feldzug. Azuru, der König der Stadt, hatte aufgehört, den Tribut zu zahlen. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] belagerte ʾAshdōd, nahm es ein und ==setzte dort einen Statthalter ein==. Das war um 712 vor unserer Zeitrechnung. Früher hatte [[ʿUzziyyāhū]] seine Mauer niedergerissen (*2. Chronik* 26:6). [[Tsefanyah|Tsəfanyāh]] kündigt an, dass man die Stadt am hellen Mittag vertreiben wird (*Zefanja* 2:4).
+Die Stadt bleibt im Wort der **nəvīʾīm**. Als der Feldherr von [[Sargon-melekh-d-ʾAshshur|Sařgōn]], dem **mèlèkh** von [[ʾAssur|ʾAshshūř]], kommt, um sie einzunehmen, geht [[Yeshaʿyahu|YəshaʿYāhū]] drei Jahre lang nackt und barfuß, wie ein Gefangener, ==ein lebendes Zeichen== für das, was [[Mitsřayim]] und [[Koush|Kūsh]] erwartet, auf die man sein Vertrauen setzte (*Jesaja* 20:1-6). Die Inschriften von [[Sargon-melekh-d-ʾAshshur|Sařgōn]] erzählen denselben Feldzug. Azuru, der König der Stadt, hatte aufgehört, den Tribut zu zahlen. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] belagerte ʾAshdōd, nahm es ein und ==setzte dort einen Statthalter ein==. Das war um 712 vor unserer Zeitrechnung. Früher hatte [[ʿUzziYYāhū]] seine Mauer niedergerissen (*2. Chronik* 26:6). [[Tsefanyah|TsəfanYāh]] kündigt an, dass man die Stadt am hellen Mittag vertreiben wird (*Zefanja* 2:4).
 
-Nach der Rückkehr aus dem Exil findet [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] Männer aus [[Yehudah|Yəhūdāh]], die mit Frauen aus ʾAshdōd verheiratet sind. „*Die Hälfte ihrer Söhne redete ʾashdōdīth, und sie wussten nicht yəhūdīth zu reden*“ (*Nehemia* 13:23-24). Das Verb, das mit „wissen“ wiedergegeben wird, ist **nākhař**, das, mit dem ==man eine Sache dem Drinnen oder dem Draußen zuordnet==. Die Stadt ist durch den Mund der Kinder in die Häuser gekommen.
+Nach der Rückkehr aus dem Exil findet [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] Männer aus [[Yehudah|Yəhūdāh]], die mit Frauen aus ʾAshdōd verheiratet sind. „*Die Hälfte ihrer Söhne redete ʾashdōdīth, und sie wussten nicht yəhūdīth zu reden*“ (*Nehemia* 13:23-24). Das Verb, das mit „wissen“ wiedergegeben wird, ist **nākhař**, das, mit dem ==man eine Sache dem Drinnen oder dem Draußen zuordnet==. Die Stadt ist durch den Mund der Kinder in die Häuser gekommen.
 
 In der *Bəřīth Ḥădāshāh* hat [[Filippos-un-des-Sept|Filippos]] den Eunuchen auf der Straße nach [[ʿAzzāh]] verlassen, und er „*fand sich in Azōtos wieder*“, und er verkündete die gute Nachricht von Stadt zu Stadt, die Küste entlang (*Apostelgeschichte* 8:40).
 
@@ -38,7 +38,7 @@ Neben (*ʾAshdōd* / אַשְׁדּוֹד) ist das Griechische (*Azōtos* / Ἄ�
 
 ## Siehe auch
 
-Die fünf Städte: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] und ʾAshdōd. Der Kämpfer, der genauso fällt, auf sein Gesicht: [[Golyat|Golyāth]]. Der **nāvīʾ**, der ihretwegen nackt geht: [[Yeshaʿyahu|Yəshaʿyāhū]].
+Die fünf Städte: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] und ʾAshdōd. Der Kämpfer, der genauso fällt, auf sein Gesicht: [[Golyat|Golyāth]]. Der **nāvīʾ**, der ihretwegen nackt geht: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Die fünf Städte: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAs
 
 795 · אַשְׁדּוֹד
 G108 · Ἄζωτος
+
+Nature : lieu

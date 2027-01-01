@@ -11,7 +11,7 @@
 
 The kidney, in the plural the kidneys: (*nefros* / νεφρός) is first of all an organ. The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*kilyāh* / כִּלְיָה | *nefros* / νεφρός) in all fifteen uses compared.
 
-In Hebrew, the kidneys also stand for the inside of a person: what you want, what you feel. In [[Yirmeyahu|Yiřməyāhū]], **YHWH** searches the **lév** and puts the kidneys to the test, to give back to each one according to his acts (*Jeremiah* 17:10).
+In Hebrew, the kidneys also stand for the inside of a person: what you want, what you feel. In [[Yirmeyahu|YiřməYāhū]], **YHWH** searches the **lév** and puts the kidneys to the test, to give back to each one according to his acts (*Jeremiah* 17:10).
 
 The letter to the **qāhāl** of [[Thuateira]] takes up the sentence almost as it is: “*I am the one who searches the* nefrous *and the* **lév**” (*Revelation* 2:23). The one speaking is “*the son of* **ʾĔlohīm**” (2:18).
 

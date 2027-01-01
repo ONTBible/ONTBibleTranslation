@@ -19,7 +19,7 @@ Al griego le gusta dejar el verbo en plural y poner *hekastos* al lado, en singu
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la correspondencia es muy clara: en 215 de los 228 usos comparados, el hebreo tiene (**ʾīsh** / אִישׁ | *hekastos* / ἕκαστος). El hebreo dice **ʾīsh**, «un hombre», allí donde nosotros decimos «cada uno». Cuando [[Naʿomi|Noʿŏmī]] despide a sus dos nueras, les dice que vuelvan, **ʾishshāh**, «*a la casa de su madre*» (*Rut* 1:8): una mujer, es decir, cada una.
 
-Esta manera de hablar pasa al griego de las cartas. «*Digan la verdad,* hekastos *con su prójimo*» (*Efesios* 4:25) retoma una palabra de [[Zekharyah-le-naviʾ|Zəkhařyāh]], donde el hebreo tiene «**ʾīsh** *con su prójimo*» (*Zacarías* 8:16).
+Esta manera de hablar pasa al griego de las cartas. «*Digan la verdad,* hekastos *con su prójimo*» (*Efesios* 4:25) retoma una palabra de [[Zekharyah-le-naviʾ|ZəkhařYāh]], donde el hebreo tiene «**ʾīsh** *con su prójimo*» (*Zacarías* 8:16).
 
 ### A cada uno su parte
 

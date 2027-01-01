@@ -10,7 +10,7 @@
 
 „*Schnell,* exenenkate *das schönste Gewand und zieht es ihm an*“ (*Lukas* 15:22). Der Sohn ist zurück, und der Vater spricht zu seinen Knechten. (*ekferō* / ἐκφέρω) heißt hinaustragen, von *ek*, „aus … heraus“, und *ferō*, „tragen“.
 
-Auch einen Menschen kann man hinausbringen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt einen Blinden bei der Hand und führt ihn aus dem Dorf (*Markus* 8:23). Und man trägt die Toten hinaus: Es ist das griechische Wort für den Weg zum Grab. Die jungen Männer hüllen [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] ein, „*und* exenenkantes *begruben sie ihn*“, „nachdem sie ihn hinausgetragen hatten“ (*Apostelgeschichte* 5:6).
+Auch einen Menschen kann man hinausbringen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt einen Blinden bei der Hand und führt ihn aus dem Dorf (*Markus* 8:23). Und man trägt die Toten hinaus: Es ist das griechische Wort für den Weg zum Grab. Die jungen Männer hüllen [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] ein, „*und* exenenkantes *begruben sie ihn*“, „nachdem sie ihn hinausgetragen hatten“ (*Apostelgeschichte* 5:6).
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Verb an 39 von 44 Stellen (*yātsāʾ* / יָצָא | *ekferō* / ἐκφέρω) wieder, „hinausgehen“, und zwar in der Form, die „herausbringen“ bedeutet.
 

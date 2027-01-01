@@ -18,7 +18,7 @@
 
 The ONT does not choose.
 
-## A man who is not from Yisřāʾél
+## A man who is not from YisřāʾÉl
 
 “*There was an **ʾīsh** in the land of [[ʿOuts|ʿŪts]]; his **shém** was ʾIyyōv*” (*Job* 1:1). No genealogy, no tribe: a man of the east, in a land that the corpus links to the house of [[Shem-fils-de-Noaḥ|Shém]] through [[ʾĂřām]]. The verse calls him ==whole and upright==, standing in the **yiřʾāh** of **ʾĔlohīm**, and turning away from **řaʿ**.
 
@@ -34,7 +34,7 @@ Everything he has is taken from him: the herds, the servants, the sons, then his
 
 ## What the other books keep of him
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] names him with [[Noaḥ]] and [[Daniyyeʾl|Danʾel]] — three men who, in the midst of a condemned land, would save only themselves by their **tsədāqāh** (*Ezekiel* 14:14, 20). The second is written without a *yod* (דנאל): the text does not say if he is the [[Dāniyyéʾl]] of the exile.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] names him with [[Noaḥ]] and [[Daniyyeʾl|Danʾel]] — three men who, in the midst of a condemned land, would save only themselves by their **tsədāqāh** (*Ezekiel* 14:14, 20). The second is written without a *yod* (דנאל): the text does not say if he is the [[DāniyyÉʾl]] of the exile.
 
 *James* 5:11 recalls ==the endurance of ʾIyyōv== — in Greek *hupomonē* (ὑπομονή), the fact of ==staying underneath==.
 
@@ -68,3 +68,5 @@ What his book touches: **ha-sātān**, **yiřʾāh**, **tsədāqāh**.
 
 347 · אִיּוֹב
 G2492 · Ἰώβ
+
+Nature : personne

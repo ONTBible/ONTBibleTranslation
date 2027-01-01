@@ -14,9 +14,9 @@
 
 ## Nach den Schlangen
 
-[[Yisraʾel|Yisřāʾél]] zieht durch die Wüste um [[ʾEdom|ʾĔdōm]] herum. Das Volk ist am Ende. Schlangen beißen es, viele sterben, und [[Mosheh|Moshèh]] richtet auf einer Stange eine Schlange aus Kupfer auf: Wer sie ansieht, bleibt am Leben (*Numeri* 21:6-9).
+[[Yisraʾel|YisřāʾÉl]] zieht durch die Wüste um [[ʾEdom|ʾĔdōm]] herum. Das Volk ist am Ende. Schlangen beißen es, viele sterben, und [[Mosheh|Moshèh]] richtet auf einer Stange eine Schlange aus Kupfer auf: Wer sie ansieht, bleibt am Leben (*Numeri* 21:6-9).
 
-Der nächste Satz ist ganz einfach: „*Die Söhne von [[Yisraʾel|Yisřāʾél]] brachen auf, und sie lagerten in ʾOvoth*“ (*Numeri* 21:10). ==Der Weg geht weiter.== Die nächste Station ist [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], in der Wüste, gegenüber von [[Moʾav|Mōʾāv]], „*auf der Seite der aufgehenden Sonne*“ (*Numeri* 21:11).
+Der nächste Satz ist ganz einfach: „*Die Söhne von [[Yisraʾel|YisřāʾÉl]] brachen auf, und sie lagerten in ʾOvoth*“ (*Numeri* 21:10). ==Der Weg geht weiter.== Die nächste Station ist [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], in der Wüste, gegenüber von [[Moʾav|Mōʾāv]], „*auf der Seite der aufgehenden Sonne*“ (*Numeri* 21:11).
 
 Die große Liste der Stationen setzt ʾOvoth an dieselbe Stelle des Weges, gleich nach [[Punon|Pūnon]] (*Numeri* 33:43-44).
 
@@ -37,3 +37,5 @@ Die Station davor: [[Punon|Pūnon]]. Das Land, um das man herumzieht: [[ʾEdom|�
 ## Source
 
 88 · אֹבֹת
+
+Nature : lieu

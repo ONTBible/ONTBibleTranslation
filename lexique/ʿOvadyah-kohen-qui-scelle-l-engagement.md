@@ -1,4 +1,4 @@
-# ʿOvadyāh, kohén qui scelle l'engagement
+# ʿOvadYāh, kohén qui scelle l'engagement
 
 ## Prononciation
 
@@ -10,26 +10,26 @@
 
 ## Le **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le bois du feu
 
-ʿOvadyāh est le douzième des vingt et un **kohănīm** qui mettent leur sceau sur l'engagement du peuple. Il vient après [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Néhémie* 10:6 (10:5)).
+ʿOvadYāh est le douzième des vingt et un **kohănīm** qui mettent leur sceau sur l'engagement du peuple. Il vient après [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Néhémie* 10:6 (10:5)).
 
-Une des promesses regarde de près les **kohănīm**. Il faut du bois, toute l'année, pour le feu de l'autel. On tire donc au sort, entre les **kohănīm**, les [[Lewi|Ləwiyyim]] et le peuple, qui en apportera et quand (*Néhémie* 10:35 (10:34)). La Bible ne dit rien d'autre sur cet ʿOvadyāh.
+Une des promesses regarde de près les **kohănīm**. Il faut du bois, toute l'année, pour le feu de l'autel. On tire donc au sort, entre les **kohănīm**, les [[Lewi|Ləwiyyim]] et le peuple, qui en apportera et quand (*Néhémie* 10:35 (10:34)). La Bible ne dit rien d'autre sur cet ʿOvadYāh.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, chef sous Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant de Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, deuxième des chefs de Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, fils d'ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, fils de Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, fils de Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, fils de Yəḥīʾél]]
-- [[ʿOvadyah|ʿOvadyāh, le nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, chef sous Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant de Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, deuxième des chefs de Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, fils d'ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, fils de ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, fils de YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, fils de YəḥīʾÉl]]
+- [[ʿOvadyah|ʿOvadYāh, le nāvīʾ]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Huit autres personnes le portent.
 — · עֹבַדְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5662 est le leur à toutes.
+
+Nature : personne

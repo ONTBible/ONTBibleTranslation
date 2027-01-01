@@ -11,7 +11,7 @@
 
 La vid lleva racimos, y lo que se come de ellos son las uvas maduras: (*stafulē* / σταφυλή). El griego tiene otras palabras para la uva verde y para la pasa. Los médicos llaman también así a la campanilla de la garganta, cuando se hincha y cuelga como un grano.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, seis usos de siete traducen (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή), la uva. En [[Hosheaʿ|Hōshéaʿ]], **YHWH** recuerda: «*Como* ʿănāvīm *en el desierto encontré a* [[Yisraʾel|Yisřāʾél]]» (*Oseas* 9:10).
+En la Septuaginta, la traducción griega de la Biblia hebrea, seis usos de siete traducen (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή), la uva. En [[Hosheaʿ|Hōshéaʿ]], **YHWH** recuerda: «*Como* ʿănāvīm *en el desierto encontré a* [[Yisraʾel|YisřāʾÉl]]» (*Oseas* 9:10).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de aquellos a quienes se reconoce por sus frutos: «*¿Acaso se recogen* stafulas *de los espinos, o higos de los cardos?*» (*Mateo* 7:16).
 

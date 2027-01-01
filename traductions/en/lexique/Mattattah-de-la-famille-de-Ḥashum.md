@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Mattattāh* / מַתַּתָּה) probably means “gift of Yāh”. It would be a short form of Mattithyāh. Yāh is itself a short form of **YHWH**.
+(*Mattattāh* / מַתַּתָּה) probably means “gift of Yāh”. It would be a short form of MattithYāh. Yāh is itself a short form of **YHWH**.
 
 ## Three names that speak of a gift
 
@@ -30,3 +30,5 @@ One other person bears it.
 ## Source
 
 4992 · מַתַּתָּה
+
+Nature : personne

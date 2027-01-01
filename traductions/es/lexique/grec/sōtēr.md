@@ -13,11 +13,11 @@
 
 En el puerto, unos marineros que han vuelto vivos ofrecen un sacrificio a [[Zeus]] *Sōtēr*. El (*sōtēr* / σωτήρ) es el que saca del peligro. Los griegos llamaban así a varios de sus **ʾĕlohīm**, pero también a un filósofo, o a un rey: uno de los Ptolomeos lleva ese título, y todavía se dio en la época romana.
 
-### El que libera a [[Yisraʾel|Yisřāʾél]]
+### El que libera a [[Yisraʾel|YisřāʾÉl]]
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, se han podido comparar 11 usos. Todos vienen de una misma familia de palabras: (*yéshaʿ* / יֵשַׁע | *sōtēr* / σωτήρ), la liberación, 6 veces, el verbo *yāshaʿ*, «salvar», 4 veces, y *yəshūʿāh* una vez. ==La mayoría de las veces, el hebreo nombra el acto, y el griego nombra a alguien.==
 
-Ese alguien puede ser un hombre. El pueblo clama, y **YHWH** le suscita un *mōshīaʿ*, «alguien que libera»: es [[ʿOtniʾel|ʿOthnīʾél]] (*Jueces* 3:9).
+Ese alguien puede ser un hombre. El pueblo clama, y **YHWH** le suscita un *mōshīaʿ*, «alguien que libera»: es [[ʿOtniʾel|ʿOthnīʾÉl]] (*Jueces* 3:9).
 
 ### Dos portadores del mismo título
 

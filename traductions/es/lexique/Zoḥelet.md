@@ -13,7 +13,7 @@
 
 ## El banquete que sobra
 
-[[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] no espera: ya dice: «*Soy yo quien reinará*» (*1 Reyes* 1:5). Elige una piedra, fuera de la ciudad, al lado de la fuente de [[ʿEn-Rogel|ʿÉn-Řogél]]. Allí mata ovejas, bueyes y animales cebados. Invita a sus hermanos y a los hombres de [[Yehudah|Yəhūdāh]] que sirven al **mèlèkh** (*1 Reyes* 1:9).
+[[Dawid|Dāwid]] es viejo. Su hijo [[ʾAdoniyyah|ʾĂdoniYYāhū]] no espera: ya dice: «*Soy yo quien reinará*» (*1 Reyes* 1:5). Elige una piedra, fuera de la ciudad, al lado de la fuente de [[ʿEn-Rogel|ʿÉn-Řogél]]. Allí mata ovejas, bueyes y animales cebados. Invita a sus hermanos y a los hombres de [[Yehudah|Yəhūdāh]] que sirven al **mèlèkh** (*1 Reyes* 1:9).
 
 Deja a propósito sin invitar a algunos, entre ellos a su hermano [[Shelomoh|Shəlomoh]] (*1 Reyes* 1:10). ==Cuando la comida termina, ya es [[Shelomoh|Shəlomoh]] quien es rey== (*1 Reyes* 1:39-41).
 
@@ -23,7 +23,7 @@ Al pie de [[Yerushalayim|Yəřūshālayim]], cerca de la fuente. La piedra no se
 
 ## Ver también
 
-La fuente de al lado: [[ʿEn-Rogel|ʿÉn-Řogél]]. El que invita: [[ʾAdoniyyah|ʾĂdoniyyāhū]].
+La fuente de al lado: [[ʿEn-Rogel|ʿÉn-Řogél]]. El que invita: [[ʾAdoniyyah|ʾĂdoniYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ La fuente de al lado: [[ʿEn-Rogel|ʿÉn-Řogél]]. El que invita: [[ʾAdoniyyah
 ## Source
 
 2120 · זֹחֶלֶת
+
+Nature : lieu

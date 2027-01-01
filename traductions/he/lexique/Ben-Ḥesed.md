@@ -31,3 +31,5 @@
 ## Source
 
 1136 · בֶּן־חֶסֶד
+
+Nature : personne

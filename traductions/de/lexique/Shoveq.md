@@ -16,7 +16,7 @@
 
 Shōvéq ist der fünfunddreißigste der Oberhäupter des Volkes, nach [[Pilḥaʾ|Pilḥāʾ]] (*Nehemia* 10:25 (10:24)). Niemand sonst trägt diesen Namen.
 
-Die Urkunde, die er siegelt, endet mit diesen Worten: „*Wir werden das Haus unseres Gottes nicht verlassen*“ (*Nehemia* 10:40 (10:39)). Das hebräische Verb ist nicht das seines Namens, und der Text spielt nicht damit. Dieses Versprechen hält nicht lange. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ist fort, und als er zurückkommt, fragt er: „*Warum ist das Haus Gottes verlassen?*“ (*Nehemia* 13:11).
+Die Urkunde, die er siegelt, endet mit diesen Worten: „*Wir werden das Haus unseres Gottes nicht verlassen*“ (*Nehemia* 10:40 (10:39)). Das hebräische Verb ist nicht das seines Namens, und der Text spielt nicht damit. Dieses Versprechen hält nicht lange. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ist fort, und als er zurückkommt, fragt er: „*Warum ist das Haus Gottes verlassen?*“ (*Nehemia* 13:11).
 
 ## Woher wir das wissen
 
@@ -27,3 +27,5 @@ Die Urkunde, die er siegelt, endet mit diesen Worten: „*Wir werden das Haus un
 ## Source
 
 7733 · שׁוֹבֵק
+
+Nature : personne

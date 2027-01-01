@@ -17,7 +17,7 @@
 
 ʾĂvī-ʿAlvōn es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]]. Se lo llama «*el [[Bet-ha-ʿAravah|ʿAřvāthī]]*» (*2 Samuel* 23:31). Ese sobrenombre viene quizá de un lugar llamado así por la *ʿăřāvāh*, la llanura seca del bajo [[Yarden|Yařdén]].
 
-La otra lista da, en el mismo lugar, «*ʾĂvīʾél el [[Bet-ha-ʿAravah|ʿAřvāthī]]*» (*1 Crónicas* 11:32). Es probablemente el mismo hombre. No se sabe cuál de las dos formas es la primera.
+La otra lista da, en el mismo lugar, «*ʾĂvīʾÉl el [[Bet-ha-ʿAravah|ʿAřvāthī]]*» (*1 Crónicas* 11:32). Es probablemente el mismo hombre. No se sabe cuál de las dos formas es la primera.
 
 ## Cómo lo sabemos
 
@@ -28,3 +28,5 @@ La otra lista da, en el mismo lugar, «*ʾĂvīʾél el [[Bet-ha-ʿAravah|ʿAřv
 ## Source
 
 45 · אֲבִי־עַלְבוֹן
+
+Nature : personne

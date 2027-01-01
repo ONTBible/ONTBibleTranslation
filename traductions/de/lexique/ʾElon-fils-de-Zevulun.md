@@ -15,20 +15,20 @@
 
 ʾÉlōn ist der zweite der drei Söhne von [[Zevulun|Zəvūlun]]. Er macht die Reise nach [[Mitsrayim|Mitsřayim]] mit der Familie von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genesis* 46:14). Als das Volk am [[Yarden|Yařdén]] lagert, sind seine Nachkommen eine Sippe, „*die Sippe des ʾÉlonī*“ (*Numeri* 26:26).
 
-Lange danach führt ein anderer [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]] aus demselben Stamm [[Yisraʾel|Yisřāʾél]] zehn Jahre lang (*Richter* 12:11). Das Buch sagt nicht, ob er aus dieser Sippe war.
+Lange danach führt ein anderer [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]] aus demselben Stamm [[Yisraʾel|YisřāʾÉl]] zehn Jahre lang (*Richter* 12:11). Das Buch sagt nicht, ob er aus dieser Sippe war.
 
 ## Siehe auch
 
 Das Haus: [[Zevulun|Zəvūlun]], der Vater.
 
-Die Brüder: [[Sered|Sèřèd]] und [[Yaḥleʾel|Yaḥləʾél]].
+Die Brüder: [[Sered|Sèřèd]] und [[Yaḥleʾel|YaḥləʾÉl]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
 - [[ʾElon-le-Ḥitti|ʾÉlon, der Ḥittī]]
-- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, der Yisřāʾél richtet]]
+- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, der YisřāʾÉl richtet]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · אֵלוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 356 gehört ihnen allen.
+
+Nature : personne

@@ -26,7 +26,7 @@ Qořaḥ（廓喇合）是 [[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦�
 
 父母：父亲 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬），母亲 [[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦¯玛¯°）。
 
-兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）、[[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]]（耶伍¯什）和 [[Yaʿlam|Yaʿlām]]（雅鄂拉¯姆）。
+兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）、[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）、[[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]]（耶伍¯什）和 [[Yaʿlam|Yaʿlām]]（雅鄂拉¯姆）。
 
 ## 同名的人
 
@@ -47,3 +47,5 @@ Qořaḥ（廓喇合）是 [[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦�
 — · קֹרַח
 
 叫这个名字的不止一个人；编号 7141 是他们共用的。
+
+Nature : personne

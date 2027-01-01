@@ -37,3 +37,5 @@
 ## Source
 
 195 · אוּלַי
+
+Nature : lieu

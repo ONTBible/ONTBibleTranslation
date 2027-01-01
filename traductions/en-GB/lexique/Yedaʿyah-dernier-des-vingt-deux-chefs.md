@@ -1,4 +1,4 @@
-# Yədaʿyāh, last of the twenty-two leaders
+# YədaʿYāh, last of the twenty-two leaders
 
 ## Pronunciation
 
@@ -10,21 +10,21 @@
 
 ## The **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה) comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה) comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
 
-## The second Yədaʿyāh
+## The second YədaʿYāh
 
 Twenty-two leaders of **kohănīm** came home from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. The list contains two Yədaʿyāhs. The [[Yedaʿyah-fils-de-Yoyariv|first]] follows [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemiah* 12:6). This one closes the list, one verse further down (*Nehemiah* 12:7).
 
-It is not a copying mistake, for the list of the next generation also has two. The first is replaced by [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], and the second by [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemiah* 12:19 and 21).
+It is not a copying mistake, for the list of the next generation also has two. The first is replaced by [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], and the second by [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]] (*Nehemiah* 12:19 and 21).
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, son of Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén of the second division]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, who gives for the crowns]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, son of Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén of the second division]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, who gives for the crowns]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · יְדַעְיָה
 
 Several people bear this name; the number 3048 belongs to all of them.
+
+Nature : personne

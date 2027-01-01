@@ -23,7 +23,7 @@ Shūaḥ（シューァʿㇵ）は、[[Qeturah|Qətūřāh]]（ʿケ˘トゥー�
 
 両親：父[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）、母[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Midyan|Midyān]]（ミㇳ゙ヤーン）、[[Yishbaq|Yishbāq]]（イィㇱバーʿㇰ）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Midyan|Midyān]]（ミㇳ゙ヤーン）、[[Yishbaq|Yishbāq]]（イィㇱバーʿㇰ）。
 
 ## どうして分かるのか
 
@@ -34,3 +34,5 @@ Shūaḥ（シューァʿㇵ）は、[[Qeturah|Qətūřāh]]（ʿケ˘トゥー�
 ## Source
 
 7744 · שׁוּחַ
+
+Nature : personne

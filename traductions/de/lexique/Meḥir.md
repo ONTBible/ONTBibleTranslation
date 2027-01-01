@@ -31,3 +31,5 @@ Der Sohn: [[ʾEshton|ʾÈshtōn]].
 ## Source
 
 4243 · מְחִיר
+
+Nature : personne

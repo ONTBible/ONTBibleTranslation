@@ -63,7 +63,8 @@ Su origen no es seguro. Los diccionarios relacionan la palabra con un verbo *sh�
 
 ## Formes
 
-shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah · bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+shanah · shenat · ʾarbaʿ-meʾot shanah · 
+ben-shemonim shanah we-shesh shanim
 
 ## Source
 

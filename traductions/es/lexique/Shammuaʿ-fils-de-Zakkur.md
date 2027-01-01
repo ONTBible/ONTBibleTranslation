@@ -18,7 +18,7 @@
 
 **YHWH** dice a [[Mosheh|Moshèh]] que envíe hombres a ver el país de [[Kenaʿan|Kənaʿan]] antes de que el pueblo entre en él. Hace falta uno por tribu, y cada uno debe ser un jefe.
 
-La lista empieza por la tribu de [[Reʾuven|Řəʾūvén]], el primogénito de los hijos de [[Yisraʾel|Yisřāʾél]]. Ella ha elegido a Shammūaʿ (*Números* 13:4). Parte del desierto de [[Paʾran|Pāʾřān]] con once compañeros y camina cuarenta días. A su vuelta, es de los que desaconsejan entrar en el país: solo [[Kalev|Kālév]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dicen lo contrario.
+La lista empieza por la tribu de [[Reʾuven|Řəʾūvén]], el primogénito de los hijos de [[Yisraʾel|YisřāʾÉl]]. Ella ha elegido a Shammūaʿ (*Números* 13:4). Parte del desierto de [[Paʾran|Pāʾřān]] con once compañeros y camina cuarenta días. A su vuelta, es de los que desaconsejan entrar en el país: solo [[Kalev|Kālév]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dicen lo contrario.
 
 ## Ver también
 
@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · שַׁמּוּעַ
 
 Varias personas llevan este nombre; el número 8051 es el de todas ellas.
+
+Nature : personne

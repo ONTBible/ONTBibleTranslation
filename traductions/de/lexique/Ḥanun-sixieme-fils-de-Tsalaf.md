@@ -14,7 +14,7 @@
 
 ## Der Sechste
 
-Ḥānūn wird auf eine seltene Weise vorgestellt: „*Ḥānūn, Sohn von [[Tsalaf|Tsālāf]], der sechste*“ (*Nehemia* 3:30). Er hatte also mindestens fünf ältere Brüder. Keiner von ihnen wird auf der Baustelle genannt. Warum wurde sein Rang notiert? Das Buch erklärt es nicht. Er bessert mit [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]] einen zweiten Abschnitt der Mauer aus. Ein anderer [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] hat das Taltor erneuert, auf der entgegengesetzten Seite der Stadt (*Nehemia* 3:13).
+Ḥānūn wird auf eine seltene Weise vorgestellt: „*Ḥānūn, Sohn von [[Tsalaf|Tsālāf]], der sechste*“ (*Nehemia* 3:30). Er hatte also mindestens fünf ältere Brüder. Keiner von ihnen wird auf der Baustelle genannt. Warum wurde sein Rang notiert? Das Buch erklärt es nicht. Er bessert mit [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]] einen zweiten Abschnitt der Mauer aus. Ein anderer [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] hat das Taltor erneuert, auf der entgegengesetzten Seite der Stadt (*Nehemia* 3:13).
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · חָנוּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2586 gehört ihnen allen.
+
+Nature : personne

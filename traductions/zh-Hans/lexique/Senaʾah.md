@@ -18,15 +18,15 @@
 
 ## 鱼门
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时代，Sənāʾāh（瑟纳¯阿¯°）的子孙参加修建 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙。他们建造鱼门，架上横梁，再装门扇、门栓和门闩（*尼希米记* 3:3）。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时代，Sənāʾāh（瑟纳¯阿¯°）的子孙参加修建 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙。他们建造鱼门，架上横梁，再装门扇、门栓和门闩（*尼希米记* 3:3）。
 
 ## Binyāmin（比恩雅¯米恩）子孙里的一个名字
 
-[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派有两个人，和一个几乎一样的名字 Sənūʾāh 有关。一个是 [[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（荷¯达邬雅¯°；*历代志上* 9:7）。另一个是 [[Yehudah-second-sur-la-ville|Yəhūdāh]]（耶胡¯达¯°），他是城里的副长官（*尼希米记* 11:9）。我们不知道 Sənāʾāh（瑟纳¯阿¯°）和 Sənūʾāh 是不是同一个名字。
+[[Binyamin|Binyāmin]]（比恩雅¯米恩）支派有两个人，和一个几乎一样的名字 Sənūʾāh 有关。一个是 [[Hodawyah-pere-de-Meshullam|HōdawYāh]]（荷¯达邬雅¯°；*历代志上* 9:7）。另一个是 [[Yehudah-second-sur-la-ville|Yəhūdāh]]（耶胡¯达¯°），他是城里的副长官（*尼希米记* 11:9）。我们不知道 Sənāʾāh（瑟纳¯阿¯°）和 Sənūʾāh 是不是同一个名字。
 
 ## 另见
 
-儿女：[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（荷¯达邬雅¯°）和 [[Yehudah-second-sur-la-ville|Yəhūdāh]]（耶胡¯达¯°）。
+儿女：[[Hodawyah-pere-de-Meshullam|HōdawYāh]]（荷¯达邬雅¯°）和 [[Yehudah-second-sur-la-ville|Yəhūdāh]]（耶胡¯达¯°）。
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 ## Source
 
 5570 · סְנָאָה
+
+Nature : peuple · lieu

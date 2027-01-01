@@ -12,7 +12,7 @@ El casco: lo que va «alrededor de la cabeza». La palabra (*perikefalaia* / π�
 
 Aquí solo sirve de imagen, dos veces, y las dos con la liberación. «*Reciban la* perikefalaian *de la liberación*», dice la carta a los Efesios (*Efesios* 6:17). A los tesalonicenses, [[Shaʾul-de-Tarsos|Shāʾūl]] les habla de ponerse «*por* perikefalaian, *la esperanza de la liberación*» (*1 Tesalonicenses* 5:8).
 
-La imagen viene de [[Yeshaʿyahu|Yəshaʿyāhū]]. Allí es **YHWH** quien se arma: se viste la **tsədāqāh** como una coraza, con «*un casco de liberación en la cabeza*» (*Isaías* 59:17). El hebreo dice *kōvaʿ*, y la Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *perikefalaia*.
+La imagen viene de [[Yeshaʿyahu|YəshaʿYāhū]]. Allí es **YHWH** quien se arma: se viste la **tsədāqāh** como una coraza, con «*un casco de liberación en la cabeza*» (*Isaías* 59:17). El hebreo dice *kōvaʿ*, y la Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *perikefalaia*.
 
 ## Cómo lo sabemos
 

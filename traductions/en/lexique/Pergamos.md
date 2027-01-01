@@ -22,7 +22,7 @@ A man was killed there, [[Antipas|Antipas]]. The others held firm.
 
 ## The white pebble
 
-A reproach follows. Some hold to the teaching of [[Bilʿam|Bilʿām]], who had shown [[Balaq|Bālāq]] how to make the sons of [[Yisraʾel|Yisřāʾél]] fall (2:14). It is a matter of eating meat offered to idols, and of sexual misconduct.
+A reproach follows. Some hold to the teaching of [[Bilʿam|Bilʿām]], who had shown [[Balaq|Bālāq]] how to make the sons of [[Yisraʾel|YisřāʾÉl]] fall (2:14). It is a matter of eating meat offered to idols, and of sexual misconduct.
 
 To the one who comes out the winner, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promises a white pebble. A new **shém** is written on it, a name “*that no one knows except the one who receives it*” (2:17).
 
@@ -41,3 +41,5 @@ The one who is killed there: [[Antipas|Antipas]]. The two names from long ago: [
 G4010 · Πέργαμος
 
 This name comes to us only from the Greek.
+
+Nature : lieu

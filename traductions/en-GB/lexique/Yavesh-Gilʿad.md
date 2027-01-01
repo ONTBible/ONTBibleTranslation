@@ -16,7 +16,7 @@
 
 ## The town that did not come
 
-The tribes of [[Yisraʾel|Yisřāʾél]] have made war on one of their own, [[Binyamin|Binyāmin]], and have almost destroyed it. No one came from [[Yavesh|Yāvésh]] to join them. To punish it, twelve thousand men are sent to kill its inhabitants. Four hundred girls are spared. They are given to the men of [[Binyamin|Binyāmin]] who are left (*Judges* 21:8-14).
+The tribes of [[Yisraʾel|YisřāʾÉl]] have made war on one of their own, [[Binyamin|Binyāmin]], and have almost destroyed it. No one came from [[Yavesh|Yāvésh]] to join them. To punish it, twelve thousand men are sent to kill its inhabitants. Four hundred girls are spared. They are given to the men of [[Binyamin|Binyāmin]] who are left (*Judges* 21:8-14).
 
 ## The right eye
 
@@ -51,3 +51,5 @@ A man named [[Yavesh|Yāvésh]], father of [[Shallum-fils-de-Yavesh|Shallūm]].
 ## Source
 
 3003 · יָבֵשׁ גִּלְעָד
+
+Nature : lieu

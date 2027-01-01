@@ -41,7 +41,7 @@ Man kann das auch anders lesen. Ramban sieht hier im dreizehnten Jahrhundert den
 
 ## Wenn die Wörter die Seite wechseln
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] klagt später die an, „*die zum řaʿ sagen: tōv, und zum tōv: řaʿ, und die aus dem* ḥoshèkh *eine* ʾōř *machen*“ (Jesaja 5:20). Wenn jeder auf dem Platz des Richters sitzt, können die beiden Wörter vertauscht werden.
+[[Yeshaʿyahu|YəshaʿYāhū]] klagt später die an, „*die zum řaʿ sagen: tōv, und zum tōv: řaʿ, und die aus dem* ḥoshèkh *eine* ʾōř *machen*“ (Jesaja 5:20). Wenn jeder auf dem Platz des Richters sitzt, können die beiden Wörter vertauscht werden.
 
 ## Woher wir das wissen
 

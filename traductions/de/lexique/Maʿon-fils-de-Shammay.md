@@ -32,3 +32,5 @@ Das Haus: [[Shammay-fils-de-Reqem|Shammay]], der Vater.
 — · מָעוֹן
 
 Die Nummer 4584 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

@@ -1,4 +1,4 @@
-# Shəmaʿyāh, chef des fils d'ʾĔlītsāfān
+# ShəmaʿYāh, chef des fils d'ʾĔlītsāfān
 
 ## Prononciation
 
@@ -11,36 +11,36 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Une famille montée en rang
 
-Shəmaʿyāh conduit deux cents hommes, les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chroniques* 15:8). Au désert, cet [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] était à la tête de toutes les familles de [[Qehat|Qəhāth]], celles qui gardaient le coffre de **YHWH** (*Nombres* 3:30-31). Bien plus tard, ses descendants forment un groupe à part, avec leur propre **sař**, leur chef. [[Dawid|Dāwid]] demande à Shəmaʿyāh et aux siens de se préparer, puis de faire monter le coffre à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:11-12).
+ShəmaʿYāh conduit deux cents hommes, les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chroniques* 15:8). Au désert, cet [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] était à la tête de toutes les familles de [[Qehat|Qəhāth]], celles qui gardaient le coffre de **YHWH** (*Nombres* 3:30-31). Bien plus tard, ses descendants forment un groupe à part, avec leur propre **sař**, leur chef. [[Dawid|Dāwid]] demande à ShəmaʿYāh et aux siens de se préparer, puis de faire monter le coffre à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:11-12).
 
 ## Le même nom
 
 20 autres personnes le portent.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh de la famille d'ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh de la seconde famille de Ḥāřim]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh, descendant de Yədūthūn]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, envoyé vers ʾIddō]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh, fils de Dəlāyāh]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, fils de Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, fils de Mattanyāh]]
-- [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh, fils de Yōʾél]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, fils de ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, fils de Ḥashshūv]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh, gardien de la porte de l'Orient]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén de la famille de Ḥāřim]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh, kohén revenu de Bāvèl]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, le Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh, le scribe des vingt-quatre tours]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, musicien à la fête du mur]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ au temps de Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, présent à la fête du mur]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, père de Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, père de Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh de la famille d'ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh de la seconde famille de Ḥāřim]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh, descendant de Yədūthūn]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, envoyé vers ʾIddō]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh, fils de DəlāYāh]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, fils de Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, fils de MattanYāh]]
+- [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh, fils de YōʾÉl]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, fils de ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, fils de Ḥashshūv]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh, gardien de la porte de l'Orient]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén de la famille de Ḥāřim]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh, kohén revenu de Bāvèl]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, le Nèḥĕlāmī]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh, le scribe des vingt-quatre tours]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, musicien à la fête du mur]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ au temps de Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, présent à la fête du mur]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, père de Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, père de Ḥattūsh]]
 
 ## D'où nous le savons
 
@@ -54,3 +54,5 @@ Shəmaʿyāh conduit deux cents hommes, les fils d'[[ʾElitsafan-fils-de-ʿUzzi�
 — · שְׁמַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8098 est le leur à toutes.
+
+Nature : personne

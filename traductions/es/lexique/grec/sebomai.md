@@ -14,11 +14,11 @@ Ante lo que lo supera, alguien se detiene y no se atreve. Es el primer sentido g
 
 ### De labios para afuera
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*En vano me* sebontai, *enseñando como enseñanzas mandamientos* de **ʾănāshīm**» (*Mateo* 15:9; *Marcos* 7:7). El hebreo del versículo habla de **yiřʾāh**: su **yiřʾāh** hacia **YHWH** no es más que un mandamiento de hombres, aprendido (*Isaías* 29:13). No dice «en vano»: eso viene del texto griego.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retoma a [[Yeshaʿyahu|YəshaʿYāhū]]: «*En vano me* sebontai, *enseñando como enseñanzas mandamientos* de **ʾănāshīm**» (*Mateo* 15:9; *Marcos* 7:7). El hebreo del versículo habla de **yiřʾāh**: su **yiřʾāh** hacia **YHWH** no es más que un mandamiento de hombres, aprendido (*Isaías* 29:13). No dice «en vano»: eso viene del texto griego.
 
 ### Los que veneran a ʾĔlohīm
 
-Los otros ocho usos están en los Hechos. Seis veces, la palabra designa a personas, mujeres y hombres, por lo que veneran. [[Ludia]], vendedora de púrpura, es «sebomenē a **ʾĔlohīm**» (*Hechos de los Apóstoles* 16:14). En [[Thessalonike|Thessalonikē]], es «*una gran multitud de* sebomenōn [[Hellenes|Hellēnes]]» (*Hechos de los Apóstoles* 17:4). Se suele ver en ellos a **gōyim** atraídos por el **ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]]. Pero un versículo habla de «sebomenōn *prosélitos*» (*Hechos de los Apóstoles* 13:43), y el límite entre los dos grupos no es claro.
+Los otros ocho usos están en los Hechos. Seis veces, la palabra designa a personas, mujeres y hombres, por lo que veneran. [[Ludia]], vendedora de púrpura, es «sebomenē a **ʾĔlohīm**» (*Hechos de los Apóstoles* 16:14). En [[Thessalonike|Thessalonikē]], es «*una gran multitud de* sebomenōn [[Hellenes|Hellēnes]]» (*Hechos de los Apóstoles* 17:4). Se suele ver en ellos a **gōyim** atraídos por el **ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]]. Pero un versículo habla de «sebomenōn *prosélitos*» (*Hechos de los Apóstoles* 13:43), y el límite entre los dos grupos no es claro.
 
 El mismo verbo vale para los otros cultos. En [[Efesos]], un platero se preocupa por [[Artemis|Artémis]], «*a la que toda* [[Asia]] *y el mundo habitado* sebetai» (*Hechos de los Apóstoles* 19:27).
 

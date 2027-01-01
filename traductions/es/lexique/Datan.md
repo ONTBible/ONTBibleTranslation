@@ -31,7 +31,7 @@ Más tarde se cuenta de nuevo la tribu de [[Reʾuven|Řəʾūvén]]. La lista se
 
 Su casa: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], su padre.
 
-Sus hermanos: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] y [[Nemuʾel|Nəmūʾél]].
+Sus hermanos: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] y [[Nemuʾel|NəmūʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Sus hermanos: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] y [[Nemuʾel|Nəmūʾ�
 ## Source
 
 1885 · דָּתָן
+
+Nature : personne

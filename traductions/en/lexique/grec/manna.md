@@ -6,7 +6,7 @@
 
 ## What the word says
 
-In the wilderness, one morning, the ground is covered with something fine. The sons of [[Yisraʾel|Yisřāʾél]] ask one another: “*mān hūʾ*”, “what is it?”, because “*they did not know what it was*” (*Exodus* 16:15). They call it (*mān* / מָן | *manna* / μάννα). Greek kept the word without translating it.
+In the wilderness, one morning, the ground is covered with something fine. The sons of [[Yisraʾel|YisřāʾÉl]] ask one another: “*mān hūʾ*”, “what is it?”, because “*they did not know what it was*” (*Exodus* 16:15). They call it (*mān* / מָן | *manna* / μάννα). Greek kept the word without translating it.
 
 It already had a *manna* of its own: the powder, the tiny grains of incense. The two words look alike, but the one in the wilderness comes from Hebrew.
 

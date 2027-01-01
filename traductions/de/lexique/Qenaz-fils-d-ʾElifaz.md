@@ -21,7 +21,7 @@ Am Ende des Kapitels findet man eine zweite Liste von Oberhäuptern, geordnet �
 
 Ist es derselbe Mann? Oder sind es Leute und ein Ort, die seinen Namen trugen, lange nach ihm? Die Liste sagt es nicht.
 
-Der Name ist auch über [[ʾEdom|ʾĔdōm]] hinausgewandert. Im Stamm [[Yehudah|Yəhūdāh]] wird [[ʿOtniʾel|ʿOthnīʾél]], der [[Yisraʾel|Yisřāʾél]] befreien wird, „*Sohn von Qənaz*“ genannt (*Richter* 1:13). Das ist ein anderer [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+Der Name ist auch über [[ʾEdom|ʾĔdōm]] hinausgewandert. Im Stamm [[Yehudah|Yəhūdāh]] wird [[ʿOtniʾel|ʿOthnīʾÉl]], der [[Yisraʾel|YisřāʾÉl]] befreien wird, „*Sohn von Qənaz*“ genannt (*Richter* 1:13). Das ist ein anderer [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Die Brüder: [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿt
 Zwei weitere Personen tragen ihn.
 
 - [[Qenaz-fils-de-ʾElah|Qənaz, Sohn von ʾÉlāh]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, Vater von ʿOthnīʾél]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, Vater von ʿOthnīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Zwei weitere Personen tragen ihn.
 — · קְנַז
 
 Mehrere Personen tragen diesen Namen; die Nummer 7073 gehört ihnen allen.
+
+Nature : personne

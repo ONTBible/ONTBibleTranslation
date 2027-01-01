@@ -19,7 +19,7 @@ Bees, birds, flies: in old Greek poetry, a crowd of creatures of one kind moving
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the Hebrew is most often (**gōy** / גּוֹי | *ethnos* / ἔθνος): 491 times out of 644. The tie is very close, because **gōy** becomes *ethnos* 96 times out of a hundred.
 
-**Gōy** is not an insult, and it does not leave out [[Yisraʾel|Yisřāʾél]]. **YHWH** promises [[ʾAvraham|ʾAvřāhām]]: “*I will make of you a great* **gōy**” (*Genesis* 12:2). In the wilderness, he says to the people: “*you will be for me a kingdom of* **kohănīm** *and a* **gōy** **qādōsh**” (*Exodus* 19:6). The first letter of [[Kefaʾ|Kéfāʾ]] takes up these words: “ethnos **qādōsh**” (*1 Peter* 2:9).
+**Gōy** is not an insult, and it does not leave out [[Yisraʾel|YisřāʾÉl]]. **YHWH** promises [[ʾAvraham|ʾAvřāhām]]: “*I will make of you a great* **gōy**” (*Genesis* 12:2). In the wilderness, he says to the people: “*you will be for me a kingdom of* **kohănīm** *and a* **gōy** **qādōsh**” (*Exodus* 19:6). The first letter of [[Kefaʾ|Kéfāʾ]] takes up these words: “ethnos **qādōsh**” (*1 Peter* 2:9).
 
 ### The others
 

@@ -26,3 +26,5 @@ Otro servidor del mismo palacio se llama [[Bigtan|Bigthān]]. Guardará la puert
 ## Source
 
 903 · בִּגְתָא
+
+Nature : personne

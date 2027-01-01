@@ -39,3 +39,5 @@ Celle dont il est le titre : [[Devorah|Dəvōřāh]]. Les torches : [[Gidʿōn]]
 3941 · לַפִּידוֹת
 
 Le **shém** porte son propre numéro ; le mot ordinaire, *lappīd*, la torche, porte le 3940.
+
+Nature : personne

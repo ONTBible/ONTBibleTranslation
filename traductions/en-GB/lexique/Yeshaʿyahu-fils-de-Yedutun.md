@@ -1,4 +1,4 @@
-# Yəshaʿyāhū, son of Yədūthūn
+# YəshaʿYāhū, son of Yədūthūn
 
 ## Pronunciation
 
@@ -12,23 +12,23 @@
 
 ## The **Shém**
 
-(*Yəshaʿyāhū* / יְשַׁעְיָהוּ) means “deliverance of Yāhū”. *Yāhū* is a short form of **YHWH**.
+(*YəshaʿYāhū* / יְשַׁעְיָהוּ) means “deliverance of Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## The same name as the great nāvīʾ
 
-Long after Dāwid, a **nāvīʾ**, a man who carries the word of **YHWH**, will also be called [[Yeshaʿyahu|Yəshaʿyāhū]]. A whole book bears his name. This one is a musician. He is the third son of [[Yedutun|Yədūthūn]], who plays the lyre and directs his sons (*1 Chronicles* 25:3). The lot gives him the eighth turn of singing. He holds it with eleven other men of his family (*1 Chronicles* 25:15).
+Long after Dāwid, a **nāvīʾ**, a man who carries the word of **YHWH**, will also be called [[Yeshaʿyahu|YəshaʿYāhū]]. A whole book bears his name. This one is a musician. He is the third son of [[Yedutun|Yədūthūn]], who plays the lyre and directs his sons (*1 Chronicles* 25:3). The lot gives him the eighth turn of singing. He holds it with eleven other men of his family (*1 Chronicles* 25:15).
 
 ## See also
 
 House: [[Yedutun|Yədūthūn]], the father.
 
-Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]] and [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Brothers: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]] and [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yeshaʿyahu|Yəshaʿyāhū, son of ʾĀmōts]]
+- [[Yeshaʿyahu|YəshaʿYāhū, son of ʾĀmōts]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · יְשַׁעְיָהוּ
 
 Several people bear this name; the number 3470 belongs to all of them.
+
+Nature : personne

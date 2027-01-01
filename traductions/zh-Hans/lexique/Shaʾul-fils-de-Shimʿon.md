@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shāʾūl* / שָׁאוּל）（沙¯乌¯勒）。这个名字的意思是“求来的”。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）也叫这个名字。
+（*Shāʾūl* / שָׁאוּל）（沙¯乌¯勒）。这个名字的意思是“求来的”。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）也叫这个名字。
 
 ## Kənaʿan（柯纳亚恩）女人的儿子
 
@@ -26,7 +26,7 @@
 
 父母：父亲 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩），母亲 [[ha-Kenaʿanit-mere-de-Shaʾul|ha-Kənaʿănīth]]（哈-柯纳亚˘尼¯思）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[ʾOhad]]（奥哈德）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（雅¯辉¯恩）和 [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（择喇合）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[ʾOhad]]（奥哈德）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（雅¯辉¯恩）和 [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（择喇合）。
 
 儿子：[[Shallum-fils-de-Shaʾul|Shallum]]（沙勒鲁姆）。
 
@@ -36,7 +36,7 @@
 
 - [[Shaʾul-de-Tarsos|Tarsos（塔洱索斯）的 Shāʾūl（沙¯乌¯勒）]]
 - [[Shaʾul-fils-de-Qish|Shāʾūl（沙¯乌¯勒），Qīsh（季¯什）的儿子]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl（沙¯乌¯勒），ʿUzziyyāh（伍兹济伊雅¯°）的儿子]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl（沙¯乌¯勒），ʿUzziYYāh（伍兹济伊雅¯°）的儿子]]
 - [[Shaʾul-melekh-d-ʾEdom|Shāʾūl（沙¯乌¯勒），ʾĔdōm（艾˘多¯姆）的 mèlèkh（麦列赫）]]
 
 ## 我们从哪里知道
@@ -50,3 +50,5 @@
 — · שָׁאוּל
 
 叫这个名字的不止一个人；编号 7586 是他们共用的。
+
+Nature : personne

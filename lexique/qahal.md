@@ -29,7 +29,7 @@ Il arrive que personne n'ait appelé. Au pied même du [[Sinai|Sīnay]], le peup
 
 ## Il ne dit pas si l'on s'assemble pour le bien
 
-Le mot est plus large que le culte. C'est aussi une foule qui avance : « *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver [[Yisraʾel|Yisřāʾél]] (Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même celui des **řəfāʾīm**, les morts (Proverbes 21:16).
+Le mot est plus large que le culte. C'est aussi une foule qui avance : « *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver [[Yisraʾel|YisřāʾÉl]] (Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même celui des **řəfāʾīm**, les morts (Proverbes 21:16).
 
 ==Ce qui fait la valeur du rassemblement, c'est celui à qui il est.== D'où l'expression *qəhal YHWH*, le ==qāhāl== de **YHWH** (Nombres 16:3).
 

@@ -36,7 +36,7 @@ Hădad（哈˘达德）在那里长大。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh
 另有两个人也叫这个名字。
 
 - [[Hadad-fils-de-Bedad|Hădad（哈˘达德），Bədad（伯达德）的儿子]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad（哈˘达德），Məhétavʾél（默亥塔弗埃勒）的丈夫]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad（哈˘达德），MəhétavʾÉl（默亥塔弗埃勒）的丈夫]]
 
 ## 我们从哪里知道
 
@@ -50,3 +50,5 @@ Hădad（哈˘达德）在那里长大。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh
 — · הֲדַד
 
 叫这个名字的不止一个人；编号 1908 是他们共用的。
+
+Nature : personne

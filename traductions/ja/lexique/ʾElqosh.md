@@ -33,3 +33,5 @@
 ## Source
 
 512 · אֶלְקֹשִׁי
+
+Nature : lieu

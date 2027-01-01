@@ -30,7 +30,7 @@ Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], au soir
 
 ## Le chapitre des mauvais bergers
 
-Le verbe et son participe paraissent ==trente et une fois== dans un seul chapitre, *Ézéchiel* 34. **YHWH** y parle contre les **řoʿīm** de [[Yisraʾel|Yisřāʾél]], ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau (34:2-3). Puis il dit : « *me voici, moi, et je chercherai mes brebis* » (34:11).
+Le verbe et son participe paraissent ==trente et une fois== dans un seul chapitre, *Ézéchiel* 34. **YHWH** y parle contre les **řoʿīm** de [[Yisraʾel|YisřāʾÉl]], ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau (34:2-3). Puis il dit : « *me voici, moi, et je chercherai mes brebis* » (34:11).
 
 C'est la mesure du mot. Un **řoʿèh** se juge à ==ce que devient le troupeau==, non à ce que le troupeau lui rapporte.
 
@@ -53,7 +53,11 @@ L'ONT compte dans le **nāvīʾ** cinq dimensions : le **řoʿèh**, le **shāl�
 - [[Gad-le-naviʾ|Gād]] est « *le* **nāvīʾ**, *le* **ḥozèh** *de [[Dawid|Dāwid]]* » (*2 Samuel* 24:11).
 - Chez Ésaïe, celui qui annonce est aussi envoyé (*Ésaïe* 61:1).
 
-[[Hosheaʿ|Hōshéaʿ]], lui, passe du berger au **nāvīʾ** avec un seul verbe. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], pour une **ʾishshāh**, « *garda* » les troupeaux de [[Lavan|Lāvān]] ; et [[Yisraʾel|Yisřāʾél]], « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+[[Hosheaʿ|Hōshéaʿ]], lui, passe du berger au **nāvīʾ** avec un seul verbe. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], pour une **ʾishshāh**, « *garda* » les troupeaux de [[Lavan|Lāvān]] ; et [[Yisraʾel|YisřāʾÉl]], « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+
+## Le pluriel
+
+Au pluriel : **řoʿīm**.
 
 ## D'où nous le savons
 
@@ -63,7 +67,7 @@ L'ONT compte dans le **nāvīʾ** cinq dimensions : le **řoʿèh**, le **shāl�
 
 ## Formes
 
-roʿim · roʿeh tsoʾn · Roʿeh
+roʿeh tsoʾn · Roʿeh
 
 ## Source
 

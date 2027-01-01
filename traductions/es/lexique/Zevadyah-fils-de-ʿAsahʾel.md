@@ -1,4 +1,4 @@
-# Zəvadyāh, hijo de ʿĂsāhʾél
+# ZəvadYāh, hijo de ʿĂsāhʾÉl
 
 ## Pronunciación
 
@@ -10,25 +10,25 @@
 
 ## El **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha hecho un don». *Yāh* es una forma corta de **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) significa «Yāh ha hecho un don». *Yāh* es una forma corta de **YHWH**.
 
 ## En el lugar de su padre
 
-Su padre [[ʿAsahʾel|ʿĂsāhʾél]] corría rápido «*como una gacela en los campos*» (*2 Samuel* 2:18). Murió joven. Perseguía a [[ʾAvner|ʾAvnéř]], el general enemigo, que lo golpeó con la lanza (*2 Samuel* 2:23). El nombre de [[ʿAsahʾel|ʿĂsāhʾél]] sigue sin embargo en la lista de los comandantes del ejército, para el cuarto mes. El texto añade: «*y Zəvadyāh, su hijo, después de él*» (*1 Crónicas* 27:7). Es, pues, el hijo quien manda a los 24 000 hombres.
+Su padre [[ʿAsahʾel|ʿĂsāhʾÉl]] corría rápido «*como una gacela en los campos*» (*2 Samuel* 2:18). Murió joven. Perseguía a [[ʾAvner|ʾAvnéř]], el general enemigo, que lo golpeó con la lanza (*2 Samuel* 2:23). El nombre de [[ʿAsahʾel|ʿĂsāhʾÉl]] sigue sin embargo en la lista de los comandantes del ejército, para el cuarto mes. El texto añade: «*y ZəvadYāh, su hijo, después de él*» (*1 Crónicas* 27:7). Es, pues, el hijo quien manda a los 24 000 hombres.
 
 ## Ver también
 
-Su casa: [[ʿAsahʾel|ʿĂsāhʾél]], su padre.
+Su casa: [[ʿAsahʾel|ʿĂsāhʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, hijo de ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, hijo de Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, hijo de Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, hijo de Yəřoḥām]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén de la familia de ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, hijo de ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, hijo de Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, hijo de MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, hijo de Yəřoḥām]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén de la familia de ʾImméř]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras cinco personas lo llevan.
 — · זְבַדְיָה
 
 Varias personas llevan este nombre; el número 2069 es el de todas ellas.
+
+Nature : personne

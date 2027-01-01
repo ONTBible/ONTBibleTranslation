@@ -11,7 +11,7 @@
 
 Respetar lo que se le debe a lo divino, y también a los padres: los griegos ponen las dos cosas bajo la palabra (*hosiotēs* / ὁσιότης). Es la cualidad del que es *hosios*, fiel a la ley divina.
 
-En sus dos usos de aquí, ==camina junto a la **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] canta el juramento que nos concede servir a **ʾĔlohīm** sin miedo, «*en la* hosiotēti *y la* **tsədāqāh**, *delante de él, todos nuestros días*» (*Lucas* 1:75).
+En sus dos usos de aquí, ==camina junto a la **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] canta el juramento que nos concede servir a **ʾĔlohīm** sin miedo, «*en la* hosiotēti *y la* **tsədāqāh**, *delante de él, todos nuestros días*» (*Lucas* 1:75).
 
 *Efesios* invierte el orden de las dos palabras. Hay que vestirse del hombre nuevo, «*creado según* **ʾĔlohīm** *en la* **tsədāqāh** *y la* hosiotēti *de la verdad*» (*Efesios* 4:24). «De la verdad» puede referirse a las dos cualidades, o solo a la última.
 

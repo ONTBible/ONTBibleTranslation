@@ -47,3 +47,5 @@ Then [[Mefivoshet|Məfīvoshèth]] appears. He has washed neither his feet nor h
 ## Source
 
 6717 · צִיבָא
+
+Nature : personne

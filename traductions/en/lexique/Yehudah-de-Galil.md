@@ -16,7 +16,7 @@
 
 The Romans are counting the people of the country. It is at this moment that Yəhūdāh, a man from [[Galil|Gālīl]], rises up and draws a crowd after him (*Acts of the Apostles* 5:37).
 
-It is [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], a teacher of the *tōřāh*, who tells this before the great council of [[Yerushalayim|Yəřūshālayim]]. He adds it to a first example, that of [[Teudas|Theudas]]. Yəhūdāh too perished, and all those who followed him were scattered. The text does not say how he died.
+It is [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], a teacher of the *tōřāh*, who tells this before the great council of [[Yerushalayim|Yəřūshālayim]]. He adds it to a first example, that of [[Teudas|Theudas]]. Yəhūdāh too perished, and all those who followed him were scattered. The text does not say how he died.
 
 ## In Greek
 
@@ -54,3 +54,5 @@ Eleven other people bear it.
 G2455 · Ἰούδας
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

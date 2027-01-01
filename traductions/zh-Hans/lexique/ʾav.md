@@ -64,7 +64,7 @@
 
 ## Formes
 
-ʾav · ʾavi · ʾavot · ʾavotekha · ʾav hamon goyim
+ʾav · ʾavi · ʾav hamon goyim
 
 ## Source
 

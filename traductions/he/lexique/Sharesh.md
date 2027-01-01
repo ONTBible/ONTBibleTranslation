@@ -34,3 +34,5 @@
 ## Source
 
 8329 · שָׁרֶשׁ
+
+Nature : personne

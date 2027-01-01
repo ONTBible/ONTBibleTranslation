@@ -11,7 +11,7 @@
 
 The name of an office is one thing, the man who holds it another. The man is the *hiereus*, the **kohén**. His office, with its rights and its turns of service, is the (*hierateia* / ἱερατεία).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is on duty at the Temple. “*According to the custom of the* hierateias, *it fell to him by lot to go into the sanctuary of the Lord and burn the incense there*” (*Luke* 1:9). He does not choose his task: it is drawn by lot.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is on duty at the Temple. “*According to the custom of the* hierateias, *it fell to him by lot to go into the sanctuary of the Lord and burn the incense there*” (*Luke* 1:9). He does not choose his task: it is drawn by lot.
 
 The letter to the Hebrews recalls another side of the office: “*those of the sons of* [[Lewi-fils-de-Yaʿaqov|Léwī]] *who receive the* hierateian *have a command to collect the tithe from the people, according to the* Tōřāh” (*Hebrews* 7:5). You receive it, and you are born into the family that receives it.
 

@@ -43,3 +43,5 @@ Ses enfants : [[ʾArmoni|ʾAřmonī]] et [[Mefivoshet-fils-de-Shaʾul|Məfivosh�
 ## Source
 
 7532 · רִצְפָּה
+
+Nature : personne

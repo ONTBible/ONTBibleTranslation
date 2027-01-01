@@ -1,4 +1,4 @@
-# Yəhōḥānān, hijo de Tōviyyāh
+# Yəhōḥānān, hijo de TōviYYāh
 
 ## Pronunciación
 
@@ -15,26 +15,26 @@
 
 ## Un matrimonio bien situado
 
-A su padre [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] lo llaman «*el [[ʿAmmon|ʿAmmonī]]*», del pueblo de [[ʿAmmon|ʿAmmōn]] (*Nehemías* 2:10). Combate las obras de la muralla. Su hijo, sin embargo, lleva un nombre que habla de **YHWH**.
+A su padre [[Toviyyah-l-ʿAmmoni|TōviYYāh]] lo llaman «*el [[ʿAmmon|ʿAmmonī]]*», del pueblo de [[ʿAmmon|ʿAmmōn]] (*Nehemías* 2:10). Combate las obras de la muralla. Su hijo, sin embargo, lleva un nombre que habla de **YHWH**.
 
-Yəhōḥānān se casó con la hija de [[Meshullam-fils-de-Berekhyah|Məshullām]], un hombre que reparó dos tramos de esa misma muralla (*Nehemías* 3:4 y 3:30). ==La familia del enemigo y la de un constructor ya no son más que una.== Por matrimonios así, mucha gente de [[Yehudah|Yəhūdāh]] está ligada a [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] por juramento (*Nehemías* 6:18).
+Yəhōḥānān se casó con la hija de [[Meshullam-fils-de-Berekhyah|Məshullām]], un hombre que reparó dos tramos de esa misma muralla (*Nehemías* 3:4 y 3:30). ==La familia del enemigo y la de un constructor ya no son más que una.== Por matrimonios así, mucha gente de [[Yehudah|Yəhūdāh]] está ligada a [[Toviyyah-l-ʿAmmoni|TōviYYāh]] por juramento (*Nehemías* 6:18).
 
 ## Ver también
 
-Su casa: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], su padre.
+Su casa: [[Toviyyah-l-ʿAmmoni|TōviYYāh]], su padre.
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de MəshèlèmYāhū]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, presente en la fiesta de la muralla]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras ocho personas lo llevan.
 — · יְהוֹחָנָן
 
 Varias personas llevan este nombre; el número 3076 es el de todas ellas.
+
+Nature : personne

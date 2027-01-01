@@ -23,14 +23,14 @@ Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Lewi|Léwī]]（レ゚ーウ�
 
 - [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（ヨーザーヴァーㇳ゙）、Yéshūaʿ（イェーシューァʿ）の息子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（ヨーザーヴァーㇳ゙）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の二人目]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@ Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Lewi|Léwī]]（レ゚ーウ�
 — · יוֹזָבָד
 
 この名を持つ人は何人もいます。3107番は、その全員に共通の番号です。
+
+Nature : personne

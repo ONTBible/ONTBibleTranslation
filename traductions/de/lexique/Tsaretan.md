@@ -44,3 +44,5 @@ Das andere Ende der Gießerei: [[Sukkot|Sukkōth]]. Der die Bronze gießt: [[Ḥ
 ## Source
 
 6891 · צָרְתָן
+
+Nature : lieu

@@ -36,3 +36,5 @@ Brothers and sisters: [[Tafat|Tāfath]] and [[Reḥavʿam|Řəḥavʿām]].
 — · בָּשְׂמַת
 
 The number 1315 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

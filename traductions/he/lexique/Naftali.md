@@ -61,3 +61,5 @@
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

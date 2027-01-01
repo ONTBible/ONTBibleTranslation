@@ -34,3 +34,5 @@ Ses enfants : [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shū�
 ## Source
 
 6690 · צוֹפַח
+
+Nature : personne

@@ -28,7 +28,7 @@
 
 ## あわせて読む
 
-両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Leʾah|Léʾāh]]（レ゚ーアー）。
+両親：父[[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（イィㇲラーエーㇽ゚）、母[[Leʾah|Léʾāh]]（レ゚ーアー）。
 
 兄弟：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[Dan-fils-de-Yaʿaqov|Dān]]（ダーン）、[[Naftali|Naftālī]]（ナㇷターリ゚ー）、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）、[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
@@ -41,3 +41,5 @@
 ## Source
 
 1783 · דִּינָה
+
+Nature : personne

@@ -25,3 +25,5 @@ Kařkas wird nur hier genannt. Mit den sechs anderen soll er [[Washti|Washtī]] 
 ## Source
 
 3752 · כַּרְכַּס
+
+Nature : personne

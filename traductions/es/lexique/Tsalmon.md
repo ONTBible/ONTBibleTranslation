@@ -28,3 +28,5 @@ La otra lista da en el mismo lugar a «*ʿĪlay el [[ʾAḥoaḥ|ʾĂḥōḥī]
 — · צַלְמוֹן
 
 El número 6756 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

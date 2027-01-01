@@ -1,4 +1,4 @@
-# ʿĂmasyāh
+# ʿĂmasYāh
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*ʿĂmasyāh* / עֲמַסְיָה) bedeutet „Yāh hat aufgeladen“, von *ʿāmas*, jemandem eine Last auflegen. Yāh ist eine Kurzform von **YHWH**.
+(*ʿĂmasYāh* / עֲמַסְיָה) bedeutet „Yāh hat aufgeladen“, von *ʿāmas*, jemandem eine Last auflegen. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Freiwillige
 
-Fünf Männer befehligen das Heer des **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. Bei den anderen gibt das Buch vor allem einen Namen und eine Zahl. Von ʿĂmasyāh, Sohn von [[Zikhri-pere-de-ʿAmasyah|Zikhřī]], sagt es eines mehr: Er ist „*der, der sich **YHWH** von sich aus angeboten hat*“ (*2. Chronik* 17:16).
+Fünf Männer befehligen das Heer des **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. Bei den anderen gibt das Buch vor allem einen Namen und eine Zahl. Von ʿĂmasYāh, Sohn von [[Zikhri-pere-de-ʿAmasyah|Zikhřī]], sagt es eines mehr: Er ist „*der, der sich **YHWH** von sich aus angeboten hat*“ (*2. Chronik* 17:16).
 
 Niemand hat ihn also gezwungen. Der Text erzählt nicht, bei welcher Gelegenheit er sich angeboten hat, und auch nicht, was er gegeben hat. Zweihunderttausend Kämpfer sind bei ihm.
 
@@ -30,3 +30,5 @@ Das Haus: [[Zikhri-pere-de-ʿAmasyah|Zikhřī]], der Vater.
 ## Source
 
 6007 · עֲמַסְיָה
+
+Nature : personne

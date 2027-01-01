@@ -15,7 +15,7 @@
 
 ## Ein Name, der vor der Geburt geschrieben wird
 
-**YHWH** verlangt von [[Yeshaʿyahu|Yəshaʿyāhū]], eine große Tafel zu nehmen und diese vier Wörter darauf zu schreiben, in gewöhnlichen Buchstaben, die jeder lesen kann. Zwei zuverlässige Männer dienen als Zeugen.
+**YHWH** verlangt von [[Yeshaʿyahu|YəshaʿYāhū]], eine große Tafel zu nehmen und diese vier Wörter darauf zu schreiben, in gewöhnlichen Buchstaben, die jeder lesen kann. Zwei zuverlässige Männer dienen als Zeugen.
 
 Erst danach wird ein Sohn empfangen und geboren. **YHWH** sagt: Nenne ihn so. Bevor das Kind „*mein Vater*“ und „*meine Mutter*“ sagen kann, wird man die Reichtümer von [[Dammeseq|Dammèsèq]] und die Beute von [[Shomron|Shoməřōn]] vor den **mèlèkh** von [[ʾAssur|ʾAshshūř]] tragen (*Jesaja* 8:4). Das sind die beiden Städte, die damals [[Yerushalayim|Yəřūshālayim]] bedrohten. ==Man braucht nur zuzusehen, wie das Kind wächst, um zu wissen, wie viel Zeit ihnen noch bleibt.==
 
@@ -27,3 +27,5 @@ Erst danach wird ein Sohn empfangen und geboren. **YHWH** sagt: Nenne ihn so. Be
 ## Source
 
 4122 · מַהֵר שָׁלָל חָשׁ בַּז
+
+Nature : personne

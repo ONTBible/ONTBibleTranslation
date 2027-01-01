@@ -45,3 +45,5 @@
 ## Source
 
 635 · אֶסְתֵּר
+
+Nature : personne

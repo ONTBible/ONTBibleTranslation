@@ -30,7 +30,7 @@ Das alte Griechisch hatte für die Richtung ein anderes Wort, *poi*: wohin? So t
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *pou* vor allem eine Familie kleiner Wörter wieder, die alle „wo?“ fragen. Das erste ist (*ʾayyéh* / אַיֵּה | *pou* / ποῦ), an 42 von 87 Stellen. Wo das Hebräische dieses Wort hat, setzt das Griechische fast immer *pou*.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] ruft es am Ufer des [[Yarden|Yařdén]], den Mantel seines Meisters in der Hand: „*Wo ist* **YHWH**, der **ʾĔlohīm** von [[ʾEliyyahu|ʾÉliyyāhū]] […] *?*“ (*2. Könige* 2:14). Er schlägt auf das Wasser, und es teilt sich.
+[[ʾElishaʿ|ʾĔlīshāʿ]] ruft es am Ufer des [[Yarden|Yařdén]], den Mantel seines Meisters in der Hand: „*Wo ist* **YHWH**, der **ʾĔlohīm** von [[ʾEliyyahu|ʾÉliYYāhū]] […] *?*“ (*2. Könige* 2:14). Er schlägt auf das Wasser, und es teilt sich.
 
 ## Woher wir das wissen
 

@@ -1,4 +1,4 @@
-# Shəfatyāh（舍法特雅¯°），Shəlomoh（舍罗摩°）仆役的祖先
+# ShəfatYāh（舍法特雅¯°），Shəlomoh（舍罗摩°）仆役的祖先
 
 ## 读音
 
@@ -10,21 +10,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəfatyāh* / שְׁפַטְיָה）（舍法特雅¯°）的意思是“**YHWH** 审判了”：他为某个人主持了公道。
+（*ShəfatYāh* / שְׁפַטְיָה）（舍法特雅¯°）的意思是“**YHWH** 审判了”：他为某个人主持了公道。
 
 ## 这一行里唯一看得明白的名字
 
-归来名单的开头，有一个很大的 [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]（舍法特雅¯°）家族，372 人（*以斯拉记* 2:4）。这一家是另一家。它出自 [[Shelomoh|Shəlomoh]]（舍罗摩°）王的仆人，写在后面很远的地方，在 [[Ḥattil|Ḥattīl]]（海特提¯勒）家前面（*以斯拉记* 2:57；*尼希米记* 7:59）。它周围的名字，不是少见，就是外族的。它的名字里却带着 **YHWH** 的名字。
+归来名单的开头，有一个很大的 [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]]（舍法特雅¯°）家族，372 人（*以斯拉记* 2:4）。这一家是另一家。它出自 [[Shelomoh|Shəlomoh]]（舍罗摩°）王的仆人，写在后面很远的地方，在 [[Ḥattil|Ḥattīl]]（海特提¯勒）家前面（*以斯拉记* 2:57；*尼希米记* 7:59）。它周围的名字，不是少见，就是外族的。它的名字里却带着 **YHWH** 的名字。
 
 ## 同名的人
 
 另有五个人也叫这个名字。
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh（舍法特雅¯°），回归的 372 个男人的祖先]]
-- [[Shefatyah-fils-de-Dawid|Shəfatyāh（舍法特雅¯°），Dāwid（达¯威德）的儿子]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh（舍法特雅¯°），Mahălalʾél（玛哈˘拉勒埃勒）的儿子]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh（舍法特雅¯°），Mattān（玛特塔¯恩）的儿子]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh（舍法特雅¯°），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh（舍法特雅¯°），回归的 372 个男人的祖先]]
+- [[Shefatyah-fils-de-Dawid|ShəfatYāh（舍法特雅¯°），Dāwid（达¯威德）的儿子]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh（舍法特雅¯°），MahălalʾÉl（玛哈˘拉勒埃勒）的儿子]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh（舍法特雅¯°），Mattān（玛特塔¯恩）的儿子]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh（舍法特雅¯°），ŘəʿūʾÉl（叻伍¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 — · שְׁפַטְיָה
 
 叫这个名字的不止一个人；编号 8203 是他们共用的。
+
+Nature : personne

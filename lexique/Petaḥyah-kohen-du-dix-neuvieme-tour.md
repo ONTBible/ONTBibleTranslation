@@ -1,4 +1,4 @@
-# Pəthaḥyāh, kohén du dix-neuvième tour
+# PəthaḥYāh, kohén du dix-neuvième tour
 
 ## Prononciation
 
@@ -11,19 +11,19 @@
 
 ## Le **Shém**
 
-(*Pəthaḥyāh* / פְּתַחְיָה) veut dire « Yāh a ouvert ». Yāh est une forme courte de **YHWH**.
+(*PəthaḥYāh* / פְּתַחְיָה) veut dire « Yāh a ouvert ». Yāh est une forme courte de **YHWH**.
 
 ## Le dix-neuvième tour
 
-Le tirage au sort des **kohănīm** touche à sa fin. Le nom de Pəthaḥyāh sort en dix-neuvième (*1 Chroniques* 24:16). Être loin dans la liste ne change rien au travail : chaque groupe entre dans la maison de **YHWH** quand vient son tour, et suit la même règle, reçue d'[[ʾAharon|ʾAhăřon]] (*1 Chroniques* 24:19). Après l'exil, un [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] porte aussi ce nom (*Esdras* 10:23). Il n'est pas **kohén**.
+Le tirage au sort des **kohănīm** touche à sa fin. Le nom de PəthaḥYāh sort en dix-neuvième (*1 Chroniques* 24:16). Être loin dans la liste ne change rien au travail : chaque groupe entre dans la maison de **YHWH** quand vient son tour, et suit la même règle, reçue d'[[ʾAharon|ʾAhăřon]] (*1 Chroniques* 24:19). Après l'exil, un [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] porte aussi ce nom (*Esdras* 10:23). Il n'est pas **kohén**.
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh, Léwī marié à une étrangère]]
-- [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh, Léwī qui appelle à bénir]]
-- [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh, fils de Məshézavʾél]]
+- [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh, Léwī marié à une étrangère]]
+- [[Petaḥyah-Lewi-qui-appelle-à-benir|PəthaḥYāh, Léwī qui appelle à bénir]]
+- [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh, fils de MəshézavʾÉl]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · פְּתַחְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 6611 est le leur à toutes.
+
+Nature : personne

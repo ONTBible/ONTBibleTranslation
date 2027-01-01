@@ -1,4 +1,4 @@
-# ʿAmmīhūd（亚姆米¯胡¯德），Shəmūʾél（舍穆¯埃勒）的父亲
+# ʿAmmīhūd（亚姆米¯胡¯德），ShəmūʾÉl（舍穆¯埃勒）的父亲
 
 ## 读音
 
@@ -16,13 +16,13 @@
 
 ## 被选中的人的父亲
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）就要进入 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）了。得有人来分地，每个支派一个，**YHWH** 亲自把名单告诉了 [[Mosheh|Moshèh]]（摩榭°）。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的，是“*ʿAmmīhūd（亚姆米¯胡¯德）的儿子 [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*（舍穆¯埃勒）”（*民数记* 34:20）。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）就要进入 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）了。得有人来分地，每个支派一个，**YHWH** 亲自把名单告诉了 [[Mosheh|Moshèh]]（摩榭°）。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的，是“*ʿAmmīhūd（亚姆米¯胡¯德）的儿子 [[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]*（舍穆¯埃勒）”（*民数记* 34:20）。
 
 我们知道 ʿAmmīhūd（亚姆米¯胡¯德），只靠这一节。八节以后，另一个 [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]]（亚姆米¯胡¯德）是 [[Naftali|Naftālī]]（纳夫塔¯利¯）支派选出的首领的父亲。两个人除了名字，没有什么联系。
 
 ## 另见
 
-儿子：[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]（舍穆¯埃勒）。
+儿子：[[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl]]（舍穆¯埃勒）。
 
 ## 同名的人
 
@@ -30,7 +30,7 @@
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd（亚姆米¯胡¯德），Laʿdān（拉鄂达¯恩）的儿子]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd（亚姆米¯胡¯德），ʿOmřī（俄姆哩¯）的儿子]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（亚姆米¯胡¯德），Pədahʾél（珀达贺埃勒）的父亲]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd（亚姆米¯胡¯德），PədahʾÉl（珀达贺埃勒）的父亲]]
 - [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd（亚姆米¯胡¯德），Talmay（塔勒玛伊）的父亲]]
 
 ## 我们从哪里知道
@@ -44,3 +44,5 @@
 — · עַמִּיהוּד
 
 叫这个名字的不止一个人；编号 5989 是他们共用的。
+
+Nature : personne

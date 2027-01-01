@@ -18,7 +18,7 @@ The stories know the first two cases. Soldiers “exagousin” [[Yeshuaʿ-de-Nat
 
 The Septuagint, the Greek translation of the Hebrew Bible, lets us compare 105 uses. In 98, the Hebrew has (*yātsāʾ* / יָצָא | *exagō* / ἐξάγω), “to go out”, here “to bring out”.
 
-==This is a verb for the deliverance of the people.== Four of the twelve uses come back to it. [[Stefanos]] says of [[Mosheh|Moshèh]]: “*He is the one who* exēgagen *them*” (*Acts of the Apostles* 7:36). The letter to the Hebrews quotes [[Yirmeyahu|Yiřməyāhū]]: the day when, says **YHWH**, “*I took their hand to* exagagein *them from the land of* [[Mitsrayim|Mitsřayim]]” (*Hebrews* 8:9). Under this verb, the Hebrew of *Jeremiah* 31:32 does have *yātsāʾ*.
+==This is a verb for the deliverance of the people.== Four of the twelve uses come back to it. [[Stefanos]] says of [[Mosheh|Moshèh]]: “*He is the one who* exēgagen *them*” (*Acts of the Apostles* 7:36). The letter to the Hebrews quotes [[Yirmeyahu|YiřməYāhū]]: the day when, says **YHWH**, “*I took their hand to* exagagein *them from the land of* [[Mitsrayim|Mitsřayim]]” (*Hebrews* 8:9). Under this verb, the Hebrew of *Jeremiah* 31:32 does have *yātsāʾ*.
 
 ## How we know this
 

@@ -17,7 +17,7 @@ Está en el extremo del septentrión del país, al pie del [[Ḥermon|Ḥèřmō
 
 ## La pregunta en el camino
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] camina con sus discípulos hacia los pueblos de los alrededores. Por el camino les pregunta: «*¿Quién dice la gente que soy yo?*» Unos dicen [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumergía. Otros dicen [[ʾEliyyahu|ʾÉliyyāhū]].
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] camina con sus discípulos hacia los pueblos de los alrededores. Por el camino les pregunta: «*¿Quién dice la gente que soy yo?*» Unos dicen [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumergía. Otros dicen [[ʾEliyyahu|ʾÉliYYāhū]].
 
 «*Y ustedes, ¿quién dicen que soy yo?*» [[Kefaʾ|Kéfāʾ]] responde: ==«*Tú eres el Ungido*»== (*Marcos* 8:27-29). El Ungido es el rey al que se espera, aquel sobre quien se ha derramado el aceite.
 
@@ -36,3 +36,5 @@ El que le da su nombre: [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. El que re
 
 G2542 · Καισάρεια
 G5376 · Φίλιππος
+
+Nature : lieu

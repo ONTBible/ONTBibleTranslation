@@ -37,3 +37,5 @@ Néřəgal（内叻加勒）是一座城的神，那座城叫 [[Kutah|Kūthāh]]
 ## Source
 
 5370 · נֵרְגַל
+
+Nature : dieu

@@ -26,3 +26,5 @@ A man sitting at the gate sees through them: [[Mordekhai|Mořdŏkhay]]. Tèřès
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

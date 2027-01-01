@@ -1,4 +1,4 @@
-# Shimřī, father of Yədīʿăʾél
+# Shimřī, father of YədīʿăʾÉl
 
 ## Pronunciation
 
@@ -14,20 +14,20 @@
 
 ## Two sons at war
 
-Shimřī saw two sons leave, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Both are counted among [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:45).
+Shimřī saw two sons leave, [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Both are counted among [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:45).
 
 Of the man himself, we learn only his name and perhaps where he was from: the family is “Tītsī”, a word that no one can explain any more. A gatekeeper of the sanctuary is also called [[Shimri-fils-de-Ḥosah|Shimřī]] (*1 Chronicles* 26:10). A guard named after the verb “to guard”: the name suits him well.
 
 ## See also
 
-Children: [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]].
+Children: [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]] and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]].
 
 ## The same name
 
 Three other people bear it.
 
 - [[Shimri-descendant-d-ʾElitsafan|Shimřī, descendant of ʾĔlītsāfān]]
-- [[Shimri-fils-de-Shemaʿyah|Shimřī, son of Shəmaʿyāh]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī, son of ShəmaʿYāh]]
 - [[Shimri-fils-de-Ḥosah|Shimřī, son of Ḥosāh]]
 
 ## How we know this
@@ -42,3 +42,5 @@ Three other people bear it.
 — · שִׁמְרִי
 
 Several people bear this name; the number 8113 belongs to all of them.
+
+Nature : personne

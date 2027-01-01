@@ -15,31 +15,31 @@
 
 ## Ein Mann, den die Baustelle stört
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] kommt mit Briefen des **mèlèkh** von [[Paras|Pāřas]], des Königs, nach [[Yerushalayim|Yəřūshālayim]], um die Mauer wieder aufzurichten. Sanvallat erfährt davon. Das missfällt ihm sehr: „*Ein Mann war gekommen, um das Wohl der Söhne von [[Yisraʾel|Yisřāʾél]] zu suchen*“ (*Nehemia* 2:10).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] kommt mit Briefen des **mèlèkh** von [[Paras|Pāřas]], des Königs, nach [[Yerushalayim|Yəřūshālayim]], um die Mauer wieder aufzurichten. Sanvallat erfährt davon. Das missfällt ihm sehr: „*Ein Mann war gekommen, um das Wohl der Söhne von [[Yisraʾel|YisřāʾÉl]] zu suchen*“ (*Nehemia* 2:10).
 
 Das Buch nennt ihn „der [[Ḥoroni|Ḥořonī]]“, nach einem Ort, dessen Lage man nicht sicher kennt. Es sagt nicht, welches Amt er hat. Man sieht ihn nur vor dem Heer von [[Shomron|Shoməřōn]] reden, der großen Stadt im Norden von [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 3:34 (4:2)).
 
-Als die Bewohner beschließen zu bauen, verspottet er sie zusammen mit [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] und [[Geshem|Gèshèm]]. Er beschuldigt sie auch: „*Lehnt ihr euch gegen den **mèlèkh** auf?*“ (*Nehemia* 2:19). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] antwortet, dass diese drei Männer keinen Anteil an der Stadt haben.
+Als die Bewohner beschließen zu bauen, verspottet er sie zusammen mit [[Toviyyah-l-ʿAmmoni|TōviYYāh]] und [[Geshem|Gèshèm]]. Er beschuldigt sie auch: „*Lehnt ihr euch gegen den **mèlèkh** auf?*“ (*Nehemia* 2:19). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] antwortet, dass diese drei Männer keinen Anteil an der Stadt haben.
 
 ## Lachen, dann den Angriff vorbereiten
 
 Die Mauer wächst. Sanvallat wird zornig, und er lacht vor seinen Leuten: „*Werden sie die Steine wieder lebendig machen, aus den Staubhaufen gezogen?*“ (*Nehemia* 3:34 (4:2)). Diese Steine waren mit der Stadt verbrannt.
 
-Die Lücken schließen sich trotzdem. Da beschließen Sanvallat und seine Verbündeten, gegen [[Yerushalayim|Yəřūshālayim]] zu kämpfen (*Nehemia* 4:1-2 (4:7-8)). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lässt die Stadt Tag und Nacht bewachen. Die Träger arbeiten mit einer Hand und halten in der anderen eine Waffe (*Nehemia* 4:11 (4:17)). Der Angriff findet nicht statt.
+Die Lücken schließen sich trotzdem. Da beschließen Sanvallat und seine Verbündeten, gegen [[Yerushalayim|Yəřūshālayim]] zu kämpfen (*Nehemia* 4:1-2 (4:7-8)). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lässt die Stadt Tag und Nacht bewachen. Die Träger arbeiten mit einer Hand und halten in der anderen eine Waffe (*Nehemia* 4:11 (4:17)). Der Angriff findet nicht statt.
 
 ## Fünf Botschaften
 
-Nur noch die Tore fehlen. Sanvallat und [[Geshem|Gèshèm]] laden [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ein, sie in der Ebene von [[ʾOno|ʾŌnō]] zu treffen. Er versteht, dass sie ihm Böses wollen, und antwortet: „*Ich tue eine große Arbeit, ich kann nicht hinabkommen*“ (*Nehemia* 6:3). Viermal schicken sie dieselbe Botschaft, viermal antwortet er dasselbe.
+Nur noch die Tore fehlen. Sanvallat und [[Geshem|Gèshèm]] laden [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ein, sie in der Ebene von [[ʾOno|ʾŌnō]] zu treffen. Er versteht, dass sie ihm Böses wollen, und antwortet: „*Ich tue eine große Arbeit, ich kann nicht hinabkommen*“ (*Nehemia* 6:3). Viermal schicken sie dieselbe Botschaft, viermal antwortet er dasselbe.
 
-Beim fünften Mal schickt Sanvallat einen offenen Brief, den unterwegs jeder lesen kann. Darin steht, dass [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sich auflehnen und **mèlèkh** werden will. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] antwortet, dass das alles erfunden ist (*Nehemia* 6:5-8).
+Beim fünften Mal schickt Sanvallat einen offenen Brief, den unterwegs jeder lesen kann. Darin steht, dass [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] sich auflehnen und **mèlèkh** werden will. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] antwortet, dass das alles erfunden ist (*Nehemia* 6:5-8).
 
 ## Der bezahlte Mann
 
-Bleibt noch die Angst. Ein gewisser [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] rät [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], sich im Tempel einzuschließen, weil man in der Nacht kommen werde, um ihn zu töten. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] weigert sich, und er versteht: ==[[Toviyyah-l-ʿAmmoni|Tōviyyāh]] und Sanvallat haben diesen Mann bezahlt, um ihm Angst zu machen== (*Nehemia* 6:12). Die Mauer ist nach zweiundfünfzig Tagen fertig (*Nehemia* 6:15).
+Bleibt noch die Angst. Ein gewisser [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh]] rät [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], sich im Tempel einzuschließen, weil man in der Nacht kommen werde, um ihn zu töten. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] weigert sich, und er versteht: ==[[Toviyyah-l-ʿAmmoni|TōviYYāh]] und Sanvallat haben diesen Mann bezahlt, um ihm Angst zu machen== (*Nehemia* 6:12). Die Mauer ist nach zweiundfünfzig Tagen fertig (*Nehemia* 6:15).
 
 ## Sein Schwiegersohn in Yəřūshālayim
 
-Jahre später erfährt man, dass Sanvallat einen Schwiegersohn in der Stadt hatte. Es war ein Enkel von [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], dem **kohén gādōl**, dem Oberhaupt aller **kohănīm**. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] erträgt das nicht: „*Ich habe ihn weit von mir weggejagt*“ (*Nehemia* 13:28).
+Jahre später erfährt man, dass Sanvallat einen Schwiegersohn in der Stadt hatte. Es war ein Enkel von [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], dem **kohén gādōl**, dem Oberhaupt aller **kohănīm**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] erträgt das nicht: „*Ich habe ihn weit von mir weggejagt*“ (*Nehemia* 13:28).
 
 ## Woher wir das wissen
 
@@ -50,3 +50,5 @@ Jahre später erfährt man, dass Sanvallat einen Schwiegersohn in der Stadt hatt
 ## Source
 
 5571 · סַנְבַלַּט
+
+Nature : personne

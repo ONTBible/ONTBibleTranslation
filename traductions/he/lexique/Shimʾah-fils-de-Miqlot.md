@@ -30,3 +30,5 @@
 ## Source
 
 8039 · שִׁמְאָה
+
+Nature : personne

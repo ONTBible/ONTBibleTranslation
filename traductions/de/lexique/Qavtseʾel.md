@@ -1,4 +1,4 @@
-# Qavtsəʾél
+# QavtsəʾÉl
 
 ## Aussprache
 
@@ -12,19 +12,19 @@
 
 ## Der **Shém**
 
-(*Qavtsəʾél* / קַבְצְאֵל). Der Name bedeutet wohl „**ʾÉl** sammelt“. Man hört darin *qāvats*, sammeln, das, was der Hirte tut, wenn er seine Tiere zusammenholt.
+(*QavtsəʾÉl* / קַבְצְאֵל). Der Name bedeutet wohl „**ʾÉl** sammelt“. Man hört darin *qāvats*, sammeln, das, was der Hirte tut, wenn er seine Tiere zusammenholt.
 
 ## Am Ende des Landes
 
-Es ist eine Stadt im Süden von [[Yehudah|Yəhūdāh]], ganz nahe an der Grenze zu [[ʾEdom|ʾĔdōm]]. Wenn der Text die Städte des Stammes aufzählt, beginnt er an diesem Ende, und Qavtsəʾél kommt als Erste (*Josua* 15:21).
+Es ist eine Stadt im Süden von [[Yehudah|Yəhūdāh]], ganz nahe an der Grenze zu [[ʾEdom|ʾĔdōm]]. Wenn der Text die Städte des Stammes aufzählt, beginnt er an diesem Ende, und QavtsəʾÉl kommt als Erste (*Josua* 15:21).
 
-Ein Mann hat ihren Namen bekannt gemacht. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] kommt von dort. An einem Tag mit Schnee steigt er in eine Zisterne hinab und tötet darin einen Löwen (*2. Samuel* 23:20). Eines Tages wird er das Heer von [[Shelomoh|Shəlomoh]] befehligen.
+Ein Mann hat ihren Namen bekannt gemacht. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] kommt von dort. An einem Tag mit Schnee steigt er in eine Zisterne hinab und tötet darin einen Löwen (*2. Samuel* 23:20). Eines Tages wird er das Heer von [[Shelomoh|Shəlomoh]] befehligen.
 
-Nach dem Exil lassen sich Leute aus [[Yehudah|Yəhūdāh]] wieder dort nieder. Der Name schreibt sich nun *Yəqavtsəʾél* (*Nehemia* 11:25). Niemand weiß mehr, wo die Stadt lag.
+Nach dem Exil lassen sich Leute aus [[Yehudah|Yəhūdāh]] wieder dort nieder. Der Name schreibt sich nun *YəqavtsəʾÉl* (*Nehemia* 11:25). Niemand weiß mehr, wo die Stadt lag.
 
 ## Siehe auch
 
-Der von dort kommt: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Das Land: [[Yehudah|Yəhūdāh]], und [[ʾEdom|ʾĔdōm]] auf der anderen Seite.
+Der von dort kommt: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. Das Land: [[Yehudah|Yəhūdāh]], und [[ʾEdom|ʾĔdōm]] auf der anderen Seite.
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Der von dort kommt: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Das Land: [[Ye
 ## Source
 
 6909 · קַבְצְאֵל
+
+Nature : lieu

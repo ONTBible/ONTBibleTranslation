@@ -10,7 +10,7 @@
 
 Una multitud que aclama, el viento y las olas que aúllan, un hombre que pide auxilio: para todos el griego dice (*boaō* / βοάω), gritar fuerte. Otro verbo, *krazō*, tira hacia el grito ronco o sin palabras. *Boaō* lleva una emoción, miedo o alegría, y a menudo palabras.
 
-«*Voz de alguien que grita en el desierto: Preparen el camino de* **YHWH**» (*Mateo* 3:3). Cuatro de los doce usos son esta misma frase de [[Yeshaʿyahu|Yəshaʿyāhū]]. En *Juan* 1:23, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se la aplica a sí mismo: él es la voz.
+«*Voz de alguien que grita en el desierto: Preparen el camino de* **YHWH**» (*Mateo* 3:3). Cuatro de los doce usos son esta misma frase de [[Yeshaʿyahu|YəshaʿYāhū]]. En *Juan* 1:23, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] se la aplica a sí mismo: él es la voz.
 
 ### Lo que el hebreo gritaba
 

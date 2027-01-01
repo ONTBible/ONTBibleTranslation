@@ -11,7 +11,7 @@
 
 „*Und wenn ihr nur eure Brüder grüßt, was tut ihr da Besonderes? Tun nicht auch die* ethnikoi *dasselbe?*“ (*Matthäus* 5:47).
 
-Der (*ethnikos* / ἐθνικός) ist der Mann aus den **gōyim**, der nicht zu [[Yisraʾel|Yisřāʾél]] gehört. Im Griechischen bedeutet das Adjektiv zuerst „zum Volk gehörig“, dann „fremd“. Es kommt von *ethnos*, dem Volk. „Heide“ macht daraus eine Sache der Religion; das griechische Wort geht ==vom Volk== aus. Abbott-Smith bemerkt allerdings, dass es hier eher auf eine Lebensart zielt als auf die bloße Zugehörigkeit.
+Der (*ethnikos* / ἐθνικός) ist der Mann aus den **gōyim**, der nicht zu [[Yisraʾel|YisřāʾÉl]] gehört. Im Griechischen bedeutet das Adjektiv zuerst „zum Volk gehörig“, dann „fremd“. Es kommt von *ethnos*, dem Volk. „Heide“ macht daraus eine Sache der Religion; das griechische Wort geht ==vom Volk== aus. Abbott-Smith bemerkt allerdings, dass es hier eher auf eine Lebensart zielt als auf die bloße Zugehörigkeit.
 
 *Matthäus* verwendet es dreimal, immer zum Vergleich. Man soll beim Beten nicht plappern „*wie die* ethnikoi“ (*Matthäus* 6:7). Und der Bruder, der nicht einmal auf den **qāhāl** hört, „*soll für dich sein wie der* ethnikos *und der Steuereintreiber*“ (*Matthäus* 18:17).
 

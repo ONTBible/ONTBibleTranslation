@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The rock opens, and you can go in, sleep there, hide there, lay a dead body there. The (*spēlaion* / σπήλαιον) is the cave. In the Septuagint, the Greek translation of the Hebrew Bible, it is most often (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον): 22 of the 29 uses compared. [[ʾEliyyahu|ʾÉliyyāhū]] spends the night in one when people are after his life (*1 Kings* 19:9).
+The rock opens, and you can go in, sleep there, hide there, lay a dead body there. The (*spēlaion* / σπήλαιον) is the cave. In the Septuagint, the Greek translation of the Hebrew Bible, it is most often (*məʿāřāh* / מְעָרָה | *spēlaion* / σπήλαιον): 22 of the 29 uses compared. [[ʾEliyyahu|ʾÉliYYāhū]] spends the night in one when people are after his life (*1 Kings* 19:9).
 
 The letter to the Hebrews remembers people who wandered “*in the wilderness, the mountains, the* spēlaiois *and the holes of the* **ʾèřèts**” (*Hebrews* 11:38). The tomb of [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] is one too: “*it was a* spēlaion, *and a stone was laid over it*” (*John* 11:38).
 

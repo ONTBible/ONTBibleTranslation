@@ -13,7 +13,7 @@
 
 ## 是父亲，还是城？
 
-Yāvésh（雅¯韦什）出现三次，每次都在同一句话里：“Yāvésh（雅¯韦什）的儿子 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆）”。这个 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆）杀了 **mèlèkh**（麦列赫） [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]]（泽桦尔雅¯°），在 [[Shomron|Shoməřōn]]（硕默啰¯恩）夺了他的王位（*列王纪下* 15:10）。他只坐了一个月。后来 [[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）从 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）来，又把他杀了（*列王纪下* 15:13-14）。
+Yāvésh（雅¯韦什）出现三次，每次都在同一句话里：“Yāvésh（雅¯韦什）的儿子 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆）”。这个 [[Shallum-fils-de-Yavesh|Shallūm]]（沙勒鲁¯姆）杀了 **mèlèkh**（麦列赫） [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh]]（泽桦尔雅¯°），在 [[Shomron|Shoməřōn]]（硕默啰¯恩）夺了他的王位（*列王纪下* 15:10）。他只坐了一个月。后来 [[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆）从 [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（提尔察¯°）来，又把他杀了（*列王纪下* 15:13-14）。
 
 ## 同名的城
 
@@ -34,3 +34,5 @@ Yāvésh（雅¯韦什）也是一座城的名字，在 [[Gilʿad|Gilʿād]]（�
 — · יָבֵשׁ
 
 编号 3003 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne · lieu

@@ -27,3 +27,5 @@ Bèn-Gèvèř est le sixième intendant de [[Shelomoh|Shəlomoh]]. Il se tient �
 ## Source
 
 1127 · בֶּן־גֶּבֶר
+
+Nature : personne

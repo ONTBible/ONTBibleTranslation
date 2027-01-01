@@ -33,3 +33,5 @@ Ein Dorf hat den Namen bewahrt, etwa zehn Kilometer nordwestlich von [[Natsrat|N
 — · בֵּית לֶחֶם
 
 Die Nummer 1035 gilt auch für [[Beit-Leḥem|die Stadt von Dāwid]].
+
+Nature : lieu

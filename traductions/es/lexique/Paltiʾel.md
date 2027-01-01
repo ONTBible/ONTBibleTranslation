@@ -1,4 +1,4 @@
-# Paltīʾél
+# PaltīʾÉl
 
 ## Pronunciación
 
@@ -8,11 +8,11 @@
 
 ## El **Shém**
 
-(*Paltīʾél* / פַּלְטִיאֵל). El nombre significa «liberación de **ʾÉl**», liberación de Dios.
+(*PaltīʾÉl* / פַּלְטִיאֵל). El nombre significa «liberación de **ʾÉl**», liberación de Dios.
 
 ## Uno de los diez
 
-«*Estos son los nombres de los hombres que repartirán para ustedes la tierra*», dice **YHWH** a [[Mosheh|Moshèh]] (*Números* 34:17). Paltīʾél, hijo de [[ʿAzzan|ʿAzzān]], es uno de ellos. Responde por la tribu de [[Yissakhar|Yissākhāř]] (*Números* 34:26).
+«*Estos son los nombres de los hombres que repartirán para ustedes la tierra*», dice **YHWH** a [[Mosheh|Moshèh]] (*Números* 34:17). PaltīʾÉl, hijo de [[ʿAzzan|ʿAzzān]], es uno de ellos. Responde por la tribu de [[Yissakhar|Yissākhāř]] (*Números* 34:26).
 
 El reparto se hace por sorteo: el jefe no elige el lote de su tribu. El de [[Yissakhar|Yissākhāř]] sale el cuarto entre los siete últimos (*Josué* 19:17).
 
@@ -31,3 +31,5 @@ Su casa: [[ʿAzzan|ʿAzzān]], su padre.
 — · פַּלְטִיאֵל
 
 El número 6409 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

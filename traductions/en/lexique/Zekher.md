@@ -13,13 +13,13 @@
 
 ## A short name, a long name
 
-The same man is named twice, in two ways. In chapter 8, he is Zèkhèř, “memory” (*1 Chronicles* 8:31). In chapter 9, he is Zəkhařyāh, “Yāh has remembered” (*1 Chronicles* 9:37). *Yāh* is a short form of **YHWH**. The short name is probably an abbreviation, as people make in every family.
+The same man is named twice, in two ways. In chapter 8, he is Zèkhèř, “memory” (*1 Chronicles* 8:31). In chapter 9, he is ZəkhařYāh, “Yāh has remembered” (*1 Chronicles* 9:37). *Yāh* is a short form of **YHWH**. The short name is probably an abbreviation, as people make in every family.
 
 He is one of the sons of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], in [[Givʿon|Givʿōn]].
 
 ## See also
 
-His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 
@@ -32,3 +32,5 @@ Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-
 ## Source
 
 2144 · זֶכֶר
+
+Nature : personne

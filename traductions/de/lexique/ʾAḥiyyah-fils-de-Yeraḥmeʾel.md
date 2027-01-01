@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, Sohn von Yəřaḥməʾél
+# ʾĂḥiYYāh, Sohn von YəřaḥməʾÉl
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה). Der Name bedeutet „Bruder von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה). Der Name bedeutet „Bruder von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein kleines Wort, das fehlt
 
-Der Vers zählt die Söhne von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] auf: [[Ram-fils-de-Yeraḥmeʾel|Řām]], „*und [[Bunah|Būnāh]] und [[ʾOren|ʾOřèn]] und [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], ʾĂḥiyyāh*“ (*1. Chronik* 2:25). Vor dem letzten Namen steht kein „und“.
+Der Vers zählt die Söhne von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] auf: [[Ram-fils-de-Yeraḥmeʾel|Řām]], „*und [[Bunah|Būnāh]] und [[ʾOren|ʾOřèn]] und [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], ʾĂḥiYYāh*“ (*1. Chronik* 2:25). Vor dem letzten Namen steht kein „und“.
 
-Im nächsten Vers liest man, dass [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] eine „*andere*“ **ʾishshāh** hatte, eine andere Frau. Eine andere als welche? Manche meinen, dass ʾĂḥiyyāh der Name der ersten war, der Mutter der Jungen. Meistens sieht man darin einfach den fünften Sohn. Das Hebräische, so wie es dasteht, lässt die Frage offen.
+Im nächsten Vers liest man, dass [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] eine „*andere*“ **ʾishshāh** hatte, eine andere Frau. Eine andere als welche? Manche meinen, dass ʾĂḥiYYāh der Name der ersten war, der Mutter der Jungen. Meistens sieht man darin einfach den fünften Sohn. Das Hebräische, so wie es dasteht, lässt die Frage offen.
 
 ## Siehe auch
 
-Das Haus: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], der Vater.
+Das Haus: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], der Vater.
 
 Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]] und [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
@@ -29,14 +29,14 @@ Die Brüder: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾ
 
 Acht weitere Personen tragen ihn.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh von Shiloh]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, Sohn von ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, Sohn von ʾĂḥitūv]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, Hüter der Schätze]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, der Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, Vater von Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, Schreiber von Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh von Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, Sohn von ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, Sohn von ʾĂḥitūv]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, Hüter der Schätze]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, der Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, Vater von Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, Schreiber von Shəlomoh]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Acht weitere Personen tragen ihn.
 — · אֲחִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 281 gehört ihnen allen.
+
+Nature : personne

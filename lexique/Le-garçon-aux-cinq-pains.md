@@ -14,7 +14,7 @@ Les autres récits disent seulement qu'on a cinq pains et deux poissons (*Matthi
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les pains, remercie **ʾĔlohīm** et les distribue, puis les poissons, « *autant qu'ils en voulaient* » (*Jean* 6:11). On ramasse ensuite les morceaux pour que rien ne se perde. ==Il y en a douze paniers, « *des cinq pains d'orge* »== (*Jean* 6:13). Le garçon est quelque part dans la foule. On ne parle plus de lui.
 
-Bien avant, un homme avait apporté vingt pains d'orge au **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]]. Cent personnes en avaient mangé, et il en était resté (*2 Rois* 4:42-44).
+Bien avant, [[L-homme-de-Baʿal-Shalishah|un homme]] avait apporté vingt pains d'orge au **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]]. Cent personnes en avaient mangé, et il en était resté (*2 Rois* 4:42-44).
 
 ## D'où nous le savons
 
@@ -23,3 +23,5 @@ Bien avant, un homme avait apporté vingt pains d'orge au **nāvīʾ** [[ʾElish
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

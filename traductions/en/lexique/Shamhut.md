@@ -27,3 +27,5 @@ Shamhūth is the **sař**, the commander, of the troop of the fifth month: 24,00
 ## Source
 
 8049 · שַׁמְהוּת
+
+Nature : personne

@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Řāfāh* / רָפָה). On ne sait pas avec certitude ce que ce nom veut dire. La seconde liste l'écrit plus long, Řəfāyāh, avec *Yāh*, la forme courte de **YHWH**, à la fin.
+(*Řāfāh* / רָפָה). On ne sait pas avec certitude ce que ce nom veut dire. La seconde liste l'écrit plus long, ŘəfāYāh, avec *Yāh*, la forme courte de **YHWH**, à la fin.
 
 ## Une forme courte, une forme longue
 
-Řāfāh est un fils de [[Binʿaʾ|Binʿāʾ]], dans la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:37). Au chapitre suivant, le même homme est Řəfāyāh (*1 Chroniques* 9:43). La forme courte est sans doute celle qu'on employait à la maison.
+Řāfāh est un fils de [[Binʿaʾ|Binʿāʾ]], dans la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:37). Au chapitre suivant, le même homme est ŘəfāYāh (*1 Chroniques* 9:43). La forme courte est sans doute celle qu'on employait à la maison.
 
 Le même mot désigne ailleurs quelqu'un de bien différent : [[Rafah-l-ancêtre-des-guerriers-de-Gat|l'ancêtre des géants]] que les hommes de [[Dawid|Dāwid]] ont combattus (*2 Samuel* 21:16).
 
@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · רָפָה
 
 Plusieurs personnes portent ce nom ; le numéro 7498 est le leur à toutes.
+
+Nature : personne

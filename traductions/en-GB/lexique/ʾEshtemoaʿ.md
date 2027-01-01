@@ -26,7 +26,7 @@ The small town of as-Samuʿ, about twelve kilometres south of [[Ḥevron|Ḥèv�
 
 ## See also
 
-The one said to be its father: [[Yishbaḥ|Yishbāḥ]]. The woman whose family is linked to it: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+The one said to be its father: [[Yishbaḥ|Yishbāḥ]]. The woman whose family is linked to it: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## How we know this
 
@@ -37,3 +37,5 @@ The one said to be its father: [[Yishbaḥ|Yishbāḥ]]. The woman whose family 
 ## Source
 
 851 · אֶשְׁתְּמֹעַ
+
+Nature : lieu

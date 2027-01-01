@@ -28,3 +28,5 @@ Derselbe Satz geht weiter mit [[Persis]], einer dritten Frau, die aus demselben 
 G5173 · Τρυφῶσα
 
 Diesen Namen kennen wir nur aus dem Griechischen des Neuen Testaments: Τρυφῶσα.
+
+Nature : personne

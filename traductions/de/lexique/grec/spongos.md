@@ -11,7 +11,7 @@
 
 Bei den Griechen wischt man mit einer (*spongos* / σπόγγος) die Tische ab, man nimmt sie mit ins Bad, man putzt sich damit die Schuhe. Es ist der Schwamm, ein Ding für jeden Tag. Das medizinische Wort „spongiös“, schwammartig, gehört zur selben Familie.
 
-In den Erzählungen wird der Schwamm nur einmal gebraucht, bei der Hinrichtung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Einige glauben, er rufe [[ʾEliyyahu|ʾÉliyyāhū]]. Einer von ihnen läuft los und nimmt „*eine* spongon, *füllte sie mit Essig, steckte sie auf ein Rohr und gab ihm zu trinken*“ (*Matthäus* 27:48). *Markus* erzählt denselben Lauf (*Markus* 15:36).
+In den Erzählungen wird der Schwamm nur einmal gebraucht, bei der Hinrichtung von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Einige glauben, er rufe [[ʾEliyyahu|ʾÉliYYāhū]]. Einer von ihnen läuft los und nimmt „*eine* spongon, *füllte sie mit Essig, steckte sie auf ein Rohr und gab ihm zu trinken*“ (*Matthäus* 27:48). *Markus* erzählt denselben Lauf (*Markus* 15:36).
 
 *Johannes* erzählt es anders. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat gerade gesagt: „*Ich habe Durst*“ (*Johannes* 19:28). Ein Gefäß voll Essig steht dort. Diesmal steckt man den Schwamm auf Ysop, und sie „*hielten ihn an seinen Mund*“ (*Johannes* 19:29).
 

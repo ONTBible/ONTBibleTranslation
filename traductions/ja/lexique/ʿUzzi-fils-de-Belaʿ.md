@@ -14,7 +14,7 @@
 
 ## ほとんど同じ名の二人の兄弟
 
-ʿUzzī（ʿウッズィー）は、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の二番目の息子です。三番目は[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）といいます。同じ語に、神の名が加わったものです（*歴代誌上* 7:7）。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の中で、彼らの家族には戦士が22,034人います。
+ʿUzzī（ʿウッズィー）は、[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）の二番目の息子です。三番目は[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）といいます。同じ語に、神の名が加わったものです（*歴代誌上* 7:7）。[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の中で、彼らの家族には戦士が22,034人います。
 
 何行か前では、別の[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）が、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の家族を率いています（*歴代誌上* 7:2）。
 
@@ -22,13 +22,13 @@
 
 家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、Yədaʿyāh（イェ˘ダʿァヤー）の一族の人]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、YədaʿYāh（イェ˘ダʿァヤー）の一族の人]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī（ʿウッズィー）、Buqqī（ブッʿキー）の息子]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī（ʿウッズィー）、Bānī（バーニー）の息子]]
 - [[ʿUzzi-fils-de-Mikhri|ʿUzzī（ʿウッズィー）、Mikhřī（ミッㇶリー）の息子]]
@@ -47,3 +47,5 @@
 — · עֻזִּי
 
 この名を持つ人は何人もいます。5813番は、その全員に共通の番号です。
+
+Nature : personne

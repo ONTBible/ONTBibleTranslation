@@ -13,15 +13,15 @@
 
 ## Dos hombres de allí
 
-El primero se llama [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]]. Tiene a su cargo las burras de [[Dawid|Dāwid]] (*1 Crónicas* 27:30).
+El primero se llama [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]]. Tiene a su cargo las burras de [[Dawid|Dāwid]] (*1 Crónicas* 27:30).
 
-El segundo vive siglos más tarde. [[Yadon|Yādōn]] repara la muralla de [[Yerushalayim|Yəřūshālayim]], al lado de [[Melatyah|Məlatyāh]] y de hombres de [[Givʿon|Givʿōn]] y de [[Mitspah|Mitspāh]] (*Nehemías* 3:7).
+El segundo vive siglos más tarde. [[Yadon|Yādōn]] repara la muralla de [[Yerushalayim|Yəřūshālayim]], al lado de [[Melatyah|MəlatYāh]] y de hombres de [[Givʿon|Givʿōn]] y de [[Mitspah|Mitspāh]] (*Nehemías* 3:7).
 
 Esas dos ciudades están cerca una de otra, en el país de [[Binyamin|Binyāmin]]. Méřonoth quizá no estaba lejos. No se ha encontrado su emplazamiento.
 
 ## Ver también
 
-Sus dos hombres: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] y [[Yadon|Yādōn]].
+Sus dos hombres: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|YèḥdəYāhū]] y [[Yadon|Yādōn]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus dos hombres: [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Yèḥdəyāhū]] y
 ## Source
 
 4824 · מֵרֹנֹתִי
+
+Nature : lieu

@@ -34,7 +34,7 @@ Y al final, el texto dice de [[Rut|Řūth]] que «*volvió*» de [[Moʾav|Mōʾ�
 
 ## Volver hacia alguien
 
-Los **nəvīʾīm** tomaron este verbo del camino para hablarle a un pueblo entero. «*Vuelve, [[Yisraʾel|Yisřāʾél]], hasta **YHWH** tu* **ʾĔlohīm**» (*Oseas* 14:2 (14:1)). En *Amós* 4, un reproche cae cinco veces, como un estribillo: «*Y ustedes no han vuelto hasta mí.*»
+Los **nəvīʾīm** tomaron este verbo del camino para hablarle a un pueblo entero. «*Vuelve, [[Yisraʾel|YisřāʾÉl]], hasta **YHWH** tu* **ʾĔlohīm**» (*Oseas* 14:2 (14:1)). En *Amós* 4, un reproche cae cinco veces, como un estribillo: «*Y ustedes no han vuelto hasta mí.*»
 
 La vuelta va en los dos sentidos: «*Vuelvan a mí, y yo volveré a ustedes*» (*Malaquías* 3:7).
 
@@ -58,7 +58,7 @@ En español también adelantamos el verbo: *venir, vino; pero tarde*. Ahí se as
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 

@@ -28,7 +28,7 @@ Ses frères : [[Regem|Řègèm]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|P�
 Deux autres personnes le portent.
 
 - [[Yotam-fils-de-Gidʿon|Yōthām, fils de Gidʿōn]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, fils de ʿUzziyyāhū]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, fils de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · יוֹתָם
 
 Plusieurs personnes portent ce nom ; le numéro 3147 est le leur à toutes.
+
+Nature : personne

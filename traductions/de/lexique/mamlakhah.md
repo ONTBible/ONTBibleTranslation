@@ -24,13 +24,13 @@ Königreiche kann man eben zählen. Oft heißt es „*alle **mamlākhāh** der E
 
 ## Neben dem **gōy**
 
-In zweiundzwanzig Versen steht die **mamlākhāh** neben dem **gōy**, einem Volk mit eigener Ordnung. [[Yirmeyahu|Yiřməyāhū]] wird eingesetzt „*über die **gōyim** und über die **mamlākhāh**, um auszureißen und niederzureißen, um zu bauen und zu pflanzen*“ (*Jeremia* 1:10). In einem Lied heißt es: „*Die **gōyim** haben getobt, die **mamlākhāh** haben gewankt*“ (*Psalmen* 46:7 (46:6)).
+In zweiundzwanzig Versen steht die **mamlākhāh** neben dem **gōy**, einem Volk mit eigener Ordnung. [[Yirmeyahu|YiřməYāhū]] wird eingesetzt „*über die **gōyim** und über die **mamlākhāh**, um auszureißen und niederzureißen, um zu bauen und zu pflanzen*“ (*Jeremia* 1:10). In einem Lied heißt es: „*Die **gōyim** haben getobt, die **mamlākhāh** haben gewankt*“ (*Psalmen* 46:7 (46:6)).
 
 Es ist dieselbe Wirklichkeit, von zwei Seiten gesehen. Beim **gōy** denkst du an die Leute, bei der **mamlākhāh** an das, was ihr König in der Hand hat. ==Zusammen ergeben sie eine Weltkarte==, auf der Länder aufsteigen und fallen.
 
 ## Auch die Macht, die einer verliert
 
-Nur eine Fläche auf der Karte ist sie trotzdem nicht. Vor allem in den Büchern *Samuel* und *Könige* meint das Wort auch das Königtum selbst. [[Shemuʾel|Shəmūʾél]] kündigt [[Shaʾul-fils-de-Qish|Shāʾūl]] an: „*Deine **mamlākhāh** wird nicht bestehen*“ (*1. Samuel* 13:14). Das Land bleibt, wo es ist. Was verschwindet, ist seine Herrschaft.
+Nur eine Fläche auf der Karte ist sie trotzdem nicht. Vor allem in den Büchern *Samuel* und *Könige* meint das Wort auch das Königtum selbst. [[Shemuʾel|ShəmūʾÉl]] kündigt [[Shaʾul-fils-de-Qish|Shāʾūl]] an: „*Deine **mamlākhāh** wird nicht bestehen*“ (*1. Samuel* 13:14). Das Land bleibt, wo es ist. Was verschwindet, ist seine Herrschaft.
 
 Und **YHWH** sagt zu [[Shelomoh|Shəlomoh]]: „*Entreißen, ich werde die **mamlākhāh** von dir entreißen, und ich werde sie deinem Knecht geben*“ (*1. Könige* 11:11). ==Ein Land kann man niemandem von den Schultern reißen==, die Macht schon. Das Hebräische sagt beides mit einem Wort. Im Deutschen geht das auch, wenn ein König „sein Königreich verliert“.
 
@@ -58,7 +58,7 @@ Ein **kohén** hält den Weg zwischen den Menschen und **YHWH** offen. Sonst tun
 
 ## Formes
 
-mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha · mamlakhot · mamlekhot · ha-mamlakhot
+mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha
 
 ## Source
 

@@ -1,4 +1,4 @@
-# Ḥaggiyyāh
+# ḤaggiYYāh
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*Ḥaggiyyāh* / חַגִּיָּה). The name means “feast of Yāh”. *Yāh* is a short form of **YHWH**.
+(*ḤaggiYYāh* / חַגִּיָּה). The name means “feast of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Born on a feast day?
 
 In Hebrew, *ḥag* refers to a great feast, one for which people go up to the sanctuary with their family. A child born in those days could receive a name like this one. The text does not say whether this was the case.
 
-Ḥaggiyyāh is of the tribe of [[Lewi|Léwī]], son of [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]], in the family of [[Merari|Məřāřī]] (*1 Chronicles* 6:15 (6:30)). No one else bears this name in the Bible. That of the **nāvīʾ** [[Ḥaggai|Ḥaggay]] is very much like it.
+ḤaggiYYāh is of the tribe of [[Lewi|Léwī]], son of [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]], in the family of [[Merari|Məřāřī]] (*1 Chronicles* 6:15 (6:30)). No one else bears this name in the Bible. That of the **nāvīʾ** [[Ḥaggai|Ḥaggay]] is very much like it.
 
 ## See also
 
 House: [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]], the father.
 
-Son: [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh]].
+Son: [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Son: [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh]].
 ## Source
 
 2293 · חַגִּיָּה
+
+Nature : personne

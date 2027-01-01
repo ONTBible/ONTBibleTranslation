@@ -53,3 +53,5 @@ The queen: [[ʾIzevel|ʾĪzèvèl]]. The city: [[Thuateira|Thuateira]]. Another 
 G2403 · Ἰεζάβελ
 
 The Hebrew number of the name, 348, is that of the queen.
+
+Nature : personne

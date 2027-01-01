@@ -13,7 +13,7 @@ Der Wind wird stärker, und der Seemann verkleinert das Segel. Eine Schlange zie
 
 ### Ein Toter und die Zeit
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] ist gerade tot umgefallen, als er die Worte von [[Kefaʾ|Kéfāʾ]] hörte. „*Die Jüngeren standen auf und* sunesteilan *ihn, dann trugen sie ihn hinaus und begruben ihn*“ (*Apostelgeschichte* 5:6). Meist versteht man es so, dass sie den Körper fest in ein Tuch wickeln; das Tuch nennt der Vers nicht.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] ist gerade tot umgefallen, als er die Worte von [[Kefaʾ|Kéfāʾ]] hörte. „*Die Jüngeren standen auf und* sunesteilan *ihn, dann trugen sie ihn hinaus und begruben ihn*“ (*Apostelgeschichte* 5:6). Meist versteht man es so, dass sie den Körper fest in ein Tuch wickeln; das Tuch nennt der Vers nicht.
 
 Den Korinthern schreibt [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Die Zeit ist* sunestalmenos“ (*1. Korinther* 7:29). In den deutschen Bibeln steht hier „kurz“. Das Griechische zeigt ==eine Zeit, die jemand zusammengezogen hat==, wie das Segel.
 

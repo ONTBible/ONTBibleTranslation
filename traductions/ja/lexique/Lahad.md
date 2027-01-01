@@ -30,3 +30,5 @@ Lāhad（ラ゚ーハㇳ゙）の名は、兄弟[[ʾAḥumay|ʾĂḥūmay]]（�
 ## Source
 
 3855 · לָהַד
+
+Nature : personne

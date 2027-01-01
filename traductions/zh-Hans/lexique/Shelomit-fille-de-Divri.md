@@ -14,7 +14,7 @@
 
 ## 这卷书里唯一有名字的女人
 
-Shəlomīth（舍罗米¯思）属于 [[Dan|Dān]]（达¯恩）支派。她和一个 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）男人生了一个儿子。有一天，这个儿子在营里和一个 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）人打架。他说出 **YHWH** 的 **shém**（谢姆），并且咒骂（*利未记* 24:11）。
+Shəlomīth（舍罗米¯思）属于 [[Dan|Dān]]（达¯恩）支派。她和一个 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）男人生了一个儿子。有一天，这个儿子在营里和一个 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）人打架。他说出 **YHWH** 的 **shém**（谢姆），并且咒骂（*利未记* 24:11）。
 
 人们先把他关起来，等着知道 **YHWH** 怎样决定。然后把他带到营外，百姓用石头把他打死了（*利未记* 24:23）。故事没有说出儿子的名字，却写出了母亲的名字。她后来怎样，故事没有讲。
 
@@ -29,7 +29,7 @@ Shəlomīth（舍罗米¯思）属于 [[Dan|Dān]]（达¯恩）支派。她和�
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（舍罗米¯思），Řəḥavʿām（叻海弗亚¯姆）的孩子]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth（舍罗米¯思），Zəřubbāvèl（泽噜卜巴¯苇勒）的女儿]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth（舍罗米¯思），Yitshāř（易茨哈¯尔）的儿子]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），Yōsifyāh（约¯西夫雅¯°）的儿子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），YōsifYāh（约¯西夫雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@ Shəlomīth（舍罗米¯思）属于 [[Dan|Dān]]（达¯恩）支派。她和�
 — · שְׁלֹמִית
 
 叫这个名字的不止一个人；编号 8019 是他们共用的。
+
+Nature : personne

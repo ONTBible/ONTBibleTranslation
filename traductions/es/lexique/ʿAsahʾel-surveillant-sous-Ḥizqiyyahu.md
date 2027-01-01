@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, supervisor bajo Ḥizqiyyāhū
+# ʿĂsāhʾÉl, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -11,19 +11,19 @@
 
 ## El **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) significa «Dios ha hecho».
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) significa «Dios ha hecho».
 
 ## Después del corredor
 
-El [[ʿAsahʾel|primer ʿĂsāhʾél]] de la Biblia corría «*como una gacela*» y murió en la guerra, en tiempos de [[Dawid|Dāwid]] (*2 Samuel* 2:18). Este tiene una tarea más tranquila. Vigila los almacenes del Templo: el grano, el aceite y el vino dados por el pueblo. Es el cuarto de los diez hombres puestos bajo [[Konanyahu|Kōnanyāhū]] (*2 Crónicas* 31:13).
+El [[ʿAsahʾel|primer ʿĂsāhʾÉl]] de la Biblia corría «*como una gacela*» y murió en la guerra, en tiempos de [[Dawid|Dāwid]] (*2 Samuel* 2:18). Este tiene una tarea más tranquila. Vigila los almacenes del Templo: el grano, el aceite y el vino dados por el pueblo. Es el cuarto de los diez hombres puestos bajo [[Konanyahu|KōnanYāhū]] (*2 Crónicas* 31:13).
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾél, enviado por Yəhōshāfāt]]
-- [[ʿAsahʾel|ʿĂsāhʾél, hijo de Tsəřūyāh]]
-- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél, padre de Yōnāthān]]
+- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾÉl, enviado por Yəhōshāfāt]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, hijo de Tsəřūyāh]]
+- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl, padre de Yōnāthān]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · עֲשָׂהאֵל
 
 Varias personas llevan este nombre; el número 6214 es el de todas ellas.
+
+Nature : personne

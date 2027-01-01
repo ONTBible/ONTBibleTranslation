@@ -13,7 +13,7 @@
 
 ## At the end of the verse
 
-The plot against [[ʿAtalyah|ʿĂthalyāhū]] fits into one verse full of names: five officers and their five fathers. Zikhřī is the very last. His son is [[ʾElishafat|ʾĔlīshāfāt]], commander of a hundred soldiers, who takes the side of the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1).
+The plot against [[ʿAtalyah|ʿĂthalYāhū]] fits into one verse full of names: five officers and their five fathers. Zikhřī is the very last. His son is [[ʾElishafat|ʾĔlīshāfāt]], commander of a hundred soldiers, who takes the side of the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1).
 
 These names are not in the other account of the same day, in the book of *Kings*. There, we read only that [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] sends for “*the commanders of hundreds*” (*2 Kings* 11:4). Without *Chronicles*, we would not know of Zikhřī.
 
@@ -25,7 +25,7 @@ Son: [[ʾElishafat|ʾĔlīshāfāt]].
 
 Eleven other people bear it.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, son of ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, son of Shimʿī]]
@@ -34,8 +34,8 @@ Eleven other people bear it.
 - [[Zikhri-fils-de-Yoram|Zikhřī, son of Yořām]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, father of ʿĂmasYāh]]
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Eleven other people bear it.
 — · זִכְרִי
 
 Several people bear this name; the number 2147 belongs to all of them.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 Dove sellers are in the Temple. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to them: “*Do* mē *make my Father's house a house of trade*” (*John* 2:16). The small word (*mē* / μή) means “not”. It is the one people use to forbid, to beg, to warn.
 
-With a command in the present tense, it usually asks someone to stop what has already begun. So a **malʾākh** says to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who is gripped by fear: “*Do* mē *be afraid*” (*Luke* 1:13).
+With a command in the present tense, it usually asks someone to stop what has already begun. So a **malʾākh** says to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], who is gripped by fear: “*Do* mē *be afraid*” (*Luke* 1:13).
 
 ### Two ways of saying no
 

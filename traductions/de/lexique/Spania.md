@@ -36,3 +36,5 @@ Die Stadt, durch die er kommen möchte: [[Rome|Rōmē]]. Die Stadt, in die er zu
 ## Source
 
 G4681 · Σπανία
+
+Nature : lieu

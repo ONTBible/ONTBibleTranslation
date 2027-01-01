@@ -34,7 +34,7 @@ The child he was aiming at is no longer there. [[Yosef-epoux-de-Miryam|Yōséf]]
 
 ## A name used as a date
 
-*Luke* too begins his story “*in the days of Hērōdēs, king of [[Yehudah|Yəhūdāh]]*” (*Luke* 1:5). It is the time when [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén**, serves at the Temple.
+*Luke* too begins his story “*in the days of Hērōdēs, king of [[Yehudah|Yəhūdāh]]*” (*Luke* 1:5). It is the time when [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], a **kohén**, serves at the Temple.
 
 Some sixty years after his death, a building still bears his name: the praetorium of Hērōdēs, in [[Kaisareia-au-bord-de-la-mer|Kaisareia]], by the sea. [[Shaʾul-de-Tarsos|Shāʾūl]] is kept there until the governor can hear him (*Acts of the Apostles* 23:35).
 
@@ -60,3 +60,5 @@ Two other people bear it.
 G2264 · Ἡρῴδης
 
 This name comes to us only from the Greek of the New Testament: Ἡρώδης.
+
+Nature : personne

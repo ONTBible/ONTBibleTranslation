@@ -24,3 +24,5 @@ Der [[Sharon|Shāřōn]] ist eine lange Ebene am Meer, mit guten Weiden. Shitřa
 ## Source
 
 7861 · שִׁטְרַי
+
+Nature : personne

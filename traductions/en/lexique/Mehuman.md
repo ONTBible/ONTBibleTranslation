@@ -28,3 +28,5 @@ Məhūmān is the first of the seven servants to receive the order: bring queen 
 ## Source
 
 4104 · מְהוּמָן
+
+Nature : personne

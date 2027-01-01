@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Bruder von Kōnanyāhū
+# ShəmaʿYāhū, Bruder von KōnanYāhū
 
 ## Aussprache
 
@@ -12,20 +12,20 @@
 
 ## Der **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“, von *shāmaʿ*, hören. Yāhū ist eine Kurzform von **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“, von *shāmaʿ*, hören. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Eine Gabe von den Oberhäuptern
 
-Für das Fest *pèsaḥ* von [[Yoʾshiyyahu|Yoʾshiyyāhū]] geben alle. Der König gibt dem Volk, die Obersten des Tempels geben den **kohănīm**, die Oberhäupter der [[Lewi|Ləwiyyim]] den [[Lewi|Ləwiyyim]]. Shəmaʿyāhū gehört zu diesen Letzten. Er wird als zweiter genannt, direkt nach seinem Bruder [[Konanyahu|Kōnanyāhū]] und vor [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2. Chronik* 35:9).
+Für das Fest *pèsaḥ* von [[Yoʾshiyyahu|YoʾshiYYāhū]] geben alle. Der König gibt dem Volk, die Obersten des Tempels geben den **kohănīm**, die Oberhäupter der [[Lewi|Ləwiyyim]] den [[Lewi|Ləwiyyim]]. ShəmaʿYāhū gehört zu diesen Letzten. Er wird als zweiter genannt, direkt nach seinem Bruder [[Konanyahu|KōnanYāhū]] und vor [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl]] (*2. Chronik* 35:9).
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī, von Yəhōshāfāt gesandt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, Verteiler in den Städten der kohănīm]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, Vater von ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, Vater von Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī, von Yəhōshāfāt gesandt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, Verteiler in den Städten der kohănīm]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, Vater von ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, Vater von DəlāYāhū]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁמַעְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8098 gehört ihnen allen.
+
+Nature : personne

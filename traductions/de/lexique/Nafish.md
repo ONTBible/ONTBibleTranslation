@@ -10,21 +10,21 @@
 
 (*Nāfīsh* / נָפִישׁ). Man weiß nicht, was dieser Name bedeutet. Er hat dieselben Konsonanten wie **nèfèsh**, der Lebensatem eines Wesens.
 
-## Elfter Sohn von Yishmāʿéʾl
+## Elfter Sohn von YishmāʿÉʾl
 
-Nāfīsh ist der vorletzte der zwölf Söhne von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). Sein Name steht immer direkt nach dem von [[Yetur|Yətūř]], in den beiden Listen wie in der Kriegserzählung.
+Nāfīsh ist der vorletzte der zwölf Söhne von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:15). Sein Name steht immer direkt nach dem von [[Yetur|Yətūř]], in den beiden Listen wie in der Kriegserzählung.
 
 ## Wenn die Stämme im Kampf beten
 
-Die Leute von Nāfīsh leben in Zelten, östlich des [[Gilʿad|Gilʿād]], mit Kamelen und Schafen zu Tausenden. Stämme von [[Yisraʾel|Yisřāʾél]] führen Krieg gegen sie und ihre Verbündeten (*1. Chronik* 5:19).
+Die Leute von Nāfīsh leben in Zelten, östlich des [[Gilʿad|Gilʿād]], mit Kamelen und Schafen zu Tausenden. Stämme von [[Yisraʾel|YisřāʾÉl]] führen Krieg gegen sie und ihre Verbündeten (*1. Chronik* 5:19).
 
 Mitten in der Schlacht schreien die Angreifer zu **ʾĔlohīm**, und er hört auf sie (*1. Chronik* 5:20). Nāfīsh verliert seine Tiere und sein Land. Die Sieger wohnen dort „*bis zum Exil*“ (*1. Chronik* 5:22).
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdb
 ## Source
 
 5305 · נָפִישׁ
+
+Nature : personne

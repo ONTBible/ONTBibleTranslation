@@ -33,3 +33,5 @@ Wie sein Leben weiterging, wird nicht erzählt.
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

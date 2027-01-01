@@ -18,7 +18,7 @@ Er tut große Zeichen unter dem Volk. Männer aus einer Synagoge streiten mit ih
 
 ## Sein Gesicht, dann die Steine
 
-Alle sehen ihn an. Sein Gesicht erscheint ihnen „*wie das Gesicht eines **malʾākh***“, eines Gesandten von **ʾĔlohīm** (*Apostelgeschichte* 6:15). Er erzählt ausführlich die Geschichte von [[Yisraʾel|Yisřāʾél]] seit [[ʾAvraham|ʾAvřāhām]]. Am Ende klagt er seine Richter an: Ihre Väter haben die **nəvīʾīm** verfolgt, und sie selbst haben den **tsaddīq**, den Gerechten, sterben lassen.
+Alle sehen ihn an. Sein Gesicht erscheint ihnen „*wie das Gesicht eines **malʾākh***“, eines Gesandten von **ʾĔlohīm** (*Apostelgeschichte* 6:15). Er erzählt ausführlich die Geschichte von [[Yisraʾel|YisřāʾÉl]] seit [[ʾAvraham|ʾAvřāhām]]. Am Ende klagt er seine Richter an: Ihre Väter haben die **nəvīʾīm** verfolgt, und sie selbst haben den **tsaddīq**, den Gerechten, sterben lassen.
 
 Sie knirschen mit den Zähnen. Er aber blickt zum Himmel und sagt, dass er ihn offen sieht und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], der zur Rechten von **ʾĔlohīm** steht. Sie halten sich die Ohren zu, treiben ihn aus der Stadt hinaus und werfen Steine auf ihn.
 
@@ -40,3 +40,5 @@ Fromme Männer begraben Stefanos und beweinen ihn. Die Jünger aber zerstreuen s
 G4736 · Στέφανος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Στέφανος.
+
+Nature : personne

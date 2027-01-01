@@ -1,4 +1,4 @@
-# ʾĂřām, Sohn von Qəmūʾél
+# ʾĂřām, Sohn von QəmūʾÉl
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Genannt, um seinen Vater vorzustellen
 
-Eines Tages bringt man [[ʾAvraham|ʾAvřāhām]] Nachrichten von seinem Bruder [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: Er hat Söhne. Einer von ihnen ist „[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]*, Vater von ʾĂřām*“ (*Genesis* 22:21). ʾĂřām ist also ein Enkel von [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
+Eines Tages bringt man [[ʾAvraham|ʾAvřāhām]] Nachrichten von seinem Bruder [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: Er hat Söhne. Einer von ihnen ist „[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]*, Vater von ʾĂřām*“ (*Genesis* 22:21). ʾĂřām ist also ein Enkel von [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
-Ein anderer [[ʾAram|ʾĂřām]] ist ein Sohn von [[Shem-fils-de-Noaḥ|Shém]], dem Sohn von [[Noaḥ]] (*Genesis* 10:22). Der Text verbindet die beiden nicht. In der Familie von [[Naḥor-fils-de-Teraḥ|Nāḥōř]] wird [[Betuʾel|Bəthūʾél]], der Onkel von diesem hier, „*der [[ʾAram|ʾĂřammī]]*“ genannt, der Mann aus ʾĂřām (*Genesis* 25:20).
+Ein anderer [[ʾAram|ʾĂřām]] ist ein Sohn von [[Shem-fils-de-Noaḥ|Shém]], dem Sohn von [[Noaḥ]] (*Genesis* 10:22). Der Text verbindet die beiden nicht. In der Familie von [[Naḥor-fils-de-Teraḥ|Nāḥōř]] wird [[Betuʾel|BəthūʾÉl]], der Onkel von diesem hier, „*der [[ʾAram|ʾĂřammī]]*“ genannt, der Mann aus ʾĂřām (*Genesis* 25:20).
 
 ## Siehe auch
 
-Das Haus: [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], der Vater.
+Das Haus: [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], der Vater.
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲרָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 758 gehört ihnen allen.
+
+Nature : personne

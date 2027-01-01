@@ -20,13 +20,13 @@ Es entspricht Stück für Stück dem hebräischen (*mizbéaḥ* / מִזְבֵּ
 
 ### Im Hof, im Tempel, dort oben
 
-Gemeint ist der Altar im Hof, zu dem man seine Gabe bringt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt, du sollst sie dort liegen lassen, wenn ein Bruder etwas gegen dich hat, und zuerst hingehen und mit ihm Frieden schließen (*Matthäus* 5:23-24). Gemeint ist auch, im Inneren, der Räucheraltar. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sieht dort einen **malʾākh**, der „*rechts vom* thusiastēriou *steht*“ (*Lukas* 1:11).
+Gemeint ist der Altar im Hof, zu dem man seine Gabe bringt. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt, du sollst sie dort liegen lassen, wenn ein Bruder etwas gegen dich hat, und zuerst hingehen und mit ihm Frieden schließen (*Matthäus* 5:23-24). Gemeint ist auch, im Inneren, der Räucheraltar. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sieht dort einen **malʾākh**, der „*rechts vom* thusiastēriou *steht*“ (*Lukas* 1:11).
 
 Die *Offenbarung* sieht einen im **shāmayim**. Darunter sind die **nèfèsh** „*derer, die man geschlachtet hat wegen des* **dāvāř** von **ʾĔlohīm**“ (*Offenbarung* 6:9).
 
 ### Die Altäre von früher
 
-Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] erinnert an [[ʾAvraham|ʾAvřāhām]], der „[[Yitsḥaq|Yitsḥāq]], *seinen Sohn, auf den* thusiastērion“ hinaufbrachte (*Jakobus* 2:21). Und [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert die Klage von [[ʾEliyyahu|ʾÉliyyāhū]]: „*Deine* thusiastēria *haben sie niedergerissen, und ich bin allein übrig geblieben*“ (*Römer* 11:3).
+Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] erinnert an [[ʾAvraham|ʾAvřāhām]], der „[[Yitsḥaq|Yitsḥāq]], *seinen Sohn, auf den* thusiastērion“ hinaufbrachte (*Jakobus* 2:21). Und [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert die Klage von [[ʾEliyyahu|ʾÉliYYāhū]]: „*Deine* thusiastēria *haben sie niedergerissen, und ich bin allein übrig geblieben*“ (*Römer* 11:3).
 
 ## Woher wir das wissen
 

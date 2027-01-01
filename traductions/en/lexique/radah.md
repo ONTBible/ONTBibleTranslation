@@ -15,7 +15,7 @@ The best way to know what ==řādāh== (*řādāh* / רָדָה) says is to look
 
 ## A verb for masters and kings
 
-It is a strong word, and it should not be softened. [[Shelomoh|Shəlomoh]] *řādāh* over all the kings on one side of the River (*1 Kings* 5:4 (4:24)). Three thousand three hundred foremen *řādāh* the people who cut the stones of the Temple (*1 Kings* 5:30 (5:16)). When [[Yisraʾel|Yisřāʾél]] goes astray, it is their enemies who *řādāh* them (*Leviticus* 26:17).
+It is a strong word, and it should not be softened. [[Shelomoh|Shəlomoh]] *řādāh* over all the kings on one side of the River (*1 Kings* 5:4 (4:24)). Three thousand three hundred foremen *řādāh* the people who cut the stones of the Temple (*1 Kings* 5:30 (5:16)). When [[Yisraʾel|YisřāʾÉl]] goes astray, it is their enemies who *řādāh* them (*Leviticus* 26:17).
 
 So the word says ==a real authority, one that gets obeyed==. It does not yet say whether that authority is good.
 
@@ -23,7 +23,7 @@ So the word says ==a real authority, one that gets obeyed==. It does not yet say
 
 The sentence around the verb does the judging. A brother, one of your own people, has fallen into poverty, and he sells himself to you. He will work under your orders. But: “*you shall not ==řādāh== him with brutality, you shall fear your* **ʾĔlohīm**” (*Leviticus* 25:43). The same prohibition comes back three times in the chapter.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] takes up these words against the shepherds of [[Yisraʾel|Yisřāʾél]], that is, its leaders. You did not strengthen the weak animal, you did not care for the sick one, you did not look for the lost one. “*You have ==řādāh== them by force and with brutality*” (*Ezekiel* 34:4).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] takes up these words against the shepherds of [[Yisraʾel|YisřāʾÉl]], that is, its leaders. You did not strengthen the weak animal, you did not care for the sick one, you did not look for the lost one. “*You have ==řādāh== them by force and with brutality*” (*Ezekiel* 34:4).
 
 Psalm 72 shows the other face. It wishes for the king to *řādāh* “*from one sea to the other*”, and it says why: ==“*for he delivers the poor man who cries out*”== (*Psalms* 72:8, 12).
 

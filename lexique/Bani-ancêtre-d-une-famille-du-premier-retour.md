@@ -16,7 +16,7 @@
 
 Sur la liste des hommes mariés à des étrangères, six sont de Bānī. [[Meshullam-de-la-famille-de-Bani|Məshullām]] est le premier (*Esdras* 10:29). Cinq versets plus loin, la liste nomme encore une famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], plus longue (*Esdras* 10:34). Le livre ne dit pas ce qui les relie.
 
-Au second retour, avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], une ligne parle « *des fils de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], fils de [[Yosifyah|Yōsifyāh]]* », avec 160 hommes (*Esdras* 8:10). Les autres lignes donnent d'abord le nom de la famille. Ici il manque, et certains pensent que c'était Bānī.
+Au second retour, avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], une ligne parle « *des fils de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], fils de [[Yosifyah|YōsifYāh]]* », avec 160 hommes (*Esdras* 8:10). Les autres lignes donnent d'abord le nom de la famille. Ici il manque, et certains pensent que c'était Bānī.
 
 ## Le même nom
 
@@ -24,9 +24,9 @@ Dix autres personnes le portent.
 
 - [[Bani-de-la-seconde-famille-de-Bani|Bānī de la seconde famille de Bānī]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī, ancêtre de la famille de Maʿăday]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous Nəḥèmyāh]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous NəḥèmYāh]]
 - [[Bani-fils-de-Shemer|Bānī, fils de Shèmèř]]
-- [[Bani-fils-de-Ḥashavyah|Bānī, fils de Ḥăshavyāh]]
+- [[Bani-fils-de-Ḥashavyah|Bānī, fils de ḤăshavYāh]]
 - [[Bani-le-Gadi|Bānī, le Gādī]]
 - [[Bani-pere-d-ʾImri|Bānī, père d'ʾImřī]]
 - [[Bani-pere-de-Reḥum|Bānī, père de Řəḥūm]]
@@ -45,3 +45,5 @@ Dix autres personnes le portent.
 — · בָּנִי
 
 Plusieurs personnes portent ce nom ; le numéro 1137 est le leur à toutes.
+
+Nature : personne

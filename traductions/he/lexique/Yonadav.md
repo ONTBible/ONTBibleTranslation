@@ -38,3 +38,5 @@
 ## Source
 
 3122 · יוֹנָדָב
+
+Nature : personne

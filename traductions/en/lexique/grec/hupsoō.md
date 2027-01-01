@@ -23,7 +23,7 @@ The book of *John* uses it five times: once for a snake, four times for the son 
 
 ### The Hebrew verbs
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 74 uses could be compared: 30 times the Hebrew has (*řūm* / רוּם | *hupsoō* / ὑψόω), to rise, and 14 times *gāvah*, to be high. [[Yeshaʿyahu|Yəshaʿyāhū]] uses these two verbs side by side, with a third one, for the servant of **YHWH** (*Isaiah* 52:13).
+In the Septuagint, the Greek translation of the Hebrew Bible, 74 uses could be compared: 30 times the Hebrew has (*řūm* / רוּם | *hupsoō* / ὑψόω), to rise, and 14 times *gāvah*, to be high. [[Yeshaʿyahu|YəshaʿYāhū]] uses these two verbs side by side, with a third one, for the servant of **YHWH** (*Isaiah* 52:13).
 
 ## How we know this
 

@@ -10,7 +10,7 @@
 
 The *agōn* is the contest at the games; *agōnizomai* is to struggle. With *kata*, the verb (*katagōnizomai* / καταγωνίζομαι) goes on to the outcome: to struggle and win, or to gain something by the struggle.
 
-The letter to the Hebrews no longer has time, it says, to tell everything. It names [[Gidʿon|Gidʿōn]], [[Baraq|Bāřāq]], [[Shimshon|Shimshōn]], [[Yiftaḥ|Yiftāḥ]], [[Dawid|Dāwid]], [[Shemuʾel|Shəmūʾél]] and the **nəvīʾīm**, “*who, by trust,* katēgōnisanto *kingdoms*” (*Hebrews* 11:33). The list goes on: they practiced **tsədāqāh**, they shut the mouths of lions. The next verse adds that weak people received strength.
+The letter to the Hebrews no longer has time, it says, to tell everything. It names [[Gidʿon|Gidʿōn]], [[Baraq|Bāřāq]], [[Shimshon|Shimshōn]], [[Yiftaḥ|Yiftāḥ]], [[Dawid|Dāwid]], [[Shemuʾel|ShəmūʾÉl]] and the **nəvīʾīm**, “*who, by trust,* katēgōnisanto *kingdoms*” (*Hebrews* 11:33). The list goes on: they practiced **tsədāqāh**, they shut the mouths of lions. The next verse adds that weak people received strength.
 
 ## How we know this
 

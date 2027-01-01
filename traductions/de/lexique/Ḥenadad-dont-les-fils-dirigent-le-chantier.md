@@ -13,7 +13,7 @@
 
 ## Ləwiyyim mit einem überraschenden Namen
 
-Im zweiten Jahr nach der Rückkehr aus [[Bavel|Bāvèl]] beginnt man, das Haus Gottes wieder aufzubauen. [[Lewi|Ləwiyyim]], die beim Dienst im Heiligtum helfen, beaufsichtigen die Arbeiter. Die Söhne von Ḥénādād sind unter ihnen, mit [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] und [[Qadmiʾel|Qadmīʾél]] (*Esra* 3:9). ==Ihr Vorfahr trug den Namen eines fremden Gottes, und sie arbeiten am Tempel von **YHWH**.== Später unterschreibt [[Binnuy-fils-de-Ḥenadad|Binnūy]], „*von den Söhnen von Ḥénādād*“, die Verpflichtung des Volkes (*Nehemia* 10:10 (10:9)).
+Im zweiten Jahr nach der Rückkehr aus [[Bavel|Bāvèl]] beginnt man, das Haus Gottes wieder aufzubauen. [[Lewi|Ləwiyyim]], die beim Dienst im Heiligtum helfen, beaufsichtigen die Arbeiter. Die Söhne von Ḥénādād sind unter ihnen, mit [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] und [[Qadmiʾel|QadmīʾÉl]] (*Esra* 3:9). ==Ihr Vorfahr trug den Namen eines fremden Gottes, und sie arbeiten am Tempel von **YHWH**.== Später unterschreibt [[Binnuy-fils-de-Ḥenadad|Binnūy]], „*von den Söhnen von Ḥénādād*“, die Verpflichtung des Volkes (*Nehemia* 10:10 (10:9)).
 
 ## Derselbe Name
 
@@ -33,3 +33,5 @@ Zwei weitere Personen tragen ihn.
 — · חֵנָדָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 2582 gehört ihnen allen.
+
+Nature : personne

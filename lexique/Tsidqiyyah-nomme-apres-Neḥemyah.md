@@ -1,4 +1,4 @@
-# Tsidqiyyāh, nommé après Nəḥèmyāh
+# TsidqiYYāh, nommé après NəḥèmYāh
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) veut dire « **YHWH** est justice ». Le mot hébreu, *tsèdèq*, dit ce qui est droit, à sa place. Yāh, à la fin, est une forme courte de **YHWH**.
+(*TsidqiYYāh* / צִדְקִיָּה) veut dire « **YHWH** est justice ». Le mot hébreu, *tsèdèq*, dit ce qui est droit, à sa place. Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Le deuxième sceau
 
-Le peuple de [[Yerushalayim|Yəřūshālayim]] écrit ce qu'il s'engage à faire. Plus de quatre-vingts noms sont sous le sceau. Le premier est [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur. ==Le deuxième est Tsidqiyyāh== (*Néhémie* 10:2 (10:1)).
+Le peuple de [[Yerushalayim|Yəřūshālayim]] écrit ce qu'il s'engage à faire. Plus de quatre-vingts noms sont sous le sceau. Le premier est [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], le gouverneur. ==Le deuxième est TsidqiYYāh== (*Néhémie* 10:2 (10:1)).
 
 Il devait donc compter dans la ville. Pourtant le texte ne donne ni son père, ni sa fonction. La liste continue avec des **kohănīm**, ceux qui servent au sanctuaire. Peut-être en était-il un. Le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]] avait porté le même nom.
 
@@ -23,7 +23,7 @@ Il devait donc compter dans la ville. Pourtant le texte ne donne ni son père, n
 
 Une autre personne le porte.
 
-- [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh de la maison de Yəhōyāqīm]]
+- [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|TsidqiYYāh de la maison de Yəhōyāqīm]]
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Une autre personne le porte.
 — · צִדְקִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 6667 est le leur à toutes.
+
+Nature : personne

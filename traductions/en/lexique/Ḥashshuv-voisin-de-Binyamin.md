@@ -22,7 +22,7 @@ The quarter is that of the **kohănīm**, very close to the house of the **kohé
 
 Three other people bear it.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, leader of the people under Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, leader of the people under NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv, son of Paḥath Mōʾāv]]
 - [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv, son of ʿAzřīqām]]
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · חַשּׁוּב
 
 Several people bear this name; the number 2815 belongs to all of them.
+
+Nature : personne

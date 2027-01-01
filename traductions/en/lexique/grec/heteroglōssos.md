@@ -13,7 +13,7 @@
 
 *Glōssa* is the tongue, the one in your mouth and the one you speak. A man who is (*heteroglōssos* / ἑτερόγλωσσος) has another tongue: he speaks a foreign language.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Through* heteroglōssois *and through the lips of others I will speak to this people, and even so they will not listen to me*” (*1 Corinthians* 14:21). The Hebrew says *lāshōn ʾaḥèřèth*, “another tongue” (*Isaiah* 28:11). Here the quotation serves to talk about the “tongues” that the assembly in [[Korinthos]] hears without understanding them.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*Through* heteroglōssois *and through the lips of others I will speak to this people, and even so they will not listen to me*” (*1 Corinthians* 14:21). The Hebrew says *lāshōn ʾaḥèřèth*, “another tongue” (*Isaiah* 28:11). Here the quotation serves to talk about the “tongues” that the assembly in [[Korinthos]] hears without understanding them.
 
 ## How we know this
 

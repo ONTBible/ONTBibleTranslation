@@ -23,7 +23,7 @@ Und er tut etwas, das der Text von keinem anderen König erzählt: Er setzt sein
 
 [[Zeraḥ-de-Kush|Zèřaḥ]], ein Mann aus [[Koush|Kūsh]], zieht mit einem riesigen Heer gegen ihn herauf. ʾĀsāʾ ruft: ==Nur du kannst helfen, zwischen dem Starken und dem, der keine Kraft hat; hilf uns, **YHWH**, denn auf dich stützen wir uns== (*2. Chronik* 14:10 (14:11)). Das Heer wird in die Flucht geschlagen.
 
-Jahre später, bedroht vom König von [[Yisřāʾél]], nimmt er ==das Silber und das Gold des Hauses von **YHWH**== und das seines eigenen Hauses (16:2) und schickt es dem König von [[ʾĂřām]], um dessen Bündnis zu kaufen. [[Ḥănānī]], der **řoʾèh**, kommt zu ihm: ==Weil du dich auf den König von [[ʾAram|ʾĂřām]] gestützt hast und nicht auf **YHWH**==… (16:7). Und er fügt hinzu: ==Die Augen von **YHWH** gehen durch die ganze **ʾèřèts**, um die zu stützen, deren **lévāv** ihm gegenüber ganz ist== (16:9). ʾĀsāʾ wird zornig und lässt den **řoʾèh** in den Block legen (16:10).
+Jahre später, bedroht vom König von [[YisřāʾÉl]], nimmt er ==das Silber und das Gold des Hauses von **YHWH**== und das seines eigenen Hauses (16:2) und schickt es dem König von [[ʾĂřām]], um dessen Bündnis zu kaufen. [[Ḥănānī]], der **řoʾèh**, kommt zu ihm: ==Weil du dich auf den König von [[ʾAram|ʾĂřām]] gestützt hast und nicht auf **YHWH**==… (16:7). Und er fügt hinzu: ==Die Augen von **YHWH** gehen durch die ganze **ʾèřèts**, um die zu stützen, deren **lévāv** ihm gegenüber ganz ist== (16:9). ʾĀsāʾ wird zornig und lässt den **řoʾèh** in den Block legen (16:10).
 
 ### Die Füße
 
@@ -39,7 +39,7 @@ Wenn sein Name wirklich *Heiler* bedeutet, dann wendet sich der König mit dem N
 
 *a-SSAF* — betont wird *SSAF*.
 
-In *Matthäus* 1:7-8 schreibt die Ausgabe der Society of Biblical Literature (*Asaf* / Ἀσάφ). Das Hebräische (*ʾĀsāʾ* / אָסָא) hat aber kein *f*. Auch die byzantinische Ausgabe hat keines: (*Asa* / Ἀσά). Die Liste selbst lässt keinen Zweifel: Er ist der Sohn von [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] und der Vater von [[Yehoshafat|Yəhōshāfāt]].
+In *Matthäus* 1:7-8 schreibt die Ausgabe der Society of Biblical Literature (*Asaf* / Ἀσάφ). Das Hebräische (*ʾĀsāʾ* / אָסָא) hat aber kein *f*. Auch die byzantinische Ausgabe hat keines: (*Asa* / Ἀσά). Die Liste selbst lässt keinen Zweifel: Er ist der Sohn von [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]] und der Vater von [[Yehoshafat|Yəhōshāfāt]].
 
 ## Siehe auch
 
@@ -68,3 +68,5 @@ G760 · Ἀσάφ
 Mehrere Personen tragen diesen Namen; die Nummer 609 gehört ihnen allen.
 
 Dieselbe Nummer bezeichnet auch einen Mann aus Léwī in den Listen (*1. Chronik* 9:16).
+
+Nature : personne

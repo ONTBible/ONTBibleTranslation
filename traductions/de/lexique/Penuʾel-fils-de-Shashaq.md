@@ -1,4 +1,4 @@
-# Pənūʾél, Sohn von Shāshāq
+# PənūʾÉl, Sohn von Shāshāq
 
 ## Aussprache
 
@@ -10,26 +10,26 @@
 
 ## Der **Shém**
 
-(*Pənūʾél* / פְּנוּאֵל). Der Name bedeutet „Gesicht Gottes“.
+(*PənūʾÉl* / פְּנוּאֵל). Der Name bedeutet „Gesicht Gottes“.
 
 ## Der Name, den Yaʿăqov gegeben hat
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hatte einen Ort nahe am [[Yarden|Yařdén]] so genannt, nachdem er dort eine ganze Nacht gerungen hatte: „*Ich habe* **ʾĔlohīm** *gesehen, Gesicht zu Gesicht*“ (*Genesis* 32:31 (32:30)).
 
-Hier ist es der Name eines Mannes, des letzten der elf Söhne von [[Shashaq|Shāshāq]] (*1. Chronik* 8:25). Die alten Schreiber haben zwei Schreibweisen bewahrt, Pənīʾél und Pənūʾél. Auch die Erzählung von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] kennt diese beiden Formen.
+Hier ist es der Name eines Mannes, des letzten der elf Söhne von [[Shashaq|Shāshāq]] (*1. Chronik* 8:25). Die alten Schreiber haben zwei Schreibweisen bewahrt, PənīʾÉl und PənūʾÉl. Auch die Erzählung von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] kennt diese beiden Formen.
 
 ## Siehe auch
 
 Das Haus: [[Shashaq|Shāshāq]], der Vater.
 
-Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] und [[Yifdeyah|Yifdəyāh]].
+Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]] und [[Yifdeyah|YifdəYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Penuʾel-pere-de-Gedor|Pənūʾél, Vater von Gədoř]]
-- [[Penuʾel|Pənūʾél, Vater von Ḥannāh]]
+- [[Penuʾel-pere-de-Gedor|PənūʾÉl, Vater von Gədoř]]
+- [[Penuʾel|PənūʾÉl, Vater von Ḥannāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · פְּנוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 6439 gehört ihnen allen.
+
+Nature : personne

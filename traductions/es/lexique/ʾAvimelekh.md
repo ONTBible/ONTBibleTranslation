@@ -30,7 +30,7 @@ Y si no la devuelve: *mōth tāmūth*, ==morir, morirás==.
 
 ʾĂvīmèlèkh se levanta temprano, devuelve a [[Sāřāh]], y ==pide cuentas== a [[ʾAvřāhām]]: «*¿qué has visto, para hacer esto?*» Es el **gōy** quien reprocha, y el hombre de la promesa quien se explica.
 
-Entonces [[ʾAvřāhām]] reza, y **ʾĔlohīm** ==cura== a ʾĂvīmèlèkh, a su **ʾishshāh** y a sus sirvientas — el verbo es *řāfāʾ*, el que se oye en el **shém** de [[Řāfāʾél]]. Porque **YHWH** había cerrado todo vientre en su casa.
+Entonces [[ʾAvřāhām]] reza, y **ʾĔlohīm** ==cura== a ʾĂvīmèlèkh, a su **ʾishshāh** y a sus sirvientas — el verbo es *řāfāʾ*, el que se oye en el **shém** de [[ŘāfāʾÉl]]. Porque **YHWH** había cerrado todo vientre en su casa.
 
 ## Lo que sigue
 
@@ -38,7 +38,7 @@ Más tarde, ʾĂvīmèlèkh vuelve con [[Pikhol|Pīkhol]], el comandante de su e
 
 ## El otro ʾĂvīmèlèkh
 
-El **shém** vuelve en el libro de los Jueces, llevado por ==un hijo de [[Gidʿōn]]==. Su padre, que se había negado a reinar sobre [[Yisraʾel|Yisřāʾél]] (Jueces 8:23), le dio sin embargo este nombre: «mi padre es **mèlèkh**» (Jueces 8:31). Mata a sus setenta hermanos sobre una sola piedra y se hace rey en [[Shekhem|Shəkhèm]]. Muere después de que una **ʾishshāh** le lanza una piedra de molino desde lo alto de una torre (Jueces 9). No es el mismo hombre.
+El **shém** vuelve en el libro de los Jueces, llevado por ==un hijo de [[Gidʿōn]]==. Su padre, que se había negado a reinar sobre [[Yisraʾel|YisřāʾÉl]] (Jueces 8:23), le dio sin embargo este nombre: «mi padre es **mèlèkh**» (Jueces 8:31). Mata a sus setenta hermanos sobre una sola piedra y se hace rey en [[Shekhem|Shəkhèm]]. Muere después de que una **ʾishshāh** le lanza una piedra de molino desde lo alto de una torre (Jueces 9). No es el mismo hombre.
 
 ## Ver también
 
@@ -62,3 +62,5 @@ Otra persona lo lleva.
 — · אֲבִימֶלֶךְ
 
 Varias personas llevan este nombre; el número 40 es el de todas ellas.
+
+Nature : personne

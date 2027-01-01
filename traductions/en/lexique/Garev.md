@@ -28,3 +28,5 @@ A hill near [[Yerushalayim|Yəřūshālayim]] is also called Gāřév (*Jeremiah
 — · גָּרֵב
 
 The number 1619 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

@@ -27,7 +27,7 @@ Vuelve con [[ʾAvraham|ʾAvřām]], que se va «*como* **YHWH** *le había habla
 
 *Dibbèř* tiene las letras de **dāvāř**, que es la palabra y es la cosa. De dónde vienen esas letras, no se sabe bien. Se ha pensado en un ruido de voces, un zumbido, el mismo que en el nombre de la abeja, *dəvōřāh*.
 
-Aquí el hebreo hace algo que en español suena raro. Nosotros *decimos* palabras; él también las *habla*. Así se abre el quinto libro: «*estos son los* **dəvāřīm** *que* [[Mosheh|Moshèh]] *habló a todo [[Yisraʾel|Yisřāʾél]]*» (Deuteronomio 1:1). De ahí su nombre hebreo, *Dəvāřīm*. ==Un hombre le habla a un pueblo, antes de morir.==
+Aquí el hebreo hace algo que en español suena raro. Nosotros *decimos* palabras; él también las *habla*. Así se abre el quinto libro: «*estos son los* **dəvāřīm** *que* [[Mosheh|Moshèh]] *habló a todo [[Yisraʾel|YisřāʾÉl]]*» (Deuteronomio 1:1). De ahí su nombre hebreo, *Dəvāřīm*. ==Un hombre le habla a un pueblo, antes de morir.==
 
 El nombre español viene de otra parte. El texto pide al rey que se haga «*una copia de esta* tōřāh» (Deuteronomio 17:18). Los traductores griegos entendieron «esta segunda ley», *deuteronomion*, y así se quedó: *Deuteronomio*.
 

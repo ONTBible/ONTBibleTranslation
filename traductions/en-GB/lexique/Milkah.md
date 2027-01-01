@@ -18,7 +18,7 @@ Her father [[Hāřān]] is dead. Her uncle [[Naḥor-fils-de-Teraḥ|Nāḥōř]
 
 The years go by. One day, news is brought to [[ʾAvřāhām]]: “*look, Milkāh too has borne sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]] your brother*” (*Genesis* 22:20). ==“She too.”== [[ʾAvřāhām]] has just come back from the mountain, where he nearly lost his own.
 
-There are eight of them. The last, [[Betuʾel|Bəthūʾél]], is the father of [[Rivqah|Řivqāh]] (*Genesis* 22:23). When the young woman comes out with her jug on her shoulder, the text will introduce her this way: daughter of [[Betuʾel|Bəthūʾél]], “*son of Milkāh*” (*Genesis* 24:15). ==The grandmother is named before the grandfather.==
+There are eight of them. The last, [[Betuʾel|BəthūʾÉl]], is the father of [[Rivqah|Řivqāh]] (*Genesis* 22:23). When the young woman comes out with her jug on her shoulder, the text will introduce her this way: daughter of [[Betuʾel|BəthūʾÉl]], “*son of Milkāh*” (*Genesis* 24:15). ==The grandmother is named before the grandfather.==
 
 Milkāh does not say a word in the whole book. But [[Rivqah|Řivqāh]], [[Yitsḥaq|Yitsḥāq]] and everything that follows pass through her.
 
@@ -47,3 +47,5 @@ One other person bears it.
 — · מִלְכָּה
 
 Several people bear this name; the number 4435 belongs to all of them.
+
+Nature : personne

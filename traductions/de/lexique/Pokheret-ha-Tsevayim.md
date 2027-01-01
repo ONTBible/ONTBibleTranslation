@@ -29,3 +29,5 @@ Dieser Name klingt nach einem Beruf: die Gazellen fangen und sie binden. Er hat 
 ## Source
 
 6380 · פֹּכֶרֶת הַצְּבָיִם
+
+Nature : personne

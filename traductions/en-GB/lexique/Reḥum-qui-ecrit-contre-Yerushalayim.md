@@ -12,7 +12,7 @@
 
 ## The **Shém**
 
-(*Řəḥūm* / רְחוּם). The name may mean “compassion”. Other men named Řəḥūm are men of [[Yisraʾel|Yisřāʾél]]. This one serves the king of [[Paras|Pāřas]].
+(*Řəḥūm* / רְחוּם). The name may mean “compassion”. Other men named Řəḥūm are men of [[Yisraʾel|YisřāʾÉl]]. This one serves the king of [[Paras|Pāřas]].
 
 ## The one who gives the orders
 
@@ -30,7 +30,7 @@ It is read before him. ==Then he and his companions go “*in haste*” to [[Yer
 
 Three other people bear it.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, leader of the people under Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, leader of the people under NəḥèmYāh]]
 - [[Reḥum-fils-de-Bani|Řəḥūm, son of Bānī]]
 - [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm, returned with Zəřubbāvèl]]
 
@@ -45,3 +45,5 @@ Three other people bear it.
 — · רְחוּם
 
 Several people bear this name; the number 7348 belongs to all of them.
+
+Nature : personne

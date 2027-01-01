@@ -22,7 +22,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat es auf
 
 ### Das Tier, das aus dem Meer steigt
 
-Neununddreißig der 46 Stellen stehen in der *Offenbarung*. Dort meint das Wort vor allem Wesen, die jemand in einer Vision sieht. „*Ich sah aus dem Meer einen* thērion *heraufsteigen, der zehn Hörner und sieben Köpfe hatte*“ (*Offenbarung* 13:1). Er hat etwas vom Leoparden, vom Bären und vom Löwen (13:2). Schon im Buch von [[Daniyyeʾl|Dāniyyéʾl]] stiegen vier große Tiere aus dem Meer (*Daniel* 7:3), und diese drei Arten kommen dort vor. Dieses hier bekommt einen Thron und Macht. Seine Zahl, sagt der Text, „*ist die Zahl eines Menschen*“ (*Offenbarung* 13:18). Danach steigt ein anderer *thērion* aus der Erde herauf (13:11).
+Neununddreißig der 46 Stellen stehen in der *Offenbarung*. Dort meint das Wort vor allem Wesen, die jemand in einer Vision sieht. „*Ich sah aus dem Meer einen* thērion *heraufsteigen, der zehn Hörner und sieben Köpfe hatte*“ (*Offenbarung* 13:1). Er hat etwas vom Leoparden, vom Bären und vom Löwen (13:2). Schon im Buch von [[Daniyyeʾl|DāniyyÉʾl]] stiegen vier große Tiere aus dem Meer (*Daniel* 7:3), und diese drei Arten kommen dort vor. Dieses hier bekommt einen Thron und Macht. Seine Zahl, sagt der Text, „*ist die Zahl eines Menschen*“ (*Offenbarung* 13:18). Danach steigt ein anderer *thērion* aus der Erde herauf (13:11).
 
 ## Woher wir das wissen
 

@@ -1,4 +1,4 @@
-# Ḥizqiyyāh aus der Familie von ʾĀtéř
+# ḤizqiYYāh aus der Familie von ʾĀtéř
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה) bedeutet „**YHWH** hat stark gemacht“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה) bedeutet „**YHWH** hat stark gemacht“. Yāh, am Ende, ist eine Kurzform von **YHWH**.
 
 ## Achtundneunzig Männer
 
-Die Liste der Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind, zählt die Männer nach Vorfahren. Eine Zeile sagt: „*Söhne von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], von Ḥizqiyyāh: achtundneunzig*“ (*Esra* 2:16). Das ist eine der kleinen Gruppen der Liste. *Nehemia* 7:21 gibt dieselbe Zahl an.
+Die Liste der Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind, zählt die Männer nach Vorfahren. Eine Zeile sagt: „*Söhne von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], von ḤizqiYYāh: achtundneunzig*“ (*Esra* 2:16). Das ist eine der kleinen Gruppen der Liste. *Nehemia* 7:21 gibt dieselbe Zahl an.
 
-Ḥizqiyyāh dient also dazu zu sagen, von welchem Zweig der Familie von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] die Rede ist. Ein **mèlèkh** von [[Yehudah|Yəhūdāh]] hatte diesen Namen vor ihm getragen. Nichts sagt, dass diese Familie von ihm abstammt.
+ḤizqiYYāh dient also dazu zu sagen, von welchem Zweig der Familie von [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] die Rede ist. Ein **mèlèkh** von [[Yehudah|Yəhūdāh]] hatte diesen Namen vor ihm getragen. Nichts sagt, dass diese Familie von ihm abstammt.
 
 ## Siehe auch
 
@@ -27,9 +27,9 @@ Das Haus: [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], der Vater.
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, Sohn von Nəʿařyāh]]
-- [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh, Vater von ʾĂmařyāh]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, Sohn von NəʿařYāh]]
+- [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh, Vater von ʾĂmařYāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · חִזְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2396 gehört ihnen allen.
+
+Nature : personne

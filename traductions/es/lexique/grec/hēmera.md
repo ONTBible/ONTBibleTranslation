@@ -23,7 +23,7 @@ El plural dice también la duración entera: «*estoy con ustedes todas las* hē
 
 ### El día que viene
 
-[[Yoʾel|Yōʾél]] anunciaba el *yōm* de **YHWH**, «*grande y temible*» (*Joel* 3:4 (2:31)). Las cartas retoman esa espera. Hablan del «*día de ira*» (*Romanos* 2:5), de «*la* hēmera *de nuestro Señor* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]» (*2 Corintios* 1:14), o simplemente de «la *hēmera*». ==Ese día es aquel en que se juzga.==
+[[Yoʾel|YōʾÉl]] anunciaba el *yōm* de **YHWH**, «*grande y temible*» (*Joel* 3:4 (2:31)). Las cartas retoman esa espera. Hablan del «*día de ira*» (*Romanos* 2:5), de «*la* hēmera *de nuestro Señor* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]» (*2 Corintios* 1:14), o simplemente de «la *hēmera*». ==Ese día es aquel en que se juzga.==
 
 De ahí una expresión sorprendente. A [[Shaʾul-de-Tarsos|Shāʾūl]] le importa poco que lo examine «*una* hēmeras *humana*» (*1 Corintios* 4:3): quiere decir un tribunal de hombres.
 

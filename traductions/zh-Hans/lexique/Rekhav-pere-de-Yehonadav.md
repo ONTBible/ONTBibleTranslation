@@ -28,7 +28,7 @@
 
 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的 **mèlèkh**（麦列赫） [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）在位时，[[Bavel|Bāvèl]]（巴¯苇勒）的军队打进了这地。Řékhāvīm（嘞桦¯维¯姆）离开帐篷，逃到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）避难。
 
-[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）把他们带进 **YHWH** 殿里的一间屋子。[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（雅阿˘扎恩雅¯°）来了，还有他的兄弟、儿子和全家。他们面前摆上了盛满酒的壶和杯。“*请喝酒！*”（*耶利米书* 35:5）。
+[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）把他们带进 **YHWH** 殿里的一间屋子。[[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]]（雅阿˘扎恩雅¯°）来了，还有他的兄弟、儿子和全家。他们面前摆上了盛满酒的壶和杯。“*请喝酒！*”（*耶利米书* 35:5）。
 
 ==他们不喝。==他们的祖先、Řékhāv（嘞桦¯弗）的儿子 [[Yehonadav|Yōnādāv]]（约¯纳¯达¯弗），不许他们喝酒、盖房、种地。他们听了他的话，男女老少都是这样。**YHWH** 就拿他们的忠诚给 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）作榜样：他们听从一个早已死去的人，百姓却不听从 **YHWH**，而他今天还在对他们说话（*耶利米书* 35:14-16）。
 
@@ -43,7 +43,7 @@
 另有两个人也叫这个名字。
 
 - [[Rekhav-fils-de-Rimmon|Řékhāv（嘞桦¯弗），Řimmōn（哩姆摩¯恩）的儿子]]
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv（嘞桦¯弗），Malkiyyāh（玛勒基伊雅¯°）的父亲]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv（嘞桦¯弗），MalkiYYāh（玛勒基伊雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -56,3 +56,5 @@
 — · רֵכָב
 
 叫这个名字的不止一个人；编号 7394 是他们共用的。
+
+Nature : personne

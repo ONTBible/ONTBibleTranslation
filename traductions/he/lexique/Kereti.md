@@ -34,3 +34,5 @@
 ## Source
 
 3774 · כְּרֵתִי
+
+Nature : peuple

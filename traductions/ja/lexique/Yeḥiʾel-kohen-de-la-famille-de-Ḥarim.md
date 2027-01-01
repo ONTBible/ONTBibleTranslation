@@ -1,4 +1,4 @@
-# Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）
+# YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）
 
 ## 発音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yəḥīʾél* / יְחִיאֵל)（イェ˘ʿヒーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）が生きますように」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*YəḥīʾÉl* / יְחִיאֵל)（イェ˘ʿヒーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）が生きますように」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 聖所に仕える
 
-Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）は、[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（ʿハーリㇺ）の一族の**kohén**（コヘーン）です。よその国の女性をめとりました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の調べは、同じ一族のほかの四人とともに、彼の名を[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]]（シェ˘マʿァヤー）と[[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]]（ʿウッズィッヤー）の間に記しています（*エズラ記* 10:21）。
+YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）は、[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（ʿハーリㇺ）の一族の**kohén**（コヘーン）です。よその国の女性をめとりました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の調べは、同じ一族のほかの四人とともに、彼の名を[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]]（シェ˘マʿァヤー）と[[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh]]（ʿウッズィッヤー）の間に記しています（*エズラ記* 10:21）。
 
 **kohén**（コヘーン）には、その務めのために、結婚についてほかの人よりも厳しい定めがありました（*レビ記* 21:7）。一覧が彼らから始まるのは、そのためかもしれません。
 
@@ -22,16 +22,16 @@ Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）は、[[Ḥarim-kohen-du-troisiem
 
 ほかに10人がこの名を持っています。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代の神殿の長]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Hémān（ヘーマーン）の子孫]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
-- [[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥakhmōnī（ʿハッㇵモーニー）の息子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、宝物の番人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族で、よその国の女性をめとった人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Shəkhanyāh（シェ˘ッハンヤー）の父]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、ʿOvadyāh（ʿオヴァㇳ゙ヤー）の父]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代の神殿の長]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、Hémān（ヘーマーン）の子孫]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子]]
+- [[Yeḥiʾel-fils-de-Ḥakhmoni|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、Ḥakhmōnī（ʿハッㇵモーニー）の息子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、Dāwid（ダーウィㇳ゙）の時代の竪琴の奏者]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、宝物の番人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、ʿÉlām（ʿエーラ゚ーㇺ）の一族で、よその国の女性をめとった人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、ShəkhanYāh（シェ˘ッハンヤー）の父]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、ʿOvadYāh（ʿオヴァㇳ゙ヤー）の父]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@ Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）は、[[Ḥarim-kohen-du-troisiem
 — · יְחִיאֵל
 
 この名を持つ人は何人もいます。3171番は、その全員に共通の番号です。
+
+Nature : personne

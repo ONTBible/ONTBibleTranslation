@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves the open space in front of the house of God and withdraws to a room. It is that of [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], son of ʾÈlyāshīv (*Ezra* 10:6). We know nothing more about this father.
 
-The high **kohén** of the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is also called [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], and he has a [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] among his descendants. Many think that it is the same family. Yet the name is common, and the verse gives no title.
+The high **kohén** of the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] is also called [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], and he has a [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] among his descendants. Many think that it is the same family. Yet the name is common, and the verse gives no title.
 
 ## See also
 
@@ -30,7 +30,7 @@ Eight other people bear it.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv of the second family of Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, singer married to a foreign woman]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, son of Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén in charge of the storerooms]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén of the eleventh division]]
 - [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, who builds the Sheep Gate]]
@@ -46,3 +46,5 @@ Eight other people bear it.
 — · אֶלְיָשִׁיב
 
 Several people bear this name; the number 475 belongs to all of them.
+
+Nature : personne

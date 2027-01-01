@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · עַמְרָם
 
 Plusieurs personnes portent ce nom ; le numéro 6019 est le leur à toutes.
+
+Nature : personne

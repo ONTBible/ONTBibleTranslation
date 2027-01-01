@@ -8,7 +8,7 @@
 
 Eine Stimme singt Worte: Das ist eine (*ōdē* / ᾠδή). So nennen die Griechen das Klagelied wie das Siegeslied, die Lieder, die zu dieser oder jener Arbeit gehören, und sogar den Gesang der Vögel. Unser Wort „Ode“ kommt daher, aber es meint fast nur noch ein Gedicht, das man liest.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben alle 25 verglichenen Stellen (*shīř* / שִׁיר | *ōdē* / ᾠδή), „Lied“, oder die weibliche Form *shīřāh* wieder. Eine *shīřāh* singen [[Mosheh|Moshèh]] und die Söhne von [[Yisraʾel|Yisřāʾél]] in *Exodus* 15:1, nach dem Meer.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben alle 25 verglichenen Stellen (*shīř* / שִׁיר | *ōdē* / ᾠδή), „Lied“, oder die weibliche Form *shīřāh* wieder. Eine *shīřāh* singen [[Mosheh|Moshèh]] und die Söhne von [[Yisraʾel|YisřāʾÉl]] in *Exodus* 15:1, nach dem Meer.
 
 Die Offenbarung erinnert sich daran. Sieger stehen auf einem Meer aus Glas oder an seinem Ufer, „*sie singen* die ōdēn *von* [[Mosheh|Moshèh]] […] *und* die ōdēn *des Lammes*“ (*Offenbarung* 15:3).
 

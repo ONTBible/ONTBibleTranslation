@@ -28,3 +28,5 @@
 ## Source
 
 276 · אֲחֻזַּת
+
+Nature : personne

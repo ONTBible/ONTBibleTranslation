@@ -16,7 +16,7 @@
 
 在娶了外族女人的男人名单上，有六个属于 Bānī（巴¯尼¯）。排第一的是 [[Meshullam-de-la-famille-de-Bani|Məshullām]]（默舒勒拉¯姆；*以斯拉记* 10:29）。过了五节，名单又提到一个 [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家族，人数更多（*以斯拉记* 10:34）。书里没有说这两家是什么关系。
 
-第二批人和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起归来时，有一行说的是“[[Shelomit-fils-de-Yosifyah|Shəlōmīth]]（舍罗¯米¯思）*的子孙，[[Yosifyah|Yōsifyāh]]（约¯西夫雅¯°）的儿子*”，有 160 个男人（*以斯拉记* 8:10）。其他各行都先写家族的名字。这里却缺了，有人认为缺的就是 Bānī（巴¯尼¯）。
+第二批人和 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）一起归来时，有一行说的是“[[Shelomit-fils-de-Yosifyah|Shəlōmīth]]（舍罗¯米¯思）*的子孙，[[Yosifyah|YōsifYāh]]（约¯西夫雅¯°）的儿子*”，有 160 个男人（*以斯拉记* 8:10）。其他各行都先写家族的名字。这里却缺了，有人认为缺的就是 Bānī（巴¯尼¯）。
 
 ## 同名的人
 
@@ -24,9 +24,9 @@
 
 - [[Bani-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Bānī（巴¯尼¯）]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（巴¯尼¯），Maʿăday（玛亚˘达伊）家族的祖先]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Bani-fils-de-Shemer|Bānī（巴¯尼¯），Shèmèř（榭麦尔）的儿子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī（巴¯尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（巴¯尼¯），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 - [[Bani-le-Gadi|Bānī（巴¯尼¯），Gādī（加¯迪¯）]]
 - [[Bani-pere-d-ʾImri|Bānī（巴¯尼¯），ʾImřī（以姆哩¯）的父亲]]
 - [[Bani-pere-de-Reḥum|Bānī（巴¯尼¯），Řəḥūm（叻户¯姆）的父亲]]
@@ -45,3 +45,5 @@
 — · בָּנִי
 
 叫这个名字的不止一个人；编号 1137 是他们共用的。
+
+Nature : personne

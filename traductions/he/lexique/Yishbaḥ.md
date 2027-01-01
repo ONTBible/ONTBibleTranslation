@@ -36,3 +36,5 @@
 ## Source
 
 3431 · יִשְׁבַּח
+
+Nature : personne

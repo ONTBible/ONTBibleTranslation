@@ -1,4 +1,4 @@
-# ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子
+# ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 没有了王位的家
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）有七个儿子，ʾÈlyāshīv（艾勒雅¯席¯弗）是第二个（*历代志上* 3:24）。他的祖先在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王，一直到百姓被掳走。他出生的时候，管事的是 [[Paras|Pāřas]]（帕¯喇斯）诸王。那个时代的人喜欢这个名字。当时的大 **kohén**（科亥恩），就是在圣所供职的人里居首位的，也叫 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（艾勒雅¯席¯弗）。重修城墙是他起的头，从羊门开始（*尼希米记* 3:1）。
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）有七个儿子，ʾÈlyāshīv（艾勒雅¯席¯弗）是第二个（*历代志上* 3:24）。他的祖先在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王，一直到百姓被掳走。他出生的时候，管事的是 [[Paras|Pāřas]]（帕¯喇斯）诸王。那个时代的人喜欢这个名字。当时的大 **kohén**（科亥恩），就是在圣所供职的人里居首位的，也叫 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]（艾勒雅¯席¯弗）。重修城墙是他起的头，从羊门开始（*尼希米记* 3:1）。
 
 ## 另见
 
-家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）。
+家人：父亲 [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（荷¯达邬雅¯°）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（珀拉¯雅¯°）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（荷¯达邬雅¯°）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（珀拉¯雅¯°）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（亚刻窟¯弗）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（约¯海¯纳¯恩）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（得拉¯雅¯°）和 [[ʿAnani|ʿĂnānī]]（亚˘纳¯尼¯）。
 
 ## 同名的人
 
@@ -46,3 +46,5 @@
 — · אֶלְיָשִׁיב
 
 叫这个名字的不止一个人；编号 475 是他们共用的。
+
+Nature : personne

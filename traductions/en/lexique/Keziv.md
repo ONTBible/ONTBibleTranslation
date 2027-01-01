@@ -30,3 +30,5 @@ It is probably the same place as [[ʾAkhziv-de-Yehudah|ʾAkhzīv]], a town in th
 ## Source
 
 3580 · כְּזִיב
+
+Nature : lieu

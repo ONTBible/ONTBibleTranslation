@@ -47,3 +47,5 @@ Its people: [[Stefanas]], [[Krispos]], [[Sostenes|Sōsthenēs]], [[Gaios-hôte-d
 ## Source
 
 G2882 · Κόρινθος
+
+Nature : lieu

@@ -31,7 +31,7 @@
 ほかに3人がこの名を持っています。
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv（ʿアッʿクーヴ）、神殿のしもべたちの先祖]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv（ʿアッʿクーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv（ʿアッʿクーヴ）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
 - [[ʿAqquv-qui-explique-la-torah|ʿAqqūv（ʿアッʿクーヴ）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか
@@ -46,3 +46,5 @@
 — · עַקּוּב
 
 この名を持つ人は何人もいます。6126番は、その全員に共通の番号です。
+
+Nature : personne

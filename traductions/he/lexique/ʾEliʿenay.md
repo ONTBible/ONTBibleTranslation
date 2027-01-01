@@ -30,3 +30,5 @@
 ## Source
 
 462 · אֱלִיעֵינַי
+
+Nature : personne

@@ -30,13 +30,13 @@ Twenty years later, he comes to meet his brother with four hundred men, and [[Ya
 
 ==In the Hebrew manuscripts, the verb “he kissed him” has a dot above each of its letters.== The scribes marked ten places in the *Tōřāh* in this way, without saying why. The rabbis were already debating it: for one of them, ʿÉsāw kissed him ==with all his **lév**==; for another, he wanted ==to bite him==. The dots are in the manuscript; ==their meaning is not there==, and the ONT does not settle it.
 
-At first ʿÉsāw refuses the gifts: “*I have plenty, my brother; let what is yours stay yours*” (33:9). And [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who is coming out of the night of [[Peniʾel|Pənīʾél]], answers him: “*I have seen your face as one sees the face of **ʾĔlohīm**, and you have welcomed me*” (33:10).
+At first ʿÉsāw refuses the gifts: “*I have plenty, my brother; let what is yours stay yours*” (33:9). And [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who is coming out of the night of [[Peniʾel|PənīʾÉl]], answers him: “*I have seen your face as one sees the face of **ʾĔlohīm**, and you have welcomed me*” (33:10).
 
 The two brothers will bury their father together (*Genesis* 35:29).
 
 ### The house that comes out of him
 
-*Genesis* 36 gives him his own begettings: “*ʿÉsāw is [[ʾĔdōm]]*” (36:1). He settles in the mountains of [[Séʿīř]]. From him come [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and, through him, [[ʿĂmāléq]]; and kings reign in [[ʾĔdōm]] before any king reigns over [[Yisřāʾél]] (36:31).
+*Genesis* 36 gives him his own begettings: “*ʿÉsāw is [[ʾĔdōm]]*” (36:1). He settles in the mountains of [[Séʿīř]]. From him come [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and, through him, [[ʿĂmāléq]]; and kings reign in [[ʾĔdōm]] before any king reigns over [[YisřāʾÉl]] (36:31).
 
 Much later, [[Malʾākhī]] takes up the pair of brothers again: “*I loved [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and ʿÉsāw, I hated him*” (*Malachi* 1:2-3). The two verbs are those that *Genesis* 29:30-31 uses for ==the preferred wife and the other one==: they express a choice within a house, and the text does not comment on them further. *Romans* 9:13 quotes the verse, and *Hebrews* 12:16-17 recalls the birthright sold for a dish.
 
@@ -65,3 +65,5 @@ What his portrait named: [[ʾĔdōm]], the red; [[Séʿīř]], the hairy.
 
 6215 · עֵשָׂו
 G2269 · Ἠσαῦ
+
+Nature : personne

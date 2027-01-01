@@ -1,4 +1,4 @@
-# ʿUzzīʾél, hijo de Ḥařhăyāh
+# ʿUzzīʾÉl, hijo de ḤařhăYāh
 
 ## Pronunciación
 
@@ -11,25 +11,25 @@
 
 ## El **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** significa Dios.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** significa Dios.
 
 ## El orfebre
 
-ʿUzzīʾél funde y trabaja los metales preciosos. En la obra de la muralla, repara un tramo entre los hombres de [[Givʿon|Givʿōn]] y [[Ḥananyah-le-parfumeur|Ḥănanyāh]] el perfumista (*Nehemías* 3:8). No es el único de su oficio que acude: otros orfebres cierran la vuelta a la ciudad, con los comerciantes, cerca de la Puerta de las Ovejas (*Nehemías* 3:32). El libro no dice nada más de él.
+ʿUzzīʾÉl funde y trabaja los metales preciosos. En la obra de la muralla, repara un tramo entre los hombres de [[Givʿon|Givʿōn]] y [[Ḥananyah-le-parfumeur|ḤănanYāh]] el perfumista (*Nehemías* 3:8). No es el único de su oficio que acude: otros orfebres cierran la vuelta a la ciudad, con los comerciantes, cerca de la Puerta de las Ovejas (*Nehemías* 3:32). El libro no dice nada más de él.
 
 ## Ver también
 
-Su casa: [[Ḥarhayah|Ḥařhăyāh]], su padre.
+Su casa: [[Ḥarhayah|ḤařhăYāh]], su padre.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendiente de Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, hijo de Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, hijo de Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, hijo de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, hijo de Yishʿī]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendiente de Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, hijo de Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, hijo de Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, hijo de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, hijo de Yishʿī]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras cinco personas lo llevan.
 — · עֻזִּיאֵל
 
 Varias personas llevan este nombre; el número 5816 es el de todas ellas.
+
+Nature : personne

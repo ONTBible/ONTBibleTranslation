@@ -32,3 +32,5 @@ Su hijo: [[Addi]].
 G2973 · Κωσάμ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κωσάμ.
+
+Nature : personne

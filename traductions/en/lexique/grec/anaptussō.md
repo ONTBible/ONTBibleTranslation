@@ -11,7 +11,7 @@
 
 A book, in those days, is a scroll. To read, you hold both ends and move your hands apart. That gesture is (*anaptussō* / ἀναπτύσσω), to unroll, to unfold.
 
-In [[Natsrat|Nātsəřath]], on a day of *shabbāth*, a scroll is handed to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*And he was given a book of the* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]*, and, having unrolled it, he found the place where it was written…*” (*Luke* 4:17). “Open” makes us think of pages. Here, the text has to be rolled along until the right passage comes up.
+In [[Natsrat|Nātsəřath]], on a day of *shabbāth*, a scroll is handed to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*And he was given a book of the* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]*, and, having unrolled it, he found the place where it was written…*” (*Luke* 4:17). “Open” makes us think of pages. Here, the text has to be rolled along until the right passage comes up.
 
 Greek also uses this verb for arms being opened wide, or for the wing of an army being extended. The Septuagint, the Greek translation of the Hebrew Bible, rarely has this word: only five uses could be compared.
 

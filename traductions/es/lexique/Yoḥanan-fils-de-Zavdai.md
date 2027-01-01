@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Yōḥānān* / יוֹחָנָן) — *Yo-*, la forma breve del Nombre divino, y *ḥānan* (חָנַן), ==inclinarse hacia== alguien, mostrarle su favor: ==**YHWH** se ha inclinado==. ==Es el mismo **shém**== que el de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, el que sumerge]], y que el que el texto hebreo da a unos **kohănīm** y a un jefe de tropa del tiempo de [[Yirmeyahu|Yiřməyāhū]]. Las traducciones al español han hecho de él nombres diferentes; el hebreo solo tiene uno. Los textos deben, pues, decir de qué Yōḥānān hablan — y en el caso de este, lo hacen por su padre y por su hermano.
+(*Yōḥānān* / יוֹחָנָן) — *Yo-*, la forma breve del Nombre divino, y *ḥānan* (חָנַן), ==inclinarse hacia== alguien, mostrarle su favor: ==**YHWH** se ha inclinado==. ==Es el mismo **shém**== que el de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, el que sumerge]], y que el que el texto hebreo da a unos **kohănīm** y a un jefe de tropa del tiempo de [[Yirmeyahu|YiřməYāhū]]. Las traducciones al español han hecho de él nombres diferentes; el hebreo solo tiene uno. Los textos deben, pues, decir de qué Yōḥānān hablan — y en el caso de este, lo hacen por su padre y por su hermano.
 
 El padre, [[Zavday]], Ζεβεδαῖος en griego, lleva un nombre de la familia de *zāvad* (זָבַד), ==dotar==. Es también el padre de [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
 
@@ -17,7 +17,7 @@ El padre, [[Zavday]], Ζεβεδαῖος en griego, lleva un nombre de la famil
 
 Lo encontramos en una barca, con su hermano, reparando las redes. Los llaman, y dejan a su padre [[Zavday]] en la barca con los trabajadores (*Marcos* 1:19-20). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] los apoda ==«hijos del trueno»== (*Marcos* 3:17).
 
-El apodo está bien ganado. Cuando una aldea de [[Shomron|Shoməřōn]] se niega a recibirlos, los dos hermanos proponen hacer bajar el fuego del cielo sobre ella (*Lucas* 9:54) — y los manuscritos bizantinos añaden: «*como hizo [[ʾEliyyahu|ʾÉliyyāhū]]*».
+El apodo está bien ganado. Cuando una aldea de [[Shomron|Shoməřōn]] se niega a recibirlos, los dos hermanos proponen hacer bajar el fuego del cielo sobre ella (*Lucas* 9:54) — y los manuscritos bizantinos añaden: «*como hizo [[ʾEliyyahu|ʾÉliYYāhū]]*».
 
 Con [[Kéfāʾ]] y su hermano, es de aquellos a quienes se lleva aparte: a la casa de [[Yaʾir-chef-de-synagogue|Yāʾīř]], a la montaña alta, a [[Gat-Shemanim|Gath-Shəmānīm]] (*Marcos* 5:37; 9:2; 14:33). También con su hermano, pide sentarse a la derecha y a la izquierda, cuando venga el reino, y la respuesta es una copa que beber (*Marcos* 10:35-40).
 
@@ -47,11 +47,11 @@ En hebreo, el nombre es una frase, «**YHWH** se ha inclinado». El griego solo 
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]], el que sumerge; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]], a quien *Juan* da por padre a su compañero.
+El mismo **shém**, llevado por otros: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de ZəkhařYāh]], el que sumerge; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]], a quien *Juan* da por padre a su compañero.
 
 Su casa: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, hijo de Zavday]], su hermano. Sus compañeros: [[Kéfāʾ]], el más constante; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, hermano de Yéshūaʿ]], con quien [[Shaʾul-de-Tarsos|Shāʾūl]] lo cuenta entre las columnas.
 
-Los lugares donde se lo ve: [[Gālīl]], el lago; la casa de [[Yaʾir-chef-de-synagogue|Yāʾīř]]; [[Gat-Shemanim|Gath-Shəmānīm]]; [[Shomron|Shoməřōn]]. [[ʾÉliyyāhū]], cuyo fuego se invoca.
+Los lugares donde se lo ve: [[Gālīl]], el lago; la casa de [[Yaʾir-chef-de-synagogue|Yāʾīř]]; [[Gat-Shemanim|Gath-Shəmānīm]]; [[Shomron|Shoməřōn]]. [[ʾÉliYYāhū]], cuyo fuego se invoca.
 
 ## El mismo nombre
 
@@ -62,17 +62,17 @@ Otras doce personas lo llevan.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de YoʾshiYYāhū]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, octavo de los jefes de Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]]
 
 ## Cómo lo sabemos
 
-- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en la edición [SBLGNT](https://sblgnt.com/), 2010: *Marcos* 1:19-20; 3:17; 10:35-40; *Lucas* 9:54, sin las palabras sobre ʾÉliyyāhū; *Hechos de los Apóstoles* 4:13; *Gálatas* 2:9; *Juan* 21:24; *Apocalipsis* 1:1, 9.
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en la edición [SBLGNT](https://sblgnt.com/), 2010: *Marcos* 1:19-20; 3:17; 10:35-40; *Lucas* 9:54, sin las palabras sobre ʾÉliYYāhū; *Hechos de los Apóstoles* 4:13; *Gálatas* 2:9; *Juan* 21:24; *Apocalipsis* 1:1, 9.
 - Ireneo de Lyon, [*Contra las herejías*](https://www.newadvent.org/fathers/0103301.htm) III, 1, 1, hacia 180: Yōḥānān, «que se había inclinado sobre su pecho», publica la cuarta *bəsōřāh* en Éfeso.
 - Eusebio de Cesarea, [*Historia eclesiástica*](https://www.newadvent.org/fathers/250103.htm) III, 39, 4-6, siglo IV: las palabras de Papías, y la lectura en dos hombres, con dos tumbas en Éfeso.
 - Francis Brown y otros, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la palabra יְהוֹחָנָן: el sentido del nombre, «**YHWH** ha mostrado su favor».
@@ -85,3 +85,5 @@ G2491 · Ἰωάννης
 El texto hebreo clasifica este nombre bajo 3110: quince de sus veintidós usos son Yōḥānān, hijo de Qāřéaḥ, un jefe de tropa. El hijo de Zavday, en cambio, no aparece en ningún versículo hebreo. Solo nos llega por el griego, Ἰωάννης.
 
 El nombre del padre, Ζεβεδαῖος, tampoco está escrito en hebreo. Su raíz sí lo está: *zāvad* (2064).
+
+Nature : personne

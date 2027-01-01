@@ -12,7 +12,7 @@ Two people are going to the same place, and one is there before the other. The v
 
 The New Testament has both. [[Shaʾul-de-Tarsos|Shāʾūl]] reassures the Thessalonians about their dead: “*we the living, those who remain until the coming of the Lord, we will not* fthasōmen *those who have fallen asleep*” (*1 Thessalonians* 4:15).
 
-Elsewhere, it is a matter of reaching. [[Yisraʾel|Yisřāʾél]] was pursuing a *Tōřāh* of **tsədāqāh**, and “*did not get as far as the* Tōřāh” (*Romans* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], for his part, did get as far as the Corinthians with the good news (*2 Corinthians* 10:14).
+Elsewhere, it is a matter of reaching. [[Yisraʾel|YisřāʾÉl]] was pursuing a *Tōřāh* of **tsədāqāh**, and “*did not get as far as the* Tōřāh” (*Romans* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], for his part, did get as far as the Corinthians with the good news (*2 Corinthians* 10:14).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it for the reign. “*If it is by the* **Řūaḥ** *of* **ʾĔlohīm** *that I drive out the* daimonia, *then the reign of* **ʾĔlohīm** efthasen *upon you*” (*Matthew* 12:28). The verb is in the past: it has arrived.
 

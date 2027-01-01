@@ -14,7 +14,7 @@
 
 ## Ein Lager, nach der Angst benannt
 
-[[Yisraʾel|Yisřāʾél]] lagert in der Wüste, Station für Station. *Numeri* 33 bewahrt die Liste. Das Volk verlässt einen Berg, dann heißt es: „*Sie lagerten in Ḥăřādāh*“ (33:24). Im nächsten Vers: „*Sie brachen von Ḥăřādāh auf und lagerten in* [[Maqhelot|Maqhéloth]]“ (33:25).
+[[Yisraʾel|YisřāʾÉl]] lagert in der Wüste, Station für Station. *Numeri* 33 bewahrt die Liste. Das Volk verlässt einen Berg, dann heißt es: „*Sie lagerten in Ḥăřādāh*“ (33:24). Im nächsten Vers: „*Sie brachen von Ḥăřādāh auf und lagerten in* [[Maqhelot|Maqhéloth]]“ (33:25).
 
 ==Wer hat gezittert, und wovor?== Der Text sagt es nicht. Die nächste Station heißt „die Versammlungen“.
 
@@ -33,3 +33,5 @@ Die nächste Station: [[Maqhelot|Maqhéloth]]. Der, der zittert: [[Yitsḥaq|Yit
 ## Source
 
 2732 · חֲרָדָה
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Yəqamyāh, son of Shallūm
+# YəqamYāh, son of Shallūm
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Yəqamyāh* / יְקַמְיָה) means “Yāh will rise”, from *qūm*, to rise, to stand. *Yāh* is a short form of **YHWH**.
+(*YəqamYāh* / יְקַמְיָה) means “Yāh will rise”, from *qūm*, to rise, to stand. *Yāh* is a short form of **YHWH**.
 
 ## The father of the last one
 
-Yəqamyāh is the son of [[Shallum-fils-de-Sismay|Shallūm]] and the father of [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]], the last name of the line (*1 Chronicles* 2:41).
+YəqamYāh is the son of [[Shallum-fils-de-Sismay|Shallūm]] and the father of [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]], the last name of the line (*1 Chronicles* 2:41).
 
-Only one other man has the same name: [[Yeqamyah-de-la-maison-de-Dawid|a descendant of King Yəkhonyāh]], who was taken captive to [[Bavel|Bāvèl]]. He is named in the next chapter (*1 Chronicles* 3:18). Both are of the tribe of [[Yehudah|Yəhūdāh]], but from two different branches.
+Only one other man has the same name: [[Yeqamyah-de-la-maison-de-Dawid|a descendant of King YəkhonYāh]], who was taken captive to [[Bavel|Bāvèl]]. He is named in the next chapter (*1 Chronicles* 3:18). Both are of the tribe of [[Yehudah|Yəhūdāh]], but from two different branches.
 
 ## See also
 
@@ -29,7 +29,7 @@ Son: [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]].
 
 One other person bears it.
 
-- [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh of the house of Dāwid]]
+- [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh of the house of Dāwid]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · יְקַמְיָה
 
 Several people bear this name; the number 3359 belongs to all of them.
+
+Nature : personne

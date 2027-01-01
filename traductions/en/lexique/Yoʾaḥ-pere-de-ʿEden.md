@@ -40,3 +40,5 @@ Five other people bear it.
 — · יוֹאָח
 
 Several people bear this name; the number 3098 belongs to all of them.
+
+Nature : personne

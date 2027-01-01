@@ -12,7 +12,7 @@ You made a choice, and afterward you tell yourself: “I should not have”. Tha
 
 A stern letter from [[Shaʾul-de-Tarsos|Shāʾūl]] had grieved the Corinthians. At first he regretted it, and he says so with this verb; then he was glad of it. For grief according to **ʾĔlohīm**, he writes, produces “*a change of thinking that leads to a deliverance* ametamelēton” (*2 Corinthians* 7:10). Is it the deliverance that no one regrets, or the change? The Greek form allows both.
 
-The other use concerns **ʾĔlohīm**. About [[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “ametamelēta *are the gifts and the call of* **ʾĔlohīm**” (*Romans* 11:29). The word comes at the head of the sentence. **ʾĔlohīm** does not go back on what he has given.
+The other use concerns **ʾĔlohīm**. About [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “ametamelēta *are the gifts and the call of* **ʾĔlohīm**” (*Romans* 11:29). The word comes at the head of the sentence. **ʾĔlohīm** does not go back on what he has given.
 
 ## How we know this
 

@@ -20,7 +20,7 @@ En español, «blasfemar» apunta sobre todo a **ʾĔlohīm** o a las cosas que 
 
 ### El **Shém** despreciado
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita la Escritura: «*el* **Shém** *de* **ʾĔlohīm** blasfēmeitai *por causa de ustedes entre los* **gōyim**» (*Romanos* 2:24). En [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** dice que su **Shém** es *minnoʾāts* (מִנֹּאָץ), tratado con desprecio, todo el día (*Isaías* 52:5). Ahí, al pueblo se lo han llevado por nada. Las palabras «entre los **gōyim**» vienen de la Septuaginta, la traducción griega de la Biblia hebrea; el hebreo no las tiene. En la carta, el reproche va para el que presume de la *Tōřāh* y la quebranta.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita la Escritura: «*el* **Shém** *de* **ʾĔlohīm** blasfēmeitai *por causa de ustedes entre los* **gōyim**» (*Romanos* 2:24). En [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** dice que su **Shém** es *minnoʾāts* (מִנֹּאָץ), tratado con desprecio, todo el día (*Isaías* 52:5). Ahí, al pueblo se lo han llevado por nada. Las palabras «entre los **gōyim**» vienen de la Septuaginta, la traducción griega de la Biblia hebrea; el hebreo no las tiene. En la carta, el reproche va para el que presume de la *Tōřāh* y la quebranta.
 
 ## Cómo lo sabemos
 

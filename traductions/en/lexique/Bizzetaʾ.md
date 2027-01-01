@@ -28,3 +28,5 @@ King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] orders them to go and fetch Queen [
 ## Source
 
 968 · בִּזְּתָא
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Řəḥavyāh
+# ŘəḥavYāh
 
 ## Aussprache
 
@@ -12,23 +12,23 @@
 
 ## Der **Shém**
 
-(*Řəḥavyāh* / רְחַבְיָה) bedeutet „Yāh hat ins Weite geführt“, er hat Raum gegeben. Yāh ist eine Kurzform von **YHWH**.
+(*ŘəḥavYāh* / רְחַבְיָה) bedeutet „Yāh hat ins Weite geführt“, er hat Raum gegeben. Yāh ist eine Kurzform von **YHWH**.
 
 ## Einziger Sohn
 
-[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], der zweite Sohn von [[Mosheh|Moshèh]], hat nur einen Sohn: Řəḥavyāh. Das Buch betont es: „[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]] *hatte keine anderen Söhne, aber die Söhne von Řəḥavyāh waren sehr zahlreich*“ (*1. Chronik* 23:17). ==Ein ganzer Zweig der Familie von [[Mosheh|Moshèh]] geht durch ein einziges Kind.==
+[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], der zweite Sohn von [[Mosheh|Moshèh]], hat nur einen Sohn: ŘəḥavYāh. Das Buch betont es: „[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]] *hatte keine anderen Söhne, aber die Söhne von ŘəḥavYāh waren sehr zahlreich*“ (*1. Chronik* 23:17). ==Ein ganzer Zweig der Familie von [[Mosheh|Moshèh]] geht durch ein einziges Kind.==
 
 ## Die nach ihm kommen
 
-Als man den Dienst unter den [[Lewi|Ləwiyyim]] aufteilt, heißt das Oberhaupt der Söhne von Řəḥavyāh [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1. Chronik* 24:21).
+Als man den Dienst unter den [[Lewi|Ləwiyyim]] aufteilt, heißt das Oberhaupt der Söhne von ŘəḥavYāh [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]] (*1. Chronik* 24:21).
 
-Eine andere Liste folgt seinen Nachkommen bis zur Zeit von [[Dawid|Dāwid]]: Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], dann [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1. Chronik* 26:25). Dieser letzte bewacht die Wertsachen, die im Krieg erbeutet und von [[Dawid|Dāwid]] und seinen Anführern **YHWH** gegeben wurden (*1. Chronik* 26:26-27).
+Eine andere Liste folgt seinen Nachkommen bis zur Zeit von [[Dawid|Dāwid]]: YəshaʿYāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], dann [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1. Chronik* 26:25). Dieser letzte bewacht die Wertsachen, die im Krieg erbeutet und von [[Dawid|Dāwid]] und seinen Anführern **YHWH** gegeben wurden (*1. Chronik* 26:26-27).
 
 ## Siehe auch
 
 Das Haus: [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], der Vater.
 
-Der Sohn: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]].
+Der Sohn: [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]].
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Der Sohn: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]].
 ## Source
 
 7345 · רְחַבְיָה
+
+Nature : personne

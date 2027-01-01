@@ -15,13 +15,13 @@
 
 It may seem surprising to give this name to a newborn. Perhaps his parents were wishing him a long life. The text explains nothing.
 
-Yəshīshay is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], east of the [[Yarden|Yařdén]]. He is the father of [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] and one of the seven named ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14). He is the only one in the Bible with this name.
+Yəshīshay is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], east of the [[Yarden|Yařdén]]. He is the father of [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]] and one of the seven named ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14). He is the only one in the Bible with this name.
 
 ## See also
 
 House: [[Yaḥdo|Yaḥdō]], the father.
 
-Son: [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]].
+Son: [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Son: [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]].
 ## Source
 
 3454 · יְשִׁישַׁי
+
+Nature : personne

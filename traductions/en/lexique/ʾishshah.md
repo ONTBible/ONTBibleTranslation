@@ -53,7 +53,7 @@ It can even mean “each one”. In the desert, the hangings of the great tent a
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 

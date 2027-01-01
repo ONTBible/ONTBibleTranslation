@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · יָבִין
 
 Varias personas llevan este nombre; el número 2985 es el de todas ellas.
+
+Nature : personne

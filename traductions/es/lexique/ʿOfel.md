@@ -18,7 +18,7 @@ Los reyes construyen allí. [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] trabaja mucho
 
 ## El barrio de los servidores
 
-Después del exilio, cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] reconstruye la ciudad, son los servidores del templo los que viven allí, frente a la Puerta de las Aguas (*Nehemías* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] y [[Gishpaʾ|Gishpāʾ]] son sus responsables (*Nehemías* 11:21). Viven a dos pasos de su trabajo.
+Después del exilio, cuando [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] reconstruye la ciudad, son los servidores del templo los que viven allí, frente a la Puerta de las Aguas (*Nehemías* 3:26). [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] y [[Gishpaʾ|Gishpāʾ]] son sus responsables (*Nehemías* 11:21). Viven a dos pasos de su trabajo.
 
 ## Otros ʿOfèl
 
@@ -37,3 +37,5 @@ La ciudad: [[Yerushalayim|Yəřūshālayim]]. Sus responsables: [[Tsiḥaʾ-resp
 ## Source
 
 6077 · עֹפֶל
+
+Nature : lieu

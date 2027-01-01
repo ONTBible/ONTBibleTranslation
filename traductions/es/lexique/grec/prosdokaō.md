@@ -17,7 +17,7 @@ La espera puede ser ==una esperanza o un temor==. En [[Melite|Melitē]], una ví
 
 ### Esperar a alguien
 
-El pueblo espera a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y se extraña de que tarde tanto en el Templo (*Lucas* 1:21). [[Kornelios|Kornēlios]] espera a [[Kefaʾ|Kéfāʾ]] y a los que lo acompañan, y ya ha reunido a sus parientes y amigos (*Hechos de los Apóstoles* 10:24).
+El pueblo espera a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y se extraña de que tarde tanto en el Templo (*Lucas* 1:21). [[Kornelios|Kornēlios]] espera a [[Kefaʾ|Kéfāʾ]] y a los que lo acompañan, y ya ha reunido a sus parientes y amigos (*Hechos de los Apóstoles* 10:24).
 
 Desde la cárcel, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] manda a preguntarle a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*¿Eres tú el que viene, o* prosdokōmen *a otro?*» (*Mateo* 11:3).
 

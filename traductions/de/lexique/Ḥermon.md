@@ -45,3 +45,5 @@ Seine Nachbarn: der [[Levanon|Ləvānōn]], [[Tsīdon]], der [[ʾĔmořī]]. Die
 ## Source
 
 2768 · חֶרְמוֹן
+
+Nature : lieu

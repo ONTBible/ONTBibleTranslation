@@ -1,4 +1,4 @@
-# Yaʿăsīʾél, Sohn von ʾAvnéř
+# YaʿăsīʾÉl, Sohn von ʾAvnéř
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) verbindet das Verb *ʿāsāh*, machen, und **ʾÉl**, Gott: „Gott macht“.
+(*YaʿăsīʾÉl* / יַעֲשִׂיאֵל) verbindet das Verb *ʿāsāh*, machen, und **ʾÉl**, Gott: „Gott macht“.
 
 ## Der Sohn des früheren Feindes?
 
-Yaʿăsīʾél, „*Sohn von [[ʾAvner|ʾAvnéř]]*“, ist das Oberhaupt des Stammes [[Binyamin|Binyāmin]] (*1. Chronik* 27:21). Man denkt sofort an den großen [[ʾAvner|ʾAvnéř]]. Er gehörte zu diesem Stamm, und er befehligte das Heer von [[Shaʾul-fils-de-Qish|Shāʾūl]] gegen [[Dawid|Dāwid]]. Am Ende schloss er Frieden mit ihm, dann tötete ihn [[Yoʾav|Yōʾāv]]. Wenn dieser wirklich sein Vater ist, hat [[Dawid|Dāwid]] dem Sohn seines früheren Gegners ein Amt gegeben. Der Vers sagt es nicht.
+YaʿăsīʾÉl, „*Sohn von [[ʾAvner|ʾAvnéř]]*“, ist das Oberhaupt des Stammes [[Binyamin|Binyāmin]] (*1. Chronik* 27:21). Man denkt sofort an den großen [[ʾAvner|ʾAvnéř]]. Er gehörte zu diesem Stamm, und er befehligte das Heer von [[Shaʾul-fils-de-Qish|Shāʾūl]] gegen [[Dawid|Dāwid]]. Am Ende schloss er Frieden mit ihm, dann tötete ihn [[Yoʾav|Yōʾāv]]. Wenn dieser wirklich sein Vater ist, hat [[Dawid|Dāwid]] dem Sohn seines früheren Gegners ein Amt gegeben. Der Vers sagt es nicht.
 
 ## Siehe auch
 
@@ -24,7 +24,7 @@ Das Haus: [[ʾAvner|ʾAvnéř]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél, der Mətsovāyāh]]
+- [[Yaʿasiʾel-le-Metsovayah|YaʿăsīʾÉl, der Mətsovāyāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · יַעֲשִׂיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3300 gehört ihnen allen.
+
+Nature : personne

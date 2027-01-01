@@ -13,7 +13,7 @@
 
 La Septuaginta, la traducción griega de la Biblia hebrea, le dio un uso sorprendente. De 70 usos comparados, 47 traducen (*shèlèm* / שֶׁלֶם | *sōtērios* / σωτήριος), una de las ofrendas, que en español se suele llamar «ofrenda de paz». Los griegos tenían una costumbre parecida: *ta sōtēria*, en plural, eran las ofrendas que se hacían para dar gracias por haber sido liberado.
 
-En otros lugares, la palabra traduce nueve veces *yəshūʿāh*, «liberación». La carta a los Efesios dice: «*reciban el casco del* sōtēriou» (*Efesios* 6:17). En [[Yeshaʿyahu|Yəshaʿyāhū]], es **YHWH** quien lleva en la cabeza un casco de *yəshūʿāh* (*Isaías* 59:17).
+En otros lugares, la palabra traduce nueve veces *yəshūʿāh*, «liberación». La carta a los Efesios dice: «*reciban el casco del* sōtēriou» (*Efesios* 6:17). En [[Yeshaʿyahu|YəshaʿYāhū]], es **YHWH** quien lleva en la cabeza un casco de *yəshūʿāh* (*Isaías* 59:17).
 
 ## Cómo lo sabemos
 

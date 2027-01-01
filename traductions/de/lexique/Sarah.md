@@ -45,7 +45,7 @@ Weil der Name auf *a* endet, wird er wie ein griechischer Name gebeugt: *Sarras*
 
 Was sie war: [[Sarai|Sāřay]].
 
-Das Haus: [[ʾAvřāhām]], ihr **ʾīsh**, [[Yitsḥāq]], ihr Sohn, [[Hāgāř]] und [[Yishmāʿéʾl]], die sie wegschicken lässt.
+Das Haus: [[ʾAvřāhām]], ihr **ʾīsh**, [[Yitsḥāq]], ihr Sohn, [[Hāgāř]] und [[YishmāʿÉʾl]], die sie wegschicken lässt.
 
 ## Woher wir das wissen
 
@@ -59,3 +59,5 @@ Das Haus: [[ʾAvřāhām]], ihr **ʾīsh**, [[Yitsḥāq]], ihr Sohn, [[Hāgāř
 
 8283 · שָׂרָה
 G4564 · Σάρρα
+
+Nature : personne

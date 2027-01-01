@@ -22,7 +22,7 @@ Su nombre es también el del país donde vive [[ʾIyyov|ʾIyyōv]]: «*Había un
 
 Sus padres: [[Naḥor-fils-de-Teraḥ|Nāḥōř]], su padre, y [[Milkah|Milkāh]], su madre.
 
-Sus hermanos: [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|Bəthūʾél]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] y [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
+Sus hermanos: [[Buz-fils-de-Naḥor|Būz]], [[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]], [[Kesed|Kèsèd]], [[Ḥazo|Ḥăzō]], [[Pildash|Pildāsh]], [[Yidlaf|Yidlāf]], [[Betuʾel|BəthūʾÉl]], [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥash]] y [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · עוּץ
 
 Varias personas llevan este nombre; el número 5780 es el de todas ellas.
+
+Nature : personne

@@ -43,3 +43,5 @@ Su casa: [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[ʿĀdāh]], y sus hijos [[Tū
 ## Source
 
 6741 · צִלָּה
+
+Nature : personne

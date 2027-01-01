@@ -28,3 +28,5 @@ Vielleicht ist es keine Person. Die Namen dieser Liste folgen aufeinander, ohne 
 ## Source
 
 5562 · סַמְגַּר נְבוֹ
+
+Nature : personne

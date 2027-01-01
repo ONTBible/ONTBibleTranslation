@@ -50,3 +50,5 @@ Qayyāfāʾ
 G2533 · Καϊάφας
 
 The name comes to us only from the Greek, Καϊάφας, from Josephus and from the ossuary. It appears in no Hebrew verse: no form with vowel points can be given without inventing it.
+
+Nature : personne

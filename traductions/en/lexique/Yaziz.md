@@ -10,7 +10,7 @@
 
 ## The Hagřī and the sheep
 
-[[Dawid|Dāwid]]'s sheep and goats are kept by Yāzīz, a [[Hagri|Hagřī]] (*1 Chronicles* 27:31). The [[Hagri|Hagřīm]] are a people of herders, east of [[Gilʿad|Gilʿād]]. In [[Shaʾul-fils-de-Qish|Shāʾūl]]'s time, the tribe of [[Reʾuven|Řəʾūvén]] had made war on them (*1 Chronicles* 5:10). Yet Yāzīz works for the king of [[Yisraʾel|Yisřāʾél]], in a position of trust. He is the last in the list. The text concludes: “*all these were the **sāřīm** over the goods of the **mèlèkh** [[Dawid|Dāwid]]*”, the men in charge of them.
+[[Dawid|Dāwid]]'s sheep and goats are kept by Yāzīz, a [[Hagri|Hagřī]] (*1 Chronicles* 27:31). The [[Hagri|Hagřīm]] are a people of herders, east of [[Gilʿad|Gilʿād]]. In [[Shaʾul-fils-de-Qish|Shāʾūl]]'s time, the tribe of [[Reʾuven|Řəʾūvén]] had made war on them (*1 Chronicles* 5:10). Yet Yāzīz works for the king of [[Yisraʾel|YisřāʾÉl]], in a position of trust. He is the last in the list. The text concludes: “*all these were the **sāřīm** over the goods of the **mèlèkh** [[Dawid|Dāwid]]*”, the men in charge of them.
 
 ## How we know this
 
@@ -21,3 +21,5 @@
 ## Source
 
 3151 · יָזִיז
+
+Nature : personne

@@ -36,3 +36,5 @@ Gədéřāh（ゲ˘デーラー）は、山地と海の間、[[Yehudah|Yəhūdā
 ## Source
 
 1449 · גְּדֵרָה
+
+Nature : lieu

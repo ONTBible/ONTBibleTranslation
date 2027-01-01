@@ -14,7 +14,7 @@ You shut it to be alone with the Father (*Matthew* 6:6). You shut it out of fear
 
 ### Beyond the door
 
-The verb soon leaves the house. In the time of [[ʾEliyyahu|ʾÉliyyāhū]], “*the* **shāmayim** ekleisthē *for three years and six months*” (*Luke* 4:25), and famine comes. The one who sees his brother in need and “kleisē *his entrails*” (*1 John* 3:17) refuses him his compassion.
+The verb soon leaves the house. In the time of [[ʾEliyyahu|ʾÉliYYāhū]], “*the* **shāmayim** ekleisthē *for three years and six months*” (*Luke* 4:25), and famine comes. The one who sees his brother in need and “kleisē *his entrails*” (*1 John* 3:17) refuses him his compassion.
 
 ### The one who shuts
 

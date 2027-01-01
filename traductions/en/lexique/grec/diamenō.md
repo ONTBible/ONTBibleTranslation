@@ -12,7 +12,7 @@
 
 The sentence comes from *Psalms* 102:27 (102:26). There the Hebrew has the verb (*ʿāmad* / עָמַד | *diamenō* / διαμένω), to stand. In the Septuagint, the Greek translation of the Hebrew Bible, this verb is behind five uses out of ten.
 
-The word is also said of people: “*You are the ones who have* diamemenēkotes *with me in my trials*” (*Luke* 22:28). It is said of a condition: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] comes out of the Temple and remains unable to speak (*Luke* 1:22). And mockers use it to say that nothing changes: “*everything* diamenei *just so since the beginning of creation*” (*2 Peter* 3:4).
+The word is also said of people: “*You are the ones who have* diamemenēkotes *with me in my trials*” (*Luke* 22:28). It is said of a condition: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] comes out of the Temple and remains unable to speak (*Luke* 1:22). And mockers use it to say that nothing changes: “*everything* diamenei *just so since the beginning of creation*” (*2 Peter* 3:4).
 
 ## How we know this
 

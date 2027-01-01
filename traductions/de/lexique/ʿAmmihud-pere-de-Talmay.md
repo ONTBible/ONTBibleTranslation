@@ -30,8 +30,8 @@ Vier weitere Personen tragen ihn.
 
 - [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd, Sohn von Laʿdān]]
 - [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd, Sohn von ʿOmřī]]
-- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, Vater von Pədahʾél]]
-- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, Vater von Shəmūʾél]]
+- [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd, Vater von PədahʾÉl]]
+- [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd, Vater von ShəmūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Vier weitere Personen tragen ihn.
 — · עַמִּיהוּד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5989 gehört ihnen allen.
+
+Nature : personne

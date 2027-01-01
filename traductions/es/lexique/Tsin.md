@@ -19,7 +19,7 @@ Tsin está al mediodía de [[Kenaʿan|Kənaʿan]], del lado de [[ʾEdom|ʾĔdōm
 
 ## Una muerte y una sed
 
-[[Yisraʾel|Yisřāʾél]] vuelve allí, y el pueblo se instala en [[Qadesh|Qādésh]]. [[Miryam-sœur-de-Mosheh|Miřyām]] «*murió allí, y allí fue enterrada*» (*Números* 20:1).
+[[Yisraʾel|YisřāʾÉl]] vuelve allí, y el pueblo se instala en [[Qadesh|Qādésh]]. [[Miryam-sœur-de-Mosheh|Miřyām]] «*murió allí, y allí fue enterrada*» (*Números* 20:1).
 
 Justo después, falta el agua. El pueblo la emprende contra [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]]. El agua saldrá de la roca, pero los dos hermanos habrán actuado de otro modo que como **YHWH** había pedido. Se lo recordará a [[Mosheh|Moshèh]]: «*Ustedes resistieron a mi boca en el desierto de Tsin*» (*Números* 27:14). Resistir a su boca es no hacer lo que él dijo.
 
@@ -42,3 +42,5 @@ La gran parada: [[Qadesh|Qādésh]]. Las aguas de la disputa: [[Merivah|Məřīv
 ## Source
 
 6790 · צִן
+
+Nature : lieu

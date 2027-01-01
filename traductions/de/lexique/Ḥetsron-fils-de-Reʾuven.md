@@ -49,3 +49,5 @@ Eine weitere Person trägt ihn.
 — · חֶצְרוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2696 gehört ihnen allen.
+
+Nature : personne

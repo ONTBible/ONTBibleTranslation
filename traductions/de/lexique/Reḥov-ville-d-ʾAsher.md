@@ -38,3 +38,5 @@ Der Stamm: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Die Männer mit demselben N
 ## Source
 
 7340 · רְחֹב
+
+Nature : lieu

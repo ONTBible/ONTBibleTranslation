@@ -13,7 +13,7 @@
 
 ## Next to last in his line
 
-Eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] married foreign women. Binnūy is the seventh, between [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] and [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Ezra* 10:30). Another [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] is mentioned eight verses further on, for the same reason (*Ezra* 10:38). To examine all these marriages, the men were summoned on fixed dates. They came with the elders and the judges of their town (*Ezra* 10:14).
+Eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] married foreign women. Binnūy is the seventh, between [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] and [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Ezra* 10:30). Another [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] is mentioned eight verses further on, for the same reason (*Ezra* 10:38). To examine all these marriages, the men were summoned on fixed dates. They came with the elders and the judges of their town (*Ezra* 10:14).
 
 ## The same name
 
@@ -21,7 +21,7 @@ Three other people bear it.
 
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy of the second family of Bānī]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy, son of Ḥénādād]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, father of Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, father of NōʿadYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Three other people bear it.
 — · בִּנּוּי
 
 Several people bear this name; the number 1131 belongs to all of them.
+
+Nature : personne

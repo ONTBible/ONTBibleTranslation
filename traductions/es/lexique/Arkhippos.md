@@ -28,3 +28,5 @@ La carta a los de [[Kolossai]] termina casi con una orden, que la asamblea debe 
 G751 · Ἄρχιππος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἄρχιππος.
+
+Nature : personne

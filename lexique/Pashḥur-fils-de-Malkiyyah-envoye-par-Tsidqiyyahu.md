@@ -1,4 +1,4 @@
-# Pashḥūř, fils de Malkiyyāh envoyé par Tsidqiyyāhū
+# Pashḥūř, fils de MalkiYYāh envoyé par TsidqiYYāhū
 
 ## Prononciation
 
@@ -15,19 +15,19 @@
 
 ## Il pose la question
 
-L'armée de [[Bavel|Bāvèl]] attaque [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envoie deux hommes chez [[Yirmeyahu|Yiřməyāhū]] : Pashḥūř, et le **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Peut-être **YHWH** fera-t-il un prodige, comme autrefois, et l'ennemi partira (*Jérémie* 21:2).
+L'armée de [[Bavel|Bāvèl]] attaque [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] envoie deux hommes chez [[Yirmeyahu|YiřməYāhū]] : Pashḥūř, et le **kohén** [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]. Peut-être **YHWH** fera-t-il un prodige, comme autrefois, et l'ennemi partira (*Jérémie* 21:2).
 
 La réponse est dure : **YHWH** lui-même combattra contre la ville. Qui y reste mourra. Qui sort et se rend aux [[Kasdim|Kasdīm]], les gens de [[Bavel|Bāvèl]], aura la vie sauve.
 
 ## Il demande la mort
 
-Plus tard, Pashḥūř entend [[Yirmeyahu|Yiřməyāhū]] redire la même chose à tout le peuple. Avec trois autres, il va trouver le **mèlèkh** : « *Que cet homme soit mis à mort* » (*Jérémie* 38:4). Selon eux, il fait tomber les bras aux soldats qui restent.
+Plus tard, Pashḥūř entend [[Yirmeyahu|YiřməYāhū]] redire la même chose à tout le peuple. Avec trois autres, il va trouver le **mèlèkh** : « *Que cet homme soit mis à mort* » (*Jérémie* 38:4). Selon eux, il fait tomber les bras aux soldats qui restent.
 
-[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] cède. Ils descendent [[Yirmeyahu|Yiřməyāhū]] avec des cordes dans une citerne pleine de boue. Celui qui était venu demander une parole de **YHWH** veut maintenant faire taire celui qui la porte.
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] cède. Ils descendent [[Yirmeyahu|YiřməYāhū]] avec des cordes dans une citerne pleine de boue. Celui qui était venu demander une parole de **YHWH** veut maintenant faire taire celui qui la porte.
 
 ## Voir aussi
 
-Sa maison : [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]] son père.
+Sa maison : [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]] son père.
 
 ## Le même nom
 
@@ -36,7 +36,7 @@ Quatre autres personnes le portent.
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, ancêtre d'une famille de kohănīm]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, fils d'ʾImméř]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén qui scelle l'engagement]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, père de Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, père de GədalYāhū]]
 
 ## D'où nous le savons
 
@@ -50,3 +50,5 @@ Quatre autres personnes le portent.
 — · פַּשְׁחוּר
 
 Plusieurs personnes portent ce nom ; le numéro 6583 est le leur à toutes.
+
+Nature : personne

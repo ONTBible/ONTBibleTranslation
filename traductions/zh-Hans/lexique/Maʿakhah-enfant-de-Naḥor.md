@@ -22,7 +22,7 @@
 
 父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Reʾumah|Řəʾūmāh]]（叻乌¯玛¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）和 [[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]（客穆¯埃勒）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|BəthūʾÉl]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）和 [[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）。
 
 ## 同名的人
 
@@ -32,7 +32,7 @@
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（玛亚˘桦¯°），Kālév（卡¯莱弗）的妾]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（玛亚˘桦¯°），Givʿōn（吉弗俄¯恩）之父的妻子]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（玛亚˘桦¯°），Talmay（塔勒玛伊）的女儿]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviyyāh（阿˘维伊雅¯°）的母亲]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviYYāh（阿˘维伊雅¯°）的母亲]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（玛亚˘桦¯°），Ḥānān（海¯纳¯恩）的父亲或母亲]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（玛亚˘桦¯°），Mākhīř（玛¯辉¯尔）的 ʾishshāh（以什沙¯°）]]
 
@@ -48,3 +48,5 @@
 — · מַעֲכָה
 
 叫这个名字的不止一个人；编号 4601 是他们共用的。
+
+Nature : personne

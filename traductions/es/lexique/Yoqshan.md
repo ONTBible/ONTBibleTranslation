@@ -28,7 +28,7 @@ Estos dos nombres son también los de pueblos mercaderes de Arabia. En otra list
 
 Sus padres: [[ʾAvraham|ʾAvřāhām]], su padre, y [[Qeturah|Qətūřāh]], su madre.
 
-Sus hermanos: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] y [[Shuaḥ|Shūaḥ]].
+Sus hermanos: [[Yishmaʿeʾl|YishmāʿÉʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Medan|Mədān]], [[Midyan|Midyān]], [[Yishbaq|Yishbāq]] y [[Shuaḥ|Shūaḥ]].
 
 Sus hijos: [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] y [[Dedan-fils-de-Yoqshan|Dədān]].
 
@@ -41,3 +41,5 @@ Sus hijos: [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] y [[Dedan-fils-de-Yoqshan|Dəd�
 ## Source
 
 3370 · יׇקְשָׁן
+
+Nature : personne

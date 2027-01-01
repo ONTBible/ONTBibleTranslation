@@ -12,7 +12,7 @@ Das ist kein Vorname: Es ist ==die Angabe des Vaters==. *Bař* bedeutet auf Aram
 
 *Markus* sagt es selbst, indem er den Namen verdoppelt: „*der Sohn von [[Timaios]], Bartimaios*“ (*Markus* 10:46). Er übersetzt das Aramäische für seine griechischen Leser, und dabei gibt er dem Vater die Form eines griechischen Namens, [[Timaios|Timaios]]. Die Bedeutung dieses Namens ist umstritten, und die ONT wählt keine aus.
 
-Dasselbe *bař* liest man in den aramäischen Kapiteln von *Esra* und *Daniel*. Bei der Rückkehr aus dem Exil werden die, die das Haus von **ʾĔlohīm** wieder aufbauen, so genannt: „[[Zerubbavel|Zəřubbāvèl]], *Sohn von [[Sheʾaltiʾel|Shəʾaltīʾél]], und* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *Sohn von [[Yehotsadaq|Yōtsādāq]]*“ — *bař [[Sheʾaltiʾel|Shəʾaltīʾél]]*, *bař [[Yehotsadaq|Yōtsādāq]]* (*Esra* 5:2). ==Man nennt einen Mann nach seinem Vater, in der Sprache, die man zu Hause spricht.==
+Dasselbe *bař* liest man in den aramäischen Kapiteln von *Esra* und *Daniel*. Bei der Rückkehr aus dem Exil werden die, die das Haus von **ʾĔlohīm** wieder aufbauen, so genannt: „[[Zerubbavel|Zəřubbāvèl]], *Sohn von [[Sheʾaltiʾel|ShəʾaltīʾÉl]], und* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *Sohn von [[Yehotsadaq|Yōtsādāq]]*“ — *bař [[Sheʾaltiʾel|ShəʾaltīʾÉl]]*, *bař [[Yehotsadaq|Yōtsādāq]]* (*Esra* 5:2). ==Man nennt einen Mann nach seinem Vater, in der Sprache, die man zu Hause spricht.==
 
 Man kennt von ihm also nur dies: wessen Sohn er ist. Sein eigener Name, falls er einen anderen hatte, ist nicht erhalten.
 
@@ -46,3 +46,5 @@ Langue : araméen
 Der Name ist uns nur aus dem Griechisch von *Markus* bekannt, Βαρτιμαῖος, den *Markus* selbst als „Sohn von Timaios“ auflöst. ==Keine hebräische Nummer kann ihm zugewiesen werden==, und keine aramäische Form mit Vokalen lässt sich angeben, ohne sie zu erfinden.
 
 Der erste Teil, *bař*, steht in der hebräischen Bibel: 1247, in den aramäischen Kapiteln von *Esra* und *Daniel*.
+
+Nature : personne

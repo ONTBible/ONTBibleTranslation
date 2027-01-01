@@ -46,3 +46,5 @@ Der, der dort aufsteht: [[Aineas]]. Der, der dort vorbeikommt: [[Kefaʾ|Kéfāʾ
 
 3850 · לֹד
 G3069 · Λύδδα
+
+Nature : lieu

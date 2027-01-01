@@ -12,7 +12,7 @@
 
 ## Un sitio entre las ruinas
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] describe el país de [[ʾEdom|ʾĔdōm]] después de su ruina. Los palacios están llenos de espinos. Se instalan allí animales salvajes. El **sāʿīř**, el velludo, llama a su compañero. Y entre ellos: «*también allí se ha posado Līlīth, ha encontrado para ella un lugar de descanso*» (*Isaías* 34:14).
+[[Yeshaʿyahu|YəshaʿYāhū]] describe el país de [[ʾEdom|ʾĔdōm]] después de su ruina. Los palacios están llenos de espinos. Se instalan allí animales salvajes. El **sāʿīř**, el velludo, llama a su compañero. Y entre ellos: «*también allí se ha posado Līlīth, ha encontrado para ella un lugar de descanso*» (*Isaías* 34:14).
 
 ==Es todo lo que la Biblia dice de ella.== Ninguna descripción, ninguna historia.
 
@@ -24,7 +24,7 @@ En [[Bavel|Bāvèl]] se temía a unos seres llamados *lilû* y *lilītu*: muerto
 
 Un rollo muy antiguo encontrado cerca del mar de la Sal escribe la palabra en plural: unas *līliyyōth*. Así que no era necesariamente el nombre de una sola.
 
-A veces se cuenta que Līlīth fue la primera mujer de **ʾĀdām**. ==Esa historia no está en la Biblia.== Se escribió más de mil años después de [[Yeshaʿyahu|Yəshaʿyāhū]].
+A veces se cuenta que Līlīth fue la primera mujer de **ʾĀdām**. ==Esa historia no está en la Biblia.== Se escribió más de mil años después de [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Ver también
 

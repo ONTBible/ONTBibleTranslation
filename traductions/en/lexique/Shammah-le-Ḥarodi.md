@@ -24,7 +24,7 @@ A certain [[Shamhut|Shamhūth]] commands the troop of the fifth month (*1 Chroni
 
 Two other people bear it.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, son of Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, son of ŘəʿūʾÉl]]
 - [[Shammah-le-Harari|Shammāh, the Hăřāřī]]
 
 ## How we know this
@@ -39,3 +39,5 @@ Two other people bear it.
 — · שַׁמָּה
 
 Several people bear this name; the number 8048 belongs to all of them.
+
+Nature : personne

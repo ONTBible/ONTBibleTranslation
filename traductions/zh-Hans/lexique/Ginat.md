@@ -30,3 +30,5 @@
 ## Source
 
 1527 · גִּינַת
+
+Nature : personne

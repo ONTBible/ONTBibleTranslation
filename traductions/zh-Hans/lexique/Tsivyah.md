@@ -30,3 +30,5 @@ Tsivyāh（齐弗雅¯°）是 [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]（伯埃尔
 ## Source
 
 6645 · צִבְיָה
+
+Nature : personne

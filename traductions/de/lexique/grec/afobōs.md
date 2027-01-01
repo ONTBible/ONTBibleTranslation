@@ -10,7 +10,7 @@
 
 *Fobos* ist die Angst. Mit dem *a-*, das „ohne“ bedeutet, und der Endung, die die Art und Weise angibt, wird daraus (*afobōs* / ἀφόβως): ohne Angst zu haben.
 
-Für [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] lebt so ein Volk, das der Feind nicht mehr bedroht: Ihm aus der Hand gerissen, kann es **ʾĔlohīm** *afobōs* dienen (*Lukas* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] bittet darum für [[Timoteos|Timotheos]], der nach [[Korinthos]] kommen soll: „*Achtet darauf, dass er* afobōs *bei euch ist*“ (*1. Korinther* 16:10). Diesmal sind es die Gastgeber, die einem Angst machen könnten.
+Für [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] lebt so ein Volk, das der Feind nicht mehr bedroht: Ihm aus der Hand gerissen, kann es **ʾĔlohīm** *afobōs* dienen (*Lukas* 1:74). [[Shaʾul-de-Tarsos|Shāʾūl]] bittet darum für [[Timoteos|Timotheos]], der nach [[Korinthos]] kommen soll: „*Achtet darauf, dass er* afobōs *bei euch ist*“ (*1. Korinther* 16:10). Diesmal sind es die Gastgeber, die einem Angst machen könnten.
 
 ### Wenn man sich fürchten sollte
 

@@ -29,7 +29,7 @@
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、ʾĂvīshūř（ア˘ヴィーシューㇽ）の妻]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、ʾĔlīʾāv（エ˘リ゚ーアーヴ）の娘]]
 - [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、Ḥūřī（ʿフーリー）の息子]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、Tsūřīʾél（ツゥーリーエーㇽ゚）の父]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）、TsūřīʾÉl（ツゥーリーエーㇽ゚）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · אֲבִיחַיִל
 
 この名を持つ人は何人もいます。32番は、その全員に共通の番号です。
+
+Nature : personne

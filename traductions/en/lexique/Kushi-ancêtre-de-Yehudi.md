@@ -13,19 +13,19 @@
 
 ## Three generations in one sentence
 
-The high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] send a man to fetch [[Barukh|Bāřūkh]]. This man is [[Yehudi|Yəhūdī]], “*son of [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], son of [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], son of Kūshī*” (*Jeremiah* 36:14). It is rare to go back so far for a mere messenger.
+The high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] send a man to fetch [[Barukh|Bāřūkh]]. This man is [[Yehudi|Yəhūdī]], “*son of [[Netanyahu-pere-de-Yehudi|NəthanYāhū]], son of [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], son of Kūshī*” (*Jeremiah* 36:14). It is rare to go back so far for a mere messenger.
 
-Did Kūshī really come from [[Koush|Kūsh]], or did he only bear this name? We cannot know. The father of the **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] was called Kūshī too, and nothing connects the two men.
+Did Kūshī really come from [[Koush|Kūsh]], or did he only bear this name? We cannot know. The father of the **nāvīʾ** [[Tsefanyah|TsəfanYāh]] was called Kūshī too, and nothing connects the two men.
 
 ## See also
 
-Son: [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]].
+Son: [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Kushi-fils-de-Gedalyah|Kūshī, son of Gədalyāh]]
+- [[Kushi-fils-de-Gedalyah|Kūshī, son of GədalYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · כּוּשִׁי
 
 The number 3570 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

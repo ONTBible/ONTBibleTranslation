@@ -19,7 +19,7 @@ Die Griechen sagten es auch von einem Schauspieler, der auf die Bühne tritt, vo
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht fast überall ein einziges Verb darunter: (*yātsāʾ* / יָצָא | *exerkhomai* / ἐξέρχομαι), an 446 von 481 Stellen. Es ist das Verb für den Auszug aus [[Mitsrayim|Mitsřayim]]: An jenem Tag „zogen“ alle Heere von **YHWH** aus dem Land „aus“ (*Exodus* 12:41).
 
-*Yātsāʾ* nennt auch die Herkunft. Aus [[Beit-Leḥem|Béth Lèḥèm]] „wird“ der „hervorgehen“, der [[Yisraʾel|Yisřāʾél]] regieren wird (*Micha* 5:1), und *Matthäus* 2:6 sagt es noch einmal mit *exerkhomai*. Der Brief an die Hebräer spricht ebenso von den Nachkommen: Sie sind „*aus den Lenden von* [[ʾAvraham|ʾAvřāhām]] exelēluthotas“ (*Hebräer* 7:5).
+*Yātsāʾ* nennt auch die Herkunft. Aus [[Beit-Leḥem|Béth Lèḥèm]] „wird“ der „hervorgehen“, der [[Yisraʾel|YisřāʾÉl]] regieren wird (*Micha* 5:1), und *Matthäus* 2:6 sagt es noch einmal mit *exerkhomai*. Der Brief an die Hebräer spricht ebenso von den Nachkommen: Sie sind „*aus den Lenden von* [[ʾAvraham|ʾAvřāhām]] exelēluthotas“ (*Hebräer* 7:5).
 
 ### Was ohne Füße hinausgeht
 

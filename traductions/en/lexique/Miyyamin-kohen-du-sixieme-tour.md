@@ -34,3 +34,5 @@ Two other people bear it.
 — · מִיָּמִן
 
 Several people bear this name; the number 4326 belongs to all of them.
+
+Nature : personne

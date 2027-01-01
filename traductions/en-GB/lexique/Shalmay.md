@@ -25,3 +25,5 @@ In *Nehemiah* 7:48, the name is written Shalmay. In *Ezra* 2:46, the text has tw
 ## Source
 
 8014 · שַׁלְמָי
+
+Nature : personne

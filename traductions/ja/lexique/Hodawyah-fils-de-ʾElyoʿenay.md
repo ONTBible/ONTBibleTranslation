@@ -1,4 +1,4 @@
-# Hōdawyāh（ホーダゥヤー）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子
+# HōdawYāh（ホーダゥヤー）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子
 
 ## 発音
 
@@ -9,25 +9,25 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Hōdawyāh* / הוֹדַוְיָה)（ホーダゥヤー）。この名は、*hōd*（ホーㇳ゙）、王の輝き、から来ていて、「Yāhの輝かしさ」という意味かもしれません。*Yāh*は**YHWH**の短い形です。
+(*HōdawYāh* / הוֹדַוְיָה)（ホーダゥヤー）。この名は、*hōd*（ホーㇳ゙）、王の輝き、から来ていて、「Yāhの輝かしさ」という意味かもしれません。*Yāh*は**YHWH**の短い形です。
 
 ## 順の乱れた文字
 
-Hōdawyāh（ホーダゥヤー）は、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）の七人の息子の最初で、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の一覧の終わりに出てきます（*歴代誌上* 3:24）。この節では、名の文字が、あるべき順に並んでいません。הדיוהוと書かれているのです。読み方の伝承は、文字をもとの場所に戻して*Hōdawyāhū*と読みます。書き写した人は、目に見えるとおりに残しました。この人自身については、名と、長子、または最初に挙げられた者という順番しか分かりません。
+HōdawYāh（ホーダゥヤー）は、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）の七人の息子の最初で、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の一覧の終わりに出てきます（*歴代誌上* 3:24）。この節では、名の文字が、あるべき順に並んでいません。הדיוהוと書かれているのです。読み方の伝承は、文字をもとの場所に戻して*HōdawYāhū*と読みます。書き写した人は、目に見えるとおりに残しました。この人自身については、名と、長子、または最初に挙げられた者という順番しか分かりません。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
+兄弟：[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（ペ˘ラ゚ーヤー）、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]（ʿアッʿクーヴ）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
-- [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh（ホーダゥヤー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
-- [[Hodawyah-le-Lewi|Hōdawyāh（ホーダゥヤー）、Léwī（レ゚ーウィー）]]
-- [[Hodawyah-pere-de-Meshullam|Hōdawyāh（ホーダゥヤー）、Məshullām（メ˘シュッラ゚ーㇺ）の父]]
+- [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh（ホーダゥヤー）、Mənashshèh（メ˘ナッシェ）の部族の人]]
+- [[Hodawyah-le-Lewi|HōdawYāh（ホーダゥヤー）、Léwī（レ゚ーウィー）]]
+- [[Hodawyah-pere-de-Meshullam|HōdawYāh（ホーダゥヤー）、Məshullām（メ˘シュッラ゚ーㇺ）の父]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@ Hōdawyāh（ホーダゥヤー）は、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈly�
 — · הוֹדַוְיָה
 
 この名を持つ人は何人もいます。1938番は、その全員に共通の番号です。
+
+Nature : personne

@@ -17,7 +17,7 @@ In [[Yerushalayim|Yəřūshālayim]], the child [[Yeshuaʿ-de-Natsrat|Yéshūaʿ
 
 The Septuagint, the Greek translation of the Hebrew Bible, lets us compare 54 uses. In 26 of them, the Hebrew has a word from one family: *təvūnāh*, (**bīnāh** / בִּינָה | *sunesis* / σύνεσις) or the verb *bīn*, “to understand”. Ten times, it is *maskīl*, a word placed at the head of certain psalms.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*the* sunesin *of those who understand, I will reject it*” (*1 Corinthians* 1:19). The Hebrew of *Isaiah* 29:14 does have **bīnāh**, but it says that it “*will hide itself*”.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*the* sunesin *of those who understand, I will reject it*” (*1 Corinthians* 1:19). The Hebrew of *Isaiah* 29:14 does have **bīnāh**, but it says that it “*will hide itself*”.
 
 ## How we know this
 

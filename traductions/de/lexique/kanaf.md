@@ -22,13 +22,13 @@ Die Wesen von oben haben ebenfalls welche. Wie viele, das ist in jeder Vision an
 
 - Die **kəřuvīm** der Lade von **YHWH** breiten ihre Flügel aus und bedecken den Deckel (Exodus 25:20).
 - Die *səřāfīm* haben sechs: zwei vor dem Gesicht, zwei vor den Füßen, zwei zum Fliegen (Jesaja 6:2).
-- Die Lebewesen, die [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht, haben vier (Ezechiel 1:6).
+- Die Lebewesen, die [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht, haben vier (Ezechiel 1:6).
 
 ## Der Zipfel, den man hält, der Zipfel, den man abschneidet
 
 Der Mantelzipfel spricht für den, der den Mantel trägt. In der Geschichte der ersten Könige kannst du diesem Stück Stoff folgen.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] packt die *kānāf* des Mantels von [[Shemuʾel|Shəmūʾél]], und sie reißt. „**YHWH** *hat heute das Königtum über [[Yisraʾel|Yisřāʾél]] von dir gerissen*“ (1. Samuel 15:27-28). Später schneidet [[Dawid|Dāwid]] in einer Höhle lautlos die *kānāf* vom Mantel von [[Shaʾul-fils-de-Qish|Shāʾūl]] ab. Dann zeigt er sie ihm von Weitem: Ich hätte dich töten können (1. Samuel 24:5 (24:4) und 24:12 (24:11)).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] packt die *kānāf* des Mantels von [[Shemuʾel|ShəmūʾÉl]], und sie reißt. „**YHWH** *hat heute das Königtum über [[Yisraʾel|YisřāʾÉl]] von dir gerissen*“ (1. Samuel 15:27-28). Später schneidet [[Dawid|Dāwid]] in einer Höhle lautlos die *kānāf* vom Mantel von [[Shaʾul-fils-de-Qish|Shāʾūl]] ab. Dann zeigt er sie ihm von Weitem: Ich hätte dich töten können (1. Samuel 24:5 (24:4) und 24:12 (24:11)).
 
 Und eines Tages werden zehn Männer aus allen Sprachen nach der *kānāf* eines Mannes aus [[Yehudah|Yəhūdāh]] greifen: „*Wir gehen mit euch*“ (Sacharja 8:23).
 
@@ -42,7 +42,7 @@ Flügel, Zipfel, Ecke: jedes Mal ==das, was sich bis zum Rand hin ausbreitet==.
 
 ## Siehe auch
 
-*ʿōf*, was fliegt. **kəřūv**, der Wächter mit den ausgebreiteten Flügeln. **bəřīth**, die Verpflichtung, die bei [[Yeḥezqeʾl|Yəḥèzqéʾl]] von der Geste des Mantels begleitet wird.
+*ʿōf*, was fliegt. **kəřūv**, der Wächter mit den ausgebreiteten Flügeln. **bəřīth**, die Verpflichtung, die bei [[Yeḥezqeʾl|YəḥèzqÉʾl]] von der Geste des Mantels begleitet wird.
 
 ## Woher wir das wissen
 

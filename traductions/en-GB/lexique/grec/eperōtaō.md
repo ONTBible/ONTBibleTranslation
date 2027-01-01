@@ -30,7 +30,7 @@ You can also put such a question to someone higher than yourself. [[Dawid|Dāwid
 
 ### Those who had asked for nothing
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]], where **ʾĔlohīm** is speaking: “*I was found by those who were not seeking me, I showed myself to those who were not* eperōtōsin *me*” (*Romans* 10:20). The Hebrew verse, *Isaiah* 65:1, contains both verbs, *shāʾal* and *dāřash*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]], where **ʾĔlohīm** is speaking: “*I was found by those who were not seeking me, I showed myself to those who were not* eperōtōsin *me*” (*Romans* 10:20). The Hebrew verse, *Isaiah* 65:1, contains both verbs, *shāʾal* and *dāřash*.
 
 ## How we know this
 

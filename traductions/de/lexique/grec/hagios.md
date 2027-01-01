@@ -34,7 +34,7 @@ Das Wort begleitet oft die **Řūaḥ**. [[Yoḥanan-fils-de-Zekharyah|Yōḥān
 
 ### Dreimal
 
-Um den Thron wiederholen vier lebendige Wesen Tag und Nacht: „Hagios, hagios, hagios, *der Herr* **ʾĔlohīm**, *der Allmächtige*“ (*Offenbarung* 4:8). [[Yeshaʿyahu|Yəshaʿyāhū]] hatte einen Ruf gehört, der genauso beginnt, dreimal **qādōsh** (*Jesaja* 6:3).
+Um den Thron wiederholen vier lebendige Wesen Tag und Nacht: „Hagios, hagios, hagios, *der Herr* **ʾĔlohīm**, *der Allmächtige*“ (*Offenbarung* 4:8). [[Yeshaʿyahu|YəshaʿYāhū]] hatte einen Ruf gehört, der genauso beginnt, dreimal **qādōsh** (*Jesaja* 6:3).
 
 ## Woher wir das wissen
 

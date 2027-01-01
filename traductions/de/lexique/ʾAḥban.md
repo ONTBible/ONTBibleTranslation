@@ -32,3 +32,5 @@ Der Bruder: [[Molid|Mōlīd]].
 ## Source
 
 257 · אַחְבָּן
+
+Nature : personne

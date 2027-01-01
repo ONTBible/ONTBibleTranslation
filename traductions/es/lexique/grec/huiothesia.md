@@ -19,11 +19,11 @@ La palabra está hecha de *huios*, el hijo, y de *thesis*, la acción de poner. 
 
 «*No recibieron ustedes una* **řūaḥ** *de esclavitud, para volver a caer en el miedo, sino una* **řūaḥ** *de* huiothesia, *por la que gritamos:* ʾAbbaʾ, *¡Padre!*» (*elabete pneuma huiothesias* / ἐλάβετε πνεῦμα υἱοθεσίας), *Romanos* 8:15. Unos versículos más adelante, eso mismo ==se espera todavía==: «*gemimos por dentro, esperando la* huiothesia», versículo 23. Ya se ha recibido, y todavía no está aquí.
 
-El tercer uso pone la palabra entre lo que pertenece a [[Yisraʾel|Yisřāʾél]]: «*de ellos son la* huiothesia *y la* **Kāvōd**» (*hōn hē huiothesia kai hē doxa* / ὧν ἡ υἱοθεσία καὶ ἡ δόξα), *Romanos* 9:4. ==La palabra griega designa, pues, algo que el hebreo ya tenía==, y que decía de otra manera.
+El tercer uso pone la palabra entre lo que pertenece a [[Yisraʾel|YisřāʾÉl]]: «*de ellos son la* huiothesia *y la* **Kāvōd**» (*hōn hē huiothesia kai hē doxa* / ὧν ἡ υἱοθεσία καὶ ἡ δόξα), *Romanos* 9:4. ==La palabra griega designa, pues, algo que el hebreo ya tenía==, y que decía de otra manera.
 
 ### El hebreo no tiene el término; tiene la palabra dicha
 
-El hebreo bíblico no tiene ningún término para la adopción. Tiene ==una palabra dicha que hace al hijo==. **YHWH** manda decirle a [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]: «*mi hijo, mi primogénito,* [[Yisraʾel|Yisřāʾél]]» (*bənī vəkhořī Yisřāʾél* / בְּנִי בְכֹרִי יִשְׂרָאֵל), *Éxodo* 4:22. Acerca del hijo de [[Dawid|Dāwid]], promete: «*yo seré para él un padre, y él será para mí un hijo*» (*ʾănī ʾèhyèh lō lə-ʾāv wə-hūʾ yihyèh lī lə-vén* / אֲנִי אֶהְיֶה לּוֹ לְאָב וְהוּא יִהְיֶה לִּי לְבֵן), *2 Samuel* 7:14.
+El hebreo bíblico no tiene ningún término para la adopción. Tiene ==una palabra dicha que hace al hijo==. **YHWH** manda decirle a [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]: «*mi hijo, mi primogénito,* [[Yisraʾel|YisřāʾÉl]]» (*bənī vəkhořī YisřāʾÉl* / בְּנִי בְכֹרִי יִשְׂרָאֵל), *Éxodo* 4:22. Acerca del hijo de [[Dawid|Dāwid]], promete: «*yo seré para él un padre, y él será para mí un hijo*» (*ʾănī ʾèhyèh lō lə-ʾāv wə-hūʾ yihyèh lī lə-vén* / אֲנִי אֶהְיֶה לּוֹ לְאָב וְהוּא יִהְיֶה לִּי לְבֵן), *2 Samuel* 7:14.
 
 La construcción es la de *hāyāh le-*: ==llegar a ser para alguien==. Quien lo hace es una palabra dicha. El salmo usa incluso el verbo del nacimiento: «*tú eres mi hijo; yo, hoy, te he engendrado*» (*bənī ʾattāh ʾănī ha-yōm yəlidtīkhā* / בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ), *Salmos* 2:7. Ese hijo nace ==por una palabra con fecha==, «hoy».
 

@@ -27,7 +27,7 @@
 
 家人：父亲 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[ʾOhad]]（奥哈德）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（雅¯辉¯恩）和 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[ʾOhad]]（奥哈德）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（雅¯辉¯恩）和 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
 
 ## 同名的人
 
@@ -35,7 +35,7 @@
 
 - [[Zeraḥ-de-Kush|Kūsh（库¯什）的 Zèřaḥ（择喇合）]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ（择喇合），Yəhūdāh（耶胡¯达¯°）的儿子]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（择喇合），Řəʿūʾél（叻伍¯埃勒）的儿子]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（择喇合），ŘəʿūʾÉl（叻伍¯埃勒）的儿子]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ（择喇合），ʿIddō（依德多¯）的儿子]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ（择喇合），Yōvāv（约¯瓦¯弗）的父亲]]
 
@@ -51,3 +51,5 @@
 — · זֶרַח
 
 叫这个名字的不止一个人；编号 2226 是他们共用的。
+
+Nature : personne

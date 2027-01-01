@@ -41,7 +41,7 @@ And it can carry a harvest that nobody dared to hope for. [[Yitsḥaq|Yitsḥāq
 
 ## Formes
 
-meʾah · meʾot · meʾat · maʾtayim
+meʾah · meʾat
 
 ## Source
 

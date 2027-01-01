@@ -13,15 +13,15 @@
 
 ## The queen's mother
 
-The eighth king of [[ʾEdom|ʾĔdōm]] has an **ʾishshāh** whose whole origin is given by the text: “[[Mehetavʾel-fille-de-Matred|Məhétavʾél]]*, daughter of Matřéd, daughter of [[Me-Zahav|Mé Zāhāv]]*” (*Genesis* 36:39; *1 Chronicles* 1:50).
+The eighth king of [[ʾEdom|ʾĔdōm]] has an **ʾishshāh** whose whole origin is given by the text: “[[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]*, daughter of Matřéd, daughter of [[Me-Zahav|Mé Zāhāv]]*” (*Genesis* 36:39; *1 Chronicles* 1:50).
 
-Usually, a person is named by their father. Here, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]] is introduced through Matřéd, her mother. Matřéd's husband is not named. This woman must have been well known, she or her family; the text does not explain why.
+Usually, a person is named by their father. Here, [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]] is introduced through Matřéd, her mother. Matřéd's husband is not named. This woman must have been well known, she or her family; the text does not explain why.
 
 ## See also
 
 House: [[Me-Zahav|Mé Zāhāv]], the father.
 
-Daughter: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
+Daughter: [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Daughter: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
 ## Source
 
 4308 · מַטְרֵד
+
+Nature : personne

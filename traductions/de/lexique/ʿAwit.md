@@ -14,7 +14,7 @@
 
 ## Die Stadt eines Königs
 
-Bevor [[Yisraʾel|Yisřāʾél]] Könige hatte, gab es in [[ʾEdom|ʾĔdōm]] schon welche. Der vierte auf der Liste ist [[Hadad-fils-de-Bedad|Hădad]], Sohn von [[Bedad|Bədad]]. Er hatte [[Midyan|Midyān]] geschlagen, „*im Gebiet von [[Moʾav|Mōʾāv]]. Und der Name seiner Stadt war ʿĂwīth*“ (*Genesis* 36:35).
+Bevor [[Yisraʾel|YisřāʾÉl]] Könige hatte, gab es in [[ʾEdom|ʾĔdōm]] schon welche. Der vierte auf der Liste ist [[Hadad-fils-de-Bedad|Hădad]], Sohn von [[Bedad|Bədad]]. Er hatte [[Midyan|Midyān]] geschlagen, „*im Gebiet von [[Moʾav|Mōʾāv]]. Und der Name seiner Stadt war ʿĂwīth*“ (*Genesis* 36:35).
 
 Jeder dieser Könige kommt von einem anderen Ort. Der nächste, [[Samlah|Samlāh]], stammt aus [[Masreqah|Masřéqāh]].
 
@@ -31,3 +31,5 @@ Die Stadt lag wohl in [[ʾEdom|ʾĔdōm]]. Wo, weiß man nicht.
 ## Source
 
 5762 · עֲוִית
+
+Nature : lieu

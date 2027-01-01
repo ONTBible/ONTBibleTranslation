@@ -47,7 +47,7 @@ Sus hijos: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] y [[Naḥshon|Na
 Otras dos personas lo llevan.
 
 - [[ʿAmminadav-aux-chars-dans-le-Cantique|ʿAmmīnādāv, el de los carros en el Cantar]]
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, jefe de los hijos de ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, jefe de los hijos de ʿUzzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -62,3 +62,5 @@ Otras dos personas lo llevan.
 G284 · Ἀμιναδάβ
 
 Varias personas llevan este nombre; el número 5992 es el de todas ellas.
+
+Nature : personne

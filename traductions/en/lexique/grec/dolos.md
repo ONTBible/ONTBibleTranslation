@@ -20,7 +20,7 @@ When the chief **kohănīm** and the elders meet, “*they plotted to seize* [[Y
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it above all for (*miřmāh* / מִרְמָה | *dolos* / δόλος), deceit: in 16 of the 27 uses compared. [[Yitsḥaq|Yitsḥāq]] says it to [[ʿEsaw|ʿÉsāw]]: “*Your brother came with* miřmāh, *and he took your blessing*” (*Genesis* 27:35).
 
-This brother is [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the one who will receive the name [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. And [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says when he sees [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: “*Here truly is a man* of [[Yisraʾel|Yisřāʾél]], *in whom there is no* dolos” (*John* 1:47). The story does not make the connection itself.
+This brother is [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the one who will receive the name [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]. And [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says when he sees [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: “*Here truly is a man* of [[Yisraʾel|YisřāʾÉl]], *in whom there is no* dolos” (*John* 1:47). The story does not make the connection itself.
 
 ### In the mouth
 

@@ -51,3 +51,5 @@ Eine weitere Person trägt ihn.
 — · יִשָּׂשכָר
 
 Der Name ist unter 3485 eingeordnet, zusammen mit dem Stamm: Der Text nennt den Stamm viel häufiger als den Mann, von dem er seinen Namen hat.
+
+Nature : personne · peuple

@@ -15,13 +15,13 @@
 
 ## Un nombre dado también a una ciudad
 
-Ḥèftsī-Vāh es la **ʾishshāh** de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Su hijo [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] llega a ser **mèlèkh** a los doce años y reina cincuenta y cinco años en [[Yerushalayim|Yəřūshālayim]]. En esa ocasión el texto da el nombre de la madre (*2 Reyes* 21:1). No dice nada más de ella.
+Ḥèftsī-Vāh es la **ʾishshāh** de [[Ḥizqiyyahu|ḤizqiYYāhū]]. Su hijo [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] llega a ser **mèlèkh** a los doce años y reina cincuenta y cinco años en [[Yerushalayim|Yəřūshālayim]]. En esa ocasión el texto da el nombre de la madre (*2 Reyes* 21:1). No dice nada más de ella.
 
 El libro de *Isaías* retoma estas palabras para [[Yerushalayim|Yəřūshālayim]]. Ya no la llamarán «Abandonada». «*Te llamarán Ḥèftsī-Vāh*», porque **YHWH** encuentra placer en ti (*Isaías* 62:4).
 
 ## Ver también
 
-Su **ʾīsh**: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Su **ʾīsh**: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 Su hijo: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]].
 
@@ -35,3 +35,5 @@ Su hijo: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]].
 — · חֶפְצִי־בָהּ
 
 El número 2657 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne · lieu

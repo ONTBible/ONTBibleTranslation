@@ -46,3 +46,5 @@ Eine weitere Person trägt ihn.
 — · כַּרְמִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 3756 gehört ihnen allen.
+
+Nature : personne

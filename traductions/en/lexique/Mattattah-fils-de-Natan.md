@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). The Greek renders a Hebrew name, probably a short form of Mattithyāh, “gift of Yāh”. Yāh is itself a short form of **YHWH**.
+(*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). The Greek renders a Hebrew name, probably a short form of MattithYāh, “gift of Yāh”. Yāh is itself a short form of **YHWH**.
 
 ## Dāwid's grandson
 
@@ -49,3 +49,5 @@ One other person bears it.
 G3160 · Ματταθά
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

@@ -15,7 +15,7 @@ We have a better idea of where to look for him. The kings of Assyria knew a city
 
 ## A horse market
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] describes the port of [[Tsor|Tsoř]] in the days of its wealth. Each people brings the best it has: silver, ivory, wheat. And then hooves are heard: “*from the house of Togařmāh, horses, war horses and mules*” (*Ezekiel* 27:14).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] describes the port of [[Tsor|Tsoř]] in the days of its wealth. Each people brings the best it has: silver, ivory, wheat. And then hooves are heard: “*from the house of Togařmāh, horses, war horses and mules*” (*Ezekiel* 27:14).
 
 Further on, the same **nāvīʾ** sees this house again, and it is no longer selling anything. It comes down “*from the far north*” with all its troops, in the army of [[Gog-du-pays-de-Magog|Gōg]] (*Ezekiel* 38:6). ==The horses that were bought at the port now arrive with their riders.==
 
@@ -27,7 +27,7 @@ Josephus, in the first century, says that the Greeks called this people the Phry
 
 House: [[Gomèř]], the father; [[Yafet|Yèfèth]], the grandfather; the brothers [[ʾAshkenaz|ʾAshkənaz]] and [[Rifat|Řīfath]].
 
-Where the corpus takes him up again: *Yəḥèzqéʾl* 27 for the market, 38 for the army of [[Gog-du-pays-de-Magog|Gōg]] — with [[Gomèř]] and [[Māgōg]].
+Where the corpus takes him up again: *YəḥèzqÉʾl* 27 for the market, 38 for the army of [[Gog-du-pays-de-Magog|Gōg]] — with [[Gomèř]] and [[Māgōg]].
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Where the corpus takes him up again: *Yəḥèzqéʾl* 27 for the market, 38 for
 8425 · תֹּגַרְמָה
 
 This name is found in *Genesis* 10:3.
+
+Nature : personne · peuple

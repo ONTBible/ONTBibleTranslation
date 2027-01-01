@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁמַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8060 gehört ihnen allen.
+
+Nature : personne

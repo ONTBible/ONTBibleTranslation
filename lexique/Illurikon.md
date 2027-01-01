@@ -37,3 +37,5 @@ L'autre nom de la province : [[Dalmatia]]. Le pays voisin : la [[Makedonia]].
 ## Source
 
 G2437 · Ἰλλυρικόν
+
+Nature : lieu

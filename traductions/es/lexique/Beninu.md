@@ -15,7 +15,7 @@
 
 Diecisiete [[Lewi|Ləwiyyim]] se comprometen por escrito con el pueblo de [[Yerushalayim|Yəřūshālayim]]. Bənīnū es el decimoséptimo (*Nehemías* 10:14 (10:13)). Justo después de él empieza la lista de los jefes del pueblo.
 
-En su versículo, los tres nombres son cortos y se siguen sin explicación: [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Nadie más lleva el suyo en la Biblia.
+En su versículo, los tres nombres son cortos y se siguen sin explicación: [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Nadie más lleva el suyo en la Biblia.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ En su versículo, los tres nombres son cortos y se siguen sin explicación: [[Ho
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

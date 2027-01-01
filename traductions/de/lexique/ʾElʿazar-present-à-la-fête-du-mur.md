@@ -41,3 +41,5 @@ Neun weitere Personen tragen ihn.
 — · אֶלְעָזָר
 
 Mehrere Personen tragen diesen Namen; die Nummer 499 gehört ihnen allen.
+
+Nature : personne

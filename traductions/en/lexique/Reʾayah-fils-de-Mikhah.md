@@ -1,4 +1,4 @@
-# Řəʾāyāh, son of Mīkhāh
+# ŘəʾāYāh, son of Mīkhāh
 
 ## Pronunciation
 
@@ -11,13 +11,13 @@
 
 ## The **Shém**
 
-(*Řəʾāyāh* / רְאָיָה). The name means “Yāh has seen”. *Yāh* is a short form of **YHWH**.
+(*ŘəʾāYāh* / רְאָיָה). The name means “Yāh has seen”. *Yāh* is a short form of **YHWH**.
 
 ## The same verb as Řəʾūvén
 
-Řəʾāyāh is of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). His name begins like that of the ancestor, with the verb *řāʾāh*, to see. At the birth of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], his mother [[Leʾah|Léʾāh]] had said: “*Yes, **YHWH** has seen my sorrow*” (*Genesis* 29:32).
+ŘəʾāYāh is of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). His name begins like that of the ancestor, with the verb *řāʾāh*, to see. At the birth of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], his mother [[Leʾah|Léʾāh]] had said: “*Yes, **YHWH** has seen my sorrow*” (*Genesis* 29:32).
 
-Řəʾāyāh is the grandfather of [[Beʾerah|Bəʾéřāh]], the leader whom the **mèlèkh** of [[ʾAssur|ʾAshshūř]] will carry off far from the land.
+ŘəʾāYāh is the grandfather of [[Beʾerah|Bəʾéřāh]], the leader whom the **mèlèkh** of [[ʾAssur|ʾAshshūř]] will carry off far from the land.
 
 ## See also
 
@@ -29,7 +29,7 @@ Son: [[Baʿal-fils-de-Reʾayah|Baʿal]].
 
 One other person bears it.
 
-- [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh, ancestor of temple servants]]
+- [[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh, ancestor of temple servants]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · רְאָיָה
 
 Several people bear this name; the number 7211 belongs to all of them.
+
+Nature : personne

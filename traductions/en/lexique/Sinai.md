@@ -36,7 +36,7 @@ The two scenes are written with the same words. At Sīnay, the **kāvōd** *dwel
 
 And much later, in the *Bəřīth Ḥădāshāh*, the assembly of the desert and that of the disciples will bear the same Greek word, *ekklēsia*. It is the one the Septuagint uses most often for **qāhāl**.
 
-A mountain, then a tent. As for the goal, it had been stated: “*I will dwell in the midst of the sons of [[Yisraʾel|Yisřāʾél]]*” (*Exodus* 29:45). ==The summit was not the end.==
+A mountain, then a tent. As for the goal, it had been stated: “*I will dwell in the midst of the sons of [[Yisraʾel|YisřāʾÉl]]*” (*Exodus* 29:45). ==The summit was not the end.==
 
 ## In Greek
 
@@ -66,3 +66,5 @@ Sīnay
 
 5514 · סִינַי
 G4614 · Σινᾶ
+
+Nature : lieu

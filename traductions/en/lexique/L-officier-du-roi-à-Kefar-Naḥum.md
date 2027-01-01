@@ -25,3 +25,5 @@ Then he leans on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], he and all his house (*John
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

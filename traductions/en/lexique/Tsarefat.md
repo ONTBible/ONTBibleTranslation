@@ -15,17 +15,17 @@
 
 ## Two pieces of wood
 
-It has not rained for a long time. **YHWH** sends [[ʾEliyyahu|ʾÉliyyāhū]] out of [[Yisraʾel|Yisřāʾél]], to the coast, to a small town that belongs to [[Tsidon|Tsīdon]]. At the gate, a widow is gathering wood. He asks her for water, then for a piece of bread.
+It has not rained for a long time. **YHWH** sends [[ʾEliyyahu|ʾÉliYYāhū]] out of [[Yisraʾel|YisřāʾÉl]], to the coast, to a small town that belongs to [[Tsidon|Tsīdon]]. At the gate, a widow is gathering wood. He asks her for water, then for a piece of bread.
 
 She has no bread. All she has left is this: “*a handful of flour in the jar and a little oil in the jug*”. She is picking up two pieces of wood to cook one last meal: “*we will eat it, and we will die*” (*1 Kings* 17:12).
 
 He tells her not to be afraid, and to make him a small loaf first. She does. The days go by: “*The jar of flour did not run out, the jug of oil did not fail*” (*1 Kings* 17:16).
 
-Then her son falls ill and stops breathing. [[ʾEliyyahu|ʾÉliyyāhū]] carries him to the upper room and cries out to **YHWH**. The child lives again (*1 Kings* 17:17-24).
+Then her son falls ill and stops breathing. [[ʾEliyyahu|ʾÉliYYāhū]] carries him to the upper room and cries out to **YHWH**. The child lives again (*1 Kings* 17:17-24).
 
 ## After her
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recalls this story: many widows were hungry in [[Yisraʾel|Yisřāʾél]], and [[ʾEliyyahu|ʾÉliyyāhū]] was sent to a foreign woman (*Luke* 4:25-26). [[ʿOvadyah|ʿOvadyāh]] names the town once: exiles from [[Yisraʾel|Yisřāʾél]] will possess the land as far as there (*Obadiah* 1:20).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recalls this story: many widows were hungry in [[Yisraʾel|YisřāʾÉl]], and [[ʾEliyyahu|ʾÉliYYāhū]] was sent to a foreign woman (*Luke* 4:25-26). [[ʿOvadyah|ʿOvadYāh]] names the town once: exiles from [[Yisraʾel|YisřāʾÉl]] will possess the land as far as there (*Obadiah* 1:20).
 
 ## Where it is
 
@@ -43,7 +43,7 @@ Between [[Tsidon|Tsīdon]] and [[Tsor|Tsoř]], by the sea, near the Lebanese vil
 
 The woman: [[La-veuve-de-Tsarefat|the widow of Tsāřəfath]].
 
-The man she feeds: [[ʾEliyyahu|ʾÉliyyāhū]].
+The man she feeds: [[ʾEliyyahu|ʾÉliYYāhū]].
 
 The neighboring cities: [[Tsidon|Tsīdon]] and [[Tsor|Tsoř]].
 
@@ -59,3 +59,5 @@ The neighboring cities: [[Tsidon|Tsīdon]] and [[Tsor|Tsoř]].
 
 6886 · צָרְפַת
 G4558 · Σάρεπτα
+
+Nature : lieu

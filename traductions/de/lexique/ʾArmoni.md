@@ -31,3 +31,5 @@ Die Geschwister: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂ
 ## Source
 
 764 · אַרְמֹנִי
+
+Nature : personne

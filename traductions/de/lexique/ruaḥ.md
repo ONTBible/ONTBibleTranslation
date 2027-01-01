@@ -35,7 +35,7 @@ Die griechischen Übersetzer haben das als Erste gemerkt, denn sie mussten schne
 
 ## Das Tal, in dem die drei zusammenkommen
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] wird in ein Tal voller Knochen gestellt (Ezechiel 37:1-14). Die Knochen rücken zusammen, Sehnen kommen, Fleisch wächst, Haut bedeckt es. Alles ist an seinem Platz, und nichts lebt: „*Und řūaḥ war keine in ihnen*“ (37:8).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] wird in ein Tal voller Knochen gestellt (Ezechiel 37:1-14). Die Knochen rücken zusammen, Sehnen kommen, Fleisch wächst, Haut bedeckt es. Alles ist an seinem Platz, und nichts lebt: „*Und řūaḥ war keine in ihnen*“ (37:8).
 
 Da soll er zur řūaḥ sprechen: „*Von den vier* řūḥōth *komm, řūaḥ, und wehe in diese Getöteten, und sie werden leben*“ (37:9). Aus den vier Winden soll ein Wind kommen, und er soll Atem werden. Am Ende sagt **YHWH**: „*Ich werde meine Řūaḥ in euch legen, und ihr werdet leben*“ (37:14).
 
@@ -65,7 +65,7 @@ Dieselbe ==Řūaḥ== legt sich auf den verheißenen König und bringt ihm sechs
 
 ## Formes
 
-ruaḥ · ruḥot · ruḥi
+ruaḥ · ruḥi
 
 ## Source
 

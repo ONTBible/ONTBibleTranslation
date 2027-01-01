@@ -16,7 +16,7 @@
 
 [[Dawid|Dāwid]] places three leaders to sing in the house of **YHWH**. [[Heman-le-chanteur|Hémān]] is in the middle. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] is on his right. ʾÉthān, of the family of [[Merari|Məřāřī]], is on the left (*1 Chronicles* 6:29 (6:44)).
 
-On the day when the ark goes up to [[Yerushalayim|Yəřūshālayim]], all three are in front, with bronze cymbals (*1 Chronicles* 15:19). There, his father is called [[Qishi|Qūshāyāhū]] instead of [[Qishi|Qīshī]]: it is the same name, longer.
+On the day when the ark goes up to [[Yerushalayim|Yəřūshālayim]], all three are in front, with bronze cymbals (*1 Chronicles* 15:19). There, his father is called [[Qishi|QūshāYāhū]] instead of [[Qishi|Qīshī]]: it is the same name, longer.
 
 ## One name hiding another?
 
@@ -45,3 +45,5 @@ Two other people bear it.
 — · אֵיתָן
 
 Several people bear this name; the number 387 belongs to all of them.
+
+Nature : personne

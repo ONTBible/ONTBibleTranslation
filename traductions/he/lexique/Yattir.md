@@ -39,3 +39,5 @@
 ## Source
 
 3492 · יַתִּיר
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] habla demasiado fuerte, y el **kohén** de [[Bet-ʾEl|Béth-ʾÉl]] le ordena que se vuelva a su tierra. Él responde:
 
-> «*No soy* **nāvīʾ**, *no soy hijo de* **nāvīʾ**. *Soy vaquero y cuido sicómoros. Y* **YHWH** *me* **lāqaḥ** *de detrás del rebaño, y* **YHWH** *me dijo: ve, habla como* **nāvīʾ** *a mi pueblo [[Yisraʾel|Yisřāʾél]].*» (Amós 7:14-15)
+> «*No soy* **nāvīʾ**, *no soy hijo de* **nāvīʾ**. *Soy vaquero y cuido sicómoros. Y* **YHWH** *me* **lāqaḥ** *de detrás del rebaño, y* **YHWH** *me dijo: ve, habla como* **nāvīʾ** *a mi pueblo [[Yisraʾel|YisřāʾÉl]].*» (Amós 7:14-15)
 
 **Lāqaḥ** (לָקַח) es ==tomar==. Alargar la mano, agarrar, llevarse.
 
@@ -35,7 +35,7 @@ Los tres no dicen lo mismo. A una llamada se contesta. Se elige entre varios. **
 
 ## ¿Y si uno no quiere?
 
-Que te tomen no te quita la palabra. [[Mosheh|Moshèh]] discute largo rato, hasta decir: «*manda a quien quieras*» (Éxodo 4:13). [[Yirmeyahu|Yiřməyāhū]] protesta que es demasiado joven (Jeremías 1:6). [[Yeshaʿyahu|Yəshaʿyāhū]], en cambio, levanta la mano: «*aquí estoy, envíame*» (Isaías 6:8). [[Yonah|Yōnāh]] toma un barco para el otro lado (Jonás 1:3).
+Que te tomen no te quita la palabra. [[Mosheh|Moshèh]] discute largo rato, hasta decir: «*manda a quien quieras*» (Éxodo 4:13). [[Yirmeyahu|YiřməYāhū]] protesta que es demasiado joven (Jeremías 1:6). [[Yeshaʿyahu|YəshaʿYāhū]], en cambio, levanta la mano: «*aquí estoy, envíame*» (Isaías 6:8). [[Yonah|Yōnāh]] toma un barco para el otro lado (Jonás 1:3).
 
 Pero ninguno se nombró a sí mismo. En cada una de esas escenas, ==al **nāvīʾ** lo agarran antes de que haga nada==. Lo que es no le viene de una escuela ni de una familia; [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lo dice de sí mismo con todas las letras.
 
@@ -48,7 +48,7 @@ Hablar por su cuenta, y equivocarse, eso sí puede. Una tarde, [[Natan-le-naviʾ
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El verbo aparece allí 966 veces. Las escenas citadas aquí se han releído en él, cada una en su versículo.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada לָקַח: «tomar», en la mano, consigo, por esposa, a la fuerza; y el sentido «llevarse», para Ḥănōkh y ʾÉliyyāhū.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada לָקַח: «tomar», en la mano, consigo, por esposa, a la fuerza; y el sentido «llevarse», para Ḥănōkh y ʾÉliYYāhū.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada לקח: el mismo verbo en fenicio, en ugarítico (*lqḥ*) y en acadio (*leqû*).
 
 ## Formes

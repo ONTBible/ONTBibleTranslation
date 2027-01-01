@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, son of the mèlèkh
+# YəřaḥməʾÉl, son of the mèlèkh
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) means “may **ʾÉl** have compassion”.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) means “may **ʾÉl** have compassion”.
 
 ## He looks for two men in hiding
 
-The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has burned the scroll down to the last piece. He sends Yəřaḥməʾél and two others to seize [[Barukh|Bāřūkh]] the scribe and [[Yirmeyahu|Yiřməyāhū]] the **nāvīʾ**. The search finds nothing: “**YHWH** *hid them*” (*Jeremiah* 36:26).
+The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has burned the scroll down to the last piece. He sends YəřaḥməʾÉl and two others to seize [[Barukh|Bāřūkh]] the scribe and [[Yirmeyahu|YiřməYāhū]] the **nāvīʾ**. The search finds nothing: “**YHWH** *hid them*” (*Jeremiah* 36:26).
 
 “Son of the **mèlèkh**” does not necessarily mean son of [[Yehoyaqim|Yəhōyāqīm]], who was then about thirty years old. He could be another member of the royal family, or it could be a title borne at the palace.
 
@@ -23,8 +23,8 @@ The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has burned the scroll down to the l
 
 Two other people bear it.
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél, son of Qīsh]]
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, son of Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl, son of Qīsh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, son of Ḥètsřōn]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · יְרַחְמְאֵל
 
 Several people bear this name; the number 3396 belongs to all of them.
+
+Nature : personne

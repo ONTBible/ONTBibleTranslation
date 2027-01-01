@@ -13,7 +13,7 @@
 
 ## Das allerletzte Siegel
 
-Die Liste derer, die unterschreiben, beginnt mit [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], dem Statthalter. Dann kommen die **kohănīm**, die [[Lewi|Ləwiyyim]] und vierundvierzig Oberhäupter des Volkes. Baʿănāh schließt die Liste (*Nehemia* 10:28 (10:27)). Nach ihm gibt der Text keine Namen mehr: Der Rest des Volkes, mit den Frauen, den Söhnen und den Töchtern, verpflichtet sich ebenfalls. Ein [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] war auch der letzte der Oberhäupter, die mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurückkamen (*Nehemia* 7:7). Nichts sagt, dass die beiden zusammenhängen.
+Die Liste derer, die unterschreiben, beginnt mit [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], dem Statthalter. Dann kommen die **kohănīm**, die [[Lewi|Ləwiyyim]] und vierundvierzig Oberhäupter des Volkes. Baʿănāh schließt die Liste (*Nehemia* 10:28 (10:27)). Nach ihm gibt der Text keine Namen mehr: Der Rest des Volkes, mit den Frauen, den Söhnen und den Töchtern, verpflichtet sich ebenfalls. Ein [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] war auch der letzte der Oberhäupter, die mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurückkamen (*Nehemia* 7:7). Nichts sagt, dass die beiden zusammenhängen.
 
 ## Derselbe Name
 
@@ -35,3 +35,5 @@ Drei weitere Personen tragen ihn.
 — · בַּעֲנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1196 gehört ihnen allen.
+
+Nature : personne

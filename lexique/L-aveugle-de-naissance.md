@@ -14,7 +14,7 @@ On l'amène alors aux *Farisaioi*, un groupe qui veut garder la *tōřāh* dans 
 
 ## Ses parents ont peur
 
-On fait venir ses parents. Ils disent que c'est leur fils et qu'il est né aveugle. Pour le reste : « *Demandez-lui, il est assez grand* » (*Jean* 9:21). Ils se protègent. Celui qui dirait que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint serait chassé de la synagogue (*Jean* 9:22).
+On fait venir ses parents, [[Le-pere-de-l-aveugle-de-naissance|son père]] et [[La-mere-de-l-aveugle-de-naissance|sa mère]]. Ils disent que c'est leur fils et qu'il est né aveugle. Pour le reste : « *Demandez-lui, il est assez grand* » (*Jean* 9:21). Ils se protègent. Celui qui dirait que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint serait chassé de la synagogue (*Jean* 9:22).
 
 ## « Je ne sais qu'une chose »
 
@@ -35,3 +35,5 @@ Le mendiant leur fait alors la leçon. Voilà qui est étonnant, dit-il : vous n
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

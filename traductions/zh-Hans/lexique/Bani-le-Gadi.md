@@ -21,9 +21,9 @@ Bānī（巴¯尼¯）是“三十人”之一，那是 [[Dawid|Dāwid]]（达¯
 - [[Bani-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Bānī（巴¯尼¯）]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（巴¯尼¯），第一批回归者中一个家族的祖先]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（巴¯尼¯），Maʿăday（玛亚˘达伊）家族的祖先]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Bani-fils-de-Shemer|Bānī（巴¯尼¯），Shèmèř（榭麦尔）的儿子]]
-- [[Bani-fils-de-Ḥashavyah|Bānī（巴¯尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的儿子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī（巴¯尼¯），ḤăshavYāh（海˘沙弗雅¯°）的儿子]]
 - [[Bani-pere-d-ʾImri|Bānī（巴¯尼¯），ʾImřī（以姆哩¯）的父亲]]
 - [[Bani-pere-de-Reḥum|Bānī（巴¯尼¯），Řəḥūm（叻户¯姆）的父亲]]
 - [[Bani-qui-explique-la-torah|Bānī（巴¯尼¯），讲解 tōřāh（托¯喇¯°）的人]]
@@ -41,3 +41,5 @@ Bānī（巴¯尼¯）是“三十人”之一，那是 [[Dawid|Dāwid]]（达¯
 — · בָּנִי
 
 叫这个名字的不止一个人；编号 1137 是他们共用的。
+
+Nature : personne

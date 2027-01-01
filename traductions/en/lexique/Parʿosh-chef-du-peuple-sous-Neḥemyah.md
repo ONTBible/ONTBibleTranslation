@@ -1,4 +1,4 @@
-# Pařʿosh, leader of the people under Nəḥèmyāh
+# Pařʿosh, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## Always at the head
 
-When the families that came back from [[Bavel|Bāvèl]] are counted, [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] is the first: 2,172 men (*Ezra* 2:3). When the leaders of the people seal the pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Pařʿosh is again the first (*Nehemiah* 10:15 (10:14)).
+When the families that came back from [[Bavel|Bāvèl]] are counted, [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] is the first: 2,172 men (*Ezra* 2:3). When the leaders of the people seal the pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], Pařʿosh is again the first (*Nehemiah* 10:15 (10:14)).
 
 Between the two, several generations have passed. The leader who sets his seal may bear the ancestor's name, or else he signs in the name of the family. The text says nothing about it.
 
@@ -23,8 +23,8 @@ Between the two, several generations have passed. The leader who sets his seal m
 Three other people bear it.
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh, ancestor of a family of the first return]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancestor of Zəkhařyāh]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh, father of Pədāyāh]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh, ancestor of ZəkhařYāh]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh, father of PədāYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · פַּרְעֹשׁ
 
 Several people bear this name; the number 6551 belongs to all of them.
+
+Nature : personne · peuple

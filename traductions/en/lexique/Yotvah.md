@@ -17,7 +17,7 @@
 
 ## A name almost the same
 
-In the desert, [[Yisraʾel|Yisřāʾél]] camps at Yotvāthāh, “*a land of streams of water*” (*Deuteronomy* 10:7; *Numbers* 33:33-34). The name has the same meaning. Some think it is the same place. The text does not say so.
+In the desert, [[Yisraʾel|YisřāʾÉl]] camps at Yotvāthāh, “*a land of streams of water*” (*Deuteronomy* 10:7; *Numbers* 33:33-34). The name has the same meaning. Some think it is the same place. The text does not say so.
 
 ## See also
 
@@ -34,3 +34,5 @@ The son: [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 ## Source
 
 3192 · יָטְבָה
+
+Nature : lieu

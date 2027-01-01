@@ -15,7 +15,7 @@ Hier sprechen beide Stellen von derselben Reise. Beim Tod von [[Yeshuaʿ-de-Nats
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] erinnert in einer Rede an diese Reise. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], von den Toten aufgerichtet, „*wurde viele Tage lang von denen gesehen, die mit ihm vom* [[Galil|Gālīl]] *nach* [[Yerushalayim|Yəřūshālayim]] sunanabasin *waren und die jetzt seine Zeugen vor dem Volk sind*“ (*Apostelgeschichte* 13:31). ==Die Zeugen sind die, die mit hinaufgestiegen sind.==
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dasselbe Verb beim Auszug aus [[Mitsrayim|Mitsřayim]], für das Völkergemisch, das mit den Söhnen von [[Yisraʾel|Yisřāʾél]] hinaufzieht (*Exodus* 12:38).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dasselbe Verb beim Auszug aus [[Mitsrayim|Mitsřayim]], für das Völkergemisch, das mit den Söhnen von [[Yisraʾel|YisřāʾÉl]] hinaufzieht (*Exodus* 12:38).
 
 ## Woher wir das wissen
 

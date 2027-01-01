@@ -19,7 +19,7 @@ In the Septuagint, *ruomai* mostly stands for the verb (*nātsal* / נָצַל |
 
 It is heard in front of the cross. Some of the chief **kohănīm** mock [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*He relied on* **ʾĔlohīm**; *let him deliver him now, if he wants him*” (*Matthew* 27:43). Their words are like those of a psalm, where mockers say of a suffering man: “*let him deliver him, since he takes pleasure in him*” (*Psalms* 22:9 (22:8)). The Hebrew there uses *nātsal*, and the Septuagint already has *ruomai* in that verse.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] also quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*He will come from* [[Tsiyyon|Tsiyyōn]]*, the one who delivers*” (*Romans* 11:26). The Hebrew has another word there, *goʾél*, the relative who buys back (*Isaiah* 59:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] also quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*He will come from* [[Tsiyyon|Tsiyyōn]]*, the one who delivers*” (*Romans* 11:26). The Hebrew has another word there, *goʾél*, the relative who buys back (*Isaiah* 59:20).
 
 ### Asking and telling
 

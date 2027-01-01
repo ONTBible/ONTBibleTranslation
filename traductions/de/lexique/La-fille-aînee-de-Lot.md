@@ -24,7 +24,7 @@ Der Erzähler berichtet das ohne ein Wort des Urteils. Er sagt nur das Ziel der 
 
 ## Ihr Sohn
 
-Sie bringt einen Jungen zur Welt und gibt ihm seinen Namen, [[Moʾav|Mōʾāv]]. Im Klang ähnelt dieser Name den hebräischen Wörtern für „vom Vater gekommen“. Das Volk von [[Moʾav|Mōʾāv]], ein Nachbar von [[Yisraʾel|Yisřāʾél]], führt seine Herkunft auf ihn zurück (*Genesis* 19:37).
+Sie bringt einen Jungen zur Welt und gibt ihm seinen Namen, [[Moʾav|Mōʾāv]]. Im Klang ähnelt dieser Name den hebräischen Wörtern für „vom Vater gekommen“. Das Volk von [[Moʾav|Mōʾāv]], ein Nachbar von [[Yisraʾel|YisřāʾÉl]], führt seine Herkunft auf ihn zurück (*Genesis* 19:37).
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Sie bringt einen Jungen zur Welt und gibt ihm seinen Namen, [[Moʾav|Mōʾāv]].
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

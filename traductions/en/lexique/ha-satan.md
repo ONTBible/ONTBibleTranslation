@@ -34,7 +34,7 @@ In this last case, the adversary is ==sent by **YHWH**==. So to be a *sātān* i
 
 ## When the word becomes a name
 
-Once, the article disappears. “*Sātān stood up against [[Yisraʾel|Yisřāʾél]], and he drove [[Dawid|Dāwid]] to count [[Yisraʾel|Yisřāʾél]]*” (*1 Chronicles* 21:1). Grammarians see here the moment when the title became a name.
+Once, the article disappears. “*Sātān stood up against [[Yisraʾel|YisřāʾÉl]], and he drove [[Dawid|Dāwid]] to count [[Yisraʾel|YisřāʾÉl]]*” (*1 Chronicles* 21:1). Grammarians see here the moment when the title became a name.
 
 Now read the older account of the same affair. There, it is “*the anger of **YHWH***” that drives [[Dawid|Dāwid]] to count the people (*2 Samuel* 24:1). ==Two texts tell of one act, and they do not put the same figure behind it.==
 

@@ -16,7 +16,7 @@
 
 Ein einziger Vers trägt drei Generationen: [[Zerubbavel|Zəřubbāvèl]], dann [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], dann ʾÈlyāqīm, der seinerseits [[Azor|Azōr]] zeugt (*Matthäus* 1:13).
 
-Sein Großvater war Statthalter von [[Yehudah|Yəhūdāh]] unter den Königen von [[Paras|Pāřas]]. Von ihm selbst kennt man weder das Amt noch die Stadt noch die genaue Zeit. Ein viel bekannterer [[ʾElyaqim|ʾÈlyāqīm]] war zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] für den Palast zuständig.
+Sein Großvater war Statthalter von [[Yehudah|Yəhūdāh]] unter den Königen von [[Paras|Pāřas]]. Von ihm selbst kennt man weder das Amt noch die Stadt noch die genaue Zeit. Ein viel bekannterer [[ʾElyaqim|ʾÈlyāqīm]] war zur Zeit des **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] für den Palast zuständig.
 
 ## Auf Griechisch
 
@@ -35,7 +35,7 @@ Der Sohn: [[Azor|Azōr]].
 Drei weitere Personen tragen ihn.
 
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, Sohn von Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, Sohn von Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, Sohn von ḤilqiYYāhū]]
 - [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm, Trompeter beim Fest]]
 
 ## Woher wir das wissen
@@ -50,3 +50,5 @@ Drei weitere Personen tragen ihn.
 G1662 · Ἐλιακίμ
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

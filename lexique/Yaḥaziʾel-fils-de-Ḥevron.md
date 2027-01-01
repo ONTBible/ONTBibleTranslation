@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, fils de Ḥèvřōn
+# YaḥăzīʾÉl, fils de Ḥèvřōn
 
 ## Prononciation
 
@@ -9,26 +9,26 @@
 
 ## Le **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) veut dire « **ʾÉl** voit ». **ʾÉl** est un nom de Dieu.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) veut dire « **ʾÉl** voit ». **ʾÉl** est un nom de Dieu.
 
 ## Le coffre ne voyage plus
 
-Yaḥăzīʾél est le troisième des quatre fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). Sa famille appartient au groupe de [[Qehat|Qəhāth]], qui portait autrefois sur l'épaule les objets du sanctuaire. Mais [[Dawid|Dāwid]] annonce un changement : les [[Lewi|Ləwiyyim]] n'auront plus à porter la demeure de **YHWH** (*1 Chroniques* 23:26). Elle va rester à [[Yerushalayim|Yəřūshālayim]]. Ils s'occuperont des cours, des salles, des pains, et du chant du matin et du soir.
+YaḥăzīʾÉl est le troisième des quatre fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). Sa famille appartient au groupe de [[Qehat|Qəhāth]], qui portait autrefois sur l'épaule les objets du sanctuaire. Mais [[Dawid|Dāwid]] annonce un changement : les [[Lewi|Ləwiyyim]] n'auront plus à porter la demeure de **YHWH** (*1 Chroniques* 23:26). Elle va rester à [[Yerushalayim|Yəřūshālayim]]. Ils s'occuperont des cours, des salles, des pains, et du chant du matin et du soir.
 
 ## Voir aussi
 
 Sa maison : [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] son père.
 
-Ses frères : [[Yeriyyahu|Yəřiyyāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]] et [[Yeqamʿam|Yəqamʿām]].
+Ses frères : [[Yeriyyahu|YəřiYYāhū]], [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]] et [[Yeqamʿam|Yəqamʿām]].
 
 ## Le même nom
 
 Quatre autres personnes le portent.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, archer de Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, fils de Zəkhařyāhū]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén à la trompette]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, père de Shəkhanyāh]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, archer de Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, fils de ZəkhařYāhū]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén à la trompette]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, père de ShəkhanYāh]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Quatre autres personnes le portent.
 — · יַחֲזִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3166 est le leur à toutes.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bətsalʾél, fils d'ʾŪřī
+# BətsalʾÉl, fils d'ʾŪřī
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-Trois morceaux, et une phrase : *b-* (בְּ), ==dans== ; *tsél* (צֵל), ==l'ombre== ; et **ʾÉl**. *Bətsalʾél* : ==dans l'ombre de **ʾÉl**==.
+Trois morceaux, et une phrase : *b-* (בְּ), ==dans== ; *tsél* (צֵל), ==l'ombre== ; et **ʾÉl**. *BətsalʾÉl* : ==dans l'ombre de **ʾÉl**==.
 
-Il faut se tenir au désert pour l'entendre. Au milieu du jour, l'ombre n'est pas un manque de lumière : c'est ==l'endroit où l'on peut vivre==. Se tenir dans l'ombre de quelqu'un, c'est être sous sa garde. « *Celui qui demeure dans le* **séthèř** *d'ʿÈlyōn passe la nuit à l'ombre de Shadday* » (*Psaumes* 91:1) ; « **YHWH** *est ton ombre, à ta main droite* » (*Psaumes* 121:5).
+Il faut se tenir au désert pour l'entendre. Au milieu du jour, l'ombre n'est pas un manque de lumière : c'est ==l'endroit où l'on peut vivre==. Se tenir dans l'ombre de quelqu'un, c'est être sous sa garde. « *Celui qui demeure dans le* **séthèř** d'**ʿÈlyōn** *passe la nuit à l'ombre de* **Shadday** » (*Psaumes* 91:1) ; « **YHWH** *est ton ombre, à ta main droite* » (*Psaumes* 121:5).
 
 ## Appelé par son nom
 
-**YHWH** dit à [[Mosheh|Moshèh]] : « *vois : j'ai appelé par son* **shém** *Bətsalʾél, fils d'[[ʾUri-fils-de-Ḥur|ʾŪřī]], fils de [[Ḥur-de-Yehudah|Ḥūř]], de la tribu de [[Yehudah|Yəhūdāh]]* » (*Exode* 31:2). Ce n'est pas un **nāvīʾ**, ni un **kohén**, ni un chef. C'est ==un artisan==. Et la formule est celle qu'*Ésaïe* emploiera pour [[Yisřāʾél]] (43:1) et pour [[Kōřèsh]] (45:3-4) : appeler par le **shém** (*qāřāʾ və-shém*).
+**YHWH** dit à [[Mosheh|Moshèh]] : « *vois : j'ai appelé par son* **shém** *BətsalʾÉl, fils d'[[ʾUri-fils-de-Ḥur|ʾŪřī]], fils de [[Ḥur-de-Yehudah|Ḥūř]], de la tribu de [[Yehudah|Yəhūdāh]]* » (*Exode* 31:2). Ce n'est pas un **nāvīʾ**, ni un **kohén**, ni un chef. C'est ==un artisan==. Et la formule est celle qu'*Ésaïe* emploiera pour [[YisřāʾÉl]] (43:1) et pour [[Kōřèsh]] (45:3-4) : appeler par le **shém** (*qāřāʾ və-shém*).
 
 « *Je l'ai rempli de la* **řūaḥ** d'**ʾĔlohīm**, *en* **ḥokhmāh**, *en discernement, en* **daʿath** *et en toute œuvre* » (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Exode* 31:3.
 
@@ -32,9 +32,9 @@ Il fait de ses mains le coffre de la **bəřīth**, en bois d'acacia, deux coud�
 
 ## Ce qui reste de lui
 
-Plusieurs siècles plus tard, l'autel de bronze ==que Bətsalʾél avait fait== est encore là, devant le *Mishkān*, à [[Givʿōn]]. [[Shelomoh|Shəlomoh]] et tout le **qāhāl** viennent le chercher là (*2 Chroniques* 1:5). Le texte ==désigne l'autel par celui qui l'a fait== : non pas l'autel de [[Mosheh|Moshèh]], ni l'autel du désert, mais l'autel que Bətsalʾél a fait.
+Plusieurs siècles plus tard, l'autel de bronze ==que BətsalʾÉl avait fait== est encore là, devant le *Mishkān*, à [[Givʿōn]]. [[Shelomoh|Shəlomoh]] et tout le **qāhāl** viennent le chercher là (*2 Chroniques* 1:5). Le texte ==désigne l'autel par celui qui l'a fait== : non pas l'autel de [[Mosheh|Moshèh]], ni l'autel du désert, mais l'autel que BətsalʾÉl a fait.
 
-Un autre [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] paraît au retour d'exil, dans une liste (*Esdras* 10:30).
+Un autre [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] paraît au retour d'exil, dans une liste (*Esdras* 10:30).
 
 ## Voir aussi
 
@@ -48,7 +48,7 @@ Celui qui reçoit l'ordre : [[Mosheh|Moshèh]]. Celui qui retrouve son autel : [
 
 Une autre personne le porte.
 
-- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél de la famille de Paḥath Mōʾāv]]
+- [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl de la famille de Paḥath Mōʾāv]]
 
 ## D'où nous le savons
 
@@ -60,3 +60,5 @@ Une autre personne le porte.
 — · בְּצַלְאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 1212 est le leur à toutes.
+
+Nature : personne

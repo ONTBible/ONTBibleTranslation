@@ -16,11 +16,11 @@
 
 He appears ==only once==, in a single verse. [[ʾAḥʾāv]] takes as his wife [[ʾĪzèvèl]], ==daughter of ʾÈthbaʿal, king of the people of [[Tsīdon]]== — and he begins to serve [[Baʿal]] (*1 Kings* 16:31). The text says nothing else about him. But the two things follow each other in the same sentence: ==the daughter of ʾÈthbaʿal, then the service of [[Baʿal]]==.
 
-And the story that follows goes to his country. During the drought, **YHWH** sends [[ʾÉliyyāhū]] to [[Tsarefat|Tsāřəfath]], ==which belongs to [[Tsidon|Tsīdon]]== (*1 Kings* 17:9), to the house of a widow who has only a handful of flour left (17:12). The **nāvīʾ** of **YHWH** hides in the kingdom of [[ʾIzevel|ʾĪzèvèl]]'s father, and it is a woman of that country who feeds him. The *Bəsōřōth* remember it: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recalls it at [[Natsrat|Nātsəřath]] (*Luke* 4:25-26).
+And the story that follows goes to his country. During the drought, **YHWH** sends [[ʾÉliYYāhū]] to [[Tsarefat|Tsāřəfath]], ==which belongs to [[Tsidon|Tsīdon]]== (*1 Kings* 17:9), to the house of a widow who has only a handful of flour left (17:12). The **nāvīʾ** of **YHWH** hides in the kingdom of [[ʾIzevel|ʾĪzèvèl]]'s father, and it is a woman of that country who feeds him. The *Bəsōřōth* remember it: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recalls it at [[Natsrat|Nātsəřath]] (*Luke* 4:25-26).
 
 ## What the neighbours say about him
 
-Josephus, in the first century, quotes a historian of Tyre, Menander of Ephesus, who names *Ithōbalos*: ==priest of [[ʿAshtoret|ʿAshtořèth]]== before he was king, he takes the throne by killing the king before him, and reigns thirty-two years. Menander also reports, during his reign, ==a whole year without rain==, which ended when the king had pleaded. Josephus sees in it the drought of the time of [[ʾEliyyahu|ʾÉliyyāhū]], viewed from the other side of the border. The Hebrew text, for its part, speaks of several years (*1 Kings* 18:1), and it does not know this story.
+Josephus, in the first century, quotes a historian of Tyre, Menander of Ephesus, who names *Ithōbalos*: ==priest of [[ʿAshtoret|ʿAshtořèth]]== before he was king, he takes the throne by killing the king before him, and reigns thirty-two years. Menander also reports, during his reign, ==a whole year without rain==, which ended when the king had pleaded. Josephus sees in it the drought of the time of [[ʾEliyyahu|ʾÉliYYāhū]], viewed from the other side of the border. The Hebrew text, for its part, speaks of several years (*1 Kings* 18:1), and it does not know this story.
 
 ## See also
 
@@ -37,3 +37,5 @@ His daughter: [[ʾĪzèvèl]]. His son-in-law: [[ʾAḥʾāv]]. His country: [[T
 ## Source
 
 856 · אֶתְבַּעַל
+
+Nature : personne

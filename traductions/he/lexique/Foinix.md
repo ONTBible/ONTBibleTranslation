@@ -33,3 +33,5 @@
 ## Source
 
 G5405 · Φοῖνιξ
+
+Nature : lieu

@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of [[Moʾav|Mōʾāv]]”. [[Moʾav|Mōʾāv]] is a country next to [[Yisraʾel|Yisřāʾél]], on the other side of the Dead Sea. The text does not explain this strange name.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of [[Moʾav|Mōʾāv]]”. [[Moʾav|Mōʾāv]] is a country next to [[Yisraʾel|YisřāʾÉl]], on the other side of the Dead Sea. The text does not explain this strange name.
 
 ## One of the largest families
 
-The list of the return from [[Bavel|Bāvèl]] counts 2,812 men among the sons of Paḥath Mōʾāv (*Ezra* 2:6). *Nehemiah* counts six more, 2,818 (*Nehemiah* 7:11). The family has two branches, that of [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] and that of [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Later, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] brings back two hundred more of its men, with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:4).
+The list of the return from [[Bavel|Bāvèl]] counts 2,812 men among the sons of Paḥath Mōʾāv (*Ezra* 2:6). *Nehemiah* counts six more, 2,818 (*Nehemiah* 7:11). The family has two branches, that of [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] and that of [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Later, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] brings back two hundred more of its men, with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:4).
 
 ## Eight marriages
 
@@ -29,7 +29,7 @@ Children: [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] and [[Yoʾav-d
 
 Two other people bear it.
 
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, leader of the people under Nəḥèmyāh]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, leader of the people under NəḥèmYāh]]
 - [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv, father of Ḥashshūv]]
 
 ## How we know this
@@ -44,3 +44,5 @@ Two other people bear it.
 — · פַּחַת מוֹאָב
 
 Several people bear this name; the number 6355 belongs to all of them.
+
+Nature : personne · peuple

@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, Leierspieler unter Dāwid
+# ʿĂzazYāhū, Leierspieler unter Dāwid
 
 ## Aussprache
 
@@ -10,18 +10,18 @@
 
 ## Der **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) bedeutet „**YHWH** ist stark“. Der Name endet auf Yāhū, eine Kurzform von **YHWH**.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) bedeutet „**YHWH** ist stark“. Der Name endet auf Yāhū, eine Kurzform von **YHWH**.
 
 ## Der Name, der fehlte
 
-Vierzehn Musiker des zweiten Ranges werden für die Lade von **YHWH** ausgewählt (*1. Chronik* 15:18). ʿĂzazyāhū steht nicht in dieser Liste. Drei Verse weiter verteilt man die Instrumente: acht Harfen und sechs Leiern, also wieder vierzehn Männer. Diesmal ist ʿĂzazyāhū da, als letzter der Leierspieler (*1. Chronik* 15:21). Dafür ist [[Ben-musicien-du-coffre|Bén]] verschwunden. Ersetzt der eine den anderen? Der Text sagt es nicht.
+Vierzehn Musiker des zweiten Ranges werden für die Lade von **YHWH** ausgewählt (*1. Chronik* 15:18). ʿĂzazYāhū steht nicht in dieser Liste. Drei Verse weiter verteilt man die Instrumente: acht Harfen und sechs Leiern, also wieder vierzehn Männer. Diesmal ist ʿĂzazYāhū da, als letzter der Leierspieler (*1. Chronik* 15:21). Dafür ist [[Ben-musicien-du-coffre|Bén]] verschwunden. Ersetzt der eine den anderen? Der Text sagt es nicht.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, Vater von Hōshéaʿ]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, Aufseher unter Ḥizqiyyāhū]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, Vater von Hōshéaʿ]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · עֲזַזְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5812 gehört ihnen allen.
+
+Nature : personne

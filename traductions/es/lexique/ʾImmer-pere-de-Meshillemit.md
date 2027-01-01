@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · אִמֵּר
 
 Varias personas llevan este nombre; el número 564 es el de todas ellas.
+
+Nature : personne

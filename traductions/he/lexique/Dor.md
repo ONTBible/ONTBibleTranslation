@@ -39,3 +39,5 @@
 ## Source
 
 1756 · דּוֹר
+
+Nature : lieu

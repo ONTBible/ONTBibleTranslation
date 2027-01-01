@@ -25,3 +25,5 @@ Ein Mann namens Dařqōn, oder sein Vater, hat dem König [[Shelomoh|Shəlomoh]]
 ## Source
 
 1874 · דַּרְקוֹן
+
+Nature : personne

@@ -35,3 +35,5 @@
 ## Source
 
 949 · בּוֹצֵץ
+
+Nature : lieu

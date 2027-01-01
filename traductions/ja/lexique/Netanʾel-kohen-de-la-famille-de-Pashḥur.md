@@ -1,4 +1,4 @@
-# Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）
+# NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）
 
 ## 発音
 
@@ -11,28 +11,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Nəthanʾél* / נְתַנְאֵל)（ネ˘サ゚ンエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は与えた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*NəthanʾÉl* / נְתַנְאֵל)（ネ˘サ゚ンエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は与えた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## 家の長たちの前で
 
 よその国の女性との結婚についての調べは、第十の月の一日、冬に始まりました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）は家の長たちとともに座に着きます。かかわりのある男たちは、自分の町の長老や裁く人といっしょに、決められた日にやって来ます（*エズラ記* 10:14-16）。
 
-Nəthanʾél（ネ˘サ゚ンエーㇽ゚）も、その前に立ったはずです。彼は[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の一族の**kohén**（コヘーン）です。名は、[[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）と[[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]]（ヨーザーヴァーㇳ゙）の間に記されています（*エズラ記* 10:22）。
+NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）も、その前に立ったはずです。彼は[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の一族の**kohén**（コヘーン）です。名は、[[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）と[[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]]（ヨーザーヴァーㇳ゙）の間に記されています（*エズラ記* 10:22）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
 - [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のKana（カナ）のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yədaʿyāh（イェ˘ダʿァヤー）の第二の一族の人]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、YədaʿYāh（イェ˘ダʿァヤー）の第二の一族の人]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ʿOvéd ʾĔdōm（ʿオヴェーㇳ゙・エ˘ドーㇺ）の息子]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、KōnanYāhū（コーナンヤーフー）の兄弟]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@ Nəthanʾél（ネ˘サ゚ンエーㇽ゚）も、その前に立ったはずで
 — · נְתַנְאֵל
 
 この名を持つ人は何人もいます。5417番は、その全員に共通の番号です。
+
+Nature : personne

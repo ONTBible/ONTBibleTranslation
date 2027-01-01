@@ -34,3 +34,5 @@
 ## Source
 
 6954 · קְהֵלָתָה
+
+Nature : lieu

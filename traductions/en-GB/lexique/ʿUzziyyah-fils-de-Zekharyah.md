@@ -1,4 +1,4 @@
-# ʿUzziyyāh, son of Zəkhařyāh
+# ʿUzziYYāh, son of ZəkhařYāh
 
 ## Pronunciation
 
@@ -11,15 +11,15 @@
 
 ## The **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה) means “my strength is **YHWH**”.
+(*ʿUzziYYāh* / עֻזִּיָּה) means “my strength is **YHWH**”.
 
 ## The father of the one who settles there
 
-The son of ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], comes to live in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The text does not say whether ʿUzziyyāh already lived there, or even whether he was still alive (*Nehemiah* 11:4). It gives only his place: first of the five ancestors named, in the tribe of [[Yehudah|Yəhūdāh]]. A **mèlèkh** of [[Yehudah|Yəhūdāh]], a king, had borne the same name, three centuries earlier.
+The son of ʿUzziYYāh, [[ʿAtayah|ʿĂthāyāh]], comes to live in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The text does not say whether ʿUzziYYāh already lived there, or even whether he was still alive (*Nehemiah* 11:4). It gives only his place: first of the five ancestors named, in the tribe of [[Yehudah|Yəhūdāh]]. A **mèlèkh** of [[Yehudah|Yəhūdāh]], a king, had borne the same name, three centuries earlier.
 
 ## See also
 
-House: [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh]], the father.
+House: [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh]], the father.
 
 Son: [[ʿAtayah|ʿĂthāyāh]].
 
@@ -27,8 +27,8 @@ Son: [[ʿAtayah|ʿĂthāyāh]].
 
 Two other people bear it.
 
-- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh, son of ʾŪřīʾél]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh, kohén of the family of Ḥāřim]]
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziYYāh, son of ʾŪřīʾÉl]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh, kohén of the family of Ḥāřim]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Two other people bear it.
 — · עֻזִּיָּה
 
 Several people bear this name; the number 5818 belongs to all of them.
+
+Nature : personne

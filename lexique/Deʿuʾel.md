@@ -1,4 +1,4 @@
-# Dəʿūʾél
+# DəʿūʾÉl
 
 ## Prononciation
 
@@ -11,17 +11,17 @@
 
 ## Le **Shém**
 
-(*Dəʿūʾél* / דְּעוּאֵל). Le nom réunit le verbe *yādaʿ*, connaître, et **ʾÉl**, Dieu. Il veut peut-être dire « connu d'**ʾÉl** ».
+(*DəʿūʾÉl* / דְּעוּאֵל). Le nom réunit le verbe *yādaʿ*, connaître, et **ʾÉl**, Dieu. Il veut peut-être dire « connu d'**ʾÉl** ».
 
 ## Une lettre qui change
 
-Quatre fois, la Bible appelle cet homme Dəʿūʾél (*Nombres* 1:14 ; 7:42 ; 7:47 ; 10:20). Une seule fois, au chapitre du camp, elle l'appelle Řəʿūʾél (*Nombres* 2:14).
+Quatre fois, la Bible appelle cet homme DəʿūʾÉl (*Nombres* 1:14 ; 7:42 ; 7:47 ; 10:20). Une seule fois, au chapitre du camp, elle l'appelle ŘəʿūʾÉl (*Nombres* 2:14).
 
 Toute la différence tient à la première lettre. En hébreu, le *d* et le *r* se dessinent presque pareil : ד et ר. Seul un petit coin, en haut à droite, les sépare. Il est donc possible qu'un copiste ait pris l'une pour l'autre. Il se peut aussi que l'homme ait été connu sous les deux noms. Le texte ne tranche pas.
 
 ## Le père d'ʾÈlyāsāf
 
-Dəʿūʾél est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Son fils [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] en est le chef au temps de [[Mosheh|Moshèh]]. La Bible ne cite le père que pour présenter le fils, et ne raconte rien de lui.
+DəʿūʾÉl est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Son fils [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] en est le chef au temps de [[Mosheh|Moshèh]]. La Bible ne cite le père que pour présenter le fils, et ne raconte rien de lui.
 
 ## Voir aussi
 
@@ -36,3 +36,5 @@ Son fils : [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]].
 ## Source
 
 1845 · דְּעוּאֵל
+
+Nature : personne

@@ -12,7 +12,7 @@ Uno elige, y después se dice: «no debí hacerlo». A esa preocupación que vue
 
 Una carta severa de [[Shaʾul-de-Tarsos|Shāʾūl]] había entristecido a los corintios. Él primero lo lamentó, lo dice con ese verbo, y después se alegró. Porque la tristeza según **ʾĔlohīm**, escribe, produce «*un cambio de pensamiento que lleva a una liberación* ametamelēton» (*2 Corintios* 7:10). ¿Es la liberación lo que no se lamenta, o el cambio? La forma griega permite las dos cosas.
 
-El otro uso mira a **ʾĔlohīm**. A propósito de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «ametamelēta *son los dones y la llamada de* **ʾĔlohīm**» (*Romanos* 11:29). La palabra va a la cabeza de la frase. **ʾĔlohīm** no se retracta de lo que dio.
+El otro uso mira a **ʾĔlohīm**. A propósito de [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «ametamelēta *son los dones y la llamada de* **ʾĔlohīm**» (*Romanos* 11:29). La palabra va a la cabeza de la frase. **ʾĔlohīm** no se retracta de lo que dio.
 
 ## Cómo lo sabemos
 

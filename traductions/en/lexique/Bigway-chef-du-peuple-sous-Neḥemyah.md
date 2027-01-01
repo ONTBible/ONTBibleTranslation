@@ -1,4 +1,4 @@
-# Bigway, leader of the people under Nəḥèmyāh
+# Bigway, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -12,9 +12,9 @@
 
 ## The tenth leader
 
-Bigway sets his seal on the people's pledge, between [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniyyāh]] and [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemiah* 10:17 (10:16)).
+Bigway sets his seal on the people's pledge, between [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniYYāh]] and [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemiah* 10:17 (10:16)).
 
-The name is already twice on the list of the first return. There, [[Bigway-revenu-avec-Zerubbavel|one Bigway]] is one of the men who lead the people with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|A Bigway family]] counts 2,056 men (*Ezra* 2:14). The leader in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] may come from it.
+The name is already twice on the list of the first return. There, [[Bigway-revenu-avec-Zerubbavel|one Bigway]] is one of the men who lead the people with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|A Bigway family]] counts 2,056 men (*Ezra* 2:14). The leader in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] may come from it.
 
 ## The same name
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · בִּגְוַי
 
 Several people bear this name; the number 902 belongs to all of them.
+
+Nature : personne

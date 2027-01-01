@@ -36,3 +36,5 @@ El consejo le gusta al rey, que actúa «*según la palabra de Məmūkhān*» (*
 ## Source
 
 4462 · מְמוּכָן
+
+Nature : personne

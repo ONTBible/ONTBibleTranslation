@@ -32,7 +32,7 @@ The verb comes back ==nine times== in chapter 19 of Genesis alone. The crowd sho
 One form of the verb deserves a pause: *hōtséʾthīkhā* (הוֹצֵאתִיךָ), “==I brought you out==”. It appears only three times in the whole Bible, and each time **YHWH** is saying who he is:
 
 - to [[ʾAvram|ʾAvřām]]: “*I am **YHWH**, who brought you out of [[ʾUr Kasdim|ʾŪř]] of the [[Kasdim|Kasdīm]]*” (Genesis 15:7);
-- to [[Yisraʾel|Yisřāʾél]], at Sinai: “*I am **YHWH** your **ʾĔlohīm**, who brought you out of the land of* [[Mitsrayim|Mitsřayim]]” (Exodus 20:2);
+- to [[Yisraʾel|YisřāʾÉl]], at Sinai: “*I am **YHWH** your **ʾĔlohīm**, who brought you out of the land of* [[Mitsrayim|Mitsřayim]]” (Exodus 20:2);
 - when [[Mosheh|Moshèh]] recalls that day, in the same words (Deuteronomy 5:6).
 
 ==One man alone, then a whole people, and the same word.== Before he asks for anything at all, **YHWH** recalls what he has done. He made himself known by opening a door.

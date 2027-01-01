@@ -45,3 +45,5 @@ Ihr König: [[ʿŌg]]; ihre Zwillingsstadt: [[ʾÈdřèʿī]]; ihre Gegend: [[B�
 6252 · עַשְׁתָּרוֹת
 
 Dieselbe Nummer steht für die Stadt und für die Mehrzahl der Göttin (*Richter* 2:13; 10:6; *1. Samuel* 7:3-4; 12:10; 31:10). Der Mann aus ʿAshtāřōth, *hā-ʿĂshtəřāthī*, hat seine eigene, 6254.
+
+Nature : lieu

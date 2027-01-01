@@ -18,7 +18,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend sou
 
 ### De deux, un seul
 
-La lettre aux Éphésiens parle des **gōyim** et d'[[Yisraʾel|Yisřāʾél]], longtemps séparés. L'Oint est celui « *qui a fait des* amfotera *un seul* » et qui a défait le mur dressé entre eux (*Éphésiens* 2:14). Le mot garde les deux visibles au moment même où ils deviennent un.
+La lettre aux Éphésiens parle des **gōyim** et d'[[Yisraʾel|YisřāʾÉl]], longtemps séparés. L'Oint est celui « *qui a fait des* amfotera *un seul* » et qui a défait le mur dressé entre eux (*Éphésiens* 2:14). Le mot garde les deux visibles au moment même où ils deviennent un.
 
 ### Quand ils sont plus de deux
 

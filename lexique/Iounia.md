@@ -26,3 +26,5 @@ Il dit encore qu'ils sont « *remarquables* » parmi les **shəlīḥīm**, le
 G2458 · Ἰουνία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰουνία.
+
+Nature : personne

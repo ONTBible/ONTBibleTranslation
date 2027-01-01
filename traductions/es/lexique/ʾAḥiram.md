@@ -27,7 +27,7 @@ Se suele pensar que los tres nombres designan al mismo hombre. El texto no lo di
 
 Su casa: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], su padre.
 
-Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]] y [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
+Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Geraʾ-fils-de-Binyamin|Géřāʾ]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]] y [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bè
 ## Source
 
 297 · אֲחִירָם
+
+Nature : personne

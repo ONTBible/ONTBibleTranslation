@@ -1,4 +1,4 @@
-# Yōyāřīv, son of Zəkhařyāh
+# Yōyāřīv, son of ZəkhařYāh
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## Two Yōyāřīv, two tribes
 
-This Yōyāřīv is from the tribe of [[Yehudah|Yəhūdāh]]. His descendant [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] is one of the leaders who live in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:5). Five verses later, the same name comes back among the **kohănīm**, those who serve in the sanctuary (*Nehemiah* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|That one]] is at the head of a well-known family. Of this one, we know only his father's name and his son's.
+This Yōyāřīv is from the tribe of [[Yehudah|Yəhūdāh]]. His descendant [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]] is one of the leaders who live in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:5). Five verses later, the same name comes back among the **kohănīm**, those who serve in the sanctuary (*Nehemiah* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|That one]] is at the head of a well-known family. Of this one, we know only his father's name and his son's.
 
 ## See also
 
-House: [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]], the father.
+House: [[Zekharyah-fils-du-Shiloni|ZəkhařYāh]], the father.
 
-Son: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh]].
+Son: [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh]].
 
 ## The same name
 
@@ -39,3 +39,5 @@ Two other people bear it.
 — · יוֹיָרִיב
 
 Several people bear this name; the number 3114 belongs to all of them.
+
+Nature : personne

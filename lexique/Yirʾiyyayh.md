@@ -15,15 +15,15 @@
 
 ## Arrêté à la porte
 
-L'armée de [[Bavel|Bāvèl]] s'est éloignée pour un temps. [[Yirmeyahu|Yiřməyāhū]] en profite pour sortir de [[Yerushalayim|Yəřūshālayim]] : il veut aller au pays de [[Binyamin|Binyāmin]], pour y prendre sa part d'un bien.
+L'armée de [[Bavel|Bāvèl]] s'est éloignée pour un temps. [[Yirmeyahu|YiřməYāhū]] en profite pour sortir de [[Yerushalayim|Yəřūshālayim]] : il veut aller au pays de [[Binyamin|Binyāmin]], pour y prendre sa part d'un bien.
 
-À la porte de [[Binyamin|Binyāmin]], Yiřʾiyyāyh commande la garde. Il le saisit : « *Tu passes aux [[Kasdim|Kasdīm]] !* » Les [[Kasdim|Kasdīm]], ce sont les gens de [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] proteste : « *C'est faux, je ne passe pas aux [[Kasdim|Kasdīm]]* » (*Jérémie* 37:13-14).
+À la porte de [[Binyamin|Binyāmin]], Yiřʾiyyāyh commande la garde. Il le saisit : « *Tu passes aux [[Kasdim|Kasdīm]] !* » Les [[Kasdim|Kasdīm]], ce sont les gens de [[Bavel|Bāvèl]]. [[Yirmeyahu|YiřməYāhū]] proteste : « *C'est faux, je ne passe pas aux [[Kasdim|Kasdīm]]* » (*Jérémie* 37:13-14).
 
-L'officier ne l'écoute pas. L'accusation n'était pas absurde : [[Yirmeyahu|Yiřməyāhū]] conseillait lui-même au peuple de se rendre. Il le conduit aux **sāřīm**, les hauts responsables, qui le font battre et enfermer.
+L'officier ne l'écoute pas. L'accusation n'était pas absurde : [[Yirmeyahu|YiřməYāhū]] conseillait lui-même au peuple de se rendre. Il le conduit aux **sāřīm**, les hauts responsables, qui le font battre et enfermer.
 
 ## Voir aussi
 
-Sa maison : [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] son père.
+Sa maison : [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]] son père.
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Sa maison : [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] son père.
 ## Source
 
 3376 · יִרְאִיָּיה
+
+Nature : personne

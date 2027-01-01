@@ -33,3 +33,5 @@ Un Iasōn salue les disciples de [[Rome|Rōmē]] à la fin d'une lettre de [[Sha
 G2394 · Ἰάσων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰάσων.
+
+Nature : personne

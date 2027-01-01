@@ -1,4 +1,4 @@
-# Mattanyāh, father of Yəʿīʾél
+# MattanYāh, father of YəʿīʾÉl
 
 ## Pronunciation
 
@@ -10,29 +10,29 @@
 
 ## The **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The oldest on the list
 
-To introduce [[Yaḥaziʾel|Yaḥăzīʾél]], who is going to speak before all the people, the book goes back from son to father: [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]], [[Benayah-fils-de-Yeʿiʾel|Bənāyāh]], [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]], then Mattanyāh. The list stops with him and adds “*the [[Lewi|Léwī]], of the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*2 Chronicles* 20:14).
+To introduce [[Yaḥaziʾel|YaḥăzīʾÉl]], who is going to speak before all the people, the book goes back from son to father: [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū]], [[Benayah-fils-de-Yeʿiʾel|BənāYāh]], [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl]], then MattanYāh. The list stops with him and adds “*the [[Lewi|Léwī]], of the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*2 Chronicles* 20:14).
 
-It is not clear whether these words refer to Mattanyāh or to [[Yaḥaziʾel|Yaḥăzīʾél]]. It does not change much: the whole family is of the tribe of [[Lewi|Léwī]], and it descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer.
+It is not clear whether these words refer to MattanYāh or to [[Yaḥaziʾel|YaḥăzīʾÉl]]. It does not change much: the whole family is of the tribe of [[Lewi|Léwī]], and it descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer.
 
 ## See also
 
-Son: [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]].
+Son: [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl]].
 
 ## The same name
 
 Seven other people bear it.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh of the family of Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh of the family of Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh of the family of ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh of the second family of Bānī]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, great-grandfather of ʿUzzī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, grandfather of Ḥānān]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, who leads the praise]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh of the family of Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh of the family of Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh of the family of ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh of the second family of Bānī]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, great-grandfather of ʿUzzī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, grandfather of Ḥānān]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, who leads the praise]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Seven other people bear it.
 — · מַתַּנְיָה
 
 Several people bear this name; the number 4983 belongs to all of them.
+
+Nature : personne

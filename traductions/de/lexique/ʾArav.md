@@ -33,3 +33,5 @@ Der Krieger: [[Paʿaray|Paʿăřay]]. Die große Stadt in der Nähe: [[Ḥevron|
 ## Source
 
 694 · אֲרַב
+
+Nature : lieu

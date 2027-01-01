@@ -34,7 +34,7 @@ In [[Antiokheia-de-Syrie|Antiokheia]]: [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿ
 
 The root of his name: **nāḥam**, and [[Noaḥ]].
 
-The same **shém**, borne by another man: [[Menaḥem-fils-de-Gadi|Mənaḥém]], king of [[Yisraʾel|Yisřāʾél]] in [[Shomron|Shoməřōn]].
+The same **shém**, borne by another man: [[Menaḥem-fils-de-Gadi|Mənaḥém]], king of [[Yisraʾel|YisřāʾÉl]] in [[Shomron|Shoməřōn]].
 
 ## The same name
 
@@ -54,3 +54,5 @@ One other person bears it.
 G3127 · Μαναήν
 
 It comes to us only from the Greek of the *Gevurot*, Μαναήν; the Hebrew name recognized in it is this one. The dictionaries place this name under number 4505, that of Mənaḥém son of Gadi, the only one the Hebrew text names.
+
+Nature : personne

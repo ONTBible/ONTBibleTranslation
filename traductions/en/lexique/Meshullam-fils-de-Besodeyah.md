@@ -1,4 +1,4 @@
-# Məshullām, son of Bəsōdəyāh
+# Məshullām, son of BəsōdəYāh
 
 ## Pronunciation
 
@@ -16,11 +16,11 @@
 
 ## Two men named Məshullām on the same wall
 
-A [[Meshullam-fils-de-Berekhyah|Məshullām]], son of [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], works near the Fish Gate (*Nehemiah* 3:4). Two verses later, here is another, at the gate of the Yəshānāh. The father's name keeps them from being confused. This one teams up with [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Between the two of them, they rebuild the whole gate, from the beams to the bars that close it (*Nehemiah* 3:6).
+A [[Meshullam-fils-de-Berekhyah|Məshullām]], son of [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], works near the Fish Gate (*Nehemiah* 3:4). Two verses later, here is another, at the gate of the Yəshānāh. The father's name keeps them from being confused. This one teams up with [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Between the two of them, they rebuild the whole gate, from the beams to the bars that close it (*Nehemiah* 3:6).
 
 ## See also
 
-House: [[Besodeyah|Bəsōdəyāh]], the father.
+House: [[Besodeyah|BəsōdəYāh]], the father.
 
 ## The same name
 
@@ -29,15 +29,15 @@ House: [[Besodeyah|Bəsōdəyāh]], the father.
 - [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām of the family of ʿÈzřāʾ]]
 - [[Meshullam-de-la-famille-de-Bani|Məshullām of the family of Bānī]]
 - [[Meshullam-de-la-famille-de-Ginneton|Məshullām of the family of Ginnəthōn]]
-- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under Nəḥèmyāh]]
+- [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām, leader of the people under NəḥèmYāh]]
 - [[Meshullam-debout-à-gauche-de-ʿEzraʾ|Məshullām, standing to the left of ʿÈzřāʾ]]
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām, sent to ʾIddō]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām, son of ʾÈlpaʿal]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām, son of ʾĂvīḥayil]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām, son of Bèřèkhyāh]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām, son of Hōdawyāh]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām, son of BèřèkhYāh]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām, son of HōdawYāh]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām, son of Məshillémīth]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām, son of Shəfatyāh]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām, son of ShəfatYāh]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām, son of Yōʿéd]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām, son of Zəřubbāvèl]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām, grandfather of Shāfān]]
@@ -58,3 +58,5 @@ House: [[Besodeyah|Bəsōdəyāh]], the father.
 — · מְשֻׁלָּם
 
 Several people bear this name; the number 4918 belongs to all of them.
+
+Nature : personne

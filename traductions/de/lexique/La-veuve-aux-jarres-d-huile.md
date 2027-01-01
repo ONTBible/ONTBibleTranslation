@@ -21,3 +21,5 @@ Niemand hat von draußen etwas gesehen. Sie geht und erzählt es [[ʾElishaʿ|ʾ
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

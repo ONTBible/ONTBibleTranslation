@@ -18,7 +18,7 @@
 
 It is in the desert, at the foot of the mountains, not far from [[Yeriḥo|Yəřīḥō]]. The border between [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]] passes beside it (*Joshua* 15:6). One list gives it to [[Yehudah|Yəhūdāh]] (*Joshua* 15:61), another to [[Binyamin|Binyāmin]] (*Joshua* 18:22).
 
-One of the warriors of [[Dawid|Dāwid]], [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]], is called “*the ʿAřvāthī*” (*2 Samuel* 23:31). The other list calls him [[ʾAviʾel|ʾĂvīʾél]] (*1 Chronicles* 11:32). The word may mean “the man from Béth hā-ʿĂřāvāh”, or else “the man of the dry plain”, without saying from which village.
+One of the warriors of [[Dawid|Dāwid]], [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]], is called “*the ʿAřvāthī*” (*2 Samuel* 23:31). The other list calls him [[ʾAviʾel|ʾĂvīʾÉl]] (*1 Chronicles* 11:32). The word may mean “the man from Béth hā-ʿĂřāvāh”, or else “the man of the dry plain”, without saying from which village.
 
 It has been suggested that it was at ʿAin el-Gharabeh, southeast of [[Yeriḥo|Yəřīḥō]]. This is not proven.
 
@@ -36,3 +36,5 @@ The warrior: [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]]. The neighboring city: [[Yeriḥ
 ## Source
 
 1026 · בֵּית הָעֲרָבָה
+
+Nature : lieu

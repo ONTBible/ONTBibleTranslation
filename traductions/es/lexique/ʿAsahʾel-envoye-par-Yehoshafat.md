@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, enviado por Yəhōshāfāt
+# ʿĂsāhʾÉl, enviado por Yəhōshāfāt
 
 ## Pronunciación
 
@@ -11,19 +11,19 @@
 
 ## El **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) significa «**ʾÉl** ha hecho». **ʾÉl** es el nombre de Dios en singular.
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) significa «**ʾÉl** ha hecho». **ʾÉl** es el nombre de Dios en singular.
 
 ## El cuarto de Léwī
 
-Con los jefes del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] parten nueve hombres de [[Lewi|Léwī]]. ʿĂsāhʾél es el cuarto (*2 Crónicas* 17:8). Por lo común, esos hombres cantan, guardan las puertas o ayudan en el santuario de [[Yerushalayim|Yəřūshālayim]]. Esta vez se ponen en camino y enseñan al pueblo en su propia tierra. Un ʿĂsāhʾél más conocido, sobrino de [[Dawid|Dāwid]], corría tan rápido como una gacela (*2 Samuel* 2:18). Los dos solo tienen en común el nombre.
+Con los jefes del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] parten nueve hombres de [[Lewi|Léwī]]. ʿĂsāhʾÉl es el cuarto (*2 Crónicas* 17:8). Por lo común, esos hombres cantan, guardan las puertas o ayudan en el santuario de [[Yerushalayim|Yəřūshālayim]]. Esta vez se ponen en camino y enseñan al pueblo en su propia tierra. Un ʿĂsāhʾÉl más conocido, sobrino de [[Dawid|Dāwid]], corría tan rápido como una gacela (*2 Samuel* 2:18). Los dos solo tienen en común el nombre.
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[ʿAsahʾel|ʿĂsāhʾél, hijo de Tsəřūyāh]]
-- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél, padre de Yōnāthān]]
-- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, hijo de Tsəřūyāh]]
+- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl, padre de Yōnāthān]]
+- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · עֲשָׂהאֵל
 
 Varias personas llevan este nombre; el número 6214 es el de todas ellas.
+
+Nature : personne

@@ -14,9 +14,9 @@
 
 ## The first at work
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has persuaded the inhabitants of [[Yerushalayim|Yəřūshālayim]] to rebuild the wall. The book then goes around the work site, gate after gate, and names those who build. The first is ʾÈlyāshīv, the **kohén gādōl**, the head of all the **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] has persuaded the inhabitants of [[Yerushalayim|Yəřūshālayim]] to rebuild the wall. The book then goes around the work site, gate after gate, and names those who build. The first is ʾÈlyāshīv, the **kohén gādōl**, the head of all the **kohănīm**.
 
-He rises with his people, and they build the Sheep Gate. They consecrate it, then they hang its doors (*Nehemiah* 3:1). They go on as far as two towers, that of Méʾāh and that of [[Ḥananʾel|Ḥănanʾél]].
+He rises with his people, and they build the Sheep Gate. They consecrate it, then they hang its doors (*Nehemiah* 3:1). They go on as far as two towers, that of Méʾāh and that of [[Ḥananʾel|ḤănanʾÉl]].
 
 ## A long house
 
@@ -32,7 +32,7 @@ Eight other people bear it.
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv of the second family of Bānī]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, singer married to a foreign woman]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, son of Yōyāqīm]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlyōʿénay]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, son of ʾÈlYōʿénay]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén in charge of the storerooms]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv, kohén of the eleventh division]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, father of Yəhōḥānān]]
@@ -48,3 +48,5 @@ Eight other people bear it.
 — · אֶלְיָשִׁיב
 
 Several people bear this name; the number 475 belongs to all of them.
+
+Nature : personne

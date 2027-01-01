@@ -16,7 +16,7 @@ Eines Tages nimmt das Heer von [[ʾAssur|ʾAshshūř]] [[Shomron|Shoməřōn]] e
 
 Andere waren schon vor ihnen dort. [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] hatte bereits Familien aus [[Reʾuven|Řəʾūvén]] und [[Gad-fils-de-Yaʿaqov|Gād]] und die Hälfte von [[Menashsheh|Mənashshèh]] weggeführt. Das Buch fügt hinzu: „*bis auf diesen Tag*“ (*1. Chronik* 5:26). Sie sind nicht zurückgekehrt.
 
-Auch Gōzān hatte seinen Krieg verloren. [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** von [[ʾAssur|ʾAshshūř]], rühmt sich dessen in einer Botschaft an [[Ḥizqiyyahu|Ḥizqiyyāhū]]: Seine Väter haben Gōzān zerstört, und die Götter von Gōzān haben es nicht gerettet (*2. Könige* 19:12).
+Auch Gōzān hatte seinen Krieg verloren. [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** von [[ʾAssur|ʾAshshūř]], rühmt sich dessen in einer Botschaft an [[Ḥizqiyyahu|ḤizqiYYāhū]]: Seine Väter haben Gōzān zerstört, und die Götter von Gōzān haben es nicht gerettet (*2. Könige* 19:12).
 
 ## Was man wiedergefunden hat
 
@@ -36,3 +36,5 @@ Ein Oberhaupt, das ins Exil geführt wurde: [[Beʾerah|Bəʾéřāh]]. Der letzt
 ## Source
 
 1470 · גּוֹזָן
+
+Nature : lieu

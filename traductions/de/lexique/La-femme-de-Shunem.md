@@ -41,3 +41,5 @@ An eben diesem Tag erzählt [[Geḥazi|Géḥăzī]] dem König gerade ihre Gesc
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

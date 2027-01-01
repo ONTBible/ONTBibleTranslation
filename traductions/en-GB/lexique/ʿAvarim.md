@@ -17,7 +17,7 @@
 
 These mountains rise to the east of the Dead Sea, facing [[Yeriḥo|Yəřīḥō]]. Mount [[Nevo|Nəvō]] is one of them.
 
-[[Yisraʾel|Yisřāʾél]] camps there at the end of its road, just before going down into the plain of the [[Yarden|Yařdén]] (*Numbers* 33:47-48). **YHWH** says to [[Mosheh|Moshèh]]: “*Go up this mountain of the ʿĂvāřīm and look at the land that I have given to the sons of [[Yisraʾel|Yisřāʾél]]*” (*Numbers* 27:12). He will see it, and then he will die, like his brother [[ʾAharon|ʾAhăřon]] (*Numbers* 27:13).
+[[Yisraʾel|YisřāʾÉl]] camps there at the end of its road, just before going down into the plain of the [[Yarden|Yařdén]] (*Numbers* 33:47-48). **YHWH** says to [[Mosheh|Moshèh]]: “*Go up this mountain of the ʿĂvāřīm and look at the land that I have given to the sons of [[Yisraʾel|YisřāʾÉl]]*” (*Numbers* 27:12). He will see it, and then he will die, like his brother [[ʾAharon|ʾAhăřon]] (*Numbers* 27:13).
 
 “*You will see the land in front of you, but you will not enter it*” (*Deuteronomy* 32:52).
 
@@ -36,3 +36,5 @@ The summit: [[Nevo|Nəvō]]. The one who climbs it: [[Mosheh|Moshèh]]. The land
 ## Source
 
 5682 · עֲבָרִים
+
+Nature : lieu

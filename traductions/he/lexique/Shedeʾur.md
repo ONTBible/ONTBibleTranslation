@@ -35,3 +35,5 @@
 ## Source
 
 7707 · שְׁדֵיאוּר
+
+Nature : personne

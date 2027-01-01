@@ -14,7 +14,7 @@
 
 ## Outside the corpus
 
-This man ==is in no book of the corpus==. We know him only through a Jewish historian of the end of the first century, *Yōséf bén Mattithyāhū* (Josephus), who writes in Greek and tells of him as ==something he saw== (*Ioudaikē arkhaiologia*, VIII, 46-48).
+This man ==is in no book of the corpus==. We know him only through a Jewish historian of the end of the first century, *Yōséf bén MattithYāhū* (Josephus), who writes in Greek and tells of him as ==something he saw== (*Ioudaikē arkhaiologia*, VIII, 46-48).
 
 ## The scene
 
@@ -22,7 +22,7 @@ It takes place in front of *Vespasianus* (Vespasian), his sons, his officers and
 
 The gesture is precise. He brings to the nostrils of the possessed man ==a ring that holds a root under its setting== — one of those that [[Shelomoh|Shəlomoh]] had pointed out, says the historian —, and he draws the thing out through the nostrils. The man falls. ʾÈlʿāzāř makes the thing swear never to come back into him, making mention of [[Shelomoh|Shəlomoh]] and saying the incantations that [[Shelomoh|Shəlomoh]], according to the historian, had composed.
 
-Then he wants the witnesses to see. He sets down not far away ==a cup or a basin full of water==, and commands the thing, as it comes out, to knock it over. *Yōséf bén Mattithyāhū* writes that this took place.
+Then he wants the witnesses to see. He sets down not far away ==a cup or a basin full of water==, and commands the thing, as it comes out, to knock it over. *Yōséf bén MattithYāhū* writes that this took place.
 
 ## What the historian wants to show
 
@@ -44,4 +44,6 @@ The one whose name he invokes: [[Shelomoh|Shəlomoh]].
 
 — · אֶלְעָזָר
 
-His name comes to us only from the Greek of *Yōséf bén Mattithyāhū*, Ἐλεάζαρος. Dictionaries number the Hebrew name 499.
+His name comes to us only from the Greek of *Yōséf bén MattithYāhū*, Ἐλεάζαρος. Dictionaries number the Hebrew name 499.
+
+Nature : personne

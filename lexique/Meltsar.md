@@ -13,7 +13,7 @@
 
 ## Il accepte l'essai
 
-Le chef des serviteurs du palais l'a chargé de veiller sur quatre garçons de [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|Dāniyyéʾl]] lui demande de les nourrir de légumes et d'eau pendant dix jours, puis de juger sur leur mine (*Daniel* 1:11-13).
+Le chef des serviteurs du palais l'a chargé de veiller sur quatre garçons de [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|DāniyyÉʾl]] lui demande de les nourrir de légumes et d'eau pendant dix jours, puis de juger sur leur mine (*Daniel* 1:11-13).
 
 Le chef, lui, avait eu peur de perdre la tête. Le gardien dit oui. L'essai réussit, et il continue : il enlève la viande et le vin du roi, et leur donne des légumes (*Daniel* 1:16).
 
@@ -26,3 +26,5 @@ Le chef, lui, avait eu peur de perdre la tête. Le gardien dit oui. L'essai réu
 ## Source
 
 4453 · מֶּלְצַר
+
+Nature : personne

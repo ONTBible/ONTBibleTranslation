@@ -17,7 +17,7 @@
 
 ## The last stop
 
-[[Yerushalayim|Yəřūshālayim]] has been destroyed. [[Bavel|Bāvèl]] has appointed a governor, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], and [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] has just murdered him. Those who are left are afraid of being punished. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] leads them away: soldiers, women, children.
+[[Yerushalayim|Yəřūshālayim]] has been destroyed. [[Bavel|Bāvèl]] has appointed a governor, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], and [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] has just murdered him. Those who are left are afraid of being punished. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] leads them away: soldiers, women, children.
 
 “*They went and stopped at Géřūth Kimhām, which is beside [[Beit-Leḥem|Béth Lèḥèm]], to go to [[Mitsrayim|Mitsřayim]]*” (*Jeremiah* 41:17). It may be an inn on the road.
 
@@ -36,3 +36,5 @@ The one whose name it bears: [[Kimham|Kimhām]]. The neighboring town: [[Beit-Le
 ## Source
 
 1628 · גֵּרוּת כִּמְהָם
+
+Nature : lieu

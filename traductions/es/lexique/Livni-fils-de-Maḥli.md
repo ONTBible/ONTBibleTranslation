@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · לִבְנִי
 
 Varias personas llevan este nombre; el número 3845 es el de todas ellas.
+
+Nature : personne

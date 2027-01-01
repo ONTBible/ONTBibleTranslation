@@ -10,7 +10,7 @@
 
 Wool falls under the blade, and so does hair: (*keirō* / κείρω) means to shear, to cut short. Among the Greeks, people cut their hair as a sign of mourning.
 
-A man in his chariot is reading a passage of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*like a lamb, silent before the one who* keirantos *it, so he does not open his mouth*” (*Acts of the Apostles* 8:32). The Hebrew there has *gāzaz*, “to shear”, and the animal is a ewe (*Isaiah* 53:7).
+A man in his chariot is reading a passage of [[Yeshaʿyahu|YəshaʿYāhū]]: “*like a lamb, silent before the one who* keirantos *it, so he does not open his mouth*” (*Acts of the Apostles* 8:32). The Hebrew there has *gāzaz*, “to shear”, and the animal is a ewe (*Isaiah* 53:7).
 
 At [[Kenkhreai]], someone had his hair cut, “*for he had a vow*” (*Acts of the Apostles* 18:18). [[Shaʾul-de-Tarsos|Shāʾūl]] is the subject of the sentence, but [[Akulas]] is named just before. It can be read either way.
 

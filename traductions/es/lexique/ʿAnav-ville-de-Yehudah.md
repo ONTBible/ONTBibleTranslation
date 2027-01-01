@@ -33,3 +33,5 @@ Sus antiguos habitantes: los [[ʿAnaqim|ʿĂnāqīm]]. Las ciudades vecinas: [[�
 ## Source
 
 6024 · עֲנָב
+
+Nature : lieu

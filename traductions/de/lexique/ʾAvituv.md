@@ -30,3 +30,5 @@ Die Brüder: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[M
 ## Source
 
 36 · אֲבִיטוּב
+
+Nature : personne

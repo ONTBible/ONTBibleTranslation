@@ -1,4 +1,4 @@
-# Malkiyyāh, hijo de Ḥāřim
+# MalkiYYāh, hijo de Ḥāřim
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## Un segundo tramo
 
-Con [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], Malkiyyāh repara «*un segundo tramo*» de la muralla, y la Torre de los Hornos (*Nehemías* 3:11).
+Con [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], MalkiYYāh repara «*un segundo tramo*» de la muralla, y la Torre de los Hornos (*Nehemías* 3:11).
 
-Unos años antes, un [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] de la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] estaba en la lista de los hombres casados con extranjeras, en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:31). Es quizá él, porque el nombre y la familia son los mismos. Otros dos Malkiyyāh trabajan en esta obra (*Nehemías* 3:14 y 3:31).
+Unos años antes, un [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh]] de la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] estaba en la lista de los hombres casados con extranjeras, en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:31). Es quizá él, porque el nombre y la familia son los mismos. Otros dos MalkiYYāh trabajan en esta obra (*Nehemías* 3:14 y 3:31).
 
 ## Ver también
 
@@ -25,18 +25,18 @@ Su casa: [[Ḥarim-pere-de-Malkiyyah|Ḥāřim]], su padre.
 
 Otras doce personas lo llevan.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, antepasado de ʾĀsāf]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, antepasado de ʿĂdāyāh]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, de pie a la izquierda de ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, hijo de Řékhāv]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén del quinto turno]]
-- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh, kohén que sella el compromiso]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, el orfebre]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, marido de una extranjera, entre los de Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, primero de ese nombre entre los de Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, presente en la fiesta de la muralla]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh, padre del Pashḥūř enviado por Tsidqiyyāhū]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, segundo de ese nombre entre los de Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, antepasado de ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh, antepasado de ʿĂdāYāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, de pie a la izquierda de ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh, hijo de Řékhāv]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh, kohén del quinto turno]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh, kohén que sella el compromiso]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, el orfebre]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, marido de una extranjera, entre los de Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, primero de ese nombre entre los de Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, presente en la fiesta de la muralla]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh, padre del Pashḥūř enviado por TsidqiYYāhū]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, segundo de ese nombre entre los de Pařʿosh]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras doce personas lo llevan.
 — · מַלְכִּיָּה
 
 Varias personas llevan este nombre; el número 4441 es el de todas ellas.
+
+Nature : personne

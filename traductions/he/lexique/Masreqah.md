@@ -31,3 +31,5 @@
 ## Source
 
 4957 · מַשְׂרֵקָה
+
+Nature : lieu

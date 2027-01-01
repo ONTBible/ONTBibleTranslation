@@ -1,4 +1,4 @@
-# Zattūʾ, jefe del pueblo bajo Nəḥèmyāh
+# Zattūʾ, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · זַתּוּא
 
 Varias personas llevan este nombre; el número 2240 es el de todas ellas.
+
+Nature : personne

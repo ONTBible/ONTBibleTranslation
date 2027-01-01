@@ -41,7 +41,7 @@ He has harsh words for some Yəhūdīm who made the disciples suffer (*1 Thessal
 
 ## See also
 
-The land: [[Yehudah|Yəhūdāh]]. The other names of the same people: [[Yisraʾel|Yisřāʾél]] and [[Hebraioi|ʿIvřīm]]. Those they are set across from: [[Hellenes|Hellēnes]].
+The land: [[Yehudah|Yəhūdāh]]. The other names of the same people: [[Yisraʾel|YisřāʾÉl]] and [[Hebraioi|ʿIvřīm]]. Those they are set across from: [[Hellenes|Hellēnes]].
 
 ## How we know this
 
@@ -55,3 +55,5 @@ The land: [[Yehudah|Yəhūdāh]]. The other names of the same people: [[Yisraʾe
 3064 · יְהוּדִים
 
 G2453 · Ἰουδαῖος
+
+Nature : peuple

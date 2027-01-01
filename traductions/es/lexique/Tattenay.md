@@ -34,3 +34,5 @@ El rollo se descubre en [[ʾAḥmetaʾ|ʾAḥməthāʾ]], en el país de [[Madai
 ## Source
 
 8674 · תַּתְּנַי
+
+Nature : personne

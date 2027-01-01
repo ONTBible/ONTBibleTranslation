@@ -17,7 +17,7 @@
 
 Könige von [[Yehudah|Yəhūdāh]] hatten der Sonne Pferde und Wagen geweiht, wie einem Gott. Die Pferde standen direkt am Eingang des Tempels von **YHWH**, nahe beim Raum von Nəthan-Mèlèkh. Er selbst ist ein *sāřīs*, ein Mann im Dienst des Palastes.
 
-Der **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lässt die Pferde wegbringen. „*Die Wagen der Sonne verbrannte er im Feuer*“ (*2. Könige* 23:11). Kümmerte sich Nəthan-Mèlèkh um diese Pferde? Der Vers sagt es nicht. Sein Name dient nur dazu, den Ort zu bestimmen.
+Der **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] lässt die Pferde wegbringen. „*Die Wagen der Sonne verbrannte er im Feuer*“ (*2. Könige* 23:11). Kümmerte sich Nəthan-Mèlèkh um diese Pferde? Der Vers sagt es nicht. Sein Name dient nur dazu, den Ort zu bestimmen.
 
 ## Woher wir das wissen
 
@@ -28,3 +28,5 @@ Der **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lässt die Pferde wegbringen. �
 ## Source
 
 5419 · נְתַן־מֶלֶךְ
+
+Nature : personne

@@ -12,16 +12,16 @@
 
 ## 一个大家族里的两个人
 
-[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（以姆梅尔）家是 **kohănīm**（科哈˘尼¯姆）的家族。第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来时，这一家有 1052 人（*以斯拉记* 2:37）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）查问娶外族女人的事，在这一家只查出两个名字：Ḥănānī（海˘纳¯尼¯）和 [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]]（泽瓦德雅¯°；*以斯拉记* 10:20）。
+[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（以姆梅尔）家是 **kohănīm**（科哈˘尼¯姆）的家族。第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）回来时，这一家有 1052 人（*以斯拉记* 2:37）。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）查问娶外族女人的事，在这一家只查出两个名字：Ḥănānī（海˘纳¯尼¯）和 [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh]]（泽瓦德雅¯°；*以斯拉记* 10:20）。
 
-过了几年，另一个 [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（海˘纳¯尼¯），[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的兄弟，给他带来了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的坏消息。
+过了几年，另一个 [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（海˘纳¯尼¯），[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的兄弟，给他带来了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的坏消息。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
 - [[Ḥanani-fils-de-Heman|Ḥănānī（海˘纳¯尼¯），Hémān（亥玛¯恩）的儿子]]
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī（海˘纳¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）的兄弟]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī（海˘纳¯尼¯），NəḥèmYāh（讷鹤姆雅¯°）的兄弟]]
 - [[Ḥanani|Ḥănānī（海˘纳¯尼¯），看见异象的人]]
 - [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī（海˘纳¯尼¯），城墙庆典上的乐手]]
 
@@ -37,3 +37,5 @@
 — · חֲנָנִי
 
 叫这个名字的不止一个人；编号 2607 是他们共用的。
+
+Nature : personne

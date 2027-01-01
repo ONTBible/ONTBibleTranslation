@@ -17,11 +17,11 @@
 
 ## Un relato, y unas genealogías
 
-El texto nombra a Ḥūř en dos clases de textos. ==Un relato==, donde sube a la colina con [[Moshèh]] y [[ʾAhăřon]]. ==Unas genealogías==, donde es el abuelo de [[Betsalʾel|Bətsalʾél]], de la tribu de [[Yehudah|Yəhūdāh]]. ==El texto no dice si se trata de un solo hombre.== Por eso los dos retratos se dan uno después del otro.
+El texto nombra a Ḥūř en dos clases de textos. ==Un relato==, donde sube a la colina con [[Moshèh]] y [[ʾAhăřon]]. ==Unas genealogías==, donde es el abuelo de [[Betsalʾel|BətsalʾÉl]], de la tribu de [[Yehudah|Yəhūdāh]]. ==El texto no dice si se trata de un solo hombre.== Por eso los dos retratos se dan uno después del otro.
 
 ### El que sostiene las manos
 
-En el desierto, [[ʿĂmāléq]] ataca. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] baja a combatir a la llanura. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y Ḥūř suben a la cima de la colina (*Éxodo* 17:10). Mientras [[Mosheh|Moshèh]] mantiene las manos en alto, [[Yisraʾel|Yisřāʾél]] vence; cuando las baja, vence [[ʿAmaleq|ʿĂmāléq]]. Y sus manos se vuelven ==pesadas== — *kəvédīm*, de la raíz de la **kāvōd**.
+En el desierto, [[ʿĂmāléq]] ataca. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] baja a combatir a la llanura. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y Ḥūř suben a la cima de la colina (*Éxodo* 17:10). Mientras [[Mosheh|Moshèh]] mantiene las manos en alto, [[Yisraʾel|YisřāʾÉl]] vence; cuando las baja, vence [[ʿAmaleq|ʿĂmāléq]]. Y sus manos se vuelven ==pesadas== — *kəvédīm*, de la raíz de la **kāvōd**.
 
 Toman una piedra, la ponen debajo de él, y él se sienta. «*Y [[ʾAharon|ʾAhăřon]] y Ḥūř sostenían sus manos, uno de un lado, otro del otro; y sus manos fueron* **ʾĕmūnāh** *hasta la puesta del sol*» (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Éxodo* 17:12.
 
@@ -35,13 +35,13 @@ Cuando [[Mosheh|Moshèh]] sube a la montaña con [[Yehoshuaʿ-fils-de-Nun|Yəhō
 
 ### El abuelo del constructor
 
-Cuando **YHWH** designa al constructor del *Mishkān*, lo llama por su **shém**, y se remonta hasta su abuelo: «*mira, he llamado por el* **shém** *a [[Betsalʾel|Bətsalʾél]], hijo de [[ʾUri-fils-de-Ḥur|ʾŪřī]], hijo de Ḥūř, de la tribu de [[Yehudah|Yəhūdāh]]*» (*Éxodo* 31:2). La fórmula vuelve dos veces más (35:30; 38:22), y *2 Crónicas* 1:5 la retoma para el altar de bronce. Su hijo es [[ʾUri-fils-de-Ḥur|ʾŪřī]].
+Cuando **YHWH** designa al constructor del *Mishkān*, lo llama por su **shém**, y se remonta hasta su abuelo: «*mira, he llamado por el* **shém** *a [[Betsalʾel|BətsalʾÉl]], hijo de [[ʾUri-fils-de-Ḥur|ʾŪřī]], hijo de Ḥūř, de la tribu de [[Yehudah|Yəhūdāh]]*» (*Éxodo* 31:2). La fórmula vuelve dos veces más (35:30; 38:22), y *2 Crónicas* 1:5 la retoma para el altar de bronce. Su hijo es [[ʾUri-fils-de-Ḥur|ʾŪřī]].
 
 Las *Crónicas* le dan una ascendencia. *1 Crónicas* 2:19-20 lo hace nacer de un [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], y de [[ʾEfratah|ʾÈfřāth]] — no se sabe si ese [[Kālév]] es también el hijo de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], uno de los doce enviados. *1 Crónicas* 4:1 lo cuenta entre los hijos de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Y los hijos de este Ḥūř, ==primogénito de [[ʾEfratah|ʾÈfřāthāh]]==, son los padres de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] y de [[Beit-Leḥem|Béth Lèḥèm]] (*1 Crónicas* 2:50-51; 4:4).
 
 ### La pregunta que queda abierta
 
-¿Es el mismo hombre que el de la colina? ==El texto no lo dice.== Al Ḥūř de *Éxodo* 17 y 24 no le da ni padre ni tribu, y al abuelo de [[Betsalʾel|Bətsalʾél]] no le hace hacer ningún gesto.
+¿Es el mismo hombre que el de la colina? ==El texto no lo dice.== Al Ḥūř de *Éxodo* 17 y 24 no le da ni padre ni tribu, y al abuelo de [[Betsalʾel|BətsalʾÉl]] no le hace hacer ningún gesto.
 
 Flavio Josefo, a finales del siglo I, hace de Ḥūř el marido de [[Miryam-sœur-de-Mosheh|Miřyām]]. El Midrash y Rashi hacen de él el hijo de ella: dicen que [[ʾEfratah|ʾÈfřāth]], la mujer de [[Kalev-fils-de-Ḥetsron|Kālév]], es otro nombre de [[Miryam-sœur-de-Mosheh|Miřyām]]. ==Son tradiciones, y el texto no trae ninguna de ellas.==
 
@@ -49,9 +49,9 @@ Flavio Josefo, a finales del siglo I, hace de Ḥūř el marido de [[Miryam-sœu
 
 Los de la colina: [[Moshèh]], [[ʾAhăřon]], y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] en la llanura. El adversario: [[ʿĂmāléq]].
 
-Su linaje, según *Éxodo* 31:2 — [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|Bətsalʾél]]. Según las *Crónicas*: [[Kālév]].
+Su linaje, según *Éxodo* 31:2 — [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|BətsalʾÉl]]. Según las *Crónicas*: [[Kālév]].
 
-El mismo **shém**: [[Ḥur-melekh-de-Midyan|Ḥūř]], uno de los cinco **məlākhīm** de [[Midyan|Midyān]]. Otro [[Ḥur-pere-de-Refayah|Ḥūř]] más es el padre de [[Refayah-fils-de-Ḥur|Řəfāyāh]], jefe de medio distrito de [[Yerushalayim|Yəřūshālayim]] a la vuelta del exilio (*Nehemías* 3:9).
+El mismo **shém**: [[Ḥur-melekh-de-Midyan|Ḥūř]], uno de los cinco **məlākhīm** de [[Midyan|Midyān]]. Otro [[Ḥur-pere-de-Refayah|Ḥūř]] más es el padre de [[Refayah-fils-de-Ḥur|ŘəfāYāh]], jefe de medio distrito de [[Yerushalayim|Yəřūshālayim]] a la vuelta del exilio (*Nehemías* 3:9).
 
 **ʾĕmūnāh**, por las manos que se mantienen firmes. **kāvōd**, por su peso.
 
@@ -61,7 +61,7 @@ Otras tres personas lo llevan.
 
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh de Midyān]]
 - [[Ḥur-pere-de-l-intendant|Ḥūř, padre del intendente]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, padre de Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, padre de ŘəfāYāh]]
 
 ## Cómo lo sabemos
 
@@ -78,3 +78,5 @@ Otras tres personas lo llevan.
 Varias personas llevan este nombre; el número 2354 es el de todas ellas.
 
 El texto hebreo lleva también, con otro número, una palabra escrita igual, *ḥūř*, la tela blanca de *Ester* 1:6 (número 2353), y el nombre de Ben-Ḥur, un administrador de Shəlomoh (número 1133).
+
+Nature : personne

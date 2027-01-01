@@ -14,13 +14,13 @@
 
 Būz（ブーㇲ゙）は、[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）と[[Milkah|Milkāh]]（ミㇽ゚カー）の二番目の息子です。この節は、兄を通して彼を紹介します。「*その長子[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）と、その弟Būz*（ブーㇲ゙）」（*創世記* 22:21）。
 
-この名は*ヨブ記*にまた現れます。[[ʾIyyov|ʾIyyōv]]（イッヨーヴ）に腹を立てる若者は、[[Barakhʾel|Bařakhʾél]]（バラッㇵエーㇽ゚）の息子[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]（エ˘リ゚ーフーʾ）で、「*Būzī*（ブーズィー）」、つまりBūz（ブーㇲ゙）の人と呼ばれます（*ヨブ記* 32:2）。彼はこのBūz（ブーㇲ゙）の子孫なのでしょうか。本文ははっきり言っていません。
+この名は*ヨブ記*にまた現れます。[[ʾIyyov|ʾIyyōv]]（イッヨーヴ）に腹を立てる若者は、[[Barakhʾel|BařakhʾÉl]]（バラッㇵエーㇽ゚）の息子[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]]（エ˘リ゚ーフーʾ）で、「*Būzī*（ブーズィー）」、つまりBūz（ブーㇲ゙）の人と呼ばれます（*ヨブ記* 32:2）。彼はこのBūz（ブーㇲ゙）の子孫なのでしょうか。本文ははっきり言っていません。
 
 ## あわせて読む
 
 両親：父[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホーㇽ）、母[[Milkah|Milkāh]]（ミㇽ゚カー）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|Bəthūʾél]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（ʿウーツ）、[[Qemuʾel-fils-de-Naḥor|QəmūʾÉl]]（ʿケ˘ムーエーㇽ゚）、[[Kesed|Kèsèd]]（ケセㇳ゙）、[[Ḥazo|Ḥăzō]]（ʿハ˘ゾー）、[[Pildash|Pildāsh]]（ピㇽ゚ダーㇱ）、[[Yidlaf|Yidlāf]]（イィㇳ゙ラ゚ーㇷ）、[[Betuʾel|BəthūʾÉl]]（ベ˘ス゚ーエーㇽ゚）、[[Tevaḥ|Tèvaḥ]]（テヴァʿㇵ）、[[Gaḥam]]（ガʿハㇺ）、[[Taḥash-fils-de-Naḥor|Taḥash]]（タʿハㇱ）、[[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（マʿア˘ッハー）。
 
 ## 同じ名の人
 
@@ -40,3 +40,5 @@ Būz（ブーㇲ゙）は、[[Naḥor-fils-de-Teraḥ|Nāḥōř]]（ナーʿホ
 — · בּוּז
 
 この名を持つ人は何人もいます。938番は、その全員に共通の番号です。
+
+Nature : personne

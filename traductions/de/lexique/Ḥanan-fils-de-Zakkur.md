@@ -13,9 +13,9 @@
 
 ## Ein Mann, auf den man sich verlässt
 
-Die [[Lewi|Ləwiyyim]] bekamen ihren Anteil nicht mehr. Um zu essen zu haben, hatten sie das Heiligtum verlassen und wieder auf den Feldern gearbeitet (*Nehemia* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] holt sie zurück, und das Volk bringt wieder das Korn, den neuen Wein und das Öl.
+Die [[Lewi|Ləwiyyim]] bekamen ihren Anteil nicht mehr. Um zu essen zu haben, hatten sie das Heiligtum verlassen und wieder auf den Feldern gearbeitet (*Nehemia* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] holt sie zurück, und das Volk bringt wieder das Korn, den neuen Wein und das Öl.
 
-Nun braucht es zuverlässige Männer zum Verteilen. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] wählt drei aus, einen **kohén**, einen Schreiber und einen Mann aus [[Lewi|Léwī]]. Er gibt ihnen Ḥānān zur Hilfe, „*denn sie galten als zuverlässig*“ (*Nehemia* 13:13).
+Nun braucht es zuverlässige Männer zum Verteilen. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] wählt drei aus, einen **kohén**, einen Schreiber und einen Mann aus [[Lewi|Léwī]]. Er gibt ihnen Ḥānān zur Hilfe, „*denn sie galten als zuverlässig*“ (*Nehemia* 13:13).
 
 ## Siehe auch
 
@@ -27,11 +27,11 @@ Neun weitere Personen tragen ihn.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, Vorfahr von Dienern des Tempels]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, Schwiegervater von Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, Oberhaupt, nach Pəlatyāh genannt]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, Oberhaupt, nach PəlatYāh genannt]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, Kind von Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, Sohn von ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, Sohn von Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, Sohn von Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, Sohn von YigdalYāhū]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, der die tōřāh erklärt]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, der vor ʿĀnān unterschreibt]]
 
@@ -46,3 +46,5 @@ Neun weitere Personen tragen ihn.
 — · חָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2605 gehört ihnen allen.
+
+Nature : personne

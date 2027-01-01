@@ -16,17 +16,17 @@ C'est le serviteur qui a une idée : « *Il y a un homme d'**ʾĔlohīm** dans 
 
 Le serviteur a encore une réponse : « *Il se trouve dans ma main un quart de shèqèl d'argent. Je le donnerai à l'homme d'**ʾĔlohīm**, et il nous dira notre chemin* » (*1 Samuel* 9:8). Le shèqèl est un poids. Un quart, c'est à peu près trois grammes. Il propose de le donner lui-même, pour les ânesses de son maître.
 
-« *Ta parole est **tōv**, viens, allons-y* », dit [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 9:10). Tōv : elle convient, elle est juste ce qu'il faut. ==Sans ce serviteur, [[Shaʾul-fils-de-Qish|Shāʾūl]] rentrait chez lui.== Or l'homme de la ville est [[Shemuʾel|Shəmūʾél]], et **YHWH** lui a annoncé la veille qu'il lui enverrait celui qu'il doit oindre comme chef de [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 9:15-16).
+« *Ta parole est **tōv**, viens, allons-y* », dit [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 9:10). Tōv : elle convient, elle est juste ce qu'il faut. ==Sans ce serviteur, [[Shaʾul-fils-de-Qish|Shāʾūl]] rentrait chez lui.== Or l'homme de la ville est [[Shemuʾel|ShəmūʾÉl]], et **YHWH** lui a annoncé la veille qu'il lui enverrait celui qu'il doit oindre comme chef de [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 9:15-16).
 
 ## À la place d'honneur
 
-[[Shemuʾel|Shəmūʾél]] leur apprend que les ânesses sont retrouvées. Puis il les fait entrer tous les deux dans la salle du repas. Il y a là une trentaine d'invités. Il donne à [[Shaʾul-fils-de-Qish|Shāʾūl]] et à son serviteur la place en tête (*1 Samuel* 9:22). Ce jour-là, le serviteur est assis au-dessus des gens de la ville.
+[[Shemuʾel|ShəmūʾÉl]] leur apprend que les ânesses sont retrouvées. Puis il les fait entrer tous les deux dans la salle du repas. Il y a là une trentaine d'invités. Il donne à [[Shaʾul-fils-de-Qish|Shāʾūl]] et à son serviteur la place en tête (*1 Samuel* 9:22). Ce jour-là, le serviteur est assis au-dessus des gens de la ville.
 
 ## Envoyé devant
 
-Le lendemain à l'aube, ils descendent vers la sortie de la ville. [[Shemuʾel|Shəmūʾél]] demande à [[Shaʾul-fils-de-Qish|Shāʾūl]] : « *Dis au serviteur de passer devant nous* » (*1 Samuel* 9:27). Il passe devant. Derrière lui, [[Shemuʾel|Shəmūʾél]] verse l'huile sur la tête de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Le serviteur ne voit donc pas ce qu'il a rendu possible.
+Le lendemain à l'aube, ils descendent vers la sortie de la ville. [[Shemuʾel|ShəmūʾÉl]] demande à [[Shaʾul-fils-de-Qish|Shāʾūl]] : « *Dis au serviteur de passer devant nous* » (*1 Samuel* 9:27). Il passe devant. Derrière lui, [[Shemuʾel|ShəmūʾÉl]] verse l'huile sur la tête de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Le serviteur ne voit donc pas ce qu'il a rendu possible.
 
-Au retour, un oncle les interroge tous les deux. C'est [[Shaʾul-fils-de-Qish|Shāʾūl]] qui répond. Il parle des ânesses, et se tait sur la royauté (*1 Samuel* 10:14-16). Le texte ne dit pas si le serviteur a appris un jour le reste. Il ne reparaît pas.
+Au retour, [[L-oncle-de-Shaʾul|un oncle]] les interroge tous les deux. C'est [[Shaʾul-fils-de-Qish|Shāʾūl]] qui répond. Il parle des ânesses, et se tait sur la royauté (*1 Samuel* 10:14-16). Le texte ne dit pas si le serviteur a appris un jour le reste. Il ne reparaît pas.
 
 ## D'où nous le savons
 
@@ -35,3 +35,5 @@ Au retour, un oncle les interroge tous les deux. C'est [[Shaʾul-fils-de-Qish|Sh
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

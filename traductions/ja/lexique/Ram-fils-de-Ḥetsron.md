@@ -19,7 +19,7 @@
 
 ## 二人の兄弟の間に
 
-*歴代誌上* 2:9は、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）に三人の息子を挙げます。[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、Řām（ラーㇺ）、[[Kalev-fils-de-Ḥetsron|Kəlūvāy]]（ケ˘ル゚ーヴァーィ）です。つまりŘām（ラーㇺ）は長子ではありません。それでも、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家が通るのは彼で、書は彼の子孫から始めます。長子の[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）にも、[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）と名づけた息子がいます（*歴代誌上* 2:25）。おじと甥が同じ名を持っているのです。
+*歴代誌上* 2:9は、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）に三人の息子を挙げます。[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）、Řām（ラーㇺ）、[[Kalev-fils-de-Ḥetsron|Kəlūvāy]]（ケ˘ル゚ーヴァーィ）です。つまりŘām（ラーㇺ）は長子ではありません。それでも、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家が通るのは彼で、書は彼の子孫から始めます。長子の[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）にも、[[Ram-fils-de-Yeraḥmeʾel|Řām]]（ラーㇺ）と名づけた息子がいます（*歴代誌上* 2:25）。おじと甥が同じ名を持っているのです。
 
 ## Yéshūaʿ（イェーシューァʿ）まで
 
@@ -39,7 +39,7 @@
 
 家：父[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）。
 
-兄弟：[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（セ˘グーヴ）、[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
+兄弟：[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、[[Seguv-fils-de-Ḥetsron|Səgūv]]（セ˘グーヴ）、[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
 
 息子：[[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]（ʿアㇺミーナーダーヴ）。
 
@@ -48,7 +48,7 @@
 ほかに2人がこの名を持っています。
 
 - [[Ram-de-la-famille-d-ʾElihuʾ|Řām（ラーㇺ）、ʾĔlīhūʾ（エ˘リ゚ーフーʾ）の一族の人]]
-- [[Ram-fils-de-Yeraḥmeʾel|Řām（ラーㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām（ラーㇺ）、YəřaḥməʾÉl（イェ˘ラʿㇵメ˘エーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -64,3 +64,5 @@
 G689 · Ἀράμ
 
 この名を持つ人は何人もいます。7410番は、その全員に共通の番号です。
+
+Nature : personne

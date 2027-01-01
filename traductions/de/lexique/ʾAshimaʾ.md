@@ -33,3 +33,5 @@ Die Leute, die zu ihm gehören: die aus [[Ḥamat|Ḥămāth]]. Die anderen Göt
 ## Source
 
 807 · אֲשִׁימָא
+
+Nature : dieu

@@ -54,3 +54,5 @@
 ## Source
 
 5281 · נָעֳמִי
+
+Nature : personne

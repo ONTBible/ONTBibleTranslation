@@ -39,3 +39,5 @@ One other person bears it.
 — · אַחְלָי
 
 Several people bear this name; the number 304 belongs to all of them.
+
+Nature : personne

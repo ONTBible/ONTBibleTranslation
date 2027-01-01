@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*ʾĀsāf* / אָסָף) — de *ʾāsāf*, ==reunir, recoger==: el nombre dice ==él ha reunido==, o ==el que reúne==. Es también el del cantor de [[Dawid|Dāwid]], [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]].
+(*ʾĀsāf* / אָסָף) — de *ʾāsāf*, ==reunir, recoger==: el nombre dice ==él ha reunido==, o ==el que reúne==. Es también el del cantor de [[Dawid|Dāwid]], [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de BèřèkhYāhū]].
 
 ## La madera de las puertas
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] es copero del rey de [[Pāřas]], en [[Shushan|Shūshan]]. El rey le pregunta qué quiere, y él pide cartas: para los gobernadores de más allá del río, que lo dejen pasar hasta [[Yehudah|Yəhūdāh]]; ==y una carta para ʾĀsāf, el guardián del *pařdés* del rey==, «*para que me dé madera, para hacer la armazón de las puertas de la ciudadela de la casa, para el muro de la ciudad, y para la casa donde entraré*». «*Y el rey me las dio, según la mano* **tōv** *de mi* **ʾĔlohīm** *sobre mí*» (*Nehemías* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] es copero del rey de [[Pāřas]], en [[Shushan|Shūshan]]. El rey le pregunta qué quiere, y él pide cartas: para los gobernadores de más allá del río, que lo dejen pasar hasta [[Yehudah|Yəhūdāh]]; ==y una carta para ʾĀsāf, el guardián del *pařdés* del rey==, «*para que me dé madera, para hacer la armazón de las puertas de la ciudadela de la casa, para el muro de la ciudad, y para la casa donde entraré*». «*Y el rey me las dio, según la mano* **tōv** *de mi* **ʾĔlohīm** *sobre mí*» (*Nehemías* 2:7-8).
 
 Eso es todo. ʾĀsāf no aparece en otro lugar. El capítulo siguiente coloca las armazones de las puertas, una a una (*Nehemías* 3:3, 6); no dice de dónde viene la madera.
 
@@ -29,16 +29,16 @@ El texto no dice de dónde viene. Guarda los árboles de un rey de [[Paras|Pāř
 
 ## Ver también
 
-El mismo **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]], el cantor; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, padre de Yōʾāḥ]], en tiempos de [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+El mismo **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de BèřèkhYāhū]], el cantor; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, padre de Yōʾāḥ]], en tiempos de [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
-El que le escribe: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. El rey al que sirve: [[Pāřas]].
+El que le escribe: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. El rey al que sirve: [[Pāřas]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, antepasado de Mattanyāh]]
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]]
+- [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf, antepasado de MattanYāh]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de BèřèkhYāhū]]
 - [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, padre de Yōʾāḥ]]
 
 ## Cómo lo sabemos
@@ -52,4 +52,6 @@ Otras tres personas lo llevan.
 
 — · אָסָף
 
-El nombre es el mismo que el del cantor, ʾĀsāf hijo de Bèřèkhyāhū; el hombre es otro.
+El nombre es el mismo que el del cantor, ʾĀsāf hijo de BèřèkhYāhū; el hombre es otro.
+
+Nature : personne

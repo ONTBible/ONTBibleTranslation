@@ -17,7 +17,7 @@
 
 ## La casa de Yiftāḥ
 
-Mucho más tarde, los de [[ʿAmmon|ʿAmmōn]] invaden [[Gilʿad|Gilʿād]]. [[Yisraʾel|Yisřāʾél]] acampa en Mitspāh y busca un jefe (*Jueces* 10:17). Van a buscar a [[Yiftaḥ|Yiftāḥ]], a quien sus hermanos habían echado. En Mitspāh repite todas sus palabras delante de **YHWH** (*Jueces* 11:11).
+Mucho más tarde, los de [[ʿAmmon|ʿAmmōn]] invaden [[Gilʿad|Gilʿād]]. [[Yisraʾel|YisřāʾÉl]] acampa en Mitspāh y busca un jefe (*Jueces* 10:17). Van a buscar a [[Yiftaḥ|Yiftāḥ]], a quien sus hermanos habían echado. En Mitspāh repite todas sus palabras delante de **YHWH** (*Jueces* 11:11).
 
 Allí está su casa. Antes de la guerra, prometió ofrecer lo que saliera por su puerta a su regreso. Gana, vuelve, y [[La-fille-de-Yiftaḥ|su hija]] sale bailando, con panderos. No tiene más hijos que ella (*Jueces* 11:34).
 
@@ -42,3 +42,5 @@ Los que se separan allí: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lavan|Lā
 — · מִצְפָּה
 
 El número 4709 sirve también para la Mitspāh de Binyāmin.
+
+Nature : lieu

@@ -11,7 +11,7 @@
 
 Among the Greeks, you wash the tables with a (*spongos* / σπόγγος), you use it in the bath, you rub your shoes with it. It is the sponge, an everyday object. Our word “sponge” is of the same family.
 
-In the stories, it is used only once, at the execution of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Some people think he is calling [[ʾEliyyahu|ʾÉliyyāhū]]. One of them runs and, “*taking a* spongon, *filled it with vinegar, put it around a reed, and was giving him a drink*” (*Matthew* 27:48). *Mark* tells of the same dash (*Mark* 15:36).
+In the stories, it is used only once, at the execution of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Some people think he is calling [[ʾEliyyahu|ʾÉliYYāhū]]. One of them runs and, “*taking a* spongon, *filled it with vinegar, put it around a reed, and was giving him a drink*” (*Matthew* 27:48). *Mark* tells of the same dash (*Mark* 15:36).
 
 *John* tells it differently. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just said: “*I am thirsty*” (*John* 19:28). A jar full of vinegar is standing there. This time the sponge is put on hyssop, and they “*brought it to his mouth*” (*John* 19:29).
 

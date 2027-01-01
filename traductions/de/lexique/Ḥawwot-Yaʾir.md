@@ -19,7 +19,7 @@
 
 [[Yaʾir-fils-de-Seguv|Yāʾīř]], aus dem Stamm [[Menashsheh|Mənashshèh]], „*ging hin und nahm ihre Dörfer ein, und er nannte sie Ḥawwoth Yāʾīř*“ (*Numeri* 32:41). ==Sie tragen seinen Namen „*bis auf diesen Tag*“== (*Deuteronomium* 3:14).
 
-Später ist ein anderer [[Yaʾir-de-Gilʿad|Yāʾīř]] Richter in [[Yisraʾel|Yisřāʾél]]. Er hat dreißig Söhne, die auf dreißig Eseln reiten und dreißig Städte haben. Auch diese Städte nennt man Ḥawwoth Yāʾīř (*Richter* 10:4). Dieser ist [[Yaʾir-de-Gilʿad|Yāʾīř]], ein Mann aus [[Gilʿad|Gilʿād]].
+Später ist ein anderer [[Yaʾir-de-Gilʿad|Yāʾīř]] Richter in [[Yisraʾel|YisřāʾÉl]]. Er hat dreißig Söhne, die auf dreißig Eseln reiten und dreißig Städte haben. Auch diese Städte nennt man Ḥawwoth Yāʾīř (*Richter* 10:4). Dieser ist [[Yaʾir-de-Gilʿad|Yāʾīř]], ein Mann aus [[Gilʿad|Gilʿād]].
 
 ## Wie viele, und wo?
 
@@ -36,3 +36,5 @@ Unter [[Shelomoh|Shəlomoh]] unterstehen sie [[Ben-Gever|Bèn-Gèvèř]], der ei
 ## Source
 
 2334 · חַוֺּת יָאִיר
+
+Nature : lieu

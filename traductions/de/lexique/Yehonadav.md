@@ -24,7 +24,7 @@ Zusammen gehen sie in das Haus des [[Baʿal]], das voller Menschen ist. [[Yehuʾ
 
 Viel später erfährt man, was er von seinen Kindern verlangt hatte. Keinen Wein trinken. Kein Haus bauen, nicht säen, keinen Weinberg pflanzen. Immer im Zelt leben (*Jeremia* 35:6-7).
 
-Zur Zeit von [[Yehoyaqim|Yəhōyāqīm]], dem **mèlèkh** von [[Yehudah|Yəhūdāh]], lädt [[Yirmeyahu|Yiřməyāhū]] die ganze Familie ein und stellt Becher mit Wein vor sie hin. ==Sie lehnt ab, weil Yōnādāv es verboten hat.== **YHWH** stellt sie [[Yehudah|Yəhūdāh]], das nicht hört, als Beispiel hin. Er verspricht, dass es immer einen Nachkommen von Yōnādāv geben wird, der vor ihm steht (*Jeremia* 35:19).
+Zur Zeit von [[Yehoyaqim|Yəhōyāqīm]], dem **mèlèkh** von [[Yehudah|Yəhūdāh]], lädt [[Yirmeyahu|YiřməYāhū]] die ganze Familie ein und stellt Becher mit Wein vor sie hin. ==Sie lehnt ab, weil Yōnādāv es verboten hat.== **YHWH** stellt sie [[Yehudah|Yəhūdāh]], das nicht hört, als Beispiel hin. Er verspricht, dass es immer einen Nachkommen von Yōnādāv geben wird, der vor ihm steht (*Jeremia* 35:19).
 
 ## Siehe auch
 
@@ -38,3 +38,5 @@ Das Haus: [[Rekhav-pere-de-Yehonadav|Řékhāv]], der Vater.
 ## Source
 
 3082 · יְהוֹנָדָב
+
+Nature : personne

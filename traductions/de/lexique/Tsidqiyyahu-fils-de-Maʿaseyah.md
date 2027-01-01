@@ -1,4 +1,4 @@
-# Tsidqiyyāhū, Sohn von Maʿăséyāh
+# TsidqiYYāhū, Sohn von MaʿăséYāh
 
 ## Aussprache
 
@@ -12,29 +12,29 @@
 
 ## Der **Shém**
 
-(*Tsidqiyyāhū* / צִדְקִיָּהוּ) bedeutet „meine Gerechtigkeit ist **YHWH**“. Das hebräische Wort, *tsèdèq*, meint das, was recht ist, was an seinem Platz ist.
+(*TsidqiYYāhū* / צִדְקִיָּהוּ) bedeutet „meine Gerechtigkeit ist **YHWH**“. Das hebräische Wort, *tsèdèq*, meint das, was recht ist, was an seinem Platz ist.
 
 ## Was er in Bāvèl tut
 
-Die Verbannten sind fern von zu Hause und suchen Worte, die beruhigen. Tsidqiyyāhū gibt ihnen welche, zusammen mit [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]]. Er behauptet, im Namen von **YHWH** zu sprechen.
+Die Verbannten sind fern von zu Hause und suchen Worte, die beruhigen. TsidqiYYāhū gibt ihnen welche, zusammen mit [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]]. Er behauptet, im Namen von **YHWH** zu sprechen.
 
-Der Brief von [[Yirmeyahu|Yiřməyāhū]] entlarvt sie beide. **YHWH** sagt über sie: Sie haben in meinem Namen gesprochen, ohne dass ich ihnen etwas befohlen hätte, und sie haben die Frauen anderer genommen. „*Ich bin es, der es weiß, und ich bin Zeuge dafür*“ (*Jeremia* 29:23).
+Der Brief von [[Yirmeyahu|YiřməYāhū]] entlarvt sie beide. **YHWH** sagt über sie: Sie haben in meinem Namen gesprochen, ohne dass ich ihnen etwas befohlen hätte, und sie haben die Frauen anderer genommen. „*Ich bin es, der es weiß, und ich bin Zeuge dafür*“ (*Jeremia* 29:23).
 
 ## Das Feuer
 
-Der **mèlèkh** von [[Bavel|Bāvèl]] wird sie im Feuer rösten lassen. Der Brief kündigt an, dass ihr Tod unter den Verbannten sprichwörtlich wird. Wenn man jemandem Unglück wünschen will, wird man sagen: **YHWH** soll dich behandeln wie Tsidqiyyāhū und [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] (*Jeremia* 29:22).
+Der **mèlèkh** von [[Bavel|Bāvèl]] wird sie im Feuer rösten lassen. Der Brief kündigt an, dass ihr Tod unter den Verbannten sprichwörtlich wird. Wenn man jemandem Unglück wünschen will, wird man sagen: **YHWH** soll dich behandeln wie TsidqiYYāhū und [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] (*Jeremia* 29:22).
 
 ## Siehe auch
 
-Das Haus: [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh]], der Vater.
+Das Haus: [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh]], der Vater.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū, Sohn von Kənaʿănāh]]
-- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū, Sohn von Yoʾshiyyāhū]]
-- [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū, Sohn von Ḥănanyāhū]]
+- [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū, Sohn von Kənaʿănāh]]
+- [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū, Sohn von YoʾshiYYāhū]]
+- [[Tsidqiyyahu-fils-de-Ḥananyahu|TsidqiYYāhū, Sohn von ḤănanYāhū]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Drei weitere Personen tragen ihn.
 — · צִדְקִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6667 gehört ihnen allen.
+
+Nature : personne

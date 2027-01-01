@@ -21,7 +21,7 @@ Cuando estalla la guerra contra los [[Pelishtim|Pəlishtīm]], los tres hijos ma
 
 Su casa: [[Yishai|Yishay]], su padre.
 
-Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
+Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[Tseruyah|Tsəřūyāh]] y [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾ�
 ## Source
 
 7288 · רַדַּי
+
+Nature : personne

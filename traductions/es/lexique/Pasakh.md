@@ -30,3 +30,5 @@ Sus hermanos: [[Bimhal|Bimhāl]] y [[ʿAshwat|ʿAshwāth]].
 ## Source
 
 6457 · פָּסַךְ
+
+Nature : personne

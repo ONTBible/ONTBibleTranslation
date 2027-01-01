@@ -14,7 +14,7 @@ Una sentencia pronunciada, un acto justo cumplido, una ordenanza escrita: el gri
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la pone frente a las palabras del derecho. De los 76 usos comparados, 36 corresponden a (**mishpāt** / מִשְׁפָּט | *dikaiōma* / δικαίωμα), el juicio dictado. Otros treinta y dos se reparten por igual entre *ḥoq* y **ḥuqqāh**, la ordenanza.
 
-*Lucas* habla esta lengua para presentar a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y a [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], «*que caminaban en todos los mandamientos y* dikaiōmasin *del Señor, sin reproche*» (*Lucas* 1:6).
+*Lucas* habla esta lengua para presentar a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y a [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], «*que caminaban en todos los mandamientos y* dikaiōmasin *del Señor, sin reproche*» (*Lucas* 1:6).
 
 ### Un acto o un veredicto
 

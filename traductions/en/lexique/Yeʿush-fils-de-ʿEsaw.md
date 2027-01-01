@@ -21,7 +21,7 @@ Then the family goes away. [[ʿEsaw|ʿÉsāw]] and his brother [[Yaʿaqov-fils-d
 
 ## A chief, without waiting for his sons
 
-Among his half-brothers [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], the title of *ʾallūf*, clan chief, goes to the children. Among the sons of [[ʾOholivamah|ʾOhŏlīvāmāh]], they bear it themselves: “*the ʾallūf Yəʿūsh, the ʾallūf [[Yaʿlam|Yaʿlām]], the ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*” (*Genesis* 36:18).
+Among his half-brothers [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], the title of *ʾallūf*, clan chief, goes to the children. Among the sons of [[ʾOholivamah|ʾOhŏlīvāmāh]], they bear it themselves: “*the ʾallūf Yəʿūsh, the ʾallūf [[Yaʿlam|Yaʿlām]], the ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*” (*Genesis* 36:18).
 
 ## A name written in two ways
 
@@ -31,7 +31,7 @@ Twice, the Hebrew text writes this name with the letters of [[Yeʿush-fils-de-Bi
 
 Parents: [[ʿEsaw|ʿÉsāw]], the father, and [[ʾOholivamah|ʾOhŏlīvāmāh]], the mother.
 
-Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yaʿlam|Yaʿlām]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
+Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yaʿlam|Yaʿlām]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 
 ## The same name
 
@@ -53,3 +53,5 @@ Four other people bear it.
 — · יְעוּשׁ
 
 Several people bear this name; the number 3266 belongs to all of them.
+
+Nature : personne

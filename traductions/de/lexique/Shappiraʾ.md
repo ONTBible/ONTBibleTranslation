@@ -15,7 +15,7 @@
 
 ## Drei Stunden später
 
-Shappīřāʾ und [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], ihr Mann, verkaufen ein Grundstück. Er bringt den Gesandten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] einen Teil des Preises, als ob es alles wäre. Sie weiß es. [[Kefaʾ|Kéfāʾ]] wirft ihm diese Lüge vor, und er fällt tot um.
+Shappīřāʾ und [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], ihr Mann, verkaufen ein Grundstück. Er bringt den Gesandten von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] einen Teil des Preises, als ob es alles wäre. Sie weiß es. [[Kefaʾ|Kéfāʾ]] wirft ihm diese Lüge vor, und er fällt tot um.
 
 Drei Stunden danach kommt sie herein, ohne zu wissen, was geschehen ist. [[Kefaʾ|Kéfāʾ]] fragt sie, ob das Grundstück wirklich zu diesem Preis verkauft worden ist. „*Ja, zu diesem Preis*“, sagt sie (*Apostelgeschichte* 5:8). ==Auch sie fällt um.== Die jungen Leute, die gerade ihren Mann begraben haben, tragen sie hinaus und legen sie neben ihn (*Apostelgeschichte* 5:10).
 
@@ -29,7 +29,7 @@ Das Ende des Wortes ändert sich je nach Satz, wie bei einem griechischen Namen.
 
 ## Siehe auch
 
-Der **ʾīsh**: [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]].
+Der **ʾīsh**: [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]].
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ G4551 · Σάπφιρα
 Langue : araméen
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Twelve springs
 
-[[Yisraʾel|Yisřāʾél]] has just crossed the sea. The people walk three days in the desert of [[Shur|Shūř]] without finding water (*Exodus* 15:22). At [[Marah|Māřāh]] there is some, but it is bitter.
+[[Yisraʾel|YisřāʾÉl]] has just crossed the sea. The people walk three days in the desert of [[Shur|Shūř]] without finding water (*Exodus* 15:22). At [[Marah|Māřāh]] there is some, but it is bitter.
 
 The next stage is ʾÉlim. “*There were twelve springs of water there and seventy palm trees, and they camped there, near the water*” (*Exodus* 15:27). ==The text tells nothing else: no complaint, no anger.== They drink, and they stop for a while.
 
@@ -36,3 +36,5 @@ The stage before: [[Marah|Māřāh]]. The desert just crossed: [[Shur|Shūř]].
 ## Source
 
 362 · אֵילִם
+
+Nature : lieu

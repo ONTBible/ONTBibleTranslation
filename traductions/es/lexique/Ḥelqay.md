@@ -24,3 +24,5 @@ A Ḥèlqāy se lo cita con [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] en l
 ## Source
 
 2517 · חֶלְקָי
+
+Nature : personne

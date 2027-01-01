@@ -1,4 +1,4 @@
-# Yōḥānān, Sohn von Yoʾshiyyāhū
+# Yōḥānān, Sohn von YoʾshiYYāhū
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Der Erstgeborene, der nicht geherrscht hat
 
-Er ist der erste Sohn von [[Yoʾshiyyahu|Yoʾshiyyāhū]], dem **mèlèkh** von [[Yehudah|Yəhūdāh]]. Die Liste sagt es deutlich: „*der Erstgeborene, Yōḥānān*“ (*1. Chronik* 3:15).
+Er ist der erste Sohn von [[Yoʾshiyyahu|YoʾshiYYāhū]], dem **mèlèkh** von [[Yehudah|Yəhūdāh]]. Die Liste sagt es deutlich: „*der Erstgeborene, Yōḥānān*“ (*1. Chronik* 3:15).
 
 Wenn der Vater im Krieg fällt, nimmt gewöhnlich der Erstgeborene seinen Platz ein. Doch man macht einen anderen Sohn zum **mèlèkh**, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2. Könige* 23:30). Danach werden noch zwei seiner Brüder herrschen. Über Yōḥānān kein Wort mehr.
 
@@ -21,7 +21,7 @@ War er schon tot? Hat man ihn übergangen? ==Der Text gibt seinen Platz an und s
 
 ## Siehe auch
 
-Das Haus: [[Yoʾshiyyahu|Yoʾshiyyāhū]], der Vater.
+Das Haus: [[Yoʾshiyyahu|YoʾshiYYāhū]], der Vater.
 
 ## Derselbe Name
 
@@ -33,10 +33,10 @@ Zwölf weitere Personen tragen ihn.
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, Sohn von Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, Sohn von Yōyādāʿ]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, Sohn von ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, Sohn von ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, Sohn von ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, das achte der Oberhäupter von Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, Vater von Kéfāʾ]]
 
@@ -52,3 +52,5 @@ Zwölf weitere Personen tragen ihn.
 — · יוֹחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3110 gehört ihnen allen.
+
+Nature : personne

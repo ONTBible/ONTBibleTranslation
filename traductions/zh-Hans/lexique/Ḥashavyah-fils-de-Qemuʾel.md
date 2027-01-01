@@ -1,4 +1,4 @@
-# Ḥăshavyāh（海˘沙弗雅¯°），Qəmūʾél（客穆¯埃勒）的儿子
+# ḤăshavYāh（海˘沙弗雅¯°），QəmūʾÉl（客穆¯埃勒）的儿子
 
 ## 读音
 
@@ -11,26 +11,26 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥăshavyāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ḤăshavYāh* / חֲשַׁבְיָה）（海˘沙弗雅¯°）的意思是“Yāh 顾念了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## Léwī（莱威¯）的两个首领
 
-每个支派都有自己的首领。[[Lewi|Léwī]]（莱威¯）却有两个。[[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]]（客穆¯埃勒）的儿子 Ḥăshavyāh（海˘沙弗雅¯°）带领这个支派。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）另外带领 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代，就是在祭坛供职的 **kohănīm**（科哈˘尼¯姆；*历代志上* 27:17）。同一时期，还有一个 [[Lewi|Léwī]]（莱威¯）族的人，名字几乎一样，看管 [[Yarden|Yařdén]]（雅尔代恩）河西边（*历代志上* 26:30）。是不是同一个人，文本没有说。
+每个支派都有自己的首领。[[Lewi|Léwī]]（莱威¯）却有两个。[[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl]]（客穆¯埃勒）的儿子 ḤăshavYāh（海˘沙弗雅¯°）带领这个支派。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）另外带领 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的后代，就是在祭坛供职的 **kohănīm**（科哈˘尼¯姆；*历代志上* 27:17）。同一时期，还有一个 [[Lewi|Léwī]]（莱威¯）族的人，名字几乎一样，看管 [[Yarden|Yařdén]]（雅尔代恩）河西边（*历代志上* 26:30）。是不是同一个人，文本没有说。
 
 ## 另见
 
-家人：父亲 [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]]（客穆¯埃勒）。
+家人：父亲 [[Qemuʾel-de-la-tribu-de-Lewi|QəmūʾÉl]]（客穆¯埃勒）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥilqiyyāh（希勒季伊雅¯°）家族的 Ḥăshavyāh（海˘沙弗雅¯°）]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（海˘沙弗雅¯°），ʾĂmatsyāh（阿˘玛茨雅¯°）的儿子]]
-- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（海˘沙弗雅¯°），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤilqiYYāh（希勒季伊雅¯°）家族的 ḤăshavYāh（海˘沙弗雅¯°）]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（海˘沙弗雅¯°），在 Qəʿīlāh（客依¯拉¯°）的首领]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh（海˘沙弗雅¯°），ʾĂmatsYāh（阿˘玛茨雅¯°）的儿子]]
+- [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh（海˘沙弗雅¯°），Būnnī（布¯恩尼¯）的儿子]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh（海˘沙弗雅¯°），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（海˘沙弗雅¯°），从 Kāsifyāʾ（卡¯西夫雅¯′）来的人]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · חֲשַׁבְיָה
 
 叫这个名字的不止一个人；编号 2811 是他们共用的。
+
+Nature : personne

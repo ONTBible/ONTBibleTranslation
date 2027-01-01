@@ -36,3 +36,5 @@ Die Städte: [[Filippoi]], [[Thessalonike|Thessalonikē]], [[Beroia]]. Die Leute
 ## Source
 
 G3109 · Μακεδονία
+
+Nature : lieu

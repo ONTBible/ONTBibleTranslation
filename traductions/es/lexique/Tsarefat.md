@@ -15,17 +15,17 @@
 
 ## Dos trozos de leña
 
-No llueve desde hace mucho. **YHWH** envía a [[ʾEliyyahu|ʾÉliyyāhū]] fuera de [[Yisraʾel|Yisřāʾél]], a la costa, a una pequeña ciudad que depende de [[Tsidon|Tsīdon]]. En la puerta, una viuda recoge leña. Él le pide agua, y luego un pedazo de pan.
+No llueve desde hace mucho. **YHWH** envía a [[ʾEliyyahu|ʾÉliYYāhū]] fuera de [[Yisraʾel|YisřāʾÉl]], a la costa, a una pequeña ciudad que depende de [[Tsidon|Tsīdon]]. En la puerta, una viuda recoge leña. Él le pide agua, y luego un pedazo de pan.
 
 Ella no tiene pan. Ya solo le queda esto: «*un puñado de harina en la tinaja y un poco de aceite en el cántaro*». Recoge dos palos para cocer una última comida: «*lo comeremos, y moriremos*» (*1 Reyes* 17:12).
 
 Él le dice que no tenga miedo y que le haga primero un panecillo. Ella lo hace. Pasan los días: «*La tinaja de harina no se agotó, el cántaro de aceite no faltó*» (*1 Reyes* 17:16).
 
-Después se le enferma el hijo y deja de respirar. [[ʾEliyyahu|ʾÉliyyāhū]] lo lleva a la habitación alta y clama a **YHWH**. El niño vuelve a vivir (*1 Reyes* 17:17-24).
+Después se le enferma el hijo y deja de respirar. [[ʾEliyyahu|ʾÉliYYāhū]] lo lleva a la habitación alta y clama a **YHWH**. El niño vuelve a vivir (*1 Reyes* 17:17-24).
 
 ## Después de ella
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recuerda esta historia: muchas viudas pasaban hambre en [[Yisraʾel|Yisřāʾél]], y a [[ʾEliyyahu|ʾÉliyyāhū]] lo enviaron a casa de una extranjera (*Lucas* 4:25-26). [[ʿOvadyah|ʿOvadyāh]] nombra la ciudad una vez: unos exiliados de [[Yisraʾel|Yisřāʾél]] poseerán el país hasta allí (*Abdías* 1:20).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recuerda esta historia: muchas viudas pasaban hambre en [[Yisraʾel|YisřāʾÉl]], y a [[ʾEliyyahu|ʾÉliYYāhū]] lo enviaron a casa de una extranjera (*Lucas* 4:25-26). [[ʿOvadyah|ʿOvadYāh]] nombra la ciudad una vez: unos exiliados de [[Yisraʾel|YisřāʾÉl]] poseerán el país hasta allí (*Abdías* 1:20).
 
 ## Dónde está
 
@@ -43,7 +43,7 @@ Entre [[Tsidon|Tsīdon]] y [[Tsor|Tsoř]], a orillas del mar, cerca del pueblo l
 
 La mujer: [[La-veuve-de-Tsarefat|la viuda de Tsāřəfath]].
 
-Aquel a quien da de comer: [[ʾEliyyahu|ʾÉliyyāhū]].
+Aquel a quien da de comer: [[ʾEliyyahu|ʾÉliYYāhū]].
 
 Las ciudades vecinas: [[Tsidon|Tsīdon]] y [[Tsor|Tsoř]].
 
@@ -59,3 +59,5 @@ Las ciudades vecinas: [[Tsidon|Tsīdon]] y [[Tsor|Tsoř]].
 
 6886 · צָרְפַת
 G4558 · Σάρεπτα
+
+Nature : lieu

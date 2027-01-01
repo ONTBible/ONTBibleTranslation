@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אֲחִיעֶזֶר
 
 Varias personas llevan este nombre; el número 295 es el de todas ellas.
+
+Nature : personne

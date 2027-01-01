@@ -16,7 +16,7 @@
 
 Wenn man den Nil hinauffährt, ist Səwénéh die letzte Stadt von [[Mitsrayim|Mitsřayim]]. Dort versperren Felsen den Fluss: Das ist der erste Katarakt. Dahinter beginnt [[Koush|Kūsh]].
 
-Der **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] benutzt sie, um „das ganze Land“ zu sagen. [[Mitsrayim|Mitsřayim]] wird verwüstet werden „*von [[Migdol]] bis* Səwénéh *und bis an die Grenze von* [[Koush|Kūsh]]“ (*Ezechiel* 29:10). [[Migdol]] liegt am anderen Ende, nahe am Meer. ==Das heißt so viel wie: von einem Ende zum anderen, ohne etwas auszulassen.== Ein wenig später sagt er es noch einmal (*Ezechiel* 30:6).
+Der **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]] benutzt sie, um „das ganze Land“ zu sagen. [[Mitsrayim|Mitsřayim]] wird verwüstet werden „*von [[Migdol]] bis* Səwénéh *und bis an die Grenze von* [[Koush|Kūsh]]“ (*Ezechiel* 29:10). [[Migdol]] liegt am anderen Ende, nahe am Meer. ==Das heißt so viel wie: von einem Ende zum anderen, ohne etwas auszulassen.== Ein wenig später sagt er es noch einmal (*Ezechiel* 30:6).
 
 ## Yəhūdīm am Rand des Katarakts
 
@@ -24,7 +24,7 @@ Der Stadt gegenüber liegt eine Insel, Elephantine. Man hat dort Papyri gefunden
 
 ## Siehe auch
 
-Das Land, das dort endet: [[Mitsrayim|Mitsřayim]]. Das Land, das dort beginnt: [[Koush|Kūsh]]. Der die Stadt nennt: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+Das Land, das dort endet: [[Mitsrayim|Mitsřayim]]. Das Land, das dort beginnt: [[Koush|Kūsh]]. Der die Stadt nennt: [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Das Land, das dort endet: [[Mitsrayim|Mitsřayim]]. Das Land, das dort beginnt: 
 ## Source
 
 5482 · סְוֵנֵה
+
+Nature : lieu

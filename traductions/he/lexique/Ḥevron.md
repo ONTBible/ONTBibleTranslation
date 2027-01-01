@@ -46,3 +46,5 @@
 ## Source
 
 2275 a · חֶבְרוֹן
+
+Nature : lieu

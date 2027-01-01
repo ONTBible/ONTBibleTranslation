@@ -28,7 +28,7 @@ Mit einer Verneinung fällt die Grenze: „nicht nur … sondern auch“. Johann
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an dreiundfünfzig von sechsundsechzig Stellen (*ləvad* / לְבַד | *monos* / μόνος) wieder, für sich, allein. ==Das Hebräische hängt die Person daran==: *ləvaddī*, „ich allein“, *ləvaddō*, „er allein“.
 
-[[ʾEliyyahu|ʾÉliyyāhū]] sagt es zu **YHWH**: Man hat deine **nəvīʾīm** getötet, und ich bin *ləvaddī* übrig geblieben (*1. Könige* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt seine Klage auf Griechisch auf, „*und ich bin* monos *übrig geblieben*“ (*Römer* 11:3). Darauf folgt die Antwort: **ʾĔlohīm** hat sich siebentausend Männer übrig gelassen.
+[[ʾEliyyahu|ʾÉliYYāhū]] sagt es zu **YHWH**: Man hat deine **nəvīʾīm** getötet, und ich bin *ləvaddī* übrig geblieben (*1. Könige* 19:10). [[Shaʾul-de-Tarsos|Shāʾūl]] nimmt seine Klage auf Griechisch auf, „*und ich bin* monos *übrig geblieben*“ (*Römer* 11:3). Darauf folgt die Antwort: **ʾĔlohīm** hat sich siebentausend Männer übrig gelassen.
 
 Auch in dem Satz über das Manna der Wüste steht *ləvaddō*. Auf Griechisch: „*Nicht von Brot* monō *wird der* **ʾādām** *leben, sondern von jedem Wort, das aus dem Mund von* **ʾĔlohīm** *kommt*“ (*Matthäus* 4:4, nach *Deuteronomium* 8:3).
 

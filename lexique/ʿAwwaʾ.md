@@ -21,7 +21,7 @@ Chaque groupe refait ses dieux dans sa nouvelle ville (*2 Rois* 17:29). Ceux de 
 
 ## Un nom crié devant la muraille
 
-Plus tard, l'armée d'[[ʾAssur|ʾAshshūř]] menace [[Yerushalayim|Yəřūshālayim]]. Son envoyé crie devant la muraille : les dieux des autres villes les ont-ils sauvées ? « *Où sont les **ʾĕlohīm** de [[Sefarwayim|Səfařwayim]], de Hénaʿ et de ʿIwwāh ?* » (*2 Rois* 18:34). Une lettre à [[Ḥizqiyyahu|Ḥizqiyyāhū]] répète la menace, et demande cette fois où sont leurs rois (*2 Rois* 19:13 ; *Ésaïe* 37:13).
+Plus tard, l'armée d'[[ʾAssur|ʾAshshūř]] menace [[Yerushalayim|Yəřūshālayim]]. Son envoyé crie devant la muraille : les dieux des autres villes les ont-ils sauvées ? « *Où sont les **ʾĕlohīm** de [[Sefarwayim|Səfařwayim]], de Hénaʿ et de ʿIwwāh ?* » (*2 Rois* 18:34). Une lettre à [[Ḥizqiyyahu|ḤizqiYYāhū]] répète la menace, et demande cette fois où sont leurs rois (*2 Rois* 19:13 ; *Ésaïe* 37:13).
 
 ==Le nom de la ville ne sert plus qu'à faire peur.==
 
@@ -42,3 +42,5 @@ Un autre peuple au nom semblable : les [[ʿAwwim|ʿAwwīm]] du bord de la mer. C
 ## Source
 
 5755 · עַוָּא
+
+Nature : lieu

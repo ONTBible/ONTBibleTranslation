@@ -1,4 +1,4 @@
-# Maʿăséyāhū, arpista bajo Dāwid
+# MaʿăséYāhū, arpista bajo Dāwid
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## ¿Para un solo día?
 
-Maʿăséyāhū es un hombre de [[Lewi|Léwī]] elegido para la música cuando [[Dawid|Dāwid]] hace venir el arca de **YHWH** (*1 Crónicas* 15:18). Toca el arpa con otros siete, al lado de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Crónicas* 15:20). Luego el arca llega, y [[Dawid|Dāwid]] nombra a los que tocarán en adelante delante de ella. Los demás arpistas están casi todos. Maʿăséyāhū y [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] no están (*1 Crónicas* 16:5). No se da la razón.
+MaʿăséYāhū es un hombre de [[Lewi|Léwī]] elegido para la música cuando [[Dawid|Dāwid]] hace venir el arca de **YHWH** (*1 Crónicas* 15:18). Toca el arpa con otros siete, al lado de [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1 Crónicas* 15:20). Luego el arca llega, y [[Dawid|Dāwid]] nombra a los que tocarán en adelante delante de ella. Los demás arpistas están casi todos. MaʿăséYāhū y [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] no están (*1 Crónicas* 16:5). No se da la razón.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, jefe de la ciudad de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, hijo de ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, hijo de Shallum el guardián del umbral]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, hijo de ʿĂdāyāhū]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, oficial de ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, jefe de la ciudad de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, hijo de ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, hijo de Shallum el guardián del umbral]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, hijo de ʿĂdāYāhū]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, oficial de ʿUzziYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras cinco personas lo llevan.
 — · מַעֲשֵׂיָהוּ
 
 Varias personas llevan este nombre; el número 4641 es el de todas ellas.
+
+Nature : personne

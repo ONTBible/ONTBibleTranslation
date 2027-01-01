@@ -48,3 +48,5 @@ Otras dos personas lo llevan.
 G2262 · Ἤρ
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

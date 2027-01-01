@@ -23,7 +23,7 @@ Who then is ʾĂḥīḥud's father? [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], if we f
 
 His house: [[ʾEḥud|ʾÉḥūd]], perhaps his father.
 
-Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] and [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
+Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] and [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾ�
 ## Source
 
 284 · אֲחִיחֻד
+
+Nature : personne

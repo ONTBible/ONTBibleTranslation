@@ -45,10 +45,6 @@ En plural, la palabra cambia de cara: *ʾănāshīm*. La toma prestada de otra r
 - ==La Septuaginta==, por el alineamiento hebreo-griego del proyecto MACULA. De 1899 usos alineados, dice *anēr*, el hombre, 1086 veces, *anthrōpos*, el ser humano, 452 veces, y *hekastos*, cada uno, 215 veces. El alineamiento es automático: uno puede fiarse de él para un recuento general.
 - [La Reina-Valera de 1909](https://api.getbible.net/v2/valera.json), *Génesis* 2:23, para «Varona».
 
-## Formes
-
-ʾanshé
-
 ## Source
 
 376 · אִישׁ

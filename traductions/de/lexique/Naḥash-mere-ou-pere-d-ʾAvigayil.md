@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · נָחָשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5176 gehört ihnen allen.
+
+Nature : personne

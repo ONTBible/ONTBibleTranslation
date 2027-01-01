@@ -20,13 +20,13 @@ A gash like that makes a good border: “*the ʾAřnōn is the border of [[Moʾa
 
 ## The day of the crossing
 
-[[Yisraʾel|Yisřāʾél]] has gone around [[Moʾav|Mōʾāv]]. Ahead, beyond the gorge, [[Siḥon|Sīḥōn]] reigns. **YHWH** says: “*Get up, set out, cross the torrent of the ʾAřnōn*” (*Deuteronomy* 2:24). [[Siḥon|Sīḥōn]] is defeated, and his land is taken, from the ʾAřnōn as far as the [[Yabboq]], another torrent farther north (*Numbers* 21:24).
+[[Yisraʾel|YisřāʾÉl]] has gone around [[Moʾav|Mōʾāv]]. Ahead, beyond the gorge, [[Siḥon|Sīḥōn]] reigns. **YHWH** says: “*Get up, set out, cross the torrent of the ʾAřnōn*” (*Deuteronomy* 2:24). [[Siḥon|Sīḥōn]] is defeated, and his land is taken, from the ʾAřnōn as far as the [[Yabboq]], another torrent farther north (*Numbers* 21:24).
 
 It is also here that [[Balaq|Bālāq]], worried, comes out to meet [[Bilʿam|Bilʿām]] (*Numbers* 22:36).
 
 ## Three hundred years later
 
-The king of [[ʿAmmon|ʿAmmōn]] claims this land. [[Yiftaḥ|Yiftāḥ]] answers him that [[Yisraʾel|Yisřāʾél]] has been living in the towns along the ʾAřnōn for three hundred years: “*why did you not take them back during that time?*” (*Judges* 11:26).
+The king of [[ʿAmmon|ʿAmmōn]] claims this land. [[Yiftaḥ|Yiftāḥ]] answers him that [[Yisraʾel|YisřāʾÉl]] has been living in the towns along the ʾAřnōn for three hundred years: “*why did you not take them back during that time?*” (*Judges* 11:26).
 
 The land will change hands again. King [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], of [[Moʾav|Mōʾāv]], had these words carved on a stone: “I made the road of the ʾAřnōn”. That stone is now in Paris, in the Louvre Museum.
 
@@ -46,3 +46,5 @@ The land to the south: [[Moʾav|Mōʾāv]]. The defeated king: [[Siḥon|Sīḥ�
 ## Source
 
 769 · אַרְנוֹן
+
+Nature : lieu

@@ -38,7 +38,7 @@ On the way back, he is alone beside a ford. A man wrestles with him until dawn, 
 
 What is your name? asks the other. He has to say it: *Yaʿăqov*. ==The one who supplants.==
 
-“*Your name will no longer be called Yaʿăqov, but* [[Yisraʾel|Yisřāʾél]]*, for you have wrestled with **ʾĔlohīm** and with men, and you have held*” (*Genesis* 32:29 (32:28)).
+“*Your name will no longer be called Yaʿăqov, but* [[Yisraʾel|YisřāʾÉl]]*, for you have wrestled with **ʾĔlohīm** and with men, and you have held*” (*Genesis* 32:29 (32:28)).
 
 He asks the other for his, and gets only a question: “*why do you ask my name?*” A **malʾākh** of **YHWH** will give the same answer, word for word, to [[Shimshon|Shimshōn]]'s father (*Judges* 13:18). Who was it? *Genesis* says “a man”. *Hosea* will say a **malʾākh** (12:5 (12:4)).
 
@@ -48,7 +48,7 @@ At sunrise, ==he is limping==.
 
 When [[ʾAvram|ʾAvřām]] becomes [[ʾAvřāhām]], *Genesis* never calls him anything else again. For Yaʿăqov, it is not so. Much later, at night, **ʾĔlohīm** still calls him “*Yaʿăqov, Yaʿăqov*” (*Genesis* 46:2).
 
-==[[Yisraʾel|Yisřāʾél]] became a people. And the man of the heel stayed underneath.==
+==[[Yisraʾel|YisřāʾÉl]] became a people. And the man of the heel stayed underneath.==
 
 ## In Greek
 
@@ -76,3 +76,5 @@ His stopping places: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkh�
 
 3290 · יַעֲקֹב
 G2384 · Ἰακώβ
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 Wen die Angst ganz und gar gepackt hat, der ist (*ekfobos* / ἔκφοβος). *Fobos* ist die Angst, *ek* verstärkt sie. Das Wort steht nur zweimal, und beide Male auf einem Berg.
 
-[[Kefaʾ|Kéfāʾ]] schlägt vor, drei Zelte aufzustellen, eines für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], eines für [[Mosheh|Moshèh]], eines für [[ʾEliyyahu|ʾÉliyyāhū]]. Die Erzählung erklärt sofort, warum: „*Er wusste nicht, was er antworten sollte, denn sie waren* ekfoboi *geworden*“ (*Markus* 9:6).
+[[Kefaʾ|Kéfāʾ]] schlägt vor, drei Zelte aufzustellen, eines für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], eines für [[Mosheh|Moshèh]], eines für [[ʾEliyyahu|ʾÉliYYāhū]]. Die Erzählung erklärt sofort, warum: „*Er wusste nicht, was er antworten sollte, denn sie waren* ekfoboi *geworden*“ (*Markus* 9:6).
 
 Der andere Berg ist der, den nicht einmal ein Tier berühren durfte. Der Brief an die Hebräer lässt [[Mosheh|Moshèh]] sagen: „*Ich bin* ekfobos *und zittere am ganzen Leib*“ (*Hebräer* 12:21). In *Deuteronomium* 9:19 sagt er schon „*ich hatte Angst*“, dort aber vor dem Zorn von **YHWH**, und von Zittern ist keine Rede. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt an dieser Stelle gerade *ekfobos*.
 

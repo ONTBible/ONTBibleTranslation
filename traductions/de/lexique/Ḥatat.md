@@ -13,13 +13,13 @@
 
 ## Der Sohn eines Siegers
 
-Sein Vater ist [[ʿOtniʾel|ʿOthnīʾél]]. [[Kalev|Kālév]] hatte dem, der die Stadt [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] einnehmen würde, seine Tochter versprochen. [[ʿOtniʾel|ʿOthnīʾél]] nahm sie ein und bekam [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] zur **ʾishshāh** (*Richter* 1:12-13). Später befreite er [[Yisraʾel|Yisřāʾél]] von einem fremden König (*Richter* 3:9-10).
+Sein Vater ist [[ʿOtniʾel|ʿOthnīʾÉl]]. [[Kalev|Kālév]] hatte dem, der die Stadt [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] einnehmen würde, seine Tochter versprochen. [[ʿOtniʾel|ʿOthnīʾÉl]] nahm sie ein und bekam [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] zur **ʾishshāh** (*Richter* 1:12-13). Später befreite er [[Yisraʾel|YisřāʾÉl]] von einem fremden König (*Richter* 3:9-10).
 
-Von Ḥăthath, dem Sohn, bewahrt die Bibel nur ein Wort: „*und die Söhne von [[ʿOtniʾel|ʿOthnīʾél]]: Ḥăthath*“ (*1. Chronik* 4:13). Der Name seiner Mutter wird nicht wiederholt.
+Von Ḥăthath, dem Sohn, bewahrt die Bibel nur ein Wort: „*und die Söhne von [[ʿOtniʾel|ʿOthnīʾÉl]]: Ḥăthath*“ (*1. Chronik* 4:13). Der Name seiner Mutter wird nicht wiederholt.
 
 ## Siehe auch
 
-Das Haus: [[ʿOtniʾel|ʿOthnīʾél]], der Vater.
+Das Haus: [[ʿOtniʾel|ʿOthnīʾÉl]], der Vater.
 
 Der Bruder: [[Meʿonotay|Məʿōnothay]].
 
@@ -31,3 +31,5 @@ Der Bruder: [[Meʿonotay|Məʿōnothay]].
 ## Source
 
 2867 · חֲתַת
+
+Nature : personne

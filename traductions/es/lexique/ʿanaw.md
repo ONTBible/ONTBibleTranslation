@@ -31,7 +31,7 @@ La ONT conserva esa imagen. El que está así ==no se yergue para defender su ra
 - «*Los **ʿănāwīm** tendrán cada vez más alegría en **YHWH***» (*Isaías* 29:19).
 - «**YHWH** *me ungió para llevar el anuncio a los **ʿănāwīm***» (*Isaías* 61:1).
 
-Son los que los poderosos apartan del camino (*Amós* 2:7). Y el rey que viene, dice [[Yeshaʿyahu|Yəshaʿyāhū]], «*decidirá con rectitud por los **ʿănāwīm** de la tierra*» (*Isaías* 11:4).
+Son los que los poderosos apartan del camino (*Amós* 2:7). Y el rey que viene, dice [[Yeshaʿyahu|YəshaʿYāhū]], «*decidirá con rectitud por los **ʿănāwīm** de la tierra*» (*Isaías* 11:4).
 
 ## Gente humilde
 
@@ -57,7 +57,7 @@ Hay una diferencia. Nuestro *humilde* a veces suaviza: evita decir *pobre*. El h
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+ʿanaw · ʿanayw
 
 ## Source
 

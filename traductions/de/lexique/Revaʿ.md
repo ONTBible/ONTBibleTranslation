@@ -14,7 +14,7 @@
 
 ## Ein Krieg wegen Pəʿōř
 
-Frauen aus [[Midyan|Midyān]] hatten [[Yisraʾel|Yisřāʾél]] zum [[Baʿal]] von [[Peʿor|Pəʿōř]] hingezogen, und vierundzwanzigtausend Menschen waren gestorben (*Numeri* 25:9). **YHWH** verlangt von [[Mosheh|Moshèh]], mit Waffen zu antworten.
+Frauen aus [[Midyan|Midyān]] hatten [[Yisraʾel|YisřāʾÉl]] zum [[Baʿal]] von [[Peʿor|Pəʿōř]] hingezogen, und vierundzwanzigtausend Menschen waren gestorben (*Numeri* 25:9). **YHWH** verlangt von [[Mosheh|Moshèh]], mit Waffen zu antworten.
 
 Řèvaʿ ist einer der fünf **məlākhīm** von [[Midyan|Midyān]], Könige, die in diesem Krieg getötet werden. Er schließt die Liste ab (*Numeri* 31:8). [[Bilʿam|Bilʿām]], der Wahrsager, der [[Midyan|Midyān]] beraten hatte, stirbt mit ihnen. *Josua* 13:21 gibt die fünf Namen in derselben Reihenfolge noch einmal an.
 
@@ -27,3 +27,5 @@ Frauen aus [[Midyan|Midyān]] hatten [[Yisraʾel|Yisřāʾél]] zum [[Baʿal]] v
 ## Source
 
 7254 · רֶבַע
+
+Nature : personne

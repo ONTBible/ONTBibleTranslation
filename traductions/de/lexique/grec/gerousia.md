@@ -13,7 +13,7 @@
 
 Alte Männer sitzen zusammen und entscheiden für alle. Die Griechen nannten diesen Rat die (*gerousia* / γερουσία), von *gerōn*, der alte Mann. Auch dem Senat von [[Rome|Rōmē]] haben sie diesen Namen gegeben.
 
-In [[Yerushalayim|Yəřūshālayim]] rufen der **kohén gādōl** und die Seinen „*den Sanhedrin und die ganze* gerousian *der Söhne* von [[Yisraʾel|Yisřāʾél]]“ zusammen und lassen die **shəlīḥīm** aus dem Gefängnis holen (*Apostelgeschichte* 5:21). Das Griechische setzt „und“ zwischen die beiden Namen, aber die Wörterbücher sehen darin eine einzige Versammlung, auf zwei Arten benannt.
+In [[Yerushalayim|Yəřūshālayim]] rufen der **kohén gādōl** und die Seinen „*den Sanhedrin und die ganze* gerousian *der Söhne* von [[Yisraʾel|YisřāʾÉl]]“ zusammen und lassen die **shəlīḥīm** aus dem Gefängnis holen (*Apostelgeschichte* 5:21). Das Griechische setzt „und“ zwischen die beiden Namen, aber die Wörterbücher sehen darin eine einzige Versammlung, auf zwei Arten benannt.
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dieses Wort manchmal für die *zəqénīm*, die Ältesten des Volkes: vier verglichene Stellen, das ist wenig.
 

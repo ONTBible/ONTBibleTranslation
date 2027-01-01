@@ -1,4 +1,4 @@
-# ʾÉliyyāh, fils de Yəřoḥām
+# ʾÉliYYāh, fils de Yəřoḥām
 
 ## Prononciation
 
@@ -10,24 +10,24 @@
 
 ## Le **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». *Yāh* est une forme courte de **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Pas l'homme du mont Kařmèl
 
-Devant ce nom, on pense à [[ʾEliyyahu|ʾÉliyyāhū]], le **nāvīʾ** qui parlait au nom de Dieu et qui a relevé l'autel de **YHWH** sur le mont [[Karmel|Kařmèl]] (*1 Rois* 18:30). Il s'agit ici d'un autre homme. Il est de la tribu de [[Binyamin|Binyāmin]], cinquième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chroniques* 8:27). Deux autres encore portent ce nom, après le retour de [[Bavel|Bāvèl]] ; ils avaient épousé des étrangères (*Esdras* 10:21 et 10:26).
+Devant ce nom, on pense à [[ʾEliyyahu|ʾÉliYYāhū]], le **nāvīʾ** qui parlait au nom de Dieu et qui a relevé l'autel de **YHWH** sur le mont [[Karmel|Kařmèl]] (*1 Rois* 18:30). Il s'agit ici d'un autre homme. Il est de la tribu de [[Binyamin|Binyāmin]], cinquième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chroniques* 8:27). Deux autres encore portent ce nom, après le retour de [[Bavel|Bāvèl]] ; ils avaient épousé des étrangères (*Esdras* 10:21 et 10:26).
 
 ## Voir aussi
 
 Sa maison : [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] son père.
 
-Ses frères : [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]] et [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Ses frères : [[Shamsheray|Shamshəřay]], [[Sheḥaryah|ShəḥařYāh]], [[ʿAtalyah-fils-de-Yeroḥam|ʿĂthalYāh]], [[Yaʿareshyah|YaʿăřèshYāh]] et [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliyyāh de la famille de ʿÉlām]]
-- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh, kohén de la famille de Ḥāřim]]
+- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliYYāh de la famille de ʿÉlām]]
+- [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh, kohén de la famille de Ḥāřim]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · אֵלִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 452 est le leur à toutes.
+
+Nature : personne

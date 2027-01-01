@@ -29,3 +29,5 @@
 ## Source
 
 3475 · יֵשֶׁר
+
+Nature : personne

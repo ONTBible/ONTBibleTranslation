@@ -57,3 +57,5 @@ One other person bears it.
 — · עָדָה
 
 Several people bear this name; the number 5711 belongs to all of them.
+
+Nature : personne

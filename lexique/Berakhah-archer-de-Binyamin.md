@@ -30,3 +30,5 @@ Une vallée porte le même nom. Bien après [[Dawid|Dāwid]], un peuple sauvé d
 — · בְּרָכָה
 
 Le numéro 1294 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

@@ -33,3 +33,5 @@
 ## Source
 
 850 · אֶשְׁתּוֹן
+
+Nature : personne

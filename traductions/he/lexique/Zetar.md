@@ -26,3 +26,5 @@
 ## Source
 
 2242 · זֵתַר
+
+Nature : personne

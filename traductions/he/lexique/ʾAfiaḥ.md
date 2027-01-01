@@ -30,3 +30,5 @@
 ## Source
 
 647 · אֲפִיחַ
+
+Nature : personne

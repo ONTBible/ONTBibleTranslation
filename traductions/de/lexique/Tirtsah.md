@@ -38,3 +38,5 @@ Die Schwestern: [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]],
 — · תִּרְצָה
 
 Die Nummer 8656 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -16,9 +16,9 @@ Die griechische Überlieferung erzählt, Pythagoras habe als Erster die Gesamthe
 
 ### In der Septuaginta schmückt er
 
-Die Septuaginta verwendet dieses Wort selten, und meistens für *ʿădī* (עֲדִי), den Schmuck. Am Fuß des [[Ḥorev|Ḥořév]], nach dem goldenen Kalb, „*legten die Söhne von Yisřāʾél ihren Schmuck ab*“ (*wa-yithnattsəlū vəné Yisřāʾél ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Exodus* 33:6. Und bei [[Yeḥezqeʾl|Yəḥèzqéʾl]] sagt **YHWH** zu der Stadt, die er aufgenommen hat: „*Ich schmückte dich mit Schmuck*“ (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ezechiel* 16:11.
+Die Septuaginta verwendet dieses Wort selten, und meistens für *ʿădī* (עֲדִי), den Schmuck. Am Fuß des [[Ḥorev|Ḥořév]], nach dem goldenen Kalb, „*legten die Söhne von YisřāʾÉl ihren Schmuck ab*“ (*wa-yithnattsəlū vəné YisřāʾÉl ʾèth ʿèdyām* / וַיִּתְנַצְּלוּ בְנֵי יִשְׂרָאֵל אֶת עֶדְיָם), *Exodus* 33:6. Und bei [[Yeḥezqeʾl|YəḥèzqÉʾl]] sagt **YHWH** zu der Stadt, die er aufgenommen hat: „*Ich schmückte dich mit Schmuck*“ (*wā-ʾèʿdékh ʿèdī* / וָאֶעְדֵּךְ עֶדִי), *Ezechiel* 16:11.
 
-Der griechische Übersetzer hat also den Sinn bewahrt, den das Wort bei Homer hat. Für ihn ist der *kosmos* von [[Yisraʾel|Yisřāʾél]] sein Schmuck.
+Der griechische Übersetzer hat also den Sinn bewahrt, den das Wort bei Homer hat. Für ihn ist der *kosmos* von [[Yisraʾel|YisřāʾÉl]] sein Schmuck.
 
 Eine Ausnahme verdient es, genannt zu werden. Am Ende des Werkes schreibt das Hebräische, dass die **shāmayim** und die **ʾèřèts** zu ihrem Abschluss gebracht wurden „*und ihr ganzes Heer*“ (*wə-khol tsəvāʾām* / וְכָל צְבָאָם), *Genesis* 2:1. Die Septuaginta schreibt dort *pas ho kosmos autōn*, „*und ihr ganzer* kosmos“. Ein wohlgeordnetes Heer, ein Schmuck: Im Griechischen lässt sich beides hören.
 

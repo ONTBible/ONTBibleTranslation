@@ -27,7 +27,7 @@ Mucho más tarde, compra allí un campo y una cueva, en [[Makhpelah|Makhpélāh]
 
 *Números* 13:22 dice que fue construida siete años antes que [[Tsoʿan]], en [[Mitsřayim]]. Era una manera de decir: es muy vieja. Las excavaciones están de acuerdo. En la colina de Tell er-Rumeida se ha encontrado una ciudad fortificada ya en la Edad del Bronce.
 
-Es en Ḥèvřōn donde [[Dawid|Dāwid]] reina primero, siete años y seis meses (*2 Samuel* 2:11). Y es allí adonde todo [[Yisraʾel|Yisřāʾél]] viene a él. «*El rey [[Dawid|Dāwid]] cortó para ellos una **bəřīth** en Ḥèvřōn*» (5:3). ==Una vez más, allí la gente se une.==
+Es en Ḥèvřōn donde [[Dawid|Dāwid]] reina primero, siete años y seis meses (*2 Samuel* 2:11). Y es allí adonde todo [[Yisraʾel|YisřāʾÉl]] viene a él. «*El rey [[Dawid|Dāwid]] cortó para ellos una **bəřīth** en Ḥèvřōn*» (5:3). ==Una vez más, allí la gente se une.==
 
 ## Ver también
 
@@ -46,3 +46,5 @@ Aquellos a quienes se compra la cueva: los hijos de [[Ḥet|Ḥéth]].
 ## Source
 
 2275 a · חֶבְרוֹן
+
+Nature : lieu

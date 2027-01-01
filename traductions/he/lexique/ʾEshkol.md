@@ -37,3 +37,5 @@
 ## Source
 
 812 · אֶשְׁכֹּל
+
+Nature : personne · lieu

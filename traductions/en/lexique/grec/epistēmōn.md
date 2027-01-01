@@ -13,7 +13,7 @@ A sailor who knows the sea, a craftsman who knows his trade: Greek calls him (*e
 
 It appears only once, in a question: “*Who is wise and* epistēmōn *among you? Let him show, by his good conduct, his works in the gentleness of wisdom*” (*James* 3:13). The one who knows his business is asked to let it be seen.
 
-Hebrew already joins these two qualities in *Deuteronomy* 4:6, where the peoples will say of [[Yisraʾel|Yisřāʾél]] that it is a people “*wise and discerning*”. There the Septuagint, the Greek translation, uses *epistēmōn*.
+Hebrew already joins these two qualities in *Deuteronomy* 4:6, where the peoples will say of [[Yisraʾel|YisřāʾÉl]] that it is a people “*wise and discerning*”. There the Septuagint, the Greek translation, uses *epistēmōn*.
 
 ## How we know this
 

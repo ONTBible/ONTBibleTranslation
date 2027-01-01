@@ -14,7 +14,7 @@
 
 ## Die Stadt der Mutter des Königs
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] wird mit acht Jahren König. Der Text nennt sofort den Namen seiner Mutter und sagt, woher sie kommt: „[[Yedidah|Yədīdāh]], *Tochter von* [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], *aus Botsqath*“ (*2. Könige* 22:1). ==Ohne sie wäre die Stadt nur ein Name in einer Liste.==
+[[Yoʾshiyyahu|YoʾshiYYāhū]] wird mit acht Jahren König. Der Text nennt sofort den Namen seiner Mutter und sagt, woher sie kommt: „[[Yedidah|Yədīdāh]], *Tochter von* [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], *aus Botsqath*“ (*2. Könige* 22:1). ==Ohne sie wäre die Stadt nur ein Name in einer Liste.==
 
 Sie liegt im niedrigen Hügelland von [[Yehudah|Yəhūdāh]], zu den [[Pelishtim|Pəlishtīm]] hin. Die Liste der Städte setzt sie zwischen [[Lakhish|Lākhīsh]] und [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josua* 15:39).
 
@@ -22,7 +22,7 @@ Man hat sie nicht wiedergefunden.
 
 ## Siehe auch
 
-Ihre Leute: [[Yedidah|Yədīdāh]] und ihr Vater [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]]. Der König, der noch ein Kind war: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Ihre Leute: [[Yedidah|Yədīdāh]] und ihr Vater [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]]. Der König, der noch ein Kind war: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Ihre Leute: [[Yedidah|Yədīdāh]] und ihr Vater [[ʿAdayah-pere-de-Yedidah|ʿĂ
 ## Source
 
 1218 · בָּצְקַת
+
+Nature : lieu

@@ -24,9 +24,9 @@ Más adelante, el *Génesis* se detiene en ellos. El capítulo 36 les da un ante
 
 ## Los que estaban allí antes
 
-Luego son reemplazados. *Deuteronomio* 2:12 lo dice sin rodeos: los hijos de [[ʿEsaw|ʿÉsāw]] «*los desposeyeron, los hicieron desaparecer ante ellos y habitaron en su lugar*». Y añade: «*como hizo [[Yisraʾel|Yisřāʾél]] con el país de su posesión*».
+Luego son reemplazados. *Deuteronomio* 2:12 lo dice sin rodeos: los hijos de [[ʿEsaw|ʿÉsāw]] «*los desposeyeron, los hicieron desaparecer ante ellos y habitaron en su lugar*». Y añade: «*como hizo [[Yisraʾel|YisřāʾÉl]] con el país de su posesión*».
 
-La comparación está en el versículo. ==[[Yisraʾel|Yisřāʾél]] cuenta su propia instalación con las palabras que emplea para sus vecinos==, y no olvida que antes había alguien.
+La comparación está en el versículo. ==[[Yisraʾel|YisřāʾÉl]] cuenta su propia instalación con las palabras que emplea para sus vecinos==, y no olvida que antes había alguien.
 
 ## Ver también
 
@@ -52,3 +52,5 @@ Un hombre también lo lleva.
 ## Source
 
 2752 · חֹרִי
+
+Nature : peuple

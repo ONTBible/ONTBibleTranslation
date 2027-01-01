@@ -17,7 +17,7 @@ Steht es doppelt, dann zeigt es beide Seiten. Man kreuzigt [[Yeshuaʿ-de-Natsrat
 
 ### Das Hebräische macht es genauso
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Adverb vor allem zwei kleine hebräische Wörter wieder: (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), „dieses“, an 44 von 82 Stellen, und *poh*, „hier“, an 33. Wer von hier weggeht, geht auf Hebräisch „von diesem“ weg. ==Auch das Hebräische verdoppelt==, um beide Seiten zu nennen. Am Tor des Tempels, den [[Yeḥezqeʾl|Yəḥèzqéʾl]] beschreibt, liegen drei Kammern auf der einen und drei auf der anderen Seite: *mi-poh* und *mi-poh*, „von hier und von hier“ (*Ezechiel* 40:10).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Adverb vor allem zwei kleine hebräische Wörter wieder: (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), „dieses“, an 44 von 82 Stellen, und *poh*, „hier“, an 33. Wer von hier weggeht, geht auf Hebräisch „von diesem“ weg. ==Auch das Hebräische verdoppelt==, um beide Seiten zu nennen. Am Tor des Tempels, den [[Yeḥezqeʾl|YəḥèzqÉʾl]] beschreibt, liegen drei Kammern auf der einen und drei auf der anderen Seite: *mi-poh* und *mi-poh*, „von hier und von hier“ (*Ezechiel* 40:10).
 
 ### Woher etwas kommt
 

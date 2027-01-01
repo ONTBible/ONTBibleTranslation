@@ -12,13 +12,13 @@
 
 ## Entre dos generaciones desconocidas
 
-Maath es el nombre número trece si se sube desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Tiene por hijo a [[Nangai]] y por padre a [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lucas* 3:25-26).
+Maath es el nombre número trece si se sube desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Tiene por hijo a [[Nangai]] y por padre a [[Mattityah-fils-de-Shimʿi|MattithYāh]] (*Lucas* 3:25-26).
 
 Debió de vivir entre la vuelta de [[Bavel|Bāvèl]] y el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Para ese período, *Mateo* da una lista enteramente diferente. En ella no figura ningún Maath.
 
 ## Ver también
 
-Su casa: [[Mattityah-fils-de-Shimʿi|Mattithyāh]], su padre.
+Su casa: [[Mattityah-fils-de-Shimʿi|MattithYāh]], su padre.
 
 Su hijo: [[Nangai]].
 
@@ -32,3 +32,5 @@ Su hijo: [[Nangai]].
 G3092 · Μάαθ
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Μαάθ.
+
+Nature : personne

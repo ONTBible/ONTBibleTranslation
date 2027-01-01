@@ -28,3 +28,5 @@ In the list of kings, the city comes right after [[Tappuaḥ|Tappūaḥ]]. We do
 ## Source
 
 2660 b · חֵפֶר
+
+Nature : lieu

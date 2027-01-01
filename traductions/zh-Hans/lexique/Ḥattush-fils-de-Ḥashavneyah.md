@@ -1,4 +1,4 @@
-# Ḥattūsh（海特图¯什），Ḥăshavnəyāh（海˘沙弗讷雅¯°）的儿子
+# Ḥattūsh（海特图¯什），ḤăshavnəYāh（海˘沙弗讷雅¯°）的儿子
 
 ## 读音
 
@@ -15,17 +15,17 @@
 
 ## 没有地址的一段
 
-*尼希米记*这卷书沿着 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，一段一段地讲，写出每一段是谁修的。旁边的 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（耶达¯雅¯°）在自己房子对面干活。至于 Ḥattūsh（海特图¯什），这一节只写了他父亲的名字 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（海˘沙弗讷雅¯°；*尼希米记* 3:10）。所以他住在哪里，我们不知道。后来签誓约的 **kohănīm**（科哈˘尼¯姆）当中，也有一个 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 10:5 (10:4)）。没有什么说明那就是他。
+*尼希米记*这卷书沿着 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，一段一段地讲，写出每一段是谁修的。旁边的 [[Yedayah-fils-de-Ḥarumaf|YədāYāh]]（耶达¯雅¯°）在自己房子对面干活。至于 Ḥattūsh（海特图¯什），这一节只写了他父亲的名字 [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]]（海˘沙弗讷雅¯°；*尼希米记* 3:10）。所以他住在哪里，我们不知道。后来签誓约的 **kohănīm**（科哈˘尼¯姆）当中，也有一个 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 10:5 (10:4)）。没有什么说明那就是他。
 
 ## 另见
 
-家人：父亲 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（海˘沙弗讷雅¯°）。
+家人：父亲 [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]]（海˘沙弗讷雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（海特图¯什），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh（海特图¯什），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Ḥattush-kohen-chef-de-famille|Ḥattūsh（海特图¯什），作家族首领的 kohén（科亥恩）]]
 - [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh（海特图¯什），和 ʿÈzřāʾ（爱兹喇¯′）一起上去的人]]
 
@@ -41,3 +41,5 @@
 — · חַטּוּשׁ
 
 叫这个名字的不止一个人；编号 2407 是他们共用的。
+
+Nature : personne

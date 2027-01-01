@@ -15,13 +15,13 @@
 
 [[Miryam-sœur-de-Mosheh|La hermana]] de [[Mosheh|Moshèh]] se llama también [[Miryam-sœur-de-Mosheh|Miřyām]]. Es ella quien toma un pandero y hace danzar a las mujeres después del paso del mar (*Éxodo* 15:20).
 
-La otra Miřyām cabe en unas pocas palabras: «*y ella concibió a Miřyām, [[Shammay-fils-de-Mered|Shammay]] y [[Yishbaḥ]]*» (*1 Crónicas* 4:17). La madre es probablemente [[Bityah|Bithyāh]], y el padre [[Mered|Mèřèd]]. El nombre hace pensar en una hija. Pero la lista no lo precisa, y algunos ven ahí a un varón.
+La otra Miřyām cabe en unas pocas palabras: «*y ella concibió a Miřyām, [[Shammay-fils-de-Mered|Shammay]] y [[Yishbaḥ]]*» (*1 Crónicas* 4:17). La madre es probablemente [[Bityah|BithYāh]], y el padre [[Mered|Mèřèd]]. El nombre hace pensar en una hija. Pero la lista no lo precisa, y algunos ven ahí a un varón.
 
 ## Ver también
 
-Sus padres: [[Mered|Mèřèd]], su padre, y [[Bityah|Bithyāh]], su madre.
+Sus padres: [[Mered|Mèřèd]], su padre, y [[Bityah|BithYāh]], su madre.
 
-Sus hermanos: [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|Yəqūthīʾél]].
+Sus hermanos: [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otras siete personas lo llevan.
 — · מִרְיָם
 
 Varias personas llevan este nombre; el número 4813 es el de todas ellas.
+
+Nature : personne

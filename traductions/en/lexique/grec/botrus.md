@@ -14,7 +14,7 @@ The whole bunch of grapes, just as it is cut from the vine: (*botrus* / βότρ
 
 A **malʾākh** cries out to the one who holds the sickle: “*gather the* botruas *of the vine of the* **ʾèřèts**, *for its grapes are ripe*” (*Revelation* 14:18).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς), “cluster”, in 7 of the 12 uses compared. One cluster, cut by the men whom [[Yisraʾel|Yisřāʾél]] had sent, was carried by two of them on a pole (*Numbers* 13:23).
+In the Septuagint, the Greek translation of the Hebrew Bible, the word stands for (*ʾèshkōl* / אֶשְׁכּוֹל | *botrus* / βότρυς), “cluster”, in 7 of the 12 uses compared. One cluster, cut by the men whom [[Yisraʾel|YisřāʾÉl]] had sent, was carried by two of them on a pole (*Numbers* 13:23).
 
 ## How we know this
 

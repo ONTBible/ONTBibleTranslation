@@ -1,4 +1,4 @@
-# Yishmaʿyāhū
+# YishmaʿYāhū
 
 ## Prononciation
 
@@ -11,15 +11,15 @@
 
 ## Le **Shém**
 
-(*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ) veut dire « **YHWH** entend ».
+(*YishmaʿYāhū* / יִשְׁמַעְיָהוּ) veut dire « **YHWH** entend ».
 
 ## Le chef de Zəvūlun
 
-Sur la liste des tribus, [[Zevulun|Zəvūlun]] vient après [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Les deux sont frères, fils de [[Leʾah|Léʾāh]]. Le chef de [[Zevulun|Zəvūlun]] est Yishmaʿyāhū, fils de [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] (*1 Chroniques* 27:19). Le nom du père veut dire « serviteur de Yāhū », et celui du fils « **YHWH** entend ». Dans cette famille, on nomme donc **YHWH** à chaque génération. Un homme de [[Givʿon|Givʿōn]], au nom très proche, est un des combattants de [[Dawid|Dāwid]] (*1 Chroniques* 12:4).
+Sur la liste des tribus, [[Zevulun|Zəvūlun]] vient après [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Les deux sont frères, fils de [[Leʾah|Léʾāh]]. Le chef de [[Zevulun|Zəvūlun]] est YishmaʿYāhū, fils de [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadYāhū]] (*1 Chroniques* 27:19). Le nom du père veut dire « serviteur de Yāhū », et celui du fils « **YHWH** entend ». Dans cette famille, on nomme donc **YHWH** à chaque génération. Un homme de [[Givʿon|Givʿōn]], au nom très proche, est un des combattants de [[Dawid|Dāwid]] (*1 Chroniques* 12:4).
 
 ## Voir aussi
 
-Sa maison : [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] son père.
+Sa maison : [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadYāhū]] son père.
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Sa maison : [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] son père.
 — · יִשְׁמַעְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3460 est le leur à toutes.
+
+Nature : personne

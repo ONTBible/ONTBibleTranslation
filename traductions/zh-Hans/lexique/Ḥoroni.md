@@ -13,9 +13,9 @@
 
 ## 只贴在一个人身上的标签
 
-这个词只用在 [[Sanvallat]]（萨恩瓦勒拉特）身上，就是那个不愿看见 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新站起来的人。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）带着王的信来到，“*Ḥořonī（豁啰尼¯）人* [[Sanvallat]]（萨恩瓦勒拉特）”听说了，非常恼火（*尼希米记* 2:10）。后来他又嘲笑他们（2:19）。
+这个词只用在 [[Sanvallat]]（萨恩瓦勒拉特）身上，就是那个不愿看见 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新站起来的人。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）带着王的信来到，“*Ḥořonī（豁啰尼¯）人* [[Sanvallat]]（萨恩瓦勒拉特）”听说了，非常恼火（*尼希米记* 2:10）。后来他又嘲笑他们（2:19）。
 
-第三次在书的末尾，这个词刺痛人：大 **kohén**（科亥恩） [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]（艾勒雅¯席¯弗）的一个孙子，成了“*Ḥořonī（豁啰尼¯）人 [[Sanvallat]]（萨恩瓦勒拉特）的女婿*”。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）把他赶走了（13:28）。
+第三次在书的末尾，这个词刺痛人：大 **kohén**（科亥恩） [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]（艾勒雅¯席¯弗）的一个孙子，成了“*Ḥořonī（豁啰尼¯）人 [[Sanvallat]]（萨恩瓦勒拉特）的女婿*”。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）把他赶走了（13:28）。
 
 ## 他是从哪里来的？
 
@@ -31,3 +31,5 @@
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

@@ -29,7 +29,7 @@ In the Septuagint, *analusis* is not found opposite any Hebrew word. And the Heb
 
 Greek sees the one who leaves and undoes what held him. Hebrew sees those who are waiting for him, and the movement that joins him to them. The two pictures do not contradict each other, and Shāʾūl holds them together in another letter, with the verb of the same family: he longs “*to depart, and to be with* Khristos” (*eis to analusai kai sun Khristō einai* / εἰς τὸ ἀναλῦσαι καὶ σὺν Χριστῷ εἶναι), *Philippians* 1:23. ==A single phrase tells the departure and the arrival.==
 
-Yet Hebrew does know the picture of the tent being taken down. [[Ḥizqiyyahu|Ḥizqiyyāhū]], when he is ill, says of his life: “*dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī*”, “*my dwelling is pulled up, carried away from me like a shepherd's tent*” (*Isaiah* 38:12).
+Yet Hebrew does know the picture of the tent being taken down. [[Ḥizqiyyahu|ḤizqiYYāhū]], when he is ill, says of his life: “*dōřī nissaʿ wə-niglāh minnī kə-ʾohèl řoʿī*”, “*my dwelling is pulled up, carried away from me like a shepherd's tent*” (*Isaiah* 38:12).
 
 ## How we know this
 

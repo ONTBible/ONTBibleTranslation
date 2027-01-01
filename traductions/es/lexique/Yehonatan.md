@@ -27,7 +27,7 @@ Cuando [[Dāwid]] vuelve del valle, «*la **nèfèsh** de Yəhōnāthān se ató
 
 Cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] quiere la muerte de [[Dawid|Dāwid]], Yəhōnāthān le pide a este una sola cosa: «*no apartes tu **ḥèsèd** de mi casa, **ʿad-ʿōlām***» (*1 Samuel* 20:15). La señal convenida entre ellos se hace con el arco: unas flechas lanzadas más allá del niño que las recoge, y [[Dawid|Dāwid]] sabe que debe huir (*1 Samuel* 20:35-42).
 
-Una última vez, va a encontrarse con él en el desierto. «*Fortaleció su mano en **ʾĔlohīm***», y le dice: «*Tú reinarás sobre [[Yisřāʾél]], y yo seré tu segundo*» (*1 Samuel* 23:16-17). No lo será. Muere con su padre y dos de sus hermanos, en el [[Gilboaʿ]] (*1 Samuel* 31:2).
+Una última vez, va a encontrarse con él en el desierto. «*Fortaleció su mano en **ʾĔlohīm***», y le dice: «*Tú reinarás sobre [[YisřāʾÉl]], y yo seré tu segundo*» (*1 Samuel* 23:16-17). No lo será. Muere con su padre y dos de sus hermanos, en el [[Gilboaʿ]] (*1 Samuel* 31:2).
 
 El lamento de [[Dawid|Dāwid]] se llama ==el Arco==: hay que enseñarlo a los hijos de [[Yehudah|Yəhūdāh]] (*2 Samuel* 1:18). «*El arco de Yəhōnāthān no retrocedía*»; «[[Shaʾul-fils-de-Qish|Shāʾūl]] *y Yəhōnāthān, amados y amables en su vida, no fueron separados en su muerte*»; «*Tu amor era para mí maravilloso*» (*2 Samuel* 1:22-26).
 
@@ -42,10 +42,10 @@ Su padre: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su hermana: [[Mīkhal]]. Su amigo:
 Otras seis personas lo llevan.
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, hijo de ʾÈvyāthāř]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, el escriba]]
 
 ## Cómo lo sabemos
@@ -58,3 +58,5 @@ Otras seis personas lo llevan.
 — · יְהוֹנָתָן
 
 Varias personas llevan este nombre; el número 3083 es el de todas ellas.
+
+Nature : personne

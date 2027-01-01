@@ -17,7 +17,7 @@
 
 Pashḥūř est le quatrième des **kohănīm** qui scellent l'engagement du peuple (*Néhémie* 10:4 (10:3)). Un sceau vaut une signature.
 
-Au premier retour de [[Bavel|Bāvèl]], quatre familles de **kohănīm** étaient rentrées. L'une d'elles, « *les fils de Pashḥūř* », comptait 1 247 hommes (*Néhémie* 7:41). L'homme du document la représente sans doute, qu'il porte lui-même ce nom ou qu'il signe pour elle. Avant l'exil, un autre [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], **kohén** lui aussi, avait fait frapper et enfermer [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 20:2).
+Au premier retour de [[Bavel|Bāvèl]], quatre familles de **kohănīm** étaient rentrées. L'une d'elles, « *les fils de Pashḥūř* », comptait 1 247 hommes (*Néhémie* 7:41). L'homme du document la représente sans doute, qu'il porte lui-même ce nom ou qu'il signe pour elle. Avant l'exil, un autre [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], **kohén** lui aussi, avait fait frapper et enfermer [[Yirmeyahu|YiřməYāhū]] (*Jérémie* 20:2).
 
 ## Le même nom
 
@@ -25,8 +25,8 @@ Quatre autres personnes le portent.
 
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, ancêtre d'une famille de kohănīm]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, fils d'ʾImméř]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, fils de Malkiyyāh envoyé par Tsidqiyyāhū]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, père de Gədalyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, fils de MalkiYYāh envoyé par TsidqiYYāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, père de GədalYāhū]]
 
 ## D'où nous le savons
 
@@ -40,3 +40,5 @@ Quatre autres personnes le portent.
 — · פַּשְׁחוּר
 
 Plusieurs personnes portent ce nom ; le numéro 6583 est le leur à toutes.
+
+Nature : personne · peuple

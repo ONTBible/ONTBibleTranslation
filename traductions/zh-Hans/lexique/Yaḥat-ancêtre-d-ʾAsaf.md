@@ -31,7 +31,7 @@ Yaḥath（雅海思）是 [[Lewi|Léwī]]（莱威¯）族的人，属于 [[Ger
 
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath（雅海思），Shimʿī（席姆依¯）的儿子]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath（雅海思），Shəlomīth（舍罗米¯思）的儿子]]
-- [[Yaḥat-fils-de-Reʾayah|Yaḥath（雅海思），Řəʾāyāh（叻阿¯雅¯°）的儿子]]
+- [[Yaḥat-fils-de-Reʾayah|Yaḥath（雅海思），ŘəʾāYāh（叻阿¯雅¯°）的儿子]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath（雅海思），圣殿工地的监督]]
 
 ## 我们从哪里知道
@@ -46,3 +46,5 @@ Yaḥath（雅海思）是 [[Lewi|Léwī]]（莱威¯）族的人，属于 [[Ger
 — · יַחַת
 
 叫这个名字的不止一个人；编号 3189 是他们共用的。
+
+Nature : personne

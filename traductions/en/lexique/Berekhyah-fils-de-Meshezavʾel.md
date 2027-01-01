@@ -1,4 +1,4 @@
-# Bèřèkhyāh, son of Məshézavʾél
+# BèřèkhYāh, son of MəshézavʾÉl
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה) means “Yāh blesses”. Yāh is a short form of **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה) means “Yāh blesses”. Yāh is a short form of **YHWH**.
 
 ## Named three times, always for his son
 
-The name of Bèřèkhyāh is found only beside the name of his son, [[Meshullam-fils-de-Berekhyah|Məshullām]]. When [[Meshullam-fils-de-Berekhyah|Məshullām]] repairs the wall of [[Yerushalayim|Yəřūshālayim]] near the Fish Gate, he is “*son of Bèřèkhyāh, son of [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]*” (*Nehemiah* 3:4). When he repairs another part of it, in front of his own room, he is again “*son of Bèřèkhyāh*” (*Nehemiah* 3:30).
+The name of BèřèkhYāh is found only beside the name of his son, [[Meshullam-fils-de-Berekhyah|Məshullām]]. When [[Meshullam-fils-de-Berekhyah|Məshullām]] repairs the wall of [[Yerushalayim|Yəřūshālayim]] near the Fish Gate, he is “*son of BèřèkhYāh, son of [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]*” (*Nehemiah* 3:4). When he repairs another part of it, in front of his own room, he is again “*son of BèřèkhYāh*” (*Nehemiah* 3:30).
 
 ## A granddaughter married into the enemy's family
 
-The third time, it is about a marriage. The daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]] has married [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], the son of [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Nehemiah* 6:18). Now [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] is trying to stop the building work. The granddaughter of Bèřèkhyāh therefore lives in the family of a man whom her father, on the wall, has as an enemy. The book does not say whether Bèřèkhyāh was still alive at that moment.
+The third time, it is about a marriage. The daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]] has married [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], the son of [[Toviyyah-l-ʿAmmoni|TōviYYāh]] (*Nehemiah* 6:18). Now [[Toviyyah-l-ʿAmmoni|TōviYYāh]] is trying to stop the building work. The granddaughter of BèřèkhYāh therefore lives in the family of a man whom her father, on the wall, has as an enemy. The book does not say whether BèřèkhYāh was still alive at that moment.
 
 ## See also
 
-House: [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]], the father.
+House: [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]], the father.
 
 Son: [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
@@ -30,9 +30,9 @@ Son: [[Meshullam-fils-de-Berekhyah|Məshullām]].
 
 Three other people bear it.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, son of ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, son of Zəřubbāvèl]]
-- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, son of ʿIddōʾ]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, son of ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, son of Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh, son of ʿIddōʾ]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Three other people bear it.
 — · בֶּרֶכְיָה
 
 Several people bear this name; the number 1296 belongs to all of them.
+
+Nature : personne

@@ -31,3 +31,5 @@ Die Brüder: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]] und [[Ben-
 ## Source
 
 8436 · תִּילוֹן
+
+Nature : personne

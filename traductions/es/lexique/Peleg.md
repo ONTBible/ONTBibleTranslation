@@ -55,3 +55,5 @@ La dispersión: [[Bāvèl]].
 
 6389 · פֶּלֶג
 G5317 · Φάλεκ
+
+Nature : personne

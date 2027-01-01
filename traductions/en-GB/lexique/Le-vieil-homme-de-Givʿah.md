@@ -23,3 +23,5 @@ In the end his daughter is not handed over. The traveller's wife is. The text sa
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

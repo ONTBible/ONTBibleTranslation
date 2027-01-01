@@ -39,3 +39,5 @@ Wer nach diesem Vers aus ihm hervorgeht: [[Pelishtim|Pəlishtīm]].
 ## Source
 
 3695 · כַּסְלֻחִים
+
+Nature : peuple

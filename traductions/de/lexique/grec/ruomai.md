@@ -19,7 +19,7 @@ In der Septuaginta gibt *ruomai* vor allem das Verb (*nātsal* / נָצַל | *r
 
 Vor dem Kreuz ist es zu hören. Oberhäupter der **kohănīm** verspotten [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Er hat auf* **ʾĔlohīm** *vertraut; der soll ihn jetzt befreien, wenn er ihn haben will*“ (*Matthäus* 27:43). Ihre Worte ähneln denen eines Psalms, in dem Spötter über einen leidenden Mann sagen: „*Er soll ihn befreien, denn er hat Gefallen an ihm*“ (*Psalmen* 22:9 (22:8)). Im Hebräischen steht dort *nātsal*, und schon die Septuaginta hat in diesem Vers *ruomai*.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert auch [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Aus* [[Tsiyyon|Tsiyyōn]] *wird der kommen, der befreit*“ (*Römer* 11:26). Das Hebräische hat hier ein anderes Wort, *goʾél*, der Verwandte, der loskauft (*Jesaja* 59:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert auch [[Yeshaʿyahu|YəshaʿYāhū]]: „*Aus* [[Tsiyyon|Tsiyyōn]] *wird der kommen, der befreit*“ (*Römer* 11:26). Das Hebräische hat hier ein anderes Wort, *goʾél*, der Verwandte, der loskauft (*Jesaja* 59:20).
 
 ### Bitten und erzählen
 

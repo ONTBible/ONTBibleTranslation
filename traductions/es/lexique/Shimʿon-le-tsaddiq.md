@@ -13,7 +13,7 @@
 
 Es ==el mismo **shém**== que el del hijo de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, oír: ==**YHWH** ha oído==. Es la explicación que [[Leʾah|Léʾāh]] da en el nacimiento de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]] (*Génesis* 29:33).
 
-La memoria de [[Yisraʾel|Yisřāʾél]] lo distingue por lo que era: *Shimʿōn ha-tsaddīq*, el que es **tsaddīq** — ajustado al orden. No «el Justo» en el sentido de una virtud que se cultiva: un hombre que ocupaba bien su lugar en el orden.
+La memoria de [[Yisraʾel|YisřāʾÉl]] lo distingue por lo que era: *Shimʿōn ha-tsaddīq*, el que es **tsaddīq** — ajustado al orden. No «el Justo» en el sentido de una virtud que se cultiva: un hombre que ocupaba bien su lugar en el orden.
 
 ## El kohén gādōl al que se recuerda
 
@@ -23,7 +23,7 @@ El Talmud guarda una señal de su servicio: durante los cuarenta años en que fu
 
 ## Cuál de los dos
 
-Dos hombres llamados Shimʿōn, cada uno hijo de un Ḥonyo, fueron **kohén gādōl** con cerca de un siglo de distancia, y la tradición duda entre ellos. *Yōséf bén Mattithyāhū* (Josefo) da el apodo al primero: lo llamaban así, escribe, por su piedad hacia **ʾĔlohīm** y su benevolencia hacia los suyos (*Antigüedades judías* XII, 2, 5). Ben Sira, en cambio, canta a «Shimʿōn, hijo de Ḥonyo, el **kohén gādōl**», al que a menudo se toma por el segundo: bajo él se reparó la casa y se fortificó el Templo, y Ben Sira lo muestra saliendo de la casa del velo ==«como la estrella de la mañana en medio de las nubes»== (*Eclesiástico* 50:1-6).
+Dos hombres llamados Shimʿōn, cada uno hijo de un Ḥonyo, fueron **kohén gādōl** con cerca de un siglo de distancia, y la tradición duda entre ellos. *Yōséf bén MattithYāhū* (Josefo) da el apodo al primero: lo llamaban así, escribe, por su piedad hacia **ʾĔlohīm** y su benevolencia hacia los suyos (*Antigüedades judías* XII, 2, 5). Ben Sira, en cambio, canta a «Shimʿōn, hijo de Ḥonyo, el **kohén gādōl**», al que a menudo se toma por el segundo: bajo él se reparó la casa y se fortificó el Templo, y Ben Sira lo muestra saliendo de la casa del velo ==«como la estrella de la mañana en medio de las nubes»== (*Eclesiástico* 50:1-6).
 
 ==No se sabe con certeza a cuál de los dos guardó la memoria==; la mayoría de los estudiosos recientes se inclinan por el segundo.
 
@@ -61,4 +61,6 @@ Otras once personas lo llevan.
 
 — · שִׁמְעוֹן
 
-Este hombre no aparece en ningún versículo hebreo; solo nos llega por la *Mishná*, el Talmud, *Yōséf bén Mattithyāhū* y Ben Sira. En la Biblia hebrea, el nombre es el del hijo de Yaʿăqov y el de la tribu que sale de él.
+Este hombre no aparece en ningún versículo hebreo; solo nos llega por la *Mishná*, el Talmud, *Yōséf bén MattithYāhū* y Ben Sira. En la Biblia hebrea, el nombre es el del hijo de Yaʿăqov y el de la tribu que sale de él.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥizqiyyāh, Vater von ʾĂmařyāh
+# ḤizqiYYāh, Vater von ʾĂmařYāh
 
 ## Aussprache
 
@@ -11,25 +11,25 @@
 
 ## Der **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה). Der Name bedeutet „Yāh hat gestärkt“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ḤizqiYYāh* / חִזְקִיָּה). Der Name bedeutet „Yāh hat gestärkt“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der König oder ein anderer?
 
-Ḥizqiyyāh ist der älteste der vier Väter, die das Buch von [[Tsefanyah|Tsəfanyāh]] nennt (*Zefanja* 1:1). So weit zurückzugehen ist nicht üblich. Daraus hat man einen Gedanken gewonnen: Dieser Ḥizqiyyāh wäre der **mèlèkh** von [[Yehudah|Yəhūdāh]], der [[ʾAssur|ʾAshshūř]] die Stirn geboten hat, und [[Tsefanyah|Tsəfanyāh]] wäre von königlichem Blut.
+ḤizqiYYāh ist der älteste der vier Väter, die das Buch von [[Tsefanyah|TsəfanYāh]] nennt (*Zefanja* 1:1). So weit zurückzugehen ist nicht üblich. Daraus hat man einen Gedanken gewonnen: Dieser ḤizqiYYāh wäre der **mèlèkh** von [[Yehudah|Yəhūdāh]], der [[ʾAssur|ʾAshshūř]] die Stirn geboten hat, und [[Tsefanyah|TsəfanYāh]] wäre von königlichem Blut.
 
-Die verstrichene Zeit lässt es zu. Aber der Vers nennt ihn nicht **mèlèkh**, obwohl er diesen Titel gleich danach [[Yoʾshiyyahu|Yoʾshiyyāhū]] gibt. Die Frage bleibt offen.
+Die verstrichene Zeit lässt es zu. Aber der Vers nennt ihn nicht **mèlèkh**, obwohl er diesen Titel gleich danach [[Yoʾshiyyahu|YoʾshiYYāhū]] gibt. Die Frage bleibt offen.
 
 ## Siehe auch
 
-Der Sohn: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]].
+Der Sohn: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]].
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh aus der Familie von ʾĀtéř]]
-- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, Sohn von Nəʿařyāh]]
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh aus der Familie von ʾĀtéř]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh, Sohn von NəʿařYāh]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · חִזְקִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2396 gehört ihnen allen.
+
+Nature : personne

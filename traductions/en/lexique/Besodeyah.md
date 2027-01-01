@@ -1,4 +1,4 @@
-# Bəsōdəyāh
+# BəsōdəYāh
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Bəsōdəyāh* / בְּסוֹדְיָה) may mean “in the secret of Yāh”, in the small circle of those to whom he confides. Yāh is a short form of **YHWH**.
+(*BəsōdəYāh* / בְּסוֹדְיָה) may mean “in the secret of Yāh”, in the small circle of those to whom he confides. Yāh is a short form of **YHWH**.
 
 ## His son at the old gate
 
-A gate of [[Yerushalayim|Yəřūshālayim]] was called the gate of the Yəshānāh, “the old one”. Two men repair it together: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] and [[Meshullam-fils-de-Besodeyah|Məshullām]], son of Bəsōdəyāh (*Nehemiah* 3:6). The name of Bəsōdəyāh is written only in this verse. No one else bears it in the Bible.
+A gate of [[Yerushalayim|Yəřūshālayim]] was called the gate of the Yəshānāh, “the old one”. Two men repair it together: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] and [[Meshullam-fils-de-Besodeyah|Məshullām]], son of BəsōdəYāh (*Nehemiah* 3:6). The name of BəsōdəYāh is written only in this verse. No one else bears it in the Bible.
 
 ## See also
 
@@ -28,3 +28,5 @@ Son: [[Meshullam-fils-de-Besodeyah|Məshullām]].
 ## Source
 
 1152 · בְּסוֹדְיָה
+
+Nature : personne

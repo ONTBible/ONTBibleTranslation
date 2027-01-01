@@ -13,7 +13,7 @@
 
 Un hijo vuelve, todavía lejos en el camino. Su padre lo ve, «*y,* dramōn, *se le echó al cuello*» (*Lucas* 15:20). Correr se dice (*trekhō* / τρέχω). En pasado, el griego toma otra raíz, *dram-*, como el español pasa de «voy» a «fui».
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo traduce 26 de las 29 veces (*řūts* / רוּץ | *trekhō* / τρέχω), «correr». En [[Yirmeyahu|Yiřməyāhū]], **YHWH** lo dice de los **nəvīʾīm** que se pusieron en camino por su cuenta: «*Yo no envié a los* **nəvīʾīm**, *y ellos corrieron*» (*Jeremías* 23:21).
+En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo traduce 26 de las 29 veces (*řūts* / רוּץ | *trekhō* / τρέχω), «correr». En [[Yirmeyahu|YiřməYāhū]], **YHWH** lo dice de los **nəvīʾīm** que se pusieron en camino por su cuenta: «*Yo no envié a los* **nəvīʾīm**, *y ellos corrieron*» (*Jeremías* 23:21).
 
 ### El estadio
 

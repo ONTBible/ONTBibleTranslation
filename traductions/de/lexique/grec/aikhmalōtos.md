@@ -11,7 +11,7 @@
 
 ==„Mit der Lanze gefangen“: Das Wort erzählt den Kampf.== Der (*aikhmalōtos* / αἰχμάλωτος) vereint *aikhmē*, die Lanzenspitze, und ein Verb, das „gefangen werden“ bedeutet. Er ist der Kriegsgefangene, Mann oder Frau, den man wegführt.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] öffnet die Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]] und liest: „*Er hat mich gesandt, den* aikhmalōtoi *die Freilassung auszurufen*“ (*Lukas* 4:18). Das Hebräische hat hier (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), „denen, die man gefangen genommen hat“ (*Jesaja* 61:1). Das sind keine Verurteilten, sondern Besiegte, fern von zu Hause.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] öffnet die Rolle von [[Yeshaʿyahu|YəshaʿYāhū]] und liest: „*Er hat mich gesandt, den* aikhmalōtoi *die Freilassung auszurufen*“ (*Lukas* 4:18). Das Hebräische hat hier (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), „denen, die man gefangen genommen hat“ (*Jesaja* 61:1). Das sind keine Verurteilten, sondern Besiegte, fern von zu Hause.
 
 ## Woher wir das wissen
 

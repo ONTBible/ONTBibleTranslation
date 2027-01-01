@@ -36,7 +36,7 @@ Su hijo: [[Genuvat|Gənuvath]].
 Otras dos personas lo llevan.
 
 - [[Hadad-fils-de-Bedad|Hădad, hijo de Bədad]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, marido de Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, marido de MəhétavʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -50,3 +50,5 @@ Otras dos personas lo llevan.
 — · הֲדַד
 
 Varias personas llevan este nombre; el número 1908 es el de todas ellas.
+
+Nature : personne

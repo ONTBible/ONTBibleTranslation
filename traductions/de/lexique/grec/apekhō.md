@@ -18,7 +18,7 @@ Das erhellt den Satz über die Leute, die in die Trompete blasen lassen, wenn si
 
 ### Weit weg sein
 
-Dasselbe Verb misst eine Entfernung. Der Sohn kommt zurück, und „*als er noch weit* apekhontos, *sah ihn sein Vater*“ (*Lukas* 15:20). In einem Vers von [[Yeshaʿyahu|Yəshaʿyāhū]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert, ist es der **lév**, der weit weg ist: „*Dieses Volk ehrt mich mit den Lippen, aber ihr* **lév** apekhei *weit von mir*“ (*Markus* 7:6). Im Hebräischen steht dort das Verb „sich entfernen“ (*Jesaja* 29:13).
+Dasselbe Verb misst eine Entfernung. Der Sohn kommt zurück, und „*als er noch weit* apekhontos, *sah ihn sein Vater*“ (*Lukas* 15:20). In einem Vers von [[Yeshaʿyahu|YəshaʿYāhū]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert, ist es der **lév**, der weit weg ist: „*Dieses Volk ehrt mich mit den Lippen, aber ihr* **lév** apekhei *weit von mir*“ (*Markus* 7:6). Im Hebräischen steht dort das Verb „sich entfernen“ (*Jesaja* 29:13).
 
 ### Sich fernhalten
 

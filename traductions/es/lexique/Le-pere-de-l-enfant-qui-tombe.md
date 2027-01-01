@@ -31,3 +31,5 @@ Luego añade: «*Pero si puedes algo, ven a socorrernos, ten compasión de nosot
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yōshawyāh
+# YōshawYāh
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Yōshawyāh* / יוֹשַׁוְיָה). On ne sait pas ce que ce nom veut dire. Il finit par *Yāh*, une forme courte de **YHWH**.
+(*YōshawYāh* / יוֹשַׁוְיָה). On ne sait pas ce que ce nom veut dire. Il finit par *Yāh*, une forme courte de **YHWH**.
 
 ## Le second fils d'ʾÈlnāʿam
 
-Yōshawyāh est venu se battre pour [[Dawid|Dāwid]] avec son frère [[Yerivay|Yəřīvay]]. Leur père s'appelle [[ʾElnaʿam|ʾÈlnāʿam]]. La liste des hommes forts les range entre un [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] au surnom étrange et un homme de [[Moʾav|Mōʾāv]] (*1 Chroniques* 11:46).
+YōshawYāh est venu se battre pour [[Dawid|Dāwid]] avec son frère [[Yerivay|Yəřīvay]]. Leur père s'appelle [[ʾElnaʿam|ʾÈlnāʿam]]. La liste des hommes forts les range entre un [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl]] au surnom étrange et un homme de [[Moʾav|Mōʾāv]] (*1 Chroniques* 11:46).
 
-Le nom de Yōshawyāh n'existe nulle part ailleurs. Son sens s'est perdu. Son village aussi : pour les deux frères, le verset ne donne que le père.
+Le nom de YōshawYāh n'existe nulle part ailleurs. Son sens s'est perdu. Son village aussi : pour les deux frères, le verset ne donne que le père.
 
 ## Voir aussi
 
@@ -33,3 +33,5 @@ Son frère : [[Yerivay|Yəřīvay]].
 ## Source
 
 3145 · יוֹשַׁוְיָה
+
+Nature : personne

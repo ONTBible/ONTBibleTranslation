@@ -39,3 +39,5 @@
 ## Source
 
 2294 · חַגִּית
+
+Nature : personne

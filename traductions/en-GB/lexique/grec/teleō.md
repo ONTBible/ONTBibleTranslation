@@ -18,7 +18,7 @@ The *telos* is the far end of a thing: its finish, its goal, what it was heading
 
 ### Behind the Greek: kālāh
 
-In the Septuagint aligned with the Hebrew, *teleō* has only six counterparts, and four times it is **kālāh**. One of them says of a **dāvāř** what the scene of the cross says of Scripture: [[Koresh|Kōřèsh]] makes his proclamation “*so that the **dāvāř** of **YHWH** by the mouth of Yiřməyāh might be accomplished*” (*li-khlōth dəvař YHWH mi-pī Yiřməyāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Ezra* 1:1. ==A dāvāř has an end point==, and it reaches it.
+In the Septuagint aligned with the Hebrew, *teleō* has only six counterparts, and four times it is **kālāh**. One of them says of a **dāvāř** what the scene of the cross says of Scripture: [[Koresh|Kōřèsh]] makes his proclamation “*so that the **dāvāř** of **YHWH** by the mouth of YiřməYāh might be accomplished*” (*li-khlōth dəvař YHWH mi-pī YiřməYāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Ezra* 1:1. ==A dāvāř has an end point==, and it reaches it.
 
 Another one is quite simple. [[Rut|Řūth]] reports the instruction of [[Boʿaz]], to stay close to his harvesters “*until they have* **kālāh** *my whole harvest*” (*ʿad ʾim killū ʾéth kol ha-qātsīř* / עַד אִם כִּלּוּ אֵת כָּל הַקָּצִיר), *Ruth* 2:21. And the greatest use of the verb is at the beginning: “*on the seventh day,* **ʾĔlohīm** **kālāh** *his work*” (*wa-yəkhal ʾĔlohīm ba-yōm ha-shəvīʿī məlaʾkhtō* / וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ), *Genesis* 2:2. There, the Septuagint uses a compound, *sunteleō*.
 

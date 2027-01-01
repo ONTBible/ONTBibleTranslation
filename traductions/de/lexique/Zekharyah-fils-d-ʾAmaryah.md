@@ -1,4 +1,4 @@
-# Zəkhařyāh, Sohn von ʾĂmařyāh
+# ZəkhařYāh, Sohn von ʾĂmařYāh
 
 ## Aussprache
 
@@ -11,39 +11,39 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāh* / זְכַרְיָה) bedeutet „Yāh hat sich erinnert“, von *zākhař*, sich erinnern. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Derselbe Name, einen Vers weiter
 
-Zəkhařyāh ist der Großvater von [[ʿAtayah|ʿĂthāyāh]], einem Mann aus [[Yehudah|Yəhūdāh]], der nach Yəřūshālayim zieht (*Nehemia* 11:4). Der nächste Vers stellt einen anderen Bewohner aus demselben Stamm vor, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], und unter seinen Vorfahren ist wieder ein [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. Um sie nicht zu verwechseln, muss man auf den Vater schauen. Dieser hier ist der Sohn von ʾĂmařyāh. Der andere ist „*Sohn des Shilonī*“ (*Nehemia* 11:5).
+ZəkhařYāh ist der Großvater von [[ʿAtayah|ʿĂthāyāh]], einem Mann aus [[Yehudah|Yəhūdāh]], der nach Yəřūshālayim zieht (*Nehemia* 11:4). Der nächste Vers stellt einen anderen Bewohner aus demselben Stamm vor, [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]], und unter seinen Vorfahren ist wieder ein [[Zekharyah-fils-du-Shiloni|ZəkhařYāh]]. Um sie nicht zu verwechseln, muss man auf den Vater schauen. Dieser hier ist der Sohn von ʾĂmařYāh. Der andere ist „*Sohn des Shilonī*“ (*Nehemia* 11:5).
 
 ## Siehe auch
 
-Das Haus: [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh]], der Vater.
+Das Haus: [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh]], der Vater.
 
-Der Sohn: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]].
+Der Sohn: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]].
 
 ## Derselbe Name
 
 17 weitere Personen tragen ihn.
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh aus der Familie von ʿIddōʾ]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh aus der Familie von Pařʿosh]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh aus der Familie von ʿÉlām]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, steht links von ʿÈzřāʾ]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, zu ʾIddō gesandt]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, Sohn von Bévay]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, Sohn von Pashḥūř]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, Sohn von Yāřovʿām]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh, Sohn von Yōnāthān]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, Sohn von Yəhōyādāʿ]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, Sohn des Shilonī]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, Trompeter beim Fest]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh, der nāvīʾ]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, Vater von ʾĂvī]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, Vater von Yōḥānān]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, Aufseher der Bauarbeiten am Tempel]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh aus der Familie von ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh aus der Familie von Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh aus der Familie von ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh, steht links von ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh, zu ʾIddō gesandt]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh, Sohn von Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh, Sohn von Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh, Sohn von Yāřovʿām]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh, Sohn von Yōnāthān]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh, Sohn von Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh, Sohn des Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh, Trompeter beim Fest]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh, der nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh, Vater von ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh, Vater von Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -57,3 +57,5 @@ Der Sohn: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh]].
 — · זְכַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

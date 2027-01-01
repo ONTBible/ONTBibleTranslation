@@ -22,9 +22,9 @@
 
 ## 另见
 
-父母：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩），母亲 [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]]（阿˘维伊雅¯°）。
+父母：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（鹤茨啰¯恩），母亲 [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh]]（阿˘维伊雅¯°）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）和 [[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（喇¯姆）、[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）、[[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）和 [[Seguv-fils-de-Ḥetsron|Səgūv]]（瑟古¯弗）。
 
 妻子：[[Ḥelʾah|Ḥèlʾāh]]（鹤勒阿¯°）和 [[Naʿarah|Naʿăřāh]]（纳亚˘喇¯°）。
 
@@ -39,3 +39,5 @@
 ## Source
 
 806 · אַשְׁחוּר
+
+Nature : personne

@@ -37,7 +37,7 @@ It is from this tribe that ==the daughters of [[Tselofḥad|Tsəlofḥād]]== co
 
 ## A name the books take up again
 
-The *Təhillīm* put the tribe in the mouth of **ʾĔlohīm**: “*mine is [[Gilʿad|Gilʿād]], mine is Mənashshèh*” (*Psalms* 60:9 (60:7)). And *Yəshaʿyāhū* shows the two brothers one against the other: “*Mənashshèh against [[ʾEfrayim|ʾÈfřayim]], and [[ʾEfrayim|ʾÈfřayim]] against Mənashshèh; together, they are against [[Yehudah|Yəhūdāh]]*” (*Isaiah* 9:20 (9:21)). In the division in *Yəḥèzqéʾl*, each tribe receives a strip from east to west, and Mənashshèh ==only one== (*Ezekiel* 48:4).
+The *Təhillīm* put the tribe in the mouth of **ʾĔlohīm**: “*mine is [[Gilʿad|Gilʿād]], mine is Mənashshèh*” (*Psalms* 60:9 (60:7)). And *YəshaʿYāhū* shows the two brothers one against the other: “*Mənashshèh against [[ʾEfrayim|ʾÈfřayim]], and [[ʾEfrayim|ʾÈfřayim]] against Mənashshèh; together, they are against [[Yehudah|Yəhūdāh]]*” (*Isaiah* 9:20 (9:21)). In the division in *YəḥèzqÉʾl*, each tribe receives a strip from east to west, and Mənashshèh ==only one== (*Ezekiel* 48:4).
 
 ## In Greek
 
@@ -49,7 +49,7 @@ The *Təhillīm* put the tribe in the mouth of **ʾĔlohīm**: “*mine is [[Gil
 
 ## See also
 
-The one it comes from: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]]. The same **shém**, borne by a king of [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]].
+The one it comes from: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]]. The same **shém**, borne by a king of [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of ḤizqiYYāhū]].
 
 The sister tribe and neighbour: [[ʾÈfřayim]]. Its lands beyond the [[Yařdén]]: [[Gilʿād]], [[Bāshān]]. From its tribe: [[Gidʿōn]].
 
@@ -71,3 +71,5 @@ The masters of the Talmud explained this letter. The man really was the grandson
 G3128 · Μανασσῆς
 
 This number follows the name, not the person. Of its hundred and forty-six uses, the tribe and its land have close to two thirds; the son of Yōséf and the king, about a sixth each. So the number goes to the tribe.
+
+Nature : peuple · lieu

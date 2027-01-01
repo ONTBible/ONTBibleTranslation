@@ -1,4 +1,4 @@
-# Yəhōyādāʿ, kohén antes que Tsəfanyāh
+# Yəhōyādāʿ, kohén antes que TsəfanYāh
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Aquel a quien reemplazaron
 
-Llega una carta de [[Bavel|Bāvèl]] para el **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Empieza así: «**YHWH** *te ha establecido **kohén** en lugar de Yəhōyādāʿ, el **kohén***» (*Jeremías* 29:26). [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] debe vigilar la casa de **YHWH** y hacer encerrar a los alborotadores.
+Llega una carta de [[Bavel|Bāvèl]] para el **kohén** [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]. Empieza así: «**YHWH** *te ha establecido **kohén** en lugar de Yəhōyādāʿ, el **kohén***» (*Jeremías* 29:26). [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]] debe vigilar la casa de **YHWH** y hacer encerrar a los alborotadores.
 
 ¿Quién es este Yəhōyādāʿ? Quizá simplemente el que tenía el cargo justo antes. Quizá el célebre **kohén** que, más de dos siglos antes, había puesto guardias en la casa de **YHWH** (*2 Reyes* 11:18). La frase se entiende de las dos maneras.
 
@@ -24,7 +24,7 @@ Otras tres personas lo llevan.
 
 - [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ, consejero de Dāwid]]
 - [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ, marido de Yəhōshèvaʿ]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, padre de Bənāyāhū]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, padre de BənāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · יְהוֹיָדָע
 
 Varias personas llevan este nombre; el número 3077 es el de todas ellas.
+
+Nature : personne

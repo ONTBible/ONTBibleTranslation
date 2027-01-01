@@ -18,7 +18,7 @@
 
 *Mark* tells that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passes one day in front of the office where taxes are collected. A man is sitting there: “[[Lewi-fils-de-Ḥalfay|Léwī]]*, the son of Ḥalfay*”. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to him: “*Follow me*”. He gets up and follows him (*Mark* 2:14).
 
-In the same scene, *Matthew* calls this man [[Mattityahu|Mattithyāhū]]. Is he the brother of [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]], or did their fathers only bear the same name? The text does not specify. No list of the Twelve says that these two are brothers, although the lists say it for others.
+In the same scene, *Matthew* calls this man [[Mattityahu|MattithYāhū]]. Is he the brother of [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]], or did their fathers only bear the same name? The text does not specify. No list of the Twelve says that these two are brothers, although the lists say it for others.
 
 ## In Greek
 
@@ -32,7 +32,7 @@ All five times, the name is in the form *Halfaiou*, “of Ḥalfay”: it serves
 
 Perhaps his **ʾishshāh**: [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]].
 
-His children: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] and perhaps [[Mattityahu|Mattithyāhū]].
+His children: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] and perhaps [[Mattityahu|MattithYāhū]].
 
 ## How we know this
 
@@ -45,3 +45,5 @@ His children: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] and perhaps [[Mattityahu|M
 G256 · Ἁλφαῖος
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

@@ -36,3 +36,5 @@ El que grita su nombre: el [[Ravshaqeh|Řavshāqéh]]. El imperio que la tomó: 
 ## Source
 
 774 · אַרְפָּד
+
+Nature : lieu

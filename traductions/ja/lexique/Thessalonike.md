@@ -43,3 +43,5 @@
 ## Source
 
 G2332 · Θεσσαλονίκη
+
+Nature : personne · lieu

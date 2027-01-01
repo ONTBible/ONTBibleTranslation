@@ -28,3 +28,5 @@ Quizá no sea una persona. Los nombres de esta lista se siguen sin separación c
 ## Source
 
 5562 · סַמְגַּר נְבוֹ
+
+Nature : personne

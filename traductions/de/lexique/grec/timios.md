@@ -22,7 +22,7 @@ In der *Offenbarung* sprechen fünf von sechs Stellen von Steinen. Sie schmücke
 
 ### Eine Frucht, ein Mann, ein Blut
 
-Der Bauer „*wartet auf die* timion *Frucht der* **ʾèřèts**“ (*Jakobus* 5:7). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] ist ein Lehrer der *Tōřāh*, „timios *für das ganze Volk*“ (*Apostelgeschichte* 5:34). Auch die Ehe soll es sein, „*bei allen*“ (*Hebräer* 13:4); der Satz hat kein Verb, und man kann ihn als Feststellung oder als Aufforderung lesen.
+Der Bauer „*wartet auf die* timion *Frucht der* **ʾèřèts**“ (*Jakobus* 5:7). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] ist ein Lehrer der *Tōřāh*, „timios *für das ganze Volk*“ (*Apostelgeschichte* 5:34). Auch die Ehe soll es sein, „*bei allen*“ (*Hebräer* 13:4); der Satz hat kein Verb, und man kann ihn als Feststellung oder als Aufforderung lesen.
 
 Der erste Brief von [[Kefaʾ|Kéfāʾ]] stellt die Preisliste auf den Kopf. Silber und Gold sind dort Dinge, die vergehen. Was den Loskauf bewirkt hat, ist „*ein Blut*, timiō, *wie von einem Lamm ohne Fehler und ohne Flecken*“ (*1. Petrus* 1:19).
 

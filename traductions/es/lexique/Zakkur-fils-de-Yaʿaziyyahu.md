@@ -1,4 +1,4 @@
-# Zakkūř, hijo de Yaʿăziyyāhū
+# Zakkūř, hijo de YaʿăziYYāhū
 
 ## Pronunciación
 
@@ -18,7 +18,7 @@ Zakkūř es nombrado entre [[Shoham]] y [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]]
 
 ## Ver también
 
-Su casa: [[Yaʿaziyyahu|Yaʿăziyyāhū]], su padre.
+Su casa: [[Yaʿaziyyahu|YaʿăziYYāhū]], su padre.
 
 Sus hermanos: [[Beno|Bənō]], [[Shoham]] y [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -30,8 +30,8 @@ Otras siete personas lo llevan.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī que sella el compromiso]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, hijo de ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, hijo de ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de Mattanyāh]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, hijo de MattanYāh]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, hijo de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, padre de Shammūaʿ]]
 
 ## Cómo lo sabemos
@@ -46,3 +46,5 @@ Otras siete personas lo llevan.
 — · זַכּוּר
 
 Varias personas llevan este nombre; el número 2139 es el de todas ellas.
+
+Nature : personne

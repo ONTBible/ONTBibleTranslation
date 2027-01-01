@@ -12,7 +12,7 @@ The earthworm, the larva of an insect, whatever swarms in wood or in dung: all o
 
 The Septuagint, the Greek translation of the Hebrew Bible, puts this word, five times out of the six uses compared, where the Hebrew has (*tōlaʿath* / תּוֹלַעַת | *skōlēx* / σκώληξ), the worm, or its neighboring form *tōléʿāh*.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of Gehenna, “*where their* skōlēx *does not die and where the fire does not go out*” (*Mark* 9:48). The sentence comes from the end of the book of [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 66:24). There, people go out and see corpses, those of the men who rebelled against **YHWH**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of Gehenna, “*where their* skōlēx *does not die and where the fire does not go out*” (*Mark* 9:48). The sentence comes from the end of the book of [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaiah* 66:24). There, people go out and see corpses, those of the men who rebelled against **YHWH**.
 
 ## How we know this
 

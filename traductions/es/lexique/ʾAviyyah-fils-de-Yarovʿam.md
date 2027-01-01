@@ -1,4 +1,4 @@
-# ʾĂviyyāh, hijo de Yāřovʿām
+# ʾĂviYYāh, hijo de Yāřovʿām
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). El nombre significa «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). El nombre significa «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**.
 
 ## El niño enfermo
 
-ʾĂviyyāh, todavía joven, cae enfermo (*1 Reyes* 14:1). Su padre [[Yarovʿam|Yāřovʿām]] envía a su madre, disfrazada, a consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] en [[Shiloh]]. El anciano está ciego, pero la reconoce por el ruido de sus pasos.
+ʾĂviYYāh, todavía joven, cae enfermo (*1 Reyes* 14:1). Su padre [[Yarovʿam|Yāřovʿām]] envía a su madre, disfrazada, a consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] en [[Shiloh]]. El anciano está ciego, pero la reconoce por el ruido de sus pasos.
 
-El niño morirá en el momento en que ella vuelva a entrar en la ciudad. Será el único de la familia en recibir una tumba, porque «*se ha encontrado en él algo de **tōv** hacia **YHWH***» (*1 Reyes* 14:13). Ella cruza el umbral de la casa, y el muchacho muere. Todo [[Yisraʾel|Yisřāʾél]] lo llora.
+El niño morirá en el momento en que ella vuelva a entrar en la ciudad. Será el único de la familia en recibir una tumba, porque «*se ha encontrado en él algo de **tōv** hacia **YHWH***» (*1 Reyes* 14:13). Ella cruza el umbral de la casa, y el muchacho muere. Todo [[Yisraʾel|YisřāʾÉl]] lo llora.
 
 ## Ver también
 
@@ -29,12 +29,12 @@ Su hermano: [[Nadav-fils-de-Yarovʿam|Nādāv]].
 
 Otras seis personas lo llevan.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, mujer de Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, hijo de Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, hijo de Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, hijo de Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén del octavo turno]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén que volvió de Bāvèl]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, mujer de Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, hijo de Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, hijo de ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, hijo de Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén del octavo turno]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén que volvió de Bāvèl]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras seis personas lo llevan.
 — · אֲבִיָּה
 
 Varias personas llevan este nombre; el número 29 es el de todas ellas.
+
+Nature : personne

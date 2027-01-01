@@ -1,4 +1,4 @@
-# ʾĂmařyāhū, head kohén under Yəhōshāfāt
+# ʾĂmařYāhū, head kohén under Yəhōshāfāt
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*ʾĂmařyāhū* / אֲמַרְיָהוּ) means “Yāhū has promised”, from *ʾāmař*, to say. Yāhū is a short form of **YHWH**.
+(*ʾĂmařYāhū* / אֲמַרְיָהוּ) means “Yāhū has promised”, from *ʾāmař*, to say. Yāhū is a short form of **YHWH**.
 
 ## For the affairs of YHWH
 
 [[Yehoshafat|Yəhōshāfāt]] organizes justice. He puts judges in each fortified city, then a court in [[Yerushalayim|Yəřūshālayim]], for the difficult cases: a murder, a disagreement about a rule.
 
-There are two men in charge at its head. ʾĂmařyāhū, the chief **kohén**, takes care of “*every **dāvāř** of **YHWH***”, every matter that concerns him. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] takes care of those of the **mèlèkh** (*2 Chronicles* 19:11). [[Yehoshafat|Yəhōshāfāt]] ends with an encouragement: “*Be strong and act.*”
+There are two men in charge at its head. ʾĂmařYāhū, the chief **kohén**, takes care of “*every **dāvāř** of **YHWH***”, every matter that concerns him. [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]] takes care of those of the **mèlèkh** (*2 Chronicles* 19:11). [[Yehoshafat|Yəhōshāfāt]] ends with an encouragement: “*Be strong and act.*”
 
 ## The same name
 
 One other person bears it.
 
-- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařyāhū, distributor in the towns of the kohănīm]]
+- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařYāhū, distributor in the towns of the kohănīm]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ One other person bears it.
 — · אֲמַרְיָהוּ
 
 Several people bear this name; the number 568 belongs to all of them.
+
+Nature : personne

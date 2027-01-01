@@ -2,7 +2,7 @@
 
 ## Man warnt ihn
 
-[[Yeriḥo|Yəřīḥō]] ist eine von einer Mauer umschlossene Stadt, nahe am [[Yarden|Yařdén]]. Ihr **mèlèkh**, ihr König, erfährt die Nachricht schon am ersten Abend: „*Siehe, Männer sind heute Nacht hierhergekommen, Söhne von [[Yisraʾel|Yisřāʾél]], um das Land zu erkunden*“ (*Josua* 2:2). Er weiß sogar, bei wem sie eingekehrt sind.
+[[Yeriḥo|Yəřīḥō]] ist eine von einer Mauer umschlossene Stadt, nahe am [[Yarden|Yařdén]]. Ihr **mèlèkh**, ihr König, erfährt die Nachricht schon am ersten Abend: „*Siehe, Männer sind heute Nacht hierhergekommen, Söhne von [[Yisraʾel|YisřāʾÉl]], um das Land zu erkunden*“ (*Josua* 2:2). Er weiß sogar, bei wem sie eingekehrt sind.
 
 Er lässt [[Raḥav|Řāḥāv]] sagen: „*Bring die Männer heraus, die zu dir gekommen sind*“ (*Josua* 2:3).
 
@@ -21,3 +21,5 @@ Er lässt [[Raḥav|Řāḥāv]] sagen: „*Bring die Männer heraus, die zu dir
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## 三万六千人の家族
 
-ʿUzzī（ʿウッズィー）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）の六人の息子の中で、最初に名が挙がります（*歴代誌上* 7:2）。一覧がその先まで伝えているのは、彼だけです。息子の[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）、それから四人の孫です（*歴代誌上* 7:3）。
+ʿUzzī（ʿウッズィー）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）の六人の息子の中で、最初に名が挙がります（*歴代誌上* 7:2）。一覧がその先まで伝えているのは、彼だけです。息子の[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）、それから四人の孫です（*歴代誌上* 7:3）。
 
 ==彼らの戦の部隊は三万六千人を数えます。==この書は、その理由を言っています。「*彼らには妻と息子が多かったから*」です（*歴代誌上* 7:4）。
 
@@ -22,15 +22,15 @@
 
 家：父[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）。
 
-兄弟：[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（レ˘ファーヤー）、[[Yeriʾel|Yəřīʾél]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Yivsam|Yivsām]]（イィヴサーㇺ）、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
+兄弟：[[Refayah-fils-de-Tolaʿ|ŘəfāYāh]]（レ˘ファーヤー）、[[Yeriʾel|YəřīʾÉl]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Yivsam|Yivsām]]（イィヴサーㇺ）、[[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）。
 
-息子：[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）。
+息子：[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、Yədaʿyāh（イェ˘ダʿァヤー）の一族の人]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī（ʿウッズィー）、YədaʿYāh（イェ˘ダʿァヤー）の一族の人]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī（ʿウッズィー）、Buqqī（ブッʿキー）の息子]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（ʿウッズィー）、Bèlaʿ（ベラ゚ʿァ）の息子]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī（ʿウッズィー）、Bānī（バーニー）の息子]]
@@ -49,3 +49,5 @@
 — · עֻזִּי
 
 この名を持つ人は何人もいます。5813番は、その全員に共通の番号です。
+
+Nature : personne

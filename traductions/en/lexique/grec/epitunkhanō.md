@@ -13,7 +13,7 @@ Hitting the target you were aiming at: Greek says (*epitunkhanō* / ἐπιτυ�
 
 Twice, the thing obtained had been promised. [[ʾAvraham|ʾAvřāhām]], “*having waited patiently,* epetukhen *the promise*” (*Hebrews* 6:15). Others, further on, “epetukhon *promises*” through trust (*Hebrews* 11:33).
 
-The verb also serves to tell of failure. “*What* [[Yisraʾel|Yisřāʾél]] *is seeking, that it has not* epetukhen”, writes [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romans* 11:7). And the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] says to people who covet and fight: “*you cannot* epitukhein” (*James* 4:2).
+The verb also serves to tell of failure. “*What* [[Yisraʾel|YisřāʾÉl]] *is seeking, that it has not* epetukhen”, writes [[Shaʾul-de-Tarsos|Shāʾūl]] (*Romans* 11:7). And the letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] says to people who covet and fight: “*you cannot* epitukhein” (*James* 4:2).
 
 ## How we know this
 

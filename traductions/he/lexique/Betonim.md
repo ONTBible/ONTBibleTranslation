@@ -30,3 +30,5 @@
 ## Source
 
 993 · בְּטֹנִים
+
+Nature : lieu

@@ -23,3 +23,5 @@ No word of hers is reported. She does not come back in the stories.
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

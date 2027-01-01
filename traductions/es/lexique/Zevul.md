@@ -33,3 +33,5 @@ Cuando la tropa baja de las montañas, él está allí, al lado de [[Gaʿal]]. =
 ## Source
 
 2083 · זְבֻל
+
+Nature : personne

@@ -42,3 +42,5 @@ One other person bears it.
 — · חֶבְרוֹן
 
 Several people bear this name; the number 2275 belongs to all of them.
+
+Nature : personne

@@ -35,3 +35,5 @@ Danach sagt die Erzählung nur noch, dass „*man*“ die Worte von [[ʾEster|ʾ
 ## Source
 
 2047 · הֲתָךְ
+
+Nature : personne

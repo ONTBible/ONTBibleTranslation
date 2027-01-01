@@ -16,7 +16,7 @@ Ella pide una sola cosa, dos meses. Quiere ir a las montañas con sus amigas a l
 
 Al cabo de los dos meses, vuelve por sí misma. «*Él hizo con ella según el voto que había hecho*» (*Jueces* 11:39). El versículo no dice más. La mayoría entiende que la mató. Otros piensan que se la guardó sin marido para **YHWH**, porque la frase continúa así: «*ella no había conocido varón*». El texto no describe nada.
 
-De ella nace una costumbre. Cada año, durante cuatro días, las hijas de [[Yisraʾel|Yisřāʾél]] van a cantar por la hija de [[Yiftaḥ|Yiftāḥ]] (*Jueces* 11:40).
+De ella nace una costumbre. Cada año, durante cuatro días, las hijas de [[Yisraʾel|YisřāʾÉl]] van a cantar por la hija de [[Yiftaḥ|Yiftāḥ]] (*Jueces* 11:40).
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ De ella nace una costumbre. Cada año, durante cuatro días, las hijas de [[Yisr
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

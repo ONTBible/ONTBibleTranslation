@@ -25,7 +25,7 @@ The list specifies that he is “*of the sons of [[ʾEfrayim|ʾÈfřayim]]*” (
 
 One other person bears it.
 
-- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, son of ʿĂzařyāh]]
+- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, son of ʿĂzařYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · חֶלֶץ
 
 Several people bear this name; the number 2503 belongs to all of them.
+
+Nature : personne

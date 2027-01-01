@@ -30,3 +30,5 @@ Der Sohn: [[Bar-Timai|Bař-Tīmay]].
 G5090 · Τιμαῖος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τιμαῖος.
+
+Nature : personne

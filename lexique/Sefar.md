@@ -40,3 +40,5 @@ Ceux dont il marque le pays : les fils de [[Yoqtān]]. L'autre bout : [[Meshaʾ|
 ## Source
 
 5611 · סְפָר
+
+Nature : lieu

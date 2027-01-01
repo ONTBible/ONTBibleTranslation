@@ -18,7 +18,7 @@
 
 Nəḥushtāʾ ist die **ʾishshāh** von [[Yehoyaqim|Yəhōyāqīm]]. Ihr Sohn [[Yehoyakhin|Yəhōyākhīn]] wird mit achtzehn Jahren **mèlèkh**, und bei dieser Gelegenheit wird sie genannt (*2. Könige* 24:8).
 
-Drei Monate später ist das Heer von [[Bavel|Bāvèl]] da. Der junge König geht hinaus, um sich zu ergeben, „*er und seine Mutter*“ (*2. Könige* 24:12). Sie zieht mit ihm nach [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] hatte es dem Sohn angekündigt: Du und „*deine Mutter, die dich geboren hat*“, ihr werdet dort sterben (*Jeremia* 22:26).
+Drei Monate später ist das Heer von [[Bavel|Bāvèl]] da. Der junge König geht hinaus, um sich zu ergeben, „*er und seine Mutter*“ (*2. Könige* 24:12). Sie zieht mit ihm nach [[Bavel|Bāvèl]]. [[Yirmeyahu|YiřməYāhū]] hatte es dem Sohn angekündigt: Du und „*deine Mutter, die dich geboren hat*“, ihr werdet dort sterben (*Jeremia* 22:26).
 
 ## Siehe auch
 
@@ -37,3 +37,5 @@ Der Sohn: [[Yehoyakhin|Yəhōyākhīn]].
 ## Source
 
 5179 · נְחֻשְׁתָּא
+
+Nature : personne

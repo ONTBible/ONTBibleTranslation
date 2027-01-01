@@ -11,7 +11,7 @@
 
 Der (*toikhos* / τοῖχος) ist die Mauer eines Hauses, eines Hofes oder eines Tempels. Ein verwandtes Wort, *teikhos*, steht für die Festungsmauer einer Stadt. *Toikhos* sagte man auch zu den Seitenwänden eines Schiffes.
 
-Die einzige Stelle hier ist eine Beschimpfung. [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]], der **kohén gādōl**, hat [[Shaʾul-de-Tarsos|Shāʾūl]] gerade auf den Mund schlagen lassen. Der antwortet: „**ʾĔlohīm** *wird dich schlagen, du getünchter* toikhe!“ (*Apostelgeschichte* 23:3). Er wirft ihm vor, dazusitzen, um nach der *Tōřāh* zu richten, und einen Schlag gegen die *Tōřāh* zu befehlen. Als man ihm sagt, dass das der **kohén gādōl** ist, antwortet [[Shaʾul-de-Tarsos|Shāʾūl]], er habe es nicht gewusst.
+Die einzige Stelle hier ist eine Beschimpfung. [[Ḥananyah-le-kohen-gadol|ḤănanYāh]], der **kohén gādōl**, hat [[Shaʾul-de-Tarsos|Shāʾūl]] gerade auf den Mund schlagen lassen. Der antwortet: „**ʾĔlohīm** *wird dich schlagen, du getünchter* toikhe!“ (*Apostelgeschichte* 23:3). Er wirft ihm vor, dazusitzen, um nach der *Tōřāh* zu richten, und einen Schlag gegen die *Tōřāh* zu befehlen. Als man ihm sagt, dass das der **kohén gādōl** ist, antwortet [[Shaʾul-de-Tarsos|Shāʾūl]], er habe es nicht gewusst.
 
 ## Woher wir das wissen
 

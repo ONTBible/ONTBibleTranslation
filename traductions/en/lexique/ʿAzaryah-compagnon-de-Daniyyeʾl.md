@@ -1,4 +1,4 @@
-# ʿĂzařyāh, companion of Dāniyyéʾl
+# ʿĂzařYāh, companion of DāniyyÉʾl
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**. In [[Bavel|Bāvèl]], he will be called ʿĂvéd Nəgō. In the first word you can hear “servant”.
+(*ʿĂzařYāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**. In [[Bavel|Bāvèl]], he will be called ʿĂvéd Nəgō. In the first word you can hear “servant”.
 
 ## A name that was changed
 
-ʿĂzařyāh is a boy from [[Yehudah|Yəhūdāh]]. King [[Nevukhadnettsar|Nəvūkhadnètstsař]] has taken [[Yerushalayim|Yəřūshālayim]] and had young men of good family taken away. They will be trained for three years, then they will serve in the palace.
+ʿĂzařYāh is a boy from [[Yehudah|Yəhūdāh]]. King [[Nevukhadnettsar|Nəvūkhadnètstsař]] has taken [[Yerushalayim|Yəřūshālayim]] and had young men of good family taken away. They will be trained for three years, then they will serve in the palace.
 
-They are four friends: [[Daniyyeʾl|Dāniyyéʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] and ʿĂzařyāh (*Daniel* 1:6). The chief of the servants begins by replacing their names. ʿĂzařyāh's name spoke of **YHWH**. The new one no longer speaks of him (*Daniel* 1:7).
+They are four friends: [[Daniyyeʾl|DāniyyÉʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]] and ʿĂzařYāh (*Daniel* 1:6). The chief of the servants begins by replacing their names. ʿĂzařYāh's name spoke of **YHWH**. The new one no longer speaks of him (*Daniel* 1:7).
 
 ## One night to save their heads
 
 The king has a dream that frightens him. He demands that his wise men guess it. They are not able to, and he orders all the wise men of [[Bavel|Bāvèl]] to be killed. The four friends are among them.
 
-[[Daniyyeʾl|Dāniyyéʾl]] goes home and warns his three companions. He asks them to plead with the God of heaven together with him (*Daniel* 2:17-18). The answer comes during the night. [[Daniyyeʾl|Dāniyyéʾl]] then obtains for his friends the charge of the affairs of the province of [[Bavel|Bāvèl]] (*Daniel* 2:49).
+[[Daniyyeʾl|DāniyyÉʾl]] goes home and warns his three companions. He asks them to plead with the God of heaven together with him (*Daniel* 2:17-18). The answer comes during the night. [[Daniyyeʾl|DāniyyÉʾl]] then obtains for his friends the charge of the affairs of the province of [[Bavel|Bāvèl]] (*Daniel* 2:49).
 
 ## The gold statue
 
@@ -42,16 +42,16 @@ The man whose name said “**YHWH** has helped” goes back to his work, with a 
 
 Ten other people bear it.
 
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, son of ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, son of ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, son of Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, son of Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, son of Yəhōshāfāt named first]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, son of Yəhōshāfāt named fourth]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, son of Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, who builds near his house]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, who explains the tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, who returns with Zəřubbāvèl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, son of ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, son of ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, son of Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, son of Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, son of Yəhōshāfāt named first]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, son of Yəhōshāfāt named fourth]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, son of ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, who builds near his house]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, who explains the tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, who returns with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -65,3 +65,5 @@ Ten other people bear it.
 — · עֲזַרְיָה
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

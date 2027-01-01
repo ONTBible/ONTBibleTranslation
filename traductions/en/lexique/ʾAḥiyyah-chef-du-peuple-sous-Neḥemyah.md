@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh, leader of the people under Nəḥèmyāh
+# ʾĂḥiYYāh, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʾĂḥiyyāh* / אֲחִיָּה) means “brother of Yāh”. Yāh is a short form of **YHWH**.
+(*ʾĂḥiYYāh* / אֲחִיָּה) means “brother of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The only “and” in the list
 
-Forty-four leaders of the people follow one another, without a word between their names. ==Only once, the Hebrew writes “and”: “*and ʾĂḥiyyāh*”== (*Nehemiah* 10:27 (10:26)). He is the thirty-ninth, before [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]].
+Forty-four leaders of the people follow one another, without a word between their names. ==Only once, the Hebrew writes “and”: “*and ʾĂḥiYYāh*”== (*Nehemiah* 10:27 (10:26)). He is the thirty-ninth, before [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]].
 
 The text does not explain this little word. Perhaps it opened a last group. Perhaps a copyist added it without thinking. About the man himself, the Bible says nothing more.
 
@@ -23,14 +23,14 @@ The text does not explain this little word. Perhaps it opened a last group. Perh
 
 Eight other people bear it.
 
-- [[ʾAḥiyyah|ʾĂḥiyyāh of Shiloh]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, son of ʾÉhūd]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, son of ʾĂḥitūv]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, son of Yəřaḥməʾél]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, keeper of the treasuries]]
-- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, the Pəlonī]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, father of Baʿshāʾ]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh, scribe of Shəlomoh]]
+- [[ʾAḥiyyah|ʾĂḥiYYāh of Shiloh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh, son of ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh, son of ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh, son of YəřaḥməʾÉl]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh, keeper of the treasuries]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh, the Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh, father of Baʿshāʾ]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh, scribe of Shəlomoh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Eight other people bear it.
 — · אֲחִיָּה
 
 Several people bear this name; the number 281 belongs to all of them.
+
+Nature : personne

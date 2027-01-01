@@ -1,4 +1,4 @@
-# Yizřaḥyāh, Leiter der Sänger
+# YizřaḥYāh, Leiter der Sänger
 
 ## Aussprache
 
@@ -10,19 +10,19 @@
 
 ## Der **Shém**
 
-(*Yizřaḥyāh* / יִזְרַחְיָה) bedeutet „Yāh wird leuchten“. Das Verb *zāřaḥ* sagt man von der Sonne, die aufgeht. *Yāh* ist eine Kurzform von **YHWH**.
+(*YizřaḥYāh* / יִזְרַחְיָה) bedeutet „Yāh wird leuchten“. Das Verb *zāřaḥ* sagt man von der Sonne, die aufgeht. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der, der die Stimmen leitet
 
-Die Trompeten stehen bereit. Da „*ließen sich die Sänger hören, und Yizřaḥyāh, der Verantwortliche*“ (*Nehemia* 12:42). Diese Sänger kamen aus Dörfern, die rund um [[Yerushalayim|Yəřūshālayim]] gebaut waren (*Nehemia* 12:29). Jemand musste sie leiten, und das ist er.
+Die Trompeten stehen bereit. Da „*ließen sich die Sänger hören, und YizřaḥYāh, der Verantwortliche*“ (*Nehemia* 12:42). Diese Sänger kamen aus Dörfern, die rund um [[Yerushalayim|Yəřūshālayim]] gebaut waren (*Nehemia* 12:29). Jemand musste sie leiten, und das ist er.
 
-Was er leitet, hört man weit über die Mauern hinaus, die man gerade gefeiert hat: Die Freude der Stadt trägt sehr weit (*Nehemia* 12:43). Yizřaḥyāh wird nur an diesem Tag genannt.
+Was er leitet, hört man weit über die Mauern hinaus, die man gerade gefeiert hat: Die Freude der Stadt trägt sehr weit (*Nehemia* 12:43). YizřaḥYāh wird nur an diesem Tag genannt.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh, Sohn von ʿUzzī]]
+- [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh, Sohn von ʿUzzī]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · יִזְרַחְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3156 gehört ihnen allen.
+
+Nature : personne

@@ -38,3 +38,5 @@ Sus hermanas: [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]], [
 — · תִּרְצָה
 
 El número 8656 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

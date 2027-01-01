@@ -23,7 +23,7 @@ After each of these names, the text writes “*his son*”. It can be read to me
 
 Just after, the list speaks of “[[ʿEsheq|ʿÉshèq]] *his brother*”, the brother of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:39). If ʾÈlʿāsāh is indeed the father of [[ʾAtsel|ʾĀtsél]], [[ʿEsheq|ʿÉshèq]] is also his son. He would then be the grandfather of [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], whose sons are known as archers.
 
-The same name is borne by [[ʾElʿasah-fils-de-Shafan|a messenger]]. He carried to [[Bavel|Bāvèl]] the letter that [[Yirmeyahu|Yiřməyāhū]] was writing to the exiles (*Jeremiah* 29:3).
+The same name is borne by [[ʾElʿasah-fils-de-Shafan|a messenger]]. He carried to [[Bavel|Bāvèl]] the letter that [[Yirmeyahu|YiřməYāhū]] was writing to the exiles (*Jeremiah* 29:3).
 
 ## See also
 
@@ -52,3 +52,5 @@ Three other people bear it.
 — · אֶלְעָשָׂה
 
 Several people bear this name; the number 501 belongs to all of them.
+
+Nature : personne

@@ -53,3 +53,5 @@ Vier weitere Personen tragen ihn.
 — · יוֹבָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3103 gehört ihnen allen.
+
+Nature : personne · peuple

@@ -13,7 +13,7 @@
 
 ## Eine Stadt, zwei Gründer
 
-Yèřèd ist der Erstgeborene von [[Yehudiyyah|der Yəhudiyyāh]]. Man nennt ihn „*Vater von [[Gedor-ville-de-Yehudah|Gədōř]]*“ (*1. Chronik* 4:18). [[Gedor-ville-de-Yehudah|Gədōř]] ist eine Stadt in den Bergen (*Josua* 15:58). Doch einige Zeilen weiter oben war der „*Vater von [[Gedor-ville-de-Yehudah|Gədōř]]*“ ein anderer Mann, [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1. Chronik* 4:4). Vielleicht haben sich zwei Familien am selben Ort niedergelassen. Vielleicht gab es auch zwei Städte.
+Yèřèd ist der Erstgeborene von [[Yehudiyyah|der Yəhudiyyāh]]. Man nennt ihn „*Vater von [[Gedor-ville-de-Yehudah|Gədōř]]*“ (*1. Chronik* 4:18). [[Gedor-ville-de-Yehudah|Gədōř]] ist eine Stadt in den Bergen (*Josua* 15:58). Doch einige Zeilen weiter oben war der „*Vater von [[Gedor-ville-de-Yehudah|Gədōř]]*“ ein anderer Mann, [[Penuʾel-pere-de-Gedor|PənūʾÉl]] (*1. Chronik* 4:4). Vielleicht haben sich zwei Familien am selben Ort niedergelassen. Vielleicht gab es auch zwei Städte.
 
 [[Yered|Der andere Yèřèd]] lebte vor den großen Wassern. Er ist der Vater von [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Genesis* 5:18).
 
@@ -21,13 +21,13 @@ Yèřèd ist der Erstgeborene von [[Yehudiyyah|der Yəhudiyyāh]]. Man nennt ihn
 
 Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Yehudiyyah|Yəhudiyyāh]], die Mutter.
 
-Die Geschwister: [[Ḥever-pere-de-Sokho|Ḥèvèř]], [[Yequtiʾel|Yəqūthīʾél]], [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] und [[Yishbaḥ]].
+Die Geschwister: [[Ḥever-pere-de-Sokho|Ḥèvèř]], [[Yequtiʾel|YəqūthīʾÉl]], [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] und [[Yishbaḥ]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yered|Yèřèd, Sohn von Mahălalʾél]]
+- [[Yered|Yèřèd, Sohn von MahălalʾÉl]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · יֶרֶד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3382 gehört ihnen allen.
+
+Nature : personne

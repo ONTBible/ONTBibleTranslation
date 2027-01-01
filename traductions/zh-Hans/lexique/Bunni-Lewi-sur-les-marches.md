@@ -13,7 +13,7 @@
 
 ## 哀哭的一天
 
-那是七月二十四日。人们来的时候禁着食，穿着麻布，身上撒着土：这些都是哀悼的记号（*尼希米记* 9:1）。有八个 [[Lewi|Ləwiyyim]]（乐威伊易姆）走上台阶，当着众人向 **YHWH** 大声呼求，Bunnī（布恩尼¯）是其中之一。他排第五，在 [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]]（舍瓦恩雅¯°）和 [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]（谢嘞伏雅¯°）中间（*尼希米记* 9:4）。
+那是七月二十四日。人们来的时候禁着食，穿着麻布，身上撒着土：这些都是哀悼的记号（*尼希米记* 9:1）。有八个 [[Lewi|Ləwiyyim]]（乐威伊易姆）走上台阶，当着众人向 **YHWH** 大声呼求，Bunnī（布恩尼¯）是其中之一。他排第五，在 [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh]]（舍瓦恩雅¯°）和 [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]]（谢嘞伏雅¯°）中间（*尼希米记* 9:4）。
 
 同一节里还有两个 [[Bani-qui-explique-la-torah|Bānī]]（巴¯尼¯），这样一来，八个名字里有三个几乎一样。
 
@@ -21,8 +21,8 @@
 
 另有两个人也叫这个名字。
 
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī（布恩尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[Bunni-pere-de-Ḥashavyah|Būnnī（布¯恩尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的父亲]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī（布恩尼¯），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī（布¯恩尼¯），ḤăshavYāh（海˘沙弗雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · בֻּנִּי
 
 叫这个名字的不止一个人；编号 1138 是他们共用的。
+
+Nature : personne

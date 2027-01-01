@@ -21,7 +21,7 @@ Una y otra convienen al relato. ==Precisamente por eso ninguna se demuestra con 
 
 Una **ʾishshāh** de [[Mōʾāv]], viuda de un hijo de [[ʾĔlīmèlèkh]]. Su suegra [[Naʿomi|Noʿŏmī]] vuelve a [[Beit-Leḥem|Béth Lèḥèm]] sin **ʾīsh** y sin hijos, y manda a sus dos nueras de vuelta a casa de sus madres. [[ʿOrpah|ʿOřpāh]] la besa y se va.
 
-==Y Řūth **dāvaq** a ella== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Rut* 1:14. Es el verbo del **ʾīsh** que **dāvaq** a su **ʾishshāh**, y de [[Yisřāʾél]] que **dāvaq** a **YHWH**: la adherencia que no se deshace sin desgarro.
+==Y Řūth **dāvaq** a ella== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Rut* 1:14. Es el verbo del **ʾīsh** que **dāvaq** a su **ʾishshāh**, y de [[YisřāʾÉl]] que **dāvaq** a **YHWH**: la adherencia que no se deshace sin desgarro.
 
 Luego lo dice, y es un juramento: «*adonde tú vayas, iré; donde tú pases la noche, la pasaré; tu pueblo será mi pueblo, y tu **ʾĔlohīm** mi **ʾĔlohīm**; donde tú mueras, moriré*» (1:16-17). Cambia de casa, de pueblo y de **ʾĔlohīm** ==en un solo gesto==, y el texto sigue llamándola ==la [[Moʾav|Mōʾăviyyāh]]==.
 
@@ -71,3 +71,5 @@ Su pueblo de origen: [[Mōʾāv]]. Lo que hace: **ḥèsèd**, **dāvaq**.
 
 7327 · רוּת
 G4503 · Ῥούθ
+
+Nature : personne

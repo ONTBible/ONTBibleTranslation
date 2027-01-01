@@ -1,4 +1,4 @@
-# Maḥséyāh
+# MaḥséYāh
 
 ## Pronunciación
 
@@ -9,17 +9,17 @@
 
 ## El **Shém**
 
-(*Maḥséyāh* / מַחְסֵיָה) significa «Yāh es un refugio». *Yāh* es una forma corta de **YHWH**. Un *maḥsèh* es el abrigo adonde uno corre cuando estalla la tormenta.
+(*MaḥséYāh* / מַחְסֵיָה) significa «Yāh es un refugio». *Yāh* es una forma corta de **YHWH**. Un *maḥsèh* es el abrigo adonde uno corre cuando estalla la tormenta.
 
 ## El abuelo de dos hermanos
 
-Maḥséyāh es el padre de [[Neriyyahu|Néřiyyāh]]. Tiene dos nietos cercanos a [[Yirmeyahu|Yiřməyāhū]], y a propósito de uno, y luego del otro, se lo nombra.
+MaḥséYāh es el padre de [[Neriyyahu|NéřiYYāh]]. Tiene dos nietos cercanos a [[Yirmeyahu|YiřməYāhū]], y a propósito de uno, y luego del otro, se lo nombra.
 
-[[Barukh|Bāřūkh]] recibe la escritura de compra del campo de [[ʿAnatot|ʿĂnāthōth]]. Ante testigos se escribe su nombre completo, hasta el abuelo (*Jeremías* 32:12). [[Serayah-fils-de-Neriyyah|Səřāyāh]], por su parte, acompaña al **mèlèkh** a [[Bavel|Bāvèl]]. Se lleva un rollo que debe leer allí, y luego echar al [[Prat|Pəřāth]] con una piedra atada (*Jeremías* 51:59-63).
+[[Barukh|Bāřūkh]] recibe la escritura de compra del campo de [[ʿAnatot|ʿĂnāthōth]]. Ante testigos se escribe su nombre completo, hasta el abuelo (*Jeremías* 32:12). [[Serayah-fils-de-Neriyyah|SəřāYāh]], por su parte, acompaña al **mèlèkh** a [[Bavel|Bāvèl]]. Se lleva un rollo que debe leer allí, y luego echar al [[Prat|Pəřāth]] con una piedra atada (*Jeremías* 51:59-63).
 
 ## Ver también
 
-Su hijo: [[Neriyyahu|Néřiyyāh]].
+Su hijo: [[Neriyyahu|NéřiYYāh]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su hijo: [[Neriyyahu|Néřiyyāh]].
 ## Source
 
 4271 · מַחְסֵיָה
+
+Nature : personne

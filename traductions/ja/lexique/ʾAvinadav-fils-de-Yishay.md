@@ -13,7 +13,7 @@
 
 ## 二番目に前を通る
 
-[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）は、未来の**mèlèkh**（メレ゚ッㇸ）を[[Yishai|Yishay]]（イィシャィ）の息子たちの中から見いだすために、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）に来ています。長子が退けられたばかりです。そこで[[Yishai|Yishay]]（イィシャィ）はʾĂvīnādāv（ア˘ヴィーナーダーヴ）を呼び、[[Shemuʾel|Shəmūʾél]]（シェ˘ムーエーㇽ゚）の前を通らせます。「*この者も、**YHWH**は選ばなかった*」（*サムエル記上* 16:8）。この言葉は、次の弟のときにも繰り返されます。
+[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）は、未来の**mèlèkh**（メレ゚ッㇸ）を[[Yishai|Yishay]]（イィシャィ）の息子たちの中から見いだすために、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）に来ています。長子が退けられたばかりです。そこで[[Yishai|Yishay]]（イィシャィ）はʾĂvīnādāv（ア˘ヴィーナーダーヴ）を呼び、[[Shemuʾel|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）の前を通らせます。「*この者も、**YHWH**は選ばなかった*」（*サムエル記上* 16:8）。この言葉は、次の弟のときにも繰り返されます。
 
 ## Shāʾūl（シャーウーㇽ゚）の兵士
 
@@ -25,7 +25,7 @@
 
 家：父[[Yishai|Yishay]]（イィシャィ）。
 
-兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
+兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）、[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（ア˘ヴィーガイィㇽ゚）。
 
 ## 同じ名の人
 
@@ -46,3 +46,5 @@
 — · אֲבִינָדָב
 
 この名を持つ人は何人もいます。41番は、その全員に共通の番号です。
+
+Nature : personne

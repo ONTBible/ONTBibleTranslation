@@ -1,4 +1,4 @@
-# Řəfāyāh, fils de Yishʿī
+# ŘəfāYāh, fils de Yishʿī
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Řəfāyāh* / רְפָיָה). Le nom veut dire « Yāh a guéri ». *Yāh* est une forme courte de **YHWH**, et *řāfāʾ* veut dire guérir.
+(*ŘəfāYāh* / רְפָיָה). Le nom veut dire « Yāh a guéri ». *Yāh* est une forme courte de **YHWH**, et *řāfāʾ* veut dire guérir.
 
 ## Installés « jusqu'à ce jour »
 
-Řəfāyāh est le troisième des quatre frères qui commandent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:42).
+ŘəfāYāh est le troisième des quatre frères qui commandent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:42).
 
 Ils ne font pas un simple coup de main. Après avoir battu les gens de [[ʿAmaleq|ʿĂmāléq]], ils restent : « *ils habitèrent là jusqu'à ce jour* » (*1 Chroniques* 4:43). « Ce jour », c'est celui où l'on a écrit ces lignes. Des familles de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivaient donc encore dans la montagne de [[Seʿir|Séʿīř]].
 
@@ -22,15 +22,15 @@ Ils ne font pas un simple coup de main. Après avoir battu les gens de [[ʿAmale
 
 Sa maison : [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] son père.
 
-Ses frères : [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Ses frères : [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## Le même nom
 
 Trois autres personnes le portent.
 
-- [[Refayah-descendant-de-Zerubbavel|Řəfāyāh, descendant de Zəřubbāvèl]]
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, fils de Tōlāʿ]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, fils de Ḥūř]]
+- [[Refayah-descendant-de-Zerubbavel|ŘəfāYāh, descendant de Zəřubbāvèl]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, fils de Tōlāʿ]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, fils de Ḥūř]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · רְפָיָה
 
 Plusieurs personnes portent ce nom ; le numéro 7509 est le leur à toutes.
+
+Nature : personne

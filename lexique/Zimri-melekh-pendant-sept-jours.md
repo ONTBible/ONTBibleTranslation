@@ -13,7 +13,7 @@
 
 ## Il tue son maître
 
-Zimřī est un **sař**, un chef : il commande la moitié des chars de [[Yisraʾel|Yisřāʾél]]. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī entre et le tue (*1 Rois* 16:10).
+Zimřī est un **sař**, un chef : il commande la moitié des chars de [[Yisraʾel|YisřāʾÉl]]. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Zimřī entre et le tue (*1 Rois* 16:10).
 
 À peine assis sur le trône, il fait mourir toute la maison de [[Baʿshaʾ|Baʿshāʾ]], le père d'[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], sans épargner les parents ni les amis.
 
@@ -25,7 +25,7 @@ Zimřī voit que la ville est prise. Il se retire dans la partie fortifiée du p
 
 ## Son nom devient une insulte
 
-Une quarantaine d'années plus tard, un autre officier, [[Yehuʾ|Yéhūʾ]], vient de tuer son **mèlèkh**. Il entre à [[Yizreʿeʾl|Yizřəʿèʾl]]. De sa fenêtre, la vieille reine [[ʾIzevel|ʾĪzèvèl]], les yeux maquillés, lui lance : « *Est-ce la paix, Zimřī, meurtrier de son maître ?* » (*2 Rois* 9:31). Lui aussi vient de tuer celui qu'il servait. Et Zimřī n'avait tenu que sept jours.
+Une quarantaine d'années plus tard, un autre officier, [[Yehuʾ|Yéhūʾ]], vient de tuer son **mèlèkh**. Il entre à [[Yizreʿeʾl|YizřəʿÈʾl]]. De sa fenêtre, la vieille reine [[ʾIzevel|ʾĪzèvèl]], les yeux maquillés, lui lance : « *Est-ce la paix, Zimřī, meurtrier de son maître ?* » (*2 Rois* 9:31). Lui aussi vient de tuer celui qu'il servait. Et Zimřī n'avait tenu que sept jours.
 
 ## Le même nom
 
@@ -46,3 +46,5 @@ Deux autres personnes le portent.
 — · זִמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 2174 est le leur à toutes.
+
+Nature : personne

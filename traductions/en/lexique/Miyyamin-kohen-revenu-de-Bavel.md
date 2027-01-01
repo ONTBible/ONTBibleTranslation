@@ -17,9 +17,9 @@ Miyyāmin is a chief of **kohănīm**, those who serve in the sanctuary. He come
 
 ## The missing chief
 
-The list in *Nehemiah* 12:12-21 always follows the same pattern: the family, then the man who leads it. “*For [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*”. For Minyāmīn, nothing. ==The text goes straight on to the next family== (*Nehemiah* 12:17). A name probably dropped out when the list was copied.
+The list in *Nehemiah* 12:12-21 always follows the same pattern: the family, then the man who leads it. “*For [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*”. For Minyāmīn, nothing. ==The text goes straight on to the next family== (*Nehemiah* 12:17). A name probably dropped out when the list was copied.
 
-The family still existed in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], since a Miyyāmin puts his seal on the document. Was he its chief, or a man who signed with the ancestor's name? We do not know.
+The family still existed in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], since a Miyyāmin puts his seal on the document. Was he its chief, or a man who signed with the ancestor's name? We do not know.
 
 ## The same name
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · מִיָּמִן
 
 Several people bear this name; the number 4326 belongs to all of them.
+
+Nature : personne

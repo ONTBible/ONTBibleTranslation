@@ -10,7 +10,7 @@
 
 ### Pedir porque falta
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y su mujer no tienen hijos. Un **malʾākh** le dice: «*No tengas miedo* […]*: tu* deēsis *fue escuchada, y tu mujer* […] *te dará un hijo*» (*Lucas* 1:13). La (*deēsis* / δέησις) es la petición de aquel a quien le falta algo. El nombre viene de *deomai*, «tener necesidad», y luego «rogarle a alguien que». Entre los griegos significa a la vez la necesidad y la solicitud, incluso escrita.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] y su mujer no tienen hijos. Un **malʾākh** le dice: «*No tengas miedo* […]*: tu* deēsis *fue escuchada, y tu mujer* […] *te dará un hijo*» (*Lucas* 1:13). La (*deēsis* / δέησις) es la petición de aquel a quien le falta algo. El nombre viene de *deomai*, «tener necesidad», y luego «rogarle a alguien que». Entre los griegos significa a la vez la necesidad y la solicitud, incluso escrita.
 
 «Oración» la traduce sin traicionarla, pero el griego tiene otra palabra más amplia, *proseukhē*, reservada a la que se dirige a **ʾĔlohīm**. La *deēsis* ==conserva el hueco del que sale==. Una carta pone las dos juntas: «*Con toda* proseukhēs *y* deēseōs, *orando en todo tiempo en* **Řūaḥ**» (*Efesios* 6:18).
 
@@ -20,7 +20,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, el hebreo que hay 
 
 ### Por otro
 
-También se hace por los demás. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe de los suyos, [[Yisraʾel|Yisřāʾél]]: «*el deseo de mi* **lév** *y mi* deēsis *a* **ʾĔlohīm** *por ellos buscan la liberación*» (*Romanos* 10:1). Y cuenta con la de la gente de [[Korinthos]], que así lo ayuda (*2 Corintios* 1:11).
+También se hace por los demás. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe de los suyos, [[Yisraʾel|YisřāʾÉl]]: «*el deseo de mi* **lév** *y mi* deēsis *a* **ʾĔlohīm** *por ellos buscan la liberación*» (*Romanos* 10:1). Y cuenta con la de la gente de [[Korinthos]], que así lo ayuda (*2 Corintios* 1:11).
 
 ## Cómo lo sabemos
 

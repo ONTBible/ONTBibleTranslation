@@ -61,3 +61,5 @@ G2455 · Ἰούδας
 G923 · Βαρσαββᾶς
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

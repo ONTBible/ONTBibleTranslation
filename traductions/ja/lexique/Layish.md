@@ -27,3 +27,5 @@ Layish（ラ゚イィㇱ）は、息子[[Palti-fils-de-Layish|Paltī]]（パㇽ�
 ## Source
 
 3889 · לַיִשׁ
+
+Nature : personne

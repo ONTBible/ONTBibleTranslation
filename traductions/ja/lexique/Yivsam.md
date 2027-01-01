@@ -19,7 +19,7 @@ Yivsām（イィヴサーㇺ）は、[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（ト
 
 家：父[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（トーラ゚ーʿァ）。
 
-兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（レ˘ファーヤー）、[[Yeriʾel|Yəřīʾél]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
+兄弟：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）、[[Refayah-fils-de-Tolaʿ|ŘəfāYāh]]（レ˘ファーヤー）、[[Yeriʾel|YəřīʾÉl]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@ Yivsām（イィヴサーㇺ）は、[[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]（ト
 ## Source
 
 3005 · יִבְשָׂם
+
+Nature : personne

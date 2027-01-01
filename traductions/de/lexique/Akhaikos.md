@@ -27,3 +27,5 @@ Akhaikos wird als Letzter genannt. Er gehörte vielleicht zum Haus von [[Stefana
 G883 · Ἀχαϊκός
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀχαϊκός.
+
+Nature : personne

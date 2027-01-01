@@ -12,7 +12,7 @@
 
 ## “The father of Qəʿīlāh”
 
-The list of the tribe of [[Yehudah|Yəhūdāh]] names the sons of the **ʾishshāh** of [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]], sister of [[Naḥam-fils-de-Hodiyyah|Naḥam]]: “*the father of [[Qeʿilah|Qəʿīlāh]], the Gařmī, and [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], the [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*” (*1 Chronicles* 4:19).
+The list of the tribe of [[Yehudah|Yəhūdāh]] names the sons of the **ʾishshāh** of [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]], sister of [[Naḥam-fils-de-Hodiyyah|Naḥam]]: “*the father of [[Qeʿilah|Qəʿīlāh]], the Gařmī, and [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], the [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*” (*1 Chronicles* 4:19).
 
 [[Qeʿilah|Qəʿīlāh]] is a town. In these lists, the “father” of a town means the one who founded it, or the one from whom its inhabitants descend.
 
@@ -20,7 +20,7 @@ The sentence can also be divided differently: “*sister of [[Naḥam-fils-de-Ho
 
 ## See also
 
-His mother: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]], or the **ʾishshāh** of [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+His mother: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]], or the **ʾishshāh** of [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 His mother's brother: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 
@@ -34,3 +34,5 @@ His mother's brother: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 ## Source
 
 1636 · גַּרְמִי
+
+Nature : peuple

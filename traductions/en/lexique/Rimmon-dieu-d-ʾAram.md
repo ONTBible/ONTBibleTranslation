@@ -35,3 +35,5 @@ The one who asks: [[Naʿaman|Naʿămān]]. The one who answers: [[ʾElishaʿ|ʾ�
 ## Source
 
 7417 a · רִמּוֹן
+
+Nature : dieu

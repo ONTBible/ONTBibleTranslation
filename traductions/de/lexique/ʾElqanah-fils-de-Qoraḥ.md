@@ -16,7 +16,7 @@
 
 Das Buch *Exodus* gibt [[Qoraḥ|Qořaḥ]] drei Söhne: [[ʾAssir-fils-de-Qoraḥ|ʾAssīř]], ʾÈlqānāh und [[ʾEvyasaf|ʾĂvīʾāsāf]] (*Exodus* 6:24). Die *Chronik* reiht dieselben Namen anders auf, als folgten sie einander vom Vater zum Sohn: „*ʾÈlqānāh sein Sohn, und [[ʾEvyasaf|ʾÈvyāsāf]] sein Sohn*“ (*1. Chronik* 6:8 (6:23)). Der Text erklärt den Unterschied nicht.
 
-Der Name bleibt in der Familie. Viel später wird ein anderer [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], ein Nachkomme von [[Qoraḥ|Qořaḥ]], der Vater von [[Shemuʾel|Shəmūʾél]] sein.
+Der Name bleibt in der Familie. Viel später wird ein anderer [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], ein Nachkomme von [[Qoraḥ|Qořaḥ]], der Vater von [[Shemuʾel|ShəmūʾÉl]] sein.
 
 ## Siehe auch
 
@@ -47,3 +47,5 @@ Sieben weitere Personen tragen ihn.
 — · אֶלְקָנָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 511 gehört ihnen allen.
+
+Nature : personne

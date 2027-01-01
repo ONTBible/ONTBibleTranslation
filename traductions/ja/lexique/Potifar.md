@@ -25,3 +25,5 @@ Pōtīfař（ポーティーファㇽ）は[[Parʿoh-au-temps-de-Yosef|Pařʿoh]
 ## Source
 
 6318 · פּוֹטִיפַר
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shāʾūl* / שָׁאוּל)（シャーウーㇽ゚）。この名は「求められた」という意味です。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の最初の**mèlèkh**（メレ゚ッㇸ）の名でもあります。
+(*Shāʾūl* / שָׁאוּל)（シャーウーㇽ゚）。この名は「求められた」という意味です。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の最初の**mèlèkh**（メレ゚ッㇸ）の名でもあります。
 
 ## Kənaʿan（ケ˘ナʿアン）の女の息子
 
@@ -26,7 +26,7 @@ Shāʾūl（シャーウーㇽ゚）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]
 
 両親：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、母[[ha-Kenaʿanit-mere-de-Shaʾul|ha-Kənaʿănīth]]（ハ＝ケ˘ナʿア˘ニーㇲ゚）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）。
 
 息子：[[Shallum-fils-de-Shaʾul|Shallum]]（シャッル゚ㇺ）。
 
@@ -36,7 +36,7 @@ Shāʾūl（シャーウーㇽ゚）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]
 
 - [[Shaʾul-de-Tarsos|Tarsos（タㇽソㇲ′）のShāʾūl（シャーウーㇽ゚）]]
 - [[Shaʾul-fils-de-Qish|Shāʾūl（シャーウーㇽ゚）、Qīsh（ʿキーㇱ）の息子]]
-- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl（シャーウーㇽ゚）、ʿUzziyyāh（ʿウッズィッヤー）の息子]]
+- [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl（シャーウーㇽ゚）、ʿUzziYYāh（ʿウッズィッヤー）の息子]]
 - [[Shaʾul-melekh-d-ʾEdom|Shāʾūl（シャーウーㇽ゚）、ʾĔdōm（エ˘ドーㇺ）のmèlèkh（メレ゚ッㇸ）]]
 
 ## どうして分かるのか
@@ -50,3 +50,5 @@ Shāʾūl（シャーウーㇽ゚）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]
 — · שָׁאוּל
 
 この名を持つ人は何人もいます。7586番は、その全員に共通の番号です。
+
+Nature : personne

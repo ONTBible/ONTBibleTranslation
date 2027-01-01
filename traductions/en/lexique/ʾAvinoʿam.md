@@ -37,3 +37,5 @@ Son: [[Baraq|Bāřāq]].
 ## Source
 
 42 · אֲבִינֹעַם
+
+Nature : personne

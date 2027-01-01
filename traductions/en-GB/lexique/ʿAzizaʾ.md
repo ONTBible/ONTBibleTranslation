@@ -24,3 +24,5 @@ It is the ninth month, in the middle of the rainy season. All the men have three
 ## Source
 
 5819 · עֲזִיזָא
+
+Nature : personne

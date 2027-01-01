@@ -4,7 +4,7 @@
 
 He comes from [[Yehudah|Yəhūdāh]]. The story calls him “the man of **ʾĔlohīm**” and does not give his name. At [[Bet-ʾEl|Béth-ʾÉl]], King [[Yarovʿam|Yāřovʿām]] is standing near the altar he has had built.
 
-The man does not speak to the king. He speaks to the stone: “*Altar, altar!*” (*1 Kings* 13:2). One day, a son will be born in the house of [[Dawid|Dāwid]], and human bones will be burned on you. He even says his name: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+The man does not speak to the king. He speaks to the stone: “*Altar, altar!*” (*1 Kings* 13:2). One day, a son will be born in the house of [[Dawid|Dāwid]], and human bones will be burned on you. He even says his name: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 The king stretches out his hand to have him arrested. His hand dries up, and he can no longer draw it back. The altar splits. The king then asks him to pray for him. The man prays, and the hand is healed.
 
@@ -24,7 +24,7 @@ The old man comes to fetch him, weeps for him and puts him in his own tomb: “*
 
 ## Many reigns later
 
-King [[Yoʾshiyyahu|Yoʾshiyyāhū]] is born, as he had said. He destroys the altar of [[Bet-ʾEl|Béth-ʾÉl]] and burns on it the bones from the nearby tombs. Then he sees a monument and asks what it is. It is the tomb of the man who came from [[Yehudah|Yəhūdāh]], the people answer, the one who had announced all this. “*Leave him, let no one move his bones*” (*2 Kings* 23:18).
+King [[Yoʾshiyyahu|YoʾshiYYāhū]] is born, as he had said. He destroys the altar of [[Bet-ʾEl|Béth-ʾÉl]] and burns on it the bones from the nearby tombs. Then he sees a monument and asks what it is. It is the tomb of the man who came from [[Yehudah|Yəhūdāh]], the people answer, the one who had announced all this. “*Leave him, let no one move his bones*” (*2 Kings* 23:18).
 
 ## How we know this
 
@@ -33,3 +33,5 @@ King [[Yoʾshiyyahu|Yoʾshiyyāhū]] is born, as he had said. He destroys the al
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

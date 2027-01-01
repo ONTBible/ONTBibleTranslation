@@ -14,7 +14,7 @@
 
 ## 王的母亲的城
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）八岁作王。文本马上写出他母亲的名字，和她是哪里人：“[[Yedidah|Yədīdāh]]（耶迪¯达¯°），[[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]]（亚˘达¯雅¯°）*的女儿，Botsqath（博茨喀思）人*”（*列王纪下* 22:1）。==要不是她，这座城就只是名单上的一个名字。==
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）八岁作王。文本马上写出他母亲的名字，和她是哪里人：“[[Yedidah|Yədīdāh]]（耶迪¯达¯°），[[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]]（亚˘达¯雅¯°）*的女儿，Botsqath（博茨喀思）人*”（*列王纪下* 22:1）。==要不是她，这座城就只是名单上的一个名字。==
 
 它在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的低地丘陵间，靠近 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆）那一边。各城的名单把它排在 [[Lakhish|Lākhīsh]]（拉¯辉¯什）和 [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]]（爱格罗¯恩）中间（*约书亚记* 15:39）。
 
@@ -22,7 +22,7 @@
 
 ## 另见
 
-城里的人：[[Yedidah|Yədīdāh]]（耶迪¯达¯°）和她的父亲 [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]]（亚˘达¯雅¯°）。年幼的王：[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）。
+城里的人：[[Yedidah|Yədīdāh]]（耶迪¯达¯°）和她的父亲 [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]]（亚˘达¯雅¯°）。年幼的王：[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 1218 · בָּצְקַת
+
+Nature : lieu

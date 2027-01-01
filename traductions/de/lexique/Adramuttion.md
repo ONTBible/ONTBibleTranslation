@@ -35,3 +35,5 @@ Die Gegend: [[Musia]]. Die Provinz: [[Asia]]. Der Hafen, in dem man das Schiff v
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

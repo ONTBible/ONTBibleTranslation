@@ -14,7 +14,7 @@
 
 ## La douce et l'amère
 
-Au début du voyage, [[Yisraʾel|Yisřāʾél]] arrive assoiffé à [[Marah|Māřāh]], « l'amère ». L'eau y est imbuvable. **YHWH** montre un morceau de bois à [[Mosheh|Moshèh]], qui le jette dedans, « *et les eaux devinrent douces* » (*Exode* 15:25). Le verbe est de la même famille que Mithqāh.
+Au début du voyage, [[Yisraʾel|YisřāʾÉl]] arrive assoiffé à [[Marah|Māřāh]], « l'amère ». L'eau y est imbuvable. **YHWH** montre un morceau de bois à [[Mosheh|Moshèh]], qui le jette dedans, « *et les eaux devinrent douces* » (*Exode* 15:25). Le verbe est de la même famille que Mithqāh.
 
 Bien plus loin sur la route, la liste des camps donne ce nom : « *Ils partirent de* [[Teraḥ-etape-du-desert|Tāřaḥ]] *et campèrent à Mithqāh* » (*Nombres* 33:28). ==Une étape s'appelle l'amère, une autre la douce.== Au verset suivant, le peuple est déjà reparti.
 
@@ -33,3 +33,5 @@ L'étape d'avant : [[Teraḥ-etape-du-desert|Tāřaḥ]]. L'eau amère : [[Marah
 ## Source
 
 4989 · מִתְקָה
+
+Nature : lieu

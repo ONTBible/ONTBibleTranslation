@@ -15,7 +15,7 @@
 
 Reina sobre [[ʾAssur|ʾAshshūř]], el imperio del septentrión. El libro de *Isaías* lo nombra una sola vez, para dar una fecha: «*el año en que el tařtān vino a [[ʾAshdod|ʾAshdōd]], cuando Sařgōn, **mèlèkh** de [[ʾAssur|ʾAshshūř]], lo envió*» (*Isaías* 20:1). El *tařtān* es el comandante de su ejército. [[ʾAshdod|ʾAshdōd]], una ciudad a orillas del mar, es atacada y tomada.
 
-Es entonces cuando [[Yeshaʿyahu|Yəshaʿyāhū]] camina desnudo y descalzo, durante tres años. Muestra así cómo otros pueblos serán llevados a su vez (*Isaías* 20:2-4).
+Es entonces cuando [[Yeshaʿyahu|YəshaʿYāhū]] camina desnudo y descalzo, durante tres años. Muestra así cómo otros pueblos serán llevados a su vez (*Isaías* 20:2-4).
 
 ## Lo que dicen sus propios textos
 
@@ -33,3 +33,5 @@ El libro de los *Reyes* también cuenta el fin de [[Shomron|Shoməřōn]], pero 
 ## Source
 
 5623 · סַרְגוֹן
+
+Nature : personne

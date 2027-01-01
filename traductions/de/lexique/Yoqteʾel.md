@@ -1,4 +1,4 @@
-# Yoqthəʾél
+# YoqthəʾÉl
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yoqthəʾél* / יָקְתְאֵל). Das Ende des Namens ist **ʾÉl**, ein Name Gottes. Der Anfang ist nicht sicher erklärt.
+(*YoqthəʾÉl* / יָקְתְאֵל). Das Ende des Namens ist **ʾÉl**, ein Name Gottes. Der Anfang ist nicht sicher erklärt.
 
 ## Der Fels, der seinen Namen wechselt
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], **mèlèkh** von [[Yehudah|Yəhūdāh]], schlägt [[ʾEdom|ʾĔdōm]] im Salztal: zehntausend Tote. Dann nimmt er eine Festung ein, *ha-Sèlaʿ*, „der Fels“. Er gibt ihr einen neuen Namen: „*Er nannte sie Yoqthəʾél, bis auf diesen Tag*“ (*2. Könige* 14:7).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]], **mèlèkh** von [[Yehudah|Yəhūdāh]], schlägt [[ʾEdom|ʾĔdōm]] im Salztal: zehntausend Tote. Dann nimmt er eine Festung ein, *ha-Sèlaʿ*, „der Fels“. Er gibt ihr einen neuen Namen: „*Er nannte sie YoqthəʾÉl, bis auf diesen Tag*“ (*2. Könige* 14:7).
 
 Lange dachte man an Petra, die in den Fels gehauene Stadt. Viele ziehen heute es-Sela vor, einen Felsen weiter nördlich in Jordanien, der den Namen bewahrt hat.
 
@@ -27,11 +27,11 @@ Ist es derselbe Fels? Der Text sagt es nicht: Das Wort bezeichnet auch jeden bel
 
 ## Eine andere Stadt
 
-Ein Yoqthəʾél gibt es auch im niedrigen Hügelland von [[Yehudah|Yəhūdāh]], neben [[Lakhish|Lākhīsh]] genannt (*Josua* 15:38). Man weiß nichts darüber.
+Ein YoqthəʾÉl gibt es auch im niedrigen Hügelland von [[Yehudah|Yəhūdāh]], neben [[Lakhish|Lākhīsh]] genannt (*Josua* 15:38). Man weiß nichts darüber.
 
 ## Siehe auch
 
-Der den Namen gibt: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. Das eroberte Land: [[ʾEdom|ʾĔdōm]].
+Der den Namen gibt: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]]. Das eroberte Land: [[ʾEdom|ʾĔdōm]].
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Der den Namen gibt: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]. Das eroberte La
 ## Source
 
 3371 · יָקְתְאֵל
+
+Nature : lieu

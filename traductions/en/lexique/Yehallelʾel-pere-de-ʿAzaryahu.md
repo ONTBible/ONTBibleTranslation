@@ -1,4 +1,4 @@
-# Yəhallèlʾél, father of ʿĂzařyāhū
+# YəhallèlʾÉl, father of ʿĂzařYāhū
 
 ## Pronunciation
 
@@ -11,21 +11,21 @@
 
 ## The **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל) means “he will praise God”. We hear in it *hallél*, to praise, the verb of *haləlū-Yāh*.
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל) means “he will praise God”. We hear in it *hallél*, to praise, the verb of *haləlū-Yāh*.
 
 ## A name that sings
 
-Yəhallèlʾél is of the branch of [[Merari|Məřāřī]]. His son [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] helps to purify the house of **YHWH** (*2 Chronicles* 29:12). When the work is finished, the king asks the [[Lewi|Ləwiyyim]] to “*praise **YHWH***” with the words of [[Dawid|Dāwid]]. The text then uses the verb *hallél* twice (*2 Chronicles* 29:30). We do not know whether Yəhallèlʾél was still alive to hear it.
+YəhallèlʾÉl is of the branch of [[Merari|Məřāřī]]. His son [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]] helps to purify the house of **YHWH** (*2 Chronicles* 29:12). When the work is finished, the king asks the [[Lewi|Ləwiyyim]] to “*praise **YHWH***” with the words of [[Dawid|Dāwid]]. The text then uses the verb *hallél* twice (*2 Chronicles* 29:30). We do not know whether YəhallèlʾÉl was still alive to hear it.
 
 ## See also
 
-Son: [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]].
+Son: [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél, father of Zīf]]
+- [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl, father of Zīf]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · יְהַלֶּלְאֵל
 
 Several people bear this name; the number 3094 belongs to all of them.
+
+Nature : personne

@@ -44,3 +44,5 @@ El otro borde de la fundición: [[Sukkot|Sukkōth]]. El que funde el bronce: [[�
 ## Source
 
 6891 · צָרְתָן
+
+Nature : lieu

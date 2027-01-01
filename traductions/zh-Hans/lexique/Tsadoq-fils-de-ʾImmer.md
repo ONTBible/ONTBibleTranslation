@@ -13,7 +13,7 @@
 
 ## 沿着自家的房子
 
-在东边，靠近马门的地方，房子离城墙很近。各人修的都是从自己家看得见的那一段。Tsādōq（察¯多¯刻）“*对着自己的房子*”修（*尼希米记* 3:29）。他排在 **kohănīm**（科哈˘尼¯姆）后面，[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]]（舍玛鄂雅¯°）前面，那是一个守门人。所以他自己很可能也是 **kohén**（科亥恩）。另一个 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻），[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]（巴亚˘纳¯′）的儿子，在鱼门附近修墙（*尼希米记* 3:4）。
+在东边，靠近马门的地方，房子离城墙很近。各人修的都是从自己家看得见的那一段。Tsādōq（察¯多¯刻）“*对着自己的房子*”修（*尼希米记* 3:29）。他排在 **kohănīm**（科哈˘尼¯姆）后面，[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]]（舍玛鄂雅¯°）前面，那是一个守门人。所以他自己很可能也是 **kohén**（科亥恩）。另一个 [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]]（察¯多¯刻），[[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]]（巴亚˘纳¯′）的儿子，在鱼门附近修墙（*尼希米记* 3:4）。
 
 ## 另见
 
@@ -23,7 +23,7 @@
 
 另有七个人也叫这个名字。
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq（察¯多¯刻），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Tsadoq-fils-d-Azor|Tsādōq（察¯多¯刻），Azōr（娅佐¯洱）的儿子]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq（察¯多¯刻），Baʿănāʾ（巴亚˘纳¯′）的儿子]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq（察¯多¯刻），Dāwid（达¯威德）的 kohén（科亥恩）]]
@@ -42,3 +42,5 @@
 — · צָדוֹק
 
 叫这个名字的不止一个人；编号 6659 是他们共用的。
+
+Nature : personne

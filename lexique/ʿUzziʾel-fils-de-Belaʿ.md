@@ -1,4 +1,4 @@
-# ʿUzzīʾél, fils de Bèlaʿ
+# ʿUzzīʾÉl, fils de Bèlaʿ
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל). Le nom veut dire « Ma force est **ʾÉl** », ma force est Dieu.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל). Le nom veut dire « Ma force est **ʾÉl** », ma force est Dieu.
 
 ## Un chef dans la tribu de Binyāmin
 
-ʿUzzīʾél est placé au milieu des cinq fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 7:7). Le verset les appelle « *chefs de maison des pères* » : chacun a derrière lui sa parenté, avec ses hommes en âge de se battre. On a inscrit tout ce monde sur une liste, famille par famille, et l'on a trouvé 22 034 hommes.
+ʿUzzīʾÉl est placé au milieu des cinq fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 7:7). Le verset les appelle « *chefs de maison des pères* » : chacun a derrière lui sa parenté, avec ses hommes en âge de se battre. On a inscrit tout ce monde sur une liste, famille par famille, et l'on a trouvé 22 034 hommes.
 
 ## Voir aussi
 
@@ -27,11 +27,11 @@ Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿăm
 
 Cinq autres personnes le portent.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendant de Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, fils de Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, fils de Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, fils de Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, fils de Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendant de Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, fils de Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, fils de Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, fils de Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, fils de ḤařhăYāh]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Cinq autres personnes le portent.
 — · עֻזִּיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 5816 est le leur à toutes.
+
+Nature : personne

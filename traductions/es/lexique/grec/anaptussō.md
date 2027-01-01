@@ -11,7 +11,7 @@
 
 Un libro, en aquella época, es un rollo. Para leer, se sostienen los dos extremos y se separan las manos. Ese gesto es (*anaptussō* / ἀναπτύσσω), desenrollar, desplegar.
 
-En [[Natsrat|Nātsəřath]], un día de *shabbāth*, le tienden un rollo a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Y le entregaron un libro del* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]*, y, después de desenrollarlo, encontró el lugar donde estaba escrito…*» (*Lucas* 4:17). «Abrir» hace pensar en páginas. Aquí hay que hacer correr el texto hasta el pasaje buscado.
+En [[Natsrat|Nātsəřath]], un día de *shabbāth*, le tienden un rollo a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Y le entregaron un libro del* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]*, y, después de desenrollarlo, encontró el lugar donde estaba escrito…*» (*Lucas* 4:17). «Abrir» hace pensar en páginas. Aquí hay que hacer correr el texto hasta el pasaje buscado.
 
 El griego despliega también de este modo unos brazos tendidos, o el ala de un ejército que se alarga. La Septuaginta, la traducción griega de la Biblia hebrea, apenas tiene esta palabra: solo cinco usos comparados.
 

@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-[[ʾEliyyahu|ʾÉliyyāhū]] glaubt, er sei allein übrig geblieben. Die Antwort, die er bekommt, ist eine Zahl: „*Ich habe mir* heptakiskhilious *Männer bewahrt, die das Knie nicht vor* [[Baʿal]] *gebeugt haben*“ (*Römer* 11:4). Das Wort (*heptakiskhilioi* / ἑπτακισχίλιοι) bedeutet siebentausend. Das Griechische baut es wie eine Multiplikation: *heptakis*, „siebenmal“, und *khilioi*, „tausend“.
+[[ʾEliyyahu|ʾÉliYYāhū]] glaubt, er sei allein übrig geblieben. Die Antwort, die er bekommt, ist eine Zahl: „*Ich habe mir* heptakiskhilious *Männer bewahrt, die das Knie nicht vor* [[Baʿal]] *gebeugt haben*“ (*Römer* 11:4). Das Wort (*heptakiskhilioi* / ἑπτακισχίλιοι) bedeutet siebentausend. Das Griechische baut es wie eine Multiplikation: *heptakis*, „siebenmal“, und *khilioi*, „tausend“.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert das Buch der Könige, wo das Hebräische zwei Wörter hat, *shivʿath ʾălāfīm*, „sieben Tausende“ (*1. Könige* 19:18).
 

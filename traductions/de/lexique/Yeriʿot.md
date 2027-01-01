@@ -32,3 +32,5 @@ Der **ʾīsh**: [[Kalev-fils-de-Ḥetsron|Kālév]].
 ## Source
 
 3408 · יְרִיעוֹת
+
+Nature : personne

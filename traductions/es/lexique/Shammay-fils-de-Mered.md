@@ -13,13 +13,13 @@
 
 ## ¿Nieto de un rey de Mitsřayim?
 
-Shammay es nombrado entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] y [[Yishbaḥ]] (*1 Crónicas* 4:17). El versículo siguiente habla de los «*hijos de [[Bityah|Bithyāh]], hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]]*». Si son de verdad estos tres, Shammay tenía por abuelo al rey de [[Mitsrayim|Mitsřayim]], y por padre a un hombre incluido en la tribu de [[Yehudah|Yəhūdāh]]. El texto no dice nada de su vida. Otros dos hombres de la misma tribu llevan este nombre.
+Shammay es nombrado entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] y [[Yishbaḥ]] (*1 Crónicas* 4:17). El versículo siguiente habla de los «*hijos de [[Bityah|BithYāh]], hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]]*». Si son de verdad estos tres, Shammay tenía por abuelo al rey de [[Mitsrayim|Mitsřayim]], y por padre a un hombre incluido en la tribu de [[Yehudah|Yəhūdāh]]. El texto no dice nada de su vida. Otros dos hombres de la misma tribu llevan este nombre.
 
 ## Ver también
 
-Sus padres: [[Mered|Mèřèd]], su padre, y [[Bityah|Bithyāh]], su madre.
+Sus padres: [[Mered|Mèřèd]], su padre, y [[Bityah|BithYāh]], su madre.
 
-Sus hermanos y hermanas: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|Yəqūthīʾél]].
+Sus hermanos y hermanas: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## El mismo nombre
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · שַׁמַּי
 
 Varias personas llevan este nombre; el número 8060 es el de todas ellas.
+
+Nature : personne

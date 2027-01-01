@@ -33,3 +33,5 @@
 ## Source
 
 1359 · גּוֹב
+
+Nature : lieu

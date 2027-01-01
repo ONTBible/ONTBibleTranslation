@@ -11,7 +11,7 @@
 
 The English word is the Greek word itself. (*diaspora* / διασπορά) comes from the verb *diaspeirō*, “to sow in every direction”. It is the scattering, and also ==the scattered people themselves==.
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it for [[Yisraʾel|Yisřāʾél]] driven out among the nations. Only three uses could be compared. In *Deuteronomy* 28:25, the Hebrew announces that the people will become “a horror” to all the kingdoms. The Greek writes *diaspora* instead.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it for [[Yisraʾel|YisřāʾÉl]] driven out among the nations. Only three uses could be compared. In *Deuteronomy* 28:25, the Hebrew announces that the people will become “a horror” to all the kingdoms. The Greek writes *diaspora* instead.
 
 In [[Yerushalayim|Yəřūshālayim]], people wonder where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] means to go: “*Is he going to go to the* diaspora *of the* [[Hellenes|Hellēnes]], *and teach the* [[Hellenes|Hellēnes]]*?*” (*John* 7:35).
 

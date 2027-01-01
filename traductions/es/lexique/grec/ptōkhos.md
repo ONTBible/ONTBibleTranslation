@@ -19,7 +19,7 @@ El griego tiene otra palabra, *penēs*, para el que trabaja y vive con poco. ==E
 
 La Septuaginta, la traducción griega de la Biblia hebrea, tomó esta palabra para varias palabras hebreas. La primera es (*ʿānī* / עָנִי | *ptōkhos* / πτωχός), el afligido, en 26 de los 66 usos comparados. Vienen después *dal*, el pobre, 16 veces, y *ʾèvyōn*, el necesitado, 10 veces. El hebreo tiene, pues, matices que el griego reúne.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]]. El que habla ahí ha sido ungido para «*anunciar una buena noticia a los* ptōkhois» (*Lucas* 4:18). El hebreo tiene ahí el plural de **ʿānāw** (*Isaías* 61:1).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee en el rollo de [[Yeshaʿyahu|YəshaʿYāhū]]. El que habla ahí ha sido ungido para «*anunciar una buena noticia a los* ptōkhois» (*Lucas* 4:18). El hebreo tiene ahí el plural de **ʿānāw** (*Isaías* 61:1).
 
 ### Pobres por la řūaḥ
 

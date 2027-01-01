@@ -1,4 +1,4 @@
-# Yəhōnāthān de la familia de Shəmaʿyāh
+# Yəhōnāthān de la familia de ShəmaʿYāh
 
 ## Pronunciación
 
@@ -15,7 +15,7 @@
 
 ## El nombre largo y el nombre corto
 
-Cuatro versículos más arriba, la misma lista cita a un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Nehemías* 12:14). Es el mismo nombre, un poco acortado. La forma larga permite ver que se trata de otro hombre. Yəhōnāthān es jefe de la familia de [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], que sirve en el santuario desde la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 12:18). Se lo nombra entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] y [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
+Cuatro versículos más arriba, la misma lista cita a un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Nehemías* 12:14). Es el mismo nombre, un poco acortado. La forma larga permite ver que se trata de otro hombre. Yəhōnāthān es jefe de la familia de [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]], que sirve en el santuario desde la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 12:18). Se lo nombra entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] y [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
 
 ## El mismo nombre
 
@@ -25,7 +25,7 @@ Otras seis personas lo llevan.
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, hijo de ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, el escriba]]
 
 ## Cómo lo sabemos
@@ -39,3 +39,5 @@ Otras seis personas lo llevan.
 — · יְהוֹנָתָן
 
 Varias personas llevan este nombre; el número 3083 es el de todas ellas.
+
+Nature : personne

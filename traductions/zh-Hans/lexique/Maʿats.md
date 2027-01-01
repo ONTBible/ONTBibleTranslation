@@ -13,7 +13,7 @@
 
 ## 三代长子
 
-他的祖父 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）是头生的。他的父亲 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）也是。Maʿats（玛亚茨）在 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）的儿子里列在第一位：他大概也是长子（*历代志上* 2:27）。
+他的祖父 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）是头生的。他的父亲 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）也是。Maʿats（玛亚茨）在 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（喇¯姆）的儿子里列在第一位：他大概也是长子（*历代志上* 2:27）。
 
 通常，长子得到最大的一份产业。可是名单没有说他有孩子，却接着写一个更年轻的叔叔 [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（奥¯纳¯姆）的儿子们。
 
@@ -32,3 +32,5 @@
 ## Source
 
 4619 · מַעַץ
+
+Nature : personne

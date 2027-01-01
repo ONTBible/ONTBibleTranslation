@@ -1,4 +1,4 @@
-# Hōshéaʿ, leader of the people under Nəḥèmyāh
+# Hōshéaʿ, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -15,9 +15,9 @@
 
 ## A name borne by great men
 
-Hōshéaʿ is the thirtieth of the chiefs of the people who seal the pledge, before [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemiah* 10:24 (10:23)). Of him, we know only that.
+Hōshéaʿ is the thirtieth of the chiefs of the people who seal the pledge, before [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Nehemiah* 10:24 (10:23)). Of him, we know only that.
 
-His name has a history. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nun|Nūn]], was first called Hōshéaʿ (*Numbers* 13:16). [[Hosheaʿ|A nāvīʾ]] bore it, the one of the book of *Hosea*. And so did [[Hosheaʿ-fils-d-ʾElah|the last mèlèkh]] of [[Yisraʾel|Yisřāʾél]], in [[Shomron|Shoməřōn]] (*2 Kings* 17:1).
+His name has a history. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nun|Nūn]], was first called Hōshéaʿ (*Numbers* 13:16). [[Hosheaʿ|A nāvīʾ]] bore it, the one of the book of *Hosea*. And so did [[Hosheaʿ-fils-d-ʾElah|the last mèlèkh]] of [[Yisraʾel|YisřāʾÉl]], in [[Shomron|Shoməřōn]] (*2 Kings* 17:1).
 
 ## The same name
 
@@ -25,7 +25,7 @@ Three other people bear it.
 
 - [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ, son of ʾÉlāh]]
 - [[Hosheaʿ|Hōshéaʿ, son of Bəʾéřī]]
-- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, son of ʿĂzazyāhū]]
+- [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ, son of ʿĂzazYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · הוֹשֵׁעַ
 
 Several people bear this name; the number 1954 belongs to all of them.
+
+Nature : personne

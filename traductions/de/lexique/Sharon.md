@@ -55,3 +55,5 @@ Die Ränder: [[Yafo|Yāfō]], der [[Karmel|Kařmèl]]. Die Leute: [[Shitray|Shit
 
 8289 · שָׁרוֹן
 G4565 · Σαρών
+
+Nature : lieu

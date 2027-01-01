@@ -1,4 +1,4 @@
-# Řəḥūm, jefe del pueblo bajo Nəḥèmyāh
+# Řəḥūm, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -39,3 +39,5 @@ Otras tres personas lo llevan.
 — · רְחוּם
 
 Varias personas llevan este nombre; el número 7348 es el de todas ellas.
+
+Nature : personne

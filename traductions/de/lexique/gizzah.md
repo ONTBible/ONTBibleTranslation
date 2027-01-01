@@ -14,7 +14,7 @@
 
 ## Die Szene
 
-[[Gidʿon|Gidʿōn]] hat Angst. Als er zum ersten Mal auftritt, drischt er seinen Weizen heimlich in einer Weinkelter, damit die Plünderer von [[Midyan|Midyān]] ihn nicht sehen (Richter 6:11). Und ausgerechnet ihn schickt **YHWH**, um [[Yisraʾel|Yisřāʾél]] zu befreien. [[Gidʿon|Gidʿōn]] bittet um ein Zeichen.
+[[Gidʿon|Gidʿōn]] hat Angst. Als er zum ersten Mal auftritt, drischt er seinen Weizen heimlich in einer Weinkelter, damit die Plünderer von [[Midyan|Midyān]] ihn nicht sehen (Richter 6:11). Und ausgerechnet ihn schickt **YHWH**, um [[Yisraʾel|YisřāʾÉl]] zu befreien. [[Gidʿon|Gidʿōn]] bittet um ein Zeichen.
 
 Diesmal wählt er einen offenen Platz: die Tenne, wo man das Korn drischt und der Wind freie Bahn hat. Dort legt er für die Nacht ein Vlies hin. „*Wenn nur auf der* **gizzāh** *Tau liegt und die ganze Erde trocken bleibt, werde ich es wissen*“ (Richter 6:37).
 

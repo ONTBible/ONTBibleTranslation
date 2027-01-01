@@ -31,3 +31,5 @@
 ## Source
 
 4308 · מַטְרֵד
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʿAthlay* / עַתְלַי) may mean “**YHWH** is raised high”. It resembles the name of [[ʿAtalyah|ʿĂthalyāh]], the woman who reigned six years in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 11:3).
+(*ʿAthlay* / עַתְלַי) may mean “**YHWH** is raised high”. It resembles the name of [[ʿAtalyah|ʿĂthalYāh]], the woman who reigned six years in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 11:3).
 
 ## The last of Bévay
 
@@ -23,3 +23,5 @@ In the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], only
 ## Source
 
 6270 · עַתְלַי
+
+Nature : personne

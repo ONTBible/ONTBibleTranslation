@@ -18,7 +18,7 @@ Los relatos conocen los dos primeros casos. Unos soldados «exagousin» a [[Yesh
 
 La Septuaginta, la traducción griega de la Biblia hebrea, permite comparar 105 usos. En 98, el hebreo tiene (*yātsāʾ* / יָצָא | *exagō* / ἐξάγω), «salir», aquí «hacer salir».
 
-==Es un verbo de la liberación del pueblo.== Cuatro de los doce usos vuelven a ella. [[Stefanos]] dice de [[Mosheh|Moshèh]]: «*Fue él quien los* exēgagen» (*Hechos de los Apóstoles* 7:36). La carta a los Hebreos cita a [[Yirmeyahu|Yiřməyāhū]]: el día en que, dice **YHWH**, «*los tomé de la mano para* exagagein *del país de* [[Mitsrayim|Mitsřayim]]» (*Hebreos* 8:9). Debajo de este verbo, el hebreo de *Jeremías* 31:32 tiene, en efecto, *yātsāʾ*.
+==Es un verbo de la liberación del pueblo.== Cuatro de los doce usos vuelven a ella. [[Stefanos]] dice de [[Mosheh|Moshèh]]: «*Fue él quien los* exēgagen» (*Hechos de los Apóstoles* 7:36). La carta a los Hebreos cita a [[Yirmeyahu|YiřməYāhū]]: el día en que, dice **YHWH**, «*los tomé de la mano para* exagagein *del país de* [[Mitsrayim|Mitsřayim]]» (*Hebreos* 8:9). Debajo de este verbo, el hebreo de *Jeremías* 31:32 tiene, en efecto, *yātsāʾ*.
 
 ## Cómo lo sabemos
 

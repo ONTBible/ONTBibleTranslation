@@ -1,4 +1,4 @@
-# ʿĂthalyāh, hijo de Yəřoḥām
+# ʿĂthalYāh, hijo de Yəřoḥām
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*ʿĂthalyāh* / עֲתַלְיָה). El nombre significa quizá «Yāh es elevado». *Yāh* es una forma corta de **YHWH**.
+(*ʿĂthalYāh* / עֲתַלְיָה). El nombre significa quizá «Yāh es elevado». *Yāh* es una forma corta de **YHWH**.
 
 ## Un hombre que lleva un nombre de reina
 
-ʿĂthalyāh es un hombre de la tribu de [[Binyamin|Binyāmin]], el tercer hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Crónicas* 8:26).
+ʿĂthalYāh es un hombre de la tribu de [[Binyamin|Binyāmin]], el tercer hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Crónicas* 8:26).
 
 El nombre sirve también para las mujeres. [[ʿAtalyah|La más conocida]] reinó sobre [[Yehudah|Yəhūdāh]], después de haber hecho matar a los hijos de la familia del rey (*2 Reyes* 11:1). El hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] no tiene nada que ver con ella.
 
@@ -22,13 +22,13 @@ El nombre sirve también para las mujeres. [[ʿAtalyah|La más conocida]] reinó
 
 Su casa: [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], su padre.
 
-Sus hermanos: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|Shəḥařyāh]], [[Yaʿareshyah|Yaʿăřèshyāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] y [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
+Sus hermanos: [[Shamsheray|Shamshəřay]], [[Sheḥaryah|ShəḥařYāh]], [[Yaʿareshyah|YaʿăřèshYāh]], [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh]] y [[Zikhri-fils-de-Yeroḥam|Zikhřī]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh, padre de Yəshaʿyāh]]
+- [[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalYāh, padre de YəshaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · עֲתַלְיָה
 
 Varias personas llevan este nombre; el número 6271 es el de todas ellas.
+
+Nature : personne

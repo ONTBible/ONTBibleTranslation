@@ -17,7 +17,7 @@ Un piloto mantiene su barco en el rumbo, un cochero su carro, un pastor su reba�
 
 También se puede poner recto lo que no lo está. A los que le preguntan quién es, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] les responde: «*Yo soy la voz de alguien que grita en el desierto:* euthunate *el camino de* **YHWH**» (*Juan* 1:23).
 
-Está citando a [[Yeshaʿyahu|Yəshaʿyāhū]]. En el hebreo de *Isaías* 40:3 hay dos órdenes seguidas, una para el camino y otra para la calzada. La segunda, *yashshərū* (יַשְּׁרוּ), pide allanarla. La cita solo guarda una.
+Está citando a [[Yeshaʿyahu|YəshaʿYāhū]]. En el hebreo de *Isaías* 40:3 hay dos órdenes seguidas, una para el camino y otra para la calzada. La segunda, *yashshərū* (יַשְּׁרוּ), pide allanarla. La cita solo guarda una.
 
 ## Cómo lo sabemos
 

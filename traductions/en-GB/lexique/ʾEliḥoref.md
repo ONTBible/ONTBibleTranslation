@@ -14,15 +14,15 @@
 
 ## The king's scribe
 
-ʾĔlīḥořèf and his brother [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] are [[Shelomoh|Shəlomoh]]'s two scribes (*1 Kings* 4:3). [[Dawid|Dāwid]] had only one. The kingdom had grown, and there was probably more to write.
+ʾĔlīḥořèf and his brother [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]] are [[Shelomoh|Shəlomoh]]'s two scribes (*1 Kings* 4:3). [[Dawid|Dāwid]] had only one. The kingdom had grown, and there was probably more to write.
 
-They are “*sons of [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*”. It is probably another name of [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], [[Dawid|Dāwid]]'s scribe. The verse names beside them [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], in charge of keeping the memory of the king's affairs. He had already served under [[Dawid|Dāwid]].
+They are “*sons of [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*”. It is probably another name of [[Serayah-le-secretaire-de-Dawid|SəřāYāh]], [[Dawid|Dāwid]]'s scribe. The verse names beside them [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], in charge of keeping the memory of the king's affairs. He had already served under [[Dawid|Dāwid]].
 
 ## See also
 
-House: [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], the father.
+House: [[Serayah-le-secretaire-de-Dawid|SəřāYāh]], the father.
 
-Brother: [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
+Brother: [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ Brother: [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]].
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

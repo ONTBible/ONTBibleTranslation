@@ -2,7 +2,7 @@
 
 ## Ein Offizier am See
 
-Er ist Zenturio: Er befehligt etwa hundert Soldaten. Er lebt in [[Kefar-Naḥum|Kəfař-Naḥūm]], am Ufer des Sees von [[Galil|Gālīl]]. Er ist nicht aus [[Yisraʾel|Yisřāʾél]], aber er hat die Synagoge der Stadt bauen lassen (*Lukas* 7:5). Keine der beiden Erzählungen sagt seinen Namen.
+Er ist Zenturio: Er befehligt etwa hundert Soldaten. Er lebt in [[Kefar-Naḥum|Kəfař-Naḥūm]], am Ufer des Sees von [[Galil|Gālīl]]. Er ist nicht aus [[Yisraʾel|YisřāʾÉl]], aber er hat die Synagoge der Stadt bauen lassen (*Lukas* 7:5). Keine der beiden Erzählungen sagt seinen Namen.
 
 Bei ihm zu Hause liegt jemand und wird sterben. *Lukas* 7:2 sagt, dass es ein Knecht ist und dass der Zenturio an ihm hängt. *Matthäus* 8:6 gebraucht ein griechisches Wort, *pais*, das „Kind“ oder „Knecht“ bedeutet. Er ist gelähmt und leidet sehr.
 
@@ -20,7 +20,7 @@ Er erklärt es mit dem, was er kennt, dem Heer. Er hat Vorgesetzte über sich un
 
 ## Yéshūaʿ staunt
 
-Die Erzählungen zeigen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] selten überrascht. Hier ist er es. Er wendet sich an die Menge, die ihm folgt: „*Nicht einmal in [[Yisraʾel|Yisřāʾél]] habe ich eine so große **ʾĕmūnāh** gefunden*“ (*Lukas* 7:9). Die **ʾĕmūnāh**, das heißt, sich mit seinem ganzen Gewicht auf jemanden zu stützen. ==Der Mann, den er als Beispiel nennt, ist ein Fremder, ein Offizier.==
+Die Erzählungen zeigen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] selten überrascht. Hier ist er es. Er wendet sich an die Menge, die ihm folgt: „*Nicht einmal in [[Yisraʾel|YisřāʾÉl]] habe ich eine so große **ʾĕmūnāh** gefunden*“ (*Lukas* 7:9). Die **ʾĕmūnāh**, das heißt, sich mit seinem ganzen Gewicht auf jemanden zu stützen. ==Der Mann, den er als Beispiel nennt, ist ein Fremder, ein Offizier.==
 
 Bei *Matthäus* fügt er hinzu, dass viele aus dem Osten und aus dem Westen kommen werden, um sich mit [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] zu Tisch zu setzen (*Matthäus* 8:11).
 
@@ -33,3 +33,5 @@ Der Kranke wird in eben dieser Stunde gesund. Die Freunde kehren zurück und fin
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

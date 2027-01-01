@@ -11,7 +11,7 @@
 
 A rare verb, (*kharitoō* / χαριτόω), is built on *kharis*, favour: ==to put someone in favour==, to fill that person with it.
 
-The **malʾākh** [[Gavriʾel|Gavřīʾél]] almost makes it a name. He comes in to [[Miryam-mère-de-Yeshuaʿ|Miřyām]] and says to her: “*Rejoice,* kekharitōmenē, *the Lord is with you*” (*Luke* 1:28). The form points to something already done, which lasts: “you who have received favour”. People often say “full of grace”. The Greek does not speak of fullness: it says that someone else has acted towards her. The first two words echo each other, *khaire*, *kekharitōmenē*, and they are of the same family.
+The **malʾākh** [[Gavriʾel|GavřīʾÉl]] almost makes it a name. He comes in to [[Miryam-mère-de-Yeshuaʿ|Miřyām]] and says to her: “*Rejoice,* kekharitōmenē, *the Lord is with you*” (*Luke* 1:28). The form points to something already done, which lasts: “you who have received favour”. People often say “full of grace”. The Greek does not speak of fullness: it says that someone else has acted towards her. The first two words echo each other, *khaire*, *kekharitōmenē*, and they are of the same family.
 
 The other use speaks of “us”. The letter to the Ephesians praises the favour of **ʾĔlohīm**, “*with which he* ekharitōsen *us in the beloved*” (*Ephesians* 1:6). The Greek puts the noun and the verb side by side, as if you said “the favour with which he favoured us”.
 

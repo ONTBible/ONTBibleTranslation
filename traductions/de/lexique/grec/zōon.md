@@ -20,9 +20,9 @@ Die übrigen zwanzig Stellen stehen in der *Offenbarung*, und es sind immer dies
 
 „Tiere“ macht sie zu klein, und es führt auch in die Irre, denn das Tier, das aus dem Meer steigt, hat einen anderen Namen, *thērion* (*Offenbarung* 13:1). ==Besser sagt man: die vier Lebewesen.==
 
-### Die von [[Yeḥezqeʾl|Yəḥèzqéʾl]]
+### Die von [[Yeḥezqeʾl|YəḥèzqÉʾl]]
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] hatte mitten in einem Feuer „*etwas wie vier* ḥayyōth“ gesehen (*Ezechiel* 1:5). Das ist die Mehrzahl von (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), das Lebewesen. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht *zōon* diesem Wort an 10 von 14 verglichenen Stellen. Bei ihm hat jedes alle vier Gesichter zugleich: Mensch, Löwe, Stier, Adler (*Ezechiel* 1:10).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] hatte mitten in einem Feuer „*etwas wie vier* ḥayyōth“ gesehen (*Ezechiel* 1:5). Das ist die Mehrzahl von (*ḥayyāh* / חַיָּה | *zōon* / ζῷον), das Lebewesen. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht *zōon* diesem Wort an 10 von 14 verglichenen Stellen. Bei ihm hat jedes alle vier Gesichter zugleich: Mensch, Löwe, Stier, Adler (*Ezechiel* 1:10).
 
 ## Woher wir das wissen
 

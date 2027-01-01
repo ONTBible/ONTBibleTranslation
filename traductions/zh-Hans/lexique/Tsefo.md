@@ -37,3 +37,5 @@ Tsəfō（策福¯）是 [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法�
 ## Source
 
 6825 · צְפוֹ
+
+Nature : personne

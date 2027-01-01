@@ -34,3 +34,5 @@ Die Kinder: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿ�
 ## Source
 
 6690 · צוֹפַח
+
+Nature : personne

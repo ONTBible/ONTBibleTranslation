@@ -44,3 +44,5 @@ The one she hands over: [[Shimshōn]]. Those who pay her: the [[Pelishtim|Pəlis
 ## Source
 
 1807 · דְּלִילָה
+
+Nature : personne

@@ -27,7 +27,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ（ヤッドゥーァʿ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Yadduaʿ-chef-du-peuple-sous-Neḥemyah|Yaddūaʿ（ヤッドゥーァʿ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · יַדּוּעַ
 
 この名を持つ人は何人もいます。3037番は、その全員に共通の番号です。
+
+Nature : personne

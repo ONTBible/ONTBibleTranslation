@@ -10,7 +10,7 @@
 
 «*¿Qué es este servicio para ustedes?*», preguntarán los hijos ante la Pascua (*Éxodo* 12:26). El hebreo dice *ʿăvodāh*, el servicio, el trabajo. La Septuaginta, la traducción griega de la Biblia hebrea, escribe ahí (*latreia* / λατρεία).
 
-Entre los griegos es primero la condición de aquel a quien contratan y que trabaja para otro, y luego el servicio que se presta a los dioses. En nuestros cinco usos, ==se trata siempre del servicio prestado a **ʾĔlohīm**==. Los **kohănīm** entran en la primera tienda «*cumpliendo las* latreias» (*Hebreos* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta la *latreia* entre lo que le pertenece a [[Yisraʾel|Yisřāʾél]] (*Romanos* 9:4).
+Entre los griegos es primero la condición de aquel a quien contratan y que trabaja para otro, y luego el servicio que se presta a los dioses. En nuestros cinco usos, ==se trata siempre del servicio prestado a **ʾĔlohīm**==. Los **kohănīm** entran en la primera tienda «*cumpliendo las* latreias» (*Hebreos* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] cuenta la *latreia* entre lo que le pertenece a [[Yisraʾel|YisřāʾÉl]] (*Romanos* 9:4).
 
 A la gente de [[Rome|Rōmē]] le pide también que ofrezca su cuerpo como ofrenda viva: es «*su* latreia *razonable*» (*Romanos* 12:1).
 

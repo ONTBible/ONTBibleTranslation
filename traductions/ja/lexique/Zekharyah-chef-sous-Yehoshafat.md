@@ -1,4 +1,4 @@
-# Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長
+# ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長
 
 ## 発音
 
@@ -11,33 +11,33 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。*Yāh*は**YHWH**の短い形です。
+(*ZəkhařYāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。*Yāh*は**YHWH**の短い形です。
 
 ## 教えて回る旅
 
-Zəkhařyāh（ゼ˘ッハㇽヤー）は、[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）が[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町々に送る五人の**sāřīm**（サーリーㇺ）、つまり長たちの真ん中に名が挙がります（*歴代誌下* 17:7）。本文はすぐに、その後のことを語ります。まわりの国々は**YHWH**を恐れ、王に戦いをしかける国は一つもありません（*歴代誌下* 17:10）。このZəkhařyāh（ゼ˘ッハㇽヤー）は、王の息子ではありません。王の息子はほとんど同じ名で、のちに兄弟に殺されます（*歴代誌下* 21:2-4）。
+ZəkhařYāh（ゼ˘ッハㇽヤー）は、[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）が[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町々に送る五人の**sāřīm**（サーリーㇺ）、つまり長たちの真ん中に名が挙がります（*歴代誌下* 17:7）。本文はすぐに、その後のことを語ります。まわりの国々は**YHWH**を恐れ、王に戦いをしかける国は一つもありません（*歴代誌下* 17:10）。このZəkhařyāh（ゼ˘ッハㇽヤー）は、王の息子ではありません。王の息子はほとんど同じ名で、のちに兄弟に殺されます（*歴代誌下* 21:2-4）。
 
 ## 同じ名の人
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂmařYāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 
@@ -51,3 +51,5 @@ Zəkhařyāh（ゼ˘ッハㇽヤー）は、[[Yehoshafat|Yəhōshāfāt]]（イ�
 — · זְכַרְיָה
 
 この名を持つ人は何人もいます。2148番は、その全員に共通の番号です。
+
+Nature : personne

@@ -32,3 +32,5 @@ Azōr（娅佐¯洱）是 [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]（艾勒雅
 G107 · Ἀζώρ
 
 这个名字只经由新约的希腊文传到我们手里：Ἀζώρ。
+
+Nature : personne

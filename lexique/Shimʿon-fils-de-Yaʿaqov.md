@@ -23,7 +23,7 @@ Avec son frère [[Lewi-fils-de-Yaʿaqov|Léwī]], il venge leur sœur Dinah. Le 
 
 ## Celui qu'on lie
 
-Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==entendait==, car il y avait un interprète entre eux (42:23).
+Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==entendait==, car il y avait [[L-interprete-de-Yosef|un interprète]] entre eux (42:23).
 
 Alors [[Yosef-fils-de-Yaʿaqov|Yōséf]] prend Shimʿōn, et le fait lier sous leurs yeux (42:24).
 
@@ -33,7 +33,7 @@ Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les
 
 ## La parole du père
 
-À la fin, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] les met ensemble, lui et [[Lewi-fils-de-Yaʿaqov|Léwī]] : « *Shimʿōn et [[Lewi-fils-de-Yaʿaqov|Léwī]], des frères* » — et ce qu'ils tiennent en main, il l'appelle des **kélīm** de violence (*Genèse* 49:5). Il refuse que sa **kāvōd** se joigne à leur **qāhāl**, et il conclut : « *je les partagerai en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai en [[Yisraʾel|Yisřāʾél]]* » (49:6-7).
+À la fin, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] les met ensemble, lui et [[Lewi-fils-de-Yaʿaqov|Léwī]] : « *Shimʿōn et [[Lewi-fils-de-Yaʿaqov|Léwī]], des frères* » — et ce qu'ils tiennent en main, il l'appelle des **kélīm** de violence (*Genèse* 49:5). Il refuse que sa **kāvōd** se joigne à leur **qāhāl**, et il conclut : « *je les partagerai en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai en [[Yisraʾel|YisřāʾÉl]]* » (49:6-7).
 
 ## La tribu dispersée
 
@@ -41,7 +41,7 @@ Regarde ce que devient la tribu qui sort de lui. Elle reçoit sa part ==à l'int
 
 Les nombres vont dans le même sens. Au premier dénombrement du désert, la tribu compte cinquante-neuf mille trois cents hommes (*Nombres* 1:23) ; au second, vingt-deux mille deux cents (26:14). Entre les deux il y a [[Peʿor|Pəʿōř]], et l'homme qui fait entrer une Midyanite dans le camp est un chef de maison de Shimʿōn (25:14). Le texte ne relie pas ce chiffre à cet homme.
 
-Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont [[Gerizim|Gəřizīm]] pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
+Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont [[Gerizim|Gəřizīm]] pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
 
 ## En grec
 
@@ -89,3 +89,5 @@ Onze autres personnes le portent.
 G4826 · Συμεών
 
 Plusieurs personnes portent ce nom ; le numéro 8095 est le leur à toutes.
+
+Nature : personne · peuple

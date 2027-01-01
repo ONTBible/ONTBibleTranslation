@@ -8,7 +8,7 @@
 
 Ein Sohn bittet seinen Vater um etwas zu essen. „*Welcher Mensch unter euch, den sein Sohn um Brot bittet,* epidōsei *ihm einen Stein?*“ (*Matthäus* 7:9). (*epididōmi* / ἐπιδίδωμι) meint das Geben aus der Nähe: ==jemandem etwas in die Hand geben==, es ihm überreichen.
 
-Fast alle Stellen haben diese Geste. Man reicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]] (*Lukas* 4:17). Er bricht das Brot und reicht es zwei Jüngern, die ihn da erkennen (*Lukas* 24:30). Man gibt ihm ein Stück gebratenen Fisch (*Lukas* 24:42). Gesandte übergeben einen Brief (*Apostelgeschichte* 15:30).
+Fast alle Stellen haben diese Geste. Man reicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die Rolle von [[Yeshaʿyahu|YəshaʿYāhū]] (*Lukas* 4:17). Er bricht das Brot und reicht es zwei Jüngern, die ihn da erkennen (*Lukas* 24:30). Man gibt ihm ein Stück gebratenen Fisch (*Lukas* 24:42). Gesandte übergeben einen Brief (*Apostelgeschichte* 15:30).
 
 Einmal ist niemand da, der etwas bekommt. Dann bedeutet das Verb „nachgeben“, „sich überlassen“. Ein Schiff gerät in den Sturm und kann dem Wind nicht mehr standhalten: „Epidontes *ließen wir uns treiben*“ (*Apostelgeschichte* 27:15).
 

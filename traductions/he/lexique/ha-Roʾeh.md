@@ -33,3 +33,5 @@
 ## Source
 
 7204 · הָרֹאֶה
+
+Nature : personne

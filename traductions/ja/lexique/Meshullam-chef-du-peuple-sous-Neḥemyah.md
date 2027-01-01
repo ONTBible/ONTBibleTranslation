@@ -1,4 +1,4 @@
-# Məshullām（メ˘シュッラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
+# Məshullām（メ˘シュッラ゚ーㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -18,7 +18,7 @@
 
 Məshullām（メ˘シュッラ゚ーㇺ）は、書かれた誓約に並ぶ民の長の二十二番目です（*ネヘミヤ記* 10:21 (10:20)）。もっと前のところで、**kohănīm**（コハ˘ニーㇺ）の中の[[Meshullam-kohen-qui-scelle-l-engagement|別のMəshullām（メ˘シュッラ゚ーㇺ）]]が、もう印を押しています。
 
-この名の男が二人、城壁で働きました。[[Meshullam-fils-de-Berekhyah|Bèřèkhyāh（ベレッㇸヤー）の息子]]と[[Meshullam-fils-de-Besodeyah|Bəsōdəyāh（ベ˘ソーデ˘ヤー）の息子]]です（*ネヘミヤ記* 3:4と3:6）。もう一人は、あの大きな朗読のとき、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）のそばに立っていました（*ネヘミヤ記* 8:4）。この長は、三人のうちの一人かもしれず、四人目かもしれません。この文書が伝えるのは、名だけです。
+この名の男が二人、城壁で働きました。[[Meshullam-fils-de-Berekhyah|BèřèkhYāh（ベレッㇸヤー）の息子]]と[[Meshullam-fils-de-Besodeyah|BəsōdəYāh（ベ˘ソーデ˘ヤー）の息子]]です（*ネヘミヤ記* 3:4と3:6）。もう一人は、あの大きな朗読のとき、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）のそばに立っていました（*ネヘミヤ記* 8:4）。この長は、三人のうちの一人かもしれず、四人目かもしれません。この文書が伝えるのは、名だけです。
 
 ## 同じ名の人
 
@@ -31,11 +31,11 @@ Məshullām（メ˘シュッラ゚ーㇺ）は、書かれた誓約に並ぶ民�
 - [[Meshullam-envoye-vers-ʾIddo|Məshullām（メ˘シュッラ゚ーㇺ）、ʾIddō（イッドー）のもとへ遣わされた人]]
 - [[Meshullam-fils-d-ʾElpaʿal|Məshullām（メ˘シュッラ゚ーㇺ）、ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]
 - [[Meshullam-fils-d-ʾAviḥayil|Məshullām（メ˘シュッラ゚ーㇺ）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
-- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bèřèkhyāh（ベレッㇸヤー）の息子]]
-- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、Bəsōdəyāh（ベ˘ソーデ˘ヤー）の息子]]
-- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、Hōdawyāh（ホーダゥヤー）の息子]]
+- [[Meshullam-fils-de-Berekhyah|Məshullām（メ˘シュッラ゚ーㇺ）、BèřèkhYāh（ベレッㇸヤー）の息子]]
+- [[Meshullam-fils-de-Besodeyah|Məshullām（メ˘シュッラ゚ーㇺ）、BəsōdəYāh（ベ˘ソーデ˘ヤー）の息子]]
+- [[Meshullam-fils-de-Hodawyah|Məshullām（メ˘シュッラ゚ーㇺ）、HōdawYāh（ホーダゥヤー）の息子]]
 - [[Meshullam-fils-de-Meshillemit|Məshullām（メ˘シュッラ゚ーㇺ）、Məshillémīth（メ˘シッレ゚ーミーㇲ゚）の息子]]
-- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、Shəfatyāh（シェ˘ファㇳヤー）の息子]]
+- [[Meshullam-fils-de-Shefatyah|Məshullām（メ˘シュッラ゚ーㇺ）、ShəfatYāh（シェ˘ファㇳヤー）の息子]]
 - [[Meshullam-fils-de-Yoʿed|Məshullām（メ˘シュッラ゚ーㇺ）、Yōʿéd（ヨーʿエーㇳ゙）の息子]]
 - [[Meshullam-fils-de-Zerubbavel|Məshullām（メ˘シュッラ゚ーㇺ）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
 - [[Meshullam-grand-pere-de-Shafan|Məshullām（メ˘シュッラ゚ーㇺ）、Shāfān（シャーファーン）の祖父]]
@@ -56,3 +56,5 @@ Məshullām（メ˘シュッラ゚ーㇺ）は、書かれた誓約に並ぶ民�
 — · מְשֻׁלָּם
 
 この名を持つ人は何人もいます。4918番は、その全員に共通の番号です。
+
+Nature : personne

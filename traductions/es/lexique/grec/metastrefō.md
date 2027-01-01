@@ -11,7 +11,7 @@
 
 Un guerrero da media vuelta, para enfrentarse al enemigo o para huir. Una acusación se vuelve contra el que la lanzó. El verbo (*metastrefō* / μεταστρέφω) dice ese giro, y luego todo lo que cambia por completo.
 
-[[Kefaʾ|Kéfāʾ]] lo pronuncia al citar a [[Yoʾel|Yōʾél]]: «*el sol* metastrafēsetai *en tinieblas, y la luna en sangre*» (*Hechos de los Apóstoles* 2:20). El hebreo de ese versículo (*Joel* 3:4 (2:31)) tiene el verbo *hāfakh* (הָפַךְ), «volcar». Según Abbott-Smith, es el que la Septuaginta, la traducción griega de la Biblia hebrea, traduce más a menudo por *metastrefō*.
+[[Kefaʾ|Kéfāʾ]] lo pronuncia al citar a [[Yoʾel|YōʾÉl]]: «*el sol* metastrafēsetai *en tinieblas, y la luna en sangre*» (*Hechos de los Apóstoles* 2:20). El hebreo de ese versículo (*Joel* 3:4 (2:31)) tiene el verbo *hāfakh* (הָפַךְ), «volcar». Según Abbott-Smith, es el que la Septuaginta, la traducción griega de la Biblia hebrea, traduce más a menudo por *metastrefō*.
 
 También se puede volver una cosa hacia el mal, hasta falsearla. A los gálatas, [[Shaʾul-de-Tarsos|Shāʾūl]] les habla de gente que los perturba «*y que quiere* metastrepsai *la buena noticia del Ungido*» (*Gálatas* 1:7).
 

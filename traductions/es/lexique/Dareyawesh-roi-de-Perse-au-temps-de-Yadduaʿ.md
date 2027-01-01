@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · דָּרְיָוֶשׁ
 
 Varias personas llevan este nombre; el número 1867 es el de todas ellas.
+
+Nature : personne

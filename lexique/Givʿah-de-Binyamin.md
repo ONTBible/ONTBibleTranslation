@@ -49,3 +49,5 @@ Ceux qui en viennent : [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Rivay|Řīvay]] et 
 ## Source
 
 1390 · גִּבְעָה
+
+Nature : lieu

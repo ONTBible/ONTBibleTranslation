@@ -25,3 +25,5 @@ Sin embargo, la tierra de [[Reʾuven|Řəʾūvén]] está al otro lado del [[Yar
 ## Source
 
 932 · בֹּהַן
+
+Nature : personne

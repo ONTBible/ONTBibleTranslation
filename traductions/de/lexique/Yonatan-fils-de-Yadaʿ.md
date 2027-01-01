@@ -15,7 +15,7 @@
 
 Sein Bruder [[Yeter-fils-de-Yadaʿ|Yèthèř]] stirbt ohne Söhne. Yōnāthān dagegen hat zwei: [[Pelet-fils-de-Yonatan|Pèlèth]] und [[Zazaʾ|Zāzāʾ]] (*1. Chronik* 2:32-33).
 
-Nach diesen beiden Namen schreibt das Buch einen Schlusssatz: „*Das waren die Söhne von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]*“. Man hält die Liste für beendet. Doch sie geht im nächsten Vers weiter, mit der Geschichte von [[Sheshan|Shéshān]] und seinem Knecht.
+Nach diesen beiden Namen schreibt das Buch einen Schlusssatz: „*Das waren die Söhne von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]*“. Man hält die Liste für beendet. Doch sie geht im nächsten Vers weiter, mit der Geschichte von [[Sheshan|Shéshān]] und seinem Knecht.
 
 ## Siehe auch
 
@@ -31,8 +31,8 @@ Sechs weitere Personen tragen ihn.
 
 - [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān aus der Familie von Mallūkh]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān, Sohn von Qāřéaḥ]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von Shəmaʿyāh]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾél]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān, Sohn von ShəmaʿYāh]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān, Sohn von ʿĂsāhʾÉl]]
 - [[Yonatan-le-Harari|Yōnāthān, der Hăřāřī]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān, Vater von ʿÈvèd]]
 
@@ -47,3 +47,5 @@ Sechs weitere Personen tragen ihn.
 — · יוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3129 gehört ihnen allen.
+
+Nature : personne

@@ -30,3 +30,5 @@ House: [[Kislon|Kislōn]], the father.
 ## Source
 
 449 · אֱלִידָד
+
+Nature : personne

@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · פַּלְטִי
 
 Varias personas llevan este nombre; el número 6406 es el de todas ellas.
+
+Nature : personne

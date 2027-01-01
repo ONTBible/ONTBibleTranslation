@@ -33,3 +33,5 @@ Die Brüder: [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fil
 ## Source
 
 7276 · רֶגֶם
+
+Nature : personne

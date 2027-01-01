@@ -41,7 +41,7 @@ Il a des mots durs pour des Yəhūdīm qui ont fait souffrir les disciples (*1 T
 
 ## Voir aussi
 
-Le pays : [[Yehudah|Yəhūdāh]]. Les autres noms du même peuple : [[Yisraʾel|Yisřāʾél]] et [[Hebraioi|ʿIvřīm]]. Ceux qu'on met en face : [[Hellenes|Hellēnes]].
+Le pays : [[Yehudah|Yəhūdāh]]. Les autres noms du même peuple : [[Yisraʾel|YisřāʾÉl]] et [[Hebraioi|ʿIvřīm]]. Ceux qu'on met en face : [[Hellenes|Hellēnes]].
 
 ## D'où nous le savons
 
@@ -55,3 +55,5 @@ Le pays : [[Yehudah|Yəhūdāh]]. Les autres noms du même peuple : [[Yisraʾel|
 3064 · יְהוּדִים
 
 G2453 · Ἰουδαῖος
+
+Nature : peuple

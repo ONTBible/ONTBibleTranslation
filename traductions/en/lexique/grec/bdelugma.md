@@ -13,7 +13,7 @@ An idol set up where it must not be: this is one of the strongest uses of (*bdel
 
 “Abomination” no longer turns the stomach. Hebrew, for its part, has several words. In the Septuagint, the Greek translation of the Hebrew Bible, 48 of the 80 uses compared stand for (*tōʿévāh* / תּוֹעֵבָה | *bdelugma* / βδέλυγμα), and 14 for *shiqqūts* (שִׁקּוּץ), the word for the idols seen in [[Mitsrayim|Mitsřayim]] and among the **gōyim**, wood and stone, silver and gold (*Deuteronomy* 29:16 (29:17)).
 
-From the book of [[Daniyyeʾl|Dāniyyéʾl]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up “*the* bdelugma *of devastation*”, “*standing in a* **qādōsh** *place*” (*Matthew* 24:15). [[Daniyyeʾl|Dāniyyéʾl]] was speaking of a *shiqqūts* set up in the profaned sanctuary (*Daniel* 11:31).
+From the book of [[Daniyyeʾl|DāniyyÉʾl]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up “*the* bdelugma *of devastation*”, “*standing in a* **qādōsh** *place*” (*Matthew* 24:15). [[Daniyyeʾl|DāniyyÉʾl]] was speaking of a *shiqqūts* set up in the profaned sanctuary (*Daniel* 11:31).
 
 The word can be aimed at something other than an idol. To people who love money, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers: “*what is held high among human beings is* bdelugma *before* **ʾĔlohīm**” (*Luke* 16:15).
 

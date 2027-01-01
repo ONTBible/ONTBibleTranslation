@@ -16,11 +16,11 @@
 
 Ḥōthām ist der Mann aus [[ʿAroʿer|ʿĂřoʿéř]]. Eine Stadt dieses Namens liegt ganz am Rand der Schlucht des [[ʾArnon|ʾAřnōn]], östlich des Toten Meeres (*Deuteronomium* 2:36). Es gibt andere mit demselben Namen, und der Vers sagt nicht, welche gemeint ist.
 
-Zwei seiner Söhne, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] und [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], kämpfen an der Seite von [[Dawid|Dāwid]] (*1. Chronik* 11:44). Der Vater wird nur ihretwegen genannt, wie ein Siegel unter ihrem Namen.
+Zwei seiner Söhne, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] und [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]], kämpfen an der Seite von [[Dawid|Dāwid]] (*1. Chronik* 11:44). Der Vater wird nur ihretwegen genannt, wie ein Siegel unter ihrem Namen.
 
 ## Siehe auch
 
-Die Kinder: [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] und [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]].
+Die Kinder: [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] und [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · חוֹתָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2369 gehört ihnen allen.
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Nāthān* / נָתָן) — ==él ha dado==. El verbo *nāthan* (נָתַן), en pasado, sin sujeto. La forma completa diría quién da: *Nəthanyāh*, ==**YHWH** ha dado==, o *Nəthanʾél*. El nombre breve conserva el gesto y calla al que da.
+(*Nāthān* / נָתָן) — ==él ha dado==. El verbo *nāthan* (נָתַן), en pasado, sin sujeto. La forma completa diría quién da: *NəthanYāh*, ==**YHWH** ha dado==, o *NəthanʾÉl*. El nombre breve conserva el gesto y calla al que da.
 
 ## Lo que el texto hace con él
 
@@ -25,7 +25,7 @@ Nāthān vuelve y se lo dice todo al rey. ==El **nāvīʾ** había respondido po
 
 ### Tú eres el ʾīsh
 
-La segunda escena es la más conocida. [[Dāwid]] ha tomado a [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], y ha hecho matar a [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]]. **YHWH** ==envía== a Nāthān — el verbo *shālaḥ*, el del **shālīaḥ** (*2 Samuel* 12:1).
+La segunda escena es la más conocida. [[Dāwid]] ha tomado a [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], y ha hecho matar a [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]]. **YHWH** ==envía== a Nāthān — el verbo *shālaḥ*, el del **shālīaḥ** (*2 Samuel* 12:1).
 
 Nāthān no empieza por la acusación. Cuenta ==una historia de animales==: un rico de rebaños inmensos, un pobre que solo tenía una ovejita, a la que alimentaba con su pan y que dormía junto a él. Llega un viajero; el rico toma la oveja del pobre.
 
@@ -35,11 +35,11 @@ Nāthān no empieza por la acusación. Cuenta ==una historia de animales==: un r
 
 ### El que nombra, y el que hace rey
 
-Cuando nace [[Shelomoh|Shəlomoh]], Nāthān es enviado de nuevo, y por su mano el niño ==recibe un segundo nombre==: [[Shelomoh|Yədīdəyāh]], ==el amado de *Yāh*== (*2 Samuel* 12:25). Al final, el rey es viejo, y [[ʾĂdoniyyāh]] ya se hace aclamar. Es Nāthān quien prepara el plan con [[Bat-Shevaʿ|Bath-Shèvaʿ]], quien entra a ver al rey en el momento justo, y quien ==unge a [[Shelomoh|Shəlomoh]] con [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén**== en la fuente del [[Gīḥōn]] (*1 Reyes* 1:11-45). El **nāvīʾ** que había dicho no a una casa de piedra ==hace al rey que la construirá==.
+Cuando nace [[Shelomoh|Shəlomoh]], Nāthān es enviado de nuevo, y por su mano el niño ==recibe un segundo nombre==: [[Shelomoh|YədīdəYāh]], ==el amado de *Yāh*== (*2 Samuel* 12:25). Al final, el rey es viejo, y [[ʾĂdoniYYāh]] ya se hace aclamar. Es Nāthān quien prepara el plan con [[Bat-Shevaʿ|Bath-Shèvaʿ]], quien entra a ver al rey en el momento justo, y quien ==unge a [[Shelomoh|Shəlomoh]] con [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén**== en la fuente del [[Gīḥōn]] (*1 Reyes* 1:11-45). El **nāvīʾ** que había dicho no a una casa de piedra ==hace al rey que la construirá==.
 
 ## Tres títulos en un versículo
 
-Las *Crónicas* dicen dónde están escritos los actos de [[Dāwid]]: en las palabras de [[Shemuʾel|Shəmūʾél]] el **řoʾèh**, en las palabras de Nāthān el **nāvīʾ**, en las palabras de Gad el **ḥozèh** (*1 Crónicas* 29:29). ==Tres hombres, tres títulos, un solo reinado.== El libro de Nāthān no nos ha llegado.
+Las *Crónicas* dicen dónde están escritos los actos de [[Dāwid]]: en las palabras de [[Shemuʾel|ShəmūʾÉl]] el **řoʾèh**, en las palabras de Nāthān el **nāvīʾ**, en las palabras de Gad el **ḥozèh** (*1 Crónicas* 29:29). ==Tres hombres, tres títulos, un solo reinado.== El libro de Nāthān no nos ha llegado.
 
 El título del *Salmo* 51 lo nombra otra vez: ==cuando Nāthān el **nāvīʾ** vino a él==, después de que [[Dāwid]] hubiera venido a [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*Salmos* 51:2). El mismo verbo, *bōʾ*, «venir», sirve para las dos venidas.
 
@@ -74,3 +74,5 @@ Otras cinco personas lo llevan.
 — · נָתָן
 
 Varias personas llevan este nombre; el número 5416 es el de todas ellas.
+
+Nature : personne

@@ -34,7 +34,7 @@ Ein Mund, ein Ohr, ein **lév**: Jedes Mal ==ist alles da, und es tut noch nicht
 
 Das Wort kann verletzen. Die Söhne von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sollen ihre Schwester einem Mann geben, der seine ==**ʿořlāh**== noch hat. Das wäre für sie „*eine Schande*“ (*Genesis* 34:14). Und [[Dawid|Dāwid]] sagt über [[Golyat|Golyāth]]: „*dieser [[Pelishtim|Pəlishtī]], dieser* **ʿāřél**“ (*1. Samuel* 17:26). ==Hier zieht das Wort wirklich eine Grenze zwischen Völkern.==
 
-Aber [[Yirmeyahu|Yiřməyāhū]] richtet die Beleidigung gegen die eigenen Leute. Er nennt [[Mitsrayim|Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] und [[Moʾav|Mōʾāv]] in einem Atemzug und schließt: „*Das ganze Haus [[Yisraʾel|Yisřāʾél]] ist **ʿāřél** am* **lév**“ (*Jeremia* 9:25 (9:26)). Das Zeichen am Körper reicht nicht. ==Es fehlt noch weiter innen, dort, wo jemand entscheidet.==
+Aber [[Yirmeyahu|YiřməYāhū]] richtet die Beleidigung gegen die eigenen Leute. Er nennt [[Mitsrayim|Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] und [[Moʾav|Mōʾāv]] in einem Atemzug und schließt: „*Das ganze Haus [[Yisraʾel|YisřāʾÉl]] ist **ʿāřél** am* **lév**“ (*Jeremia* 9:25 (9:26)). Das Zeichen am Körper reicht nicht. ==Es fehlt noch weiter innen, dort, wo jemand entscheidet.==
 
 ## Woher wir das wissen
 

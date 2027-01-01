@@ -20,7 +20,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses *sofos* where th
 
 In a good half of the uses, however, the word comes with a reservation. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] thanks the Father for hiding these things “*from* sofōn *and from people of understanding*”, and for uncovering them to little children (*Matthew* 11:25).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*I will destroy the wisdom of the* sofōn” (*1 Corinthians* 1:19). Further on, he gives a piece of upside-down advice: if someone thinks he is *sofos*, “*let him become a fool, in order to become* sofos” (*1 Corinthians* 3:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*I will destroy the wisdom of the* sofōn” (*1 Corinthians* 1:19). Further on, he gives a piece of upside-down advice: if someone thinks he is *sofos*, “*let him become a fool, in order to become* sofos” (*1 Corinthians* 3:18).
 
 ### To be seen in what people do
 

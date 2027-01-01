@@ -25,8 +25,8 @@
 
 - [[ʿElam|ʿÉlām（蔼拉¯姆），Shém（谢姆）的儿子，和他的地方]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（蔼拉¯姆），第一批回归者中一个家族的祖先]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），Məshèlèmyāhū（默榭列姆雅¯胡¯）的儿子]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（蔼拉¯姆），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（蔼拉¯姆），MəshèlèmYāhū（默榭列姆雅¯胡¯）的儿子]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām（蔼拉¯姆），Shāshāq（沙¯沙¯刻）的儿子]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（蔼拉¯姆），出席城墙庆典的人]]
 
@@ -42,3 +42,5 @@
 — · עֵילָם
 
 叫这个名字的不止一个人；编号 5867 是他们共用的。
+
+Nature : personne

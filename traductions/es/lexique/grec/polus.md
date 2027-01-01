@@ -27,7 +27,7 @@ Para comparar, el griego dice *pleiōn*, «más». En el Templo, [[Yeshuaʿ-de-N
 
 En español, «muchos» suele dar a entender «no todos». El griego *polloi*, «muchos», no lo dice forzosamente. [[Shaʾul-de-Tarsos|Shāʾūl]] opone *hoi polloi*, «los muchos», a uno solo: por la obediencia de uno solo, «*los* polloi *serán constituidos* **tsaddīqīm**» (*Romanos* 5:19). Una frase antes había escrito «*todos los hombres*» (*Romanos* 5:18).
 
-Detrás se puede oír una frase de [[Yeshaʿyahu|Yəshaʿyāhū]] sobre el siervo, que hará **tsaddīq** «*lā-řabbīm*», a los muchos (*Isaías* 53:11). *Řabbīm* es el plural de *řav*. La misma expresión sin artículo aparece en [[Markos|Mařqūs]]: el hijo del hombre vino a «*dar su* **nèfèsh** *en rescate por* pollōn» (*Marcos* 10:45). Hasta dónde llega ese número, la frase no lo precisa.
+Detrás se puede oír una frase de [[Yeshaʿyahu|YəshaʿYāhū]] sobre el siervo, que hará **tsaddīq** «*lā-řabbīm*», a los muchos (*Isaías* 53:11). *Řabbīm* es el plural de *řav*. La misma expresión sin artículo aparece en [[Markos|Mařqūs]]: el hijo del hombre vino a «*dar su* **nèfèsh** *en rescate por* pollōn» (*Marcos* 10:45). Hasta dónde llega ese número, la frase no lo precisa.
 
 ## Cómo lo sabemos
 

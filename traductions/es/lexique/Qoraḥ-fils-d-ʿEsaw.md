@@ -26,7 +26,7 @@ El [[Qoraḥ|Qořaḥ]] más conocido vendrá más tarde. Es un hombre de [[Lewi
 
 Sus padres: [[ʿEsaw|ʿÉsāw]], su padre, y [[ʾOholivamah|ʾOhŏlīvāmāh]], su madre.
 
-Sus hermanos: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] y [[Yaʿlam|Yaʿlām]].
+Sus hermanos: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] y [[Yaʿlam|Yaʿlām]].
 
 ## El mismo nombre
 
@@ -47,3 +47,5 @@ Otras tres personas lo llevan.
 — · קֹרַח
 
 Varias personas llevan este nombre; el número 7141 es el de todas ellas.
+
+Nature : personne

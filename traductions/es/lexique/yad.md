@@ -43,7 +43,7 @@ El rey de [[Sedom|Sədom]] le propone a [[ʾAvram|ʾAvřām]] que se quede con e
 
 ## La mano de YHWH
 
-Golpea: «*la mano de **YHWH** pesó sobre la gente de [[ʾAshdod|Ashdōd]]*» (1 Samuel 5:6). Y se apodera del que tiene que llevar una palabra: «*la mano de **YHWH** fue sobre mí*», dice [[Yeḥezqeʾl|Yəḥèzqéʾl]], antes de verse en el valle de los huesos (Ezequiel 37:1). ==En los dos casos, nadie se le escapa.==
+Golpea: «*la mano de **YHWH** pesó sobre la gente de [[ʾAshdod|Ashdōd]]*» (1 Samuel 5:6). Y se apodera del que tiene que llevar una palabra: «*la mano de **YHWH** fue sobre mí*», dice [[Yeḥezqeʾl|YəḥèzqÉʾl]], antes de verse en el valle de los huesos (Ezequiel 37:1). ==En los dos casos, nadie se le escapa.==
 
 ## Una mano de piedra
 
@@ -63,7 +63,7 @@ Golpea: «*la mano de **YHWH** pesó sobre la gente de [[ʾAshdod|Ashdōd]]*» (
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

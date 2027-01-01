@@ -1,4 +1,4 @@
-# Zəkhařyāhū, son of Ḥosāh
+# ZəkhařYāhū, son of Ḥosāh
 
 ## Pronunciation
 
@@ -12,32 +12,32 @@
 
 ## The **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. *Yāhū* is a short form of **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. *Yāhū* is a short form of **YHWH**.
 
 ## Two gatekeepers with the same name
 
-The same chapter names two Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|The first]] is the eldest son of [[Meshelemyahu|Məshèlèmyāhū]]. The lot gives him the north gate (*1 Chronicles* 26:14). This one is the fourth and last son of [[Ḥosah|Ḥosāh]], whose house guards the west (*1 Chronicles* 26:11). So the two men served in the same period, each at his own gate. The father's name keeps us from confusing them.
+The same chapter names two ZəkhařYāhū. [[Zekharyahu-fils-de-Meshelemyahu|The first]] is the eldest son of [[Meshelemyahu|MəshèlèmYāhū]]. The lot gives him the north gate (*1 Chronicles* 26:14). This one is the fourth and last son of [[Ḥosah|Ḥosāh]], whose house guards the west (*1 Chronicles* 26:11). So the two men served in the same period, each at his own gate. The father's name keeps us from confusing them.
 
 ## See also
 
 House: [[Ḥosah|Ḥosāh]], the father.
 
-Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]] and [[Tevalyahu|Təvalyāhū]].
+Brothers: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]] and [[Tevalyahu|TəvalYāhū]].
 
 ## The same name
 
 Ten other people bear it.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū of the tribe of Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, in the time of ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, leader of the Temple under Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendant of ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, son of Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, son of Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, son of Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, son of Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, son of Yəvèřèkhyāhū]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, father of Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū of the tribe of Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, in the time of ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, leader of the Temple under YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendant of ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, son of BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, son of MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, son of YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, son of Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, son of YəvèřèkhYāhū]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, father of Yiddō]]
 
 ## How we know this
 
@@ -51,3 +51,5 @@ Ten other people bear it.
 — · זְכַרְיָהוּ
 
 Several people bear this name; the number 2148 belongs to all of them.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ist Gefangener in [[Rome|Rōmē]] und empfängt die Ersten der [[Ioudaioi|Yəhūdīm]] der Stadt. „*Wegen der Hoffnung von* [[Yisraʾel|Yisřāʾél]] perikeimai *ich diese Kette*“ (*Apostelgeschichte* 28:20): Ich habe sie um mich.
+[[Shaʾul-de-Tarsos|Shāʾūl]] ist Gefangener in [[Rome|Rōmē]] und empfängt die Ersten der [[Ioudaioi|Yəhūdīm]] der Stadt. „*Wegen der Hoffnung von* [[Yisraʾel|YisřāʾÉl]] perikeimai *ich diese Kette*“ (*Apostelgeschichte* 28:20): Ich habe sie um mich.
 
 Das Verb (*perikeimai* / περίκειμαι) meint etwas, das ringsherum liegt, oder den, der es trägt. *Keimai* heißt „liegen, gelegt sein“. So kann auch ein Mühlstein um einen Hals liegen. Besser das und das Meer, als einen dieser Kleinen zu Fall zu bringen (*Markus* 9:42).
 

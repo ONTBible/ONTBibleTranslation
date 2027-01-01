@@ -29,3 +29,5 @@ Su casa: [[Wofsi|Wofsī]], su padre.
 ## Source
 
 5147 · נַחְבִּי
+
+Nature : personne

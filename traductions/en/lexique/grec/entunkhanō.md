@@ -11,7 +11,7 @@
 
 You run into someone at a bend in the road: that is (*entunkhanō* / ἐντυγχάνω), to meet. Then the verb took on a more precise meaning, ==to get a hearing in order to present a case==. This is what [[Festos|Fēstos]], the governor, tells as he points to [[Shaʾul-de-Tarsos|Shāʾūl]]: the whole crowd of the [[Ioudaioi|Yəhūdīm]] “enetukhon *me in* [[Yerushalayim|Yəřūshālayim]] *and here, shouting that he must not live any longer*” (*Acts of the Apostles* 25:24).
 
-Elsewhere it is translated “intercede”, which makes us think of a favor. But you can also plead against. [[ʾEliyyahu|ʾÉliyyāhū]], writes [[Shaʾul-de-Tarsos|Shāʾūl]], “entunkhanei *before* **ʾĔlohīm** *against* [[Yisraʾel|Yisřāʾél]]” (*Romans* 11:2). The little word that comes next gives the direction.
+Elsewhere it is translated “intercede”, which makes us think of a favor. But you can also plead against. [[ʾEliyyahu|ʾÉliYYāhū]], writes [[Shaʾul-de-Tarsos|Shāʾūl]], “entunkhanei *before* **ʾĔlohīm** *against* [[Yisraʾel|YisřāʾÉl]]” (*Romans* 11:2). The little word that comes next gives the direction.
 
 The three other uses say “for”. The **Řūaḥ** pleads “*for those who are* **qədōshīm**” (*Romans* 8:27). The Anointed One, at the right hand of **ʾĔlohīm**, “entunkhanei *for us*” (*Romans* 8:34). And the letter to the Hebrews says that he is always alive “*to* entunkhanein *on their behalf*” (*Hebrews* 7:25).
 

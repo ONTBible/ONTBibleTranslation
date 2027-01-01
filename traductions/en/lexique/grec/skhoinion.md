@@ -12,7 +12,7 @@
 
 You braid rushes, and you have a rope. (*skhoinion* / σχοινίον) is a small word drawn from *skhoinos*, the rush. Usage stretched it to any rope, the one that moors a ship as well as the one that measures a field.
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it nine times out of ten for (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), the rope. The servants of a defeated king put ropes on their heads and go to ask the king of [[Yisraʾel|Yisřāʾél]] to let him live (*1 Kings* 20:31-32).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it nine times out of ten for (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), the rope. The servants of a defeated king put ropes on their heads and go to ask the king of [[Yisraʾel|YisřāʾÉl]] to let him live (*1 Kings* 20:31-32).
 
 In the Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] finds people selling oxen, sheep and doves. “*Having made a whip out of* skhoiniōn, *he drove them all out of the Temple, both the sheep and the oxen*” (*John* 2:15).
 

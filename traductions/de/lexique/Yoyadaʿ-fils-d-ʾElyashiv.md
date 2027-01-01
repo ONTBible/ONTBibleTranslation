@@ -16,7 +16,7 @@
 
 ## Der weggeschickte Sohn
 
-Ein anderer seiner Söhne heiratet in die Familie von [[Sanvallat]], dem [[Ḥoroni|Ḥořonī]]. Dieser Mann hatte alles getan, um die Arbeiten an der Mauer aufzuhalten. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], der Statthalter, jagt den jungen Ehemann fort (*Nehemia* 13:28).
+Ein anderer seiner Söhne heiratet in die Familie von [[Sanvallat]], dem [[Ḥoroni|Ḥořonī]]. Dieser Mann hatte alles getan, um die Arbeiten an der Mauer aufzuhalten. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], der Statthalter, jagt den jungen Ehemann fort (*Nehemia* 13:28).
 
 Für ihn ist das schwerwiegend, weil die Familie des Hohen **kohén** keine Familie wie die anderen ist. Die *tōřāh* verlangt von ihm, eine Ehefrau aus seinem Volk zu wählen (*Levitikus* 21:14). Der Text bewahrt kein Wort von Yōyādāʿ.
 
@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · יוֹיָדָע
 
 Mehrere Personen tragen diesen Namen; die Nummer 3111 gehört ihnen allen.
+
+Nature : personne

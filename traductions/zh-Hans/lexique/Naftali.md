@@ -26,7 +26,7 @@ Naftālī（纳夫塔¯利¯）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（�
 
 他们一起上了 [[Tavor|Tāvōř]]（塔¯沃¯尔）山，打赢了。在胜利的歌里，Naftālī（纳夫塔¯利¯）站在“*田野的高处*”（*士师记* 5:18），那是拿性命去冒险的地方。
 
-后来，Naftālī（纳夫塔¯利¯）也有人响应 [[Gidʿon|Gidʿōn]]（吉德俄¯恩）的号召（*士师记* 6:35）。到了立 [[Dawid|Dāwid]]（达¯威德）作整个 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫）那天，Naftālī（纳夫塔¯利¯）的人来了，带着驴、骆驼和骡子，驮满面粉、无花果和酒（*历代志上* 12:41 (12:40)）。
+后来，Naftālī（纳夫塔¯利¯）也有人响应 [[Gidʿon|Gidʿōn]]（吉德俄¯恩）的号召（*士师记* 6:35）。到了立 [[Dawid|Dāwid]]（达¯威德）作整个 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的 **mèlèkh**（麦列赫）那天，Naftālī（纳夫塔¯利¯）的人来了，带着驴、骆驼和骡子，驮满面粉、无花果和酒（*历代志上* 12:41 (12:40)）。
 
 ## 最先倒下的土地
 
@@ -44,11 +44,11 @@ Naftālī（纳夫塔¯利¯）住在地图的最上方。敌人从北方下来�
 
 ## 另见
 
-父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Bilhah|Bilhāh]]（比勒哈¯°）。
+父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（易斯喇¯埃勒），母亲 [[Bilhah|Bilhāh]]（比勒哈¯°）。
 
 兄弟姐妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）、[[Dan-fils-de-Yaʿaqov|Dān]]（达¯恩）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）、[[Zevulun|Zəvūlun]]（泽武¯鲁恩）、[[Dinah|Dīnāh]]（迪¯纳¯°）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）和 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
-儿女：[[Yaḥtseʾel|Yaḥtsəʾél]]（雅合策埃勒）、[[Guni-fils-de-Naftali|Gūnī]]（古¯尼¯）、[[Yetser-fils-de-Naftali|Yétsèř]]（叶蔡尔）和 [[Shillem|Shillém]]（席勒莱姆）。
+儿女：[[Yaḥtseʾel|YaḥtsəʾÉl]]（雅合策埃勒）、[[Guni-fils-de-Naftali|Gūnī]]（古¯尼¯）、[[Yetser-fils-de-Naftali|Yétsèř]]（叶蔡尔）和 [[Shillem|Shillém]]（席勒莱姆）。
 
 ## 我们从哪里知道
 
@@ -61,3 +61,5 @@ Naftālī（纳夫塔¯利¯）住在地图的最上方。敌人从北方下来�
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

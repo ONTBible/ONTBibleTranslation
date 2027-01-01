@@ -40,3 +40,5 @@ Die andere Schule: [[Epikoureioi]]. Zwei Menschen, die [[Shaʾul-de-Tarsos|Shā�
 ## Source
 
 G4770 · Στοϊκός
+
+Nature : peuple

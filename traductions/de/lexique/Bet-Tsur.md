@@ -21,11 +21,11 @@ Als das Königreich in zwei Teile zerbricht, bleibt [[Reḥavʿam|Řəḥavʿām
 
 ## Ein Oberhaupt, das Steine trägt
 
-Nach dem Exil liegt die Mauer von [[Yerushalayim|Yəřūshālayim]] am Boden. Jeder kommt und baut ein Stück davon wieder auf. Unter ihnen ist „[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], *Sohn von [[ʿAzbuq|ʿAzbūq]], **sař** des halben Bezirks von Béth Tsūř*“ (*Nehemia* 3:16). Man darf ihn nicht mit [[Neḥemyah-fils-de-Ḥakhalyah|dem anderen Nəḥèmyāh]] verwechseln, der die Bauarbeiten leitet.
+Nach dem Exil liegt die Mauer von [[Yerushalayim|Yəřūshālayim]] am Boden. Jeder kommt und baut ein Stück davon wieder auf. Unter ihnen ist „[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], *Sohn von [[ʿAzbuq|ʿAzbūq]], **sař** des halben Bezirks von Béth Tsūř*“ (*Nehemia* 3:16). Man darf ihn nicht mit [[Neḥemyah-fils-de-Ḥakhalyah|dem anderen NəḥèmYāh]] verwechseln, der die Bauarbeiten leitet.
 
 ## Wo sie zu finden ist
 
-Auf dem Hügel Khirbet et-Tubeiqa, etwa sechs Kilometer nördlich von [[Ḥevron|Ḥèvřōn]]. Man hat dort Mauern gefunden und eine Münze mit dem Namen eines Statthalters, der Yəḥizqiyyāh hieß.
+Auf dem Hügel Khirbet et-Tubeiqa, etwa sechs Kilometer nördlich von [[Ḥevron|Ḥèvřōn]]. Man hat dort Mauern gefunden und eine Münze mit dem Namen eines Statthalters, der YəḥizqiYYāh hieß.
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Auf dem Hügel Khirbet et-Tubeiqa, etwa sechs Kilometer nördlich von [[Ḥevron
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

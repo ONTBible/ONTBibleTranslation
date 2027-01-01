@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-[[Yirmeyahu|Yiřməyāhū]] geht hinunter in die Töpferei. Der Mann sitzt an seiner Scheibe. Das Gefäß misslingt ihm unter der Hand. Den Ton wirft er nicht weg: „*Er machte daraus wieder ein anderes Gefäß, wie es ihm gut schien*“ (Jeremia 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] geht hinunter in die Töpferei. Der Mann sitzt an seiner Scheibe. Das Gefäß misslingt ihm unter der Hand. Den Ton wirft er nicht weg: „*Er machte daraus wieder ein anderes Gefäß, wie es ihm gut schien*“ (Jeremia 18:3-4).
 
 Der Mann an der Scheibe heißt *yōtsér*, Töpfer. Das kommt von unserem Verb: *yātsař* (יָצַר), ==formen==, etwas mit den Händen Gestalt geben.
 
@@ -35,9 +35,9 @@ Pläne kann man schmieden. Hier werden sie geformt, wie Ton. Das Nomen *yétsè�
 
 ## In der Hand des Töpfers
 
-„*Wie der Ton in der Hand des Töpfers, so seid ihr in meiner Hand, Haus [[Yisraʾel|Yisřāʾél]]*“ (Jeremia 18:6). Das ist eine Warnung: Der Töpfer kann alles wieder zusammendrücken. Es lässt aber auch eine Tür offen. Das misslungene Gefäß kam ja ==noch einmal auf die Scheibe== und nicht auf den Müll.
+„*Wie der Ton in der Hand des Töpfers, so seid ihr in meiner Hand, Haus [[Yisraʾel|YisřāʾÉl]]*“ (Jeremia 18:6). Das ist eine Warnung: Der Töpfer kann alles wieder zusammendrücken. Es lässt aber auch eine Tür offen. Das misslungene Gefäß kam ja ==noch einmal auf die Scheibe== und nicht auf den Müll.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] lacht über die Vorstellung: Sagt der Ton etwa zu dem, der ihn formt, „*was machst du da?*“ (Jesaja 45:9). Und weiter hinten wird daraus ein Gebet: „*Wir sind der Ton, und du bist unser Töpfer*“ (Jesaja 64:7 (64:8)).
+[[Yeshaʿyahu|YəshaʿYāhū]] lacht über die Vorstellung: Sagt der Ton etwa zu dem, der ihn formt, „*was machst du da?*“ (Jesaja 45:9). Und weiter hinten wird daraus ein Gebet: „*Wir sind der Ton, und du bist unser Töpfer*“ (Jesaja 64:7 (64:8)).
 
 ## Woher wir das wissen
 

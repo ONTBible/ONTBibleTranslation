@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Mattənay* / מַתְּנַי) es una forma corta de Mattanyāh, «don de Yāh». Yāh es una forma corta de **YHWH**.
+(*Mattənay* / מַתְּנַי) es una forma corta de MattanYāh, «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## En medio del versículo
 
-Aquí se nombra a tres hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]: [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh]], Mattənay y [[Yaʿaso|Yaʿăsō]] (*Esdras* 10:37). Mattənay es el undécimo de su familia al que anotan por su matrimonio con una extranjera. Cuatro versículos más arriba, un hombre del mismo [[Mattenay-de-la-famille-de-Ḥashum|nombre]] es citado en la familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Sin el nombre de la familia, no se los podría distinguir.
+Aquí se nombra a tres hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]: [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh]], Mattənay y [[Yaʿaso|Yaʿăsō]] (*Esdras* 10:37). Mattənay es el undécimo de su familia al que anotan por su matrimonio con una extranjera. Cuatro versículos más arriba, un hombre del mismo [[Mattenay-de-la-famille-de-Ḥashum|nombre]] es citado en la familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Sin el nombre de la familia, no se los podría distinguir.
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · מַתְּנַי
 
 Varias personas llevan este nombre; el número 4982 es el de todas ellas.
+
+Nature : personne

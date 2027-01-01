@@ -31,3 +31,5 @@ Cuando le llega el turno de ir donde el rey, cada joven puede llevarse lo que qu
 ## Source
 
 1896 · הֵגַי
+
+Nature : personne

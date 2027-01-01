@@ -13,7 +13,7 @@
 
 ## Pařʿoh（帕尔俄°）的女婿
 
-Mèřèd（麦咧德）是 [[ʿEzrah|ʿÈzřāh]]（爱兹喇¯°）的儿子。他有两个妻子。一个叫作“*那位 [[Yehudiyyah|Yəhudiyyāh]]*（耶胡迪伊雅¯°）”，就是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的女人。另一个是 [[Bityah|Bithyāh]]（比思雅¯°），“*Mèřèd（麦咧德）所娶的 [[Parʿoh-pere-de-Bityah|Pařʿoh]]（帕尔俄°）的女儿*”（*历代志上* 4:18）。[[Parʿoh|Pařʿoh]]（帕尔俄°）是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）王的称号。一个 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人是怎么娶到他女儿的？没有哪段故事讲过。
+Mèřèd（麦咧德）是 [[ʿEzrah|ʿÈzřāh]]（爱兹喇¯°）的儿子。他有两个妻子。一个叫作“*那位 [[Yehudiyyah|Yəhudiyyāh]]*（耶胡迪伊雅¯°）”，就是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的女人。另一个是 [[Bityah|BithYāh]]（比思雅¯°），“*Mèřèd（麦咧德）所娶的 [[Parʿoh-pere-de-Bityah|Pařʿoh]]（帕尔俄°）的女儿*”（*历代志上* 4:18）。[[Parʿoh|Pařʿoh]]（帕尔俄°）是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）王的称号。一个 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）人是怎么娶到他女儿的？没有哪段故事讲过。
 
 从这一家出来了好几座城：[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（艾什忒摩娅鄂）、[[Gedor-ville-de-Yehudah|Gədōř]]（葛多¯尔）、[[Sokho|Sōkhō]]（索¯霍¯）、[[Zanoaḥ|Zānōaḥ]]（扎¯诺¯娅合）。儿子们被称为这些城的“父亲”。
 
@@ -25,9 +25,9 @@ Mèřèd（麦咧德）是 [[ʿEzrah|ʿÈzřāh]]（爱兹喇¯°）的儿子。
 
 兄弟：[[Yeter-fils-de-ʿEzrah|Yèthèř]]（业噻尔）、[[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]]（蔼斐尔）和 [[Yalon|Yālōn]]（雅¯罗¯恩）。
 
-妻子：[[Bityah|Bithyāh]]（比思雅¯°）和 [[Yehudiyyah|Yəhudiyyāh]]（耶胡迪伊雅¯°）。
+妻子：[[Bityah|BithYāh]]（比思雅¯°）和 [[Yehudiyyah|Yəhudiyyāh]]（耶胡迪伊雅¯°）。
 
-儿女：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）、[[Shammay-fils-de-Mered|Shammay]]（沙姆玛伊）、[[Yishbaḥ]]（易什巴合）、[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|Yəqūthīʾél]]（耶窟¯锡¯埃勒）。
+儿女：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）、[[Shammay-fils-de-Mered|Shammay]]（沙姆玛伊）、[[Yishbaḥ]]（易什巴合）、[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|YəqūthīʾÉl]]（耶窟¯锡¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@ Mèřèd（麦咧德）是 [[ʿEzrah|ʿÈzřāh]]（爱兹喇¯°）的儿子。
 ## Source
 
 4778 · מֶרֶד
+
+Nature : personne

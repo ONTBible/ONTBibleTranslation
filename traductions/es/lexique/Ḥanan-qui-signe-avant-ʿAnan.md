@@ -13,7 +13,7 @@
 
 ## Dos Ḥānān entre los jefes del pueblo
 
-En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el pueblo pone por escrito un compromiso firme: vivir según la *tōřāh* de Dios. Los responsables ponen en él su sello. Se nombra a cuarenta y cuatro jefes del pueblo, y Ḥānān es el cuadragésimo. Está entre [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] y [[ʿAnan-chef-du-peuple|ʿĀnān]], cuyo nombre suena casi como el suyo (*Nehemías* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Otro Ḥānān]] ya ha firmado, doce nombres más arriba.
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el pueblo pone por escrito un compromiso firme: vivir según la *tōřāh* de Dios. Los responsables ponen en él su sello. Se nombra a cuarenta y cuatro jefes del pueblo, y Ḥānān es el cuadragésimo. Está entre [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh]] y [[ʿAnan-chef-du-peuple|ʿĀnān]], cuyo nombre suena casi como el suyo (*Nehemías* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Otro Ḥānān]] ya ha firmado, doce nombres más arriba.
 
 ## El mismo nombre
 
@@ -21,11 +21,11 @@ Otras nueve personas lo llevan.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, antepasado de servidores del templo]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, suegro de Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, jefe nombrado después de PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, hijo o hija de Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, hijo de ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, hijo de Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, hijo de YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, hijo de Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, que explica la tōřāh]]
 
@@ -40,3 +40,5 @@ Otras nueve personas lo llevan.
 — · חָנָן
 
 Varias personas llevan este nombre; el número 2605 es el de todas ellas.
+
+Nature : personne

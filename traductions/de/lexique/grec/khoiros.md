@@ -16,7 +16,7 @@ Im alten Griechisch ist der (*khoiros* / χοῖρος) das junge Schwein, das m
 
 ### Nicht erlaubt
 
-Für [[Yisraʾel|Yisřāʾél]] gilt: Der *ḥăzīř*, das Schwein, hat zwar gespaltene Hufe, aber es käut nicht wieder; „*es ist unrein für euch*“ (*Levitikus* 11:7). Wenn [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf eine große Herde von „khoirōn“ trifft, die am Berg weidet (*Markus* 5:11), dann ist er also bei Leuten, die welche halten.
+Für [[Yisraʾel|YisřāʾÉl]] gilt: Der *ḥăzīř*, das Schwein, hat zwar gespaltene Hufe, aber es käut nicht wieder; „*es ist unrein für euch*“ (*Levitikus* 11:7). Wenn [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf eine große Herde von „khoirōn“ trifft, die am Berg weidet (*Markus* 5:11), dann ist er also bei Leuten, die welche halten.
 
 Die unreinen **řūaḥ** bitten darum, in sie hineinfahren zu dürfen. Er erlaubt es, und die Herde stürzt sich ins Meer, „*ungefähr zweitausend*“ Tiere (*Markus* 5:13).
 

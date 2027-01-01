@@ -1,4 +1,4 @@
-# ʿAzzūř, Vater von Ḥănanyāh
+# ʿAzzūř, Vater von ḤănanYāh
 
 ## Aussprache
 
@@ -15,20 +15,20 @@
 
 ## Ein Mann aus Givʿōn
 
-ʿAzzūř ist der Vater von [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], aus der Stadt [[Givʿon|Givʿōn]] (*Jeremia* 28:1). Dieser Sohn kündigt im Namen von **YHWH** an, dass das Joch von [[Bavel|Bāvèl]] zerbrochen ist und dass die Verbannten in zwei Jahren zurückkehren werden.
+ʿAzzūř ist der Vater von [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]], aus der Stadt [[Givʿon|Givʿōn]] (*Jeremia* 28:1). Dieser Sohn kündigt im Namen von **YHWH** an, dass das Joch von [[Bavel|Bāvèl]] zerbrochen ist und dass die Verbannten in zwei Jahren zurückkehren werden.
 
-[[Yirmeyahu|Yiřməyāhū]] trug ein Joch aus Holz auf dem Nacken. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] reißt es ihm ab und zerbricht es vor aller Augen. [[Yirmeyahu|Yiřməyāhū]] antwortet ihm, dass **YHWH** ihn nicht gesandt hat, und [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] stirbt noch im selben Jahr. Vom Vater kennt man nur den Namen.
+[[Yirmeyahu|YiřməYāhū]] trug ein Joch aus Holz auf dem Nacken. [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] reißt es ihm ab und zerbricht es vor aller Augen. [[Yirmeyahu|YiřməYāhū]] antwortet ihm, dass **YHWH** ihn nicht gesandt hat, und [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] stirbt noch im selben Jahr. Vom Vater kennt man nur den Namen.
 
 ## Siehe auch
 
-Der Sohn: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]].
+Der Sohn: [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, Vater von Yaʾăzanyāh]]
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, Vater von YaʾăzanYāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · עַזּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5809 gehört ihnen allen.
+
+Nature : personne

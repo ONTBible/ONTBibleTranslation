@@ -12,7 +12,7 @@ The grain is in the ground, a shoot comes out. That is (*blastanō* / βλαστ
 
 In a parable, a man has scattered seed. He sleeps, he gets up, night and day, “*and the seed* blasta *and grows tall, he himself does not know how*” (*Mark* 4:27).
 
-The verb also has an active meaning, a later one: to make something grow. After the prayer of [[ʾEliyyahu|ʾÉliyyāhū]], “*the* **shāmayim** *gave rain and the* **ʾèřèts** eblastēsen *its fruit*” (*James* 5:18). This time, it is the earth that produces.
+The verb also has an active meaning, a later one: to make something grow. After the prayer of [[ʾEliyyahu|ʾÉliYYāhū]], “*the* **shāmayim** *gave rain and the* **ʾèřèts** eblastēsen *its fruit*” (*James* 5:18). This time, it is the earth that produces.
 
 The most surprising use is about a cut piece of wood. The letter to the Hebrews places in the ark of the **bəřīth** “*the staff of* [[ʾAharon|ʾAhăřon]] *that had budded*” (*Hebrews* 9:4). The story is told in *Numbers* 17:23 (17:8), with the bud, the flower, then the almonds.
 

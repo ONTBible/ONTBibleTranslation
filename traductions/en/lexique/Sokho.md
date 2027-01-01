@@ -31,3 +31,5 @@ House: [[Ḥever-pere-de-Sokho|Ḥèvèř]], the father.
 — · שׂוֹכוֹ
 
 The number 7755 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : lieu

@@ -21,7 +21,7 @@
 
 - [[Binnuy-de-la-famille-de-Paḥat-Moʾav|Binnūy（ビンヌーィ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy（ビンヌーィ）、Ḥénādād（ʿヘーナーダーㇳ゙）の息子]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、Nōʿadyāh（ノーʿアㇳ゙ヤー）の父]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、NōʿadYāh（ノーʿアㇳ゙ヤー）の父]]
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@
 — · בִּנּוּי
 
 この名を持つ人は何人もいます。1131番は、その全員に共通の番号です。
+
+Nature : personne

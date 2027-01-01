@@ -15,7 +15,7 @@
 
 Pīnəḥās serves in the house of **YHWH** with his brother [[Ḥofni|Ḥofnī]]. Both take the meat of the sacrifices before the time and by force. Their father reproaches them. They do not listen to him (*1 Samuel* 2:25).
 
-When [[Yisraʾel|Yisřāʾél]] fights against the [[Pelishtim|Pəlishtīm]], the people of the coast, they follow the ark of **YHWH** right onto the battlefield. They die there on the same day.
+When [[Yisraʾel|YisřāʾÉl]] fights against the [[Pelishtim|Pəlishtīm]], the people of the coast, they follow the ark of **YHWH** right onto the battlefield. They die there on the same day.
 
 ## The birth of a son
 
@@ -53,3 +53,5 @@ Two other people bear it.
 — · פִּינְחָס
 
 Several people bear this name; the number 6372 belongs to all of them.
+
+Nature : personne

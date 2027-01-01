@@ -28,3 +28,5 @@ Sa maison : [[Keluv-pere-de-ʿEzri|Kəlūv]] son père.
 ## Source
 
 5836 · עֶזְרִי
+
+Nature : personne

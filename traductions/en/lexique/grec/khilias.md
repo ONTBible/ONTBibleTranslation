@@ -19,7 +19,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, the word stands fo
 
 ### Twelve times twelve
 
-Revelation has nineteen of the twenty-three uses. It counts those marked with the seal: “*one hundred and forty-four* khiliades […] *from every tribe of the sons* of [[Yisraʾel|Yisřāʾél]]” (*Revelation* 7:4). The tribes follow, twelve *khiliades* for each.
+Revelation has nineteen of the twenty-three uses. It counts those marked with the seal: “*one hundred and forty-four* khiliades […] *from every tribe of the sons* of [[Yisraʾel|YisřāʾÉl]]” (*Revelation* 7:4). The tribes follow, twelve *khiliades* for each.
 
 Elsewhere, the count overflows. Around the throne, the **malʾākhīm** are “*myriads of myriads and* khiliades *of* khiliadōn” (*Revelation* 5:11).
 

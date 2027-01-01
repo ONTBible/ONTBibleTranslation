@@ -30,7 +30,7 @@ The **nāvīʾ** lets us hear the voice of the *ʾōv*: “*your voice will be, 
 
 ### What the language leaves open
 
-In the Hebrew text, the *ʾōv* is never quite the same thing. It is in someone: “*an* **ʾīsh** *or an* **ʾishshāh**, *when there is in them an* ʾōv” (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Leviticus* 20:27. It is what people question: “*one who questions an* ʾōv”, *Deuteronomy* 18:11. It is the voice itself, in *Yəshaʿyāhū*.
+In the Hebrew text, the *ʾōv* is never quite the same thing. It is in someone: “*an* **ʾīsh** *or an* **ʾishshāh**, *when there is in them an* ʾōv” (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Leviticus* 20:27. It is what people question: “*one who questions an* ʾōv”, *Deuteronomy* 18:11. It is the voice itself, in *YəshaʿYāhū*.
 
 ==The word wavers between the spirit, the person and the practice==, and the text does not settle on one of the three. The Greek almost always leans toward the person, and toward the way the voice comes out. Once, though, it slips in its turn: “*divine for me by the* engastrimuthos”, says Shāʾūl to the woman (*1 Samuel* 28:8), and there the word refers to what speaks in her.
 

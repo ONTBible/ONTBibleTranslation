@@ -42,3 +42,5 @@ One other person bears it.
 — · מְפִבֹשֶׁת
 
 Several people bear this name; the number 4648 belongs to all of them.
+
+Nature : personne

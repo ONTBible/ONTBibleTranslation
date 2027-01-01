@@ -8,9 +8,9 @@
 
 The body goes soft, and its strength drains away. (*malakia* / μαλακία) is first of all softness, from *malakos*, “soft”. The Greeks say it of a character that gives way, and even of the sea when it is calm. Then the word moves over to health: ==the weakness of a body that no longer holds up==.
 
-[[Mattityahu|Mattithyāhū]] is the only one to use it, three times, and always in the same set phrase. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] travels through the [[Galil|Gālīl]], “*healing every disease and every* malakia *among the people*” (*Matthew* 4:23). The sentence comes back in *Matthew* 9:35. Then the Twelve in their turn receive the power to heal both (*Matthew* 10:1).
+[[Mattityahu|MattithYāhū]] is the only one to use it, three times, and always in the same set phrase. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] travels through the [[Galil|Gālīl]], “*healing every disease and every* malakia *among the people*” (*Matthew* 4:23). The sentence comes back in *Matthew* 9:35. Then the Twelve in their turn receive the power to heal both (*Matthew* 10:1).
 
-The first word of the pair, *nosos*, is disease. The second seems to describe the state of someone who has been weakened, but [[Mattityahu|Mattithyāhū]] does not tell them apart. In the Septuagint, the four uses compared all stand for a Hebrew word for illness; that is not many, but it never varies.
+The first word of the pair, *nosos*, is disease. The second seems to describe the state of someone who has been weakened, but [[Mattityahu|MattithYāhū]] does not tell them apart. In the Septuagint, the four uses compared all stand for a Hebrew word for illness; that is not many, but it never varies.
 
 ## How we know this
 

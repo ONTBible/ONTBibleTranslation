@@ -1,4 +1,4 @@
-# ʾĂmařyāhū, oberster kohén unter Yəhōshāfāt
+# ʾĂmařYāhū, oberster kohén unter Yəhōshāfāt
 
 ## Aussprache
 
@@ -11,19 +11,19 @@
 
 ## Der **Shém**
 
-(*ʾĂmařyāhū* / אֲמַרְיָהוּ) bedeutet „Yāhū hat versprochen“, von *ʾāmař*, sagen. Yāhū ist eine Kurzform von **YHWH**.
+(*ʾĂmařYāhū* / אֲמַרְיָהוּ) bedeutet „Yāhū hat versprochen“, von *ʾāmař*, sagen. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Für die Angelegenheiten von YHWH
 
 [[Yehoshafat|Yəhōshāfāt]] ordnet die Rechtsprechung. Er setzt in jeder befestigten Stadt Richter ein, dann ein Gericht in [[Yerushalayim|Yəřūshālayim]] für die schwierigen Fälle: eine Tötung, ein Streit über eine Regel.
 
-An seiner Spitze stehen zwei Verantwortliche. ʾĂmařyāhū, der oberste **kohén**, kümmert sich um „*jeden **dāvāř** von **YHWH***“, jede Angelegenheit, die ihn betrifft. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] kümmert sich um die des **mèlèkh** (*2. Chronik* 19:11). [[Yehoshafat|Yəhōshāfāt]] schließt mit einer Ermutigung: „*Seid stark und handelt.*“
+An seiner Spitze stehen zwei Verantwortliche. ʾĂmařYāhū, der oberste **kohén**, kümmert sich um „*jeden **dāvāř** von **YHWH***“, jede Angelegenheit, die ihn betrifft. [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]] kümmert sich um die des **mèlèkh** (*2. Chronik* 19:11). [[Yehoshafat|Yəhōshāfāt]] schließt mit einer Ermutigung: „*Seid stark und handelt.*“
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařyāhū, Verteiler in den Städten der kohănīm]]
+- [[ʾAmaryahu-distributeur-dans-les-villes-des-kohanim|ʾĂmařYāhū, Verteiler in den Städten der kohănīm]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · אֲמַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 568 gehört ihnen allen.
+
+Nature : personne

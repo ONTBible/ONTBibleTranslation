@@ -22,3 +22,5 @@ Pādōn（パードーン）の一族は神殿に仕えています。[[Bavel|B�
 ## Source
 
 6303 · פָּדוֹן
+
+Nature : personne

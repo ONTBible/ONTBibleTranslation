@@ -1,4 +1,4 @@
-# ʿĂzařyāh, hijo de ʾĂḥīmaʿats
+# ʿĂzařYāh, hijo de ʾĂḥīmaʿats
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). El nombre significa «*Yāh* ha ayudado». *Yāh* es una forma corta de **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). El nombre significa «*Yāh* ha ayudado». *Yāh* es una forma corta de **YHWH**.
 
 ## El primero de la lista
 
-[[Shelomoh|Shəlomoh]] es rey, y se hace la lista de sus **sāřīm**, los hombres que tienen un cargo junto a él. El primero es «*ʿĂzařyāhū, hijo de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], el **kohén***» (*1 Reyes* 4:2).
+[[Shelomoh|Shəlomoh]] es rey, y se hace la lista de sus **sāřīm**, los hombres que tienen un cargo junto a él. El primero es «*ʿĂzařYāhū, hijo de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], el **kohén***» (*1 Reyes* 4:2).
 
-La genealogía de los **kohănīm** pone a una persona entre ellos. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] es el padre de [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], y [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] el de ʿĂzařyāh (*1 Crónicas* 5:35 (6:9)). En hebreo, «hijo» puede significar «nieto». Su padre era el corredor que llevaba los mensajes a [[Dawid|Dāwid]].
+La genealogía de los **kohănīm** pone a una persona entre ellos. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] es el padre de [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], y [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] el de ʿĂzařYāh (*1 Crónicas* 5:35 (6:9)). En hebreo, «hijo» puede significar «nieto». Su padre era el corredor que llevaba los mensajes a [[Dawid|Dāwid]].
 
 ## Ver también
 
@@ -28,16 +28,16 @@ Su hijo: [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]].
 
 Otras diez personas lo llevan.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, compañero de Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, hijo de ʾÉthān]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, hijo de Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, hijo de Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, hijo de Yəhōshāfāt citado en primer lugar]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, hijo de Yəhōshāfāt citado en cuarto lugar]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, hijo de Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, que construye cerca de su casa]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, que explica la tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, que vuelve con Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, compañero de DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, hijo de ʾÉthān]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, hijo de Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, hijo de Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, hijo de Yəhōshāfāt citado en primer lugar]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, hijo de Yəhōshāfāt citado en cuarto lugar]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, hijo de ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, que construye cerca de su casa]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, que explica la tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, que vuelve con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -50,3 +50,5 @@ Otras diez personas lo llevan.
 — · עֲזַרְיָה
 
 Varias personas llevan este nombre; el número 5838 es el de todas ellas.
+
+Nature : personne

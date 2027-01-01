@@ -26,7 +26,7 @@ Agrippas y [[Bernike|Bernikē]] entran en la sala con gran pompa, en medio de lo
 
 ## Una pregunta a la que el rey no responde
 
-[[Festos|Fēstos]] grita que [[Shaʾul-de-Tarsos|Shāʾūl]] está loco. [[Shaʾul-de-Tarsos|Shāʾūl]] se vuelve hacia Agrippas. El rey sabe todo eso, dice, porque «*esto no ocurrió en un rincón*» (*Hechos de los Apóstoles* 26:26). Y le pregunta de frente: «*¿Te apoyas, rey Agrippas, en los **nəvīʾīm**? Sé que te apoyas en ellos*» (*Hechos de los Apóstoles* 26:27). Los **nəvīʾīm** son los que llevaron la palabra de **YHWH** a [[Yisraʾel|Yisřāʾél]].
+[[Festos|Fēstos]] grita que [[Shaʾul-de-Tarsos|Shāʾūl]] está loco. [[Shaʾul-de-Tarsos|Shāʾūl]] se vuelve hacia Agrippas. El rey sabe todo eso, dice, porque «*esto no ocurrió en un rincón*» (*Hechos de los Apóstoles* 26:26). Y le pregunta de frente: «*¿Te apoyas, rey Agrippas, en los **nəvīʾīm**? Sé que te apoyas en ellos*» (*Hechos de los Apóstoles* 26:27). Los **nəvīʾīm** son los que llevaron la palabra de **YHWH** a [[Yisraʾel|YisřāʾÉl]].
 
 ==Agrippas no dice ni sí ni no.== Responde: «*Por poco me convences de hacer de* khristianos» (*Hechos de los Apóstoles* 26:28). Esta palabra griega designa a los que siguen al Ungido. Se puede oír una burla, o a un hombre conmovido. El texto no decide. [[Shaʾul-de-Tarsos|Shāʾūl]] responde que desea que todos los que lo escuchan lleguen a ser como él, «*salvo estas cadenas*» (*Hechos de los Apóstoles* 26:29).
 
@@ -45,3 +45,5 @@ El rey se levanta, y todos con él. Aparte, se dicen que ese hombre no ha hecho 
 G67 · Ἀγρίππας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀγρίππας.
+
+Nature : personne

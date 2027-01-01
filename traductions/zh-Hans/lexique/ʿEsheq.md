@@ -14,7 +14,7 @@
 
 ## 弓箭手之家
 
-ʿÉshèq（蔼榭刻）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）。名单刚列出 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的六个儿子，接着又说：“*他兄弟 ʿÉshèq（蔼榭刻）的儿子*”（*历代志上* 8:39）。
+ʿÉshèq（蔼榭刻）是 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的后代，[[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的第一位 **mèlèkh**（麦列赫）。名单刚列出 [[ʾAtsel|ʾĀtsél]]（阿¯采勒）的六个儿子，接着又说：“*他兄弟 ʿÉshèq（蔼榭刻）的儿子*”（*历代志上* 8:39）。
 
 一共三个，按出生的先后排列：[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]（乌¯拉¯姆）、[[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]]（耶伍¯什）和 [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]]（艾˘利¯斐列特）。[[ʾUlam-fils-de-ʿEsheq|ʾŪlām]]（乌¯拉¯姆）的儿子们都是强壮的战士，会拉弓射箭。他们儿孙众多：有一百五十人（*历代志上* 8:40）。
 
@@ -36,3 +36,5 @@
 ## Source
 
 6232 · עֵשֶׁק
+
+Nature : personne

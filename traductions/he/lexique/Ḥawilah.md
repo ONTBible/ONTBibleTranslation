@@ -50,3 +50,5 @@
 ## Source
 
 2341 · חֲוִילָה
+
+Nature : lieu

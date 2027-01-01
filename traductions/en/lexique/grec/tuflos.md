@@ -21,7 +21,7 @@ The Greeks said it of things as well. A *tuflē* alley has no way out. A *tuflos
 
 The Septuagint, the Greek translation of the Hebrew Bible, puts *tuflos* for (*ʿiwwéř* / עִוֵּר | *tuflos* / τυφλός) nineteen times out of the twenty-three uses compared. The *Tōřāh* protects such a person: “*in front of an* ʿiwwéř *you shall not put an obstacle*” (*Leviticus* 19:14). *Deuteronomy* 27:18 curses anyone who leads him astray on the road.
 
-One verse changes as it passes from one language to the other. In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] finds this announcement in the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]]: “*to the* tuflois, *the return of sight*” (*Luke* 4:18). At this point the Hebrew speaks of those who are bound, and of an opening (*Isaiah* 61:1).
+One verse changes as it passes from one language to the other. In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] finds this announcement in the scroll of [[Yeshaʿyahu|YəshaʿYāhū]]: “*to the* tuflois, *the return of sight*” (*Luke* 4:18). At this point the Hebrew speaks of those who are bound, and of an opening (*Isaiah* 61:1).
 
 ### Seeing little by little
 

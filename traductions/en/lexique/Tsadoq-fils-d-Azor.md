@@ -35,7 +35,7 @@ Son: [[Akheim]].
 
 Seven other people bear it.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, leader of the people under Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, leader of the people under NəḥèmYāh]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, son of Baʿănāʾ]]
 - [[Tsadoq-fils-de-ʾImmer|Tsādōq, son of ʾImméř]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, the kohén of Dāwid]]
@@ -55,3 +55,5 @@ Seven other people bear it.
 G4524 · Σαδώκ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 Ḥămāth ist eine Stadt in Syrien, am Fluss Orontes. Es gibt sie noch immer: Es ist Hama, bekannt für seine großen Räder, die das Wasser aus dem Fluss heben.
 
-Für die Leute von [[Yisraʾel|Yisřāʾél]] war das weit weg. „*Der Zugang nach Ḥămāth*“ ist das Ende des Landes, im Norden (*Numeri* 34:8). Auf Hebräisch heißt er [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]]. Von dort kommt man bis nach [[Yerushalayim|Yəřūshālayim]] zum großen Fest von [[Shelomoh|Shəlomoh]] (*1. Könige* 8:65). Später bringt [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] die Grenze wieder bis dorthin (*2. Könige* 14:25).
+Für die Leute von [[Yisraʾel|YisřāʾÉl]] war das weit weg. „*Der Zugang nach Ḥămāth*“ ist das Ende des Landes, im Norden (*Numeri* 34:8). Auf Hebräisch heißt er [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]]. Von dort kommt man bis nach [[Yerushalayim|Yəřūshālayim]] zum großen Fest von [[Shelomoh|Shəlomoh]] (*1. Könige* 8:65). Später bringt [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] die Grenze wieder bis dorthin (*2. Könige* 14:25).
 
 ## Ein dankbarer Nachbar
 
@@ -31,7 +31,7 @@ Leute aus Ḥămāth werden in die Städte von [[Shomron|Shoməřōn]] umgesiede
 
 [[Rivlah|Řivlāh]] liegt „*im Land Ḥămāth*“. Zweimal wird dort über [[Yehudah|Yəhūdāh]] Gericht gehalten. [[Nekho|Pařʿoh Nəkhō]] legt dort den **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] in Ketten (*2. Könige* 23:33). Dann bringt [[Nevuzarʾadan|Nəvūzařʾădān]] die Oberhäupter von [[Yerushalayim|Yəřūshālayim]] dorthin, und man richtet sie hin (*2. Könige* 25:20-21).
 
-Auch [[Yeshaʿyahu|Yəshaʿyāhū]] nennt die Stadt, unter den Orten, aus denen **YHWH** die Seinen zurückbringen wird (*Jesaja* 11:11).
+Auch [[Yeshaʿyahu|YəshaʿYāhū]] nennt die Stadt, unter den Orten, aus denen **YHWH** die Seinen zurückbringen wird (*Jesaja* 11:11).
 
 ## Siehe auch
 
@@ -46,3 +46,5 @@ Die Leute: [[Toʿi|Toʿī]], [[Yoram-fils-de-Toʿi|Yōřām]], und in der Völke
 ## Source
 
 2574 · חֲמָת
+
+Nature : lieu

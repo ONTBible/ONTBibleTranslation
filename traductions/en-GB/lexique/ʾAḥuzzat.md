@@ -28,3 +28,5 @@ Three men come from [[Gerar|Gəřāř]] to [[Yitsḥaq|Yitsḥāq]]: [[ʾAvimele
 ## Source
 
 276 · אֲחֻזַּת
+
+Nature : personne

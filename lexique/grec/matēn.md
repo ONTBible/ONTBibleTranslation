@@ -10,9 +10,9 @@
 
 Porter un fardeau pour rien, faire un rêve qui ne dit rien : le grec ajoute (*matēn* / μάτην), « en vain, sans résultat ». Il le dit aussi de ce qu'on fait sans raison, ou de ce qu'on affirme à faux. *Mataios*, « vain », est de la même famille.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*shāwʾ* / שָׁוְא | *matēn* / μάτην), le vain, le faux : 6 cas comparés sur 18. **YHWH** dit ainsi chez [[Yirmeyahu|Yiřməyāhū]] : « *En vain j'ai frappé vos fils, ils n'ont pas reçu la leçon* » (*Jérémie* 2:30).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*shāwʾ* / שָׁוְא | *matēn* / μάτην), le vain, le faux : 6 cas comparés sur 18. **YHWH** dit ainsi chez [[Yirmeyahu|YiřməYāhū]] : « *En vain j'ai frappé vos fils, ils n'ont pas reçu la leçon* » (*Jérémie* 2:30).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « Matēn *ils me vénèrent, enseignant comme enseignements des commandements d'hommes* » (*Marc* 7:7 ; *Matthieu* 15:9). La citation suit le grec. L'hébreu que nous lisons n'a pas de mot pour « en vain » : il dit que leur **yiřʾāh** envers **YHWH** est « *un commandement d'hommes, appris* » (*Ésaïe* 29:13).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Yeshaʿyahu|YəshaʿYāhū]] : « Matēn *ils me vénèrent, enseignant comme enseignements des commandements d'hommes* » (*Marc* 7:7 ; *Matthieu* 15:9). La citation suit le grec. L'hébreu que nous lisons n'a pas de mot pour « en vain » : il dit que leur **yiřʾāh** envers **YHWH** est « *un commandement d'hommes, appris* » (*Ésaïe* 29:13).
 
 ## D'où nous le savons
 

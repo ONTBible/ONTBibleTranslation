@@ -36,3 +36,5 @@ Die große Nachbarstadt: [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. Die Stadt, die i
 ## Source
 
 4137 · מוֹלָדָה
+
+Nature : lieu

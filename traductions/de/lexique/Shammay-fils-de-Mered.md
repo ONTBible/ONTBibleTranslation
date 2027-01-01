@@ -13,13 +13,13 @@
 
 ## Enkel eines Königs von Mitsřayim?
 
-Shammay wird zwischen [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] und [[Yishbaḥ]] genannt (*1. Chronik* 4:17). Der folgende Vers spricht von den „*Söhnen von [[Bityah|Bithyāh]], Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]]*“. Wenn wirklich diese drei gemeint sind, dann hatte Shammay den König von [[Mitsrayim|Mitsřayim]] als Großvater und als Vater einen Mann, der zum Stamm [[Yehudah|Yəhūdāh]] gezählt wird. Der Text sagt nichts über sein Leben. Zwei andere Männer desselben Stammes tragen diesen Namen.
+Shammay wird zwischen [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] und [[Yishbaḥ]] genannt (*1. Chronik* 4:17). Der folgende Vers spricht von den „*Söhnen von [[Bityah|BithYāh]], Tochter von [[Parʿoh-pere-de-Bityah|Pařʿoh]]*“. Wenn wirklich diese drei gemeint sind, dann hatte Shammay den König von [[Mitsrayim|Mitsřayim]] als Großvater und als Vater einen Mann, der zum Stamm [[Yehudah|Yəhūdāh]] gezählt wird. Der Text sagt nichts über sein Leben. Zwei andere Männer desselben Stammes tragen diesen Namen.
 
 ## Siehe auch
 
-Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Bityah|Bithyāh]], die Mutter.
+Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Bityah|BithYāh]], die Mutter.
 
-Die Geschwister: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|Yəqūthīʾél]].
+Die Geschwister: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · שַׁמַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8060 gehört ihnen allen.
+
+Nature : personne

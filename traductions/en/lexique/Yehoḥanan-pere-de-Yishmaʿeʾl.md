@@ -1,4 +1,4 @@
-# Yəhōḥānān, father of Yishmāʿéʾl
+# Yəhōḥānān, father of YishmāʿÉʾl
 
 ## Pronunciation
 
@@ -15,26 +15,26 @@
 
 ## A name in the list of officers
 
-Yəhōḥānān is the father of [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], one of the five commanders of a hundred men who help the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to give the kingdom back to the young [[Yoʾash|Yōʾāsh]] (*2 Chronicles* 23:1).
+Yəhōḥānān is the father of [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]], one of the five commanders of a hundred men who help the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to give the kingdom back to the young [[Yoʾash|Yōʾāsh]] (*2 Chronicles* 23:1).
 
 A [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] already commanded a large troop under the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], about one generation earlier (*2 Chronicles* 17:15). An officer's son who became an officer: that would be possible. The text does not say whether he is the same man.
 
 ## See also
 
-Son: [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]].
+Son: [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl]].
 
 ## The same name
 
 Eight other people bear it.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of MəshèlèmYāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, present at the celebration of the wall]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Eight other people bear it.
 — · יְהוֹחָנָן
 
 Several people bear this name; the number 3076 belongs to all of them.
+
+Nature : personne

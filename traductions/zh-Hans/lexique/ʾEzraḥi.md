@@ -35,3 +35,5 @@
 ## Source
 
 250 · אֶזְרָחִי
+
+Nature : peuple

@@ -18,13 +18,13 @@
 
 ## Des siècles après, sur la muraille
 
-[[Yerushalayim|Yəřūshālayim]] a été détruite, puis rebâtie. Le jour où l'on fête la muraille neuve, deux grands chœurs marchent dessus. Dans le premier avance [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]. Le texte remonte la liste de ses pères : [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]], [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]], [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], puis « *fils de Zakkūř, fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » (*Néhémie* 12:35). La famille de Zakkūř fait donc encore de la musique pour **YHWH**.
+[[Yerushalayim|Yəřūshālayim]] a été détruite, puis rebâtie. Le jour où l'on fête la muraille neuve, deux grands chœurs marchent dessus. Dans le premier avance [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]. Le texte remonte la liste de ses pères : [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]], [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]], [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]], puis « *fils de Zakkūř, fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » (*Néhémie* 12:35). La famille de Zakkūř fait donc encore de la musique pour **YHWH**.
 
 ## Voir aussi
 
 Sa maison : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] son père.
 
-Ses frères : [[Yosef-fils-d-ʾAsaf|Yōséf]], [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]] et [[ʾAsarʾelah|ʾĂsařʾélāh]].
+Ses frères : [[Yosef-fils-d-ʾAsaf|Yōséf]], [[Netanyah-fils-d-ʾAsaf|NəthanYāh]] et [[ʾAsarʾelah|ʾĂsařʾélāh]].
 
 ## Le même nom
 
@@ -33,9 +33,9 @@ Sept autres personnes le portent.
 - [[Zakkur-de-la-famille-de-Bigway|Zakkūř de la famille de Bigway]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī qui scelle l'engagement]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, fils d'ʾImřī]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, fils de Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, fils de Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, fils de Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, fils de MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, fils de YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, fils de ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, père de Shammūaʿ]]
 
 ## D'où nous le savons
@@ -50,3 +50,5 @@ Sept autres personnes le portent.
 — · זַכּוּר
 
 Plusieurs personnes portent ce nom ; le numéro 2139 est le leur à toutes.
+
+Nature : personne

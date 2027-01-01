@@ -1,4 +1,4 @@
-# Maʿăséyāh, father of Tsəfanyāh
+# MaʿăséYāh, father of TsəfanYāh
 
 ## Pronunciation
 
@@ -10,41 +10,41 @@
 
 ## The **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of Yāh”. *Yāh* is a short form of **YHWH**.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) means “work of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The father of a messenger
 
-We know Maʿăséyāh only through his son [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], a **kohén**. The son lives in [[Yerushalayim|Yəřūshālayim]] in the last years of the city. He is the link between the palace and the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
+We know MaʿăséYāh only through his son [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], a **kohén**. The son lives in [[Yerushalayim|Yəřūshālayim]] in the last years of the city. He is the link between the palace and the **nāvīʾ** [[Yirmeyahu|YiřməYāhū]].
 
-Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends him with another man. The first time, they are to ask whether **YHWH** will make the army of [[Bavel|Bāvèl]] leave (*Jeremiah* 21:1-2). The second, they are to ask him to pray for the city (*Jeremiah* 37:3).
+Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] sends him with another man. The first time, they are to ask whether **YHWH** will make the army of [[Bavel|Bāvèl]] leave (*Jeremiah* 21:1-2). The second, they are to ask him to pray for the city (*Jeremiah* 37:3).
 
 ## A letter from Bāvèl
 
-Between the two, a letter arrives from [[Bavel|Bāvèl]]. It is addressed to “[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]*, son of Maʿăséyāh, the **kohén***” (*Jeremiah* 29:25). He is blamed for letting [[Yirmeyahu|Yiřməyāhū]] speak. [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] does not punish the **nāvīʾ**: he reads him the letter.
+Between the two, a letter arrives from [[Bavel|Bāvèl]]. It is addressed to “[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]*, son of MaʿăséYāh, the **kohén***” (*Jeremiah* 29:25). He is blamed for letting [[Yirmeyahu|YiřməYāhū]] speak. [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]] does not punish the **nāvīʾ**: he reads him the letter.
 
-Was the father a **kohén** too? His son was, and this charge passes from father to son. But no verse speaks of Maʿăséyāh for himself.
+Was the father a **kohén** too? His son was, and this charge passes from father to son. But no verse speaks of MaʿăséYāh for himself.
 
 ## See also
 
-Son: [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+Son: [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]].
 
 ## The same name
 
 Thirteen other people bear it.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh of the family of Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, leader of the people under Nəḥèmyāh]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh, standing to the right of ʿÈzřāʾ]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, son of ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh, son of Bāřūkh]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, son of ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, trumpet player at the celebration]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh, kohén of the family of Pashḥūř]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén of the family of Yéshūaʿ]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh, kohén of the family of Ḥāřim]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh, present at the celebration of the wall]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh, father of the Tsidqiyyāhū exiled to Bāvèl]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, who explains the tōřāh]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh of the family of Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, leader of the people under NəḥèmYāh]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh, standing to the right of ʿÈzřāʾ]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, son of ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh, son of Bāřūkh]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, son of ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, trumpet player at the celebration]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh, kohén of the family of Pashḥūř]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén of the family of Yéshūaʿ]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh, kohén of the family of Ḥāřim]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh, present at the celebration of the wall]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh, father of the TsidqiYYāhū exiled to Bāvèl]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, who explains the tōřāh]]
 
 ## How we know this
 
@@ -57,3 +57,5 @@ Thirteen other people bear it.
 — · מַעֲשֵׂיָה
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

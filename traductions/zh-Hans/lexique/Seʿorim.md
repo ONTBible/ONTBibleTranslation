@@ -26,3 +26,5 @@ Səʿořīm（瑟俄哩¯姆）是一个 **kohănīm**（科哈˘尼¯姆）家�
 ## Source
 
 8188 · שְׂעֹרִים
+
+Nature : personne

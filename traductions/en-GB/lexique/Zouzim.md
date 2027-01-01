@@ -11,7 +11,7 @@
 
 (*ha-zūzīm* / הַזּוּזִים). Kings from the east come down towards the south, east of the [[Yarden|Yařdén]], and strike everything they find on their road. The text counts the blows: the **řəfāʾīm** at [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==the Zūzīm at [[Ham|Hām]]==, the [[ʾEmim|ʾÉmīm]] at [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], then the [[Ḥorim|Ḥořīm]] in the mountains (Genesis 14:5-6).
 
-These four names have something in common. They are, in the memory of [[Yisraʾel|Yisřāʾél]], ==the people from before==: those who held these lands when [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] and [[ʾEdom|ʾĔdōm]] were not there yet. The war of the kings crosses a world older than that of the readers.
+These four names have something in common. They are, in the memory of [[Yisraʾel|YisřāʾÉl]], ==the people from before==: those who held these lands when [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] and [[ʾEdom|ʾĔdōm]] were not there yet. The war of the kings crosses a world older than that of the readers.
 
 ## A single verse, and perhaps another name
 
@@ -43,3 +43,5 @@ Zūzīm
 2104 · זוּזִים
 
 In the Hebrew text, this name always has the article, “the”: הַזּוּזִים, in *Genesis* 14:5 for example. The form without the article, given here, is the one in the dictionary. No verse writes it that way.
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Zəkhařyāhū, Vater von Yiddō
+# ZəkhařYāhū, Vater von Yiddō
 
 ## Aussprache
 
@@ -12,11 +12,11 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“, von *zākhař*, sich erinnern. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“, von *zākhař*, sich erinnern. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Ein Mann aus Gilʿād
 
-Dieser Zəkhařyāhū ist aus dem Stamm [[Menashsheh|Mənashshèh]], aus der Hälfte, die in [[Gilʿad|Gilʿād]] lebt, östlich des [[Yarden|Yařdén]]. Sein Sohn [[Yiddo-fils-de-Zekharyahu|Yiddō]] ist ihr Oberhaupt (*1. Chronik* 27:21). Fast dreißig Männer tragen diesen Namen in der Bibel. Viele sind Leute aus [[Lewi|Léwī]] oder **kohănīm**, die im Heiligtum dienen. Dieser hier ist weder das eine noch das andere.
+Dieser ZəkhařYāhū ist aus dem Stamm [[Menashsheh|Mənashshèh]], aus der Hälfte, die in [[Gilʿad|Gilʿād]] lebt, östlich des [[Yarden|Yařdén]]. Sein Sohn [[Yiddo-fils-de-Zekharyahu|Yiddō]] ist ihr Oberhaupt (*1. Chronik* 27:21). Fast dreißig Männer tragen diesen Namen in der Bibel. Viele sind Leute aus [[Lewi|Léwī]] oder **kohănīm**, die im Heiligtum dienen. Dieser hier ist weder das eine noch das andere.
 
 ## Siehe auch
 
@@ -26,16 +26,16 @@ Der Sohn: [[Yiddo-fils-de-Zekharyahu|Yiddō]].
 
 Zehn weitere Personen tragen ihn.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū aus dem Stamm Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, zur Zeit von ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, Vorsteher des Tempels unter Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, Nachkomme von ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, Sohn von Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, Sohn von Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, Sohn von Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, Sohn von Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, Sohn von Yəvèřèkhyāhū]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, Sohn von Ḥosāh]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū aus dem Stamm Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, zur Zeit von ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, Vorsteher des Tempels unter YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, Nachkomme von ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, Sohn von BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, Sohn von MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, Sohn von YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, Sohn von Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, Sohn von YəvèřèkhYāhū]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, Sohn von Ḥosāh]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Zehn weitere Personen tragen ihn.
 — · זְכַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Pařʿosh（パㇽʿオㇱ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の先祖
+# Pařʿosh（パㇽʿオㇱ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の先祖
 
 ## 発音
 
@@ -14,7 +14,7 @@
 
 ## 二度に分かれて帰る一族
 
-百五十人の一団が、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を発ちます。率いるのは[[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]（ゼ˘ッハㇽヤー）、「*Pařʿosh（パㇽʿオㇱ）の子孫*」の一人です（*エズラ記* 8:3）。つまりPařʿosh（パㇽʿオㇱ）は、一族がその名を守っている先祖なのです。
+百五十人の一団が、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を発ちます。率いるのは[[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh]]（ゼ˘ッハㇽヤー）、「*Pařʿosh（パㇽʿオㇱ）の子孫*」の一人です（*エズラ記* 8:3）。つまりPařʿosh（パㇽʿオㇱ）は、一族がその名を守っている先祖なのです。
 
 [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）という一族は、すでに最初のとき、[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）とともに帰っていました。2172人で、民の一覧の先頭です（*エズラ記* 2:3）。まずまちがいなく、同じ一族です。一部は出発し、一部は[[Bavel|Bāvèl]]（バーヴェㇽ゚）に残っていたのです。
 
@@ -23,8 +23,8 @@
 ほかに3人がこの名を持っています。
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（パㇽʿオㇱ）、最初に帰還した一族の先祖]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（パㇽʿオㇱ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh（パㇽʿオㇱ）、Pədāyāh（ペ˘ダーヤー）の父]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（パㇽʿオㇱ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh（パㇽʿオㇱ）、PədāYāh（ペ˘ダーヤー）の父]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@
 — · פַּרְעֹשׁ
 
 この名を持つ人は何人もいます。6551番は、その全員に共通の番号です。
+
+Nature : personne · peuple

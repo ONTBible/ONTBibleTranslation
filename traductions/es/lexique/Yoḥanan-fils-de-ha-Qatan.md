@@ -30,11 +30,11 @@ Otras doce personas lo llevan.
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de YoʾshiYYāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de ZəkhařYāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, octavo de los jefes de Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]]
 
@@ -50,3 +50,5 @@ Otras doce personas lo llevan.
 — · יוֹחָנָן
 
 Varias personas llevan este nombre; el número 3110 es el de todas ellas.
+
+Nature : personne

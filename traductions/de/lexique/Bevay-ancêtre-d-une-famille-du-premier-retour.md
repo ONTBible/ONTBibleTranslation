@@ -16,14 +16,14 @@ Die Söhne von Bévay kehren mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāv�
 
 ## Achtundzwanzig Männer mit ʿÈzřāʾ
 
-Beim zweiten Aufbruch schickt die Familie nur achtundzwanzig Männer. Es ist die kleinste der Gruppen, deren Zahl angegeben ist. Ihr Oberhaupt ist [[Zekharyah-fils-de-Bevay|Zəkhařyāh]], und auch dessen Vater heißt [[Bevay-pere-de-Zekharyah|Bévay]], wie der Vorfahr (*Esra* 8:11). Man gab diesen Namen in der Familie also noch immer. Später werden vier Männer von Bévay genannt, weil sie fremde Frauen geheiratet haben. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] ist der erste (*Esra* 10:28).
+Beim zweiten Aufbruch schickt die Familie nur achtundzwanzig Männer. Es ist die kleinste der Gruppen, deren Zahl angegeben ist. Ihr Oberhaupt ist [[Zekharyah-fils-de-Bevay|ZəkhařYāh]], und auch dessen Vater heißt [[Bevay-pere-de-Zekharyah|Bévay]], wie der Vorfahr (*Esra* 8:11). Man gab diesen Namen in der Familie also noch immer. Später werden vier Männer von Bévay genannt, weil sie fremde Frauen geheiratet haben. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] ist der erste (*Esra* 10:28).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Bevay-pere-de-Zekharyah|Bévay, Vater von Zəkhařyāh]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, Vater von ZəkhařYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · בֵּבַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 893 gehört ihnen allen.
+
+Nature : personne

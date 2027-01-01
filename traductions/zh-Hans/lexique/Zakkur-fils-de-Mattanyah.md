@@ -1,4 +1,4 @@
-# Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子
+# Zakkūř（扎克库¯尔），MattanYāh（玛特塔恩雅¯°）的儿子
 
 ## 读音
 
@@ -16,11 +16,11 @@
 
 在这个故事里，Zakkūř（扎克库¯尔）什么也没做。写出他，是为了说明 [[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）是谁的儿子。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）刚选了三个人看守上帝殿里的库房。[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）要帮他们的忙。只有他，连父亲和祖父一起写了出来：“[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）*，Zakkūř（扎克库¯尔）的儿子，[[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]（玛特塔恩雅¯°）的孙子*”（*尼希米记* 13:13）。这一节说明了为什么选这些人：大家认为他们靠得住。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）刚选了三个人看守上帝殿里的库房。[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）要帮他们的忙。只有他，连父亲和祖父一起写了出来：“[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）*，Zakkūř（扎克库¯尔）的儿子，[[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]（玛特塔恩雅¯°）的孙子*”（*尼希米记* 13:13）。这一节说明了为什么选这些人：大家认为他们靠得住。
 
 ## 另见
 
-家人：父亲 [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]（玛特塔恩雅¯°）。
+家人：父亲 [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]（玛特塔恩雅¯°）。
 
 儿子：[[Ḥanan-fils-de-Zakkur|Ḥānān]]（海¯纳¯恩）。
 
@@ -32,8 +32,8 @@
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř（扎克库¯尔），ʾĀsāf（阿¯萨¯夫）的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），YaʿăziYYāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），ḤammūʾÉl（海姆穆¯埃勒）的儿子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
@@ -48,3 +48,5 @@
 — · זַכּוּר
 
 叫这个名字的不止一个人；编号 2139 是他们共用的。
+
+Nature : personne

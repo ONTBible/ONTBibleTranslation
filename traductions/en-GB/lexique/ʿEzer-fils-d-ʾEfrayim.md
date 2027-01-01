@@ -43,3 +43,5 @@ Three other people bear it.
 — · עֵזֶר
 
 Several people bear this name; the number 5829 belongs to all of them.
+
+Nature : personne

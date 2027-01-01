@@ -24,7 +24,7 @@ Su hijo: [[ʾAḥinadav|ʾĂḥīnādāv]].
 
 Otras dos personas lo llevan.
 
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, abuelo del nāvīʾ Zəkhařyāh]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, abuelo del nāvīʾ ZəkhařYāh]]
 - [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ, que volvió con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · עִדֹּא
 
 Varias personas llevan este nombre; el número 5714 es el de todas ellas.
+
+Nature : personne

@@ -34,3 +34,5 @@ Son: [[Telaḥ|Tèlaḥ]].
 ## Source
 
 7566 · רֶשֶׁף
+
+Nature : personne

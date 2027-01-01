@@ -21,7 +21,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, traduce ocho de la
 
 ### Nombrado cuatro veces
 
-La palabra aparece trece veces, todas en el Apocalipsis. Después del combate contra [[Mikhaʾel|Mīkhāʾél]] y sus **malʾākhīm**, el texto dice quién es: «*Y fue arrojado el gran* drakōn, *la serpiente antigua, el que llaman* diabolos *y* **ha-sātān**, *el que extravía a toda la tierra habitada*» (*Apocalipsis* 12:9).
+La palabra aparece trece veces, todas en el Apocalipsis. Después del combate contra [[Mikhaʾel|MīkhāʾÉl]] y sus **malʾākhīm**, el texto dice quién es: «*Y fue arrojado el gran* drakōn, *la serpiente antigua, el que llaman* diabolos *y* **ha-sātān**, *el que extravía a toda la tierra habitada*» (*Apocalipsis* 12:9).
 
 ## Cómo lo sabemos
 

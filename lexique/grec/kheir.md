@@ -27,7 +27,7 @@ Agir « par la main » de quelqu'un, c'est passer par lui. **YHWH** avait parl
 
 Elle peut accompagner. On se demande ce que sera l'enfant [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « *car la* kheir *du Seigneur était avec lui* » (*Luc* 1:66). Elle peut frapper : « *la* kheir *du Seigneur est sur toi, et tu seras aveugle* » (*Actes* 13:11), dit [[Shaʾul-de-Tarsos|Shāʾūl]] à un homme qui lui résiste.
 
-Elle peut se tendre. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] où l'hébreu a bien *yād* (*Ésaïe* 65:2) : « *Tout le jour j'ai tendu mes* kheiras *vers un peuple qui refuse et qui contredit* » (*Romains* 10:21).
+Elle peut se tendre. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend une parole de [[Yeshaʿyahu|YəshaʿYāhū]] où l'hébreu a bien *yād* (*Ésaïe* 65:2) : « *Tout le jour j'ai tendu mes* kheiras *vers un peuple qui refuse et qui contredit* » (*Romains* 10:21).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle enfin de la sienne et de celle du Père, à propos de ses brebis : « *personne ne les arrachera de ma* kheiros » (*Jean* 10:28).
 

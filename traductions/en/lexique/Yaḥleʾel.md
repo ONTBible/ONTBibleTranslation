@@ -1,4 +1,4 @@
-# Yaḥləʾél
+# YaḥləʾÉl
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Yaḥləʾél* / יַחְלְאֵל). The name means “Wait for **ʾÉl**!”, like advice given to the child: count on God, be patient.
+(*YaḥləʾÉl* / יַחְלְאֵל). The name means “Wait for **ʾÉl**!”, like advice given to the child: count on God, be patient.
 
 ## The last son of Zəvūlun
 
-[[Zevulun|Zəvūlun]] has only three sons in the list of those who go down to [[Mitsrayim|Mitsřayim]]. Yaḥləʾél is the third (*Genesis* 46:14).
+[[Zevulun|Zəvūlun]] has only three sons in the list of those who go down to [[Mitsrayim|Mitsřayim]]. YaḥləʾÉl is the third (*Genesis* 46:14).
 
-The Bible names him a second time, to introduce his family: “*of Yaḥləʾél, the clan of the Yaḥləʾélī*” (*Numbers* 26:26). With the clans of his two brothers, that makes sixty thousand five hundred men of fighting age (*Numbers* 26:27). We know nothing else about him.
+The Bible names him a second time, to introduce his family: “*of YaḥləʾÉl, the clan of the YaḥləʾÉlī*” (*Numbers* 26:26). With the clans of his two brothers, that makes sixty thousand five hundred men of fighting age (*Numbers* 26:27). We know nothing else about him.
 
 ## See also
 
@@ -32,3 +32,5 @@ Brothers: [[Sered|Sèřèd]] and [[ʾElon-fils-de-Zevulun|ʾÉlōn]].
 ## Source
 
 3177 · יַחְלְאֵל
+
+Nature : personne

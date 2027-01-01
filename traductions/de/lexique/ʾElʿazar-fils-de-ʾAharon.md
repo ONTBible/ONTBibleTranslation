@@ -16,13 +16,13 @@ Ein durchsichtiger Name: **ʾÉl**, und *ʿāzař* (*ʿāzař* / עָזַר) —
 
 Er ist der dritte Sohn von [[ʾAhăřon]] und [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Exodus* 6:23). Er war nicht der Erbe.
 
-Die beiden ältesten Söhne, [[Nādāv]] und [[ʾĂvīhūʾ]], sterben vor **YHWH**. Am selben Tag sagt [[Mosheh|Moshèh]] zu [[ʾAharon|ʾAhăřon]] und den beiden Söhnen, die bleiben: ==Löst euer Haar nicht, zerreißt eure Kleider nicht==. Ganz [[Yisraʾel|Yisřāʾél]] wird über den Brand weinen; sie aber werden den Eingang des Zeltes nicht verlassen, „*denn das Salböl von* **YHWH** *ist auf euch*“ (*Levitikus* 10:6-7). Was sie davon abhält, um ihre Brüder zu weinen, ist das Amt, das sie schon tragen.
+Die beiden ältesten Söhne, [[Nādāv]] und [[ʾĂvīhūʾ]], sterben vor **YHWH**. Am selben Tag sagt [[Mosheh|Moshèh]] zu [[ʾAharon|ʾAhăřon]] und den beiden Söhnen, die bleiben: ==Löst euer Haar nicht, zerreißt eure Kleider nicht==. Ganz [[Yisraʾel|YisřāʾÉl]] wird über den Brand weinen; sie aber werden den Eingang des Zeltes nicht verlassen, „*denn das Salböl von* **YHWH** *ist auf euch*“ (*Levitikus* 10:6-7). Was sie davon abhält, um ihre Brüder zu weinen, ist das Amt, das sie schon tragen.
 
 Der Text fügt später hinzu: „*Sie hatten keine Söhne*“ (*Numeri* 3:4). Das Amt geht also auf ihn und auf [[ʾItamar|ʾĪthāmāř]] über, ==und sie üben es unter den Augen ihres Vaters aus== — *ʿal-pəné [[ʾAharon|ʾAhăřon]] ʾăvīhèm*. Er bekommt auch eine Wache: Er ist ==das Oberhaupt der Oberhäupter von [[Léwī]]==, und er wacht über die, die den **qodèsh** hüten (*Numeri* 3:32).
 
 ## Die Räucherpfannen
 
-Nach dem Aufstand von [[Qořaḥ]] sind zweihundertfünfzig Männer mit ihren Räucherpfannen vom Feuer verzehrt worden. ʾÈlʿāzāř sammelt diese bronzenen Räucherpfannen mitten aus dem Brand, und man hämmert sie zu Platten, um den Altar zu überziehen. ==Eine Erinnerung für die Söhne von [[Yisraʾel|Yisřāʾél]]== (*zikkāřōn* / זִכָּרוֹן): dass kein Fremder, der nicht vom Samen von [[ʾAharon|ʾAhăřon]] ist, sich nähert, um den Weihrauch aufsteigen zu lassen, „*und dass es ihm nicht ergeht wie [[Qoraḥ|Qořaḥ]] und seiner ʿédāh*“ (*Numeri* 17:2-5 (16:37-40)).
+Nach dem Aufstand von [[Qořaḥ]] sind zweihundertfünfzig Männer mit ihren Räucherpfannen vom Feuer verzehrt worden. ʾÈlʿāzāř sammelt diese bronzenen Räucherpfannen mitten aus dem Brand, und man hämmert sie zu Platten, um den Altar zu überziehen. ==Eine Erinnerung für die Söhne von [[Yisraʾel|YisřāʾÉl]]== (*zikkāřōn* / זִכָּרוֹן): dass kein Fremder, der nicht vom Samen von [[ʾAharon|ʾAhăřon]] ist, sich nähert, um den Weihrauch aufsteigen zu lassen, „*und dass es ihm nicht ergeht wie [[Qoraḥ|Qořaḥ]] und seiner ʿédāh*“ (*Numeri* 17:2-5 (16:37-40)).
 
 ## Der Berg
 
@@ -38,9 +38,9 @@ Mit [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] verteilt er das Land (*Josua* 14:1).
 
 ## Siehe auch
 
-Derselbe **shém**, von anderen getragen: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř von Béth-ʿAnyāh]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus dem Grab ruft; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], der an der Tür des Reichen liegt (*Lukas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, der Exorzist]], den *Yōséf bén Mattithyāhū* (Josephus) beschreibt.
+Derselbe **shém**, von anderen getragen: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř von Béth-ʿAnyāh]], den [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus dem Grab ruft; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, der Arme]], der an der Tür des Reichen liegt (*Lukas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, der Exorzist]], den *Yōséf bén MattithYāhū* (Josephus) beschreibt.
 
-Die Bücher *Shəmūʾél* geben ihn auch dem Sohn von [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], der abgesondert wird, um in [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] die Lade von **YHWH** zu hüten (*1. Samuel* 7:1), und einem der drei **gibbořīm** von [[Dāwid]], dessen müde Hand ==am Schwert klebt== — das ist das Verb **dāvaq** (*2. Samuel* 23:10).
+Die Bücher *ShəmūʾÉl* geben ihn auch dem Sohn von [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], der abgesondert wird, um in [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] die Lade von **YHWH** zu hüten (*1. Samuel* 7:1), und einem der drei **gibbořīm** von [[Dāwid]], dessen müde Hand ==am Schwert klebt== — das ist das Verb **dāvaq** (*2. Samuel* 23:10).
 
 Das Haus: [[ʾAhăřon]], der Vater, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], die Mutter, [[Nādāv]] und [[ʾĂvīhūʾ]], die Brüder, [[Pinḥas|Pīnəḥās]], der Sohn.
 
@@ -75,3 +75,5 @@ Neun weitere Personen tragen ihn.
 Mehrere Personen tragen diesen Namen; die Nummer 499 gehört ihnen allen.
 
 Diese Nummer gilt für alle Träger des Namens.
+
+Nature : personne

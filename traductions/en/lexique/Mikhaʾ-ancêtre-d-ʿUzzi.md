@@ -9,15 +9,15 @@
 
 ## The **Shém**
 
-(*Mīkhāʾ* / מִיכָא) is a short form of *Mīkhāyāh*, which is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
+(*Mīkhāʾ* / מִיכָא) is a short form of *MīkhāYāh*, which is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
 
 ## A name written in two ways
 
-The first text calls him Mīkhāʾ, in the family of [[ʿUzzi-fils-de-Bani|ʿUzzī]], the man in charge of the [[Lewi|Ləwiyyim]] (*Nehemiah* 11:22). The second calls him Mīkhāyāh, in the family of [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], the trumpet player. This second text adds the name of his father, [[Zakkur-fils-d-ʾAsaf|Zakkūř]], son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*Nehemiah* 12:35). But [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sang in the time of [[Dawid|Dāwid]], many centuries before. So the list probably skips some generations.
+The first text calls him Mīkhāʾ, in the family of [[ʿUzzi-fils-de-Bani|ʿUzzī]], the man in charge of the [[Lewi|Ləwiyyim]] (*Nehemiah* 11:22). The second calls him MīkhāYāh, in the family of [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], the trumpet player. This second text adds the name of his father, [[Zakkur-fils-d-ʾAsaf|Zakkūř]], son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*Nehemiah* 12:35). But [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sang in the time of [[Dawid|Dāwid]], many centuries before. So the list probably skips some generations.
 
 ## See also
 
-Son: [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]].
+Son: [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]].
 
 ## The same name
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · מִיכָא
 
 Several people bear this name; the number 4316 belongs to all of them.
+
+Nature : personne

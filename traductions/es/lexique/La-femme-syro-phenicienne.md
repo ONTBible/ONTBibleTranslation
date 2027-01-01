@@ -8,13 +8,13 @@
 
 ## Él no responde
 
-En *Mateo*, ella grita detrás de ellos: «*¡Ten piedad de mí, Señor, hijo de [[Dawid|Dāwid]]!*» (*Mateo* 15:22). Él no le responde una palabra. Los discípulos quieren que la despida, porque grita. Él dice entonces que solo ha sido enviado a las ovejas perdidas de la casa de [[Yisraʾel|Yisřāʾél]].
+En *Mateo*, ella grita detrás de ellos: «*¡Ten piedad de mí, Señor, hijo de [[Dawid|Dāwid]]!*» (*Mateo* 15:22). Él no le responde una palabra. Los discípulos quieren que la despida, porque grita. Él dice entonces que solo ha sido enviado a las ovejas perdidas de la casa de [[Yisraʾel|YisřāʾÉl]].
 
 Ella se acerca y dice: «*Señor, ayúdame*» (*Mateo* 15:25).
 
 ## El pan y los perritos
 
-La respuesta es dura: «*Deja primero que los hijos se sacien. No está bien tomar el pan de los hijos y echárselo a los perritos*» (*Marcos* 7:27). Los hijos son los de [[Yisraʾel|Yisřāʾél]]. Los perritos son los demás, y por tanto su hija.
+La respuesta es dura: «*Deja primero que los hijos se sacien. No está bien tomar el pan de los hijos y echárselo a los perritos*» (*Marcos* 7:27). Los hijos son los de [[Yisraʾel|YisřāʾÉl]]. Los perritos son los demás, y por tanto su hija.
 
 Ella no protesta contra la imagen. Se sirve de ella: «*Señor, hasta los perritos, debajo de la mesa, comen las migajas de los hijos*» (*Marcos* 7:28). No pide el lugar de los hijos. Pide las migajas, y las pide enseguida.
 
@@ -31,3 +31,5 @@ Ella vuelve a su casa, con esa palabra. Encuentra a la niña tendida en la cama,
 ## Source
 
 G4949 · Συροφοινίκισσα
+
+Nature : personne

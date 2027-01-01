@@ -22,7 +22,7 @@ Una mujer que da a luz sufre. Cuando el niño ha nacido, «*ya no* mnēmoneuei *
 
 ### Recordar o mencionar
 
-El verbo significa también «hacer mención». [[Yosef-fils-de-Yaʿaqov|Yōséf]], al morir, «*acerca de la salida de los hijos de* [[Yisraʾel|Yisřāʾél]] emnēmoneusen» (*Hebreos* 11:22). Habló de ella, porque todavía no había ocurrido.
+El verbo significa también «hacer mención». [[Yosef-fils-de-Yaʿaqov|Yōséf]], al morir, «*acerca de la salida de los hijos de* [[Yisraʾel|YisřāʾÉl]] emnēmoneusen» (*Hebreos* 11:22). Habló de ella, porque todavía no había ocurrido.
 
 ## Cómo lo sabemos
 

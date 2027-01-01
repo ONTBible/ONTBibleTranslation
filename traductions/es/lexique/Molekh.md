@@ -22,9 +22,9 @@ La Septuaginta lee ahí un título: en *Levítico* 18:21 traduce *arkhōn* (ἄ�
 
 Ningún versículo describe al Molèkh. No se le da ni relato, ni estatua, ni palabra. El texto describe ==un gesto==: *lə-haʿăvīř* (לְהַעֲבִיר), ==hacer pasar== a un hijo o a una hija ==por el fuego==, para el Molèkh.
 
-El gesto tiene un lugar: el [[Tofet|Tofèth]], en el valle de [[Hinnom|Bèn-Hinnom]], al pie de [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] lo vuelve impuro ==para que nadie haga pasar allí a su hijo== (*2 Reyes* 23:10).
+El gesto tiene un lugar: el [[Tofet|Tofèth]], en el valle de [[Hinnom|Bèn-Hinnom]], al pie de [[Yerushalayim|Yəřūshālayim]]. [[YoʾshiYYāhū]] lo vuelve impuro ==para que nadie haga pasar allí a su hijo== (*2 Reyes* 23:10).
 
-La *Tōřāh* lo prohíbe vinculándolo con el **Shém**: dar de la propia semilla para hacerla pasar al Molèkh es ==profanar el **Shém**== de su **ʾĔlohīm** (*Levítico* 18:21). Y [[Yirmeyahu|Yiřməyāhū]] hace decir a **YHWH** una frase muy dura: ese gesto, ==«no lo ordené, y no subió a mi **lév**»== (*Jeremías* 32:35).
+La *Tōřāh* lo prohíbe vinculándolo con el **Shém**: dar de la propia semilla para hacerla pasar al Molèkh es ==profanar el **Shém**== de su **ʾĔlohīm** (*Levítico* 18:21). Y [[Yirmeyahu|YiřməYāhū]] hace decir a **YHWH** una frase muy dura: ese gesto, ==«no lo ordené, y no subió a mi **lév**»== (*Jeremías* 32:35).
 
 En *1 Reyes* 11:7, el Molèkh es ==el horror de los hijos de [[ʿAmmōn]]== — allí donde los versículos vecinos nombran a [[Milkom]]. Un dios con dos nombres, o dos dioses: el texto no lo dice.
 
@@ -60,3 +60,5 @@ Los dioses vecinos: [[Kemosh|Kəmōsh]], [[Baʿal]].
 
 4432 · מֹלֶךְ
 G3434 · Μολόχ
+
+Nature : dieu

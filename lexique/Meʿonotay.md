@@ -14,11 +14,11 @@
 
 ## Un nom sans père
 
-Le verset 13 dit : « *les fils de [[ʿOtniʾel|ʿOthnīʾél]] : [[Ḥatat|Ḥăthath]]* ». Le verset 14 enchaîne : « *et Məʿōnothay engendra [[ʿOfrah|ʿOfřāh]]* » (*1 Chroniques* 4:14). D'où sort Məʿōnothay ? Il est peut-être un second fils de [[ʿOtniʾel|ʿOthnīʾél]], oublié au verset précédent. L'hébreu écrit d'ailleurs « les fils », au pluriel, et n'en nomme qu'un. Il peut aussi être fils de [[Ḥatat|Ḥăthath]]. Le texte ne le dit pas.
+Le verset 13 dit : « *les fils de [[ʿOtniʾel|ʿOthnīʾÉl]] : [[Ḥatat|Ḥăthath]]* ». Le verset 14 enchaîne : « *et Məʿōnothay engendra [[ʿOfrah|ʿOfřāh]]* » (*1 Chroniques* 4:14). D'où sort Məʿōnothay ? Il est peut-être un second fils de [[ʿOtniʾel|ʿOthnīʾÉl]], oublié au verset précédent. L'hébreu écrit d'ailleurs « les fils », au pluriel, et n'en nomme qu'un. Il peut aussi être fils de [[Ḥatat|Ḥăthath]]. Le texte ne le dit pas.
 
 ## Voir aussi
 
-Sa maison : [[ʿOtniʾel|ʿOthnīʾél]] son père.
+Sa maison : [[ʿOtniʾel|ʿOthnīʾÉl]] son père.
 
 Son frère : [[Ḥatat|Ḥăthath]].
 
@@ -33,3 +33,5 @@ Son fils : [[ʿOfrah|ʿOfřāh]].
 ## Source
 
 4587 · מְעוֹנֹתַי
+
+Nature : personne

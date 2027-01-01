@@ -28,3 +28,5 @@
 ## Source
 
 7889 · שִׁימוֹן
+
+Nature : personne

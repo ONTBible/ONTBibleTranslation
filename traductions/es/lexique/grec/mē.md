@@ -10,7 +10,7 @@
 
 Unos vendedores de palomas están en el Templo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice: «mē *hagan de la casa de mi Padre una casa de comercio*» (*Juan* 2:16). La palabrita (*mē* / μή) quiere decir «no». Es la que se emplea para prohibir, para suplicar, para advertir.
 
-Con una orden en presente, suele pedir que cese lo que ya ha empezado. Así le habla un **malʾākh** a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a quien le ha entrado miedo: «mē *temas*» (*Lucas* 1:13).
+Con una orden en presente, suele pedir que cese lo que ya ha empezado. Así le habla un **malʾākh** a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], a quien le ha entrado miedo: «mē *temas*» (*Lucas* 1:13).
 
 ### Dos maneras de decir que no
 

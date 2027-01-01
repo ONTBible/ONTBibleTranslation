@@ -15,7 +15,7 @@
 
 El ejército de [[ʾAssur|ʾAshshūř]] amenaza a [[Yerushalayim|Yəřūshālayim]]. Su [[Ravshaqeh|enviado]] se planta delante de la muralla y grita, para que todos lo oigan. Otras ciudades tenían sus dioses, dice. ¿Las salvaron esos dioses? «*¿Dónde están los **ʾĕlohīm** de* [[Sefarwayim|Səfařwayim]]*, de Hénaʿ y de* [[ʿAwwaʾ|ʿIwwāh]]*?*» (*2 Reyes* 18:34).
 
-Una carta le repite la amenaza al rey [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Esta vez pregunta dónde están los reyes de esas ciudades (*2 Reyes* 19:13). [[Ḥizqiyyahu|Ḥizqiyyāhū]] sube a la casa de **YHWH** y extiende la carta delante de él (19:14).
+Una carta le repite la amenaza al rey [[Ḥizqiyyahu|ḤizqiYYāhū]]. Esta vez pregunta dónde están los reyes de esas ciudades (*2 Reyes* 19:13). [[Ḥizqiyyahu|ḤizqiYYāhū]] sube a la casa de **YHWH** y extiende la carta delante de él (19:14).
 
 El libro de *Isaías* cuenta la misma escena. Hénaʿ está allí en la carta (*Isaías* 37:13), pero falta en el discurso delante de la muralla (36:19).
 
@@ -27,7 +27,7 @@ Al nombre lo sigue siempre [[ʿAwwaʾ|ʿIwwāh]]. Algunos traductores antiguos n
 
 ## Ver también
 
-Las ciudades citadas con ella: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. El que grita: [[Ravshaqeh|Řavshāqéh]]. El que recibe la carta: [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Las ciudades citadas con ella: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]], [[Ḥamat|Ḥămāth]], [[ʾArpad|ʾAřpad]]. El que grita: [[Ravshaqeh|Řavshāqéh]]. El que recibe la carta: [[Ḥizqiyyahu|ḤizqiYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Las ciudades citadas con ella: [[Sefarwayim|Səfařwayim]], [[ʿAwwaʾ|ʿIwwāh]
 ## Source
 
 2012 · הֵנַע
+
+Nature : lieu

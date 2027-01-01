@@ -22,7 +22,7 @@ The disciples use it in their turn, and at the wrong moment, against people who 
 
 ### Leaving the reproach to the Lord
 
-Facing the *diabolos*, the accuser, [[Mikhaʾel|Mīkhāʾél]] does not dare to pass an insulting judgment. He only says: “*May the Lord* epitimēsai *you*” (*Jude* 1:9). The sentence is very close to the one in *Zechariah* 3:2, addressed to **ha-sātān**, where the Hebrew has *gāʿař*.
+Facing the *diabolos*, the accuser, [[Mikhaʾel|MīkhāʾÉl]] does not dare to pass an insulting judgment. He only says: “*May the Lord* epitimēsai *you*” (*Jude* 1:9). The sentence is very close to the one in *Zechariah* 3:2, addressed to **ha-sātān**, where the Hebrew has *gāʿař*.
 
 ## How we know this
 

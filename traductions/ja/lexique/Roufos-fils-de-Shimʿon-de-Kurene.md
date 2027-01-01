@@ -41,3 +41,5 @@ Roufos（ルーフォㇲ′）は、兄弟の[[Alexandros-fils-de-Shimʿon-de-Ku
 G4504 · Ῥοῦφος
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Ῥοῦφος。
+
+Nature : personne

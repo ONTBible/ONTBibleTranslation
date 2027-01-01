@@ -16,7 +16,7 @@
 
 Wayzāthāʾ ferme la liste des fils de [[Haman|Hāmān]] (*Esther* 9:9). Après lui vient le total : « *les dix fils de [[Haman|Hāmān]], fils de [[Hammedataʾ|Hammədāthāʾ]]* » (*Esther* 9:10).
 
-Le lendemain, à la demande de la reine [[ʾEster|ʾÈstéř]], son corps est pendu avec ceux de ses frères (*Esther* 9:14). De ce combat naît une fête, Fūřīm. Elle tire son nom du *pūř*, le sort que [[Haman|Hāmān]] avait jeté (*Esther* 9:26).
+Le lendemain, à la demande de la reine [[ʾEster|ʾÈstéř]], son corps est pendu avec ceux de ses frères (*Esther* 9:14). De ce combat naît une fête, Pūřīm. Elle tire son nom du *pūř*, le sort que [[Haman|Hāmān]] avait jeté (*Esther* 9:26).
 
 ## Voir aussi
 
@@ -33,3 +33,5 @@ Ses frères : [[Parshandataʾ|Pařshandāthāʾ]], [[Dalfon|Dalfōn]], [[ʾAspat
 ## Source
 
 2055 · וַיְזָתָא
+
+Nature : personne

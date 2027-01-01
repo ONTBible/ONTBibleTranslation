@@ -35,3 +35,5 @@ El que volvió a la vida: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]]. La tribu:
 ## Source
 
 G2187 · Ἐφραίμ
+
+Nature : lieu

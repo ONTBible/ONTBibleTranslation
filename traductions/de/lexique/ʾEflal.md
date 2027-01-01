@@ -31,3 +31,5 @@ Der Sohn: [[ʿOved-fils-d-ʾEflal|ʿŌvéd]].
 ## Source
 
 654 · אֶפְלָל
+
+Nature : personne

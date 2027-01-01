@@ -1,4 +1,4 @@
-# Yéhūʾ, son of Yōshivyāh
+# Yéhūʾ, son of YōshivYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## A leader of shepherds
 
-[[Yehuʾ|The best known Yéhūʾ]] is a king, who came to the throne by force of arms. This one leads a family and its flocks. He is from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], son of [[Yoshivyah|Yōshivyāh]] (*1 Chronicles* 4:35).
+[[Yehuʾ|The best known Yéhūʾ]] is a king, who came to the throne by force of arms. This one leads a family and its flocks. He is from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], son of [[Yoshivyah|YōshivYāh]] (*1 Chronicles* 4:35).
 
-He is one of the leaders who left their lands, which had become too narrow, in the time of King [[Ḥizqiyyahu|Ḥizqiyyāhū]]. They drove out the people of a valley rich in grass and stayed there (*1 Chronicles* 4:39-41).
+He is one of the leaders who left their lands, which had become too narrow, in the time of King [[Ḥizqiyyahu|ḤizqiYYāhū]]. They drove out the people of a valley rich in grass and stayed there (*1 Chronicles* 4:39-41).
 
 ## See also
 
-House: [[Yoshivyah|Yōshivyāh]], the father.
+House: [[Yoshivyah|YōshivYāh]], the father.
 
 ## The same name
 
@@ -43,3 +43,5 @@ Four other people bear it.
 — · יֵהוּא
 
 Several people bear this name; the number 3058 belongs to all of them.
+
+Nature : personne

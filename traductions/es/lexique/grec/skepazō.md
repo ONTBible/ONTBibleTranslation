@@ -10,7 +10,7 @@
 
 Una manta sobre alguien, un techo contra el calor, una armadura sobre el cuerpo: cubrir para proteger, eso es (*skepazō* / σκεπάζω). El verbo se usa también para un hombre poderoso que protege a otro.
 
-**ʾĔlohīm** mandó buscar en el Jardín tres sábanas de lino fino y de seda. Les dice a [[Mikhaʾel|Mīkhāʾél]] y a otros tres **malʾākhīm**: «Cubran *con las sábanas el cuerpo* de [[ʾadam|ʾĀdām]]» (*Apocalipsis de Moisés*, capítulo 40). También tienen que derramar sobre él un aceite perfumado. Después traen el cuerpo de [[Hevel|Hèvèl]], y para él sirven otras sábanas.
+**ʾĔlohīm** mandó buscar en el Jardín tres sábanas de lino fino y de seda. Les dice a [[Mikhaʾel|MīkhāʾÉl]] y a otros tres **malʾākhīm**: «Cubran *con las sábanas el cuerpo* de [[ʾadam|ʾĀdām]]» (*Apocalipsis de Moisés*, capítulo 40). También tienen que derramar sobre él un aceite perfumado. Después traen el cuerpo de [[Hevel|Hèvèl]], y para él sirven otras sábanas.
 
 ## Cómo lo sabemos
 

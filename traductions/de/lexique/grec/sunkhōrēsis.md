@@ -13,7 +13,7 @@
 
 In Alexandria hinterlegte man beim Gericht eine schriftliche Vereinbarung zwischen zwei Personen. Sie hieß (*sunkhōrēsis* / συγχώρησις): das, was man zugesteht, was man einräumt. Das Nomen kommt vom Verb *sunkhōreō*, nachgeben. Es hat auch die Bedeutung Verzeihung angenommen.
 
-Um diese Verzeihung hat [[ʾadam|ʾĀdām]] gebeten, als er den Garten verließ. Bei seinem Tod haben die **malʾākhīm** für ihn darum gebeten. Da trägt [[Mikhaʾel|Mīkhāʾél]] ihn in den Garten, wie **ʾĔlohīm** es gesagt hatte, „*für die* sunkhōrēsis von [[ʾadam|ʾĀdām]]“ (*Apokalypse des Mose*, Kapitel 37).
+Um diese Verzeihung hat [[ʾadam|ʾĀdām]] gebeten, als er den Garten verließ. Bei seinem Tod haben die **malʾākhīm** für ihn darum gebeten. Da trägt [[Mikhaʾel|MīkhāʾÉl]] ihn in den Garten, wie **ʾĔlohīm** es gesagt hatte, „*für die* sunkhōrēsis von [[ʾadam|ʾĀdām]]“ (*Apokalypse des Mose*, Kapitel 37).
 
 ## Woher wir das wissen
 

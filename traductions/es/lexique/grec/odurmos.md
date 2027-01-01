@@ -12,7 +12,7 @@
 
 «*Una voz en* [[Ramah|Řāmāh]] *se ha oído, llanto y gran* odurmos: [[Raḥel|Řāḥél]] *que llora a sus hijos*» (*Mateo* 2:18). El (*odurmos* / ὀδυρμός) es la lamentación, la queja que se deja oír. El verbo de donde viene significa «lamentarse».
 
-El versículo cita a [[Yirmeyahu|Yiřməyāhū]]. El hebreo dice ahí «*una queja, un llanto de amargura*» (*Jeremías* 31:15). *Mateo* pone primero el llanto, después la queja, y no conserva la amargura.
+El versículo cita a [[Yirmeyahu|YiřməYāhū]]. El hebreo dice ahí «*una queja, un llanto de amargura*» (*Jeremías* 31:15). *Mateo* pone primero el llanto, después la queja, y no conserva la amargura.
 
 El otro uso no habla de ningún muerto. [[Titos]] vuelve de [[Korinthos]] y le cuenta a [[Shaʾul-de-Tarsos|Shāʾūl]] lo que vio en la gente de allí: «*el vivo deseo de ustedes, su* odurmos, *su celo por mí*» (*2 Corintios* 7:7). Una carta de [[Shaʾul-de-Tarsos|Shāʾūl]] los había entristecido, dice el versículo siguiente. Al oír el relato de [[Titos]], él se alegra.
 

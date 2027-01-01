@@ -1,4 +1,4 @@
-# ʿĂsāyāh（亚˘萨¯雅¯°），Shīlōnī（席¯罗¯尼¯）中的长子
+# ʿĂsāYāh（亚˘萨¯雅¯°），Shīlōnī（席¯罗¯尼¯）中的长子
 
 ## 读音
 
@@ -10,22 +10,22 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂsāyāh* / עֲשָׂיָה）（亚˘萨¯雅¯°）。这个名字的意思是“Yāh 做成了”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʿĂsāYāh* / עֲשָׂיָה）（亚˘萨¯雅¯°）。这个名字的意思是“Yāh 做成了”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## Shīlōnī（席¯罗¯尼¯）是谁？
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民当中，有“[[Shiloh|Shīlōnī]]（席¯罗¯尼¯）*中的长子 ʿĂsāyāh（亚˘萨¯雅¯°）和他的儿子们*”（*历代志上* 9:5）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民当中，有“[[Shiloh|Shīlōnī]]（席¯罗¯尼¯）*中的长子 ʿĂsāYāh（亚˘萨¯雅¯°）和他的儿子们*”（*历代志上* 9:5）。
 
-平常，[[Shiloh|Shīlōnī]]（席¯罗¯尼¯）说的是 [[Shiloh]]（席罗°）城的人。但他前后的名字，都是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的家族。所以这里说的也许是 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子 [[Shelah|Shélāh]]（谢拉¯°）的后代。在希伯来文里，这两个词很相像。*尼希米记* 11:5 在同样的位置写了一个 [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]（玛亚˘塞雅¯°），也许是同一个人。
+平常，[[Shiloh|Shīlōnī]]（席¯罗¯尼¯）说的是 [[Shiloh]]（席罗°）城的人。但他前后的名字，都是 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的家族。所以这里说的也许是 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）的儿子 [[Shelah|Shélāh]]（谢拉¯°）的后代。在希伯来文里，这两个词很相像。*尼希米记* 11:5 在同样的位置写了一个 [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh]]（玛亚˘塞雅¯°），也许是同一个人。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʿĂsāyāh（亚˘萨¯雅¯°）]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh（亚˘萨¯雅¯°），Məřāřī（默喇¯哩¯）子孙的首领]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh（亚˘萨¯雅¯°），Ḥaggiyyāh（海格吉伊雅¯°）的儿子]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh（亚˘萨¯雅¯°），Yoʾshiyyāhū（约′席伊雅¯胡¯）的仆人]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|Shimʿōn（席姆俄¯恩）支派的 ʿĂsāYāh（亚˘萨¯雅¯°）]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh（亚˘萨¯雅¯°），Məřāřī（默喇¯哩¯）子孙的首领]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh（亚˘萨¯雅¯°），ḤaggiYYāh（海格吉伊雅¯°）的儿子]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh（亚˘萨¯雅¯°），YoʾshiYYāhū（约′席伊雅¯胡¯）的仆人]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 — · עֲשָׂיָה
 
 叫这个名字的不止一个人；编号 6222 是他们共用的。
+
+Nature : personne

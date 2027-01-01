@@ -17,7 +17,7 @@ Das Verb *bālaʿ* ist das Wort, das fällt, wenn ==die Erde ihren Mund öffnet=
 
 ## Der Mann, den man von weit her holt
 
-[[Yisřāʾél]] lagert in den Ebenen von [[Mōʾāv]]. [[Bālāq]], **mèlèkh** von [[Moʾav|Mōʾāv]], hat gesehen, was den [[ʾĔmořī]] geschehen ist. Er schickt Boten — **malʾākhīm**, dasselbe Wort wie für die Gesandten von **YHWH** —, um Bilʿām, Sohn von [[Beʿor-pere-de-Bilʿam|Bəʿōř]], aus [[Petor|Pəthōř]] zu holen, ==am Fluss==, im Land [[ʾĂřām]] (*Numeri* 22:5; *Deuteronomium* 23:5 (23:4)).
+[[YisřāʾÉl]] lagert in den Ebenen von [[Mōʾāv]]. [[Bālāq]], **mèlèkh** von [[Moʾav|Mōʾāv]], hat gesehen, was den [[ʾĔmořī]] geschehen ist. Er schickt Boten — **malʾākhīm**, dasselbe Wort wie für die Gesandten von **YHWH** —, um Bilʿām, Sohn von [[Beʿor-pere-de-Bilʿam|Bəʿōř]], aus [[Petor|Pəthōř]] zu holen, ==am Fluss==, im Land [[ʾĂřām]] (*Numeri* 22:5; *Deuteronomium* 23:5 (23:4)).
 
 Er erwartet von ihm etwas ganz Bestimmtes: „*ich weiß: Wen du ausstattest, der ist ausgestattet, und wen du schlägst, der ist geschlagen*“ (*Numeri* 22:6). Sie haben ==den Lohn für die Wahrsagerei== in der Hand (22:7). In der Nacht kommt **ʾĔlohīm** zu Bilʿām: „*du wirst nicht mit ihnen gehen; du wirst dieses Volk nicht schlagen, denn es ist ausgestattet*“ (22:12).
 
@@ -33,7 +33,7 @@ Dann ==deckt **YHWH** die Augen von Bilʿām auf==, und er sieht (22:31). ==Der 
 
 Dreimal, auf drei Höhen, baut [[Balaq|Bālāq]] sieben Altäre. Dreimal öffnet Bilʿām den Mund, um zu schlagen, und ==stattet aus==.
 
-„*Wie sollte ich dem Unheil weihen, wen **ʾÉl** ihm nicht geweiht hat?*“ (*Numeri* 23:8). „*Hier ist ein Volk, das für sich wohnt und sich nicht zu den* **gōyim** *zählt*“ (23:9). „*Wie* **tōv** *sind deine Zelte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], deine Wohnstätten, [[Yisraʾel|Yisřāʾél]]*“ (24:5). Und das letzte: „*ich sehe ihn, aber nicht jetzt; ich schaue ihn, aber nicht von nahem: Ein Stern ist auf dem Weg aus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], ein Zepter erhebt sich aus [[Yisraʾel|Yisřāʾél]]*“ (24:17).
+„*Wie sollte ich dem Unheil weihen, wen **ʾÉl** ihm nicht geweiht hat?*“ (*Numeri* 23:8). „*Hier ist ein Volk, das für sich wohnt und sich nicht zu den* **gōyim** *zählt*“ (23:9). „*Wie* **tōv** *sind deine Zelte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], deine Wohnstätten, [[Yisraʾel|YisřāʾÉl]]*“ (24:5). Und das letzte: „*ich sehe ihn, aber nicht jetzt; ich schaue ihn, aber nicht von nahem: Ein Stern ist auf dem Weg aus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], ein Zepter erhebt sich aus [[Yisraʾel|YisřāʾÉl]]*“ (24:17).
 
 Er selbst stellt sich so vor: „*Wort des Mannes mit dem Auge* shəthum; *Wort dessen, der die Worte von **ʾÉl** hört, der die Vision von Shadday sieht*“ (24:3-4). *Shəthum* steht nur in diesen beiden Gedichten, und die alten Übersetzer widersprechen einander. Die Septuaginta versteht ==„der wirklich sieht“==, und Rashi ein ==durchbohrtes, geöffnetes== Auge. Die Vulgata versteht das Gegenteil: ein ==verschlossenes== Auge. Der Mann, der die Vision sieht, hat das Schwert mitten auf seinem Weg nicht gesehen: Die Erzählung trägt beides. Und das Verb der Vision ist *ḥāzāh* — das des **ḥozèh**.
 
@@ -41,7 +41,7 @@ Er selbst stellt sich so vor: „*Wort des Mannes mit dem Auge* shəthum; *Wort 
 
 Der hebräische Text ==nennt ihn nie **nāvīʾ**==. *Josua* 13:22 nennt ihn ==*ha-qōsém*, den Wahrsager==: den, der gegen Lohn die Zeichen liest. Er trägt den **dāvāř**, den man ihm in den Mund legt, ohne dass dies sein Amt wäre. Das Griechische der Bəřīth Ḥădāshāh dagegen verwendet für ihn das Wort *profētēs* (προφήτης) (*2. Petrus* 2:16): Das Griechische hat nur ein Wort, wo das Hebräische zwei hatte.
 
-Und was er durch das Wort nicht tun konnte, erreicht er auf andere Weise. *Numeri* 31:16 sagt, dass die Frauen von [[Midyan|Midyān]] [[Yisraʾel|Yisřāʾél]] bei [[Peʿor|Pəʿōř]] zu Fall gebracht haben, „*auf den* **dāvāř** *von Bilʿām hin*“. Er stirbt durch das Schwert zusammen mit den **məlākhīm** von [[Midyan|Midyān]], darunter [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Numeri* 31:8).
+Und was er durch das Wort nicht tun konnte, erreicht er auf andere Weise. *Numeri* 31:16 sagt, dass die Frauen von [[Midyan|Midyān]] [[Yisraʾel|YisřāʾÉl]] bei [[Peʿor|Pəʿōř]] zu Fall gebracht haben, „*auf den* **dāvāř** *von Bilʿām hin*“. Er stirbt durch das Schwert zusammen mit den **məlākhīm** von [[Midyan|Midyān]], darunter [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Numeri* 31:8).
 
 Man erinnert sich lange daran: „**YHWH**, *dein* **ʾĔlohīm**, *hat für dich die* qəlālāh *in Ausstattung verwandelt, weil* **YHWH**, *dein* **ʾĔlohīm**, *dich liebt*“ (*Deuteronomium* 23:6 (23:5)). Die *qəlālāh* kommt von *qālal*, leicht sein: Es ist das Wort, das ==leicht macht==, das jemandem etwas von seiner **kāvōd** nimmt. Dann *Micha* 6:5; *Nehemia* 13:2; und in der Bəřīth Ḥădāshāh *2. Petrus* 2:15-16 und *Judas* 11, die aus ihm ==den Mann machen, der den Lohn geliebt hat==.
 
@@ -49,7 +49,7 @@ Man erinnert sich lange daran: „**YHWH**, *dein* **ʾĔlohīm**, *hat für dic
 
 1967 kamen bei Ausgrabungen in Deir ʿAlla, östlich des [[Yařdén]], Stücke eines beschriebenen Gipsputzes ans Licht. Der Text stammt aus der Zeit um 800 vor unserer Zeitrechnung und ist in einer Sprache geschrieben, die dem Hebräischen und dem Aramäischen nahesteht. Er beginnt mit „*das Buch von Bilʿām, Sohn von [[Beʿor-pere-de-Bilʿam|Bəʿōř]]*“ und nennt ihn ==einen Seher der Götter==: Das Wort hat dieselbe Wurzel wie **ḥozèh**.
 
-Es ist nicht die Erzählung aus *Numeri*. Götter kommen nachts zu Bilʿām, er steht auf, er fastet und weint, dann erzählt er, was sie vorbereiten. ==Man erzählte also von Bilʿām, Sohn von [[Beʿor-pere-de-Bilʿam|Bəʿōř]], auch außerhalb von [[Yisřāʾél]]==, und schon dort als von einem Mann, der nachts sieht.
+Es ist nicht die Erzählung aus *Numeri*. Götter kommen nachts zu Bilʿām, er steht auf, er fastet und weint, dann erzählt er, was sie vorbereiten. ==Man erzählte also von Bilʿām, Sohn von [[Beʿor-pere-de-Bilʿam|Bəʿōř]], auch außerhalb von [[YisřāʾÉl]]==, und schon dort als von einem Mann, der nachts sieht.
 
 ## Auf Griechisch
 
@@ -59,7 +59,7 @@ Das Neue Testament nennt ihn (*Balaam* / Βαλαάμ). Das Griechische hat kein
 
 ## Siehe auch
 
-Der, der ihn bezahlt: [[Bālāq]]. Die, denen er nichts anhaben kann: [[Yisřāʾél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+Der, der ihn bezahlt: [[Bālāq]]. Die, denen er nichts anhaben kann: [[YisřāʾÉl]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 Die, mit denen er stirbt: die Könige von [[Midyan|Midyān]], darunter [[Ḥur-melekh-de-Midyan|Ḥūř]]. Der, den die Erde mit demselben Verb verschluckt: [[Qořaḥ]].
 
@@ -80,3 +80,5 @@ Die, mit denen er stirbt: die Könige von [[Midyan|Midyān]], darunter [[Ḥur-m
 G903 · Βαλαάμ
 
 Die Wörterbücher führen unter dem Buchstaben *b* getrennt eine Levitenstadt mit demselben Namen (*1. Chronik* 6:55 (6:70)).
+
+Nature : personne

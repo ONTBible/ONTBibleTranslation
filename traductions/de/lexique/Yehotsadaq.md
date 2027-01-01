@@ -15,15 +15,15 @@
 
 ## Der Letzte auf der Liste
 
-Das Buch der *Chronik* reiht die **kohănīm** vom Vater zum Sohn auf, von [[ʾAharon|ʾAhăřon]] bis zum Ende des Königreichs [[Yehudah|Yəhūdāh]]. Yəhōtsādāq ist der letzte. Sein Vater ist [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] (*1. Chronik* 5:40 (6:14)).
+Das Buch der *Chronik* reiht die **kohănīm** vom Vater zum Sohn auf, von [[ʾAharon|ʾAhăřon]] bis zum Ende des Königreichs [[Yehudah|Yəhūdāh]]. Yəhōtsādāq ist der letzte. Sein Vater ist [[Serayah-fils-d-ʿAzaryah|SəřāYāh]] (*1. Chronik* 5:40 (6:14)).
 
 Die Liste bricht mit einem Satz ab, der erklärt, warum sie nicht weitergeht: „*Yəhōtsādāq ging fort, als **YHWH** [[Yehudah|Yəhūdāh]] und [[Yerushalayim|Yəřūshālayim]] ins Exil führte durch die Hand von [[Nevukhadnettsar|Nəvūkhadnètstsař]]*“ (*1. Chronik* 5:41 (6:15)). ==Er geht fort, und das Verzeichnis schließt sich.==
 
 ## Was er zurücklässt
 
-Die andere Erzählung von jenen Tagen ist härter. Die Soldaten von [[Bavel|Bāvèl]] haben den Tempel verbrannt. Sie nehmen [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] fest, den obersten der **kohănīm**, und bringen ihn nach [[Rivlah|Řivlāh]], wo der **mèlèkh** [[Nevukhadnettsar|Nəvūkhadnètstsař]] ist. Dort wird er getötet (*2. Könige* 25:18-21).
+Die andere Erzählung von jenen Tagen ist härter. Die Soldaten von [[Bavel|Bāvèl]] haben den Tempel verbrannt. Sie nehmen [[Serayah-fils-d-ʿAzaryah|SəřāYāh]] fest, den obersten der **kohănīm**, und bringen ihn nach [[Rivlah|Řivlāh]], wo der **mèlèkh** [[Nevukhadnettsar|Nəvūkhadnètstsař]] ist. Dort wird er getötet (*2. Könige* 25:18-21).
 
-Der Sohn macht sich also auf den Weg ins Exil, als man seinen Vater tötet, oder kurz danach. Er stammt aus einer Familie, die für den Dienst im Tempel da ist, und es gibt keinen Tempel mehr. Der Text sagt nicht, ob er [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] hat sterben sehen. Er sagt auch nicht, wo er in [[Bavel|Bāvèl]] gelebt hat und wann er gestorben ist.
+Der Sohn macht sich also auf den Weg ins Exil, als man seinen Vater tötet, oder kurz danach. Er stammt aus einer Familie, die für den Dienst im Tempel da ist, und es gibt keinen Tempel mehr. Der Text sagt nicht, ob er [[Serayah-fils-d-ʿAzaryah|SəřāYāh]] hat sterben sehen. Er sagt auch nicht, wo er in [[Bavel|Bāvèl]] gelebt hat und wann er gestorben ist.
 
 ## Ein Name, der durch seinen Sohn wiederkehrt
 
@@ -33,13 +33,13 @@ Dieser Sohn, [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], kehrt etwa fünfzig J
 
 ## Eine Krone
 
-Der **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] bekommt eines Tages einen erstaunlichen Befehl. Er soll Silber und Gold nehmen, daraus eine Krone machen und sie auf den Kopf des Sohnes von Yəhōtsādāq setzen (*Sacharja* 6:11). Der Vater war mit seinem Volk ins Exil gegangen. Der Sohn wird in der Stadt gekrönt, die man wieder aufbaut.
+Der **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] bekommt eines Tages einen erstaunlichen Befehl. Er soll Silber und Gold nehmen, daraus eine Krone machen und sie auf den Kopf des Sohnes von Yəhōtsādāq setzen (*Sacharja* 6:11). Der Vater war mit seinem Volk ins Exil gegangen. Der Sohn wird in der Stadt gekrönt, die man wieder aufbaut.
 
 Die Familie geht dann mit [[Yoyaqim|Yōyāqīm]] weiter, seinem Enkel (*Nehemia* 12:26).
 
 ## Siehe auch
 
-Das Haus: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], der Vater.
+Das Haus: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], der Vater.
 
 Der Bruder: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]].
 
@@ -53,3 +53,5 @@ Der Sohn: [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 ## Source
 
 3087 · יְהוֹצָדָק
+
+Nature : personne

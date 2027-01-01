@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Qèdèsh* / קֶדֶשׁ). Der Name kommt von derselben Wurzel wie **qodèsh**, „abgesondert“. Es war wohl ein Ort, der für einen Gott abgesondert war, noch bevor [[Yisraʾel|Yisřāʾél]] kam.
+(*Qèdèsh* / קֶדֶשׁ). Der Name kommt von derselben Wurzel wie **qodèsh**, „abgesondert“. Es war wohl ein Ort, der für einen Gott abgesondert war, noch bevor [[Yisraʾel|YisřāʾÉl]] kam.
 
 ## Eine Stadt, in der man sicher ist
 
@@ -27,7 +27,7 @@ Sie steht auf und geht mit ihm nach Qèdèsh. Dort sammelt er seine Männer (*Ri
 
 ## Das Ende
 
-Zur Zeit von [[Peqaḥ|Pèqaḥ]], König von [[Yisraʾel|Yisřāʾél]], nimmt [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], König von [[ʾAssur|ʾAshshūř]], Qèdèsh ein, mit dem ganzen Land [[Naftali|Naftālī]]. Die Bewohner führt er in sein Land fort (*2. Könige* 15:29).
+Zur Zeit von [[Peqaḥ|Pèqaḥ]], König von [[Yisraʾel|YisřāʾÉl]], nimmt [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], König von [[ʾAssur|ʾAshshūř]], Qèdèsh ein, mit dem ganzen Land [[Naftali|Naftālī]]. Die Bewohner führt er in sein Land fort (*2. Könige* 15:29).
 
 Man erkennt die Stadt in Tel Kedesh wieder, einem Hügel ganz nahe an der Grenze zum Libanon. Ausgrabungen haben dort ein sehr großes Gebäude freigelegt, viel jünger als diese Erzählungen.
 
@@ -45,3 +45,5 @@ Der dort wohnt: [[Baraq|Bāřāq]]. Die ihn ruft: [[Devorah|Dəvōřāh]]. Der S
 ## Source
 
 6943 · קֶדֶשׁ
+
+Nature : lieu

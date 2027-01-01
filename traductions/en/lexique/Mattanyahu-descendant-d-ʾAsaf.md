@@ -1,4 +1,4 @@
-# Mattanyāhū, descendant of ʾĀsāf
+# MattanYāhū, descendant of ʾĀsāf
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Mattanyāhū* / מַתַּנְיָהוּ) means “gift of Yāhū”. Yāhū is a short form of **YHWH**.
+(*MattanYāhū* / מַתַּנְיָהוּ) means “gift of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## A singer at the cleaning
 
-The family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] has sung at the Temple since the time of [[Dawid|Dāwid]]. But under [[ʾAḥaz|ʾĀḥāz]] the doors were closed, and there is no longer any service. When [[Ḥizqiyyahu|Ḥizqiyyāhū]] reopens the house, Mattanyāhū and [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]] come in the name of this family (*2 Chronicles* 29:13). First it has to be emptied and cleaned. Then the music starts again, with cymbals, harps and lyres (*2 Chronicles* 29:25).
+The family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] has sung at the Temple since the time of [[Dawid|Dāwid]]. But under [[ʾAḥaz|ʾĀḥāz]] the doors were closed, and there is no longer any service. When [[Ḥizqiyyahu|ḤizqiYYāhū]] reopens the house, MattanYāhū and [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū]] come in the name of this family (*2 Chronicles* 29:13). First it has to be emptied and cleaned. Then the music starts again, with cymbals, harps and lyres (*2 Chronicles* 29:25).
 
 ## The same name
 
 One other person bears it.
 
-- [[Mattanyahu-fils-de-Heman|Mattanyāhū, son of Hémān]]
+- [[Mattanyahu-fils-de-Heman|MattanYāhū, son of Hémān]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · מַתַּנְיָהוּ
 
 Several people bear this name; the number 4983 belongs to all of them.
+
+Nature : personne

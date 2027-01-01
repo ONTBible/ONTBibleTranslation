@@ -1,4 +1,4 @@
-# Maʿăséyāh, kohén of the family of Pashḥūř
+# MaʿăséYāh, kohén of the family of Pashḥūř
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of Yāh”. Yāh is a short form of **YHWH**.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) means “work of Yāh”. Yāh is a short form of **YHWH**.
 
 ## A large family
 
-The sons of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] who came back from [[Bavel|Bāvèl]] with the first group numbered 1,247: the largest family of **kohănīm** (*Ezra* 2:38). In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], six of them have a foreign wife. Maʿăséyāh is the second, between [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] and [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] (*Ezra* 10:22).
+The sons of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] who came back from [[Bavel|Bāvèl]] with the first group numbered 1,247: the largest family of **kohănīm** (*Ezra* 2:38). In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], six of them have a foreign wife. MaʿăséYāh is the second, between [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]] and [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl]] (*Ezra* 10:22).
 
 Six out of more than a thousand: the list touches only a small part of the families.
 
@@ -22,19 +22,19 @@ Six out of more than a thousand: the list touches only a small part of the famil
 
 Thirteen other people bear it.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh of the family of Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, leader of the people under Nəḥèmyāh]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh, standing to the right of ʿÈzřāʾ]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, son of ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh, son of Bāřūkh]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, son of ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, trumpet player at the celebration]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén of the family of Yéshūaʿ]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh, kohén of the family of Ḥāřim]]
-- [[Maʿaseyah-present-à-la-fête-du-mur|Maʿăséyāh, present at the celebration of the wall]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh, father of Tsəfanyāh]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh, father of the Tsidqiyyāhū exiled to Bāvèl]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, who explains the tōřāh]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh of the family of Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, leader of the people under NəḥèmYāh]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh, standing to the right of ʿÈzřāʾ]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, son of ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh, son of Bāřūkh]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, son of ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, trumpet player at the celebration]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén of the family of Yéshūaʿ]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh, kohén of the family of Ḥāřim]]
+- [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh, present at the celebration of the wall]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh, father of TsəfanYāh]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh, father of the TsidqiYYāhū exiled to Bāvèl]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, who explains the tōřāh]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Thirteen other people bear it.
 — · מַעֲשֵׂיָה
 
 Several people bear this name; the number 4641 belongs to all of them.
+
+Nature : personne

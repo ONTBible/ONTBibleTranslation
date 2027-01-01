@@ -16,7 +16,7 @@
 
 ## Ein kleines Königreich, das geblieben ist
 
-Gəshūř ist ein Königreich von [[ʾAram|ʾĂřām]], östlich des Sees, durch den der [[Yarden|Yařdén]] fließt, am Rand des [[Bashan|Bāshān]]. [[Yisraʾel|Yisřāʾél]] nimmt das Land ringsum ein, vertreibt es aber nicht: „*Gəshūř und* [[Maʿakhah-royaume-arameen|Maʿăkhāth]] *wohnen mitten in* [[Yisraʾel|Yisřāʾél]] *bis auf diesen Tag*“ (*Josua* 13:13).
+Gəshūř ist ein Königreich von [[ʾAram|ʾĂřām]], östlich des Sees, durch den der [[Yarden|Yařdén]] fließt, am Rand des [[Bashan|Bāshān]]. [[Yisraʾel|YisřāʾÉl]] nimmt das Land ringsum ein, vertreibt es aber nicht: „*Gəshūř und* [[Maʿakhah-royaume-arameen|Maʿăkhāth]] *wohnen mitten in* [[Yisraʾel|YisřāʾÉl]] *bis auf diesen Tag*“ (*Josua* 13:13).
 
 [[Dawid|Dāwid]] heiratet [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]], die Tochter von [[Talmay-roi-de-Geshur|Talmay]], dem **mèlèkh** von Gəshūř (*2. Samuel* 3:3).
 
@@ -50,3 +50,5 @@ Die Leute von dort: [[Talmay-roi-de-Geshur|Talmay]], [[Maʿakhah-fille-de-Talmay
 ## Source
 
 1650 · גְּשׁוּר
+
+Nature : peuple · lieu

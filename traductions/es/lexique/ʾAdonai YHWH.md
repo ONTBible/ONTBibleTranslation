@@ -37,7 +37,7 @@ La primera vez es la noche de una promesa. [[ʾAvřām]] no tiene hijos. Respond
 
 *ʾĂdonāy* viene de la palabra del criado, *ʾādōn*, el señor. Un criado puede preguntarle a su señor: ¿qué me darás? [[ʾAvřām]] pregunta, y no se va.
 
-## La voz de Yəḥèzqéʾl
+## La voz de YəḥèzqÉʾl
 
 Más de dos tercios de los empleos están en un solo libro: 217 veces en *Ezequiel*. Casi siempre, el **nāvīʾ** abre así: *koh ʾāmař **ʾĂdonāy** **YHWH***, «así habla **ʾĂdonāy** **YHWH**». La fórmula vuelve allí 122 veces. No habla por su cuenta, y lo dice cada vez.
 

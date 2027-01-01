@@ -51,3 +51,5 @@
 ## Source
 
 5576 · סַנְחֵרִיב
+
+Nature : personne

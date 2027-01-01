@@ -20,7 +20,7 @@ Le reproche se devine dans une réponse de [[Yoḥanan-fils-de-Zekharyah|Yōḥ�
 
 ### À la même table
 
-Beaucoup d'entre eux mangent avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ses disciples, « *car ils étaient nombreux et ils le suivaient* » (*Marc* 2:15). L'un des Douze porte le titre à côté de son nom : « [[Mattityahu|Mattithyāhū]] *le* telōnēs » (*Matthieu* 10:3).
+Beaucoup d'entre eux mangent avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et ses disciples, « *car ils étaient nombreux et ils le suivaient* » (*Marc* 2:15). L'un des Douze porte le titre à côté de son nom : « [[Mattityahu|MattithYāhū]] *le* telōnēs » (*Matthieu* 10:3).
 
 ## D'où nous le savons
 

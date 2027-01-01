@@ -18,7 +18,7 @@
 
 Gibbəthōn wird dem Stamm [[Dan|Dān]] gegeben (*Josua* 19:44), dann den Söhnen von [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josua* 21:23). Später aber halten die [[Pelishtim|Pəlishtīm]] die Stadt.
 
-[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]], kommt mit seinem ganzen Heer und schließt sie ein. [[Baʿshaʾ|Baʿshāʾ]] tötet ihn dort, vor den Mauern, und herrscht an seiner Stelle (*1. Könige* 15:27-28).
+[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], kommt mit seinem ganzen Heer und schließt sie ein. [[Baʿshaʾ|Baʿshāʾ]] tötet ihn dort, vor den Mauern, und herrscht an seiner Stelle (*1. Könige* 15:27-28).
 
 Vierundzwanzig Jahre vergehen. Wieder lagert das Heer vor Gibbəthōn. Da kommt eine Nachricht ins Lager: [[Zimri-melekh-pendant-sept-jours|Zimřī]] hat den **mèlèkh** getötet, in [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. ==Noch am selben Tag, mitten zwischen den Zelten, machen die Soldaten ihren Befehlshaber zum **mèlèkh**, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]].== Er bricht die Belagerung ab und zieht gegen [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] (*1. Könige* 16:15-17).
 
@@ -37,3 +37,5 @@ Die sie belagern: [[Nadav-fils-de-Yarovʿam|Nādāv]], [[ʿOmri-melekh-d-Yisraʾ
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

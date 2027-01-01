@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · דְּבֹרָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1683 gehört ihnen allen.
+
+Nature : personne

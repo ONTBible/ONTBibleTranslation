@@ -43,3 +43,5 @@ Lo que toca su **shém**: los **gibbořīm** y los **nəfīlīm** de *Bə-řéʾ
 Langue : araméen
 
 El nombre es mesopotámico, escrito en letras arameas en Qumrán, sin vocales. Un fragmento termina con una *shin*, el otro con una *samekh* (גלגמיס, 4Q530). No aparece en ningún libro del texto hebreo: no tiene número.
+
+Nature : personne

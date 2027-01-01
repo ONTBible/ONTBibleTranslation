@@ -31,3 +31,5 @@
 ## Source
 
 1813 · דַּלְפוֹן
+
+Nature : personne

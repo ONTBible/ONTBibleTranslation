@@ -16,7 +16,7 @@
 
 ## Die Mutter von Yōthām
 
-Yəřūshāʾ ist die Tochter von [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]. Ihr Mann, der **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], bekommt eine Hautkrankheit und muss bis zu seinem Tod abgesondert leben. Ihr Sohn [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] leitet nun den Palast.
+Yəřūshāʾ ist die Tochter von [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]]. Ihr Mann, der **mèlèkh** [[ʿUzziyyahu|ʿUzziYYāhū]], bekommt eine Hautkrankheit und muss bis zu seinem Tod abgesondert leben. Ihr Sohn [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] leitet nun den Palast.
 
 Er wird mit fünfundzwanzig Jahren **mèlèkh**, und in diesem Augenblick nennt das Buch seine Mutter (*2. Könige* 15:33). Was tut sie während der Krankheit ihres Mannes? Keiner der beiden Verse spricht davon.
 
@@ -24,7 +24,7 @@ Er wird mit fünfundzwanzig Jahren **mèlèkh**, und in diesem Augenblick nennt 
 
 Das Haus: [[Tsadoq-pere-de-Yerushaʾ|Tsādōq]], der Vater.
 
-Der **ʾīsh**: [[ʿUzziyyahu|ʿUzziyyāhū]].
+Der **ʾīsh**: [[ʿUzziyyahu|ʿUzziYYāhū]].
 
 Der Sohn: [[Yotam-fils-de-ʿUzziyyahu|Yōthām]].
 
@@ -36,3 +36,5 @@ Der Sohn: [[Yotam-fils-de-ʿUzziyyahu|Yōthām]].
 ## Source
 
 3388 · יְרוּשָׁא
+
+Nature : personne

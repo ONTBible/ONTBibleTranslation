@@ -14,7 +14,7 @@
 
 ## A word against Baʿshāʾ
 
-[[Baʿshaʾ|Baʿshāʾ]] reigns over [[Yisraʾel|Yisřāʾél]]. He took the throne by killing the whole house of the **mèlèkh** before him. Yéhūʾ receives a word of **YHWH** for him: you were in the dust, I raised you up, and you followed the same path as [[Yarovʿam|Yāřovʿām]]. Your house will be swept away like his (*1 Kings* 16:1-4).
+[[Baʿshaʾ|Baʿshāʾ]] reigns over [[Yisraʾel|YisřāʾÉl]]. He took the throne by killing the whole house of the **mèlèkh** before him. Yéhūʾ receives a word of **YHWH** for him: you were in the dust, I raised you up, and you followed the same path as [[Yarovʿam|Yāřovʿām]]. Your house will be swept away like his (*1 Kings* 16:1-4).
 
 What follows proves him right. A few years later, [[Zimri-melekh-pendant-sept-jours|Zimřī]] puts this whole family to death, “*according to the word of **YHWH**, which he had spoken to [[Baʿshaʾ|Baʿshāʾ]] through Yéhūʾ the **nāvīʾ***” (*1 Kings* 16:12).
 
@@ -40,7 +40,7 @@ Four other people bear it.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ of ʿĂnāthōth]]
 - [[Yehuʾ-fils-d-ʿOved|Yéhūʾ, son of ʿŌvéd]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, son of Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, son of YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, son of Yəhōshāfāt]]
 
 ## How we know this
@@ -55,3 +55,5 @@ Four other people bear it.
 — · יֵהוּא
 
 Several people bear this name; the number 3058 belongs to all of them.
+
+Nature : personne

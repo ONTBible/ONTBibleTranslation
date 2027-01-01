@@ -27,3 +27,5 @@ Cuenta lo que sigue. Diotrefēs habla mal de él. Se niega a alojar a los herman
 G1361 · Διοτρέφης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Διοτρεφής.
+
+Nature : personne

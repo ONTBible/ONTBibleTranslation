@@ -17,7 +17,7 @@
 
 ## Ein fast gleicher Name
 
-In der Wüste lagert [[Yisraʾel|Yisřāʾél]] in Yotvāthāh, „*einem Land mit Wasserbächen*“ (*Deuteronomium* 10:7; *Numeri* 33:33-34). Der Name bedeutet dasselbe. Manche denken an denselben Ort. Der Text sagt es nicht.
+In der Wüste lagert [[Yisraʾel|YisřāʾÉl]] in Yotvāthāh, „*einem Land mit Wasserbächen*“ (*Deuteronomium* 10:7; *Numeri* 33:33-34). Der Name bedeutet dasselbe. Manche denken an denselben Ort. Der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -34,3 +34,5 @@ Der Sohn: [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 ## Source
 
 3192 · יָטְבָה
+
+Nature : lieu

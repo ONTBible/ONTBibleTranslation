@@ -10,7 +10,7 @@
 
 Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le texte ne commente pas la rencontre.
 
-Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] et [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
+Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] et [[Yered|Yèřèd]], [[Metoushaʾel|MəthūshāʾÉl]] et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
 
 ## Celui qui nomme le repos
 
@@ -26,7 +26,7 @@ Et elle formule une ==attente==. Il ne prophétise pas ; il nomme son fils de ce
 
 Le texte donne deux listes de descendance avant le **mabbūl**, celle de [[Qayin]] et celle de [[Shet|Shéth]]. Dans chacune, après [[Qayin]] lui-même, ==un seul homme prend la parole, et il s'appelle Lèmèkh==. Ce sont ==deux paroles opposées==.
 
-Celui de la ligne de [[Qayin]] chante : « *j'ai tué un **ʾīsh** pour ma blessure* » (*Genèse* 4:23) — il s'attribue une protection qu'on ne lui a pas donnée et la multiplie par onze. Celui de la ligne de [[Shet|Shéth]] attend d'être **nāḥam**, et il met cette attente dans le nom d'un enfant. Le même **shém**, deux façons de se tenir dans un monde qui résiste.
+Celui de la ligne de [[Qayin]] chante : « *j'ai tué* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *pour ma blessure* » (*Genèse* 4:23) — il s'attribue une protection qu'on ne lui a pas donnée et la multiplie par onze. Celui de la ligne de [[Shet|Shéth]] attend d'être **nāḥam**, et il met cette attente dans le nom d'un enfant. Le même **shém**, deux façons de se tenir dans un monde qui résiste.
 
 Les nombres se répondent aussi. Le premier se promet une vengeance ==sept fois== et ==soixante-dix-sept fois== (*Genèse* 4:24). Le second vit ==sept cent soixante-dix-sept ans== (*Genèse* 5:31). Le texte donne les chiffres et n'en tire rien.
 
@@ -48,7 +48,7 @@ Ce que sa parole touche : le **nāḥam**, dont c'est le premier emploi du corpu
 
 Une autre personne le porte.
 
-- [[Lamekh-fils-de-Metoushael|Lèmèkh, fils de Məthūshāʾél]]
+- [[Lamekh-fils-de-Metoushael|Lèmèkh, fils de MəthūshāʾÉl]]
 
 ## D'où nous le savons
 
@@ -63,3 +63,5 @@ Une autre personne le porte.
 G2984 · Λάμεχ
 
 Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+
+Nature : personne

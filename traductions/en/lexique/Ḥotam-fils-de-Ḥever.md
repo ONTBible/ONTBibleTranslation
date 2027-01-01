@@ -44,3 +44,5 @@ One other person bears it.
 — · חוֹתָם
 
 Several people bear this name; the number 2369 belongs to all of them.
+
+Nature : personne

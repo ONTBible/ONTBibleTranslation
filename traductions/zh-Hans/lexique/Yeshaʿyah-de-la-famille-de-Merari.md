@@ -1,4 +1,4 @@
-# Məřāřī（默喇¯哩¯）家族的 Yəshaʿyāh（耶沙鄂雅¯°）
+# Məřāřī（默喇¯哩¯）家族的 YəshaʿYāh（耶沙鄂雅¯°）
 
 ## 读音
 
@@ -11,21 +11,21 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəshaʿyāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）的意思是“Yāh 的解救”。Yāh 是 **YHWH** 的简短形式。
+（*YəshaʿYāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）的意思是“Yāh 的解救”。Yāh 是 **YHWH** 的简短形式。
 
-## 和 Ḥăshavyāh（海˘沙弗雅¯°）一起来的
+## 和 ḤăshavYāh（海˘沙弗雅¯°）一起来的
 
-Yəshaʿyāh（耶沙鄂雅¯°）是 [[Merari|Məřāřī]]（默喇¯哩¯）的后代，[[Merari|Məřāřī]]（默喇¯哩¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的三个儿子之一。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）派人来，要为 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所找些人手，那时他就住在 [[Kasifyaʾ|Kāsifyāʾ]]（卡¯西夫雅¯′），或者在那附近。
+YəshaʿYāh（耶沙鄂雅¯°）是 [[Merari|Məřāřī]]（默喇¯哩¯）的后代，[[Merari|Məřāřī]]（默喇¯哩¯）是 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）的三个儿子之一。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）派人来，要为 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的圣所找些人手，那时他就住在 [[Kasifyaʾ|Kāsifyāʾ]]（卡¯西夫雅¯′），或者在那附近。
 
-他动身了。这一节把他和 [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（海˘沙弗雅¯°）写在一起，算上他们的亲属，兄弟和儿子，一共二十人（*以斯拉记* 8:19）。
+他动身了。这一节把他和 [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（海˘沙弗雅¯°）写在一起，算上他们的亲属，兄弟和儿子，一共二十人（*以斯拉记* 8:19）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh（耶沙鄂雅¯°），ʿĂthalyāh（亚˘撒勒雅¯°）的儿子]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh（耶沙鄂雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh（耶沙鄂雅¯°），ʾĪthīʾél（以¯锡¯埃勒）的父亲]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh（耶沙鄂雅¯°），ʿĂthalYāh（亚˘撒勒雅¯°）的儿子]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh（耶沙鄂雅¯°），ḤănanYāh（海˘纳恩雅¯°）的儿子]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh（耶沙鄂雅¯°），ʾĪthīʾÉl（以¯锡¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@ Yəshaʿyāh（耶沙鄂雅¯°）是 [[Merari|Məřāřī]]（默喇¯哩¯）�
 — · יְשַׁעְיָה
 
 叫这个名字的不止一个人；编号 3470 是他们共用的。
+
+Nature : personne

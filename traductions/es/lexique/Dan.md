@@ -37,3 +37,5 @@ La persecución: [[ʾAvřām]], hasta [[Dān]], y luego hasta [[Ḥōvāh]].
 ## Source
 
 1835 · דָּן
+
+Nature : personne · peuple · lieu

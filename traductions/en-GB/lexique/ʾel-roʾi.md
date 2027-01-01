@@ -14,7 +14,7 @@ A slave from [[Mitsrayim|Mitsřayim]], pregnant, on the run. Her mistress has mi
 
 Look at what she is in this story. She is called **shifḥāh**, and she belongs to [[Sarai|Sāřay]]. English Bibles have written “handmaid”, “servant”, “slave”. It was not a job, and she could not quit. A little earlier, women like her are counted between the male donkeys and the female donkeys, among the goods of [[ʾAvram|ʾAvřām]] (Genesis 12:16).
 
-The **malʾākh** of **YHWH** finds her there. He calls her by her name: “[[Hagar|Hāgāř]], *where do you come from?*” (Genesis 16:8). He promises her descendants that no one will be able to count, and a son, [[Yishmaʿeʾl|Yishmāʿéʾl]]: “**ʾÉl** *hears*”.
+The **malʾākh** of **YHWH** finds her there. He calls her by her name: “[[Hagar|Hāgāř]], *where do you come from?*” (Genesis 16:8). He promises her descendants that no one will be able to count, and a son, [[Yishmaʿeʾl|YishmāʿÉʾl]]: “**ʾÉl** *hears*”.
 
 Black women in America, among them the theologian Delores Williams, have recognized in her the story of enslaved women in their own country. Another law, another age. But their families had known what it is to be counted among the goods, and they did not read past her.
 
@@ -51,4 +51,4 @@ The well takes the name of [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]], �
 
 410 + 7210 · אֵל רֳאִי
 
-Nature : mot
+Nature : nom divin

@@ -1,4 +1,4 @@
-# Gaddīʾél
+# GaddīʾÉl
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Gaddīʾél* / גַּדִּיאֵל). Der Name bedeutet „**ʾÉl** ist mein Glück“.
+(*GaddīʾÉl* / גַּדִּיאֵל). Der Name bedeutet „**ʾÉl** ist mein Glück“.
 
 ## Eine Traube, zu zweit getragen
 
-Gaddīʾél geht für den Stamm [[Zevulun|Zəvūlun]], um sich [[Kenaʿan|Kənaʿan]] anzusehen (*Numeri* 13:10). Es ist die Zeit der ersten Trauben.
+GaddīʾÉl geht für den Stamm [[Zevulun|Zəvūlun]], um sich [[Kenaʿan|Kənaʿan]] anzusehen (*Numeri* 13:10). Es ist die Zeit der ersten Trauben.
 
 In einem Tal nahe bei [[Ḥevron|Ḥèvřōn]] schneiden die Gesandten einen Zweig mit einer einzigen Traube ab. ==Sie tragen sie zu zweit, an einer Stange hängend.== Sie nehmen auch Granatäpfel und Feigen mit (*Numeri* 13:23). Der Ort wird den Namen Tal von [[ʾEshkol-la-vallee|ʾÈshkōl]] behalten, „die Traube“. Der Text sagt nicht, welche der zwölf die Stange hielten.
 
@@ -29,3 +29,5 @@ Das Haus: [[Sodi|Sōdī]], der Vater.
 ## Source
 
 1427 · גַּדִּיאֵל
+
+Nature : personne

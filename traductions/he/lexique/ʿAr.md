@@ -39,3 +39,5 @@
 ## Source
 
 6144 · עָר
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿŌvéd, Vater von ʿĂzařyāhū
+# ʿŌvéd, Vater von ʿĂzařYāhū
 
 ## Aussprache
 
@@ -14,13 +14,13 @@
 
 ## Vater eines Offiziers
 
-Der Sohn von ʿŌvéd heißt [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. Er befehligt hundert Mann, und er ist der dritte der Offiziere, die sich mit [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] verpflichten, die Herrschaft von [[ʿAtalyah|ʿĂthalyāhū]] zu beenden (*2. Chronik* 23:1).
+Der Sohn von ʿŌvéd heißt [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū]]. Er befehligt hundert Mann, und er ist der dritte der Offiziere, die sich mit [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] verpflichten, die Herrschaft von [[ʿAtalyah|ʿĂthalYāhū]] zu beenden (*2. Chronik* 23:1).
 
 Sonst weiß man nichts über diesen ʿŌvéd. Sein Name ist vor allem durch [[ʿOved|einen Vorfahren von Dāwid]] bekannt, den Sohn, den [[Rut|Řūth]] in [[Beit-Leḥem|Béth Lèḥèm]] zur Welt bringt (*Rut* 4:17). Dieser hier lebt viel später, als ein Nachkomme von [[Dawid|Dāwid]] in Gefahr ist.
 
 ## Siehe auch
 
-Der Sohn: [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]].
+Der Sohn: [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū]].
 
 ## Derselbe Name
 
@@ -28,7 +28,7 @@ Vier weitere Personen tragen ihn.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, Sohn von ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, Sohn von Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, Sohn von Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, Sohn von ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř von Dāwid]]
 
 ## Woher wir das wissen
@@ -42,3 +42,5 @@ Vier weitere Personen tragen ihn.
 — · עוֹבֵד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5744 gehört ihnen allen.
+
+Nature : personne

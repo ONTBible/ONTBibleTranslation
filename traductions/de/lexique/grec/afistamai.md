@@ -16,7 +16,7 @@ Es steht für eine einfache Trennung. Der **malʾākh**, der [[Kefaʾ|Kéfāʾ]]
 
 ### Andere mitziehen
 
-In einer anderen Form bedeutet das Verb, andere in Bewegung zu bringen, sie aufzuwiegeln. So erinnert [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] an [[Yehudah-de-Galil|Yəhūdāh von Gālīl]], der „*Leute aus dem Volk hinter sich her zum Aufstand brachte*“ (*Apostelgeschichte* 5:37). Für ihn geht die Geschichte schlecht aus.
+In einer anderen Form bedeutet das Verb, andere in Bewegung zu bringen, sie aufzuwiegeln. So erinnert [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] an [[Yehudah-de-Galil|Yəhūdāh von Gālīl]], der „*Leute aus dem Volk hinter sich her zum Aufstand brachte*“ (*Apostelgeschichte* 5:37). Für ihn geht die Geschichte schlecht aus.
 
 ### Sich von jemandem abwenden
 

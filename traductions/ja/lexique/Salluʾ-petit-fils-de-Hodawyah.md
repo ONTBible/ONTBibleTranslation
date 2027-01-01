@@ -1,4 +1,4 @@
-# Sallūʾ（サッル゚ーʾ）、Hōdawyāh（ホーダゥヤー）の孫
+# Sallūʾ（サッル゚ーʾ）、HōdawYāh（ホーダゥヤー）の孫
 
 ## 発音
 
@@ -14,7 +14,7 @@
 
 ## Binyāmin（ビンヤーミン）の最初の人
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に人がまた住むようになります。一覧はまず[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人々を、次に[[Binyamin|Binyāmin]]（ビンヤーミン）の人々を挙げます。Sallūʾ（サッル゚ーʾ）は、この二つ目の集まりの先頭です。父[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）と祖父[[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（ホーダゥヤー）の名も記されています（*歴代誌上* 9:7）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に人がまた住むようになります。一覧はまず[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の人々を、次に[[Binyamin|Binyāmin]]（ビンヤーミン）の人々を挙げます。Sallūʾ（サッル゚ーʾ）は、この二つ目の集まりの先頭です。父[[Meshullam-fils-de-Hodawyah|Məshullām]]（メ˘シュッラ゚ーㇺ）と祖父[[Hodawyah-pere-de-Meshullam|HōdawYāh]]（ホーダゥヤー）の名も記されています（*歴代誌上* 9:7）。
 
 町にいる同じ部族の人々は、合わせて956人です（*歴代誌上* 9:9）。*ネヘミヤ記* 11:7も、[[Binyamin|Binyāmin]]（ビンヤーミン）の人々を[[Salluʾ-descendant-de-Yoʿed|Sallūʾ（サッル゚ーʾ）という人]]から始めています。おそらく同じ人でしょう。
 
@@ -40,3 +40,5 @@
 — · סַלּוּא
 
 この名を持つ人は何人もいます。5543番は、その全員に共通の番号です。
+
+Nature : personne

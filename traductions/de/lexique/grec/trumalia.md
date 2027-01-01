@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Ein Loch, das durch Abnutzung entstanden ist: (*trumalia* / τρυμαλιά), von einem Verb, das „abnutzen“ bedeutet. Die Griechen sagten es von der Masche eines Netzes und vom Nadelöhr. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt es für einen Felsspalt, in dem [[Yirmeyahu|Yiřməyāhū]] einen Gürtel verstecken soll (*Jeremia* 13:4).
+Ein Loch, das durch Abnutzung entstanden ist: (*trumalia* / τρυμαλιά), von einem Verb, das „abnutzen“ bedeutet. Die Griechen sagten es von der Masche eines Netzes und vom Nadelöhr. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, nimmt es für einen Felsspalt, in dem [[Yirmeyahu|YiřməYāhū]] einen Gürtel verstecken soll (*Jeremia* 13:4).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht zu seinen Jüngern: „*Leichter geht ein Kamel durch die* trumalias *der Nadel, als dass ein Reicher in die Königsherrschaft* von **ʾĔlohīm** *kommt*“ (*Markus* 10:25). ==Dasselbe Wort reicht vom Felsspalt bis zum Nadelöhr.==
 

@@ -23,3 +23,5 @@
 ## Source
 
 1122 · בֵּן
+
+Nature : personne

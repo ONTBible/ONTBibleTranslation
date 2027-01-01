@@ -17,7 +17,7 @@
 
 よその国の女性をめとった男たちの一覧には、十七人の**kohănīm**（コハ˘ニーㇺ）がいます。ʾÈlʿāsāh（エㇽ゚ʿアーサー）はその十七番目です。[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の一族の人で、[[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]]（ヨーザーヴァーㇳ゙）の後に来ます（*エズラ記* 10:22）。彼の後、本文は[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）に移ります。
 
-[[Yirmeyahu|Yiřməyāhū]]（イィㇽメ˘ヤーフー）の時代には、別の[[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（エㇽ゚ʿアーサー）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）から[[Bavel|Bāvèl]]（バーヴェㇽ゚）の捕囚の人々へ手紙を運びました（*エレミヤ書* 29:3）。
+[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の時代には、別の[[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]（エㇽ゚ʿアーサー）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）から[[Bavel|Bāvèl]]（バーヴェㇽ゚）の捕囚の人々へ手紙を運びました（*エレミヤ書* 29:3）。
 
 ## 同じ名の人
 
@@ -38,3 +38,5 @@
 — · אֶלְעָשָׂה
 
 この名を持つ人は何人もいます。501番は、その全員に共通の番号です。
+
+Nature : personne

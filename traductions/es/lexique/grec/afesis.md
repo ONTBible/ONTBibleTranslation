@@ -16,7 +16,7 @@ Los caballos patean detrás de la barrera. Se abre, y salen: es la (*afesis* / �
 
 La Septuaginta, la traducción griega de la Biblia hebrea, la puso sobre todo en el lugar de (*yōvél* / יוֹבֵל), el jubileo: 20 de los 37 usos. En ese año, el quincuagésimo, cada uno vuelve a su tierra y a su familia (*Levítico* 25:10). El resto va en el mismo sentido: *dəřōř*, la puesta en libertad, y *shəmittāh*, el perdón de las deudas cada siete años. ==La *afesis* de la Biblia griega tiene campos, deudas y esclavos.==
 
-En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*proclamar a los cautivos* la afesis» (*Lucas* 4:18). El hebreo de ese pasaje dice justamente *dəřōř* (*Isaías* 61:1).
+En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lee el rollo de [[Yeshaʿyahu|YəshaʿYāhū]]: «*proclamar a los cautivos* la afesis» (*Lucas* 4:18). El hebreo de ese pasaje dice justamente *dəřōř* (*Isaías* 61:1).
 
 ### La **ḥattāʾth** que se deja ir
 

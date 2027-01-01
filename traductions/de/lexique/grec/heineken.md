@@ -11,7 +11,7 @@
 
 (*Heineken* / εἵνεκεν) ist eine andere Form von *heneken*, „wegen“, „um … willen“. Die Bedeutung ändert sich nicht. Diese längere Form kommt aus dem Ionischen, einer griechischen Mundart, und von den Dichtern. Das Wort steht oft hinter dem, worauf es sich bezieht, so wie man im Deutschen „der Sache wegen“ sagen kann.
 
-In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Schriftrolle von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Die* **Řūaḥ** *von* **YHWH** *ist auf mir,* hou heineken *er mich gesalbt hat*“ (*Lukas* 4:18). Wort für Wort: „weswegen“. Im Hebräischen steht *yaʿan* (יַעַן), „weil“ (*Jesaja* 61:1). Man kann also verstehen: Die **Řūaḥ** ist auf mir, weil er mich gesalbt hat.
+In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Schriftrolle von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Die* **Řūaḥ** *von* **YHWH** *ist auf mir,* hou heineken *er mich gesalbt hat*“ (*Lukas* 4:18). Wort für Wort: „weswegen“. Im Hebräischen steht *yaʿan* (יַעַן), „weil“ (*Jesaja* 61:1). Man kann also verstehen: Die **Řūaḥ** ist auf mir, weil er mich gesalbt hat.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet es einmal, wo er von zwei **kāvōd** spricht. Das, dem die erste gehörte, besitzt sie in dieser Hinsicht nicht mehr, „heineken *der* **kāvōd**, *die darüber hinausgeht*“ (*2. Korinther* 3:10).
 

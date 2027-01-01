@@ -17,11 +17,11 @@
 
 ## Eine Erzählung und Stammbäume
 
-Der Text nennt Ḥūř in zwei Arten von Texten. ==Eine Erzählung==, in der er mit [[Moshèh]] und [[ʾAhăřon]] auf den Hügel steigt. ==Stammbäume==, in denen er der Großvater von [[Betsalʾel|Bətsalʾél]] ist, aus dem Stamm [[Yehudah|Yəhūdāh]]. ==Der Text sagt nicht, ob es sich um einen einzigen Mann handelt.== Die beiden Porträts stehen deshalb hier nacheinander.
+Der Text nennt Ḥūř in zwei Arten von Texten. ==Eine Erzählung==, in der er mit [[Moshèh]] und [[ʾAhăřon]] auf den Hügel steigt. ==Stammbäume==, in denen er der Großvater von [[Betsalʾel|BətsalʾÉl]] ist, aus dem Stamm [[Yehudah|Yəhūdāh]]. ==Der Text sagt nicht, ob es sich um einen einzigen Mann handelt.== Die beiden Porträts stehen deshalb hier nacheinander.
 
 ### Der, der die Hände hält
 
-In der Wüste greift [[ʿĂmāléq]] an. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geht hinunter, um in der Ebene zu kämpfen. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] und Ḥūř steigen auf den Gipfel des Hügels (*Exodus* 17:10). Solange [[Mosheh|Moshèh]] die Hände erhoben hält, ist [[Yisraʾel|Yisřāʾél]] stärker; wenn er sie sinken lässt, ist [[ʿAmaleq|ʿĂmāléq]] stärker. Und seine Hände werden ==schwer== — *kəvédīm*, von der Wurzel der **kāvōd**.
+In der Wüste greift [[ʿĂmāléq]] an. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geht hinunter, um in der Ebene zu kämpfen. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] und Ḥūř steigen auf den Gipfel des Hügels (*Exodus* 17:10). Solange [[Mosheh|Moshèh]] die Hände erhoben hält, ist [[Yisraʾel|YisřāʾÉl]] stärker; wenn er sie sinken lässt, ist [[ʿAmaleq|ʿĂmāléq]] stärker. Und seine Hände werden ==schwer== — *kəvédīm*, von der Wurzel der **kāvōd**.
 
 Man nimmt einen Stein, man legt ihn unter ihn, er setzt sich. „*Und [[ʾAharon|ʾAhăřon]] und Ḥūř stützten seine Hände, der eine auf der einen Seite, der andere auf der anderen; und seine Hände waren* **ʾĕmūnāh** *bis zum Untergang der Sonne*“ (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exodus* 17:12.
 
@@ -35,13 +35,13 @@ Als [[Mosheh|Moshèh]] mit [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] auf den Berg 
 
 ### Der Großvater des Baumeisters
 
-Als **YHWH** den Baumeister des *Mishkān* bestimmt, ruft er ihn bei seinem **shém** und geht bis zu seinem Großvater zurück: „*Sieh, ich habe beim* **shém** *gerufen [[Betsalʾel|Bətsalʾél]], Sohn von [[ʾUri-fils-de-Ḥur|ʾŪřī]], Sohn von Ḥūř, aus dem Stamm [[Yehudah|Yəhūdāh]]*“ (*Exodus* 31:2). Die Formel kommt noch zweimal wieder (35:30; 38:22), und *2. Chronik* 1:5 nimmt sie für den Bronzealtar auf. Sein Sohn ist [[ʾUri-fils-de-Ḥur|ʾŪřī]].
+Als **YHWH** den Baumeister des *Mishkān* bestimmt, ruft er ihn bei seinem **shém** und geht bis zu seinem Großvater zurück: „*Sieh, ich habe beim* **shém** *gerufen [[Betsalʾel|BətsalʾÉl]], Sohn von [[ʾUri-fils-de-Ḥur|ʾŪřī]], Sohn von Ḥūř, aus dem Stamm [[Yehudah|Yəhūdāh]]*“ (*Exodus* 31:2). Die Formel kommt noch zweimal wieder (35:30; 38:22), und *2. Chronik* 1:5 nimmt sie für den Bronzealtar auf. Sein Sohn ist [[ʾUri-fils-de-Ḥur|ʾŪřī]].
 
 Die *Chronik* gibt ihm Vorfahren. *1. Chronik* 2:19-20 lässt ihn von einem [[Kalev-fils-de-Ḥetsron|Kālév]], Sohn von [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], und von [[ʾEfratah|ʾÈfřāth]] abstammen — man weiß nicht, ob dieser [[Kālév]] auch der Sohn von [[Yefunneh-pere-de-Kalev|Yəfunnèh]] ist, einer der zwölf Kundschafter. *1. Chronik* 4:1 zählt ihn zu den Söhnen von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Und die Söhne dieses Ḥūř — er ist der ==Erstgeborene von [[ʾEfratah|ʾÈfřāthāh]]== — sind die Väter von [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] und von [[Beit-Leḥem|Béth Lèḥèm]] (*1. Chronik* 2:50-51; 4:4).
 
 ### Die Frage, die offen bleibt
 
-Ist es derselbe Mann wie der auf dem Hügel? ==Der Text sagt es nicht.== Er gibt dem Ḥūř von *Exodus* 17 und 24 weder Vater noch Stamm, und den Großvater von [[Betsalʾel|Bətsalʾél]] lässt er nichts tun.
+Ist es derselbe Mann wie der auf dem Hügel? ==Der Text sagt es nicht.== Er gibt dem Ḥūř von *Exodus* 17 und 24 weder Vater noch Stamm, und den Großvater von [[Betsalʾel|BətsalʾÉl]] lässt er nichts tun.
 
 Flavius Josephus macht am Ende des ersten Jahrhunderts Ḥūř zum Mann von [[Miryam-sœur-de-Mosheh|Miřyām]]. Der Midrasch und Rashi machen ihn zu ihrem Sohn: Sie sagen, dass [[ʾEfratah|ʾÈfřāth]], die Frau von [[Kalev-fils-de-Ḥetsron|Kālév]], ein anderer Name von [[Miryam-sœur-de-Mosheh|Miřyām]] ist. ==Das sind Überlieferungen, und der Text enthält keine davon.==
 
@@ -49,9 +49,9 @@ Flavius Josephus macht am Ende des ersten Jahrhunderts Ḥūř zum Mann von [[Mi
 
 Die auf dem Hügel: [[Moshèh]], [[ʾAhăřon]] und, in der Ebene, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Der Gegner: [[ʿĂmāléq]].
 
-Die Linie, nach *Exodus* 31:2 — [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|Bətsalʾél]]. Nach der *Chronik*: [[Kālév]].
+Die Linie, nach *Exodus* 31:2 — [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|BətsalʾÉl]]. Nach der *Chronik*: [[Kālév]].
 
-Derselbe **shém**: [[Ḥur-melekh-de-Midyan|Ḥūř]], einer der fünf **məlākhīm** von [[Midyan|Midyān]]. Noch ein anderer [[Ḥur-pere-de-Refayah|Ḥūř]] ist der Vater von [[Refayah-fils-de-Ḥur|Řəfāyāh]], dem Oberhaupt eines halben Bezirks von [[Yerushalayim|Yəřūshālayim]] bei der Rückkehr aus dem Exil (*Nehemia* 3:9).
+Derselbe **shém**: [[Ḥur-melekh-de-Midyan|Ḥūř]], einer der fünf **məlākhīm** von [[Midyan|Midyān]]. Noch ein anderer [[Ḥur-pere-de-Refayah|Ḥūř]] ist der Vater von [[Refayah-fils-de-Ḥur|ŘəfāYāh]], dem Oberhaupt eines halben Bezirks von [[Yerushalayim|Yəřūshālayim]] bei der Rückkehr aus dem Exil (*Nehemia* 3:9).
 
 **ʾĕmūnāh**, für die Hände, die standhalten. **kāvōd**, für ihr Gewicht.
 
@@ -61,7 +61,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Ḥur-melekh-de-Midyan|Ḥūř, mèlèkh von Midyān]]
 - [[Ḥur-pere-de-l-intendant|Ḥūř, Vater des Verwalters]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, Vater von Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, Vater von ŘəfāYāh]]
 
 ## Woher wir das wissen
 
@@ -78,3 +78,5 @@ Drei weitere Personen tragen ihn.
 Mehrere Personen tragen diesen Namen; die Nummer 2354 gehört ihnen allen.
 
 Der hebräische Text enthält unter einer anderen Nummer auch ein gleich geschriebenes Wort, *ḥūř*, den weißen Stoff aus *Ester* 1:6 (Nummer 2353), und den Namen von Ben-Ḥur, einem Verwalter von Shəlomoh (Nummer 1133).
+
+Nature : personne

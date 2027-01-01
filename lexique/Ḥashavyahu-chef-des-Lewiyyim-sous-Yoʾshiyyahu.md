@@ -1,4 +1,4 @@
-# Ḥăshavyāhū, chef des Ləwiyyim sous Yoʾshiyyāhū
+# ḤăshavYāhū, chef des Ləwiyyim sous YoʾshiYYāhū
 
 ## Prononciation
 
@@ -12,18 +12,18 @@
 
 ## Le **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». Yāhū est une forme courte de **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». Yāhū est une forme courte de **YHWH**.
 
 ## Cinq mille bêtes
 
-Ḥăshavyāhū est l'un des six chefs des [[Lewi|Ləwiyyim]] qui donnent des bêtes pour la fête de *pèsaḥ*. ==Ils en offrent cinq mille du petit bétail, et cinq cents du gros== (*2 Chroniques* 35:9). C'est presque deux fois plus que les chefs du Temple. Ces bêtes sont pour les [[Lewi|Ləwiyyim]], qui auront beaucoup à faire ce jour-là : ils enlèvent les peaux, font rôtir la viande et la portent en courant à tout le peuple (*2 Chroniques* 35:11-13).
+ḤăshavYāhū est l'un des six chefs des [[Lewi|Ləwiyyim]] qui donnent des bêtes pour la fête de *pèsaḥ*. ==Ils en offrent cinq mille du petit bétail, et cinq cents du gros== (*2 Chroniques* 35:9). C'est presque deux fois plus que les chefs du Temple. Ces bêtes sont pour les [[Lewi|Ləwiyyim]], qui auront beaucoup à faire ce jour-là : ils enlèvent les peaux, font rôtir la viande et la portent en courant à tout le peuple (*2 Chroniques* 35:11-13).
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū de la famille de Ḥèvřōn]]
-- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū, fils de Yədūthūn]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū de la famille de Ḥèvřōn]]
+- [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū, fils de Yədūthūn]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Deux autres personnes le portent.
 — · חֲשַׁבְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 2811 est le leur à toutes.
+
+Nature : personne

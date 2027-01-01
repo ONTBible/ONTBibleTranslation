@@ -23,3 +23,5 @@ Los hijos de ʾAsnāh son servidores del templo, vueltos de [[Bavel|Bāvèl]] co
 ## Source
 
 619 · אַסְנָה
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 496 · אֶלְעָד
+
+Nature : personne

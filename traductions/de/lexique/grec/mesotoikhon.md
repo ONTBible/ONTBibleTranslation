@@ -12,7 +12,7 @@
 
 Zwei Häuser stoßen aneinander, und eine einzige Mauer trennt sie. Sie gehört zu beiden Seiten zugleich. Das ist der (*mesotoikhon* / μεσότοιχον): *mesos*, „in der Mitte“, und *toikhos*, „die Wand“. Im Deutschen könnte man „Trennwand“ sagen.
 
-Der Brief an die Epheser gebraucht das Wort für [[Yisraʾel|Yisřāʾél]] und die **gōyim**, für die, die nahe waren, und die, die fern waren. Der Gesalbte ist „*der, der aus den beiden eins gemacht und den* mesotoikhon *des Zaunes niedergerissen hat*“ (*Epheser* 2:14). Derselbe Vers nennt sofort, was da fällt: die Feindschaft.
+Der Brief an die Epheser gebraucht das Wort für [[Yisraʾel|YisřāʾÉl]] und die **gōyim**, für die, die nahe waren, und die, die fern waren. Der Gesalbte ist „*der, der aus den beiden eins gemacht und den* mesotoikhon *des Zaunes niedergerissen hat*“ (*Epheser* 2:14). Derselbe Vers nennt sofort, was da fällt: die Feindschaft.
 
 ## Woher wir das wissen
 

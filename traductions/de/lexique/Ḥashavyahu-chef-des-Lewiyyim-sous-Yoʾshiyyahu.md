@@ -1,4 +1,4 @@
-# Ḥăshavyāhū, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū
+# ḤăshavYāhū, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū
 
 ## Aussprache
 
@@ -12,18 +12,18 @@
 
 ## Der **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) bedeutet „Yāhū hat beachtet“. Yāhū ist eine Kurzform von **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) bedeutet „Yāhū hat beachtet“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Fünftausend Tiere
 
-Ḥăshavyāhū ist eines der sechs Oberhäupter der [[Lewi|Ləwiyyim]], die Tiere für das Fest *pèsaḥ* geben. ==Sie spenden fünftausend Stück Kleinvieh und fünfhundert Stück Großvieh== (*2. Chronik* 35:9). Das ist fast doppelt so viel wie die Vorsteher des Tempels. Diese Tiere sind für die [[Lewi|Ləwiyyim]], die an jenem Tag viel zu tun haben werden: Sie ziehen die Häute ab, braten das Fleisch und bringen es im Laufschritt dem ganzen Volk (*2. Chronik* 35:11-13).
+ḤăshavYāhū ist eines der sechs Oberhäupter der [[Lewi|Ləwiyyim]], die Tiere für das Fest *pèsaḥ* geben. ==Sie spenden fünftausend Stück Kleinvieh und fünfhundert Stück Großvieh== (*2. Chronik* 35:9). Das ist fast doppelt so viel wie die Vorsteher des Tempels. Diese Tiere sind für die [[Lewi|Ləwiyyim]], die an jenem Tag viel zu tun haben werden: Sie ziehen die Häute ab, braten das Fleisch und bringen es im Laufschritt dem ganzen Volk (*2. Chronik* 35:11-13).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū aus der Familie von Ḥèvřōn]]
-- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū, Sohn von Yədūthūn]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū aus der Familie von Ḥèvřōn]]
+- [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū, Sohn von Yədūthūn]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · חֲשַׁבְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2811 gehört ihnen allen.
+
+Nature : personne

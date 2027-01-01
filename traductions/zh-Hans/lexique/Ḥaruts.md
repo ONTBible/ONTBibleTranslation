@@ -32,3 +32,5 @@
 ## Source
 
 2743 · חָרוּץ
+
+Nature : personne

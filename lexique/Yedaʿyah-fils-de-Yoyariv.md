@@ -1,4 +1,4 @@
-# Yədaʿyāh, fils de Yōyāřīv
+# YədaʿYāh, fils de Yōyāřīv
 
 ## Prononciation
 
@@ -10,19 +10,19 @@
 
 ## Le **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה). Le nom vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה). Le nom vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un kohén qui habite Yəřūshālayim
 
-Après le retour de [[Bavel|Bāvèl]], la ville a peu d'habitants. Deux listes gardent les noms de ceux qui s'y installent. Dans les deux, Yədaʿyāh ouvre la partie des **kohănīm**, ceux qui servent au sanctuaire (*1 Chroniques* 9:10 et *Néhémie* 11:10).
+Après le retour de [[Bavel|Bāvèl]], la ville a peu d'habitants. Deux listes gardent les noms de ceux qui s'y installent. Dans les deux, YədaʿYāh ouvre la partie des **kohănīm**, ceux qui servent au sanctuaire (*1 Chroniques* 9:10 et *Néhémie* 11:10).
 
-Les deux listes ne disent pas tout à fait la même chose. *Néhémie* l'appelle « *Yədaʿyāh, fils de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]* ». *1 Chroniques* écrit « *Yədaʿyāh et [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]* », comme deux hommes placés côte à côte. Yəhōyāřīv est la forme longue de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. Le texte ne dit pas laquelle des deux listes est la bonne.
+Les deux listes ne disent pas tout à fait la même chose. *Néhémie* l'appelle « *YədaʿYāh, fils de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]* ». *1 Chroniques* écrit « *YədaʿYāh et [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]* », comme deux hommes placés côte à côte. Yəhōyāřīv est la forme longue de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. Le texte ne dit pas laquelle des deux listes est la bonne.
 
 ## Un nom devenu une famille
 
-Les deux noms se suivent encore dans la liste des **kohănīm** montés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] : « [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*, Yədaʿyāh* » (*Néhémie* 12:6). Une génération plus tard, au temps de [[Yoyaqim|Yōyāqīm]], Yədaʿyāh est le nom d'une maison. Son chef s'appelle [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Néhémie* 12:19).
+Les deux noms se suivent encore dans la liste des **kohănīm** montés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] : « [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*, YədaʿYāh* » (*Néhémie* 12:6). Une génération plus tard, au temps de [[Yoyaqim|Yōyāqīm]], YədaʿYāh est le nom d'une maison. Son chef s'appelle [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Néhémie* 12:19).
 
-Un autre [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh]] est nommé un verset après lui, dans la même liste (*Néhémie* 12:7). Il y avait donc deux familles de ce nom.
+Un autre [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh]] est nommé un verset après lui, dans la même liste (*Néhémie* 12:7). Il y avait donc deux familles de ce nom.
 
 ## Voir aussi
 
@@ -32,9 +32,9 @@ Sa maison : [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] son père.
 
 Trois autres personnes le portent.
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh, dernier des vingt-deux chefs]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén du deuxième tour]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, qui donne pour les couronnes]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh, dernier des vingt-deux chefs]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén du deuxième tour]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, qui donne pour les couronnes]]
 
 ## D'où nous le savons
 
@@ -48,3 +48,5 @@ Trois autres personnes le portent.
 — · יְדַעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3048 est le leur à toutes.
+
+Nature : personne

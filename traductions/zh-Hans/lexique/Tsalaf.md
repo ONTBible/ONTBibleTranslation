@@ -26,3 +26,5 @@
 ## Source
 
 6764 · צָלָף
+
+Nature : personne

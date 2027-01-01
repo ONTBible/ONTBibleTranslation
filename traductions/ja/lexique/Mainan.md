@@ -32,3 +32,5 @@ Mainan（マイナン′）は[[Mattattah-fils-de-Natan|Mattattāh]]（マッタ
 G3104 · Μεννά
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Μαϊνάν。
+
+Nature : personne

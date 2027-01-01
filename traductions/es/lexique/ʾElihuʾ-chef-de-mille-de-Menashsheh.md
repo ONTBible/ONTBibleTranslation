@@ -22,7 +22,7 @@ Después, estos hombres llegan a ser **sāřīm** en el ejército: se les confí
 
 Otras dos personas lo llevan.
 
-- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, hijo de Bařakhʾél]]
+- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, hijo de BařakhʾÉl]]
 - [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ, hijo de Toḥū]]
 
 ## Cómo lo sabemos
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · אֱלִיהוּא
 
 Varias personas llevan este nombre; el número 453 es el de todas ellas.
+
+Nature : personne

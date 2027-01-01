@@ -22,19 +22,19 @@ The eldest, [[Qoraḥ|Qořaḥ]], has remained famous. In the desert, he stands 
 
 A list in *Chronicles* raises a question. Where one expects Yitshāř, between [[Qehat|Qəhāth]] and [[Qoraḥ|Qořaḥ]], it writes ʿAmmīnādāv (*1 Chronicles* 6:7 (6:22)). Was it a second name of Yitshāř? A copying mistake? The text does not say.
 
-A few lines further on, the same chapter does put Yitshāř back in his place. It goes back up the line of a singer from the time of [[Dawid|Dāwid]], [[Heman-le-chanteur|Hémān]], grandson of [[Shemuʾel|Shəmūʾél]]. ==So the great [[Shemuʾel|Shəmūʾél]] descends from Yitshāř, through [[Qoraḥ|Qořaḥ]]== (*1 Chronicles* 6:18-23 (6:33-38)).
+A few lines further on, the same chapter does put Yitshāř back in his place. It goes back up the line of a singer from the time of [[Dawid|Dāwid]], [[Heman-le-chanteur|Hémān]], grandson of [[Shemuʾel|ShəmūʾÉl]]. ==So the great [[Shemuʾel|ShəmūʾÉl]] descends from Yitshāř, through [[Qoraḥ|Qořaḥ]]== (*1 Chronicles* 6:18-23 (6:33-38)).
 
 ## His descendants in the time of Dāwid
 
 When [[Dawid|Dāwid]] organizes the service of the house of **YHWH**, the family of Yitshāř has [[Shelomit-fils-de-Yitshar|Shəlomīth]] as its chief (*1 Chronicles* 23:18).
 
-Others work outside. [[Kenanyahu|Kənanyāhū]] and his sons are sent into the land as officials and as **shofətīm**: they listen to the people who are in dispute, and they decide (*1 Chronicles* 26:29).
+Others work outside. [[Kenanyahu|KənanYāhū]] and his sons are sent into the land as officials and as **shofətīm**: they listen to the people who are in dispute, and they decide (*1 Chronicles* 26:29).
 
 ## See also
 
 House: [[Qehat|Qəhāth]], the father.
 
-Brothers: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] and [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Brothers: [[ʿAmram-fils-de-Qehat|ʿAmřām]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] and [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 Children: [[Qoraḥ|Qořaḥ]], [[Nefeg-fils-de-Yitshar|Nèfèg]], [[Zikhri-fils-de-Yitshar|Zikhřī]] and [[Shelomit-fils-de-Yitshar|Shəlomīth]].
 
@@ -47,3 +47,5 @@ Children: [[Qoraḥ|Qořaḥ]], [[Nefeg-fils-de-Yitshar|Nèfèg]], [[Zikhri-fils
 ## Source
 
 3324 · יִצְהָר
+
+Nature : personne

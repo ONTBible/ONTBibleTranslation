@@ -12,13 +12,13 @@
 
 ## Drei Buchstaben in einer Liste
 
-Der Name von Māʿay ist einer der kürzesten beim Fest der Mauer: drei Buchstaben im Hebräischen. Er steht mitten unter den Musikern, zwischen [[Gilalay|Gilălay]] und [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] (*Nehemia* 12:36). Für diesen Tag hatte man die [[Lewi|Ləwiyyim]] überall geholt, wo sie lebten. Viele Sänger wohnten in Dörfern rund um [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 12:27-29). Māʿay kam vielleicht aus einem davon.
+Der Name von Māʿay ist einer der kürzesten beim Fest der Mauer: drei Buchstaben im Hebräischen. Er steht mitten unter den Musikern, zwischen [[Gilalay|Gilălay]] und [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] (*Nehemia* 12:36). Für diesen Tag hatte man die [[Lewi|Ləwiyyim]] überall geholt, wo sie lebten. Viele Sänger wohnten in Dörfern rund um [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 12:27-29). Māʿay kam vielleicht aus einem davon.
 
 ## Siehe auch
 
 Das Haus: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], der Vater.
 
-Die Brüder: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Die Brüder: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] und [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Die Brüder: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-�
 ## Source
 
 4597 · מָעַי
+
+Nature : personne

@@ -22,7 +22,7 @@ Mais des guerriers du temps de [[Dawid|Dāwid]] sont appelés « *l'ʾĂḥō�
 
 Le plus connu est [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], fils de [[Dodo-pere-d-ʾElʿazar|Dōdō]], « *l'ʾĂḥōḥī* » (*1 Chroniques* 11:12). Il est l'un des trois premiers **gibbōřīm** de [[Dawid|Dāwid]], ses combattants les plus forts.
 
-Un jour, les [[Pelishtim|Pəlishtīm]] se rassemblent pour la guerre, et les hommes de [[Yisraʾel|Yisřāʾél]] se retirent. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] se lève et frappe, jusqu'à ce que sa main n'en puisse plus. ==Elle reste collée à l'épée.== Quand le peuple revient derrière lui, il n'y a plus qu'à ramasser le butin (*2 Samuel* 23:9-10).
+Un jour, les [[Pelishtim|Pəlishtīm]] se rassemblent pour la guerre, et les hommes de [[Yisraʾel|YisřāʾÉl]] se retirent. [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]] se lève et frappe, jusqu'à ce que sa main n'en puisse plus. ==Elle reste collée à l'épée.== Quand le peuple revient derrière lui, il n'y a plus qu'à ramasser le butin (*2 Samuel* 23:9-10).
 
 ## Deux autres guerriers
 
@@ -34,7 +34,7 @@ Un jour, les [[Pelishtim|Pəlishtīm]] se rassemblent pour la guerre, et les hom
 
 Sa maison : [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] son père.
 
-Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] et [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
+Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]] et [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]].
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Ses frères : [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿăm
 ## Source
 
 265 · אֲחוֹחַ
+
+Nature : personne

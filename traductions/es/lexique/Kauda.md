@@ -33,3 +33,5 @@ La gran isla vecina: [[Krete|Krētē]]. El peligro que temen: [[Surtis]]. La isl
 ## Source
 
 G2802 · Καῦδα
+
+Nature : lieu

@@ -47,7 +47,7 @@
 ほかに2人がこの名を持っています。
 
 - [[ʿAmminadav-aux-chars-dans-le-Cantique|ʿAmmīnādāv（ʿアㇺミーナーダーヴ）、雅歌の戦車の人]]
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（ʿアㇺミーナーダーヴ）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の子らの長]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv（ʿアㇺミーナーダーヴ）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の子らの長]]
 
 ## どうして分かるのか
 
@@ -62,3 +62,5 @@
 G284 · Ἀμιναδάβ
 
 この名を持つ人は何人もいます。5992番は、その全員に共通の番号です。
+
+Nature : personne

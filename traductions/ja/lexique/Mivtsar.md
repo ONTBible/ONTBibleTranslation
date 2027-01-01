@@ -27,3 +27,5 @@
 ## Source
 
 4014 · מִבְצָר
+
+Nature : personne

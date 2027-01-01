@@ -13,26 +13,26 @@
 
 ## Mit Zəřubbāvèl zurückgekehrt
 
-Als die ersten Verbannten aus [[Bavel|Bāvèl]] heimkehren, gehen **kohănīm** mit ihnen auf den Weg. Das sind die Männer, die im Heiligtum dienen. Das Buch nennt ihre Oberhäupter, und Yōyāřīv ist eines davon (*Nehemia* 12:6). Er steht zwischen [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] und [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
+Als die ersten Verbannten aus [[Bavel|Bāvèl]] heimkehren, gehen **kohănīm** mit ihnen auf den Weg. Das sind die Männer, die im Heiligtum dienen. Das Buch nennt ihre Oberhäupter, und Yōyāřīv ist eines davon (*Nehemia* 12:6). Er steht zwischen [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] und [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]].
 
 Eine Generation vergeht. Jede Familie hat ein neues Oberhaupt, und man sagt nun: „*für Yōyāřīv, [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]*“ (*Nehemia* 12:19). ==Der Name des Mannes ist zu dem seiner Familie geworden.==
 
-## Vater oder Nachbar von Yədaʿyāh?
+## Vater oder Nachbar von YədaʿYāh?
 
-Zwei Listen geben die **kohănīm** an, die in [[Yerushalayim|Yəřūshālayim]] wohnen. In der ersten liest man „[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]*, Sohn von Yōyāřīv, [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*“ (*Nehemia* 11:10). In der zweiten stehen drei Namen nebeneinander: „[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] *und [[Yehoyariv|Yəhōyāřīv]] und [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*“ (*1. Chronik* 9:10). Ist Yōyāřīv der Vater von [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] oder das Oberhaupt einer anderen Familie? Die beiden Texte stimmen nicht überein.
+Zwei Listen geben die **kohănīm** an, die in [[Yerushalayim|Yəřūshālayim]] wohnen. In der ersten liest man „[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]]*, Sohn von Yōyāřīv, [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*“ (*Nehemia* 11:10). In der zweiten stehen drei Namen nebeneinander: „[[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]] *und [[Yehoyariv|Yəhōyāřīv]] und [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*“ (*1. Chronik* 9:10). Ist Yōyāřīv der Vater von [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]] oder das Oberhaupt einer anderen Familie? Die beiden Texte stimmen nicht überein.
 
-Diese Namen gehörten schon zur Zeit von [[Dawid|Dāwid]] zusammen. Man hatte die Dienstfolge von vierundzwanzig Familien ausgelost: [[Yehoyariv|Yəhōyāřīv]] war als Erster gezogen worden, [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]] als Zweiter (*1. Chronik* 24:7).
+Diese Namen gehörten schon zur Zeit von [[Dawid|Dāwid]] zusammen. Man hatte die Dienstfolge von vierundzwanzig Familien ausgelost: [[Yehoyariv|Yəhōyāřīv]] war als Erster gezogen worden, [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]] als Zweiter (*1. Chronik* 24:7).
 
 ## Siehe auch
 
-Der Sohn: [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
+Der Sohn: [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
 - [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv, zu ʾIddō gesandt]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, Sohn von Zəkhařyāh]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, Sohn von ZəkhařYāh]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · יוֹיָרִיב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3114 gehört ihnen allen.
+
+Nature : personne

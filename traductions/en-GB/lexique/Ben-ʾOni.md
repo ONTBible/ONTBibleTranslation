@@ -48,3 +48,5 @@ The other *ʾōnī* of the corpus: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], t
 ## Source
 
 1126 · בֶּן־אוֹנִי
+
+Nature : personne

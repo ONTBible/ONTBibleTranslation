@@ -14,13 +14,13 @@
 
 ## Givʿōn（ギヴʿオーン）の、名のある母
 
-「[[Givʿon|Givʿōn]]（ギヴʿオーン）*には、[[Givʿon|Givʿōn]]（ギヴʿオーン）の父が住んでいた。その**ʾishshāh**（イッシャー）の名はMaʿăkhāh（マʿア˘ッハー）だった*」（*歴代誌上* 8:29）。町の「父」とは、ここでは、その町を開いた人、または治める人のことです。一つ目の箇所は、その人の名を挙げていません。二つ目の箇所は、[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）と呼んでいます（*歴代誌上* 9:35）。
+「[[Givʿon|Givʿōn]]（ギヴʿオーン）*には、[[Givʿon|Givʿōn]]（ギヴʿオーン）の父が住んでいた。その**ʾishshāh**（イッシャー）の名はMaʿăkhāh（マʿア˘ッハー）だった*」（*歴代誌上* 8:29）。町の「父」とは、ここでは、その町を開いた人、または治める人のことです。一つ目の箇所は、その人の名を挙げていません。二つ目の箇所は、[[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）と呼んでいます（*歴代誌上* 9:35）。
 
 二人の長子は[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）です。ほかの息子の中に、Qīsh（ʿキーㇱ）と[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）がいます。これは、王[[Shaʾul-fils-de-Qish|Shāʾūl]]（シャーウーㇽ゚）の一族の名です。ですからMaʿăkhāh（マʿア˘ッハー）は、彼の祖先の女性の一人かもしれません。けれども本文は、二つの家をはっきりとは結びつけていません。
 
 ## あわせて読む
 
-この人の**ʾīsh**（イーㇱ）：[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
+この人の**ʾīsh**（イーㇱ）：[[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）。
 
 子どもたち：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Baʿal-fils-de-Maʿakhah|Baʿal]]（バʿアㇽ゚）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
@@ -32,7 +32,7 @@
 - [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh（マʿア˘ッハー）、Kālév（カーレ゚ーヴ）の側女]]
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（マʿア˘ッハー）、Nāḥōř（ナーʿホーㇽ）の子]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（マʿア˘ッハー）、Talmay（タㇽ゚マィ）の娘]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviyyāh（ア˘ヴィッヤー）の母]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（マʿア˘ッハー）、ʾĂviYYāh（ア˘ヴィッヤー）の母]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（マʿア˘ッハー）、Ḥānān（ʿハーナーン）の親]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（マʿア˘ッハー）、Mākhīř（マーッヒーㇽ）のʾishshāh（イッシャー）]]
 
@@ -48,3 +48,5 @@
 — · מַעֲכָה
 
 この名を持つ人は何人もいます。4601番は、その全員に共通の番号です。
+
+Nature : personne

@@ -20,19 +20,19 @@ Als das Los für ihn fällt, liegt sein Anteil ==zwischen den Söhnen von [[Yehu
 
 Dreimal kommt der Text auf eine Eigenart dieses Stammes zurück: Seine Männer gebrauchen die linke Hand.
 
-Als [[Yisřāʾél]] unter [[Mōʾāv]] schreit, lässt **YHWH** [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] aufstehen, Sohn von [[Geraʾ-fils-de-Binyamin|Géřāʾ]], ==*bèn ha-yəmīnī*==, „*einen Mann, an seiner rechten Hand gebunden*“ (*ʾīsh ʾittéř yad-yəmīnō* / אִישׁ אִטֵּר יַד־יְמִינוֹ), *Richter* 3:15. Gewöhnlich versteht man: ==ein Linkshänder==. Die Septuaginta hat anders übersetzt, *amfoterodexios*, „mit beiden Händen geschickt“. In beiden Fällen sagt der Text es von einem Mann aus dem Stamm, der die Rechte in seinem Namen trägt.
+Als [[YisřāʾÉl]] unter [[Mōʾāv]] schreit, lässt **YHWH** [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] aufstehen, Sohn von [[Geraʾ-fils-de-Binyamin|Géřāʾ]], ==*bèn ha-yəmīnī*==, „*einen Mann, an seiner rechten Hand gebunden*“ (*ʾīsh ʾittéř yad-yəmīnō* / אִישׁ אִטֵּר יַד־יְמִינוֹ), *Richter* 3:15. Gewöhnlich versteht man: ==ein Linkshänder==. Die Septuaginta hat anders übersetzt, *amfoterodexios*, „mit beiden Händen geschickt“. In beiden Fällen sagt der Text es von einem Mann aus dem Stamm, der die Rechte in seinem Namen trägt.
 
 Und als sich der ganze Stamm zum Krieg sammelt, zählt der Text ==siebenhundert ausgesuchte Männer==, auch sie *ʾittéř yad-yəmīnō* genannt: „*jeder schleuderte den Stein auf ein Haar genau und verfehlte nicht*“ — *wə-loʾ yaḥătiʾ* (וְלֹא יַחֲטִא), *Richter* 20:16. Das Verb ist **ḥātāʾ**, das Ziel verfehlen, ==hier in seinem greifbarsten Sinn==: der Stein, der nicht danebengeht. *1. Chronik* 12:2 sagt es mit anderen Worten von seinen Bogenschützen, die zu [[Dāwid]] gekommen sind: Sie gebrauchten ==die rechte und die linke Hand==.
 
 ## Ein abgeschnittener Stamm, dann der erste König
 
-Diesen Krieg, den der letzten Kapitel von *Richter* (20-21), führen alle anderen Stämme gegen ihn. Es bleiben sechshundert Männer übrig, die sich vier Monate am Felsen von [[Rimmon-le-rocher|Řimmōn]] verbergen (*Richter* 20:47). Dann schreibt der Text, dass die Söhne von [[Yisraʾel|Yisřāʾél]] **nāḥam**ten ==gegenüber Binyāmin, ihrem Bruder== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), und dass sie sagten: „*ein Stamm ist heute von [[Yisraʾel|Yisřāʾél]] abgeschnitten*“ (*Richter* 21:6). Es ist das Verb, das einen im Innersten packt und neu nachdenken lässt.
+Diesen Krieg, den der letzten Kapitel von *Richter* (20-21), führen alle anderen Stämme gegen ihn. Es bleiben sechshundert Männer übrig, die sich vier Monate am Felsen von [[Rimmon-le-rocher|Řimmōn]] verbergen (*Richter* 20:47). Dann schreibt der Text, dass die Söhne von [[Yisraʾel|YisřāʾÉl]] **nāḥam**ten ==gegenüber Binyāmin, ihrem Bruder== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), und dass sie sagten: „*ein Stamm ist heute von [[Yisraʾel|YisřāʾÉl]] abgeschnitten*“ (*Richter* 21:6). Es ist das Verb, das einen im Innersten packt und neu nachdenken lässt.
 
-Und doch gibt dieser Stamm ==den ersten König==: [[Shaʾul-fils-de-Qish|Shāʾūl]], Sohn von [[Qīsh]], ein Mann aus Binyāmin (*1. Samuel* 9:1-2). Und er sagt es selbst vor [[Shemuʾel|Shəmūʾél]]: „*bin ich nicht ein* bèn-yəmīnī, *aus einem der kleinsten Stämme von [[Yisraʾel|Yisřāʾél]]?*“ (*1. Samuel* 9:21).
+Und doch gibt dieser Stamm ==den ersten König==: [[Shaʾul-fils-de-Qish|Shāʾūl]], Sohn von [[Qīsh]], ein Mann aus Binyāmin (*1. Samuel* 9:1-2). Und er sagt es selbst vor [[Shemuʾel|ShəmūʾÉl]]: „*bin ich nicht ein* bèn-yəmīnī, *aus einem der kleinsten Stämme von [[Yisraʾel|YisřāʾÉl]]?*“ (*1. Samuel* 9:21).
 
 ## Mit Yəhūdāh, bis nach dem Exil
 
-Als das Land sich teilt, bleibt Binyāmin bei [[Yehudah|Yəhūdāh]]: [[Reḥavʿam|Řəḥavʿām]] sammelt ==das ganze Haus von [[Yehudah|Yəhūdāh]] und den Stamm Binyāmin== (*1. Könige* 12:21). Auf seinem Gebiet wird [[Yirmeyahu|Yiřməyāhū]] geboren, „*von den* **kohănīm**, *die in [[ʿAnatot|ʿĂnāthōth]] waren, im Land Binyāmin*“ (*Jeremia* 1:1) — und an dem Tor, das seinen Namen trägt, wird er festgenommen (*Jeremia* 37:13). Und so kann nach dem Exil [[Mordekhai|Mořdŏkhay]] zugleich *yəhūdī* genannt werden und „*ein **ʾīsh** yəmīnī*“ — ein Mann aus Binyāmin (*Ester* 2:5).
+Als das Land sich teilt, bleibt Binyāmin bei [[Yehudah|Yəhūdāh]]: [[Reḥavʿam|Řəḥavʿām]] sammelt ==das ganze Haus von [[Yehudah|Yəhūdāh]] und den Stamm Binyāmin== (*1. Könige* 12:21). Auf seinem Gebiet wird [[Yirmeyahu|YiřməYāhū]] geboren, „*von den* **kohănīm**, *die in [[ʿAnatot|ʿĂnāthōth]] waren, im Land Binyāmin*“ (*Jeremia* 1:1) — und an dem Tor, das seinen Namen trägt, wird er festgenommen (*Jeremia* 37:13). Und so kann nach dem Exil [[Mordekhai|Mořdŏkhay]] zugleich *yəhūdī* genannt werden und „*ein **ʾīsh** yəmīnī*“ — ein Mann aus Binyāmin (*Ester* 2:5).
 
 Ein anderer [[Shaʾul-de-Tarsos|Shāʾūl]] wird den Namen des Königs tragen und sich zu demselben Stamm rechnen: [[Shaʾul-de-Tarsos|Shāʾūl]], „*aus dem Stamm Binyāmin*“ (*Römer* 11:1; *Philipper* 3:5).
 
@@ -64,3 +64,5 @@ Die, die aus ihm hervorgehen: [[Shaʾul-fils-de-Qish|Shāʾūl, Sohn von Qīsh]]
 G958 · Βενιαμίν
 
 Die Wörterbücher führen unter dieser Nummer drei Verwendungen des Namens auf. Am häufigsten, mehr als hundertdreißigmal, bezeichnet er den Stamm und sein Gebiet; etwa zwanzigmal den Mann; manchmal das Tor von Binyāmin in Yəřūshālayim.
+
+Nature : personne · peuple · lieu

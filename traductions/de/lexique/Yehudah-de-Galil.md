@@ -16,7 +16,7 @@
 
 Die Römer zählen die Bewohner des Landes. In diesem Augenblick steht Yəhūdāh auf, ein Mann aus [[Galil|Gālīl]], und zieht Leute hinter sich her (*Apostelgeschichte* 5:37).
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], ein Lehrer der *tōřāh*, erzählt es vor dem großen Rat von [[Yerushalayim|Yəřūshālayim]]. Er fügt es einem ersten Beispiel hinzu, dem von [[Teudas|Theudas]]. Auch Yəhūdāh kam um, und alle, die ihm folgten, wurden zerstreut. Der Text sagt nicht, wie er starb.
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], ein Lehrer der *tōřāh*, erzählt es vor dem großen Rat von [[Yerushalayim|Yəřūshālayim]]. Er fügt es einem ersten Beispiel hinzu, dem von [[Teudas|Theudas]]. Auch Yəhūdāh kam um, und alle, die ihm folgten, wurden zerstreut. Der Text sagt nicht, wie er starb.
 
 ## Auf Griechisch
 
@@ -54,3 +54,5 @@ Elf weitere Personen tragen ihn.
 G2455 · Ἰούδας
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

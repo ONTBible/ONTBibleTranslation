@@ -15,7 +15,7 @@ Más tarde, el historiador griego Heródoto conoce a unos *Tibarenos*, que pagan
 
 ## Dos nombres que andan juntos
 
-Tūvāl y [[Meshekh|Mèshèkh]] van casi siempre de dos en dos: en la tabla de los pueblos (*Génesis* 10:2), y luego en *Yəḥèzqéʾl*. Y Heródoto, que era griego, nombra también a los moscos y a los tibarenos uno al lado del otro. ==El texto hebreo y el historiador griego vieron a los mismos vecinos.==
+Tūvāl y [[Meshekh|Mèshèkh]] van casi siempre de dos en dos: en la tabla de los pueblos (*Génesis* 10:2), y luego en *YəḥèzqÉʾl*. Y Heródoto, que era griego, nombra también a los moscos y a los tibarenos uno al lado del otro. ==El texto hebreo y el historiador griego vieron a los mismos vecinos.==
 
 *Ezequiel* 27:13 los muestra en el mercado de [[Tsor|Tsoř]], con [[Yawan|Yāwān]]. Allí cambian objetos de bronce, y seres humanos: el texto dice *nèfèsh ʾādām*, «una **nèfèsh** de **ʾādām**». En 32:26 están acostados entre los muertos, ellos que hacían temblar a los vivos. En 38:2 marchan detrás de [[Gog-du-pays-de-Magog|Gōg]].
 
@@ -40,3 +40,5 @@ El nombre que se le parece, antes del **mabbūl**: [[Tuval-Qayin|Tūval-Qayin]].
 ## Source
 
 8422 · תֻּבַל
+
+Nature : personne · peuple

@@ -16,7 +16,7 @@
 
 Los dos cortejos han dado la vuelta a [[Yerushalayim|Yəřūshālayim]] por lo alto de la muralla, cada uno por su lado. Se reúnen en la casa de Dios. Allí hay siete **kohănīm** con trompetas, y ʾÈlyāqīm es el primero nombrado (*Nehemías* 12:41).
 
-Su nombre le va bien a ese día: se celebra una muralla que estaba por tierra y que se ha vuelto a poner en pie. [[ʾElyaqim|Otro ʾÈlyāqīm]] era el encargado del palacio en tiempos del rey [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Reyes* 18:18).
+Su nombre le va bien a ese día: se celebra una muralla que estaba por tierra y que se ha vuelto a poner en pie. [[ʾElyaqim|Otro ʾÈlyāqīm]] era el encargado del palacio en tiempos del rey [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Reyes* 18:18).
 
 ## El mismo nombre
 
@@ -24,7 +24,7 @@ Otras tres personas lo llevan.
 
 - [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm, hijo de ʾĂvīhūd]]
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, hijo de Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, hijo de Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, hijo de ḤilqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras tres personas lo llevan.
 — · אֶלְיָקִים
 
 Varias personas llevan este nombre; el número 471 es el de todas ellas.
+
+Nature : personne

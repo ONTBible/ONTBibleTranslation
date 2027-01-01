@@ -14,7 +14,7 @@
 
 ## Der Vater eines Mannes, der Angst hat
 
-Sein Sohn [[Balaq|Bālāq]] ist **mèlèkh** von [[Moʾav|Mōʾāv]]: Er herrscht über dieses Land. Er sieht das Volk [[Yisraʾel|Yisřāʾél]] in seiner Nähe lagern, und er hat Angst. Diese Menge, sagt man in [[Moʾav|Mōʾāv]], wird alles um uns herum abfressen, „*wie das Rind das Gras der Felder abfrisst*“ (*Numeri* 22:4).
+Sein Sohn [[Balaq|Bālāq]] ist **mèlèkh** von [[Moʾav|Mōʾāv]]: Er herrscht über dieses Land. Er sieht das Volk [[Yisraʾel|YisřāʾÉl]] in seiner Nähe lagern, und er hat Angst. Diese Menge, sagt man in [[Moʾav|Mōʾāv]], wird alles um uns herum abfressen, „*wie das Rind das Gras der Felder abfrisst*“ (*Numeri* 22:4).
 
 Da lässt [[Balaq|Bālāq]] von weit her [[Bilʿam|Bilʿām]] holen, damit er dieses Volk verflucht. Seine Boten sprechen im Namen von „[[Balaq|Bālāq]]*, Sohn von Tsippōř*“ (*Numeri* 22:16).
 
@@ -38,3 +38,5 @@ Der Sohn: [[Balaq|Bālāq]].
 ## Source
 
 6834 · צִפּוֹר
+
+Nature : personne

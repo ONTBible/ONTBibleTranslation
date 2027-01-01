@@ -27,3 +27,5 @@ D'autres personnes sont avec eux. Le verset ne dit pas s'ils se réunissaient ch
 G5378 · Φιλόλογος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φιλόλογος.
+
+Nature : personne

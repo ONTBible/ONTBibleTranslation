@@ -24,7 +24,7 @@ Un tal [[Shamhut|Shamhūth]] manda la tropa del quinto mes (*1 Crónicas* 27:8).
 
 Otras dos personas lo llevan.
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh, hijo de Řəʿūʾél]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh, hijo de ŘəʿūʾÉl]]
 - [[Shammah-le-Harari|Shammāh, el Hăřāřī]]
 
 ## Cómo lo sabemos
@@ -39,3 +39,5 @@ Otras dos personas lo llevan.
 — · שַׁמָּה
 
 Varias personas llevan este nombre; el número 8048 es el de todas ellas.
+
+Nature : personne

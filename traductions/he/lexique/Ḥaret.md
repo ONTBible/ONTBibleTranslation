@@ -33,3 +33,5 @@
 ## Source
 
 2802 · חֶרֶת
+
+Nature : lieu

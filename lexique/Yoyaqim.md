@@ -17,9 +17,9 @@
 
 ## Un temps qui porte son nom
 
-On date pourtant toute une liste par lui. « *Aux jours de Yōyāqīm* », chaque famille de **kohănīm** a un nouveau chef, et le livre les nomme l'un après l'autre (*Néhémie* 12:12). [[Merayah|Məřāyāh]] et [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] sont les premiers. Les pères étaient revenus de [[Bavel|Bāvèl]], et ce sont maintenant les fils qui servent.
+On date pourtant toute une liste par lui. « *Aux jours de Yōyāqīm* », chaque famille de **kohănīm** a un nouveau chef, et le livre les nomme l'un après l'autre (*Néhémie* 12:12). [[Merayah|Məřāyāh]] et [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]] sont les premiers. Les pères étaient revenus de [[Bavel|Bāvèl]], et ce sont maintenant les fils qui servent.
 
-Plus bas, le livre rapproche ses jours de ceux de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le gouverneur et d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le scribe (*Néhémie* 12:26). Son fils, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], lui succède.
+Plus bas, le livre rapproche ses jours de ceux de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] le gouverneur et d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le scribe (*Néhémie* 12:26). Son fils, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], lui succède.
 
 ## Voir aussi
 
@@ -35,3 +35,5 @@ Son fils : [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]].
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

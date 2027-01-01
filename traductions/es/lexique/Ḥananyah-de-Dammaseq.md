@@ -1,4 +1,4 @@
-# Ḥănanyāh de Dammèsèq
+# ḤănanYāh de Dammèsèq
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «**YHWH** ha mostrado su favor».
+(*ḤănanYāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «**YHWH** ha mostrado su favor».
 
 ## «He oído hablar de ese hombre»
 
-Ḥănanyāh es un discípulo de [[Dammeseq|Dammèsèq]]. El Señor lo llama en una visión: que se levante, vaya a la calle llamada Recta y pregunte por [[Shaʾul-de-Tarsos|Shāʾūl]], un hombre de [[Tarsos]].
+ḤănanYāh es un discípulo de [[Dammeseq|Dammèsèq]]. El Señor lo llama en una visión: que se levante, vaya a la calle llamada Recta y pregunte por [[Shaʾul-de-Tarsos|Shāʾūl]], un hombre de [[Tarsos]].
 
-Ḥănanyāh tiene miedo. ==[[Shaʾul-de-Tarsos|Shāʾūl]] ha venido con poder para arrestar a los discípulos de la ciudad.== Ḥănanyāh responde que le han contado todo el mal que ese hombre hizo en [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 9:13). El Señor insiste: ha elegido a [[Shaʾul-de-Tarsos|Shāʾūl]] para llevar su **shém** ante los **gōyim**, los otros pueblos, y ante reyes.
+ḤănanYāh tiene miedo. ==[[Shaʾul-de-Tarsos|Shāʾūl]] ha venido con poder para arrestar a los discípulos de la ciudad.== ḤănanYāh responde que le han contado todo el mal que ese hombre hizo en [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 9:13). El Señor insiste: ha elegido a [[Shaʾul-de-Tarsos|Shāʾūl]] para llevar su **shém** ante los **gōyim**, los otros pueblos, y ante reyes.
 
 ## «Shāʾūl, hermano mío»
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] está ciego desde hace tres días. Ḥănanyāh entra en la casa, pone las manos sobre él y lo llama «[[Shaʾul-de-Tarsos|Shāʾūl]]*, hermano*» (*Hechos de los Apóstoles* 9:17). Algo como escamas cae de los ojos de [[Shaʾul-de-Tarsos|Shāʾūl]]. Ve, se levanta y recibe la **təvīlāh**, la inmersión.
+[[Shaʾul-de-Tarsos|Shāʾūl]] está ciego desde hace tres días. ḤănanYāh entra en la casa, pone las manos sobre él y lo llama «[[Shaʾul-de-Tarsos|Shāʾūl]]*, hermano*» (*Hechos de los Apóstoles* 9:17). Algo como escamas cae de los ojos de [[Shaʾul-de-Tarsos|Shāʾūl]]. Ve, se levanta y recibe la **təvīlāh**, la inmersión.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] contará más tarde esa visita ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Presenta a Ḥănanyāh como un hombre fiel a la *tōřāh*, de quien todos los [[Ioudaioi|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] hablaban bien (*Hechos de los Apóstoles* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] contará más tarde esa visita ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Presenta a ḤănanYāh como un hombre fiel a la *tōřāh*, de quien todos los [[Ioudaioi|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] hablaban bien (*Hechos de los Apóstoles* 22:12).
 
 ## En griego
 
@@ -36,21 +36,21 @@ En *Hechos de los Apóstoles* se lo llama (*Hananias* / Ἁνανίας). El gri
 
 Otras quince personas lo llevan.
 
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, hijo de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, hijo de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, abuelo de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, el kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la familia de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compañero de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, hijo de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, hijo de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, hijo de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, abuelo de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, el kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -64,3 +64,5 @@ Otras quince personas lo llevan.
 G367 · Ἁνανίας
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

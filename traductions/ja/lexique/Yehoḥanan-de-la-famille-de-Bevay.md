@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yəhōḥānān* / יְהוֹחָנָן)（イェ˘ホーʿハーナーン）は「**YHWH**は好意を示した」という意味です。節の中で隣にいる[[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh]]（ʿハ˘ナンヤー）の名と、同じ意味です。二つの名は同じ語でできていて、順が逆なのです。
+(*Yəhōḥānān* / יְהוֹחָנָן)（イェ˘ホーʿハーナーン）は「**YHWH**は好意を示した」という意味です。節の中で隣にいる[[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh]]（ʿハ˘ナンヤー）の名と、同じ意味です。二つの名は同じ語でできていて、順が逆なのです。
 
 ## 一つの出来事に、二人のYəhōḥānān（イェ˘ホーʿハーナーン）
 
@@ -21,14 +21,14 @@
 
 ほかに8人がこの名を持っています。
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařyāh（ア˘マㇽヤー）の一族の人]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾĂmařYāh（ア˘マㇽヤー）の一族の人]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の軍の長]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʾÈlyāshīv（エㇽ゚ヤーシーヴ）の息子]]
-- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、Tōviyyāh（トーヴィッヤー）の息子]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān（イェ˘ホーʿハーナーン）、TōviYYāh（トーヴィッヤー）の息子]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān（イェ˘ホーʿハーナーン）、城壁の祝いにいた人]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（イェ˘ホーʿハーナーン）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の父]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān（イェ˘ホーʿハーナーン）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の父]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān（イェ˘ホーʿハーナーン）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@
 — · יְהוֹחָנָן
 
 この名を持つ人は何人もいます。3076番は、その全員に共通の番号です。
+
+Nature : personne

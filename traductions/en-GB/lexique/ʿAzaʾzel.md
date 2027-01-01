@@ -23,7 +23,7 @@ The ONT does not decide.
 
 The later stories chose: it is someone. In [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], ʿĂzāʾzél is one of the **ʿīřīn** who left their watch. He teaches people to make swords and shields, and also bracelets and eye makeup (*1 Enoch* 8:1).
 
-His punishment is like the rite. [[Rafaʾel|Řāfāʾél]] is ordered to bind his hands and feet and to throw him into an opening in the desert, under rough stones. “*Ascribe to him all the* **ḥattāʾth**” (*1 Enoch* 10:4-8). ==The desert, and everyone's burden on one alone.== Many scholars think that this story rereads the goat of *Leviticus*. The story itself does not say so.
+His punishment is like the rite. [[Rafaʾel|ŘāfāʾÉl]] is ordered to bind his hands and feet and to throw him into an opening in the desert, under rough stones. “*Ascribe to him all the* **ḥattāʾth**” (*1 Enoch* 10:4-8). ==The desert, and everyone's burden on one alone.== Many scholars think that this story rereads the goat of *Leviticus*. The story itself does not say so.
 
 In the *Ḥăzōn ʾAvřāhām*, he appears as an unclean bird, and comes to speak to [[ʾAvraham|ʾAvřāhām]] while he is making his offering.
 
@@ -36,7 +36,7 @@ Where the **shém** comes back: *Wa-yiqřāʾ* 16, the goat sent into the desert
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word is in it four times, all in Leviticus 16 (verses 8, 10 and 26).
-- [Babylonian Talmud, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), for the hard cliff. The same passage reports another reading: the goat repairs the wrong done by two fallen beings, ʿUzzāʾ and ʿĂzāʾél.
+- [Babylonian Talmud, *Yoma* 67b](https://www.sefaria.org/Yoma.67b), for the hard cliff. The same passage reports another reading: the goat repairs the wrong done by two fallen beings, ʿUzzāʾ and ʿĂzāʾÉl.
 - ==Klein==, etymological dictionary of Hebrew, and ==Ben-Yehuda==, *Thesaurus*, under עֲזָאזֵל, for the other readings. Ben-Yehuda notes that the origin has not been made clear.
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935), 1917, chapters 8 and 10.
 - [Andrei Orlov, *Azazel as the Celestial Scapegoat*](https://www.marquette.edu/maqom/azazelscapegoat.html), 2009, for the connection between the goat and the fallen being, and for the bird of the *Ḥăzōn ʾAvřāhām*.
@@ -46,3 +46,5 @@ Where the **shém** comes back: *Wa-yiqřāʾ* 16, the goat sent into the desert
 5799 · עֲזָאזֵל
 
 We read this name in *Leviticus* 16:8.
+
+Nature : messager

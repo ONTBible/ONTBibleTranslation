@@ -15,17 +15,17 @@
 
 ## Pray for us
 
-The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] does not listen to [[Yirmeyahu|Yiřməyāhū]], but he needs him. He sends him Yəhūkhal and the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] with this request: “*Pray then for us to **YHWH** our **ʾĔlohīm***” (*Jeremiah* 37:3). The army of [[Mitsrayim|Mitsřayim]] is approaching, and that of [[Bavel|Bāvèl]] has just lifted the siege. People hope that the danger is over.
+The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] does not listen to [[Yirmeyahu|YiřməYāhū]], but he needs him. He sends him Yəhūkhal and the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]] with this request: “*Pray then for us to **YHWH** our **ʾĔlohīm***” (*Jeremiah* 37:3). The army of [[Mitsrayim|Mitsřayim]] is approaching, and that of [[Bavel|Bāvèl]] has just lifted the siege. People hope that the danger is over.
 
 The answer is a disappointment: the people of [[Bavel|Bāvèl]] will come back and burn the city.
 
 ## Let him die
 
-Later, Yəhūkhal listens again to [[Yirmeyahu|Yiřməyāhū]], who tells all the people to go out and surrender. He is one of the four men who go and ask the **mèlèkh** for his death (*Jeremiah* 38:1-4). They succeed in having him handed over to them, and they lower him into a cistern full of mud.
+Later, Yəhūkhal listens again to [[Yirmeyahu|YiřməYāhū]], who tells all the people to go out and surrender. He is one of the four men who go and ask the **mèlèkh** for his death (*Jeremiah* 38:1-4). They succeed in having him handed over to them, and they lower him into a cistern full of mud.
 
 ## See also
 
-House: [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]], the father.
+House: [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh]], the father.
 
 ## How we know this
 
@@ -35,3 +35,5 @@ House: [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh]], the father.
 ## Source
 
 3081 · יְהוּכַל
+
+Nature : personne

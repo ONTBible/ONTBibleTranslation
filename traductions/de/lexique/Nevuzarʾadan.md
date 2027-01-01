@@ -23,17 +23,17 @@ Nəvūzařʾădān ist *řav tabbāḥīm*, Befehlshaber der Leibwache, im Diens
 
 ## Die, die gehen, und die, die bleiben
 
-Er führt die Bewohner, die in der Stadt geblieben waren, nach [[Bavel|Bāvèl]] (*2. Könige* 25:11). Er wählt auch Verantwortliche aus, darunter [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], den ersten der **kohănīm**. Er bringt sie zu seinem Herrn nach [[Rivlah|Řivlāh]], und man tötet sie.
+Er führt die Bewohner, die in der Stadt geblieben waren, nach [[Bavel|Bāvèl]] (*2. Könige* 25:11). Er wählt auch Verantwortliche aus, darunter [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], den ersten der **kohănīm**. Er bringt sie zu seinem Herrn nach [[Rivlah|Řivlāh]], und man tötet sie.
 
 Mit den Ärmsten, die nichts besaßen, macht er etwas anderes: „*Er gab ihnen Weinberge und Felder an jenem Tag*“ (*Jeremia* 39:10). Jemand muss das Land bebauen.
 
-## Er nimmt Yiřməyāhū die Fesseln ab
+## Er nimmt YiřməYāhū die Fesseln ab
 
-Sein **mèlèkh** hat ihm einen Befehl zu [[Yirmeyahu|Yiřməyāhū]] gegeben: Tu ihm nichts Böses und handle an ihm so, wie er es dir sagt (*Jeremia* 39:12).
+Sein **mèlèkh** hat ihm einen Befehl zu [[Yirmeyahu|YiřməYāhū]] gegeben: Tu ihm nichts Böses und handle an ihm so, wie er es dir sagt (*Jeremia* 39:12).
 
 In [[Ramah|Řāmāh]] liegt der **nāvīʾ** mitten unter den Gefangenen in Ketten. Nəvūzařʾădān lässt ihn kommen. Er, der Fremde, sagt ihm, dass **YHWH** getan hat, was er angekündigt hatte. Dann: „*Ich befreie dich heute von den Ketten an deinen Händen*“ (*Jeremia* 40:4).
 
-Er lässt ihm die Wahl: nach [[Bavel|Bāvèl]] kommen, wo er für ihn sorgen wird, oder bleiben. [[Yirmeyahu|Yiřməyāhū]] bleibt. Der Befehlshaber der Leibwache gibt ihm Vorräte und ein Geschenk und lässt ihn zu [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] gehen (*Jeremia* 40:5).
+Er lässt ihm die Wahl: nach [[Bavel|Bāvèl]] kommen, wo er für ihn sorgen wird, oder bleiben. [[Yirmeyahu|YiřməYāhū]] bleibt. Der Befehlshaber der Leibwache gibt ihm Vorräte und ein Geschenk und lässt ihn zu [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] gehen (*Jeremia* 40:5).
 
 ## Er kommt wieder
 
@@ -47,3 +47,5 @@ Vier Jahre später findet man ihn wieder im Land. Er führt noch siebenhundertf�
 ## Source
 
 5018 · נְבוּזַרְאֲדָן
+
+Nature : personne

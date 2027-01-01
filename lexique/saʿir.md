@@ -41,11 +41,11 @@ Le mot revient au temps des rois. [[Yarovʿam|Yāřovʿām]] « *établit pour 
 
 « Qu'il avait faits » porte-t-il sur les veaux seulement, ou aussi sur les **səʿīřīm** ? La phrase permet les deux. Dans un cas, les **səʿīřīm** sont des figures fabriquées, comme les veaux ; dans l'autre, des êtres qu'on sert. ==Le texte ne tranche pas.==
 
-Plusieurs savants les retrouvent encore à [[Yerushalayim|Yəřūshālayim]]. Le roi [[Yoʾshiyyahu|Yoʾshiyyāhū]] y abat « *les hauts lieux des portes* » (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Rois* 23:8. Avec les mêmes consonnes et d'autres points, on lirait *ha-səʿīřīm*, « les hauts lieux des velus ». C'est une proposition : le manuscrit pointe bien « portes ».
+Plusieurs savants les retrouvent encore à [[Yerushalayim|Yəřūshālayim]]. Le roi [[Yoʾshiyyahu|YoʾshiYYāhū]] y abat « *les hauts lieux des portes* » (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Rois* 23:8. Avec les mêmes consonnes et d'autres points, on lirait *ha-səʿīřīm*, « les hauts lieux des velus ». C'est une proposition : le manuscrit pointe bien « portes ».
 
 ### Dans les ruines
 
-Les deux derniers emplois sont chez [[Yeshaʿyahu|Yəshaʿyāhū]], et ce sont des scènes de ruines. Sur [[Bāvèl]] renversée : « *et des **səʿīřīm** y danseront* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Ésaïe* 13:21. Ils y voisinent avec les **tsiyyīm** et avec des bêtes dont on ne sait plus bien les noms.
+Les deux derniers emplois sont chez [[Yeshaʿyahu|YəshaʿYāhū]], et ce sont des scènes de ruines. Sur [[Bāvèl]] renversée : « *et des **səʿīřīm** y danseront* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Ésaïe* 13:21. Ils y voisinent avec les **tsiyyīm** et avec des bêtes dont on ne sait plus bien les noms.
 
 Sur [[ʾEdom|ʾĔdōm]] : « *et un **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à [[Botsrah|Botsřāh]], en [[ʾEdom|ʾĔdōm]] (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
 
@@ -67,6 +67,10 @@ Les premiers traducteurs grecs ont eux aussi choisi, et pas deux fois pareil. Da
 
 L'hébreu tient ce que le français sépare. C'est pourquoi l'ONT traduit le bouc, qui est une bête, et garde **sāʿīř** en hébreu ==là où le mot désigne ces êtres, et non la bête==.
 
+## Le pluriel
+
+Au pluriel : **səʿīřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 59 fois : 2 pour l'homme velu, 53 pour le bouc, 4 pour ces êtres (*Lévitique* 17:7, *2 Chroniques* 11:15, *Ésaïe* 13:21 et 34:14).
@@ -77,7 +81,7 @@ L'hébreu tient ce que le français sépare. C'est pourquoi l'ONT traduit le bou
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
+saʿir · we-saʿir · Saʿir
 
 ## Source
 

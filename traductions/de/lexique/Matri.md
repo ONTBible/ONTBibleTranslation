@@ -12,7 +12,7 @@
 
 ## Das Los
 
-[[Yisraʾel|Yisřāʾél]] will einen **mèlèkh**. [[Shemuʾel|Shəmūʾél]] versammelt das Volk in [[Mitspah|Mitspāh]] und wirft das Los. Es fällt auf den Stamm [[Binyamin|Binyāmin]]. In diesem Stamm ist es „*die Familie des Matřī*“. Dann, in dieser Familie, [[Shaʾul-fils-de-Qish|Shāʾūl]], der Sohn von [[Qish|Qīsh]] (*1. Samuel* 10:21). Man sucht ihn: Er hat sich beim Gepäck versteckt.
+[[Yisraʾel|YisřāʾÉl]] will einen **mèlèkh**. [[Shemuʾel|ShəmūʾÉl]] versammelt das Volk in [[Mitspah|Mitspāh]] und wirft das Los. Es fällt auf den Stamm [[Binyamin|Binyāmin]]. In diesem Stamm ist es „*die Familie des Matřī*“. Dann, in dieser Familie, [[Shaʾul-fils-de-Qish|Shāʾūl]], der Sohn von [[Qish|Qīsh]] (*1. Samuel* 10:21). Man sucht ihn: Er hat sich beim Gepäck versteckt.
 
 Matřī ist also der Name einer Familie, wohl der eines Vorfahren. Er kommt nirgends sonst vor, nicht einmal unter den Vorfahren von [[Shaʾul-fils-de-Qish|Shāʾūl]], die etwas weiter oben angegeben sind (*1. Samuel* 9:1).
 
@@ -25,3 +25,5 @@ Matřī ist also der Name einer Familie, wohl der eines Vorfahren. Er kommt nirg
 ## Source
 
 4309 · מַטְרִי
+
+Nature : peuple

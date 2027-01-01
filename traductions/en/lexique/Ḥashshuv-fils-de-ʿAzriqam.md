@@ -16,19 +16,19 @@
 
 ## The great-grandfather's verb
 
-In this family of [[Lewi|Ləwiyyim]], we read Ḥashshūv, son of [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], son of [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Chronicles* 9:14 and *Nehemiah* 11:15). Ḥashshūv and his grandfather have names drawn from the same verb, *ḥāshav*: to think, to count. The grandson was perhaps given a name that recalls the older man's. His own son, [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], is the first man of [[Lewi|Léwī]] named among the inhabitants of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]].
+In this family of [[Lewi|Ləwiyyim]], we read Ḥashshūv, son of [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], son of [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]] (*1 Chronicles* 9:14 and *Nehemiah* 11:15). Ḥashshūv and his grandfather have names drawn from the same verb, *ḥāshav*: to think, to count. The grandson was perhaps given a name that recalls the older man's. His own son, [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], is the first man of [[Lewi|Léwī]] named among the inhabitants of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]].
 
 ## See also
 
 House: [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], the father.
 
-Son: [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]].
+Son: [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, leader of the people under Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, leader of the people under NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv, son of Paḥath Mōʾāv]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv, neighbor of Binyāmin]]
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · חַשּׁוּב
 
 Several people bear this name; the number 2815 belongs to all of them.
+
+Nature : personne

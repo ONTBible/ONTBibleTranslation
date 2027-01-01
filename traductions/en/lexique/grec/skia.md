@@ -10,7 +10,7 @@
 
 A tree stops the sun, and you sit down under it: you are in its (*skia* / σκιά), its shade. The mustard seed grows big enough for “*the birds of the* **shāmayim** *to be able to shelter under its* skian” (*Mark* 4:32). In [[Yerushalayim|Yəřūshālayim]], people lay the sick in the streets so that when [[Kefaʾ|Kéfāʾ]] goes by, “*at least his* skia *may cover one of them*” (*Acts of the Apostles* 5:15).
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*tsél* / צֵל | *skia* / σκιά), shade or shadow, in 23 of the 33 uses compared. Seven times, the Hebrew has *tsalmāwèth*, another word for shadow, for which the Greek has “shadow of death”. That is the one you read in [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 9:1), and *Matthew* quotes it: a light has risen for those who are sitting “*in the land and the* skia *of death*” (*Matthew* 4:16).
+The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*tsél* / צֵל | *skia* / σκιά), shade or shadow, in 23 of the 33 uses compared. Seven times, the Hebrew has *tsalmāwèth*, another word for shadow, for which the Greek has “shadow of death”. That is the one you read in [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaiah* 9:1), and *Matthew* quotes it: a light has risen for those who are sitting “*in the land and the* skia *of death*” (*Matthew* 4:16).
 
 A shadow also tells you that a body is coming. What people eat and drink, the feasts, the new moons, the *shabbāth* are “*the* skia *of things to come, but the body belongs to the Anointed One*” (*Colossians* 2:17).
 

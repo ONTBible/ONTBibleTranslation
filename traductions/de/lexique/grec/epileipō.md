@@ -8,7 +8,7 @@
 
 Der Regen bleibt aus, und die Flüsse sinken. Die Hoffnung schwindet, und die Menschen stehen mit leeren Händen da. Im Griechischen heißt es dann, dass der Regen oder die Hoffnung sie (*epileipō* / ἐπιλείπω): ==Die Sache geht jemandem aus==. *Leipō*, das in diesem Verb steckt, heißt „lassen“.
 
-Der Brief an die Hebräer sagt es von der Zeit. Er hat gerade aus mehreren Leben voller Vertrauen erzählt, und es sind noch zu viele übrig: „*Denn die Zeit* epileipsei *mir, wenn ich erzählen wollte von* [[Gidʿon|Gidʿōn]], *von* [[Baraq|Bāřāq]], *von* [[Shimshon|Shimshōn]], *von* [[Yiftaḥ|Yiftāḥ]], *von* [[Dawid|Dāwid]] *und von* [[Shemuʾel|Shəmūʾél]] *und von den* **nəvīʾīm**“ (*Hebräer* 11:32).
+Der Brief an die Hebräer sagt es von der Zeit. Er hat gerade aus mehreren Leben voller Vertrauen erzählt, und es sind noch zu viele übrig: „*Denn die Zeit* epileipsei *mir, wenn ich erzählen wollte von* [[Gidʿon|Gidʿōn]], *von* [[Baraq|Bāřāq]], *von* [[Shimshon|Shimshōn]], *von* [[Yiftaḥ|Yiftāḥ]], *von* [[Dawid|Dāwid]] *und von* [[Shemuʾel|ShəmūʾÉl]] *und von den* **nəvīʾīm**“ (*Hebräer* 11:32).
 
 ## Woher wir das wissen
 

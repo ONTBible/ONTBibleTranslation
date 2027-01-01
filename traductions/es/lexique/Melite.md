@@ -39,3 +39,5 @@ El hombre que los acoge: [[Poplios|Poplios]]. El viajero: [[Shaʾul-de-Tarsos|Sh
 ## Source
 
 G3194 · Μελίτη
+
+Nature : lieu

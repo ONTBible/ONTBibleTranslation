@@ -17,7 +17,7 @@ English chooses according to the sentence. Some people ask “*with much* parakl
 
 ### The consolation awaited
 
-In [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is a man “*waiting for the* paraklēsis of [[Yisraʾel|Yisřāʾél]]” (*Luke* 2:25). The Septuagint, the Greek translation of the Hebrew Bible, allows few comparisons: eight uses. Half of them stand for Hebrew nouns from the family of *nāḥam*, “to console”, all in the **nəvīʾīm**.
+In [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] is a man “*waiting for the* paraklēsis of [[Yisraʾel|YisřāʾÉl]]” (*Luke* 2:25). The Septuagint, the Greek translation of the Hebrew Bible, allows few comparisons: eight uses. Half of them stand for Hebrew nouns from the family of *nāḥam*, “to console”, all in the **nəvīʾīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] makes a title of it: “**ʾĔlohīm** *of all* paraklēsis” (*2 Corinthians* 1:3). That letter alone holds eleven of the twenty-nine uses.
 

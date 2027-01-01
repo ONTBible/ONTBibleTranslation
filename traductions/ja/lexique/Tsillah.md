@@ -43,3 +43,5 @@
 ## Source
 
 6741 · צִלָּה
+
+Nature : personne

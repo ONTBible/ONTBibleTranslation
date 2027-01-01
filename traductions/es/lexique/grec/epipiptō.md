@@ -14,7 +14,7 @@ En los autores griegos, es también el verbo del ataque, de la tempestad, de la 
 
 ### El miedo y la **Řūaḥ**
 
-También el miedo le cae encima a la gente. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ve a un **malʾākh**, «*y el miedo* epepesen *sobre él*» (*Lucas* 1:12). La **Řūaḥ ha-Qodèsh** hace lo mismo: cae sobre todos los que escuchan a [[Kefaʾ|Kéfāʾ]], cuando todavía está hablando (*Hechos de los Apóstoles* 10:44). ==En esas frases, quien actúa es el miedo o la **Řūaḥ**, y el hombre recibe.==
+También el miedo le cae encima a la gente. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] ve a un **malʾākh**, «*y el miedo* epepesen *sobre él*» (*Lucas* 1:12). La **Řūaḥ ha-Qodèsh** hace lo mismo: cae sobre todos los que escuchan a [[Kefaʾ|Kéfāʾ]], cuando todavía está hablando (*Hechos de los Apóstoles* 10:44). ==En esas frases, quien actúa es el miedo o la **Řūaḥ**, y el hombre recibe.==
 
 ### El verbo hebreo
 

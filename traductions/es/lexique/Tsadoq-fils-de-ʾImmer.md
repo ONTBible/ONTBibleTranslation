@@ -13,7 +13,7 @@
 
 ## A lo largo de las casas
 
-Por el lado de oriente, cerca de la Puerta de los Caballos, las casas están próximas a la muralla. Cada uno levanta lo que ve desde su casa. Tsādōq repara «*frente a su casa*» (*Nehemías* 3:29). Viene después de los **kohănīm** y antes de [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], el guardián de una puerta. Así que probablemente él mismo es **kohén**. Otro [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], construye cerca de la Puerta del Pescado (*Nehemías* 3:4).
+Por el lado de oriente, cerca de la Puerta de los Caballos, las casas están próximas a la muralla. Cada uno levanta lo que ve desde su casa. Tsādōq repara «*frente a su casa*» (*Nehemías* 3:29). Viene después de los **kohănīm** y antes de [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]], el guardián de una puerta. Así que probablemente él mismo es **kohén**. Otro [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], construye cerca de la Puerta del Pescado (*Nehemías* 3:4).
 
 ## Ver también
 
@@ -23,7 +23,7 @@ Su casa: [[ʾImmer-pere-de-Tsadoq|ʾImméř]], su padre.
 
 Otras siete personas lo llevan.
 
-- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq, jefe del pueblo bajo NəḥèmYāh]]
 - [[Tsadoq-fils-d-Azor|Tsādōq, hijo de Azōr]]
 - [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq, hijo de Baʿănāʾ]]
 - [[Tsadoq-le-kohen-de-Dawid|Tsādōq, el kohén de Dāwid]]
@@ -42,3 +42,5 @@ Otras siete personas lo llevan.
 — · צָדוֹק
 
 Varias personas llevan este nombre; el número 6659 es el de todas ellas.
+
+Nature : personne

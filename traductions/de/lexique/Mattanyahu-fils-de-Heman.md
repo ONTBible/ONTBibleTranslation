@@ -1,4 +1,4 @@
-# Mattanyāhū, Sohn von Hémān
+# MattanYāhū, Sohn von Hémān
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*Mattanyāhū* / מַתַּנְיָהוּ) bedeutet „Gabe von Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*MattanYāhū* / מַתַּנְיָהוּ) bedeutet „Gabe von Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Zweiter Sohn, neunte Dienstabteilung
 
-[[Heman-le-chanteur|Hémān]] hat vierzehn Söhne, und der Text sagt, dass Gott sie ihm gegeben hat (*1. Chronik* 25:5). Einer von ihnen heißt eben „Gabe“. Es ist der zweite, Mattanyāhū. Seine Gruppe von zwölf Sängern hat die neunte Dienstabteilung (*1. Chronik* 25:16). Viel später hilft ein anderer [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], aus der Familie von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], das Haus von **YHWH** wieder herzurichten (*2. Chronik* 29:13).
+[[Heman-le-chanteur|Hémān]] hat vierzehn Söhne, und der Text sagt, dass Gott sie ihm gegeben hat (*1. Chronik* 25:5). Einer von ihnen heißt eben „Gabe“. Es ist der zweite, MattanYāhū. Seine Gruppe von zwölf Sängern hat die neunte Dienstabteilung (*1. Chronik* 25:16). Viel später hilft ein anderer [[Mattanyahu-descendant-d-ʾAsaf|MattanYāhū]], aus der Familie von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], das Haus von **YHWH** wieder herzurichten (*2. Chronik* 29:13).
 
 ## Siehe auch
 
 Das Haus: [[Heman-le-chanteur|Hémān]], der Vater.
 
-Die Brüder: [[Buqqiyyahu|Buqqiyyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
+Die Brüder: [[Buqqiyyahu|BuqqiYYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū, Nachkomme von ʾĀsāf]]
+- [[Mattanyahu-descendant-d-ʾAsaf|MattanYāhū, Nachkomme von ʾĀsāf]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · מַתַּנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4983 gehört ihnen allen.
+
+Nature : personne

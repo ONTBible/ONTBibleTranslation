@@ -32,3 +32,5 @@ The stopping place with almost the same name: [[Qadesh|Qādésh]]. The tribe: [[
 — · קֶדֶשׁ
 
 The number 6943 is also used for [[Qedesh-de-Naftali|Qèdèsh]] of [[Naftali|Naftālī]].
+
+Nature : lieu

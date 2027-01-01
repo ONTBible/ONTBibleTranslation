@@ -1,4 +1,4 @@
-# Yivnəyāh
+# YivnəYāh
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Yivnəyāh* / יִבְנְיָה). Der Name bedeutet „Yāh baut“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YivnəYāh* / יִבְנְיָה). Der Name bedeutet „Yāh baut“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein Name, der zum Augenblick passt
 
-Yivnəyāh wohnt nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]]. Es ist die Zeit, in der man die Mauern und die Häuser wieder aufrichtet. Der Zufall will es, dass sein Name vom Bauen spricht. Er ist Familienoberhaupt im Stamm [[Binyamin|Binyāmin]], und sein Vater ist [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1. Chronik* 9:8).
+YivnəYāh wohnt nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]]. Es ist die Zeit, in der man die Mauern und die Häuser wieder aufrichtet. Der Zufall will es, dass sein Name vom Bauen spricht. Er ist Familienoberhaupt im Stamm [[Binyamin|Binyāmin]], und sein Vater ist [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1. Chronik* 9:8).
 
-Am Ende desselben Verses steht ein fast gleicher Name, [[Yivniyyah|Yivniyyāh]]: der eines Vorfahren einer anderen Familie.
+Am Ende desselben Verses steht ein fast gleicher Name, [[Yivniyyah|YivniYYāh]]: der eines Vorfahren einer anderen Familie.
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Das Haus: [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]], der Vater.
 ## Source
 
 2997 · יִבְנְיָה
+
+Nature : personne

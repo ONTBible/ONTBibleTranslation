@@ -15,7 +15,7 @@ Un dios del mar enturbia las olas, un arado revuelve la tierra, alguien mezcla u
 
 ### Una ciudad, una asamblea
 
-También se remueve a la gente. Al anuncio de un rey recién nacido, «[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] etarakhthē, *y toda* [[Yerushalayim|Yəřūshālayim]] *con él*» (*Mateo* 2:3). El miedo no anda lejos: cuando [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se turba, le cae encima en la misma frase (*Lucas* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] emplea el verbo para los que perturban a los gálatas con otro anuncio (*Gálatas* 1:7).
+También se remueve a la gente. Al anuncio de un rey recién nacido, «[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] etarakhthē, *y toda* [[Yerushalayim|Yəřūshālayim]] *con él*» (*Mateo* 2:3). El miedo no anda lejos: cuando [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se turba, le cae encima en la misma frase (*Lucas* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] emplea el verbo para los que perturban a los gálatas con otro anuncio (*Gálatas* 1:7).
 
 ### Por dentro
 

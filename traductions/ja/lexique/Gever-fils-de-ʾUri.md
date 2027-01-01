@@ -33,3 +33,5 @@
 ## Source
 
 1398 · גֶּבֶר
+
+Nature : personne

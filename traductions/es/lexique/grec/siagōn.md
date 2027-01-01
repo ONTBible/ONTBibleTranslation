@@ -12,7 +12,7 @@
 
 La (*siagōn* / σιαγών) es primero un hueso: la mandíbula, la de un hombre, un buey, un camello. La palabra designa también la mejilla que la cubre.
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la escribe 7 de las 8 veces para (*ləḥī* / לְחִי | *siagōn* / σιαγών), la mandíbula. El hebreo ya conoce el golpe en ese sitio. [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] golpea a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] en la mejilla, y le pregunta por dónde pasó la **Řūaḥ** de **YHWH** para hablarle (*1 Reyes* 22:24).
+La Septuaginta, la traducción griega de la Biblia hebrea, la escribe 7 de las 8 veces para (*ləḥī* / לְחִי | *siagōn* / σιαγών), la mandíbula. El hebreo ya conoce el golpe en ese sitio. [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]] golpea a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] en la mejilla, y le pregunta por dónde pasó la **Řūaḥ** de **YHWH** para hablarle (*1 Reyes* 22:24).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de un golpe parecido: «*a quien te dé una bofetada en la* siagona *derecha, vuélvele también la otra*» (*Mateo* 5:39). *Lucas* 6:29 no dice cuál: «*Al que te golpea en la* siagona, *preséntale también la otra*».
 

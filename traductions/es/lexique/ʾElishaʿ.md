@@ -14,21 +14,21 @@
 
 ## Lo que el corpus hace con él
 
-Un hombre ara. Doce yuntas de bueyes avanzan delante de él, y él lleva la duodécima. [[ʾÉliyyāhū]] pasa, ==le echa encima su manto==, y el relato no recoge ni una palabra (*1 Reyes* 19:19).
+Un hombre ara. Doce yuntas de bueyes avanzan delante de él, y él lleva la duodécima. [[ʾÉliYYāhū]] pasa, ==le echa encima su manto==, y el relato no recoge ni una palabra (*1 Reyes* 19:19).
 
 La orden recibida en [[Ḥořév]] era ungirlo «**nāvīʾ** *en tu lugar*» (19:16). ==El texto no cuenta ninguna unción==: cuenta un manto. Y el hombre comprende. Mata a sus bueyes, cuece su carne con la madera del yugo, se la da de comer al pueblo, y se va detrás de aquel que lo ha cubierto (19:21). ==No se vuelve a arar con un arado que se ha quemado.==
 
 El día de la partida, tres veces su maestro le dice que se quede, tres veces él se niega. A la orilla del [[Yařdén]], pide *pī shənayim* (פִּי שְׁנַיִם) en su **řūaḥ** — ==la parte doble== (*2 Reyes* 2:9). Es la fórmula de *Deuteronomio* 21:17 — ==la parte que la ley da al hijo mayor==. No pide ser más grande que su maestro; pide ser ==su heredero==.
 
-La condición es ver. Un carro de fuego separa a los dos hombres, y ʾĔlīshāʿ grita: «*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|Yisřāʾél]] ū-fāřāshāw*» — ==padre mío, padre mío, carro de [[Yisřāʾél]] y sus jinetes== (2:12). Recoge el manto caído, golpea el agua y pregunta: «*¿dónde está **YHWH**, el **ʾĔlohīm** de [[ʾEliyyahu|ʾÉliyyāhū]]?*» Las aguas se abren (2:14).
+La condición es ver. Un carro de fuego separa a los dos hombres, y ʾĔlīshāʿ grita: «*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|YisřāʾÉl]] ū-fāřāshāw*» — ==padre mío, padre mío, carro de [[YisřāʾÉl]] y sus jinetes== (2:12). Recoge el manto caído, golpea el agua y pregunta: «*¿dónde está **YHWH**, el **ʾĔlohīm** de [[ʾEliyyahu|ʾÉliYYāhū]]?*» Las aguas se abren (2:14).
 
 Luego el corpus pone en fila sus actos, uno tras otro: el aceite de la viuda, el hijo de la [[Shunem|Shūnammīth]], la olla donde estaba la muerte (capítulo 4), las siete zambullidas de [[Naʿămān]] en el [[Yařdén]] (5:14), el hierro del hacha que sube a flote (6:6). En [[Dotan|Dothān]], un ejército rodea la ciudad por la mañana; su sirviente se asusta. ʾĔlīshāʿ pide solamente que le abran los ojos — ==y la montaña está llena de caballos y carros de fuego==, como los que había visto el día en que su maestro fue llevado (6:17).
 
-A él no se lo llevan: cae enfermo ==de la enfermedad de la que morirá==. El rey [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|Yisřāʾél]] baja a llorar sobre su rostro, y grita ==las mismas palabras== que ʾĔlīshāʿ había gritado cuando [[ʾEliyyahu|ʾÉliyyāhū]] se fue: *padre mío, padre mío, carro de [[Yisraʾel|Yisřāʾél]] y sus jinetes*. El discípulo recibe al morir la palabra que había dado (13:14).
+A él no se lo llevan: cae enfermo ==de la enfermedad de la que morirá==. El rey [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|YisřāʾÉl]] baja a llorar sobre su rostro, y grita ==las mismas palabras== que ʾĔlīshāʿ había gritado cuando [[ʾEliyyahu|ʾÉliYYāhū]] se fue: *padre mío, padre mío, carro de [[Yisraʾel|YisřāʾÉl]] y sus jinetes*. El discípulo recibe al morir la palabra que había dado (13:14).
 
 Y el relato añade una cosa, sin comentarla: un muerto arrojado a toda prisa en su tumba toca sus huesos, ==y se levanta sobre sus pies== (13:21).
 
-En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita en [[Natsrat|Nātsəřath]]: había muchos hombres con *tsāřaʿath* en [[Yisraʾel|Yisřāʾél]] en tiempos del **nāvīʾ** ʾĔlīshāʿ, ==y ninguno fue vuelto **tāhōř**, sino [[Naʿaman|Naʿămān]] el arameo== (*Lucas* 4:27).
+En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita en [[Natsrat|Nātsəřath]]: había muchos hombres con *tsāřaʿath* en [[Yisraʾel|YisřāʾÉl]] en tiempos del **nāvīʾ** ʾĔlīshāʿ, ==y ninguno fue vuelto **tāhōř**, sino [[Naʿaman|Naʿămān]] el arameo== (*Lucas* 4:27).
 
 ## En griego
 
@@ -40,7 +40,7 @@ En hebreo, el nombre habla de liberación. El griego ya no deja oírlo.
 
 ## Ver también
 
-Su maestro: [[ʾÉliyyāhū]]. Su sirviente: [[Géḥăzī]]. Aquel a quien hace lavarse: [[Naʿămān]]. Aquel a quien hace ungir: [[Yéhūʾ]]. Sus lugares: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], el [[Yařdén]].
+Su maestro: [[ʾÉliYYāhū]]. Su sirviente: [[Géḥăzī]]. Aquel a quien hace lavarse: [[Naʿămān]]. Aquel a quien hace ungir: [[Yéhūʾ]]. Sus lugares: [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], el [[Yařdén]].
 
 No confundir con [[ʾĔlīshāh]], hijo de [[Yāwān]] — una he al final, allí donde este nombre lleva una ayin.
 
@@ -55,3 +55,5 @@ No confundir con [[ʾĔlīshāh]], hijo de [[Yāwān]] — una he al final, all�
 
 477 · אֱלִישָׁע
 G1666 · Ἐλισαῖος
+
+Nature : personne

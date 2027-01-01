@@ -29,3 +29,5 @@ Die Geschwister: [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]]
 ## Source
 
 3475 · יֵשֶׁר
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 To know, along with another person, what he has done: that is (*sunoida* / σύνοιδα). The word joins *sun*, “with”, and *oida*, “to know”. Among the Greeks, this is in particular the position of a witness: he was in the know, he can speak for or against.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] has sold a piece of land and keeps part of the price for himself, “*his wife also* suneiduiēs *it*” (*Acts of the Apostles* 5:2). [[Shappiraʾ|Shappīřāʾ]] knew about it. Further on, [[Kefaʾ|Kéfāʾ]] even reproaches her with having agreed on it with her husband (*Acts of the Apostles* 5:9).
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] has sold a piece of land and keeps part of the price for himself, “*his wife also* suneiduiēs *it*” (*Acts of the Apostles* 5:2). [[Shappiraʾ|Shappīřāʾ]] knew about it. Further on, [[Kefaʾ|Kéfāʾ]] even reproaches her with having agreed on it with her husband (*Acts of the Apostles* 5:9).
 
 You can also be ==your own witness==, aware of what you yourself have done. [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*I* sunoida *nothing against myself, but that is not why I am recognized as* **tsaddīq**; *the one who examines me is the Lord*” (*1 Corinthians* 4:4).
 

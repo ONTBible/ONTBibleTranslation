@@ -1,4 +1,4 @@
-# ʾŪřiyyāhū
+# ʾŪřiYYāhū
 
 ## Aussprache
 
@@ -12,23 +12,23 @@
 
 ## Der **Shém**
 
-(*ʾŪřiyyāhū* / אוּרִיָּהוּ) bedeutet „mein Licht ist **YHWH**“ oder „Flamme von **YHWH**“.
+(*ʾŪřiYYāhū* / אוּרִיָּהוּ) bedeutet „mein Licht ist **YHWH**“ oder „Flamme von **YHWH**“.
 
-## Dieselben Worte wie Yiřməyāhū
+## Dieselben Worte wie YiřməYāhū
 
-ʾŪřiyyāhū kommt aus [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Er spricht im Namen von **YHWH** gegen [[Yerushalayim|Yəřūshālayim]] und gegen das Land, „*ganz nach den Worten von [[Yirmeyahu|Yiřməyāhū]]*“ (*Jeremia* 26:20).
+ʾŪřiYYāhū kommt aus [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Er spricht im Namen von **YHWH** gegen [[Yerushalayim|Yəřūshālayim]] und gegen das Land, „*ganz nach den Worten von [[Yirmeyahu|YiřməYāhū]]*“ (*Jeremia* 26:20).
 
-Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hört ihn, mit seinen **gibbōřīm**, seinen Kriegern, und seinen **sāřīm**, seinen hohen Amtsträgern. Er will ihn töten. ʾŪřiyyāhū erfährt es, bekommt Angst und flieht nach [[Mitsrayim|Mitsřayim]].
+Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hört ihn, mit seinen **gibbōřīm**, seinen Kriegern, und seinen **sāřīm**, seinen hohen Amtsträgern. Er will ihn töten. ʾŪřiYYāhū erfährt es, bekommt Angst und flieht nach [[Mitsrayim|Mitsřayim]].
 
 ## Zurückgeholt, um zu sterben
 
 Die Grenze schützt ihn nicht. Der **mèlèkh** schickt ihm Männer nach, angeführt von [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Sie holen ihn aus [[Mitsrayim|Mitsřayim]] heraus und bringen ihn zurück. [[Yehoyaqim|Yəhōyāqīm]] erschlägt ihn mit dem Schwert und lässt seinen Leichnam in die Gräber der einfachen Leute werfen (*Jeremia* 26:23).
 
-Die Erzählung steht dort, um zu zeigen, was [[Yirmeyahu|Yiřməyāhū]] riskierte. Er sagte dasselbe, zu demselben König. ==Der eine ist gestorben, der andere hat gelebt, weil ein mächtiger Mann, [[ʾAḥiqam|ʾĂḥīqām]], ihn geschützt hat.==
+Die Erzählung steht dort, um zu zeigen, was [[Yirmeyahu|YiřməYāhū]] riskierte. Er sagte dasselbe, zu demselben König. ==Der eine ist gestorben, der andere hat gelebt, weil ein mächtiger Mann, [[ʾAḥiqam|ʾĂḥīqām]], ihn geschützt hat.==
 
 ## Siehe auch
 
-Das Haus: [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]], der Vater.
+Das Haus: [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū]], der Vater.
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Das Haus: [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]], der Vater.
 — · אוּרִיָּהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 223 gehört ihnen allen.
+
+Nature : personne

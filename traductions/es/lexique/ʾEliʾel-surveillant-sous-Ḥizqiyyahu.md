@@ -1,4 +1,4 @@
-# ʾĔlīʾél, supervisor bajo Ḥizqiyyāhū
+# ʾĔlīʾÉl, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -8,23 +8,23 @@
 
 ## El **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es **ʾÉl**».
+(*ʾĔlīʾÉl* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es **ʾÉl**».
 
 ## Lo que hay que vigilar
 
-Los dones se han puesto a resguardo en las salas del Templo. Deben alimentar a los **kohănīm** y a los [[Lewi|Ləwiyyim]], que no recibieron territorio como las otras tribus. Hacen falta, pues, hombres de confianza para guardarlos. ʾĔlīʾél es el séptimo de los diez elegidos (*2 Crónicas* 31:13). Su jefe directo es [[Konanyahu|Kōnanyāhū]]. No se conoce ni a su padre ni a su familia.
+Los dones se han puesto a resguardo en las salas del Templo. Deben alimentar a los **kohănīm** y a los [[Lewi|Ləwiyyim]], que no recibieron territorio como las otras tribus. Hacen falta, pues, hombres de confianza para guardarlos. ʾĔlīʾÉl es el séptimo de los diez elegidos (*2 Crónicas* 31:13). Su jefe directo es [[Konanyahu|KōnanYāhū]]. No se conoce ni a su padre ni a su familia.
 
 ## El mismo nombre
 
 Otras siete personas lo llevan.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél de la tribu de Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, jefe de los hijos de Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, hijo de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, hijo de Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř nombrado con ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, el Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, séptimo de los jefes de Gād]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl de la tribu de Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, jefe de los hijos de Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, hijo de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, hijo de Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř nombrado con ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, el Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, séptimo de los jefes de Gād]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras siete personas lo llevan.
 — · אֱלִיאֵל
 
 Varias personas llevan este nombre; el número 447 es el de todas ellas.
+
+Nature : personne

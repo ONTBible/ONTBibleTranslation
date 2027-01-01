@@ -1,4 +1,4 @@
-# Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人
+# YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、ʾĂdonīqām（ア˘ドニーʿカーㇺ）の一族の人
 
 ## 発音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yəʿīʾél* / יְעִיאֵל)（イェ˘ʿイーエーㇽ゚）。この名の意味は分かっていません。終わりは**ʾÉl**（エーㇽ゚）、神の名の一つです。
+(*YəʿīʾÉl* / יְעִיאֵל)（イェ˘ʿイーエーㇽ゚）。この名の意味は分かっていません。終わりは**ʾÉl**（エーㇽ゚）、神の名の一つです。
 
 ## 六十人に三人の長
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の一覧は、ふつう一つの家に長を一人だけ挙げます。[[ʾAdoniqam|ʾĂdonīqām]]（ア˘ドニーʿカーㇺ）の家には三人いて、本文はわざわざそれを断っています。「*その名は次のとおりである*」（*エズラ記* 8:13）。Yəʿīʾél（イェ˘ʿイーエーㇽ゚）は真ん中、[[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]（エ˘リ゚ーフェレ゚ㇳ）と[[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]]（シェ˘マʿァヤー）の間に挙げられています。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の一覧は、ふつう一つの家に長を一人だけ挙げます。[[ʾAdoniqam|ʾĂdonīqām]]（ア˘ドニーʿカーㇺ）の家には三人いて、本文はわざわざそれを断っています。「*その名は次のとおりである*」（*エズラ記* 8:13）。YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）は真ん中、[[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]]（エ˘リ゚ーフェレ゚ㇳ）と[[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]]（シェ˘マʿァヤー）の間に挙げられています。
 
 彼らの一団は小さく、六十人です。この三人については、父の名が記されていません。
 
@@ -22,14 +22,14 @@
 
 ほかに8人がこの名を持っています。
 
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Řəʾūvén（レ˘ウーヴェーン）の部族の長の一人]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Mattanyāh（マッタンヤー）の息子]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、Ḥōthām（ʿホーサ゚ーㇺ）の息子]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、門番で竪琴の奏者]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél（イェ˘ʿイーエーㇽ゚）、ʿUzziyyāhū（ʿウッズィッヤーフー）の書記]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、Nəvō（ネ˘ヴォー）の一族の人]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、Řəʾūvén（レ˘ウーヴェーン）の部族の長の一人]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、ʾĔlītsāfān（エ˘リ゚ーツァーファーン）の子孫]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、MattanYāh（マッタンヤー）の息子]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、Ḥōthām（ʿホーサ゚ーㇺ）の息子]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、門番で竪琴の奏者]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）、ʿUzziYYāhū（ʿウッズィッヤーフー）の書記]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · יְעִיאֵל
 
 この名を持つ人は何人もいます。3273番は、その全員に共通の番号です。
+
+Nature : personne

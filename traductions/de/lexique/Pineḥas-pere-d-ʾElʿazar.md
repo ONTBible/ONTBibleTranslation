@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · פִּינְחָס
 
 Mehrere Personen tragen diesen Namen; die Nummer 6372 gehört ihnen allen.
+
+Nature : personne

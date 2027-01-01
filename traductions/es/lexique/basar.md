@@ -17,7 +17,7 @@ Pero cuando lees «la carne» en una Biblia en español, quizá oyes otra cosa: 
 
 ## Tú, en cuanto que pasas
 
-El texto sí pone el ==bāsāř== frente a algo, pero no frente a tu alma. Lo pone frente a la fuerza de lo que no muere. [[Yeshaʿyahu|Yəshaʿyāhū]] dice de los ejércitos de [[Mitsrayim|Mitsřayim]]: «*sus caballos son* bāsāř *y no* **řūaḥ**» (Isaías 31:3). Los caballos no han hecho nada malo. Son ==frágiles==, y en eso uno no se apoya.
+El texto sí pone el ==bāsāř== frente a algo, pero no frente a tu alma. Lo pone frente a la fuerza de lo que no muere. [[Yeshaʿyahu|YəshaʿYāhū]] dice de los ejércitos de [[Mitsrayim|Mitsřayim]]: «*sus caballos son* bāsāř *y no* **řūaḥ**» (Isaías 31:3). Los caballos no han hecho nada malo. Son ==frágiles==, y en eso uno no se apoya.
 
 Otro versículo lo dice de nosotros: **YHWH** «*se acordó de que eran* bāsāř, *un soplo que se va y no vuelve*» (Salmos 78:39).
 

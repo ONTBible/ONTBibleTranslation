@@ -44,3 +44,5 @@ L'autre bord de la fonderie : [[Sukkot|Sukkōth]]. Celui qui fond le bronze : [[
 ## Source
 
 6891 · צָרְתָן
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, tañedor de lira bajo Dāwid
+# ʿĂzazYāhū, tañedor de lira bajo Dāwid
 
 ## Pronunciación
 
@@ -10,18 +10,18 @@
 
 ## El **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) significa «**YHWH** es fuerte». Termina en Yāhū, una forma corta de **YHWH**.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) significa «**YHWH** es fuerte». Termina en Yāhū, una forma corta de **YHWH**.
 
 ## El nombre que faltaba
 
-Se elige a catorce músicos del segundo rango para el arca de **YHWH** (*1 Crónicas* 15:18). ʿĂzazyāhū no está en esa lista. Tres versículos más adelante se reparten los instrumentos: ocho arpas y seis liras, es decir, otra vez catorce hombres. Esta vez ʿĂzazyāhū está, el último de los que tocan la lira (*1 Crónicas* 15:21). Es [[Ben-musicien-du-coffre|Bén]] quien ha desaparecido. ¿Reemplaza uno al otro? El texto no lo dice.
+Se elige a catorce músicos del segundo rango para el arca de **YHWH** (*1 Crónicas* 15:18). ʿĂzazYāhū no está en esa lista. Tres versículos más adelante se reparten los instrumentos: ocho arpas y seis liras, es decir, otra vez catorce hombres. Esta vez ʿĂzazYāhū está, el último de los que tocan la lira (*1 Crónicas* 15:21). Es [[Ben-musicien-du-coffre|Bén]] quien ha desaparecido. ¿Reemplaza uno al otro? El texto no lo dice.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, padre de Hōshéaʿ]]
-- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, supervisor bajo Ḥizqiyyāhū]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, padre de Hōshéaʿ]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazYāhū, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · עֲזַזְיָהוּ
 
 Varias personas llevan este nombre; el número 5812 es el de todas ellas.
+
+Nature : personne

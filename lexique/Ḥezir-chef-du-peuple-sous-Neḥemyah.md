@@ -1,4 +1,4 @@
-# Ḥézīř, chef du peuple sous Nəḥèmyāh
+# Ḥézīř, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · חֵזִיר
 
 Plusieurs personnes portent ce nom ; le numéro 2387 est le leur à toutes.
+
+Nature : personne

@@ -15,17 +15,17 @@
 
 ## Una carta en el equipaje
 
-El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envía a ʾÈlʿāsāh a [[Bavel|Bāvèl]], ante [[Nevukhadnettsar|Nəvūkhadnètstsař]], con [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] aprovecha el viaje. Les confía una carta para los de [[Yehudah|Yəhūdāh]] que ya han sido llevados allí (*Jeremías* 29:3).
+El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] envía a ʾÈlʿāsāh a [[Bavel|Bāvèl]], ante [[Nevukhadnettsar|Nəvūkhadnètstsař]], con [[Gemaryah|GəmařYāh]]. [[Yirmeyahu|YiřməYāhū]] aprovecha el viaje. Les confía una carta para los de [[Yehudah|Yəhūdāh]] que ya han sido llevados allí (*Jeremías* 29:3).
 
 La carta sorprende. Construyan casas, planten huertos, casen a sus hijos. Busquen el **shālōm** de la ciudad donde están, es decir, que nada le falte.
 
-El padre de ʾÈlʿāsāh, si se trata realmente del escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], tiene varios hijos en la corte, y otros dos salen también en defensa de [[Yirmeyahu|Yiřməyāhū]] o de su libro.
+El padre de ʾÈlʿāsāh, si se trata realmente del escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], tiene varios hijos en la corte, y otros dos salen también en defensa de [[Yirmeyahu|YiřməYāhū]] o de su libro.
 
 ## Ver también
 
 Su casa: [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], su padre.
 
-Sus hermanos: [[ʾAḥiqam|ʾĂḥīqām]] y [[Gemaryahu|Gəmařyāhū]].
+Sus hermanos: [[ʾAḥiqam|ʾĂḥīqām]] y [[Gemaryahu|GəmařYāhū]].
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otras tres personas lo llevan.
 — · אֶלְעָשָׂה
 
 Varias personas llevan este nombre; el número 501 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shəvūʾél, Sohn von Géřəshom
+# ShəvūʾÉl, Sohn von Géřəshom
 
 ## Aussprache
 
@@ -12,15 +12,15 @@
 
 ## Der **Shém**
 
-(*Shəvūʾél* / שְׁבוּאֵל): Man weiß nicht recht, was dieser Name bedeutet. Er endet mit **ʾÉl**, einem Namen Gottes. Man schreibt ihn auch Shūvāʾél (*1. Chronik* 24:20).
+(*ShəvūʾÉl* / שְׁבוּאֵל): Man weiß nicht recht, was dieser Name bedeutet. Er endet mit **ʾÉl**, einem Namen Gottes. Man schreibt ihn auch ShūvāʾÉl (*1. Chronik* 24:20).
 
 ## Die Familie von Moshèh
 
-[[Mosheh|Moshèh]] hat zwei Söhne, [[Gereshom-fils-de-Mosheh|Géřəshom]] und [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. Die Söhne seines Bruders [[ʾAharon|ʾAhăřon]] sind **kohănīm**: Sie dienen am Altar. Die von [[Mosheh|Moshèh]] nicht. Sie werden zu den übrigen [[Lewi|Ləwiyyim]] gezählt (*1. Chronik* 23:14). Shəvūʾél ist „*das Oberhaupt*“ der Söhne von [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1. Chronik* 23:16).
+[[Mosheh|Moshèh]] hat zwei Söhne, [[Gereshom-fils-de-Mosheh|Géřəshom]] und [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. Die Söhne seines Bruders [[ʾAharon|ʾAhăřon]] sind **kohănīm**: Sie dienen am Altar. Die von [[Mosheh|Moshèh]] nicht. Sie werden zu den übrigen [[Lewi|Ləwiyyim]] gezählt (*1. Chronik* 23:14). ShəvūʾÉl ist „*das Oberhaupt*“ der Söhne von [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1. Chronik* 23:16).
 
 ## Verantwortlich für die Schätze
 
-[[Dawid|Dāwid]] lässt die Schätze des Hauses von **YHWH** bewachen und alles, was man ihm gegeben hat. Shəvūʾél wird über die Wächter gesetzt (*1. Chronik* 26:24). Der Vers erinnert daran, woher er kommt: „*Sohn von [[Gereshom-fils-de-Mosheh|Géřəshom]], Sohn von [[Mosheh|Moshèh]]*“.
+[[Dawid|Dāwid]] lässt die Schätze des Hauses von **YHWH** bewachen und alles, was man ihm gegeben hat. ShəvūʾÉl wird über die Wächter gesetzt (*1. Chronik* 26:24). Der Vers erinnert daran, woher er kommt: „*Sohn von [[Gereshom-fils-de-Mosheh|Géřəshom]], Sohn von [[Mosheh|Moshèh]]*“.
 
 Und doch liegen Jahrhunderte zwischen [[Mosheh|Moshèh]] und [[Dawid|Dāwid]]. „Sohn“ kann hier „Nachkomme“ bedeuten. Es kann auch sein, dass der Name der der ganzen Familie ist. Der Text gibt es nicht genauer an.
 
@@ -28,13 +28,13 @@ Und doch liegen Jahrhunderte zwischen [[Mosheh|Moshèh]] und [[Dawid|Dāwid]]. �
 
 Das Haus: [[Gereshom-fils-de-Mosheh|Géřəshom]], der Vater.
 
-Der Sohn: [[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū]].
+Der Sohn: [[Yeḥdeyahu-fils-de-Shevuʾel|YèḥdəYāhū]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Shevuʾel-fils-de-Heman|Shəvūʾél, Sohn von Hémān]]
+- [[Shevuʾel-fils-de-Heman|ShəvūʾÉl, Sohn von Hémān]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Eine weitere Person trägt ihn.
 — · שְׁבוּאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 7619 gehört ihnen allen.
+
+Nature : personne

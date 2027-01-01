@@ -17,13 +17,13 @@
 
 [[Mered|Mèřèd]]（麦咧德）有两个妻子。一个来自 [[Mitsrayim|Mitsřayim]]（米茨喇易姆），另一个是本地人。为了不把她们弄混，文本写的是“*他的 **ʾishshāh**（以什沙¯°），那位 Yəhudiyyāh*（耶胡迪伊雅¯°）”（*历代志上* 4:18）。多了“那位”这个冠词，可见这大概不是她的真名。真名没有留下来。
 
-她有三个儿子，[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|Yəqūthīʾél]]（耶窟¯锡¯埃勒）。每一个都被称为一座城的父亲。
+她有三个儿子，[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|YəqūthīʾÉl]]（耶窟¯锡¯埃勒）。每一个都被称为一座城的父亲。
 
 ## 另见
 
 **ʾīsh**（以¯什）：[[Mered|Mèřèd]]（麦咧德）。
 
-儿女：[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|Yəqūthīʾél]]（耶窟¯锡¯埃勒）。
+儿女：[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|YəqūthīʾÉl]]（耶窟¯锡¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 3057 · יְהֻדִיָּה
+
+Nature : personne

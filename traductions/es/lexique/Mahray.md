@@ -30,3 +30,5 @@ Otro hombre de [[Netofah|Nətofāh]] es nombrado justo después de él, [[Ḥele
 ## Source
 
 4121 · מַהְרַי
+
+Nature : personne

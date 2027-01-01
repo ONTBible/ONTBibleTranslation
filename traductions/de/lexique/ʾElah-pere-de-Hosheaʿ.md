@@ -13,13 +13,13 @@
 
 ## Der Vater des letzten Königs
 
-ʾÉlāh hat einen Sohn, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. Dieser tötet den **mèlèkh** [[Peqaḥ|Pèqaḥ]] und herrscht an seiner Stelle über [[Yisraʾel|Yisřāʾél]] (*2. Könige* 15:30). Er wird der Letzte sein, der in [[Shomron|Shoməřōn]] herrscht.
+ʾÉlāh hat einen Sohn, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. Dieser tötet den **mèlèkh** [[Peqaḥ|Pèqaḥ]] und herrscht an seiner Stelle über [[Yisraʾel|YisřāʾÉl]] (*2. Könige* 15:30). Er wird der Letzte sein, der in [[Shomron|Shoməřōn]] herrscht.
 
-Der Name des Vaters begleitet den Sohn in den amtlichen Zeitangaben. Er eröffnet die Erzählung seiner Herrschaft (*2. Könige* 17:1). Dann dient er dazu, die von [[Ḥizqiyyahu|Ḥizqiyyāhū]] in [[Yerushalayim|Yəřūshālayim]] einzuordnen (*2. Könige* 18:1).
+Der Name des Vaters begleitet den Sohn in den amtlichen Zeitangaben. Er eröffnet die Erzählung seiner Herrschaft (*2. Könige* 17:1). Dann dient er dazu, die von [[Ḥizqiyyahu|ḤizqiYYāhū]] in [[Yerushalayim|Yəřūshālayim]] einzuordnen (*2. Könige* 18:1).
 
 ## Die letzte Erwähnung
 
-Man liest „[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], Sohn von ʾÉlāh“ ein letztes Mal, als das Heer von [[ʾAssur|ʾAshshūř]] gegen [[Shomron|Shoməřōn]] heraufzieht und es einschließt (*2. Könige* 18:9). Die Belagerung dauert drei Jahre. Nichts wird vom Leben von ʾÉlāh gesagt und nichts von seinem Stamm. Ein anderer [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] hatte lange vorher über [[Yisraʾel|Yisřāʾél]] geherrscht: Der Text stellt keine Verbindung zwischen ihnen her.
+Man liest „[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], Sohn von ʾÉlāh“ ein letztes Mal, als das Heer von [[ʾAssur|ʾAshshūř]] gegen [[Shomron|Shoməřōn]] heraufzieht und es einschließt (*2. Könige* 18:9). Die Belagerung dauert drei Jahre. Nichts wird vom Leben von ʾÉlāh gesagt und nichts von seinem Stamm. Ein anderer [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] hatte lange vorher über [[Yisraʾel|YisřāʾÉl]] geherrscht: Der Text stellt keine Verbindung zwischen ihnen her.
 
 ## Siehe auch
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · אֵלָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 425 gehört ihnen allen.
+
+Nature : personne

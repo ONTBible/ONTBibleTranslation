@@ -28,7 +28,7 @@ Die [[Pelishtim|Pəlishtīm]] haben im Krieg die Lade von **YHWH** erbeutet. Sie
 
 Am nächsten Morgen liegt Dāgōn am Boden, auf seinem Gesicht, vor der Lade. Man richtet ihn auf. Am Morgen darauf ist er wieder gefallen. Sein Kopf und seine beiden Hände liegen abgeschlagen auf der Schwelle (*1. Samuel* 5:2-4). Der Satz, der folgt, ist seltsam: „*nur Dāgōn blieb an ihm übrig*“. Gewöhnlich versteht man: Von ihm blieb nur der Rumpf.
 
-Seither, sagt der Text, treten die, die zu Dāgōn hineingehen, nicht auf diese Schwelle (5:5). Und die Leute der Stadt sagen vom Gott von [[Yisraʾel|Yisřāʾél]]: „*Seine Hand liegt hart auf uns und auf Dāgōn, unserem Gott*“ (5:7).
+Seither, sagt der Text, treten die, die zu Dāgōn hineingehen, nicht auf diese Schwelle (5:5). Und die Leute der Stadt sagen vom Gott von [[Yisraʾel|YisřāʾÉl]]: „*Seine Hand liegt hart auf uns und auf Dāgōn, unserem Gott*“ (5:7).
 
 ## Der Kopf eines Königs
 
@@ -48,3 +48,5 @@ Sein Volk: [[Pelishtim|Pəlishtīm]]. Seine Stadt: [[ʾAshdod|ʾAshdōd]]. Der, 
 ## Source
 
 1712 · דָּגוֹן
+
+Nature : dieu

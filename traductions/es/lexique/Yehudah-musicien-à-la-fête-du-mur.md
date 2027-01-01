@@ -20,7 +20,7 @@ El nombre de Yəhūdāh hace oír el verbo «alabar», «dar gracias». De la mi
 
 Su casa: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], su padre.
 
-Sus hermanos: [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] y [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Sus hermanos: [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] y [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## El mismo nombre
 
@@ -50,3 +50,5 @@ Otras once personas lo llevan.
 — · יְהוּדָה
 
 Varias personas llevan este nombre; el número 3063 es el de todas ellas.
+
+Nature : personne

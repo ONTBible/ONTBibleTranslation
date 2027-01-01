@@ -11,7 +11,7 @@
 
 The (*toikhos* / τοῖχος) is the wall of a house, a courtyard, or a temple. A neighboring word, *teikhos*, serves for the walls of a city. People also said *toikhos* for the sides of a ship.
 
-The only use here is an insult. [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]], the **kohén gādōl**, has just had [[Shaʾul-de-Tarsos|Shāʾūl]] struck on the mouth. The man who was struck answers: “**ʾĔlohīm** *is going to strike you, whitewashed* toikhe!” (*Acts of the Apostles* 23:3). He reproaches him for sitting to judge according to the *Tōřāh*, and ordering a blow that goes against the *Tōřāh*. When he is told that this is the **kohén gādōl**, [[Shaʾul-de-Tarsos|Shāʾūl]] answers that he did not know.
+The only use here is an insult. [[Ḥananyah-le-kohen-gadol|ḤănanYāh]], the **kohén gādōl**, has just had [[Shaʾul-de-Tarsos|Shāʾūl]] struck on the mouth. The man who was struck answers: “**ʾĔlohīm** *is going to strike you, whitewashed* toikhe!” (*Acts of the Apostles* 23:3). He reproaches him for sitting to judge according to the *Tōřāh*, and ordering a blow that goes against the *Tōřāh*. When he is told that this is the **kohén gādōl**, [[Shaʾul-de-Tarsos|Shāʾūl]] answers that he did not know.
 
 ## How we know this
 

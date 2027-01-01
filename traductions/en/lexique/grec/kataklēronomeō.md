@@ -10,7 +10,7 @@
 
 A land is taken, and then it becomes someone's share. (*kataklēronomeō* / κατακληρονομέω) contains *klēros*, the lot, the share that falls to each one. The verb goes both ways. It can mean “to receive as an inheritance”, and it can mean “to give as an inheritance”.
 
-The only use goes the second way. [[Shaʾul-de-Tarsos|Shāʾūl]] is telling what **ʾĔlohīm** did for [[Yisraʾel|Yisřāʾél]] after the wilderness: “*having struck down seven* **gōyim** *in the* **ʾèřèts** *of* [[Kenaʿan|Kənaʿan]], *he* kateklēronomēsen *their* **ʾèřèts**” (*Acts of the Apostles* 13:19). The sentence does not say again to whom. The story has been about the people from the start.
+The only use goes the second way. [[Shaʾul-de-Tarsos|Shāʾūl]] is telling what **ʾĔlohīm** did for [[Yisraʾel|YisřāʾÉl]] after the wilderness: “*having struck down seven* **gōyim** *in the* **ʾèřèts** *of* [[Kenaʿan|Kənaʿan]], *he* kateklēronomēsen *their* **ʾèřèts**” (*Acts of the Apostles* 13:19). The sentence does not say again to whom. The story has been about the people from the start.
 
 ## How we know this
 

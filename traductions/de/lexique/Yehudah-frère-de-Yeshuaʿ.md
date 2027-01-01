@@ -26,7 +26,7 @@ Das Griechische sagt *adelfos*, Bruder. Die Überlieferungen sind sich nicht ein
 
 Einer der *ʾIggəřōth*, der *ʾIggèřèth Yəhūdāh*, beginnt so: „*Yəhūdāh, Knecht von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] …, Bruder von* [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]“ (*Judas* 1). Er nennt sich nicht Bruder von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sondern ==seinen *doulos*==, seinen Knecht; und er ordnet sich über den anderen Bruder ein, den, der [[Yerushalayim|Yəřūshālayim]] leitet. Er nennt sich auch nicht **shālīaḥ**. Er verweist seine Leser auf die Worte, die „*im Voraus gesagt wurden von den* **shəlīḥīm** *unseres Meisters*“ (*Judas* 17), als seien das andere als er.
 
-Der Brief ist kurz, fünfundzwanzig Verse, und er schöpft aus dem, wohin der gewöhnliche Blick nicht dringt. Er spricht von den **malʾākhīm**, „*die ihren Bereich nicht bewahrt, sondern ihre eigene Wohnstätte verlassen haben*“ (*Judas* 6). Er zeigt [[Mīkhāʾél]], wie er mit dem Ankläger — das Griechische sagt *diabolos* — um den Leib von [[Mosheh|Moshèh]] streitet und nicht wagt, das Urteil selbst zu sprechen: „*Der Meister weise dich zurecht*“ (*Judas* 9). Das sind die Worte von *Sacharja* 3:2, wo **ha-sātān** vor dem **malʾākh** von **YHWH** steht, um anzuklagen: *yigʿař YHWH bəkhā*, „**YHWH** *weise dich zurecht*“. Und er ==zitiert namentlich== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], den er so zählt, wie es *Bə-řéʾshīth* 5 tut: „*der siebte seit* **ʾĀdām**“ (*Judas* 14). Die zitierte Stelle liest man im Buch *Ḥănōkh* (*1. Henoch* 1:9).
+Der Brief ist kurz, fünfundzwanzig Verse, und er schöpft aus dem, wohin der gewöhnliche Blick nicht dringt. Er spricht von den **malʾākhīm**, „*die ihren Bereich nicht bewahrt, sondern ihre eigene Wohnstätte verlassen haben*“ (*Judas* 6). Er zeigt [[MīkhāʾÉl]], wie er mit dem Ankläger — das Griechische sagt *diabolos* — um den Leib von [[Mosheh|Moshèh]] streitet und nicht wagt, das Urteil selbst zu sprechen: „*Der Meister weise dich zurecht*“ (*Judas* 9). Das sind die Worte von *Sacharja* 3:2, wo **ha-sātān** vor dem **malʾākh** von **YHWH** steht, um anzuklagen: *yigʿař YHWH bəkhā*, „**YHWH** *weise dich zurecht*“. Und er ==zitiert namentlich== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], den er so zählt, wie es *Bə-řéʾshīth* 5 tut: „*der siebte seit* **ʾĀdām**“ (*Judas* 14). Die zitierte Stelle liest man im Buch *Ḥănōkh* (*1. Henoch* 1:9).
 
 ## Ein einziger Mann oder zwei?
 
@@ -54,7 +54,7 @@ Der Brief, der diesen Namen trägt, beginnt mit genau diesem Wort, *Ioudas* (*Ju
 
 Das Haus: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sein Bruder; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], der Bruder, nach dem er sich nennt; [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Natsrat|Nātsəřath]], das Dorf.
 
-Was sein Brief sehen lässt: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], den er zitiert; [[Mīkhāʾél]]; die **malʾākhīm**, die ihre Wohnstätte verlassen haben.
+Was sein Brief sehen lässt: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], den er zitiert; [[MīkhāʾÉl]]; die **malʾākhīm**, die ihre Wohnstätte verlassen haben.
 
 ## Derselbe Name
 
@@ -77,7 +77,7 @@ Elf weitere Personen tragen ihn.
 - ==Der griechische Text== der *Bəřīth Ḥădāshāh*, gelesen in [der Ausgabe der SBL](https://sblgnt.com/), 2010, und im byzantinischen Text von Robinson und Pierpont. Er wird dort unter den Brüdern genannt in *Markus* 6:3 und in *Matthäus* 13:55; den Brief liest man in *Judas* 1 bis 25.
 - [Eusebius von Caesarea, *Kirchengeschichte*, Buch III](https://www.newadvent.org/fathers/250103.htm), Kapitel 19 und 20, wo er Hegesipp zitiert.
 - [R. H. Charles, *The Book of Enoch*](http://www.pseudepigrapha.com/pseudepigrapha/enoch.htm), 1917, Kapitel 1, Vers 9, für die Stelle, die der Brief zitiert.
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. *Sacharja* 3:2, für die Worte, die Mīkhāʾél aufnimmt.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. *Sacharja* 3:2, für die Worte, die MīkhāʾÉl aufnimmt.
 
 ## Source
 
@@ -85,3 +85,5 @@ Elf weitere Personen tragen ihn.
 G2455 · Ἰούδας
 
 Dieser Mann hier kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus dem Griechischen, Ἰούδας.
+
+Nature : personne

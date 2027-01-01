@@ -14,7 +14,7 @@
 
 ## An der Spitze der Diener des Heiligtums
 
-Die [[Netinim|nəthīnīm]], „die Gegebenen“, helfen den [[Lewi|Ləwiyyim]] im Haus Gottes. Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] wohnen sie auf dem [[ʿOfel|ʿOfèl]], ganz nah beim Wassertor (*Nehemia* 3:26). Tsīḥāʾ und [[Gishpaʾ|Gishpāʾ]] leiten sie (*Nehemia* 11:21).
+Die [[Netinim|nəthīnīm]], „die Gegebenen“, helfen den [[Lewi|Ləwiyyim]] im Haus Gottes. Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] wohnen sie auf dem [[ʿOfel|ʿOfèl]], ganz nah beim Wassertor (*Nehemia* 3:26). Tsīḥāʾ und [[Gishpaʾ|Gishpāʾ]] leiten sie (*Nehemia* 11:21).
 
 In der Liste der [[Netinim|nəthīnīm]], die aus [[Bavel|Bāvèl]] zurückgekehrt sind, ist die erste Familie die der [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|Söhne von Tsīḥāʾ]] (*Esra* 2:43). Vielleicht ist er ihr Oberhaupt und wird mit dem Namen seiner Familie bezeichnet. Der Text sagt es nicht.
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · צִיחָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 6727 gehört ihnen allen.
+
+Nature : personne

@@ -31,7 +31,7 @@ El primer versículo habla de una pareja; el segundo, de un pueblo y de **YHWH**
 
 Hubo quien lo dejó tal cual en castellano. En la Biblia que unos judíos expulsados de España imprimieron en Ferrara en 1553, el hombre deja a su padre y a su madre «*y pegarse ha con su mujer*». Suena tosco. Así suena en hebreo.
 
-La imagen del cinturón junta las dos cosas. **YHWH** le dice a [[Yirmeyahu|Yiřməyāhū]]: «*Como el cinturón* **dāvaq** *a la cintura de un hombre, así había hecho yo que toda la casa de [[Yisraʾel|Yisřāʾél]]* **dāvaq** *a mí*» (Jeremías 13:11).
+La imagen del cinturón junta las dos cosas. **YHWH** le dice a [[Yirmeyahu|YiřməYāhū]]: «*Como el cinturón* **dāvaq** *a la cintura de un hombre, así había hecho yo que toda la casa de [[Yisraʾel|YisřāʾÉl]]* **dāvaq** *a mí*» (Jeremías 13:11).
 
 ## Querer, y no irse
 
@@ -42,7 +42,7 @@ Pero **dāvaq** le añade algo al amor: uno se queda. Cuando [[Naʿomi|Noʿŏmī
 El libro de los Reyes juzga a dos reyes con la misma frase.
 
 - [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] **dāvaq** a las faltas de [[Yarovʿam|Yāřovʿām]]: «*no se apartó de ahí*» (*loʾ sāř mimmènnāh* / לֹא סָר מִמֶּנָּה), 2 Reyes 3:3.
-- [[Ḥizqiyyahu|Ḥizqiyyāhū]] **dāvaq** a **YHWH**: «*no se apartó de ir detrás de él*» (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Reyes 18:6.
+- [[Ḥizqiyyahu|ḤizqiYYāhū]] **dāvaq** a **YHWH**: «*no se apartó de ir detrás de él*» (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Reyes 18:6.
 
 Uno puede pegarse a lo mejor y a lo peor. ==La palabra dice que no se suelta; el resto de la frase dice de qué.==
 
@@ -50,7 +50,7 @@ Uno puede pegarse a lo mejor y a lo peor. ==La palabra dice que no se suelta; el
 
 [[Lot|Lōt]] tiene que huir a la montaña, y teme no llegar: «*no sea que el* **řaʿ** *me* **dāvaq** *y me muera*» (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Génesis 19:19. La desgracia corre detrás de él.
 
-[[Yirmeyahu|Yiřməyāhū]] usa la misma imagen para los que quieren refugiarse en [[Mitsrayim|Mitsřayim]]: el hambre «**dāvaq** *detrás de ustedes*», hasta allá (Jeremías 42:16). La llevan pegada a los talones.
+[[Yirmeyahu|YiřməYāhū]] usa la misma imagen para los que quieren refugiarse en [[Mitsrayim|Mitsřayim]]: el hambre «**dāvaq** *detrás de ustedes*», hasta allá (Jeremías 42:16). La llevan pegada a los talones.
 
 De ahí sale otro sentido. En una forma del verbo que significa «hacer que se pegue», **dāvaq** pasa a ser ==alcanzar==. [[Lavan|Lāvān]] persigue a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] siete días, y lo alcanza en la montaña de [[Gilʿad|Gilʿād]] (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Génesis 31:23.
 

@@ -20,7 +20,7 @@ Ein König von [[ʾAssur|ʾAshshūř]] hat sie eingenommen, und er rühmt sich d
 
 ## Ein König stirbt für einen Krieg, der nicht seiner ist
 
-[[Nekho|Nəkhō]], König von [[Mitsrayim|Mitsřayim]], zieht hinauf, um bei Kařkəmīsh zu kämpfen. [[Yoʾshiyyahu|Yoʾshiyyāhū]], König von [[Yehudah|Yəhūdāh]], versperrt ihm den Weg. [[Nekho|Nəkhō]] lässt ihm ausrichten, dass er nicht gegen ihn zieht. [[Yoʾshiyyahu|Yoʾshiyyāhū]] hört nicht darauf. Bei [[Megiddo|Məgiddō]] treffen ihn die Bogenschützen. Man bringt ihn nach [[Yerushalayim|Yəřūshālayim]] zurück, und er stirbt (*2. Chronik* 35:20-24).
+[[Nekho|Nəkhō]], König von [[Mitsrayim|Mitsřayim]], zieht hinauf, um bei Kařkəmīsh zu kämpfen. [[Yoʾshiyyahu|YoʾshiYYāhū]], König von [[Yehudah|Yəhūdāh]], versperrt ihm den Weg. [[Nekho|Nəkhō]] lässt ihm ausrichten, dass er nicht gegen ihn zieht. [[Yoʾshiyyahu|YoʾshiYYāhū]] hört nicht darauf. Bei [[Megiddo|Məgiddō]] treffen ihn die Bogenschützen. Man bringt ihn nach [[Yerushalayim|Yəřūshālayim]] zurück, und er stirbt (*2. Chronik* 35:20-24).
 
 Einige Jahre danach steht das Heer von [[Nekho|Nəkhō]] noch immer am Fluss. [[Nevukhadnettsar|Nəvūkhadřèʾtstsař]] vernichtet es „*bei Kařkəmīsh*“, im vierten Jahr von [[Yehoyaqim|Yəhōyāqīm]] (*Jeremia* 46:2). ==An diesem Tag bekommt das Land einen neuen Herrn.== Bald wird das Heer von [[Bavel|Bāvèl]] vor [[Yerushalayim|Yəřūshālayim]] stehen.
 
@@ -38,3 +38,5 @@ Ihre Ruinen liegen am Westufer des [[Prat|Pəřāth]], an der Grenze zwischen de
 ## Source
 
 3751 · כַּרְכְּמִישׁ
+
+Nature : lieu

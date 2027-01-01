@@ -37,3 +37,5 @@ Die Insel: [[Kupros]]. Das andere Ende der Insel: [[Pafos]]. Die Reisenden: [[Ba
 G4529 · Σαλαμίς
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Un campamento con nombre de miedo
 
-[[Yisraʾel|Yisřāʾél]] acampa en el desierto, de etapa en etapa. *Números* 33 guarda la lista. El pueblo deja una montaña, y luego: «*Acamparon en Ḥăřādāh*» (33:24). En el versículo siguiente: «*Partieron de Ḥăřādāh y acamparon en* [[Maqhelot|Maqhéloth]]» (33:25).
+[[Yisraʾel|YisřāʾÉl]] acampa en el desierto, de etapa en etapa. *Números* 33 guarda la lista. El pueblo deja una montaña, y luego: «*Acamparon en Ḥăřādāh*» (33:24). En el versículo siguiente: «*Partieron de Ḥăřādāh y acamparon en* [[Maqhelot|Maqhéloth]]» (33:25).
 
 ==¿Quién tembló, y ante qué?== El texto no lo dice. La etapa siguiente se llama «las reuniones».
 
@@ -33,3 +33,5 @@ La etapa siguiente: [[Maqhelot|Maqhéloth]]. El que tiembla: [[Yitsḥaq|Yitsḥ
 ## Source
 
 2732 · חֲרָדָה
+
+Nature : lieu

@@ -27,3 +27,5 @@ Then [[Shaʾul-de-Tarsos|Shāʾūl]] widens it: “*Greet one another*” (*Roma
 G3652 · Ὀλυμπᾶς
 
 This name comes to us only from the Greek of the New Testament: Ὀλυμπᾶς.
+
+Nature : personne

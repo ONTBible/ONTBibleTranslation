@@ -18,7 +18,7 @@ Dice también lo que uno sabe por otros. El rey [[Herodes-melekh-quand-naît-Yes
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *akouō* tiene casi siempre la misma palabra debajo: (*shāmaʿ* / שָׁמַע | *akouō* / ἀκούω), 754 de los 794 usos comparados. Y *shāmaʿ* quiere decir «oír», «escuchar», «comprender» y «obedecer». ==Para el hebreo, una palabra oída de verdad se ve en lo que uno hace.==
 
-Al pie de la montaña, el pueblo le responde a [[Mosheh|Moshèh]]: «*haremos y escucharemos*» (*Éxodo* 24:7), con este verbo. Y cuando le preguntan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuál es el primero de los mandamientos, empieza con la misma llamada: «Akoue, [[Yisraʾel|Yisřāʾél]]» (*Marcos* 12:29). Es el *shəmaʿ* de *Deuteronomio* 6:4.
+Al pie de la montaña, el pueblo le responde a [[Mosheh|Moshèh]]: «*haremos y escucharemos*» (*Éxodo* 24:7), con este verbo. Y cuando le preguntan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuál es el primero de los mandamientos, empieza con la misma llamada: «Akoue, [[Yisraʾel|YisřāʾÉl]]» (*Marcos* 12:29). Es el *shəmaʿ* de *Deuteronomio* 6:4.
 
 ### Tener oídos para eso
 

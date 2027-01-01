@@ -14,7 +14,7 @@
 
 He is from [[Beit-Leḥem|Béth Lèḥèm]], son of [[ʿŌvéd]], grandson of [[Boʿaz]] and of [[Rut|Řūth]], who came from [[Mōʾāv]] (*Ruth* 4:17, 22). He is the father of [[Dāwid]].
 
-[[Shemuʾel|Shəmūʾél]] comes to his house to anoint one of his sons. Seven pass before him, and none is the right one. “*Are these all the boys?*” — “*There is still the smallest one; he is grazing the flock*” (*1 Samuel* 16:11). The father ==had not called him==. The youngest is outside, **řoʿèh**, with the animals.
+[[Shemuʾel|ShəmūʾÉl]] comes to his house to anoint one of his sons. Seven pass before him, and none is the right one. “*Are these all the boys?*” — “*There is still the smallest one; he is grazing the flock*” (*1 Samuel* 16:11). The father ==had not called him==. The youngest is outside, **řoʿèh**, with the animals.
 
 It is Yishay who sends him, every time. To [[Shaʾul-fils-de-Qish|Shāʾūl]], with a donkey loaded with bread, a skin of wine and a young goat (*1 Samuel* 16:20). Then to the camp, with roasted grain and ten loaves for his brothers, and ten cheeses for the officer: “*and you shall visit your brothers for their **shālōm***” (*1 Samuel* 17:17-18). A father sends his son to see whether his older sons lack anything — and that is how [[Dawid|Dāwid]] comes into the valley where [[Golyat|Golyāth]] stands.
 
@@ -22,7 +22,7 @@ When [[Shaʾul-fils-de-Qish|Shāʾūl]] hunts [[Dawid|Dāwid]], [[Dawid|Dāwid]]
 
 Then his name becomes, in the mouths of opponents, ==a way of lowering his son==. When his anger rises, [[Shaʾul-fils-de-Qish|Shāʾūl]] says “*the son of Yishay*” (*1 Samuel* 20:27, 30-31; 22:7-8). [[Naval|Nāvāl]] answers the messengers: “*Who is [[Dawid|Dāwid]], who is the son of Yishay?*” (*1 Samuel* 25:10). And the cry of the revolt is: “*We have no share in the son of Yishay*” (*2 Samuel* 20:1), the same cry that will break the kingdom (*1 Kings* 12:16). The phrase is not an insult in itself: “[[Dawid|Dāwid]]*, son of Yishay*” opens his last words (*2 Samuel* 23:1). What wounds is to take away “[[Dawid|Dāwid]]” and keep only the father.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] takes up that name. “*A branch will come out of the stump of Yishay*” (*Isaiah* 11:1): the *gèzaʿ*, what remains of a tree that has been cut down. The **nāvīʾ** does not say “the stump of [[Dawid|Dāwid]]”. He goes back ==as far as the man of [[Beit-Leḥem|Béth Lèḥèm]]==, the one from before the kingship, and it is from there that he makes the shoot grow again. Further on, “*the root of Yishay*” stands up like a banner for the peoples (*Isaiah* 11:10) — a verse that *Romans* 15:12 quotes.
+[[Yeshaʿyahu|YəshaʿYāhū]] takes up that name. “*A branch will come out of the stump of Yishay*” (*Isaiah* 11:1): the *gèzaʿ*, what remains of a tree that has been cut down. The **nāvīʾ** does not say “the stump of [[Dawid|Dāwid]]”. He goes back ==as far as the man of [[Beit-Leḥem|Béth Lèḥèm]]==, the one from before the kingship, and it is from there that he makes the shoot grow again. Further on, “*the root of Yishay*” stands up like a banner for the peoples (*Isaiah* 11:10) — a verse that *Romans* 15:12 quotes.
 
 ## In Greek
 
@@ -34,7 +34,7 @@ The end, *-ay*, can still be heard. The name has no Greek ending: it keeps the s
 
 ## See also
 
-His son: [[Dāwid]]. His line: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. His town: [[Beit-Leḥem|Béth Lèḥèm]]. The one who comes to his house: [[Shemuʾel|Shəmūʾél]]. The **nāvīʾ** of the stump: [[Yeshaʿyahu|Yəshaʿyāhū]].
+His son: [[Dāwid]]. His line: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. His town: [[Beit-Leḥem|Béth Lèḥèm]]. The one who comes to his house: [[Shemuʾel|ShəmūʾÉl]]. The **nāvīʾ** of the stump: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## How we know this
 
@@ -50,3 +50,5 @@ His son: [[Dāwid]]. His line: [[ʿŌvéd]], [[Boʿaz]], [[Rut|Řūth]]. His tow
 
 3448 · יִשַׁי
 G2421 · Ἰεσσαί
+
+Nature : personne

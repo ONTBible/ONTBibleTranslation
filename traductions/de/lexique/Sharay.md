@@ -24,3 +24,5 @@ Ohne seine Punkte geschrieben, hat dieser Name dieselben Buchstaben wie der von 
 ## Source
 
 8298 · שָׁרָי
+
+Nature : personne

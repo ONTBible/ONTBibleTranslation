@@ -13,9 +13,9 @@
 
 ## Une vision au bord de l'eau
 
-[[Daniyyeʾl|Dāniyyéʾl]] se voit à [[Shushan|Shūshan]], la ville forte du pays d'[[ʿElam|ʿÉlām]], loin à l'orient de [[Bavel|Bāvèl]]. Il est au bord de l'ʾŪlāy (*Daniel* 8:2). Un bélier à deux cornes se tient devant l'eau. Un bouc arrive de l'occident, si vite qu'il ne touche pas terre, et le renverse (*Daniel* 8:3-7).
+[[Daniyyeʾl|DāniyyÉʾl]] se voit à [[Shushan|Shūshan]], la ville forte du pays d'[[ʿElam|ʿÉlām]], loin à l'orient de [[Bavel|Bāvèl]]. Il est au bord de l'ʾŪlāy (*Daniel* 8:2). Un bélier à deux cornes se tient devant l'eau. Un bouc arrive de l'occident, si vite qu'il ne touche pas terre, et le renverse (*Daniel* 8:3-7).
 
-[[Daniyyeʾl|Dāniyyéʾl]] ne comprend pas. Alors une voix d'homme appelle, d'entre les deux rives : « [[Gavriʾel|Gavřīʾél]], *explique à celui-ci la vision* » (*Daniel* 8:16). Le bélier, ce sont les rois de [[Madai|Māday]], les Mèdes, et de [[Paras|Pāřas]], la Perse ; le bouc, le roi de [[Yawan|Yāwān]], la Grèce (*Daniel* 8:20-21).
+[[Daniyyeʾl|DāniyyÉʾl]] ne comprend pas. Alors une voix d'homme appelle, d'entre les deux rives : « [[Gavriʾel|GavřīʾÉl]], *explique à celui-ci la vision* » (*Daniel* 8:16). Le bélier, ce sont les rois de [[Madai|Māday]], les Mèdes, et de [[Paras|Pāřas]], la Perse ; le bouc, le roi de [[Yawan|Yāwān]], la Grèce (*Daniel* 8:20-21).
 
 ## Où c'est
 
@@ -23,7 +23,7 @@ Les Grecs l'appelaient *Eulaios*. Plusieurs rivières passent près de [[Shushan
 
 ## Voir aussi
 
-Celui qui voit : [[Daniyyeʾl|Dāniyyéʾl]]. Celui qui explique : [[Gavriʾel|Gavřīʾél]].
+Celui qui voit : [[Daniyyeʾl|DāniyyÉʾl]]. Celui qui explique : [[Gavriʾel|GavřīʾÉl]].
 
 Le pays : [[ʿElam|ʿÉlām]].
 
@@ -37,3 +37,5 @@ Le pays : [[ʿElam|ʿÉlām]].
 ## Source
 
 195 · אוּלַי
+
+Nature : lieu

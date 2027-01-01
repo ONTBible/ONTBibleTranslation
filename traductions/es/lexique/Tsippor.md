@@ -14,7 +14,7 @@
 
 ## El padre de un hombre que tiene miedo
 
-Su hijo [[Balaq|Bālāq]] es **mèlèkh** de [[Moʾav|Mōʾāv]]: reina en ese país. Ve al pueblo de [[Yisraʾel|Yisřāʾél]] acampar cerca de su tierra, y tiene miedo. Esa multitud, dicen en [[Moʾav|Mōʾāv]], va a comerse todo alrededor de nosotros, «*como el buey se come la hierba del campo*» (*Números* 22:4).
+Su hijo [[Balaq|Bālāq]] es **mèlèkh** de [[Moʾav|Mōʾāv]]: reina en ese país. Ve al pueblo de [[Yisraʾel|YisřāʾÉl]] acampar cerca de su tierra, y tiene miedo. Esa multitud, dicen en [[Moʾav|Mōʾāv]], va a comerse todo alrededor de nosotros, «*como el buey se come la hierba del campo*» (*Números* 22:4).
 
 [[Balaq|Bālāq]] manda entonces a buscar lejos a [[Bilʿam|Bilʿām]], para que maldiga a ese pueblo. Sus mensajeros hablan en nombre de «[[Balaq|Bālāq]]*, hijo de Tsippōř*» (*Números* 22:16).
 
@@ -38,3 +38,5 @@ Su hijo: [[Balaq|Bālāq]].
 ## Source
 
 6834 · צִפּוֹר
+
+Nature : personne

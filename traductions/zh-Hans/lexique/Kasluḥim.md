@@ -39,3 +39,5 @@
 ## Source
 
 3695 · כַּסְלֻחִים
+
+Nature : peuple

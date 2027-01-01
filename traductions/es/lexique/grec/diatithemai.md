@@ -12,7 +12,7 @@ Uno dispone de lo que es suyo: lo ordena, lo reparte, lo deja en herencia. Eso e
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, el verbo hebreo que hay debajo es muy distinto: *kāřath*, «cortar», 61 de los 68 usos comparados. ==El hebreo corta una **bəřīth**, el griego la dispone.==
 
-*Hebreos* 8:10 cita así *Jeremías* 31:33, donde el hebreo tiene *kāřath*: «*esta es la* **Bəřīth** *que* diathēsomai *para la casa de* [[Yisraʾel|Yisřāʾél]]».
+*Hebreos* 8:10 cita así *Jeremías* 31:33, donde el hebreo tiene *kāřath*: «*esta es la* **Bəřīth** *que* diathēsomai *para la casa de* [[Yisraʾel|YisřāʾÉl]]».
 
 Sin *diathēkē* al lado, el verbo conserva su sentido amplio. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a los que se han quedado con él: «*y yo* diatithemai *para ustedes un reinado, como mi Padre dispuso uno para mí*» (*Lucas* 22:29).
 

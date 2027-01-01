@@ -36,3 +36,5 @@ Die Nachbarstadt: [[Lasaia]]. Der Hafen, den man erreichen wollte: [[Foinix]]. D
 ## Source
 
 G2568 · Καλοὶ Λιμένες
+
+Nature : lieu

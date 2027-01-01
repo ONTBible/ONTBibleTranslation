@@ -1,4 +1,4 @@
-# ʿOvadyāh, Sohn von ʾĀtsél
+# ʿOvadYāh, Sohn von ʾĀtsél
 
 ## Aussprache
 
@@ -10,32 +10,32 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה). Der Name bedeutet „Knecht von *Yāh*“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה). Der Name bedeutet „Knecht von *Yāh*“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der fünfte Sohn
 
-ʿOvadyāh wird zwischen [[Sheʿaryah|Shəʿařyāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]] genannt, unter den sechs Söhnen von [[ʾAtsel|ʾĀtsél]] (*1. Chronik* 8:38 und 9:44). Er ist aus der Familie von König [[Shaʾul-fils-de-Qish|Shāʾūl]].
+ʿOvadYāh wird zwischen [[Sheʿaryah|ShəʿařYāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]] genannt, unter den sechs Söhnen von [[ʾAtsel|ʾĀtsél]] (*1. Chronik* 8:38 und 9:44). Er ist aus der Familie von König [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-Viele Männer haben diesen Namen. Auch ein kurzes Buch der Bibel trägt ihn, das [[ʿOvadyah|des nāvīʾ ʿOvadyāh]], eines Mannes, der ein Wort Gottes weitergibt (*Obadja* 1:1). Es ist nicht derselbe Mann.
+Viele Männer haben diesen Namen. Auch ein kurzes Buch der Bibel trägt ihn, das [[ʿOvadyah|des nāvīʾ ʿOvadYāh]], eines Mannes, der ein Wort Gottes weitergibt (*Obadja* 1:1). Es ist nicht derselbe Mann.
 
 ## Siehe auch
 
 Das Haus: [[ʾAtsel|ʾĀtsél]], der Vater.
 
-Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Die Brüder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Derselbe Name
 
 Acht weitere Personen tragen ihn.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, Nachkomme von Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, das zweite der Oberhäupter von Gād]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, Sohn von Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, Sohn von Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, Sohn von Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén, der die Verpflichtung besiegelt]]
-- [[ʿOvadyah|ʿOvadyāh, der nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, Nachkomme von Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, das zweite der Oberhäupter von Gād]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, Sohn von ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, Sohn von YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, Sohn von YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén, der die Verpflichtung besiegelt]]
+- [[ʿOvadyah|ʿOvadYāh, der nāvīʾ]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Acht weitere Personen tragen ihn.
 — · עֹבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

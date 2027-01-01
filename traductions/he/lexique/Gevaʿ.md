@@ -43,3 +43,5 @@
 ## Source
 
 1387 · גֶּבַע
+
+Nature : lieu

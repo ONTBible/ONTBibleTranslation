@@ -44,3 +44,5 @@ The one who hides there: [[Dawid|Dāwid]]. The friend of [[Yehudah-fils-de-Yaʿa
 ## Source
 
 5725 · עֲדֻלָּם
+
+Nature : lieu

@@ -26,3 +26,5 @@ Der Vers von Nətsīaḥ ist sehr kurz: „*die Söhne von Nətsīaḥ, die Söh
 ## Source
 
 5335 · נְצִיחַ
+
+Nature : personne

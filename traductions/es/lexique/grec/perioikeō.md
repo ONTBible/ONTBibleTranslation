@@ -10,7 +10,7 @@
 
 Habitar, *oikeō*, con *peri*, «alrededor»: el verbo (*perioikeō* / περιοικέω) se dice de aquellos cuyas casas rodean la tuya. En griego, uno «habita alrededor» de alguien, como se rodea un lugar.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] estaba mudo. Se le suelta la lengua, habla y bendice a **ʾĔlohīm**. «*Y vino un temor sobre todos los que* perioikountas *alrededor de ellos*» (*Lucas* 1:65). Del vecindario, la noticia pasa después a toda la región montañosa de [[Yehudah|Yəhūdāh]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] estaba mudo. Se le suelta la lengua, habla y bendice a **ʾĔlohīm**. «*Y vino un temor sobre todos los que* perioikountas *alrededor de ellos*» (*Lucas* 1:65). Del vecindario, la noticia pasa después a toda la región montañosa de [[Yehudah|Yəhūdāh]].
 
 ## Cómo lo sabemos
 

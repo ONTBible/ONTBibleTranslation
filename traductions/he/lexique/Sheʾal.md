@@ -25,3 +25,5 @@
 ## Source
 
 7594 · שְׁאָל
+
+Nature : personne

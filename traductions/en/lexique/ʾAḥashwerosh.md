@@ -55,3 +55,5 @@ Son: [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]].
 ## Source
 
 325 · אֲחַשְׁוֵרוֹשׁ
+
+Nature : personne

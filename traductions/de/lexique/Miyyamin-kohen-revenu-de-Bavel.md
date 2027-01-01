@@ -17,9 +17,9 @@ Miyyāmin ist ein Oberhaupt von **kohănīm**, denen, die im Heiligtum dienen. E
 
 ## Das Oberhaupt, das fehlt
 
-Die Liste von *Nehemia* 12:12-21 folgt immer demselben Muster: die Familie, dann der Mann, der sie leitet. „*Für [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*“. Für Minyāmīn nichts. ==Der Text geht sofort zur nächsten Familie über== (*Nehemia* 12:17). Ein Name ist wohl weggefallen, als man die Liste abschrieb.
+Die Liste von *Nehemia* 12:12-21 folgt immer demselben Muster: die Familie, dann der Mann, der sie leitet. „*Für [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*“. Für Minyāmīn nichts. ==Der Text geht sofort zur nächsten Familie über== (*Nehemia* 12:17). Ein Name ist wohl weggefallen, als man die Liste abschrieb.
 
-Die Familie gab es zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] noch, denn ein Miyyāmin setzt sein Siegel auf das Dokument. War er ihr Oberhaupt oder ein Mann, der mit dem Namen des Vorfahren unterschrieb? Man weiß es nicht.
+Die Familie gab es zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] noch, denn ein Miyyāmin setzt sein Siegel auf das Dokument. War er ihr Oberhaupt oder ein Mann, der mit dem Namen des Vorfahren unterschrieb? Man weiß es nicht.
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · מִיָּמִן
 
 Mehrere Personen tragen diesen Namen; die Nummer 4326 gehört ihnen allen.
+
+Nature : personne

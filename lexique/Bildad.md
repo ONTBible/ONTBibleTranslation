@@ -33,3 +33,5 @@ Il parle une deuxième fois, pour décrire la lampe des méchants qui s'éteint 
 ## Source
 
 1085 · בִּלְדַּד
+
+Nature : personne

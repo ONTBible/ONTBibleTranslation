@@ -36,3 +36,5 @@ Zimmāh（济姆玛¯°）是 [[Yoʾaḥ-fils-de-Zimmah|Yōʾāḥ]]（约¯阿�
 — · זִמָּה
 
 叫这个名字的不止一个人；编号 2155 是他们共用的。
+
+Nature : personne

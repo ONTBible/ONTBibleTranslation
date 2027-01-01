@@ -1,4 +1,4 @@
-# Yiřməyāhū, hijo de Ḥăvatstsinyāh
+# YiřməYāhū, hijo de Ḥăvatstsinyāh
 
 ## Pronunciación
 
@@ -11,28 +11,28 @@
 
 ## El **Shém**
 
-(*Yiřməyāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**.
+(*YiřməYāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**.
 
 ## El mismo nombre que el nāvīʾ
 
-El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], que cuenta la escena, va a buscar a «*Yaʾăzanyāh hijo de Yiřməyāhū, hijo de Ḥăvatstsinyāh*» (*Jeremías* 35:3). Este segundo Yiřməyāhū no tiene nada que ver con él. Es del clan de los Řékhāvīm, gente que vive en tiendas y no bebe vino.
+El **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], que cuenta la escena, va a buscar a «*YaʾăzanYāh hijo de YiřməYāhū, hijo de Ḥăvatstsinyāh*» (*Jeremías* 35:3). Este segundo YiřməYāhū no tiene nada que ver con él. Es del clan de los Řékhāvīm, gente que vive en tiendas y no bebe vino.
 
-Es a su hijo [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] a quien invitan a la casa de **YHWH**. De él, el texto solo guarda el nombre.
+Es a su hijo [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] a quien invitan a la casa de **YHWH**. De él, el texto solo guarda el nombre.
 
 ## Ver también
 
 Su casa: [[Ḥavatstsinyah|Ḥăvatstsinyāh]], su padre.
 
-Su hijo: [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]].
+Su hijo: [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]].
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Yirmeyahu-de-Livnah|Yiřməyāhū de Livnāh]]
-- [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, arquero de Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, décimo de los jefes de Gād]]
-- [[Yirmeyahu|Yiřməyāhū, hijo de Ḥilqiyyāhū]]
+- [[Yirmeyahu-de-Livnah|YiřməYāhū de Livnāh]]
+- [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū, arquero de Binyāmin]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū, décimo de los jefes de Gād]]
+- [[Yirmeyahu|YiřməYāhū, hijo de ḤilqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras cuatro personas lo llevan.
 — · יִרְמְיָהוּ
 
 Varias personas llevan este nombre; el número 3414 es el de todas ellas.
+
+Nature : personne

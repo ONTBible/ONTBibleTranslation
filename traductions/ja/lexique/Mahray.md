@@ -30,3 +30,5 @@ Mahřay（マㇵラィ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のえり
 ## Source
 
 4121 · מַהְרַי
+
+Nature : personne

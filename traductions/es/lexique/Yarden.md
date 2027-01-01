@@ -27,7 +27,7 @@ Para entrar en el país cuando se viene de oriente, hay que cruzarlo. [[Yehoshua
 
 El propio texto dice a qué se parece eso: **YHWH** ha hecho aquí ==lo que había hecho en el mar de [[Suf|Sūf]]== (*Josué* 4:23).
 
-Otros lo cruzarán. [[ʾÉliyyāhū]] golpea el agua con su manto, y esta se abre (*2 Reyes* 2:8). [[Naʿaman|Naʿămān]], un comandante enfermo, baja a él siete veces, y su piel vuelve a ser ==la de un niño pequeño== (*2 Reyes* 5:14).
+Otros lo cruzarán. [[ʾÉliYYāhū]] golpea el agua con su manto, y esta se abre (*2 Reyes* 2:8). [[Naʿaman|Naʿămān]], un comandante enfermo, baja a él siete veces, y su piel vuelve a ser ==la de un niño pequeño== (*2 Reyes* 5:14).
 
 ## En griego
 
@@ -55,3 +55,5 @@ La ciudad que se encuentra después de cruzarlo: [[Yeriḥo|Yəřīḥō]].
 
 3383 · יַרְדֵּן
 G2446 · Ἰορδάνης
+
+Nature : lieu

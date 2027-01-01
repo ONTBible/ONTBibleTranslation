@@ -18,7 +18,7 @@ So the word can mean “only one”. But it also has a more surprising use, and 
 
 In the desert, ten hangings are woven. They are fastened together with fifty gold clasps. “*And the Dwelling will be* **ʾèḥād**” (Exodus 26:6). ==No curtain has disappeared. And there is now only one tent.==
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] takes two sticks, one for [[Yehudah|Yəhūdāh]], one for [[Yosef-fils-de-Yaʿaqov|Yōséf]], and he brings them together. **YHWH** says: “*They will be* **ʾèḥād** *in my hand*” (Ezekiel 37:16-19).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] takes two sticks, one for [[Yehudah|Yəhūdāh]], one for [[Yosef-fils-de-Yaʿaqov|Yōséf]], and he brings them together. **YHWH** says: “*They will be* **ʾèḥād** *in my hand*” (Ezekiel 37:16-19).
 
 A man and a woman become **bāsāř ʾèḥād**, “one flesh” (Genesis 2:24). They remain two. Yet from now on they are of the same flesh, of the same house. And in the beginning, an evening and a morning make *yōm ʾèḥād* (1:5): “day one”.
 
@@ -32,13 +32,13 @@ Hebrew also has *yāḥīd*, much rarer: twelve times. It means the only one, wh
 
 The Bible never says *yāḥīd* of **YHWH**. It says **ʾèḥād**.
 
-## Listen, Yisřāʾél
+## Listen, YisřāʾÉl
 
-“*Listen, [[Yisraʾel|Yisřāʾél]]:* **YHWH** *our* **ʾĔlohīm**, **YHWH** **ʾèḥād**” (Deuteronomy 6:4).
+“*Listen, [[Yisraʾel|YisřāʾÉl]]:* **YHWH** *our* **ʾĔlohīm**, **YHWH** **ʾèḥād**” (Deuteronomy 6:4).
 
 The sentence has no verb. We can read “**YHWH** is one”, or “**YHWH** alone”. Both hold. The next sentence says what to do with it: love **YHWH** with all your **lév**, with all your **nèfèsh**.
 
-The choice of the word proves nothing on its own, since **ʾèḥād** is the ordinary “one”. The verse says that there is no other. It does not explain ==how== he is one. And [[Zekharyah-le-naviʾ|Zəkhařyāh]] sees a day when all the earth will say it: “*On that day,* **YHWH** *will be* **ʾèḥād**, *and his* **shém** **ʾèḥād**” (14:9).
+The choice of the word proves nothing on its own, since **ʾèḥād** is the ordinary “one”. The verse says that there is no other. It does not explain ==how== he is one. And [[Zekharyah-le-naviʾ|ZəkhařYāh]] sees a day when all the earth will say it: “*On that day,* **YHWH** *will be* **ʾèḥād**, *and his* **shém** **ʾèḥād**” (14:9).
 
 ## See also
 

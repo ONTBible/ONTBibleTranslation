@@ -35,3 +35,5 @@
 ## Source
 
 8370 · שְׁתַר בּוֹזְנַי
+
+Nature : personne

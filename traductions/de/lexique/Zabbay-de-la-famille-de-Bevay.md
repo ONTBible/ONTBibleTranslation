@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · זַבַּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2079 gehört ihnen allen.
+
+Nature : personne

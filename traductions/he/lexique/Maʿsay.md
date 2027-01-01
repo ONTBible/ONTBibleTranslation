@@ -28,3 +28,5 @@
 ## Source
 
 4640 · מַעְשַׂי
+
+Nature : personne

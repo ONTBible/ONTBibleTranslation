@@ -13,9 +13,9 @@
 
 ## Two names from the desert?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|A son]] of [[Yishmaʿeʾl|Yishmāʿéʾl]] is called Mivsām, and the next one is called [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genesis* 25:13-14). Now, in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], we find these two names together again: Mivsām, son of [[Shallum-fils-de-Shaʾul|Shallum]], then his son [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chronicles* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|A son]] of [[Yishmaʿeʾl|YishmāʿÉʾl]] is called Mivsām, and the next one is called [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genesis* 25:13-14). Now, in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], we find these two names together again: Mivsām, son of [[Shallum-fils-de-Shaʾul|Shallum]], then his son [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chronicles* 4:25).
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lived in the south, at the edge of the desert where the people of [[Yishmaʿeʾl|Yishmāʿéʾl]] passed. Some families may have mixed. The text does not say.
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lived in the south, at the edge of the desert where the people of [[Yishmaʿeʾl|YishmāʿÉʾl]] passed. Some families may have mixed. The text does not say.
 
 ## See also
 
@@ -27,7 +27,7 @@ Son: [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]].
 
 One other person bears it.
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, son of Yishmāʿéʾl]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, son of YishmāʿÉʾl]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ One other person bears it.
 — · מִבְשָׂם
 
 Several people bear this name; the number 4017 belongs to all of them.
+
+Nature : personne

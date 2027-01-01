@@ -31,3 +31,5 @@ Then they all seize [[Sostenes|Sōsthenēs]], the leader of the synagogue, and b
 G1058 · Γαλλίων
 
 This name comes to us only from the Greek of the New Testament: Γαλλίων.
+
+Nature : personne

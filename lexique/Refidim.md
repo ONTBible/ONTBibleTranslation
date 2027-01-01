@@ -14,7 +14,7 @@
 
 ## Pas d'eau
 
-[[Yisraʾel|Yisřāʾél]] est sorti de [[Mitsrayim|Mitsřayim]] et marche dans le désert. On plante les tentes à Řəfīdīm, « *et pas d'eau à boire pour le peuple* » (*Exode* 17:1).
+[[Yisraʾel|YisřāʾÉl]] est sorti de [[Mitsrayim|Mitsřayim]] et marche dans le désert. On plante les tentes à Řəfīdīm, « *et pas d'eau à boire pour le peuple* » (*Exode* 17:1).
 
 La soif monte, et la colère avec elle. « *Pourquoi nous as-tu fait monter de [[Mitsrayim|Mitsřayim]] ? Pour me faire mourir de soif, moi, mes fils et mes troupeaux ?* » (17:3). [[Mosheh|Moshèh]] crie vers **YHWH** : encore un peu, et ils vont le lapider.
 
@@ -22,7 +22,7 @@ La soif monte, et la colère avec elle. « *Pourquoi nous as-tu fait monter de 
 
 ## Des mains trop lourdes
 
-Puis [[ʿAmaleq|ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] mène le combat. [[Mosheh|Moshèh]] monte sur la colline. Tant qu'il tient la main levée, [[Yisraʾel|Yisřāʾél]] est le plus fort. Quand il la baisse, c'est [[ʿAmaleq|ʿĂmāléq]].
+Puis [[ʿAmaleq|ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] mène le combat. [[Mosheh|Moshèh]] monte sur la colline. Tant qu'il tient la main levée, [[Yisraʾel|YisřāʾÉl]] est le plus fort. Quand il la baisse, c'est [[ʿAmaleq|ʿĂmāléq]].
 
 Ses mains deviennent lourdes. On lui glisse une pierre pour s'asseoir. [[ʾAharon|ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] soutiennent ses mains, un de chaque côté, et elles tiennent « *jusqu'au coucher du soleil* » (17:12). ==Il a fallu deux hommes pour tenir les bras d'un troisième.==
 
@@ -47,3 +47,5 @@ L'eau : [[Mosheh|Moshèh]], [[Merivah|Məřīvāh]]. Le combat : [[Yehoshuaʿ-fi
 ## Source
 
 7508 · רְפִידִים
+
+Nature : lieu

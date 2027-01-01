@@ -23,7 +23,7 @@ Die Liste der Vorfahren des Sängers [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] füh
 
 Das Haus: [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]], der Vater.
 
-Der Sohn: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
+Der Sohn: [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]].
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Der Sohn: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]].
 ## Source
 
 2979 · יְאָתְרַי
+
+Nature : personne

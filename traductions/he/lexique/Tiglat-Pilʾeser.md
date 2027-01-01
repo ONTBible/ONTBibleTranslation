@@ -40,3 +40,5 @@
 ## Source
 
 8407 · תִּגְלַת פִּלְאֶסֶר
+
+Nature : personne

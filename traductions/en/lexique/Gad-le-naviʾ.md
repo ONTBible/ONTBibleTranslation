@@ -30,9 +30,9 @@ Gād comes back that same day: [[Dawid|Dāwid]] must go up there and build an al
 
 ## What he left behind
 
-*1 Chronicles* 29:29 says where to read the story of [[Dawid|Dāwid]]. The verse cites the words of [[Shemuʾel|Shəmūʾél]], those of [[Natan-le-naviʾ|Nāthān]] and those of “Gād, the *ḥozèh*”. We no longer have a book that bears his name.
+*1 Chronicles* 29:29 says where to read the story of [[Dawid|Dāwid]]. The verse cites the words of [[Shemuʾel|ShəmūʾÉl]], those of [[Natan-le-naviʾ|Nāthān]] and those of “Gād, the *ḥozèh*”. We no longer have a book that bears his name.
 
-Another trace remains in the music. When the **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]] puts the [[Lewi|Ləwiyyim]] back in their place, with their cymbals, their harps and their lyres, he follows an old order. This order came from [[Dawid|Dāwid]], from Gād and from [[Natan-le-naviʾ|Nāthān]] (*2 Chronicles* 29:25).
+Another trace remains in the music. When the **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]] puts the [[Lewi|Ləwiyyim]] back in their place, with their cymbals, their harps and their lyres, he follows an old order. This order came from [[Dawid|Dāwid]], from Gād and from [[Natan-le-naviʾ|Nāthān]] (*2 Chronicles* 29:25).
 
 ## The same name
 
@@ -51,3 +51,5 @@ One other person bears it.
 — · גָּד
 
 Several people bear this name; the number 1410 belongs to all of them.
+
+Nature : personne

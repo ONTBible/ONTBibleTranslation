@@ -38,7 +38,7 @@ Die Brüder: [[Yeter-fils-de-Gidʿon|Yèthèř]] und [[ʾAvimelekh-fils-de-Gidʿ
 Zwei weitere Personen tragen ihn.
 
 - [[Yotam-fils-de-Yohday|Yōthām, Sohn von Yohday]]
-- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, Sohn von ʿUzziyyāhū]]
+- [[Yotam-fils-de-ʿUzziyyahu|Yōthām, Sohn von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Zwei weitere Personen tragen ihn.
 — · יוֹתָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3147 gehört ihnen allen.
+
+Nature : personne

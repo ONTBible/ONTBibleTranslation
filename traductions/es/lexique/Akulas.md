@@ -41,3 +41,5 @@ Su **ʾishshāh**: [[Priskilla]].
 G207 · Ἀκύλας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἀκύλας.
+
+Nature : personne

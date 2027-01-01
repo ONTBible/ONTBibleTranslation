@@ -15,7 +15,7 @@ Add a syllable to *ou*, “not”, and you have (*oukhi* / οὐχί), which mea
 
 ### No, but
 
-On its own, the word cuts the matter short. On the eighth day, the neighbors and relatives want to call the child [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], like his father. His mother, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], answers: “Oukhi! *But he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (*Luke* 1:60).
+On its own, the word cuts the matter short. On the eighth day, the neighbors and relatives want to call the child [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], like his father. His mother, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], answers: “Oukhi! *But he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (*Luke* 1:60).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uses it to overturn what people believe: “*Do you think that I came to give* **shālōm** *on the* **ʾèřèts**? Oukhi, *I tell you, but rather division*” (*Luke* 12:51).
 

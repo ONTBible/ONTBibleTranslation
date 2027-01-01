@@ -18,13 +18,13 @@
 
 ## Ein Nachkomme, der schlägt
 
-Fast vier Jahrhunderte später ist [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], „*Sohn von ʾImméř*“, oberster Aufseher im Haus von **YHWH**. Er hört, wie [[Yirmeyahu|Yiřməyāhū]] das Unglück der Stadt ankündigt. Er lässt ihn schlagen und legt ihn bis zum nächsten Tag in Fesseln (*Jeremia* 20:1-3). „Sohn“ heißt hier, dass er aus dieser Familie ist.
+Fast vier Jahrhunderte später ist [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], „*Sohn von ʾImméř*“, oberster Aufseher im Haus von **YHWH**. Er hört, wie [[Yirmeyahu|YiřməYāhū]] das Unglück der Stadt ankündigt. Er lässt ihn schlagen und legt ihn bis zum nächsten Tag in Fesseln (*Jeremia* 20:1-3). „Sohn“ heißt hier, dass er aus dieser Familie ist.
 
 ## Nach Bāvèl
 
 Das angekündigte Unglück kommt. Die Stadt fällt, und das Volk wird verschleppt. Die Familie von ʾImméř verschwindet deshalb nicht. Bei der Rückkehr zählt sie tausendzweiundfünfzig Personen (*Esra* 2:37 und *Nehemia* 7:40).
 
-Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] die Männer suchen lässt, die mit Frauen anderer Völker verheiratet sind, findet er in dieser Familie zwei: [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] und [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esra* 10:20).
+Als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] die Männer suchen lässt, die mit Frauen anderer Völker verheiratet sind, findet er in dieser Familie zwei: [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] und [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh]] (*Esra* 10:20).
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · אִמֵּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 564 gehört ihnen allen.
+
+Nature : personne

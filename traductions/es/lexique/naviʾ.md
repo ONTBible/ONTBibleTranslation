@@ -11,13 +11,13 @@
 
 Un hombre está a la puerta de una ciudad y anuncia lo que va a pasar. Es la imagen que tenemos del profeta, y se queda corta.
 
-Mira lo que hacen los **nəvīʾīm**, página tras página. Miran ==lo que hay==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] ve a los comerciantes que falsean la balanza (Amós 8:5). [[Yirmeyahu|Yiřməyāhū]] ve a un rey que se hace un palacio con un trabajo que no paga (Jeremías 22:13). [[Yeshaʿyahu|Yəshaʿyāhū]] ve a la viuda a la que han dejado sin nada, mientras en el culto no falla ni un detalle (Isaías 1:13-17 y 10:2).
+Mira lo que hacen los **nəvīʾīm**, página tras página. Miran ==lo que hay==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] ve a los comerciantes que falsean la balanza (Amós 8:5). [[Yirmeyahu|YiřməYāhū]] ve a un rey que se hace un palacio con un trabajo que no paga (Jeremías 22:13). [[Yeshaʿyahu|YəshaʿYāhū]] ve a la viuda a la que han dejado sin nada, mientras en el culto no falla ni un detalle (Isaías 1:13-17 y 10:2).
 
 Y entonces hablan. Le cantan las verdades al rey, al juez, al que vende. Pero no lo hacen por carácter, ni en su propio nombre: pronuncian el **mishpāt** sobre lo que ven. Dicen dónde se cumple la **bəřīth**, y dónde se la traiciona.
 
 ## ¿Y el futuro?
 
-También lo anuncian, y a menudo. Pero viene ==como una consecuencia==. **YHWH** se lo explica a [[Yirmeyahu|Yiřməyāhū]]: si habló de destruir un **gōy** y ese **gōy** deja su mal, entonces él también se vuelve atrás de lo que había dicho (Jeremías 18:7-8). Es lo que ocurre con [[Ninweh|Nīnəwéh]] (Jonás 3:10).
+También lo anuncian, y a menudo. Pero viene ==como una consecuencia==. **YHWH** se lo explica a [[Yirmeyahu|YiřməYāhū]]: si habló de destruir un **gōy** y ese **gōy** deja su mal, entonces él también se vuelve atrás de lo que había dicho (Jeremías 18:7-8). Es lo que ocurre con [[Ninweh|Nīnəwéh]] (Jonás 3:10).
 
 El ==nāvīʾ== (*nāvīʾ* / נָבִיא) no adivina. Dice adónde lleva el camino por el que vas, ==y lo dice para que cambies de camino==.
 
@@ -51,7 +51,7 @@ De ahí también que la ONT llame *Gəvūřōth ha-Nəvīʾīm* al libro que sol
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 316 veces, 95 de ellas en Yiřməyāhū; *nəvīʾāh*, 6 veces.
+- ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 316 veces, 95 de ellas en YiřməYāhū; *nəvīʾāh*, 6 veces.
 - [T. Jonathan Stökl, «נָבִיא/נְבִיאָה»](https://sahd-online.com/words/nabi2/), *Semantics of Ancient Hebrew Database*, 2010, revisado en 2024. Expone el debate entre «el que llama» (Fleming) y «aquel a quien se llama» (Huehnergard). Añade que la palabra no conservó un sentido único de un libro a otro.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נָבִיא. Traducen primero por ==portavoz==.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen N/1, páginas 31 y 32, en las entradas *nabû*: llamar, nombrar para un cargo, proclamar. La inscripción de Ḥammurapi está citada allí.
@@ -59,7 +59,7 @@ De ahí también que la ONT llame *Gəvūřōth ha-Nəvīʾīm* al libro que sol
 
 ## Formes
 
-naviʾ · neviʾim · Neviʾim · nəvīʾīm
+naviʾ
 
 ## Source
 

@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, kohén con la trompeta
+# YaḥăzīʾÉl, kohén con la trompeta
 
 ## Pronunciación
 
@@ -9,20 +9,20 @@
 
 ## El **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
 
 ## Tocar sin cesar
 
-El arca de la **bəřīth**, el compromiso de **ʾĔlohīm**, está por fin en su tienda en [[Yerushalayim|Yəřūshālayim]]. La fiesta ha terminado, pero [[Dawid|Dāwid]] no quiere que vuelva el silencio. Coloca delante del arca un equipo de músicos. Dos **kohănīm** se unen a ellos con trompetas: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] y Yaḥăzīʾél. Su tarea es tocar «*sin cesar*» (*1 Crónicas* 16:6). Yaḥăzīʾél no estaba entre los siete trompetistas del cortejo (*1 Crónicas* 15:24). Lo descubrimos aquí.
+El arca de la **bəřīth**, el compromiso de **ʾĔlohīm**, está por fin en su tienda en [[Yerushalayim|Yəřūshālayim]]. La fiesta ha terminado, pero [[Dawid|Dāwid]] no quiere que vuelva el silencio. Coloca delante del arca un equipo de músicos. Dos **kohănīm** se unen a ellos con trompetas: [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] y YaḥăzīʾÉl. Su tarea es tocar «*sin cesar*» (*1 Crónicas* 16:6). YaḥăzīʾÉl no estaba entre los siete trompetistas del cortejo (*1 Crónicas* 15:24). Lo descubrimos aquí.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, arquero de Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, hijo de Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, hijo de Ḥèvřōn]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, padre de Shəkhanyāh]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, arquero de Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, hijo de ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, hijo de Ḥèvřōn]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, padre de ShəkhanYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras cuatro personas lo llevan.
 — · יַחֲזִיאֵל
 
 Varias personas llevan este nombre; el número 3166 es el de todas ellas.
+
+Nature : personne

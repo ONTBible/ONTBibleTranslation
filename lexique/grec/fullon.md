@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Une feuille d'arbre, c'est un (*fullon* / φύλλον). Le grec parle aussi des feuilles d'une fleur, ses pétales. Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois comparés sur 12 rendent (*ʿālèh* / עָלֶה | *fullon* / φύλλον), « feuille » : c'est le mot du figuier de *Genèse* 3:7 et du rameau d'olivier de *Genèse* 8:11.
+Une feuille d'arbre, c'est un (*fullon* / φύλλον). Le grec parle aussi des feuilles d'une fleur, ses pétales. Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois comparés sur 12 rendent (*ʿālèh* / עָלֶה | *fullon* / φύλλον), « feuille » : c'est le mot du figuier de *Genèse* 3:7 et de la feuille d'olivier de *Genèse* 8:11.
 
 Cinq emplois sur six concernent un figuier. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a faim. De loin, il en voit un « *qui avait des* fulla » ; il s'approche, et « *il ne trouva rien, sinon des* fulla, *car ce n'était pas le temps des figues* » (*Marc* 11:13). Ailleurs, les mêmes feuilles annoncent une saison : quand elles sortent, « *vous savez que l'été est proche* » (*Matthieu* 24:32).
 
-Le dernier emploi est au bord du fleuve de la ville à venir. L'arbre de vie y porte du fruit chaque mois, « *et les* fulla *de l'arbre sont pour la guérison des* **gōyim** » (*Apocalypse* 22:2). [[Yeḥezqeʾl|Yəḥèzqéʾl]] avait déjà vu, près d'une eau sortie du sanctuaire, des arbres dont la feuille guérit (*Ézéchiel* 47:12).
+Le dernier emploi est au bord du fleuve de la ville à venir. L'arbre de vie y porte du fruit chaque mois, « *et les* fulla *de l'arbre sont pour la guérison des* **gōyim** » (*Apocalypse* 22:2). [[Yeḥezqeʾl|YəḥèzqÉʾl]] avait déjà vu, près d'une eau sortie du sanctuaire, des arbres dont la feuille guérit (*Ézéchiel* 47:12).
 
 ## D'où nous le savons
 

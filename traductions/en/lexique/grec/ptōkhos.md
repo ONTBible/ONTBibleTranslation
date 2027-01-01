@@ -19,7 +19,7 @@ Greek has another word, *penēs*, for someone who works and lives on little. ==T
 
 The Septuagint, the Greek translation of the Hebrew Bible, used this word for several Hebrew words. The first is (*ʿānī* / עָנִי | *ptōkhos* / πτωχός), the afflicted, in 26 of the 66 uses compared. Next come *dal*, the poor, 16 times, and *ʾèvyōn*, the one in need, 10 times. So Hebrew has shades that the Greek brings together.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads from the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]]. The one who speaks there has been anointed to “*announce good news to the* ptōkhois” (*Luke* 4:18). The Hebrew has the plural of **ʿānāw** there (*Isaiah* 61:1).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads from the scroll of [[Yeshaʿyahu|YəshaʿYāhū]]. The one who speaks there has been anointed to “*announce good news to the* ptōkhois” (*Luke* 4:18). The Hebrew has the plural of **ʿānāw** there (*Isaiah* 61:1).
 
 ### Poor by the řūaḥ
 

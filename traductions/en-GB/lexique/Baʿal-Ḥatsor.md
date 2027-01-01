@@ -37,3 +37,5 @@ Tell ʿAsur has been suggested, a height of more than a thousand metres, about e
 ## Source
 
 1178 · בַּעַל חָצוֹר
+
+Nature : lieu

@@ -6,7 +6,7 @@
 
 ## Tout le monde le savait
 
-Son fils n'avait pas reçu la **mīlāh**, la coupure dans la chair que portent les garçons de [[Yisraʾel|Yisřāʾél]]. Le père l'avait-il refusée ? On peut le penser, mais le texte ne l'explique pas.
+Son fils n'avait pas reçu la **mīlāh**, la coupure dans la chair que portent les garçons de [[Yisraʾel|YisřāʾÉl]]. Le père l'avait-il refusée ? On peut le penser, mais le texte ne l'explique pas.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] veut emmener [[Timoteos|Timotheos]] avec lui. Il lui fait la **mīlāh**, à cause des [[Ioudaioi|Yəhūdīm]] de la région, « *car tous savaient que son père était grec* » (*Actes* 16:3). Le père n'intervient pas dans la scène. Le verbe est au passé, « était » : il est peut-être déjà mort. Le grec ne permet pas de l'affirmer.
 
@@ -19,3 +19,5 @@ Quand [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle plus tard d'où vient l'**ʾĕmū
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

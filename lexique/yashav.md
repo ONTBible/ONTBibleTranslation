@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des vieillards sont assis sur une place, un bâton à la main. Autour d'eux, des enfants jouent. C'est ainsi que [[Zekharyah-le-naviʾ|Zəkhařyāh]] imagine [[Yerushalayim|Yəřūshālayim]] en paix : « *des vieux et des vieilles s'assiéront encore sur ses places* » (Zacharie 8:4).
+Des vieillards sont assis sur une place, un bâton à la main. Autour d'eux, des enfants jouent. C'est ainsi que [[Zekharyah-le-naviʾ|ZəkhařYāh]] imagine [[Yerushalayim|Yəřūshālayim]] en paix : « *des vieux et des vieilles s'assiéront encore sur ses places* » (Zacharie 8:4).
 
 Le verbe est *yāshav* (יָשַׁב). Il veut dire ==s'asseoir==, et il veut dire aussi ==rester, habiter==. Pour nous ce sont trois verbes. ==En hébreu, habiter un pays, c'est s'y asseoir.==
 

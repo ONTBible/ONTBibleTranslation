@@ -15,21 +15,21 @@
 
 El primer versículo lo levanta como una estatua. Comandante del ejército del rey de [[ʾĂřām]], ==grande ante su señor==, con el rostro en alto; y el texto añade algo que no se lee sin detenerse: ==por él **YHWH** había dado la liberación a [[ʾAram|ʾĂřām]]==. La palabra es *təshūʿāh* — la raíz misma del nombre de [[ʾĔlīshāʿ]]. Luego la frase termina con una sola palabra, que da la vuelta a todo lo anterior: *gibbōř ḥayil, mətsořāʿ* — un hombre de valor, ==herido de *tsāřaʿath*==, ese mal de la piel que vuelve **loʾ tāhōř**.
 
-El remedio viene de abajo. Una incursión aramea ha traído de [[Yisřāʾél]] a una ==niña pequeña==, que sirve a la esposa de Naʿămān. Es ella quien habla: «Si mi señor estuviera ante el **nāvīʾ** que está en [[Shomron|Shoməřōn]]…»
+El remedio viene de abajo. Una incursión aramea ha traído de [[YisřāʾÉl]] a una ==niña pequeña==, que sirve a la esposa de Naʿămān. Es ella quien habla: «Si mi señor estuviera ante el **nāvīʾ** que está en [[Shomron|Shoməřōn]]…»
 
-El rey de [[ʾAram|ʾĂřām]] escribe al rey de [[Yisraʾel|Yisřāʾél]], que rasga sus vestidos: ¿soy yo **ʾĔlohīm**, para hacer morir y hacer vivir? [[ʾElishaʿ|ʾĔlīshāʿ]] manda decir: que venga, ==y sabrá que hay un **nāvīʾ** en [[Yisraʾel|Yisřāʾél]]==.
+El rey de [[ʾAram|ʾĂřām]] escribe al rey de [[Yisraʾel|YisřāʾÉl]], que rasga sus vestidos: ¿soy yo **ʾĔlohīm**, para hacer morir y hacer vivir? [[ʾElishaʿ|ʾĔlīshāʿ]] manda decir: que venga, ==y sabrá que hay un **nāvīʾ** en [[Yisraʾel|YisřāʾÉl]]==.
 
 Naʿămān llega con sus caballos y su carro, y se detiene a la puerta. [[ʾElishaʿ|ʾĔlīshāʿ]] ==no sale==. Envía a un mensajero: ve, sumérgete siete veces en el [[Yařdén]], tu **bāsāř** volverá a ti, y serás **tāhōř**.
 
-Naʿămān se va enojado, y dice lo que esperaba: «Yo me decía: va a salir, se pondrá de pie, llamará al **shém** de **YHWH** su **ʾĔlohīm**, agitará la mano sobre el lugar…» Esperaba ==un gesto==. Y los ríos de [[Dammeseq|Dammèsèq]], el Amanah y el Parpar, ¿no valen más que todas las aguas de [[Yisraʾel|Yisřāʾél]]? Sus servidores lo hacen volver: «Padre mío, si el **nāvīʾ** te hubiera pedido una cosa grande, ¿no la habrías hecho?»
+Naʿămān se va enojado, y dice lo que esperaba: «Yo me decía: va a salir, se pondrá de pie, llamará al **shém** de **YHWH** su **ʾĔlohīm**, agitará la mano sobre el lugar…» Esperaba ==un gesto==. Y los ríos de [[Dammeseq|Dammèsèq]], el Amanah y el Parpar, ¿no valen más que todas las aguas de [[Yisraʾel|YisřāʾÉl]]? Sus servidores lo hacen volver: «Padre mío, si el **nāvīʾ** te hubiera pedido una cosa grande, ¿no la habrías hecho?»
 
 Baja y se sumerge siete veces — el verbo es *tāval*, del que viene la **təvīlāh**. Y su **bāsāř** vuelve a ser ==como el **bāsāř** de un niño pequeño==. El hebreo dice *naʿař qāton*; al comienzo del relato, la cautiva era una *naʿăřāh qətannāh*. ==El gran jefe es devuelto a la infancia por la palabra de una niña.==
 
-Vuelve a ponerse ante el **nāvīʾ**: «Ahora sé que no hay **ʾĔlohīm** en toda la **ʾèřèts**, sino en [[Yisraʾel|Yisřāʾél]].» El regalo es rechazado. Pide entonces ==dos cargas de mulo de **ʾădāmāh**== — tierra de este país, para ofrecer la **ʿolāh** solo a **YHWH**, en su casa. Y pide de antemano que se le perdone una cosa: cuando su señor entre a postrarse en la casa de Rimmon, apoyado en su brazo, él tendrá que inclinarse con él.
+Vuelve a ponerse ante el **nāvīʾ**: «Ahora sé que no hay **ʾĔlohīm** en toda la **ʾèřèts**, sino en [[Yisraʾel|YisřāʾÉl]].» El regalo es rechazado. Pide entonces ==dos cargas de mulo de **ʾădāmāh**== — tierra de este país, para ofrecer la **ʿolāh** solo a **YHWH**, en su casa. Y pide de antemano que se le perdone una cosa: cuando su señor entre a postrarse en la casa de Rimmon, apoyado en su brazo, él tendrá que inclinarse con él.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] responde dos palabras: «Ve lə-**shālōm**.» No decide nada más.
 
-En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo nombra en [[Natsrat|Nātsəřath]]: en tiempos de [[ʾElishaʿ|ʾĔlīshāʿ]], muchos hombres de [[Yisraʾel|Yisřāʾél]] tenían la *tsāřaʿath*, ==y ninguno fue vuelto **tāhōř**, sino Naʿămān el arameo== (*Lucas* 4:27).
+En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo nombra en [[Natsrat|Nātsəřath]]: en tiempos de [[ʾElishaʿ|ʾĔlīshāʿ]], muchos hombres de [[Yisraʾel|YisřāʾÉl]] tenían la *tsāřaʿath*, ==y ninguno fue vuelto **tāhōř**, sino Naʿămān el arameo== (*Lucas* 4:27).
 
 ## En griego
 
@@ -63,3 +63,5 @@ Otras tres personas lo llevan.
 G3497 · Ναιμάν
 
 Varias personas llevan este nombre; el número 5283 es el de todas ellas.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Shimřōn* / שִׁמְרוֹן). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi. Son **mèlèkh** s'est battu contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1).
+(*Shimřōn* / שִׁמְרוֹן). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi. [[Le-roi-de-Shimron|Son mèlèkh]] s'est battu contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1).
 
 ## Le quatrième fils
 
@@ -40,3 +40,5 @@ Ses frères : [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Puwwah|Puwwāh]] et [[Yas
 — · שִׁמְרוֹן
 
 Le numéro 8110 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne · lieu

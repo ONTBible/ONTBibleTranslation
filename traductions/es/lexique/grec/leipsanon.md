@@ -10,7 +10,7 @@
 
 Lo que queda atrás: (*leipsanon* / λείψανον) viene de *leipō*, «dejar». Un trozo de barco, un pedazo de tierra, la huella de una sonrisa pueden llevar ese nombre. Para un muerto, el griego hace como el español, que habla de los «restos».
 
-[[ʾadam|ʾĀdām]] ha sido levantado y llevado al Jardín. Su cuerpo sigue allí donde murió. [[Mikhaʾel|Mīkhāʾél]], el jefe de los **malʾākhīm**, ruega entonces «*acerca de los funerales del* leipsanon» (*Apocalipsis de Moisés*, capítulo 38). **ʾĔlohīm** ordena a todos los **malʾākhīm** que se reúnan, y van a buscar el cuerpo.
+[[ʾadam|ʾĀdām]] ha sido levantado y llevado al Jardín. Su cuerpo sigue allí donde murió. [[Mikhaʾel|MīkhāʾÉl]], el jefe de los **malʾākhīm**, ruega entonces «*acerca de los funerales del* leipsanon» (*Apocalipsis de Moisés*, capítulo 38). **ʾĔlohīm** ordena a todos los **malʾākhīm** que se reúnan, y van a buscar el cuerpo.
 
 ## Cómo lo sabemos
 

@@ -9,7 +9,7 @@
 
 ## Seventeen pieces of silver
 
-[[Yerushalayim|Yəřūshālayim]] is under siege. The king has had [[Yirmeyahu|Yiřməyāhū]] locked up. A cousin comes to see him, and offers to sell him a field. [[Yirmeyahu|Yiřməyāhū]] buys it: he weighs the silver, seventeen pieces, he signs, he calls in witnesses (*Jeremiah* 32:9-10).
+[[Yerushalayim|Yəřūshālayim]] is under siege. The king has had [[Yirmeyahu|YiřməYāhū]] locked up. A cousin comes to see him, and offers to sell him a field. [[Yirmeyahu|YiřməYāhū]] buys it: he weighs the silver, seventeen pieces, he signs, he calls in witnesses (*Jeremiah* 32:9-10).
 
 The verb is *qānāh* (קָנָה): ==to acquire, to buy==. It is a market word. You *qānāh* a field, an ox, a clay pot. And even wisdom: “*Acquire* **ḥokhmāh**” (*Proverbs* 4:7).
 
@@ -35,7 +35,7 @@ Think of a potter who points to a jar on the shelf and says: “That one is mine
 
 ## The ox knows its own
 
-The book of Isaiah opens almost on this word: “*The ox knows its* qonéh, *and the donkey its master's manger. [[Yisraʾel|Yisřāʾél]] does not know*” (*Isaiah* 1:3).
+The book of Isaiah opens almost on this word: “*The ox knows its* qonéh, *and the donkey its master's manger. [[Yisraʾel|YisřāʾÉl]] does not know*” (*Isaiah* 1:3).
 
 The ox has not read the scholars. ==It knows whose it is, and who feeds it.==
 

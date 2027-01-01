@@ -16,13 +16,13 @@ Un nombre transparente: **ʾÉl**, y *ʿāzař* (*ʿāzař* / עָזַר) — ==
 
 Es el tercer hijo de [[ʾAhăřon]] y de [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] (*Éxodo* 6:23). No era el heredero.
 
-Los dos mayores, [[Nādāv]] y [[ʾĂvīhūʾ]], mueren ante **YHWH**. El mismo día, [[Mosheh|Moshèh]] dice a [[ʾAharon|ʾAhăřon]] y a los dos hijos que quedan: ==no se suelten el cabello, no se rasguen las ropas==. Todo [[Yisraʾel|Yisřāʾél]] llorará el incendio; ellos no saldrán de la entrada de la tienda, «*porque el aceite de la unción de* **YHWH** *está sobre ustedes*» (*Levítico* 10:6-7). Lo que les impide llorar a sus hermanos es el cargo que ya llevan.
+Los dos mayores, [[Nādāv]] y [[ʾĂvīhūʾ]], mueren ante **YHWH**. El mismo día, [[Mosheh|Moshèh]] dice a [[ʾAharon|ʾAhăřon]] y a los dos hijos que quedan: ==no se suelten el cabello, no se rasguen las ropas==. Todo [[Yisraʾel|YisřāʾÉl]] llorará el incendio; ellos no saldrán de la entrada de la tienda, «*porque el aceite de la unción de* **YHWH** *está sobre ustedes*» (*Levítico* 10:6-7). Lo que les impide llorar a sus hermanos es el cargo que ya llevan.
 
 El texto añade más adelante: «*no tenían hijos*» (*Números* 3:4). El cargo baja, pues, hasta él y hasta [[ʾItamar|ʾĪthāmāř]], ==y lo ejercen ante los ojos de su padre== — *ʿal-pəné [[ʾAharon|ʾAhăřon]] ʾăvīhèm*. Recibe también una guardia: es ==el jefe de los jefes de [[Léwī]]==, y vela sobre los que guardan el **qodèsh** (*Números* 3:32).
 
 ## Los incensarios
 
-Después de la revuelta de [[Qořaḥ]], doscientos cincuenta hombres fueron consumidos con sus incensarios. ʾÈlʿāzāř recoge esos incensarios de bronce de en medio del incendio, y los martillan en láminas para recubrir el altar. ==Un recuerdo para los hijos de [[Yisraʾel|Yisřāʾél]]== (*zikkāřōn* / זִכָּרוֹן): que ningún extraño a la semilla de [[ʾAharon|ʾAhăřon]] se acerque para hacer subir el incienso, «*y que no sea como [[Qoraḥ|Qořaḥ]] y su ʿédāh*» (*Números* 17:2-5 (16:37-40)).
+Después de la revuelta de [[Qořaḥ]], doscientos cincuenta hombres fueron consumidos con sus incensarios. ʾÈlʿāzāř recoge esos incensarios de bronce de en medio del incendio, y los martillan en láminas para recubrir el altar. ==Un recuerdo para los hijos de [[Yisraʾel|YisřāʾÉl]]== (*zikkāřōn* / זִכָּרוֹן): que ningún extraño a la semilla de [[ʾAharon|ʾAhăřon]] se acerque para hacer subir el incienso, «*y que no sea como [[Qoraḥ|Qořaḥ]] y su ʿédāh*» (*Números* 17:2-5 (16:37-40)).
 
 ## La montaña
 
@@ -38,9 +38,9 @@ Con [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], reparte el país (*Josué* 14:1). M
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], a quien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama fuera de la tumba; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]] tendido a la puerta del rico (*Lucas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]], a quien describe *Yōséf bén Mattithyāhū* (Josefo).
+El mismo **shém**, llevado por otros: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], a quien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama fuera de la tumba; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]] tendido a la puerta del rico (*Lucas* 16:20); [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]], a quien describe *Yōséf bén MattithYāhū* (Josefo).
 
-Los libros de *Shəmūʾél* se lo dan también al hijo de [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], puesto aparte para guardar el arca de **YHWH** en [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), y a uno de los tres **gibbořīm** de [[Dāwid]], cuya mano, cansada, ==se pega a la espada== — es el verbo **dāvaq** (*2 Samuel* 23:10).
+Los libros de *ShəmūʾÉl* se lo dan también al hijo de [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], puesto aparte para guardar el arca de **YHWH** en [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), y a uno de los tres **gibbořīm** de [[Dāwid]], cuya mano, cansada, ==se pega a la espada== — es el verbo **dāvaq** (*2 Samuel* 23:10).
 
 Su casa: [[ʾAhăřon]], su padre; [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], su madre; [[Nādāv]] y [[ʾĂvīhūʾ]], sus hermanos; [[Pinḥas|Pīnəḥās]], su hijo.
 
@@ -75,3 +75,5 @@ Otras nueve personas lo llevan.
 Varias personas llevan este nombre; el número 499 es el de todas ellas.
 
 Este número vale para todos los que llevan el nombre.
+
+Nature : personne

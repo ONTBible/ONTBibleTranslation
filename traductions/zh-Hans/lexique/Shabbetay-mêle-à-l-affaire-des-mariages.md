@@ -15,7 +15,7 @@
 
 ## “那个 Léwī（莱威¯）族的人”
 
-这一节提到四个人，只有 Shabbəthay（沙卜伯撒伊）写出了支派：他是“*那个 [[Lewi|Léwī]]（莱威¯）族的人*”。在娶外族女子这件事上，他和 [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]]（默舒勒拉¯姆）一起支持 [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（约¯纳¯撒¯恩）和 [[Yaḥzeyah|Yaḥzəyāh]]（雅合泽雅¯°；*以斯拉记* 10:15）。我们不知道，他们是反对这件事，还是主持这件事。
+这一节提到四个人，只有 Shabbəthay（沙卜伯撒伊）写出了支派：他是“*那个 [[Lewi|Léwī]]（莱威¯）族的人*”。在娶外族女子这件事上，他和 [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]]（默舒勒拉¯姆）一起支持 [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]（约¯纳¯撒¯恩）和 [[Yaḥzeyah|YaḥzəYāh]]（雅合泽雅¯°；*以斯拉记* 10:15）。我们不知道，他们是反对这件事，还是主持这件事。
 
 后来有一个 [[Shabbetay-qui-explique-la-torah|Shabbəthay]]（沙卜伯撒伊），向百姓讲解 [[Mosheh|Moshèh]]（摩榭°）的教导（*尼希米记* 8:7）。这个名字很少见。也许就是他。
 
@@ -38,3 +38,5 @@
 — · שַׁבְּתַי
 
 叫这个名字的不止一个人；编号 7678 是他们共用的。
+
+Nature : personne

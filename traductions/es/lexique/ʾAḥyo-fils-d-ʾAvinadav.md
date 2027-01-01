@@ -47,3 +47,5 @@ Otras dos personas lo llevan.
 — · אַחְיוֹ
 
 Varias personas llevan este nombre; el número 283 es el de todas ellas.
+
+Nature : personne

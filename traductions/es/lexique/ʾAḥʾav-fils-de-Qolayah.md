@@ -1,4 +1,4 @@
-# ʾAḥʾāv, hijo de Qōlāyāh
+# ʾAḥʾāv, hijo de QōlāYāh
 
 ## Pronunciación
 
@@ -14,19 +14,19 @@
 
 ## Un portador de palabras falsas
 
-ʾAḥʾāv vive en [[Bavel|Bāvèl]], entre la gente de [[Yehudah|Yəhūdāh]] llevada al exilio. Les habla en nombre de **YHWH**, con otro hombre, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv vive en [[Bavel|Bāvèl]], entre la gente de [[Yehudah|Yəhūdāh]] llevada al exilio. Les habla en nombre de **YHWH**, con otro hombre, [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]].
 
-Desde [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] escribe que esas palabras son falsas, y que **YHWH** no las ha enviado. Añade que los dos hombres se han acostado con las mujeres de sus vecinos (*Jeremías* 29:23).
+Desde [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|YiřməYāhū]] escribe que esas palabras son falsas, y que **YHWH** no las ha enviado. Añade que los dos hombres se han acostado con las mujeres de sus vecinos (*Jeremías* 29:23).
 
 ## Una maldición con su nombre
 
-**YHWH** los entregará al **mèlèkh** de [[Bavel|Bāvèl]], que los hará morir ante los ojos de los exiliados. Su nombre servirá después para maldecir a alguien: «*Que **YHWH** te trate como a [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] y como a ʾAḥʾāv, a quienes el **mèlèkh** de [[Bavel|Bāvèl]] asó al fuego*» (*Jeremías* 29:22).
+**YHWH** los entregará al **mèlèkh** de [[Bavel|Bāvèl]], que los hará morir ante los ojos de los exiliados. Su nombre servirá después para maldecir a alguien: «*Que **YHWH** te trate como a [[Tsidqiyyahu-fils-de-Maʿaseyah|TsidqiYYāhū]] y como a ʾAḥʾāv, a quienes el **mèlèkh** de [[Bavel|Bāvèl]] asó al fuego*» (*Jeremías* 29:22).
 
-El hebreo juega con los sonidos: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], el padre, *qəlālāh*, «maldición», y *qālām*, «los asó». Un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], mucho más antiguo, se llamaba también [[ʾAḥʾav|ʾAḥʾāv]].
+El hebreo juega con los sonidos: [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], el padre, *qəlālāh*, «maldición», y *qālām*, «los asó». Un **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], mucho más antiguo, se llamaba también [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## Ver también
 
-Su casa: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], su padre.
+Su casa: [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh]], su padre.
 
 ## El mismo nombre
 
@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · אַחְאָב
 
 Varias personas llevan este nombre; el número 256 es el de todas ellas.
+
+Nature : personne

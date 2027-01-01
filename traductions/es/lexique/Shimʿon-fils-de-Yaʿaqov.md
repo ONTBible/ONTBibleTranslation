@@ -33,7 +33,7 @@ De vuelta en [[Kenaʿan|Kənaʿan]], el padre lo cuenta entre sus pérdidas, con
 
 ## La palabra del padre
 
-Al final, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] los pone juntos, a él y a [[Lewi-fils-de-Yaʿaqov|Léwī]]: «*Shimʿōn y [[Lewi-fils-de-Yaʿaqov|Léwī]], hermanos*» — y a lo que tienen en la mano lo llama **kélīm** de violencia (*Génesis* 49:5). Se niega a que su **kāvōd** se una al **qāhāl** de ellos, y concluye: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|Yisřāʾél]]*» (49:6-7).
+Al final, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] los pone juntos, a él y a [[Lewi-fils-de-Yaʿaqov|Léwī]]: «*Shimʿōn y [[Lewi-fils-de-Yaʿaqov|Léwī]], hermanos*» — y a lo que tienen en la mano lo llama **kélīm** de violencia (*Génesis* 49:5). Se niega a que su **kāvōd** se una al **qāhāl** de ellos, y concluye: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|YisřāʾÉl]]*» (49:6-7).
 
 ## La tribu dispersada
 
@@ -41,7 +41,7 @@ Mira lo que pasa con la tribu que sale de él. Recibe su parte ==dentro de la de
 
 Los números van en el mismo sentido. En el primer recuento del desierto, la tribu tiene cincuenta y nueve mil trescientos hombres (*Números* 1:23); en el segundo, veintidós mil doscientos (26:14). Entre los dos está [[Peʿor|Pəʿōř]], y el hombre que hace entrar a una midyanita en el campamento es un jefe de casa de Shimʿōn (25:14). El texto no relaciona esa cifra con ese hombre.
 
-Cuando [[Moshèh]] dota a las tribus antes de morir, ==no nombra a Shimʿōn== (*Deuteronomio* 33) — él que, unos capítulos antes, lo había puesto entre los que estarían en el monte [[Gerizim|Gəřizīm]] para dotar al pueblo (27:12). Y el **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], en la tierra que ve repartida de nuevo entre las tribus, le devuelve ==una franja entera==, de oriente a occidente, y una puerta que lleva su nombre, al mediodía de la ciudad (*Ezequiel* 48:24-25, 33).
+Cuando [[Moshèh]] dota a las tribus antes de morir, ==no nombra a Shimʿōn== (*Deuteronomio* 33) — él que, unos capítulos antes, lo había puesto entre los que estarían en el monte [[Gerizim|Gəřizīm]] para dotar al pueblo (27:12). Y el **nāvīʾ** [[Yeḥezqeʾl|YəḥèzqÉʾl]], en la tierra que ve repartida de nuevo entre las tribus, le devuelve ==una franja entera==, de oriente a occidente, y una puerta que lleva su nombre, al mediodía de la ciudad (*Ezequiel* 48:24-25, 33).
 
 ## En griego
 
@@ -89,3 +89,5 @@ Otras once personas lo llevan.
 G4826 · Συμεών
 
 Varias personas llevan este nombre; el número 8095 es el de todas ellas.
+
+Nature : personne · peuple

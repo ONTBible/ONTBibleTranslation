@@ -37,3 +37,5 @@ Ein anderer Name, in dem sich dieselben zwei Buchstaben vermischt haben: [[Rifat
 1721 · דֹּדָנִים
 
 Man liest diesen Namen in *Genesis* 10:4.
+
+Nature : personne · peuple

@@ -1,4 +1,4 @@
-# Bévay（ベーヴァィ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の父
+# Bévay（ベーヴァィ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の父
 
 ## 発音
 
@@ -12,20 +12,20 @@
 
 ## 一族と同じ名
 
-「*Bévay（ベーヴァィ）の子らからは、Bévay（ベーヴァィ）の子Zəkhařyāh*（ゼ˘ッハㇽヤー）」（*エズラ記* 8:11）。この名は、文の中に二度出てきます。一度目は、一族全体の[[Bevay-ancêtre-d-une-famille-du-premier-retour|先祖]]です。二度目は、長[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]（ゼ˘ッハㇽヤー）の父です。
+「*Bévay（ベーヴァィ）の子らからは、Bévay（ベーヴァィ）の子Zəkhařyāh*（ゼ˘ッハㇽヤー）」（*エズラ記* 8:11）。この名は、文の中に二度出てきます。一度目は、一族全体の[[Bevay-ancêtre-d-une-famille-du-premier-retour|先祖]]です。二度目は、長[[Zekharyah-fils-de-Bevay|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の父です。
 
 父が、先祖の名を持っていたのかもしれません。あるいは「Bévay（ベーヴァィ）の子」は二度とも同じこと、Bévay（ベーヴァィ）の子孫、を言っているのかもしれません。本文は決めていません。
 
 ## あわせて読む
 
-息子：[[Zekharyah-fils-de-Bevay|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
+息子：[[Zekharyah-fils-de-Bevay|ZəkhařYāh]]（ゼ˘ッハㇽヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
 - [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay（ベーヴァィ）、最初に帰還した一族の先祖]]
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（ベーヴァィ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay（ベーヴァィ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 — · בֵּבַי
 
 この名を持つ人は何人もいます。893番は、その全員に共通の番号です。
+
+Nature : personne

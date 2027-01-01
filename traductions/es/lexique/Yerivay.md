@@ -16,13 +16,13 @@
 
 El padre de Yəřīvay se llama [[ʾElnaʿam|ʾÈlnāʿam]], «Dios es dulzura». El hijo lleva un nombre de disputa. El versículo los pone uno al lado del otro sin una palabra de explicación (*1 Crónicas* 11:46).
 
-Yəřīvay y su hermano [[Yoshawyah|Yōshawyāh]] combaten por [[Dawid|Dāwid]]. Forman parte de los dieciséis hombres fuertes que solo *1 Crónicas* ha conservado, al final de la lista. No se cuenta ninguno de sus combates.
+Yəřīvay y su hermano [[Yoshawyah|YōshawYāh]] combaten por [[Dawid|Dāwid]]. Forman parte de los dieciséis hombres fuertes que solo *1 Crónicas* ha conservado, al final de la lista. No se cuenta ninguno de sus combates.
 
 ## Ver también
 
 Su casa: [[ʾElnaʿam|ʾÈlnāʿam]], su padre.
 
-Su hermano: [[Yoshawyah|Yōshawyāh]].
+Su hermano: [[Yoshawyah|YōshawYāh]].
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Su hermano: [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 3403 · יְרִיבַי
+
+Nature : personne

@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · נֵרְגַּל שַׁרְאֶצֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5371 gehört ihnen allen.
+
+Nature : personne

@@ -33,3 +33,5 @@ El que viene de allí: [[Naḥum-le-naviʾ|Naḥūm]]. La ciudad de la que habla
 ## Source
 
 512 · אֶלְקֹשִׁי
+
+Nature : lieu

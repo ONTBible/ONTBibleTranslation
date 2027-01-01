@@ -19,7 +19,7 @@
 
 家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（ベレッㇸヤー）、[[Ḥasadyah|Ḥăsadyāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
+兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（ベレッㇸヤー）、[[Ḥasadyah|ḤăsadYāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@
 ## Source
 
 169 · אֹהֶל
+
+Nature : personne

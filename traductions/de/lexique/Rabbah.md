@@ -20,7 +20,7 @@ Man zeigte dort etwas Erstaunliches, das eiserne Bett von [[ʿOg|ʿŌg]], dem le
 
 ## Die Belagerung
 
-Im Frühling, in der Zeit, in der die Könige in den Krieg ziehen, schickt [[Dawid|Dāwid]] [[Yoʾav|Yōʾāv]] aus, um Řabbāh zu belagern. Er selbst bleibt in [[Yerushalayim|Yəřūshālayim]] (*2. Samuel* 11:1). In diesem Frühling sieht er [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Ihr Mann, [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], ist bei der Belagerung. [[Dawid|Dāwid]] lässt ihn dorthin stellen, wo der Kampf am härtesten ist, und [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] stirbt vor der Stadt.
+Im Frühling, in der Zeit, in der die Könige in den Krieg ziehen, schickt [[Dawid|Dāwid]] [[Yoʾav|Yōʾāv]] aus, um Řabbāh zu belagern. Er selbst bleibt in [[Yerushalayim|Yəřūshālayim]] (*2. Samuel* 11:1). In diesem Frühling sieht er [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Ihr Mann, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], ist bei der Belagerung. [[Dawid|Dāwid]] lässt ihn dorthin stellen, wo der Kampf am härtesten ist, und [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] stirbt vor der Stadt.
 
 [[Yoʾav|Yōʾāv]] nimmt schließlich „*die Stadt des Wassers*“ ein (12:27). Er lässt dem König sagen, er solle das übrige Volk sammeln und kommen, „*damit nicht ich die Stadt einnehme und man sie nach meinem Namen nennt*“ (12:28). [[Dawid|Dāwid]] kommt und nimmt sie ein.
 
@@ -36,7 +36,7 @@ Die **nəvīʾīm** kündigen ihren Fall an. „*Und ich werde ein Feuer anzünd
 
 ## Siehe auch
 
-Das Volk: [[ʿAmmon|ʿAmmōn]]. Die Belagerung: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Der Mann, der hilft: [[Shovi|Shovī]]. Das eiserne Bett: [[ʿOg|ʿŌg]].
+Das Volk: [[ʿAmmon|ʿAmmōn]]. Die Belagerung: [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]], [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Der Mann, der hilft: [[Shovi|Shovī]]. Das eiserne Bett: [[ʿOg|ʿŌg]].
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Das Volk: [[ʿAmmon|ʿAmmōn]]. Die Belagerung: [[Dawid|Dāwid]], [[Yoʾav|Yōʾ
 ## Source
 
 7237 · רַבָּה
+
+Nature : lieu

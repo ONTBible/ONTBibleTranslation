@@ -14,7 +14,7 @@
 
 ### Etwas tun lernen
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dieses Verb an 7 von 10 verglichenen Stellen für (*lāmad* / לָמַד | *manthanō* / μανθάνω), lernen. ==Lernen kann man dabei einen Handgriff ebenso wie eine Lektion.== Ein junger Löwe „*lernte, Beute zu reißen*“ (*Ezechiel* 19:3). Und bei [[Yeshaʿyahu|Yəshaʿyāhū]] befiehlt **YHWH**: „*Lernt, Gutes zu tun*“ (*Jesaja* 1:17).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dieses Verb an 7 von 10 verglichenen Stellen für (*lāmad* / לָמַד | *manthanō* / μανθάνω), lernen. ==Lernen kann man dabei einen Handgriff ebenso wie eine Lektion.== Ein junger Löwe „*lernte, Beute zu reißen*“ (*Ezechiel* 19:3). Und bei [[Yeshaʿyahu|YəshaʿYāhū]] befiehlt **YHWH**: „*Lernt, Gutes zu tun*“ (*Jesaja* 1:17).
 
 Ebenso schickt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] die weg, die ihm vorwerfen, mit wem er isst: „*Geht,* mathete, *was das ist:* **ḥèsèd** *will ich und nicht Opfer*“ (*Matthäus* 9:13). Der Satz ist von [[Hosheaʿ|Hōshéaʿ]] (*Hosea* 6:6).
 

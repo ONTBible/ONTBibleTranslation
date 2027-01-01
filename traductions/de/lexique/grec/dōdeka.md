@@ -14,13 +14,13 @@ Zuerst ist es eine gewöhnliche Zahl. Eine Frau verliert seit zwölf Jahren Blut
 
 ### Die Söhne von Yaʿăqov
 
-In der *Tōřāh* ist zwölf ==die Zahl der Stämme==. „*Alle diese sind die Stämme von* [[Yisraʾel|Yisřāʾél]], *zwölf*“ (*Genesis* 49:28). Am Fuß des Berges stellt [[Mosheh|Moshèh]] zwölf Steine für diese zwölf Stämme auf (*Exodus* 24:4).
+In der *Tōřāh* ist zwölf ==die Zahl der Stämme==. „*Alle diese sind die Stämme von* [[Yisraʾel|YisřāʾÉl]], *zwölf*“ (*Genesis* 49:28). Am Fuß des Berges stellt [[Mosheh|Moshèh]] zwölf Steine für diese zwölf Stämme auf (*Exodus* 24:4).
 
 Jahrhunderte später richtet [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] seinen Brief noch immer „*an die* dōdeka *Stämme in der Zerstreuung*“ (*Jakobus* 1:1).
 
 ### Die Zwölf
 
-Auf einem Berg ruft [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu sich, wen er will. „*Und er bestimmte* dōdeka, *damit sie bei ihm seien und damit er sie aussende, um zu verkünden*“ (*Markus* 3:14). Der Zusammenhang mit den Stämmen wird anderswo ausgesprochen: Sie werden „*auf* dōdeka *Thronen sitzen und die* dōdeka *Stämme von* [[Yisraʾel|Yisřāʾél]] *richten*“ (*Matthäus* 19:28).
+Auf einem Berg ruft [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu sich, wen er will. „*Und er bestimmte* dōdeka, *damit sie bei ihm seien und damit er sie aussende, um zu verkünden*“ (*Markus* 3:14). Der Zusammenhang mit den Stämmen wird anderswo ausgesprochen: Sie werden „*auf* dōdeka *Thronen sitzen und die* dōdeka *Stämme von* [[Yisraʾel|YisřāʾÉl]] *richten*“ (*Matthäus* 19:28).
 
 Aus der Zahl wird dann ein Name. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] ist „*einer der* dōdeka“ gerade in dem Augenblick, in dem er seinen Meister ausliefern wird (*Markus* 14:10). Wenn [[Shaʾul-de-Tarsos|Shāʾūl]] die aufzählt, die den aufgerichteten Gesalbten gesehen haben, schreibt er: „*Er wurde von* [[Kefaʾ|Kéfāʾ]] *gesehen, dann von den* dōdeka“ (*1. Korinther* 15:5).
 

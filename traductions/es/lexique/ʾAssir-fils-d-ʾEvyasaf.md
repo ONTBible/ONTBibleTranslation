@@ -44,3 +44,5 @@ Otra persona lo lleva.
 — · אַסִּיר
 
 Varias personas llevan este nombre; el número 617 es el de todas ellas.
+
+Nature : personne

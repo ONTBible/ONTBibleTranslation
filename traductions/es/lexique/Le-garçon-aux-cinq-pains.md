@@ -23,3 +23,5 @@ Mucho antes, un hombre había llevado veinte panes de cebada al **nāvīʾ** [[�
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

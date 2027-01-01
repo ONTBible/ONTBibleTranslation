@@ -10,7 +10,7 @@ Alles, was flach und breit ist, kann eine (*plax* / πλάξ) sein: eine Ebene, 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben alle zehn verglichenen Stellen (*lūaḥ* / לוּחַ | *plax* / πλάξ) wieder, die Tafel. Am bekanntesten sind die „luḥoth *aus Stein, beschrieben vom Finger* von **ʾĔlohīm**“ (*Exodus* 31:18). Der Brief an die Hebräer legt sie in die mit Gold überzogene Lade: „*die* plakes *der* **bəřīth**“ (*Hebräer* 9:4).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] wechselt das Material. Die Korinther sind ein Brief, geschrieben „*nicht auf* plaxin *aus Stein, sondern auf* plaxin, *die* **lév** *aus* **bāsāř** *sind*“ (*2. Korinther* 3:3). [[Yeḥezqeʾl|Yəḥèzqéʾl]] hatte angekündigt, dass ein **lév** aus Stein weggenommen und ein **lév** aus **bāsāř** gegeben wird (*Ezechiel* 36:26).
+[[Shaʾul-de-Tarsos|Shāʾūl]] wechselt das Material. Die Korinther sind ein Brief, geschrieben „*nicht auf* plaxin *aus Stein, sondern auf* plaxin, *die* **lév** *aus* **bāsāř** *sind*“ (*2. Korinther* 3:3). [[Yeḥezqeʾl|YəḥèzqÉʾl]] hatte angekündigt, dass ein **lév** aus Stein weggenommen und ein **lév** aus **bāsāř** gegeben wird (*Ezechiel* 36:26).
 
 ## Woher wir das wissen
 

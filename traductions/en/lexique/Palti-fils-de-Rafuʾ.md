@@ -36,3 +36,5 @@ One other person bears it.
 — · פַּלְטִי
 
 Several people bear this name; the number 6406 belongs to all of them.
+
+Nature : personne

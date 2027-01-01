@@ -6,7 +6,7 @@ Este hombre es de la más alta familia de **kohănīm**, los que sirven en el sa
 
 ## Expulsado
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] gobierna entonces el país. Acaba de reprochar a unos [[Ioudaioi|Yəhūdīm]] el haber tomado mujeres entre los pueblos vecinos. Luego llega a este yerno, y cuenta lo que siguió en pocas palabras: «*lo expulsé lejos de mí*» (*Nehemías* 13:28). Pide a **ʾĔlohīm** que se acuerde de los que mancharon el cargo de **kohén** (*Nehemías* 13:29). Adónde fue el hombre después, el texto no lo dice.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] gobierna entonces el país. Acaba de reprochar a unos [[Ioudaioi|Yəhūdīm]] el haber tomado mujeres entre los pueblos vecinos. Luego llega a este yerno, y cuenta lo que siguió en pocas palabras: «*lo expulsé lejos de mí*» (*Nehemías* 13:28). Pide a **ʾĔlohīm** que se acuerde de los que mancharon el cargo de **kohén** (*Nehemías* 13:29). Adónde fue el hombre después, el texto no lo dice.
 
 ## Cómo lo sabemos
 
@@ -15,3 +15,5 @@ Este hombre es de la más alta familia de **kohănīm**, los que sirven en el sa
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

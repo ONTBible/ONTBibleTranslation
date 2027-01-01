@@ -27,3 +27,5 @@ Der Sohn: [[Ben-Deqer|Bèn-Dèqèř]].
 ## Source
 
 1857 · דֶּקֶר
+
+Nature : personne

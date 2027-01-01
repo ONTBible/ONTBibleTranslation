@@ -20,11 +20,11 @@ Los reyes llevaban su nombre: [[Merodakh-Balʾadan|Məřodakh Balʾădān]], [[�
 
 ## Cuando la ciudad cae
 
-La Biblia solo lo nombra para hablar de la caída de [[Bavel|Bāvèl]]. Cuando una ciudad es tomada, también su dios queda humillado. [[Yirmeyahu|Yiřməyāhū]] hace que se grite entre las naciones: «[[Bavel|Bāvèl]] *ha sido tomada. Bél se avergüenza, Məřodākh está abatido*» (*Jeremías* 50:2).
+La Biblia solo lo nombra para hablar de la caída de [[Bavel|Bāvèl]]. Cuando una ciudad es tomada, también su dios queda humillado. [[Yirmeyahu|YiřməYāhū]] hace que se grite entre las naciones: «[[Bavel|Bāvèl]] *ha sido tomada. Bél se avergüenza, Məřodākh está abatido*» (*Jeremías* 50:2).
 
 Más adelante, **YHWH** dice que irá a buscar a Bél en su ciudad: «*haré salir de su boca lo que se ha tragado*» (*Jeremías* 51:44). [[Bavel|Bāvèl]] se había tragado pueblos enteros. En hebreo, «lo que se ha tragado» se dice *bilʿō*, y en esa palabra se oye *Bél*.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] muestra su estatua cargada sobre animales cansados: «*Bél se ha doblado*» (*Isaías* 46:1).
+[[Yeshaʿyahu|YəshaʿYāhū]] muestra su estatua cargada sobre animales cansados: «*Bél se ha doblado*» (*Isaías* 46:1).
 
 ## Ver también
 
@@ -40,3 +40,5 @@ Su ciudad: [[Bavel|Bāvèl]]. El dios nombrado con él: [[Nevo-dieu-de-Bavel|Nə
 ## Source
 
 4781 + 1078 · מְרֹדָךְ
+
+Nature : dieu

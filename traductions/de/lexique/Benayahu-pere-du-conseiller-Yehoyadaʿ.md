@@ -1,4 +1,4 @@
-# Bənāyāhū, Vater des Ratgebers Yəhōyādāʿ
+# BənāYāhū, Vater des Ratgebers Yəhōyādāʿ
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) bedeutet „Yāhū hat gebaut“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) bedeutet „Yāhū hat gebaut“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Eine Frage der Namen
 
-Der berühmteste Bənāyāhū ist ein [[Benayahu-fils-de-Yehoyadaʿ|Kämpfer von Dāwid]], „Sohn von [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]“. Hier ist es umgekehrt. Der Ratgeber [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] wird „*Sohn von Bənāyāhū*“ genannt (*1. Chronik* 27:34). Zwei Erklärungen sind möglich. Der Kämpfer hatte vielleicht einen Sohn und gab ihm den Namen seines eigenen Vaters. Oder die beiden Namen wurden beim Abschreiben des Textes versehentlich vertauscht. Man kann es nicht entscheiden.
+Der berühmteste BənāYāhū ist ein [[Benayahu-fils-de-Yehoyadaʿ|Kämpfer von Dāwid]], „Sohn von [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]“. Hier ist es umgekehrt. Der Ratgeber [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] wird „*Sohn von BənāYāhū*“ genannt (*1. Chronik* 27:34). Zwei Erklärungen sind möglich. Der Kämpfer hatte vielleicht einen Sohn und gab ihm den Namen seines eigenen Vaters. Oder die beiden Namen wurden beim Abschreiben des Textes versehentlich vertauscht. Man kann es nicht entscheiden.
 
 ## Siehe auch
 
@@ -24,10 +24,10 @@ Der Sohn: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]].
 
 Vier weitere Personen tragen ihn.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, Sohn von Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, Musiker vor der Lade]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, Vater von Pəlatyāhū]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū, Aufseher unter Ḥizqiyyāhū]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, Sohn von Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, Musiker vor der Lade]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, Vater von PəlatYāhū]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|BənāYāhū, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Vier weitere Personen tragen ihn.
 — · בְּנָיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1141 gehört ihnen allen.
+
+Nature : personne

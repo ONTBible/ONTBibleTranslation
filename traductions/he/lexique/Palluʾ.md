@@ -39,3 +39,5 @@
 ## Source
 
 6396 · פַּלּוּא
+
+Nature : personne

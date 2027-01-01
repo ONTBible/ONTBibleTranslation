@@ -62,3 +62,5 @@ Das Haus: [[Ḥawwāh]], seine Mutter, [[Qayin]] und [[Hèvèl]], seine Brüder,
 
 8352 · שֵׁת
 G4589 · Σήθ
+
+Nature : personne

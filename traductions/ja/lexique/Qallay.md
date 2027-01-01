@@ -26,3 +26,5 @@
 ## Source
 
 7040 · קַלַּי
+
+Nature : personne

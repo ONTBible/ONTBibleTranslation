@@ -1,4 +1,4 @@
-# Ḥănanyāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）
+# ḤănanYāh（ʿハ˘ナンヤー）、kohén gādōl（コヘーン・ガードーㇽ゚）
 
 ## 発音
 
@@ -10,13 +10,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας)（ʿハ˘ナンヤー）。ギリシア語本文は、このヘブライ語の名をギリシア語ふうに書いています。「Yāhは好意を示した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ḤănanYāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας)（ʿハ˘ナンヤー）。ギリシア語本文は、このヘブライ語の名をギリシア語ふうに書いています。「Yāhは好意を示した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 「その口を打て」
 
-Ḥănanyāh（ʿハ˘ナンヤー）は**kohén gādōl**（コヘーン・ガードーㇽ゚）、神殿で仕える人々の第一の人です。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）が議会の前で話し始めます。Ḥănanyāh（ʿハ˘ナンヤー）は、その口を打てと命じます。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、今度は**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）があなたを打つと答え、彼を「*白く塗った壁*」と呼びます（*使徒言行録* 23:3）。**kohén gādōl**（コヘーン・ガードーㇽ゚）をののしるのか、ととがめられると、その人だとは知らなかった、と言います。
+ḤănanYāh（ʿハ˘ナンヤー）は**kohén gādōl**（コヘーン・ガードーㇽ゚）、神殿で仕える人々の第一の人です。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）が議会の前で話し始めます。ḤănanYāh（ʿハ˘ナンヤー）は、その口を打てと命じます。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、今度は**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）があなたを打つと答え、彼を「*白く塗った壁*」と呼びます（*使徒言行録* 23:3）。**kohén gādōl**（コヘーン・ガードーㇽ゚）をののしるのか、ととがめられると、その人だとは知らなかった、と言います。
 
-五日後、Ḥănanyāh（ʿハ˘ナンヤー）は、長老たちと、[[Tertullos]]（テㇽトゥッロ゚ㇲ′）という弁護人を連れて[[Kaisareia-au-bord-de-la-mer|Kaisareia]]（カイサレイア′）へ下ります。総督の前で[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）を訴えるためです（*使徒言行録* 24:1）。
+五日後、ḤănanYāh（ʿハ˘ナンヤー）は、長老たちと、[[Tertullos]]（テㇽトゥッロ゚ㇲ′）という弁護人を連れて[[Kaisareia-au-bord-de-la-mer|Kaisareia]]（カイサレイア′）へ下ります。総督の前で[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）を訴えるためです（*使徒言行録* 24:1）。
 
 ## ギリシア語で
 
@@ -29,20 +29,20 @@
 ほかに15人がこの名を持っています。
 
 - [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřməyāh（イィㇽメ˘ヤー）の一族の人]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh（ʿハ˘ナンヤー）、Dāniyyéʾl（ダーニッイェーʾㇽ゚）の仲間]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh（ʿハ˘ナンヤー）、Shèlèmyāh（シェレ゚ㇺヤー）の息子]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh（ʿハ˘ナンヤー）、香料師]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh（ʿハ˘ナンヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh（ʿハ˘ナンヤー）、Hémān（ヘーマーン）の息子]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh（ʿハ˘ナンヤー）、ShèlèmYāh（シェレ゚ㇺヤー）の息子]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh（ʿハ˘ナンヤー）、Shāshāq（シャーシャーʿㇰ）の息子]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh（ʿハ˘ナンヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の息子]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh（ʿハ˘ナンヤー）、ʿAzzūř（ʿアッズーㇽ）の息子]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh（ʿハ˘ナンヤー）、Yiřʾiyyāyh（イィㇽイッヤーィㇹ）の祖父]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh（ʿハ˘ナンヤー）、祝いでラッパを吹く人]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh（ʿハ˘ナンヤー）、香料師]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh（ʿハ˘ナンヤー）、要塞のsař（サㇽ）]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh（ʿハ˘ナンヤー）、Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）]]
 
 ## どうして分かるのか
 
@@ -56,3 +56,5 @@
 G367 · Ἁνανίας
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

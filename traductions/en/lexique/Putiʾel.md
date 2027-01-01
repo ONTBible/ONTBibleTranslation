@@ -1,4 +1,4 @@
-# Pūtīʾél
+# PūtīʾÉl
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Pūtīʾél* / פּוּטִיאֵל). We do not know what the beginning of this name means. The end is **ʾÉl**.
+(*PūtīʾÉl* / פּוּטִיאֵל). We do not know what the beginning of this name means. The end is **ʾÉl**.
 
 ## The father of a bride without a name
 
-[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of [[ʾAharon|ʾAhăřon]], takes as his **ʾishshāh** “*one of the daughters of Pūtīʾél*” (*Exodus* 6:25). The verse does not say what she is called. Nor does it say what tribe or what country her father comes from, though this whole passage sorts people by tribe.
+[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of [[ʾAharon|ʾAhăřon]], takes as his **ʾishshāh** “*one of the daughters of PūtīʾÉl*” (*Exodus* 6:25). The verse does not say what she is called. Nor does it say what tribe or what country her father comes from, though this whole passage sorts people by tribe.
 
-She gives birth to [[Pinḥas|Pīnəḥās]], who will become a **kohén** in his turn. So Pūtīʾél is his grandfather.
+She gives birth to [[Pinḥas|Pīnəḥās]], who will become a **kohén** in his turn. So PūtīʾÉl is his grandfather.
 
 ## How we know this
 
@@ -26,3 +26,5 @@ She gives birth to [[Pinḥas|Pīnəḥās]], who will become a **kohén** in hi
 ## Source
 
 6317 · פּוּטִיאֵל
+
+Nature : personne

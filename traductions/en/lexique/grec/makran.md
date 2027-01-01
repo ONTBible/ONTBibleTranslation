@@ -17,7 +17,7 @@ In the Septuagint, out of 38 uses compared, 34 stand for the same Hebrew root, t
 
 You can measure something other than a road this way. To a scribe who has answered well, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*You are not* makran *from the reign of* **ʾĔlohīm**” (*Mark* 12:34).
 
-In the end the word comes to mean people. To the Ephesians, it is written: “*you who once were* makran, *you have become near*” (*Ephesians* 2:13). Behind these words, you can hear [[Yeshaʿyahu|Yəshaʿyāhū]]: “**Shālōm**, **shālōm** *to the far and to the near*” (*Isaiah* 57:19).
+In the end the word comes to mean people. To the Ephesians, it is written: “*you who once were* makran, *you have become near*” (*Ephesians* 2:13). Behind these words, you can hear [[Yeshaʿyahu|YəshaʿYāhū]]: “**Shālōm**, **shālōm** *to the far and to the near*” (*Isaiah* 57:19).
 
 ## How we know this
 

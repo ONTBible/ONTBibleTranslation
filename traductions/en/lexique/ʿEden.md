@@ -54,3 +54,5 @@ Those who live beyond the gate: [[Ḥawwāh]], [[Qayin]] in the land of [[Nōd]]
 ## Source
 
 5731 b · עֵדֶן
+
+Nature : lieu

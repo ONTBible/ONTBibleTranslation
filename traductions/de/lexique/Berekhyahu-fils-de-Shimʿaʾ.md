@@ -1,4 +1,4 @@
-# Bèřèkhyāhū, Sohn von Shimʿāʾ
+# BèřèkhYāhū, Sohn von Shimʿāʾ
 
 ## Aussprache
 
@@ -11,19 +11,19 @@
 
 ## Der **Shém**
 
-(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ). Der Name bedeutet „Yāh segnet“. Yāh ist eine Kurzform von **YHWH**.
+(*BèřèkhYāhū* / בֶּרֶכְיָהוּ). Der Name bedeutet „Yāh segnet“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Vater eines Sängers
 
 [[Dawid|Dāwid]] hat die Lade der Verpflichtung mit **ʾĔlohīm** nach [[Yerushalayim|Yəřūshālayim]] bringen lassen. Sie hat einen Ort gefunden, an dem sie ruhen kann. Nun braucht es Männer, die vor ihr singen.
 
-Drei Sänger werden an die Spitze gestellt. [[Heman-le-chanteur|Hémān]] steht in der Mitte. Zu seiner Rechten steht [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], der Sohn von Bèřèkhyāhū (*1. Chronik* 6:24 (6:39)). Der Text geht dann von Vater zu Vater zurück, von Bèřèkhyāhū bis zu [[Lewi-fils-de-Yaʿaqov|Léwī]], um zu sagen, aus welcher Familie [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] kommt.
+Drei Sänger werden an die Spitze gestellt. [[Heman-le-chanteur|Hémān]] steht in der Mitte. Zu seiner Rechten steht [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], der Sohn von BèřèkhYāhū (*1. Chronik* 6:24 (6:39)). Der Text geht dann von Vater zu Vater zurück, von BèřèkhYāhū bis zu [[Lewi-fils-de-Yaʿaqov|Léwī]], um zu sagen, aus welcher Familie [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] kommt.
 
 ## Der Tag, an dem die Lade hinaufzieht
 
-Der Name kehrt am Tag wieder, an dem man die Lade trägt. Die [[Lewi|Ləwiyyim]], die Männer des Stammes [[Lewi|Léwī]], wählen ihre Musiker aus: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], „*Sohn von Bèřèkhyāhū*“, gehört dazu (*1. Chronik* 15:17). Er wird die bronzenen Zimbeln schlagen.
+Der Name kehrt am Tag wieder, an dem man die Lade trägt. Die [[Lewi|Ləwiyyim]], die Männer des Stammes [[Lewi|Léwī]], wählen ihre Musiker aus: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], „*Sohn von BèřèkhYāhū*“, gehört dazu (*1. Chronik* 15:17). Er wird die bronzenen Zimbeln schlagen.
 
-Einige Zeilen weiter bewacht ein Bèřèkhyāh den Eingang bei der Lade, zusammen mit [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: Sie sind „*Torhüter für die Lade*“ (*1. Chronik* 15:23). Es ist derselbe Name, etwas kürzer. Ist es der Vater von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] oder ein anderer Mann? Der Text sagt es nicht.
+Einige Zeilen weiter bewacht ein BèřèkhYāh den Eingang bei der Lade, zusammen mit [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: Sie sind „*Torhüter für die Lade*“ (*1. Chronik* 15:23). Es ist derselbe Name, etwas kürzer. Ist es der Vater von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] oder ein anderer Mann? Der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Der Sohn: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
 Eine weitere Person trägt ihn.
 
-- [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū, Sohn von Məshillémōth]]
+- [[Berekhyahu-fils-de-Meshillemot|BèřèkhYāhū, Sohn von Məshillémōth]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Eine weitere Person trägt ihn.
 — · בֶּרֶכְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1296 gehört ihnen allen.
+
+Nature : personne

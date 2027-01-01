@@ -27,7 +27,7 @@ Das Haus: [[Binʿaʾ|Binʿāʾ]], der Vater.
 
 Die Brüder: [[Rafah-fils-de-Binʿaʾ|Řāfāh]] und [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]].
 
-Die Kinder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Die Kinder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] und [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Die Kinder: [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Yi
 — · אָצֵל
 
 Die Nummer 682 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

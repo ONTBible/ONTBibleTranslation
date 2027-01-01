@@ -24,8 +24,8 @@ Vier weitere Personen tragen ihn.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, Sohn von ʾÈflāl]]
 - [[ʿOved|ʿŌvéd, Sohn von Boʿaz]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, Sohn von Shəmaʿyāh]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, Vater von ʿĂzařyāhū]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, Sohn von ShəmaʿYāh]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Vier weitere Personen tragen ihn.
 — · עוֹבֵד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5744 gehört ihnen allen.
+
+Nature : personne

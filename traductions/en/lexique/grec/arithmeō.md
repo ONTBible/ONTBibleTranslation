@@ -15,7 +15,7 @@ A commander reviews his troops and counts them. A paymaster counts the coins as 
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it above all for (*sāfař* / סָפַר | *arithmeō* / ἀριθμέω), 8 of the 14 uses compared. The Hebrew *sāfař* means to count, and also to recount. **YHWH** brings [[ʾAvraham|ʾAvřām]] out under the sky: “*count the stars, if you can count them*” (*Genesis* 15:5).
 
-Revelation shows “*a large crowd that no one could count, from every* **gōy**” (*Revelation* 7:9). Just before, the tribes of [[Yisraʾel|Yisřāʾél]] were being numbered, twelve thousand at a time.
+Revelation shows “*a large crowd that no one could count, from every* **gōy**” (*Revelation* 7:9). Just before, the tribes of [[Yisraʾel|YisřāʾÉl]] were being numbered, twelve thousand at a time.
 
 ## How we know this
 

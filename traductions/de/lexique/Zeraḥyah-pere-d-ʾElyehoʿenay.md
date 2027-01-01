@@ -1,4 +1,4 @@
-# Zəřaḥyāh, Vater von ʾÈlyəhōʿénay
+# ZəřaḥYāh, Vater von ʾÈlYəhōʿénay
 
 ## Aussprache
 
@@ -11,23 +11,23 @@
 
 ## Der **Shém**
 
-(*Zəřaḥyāh* / זְרַחְיָה) bedeutet „Yāh ist aufgegangen“, wie die Sonne aufgeht. Yāh ist eine Kurzform von **YHWH**.
+(*ZəřaḥYāh* / זְרַחְיָה) bedeutet „Yāh ist aufgegangen“, wie die Sonne aufgeht. Yāh ist eine Kurzform von **YHWH**.
 
 ## Bekannt durch seinen Sohn
 
-Zəřaḥyāh ist aus der Familie von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], die nach [[Bavel|Bāvèl]] verbannt wurde. Sein Sohn [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] führt zweihundert Männer von dort nach [[Yerushalayim|Yəřūshālayim]] zurück (*Esra* 8:4). Von ihm selbst weiß man nicht, ob er die Reise gemacht hat.
+ZəřaḥYāh ist aus der Familie von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], die nach [[Bavel|Bāvèl]] verbannt wurde. Sein Sohn [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]] führt zweihundert Männer von dort nach [[Yerushalayim|Yəřūshālayim]] zurück (*Esra* 8:4). Von ihm selbst weiß man nicht, ob er die Reise gemacht hat.
 
-Ein älterer [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] ist ein Vorfahr von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem **kohén**, der diese Rückkehr leitet (*Esra* 7:4).
+Ein älterer [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] ist ein Vorfahr von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem **kohén**, der diese Rückkehr leitet (*Esra* 7:4).
 
 ## Siehe auch
 
-Der Sohn: [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]].
+Der Sohn: [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlYəhōʿénay]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh, Sohn von ʿUzzī]]
+- [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh, Sohn von ʿUzzī]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · זְרַחְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2228 gehört ihnen allen.
+
+Nature : personne

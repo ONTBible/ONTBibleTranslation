@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Yōvāv* / יוֹבָב). Le texte ne l'explique pas. On y a entendu un verbe très rare, *yāvav*, ==pousser un cri aigu==. Il ne vient qu'une fois, en *Juges* 5:28 : la mère de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] regarde par la fenêtre, son fils ne rentre pas de la guerre, et elle crie.
+(*Yōvāv* / יוֹבָב). Le texte ne l'explique pas. On y a entendu un verbe très rare, *yāvav*, ==pousser un cri aigu==. Il ne vient qu'une fois, en *Juges* 5:28 : [[La-mere-de-Siseraʾ|la mère]] de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] regarde par la fenêtre, son fils ne rentre pas de la guerre, et elle crie.
 
 Le rapprochement n'est qu'une ressemblance. On a aussi comparé Yōvāv à un nom d'Arabie, lu dans une inscription de Saba.
 
@@ -53,3 +53,5 @@ Quatre autres personnes le portent.
 — · יוֹבָב
 
 Plusieurs personnes portent ce nom ; le numéro 3103 est le leur à toutes.
+
+Nature : personne · peuple

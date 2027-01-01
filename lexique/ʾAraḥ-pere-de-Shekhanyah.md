@@ -1,4 +1,4 @@
-# ʾĀřaḥ, père de Shəkhanyāh
+# ʾĀřaḥ, père de ShəkhanYāh
 
 ## Prononciation
 
@@ -14,13 +14,13 @@
 
 ## Le grand-père d'une mariée
 
-ʾĀřaḥ est nommé pour dire de qui son fils [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] est le fils. La fille de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] a épousé [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], l'homme qui cherche à arrêter la muraille de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 6:18).
+ʾĀřaḥ est nommé pour dire de qui son fils [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] est le fils. La fille de [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] a épousé [[Toviyyah-l-ʿAmmoni|TōviYYāh]], l'homme qui cherche à arrêter la muraille de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 6:18).
 
-Une grande famille rentrée de [[Bavel|Bāvèl]] s'appelle aussi [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Néhémie* 7:10 y compte 652 hommes, *Esdras* 2:5 en compte 775. [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] en faisait peut-être partie. « Fils d'ʾĀřaḥ » voudrait alors dire « de la famille d'ʾĀřaḥ ». Le texte ne tranche pas.
+Une grande famille rentrée de [[Bavel|Bāvèl]] s'appelle aussi [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Néhémie* 7:10 y compte 652 hommes, *Esdras* 2:5 en compte 775. [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] en faisait peut-être partie. « Fils d'ʾĀřaḥ » voudrait alors dire « de la famille d'ʾĀřaḥ ». Le texte ne tranche pas.
 
 ## Voir aussi
 
-Son fils : [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]].
+Son fils : [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]].
 
 ## Le même nom
 
@@ -40,3 +40,5 @@ Deux autres personnes le portent.
 — · אָרַח
 
 Plusieurs personnes portent ce nom ; le numéro 733 est le leur à toutes.
+
+Nature : personne

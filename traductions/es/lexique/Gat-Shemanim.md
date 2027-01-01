@@ -50,3 +50,5 @@ El rey que pasó por allí antes que él: [[Dāwid]], huyendo de [[ʾAvshālōm]
 G1068 · Γεθσημανί
 
 El nombre solo nos llega por el griego de las *Bəsōřōth*, Γεθσημανί. Sus dos palabras son hebreas y están atestiguadas cada una por separado, pero ==el nombre compuesto no está escrito en ningún libro de la Biblia hebrea==: dar su forma con puntos sería reconstruirla.
+
+Nature : lieu

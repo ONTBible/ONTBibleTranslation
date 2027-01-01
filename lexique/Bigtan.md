@@ -25,3 +25,5 @@ L'affaire est écrite dans le livre du royaume, puis oubliée. Une nuit où le r
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yiřməyāh, quinto de los jefes de Gād
+# YiřməYāh, quinto de los jefes de Gād
 
 ## Pronunciación
 
@@ -10,20 +10,20 @@
 
 ## El **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה) quizá significa «Yāh desata». *Yāh* es una forma corta de **YHWH**.
+(*YiřməYāh* / יִרְמְיָה) quizá significa «Yāh desata». *Yāh* es una forma corta de **YHWH**.
 
 ## El río crecido
 
-Yiřməyāh es «*el quinto*» de los once jefes de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 12:11 (12:10)). Para venir, su tropa cruzó el [[Yarden|Yařdén]] en el primer mes del año. Es la primavera: la nieve se derrite, y el río «*llena todas sus orillas*» (*1 Crónicas* 12:16 (12:15)). En esa estación, cruzar es peligroso. Ellos cruzaron.
+YiřməYāh es «*el quinto*» de los once jefes de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 12:11 (12:10)). Para venir, su tropa cruzó el [[Yarden|Yařdén]] en el primer mes del año. Es la primavera: la nieve se derrite, y el río «*llena todas sus orillas*» (*1 Crónicas* 12:16 (12:15)). En esa estación, cruzar es peligroso. Ellos cruzaron.
 
-El décimo jefe tiene casi el mismo nombre, con una sílaba más: [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. Es el número lo que los distingue.
+El décimo jefe tiene casi el mismo nombre, con una sílaba más: [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū]]. Es el número lo que los distingue.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Yirmeyah-de-la-tribu-de-Menashsheh|Yiřməyāh de la tribu de Mənashshèh]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén jefe de familia]]
+- [[Yirmeyah-de-la-tribu-de-Menashsheh|YiřməYāh de la tribu de Mənashshèh]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén jefe de familia]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · יִרְמְיָה
 
 Varias personas llevan este nombre; el número 3414 es el de todas ellas.
+
+Nature : personne

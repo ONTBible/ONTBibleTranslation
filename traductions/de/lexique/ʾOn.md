@@ -29,3 +29,5 @@ Das Haus: [[Pelet-pere-de-ʾOn|Pèlèth]], der Vater.
 ## Source
 
 203 · אוֹן
+
+Nature : personne

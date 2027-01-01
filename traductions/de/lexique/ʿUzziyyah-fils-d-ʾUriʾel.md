@@ -1,4 +1,4 @@
-# ʿUzziyyāh, Sohn von ʾŪřīʾél
+# ʿUzziYYāh, Sohn von ʾŪřīʾÉl
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*ʿUzziyyāh* / עֻזִּיָּה). Der Name bedeutet „meine Kraft ist Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿUzziYYāh* / עֻזִּיָּה). Der Name bedeutet „meine Kraft ist Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Zwei Namen, wie der mèlèkh
 
-ʿUzziyyāh ist aus dem Stamm [[Lewi|Léwī]], Sohn von [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] und Vater von [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1. Chronik* 6:9 (6:24)). In der Liste, die von [[Heman-le-chanteur|Hémān]] aus zurückgeht, heißt der Mann an dieser Stelle ʿĂzařyāh (*1. Chronik* 6:21 (6:36)).
+ʿUzziYYāh ist aus dem Stamm [[Lewi|Léwī]], Sohn von [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]] und Vater von [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1. Chronik* 6:9 (6:24)). In der Liste, die von [[Heman-le-chanteur|Hémān]] aus zurückgeht, heißt der Mann an dieser Stelle ʿĂzařYāh (*1. Chronik* 6:21 (6:36)).
 
-Es gibt einen ähnlichen Fall, und der ist sicher. Ein **mèlèkh** von [[Yehudah|Yəhūdāh]] wird bald [[ʿUzziyyahu|ʿUzziyyāh]] genannt, bald [[ʿUzziyyahu|ʿĂzařyāh]]. Die beiden Namen ähneln sich und können für ein und dieselbe Person gebraucht worden sein.
+Es gibt einen ähnlichen Fall, und der ist sicher. Ein **mèlèkh** von [[Yehudah|Yəhūdāh]] wird bald [[ʿUzziyyahu|ʿUzziYYāh]] genannt, bald [[ʿUzziyyahu|ʿĂzařYāh]]. Die beiden Namen ähneln sich und können für ein und dieselbe Person gebraucht worden sein.
 
 ## Siehe auch
 
-Das Haus: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]], der Vater.
+Das Haus: [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾÉl]], der Vater.
 
 Der Sohn: [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
@@ -29,8 +29,8 @@ Der Sohn: [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh, Sohn von Zəkhařyāh]]
-- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh, kohén aus der Familie von Ḥāřim]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh, Sohn von ZəkhařYāh]]
+- [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh, kohén aus der Familie von Ḥāřim]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · עֻזִּיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5818 gehört ihnen allen.
+
+Nature : personne

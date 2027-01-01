@@ -26,7 +26,7 @@
 
 家人：父亲 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）、[[ʾAshbel|ʾAshbél]]（阿什贝勒）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（盖喇¯′）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（纳亚˘玛¯恩）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（啰′什）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（户普皮¯姆）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（阿尔德）、[[ʾAḥiram|ʾĂḥīřām]]（阿˘希¯喇¯姆）和 [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（耶迪¯亚˘埃勒）。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）、[[ʾAshbel|ʾAshbél]]（阿什贝勒）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（盖喇¯′）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（纳亚˘玛¯恩）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（啰′什）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（户普皮¯姆）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（阿尔德）、[[ʾAḥiram|ʾĂḥīřām]]（阿˘希¯喇¯姆）和 [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（耶迪¯亚˘埃勒）。
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 ## Source
 
 4649 · מֻפִּים
+
+Nature : personne

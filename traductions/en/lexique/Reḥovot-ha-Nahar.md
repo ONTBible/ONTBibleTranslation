@@ -17,7 +17,7 @@
 
 ## The city of a king from elsewhere
 
-The Bible keeps a list of the kings who reigned in [[ʾEdom|ʾĔdōm]] before there was a king in [[Yisraʾel|Yisřāʾél]] (*Genesis* 36:31). The text does not say of any of them that he is the son of the one before. For several, it says only where they come from.
+The Bible keeps a list of the kings who reigned in [[ʾEdom|ʾĔdōm]] before there was a king in [[Yisraʾel|YisřāʾÉl]] (*Genesis* 36:31). The text does not say of any of them that he is the son of the one before. For several, it says only where they come from.
 
 The sixth is called [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]]: “*And [[Samlah|Samlāh]] died, and in his place reigned [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]], from Řəḥovōth ha-Nāhāř*” (*Genesis* 36:37). We know nothing else about his city.
 
@@ -40,3 +40,5 @@ The king: [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]]. Other places with the same name
 — · רְחֹבוֹת הַנָּהָר
 
 The number 7344 is also used for [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] and for the well of [[Reḥovot|Řəḥovōth]].
+
+Nature : lieu

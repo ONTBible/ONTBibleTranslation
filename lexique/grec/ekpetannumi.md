@@ -10,7 +10,7 @@
 
 La voile s'ouvre, l'oiseau déploie ses ailes, le pêcheur étale son filet. Pour tout cela, le grec dit (*ekpetannumi* / ἐκπετάννυμι) : étendre au large ce qui était plié.
 
-Ici, ce sont des mains. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]], et entend dans ses mots **YHWH** parler à [[Yisraʾel|Yisřāʾél]] : « *Tout le jour j'ai* exepetasa *mes mains vers un peuple qui n'obéit pas et qui contredit* » (*Romains* 10:21). L'hébreu d'*Ésaïe* 65:2 emploie *pāřas*, « étendre », et parle d'« *un peuple rebelle* ».
+Ici, ce sont des mains. [[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|YəshaʿYāhū]], et entend dans ses mots **YHWH** parler à [[Yisraʾel|YisřāʾÉl]] : « *Tout le jour j'ai* exepetasa *mes mains vers un peuple qui n'obéit pas et qui contredit* » (*Romains* 10:21). L'hébreu d'*Ésaïe* 65:2 emploie *pāřas*, « étendre », et parle d'« *un peuple rebelle* ».
 
 ## D'où nous le savons
 

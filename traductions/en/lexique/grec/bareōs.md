@@ -9,7 +9,7 @@
 
 ## What the word says
 
-You can have ears and still have trouble hearing. The adverb (*bareōs* / βαρέως) comes from *barus*, “heavy”: heavily, with difficulty. It appears twice, in the same sentence from [[Yeshaʿyahu|Yəshaʿyāhū]]: “*For the* **lév** *of this people has grown thick, and with their ears they have heard* bareōs” (*Matthew* 13:15).
+You can have ears and still have trouble hearing. The adverb (*bareōs* / βαρέως) comes from *barus*, “heavy”: heavily, with difficulty. It appears twice, in the same sentence from [[Yeshaʿyahu|YəshaʿYāhū]]: “*For the* **lév** *of this people has grown thick, and with their ears they have heard* bareōs” (*Matthew* 13:15).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes it to his disciples, who are asking him why he speaks in parables. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes it in [[Rome|Rōmē]], before some [[Ioudaioi|Yəhūdīm]] who part without agreeing among themselves (*Acts of the Apostles* 28:27).
 

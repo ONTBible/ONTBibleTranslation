@@ -32,3 +32,5 @@
 ## Source
 
 497 · אֶלְעָדָה
+
+Nature : personne

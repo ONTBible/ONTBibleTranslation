@@ -35,3 +35,5 @@ One other person bears it.
 — · סִיסְרָא
 
 Several people bear this name; the number 5516 belongs to all of them.
+
+Nature : personne

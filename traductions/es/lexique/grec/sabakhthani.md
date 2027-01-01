@@ -16,7 +16,7 @@ El griego traduce enseguida: «*Mi* **ʾĔlohīm**, *mi* **ʾĔlohīm**, *¿por 
 
 Con ese grito se abre un salmo: «*Mi* **ʾÉl**, *mi* **ʾÉl**, *¿por qué me has abandonado?*» (*Salmos* 22:2 (22:1)). El hebreo dice ahí *ʿăzavtānī*. ==[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no grita, pues, la palabra del rollo, sino su equivalente arameo.==
 
-Alrededor, algunos oyen un nombre: «*Llama a* [[ʾEliyyahu|ʾÉliyyāhū]]» (*Mateo* 27:47).
+Alrededor, algunos oyen un nombre: «*Llama a* [[ʾEliyyahu|ʾÉliYYāhū]]» (*Mateo* 27:47).
 
 ## Cómo lo sabemos
 

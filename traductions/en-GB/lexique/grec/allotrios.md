@@ -23,7 +23,7 @@ In the same way, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks [[Kefaʾ|Shimʿōn]] fr
 
 ### Three Hebrew words underneath
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the word is common. Out of 110 uses compared, it stands for (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος), “foreign”, 31 times; *zāř*, the outsider, 31 times; and *nékhāř*, which also means “foreign”, 24 times. The *nokhřī* of *1 Kings* 8:41 is the man who is not from [[Yisraʾel|Yisřāʾél]] and who comes from a distant country.
+In the Septuagint, the Greek translation of the Hebrew Bible, the word is common. Out of 110 uses compared, it stands for (*nokhřī* / נָכְרִי | *allotrios* / ἀλλότριος), “foreign”, 31 times; *zāř*, the outsider, 31 times; and *nékhāř*, which also means “foreign”, 24 times. The *nokhřī* of *1 Kings* 8:41 is the man who is not from [[Yisraʾel|YisřāʾÉl]] and who comes from a distant country.
 
 *Acts of the Apostles* 7:6 recalls the word spoken to [[ʾAvraham|ʾAvřāhām]]: his **zèřaʿ** will live as strangers “*in an* **ʾèřèts** allotria”. The Hebrew of *Genesis* 15:13 says it very simply: “*in an* **ʾèřèts** *that is not theirs*”.
 

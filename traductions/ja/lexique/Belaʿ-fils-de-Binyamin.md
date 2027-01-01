@@ -26,9 +26,9 @@
 
 家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-兄弟：[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
+兄弟：[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Roʾsh-fils-de-Binyamin|Řoʾsh]]（ロʾㇱ）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）。
 
-子どもたち：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
+子どもたち：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（アㇽㇳ゙）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（ナʿア˘マーン）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（エツボーン）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（ʿウッズィー）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[ʿIri|ʿĪřī]]（ʿイーリー）、[[ʾAddar|ʾAddāř]]（アッダーㇽ）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（ゲーラーʾ）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（ア˘ヴィーシューァʿ）、[[ʾAḥoaḥ|ʾĂḥōaḥ]]（ア˘ʿホーァʿㇵ）。
 
 ## 同じ名の人
 
@@ -49,3 +49,5 @@
 — · בֶּלַע
 
 この名を持つ人は何人もいます。1106番は、その全員に共通の番号です。
+
+Nature : personne

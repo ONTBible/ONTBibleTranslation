@@ -13,7 +13,7 @@
 
 ## La palabra que vuelve por todas partes
 
-*ʿÉzèř*, «socorro», «ayuda»: todo el capítulo está construido sobre esta palabra. Los que vienen a [[Tsiqlag|Tsīqəlag]] «*ayudan en el combate*» (*1 Crónicas* 12:1). Su jefe se llama [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], «mi hermano es socorro». [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] lleva el mismo verbo. Y pronto un hombre dirá a [[Dawid|Dāwid]]: «*tu Dios te ayuda*» (*1 Crónicas* 12:19 (12:18)).
+*ʿÉzèř*, «socorro», «ayuda»: todo el capítulo está construido sobre esta palabra. Los que vienen a [[Tsiqlag|Tsīqəlag]] «*ayudan en el combate*» (*1 Crónicas* 12:1). Su jefe se llama [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], «mi hermano es socorro». [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾÉl]] lleva el mismo verbo. Y pronto un hombre dirá a [[Dawid|Dāwid]]: «*tu Dios te ayuda*» (*1 Crónicas* 12:19 (12:18)).
 
 Yōʿèzèř es uno de los cinco [[Qoraḥ|Qořḥīm]] de la tropa (*1 Crónicas* 12:7 (12:6)). Su nombre dice de dónde viene la ayuda.
 
@@ -25,3 +25,5 @@ Yōʿèzèř es uno de los cinco [[Qoraḥ|Qořḥīm]] de la tropa (*1 Crónica
 ## Source
 
 3134 · יוֹעֶזֶר
+
+Nature : personne

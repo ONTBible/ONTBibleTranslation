@@ -1,4 +1,4 @@
-# ʿŌvéd（俄¯韦德），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
+# ʿŌvéd（俄¯韦德），ShəmaʿYāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 祖父的名字
 
-祖父叫 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆），孙子用了这个名字的前一半。[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的儿子里，他是第三个写到的（*历代志上* 26:7）。ʿŌvéd（俄¯韦德）和他的兄弟们不是普通的守卫：前一节说，[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的儿子们带领父亲的家族（*历代志上* 26:6）。他们的职务，是看守 **YHWH** 殿的门。
+祖父叫 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆），孙子用了这个名字的前一半。[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）的儿子里，他是第三个写到的（*历代志上* 26:7）。ʿŌvéd（俄¯韦德）和他的兄弟们不是普通的守卫：前一节说，[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）的儿子们带领父亲的家族（*历代志上* 26:6）。他们的职务，是看守 **YHWH** 殿的门。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|Řəfāʾél]]（叻法¯埃勒）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|Səmakhyāhū]]（瑟玛赫雅¯胡¯）。
+兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|ŘəfāʾÉl]]（叻法¯埃勒）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）、[[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]]（艾˘利¯胡¯）和 [[Semakhyahu|SəmakhYāhū]]（瑟玛赫雅¯胡¯）。
 
 ## 同名的人
 
@@ -29,7 +29,7 @@
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd（俄¯韦德），ʾÈflāl（艾夫拉¯勒）的儿子]]
 - [[ʿOved|ʿŌvéd（俄¯韦德），Boʿaz（博亚兹）的儿子]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd（俄¯韦德），Dāwid（达¯威德）的 gibbōř（吉卜博¯尔）]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（俄¯韦德），ʿĂzařyāhū（亚˘扎尔雅¯胡¯）的父亲]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（俄¯韦德），ʿĂzařYāhū（亚˘扎尔雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · עוֹבֵד
 
 叫这个名字的不止一个人；编号 5744 是他们共用的。
+
+Nature : personne

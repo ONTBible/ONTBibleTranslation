@@ -14,13 +14,13 @@
 
 ## Des mains de musicien
 
-[[Heman-le-chanteur|Hémān]] et ses fils jouaient des cymbales et de la harpe dans la maison de **YHWH** (*1 Chroniques* 25:6). Shimʿī est de cette famille. Avec [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]], il vient cette fois pour porter et nettoyer (*2 Chroniques* 29:14). Un [[Shimʿi-frere-de-Konanyahu|Shimʿī]] s'occupe des réserves du Temple un peu plus tard (*2 Chroniques* 31:12). Le texte ne dit pas s'il s'agit du même.
+[[Heman-le-chanteur|Hémān]] et ses fils jouaient des cymbales et de la harpe dans la maison de **YHWH** (*1 Chroniques* 25:6). Shimʿī est de cette famille. Avec [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]], il vient cette fois pour porter et nettoyer (*2 Chroniques* 29:14). Un [[Shimʿi-frere-de-Konanyahu|Shimʿī]] s'occupe des réserves du Temple un peu plus tard (*2 Chroniques* 31:12). Le texte ne dit pas s'il s'agit du même.
 
 ## Voir aussi
 
 Sa maison : [[Heman-le-chanteur|Hémān]] son père.
 
-Son frère : [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]].
+Son frère : [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl]].
 
 ## Le même nom
 
@@ -37,9 +37,9 @@ Son frère : [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]].
 - [[Shimʿi-fils-de-Gog|Shimʿī, fils de Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, fils de Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, fils de Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, fils de PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, fils de Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, frère de KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, gardien des vignes de Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, grand-père de Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, père de Yāqīm]]
@@ -56,3 +56,5 @@ Son frère : [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]].
 — · שִׁמְעִי
 
 Plusieurs personnes portent ce nom ; le numéro 8096 est le leur à toutes.
+
+Nature : personne

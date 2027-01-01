@@ -15,14 +15,14 @@
 
 An diesem Morgen geschieht alles durch das Ohr. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] liest vor allen, die fähig sind, „*zu verstehen, indem sie zuhören*“, Männern und Frauen, „*und die Ohren des ganzen Volkes zum Buch hin*“ (*Nehemia* 8:2-3).
 
-Shèmaʿ ist der zweite zur Rechten des Vorlesers, zwischen [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] und [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh]] (*Nehemia* 8:4). Der Text hält bei seinem Namen nicht an. Mehr weiß man nicht über ihn.
+Shèmaʿ ist der zweite zur Rechten des Vorlesers, zwischen [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh]] und [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh]] (*Nehemia* 8:4). Der Text hält bei seinem Namen nicht an. Mehr weiß man nicht über ihn.
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ, Oberhaupt in ʾAyyālōn]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, Sohn von Yōʾél]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ, Sohn von YōʾÉl]]
 - [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ, Sohn von Ḥèvřōn]]
 
 ## Woher wir das wissen
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · שֶׁמַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 8087 gehört ihnen allen.
+
+Nature : personne

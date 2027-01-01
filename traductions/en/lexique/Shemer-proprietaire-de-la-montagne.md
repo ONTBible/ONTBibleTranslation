@@ -13,7 +13,7 @@
 
 ## The mountain sold
 
-Shèmèř owns a mountain. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], buys it from him for two *kikkāř* of silver, more than sixty kilos. He builds a city there.
+Shèmèř owns a mountain. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], buys it from him for two *kikkāř* of silver, more than sixty kilos. He builds a city there.
 
 He could have given it his own name. He takes that of the seller: “*after the **shém** of Shèmèř, the master of the mountain*”, he calls it [[Shomron|Shoməřōn]] (*1 Kings* 16:24). It will be the capital of the country.
 
@@ -35,3 +35,5 @@ One other person bears it.
 — · שֶׁמֶר
 
 Several people bear this name; the number 8106 belongs to all of them.
+
+Nature : personne

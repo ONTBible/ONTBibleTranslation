@@ -30,3 +30,5 @@ Yāqèh（ヤーʿケ）は[[ʾAgur|ʾĀgūř]]（アーグーㇽ）の父です
 ## Source
 
 3348 · יָקֶה
+
+Nature : personne

@@ -41,3 +41,5 @@ Die Purpurhändlerin: [[Ludia|Ludia]]. Der Name, den die lehrende Frau bekommt: 
 G2363 · Θυάτειρα
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

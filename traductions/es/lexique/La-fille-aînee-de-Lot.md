@@ -24,7 +24,7 @@ El narrador cuenta esto sin una palabra de juicio. Solo dice el propósito de la
 
 ## Su hijo
 
-Da a luz a un niño y le pone nombre, [[Moʾav|Mōʾāv]]. Al oído, este nombre se parece a las palabras hebreas para «venido del padre». El pueblo de [[Moʾav|Mōʾāv]], vecino de [[Yisraʾel|Yisřāʾél]], hace remontar a él su origen (*Génesis* 19:37).
+Da a luz a un niño y le pone nombre, [[Moʾav|Mōʾāv]]. Al oído, este nombre se parece a las palabras hebreas para «venido del padre». El pueblo de [[Moʾav|Mōʾāv]], vecino de [[Yisraʾel|YisřāʾÉl]], hace remontar a él su origen (*Génesis* 19:37).
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Da a luz a un niño y le pone nombre, [[Moʾav|Mōʾāv]]. Al oído, este nombre
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

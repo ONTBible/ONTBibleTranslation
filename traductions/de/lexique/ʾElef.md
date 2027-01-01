@@ -31,3 +31,5 @@ Der Name daneben: [[Tselaʿ|Tsélaʿ]]. Der Stamm: [[Binyamin|Binyāmin]].
 ## Source
 
 507 · אֶלֶף
+
+Nature : lieu

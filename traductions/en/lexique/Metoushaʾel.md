@@ -1,4 +1,4 @@
-# Məthūshāʾél
+# MəthūshāʾÉl
 
 ## Pronunciation
 
@@ -12,7 +12,7 @@
 
 ## The **Shém**
 
-*Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) divides into three pieces: *məthū*, the man; *shā*, “of”; and **ʾÉl**. The whole would give ==“the man of **ʾÉl**”==.
+*MəthūshāʾÉl* (*MəthūshāʾÉl* / מְתוּשָׁאֵל) divides into three pieces: *məthū*, the man; *shā*, “of”; and **ʾÉl**. The whole would give ==“the man of **ʾÉl**”==.
 
 *Məthū* is an ancient word. Hebrew keeps it by itself only in the plural, *məthīm*, “men”. The little *shā* is not Hebrew: it would be Babylonian, as in *mutu ša ili*, “the man of the god”. This is the most widespread explanation. It has a weak point: the specialists who proposed it knew of no man bearing this name in Babylonia.
 
@@ -20,7 +20,7 @@ A Hebrew ear can hear something else. *Shāʾal* (*shāʾal* / שָׁאַל) mea
 
 ## In the house of Qayin
 
-He is the fifth in the line, counting [[Qayin]]. His father [[Meḥouyaʾel|Məḥūyāʾél]] also bears **ʾÉl** in his name. The text tells nothing about either of them.
+He is the fifth in the line, counting [[Qayin]]. His father [[Meḥouyaʾel|MəḥūyāʾÉl]] also bears **ʾÉl** in his name. The text tells nothing about either of them.
 
 Yet this detail matters. [[Qayin]] went out “*from before* **YHWH**” (*Genesis* 4:16). ==And two of his descendants still bear **ʾÉl** in their name.== You might have thought that his family no longer named anyone that way.
 
@@ -32,7 +32,7 @@ In the other line, that of [[Shet|Shéth]], a man bears a name that is almost th
 
 ## See also
 
-Line: [[Meḥouyaʾel|Məḥūyāʾél]], the father; [[Lamekh-fils-de-Metoushael|Lèmèkh]], the son.
+Line: [[Meḥouyaʾel|MəḥūyāʾÉl]], the father; [[Lamekh-fils-de-Metoushael|Lèmèkh]], the son.
 
 The neighboring name: [[Metoushelaḥ|Məthūshèlaḥ]].
 
@@ -46,8 +46,10 @@ The neighboring name: [[Metoushelaḥ|Məthūshèlaḥ]].
 
 ## Formes
 
-Məthūshāʾél
+MəthūshāʾÉl
 
 ## Source
 
 4967 · מְתוּשָׁאֵל
+
+Nature : personne

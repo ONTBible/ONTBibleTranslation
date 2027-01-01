@@ -1,4 +1,4 @@
-# ʿĂzařyāh, son of ʾĂḥīmaʿats
+# ʿĂzařYāh, son of ʾĂḥīmaʿats
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
 
 ## The first on the list
 
-[[Shelomoh|Shəlomoh]] is king, and the list is drawn up of his **sāřīm**, the men who hold an office under him. The first is “*ʿĂzařyāhū, son of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], the **kohén***” (*1 Kings* 4:2).
+[[Shelomoh|Shəlomoh]] is king, and the list is drawn up of his **sāřīm**, the men who hold an office under him. The first is “*ʿĂzařYāhū, son of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], the **kohén***” (*1 Kings* 4:2).
 
-The genealogy of the **kohănīm** places one person between them. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] is the father of [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] the father of ʿĂzařyāh (*1 Chronicles* 5:35 (6:9)). In Hebrew, “son” can mean “grandson”. His father was the runner who carried messages to [[Dawid|Dāwid]].
+The genealogy of the **kohănīm** places one person between them. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] is the father of [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] the father of ʿĂzařYāh (*1 Chronicles* 5:35 (6:9)). In Hebrew, “son” can mean “grandson”. His father was the runner who carried messages to [[Dawid|Dāwid]].
 
 ## See also
 
@@ -28,16 +28,16 @@ Son: [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]].
 
 Ten other people bear it.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, companion of Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, son of ʾÉthān]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, son of Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh, son of Yōḥānān]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, son of Yəhōshāfāt named first]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, son of Yəhōshāfāt named fourth]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, son of Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, who builds near his house]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, who explains the tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, who returns with Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, companion of DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, son of ʾÉthān]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, son of Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh, son of Yōḥānān]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, son of Yəhōshāfāt named first]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, son of Yəhōshāfāt named fourth]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, son of ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, who builds near his house]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, who explains the tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, who returns with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -50,3 +50,5 @@ Ten other people bear it.
 — · עֲזַרְיָה
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

@@ -32,3 +32,5 @@ Der Rastplatz mit dem fast gleichen Namen: [[Qadesh|Qādésh]]. Der Stamm: [[Yeh
 — · קֶדֶשׁ
 
 Die Nummer 6943 gilt auch für [[Qedesh-de-Naftali|Qèdèsh]] in [[Naftali|Naftālī]].
+
+Nature : lieu

@@ -13,7 +13,7 @@ A man has a withered hand. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him to stret
 
 In the Septuagint, 18 of the 27 uses compared stand for (*shūv* / שׁוּב | *apokathistēmi* / ἀποκαθίστημι), to return. There too we find a hand: that of [[Mosheh|Moshèh]], diseased, “*like snow*”, put back against his chest, and which “*had returned like his* **bāsāř**” (*Exodus* 4:7). The Greek uses *apokathistēmi* there. ==For Hebrew, healing can be a return.==
 
-A people too can wait for this. The disciples ask: “*Lord, is it at this time that you* apokathistaneis *the reign to* [[Yisraʾel|Yisřāʾél]]*?*” (*Acts of the Apostles* 1:6).
+A people too can wait for this. The disciples ask: “*Lord, is it at this time that you* apokathistaneis *the reign to* [[Yisraʾel|YisřāʾÉl]]*?*” (*Acts of the Apostles* 1:6).
 
 ## How we know this
 

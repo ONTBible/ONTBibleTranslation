@@ -12,7 +12,7 @@ Wasser wird heiß, Dampf steigt auf und löst sich in der Luft auf: Das ist die 
 
 Der Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] spricht zu Leuten, die für ein ganzes Jahr planen: die Reise, den Handel, den Gewinn. „*Ihr seid eine* atmis, *die kurze Zeit zu sehen ist und dann verschwindet*“ (*Jakobus* 4:14).
 
-In der *Apostelgeschichte* zitiert [[Kefaʾ|Kéfāʾ]] [[Yoʾel|Yōʾél]]: „*Blut, Feuer und eine* atmida *von Rauch*“ (*Apostelgeschichte* 2:19). Hier bringt das Griechische die beiden Wörter zusammen, die es sonst trennt. Der hebräische Vers sieht etwas, das aufrechter steht: *tīmăřōth ʿāshān*, Säulen aus Rauch (*Joel* 3:3 (2:30)).
+In der *Apostelgeschichte* zitiert [[Kefaʾ|Kéfāʾ]] [[Yoʾel|YōʾÉl]]: „*Blut, Feuer und eine* atmida *von Rauch*“ (*Apostelgeschichte* 2:19). Hier bringt das Griechische die beiden Wörter zusammen, die es sonst trennt. Der hebräische Vers sieht etwas, das aufrechter steht: *tīmăřōth ʿāshān*, Säulen aus Rauch (*Joel* 3:3 (2:30)).
 
 ## Woher wir das wissen
 

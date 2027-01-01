@@ -14,7 +14,7 @@
 
 ## A name in a plot
 
-[[Peqaḥ|Pèqaḥ]], an officer, kills the **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] in his palace in [[Shomron|Shoməřōn]]. Fifty men from [[Gilʿad|Gilʿād]] are with him. In the middle of the sentence stand two names, ʾAřgov and [[ʾAryeh|ʾAřyéh]] (*2 Kings* 15:25).
+[[Peqaḥ|Pèqaḥ]], an officer, kills the **mèlèkh** [[Peqaḥyah|PəqaḥYāh]] in his palace in [[Shomron|Shoməřōn]]. Fifty men from [[Gilʿad|Gilʿād]] are with him. In the middle of the sentence stand two names, ʾAřgov and [[ʾAryeh|ʾAřyéh]] (*2 Kings* 15:25).
 
 The Hebrew does not state their role clearly. They may be two men loyal to the **mèlèkh**, killed with him. They may also be two accomplices of [[Peqaḥ|Pèqaḥ]]. Since ʾAřgov is a place name elsewhere, some even think that no person is meant here.
 
@@ -29,3 +29,5 @@ The Hebrew does not state their role clearly. They may be two men loyal to the *
 — · אַרְגֹּב
 
 The number 709 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

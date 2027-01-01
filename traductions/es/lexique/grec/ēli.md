@@ -10,7 +10,7 @@ Hacia la hora novena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grita con voz fuerte: �
 
 Es el comienzo de un salmo, que también repite *ʾélī ʾélī* (*Salmos* 22:2 (22:1)). *Marcos* 15:34 escribe el mismo grito *elōi*, a la manera aramea.
 
-Algunos de los que están allí entienden otra cosa: «*Este llama a* [[ʾEliyyahu|ʾÉliyyāhū]]» (*Mateo* 27:47). ==Al oído, *ēli* está muy cerca de ese **shém**.==
+Algunos de los que están allí entienden otra cosa: «*Este llama a* [[ʾEliyyahu|ʾÉliYYāhū]]» (*Mateo* 27:47). ==Al oído, *ēli* está muy cerca de ese **shém**.==
 
 ## Cómo lo sabemos
 

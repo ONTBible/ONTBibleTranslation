@@ -15,7 +15,7 @@
 
 ## Das Quelltor
 
-Shallūn ist der **sař**, das Oberhaupt, des Bezirks von [[Mitspah|Mitspāh]]. In [[Yerushalayim|Yəřūshālayim]] übernimmt er einen schwierigen Teil, unten in der Stadt. Er baut das Quelltor und setzt ihm ein Dach auf. Er bringt die Torflügel, die Schlösser und die Riegel an. Er erneuert auch die Mauer eines Teiches, des Teiches [[Shiloaḥ|Shèlaḥ]], beim Garten des Königs, bis zu den Stufen, die von der Stadt von [[Dawid|Dāwid]] herabführen (*Nehemia* 3:15). In der Nacht, in der [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sich alles ansah, war er dort mit seinem Reittier nicht durchgekommen: Es lag zu viel Schutt (*Nehemia* 2:14).
+Shallūn ist der **sař**, das Oberhaupt, des Bezirks von [[Mitspah|Mitspāh]]. In [[Yerushalayim|Yəřūshālayim]] übernimmt er einen schwierigen Teil, unten in der Stadt. Er baut das Quelltor und setzt ihm ein Dach auf. Er bringt die Torflügel, die Schlösser und die Riegel an. Er erneuert auch die Mauer eines Teiches, des Teiches [[Shiloaḥ|Shèlaḥ]], beim Garten des Königs, bis zu den Stufen, die von der Stadt von [[Dawid|Dāwid]] herabführen (*Nehemia* 3:15). In der Nacht, in der [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] sich alles ansah, war er dort mit seinem Reittier nicht durchgekommen: Es lag zu viel Schutt (*Nehemia* 2:14).
 
 ## Siehe auch
 
@@ -30,3 +30,5 @@ Das Haus: [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]], der Vater.
 ## Source
 
 7968 · שַׁלּוּן
+
+Nature : personne

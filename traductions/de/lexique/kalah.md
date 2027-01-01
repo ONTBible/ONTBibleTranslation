@@ -16,7 +16,7 @@ Im nächsten Vers gilt das Verb **ʾĔlohīm**: Er **kālāh** sein Werk, dann h
 
 ## Dasselbe Wort beim Zelt in der Wüste
 
-Viel später wird wieder etwas fertig: das Zelt, das die Söhne von [[Yisraʾel|Yisřāʾél]] in der Wüste gebaut haben. Halte die beiden Sätze untereinander.
+Viel später wird wieder etwas fertig: das Zelt, das die Söhne von [[Yisraʾel|YisřāʾÉl]] in der Wüste gebaut haben. Halte die beiden Sätze untereinander.
 
 - Genesis 2:2 — *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, „*und* **ʾĔlohīm** **kālāh** *… sein Werk*“.
 - Exodus 40:33 — *wa-yəkhal [[Mosheh|Moshèh]] ʾèth ha-məlāʾkhāh*, „*und* [[Mosheh|Moshèh]] **kālāh** *das Werk*“.
@@ -29,7 +29,7 @@ Kurz davor hat [[Mosheh|Moshèh]] das ganze Werk angesehen, „*und siehe*“, u
 
 Bis hierher ist alles hell. Jetzt dreh das Wort um. Eine Mutter irrt mit ihrem Kind durch die Wüste, „*und das Wasser des Schlauches wurde* **kālāh**“ (Genesis 21:15). Das Wasser ist alle. [[Hagar|Hāgāř]] legt den Kleinen unter einen Strauch.
 
-Zur Zeit von [[ʾEliyyahu|ʾÉliyyāhū]] hungert eine Witwe, und sie bekommt ein Versprechen: Der Mehlkrug „*wird nicht* **kālāh**“ (1. Könige 17:14). Und noch einmal steht das Verb da, als **YHWH** im Zorn von seinem Volk sagt: Ich werde sie **kālāh** (Exodus 32:10). Dort muss man „ausrotten“ übersetzen.
+Zur Zeit von [[ʾEliyyahu|ʾÉliYYāhū]] hungert eine Witwe, und sie bekommt ein Versprechen: Der Mehlkrug „*wird nicht* **kālāh**“ (1. Könige 17:14). Und noch einmal steht das Verb da, als **YHWH** im Zorn von seinem Volk sagt: Ich werde sie **kālāh** (Exodus 32:10). Dort muss man „ausrotten“ übersetzen.
 
 Vollenden, aufbrauchen, vernichten: Braucht man dafür wirklich drei Wörter? Hör auf dein eigenes „fertig“. Das Haus ist fertig. Nach der Nachtschicht bin ich fertig. Und wer einen anderen fertigmacht, richtet ihn zugrunde. Das Deutsche kennt denselben Weg, wenigstens in der Umgangssprache. Nur hieß „fertig“ zuerst „bereit zur Fahrt“, es schaute auf den Anfang. **Kālāh** schaut auf ==das Ende==.
 
@@ -37,7 +37,7 @@ Was dort wartet, ein fertiges Haus oder ein leerer Schlauch, das sagt erst der S
 
 ## Das Hauptwort und ein Nachbarwort
 
-Es gibt auch ein Hauptwort, *kālāh*, das genauso geschrieben wird. Es meint das erreichte Ende, und fast immer eine vollständige Vernichtung. [[Yirmeyahu|Yiřməyāhū]] nimmt sein Volk davon aus: **YHWH** wird mit allen **gōyim** *kālāh* machen, „*aber mit dir werde ich nicht machen* kālāh“ (Jeremia 30:11).
+Es gibt auch ein Hauptwort, *kālāh*, das genauso geschrieben wird. Es meint das erreichte Ende, und fast immer eine vollständige Vernichtung. [[Yirmeyahu|YiřməYāhū]] nimmt sein Volk davon aus: **YHWH** wird mit allen **gōyim** *kālāh* machen, „*aber mit dir werde ich nicht machen* kālāh“ (Jeremia 30:11).
 
 *Killāyōn*, ein Wort aus derselben Familie, meint das Schwinden und den Untergang: Augen, die vor lauter Warten erlöschen (Deuteronomium 28:65), das beschlossene Ende (Jesaja 10:22).
 

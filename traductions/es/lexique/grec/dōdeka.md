@@ -14,13 +14,13 @@ Es ante todo un número corriente. Una mujer pierde sangre desde hace doce años
 
 ### Los hijos de Yaʿăqov
 
-En la *Tōřāh*, doce es ==la cuenta de las tribus==. «*Todos estos son las tribus de* [[Yisraʾel|Yisřāʾél]], *doce*» (*Génesis* 49:28). Al pie de la montaña, [[Mosheh|Moshèh]] levanta doce piedras por esas doce tribus (*Éxodo* 24:4).
+En la *Tōřāh*, doce es ==la cuenta de las tribus==. «*Todos estos son las tribus de* [[Yisraʾel|YisřāʾÉl]], *doce*» (*Génesis* 49:28). Al pie de la montaña, [[Mosheh|Moshèh]] levanta doce piedras por esas doce tribus (*Éxodo* 24:4).
 
 Siglos más tarde, [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] dirige todavía su carta «*a las* dōdeka *tribus que están en la dispersión*» (*Santiago* 1:1).
 
 ### Los Doce
 
-En una montaña, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama a los que quiere. «*E hizo* dōdeka, *para que estuvieran con él y para enviarlos a proclamar*» (*Marcos* 3:14). La relación con las tribus se dice en otro lugar: se sentarán «*en* dōdeka *tronos, juzgando a las* dōdeka *tribus de* [[Yisraʾel|Yisřāʾél]]» (*Mateo* 19:28).
+En una montaña, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llama a los que quiere. «*E hizo* dōdeka, *para que estuvieran con él y para enviarlos a proclamar*» (*Marcos* 3:14). La relación con las tribus se dice en otro lugar: se sentarán «*en* dōdeka *tronos, juzgando a las* dōdeka *tribus de* [[Yisraʾel|YisřāʾÉl]]» (*Mateo* 19:28).
 
 El número se vuelve entonces un nombre. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] es «*uno de los* dōdeka» en el momento mismo en que va a entregar a su maestro (*Marcos* 14:10). Cuando [[Shaʾul-de-Tarsos|Shāʾūl]] enumera a los que vieron al Ungido levantado de entre los muertos, escribe: «*fue visto por* [[Kefaʾ|Kéfāʾ]], *después por los* dōdeka» (*1 Corintios* 15:5).
 

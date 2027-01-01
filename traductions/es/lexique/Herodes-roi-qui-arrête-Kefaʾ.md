@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 G2264 · Ἡρῴδης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἡρώδης.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 *Arkhē* has two meanings in Greek: beginning and command. With *an-*, which denies, (*anarkhos* / ἄναρχος) therefore has two as well. In the *Iliad*, it is a troop without a leader. Elsewhere, it is what ==did not begin==. Our word “anarchy” comes from the missing leader.
 
-The story closes on words of praise from [[Mikhaʾel|Mīkhāʾél]]. The **kāvōd**, the honor and the homage belong to **ʾĔlohīm**, “*with his* **Řūaḥ** anarkhō *and life-giving*” (*Apocalypse of Moses*, chapter 43). Here, the word denies the beginning. The sentence itself ends with “*now and always, and to the ages of ages*”.
+The story closes on words of praise from [[Mikhaʾel|MīkhāʾÉl]]. The **kāvōd**, the honor and the homage belong to **ʾĔlohīm**, “*with his* **Řūaḥ** anarkhō *and life-giving*” (*Apocalypse of Moses*, chapter 43). Here, the word denies the beginning. The sentence itself ends with “*now and always, and to the ages of ages*”.
 
 ## How we know this
 

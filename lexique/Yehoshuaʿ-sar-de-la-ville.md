@@ -19,7 +19,7 @@
 
 Yəhōshuaʿ est « *le **sař** de la ville* » : il en a la charge. Une porte s'appelle « *la porte de Yəhōshuaʿ* ». Le verset ne nomme pas la ville. On pense à [[Yerushalayim|Yəřūshālayim]], où se passe tout le récit.
 
-À l'entrée de cette porte, sur la gauche, il y avait des *bāmōth*, des lieux où l'on offrait des sacrifices. Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] les fait démolir (*2 Rois* 23:8). Le texte ne dit pas ce que Yəhōshuaʿ en a pensé, ni même s'il vivait encore.
+À l'entrée de cette porte, sur la gauche, il y avait des *bāmōth*, des lieux où l'on offrait des sacrifices. Le **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] les fait démolir (*2 Rois* 23:8). Le texte ne dit pas ce que Yəhōshuaʿ en a pensé, ni même s'il vivait encore.
 
 ## Le même nom
 
@@ -39,3 +39,5 @@ Deux autres personnes le portent.
 — · יְהוֹשֻׁעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3091 est le leur à toutes.
+
+Nature : personne

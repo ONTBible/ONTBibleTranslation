@@ -14,9 +14,9 @@
 
 ## Elige a los muchachos
 
-ʾAshpənaz dirige a los servidores del palacio de [[Bavel|Bāvèl]]. El rey [[Nevukhadnettsar|Nəvūkhadnètstsař]] le manda escoger, entre los cautivos de [[Yisraʾel|Yisřāʾél]], a muchachos de familias nobles (*Daniel* 1:3). Los quiere hermosos, sin defecto, dotados para aprender. Se les enseñará durante tres años la escritura y la lengua de los [[Kasdim|Kasdīm]].
+ʾAshpənaz dirige a los servidores del palacio de [[Bavel|Bāvèl]]. El rey [[Nevukhadnettsar|Nəvūkhadnètstsař]] le manda escoger, entre los cautivos de [[Yisraʾel|YisřāʾÉl]], a muchachos de familias nobles (*Daniel* 1:3). Los quiere hermosos, sin defecto, dotados para aprender. Se les enseñará durante tres años la escritura y la lengua de los [[Kasdim|Kasdīm]].
 
-El jefe de los servidores les da también nuevos nombres (*Daniel* 1:7). [[Daniyyeʾl|Dāniyyéʾl]] le pide otra comida. Él lo aprecia, pero tiene miedo: si adelgazan, dice, el rey me cortará la cabeza (*Daniel* 1:10).
+El jefe de los servidores les da también nuevos nombres (*Daniel* 1:7). [[Daniyyeʾl|DāniyyÉʾl]] le pide otra comida. Él lo aprecia, pero tiene miedo: si adelgazan, dice, el rey me cortará la cabeza (*Daniel* 1:10).
 
 ## Cómo lo sabemos
 
@@ -26,3 +26,5 @@ El jefe de los servidores les da también nuevos nombres (*Daniel* 1:7). [[Daniy
 ## Source
 
 828 · אַשְׁפְּנַז
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Tsəfanyāh, Sohn von Kūshī
+# TsəfanYāh, Sohn von Kūshī
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) und *Yāh*. *Tsāfan* heißt ==verstecken, was man behalten will==, es in Sicherheit bringen. Die Mutter von [[Moshèh]] *tsāfan* ihren Sohn drei Monate lang, um ihn dem Tod zu entziehen (*Exodus* 2:2). Und der Psalm sagt: „*in meinem* **lév** *habe ich dein Wort in Sicherheit gebracht*“ (*Psalmen* 119:11). Der Name sagt also: ==**YHWH** hat in Sicherheit gebracht==.
+(*TsəfanYāh* / צְפַנְיָה) — *tsāfan* (צָפַן) und *Yāh*. *Tsāfan* heißt ==verstecken, was man behalten will==, es in Sicherheit bringen. Die Mutter von [[Moshèh]] *tsāfan* ihren Sohn drei Monate lang, um ihn dem Tod zu entziehen (*Exodus* 2:2). Und der Psalm sagt: „*in meinem* **lév** *habe ich dein Wort in Sicherheit gebracht*“ (*Psalmen* 119:11). Der Name sagt also: ==**YHWH** hat in Sicherheit gebracht==.
 
 Die Wörterbücher stellen *tsāfōn*, den Norden, unter dieselbe Wurzel, vielleicht ==die verborgene Seite==, die dunkle Seite. Denselben Namen hat man auf alten hebräischen Siegeln gefunden, und das Phönizische hat einen ganz ähnlichen, mit [[Baʿal]] anstelle von *Yāh*: „[[Baʿal]] hat in Sicherheit gebracht“.
 
 ## Was das Korpus daraus macht
 
-Er spricht ==zur Zeit des Königs [[Yoʾshiyyāhū]]==, und unter allen **nəvīʾīm**, die ein Buch haben, ist er der, dessen erster Vers ==den längsten Stammbaum== gibt — vier Generationen: Sohn von [[Kushi-fils-de-Gedalyah|Kūshī]], Sohn von [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], Sohn von [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], Sohn von [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Zefanja* 1:1). Dieser letzte Name ist der eines Königs. ==Der Text sagt nicht, dass er es ist.== Dass der Stammbaum so weit zurückgeht, lässt es vermuten, denn die anderen enden beim Vater oder beim Großvater. Dagegen steht ein Schweigen: Derselbe Vers schreibt „*König von [[Yehudah|Yəhūdāh]]*“ bei [[Yoʾshiyyāhū]] und nichts bei [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]].
+Er spricht ==zur Zeit des Königs [[YoʾshiYYāhū]]==, und unter allen **nəvīʾīm**, die ein Buch haben, ist er der, dessen erster Vers ==den längsten Stammbaum== gibt — vier Generationen: Sohn von [[Kushi-fils-de-Gedalyah|Kūshī]], Sohn von [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], Sohn von [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]], Sohn von [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] (*Zefanja* 1:1). Dieser letzte Name ist der eines Königs. ==Der Text sagt nicht, dass er es ist.== Dass der Stammbaum so weit zurückgeht, lässt es vermuten, denn die anderen enden beim Vater oder beim Großvater. Dagegen steht ein Schweigen: Derselbe Vers schreibt „*König von [[Yehudah|Yəhūdāh]]*“ bei [[YoʾshiYYāhū]] und nichts bei [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]].
 
 ### Der Tag von YHWH
 
@@ -39,15 +39,15 @@ Das Buch endet mit **YHWH**, der singt. „**YHWH**, *dein* **ʾĔlohīm**, *ist
 
 ## Ein anderer Träger
 
-[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], Sohn von [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], ==der zweite **kohén**== unter dem König [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Durch ihn befragt der König [[Yirmeyahu|Yiřməyāhū]] (*Jeremia* 21:1; 37:3), und er ist es, der [[Yirmeyahu|Yiřməyāhū]] den Brief vorliest, der aus [[Bāvèl]] gegen ihn geschrieben wurde (*Jeremia* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] lässt ihn nach dem Fall der Stadt in [[Rivlah|Řivlāh]] töten (*Jeremia* 52:24-27). ==Ein anderer Mann, unter dem letzten König von [[Yerushalayim|Yəřūshālayim]].==
+[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], Sohn von [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh]], ==der zweite **kohén**== unter dem König [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Durch ihn befragt der König [[Yirmeyahu|YiřməYāhū]] (*Jeremia* 21:1; 37:3), und er ist es, der [[Yirmeyahu|YiřməYāhū]] den Brief vorliest, der aus [[Bāvèl]] gegen ihn geschrieben wurde (*Jeremia* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] lässt ihn nach dem Fall der Stadt in [[Rivlah|Řivlāh]] töten (*Jeremia* 52:24-27). ==Ein anderer Mann, unter dem letzten König von [[Yerushalayim|Yəřūshālayim]].==
 
 ## Das Buch, das seinen Namen trägt
 
-*Tsəfanyāh*, in den **Nəvīʾīm**, unter den Zwölf.
+*TsəfanYāh*, in den **Nəvīʾīm**, unter den Zwölf.
 
 ## Siehe auch
 
-Der König seiner Zeit: [[Yoʾshiyyāhū]].
+Der König seiner Zeit: [[YoʾshiYYāhū]].
 
 Was er den Gebeugten ankündigt: **ʿănāwāh**, **ʿānāw**, **ʿānī** und den **séthèř**.
 
@@ -57,12 +57,12 @@ Was er umkehrt: [[Bāvèl]] und seine *sāfāh*.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh, Sohn von Maʿăséyāh]]
-- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh, Vater von Yoʾshiyyāh]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh, Sohn von MaʿăséYāh]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh, Vater von YoʾshiYYāh]]
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zehnmal: einmal für den **nāvīʾ** und vor allem für den **kohén** aus der Zeit von Yiřməyāhū. Die ersten Verse der anderen Bücher der **nəvīʾīm** wurden dort verglichen.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zehnmal: einmal für den **nāvīʾ** und vor allem für den **kohén** aus der Zeit von YiřməYāhū. Die ersten Verse der anderen Bücher der **nəvīʾīm** wurden dort verglichen.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort צְפַנְיָה: „**YHWH** hat aufbewahrt“, die hebräischen Siegel und der phönizische Name. Unter der Wurzel צפן: verstecken, aufbewahren, und *tsāfōn*, der Norden.
 
 ## Formes
@@ -74,3 +74,5 @@ Tsefanyahu
 — · צְפַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6846 gehört ihnen allen.
+
+Nature : personne

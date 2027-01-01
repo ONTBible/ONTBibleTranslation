@@ -1,4 +1,4 @@
-# Pashḥūř, son of Malkiyyāh sent by Tsidqiyyāhū
+# Pashḥūř, son of MalkiYYāh sent by TsidqiYYāhū
 
 ## Pronunciation
 
@@ -15,19 +15,19 @@
 
 ## He asks the question
 
-The army of [[Bavel|Bāvèl]] is attacking [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends two men to [[Yirmeyahu|Yiřməyāhū]]: Pashḥūř, and the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Perhaps **YHWH** will work a wonder, as in the old days, and the enemy will leave (*Jeremiah* 21:2).
+The army of [[Bavel|Bāvèl]] is attacking [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] sends two men to [[Yirmeyahu|YiřməYāhū]]: Pashḥūř, and the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]. Perhaps **YHWH** will work a wonder, as in the old days, and the enemy will leave (*Jeremiah* 21:2).
 
 The answer is hard: **YHWH** himself will fight against the city. Whoever stays in it will die. Whoever goes out and surrenders to the [[Kasdim|Kasdīm]], the people of [[Bavel|Bāvèl]], will have his life spared.
 
 ## He asks for death
 
-Later, Pashḥūř hears [[Yirmeyahu|Yiřməyāhū]] say the same thing again to all the people. With three others, he goes to find the **mèlèkh**: “*Let this man be put to death*” (*Jeremiah* 38:4). According to them, he is making the soldiers who are left drop their arms in despair.
+Later, Pashḥūř hears [[Yirmeyahu|YiřməYāhū]] say the same thing again to all the people. With three others, he goes to find the **mèlèkh**: “*Let this man be put to death*” (*Jeremiah* 38:4). According to them, he is making the soldiers who are left drop their arms in despair.
 
-[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] gives in. They lower [[Yirmeyahu|Yiřməyāhū]] with ropes into a cistern full of mud. The one who had come to ask for a word from **YHWH** now wants to silence the one who carries it.
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] gives in. They lower [[Yirmeyahu|YiřməYāhū]] with ropes into a cistern full of mud. The one who had come to ask for a word from **YHWH** now wants to silence the one who carries it.
 
 ## See also
 
-House: [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]], the father.
+House: [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]], the father.
 
 ## The same name
 
@@ -36,7 +36,7 @@ Four other people bear it.
 - [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř, ancestor of a family of kohănīm]]
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, son of ʾImméř]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén who seals the pledge]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of GədalYāhū]]
 
 ## How we know this
 
@@ -50,3 +50,5 @@ Four other people bear it.
 — · פַּשְׁחוּר
 
 Several people bear this name; the number 6583 belongs to all of them.
+
+Nature : personne

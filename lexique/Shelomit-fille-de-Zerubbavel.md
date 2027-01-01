@@ -14,7 +14,7 @@
 
 ## « *Leur sœur* »
 
-Le chapitre 3 de *1 Chroniques* aligne des dizaines d'hommes de la maison de [[Dawid|Dāwid]]. Les filles y sont très rares. Au début, après les fils de [[Dawid|Dāwid]], on lit : « *et [[Tamar-fille-de-Dawid|Tāmāř]], leur sœur* » (*1 Chroniques* 3:9). Dix versets plus loin, la même formule revient pour Shəlomīth, « *leur sœur* », après [[Meshullam-fils-de-Zerubbavel|Məshullām]] et [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] (*1 Chroniques* 3:19).
+Le chapitre 3 de *1 Chroniques* aligne des dizaines d'hommes de la maison de [[Dawid|Dāwid]]. Les filles y sont très rares. Au début, après les fils de [[Dawid|Dāwid]], on lit : « *et [[Tamar-fille-de-Dawid|Tāmāř]], leur sœur* » (*1 Chroniques* 3:9). Dix versets plus loin, la même formule revient pour Shəlomīth, « *leur sœur* », après [[Meshullam-fils-de-Zerubbavel|Məshullām]] et [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]] (*1 Chroniques* 3:19).
 
 Elle est la seule fille nommée de [[Zerubbavel|Zəřubbāvèl]], qui a conduit le retour de [[Bavel|Bāvèl]]. Le texte ne dit pas pourquoi on a retenu son nom.
 
@@ -22,7 +22,7 @@ Elle est la seule fille nommée de [[Zerubbavel|Zəřubbāvèl]], qui a conduit 
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Le même nom
 
@@ -31,7 +31,7 @@ Quatre autres personnes le portent.
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth, enfant de Řəḥavʿām]]
 - [[Shelomit-fille-de-Divri|Shəlomīth, fille de Divřī]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth, fils de Yitshāř]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, fils de Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, fils de YōsifYāh]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Quatre autres personnes le portent.
 — · שְׁלֹמִית
 
 Plusieurs personnes portent ce nom ; le numéro 8019 est le leur à toutes.
+
+Nature : personne

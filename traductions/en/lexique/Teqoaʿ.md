@@ -19,7 +19,7 @@ In the mountains of [[Yehudah|Yəhūdāh]], about eight kilometers south of [[Be
 
 ## What the text does with it
 
-==It is the village of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== The book opens this way: *words of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], who was among the noqədīm of Təqōaʿ* (*Amos* 1:1). The word *noqéd* appears only twice in the Hebrew Bible: here, and for [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Mōʾāv]], who paid the king of [[Yisraʾel|Yisřāʾél]] a hundred thousand lambs (*2 Kings* 3:4). It means the livestock breeder, perhaps the owner of flocks; the text does not say. Akkadian has the same word, *nāqidu*: the shepherd who looks after an owner's animals, and who is also found, at Ugarit, in a list of trades.
+==It is the village of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== The book opens this way: *words of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], who was among the noqədīm of Təqōaʿ* (*Amos* 1:1). The word *noqéd* appears only twice in the Hebrew Bible: here, and for [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Mōʾāv]], who paid the king of [[Yisraʾel|YisřāʾÉl]] a hundred thousand lambs (*2 Kings* 3:4). It means the livestock breeder, perhaps the owner of flocks; the text does not say. Akkadian has the same word, *nāqidu*: the shepherd who looks after an owner's animals, and who is also found, at Ugarit, in a list of trades.
 
 When [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is driven out of [[Bet-ʾEl|Béth-ʾÉl]], it is to this country that he is sent back, and it is from there that he says he was taken: ==**YHWH** took me from behind the flock== (*Amos* 7:15).
 
@@ -35,13 +35,13 @@ The king promises his protection. Then she turns the story around toward him: ==
 
 ### Leaning, in the desert
 
-A coalition marches against [[Yehoshafat|Yəhōshāfāt]]. In the morning, the army goes out toward ==the desert of Təqōaʿ==, and the king stands up: *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==lean on **YHWH**, and you will be held firm== (*2 Chronicles* 20:20). It is the play on words that [[Yeshaʿyahu|Yəshaʿyāhū]] had addressed to [[ʾĀḥāz]], from the root of **ʾĕmūnāh**. Then he places singers at the head of the army, who say: ==celebrate **YHWH**, for his **ḥèsèd** is for the **ʿōlām**== (20:21).
+A coalition marches against [[Yehoshafat|Yəhōshāfāt]]. In the morning, the army goes out toward ==the desert of Təqōaʿ==, and the king stands up: *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==lean on **YHWH**, and you will be held firm== (*2 Chronicles* 20:20). It is the play on words that [[Yeshaʿyahu|YəshaʿYāhū]] had addressed to [[ʾĀḥāz]], from the root of **ʾĕmūnāh**. Then he places singers at the head of the army, who say: ==celebrate **YHWH**, for his **ḥèsèd** is for the **ʿōlām**== (20:21).
 
 ## See also
 
 Those who come from it: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], and the woman of *2 Samuel* 14. Those who pass through it: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-The places nearby: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] from which [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is driven out by [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
+The places nearby: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] from which [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is driven out by [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh]].
 
 The same action, *tāqaʿ*: the peg of [[ʾÈlyāqīm]].
 
@@ -57,3 +57,5 @@ The same action, *tāqaʿ*: the peg of [[ʾÈlyāqīm]].
 8620 · תְּקוֹעַ
 
 The people of Təqōaʿ have their own number, 8621: *ha-Təqōʿī*, the Teqoite.
+
+Nature : lieu

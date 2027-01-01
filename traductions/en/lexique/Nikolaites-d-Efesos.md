@@ -18,7 +18,7 @@ At [[Pergamos]], on the other hand, some follow their teaching (2:15). He asks t
 
 ## Next to [[Bilʿam|Bilʿām]]
 
-At [[Pergamos]], their name comes soon after that of [[Bilʿam|Bilʿām]]. He had taught [[Balaq|Bālāq]] how to make the sons of [[Yisraʾel|Yisřāʾél]] fall: by eating meat offered to idols, and by giving themselves over to sexual misconduct (2:14). Then comes the sentence: “*In the same way, you too have some who hold the teaching of the Nikolaitai*” (2:15).
+At [[Pergamos]], their name comes soon after that of [[Bilʿam|Bilʿām]]. He had taught [[Balaq|Bālāq]] how to make the sons of [[Yisraʾel|YisřāʾÉl]] fall: by eating meat offered to idols, and by giving themselves over to sexual misconduct (2:14). Then comes the sentence: “*In the same way, you too have some who hold the teaching of the Nikolaitai*” (2:15).
 
 Is it the same teaching under two names, or two groups that are alike? The sentence is read both ways. At [[Thuateira]], a woman teaches the same two things (2:20). But the Nikolaitai are not named there.
 
@@ -41,3 +41,5 @@ The two cities where they are named: [[Efesos]] and [[Pergamos]]. The woman of [
 ## Source
 
 G3531 · Νικολαΐτης
+
+Nature : peuple

@@ -24,7 +24,7 @@
 
 另有两个人也叫这个名字。
 
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ（依德多¯′），nāvīʾ Zəkhařyāh（纳¯维¯′·泽桦尔雅¯°）的祖父]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ（依德多¯′），nāvīʾ ZəkhařYāh（纳¯维¯′·泽桦尔雅¯°）的祖父]]
 - [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ（依德多¯′），和 Zəřubbāvèl（泽噜卜巴¯苇勒）一起回来的人]]
 
 ## 我们从哪里知道
@@ -39,3 +39,5 @@
 — · עִדֹּא
 
 叫这个名字的不止一个人；编号 5714 是他们共用的。
+
+Nature : personne

@@ -39,7 +39,7 @@ In der Erzählung ist dieser Unterschied älter als der Sinai. Vor den Wassern s
 
 ## Wer lehrt, beides auseinanderzuhalten
 
-Die **kohănīm** haben die Aufgabe, zu „*trennen zwischen… dem tāméʾ und dem tāhōř*“ und es dem Volk beizubringen (Levitikus 10:10-11). [[Yeḥezqeʾl|Yəḥèzqéʾl]] sagt es viel später noch einmal (Ezechiel 44:23). Zwei Dinge auseinanderhalten, die sich berühren: Genau das leistet die **bīnāh**.
+Die **kohănīm** haben die Aufgabe, zu „*trennen zwischen… dem tāméʾ und dem tāhōř*“ und es dem Volk beizubringen (Levitikus 10:10-11). [[Yeḥezqeʾl|YəḥèzqÉʾl]] sagt es viel später noch einmal (Ezechiel 44:23). Zwei Dinge auseinanderhalten, die sich berühren: Genau das leistet die **bīnāh**.
 
 ## Woher wir das wissen
 
@@ -50,7 +50,7 @@ Die **kohănīm** haben die Aufgabe, zu „*trennen zwischen… dem tāméʾ und
 
 ## Formes
 
-tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
+tahor · tehorah · təhōřāh · təhořāh
 
 ## Source
 

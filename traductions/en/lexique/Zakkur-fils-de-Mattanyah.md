@@ -1,4 +1,4 @@
-# Zakkūř, son of Mattanyāh
+# Zakkūř, son of MattanYāh
 
 ## Pronunciation
 
@@ -16,11 +16,11 @@
 
 Zakkūř does nothing in this story. He is named to say whose son [[Ḥanan-fils-de-Zakkur|Ḥānān]] is.
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has just chosen three men to guard the storerooms of the house of God. [[Ḥanan-fils-de-Zakkur|Ḥānān]] is to help them. He alone is introduced with his father and his grandfather: “[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, son of Zakkūř, son of [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]*” (*Nehemiah* 13:13). The verse gives the reason for all these choices: they were held to be reliable men.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] has just chosen three men to guard the storerooms of the house of God. [[Ḥanan-fils-de-Zakkur|Ḥānān]] is to help them. He alone is introduced with his father and his grandfather: “[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, son of Zakkūř, son of [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]*” (*Nehemiah* 13:13). The verse gives the reason for all these choices: they were held to be reliable men.
 
 ## See also
 
-House: [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]], the father.
+House: [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]], the father.
 
 Son: [[Ḥanan-fils-de-Zakkur|Ḥānān]].
 
@@ -32,8 +32,8 @@ Seven other people bear it.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī who seals the pledge]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, son of ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, son of ʾĀsāf]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of Ḥammūʾél]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, son of YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, son of ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, father of Shammūaʿ]]
 
 ## How we know this
@@ -48,3 +48,5 @@ Seven other people bear it.
 — · זַכּוּר
 
 Several people bear this name; the number 2139 belongs to all of them.
+
+Nature : personne

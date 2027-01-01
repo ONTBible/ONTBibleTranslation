@@ -35,3 +35,5 @@
 ## Source
 
 5305 · נָפִישׁ
+
+Nature : personne

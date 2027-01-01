@@ -28,7 +28,7 @@ Nimm *kī* weg, und es bleibt ein Blick ohne Urteil.
 > „*kī ʿāsīthā zoʾth*“ — „*weil du das getan hast*“, sagt **YHWH** **ʾĔlohīm** zum
 
 > *nāḥāsh*.
-Auf dieselbe Weise ==bindet der Text einen **shém** an seine Bedeutung==. Der **malʾākh** **YHWH** sagt zu [[Hāgāř]]: Du wirst ihn [[Yishmāʿéʾl]] nennen, „*kī shāmaʿ **YHWH** ʾèl ʿonyékh*“ — „*==denn **YHWH** hat== deine Bedrängnis ==gehört==*“ (*Genesis* 16:11). Und der **ʾĀdām** nennt seine **ʾishshāh** [[Ḥawwāh]], „*kī hīʾ hāyəthāh ʾém kol ḥāy*“ — „*denn sie ist die Mutter alles Lebendigen gewesen*“ (*Genesis* 3:20).
+Auf dieselbe Weise ==bindet der Text einen **shém** an seine Bedeutung==. Der **malʾākh** **YHWH** sagt zu [[Hāgāř]]: Du wirst ihn [[YishmāʿÉʾl]] nennen, „*kī shāmaʿ **YHWH** ʾèl ʿonyékh*“ — „*==denn **YHWH** hat== deine Bedrängnis ==gehört==*“ (*Genesis* 16:11). Und der **ʾĀdām** nennt seine **ʾishshāh** [[Ḥawwāh]], „*kī hīʾ hāyəthāh ʾém kol ḥāy*“ — „*denn sie ist die Mutter alles Lebendigen gewesen*“ (*Genesis* 3:20).
 
 In diesen Versen ist *kī* mehr als ein Bindewort. Es ist ==die Naht zwischen einem Namen und dem, was er trägt==.
 

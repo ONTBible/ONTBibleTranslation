@@ -19,7 +19,7 @@ Eine häufige Form, *hestēka*, enthält beides zugleich: Ich habe mich hingeste
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt *histēmi* an 294 von 453 Stellen für (*ʿāmad* / עָמַד | *histēmi* / ἵστημι), stehen. Viel seltener, an 62 Stellen, ist es (*qūm* / קוּם | *histēmi* / ἵστημι), aufstehen.
 
-*ʿĀmad* meint auch einen Dienst. [[ʾEliyyahu|ʾÉliyyāhū]] schwört bei „**YHWH** […], *vor dem ich stehe*“ (*1. Könige* 17:1). Die Söhne von [[Lewi-fils-de-Yaʿaqov|Léwī]] sind abgesondert, „*um vor* **YHWH** *zu stehen und ihm zu dienen*“ (*Deuteronomium* 10:8). Wenn [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] „*einen* **malʾākh** *des Herrn rechts vom Räucheraltar stehen*“ sieht (*Lukas* 1:11), kann man darin diese Haltung wiedererkennen, am Ort des Dienstes.
+*ʿĀmad* meint auch einen Dienst. [[ʾEliyyahu|ʾÉliYYāhū]] schwört bei „**YHWH** […], *vor dem ich stehe*“ (*1. Könige* 17:1). Die Söhne von [[Lewi-fils-de-Yaʿaqov|Léwī]] sind abgesondert, „*um vor* **YHWH** *zu stehen und ihm zu dienen*“ (*Deuteronomium* 10:8). Wenn [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] „*einen* **malʾākh** *des Herrn rechts vom Räucheraltar stehen*“ sieht (*Lukas* 1:11), kann man darin diese Haltung wiedererkennen, am Ort des Dienstes.
 
 ### Standhalten, nicht fallen
 
@@ -29,7 +29,7 @@ Er sagt es auch von der *Tōřāh*. Setzen wir sie durch das Vertrauen außer Kr
 
 ### Dreißig Stücke
 
-Beim Wiegen stellt man das Metall auf die Waage, und dafür dient dasselbe Verb. Die Oberhäupter der **kohănīm** verhandeln mit [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: „*Sie* estēsan *ihm dreißig Silberstücke*“ (*Matthäus* 26:15). Man kann verstehen „sie wogen ihm ab“ oder „sie setzten für ihn fest“. Bei [[Zekharyah-le-naviʾ|Zəkhařyāh]] heißt es im Hebräischen wirklich: „*Sie wogen meinen Lohn ab, dreißig in Silber*“ (*Sacharja* 11:12), und schon die Septuaginta schreibt dort *estēsan*.
+Beim Wiegen stellt man das Metall auf die Waage, und dafür dient dasselbe Verb. Die Oberhäupter der **kohănīm** verhandeln mit [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: „*Sie* estēsan *ihm dreißig Silberstücke*“ (*Matthäus* 26:15). Man kann verstehen „sie wogen ihm ab“ oder „sie setzten für ihn fest“. Bei [[Zekharyah-le-naviʾ|ZəkhařYāh]] heißt es im Hebräischen wirklich: „*Sie wogen meinen Lohn ab, dreißig in Silber*“ (*Sacharja* 11:12), und schon die Septuaginta schreibt dort *estēsan*.
 
 ## Woher wir das wissen
 

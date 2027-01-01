@@ -42,7 +42,7 @@ Sforno, en el siglo XVI, responde: el fin del conjunto es «**tōv** *məʾod*, 
 
 ## En otros lugares de la Biblia
 
-La expresión no está reservada a este versículo. Los dos enviados que vuelven de [[Kenaʿan|Kənaʿan]] dicen del país que es «*tōv məʾod məʾod*», con la palabra repetida, como cuando decimos *muy, muy bueno* (Números 14:7). Y [[Yirmeyahu|Yiřməyāhū]] ve en una cesta unos higos *tōvōth məʾod* (Jeremías 24:2-3).
+La expresión no está reservada a este versículo. Los dos enviados que vuelven de [[Kenaʿan|Kənaʿan]] dicen del país que es «*tōv məʾod məʾod*», con la palabra repetida, como cuando decimos *muy, muy bueno* (Números 14:7). Y [[Yirmeyahu|YiřməYāhū]] ve en una cesta unos higos *tōvōth məʾod* (Jeremías 24:2-3).
 
 ==Pero una sola vez se dice de todo.== Y en el capítulo siguiente llega el contraste, con el primer *loʾ tōv*: «*no es **tōv** que el **ʾĀdām** esté solo*» (Génesis 2:18).
 

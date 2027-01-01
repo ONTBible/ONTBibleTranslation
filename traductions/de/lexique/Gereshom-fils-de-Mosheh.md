@@ -26,7 +26,7 @@ Aber Géřəshom ist der Sohn von [[Mosheh|Moshèh]]. Im Hebräischen trennt nur
 
 ## Die Hüter der Schätze
 
-Zur Zeit von [[Dawid|Dāwid]] ist ein anderer Nachkomme, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], für die Schätze des Hauses von **YHWH** verantwortlich (*1. Chronik* 26:24). „Sohn von Géřəshom“ bedeutet hier, dass er aus seiner Familie stammt, mehrere Generationen später.
+Zur Zeit von [[Dawid|Dāwid]] ist ein anderer Nachkomme, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], für die Schätze des Hauses von **YHWH** verantwortlich (*1. Chronik* 26:24). „Sohn von Géřəshom“ bedeutet hier, dass er aus seiner Familie stammt, mehrere Generationen später.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Die Eltern: [[Mosheh|Moshèh]], der Vater, und [[Tsipporah|Tsippořāh]], die Mu
 
 Der Bruder: [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]].
 
-Die Kinder: [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] und [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]].
+Die Kinder: [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]] und [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]].
 
 ## Derselbe Name
 
@@ -55,3 +55,5 @@ Eine weitere Person trägt ihn.
 — · גֵּרְשֹׁם
 
 Mehrere Personen tragen diesen Namen; die Nummer 1647 gehört ihnen allen.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## 同じ三つの名が、二度
 
-**kohănīm**（コハ˘ニーㇺ）の一覧では、まず[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]]（ア˘マㇽヤー）、[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）と読めます（*歴代誌上* 5:33-34 (6:7-8)）。この[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の下で仕える人です。四節あとに、同じ三つの名が同じ順で戻ってきます。[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（ア˘マㇽヤー）、ʾĂḥītūv（ア˘ʿヒートゥーヴ）、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）です（*歴代誌上* 5:37-38 (6:11-12)）。ここで語っているのは、二番目のʾĂḥītūv（ア˘ʿヒートゥーヴ）です。
+**kohănīm**（コハ˘ニーㇺ）の一覧では、まず[[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]]（ア˘マㇽヤー）、[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]（ア˘ʿヒートゥーヴ）、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）と読めます（*歴代誌上* 5:33-34 (6:7-8)）。この[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（ツァードーʿㇰ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の下で仕える人です。四節あとに、同じ三つの名が同じ順で戻ってきます。[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]]（ア˘マㇽヤー）、ʾĂḥītūv（ア˘ʿヒートゥーヴ）、[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）です（*歴代誌上* 5:37-38 (6:11-12)）。ここで語っているのは、二番目のʾĂḥītūv（ア˘ʿヒートゥーヴ）です。
 
 先祖の名を繰り返しつける家族なら、ありうることです。書き写した人が、同じ並びを二度書いてしまったのかもしれません。本文からは、どちらとも選べません。
 
@@ -25,7 +25,7 @@
 
 ## あわせて読む
 
-家：父[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]（ア˘マㇽヤー）。
+家：父[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]]（ア˘マㇽヤー）。
 
 息子：[[Tsadoq-pere-de-Shallum|Tsādōq]]（ツァードーʿㇰ）。
 
@@ -47,3 +47,5 @@
 — · אֲחִיטוּב
 
 この名を持つ人は何人もいます。285番は、その全員に共通の番号です。
+
+Nature : personne

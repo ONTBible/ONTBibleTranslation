@@ -13,7 +13,7 @@
 
 ## Der Erste, der aufsteht
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] hat gerade gesprochen. Er hat an die geschlossenen Türen erinnert, an die erloschenen Lampen, an das Räucherwerk, das man nicht mehr verbrennt (*2. Chronik* 29:7). „*Und die [[Lewi|Ləwiyyim]] standen auf*“: Maḥath ist der erste der vierzehn Namen, die folgen (*2. Chronik* 29:12). Einige Monate danach beaufsichtigt ein [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] die Vorratskammern desselben Tempels (*2. Chronik* 31:13). Vielleicht ist er es.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] hat gerade gesprochen. Er hat an die geschlossenen Türen erinnert, an die erloschenen Lampen, an das Räucherwerk, das man nicht mehr verbrennt (*2. Chronik* 29:7). „*Und die [[Lewi|Ləwiyyim]] standen auf*“: Maḥath ist der erste der vierzehn Namen, die folgen (*2. Chronik* 29:12). Einige Monate danach beaufsichtigt ein [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] die Vorratskammern desselben Tempels (*2. Chronik* 31:13). Vielleicht ist er es.
 
 ## Siehe auch
 
@@ -23,7 +23,7 @@ Das Haus: [[ʿAmasay-pere-de-Maḥat|ʿĂmāsay]], der Vater.
 
 Eine weitere Person trägt ihn.
 
-- [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath, Aufseher unter Ḥizqiyyāhū]]
+- [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · מַחַת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4287 gehört ihnen allen.
+
+Nature : personne

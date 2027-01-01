@@ -15,9 +15,9 @@
 
 ## Ein Feuer auf der Höhe
 
-[[Yirmeyahu|Yiřməyāhū]] sieht ein Heer kommen. Er ruft den Leuten von [[Binyamin|Binyāmin]] zu, sie sollen aus [[Yerushalayim|Yəřūshālayim]] fliehen: „*In [[Teqoaʿ|Təqōaʿ]] blast das Horn. Auf Béth ha-Kèřèm richtet ein Zeichen auf. Denn das Unglück neigt sich von Norden herab*“ (*Jeremia* 6:1). ==Diese Anhöhe sah man also von weitem.==
+[[Yirmeyahu|YiřməYāhū]] sieht ein Heer kommen. Er ruft den Leuten von [[Binyamin|Binyāmin]] zu, sie sollen aus [[Yerushalayim|Yəřūshālayim]] fliehen: „*In [[Teqoaʿ|Təqōaʿ]] blast das Horn. Auf Béth ha-Kèřèm richtet ein Zeichen auf. Denn das Unglück neigt sich von Norden herab*“ (*Jeremia* 6:1). ==Diese Anhöhe sah man also von weitem.==
 
-[[Yerushalayim|Yəřūshālayim]] wird eingenommen und dem Erdboden gleichgemacht. Mehr als ein Jahrhundert später richtet man seine Mauern wieder auf. [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], der **sař**, das Oberhaupt, des Bezirks von Béth ha-Kāřèm, bessert eines der Tore von [[Yerushalayim|Yəřūshālayim]] aus, das Misttor. Er setzt die Torflügel, die Riegel und die Balken ein (*Nehemia* 3:14).
+[[Yerushalayim|Yəřūshālayim]] wird eingenommen und dem Erdboden gleichgemacht. Mehr als ein Jahrhundert später richtet man seine Mauern wieder auf. [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], der **sař**, das Oberhaupt, des Bezirks von Béth ha-Kāřèm, bessert eines der Tore von [[Yerushalayim|Yəřūshālayim]] aus, das Misttor. Er setzt die Torflügel, die Riegel und die Balken ein (*Nehemia* 3:14).
 
 ## Wo sie zu finden ist
 
@@ -33,3 +33,5 @@ Oft wird Ramat Rahel vorgeschlagen, ein Hügel südlich von [[Yerushalayim|Yəř
 ## Source
 
 1021 · בֵּית הַכֶּרֶם
+
+Nature : lieu

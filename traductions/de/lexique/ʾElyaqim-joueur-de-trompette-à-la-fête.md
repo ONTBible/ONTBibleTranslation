@@ -16,7 +16,7 @@
 
 Die beiden Festzüge sind oben auf der Mauer um [[Yerushalayim|Yəřūshālayim]] gezogen, jeder auf seiner Seite. Im Haus Gottes treffen sie zusammen. Sieben **kohănīm** sind dort mit Trompeten, und ʾÈlyāqīm wird als erster genannt (*Nehemia* 12:41).
 
-Sein Name passt gut zu diesem Tag: Man feiert eine Mauer, die am Boden lag und die man wieder aufgerichtet hat. Ein [[ʾElyaqim|anderer ʾÈlyāqīm]] war zur Zeit des Königs [[Ḥizqiyyahu|Ḥizqiyyāhū]] Vorsteher des Palasts (*2. Könige* 18:18).
+Sein Name passt gut zu diesem Tag: Man feiert eine Mauer, die am Boden lag und die man wieder aufgerichtet hat. Ein [[ʾElyaqim|anderer ʾÈlyāqīm]] war zur Zeit des Königs [[Ḥizqiyyahu|ḤizqiYYāhū]] Vorsteher des Palasts (*2. Könige* 18:18).
 
 ## Derselbe Name
 
@@ -24,7 +24,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm, Sohn von ʾĂvīhūd]]
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, Sohn von Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, Sohn von Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, Sohn von ḤilqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · אֶלְיָקִים
 
 Mehrere Personen tragen diesen Namen; die Nummer 471 gehört ihnen allen.
+
+Nature : personne

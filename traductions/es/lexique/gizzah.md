@@ -14,7 +14,7 @@
 
 ## La escena
 
-[[Gidʿon|Gidʿōn]] tiene miedo. Cuando lo conocemos, está sacudiendo el trigo a escondidas, metido en un lagar, para que no lo vean los saqueadores de [[Midyan|Midyān]] (Jueces 6:11). Y es a él a quien **YHWH** manda a liberar a [[Yisraʾel|Yisřāʾél]]. Pide una señal.
+[[Gidʿon|Gidʿōn]] tiene miedo. Cuando lo conocemos, está sacudiendo el trigo a escondidas, metido en un lagar, para que no lo vean los saqueadores de [[Midyan|Midyān]] (Jueces 6:11). Y es a él a quien **YHWH** manda a liberar a [[Yisraʾel|YisřāʾÉl]]. Pide una señal.
 
 Esta vez elige un lugar abierto: la era, donde se trilla el grano a pleno viento. Deja ahí un vellón toda la noche. «*Si hay rocío solo sobre la* **gizzāh**, *y toda la tierra queda seca, sabré*» (Jueces 6:37).
 

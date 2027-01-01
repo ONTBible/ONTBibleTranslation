@@ -10,7 +10,7 @@ Una pared, una capa de cal, y ya no se ve lo que hay debajo: (*koniaō* / κον
 
 Los dos usos son reproches. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara a unos escribas y unos [[Farisaioi|Pəřūshīm]] «*con sepulcros* kekoniamenois», hermosos por fuera y por dentro llenos de huesos de muertos (*Mateo* 23:27).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] comparece ante el consejo. El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] manda que lo golpeen en la boca. Él responde: «**ʾĔlohīm** *te va a golpear,* ¡*pared* kekoniamene!» (*Hechos de los Apóstoles* 23:3). Ese hombre, añade, está sentado para juzgar según la *Tōřāh* y manda golpear en contra de ella.
+[[Shaʾul-de-Tarsos|Shāʾūl]] comparece ante el consejo. El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] manda que lo golpeen en la boca. Él responde: «**ʾĔlohīm** *te va a golpear,* ¡*pared* kekoniamene!» (*Hechos de los Apóstoles* 23:3). Ese hombre, añade, está sentado para juzgar según la *Tōřāh* y manda golpear en contra de ella.
 
 ## Cómo lo sabemos
 

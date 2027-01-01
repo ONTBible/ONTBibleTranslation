@@ -18,13 +18,13 @@ In the Septuagint, the old Greek translation, *ekballō* is ==the ordinary verb 
 
 *Gāřash* says that you are put out of a place ==to which you belonged==. [[Qayin]]: “*look, you have driven me out today*” (*hén géřashtā ʾothī ha-yōm* / הֵן גֵּרַשְׁתָּ אֹתִי הַיּוֹם), *Genesis* 4:14. [[Sarah|Sāřāh]]: “*drive out this servant and her son*” (*gāřésh hā-ʾāmāh ha-zoʾth wə-ʾèth bənāh* / גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת בְּנָהּ), *Genesis* 21:10 — which *Galatians* 4:30 quotes with the same Greek verb. And the woman whose husband has sent her away is called “*an **ʾishshāh** driven out from her **ʾīsh***” (*ʾishshāh gəřūshāh mé-ʾīshāh* / אִשָּׁה גְּרוּשָׁה מֵאִישָׁהּ), *Leviticus* 21:7.
 
-The same verb brings [[Yisraʾel|Yisřāʾél]] out of [[Mitsrayim|Mitsřayim]]: “*to drive out, he will drive you out of here*” (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Exodus* 11:1. The doubled verb speaks of certainty. ==It does not say whether you are losing your place or being set free: it says that you are put outside.==
+The same verb brings [[Yisraʾel|YisřāʾÉl]] out of [[Mitsrayim|Mitsřayim]]: “*to drive out, he will drive you out of here*” (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Exodus* 11:1. The doubled verb speaks of certainty. ==It does not say whether you are losing your place or being set free: it says that you are put outside.==
 
 ### The pneuma that throws into the wilderness
 
 Mark uses the verb for the *daimonia* that are driven out (*Mark* 1:34). And a few verses earlier, for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] himself: “*and at once the* pneuma *throws him out into the wilderness*” (*kai euthus to pneuma auton ekballei eis tēn erēmon* / καὶ εὐθὺς τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον), *Mark* 1:12.
 
-Matthew and Luke tell the same scene with gentler verbs: he was “*brought*” to the wilderness (*Matthew* 4:1), he was “*led*” there (*Luke* 4:1). Mark keeps the rough verb, the one the Septuagint uses when Yisřāʾél is *driven out* of Mitsřayim (*Exodus* 12:39) — and on that day too, ==the one who is put outside finds himself in the wilderness==. Mark does not make the connection himself. Nor does he say whether this is a constraint or a sending, and the ONT does not decide.
+Matthew and Luke tell the same scene with gentler verbs: he was “*brought*” to the wilderness (*Matthew* 4:1), he was “*led*” there (*Luke* 4:1). Mark keeps the rough verb, the one the Septuagint uses when YisřāʾÉl is *driven out* of Mitsřayim (*Exodus* 12:39) — and on that day too, ==the one who is put outside finds himself in the wilderness==. Mark does not make the connection himself. Nor does he say whether this is a constraint or a sending, and the ONT does not decide.
 
 ## How we know this
 

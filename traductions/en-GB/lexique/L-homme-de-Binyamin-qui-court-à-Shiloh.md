@@ -2,7 +2,7 @@
 
 ## He runs from the battle
 
-[[Yisraʾel|Yisřāʾél]] has just been beaten by the [[Pelishtim|Pəlishtīm]]. A man of the tribe of [[Binyamin|Binyāmin]] leaves the ranks and runs all the way to [[Shiloh]], the same day. His clothes are torn and he has earth on his head (*1 Samuel* 4:12). These are signs of mourning. The text does not give his name.
+[[Yisraʾel|YisřāʾÉl]] has just been beaten by the [[Pelishtim|Pəlishtīm]]. A man of the tribe of [[Binyamin|Binyāmin]] leaves the ranks and runs all the way to [[Shiloh]], the same day. His clothes are torn and he has earth on his head (*1 Samuel* 4:12). These are signs of mourning. The text does not give his name.
 
 ## The one who cannot see
 
@@ -12,7 +12,7 @@ Then the man hurries to come to him. He says who he is: “*I am the one who has
 
 ## Four pieces of news
 
-[[ʿEli-kohen-à-Shiloh|ʿÉlī]] asks: “*What was the matter, my son?*” The man says it all in one breath. [[Yisraʾel|Yisřāʾél]] has fled. The people has suffered a great slaughter. “*Your two sons too are dead, [[Ḥofni|Ḥofnī]] and [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], and the ark of **ʾĔlohīm** has been taken*” (*1 Samuel* 4:17).
+[[ʿEli-kohen-à-Shiloh|ʿÉlī]] asks: “*What was the matter, my son?*” The man says it all in one breath. [[Yisraʾel|YisřāʾÉl]] has fled. The people has suffered a great slaughter. “*Your two sons too are dead, [[Ḥofni|Ḥofnī]] and [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], and the ark of **ʾĔlohīm** has been taken*” (*1 Samuel* 4:17).
 
 The old man listens to the end. ==It is at the word “ark” that he falls from his seat==, backward, and breaks his neck (*1 Samuel* 4:18). The text calls the runner *məvasséř*, “the one who brings the announcement”. Usually, this word is used rather for good news. We do not know what becomes of the man afterwards.
 
@@ -23,3 +23,5 @@ The old man listens to the end. ==It is at the word “ark” that he falls from
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

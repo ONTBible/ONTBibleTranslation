@@ -16,13 +16,13 @@
 
 The father of Yəřīvay is called [[ʾElnaʿam|ʾÈlnāʿam]], “God is gentleness”. The son has a name of quarrel. The verse puts them side by side without a word of explanation (*1 Chronicles* 11:46).
 
-Yəřīvay and his brother [[Yoshawyah|Yōshawyāh]] fight for [[Dawid|Dāwid]]. They are among the sixteen strong men whom only *1 Chronicles* has kept, at the end of the list. None of their battles is told.
+Yəřīvay and his brother [[Yoshawyah|YōshawYāh]] fight for [[Dawid|Dāwid]]. They are among the sixteen strong men whom only *1 Chronicles* has kept, at the end of the list. None of their battles is told.
 
 ## See also
 
 House: [[ʾElnaʿam|ʾÈlnāʿam]], the father.
 
-Brother: [[Yoshawyah|Yōshawyāh]].
+Brother: [[Yoshawyah|YōshawYāh]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Brother: [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 3403 · יְרִיבַי
+
+Nature : personne

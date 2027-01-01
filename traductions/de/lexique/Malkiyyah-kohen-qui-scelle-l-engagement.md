@@ -1,4 +1,4 @@
-# Malkiyyāh, kohén, der die Verpflichtung besiegelt
+# MalkiYYāh, kohén, der die Verpflichtung besiegelt
 
 ## Aussprache
 
@@ -9,30 +9,30 @@
 
 ## Der **Shém**
 
-(*Malkiyyāh* / מַלְכִּיָּה) bedeutet „mein König ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
+(*MalkiYYāh* / מַלְכִּיָּה) bedeutet „mein König ist Yāh“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Ein alter Name von kohănīm
 
-Malkiyyāh ist der sechste der **kohănīm**, die ihr Siegel auf die Verpflichtung des Volkes setzen, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemia* 10:4 (10:3)). Er folgt auf [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]].
+MalkiYYāh ist der sechste der **kohănīm**, die ihr Siegel auf die Verpflichtung des Volkes setzen, zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemia* 10:4 (10:3)). Er folgt auf [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]].
 
-Lange vor ihm, unter [[Dawid|Dāwid]], hieß die fünfte der vierundzwanzig Gruppen von **kohănīm** schon [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh]] (*1. Chronik* 24:9). Der aus der Urkunde stammt vielleicht von ihm ab. Aber dieser Name steht nicht auf der Liste der **kohănīm** der ersten Rückkehr (*Nehemia* 12:1-7).
+Lange vor ihm, unter [[Dawid|Dāwid]], hieß die fünfte der vierundzwanzig Gruppen von **kohănīm** schon [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh]] (*1. Chronik* 24:9). Der aus der Urkunde stammt vielleicht von ihm ab. Aber dieser Name steht nicht auf der Liste der **kohănīm** der ersten Rückkehr (*Nehemia* 12:1-7).
 
 ## Derselbe Name
 
 Zwölf weitere Personen tragen ihn.
 
-- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, Vorfahr von ʾĀsāf]]
-- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, Vorfahr von ʿĂdāyāh]]
-- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, steht links von ʿÈzřāʾ]]
-- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, Sohn von Řékhāv]]
-- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, Sohn von Ḥāřim]]
-- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén der fünften Dienstabteilung]]
-- [[Malkiyyah-l-orfevre|Malkiyyāh, der Goldschmied]]
-- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, Mann einer Fremden bei Ḥāřim]]
-- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, der erste dieses Namens bei Pařʿosh]]
-- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, dabei beim Fest der Mauer]]
-- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh, Vater des von Tsidqiyyāhū gesandten Pashḥūř]]
-- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, der zweite dieses Namens bei Pařʿosh]]
+- [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh, Vorfahr von ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh, Vorfahr von ʿĂdāYāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|MalkiYYāh, steht links von ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|MalkiYYāh, Sohn von Řékhāv]]
+- [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh, Sohn von Ḥāřim]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|MalkiYYāh, kohén der fünften Dienstabteilung]]
+- [[Malkiyyah-l-orfevre|MalkiYYāh, der Goldschmied]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh, Mann einer Fremden bei Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh, der erste dieses Namens bei Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|MalkiYYāh, dabei beim Fest der Mauer]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh, Vater des von TsidqiYYāhū gesandten Pashḥūř]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh, der zweite dieses Namens bei Pařʿosh]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Zwölf weitere Personen tragen ihn.
 — · מַלְכִּיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4441 gehört ihnen allen.
+
+Nature : personne

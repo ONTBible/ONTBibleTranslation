@@ -38,3 +38,5 @@ Two other people bear it.
 — · מִיכָא
 
 Several people bear this name; the number 4316 belongs to all of them.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Řəʿū* / רְעוּ). Se oye en él *řéaʿ* (רֵעַ), ==el compañero==, el que camina al lado. Sería quizá la mitad de un nombre más largo, Řəʿūʾél, «compañero de **ʾÉl**».
+(*Řəʿū* / רְעוּ). Se oye en él *řéaʿ* (רֵעַ), ==el compañero==, el que camina al lado. Sería quizá la mitad de un nombre más largo, ŘəʿūʾÉl, «compañero de **ʾÉl**».
 
 No es más que una posibilidad. Otros han pensado en un nombre de dios, o en un pueblo arameo, los [[Ruʾua|Ruʾua]], instalados a lo largo del Éufrates y del Tigris. ==El texto no lo explica.==
 
@@ -54,3 +54,5 @@ Su línea: [[Pèlèg]], su padre; [[Serug|Səřūg]], su hijo; luego [[Naḥor-f
 
 7466 · רְעוּ
 G4466 · Ῥαγαύ
+
+Nature : personne

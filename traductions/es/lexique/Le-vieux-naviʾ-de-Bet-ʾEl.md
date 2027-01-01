@@ -33,3 +33,5 @@ Siglos más tarde, un rey abre las tumbas de [[Bet-ʾEl|Béth-ʾÉl]] para quema
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

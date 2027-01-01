@@ -13,13 +13,13 @@
 
 ## Er fehlt auf der ersten Liste
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] ist der erste **mèlèkh** von [[Yisraʾel|Yisřāʾél]]. Als die Erzählung seine Söhne aufzählt, schreibt sie: [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] und [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1. Samuel* 14:49). ʾĂvīnādāv steht nicht dabei. Manche meinen, dass [[Yishwi-fils-de-Shaʾul|Yishwī]] ein anderer Name für ihn ist. Der Text sagt es nicht.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] ist der erste **mèlèkh** von [[Yisraʾel|YisřāʾÉl]]. Als die Erzählung seine Söhne aufzählt, schreibt sie: [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] und [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1. Samuel* 14:49). ʾĂvīnādāv steht nicht dabei. Manche meinen, dass [[Yishwi-fils-de-Shaʾul|Yishwī]] ein anderer Name für ihn ist. Der Text sagt es nicht.
 
 Die beiden Listen der *Chronik* geben vier Söhne an, und diesmal ist ʾĂvīnādāv der dritte (*1. Chronik* 8:33; 9:39).
 
 ## Mit seinem Vater gestorben
 
-Außerhalb der Listen sieht man ihn nur einmal, und zwar beim Sterben. Die [[Pelishtim|Pəlishtīm]] vernichten das Heer von [[Yisraʾel|Yisřāʾél]] am Berg [[Gilboaʿ]]. Sie holen [[Shaʾul-fils-de-Qish|Shāʾūl]] ein und töten drei seiner Söhne: [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv und [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1. Samuel* 31:2).
+Außerhalb der Listen sieht man ihn nur einmal, und zwar beim Sterben. Die [[Pelishtim|Pəlishtīm]] vernichten das Heer von [[Yisraʾel|YisřāʾÉl]] am Berg [[Gilboaʿ]]. Sie holen [[Shaʾul-fils-de-Qish|Shāʾūl]] ein und töten drei seiner Söhne: [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv und [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1. Samuel* 31:2).
 
 Ein vierter, [[ʾIsh-Boshet|ʾĪsh-Boshèth]], ist noch am Leben. Er wird nach ihrem Vater herrschen.
 
@@ -48,3 +48,5 @@ Drei weitere Personen tragen ihn.
 — · אֲבִינָדָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 41 gehört ihnen allen.
+
+Nature : personne

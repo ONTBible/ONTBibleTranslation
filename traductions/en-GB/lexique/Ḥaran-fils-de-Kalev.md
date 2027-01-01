@@ -33,3 +33,5 @@ Brothers: [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] and [[Gazez-fils-de-Kalev|Gāzéz]
 ## Source
 
 2771 b · חָרָן
+
+Nature : personne

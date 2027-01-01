@@ -33,3 +33,5 @@ La isla: [[Krete|Krētē]]. La etapa anterior: [[Knidos]]. La etapa siguiente: [
 ## Source
 
 G4534 · Σαλμώνη
+
+Nature : lieu

@@ -29,3 +29,5 @@ Der Stamm: [[Naftali|Naftālī]]. Ein anderer Name, der mit demselben Wort gebil
 ## Source
 
 4027 · מִגְדַּל־אֵל
+
+Nature : lieu

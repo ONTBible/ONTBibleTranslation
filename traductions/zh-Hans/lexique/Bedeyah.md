@@ -1,4 +1,4 @@
-# Bédəyāh（贝得雅¯°）
+# BédəYāh（贝得雅¯°）
 
 ## 读音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Bédəyāh* / בֵּדְיָה）（贝得雅¯°）以 Yāh 结尾，Yāh 是 **YHWH** 的简短形式。开头部分是什么意思，我们不知道。
+（*BédəYāh* / בֵּדְיָה）（贝得雅¯°）以 Yāh 结尾，Yāh 是 **YHWH** 的简短形式。开头部分是什么意思，我们不知道。
 
 ## 在两个名字之间
 
-一节只有三个词，而且是三个名字：[[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]]（伯纳¯雅¯°）、Bédəyāh（贝得雅¯°）、[[Keluhu|Kəlūhū]]（柯鲁¯胡¯；*以斯拉记* 10:35）。[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家有二十七个男人娶了外族女人，Bédəyāh（贝得雅¯°）是第五个。圣经里没有别人叫这个名字。它和旁边的 [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]]（伯纳¯雅¯°）非常像：在希伯来文里只差一个字母。
+一节只有三个词，而且是三个名字：[[Benayah-de-la-seconde-famille-de-Bani|BənāYāh]]（伯纳¯雅¯°）、BédəYāh（贝得雅¯°）、[[Keluhu|Kəlūhū]]（柯鲁¯胡¯；*以斯拉记* 10:35）。[[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]（巴¯尼¯）家有二十七个男人娶了外族女人，BédəYāh（贝得雅¯°）是第五个。圣经里没有别人叫这个名字。它和旁边的 [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh]]（伯纳¯雅¯°）非常像：在希伯来文里只差一个字母。
 
 ## 我们从哪里知道
 
@@ -24,3 +24,5 @@
 ## Source
 
 912 · בֵּדְיָה
+
+Nature : personne

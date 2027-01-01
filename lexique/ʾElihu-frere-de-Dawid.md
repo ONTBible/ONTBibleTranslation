@@ -14,7 +14,7 @@
 
 ## Un frère qu'on ne trouve pas ailleurs
 
-Le chef de la tribu de [[Yehudah|Yəhūdāh]] s'appelle ʾĔlīhū. Il est « *un des frères de [[Dawid|Dāwid]]* » (*1 Chroniques* 27:18). Or le même livre donne les noms des fils de [[Yishai|Yishay]], le père de [[Dawid|Dāwid]], et il n'y a pas d'ʾĔlīhū (*1 Chroniques* 2:13-15). L'aîné s'appelle [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Les deux noms se ressemblent, et c'est peut-être lui. Mais *1 Samuel* 16:10-11 compte huit fils, et la liste n'en nomme que sept. ʾĔlīhū est peut-être le huitième. Le texte ne tranche pas.
+Le chef de la tribu de [[Yehudah|Yəhūdāh]] s'appelle ʾĔlīhū. Il est « *un des frères de [[Dawid|Dāwid]]* » (*1 Chroniques* 27:18). Or le même livre donne les noms des fils de [[Yishai|Yishay]], le père de [[Dawid|Dāwid]], et il n'y a pas d'ʾĔlīhū (*1 Chroniques* 2:13-15). L'aîné s'appelle [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Les deux noms se ressemblent, et c'est peut-être lui. Mais *1 Samuel* 16:10-11 compte huit fils, et la liste n'en nomme que sept. ʾĔlīhū est peut-être [[Le-fils-de-Yishay-absent-de-la-liste|le huitième]]. Le texte ne tranche pas.
 
 ## Voir aussi
 
@@ -24,7 +24,7 @@ Son frère : [[Dawid|Dāwid]].
 
 Une autre personne le porte.
 
-- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, fils de Shəmaʿyāh]]
+- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū, fils de ShəmaʿYāh]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · אֱלִיהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 453 est le leur à toutes.
+
+Nature : personne

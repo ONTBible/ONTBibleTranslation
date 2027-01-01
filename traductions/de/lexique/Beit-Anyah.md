@@ -14,10 +14,10 @@
 Das Dorf wird uns nur auf Griechisch genannt, *Bēthania* (Βηθανία), in den deutschen Bibeln Bethanien. *Béth* (בֵּית), das ist ==das Haus von== — die Form, die *bayith* vor einem anderen Wort annimmt. Der Rest ist ==unsicher==. Drei Lesarten sind möglich:
 
 - *ʿanyah* — ==das Haus des Gebeugten==, aus der Familie von **ʿānī**, dem, den das Leben gebeugt hat;
-- *Ḥănanyāh* — ==das Haus von Ḥănanyāh==, ein Personenname;
-- oder ein Anklang an [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], einen Ort von [[Binyāmin]], den *Nehemia* 11:32 in dieser Gegend nennt.
+- *ḤănanYāh* — ==das Haus von ḤănanYāh==, ein Personenname;
+- oder ein Anklang an [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]], einen Ort von [[Binyāmin]], den *Nehemia* 11:32 in dieser Gegend nennt.
 
-Das Griechische kann es nicht entscheiden: ==Es schreibt weder das Ajin noch das Alef, und oft auch nicht das ḥéth== — Ḥănanyāh wird dort zu *Ananias*. Die drei Lesarten ergäben dort dasselbe Wort. Die ONT schreibt *ʿAnyāh*, nach der ersten; das ist eine Wahl, kein Buchstabe, den ein hebräischer Text bewahrt hätte.
+Das Griechische kann es nicht entscheiden: ==Es schreibt weder das Ajin noch das Alef, und oft auch nicht das ḥéth== — ḤănanYāh wird dort zu *Ananias*. Die drei Lesarten ergäben dort dasselbe Wort. Die ONT schreibt *ʿAnyāh*, nach der ersten; das ist eine Wahl, kein Buchstabe, den ein hebräischer Text bewahrt hätte.
 
 ## Was das Korpus daraus macht
 
@@ -60,3 +60,5 @@ Béth-ʿAnyāh
 G963 · Βηθανία
 
 Das Dorf ist uns nur aus dem Griechisch der Bəsōřōth bekannt, Βηθανία. Kein hebräisches Buch nennt es, und ==keine hebräische Form lässt sich angeben, ohne zu wählen== zwischen den Lesarten oben.
+
+Nature : lieu

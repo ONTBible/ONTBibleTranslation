@@ -35,3 +35,5 @@ Sus hermanas: [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]], [
 ## Source
 
 2295 · חׇגְלָה
+
+Nature : personne

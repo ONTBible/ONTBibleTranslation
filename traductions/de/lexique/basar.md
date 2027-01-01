@@ -17,7 +17,7 @@ In vielen deutschen Bibeln steht auch dafür „Fleisch“, und da klingt schnel
 
 ## Du, weil du vergehst
 
-Der Text stellt dem ==bāsāř== durchaus etwas gegenüber. Es ist nicht deine Seele. Es ist die Kraft, die nicht stirbt. [[Yeshaʿyahu|Yəshaʿyāhū]] sagt über das Heer von [[Mitsrayim|Mitsřayim]]: „*Ihre Pferde sind* bāsāř *und nicht* **řūaḥ**“ (Jesaja 31:3). Die Pferde haben nichts verbrochen. Sie sind ==verletzlich==, und darauf kann sich niemand stützen.
+Der Text stellt dem ==bāsāř== durchaus etwas gegenüber. Es ist nicht deine Seele. Es ist die Kraft, die nicht stirbt. [[Yeshaʿyahu|YəshaʿYāhū]] sagt über das Heer von [[Mitsrayim|Mitsřayim]]: „*Ihre Pferde sind* bāsāř *und nicht* **řūaḥ**“ (Jesaja 31:3). Die Pferde haben nichts verbrochen. Sie sind ==verletzlich==, und darauf kann sich niemand stützen.
 
 Ein anderer Vers sagt das von uns: **YHWH** „*erinnerte sich, dass sie* bāsāř *waren, ein Hauch, der geht und nicht zurückkommt*“ (Psalmen 78:39).
 

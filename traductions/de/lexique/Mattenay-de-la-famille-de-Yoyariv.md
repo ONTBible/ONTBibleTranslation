@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Mattənay* / מַתְּנַי) ist eine Kurzform von *Mattanyāh*, „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*Mattənay* / מַתְּנַי) ist eine Kurzform von *MattanYāh*, „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## In der Nachfolge von Yōyāřīv
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] war unter den Oberhäuptern der **kohănīm**, die mit [[Zerubbavel|Zəřubbāvèl]] zurückkehrten. Unter dem Hohen **kohén** [[Yoyaqim|Yōyāqīm]] führt Mattənay seine Familie (*Nehemia* 12:19). Dieses Haus hatte einen Ehrenplatz: Als man zur Zeit von [[Dawid|Dāwid]] die Reihenfolge des Dienstes ausgelost hatte, war sein Name als erster herausgekommen (*1. Chronik* 24:7). Die folgende Familie, die von [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], hat damals [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] als Oberhaupt.
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] war unter den Oberhäuptern der **kohănīm**, die mit [[Zerubbavel|Zəřubbāvèl]] zurückkehrten. Unter dem Hohen **kohén** [[Yoyaqim|Yōyāqīm]] führt Mattənay seine Familie (*Nehemia* 12:19). Dieses Haus hatte einen Ehrenplatz: Als man zur Zeit von [[Dawid|Dāwid]] die Reihenfolge des Dienstes ausgelost hatte, war sein Name als erster herausgekommen (*1. Chronik* 24:7). Die folgende Familie, die von [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]], hat damals [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] als Oberhaupt.
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · מַתְּנַי
 
 Mehrere Personen tragen diesen Namen; die Nummer 4982 gehört ihnen allen.
+
+Nature : personne

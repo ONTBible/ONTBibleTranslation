@@ -26,3 +26,5 @@
 ## Source
 
 3495 · יִתְמָה
+
+Nature : personne

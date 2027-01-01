@@ -15,13 +15,13 @@
 
 Donner ce nom à un nouveau-né a de quoi surprendre. Ses parents lui souhaitaient peut-être une longue vie. Le texte n'explique rien.
 
-Yəshīshay est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], à l'orient du [[Yarden|Yařdén]]. Il est le père de [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] et l'un des sept ancêtres nommés d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14). Il est le seul de la Bible à s'appeler ainsi.
+Yəshīshay est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], à l'orient du [[Yarden|Yařdén]]. Il est le père de [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]] et l'un des sept ancêtres nommés d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14). Il est le seul de la Bible à s'appeler ainsi.
 
 ## Voir aussi
 
 Sa maison : [[Yaḥdo|Yaḥdō]] son père.
 
-Son fils : [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]].
+Son fils : [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Son fils : [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]].
 ## Source
 
 3454 · יְשִׁישַׁי
+
+Nature : personne

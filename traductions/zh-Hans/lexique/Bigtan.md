@@ -25,3 +25,5 @@ Bigthān（比格撒¯恩）和 [[Teresh|Tèřèsh]]（帖咧什）一起看守�
 ## Source
 
 904 · בִּגְתָן
+
+Nature : personne

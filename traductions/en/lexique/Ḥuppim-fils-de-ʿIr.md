@@ -43,3 +43,5 @@ One other person bears it.
 — · חֻפִּם
 
 Several people bear this name; the number 2650 belongs to all of them.
+
+Nature : personne

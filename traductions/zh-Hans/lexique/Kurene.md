@@ -34,3 +34,5 @@ Kurēnē（居唻¯内¯）是非洲海岸上的一座希腊城。许多 [[Iouda
 ## Source
 
 G2957 · Κυρήνη
+
+Nature : lieu

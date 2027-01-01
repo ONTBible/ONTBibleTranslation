@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, padre de Shəkhanyāh
+# YaḥăzīʾÉl, padre de ShəkhanYāh
 
 ## Pronunciación
 
@@ -9,22 +9,22 @@
 
 ## El **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
 
 ## El padre de un jefe, pero ¿de cuál?
 
-Trescientos hombres dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], «*de los hijos de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], el hijo de Yaḥăzīʾél*» (*Esdras* 8:5). La frase se entiende de dos maneras.
+Trescientos hombres dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], «*de los hijos de [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], el hijo de YaḥăzīʾÉl*» (*Esdras* 8:5). La frase se entiende de dos maneras.
 
-Yaḥăzīʾél puede ser el padre de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], que dio su nombre a la familia. También puede ser el padre del jefe de este grupo, cuyo nombre faltaría. En todos los demás casos, o casi, la lista da primero la familia, luego el jefe, luego su padre.
+YaḥăzīʾÉl puede ser el padre de [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]], que dio su nombre a la familia. También puede ser el padre del jefe de este grupo, cuyo nombre faltaría. En todos los demás casos, o casi, la lista da primero la familia, luego el jefe, luego su padre.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél, arquero de Binyāmin]]
-- [[Yaḥaziʾel|Yaḥăzīʾél, hijo de Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, hijo de Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén con la trompeta]]
+- [[Yaḥaziʾel-archer-de-Binyamin|YaḥăzīʾÉl, arquero de Binyāmin]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, hijo de ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, hijo de Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén con la trompeta]]
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · יַחֲזִיאֵל
 
 Varias personas llevan este nombre; el número 3166 es el de todas ellas.
+
+Nature : personne

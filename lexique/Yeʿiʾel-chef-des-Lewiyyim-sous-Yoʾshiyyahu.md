@@ -1,4 +1,4 @@
-# Yəʿīʾél, chef des Ləwiyyim sous Yoʾshiyyāhū
+# YəʿīʾÉl, chef des Ləwiyyim sous YoʾshiYYāhū
 
 ## Prononciation
 
@@ -10,24 +10,24 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire.
+(*YəʿīʾÉl* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire.
 
 ## Jusqu'à la nuit
 
-Yəʿīʾél est le cinquième des six chefs des [[Lewi|Ləwiyyim]] qui offrent des bêtes pour *pèsaḥ* (*2 Chroniques* 35:9). Le jour de la fête, les **kohănīm** sont pris à l'autel jusqu'à la nuit. Les [[Lewi|Ləwiyyim]] préparent donc aussi leur repas. Ils en gardent pour les chanteurs et pour les portiers, qui ne peuvent pas quitter leur poste (*2 Chroniques* 35:14-15). Le livre ne dit pas ce que Yəʿīʾél faisait lui-même ce jour-là.
+YəʿīʾÉl est le cinquième des six chefs des [[Lewi|Ləwiyyim]] qui offrent des bêtes pour *pèsaḥ* (*2 Chroniques* 35:9). Le jour de la fête, les **kohănīm** sont pris à l'autel jusqu'à la nuit. Les [[Lewi|Ləwiyyim]] préparent donc aussi leur repas. Ils en gardent pour les chanteurs et pour les portiers, qui ne peuvent pas quitter leur poste (*2 Chroniques* 35:14-15). Le livre ne dit pas ce que YəʿīʾÉl faisait lui-même ce jour-là.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél de la famille d'ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél de la famille de Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, chef dans la tribu de Řəʾūvén]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, descendant d'ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, fils de Mattanyāh]]
-- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, fils de Ḥōthām]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, portier et joueur de lyre]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe de ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl de la famille d'ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl de la famille de Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, chef dans la tribu de Řəʾūvén]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, descendant d'ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, fils de MattanYāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|YəʿīʾÉl, fils de Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, portier et joueur de lyre]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, scribe de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Huit autres personnes le portent.
 — · יְעִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3273 est le leur à toutes.
+
+Nature : personne

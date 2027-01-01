@@ -13,7 +13,7 @@
 
 ## Number two of the tribe
 
-The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has a leader, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām comes right after him. The Hebrew calls him “*the second*”, *ha-mishnèh* (*1 Chronicles* 5:12). Elsewhere, the same word means the one who stands in for an important person or who helps him in his office.
+The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has a leader, [[Yoʾel-chef-dans-la-tribu-de-Gad|YōʾÉl]]. Shāfām comes right after him. The Hebrew calls him “*the second*”, *ha-mishnèh* (*1 Chronicles* 5:12). Elsewhere, the same word means the one who stands in for an important person or who helps him in his office.
 
 He lives in the land of [[Bashan|Bāshān]], north of the lands of [[Reʾuven|Řəʾūvén]]. No other man in the Bible is called Shāfām.
 
@@ -26,3 +26,5 @@ He lives in the land of [[Bashan|Bāshān]], north of the lands of [[Reʾuven|Ř
 ## Source
 
 8223 · שָׁפָם
+
+Nature : personne

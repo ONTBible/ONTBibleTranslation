@@ -43,3 +43,5 @@ Bəřīʿāh（伯哩¯亚¯°）是 [[Shimʿi-fils-de-Gereshon|Shimʿī]]（席
 — · בְּרִיעָה
 
 叫这个名字的不止一个人；编号 1283 是他们共用的。
+
+Nature : personne

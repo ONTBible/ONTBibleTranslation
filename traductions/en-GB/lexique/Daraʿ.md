@@ -32,3 +32,5 @@ Brothers: [[Zavdi-fils-de-Zeraḥ|Zavdī]], [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]
 ## Source
 
 1873 · דָּרַע
+
+Nature : personne

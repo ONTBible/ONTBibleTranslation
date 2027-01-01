@@ -21,7 +21,7 @@ Deux autres hommes s'appellent comme lui. [[ʾAḥyo-fils-d-ʾAvinadav|L'un]] ma
 
 Sa maison : [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] son père.
 
-Ses frères : [[ʿArad|ʿĂřād]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Ses frères : [[ʿArad|ʿĂřād]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## Le même nom
 
@@ -41,3 +41,5 @@ Deux autres personnes le portent.
 — · אַחְיוֹ
 
 Plusieurs personnes portent ce nom ; le numéro 283 est le leur à toutes.
+
+Nature : personne

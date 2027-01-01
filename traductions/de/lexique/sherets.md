@@ -38,7 +38,7 @@ Das Verb kommt weit herum.
 
 - Der Fluss von [[Mitsrayim|Mitsřayim]] „*wird von Fröschen wimmeln*“, bis in das Bett von [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exodus* 7:28 (8:3)).
 - Nach den Wassern sagt **ʾĔlohīm** es zu Menschen, zu [[Noaḥ]] und seinen Söhnen: „*Wimmelt auf der **ʾèřèts***“ (*Genesis* 9:7).
-- Und am Anfang des Buches *Exodus* steht es wieder. Die Söhne von [[Yisraʾel|Yisřāʾél]] „*trugen Frucht, wimmelten, wurden zahlreich*“, so sehr, dass „*die **ʾèřèts** von ihnen voll wurde*“ (*Exodus* 1:7).
+- Und am Anfang des Buches *Exodus* steht es wieder. Die Söhne von [[Yisraʾel|YisřāʾÉl]] „*trugen Frucht, wimmelten, wurden zahlreich*“, so sehr, dass „*die **ʾèřèts** von ihnen voll wurde*“ (*Exodus* 1:7).
 
 Frucht tragen, zahlreich werden, füllen: Das sind die Wörter vom fünften Tag. ==Ein Volk wächst wie die Wasser am Anfang.==
 

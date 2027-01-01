@@ -1,4 +1,4 @@
-# ʿOvadyāhū of the tribe of Zəvūlun
+# ʿOvadYāhū of the tribe of Zəvūlun
 
 ## Pronunciation
 
@@ -11,22 +11,22 @@
 
 ## The **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ) means “servant of Yāhū”. *Yāhū* is a short form of **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ) means “servant of Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## Father of a leader
 
-ʿOvadyāhū is from the tribe of [[Zevulun|Zəvūlun]]. His son [[Yishmaʿyahu|Yishmaʿyāhū]] leads it in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:19). The father is named only to say whose son the leader is. Later, another [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] will look after the house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]], and will hide a hundred **nəvīʾīm** in caves to save their lives (*1 Kings* 18:4).
+ʿOvadYāhū is from the tribe of [[Zevulun|Zəvūlun]]. His son [[Yishmaʿyahu|YishmaʿYāhū]] leads it in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:19). The father is named only to say whose son the leader is. Later, another [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] will look after the house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]], and will hide a hundred **nəvīʾīm** in caves to save their lives (*1 Kings* 18:4).
 
 ## See also
 
-Son: [[Yishmaʿyahu|Yishmaʿyāhū]].
+Son: [[Yishmaʿyahu|YishmaʿYāhū]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū, steward of ʾAḥʾāv]]
-- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū, overseer of the work on the Temple]]
+- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū, steward of ʾAḥʾāv]]
+- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū, overseer of the work on the Temple]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Two other people bear it.
 — · עֹבַדְיָהוּ
 
 Several people bear this name; the number 5662 belongs to all of them.
+
+Nature : personne

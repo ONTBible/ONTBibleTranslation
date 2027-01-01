@@ -14,9 +14,9 @@
 
 ## Geschlagen im Osten von Gilʿād
 
-Yətūř ist der zehnte Sohn von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). Sein Name wird zum Namen eines Volkes.
+Yətūř ist der zehnte Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:15). Sein Name wird zum Namen eines Volkes.
 
-Dieses Volk verliert einen Krieg. Die Stämme von [[Yisraʾel|Yisřāʾél]], die östlich des [[Yarden|Yařdén]] wohnen, [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] und die Hälfte von [[Menashsheh|Mənashshèh]], greifen die [[Hagri|Hagřīʾīm]] an, dazu Yətūř, [[Nafish|Nāfīsh]] und [[Nodav|Nōdāv]] (*1. Chronik* 5:19). Sie führen fünfzigtausend Kamele und viele Gefangene weg und lassen sich dann auf dem Land der Besiegten nieder.
+Dieses Volk verliert einen Krieg. Die Stämme von [[Yisraʾel|YisřāʾÉl]], die östlich des [[Yarden|Yařdén]] wohnen, [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] und die Hälfte von [[Menashsheh|Mənashshèh]], greifen die [[Hagri|Hagřīʾīm]] an, dazu Yətūř, [[Nafish|Nāfīsh]] und [[Nodav|Nōdāv]] (*1. Chronik* 5:19). Sie führen fünfzigtausend Kamele und viele Gefangene weg und lassen sich dann auf dem Land der Besiegten nieder.
 
 ## Auf Griechisch
 
@@ -28,9 +28,9 @@ Aus dem *yə* am Anfang ist ein einfaches *i* geworden. Das *t*, das *ū* und da
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdb
 G2484 · Ἰτουραῖος
 
 Die Nummer 3195 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · peuple

@@ -33,3 +33,5 @@ Potioloi 在那不勒斯湾边上，离 [[Rome|Rōmē]]（喽¯梅¯）约 240 �
 ## Source
 
 G4223 · Ποτίολοι
+
+Nature : lieu

@@ -34,3 +34,5 @@ Das Haus: [[Yafet|Yèfèth]], der Vater; die Brüder [[Gomer|Gomèř]], [[Magog|
 8494 · תִּירָס
 
 Man liest diesen Namen in *Genesis* 10:2.
+
+Nature : personne · peuple

@@ -36,3 +36,5 @@ House: [[Yoqtān]], the father; [[ʿÉvèř]], the grandfather. Neighbours in th
 ## Source
 
 1913 a · הֲדוֹרָם
+
+Nature : personne

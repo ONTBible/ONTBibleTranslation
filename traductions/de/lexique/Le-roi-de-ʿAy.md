@@ -2,13 +2,13 @@
 
 ## Einmal hat er schon gewonnen
 
-Die Stadt [[ʿAi|ʿAy]] ist klein. Die Männer von [[Yisraʾel|Yisřāʾél]] haben sie mit dreitausend Mann angegriffen, und sie mussten fliehen. Sechsunddreißig von ihnen wurden getötet (*Josua* 7:5). Der **mèlèkh** von [[ʿAi|ʿAy]], ihr König, hat also Gründe, sich für stark zu halten. Der Text sagt seinen Namen nicht.
+Die Stadt [[ʿAi|ʿAy]] ist klein. Die Männer von [[Yisraʾel|YisřāʾÉl]] haben sie mit dreitausend Mann angegriffen, und sie mussten fliehen. Sechsunddreißig von ihnen wurden getötet (*Josua* 7:5). Der **mèlèkh** von [[ʿAi|ʿAy]], ihr König, hat also Gründe, sich für stark zu halten. Der Text sagt seinen Namen nicht.
 
 ## Die Falle
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kommt zurück. In der Nacht hat er Männer hinter der Stadt versteckt. Am Morgen sieht der König das Heer vor sich. Er beeilt sich und zieht mit seinem ganzen Volk hinaus in den Kampf. „*Er aber wusste nicht, dass hinter der Stadt ein Hinterhalt gegen ihn lag*“ (*Josua* 8:14).
 
-Das Heer von [[Yisraʾel|Yisřāʾél]] tut so, als fliehe es in Richtung Wüste. Alle Männer von [[ʿAi|ʿAy]] laufen ihm nach. ==Sie lassen die Stadt offen hinter sich zurück== (*Josua* 8:17). Die Versteckten dringen ein und stecken sie in Brand. Die Männer von [[ʿAi|ʿAy]] drehen sich um und sehen den Rauch. Sie sind zwischen zwei Truppen gefangen.
+Das Heer von [[Yisraʾel|YisřāʾÉl]] tut so, als fliehe es in Richtung Wüste. Alle Männer von [[ʿAi|ʿAy]] laufen ihm nach. ==Sie lassen die Stadt offen hinter sich zurück== (*Josua* 8:17). Die Versteckten dringen ein und stecken sie in Brand. Die Männer von [[ʿAi|ʿAy]] drehen sich um und sehen den Rauch. Sie sind zwischen zwei Truppen gefangen.
 
 ## Ein Steinhaufen
 
@@ -21,3 +21,5 @@ Der König wird lebend gefangen und zu [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] g
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -35,3 +35,5 @@
 ## Source
 
 5270 · נֹעָה
+
+Nature : personne

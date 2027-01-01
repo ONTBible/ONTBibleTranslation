@@ -33,3 +33,5 @@
 ## Source
 
 3376 · יִרְאִיָּיה
+
+Nature : personne

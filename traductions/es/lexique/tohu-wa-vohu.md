@@ -38,7 +38,7 @@ Es lo que cuenta el resto del capítulo. **ʾĔlohīm** separa, nombra, le da a 
 
 ## Cuando un país vuelve a ese estado
 
-Las dos palabras vuelven a salir juntas en [[Yirmeyahu|Yiřməyāhū]], y es terrible. «*Miré la **ʾèřèts**, y ahí estaba:* thohū wā-vohū; *y los **shāmayim**: su luz ya no estaba*» (*Jeremías* 4:23).
+Las dos palabras vuelven a salir juntas en [[Yirmeyahu|YiřməYāhū]], y es terrible. «*Miré la **ʾèřèts**, y ahí estaba:* thohū wā-vohū; *y los **shāmayim**: su luz ya no estaba*» (*Jeremías* 4:23).
 
 Sigue mirando, y el primer capítulo se le deshace ante los ojos. Ya no hay luz. Ya no hay **ʾādām**. Todas las aves huyeron. El huerto es un desierto, y «*todas sus ciudades estaban derribadas*» (*Jeremías* 4:25-26). ==Ya no es un lugar donde se pueda vivir.==
 

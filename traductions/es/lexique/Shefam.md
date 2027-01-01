@@ -33,3 +33,5 @@ El que quizá viene de ella: [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]].
 ## Source
 
 8221 · שְׁפָם
+
+Nature : lieu

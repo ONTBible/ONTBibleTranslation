@@ -8,7 +8,7 @@ Er bittet einen zweiten Mann um dasselbe. Der schlägt zu und verwundet ihn. Gen
 
 ## Eine erfundene Geschichte
 
-Er stellt sich an den Weg des **mèlèkh** von [[Yisraʾel|Yisřāʾél]], [[ʾAḥʾav|ʾAḥʾāv]], mit einer Binde über den Augen, damit man ihn nicht erkennt. Der König kommt aus dem Krieg zurück. Er hat [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] geschlagen, den König von [[ʾAram|ʾĂřām]], und ihn frei ziehen lassen.
+Er stellt sich an den Weg des **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], [[ʾAḥʾav|ʾAḥʾāv]], mit einer Binde über den Augen, damit man ihn nicht erkennt. Der König kommt aus dem Krieg zurück. Er hat [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] geschlagen, den König von [[ʾAram|ʾĂřām]], und ihn frei ziehen lassen.
 
 Der Verwundete ruft ihn an. Man habe ihm einen Gefangenen anvertraut, erzählt er, und wenn der Mann verschwinde, müsse er mit seinem Leben zahlen oder mit einem großen Gewicht Silber. „*Dein Knecht war hier und dort beschäftigt, und er war nicht mehr da*“ (*1. Könige* 20:40). Der König antwortet, ohne zu zögern: „*Das ist dein **mishpāt**. Du selbst hast ihn entschieden*“. Der **mishpāt** ist die Entscheidung des Richters.
 
@@ -25,3 +25,5 @@ Der König geht nach Hause, finster und gereizt. Der Text nennt den Namen dessen
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -39,3 +39,5 @@ Der, der von dort kommt: [[Yonah|Yōnāh]]. Sein Vater: [[ʾAmittay|ʾĂmittay]]
 ## Source
 
 1662 · גַּת הַחֵפֶר
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, distributor in the towns of the kohănīm
+# ShəmaʿYāhū, distributor in the towns of the kohănīm
 
 ## Pronunciation
 
@@ -12,20 +12,20 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. Yāhū is a short form of **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. Yāhū is a short form of **YHWH**.
 
 ## The fourth name
 
-Under [[Ḥizqiyyahu|Ḥizqiyyāhū]], the sharing out of the gifts is organized town by town. Shəmaʿyāhū is the fourth of the six men in charge of it, with [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] and [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] before him (*2 Chronicles* 31:15). They give to people whom the verse calls “*their brothers*”. So they themselves are probably **kohănīm** or [[Lewi|Ləwiyyim]].
+Under [[Ḥizqiyyahu|ḤizqiYYāhū]], the sharing out of the gifts is organized town by town. ShəmaʿYāhū is the fourth of the six men in charge of it, with [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] and [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] before him (*2 Chronicles* 31:15). They give to people whom the verse calls “*their brothers*”. So they themselves are probably **kohănīm** or [[Lewi|Ləwiyyim]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī sent by Yəhōshāfāt]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, brother of Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, father of ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, father of Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī sent by Yəhōshāfāt]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, brother of KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, father of ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, father of DəlāYāhū]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · שְׁמַעְיָהוּ
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

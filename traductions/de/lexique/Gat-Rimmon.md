@@ -34,3 +34,5 @@ Die andere Stadt mit der Kelter im Namen: [[Gat|Gath]]. Der Stamm, der sie gibt:
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

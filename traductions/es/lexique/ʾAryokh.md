@@ -20,7 +20,7 @@ Se conoce un nombre muy cercano, *Arriwuk*, llevado en las ciudades de Mari y de
 
 Entonces, ¿por qué nombrarlo? Mira el capítulo entero: ==nueve reyes, ocho de ellos con su nombre==, seis pueblos golpeados en el camino, una ciudad tras otra. El relato se parece de pronto a una crónica. Se diría que uno lee la tablilla de un escriba, que anota quién estaba allí.
 
-El mismo nombre vuelve mucho más tarde, llevado por otro hombre: el jefe de la guardia del rey de [[Bāvèl]], en *Daniel* 2:14. Es él quien debe dar muerte a los sabios, y [[Daniyyeʾl|Dāniyyéʾl]] lo detiene con una pregunta.
+El mismo nombre vuelve mucho más tarde, llevado por otro hombre: el jefe de la guardia del rey de [[Bāvèl]], en *Daniel* 2:14. Es él quien debe dar muerte a los sabios, y [[Daniyyeʾl|DāniyyÉʾl]] lo detiene con una pregunta.
 
 ## Ver también
 
@@ -46,3 +46,5 @@ Otra persona lo lleva.
 — · אַרְיוֹךְ
 
 Varias personas llevan este nombre; el número 746 es el de todas ellas.
+
+Nature : personne

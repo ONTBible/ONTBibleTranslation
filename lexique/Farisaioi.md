@@ -34,7 +34,7 @@ C'est une querelle de maison, sur la façon de vivre la *tōřāh*. Plus tard, e
 
 ## Ceux qu'on connaît par leur nom
 
-[[Naqdimon|Nikodēmos]] vient voir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de nuit, puis aide à l'ensevelir (*Jean* 3:1-2 et 19:39). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] prend la parole au conseil, et l'on renonce à tuer les envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 5:33-40). On les bat, puis on les relâche. D'autres Pəřūshīm ont donné leur confiance à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils prennent la parole parmi ses disciples, à [[Yerushalayim|Yəřūshālayim]] (*Actes* 15:5).
+[[Naqdimon|Nikodēmos]] vient voir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de nuit, puis aide à l'ensevelir (*Jean* 3:1-2 et 19:39). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] prend la parole au conseil, et l'on renonce à tuer les envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 5:33-40). On les bat, puis on les relâche. D'autres Pəřūshīm ont donné leur confiance à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils prennent la parole parmi ses disciples, à [[Yerushalayim|Yəřūshālayim]] (*Actes* 15:5).
 
 Et [[Shaʾul-de-Tarsos|Shāʾūl]] ne parle pas au passé. Devant le conseil, il crie : « *moi, je suis* Farisaios*, fils de* Farisaioi » (*Actes* 23:6).
 
@@ -58,3 +58,5 @@ L'autre parti du conseil : [[Saddoukaioi]]. Ceux qui se joignent parfois à eux 
 — · פְּרוּשִׁים
 
 G5330 · Φαρισαῖος
+
+Nature : peuple

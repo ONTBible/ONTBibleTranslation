@@ -40,7 +40,7 @@ Zur Zeit von [[Dawid|Dāwid]] teilt man sie in Gruppen ein, die abwechselnd dien
 
 Das Oberhaupt dieses Zweiges unter [[Dawid|Dāwid]] ist [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]], Sohn von [[ʾEvyatar|ʾÈvyāthāř]]. Als [[Shelomoh|Shəlomoh]] **mèlèkh** wird, jagt er [[ʾEvyatar|ʾÈvyāthāř]] fort, der einen anderen Anwärter unterstützt hatte (*1. Könige* 2:27). Der andere Zweig behält nun den ersten Platz.
 
-Die Familie verschwindet nicht. Jahrhunderte später, als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] eine Gruppe aus [[Bavel|Bāvèl]] zurückführt, macht ein gewisser [[Daniyyeʾl-de-la-famille-d-ʾItamar|Dāniyyéʾl]] den Weg mit ihm. Er ist unter „*den Söhnen von ʾĪthāmāř*“ eingetragen (*Esra* 8:2).
+Die Familie verschwindet nicht. Jahrhunderte später, als [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] eine Gruppe aus [[Bavel|Bāvèl]] zurückführt, macht ein gewisser [[Daniyyeʾl-de-la-famille-d-ʾItamar|DāniyyÉʾl]] den Weg mit ihm. Er ist unter „*den Söhnen von ʾĪthāmāř*“ eingetragen (*Esra* 8:2).
 
 ## Siehe auch
 
@@ -57,3 +57,5 @@ Die Brüder: [[Nadav|Nādāv]], [[ʾAvihuʾ|ʾĂvīhūʾ]] und [[ʾElʿazar-fils
 ## Source
 
 385 · אִיתָמָר
+
+Nature : personne

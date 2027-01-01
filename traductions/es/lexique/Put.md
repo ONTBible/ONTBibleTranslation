@@ -44,3 +44,5 @@ Libios también, probablemente, con otro nombre: [[Lehavim|Ləhāvīm]].
 ## Source
 
 6316 · פּוּט
+
+Nature : personne · peuple

@@ -24,17 +24,17 @@
 
 ## 他最后看见的
 
-大约二十年以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落了。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）在夜里逃走。人们在 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）附近追上他，把他押上 Řivlāh（哩弗拉¯°），带到 [[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）面前。
+大约二十年以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落了。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）在夜里逃走。人们在 [[Yeriḥo|Yəřīḥō]]（耶哩¯豁¯）附近追上他，把他押上 Řivlāh（哩弗拉¯°），带到 [[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）面前。
 
 他们当着他的面杀了他的儿子们。然后剜掉他的眼睛，给他戴上锁链，把他带到 [[Bavel|Bāvèl]]（巴¯苇勒；*列王纪下* 25:7）。
 
-后来，[[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）又把 **kohănīm**（科哈˘尼¯姆）里居首位的 [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（瑟喇¯雅¯°）、居第二位的 [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°），和城里另外一些人带到那里。[[Bavel|Bāvèl]]（巴¯苇勒）的王在那里把他们处死。“*这样，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）被掳走，离开了自己的土地*”（25:21）。
+后来，[[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）又把 **kohănīm**（科哈˘尼¯姆）里居首位的 [[Serayah-fils-d-ʿAzaryah|SəřāYāh]]（瑟喇¯雅¯°）、居第二位的 [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（策法恩雅¯°），和城里另外一些人带到那里。[[Bavel|Bāvèl]]（巴¯苇勒）的王在那里把他们处死。“*这样，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）被掳走，离开了自己的土地*”（25:21）。
 
 *民数记* 34:11 提到另一个 Řivlāh（哩弗拉¯°），在国土的边界上。大概不是同一个地方。
 
 ## 另见
 
-被带来的王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）。审判他们的人：[[Nekho|Nəkhō]]（讷霍¯）、[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）。**kohănīm**（科哈˘尼¯姆）：[[Serayah-fils-d-ʿAzaryah|Səřāyāh]]（瑟喇¯雅¯°）、[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]（策法恩雅¯°）。
+被带来的王：[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）。审判他们的人：[[Nekho|Nəkhō]]（讷霍¯）、[[Nevukhadnettsar|Nəvūkhadnètstsař]]（讷武¯桦德聂茨察尔）。**kohănīm**（科哈˘尼¯姆）：[[Serayah-fils-d-ʿAzaryah|SəřāYāh]]（瑟喇¯雅¯°）、[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（策法恩雅¯°）。
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 ## Source
 
 7247 · רִבְלָה
+
+Nature : lieu

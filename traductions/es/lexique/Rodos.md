@@ -40,3 +40,5 @@ La isla anterior: [[Kos|Kōs]]. El puerto siguiente: [[Patara]].
 ## Source
 
 G4499 · Ῥόδος
+
+Nature : lieu

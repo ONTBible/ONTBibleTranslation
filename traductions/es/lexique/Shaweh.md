@@ -48,3 +48,5 @@ Lo que uno de ellos nombra allí: **ʾÉl ʿÈlyōn**. Lo que él es: un **kohé
 ## Source
 
 7740 · שָׁוֵה
+
+Nature : lieu

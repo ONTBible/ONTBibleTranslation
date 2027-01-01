@@ -33,3 +33,5 @@
 ## Source
 
 2771 b · חָרָן
+
+Nature : personne

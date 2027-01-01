@@ -17,17 +17,17 @@
 
 ʾĂḥītūv a un fils célèbre, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** au temps de [[Dawid|Dāwid]]. C'est pour présenter ce fils que son nom apparaît dans la liste des hommes de la cour (*2 Samuel* 8:17).
 
-De lui-même, on ne connaît que sa place dans la famille. Elle remonte à [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], fils d'[[ʾAharon|ʾAhăřon]], le premier **kohén**. ʾĂḥītūv est fils d'[[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] et petit-fils de [[Merayot|Məřāyōth]] (*1 Chroniques* 5:33 (6:7)). Une seconde liste donne les mêmes noms dans le même ordre (*1 Chroniques* 6:37 (6:52)).
+De lui-même, on ne connaît que sa place dans la famille. Elle remonte à [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], fils d'[[ʾAharon|ʾAhăřon]], le premier **kohén**. ʾĂḥītūv est fils d'[[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] et petit-fils de [[Merayot|Məřāyōth]] (*1 Chroniques* 5:33 (6:7)). Une seconde liste donne les mêmes noms dans le même ordre (*1 Chroniques* 6:37 (6:52)).
 
 ## Des noms qui se répètent
 
 Il ne faut pas le confondre avec un autre [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]], petit-fils de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], qui appartient à la famille des **kohănīm** de [[Shiloh]] (*1 Samuel* 14:3).
 
-Plus loin dans la liste de *1 Chroniques*, la même suite revient : un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], fils d'un [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], est père d'un [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chroniques* 5:37-38 (6:11-12)). Dans cette famille, on donnait souvent à un enfant le nom d'un ancêtre.
+Plus loin dans la liste de *1 Chroniques*, la même suite revient : un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], fils d'un [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], est père d'un [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chroniques* 5:37-38 (6:11-12)). Dans cette famille, on donnait souvent à un enfant le nom d'un ancêtre.
 
 ## Voir aussi
 
-Sa maison : [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] son père.
+Sa maison : [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] son père.
 
 Son fils : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]].
 
@@ -49,3 +49,5 @@ Deux autres personnes le portent.
 — · אֲחִיטוּב
 
 Plusieurs personnes portent ce nom ; le numéro 285 est le leur à toutes.
+
+Nature : personne

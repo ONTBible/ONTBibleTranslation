@@ -12,7 +12,7 @@
 
 Das Verb *trekhō* bedeutet „laufen“: Die (*trokhos* / τροχός) ist das Rad, das, was läuft. Wagenrad, Töpferscheibe, Kinderreifen, Folterrad, alle heißen im Griechischen so.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 21 von 25 verglichenen Stellen (*ʾōfān* / אוֹפָן | *trokhos* / τροχός) wieder, den Namen der Räder, die [[Yeḥezqeʾl|Yəḥèzqéʾl]] sieht (*Ezechiel* 1:16).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 21 von 25 verglichenen Stellen (*ʾōfān* / אוֹפָן | *trokhos* / τροχός) wieder, den Namen der Räder, die [[Yeḥezqeʾl|YəḥèzqÉʾl]] sieht (*Ezechiel* 1:16).
 
 Die Zunge, schreibt [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], „*setzt die* trokhon *der* geneseōs *in Brand*“ (*Jakobus* 3:6). *Genesis* meint die Geburt, das Dasein. Man versteht darunter den Lauf eines Lebens oder den Kreis von allem, was geboren wird.
 

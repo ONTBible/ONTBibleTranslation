@@ -25,7 +25,7 @@ Out of 89 uses, 78 are in the four accounts of the life of [[Yeshuaʿ-de-Natsrat
 
 The Septuagint does not use this verb much: only six uses compared, and five of them stand for (*hālakh* / הָלַךְ | *akoloutheō* / ἀκολουθέω), “to walk”. Hebrew does not need a separate verb. It says “walk behind”.
 
-One of these five uses is very much like the scene of the nets. [[ʾElishaʿ|ʾĔlīshāʿ]] is plowing. [[ʾEliyyahu|ʾÉliyyāhū]] throws his cloak over him. He leaves his oxen, asks to kiss his father and his mother, “*and I will walk behind you*” (*1 Kings* 19:20).
+One of these five uses is very much like the scene of the nets. [[ʾElishaʿ|ʾĔlīshāʿ]] is plowing. [[ʾEliyyahu|ʾÉliYYāhū]] throws his cloak over him. He leaves his oxen, asks to kiss his father and his mother, “*and I will walk behind you*” (*1 Kings* 19:20).
 
 ### What follows without legs
 

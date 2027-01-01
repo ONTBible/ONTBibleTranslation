@@ -34,7 +34,7 @@ Why do fish and birds share a day? Look at the plan of the chapter. The first th
 
 When [[Noaḥ]] comes out of the *tévāh*, he takes “*of every beast that is **təhōřāh** and of every ʿōf that is **tāhōř***”, and he sends up **ʿolōth** on the altar (*Genesis* 8:20). The *ʿōf* has come through the waters with him, and it has its part in the first **ʿolāh** of the story. (**Tāhōř**, or *təhōřāh* in the feminine, is what English Bibles call “clean”.)
 
-Much later, [[Yirmeyahu|Yiřməyāhū]] looks at his ruined land and sees a world coming undone. The earth is *thohū wā-vohū* again, and the light has gone out of the heavens. Then he says: “*I looked, and look, no more **ʾādām**, and all the ʿōf of the **shāmayim** had fled*” (*Jeremiah* 4:25). ==A sky with nothing flying in it: the fifth day has been wiped out.==
+Much later, [[Yirmeyahu|YiřməYāhū]] looks at his ruined land and sees a world coming undone. The earth is *thohū wā-vohū* again, and the light has gone out of the heavens. Then he says: “*I looked, and look, no more **ʾādām**, and all the ʿōf of the **shāmayim** had fled*” (*Jeremiah* 4:25). ==A sky with nothing flying in it: the fifth day has been wiped out.==
 
 ## See also
 

@@ -1,4 +1,4 @@
-# ʾÉliyyāh, kohén of the family of Ḥāřim
+# ʾÉliYYāh, kohén of the family of Ḥāřim
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*ʾÉliyyāh* / אֵלִיָּה) means “Yāh is God”. Yāh is a short form of **YHWH**.
+(*ʾÉliYYāh* / אֵלִיָּה) means “Yāh is God”. Yāh is a short form of **YHWH**.
 
 ## The name of a nāvīʾ
 
-Four hundred years earlier, [[ʾEliyyahu|ʾÉliyyāhū]], a **nāvīʾ**, had stood up to a **mèlèkh** married to a foreign woman (*1 Kings* 16:31). The **kohén** who bears his name here, in a shorter form, has also married a foreign woman. He is of the family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Ezra* 10:21).
+Four hundred years earlier, [[ʾEliyyahu|ʾÉliYYāhū]], a **nāvīʾ**, had stood up to a **mèlèkh** married to a foreign woman (*1 Kings* 16:31). The **kohén** who bears his name here, in a shorter form, has also married a foreign woman. He is of the family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Ezra* 10:21).
 
-The inquiry led by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] finds five men in it. ʾÉliyyāh is the second, after [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]].
+The inquiry led by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] finds five men in it. ʾÉliYYāh is the second, after [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliyyāh of the family of ʿÉlām]]
-- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh, son of Yəřoḥām]]
+- [[ʾEliyyah-de-la-famille-de-ʿElam|ʾÉliYYāh of the family of ʿÉlām]]
+- [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliYYāh, son of Yəřoḥām]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · אֵלִיָּה
 
 Several people bear this name; the number 452 belongs to all of them.
+
+Nature : personne

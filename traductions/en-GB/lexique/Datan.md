@@ -31,7 +31,7 @@ Later, the tribe of [[Reʾuven|Řəʾūvén]] is counted again. The list stops a
 
 House: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], the father.
 
-Brothers: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] and [[Nemuʾel|Nəmūʾél]].
+Brothers: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] and [[Nemuʾel|NəmūʾÉl]].
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Brothers: [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] and [[Nemuʾel|Nəmūʾél
 ## Source
 
 1885 · דָּתָן
+
+Nature : personne

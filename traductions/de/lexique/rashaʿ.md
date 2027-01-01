@@ -46,7 +46,7 @@ Ein Gericht, das alle auf einmal verurteilt, richtet nicht mehr. ==Jemand muss u
 
 ## Er kann umkehren
 
-Niemand trägt dieses Wort für immer mit sich wie eine Augenfarbe. **YHWH** sagt zu [[Yeḥezqeʾl|Yəḥèzqéʾl]]: „*Ich habe keine Freude am Tod des **řāshāʿ**, sondern daran, dass der **řāshāʿ** von seinem Weg umkehrt und lebt*“ (*Ezechiel* 33:11).
+Niemand trägt dieses Wort für immer mit sich wie eine Augenfarbe. **YHWH** sagt zu [[Yeḥezqeʾl|YəḥèzqÉʾl]]: „*Ich habe keine Freude am Tod des **řāshāʿ**, sondern daran, dass der **řāshāʿ** von seinem Weg umkehrt und lebt*“ (*Ezechiel* 33:11).
 
 Beim Bild vom Weg bleibt auch die ONT. ==Der **řāshāʿ** ist ein Mensch auf krummem Weg, und er kann umkehren.==
 
@@ -61,10 +61,6 @@ Beim Bild vom Weg bleibt auch die ONT. ==Der **řāshāʿ** ist ein Mensch auf k
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, unter dem Stichwort רשׁע: böse; schuldig.
 - [Fünf deutsche Bibeln nebeneinander](https://www.bibleserver.com/LUT.EU.ELB.GNB.ZB/Psalm1%2C1), gelesen im ersten Vers der *Psalmen*: „Gottlose“ in der Lutherbibel von 2017, „Frevler“ in der Einheitsübersetzung von 2016.
 - [DWDS, *Digitales Wörterbuch der deutschen Sprache*](https://www.dwds.de/wb/Frevler), unter dem Stichwort „Frevler“: ein Wort der gehobenen Sprache.
-
-## Formes
-
-řəshāʿīm · reshaʿim
 
 ## Source
 

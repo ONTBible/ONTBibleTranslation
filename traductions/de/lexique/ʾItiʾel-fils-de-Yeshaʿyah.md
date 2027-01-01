@@ -1,4 +1,4 @@
-# ʾĪthīʾél, Sohn von Yəshaʿyāh
+# ʾĪthīʾÉl, Sohn von YəshaʿYāh
 
 ## Aussprache
 
@@ -9,23 +9,23 @@
 
 ## Der **Shém**
 
-(*ʾĪthīʾél* / אִיתִיאֵל). Man ist nicht sicher, was dieser Name bedeutet. Er endet auf **ʾÉl**, Gott.
+(*ʾĪthīʾÉl* / אִיתִיאֵל). Man ist nicht sicher, was dieser Name bedeutet. Er endet auf **ʾÉl**, Gott.
 
 ## Ein Name, den die Sprüche wiederholen
 
-ʾĪthīʾél ist ein Vorfahr von [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], einem Mann aus [[Binyamin|Binyāmin]], der nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] lebt (*Nehemia* 11:7). Den Namen liest man nur an einer einzigen anderen Stelle. Im Buch der *Sprüche* richtet ein gewisser [[ʾAgur|ʾĀgūř]] seine Worte „*an ʾĪthīʾél, an ʾĪthīʾél*“ (*Sprichwörter* 30:1). Dieser [[ʾItiʾel-à-qui-parle-ʾAgur|andere ʾĪthīʾél]] ist ebenso wenig bekannt, und nichts verbindet die beiden.
+ʾĪthīʾÉl ist ein Vorfahr von [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], einem Mann aus [[Binyamin|Binyāmin]], der nach der Rückkehr aus [[Bavel|Bāvèl]] in [[Yerushalayim|Yəřūshālayim]] lebt (*Nehemia* 11:7). Den Namen liest man nur an einer einzigen anderen Stelle. Im Buch der *Sprüche* richtet ein gewisser [[ʾAgur|ʾĀgūř]] seine Worte „*an ʾĪthīʾÉl, an ʾĪthīʾÉl*“ (*Sprichwörter* 30:1). Dieser [[ʾItiʾel-à-qui-parle-ʾAgur|andere ʾĪthīʾÉl]] ist ebenso wenig bekannt, und nichts verbindet die beiden.
 
 ## Siehe auch
 
-Das Haus: [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh]], der Vater.
+Das Haus: [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh]], der Vater.
 
-Der Sohn: [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]].
+Der Sohn: [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél, zu dem ʾĀgūř spricht]]
+- [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl, zu dem ʾĀgūř spricht]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · אִיתִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 384 gehört ihnen allen.
+
+Nature : personne

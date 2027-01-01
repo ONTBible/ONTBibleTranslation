@@ -34,3 +34,5 @@
 ## Source
 
 8349 · שָׁשָׁק
+
+Nature : personne

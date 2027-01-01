@@ -20,13 +20,13 @@ Ein solcher Einschnitt gibt eine gute Grenze ab: „*der ʾAřnōn ist die Grenz
 
 ## Der Tag des Übergangs
 
-[[Yisraʾel|Yisřāʾél]] ist um [[Moʾav|Mōʾāv]] herumgezogen. Vor ihm, jenseits der Schlucht, herrscht [[Siḥon|Sīḥōn]]. **YHWH** sagt: „*Steht auf, brecht auf, überquert den Wildbach ʾAřnōn*“ (*Deuteronomium* 2:24). [[Siḥon|Sīḥōn]] wird geschlagen, und sein Land wird eingenommen, vom ʾAřnōn bis zum [[Yabboq]], einem anderen Wildbach weiter nördlich (*Numeri* 21:24).
+[[Yisraʾel|YisřāʾÉl]] ist um [[Moʾav|Mōʾāv]] herumgezogen. Vor ihm, jenseits der Schlucht, herrscht [[Siḥon|Sīḥōn]]. **YHWH** sagt: „*Steht auf, brecht auf, überquert den Wildbach ʾAřnōn*“ (*Deuteronomium* 2:24). [[Siḥon|Sīḥōn]] wird geschlagen, und sein Land wird eingenommen, vom ʾAřnōn bis zum [[Yabboq]], einem anderen Wildbach weiter nördlich (*Numeri* 21:24).
 
 Hierher kommt auch [[Balaq|Bālāq]] in seiner Unruhe, um [[Bilʿam|Bilʿām]] entgegenzugehen (*Numeri* 22:36).
 
 ## Dreihundert Jahre später
 
-Der König von [[ʿAmmon|ʿAmmōn]] fordert dieses Land. [[Yiftaḥ|Yiftāḥ]] antwortet ihm, dass [[Yisraʾel|Yisřāʾél]] seit dreihundert Jahren in den Städten am ʾAřnōn wohnt: „*Warum habt ihr sie in dieser Zeit nicht zurückgenommen?*“ (*Richter* 11:26).
+Der König von [[ʿAmmon|ʿAmmōn]] fordert dieses Land. [[Yiftaḥ|Yiftāḥ]] antwortet ihm, dass [[Yisraʾel|YisřāʾÉl]] seit dreihundert Jahren in den Städten am ʾAřnōn wohnt: „*Warum habt ihr sie in dieser Zeit nicht zurückgenommen?*“ (*Richter* 11:26).
 
 Das Land wird noch mehrmals den Besitzer wechseln. König [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] von [[Moʾav|Mōʾāv]] hat in einen Stein einmeißeln lassen: „Ich habe die Straße des ʾAřnōn gebaut“. Dieser Stein steht heute in Paris, im Louvre.
 
@@ -46,3 +46,5 @@ Das Land im Süden: [[Moʾav|Mōʾāv]]. Der geschlagene König: [[Siḥon|Sī�
 ## Source
 
 769 · אַרְנוֹן
+
+Nature : lieu

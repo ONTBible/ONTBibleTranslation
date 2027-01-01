@@ -10,7 +10,7 @@
 
 Un árbol detiene el sol, y uno se sienta debajo: está en su (*skia* / σκιά), su sombra. La semilla de mostaza se hace tan grande que «*bajo su* skian *pueden abrigarse los pájaros del* **shāmayim**» (*Marcos* 4:32). En [[Yerushalayim|Yəřūshālayim]] ponen a los enfermos en las calles para que, al pasar [[Kefaʾ|Kéfāʾ]], «*al menos su* skia *cubra a alguno de ellos*» (*Hechos de los Apóstoles* 5:15).
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la emplea en 23 de los 33 usos comparados para (*tsél* / צֵל | *skia* / σκιά), la sombra. Siete veces, el hebreo tiene *tsalmāwèth*, otra palabra para la sombra, que el griego traduce por «sombra de muerte». Es la que se lee en [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 9:1), y *Mateo* lo cita: una luz se levantó para los que están sentados «*en el país y la* skia *de la muerte*» (*Mateo* 4:16).
+La Septuaginta, la traducción griega de la Biblia hebrea, la emplea en 23 de los 33 usos comparados para (*tsél* / צֵל | *skia* / σκιά), la sombra. Siete veces, el hebreo tiene *tsalmāwèth*, otra palabra para la sombra, que el griego traduce por «sombra de muerte». Es la que se lee en [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaías* 9:1), y *Mateo* lo cita: una luz se levantó para los que están sentados «*en el país y la* skia *de la muerte*» (*Mateo* 4:16).
 
 Una sombra anuncia también un cuerpo. Lo que se come y se bebe, las fiestas, las lunas nuevas, los *shabbāth* son «*la* skia *de las cosas que vienen, pero el cuerpo es del Ungido*» (*Colosenses* 2:17).
 

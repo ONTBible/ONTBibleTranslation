@@ -29,3 +29,5 @@
 ## Source
 
 6397 · פְּלוֹנִי
+
+Nature : personne

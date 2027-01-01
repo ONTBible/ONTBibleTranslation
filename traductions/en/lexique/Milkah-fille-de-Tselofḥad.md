@@ -45,3 +45,5 @@ One other person bears it.
 — · מִלְכָּה
 
 Several people bear this name; the number 4435 belongs to all of them.
+
+Nature : personne

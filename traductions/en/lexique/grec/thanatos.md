@@ -19,7 +19,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it first of all 
 
 But thirty times, the Hebrew has *dèvèř*, ==the plague==. The Greek did not take the name of a disease. It wrote “death”.
 
-This may shed light on a rider in *Revelation*. His name is *Thanatos*, the *hadēs*, the domain of the dead, follows him, and they receive the power to kill “*by the sword, by famine, by* thanatō *and by the wild animals*” (*Revelation* 6:8). To kill by death is strange. Now the sword, famine and plague go together in [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 14:12). So you can hear the plague here.
+This may shed light on a rider in *Revelation*. His name is *Thanatos*, the *hadēs*, the domain of the dead, follows him, and they receive the power to kill “*by the sword, by famine, by* thanatō *and by the wild animals*” (*Revelation* 6:8). To kill by death is strange. Now the sword, famine and plague go together in [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 14:12). So you can hear the plague here.
 
 ### A country, a master
 

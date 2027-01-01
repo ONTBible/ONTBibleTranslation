@@ -15,7 +15,7 @@
 
 [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], **mèlèkh** von [[Ḥatsor|Ḥātsōř]], hat die Könige des Nordens versammelt. Ihr Heer ist „*zahlreich wie der Sand am Ufer des Meeres*“, mit vielen Pferden und Streitwagen (*Josua* 11:4). Sie lagern gemeinsam an den Wassern von Méřōm.
 
-Auf der Seite von [[Yisraʾel|Yisřāʾél]] erwähnt die Erzählung keinen einzigen Wagen. **YHWH** sagt zu [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], er soll keine Angst haben: Morgen um diese Zeit wird es vorbei sein. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kommt plötzlich und fällt über das Lager her. Die Verbündeten fliehen, sehr weit, bis nach [[Tsidon|Tsīdon]].
+Auf der Seite von [[Yisraʾel|YisřāʾÉl]] erwähnt die Erzählung keinen einzigen Wagen. **YHWH** sagt zu [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], er soll keine Angst haben: Morgen um diese Zeit wird es vorbei sein. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] kommt plötzlich und fällt über das Lager her. Die Verbündeten fliehen, sehr weit, bis nach [[Tsidon|Tsīdon]].
 
 Danach durchschneidet [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] den Pferden die Sehnen und verbrennt die Wagen, wie **YHWH** es verlangt hat (*Josua* 11:5-9). ==Die stärkste Waffe seiner Feinde behält er nicht für sich.==
 
@@ -36,3 +36,5 @@ Der, der die Könige versammelt: [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Die
 ## Source
 
 4792 · מֵרוֹם
+
+Nature : lieu

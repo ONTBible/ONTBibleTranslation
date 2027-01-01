@@ -33,3 +33,5 @@ El libro termina con él: «*Es ese discípulo quien da testimonio de estas cosa
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

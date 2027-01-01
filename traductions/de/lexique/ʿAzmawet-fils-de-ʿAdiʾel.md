@@ -1,4 +1,4 @@
-# ʿAzmāwèth, Sohn von ʿĂdīʾél
+# ʿAzmāwèth, Sohn von ʿĂdīʾÉl
 
 ## Aussprache
 
@@ -14,11 +14,11 @@
 
 ## Der Schlüssel zu den Schätzen
 
-ʿAzmāwèth, Sohn von [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], ist der erste der zwölf Männer, die den Besitz von [[Dawid|Dāwid]] verwalten. Er hat die Aufsicht über die „*Schätze des **mèlèkh***“ (*1. Chronik* 27:25). Ein zweiter Hüter, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], kümmert sich um die Vorratskammern, die außerhalb der Hauptstadt liegen, auf den Feldern, in den Städten, den Dörfern und den Türmen. ʿAzmāwèth hütet also wohl die von [[Yerushalayim|Yəřūshālayim]].
+ʿAzmāwèth, Sohn von [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], ist der erste der zwölf Männer, die den Besitz von [[Dawid|Dāwid]] verwalten. Er hat die Aufsicht über die „*Schätze des **mèlèkh***“ (*1. Chronik* 27:25). Ein zweiter Hüter, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], kümmert sich um die Vorratskammern, die außerhalb der Hauptstadt liegen, auf den Feldern, in den Städten, den Dörfern und den Türmen. ʿAzmāwèth hütet also wohl die von [[Yerushalayim|Yəřūshālayim]].
 
 ## Siehe auch
 
-Das Haus: [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], der Vater.
+Das Haus: [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl]], der Vater.
 
 ## Derselbe Name
 
@@ -26,7 +26,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth von Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, Sohn von Yəhōʿaddāh]]
-- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, Vater von Yəzīʾél]]
+- [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth, Vater von YəzīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · עַזְמָוֶת
 
 Mehrere Personen tragen diesen Namen; die Nummer 5820 gehört ihnen allen.
+
+Nature : personne

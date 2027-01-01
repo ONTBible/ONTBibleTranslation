@@ -1,4 +1,4 @@
-# Məshézavʾél, jefe del pueblo bajo Nəḥèmyāh
+# MəshézavʾÉl, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -11,20 +11,20 @@
 
 ## El **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** es el nombre de Dios en singular.
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** es el nombre de Dios en singular.
 
 ## Tres veces en unas pocas páginas
 
-El nombre solo se lee en el libro de *Nehemías*. [[Meshezavʾel-grand-pere-de-Meshullam|Un Məshézavʾél]] es el abuelo de un constructor de la muralla (*Nehemías* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Otro]] es el padre de [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], que se ocupa de los asuntos del pueblo ante el **mèlèkh** de [[Paras|Pāřas]] (*Nehemías* 11:24).
+El nombre solo se lee en el libro de *Nehemías*. [[Meshezavʾel-grand-pere-de-Meshullam|Un MəshézavʾÉl]] es el abuelo de un constructor de la muralla (*Nehemías* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Otro]] es el padre de [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]], que se ocupa de los asuntos del pueblo ante el **mèlèkh** de [[Paras|Pāřas]] (*Nehemías* 11:24).
 
-Este es el vigésimo cuarto de los jefes que sellan el compromiso, antes de [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Nehemías* 10:22 (10:21)). Podría ser el padre de [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]. El texto no lo precisa.
+Este es el vigésimo cuarto de los jefes que sellan el compromiso, antes de [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Nehemías* 10:22 (10:21)). Podría ser el padre de [[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]. El texto no lo precisa.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél, abuelo de Məshullām]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, padre de Pəthaḥyāh]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl, abuelo de Məshullām]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, padre de PəthaḥYāh]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · מְשֵׁיזַבְאֵל
 
 Varias personas llevan este nombre; el número 4898 es el de todas ellas.
+
+Nature : personne

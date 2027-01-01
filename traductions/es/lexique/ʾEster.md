@@ -45,3 +45,5 @@ El que la cría: [[Mordekhai|Mořdŏkhay]]. Aquel a quien ella nombra: [[Hāmān
 ## Source
 
 635 · אֶסְתֵּר
+
+Nature : personne

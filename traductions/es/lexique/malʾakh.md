@@ -35,7 +35,7 @@ El corte viene de lejos. En griego, *angelos* todavía quería decir «mensajero
 
 La duda está ahí ==a propósito==. El ==malʾākh== de **YHWH** habla unas veces en su propio nombre, otras como **YHWH** mismo, y el texto nunca decide. No es un descuido del que escribe. Un enviado lleva la autoridad de quien lo envía, hasta el punto de que ya no se sabe quién habla. De eso se trata.
 
-Casi nunca tiene nombre. Uno de ellos se niega incluso a decir el suyo: «*¿por qué preguntas por mi **shém**? Está más allá de ti*» (*Jueces* 13:18). En el corpus hebreo, los únicos que reciben uno están en *Daniel*: [[Gavriʾel|Gavřīʾél]] (8:16) y [[Mikhaʾel|Mīkhāʾél]] (10:13).
+Casi nunca tiene nombre. Uno de ellos se niega incluso a decir el suyo: «*¿por qué preguntas por mi **shém**? Está más allá de ti*» (*Jueces* 13:18). En el corpus hebreo, los únicos que reciben uno están en *Daniel*: [[Gavriʾel|GavřīʾÉl]] (8:16) y [[Mikhaʾel|MīkhāʾÉl]] (10:13).
 
 Un maestro del Talmud, Shimʿōn ben Lāqīsh, decía que esos nombres habían subido de [[Bavel|Bāvèl]] con los deportados. Y un enviado con nombre no deja de ser un ==malʾākh==. La función se queda; el nombre se añade.
 

@@ -26,3 +26,5 @@
 ## Source
 
 3464 · יָשֵׁן
+
+Nature : personne

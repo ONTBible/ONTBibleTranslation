@@ -1,4 +1,4 @@
-# Maʿăséyāhū, Sohn von ʾĀḥāz
+# MaʿăséYāhū, Sohn von ʾĀḥāz
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) bedeutet „Werk von Yāhū“. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Ein Sohn des Königs
 
-Der Vers nennt ihn „*den Sohn des **mèlèkh***“. König ist damals [[ʾAḥaz|ʾĀḥāz]]. Soldaten aus dem Nordreich sind in [[Yehudah|Yəhūdāh]] eingedrungen, und [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], einer ihrer Kämpfer, tötet ihn (*2. Chronik* 28:7). Der Text gibt sein Alter nicht an und sagt nicht, ob er herrschen sollte. Ein anderer Sohn, [[Ḥizqiyyahu|Ḥizqiyyāhū]], wird nach ihrem Vater den Thron besteigen.
+Der Vers nennt ihn „*den Sohn des **mèlèkh***“. König ist damals [[ʾAḥaz|ʾĀḥāz]]. Soldaten aus dem Nordreich sind in [[Yehudah|Yəhūdāh]] eingedrungen, und [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], einer ihrer Kämpfer, tötet ihn (*2. Chronik* 28:7). Der Text gibt sein Alter nicht an und sagt nicht, ob er herrschen sollte. Ein anderer Sohn, [[Ḥizqiyyahu|ḤizqiYYāhū]], wird nach ihrem Vater den Thron besteigen.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, Oberhaupt der Stadt Yəřūshālayim]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, Sohn von Shallum, dem Hüter der Schwelle]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, Sohn von ʿĂdāyāhū]]
-- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|Maʿăséyāhū, Harfenspieler unter Dāwid]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, Beamter von ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, Oberhaupt der Stadt Yəřūshālayim]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, Sohn von Shallum, dem Hüter der Schwelle]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, Sohn von ʿĂdāYāhū]]
+- [[Maʿaseyahu-joueur-de-harpe-sous-Dawid|MaʿăséYāhū, Harfenspieler unter Dāwid]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, Beamter von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Fünf weitere Personen tragen ihn.
 — · מַעֲשֵׂיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4641 gehört ihnen allen.
+
+Nature : personne

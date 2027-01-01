@@ -41,3 +41,5 @@ Children: [[Ḥorim|Ḥořī]] and [[Hemam|Hémām]].
 ## Source
 
 3877 · לוֹטָן
+
+Nature : personne

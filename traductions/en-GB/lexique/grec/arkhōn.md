@@ -20,13 +20,13 @@ In Athens, the word named a precise office. Nine *arkhontes* were drawn by lot e
 
 In the Septuagint, this word stands 514 times for a Hebrew word, and it covers three of them above all: **sař** 231 times, *řoʾsh* 93 times, *nāsīʾ* 90 times. The **sař** is ==the one who has been placed== over others, an office. The *řoʾsh* is ==the head==, the place at the top of a house or a clan. The *nāsīʾ* (נָשִׂיא) comes from *nāsāʾ*, to carry, to lift: ==the one who has been raised up==.
 
-The census in the wilderness puts the three ways side by side. “*The* nəsiʾīm *of* [[Yisraʾel|Yisřāʾél]] *came forward, the heads of their fathers' houses — they are the* nəsiʾīm *of the tribes*” (*nəsīʾé Yisřāʾél řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Numbers* 7:2. The Hebrew says how each man comes to be at the top. The Greek writes *arkhontes* for all three, and the difference is wiped out.
+The census in the wilderness puts the three ways side by side. “*The* nəsiʾīm *of* [[Yisraʾel|YisřāʾÉl]] *came forward, the heads of their fathers' houses — they are the* nəsiʾīm *of the tribes*” (*nəsīʾé YisřāʾÉl řāʾshé béth ʾăvothām hém nəsīʾé ha-mattoth* / נְשִׂיאֵי יִשְׂרָאֵל רָאשֵׁי בֵּית אֲבֹתָם הֵם נְשִׂיאֵי הַמַּטֹּת), *Numbers* 7:2. The Hebrew says how each man comes to be at the top. The Greek writes *arkhontes* for all three, and the difference is wiped out.
 
-### The sāřīm of Dāniyyéʾl
+### The sāřīm of DāniyyÉʾl
 
-In chapter 10 of [[Daniyyeʾl|Dāniyyéʾl]], the word **sař** names powers. “*The* **sař** *of the* **malkhūth** *of* [[Paras|Pāřas]] *stood before me for twenty-one days, and look,* [[Mikhaʾel|Mīkhāʾél]], *one of the first* **sāřīm**, *came to help me*” (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. And in verse 21, *Mīkhāʾél sařkhèm*, “[[Mikhaʾel|Mīkhāʾél]], your **sař**”.
+In chapter 10 of [[Daniyyeʾl|DāniyyÉʾl]], the word **sař** names powers. “*The* **sař** *of the* **malkhūth** *of* [[Paras|Pāřas]] *stood before me for twenty-one days, and look,* [[Mikhaʾel|MīkhāʾÉl]], *one of the first* **sāřīm**, *came to help me*” (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13. And in verse 21, *MīkhāʾÉl sařkhèm*, “[[Mikhaʾel|MīkhāʾÉl]], your **sař**”.
 
-Hebrew uses one word for the adversary and for [[Mikhaʾel|Mīkhāʾél]]. The oldest Greek version of the book splits it: *stratēgos*, the general, for the **sař** of [[Paras|Pāřas]], *arkhontes* for the first **sāřīm**, and *angelos*, the envoy, in verse 21. The other Greek version, attributed to Theodotion, writes *arkhōn* from beginning to end.
+Hebrew uses one word for the adversary and for [[Mikhaʾel|MīkhāʾÉl]]. The oldest Greek version of the book splits it: *stratēgos*, the general, for the **sař** of [[Paras|Pāřas]], *arkhontes* for the first **sāřīm**, and *angelos*, the envoy, in verse 21. The other Greek version, attributed to Theodotion, writes *arkhōn* from beginning to end.
 
 ### From the village to the kosmos
 

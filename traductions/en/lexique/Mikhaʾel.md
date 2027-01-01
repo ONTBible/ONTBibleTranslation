@@ -1,4 +1,4 @@
-# Mīkhāʾél, the malʾākh
+# MīkhāʾÉl, the malʾākh
 
 ## Pronunciation
 
@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל). Three small pieces: *mī*, “who”; *khā*, “like”; *ʾÉl*. ==Who is like **ʾÉl**?==
+(*MīkhāʾÉl* / מִיכָאֵל). Three small pieces: *mī*, “who”; *khā*, “like”; *ʾÉl*. ==Who is like **ʾÉl**?==
 
 This name is ==a question==. It does not say of the one who bears it that he is great. It makes you look elsewhere, and each time he is called, the question is asked again.
 
@@ -23,19 +23,19 @@ The other three are in *Daniel*, and there, everything changes.
 
 ## The one who stands for a people
 
-[[Dāniyyéʾl]] has a vision. A messenger explains to him why he is late: he was held up by the **sař** of the kingdom of [[Paras|Pāřas]], Persia. And someone came to help him, “[[Mīkhāʾél]]*, one of the first* **sāřīm**” (*Daniel* 10:13).
+[[DāniyyÉʾl]] has a vision. A messenger explains to him why he is late: he was held up by the **sař** of the kingdom of [[Paras|Pāřas]], Persia. And someone came to help him, “[[MīkhāʾÉl]]*, one of the first* **sāřīm**” (*Daniel* 10:13).
 
-A little further on, he is “*your* **sař**” (10:21). Then comes the last scene, in the time of the great distress: “*in that time* [[Mīkhāʾél]] *will stand, the great* **sař***, the one who stands over the sons of your people*” (12:1).
+A little further on, he is “*your* **sař**” (10:21). Then comes the last scene, in the time of the great distress: “*in that time* [[MīkhāʾÉl]] *will stand, the great* **sař***, the one who stands over the sons of your people*” (12:1).
 
 ==He stands.== That is what he does. The text does not say that he reigns over this people. It says that he is on his feet.
 
 ## In the other books
 
-The book of *Ḥănōkh* places him among the four who look at the earth from above and see the spilled blood, with ʾŪřīʾél, [[Řāfāʾél]] and [[Gavřīʾél]] (9:1).
+The book of *Ḥănōkh* places him among the four who look at the earth from above and see the spilled blood, with ʾŪřīʾÉl, [[ŘāfāʾÉl]] and [[GavřīʾÉl]] (9:1).
 
 And in *Tōlədōth ʾĀdām wə-Ḥawwāh*, he is ==the first **malʾākh** whom the ONT calls by his name==. He comes to fetch **ʾĀdām** to lift him up in a vision, and he stands near his body when he dies.
 
-A **malʾākh** is someone sent: the word says his mission, not what he is made of. Mīkhāʾél is his name. ==One says the task, the other says who is being called.==
+A **malʾākh** is someone sent: the word says his mission, not what he is made of. MīkhāʾÉl is his name. ==One says the task, the other says who is being called.==
 
 ## In Greek
 
@@ -47,7 +47,7 @@ The name sounds almost as it does in Hebrew, but its question, “who is like **
 
 ## See also
 
-The other sent ones who are named: [[Řāfāʾél]], [[Gavřīʾél]], and [[Yahōʾél]] in the *Ḥăzōn ʾAvřāhām*.
+The other sent ones who are named: [[ŘāfāʾÉl]], [[GavřīʾÉl]], and [[YahōʾÉl]] in the *Ḥăzōn ʾAvřāhām*.
 
 What he is: a **malʾākh**, and, in *Daniel*, a **sař**.
 
@@ -55,16 +55,16 @@ What he is: a **malʾākh**, and, in *Daniel*, a **sař**.
 
 Ten other people bear it.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, leader of a thousand from Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, son of ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, son of Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, son of Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, son of Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, son of Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, son of Yəshīshay]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, father of Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, father of Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, father of ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, leader of a thousand from Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, son of ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, son of BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, son of Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, son of YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, son of Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, son of Yəshīshay]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, father of Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, father of ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, father of ʿOmřī]]
 
 ## How we know this
 
@@ -79,3 +79,5 @@ Ten other people bear it.
 G3413 · Μιχαήλ
 
 Several people bear this name; the number 4317 belongs to all of them.
+
+Nature : messager

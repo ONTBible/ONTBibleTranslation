@@ -41,3 +41,5 @@ Two other people bear it.
 — · תָּמָר
 
 Several people bear this name; the number 8559 belongs to all of them.
+
+Nature : personne

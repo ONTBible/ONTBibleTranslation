@@ -24,13 +24,13 @@ Am Ufer des [[Yarden|Yařdén]] bilden die Nachkommen von Gūnī „*die Sippe d
 
 Das Haus: [[Naftali|Naftālī]], der Vater.
 
-Die Brüder: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Yetser-fils-de-Naftali|Yétsèř]] und [[Shillem|Shillém]].
+Die Brüder: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Yetser-fils-de-Naftali|Yétsèř]] und [[Shillem|Shillém]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Guni-pere-de-ʿAvdiʾel|Gūnī, Vater von ʿAvdīʾél]]
+- [[Guni-pere-de-ʿAvdiʾel|Gūnī, Vater von ʿAvdīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · גּוּנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1476 gehört ihnen allen.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Vu en ville avec Shāʾūl
 
-Trofimos est d'[[Efesos]], dans la province d'[[Asia]]. Il n'est pas du peuple de [[Yisraʾel|Yisřāʾél]]. Avec six autres, il accompagne [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'à [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4).
+Trofimos est d'[[Efesos]], dans la province d'[[Asia]]. Il n'est pas du peuple de [[Yisraʾel|YisřāʾÉl]]. Avec six autres, il accompagne [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'à [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4).
 
 Là-bas, des gens venus d'[[Asia]] l'aperçoivent en ville, à côté de [[Shaʾul-de-Tarsos|Shāʾūl]]. Quelques jours plus tard, ils voient [[Shaʾul-de-Tarsos|Shāʾūl]] dans le Temple. Ils crient qu'il y a fait entrer des Grecs, ce qui est interdit. Le texte explique leur erreur : ils avaient vu Trofimos « *dans la ville* », et « *ils pensaient que [[Shaʾul-de-Tarsos|Shāʾūl]] l'avait fait entrer dans le sanctuaire* » (*Actes* 21:29).
 
@@ -33,3 +33,5 @@ On le retrouve dans une lettre. [[Shaʾul-de-Tarsos|Shāʾūl]] donne des nouvel
 G5161 · Τρόφιμος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τρόφιμος.
+
+Nature : personne

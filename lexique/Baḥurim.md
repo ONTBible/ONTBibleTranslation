@@ -41,3 +41,5 @@ Un guerrier de [[Dawid|Dāwid]] qui en venait sans doute : [[ʿAzmawet-de-Baḥu
 ## Source
 
 980 · בַּחֻרִים
+
+Nature : lieu

@@ -39,3 +39,5 @@ The two other towns: [[Beit-Tsaida|Béth-Tsaydāʾ]] and [[Kefar-Naḥum|Kəfař
 ## Source
 
 G5523 · Χοραζίν
+
+Nature : lieu

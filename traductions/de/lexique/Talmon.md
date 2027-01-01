@@ -31,3 +31,5 @@ Talmōn ist also zuerst der Name einer Familie. Der Torhüter von [[Yerushalayim
 ## Source
 
 2929 · טַלְמוֹן
+
+Nature : personne

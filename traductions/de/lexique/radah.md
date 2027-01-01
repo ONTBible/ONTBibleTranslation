@@ -15,7 +15,7 @@ Um das „Herrschen“ geht es hier. Der Mensch wird als *tsèlèm* gemacht, und
 
 ## Ein Verb für Herren und Könige
 
-Es ist ein hartes Wort, und wir machen es nicht weicher. [[Shelomoh|Shəlomoh]] *řādāh* über alle Könige auf einer Seite des Stromes (*1. Könige* 5:4 (4:24)). Dreitausenddreihundert Aufseher *řādāh* die Leute, die Steine für den Tempel hauen (*1. Könige* 5:30 (5:16)). Und kommt [[Yisraʾel|Yisřāʾél]] vom Weg ab, dann sind es seine Feinde, die es *řādāh* (*Levitikus* 26:17).
+Es ist ein hartes Wort, und wir machen es nicht weicher. [[Shelomoh|Shəlomoh]] *řādāh* über alle Könige auf einer Seite des Stromes (*1. Könige* 5:4 (4:24)). Dreitausenddreihundert Aufseher *řādāh* die Leute, die Steine für den Tempel hauen (*1. Könige* 5:30 (5:16)). Und kommt [[Yisraʾel|YisřāʾÉl]] vom Weg ab, dann sind es seine Feinde, die es *řādāh* (*Levitikus* 26:17).
 
 Hier hat also jemand ==wirklich Macht, und man gehorcht ihm==. Ob er sie gut gebraucht, ist damit noch nicht gesagt.
 
@@ -23,7 +23,7 @@ Hier hat also jemand ==wirklich Macht, und man gehorcht ihm==. Ob er sie gut geb
 
 Das Urteil fällt in den Sätzen ringsum. Ein Bruder, einer von deinen Leuten, gerät in Not und verkauft sich an dich. Er wird für dich arbeiten. Aber: „*Du sollst ihn nicht mit Härte ==řādāh==, du sollst deinen* **ʾĔlohīm** *fürchten*“ (*Levitikus* 25:43). Das Verbot steht in dem Kapitel dreimal.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] greift diese Worte auf und richtet sie an die Hirten von [[Yisraʾel|Yisřāʾél]], also an die, die es regieren. Das schwache Tier habt ihr nicht gestärkt, das kranke nicht gepflegt, das verlorene nicht gesucht. „*Ihr habt sie ==řādāh== mit Gewalt und mit Härte*“ (*Ezechiel* 34:4).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] greift diese Worte auf und richtet sie an die Hirten von [[Yisraʾel|YisřāʾÉl]], also an die, die es regieren. Das schwache Tier habt ihr nicht gestärkt, das kranke nicht gepflegt, das verlorene nicht gesucht. „*Ihr habt sie ==řādāh== mit Gewalt und mit Härte*“ (*Ezechiel* 34:4).
 
 In Psalm 72 sieht es anders aus. Er wünscht dem König, dass er *řādāh* „*von einem Meer zum anderen*“, und er nennt den Grund: ==„*denn er befreit den Armen, der schreit*“== (*Psalmen* 72:8, 12).
 

@@ -12,21 +12,21 @@
 
 ## The only one left alive
 
-[[ʿAmaleq|ʿĂmāléq]] is a people of the desert. It had attacked [[Yisraʾel|Yisřāʾél]] as it came out of [[Mitsrayim|Mitsřayim]]. **YHWH** orders [[Shaʾul-fils-de-Qish|Shāʾūl]] to destroy it entirely, people and animals, and to keep nothing.
+[[ʿAmaleq|ʿĂmāléq]] is a people of the desert. It had attacked [[Yisraʾel|YisřāʾÉl]] as it came out of [[Mitsrayim|Mitsřayim]]. **YHWH** orders [[Shaʾul-fils-de-Qish|Shāʾūl]] to destroy it entirely, people and animals, and to keep nothing.
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] wins the battle. He takes ʾĂgāg, the **mèlèkh** of [[ʿAmaleq|ʿĂmāléq]], and keeps him alive. With his men, he also spares the best of the livestock. Only what is worth nothing is destroyed (*1 Samuel* 15:9).
 
 ## The bleating
 
-[[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, arrives at the [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] declares that he has obeyed. [[Shemuʾel|Shəmūʾél]] asks him where the sounds of sheep that he hears are coming from.
+[[Shemuʾel|ShəmūʾÉl]], the **nāvīʾ**, arrives at the [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] declares that he has obeyed. [[Shemuʾel|ShəmūʾÉl]] asks him where the sounds of sheep that he hears are coming from.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] defends himself. The animals are there to be offered to **YHWH**, he says, and he did bring back “*ʾĂgāg, **mèlèkh** of [[ʿAmaleq|ʿĂmāléq]]*” (*1 Samuel* 15:20). So he presents the prisoner as a proof. For [[Shemuʾel|Shəmūʾél]], it is the proof of the opposite. ==Because of that day, [[Shaʾul-fils-de-Qish|Shāʾūl]] loses the kingship.==
+[[Shaʾul-fils-de-Qish|Shāʾūl]] defends himself. The animals are there to be offered to **YHWH**, he says, and he did bring back “*ʾĂgāg, **mèlèkh** of [[ʿAmaleq|ʿĂmāléq]]*” (*1 Samuel* 15:20). So he presents the prisoner as a proof. For [[Shemuʾel|ShəmūʾÉl]], it is the proof of the opposite. ==Because of that day, [[Shaʾul-fils-de-Qish|Shāʾūl]] loses the kingship.==
 
-## Before Shəmūʾél
+## Before ShəmūʾÉl
 
-[[Shemuʾel|Shəmūʾél]] has ʾĂgāg brought near. The word that describes the way he walks is rare: it is understood as “with a cheerful air”, or else as “in chains”. ʾĂgāg says: “*Truly, the bitterness of death has gone away*” (*1 Samuel* 15:32). Does he believe he is saved, or is he ready to die? The text does not decide.
+[[Shemuʾel|ShəmūʾÉl]] has ʾĂgāg brought near. The word that describes the way he walks is rare: it is understood as “with a cheerful air”, or else as “in chains”. ʾĂgāg says: “*Truly, the bitterness of death has gone away*” (*1 Samuel* 15:32). Does he believe he is saved, or is he ready to die? The text does not decide.
 
-[[Shemuʾel|Shəmūʾél]] answers him: “*As your sword has deprived women of their children, so your mother will be deprived of a child among women*” (*1 Samuel* 15:33). And he cuts him to pieces before **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] answers him: “*As your sword has deprived women of their children, so your mother will be deprived of a child among women*” (*1 Samuel* 15:33). And he cuts him to pieces before **YHWH**.
 
 ## The byname of Hāmān
 
@@ -51,3 +51,5 @@ One other person bears it.
 — · אֲגָג
 
 Several people bear this name; the number 90 belongs to all of them.
+
+Nature : personne

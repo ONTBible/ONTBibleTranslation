@@ -1,4 +1,4 @@
-# Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）
+# ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -11,20 +11,20 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəvadyāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「**YHWH**は与えた」という意味です。
+(*ZəvadYāhū* / זְבַדְיָהוּ)（ゼ˘ヴァㇳ゙ヤーフー）は「**YHWH**は与えた」という意味です。
 
 ## 九人の三番目
 
-Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）は、[[Lewi|Léwī]]（レ゚ーウィー）の人、つまり聖所で仕える部族の人です。**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は彼を、ほかの十五人とともに、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町々で民に教えるために送ります。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中では、[[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]]（シェ˘マʿァヤーフー）と[[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]]（ネ˘サ゚ンヤーフー）の後、三番目に名が挙がります（*歴代誌下* 17:8）。
+ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）は、[[Lewi|Léwī]]（レ゚ーウィー）の人、つまり聖所で仕える部族の人です。**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は彼を、ほかの十五人とともに、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町々で民に教えるために送ります。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中では、[[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū]]（シェ˘マʿァヤーフー）と[[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū]]（ネ˘サ゚ンヤーフー）の後、三番目に名が挙がります（*歴代誌下* 17:8）。
 
-同じ**mèlèkh**（メレ゚ッㇸ）には、[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）という名の高い役人もいます。[[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）の息子で、王国の事を任されています（*歴代誌下* 19:11）。同じ人だと示すものは何もありません。
+同じ**mèlèkh**（メレ゚ッㇸ）には、[[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）という名の高い役人もいます。[[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）の息子で、王国の事を任されています（*歴代誌下* 19:11）。同じ人だと示すものは何もありません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
-- [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）、Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
+- [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）、YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@ Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）は、[[Lewi|Léwī]]（レ゚ー
 — · זְבַדְיָהוּ
 
 この名を持つ人は何人もいます。2069番は、その全員に共通の番号です。
+
+Nature : personne

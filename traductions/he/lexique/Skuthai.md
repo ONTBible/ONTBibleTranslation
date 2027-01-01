@@ -39,3 +39,5 @@
 ## Source
 
 G4658 · Σκύθης
+
+Nature : peuple

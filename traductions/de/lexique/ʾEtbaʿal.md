@@ -16,11 +16,11 @@
 
 Er kommt ==ein einziges Mal== vor, in einem einzigen Vers. [[ʾAḥʾāv]] nimmt [[ʾĪzèvèl]] zur Frau, ==Tochter von ʾÈthbaʿal, König der Leute von [[Tsīdon]]== — und er beginnt, [[Baʿal]] zu dienen (*1. Könige* 16:31). Der Text sagt sonst nichts über ihn. Aber die beiden Dinge folgen im selben Satz aufeinander: ==die Tochter von ʾÈthbaʿal, dann der Dienst für [[Baʿal]]==.
 
-Und die Erzählung, die folgt, geht zu ihm. Während der Dürre schickt **YHWH** [[ʾÉliyyāhū]] nach [[Tsarefat|Tsāřəfath]], ==das zu [[Tsidon|Tsīdon]] gehört== (*1. Könige* 17:9), zu einer Witwe, die nur noch eine Handvoll Mehl hat (17:12). Der **nāvīʾ** von **YHWH** versteckt sich im Reich des Vaters von [[ʾIzevel|ʾĪzèvèl]], und eine Frau aus diesem Land gibt ihm zu essen. Die *Bəsōřōth* erinnern sich daran: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ruft es in [[Natsrat|Nātsəřath]] in Erinnerung (*Lukas* 4:25-26).
+Und die Erzählung, die folgt, geht zu ihm. Während der Dürre schickt **YHWH** [[ʾÉliYYāhū]] nach [[Tsarefat|Tsāřəfath]], ==das zu [[Tsidon|Tsīdon]] gehört== (*1. Könige* 17:9), zu einer Witwe, die nur noch eine Handvoll Mehl hat (17:12). Der **nāvīʾ** von **YHWH** versteckt sich im Reich des Vaters von [[ʾIzevel|ʾĪzèvèl]], und eine Frau aus diesem Land gibt ihm zu essen. Die *Bəsōřōth* erinnern sich daran: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ruft es in [[Natsrat|Nātsəřath]] in Erinnerung (*Lukas* 4:25-26).
 
 ## Was die Nachbarn von ihm sagen
 
-Josephus zitiert im ersten Jahrhundert einen Historiker aus Tyros, Menander von Ephesos, der *Ithōbalos* nennt: ==Priester von [[ʿAshtoret|ʿAshtořèth]]==, bevor er König wurde; er nimmt den Thron, indem er seinen Vorgänger tötet, und regiert zweiunddreißig Jahre. Menander berichtet aus seiner Regierungszeit auch von ==einem ganzen Jahr ohne Regen==, das zu Ende ging, als der König gefleht hatte. Josephus sieht darin die Dürre aus der Zeit von [[ʾEliyyahu|ʾÉliyyāhū]], von der anderen Seite der Grenze gesehen. Der hebräische Text dagegen spricht von mehreren Jahren (*1. Könige* 18:1), und er kennt diesen Bericht nicht.
+Josephus zitiert im ersten Jahrhundert einen Historiker aus Tyros, Menander von Ephesos, der *Ithōbalos* nennt: ==Priester von [[ʿAshtoret|ʿAshtořèth]]==, bevor er König wurde; er nimmt den Thron, indem er seinen Vorgänger tötet, und regiert zweiunddreißig Jahre. Menander berichtet aus seiner Regierungszeit auch von ==einem ganzen Jahr ohne Regen==, das zu Ende ging, als der König gefleht hatte. Josephus sieht darin die Dürre aus der Zeit von [[ʾEliyyahu|ʾÉliYYāhū]], von der anderen Seite der Grenze gesehen. Der hebräische Text dagegen spricht von mehreren Jahren (*1. Könige* 18:1), und er kennt diesen Bericht nicht.
 
 ## Siehe auch
 
@@ -37,3 +37,5 @@ Die Tochter: [[ʾĪzèvèl]]. Der Schwiegersohn: [[ʾAḥʾāv]]. Das Land: [[Ts
 ## Source
 
 856 · אֶתְבַּעַל
+
+Nature : personne

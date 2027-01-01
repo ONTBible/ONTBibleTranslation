@@ -12,7 +12,7 @@
 
 ## 几位统领的父亲
 
-ʿŌfay（俄¯法伊）是 [[Netofah|Nətofāh]]（讷托法¯°）人，那是 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）附近的一个镇子。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后，还有带兵器的人留在乡间，他的儿子们就是他们的统领。他们来到 [[Mitspah|Mitspāh]]（米茨帕¯°），见总督 [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]（葛达勒雅¯胡¯；*耶利米书* 40:8）。
+ʿŌfay（俄¯法伊）是 [[Netofah|Nətofāh]]（讷托法¯°）人，那是 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）附近的一个镇子。[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）陷落以后，还有带兵器的人留在乡间，他的儿子们就是他们的统领。他们来到 [[Mitspah|Mitspāh]]（米茨帕¯°），见总督 [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]（葛达勒雅¯胡¯；*耶利米书* 40:8）。
 
 他们叫什么名字，有几个人，文本都没有说。*列王纪下* 25:23 讲同一次会面，没有提到 ʿŌfay（俄¯法伊）。
 
@@ -25,3 +25,5 @@
 ## Source
 
 5778 · עוֹפַי
+
+Nature : personne

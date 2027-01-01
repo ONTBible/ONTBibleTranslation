@@ -10,7 +10,7 @@
 
 ## Was das Korpus daraus macht
 
-Es ist der Hafen. An dieser geraden Küste ohne Schutz ist ==Yāfō der Ort, an dem das Meer das Land von [[Yisřāʾél]] berührt==, und die Bibel nennt die Stadt fast nur deswegen: wegen dem, was über das Meer kommt, oder wegen dem, was aufbricht. Der Hafen ist sehr alt: Die Pharaonen haben ihn eingenommen und dort eine Festung gehalten, Jahrhunderte vor den ersten Königen von [[Yisraʾel|Yisřāʾél]].
+Es ist der Hafen. An dieser geraden Küste ohne Schutz ist ==Yāfō der Ort, an dem das Meer das Land von [[YisřāʾÉl]] berührt==, und die Bibel nennt die Stadt fast nur deswegen: wegen dem, was über das Meer kommt, oder wegen dem, was aufbricht. Der Hafen ist sehr alt: Die Pharaonen haben ihn eingenommen und dort eine Festung gehalten, Jahrhunderte vor den ersten Königen von [[Yisraʾel|YisřāʾÉl]].
 
 Ein einziger Vers erwähnt sie wegen etwas anderem: die Verteilung des Landes, bei der der Anteil von [[Dān]] bis gegenüber von Yāfō reicht (*Josua* 19:46).
 
@@ -22,7 +22,7 @@ In der *Bəřīth Ḥădāshāh* stirbt dort eine Jüngerin, *Tabita* — auf Gr
 
 [[Kefaʾ|Kéfāʾ]] bleibt in Yāfō, bei einem Gerber namens [[Shimʿon-le-tanneur|Shimʿōn]], dessen Haus am Meer steht. Mittags, auf dem Dach, bekommt er Hunger. Er sieht aus den **shāmayim** ein großes Tuch herabkommen, voll mit allen Tieren, mit denen, die **tāhōř** sind, und mit denen, die es nicht sind. Eine Stimme: „*Was **ʾĔlohīm** **tāhōř** gemacht hat, das nenne du nicht unrein*“. Im selben Augenblick klopfen Männer an die Tür, die ein römischer Hauptmann geschickt hat, und am nächsten Tag macht sich [[Kefaʾ|Kéfāʾ]] auf den Weg zu einem **gōy** (*Apostelgeschichte* 10:5-23).
 
-Das Korpus stellt also ==zwei Gesandte an denselben Hafen==. Der eine steigt dorthin hinab, um einer Stadt der **gōyim** zu entfliehen; der andere bekommt dort den Befehl, bei einem von ihnen einzutreten. Und die *bəsōřāh* von [[Mattityahu|Mattithyāhū]] nennt [[Kefaʾ|Kéfāʾ]] „*Sohn von [[Yonah|Yōnāh]]*“ (*Matthäus* 16:17); in *Johannes* 1:42 gehen die Ausgaben auseinander, zwischen „Sohn von [[Yonah|Yōnāh]]“ und „Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]“. Der Text weist auf die Übereinstimmung nicht hin; er lässt sie einfach stehen.
+Das Korpus stellt also ==zwei Gesandte an denselben Hafen==. Der eine steigt dorthin hinab, um einer Stadt der **gōyim** zu entfliehen; der andere bekommt dort den Befehl, bei einem von ihnen einzutreten. Und die *bəsōřāh* von [[Mattityahu|MattithYāhū]] nennt [[Kefaʾ|Kéfāʾ]] „*Sohn von [[Yonah|Yōnāh]]*“ (*Matthäus* 16:17); in *Johannes* 1:42 gehen die Ausgaben auseinander, zwischen „Sohn von [[Yonah|Yōnāh]]“ und „Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]“. Der Text weist auf die Übereinstimmung nicht hin; er lässt sie einfach stehen.
 
 ## Auf Griechisch
 
@@ -51,3 +51,5 @@ Yafoʾ
 
 3305 · יָפוֹ
 G2445 · Ἰόππη
+
+Nature : lieu

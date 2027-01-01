@@ -59,3 +59,5 @@ Wer dort haltmacht: [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. 
 
 7927 · שְׁכֶם
 G4966 · Συχέμ
+
+Nature : lieu

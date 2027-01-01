@@ -11,7 +11,7 @@
 
 Greek calls the suppliant *hiketēs*, the one who comes to ask for help. His plea is the (*hikesia* / ἱκεσία). A whole city can make one, through public supplications.
 
-[[Shet|Shéth]] and his mother [[Ḥawwah|Ḥawwāh]] weep near the Garden. They ask for the oil of the tree, for [[ʾadam|ʾĀdām]], who is sick. [[Mikhaʾel|Mīkhāʾél]] comes to answer them: “*Do not wear yourself out praying in this* hikesia *about the tree from which the oil flows*” (*Apocalypse of Moses*, chapter 13).
+[[Shet|Shéth]] and his mother [[Ḥawwah|Ḥawwāh]] weep near the Garden. They ask for the oil of the tree, for [[ʾadam|ʾĀdām]], who is sick. [[Mikhaʾel|MīkhāʾÉl]] comes to answer them: “*Do not wear yourself out praying in this* hikesia *about the tree from which the oil flows*” (*Apocalypse of Moses*, chapter 13).
 
 The request is refused for now. He then speaks of the last times, when all **bāsāř** will rise again.
 

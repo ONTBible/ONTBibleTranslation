@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-„*Am* ogdoē *Tag kamen sie, um das kleine Kind zu beschneiden*“ (*Lukas* 1:59): Es ist der Sohn von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. (*ogdoos* / ὄγδοος) bedeutet „achter“, und diesen Tag legt die *Tōřāh* fest (*Levitikus* 12:3). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so an 22 von 24 verglichenen Stellen (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) wieder. [[ʾAvraham|ʾAvřāhām]] hatte es mit [[Yitsḥaq|Yitsḥāq]] ebenso gemacht (*Apostelgeschichte* 7:8).
+„*Am* ogdoē *Tag kamen sie, um das kleine Kind zu beschneiden*“ (*Lukas* 1:59): Es ist der Sohn von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]. (*ogdoos* / ὄγδοος) bedeutet „achter“, und diesen Tag legt die *Tōřāh* fest (*Levitikus* 12:3). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt so an 22 von 24 verglichenen Stellen (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) wieder. [[ʾAvraham|ʾAvřāhām]] hatte es mit [[Yitsḥaq|Yitsḥāq]] ebenso gemacht (*Apostelgeschichte* 7:8).
 
 Das Griechische hat auch eine Wendung, die im heutigen Deutsch verschwunden ist. „*Er bewahrte* [[Noaḥ]], ogdoon“ (*2. Petrus* 2:5) heißt nicht, dass er der Letzte in einer Reihe ist. Es heißt: ihn und sieben andere, ==acht im Ganzen==. Früher sagte man dafür „selbacht“.
 

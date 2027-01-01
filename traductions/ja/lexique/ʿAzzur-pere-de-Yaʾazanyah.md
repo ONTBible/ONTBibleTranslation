@@ -1,4 +1,4 @@
-# ʿAzzuř（ʿアッズㇽ）、Yaʾăzanyāh（ヤア˘ザンヤー）の父
+# ʿAzzuř（ʿアッズㇽ）、YaʾăzanYāh（ヤア˘ザンヤー）の父
 
 ## 発音
 
@@ -15,20 +15,20 @@
 
 ## 東の門で
 
-ʿAzzuř（ʿアッズㇽ）のことは、息子を通してしか分かりません。幻の中で[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に運ばれた[[Yeḥezqeʾl|Yəḥèzqéʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）は、神殿の東の門に集まった二十五人の男を見ます。そのうち二人に見覚えがあり、父の名とともに名を挙げます。ʿAzzuř（ʿアッズㇽ）の息子[[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]]（ヤア˘ザンヤー）と、[[Benayahu-pere-de-Pelatyahu|Bənāyāhū]]（ベ˘ナーヤーフー）の息子[[Pelatyahu|Pəlatyāhū]]（ペ˘ラ゚ㇳヤーフー）です（*エゼキエル書* 11:1）。
+ʿAzzuř（ʿアッズㇽ）のことは、息子を通してしか分かりません。幻の中で[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に運ばれた[[Yeḥezqeʾl|YəḥèzqÉʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）は、神殿の東の門に集まった二十五人の男を見ます。そのうち二人に見覚えがあり、父の名とともに名を挙げます。ʿAzzuř（ʿアッズㇽ）の息子[[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]]（ヤア˘ザンヤー）と、[[Benayahu-pere-de-Pelatyahu|BənāYāhū]]（ベ˘ナーヤーフー）の息子[[Pelatyahu|PəlatYāhū]]（ペ˘ラ゚ㇳヤーフー）です（*エゼキエル書* 11:1）。
 
 この男たちは民を導いていて、悪い助言をしています。ʿAzzuř（ʿアッズㇽ）自身が何をしていたのか、本文は語っていません。
 
 ## あわせて読む
 
-息子：[[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]]（ヤア˘ザンヤー）。
+息子：[[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]]（ヤア˘ザンヤー）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř（ʿアッズーㇽ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř（ʿアッズーㇽ）、Ḥănanyāh（ʿハ˘ナンヤー）の父]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř（ʿアッズーㇽ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř（ʿアッズーㇽ）、ḤănanYāh（ʿハ˘ナンヤー）の父]]
 
 ## どうして分かるのか
 
@@ -41,3 +41,5 @@
 — · עַזֻּר
 
 この名を持つ人は何人もいます。5809番は、その全員に共通の番号です。
+
+Nature : personne

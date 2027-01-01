@@ -54,7 +54,7 @@ Yōséf（ヨーセーㇷ）は、もうこらえきれません。「*わたし
 
 ## あわせて読む
 
-両親：父[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）、母[[Raḥel|Řāḥél]]（ラーʿヘーㇽ゚）。
+両親：父[[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（イィㇲラーエーㇽ゚）、母[[Raḥel|Řāḥél]]（ラーʿヘーㇽ゚）。
 
 兄弟姉妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（レ˘ウーヴェーン）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[Dan-fils-de-Yaʿaqov|Dān]]（ダーン）、[[Naftali|Naftālī]]（ナㇷターリ゚ー）、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（イィッサーッハーㇽ）、[[Zevulun|Zəvūlun]]（ゼ˘ヴゥール゚ン）、[[Dinah|Dīnāh]]（ディーナー）、[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
@@ -67,12 +67,12 @@ Yōséf（ヨーセーㇷ）は、もうこらえきれません。「*わたし
 ほかに9人がこの名を持っています。
 
 - [[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、Shəvanyāh（シェ˘ヴァンヤー）の一族の人]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf（ヨーセーㇷ）、ShəvanYāh（シェ˘ヴァンヤー）の一族の人]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf（ヨーセーㇷ）、Bānī（バーニー）の第二の一族の人]]
 - [[Yosef-appele-Barsabbas|Yōséf（ヨーセーㇷ）、Barsabbas（バㇽサッバㇲ′）と呼ばれる人]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（ヨーセーㇷ）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Yosef-fils-de-Ionan|Yōséf（ヨーセーㇷ）、Iōnan（イオーナン′）の息子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、Mattithyāh（マッティㇲ゚ヤー）の息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（ヨーセーㇷ）、MattithYāh（マッティㇲ゚ヤー）の息子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（ヨーセーㇷ）、Yigʾāl（イィㇰ゙アーㇽ゚）の父]]
 - [[Yosef-epoux-de-Miryam|Yōséf（ヨーセーㇷ）、Miřyām（ミㇽヤーㇺ）の夫]]
 
@@ -89,3 +89,5 @@ Yōséf（ヨーセーㇷ）は、もうこらえきれません。「*わたし
 G2501 · Ἰωσήφ
 
 この名を持つ人は何人もいます。3130番は、その全員に共通の番号です。
+
+Nature : personne

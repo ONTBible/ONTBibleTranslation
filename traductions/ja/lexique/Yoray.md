@@ -14,13 +14,13 @@
 
 Yōřay（ヨーラィ）は、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）の七人の息子の四番目です（*歴代誌上* 5:13）。
 
-彼の名は、名簿から来ています。「*みな記された*」と本文は言います。二人の王の時代のことです。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）を治める[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）と、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）を治める[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）です（*歴代誌上* 5:17）。そのころ[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）は、北の王国である[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）のものでした。
+彼の名は、名簿から来ています。「*みな記された*」と本文は言います。二人の王の時代のことです。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）を治める[[Yotam-fils-de-ʿUzziyyahu|Yōthām]]（ヨーサ゚ーㇺ）と、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）を治める[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）です（*歴代誌上* 5:17）。そのころ[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）は、北の王国である[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）のものでした。
 
 ## あわせて読む
 
 家：父[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
 
 ## どうして分かるのか
 
@@ -30,3 +30,5 @@ Yōřay（ヨーラィ）は、[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）�
 ## Source
 
 3140 · יוֹרַי
+
+Nature : personne

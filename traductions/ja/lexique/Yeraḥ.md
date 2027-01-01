@@ -35,3 +35,5 @@ Yèřaḥ（イェラʿㇵ）は[[Yoqtān]]（ヨʿㇰターン）の四番目�
 ## Source
 
 3392 · יֶרַח
+
+Nature : personne · peuple

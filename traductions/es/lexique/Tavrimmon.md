@@ -31,3 +31,5 @@ Su hijo: [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]].
 ## Source
 
 2886 · טַבְרִמֹּן
+
+Nature : personne

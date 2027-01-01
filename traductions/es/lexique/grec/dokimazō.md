@@ -16,7 +16,7 @@ El verbo tiene dos tiempos, y el griego los mantiene juntos: ==poner a prueba, y
 
 La Septuaginta, la traducción griega de la Biblia hebrea, lo emplea once de las trece veces para (*bāḥan* / בָּחַן | *dokimazō* / δοκιμάζω), poner a prueba. La imagen del metal ya está ahí: «*Nos has puesto a prueba,* **ʾĔlohīm**, *nos has fundido como se funde la plata*» (*Salmos* 66:10).
 
-En [[Yirmeyahu|Yiřməyāhū]] es **YHWH** quien pone a prueba, y lo que pone a prueba son los riñones y el **lév** (*Jeremías* 11:20). [[Shaʾul-de-Tarsos|Shāʾūl]] habla de igual manera de **ʾĔlohīm** «*que* dokimazonti *nuestros* **lév**» (*1 Tesalonicenses* 2:4). Al comienzo de la misma frase dice que él mismo fue puesto a prueba, y por tanto juzgado digno de recibir la buena noticia.
+En [[Yirmeyahu|YiřməYāhū]] es **YHWH** quien pone a prueba, y lo que pone a prueba son los riñones y el **lév** (*Jeremías* 11:20). [[Shaʾul-de-Tarsos|Shāʾūl]] habla de igual manera de **ʾĔlohīm** «*que* dokimazonti *nuestros* **lév**» (*1 Tesalonicenses* 2:4). Al comienzo de la misma frase dice que él mismo fue puesto a prueba, y por tanto juzgado digno de recibir la buena noticia.
 
 ### Que cada uno lo haga
 

@@ -21,3 +21,5 @@ Er ist der Einzige, der „und uns auch“ hinzufügt. Die anderen lachen über 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

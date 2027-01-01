@@ -1,4 +1,4 @@
-# Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父
+# ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父
 
 ## 発音
 
@@ -11,13 +11,13 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）。この名は「Yāhは思い出した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ZəkhařYāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）。この名は「Yāhは思い出した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## ある王の祖父
 
-聖書には、この名を持つ人がたくさんいます。この人には娘[[ʾAvi|ʾĂvī]]（ア˘ヴィー）がいて、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[ʾAḥaz|ʾĀḥāz]]（アーʿハーㇲ゙）が彼女を妻にしました。孫が、**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）です。
+聖書には、この名を持つ人がたくさんいます。この人には娘[[ʾAvi|ʾĂvī]]（ア˘ヴィー）がいて、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[ʾAḥaz|ʾĀḥāz]]（アーʿハーㇲ゙）が彼女を妻にしました。孫が、**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|ḤizqiYYāhū]]（ʿヒㇲ゙ʿキッヤーフー）です。
 
-彼を知る手がかりは、新しい治世を紹介するただ一つの文です。**mèlèkh**（メレ゚ッㇸ）の年齢、治めた年数、それから「*母の名は[[ʾAvi|ʾĂvī]]（ア˘ヴィー）、Zəkhařyāh（ゼ˘ッハㇽヤー）の娘であった*」（*列王記下* 18:2）。*歴代誌下* 29:1も同じことを言います。彼が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいたのか、何をしていた人なのかは、誰も書いていません。
+彼を知る手がかりは、新しい治世を紹介するただ一つの文です。**mèlèkh**（メレ゚ッㇸ）の年齢、治めた年数、それから「*母の名は[[ʾAvi|ʾĂvī]]（ア˘ヴィー）、ZəkhařYāh（ゼ˘ッハㇽヤー）の娘であった*」（*列王記下* 18:2）。*歴代誌下* 29:1も同じことを言います。彼が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいたのか、何をしていた人なのかは、誰も書いていません。
 
 ## あわせて読む
 
@@ -27,23 +27,23 @@
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂmařYāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 
@@ -57,3 +57,5 @@
 — · זְכַרְיָה
 
 この名を持つ人は何人もいます。2148番は、その全員に共通の番号です。
+
+Nature : personne

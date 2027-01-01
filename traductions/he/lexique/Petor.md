@@ -32,3 +32,5 @@
 ## Source
 
 6604 · פְּתוֹר
+
+Nature : lieu

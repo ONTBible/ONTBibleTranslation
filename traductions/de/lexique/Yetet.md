@@ -26,3 +26,5 @@ Yəthéth ist der dritte der elf Oberhäupter von [[ʾEdom|ʾĔdōm]], die am En
 ## Source
 
 3509 · יְתֵת
+
+Nature : personne

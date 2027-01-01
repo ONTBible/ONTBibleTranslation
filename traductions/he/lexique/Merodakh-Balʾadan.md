@@ -32,3 +32,5 @@
 ## Source
 
 1255 · מְרֹדַךְ בַּלְאֲדָן
+
+Nature : personne

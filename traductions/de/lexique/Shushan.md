@@ -34,9 +34,9 @@ An dem Tag, an dem man sie töten wollte, kämpfen die [[Ioudaioi|Yəhūdīm]], 
 
 ## Zwei andere Männer
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] steht hier im Dienst des Königs. Hier sagt ihm sein Bruder [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], dass die Mauer von [[Yerushalayim|Yəřūshālayim]] Breschen hat und dass ihre Tore verbrannt sind (*Nehemia* 1:1-3).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] steht hier im Dienst des Königs. Hier sagt ihm sein Bruder [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], dass die Mauer von [[Yerushalayim|Yəřūshālayim]] Breschen hat und dass ihre Tore verbrannt sind (*Nehemia* 1:1-3).
 
-[[Daniyyeʾl|Dāniyyéʾl]] sieht sich in einer Vision hier, am Ufer des [[ʾUlay|ʾŪlāy]], vor einem Widder mit zwei Hörnern (*Daniel* 8:2-3).
+[[Daniyyeʾl|DāniyyÉʾl]] sieht sich in einer Vision hier, am Ufer des [[ʾUlay|ʾŪlāy]], vor einem Widder mit zwei Hörnern (*Daniel* 8:2-3).
 
 ## Was die Erde zurückgegeben hat
 
@@ -44,7 +44,7 @@ König Darius hat hier einen großen Palast gebaut. Französische Archäologen h
 
 ## Siehe auch
 
-Die dort leben: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Das Land: [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
+Die dort leben: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hāmān]], [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Das Land: [[ʿElam|ʿÉlām]], [[Paras|Pāřas]].
 
 ## Woher wir das wissen
 
@@ -56,3 +56,5 @@ Die dort leben: [[ʾEster|ʾÈstéř]], [[Mordekhai|Mořdŏkhay]], [[Haman|Hām�
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

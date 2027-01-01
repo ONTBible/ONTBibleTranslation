@@ -13,9 +13,9 @@
 
 ## The donkeys are found
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] is looking for his father's donkeys. He does not find them. Instead, [[Shemuʾel|Shəmūʾél]] pours oil on his head: he will be leader of [[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-fils-de-Qish|Shāʾūl]] is looking for his father's donkeys. He does not find them. Instead, [[Shemuʾel|ShəmūʾÉl]] pours oil on his head: he will be leader of [[Yisraʾel|YisřāʾÉl]].
 
-So that he will believe it, [[Shemuʾel|Shəmūʾél]] tells him what is going to happen to him on the way home. First, two men, “*near the tomb of [[Raḥel|Řāḥél]], on the border of [[Binyamin|Binyāmin]], at Tsèltsaḥ*”. They will tell him that the donkeys have been found and that his father is now worried about him (*1 Samuel* 10:2).
+So that he will believe it, [[Shemuʾel|ShəmūʾÉl]] tells him what is going to happen to him on the way home. First, two men, “*near the tomb of [[Raḥel|Řāḥél]], on the border of [[Binyamin|Binyāmin]], at Tsèltsaḥ*”. They will tell him that the donkeys have been found and that his father is now worried about him (*1 Samuel* 10:2).
 
 The place is named only there. No one knows where to put it. The old Greek translation did not read a name here: it speaks of men who are leaping.
 
@@ -32,3 +32,5 @@ The one who passes by there: [[Shaʾul-fils-de-Qish|Shāʾūl]]. The woman whose
 ## Source
 
 6766 · צֶלְצַח
+
+Nature : lieu

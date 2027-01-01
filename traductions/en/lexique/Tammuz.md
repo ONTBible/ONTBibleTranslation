@@ -19,7 +19,7 @@ In spring, everything is green: he is alive. In summer, the sun burns the grass 
 
 ## Women sitting at the gate
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] is in exile, far from [[Yerushalayim|Yəřūshālayim]]. A vision carries him there and shows him what is happening in the house of **YHWH**.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] is in exile, far from [[Yerushalayim|Yəřūshālayim]]. A vision carries him there and shows him what is happening in the house of **YHWH**.
 
 At the north gate, “*the women were sitting, weeping for the Tammūz*” (*Ezekiel* 8:14). The verse does not report a word from them.
 
@@ -31,7 +31,7 @@ The name has survived. In the Jewish calendar, the month of *Tammūz* still fall
 
 ## See also
 
-The one who sees the scene: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Other worship set up in the same house: [[ʾAsherah|ʾĂshéřāh]].
+The one who sees the scene: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Other worship set up in the same house: [[ʾAsherah|ʾĂshéřāh]].
 
 ## How we know this
 
@@ -43,3 +43,5 @@ The one who sees the scene: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Other worship set 
 ## Source
 
 8542 · תַּמּוּז
+
+Nature : dieu

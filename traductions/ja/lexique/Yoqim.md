@@ -29,3 +29,5 @@ Yōqīm（ヨーʿキーㇺ）は、[[Shelah|Shélāh]]（シェーラ゚ー）�
 ## Source
 
 3137 · יוֹקִים
+
+Nature : personne

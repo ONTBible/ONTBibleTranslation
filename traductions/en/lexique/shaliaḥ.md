@@ -18,7 +18,7 @@ The rabbis made a maxim of it: “*a man's envoy is like himself*”. The Mishna
 
 ## An old gesture, a younger word
 
-The Hebrew Bible never uses this noun. It has the verb, 847 times, and once it comes very close. The **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] says to the king's wife: “*I am sent to you, and it is hard*” (1 Kings 14:6). *Shālūaḥ*, “sent”: almost the word.
+The Hebrew Bible never uses this noun. It has the verb, 847 times, and once it comes very close. The **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] says to the king's wife: “*I am sent to you, and it is hard*” (1 Kings 14:6). *Shālūaḥ*, “sent”: almost the word.
 
 When it needs a name for the envoy, it usually says **malʾākh**. That word comes from another root, which also meant ==to send==. Hebrew did not keep it as a verb, but it is found in Ugarit and in Arabic. Two words, and the same gesture behind them.
 

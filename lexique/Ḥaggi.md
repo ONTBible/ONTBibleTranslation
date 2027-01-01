@@ -32,3 +32,5 @@ Ses frères : [[Tsifyon|Tsifyōn]], [[Shuni|Shūnī]], [[ʾEtsbon-fils-de-Gad|ʾ
 ## Source
 
 2291 · חַגִּי
+
+Nature : personne

@@ -1,8 +1,8 @@
-# The wife of Yəshaʿyāhū
+# The wife of YəshaʿYāhū
 
 ## One line about her
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] writes that he went to “the *nəvīʾāh*”, and that “*she became pregnant and gave birth to a son*” (*Isaiah* 8:3). That is all we read about her. He does not give her name.
+[[Yeshaʿyahu|YəshaʿYāhū]] writes that he went to “the *nəvīʾāh*”, and that “*she became pregnant and gave birth to a son*” (*Isaiah* 8:3). That is all we read about her. He does not give her name.
 
 *Nəvīʾāh* is the feminine of **nāvīʾ**, the one who carries the word of **YHWH**. Did she carry this word herself, or is she called this because she is married to a **nāvīʾ**? The text does not decide.
 
@@ -17,3 +17,5 @@
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

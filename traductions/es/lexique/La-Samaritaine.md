@@ -2,7 +2,7 @@
 
 ## Junto al pozo, a mediodía
 
-Cerca de la ciudad de [[Sukhar]], en el país de [[Shomron|Shoməřōn]], está el pozo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el antepasado de [[Yisraʾel|Yisřāʾél]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se ha sentado al borde, cansado del camino. Es alrededor de mediodía. Una mujer viene a sacar agua. El texto no da su nombre.
+Cerca de la ciudad de [[Sukhar]], en el país de [[Shomron|Shoməřōn]], está el pozo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el antepasado de [[Yisraʾel|YisřāʾÉl]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se ha sentado al borde, cansado del camino. Es alrededor de mediodía. Una mujer viene a sacar agua. El texto no da su nombre.
 
 Él le dice: «*Dame de beber*» (*Juan* 4:7). Ella se asombra: «*¡Cómo! ¿Tú, un Yəhūdī, me pides de beber a mí, una mujer de [[Shomron|Shoməřōn]]?*» (*Juan* 4:9). Los dos pueblos no se tratan.
 
@@ -33,3 +33,5 @@ La gente sale y viene. Muchos se apoyan en [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] po
 ## Source
 
 G4542 · Σαμαρῖτις
+
+Nature : personne

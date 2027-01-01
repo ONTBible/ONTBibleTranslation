@@ -1,4 +1,4 @@
-# Ḥănanyāh, abuelo de Yiřʾiyyāyh
+# ḤănanYāh, abuelo de Yiřʾiyyāyh
 
 ## Pronunciación
 
@@ -10,37 +10,37 @@
 
 ## El **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
+(*ḤănanYāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
 
 ## El abuelo de un guardia
 
-En la Puerta de [[Binyamin|Binyāmin]], un oficial de la guardia arresta a [[Yirmeyahu|Yiřməyāhū]]. Es [[Yirʾiyyayh|Yiřʾiyyāyh]], «*hijo de [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], hijo de Ḥănanyāh*» (*Jeremías* 37:13).
+En la Puerta de [[Binyamin|Binyāmin]], un oficial de la guardia arresta a [[Yirmeyahu|YiřməYāhū]]. Es [[Yirʾiyyayh|Yiřʾiyyāyh]], «*hijo de [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]], hijo de ḤănanYāh*» (*Jeremías* 37:13).
 
-Unos años antes, un [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] de [[Givʿon|Givʿōn]] se había alzado contra [[Yirmeyahu|Yiřməyāhū]] y había muerto por ello. Algunos lectores se preguntan si el guardia no sería su nieto. El texto no dice nada de ello, y el nombre era muy corriente.
+Unos años antes, un [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] de [[Givʿon|Givʿōn]] se había alzado contra [[Yirmeyahu|YiřməYāhū]] y había muerto por ello. Algunos lectores se preguntan si el guardia no sería su nieto. El texto no dice nada de ello, y el nombre era muy corriente.
 
 ## Ver también
 
-Su hijo: [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]].
+Su hijo: [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]].
 
 ## El mismo nombre
 
 Otras quince personas lo llevan.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, hijo de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, hijo de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, el kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la familia de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, jefe del pueblo bajo NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compañero de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, hijo de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, hijo de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, hijo de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, el kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -53,3 +53,5 @@ Otras quince personas lo llevan.
 — · חֲנַנְיָה
 
 Varias personas llevan este nombre; el número 2608 es el de todas ellas.
+
+Nature : personne

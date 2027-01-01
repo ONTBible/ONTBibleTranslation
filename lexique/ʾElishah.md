@@ -16,9 +16,9 @@ Ce n'est pas l'avis de tous. Flavius Josèphe pensait aux Éoliens, des Grecs. D
 
 ## La couleur du bateau
 
-*Yəḥèzqéʾl* chante la ville de [[Tsor|Tsoř]] comme un navire magnifique, juste avant de la faire couler. Chaque peuple a fourni une pièce. La voile est en lin de [[Mitsrayim|Mitsřayim]]. Et le tissu tendu au-dessus du pont ? « *Le violet et la pourpre des îles d'ʾĔlīshāh te couvraient* » (*Ézéchiel* 27:7).
+*YəḥèzqÉʾl* chante la ville de [[Tsor|Tsoř]] comme un navire magnifique, juste avant de la faire couler. Chaque peuple a fourni une pièce. La voile est en lin de [[Mitsrayim|Mitsřayim]]. Et le tissu tendu au-dessus du pont ? « *Le violet et la pourpre des îles d'ʾĔlīshāh te couvraient* » (*Ézéchiel* 27:7).
 
-Les deux mots sont *təkhélèth*, un bleu violet, et *ʾařgāmān*, un rouge pourpre. ==[[Yisraʾel|Yisřāʾél]] emploie les deux mêmes teintes pour la demeure qu'il bâtit au désert== (*Exode* 26:1). Elles habillaient donc un sanctuaire, et ici un bateau de marchands.
+Les deux mots sont *təkhélèth*, un bleu violet, et *ʾařgāmān*, un rouge pourpre. ==[[Yisraʾel|YisřāʾÉl]] emploie les deux mêmes teintes pour la demeure qu'il bâtit au désert== (*Exode* 26:1). Elles habillaient donc un sanctuaire, et ici un bateau de marchands.
 
 ## Voir aussi
 
@@ -36,3 +36,5 @@ Dans le même chant sur [[Tsor|Tsoř]] : [[ʾArwadi|ʾAřwādī]] aux rames, [[T
 ## Source
 
 473 · אֱלִישָׁה
+
+Nature : personne · lieu

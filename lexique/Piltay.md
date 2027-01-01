@@ -10,7 +10,7 @@
 
 ## Juste après un trou dans le texte
 
-La liste des chefs de **kohănīm** suit un rythme simple : pour telle famille, tel homme. Soudain, il manque un nom : « *Pour [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] ; pour [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ; pour [[Maʿazyah|Mōʿadyāh]], Piltāy* » (*Néhémie* 12:17). Le chef de [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] a disparu, sans doute oublié par un copiste. Piltāy vient aussitôt après. Il dirige la famille de [[Maʿazyah|Mōʿadyāh]], appelée ailleurs [[Maʿazyah|Maʿadyāh]] (*Néhémie* 12:5).
+La liste des chefs de **kohănīm** suit un rythme simple : pour telle famille, tel homme. Soudain, il manque un nom : « *Pour [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] ; pour [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ; pour [[Maʿazyah|MōʿadYāh]], Piltāy* » (*Néhémie* 12:17). Le chef de [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] a disparu, sans doute oublié par un copiste. Piltāy vient aussitôt après. Il dirige la famille de [[Maʿazyah|MōʿadYāh]], appelée ailleurs [[Maʿazyah|MaʿadYāh]] (*Néhémie* 12:5).
 
 ## D'où nous le savons
 
@@ -21,3 +21,5 @@ La liste des chefs de **kohănīm** suit un rythme simple : pour telle famille, 
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

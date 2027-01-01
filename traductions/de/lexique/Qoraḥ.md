@@ -38,7 +38,7 @@ Am nächsten Tag sammelt [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] ihre bro
 
 ## Was von ihm bleibt
 
-Ein Vers sagt es gesondert, und er ändert alles: „*Und die Söhne von Qořaḥ starben nicht*“ (*Numeri* 26:11). Ihre Nachkommen werden eine Familie von Torhütern und ==Sängern== des Heiligtums (*1. Chronik* 9:19; *2. Chronik* 20:19). Elf Psalmen tragen als Überschrift „*von den Söhnen von Qořaḥ*“ (*Psalmen* 42, 44-49, 84-85, 87-88). Und die *Chronik* lässt den Sänger [[Heman-le-chanteur|Hémān]] und [[Shemuʾel|Shəmūʾél]] von ihm abstammen (*1. Chronik* 6:18-23 (6:33-38)).
+Ein Vers sagt es gesondert, und er ändert alles: „*Und die Söhne von Qořaḥ starben nicht*“ (*Numeri* 26:11). Ihre Nachkommen werden eine Familie von Torhütern und ==Sängern== des Heiligtums (*1. Chronik* 9:19; *2. Chronik* 20:19). Elf Psalmen tragen als Überschrift „*von den Söhnen von Qořaḥ*“ (*Psalmen* 42, 44-49, 84-85, 87-88). Und die *Chronik* lässt den Sänger [[Heman-le-chanteur|Hémān]] und [[Shemuʾel|ShəmūʾÉl]] von ihm abstammen (*1. Chronik* 6:18-23 (6:33-38)).
 
 ==Der, den die Erde verschlungen hat, hinterlässt Söhne, die singen.== Der Text sagt nichts dazu.
 
@@ -56,7 +56,7 @@ Im Hebräischen kann man darin „der Kahle“ hören oder auch „das Eis“. I
 
 Sein Stamm: [[Léwī]]. Die, denen er widerspricht: [[Mosheh|Moshèh]] und [[ʾAhăřon]]. Die, die sich mit ihm erheben: der Stamm [[Reʾuven|Řəʾūvén]].
 
-Was davon bleibt: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] und die Räucherpfannen; [[Shemuʾel|Shəmūʾél]], der nach der *Chronik* von ihm abstammt.
+Was davon bleibt: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] und die Räucherpfannen; [[Shemuʾel|ShəmūʾÉl]], der nach der *Chronik* von ihm abstammt.
 
 **qāhāl**, für die Versammlung, die er zum Zeugen nimmt. **Shəʾōl**, für den Ort, an den er hinabsteigt.
 
@@ -81,3 +81,5 @@ Drei weitere Personen tragen ihn.
 G2879 · Κόρε
 
 Mehrere Personen tragen diesen Namen; die Nummer 7141 gehört ihnen allen.
+
+Nature : personne

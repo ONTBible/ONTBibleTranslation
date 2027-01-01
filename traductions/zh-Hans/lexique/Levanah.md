@@ -27,3 +27,5 @@ Ləvānāh（乐瓦¯纳¯°）的子孙属于 [[Netinim|Nəthīnīm]]（讷锡�
 ## Source
 
 3838 · לְבָנָה
+
+Nature : personne

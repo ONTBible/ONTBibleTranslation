@@ -34,9 +34,9 @@ Shūshan（シューシャン）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 
 ## ほかの二人
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、ここで王に仕えています。兄弟の[[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（ʿハ˘ナーニー）から、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁が崩れ、門は焼かれていると聞くのも、ここです（*ネヘミヤ記* 1:1-3）。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は、ここで王に仕えています。兄弟の[[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（ʿハ˘ナーニー）から、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁が崩れ、門は焼かれていると聞くのも、ここです（*ネヘミヤ記* 1:1-3）。
 
-[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は幻の中で、自分がここにいるのを見ます。[[ʾUlay|ʾŪlāy]]（ウーラ゚ーィ）のほとりで、二本の角のある雄羊が前にいます（*ダニエル書* 8:2-3）。
+[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は幻の中で、自分がここにいるのを見ます。[[ʾUlay|ʾŪlāy]]（ウーラ゚ーィ）のほとりで、二本の角のある雄羊が前にいます（*ダニエル書* 8:2-3）。
 
 ## 土の中から出てきたもの
 
@@ -44,7 +44,7 @@ Shūshan（シューシャン）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 
 ## あわせて読む
 
-ここに暮らす人：[[ʾEster|ʾÈstéř]]（エㇲテーㇽ）、[[Mordekhai|Mořdŏkhay]]（モㇽド˘ッハィ）、[[Haman|Hāmān]]（ハーマーン）、[[ʾAḥashwerosh|ʾĂḥashwéřōsh]]（ア˘ʿハㇱウェーローㇱ）、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）。国：[[ʿElam|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Paras|Pāřas]]（パーラㇲ）。
+ここに暮らす人：[[ʾEster|ʾÈstéř]]（エㇲテーㇽ）、[[Mordekhai|Mořdŏkhay]]（モㇽド˘ッハィ）、[[Haman|Hāmān]]（ハーマーン）、[[ʾAḥashwerosh|ʾĂḥashwéřōsh]]（ア˘ʿハㇱウェーローㇱ）、[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）。国：[[ʿElam|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[Paras|Pāřas]]（パーラㇲ）。
 
 ## どうして分かるのか
 
@@ -56,3 +56,5 @@ Shūshan（シューシャン）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）�
 ## Source
 
 7800 · שׁוּשַׁן
+
+Nature : lieu

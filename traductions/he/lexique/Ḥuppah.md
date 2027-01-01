@@ -26,3 +26,5 @@
 ## Source
 
 2647 · חֻפָּה
+
+Nature : personne

@@ -43,3 +43,5 @@
 ## Source
 
 6855 · צִפֹּרָה
+
+Nature : personne

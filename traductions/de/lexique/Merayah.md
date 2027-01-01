@@ -14,7 +14,7 @@
 
 ## Der erste der neuen Generation
 
-Zweiundzwanzig Oberhäupter von **kohănīm** waren aus [[Bavel|Bāvèl]] heimgekehrt. Die Zeit vergeht, und [[Yoyaqim|Yōyāqīm]] wird Hoher **kohén**. Das Buch nimmt nun die Liste der Familien wieder auf, in derselben Reihenfolge oder fast, mit dem Namen dessen, der sie jetzt leitet. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] stand beim ersten Mal an der Spitze. Deshalb eröffnet Məřāyāh, das Oberhaupt seiner Familie, die zweite Liste (*Nehemia* 12:12).
+Zweiundzwanzig Oberhäupter von **kohănīm** waren aus [[Bavel|Bāvèl]] heimgekehrt. Die Zeit vergeht, und [[Yoyaqim|Yōyāqīm]] wird Hoher **kohén**. Das Buch nimmt nun die Liste der Familien wieder auf, in derselben Reihenfolge oder fast, mit dem Namen dessen, der sie jetzt leitet. [[Serayah-revenu-avec-Zerubbavel|SəřāYāh]] stand beim ersten Mal an der Spitze. Deshalb eröffnet Məřāyāh, das Oberhaupt seiner Familie, die zweite Liste (*Nehemia* 12:12).
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Zweiundzwanzig Oberhäupter von **kohănīm** waren aus [[Bavel|Bāvèl]] heimge
 ## Source
 
 4811 · מְרָיָה
+
+Nature : personne

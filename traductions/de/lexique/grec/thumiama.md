@@ -13,7 +13,7 @@ Man wirft es auf die Glut, und es wird zu Rauch und Duft. Der (*thumiama* / θυ
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht das Wort für die (*qətořèth* / קְטֹרֶת | *thumiama* / θυμίαμα), an 42 von 52 Stellen. Sie raucht morgens und abends vor **YHWH**, durch die Hände von [[ʾAharon|ʾAhăřon]] (*Exodus* 30:7-8).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] tut diesen Dienst im Tempel, während das ganze Volk „*draußen betete, zur Stunde des* thumiamatos“ (*Lukas* 1:10). ==Drinnen der Rauch, draußen das Gebet, zur selben Stunde.==
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] tut diesen Dienst im Tempel, während das ganze Volk „*draußen betete, zur Stunde des* thumiamatos“ (*Lukas* 1:10). ==Drinnen der Rauch, draußen das Gebet, zur selben Stunde.==
 
 Die *Offenbarung* rückt beides noch näher zusammen. Älteste halten goldene Schalen „*voll von* thumiamatōn, *das sind die Gebete der* **qədōshīm**“ (*Offenbarung* 5:8). Später steigt der Rauch mit diesen Gebeten auf (*Offenbarung* 8:4). Dasselbe Buch legt den *thumiama* auch in die Ladung der Händler, zwischen Gewürze und duftendes Öl (*Offenbarung* 18:13).
 

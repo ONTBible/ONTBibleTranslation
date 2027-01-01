@@ -14,7 +14,7 @@
 
 ## Ein Stock für Ochsentreiber
 
-Seine ganze Geschichte passt in einen Vers. Shamgař schlägt sechshundert [[Pelishtim|Pəlishtīm]] mit einem Ochsenstachel, dem langen spitzen Stock, mit dem man die Tiere antreibt. „*Auch er rettete [[Yisraʾel|Yisřāʾél]]*“ (*Richter* 3:31).
+Seine ganze Geschichte passt in einen Vers. Shamgař schlägt sechshundert [[Pelishtim|Pəlishtīm]] mit einem Ochsenstachel, dem langen spitzen Stock, mit dem man die Tiere antreibt. „*Auch er rettete [[Yisraʾel|YisřāʾÉl]]*“ (*Richter* 3:31).
 
 ## Leere Straßen
 
@@ -33,3 +33,5 @@ Das Haus: [[ʿAnat|ʿĂnāth]], der Vater.
 ## Source
 
 8044 · שַׁמְגַּר
+
+Nature : personne

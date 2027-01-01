@@ -22,7 +22,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece 16 usos c
 
 ### El elogio que pincha
 
-La misma palabra puede morder. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a los que lo interrogan: «Kalōs [[Yeshaʿyahu|Yəshaʿyāhū]] *como* **nāvīʾ** *habló de ustedes*» (*Marcos* 7:6). Tres versículos más adelante, insiste: «Kalōs *rechazan ustedes el mandamiento* de **ʾĔlohīm**, *para guardar su tradición*» (*Marcos* 7:9). El primer elogio va en serio y es para [[Yeshaʿyahu|Yəshaʿyāhū]]. El segundo es irónico.
+La misma palabra puede morder. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les dice a los que lo interrogan: «Kalōs [[Yeshaʿyahu|YəshaʿYāhū]] *como* **nāvīʾ** *habló de ustedes*» (*Marcos* 7:6). Tres versículos más adelante, insiste: «Kalōs *rechazan ustedes el mandamiento* de **ʾĔlohīm**, *para guardar su tradición*» (*Marcos* 7:9). El primer elogio va en serio y es para [[Yeshaʿyahu|YəshaʿYāhū]]. El segundo es irónico.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] la emplea sola para concederle un punto a su interlocutor antes de ponerlo en guardia: «Kalōs*; por falta de confianza fueron quebradas* […] *No tengas pensamientos altivos, más bien teme*» (*Romanos* 11:20).
 

@@ -15,7 +15,7 @@
 
 ## One stop, two lines
 
-[[Mosheh|Moshèh]] puts in writing the stages of [[Yisraʾel|Yisřāʾél]] since the departure from [[Mitsrayim|Mitsřayim]] (*Numbers* 33:1-2). Qəhélāthāh takes up two lines: the people camp there, then leave it to camp near a mountain (33:22-23).
+[[Mosheh|Moshèh]] puts in writing the stages of [[Yisraʾel|YisřāʾÉl]] since the departure from [[Mitsrayim|Mitsřayim]] (*Numbers* 33:1-2). Qəhélāthāh takes up two lines: the people camp there, then leave it to camp near a mountain (33:22-23).
 
 ==Three stages further on, another camp bears almost the same name==: [[Maqhelot|Maqhéloth]], “the gatherings” (33:25). The text does not say whether some event gave these names.
 
@@ -34,3 +34,5 @@ The other camp with a similar name: [[Maqhelot|Maqhéloth]]. The one who writes 
 ## Source
 
 6954 · קְהֵלָתָה
+
+Nature : lieu

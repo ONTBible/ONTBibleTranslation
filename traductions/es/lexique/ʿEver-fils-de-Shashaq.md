@@ -14,7 +14,7 @@
 
 ## El segundo de once hermanos
 
-[[Shashaq|Shāshāq]] tiene once hijos. ʿÉvèř se nombra entre [[Yishpan|Yishpān]] y [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]] (*1 Crónicas* 8:22).
+[[Shashaq|Shāshāq]] tiene once hijos. ʿÉvèř se nombra entre [[Yishpan|Yishpān]] y [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]] (*1 Crónicas* 8:22).
 
 En la misma tribu, [[Binyamin|Binyāmin]], [[ʿEver-fils-d-ʾElpaʿal|un hijo de ʾÈlpaʿal]] se llama también [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] (*1 Crónicas* 8:12). El más antiguo de este nombre vivía mucho antes que [[ʾAvraham|ʾAvřāhām]]: es [[ʿEver|un descendiente de Shém]], el hijo de [[Noaḥ]] (*Génesis* 10:21).
 
@@ -22,7 +22,7 @@ En la misma tribu, [[Binyamin|Binyāmin]], [[ʿEver-fils-d-ʾElpaʿal|un hijo de
 
 Su casa: [[Shashaq|Shāshāq]], su padre.
 
-Sus hermanos: [[Yishpan|Yishpān]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] y [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Sus hermanos: [[Yishpan|Yishpān]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] y [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## El mismo nombre
 
@@ -44,3 +44,5 @@ Otras cuatro personas lo llevan.
 — · עֵבֶר
 
 Varias personas llevan este nombre; el número 5677 es el de todas ellas.
+
+Nature : personne

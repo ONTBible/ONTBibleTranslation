@@ -28,3 +28,5 @@ La pregunta es sencilla. El primer templo ardió en el quinto mes (*2 Reyes* 25:
 ## Source
 
 7278 · רֶגֶם מֶלֶךְ
+
+Nature : personne

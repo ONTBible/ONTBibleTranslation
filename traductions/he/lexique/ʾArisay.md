@@ -33,3 +33,5 @@
 ## Source
 
 747 · אֲרִיסַי
+
+Nature : personne

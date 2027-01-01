@@ -27,3 +27,5 @@ Cuatro libros cuentan este golpe de espada, y solo *Juan* da los dos nombres. *L
 G3124 · Μάλχος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Μάλχος.
+
+Nature : personne

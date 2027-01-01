@@ -30,3 +30,5 @@
 ## Source
 
 3497 · יִתְנָן
+
+Nature : lieu

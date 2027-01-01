@@ -35,3 +35,5 @@ Die beiden benachbarten Stämme: [[Yehudah|Yəhūdāh]] und [[Binyamin|Binyāmin
 ## Source
 
 5318 · נֶפְתּוֹחַ
+
+Nature : lieu

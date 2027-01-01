@@ -1,4 +1,4 @@
-# Maʿazyāhū
+# MaʿazYāhū
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Maʿazyāhū* / מַעַזְיָהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
+(*MaʿazYāhū* / מַעַזְיָהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
 
 ## La última suerte
 
-Alguien tenía que ser el vigésimo cuarto. Es Maʿazyāhū (*1 Crónicas* 24:18). El sorteo se detiene con él, y la lista de los **kohănīm** está completa. Después de su grupo se vuelve a empezar por el primero, el de [[Yehoyariv|Yəhōyāřīv]]. En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], unos **kohănīm** ponen su sello en un compromiso escrito. Uno de ellos se llama [[Maʿazyah|Maʿazyāh]] (*Nehemías* 10:9 (10:8)). Es quizá de esta familia.
+Alguien tenía que ser el vigésimo cuarto. Es MaʿazYāhū (*1 Crónicas* 24:18). El sorteo se detiene con él, y la lista de los **kohănīm** está completa. Después de su grupo se vuelve a empezar por el primero, el de [[Yehoyariv|Yəhōyāřīv]]. En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], unos **kohănīm** ponen su sello en un compromiso escrito. Uno de ellos se llama [[Maʿazyah|MaʿazYāh]] (*Nehemías* 10:9 (10:8)). Es quizá de esta familia.
 
 ## Cómo lo sabemos
 
@@ -28,3 +28,5 @@ Alguien tenía que ser el vigésimo cuarto. Es Maʿazyāhū (*1 Crónicas* 24:18
 — · מַעַזְיָהוּ
 
 Varias personas llevan este nombre; el número 4590 es el de todas ellas.
+
+Nature : personne

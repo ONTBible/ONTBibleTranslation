@@ -35,3 +35,5 @@
 ## Source
 
 8116 · שִׁמְרִית
+
+Nature : personne

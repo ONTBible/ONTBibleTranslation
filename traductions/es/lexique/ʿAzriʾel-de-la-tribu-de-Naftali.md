@@ -1,4 +1,4 @@
-# ʿAzřīʾél de la tribu de Naftālī
+# ʿAzřīʾÉl de la tribu de Naftālī
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל) significa «mi ayuda es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
+(*ʿAzřīʾÉl* / עַזְרִיאֵל) significa «mi ayuda es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## En el septentrión del país
 
-La tribu de [[Naftali|Naftālī]] vive en el septentrión, del lado de las montañas. Su jefe, bajo [[Dawid|Dāwid]], es [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], «*hijo de ʿAzřīʾél*» (*1 Crónicas* 27:19). A ʿAzřīʾél solo se lo conoce por ese hijo. Otro [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] es un jefe de familia de la tribu de [[Menashsheh|Mənashshèh]], al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24).
+La tribu de [[Naftali|Naftālī]] vive en el septentrión, del lado de las montañas. Su jefe, bajo [[Dawid|Dāwid]], es [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], «*hijo de ʿAzřīʾÉl*» (*1 Crónicas* 27:19). A ʿAzřīʾÉl solo se lo conoce por ese hijo. Otro [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl]] es un jefe de familia de la tribu de [[Menashsheh|Mənashshèh]], al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24).
 
 ## Ver también
 
@@ -24,8 +24,8 @@ Su hijo: [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]].
 
 Otras dos personas lo llevan.
 
-- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél de la tribu de Mənashshèh]]
-- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél, padre de Səřāyāhū]]
+- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl de la tribu de Mənashshèh]]
+- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl, padre de SəřāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · עַזְרִיאֵל
 
 Varias personas llevan este nombre; el número 5837 es el de todas ellas.
+
+Nature : personne

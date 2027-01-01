@@ -39,3 +39,5 @@ Dōř（ドーㇽ）は、西の大きな海の港で、[[Karmel|Kařmèl]]（�
 ## Source
 
 1756 · דּוֹר
+
+Nature : lieu

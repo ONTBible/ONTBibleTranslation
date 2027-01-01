@@ -26,3 +26,5 @@
 ## Source
 
 5335 · נְצִיחַ
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## Para no equivocarse de hombre
 
-Un joven **nāvīʾ** parte en secreto hacia [[Ramot-Gilʿad|Řāmoth Gilʿād]], con un frasco de aceite en la mano. Debe derramarlo sobre la cabeza de un comandante del ejército y hacerlo **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. [[ʾElishaʿ|ʾĔlīshāʿ]] le dice exactamente a quién buscar: «[[Yehuʾ|Yéhūʾ]]*, hijo de Yəhōshāfāt, hijo de [[Nimshi|Nimshī]]*» (*2 Reyes* 9:2).
+Un joven **nāvīʾ** parte en secreto hacia [[Ramot-Gilʿad|Řāmoth Gilʿād]], con un frasco de aceite en la mano. Debe derramarlo sobre la cabeza de un comandante del ejército y hacerlo **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. [[ʾElishaʿ|ʾĔlīshāʿ]] le dice exactamente a quién buscar: «[[Yehuʾ|Yéhūʾ]]*, hijo de Yəhōshāfāt, hijo de [[Nimshi|Nimshī]]*» (*2 Reyes* 9:2).
 
 El nombre del padre vuelve cuando [[Yehuʾ|Yéhūʾ]] toma las armas contra su **mèlèkh**, [[Yoram-fils-de-ʾAḥʾav|Yōřām]] (*2 Reyes* 9:14). En otros lugares, el libro se salta una generación y dice solo «[[Yehuʾ|Yéhūʾ]], hijo de [[Nimshi|Nimshī]]», como en *2 Reyes* 9:20. Yəhōshāfāt solo aparece en esos dos versículos.
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · יְהוֹשָׁפָט
 
 Varias personas llevan este nombre; el número 3092 es el de todas ellas.
+
+Nature : personne

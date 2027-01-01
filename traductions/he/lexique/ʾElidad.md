@@ -30,3 +30,5 @@
 ## Source
 
 449 · אֱלִידָד
+
+Nature : personne

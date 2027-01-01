@@ -1,4 +1,4 @@
-# ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子
+# ʿOvadYāh（ʿオヴァㇳ゙ヤー）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子
 
 ## 発音
 
@@ -10,32 +10,32 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿOvadyāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）。この名は「Yāhに仕える者」という意味です。Yāhは**YHWH**の短い形です。
+(*ʿOvadYāh* / עֹבַדְיָה)（ʿオヴァㇳ゙ヤー）。この名は「Yāhに仕える者」という意味です。Yāhは**YHWH**の短い形です。
 
 ## 一つの世代に、神のほうを向いた四つの名
 
-ʿOvadyāh（ʿオヴァㇳ゙ヤー）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）の、二番目の息子です（*歴代誌上* 7:3）。彼と三人の兄弟の名には、どれも**YHWH**か**ʾÉl**（エーㇽ゚）、神、が聞こえます。父の名もそうです。
+ʿOvadYāh（ʿオヴァㇳ゙ヤー）は、[[Yissakhar|Yissākhāř]]（イィッサーッハーㇽ）の部族の[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）の、二番目の息子です（*歴代誌上* 7:3）。彼と三人の兄弟の名には、どれも**YHWH**か**ʾÉl**（エーㇽ゚）、神、が聞こえます。父の名もそうです。
 
 この兄弟たちは長です。部族全体では、登録された戦士が87,000人います（*歴代誌上* 7:5）。
 
 ## あわせて読む
 
-家：父[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]（イィㇲ゙ラʿㇵヤー）。
+家：父[[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]（イィㇲ゙ラʿㇵヤー）。
 
-兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]（ヨーエーㇽ゚）、[[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]]（イィッシッヤー）。
+兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]]（ヨーエーㇽ゚）、[[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]]（イィッシッヤー）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、Yəḥīʾél（イェ˘ʿヒーエーㇽ゚）の息子]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
-- [[ʿOvadyah|ʿOvadyāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の子孫]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、Gād（ガーㇳ゙）の長たちの二番目]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、YəḥīʾÉl（イェ˘ʿヒーエーㇽ゚）の息子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、誓約に印を押したkohén（コヘーン）]]
+- [[ʿOvadyah|ʿOvadYāh（ʿオヴァㇳ゙ヤー）、nāvīʾ（ナーヴィーʾ）]]
 
 ## どうして分かるのか
 
@@ -48,3 +48,5 @@
 — · עֹבַדְיָה
 
 この名を持つ人は何人もいます。5662番は、その全員に共通の番号です。
+
+Nature : personne

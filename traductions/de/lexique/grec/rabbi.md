@@ -16,7 +16,7 @@ Zwei Männer gehen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nach. Er dreht sich um und
 
 ### Wer es sagt und zu wem
 
-Acht der fünfzehn Stellen stehen bei *Johannes*. Jünger sagen es, und auch [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: „Rabbi, *du bist der Sohn* von **ʾĔlohīm**“ (*Johannes* 1:49). Einmal gilt es einem anderen als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: Die Jünger von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], dem Eintaucher, reden so ihren Meister an (*Johannes* 3:26).
+Acht der fünfzehn Stellen stehen bei *Johannes*. Jünger sagen es, und auch [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: „Rabbi, *du bist der Sohn* von **ʾĔlohīm**“ (*Johannes* 1:49). Einmal gilt es einem anderen als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: Die Jünger von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], dem Eintaucher, reden so ihren Meister an (*Johannes* 3:26).
 
 Bei *Matthäus* sagt es nur ein einziger Mann zu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], der ihn ausliefert. Er sagt es bei Tisch (*Matthäus* 26:25) und dann im Moment des Kusses: „*Freu dich,* rabbi“ (*Matthäus* 26:49).
 

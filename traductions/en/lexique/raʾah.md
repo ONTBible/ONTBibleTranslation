@@ -40,7 +40,7 @@ One form of the verb means ==to be seen, to show oneself==. The text uses it to 
 
 ## What a human being sees
 
-[[Shemuʾel|Shəmūʾél]] is looking for a king. He sees a tall, handsome boy, and he thinks he has found him. “*It is not a matter of what the **ʾādām** sees. The **ʾādām** sees what is before the eyes, and **YHWH** sees the* **lévāv**” (*1 Samuel* 16:7).
+[[Shemuʾel|ShəmūʾÉl]] is looking for a king. He sees a tall, handsome boy, and he thinks he has found him. “*It is not a matter of what the **ʾādām** sees. The **ʾādām** sees what is before the eyes, and **YHWH** sees the* **lévāv**” (*1 Samuel* 16:7).
 
 ## See also
 

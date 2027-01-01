@@ -22,7 +22,7 @@ The mission called for someone who knew how to speak. [[ʾIddo|ʾIddō]], the le
 Two other people bear it.
 
 - [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv, head of a family of kohănīm]]
-- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, son of Zəkhařyāh]]
+- [[Yoyariv-fils-de-Zekharyah|Yōyāřīv, son of ZəkhařYāh]]
 
 ## How we know this
 
@@ -35,3 +35,5 @@ Two other people bear it.
 — · יוֹיָרִיב
 
 Several people bear this name; the number 3114 belongs to all of them.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Die holen, die fehlen
 
-Am Fluss [[ʾAhawaʾ|ʾAhăwāʾ]] merkt [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dass kein Mann aus [[Lewi|Léwī]] mitreist. Man braucht sie aber für den Dienst im Heiligtum von [[Yerushalayim|Yəřūshālayim]]. Er wählt elf Boten aus. Nāthān ist der siebte, zwischen einem [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] und [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Esra* 8:16).
+Am Fluss [[ʾAhawaʾ|ʾAhăwāʾ]] merkt [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dass kein Mann aus [[Lewi|Léwī]] mitreist. Man braucht sie aber für den Dienst im Heiligtum von [[Yerushalayim|Yəřūshālayim]]. Er wählt elf Boten aus. Nāthān ist der siebte, zwischen einem [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] und [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh]] (*Esra* 8:16).
 
 Der bekannteste [[Natan-le-naviʾ|Nāthān]] der Bibel lebte lange vor ihm: Es ist der **nāvīʾ**, der zu [[Dawid|Dāwid]] sprach.
 
@@ -39,3 +39,5 @@ Fünf weitere Personen tragen ihn.
 — · נָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5416 gehört ihnen allen.
+
+Nature : personne

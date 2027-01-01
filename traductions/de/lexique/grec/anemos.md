@@ -20,7 +20,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht 
 
 ### Die vier Winde
 
-Mit den Winden benennt man auch die Seiten der Welt. Die Auserwählten werden gesammelt „*aus den vier* anemoi, *von einem Ende der* **shāmayim** *bis zum anderen*“ (*Matthäus* 24:31). Das Hebräische zählt genauso: [[Zekharyah-le-naviʾ|Zəkhařyāh]] spricht von den vier *řūḥōth* der **shāmayim** (*Sacharja* 2:10 (2:6)).
+Mit den Winden benennt man auch die Seiten der Welt. Die Auserwählten werden gesammelt „*aus den vier* anemoi, *von einem Ende der* **shāmayim** *bis zum anderen*“ (*Matthäus* 24:31). Das Hebräische zählt genauso: [[Zekharyah-le-naviʾ|ZəkhařYāh]] spricht von den vier *řūḥōth* der **shāmayim** (*Sacharja* 2:10 (2:6)).
 
 ## Woher wir das wissen
 

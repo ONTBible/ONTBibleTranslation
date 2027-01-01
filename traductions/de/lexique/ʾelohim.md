@@ -34,7 +34,7 @@ Die Form des Wortes überrascht. ==**ʾĔlohīm**== trägt die Endung der Mehrza
 
 Die Grammatiker sprechen von einer Mehrzahl ==der Fülle==. Sie zählt nicht, sie sammelt in einem Einzigen die ganze Macht, die das Wort meint. In einigen Versen steht das Verb allerdings doch in der Mehrzahl, so in [[Bet-ʾEl|Béth-ʾÉl]]: „*Dort hatten sich ihm die* ʾĔlohīm *enthüllt*“ (Genesis 35:7). Darüber wird noch diskutiert.
 
-Das deutsche „Gott“ klingt fast wie ein Eigenname. Das hebräische Wort ist weiter. „*Andere* ʾĕlohīm“ verbietet das erste der Zehn Worte (Exodus 20:3). Und als die Frau von [[ʿEn-Dor|ʿÉn-Dōř]] [[Shemuʾel|Shəmūʾél]] aus dem Reich der Toten heraufkommen sieht, sagt sie: „*Ich sehe* ʾĕlohīm *aus der Erde heraufsteigen*“ (1. Samuel 28:13). Meistens nennt das Wort ==etwas, das über das Los der Menschen hinausgeht==. Von wem die Rede ist, sagen das Verb und die Erzählung.
+Das deutsche „Gott“ klingt fast wie ein Eigenname. Das hebräische Wort ist weiter. „*Andere* ʾĕlohīm“ verbietet das erste der Zehn Worte (Exodus 20:3). Und als die Frau von [[ʿEn-Dor|ʿÉn-Dōř]] [[Shemuʾel|ShəmūʾÉl]] aus dem Reich der Toten heraufkommen sieht, sagt sie: „*Ich sehe* ʾĕlohīm *aus der Erde heraufsteigen*“ (1. Samuel 28:13). Meistens nennt das Wort ==etwas, das über das Los der Menschen hinausgeht==. Von wem die Rede ist, sagen das Verb und die Erzählung.
 
 ## Der Ferne und der Nahe
 
@@ -48,7 +48,7 @@ Wo der König nicht war, sagte die Statue: ==Hier regiert er.== Es geht also wen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort etwa 2.600-mal. Alle Stellen mit *bāřāʾ* sind dort einzeln angesehen worden.
 
-- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֱלֹהִים. Sie ordnen dort die Götter der Völker ein, die himmlischen Wesen, den Schatten von Shəmūʾél, dann den Gott von Yisřāʾél.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֱלֹהִים. Sie ordnen dort die Götter der Völker ein, die himmlischen Wesen, den Schatten von ShəmūʾÉl, dann den Gott von YisřāʾÉl.
 - [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), Paragraph 124, über diese Mehrzahl. Er hält es für sehr unwahrscheinlich, dass sie ein Rest von Polytheismus ist. Paragraph 145 behandelt die wenigen Verben in der Mehrzahl.
 - John H. Walton, „Creation in Genesis 1:1–2:3 and the Ancient Near East“, *Calvin Theological Journal* 43, 2008, S. 48 bis 63. Existieren heißt, eine Funktion zu haben: S. 56-57. Die Ruhe der Götter in ihrem Tempel: S. 60-61.
 - [*Enūma eliš*, das babylonische Schöpfungsgedicht](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), Tafel VI, Verse 51 bis 54, in der Ausgabe der Electronic Babylonian Library.
@@ -59,4 +59,4 @@ Wo der König nicht war, sagte die Statue: ==Hier regiert er.== Es geht also wen
 
 430 · אֱלֹהִים
 
-Nature : mot
+Nature : nom divin

@@ -16,7 +16,7 @@
 
 Kənaʿănāh is the fourth of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:10).
 
-The [[Kenaʿanah-pere-de-Tsidqiyyahu|other Kənaʿănāh]] is known only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. One day this son makes himself horns of iron, to announce to the **mèlèkh** of [[Yisraʾel|Yisřāʾél]], the king, that he is going to win the war (*1 Kings* 22:11).
+The [[Kenaʿanah-pere-de-Tsidqiyyahu|other Kənaʿănāh]] is known only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāh]]. One day this son makes himself horns of iron, to announce to the **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], the king, that he is going to win the war (*1 Kings* 22:11).
 
 ## See also
 
@@ -28,7 +28,7 @@ Brothers: [[Yeʿush-fils-de-Bilhan|Yəʿūsh]], [[Binyamin-fils-de-Bilhan|Binyā
 
 One other person bears it.
 
-- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, father of Tsidqiyyāhū]]
+- [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh, father of TsidqiYYāhū]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · כְּנַעֲנָה
 
 Several people bear this name; the number 3668 belongs to all of them.
+
+Nature : personne

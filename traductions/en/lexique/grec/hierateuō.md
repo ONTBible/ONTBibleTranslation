@@ -9,7 +9,7 @@
 
 ## What the word says
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is at the Temple, “*while he* hierateuein, *in the turn of his division, before* **ʾĔlohīm**” (*Luke* 1:8). The verb (*hierateuō* / ἱερατεύω) means to do the work of a **kohén**. Greek inscriptions use it for the priests and priestesses of their gods.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is at the Temple, “*while he* hierateuein, *in the turn of his division, before* **ʾĔlohīm**” (*Luke* 1:8). The verb (*hierateuō* / ἱερατεύω) means to do the work of a **kohén**. Greek inscriptions use it for the priests and priestesses of their gods.
 
 Hebrew has a verb very close to it, *kāhan*, from the same root as **kohén**. Ten of the thirteen uses compared in the Septuagint, the Greek translation, stand for it. So it is with [[ʾAharon|ʾAhăřon]] and his sons, whom [[Mosheh|Moshèh]] is to bring near so that they may do this work (*Exodus* 28:1).
 

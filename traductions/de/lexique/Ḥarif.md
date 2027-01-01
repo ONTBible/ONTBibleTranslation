@@ -27,3 +27,5 @@ Bei der ersten Rückkehr aus [[Bavel|Bāvèl]] zählte eine Familie Ḥāřīf 1
 — · חָרִיף
 
 Die Nummer 2756 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

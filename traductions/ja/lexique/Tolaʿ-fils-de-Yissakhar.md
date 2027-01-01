@@ -20,7 +20,7 @@ Tōlāʿ（トーラ゚ーʿァ）は[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]
 
 ==[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に、Tōlāʿ（トーラ゚ーʿァ）から出た男は二万二千六百人を数えます。==[[Dawid|Dāwid]]（ダーウィㇳ゙）とのあいだには何百年もの隔たりがあります。ここでの「息子たち」とは、自分は彼の子孫だと言うすべての人のことです。
 
-同じ部族のもう一人の[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]（トーラ゚ーʿァ）は、23年のあいだ[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）を導きました（*士師記* 10:1-2）。
+同じ部族のもう一人の[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]（トーラ゚ーʿァ）は、23年のあいだ[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）を導きました（*士師記* 10:1-2）。
 
 ## あわせて読む
 
@@ -28,7 +28,7 @@ Tōlāʿ（トーラ゚ーʿァ）は[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]
 
 兄弟：[[Puwwah|Puwwāh]]（プッワー）、[[Yashuv-fils-de-Yissakhar|Yāshūv]]（ヤーシューヴ）、[[Shimron|Shimřōn]]（シㇺローン）。
 
-子ども：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）、[[Refayah-fils-de-Tolaʿ|Řəfāyāh]]（レ˘ファーヤー）、[[Yeriʾel|Yəřīʾél]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Yivsam|Yivsām]]（イィヴサーㇺ）、[[Shemuʾel-fils-de-Tolaʿ|Shəmūʾél]]（シェ˘ムーエーㇽ゚）。
+子ども：[[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]（ʿウッズィー）、[[Refayah-fils-de-Tolaʿ|ŘəfāYāh]]（レ˘ファーヤー）、[[Yeriʾel|YəřīʾÉl]]（イェ˘リーエーㇽ゚）、[[Yaḥmay]]（ヤʿㇵマィ）、[[Yivsam|Yivsām]]（イィヴサーㇺ）、[[Shemuʾel-fils-de-Tolaʿ|ShəmūʾÉl]]（シェ˘ムーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -48,3 +48,5 @@ Tōlāʿ（トーラ゚ーʿァ）は[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]
 — · תּוֹלָע
 
 この名を持つ人は何人もいます。8439番は、その全員に共通の番号です。
+
+Nature : personne

@@ -21,7 +21,7 @@ Später greift [[Sanḥeriv|Sanḥéřīv]] sie an. Dort trifft ihn [[Ravshaqeh|
 
 ## Die Mutter zweier Könige
 
-[[Ḥamutal|Ḥămūtal]] ist aus Livnāh, die Tochter eines [[Yirmeyahu-de-Livnah|Yiřməyāhū]], der nicht der **nāvīʾ** ist. Zwei ihrer Söhne, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], herrschen in [[Yerushalayim|Yəřūshālayim]] (*2. Könige* 23:31 und 24:18).
+[[Ḥamutal|Ḥămūtal]] ist aus Livnāh, die Tochter eines [[Yirmeyahu-de-Livnah|YiřməYāhū]], der nicht der **nāvīʾ** ist. Zwei ihrer Söhne, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], herrschen in [[Yerushalayim|Yəřūshālayim]] (*2. Könige* 23:31 und 24:18).
 
 ## Wo sie zu finden ist
 
@@ -39,3 +39,5 @@ Ein anderes Livnāh ist eine Station in der Wüste (*Numeri* 33:20-21).
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

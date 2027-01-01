@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, Sohn von Dəʿūʾél
+# ʾÈlyāsāf, Sohn von DəʿūʾÉl
 
 ## Aussprache
 
@@ -21,17 +21,17 @@
 
 Beim Aufbruch vom [[Sinai|Sīnay]] führt er seinen Stamm. Dieser zieht zwischen zwei kostbaren Lasten. Vor seiner Gruppe fahren die Wagen, die das abgebaute Zelt tragen. Hinter ihm kommen die Leute von [[Qehat|Qəhāth]], mit den Gegenständen des Heiligtums auf der Schulter (*Numeri* 10:17-21).
 
-Ein anderer [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], Sohn von [[Laʾel|Lāʾél]], ist gerade eines der Oberhäupter derer, die sich um das Zelt kümmern.
+Ein anderer [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], Sohn von [[Laʾel|LāʾÉl]], ist gerade eines der Oberhäupter derer, die sich um das Zelt kümmern.
 
 ## Siehe auch
 
-Das Haus: [[Deʿuʾel|Dəʿūʾél]], der Vater.
+Das Haus: [[Deʿuʾel|DəʿūʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, Sohn von Lāʾél]]
+- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, Sohn von LāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · אֶלְיָסָף
 
 Mehrere Personen tragen diesen Namen; die Nummer 460 gehört ihnen allen.
+
+Nature : personne

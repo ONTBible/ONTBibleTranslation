@@ -13,7 +13,7 @@
 
 ## The last gate on the way around
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has the wall of [[Yerushalayim|Yəřūshālayim]] raised again. The book follows the crews, section after section, all around the city. The Mifqād Gate comes near the end. Opposite it works [[Malkiyyah-l-orfevre|Malkiyyāh]], a goldsmith by trade. He repairs as far as the house of the temple servants and the merchants, then as far as the upper room of the corner (*Nehemiah* 3:31).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] has the wall of [[Yerushalayim|Yəřūshālayim]] raised again. The book follows the crews, section after section, all around the city. The Mifqād Gate comes near the end. Opposite it works [[Malkiyyah-l-orfevre|MalkiYYāh]], a goldsmith by trade. He repairs as far as the house of the temple servants and the merchants, then as far as the upper room of the corner (*Nehemiah* 3:31).
 
 One more section, and the circuit is complete: we are back at the Sheep Gate, where we started (*Nehemiah* 3:32).
 
@@ -21,7 +21,7 @@ So the gate was towards the east of the city, near the Temple. Its exact place i
 
 ## See also
 
-The one who repairs opposite it: [[Malkiyyah-l-orfevre|Malkiyyāh]]. The one who directs the work: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+The one who repairs opposite it: [[Malkiyyah-l-orfevre|MalkiYYāh]]. The one who directs the work: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## How we know this
 
@@ -32,3 +32,5 @@ The one who repairs opposite it: [[Malkiyyah-l-orfevre|Malkiyyāh]]. The one who
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

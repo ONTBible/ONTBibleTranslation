@@ -14,9 +14,9 @@ Elle pleure contre [[Shimshon|Shimshōn]] : « *Tu ne fais que me haïr, tu ne
 
 ## Donnée à un autre
 
-Son père à elle croit le mariage fini. Il la donne à l'un des compagnons de noces (*Juges* 14:20).
+[[Le-pere-de-la-femme-de-Timnah|Son père à elle]] croit le mariage fini. Il la donne à [[Le-compagnon-de-noces-de-Shimshon|l'un des compagnons de noces]] (*Juges* 14:20).
 
-À la moisson du blé, [[Shimshon|Shimshōn]] revient avec un chevreau : « *Je veux entrer chez ma **ʾishshāh**, dans la chambre* » (*Juges* 15:1). Le père lui barre la porte. « *J'ai vraiment pensé que tu la haïssais* » (*Juges* 15:2). Il propose la plus jeune sœur à la place. À elle, personne ne demande rien.
+À la moisson du blé, [[Shimshon|Shimshōn]] revient avec un chevreau : « *Je veux entrer chez ma **ʾishshāh**, dans la chambre* » (*Juges* 15:1). Le père lui barre la porte. « *J'ai vraiment pensé que tu la haïssais* » (*Juges* 15:2). Il propose [[La-soeur-cadette-de-la-femme-de-Timnah|la plus jeune sœur]] à la place. À elle, personne ne demande rien.
 
 ## Le feu
 
@@ -31,3 +31,5 @@ Son père à elle croit le mariage fini. Il la donne à l'un des compagnons de n
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

@@ -17,7 +17,7 @@ Priskilla est la **ʾishshāh** d'[[Akulas]]. Un ordre de l'empereur a chassé d
 
 ## Elle enseigne un homme savant
 
-Un homme d'[[Alexandreia]], en [[Mitsrayim|Mitsřayim]], [[Apollos|Apollōs]], arrive à [[Efesos]]. Il parle bien et connaît à fond les textes de [[Yisraʾel|Yisřāʾél]]. Il enseigne ce qui concerne [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mais il ne connaît que l'immersion de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+Un homme d'[[Alexandreia]], en [[Mitsrayim|Mitsřayim]], [[Apollos|Apollōs]], arrive à [[Efesos]]. Il parle bien et connaît à fond les textes de [[Yisraʾel|YisřāʾÉl]]. Il enseigne ce qui concerne [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mais il ne connaît que l'immersion de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 Priskilla et [[Akulas]] l'écoutent à la synagogue. ==Ils le prennent avec eux et lui expliquent plus exactement le chemin d'**ʾĔlohīm**== (*Actes* 18:26). [[Apollos|Apollōs]] part ensuite vers la Grèce, où il aide beaucoup les disciples.
 
@@ -42,3 +42,5 @@ G4252 · Πρίσκιλλα
 G4251 · Πρίσκα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πρίσκιλλα.
+
+Nature : personne

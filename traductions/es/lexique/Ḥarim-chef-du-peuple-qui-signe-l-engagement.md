@@ -22,7 +22,7 @@ Otras tres personas lo llevan.
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim, antepasado de 320 hombres que volvieron]]
 - [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim, kohén del tercer turno]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, padre de Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, padre de MalkiYYāh]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras tres personas lo llevan.
 — · חָרִם
 
 Varias personas llevan este nombre; el número 2766 es el de todas ellas.
+
+Nature : personne

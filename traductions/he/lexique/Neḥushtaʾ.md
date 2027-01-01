@@ -37,3 +37,5 @@
 ## Source
 
 5179 · נְחֻשְׁתָּא
+
+Nature : personne

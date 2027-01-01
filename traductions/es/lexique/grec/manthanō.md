@@ -14,7 +14,7 @@
 
 ### Aprender a hacer
 
-La Septuaginta, la traducción griega de la Biblia hebrea, pone este verbo por (*lāmad* / לָמַד | *manthanō* / μανθάνω), aprender, en 7 de los 10 usos comparados. ==Se puede aprender un gesto tanto como una lección.== Un joven león «*aprendió a desgarrar la presa*» (*Ezequiel* 19:3). Y en [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** ordena: «*Aprendan a hacer el bien*» (*Isaías* 1:17).
+La Septuaginta, la traducción griega de la Biblia hebrea, pone este verbo por (*lāmad* / לָמַד | *manthanō* / μανθάνω), aprender, en 7 de los 10 usos comparados. ==Se puede aprender un gesto tanto como una lección.== Un joven león «*aprendió a desgarrar la presa*» (*Ezequiel* 19:3). Y en [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** ordena: «*Aprendan a hacer el bien*» (*Isaías* 1:17).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] manda también a aprender a los que le reprochan su mesa: «*Vayan*, mathete *lo que significa:* **ḥèsèd** *quiero, y no sacrificio*» (*Mateo* 9:13). La frase es de [[Hosheaʿ|Hōshéaʿ]] (*Oseas* 6:6).
 

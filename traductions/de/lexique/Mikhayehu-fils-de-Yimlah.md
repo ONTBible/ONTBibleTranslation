@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, wer? *kha*, wie. Und *Yāhū*. ==Wer ist wie **YHWH**?== Dieselbe Frage, die [[Mīkhāʾél]] mit **ʾÉl** stellt und die [[Mīkhāh]] mit einem weggefallenen göttlichen Namen stellt. Eine Frage, die keine Antwort erwartet: niemand.
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, wer? *kha*, wie. Und *Yāhū*. ==Wer ist wie **YHWH**?== Dieselbe Frage, die [[MīkhāʾÉl]] mit **ʾÉl** stellt und die [[Mīkhāh]] mit einem weggefallenen göttlichen Namen stellt. Eine Frage, die keine Antwort erwartet: niemand.
 
 ## Was der Text daraus macht
 
@@ -18,7 +18,7 @@ Er ist ==der Sohn von [[Yimlah|Yimlāh]]==, **nāvīʾ** im Königreich des Nord
 
 ### Vierhundert gegen einen
 
-[[ʾAḥʾāv]] will [[ʾĂřām]] die Stadt [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]] wieder abnehmen, und [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], ist gekommen, um sich ihm anzuschließen. Bevor sie hinaufziehen, verlangt [[Yehoshafat|Yəhōshāfāt]], dass man **YHWH** befragt. Man versammelt ==vierhundert **nəvīʾīm**==. Alle sagen: Zieh hinauf, und du wirst Erfolg haben. Einer von ihnen, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]], Sohn von [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], hat sich ==Hörner aus Eisen== gemacht: Damit wirst du [[ʾAram|ʾĂřām]] stoßen, bis du es vernichtet hast.
+[[ʾAḥʾāv]] will [[ʾĂřām]] die Stadt [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]] wieder abnehmen, und [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], ist gekommen, um sich ihm anzuschließen. Bevor sie hinaufziehen, verlangt [[Yehoshafat|Yəhōshāfāt]], dass man **YHWH** befragt. Man versammelt ==vierhundert **nəvīʾīm**==. Alle sagen: Zieh hinauf, und du wirst Erfolg haben. Einer von ihnen, [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]], Sohn von [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], hat sich ==Hörner aus Eisen== gemacht: Damit wirst du [[ʾAram|ʾĂřām]] stoßen, bis du es vernichtet hast.
 
 [[Yehoshafat|Yəhōshāfāt]] fragt, ob es nicht noch einen gibt. [[ʾAḥʾav|ʾAḥʾāv]] antwortet, dass einer übrig ist, ==und dass er ihn hasst==: „*er macht über mich nie den* **nāvīʾ** *zum* **tōv**, *sondern zum* **řaʿ**“ (*1. Könige* 22:8).
 
@@ -28,7 +28,7 @@ Man geht ihn holen, und der Bote rät ihm, zu reden wie alle anderen. Er antwort
 
 Vor den beiden Königen sagt er zuerst … ==genau das, was die vierhundert sagen==: Zieh hinauf, und du wirst Erfolg haben. Der König hört, dass es falsch klingt. „*Wie oft soll ich dich noch beschwören, mir nur die Wahrheit zu sagen?*“
 
-Da sagt er, was er sieht: „*ich habe ganz* [[Yisřāʾél]] *auf den Bergen zerstreut gesehen, wie Schafe, die keinen* **řoʿèh** *haben*“ (*1. Könige* 22:17). Eine Herde ohne Hirten. ==Ein Volk ohne König.==
+Da sagt er, was er sieht: „*ich habe ganz* [[YisřāʾÉl]] *auf den Bergen zerstreut gesehen, wie Schafe, die keinen* **řoʿèh** *haben*“ (*1. Könige* 22:17). Eine Herde ohne Hirten. ==Ein Volk ohne König.==
 
 ### Der Rat des shāmayim
 
@@ -40,7 +40,7 @@ Dann sagt er, was er weiter oben gesehen hat. „*Ich habe* **YHWH** *auf seinem
 
 ### Die Ohrfeige und das Gefängnis
 
-[[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] tritt heran und schlägt ihn auf die Wange: „*auf welchem Weg ist die* **řūaḥ** *von* **YHWH** *von mir weggegangen, um mit dir zu reden?*“ (*1. Könige* 22:24). Man sperrt ihn ein, bei Brot und Wasser ==der Not==, bis der König in **shālōm** zurückkehrt.
+[[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]] tritt heran und schlägt ihn auf die Wange: „*auf welchem Weg ist die* **řūaḥ** *von* **YHWH** *von mir weggegangen, um mit dir zu reden?*“ (*1. Könige* 22:24). Man sperrt ihn ein, bei Brot und Wasser ==der Not==, bis der König in **shālōm** zurückkehrt.
 
 Sein letztes Wort: „*wenn du in* **shālōm** *zurückkehrst, hat* **YHWH** *nicht durch mich gesprochen*“. Und er fügt hinzu: „*Hört, ihr Völker, ihr alle*“ (*1. Könige* 22:28) — ==die ersten Worte des Spruchs von [[Mīkhāh]]==, Wort für Wort (*Micha* 1:2). Der Text sagt nicht, warum.
 
@@ -52,19 +52,19 @@ In der Schlacht verkleidet sich [[ʾAḥʾav|ʾAḥʾāv]]. Aber ==ein Mann schi
 
 Nicht zu verwechseln: [[Mīkhāh]], aus [[Moreshet-Gat|Mōřèshèth]].
 
-Derselbe **shém**, von einem anderen getragen: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], der [[Bāřūkh]] die Rolle von [[Yirmeyahu|Yiřməyāhū]] vorlesen hört, zweieinhalb Jahrhunderte später. Ein Mann aus [[ʾÈfřayim]] heißt zur Zeit der Richter ebenfalls zweimal [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]], bevor er zu [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] wird (*Richter* 17:1-4). Und die *Chronik* schreibt den Namen des Sohnes von [[Yimlah|Yimlāh]] einmal kurz *Mīkhāh* (*2. Chronik* 18:14).
+Derselbe **shém**, von einem anderen getragen: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], der [[Bāřūkh]] die Rolle von [[Yirmeyahu|YiřməYāhū]] vorlesen hört, zweieinhalb Jahrhunderte später. Ein Mann aus [[ʾÈfřayim]] heißt zur Zeit der Richter ebenfalls zweimal [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]], bevor er zu [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] wird (*Richter* 17:1-4). Und die *Chronik* schreibt den Namen des Sohnes von [[Yimlah|Yimlāh]] einmal kurz *Mīkhāh* (*2. Chronik* 18:14).
 
-Die Könige, vor denen er spricht: [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. Der ihn schlägt: [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+Die Könige, vor denen er spricht: [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. Der ihn schlägt: [[Tsidqiyyahu-fils-de-Kenaʿanah|TsidqiYYāhū]].
 
 Was er sieht: die **řūaḥ**, die **shāmayim** und ein Volk ohne **řoʿèh**.
 
-Dieselbe Frage in einem anderen Namen: [[Mīkhāʾél]].
+Dieselbe Frage in einem anderen Namen: [[MīkhāʾÉl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū, Sohn von Gəmařyāhū]]
+- [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū, Sohn von GəmařYāhū]]
 
 ## Woher wir das wissen
 
@@ -81,4 +81,6 @@ Mīkhāyhū, Sohn von Yimlah
 
 Mehrere Personen tragen diesen Namen; die Nummer 4321 gehört ihnen allen.
 
-Zwei Stellen in *Jeremia* 36 haben denselben Namen und nennen einen anderen Mann: Mīkhāyhū, Sohn von Gəmařyāhū.
+Zwei Stellen in *Jeremia* 36 haben denselben Namen und nennen einen anderen Mann: Mīkhāyhū, Sohn von GəmařYāhū.
+
+Nature : personne

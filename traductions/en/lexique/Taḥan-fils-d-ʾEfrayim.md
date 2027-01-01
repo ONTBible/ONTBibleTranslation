@@ -41,3 +41,5 @@ One other person bears it.
 — · תַּחַן
 
 Several people bear this name; the number 8465 belongs to all of them.
+
+Nature : personne

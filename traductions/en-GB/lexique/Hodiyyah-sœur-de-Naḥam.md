@@ -1,4 +1,4 @@
-# Hōdiyyāh, sister of Naḥam
+# HōdiYYāh, sister of Naḥam
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה). The name means “Yāh is my splendour”. *Yāh* is a short form of **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה). The name means “Yāh is my splendour”. *Yāh* is a short form of **YHWH**.
 
 ## A sentence read in two ways
 
-The verse says: “*and the sons of the **ʾishshāh** of Hōdiyyāh, sister of [[Naḥam-fils-de-Hodiyyah|Naḥam]]*” (*1 Chronicles* 4:19). We can understand that Hōdiyyāh is a man, and that his wife, who is not named, is the sister of [[Naḥam-fils-de-Hodiyyah|Naḥam]]. We can also understand that Hōdiyyāh is the woman herself. Everywhere else, this name is borne by men.
+The verse says: “*and the sons of the **ʾishshāh** of HōdiYYāh, sister of [[Naḥam-fils-de-Hodiyyah|Naḥam]]*” (*1 Chronicles* 4:19). We can understand that HōdiYYāh is a man, and that his wife, who is not named, is the sister of [[Naḥam-fils-de-Hodiyyah|Naḥam]]. We can also understand that HōdiYYāh is the woman herself. Everywhere else, this name is borne by men.
 
 Two towns of [[Yehudah|Yəhūdāh]] are connected with this person's children: [[Qeʿilah|Qəʿīlāh]] and [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]].
 
@@ -29,9 +29,9 @@ Son: [[Garmi|Gařmī]].
 
 Three other people bear it.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī named with Bənīnū]]
-- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|Hōdiyyāh, leader of the people under Nəḥèmyāh]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, who explains the tōřāh]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī named with Bənīnū]]
+- [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|HōdiYYāh, leader of the people under NəḥèmYāh]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, who explains the tōřāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Three other people bear it.
 — · הוֹדִיָּה
 
 The number 1940 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

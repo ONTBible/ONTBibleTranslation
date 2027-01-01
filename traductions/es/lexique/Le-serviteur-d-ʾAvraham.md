@@ -35,3 +35,5 @@ La lleva a [[Yitsḥaq|Yitsḥāq]] y le cuenta todo lo que ha hecho (*Génesis*
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

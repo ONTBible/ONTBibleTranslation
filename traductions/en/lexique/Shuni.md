@@ -32,3 +32,5 @@ Brothers: [[Tsifyon|Tsifyōn]], [[Ḥaggi|Ḥaggī]], [[ʾEtsbon-fils-de-Gad|ʾ�
 ## Source
 
 7764 · שׁוּנִי
+
+Nature : personne

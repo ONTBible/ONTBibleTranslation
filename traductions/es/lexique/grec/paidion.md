@@ -10,7 +10,7 @@
 
 ### El más pequeño
 
-«*Al octavo día vinieron a circuncidar al* paidion, *y lo llamaban con el nombre de su padre,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]» (*Lucas* 1:59). El niño tiene una semana y todavía no ha recibido su nombre. La palabra (*paidion* / παιδίον) es un diminutivo de *pais*, «niño». Un autor griego la hace llegar hasta los siete años.
+«*Al octavo día vinieron a circuncidar al* paidion, *y lo llamaban con el nombre de su padre,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]» (*Lucas* 1:59). El niño tiene una semana y todavía no ha recibido su nombre. La palabra (*paidion* / παιδίον) es un diminutivo de *pais*, «niño». Un autor griego la hace llegar hasta los siete años.
 
 El límite no es estricto. La niña que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] levanta tiene doce años (*Marcos* 5:42), y él dice de ella: «*El* paidion *no ha muerto, duerme*» (*Marcos* 5:39). En griego la palabra es neutra, ni masculina ni femenina. Vale para una niña igual que para un niño.
 
@@ -22,7 +22,7 @@ El segundo capítulo de *Mateo* la repite nueve veces, siempre para [[Yeshuaʿ-d
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *paidion* traduce ante todo (*yèlèd* / יֶלֶד | *paidion* / παιδίον), el niño: 30 de los 72 usos comparados. Después viene *naʿař*, el joven, 19 veces.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] decía: «*Aquí estoy, yo y los* yəlādīm *que* **YHWH** *me ha dado*» (*Isaías* 8:18). La carta a los Hebreos pone esa frase en boca de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Aquí estoy, yo y los* paidia *que* **ʾĔlohīm** *me ha dado*» (*Hebreos* 2:13). Los niños son entonces aquellos a los que él llama hermanos.
+[[Yeshaʿyahu|YəshaʿYāhū]] decía: «*Aquí estoy, yo y los* yəlādīm *que* **YHWH** *me ha dado*» (*Isaías* 8:18). La carta a los Hebreos pone esa frase en boca de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Aquí estoy, yo y los* paidia *que* **ʾĔlohīm** *me ha dado*» (*Hebreos* 2:13). Los niños son entonces aquellos a los que él llama hermanos.
 
 ### Llamar así a unos adultos
 

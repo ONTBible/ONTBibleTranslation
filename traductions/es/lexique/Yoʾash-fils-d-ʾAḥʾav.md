@@ -15,13 +15,13 @@
 
 Su padre [[ʾAḥʾav|ʾAḥʾāv]] parte a la guerra contra [[ʾAram|ʾĂřām]]. Yōʾāsh, en cambio, no parece acompañarlo: es a él y a [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], el jefe de la ciudad, a quienes hay que entregar a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], el **nāvīʾ** que el **mèlèkh** hace encarcelar (*1 Reyes* 22:26).
 
-El versículo lo llama solo «*hijo del **mèlèkh***», sin nombrar al padre. Yōʾāsh no reina. Después de [[ʾAḥʾav|ʾAḥʾāv]] es otro hijo, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], quien ocupa su lugar. *2 Crónicas* 18:25 copia esta escena, y el nombre no vuelve más.
+El versículo lo llama solo «*hijo del **mèlèkh***», sin nombrar al padre. Yōʾāsh no reina. Después de [[ʾAḥʾav|ʾAḥʾāv]] es otro hijo, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], quien ocupa su lugar. *2 Crónicas* 18:25 copia esta escena, y el nombre no vuelve más.
 
 ## El mismo nombre
 
 Otras cinco personas lo llevan.
 
-- [[Yoʾash|Yōʾāsh, hijo de ʾĂḥazyāhū]]
+- [[Yoʾash|Yōʾāsh, hijo de ʾĂḥazYāhū]]
 - [[Yoʾash-fils-de-Shelah|Yōʾāsh, hijo de Shélāh]]
 - [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh, hijo de Shəmāʿāh]]
 - [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh, hijo de Yəhōʾāḥāz]]
@@ -38,3 +38,5 @@ Otras cinco personas lo llevan.
 — · יוֹאָשׁ
 
 Varias personas llevan este nombre; el número 3101 es el de todas ellas.
+
+Nature : personne

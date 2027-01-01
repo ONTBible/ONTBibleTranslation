@@ -19,7 +19,7 @@ Il n'a pas d'histoire à lui, mais ses descendants en ont une. Son petit-fils [[
 
 ## Entre deux frères
 
-*1 Chroniques* 2:9 donne à [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] trois fils : [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], Řām et [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām n'est donc pas l'aîné. C'est pourtant par lui que passe la famille de [[Dawid|Dāwid]], et le livre commence par ses descendants. L'aîné, [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], a lui aussi un fils qu'il appelle [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Chroniques* 2:25). L'oncle et le neveu portent le même nom.
+*1 Chroniques* 2:9 donne à [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] trois fils : [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], Řām et [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām n'est donc pas l'aîné. C'est pourtant par lui que passe la famille de [[Dawid|Dāwid]], et le livre commence par ses descendants. L'aîné, [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], a lui aussi un fils qu'il appelle [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Chroniques* 2:25). L'oncle et le neveu portent le même nom.
 
 ## Jusqu'à Yéshūaʿ
 
@@ -39,7 +39,7 @@ Le nom a deux formes. *Matthieu* 1:3-4 écrit (*Aram* / Ἀράμ) : les sons de
 
 Sa maison : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] son père.
 
-Ses frères : [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] et [[ʾAshḥur|ʾAshḥūř]].
+Ses frères : [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] et [[ʾAshḥur|ʾAshḥūř]].
 
 Son fils : [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 
@@ -48,7 +48,7 @@ Son fils : [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
 Deux autres personnes le portent.
 
 - [[Ram-de-la-famille-d-ʾElihuʾ|Řām de la famille d'ʾĔlīhūʾ]]
-- [[Ram-fils-de-Yeraḥmeʾel|Řām, fils de Yəřaḥməʾél]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, fils de YəřaḥməʾÉl]]
 
 ## D'où nous le savons
 
@@ -64,3 +64,5 @@ Deux autres personnes le portent.
 G689 · Ἀράμ
 
 Plusieurs personnes portent ce nom ; le numéro 7410 est le leur à toutes.
+
+Nature : personne

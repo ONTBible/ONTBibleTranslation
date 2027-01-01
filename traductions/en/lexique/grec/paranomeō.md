@@ -10,7 +10,7 @@
 
 To act against the law is (*paranomeō* / παρανομέω): *para*, beside, and *nomos*, the law. You step to one side of what it asks. The Greeks say it of a crime as well as of an illegal act in public affairs.
 
-The verb appears only once here, in an interrogation. The **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] has [[Shaʾul-de-Tarsos|Shāʾūl]] struck on the mouth. [[Shaʾul-de-Tarsos|Shāʾūl]] answers: “*You, you sit there to judge me according to the* Tōřāh, *and,* paranomōn, *you order me to be struck?*” (*Acts of the Apostles* 23:3). ==The law is heard twice in the sentence==, in *nomos* and in *paranomōn*.
+The verb appears only once here, in an interrogation. The **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] has [[Shaʾul-de-Tarsos|Shāʾūl]] struck on the mouth. [[Shaʾul-de-Tarsos|Shāʾūl]] answers: “*You, you sit there to judge me according to the* Tōřāh, *and,* paranomōn, *you order me to be struck?*” (*Acts of the Apostles* 23:3). ==The law is heard twice in the sentence==, in *nomos* and in *paranomōn*.
 
 ## How we know this
 

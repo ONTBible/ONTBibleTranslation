@@ -1,4 +1,4 @@
-# Tsəfanyāh, Vater von Yoʾshiyyāh
+# TsəfanYāh, Vater von YoʾshiYYāh
 
 ## Aussprache
 
@@ -11,24 +11,24 @@
 
 ## Der **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה). Der Name bedeutet „Yāh hat in Sicherheit gebracht“, von *tsāfan*, verstecken, in Sicherheit bringen. *Yāh* ist eine Kurzform von **YHWH**.
+(*TsəfanYāh* / צְפַנְיָה). Der Name bedeutet „Yāh hat in Sicherheit gebracht“, von *tsāfan*, verstecken, in Sicherheit bringen. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein Vater und zwei Namen von Söhnen
 
-Tsəfanyāh kommt nur vor, um zu sagen, von wem die Rede ist. Beim ersten Mal ist er der Vater von [[Yoʾshiyyah|Yoʾshiyyāh]], in dessen Haus man das Gold aus [[Bavel|Bāvèl]] entgegennimmt (*Sacharja* 6:10). Beim zweiten Mal ist er der Vater von [[Yoʾshiyyah|Ḥén]], einem der vier, deren Andenken der Tempel bewahren wird (*Sacharja* 6:14).
+TsəfanYāh kommt nur vor, um zu sagen, von wem die Rede ist. Beim ersten Mal ist er der Vater von [[Yoʾshiyyah|YoʾshiYYāh]], in dessen Haus man das Gold aus [[Bavel|Bāvèl]] entgegennimmt (*Sacharja* 6:10). Beim zweiten Mal ist er der Vater von [[Yoʾshiyyah|Ḥén]], einem der vier, deren Andenken der Tempel bewahren wird (*Sacharja* 6:14).
 
-[[Yoʾshiyyah|Yoʾshiyyāh]] und [[Yoʾshiyyah|Ḥén]] sind vielleicht derselbe Mann. Wenn nicht, hatte Tsəfanyāh zwei Söhne in [[Yerushalayim|Yəřūshālayim]]. Nichts sagt, ob er noch lebte.
+[[Yoʾshiyyah|YoʾshiYYāh]] und [[Yoʾshiyyah|Ḥén]] sind vielleicht derselbe Mann. Wenn nicht, hatte TsəfanYāh zwei Söhne in [[Yerushalayim|Yəřūshālayim]]. Nichts sagt, ob er noch lebte.
 
 ## Siehe auch
 
-Der Sohn: [[Yoʾshiyyah|Yoʾshiyyāh]].
+Der Sohn: [[Yoʾshiyyah|YoʾshiYYāh]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Tsefanyah|Tsəfanyāh, Sohn von Kūshī]]
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh, Sohn von Maʿăséyāh]]
+- [[Tsefanyah|TsəfanYāh, Sohn von Kūshī]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh, Sohn von MaʿăséYāh]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · צְפַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6846 gehört ihnen allen.
+
+Nature : personne

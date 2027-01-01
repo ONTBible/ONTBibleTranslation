@@ -15,7 +15,7 @@
 
 ## 旅立つときには、もう父
 
-Bəřīʿāh（ベ˘リーʿアー）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）の四番目の息子です。一族が[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ発つとき、彼にはもう二人の男の子がいます。[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（ʿヘヴェㇽ）と[[Malkiʾel|Malkīʾél]]（マㇽ゚キーエーㇽ゚）です。一覧は、彼とともに二人の名を挙げます（*創世記* 46:17）。めずらしいことです。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の孫のうち、この一覧に子どもがいるのは、[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）とBəřīʿāh（ベ˘リーʿアー）だけです。
+Bəřīʿāh（ベ˘リーʿアー）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）の四番目の息子です。一族が[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ発つとき、彼にはもう二人の男の子がいます。[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（ʿヘヴェㇽ）と[[Malkiʾel|MalkīʾÉl]]（マㇽ゚キーエーㇽ゚）です。一覧は、彼とともに二人の名を挙げます（*創世記* 46:17）。めずらしいことです。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（ヤʿア˘ʿコヴ）の孫のうち、この一覧に子どもがいるのは、[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）とBəřīʿāh（ベ˘リーʿアー）だけです。
 
 ## 一つの一族に三つの氏族
 
@@ -29,7 +29,7 @@ Bəřīʿāh（ベ˘リーʿアー）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshé�
 
 兄弟姉妹：[[Yimnah-fils-d-ʾAsher|Yimnāh]]（イィㇺナー）、[[Yishwah|Yishwāh]]（イィㇱワー）、[[Yishwi-fils-d-ʾAsher|Yishwī]]（イィㇱウィー）、[[Seraḥ|Sèřaḥ]]（セラʿㇵ）。
 
-子ども：[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（ʿヘヴェㇽ）、[[Malkiʾel|Malkīʾél]]（マㇽ゚キーエーㇽ゚）。
+子ども：[[Ḥever-fils-de-Beriʿah|Ḥèvèř]]（ʿヘヴェㇽ）、[[Malkiʾel|MalkīʾÉl]]（マㇽ゚キーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -51,3 +51,5 @@ Bəřīʿāh（ベ˘リーʿアー）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshé�
 — · בְּרִיעָה
 
 この名を持つ人は何人もいます。1283番は、その全員に共通の番号です。
+
+Nature : personne

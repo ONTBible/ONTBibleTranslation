@@ -38,3 +38,5 @@
 ## Source
 
 3716 · כְּפִירָה
+
+Nature : lieu

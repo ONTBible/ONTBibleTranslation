@@ -15,14 +15,14 @@
 
 那天早晨，一切都靠耳朵。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）在所有“*能听懂的*”人面前朗读，有男有女，“*全体百姓的耳朵都朝着那本书*”（*尼希米记* 8:2-3）。
 
-Shèmaʿ（榭玛鄂）站在朗读的人右边，是第二个，在 [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]]（玛特提思雅¯°）和 [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh]]（亚˘纳¯雅¯°）之间（*尼希米记* 8:4）。文本没有在他的名字上停留。关于他，我们只知道这些。
+Shèmaʿ（榭玛鄂）站在朗读的人右边，是第二个，在 [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh]]（玛特提思雅¯°）和 [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh]]（亚˘纳¯雅¯°）之间（*尼希米记* 8:4）。文本没有在他的名字上停留。关于他，我们只知道这些。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
 - [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ（榭玛鄂），在 ʾAyyālōn（阿伊雅¯罗¯恩）的首领]]
-- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），Yōʾél（约¯埃勒）的儿子]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ（榭玛鄂），YōʾÉl（约¯埃勒）的儿子]]
 - [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ（榭玛鄂），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
 
 ## 我们从哪里知道
@@ -37,3 +37,5 @@ Shèmaʿ（榭玛鄂）站在朗读的人右边，是第二个，在 [[Mattityah
 — · שֶׁמַע
 
 叫这个名字的不止一个人；编号 8087 是他们共用的。
+
+Nature : personne

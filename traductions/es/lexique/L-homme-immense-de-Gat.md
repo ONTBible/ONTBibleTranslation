@@ -8,7 +8,7 @@ Es un descendiente de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], el ant
 
 ## Se burla, y cae
 
-«*Insultó a [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 21:21). El relato no dice más de él. Sus palabras no se recogen.
+«*Insultó a [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 21:21). El relato no dice más de él. Sus palabras no se recogen.
 
 El hombre que lo mata se llama [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]], hijo de [[Shimʿah-fils-de-Yishay|Shimʿāh]], un hermano de [[Dawid|Dāwid]]. Es, pues, un sobrino del rey. Años antes, [[Dawid|Dāwid]] se había enfrentado a [[Golyat|Golyāth]], que también era de [[Gat|Gath]].
 
@@ -21,3 +21,5 @@ El capítulo termina con una cuenta: esos cuatro «*cayeron por la mano de [[Daw
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

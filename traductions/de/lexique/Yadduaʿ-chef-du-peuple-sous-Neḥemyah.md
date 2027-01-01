@@ -1,4 +1,4 @@
-# Yaddūaʿ, Oberhaupt des Volkes unter Nəḥèmyāh
+# Yaddūaʿ, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · יַדּוּעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3037 gehört ihnen allen.
+
+Nature : personne

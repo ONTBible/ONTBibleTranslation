@@ -54,3 +54,5 @@
 
 3120 · יָוָן
 G1671 · Ἑλλάς
+
+Nature : personne · peuple · lieu

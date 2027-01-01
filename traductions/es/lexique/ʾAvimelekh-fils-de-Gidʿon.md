@@ -57,3 +57,5 @@ Otra persona lo lleva.
 — · אֲבִימֶלֶךְ
 
 Varias personas llevan este nombre; el número 40 es el de todas ellas.
+
+Nature : personne

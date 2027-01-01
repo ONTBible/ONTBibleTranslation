@@ -10,7 +10,7 @@
 
 ## Nicht mit leeren Händen
 
-[[Yisraʾel|Yisřāʾél]] ist dem König von [[Moʾav|Mōʾāv]] unterworfen. Männer treten vor ihn, schwer beladen, [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] geht voran. Sie legen ab, was sie tragen, und werden wieder fortgeschickt (Richter 3:15-18). Was sie getragen haben, heißt ==minḥāh== (*minḥāh* / מִנְחָה).
+[[Yisraʾel|YisřāʾÉl]] ist dem König von [[Moʾav|Mōʾāv]] unterworfen. Männer treten vor ihn, schwer beladen, [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] geht voran. Sie legen ab, was sie tragen, und werden wieder fortgeschickt (Richter 3:15-18). Was sie getragen haben, heißt ==minḥāh== (*minḥāh* / מִנְחָה).
 
 ==Eine minḥāh bringt der Kleine dem Großen.== Sie sagt: Ich erkenne an, dass du über mir stehst. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] schickt eine an seinen Bruder, den er betrogen hat und vor dem er sich fürchtet (Genesis 32:14 (32:13)). Besiegte bringen [[Dawid|Dāwid]] eine (2. Samuel 8:2).
 

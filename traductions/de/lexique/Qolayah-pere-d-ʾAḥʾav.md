@@ -1,4 +1,4 @@
-# Qōlāyāh, Vater von ʾAḥʾāv
+# QōlāYāh, Vater von ʾAḥʾāv
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Qōlāyāh* / קוֹלָיָה) bedeutet „Stimme von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*QōlāYāh* / קוֹלָיָה) bedeutet „Stimme von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Die Stimme und die Lüge
 
-Sein Sohn [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] ist in [[Bavel|Bāvèl]] und spricht zu den Verbannten im Namen von **YHWH**. [[Yirmeyahu|Yiřməyāhū]] beschuldigt ihn der Lüge (*Jeremia* 29:21). Der Vater heißt „Stimme von Yāh“, und der Sohn legt **YHWH** Worte in den Mund, die er nicht gesagt hat.
+Sein Sohn [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] ist in [[Bavel|Bāvèl]] und spricht zu den Verbannten im Namen von **YHWH**. [[Yirmeyahu|YiřməYāhū]] beschuldigt ihn der Lüge (*Jeremia* 29:21). Der Vater heißt „Stimme von Yāh“, und der Sohn legt **YHWH** Worte in den Mund, die er nicht gesagt hat.
 
-Der Text hebt diesen Gegensatz nicht hervor. Er sagt auch nicht, ob Qōlāyāh mit seinem Sohn in [[Bavel|Bāvèl]] war.
+Der Text hebt diesen Gegensatz nicht hervor. Er sagt auch nicht, ob QōlāYāh mit seinem Sohn in [[Bavel|Bāvèl]] war.
 
 ## Siehe auch
 
@@ -25,7 +25,7 @@ Der Sohn: [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]].
 
 Eine weitere Person trägt ihn.
 
-- [[Qolayah-fils-de-Maʿaseyah|Qōlāyāh, Sohn von Maʿăséyāh]]
+- [[Qolayah-fils-de-Maʿaseyah|QōlāYāh, Sohn von MaʿăséYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · קוֹלָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6964 gehört ihnen allen.
+
+Nature : personne

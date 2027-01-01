@@ -32,3 +32,5 @@
 ## Source
 
 5644 · סִתְרִי
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Unos sonidos que no van juntos: (*asumfōnos* / ἀσύμφωνος) niega *sumfōnos*, «que suena con», de donde viene nuestra «sinfonía». Después la palabra se dijo de gente en desacuerdo, y hasta de gente que no habla la misma lengua.
 
-En [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] habló de la mañana a la noche ante unos [[Ioudaioi|Yəhūdīm]]. Unos se dejan convencer, los otros no. «*Como estaban* asumfōnoi *entre ellos, se iban*» (*Hechos de los Apóstoles* 28:25), después de que [[Shaʾul-de-Tarsos|Shāʾūl]] dijera una sola palabra, tomada de [[Yeshaʿyahu|Yəshaʿyāhū]].
+En [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] habló de la mañana a la noche ante unos [[Ioudaioi|Yəhūdīm]]. Unos se dejan convencer, los otros no. «*Como estaban* asumfōnoi *entre ellos, se iban*» (*Hechos de los Apóstoles* 28:25), después de que [[Shaʾul-de-Tarsos|Shāʾūl]] dijera una sola palabra, tomada de [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Cómo lo sabemos
 

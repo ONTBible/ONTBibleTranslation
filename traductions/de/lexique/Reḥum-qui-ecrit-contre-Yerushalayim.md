@@ -12,7 +12,7 @@
 
 ## Der **Shém**
 
-(*Řəḥūm* / רְחוּם). Der Name bedeutet vielleicht „Erbarmen“. Andere Männer namens Řəḥūm gehören zu [[Yisraʾel|Yisřāʾél]]. Dieser hier dient dem König von [[Paras|Pāřas]].
+(*Řəḥūm* / רְחוּם). Der Name bedeutet vielleicht „Erbarmen“. Andere Männer namens Řəḥūm gehören zu [[Yisraʾel|YisřāʾÉl]]. Dieser hier dient dem König von [[Paras|Pāřas]].
 
 ## Der, der die Befehle gibt
 
@@ -30,7 +30,7 @@ Man liest sie ihm vor. ==Da gehen er und seine Gefährten „*in Eile*“ nach [
 
 Drei weitere Personen tragen ihn.
 
-- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm, Oberhaupt des Volkes unter NəḥèmYāh]]
 - [[Reḥum-fils-de-Bani|Řəḥūm, Sohn von Bānī]]
 - [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm, mit Zəřubbāvèl zurückgekehrt]]
 
@@ -45,3 +45,5 @@ Drei weitere Personen tragen ihn.
 — · רְחוּם
 
 Mehrere Personen tragen diesen Namen; die Nummer 7348 gehört ihnen allen.
+
+Nature : personne

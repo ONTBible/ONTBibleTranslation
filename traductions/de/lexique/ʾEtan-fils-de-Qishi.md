@@ -16,7 +16,7 @@
 
 [[Dawid|Dāwid]] stellt drei Oberhäupter auf, die im Haus von **YHWH** singen sollen. [[Heman-le-chanteur|Hémān]] steht in der Mitte. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] steht zu seiner Rechten. ʾÉthān, aus der Familie von [[Merari|Məřāřī]], steht zur Linken (*1. Chronik* 6:29 (6:44)).
 
-An dem Tag, an dem die Lade nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, gehen alle drei voran, mit bronzenen Zimbeln (*1. Chronik* 15:19). Dort heißt sein Vater [[Qishi|Qūshāyāhū]] statt [[Qishi|Qīshī]]: Es ist derselbe Name, nur länger.
+An dem Tag, an dem die Lade nach [[Yerushalayim|Yəřūshālayim]] hinaufzieht, gehen alle drei voran, mit bronzenen Zimbeln (*1. Chronik* 15:19). Dort heißt sein Vater [[Qishi|QūshāYāhū]] statt [[Qishi|Qīshī]]: Es ist derselbe Name, nur länger.
 
 ## Ein Name, hinter dem sich ein anderer verbirgt?
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · אֵיתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 387 gehört ihnen allen.
+
+Nature : personne

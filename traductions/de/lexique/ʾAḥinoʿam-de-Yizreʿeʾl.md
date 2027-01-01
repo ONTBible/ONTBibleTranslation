@@ -1,4 +1,4 @@
-# ʾĂḥīnoʿam von Yizřəʿèʾl
+# ʾĂḥīnoʿam von YizřəʿÈʾl
 
 ## Aussprache
 
@@ -13,9 +13,9 @@
 
 (*ʾĂḥīnoʿam* / אֲחִינֹעַם) Dieser Name bedeutet „mein Bruder ist Wonne“. Auch die Frau von [[Shaʾul-fils-de-Qish|Shāʾūl]] trug ihn.
 
-## Eine Frau aus Yizřəʿèʾl
+## Eine Frau aus YizřəʿÈʾl
 
-[[Dawid|Dāwid]] heiratet sie, als er noch in der Wüste lebt, von [[Shaʾul-fils-de-Qish|Shāʾūl]] verfolgt. Ein einziger Vers erzählt es, gleich nach seiner Heirat mit [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1. Samuel* 25:43). Man kennt weder ihren Vater noch ihre Familie, nur ihre Stadt. Mehrere Orte heißen Yizřəʿèʾl. Einer davon liegt in den Bergen von [[Yehudah|Yəhūdāh]], in derselben Liste wie [[Karmel|Kařmèl]], die Stadt von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josua* 15:55-56). Vielleicht ist es ihrer.
+[[Dawid|Dāwid]] heiratet sie, als er noch in der Wüste lebt, von [[Shaʾul-fils-de-Qish|Shāʾūl]] verfolgt. Ein einziger Vers erzählt es, gleich nach seiner Heirat mit [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1. Samuel* 25:43). Man kennt weder ihren Vater noch ihre Familie, nur ihre Stadt. Mehrere Orte heißen YizřəʿÈʾl. Einer davon liegt in den Bergen von [[Yehudah|Yəhūdāh]], in derselben Liste wie [[Karmel|Kařmèl]], die Stadt von [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josua* 15:55-56). Vielleicht ist es ihrer.
 
 ## Verschleppt, dann zurückgeholt
 
@@ -48,3 +48,5 @@ Eine weitere Person trägt ihn.
 — · אֲחִינֹעַם
 
 Mehrere Personen tragen diesen Namen; die Nummer 293 gehört ihnen allen.
+
+Nature : personne

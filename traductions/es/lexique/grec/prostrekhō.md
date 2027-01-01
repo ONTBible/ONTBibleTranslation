@@ -14,7 +14,7 @@ Un hombre llega corriendo por el camino y cae de rodillas ante [[Yeshuaʿ-de-Nat
 
 Un poco antes lo había hecho una multitud entera. Al verlo, todos quedaron sobrecogidos, «*y*, prostrekhontes, *lo saludaban*» (*Marcos* 9:15).
 
-La tercera carrera va al lado de un carro. La **Řūaḥ** le ha dicho a [[Filippos-un-des-Sept|Filippos]] que lo alcance. «Prosdramōn, [[Filippos-un-des-Sept|Filippos]] *lo oyó leer al* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], *y dijo: ¿Acaso entiendes lo que lees?*» (*Hechos de los Apóstoles* 8:30). El hombre leía, pues, en voz alta.
+La tercera carrera va al lado de un carro. La **Řūaḥ** le ha dicho a [[Filippos-un-des-Sept|Filippos]] que lo alcance. «Prosdramōn, [[Filippos-un-des-Sept|Filippos]] *lo oyó leer al* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], *y dijo: ¿Acaso entiendes lo que lees?*» (*Hechos de los Apóstoles* 8:30). El hombre leía, pues, en voz alta.
 
 ## Cómo lo sabemos
 

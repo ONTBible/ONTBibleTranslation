@@ -15,7 +15,7 @@
 
 Bei der Familie von [[ʾAdoniqam|ʾĂdonīqām]] fügt die Liste ein Wort hinzu: Diese hier sind „*die Letzten*“ (*Esra* 8:13). Die anderen, 666 Männer, waren bei der ersten Rückkehr aus [[Bavel|Bāvèl]] aufgebrochen. Diese Gruppe war noch übrig.
 
-ʾĔlīfèlèt ist der erste ihrer drei Oberhäupter. Er führt sechzig Männer, zusammen mit [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] und [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+ʾĔlīfèlèt ist der erste ihrer drei Oberhäupter. Er führt sechzig Männer, zusammen mit [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl]] und [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh]].
 
 ## Derselbe Name
 
@@ -36,3 +36,5 @@ Drei weitere Personen tragen ihn.
 — · אֱלִיפֶלֶט
 
 Mehrere Personen tragen diesen Namen; die Nummer 467 gehört ihnen allen.
+
+Nature : personne

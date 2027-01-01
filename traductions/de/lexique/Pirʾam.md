@@ -27,3 +27,5 @@ Nach der Niederlage holt man ihn mit den anderen aus der Höhle von [[Maqqedah|M
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

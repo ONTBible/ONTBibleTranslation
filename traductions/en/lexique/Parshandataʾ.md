@@ -35,3 +35,5 @@ Brothers: [[Dalfon|Dalfōn]], [[ʾAspataʾ|ʾAspāthāʾ]], [[Porataʾ|Pōřāth
 ## Source
 
 6577 · פַּרְשַׁנְדָּתָא
+
+Nature : personne

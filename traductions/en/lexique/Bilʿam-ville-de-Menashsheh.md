@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Bilʿām* / בִּלְעָם). The town is spelled like [[Bilʿam|Bilʿām]], the man who was sent for to curse [[Yisraʾel|Yisřāʾél]]. But it is probably a short form of another name, *Yivləʿām* (יִבְלְעָם), which the town bears elsewhere.
+(*Bilʿām* / בִּלְעָם). The town is spelled like [[Bilʿam|Bilʿām]], the man who was sent for to curse [[Yisraʾel|YisřāʾÉl]]. But it is probably a short form of another name, *Yivləʿām* (יִבְלְעָם), which the town bears elsewhere.
 
 ## A town given away
 
@@ -21,7 +21,7 @@ The book of *Joshua* gives the same list. In this place, it names two other town
 
 Under its long name, the town is given to [[Menashsheh|Mənashshèh]], although it lies in the territory of [[Yissakhar|Yissākhāř]] (*Joshua* 17:11). The tribe does not manage to drive out its inhabitants (*Judges* 1:27).
 
-Near this town the flight of [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], **mèlèkh** of [[Yehudah|Yəhūdāh]], comes to its end. [[Yehuʾ|Yéhūʾ]] pursues him and shouts: “*Him too, strike him!*” He is struck in his chariot, “*at the ascent of [[Gur|Gūř]], which is near Yivləʿām*”. He flees on as far as [[Megiddo|Məgiddō]], and there he dies (*2 Kings* 9:27).
+Near this town the flight of [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], **mèlèkh** of [[Yehudah|Yəhūdāh]], comes to its end. [[Yehuʾ|Yéhūʾ]] pursues him and shouts: “*Him too, strike him!*” He is struck in his chariot, “*at the ascent of [[Gur|Gūř]], which is near Yivləʿām*”. He flees on as far as [[Megiddo|Məgiddō]], and there he dies (*2 Kings* 9:27).
 
 ## Where it is
 
@@ -42,3 +42,5 @@ The man with the same name: [[Bilʿam|Bilʿām]]. The place where the wounded ki
 1109 b · בִּלְעָם
 
 Number 1109 a is that of the man, [[Bilʿam|Bilʿām]]. Under the form *Yivləʿām*, the town has number 2991.
+
+Nature : lieu

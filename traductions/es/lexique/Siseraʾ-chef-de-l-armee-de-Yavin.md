@@ -15,7 +15,7 @@
 
 ## Novecientos carros
 
-Sīsəřāʾ es el **sař**, el jefe, del ejército de [[Yavin-maître-de-Siseraʾ|Yāvīn]], que reina en [[Ḥatsor|Ḥātsōř]]. Vive en [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Manda novecientos carros de hierro, y [[Yisraʾel|Yisřāʾél]] no tiene nada semejante. La opresión dura desde hace veinte años (*Jueces* 4:3).
+Sīsəřāʾ es el **sař**, el jefe, del ejército de [[Yavin-maître-de-Siseraʾ|Yāvīn]], que reina en [[Ḥatsor|Ḥātsōř]]. Vive en [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Manda novecientos carros de hierro, y [[Yisraʾel|YisřāʾÉl]] no tiene nada semejante. La opresión dura desde hace veinte años (*Jueces* 4:3).
 
 Una mujer, [[Devorah|Dəvōřāh]], imparte justicia bajo una palmera. Hace venir a [[Baraq|Bāřāq]] y le dice que reúna a diez mil hombres en el monte [[Tavor|Tāvōř]]. Él no quiere ir sin ella. Ella irá, responde, pero el honor no será para él: «*Es por mano de una mujer como **YHWH** entregará a Sīsəřāʾ*» (*Jueces* 4:9).
 
@@ -43,7 +43,7 @@ Las damas que la rodean la tranquilizan, y ella se lo repite. Están repartiendo
 
 ## Un nombre que no se olvida
 
-[[Shemuʾel|Shəmūʾél]] lo cita todavía en su último gran discurso al pueblo (*1 Samuel* 12:9). Un salmo pide a **ʾĔlohīm** que trate a otros enemigos como a él (*Salmos* 83:10 (83:9)).
+[[Shemuʾel|ShəmūʾÉl]] lo cita todavía en su último gran discurso al pueblo (*1 Samuel* 12:9). Un salmo pide a **ʾĔlohīm** que trate a otros enemigos como a él (*Salmos* 83:10 (83:9)).
 
 ## El mismo nombre
 
@@ -63,3 +63,5 @@ Otra persona lo lleva.
 — · סִיסְרָא
 
 Varias personas llevan este nombre; el número 5516 es el de todas ellas.
+
+Nature : personne

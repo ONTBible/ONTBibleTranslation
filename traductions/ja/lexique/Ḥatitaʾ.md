@@ -24,3 +24,5 @@
 ## Source
 
 2410 · חֲטִיטָא
+
+Nature : personne

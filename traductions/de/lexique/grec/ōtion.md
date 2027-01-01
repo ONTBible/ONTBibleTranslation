@@ -12,7 +12,7 @@ Der (*ōtion* / ὠτίον) ist das Ohr. Der Form nach bedeutet das Wort „kle
 
 Bei *Lukas* zeigen es zwei Verse. Einer von denen, die bei [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sind, schlägt dem Knecht des **kohén gādōl** das rechte Ohr ab, und dort steht *ous* (*Lukas* 22:50). Im nächsten Vers gebietet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] den Seinen Einhalt, „*und er berührte den* ōtiou *und heilte ihn*“ (*Lukas* 22:51). Alle drei Stellen, an denen das Wort steht, sprechen von diesem einen Ohr.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an allen 11 verglichenen Stellen dasselbe hebräische Wort wieder: (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). Das Hebräische hat eine schöne Wendung dafür, dass jemand ein Geheimnis offenbart: „**YHWH** *hatte das Ohr von* [[Shemuʾel|Shəmūʾél]] *aufgedeckt*“ (*1. Samuel* 9:15). Das Griechische behält dort *ōtion* bei.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an allen 11 verglichenen Stellen dasselbe hebräische Wort wieder: (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). Das Hebräische hat eine schöne Wendung dafür, dass jemand ein Geheimnis offenbart: „**YHWH** *hatte das Ohr von* [[Shemuʾel|ShəmūʾÉl]] *aufgedeckt*“ (*1. Samuel* 9:15). Das Griechische behält dort *ōtion* bei.
 
 ## Woher wir das wissen
 

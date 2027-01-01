@@ -42,3 +42,5 @@ Shammāʾ（シャㇺマーʾ）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]�
 — · שַׁמָּא
 
 この名を持つ人は何人もいます。8037番は、その全員に共通の番号です。
+
+Nature : personne

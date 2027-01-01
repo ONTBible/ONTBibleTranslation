@@ -13,13 +13,13 @@
 
 ## Registered by his name
 
-Yōshāh, son of [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], is one of those the text calls “*those who came by their names, leaders in their families*” (*1 Chronicles* 4:34 and 4:38). So there was a register, and Yōshāh was written in it.
+Yōshāh, son of [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh]], is one of those the text calls “*those who came by their names, leaders in their families*” (*1 Chronicles* 4:34 and 4:38). So there was a register, and Yōshāh was written in it.
 
 These leaders of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] were looking for grass for their flocks. They took by force a valley near [[Gedor-ville-de-Yehudah|Gədoř]] and settled there, “*for there was pasture there for their flock*” (*1 Chronicles* 4:41).
 
 ## See also
 
-House: [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], the father.
+House: [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsYāh]], the father.
 
 ## How we know this
 
@@ -30,3 +30,5 @@ House: [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], the father.
 ## Source
 
 3144 · יוֹשָׁה
+
+Nature : personne

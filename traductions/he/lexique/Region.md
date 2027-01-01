@@ -35,3 +35,5 @@
 ## Source
 
 G4484 · Ῥήγιον
+
+Nature : lieu

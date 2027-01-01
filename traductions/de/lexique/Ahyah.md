@@ -12,7 +12,7 @@
 
 Die aramäischen Fragmente von Qumran schreiben den Namen mit einem *h* am Anfang. Sie enthalten keine Vokale, und [[Hahyah|Hahyah]] ist die Lesart, die den Buchstaben am nächsten kommt. ==*Ahyah*, ohne das erste *h*, kommt von anderswo==: Es ist die Form, die die Manichäer in Zentralasien bewahrten, die das Buch noch Jahrhunderte später lasen.
 
-Der Talmud hat fast dieselbe. Er nennt [[Siḥon|Sīḥōn]] und [[ʿOg|ʿŌg]], zwei Könige, die [[Mosheh|Moshèh]] besiegt hat, „*Söhne von ʾĂḥiyyāh, Sohn von [[Shemiḥazah|Shamḥazaʾy]]*“. Man erkennt darin [[Shemiḥazah]], den Vater unserer beiden Brüder. ==Der Name hatte also in zwei Welten überlebt, die einander nicht lasen.== Die ONT behält beide Formen.
+Der Talmud hat fast dieselbe. Er nennt [[Siḥon|Sīḥōn]] und [[ʿOg|ʿŌg]], zwei Könige, die [[Mosheh|Moshèh]] besiegt hat, „*Söhne von ʾĂḥiYYāh, Sohn von [[Shemiḥazah|Shamḥazaʾy]]*“. Man erkennt darin [[Shemiḥazah]], den Vater unserer beiden Brüder. ==Der Name hatte also in zwei Welten überlebt, die einander nicht lasen.== Die ONT behält beide Formen.
 
 ## Zwei Lesarten, eine einzige Figur
 
@@ -38,3 +38,5 @@ Der Bruder: [[ʾOhyah]].
 Langue : araméen
 
 Das ist die Schreibweise von Qumran, die auch im Eintrag zu Hahyah steht: *Ahyah* ist die Form der Manichäer, in einer anderen Schrift. Der Name kommt in keinem Buch des hebräischen Textes vor: Er hat keine Nummer.
+
+Nature : personne

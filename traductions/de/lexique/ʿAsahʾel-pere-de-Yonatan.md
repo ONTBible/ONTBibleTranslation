@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, Vater von Yōnāthān
+# ʿĂsāhʾÉl, Vater von Yōnāthān
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) bedeutet „**ʾÉl** hat gemacht“. **ʾÉl** ist ein Name Gottes.
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) bedeutet „**ʾÉl** hat gemacht“. **ʾÉl** ist ein Name Gottes.
 
 ## Der Name eines Läufers
 
-Zur Zeit von [[Dawid|Dāwid]] lief ein Krieger namens [[ʿAsahʾel|ʿĂsāhʾél]] so schnell wie eine Gazelle (*2. Samuel* 2:18). Fünfhundert Jahre später ist sein Name in [[Yerushalayim|Yəřūshālayim]] noch in Gebrauch.
+Zur Zeit von [[Dawid|Dāwid]] lief ein Krieger namens [[ʿAsahʾel|ʿĂsāhʾÉl]] so schnell wie eine Gazelle (*2. Samuel* 2:18). Fünfhundert Jahre später ist sein Name in [[Yerushalayim|Yəřūshālayim]] noch in Gebrauch.
 
 Diesen hier kennt man nur durch seinen Sohn, [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]. Als die Menge beschließt, die Ehen mit fremden Frauen zu untersuchen, gehört dieser Sohn zu den vier Männern, die die Erzählung eigens nennt (*Esra* 10:15).
 
@@ -27,9 +27,9 @@ Der Sohn: [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]].
 
 Drei weitere Personen tragen ihn.
 
-- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾél, von Yəhōshāfāt gesandt]]
-- [[ʿAsahʾel|ʿĂsāhʾél, Sohn von Tsəřūyāh]]
-- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél, Aufseher unter Ḥizqiyyāhū]]
+- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾÉl, von Yəhōshāfāt gesandt]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, Sohn von Tsəřūyāh]]
+- [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · עֲשָׂהאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 6214 gehört ihnen allen.
+
+Nature : personne

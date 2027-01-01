@@ -35,3 +35,5 @@ Ses enfants : [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] et [[Baʿanaʾ-fil
 ## Source
 
 286 · אֲחִילוּד
+
+Nature : personne

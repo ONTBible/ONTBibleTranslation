@@ -26,3 +26,5 @@ Klēmēs es el único de esos compañeros al que se nombra. De los demás, [[Sha
 G2815 · Κλήμης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κλήμης.
+
+Nature : personne

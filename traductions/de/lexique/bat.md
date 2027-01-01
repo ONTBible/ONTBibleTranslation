@@ -33,7 +33,7 @@ In den langen Listen der *Genesis* kehrt ein Satz immer wieder: „*und er zeugt
 
 Manchmal kommt doch ein Name durch. Die letzte aus dem Haus von [[Lamekh-fils-de-Metoushael|Lèmèkh]] heißt [[Naʿămāh]], „*die Schwester von* [[Tuval-Qayin|Tūval-Qayin]]“ (4:22). Mehr sagt der Text nicht über sie.
 
-Eine andere bleibt ohne Namen, und doch vergisst man sie nicht. [[Yiftaḥ|Yiftāḥ]] hat vorschnell ein Gelübde abgelegt. Nun kommt sie aus dem Haus, ihm entgegen, mit Handtrommeln. „*Er hatte nur sie, weder Sohn noch* bath“ (*Richter* 11:34). Jedes Jahr werden die Töchter von [[Yisraʾel|Yisřāʾél]] vier Tage lang um sie weinen (11:40).
+Eine andere bleibt ohne Namen, und doch vergisst man sie nicht. [[Yiftaḥ|Yiftāḥ]] hat vorschnell ein Gelübde abgelegt. Nun kommt sie aus dem Haus, ihm entgegen, mit Handtrommeln. „*Er hatte nur sie, weder Sohn noch* bath“ (*Richter* 11:34). Jedes Jahr werden die Töchter von [[Yisraʾel|YisřāʾÉl]] vier Tage lang um sie weinen (11:40).
 
 ## Fünf Schwestern
 
@@ -71,7 +71,7 @@ Es gibt noch ein anderes *bath*, ein Maß für Öl oder Wein (*Jesaja* 5:10). Es
 
 ## Formes
 
-bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+bat · bat-tishʿim shanah
 
 ## Source
 

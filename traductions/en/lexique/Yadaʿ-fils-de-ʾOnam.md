@@ -32,3 +32,5 @@ Children: [[Yeter-fils-de-Yadaʿ|Yèthèř]] and [[Yonatan-fils-de-Yadaʿ|Yōnā
 ## Source
 
 3047 · יָדָע
+
+Nature : personne

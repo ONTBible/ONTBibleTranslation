@@ -14,13 +14,13 @@
 
 ## Die Stadt einer Mutter
 
-Der Name steht nur einmal da. [[Yehoyaqim|Yəhōyāqīm]] wird mit fünfundzwanzig Jahren König von [[Yehudah|Yəhūdāh]]. Da nennt der Text den Namen seiner Mutter: [[Zevudah|Zəvūdāh]], „*Tochter von [[Pedayah-pere-de-Zevudah|Pədāyāh]], aus Řūmāh*“ (*2. Könige* 23:36).
+Der Name steht nur einmal da. [[Yehoyaqim|Yəhōyāqīm]] wird mit fünfundzwanzig Jahren König von [[Yehudah|Yəhūdāh]]. Da nennt der Text den Namen seiner Mutter: [[Zevudah|Zəvūdāh]], „*Tochter von [[Pedayah-pere-de-Zevudah|PədāYāh]], aus Řūmāh*“ (*2. Könige* 23:36).
 
 Man weiß nicht, wo das war. Man hat einen Ort bei [[Shekhem|Shəkhèm]] vorgeschlagen, einen anderen in [[Galil|Gālīl]] oder eine Stadt in [[Yehudah|Yəhūdāh]] mit fast demselben Namen, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]. Der Text entscheidet es nicht.
 
 ## Siehe auch
 
-Die Leute von dort: [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh]]. Der Sohn: [[Yehoyaqim|Yəhōyāqīm]].
+Die Leute von dort: [[Pedayah-pere-de-Zevudah|PədāYāh]], [[Zevudah|Zəvūdāh]]. Der Sohn: [[Yehoyaqim|Yəhōyāqīm]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Leute von dort: [[Pedayah-pere-de-Zevudah|Pədāyāh]], [[Zevudah|Zəvūdāh
 ## Source
 
 7316 · רוּמָה
+
+Nature : lieu

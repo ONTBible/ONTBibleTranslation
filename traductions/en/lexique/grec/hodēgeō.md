@@ -13,7 +13,7 @@ To walk ahead of someone who does not know the road, or who does not see it: tha
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it 7 times out of 10 for (*nāḥāh* / נָחָה | *hodēgeō* / ὁδηγέω), to lead. After the sea, they sing to **YHWH**: “*You have led by your* **ḥèsèd** *this people that you bought back*” (*Exodus* 15:13).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks: “*Can a blind man* hodēgein *a blind man? Will they not both fall into a hole?*” (*Luke* 6:39). [[Le-ministre-venu-de-Kush|The minister from Kūsh]] is reading [[Yeshaʿyahu|Yəshaʿyāhū]] on the road home. He is asked whether he understands, and he answers: “*How could I, if no one guides me?*” (*Acts of the Apostles* 8:31). The **Řūaḥ** of truth “*will guide you in all the truth*” (*John* 16:13). And the Lamb will lead his own “*to springs of the waters of life*” (*Revelation* 7:17).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks: “*Can a blind man* hodēgein *a blind man? Will they not both fall into a hole?*” (*Luke* 6:39). [[Le-ministre-venu-de-Kush|The minister from Kūsh]] is reading [[Yeshaʿyahu|YəshaʿYāhū]] on the road home. He is asked whether he understands, and he answers: “*How could I, if no one guides me?*” (*Acts of the Apostles* 8:31). The **Řūaḥ** of truth “*will guide you in all the truth*” (*John* 16:13). And the Lamb will lead his own “*to springs of the waters of life*” (*Revelation* 7:17).
 
 ## How we know this
 

@@ -22,7 +22,7 @@ Two main Hebrew words lie under the Greek of the Septuagint, the translation of 
 
 ### What dries up
 
-It is *ḥātsīř* that you read in [[Yeshaʿyahu|Yəshaʿyāhū]]: “*All* **bāsāř** *is* ḥātsīř” (*Isaiah* 40:6). The letter of [[Kefaʾ|Kéfāʾ]] quotes this passage: “*All* **bāsāř** *is like* khortos […] *the* khortos *has dried up, and the flower has fallen*” (*1 Peter* 1:24).
+It is *ḥātsīř* that you read in [[Yeshaʿyahu|YəshaʿYāhū]]: “*All* **bāsāř** *is* ḥātsīř” (*Isaiah* 40:6). The letter of [[Kefaʾ|Kéfāʾ]] quotes this passage: “*All* **bāsāř** *is like* khortos […] *the* khortos *has dried up, and the flower has fallen*” (*1 Peter* 1:24).
 
 Elsewhere, the grass of the fields is here today, and tomorrow it is thrown into the oven. Yet **ʾĔlohīm** clothes it (*Matthew* 6:30).
 

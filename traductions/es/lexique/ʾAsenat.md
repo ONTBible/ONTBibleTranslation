@@ -23,7 +23,7 @@ Ella viene de una casa importante: su padre es **kohén** de la ciudad de [[ʾOn
 
 ʾĀsənath da a luz a dos niños «*antes de que viniera el año del hambre*» (*Génesis* 41:50). Es [[Yosef-fils-de-Yaʿaqov|Yōséf]] quien elige sus nombres. El mayor, [[Menashsheh-fils-de-Yosef|Mənashshèh]], le ha hecho olvidar su pena. El segundo, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], dice que ha dado fruto en el país de su desgracia.
 
-==Dos tribus de [[Yisraʾel|Yisřāʾél]] descienden así de una mujer de [[Mitsrayim|Mitsřayim]].== Cuando la familia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] llega a su vez, la lista nombra todavía a ʾĀsənath y a su padre (*Génesis* 46:20).
+==Dos tribus de [[Yisraʾel|YisřāʾÉl]] descienden así de una mujer de [[Mitsrayim|Mitsřayim]].== Cuando la familia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] llega a su vez, la lista nombra todavía a ʾĀsənath y a su padre (*Génesis* 46:20).
 
 ## Ver también
 
@@ -42,3 +42,5 @@ Sus hijos: [[Menashsheh-fils-de-Yosef|Mənashshèh]] y [[ʾEfrayim-fils-de-Yosef
 ## Source
 
 621 · אָסְנַת
+
+Nature : personne

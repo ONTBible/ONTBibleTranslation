@@ -17,7 +17,7 @@ Le livre des *Juges* l'appelle autrement : Timnath Ḥèřès (*Timnath Ḥèř�
 
 ## Le dernier servi
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a conduit [[Yisraʾel|Yisřāʾél]] dans le pays. Il partage la terre entre les tribus. ==Quand tout le monde a reçu sa part, le peuple lui en donne une à lui== (*Josué* 19:49). **YHWH** l'a ordonné ainsi (*Josué* 19:50).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a conduit [[Yisraʾel|YisřāʾÉl]] dans le pays. Il partage la terre entre les tribus. ==Quand tout le monde a reçu sa part, le peuple lui en donne une à lui== (*Josué* 19:49). **YHWH** l'a ordonné ainsi (*Josué* 19:50).
 
 Il choisit cette ville, dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. « *Il bâtit la ville et il y habita* » (*Josué* 19:50).
 
@@ -25,7 +25,7 @@ Il choisit cette ville, dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. « *Il b�
 
 Il meurt à cent dix ans. On l'enterre sur sa terre, à Timnath Sèřaḥ, « *au septentrion du mont [[Gaʿash|Gāʿash]]* » (*Josué* 24:29-30 ; *Juges* 2:8-9).
 
-L'ancienne traduction grecque ajoute un détail. À Timnath Sèřaḥ, on a déposé les couteaux de pierre avec lesquels [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait circoncis les fils d'[[Yisraʾel|Yisřāʾél]].
+L'ancienne traduction grecque ajoute un détail. À Timnath Sèřaḥ, on a déposé les couteaux de pierre avec lesquels [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait circoncis les fils d'[[Yisraʾel|YisřāʾÉl]].
 
 ## Où elle se trouve
 
@@ -45,3 +45,5 @@ Celui qui y repose : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. La montagne voisin
 ## Source
 
 8556 · תִּמְנַת סֶרַח
+
+Nature : lieu

@@ -13,7 +13,7 @@
 
 ## A line in the travel log
 
-On the desert road, [[Yisraʾel|Yisřāʾél]] comes from [[Taḥat-etape-du-desert|Taḥath]] and camps at Tāřaḥ. Then “*they set out from Tāřaḥ, and they camped at [[Mitqah|Mithqāh]]*” (*Numbers* 33:28).
+On the desert road, [[Yisraʾel|YisřāʾÉl]] comes from [[Taḥat-etape-du-desert|Taḥath]] and camps at Tāřaḥ. Then “*they set out from Tāřaḥ, and they camped at [[Mitqah|Mithqāh]]*” (*Numbers* 33:28).
 
 That is all. The book does not say how many days they stayed there, nor why the place bears the name of a man. Nothing connects it with the father of [[ʾAvraham|ʾAvřāhām]]. The place has not been found.
 
@@ -31,3 +31,5 @@ The stop before: [[Taḥat-etape-du-desert|Taḥath]]. The man with the same nam
 — · תָּרַח
 
 The number 8646 is also used for [[Teraḥ|Tèřaḥ]], the father of [[ʾAvraham|ʾAvřāhām]].
+
+Nature : lieu

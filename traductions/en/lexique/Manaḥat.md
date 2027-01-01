@@ -40,3 +40,5 @@ Brothers: [[ʿAlwan|ʿAlwān]], [[ʿEval|ʿÉvāl]], [[Shefo|Shəfō]] and [[ʾO
 — · מָנַחַת
 
 Several people bear this name; the number 4506 belongs to all of them.
+
+Nature : personne · lieu

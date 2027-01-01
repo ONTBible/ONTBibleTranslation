@@ -1,4 +1,4 @@
-# Shəkhanyāh, Sohn von Yaḥăzīʾél
+# ShəkhanYāh, Sohn von YaḥăzīʾÉl
 
 ## Aussprache
 
@@ -12,22 +12,22 @@
 
 ## Der **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) bedeutet „Yāh hat seine Wohnung genommen“. Yāh ist eine Kurzform von **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) bedeutet „Yāh hat seine Wohnung genommen“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Die größte Gruppe
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zählt die Männer jeder Familie, die mit ihm aus [[Bavel|Bāvèl]] heimkehrt. ==Die Familie von Shəkhanyāh stellt dreihundert: Keine andere hat so viele== (*Esra* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] zählt die Männer jeder Familie, die mit ihm aus [[Bavel|Bāvèl]] heimkehrt. ==Die Familie von ShəkhanYāh stellt dreihundert: Keine andere hat so viele== (*Esra* 8:5).
 
-Der Vers nennt ihn Sohn von [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. Aber es kann sein, dass Shəkhanyāh nur der Name der Familie ist und dass der Name des Oberhaupts aus dem Satz verschwunden ist. Zwei Verse weiter oben wird ein anderer [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] genannt, auch er ohne den Namen eines Oberhaupts.
+Der Vers nennt ihn Sohn von [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl]]. Aber es kann sein, dass ShəkhanYāh nur der Name der Familie ist und dass der Name des Oberhaupts aus dem Satz verschwunden ist. Zwei Verse weiter oben wird ein anderer [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh]] genannt, auch er ohne den Namen eines Oberhaupts.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, Nachkomme von Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, Sohn von ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, Sohn von Yəḥīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, zusammen mit Pařʿosh genannt]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, Nachkomme von Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, Sohn von ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh, Sohn von YəḥīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, zusammen mit Pařʿosh genannt]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁכַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7935 gehört ihnen allen.
+
+Nature : personne

@@ -52,3 +52,5 @@ G3138 · Μᾶρκος
 G2491 · Ἰωάννης
 
 This name comes to us only from the Greek of the New Testament: Μάρκος.
+
+Nature : personne

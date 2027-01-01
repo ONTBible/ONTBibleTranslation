@@ -1,4 +1,4 @@
-# ʿOmřī, mèlèkh de Yisřāʾél
+# ʿOmřī, mèlèkh de YisřāʾÉl
 
 ## Pronunciación
 
@@ -14,7 +14,7 @@
 
 ## Elegido por los soldados
 
-ʿOmřī es el general del ejército de [[Yisraʾel|Yisřāʾél]]. Acampa con sus hombres delante de [[Gibbeton|Gibbəthōn]], una ciudad de los [[Pelishtim|Pəlishtīm]]. Se enteran de que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, ha matado al **mèlèkh** en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Ese mismo día, en pleno campamento, los soldados hacen de ʿOmřī su **mèlèkh** (*1 Reyes* 16:16).
+ʿOmřī es el general del ejército de [[Yisraʾel|YisřāʾÉl]]. Acampa con sus hombres delante de [[Gibbeton|Gibbəthōn]], una ciudad de los [[Pelishtim|Pəlishtīm]]. Se enteran de que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, ha matado al **mèlèkh** en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Ese mismo día, en pleno campamento, los soldados hacen de ʿOmřī su **mèlèkh** (*1 Reyes* 16:16).
 
 Levanta el sitio y marcha sobre [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. La ciudad cae. [[Zimri-melekh-pendant-sept-jours|Zimřī]] arde con el palacio.
 
@@ -28,7 +28,7 @@ Según las fechas, esta división duró varios años. [[Zimri-melekh-pendant-sep
 
 Durante seis años, ʿOmřī reina en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Luego se da una capital nueva.
 
-Elige una montaña y se la compra a su dueño, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos *kikkāř* de plata. Un *kikkāř* pesa más de treinta kilos. ==Construye en ella una ciudad y la llama [[Shomron|Shoməřōn]], por el nombre del vendedor== (*1 Reyes* 16:24). Los **məlākhīm** de [[Yisraʾel|Yisřāʾél]] reinarán en ella hasta el fin del país, y allí lo entierran.
+Elige una montaña y se la compra a su dueño, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos *kikkāř* de plata. Un *kikkāř* pesa más de treinta kilos. ==Construye en ella una ciudad y la llama [[Shomron|Shoməřōn]], por el nombre del vendedor== (*1 Reyes* 16:24). Los **məlākhīm** de [[Yisraʾel|YisřāʾÉl]] reinarán en ella hasta el fin del país, y allí lo entierran.
 
 ## Lo que el libro recuerda de él
 
@@ -38,7 +38,7 @@ Su hijo [[ʾAḥʾav|ʾAḥʾāv]] le sucede. El texto dirá de él lo mismo, en
 
 ## Hasta Yəřūshālayim
 
-Su familia entra también en la casa de [[Dawid|Dāwid]]. A [[ʿAtalyah|ʿĂthalyāhū]], madre de un **mèlèkh** de [[Yehudah|Yəhūdāh]], se la llama «*hija de ʿOmřī*» (*2 Reyes* 8:26). Otro versículo dice que el marido se había casado con una hija de [[ʾAḥʾav|ʾAḥʾāv]] (*2 Reyes* 8:18). Sería, pues, la nieta de ʿOmřī: en hebreo, «hija» también puede decir eso.
+Su familia entra también en la casa de [[Dawid|Dāwid]]. A [[ʿAtalyah|ʿĂthalYāhū]], madre de un **mèlèkh** de [[Yehudah|Yəhūdāh]], se la llama «*hija de ʿOmřī*» (*2 Reyes* 8:26). Otro versículo dice que el marido se había casado con una hija de [[ʾAḥʾav|ʾAḥʾāv]] (*2 Reyes* 8:18). Sería, pues, la nieta de ʿOmřī: en hebreo, «hija» también puede decir eso.
 
 Más de un siglo después de su muerte, todavía se habla de él. El **nāvīʾ** [[Mikhah|Mīkhāh]] reprocha a la gente de su tiempo que guarde «*las reglas de ʿOmřī*» y que haga como la casa de [[ʾAḥʾav|ʾAḥʾāv]] (*Miqueas* 6:16).
 
@@ -52,7 +52,7 @@ Otras tres personas lo llevan.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, hijo de ʾImřī]]
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, hijo de Bèkhèř]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, hijo de Mīkhāʾél]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, hijo de MīkhāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -67,3 +67,5 @@ Otras tres personas lo llevan.
 — · עׇמְרִי
 
 Varias personas llevan este nombre; el número 6018 es el de todas ellas.
+
+Nature : personne

@@ -16,7 +16,7 @@ En griego antiguo, el (*khoiros* / χοῖρος) es el cerdo joven, el que se o
 
 ### Fuera de lo permitido
 
-Para [[Yisraʾel|Yisřāʾél]], el *ḥăzīř*, el cerdo, sí tiene la pezuña partida, pero no rumia: «*es impuro para ustedes*» (*Levítico* 11:7). Cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se encuentra con una gran manada «*de* khoirōn» que pasta cerca del monte (*Marcos* 5:11), estamos, pues, entre gente que los cría.
+Para [[Yisraʾel|YisřāʾÉl]], el *ḥăzīř*, el cerdo, sí tiene la pezuña partida, pero no rumia: «*es impuro para ustedes*» (*Levítico* 11:7). Cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se encuentra con una gran manada «*de* khoirōn» que pasta cerca del monte (*Marcos* 5:11), estamos, pues, entre gente que los cría.
 
 Las **řūaḥ** impuras piden entrar en ellos. Él lo permite, y la manada se lanza al mar, «*unos dos mil*» animales (*Marcos* 5:13).
 

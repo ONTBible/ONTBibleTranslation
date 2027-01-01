@@ -48,7 +48,7 @@ In der Mehrzahl, *yāmīm*, meint das Wort die Dauer eines Lebens: „*alle Tage
 
 ## Formes
 
-yom · be-yom · yamim · yāmīm
+yom · be-yom
 
 ## Source
 

@@ -10,7 +10,7 @@
 
 A man asks what he must do, and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reminds him of the commandments. He answers: “*Teacher, all this I have kept since my* neotētos” (*Mark* 10:20). (*Neotēs* / νεότης) is youth, the time when a person is *neos*.
 
-“Since my youth” is a turn of phrase that Hebrew knows well. The Septuagint, the Greek translation of the Hebrew Bible, translates (*nəʿūřīm* / נְעוּרִים | *neotēs* / νεότης) this way in 29 of the 38 uses compared. [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] says in the same way that he has feared **YHWH** “*mi-nəʿuřāy*”, since his youth (*1 Kings* 18:12).
+“Since my youth” is a turn of phrase that Hebrew knows well. The Septuagint, the Greek translation of the Hebrew Bible, translates (*nəʿūřīm* / נְעוּרִים | *neotēs* / νεότης) this way in 29 of the 38 uses compared. [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] says in the same way that he has feared **YHWH** “*mi-nəʿuřāy*”, since his youth (*1 Kings* 18:12).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses it before King [[Agrippas]] to say that his life is known to all the [[Ioudaioi|Yəhūdīm]] (*Acts of the Apostles* 26:4). And [[Timoteos|Timotheos]] receives this advice: “*Let no one despise your* neotētos” (*1 Timothy* 4:12).
 

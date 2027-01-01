@@ -14,7 +14,7 @@
 
 ## Le troisième sort
 
-Ḥāřim est **kohén** : il sert à l'autel. Au temps de [[Dawid|Dāwid]], on répartit les familles comme la sienne en vingt-quatre tours. Le sort lui donne le troisième, après [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]] (*1 Chroniques* 24:8).
+Ḥāřim est **kohén** : il sert à l'autel. Au temps de [[Dawid|Dāwid]], on répartit les familles comme la sienne en vingt-quatre tours. Le sort lui donne le troisième, après [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh]] (*1 Chroniques* 24:8).
 
 ## Mille dix-sept
 
@@ -22,9 +22,9 @@ La famille traverse l'exil. Au retour de [[Bavel|Bāvèl]], on compte mille dix-
 
 ## Une liste d'hommes mariés
 
-Plus tard, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait dresser la liste des hommes qui ont épousé des femmes d'autres peuples. Cinq d'entre eux sont des fils de Ḥāřim : [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
+Plus tard, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait dresser la liste des hommes qui ont épousé des femmes d'autres peuples. Cinq d'entre eux sont des fils de Ḥāřim : [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliYYāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziYYāh]] (*Esdras* 10:21).
 
-Dix versets plus loin, le nom de Ḥāřim revient avec d'autres hommes (*Esdras* 10:31). Mais la liste en est alors aux simples gens de [[Yisraʾel|Yisřāʾél]], et non plus aux **kohănīm**. Il s'agit sans doute d'une autre famille. Le retour de [[Bavel|Bāvèl]] en connaît bien deux qui portent ce nom.
+Dix versets plus loin, le nom de Ḥāřim revient avec d'autres hommes (*Esdras* 10:31). Mais la liste en est alors aux simples gens de [[Yisraʾel|YisřāʾÉl]], et non plus aux **kohănīm**. Il s'agit sans doute d'une autre famille. Le retour de [[Bavel|Bāvèl]] en connaît bien deux qui portent ce nom.
 
 ## Le même nom
 
@@ -32,7 +32,7 @@ Trois autres personnes le portent.
 
 - [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim, ancêtre de 320 hommes revenus]]
 - [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim, chef du peuple qui signe l'engagement]]
-- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, père de Malkiyyāh]]
+- [[Ḥarim-pere-de-Malkiyyah|Ḥāřim, père de MalkiYYāh]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Trois autres personnes le portent.
 — · חָרִם
 
 Plusieurs personnes portent ce nom ; le numéro 2766 est le leur à toutes.
+
+Nature : personne

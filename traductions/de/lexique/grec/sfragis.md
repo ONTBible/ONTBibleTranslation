@@ -16,7 +16,7 @@ Ein gravierter Stein, in einen Ring gefasst, drückt sich in eine weiche Masse. 
 
 ### Ein Name, in den Stein graviert
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur wenige Stellen vergleichen: sechs. An fünf davon steht im Hebräischen (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), das Siegel. Auf den Steinen am Gewand des **kohén** sind die Namen der Söhne von [[Yisraʾel|Yisřāʾél]] eingraviert, so wie man ein Siegel graviert (*Exodus* 28:21). ==Das Siegel trägt einen **shém**.==
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich nur wenige Stellen vergleichen: sechs. An fünf davon steht im Hebräischen (*ḥōthām* / חֹותָם | *sfragis* / σφραγίς), das Siegel. Auf den Steinen am Gewand des **kohén** sind die Namen der Söhne von [[Yisraʾel|YisřāʾÉl]] eingraviert, so wie man ein Siegel graviert (*Exodus* 28:21). ==Das Siegel trägt einen **shém**.==
 
 Die Offenbarung zeigt einen **malʾākh**, der „*die* sfragis des *lebendigen* **ʾĔlohīm**“ hält (*Offenbarung* 7:2). Der Abdruck wird dann auf Stirnen gesetzt.
 

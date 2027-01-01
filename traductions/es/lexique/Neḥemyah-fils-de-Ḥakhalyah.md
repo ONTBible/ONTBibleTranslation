@@ -1,4 +1,4 @@
-# Nəḥèmyāh, hijo de Ḥăkhalyāh
+# NəḥèmYāh, hijo de ḤăkhalYāh
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) — de **nāḥam**, y de *-yah*, **YHWH**: ==Yāh consuela==, o ==Yāh ha consolado==. **nāḥam** no es un consuelo superficial: es ==ser alcanzado en lo más hondo de uno mismo, y retomar las cosas desde ahí==. El libro que lleva este nombre se abre con unos muros derribados y un hombre que llora.
+(*NəḥèmYāh* / נְחֶמְיָה) — de **nāḥam**, y de *-yah*, **YHWH**: ==Yāh consuela==, o ==Yāh ha consolado==. **nāḥam** no es un consuelo superficial: es ==ser alcanzado en lo más hondo de uno mismo, y retomar las cosas desde ahí==. El libro que lleva este nombre se abre con unos muros derribados y un hombre que llora.
 
 ## El hombre y su libro
 
-El libro comienza por su nombre: *divřé Nəḥèmyāh bèn [[Ḥakhalyah|Ḥăkhalyāh]]*, ==las palabras de Nəḥèmyāh, hijo de [[Ḥakhalyah|Ḥăkhalyāh]]== (*Nehemías* 1:1). Por eso se dice «el libro de Nəḥèmyāh»: en él habla a menudo en primera persona, y es él quien cuenta.
+El libro comienza por su nombre: *divřé NəḥèmYāh bèn [[Ḥakhalyah|ḤăkhalYāh]]*, ==las palabras de NəḥèmYāh, hijo de [[Ḥakhalyah|ḤăkhalYāh]]== (*Nehemías* 1:1). Por eso se dice «el libro de NəḥèmYāh»: en él habla a menudo en primera persona, y es él quien cuenta.
 
 El texto le da dos títulos del gobierno de [[Pāřas]]: *ha-tiřshāthāʾ*, el título de un gobernador en el reino de [[Paras|Pāřas]], cuyo origen se discute (8:9; 10:2 (10:1)), y *ha-pèḥāh*, el gobernador (12:26).
 
@@ -51,7 +51,7 @@ Es gobernador doce años, y no come el pan del gobernador. Los anteriores a él 
 
 ## La alegría
 
-Se lee la *tōřāh* ante todo el pueblo, y el pueblo llora al oírla. Nəḥèmyāh, el gobernador, con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el **kohén** y escriba: ==este día está consagrado a **YHWH**; no estén de duelo, no lloren==. Vayan a comer, beban, envíen porciones a quien no tiene nada preparado, ==porque la alegría de **YHWH** es la fuerza de ustedes== (8:9-10).
+Se lee la *tōřāh* ante todo el pueblo, y el pueblo llora al oírla. NəḥèmYāh, el gobernador, con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el **kohén** y escriba: ==este día está consagrado a **YHWH**; no estén de duelo, no lloren==. Vayan a comer, beban, envíen porciones a quien no tiene nada preparado, ==porque la alegría de **YHWH** es la fuerza de ustedes== (8:9-10).
 
 El hombre que había llorado días enteros en [[Shushan|Shūshan]] detiene el llanto de todo un pueblo.
 
@@ -59,7 +59,7 @@ El libro termina con su voz: ==acuérdate de mí, mi **ʾĔlohīm**, para el **t
 
 ## Ver también
 
-El mismo **shém**: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], vuelto del exilio casi un siglo antes. Otro [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]] más, hijo de [[ʿAzbuq|ʿAzbūq]], jefe de medio distrito de [[Bet-Tsur|Béth-Tsūř]], repara el muro ==hasta enfrente de las tumbas de [[Dāwid]]== (*Nehemías* 3:16).
+El mismo **shém**: [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], vuelto del exilio casi un siglo antes. Otro [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]] más, hijo de [[ʿAzbuq|ʿAzbūq]], jefe de medio distrito de [[Bet-Tsur|Béth-Tsūř]], repara el muro ==hasta enfrente de las tumbas de [[Dāwid]]== (*Nehemías* 3:16).
 
 Su hermano: [[Ḥănānī]]. Su pueblo y su ciudad: [[Yehudah|Yəhūdāh]], [[Yerushalayim|Yəřūshālayim]]. El reino al que sirve: [[Pāřas]].
 
@@ -71,8 +71,8 @@ Lo que el nombre lleva: **nāḥam**.
 
 Otras dos personas lo llevan.
 
-- [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh, hijo de ʿAzbūq]]
-- [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh, venido con Zəřubbāvèl]]
+- [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh, hijo de ʿAzbūq]]
+- [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh, venido con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -86,3 +86,5 @@ Otras dos personas lo llevan.
 — · נְחֶמְיָה
 
 Varias personas llevan este nombre; el número 5166 es el de todas ellas.
+
+Nature : personne

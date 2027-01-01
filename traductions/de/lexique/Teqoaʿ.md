@@ -19,7 +19,7 @@ In den Bergen von [[Yehudah|Yəhūdāh]], etwa acht Kilometer südlich von [[Bei
 
 ## Was der Text daraus macht
 
-==Es ist das Dorf von [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== Das Buch beginnt so: *Worte von [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], der unter den noqədīm von Təqōaʿ war* (*Amos* 1:1). Das Wort *noqéd* steht nur zweimal in der hebräischen Bibel: hier und für [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], König von [[Mōʾāv]], der dem König von [[Yisraʾel|Yisřāʾél]] hunderttausend Lämmer zahlte (*2. Könige* 3:4). Es bezeichnet den Viehzüchter, vielleicht den Herrn über Herden; der Text sagt es nicht genauer. Das Akkadische hat dasselbe Wort, *nāqidu*: der Hirte, der das Vieh eines Besitzers hütet und den man in Ugarit auch in einer Liste von Berufen findet.
+==Es ist das Dorf von [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== Das Buch beginnt so: *Worte von [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], der unter den noqədīm von Təqōaʿ war* (*Amos* 1:1). Das Wort *noqéd* steht nur zweimal in der hebräischen Bibel: hier und für [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], König von [[Mōʾāv]], der dem König von [[Yisraʾel|YisřāʾÉl]] hunderttausend Lämmer zahlte (*2. Könige* 3:4). Es bezeichnet den Viehzüchter, vielleicht den Herrn über Herden; der Text sagt es nicht genauer. Das Akkadische hat dasselbe Wort, *nāqidu*: der Hirte, der das Vieh eines Besitzers hütet und den man in Ugarit auch in einer Liste von Berufen findet.
 
 Als man [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] aus [[Bet-ʾEl|Béth-ʾÉl]] fortjagt, schickt man ihn in dieses Land zurück, und von dort, sagt er, ist er weggenommen worden: ==**YHWH** hat mich hinter der Herde weggenommen== (*Amos* 7:15).
 
@@ -35,13 +35,13 @@ Der König verspricht seinen Schutz. Da wendet sie die Geschichte gegen ihn: ==W
 
 ### Die Station in der Wüste
 
-Ein Bündnis zieht gegen [[Yehoshafat|Yəhōshāfāt]] heran. Am Morgen rückt das Heer zur ==Wüste von Təqōaʿ== aus, und der König steht da: *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==stützt euch auf **YHWH**, und ihr werdet festgehalten== (*2. Chronik* 20:20). Das ist das Wortspiel, das [[Yeshaʿyahu|Yəshaʿyāhū]] an [[ʾĀḥāz]] gerichtet hatte, aus der Wurzel von **ʾĕmūnāh**. Dann stellt er Sänger an die Spitze des Heeres, die sagen: ==Preist **YHWH**, denn sein **ḥèsèd** ist für den **ʿōlām**== (20:21).
+Ein Bündnis zieht gegen [[Yehoshafat|Yəhōshāfāt]] heran. Am Morgen rückt das Heer zur ==Wüste von Təqōaʿ== aus, und der König steht da: *haʾămīnū ba-YHWH ... wə-théʾāménū* — ==stützt euch auf **YHWH**, und ihr werdet festgehalten== (*2. Chronik* 20:20). Das ist das Wortspiel, das [[Yeshaʿyahu|YəshaʿYāhū]] an [[ʾĀḥāz]] gerichtet hatte, aus der Wurzel von **ʾĕmūnāh**. Dann stellt er Sänger an die Spitze des Heeres, die sagen: ==Preist **YHWH**, denn sein **ḥèsèd** ist für den **ʿōlām**== (20:21).
 
 ## Siehe auch
 
 Die von dort kommen: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] und die Frau aus *2. Samuel* 14. Die dort vorbeikommen: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-Die Orte in der Nähe: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]], wo [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] von [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]] fortgejagt wird.
+Die Orte in der Nähe: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]], wo [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] von [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh]] fortgejagt wird.
 
 Dieselbe Bewegung, *tāqaʿ*: der Pflock von [[ʾÈlyāqīm]].
 
@@ -57,3 +57,5 @@ Dieselbe Bewegung, *tāqaʿ*: der Pflock von [[ʾÈlyāqīm]].
 8620 · תְּקוֹעַ
 
 Die Leute von Təqōaʿ haben ihre eigene Nummer, 8621: *ha-Təqōʿī*, der Tekoiter.
+
+Nature : lieu

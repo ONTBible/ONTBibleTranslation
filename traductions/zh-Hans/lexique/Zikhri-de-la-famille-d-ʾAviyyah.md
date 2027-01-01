@@ -1,4 +1,4 @@
-# ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）
+# ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）
 
 ## 读音
 
@@ -13,9 +13,9 @@
 
 ## 一个长久的家族
 
-大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，Zikhřī（济赫哩¯）是 [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（阿˘维伊雅¯°）家族的首领（*尼希米记* 12:17）。从 [[Dawid|Dāwid]]（达¯威德）时代起，就有一组 **kohănīm**（科哈˘尼¯姆）用这个名字：他们抽到第八个班次（*历代志上* 24:10）。
+大 **kohén**（科亥恩） [[Yoyaqim|Yōyāqīm]]（约¯雅¯季¯姆）的时代，Zikhřī（济赫哩¯）是 [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]]（阿˘维伊雅¯°）家族的首领（*尼希米记* 12:17）。从 [[Dawid|Dāwid]]（达¯威德）时代起，就有一组 **kohănīm**（科哈˘尼¯姆）用这个名字：他们抽到第八个班次（*历代志上* 24:10）。
 
-几百年后，[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]（阿˘维伊雅¯°）这一组还在供职。后来在 [[Yarden|Yařdén]]（雅尔代恩）河里让人浸入水中的 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩），他的父亲就是这一组的人（*路加福音* 1:5）。
+几百年后，[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]（阿˘维伊雅¯°）这一组还在供职。后来在 [[Yarden|Yařdén]]（雅尔代恩）河里让人浸入水中的 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩），他的父亲就是这一组的人（*路加福音* 1:5）。
 
 ## 同名的人
 
@@ -30,8 +30,8 @@
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -45,3 +45,5 @@
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

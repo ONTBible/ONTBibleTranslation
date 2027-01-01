@@ -34,7 +34,7 @@ Sa maison : [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] son père.
 Deux autres personnes le portent.
 
 - [[Mattan-kohen-du-Baʿal|Mattān, kohén du Baʿal]]
-- [[Mattan-pere-de-Shefatyah|Mattān, père de Shəfatyāh]]
+- [[Mattan-pere-de-Shefatyah|Mattān, père de ShəfatYāh]]
 
 ## D'où nous le savons
 
@@ -48,3 +48,5 @@ Deux autres personnes le portent.
 G3157 · Ματθάν
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

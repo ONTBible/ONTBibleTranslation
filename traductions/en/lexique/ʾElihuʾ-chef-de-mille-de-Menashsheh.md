@@ -22,7 +22,7 @@ After that, these men become **sāřīm** in the army: they are entrusted with a
 
 Two other people bear it.
 
-- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, son of Bařakhʾél]]
+- [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ, son of BařakhʾÉl]]
 - [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ, son of Toḥū]]
 
 ## How we know this
@@ -37,3 +37,5 @@ Two other people bear it.
 — · אֱלִיהוּא
 
 Several people bear this name; the number 453 belongs to all of them.
+
+Nature : personne

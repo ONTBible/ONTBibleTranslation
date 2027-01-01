@@ -1,4 +1,4 @@
-# Ḥānān, Oberhaupt, nach Pəlatyāh genannt
+# Ḥānān, Oberhaupt, nach PəlatYāh genannt
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Drei Ḥānān auf einer Urkunde
 
-Ḥānān steht dreimal unter denen, die die Verpflichtung besiegeln. [[Ḥanan-qui-explique-la-torah|Der erste]] ist ein Mann aus [[Lewi|Léwī]] (*Nehemia* 10:11 (10:10)). Die beiden anderen sind Oberhäupter des Volkes. Dieser hier steht zwischen [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] und [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemia* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|Der andere]] kommt vier Verse später.
+Ḥānān steht dreimal unter denen, die die Verpflichtung besiegeln. [[Ḥanan-qui-explique-la-torah|Der erste]] ist ein Mann aus [[Lewi|Léwī]] (*Nehemia* 10:11 (10:10)). Die beiden anderen sind Oberhäupter des Volkes. Dieser hier steht zwischen [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh]] und [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh]] (*Nehemia* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|Der andere]] kommt vier Verse später.
 
 Man weiß weder, wessen Sohn er ist, noch welche Familie er anführt.
 
@@ -26,7 +26,7 @@ Neun weitere Personen tragen ihn.
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, Kind von Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, Sohn von ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, Sohn von Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, Sohn von Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, Sohn von YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, Sohn von Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, der die tōřāh erklärt]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, der vor ʿĀnān unterschreibt]]
@@ -42,3 +42,5 @@ Neun weitere Personen tragen ihn.
 — · חָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2605 gehört ihnen allen.
+
+Nature : personne

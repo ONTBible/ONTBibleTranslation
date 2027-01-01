@@ -13,7 +13,7 @@
 
 ## 十一人の息子
 
-Shāshāq（シャーシャーʿㇰ）は、[[ʾAyyalon|ʾAyyālōn]]（アッヤーロ゚ーン）の長[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の二番目の息子です（*歴代誌上* 8:14）。彼自身の子どもたちは、少し先に出てきます。最初が[[Yishpan|Yishpān]]（イィㇱパーン）、最後が[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）です（*歴代誌上* 8:22-25）。合わせて十一人の息子で、一覧のこの部分のどの父よりも多い数です。
+Shāshāq（シャーシャーʿㇰ）は、[[ʾAyyalon|ʾAyyālōn]]（アッヤーロ゚ーン）の長[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）の二番目の息子です（*歴代誌上* 8:14）。彼自身の子どもたちは、少し先に出てきます。最初が[[Yishpan|Yishpān]]（イィㇱパーン）、最後が[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）です（*歴代誌上* 8:22-25）。合わせて十一人の息子で、一覧のこの部分のどの父よりも多い数です。
 
 この家族は、[[ʾAyyalon|ʾAyyālōn]]（アッヤーロ゚ーン）にとどまりませんでした。本文はこう結んでいます。「*この人々は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んだ*」（*歴代誌上* 8:28）。
 
@@ -21,9 +21,9 @@ Shāshāq（シャーシャーʿㇰ）は、[[ʾAyyalon|ʾAyyālōn]]（アッ�
 
 家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（ベ˘リʿアー）。
 
-兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
+兄弟：[[ʿArad|ʿĂřād]]（ʿア˘ラーㇳ゙）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（アʿㇵヨー）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（イェ˘レーモーㇲ゚）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（ゼ˘ヴァㇳ゙ヤー）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（ʿエデㇽ）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Yishpah|Yishpāh]]（イィㇱパー）、[[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（ヨーʿハーʾ）。
 
-子どもたち：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+子どもたち：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -34,3 +34,5 @@ Shāshāq（シャーシャーʿㇰ）は、[[ʾAyyalon|ʾAyyālōn]]（アッ�
 ## Source
 
 8349 · שָׁשָׁק
+
+Nature : personne

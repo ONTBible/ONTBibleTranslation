@@ -44,3 +44,5 @@
 ## Source
 
 4363 · מִכְמָשׂ
+
+Nature : lieu

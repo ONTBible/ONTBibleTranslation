@@ -17,11 +17,11 @@ He is ==the only one to bear it==. The Hebrew text writes this name more than a 
 
 ## The shepherd
 
-[[Shemuʾel|Shəmūʾél]] arrives at [[Beit-Leḥem|Béth Lèḥèm]] with a horn of oil. [[Yishai|Yishay]] has his sons pass before him, one by one. The first is tall, and [[Shemuʾel|Shəmūʾél]] thinks he has found him. **YHWH** stops him: look neither at his appearance nor at the **gāvoah** of his **qōmāh**, for **hā-ʾĀdām** sees what is before the eyes, ==and **YHWH** sees into the **lévāv**== (*1 Samuel* 16:7).
+[[Shemuʾel|ShəmūʾÉl]] arrives at [[Beit-Leḥem|Béth Lèḥèm]] with a horn of oil. [[Yishai|Yishay]] has his sons pass before him, one by one. The first is tall, and [[Shemuʾel|ShəmūʾÉl]] thinks he has found him. **YHWH** stops him: look neither at his appearance nor at the **gāvoah** of his **qōmāh**, for **hā-ʾĀdām** sees what is before the eyes, ==and **YHWH** sees into the **lévāv**== (*1 Samuel* 16:7).
 
 Seven sons pass, and none is the right one. “*There is still the little one — he is **řoʿèh** with the sheep and goats*” (16:11). They will not sit down until he is there.
 
-He is brought in from the fields. [[Shemuʾel|Shəmūʾél]] pours the oil on him ==in the middle of his brothers==, and the **řūaḥ** of **YHWH** rushes upon him ==from that day on== (16:13). No one says anything. He goes back to the animals.
+He is brought in from the fields. [[Shemuʾel|ShəmūʾÉl]] pours the oil on him ==in the middle of his brothers==, and the **řūaḥ** of **YHWH** rushes upon him ==from that day on== (16:13). No one says anything. He goes back to the animals.
 
 The shepherd remains in what he does. Facing [[Golyat|Golyāth]], he chooses five smooth stones from the stream and puts them ==in his shepherd's **kəlī**== (*1 Samuel* 17:40). In front of the tormented [[Shaʾul-fils-de-Qish|Shāʾūl]], he takes the *kinnōř* and plays, and the torment goes away (16:23).
 
@@ -31,7 +31,7 @@ The one on whom the oil has been poured is called *māshīaḥ* (*māshīaḥ* /
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]] enters a cave, not knowing that Dāwid is hidden at the back of it. Dāwid's men tell him: this is the day. He only cuts off the edge of the cloak, and ==his **lév** strikes him== at once. He tells his men that he will not stretch out his hand against his lord, ==because he is the *māshīaḥ* of **YHWH**== (*1 Samuel* 24:7 (24:6)).
 
-He will be anointed ==three times==: by [[Shemuʾel|Shəmūʾél]] at [[Beit-Leḥem|Béth Lèḥèm]], by the men of [[Yehudah|Yəhūdāh]] at [[Ḥèvřōn]] (*2 Samuel* 2:4), by the elders of [[Yisraʾel|Yisřāʾél]], at [[Ḥevron|Ḥèvřōn]] again (5:3). And the word that the tribes of [[Yisřāʾél]] bring him that day takes up his first trade: “*You are the one who will graze my people*” (5:2). He is thirty years old. He takes the fortress of [[Tsiyyōn]], which becomes ==the city of Dāwid== (5:7), and he reigns forty years.
+He will be anointed ==three times==: by [[Shemuʾel|ShəmūʾÉl]] at [[Beit-Leḥem|Béth Lèḥèm]], by the men of [[Yehudah|Yəhūdāh]] at [[Ḥèvřōn]] (*2 Samuel* 2:4), by the elders of [[Yisraʾel|YisřāʾÉl]], at [[Ḥevron|Ḥèvřōn]] again (5:3). And the word that the tribes of [[YisřāʾÉl]] bring him that day takes up his first trade: “*You are the one who will graze my people*” (5:2). He is thirty years old. He takes the fortress of [[Tsiyyōn]], which becomes ==the city of Dāwid== (5:7), and he reigns forty years.
 
 ## The promised house
 
@@ -47,13 +47,13 @@ Then he turns the sentence around. It is not Dāwid who will make a house for **
 
 The shepherd takes the **ʾishshāh** of another man, [[Bat-Shevaʿ|Bath-Shèvaʿ]], and has her husband killed. [[Natan-le-naviʾ|Nāthān]] comes and tells him ==a story about sheep==: a poor man had only one lamb, she ate his bread and slept against him, and the rich man took her (*2 Samuel* 12:3). Dāwid flares up against the rich man. [[Natan-le-naviʾ|Nāthān]] tells him: “*The **ʾīsh** is you*” (12:7).
 
-He does not defend himself: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==I have missed the mark toward **YHWH**==, the verb **ḥātāʾ** (12:13). The rest of the book is the story of his house tearing itself apart — [[ʾAvshālōm]], then [[ʾĂdoniyyāh]]. He dies old, and he is buried in the city of Dāwid (*1 Kings* 2:10). His son [[Shelomoh|Shəlomoh]] will build the house he did not build.
+He does not defend himself: *ḥātāʾthī la-YHWH* (*ḥātāʾthī la-YHWH* / חָטָאתִי לַיהוָה) — ==I have missed the mark toward **YHWH**==, the verb **ḥātāʾ** (12:13). The rest of the book is the story of his house tearing itself apart — [[ʾAvshālōm]], then [[ʾĂdoniYYāh]]. He dies old, and he is buried in the city of Dāwid (*1 Kings* 2:10). His son [[Shelomoh|Shəlomoh]] will build the house he did not build.
 
 ## What the nəvīʾīm do with him
 
-The **nəvīʾīm** write after him, and they keep his name to speak of what is coming. “*I will raise up the hut of Dāwid that has fallen*” (*Amos* 9:11). And [[Yeḥezqeʾl|Yəḥèzqéʾl]], almost four centuries after his death: “*I will make a single **řoʿèh** rise over them, my servant Dāwid; he is the one who will graze them*” (*Ezekiel* 34:23). The text does not say whether it is the man who comes back or a son of his house who bears his name. It says ==a shepherd==.
+The **nəvīʾīm** write after him, and they keep his name to speak of what is coming. “*I will raise up the hut of Dāwid that has fallen*” (*Amos* 9:11). And [[Yeḥezqeʾl|YəḥèzqÉʾl]], almost four centuries after his death: “*I will make a single **řoʿèh** rise over them, my servant Dāwid; he is the one who will graze them*” (*Ezekiel* 34:23). The text does not say whether it is the man who comes back or a son of his house who bears his name. It says ==a shepherd==.
 
-Seventy-three psalms carry *lə-Dāwid* as a title. The preposition can mean ==by Dāwid, for Dāwid, in the manner of Dāwid== — the title does not decide. In his last words he names himself: the **gèvèř** who was made to rise on high, ==the *māshīaḥ* of the **ʾĔlohīm** of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, then *nəʿīm zəmiřōth [[Yisraʾel|Yisřāʾél]]* (*2 Samuel* 23:1). These last words are translated ==the sweet singer of [[Yisraʾel|Yisřāʾél]]==, or ==the one loved by the songs of [[Yisraʾel|Yisřāʾél]]==: the Hebrew carries both.
+Seventy-three psalms carry *lə-Dāwid* as a title. The preposition can mean ==by Dāwid, for Dāwid, in the manner of Dāwid== — the title does not decide. In his last words he names himself: the **gèvèř** who was made to rise on high, ==the *māshīaḥ* of the **ʾĔlohīm** of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]==, then *nəʿīm zəmiřōth [[Yisraʾel|YisřāʾÉl]]* (*2 Samuel* 23:1). These last words are translated ==the sweet singer of [[Yisraʾel|YisřāʾÉl]]==, or ==the one loved by the songs of [[Yisraʾel|YisřāʾÉl]]==: the Hebrew carries both.
 
 ## In the Bəsōřōth
 
@@ -77,9 +77,9 @@ So “son of Dāwid” is *huiou Dauid* in *Matthew* 1:1. The name does not move
 
 ## See also
 
-His house: [[Yishai|Yishay]] his father, [[ʿŌvéd]] and [[Rut|Řūth]] before him, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
+His house: [[Yishai|Yishay]] his father, [[ʿŌvéd]] and [[Rut|Řūth]] before him, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniYYāh]], [[Shelomoh|Shəlomoh]].
 
-Around him: [[Shemuʾel|Shəmūʾél]] who anoints him, [[Shaʾul-fils-de-Qish|Shāʾūl]] who hunts him, [[Yehonatan|Yəhōnāthān]] who loves him, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
+Around him: [[Shemuʾel|ShəmūʾÉl]] who anoints him, [[Shaʾul-fils-de-Qish|Shāʾūl]] who hunts him, [[Yehonatan|Yəhōnāthān]] who loves him, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
 
 His places: [[Beit-Leḥem|Béth Lèḥèm]], [[Ḥèvřōn]], [[Tsiyyōn]], [[Yerushalayim|Yəřūshālayim]].
 
@@ -96,3 +96,5 @@ What he is: **řoʿèh**, **mèlèkh**. Those who sing with him: [[ʾAsaf-fils-d
 
 1732 · דָּוִד
 G1138 · Δαυίδ
+
+Nature : personne

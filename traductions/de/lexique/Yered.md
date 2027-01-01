@@ -1,4 +1,4 @@
-# Yèřèd, Sohn von Mahălalʾél
+# Yèřèd, Sohn von MahălalʾÉl
 
 ## Aussprache
 
@@ -25,7 +25,7 @@ Diese Erzählungen lesen *Genesis* 6:1-4 neu. Die *Genesis* selbst verlegt diese
 
 Von diesem Sohn sagt der Text etwas Seltsames: „*Er war nicht mehr da, denn **ʾĔlohīm** hatte ihn genommen*“ (*Genesis* 5:24). ==Der Vater trägt das Hinabsteigen im Namen. Der Sohn steigt nicht in den **Shəʾōl** hinab: Er wird genommen.== Der Text weist nicht auf diesen Gegensatz hin. Er springt ins Ohr, wenn man das Verb kennt.
 
-In der hebräischen Bibel geht noch ein anderer Mann so fort: [[ʾEliyyahu|ʾÉliyyāhū]], der im Sturm hinaufsteigt (*2. Könige* 2:11).
+In der hebräischen Bibel geht noch ein anderer Mann so fort: [[ʾEliyyahu|ʾÉliYYāhū]], der im Sturm hinaufsteigt (*2. Könige* 2:11).
 
 ## Was man über ihn weiß
 
@@ -41,7 +41,7 @@ Das Verb „hinabsteigen“, das im Hebräischen anklingt, hört man darin nicht
 
 ## Siehe auch
 
-Die Linie: [[Mahălalʾél]], der Vater, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], der Sohn.
+Die Linie: [[MahălalʾÉl]], der Vater, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], der Sohn.
 
 Wohin man hinabsteigt: der **Shəʾōl**.
 
@@ -65,3 +65,5 @@ Eine weitere Person trägt ihn.
 G2391 · Ἰάρετ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3382 gehört ihnen allen.
+
+Nature : personne

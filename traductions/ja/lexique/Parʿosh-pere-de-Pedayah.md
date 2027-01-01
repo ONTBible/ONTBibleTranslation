@@ -1,4 +1,4 @@
-# Pařʿosh（パㇽʿオㇱ）、Pədāyāh（ペ˘ダーヤー）の父
+# Pařʿosh（パㇽʿオㇱ）、PədāYāh（ペ˘ダーヤー）の父
 
 ## 発音
 
@@ -14,19 +14,19 @@
 
 ## 小さな虫、大きな一族
 
-城壁を築く人の一人[[Pedayah-fils-de-Parʿosh|Pədāyāh]]（ペ˘ダーヤー）は、「*Pařʿosh（パㇽʿオㇱ）の息子*」です（*ネヘミヤ記* 3:25）。Pařʿosh（パㇽʿオㇱ）は彼の父かもしれません。彼の一族の先祖かもしれません。[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（パㇽʿオㇱ）の子孫]]は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った人々の一覧の最初にいて、二千百七十二人です（*エズラ記* 2:3）。いちばん小さな虫の名を、いちばん大きな一族の一つが名乗っていたのです。
+城壁を築く人の一人[[Pedayah-fils-de-Parʿosh|PədāYāh]]（ペ˘ダーヤー）は、「*Pařʿosh（パㇽʿオㇱ）の息子*」です（*ネヘミヤ記* 3:25）。Pařʿosh（パㇽʿオㇱ）は彼の父かもしれません。彼の一族の先祖かもしれません。[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（パㇽʿオㇱ）の子孫]]は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った人々の一覧の最初にいて、二千百七十二人です（*エズラ記* 2:3）。いちばん小さな虫の名を、いちばん大きな一族の一つが名乗っていたのです。
 
 ## あわせて読む
 
-息子：[[Pedayah-fils-de-Parʿosh|Pədāyāh]]（ペ˘ダーヤー）。
+息子：[[Pedayah-fils-de-Parʿosh|PədāYāh]]（ペ˘ダーヤー）。
 
 ## 同じ名の人
 
 ほかに3人がこの名を持っています。
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（パㇽʿオㇱ）、最初に帰還した一族の先祖]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（パㇽʿオㇱ）、Zəkhařyāh（ゼ˘ッハㇽヤー）の先祖]]
-- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（パㇽʿオㇱ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（パㇽʿオㇱ）、ZəkhařYāh（ゼ˘ッハㇽヤー）の先祖]]
+- [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh（パㇽʿオㇱ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · פַּרְעֹשׁ
 
 この名を持つ人は何人もいます。6551番は、その全員に共通の番号です。
+
+Nature : personne · peuple

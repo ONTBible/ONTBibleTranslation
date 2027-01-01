@@ -15,15 +15,15 @@
 
 ## Arrested at the gate
 
-The army of [[Bavel|Bāvèl]] has moved away for a time. [[Yirmeyahu|Yiřməyāhū]] takes the chance to leave [[Yerushalayim|Yəřūshālayim]]: he wants to go to the land of [[Binyamin|Binyāmin]], to take his share of a property there.
+The army of [[Bavel|Bāvèl]] has moved away for a time. [[Yirmeyahu|YiřməYāhū]] takes the chance to leave [[Yerushalayim|Yəřūshālayim]]: he wants to go to the land of [[Binyamin|Binyāmin]], to take his share of a property there.
 
-At the gate of [[Binyamin|Binyāmin]], Yiřʾiyyāyh commands the guard. He seizes him: “*You are going over to the [[Kasdim|Kasdīm]]!*” The [[Kasdim|Kasdīm]] are the people of [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] protests: “*It is false, I am not going over to the [[Kasdim|Kasdīm]]*” (*Jeremiah* 37:13-14).
+At the gate of [[Binyamin|Binyāmin]], Yiřʾiyyāyh commands the guard. He seizes him: “*You are going over to the [[Kasdim|Kasdīm]]!*” The [[Kasdim|Kasdīm]] are the people of [[Bavel|Bāvèl]]. [[Yirmeyahu|YiřməYāhū]] protests: “*It is false, I am not going over to the [[Kasdim|Kasdīm]]*” (*Jeremiah* 37:13-14).
 
-The officer does not listen to him. The accusation was not absurd: [[Yirmeyahu|Yiřməyāhū]] himself was advising the people to surrender. He takes him to the **sāřīm**, the high officials, who have him beaten and locked up.
+The officer does not listen to him. The accusation was not absurd: [[Yirmeyahu|YiřməYāhū]] himself was advising the people to surrender. He takes him to the **sāřīm**, the high officials, who have him beaten and locked up.
 
 ## See also
 
-House: [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], the father.
+House: [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]], the father.
 
 ## How we know this
 
@@ -33,3 +33,5 @@ House: [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], the father.
 ## Source
 
 3376 · יִרְאִיָּיה
+
+Nature : personne

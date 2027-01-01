@@ -31,7 +31,7 @@ After the waters, the word takes in all the animals. **ʾĔlohīm** says to [[No
 
 ## On a wall, in the dark
 
-In a vision, [[Yeḥezqeʾl|Yəḥèzqéʾl]] is taken into the temple. He is made to dig through a wall. Behind it, in the dark, elders are burning incense. All around them, carved on the wall, are “*all kinds of images of* řèmès *and of animals*” (*Ezekiel* 8:10-12).
+In a vision, [[Yeḥezqeʾl|YəḥèzqÉʾl]] is taken into the temple. He is made to dig through a wall. Behind it, in the dark, elders are burning incense. All around them, carved on the wall, are “*all kinds of images of* řèmès *and of animals*” (*Ezekiel* 8:10-12).
 
 There is nothing horrible about the animals. ==The horror is that people are hiding there to worship them.==
 

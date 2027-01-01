@@ -30,7 +30,7 @@ Sin embargo, *Mateo* lo nombra justo después de él, en la lista que va de [[ʾ
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
 
-Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] y [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]] y [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
 
 Su hijo: [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]].
 
@@ -52,3 +52,5 @@ Otra persona lo lleva.
 G10 · Ἀβιούδ
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

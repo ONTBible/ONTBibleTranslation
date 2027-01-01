@@ -14,11 +14,11 @@
 
 ## The fifth of twenty-two
 
-Mallūkh is a **kohén**, a man who serves at the sanctuary. When [[Zerubbavel|Zəřubbāvèl]] brings a first group back from [[Bavel|Bāvèl]], twenty-two leaders of the **kohănīm** make the journey. Mallūkh is the fifth, between [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] and [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemiah* 12:2).
+Mallūkh is a **kohén**, a man who serves at the sanctuary. When [[Zerubbavel|Zəřubbāvèl]] brings a first group back from [[Bavel|Bāvèl]], twenty-two leaders of the **kohănīm** make the journey. Mallūkh is the fifth, between [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh]] and [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemiah* 12:2).
 
 After him, [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] leads the family. In that verse, the name Mallūkh is written differently, with one more letter, and the reading tradition offers yet another form of it (*Nehemiah* 12:14).
 
-## On Nəḥèmyāh's document
+## On NəḥèmYāh's document
 
 A Mallūkh seals the people's pledge, the ninth of the **kohănīm** (*Nehemiah* 10:5 (10:4)). Many years have passed since the return. This may be a grandson, or the family signing with the name of its ancestor.
 
@@ -31,7 +31,7 @@ Four other people bear it.
 - [[Mallukh-de-la-famille-de-Bani|Mallūkh of the family of Bānī]]
 - [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh of the family of Ḥāřim]]
 - [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh, leader of the people who signs the pledge]]
-- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, son of Ḥăshavyāh]]
+- [[Mallukh-fils-de-Ḥashavyah|Mallūkh, son of ḤăshavYāh]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · מַלּוּךְ
 
 Several people bear this name; the number 4409 belongs to all of them.
+
+Nature : personne

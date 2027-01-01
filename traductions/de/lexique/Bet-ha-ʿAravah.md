@@ -18,7 +18,7 @@
 
 Er liegt in der Wüste, am Fuß des Gebirges, nicht weit von [[Yeriḥo|Yəřīḥō]]. Die Grenze zwischen [[Yehudah|Yəhūdāh]] und [[Binyamin|Binyāmin]] verläuft daneben (*Josua* 15:6). Eine Liste gibt ihn [[Yehudah|Yəhūdāh]] (*Josua* 15:61), eine andere [[Binyamin|Binyāmin]] (*Josua* 18:22).
 
-Einer der Krieger von [[Dawid|Dāwid]], [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]], heißt „*der ʿAřvāthī*“ (*2. Samuel* 23:31). Die andere Liste nennt ihn [[ʾAviʾel|ʾĂvīʾél]] (*1. Chronik* 11:32). Das Wort bedeutet vielleicht „der Mann aus Béth hā-ʿĂřāvāh“ oder auch „der Mann aus der trockenen Ebene“, ohne zu sagen, aus welchem Dorf.
+Einer der Krieger von [[Dawid|Dāwid]], [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]], heißt „*der ʿAřvāthī*“ (*2. Samuel* 23:31). Die andere Liste nennt ihn [[ʾAviʾel|ʾĂvīʾÉl]] (*1. Chronik* 11:32). Das Wort bedeutet vielleicht „der Mann aus Béth hā-ʿĂřāvāh“ oder auch „der Mann aus der trockenen Ebene“, ohne zu sagen, aus welchem Dorf.
 
 Vorgeschlagen wird ʿAin el-Gharabeh, südöstlich von [[Yeriḥo|Yəřīḥō]]. Bewiesen ist es nicht.
 
@@ -36,3 +36,5 @@ Der Krieger: [[ʾAvi-ʿAlvon|ʾĂvī-ʿAlvōn]]. Die Nachbarstadt: [[Yeriḥo|Y�
 ## Source
 
 1026 · בֵּית הָעֲרָבָה
+
+Nature : lieu

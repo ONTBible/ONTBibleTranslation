@@ -14,7 +14,7 @@ Así son los ídolos, «*los ídolos* afōna» hacia los que se dejaba arrastrar
 
 ### Callar cuando se tiene voz
 
-Un viajero lee en su carro un pasaje de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*como un cordero ante el que lo esquila está* afōnos, *así él no abre la boca*» (*Hechos de los Apóstoles* 8:32). El cordero tiene voz. No la usa.
+Un viajero lee en su carro un pasaje de [[Yeshaʿyahu|YəshaʿYāhū]]: «*como un cordero ante el que lo esquila está* afōnos, *así él no abre la boca*» (*Hechos de los Apóstoles* 8:32). El cordero tiene voz. No la usa.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] juega con la palabra a propósito de las lenguas. Hay muchas en el mundo, «*y ninguna es* afōnon» (*1 Corintios* 14:10). Ninguna es un ruido vacío: cada una le dice algo a quien la entiende.
 

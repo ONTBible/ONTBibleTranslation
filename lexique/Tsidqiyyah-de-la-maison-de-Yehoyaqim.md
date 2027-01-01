@@ -1,4 +1,4 @@
-# Tsidqiyyāh de la maison de Yəhōyāqīm
+# TsidqiYYāh de la maison de Yəhōyāqīm
 
 ## Prononciation
 
@@ -11,25 +11,25 @@
 
 ## Le **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) veut dire « **YHWH** est justice » : ce qui est droit vient de lui.
+(*TsidqiYYāh* / צִדְקִיָּה) veut dire « **YHWH** est justice » : ce qui est droit vient de lui.
 
 ## « Son fils », mais de qui ?
 
-Le verset est très court : « *Les fils de [[Yehoyaqim|Yəhōyāqīm]] : [[Yehoyakhin|Yəkhonyāh]] son fils, Tsidqiyyāh son fils* » (*1 Chroniques* 3:16). Le second « son » peut renvoyer à [[Yehoyaqim|Yəhōyāqīm]], ou à [[Yehoyakhin|Yəkhonyāh]], qui est un autre nom du roi [[Yehoyakhin|Yəhōyākhīn]].
+Le verset est très court : « *Les fils de [[Yehoyaqim|Yəhōyāqīm]] : [[Yehoyakhin|YəkhonYāh]] son fils, TsidqiYYāh son fils* » (*1 Chroniques* 3:16). Le second « son » peut renvoyer à [[Yehoyaqim|Yəhōyāqīm]], ou à [[Yehoyakhin|YəkhonYāh]], qui est un autre nom du roi [[Yehoyakhin|Yəhōyākhīn]].
 
-Le dernier roi de [[Yehudah|Yəhūdāh]] s'appelle aussi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un livre en fait l'oncle de [[Yehoyakhin|Yəhōyākhīn]] (*2 Rois* 24:17), un autre son frère (*2 Chroniques* 36:10). Si « frère » est exact, ce pourrait être lui. Sinon, c'est un prince dont on ne sait rien.
+Le dernier roi de [[Yehudah|Yəhūdāh]] s'appelle aussi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Un livre en fait l'oncle de [[Yehoyakhin|Yəhōyākhīn]] (*2 Rois* 24:17), un autre son frère (*2 Chroniques* 36:10). Si « frère » est exact, ce pourrait être lui. Sinon, c'est un prince dont on ne sait rien.
 
 ## Voir aussi
 
 Sa maison : [[Yehoyakhin|Yəhōyākhīn]] son père.
 
-Son frère : [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Son frère : [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh, nommé après Nəḥèmyāh]]
+- [[Tsidqiyyah-nomme-apres-Neḥemyah|TsidqiYYāh, nommé après NəḥèmYāh]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · צִדְקִיָּה
 
 Plusieurs personnes portent ce nom ; le numéro 6667 est le leur à toutes.
+
+Nature : personne

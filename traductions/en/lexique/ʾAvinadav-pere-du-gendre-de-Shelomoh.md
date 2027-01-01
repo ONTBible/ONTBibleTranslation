@@ -40,3 +40,5 @@ Three other people bear it.
 — · אֲבִינָדָב
 
 Several people bear this name; the number 41 belongs to all of them.
+
+Nature : personne

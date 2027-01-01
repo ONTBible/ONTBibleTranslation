@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*ʿÈqřōn* / עֶקְרוֹן) — Ekron in den deutschen Bibeln. Man weiß nicht, woher dieser Name kommt; die Assyrer schrieben ihn *Amqarruna*. Aber ein hebräisches Ohr hört darin *ʿāqař* (עָקַר), ==entwurzeln==, und der Text spielt damit: [[Tsefanyah|Tsəfanyāh]] schreibt *wə-ʿÈqřōn təʿaqqéř* — „*und ʿÈqřōn wird entwurzelt werden*“ (*Zefanja* 2:4).
+(*ʿÈqřōn* / עֶקְרוֹן) — Ekron in den deutschen Bibeln. Man weiß nicht, woher dieser Name kommt; die Assyrer schrieben ihn *Amqarruna*. Aber ein hebräisches Ohr hört darin *ʿāqař* (עָקַר), ==entwurzeln==, und der Text spielt damit: [[Tsefanyah|TsəfanYāh]] schreibt *wə-ʿÈqřōn təʿaqqéř* — „*und ʿÈqřōn wird entwurzelt werden*“ (*Zefanja* 2:4).
 
 ## Was die Erzählung daraus macht
 
 Sie ist die nördlichste der fünf Städte der [[Pelishtim|Pəlishtīm]], direkt an der Grenze von [[Yehudah|Yəhūdāh]] (*Josua* 13:3; 15:11).
 
-Als die Lade von **YHWH**, die man [[Yisraʾel|Yisřāʾél]] genommen hat, nach [[ʾAshdōd]] und [[Gat|Gath]] in ʿÈqřōn ankommt, schreit die Stadt: „*Sie haben die Lade des **ʾĔlohīm** von [[Yisřāʾél]] zu mir gebracht, um mich zu töten, mich und mein Volk!*“ (*1. Samuel* 5:10).
+Als die Lade von **YHWH**, die man [[Yisraʾel|YisřāʾÉl]] genommen hat, nach [[ʾAshdōd]] und [[Gat|Gath]] in ʿÈqřōn ankommt, schreit die Stadt: „*Sie haben die Lade des **ʾĔlohīm** von [[YisřāʾÉl]] zu mir gebracht, um mich zu töten, mich und mein Volk!*“ (*1. Samuel* 5:10).
 
 Die Oberhäupter der [[Pelishtim|Pəlishtīm]] schicken sie daraufhin auf einem neuen Wagen zurück, gezogen von zwei säugenden Kühen, deren Kälber hinter ihnen eingesperrt sind. Die Kühe nehmen geradewegs die Straße nach [[Bet-Shemesh|Béth-Shèmèsh]], ==und sie brüllen den ganzen Weg über==, ohne nach rechts oder links abzuweichen. Die Oberhäupter folgen ihnen bis zur Grenze, schauen zu und kehren noch am selben Tag nach ʿÈqřōn zurück (*1. Samuel* 6:12, 16).
 
-Nach dem Fall von [[Golyat|Golyāth]] verfolgen die Männer von [[Yisraʾel|Yisřāʾél]] die [[Pelishtim|Pəlishtīm]] bis an die Tore von ʿÈqřōn (*1. Samuel* 17:52).
+Nach dem Fall von [[Golyat|Golyāth]] verfolgen die Männer von [[Yisraʾel|YisřāʾÉl]] die [[Pelishtim|Pəlishtīm]] bis an die Tore von ʿÈqřōn (*1. Samuel* 17:52).
 
-Der Gott der Stadt hat einen Namen: [[Baʿal-Zevuv|Baʿal Zəvūv]], „*der **ʾĕlohīm** von ʿÈqřōn*“. [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]], der aus seinem oberen Zimmer gestürzt ist, schickt Boten, um ihn zu befragen; [[ʾÉliyyāhū]] hält sie unterwegs auf (*2. Könige* 1:2-6).
+Der Gott der Stadt hat einen Namen: [[Baʿal-Zevuv|Baʿal Zəvūv]], „*der **ʾĕlohīm** von ʿÈqřōn*“. [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], der aus seinem oberen Zimmer gestürzt ist, schickt Boten, um ihn zu befragen; [[ʾÉliYYāhū]] hält sie unterwegs auf (*2. Könige* 1:2-6).
 
-Das letzte Wort der **nəvīʾīm** über sie ist unerwartet. [[Zekharyah-le-naviʾ|Zəkhařyāh]] kündigt an, dass der [[Pelishtim|Pəlishtī]] gereinigt wird, dass auch er übrig bleibt „*für unseren **ʾĔlohīm***“, dass er wie ein Sippenoberhaupt in [[Yehudah|Yəhūdāh]] sein wird — „*und ʿÈqřōn wird sein wie der [[Yevousi|Yəvūsī]]*“ (*Sacharja* 9:7). Der [[Yevousi|Yəvūsī]] ist der frühere Bewohner von [[Yerushalayim|Yəřūshālayim]], der in der Stadt geblieben ist. Gewöhnlich liest man diesen Vers so: ==Die feindliche Stadt wird im Inneren aufgenommen werden==, wie er es wurde. Der Text führt es nicht aus.
+Das letzte Wort der **nəvīʾīm** über sie ist unerwartet. [[Zekharyah-le-naviʾ|ZəkhařYāh]] kündigt an, dass der [[Pelishtim|Pəlishtī]] gereinigt wird, dass auch er übrig bleibt „*für unseren **ʾĔlohīm***“, dass er wie ein Sippenoberhaupt in [[Yehudah|Yəhūdāh]] sein wird — „*und ʿÈqřōn wird sein wie der [[Yevousi|Yəvūsī]]*“ (*Sacharja* 9:7). Der [[Yevousi|Yəvūsī]] ist der frühere Bewohner von [[Yerushalayim|Yəřūshālayim]], der in der Stadt geblieben ist. Gewöhnlich liest man diesen Vers so: ==Die feindliche Stadt wird im Inneren aufgenommen werden==, wie er es wurde. Der Text führt es nicht aus.
 
 ## Der Stein des Tempels
 
@@ -35,7 +35,7 @@ Der Name der Stadt steht darauf, und ==ihre eigenen Bewohner haben ihn geschrieb
 
 ## Siehe auch
 
-Die fünf Städte: [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshqəlōn]] und ʿÈqřōn. Ihr Gott: [[Baʿal-Zevuv|Baʿal Zəvūv]]. Was nach [[Zekharyah-le-naviʾ|Zəkhařyāh]] aus ihr werden wird: wie der [[Yevousi|Yəvūsī]].
+Die fünf Städte: [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAshqəlōn]] und ʿÈqřōn. Ihr Gott: [[Baʿal-Zevuv|Baʿal Zəvūv]]. Was nach [[Zekharyah-le-naviʾ|ZəkhařYāh]] aus ihr werden wird: wie der [[Yevousi|Yəvūsī]].
 
 ## Woher wir das wissen
 
@@ -46,3 +46,5 @@ Die fünf Städte: [[ʿAzzāh]], [[ʾAshdōd]], [[Gat|Gath]], [[ʾAshqelon|ʾAsh
 ## Source
 
 6138 · עֶקְרוֹן
+
+Nature : lieu

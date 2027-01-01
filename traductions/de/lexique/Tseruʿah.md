@@ -36,3 +36,5 @@ Der Sohn: [[Yarovʿam|Yāřovʿām]].
 ## Source
 
 6871 · צְרוּעָה
+
+Nature : personne

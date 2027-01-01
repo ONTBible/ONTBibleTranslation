@@ -50,3 +50,5 @@
 11 · אֲבַדּוֹן
 
 G3 · Ἀβαδδών
+
+Nature : lieu · messager

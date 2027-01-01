@@ -30,3 +30,5 @@
 ## Source
 
 5293 · נַעֲרַי
+
+Nature : personne

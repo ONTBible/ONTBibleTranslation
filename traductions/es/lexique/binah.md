@@ -26,11 +26,11 @@ Es *1 Reyes* 3:21, y el verbo es otra vez de la misma raíz (*wā-ʾèthbōnén*
 
 ## Más que la inteligencia
 
-Se suele traducir por «inteligencia». No es falso. Hace falta **bīnāh** para entender unas palabras (*Proverbios* 1:2). Un pueblo que habla una lengua desconocida es «sin **bīnāh**» para quien lo escucha (*Isaías* 33:19). [[Daniyyeʾl|Dāniyyéʾl]] la busca ante una visión que no entiende (*Daniel* 8:15).
+Se suele traducir por «inteligencia». No es falso. Hace falta **bīnāh** para entender unas palabras (*Proverbios* 1:2). Un pueblo que habla una lengua desconocida es «sin **bīnāh**» para quien lo escucha (*Isaías* 33:19). [[Daniyyeʾl|DāniyyÉʾl]] la busca ante una visión que no entiende (*Daniel* 8:15).
 
 Pero en español la inteligencia se mide, y a unos les toca más que a otros en la escuela. La **bīnāh** está más cerca de otra cosa que también decimos: ==*tener criterio*, no confundir una cosa con otra.==
 
-Por eso no es solo de sabios. La recibe un artesano que trabaja el oro y el bronce (*2 Crónicas* 2:12-13 (2:13-14)). La reciben los hijos de [[Yissakhar|Yissāshkhāř]], que saben reconocer los momentos, «*para saber lo que [[Yisraʾel|Yisřāʾél]] debe hacer*» (*1 Crónicas* 12:33 (12:32)). Y el halcón que abre las alas hacia el mediodía, ¿acaso vuela gracias a tu **bīnāh** (*Job* 39:26)?
+Por eso no es solo de sabios. La recibe un artesano que trabaja el oro y el bronce (*2 Crónicas* 2:12-13 (2:13-14)). La reciben los hijos de [[Yissakhar|Yissāshkhāř]], que saben reconocer los momentos, «*para saber lo que [[Yisraʾel|YisřāʾÉl]] debe hacer*» (*1 Crónicas* 12:33 (12:32)). Y el halcón que abre las alas hacia el mediodía, ¿acaso vuela gracias a tu **bīnāh** (*Job* 39:26)?
 
 Los griegos, para traducir esta palabra, eligieron casi siempre *sunesis*. En Homero, *sunesis* es el encuentro de dos ríos: comprender, en griego, es ==juntar==. El hebreo sale de la otra orilla: ==comprende separando==.
 

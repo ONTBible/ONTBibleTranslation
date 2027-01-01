@@ -15,13 +15,13 @@
 
 ## Una alianza contra Yəřūshālayim
 
-Řətsīn reina en [[Dammeseq|Dammèsèq]]. Con [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], empieza a atacar [[Yehudah|Yəhūdāh]] bajo [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Reyes* 15:37). Continúa bajo [[ʾAḥaz|ʾĀḥāz]]. Los dos reyes rodean [[Yerushalayim|Yəřūshālayim]], pero no pueden tomarla (*2 Reyes* 16:5).
+Řətsīn reina en [[Dammeseq|Dammèsèq]]. Con [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], empieza a atacar [[Yehudah|Yəhūdāh]] bajo [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Reyes* 15:37). Continúa bajo [[ʾAḥaz|ʾĀḥāz]]. Los dos reyes rodean [[Yerushalayim|Yəřūshālayim]], pero no pueden tomarla (*2 Reyes* 16:5).
 
 Más al mediodía, tiene éxito. Se apodera de [[ʾElat|ʾÉlath]], un puerto en el mar Rojo, y expulsa de allí a la gente de [[Yehudah|Yəhūdāh]] (*2 Reyes* 16:6).
 
 ## Un tizón que humea
 
-El **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] tranquiliza a [[ʾAḥaz|ʾĀḥāz]]. Esos dos enemigos no son más que trozos de leña casi quemados (*Isaías* 7:4). «*La cabeza de [[ʾAram|ʾĂřām]] es [[Dammeseq|Dammèsèq]], y la cabeza de [[Dammeseq|Dammèsèq]] es Řətsīn*» (*Isaías* 7:8). Ahí no hay, pues, más que un hombre.
+El **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] tranquiliza a [[ʾAḥaz|ʾĀḥāz]]. Esos dos enemigos no son más que trozos de leña casi quemados (*Isaías* 7:4). «*La cabeza de [[ʾAram|ʾĂřām]] es [[Dammeseq|Dammèsèq]], y la cabeza de [[Dammeseq|Dammèsèq]] es Řətsīn*» (*Isaías* 7:8). Ahí no hay, pues, más que un hombre.
 
 ## La muerte de Řətsīn
 
@@ -45,3 +45,5 @@ Otra persona lo lleva.
 — · רְצִין
 
 Varias personas llevan este nombre; el número 7526 es el de todas ellas.
+
+Nature : personne

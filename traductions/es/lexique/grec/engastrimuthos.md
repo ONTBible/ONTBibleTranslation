@@ -30,7 +30,7 @@ El **nāvīʾ** hace oír la voz del *ʾōv*: «*tu voz será, desde la **ʾèř
 
 ### Lo que la lengua deja abierto
 
-En el texto hebreo, el *ʾōv* nunca es del todo la misma cosa. Está en alguien: «*un* **ʾīsh** *o una* **ʾishshāh**, *cuando haya en ellos un* ʾōv» (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Levítico* 20:27. Es aquello a lo que se pregunta: «*el que consulta a un* ʾōv», *Deuteronomio* 18:11. Es la voz misma, en *Yəshaʿyāhū*.
+En el texto hebreo, el *ʾōv* nunca es del todo la misma cosa. Está en alguien: «*un* **ʾīsh** *o una* **ʾishshāh**, *cuando haya en ellos un* ʾōv» (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Levítico* 20:27. Es aquello a lo que se pregunta: «*el que consulta a un* ʾōv», *Deuteronomio* 18:11. Es la voz misma, en *YəshaʿYāhū*.
 
 ==La palabra vacila entre el espíritu, la persona y la práctica==, y el texto no fija ninguna de las tres. El griego, en cambio, se inclina casi siempre hacia la persona, y hacia la manera en que le sale la voz. Una vez, sin embargo, también él se desliza: «*adivíname por el* engastrimuthos», le dice Shāʾūl a la mujer (*1 Samuel* 28:8), y la palabra designa ahí lo que habla en ella.
 

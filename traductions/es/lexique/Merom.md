@@ -15,7 +15,7 @@
 
 [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], **mèlèkh** de [[Ḥatsor|Ḥātsōř]], ha reunido a los reyes del septentrión. Su ejército es «*numeroso como la arena a la orilla del mar*», con muchos caballos y carros (*Josué* 11:4). Acampan juntos cerca de las aguas de Méřōm.
 
-Del lado de [[Yisraʾel|Yisřāʾél]], el relato no habla de ningún carro. **YHWH** dice a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] que no tenga miedo: mañana, a esta hora, todo habrá terminado. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] llega de golpe y cae sobre el campamento. Los aliados huyen, muy lejos, hasta cerca de [[Tsidon|Tsīdon]].
+Del lado de [[Yisraʾel|YisřāʾÉl]], el relato no habla de ningún carro. **YHWH** dice a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] que no tenga miedo: mañana, a esta hora, todo habrá terminado. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] llega de golpe y cae sobre el campamento. Los aliados huyen, muy lejos, hasta cerca de [[Tsidon|Tsīdon]].
 
 Después, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] corta los jarretes de los caballos y quema los carros, como **YHWH** se lo ha pedido (*Josué* 11:5-9). ==No se queda con el arma más fuerte de sus enemigos.==
 
@@ -36,3 +36,5 @@ El que reúne a los reyes: [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Su primer
 ## Source
 
 4792 · מֵרוֹם
+
+Nature : lieu

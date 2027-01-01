@@ -22,7 +22,7 @@
 
 家：父[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）、[[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]（ʿエーヴェㇽ）。
 
 ## 同じ名の人
 
@@ -42,3 +42,5 @@
 — · שֶׁבַע
 
 この名を持つ人は何人もいます。7652番は、その全員に共通の番号です。
+
+Nature : personne

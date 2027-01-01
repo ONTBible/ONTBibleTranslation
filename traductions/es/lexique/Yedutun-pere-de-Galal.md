@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · יְדוּתוּן
 
 Varias personas llevan este nombre; el número 3038 es el de todas ellas.
+
+Nature : personne

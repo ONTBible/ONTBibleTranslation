@@ -27,3 +27,5 @@
 ## Source
 
 2695 · חֶצְרוֹ
+
+Nature : personne

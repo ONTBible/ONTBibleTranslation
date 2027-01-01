@@ -1,4 +1,4 @@
-# ʾĀsāf, ancestor of Mattanyāh
+# ʾĀsāf, ancestor of MattanYāh
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## Dāwid's singer?
 
-[[Mattanyah-qui-entonne-la-louange|Mattanyāh]], a man of [[Lewi|Léwī]] in [[Yerushalayim|Yəřūshālayim]], leads the praise after the return from [[Bavel|Bāvèl]]. His line goes back to ʾĀsāf (*1 Chronicles* 9:15 and *Nehemiah* 11:17).
+[[Mattanyah-qui-entonne-la-louange|MattanYāh]], a man of [[Lewi|Léwī]] in [[Yerushalayim|Yəřūshālayim]], leads the praise after the return from [[Bavel|Bāvèl]]. His line goes back to ʾĀsāf (*1 Chronicles* 9:15 and *Nehemiah* 11:17).
 
 Now the most famous of [[Dawid|Dāwid]]'s singers was called [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], and his descendants were still singing: 128 came back from [[Bavel|Bāvèl]] (*Ezra* 2:41). Everything suggests that this is the man, with generations skipped in the line. But these two verses give the name alone, without saying which ʾĀsāf.
 
@@ -25,7 +25,7 @@ Son: [[Zikhri-fils-d-ʾAsaf|Zikhřī]].
 
 Three other people bear it.
 
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of BèřèkhYāhū]]
 - [[ʾAsaf-gardien-du-parc|ʾĀsāf, keeper of the park]]
 - [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, father of Yōʾāḥ]]
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · אָסָף
 
 Several people bear this name; the number 623 belongs to all of them.
+
+Nature : personne

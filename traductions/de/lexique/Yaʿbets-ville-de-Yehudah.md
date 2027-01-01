@@ -36,3 +36,5 @@ Ihre Bewohner: die [[Qeni|Qīnīm]]. Das Haus, das mit ihnen genannt wird: [[Rek
 — · יַעְבֵּץ
 
 Die Nummer 3258 gilt auch für den Mann mit demselben Namen: Sie gehört nicht dieser Stadt allein.
+
+Nature : lieu

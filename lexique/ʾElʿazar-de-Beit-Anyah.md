@@ -72,3 +72,5 @@ Neuf autres personnes le portent.
 G2976 · Λάζαρος
 
 Son nom ne nous vient que du grec de *Jean*, Λάζαρος, d'après la forme courte *Laʿzāř* (לעזר), que le texte hébreu de la Bible ne porte pas. Les dictionnaires numérotent ce nom 499.
+
+Nature : personne

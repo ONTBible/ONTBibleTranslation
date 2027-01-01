@@ -15,13 +15,13 @@
 
 Yōʿāsh is the second of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:8).
 
-His name resembles that of two kings, [[Yoʾash|Yōʾāsh]] of [[Yehudah|Yəhūdāh]] and [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] of [[Yisraʾel|Yisřāʾél]]. In Hebrew, one letter in the middle changes. With this spelling, only one other man bears the name: [[Yoʿash-gardien-de-l-huile-de-Dawid|a Yōʿāsh]] who guards [[Dawid|Dāwid]]'s stores of oil (*1 Chronicles* 27:28).
+His name resembles that of two kings, [[Yoʾash|Yōʾāsh]] of [[Yehudah|Yəhūdāh]] and [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] of [[Yisraʾel|YisřāʾÉl]]. In Hebrew, one letter in the middle changes. With this spelling, only one other man bears the name: [[Yoʿash-gardien-de-l-huile-de-Dawid|a Yōʿāsh]] who guards [[Dawid|Dāwid]]'s stores of oil (*1 Chronicles* 27:28).
 
 ## See also
 
 House: [[Bekher-fils-de-Binyamin|Bèkhèř]], the father.
 
-Brothers: [[Zemirah|Zəmīřāh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Brothers: [[Zemirah|Zəmīřāh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · יוֹעָשׁ
 
 Several people bear this name; the number 3135 belongs to all of them.
+
+Nature : personne

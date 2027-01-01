@@ -47,3 +47,5 @@
 ## Source
 
 7262 · רַבְשָׁקֵה
+
+Nature : personne

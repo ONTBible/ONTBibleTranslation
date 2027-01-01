@@ -13,7 +13,7 @@
 
 ## Acepta la prueba
 
-El jefe de los servidores del palacio le ha encargado que cuide de cuatro muchachos de [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|Dāniyyéʾl]] le pide que los alimente con legumbres y agua durante diez días, y que luego juzgue por su aspecto (*Daniel* 1:11-13).
+El jefe de los servidores del palacio le ha encargado que cuide de cuatro muchachos de [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|DāniyyÉʾl]] le pide que los alimente con legumbres y agua durante diez días, y que luego juzgue por su aspecto (*Daniel* 1:11-13).
 
 El jefe había tenido miedo de perder la cabeza. El guardián, en cambio, dice que sí. La prueba sale bien, y él continúa: retira la carne y el vino del rey, y les da legumbres (*Daniel* 1:16).
 
@@ -26,3 +26,5 @@ El jefe había tenido miedo de perder la cabeza. El guardián, en cambio, dice q
 ## Source
 
 4453 · מֶּלְצַר
+
+Nature : personne

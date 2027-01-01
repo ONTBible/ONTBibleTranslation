@@ -20,7 +20,7 @@ Als sich die Oberhäupter der **kohănīm** und die Ältesten versammeln, „*be
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*miřmāh* / מִרְמָה | *dolos* / δόλος), die Täuschung: an 16 von 27 verglichenen Stellen. [[Yitsḥaq|Yitsḥāq]] sagt es zu [[ʿEsaw|ʿÉsāw]]: „*Dein Bruder ist mit* miřmāh *gekommen und hat deinen Segen genommen*“ (*Genesis* 27:35).
 
-Dieser Bruder ist [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der später den Namen [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] bekommt. Und als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] sieht, sagt er: „*Das ist wirklich ein Mann* aus [[Yisraʾel|Yisřāʾél]], *in dem kein* dolos *ist*“ (*Johannes* 1:47). Die Erzählung stellt diese Verbindung nicht selbst her.
+Dieser Bruder ist [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der später den Namen [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] bekommt. Und als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] sieht, sagt er: „*Das ist wirklich ein Mann* aus [[Yisraʾel|YisřāʾÉl]], *in dem kein* dolos *ist*“ (*Johannes* 1:47). Die Erzählung stellt diese Verbindung nicht selbst her.
 
 ### Im Mund
 

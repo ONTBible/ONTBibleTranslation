@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · יְהוֹזָבָד
 
 Mehrere Personen tragen diesen Namen; die Nummer 3075 gehört ihnen allen.
+
+Nature : personne

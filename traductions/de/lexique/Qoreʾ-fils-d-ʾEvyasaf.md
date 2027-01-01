@@ -16,7 +16,7 @@
 
 Qōřéʾ ist aus der Familie von [[Qoraḥ|Qořaḥ]], dem Mann, der sich in der Wüste gegen [[Mosheh|Moshèh]] erhoben hatte. Die Erde hatte sich unter seinen Füßen geöffnet. Seine Söhne aber hatten überlebt (*Numeri* 26:11), und ihre Nachkommen bewachen die Tore des Heiligtums.
 
-Die Bibel gibt Qōřéʾ zwei Söhne, in zwei Listen. Der eine ist [[Shallum-fils-de-Qoreʾ|Shallūm]], Oberhaupt der Torhüter (*1. Chronik* 9:19). Der andere ist [[Meshelemyahu|Məshèlèmyāhū]], Torhüter zur Zeit von [[Dawid|Dāwid]] (*1. Chronik* 26:1). Die beiden Namen ähneln sich. Manche meinen, dass es ein einziger Mann ist oder eine einzige Familie.
+Die Bibel gibt Qōřéʾ zwei Söhne, in zwei Listen. Der eine ist [[Shallum-fils-de-Qoreʾ|Shallūm]], Oberhaupt der Torhüter (*1. Chronik* 9:19). Der andere ist [[Meshelemyahu|MəshèlèmYāhū]], Torhüter zur Zeit von [[Dawid|Dāwid]] (*1. Chronik* 26:1). Die beiden Namen ähneln sich. Manche meinen, dass es ein einziger Mann ist oder eine einzige Familie.
 
 ## Siehe auch
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · קוֹרֵא
 
 Mehrere Personen tragen diesen Namen; die Nummer 6981 gehört ihnen allen.
+
+Nature : personne

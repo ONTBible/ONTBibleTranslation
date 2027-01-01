@@ -40,7 +40,7 @@ Die Lichter zeigen die Zeiten an. Die Erde bringt hervor, was satt macht. Jeder 
 
 ## Anderswo in der Bibel
 
-Der Ausdruck gehört nicht nur diesem Vers. Zwei der Kundschafter, die aus [[Kenaʿan|Kənaʿan]] zurückkommen, sagen, das Land sei „*tōv məʾod məʾod*“, und verdoppeln das Wort (Numeri 14:7). Und [[Yirmeyahu|Yiřməyāhū]] sieht in einem Korb Feigen, die *tōvōth məʾod* sind (Jeremia 24:2-3).
+Der Ausdruck gehört nicht nur diesem Vers. Zwei der Kundschafter, die aus [[Kenaʿan|Kənaʿan]] zurückkommen, sagen, das Land sei „*tōv məʾod məʾod*“, und verdoppeln das Wort (Numeri 14:7). Und [[Yirmeyahu|YiřməYāhū]] sieht in einem Korb Feigen, die *tōvōth məʾod* sind (Jeremia 24:2-3).
 
 ==Aber nur ein einziges Mal gilt er für alles.== Und schon im nächsten Kapitel kommt der Gegensatz, das erste *loʾ tōv*: „*Es ist nicht **tōv**, dass der **ʾĀdām** allein ist*“ (Genesis 2:18).
 

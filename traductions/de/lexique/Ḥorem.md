@@ -33,3 +33,5 @@ Die Nachbarstädte in der Liste: [[Yirʾon|Yiřʾōn]], [[Migdal-ʾEl|Migdal-ʾ�
 ## Source
 
 2765 · חֳרֵם
+
+Nature : lieu

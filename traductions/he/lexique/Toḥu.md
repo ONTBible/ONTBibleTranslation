@@ -36,3 +36,5 @@
 ## Source
 
 8459 · תֹּחוּ
+
+Nature : personne

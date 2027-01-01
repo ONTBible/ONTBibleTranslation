@@ -24,7 +24,7 @@ El hebreo llama «hijo de» a quien pertenece a un grupo, a un estado o a una su
 
 ### El hijo del hombre
 
-En hebreo, *ben ʾādām* significa un ser humano. Así oye [[Yeḥezqeʾl|Yəḥèzqéʾl]] que lo llaman (*Ezequiel* 2:1). En arameo, [[Daniyyeʾl|Dāniyyéʾl]] ve venir con las nubes a alguien «*como un hijo de hombre*» (*Daniel* 7:13).
+En hebreo, *ben ʾādām* significa un ser humano. Así oye [[Yeḥezqeʾl|YəḥèzqÉʾl]] que lo llaman (*Ezequiel* 2:1). En arameo, [[Daniyyeʾl|DāniyyÉʾl]] ve venir con las nubes a alguien «*como un hijo de hombre*» (*Daniel* 7:13).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de sí mismo diciendo «*el* huios *del hombre*» (*Marcos* 2:10). Casi nadie más lo nombra así; [[Stefanos]] lo hace en el momento de morir (*Hechos de los Apóstoles* 7:56). La expresión puede dejar oír las dos cosas: el ser humano, y el de la visión.
 

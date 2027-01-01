@@ -1,4 +1,4 @@
-# ʿAzzūř, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʿAzzūř, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -15,16 +15,16 @@
 
 ## Das Land ruhen lassen, die Schulden erlassen
 
-ʿAzzūř ist der vierzehnte der Oberhäupter des Volkes, nach [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]] (*Nehemia* 10:18 (10:17)). Unter den Familien der ersten Rückkehr wird keine mit diesem Namen gezählt.
+ʿAzzūř ist der vierzehnte der Oberhäupter des Volkes, nach [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh]] (*Nehemia* 10:18 (10:17)). Unter den Familien der ersten Rückkehr wird keine mit diesem Namen gezählt.
 
-Er und die anderen geben ein Versprechen, das viel kostet. In jedem siebten Jahr werden sie ihre Felder nicht bestellen, und sie werden nicht einfordern, was man ihnen schuldet (*Nehemia* 10:32 (10:31)). Zwei andere ʿAzzūř sind bekannt, beide vor ihm. [[ʿAzzur-pere-de-Ḥananyah|Der eine]] ist aus [[Givʿon|Givʿōn]], und sein Sohn [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] ist ein **nāvīʾ** (*Jeremia* 28:1).
+Er und die anderen geben ein Versprechen, das viel kostet. In jedem siebten Jahr werden sie ihre Felder nicht bestellen, und sie werden nicht einfordern, was man ihnen schuldet (*Nehemia* 10:32 (10:31)). Zwei andere ʿAzzūř sind bekannt, beide vor ihm. [[ʿAzzur-pere-de-Ḥananyah|Der eine]] ist aus [[Givʿon|Givʿōn]], und sein Sohn [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh]] ist ein **nāvīʾ** (*Jeremia* 28:1).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, Vater von Yaʾăzanyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, Vater von Ḥănanyāh]]
+- [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř, Vater von YaʾăzanYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, Vater von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · עַזּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5809 gehört ihnen allen.
+
+Nature : personne

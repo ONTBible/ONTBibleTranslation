@@ -30,3 +30,5 @@ Son fils : [[ʿAdinaʾ|ʿĂdīnāʾ]].
 ## Source
 
 7877 · שִׁיזָא
+
+Nature : personne

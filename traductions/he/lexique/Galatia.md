@@ -36,3 +36,5 @@
 ## Source
 
 G1053 · Γαλατία
+
+Nature : lieu

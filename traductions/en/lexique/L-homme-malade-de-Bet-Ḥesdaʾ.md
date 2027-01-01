@@ -29,3 +29,5 @@ The man goes off to tell the [[Ioudaioi|Yəhūdīm]] that it is [[Yeshuaʿ-de-Na
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

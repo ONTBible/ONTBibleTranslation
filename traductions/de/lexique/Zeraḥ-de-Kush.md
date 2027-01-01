@@ -21,7 +21,7 @@ Fünf weitere Personen tragen ihn.
 
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, Sohn von Shimʿōn]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, Sohn von Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, Sohn von Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, Sohn von ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, Sohn von ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, Vater von Yōvāv]]
 
@@ -37,3 +37,5 @@ Fünf weitere Personen tragen ihn.
 — · זֶרַח
 
 Mehrere Personen tragen diesen Namen; die Nummer 2226 gehört ihnen allen.
+
+Nature : personne

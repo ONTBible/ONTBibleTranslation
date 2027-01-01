@@ -19,7 +19,7 @@ La *Bəřīth Ḥădāshāh* no la usa ==nunca sola==: en los dieciséis lugares
 
 La Septuaginta traduce la mayoría de las veces *mōféth* por *teras*, y *ʾōth*, la señal, casi siempre por *sēmeion*. La pareja griega traduce, pues, una pareja hebrea: «*multiplicaré mis* ʾothōth *y mis* mōfəthīm *en el país de* [[Mitsrayim|Mitsřayim]]» (*wə-hiřbéthī ʾèth ʾothothay wə-ʾèth mōfəthay bə-ʾèřèts Mitsřāyim* / וְהִרְבֵּיתִי אֶת אֹתֹתַי וְאֶת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם), *Éxodo* 7:3.
 
-Pero un *mōféth* (מוֹפֵת) no siempre tiene algo de prodigioso. [[Yeshaʿyahu|Yəshaʿyāhū]] anda desnudo y descalzo tres años, «*señal y* mōféth *sobre Mitsřayim y sobre Kūsh*» (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Isaías* 20:3. [[Yeḥezqeʾl|Yəḥèzqéʾl]] empaca sus cosas como un exiliado y dice: «*soy el* mōféth *de ustedes; como yo hice, así se les hará a ellos*» (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ezequiel* 12:11. ==Un hombre puede ser un *mōféth*: muestra de antemano lo que va a pasar.==
+Pero un *mōféth* (מוֹפֵת) no siempre tiene algo de prodigioso. [[Yeshaʿyahu|YəshaʿYāhū]] anda desnudo y descalzo tres años, «*señal y* mōféth *sobre Mitsřayim y sobre Kūsh*» (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Isaías* 20:3. [[Yeḥezqeʾl|YəḥèzqÉʾl]] empaca sus cosas como un exiliado y dice: «*soy el* mōféth *de ustedes; como yo hice, así se les hará a ellos*» (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ezequiel* 12:11. ==Un hombre puede ser un *mōféth*: muestra de antemano lo que va a pasar.==
 
 ### Un prodigio no basta
 

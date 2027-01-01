@@ -35,3 +35,5 @@ El título del *Salmo* 52 recuerda esa denuncia. El canto se dirige a un hombre 
 — · דֹּאֵג
 
 El número 1673 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

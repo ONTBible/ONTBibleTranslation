@@ -12,7 +12,7 @@ The helmet: what goes “around the head”. The word (*perikefalaia* / περι
 
 Here it serves only as an image, twice, and each time with deliverance. “*Receive the* perikefalaian *of deliverance*”, says the letter to the Ephesians (*Ephesians* 6:17). To the Thessalonians, [[Shaʾul-de-Tarsos|Shāʾūl]] speaks of putting on “*as* perikefalaian, *the hope of deliverance*” (*1 Thessalonians* 5:8).
 
-The image comes from [[Yeshaʿyahu|Yəshaʿyāhū]]. There, **YHWH** is the one who arms himself: he puts on **tsədāqāh** like a breastplate, with “*a helmet of deliverance on his head*” (*Isaiah* 59:17). The Hebrew says *kōvaʿ*, and the Septuagint, the Greek translation of the Hebrew Bible, puts *perikefalaia* there.
+The image comes from [[Yeshaʿyahu|YəshaʿYāhū]]. There, **YHWH** is the one who arms himself: he puts on **tsədāqāh** like a breastplate, with “*a helmet of deliverance on his head*” (*Isaiah* 59:17). The Hebrew says *kōvaʿ*, and the Septuagint, the Greek translation of the Hebrew Bible, puts *perikefalaia* there.
 
 ## How we know this
 

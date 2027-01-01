@@ -20,7 +20,7 @@ Sechzehn der siebenunddreißig Stellen stehen bei [[Yoḥanan-fils-de-Zavdai|Yō
 
 ### Siebentausend Männer, aufbewahrt
 
-Der Brief an die Römer gibt wieder, was **ʾĔlohīm** [[ʾEliyyahu|ʾÉliyyāhū]] antwortet: „*Ich habe für* emautō *siebentausend Männer übrig gelassen*“ (*Römer* 11:4). Im Hebräischen stand, dass er sie „*in* [[Yisraʾel|Yisřāʾél]]“ übrig lassen würde (*1. Könige* 19:18). Das Griechische des Briefes fügt hinzu: für mich selbst.
+Der Brief an die Römer gibt wieder, was **ʾĔlohīm** [[ʾEliyyahu|ʾÉliYYāhū]] antwortet: „*Ich habe für* emautō *siebentausend Männer übrig gelassen*“ (*Römer* 11:4). Im Hebräischen stand, dass er sie „*in* [[Yisraʾel|YisřāʾÉl]]“ übrig lassen würde (*1. Könige* 19:18). Das Griechische des Briefes fügt hinzu: für mich selbst.
 
 ## Woher wir das wissen
 

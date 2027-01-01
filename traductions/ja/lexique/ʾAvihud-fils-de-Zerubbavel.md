@@ -30,7 +30,7 @@
 
 家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（ベレッㇸヤー）、[[Ḥasadyah|Ḥăsadyāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）。
+兄弟姉妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]（シェ˘ロ゚ミーㇲ゚）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（ベレッㇸヤー）、[[Ḥasadyah|ḤăsadYāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）。
 
 息子：[[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]（エㇽ゚ヤーʿキーㇺ）。
 
@@ -52,3 +52,5 @@
 G10 · Ἀβιούδ
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

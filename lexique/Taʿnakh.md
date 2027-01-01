@@ -13,11 +13,11 @@
 
 ## La voisine de Məgiddō
 
-Taʿnakh est sur une butte, au bord de la grande plaine de [[Yizreʿeʾl|Yizřəʿèʾl]]. [[Megiddo|Məgiddō]] est à huit kilomètres. Le texte nomme presque toujours les deux villes ensemble. La route des marchands et des armées passait entre elles.
+Taʿnakh est sur une butte, au bord de la grande plaine de [[Yizreʿeʾl|YizřəʿÈʾl]]. [[Megiddo|Məgiddō]] est à huit kilomètres. Le texte nomme presque toujours les deux villes ensemble. La route des marchands et des armées passait entre elles.
 
 ## Un roi battu, une ville qui reste
 
-Le **mèlèkh** de Taʿnakh est dans la liste des trente et un rois vaincus par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:21-24). La ville va à la tribu de [[Menashsheh|Mənashshèh]]. Mais [[Menashsheh|Mənashshèh]] n'arrive pas à en chasser les gens : « *le* [[Kenaʿani|Kənaʿănī]] *continua d'habiter dans ce pays* » (*Josué* 17:12). Plus tard, on les met à la corvée (*Juges* 1:27-28).
+[[Le-roi-de-Taʿnakh|Le mèlèkh de Taʿnakh]] est dans la liste des trente et un rois vaincus par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:21-24). La ville va à la tribu de [[Menashsheh|Mənashshèh]]. Mais [[Menashsheh|Mənashshèh]] n'arrive pas à en chasser les gens : « *le* [[Kenaʿani|Kənaʿănī]] *continua d'habiter dans ce pays* » (*Josué* 17:12). Plus tard, on les met à la corvée (*Juges* 1:27-28).
 
 ## Le chant de Dəvōřāh
 
@@ -45,3 +45,5 @@ Sa voisine : [[Megiddo|Məgiddō]]. Celle qui la chante : [[Devorah|Dəvōřāh]
 ## Source
 
 8590 · תַּעְנַךְ
+
+Nature : lieu

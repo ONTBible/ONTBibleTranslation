@@ -21,7 +21,7 @@ Otro [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de una viuda y de un padre
 
 ## La ciudad que se decía acabada
 
-Luego viene el juicio, y es largo: *Isaías* 23, y tres capítulos de *Ezequiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la pinta como un navío: un casco de ciprés, un mástil de cedro del [[Levanon|Ləvānōn]], una vela de lino bordado venida de [[Mitsřayim]], remeros de las ciudades vecinas. Ella se dice: «*soy* **kālīl** *de belleza*» — ==acabada==. El navío se hunde en el corazón de los mares (*Ezequiel* 27).
+Luego viene el juicio, y es largo: *Isaías* 23, y tres capítulos de *Ezequiel*. [[Yeḥezqeʾl|YəḥèzqÉʾl]] la pinta como un navío: un casco de ciprés, un mástil de cedro del [[Levanon|Ləvānōn]], una vela de lino bordado venida de [[Mitsřayim]], remeros de las ciudades vecinas. Ella se dice: «*soy* **kālīl** *de belleza*» — ==acabada==. El navío se hunde en el corazón de los mares (*Ezequiel* 27).
 
 La ciudad que se llama «roca» será raspada hasta no ser más ==que una peña desnuda==, un lugar donde se tienden las redes (*Ezequiel* 26:4-5). Y *Zacarías* 9:3 hace sonar su nombre: Tsoř se ha construido un *mātsōř*, ==un baluarte==.
 
@@ -35,7 +35,7 @@ El texto habla al rey de una ciudad real, y le atribuye una historia que se remo
 
 ## En tiempos de las Bəsōřōth
 
-La ciudad sigue ahí en tiempos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Viene gente de la región de Tsoř y de [[Tsidon|Tsīdon]] para oírlo (*Marcos* 3:8). Él mismo pasa por ese territorio, donde una mujer que no es de [[Yisřāʾél]] le pide las migajas que caen de la mesa (*Marcos* 7:24-30). Más tarde, un barco descarga su mercancía en Tsoř; allí encuentran discípulos, se quedan siete días, y luego todos, ==mujeres y niños incluidos==, acompañan a los viajeros fuera de la ciudad y se arrodillan en la orilla para orar (*Hechos de los Apóstoles* 21:3-6).
+La ciudad sigue ahí en tiempos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Viene gente de la región de Tsoř y de [[Tsidon|Tsīdon]] para oírlo (*Marcos* 3:8). Él mismo pasa por ese territorio, donde una mujer que no es de [[YisřāʾÉl]] le pide las migajas que caen de la mesa (*Marcos* 7:24-30). Más tarde, un barco descarga su mercancía en Tsoř; allí encuentran discípulos, se quedan siete días, y luego todos, ==mujeres y niños incluidos==, acompañan a los viajeros fuera de la ciudad y se arrodillan en la orilla para orar (*Hechos de los Apóstoles* 21:3-6).
 
 ## En griego
 
@@ -61,3 +61,5 @@ Su vecina: [[Tsīdon]]. Lo que proporcionó: los cedros del [[Levanon|Ləvānōn
 
 6865 · צֹר
 G5184 · Τύρος
+
+Nature : lieu

@@ -14,7 +14,7 @@ El grano cae en ella, la multitud se sienta en ella, un pueblo vive en ella. Al 
 
 Es primero lo que uno tiene bajo los pies. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hace sentar a la multitud «*en la* gēs» antes de repartir los panes (*Marcos* 8:6). Es también la tierra que se siembra: unos granos caen «*en la* gēn, *la buena, y daban fruto*» (*Marcos* 4:8).
 
-Es la orilla, frente al agua: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseña desde una barca, y la multitud está «*en la* gēs» (*Marcos* 4:1). Es, además, un país que lleva un nombre, «*la* gēn *de* [[Yisraʾel|Yisřāʾél]]» (*Mateo* 2:20).
+Es la orilla, frente al agua: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseña desde una barca, y la multitud está «*en la* gēs» (*Marcos* 4:1). Es, además, un país que lleva un nombre, «*la* gēn *de* [[Yisraʾel|YisřāʾÉl]]» (*Mateo* 2:20).
 
 ### Dos palabras hebreas bajo una sola
 

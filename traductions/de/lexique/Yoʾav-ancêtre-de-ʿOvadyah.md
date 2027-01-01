@@ -1,4 +1,4 @@
-# Yōʾāv, Vorfahr von ʿOvadyāh
+# Yōʾāv, Vorfahr von ʿOvadYāh
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Eine eigens gezählte Familie
 
-Yōʾāv ist der Vorfahr, der einer Familie seinen Namen gibt. Zweihundertachtzehn ihrer Männer kehren mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] zurück, geführt von [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Esra* 8:9). Es ist der Zahl nach die zweitgrößte Gruppe der Reise.
+Yōʾāv ist der Vorfahr, der einer Familie seinen Namen gibt. Zweihundertachtzehn ihrer Männer kehren mit [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aus [[Bavel|Bāvèl]] zurück, geführt von [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh]] (*Esra* 8:9). Es ist der Zahl nach die zweitgrößte Gruppe der Reise.
 
 Bei der ersten Rückkehr wurde eine Familie [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] mit einer größeren zusammengezählt, der von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esra* 2:6). Es ist wohl dieselbe. Diesmal hat sie ihre eigene Zeile.
 
@@ -22,7 +22,7 @@ Bei der ersten Rückkehr wurde eine Familie [[Yoʾav-de-la-famille-de-Paḥat-Mo
 Drei weitere Personen tragen ihn.
 
 - [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv aus der Familie von Paḥath Mōʾāv]]
-- [[Yoʾav-fils-de-Serayah|Yōʾāv, Sohn von Səřāyāh]]
+- [[Yoʾav-fils-de-Serayah|Yōʾāv, Sohn von SəřāYāh]]
 - [[Yoʾav|Yōʾāv, Sohn von Tsəřūyāh]]
 
 ## Woher wir das wissen
@@ -36,3 +36,5 @@ Drei weitere Personen tragen ihn.
 — · יוֹאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 3097 gehört ihnen allen.
+
+Nature : personne

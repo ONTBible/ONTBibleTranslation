@@ -22,7 +22,7 @@ Der Text setzt sie nach [[Shekhem|Shəkhèm]], nach [[Givʿon|Givʿōn]] und wei
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] schließt Frieden mit ihnen und gibt ihnen eine **bəřīth** (*Josua* 9:15). Drei Tage später entdeckt man, dass sie nebenan wohnen.
 
-Und jetzt? Sie haben gelogen. Aber man hat ihnen bei **YHWH** geschworen, und ==das Wort gilt==. Sie werden leben, als Holzhauer und Wasserträger für den Altar (9:27). *Josua* 11:19 hält es fest: Keine andere Stadt hat mit [[Yisraʾel|Yisřāʾél]] Frieden geschlossen.
+Und jetzt? Sie haben gelogen. Aber man hat ihnen bei **YHWH** geschworen, und ==das Wort gilt==. Sie werden leben, als Holzhauer und Wasserträger für den Altar (9:27). *Josua* 11:19 hält es fest: Keine andere Stadt hat mit [[Yisraʾel|YisřāʾÉl]] Frieden geschlossen.
 
 ## Die andere List
 
@@ -49,3 +49,5 @@ Eine ihrer Städte: [[Shekhem|Shəkhèm]].
 2340 · חִוִּי
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „der“: הַחִוִּי, zum Beispiel in *Genesis* 10:17. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie so.
+
+Nature : peuple

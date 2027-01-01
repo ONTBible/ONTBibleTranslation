@@ -14,11 +14,11 @@
 
 ## In the line of the kohănīm
 
-Məřāyōth is the son of [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] and the father of [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] (*1 Chronicles* 5:32-33 (6:6-7)). He descends from [[ʾAharon|ʾAhăřon]], the first **kohén**. Among his great-grandsons is [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], the **kohén** of [[Dawid|Dāwid]].
+Məřāyōth is the son of [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]] and the father of [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]] (*1 Chronicles* 5:32-33 (6:6-7)). He descends from [[ʾAharon|ʾAhăřon]], the first **kohén**. Among his great-grandsons is [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], the **kohén** of [[Dawid|Dāwid]].
 
 ## Six names skipped
 
-The book of *Ezra* also gives this line, going back up from [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. There we read: “*son of [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], son of Məřāyōth*” (*Ezra* 7:3). In *Chronicles*, six men stand between those two.
+The book of *Ezra* also gives this line, going back up from [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. There we read: “*son of [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], son of Məřāyōth*” (*Ezra* 7:3). In *Chronicles*, six men stand between those two.
 
 In Hebrew, “son” can mean “descendant”. The list in *Ezra* is shorter; it is not necessarily wrong. A copyist may also have skipped a line, since several names are repeated.
 
@@ -30,9 +30,9 @@ After the return from [[Bavel|Bāvèl]], a family of **kohănīm** still bears h
 
 ## See also
 
-House: [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]], the father.
+House: [[Zeraḥyah-fils-de-ʿUzzi|ZəřaḥYāh]], the father.
 
-Son: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
+Son: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]].
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Son: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]].
 — · מְרָיוֹת
 
 The number 4812 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

@@ -13,11 +13,11 @@
 
 Im Hafen bringen Seeleute, die lebend zurück sind, [[Zeus]] *Sōtēr* ein Opfer dar. Der (*sōtēr* / σωτήρ) ist der, der aus der Gefahr herausholt. So nannten die Griechen mehrere ihrer **ʾĕlohīm**, aber auch einen Philosophen oder einen König: Einer der Ptolemäer trägt diesen Titel, und noch in römischer Zeit hat man ihn verliehen.
 
-### Wer [[Yisraʾel|Yisřāʾél]] befreit
+### Wer [[Yisraʾel|YisřāʾÉl]] befreit
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich 11 Stellen vergleichen. Alle gehören zu einer einzigen Wortfamilie: (*yéshaʿ* / יֵשַׁע | *sōtēr* / σωτήρ), die Befreiung, 6-mal, das Verb *yāshaʿ*, „retten“, 4-mal, und *yəshūʿāh* einmal. ==Meist nennt das Hebräische die Tat, und das Griechische nennt jemanden.==
 
-Dieser Jemand kann ein Mensch sein. Das Volk schreit, und **YHWH** lässt ihm einen *mōshīaʿ* erstehen, „jemanden, der befreit“: Es ist [[ʿOtniʾel|ʿOthnīʾél]] (*Richter* 3:9).
+Dieser Jemand kann ein Mensch sein. Das Volk schreit, und **YHWH** lässt ihm einen *mōshīaʿ* erstehen, „jemanden, der befreit“: Es ist [[ʿOtniʾel|ʿOthnīʾÉl]] (*Richter* 3:9).
 
 ### Zwei Träger desselben Titels
 

@@ -1,4 +1,4 @@
-# ʿOvadyāh, das zweite der Oberhäupter von Gād
+# ʿOvadYāh, das zweite der Oberhäupter von Gād
 
 ## Aussprache
 
@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) bedeutet „Knecht von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) bedeutet „Knecht von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Zweite
 
-In der Liste der Anführer von [[Gad-fils-de-Yaʿaqov|Gād]] ist ʿOvadyāh „*der zweite*“, gleich nach [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1. Chronik* 12:10 (12:9)). Der Text sagt, was diese Männer wert sind: „*einer für hundert, der Kleine, und der Große für tausend*“ (*1. Chronik* 12:15 (12:14)). Der Schwächste hält hundert Feinden stand, oder er befehligt hundert Mann. Das Hebräische lässt beides zu.
+In der Liste der Anführer von [[Gad-fils-de-Yaʿaqov|Gād]] ist ʿOvadYāh „*der zweite*“, gleich nach [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1. Chronik* 12:10 (12:9)). Der Text sagt, was diese Männer wert sind: „*einer für hundert, der Kleine, und der Große für tausend*“ (*1. Chronik* 12:15 (12:14)). Der Schwächste hält hundert Feinden stand, oder er befehligt hundert Mann. Das Hebräische lässt beides zu.
 
 Das Land von [[Gad-fils-de-Yaʿaqov|Gād]] liegt im Osten des [[Yarden|Yařdén]]. Man musste also den Fluss überqueren, um [[Dawid|Dāwid]] zu erreichen.
 
@@ -22,14 +22,14 @@ Das Land von [[Gad-fils-de-Yaʿaqov|Gād]] liegt im Osten des [[Yarden|Yařdén]
 
 Acht weitere Personen tragen ihn.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, Oberhaupt unter Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, Nachkomme von Zəřubbāvèl]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, Sohn von ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, Sohn von Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, Sohn von Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, Sohn von Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén, der die Verpflichtung besiegelt]]
-- [[ʿOvadyah|ʿOvadyāh, der nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, Oberhaupt unter Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, Nachkomme von Zəřubbāvèl]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, Sohn von ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, Sohn von ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, Sohn von YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, Sohn von YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén, der die Verpflichtung besiegelt]]
+- [[ʿOvadyah|ʿOvadYāh, der nāvīʾ]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Acht weitere Personen tragen ihn.
 — · עֹבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

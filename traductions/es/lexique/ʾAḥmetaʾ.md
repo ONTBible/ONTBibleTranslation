@@ -40,3 +40,5 @@ El que dio la orden: [[Koresh|Kōřèsh]]. El que la manda buscar: [[Dareyawesh-
 307 · אַחְמְתָא
 
 Langue : araméen
+
+Nature : lieu

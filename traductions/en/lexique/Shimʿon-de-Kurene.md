@@ -65,3 +65,5 @@ Eleven other people bear it.
 G4613 · Σίμων
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

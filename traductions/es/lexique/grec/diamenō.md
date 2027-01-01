@@ -12,7 +12,7 @@
 
 La frase viene de *Salmos* 102:27 (102:26). El hebreo tiene ahí el verbo (*ʿāmad* / עָמַד | *diamenō* / διαμένω), estar de pie. En la Septuaginta, la traducción griega de la Biblia hebrea, ese verbo está detrás de cinco de los diez usos.
 
-La palabra vale también para los hombres: «*Ustedes son los que han* diamemenēkotes *conmigo en mis pruebas*» (*Lucas* 22:28). Vale para un estado: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sale del Templo y sigue mudo (*Lucas* 1:22). Y unos burlones se sirven de ella para decir que nada se mueve: «*todo* diamenei *así desde el comienzo de la creación*» (*2 Pedro* 3:4).
+La palabra vale también para los hombres: «*Ustedes son los que han* diamemenēkotes *conmigo en mis pruebas*» (*Lucas* 22:28). Vale para un estado: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sale del Templo y sigue mudo (*Lucas* 1:22). Y unos burlones se sirven de ella para decir que nada se mueve: «*todo* diamenei *así desde el comienzo de la creación*» (*2 Pedro* 3:4).
 
 ## Cómo lo sabemos
 

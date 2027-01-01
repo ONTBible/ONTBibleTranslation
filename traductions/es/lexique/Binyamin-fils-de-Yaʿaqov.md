@@ -56,3 +56,5 @@ Otras cuatro personas lo llevan.
 — · בִּנְיָמִין
 
 Los diccionarios colocan este nombre bajo el número 1144, el de Binyāmin, la tribu: el texto hebreo nombra allí a la tribu y su territorio mucho más a menudo que al hombre del que toman su nombre.
+
+Nature : personne · peuple · lieu

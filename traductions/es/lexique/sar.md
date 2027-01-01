@@ -54,11 +54,11 @@ El libro de *Sofonías* separa además a unos y otros: «*visitaré a los **sā�
 
 ### La misma palabra para lo que no se ve
 
-En el primer capítulo de *Daniel*, un funcionario de la corte les pone nombres nuevos a [[Daniyyeʾl|Dāniyyéʾl]] y a sus compañeros. Es el **sař** de los eunucos (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. El libro lo llama así seis veces.
+En el primer capítulo de *Daniel*, un funcionario de la corte les pone nombres nuevos a [[Daniyyeʾl|DāniyyÉʾl]] y a sus compañeros. Es el **sař** de los eunucos (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. El libro lo llama así seis veces.
 
-En el décimo capítulo, un enviado le habla a [[Daniyyeʾl|Dāniyyéʾl]]: «*el **sař** de la **malkhūth** de [[Paras|Pāřas]] se mantuvo contra mí veintiún días; y entonces [[Mikhaʾel|Mīkhāʾél]], uno de los primeros **sāřīm**, vino a ayudarme*» (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
+En el décimo capítulo, un enviado le habla a [[Daniyyeʾl|DāniyyÉʾl]]: «*el **sař** de la **malkhūth** de [[Paras|Pāřas]] se mantuvo contra mí veintiún días; y entonces [[Mikhaʾel|MīkhāʾÉl]], uno de los primeros **sāřīm**, vino a ayudarme*» (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
 
-Luego: «*voy a volver a combatir al **sař** de [[Paras|Pāřas]]; y cuando yo salga, vendrá el **sař** de [[Yawan|Yāwān]]*», *Daniel* 10:20. Y [[Mikhaʾel|Mīkhāʾél]] recibe dos títulos: «*el **sař** de ustedes*» (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, y «*el gran **sař**, que está de pie sobre los hijos de tu pueblo*» (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
+Luego: «*voy a volver a combatir al **sař** de [[Paras|Pāřas]]; y cuando yo salga, vendrá el **sař** de [[Yawan|Yāwān]]*», *Daniel* 10:20. Y [[Mikhaʾel|MīkhāʾÉl]] recibe dos títulos: «*el **sař** de ustedes*» (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, y «*el gran **sař**, que está de pie sobre los hijos de tu pueblo*» (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
 
 ==El libro cambia de piso y no cambia de palabra.== Qué es el **sař** de [[Paras|Pāřas]], el texto no lo dice: ni su naturaleza, ni lo que lo une a los reyes de [[Paras|Pāřas]] que nombra el mismo versículo. Dice solo lo que la palabra dice siempre: un cargo sobre un dominio. Aquí, el dominio es un pueblo.
 
@@ -88,7 +88,7 @@ Muchos lo conocen como «Príncipe de paz», y cada palabra corre algo de su sit
 
 ## Formes
 
-sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
+sar · ha-sar · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
 
 ## Source
 

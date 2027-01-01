@@ -35,3 +35,5 @@ Das Haus: [[ʿEnan|ʿÉnān]], der Vater.
 ## Source
 
 299 · אֲחִירַע
+
+Nature : personne

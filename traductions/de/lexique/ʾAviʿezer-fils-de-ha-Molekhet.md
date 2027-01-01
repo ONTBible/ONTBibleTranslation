@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲבִיעֶזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 44 gehört ihnen allen.
+
+Nature : personne

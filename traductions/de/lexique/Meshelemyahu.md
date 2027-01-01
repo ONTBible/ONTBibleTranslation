@@ -1,4 +1,4 @@
-# Məshèlèmyāhū
+# MəshèlèmYāhū
 
 ## Aussprache
 
@@ -12,21 +12,21 @@
 
 ## Der **Shém**
 
-(*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ). Man erkennt darin *Yāhū*, eine Kurzform von **YHWH**, und ein Verb, das „zurückgeben“, „vollständig machen“ bedeutet. Der genaue Sinn ist nicht sicher. Der Name wird auch Məshèlèmyāh geschrieben.
+(*MəshèlèmYāhū* / מְשֶׁלֶמְיָהוּ). Man erkennt darin *Yāhū*, eine Kurzform von **YHWH**, und ein Verb, das „zurückgeben“, „vollständig machen“ bedeutet. Der genaue Sinn ist nicht sicher. Der Name wird auch MəshèlèmYāh geschrieben.
 
 ## Achtzehn Männer für ein Tor
 
-Zur Zeit von [[Dawid|Dāwid]] werden die Torhüter des Heiligtums eingeteilt. Məshèlèmyāhū eröffnet die Liste. Er ist der Sohn von [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], aus der Familie von [[Qoraḥ|Qořaḥ]] (*1. Chronik* 26:1). Er hat sieben Söhne. Mit seinen Brüdern sind das achtzehn Männer „*von Kraft*“ (*1. Chronik* 26:9). Die braucht man auch, um ein Tor zu halten und eine Menge aufzuhalten.
+Zur Zeit von [[Dawid|Dāwid]] werden die Torhüter des Heiligtums eingeteilt. MəshèlèmYāhū eröffnet die Liste. Er ist der Sohn von [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], aus der Familie von [[Qoraḥ|Qořaḥ]] (*1. Chronik* 26:1). Er hat sieben Söhne. Mit seinen Brüdern sind das achtzehn Männer „*von Kraft*“ (*1. Chronik* 26:9). Die braucht man auch, um ein Tor zu halten und eine Menge aufzuhalten.
 
 ## Das Los
 
-Man wählt die Posten nicht aus, man lost sie aus. „*Das Los fiel im Osten auf Shèlèmyāhū*“ (*1. Chronik* 26:14). Das ist wieder er, mit einem verkürzten Namen. Der Osten ist die Seite der aufgehenden Sonne. Sechs [[Lewi|Ləwiyyim]] halten dort Wache, gegenüber vier am Tag im Norden und im Süden (*1. Chronik* 26:17).
+Man wählt die Posten nicht aus, man lost sie aus. „*Das Los fiel im Osten auf ShèlèmYāhū*“ (*1. Chronik* 26:14). Das ist wieder er, mit einem verkürzten Namen. Der Osten ist die Seite der aufgehenden Sonne. Sechs [[Lewi|Ləwiyyim]] halten dort Wache, gegenüber vier am Tag im Norden und im Süden (*1. Chronik* 26:17).
 
-Sein ältester Sohn, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], bewacht schon den Eingang des Zeltes (*1. Chronik* 9:21). Er bekommt das Tor im Norden.
+Sein ältester Sohn, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], bewacht schon den Eingang des Zeltes (*1. Chronik* 9:21). Er bekommt das Tor im Norden.
 
 ## Siehe auch
 
-Die Kinder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Die Kinder: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] und [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Die Kinder: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fi
 ## Source
 
 4920 · מְשֶׁלֶמְיָהוּ
+
+Nature : personne

@@ -37,3 +37,5 @@
 ## Source
 
 5370 · נֵרְגַל
+
+Nature : dieu

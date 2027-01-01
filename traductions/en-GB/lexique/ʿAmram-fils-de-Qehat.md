@@ -30,13 +30,13 @@ Later, the words received by [[Mosheh|Moshèh]] will forbid a man to unite with 
 
 His descendants form one of the four families of [[Qehat|Qəhāth]] (*Numbers* 3:27). In the desert, these families carry on their shoulders the most precious things there are: the ark of **YHWH**, the table, the lampstand.
 
-[[ʾAharon|ʾAhăřon]] and his sons are set apart to burn the incense before **YHWH** and to bless in his name (*1 Chronicles* 23:13). The sons of [[Mosheh|Moshèh]] do not have this role: they are counted with the rest of the tribe of [[Lewi|Léwī]]. One of their descendants, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], keeps the treasures in the time of [[Dawid|Dāwid]] (*1 Chronicles* 26:24).
+[[ʾAharon|ʾAhăřon]] and his sons are set apart to burn the incense before **YHWH** and to bless in his name (*1 Chronicles* 23:13). The sons of [[Mosheh|Moshèh]] do not have this role: they are counted with the rest of the tribe of [[Lewi|Léwī]]. One of their descendants, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], keeps the treasures in the time of [[Dawid|Dāwid]] (*1 Chronicles* 26:24).
 
 ## See also
 
 House: [[Qehat|Qəhāth]], the father.
 
-Brothers: [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] and [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Brothers: [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] and [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 **ʾishshāh**: [[Yokheved|Yōkhèvèd]].
 
@@ -60,3 +60,5 @@ One other person bears it.
 — · עַמְרָם
 
 Several people bear this name; the number 6019 belongs to all of them.
+
+Nature : personne

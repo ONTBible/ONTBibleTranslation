@@ -12,15 +12,15 @@
 
 ## ¿De dónde vienes?
 
-A la vuelta de [[Bavel|Bāvèl]], se hace la lista de los que regresan. Al final viene gente salida de Tél Mèlaḥ y de otros cuatro lugares. No pueden decir de qué familia son, ni «*si son de* [[Yisraʾel|Yisřāʾél]]» (*Esdras* 2:59).
+A la vuelta de [[Bavel|Bāvèl]], se hace la lista de los que regresan. Al final viene gente salida de Tél Mèlaḥ y de otros cuatro lugares. No pueden decir de qué familia son, ni «*si son de* [[Yisraʾel|YisřāʾÉl]]» (*Esdras* 2:59).
 
-Se nombran tres familias: las de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] y de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. El texto no dice por qué ya no lo saben. Hacen de todos modos el viaje con los demás.
+Se nombran tres familias: las de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]] y de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. El texto no dice por qué ya no lo saben. Hacen de todos modos el viaje con los demás.
 
 No se sabe dónde estaba Tél Mèlaḥ. Se han propuesto las tierras saladas, cerca del golfo Pérsico.
 
 ## Ver también
 
-El otro montículo: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Las familias: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]].
+El otro montículo: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Las familias: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ El otro montículo: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]]. Las familias: [[Delaya
 ## Source
 
 8528 · תֵּל מֶלַח
+
+Nature : lieu

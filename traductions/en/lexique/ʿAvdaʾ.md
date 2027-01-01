@@ -32,3 +32,5 @@ Son: [[ʾAdoram|ʾĂdořām]].
 — · עַבְדָּא
 
 The number 5653 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

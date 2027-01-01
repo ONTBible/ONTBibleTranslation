@@ -1,4 +1,4 @@
-# Məḥūyāʾél
+# MəḥūyāʾÉl
 
 ## Pronunciation
 
@@ -22,19 +22,19 @@ The two meanings are almost opposites. We do not know which is the right one.
 
 The Hebrew text itself hesitates. In a single verse, it writes the name in two ways:
 
-> “[[ʿĪřād]] *fathered Məḥūyāʾél, and Məḥiyyāʾél fathered [[Metoushaʾel|Məthūshāʾél]].*” (*Genesis* 4:18)
+> “[[ʿĪřād]] *fathered MəḥūyāʾÉl, and MəḥiyyāʾÉl fathered [[Metoushaʾel|MəthūshāʾÉl]].*” (*Genesis* 4:18)
 
 Only one letter changes: a *waw* (ו) becomes a *yod* (י). The two letters look very much alike, and the difference comes down to one stroke. ==The same man, in the same sentence, is written in two ways==, and the copyists kept both.
 
 ## In the house of Qayin
 
-Məḥūyāʾél is the fourth in the line, counting [[Qayin]]. The text tells nothing about him.
+MəḥūyāʾÉl is the fourth in the line, counting [[Qayin]]. The text tells nothing about him.
 
 If the first reading is the right one, his name announces a terrible word. The verb *māḥāh* will come back when **YHWH** says: “*I will wipe out the **ʾādām** that I created*” (*Genesis* 6:7), and it will say what the **mabbūl** does (*Genesis* 7:23). It is ==an echo that the ONT lets you hear==. The text does not comment on it.
 
 ## See also
 
-His line: [[ʿĪřād]] his father, [[Metoushaʾel|Məthūshāʾél]] his son, then [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+His line: [[ʿĪřād]] his father, [[Metoushaʾel|MəthūshāʾÉl]] his son, then [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 What his **shém** may announce: the **mabbūl**.
 
@@ -47,8 +47,10 @@ What his **shém** may announce: the **mabbūl**.
 
 ## Formes
 
-Məḥūyāʾél
+MəḥūyāʾÉl
 
 ## Source
 
 4232 · מְחוּיָאֵל
+
+Nature : personne

@@ -19,7 +19,7 @@ Das Heer des Nordens kehrt nach [[Shomron|Shoməřōn]] zurück, in seine Haupts
 
 Eine weitere Person trägt ihn.
 
-- [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd, Vater von ʿĂzařyāhū]]
+- [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd, Vater von ʿĂzařYāhū]]
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · עֹדֵד
 
 Mehrere Personen tragen diesen Namen; die Nummer 5752 gehört ihnen allen.
+
+Nature : personne

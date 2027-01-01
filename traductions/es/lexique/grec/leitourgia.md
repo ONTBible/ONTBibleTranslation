@@ -12,7 +12,7 @@
 
 En [[Athenai|Athēnai]], un ciudadano rico paga de su bolsillo un gasto público. Esa carga se llama (*leitourgia* / λειτουργία). La palabra se amplió a todo servicio público, y luego al servicio de los dioses. De ahí viene «liturgia», donde ya solo queda el culto.
 
-El hebreo que hay debajo es casi siempre (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), el trabajo, el servicio: 17 de las 18 veces en la Septuaginta, la traducción griega de la Biblia hebrea. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], **kohén**, vuelve a su casa «*cuando se cumplieron los días de su* leitourgias» (*Lucas* 1:23). ==Es un turno de servicio, con un comienzo y un final.==
+El hebreo que hay debajo es casi siempre (*ʿăvodāh* / עֲבֹדָה | *leitourgia* / λειτουργία), el trabajo, el servicio: 17 de las 18 veces en la Septuaginta, la traducción griega de la Biblia hebrea. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], **kohén**, vuelve a su casa «*cuando se cumplieron los días de su* leitourgias» (*Lucas* 1:23). ==Es un turno de servicio, con un comienzo y un final.==
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] llama así a una colecta para los **qədōshīm** necesitados (*2 Corintios* 9:12). Piensa también en ser derramado él mismo, como una bebida de ofrenda, «*sobre la ofrenda y la* leitourgia *de la confianza de ustedes*» (*Filipenses* 2:17).
 

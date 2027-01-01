@@ -13,11 +13,11 @@
 
 (*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) ist ein Name aus [[Bavel|Bāvèl]], gebildet aus dem des Gottes [[Nergal|Néřgal]]. Er bittet diesen Gott wohl, den König zu beschützen.
 
-## Ein Anführer, der Yiřməyāhū herausholen lässt
+## Ein Anführer, der YiřməYāhū herausholen lässt
 
 Néřgal Shařʾètsèř trägt den Titel *řav-māg*, ein hohes Amt am Hof von [[Bavel|Bāvèl]]. Er setzt sich mit den anderen Anführern an das Mittlere Tor, an dem Tag, an dem [[Yerushalayim|Yəřūshālayim]] eingenommen wird (*Jeremia* 39:3).
 
-Man begegnet ihm kurz danach wieder. Der **mèlèkh** von [[Bavel|Bāvèl]] hat einen Befehl zu [[Yirmeyahu|Yiřməyāhū]] gegeben: Tut ihm nichts Böses. Néřgal Shařʾètsèř gehört zu denen, die ihn aus dem Hof holen lassen, in dem er bewacht wurde (*Jeremia* 39:13-14).
+Man begegnet ihm kurz danach wieder. Der **mèlèkh** von [[Bavel|Bāvèl]] hat einen Befehl zu [[Yirmeyahu|YiřməYāhū]] gegeben: Tut ihm nichts Böses. Néřgal Shařʾètsèř gehört zu denen, die ihn aus dem Hof holen lassen, in dem er bewacht wurde (*Jeremia* 39:13-14).
 
 ## Derselbe Name
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · נֵרְגַּל שַׁרְאֶצֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5371 gehört ihnen allen.
+
+Nature : personne

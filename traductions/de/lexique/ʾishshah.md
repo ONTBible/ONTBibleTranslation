@@ -52,7 +52,7 @@ Und es kann „jede“ heißen, sogar bei Dingen. In der Wüste verbindet man di
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 

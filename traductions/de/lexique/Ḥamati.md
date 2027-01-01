@@ -19,7 +19,7 @@ Im Text dient [[Ḥamat|Ḥămāth]] vor allem als Orientierungspunkt. [[Levoʾ-
 
 ## Das Hin und Her der Verbannten
 
-Später siedelt Assyrien die Völker um. Leute aus [[Ḥamat|Ḥămāth]] werden in [[Shomron|Shoməřōn]] angesiedelt, anstelle der Kinder von [[Yisraʾel|Yisřāʾél]] (*2. Könige* 17:24). Und *Jesaja* 11:11 spricht von denen, die **YHWH** zurückholen wird, gerade auch aus [[Ḥamat|Ḥămāth]].
+Später siedelt Assyrien die Völker um. Leute aus [[Ḥamat|Ḥămāth]] werden in [[Shomron|Shoməřōn]] angesiedelt, anstelle der Kinder von [[Yisraʾel|YisřāʾÉl]] (*2. Könige* 17:24). Und *Jesaja* 11:11 spricht von denen, die **YHWH** zurückholen wird, gerade auch aus [[Ḥamat|Ḥămāth]].
 
 ==Der Grenzpunkt des Landes ist ein Ort der Verbannung geworden.== Und ein Ort, von dem man zurückkommt.
 
@@ -37,3 +37,5 @@ Das Haus: [[Kenaʿan|Kənaʿan]], der Vater; [[Ḥam|Ḥām]], der Großvater; d
 ## Source
 
 2577 · הַחֲמָתִי
+
+Nature : peuple

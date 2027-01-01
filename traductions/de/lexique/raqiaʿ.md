@@ -41,7 +41,7 @@ Das Wort *řāqīaʿ* steht in diesem Vers nicht. Trotzdem erkennst du die beide
 
 ## Und darüber
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] hat einen *řāqīaʿ* aus der Nähe gesehen. Er spannte sich über vier Lebewesen, „*wie der Glanz eines furchtbaren Eises*“ (*Ezechiel* 1:22). Und oben auf diesem Eis stand ein Thron (1:26).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] hat einen *řāqīaʿ* aus der Nähe gesehen. Er spannte sich über vier Lebewesen, „*wie der Glanz eines furchtbaren Eises*“ (*Ezechiel* 1:22). Und oben auf diesem Eis stand ein Thron (1:26).
 
 ==Was für uns die Decke ist, ist für einen anderen der Fußboden.==
 

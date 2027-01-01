@@ -13,7 +13,7 @@
 
 ## Der Vorletzte seiner Zeile
 
-Acht Männer von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] haben fremde Frauen geheiratet. Binnūy ist der siebte, zwischen [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] und [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Esra* 10:30). Ein anderer [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] wird acht Verse weiter aus demselben Grund genannt (*Esra* 10:38). Um all diese Ehen zu prüfen, lud man die Männer zu festgesetzten Zeiten vor. Sie kamen mit den Ältesten und den Richtern ihrer Stadt (*Esra* 10:14).
+Acht Männer von [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] haben fremde Frauen geheiratet. Binnūy ist der siebte, zwischen [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]] und [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Esra* 10:30). Ein anderer [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] wird acht Verse weiter aus demselben Grund genannt (*Esra* 10:38). Um all diese Ehen zu prüfen, lud man die Männer zu festgesetzten Zeiten vor. Sie kamen mit den Ältesten und den Richtern ihrer Stadt (*Esra* 10:14).
 
 ## Derselbe Name
 
@@ -21,7 +21,7 @@ Drei weitere Personen tragen ihn.
 
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy aus der zweiten Familie von Bānī]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy, Sohn von Ḥénādād]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy, Vater von Nōʿadyāh]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy, Vater von NōʿadYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Drei weitere Personen tragen ihn.
 — · בִּנּוּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1131 gehört ihnen allen.
+
+Nature : personne

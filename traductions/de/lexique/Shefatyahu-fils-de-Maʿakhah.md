@@ -1,4 +1,4 @@
-# Shəfatyāhū, Sohn von Maʿăkhāh
+# ShəfatYāhū, Sohn von Maʿăkhāh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Shəfatyāhū* / שְׁפַטְיָהוּ) bedeutet „**YHWH** hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft.
+(*ShəfatYāhū* / שְׁפַטְיָהוּ) bedeutet „**YHWH** hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft.
 
 ## Das Oberhaupt von Shimʿōn
 
-Shəfatyāhū leitet den Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] zur Zeit von [[Dawid|Dāwid]] (*1. Chronik* 27:16). Er steht an zweiter Stelle in der Liste, direkt nach [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]], dem Oberhaupt von [[Reʾuven|Řəʾūvén]]. Die Reihenfolge ist die der Geburten: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] und [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sind die beiden ersten Söhne von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Die Liste endet mit diesen Worten: „*das sind die **sāřīm** der Stämme von [[Yisraʾel|Yisřāʾél]]*“, das heißt ihre Oberhäupter (*1. Chronik* 27:22).
+ShəfatYāhū leitet den Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] zur Zeit von [[Dawid|Dāwid]] (*1. Chronik* 27:16). Er steht an zweiter Stelle in der Liste, direkt nach [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]], dem Oberhaupt von [[Reʾuven|Řəʾūvén]]. Die Reihenfolge ist die der Geburten: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] und [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sind die beiden ersten Söhne von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Die Liste endet mit diesen Worten: „*das sind die **sāřīm** der Stämme von [[Yisraʾel|YisřāʾÉl]]*“, das heißt ihre Oberhäupter (*1. Chronik* 27:22).
 
 ## Siehe auch
 
@@ -25,8 +25,8 @@ Das Haus: [[Maʿakhah-de-la-tribu-de-Shimʿon|Maʿăkhāh]], der Vater.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū, Bogenschütze aus Binyāmin]]
-- [[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū, Sohn von Yəhōshāfāt]]
+- [[Shefatyahu-archer-de-Binyamin|ShəfatYāhū, Bogenschütze aus Binyāmin]]
+- [[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū, Sohn von Yəhōshāfāt]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁפַטְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

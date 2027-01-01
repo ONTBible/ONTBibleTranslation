@@ -42,3 +42,5 @@ Drei weitere Personen tragen ihn.
 — · אֱלִיפֶלֶט
 
 Mehrere Personen tragen diesen Namen; die Nummer 467 gehört ihnen allen.
+
+Nature : personne

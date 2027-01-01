@@ -35,3 +35,5 @@
 ## Source
 
 3086 · יְהוֹעַדָּן
+
+Nature : personne

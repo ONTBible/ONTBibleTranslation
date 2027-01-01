@@ -12,7 +12,7 @@
 
 ## Das Haus, auf das das Los fällt
 
-Nach der Niederlage von [[ʿAi|ʿAy]] steht [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] früh auf und lässt [[Yisraʾel|Yisřāʾél]] vortreten, Stamm für Stamm. [[Yehudah|Yəhūdāh]] wird getroffen. Dann, in [[Yehudah|Yəhūdāh]], die Sippe von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Dann, in dieser Sippe, das Haus von Zavdī (*Josua* 7:17).
+Nach der Niederlage von [[ʿAi|ʿAy]] steht [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] früh auf und lässt [[Yisraʾel|YisřāʾÉl]] vortreten, Stamm für Stamm. [[Yehudah|Yəhūdāh]] wird getroffen. Dann, in [[Yehudah|Yəhūdāh]], die Sippe von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Dann, in dieser Sippe, das Haus von Zavdī (*Josua* 7:17).
 
 Nun müssen noch die Männer dieses Hauses vortreten, einer nach dem anderen. Das Los fällt auf [[ʿAkhan|ʿĀkhān]], „*Sohn von [[Karmi-fils-de-Zavdi|Kařmī]], Sohn von Zavdī, Sohn von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], aus dem Stamm [[Yehudah|Yəhūdāh]]*“ (*Josua* 7:18). Er ist es, der gestohlen hat, was **YHWH** zustand. Zavdī ist sein Großvater; er selbst wird nicht beschuldigt.
 
@@ -47,3 +47,5 @@ Zwei weitere Personen tragen ihn.
 — · זַבְדִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2067 gehört ihnen allen.
+
+Nature : personne

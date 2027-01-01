@@ -43,3 +43,5 @@ Shaʿalvīm（シャʿアㇽ゚ヴィーㇺ）は、隣の[[ʾAyyalon|ʾAyyālō
 ## Source
 
 8169 · שַׁעַלְבִים
+
+Nature : lieu

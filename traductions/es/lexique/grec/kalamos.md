@@ -20,9 +20,9 @@ Se ve aquí. Unos soldados le ponen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un *kal
 
 ### El qānèh
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la emplea en 8 de los 10 usos comparados para (*qānèh* / קָנֶה | *kalamos* / κάλαμος). Esa palabra hebrea tiene la misma flexibilidad: el tallo, y la vara del agrimensor. [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve a un hombre de pie en la puerta, con «*la caña de medir*» en la mano (*Ezequiel* 40:3).
+La Septuaginta, la traducción griega de la Biblia hebrea, la emplea en 8 de los 10 usos comparados para (*qānèh* / קָנֶה | *kalamos* / κάλαμος). Esa palabra hebrea tiene la misma flexibilidad: el tallo, y la vara del agrimensor. [[Yeḥezqeʾl|YəḥèzqÉʾl]] ve a un hombre de pie en la puerta, con «*la caña de medir*» en la mano (*Ezequiel* 40:3).
 
-Es también la caña de [[Yeshaʿyahu|Yəshaʿyāhū]], que cita *Mateo*: «*No quebrará un* kalamon *cascado*» (*Mateo* 12:20).
+Es también la caña de [[Yeshaʿyahu|YəshaʿYāhū]], que cita *Mateo*: «*No quebrará un* kalamon *cascado*» (*Mateo* 12:20).
 
 ## Cómo lo sabemos
 

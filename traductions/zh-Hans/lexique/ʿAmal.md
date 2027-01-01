@@ -31,3 +31,5 @@
 ## Source
 
 6000 · עָמָל
+
+Nature : personne

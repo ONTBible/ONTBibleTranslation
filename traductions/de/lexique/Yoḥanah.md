@@ -42,3 +42,5 @@ Der **ʾīsh**: [[Khouzas]].
 G2489 · Ἰωάννα
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

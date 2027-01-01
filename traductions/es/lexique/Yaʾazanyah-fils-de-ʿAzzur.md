@@ -1,4 +1,4 @@
-# Yaʾăzanyāh, hijo de ʿAzzuř
+# YaʾăzanYāh, hijo de ʿAzzuř
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה). El nombre significa «Yāh oye». *Yāh* es una forma corta de **YHWH**.
+(*YaʾăzanYāh* / יַאֲזַנְיָה). El nombre significa «Yāh oye». *Yāh* es una forma corta de **YHWH**.
 
 ## La olla y la carne
 
-Yaʾăzanyāh es uno de los **sāřīm** del pueblo, uno de sus jefes. En visión, [[Yeḥezqeʾl|Yəḥèzqéʾl]] lo ve en la puerta oriental del templo, entre veinticinco hombres (*Ezequiel* 11:1).
+YaʾăzanYāh es uno de los **sāřīm** del pueblo, uno de sus jefes. En visión, [[Yeḥezqeʾl|YəḥèzqÉʾl]] lo ve en la puerta oriental del templo, entre veinticinco hombres (*Ezequiel* 11:1).
 
 Tienen una imagen propia para hablar del peligro: «*Ella es la olla, y nosotros somos la carne*» (*Ezequiel* 11:3). «Ella» es la ciudad. Piensan probablemente que sus murallas los protegen, como la olla guarda la carne del fuego. **YHWH** da la vuelta a la imagen: la carne son los muertos con que han llenado las calles, y a ellos los sacarán fuera (*Ezequiel* 11:7).
 
@@ -26,7 +26,7 @@ Su casa: [[ʿAzzur-pere-de-Yaʾazanyah|ʿAzzuř]], su padre.
 
 Otra persona lo lleva.
 
-- [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh, hijo de Yiřməyāhū el Řékhāvī]]
+- [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh, hijo de YiřməYāhū el Řékhāvī]]
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · יַאֲזַנְיָה
 
 Varias personas llevan este nombre; el número 2970 es el de todas ellas.
+
+Nature : personne

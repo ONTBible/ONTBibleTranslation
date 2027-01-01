@@ -27,3 +27,5 @@ La même phrase revient plus loin. [[Mordekhai|Mořdŏkhay]] fait écrire des le
 ## Source
 
 1912 · הֹדּוּ
+
+Nature : lieu

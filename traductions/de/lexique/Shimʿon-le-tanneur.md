@@ -61,3 +61,5 @@ Elf weitere Personen tragen ihn.
 G4613 · Σίμων
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

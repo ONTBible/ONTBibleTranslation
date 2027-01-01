@@ -1,4 +1,4 @@
-# Shāfāt（シャーファーㇳ）、Shəmaʿyāh（シェ˘マʿァヤー）の息子
+# Shāfāt（シャーファーㇳ）、ShəmaʿYāh（シェ˘マʿァヤー）の息子
 
 ## 発音
 
@@ -13,13 +13,13 @@
 
 ## 六人なのに、名は五つ
 
-Shāfāt（シャーファーㇳ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）の息子たちの一覧の、最後の人です。その名のすぐ後で、節は人数を言います。「*六人*」（*歴代誌上* 3:22）。ところが数え直してみると、名は五つです。[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）、Shāfāt（シャーファーㇳ）。写すときに名が一つ失われたのかもしれません。あるいは、父の[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）も数に入っているのかもしれません。Shāfāt（シャーファーㇳ）という名の人の中でいちばんよく知られているのは、**nāvīʾ**（ナーヴィーʾ）の[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）の[[Shafat-pere-d-ʾElishaʿ|父]]です（*列王記上* 19:16）。
+Shāfāt（シャーファーㇳ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（シェ˘マʿァヤー）の息子たちの一覧の、最後の人です。その名のすぐ後で、節は人数を言います。「*六人*」（*歴代誌上* 3:22）。ところが数え直してみると、名は五つです。[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（ネ˘ʿアㇽヤー）、Shāfāt（シャーファーㇳ）。写すときに名が一つ失われたのかもしれません。あるいは、父の[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（シェ˘マʿァヤー）も数に入っているのかもしれません。Shāfāt（シャーファーㇳ）という名の人の中でいちばんよく知られているのは、**nāvīʾ**（ナーヴィーʾ）の[[ʾElishaʿ|ʾĔlīshāʿ]]（エ˘リ゚ーシャーʿァ）の[[Shafat-pere-d-ʾElishaʿ|父]]です（*列王記上* 19:16）。
 
 ## あわせて読む
 
-家：父[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（シェ˘マʿァヤー）。
+家：父[[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（シェ˘マʿァヤー）。
 
-兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（ネ˘ʿアㇽヤー）。
+兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（ʿハットゥーㇱ）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（イィㇰ゙アーㇽ゚）、[[Bariaḥ|Bāřīaḥ]]（バーリーァʿㇵ）、[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（ネ˘ʿアㇽヤー）。
 
 ## 同じ名の人
 
@@ -41,3 +41,5 @@ Shāfāt（シャーファーㇳ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙�
 — · שָׁפָט
 
 この名を持つ人は何人もいます。8202番は、その全員に共通の番号です。
+
+Nature : personne

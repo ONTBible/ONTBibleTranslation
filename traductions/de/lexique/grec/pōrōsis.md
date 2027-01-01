@@ -15,7 +15,7 @@ Im Griechischen ist die (*pōrōsis* / πώρωσις) zuerst die Arbeit des Kö
 
 Der Brief an die Epheser verwendet dieselben Wörter für die **gōyim** und stellt die Unwissenheit daneben (*Epheser* 4:18).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] gibt ihr Grenzen: „*Eine* pōrōsis *ist zum Teil über* [[Yisraʾel|Yisřāʾél]] *gekommen, bis die Fülle der* **gōyim** *hineingelangt ist*“ (*Römer* 11:25). Nur ein Teil, und nur bis zu einem bestimmten Zeitpunkt.
+[[Shaʾul-de-Tarsos|Shāʾūl]] gibt ihr Grenzen: „*Eine* pōrōsis *ist zum Teil über* [[Yisraʾel|YisřāʾÉl]] *gekommen, bis die Fülle der* **gōyim** *hineingelangt ist*“ (*Römer* 11:25). Nur ein Teil, und nur bis zu einem bestimmten Zeitpunkt.
 
 ## Woher wir das wissen
 

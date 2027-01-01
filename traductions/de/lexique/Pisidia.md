@@ -35,3 +35,5 @@ Die Stadt, in der der Weg beginnt: [[Perge|Pergē]]. Die, in der er endet: [[Ant
 G4099 · Πισιδία
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

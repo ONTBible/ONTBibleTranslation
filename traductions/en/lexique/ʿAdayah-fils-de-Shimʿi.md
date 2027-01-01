@@ -1,4 +1,4 @@
-# ʿĂdāyāh, son of Shimʿī
+# ʿĂdāYāh, son of Shimʿī
 
 ## Pronunciation
 
@@ -9,29 +9,29 @@
 
 ## The **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה). The name means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
+(*ʿĂdāYāh* / עֲדָיָה). The name means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
 
 ## Three brothers to end the list
 
-[[Shimʿi-pere-de-Yaqim|Shimʿī]] has nine sons. The last three are in the same verse: ʿĂdāyāh, [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]] (*1 Chronicles* 8:21). Two of these three names end in *Yāh*.
+[[Shimʿi-pere-de-Yaqim|Shimʿī]] has nine sons. The last three are in the same verse: ʿĂdāYāh, [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]] (*1 Chronicles* 8:21). Two of these three names end in *Yāh*.
 
-[[ʿAdayah-pere-de-Yedidah|Another ʿĂdāyāh]] is the grandfather of a king of [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|Yoʾshiyyāhū]]. He lived in a small town, [[Botsqat|Botsqath]] (*2 Kings* 22:1).
+[[ʿAdayah-pere-de-Yedidah|Another ʿĂdāYāh]] is the grandfather of a king of [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|YoʾshiYYāhū]]. He lived in a small town, [[Botsqat|Botsqath]] (*2 Kings* 22:1).
 
 ## See also
 
 House: [[Shimʿi-pere-de-Yaqim|Shimʿī]], the father.
 
-Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]], [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]].
+Brothers: [[Yaqim-fils-de-Shimʿi|Yāqīm]], [[Zikhri-fils-de-Shimʿi|Zikhřī]], [[Zavdi-fils-de-Shimʿi|Zavdī]], [[ʾEliʿenay|ʾĔlīʿénay]], [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl]], [[Beraʾyah|BəřāʾYāh]] and [[Shimrat|Shimřāth]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh of the first family of Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh of the second family of Bānī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, son of Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, son of Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, father of Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh of the first family of Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh of the second family of Bānī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, son of Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, son of Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, father of Yədīdāh]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ Five other people bear it.
 — · עֲדָיָה
 
 Several people bear this name; the number 5718 belongs to all of them.
+
+Nature : personne

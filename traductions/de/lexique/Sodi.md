@@ -12,11 +12,11 @@
 
 Im Buch *Hiob* bedeuten dieselben Buchstaben „mein Kreis von Vertrauten“. Hiob klagt, dass alle diese Nahestehenden ihn verabscheuen (*Ijob* 19:19).
 
-Der Mann, der ihn trägt, gehört zum Stamm [[Zevulun|Zəvūlun]]. Er wird nur einmal genannt, als Vater von [[Gaddiʾel|Gaddīʾél]], auf der Liste der zwölf Kundschafter von [[Kenaʿan|Kənaʿan]] (*Numeri* 13:10). Niemand sonst heißt in der Bibel so.
+Der Mann, der ihn trägt, gehört zum Stamm [[Zevulun|Zəvūlun]]. Er wird nur einmal genannt, als Vater von [[Gaddiʾel|GaddīʾÉl]], auf der Liste der zwölf Kundschafter von [[Kenaʿan|Kənaʿan]] (*Numeri* 13:10). Niemand sonst heißt in der Bibel so.
 
 ## Siehe auch
 
-Der Sohn: [[Gaddiʾel|Gaddīʾél]].
+Der Sohn: [[Gaddiʾel|GaddīʾÉl]].
 
 ## Woher wir das wissen
 
@@ -27,3 +27,5 @@ Der Sohn: [[Gaddiʾel|Gaddīʾél]].
 ## Source
 
 5476 · סוֹדִי
+
+Nature : personne

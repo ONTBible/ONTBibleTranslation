@@ -19,11 +19,11 @@ The word is made of *huios*, the son, and *thesis*, the act of placing. *Huiothe
 
 “*You did not receive a* **řūaḥ** *of slavery, to fall back into fear, but a* **řūaḥ** *of* huiothesia, *by which we cry out:* ʾAbbaʾ, *Father!*” (*elabete pneuma huiothesias* / ἐλάβετε πνεῦμα υἱοθεσίας), *Romans* 8:15. A few verses later, the same thing is ==still awaited==: “*we groan within ourselves, waiting for the* huiothesia”, verse 23. It has already been received, and it is not here yet.
 
-The third use counts the word among the things that belong to [[Yisraʾel|Yisřāʾél]]: “*theirs are the* huiothesia *and the* **Kāvōd**” (*hōn hē huiothesia kai hē doxa* / ὧν ἡ υἱοθεσία καὶ ἡ δόξα), *Romans* 9:4. ==So the Greek word names something Hebrew already had==, and said in another way.
+The third use counts the word among the things that belong to [[Yisraʾel|YisřāʾÉl]]: “*theirs are the* huiothesia *and the* **Kāvōd**” (*hōn hē huiothesia kai hē doxa* / ὧν ἡ υἱοθεσία καὶ ἡ δόξα), *Romans* 9:4. ==So the Greek word names something Hebrew already had==, and said in another way.
 
 ### Hebrew does not have the word; it has the spoken word
 
-Biblical Hebrew has no term for adoption. It has ==a word that, once spoken, makes the son==. **YHWH** sends this message to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]: “*my son, my firstborn,* [[Yisraʾel|Yisřāʾél]]” (*bənī vəkhořī Yisřāʾél* / בְּנִי בְכֹרִי יִשְׂרָאֵל), *Exodus* 4:22. To the son of [[Dawid|Dāwid]] he promises: “*I will be a father for him, and he will be a son for me*” (*ʾănī ʾèhyèh lō lə-ʾāv wə-hūʾ yihyèh lī lə-vén* / אֲנִי אֶהְיֶה לּוֹ לְאָב וְהוּא יִהְיֶה לִּי לְבֵן), *2 Samuel* 7:14.
+Biblical Hebrew has no term for adoption. It has ==a word that, once spoken, makes the son==. **YHWH** sends this message to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]: “*my son, my firstborn,* [[Yisraʾel|YisřāʾÉl]]” (*bənī vəkhořī YisřāʾÉl* / בְּנִי בְכֹרִי יִשְׂרָאֵל), *Exodus* 4:22. To the son of [[Dawid|Dāwid]] he promises: “*I will be a father for him, and he will be a son for me*” (*ʾănī ʾèhyèh lō lə-ʾāv wə-hūʾ yihyèh lī lə-vén* / אֲנִי אֶהְיֶה לּוֹ לְאָב וְהוּא יִהְיֶה לִּי לְבֵן), *2 Samuel* 7:14.
 
 The construction is that of *hāyāh le-*: ==to become, for someone==. Speaking is what does it. The psalm even uses the verb for birth: “*you are my son; today I have fathered you*” (*bənī ʾattāh ʾănī ha-yōm yəlidtīkhā* / בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ), *Psalms* 2:7. That son is born ==by words with a date on them==, “today”.
 

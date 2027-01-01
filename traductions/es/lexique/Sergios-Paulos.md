@@ -31,3 +31,5 @@ G4588 · Σέργιος
 G3972 · Παῦλος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Σέργιος Παῦλος.
+
+Nature : personne

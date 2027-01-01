@@ -23,3 +23,5 @@ Der Text sagt nicht, warum sie dieses Risiko auf sich genommen hat, und auch nic
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

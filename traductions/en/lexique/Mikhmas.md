@@ -24,7 +24,7 @@ Between the two camps there is a ravine. Two teeth of rock stand on either side 
 
 ## Later
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] sees an invader coming down toward [[Yerushalayim|Yəřūshālayim]], village after village. At Mikhmās, he leaves his baggage (*Isaiah* 10:28). After the exile, 122 men of Mikhmās come back from [[Bavel|Bāvèl]] (*Ezra* 2:27).
+[[Yeshaʿyahu|YəshaʿYāhū]] sees an invader coming down toward [[Yerushalayim|Yəřūshālayim]], village after village. At Mikhmās, he leaves his baggage (*Isaiah* 10:28). After the exile, 122 men of Mikhmās come back from [[Bavel|Bāvèl]] (*Ezra* 2:27).
 
 ## Where it is
 
@@ -44,3 +44,5 @@ Those in the story: [[Yehonatan|Yōnāthān]], [[Shaʾul-fils-de-Qish|Shāʾūl]
 ## Source
 
 4363 · מִכְמָשׂ
+
+Nature : lieu

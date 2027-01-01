@@ -10,7 +10,7 @@
 
 The outline of a plant, the complexion of a face, the figures that pass through a dream: the Greeks say (*morfē* / μορφή) for the way a thing looks when it shows itself. They readily say it of beauty.
 
-A craftsman, in [[Yeshaʿyahu|Yəshaʿyāhū]], carves wood “*after the* tavnīth *of an* **ʾīsh**” (*Isaiah* 44:13). The Septuagint, the Greek translation, puts *morfē* there. The word is rare in it.
+A craftsman, in [[Yeshaʿyahu|YəshaʿYāhū]], carves wood “*after the* tavnīth *of an* **ʾīsh**” (*Isaiah* 44:13). The Septuagint, the Greek translation, puts *morfē* there. The word is rare in it.
 
 ### Two forms in one sentence
 

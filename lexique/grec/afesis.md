@@ -16,7 +16,7 @@ Les chevaux trépignent derrière la barrière. On l'ouvre, ils partent : c'est 
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a posé surtout sur (*yōvél* / יוֹבֵל), le jubilé : 20 emplois sur 37. Cette cinquantième année, chacun retourne à sa terre et à sa famille (*Lévitique* 25:10). Le reste va dans le même sens : *dəřōř*, la mise en liberté, et *shəmittāh*, la remise des dettes tous les sept ans. ==L'*afesis* de la Bible grecque a des champs, des dettes et des esclaves.==
 
-À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *proclamer aux captifs* l'afesis » (*Luc* 4:18). L'hébreu de ce passage dit bien *dəřōř* (*Ésaïe* 61:1).
+À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit le rouleau de [[Yeshaʿyahu|YəshaʿYāhū]] : « *proclamer aux captifs* l'afesis » (*Luc* 4:18). L'hébreu de ce passage dit bien *dəřōř* (*Ésaïe* 61:1).
 
 ### La **ḥattāʾth** qu'on laisse partir
 

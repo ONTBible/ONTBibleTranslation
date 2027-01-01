@@ -19,28 +19,28 @@
 
 ## 町に残る人々
 
-この一族の一人[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]（ʿア˘ダーヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みつきます。住民の二つの一覧は、彼の血筋を[[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]]（マㇽ゚キッヤー）の息子Pashḥūř（パㇱʿフーㇽ）までさかのぼらせています（*歴代誌上* 9:12と*ネヘミヤ記* 11:12）。
+この一族の一人[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みつきます。住民の二つの一覧は、彼の血筋を[[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]]（マㇽ゚キッヤー）の息子Pashḥūř（パㇱʿフーㇽ）までさかのぼらせています（*歴代誌上* 9:12と*ネヘミヤ記* 11:12）。
 
 ## 六つの結婚
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代、ほかの民の女と結婚した男たちが調べられます。その一覧に、Pashḥūř（パㇱʿフーㇽ）の家の**kohănīm**（コハ˘ニーㇺ）が六人います。最初は[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）です（*エズラ記* 10:22）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代、ほかの民の女と結婚した男たちが調べられます。その一覧に、Pashḥūř（パㇱʿフーㇽ）の家の**kohănīm**（コハ˘ニーㇺ）が六人います。最初は[[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）です（*エズラ記* 10:22）。
 
-Pashḥūř（パㇱʿフーㇽ）自身は、もっと前に生きた人です。*エレミヤ書*は、町が取られる前の、同じく[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]（マㇽ゚キッヤー）の息子である[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）のことを語っています（*エレミヤ書* 21:1）。一族は彼から出たのかもしれません。そう言い切る節はありません。
+Pashḥūř（パㇱʿフーㇽ）自身は、もっと前に生きた人です。*エレミヤ書*は、町が取られる前の、同じく[[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]]（マㇽ゚キッヤー）の息子である[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]（パㇱʿフーㇽ）のことを語っています（*エレミヤ書* 21:1）。一族は彼から出たのかもしれません。そう言い切る節はありません。
 
 ## あわせて読む
 
-家：父[[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]]（マㇽ゚キッヤー）。
+家：父[[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]]（マㇽ゚キッヤー）。
 
-息子：[[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]]（ゼ˘ッハㇽヤー）。
+息子：[[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]]（ゼ˘ッハㇽヤー）。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř（パㇱʿフーㇽ）、ʾImméř（イㇺメーㇽ）の息子]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（パㇱʿフーㇽ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、Malkiyyāh（マㇽ゚キッヤー）の息子]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř（パㇱʿフーㇽ）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）に遣わされた、MalkiYYāh（マㇽ゚キッヤー）の息子]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř（パㇱʿフーㇽ）、誓約に印を押したkohén（コヘーン）]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（パㇱʿフーㇽ）、Gədalyāhū（ゲ˘ダㇽ゚ヤーフー）の父]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř（パㇱʿフーㇽ）、GədalYāhū（ゲ˘ダㇽ゚ヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -54,3 +54,5 @@ Pashḥūř（パㇱʿフーㇽ）自身は、もっと前に生きた人です�
 — · פַּשְׁחוּר
 
 この名を持つ人は何人もいます。6583番は、その全員に共通の番号です。
+
+Nature : personne · peuple

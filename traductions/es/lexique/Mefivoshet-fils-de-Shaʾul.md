@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · מְפִבֹשֶׁת
 
 Varias personas llevan este nombre; el número 4648 es el de todas ellas.
+
+Nature : personne

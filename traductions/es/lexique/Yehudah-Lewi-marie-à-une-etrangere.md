@@ -16,7 +16,7 @@
 
 [[Yehudah|Yəhūdāh]] es el nombre de una tribu, y luego de todo un país. Sin embargo, el hombre del que se trata aquí no es de esa tribu. Es de la de [[Lewi|Léwī]], y sirve en el santuario.
 
-Es uno de los seis [[Lewi|Ləwiyyim]] casados con extranjeras en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], entre [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] y [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Esdras* 10:23).
+Es uno de los seis [[Lewi|Ləwiyyim]] casados con extranjeras en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], entre [[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]] y [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Esdras* 10:23).
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otras once personas lo llevan.
 — · יְהוּדָה
 
 Varias personas llevan este nombre; el número 3063 es el de todas ellas.
+
+Nature : personne

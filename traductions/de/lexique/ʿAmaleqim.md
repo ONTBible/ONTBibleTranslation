@@ -18,7 +18,7 @@ Philon von Alexandria verstand ihn im ersten Jahrhundert als „das Volk, das le
 
 Was man weiß, betrifft das Land. Die Kundschafter, die [[Mosheh|Moshèh]] ausgesandt hat, sagen es in Numeri 13:29 so: „[[ʿAmaleq|ʿĂmāléq]] *wohnt im Land des Südens*“. Das ist ==der Negev und die Wüste, die sich anschließt==, zwischen [[Kenaʿan|Kənaʿan]] und [[Mitsřayim]].
 
-Es sind vor allem Leute mit Herden, die Überfälle machen. Sie kommen mit ihren Kamelen und ihren Zelten herauf, wenn die Ernten von [[Yisraʾel|Yisřāʾél]] reif sind, und lassen nichts zurück (Richter 6:3-5). Aber sie haben auch eine Stadt, die der König [[Shaʾul-fils-de-Qish|Shāʾūl]] angreift (1. Samuel 15:5).
+Es sind vor allem Leute mit Herden, die Überfälle machen. Sie kommen mit ihren Kamelen und ihren Zelten herauf, wenn die Ernten von [[Yisraʾel|YisřāʾÉl]] reif sind, und lassen nichts zurück (Richter 6:3-5). Aber sie haben auch eine Stadt, die der König [[Shaʾul-fils-de-Qish|Shāʾūl]] angreift (1. Samuel 15:5).
 
 ## Ein Name, der zu früh kommt
 
@@ -32,7 +32,7 @@ Die alten Leser hatten es gesehen. Rashi schreibt es im elften Jahrhundert in ei
 
 In der Genesis sind sie nur eine Station. Aber sie wohnen ==an dem Weg, auf dem man aus [[Mitsrayim|Mitsřayim]] ausziehen wird==.
 
-Als [[Yisraʾel|Yisřāʾél]] gerade das Meer durchquert hat, sind sie die Ersten, die es angreifen, in [[Refidim|Řəfīdīm]] (Exodus 17:8). Das Deuteronomium sagt, wie: Sie haben ==den Schwanz des Zuges== abgeschnitten, die Nachzügler, „*als du erschöpft und am Ende warst*“ (Deuteronomium 25:18). Das Verb ist von dem Wort „Schwanz“ abgeleitet.
+Als [[Yisraʾel|YisřāʾÉl]] gerade das Meer durchquert hat, sind sie die Ersten, die es angreifen, in [[Refidim|Řəfīdīm]] (Exodus 17:8). Das Deuteronomium sagt, wie: Sie haben ==den Schwanz des Zuges== abgeschnitten, die Nachzügler, „*als du erschöpft und am Ende warst*“ (Deuteronomium 25:18). Das Verb ist von dem Wort „Schwanz“ abgeleitet.
 
 ## Siehe auch
 
@@ -54,3 +54,5 @@ Die, die sie schlagen: [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [
 6003 · עֲמָלֵקִי
 
 Man liest diesen Namen in *Genesis* 14:7.
+
+Nature : peuple

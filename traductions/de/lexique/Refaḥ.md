@@ -32,3 +32,5 @@ Die Geschwister: [[Sheʾerah|Shèʾĕřāh]] und [[Reshef|Řèshèf]].
 ## Source
 
 7506 · רֶפַח
+
+Nature : personne

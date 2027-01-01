@@ -33,3 +33,5 @@ Die Brüder: [[Manaḥat|Mānaḥath]], [[ʿEval|ʿÉvāl]], [[Shefo|Shəfō]] u
 ## Source
 
 5935 · עַלְוָן
+
+Nature : personne

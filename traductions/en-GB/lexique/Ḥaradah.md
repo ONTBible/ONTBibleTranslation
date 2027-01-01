@@ -14,7 +14,7 @@
 
 ## A camp named after fear
 
-[[Yisraʾel|Yisřāʾél]] camps in the desert, stage by stage. *Numbers* 33 keeps the list. The people leave a mountain, and then: “*They camped at Ḥăřādāh*” (33:24). In the next verse: “*They set out from Ḥăřādāh and camped at* [[Maqhelot|Maqhéloth]]” (33:25).
+[[Yisraʾel|YisřāʾÉl]] camps in the desert, stage by stage. *Numbers* 33 keeps the list. The people leave a mountain, and then: “*They camped at Ḥăřādāh*” (33:24). In the next verse: “*They set out from Ḥăřādāh and camped at* [[Maqhelot|Maqhéloth]]” (33:25).
 
 ==Who trembled, and before what?== The text does not say. The next stage is called “the gatherings”.
 
@@ -33,3 +33,5 @@ The next stage: [[Maqhelot|Maqhéloth]]. The one who trembles: [[Yitsḥaq|Yits�
 ## Source
 
 2732 · חֲרָדָה
+
+Nature : lieu

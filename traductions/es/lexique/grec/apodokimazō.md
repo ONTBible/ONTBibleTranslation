@@ -8,7 +8,7 @@
 
 Se examina a un candidato, se ve que no tiene lo necesario, se lo descarta. (*apodokimazō* / ἀποδοκιμάζω) es rechazar ==después de examinar==. Alguien miró, y luego dijo que no.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, los ocho usos comparados traducen todos el mismo verbo: (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), rechazar. [[Yirmeyahu|Yiřməyāhū]] lo usa para un metal que el fundidor no logra purificar: «*plata rechazada, así los han llamado, porque* **YHWH** *los ha rechazado*» (*Jeremías* 6:30).
+En la Septuaginta, la traducción griega de la Biblia hebrea, los ocho usos comparados traducen todos el mismo verbo: (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), rechazar. [[Yirmeyahu|YiřməYāhū]] lo usa para un metal que el fundidor no logra purificar: «*plata rechazada, así los han llamado, porque* **YHWH** *los ha rechazado*» (*Jeremías* 6:30).
 
 El hebreo tiene otra vez *māʾas* en el salmo de los constructores (*Salmos* 118:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita: «*La piedra que* apedokimasan *los constructores, esa ha llegado a ser cabeza de ángulo*» (*Mateo* 21:42). Los que la rechazan son gente del oficio.
 

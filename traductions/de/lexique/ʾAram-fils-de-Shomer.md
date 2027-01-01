@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*ʾĂřām* / אֲרָם). Das ist der Name eines Volkes und eines Landes, nördlich von [[Yisraʾel|Yisřāʾél]]. Man ist nicht sicher, was er bedeutet.
+(*ʾĂřām* / אֲרָם). Das ist der Name eines Volkes und eines Landes, nördlich von [[Yisraʾel|YisřāʾÉl]]. Man ist nicht sicher, was er bedeutet.
 
 ## Der Name eines Landes für ein Kind von ʾĀshéř
 
@@ -29,7 +29,7 @@ Die Brüder: [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Rohgah|Řohgāh]] und [[Ḥ
 Zwei weitere Personen tragen ihn.
 
 - [[ʾAram|ʾĂřām]]
-- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, Sohn von Qəmūʾél]]
+- [[ʾAram-fils-de-Qemuʾel|ʾĂřām, Sohn von QəmūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲרָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 758 gehört ihnen allen.
+
+Nature : personne

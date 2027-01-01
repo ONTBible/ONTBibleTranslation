@@ -1,4 +1,4 @@
-# Řəfāyāh, descendiente de Zəřubbāvèl
+# ŘəfāYāh, descendiente de Zəřubbāvèl
 
 ## Pronunciación
 
@@ -10,25 +10,25 @@
 
 ## El **Shém**
 
-(*Řəfāyāh* / רְפָיָה). El nombre significa «Yāh ha curado». *Yāh* es una forma corta de **YHWH**.
+(*ŘəfāYāh* / רְפָיָה). El nombre significa «Yāh ha curado». *Yāh* es una forma corta de **YHWH**.
 
-## «*Los hijos de Řəfāyāh*»
+## «*Los hijos de ŘəfāYāh*»
 
-En la lista de la casa de [[Dawid|Dāwid]], después de la vuelta de [[Bavel|Bāvèl]], Řəfāyāh abre una serie de cuatro familias: la suya, luego las de [[ʾArnan|ʾAřnān]], de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] y de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Crónicas* 3:21). Se anuncian sus hijos, pero faltan sus nombres. ¿Es un hijo de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], citado al principio del versículo, o un primo? La frase deja abiertas las dos lecturas.
+En la lista de la casa de [[Dawid|Dāwid]], después de la vuelta de [[Bavel|Bāvèl]], ŘəfāYāh abre una serie de cuatro familias: la suya, luego las de [[ʾArnan|ʾAřnān]], de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] y de [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]] (*1 Crónicas* 3:21). Se anuncian sus hijos, pero faltan sus nombres. ¿Es un hijo de [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], citado al principio del versículo, o un primo? La frase deja abiertas las dos lecturas.
 
 ## Ver también
 
-Su casa: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], su padre.
+Su casa: [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], su padre.
 
-Sus hermanos: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] y [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+Sus hermanos: [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]], [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]] y [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Refayah-fils-de-Tolaʿ|Řəfāyāh, hijo de Tōlāʿ]]
-- [[Refayah-fils-de-Yishʿi|Řəfāyāh, hijo de Yishʿī]]
-- [[Refayah-fils-de-Ḥur|Řəfāyāh, hijo de Ḥūř]]
+- [[Refayah-fils-de-Tolaʿ|ŘəfāYāh, hijo de Tōlāʿ]]
+- [[Refayah-fils-de-Yishʿi|ŘəfāYāh, hijo de Yishʿī]]
+- [[Refayah-fils-de-Ḥur|ŘəfāYāh, hijo de Ḥūř]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · רְפָיָה
 
 Varias personas llevan este nombre; el número 7509 es el de todas ellas.
+
+Nature : personne

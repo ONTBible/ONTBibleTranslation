@@ -33,3 +33,5 @@
 ## Source
 
 8221 · שְׁפָם
+
+Nature : lieu

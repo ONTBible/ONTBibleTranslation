@@ -8,7 +8,7 @@
 
 Your foot hits something, and you lose your balance. That is (*ptaiō* / πταίω): to stumble, to make a misstep. The Greeks also said it of a doctor who gets it wrong, of a tongue that stammers, of a country beaten in war.
 
-Here, it is always an image. [[Shaʾul-de-Tarsos|Shāʾūl]] asks, about [[Yisraʾel|Yisřāʾél]]: “*did they* eptaisan *so as to fall? May that not be!*” (*Romans* 11:11). ==Stumbling and falling are two things.==
+Here, it is always an image. [[Shaʾul-de-Tarsos|Shāʾūl]] asks, about [[Yisraʾel|YisřāʾÉl]]: “*did they* eptaisan *so as to fall? May that not be!*” (*Romans* 11:11). ==Stumbling and falling are two things.==
 
 The letter of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] uses the verb three times. Whoever keeps the whole *Tōřāh* “*but* ptaisē *on a single point has become answerable for all of it*” (*James* 2:10). Then the writer includes himself: “*For we all* ptaiomen *a great deal. If someone does not* ptaiei *in speech, that one is a man who is complete*” (*James* 3:2).
 

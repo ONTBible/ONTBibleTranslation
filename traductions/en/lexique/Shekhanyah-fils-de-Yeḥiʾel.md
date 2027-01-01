@@ -1,4 +1,4 @@
-# Shəkhanyāh, son of Yəḥīʾél
+# ShəkhanYāh, son of YəḥīʾÉl
 
 ## Pronunciation
 
@@ -12,30 +12,30 @@
 
 ## The **Shém**
 
-(*Shəkhanyāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
+(*ShəkhanYāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
 
 ## The one who speaks up
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is on the ground in front of the house of God. He is weeping: men of the people have married foreign women, despite the instructions of [[Mosheh|Moshèh]]. A large crowd weeps with him.
 
-Then Shəkhanyāh, son of [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], speaks. “*Now, there is hope for [[Yisraʾel|Yisřāʾél]]*”, he says (*Ezra* 10:2). He proposes that they pledge before God to send away these women and their children. Then he urges [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] on: “*Get up, for the matter is yours*” (*Ezra* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gets up.
+Then ShəkhanYāh, son of [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]], speaks. “*Now, there is hope for [[Yisraʾel|YisřāʾÉl]]*”, he says (*Ezra* 10:2). He proposes that they pledge before God to send away these women and their children. Then he urges [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] on: “*Get up, for the matter is yours*” (*Ezra* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gets up.
 
-Later, a son of Shəkhanyāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], keeper of the East Gate, repairs the wall (*Nehemiah* 3:29). We do not know whether this is the same Shəkhanyāh.
+Later, a son of ShəkhanYāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]], keeper of the East Gate, repairs the wall (*Nehemiah* 3:29). We do not know whether this is the same ShəkhanYāh.
 
 ## See also
 
-House: [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], the father.
+House: [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl]], the father.
 
-Son: [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]].
+Son: [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant of Zəřubbāvèl]]
-- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, son of ʾĀřaḥ]]
-- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, son of Yaḥăzīʾél]]
-- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, named with Pařʿosh]]
+- [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh, descendant of Zəřubbāvèl]]
+- [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh, son of ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh, son of YaḥăzīʾÉl]]
+- [[Shekhanyah-nomme-avec-Parʿosh|ShəkhanYāh, named with Pařʿosh]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Four other people bear it.
 — · שְׁכַנְיָה
 
 Several people bear this name; the number 7935 belongs to all of them.
+
+Nature : personne

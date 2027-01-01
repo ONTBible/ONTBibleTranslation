@@ -15,9 +15,9 @@
 
 ## El lugar
 
-Está ==al oriente del [[Yařdén]]==, en el [[Gilʿād]], en la frontera entre Gad y [[Menashsheh|Mənashshèh]] (*Josué* 13:26, 30). En el camino de vuelta, se encuentra entre el montón de piedras levantado con [[Lāvān]] y el vado de [[Peniʾel|Pənīʾél]]: ==los **malʾākhīm** primero, el **ʾīsh** de la noche después==.
+Está ==al oriente del [[Yařdén]]==, en el [[Gilʿād]], en la frontera entre Gad y [[Menashsheh|Mənashshèh]] (*Josué* 13:26, 30). En el camino de vuelta, se encuentra entre el montón de piedras levantado con [[Lāvān]] y el vado de [[Peniʾel|PənīʾÉl]]: ==los **malʾākhīm** primero, el **ʾīsh** de la noche después==.
 
-==No se sabe con certeza dónde estaba.== Dos arqueólogos, Israel Finkelstein y Tallay Ornan, propusieron en 2024 una colina de Jordania, Tall adh-Dhahab al-Gharbi. Otra colina, más pequeña, se alza muy cerca; sería [[Peniʾel|Pənīʾél]]. En la primera se han encontrado bloques de piedra grabados: un león, una palmera, unos tañedores de lira. Ellos ven allí la residencia de un rey de [[Yisraʾel|Yisřāʾél]], en el siglo VIII antes de nuestra era.
+==No se sabe con certeza dónde estaba.== Dos arqueólogos, Israel Finkelstein y Tallay Ornan, propusieron en 2024 una colina de Jordania, Tall adh-Dhahab al-Gharbi. Otra colina, más pequeña, se alza muy cerca; sería [[Peniʾel|PənīʾÉl]]. En la primera se han encontrado bloques de piedra grabados: un león, una palmera, unos tañedores de lira. Ellos ven allí la residencia de un rey de [[Yisraʾel|YisřāʾÉl]], en el siglo VIII antes de nuestra era.
 
 ## Lo que el corpus hace con él
 
@@ -33,7 +33,7 @@ Más tarde, bajo [[Shelomoh|Shəlomoh]], la ciudad es la sede de uno de sus doce
 
 El que da nombre al lugar: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-Las etapas de la misma vuelta: el montón de piedras de [[Lāvān]], luego el vado de [[Peniʾel|Pənīʾél]].
+Las etapas de la misma vuelta: el montón de piedras de [[Lāvān]], luego el vado de [[Peniʾel|PənīʾÉl]].
 
 Los que se refugian allí: [[Dāwid]], huyendo de [[ʾAvshālōm]].
 
@@ -46,3 +46,5 @@ Los que se refugian allí: [[Dāwid]], huyendo de [[ʾAvshālōm]].
 ## Source
 
 4266 · מַחֲנַיִם
+
+Nature : lieu

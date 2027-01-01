@@ -20,11 +20,11 @@ Später baut er ihr ein eigenes Haus (*1. Könige* 7:8). Das Buch der *Chronik* 
 
 ## Eine Stadt als Geschenk
 
-Pařʿoh zieht mit seinem Heer gegen [[Gezer|Gèzèř]] hinauf, eine Stadt, aus der [[Yisraʾel|Yisřāʾél]] die alten Bewohner nie vertrieben hatte. ==Er nimmt sie ein, verbrennt sie, tötet die, die dort leben, und schenkt sie dann seiner Tochter zur Hochzeit== (*1. Könige* 9:16). [[Shelomoh|Shəlomoh]] muss sie nur noch wieder aufbauen.
+Pařʿoh zieht mit seinem Heer gegen [[Gezer|Gèzèř]] hinauf, eine Stadt, aus der [[Yisraʾel|YisřāʾÉl]] die alten Bewohner nie vertrieben hatte. ==Er nimmt sie ein, verbrennt sie, tötet die, die dort leben, und schenkt sie dann seiner Tochter zur Hochzeit== (*1. Könige* 9:16). [[Shelomoh|Shəlomoh]] muss sie nur noch wieder aufbauen.
 
 ## Das geflohene Kind
 
-Dasselbe Buch erzählt eine andere Geschichte, die schon zur Zeit von [[Dawid|Dāwid]] begonnen hat. Das Heer von [[Yisraʾel|Yisřāʾél]] hat die Männer von [[ʾEdom|ʾĔdōm]] getötet. Ein kleiner Junge aus der Königsfamilie, [[Hadad-adversaire-de-Shelomoh|Hădad]], flieht mit Knechten seines Vaters und kommt nach [[Mitsrayim|Mitsřayim]].
+Dasselbe Buch erzählt eine andere Geschichte, die schon zur Zeit von [[Dawid|Dāwid]] begonnen hat. Das Heer von [[Yisraʾel|YisřāʾÉl]] hat die Männer von [[ʾEdom|ʾĔdōm]] getötet. Ein kleiner Junge aus der Königsfamilie, [[Hadad-adversaire-de-Shelomoh|Hădad]], flieht mit Knechten seines Vaters und kommt nach [[Mitsrayim|Mitsřayim]].
 
 Pařʿoh gibt ihm ein Haus, Brot und Land (*1. Könige* 11:18). Er gewinnt ihn lieb und gibt ihm die Schwester von [[Taḥpenes|Taḥpənés]], seiner Königin, zur Frau. Das Kind, das geboren wird, [[Genuvat|Gənuvath]], wächst im Palast mit den Söhnen von Pařʿoh auf.
 
@@ -47,11 +47,11 @@ Acht weitere Personen tragen ihn.
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh beim Auszug aus Mitsřayim]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, zur Zeit von ʾAvřām]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, zur Zeit von Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, zur Zeit von ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, der mit dem Weinbecher]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, Vater von BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, der die Jungen in den Fluss wirft]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ zur Zeit von TsidqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -65,3 +65,5 @@ Acht weitere Personen tragen ihn.
 — · פַּרְעֹה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6547 gehört ihnen allen.
+
+Nature : personne

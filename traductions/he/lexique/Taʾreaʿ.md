@@ -34,3 +34,5 @@
 ## Source
 
 8390 · תַּאְרֵעַ
+
+Nature : personne

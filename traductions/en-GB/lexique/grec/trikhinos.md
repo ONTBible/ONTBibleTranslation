@@ -14,7 +14,7 @@ From *thrix*, a hair, whether of a person or an animal, Greek draws (*trikhinos*
 
 When the sixth seal opens, “*the sun became black like a* trikhinos *sack, and the whole moon became like blood*” (*Revelation* 6:12). The cloth gives the colour.
 
-In [[Zekharyah-le-naviʾ|Zəkhařyāh]], the cloak of hair is what the **nəvīʾīm** wear. A day is coming, he says, when they will no longer put it on to deceive (*Zechariah* 13:4).
+In [[Zekharyah-le-naviʾ|ZəkhařYāh]], the cloak of hair is what the **nəvīʾīm** wear. A day is coming, he says, when they will no longer put it on to deceive (*Zechariah* 13:4).
 
 ## How we know this
 

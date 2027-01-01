@@ -16,7 +16,7 @@
 
 ʾÉthān ist ein Enkel von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Sein Vater [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] ist einer der beiden Zwillinge von [[Tamar-belle-fille-de-Yehudah|Tāmāř]] (*1. Chronik* 2:4-6).
 
-Ein [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] ist für seine Weisheit berühmt geblieben. Man nennt ihn hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1. Könige* 5:11 (4:31)). Im Hebräischen findet man in diesem Beinamen die drei Buchstaben von Zèřaḥ wieder. Das lässt an denselben Mann denken oder an einen Mann aus seiner Familie. Der Text selbst stellt die Verbindung nicht her. Von diesem hier sagt er nur noch eines: Er hat einen Sohn, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1. Chronik* 2:8).
+Ein [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] ist für seine Weisheit berühmt geblieben. Man nennt ihn hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1. Könige* 5:11 (4:31)). Im Hebräischen findet man in diesem Beinamen die drei Buchstaben von Zèřaḥ wieder. Das lässt an denselben Mann denken oder an einen Mann aus seiner Familie. Der Text selbst stellt die Verbindung nicht her. Von diesem hier sagt er nur noch eines: Er hat einen Sohn, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh]] (*1. Chronik* 2:8).
 
 ## Siehe auch
 
@@ -24,7 +24,7 @@ Das Haus: [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], der Vater.
 
 Die Brüder: [[Zavdi-fils-de-Zeraḥ|Zavdī]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] und [[Daraʿ|Dāřaʿ]].
 
-Der Sohn: [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]].
+Der Sohn: [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh]].
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Zwei weitere Personen tragen ihn.
 — · אֵיתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 387 gehört ihnen allen.
+
+Nature : personne

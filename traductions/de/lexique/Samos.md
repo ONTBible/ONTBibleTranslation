@@ -35,3 +35,5 @@ Die Station davor: [[Khios]]. Die Station danach: [[Miletos|Milētos]].
 ## Source
 
 G4544 · Σάμος
+
+Nature : lieu

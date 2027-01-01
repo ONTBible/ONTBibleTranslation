@@ -22,7 +22,7 @@ Le texte les place à [[Shekhem|Shəkhèm]], à [[Givʿon|Givʿōn]], et plus ha
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait la paix avec eux, et leur donne une **bəřīth** (*Josué* 9:15). Trois jours plus tard, on découvre qu'ils habitent à côté.
 
-Et maintenant ? Ils ont menti. Mais on leur a juré par **YHWH**, et ==la parole tient==. Ils vivront, comme coupeurs de bois et porteurs d'eau pour l'autel (9:27). *Josué* 11:19 le retient : aucune autre ville n'a fait la paix avec [[Yisraʾel|Yisřāʾél]].
+Et maintenant ? Ils ont menti. Mais on leur a juré par **YHWH**, et ==la parole tient==. Ils vivront, comme coupeurs de bois et porteurs d'eau pour l'autel (9:27). *Josué* 11:19 le retient : aucune autre ville n'a fait la paix avec [[Yisraʾel|YisřāʾÉl]].
 
 ## L'autre ruse
 
@@ -49,3 +49,5 @@ Une de leurs villes : [[Shekhem|Shəkhèm]].
 2340 · חִוִּי
 
 Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַחִוִּי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+
+Nature : peuple

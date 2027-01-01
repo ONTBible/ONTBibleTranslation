@@ -14,9 +14,9 @@
 
 ## 人数太多的民族
 
-一位新的 **mèlèkh**（麦列赫）在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）作王。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）曾经使这个国家免于饥荒，他却不认识这个人。他只看见 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙到处都是，就害怕起来：万一打仗，他们会站到敌人那边去。“*来吧，我们要用巧计对付他们*”，他说的就是这个民族（*出埃及记* 1:10）。
+一位新的 **mèlèkh**（麦列赫）在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）作王。[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）曾经使这个国家免于饥荒，他却不认识这个人。他只看见 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙到处都是，就害怕起来：万一打仗，他们会站到敌人那边去。“*来吧，我们要用巧计对付他们*”，他说的就是这个民族（*出埃及记* 1:10）。
 
-他派 **sāřīm**（萨¯哩¯姆），就是监工的头目，管着他们。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙给他造了两座存粮的城，[[Pitom|Pithom]]（皮梭姆）和 [[Raʿamses|Řaʿamsés]]（喇亚姆塞斯；*出埃及记* 1:11）。泥和砖使他们的日子苦不堪言。可是越压迫他们，他们就越多。
+他派 **sāřīm**（萨¯哩¯姆），就是监工的头目，管着他们。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙给他造了两座存粮的城，[[Pitom|Pithom]]（皮梭姆）和 [[Raʿamses|Řaʿamsés]]（喇亚姆塞斯；*出埃及记* 1:11）。泥和砖使他们的日子苦不堪言。可是越压迫他们，他们就越多。
 
 ## 给接生婆的命令
 
@@ -32,7 +32,7 @@
 
 [[Mosheh|Moshèh]]（摩榭°）长大以后，杀了一个正在打他弟兄的 [[Mitsri|Mitsřī]]（米茨哩¯）。Pařʿoh（帕尔俄°）听说了，就要处死他。[[Mosheh|Moshèh]]（摩榭°）逃到 [[Midyan|Midyān]]（米德雅¯恩）地去了（*出埃及记* 2:15）。
 
-过了很久，**mèlèkh**（麦列赫）死了。[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的子孙却仍然是奴隶，他们哀叫（*出埃及记* 2:23）。
+过了很久，**mèlèkh**（麦列赫）死了。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙却仍然是奴隶，他们哀叫（*出埃及记* 2:23）。
 
 ## 在希腊文里
 
@@ -50,10 +50,10 @@
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（帕尔俄°），ʾAvřām（阿弗喇¯姆）时代的]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh（帕尔俄°），Shəlomoh（舍罗摩°）时代的]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh（帕尔俄°），Yōséf（约¯塞夫）时代的]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时代的]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（帕尔俄°），ḤizqiYYāhū（希兹季伊雅¯胡¯）时代的]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（帕尔俄°），酒杯故事里的那一位]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），Bithyāh（比思雅¯°）的父亲]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），Tsidqiyyāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（帕尔俄°），BithYāh（比思雅¯°）的父亲]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（帕尔俄°），TsidqiYYāhū（齐德季伊雅¯胡¯）时代的 Ḥofřaʿ（豁夫喇鄂）]]
 
 ## 我们从哪里知道
 
@@ -69,3 +69,5 @@
 G5328 · Φαραώ
 
 叫这个名字的不止一个人；编号 6547 是他们共用的。
+
+Nature : personne

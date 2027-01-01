@@ -18,7 +18,7 @@ Der Blick kann auch dazu dienen, auszuwählen. Die Zwölf fordern die Jünger au
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat diesem Verb großes Gewicht gegeben. Von 103 verglichenen Stellen geben 80 (*pāqad* / פָּקַד | *episkeptomai* / ἐπισκέπτομαι) wieder. *Pāqad* heißt mustern: Männer zählen, bemerken, dass jemand fehlt, eine Aufgabe übertragen, eingreifen, um zu helfen oder zu strafen.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] spricht diese Sprache, als er den Herrn segnet, „*weil er* epeskepsato *und seinem Volk einen Loskauf verschafft hat*“ (*Lukas* 1:68). Und der Brief an die Hebräer greift einen Psalm auf, in dem im Hebräischen tatsächlich *pāqad* steht: „*Was ist ein Mensch, dass du an ihn denkst, oder ein Menschensohn, dass du ihn* episkeptē?“ (*Hebräer* 2:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] spricht diese Sprache, als er den Herrn segnet, „*weil er* epeskepsato *und seinem Volk einen Loskauf verschafft hat*“ (*Lukas* 1:68). Und der Brief an die Hebräer greift einen Psalm auf, in dem im Hebräischen tatsächlich *pāqad* steht: „*Was ist ein Mensch, dass du an ihn denkst, oder ein Menschensohn, dass du ihn* episkeptē?“ (*Hebräer* 2:6).
 
 ## Woher wir das wissen
 

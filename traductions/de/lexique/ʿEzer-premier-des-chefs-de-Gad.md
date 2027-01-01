@@ -15,7 +15,7 @@
 
 Elf Männer aus [[Gad-fils-de-Yaʿaqov|Gād]] kommen zu [[Dawid|Dāwid]] in die Wüste. ʿÉzèř geht voran: „*ʿÉzèř, der Anführer*“ (*1. Chronik* 12:10 (12:9)). Die zehn anderen werden nach ihm gezählt, vom zweiten bis zum elften.
 
-Sein Name trifft es genau. [[Dawid|Dāwid]] wird gejagt, er braucht Hilfe, und der Erste, der in seinen Zufluchtsort kommt, heißt „Hilfe“. Mit ihm kommen geübte Soldaten, die mit Schild und Lanze umgehen können. Sein Zweiter heißt [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
+Sein Name trifft es genau. [[Dawid|Dāwid]] wird gejagt, er braucht Hilfe, und der Erste, der in seinen Zufluchtsort kommt, heißt „Hilfe“. Mit ihm kommen geübte Soldaten, die mit Schild und Lanze umgehen können. Sein Zweiter heißt [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh]].
 
 ## Derselbe Name
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · עֵזֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 5829 gehört ihnen allen.
+
+Nature : personne

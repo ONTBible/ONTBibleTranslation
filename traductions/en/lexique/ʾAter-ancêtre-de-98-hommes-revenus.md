@@ -13,17 +13,17 @@
 
 ## A small family
 
-Up to this point, in the list of the return from [[Bavel|Bāvèl]], each family counts hundreds or thousands of men. That of ʾĀtéř has only 98 (*Ezra* 2:16; *Nehemiah* 7:21). The text adds a name: “*the sons of ʾĀtéř, of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*”. This is probably the branch of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]], within the family of ʾĀtéř. Another family of [[ʾAter-le-portier|ʾĀtéř]] comes back at the same time, that [[ʾAter-le-portier|of the gatekeepers]] (*Ezra* 2:42).
+Up to this point, in the list of the return from [[Bavel|Bāvèl]], each family counts hundreds or thousands of men. That of ʾĀtéř has only 98 (*Ezra* 2:16; *Nehemiah* 7:21). The text adds a name: “*the sons of ʾĀtéř, of [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*”. This is probably the branch of [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]], within the family of ʾĀtéř. Another family of [[ʾAter-le-portier|ʾĀtéř]] comes back at the same time, that [[ʾAter-le-portier|of the gatekeepers]] (*Ezra* 2:42).
 
 ## See also
 
-Son: [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]].
+Son: [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, leader of the people under Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, leader of the people under NəḥèmYāh]]
 - [[ʾAter-le-portier|ʾĀtéř, the gatekeeper]]
 
 ## How we know this
@@ -37,3 +37,5 @@ Two other people bear it.
 — · אָטֵר
 
 Several people bear this name; the number 333 belongs to all of them.
+
+Nature : personne

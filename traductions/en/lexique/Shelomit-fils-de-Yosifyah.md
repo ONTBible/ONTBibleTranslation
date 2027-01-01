@@ -1,4 +1,4 @@
-# Shəlōmīth, son of Yōsifyāh
+# Shəlōmīth, son of YōsifYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## A family name
 
-When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]], one hundred and sixty men set out under the name of Shəlōmīth, “*son of [[Yosifyah|Yōsifyāh]]*” (*Ezra* 8:10). The Hebrew does say “son”: so here, Shəlōmīth would be a man.
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]], one hundred and sixty men set out under the name of Shəlōmīth, “*son of [[Yosifyah|YōsifYāh]]*” (*Ezra* 8:10). The Hebrew does say “son”: so here, Shəlōmīth would be a man.
 
-The other lines of the list give the family, then the leader, then his father. This one may lack a name. In that case, Shəlōmīth would be only the family, and the son of [[Yosifyah|Yōsifyāh]] a leader who is no longer known.
+The other lines of the list give the family, then the leader, then his father. This one may lack a name. In that case, Shəlōmīth would be only the family, and the son of [[Yosifyah|YōsifYāh]] a leader who is no longer known.
 
 ## See also
 
-House: [[Yosifyah|Yōsifyāh]], the father.
+House: [[Yosifyah|YōsifYāh]], the father.
 
 ## The same name
 
@@ -42,3 +42,5 @@ Four other people bear it.
 — · שְׁלוֹמִית
 
 Several people bear this name; the number 8019 belongs to all of them.
+
+Nature : personne

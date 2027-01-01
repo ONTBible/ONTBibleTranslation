@@ -31,3 +31,5 @@
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

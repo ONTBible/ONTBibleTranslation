@@ -1,4 +1,4 @@
-# Səřāyāhū
+# SəřāYāhū
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Səřāyāhū* / שְׂרָיָהוּ) means “Yāhū holds firm”. *Yāhū* is a short form of **YHWH**.
+(*SəřāYāhū* / שְׂרָיָהוּ) means “Yāhū holds firm”. *Yāhū* is a short form of **YHWH**.
 
 ## An order that fails
 
-Səřāyāhū is “*son of [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]*”. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] charges him, with two other men, to go and seize [[Barukh|Bāřūkh]] and [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:26).
+SəřāYāhū is “*son of [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]]*”. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] charges him, with two other men, to go and seize [[Barukh|Bāřūkh]] and [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 36:26).
 
 The two men had already taken shelter: officials of the palace had advised them to hide without saying where. The text adds that **YHWH** himself was hiding them.
 
 ## See also
 
-House: [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], the father.
+House: [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]], the father.
 
 ## How we know this
 
@@ -34,3 +34,5 @@ House: [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], the father.
 — · שְׂרָיָהוּ
 
 Several people bear this name; the number 8304 belongs to all of them.
+
+Nature : personne

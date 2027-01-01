@@ -14,7 +14,7 @@
 
 ## At the east gate
 
-Qōřéʾ is a gatekeeper. He guards the gate of the Temple that faces east, the side where the sun rises. Under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], he is given one charge more. People freely offer gifts to **ʾĔlohīm**. ==He is the one who shares them out among those who serve at the Temple== (*2 Chronicles* 31:14). Six men work under his orders in the towns where the **kohănīm** live (*2 Chronicles* 31:15). An older [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] is also from a family of gatekeepers (*1 Chronicles* 9:19).
+Qōřéʾ is a gatekeeper. He guards the gate of the Temple that faces east, the side where the sun rises. Under the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], he is given one charge more. People freely offer gifts to **ʾĔlohīm**. ==He is the one who shares them out among those who serve at the Temple== (*2 Chronicles* 31:14). Six men work under his orders in the towns where the **kohănīm** live (*2 Chronicles* 31:15). An older [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] is also from a family of gatekeepers (*1 Chronicles* 9:19).
 
 ## See also
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · קוֹרֵא
 
 Several people bear this name; the number 6981 belongs to all of them.
+
+Nature : personne

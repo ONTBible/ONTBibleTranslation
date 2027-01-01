@@ -25,3 +25,5 @@
 ## Source
 
 8014 · שַׁלְמָי
+
+Nature : personne

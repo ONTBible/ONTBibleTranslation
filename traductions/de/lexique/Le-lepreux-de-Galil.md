@@ -33,3 +33,5 @@ Das hat eine Folge. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kann keine Stadt mehr bet
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

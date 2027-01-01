@@ -1,4 +1,4 @@
-# ʿAmmīʾél, son of Gəmallī
+# ʿAmmīʾÉl, son of Gəmallī
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*ʿAmmīʾél* / עַמִּיאֵל). The name means “my kinsman is **ʾÉl**”.
+(*ʿAmmīʾÉl* / עַמִּיאֵל). The name means “my kinsman is **ʾÉl**”.
 
 ## Like grasshoppers
 
-ʿAmmīʾél is sent into [[Kenaʿan|Kənaʿan]] by the tribe of [[Dan|Dān]] (*Numbers* 13:12).
+ʿAmmīʾÉl is sent into [[Kenaʿan|Kənaʿan]] by the tribe of [[Dan|Dān]] (*Numbers* 13:12).
 
-When they return, he and his companions tell what frightened them. They saw very tall men, the sons of [[ʿAnaq|ʿĂnāq]]: “*In our own eyes we were like grasshoppers, and so we were in their eyes*” (*Numbers* 13:33). [[Kalev|Kālév]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] say that there is no need to be afraid. ʿAmmīʾél and the nine others do not follow them. The people weep all night.
+When they return, he and his companions tell what frightened them. They saw very tall men, the sons of [[ʿAnaq|ʿĂnāq]]: “*In our own eyes we were like grasshoppers, and so we were in their eyes*” (*Numbers* 13:33). [[Kalev|Kālév]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] say that there is no need to be afraid. ʿAmmīʾÉl and the nine others do not follow them. The people weep all night.
 
 ## See also
 
@@ -26,8 +26,8 @@ House: [[Gemalli|Gəmallī]], the father.
 
 Two other people bear it.
 
-- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél, son of ʿOvéd ʾĔdōm]]
-- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél, father of Mākhīř]]
+- [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl, son of ʿOvéd ʾĔdōm]]
+- [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl, father of Mākhīř]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · עַמִּיאֵל
 
 Several people bear this name; the number 5988 belongs to all of them.
+
+Nature : personne

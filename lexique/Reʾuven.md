@@ -68,3 +68,5 @@ Le mot de sa naissance : **ʿŏnī**, la courbure que **YHWH** a vue.
 G4502 · Ῥουβήν
 
 Ce numéro vaut aussi pour l'homme, une vingtaine de fois ; le texte hébreu y nomme la tribu plus souvent, une cinquantaine de fois.
+
+Nature : personne · peuple

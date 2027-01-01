@@ -28,7 +28,7 @@ The second is *lifné*, ==“at the face of”==. “*Look, I am sending my* **m
 
 ### Both in a single verse
 
-The call of [[Yirmeyahu|Yiřməyāhū]] holds the two words together. “*Before you came out of the womb, I set you apart;* **nāvīʾ** *for the* **gōyim** *I gave you*” (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jeremiah* 1:5.
+The call of [[Yirmeyahu|YiřməYāhū]] holds the two words together. “*Before you came out of the womb, I set you apart;* **nāvīʾ** *for the* **gōyim** *I gave you*” (*ū-və-tèřèm tétséʾ mé-řèḥèm hiqdashtīkhā nāvīʾ la-gōyim nəthattīkhā* / וּבְטֶרֶם תֵּצֵא מֵרֶחֶם הִקְדַּשְׁתִּיךָ נָבִיא לַגּוֹיִם נְתַתִּיךָ), *Jeremiah* 1:5.
 
 The beginning of the verse says the same: “*before I shaped you in the belly, I knew you*”. So the Greek puts ==three *pro*== there: two for the two *tèřèm*, and one hidden in *profētēs*, the name of the **nāvīʾ**. The Hebrew has none. It says “not yet” twice, then a name that does not speak of time.
 

@@ -27,7 +27,7 @@
 
 家：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（ヤーッヒーン）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
 
 ## 同じ名の人
 
@@ -35,7 +35,7 @@
 
 - [[Zeraḥ-de-Kush|Kūsh（クーㇱ）のZèřaḥ（ゼラʿㇵ）]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ（ゼラʿㇵ）、Yəhūdāh（イェ˘フーダー）の息子]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（ゼラʿㇵ）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ（ゼラʿㇵ）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ（ゼラʿㇵ）、ʿIddō（ʿイッドー）の息子]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ（ゼラʿㇵ）、Yōvāv（ヨーヴァーヴ）の父]]
 
@@ -51,3 +51,5 @@
 — · זֶרַח
 
 この名を持つ人は何人もいます。2226番は、その全員に共通の番号です。
+
+Nature : personne

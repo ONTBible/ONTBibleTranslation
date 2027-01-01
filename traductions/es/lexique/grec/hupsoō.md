@@ -23,7 +23,7 @@ El libro de *Juan* lo emplea cinco veces: una para una serpiente, cuatro para el
 
 ### Los verbos hebreos
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, se han podido comparar 74 usos: 30 veces el hebreo tiene (*řūm* / רוּם | *hupsoō* / ὑψόω), elevarse, y 14 veces *gāvah*, ser alto. [[Yeshaʿyahu|Yəshaʿyāhū]] emplea esos dos verbos uno junto al otro, con un tercero, para el siervo de **YHWH** (*Isaías* 52:13).
+En la Septuaginta, la traducción griega de la Biblia hebrea, se han podido comparar 74 usos: 30 veces el hebreo tiene (*řūm* / רוּם | *hupsoō* / ὑψόω), elevarse, y 14 veces *gāvah*, ser alto. [[Yeshaʿyahu|YəshaʿYāhū]] emplea esos dos verbos uno junto al otro, con un tercero, para el siervo de **YHWH** (*Isaías* 52:13).
 
 ## Cómo lo sabemos
 

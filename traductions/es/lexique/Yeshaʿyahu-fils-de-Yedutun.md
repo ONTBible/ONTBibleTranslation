@@ -1,4 +1,4 @@
-# Yəshaʿyāhū, hijo de Yədūthūn
+# YəshaʿYāhū, hijo de Yədūthūn
 
 ## Pronunciación
 
@@ -12,23 +12,23 @@
 
 ## El **Shém**
 
-(*Yəshaʿyāhū* / יְשַׁעְיָהוּ) significa «liberación de Yāhū». *Yāhū* es una forma corta de **YHWH**.
+(*YəshaʿYāhū* / יְשַׁעְיָהוּ) significa «liberación de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## El mismo nombre que el gran nāvīʾ
 
-Mucho después de Dāwid, un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**, se llamará también [[Yeshaʿyahu|Yəshaʿyāhū]]. Un libro entero lleva su nombre. Este es músico. Es el tercer hijo de [[Yedutun|Yədūthūn]], que toca la lira y dirige a sus hijos (*1 Crónicas* 25:3). La suerte le da el octavo turno de canto. Lo cumple con otros once hombres de su familia (*1 Crónicas* 25:15).
+Mucho después de Dāwid, un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**, se llamará también [[Yeshaʿyahu|YəshaʿYāhū]]. Un libro entero lleva su nombre. Este es músico. Es el tercer hijo de [[Yedutun|Yədūthūn]], que toca la lira y dirige a sus hijos (*1 Crónicas* 25:3). La suerte le da el octavo turno de canto. Lo cumple con otros once hombres de su familia (*1 Crónicas* 25:15).
 
 ## Ver también
 
 Su casa: [[Yedutun|Yədūthūn]], su padre.
 
-Sus hermanos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]], [[Gedalyahu-fils-de-Yedutun|Gədalyāhū]], [[Tseri|Tsəřī]] y [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]].
+Sus hermanos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], [[Mattityahu-le-Lewi-à-la-lyre|MattithYāhū]], [[Gedalyahu-fils-de-Yedutun|GədalYāhū]], [[Tseri|Tsəřī]] y [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yeshaʿyahu|Yəshaʿyāhū, hijo de ʾĀmōts]]
+- [[Yeshaʿyahu|YəshaʿYāhū, hijo de ʾĀmōts]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · יְשַׁעְיָהוּ
 
 Varias personas llevan este nombre; el número 3470 es el de todas ellas.
+
+Nature : personne

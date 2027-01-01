@@ -35,3 +35,5 @@ The one who reigns as far as there: [[Shelomoh|Shəlomoh]]. The one who strikes 
 ## Source
 
 8607 · תִּפְסַח
+
+Nature : lieu

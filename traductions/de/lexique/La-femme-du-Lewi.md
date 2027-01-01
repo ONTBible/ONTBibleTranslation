@@ -22,7 +22,7 @@ Er sagt ihr, sie soll aufstehen. Sie antwortet nicht. Der Vers sagt nicht, in we
 
 ## Zwölf Stücke
 
-Er zerteilt ihren Leichnam in zwölf Stücke und schickt sie durch ganz [[Yisraʾel|Yisřāʾél]]. Sie hat in der Erzählung kein Grab.
+Er zerteilt ihren Leichnam in zwölf Stücke und schickt sie durch ganz [[Yisraʾel|YisřāʾÉl]]. Sie hat in der Erzählung kein Grab.
 
 Die, die es sehen, sagen: „*Denkt an sie, beratet euch und sprecht*“ (*Richter* 19:30). Später nennt der Erzähler sie „*die ermordete Frau*“ (*Richter* 20:4).
 
@@ -33,3 +33,5 @@ Die, die es sehen, sagen: „*Denkt an sie, beratet euch und sprecht*“ (*Richt
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

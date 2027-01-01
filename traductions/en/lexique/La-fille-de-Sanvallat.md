@@ -6,7 +6,7 @@ Her father, [[Sanvallat]], mocks those who are rebuilding [[Yerushalayim|Yəřū
 
 ## Her husband is driven out
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], who is governing, drives this man out because of this marriage: he considers that the office of the **kohănīm** is dirtied by it (*Nehemiah* 13:28-29). Did she leave with him? The text is silent.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], who is governing, drives this man out because of this marriage: he considers that the office of the **kohănīm** is dirtied by it (*Nehemiah* 13:28-29). Did she leave with him? The text is silent.
 
 The historian Josephus, in the first century, tells a similar story. In it, the daughter of [[Sanvallat]] is called Nikasō. But he places it about a hundred years later, and we do not know whether it is the same woman.
 
@@ -18,3 +18,5 @@ The historian Josephus, in the first century, tells a similar story. In it, the 
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

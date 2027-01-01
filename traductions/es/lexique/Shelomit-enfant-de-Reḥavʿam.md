@@ -20,7 +20,7 @@ Shəlomīth es el último nombre de los cuatro que [[Maʿakhah-mere-d-ʾAviyyah|
 
 Sus padres: [[Reḥavʿam|Řəḥavʿām]], su padre, y [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], su madre.
 
-Sus hermanos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] y [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]].
+Sus hermanos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] y [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]].
 
 ## El mismo nombre
 
@@ -29,7 +29,7 @@ Otras cuatro personas lo llevan.
 - [[Shelomit-fille-de-Divri|Shəlomīth, hija de Divřī]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth, hija de Zəřubbāvèl]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth, hijo de Yitshāř]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, hijo de Yōsifyāh]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth, hijo de YōsifYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras cuatro personas lo llevan.
 — · שְׁלֹמִית
 
 Varias personas llevan este nombre; el número 8019 es el de todas ellas.
+
+Nature : personne

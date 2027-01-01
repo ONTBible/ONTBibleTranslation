@@ -30,3 +30,5 @@ Die beiden anderen Freunde sprechen dreimal. Tsofař spricht nur zweimal. Der Te
 ## Source
 
 6691 · צֹפַר
+
+Nature : personne

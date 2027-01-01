@@ -1,4 +1,4 @@
-# ʾÈlyāsāf, fils de Dəʿūʾél
+# ʾÈlyāsāf, fils de DəʿūʾÉl
 
 ## Prononciation
 
@@ -21,17 +21,17 @@
 
 Au départ du [[Sinai|Sīnay]], il conduit sa tribu. Elle marche entre deux charges précieuses. Devant son groupe avancent les chariots qui portent la tente démontée. Derrière lui viennent les gens de [[Qehat|Qəhāth]], avec les objets du sanctuaire sur l'épaule (*Nombres* 10:17-21).
 
-Un autre [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], fils de [[Laʾel|Lāʾél]], est justement l'un des chefs de ceux qui s'occupent de la tente.
+Un autre [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], fils de [[Laʾel|LāʾÉl]], est justement l'un des chefs de ceux qui s'occupent de la tente.
 
 ## Voir aussi
 
-Sa maison : [[Deʿuʾel|Dəʿūʾél]] son père.
+Sa maison : [[Deʿuʾel|DəʿūʾÉl]] son père.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, fils de Lāʾél]]
+- [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf, fils de LāʾÉl]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · אֶלְיָסָף
 
 Plusieurs personnes portent ce nom ; le numéro 460 est le leur à toutes.
+
+Nature : personne

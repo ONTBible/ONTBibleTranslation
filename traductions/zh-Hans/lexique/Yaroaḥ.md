@@ -33,3 +33,5 @@ Yāřōaḥ（雅¯啰¯娅合）是 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayi
 ## Source
 
 3386 · יָרוֹחַ
+
+Nature : personne

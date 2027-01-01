@@ -32,3 +32,5 @@
 ## Source
 
 8124 · שִׁמְשַׁי
+
+Nature : personne

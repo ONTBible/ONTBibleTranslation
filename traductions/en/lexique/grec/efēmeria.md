@@ -10,7 +10,7 @@
 
 At the Temple, the **kohănīm** do not all serve together. They are divided into groups, and each group has its days. This turn of service, and the group that takes it, are called (*efēmeria* / ἐφημερία). You can hear *hēmera*, the day, in it.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], is a **kohén** “*of the* efēmeria *of* [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]]” (*Luke* 1:5). The name comes from far back: when the turns were drawn by lot, the eighth went to him (*1 Chronicles* 24:10). So [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] is serving “*in the order of his* efēmeria” (*Luke* 1:8) on the day when he goes in to offer the incense.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], is a **kohén** “*of the* efēmeria *of* [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]” (*Luke* 1:5). The name comes from far back: when the turns were drawn by lot, the eighth went to him (*1 Chronicles* 24:10). So [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] is serving “*in the order of his* efēmeria” (*Luke* 1:8) on the day when he goes in to offer the incense.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, only four uses could be compared with the Hebrew. Twice the word stands there for *maḥăloqèth*, a division: that is too few to draw a rule from.
 

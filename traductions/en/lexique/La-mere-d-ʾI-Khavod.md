@@ -14,7 +14,7 @@ She is dying. The women standing near her tell her what people say to console: �
 
 Yet she speaks, to name the child: [[ʾI-Khavod|ʾĪ-Khāvōd]], “no **kāvōd**”, or “where is the **kāvōd**?”. The **kāvōd** is the weight of a presence, what makes it count.
 
-She explains: “*The **kāvōd** has gone into exile far from [[Yisraʾel|Yisřāʾél]], for the ark of **ʾĔlohīm** has been taken*” (*1 Samuel* 4:22). The narrator says that she was also thinking of her father-in-law and her husband. In her own last sentence, only the ark remains.
+She explains: “*The **kāvōd** has gone into exile far from [[Yisraʾel|YisřāʾÉl]], for the ark of **ʾĔlohīm** has been taken*” (*1 Samuel* 4:22). The narrator says that she was also thinking of her father-in-law and her husband. In her own last sentence, only the ark remains.
 
 ## How we know this
 
@@ -23,3 +23,5 @@ She explains: “*The **kāvōd** has gone into exile far from [[Yisraʾel|Yisř
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

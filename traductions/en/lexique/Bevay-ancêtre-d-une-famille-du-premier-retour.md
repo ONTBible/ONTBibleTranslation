@@ -16,14 +16,14 @@ The sons of Bévay return from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvè
 
 ## Twenty-eight men with ʿÈzřāʾ
 
-At the second departure, the family sends only twenty-eight men. It is the smallest of the groups whose number is given. Their leader is [[Zekharyah-fils-de-Bevay|Zəkhařyāh]], and his father is also called [[Bevay-pere-de-Zekharyah|Bévay]], like the ancestor (*Ezra* 8:11). The name was therefore still given in the family. Later, four men of Bévay are named because they married foreign women. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] is the first (*Ezra* 10:28).
+At the second departure, the family sends only twenty-eight men. It is the smallest of the groups whose number is given. Their leader is [[Zekharyah-fils-de-Bevay|ZəkhařYāh]], and his father is also called [[Bevay-pere-de-Zekharyah|Bévay]], like the ancestor (*Ezra* 8:11). The name was therefore still given in the family. Later, four men of Bévay are named because they married foreign women. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] is the first (*Ezra* 10:28).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, leader of the people under Nəḥèmyāh]]
-- [[Bevay-pere-de-Zekharyah|Bévay, father of Zəkhařyāh]]
+- [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay, leader of the people under NəḥèmYāh]]
+- [[Bevay-pere-de-Zekharyah|Bévay, father of ZəkhařYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · בֵּבַי
 
 Several people bear this name; the number 893 belongs to all of them.
+
+Nature : personne

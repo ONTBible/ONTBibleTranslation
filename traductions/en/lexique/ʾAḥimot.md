@@ -32,3 +32,5 @@ Son: [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh]].
 ## Source
 
 287 · אֲחִימוֹת
+
+Nature : personne

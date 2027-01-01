@@ -28,3 +28,5 @@ Its prince: [[Lusanias|Lusanias]]. The one who speaks in the desert that year: [
 G9 · Ἀβιληνή
 
 This name comes to us only from the Greek.
+
+Nature : lieu

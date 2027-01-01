@@ -23,7 +23,7 @@ Die beiden jungen Männer warten außerhalb der Mauern, an der Quelle von [[ʿEn
 
 Ein Junge bemerkt sie und meldet es [[ʾAvshalom|ʾAvshālōm]]. Sie fliehen schnell bis nach [[Baḥurim|Baḥūřīm]], zu einem Mann, der in seinem Hof einen Brunnen hat. Dort steigen sie hinein.
 
-Die Frau des Hauses breitet eine Decke über den Brunnen und streut Körner darauf. Man sieht nichts mehr. Die Knechte von [[ʾAvshalom|ʾAvshālōm]] kommen: „*Wo sind ʾĂḥīmaʿats und [[Yonatan|Yəhōnāthān]]?*“ Sie sind über das Wasser gegangen, antwortet sie. Die Männer suchen, finden nichts und kehren nach [[Yerushalayim|Yəřūshālayim]] zurück (*2. Samuel* 17:20).
+Die Frau des Hauses breitet eine Decke über den Brunnen und streut Körner darauf. Man sieht nichts mehr. Die Knechte von [[ʾAvshalom|ʾAvshālōm]] kommen: „*Wo sind ʾĂḥīmaʿats und [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]?*“ Sie sind über das Wasser gegangen, antwortet sie. Die Männer suchen, finden nichts und kehren nach [[Yerushalayim|Yəřūshālayim]] zurück (*2. Samuel* 17:20).
 
 Die beiden steigen wieder herauf und laufen zu [[Dawid|Dāwid]], um ihn zu warnen: Er soll den Fluss sofort überqueren. ==Bei Tagesanbruch sind alle seine Leute auf der anderen Seite des [[Yarden|Yařdén]].==
 
@@ -41,13 +41,13 @@ Er ruft „***shālōm***“, als er ankommt: Alles ist gut. Er wirft sich niede
 
 Er antwortet, dass er ein großes Getümmel gesehen und nicht gewusst habe, was es war (*2. Samuel* 18:29). Dabei hatte [[Yoʾav|Yōʾāv]] ihm gesagt, dass der Sohn des **mèlèkh** tot war. Der Text kommentiert seine Antwort nicht. [[Dawid|Dāwid]] lässt ihn zur Seite treten. Erst der [[Le-Kushi-qui-court-vers-Dawid|Kūshī]], der nach ihm ankommt, macht die Wahrheit verständlich.
 
-Die Liste der **kohănīm** gibt ʾĂḥīmaʿats einen Sohn, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]] (*1. Chronik* 5:35 (6:9)).
+Die Liste der **kohănīm** gibt ʾĂḥīmaʿats einen Sohn, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]] (*1. Chronik* 5:35 (6:9)).
 
 ## Siehe auch
 
 Das Haus: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], der Vater.
 
-Der Sohn: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]].
+Der Sohn: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]].
 
 ## Derselbe Name
 
@@ -67,3 +67,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲחִימַעַץ
 
 Mehrere Personen tragen diesen Namen; die Nummer 290 gehört ihnen allen.
+
+Nature : personne

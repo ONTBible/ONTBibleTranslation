@@ -18,7 +18,7 @@
 
 Gibbəthōn is given to the tribe of [[Dan|Dān]] (*Joshua* 19:44), then to the sons of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Joshua* 21:23). But later on, the [[Pelishtim|Pəlishtīm]] hold it.
 
-[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], comes to surround it with his whole army. [[Baʿshaʾ|Baʿshāʾ]] kills him there, in front of the walls, and reigns in his place (*1 Kings* 15:27-28).
+[[Nadav-fils-de-Yarovʿam|Nādāv]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], comes to surround it with his whole army. [[Baʿshaʾ|Baʿshāʾ]] kills him there, in front of the walls, and reigns in his place (*1 Kings* 15:27-28).
 
 Twenty-four years go by. Once again the army is camped before Gibbəthōn. News reaches the camp: [[Zimri-melekh-pendant-sept-jours|Zimřī]] has killed the **mèlèkh**, at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. ==That very day, among the tents, the soldiers make their commander, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh**.== He lifts the siege and marches on [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] (*1 Kings* 16:15-17).
 
@@ -37,3 +37,5 @@ Those who besiege it: [[Nadav-fils-de-Yarovʿam|Nādāv]], [[ʿOmri-melekh-d-Yis
 ## Source
 
 1405 · גִּבְּתוֹן
+
+Nature : lieu

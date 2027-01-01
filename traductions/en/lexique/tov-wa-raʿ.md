@@ -43,7 +43,7 @@ There are other readings. Ramban, in the thirteenth century, thinks of the will:
 
 ## When the words are switched
 
-Later, [[Yeshaʿyahu|Yəshaʿyāhū]] denounces “*those who say to řaʿ: tōv, and to tōv: řaʿ, who make of* ḥoshèkh *an* ʾōř” (Isaiah 5:20). When everyone sits in the judge's seat, the two words can change places.
+Later, [[Yeshaʿyahu|YəshaʿYāhū]] denounces “*those who say to řaʿ: tōv, and to tōv: řaʿ, who make of* ḥoshèkh *an* ʾōř” (Isaiah 5:20). When everyone sits in the judge's seat, the two words can change places.
 
 ## How we know this
 

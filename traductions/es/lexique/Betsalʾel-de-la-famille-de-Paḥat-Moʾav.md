@@ -1,4 +1,4 @@
-# Bətsalʾél de la familia de Paḥath Mōʾāv
+# BətsalʾÉl de la familia de Paḥath Mōʾāv
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Bətsalʾél* / בְּצַלְאֵל) significa «a la sombra de **ʾÉl**», es decir, bajo la protección de Dios.
+(*BətsalʾÉl* / בְּצַלְאֵל) significa «a la sombra de **ʾÉl**», es decir, bajo la protección de Dios.
 
 ## El nombre del artesano del desierto
 
-Solo otro hombre se llama así en la Biblia. Es [[Betsalʾel|el artesano]] que trabaja el oro, la plata, el bronce, la piedra y la madera para el santuario del desierto, en tiempos de [[Mosheh|Moshèh]] (*Éxodo* 31:2-5). El segundo Bətsalʾél vive después del regreso de [[Bavel|Bāvèl]]. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Se conoce su nombre porque se casó con una extranjera (*Esdras* 10:30). No se sabe cuál era su oficio.
+Solo otro hombre se llama así en la Biblia. Es [[Betsalʾel|el artesano]] que trabaja el oro, la plata, el bronce, la piedra y la madera para el santuario del desierto, en tiempos de [[Mosheh|Moshèh]] (*Éxodo* 31:2-5). El segundo BətsalʾÉl vive después del regreso de [[Bavel|Bāvèl]]. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Se conoce su nombre porque se casó con una extranjera (*Esdras* 10:30). No se sabe cuál era su oficio.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Betsalʾel|Bətsalʾél, hijo de ʾŪřī]]
+- [[Betsalʾel|BətsalʾÉl, hijo de ʾŪřī]]
 
 ## Cómo lo sabemos
 
@@ -33,3 +33,5 @@ Otra persona lo lleva.
 — · בְּצַלְאֵל
 
 Varias personas llevan este nombre; el número 1212 es el de todas ellas.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ## El padre de varios comandantes
 
-ʿŌfay viene de [[Netofah|Nətofāh]], una población cercana a [[Beit-Leḥem|Béth Lèḥèm]]. Sus hijos mandan a hombres armados que se quedaron en el campo después de la caída de [[Yerushalayim|Yəřūshālayim]]. Van a [[Mitspah|Mitspāh]] a ver al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremías* 40:8).
+ʿŌfay viene de [[Netofah|Nətofāh]], una población cercana a [[Beit-Leḥem|Béth Lèḥèm]]. Sus hijos mandan a hombres armados que se quedaron en el campo después de la caída de [[Yerushalayim|Yəřūshālayim]]. Van a [[Mitspah|Mitspāh]] a ver al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] (*Jeremías* 40:8).
 
 El texto no dice ni sus nombres, ni cuántos eran. *2 Reyes* 25:23 cuenta la misma visita sin hablar de ʿŌfay.
 
@@ -25,3 +25,5 @@ El texto no dice ni sus nombres, ni cuántos eran. *2 Reyes* 25:23 cuenta la mis
 ## Source
 
 5778 · עוֹפַי
+
+Nature : personne

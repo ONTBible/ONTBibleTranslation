@@ -1,4 +1,4 @@
-# Yəvèřèkhyāhū
+# YəvèřèkhYāhū
 
 ## Pronunciation
 
@@ -13,17 +13,17 @@
 
 ## The **Shém**
 
-(*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ) means “Yāhū blesses”, or more exactly: he gives what is needed to live and bear fruit. *Yāhū* is a short form of **YHWH**.
+(*YəvèřèkhYāhū* / יְבֶרֶכְיָהוּ) means “Yāhū blesses”, or more exactly: he gives what is needed to live and bear fruit. *Yāhū* is a short form of **YHWH**.
 
 ## A father's name in full
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] has to write a message on a large panel, and he needs two trustworthy witnesses. One is [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], the **kohén**. The other is [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], “*son of Yəvèřèkhyāhū*” (*Isaiah* 8:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] has to write a message on a large panel, and he needs two trustworthy witnesses. One is [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]], the **kohén**. The other is [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]], “*son of YəvèřèkhYāhū*” (*Isaiah* 8:2).
 
-That is all we know of Yəvèřèkhyāhū. Elsewhere, this name is almost always written without its first syllable: Bèřèkhyāh.
+That is all we know of YəvèřèkhYāhū. Elsewhere, this name is almost always written without its first syllable: BèřèkhYāh.
 
 ## See also
 
-Son: [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
+Son: [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]].
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Son: [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]].
 ## Source
 
 3000 · יְבֶרֶכְיָהוּ
+
+Nature : personne

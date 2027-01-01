@@ -1,4 +1,4 @@
-# ʿOvadyāh, second of the leaders of Gād
+# ʿOvadYāh, second of the leaders of Gād
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The second
 
-In the list of the leaders of [[Gad-fils-de-Yaʿaqov|Gād]], ʿOvadyāh is “*the second*”, right after [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chronicles* 12:10 (12:9)). The text says what these men are worth: “*one for a hundred, the small one, and the great one for a thousand*” (*1 Chronicles* 12:15 (12:14)). The weakest stands up to a hundred enemies, or else he commands a hundred. The Hebrew allows both.
+In the list of the leaders of [[Gad-fils-de-Yaʿaqov|Gād]], ʿOvadYāh is “*the second*”, right after [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chronicles* 12:10 (12:9)). The text says what these men are worth: “*one for a hundred, the small one, and the great one for a thousand*” (*1 Chronicles* 12:15 (12:14)). The weakest stands up to a hundred enemies, or else he commands a hundred. The Hebrew allows both.
 
 The land of [[Gad-fils-de-Yaʿaqov|Gād]] is east of the [[Yarden|Yařdén]]. So they had to cross the river to reach [[Dawid|Dāwid]].
 
@@ -22,14 +22,14 @@ The land of [[Gad-fils-de-Yaʿaqov|Gād]] is east of the [[Yarden|Yařdén]]. So
 
 Eight other people bear it.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, leader under Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant of Zəřubbāvèl]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, son of ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, son of Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, son of Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, son of Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén who seals the pledge]]
-- [[ʿOvadyah|ʿOvadyāh, the nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, leader under Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant of Zəřubbāvèl]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, son of ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, son of ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, son of YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, son of YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén who seals the pledge]]
+- [[ʿOvadyah|ʿOvadYāh, the nāvīʾ]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Eight other people bear it.
 — · עֹבַדְיָה
 
 Several people bear this name; the number 5662 belongs to all of them.
+
+Nature : personne

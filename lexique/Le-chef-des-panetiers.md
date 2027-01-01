@@ -31,3 +31,5 @@ Le troisième jour, [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] fait un festin pour s
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

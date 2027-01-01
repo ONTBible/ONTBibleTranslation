@@ -12,7 +12,7 @@ Die Sonne ist da, und sie hört auf zu leuchten. (*skotizomai* / σκοτίζο�
 
 ### Der Himmel
 
-„*Die Sonne* skotisthēsetai, *und der Mond wird seinen Schein nicht geben*“ (*Markus* 13:24). [[Yeshaʿyahu|Yəshaʿyāhū]] hatte fast dasselbe von Sonne und Mond gesagt, für den Tag von **YHWH** (*Jesaja* 13:10). Das Hebräische hat dort ein Verb, das mit *ḥoshèkh* verwandt ist, der Dunkelheit. Dieses Verb steht an allen drei verglichenen Stellen der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. In der *Offenbarung* trifft es nur ein Drittel der Sonne, des Mondes und der Sterne (*Offenbarung* 8:12).
+„*Die Sonne* skotisthēsetai, *und der Mond wird seinen Schein nicht geben*“ (*Markus* 13:24). [[Yeshaʿyahu|YəshaʿYāhū]] hatte fast dasselbe von Sonne und Mond gesagt, für den Tag von **YHWH** (*Jesaja* 13:10). Das Hebräische hat dort ein Verb, das mit *ḥoshèkh* verwandt ist, der Dunkelheit. Dieses Verb steht an allen drei verglichenen Stellen der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. In der *Offenbarung* trifft es nur ein Drittel der Sonne, des Mondes und der Sterne (*Offenbarung* 8:12).
 
 ### Das Innere
 

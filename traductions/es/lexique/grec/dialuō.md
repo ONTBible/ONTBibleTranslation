@@ -10,7 +10,7 @@
 
 Se hace una trenza y luego se deshace. Se levanta una asamblea, y cada uno vuelve a su casa. Se desguaza un barco viejo. El verbo (*dialuō* / διαλύω) sirve para todo eso: ==deshacer lo que estaba unido==.
 
-Ante el consejo, [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] recuerda a un tal [[Teudas|Theudas]], que decía ser alguien. Unos cuatrocientos hombres se le habían unido. «*Lo mataron, y todos los que le obedecían* dieluthēsan *y quedaron en nada*» (*Hechos de los Apóstoles* 5:36).
+Ante el consejo, [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] recuerda a un tal [[Teudas|Theudas]], que decía ser alguien. Unos cuatrocientos hombres se le habían unido. «*Lo mataron, y todos los que le obedecían* dieluthēsan *y quedaron en nada*» (*Hechos de los Apóstoles* 5:36).
 
 ## Cómo lo sabemos
 

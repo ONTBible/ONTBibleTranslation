@@ -45,3 +45,5 @@ Otras cuatro personas lo llevan.
 — · יְעוּשׁ
 
 Varias personas llevan este nombre; el número 3266 es el de todas ellas.
+
+Nature : personne

@@ -13,9 +13,9 @@
 
 ## ¿Dos nombres venidos del desierto?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|Un hijo]] de [[Yishmaʿeʾl|Yishmāʿéʾl]] se llama Mivsām, y el siguiente se llama [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Génesis* 25:13-14). Ahora bien, en la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se encuentran de nuevo esos dos nombres juntos: Mivsām, hijo de [[Shallum-fils-de-Shaʾul|Shallum]], y luego su hijo [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Crónicas* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|Un hijo]] de [[Yishmaʿeʾl|YishmāʿÉʾl]] se llama Mivsām, y el siguiente se llama [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Génesis* 25:13-14). Ahora bien, en la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se encuentran de nuevo esos dos nombres juntos: Mivsām, hijo de [[Shallum-fils-de-Shaʾul|Shallum]], y luego su hijo [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Crónicas* 4:25).
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivía en el mediodía, al borde del desierto por donde pasaba la gente de [[Yishmaʿeʾl|Yishmāʿéʾl]]. Quizá se mezclaron algunas familias. El texto no lo dice.
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivía en el mediodía, al borde del desierto por donde pasaba la gente de [[Yishmaʿeʾl|YishmāʿÉʾl]]. Quizá se mezclaron algunas familias. El texto no lo dice.
 
 ## Ver también
 
@@ -27,7 +27,7 @@ Su hijo: [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]].
 
 Otra persona lo lleva.
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, hijo de Yishmāʿéʾl]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām, hijo de YishmāʿÉʾl]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · מִבְשָׂם
 
 Varias personas llevan este nombre; el número 4017 es el de todas ellas.
+
+Nature : personne

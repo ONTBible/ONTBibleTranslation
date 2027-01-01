@@ -1,4 +1,4 @@
-# Nəthanyāhū, father of Yəhūdī
+# NəthanYāhū, father of Yəhūdī
 
 ## Pronunciation
 
@@ -12,17 +12,17 @@
 
 ## The **Shém**
 
-(*Nəthanyāhū* / נְתַנְיָהוּ) means “Yāhū has given”. *Yāhū* is a short form of **YHWH**.
+(*NəthanYāhū* / נְתַנְיָהוּ) means “Yāhū has given”. *Yāhū* is a short form of **YHWH**.
 
 ## The father of the reader
 
-Nəthanyāhū is the father of [[Yehudi|Yəhūdī]], the man who is sent to fetch the scroll of [[Yirmeyahu|Yiřməyāhū]], and who will read it before the **mèlèkh** while it is being burned.
+NəthanYāhū is the father of [[Yehudi|Yəhūdī]], the man who is sent to fetch the scroll of [[Yirmeyahu|YiřməYāhū]], and who will read it before the **mèlèkh** while it is being burned.
 
-The text also gives the name of his own father, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], and that of his grandfather, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jeremiah* 36:14). The family must have been known at the palace. We know no more about it.
+The text also gives the name of his own father, [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], and that of his grandfather, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jeremiah* 36:14). The family must have been known at the palace. We know no more about it.
 
 ## See also
 
-House: [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], the father.
+House: [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū]], the father.
 
 Son: [[Yehudi|Yəhūdī]].
 
@@ -30,7 +30,7 @@ Son: [[Yehudi|Yəhūdī]].
 
 One other person bears it.
 
-- [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū of the tribe of Léwī]]
+- [[Netanyahu-de-la-tribu-de-Lewi|NəthanYāhū of the tribe of Léwī]]
 
 ## How we know this
 
@@ -44,3 +44,5 @@ One other person bears it.
 — · נְתַנְיָהוּ
 
 Several people bear this name; the number 5418 belongs to all of them.
+
+Nature : personne

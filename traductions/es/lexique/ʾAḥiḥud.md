@@ -23,7 +23,7 @@ Los hijos de [[ʾEḥud|ʾÉḥūd]] son jefes de familia en [[Gevaʿ|Gèvaʿ]],
 
 Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
-Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] y [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
+Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] y [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud
 ## Source
 
 284 · אֲחִיחֻד
+
+Nature : personne

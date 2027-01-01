@@ -6,9 +6,9 @@
 
 ## Lo que dice la palabra
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] está de servicio en el Templo. Cumple su oficio de **kohén** «*en el turno de su grupo*, enanti de **ʾĔlohīm**» (*Lucas* 1:8). La palabra (*enanti* / ἔναντι) significa «delante de», «en presencia de».
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] está de servicio en el Templo. Cumple su oficio de **kohén** «*en el turno de su grupo*, enanti de **ʾĔlohīm**» (*Lucas* 1:8). La palabra (*enanti* / ἔναντι) significa «delante de», «en presencia de».
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la escribe sobre todo donde el hebreo dice el rostro: (*pānīm* / פָּנִים | *enanti* / ἔναντι), en 151 de los 189 usos comparados. El servicio de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] se hace, pues, como diría el hebreo, ante el rostro de **ʾĔlohīm**.
+La Septuaginta, la traducción griega de la Biblia hebrea, la escribe sobre todo donde el hebreo dice el rostro: (*pānīm* / פָּנִים | *enanti* / ἔναντι), en 151 de los 189 usos comparados. El servicio de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] se hace, pues, como diría el hebreo, ante el rostro de **ʾĔlohīm**.
 
 El otro uso mira hacia dentro. [[Shimʿon-le-magicien|Shimʿōn]], el mago, ha ofrecido dinero para poder dar la **Řūaḥ**. [[Kefaʾ|Kéfāʾ]] le responde: «*tu* **lév** *no es recto* enanti de **ʾĔlohīm**» (*Hechos de los Apóstoles* 8:21).
 

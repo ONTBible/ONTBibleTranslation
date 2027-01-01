@@ -15,7 +15,7 @@ En los relatos son siempre pescadores. [[Kefaʾ|Shimʿōn]] y su hermano [[Andre
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] conserva el nombre de su oficio y cambia lo que se pesca: «*Vengan detrás de mí, y haré de ustedes* halieis *de hombres*» (*Mateo* 4:19).
 
-La imagen ya se había usado. En *Jeremías* 16:16, **YHWH** envía a muchos pescadores a pescar a los hijos de [[Yisraʾel|Yisřāʾél]], y luego a cazadores. La Septuaginta, la traducción griega de la Biblia hebrea, emplea ahí esta palabra, en uno de los tres usos que se han podido comparar.
+La imagen ya se había usado. En *Jeremías* 16:16, **YHWH** envía a muchos pescadores a pescar a los hijos de [[Yisraʾel|YisřāʾÉl]], y luego a cazadores. La Septuaginta, la traducción griega de la Biblia hebrea, emplea ahí esta palabra, en uno de los tres usos que se han podido comparar.
 
 ## Cómo lo sabemos
 

@@ -1,4 +1,4 @@
-# Məshézavʾél, grandfather of Məshullām
+# MəshézavʾÉl, grandfather of Məshullām
 
 ## Pronunciation
 
@@ -11,22 +11,22 @@
 
 ## The **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) means “**ʾÉl** delivers”. **ʾÉl** means God. The first part of the name comes from a verb in Aramaic, the language spoken in [[Bavel|Bāvèl]].
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) means “**ʾÉl** delivers”. **ʾÉl** means God. The first part of the name comes from a verb in Aramaic, the language spoken in [[Bavel|Bāvèl]].
 
 ## Three generations on one line
 
-This is how the book introduces a man who repairs the wall: “[[Meshullam-fils-de-Berekhyah|Məshullām]]*, son of [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], son of Məshézavʾél*” (*Nehemiah* 3:4). Məshézavʾél appears only here. He may have lived in [[Bavel|Bāvèl]], as his name suggests, but the text does not say so. A [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] later signs the people's pledge to follow the Tōřāh (*Nehemiah* 10:22 (10:21)).
+This is how the book introduces a man who repairs the wall: “[[Meshullam-fils-de-Berekhyah|Məshullām]]*, son of [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], son of MəshézavʾÉl*” (*Nehemiah* 3:4). MəshézavʾÉl appears only here. He may have lived in [[Bavel|Bāvèl]], as his name suggests, but the text does not say so. A [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] later signs the people's pledge to follow the Tōřāh (*Nehemiah* 10:22 (10:21)).
 
 ## See also
 
-Son: [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]].
+Son: [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél, leader of the people under Nəḥèmyāh]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, father of Pəthaḥyāh]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl, leader of the people under NəḥèmYāh]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, father of PəthaḥYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · מְשֵׁיזַבְאֵל
 
 Several people bear this name; the number 4898 belongs to all of them.
+
+Nature : personne

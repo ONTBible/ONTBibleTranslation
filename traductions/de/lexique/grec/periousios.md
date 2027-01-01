@@ -12,7 +12,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat sich selbst gegeben, sagt der Brief an [[Titos]], um „*sich ein* periousios *Volk zu reinigen, voller Eifer für schöne Werke*“ (*Titus* 2:14).
 
-Im gewöhnlichen Griechisch heißt (*periousios* / περιούσιος), wer mehr hat, als er braucht. Der Ausdruck „*periousios* Volk“ steht schon in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. Es gibt drei verglichene Stellen, und dreimal ist es (*səgullāh* / סְגֻלָּה | *periousios* / περιούσιος), „das Eigentum“. **YHWH** hat [[Yisraʾel|Yisřāʾél]] erwählt, „*damit es ihm ein Volk der* səgullāh *sei, unter allen Völkern*“ (*Deuteronomium* 7:6).
+Im gewöhnlichen Griechisch heißt (*periousios* / περιούσιος), wer mehr hat, als er braucht. Der Ausdruck „*periousios* Volk“ steht schon in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel. Es gibt drei verglichene Stellen, und dreimal ist es (*səgullāh* / סְגֻלָּה | *periousios* / περιούσιος), „das Eigentum“. **YHWH** hat [[Yisraʾel|YisřāʾÉl]] erwählt, „*damit es ihm ein Volk der* səgullāh *sei, unter allen Völkern*“ (*Deuteronomium* 7:6).
 
 ## Woher wir das wissen
 

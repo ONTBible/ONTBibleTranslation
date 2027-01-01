@@ -9,19 +9,19 @@
 
 ## The **Shém**
 
-(*Yədīdāh* / יְדִידָה). The name means “beloved”. The same word is found in [[Shelomoh|Yədīdəyāh]], the name that the **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] brings to the newborn [[Shelomoh|Shəlomoh]] (*2 Samuel* 12:25).
+(*Yədīdāh* / יְדִידָה). The name means “beloved”. The same word is found in [[Shelomoh|YədīdəYāh]], the name that the **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] brings to the newborn [[Shelomoh|Shəlomoh]] (*2 Samuel* 12:25).
 
 ## The mother of an eight-year-old king
 
-Yədīdāh, daughter of [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], comes from [[Botsqat|Botsqath]]. Her husband [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] is killed in his house by his own servants. Their son [[Yoʾshiyyahu|Yoʾshiyyāhū]] is only eight years old, and the people makes him **mèlèkh**.
+Yədīdāh, daughter of [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], comes from [[Botsqat|Botsqath]]. Her husband [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] is killed in his house by his own servants. Their son [[Yoʾshiyyahu|YoʾshiYYāhū]] is only eight years old, and the people makes him **mèlèkh**.
 
 He will reign thirty-one years (*2 Kings* 22:1). The text does not say who governed while he was growing up. Nor does it say whether Yədīdāh had a part in it.
 
 ## See also
 
-House: [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], the father.
+House: [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh]], the father.
 
-Son: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Son: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Son: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 ## Source
 
 3040 · יְדִידָה
+
+Nature : personne

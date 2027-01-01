@@ -1,4 +1,4 @@
-# Pařʿoh, Ḥofřaʿ in the time of Tsidqiyyāhū
+# Pařʿoh, Ḥofřaʿ in the time of TsidqiYYāhū
 
 ## Pronunciation
 
@@ -14,15 +14,15 @@
 
 ## The army that breaks the siege
 
-[[Bavel|Bāvèl]] surrounds [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] had sworn to obey it, then he sent to ask [[Mitsrayim|Mitsřayim]] for horses and soldiers (*Ezekiel* 17:15).
+[[Bavel|Bāvèl]] surrounds [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] had sworn to obey it, then he sent to ask [[Mitsrayim|Mitsřayim]] for horses and soldiers (*Ezekiel* 17:15).
 
-The army of Pařʿoh comes out at last. At this news, the people of [[Bavel|Bāvèl]] leave the city (*Jeremiah* 37:5). Everyone breathes again. But [[Yirmeyahu|Yiřməyāhū]] warns: this army is going to go home, and the others will come back to burn [[Yerushalayim|Yəřūshālayim]]. That is what happens.
+The army of Pařʿoh comes out at last. At this news, the people of [[Bavel|Bāvèl]] leave the city (*Jeremiah* 37:5). Everyone breathes again. But [[Yirmeyahu|YiřməYāhū]] warns: this army is going to go home, and the others will come back to burn [[Yerushalayim|Yəřūshālayim]]. That is what happens.
 
 ## The great dragon of the river
 
-Far from there, in [[Bavel|Bāvèl]], [[Yeḥezqeʾl|Yəḥèzqéʾl]] also speaks against Pařʿoh. He sees him as a great *tannīn*, a dragon of the waters, lying among his canals. The beast says: “*My river is mine, it is I who made myself*” (*Ezekiel* 29:3).
+Far from there, in [[Bavel|Bāvèl]], [[Yeḥezqeʾl|YəḥèzqÉʾl]] also speaks against Pařʿoh. He sees him as a great *tannīn*, a dragon of the waters, lying among his canals. The beast says: “*My river is mine, it is I who made myself*” (*Ezekiel* 29:3).
 
-**YHWH** will put hooks in its jaws and throw it into the desert, with all the fish stuck to its scales. For [[Yisraʾel|Yisřāʾél]], [[Mitsrayim|Mitsřayim]] has been nothing but a staff of reed: people lean on it, it breaks and tears the shoulder (*Ezekiel* 29:6-7).
+**YHWH** will put hooks in its jaws and throw it into the desert, with all the fish stuck to its scales. For [[Yisraʾel|YisřāʾÉl]], [[Mitsrayim|Mitsřayim]] has been nothing but a staff of reed: people lean on it, it breaks and tears the shoulder (*Ezekiel* 29:6-7).
 
 ## The broken arm, the felled tree
 
@@ -30,9 +30,9 @@ Other images follow. **YHWH** has broken one of Pařʿoh's arms, and no one has 
 
 ## Stones in front of his house
 
-After the fall of [[Yerushalayim|Yəřūshālayim]], survivors run away to [[Mitsrayim|Mitsřayim]] and take [[Yirmeyahu|Yiřməyāhū]] with them. At [[Taḥpanḥes|Taḥpanḥés]], he buries large stones at the entrance of Pařʿoh's house. The **mèlèkh** of [[Bavel|Bāvèl]] will set his throne on them (*Jeremiah* 43:9-10).
+After the fall of [[Yerushalayim|Yəřūshālayim]], survivors run away to [[Mitsrayim|Mitsřayim]] and take [[Yirmeyahu|YiřməYāhū]] with them. At [[Taḥpanḥes|Taḥpanḥés]], he buries large stones at the entrance of Pařʿoh's house. The **mèlèkh** of [[Bavel|Bāvèl]] will set his throne on them (*Jeremiah* 43:9-10).
 
-Finally he gives a sign: Pařʿoh Ḥofřaʿ will be handed over to his enemies, as [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] was (*Jeremiah* 44:30).
+Finally he gives a sign: Pařʿoh Ḥofřaʿ will be handed over to his enemies, as [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] was (*Jeremiah* 44:30).
 
 Most of these passages say only “Pařʿoh”. Their dates fit Ḥofřaʿ. For the capture of [[ʿAzzah|ʿAzzāh]], in *Jeremiah* 47:1, people hesitate between him and an earlier king, [[Nekho|Nəkhoh]].
 
@@ -44,9 +44,9 @@ Eight other people bear it.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, in the time of ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, in the time of Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, in the time of Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, in the time of ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, the one of the cup of wine]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, father of BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, who throws the boys into the river]]
 
 ## How we know this
@@ -61,3 +61,5 @@ Eight other people bear it.
 — · פַּרְעֹה
 
 Several people bear this name; the number 6547 belongs to all of them.
+
+Nature : personne

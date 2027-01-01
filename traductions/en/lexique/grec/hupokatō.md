@@ -13,7 +13,7 @@
 
 Little dogs eat the crumbs “hupokatō *the table*” (*Mark* 7:28). The word (*hupokatō* / ὑποκάτω) joins *hupo*, “under”, and *katō*, “below”. It says the same thing as *hupo* when *hupo* means “under”. None of its eleven uses means “by”.
 
-The two words can trade places. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] saw [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] “hupo *the fig tree*” (*John* 1:48). Two verses later, it is “hupokatō *the fig tree*” (*John* 1:50).
+The two words can trade places. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] saw [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] “hupo *the fig tree*” (*John* 1:48). Two verses later, it is “hupokatō *the fig tree*” (*John* 1:50).
 
 ### Under the feet
 

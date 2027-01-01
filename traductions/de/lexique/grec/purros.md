@@ -14,7 +14,7 @@ Das Gelb vom Ei, das Fell des Löwen, die Haare eines Rothaarigen, ein erster Ba
 
 In der Offenbarung färbt es zwei Erscheinungen. Beim zweiten Siegel erscheint „*ein anderes Pferd,* purros“ (*Offenbarung* 6:4). Seinem Reiter wird gegeben, den **shālōm** von der **ʾèřèts** zu nehmen, und man überreicht ihm ein großes Schwert. Später erscheint am **shāmayim** „*ein großer Drache*, purros, *mit sieben Köpfen und zehn Hörnern*“ (*Offenbarung* 12:3).
 
-Der **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] hatte schon einmal in der Nacht einen Mann auf einem roten Pferd gesehen (*Sacharja* 1:8). Im Hebräischen steht dort *ʾādom*, und in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, *purros*.
+Der **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] hatte schon einmal in der Nacht einen Mann auf einem roten Pferd gesehen (*Sacharja* 1:8). Im Hebräischen steht dort *ʾādom*, und in der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, *purros*.
 
 ## Woher wir das wissen
 

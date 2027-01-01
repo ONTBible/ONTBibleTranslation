@@ -13,7 +13,7 @@
 
 ## 十一个儿子
 
-Shāshāq（沙¯沙¯刻）是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的第二个儿子，[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）是 [[ʾAyyalon|ʾAyyālōn]]（阿伊雅¯罗¯恩）的首领（*历代志上* 8:14）。他自己的孩子在稍后写出：第一个是 [[Yishpan|Yishpān]]（易什帕¯恩），最后一个是 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒；*历代志上* 8:22-25）。一共十一个儿子，名单这一部分的父亲里，数他最多。
+Shāshāq（沙¯沙¯刻）是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）的第二个儿子，[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）是 [[ʾAyyalon|ʾAyyālōn]]（阿伊雅¯罗¯恩）的首领（*历代志上* 8:14）。他自己的孩子在稍后写出：第一个是 [[Yishpan|Yishpān]]（易什帕¯恩），最后一个是 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒；*历代志上* 8:22-25）。一共十一个儿子，名单这一部分的父亲里，数他最多。
 
 这一家没有一直留在 [[ʾAyyalon|ʾAyyālōn]]（阿伊雅¯罗¯恩）。文本这样结束：“*这些人住在 [[Yerushalayim|Yəřūshālayim]]*（耶噜¯沙¯拉易姆）”（*历代志上* 8:28）。
 
@@ -21,9 +21,9 @@ Shāshāq（沙¯沙¯刻）是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯
 
 家人：父亲 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯哩亚¯°）。
 
-兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
+兄弟：[[ʿArad|ʿĂřād]]（亚˘喇¯德）、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]（阿合约¯）、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]（耶嘞摩¯思）、[[Zevadyah-fils-de-Beriʿah|ZəvadYāh]]（泽瓦德雅¯°）、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]（爱戴尔）、[[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]]（米¯桦¯埃勒）、[[Yishpah|Yishpāh]]（易什帕¯°）和 [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]]（约¯海¯′）。
 
-他的孩子：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
+他的孩子：[[Yishpan|Yishpān]]（易什帕¯恩）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|YifdəYāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@ Shāshāq（沙¯沙¯刻）是 [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]（伯
 ## Source
 
 8349 · שָׁשָׁק
+
+Nature : personne

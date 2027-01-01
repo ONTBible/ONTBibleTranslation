@@ -33,3 +33,5 @@ Yāřōaḥ（ヤーローァʿㇵ）は、[[Gad-fils-de-Yaʿaqov|Gād]]（ガ�
 ## Source
 
 3386 · יָרוֹחַ
+
+Nature : personne

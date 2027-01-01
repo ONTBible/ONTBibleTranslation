@@ -15,7 +15,7 @@
 
 ### El hebreo tiene una sola palabra
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la usa sobre todo en el libro de [[Yirmeyahu|Yiřməyāhū]]. De los siete usos comparados, cinco corresponden a (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==El hebreo escribe simplemente «los **nəvīʾīm**»==, como en *Jeremías* 26:7, donde escuchan a [[Yirmeyahu|Yiřməyāhū]] junto con los **kohănīm** y el pueblo. El título es el mismo para todos, y es el relato el que los distingue. El traductor griego, en cambio, ya ha decidido: escribe *pseudoprofētai*.
+La Septuaginta, la traducción griega de la Biblia hebrea, la usa sobre todo en el libro de [[Yirmeyahu|YiřməYāhū]]. De los siete usos comparados, cinco corresponden a (**nāvīʾ** / נָבִיא | *pseudoprofētēs* / ψευδοπροφήτης). ==El hebreo escribe simplemente «los **nəvīʾīm**»==, como en *Jeremías* 26:7, donde escuchan a [[Yirmeyahu|YiřməYāhū]] junto con los **kohănīm** y el pueblo. El título es el mismo para todos, y es el relato el que los distingue. El traductor griego, en cambio, ya ha decidido: escribe *pseudoprofētai*.
 
 ### Aplaudido, escuchado, seguido
 

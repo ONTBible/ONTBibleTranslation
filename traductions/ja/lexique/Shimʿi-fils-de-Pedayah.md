@@ -1,4 +1,4 @@
-# Shimʿī（シㇺʿイー）、Pədāyāh（ペ˘ダーヤー）の息子
+# Shimʿī（シㇺʿイー）、PədāYāh（ペ˘ダーヤー）の息子
 
 ## 発音
 
@@ -14,11 +14,11 @@
 
 ## Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）の兄弟
 
-[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）に、二人の息子が生まれました。[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は捕らわれた人々の一団を[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ連れ帰り、少なくとも四つの書が彼のことを語ります。Shimʿī（シㇺʿイー）には、一つの節の中の一語しかありません（*歴代誌上* 3:19）。兄弟と一緒に出発したのでしょうか、[[Bavel|Bāvèl]]（バーヴェㇽ゚）に残ったのでしょうか。誰も語っていません。一覧は次に[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の子どもたちを挙げますが、彼の子は一人も挙げません。
+[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（ペ˘ダーヤー）に、二人の息子が生まれました。[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）は捕らわれた人々の一団を[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ連れ帰り、少なくとも四つの書が彼のことを語ります。Shimʿī（シㇺʿイー）には、一つの節の中の一語しかありません（*歴代誌上* 3:19）。兄弟と一緒に出発したのでしょうか、[[Bavel|Bāvèl]]（バーヴェㇽ゚）に残ったのでしょうか。誰も語っていません。一覧は次に[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の子どもたちを挙げますが、彼の子は一人も挙げません。
 
 ## あわせて読む
 
-家：父[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（ペ˘ダーヤー）。
+家：父[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（ペ˘ダーヤー）。
 
 兄弟：[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
@@ -39,7 +39,7 @@
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（シㇺʿイー）、Iōsēkh（イオーセーッㇸ′）の息子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（シㇺʿイー）、Livnī（リ゚ヴニー）の息子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（シㇺʿイー）、Zakkūř（ザックーㇽ）の息子]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī（シㇺʿイー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（シㇺʿイー）、Dāwid（ダーウィㇳ゙）のぶどう畑の番人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（シㇺʿイー）、Mořdŏkhay（モㇽド˘ッハィ）の祖父]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī（シㇺʿイー）、Yāqīm（ヤーʿキーㇺ）の父]]
@@ -56,3 +56,5 @@
 — · שִׁמְעִי
 
 この名を持つ人は何人もいます。8096番は、その全員に共通の番号です。
+
+Nature : personne

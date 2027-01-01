@@ -14,7 +14,7 @@
 
 ## El primero de los dos hermanos
 
-Yōʿéʾlāh y [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] cierran la lista de los primeros hombres venidos a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:8 (12:7)). Son de [[Gedor-ville-de-Yehudah|Gədōř]], y su padre se llama [[Yeroḥam-de-Gedor|Yəřoḥām]].
+Yōʿéʾlāh y [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]] cierran la lista de los primeros hombres venidos a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:8 (12:7)). Son de [[Gedor-ville-de-Yehudah|Gədōř]], y su padre se llama [[Yeroḥam-de-Gedor|Yəřoḥām]].
 
 [[Dawid|Dāwid]] no es todavía más que un fugitivo. No tiene palacio ni reino que ofrecer. Aun así llegan hermanos, de dos en dos, y se ponen a su servicio. Si el nombre de Yōʿéʾlāh es de verdad un deseo, aquí se cumple.
 
@@ -22,7 +22,7 @@ Yōʿéʾlāh y [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] cierran la lista de lo
 
 Su casa: [[Yeroḥam-de-Gedor|Yəřoḥām]], su padre.
 
-Su hermano: [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
+Su hermano: [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Su hermano: [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
 ## Source
 
 3132 · יוֹעֵאלָה
+
+Nature : personne

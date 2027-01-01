@@ -34,3 +34,5 @@ Shāřèsh（沙¯咧什）是 [[Menashsheh|Mənashshèh]]（默纳什榭°）�
 ## Source
 
 8329 · שָׁרֶשׁ
+
+Nature : personne

@@ -37,3 +37,5 @@ Néřəgal（ネーレ˘ガㇽ゚）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚
 ## Source
 
 5370 · נֵרְגַל
+
+Nature : dieu

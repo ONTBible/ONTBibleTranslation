@@ -35,3 +35,5 @@ Der, den man dort erwartet: [[Titos]]. Die, die man ihm schickt: [[Artemas]] ode
 ## Source
 
 G3533 · Νικόπολις
+
+Nature : lieu

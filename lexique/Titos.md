@@ -12,7 +12,7 @@
 
 ## Un Grec à Yəřūshālayim
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] monte à [[Yerushalayim|Yəřūshālayim]] avec [[Barnabas]], et il emmène Titos (*Galates* 2:1). Titos est grec. Il n'a pas reçu la **mīlāh**, le signe coupé dans la chair que portent les hommes de [[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] monte à [[Yerushalayim|Yəřūshālayim]] avec [[Barnabas]], et il emmène Titos (*Galates* 2:1). Titos est grec. Il n'a pas reçu la **mīlāh**, le signe coupé dans la chair que portent les hommes de [[Yisraʾel|YisřāʾÉl]].
 
 Certains voudraient l'y obliger. [[Shaʾul-de-Tarsos|Shāʾūl]] refuse de céder, « *pas même une heure* » (*Galates* 2:5). ==Titos n'est pas obligé de la recevoir.== Pour [[Shaʾul-de-Tarsos|Shāʾūl]], c'est la preuve que les gens des **gōyim**, des autres peuples, peuvent s'attacher à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sans passer par là.
 
@@ -46,3 +46,5 @@ Dans une autre lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison et presque 
 G5103 · Τίτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τίτος.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂdoniyyāhū de la tribu de Léwī
+# ʾĂdoniYYāhū de la tribu de Léwī
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ) significa «**YHWH** es mi amo».
+(*ʾĂdoniYYāhū* / אֲדֹנִיָּהוּ) significa «**YHWH** es mi amo».
 
 ## Tres nombres que se parecen
 
-ʾĂdoniyyāhū es uno de los nueve hombres de [[Lewi|Léwī]] enviados a enseñar en las ciudades de [[Yehudah|Yəhūdāh]]. Justo después de él vienen [[Toviyyahu|Tōviyyāhū]] y luego [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Crónicas* 17:8). El tercer nombre parece hecho con los dos primeros. Algunos se preguntan, pues, si no viene de un error de copia. ʾĂdoniyyāhū, por su parte, lleva el nombre de un hijo de [[Dawid|Dāwid]] que había querido tomar el lugar de [[Shelomoh|Shəlomoh]] (*1 Reyes* 1:5).
+ʾĂdoniYYāhū es uno de los nueve hombres de [[Lewi|Léwī]] enviados a enseñar en las ciudades de [[Yehudah|Yəhūdāh]]. Justo después de él vienen [[Toviyyahu|TōviYYāhū]] y luego [[Tov-ʾAdoniyyah|Tōv ʾĂdoniYYāh]] (*2 Crónicas* 17:8). El tercer nombre parece hecho con los dos primeros. Algunos se preguntan, pues, si no viene de un error de copia. ʾĂdoniYYāhū, por su parte, lleva el nombre de un hijo de [[Dawid|Dāwid]] que había querido tomar el lugar de [[Shelomoh|Shəlomoh]] (*1 Reyes* 1:5).
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʾAdoniyyah|ʾĂdoniyyāh, hijo de Dāwid]]
+- [[ʾAdoniyyah|ʾĂdoniYYāh, hijo de Dāwid]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · אֲדֹנִיָּהוּ
 
 Varias personas llevan este nombre; el número 138 es el de todas ellas.
+
+Nature : personne

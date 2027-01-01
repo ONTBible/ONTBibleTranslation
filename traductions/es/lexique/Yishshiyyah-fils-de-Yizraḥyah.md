@@ -1,4 +1,4 @@
-# Yishshiyyāh, hijo de Yizřaḥyāh
+# YishshiYYāh, hijo de YizřaḥYāh
 
 ## Pronunciación
 
@@ -10,27 +10,27 @@
 
 ## El **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
 
 ## Una cuenta que sorprende
 
-Yishshiyyāh es el último de los hijos de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. Cuando se cuentan los hijos, salen cuatro. Sin embargo, el versículo concluye: «*cinco, todos jefes*» (*1 Crónicas* 7:3).
+YishshiYYāh es el último de los hijos de [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]]. Cuando se cuentan los hijos, salen cuatro. Sin embargo, el versículo concluye: «*cinco, todos jefes*» (*1 Crónicas* 7:3).
 
-Quizá cuenta al padre con ellos: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] y sus cuatro hijos suman cinco. El texto no lo explica. La familia es de la tribu de [[Yissakhar|Yissākhāř]].
+Quizá cuenta al padre con ellos: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]] y sus cuatro hijos suman cinco. El texto no lo explica. La familia es de la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Ver también
 
-Su casa: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], su padre.
+Su casa: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], su padre.
 
-Sus hermanos: [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]] y [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]].
+Sus hermanos: [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh]] y [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh de la familia de Ḥāřim]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, hijo de Řəḥavyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, hijo de ʿUzzīʾél]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh de la familia de Ḥāřim]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, hijo de ŘəḥavYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, hijo de ʿUzzīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · יִשִּׁיָּה
 
 Varias personas llevan este nombre; el número 3449 es el de todas ellas.
+
+Nature : personne

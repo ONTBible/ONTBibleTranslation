@@ -31,3 +31,5 @@ Die Kinder: [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]], [[ʿEfer-fi
 ## Source
 
 5834 · עֶזְרָה
+
+Nature : personne

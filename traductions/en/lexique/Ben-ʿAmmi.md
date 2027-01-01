@@ -28,7 +28,7 @@ Rashi, in the eleventh century, already noted this difference. The elder speaks 
 
 “*He is the father of the sons of [[ʿAmmon|ʿAmmōn]], to this day*” (*Genesis* 19:38). The name of the child becomes that of a people, who will live on the other side of the [[Yařdén]]. They will be a neighbor, and often an enemy.
 
-Yet when [[Yisraʾel|Yisřāʾél]] passes near them, **YHWH** stops them. Do not attack them, he says, I will give you nothing of their land: “*it is to the sons of* [[Lōt]] *that I have given it in possession*” (*Deuteronomy* 2:19).
+Yet when [[Yisraʾel|YisřāʾÉl]] passes near them, **YHWH** stops them. Do not attack them, he says, I will give you nothing of their land: “*it is to the sons of* [[Lōt]] *that I have given it in possession*” (*Deuteronomy* 2:19).
 
 ==What began in a cave has received a land, and no one has the right to take it from them.==
 
@@ -48,3 +48,5 @@ His house: [[Lōt]], and [[Mōʾāv]] his half-brother. The city they fled: [[Se
 1151 · בֶּן־עַמִּי
 
 The dictionaries count this name as a single one, under the number 1151, even though it is written in two words: בֶּן, “son of”, then עַמִּי, “my people” (*Genesis* 19:38).
+
+Nature : personne · peuple

@@ -1,4 +1,4 @@
-# Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziyyāhū（伍兹济伊雅¯胡¯）的儿子
+# Yəhōnāthān（耶荷¯纳¯撒¯恩），ʿUzziYYāhū（伍兹济伊雅¯胡¯）的儿子
 
 ## 读音
 
@@ -15,18 +15,18 @@
 
 ## 都城以外的库房
 
-**mèlèkh**（麦列赫） [[Dawid|Dāwid]]（达¯威德）到处都有库房。王的宝库由 [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]]（亚兹玛¯伟思）看管。其余的归 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）的儿子 Yəhōnāthān（耶荷¯纳¯撒¯恩）管，就是“*在田野、在城里、在村庄、在塔楼*”的那些（*历代志上* 27:25）。里面存放的大概是粮食、酒和油。塔楼是用来看守田地和牲畜的。要把这件事做好，就得在全国各处走动。
+**mèlèkh**（麦列赫） [[Dawid|Dāwid]]（达¯威德）到处都有库房。王的宝库由 [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]]（亚兹玛¯伟思）看管。其余的归 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）的儿子 Yəhōnāthān（耶荷¯纳¯撒¯恩）管，就是“*在田野、在城里、在村庄、在塔楼*”的那些（*历代志上* 27:25）。里面存放的大概是粮食、酒和油。塔楼是用来看守田地和牲畜的。要把这件事做好，就得在全国各处走动。
 
 ## 另见
 
-家人：父亲 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]]（伍兹济伊雅¯胡¯）。
+家人：父亲 [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziYYāhū]]（伍兹济伊雅¯胡¯）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
 - [[Yonatan-fils-de-ʾEvyatar|Yōnāthān（约¯纳¯撒¯恩），ʾÈvyāthāř（艾弗雅¯撒¯尔）的儿子]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Shəmaʿyāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|ShəmaʿYāh（舍玛鄂雅¯°）家族的 Yəhōnāthān（耶荷¯纳¯撒¯恩）]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān（耶荷¯纳¯撒¯恩），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的人]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān（耶荷¯纳¯撒¯恩），Géřəshom（盖叻硕姆）的儿子]]
 - [[Yehonatan|Yəhōnāthān（耶荷¯纳¯撒¯恩），Shāʾūl（沙¯乌¯勒）的儿子]]
@@ -43,3 +43,5 @@
 — · יְהוֹנָתָן
 
 叫这个名字的不止一个人；编号 3083 是他们共用的。
+
+Nature : personne

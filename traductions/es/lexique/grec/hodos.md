@@ -23,7 +23,7 @@ El griego ya conocía la imagen: un *hodos* puede ser en él una manera de hacer
 
 ### Prepararle el camino a alguien
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] responde con las palabras de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Yo soy la voz del que grita en el desierto: enderecen* el hodon *de* **YHWH**» (*Juan* 1:23). El hebreo tiene ahí *dèřèkh*, y luego *məsillāh*, la gran calzada (*Isaías* 40:3).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] responde con las palabras de [[Yeshaʿyahu|YəshaʿYāhū]]: «*Yo soy la voz del que grita en el desierto: enderecen* el hodon *de* **YHWH**» (*Juan* 1:23). El hebreo tiene ahí *dèřèkh*, y luego *məsillāh*, la gran calzada (*Isaías* 40:3).
 
 ### El Camino
 

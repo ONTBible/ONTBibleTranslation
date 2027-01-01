@@ -24,3 +24,5 @@
 ## Source
 
 8298 · שָׁרָי
+
+Nature : personne

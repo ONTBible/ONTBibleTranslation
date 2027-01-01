@@ -20,9 +20,9 @@ A great sheet comes down before [[Kefaʾ|Kéfāʾ]], full of animals. He is told
 
 ### A **řūaḥ** that is not in its place
 
-In *Matthew*, *Mark* and *Luke*, *akathartos* never describes a food: it always goes with a **řūaḥ**. “*There was in their synagogue a man held by an* akathartos **řūaḥ**” (*Mark* 1:23). The expression has a forerunner in Hebrew: [[Zekharyah-le-naviʾ|Zəkhařyāh]] announces that **YHWH** will drive out of the land “*the* **řūaḥ** *of* tumʾāh” (*Zechariah* 13:2), *tumʾāh* being the name of this state.
+In *Matthew*, *Mark* and *Luke*, *akathartos* never describes a food: it always goes with a **řūaḥ**. “*There was in their synagogue a man held by an* akathartos **řūaḥ**” (*Mark* 1:23). The expression has a forerunner in Hebrew: [[Zekharyah-le-naviʾ|ZəkhařYāh]] announces that **YHWH** will drive out of the land “*the* **řūaḥ** *of* tumʾāh” (*Zechariah* 13:2), *tumʾāh* being the name of this state.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] also quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*do not touch what is* akathartos” (*2 Corinthians* 6:17). The Hebrew does have *tāméʾ* at this place (*Isaiah* 52:11). The order was addressed to those who carry the vessels of **YHWH**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] also quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*do not touch what is* akathartos” (*2 Corinthians* 6:17). The Hebrew does have *tāméʾ* at this place (*Isaiah* 52:11). The order was addressed to those who carry the vessels of **YHWH**.
 
 ## How we know this
 

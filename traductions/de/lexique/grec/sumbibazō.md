@@ -15,7 +15,7 @@ Zuerst der Körper. Er wächst, „*zusammengepasst und* sumbibazomenon *durch j
 
 Dann das Denken. ==Man reiht die Tatsachen aneinander, und ein Schluss wird sichtbar.== [[Shaʾul-de-Tarsos|Shāʾūl]] hat nachts einen Mann aus [[Makedonia]] gesehen, der ihn ruft; er und seine Gefährten brechen auf, „sumbibazontes, *dass* **ʾĔlohīm** *uns gerufen hatte*“ (*Apostelgeschichte* 16:10). In [[Dammeseq|Dammèsèq]] bringt er seine Gegner in Verlegenheit, „sumbibazōn“, indem er nachweist, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Gesalbte ist (*Apostelgeschichte* 9:22).
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, bedeutet das Verb „unterweisen“. Diese Bedeutung behält [[Shaʾul-de-Tarsos|Shāʾūl]] bei, wenn er [[Yeshaʿyahu|Yəshaʿyāhū]] zitiert: „*Wer hat das Denken von* **YHWH** *erkannt, sodass er ihn* sumbibasei?“ (*1. Korinther* 2:16).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, bedeutet das Verb „unterweisen“. Diese Bedeutung behält [[Shaʾul-de-Tarsos|Shāʾūl]] bei, wenn er [[Yeshaʿyahu|YəshaʿYāhū]] zitiert: „*Wer hat das Denken von* **YHWH** *erkannt, sodass er ihn* sumbibasei?“ (*1. Korinther* 2:16).
 
 ## Woher wir das wissen
 

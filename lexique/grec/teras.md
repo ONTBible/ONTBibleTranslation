@@ -20,7 +20,7 @@ La *Bəřīth Ḥădāshāh* ne l'emploie ==jamais seul== : aux seize endroits o
 
 La Septante rend le plus souvent *mōféth* par *teras*, et *ʾōth*, le signe, presque toujours par *sēmeion*. La paire grecque rend donc une paire hébraïque : « *je multiplierai mes* ʾothōth *et mes* mōfəthīm *au pays de* [[Mitsrayim|Mitsřayim]] » (*wə-hiřbéthī ʾèth ʾothothay wə-ʾèth mōfəthay bə-ʾèřèts Mitsřāyim* / וְהִרְבֵּיתִי אֶת אֹתֹתַי וְאֶת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם), *Exode* 7:3.
 
-Mais un *mōféth* (מוֹפֵת) n'a pas toujours quelque chose de prodigieux. [[Yeshaʿyahu|Yəshaʿyāhū]] marche nu et pieds nus trois ans, « *signe et* mōféth *sur Mitsřayim et sur Kūsh* » (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Ésaïe* 20:3. [[Yeḥezqeʾl|Yəḥèzqéʾl]] emballe ses affaires comme un exilé, et dit : « *je suis votre* mōféth *; comme j'ai fait, ainsi il leur sera fait* » (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ézéchiel* 12:11. ==Un homme peut être un *mōféth* : il montre d'avance ce qui va arriver.==
+Mais un *mōféth* (מוֹפֵת) n'a pas toujours quelque chose de prodigieux. [[Yeshaʿyahu|YəshaʿYāhū]] marche nu et pieds nus trois ans, « *signe et* mōféth *sur Mitsřayim et sur Kūsh* » (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Ésaïe* 20:3. [[Yeḥezqeʾl|YəḥèzqÉʾl]] emballe ses affaires comme un exilé, et dit : « *je suis votre* mōféth *; comme j'ai fait, ainsi il leur sera fait* » (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ézéchiel* 12:11. ==Un homme peut être un *mōféth* : il montre d'avance ce qui va arriver.==
 
 ### Un prodige ne suffit pas
 

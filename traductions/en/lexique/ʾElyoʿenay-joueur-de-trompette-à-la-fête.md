@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay, trumpet player at the celebration
+# ʾÈlYōʿénay, trumpet player at the celebration
 
 ## Pronunciation
 
@@ -9,21 +9,21 @@
 
 ## The **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) means “toward **YHWH** are my eyes”. It is a whole sentence in a single name.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי) means “toward **YHWH** are my eyes”. It is a whole sentence in a single name.
 
 ## Blowing in the house of God
 
-The trumpets are the business of the **kohănīm**: it is to them that the *tōřāh* entrusts them (*Numbers* 10:8). On the day of the feast of the wall, there are seven of them blowing, and ʾÈlyōʿénay is the fifth, between [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]] and [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]] (*Nehemiah* 12:41). A [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén of the same name]] had married a foreign woman in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 10:22). We do not know whether it is he.
+The trumpets are the business of the **kohănīm**: it is to them that the *tōřāh* entrusts them (*Numbers* 10:8). On the day of the feast of the wall, there are seven of them blowing, and ʾÈlYōʿénay is the fifth, between [[Mikhayah-joueur-de-trompette-à-la-fête|MīkhāYāh]] and [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh]] (*Nehemiah* 12:41). A [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén of the same name]] had married a foreign woman in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 10:22). We do not know whether it is he.
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay of the family of Zattūʾ]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay of the tribe of Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, son of Bèkhèř]]
-- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay, son of Nəʿařyāh]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén of the family of Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay of the family of Zattūʾ]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay of the tribe of Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, son of Bèkhèř]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay, son of NəʿařYāh]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén of the family of Pashḥūř]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Five other people bear it.
 — · אֶלְיוֹעֵינַי
 
 Several people bear this name; the number 454 belongs to all of them.
+
+Nature : personne

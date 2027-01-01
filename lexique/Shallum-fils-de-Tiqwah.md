@@ -17,7 +17,7 @@
 
 Shallum a une charge : il est « *gardien des vêtements* » (*2 Rois* 22:14). Sont-ce les habits du **mèlèkh**, ou ceux des **kohănīm** qui servent au temple ? Le texte ne le dit pas.
 
-Il habite [[Yerushalayim|Yəřūshālayim]], dans le second quartier, avec son **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. Le jour où cinq hauts personnages viennent chez eux de la part du roi, c'est elle qu'ils veulent entendre. Le récit ne montre pas Shallum. *2 Chroniques* 34:22 répète sa charge et sa famille.
+Il habite [[Yerushalayim|Yəřūshālayim]], dans le second quartier, avec sa **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. Le jour où cinq hauts personnages viennent chez eux de la part du roi, c'est elle qu'ils veulent entendre. Le récit ne montre pas Shallum. *2 Chroniques* 34:22 répète sa charge et sa famille.
 
 ## Voir aussi
 
@@ -30,16 +30,16 @@ Sa **ʾishshāh** : [[Ḥuldah|Ḥuldāh]].
 Douze autres personnes le portent.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, fils de Shāʾūl]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, oncle de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portier marié à une étrangère]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, père de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, père de YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm de la seconde famille de Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, fils de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, fils de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, fils de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, fils de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, fils de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, fils de Yāvésh]]
 
 ## D'où nous le savons
@@ -53,3 +53,5 @@ Douze autres personnes le portent.
 — · שַׁלֻּם
 
 Plusieurs personnes portent ce nom ; le numéro 7967 est le leur à toutes.
+
+Nature : personne

@@ -30,3 +30,5 @@
 ## Source
 
 3949 · לִקְחִי
+
+Nature : personne

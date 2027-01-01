@@ -36,3 +36,5 @@
 ## Source
 
 1186 · בַּעַל מְעוֹן
+
+Nature : lieu

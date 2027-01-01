@@ -1,4 +1,4 @@
-# Ḥāřim, père de Malkiyyāh
+# Ḥāřim, père de MalkiYYāh
 
 ## Prononciation
 
@@ -14,11 +14,11 @@
 
 ## Un père, ou un ancêtre
 
-Près de la tour des Fours, un des bâtisseurs est [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], fils de Ḥāřim (*Néhémie* 3:11). Ḥāřim peut être son père. Mais c'est aussi le nom d'[[Ḥarim-ancêtre-de-320-hommes-revenus|une famille]] revenue de [[Bavel|Bāvèl]], forte de trois cent vingt personnes (*Esdras* 2:32). « Fils de Ḥāřim » voudrait alors dire « de la famille de Ḥāřim ». L'hébreu emploie le même mot dans les deux cas, et le verset n'en dit pas plus.
+Près de la tour des Fours, un des bâtisseurs est [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]], fils de Ḥāřim (*Néhémie* 3:11). Ḥāřim peut être son père. Mais c'est aussi le nom d'[[Ḥarim-ancêtre-de-320-hommes-revenus|une famille]] revenue de [[Bavel|Bāvèl]], forte de trois cent vingt personnes (*Esdras* 2:32). « Fils de Ḥāřim » voudrait alors dire « de la famille de Ḥāřim ». L'hébreu emploie le même mot dans les deux cas, et le verset n'en dit pas plus.
 
 ## Voir aussi
 
-Son fils : [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]].
+Son fils : [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]].
 
 ## Le même nom
 
@@ -39,3 +39,5 @@ Trois autres personnes le portent.
 — · חָרִם
 
 Plusieurs personnes portent ce nom ; le numéro 2766 est le leur à toutes.
+
+Nature : personne

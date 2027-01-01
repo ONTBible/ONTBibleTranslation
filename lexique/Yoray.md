@@ -14,13 +14,13 @@
 
 Yōřay est le quatrième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], dans la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:13).
 
-Son nom vient d'un registre. « *Tous furent inscrits* », dit le texte, au temps de deux rois : [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], qui règne sur [[Yehudah|Yəhūdāh]], et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], qui règne sur [[Yisraʾel|Yisřāʾél]] (*1 Chroniques* 5:17). [[Gad-fils-de-Yaʿaqov|Gād]] appartient alors au royaume de [[Yisraʾel|Yisřāʾél]], celui du septentrion.
+Son nom vient d'un registre. « *Tous furent inscrits* », dit le texte, au temps de deux rois : [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], qui règne sur [[Yehudah|Yəhūdāh]], et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], qui règne sur [[Yisraʾel|YisřāʾÉl]] (*1 Chroniques* 5:17). [[Gad-fils-de-Yaʿaqov|Gād]] appartient alors au royaume de [[Yisraʾel|YisřāʾÉl]], celui du septentrion.
 
 ## Voir aussi
 
 Sa maison : [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] son père.
 
-Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yaʿkan|Yaʿkān]], [[Ziaʿ|Zīaʿ]] et [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Ses frères : [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d
 ## Source
 
 3140 · יוֹרַי
+
+Nature : personne

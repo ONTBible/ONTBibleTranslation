@@ -1,4 +1,4 @@
-# Yāshovʿām, fils de Zavdīʾél
+# Yāshovʿām, fils de ZavdīʾÉl
 
 ## Prononciation
 
@@ -21,11 +21,11 @@ Des hommes ont aidé [[Dawid|Dāwid]] à devenir **mèlèkh**, roi. Leur liste c
 
 ## Le premier mois
 
-Plus tard, [[Dawid|Dāwid]] partage son armée en douze divisions. Chacune sert un mois. Yāshovʿām commande la première, au premier mois de l'année : 24 000 hommes (*1 Chroniques* 27:2). C'est là qu'on apprend le nom de son père, [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]. Il descend de Pèrèts, comme [[Dawid|Dāwid]] (*1 Chroniques* 27:3).
+Plus tard, [[Dawid|Dāwid]] partage son armée en douze divisions. Chacune sert un mois. Yāshovʿām commande la première, au premier mois de l'année : 24 000 hommes (*1 Chroniques* 27:2). C'est là qu'on apprend le nom de son père, [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl]]. Il descend de Pèrèts, comme [[Dawid|Dāwid]] (*1 Chroniques* 27:3).
 
 ## Voir aussi
 
-Sa maison : [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]] son père.
+Sa maison : [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl]] son père.
 
 ## Le même nom
 
@@ -45,3 +45,5 @@ Une autre personne le porte.
 — · יָשׇׁבְעָם
 
 Plusieurs personnes portent ce nom ; le numéro 3434 est le leur à toutes.
+
+Nature : personne

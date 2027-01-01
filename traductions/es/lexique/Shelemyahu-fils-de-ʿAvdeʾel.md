@@ -1,4 +1,4 @@
-# Shèlèmyāhū, hijo de ʿAvdəʾél
+# ShèlèmYāhū, hijo de ʿAvdəʾÉl
 
 ## Pronunciación
 
@@ -11,24 +11,24 @@
 
 ## El **Shém**
 
-(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) reúne *Yāhū*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. Su sentido exacto sigue siendo incierto.
+(*ShèlèmYāhū* / שֶׁלֶמְיָהוּ) reúne *Yāhū*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. Su sentido exacto sigue siendo incierto.
 
 ## El tercer hombre
 
-Tres hombres parten por orden del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: el hijo del **mèlèkh**, el hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], y Shèlèmyāhū, hijo de [[ʿAvdeʾel|ʿAvdəʾél]]. Deben traer al escriba [[Barukh|Bāřūkh]] y al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:26).
+Tres hombres parten por orden del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: el hijo del **mèlèkh**, el hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl]], y ShèlèmYāhū, hijo de [[ʿAvdeʾel|ʿAvdəʾÉl]]. Deben traer al escriba [[Barukh|Bāřūkh]] y al **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 36:26).
 
-Vuelven sin nadie. Escondido, [[Yirmeyahu|Yiřməyāhū]] dicta de nuevo todo el rollo, y [[Barukh|Bāřūkh]] lo escribe por segunda vez (*Jeremías* 36:32).
+Vuelven sin nadie. Escondido, [[Yirmeyahu|YiřməYāhū]] dicta de nuevo todo el rollo, y [[Barukh|Bāřūkh]] lo escribe por segunda vez (*Jeremías* 36:32).
 
 ## Ver también
 
-Su casa: [[ʿAvdeʾel|ʿAvdəʾél]], su padre.
+Su casa: [[ʿAvdeʾel|ʿAvdəʾÉl]], su padre.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū de la segunda familia de Bānī]]
-- [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū, hijo de Kūshī]]
+- [[Shelemyahu-de-la-seconde-famille-de-Bani|ShèlèmYāhū de la segunda familia de Bānī]]
+- [[Shelemyahu-fils-de-Kushi|ShèlèmYāhū, hijo de Kūshī]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · שֶׁלֶמְיָהוּ
 
 Varias personas llevan este nombre; el número 8018 es el de todas ellas.
+
+Nature : personne

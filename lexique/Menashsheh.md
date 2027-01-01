@@ -37,7 +37,7 @@ C'est de cette tribu que viennent ==les filles de [[Tselofḥad|Tsəlofḥād]]=
 
 ## Un nom que reprennent les livres
 
-Les *Təhillīm* mettent la tribu dans la bouche d'**ʾĔlohīm** : « *à moi le [[Gilʿad|Gilʿād]], à moi Mənashshèh* » (*Psaumes* 60:9 (60:7)). Et *Yəshaʿyāhū* montre les deux frères l'un contre l'autre : « *Mənashshèh contre [[ʾEfrayim|ʾÈfřayim]], et [[ʾEfrayim|ʾÈfřayim]] contre Mənashshèh ; ensemble, ils sont contre [[Yehudah|Yəhūdāh]]* » (*Ésaïe* 9:20 (9:21)). Dans le partage de *Yəḥèzqéʾl*, chaque tribu reçoit une bande de l'orient à l'occident, et Mənashshèh ==une seule== (*Ézéchiel* 48:4).
+Les *Təhillīm* mettent la tribu dans la bouche d'**ʾĔlohīm** : « *à moi le [[Gilʿad|Gilʿād]], à moi Mənashshèh* » (*Psaumes* 60:9 (60:7)). Et *YəshaʿYāhū* montre les deux frères l'un contre l'autre : « *Mənashshèh contre [[ʾEfrayim|ʾÈfřayim]], et [[ʾEfrayim|ʾÈfřayim]] contre Mənashshèh ; ensemble, ils sont contre [[Yehudah|Yəhūdāh]]* » (*Ésaïe* 9:20 (9:21)). Dans le partage de *YəḥèzqÉʾl*, chaque tribu reçoit une bande de l'orient à l'occident, et Mənashshèh ==une seule== (*Ézéchiel* 48:4).
 
 ## En grec
 
@@ -49,7 +49,7 @@ L'*Apocalypse* appelle la tribu (*Manassēs* / Μανασσῆς). Le grec n'a p
 
 ## Voir aussi
 
-Celui dont elle sort : [[Menashsheh-fils-de-Yosef|Mənashshèh, fils de Yōséf]]. Le même **shém**, porté par un roi de [[Yehudah|Yəhūdāh]] : [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de Ḥizqiyyāhū]].
+Celui dont elle sort : [[Menashsheh-fils-de-Yosef|Mənashshèh, fils de Yōséf]]. Le même **shém**, porté par un roi de [[Yehudah|Yəhūdāh]] : [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de ḤizqiYYāhū]].
 
 La tribu sœur et voisine : [[ʾÈfřayim]]. Ses pays au-delà du [[Yařdén]] : [[Gilʿād]], [[Bāshān]]. De sa tribu : [[Gidʿōn]].
 
@@ -71,3 +71,5 @@ Les maîtres du Talmud ont expliqué cette lettre. L'homme était bien le petit-
 G3128 · Μανασσῆς
 
 Ce numéro suit le nom, non la personne. Sur ses cent quarante-six emplois, la tribu et son pays en portent près des deux tiers ; le fils de Yōséf et le roi, chacun environ un sixième. Le numéro va donc à la tribu.
+
+Nature : peuple · lieu

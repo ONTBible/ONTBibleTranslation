@@ -45,3 +45,5 @@ Two other people bear it.
 — · אֵיתָן
 
 Several people bear this name; the number 387 belongs to all of them.
+
+Nature : personne

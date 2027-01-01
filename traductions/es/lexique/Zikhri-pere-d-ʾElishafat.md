@@ -13,7 +13,7 @@
 
 ## Al final del versículo
 
-El complot contra [[ʿAtalyah|ʿĂthalyāhū]] cabe en un versículo lleno de nombres: cinco oficiales y sus cinco padres. Zikhřī es el último de todos. Su hijo es [[ʾElishafat|ʾĔlīshāfāt]], jefe de cien soldados, comprometido al lado del **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Crónicas* 23:1).
+El complot contra [[ʿAtalyah|ʿĂthalYāhū]] cabe en un versículo lleno de nombres: cinco oficiales y sus cinco padres. Zikhřī es el último de todos. Su hijo es [[ʾElishafat|ʾĔlīshāfāt]], jefe de cien soldados, comprometido al lado del **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Crónicas* 23:1).
 
 Estos nombres no están en el otro relato del mismo día, en el libro de los *Reyes*. Allí se lee solamente que [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] hace venir a «*los jefes de cien*» (*2 Reyes* 11:4). Sin las *Crónicas*, no conoceríamos a Zikhřī.
 
@@ -25,7 +25,7 @@ Su hijo: [[ʾElishafat|ʾĔlīshāfāt]].
 
 Otras once personas lo llevan.
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviyyāh]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī de la familia de ʾĂviYYāh]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī de la tribu de Řəʾūvén]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī, hijo de ʾĀsāf]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī, hijo de Shimʿī]]
@@ -34,8 +34,8 @@ Otras once personas lo llevan.
 - [[Zikhri-fils-de-Yoram|Zikhřī, hijo de Yořām]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī, hijo de Yəřoḥām]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř de ʾÈfřayim]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de Yōʾél]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasyāh]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, padre de YōʾÉl]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī, padre de ʿĂmasYāh]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras once personas lo llevan.
 — · זִכְרִי
 
 Varias personas llevan este nombre; el número 2147 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĔlīhū（艾˘利¯胡¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
+# ʾĔlīhū（艾˘利¯胡¯），ShəmaʿYāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 是兄弟，还是儿子？
 
-这一节先写了 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的四个儿子。接着又说：“*他的兄弟们，有能力的人，ʾĔlīhū（艾˘利¯胡¯）和 [[Semakhyahu|Səmakhyāhū]]*（瑟玛赫雅¯胡¯）”（*历代志上* 26:7）。句子很紧，有两种理解。ʾĔlīhū（艾˘利¯胡¯）可能是 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）的另一个儿子，和前面四个是兄弟。他也可能是远一些的亲属。不管是哪一种，他都是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）家的人，看守圣所的门。
+这一节先写了 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）的四个儿子。接着又说：“*他的兄弟们，有能力的人，ʾĔlīhū（艾˘利¯胡¯）和 [[Semakhyahu|SəmakhYāhū]]*（瑟玛赫雅¯胡¯）”（*历代志上* 26:7）。句子很紧，有两种理解。ʾĔlīhū（艾˘利¯胡¯）可能是 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）的另一个儿子，和前面四个是兄弟。他也可能是远一些的亲属。不管是哪一种，他都是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（俄韦德·艾˘多¯姆）家的人，看守圣所的门。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|Řəfāʾél]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）和 [[Semakhyahu|Səmakhyāhū]]（瑟玛赫雅¯胡¯）。
+兄弟：[[ʿOtni|ʿOthnī]]（俄思尼¯）、[[Refaʾel|ŘəfāʾÉl]]（叻法¯埃勒）、[[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]]（俄¯韦德）、[[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]]（艾勒扎¯瓦¯德）和 [[Semakhyahu|SəmakhYāhū]]（瑟玛赫雅¯胡¯）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@
 — · אֱלִיהוּ
 
 叫这个名字的不止一个人；编号 453 是他们共用的。
+
+Nature : personne

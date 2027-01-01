@@ -24,3 +24,5 @@ Die Familie von Qéřos ist die vierte der [[Netinim|nəthīnīm]], der dem Temp
 ## Source
 
 7026 · קֵרֹס
+
+Nature : personne

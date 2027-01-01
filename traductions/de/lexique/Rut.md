@@ -21,7 +21,7 @@ Beide passen zur Erzählung. ==Gerade deshalb lässt sich keine durch sie beweis
 
 Eine **ʾishshāh** aus [[Mōʾāv]], Witwe eines Sohnes von [[ʾĔlīmèlèkh]]. Ihre Schwiegermutter [[Naʿomi|Noʿŏmī]] kehrt nach [[Beit-Leḥem|Béth Lèḥèm]] zurück, ohne **ʾīsh** und ohne Söhne, und schickt ihre beiden Schwiegertöchter zu ihren Müttern zurück. [[ʿOrpah|ʿOřpāh]] küsst sie und geht.
 
-==Und Řūth **dāvaq** an ihr== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Rut* 1:14. Es ist das Verb des **ʾīsh**, der an seiner **ʾishshāh** **dāvaq**, und von [[Yisřāʾél]], das an **YHWH** **dāvaq**: das Anhaften, das man nicht löst, ohne dass etwas reißt.
+==Und Řūth **dāvaq** an ihr== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Rut* 1:14. Es ist das Verb des **ʾīsh**, der an seiner **ʾishshāh** **dāvaq**, und von [[YisřāʾÉl]], das an **YHWH** **dāvaq**: das Anhaften, das man nicht löst, ohne dass etwas reißt.
 
 Dann sagt sie es, und es ist ein Schwur: „*Wohin du gehst, gehe ich; wo du die Nacht verbringst, verbringe ich sie; dein Volk wird mein Volk sein und dein **ʾĔlohīm** mein **ʾĔlohīm**; wo du stirbst, sterbe ich*“ (1:16-17). Sie wechselt das Haus, das Volk und den **ʾĔlohīm** ==in einer einzigen Bewegung==, und der Text nennt sie weiter ==die [[Moʾav|Mōʾăviyyāh]]==.
 
@@ -71,3 +71,5 @@ Das Volk, aus dem sie kommt: [[Mōʾāv]]. Was sie tut: **ḥèsèd**, **dāvaq*
 
 7327 · רוּת
 G4503 · Ῥούθ
+
+Nature : personne

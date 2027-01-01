@@ -1,4 +1,4 @@
-# Tiqwāh, father of Yaḥzəyāh
+# Tiqwāh, father of YaḥzəYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## The word of the hour
 
-A few verses earlier, a man tells [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] that there is still hope for [[Yisraʾel|Yisřāʾél]]. He uses a very similar word, *miqwèh*, drawn from the same verb: to wait (*Ezra* 10:2).
+A few verses earlier, a man tells [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] that there is still hope for [[Yisraʾel|YisřāʾÉl]]. He uses a very similar word, *miqwèh*, drawn from the same verb: to wait (*Ezra* 10:2).
 
-Tiqwāh himself is only the name of a father. His son [[Yaḥzeyah|Yaḥzəyāh]] takes a stand in the matter of the marriages with foreign women (*Ezra* 10:15). Before the exile, another [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] was the father-in-law of [[Ḥuldah|Ḥuldāh]], who spoke in the name of God in [[Yerushalayim|Yəřūshālayim]].
+Tiqwāh himself is only the name of a father. His son [[Yaḥzeyah|YaḥzəYāh]] takes a stand in the matter of the marriages with foreign women (*Ezra* 10:15). Before the exile, another [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] was the father-in-law of [[Ḥuldah|Ḥuldāh]], who spoke in the name of God in [[Yerushalayim|Yəřūshālayim]].
 
 ## See also
 
-Son: [[Yaḥzeyah|Yaḥzəyāh]].
+Son: [[Yaḥzeyah|YaḥzəYāh]].
 
 ## The same name
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · תִּקְוָה
 
 Several people bear this name; the number 8616 belongs to all of them.
+
+Nature : personne

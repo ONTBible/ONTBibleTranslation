@@ -1,4 +1,4 @@
-# ʾĂmařyāh, Sohn von ʿĂzařyāh
+# ʾĂmařYāh, Sohn von ʿĂzařYāh
 
 ## Aussprache
 
@@ -10,17 +10,17 @@
 
 ## Der **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). Der Name bedeutet „Yāh hat versprochen“, vom Verb *ʾāmař*, sagen. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). Der Name bedeutet „Yāh hat versprochen“, vom Verb *ʾāmař*, sagen. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Vielleicht das Oberhaupt der Richter
 
-ʾĂmařyāh ist der Sohn von [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], in der Familie der **kohănīm** (*1. Chronik* 5:37 (6:11)). Er ist auch ein Vorfahr von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esra* 7:3).
+ʾĂmařYāh ist der Sohn von [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], in der Familie der **kohănīm** (*1. Chronik* 5:37 (6:11)). Er ist auch ein Vorfahr von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esra* 7:3).
 
-Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] setzt in [[Yerushalayim|Yəřūshālayim]] Richter ein. Über sie stellt er einen „[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*, obersten **kohén***“, für alle Angelegenheiten von **YHWH** (*2. Chronik* 19:11). Die Zeit könnte passen. Aber dieser Vers nennt den Namen seines Vaters nicht, und man kann nicht sicher sein, dass er es ist.
+Der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] setzt in [[Yerushalayim|Yəřūshālayim]] Richter ein. Über sie stellt er einen „[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]]*, obersten **kohén***“, für alle Angelegenheiten von **YHWH** (*2. Chronik* 19:11). Die Zeit könnte passen. Aber dieser Vers nennt den Namen seines Vaters nicht, und man kann nicht sicher sein, dass er es ist.
 
 ## Siehe auch
 
-Das Haus: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], der Vater.
+Das Haus: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařYāh]], der Vater.
 
 Der Sohn: [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]].
 
@@ -28,12 +28,12 @@ Der Sohn: [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]].
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh aus der zweiten Familie von Bānī]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh, Sohn von Məřāyōth]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, Sohn von Shəfatyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, Sohn von Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, Sohn von Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén und Familienoberhaupt]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh aus der zweiten Familie von Bānī]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh, Sohn von Məřāyōth]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, Sohn von ShəfatYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, Sohn von ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, Sohn von Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Sechs weitere Personen tragen ihn.
 — · אֲמַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 568 gehört ihnen allen.
+
+Nature : personne

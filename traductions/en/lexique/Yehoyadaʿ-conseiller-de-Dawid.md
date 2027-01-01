@@ -14,19 +14,19 @@
 
 ## After ʾĂḥīthofèl
 
-The counselor to whom [[Dawid|Dāwid]] listened most was [[ʾAḥitofel|ʾĂḥīthofèl]]. He betrayed him to follow [[ʾAvshalom|ʾAvshālōm]], the rebel son. Then, seeing that his advice was no longer listened to, he hanged himself (*2 Samuel* 17:23). He had to be replaced. “*After [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, son of [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], and [[ʾEvyatar|ʾÈvyāthāř]]*” (*1 Chronicles* 27:34). So there are two men to take his place. [[ʾEvyatar|ʾÈvyāthāř]] is a **kohén**, a man who serves at the altar. Of Yəhōyādāʿ, we know only his name and his father.
+The counselor to whom [[Dawid|Dāwid]] listened most was [[ʾAḥitofel|ʾĂḥīthofèl]]. He betrayed him to follow [[ʾAvshalom|ʾAvshālōm]], the rebel son. Then, seeing that his advice was no longer listened to, he hanged himself (*2 Samuel* 17:23). He had to be replaced. “*After [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, son of [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], and [[ʾEvyatar|ʾÈvyāthāř]]*” (*1 Chronicles* 27:34). So there are two men to take his place. [[ʾEvyatar|ʾÈvyāthāř]] is a **kohén**, a man who serves at the altar. Of Yəhōyādāʿ, we know only his name and his father.
 
 ## See also
 
-House: [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], the father.
+House: [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], the father.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén before Tsəfanyāh]]
+- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén before TsəfanYāh]]
 - [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ, husband of Yəhōshèvaʿ]]
-- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, father of Bənāyāhū]]
+- [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ, father of BənāYāhū]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · יְהוֹיָדָע
 
 Several people bear this name; the number 3077 belongs to all of them.
+
+Nature : personne

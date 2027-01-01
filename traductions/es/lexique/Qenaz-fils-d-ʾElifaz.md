@@ -21,7 +21,7 @@ Al final del capítulo encontramos una segunda lista de jefes, ordenados «*seg�
 
 ¿Es el mismo hombre? ¿O bien una gente y un lugar que llevaban su nombre, mucho tiempo después de él? La lista no lo precisa.
 
-El nombre viajó también fuera de [[ʾEdom|ʾĔdōm]]. En la tribu de [[Yehudah|Yəhūdāh]], a [[ʿOtniʾel|ʿOthnīʾél]], que liberará a [[Yisraʾel|Yisřāʾél]], lo llaman «*hijo de Qənaz*» (*Jueces* 1:13). Es otro [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
+El nombre viajó también fuera de [[ʾEdom|ʾĔdōm]]. En la tribu de [[Yehudah|Yəhūdāh]], a [[ʿOtniʾel|ʿOthnīʾÉl]], que liberará a [[Yisraʾel|YisřāʾÉl]], lo llaman «*hijo de Qənaz*» (*Jueces* 1:13). Es otro [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 ## Ver también
 
@@ -34,7 +34,7 @@ Sus hermanos: [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿ
 Otras dos personas lo llevan.
 
 - [[Qenaz-fils-de-ʾElah|Qənaz, hijo de ʾÉlāh]]
-- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, padre de ʿOthnīʾél]]
+- [[Qenaz-pere-de-ʿOtniʾel|Qənaz, padre de ʿOthnīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras dos personas lo llevan.
 — · קְנַז
 
 Varias personas llevan este nombre; el número 7073 es el de todas ellas.
+
+Nature : personne

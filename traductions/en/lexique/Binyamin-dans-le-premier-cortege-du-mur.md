@@ -12,7 +12,7 @@
 
 ## A man, or a tribe?
 
-A procession moves along the repaired wall of [[Yerushalayim|Yəřūshālayim]]. After the leaders, the verse names “[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, and Binyāmin, and [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], and [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]*” (*Nehemiah* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] and [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] are men. But [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] and Binyāmin are also the names of the two tribes that live in the city. Are these two persons, or the people of those tribes? The text leaves both readings open. And the name fits the scene: you hear *yāmīn* in it, the right, and this procession sets out “*toward the right*” (*Nehemiah* 12:31).
+A procession moves along the repaired wall of [[Yerushalayim|Yəřūshālayim]]. After the leaders, the verse names “[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, and Binyāmin, and [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]], and [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]*” (*Nehemiah* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] and [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]] are men. But [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] and Binyāmin are also the names of the two tribes that live in the city. Are these two persons, or the people of those tribes? The text leaves both readings open. And the name fits the scene: you hear *yāmīn* in it, the right, and this procession sets out “*toward the right*” (*Nehemiah* 12:31).
 
 ## The same name
 
@@ -34,3 +34,5 @@ Four other people bear it.
 — · בִּנְיָמִן
 
 Several people bear this name; the number 1144 belongs to all of them.
+
+Nature : personne · peuple

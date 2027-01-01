@@ -15,7 +15,7 @@
 
 Yamlékh is a family leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], named after [[Meshovav|Məshōvāv]] (*1 Chronicles* 4:34). The families had grown, and the animals had to be fed. The leaders went as far as the entrance of [[Gedor-ville-de-Yehudah|Gədoř]]. There, “*they found rich and good pasture*”, in a wide and quiet land (*1 Chronicles* 4:40).
 
-Others were already living there. The people of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] attacked them and took their place, in the time of king [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*1 Chronicles* 4:41).
+Others were already living there. The people of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] attacked them and took their place, in the time of king [[Ḥizqiyyahu|ḤizqiYYāhū]] (*1 Chronicles* 4:41).
 
 ## How we know this
 
@@ -26,3 +26,5 @@ Others were already living there. The people of [[Shimʿon-fils-de-Yaʿaqov|Shim
 ## Source
 
 3230 · יַמְלֵךְ
+
+Nature : personne

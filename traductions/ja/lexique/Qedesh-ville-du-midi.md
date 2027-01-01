@@ -32,3 +32,5 @@
 — · קֶדֶשׁ
 
 6943という番号は、[[Naftali|Naftālī]]の[[Qedesh-de-Naftali|Qèdèsh]]にも使われています。
+
+Nature : lieu

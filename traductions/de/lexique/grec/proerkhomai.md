@@ -19,7 +19,7 @@ Die Strecke lässt sich manchmal messen. [[Kefaʾ|Kéfāʾ]] ist hinter dem **ma
 
 Das Verb sagt auch, dass man anderen zuvorkommt oder vorausgeht. Eine Menge läuft zu Fuß und kommt vor dem Boot an: „*Sie* proēlthon *vor ihnen*“ (*Markus* 6:33). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *geht* denen *voran*, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] festnehmen wollen (*Lukas* 22:47).
 
-Ein **malʾākh** kündigt [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] an, was sein Sohn tun wird: „*Er* proeleusetai *vor ihm her, mit der* **řūaḥ** *und der Kraft* von [[ʾEliyyahu|ʾÉliyyāhū]]“ (*Lukas* 1:17). Hier bereitet der, der vorangeht, etwas vor.
+Ein **malʾākh** kündigt [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] an, was sein Sohn tun wird: „*Er* proeleusetai *vor ihm her, mit der* **řūaḥ** *und der Kraft* von [[ʾEliyyahu|ʾÉliYYāhū]]“ (*Lukas* 1:17). Hier bereitet der, der vorangeht, etwas vor.
 
 ## Woher wir das wissen
 

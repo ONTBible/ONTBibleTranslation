@@ -53,10 +53,6 @@
 - [汉典，“申命”](https://www.zdic.net/hans/%E7%94%B3%E5%91%BD)：再次命令。
 - [《老子》，王弼本](https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29)，第一章；[汉典，“道”](https://www.zdic.net/hans/%E9%81%93)：路；法则；说，讲。
 
-## Formes
-
-dəvāřīm
-
 ## Source
 
 1697 · דָּבָר

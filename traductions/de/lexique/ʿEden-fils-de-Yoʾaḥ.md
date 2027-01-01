@@ -13,7 +13,7 @@
 
 ## Der Name eines Landes
 
-ʿÉdèn ist ein Mann aus [[Lewi|Léwī]] vom Zweig [[Gereshon|Géřəshōn]]. Sein Vater heißt [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Als [[Ḥizqiyyahu|Ḥizqiyyāhū]] verlangt, dass der Tempel wieder instand gesetzt wird, gehört ʿÉdèn zu den vierzehn, die aufstehen (*2. Chronik* 29:12). Ein [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] verteilt etwas später, unter demselben König, Lebensmittel an die **kohănīm** (*2. Chronik* 31:15). Vielleicht ist es derselbe Mann. Der Text sagt es nicht.
+ʿÉdèn ist ein Mann aus [[Lewi|Léwī]] vom Zweig [[Gereshon|Géřəshōn]]. Sein Vater heißt [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Als [[Ḥizqiyyahu|ḤizqiYYāhū]] verlangt, dass der Tempel wieder instand gesetzt wird, gehört ʿÉdèn zu den vierzehn, die aufstehen (*2. Chronik* 29:12). Ein [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] verteilt etwas später, unter demselben König, Lebensmittel an die **kohănīm** (*2. Chronik* 31:15). Vielleicht ist es derselbe Mann. Der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · עֵדֶן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5731 gehört ihnen allen.
+
+Nature : personne

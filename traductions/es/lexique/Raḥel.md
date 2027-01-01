@@ -25,13 +25,13 @@
 
 ### El sepulcro, situado dos veces
 
-El texto lo sitúa en el camino de [[ʾEfratah|ʾÈfřāth]], «*que es [[Beit-Leḥem|Béth Lèḥèm]]*» (*Génesis* 35:19; 48:7). *1 Samuel* 10:2 lo sitúa «*en el territorio de [[Binyāmin]]*», en [[Tseltsaḥ|Tsèltsaḥ]]. ==El texto da los dos==, y cada uno tiene su apoyo. Para el mediodía, están esos dos versículos del *Génesis*, que nombran la ciudad. Para el septentrión, está [[Yirmeyahu|Yiřməyāhū]], que oye a Řāḥél llorar en [[Ramah|Řāmāh]] (*Jeremías* 31:15); ahora bien, [[Ramah|Řāmāh]] es una ciudad de [[Binyamin|Binyāmin]] (*Josué* 18:25).
+El texto lo sitúa en el camino de [[ʾEfratah|ʾÈfřāth]], «*que es [[Beit-Leḥem|Béth Lèḥèm]]*» (*Génesis* 35:19; 48:7). *1 Samuel* 10:2 lo sitúa «*en el territorio de [[Binyāmin]]*», en [[Tseltsaḥ|Tsèltsaḥ]]. ==El texto da los dos==, y cada uno tiene su apoyo. Para el mediodía, están esos dos versículos del *Génesis*, que nombran la ciudad. Para el septentrión, está [[Yirmeyahu|YiřməYāhū]], que oye a Řāḥél llorar en [[Ramah|Řāmāh]] (*Jeremías* 31:15); ahora bien, [[Ramah|Řāmāh]] es una ciudad de [[Binyamin|Binyāmin]] (*Josué* 18:25).
 
 ## La que llora a sus hijos
 
-Siglos más tarde, cuando los hijos son llevados al exilio, [[Yirmeyahu|Yiřməyāhū]] la oye todavía: «*una voz se oye en [[Ramah|Řāmāh]] ... Řāḥél llora por sus hijos, se niega a ser consolada, porque ya no están*» (*Jeremías* 31:15). *Mateo* 2:18 retoma el versículo en [[Beit-Leḥem|Béth Lèḥèm]].
+Siglos más tarde, cuando los hijos son llevados al exilio, [[Yirmeyahu|YiřməYāhū]] la oye todavía: «*una voz se oye en [[Ramah|Řāmāh]] ... Řāḥél llora por sus hijos, se niega a ser consolada, porque ya no están*» (*Jeremías* 31:15). *Mateo* 2:18 retoma el versículo en [[Beit-Leḥem|Béth Lèḥèm]].
 
-Y cuando, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], los ancianos expresan su deseo para la casa de [[Boʿaz]] y de [[Rut|Řūth]], nombran a las dos hermanas juntas: «*como Řāḥél y como [[Leʾah|Léʾāh]], que entre las dos construyeron la casa de [[Yisřāʾél]]*» (*Rut* 4:11).
+Y cuando, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], los ancianos expresan su deseo para la casa de [[Boʿaz]] y de [[Rut|Řūth]], nombran a las dos hermanas juntas: «*como Řāḥél y como [[Leʾah|Léʾāh]], que entre las dos construyeron la casa de [[YisřāʾÉl]]*» (*Rut* 4:11).
 
 ## En griego
 
@@ -59,3 +59,5 @@ El verbo de los que esquilan las ovejas: **gāzaz**.
 
 7354 · רָחֵל
 G4478 · Ῥαχήλ
+
+Nature : personne

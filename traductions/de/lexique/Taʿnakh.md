@@ -13,7 +13,7 @@
 
 ## Die Nachbarin von Məgiddō
 
-Taʿnakh liegt auf einem Hügel am Rand der großen Ebene von [[Yizreʿeʾl|Yizřəʿèʾl]]. [[Megiddo|Məgiddō]] ist acht Kilometer entfernt. Der Text nennt die beiden Städte fast immer zusammen. Zwischen ihnen verlief die Straße der Händler und der Heere.
+Taʿnakh liegt auf einem Hügel am Rand der großen Ebene von [[Yizreʿeʾl|YizřəʿÈʾl]]. [[Megiddo|Məgiddō]] ist acht Kilometer entfernt. Der Text nennt die beiden Städte fast immer zusammen. Zwischen ihnen verlief die Straße der Händler und der Heere.
 
 ## Ein geschlagener König, eine Stadt, die bleibt
 
@@ -45,3 +45,5 @@ Die Nachbarstadt: [[Megiddo|Məgiddō]]. Die sie besingt: [[Devorah|Dəvōřāh]
 ## Source
 
 8590 · תַּעְנַךְ
+
+Nature : lieu

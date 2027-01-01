@@ -31,13 +31,13 @@
 
 [[Baraq|Bāřāq]]（巴¯喇¯刻）去和 [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]（西¯瑟喇¯′）的战车打仗，召集了两个支派：Zəvūlun（泽武¯鲁恩）和 [[Naftali|Naftālī]]（纳夫塔¯利¯；*士师记* 4:10）。一万个男人徒步跟着他。胜利之歌说到他们，满是敬意：“*Zəvūlun（泽武¯鲁恩）是一个轻看自己 **nèfèsh**（聂斐什）、连死都不怕的民族*”（*士师记* 5:18）。在这里，**nèfèsh**（聂斐什）就是性命。
 
-这个支派有一个人，[[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]（埃罗¯恩），在 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）作审判官十年（*士师记* 12:11）。又有五万人来到 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩），要立 [[Dawid|Dāwid]]（达¯威德）作他们的 **mèlèkh**（麦列赫）。希伯来文说得很妙，说他们来，“*没有一个 **lév**（莱弗）又一个 **lév***（莱弗）”（*历代志上* 12:34 (12:33)）：**lév**（莱弗）是人拿主意的地方，而这些人只有一个。
+这个支派有一个人，[[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]（埃罗¯恩），在 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）作审判官十年（*士师记* 12:11）。又有五万人来到 [[Ḥevron|Ḥèvřōn]]（鹤弗啰¯恩），要立 [[Dawid|Dāwid]]（达¯威德）作他们的 **mèlèkh**（麦列赫）。希伯来文说得很妙，说他们来，“*没有一个 **lév**（莱弗）又一个 **lév***（莱弗）”（*历代志上* 12:34 (12:33)）：**lév**（莱弗）是人拿主意的地方，而这些人只有一个。
 
 ## 先被压低，后被抬起
 
 在 [[ʾAssur|ʾAshshūř]]（阿什舒¯尔）的时代，这片地是最先被踏平的地方之一。*以赛亚书* 把它和 [[Naftali|Naftālī]]（纳夫塔¯利¯）写在一起，并且宣告，它不会一直这样低下去（*以赛亚书* 8:23 (9:1)）。
 
-稍晚一些，[[Ḥizqiyyahu|Yəḥizqiyyāhū]]（耶希兹季伊雅¯胡¯）的信差一直跑到 Zəvūlun（泽武¯鲁恩），请人来过 Pèsaḥ 节。人家笑话他们。不过还是有几个人来了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志下* 30:10-11）。
+稍晚一些，[[Ḥizqiyyahu|YəḥizqiYYāhū]]（耶希兹季伊雅¯胡¯）的信差一直跑到 Zəvūlun（泽武¯鲁恩），请人来过 Pèsaḥ 节。人家笑话他们。不过还是有几个人来了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆；*历代志下* 30:10-11）。
 
 ## 在希腊文里
 
@@ -47,11 +47,11 @@
 
 ## 另见
 
-父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（易斯喇¯埃勒），母亲 [[Leʾah|Léʾāh]]（莱阿¯°）。
+父母：父亲 [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（易斯喇¯埃勒），母亲 [[Leʾah|Léʾāh]]（莱阿¯°）。
 
 兄弟姐妹：[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]（叻乌¯韦恩）、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）、[[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）、[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）、[[Dan-fils-de-Yaʿaqov|Dān]]（达¯恩）、[[Naftali|Naftālī]]（纳夫塔¯利¯）、[[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（阿¯谢尔）、[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]（易斯萨¯桦¯尔）、[[Dinah|Dīnāh]]（迪¯纳¯°）、[[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）和 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（比恩雅¯米恩）。
 
-儿女：[[Sered|Sèřèd]]（赛咧德）、[[ʾElon-fils-de-Zevulun|ʾÉlōn]]（埃罗¯恩）和 [[Yaḥleʾel|Yaḥləʾél]]（雅合乐埃勒）。
+儿女：[[Sered|Sèřèd]]（赛咧德）、[[ʾElon-fils-de-Zevulun|ʾÉlōn]]（埃罗¯恩）和 [[Yaḥleʾel|YaḥləʾÉl]]（雅合乐埃勒）。
 
 ## 我们从哪里知道
 
@@ -64,3 +64,5 @@
 
 2074 · זְבוּלֻן
 G2194 · Ζαβουλών
+
+Nature : personne · peuple · lieu

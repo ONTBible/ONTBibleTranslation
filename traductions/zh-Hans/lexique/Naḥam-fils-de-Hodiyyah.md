@@ -19,7 +19,7 @@
 
 ## 另见
 
-姐妹：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（荷¯迪伊雅¯°）。
+姐妹：[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（荷¯迪伊雅¯°）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 Man flicht Binsen, und es wird ein Seil daraus. (*skhoinion* / σχοινίον) ist eine Verkleinerungsform von *skhoinos*, der Binse. Mit der Zeit hieß jedes Seil so, das Tau, an dem ein Schiff liegt, ebenso wie die Schnur, mit der man ein Feld misst.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es an neun von zehn verglichenen Stellen für (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), das Seil. Die Diener eines besiegten Königs legen sich Seile um den Kopf und gehen zum König von [[Yisraʾel|Yisřāʾél]], um das Leben ihres Herrn zu bitten (*1. Könige* 20:31-32).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es an neun von zehn verglichenen Stellen für (*ḥèvèl* / חֶבֶל | *skhoinion* / σχοινίον), das Seil. Die Diener eines besiegten Königs legen sich Seile um den Kopf und gehen zum König von [[Yisraʾel|YisřāʾÉl]], um das Leben ihres Herrn zu bitten (*1. Könige* 20:31-32).
 
 Im Tempel trifft [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] auf Händler, die Rinder, Schafe und Tauben verkaufen. „*Er machte eine Peitsche aus* skhoiniōn *und trieb sie alle aus dem Tempel hinaus, auch die Schafe und die Rinder*“ (*Johannes* 2:15).
 

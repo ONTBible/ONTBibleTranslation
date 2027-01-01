@@ -24,7 +24,7 @@ With *apo*, “from”, it marks a turning point. “*From* tote *on,* [[Yeshua�
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *tote* stands for (*ʾāz* / אָז | *tote* / τότε) in 103 of the 119 uses compared. In the other direction, *ʾāz* becomes *tote* eight times out of ten.
 
-*ʾāz*, too, can open a great moment. The sea has closed again: “ʾāz [[Mosheh|Moshèh]] *sang, with the sons of* [[Yisraʾel|Yisřāʾél]], *this song to* **YHWH**” (*Exodus* 15:1). A psalm remembers the return to [[Tsiyyon|Tsiyyōn]]: “ʾāz *our mouth was filled with laughter*” (*Psalms* 126:2).
+*ʾāz*, too, can open a great moment. The sea has closed again: “ʾāz [[Mosheh|Moshèh]] *sang, with the sons of* [[Yisraʾel|YisřāʾÉl]], *this song to* **YHWH**” (*Exodus* 15:1). A psalm remembers the return to [[Tsiyyon|Tsiyyōn]]: “ʾāz *our mouth was filled with laughter*” (*Psalms* 126:2).
 
 ### When, then
 

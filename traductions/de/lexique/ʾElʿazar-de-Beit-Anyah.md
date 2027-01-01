@@ -72,3 +72,5 @@ Neun weitere Personen tragen ihn.
 G2976 · Λάζαρος
 
 Sein Name kommt zu uns nur aus dem Griechischen von *Johannes*, Λάζαρος, nach der Kurzform *Laʿzāř* (לעזר), die im hebräischen Text der Bibel nicht steht. Die Wörterbücher geben diesem Namen die Nummer 499.
+
+Nature : personne

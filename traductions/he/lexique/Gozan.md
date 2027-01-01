@@ -36,3 +36,5 @@
 ## Source
 
 1470 · גּוֹזָן
+
+Nature : lieu

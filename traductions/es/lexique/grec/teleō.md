@@ -18,7 +18,7 @@ El *telos* es el extremo de una cosa: su fin, su meta, aquello a lo que tendía.
 
 ### Detrás del griego: kālāh
 
-En la Septuaginta alineada con el hebreo, *teleō* solo tiene seis equivalentes, y cuatro veces es **kālāh**. Una de ellas dice de un **dāvāř** lo que la escena de la cruz dice de la Escritura: [[Koresh|Kōřèsh]] hace su proclama «*para que se cumpla el **dāvāř** de **YHWH** por boca de Yiřməyāh*» (*li-khlōth dəvař YHWH mi-pī Yiřməyāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esdras* 1:1. ==Un dāvāř tiene un término==, y lo alcanza.
+En la Septuaginta alineada con el hebreo, *teleō* solo tiene seis equivalentes, y cuatro veces es **kālāh**. Una de ellas dice de un **dāvāř** lo que la escena de la cruz dice de la Escritura: [[Koresh|Kōřèsh]] hace su proclama «*para que se cumpla el **dāvāř** de **YHWH** por boca de YiřməYāh*» (*li-khlōth dəvař YHWH mi-pī YiřməYāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esdras* 1:1. ==Un dāvāř tiene un término==, y lo alcanza.
 
 Otra es muy sencilla. [[Rut|Řūth]] cuenta lo que le indicó [[Boʿaz]], quedarse cerca de sus segadores «*hasta que hayan* **kālāh** *toda mi siega*» (*ʿad ʾim killū ʾéth kol ha-qātsīř* / עַד אִם כִּלּוּ אֵת כָּל הַקָּצִיר), *Rut* 2:21. Y el uso más grande del verbo está en el comienzo: «*en el séptimo día,* **ʾĔlohīm** **kālāh** *su obra*» (*wa-yəkhal ʾĔlohīm ba-yōm ha-shəvīʿī məlaʾkhtō* / וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ), *Génesis* 2:2. Ahí la Septuaginta pone un compuesto, *sunteleō*.
 

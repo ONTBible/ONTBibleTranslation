@@ -1,4 +1,4 @@
-# ʿĂsāyāh of the tribe of Shimʿōn
+# ʿĂsāYāh of the tribe of Shimʿōn
 
 ## Pronunciation
 
@@ -10,22 +10,22 @@
 
 ## The **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## A wide open land
 
-ʿĂsāyāh is the leader of a family in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). With twelve others, he leads his people out of their lands, which have become too narrow.
+ʿĂsāYāh is the leader of a family in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). With twelve others, he leads his people out of their lands, which have become too narrow.
 
-They find “*a rich and **tōv** pasture*”, grass that is thick and good. The land is wide, calm, quiet (*1 Chronicles* 4:40). But people already live there. In the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], the men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] tear down their tents and take their place (*1 Chronicles* 4:41).
+They find “*a rich and **tōv** pasture*”, grass that is thick and good. The land is wide, calm, quiet (*1 Chronicles* 4:40). But people already live there. In the time of the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], the men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] tear down their tents and take their place (*1 Chronicles* 4:41).
 
 ## The same name
 
 Four other people bear it.
 
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, eldest of the Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, leader of the sons of Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, son of Ḥaggiyyāh]]
-- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāyāh, servant of Yoʾshiyyāhū]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, eldest of the Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, leader of the sons of Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, son of ḤaggiYYāh]]
+- [[ʿAsayah-serviteur-de-Yoʾshiyyahu|ʿĂsāYāh, servant of YoʾshiYYāhū]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ Four other people bear it.
 — · עֲשָׂיָה
 
 Several people bear this name; the number 6222 belongs to all of them.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus der Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]]: Er ist gesandt, „*ein* dekton *Jahr* von **YHWH** *auszurufen*“ (*Lukas* 4:19). Kurz darauf sagt er zu denen, die ihm zuhören: „*Kein* **nāvīʾ** *ist* dektos *in seiner Heimat*“ (*Lukas* 4:24). ==Das Jahr ist willkommen, der es ankündigt, ist es nicht.==
+In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus der Rolle von [[Yeshaʿyahu|YəshaʿYāhū]]: Er ist gesandt, „*ein* dekton *Jahr* von **YHWH** *auszurufen*“ (*Lukas* 4:19). Kurz darauf sagt er zu denen, die ihm zuhören: „*Kein* **nāvīʾ** *ist* dektos *in seiner Heimat*“ (*Lukas* 4:24). ==Das Jahr ist willkommen, der es ankündigt, ist es nicht.==
 
 Das Adjektiv (*dektos* / δεκτός) kommt von *dekhomai*, „annehmen“. Man sagt es von dem, was man gern annimmt.
 

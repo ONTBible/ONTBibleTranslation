@@ -22,15 +22,15 @@ En español decimos «echarse a los pies» o «postrarse». El griego conserva e
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone *piptō* sobre todo para (*nāfal* / נָפַל | *piptō* / πίπτω), «caer»: 183 de los 207 usos comparados. El hebreo dice del mismo modo la caída, la muerte en combate y la suerte que le toca a uno.
 
-Cuando echan a suertes quién ocupará el lugar que ha quedado vacío entre los Doce, «*la suerte* epesen *sobre* [[Mattityah-choisi-par-le-sort|Mattithyāh]]» (*Hechos de los Apóstoles* 1:26).
+Cuando echan a suertes quién ocupará el lugar que ha quedado vacío entre los Doce, «*la suerte* epesen *sobre* [[Mattityah-choisi-par-le-sort|MattithYāh]]» (*Hechos de los Apóstoles* 1:26).
 
-Una ciudad también cae. [[Yeshaʿyahu|Yəshaʿyāhū]] oye gritar: «*Ha caído, ha caído,* [[Bavel|Bāvèl]]» (*Isaías* 21:9), y el hebreo repite *nāfəlāh*. El *Apocalipsis* retoma el grito, dos veces también él: «Epesen, epesen [[Bavel|Bāvèl]] *la grande*» (*Apocalipsis* 18:2).
+Una ciudad también cae. [[Yeshaʿyahu|YəshaʿYāhū]] oye gritar: «*Ha caído, ha caído,* [[Bavel|Bāvèl]]» (*Isaías* 21:9), y el hebreo repite *nāfəlāh*. El *Apocalipsis* retoma el grito, dos veces también él: «Epesen, epesen [[Bavel|Bāvèl]] *la grande*» (*Apocalipsis* 18:2).
 
 ### Lo contrario de seguir en pie
 
 «*Que el que cree estar en pie tenga cuidado de no* pesē» (*1 Corintios* 10:12). [[Shaʾul-de-Tarsos|Shāʾūl]] acaba de recordar a los muertos del desierto, «*veintitrés mil*» en un día (*1 Corintios* 10:8).
 
-Distingue, sin embargo, tropezar y caer. Una parte de [[Yisraʾel|Yisřāʾél]] se ha endurecido, y él pregunta: «¿*han tropezado para que* pesōsin? *¡Que eso no suceda!*» (*Romanos* 11:11).
+Distingue, sin embargo, tropezar y caer. Una parte de [[Yisraʾel|YisřāʾÉl]] se ha endurecido, y él pregunta: «¿*han tropezado para que* pesōsin? *¡Que eso no suceda!*» (*Romanos* 11:11).
 
 Y escribe de una sola cosa que «*no* piptei *nunca*»: el amor (*1 Corintios* 13:8).
 

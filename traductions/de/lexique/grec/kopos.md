@@ -12,7 +12,7 @@
 
 Am Anfang steht ein Schlag: (*kopos* / κόπος) kommt von *koptō*, schlagen. Dann ist es der Zustand dessen, den die Arbeit zerschlagen hat, die Müdigkeit, und schließlich die Arbeit selbst. Sinnverwandte Wörter nennen die Anstrengung oder die Härte der Aufgabe; *kopos* achtet vor allem auf die Erschöpfung.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es an zehn von einundzwanzig verglichenen Stellen für (*ʿāmāl* / עָמָל | *kopos* / κόπος), die Mühsal. ==Dieses Wort setzt nicht immer eine Arbeit voraus.== [[Yirmeyahu|Yiřməyāhū]] fragt, warum er aus dem Mutterleib gekommen ist, „um *ʿāmāl* und Kummer zu sehen“ (*Jeremia* 20:18).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es an zehn von einundzwanzig verglichenen Stellen für (*ʿāmāl* / עָמָל | *kopos* / κόπος), die Mühsal. ==Dieses Wort setzt nicht immer eine Arbeit voraus.== [[Yirmeyahu|YiřməYāhū]] fragt, warum er aus dem Mutterleib gekommen ist, „um *ʿāmāl* und Kummer zu sehen“ (*Jeremia* 20:18).
 
 ### Jemandem Mühe machen
 

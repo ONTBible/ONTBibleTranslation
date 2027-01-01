@@ -20,7 +20,7 @@
 
 同じ動詞が、待つことも言います。==まだ来ていないものを、もう迎える用意ができているのです。==[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は弟子たちに、ともし火をつけ、「*自分たちの主人を* prosdekhomenois *人々のよう*」であってほしいと望みます。戸がたたかれたら、すぐに開けるためです（*ルカ福音書* 12:36）。
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）では、[[Shimʿon-qui-attend-au-Temple|Shimʿōn]]（シㇺʿオーン）が「***tsaddīq**（ツァッディーʿㇰ）で、敬いの心があり、*[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）*の慰めを* prosdekhomenos」（*ルカ福音書* 2:25）。[[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]は、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）の支配を待っています（*マルコ福音書* 15:43）。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）では、[[Shimʿon-qui-attend-au-Temple|Shimʿōn]]（シㇺʿオーン）が「***tsaddīq**（ツァッディーʿㇰ）で、敬いの心があり、*[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）*の慰めを* prosdekhomenos」（*ルカ福音書* 2:25）。[[Yosef-de-Harimataia|Harimathaia（ハリマサ゚イア′）のYōséf（ヨーセーㇷ）]]は、**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）の支配を待っています（*マルコ福音書* 15:43）。
 
 待っているのが、よい人とはかぎりません。四十人を超える男たちが、[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）を殺そうとしています。その甥が千人隊長に知らせます。男たちはもう用意ができていて、「*あなたからの約束を* prosdekhomenoi」のです（*使徒言行録* 23:21）。
 

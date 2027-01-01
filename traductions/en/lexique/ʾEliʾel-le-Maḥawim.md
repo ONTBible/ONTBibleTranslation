@@ -1,4 +1,4 @@
-# ʾĔlīʾél, the Maḥăwīm
+# ʾĔlīʾÉl, the Maḥăwīm
 
 ## Pronunciation
 
@@ -8,25 +8,25 @@
 
 ## The **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
 
 ## A byname in the plural
 
-ʾĔlīʾél is called “*ha-Maḥăwīm*” (*1 Chronicles* 11:46). *Ha-* is the article, “the”. But *-īm* is the mark of the plural. “The” with a plural: for a single man, that is odd. The word may have been badly copied. We do not know what place it refers to.
+ʾĔlīʾÉl is called “*ha-Maḥăwīm*” (*1 Chronicles* 11:46). *Ha-* is the article, “the”. But *-īm* is the mark of the plural. “The” with a plural: for a single man, that is odd. The word may have been badly copied. We do not know what place it refers to.
 
-He remains one of [[Dawid|Dāwid]]'s strong men. A second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] comes in the next verse, without any byname. So it is this strange word that keeps us from confusing them.
+He remains one of [[Dawid|Dāwid]]'s strong men. A second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl]] comes in the next verse, without any byname. So it is this strange word that keeps us from confusing them.
 
 ## The same name
 
 Seven other people bear it.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél of the tribe of Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, leader of the sons of Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, son of Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, son of Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř named with ʿŌvéd]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, seventh of the leaders of Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, overseer under Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl of the tribe of Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, leader of the sons of Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, son of Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, son of Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř named with ʿŌvéd]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, seventh of the leaders of Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Seven other people bear it.
 — · אֱלִיאֵל
 
 Several people bear this name; the number 447 belongs to all of them.
+
+Nature : personne

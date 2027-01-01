@@ -13,7 +13,7 @@
 
 „*Seine Eltern gingen jedes Jahr nach* [[Yerushalayim|Yəřūshālayim]] *zur* heortē *der* Pèsaḥ“ (*Lukas* 2:41). Eine (*heortē* / ἑορτή) ist ein Fest: Tage, die wiederkehren, und Menschen, die sich auf den Weg machen. Im Griechischen konnte auch die Menge selbst so heißen, die an diesem Tag zusammenkommt, und ein einfaches Vergnügen.
 
-In der *Bəřīth Ḥădāshāh* ist es gewöhnlich ein Fest aus dem Kalender von [[Yisraʾel|Yisřāʾél]]. Siebzehn der fünfundzwanzig Stellen stehen bei *Johannes*. Seine Erzählung geht von Fest zu Fest: das der *Pèsaḥ* (2:23), das der Hütten (7:2).
+In der *Bəřīth Ḥădāshāh* ist es gewöhnlich ein Fest aus dem Kalender von [[Yisraʾel|YisřāʾÉl]]. Siebzehn der fünfundzwanzig Stellen stehen bei *Johannes*. Seine Erzählung geht von Fest zu Fest: das der *Pèsaḥ* (2:23), das der Hütten (7:2).
 
 ### Ḥag und mōʿéd
 

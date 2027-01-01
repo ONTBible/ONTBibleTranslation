@@ -27,7 +27,7 @@ Then he says what this brother will be: “*he will be a mouth for you, and you 
 
 ## The one who stands between
 
-He becomes the first **kohén** of the line (*Exodus* 28-29; *Leviticus* 8-9). On his shoulders, two stones engraved with the names of the sons of [[Yisřāʾél]]. On the breastpiece of **mishpāt**, the same names, and the text specifies where they rest: ==on his **lév**==, when he enters the **qodèsh** (*Exodus* 28:12, 29). On his forehead, a plate of gold engraved: “**qodèsh** *to* **YHWH**”.
+He becomes the first **kohén** of the line (*Exodus* 28-29; *Leviticus* 8-9). On his shoulders, two stones engraved with the names of the sons of [[YisřāʾÉl]]. On the breastpiece of **mishpāt**, the same names, and the text specifies where they rest: ==on his **lév**==, when he enters the **qodèsh** (*Exodus* 28:12, 29). On his forehead, a plate of gold engraved: “**qodèsh** *to* **YHWH**”.
 
 So he does not carry only gestures. He ==carries names== before the one who gave them.
 
@@ -37,7 +37,7 @@ On the day after the revolt of [[Qořaḥ]], the people murmur, and the plague s
 
 ## What the corpus does not hide
 
-The same man makes the golden calf. He takes the gold of the earrings, he shapes it with a graving tool, and they proclaim: “*here are your **ʾĕlohīm**, [[Yisraʾel|Yisřāʾél]]*”. He builds an altar before the calf, and he calls out: “*a feast for **YHWH**, tomorrow*” (*Exodus* 32:4-5). ==He puts the **Shém** of **YHWH** on what he has just cast.==
+The same man makes the golden calf. He takes the gold of the earrings, he shapes it with a graving tool, and they proclaim: “*here are your **ʾĕlohīm**, [[Yisraʾel|YisřāʾÉl]]*”. He builds an altar before the calf, and he calls out: “*a feast for **YHWH**, tomorrow*” (*Exodus* 32:4-5). ==He puts the **Shém** of **YHWH** on what he has just cast.==
 
 Then he defends himself before his brother: “*I threw it into the fire, and out came this calf*” (*Exodus* 32:24). The text reports the sentence and does not comment on it.
 
@@ -51,9 +51,9 @@ He speaks with [[Miryam-sœur-de-Mosheh|Miřyām]] against [[Mosheh|Moshèh]] (*
 
 His death takes place on a mountain, [[Hor-ha-Har|Hoř hā-Hāř]]. [[Mosheh|Moshèh]] takes off his garments and puts them on [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], his son. ʾAhăřon dies there, at the top, and [[Mosheh|Moshèh]] comes back down with [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] (*Numbers* 20:28).
 
-==The garment comes down, the man stays up there.== The office does not die with the one who carried it. And the next verse says what he left: “*the whole house of [[Yisraʾel|Yisřāʾél]] wept for him thirty days*” (*Numbers* 20:29).
+==The garment comes down, the man stays up there.== The office does not die with the one who carried it. And the next verse says what he left: “*the whole house of [[Yisraʾel|YisřāʾÉl]] wept for him thirty days*” (*Numbers* 20:29).
 
-He also leaves a word, the one that he and his sons pronounce over the people (*Numbers* 6:22-27). It ends like this: “*they will put my* **Shém** *on the sons of [[Yisraʾel|Yisřāʾél]], and I myself will endow them*”.
+He also leaves a word, the one that he and his sons pronounce over the people (*Numbers* 6:22-27). It ends like this: “*they will put my* **Shém** *on the sons of [[Yisraʾel|YisřāʾÉl]], and I myself will endow them*”.
 
 ## In the Bəřīth Ḥădāshāh
 
@@ -87,3 +87,5 @@ His tribe: [[Léwī]]. The other **kohén**: [[Malkī-Tsèdèq]].
 
 175 · אַהֲרֹן
 G2 · Ἀαρών
+
+Nature : personne

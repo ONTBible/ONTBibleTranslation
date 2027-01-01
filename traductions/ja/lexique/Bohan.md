@@ -25,3 +25,5 @@
 ## Source
 
 932 · בֹּהַן
+
+Nature : personne

@@ -44,3 +44,5 @@ Libyans too, probably, under another name: [[Lehavim|Ləhāvīm]].
 ## Source
 
 6316 · פּוּט
+
+Nature : personne · peuple

@@ -2,7 +2,7 @@
 
 ## Le avisan
 
-[[Yeriḥo|Yəřīḥō]] es una ciudad cerrada por una muralla, cerca del [[Yarden|Yařdén]]. Su **mèlèkh**, su rey, se entera de la noticia ya la primera noche: «*Mira, unos hombres han venido aquí esta noche, unos hijos de [[Yisraʾel|Yisřāʾél]], para explorar el país*» (*Josué* 2:2). Sabe incluso en qué casa han entrado.
+[[Yeriḥo|Yəřīḥō]] es una ciudad cerrada por una muralla, cerca del [[Yarden|Yařdén]]. Su **mèlèkh**, su rey, se entera de la noticia ya la primera noche: «*Mira, unos hombres han venido aquí esta noche, unos hijos de [[Yisraʾel|YisřāʾÉl]], para explorar el país*» (*Josué* 2:2). Sabe incluso en qué casa han entrado.
 
 Manda decir a [[Raḥav|Řāḥāv]]: «*Haz salir a los hombres que han venido a tu casa*» (*Josué* 2:3).
 
@@ -21,3 +21,5 @@ Manda decir a [[Raḥav|Řāḥāv]]: «*Haz salir a los hombres que han venido 
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

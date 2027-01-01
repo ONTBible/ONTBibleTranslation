@@ -33,3 +33,5 @@ Two other people bear it.
 — · זַבְדִּי
 
 Several people bear this name; the number 2067 belongs to all of them.
+
+Nature : personne

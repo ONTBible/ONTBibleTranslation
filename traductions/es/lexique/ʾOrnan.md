@@ -14,7 +14,7 @@
 
 ## Un Yəvūsī en la ciudad de Dāwid
 
-ʾOřnān no es de [[Yisraʾel|Yisřāʾél]]. Es [[Yevousi|Yəvūsī]], del pueblo que tenía [[Yerushalayim|Yəřūshālayim]] antes de que [[Dawid|Dāwid]] la tomara. Sigue viviendo allí. Tiene cuatro hijos, bueyes y una era: un suelo llano y duro donde se trilla el trigo para separar el grano de la paja.
+ʾOřnān no es de [[Yisraʾel|YisřāʾÉl]]. Es [[Yevousi|Yəvūsī]], del pueblo que tenía [[Yerushalayim|Yəřūshālayim]] antes de que [[Dawid|Dāwid]] la tomara. Sigue viviendo allí. Tiene cuatro hijos, bueyes y una era: un suelo llano y duro donde se trilla el trigo para separar el grano de la paja.
 
 ## La espada sobre la era
 
@@ -42,7 +42,7 @@ En ese segundo relato, una frase sorprende: «*Todo esto, ʾĂřawnāh el **mèl
 
 [[Dawid|Dāwid]] edifica el altar. El fuego baja del cielo sobre la ofrenda, y el enviado vuelve a meter su espada en la vaina (*1 Crónicas* 21:26-27). [[Dawid|Dāwid]] decide entonces que la casa de **YHWH** estará allí (*1 Crónicas* 22:1).
 
-Es su hijo [[Shelomoh|Shəlomoh]] quien la construye, «*en la era de ʾOřnān el [[Yevousi|Yəvūsī]]*», en el monte [[Moriyyah|Mořiyyāh]] (*2 Crónicas* 3:1). El gran santuario de [[Yisraʾel|Yisřāʾél]] se levanta en el lugar donde un extranjero trillaba su trigo.
+Es su hijo [[Shelomoh|Shəlomoh]] quien la construye, «*en la era de ʾOřnān el [[Yevousi|Yəvūsī]]*», en el monte [[Moriyyah|Mořiyyāh]] (*2 Crónicas* 3:1). El gran santuario de [[Yisraʾel|YisřāʾÉl]] se levanta en el lugar donde un extranjero trillaba su trigo.
 
 ## Cómo lo sabemos
 
@@ -53,3 +53,5 @@ Es su hijo [[Shelomoh|Shəlomoh]] quien la construye, «*en la era de ʾOřnān 
 ## Source
 
 771 · אׇרְנָן
+
+Nature : personne

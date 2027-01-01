@@ -25,3 +25,5 @@
 ## Source
 
 1784 · דִּינָיֵא
+
+Nature : peuple

@@ -34,3 +34,5 @@ Die Kinder: [[ʾUlam-fils-de-Sharesh|ʾŪlām]] und [[Reqem-fils-de-Sharesh|Řè
 ## Source
 
 8329 · שָׁרֶשׁ
+
+Nature : personne

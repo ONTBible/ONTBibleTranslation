@@ -36,3 +36,5 @@ Tsəřūʿāh（ツェ˘ルーʿアー）は[[Nevat|Nəvāt]]（ネ˘ヴァー�
 ## Source
 
 6871 · צְרוּעָה
+
+Nature : personne

@@ -14,7 +14,7 @@ El muerto se sienta y se pone a hablar. No se sabe qué dice.
 
 ## Devuelto a su madre
 
-«*Y se lo dio a su madre*» (*Lucas* 7:15). Siglos antes, el **nāvīʾ** [[ʾEliyyahu|ʾÉliyyāhū]] había devuelto a la vida al hijo de una viuda, en [[Tsarefat|Tsāřəfath]]. El libro de los Reyes dice entonces lo mismo: «*se lo dio a su madre*» (*1 Reyes* 17:23).
+«*Y se lo dio a su madre*» (*Lucas* 7:15). Siglos antes, el **nāvīʾ** [[ʾEliyyahu|ʾÉliYYāhū]] había devuelto a la vida al hijo de una viuda, en [[Tsarefat|Tsāřəfath]]. El libro de los Reyes dice entonces lo mismo: «*se lo dio a su madre*» (*1 Reyes* 17:23).
 
 La gente tiene miedo. Dicen que un gran **nāvīʾ**, un hombre que lleva la palabra de **YHWH**, se ha levantado entre ellos (*Lucas* 7:16). La madre, en cambio, no dice nada en este relato. No se sabe qué fue de ella y de su hijo.
 
@@ -25,3 +25,5 @@ La gente tiene miedo. Dicen que un gran **nāvīʾ**, un hombre que lleva la pal
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

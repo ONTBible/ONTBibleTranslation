@@ -16,7 +16,7 @@
 
 [[Yehudah|Yəhūdāh]]（イェ˘フーダー）は一つの部族の名、それから一つの国全体の名になりました。ところが、ここで取り上げる人はその部族の人ではありません。[[Lewi|Léwī]]（レ゚ーウィー）部族の人で、聖所で仕えています。
 
-彼は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代によその国の女性と結婚した六人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一人で、[[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）と[[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）のあいだに挙げられています（*エズラ記* 10:23）。
+彼は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代によその国の女性と結婚した六人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一人で、[[Petaḥyah-Lewi-marie-à-une-etrangere|PəthaḥYāh]]（ペ˘サ゚ʿㇵヤー）と[[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）のあいだに挙げられています（*エズラ記* 10:23）。
 
 ## 同じ名の人
 
@@ -46,3 +46,5 @@
 — · יְהוּדָה
 
 この名を持つ人は何人もいます。3063番は、その全員に共通の番号です。
+
+Nature : personne

@@ -24,3 +24,5 @@ The same list can be read in the book of *Ezra* (*Ezra* 2:2). There, only eleven
 ## Source
 
 5167 · נַחֲמָנִי
+
+Nature : personne

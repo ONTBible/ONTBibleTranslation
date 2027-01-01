@@ -34,3 +34,5 @@ Die Schwester: [[Makhbenah|Makhbénāh]].
 ## Source
 
 1388 · גִּבְעָא
+
+Nature : lieu

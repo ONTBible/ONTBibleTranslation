@@ -23,7 +23,7 @@ Ein Mann hatte eine *sukē* in seinem Weinberg stehen. Er „*kam und suchte Fru
 
 Wenn ihr Zweig weich wird und die Blätter treiben, „*wisst ihr, dass der Sommer nahe ist*“ (*Markus* 13:28).
 
-Unter einer *sukē* schließlich wurde ein Mann gesehen, bevor er gerufen wurde. „*Als du unter der* sukēn *warst, habe ich dich gesehen*“, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Johannes* 1:48). Die Erzählung sagt nicht, was er dort tat.
+Unter einer *sukē* schließlich wurde ein Mann gesehen, bevor er gerufen wurde. „*Als du unter der* sukēn *warst, habe ich dich gesehen*“, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] (*Johannes* 1:48). Die Erzählung sagt nicht, was er dort tat.
 
 ## Woher wir das wissen
 

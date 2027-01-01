@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · נָדָב
 
 Varias personas llevan este nombre; el número 5070 es el de todas ellas.
+
+Nature : personne

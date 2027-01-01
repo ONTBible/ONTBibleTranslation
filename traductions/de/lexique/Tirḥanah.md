@@ -33,3 +33,5 @@ Die Geschwister: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fi
 ## Source
 
 8647 · תִּרְחֲנָה
+
+Nature : personne

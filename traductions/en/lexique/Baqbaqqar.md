@@ -14,9 +14,9 @@
 
 ## A name without a father
 
-Baqbaqqař is a man of [[Lewi|Léwī]] who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The verse first lines up three names without adding anything: “*Baqbaqqař, [[Ḥeresh|Ḥèřèsh]] and [[Galal-nomme-avec-Ḥeresh|Gālāl]]*” (*1 Chronicles* 9:15). Then comes [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], with his father, his grandfather and his ancestor.
+Baqbaqqař is a man of [[Lewi|Léwī]] who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The verse first lines up three names without adding anything: “*Baqbaqqař, [[Ḥeresh|Ḥèřèsh]] and [[Galal-nomme-avec-Ḥeresh|Gālāl]]*” (*1 Chronicles* 9:15). Then comes [[Mattanyah-qui-entonne-la-louange|MattanYāh]], with his father, his grandfather and his ancestor.
 
-The similar list in *Nehemiah* 11 does not have Baqbaqqař. Beside [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], it names [[Baqbuqyah|Baqbuqyāh]]. The two names begin the same way. Is it the same man? We cannot say.
+The similar list in *Nehemiah* 11 does not have Baqbaqqař. Beside [[Mattanyah-qui-entonne-la-louange|MattanYāh]], it names [[Baqbuqyah|BaqbuqYāh]]. The two names begin the same way. Is it the same man? We cannot say.
 
 ## How we know this
 
@@ -26,3 +26,5 @@ The similar list in *Nehemiah* 11 does not have Baqbaqqař. Beside [[Mattanyah-q
 ## Source
 
 1230 · בַּקְבַּקַּר
+
+Nature : personne

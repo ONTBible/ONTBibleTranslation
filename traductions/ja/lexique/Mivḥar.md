@@ -30,3 +30,5 @@ Mivḥāř（ミヴʿハーㇽ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 ## Source
 
 4006 · מִבְחָר
+
+Nature : personne

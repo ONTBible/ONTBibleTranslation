@@ -20,7 +20,7 @@
 
 他的家：父亲 [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]（席姆依¯），也许是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的祖先。
 
-兄弟：[[Ḥaziʾel|Ḥăzīʾél]]（海˘济¯埃勒）和 [[Haran-fils-de-Shimʿi|Hāřān]]（哈¯喇¯恩）。
+兄弟：[[Ḥaziʾel|ḤăzīʾÉl]]（海˘济¯埃勒）和 [[Haran-fils-de-Shimʿi|Hāřān]]（哈¯喇¯恩）。
 
 ## 同名的人
 
@@ -39,3 +39,5 @@
 — · שְׁלֹמוֹת
 
 叫这个名字的不止一个人；编号 8013 是他们共用的。
+
+Nature : personne

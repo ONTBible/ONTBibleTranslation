@@ -1,4 +1,4 @@
-# ʾŪřiyyāh, kohén zur Zeit von ʾĀḥāz
+# ʾŪřiYYāh, kohén zur Zeit von ʾĀḥāz
 
 ## Aussprache
 
@@ -12,19 +12,19 @@
 
 ## Der **Shém**
 
-(*ʾŪřiyyāh* / אוּרִיָּה). Der Name bedeutet „Flamme von Yāh“ oder „mein Licht ist Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾŪřiYYāh* / אוּרִיָּה). Der Name bedeutet „Flamme von Yāh“ oder „mein Licht ist Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Die Zeichnung eines Altars
 
-ʾŪřiyyāh ist **kohén** in [[Yerushalayim|Yəřūshālayim]]. Sein **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], ist nach [[Dammeseq|Dammèsèq]] gereist, um [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] zu grüßen, den Sieger über die Stadt. Dort sieht er einen Altar, der ihm gefällt. Er schickt ʾŪřiyyāh das Modell davon, mit allen Maßen.
+ʾŪřiYYāh ist **kohén** in [[Yerushalayim|Yəřūshālayim]]. Sein **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], ist nach [[Dammeseq|Dammèsèq]] gereist, um [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] zu grüßen, den Sieger über die Stadt. Dort sieht er einen Altar, der ihm gefällt. Er schickt ʾŪřiYYāh das Modell davon, mit allen Maßen.
 
 ==Als [[ʾAḥaz|ʾĀḥāz]] heimkehrt, ist der Altar schon gebaut== (*2. Könige* 16:11). Er steigt hinauf und bringt dort selbst seine Gaben dar. Der alte Altar aus Bronze wird zur Seite geschoben, nördlich des neuen.
 
-Dann befiehlt [[ʾAḥaz|ʾĀḥāz]], von nun an alles auf dem großen Altar zu verbrennen. „*Und ʾŪřiyyāh, der **kohén**, tat alles, was der **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] befohlen hatte*“ (*2. Könige* 16:16). Der Text sagt nicht, was er davon hielt.
+Dann befiehlt [[ʾAḥaz|ʾĀḥāz]], von nun an alles auf dem großen Altar zu verbrennen. „*Und ʾŪřiYYāh, der **kohén**, tat alles, was der **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] befohlen hatte*“ (*2. Könige* 16:16). Der Text sagt nicht, was er davon hielt.
 
 ## Ein zuverlässiger Zeuge
 
-Zur selben Zeit soll [[Yeshaʿyahu|Yəshaʿyāhū]], der **nāvīʾ**, einen seltsamen Namen auf eine große Tafel schreiben, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], „schnell zur Beute, eilig zum Raub“. Er braucht zwei vertrauenswürdige Zeugen. Er nimmt ʾŪřiyyāh, den **kohén**, und [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Jesaja* 8:2).
+Zur selben Zeit soll [[Yeshaʿyahu|YəshaʿYāhū]], der **nāvīʾ**, einen seltsamen Namen auf eine große Tafel schreiben, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], „schnell zur Beute, eilig zum Raub“. Er braucht zwei vertrauenswürdige Zeugen. Er nimmt ʾŪřiYYāh, den **kohén**, und [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū]] (*Jesaja* 8:2).
 
 Es ist sehr wahrscheinlich derselbe Mann: derselbe Name, dasselbe Amt, dieselbe Herrschaftszeit.
 
@@ -32,9 +32,9 @@ Es ist sehr wahrscheinlich derselbe Mann: derselbe Name, dasselbe Amt, dieselbe 
 
 Drei weitere Personen tragen ihn.
 
-- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, steht rechts von ʿÈzřāʾ]]
-- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, Sohn von ha-Qōts]]
-- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, der Ḥittī]]
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiYYāh, steht rechts von ʿÈzřāʾ]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh, Sohn von ha-Qōts]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh, der Ḥittī]]
 
 ## Woher wir das wissen
 
@@ -47,3 +47,5 @@ Drei weitere Personen tragen ihn.
 — · אוּרִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 223 gehört ihnen allen.
+
+Nature : personne

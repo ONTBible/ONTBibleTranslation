@@ -1,4 +1,4 @@
-# Yəřīmōth, surveillant sous Ḥizqiyyāhū
+# Yəřīmōth, surveillant sous ḤizqiYYāhū
 
 ## Prononciation
 
@@ -14,7 +14,7 @@
 
 ## Cinquième de l'équipe
 
-Yəřīmōth travaille aux réserves du Temple avec neuf autres surveillants. Il vient en cinquième, après [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] et avant [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2 Chroniques* 31:13). Les salles qu'ils gardent viennent d'être préparées. [[Ḥizqiyyahu|Ḥizqiyyāhū]] l'a demandé en voyant les tas de dons (*2 Chroniques* 31:11).
+Yəřīmōth travaille aux réserves du Temple avec neuf autres surveillants. Il vient en cinquième, après [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾÉl]] et avant [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] (*2 Chroniques* 31:13). Les salles qu'ils gardent viennent d'être préparées. [[Ḥizqiyyahu|ḤizqiYYāhū]] l'a demandé en voyant les tas de dons (*2 Chroniques* 31:11).
 
 ## Le même nom
 
@@ -25,7 +25,7 @@ Six autres personnes le portent.
 - [[Yerimot-fils-de-Dawid|Yəřīmōth, fils de Dāwid]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth, fils de Hémān]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth, fils de Mūshī]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, fils de ʿAzřīʾél]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth, fils de ʿAzřīʾÉl]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Six autres personnes le portent.
 — · יְרִימוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 3406 est le leur à toutes.
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 *Allotrios* is “what belongs to another”. The verb (*apallotrioomai* / ἀπαλλοτριόομαι) says that you have become that other: ==a stranger to what you could be part of==. The Greeks also used it of property that passes into other hands.
 
-In the three verses where it appears, it describes the **gōyim**, or what people used to be. To the Ephesians, the letter recalls: you were “apēllotriōmenoi *from the city* of [[Yisraʾel|Yisřāʾél]] *and strangers to the* **bəřīthōth** *of the promise*” (*Ephesians* 2:12). To the Colossians: “*you who were once* apēllotriōmenous *and enemies in your thinking*” (*Colossians* 1:21). Both times, a “*but now*” follows at once. The third use speaks of the **gōyim** cut off from the life of **ʾĔlohīm** (*Ephesians* 4:18).
+In the three verses where it appears, it describes the **gōyim**, or what people used to be. To the Ephesians, the letter recalls: you were “apēllotriōmenoi *from the city* of [[Yisraʾel|YisřāʾÉl]] *and strangers to the* **bəřīthōth** *of the promise*” (*Ephesians* 2:12). To the Colossians: “*you who were once* apēllotriōmenous *and enemies in your thinking*” (*Colossians* 1:21). Both times, a “*but now*” follows at once. The third use speaks of the **gōyim** cut off from the life of **ʾĔlohīm** (*Ephesians* 4:18).
 
 The Septuagint uses it little. It is found there in a psalm, where a man laments: “*I have become a stranger to my brothers*” (*Psalms* 69:9 (69:8)).
 

@@ -11,7 +11,7 @@
 
 Achten, was man dem Göttlichen schuldet und auch den eigenen Eltern: Beides fassen die Griechen in das Wort (*hosiotēs* / ὁσιότης). Es ist die Eigenschaft dessen, der *hosios* ist, dem göttlichen Gesetz treu.
 
-An ihren beiden Stellen hier ==geht sie zusammen mit der **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] besingt den Schwur, der es uns möglich macht, **ʾĔlohīm** ohne Angst zu dienen, „*in der* hosiotēti *und der* **tsədāqāh**, *vor ihm, alle unsere Tage*“ (*Lukas* 1:75).
+An ihren beiden Stellen hier ==geht sie zusammen mit der **tsədāqāh**==. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] besingt den Schwur, der es uns möglich macht, **ʾĔlohīm** ohne Angst zu dienen, „*in der* hosiotēti *und der* **tsədāqāh**, *vor ihm, alle unsere Tage*“ (*Lukas* 1:75).
 
 In *Epheser* ist die Reihenfolge der beiden Wörter umgekehrt. Man soll den neuen Menschen anziehen, der „**ʾĔlohīm** *entsprechend erschaffen ist in der* **tsədāqāh** *und der* hosiotēti *der Wahrheit*“ (*Epheser* 4:24). „Der Wahrheit“ kann zu beiden Eigenschaften gehören oder nur zur letzten.
 

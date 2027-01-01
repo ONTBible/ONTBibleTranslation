@@ -21,7 +21,7 @@ Before him, the Bible calls all the kings of [[Mitsrayim|Mitsřayim]] “[[Parʿ
 
 Five years later, Shīshaq himself arrives before [[Yerushalayim|Yəřūshālayim]], where [[Reḥavʿam|Řəḥavʿām]] reigns (*1 Kings* 14:25). *2 Chronicles* 12:3 counts twelve hundred chariots, sixty thousand horsemen, and a crowd without number. The fortified cities fall one after another.
 
-The **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] brings the word of **YHWH** to the **mèlèkh** and the **sāřīm**: “*You have abandoned me; I too have abandoned you into the hand of Shīshaq*” (*2 Chronicles* 12:5). They bow down. So the city will not be destroyed, but it will serve Shīshaq.
+The **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]] brings the word of **YHWH** to the **mèlèkh** and the **sāřīm**: “*You have abandoned me; I too have abandoned you into the hand of Shīshaq*” (*2 Chronicles* 12:5). They bow down. So the city will not be destroyed, but it will serve Shīshaq.
 
 He empties the treasuries of the house of **YHWH** and those of the **mèlèkh**. “*He took everything*”, says the text, even the golden shields that [[Shelomoh|Shəlomoh]] had made (*2 Chronicles* 12:9). Then he disappears from the story.
 
@@ -33,3 +33,5 @@ He empties the treasuries of the house of **YHWH** and those of the **mèlèkh**
 ## Source
 
 7895 · שִׁישַׁק
+
+Nature : personne

@@ -22,7 +22,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, lo puso sobre una pal
 
 ### La que sube del mar
 
-Treinta y nueve de los 46 usos están en el *Apocalipsis*. Allí la palabra designa sobre todo seres vistos en visión. «*Vi subir del mar un* thērion *que tenía diez cuernos y siete cabezas*» (*Apocalipsis* 13:1). Tiene algo del leopardo, del oso y del león (13:2). En el libro de [[Daniyyeʾl|Dāniyyéʾl]], cuatro grandes bestias subían ya del mar (*Daniel* 7:3), y esos tres animales están allí. Esta recibe un trono y un poder. Su número, dice el texto, «*es un número de hombre*» (*Apocalipsis* 13:18). Otro *thērion* sube después de la tierra (13:11).
+Treinta y nueve de los 46 usos están en el *Apocalipsis*. Allí la palabra designa sobre todo seres vistos en visión. «*Vi subir del mar un* thērion *que tenía diez cuernos y siete cabezas*» (*Apocalipsis* 13:1). Tiene algo del leopardo, del oso y del león (13:2). En el libro de [[Daniyyeʾl|DāniyyÉʾl]], cuatro grandes bestias subían ya del mar (*Daniel* 7:3), y esos tres animales están allí. Esta recibe un trono y un poder. Su número, dice el texto, «*es un número de hombre*» (*Apocalipsis* 13:18). Otro *thērion* sube después de la tierra (13:11).
 
 ## Cómo lo sabemos
 

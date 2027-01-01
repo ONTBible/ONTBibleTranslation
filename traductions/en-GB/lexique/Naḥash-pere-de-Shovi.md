@@ -41,3 +41,5 @@ Three other people bear it.
 — · נָחָשׁ
 
 Several people bear this name; the number 5176 belongs to all of them.
+
+Nature : personne

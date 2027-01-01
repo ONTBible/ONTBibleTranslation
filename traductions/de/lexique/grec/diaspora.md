@@ -11,7 +11,7 @@
 
 Das Wort „Diaspora“ ist im Deutschen das griechische Wort selbst. (*diaspora* / διασπορά) kommt vom Verb *diaspeirō*, „nach allen Seiten säen“. Es meint die Zerstreuung und auch ==die zerstreuten Menschen selbst==.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es für [[Yisraʾel|Yisřāʾél]], das unter die Völker vertrieben ist. Nur drei Stellen ließen sich vergleichen. In *Deuteronomium* 28:25 kündigt das Hebräische an, dass das Volk für alle Königreiche „ein Schrecken“ wird. Das Griechische schreibt dort *diaspora*.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es für [[Yisraʾel|YisřāʾÉl]], das unter die Völker vertrieben ist. Nur drei Stellen ließen sich vergleichen. In *Deuteronomium* 28:25 kündigt das Hebräische an, dass das Volk für alle Königreiche „ein Schrecken“ wird. Das Griechische schreibt dort *diaspora*.
 
 In [[Yerushalayim|Yəřūshālayim]] fragt man sich, wohin [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gehen will: „*Will er etwa in die* diaspora *der* [[Hellenes|Hellēnes]] *gehen und die* [[Hellenes|Hellēnes]] *lehren?*“ (*Johannes* 7:35).
 

@@ -27,3 +27,5 @@ His master: [[ʾElishaʿ|ʾĔlīshāʿ]].
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

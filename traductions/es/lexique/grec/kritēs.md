@@ -17,7 +17,7 @@ Ese lugar se puede rechazar. A un hombre que se queja de su hermano por una here
 
 ### El shofét
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 29 de los 38 usos comparados traducen (**shofét** / שֹׁפֵט | *kritēs* / κριτής). Y un **shofét** hace más que dictar sentencias. En el tiempo de los Jueces, **YHWH** los hace surgir, «*y los libraron de la mano de los que los saqueaban*» (*Jueces* 2:16). De ellos habla [[Shaʾul-de-Tarsos|Shāʾūl]] cuando dice que **ʾĔlohīm** «*dio* kritas *hasta* [[Shemuʾel|Shəmūʾél]] *el* **nāvīʾ**» (*Hechos de los Apóstoles* 13:20).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 29 de los 38 usos comparados traducen (**shofét** / שֹׁפֵט | *kritēs* / κριτής). Y un **shofét** hace más que dictar sentencias. En el tiempo de los Jueces, **YHWH** los hace surgir, «*y los libraron de la mano de los que los saqueaban*» (*Jueces* 2:16). De ellos habla [[Shaʾul-de-Tarsos|Shāʾūl]] cuando dice que **ʾĔlohīm** «*dio* kritas *hasta* [[Shemuʾel|ShəmūʾÉl]] *el* **nāvīʾ**» (*Hechos de los Apóstoles* 13:20).
 
 ### Buenos y malos jueces
 

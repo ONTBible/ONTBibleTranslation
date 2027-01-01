@@ -31,3 +31,5 @@
 ## Source
 
 1016 · בֵּית דָּגוֹן
+
+Nature : lieu

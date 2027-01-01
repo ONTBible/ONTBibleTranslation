@@ -1,4 +1,4 @@
-# ʿĂdīʾél, hijo de Yaḥzéřāh
+# ʿĂdīʾÉl, hijo de Yaḥzéřāh
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*ʿĂdīʾél* / עֲדִיאֵל) significa «**ʾÉl** es un adorno», una joya que se lleva puesta. **ʾÉl** es el nombre de Dios en singular.
+(*ʿĂdīʾÉl* / עֲדִיאֵל) significa «**ʾÉl** es un adorno», una joya que se lleva puesta. **ʾÉl** es el nombre de Dios en singular.
 
 ## Un nombre que cambia de una lista a otra
 
-Su hijo [[Maʿsay]] es uno de los **kohănīm** instalados en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. Es para presentar a este hijo por lo que *1 Crónicas* 9:12 nombra a ʿĂdīʾél.
+Su hijo [[Maʿsay]] es uno de los **kohănīm** instalados en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. Es para presentar a este hijo por lo que *1 Crónicas* 9:12 nombra a ʿĂdīʾÉl.
 
-La lista de *Nehemías* da un linaje casi igual. Termina en el mismo antepasado, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. Pero en lugar de ʿĂdīʾél escribe ʿĂzařʾél (*Nehemías* 11:13). Quizá sea el mismo hombre con dos nombres. El texto no lo explica.
+La lista de *Nehemías* da un linaje casi igual. Termina en el mismo antepasado, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. Pero en lugar de ʿĂdīʾÉl escribe ʿĂzařʾÉl (*Nehemías* 11:13). Quizá sea el mismo hombre con dos nombres. El texto no lo explica.
 
 ## Ver también
 
@@ -27,8 +27,8 @@ Su hijo: [[Maʿsay]].
 
 Otras dos personas lo llevan.
 
-- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾél de la tribu de Shimʿōn]]
-- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél, padre de ʿAzmāwèth]]
+- [[ʿAdiʾel-de-la-tribu-de-Shimʿon|ʿĂdīʾÉl de la tribu de Shimʿōn]]
+- [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾÉl, padre de ʿAzmāwèth]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · עֲדִיאֵל
 
 Varias personas llevan este nombre; el número 5717 es el de todas ellas.
+
+Nature : personne

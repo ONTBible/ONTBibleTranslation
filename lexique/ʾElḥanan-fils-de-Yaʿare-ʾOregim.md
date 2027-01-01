@@ -39,3 +39,5 @@ Une autre personne le porte.
 — · אֶלְחָנָן
 
 Plusieurs personnes portent ce nom ; le numéro 445 est le leur à toutes.
+
+Nature : personne

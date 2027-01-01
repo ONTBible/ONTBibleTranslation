@@ -24,7 +24,7 @@ Shammāh（シャㇺマー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の�
 
 ほかに2人がこの名を持っています。
 
-- [[Shammah-fils-de-Reʿuʾel|Shammāh（シャㇺマー）、Řəʿūʾél（レ˘ʿウーエーㇽ゚）の息子]]
+- [[Shammah-fils-de-Reʿuʾel|Shammāh（シャㇺマー）、ŘəʿūʾÉl（レ˘ʿウーエーㇽ゚）の息子]]
 - [[Shammah-le-Harari|Shammāh（シャㇺマー）、Hăřāřī（ハ˘ラーリー）]]
 
 ## どうして分かるのか
@@ -39,3 +39,5 @@ Shammāh（シャㇺマー）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の�
 — · שַׁמָּה
 
 この名を持つ人は何人もいます。8048番は、その全員に共通の番号です。
+
+Nature : personne

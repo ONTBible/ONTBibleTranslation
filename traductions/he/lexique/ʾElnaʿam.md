@@ -30,3 +30,5 @@
 ## Source
 
 493 · אֶלְנָעַם
+
+Nature : personne

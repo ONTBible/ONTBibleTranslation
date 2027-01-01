@@ -26,3 +26,5 @@ Un homme assis à la porte les perce à jour : [[Mordekhai|Mořdŏkhay]]. Tèř�
 ## Source
 
 8657 · תֶּרֶשׁ
+
+Nature : personne

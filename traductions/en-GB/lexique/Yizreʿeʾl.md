@@ -1,4 +1,4 @@
-# Yizřəʿèʾl, city and valley
+# YizřəʿÈʾl, city and valley
 
 ## Pronunciation
 
@@ -11,35 +11,35 @@
 
 ## The **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. **ʾÉl** is a name of God.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. **ʾÉl** is a name of God.
 
 ## A town above the fields
 
-The valley of Yizřəʿèʾl is a great plain of good soil, in the north of the land. The town stands on a height, at its edge. From there you can see people coming from far away.
+The valley of YizřəʿÈʾl is a great plain of good soil, in the north of the land. The town stands on a height, at its edge. From there you can see people coming from far away.
 
 Armies camp in this plain: [[Midyan|Midyān]] in the time of [[Gidʿon|Gidʿōn]] (*Judges* 6:33), then [[Shaʾul-fils-de-Qish|Shāʾūl]], before his last battle (*1 Samuel* 29:1).
 
 ## The vineyard
 
-[[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], has a palace there. One rainy day, after years of drought, [[ʾEliyyahu|ʾÉliyyāhū]] runs ahead of his chariot all the way to the entrance of the town (*1 Kings* 18:45-46).
+[[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], has a palace there. One rainy day, after years of drought, [[ʾEliyyahu|ʾÉliYYāhū]] runs ahead of his chariot all the way to the entrance of the town (*1 Kings* 18:45-46).
 
 Beside the palace is the vineyard of [[Navot|Nāvōth]]. The king wants it. [[Navot|Nāvōth]] refuses to give up the land of his fathers. The **malkāh** [[ʾIzevel|ʾĪzèvèl]], the queen, has him accused by false witnesses, and he is stoned to death (*1 Kings* 21).
 
 ## The lookout on the tower
 
-Years go by. The son of [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], wounded in war, is recovering at Yizřəʿèʾl. The lookout sees a troop coming. At its head is [[Yehuʾ|Yéhūʾ]], an army commander who wants to take the throne. The lookout recognizes him by the way he drives his chariot: “*he drives like a madman*” (*2 Kings* 9:20).
+Years go by. The son of [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], wounded in war, is recovering at YizřəʿÈʾl. The lookout sees a troop coming. At its head is [[Yehuʾ|Yéhūʾ]], an army commander who wants to take the throne. The lookout recognizes him by the way he drives his chariot: “*he drives like a madman*” (*2 Kings* 9:20).
 
 ==They meet in the field of [[Navot|Nāvōth]].== There [[Yehuʾ|Yéhūʾ]] kills [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] with an arrow. Then he enters the town. [[ʾIzevel|ʾĪzèvèl]] is thrown from a window (*2 Kings* 9:21-33). The heads of seventy sons of the house of [[ʾAḥʾav|ʾAḥʾāv]] are put in two heaps at the gate (*2 Kings* 10:7-8).
 
 ## A name turned around
 
-**YHWH** tells the **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] to call his son [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]], because of the blood shed there (*Hosea* 1:4). Further on, the same name becomes a promise of sowing again (*Hosea* 2:24-25 (2:22-23)).
+**YHWH** tells the **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] to call his son [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]], because of the blood shed there (*Hosea* 1:4). Further on, the same name becomes a promise of sowing again (*Hosea* 2:24-25 (2:22-23)).
 
 ## What has been found
 
 Excavations have uncovered a wall with towers and a moat, from the time of these kings. At the foot of the hill, vats cut into the rock suggest a winepress.
 
-## Another Yizřəʿèʾl
+## Another YizřəʿÈʾl
 
 A town of the same name is in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:56). It may be the town of [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], a wife of [[Dawid|Dāwid]].
 
@@ -49,11 +49,11 @@ Its people: [[Navot|Nāvōth]], [[ʾAḥʾav|ʾAḥʾāv]], [[ʾIzevel|ʾĪzèv�
 
 Those who arrive there by chariot: [[Yehuʾ|Yéhūʾ]], and before him [[ʾAḥʾav|ʾAḥʾāv]].
 
-The child who falls when the news comes from Yizřəʿèʾl: [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 4:4).
+The child who falls when the news comes from YizřəʿÈʾl: [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 4:4).
 
 A town in the same plain: [[Megiddo|Məgiddō]].
 
-The people of the same name: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, son of Hōshéaʿ]]; [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl of ʿÉtām]].
+The people of the same name: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl, son of Hōshéaʿ]]; [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl of ʿÉtām]].
 
 ## How we know this
 
@@ -65,3 +65,5 @@ The people of the same name: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, son 
 ## Source
 
 3157 · יִזְרְעֶאל
+
+Nature : lieu

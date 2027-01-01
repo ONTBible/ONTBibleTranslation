@@ -29,3 +29,5 @@ Manche bringen diesen Vers mit [[La-femme-de-Kush-epouse-de-Mosheh|der Frau von 
 ## Source
 
 3572 · כוּשָׁן
+
+Nature : peuple

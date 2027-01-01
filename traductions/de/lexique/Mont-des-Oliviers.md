@@ -22,7 +22,7 @@ Auf der anderen Seite beginnt die Wüste. Seit dreitausend Jahren begraben [[Iou
 
 [[Dawid|Dāwid]] flieht vor seinem Sohn [[ʾAvshalom|ʾAvshālōm]]. Er überquert den [[Qidron|Qidřōn]] und geht „*den Aufstieg der Olivenbäume*“ hinauf. Er weint beim Gehen, mit verhülltem Kopf und nackten Füßen. Alle, die bei ihm sind, weinen auch (*2. Samuel* 15:30).
 
-Der **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] kündigt einen Tag an, an dem die Füße von **YHWH** auf diesem Berg stehen werden. Der Berg wird sich in der Mitte spalten (*Sacharja* 14:4).
+Der **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] kündigt einen Tag an, an dem die Füße von **YHWH** auf diesem Berg stehen werden. Der Berg wird sich in der Mitte spalten (*Sacharja* 14:4).
 
 ## Die letzten Tage vor dem Kreuz
 
@@ -50,3 +50,5 @@ Die Dörfer an seinen Hängen: [[Bethfage|Bēthfagē]] und [[Beit-Anyah|Béth-ʿ
 — · הַר הַזֵּיתִים
 
 G1638 · Ἐλαιών
+
+Nature : lieu

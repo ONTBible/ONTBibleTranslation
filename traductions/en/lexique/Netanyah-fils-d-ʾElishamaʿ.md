@@ -1,4 +1,4 @@
-# Nəthanyāh, son of ʾĔlīshāmāʿ
+# NəthanYāh, son of ʾĔlīshāmāʿ
 
 ## Pronunciation
 
@@ -11,35 +11,35 @@
 
 ## The **Shém**
 
-(*Nəthanyāh* / נְתַנְיָה) means “Yāh has given”, from *nāthan*, to give. *Yāh* is a short form of **YHWH**.
+(*NəthanYāh* / נְתַנְיָה) means “Yāh has given”, from *nāthan*, to give. *Yāh* is a short form of **YHWH**.
 
 ## The father of a murderer
 
-Nəthanyāh does not speak and does nothing in the story. He is named because his son, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], killed [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the governor whom [[Bavel|Bāvèl]] had placed at the head of the country.
+NəthanYāh does not speak and does nothing in the story. He is named because his son, [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], killed [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], the governor whom [[Bavel|Bāvèl]] had placed at the head of the country.
 
-The text almost everywhere writes “[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] *son of Nəthanyāh*”. We read it when he arrives at [[Mitspah|Mitspāh]], when he eats at the governor's table, when he gets up to strike him. We read it again when he flees to the sons of [[ʿAmmon|ʿAmmōn]] (*Jeremiah* 41:15).
+The text almost everywhere writes “[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] *son of NəthanYāh*”. We read it when he arrives at [[Mitspah|Mitspāh]], when he eats at the governor's table, when he gets up to strike him. We read it again when he flees to the sons of [[ʿAmmon|ʿAmmōn]] (*Jeremiah* 41:15).
 
 ## A royal family
 
-One detail may explain why the text cares about this family. Twice, it goes back further than Nəthanyāh: “[[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] *son of Nəthanyāh, son of [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], of royal descent*” (*2 Kings* 25:25; *Jeremiah* 41:1).
+One detail may explain why the text cares about this family. Twice, it goes back further than NəthanYāh: “[[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] *son of NəthanYāh, son of [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], of royal descent*” (*2 Kings* 25:25; *Jeremiah* 41:1).
 
-So Nəthanyāh belonged to the house of the kings of [[Yehudah|Yəhūdāh]]. [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] is not presented as a relative of the kings: his father [[ʾAḥiqam|ʾĂḥīqām]] and his grandfather [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] served at the court. [[Bavel|Bāvèl]] entrusted the country to that man. The text sets the two families side by side. It does not say that this is the reason for the murder.
+So NəthanYāh belonged to the house of the kings of [[Yehudah|Yəhūdāh]]. [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] is not presented as a relative of the kings: his father [[ʾAḥiqam|ʾĂḥīqām]] and his grandfather [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] served at the court. [[Bavel|Bāvèl]] entrusted the country to that man. The text sets the two families side by side. It does not say that this is the reason for the murder.
 
 ## What we do not know about him
 
-Was he still alive when his son entered [[Mitspah|Mitspāh]] with ten men? Had he been taken to [[Bavel|Bāvèl]]? Nothing says so. Another [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]], a musician, lived in the time of [[Dawid|Dāwid]].
+Was he still alive when his son entered [[Mitspah|Mitspāh]] with ten men? Had he been taken to [[Bavel|Bāvèl]]? Nothing says so. Another [[Netanyah-fils-d-ʾAsaf|NəthanYāh]], a musician, lived in the time of [[Dawid|Dāwid]].
 
 ## See also
 
 House: [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ]], the father.
 
-Son: [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]].
+Son: [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Netanyah-fils-d-ʾAsaf|Nəthanyāh, son of ʾĀsāf]]
+- [[Netanyah-fils-d-ʾAsaf|NəthanYāh, son of ʾĀsāf]]
 
 ## How we know this
 
@@ -53,3 +53,5 @@ One other person bears it.
 — · נְתַנְיָה
 
 Several people bear this name; the number 5418 belongs to all of them.
+
+Nature : personne

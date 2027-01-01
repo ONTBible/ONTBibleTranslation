@@ -17,13 +17,13 @@
 
 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）是 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）的长子。他有一个妾，地位在正妻之下。她是从北边的 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）来的。
 
-她生了 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（阿斯哩¯埃勒），又生了“[[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）*的父亲 [[Makhir-fils-de-Menashsheh|Mākhīř]]*（玛¯辉¯尔）”（*历代志上* 7:14）。==可见 [[Gilʿad|Gilʿād]]（吉勒亚¯德）的人，是一个外族女子的后代，而她叫什么，没有人知道。==[[Mosheh|Moshèh]]（摩榭°）把 [[Yarden|Yařdén]]（雅尔代恩）河对岸的那片地方，就给了 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔；*民数记* 32:40）。
+她生了 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（阿斯哩¯埃勒），又生了“[[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）*的父亲 [[Makhir-fils-de-Menashsheh|Mākhīř]]*（玛¯辉¯尔）”（*历代志上* 7:14）。==可见 [[Gilʿad|Gilʿād]]（吉勒亚¯德）的人，是一个外族女子的后代，而她叫什么，没有人知道。==[[Mosheh|Moshèh]]（摩榭°）把 [[Yarden|Yařdén]]（雅尔代恩）河对岸的那片地方，就给了 [[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔；*民数记* 32:40）。
 
 ## 另见
 
 **ʾīsh**（以¯什）：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）。
 
-儿女：[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）和 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（阿斯哩¯埃勒）。
+儿女：[[Makhir-fils-de-Menashsheh|Mākhīř]]（玛¯辉¯尔）和 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（阿斯哩¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · הָאֲרַמִּיָּה
 
 编号 761 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

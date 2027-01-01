@@ -15,7 +15,7 @@
 
 ## El decimotercer turno
 
-Este hermoso nombre es el de un **kohén**, un hombre que sirve en el altar. La suerte abre con él la segunda mitad de los veinticuatro turnos: le toca el decimotercero (*1 Crónicas* 24:13). El escriba [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] lo inscribe, y luego pasa a [[Yeshevʾav|Yèshèvʾāv]]. Ningún otro hombre de la Biblia se llama Ḥuppāh. Su familia no se nombra entre las que vuelven de [[Bavel|Bāvèl]].
+Este hermoso nombre es el de un **kohén**, un hombre que sirve en el altar. La suerte abre con él la segunda mitad de los veinticuatro turnos: le toca el decimotercero (*1 Crónicas* 24:13). El escriba [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh]] lo inscribe, y luego pasa a [[Yeshevʾav|Yèshèvʾāv]]. Ningún otro hombre de la Biblia se llama Ḥuppāh. Su familia no se nombra entre las que vuelven de [[Bavel|Bāvèl]].
 
 ## Cómo lo sabemos
 
@@ -26,3 +26,5 @@ Este hermoso nombre es el de un **kohén**, un hombre que sirve en el altar. La 
 ## Source
 
 2647 · חֻפָּה
+
+Nature : personne

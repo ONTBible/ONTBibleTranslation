@@ -39,3 +39,5 @@ Las ciudades que dominaba: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Ts
 ## Source
 
 3540 · כְּדָרְלָעֹמֶר
+
+Nature : personne

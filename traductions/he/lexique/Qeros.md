@@ -24,3 +24,5 @@
 ## Source
 
 7026 · קֵרֹס
+
+Nature : personne

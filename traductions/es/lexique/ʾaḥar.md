@@ -59,7 +59,8 @@ Cuatro veces, el *Génesis* pone fecha a algo con estas palabras: *ʾaḥař ha-
 
 ## Formes
 
-ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
+ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
 
 ## Source
 

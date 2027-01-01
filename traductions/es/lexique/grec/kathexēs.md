@@ -17,7 +17,7 @@ El autor le anuncia a [[Teofilos|Theofilos]] que lo ha seguido todo con cuidado 
 
 ### Lo que viene después
 
-La palabra sirve también para un trayecto: [[Shaʾul-de-Tarsos|Shāʾūl]] atraviesa *kathexēs* la región de [[Galatia]] y la [[Frugia]] (*Hechos de los Apóstoles* 18:23). Sirve para personas: los **nəvīʾīm**, desde [[Shemuʾel|Shəmūʾél]] «*y los que vienen* kathexēs» (*Hechos de los Apóstoles* 3:24). Y para el tiempo: «*a continuación*», [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va de ciudad en ciudad (*Lucas* 8:1).
+La palabra sirve también para un trayecto: [[Shaʾul-de-Tarsos|Shāʾūl]] atraviesa *kathexēs* la región de [[Galatia]] y la [[Frugia]] (*Hechos de los Apóstoles* 18:23). Sirve para personas: los **nəvīʾīm**, desde [[Shemuʾel|ShəmūʾÉl]] «*y los que vienen* kathexēs» (*Hechos de los Apóstoles* 3:24). Y para el tiempo: «*a continuación*», [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va de ciudad en ciudad (*Lucas* 8:1).
 
 ## Cómo lo sabemos
 

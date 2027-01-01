@@ -14,13 +14,13 @@
 
 ## Two words that break the bond
 
-The third child of [[Hosheaʿ|Hōshéaʿ]] is born when his sister is weaned. **YHWH** has him given this name: “*For you are not my people, and I will not be yours*” (*Hosea* 1:9). He is no longer speaking of the baby: he says “you” to all [[Yisraʾel|Yisřāʾél]].
+The third child of [[Hosheaʿ|Hōshéaʿ]] is born when his sister is weaned. **YHWH** has him given this name: “*For you are not my people, and I will not be yours*” (*Hosea* 1:9). He is no longer speaking of the baby: he says “you” to all [[Yisraʾel|YisřāʾÉl]].
 
 The page turns at once. Where they were told “not my people”, they will be called “*sons of the living **ʾÉl***” (*Hosea* 2:1, or 1:10 in English Bibles). And **YHWH** will say to Loʾ ʿAmmī: “*You are my people*” (*Hosea* 2:25, or 2:23).
 
 ## See also
 
-Brothers and sisters: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] and [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
+Brothers and sisters: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] and [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]].
 
 ## How we know this
 
@@ -30,3 +30,5 @@ Brothers and sisters: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] and [[Loʾ
 ## Source
 
 3818 · לֹא עַמִּי
+
+Nature : personne

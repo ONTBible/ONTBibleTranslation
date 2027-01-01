@@ -26,7 +26,7 @@ Bilhāh bringt einen Jungen zur Welt. [[Raḥel|Řāḥél]] nennt ihn [[Dan-fil
 
 [[Raḥel|Řāḥél]] stirbt unterwegs, bei der Geburt von [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Die Familie schlägt ihre Zelte ein Stück weiter auf. Dort legt sich [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], der erstgeborene Sohn von [[Leʾah|Léʾāh]], zu Bilhāh, der Nebenfrau seines Vaters (*Genesis* 35:22).
 
-Der Text bricht fast sofort ab: „*und [[Yisraʾel|Yisřāʾél]] erfuhr es*“ (*Genesis* 35:22). Nichts über seinen Zorn, nichts darüber, was Bilhāh erlebt hat.
+Der Text bricht fast sofort ab: „*und [[Yisraʾel|YisřāʾÉl]] erfuhr es*“ (*Genesis* 35:22). Nichts über seinen Zorn, nichts darüber, was Bilhāh erlebt hat.
 
 Er hat es nicht vergessen. Jahre später, auf seinem Sterbebett, sagt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] zu [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], dass er nicht den ersten Platz haben wird, „*denn du bist auf das Lager deines Vaters gestiegen*“ (*Genesis* 49:4). Sein Erstgeburtsrecht geht an die Söhne von [[Yosef-fils-de-Yaʿaqov|Yōséf]] über (*1. Chronik* 5:1).
 
@@ -38,7 +38,7 @@ Ihre Söhne aber zählen zu den zwölf. [[Yosef-fils-de-Yaʿaqov|Yōséf]] hüte
 
 ## Siehe auch
 
-Der **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]].
+Der **ʾīsh**: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]].
 
 Die Kinder: [[Dan-fils-de-Yaʿaqov|Dān]] und [[Naftali|Naftālī]].
 
@@ -52,3 +52,5 @@ Die Kinder: [[Dan-fils-de-Yaʿaqov|Dān]] und [[Naftali|Naftālī]].
 — · בִּלְהָה
 
 Die Nummer 1090 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

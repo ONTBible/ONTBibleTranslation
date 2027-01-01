@@ -1,4 +1,4 @@
-# Bənāyāhū, supervisor bajo Ḥizqiyyāhū
+# BənāYāhū, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -10,20 +10,20 @@
 
 ## El **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». Yāhū es una forma corta de **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». Yāhū es una forma corta de **YHWH**.
 
 ## El último de los diez
 
-Bənāyāhū cierra la lista de los supervisores del Templo. Justo después de su nombre, el versículo explica su cargo: están bajo la autoridad de [[Konanyahu|Kōnanyāhū]] y de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], por orden del **mèlèkh** (*2 Crónicas* 31:13). El [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] más conocido mandaba la guardia de [[Dawid|Dāwid]]. Este guarda provisiones.
+BənāYāhū cierra la lista de los supervisores del Templo. Justo después de su nombre, el versículo explica su cargo: están bajo la autoridad de [[Konanyahu|KōnanYāhū]] y de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], por orden del **mèlèkh** (*2 Crónicas* 31:13). El [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] más conocido mandaba la guardia de [[Dawid|Dāwid]]. Este guarda provisiones.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, hijo de Yəhōyādāʿ]]
-- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, músico delante del arca]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, padre de Pəlatyāhū]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, padre del consejero Yəhōyādāʿ]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, hijo de Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|BənāYāhū, músico delante del arca]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, padre de PəlatYāhū]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, padre del consejero Yəhōyādāʿ]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras cuatro personas lo llevan.
 — · בְּנָיָהוּ
 
 Varias personas llevan este nombre; el número 1141 es el de todas ellas.
+
+Nature : personne

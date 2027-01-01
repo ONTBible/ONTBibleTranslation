@@ -1,4 +1,4 @@
-# Ḥăshavyāhū, leader of the Ləwiyyim under Yoʾshiyyāhū
+# ḤăshavYāhū, leader of the Ləwiyyim under YoʾshiYYāhū
 
 ## Pronunciation
 
@@ -12,18 +12,18 @@
 
 ## The **Shém**
 
-(*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) means “Yāhū has taken into account”. Yāhū is a short form of **YHWH**.
+(*ḤăshavYāhū* / חֲשַׁבְיָהוּ) means “Yāhū has taken into account”. Yāhū is a short form of **YHWH**.
 
 ## Five thousand animals
 
-Ḥăshavyāhū is one of the six leaders of the [[Lewi|Ləwiyyim]] who give animals for the feast of *pèsaḥ*. ==They offer five thousand sheep and goats, and five hundred cattle== (*2 Chronicles* 35:9). That is almost twice as many as the leaders of the Temple. These animals are for the [[Lewi|Ləwiyyim]], who will have much to do that day: they take off the skins, roast the meat and run to carry it to all the people (*2 Chronicles* 35:11-13).
+ḤăshavYāhū is one of the six leaders of the [[Lewi|Ləwiyyim]] who give animals for the feast of *pèsaḥ*. ==They offer five thousand sheep and goats, and five hundred cattle== (*2 Chronicles* 35:9). That is almost twice as many as the leaders of the Temple. These animals are for the [[Lewi|Ləwiyyim]], who will have much to do that day: they take off the skins, roast the meat and run to carry it to all the people (*2 Chronicles* 35:11-13).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū of the family of Ḥèvřōn]]
-- [[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū, son of Yədūthūn]]
+- [[Ḥashavyahu-de-la-famille-de-Ḥevron|ḤăshavYāhū of the family of Ḥèvřōn]]
+- [[Ḥashavyahu-fils-de-Yedutun|ḤăshavYāhū, son of Yədūthūn]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · חֲשַׁבְיָהוּ
 
 Several people bear this name; the number 2811 belongs to all of them.
+
+Nature : personne

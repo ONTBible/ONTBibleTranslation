@@ -13,7 +13,7 @@ Se echa sobre las brasas, y se vuelve humo y perfume. El (*thumiama* / θυμί�
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, es la palabra de la (*qətořèth* / קְטֹרֶת | *thumiama* / θυμίαμα), 42 de las 52 veces. Esta humea mañana y tarde ante **YHWH**, por mano de [[ʾAharon|ʾAhăřon]] (*Éxodo* 30:7-8).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] hace ese servicio en el Templo, mientras todo el pueblo «*oraba afuera, a la hora del* thumiamatos» (*Lucas* 1:10). ==El humo adentro, la oración afuera, a la misma hora.==
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] hace ese servicio en el Templo, mientras todo el pueblo «*oraba afuera, a la hora del* thumiamatos» (*Lucas* 1:10). ==El humo adentro, la oración afuera, a la misma hora.==
 
 El *Apocalipsis* acerca todavía más las dos cosas. Unos ancianos sostienen copas de oro «*llenas de* thumiamatōn, *que son las oraciones de los* **qədōshīm**» (*Apocalipsis* 5:8). Más adelante, el humo sube con esas oraciones (*Apocalipsis* 8:4). El mismo libro pone también el *thumiama* en el cargamento de los mercaderes, entre especias y perfume (*Apocalipsis* 18:13).
 

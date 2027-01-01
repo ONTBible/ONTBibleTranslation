@@ -31,3 +31,5 @@ Die Schwestern: [[Qetsiʿah|Qətsīʿāh]] und [[Qeren-Happukh|Qèřèn Happūkh
 ## Source
 
 3224 · יְמִימָה
+
+Nature : personne

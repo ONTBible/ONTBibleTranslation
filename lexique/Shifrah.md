@@ -29,3 +29,5 @@ Les deux femmes craignent **ʾĔlohīm** plus que lui. Elles laissent vivre les 
 ## Source
 
 8236 · שִׁפְרָה
+
+Nature : personne

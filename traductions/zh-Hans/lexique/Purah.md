@@ -27,3 +27,5 @@ Puřāh（浦喇¯°）是 [[Gidʿon|Gidʿōn]]（吉德俄¯恩）的年轻仆�
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

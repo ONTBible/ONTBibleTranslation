@@ -22,7 +22,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, offers only 16 uses t
 
 ### The compliment that stings
 
-The same word can bite. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to those who are questioning him: “Kalōs [[Yeshaʿyahu|Yəshaʿyāhū]] *spoke of you as a* **nāvīʾ**” (*Mark* 7:6). Three verses later, he uses the word again: “Kalōs *you reject the commandment of* **ʾĔlohīm**, *to keep your tradition*” (*Mark* 7:9). The first praise is serious and goes to [[Yeshaʿyahu|Yəshaʿyāhū]]. The second is ironic.
+The same word can bite. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to those who are questioning him: “Kalōs [[Yeshaʿyahu|YəshaʿYāhū]] *spoke of you as a* **nāvīʾ**” (*Mark* 7:6). Three verses later, he uses the word again: “Kalōs *you reject the commandment of* **ʾĔlohīm**, *to keep your tradition*” (*Mark* 7:9). The first praise is serious and goes to [[Yeshaʿyahu|YəshaʿYāhū]]. The second is ironic.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses it by itself to grant a point to the person he is addressing, before warning him: “Kalōs; *it was for lack of trust that they were broken off* […] *Do not have lofty thoughts, but fear*” (*Romans* 11:20).
 

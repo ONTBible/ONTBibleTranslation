@@ -1,4 +1,4 @@
-# Yōzāvād（约¯扎¯瓦¯德），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督
+# Yōzāvād（约¯扎¯瓦¯德），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督
 
 ## 读音
 
@@ -13,7 +13,7 @@
 
 ## 看守礼物的人
 
-[[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]]（约¯扎¯瓦¯德）的名字说的是给予，他看守的也正是人家给的东西：百姓送到圣殿来的粮食、酒和油。[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）作王时，为这件事选了十个人，他是第六个（*历代志下* 31:13）。他向管库房的首领 [[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）交账。大约一百年以后，[[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|另一个 Yōzāvād（约¯扎¯瓦¯德）]] 将是 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领（*历代志下* 35:9）。
+[[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]]（约¯扎¯瓦¯德）的名字说的是给予，他看守的也正是人家给的东西：百姓送到圣殿来的粮食、酒和油。[[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）作王时，为这件事选了十个人，他是第六个（*历代志下* 31:13）。他向管库房的首领 [[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）交账。大约一百年以后，[[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|另一个 Yōzāvād（约¯扎¯瓦¯德）]] 将是 [[Lewi|Ləwiyyim]]（乐威伊易姆）的首领（*历代志下* 35:9）。
 
 ## 同名的人
 
@@ -22,7 +22,7 @@
 - [[Yozavad-de-Gederah|Gədéřāh（葛代喇¯°）的 Yōzāvād（约¯扎¯瓦¯德）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（约¯扎¯瓦¯德），娶了外族女人的 Léwī（莱威¯）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（约¯扎¯瓦¯德），负责外面工作的人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（约¯扎¯瓦¯德），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（约¯扎¯瓦¯德），YoʾshiYYāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（约¯扎¯瓦¯德），Shimʿāth（席姆亚¯思）的儿子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（约¯扎¯瓦¯德），Yéshūaʿ（叶舒¯娅鄂）的儿子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（约¯扎¯瓦¯德），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
@@ -42,3 +42,5 @@
 — · יוֹזָבָד
 
 叫这个名字的不止一个人；编号 3107 是他们共用的。
+
+Nature : personne

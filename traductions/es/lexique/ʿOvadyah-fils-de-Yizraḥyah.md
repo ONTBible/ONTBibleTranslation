@@ -1,4 +1,4 @@
-# ʿOvadyāh, hijo de Yizřaḥyāh
+# ʿOvadYāh, hijo de YizřaḥYāh
 
 ## Pronunciación
 
@@ -10,32 +10,32 @@
 
 ## El **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה). El nombre significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Una generación, cuatro nombres vueltos hacia Dios
 
-ʿOvadyāh es el segundo hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], en la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Él y sus tres hermanos tienen todos un nombre donde se oye **YHWH** o **ʾÉl**, Dios. Su padre también.
+ʿOvadYāh es el segundo hijo de [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], en la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Él y sus tres hermanos tienen todos un nombre donde se oye **YHWH** o **ʾÉl**, Dios. Su padre también.
 
 Esos hermanos son jefes. Su tribu entera cuenta con 87 000 combatientes inscritos (*1 Crónicas* 7:5).
 
 ## Ver también
 
-Su casa: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], su padre.
+Su casa: [[Yizraḥyah-fils-de-ʿUzzi|YizřaḥYāh]], su padre.
 
-Sus hermanos: [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]], [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]] y [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh]].
+Sus hermanos: [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl]], [[Yoʾel-fils-de-Yizraḥyah|YōʾÉl]] y [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh]].
 
 ## El mismo nombre
 
 Otras ocho personas lo llevan.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, jefe bajo Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendiente de Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, segundo de los jefes de Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, hijo de ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh, hijo de Shəmaʿyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, hijo de Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén que sella el compromiso]]
-- [[ʿOvadyah|ʿOvadyāh, el nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, jefe bajo Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendiente de Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, segundo de los jefes de Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, hijo de ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadYāh, hijo de ShəmaʿYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, hijo de YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén que sella el compromiso]]
+- [[ʿOvadyah|ʿOvadYāh, el nāvīʾ]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras ocho personas lo llevan.
 — · עֹבַדְיָה
 
 Varias personas llevan este nombre; el número 5662 es el de todas ellas.
+
+Nature : personne

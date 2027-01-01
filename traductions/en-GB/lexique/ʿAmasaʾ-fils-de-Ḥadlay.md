@@ -38,3 +38,5 @@ One other person bears it.
 — · עֲמָשָׂא
 
 Several people bear this name; the number 6021 belongs to all of them.
+
+Nature : personne

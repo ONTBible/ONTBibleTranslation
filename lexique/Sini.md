@@ -18,7 +18,7 @@ D'autres ont pensé à Sin, une ville en ruine que Jérôme connaissait près d'
 
 ## Un nom, et c'est tout
 
-Au neuvième siècle, un roi de *Siannu* s'est battu contre l'Assyrie à côté d'[[ʾAḥʾav|ʾAḥʾāv]] de [[Yisraʾel|Yisřāʾél]]. Si c'est bien lui, ce petit peuple a compté un jour parmi « douze rois ». La Genèse garde son nom, ==à sa place, entre ses voisins==.
+Au neuvième siècle, un roi de *Siannu* s'est battu contre l'Assyrie à côté d'[[ʾAḥʾav|ʾAḥʾāv]] de [[Yisraʾel|YisřāʾÉl]]. Si c'est bien lui, ce petit peuple a compté un jour parmi « douze rois ». La Genèse garde son nom, ==à sa place, entre ses voisins==.
 
 ## Voir aussi
 
@@ -36,3 +36,5 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 5513 · סִינִי
 
 Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַסִּינִי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+
+Nature : peuple

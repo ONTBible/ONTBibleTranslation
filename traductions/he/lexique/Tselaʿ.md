@@ -33,3 +33,5 @@
 ## Source
 
 6762 · צֵלַע
+
+Nature : lieu

@@ -27,9 +27,9 @@ The ark receives its rest. The men of the plain make their own.
 
 It is from there that the scattering starts, and it is there that [[Bavel|Bāvèl]] receives its name from *bālal*, confusion. The people of the city heard it quite differently: *bāb-ili*, “the gate of the god”. The story turns their pride around.
 
-The name comes back after that, and often with a threat. A king of Shinʿāř marches with the coalition of *Genesis* 14. At the capture of [[Yeriḥo|Yəřīḥō]], a man hides under his tent “*a fine cloak from Shinʿāř*”, and he dies for it (*Joshua* 7:21). Then comes the empire: the king of [[Bavel|Bāvèl]] carries off the **kélīm** of the Bayith “*to the land of Shinʿāř*” (*Daniel* 1:2). *Zəkhařyāh* sees leaving for Shinʿāř, shut up in a grain measure, the one who is called *ha-řishʿāh*, “crookedness”, and a house is built for her there (*Zechariah* 5:8-11).
+The name comes back after that, and often with a threat. A king of Shinʿāř marches with the coalition of *Genesis* 14. At the capture of [[Yeriḥo|Yəřīḥō]], a man hides under his tent “*a fine cloak from Shinʿāř*”, and he dies for it (*Joshua* 7:21). Then comes the empire: the king of [[Bavel|Bāvèl]] carries off the **kélīm** of the Bayith “*to the land of Shinʿāř*” (*Daniel* 1:2). *ZəkhařYāh* sees leaving for Shinʿāř, shut up in a grain measure, the one who is called *ha-řishʿāh*, “crookedness”, and a house is built for her there (*Zechariah* 5:8-11).
 
-==The tower and this house are built in the same plain.== But *Yəshaʿyāhū* also counts Shinʿāř among the lands from which **YHWH** will bring back his people (*Isaiah* 11:11).
+==The tower and this house are built in the same plain.== But *YəshaʿYāhū* also counts Shinʿāř among the lands from which **YHWH** will bring back his people (*Isaiah* 11:11).
 
 ## See also
 
@@ -46,3 +46,5 @@ What the plain holds: the city and the tower, the **shém** that men make for th
 ## Source
 
 8152 · שִׁנְעָר
+
+Nature : lieu

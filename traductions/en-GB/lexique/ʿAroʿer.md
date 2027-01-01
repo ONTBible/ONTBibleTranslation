@@ -42,3 +42,5 @@ The gorge: the [[ʾArnon|ʾAřnōn]]. Those who live there: the house of [[Bela�
 ## Source
 
 6177 · עֲרֹעֵר
+
+Nature : lieu

@@ -2,7 +2,7 @@
 
 ## Zu ihrem Herzen sprechen
 
-Er ist ein Mann aus dem Stamm [[Lewi|Léwī]], der sich weit hinten in den Bergen von [[ʾEfrayim|ʾÈfřayim]] niedergelassen hat. Es gibt noch keinen König in [[Yisraʾel|Yisřāʾél]]. Dieses Kapitel gibt von niemandem den Namen an, nicht einmal seinen.
+Er ist ein Mann aus dem Stamm [[Lewi|Léwī]], der sich weit hinten in den Bergen von [[ʾEfrayim|ʾÈfřayim]] niedergelassen hat. Es gibt noch keinen König in [[Yisraʾel|YisřāʾÉl]]. Dieses Kapitel gibt von niemandem den Namen an, nicht einmal seinen.
 
 Er hat [[La-femme-du-Lewi|eine Frau zweiten Ranges]] genommen, aus [[Beit-Leḥem|Béth Lèḥèm]]. Sie hat ihn verlassen und ist zu ihrem Vater zurückgekehrt. Vier Monate später bricht er auf, um sie zu holen, „*um zu ihrem **lév** zu sprechen*“ (*Richter* 19:3). Der **lév**, das Herz, das ist der Ort, an dem man entscheidet. Er will sie überzeugen, zurückzukommen.
 
@@ -18,7 +18,7 @@ Dort lässt niemand sie herein. [[Le-vieil-homme-de-Givʿah|Ein alter Mann]] nim
 
 Am Morgen öffnet er die Tür, „*um seines Weges zu gehen*“ (*Richter* 19:27). Sie ist dort hingefallen, die Hände auf der Schwelle. Er sagt zu ihr: „*Steh auf, und gehen wir*“ (*Richter* 19:28). Niemand antwortet. Er legt sie auf den Esel.
 
-Zu Hause nimmt er das Messer. Er zerschneidet ihren Leichnam in zwölf Stücke und schickt sie in das ganze Land von [[Yisraʾel|Yisřāʾél]]. Alle, die das sehen, sagen, dass so etwas noch nie geschehen ist.
+Zu Hause nimmt er das Messer. Er zerschneidet ihren Leichnam in zwölf Stücke und schickt sie in das ganze Land von [[Yisraʾel|YisřāʾÉl]]. Alle, die das sehen, sagen, dass so etwas noch nie geschehen ist.
 
 ## Was er erzählt, was er verschweigt
 
@@ -33,3 +33,5 @@ Das ganze Volk versammelt sich und befragt ihn. Er antwortet: „*Mich wollten s
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

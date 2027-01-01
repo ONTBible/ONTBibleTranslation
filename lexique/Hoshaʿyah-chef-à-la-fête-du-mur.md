@@ -1,4 +1,4 @@
-# Hōshaʿyāh, chef à la fête du mur
+# HōshaʿYāh, chef à la fête du mur
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Hōshaʿyāh* / הוֹשַׁעְיָה) veut dire « Yāh a sauvé ». *Yāh* est une forme courte de **YHWH**.
+(*HōshaʿYāh* / הוֹשַׁעְיָה) veut dire « Yāh a sauvé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Derrière le premier chœur
 
-Le mur de [[Yerushalayim|Yəřūshālayim]] est réparé, et l'on va le fêter. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] fait monter tout le monde en haut de la muraille. Il forme deux grands chœurs, qui partent chacun de leur côté. Les chanteurs du premier avancent vers la porte des Ordures. Hōshaʿyāh marche juste derrière eux, avec « *la moitié des **sāřīm** de [[Yehudah|Yəhūdāh]]* », les chefs du pays (*Néhémie* 12:32). ==Dans l'autre cortège, cette place est celle de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lui-même== (*Néhémie* 12:38).
+Le mur de [[Yerushalayim|Yəřūshālayim]] est réparé, et l'on va le fêter. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] fait monter tout le monde en haut de la muraille. Il forme deux grands chœurs, qui partent chacun de leur côté. Les chanteurs du premier avancent vers la porte des Ordures. HōshaʿYāh marche juste derrière eux, avec « *la moitié des **sāřīm** de [[Yehudah|Yəhūdāh]]* », les chefs du pays (*Néhémie* 12:32). ==Dans l'autre cortège, cette place est celle de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] lui-même== (*Néhémie* 12:38).
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh, père de Yəzanyāh]]
+- [[Hoshaʿyah-pere-de-Yezanyah|HōshaʿYāh, père de YəzanYāh]]
 
 ## D'où nous le savons
 
@@ -33,3 +33,5 @@ Une autre personne le porte.
 — · הוֹשַׁעְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 1955 est le leur à toutes.
+
+Nature : personne

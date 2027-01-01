@@ -10,7 +10,7 @@
 
 Der Palmwedel, der Zweig der Palme: der (*baion* / βάϊον). Das Wort kommt aus [[Mitsrayim|Mitsřayim]], wo es in den Papyri häufig ist. Es bezeichnete auch einen Stab zum Messen.
 
-Eine Menge ist zum Fest nach [[Yerushalayim|Yəřūshālayim]] hinaufgezogen. Sie erfährt, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kommt. „*Sie nahmen die* baia *der Palmen und zogen hinaus, ihm entgegen*“ (*Johannes* 12:13). Sie rufen „Hōsanna“ und nennen ihn König von [[Yisraʾel|Yisřāʾél]]. Das Neue Testament verwendet das Wort nur dort.
+Eine Menge ist zum Fest nach [[Yerushalayim|Yəřūshālayim]] hinaufgezogen. Sie erfährt, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] kommt. „*Sie nahmen die* baia *der Palmen und zogen hinaus, ihm entgegen*“ (*Johannes* 12:13). Sie rufen „Hōsanna“ und nennen ihn König von [[Yisraʾel|YisřāʾÉl]]. Das Neue Testament verwendet das Wort nur dort.
 
 ## Woher wir das wissen
 

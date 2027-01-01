@@ -32,3 +32,5 @@ Shimʿāth（席姆亚¯思）有一个儿子，[[Yozavad-fils-de-Shimʿat|Yōz�
 ## Source
 
 8100 · שִׁמְעָת
+
+Nature : personne

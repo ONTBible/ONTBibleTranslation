@@ -16,11 +16,11 @@ Voilà ce que le mot nomme : ==un char==, attelé à des chevaux, celui du roi e
 
 ## Les chars de **YHWH**
 
-Les **nəvīʾīm** lui en donnent aussi. « *Voici, **YHWH** vient dans le feu, et ses **mèřkāvāh** sont comme l'ouragan* » (*Ésaïe* 66:15). [[Zekharyah-le-naviʾ|Zəkhařyāh]] voit quatre **mèřkāvāh** sortir d'entre deux montagnes, avec leurs chevaux de quatre couleurs (*Zacharie* 6:1-3).
+Les **nəvīʾīm** lui en donnent aussi. « *Voici, **YHWH** vient dans le feu, et ses **mèřkāvāh** sont comme l'ouragan* » (*Ésaïe* 66:15). [[Zekharyah-le-naviʾ|ZəkhařYāh]] voit quatre **mèřkāvāh** sortir d'entre deux montagnes, avec leurs chevaux de quatre couleurs (*Zacharie* 6:1-3).
 
 Et il y en a une dans la Maison de **YHWH**. Quand [[Dawid|Dāwid]] remet à [[Shelomoh|Shəlomoh]] les plans de la Maison, il y a l'or « *pour le modèle de la **mèřkāvāh**, les **kəřuvīm*** » qui étendent leurs ailes sur le coffre de la **bəřīth** (*1 Chroniques* 28:18). ==Les **kəřuvīm** d'or sont un char== : ce qui porte **YHWH**.
 
-## Ce que Yəḥèzqéʾl a vu
+## Ce que YəḥèzqÉʾl a vu
 
 Un homme se tient au bord d'un fleuve, le [[Kevar|Kəvāř]], parmi les déportés de Babylone. Les **shāmayim** s'ouvrent. Il voit des vivants, puis des roues, « *comme si la roue était au milieu de la roue* », et leurs jantes pleines d'yeux. Au-dessus, une étendue brillante comme la glace. Au-dessus encore, « *la ressemblance d'un trône* », et sur le trône « *une ressemblance, comme l'aspect d'un **ʾādām*** » (*Ézéchiel* 1).
 
@@ -30,11 +30,11 @@ Ce que la vision lui apprend tient dans les roues. ==Ce trône se déplace.== Le
 
 ## Comment la vision a reçu ce nom
 
-Le nom est venu après, et l'on peut le suivre. Au début du deuxième siècle avant notre ère, Ben Sira fait la liste des grands hommes de son peuple. Il écrit : « [[Yeḥezqeʾl|Yəḥèzqéʾl]] *vit une vision, et il raconta les sortes de **mèřkāvāh*** » (*Siracide* 49:8). Un mot du char de guerre est devenu ==le nom d'une vision==.
+Le nom est venu après, et l'on peut le suivre. Au début du deuxième siècle avant notre ère, Ben Sira fait la liste des grands hommes de son peuple. Il écrit : « [[Yeḥezqeʾl|YəḥèzqÉʾl]] *vit une vision, et il raconta les sortes de **mèřkāvāh*** » (*Siracide* 49:8). Un mot du char de guerre est devenu ==le nom d'une vision==.
 
 Trois ou quatre siècles plus tard, les maîtres d'Israël la protègent. La Mishnah défend d'expliquer « *la **mèřkāvāh*** » même à un seul élève, « *à moins qu'il ne soit sage et qu'il ne comprenne de lui-même* » (*Ḥagigah* 2:1). On ne s'en approche pas par curiosité.
 
-C'est ce sens-là que l'ONT garde dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, où la **mèřkāvāh** vient chercher **ʾĀdām**. Elle range ces textes parmi les *Nistāřōth*, les choses voilées. « Char » serait trop petit ; ==« trône qui se déplace » serait une explication, non un mot==.
+C'est ce sens-là que l'ONT garde dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, où la **mèřkāvāh** vient jusqu'à **ʾĀdām**. « Char » serait trop petit ; ==« trône qui se déplace » serait une explication, non un mot==.
 
 ## D'où nous le savons
 

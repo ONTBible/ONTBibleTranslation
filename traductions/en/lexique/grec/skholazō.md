@@ -15,7 +15,7 @@ The two uses show the two sides. An unclean **řūaḥ** has gone out of an **ʾ
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], for his part, is speaking to married couples. They are not to deprive each other, except by agreement and for a time, “*so that you may* skholasēte *for prayer*” (*1 Corinthians* 7:5). The point is to make yourself free for it.
 
-The Septuagint, the Greek translation, puts it in the mouth of [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], against the sons of [[Yisraʾel|Yisřāʾél]] who want to go and sacrifice (*Exodus* 5:17). The Hebrew says *nirpīm*, slack: in his eyes, lazy people.
+The Septuagint, the Greek translation, puts it in the mouth of [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], against the sons of [[Yisraʾel|YisřāʾÉl]] who want to go and sacrifice (*Exodus* 5:17). The Hebrew says *nirpīm*, slack: in his eyes, lazy people.
 
 ## How we know this
 

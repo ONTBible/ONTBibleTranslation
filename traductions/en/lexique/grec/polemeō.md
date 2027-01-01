@@ -8,7 +8,7 @@
 
 To make war, or to fight a battle: that is (*polemeō* / πολεμέω). In Greek, *polemein* is also said of a simple quarrel with someone.
 
-This verb belongs above all to *Revelation*: six uses out of seven. In the **shāmayim**, [[Mikhaʾel|Mīkhāʾél]] and his **malʾākhīm** fight the dragon (*Revelation* 12:7). In front of the beast, people ask: “*Who can* polemēsai *against it?*” (*Revelation* 13:4). And the rider of the white horse “*judges and* polemei” with **tsədāqāh** (*Revelation* 19:11).
+This verb belongs above all to *Revelation*: six uses out of seven. In the **shāmayim**, [[Mikhaʾel|MīkhāʾÉl]] and his **malʾākhīm** fight the dragon (*Revelation* 12:7). In front of the beast, people ask: “*Who can* polemēsai *against it?*” (*Revelation* 13:4). And the rider of the white horse “*judges and* polemei” with **tsədāqāh** (*Revelation* 19:11).
 
 The Septuagint, the Greek translation of the Hebrew Bible, took it in 34 of the 41 uses compared for (*lāḥam* / לָחַם | *polemeō* / πολεμέω), to fight. In front of the sea, [[Mosheh|Moshèh]] uses this Hebrew verb: “**YHWH** *will fight for you*” (*Exodus* 14:14).
 

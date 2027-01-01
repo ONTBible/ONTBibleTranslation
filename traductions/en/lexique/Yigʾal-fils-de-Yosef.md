@@ -25,7 +25,7 @@ House: [[Yosef-pere-de-Yigʾal|Yōséf]], the father.
 Two other people bear it.
 
 - [[Yigʾal-fils-de-Natan|Yigʾāl, son of Nāthān]]
-- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl, son of Shəmaʿyāh]]
+- [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl, son of ShəmaʿYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · יִגְאָל
 
 Several people bear this name; the number 3008 belongs to all of them.
+
+Nature : personne

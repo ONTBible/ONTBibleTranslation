@@ -1,4 +1,4 @@
-# ʾĔlīʾél, Oberhaupt der Söhne von Ḥèvřōn
+# ʾĔlīʾÉl, Oberhaupt der Söhne von Ḥèvřōn
 
 ## Aussprache
 
@@ -8,23 +8,23 @@
 
 ## Der **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) bedeutet „**ʾÉl** ist Gott“ oder „mein Gott ist **ʾÉl**“.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) bedeutet „**ʾÉl** ist Gott“ oder „mein Gott ist **ʾÉl**“.
 
 ## Die kleinste der sechs Gruppen
 
-Achtzig Männer folgen ʾĔlīʾél (*1. Chronik* 15:9). Das ist wenig neben den zweihundertzwanzig von [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Sie stammen von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] ab, einem Enkel von [[Lewi-fils-de-Yaʿaqov|Léwī]]. So heißt auch die Stadt, in der [[Dawid|Dāwid]] zuerst regierte, aber hier geht es um den Vorfahren. ʾĔlīʾél wird gerufen wie die anderen Oberhäupter und bekommt denselben Befehl: sich absondern, er und seine Brüder, und dann die Lade von **YHWH** hinaufbringen (*1. Chronik* 15:11-12).
+Achtzig Männer folgen ʾĔlīʾÉl (*1. Chronik* 15:9). Das ist wenig neben den zweihundertzwanzig von [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh]]. Sie stammen von [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] ab, einem Enkel von [[Lewi-fils-de-Yaʿaqov|Léwī]]. So heißt auch die Stadt, in der [[Dawid|Dāwid]] zuerst regierte, aber hier geht es um den Vorfahren. ʾĔlīʾÉl wird gerufen wie die anderen Oberhäupter und bekommt denselben Befehl: sich absondern, er und seine Brüder, und dann die Lade von **YHWH** hinaufbringen (*1. Chronik* 15:11-12).
 
 ## Derselbe Name
 
 Sieben weitere Personen tragen ihn.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél aus dem Stamm Mənashshèh]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, Sohn von Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, Sohn von Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř, zusammen mit ʿŌvéd genannt]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, der Maḥăwīm]]
-- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél, das siebte der Oberhäupter von Gād]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, Aufseher unter Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl aus dem Stamm Mənashshèh]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, Sohn von Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, Sohn von Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř, zusammen mit ʿŌvéd genannt]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, der Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾÉl, das siebte der Oberhäupter von Gād]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, Aufseher unter ḤizqiYYāhū]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Sieben weitere Personen tragen ihn.
 — · אֱלִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 447 gehört ihnen allen.
+
+Nature : personne

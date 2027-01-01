@@ -23,3 +23,5 @@ Bilshān goes back from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]], 
 ## Source
 
 1114 · בִּלְשָׁן
+
+Nature : personne

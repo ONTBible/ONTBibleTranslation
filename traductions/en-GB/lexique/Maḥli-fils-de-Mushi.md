@@ -52,3 +52,5 @@ One other person bears it.
 — · מַחְלִי
 
 Several people bear this name; the number 4249 belongs to all of them.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Un dieu penche du bon côté, il est bien disposé : il est (*hileōs* / ἵλεως), « favorable ». Les Grecs le disaient surtout des dieux, parfois des hommes.
 
-La lettre aux Hébreux cite une promesse de [[Yirmeyahu|Yiřməyāhū]] : « *je serai* hileōs *envers leurs injustices, et de leurs* **ḥattāʾth** *je ne me souviendrai plus* » (*Hébreux* 8:12). L'hébreu a ici *ʾèslaḥ*, « je pardonnerai » (*Jérémie* 31:34).
+La lettre aux Hébreux cite une promesse de [[Yirmeyahu|YiřməYāhū]] : « *je serai* hileōs *envers leurs injustices, et de leurs* **ḥattāʾth** *je ne me souviendrai plus* » (*Hébreux* 8:12). L'hébreu a ici *ʾèslaḥ*, « je pardonnerai » (*Jérémie* 31:34).
 
 L'autre emploi surprend. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce qu'il doit souffrir et être tué. [[Kefaʾ|Kéfāʾ]] le prend à part : « Hileōs *à toi, Seigneur ! Non, cela ne t'arrivera pas* » (*Matthieu* 16:22). On sous-entend « qu'**ʾĔlohīm** te soit favorable ». C'est une exclamation : « que cela soit loin de toi ! » La Septante, la traduction grecque, rend ainsi plusieurs fois l'hébreu *ḥālīlāh*, le cri de celui qui repousse une idée, comme dans *2 Samuel* 20:20.
 

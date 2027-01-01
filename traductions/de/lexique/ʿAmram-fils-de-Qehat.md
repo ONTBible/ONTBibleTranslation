@@ -30,13 +30,13 @@ Später werden die Worte, die [[Mosheh|Moshèh]] empfängt, einem Mann verbieten
 
 Seine Nachkommen bilden eine der vier Familien von [[Qehat|Qəhāth]] (*Numeri* 3:27). In der Wüste tragen diese Familien das Kostbarste auf der Schulter: die Lade von **YHWH**, den Tisch, den Leuchter.
 
-[[ʾAharon|ʾAhăřon]] und seine Söhne werden abgesondert, um vor **YHWH** den Weihrauch zu verbrennen und in seinem Namen zu segnen (*1. Chronik* 23:13). Die Söhne von [[Mosheh|Moshèh]] dagegen haben diese Aufgabe nicht: Man zählt sie zum Rest des Stammes [[Lewi|Léwī]]. Einer ihrer Nachkommen, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], bewacht zur Zeit von [[Dawid|Dāwid]] die Schätze (*1. Chronik* 26:24).
+[[ʾAharon|ʾAhăřon]] und seine Söhne werden abgesondert, um vor **YHWH** den Weihrauch zu verbrennen und in seinem Namen zu segnen (*1. Chronik* 23:13). Die Söhne von [[Mosheh|Moshèh]] dagegen haben diese Aufgabe nicht: Man zählt sie zum Rest des Stammes [[Lewi|Léwī]]. Einer ihrer Nachkommen, [[Shevuʾel-fils-de-Gereshom|ShəvūʾÉl]], bewacht zur Zeit von [[Dawid|Dāwid]] die Schätze (*1. Chronik* 26:24).
 
 ## Siehe auch
 
 Das Haus: [[Qehat|Qəhāth]], der Vater.
 
-Die Brüder: [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] und [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]].
+Die Brüder: [[Yitshar|Yitshāř]], [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] und [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]].
 
 Die **ʾishshāh**: [[Yokheved|Yōkhèvèd]].
 
@@ -60,3 +60,5 @@ Eine weitere Person trägt ihn.
 — · עַמְרָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 6019 gehört ihnen allen.
+
+Nature : personne

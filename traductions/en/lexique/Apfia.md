@@ -24,3 +24,5 @@ Her name comes right after that of [[Filemon|Filēmōn]]. She may have been his 
 G682 · Ἀπφία
 
 This name comes to us only from the Greek of the New Testament: Ἀπφία.
+
+Nature : personne

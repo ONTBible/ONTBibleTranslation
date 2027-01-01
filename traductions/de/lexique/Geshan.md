@@ -33,3 +33,5 @@ Die Brüder: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Pelet-fils
 ## Source
 
 1529 · גֵּישָׁן
+
+Nature : personne

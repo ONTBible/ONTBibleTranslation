@@ -14,7 +14,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）へ発とうとしています。Filippos（フィリ゚ッポㇲ）を見つけ、ただこう言います。「*わたしについて来なさい*」（*ヨハネ福音書* 1:43）。Filippos（フィリ゚ッポㇲ）は[[Beit-Tsaida|Bēthsaida]]（ベーㇲ゚サイダ′）の人です。[[Andreas]]（アンㇳ゙レアㇲ′）と[[Kefaʾ|Kéfāʾ]]（ケーファーʾ）の町です。
 
-彼はすぐに[[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）を探しに行きます。[[Mosheh|Moshèh]]（モシェ）と**nəvīʾīm**（ネ˘ヴィーイーㇺ）が書いた人を見つけた、[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）の[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）の息子[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）だ、と彼は言います。[[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）は、[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）から何か良いものが出るだろうかとたずねます。Filippos（フィリ゚ッポㇲ）は言い争いません。「*来て、見なさい*」（*ヨハネ福音書* 1:46）。
+彼はすぐに[[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）を探しに行きます。[[Mosheh|Moshèh]]（モシェ）と**nəvīʾīm**（ネ˘ヴィーイーㇺ）が書いた人を見つけた、[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）の[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）の息子[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）だ、と彼は言います。[[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）は、[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）から何か良いものが出るだろうかとたずねます。Filippos（フィリ゚ッポㇲ）は言い争いません。「*来て、見なさい*」（*ヨハネ福音書* 1:46）。
 
 ## パンの値段
 
@@ -57,3 +57,5 @@ Filippos（フィリ゚ッポㇲ）の名は、十二人の四つの一覧のす
 G5376 · Φίλιππος
 
 この名は、新約聖書のギリシア語からしか伝わっていません：Φίλιππος。
+
+Nature : personne

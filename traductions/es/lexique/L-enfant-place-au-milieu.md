@@ -29,3 +29,5 @@ Ningún relato le atribuye una palabra ni un gesto de rechazo. No se lo ve march
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

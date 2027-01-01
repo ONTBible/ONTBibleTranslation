@@ -30,7 +30,7 @@ So kann man auch jemanden fragen, der über einem steht. [[Dawid|Dāwid]] fragt 
 
 ### Die nicht gefragt hatten
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]], und dort spricht **ʾĔlohīm**: „*Ich ließ mich finden von denen, die mich nicht suchten, ich zeigte mich denen, die mich nicht* eperōtōsin“ (*Römer* 10:20). Der hebräische Vers, *Jesaja* 65:1, enthält beide Verben, *shāʾal* und *dāřash*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]], und dort spricht **ʾĔlohīm**: „*Ich ließ mich finden von denen, die mich nicht suchten, ich zeigte mich denen, die mich nicht* eperōtōsin“ (*Römer* 10:20). Der hebräische Vers, *Jesaja* 65:1, enthält beide Verben, *shāʾal* und *dāřash*.
 
 ## Woher wir das wissen
 

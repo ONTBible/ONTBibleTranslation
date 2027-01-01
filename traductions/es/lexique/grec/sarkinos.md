@@ -13,7 +13,7 @@ Hecho de carne, como una mesa está hecha de madera. El final de la palabra (*sa
 
 ### La piedra y la carne
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] les dice a los corintios que son una carta escrita «*no en tablas de piedra, sino en tablas que son* **lév** sarkinais» (*2 Corintios* 3:3). Aquí la carne vale más que la piedra. [[Yeḥezqeʾl|Yəḥèzqéʾl]] ya oponía las dos materias: el **lév** de piedra que se quita, el **lév** de **bāsāř** que se da (*Ezequiel* 36:26). La Septuaginta escribe ahí *sarkinos*; la emplea muy poco.
+[[Shaʾul-de-Tarsos|Shāʾūl]] les dice a los corintios que son una carta escrita «*no en tablas de piedra, sino en tablas que son* **lév** sarkinais» (*2 Corintios* 3:3). Aquí la carne vale más que la piedra. [[Yeḥezqeʾl|YəḥèzqÉʾl]] ya oponía las dos materias: el **lév** de piedra que se quita, el **lév** de **bāsāř** que se da (*Ezequiel* 36:26). La Septuaginta escribe ahí *sarkinos*; la emplea muy poco.
 
 En otros lugares, la palabra es menos favorable. «*Yo soy* sarkinos, *vendido bajo la* **ḥattāʾth**» (*Romanos* 7:14). Y a los corintios, a quienes se les habla «*como a* sarkinois», se los compara con niños muy pequeños (*1 Corintios* 3:1).
 

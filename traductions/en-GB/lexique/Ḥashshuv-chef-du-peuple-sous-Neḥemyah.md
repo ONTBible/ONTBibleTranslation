@@ -1,4 +1,4 @@
-# Ḥashshūv, leader of the people under Nəḥèmyāh
+# Ḥashshūv, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -16,7 +16,7 @@
 
 ## Men of the work site
 
-Ḥashshūv is the thirty-second of the leaders of the people, beside [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemiah* 10:24 (10:23)).
+Ḥashshūv is the thirty-second of the leaders of the people, beside [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh]] (*Nehemiah* 10:24 (10:23)).
 
 Two men named Ḥashshūv worked on the wall. [[Ḥashshuv-fils-de-Paḥat-Moʾav|One]], of the family of [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], also repaired the Tower of the Ovens (*Nehemiah* 3:11). [[Ḥashshuv-voisin-de-Binyamin|The other]], with [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], repaired the wall in front of their house (*Nehemiah* 3:23). The leader in the document is perhaps one of the two. The text gives no father that would let us check.
 
@@ -39,3 +39,5 @@ Three other people bear it.
 — · חַשּׁוּב
 
 Several people bear this name; the number 2815 belongs to all of them.
+
+Nature : personne

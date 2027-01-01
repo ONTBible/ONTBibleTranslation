@@ -43,3 +43,5 @@
 ## Source
 
 5037 · נָבָל
+
+Nature : personne

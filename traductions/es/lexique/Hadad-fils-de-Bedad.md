@@ -34,7 +34,7 @@ Su casa: [[Bedad|Bədad]], su padre.
 Otras dos personas lo llevan.
 
 - [[Hadad-adversaire-de-Shelomoh|Hădad, adversario de Shəlomoh]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, marido de Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, marido de MəhétavʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -48,3 +48,5 @@ Otras dos personas lo llevan.
 — · הֲדַד
 
 Varias personas llevan este nombre; el número 1908 es el de todas ellas.
+
+Nature : personne

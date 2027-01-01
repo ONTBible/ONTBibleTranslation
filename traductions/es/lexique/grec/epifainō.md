@@ -10,7 +10,7 @@ En el mar, en plena tormenta, el cielo está cerrado: «*ni sol ni estrellas* ep
 
 Los griegos lo emplean también para el enemigo que surge, para un sueño, para un dios que se deja ver.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] anuncia un amanecer venido de lo alto, «*para* epifanai *a los que están sentados en la oscuridad y la sombra de la muerte*» (*Lucas* 1:79). La carta a [[Titos|Titos]] guarda este verbo de luz para algo que no se ve con los ojos: «Epefanē, *en efecto, el favor de* **ʾĔlohīm**, *que libera, para todos los seres humanos*» (*Tito* 2:11).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] anuncia un amanecer venido de lo alto, «*para* epifanai *a los que están sentados en la oscuridad y la sombra de la muerte*» (*Lucas* 1:79). La carta a [[Titos|Titos]] guarda este verbo de luz para algo que no se ve con los ojos: «Epefanē, *en efecto, el favor de* **ʾĔlohīm**, *que libera, para todos los seres humanos*» (*Tito* 2:11).
 
 ## Cómo lo sabemos
 

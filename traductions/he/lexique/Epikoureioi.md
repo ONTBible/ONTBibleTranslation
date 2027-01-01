@@ -37,3 +37,5 @@
 ## Source
 
 G1946 · Ἐπικούρειος
+
+Nature : peuple

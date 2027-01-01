@@ -1,4 +1,4 @@
-# ʾĂmařyāhū, Verteiler in den Städten der kohănīm
+# ʾĂmařYāhū, Verteiler in den Städten der kohănīm
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*ʾĂmařyāhū* / אֲמַרְיָהוּ) bedeutet „Yāhū hat versprochen“, von *ʾāmař*, sagen. Yāhū ist eine Kurzform von **YHWH**.
+(*ʾĂmařYāhū* / אֲמַרְיָהוּ) bedeutet „Yāhū hat versprochen“, von *ʾāmař*, sagen. Yāhū ist eine Kurzform von **YHWH**.
 
 ## Jeder bekommt seinen Teil
 
-Nicht alle **kohănīm** wohnen beim Tempel. Viele leben in ihren eigenen Städten. ʾĂmařyāhū und fünf andere Männer bringen ihnen, was ihnen von den Gaben des Volkes zusteht (*2. Chronik* 31:15). Er ist der fünfte der sechs. Ihr Anführer ist [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], der Torhüter. Ein älterer [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]] war oberster **kohén** gewesen, unter dem **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2. Chronik* 19:11).
+Nicht alle **kohănīm** wohnen beim Tempel. Viele leben in ihren eigenen Städten. ʾĂmařYāhū und fünf andere Männer bringen ihnen, was ihnen von den Gaben des Volkes zusteht (*2. Chronik* 31:15). Er ist der fünfte der sechs. Ihr Anführer ist [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], der Torhüter. Ein älterer [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū]] war oberster **kohén** gewesen, unter dem **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2. Chronik* 19:11).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū, oberster kohén unter Yəhōshāfāt]]
+- [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařYāhū, oberster kohén unter Yəhōshāfāt]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · אֲמַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 568 gehört ihnen allen.
+
+Nature : personne

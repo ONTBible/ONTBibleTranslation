@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Léwī, von Yəhōshāfāt gesandt
+# ShəmaʿYāhū, Léwī, von Yəhōshāfāt gesandt
 
 ## Aussprache
 
@@ -12,11 +12,11 @@
 
 ## Der **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“, von *shāmaʿ*, hören. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“, von *shāmaʿ*, hören. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Von Stadt zu Stadt lehren
 
-[[Yehoshafat|Yəhōshāfāt]] ist seit drei Jahren **mèlèkh** von [[Yehudah|Yəhūdāh]]. Er schickt sechzehn Männer aus, um in seinen Städten zu lehren: fünf **sāřīm**, seine Anführer, dann neun [[Lewi|Ləwiyyim]] und zwei **kohănīm**, die im Heiligtum dienen. Shəmaʿyāhū ist der erste der neun [[Lewi|Ləwiyyim]] (*2. Chronik* 17:8).
+[[Yehoshafat|Yəhōshāfāt]] ist seit drei Jahren **mèlèkh** von [[Yehudah|Yəhūdāh]]. Er schickt sechzehn Männer aus, um in seinen Städten zu lehren: fünf **sāřīm**, seine Anführer, dann neun [[Lewi|Ləwiyyim]] und zwei **kohănīm**, die im Heiligtum dienen. ShəmaʿYāhū ist der erste der neun [[Lewi|Ləwiyyim]] (*2. Chronik* 17:8).
 
 Sie kommen nicht mit leeren Händen. Sie haben „*das Buch der tōřāh von **YHWH***“ bei sich (*2. Chronik* 17:9), seine Unterweisung in schriftlicher Form. Sie machen die Runde durch alle Städte, und sie lehren das Volk.
 
@@ -24,10 +24,10 @@ Sie kommen nicht mit leeren Händen. Sie haben „*das Buch der tōřāh von **Y
 
 Vier weitere Personen tragen ihn.
 
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, Verteiler in den Städten der kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, Bruder von Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, Vater von ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, Vater von Dəlāyāhū]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, Verteiler in den Städten der kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, Bruder von KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, Vater von ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, Vater von DəlāYāhū]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁמַעְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8098 gehört ihnen allen.
+
+Nature : personne

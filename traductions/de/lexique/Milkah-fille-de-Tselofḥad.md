@@ -45,3 +45,5 @@ Eine weitere Person trägt ihn.
 — · מִלְכָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4435 gehört ihnen allen.
+
+Nature : personne

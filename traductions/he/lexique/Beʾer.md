@@ -39,3 +39,5 @@
 ## Source
 
 876 · בְּאֵר
+
+Nature : lieu

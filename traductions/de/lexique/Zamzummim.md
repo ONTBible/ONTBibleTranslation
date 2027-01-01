@@ -23,7 +23,7 @@ Ein einziger Vers nennt sie, und er ==spricht nicht zuerst von ihnen, sondern vo
 
 ### Dreimal derselbe Satz
 
-Der Vers gehört zu einem Abschnitt, der ==dreimal dieselbe Handlung wiederholt==, für drei Nachbarvölker von [[Yisřāʾél]]:
+Der Vers gehört zu einem Abschnitt, der ==dreimal dieselbe Handlung wiederholt==, für drei Nachbarvölker von [[YisřāʾÉl]]:
 
 - [[Mōʾāv]] hat das Land der [[ʾÉmīm]] genommen, denen die [[Moʾav|Mōʾāvīm]] diesen Namen gaben;
 - die Söhne von [[ʿAmmōn]] haben das der Zamzummīm genommen;
@@ -50,3 +50,5 @@ Die ihnen den Namen geben: die Söhne von [[ʿAmmōn]]. Was sie waren: **řəfā
 2157 · זַמְזֻמִּים
 
 Der Name steht im ganzen hebräischen Text nur einmal, in *Deuteronomium* 2:20, und in der Mehrzahl.
+
+Nature : peuple

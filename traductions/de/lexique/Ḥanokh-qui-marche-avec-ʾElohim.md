@@ -25,7 +25,7 @@ Dann kommt der siebte seit dem **ʾĀdām**, und ein Verb zerbricht den Rhythmus
 
 So wandert er dreihundert Jahre. Am Ende verweigert der Text seinen eigenen Kehrvers. Er schreibt nicht *wa-yāmoth*, er starb. Er schreibt ==er war nicht mehr== — (*wə-ʾénènnū* / וְאֵינֶנּוּ), Wort für Wort *und er ist nicht da* —, denn **ʾĔlohīm** hatte ihn genommen (Genesis 5:24). Das Verb ist *lāqaḥ* (*lāqaḥ* / לָקַח), nehmen, mitnehmen.
 
-Der Text sagt weder wohin noch wie. In dieser Liste ==ist er der Einzige, von dem nicht gesagt wird, dass er starb==. Nur ein anderer Mann wird so genommen werden: [[ʾEliyyahu|ʾÉliyyāhū]], mit demselben Verb (2. Könige 2:3), und er fährt im Sturm hinauf (2. Könige 2:11).
+Der Text sagt weder wohin noch wie. In dieser Liste ==ist er der Einzige, von dem nicht gesagt wird, dass er starb==. Nur ein anderer Mann wird so genommen werden: [[ʾEliyyahu|ʾÉliYYāhū]], mit demselben Verb (2. Könige 2:3), und er fährt im Sturm hinauf (2. Könige 2:11).
 
 ## Der Schreiber der Träume
 
@@ -86,3 +86,5 @@ Drei weitere Personen tragen ihn.
 G1802 · Ἑνώχ
 
 Die Wörterbücher geben diesem Namen eine einzige Nummer, 2585, und in der *Genesis* tragen vier Männer diesen Namen. Die Nummer gehört ihnen allen.
+
+Nature : personne

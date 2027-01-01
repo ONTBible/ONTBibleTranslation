@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · יָקִים
 
 Mehrere Personen tragen diesen Namen; die Nummer 3356 gehört ihnen allen.
+
+Nature : personne

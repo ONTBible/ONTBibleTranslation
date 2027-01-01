@@ -13,7 +13,7 @@
 
 In Greek, the adjective first means “scaly, rough”. It was said of a shoreline as well as of skin. Used as a noun, it means the man struck with *lepra*. In the Septuagint, the Greek translation of the Hebrew Bible, it translates the verb (*tsāřaʿ* / צָרַע | *lepros* / λεπρός), to be struck with this ailment, seven times out of seven.
 
-In the synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recalls that there were many *leproi* in [[Yisraʾel|Yisřāʾél]] in the time of [[ʾElishaʿ|ʾĔlīshāʿ]], “*and none of them was made clean, except* [[Naʿaman|Naʿămān]], *the man* from [[ʾAram|ʾĂřām]]” (*Luke* 4:27).
+In the synagogue, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recalls that there were many *leproi* in [[Yisraʾel|YisřāʾÉl]] in the time of [[ʾElishaʿ|ʾĔlīshāʿ]], “*and none of them was made clean, except* [[Naʿaman|Naʿămān]], *the man* from [[ʾAram|ʾĂřām]]” (*Luke* 4:27).
 
 The word can also stay attached to a name. In [[Beit-Anyah|Béth-ʿAnyāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is in the house of “[[Shimʿon-le-lepreux|Shimʿōn]] *the* leprou” (*Matthew* 26:6). The verse does not say whether he still was one.
 

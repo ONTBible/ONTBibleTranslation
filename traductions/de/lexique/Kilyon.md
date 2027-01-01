@@ -37,3 +37,5 @@ Die **ʾishshāh**: [[ʿOrpah|ʿOřpāh]].
 ## Source
 
 3630 · כִּלְיוֹן
+
+Nature : personne

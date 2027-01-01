@@ -13,7 +13,7 @@
 
 ## Treu geblieben
 
-[[Dawid|Dāwid]] ist alt und liegt im Bett. Sein Sohn [[ʾAdoniyyah|ʾĂdoniyyāhū]] lässt sich schon als König behandeln, ohne ihn etwas zu fragen. Der Befehlshaber des Heeres folgt ihm. Da nennt die Erzählung die, die sich weigern: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī und die **gibbōřīm**, die besten Kämpfer von [[Dawid|Dāwid]] (*1. Könige* 1:8).
+[[Dawid|Dāwid]] ist alt und liegt im Bett. Sein Sohn [[ʾAdoniyyah|ʾĂdoniYYāhū]] lässt sich schon als König behandeln, ohne ihn etwas zu fragen. Der Befehlshaber des Heeres folgt ihm. Da nennt die Erzählung die, die sich weigern: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī und die **gibbōřīm**, die besten Kämpfer von [[Dawid|Dāwid]] (*1. Könige* 1:8).
 
 Das ist alles, was man von Řéʿī weiß. Sein Amt wird nicht genannt. Aber sein Name steht auf der Seite, die gewonnen hat, der von [[Shelomoh|Shəlomoh]].
 
@@ -26,3 +26,5 @@ Das ist alles, was man von Řéʿī weiß. Sein Amt wird nicht genannt. Aber sei
 ## Source
 
 7472 · רֵעִי
+
+Nature : personne

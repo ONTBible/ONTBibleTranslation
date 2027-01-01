@@ -31,3 +31,5 @@
 ## Source
 
 5444 · סִבְּכַי
+
+Nature : personne

@@ -42,3 +42,5 @@
 ## Source
 
 6177 · עֲרֹעֵר
+
+Nature : lieu

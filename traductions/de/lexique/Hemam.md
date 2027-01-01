@@ -32,3 +32,5 @@ Der Bruder: [[Ḥorim|Ḥořī]].
 ## Source
 
 1950 · הֵימָם
+
+Nature : personne

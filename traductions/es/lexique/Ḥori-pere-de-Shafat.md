@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · חוֹרִי
 
 Varias personas llevan este nombre; el número 2753 es el de todas ellas.
+
+Nature : personne

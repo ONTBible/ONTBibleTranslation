@@ -1,4 +1,4 @@
-# Ḥăsadyāh
+# ḤăsadYāh
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Ḥăsadyāh* / חֲסַדְיָה). El nombre significa «Yāh es bueno y fiel». Se oye en él la palabra **ḥèsèd**, la bondad que cumple su palabra. *Yāh* es una forma corta de **YHWH**.
+(*ḤăsadYāh* / חֲסַדְיָה). El nombre significa «Yāh es bueno y fiel». Se oye en él la palabra **ḥèsèd**, la bondad que cumple su palabra. *Yāh* es una forma corta de **YHWH**.
 
 ## Dos hermanos, la misma palabra
 
-Ḥăsadyāh es un hijo de [[Zerubbavel|Zəřubbāvèl]], el jefe que trajo de vuelta a cautivos de [[Bavel|Bāvèl]]. Es el cuarto de los cinco hijos nombrados juntos (*1 Crónicas* 3:20). El quinto, justo después de él, se llama [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. El padre puso, pues, la palabra **ḥèsèd** en el nombre de dos muchachos. Nadie más en la Biblia se llama Ḥăsadyāh.
+ḤăsadYāh es un hijo de [[Zerubbavel|Zəřubbāvèl]], el jefe que trajo de vuelta a cautivos de [[Bavel|Bāvèl]]. Es el cuarto de los cinco hijos nombrados juntos (*1 Crónicas* 3:20). El quinto, justo después de él, se llama [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. El padre puso, pues, la palabra **ḥèsèd** en el nombre de dos muchachos. Nadie más en la Biblia se llama ḤăsadYāh.
 
 ## Ver también
 
 Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
 
-Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] y [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥanan
 ## Source
 
 2619 · חֲסַדְיָה
+
+Nature : personne

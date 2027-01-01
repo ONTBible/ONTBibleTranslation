@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · חֵפֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2660 gehört ihnen allen.
+
+Nature : personne

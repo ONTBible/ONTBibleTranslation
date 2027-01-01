@@ -38,3 +38,5 @@ The great city nearby: [[Dammeseq|Dammèsèq]].
 ## Source
 
 2327 · חוֹבָה
+
+Nature : lieu

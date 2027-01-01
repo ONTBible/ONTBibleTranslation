@@ -52,3 +52,5 @@ One other person bears it.
 G3493 · Ναχώρ
 
 The dictionaries give this name a single number, 5152, and two men bear it in *Genesis*. Neither of the two pages has the number, because it refers to one as much as to the other.
+
+Nature : personne

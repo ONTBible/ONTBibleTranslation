@@ -25,7 +25,7 @@
 - [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Zattūʾ（ザットゥーʾ）の一族の人]]
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Bānī（バーニー）の第二の一族の人]]
 - [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yōyāqīm（ヨーヤーʿキーㇺ）の息子]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、倉を受け持つkohén（コヘーン）]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、第十一の組のkohén（コヘーン）]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv（エㇽ゚ヤーシーヴ）、Yəhōḥānān（イェ˘ホーʿハーナーン）の父]]
@@ -42,3 +42,5 @@
 — · אֶלְיָשִׁיב
 
 この名を持つ人は何人もいます。475番は、その全員に共通の番号です。
+
+Nature : personne

@@ -38,3 +38,5 @@
 ## Source
 
 3115 · יוֹכֶבֶד
+
+Nature : personne

@@ -21,7 +21,7 @@ Səthūř is the man sent by the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř
 
 ## See also
 
-House: [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]], the father.
+House: [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl]], the father.
 
 ## How we know this
 
@@ -32,3 +32,5 @@ House: [[Mikhaʾel-pere-de-Setur|Mīkhāʾél]], the father.
 ## Source
 
 5639 · סְתוּר
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## A play on a name
 
-It is a town in the lowland of [[Yehudah|Yəhūdāh]] (*Joshua* 15:44). The **nāvīʾ** [[Mikhah|Mīkhāh]] sees war coming on this region. He takes the towns one by one and draws a misfortune from each name. For this one: “*the houses of ʾAkhzīv will be an* ʾakhzāv *for the kings of [[Yisraʾel|Yisřāʾél]]*” (*Micah* 1:14). They will count on it, and there will be nothing.
+It is a town in the lowland of [[Yehudah|Yəhūdāh]] (*Joshua* 15:44). The **nāvīʾ** [[Mikhah|Mīkhāh]] sees war coming on this region. He takes the towns one by one and draws a misfortune from each name. For this one: “*the houses of ʾAkhzīv will be an* ʾakhzāv *for the kings of [[Yisraʾel|YisřāʾÉl]]*” (*Micah* 1:14). They will count on it, and there will be nothing.
 
 It may be the same town as [[Keziv|Kəzīv]], where [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] was when his son [[Shelah|Shélāh]] was born (*Genesis* 38:5). The two names have the same root.
 
@@ -36,3 +36,5 @@ The **nāvīʾ** who plays on its name: [[Mikhah|Mīkhāh]]. A neighboring town 
 ## Source
 
 392 · אַכְזִיב
+
+Nature : lieu

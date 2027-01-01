@@ -1,4 +1,4 @@
-# Shəfatyāh, Sohn von Dāwid
+# ShəfatYāh, Sohn von Dāwid
 
 ## Aussprache
 
@@ -10,29 +10,29 @@
 
 ## Der **Shém**
 
-(*Shəfatyāh* / שְׁפַטְיָה). Der Name bedeutet „Yāh hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft. *Yāh* ist eine Kurzform von **YHWH**.
+(*ShəfatYāh* / שְׁפַטְיָה). Der Name bedeutet „Yāh hat gerichtet“, in dem Sinn, dass er jemandem Recht verschafft. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Ein unauffälliger Bruder
 
-Shəfatyāh ist der fünfte Sohn von [[Dawid|Dāwid]], geboren in [[Ḥevron|Ḥèvřōn]]. Seine Mutter ist [[ʾAvital|ʾĂvītāl]] (*2. Samuel* 3:4).
+ShəfatYāh ist der fünfte Sohn von [[Dawid|Dāwid]], geboren in [[Ḥevron|Ḥèvřōn]]. Seine Mutter ist [[ʾAvital|ʾĂvītāl]] (*2. Samuel* 3:4).
 
-Drei seiner älteren Brüder haben eine gewaltsame Geschichte: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] wird ermordet, [[ʾAvshalom|ʾAvshālōm]] erhebt sich, [[ʾAdoniyyah|ʾĂdoniyyāhū]] beansprucht den Thron. Von Shəfatyāh erzählt der Text nichts. Vielleicht war er bei dem Fest, zu dem [[ʾAdoniyyah|ʾĂdoniyyāhū]] „*alle seine Brüder, die Söhne des **mèlèkh***“ einlud (*1. Könige* 1:9). Aber sein Name steht dort nicht.
+Drei seiner älteren Brüder haben eine gewaltsame Geschichte: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] wird ermordet, [[ʾAvshalom|ʾAvshālōm]] erhebt sich, [[ʾAdoniyyah|ʾĂdoniYYāhū]] beansprucht den Thron. Von ShəfatYāh erzählt der Text nichts. Vielleicht war er bei dem Fest, zu dem [[ʾAdoniyyah|ʾĂdoniYYāhū]] „*alle seine Brüder, die Söhne des **mèlèkh***“ einlud (*1. Könige* 1:9). Aber sein Name steht dort nicht.
 
 ## Siehe auch
 
 Die Eltern: [[Dawid|Dāwid]], der Vater, und [[ʾAvital|ʾĂvītāl]], die Mutter.
 
-Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
+Die Geschwister: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]], [[Nefeg-fils-de-Dawid|Nèfèg]] und andere.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh, Vorfahr von 372 zurückgekehrten Männern]]
-- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh, Vorfahr von Dienern von Shəlomoh]]
-- [[Shefatyah-fils-de-Mahalalʾel|Shəfatyāh, Sohn von Mahălalʾél]]
-- [[Shefatyah-fils-de-Mattan|Shəfatyāh, Sohn von Mattān]]
-- [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh, Sohn von Řəʿūʾél]]
+- [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh, Vorfahr von 372 zurückgekehrten Männern]]
+- [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|ShəfatYāh, Vorfahr von Dienern von Shəlomoh]]
+- [[Shefatyah-fils-de-Mahalalʾel|ShəfatYāh, Sohn von MahălalʾÉl]]
+- [[Shefatyah-fils-de-Mattan|ShəfatYāh, Sohn von Mattān]]
+- [[Shefatyah-fils-de-Reʿuʾel|ShəfatYāh, Sohn von ŘəʿūʾÉl]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · שְׁפַטְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8203 gehört ihnen allen.
+
+Nature : personne

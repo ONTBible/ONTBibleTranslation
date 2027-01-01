@@ -27,3 +27,5 @@ Sallū comes home from [[Bavel|Bāvèl]] with the first exiles. He is the leader
 — · סַלּוּ
 
 Several people bear this name; the number 5543 belongs to all of them.
+
+Nature : personne

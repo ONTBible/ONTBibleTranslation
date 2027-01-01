@@ -44,3 +44,5 @@ Une autre personne le porte.
 — · אַסִּיר
 
 Plusieurs personnes portent ce nom ; le numéro 617 est le leur à toutes.
+
+Nature : personne

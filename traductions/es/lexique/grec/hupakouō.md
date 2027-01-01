@@ -20,7 +20,7 @@ De ahí, «obedecer». ==Oír la llamada y responder a ella son un solo gesto.==
 
 Es también lo que hace el hebreo. En la Septuaginta, la traducción griega de la Biblia hebrea, *hupakouō* traduce sobre todo (*shāmaʿ* / שָׁמַע | *hupakouō* / ὑπακούω): 18 de los 25 usos comparados. *Shāmaʿ* significa oír, comprender y obedecer. El hijo rebelde del *Deuteronomio* es el que «*no escucha la voz de su padre ni la voz de su madre*» (*Deuteronomio* 21:18). Sus oídos están bien; no hace nada de lo que oye.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] acerca el verbo a un nombre de la misma familia, *akoē*, «lo que se oye»: «*no todos* hupēkousan *a la buena noticia*», y luego cita a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*¿quién confió en lo que hemos hecho oír?*» (*Romanos* 10:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] acerca el verbo a un nombre de la misma familia, *akoē*, «lo que se oye»: «*no todos* hupēkousan *a la buena noticia*», y luego cita a [[Yeshaʿyahu|YəshaʿYāhū]]: «*¿quién confió en lo que hemos hecho oír?*» (*Romanos* 10:16).
 
 ### Quién responde
 

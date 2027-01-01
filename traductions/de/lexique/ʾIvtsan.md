@@ -15,7 +15,7 @@
 
 ## Dreißig Söhne, dreißig Töchter
 
-ʾIvtsān richtet [[Yisraʾel|Yisřāʾél]] nach [[Yiftaḥ|Yiftāḥ]], sieben Jahre lang. Er ist aus Béth Lèḥèm (*Richter* 12:8). Das Buch behält vor allem seine große Familie in Erinnerung.
+ʾIvtsān richtet [[Yisraʾel|YisřāʾÉl]] nach [[Yiftaḥ|Yiftāḥ]], sieben Jahre lang. Er ist aus Béth Lèḥèm (*Richter* 12:8). Das Buch behält vor allem seine große Familie in Erinnerung.
 
 ==Er hat dreißig Söhne und dreißig Töchter.== Er verheiratet seine Töchter nach draußen und holt von draußen dreißig Mädchen für seine Söhne (*Richter* 12:9). So sind viele Familien mit seiner verbunden. Der Text sagt nicht, ob „draußen“ außerhalb seiner Sippe oder außerhalb seines Stammes heißt. Er wird in seiner Stadt begraben.
 
@@ -28,3 +28,5 @@
 ## Source
 
 78 · אִבְצָן
+
+Nature : personne

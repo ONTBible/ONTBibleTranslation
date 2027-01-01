@@ -1,4 +1,4 @@
-# Shèlèmyāh, Vater von Yəhūkhal
+# ShèlèmYāh, Vater von Yəhūkhal
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) verbindet *Yāh*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Man ist sich über die genaue Bedeutung nicht sicher.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) verbindet *Yāh*, eine Kurzform von **YHWH**, und wohl *shèlèm*, das Dankmahl, das man **YHWH** darbringt. Man ist sich über die genaue Bedeutung nicht sicher.
 
-## Sein Sohn bei Yiřməyāhū
+## Sein Sohn bei YiřməYāhū
 
-Shèlèmyāh hat einen Sohn im Dienst des **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]: [[Yehukhal|Yəhūkhal]]. Man schickt diesen Sohn zuerst, um [[Yirmeyahu|Yiřməyāhū]] zu bitten, für die Stadt zu beten (*Jeremia* 37:3). Danach kommt er unter denen wieder vor, die ihn töten lassen wollen (*Jeremia* 38:1).
+ShèlèmYāh hat einen Sohn im Dienst des **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]: [[Yehukhal|Yəhūkhal]]. Man schickt diesen Sohn zuerst, um [[Yirmeyahu|YiřməYāhū]] zu bitten, für die Stadt zu beten (*Jeremia* 37:3). Danach kommt er unter denen wieder vor, die ihn töten lassen wollen (*Jeremia* 38:1).
 
-In Kapitel 37 ist auch der Offizier, der [[Yirmeyahu|Yiřməyāhū]] festnimmt, Sohn eines [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. Dieser [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] wird als Sohn von [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]] vorgestellt, und der Text sagt nicht, dass es derselbe Mann ist.
+In Kapitel 37 ist auch der Offizier, der [[Yirmeyahu|YiřməYāhū]] festnimmt, Sohn eines [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]]. Dieser [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]] wird als Sohn von [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]] vorgestellt, und der Text sagt nicht, dass es derselbe Mann ist.
 
 ## Siehe auch
 
@@ -26,10 +26,10 @@ Der Sohn: [[Yehukhal|Yəhūkhal]].
 
 Vier weitere Personen tragen ihn.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh aus der zweiten Familie von Bānī]]
-- [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh, Sohn von Ḥănanyāh]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, der kohén, Hüter der Vorratskammern]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, Vater von Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh aus der zweiten Familie von Bānī]]
+- [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh, Sohn von ḤănanYāh]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, der kohén, Hüter der Vorratskammern]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, Vater von ḤănanYāh]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Vier weitere Personen tragen ihn.
 — · שֶׁלֶמְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8018 gehört ihnen allen.
+
+Nature : personne

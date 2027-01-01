@@ -36,3 +36,5 @@ His house: [[Yoqtān]] his father, [[ʿÉvèř]] his grandfather. The best-known
 ## Source
 
 2700 · חֲצַרְמָוֶת
+
+Nature : personne · lieu

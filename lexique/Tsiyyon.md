@@ -32,7 +32,7 @@ Le psaume prend donc ==le nom de la montagne du dieu voisin==, et il le donne au
 
 ### Le nom qu'on chante loin d'elle
 
-Le nom n'est ==pas une seule fois dans la *Tōřāh*==. Il vit dans les psaumes, chez les **nəvīʾīm** — quarante-six fois chez [[Yeshaʿyahu|Yəshaʿyāhū]] — et dans les *Lamentations*, où il revient quinze fois sur une ville en ruine.
+Le nom n'est ==pas une seule fois dans la *Tōřāh*==. Il vit dans les psaumes, chez les **nəvīʾīm** — quarante-six fois chez [[Yeshaʿyahu|YəshaʿYāhū]] — et dans les *Lamentations*, où il revient quinze fois sur une ville en ruine.
 
 Et il survit à l'exil comme un chant qu'on refuse : « *au bord des fleuves de* [[Bāvèl]]… *nous pleurions en nous souvenant de Tsiyyōn* ». Les vainqueurs demandent : « *chantez-nous un des chants de Tsiyyōn* » (*Psaumes* 137:1-3).
 
@@ -64,3 +64,5 @@ Celui qui la prend : [[Dāwid]]. Ceux qui la tenaient : les [[Yevousi|Yəvūsī]
 
 6726 · צִיּוֹן
 G4622 · Σιών
+
+Nature : lieu

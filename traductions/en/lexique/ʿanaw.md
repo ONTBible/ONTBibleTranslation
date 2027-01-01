@@ -31,7 +31,7 @@ The ONT keeps this image. Someone who stays bent down ==does not rear up to defe
 - “*The **ʿănāwīm** will add joy in **YHWH***” (*Isaiah* 29:19).
 - “**YHWH** *has anointed me to carry the announcement to the **ʿănāwīm***” (*Isaiah* 61:1).
 
-These are the people whom the powerful push off the road (*Amos* 2:7). And the king who is coming, says [[Yeshaʿyahu|Yəshaʿyāhū]], “*will decide with uprightness for the **ʿănāwīm** of the land*” (*Isaiah* 11:4).
+These are the people whom the powerful push off the road (*Amos* 2:7). And the king who is coming, says [[Yeshaʿyahu|YəshaʿYāhū]], “*will decide with uprightness for the **ʿănāwīm** of the land*” (*Isaiah* 11:4).
 
 ## Poor or humble?
 
@@ -56,7 +56,7 @@ English has to choose. “Poor” is a misfortune, and “humble” is a virtue.
 
 ## Formes
 
-ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+ʿanaw · ʿanayw
 
 ## Source
 

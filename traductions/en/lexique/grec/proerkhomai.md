@@ -19,7 +19,7 @@ The distance can be measured. Having come out of prison behind the **malʾākh**
 
 The verb also says that someone goes ahead. A crowd runs on foot and arrives before the boat: “proēlthon *before them*” (*Mark* 6:33). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *walks in front of* those who are coming to arrest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luke* 22:47).
 
-A **malʾākh** announces to [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] what his son will do: “*he* proeleusetai *before him, with the* **řūaḥ** *and the power of* [[ʾEliyyahu|ʾÉliyyāhū]]” (*Luke* 1:17). Here, the one who walks in front prepares the way.
+A **malʾākh** announces to [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] what his son will do: “*he* proeleusetai *before him, with the* **řūaḥ** *and the power of* [[ʾEliyyahu|ʾÉliYYāhū]]” (*Luke* 1:17). Here, the one who walks in front prepares the way.
 
 ## How we know this
 

@@ -36,3 +36,5 @@
 ## Source
 
 6871 · צְרוּעָה
+
+Nature : personne

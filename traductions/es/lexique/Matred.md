@@ -13,15 +13,15 @@
 
 ## La madre de la reina
 
-El octavo rey de [[ʾEdom|ʾĔdōm]] tiene una **ʾishshāh** de la que el texto da todo el origen: «[[Mehetavʾel-fille-de-Matred|Məhétavʾél]]*, hija de Matřéd, hija de [[Me-Zahav|Mé Zāhāv]]*» (*Génesis* 36:39; *1 Crónicas* 1:50).
+El octavo rey de [[ʾEdom|ʾĔdōm]] tiene una **ʾishshāh** de la que el texto da todo el origen: «[[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]]*, hija de Matřéd, hija de [[Me-Zahav|Mé Zāhāv]]*» (*Génesis* 36:39; *1 Crónicas* 1:50).
 
-De ordinario se nombra a alguien por su padre. Aquí, a [[Mehetavʾel-fille-de-Matred|Məhétavʾél]] se la presenta por Matřéd, su madre. Al marido de Matřéd no se lo nombra. Esta mujer debía de ser conocida, ella o su familia; el texto no explica por qué.
+De ordinario se nombra a alguien por su padre. Aquí, a [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]] se la presenta por Matřéd, su madre. Al marido de Matřéd no se lo nombra. Esta mujer debía de ser conocida, ella o su familia; el texto no explica por qué.
 
 ## Ver también
 
 Su casa: [[Me-Zahav|Mé Zāhāv]], su padre.
 
-Su hija: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
+Su hija: [[Mehetavʾel-fille-de-Matred|MəhétavʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Su hija: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]].
 ## Source
 
 4308 · מַטְרֵד
+
+Nature : personne

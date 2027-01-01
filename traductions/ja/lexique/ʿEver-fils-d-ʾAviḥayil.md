@@ -22,7 +22,7 @@
 
 家：父[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（ア˘ヴィーʿハイィㇽ゚）。
 
-兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）。
+兄弟：[[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（ミーッハーエーㇽ゚）、[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]（シェヴァʿァ）、[[Yoray|Yōřay]]（ヨーラィ）、[[Yaʿkan|Yaʿkān]]（ヤʿァカーン）、[[Ziaʿ|Zīaʿ]]（ズィーァʿ）。
 
 ## 同じ名の人
 
@@ -44,3 +44,5 @@
 — · עֵבֶר
 
 この名を持つ人は何人もいます。5677番は、その全員に共通の番号です。
+
+Nature : personne

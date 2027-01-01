@@ -33,3 +33,5 @@
 ## Source
 
 7220 · רֹאשׁ
+
+Nature : personne

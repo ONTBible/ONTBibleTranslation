@@ -29,9 +29,9 @@ The verb is not tender in itself. At [[Sedom|Sədom]], the men who surround the 
 
 ## To know is also to choose
 
-**YHWH** says of [[ʾAvraham|ʾAvřāhām]]: “*I have known him, so that he may command his sons… to keep the way of **YHWH***” (Genesis 18:19). He says to [[Yisraʾel|Yisřāʾél]]: “*you alone have I known, among all the families of the **ʾădāmāh***” (Amos 3:2). He is not saying that the others are unknown to him. ==He has bound himself to these.==
+**YHWH** says of [[ʾAvraham|ʾAvřāhām]]: “*I have known him, so that he may command his sons… to keep the way of **YHWH***” (Genesis 18:19). He says to [[Yisraʾel|YisřāʾÉl]]: “*you alone have I known, among all the families of the **ʾădāmāh***” (Amos 3:2). He is not saying that the others are unknown to him. ==He has bound himself to these.==
 
-And before [[Yirmeyahu|Yiřməyāhū]] was born: “*before I shaped you in the womb, I knew you*” (Jeremiah 1:5).
+And before [[Yirmeyahu|YiřməYāhū]] was born: “*before I shaped you in the womb, I knew you*” (Jeremiah 1:5).
 
 ## And the tree?
 
@@ -45,7 +45,7 @@ As soon as the fruit is eaten, the verb comes back: “*and they knew that they 
 
 ## The most beautiful answer
 
-In front of the valley full of bones, **YHWH** asks [[Yeḥezqeʾl|Yəḥèzqéʾl]] whether these bones can live again. He says neither yes nor no. He says: “***ʾĂdonāy YHWH**, you, you know*” (Ezekiel 37:3).
+In front of the valley full of bones, **YHWH** asks [[Yeḥezqeʾl|YəḥèzqÉʾl]] whether these bones can live again. He says neither yes nor no. He says: “***ʾĂdonāy YHWH**, you, you know*” (Ezekiel 37:3).
 
 ## How we know this
 

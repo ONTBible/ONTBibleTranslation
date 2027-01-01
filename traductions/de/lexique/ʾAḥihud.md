@@ -32,3 +32,5 @@ Das Haus: [[Shelomi|Shəlomī]], der Vater.
 ## Source
 
 282 · אֲחִיהוּד
+
+Nature : personne

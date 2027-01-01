@@ -40,3 +40,5 @@ Three other people bear it.
 — · אֱלִיפֶלֶט
 
 Several people bear this name; the number 467 belongs to all of them.
+
+Nature : personne

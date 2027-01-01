@@ -26,3 +26,5 @@ Diese Leute sind vielleicht ihre Knechte oder ihre Familie. Khloē war bekannt g
 G5514 · Χλόη
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Χλόη.
+
+Nature : personne

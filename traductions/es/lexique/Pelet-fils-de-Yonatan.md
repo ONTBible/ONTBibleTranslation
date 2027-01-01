@@ -12,7 +12,7 @@
 
 ## Un nombre ya leído en el desierto
 
-Pèlèth es el mayor de los dos hijos de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], en la familia de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:33).
+Pèlèth es el mayor de los dos hijos de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], en la familia de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Crónicas* 2:33).
 
 A otro [[Pelet-pere-de-ʾOn|Pèlèth]] se lo cita en los *Números*. Es de la tribu de [[Reʾuven|Řəʾūvén]], y su hijo [[ʾOn|ʾŌn]] se alza contra [[Mosheh|Moshèh]] con [[Qoraḥ|Qořaḥ]] (*Números* 16:1). Los dos hombres solo tienen en común el nombre. De este, la lista no cuenta nada.
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · פֶּלֶת
 
 Varias personas llevan este nombre; el número 6431 es el de todas ellas.
+
+Nature : personne

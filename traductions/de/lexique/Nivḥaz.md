@@ -35,3 +35,5 @@ Der Gott, der mit ihm genannt wird: [[Tartaq|Tařtāq]]. Ihre Leute: die von [[�
 ## Source
 
 5026 · נִבְחַז
+
+Nature : dieu

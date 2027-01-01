@@ -47,3 +47,5 @@
 ## Source
 
 6430 · פְּלִשְׁתִּים
+
+Nature : peuple

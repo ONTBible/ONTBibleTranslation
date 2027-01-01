@@ -13,7 +13,7 @@
 
 ## Un cántaro célebre
 
-**YHWH** envía un día a [[Yirmeyahu|Yiřməyāhū]] a comprar una *baqbuq* de barro cocido en casa del alfarero. Debe romperla delante de los ancianos (*Jeremías* 19:1 y 19:10). Baqbūq, en cambio, es un hombre. Su familia sirve en el templo y vuelve de [[Bavel|Bāvèl]]. La lista la nombra justo antes de la de [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51; *Nehemías* 7:53). ¿Por qué lo llamaron «cántaro»? El texto no lo dice.
+**YHWH** envía un día a [[Yirmeyahu|YiřməYāhū]] a comprar una *baqbuq* de barro cocido en casa del alfarero. Debe romperla delante de los ancianos (*Jeremías* 19:1 y 19:10). Baqbūq, en cambio, es un hombre. Su familia sirve en el templo y vuelve de [[Bavel|Bāvèl]]. La lista la nombra justo antes de la de [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51; *Nehemías* 7:53). ¿Por qué lo llamaron «cántaro»? El texto no lo dice.
 
 ## Cómo lo sabemos
 
@@ -24,3 +24,5 @@
 ## Source
 
 1227 · בַּקְבּוּק
+
+Nature : personne

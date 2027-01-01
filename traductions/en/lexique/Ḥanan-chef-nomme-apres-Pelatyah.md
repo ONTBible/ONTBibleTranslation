@@ -1,4 +1,4 @@
-# Ḥānān, leader named after Pəlatyāh
+# Ḥānān, leader named after PəlatYāh
 
 ## Pronunciation
 
@@ -13,7 +13,7 @@
 
 ## Three Ḥānāns on one document
 
-Ḥānān is written three times among those who seal the pledge. [[Ḥanan-qui-explique-la-torah|The first]] is a man of [[Lewi|Léwī]] (*Nehemiah* 10:11 (10:10)). The other two are leaders of the people. This one is between [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] and [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemiah* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|The other]] comes four verses further on.
+Ḥānān is written three times among those who seal the pledge. [[Ḥanan-qui-explique-la-torah|The first]] is a man of [[Lewi|Léwī]] (*Nehemiah* 10:11 (10:10)). The other two are leaders of the people. This one is between [[Pelatyah-chef-du-peuple-sous-Neḥemyah|PəlatYāh]] and [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh]] (*Nehemiah* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|The other]] comes four verses further on.
 
 We know neither whose son he is, nor which family he leads.
 
@@ -26,7 +26,7 @@ Nine other people bear it.
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, child of Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, son of ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, son of Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, son of Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, who explains the tōřāh]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān, who signs before ʿĀnān]]
@@ -42,3 +42,5 @@ Nine other people bear it.
 — · חָנָן
 
 Several people bear this name; the number 2605 belongs to all of them.
+
+Nature : personne

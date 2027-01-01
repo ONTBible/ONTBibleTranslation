@@ -1,4 +1,4 @@
-# ʾĂḥiyyāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）
+# ʾĂḥiYYāh（阿˘希伊雅¯°），Pəlonī（珀罗尼¯）
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂḥiyyāh* / אֲחִיָּה）（阿˘希伊雅¯°）的意思是“Yāh 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
+（*ʾĂḥiYYāh* / אֲחִיָּה）（阿˘希伊雅¯°）的意思是“Yāh 的兄弟”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## Pəlonī（珀罗尼¯）人
 
-ʾĂḥiyyāh（阿˘希伊雅¯°）为 [[Dawid|Dāwid]]（达¯威德）打仗。有一份名单，写的是帮助 [[Dawid|Dāwid]]（达¯威德）作王的勇士，他也在上面。跟着他名字的只有一个词：“[[Peloni|Pəlonī]]（珀罗尼¯）*人*”（*历代志上* 11:36）。这是一个地名或者一个家族的名字，到底是哪一种，现在已经不知道了。
+ʾĂḥiYYāh（阿˘希伊雅¯°）为 [[Dawid|Dāwid]]（达¯威德）打仗。有一份名单，写的是帮助 [[Dawid|Dāwid]]（达¯威德）作王的勇士，他也在上面。跟着他名字的只有一个词：“[[Peloni|Pəlonī]]（珀罗尼¯）*人*”（*历代志上* 11:36）。这是一个地名或者一个家族的名字，到底是哪一种，现在已经不知道了。
 
 名单上还有一个人，[[Ḥelets-le-Peloni|Ḥèlèts]]（鹤列茨），也带着同样的称呼（*历代志上* 11:27）。两个人也许来自同一个地方。希伯来文里有个非常相近的词，意思是“某某人”，就是不说出名字的那个人。
 
@@ -23,14 +23,14 @@
 
 另有八个人也叫这个名字。
 
-- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiyyāh（阿˘希伊雅¯°）]]
-- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh（阿˘希伊雅¯°），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
-- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
-- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子]]
-- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh（阿˘希伊雅¯°），Yəřaḥməʾél（耶喇合默埃勒）的儿子]]
-- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh（阿˘希伊雅¯°），看守宝库的人]]
-- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
-- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
+- [[ʾAḥiyyah|Shiloh（席罗°）的 ʾĂḥiYYāh（阿˘希伊雅¯°）]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh（阿˘希伊雅¯°），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh（阿˘希伊雅¯°），ʾÉhūd（埃胡¯德）的儿子]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh（阿˘希伊雅¯°），ʾĂḥitūv（阿˘希图¯弗）的儿子]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh（阿˘希伊雅¯°），YəřaḥməʾÉl（耶喇合默埃勒）的儿子]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiYYāh（阿˘希伊雅¯°），看守宝库的人]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiYYāh（阿˘希伊雅¯°），Baʿshāʾ（巴鄂沙¯′）的父亲]]
+- [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh（阿˘希伊雅¯°），Shəlomoh（舍罗摩°）的文士]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · אֲחִיָּה
 
 叫这个名字的不止一个人；编号 281 是他们共用的。
+
+Nature : personne

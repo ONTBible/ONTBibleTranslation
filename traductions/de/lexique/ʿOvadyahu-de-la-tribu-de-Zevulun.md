@@ -1,4 +1,4 @@
-# ʿOvadyāhū aus dem Stamm Zəvūlun
+# ʿOvadYāhū aus dem Stamm Zəvūlun
 
 ## Aussprache
 
@@ -11,22 +11,22 @@
 
 ## Der **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ) bedeutet „Knecht von Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ) bedeutet „Knecht von Yāhū“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Vater eines Oberhaupts
 
-ʿOvadyāhū gehört zum Stamm [[Zevulun|Zəvūlun]]. Sein Sohn [[Yishmaʿyahu|Yishmaʿyāhū]] leitet ihn zur Zeit von [[Dawid|Dāwid]] (*1. Chronik* 27:19). Der Vater wird nur genannt, um zu sagen, wessen Sohn das Oberhaupt ist. Später wird ein anderer [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] sich um das Haus des **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] kümmern und hundert **nəvīʾīm** in Höhlen verstecken, um ihnen das Leben zu retten (*1. Könige* 18:4).
+ʿOvadYāhū gehört zum Stamm [[Zevulun|Zəvūlun]]. Sein Sohn [[Yishmaʿyahu|YishmaʿYāhū]] leitet ihn zur Zeit von [[Dawid|Dāwid]] (*1. Chronik* 27:19). Der Vater wird nur genannt, um zu sagen, wessen Sohn das Oberhaupt ist. Später wird ein anderer [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū]] sich um das Haus des **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] kümmern und hundert **nəvīʾīm** in Höhlen verstecken, um ihnen das Leben zu retten (*1. Könige* 18:4).
 
 ## Siehe auch
 
-Der Sohn: [[Yishmaʿyahu|Yishmaʿyāhū]].
+Der Sohn: [[Yishmaʿyahu|YishmaʿYāhū]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū, Verwalter von ʾAḥʾāv]]
-- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū, Aufseher der Bauarbeiten am Tempel]]
+- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū, Verwalter von ʾAḥʾāv]]
+- [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadYāhū, Aufseher der Bauarbeiten am Tempel]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · עֹבַדְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5662 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Shèlèmyāh, fils de Ḥănanyāh
+# ShèlèmYāh, fils de ḤănanYāh
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Shèlèmyāh* / שֶׁלֶמְיָה) unit *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact est discuté.
+(*ShèlèmYāh* / שֶׁלֶמְיָה) unit *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact est discuté.
 
 ## Entre un grand-père et un garde
 
-Shèlèmyāh est nommé dans la présentation de son fils [[Yirʾiyyayh|Yiřʾiyyāyh]], l'officier de garde à la porte de [[Binyamin|Binyāmin]] (*Jérémie* 37:13). C'est ce fils qui prend [[Yirmeyahu|Yiřməyāhū]] pour un traître et l'arrête.
+ShèlèmYāh est nommé dans la présentation de son fils [[Yirʾiyyayh|Yiřʾiyyāyh]], l'officier de garde à la porte de [[Binyamin|Binyāmin]] (*Jérémie* 37:13). C'est ce fils qui prend [[Yirmeyahu|YiřməYāhū]] pour un traître et l'arrête.
 
-[[Yerushalayim|Yəřūshālayim]] comptait alors plusieurs hommes de ce nom. Le texte ajoute donc le grand-père, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], pour qu'on sache duquel il parle.
+[[Yerushalayim|Yəřūshālayim]] comptait alors plusieurs hommes de ce nom. Le texte ajoute donc le grand-père, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]], pour qu'on sache duquel il parle.
 
 ## Voir aussi
 
-Sa maison : [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]] son père.
+Sa maison : [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh]] son père.
 
 Son fils : [[Yirʾiyyayh|Yiřʾiyyāyh]].
 
@@ -28,10 +28,10 @@ Son fils : [[Yirʾiyyayh|Yiřʾiyyāyh]].
 
 Quatre autres personnes le portent.
 
-- [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh de la seconde famille de Bānī]]
-- [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh, le kohén gardien des réserves]]
-- [[Shelemyah-pere-de-Yehukhal|Shèlèmyāh, père de Yəhūkhal]]
-- [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh, père de Ḥănanyāh]]
+- [[Shelemyah-de-la-seconde-famille-de-Bani|ShèlèmYāh de la seconde famille de Bānī]]
+- [[Shelemyah-le-kohen-gardien-des-reserves|ShèlèmYāh, le kohén gardien des réserves]]
+- [[Shelemyah-pere-de-Yehukhal|ShèlèmYāh, père de Yəhūkhal]]
+- [[Shelemyah-pere-de-Ḥananyah|ShèlèmYāh, père de ḤănanYāh]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Quatre autres personnes le portent.
 — · שֶׁלֶמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 8018 est le leur à toutes.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 El verbo *trekhō* significa «correr»: la (*trokhos* / τροχός) es la rueda, la que corre. Rueda de carro, torno de alfarero, aro de niño, rueda de suplicio: el griego las llama a todas así.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 21 usos de 25 traducen (*ʾōfān* / אוֹפָן | *trokhos* / τροχός), la palabra de las ruedas que ve [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ezequiel* 1:16).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 21 usos de 25 traducen (*ʾōfān* / אוֹפָן | *trokhos* / τροχός), la palabra de las ruedas que ve [[Yeḥezqeʾl|YəḥèzqÉʾl]] (*Ezequiel* 1:16).
 
 La lengua, escribe [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], «*incendia la* trokhon *de la* geneseōs» (*Santiago* 3:6). *Genesis* dice el nacimiento, la existencia. Se entiende el curso de una vida, o el círculo de todo lo que nace.
 

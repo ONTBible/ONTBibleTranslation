@@ -33,3 +33,5 @@
 ## Source
 
 2732 · חֲרָדָה
+
+Nature : lieu

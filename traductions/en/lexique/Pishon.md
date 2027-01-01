@@ -47,3 +47,5 @@ The land it goes around: [[Ḥăwīlāh]].
 ## Source
 
 6376 · פִּישׁוֹן
+
+Nature : lieu

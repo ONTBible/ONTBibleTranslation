@@ -38,3 +38,5 @@ Children: [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] and [[Miryam-sœur-de-Mosh
 ## Source
 
 3115 · יוֹכֶבֶד
+
+Nature : personne

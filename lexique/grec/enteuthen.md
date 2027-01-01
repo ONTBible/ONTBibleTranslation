@@ -17,7 +17,7 @@ Répété, il montre les deux côtés. On crucifie [[Yeshuaʿ-de-Natsrat|Yéshū
 
 ### L'hébreu fait de même
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'adverbe rend surtout deux petits mots hébreux : (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), « ceci », 44 fois sur 82, et *poh*, « ici », 33 fois. Pour partir d'ici, l'hébreu dit « de ceci ». ==L'hébreu redouble lui aussi== pour dire les deux côtés. À la porte du Temple que décrit [[Yeḥezqeʾl|Yəḥèzqéʾl]], les chambres sont trois d'un côté, trois de l'autre : *mi-poh* et *mi-poh*, « d'ici et d'ici » (*Ézéchiel* 40:10).
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'adverbe rend surtout deux petits mots hébreux : (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), « ceci », 44 fois sur 82, et *poh*, « ici », 33 fois. Pour partir d'ici, l'hébreu dit « de ceci ». ==L'hébreu redouble lui aussi== pour dire les deux côtés. À la porte du Temple que décrit [[Yeḥezqeʾl|YəḥèzqÉʾl]], les chambres sont trois d'un côté, trois de l'autre : *mi-poh* et *mi-poh*, « d'ici et d'ici » (*Ézéchiel* 40:10).
 
 ### D'où vient une chose
 

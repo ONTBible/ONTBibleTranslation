@@ -27,3 +27,5 @@ Después de la derrota, lo sacan de la cueva de [[Maqqedah|Maqqédāh]] con los 
 ## Source
 
 6502 · פִּרְאָם
+
+Nature : personne

@@ -49,3 +49,4 @@ apokrufos · apokruphos · apokryphos · apokrufon · apokrufoi
 
 G614 · ἀπόκρυφος
 Thème : pensée et désir
+

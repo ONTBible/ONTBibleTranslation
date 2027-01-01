@@ -13,7 +13,7 @@
 
 ## Zikhřī（济赫哩¯）、Zavdī（扎弗迪¯），还是 Zakkūř（扎克库¯尔）
 
-Zikhřī（济赫哩¯）是 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（玛特塔恩雅¯°）的祖父；[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（玛特塔恩雅¯°）是 [[Lewi|Léwī]]（莱威¯）族的人，从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，由他领头唱起赞美。*历代志上* 9:15 写的是“[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（阿¯萨¯夫）*的儿子 Zikhřī*（济赫哩¯）”。同一个位置，*尼希米记* 11:17 写的是 Zavdī（扎弗迪¯）。在希伯来文里，这两个名字非常像：זכרי 和 זבדי。抄写的人可能看混了。
+Zikhřī（济赫哩¯）是 [[Mattanyah-qui-entonne-la-louange|MattanYāh]]（玛特塔恩雅¯°）的祖父；[[Mattanyah-qui-entonne-la-louange|MattanYāh]]（玛特塔恩雅¯°）是 [[Lewi|Léwī]]（莱威¯）族的人，从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，由他领头唱起赞美。*历代志上* 9:15 写的是“[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]（阿¯萨¯夫）*的儿子 Zikhřī*（济赫哩¯）”。同一个位置，*尼希米记* 11:17 写的是 Zavdī（扎弗迪¯）。在希伯来文里，这两个名字非常像：זכרי 和 זבדי。抄写的人可能看混了。
 
 *尼希米记* 12:35 有一支非常相近的世系，写的是 [[Zakkur-fils-d-ʾAsaf|Zakkūř]]（扎克库¯尔）。那个名字也来自动词“记起”。
 
@@ -27,7 +27,7 @@ Zikhřī（济赫哩¯）是 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（�
 
 另有十一个人也叫这个名字。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviYYāh（阿˘维伊雅¯°）家族的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Řəʾūvén（叻乌¯韦恩）支派的 Zikhřī（济赫哩¯）]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（济赫哩¯），Shimʿī（席姆依¯）的儿子]]
 - [[Zikhri-fils-de-Shashaq|Zikhřī（济赫哩¯），Shāshāq（沙¯沙¯刻）的儿子]]
@@ -36,8 +36,8 @@ Zikhřī（济赫哩¯）是 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（�
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（济赫哩¯），Yəřoḥām（耶啰海¯姆）的儿子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（济赫哩¯），ʾÈfřayim（艾夫喇易姆）的 gibbōř（吉卜博¯尔）]]
 - [[Zikhri-pere-d-ʾElishafat|Zikhřī（济赫哩¯），ʾĔlīshāfāt（艾˘利¯沙¯法¯特）的父亲]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），Yōʾél（约¯埃勒）的父亲]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasyāh（亚˘玛斯雅¯°）的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（济赫哩¯），YōʾÉl（约¯埃勒）的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（济赫哩¯），ʿĂmasYāh（亚˘玛斯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -51,3 +51,5 @@ Zikhřī（济赫哩¯）是 [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（�
 — · זִכְרִי
 
 叫这个名字的不止一个人；编号 2147 是他们共用的。
+
+Nature : personne

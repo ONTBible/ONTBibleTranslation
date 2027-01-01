@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-«*El día* ogdoē *vinieron a circuncidar al niño*» (*Lucas* 1:59): es el hijo de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. (*ogdoos* / ὄγδοος) significa «octavo», y ese día lo fija la *Tōřāh* (*Levítico* 12:3). La Septuaginta, la traducción griega de la Biblia hebrea, traduce así (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) en 22 de sus 24 usos comparados. [[ʾAvraham|ʾAvřāhām]] había hecho lo mismo con [[Yitsḥaq|Yitsḥāq]] (*Hechos de los Apóstoles* 7:8).
+«*El día* ogdoē *vinieron a circuncidar al niño*» (*Lucas* 1:59): es el hijo de [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]. (*ogdoos* / ὄγδοος) significa «octavo», y ese día lo fija la *Tōřāh* (*Levítico* 12:3). La Septuaginta, la traducción griega de la Biblia hebrea, traduce así (*shəmīnī* / שְׁמִינִי | *ogdoos* / ὄγδοος) en 22 de sus 24 usos comparados. [[ʾAvraham|ʾAvřāhām]] había hecho lo mismo con [[Yitsḥaq|Yitsḥāq]] (*Hechos de los Apóstoles* 7:8).
 
 El griego tiene además un giro que el español no tiene. «*Guardó,* ogdoon, *a* [[Noaḥ]]» (*2 Pedro* 2:5) no quiere decir que sea el último de una fila. Quiere decir: él y otros siete, ==ocho en total==.
 

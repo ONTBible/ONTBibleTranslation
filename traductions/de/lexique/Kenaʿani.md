@@ -53,3 +53,5 @@ Das Verb der Zerstreuung: [[Bavel|Bāvèl]].
 
 3669 a · הַכְּנַעֲנִי
 G5478 · Χαναναῖος
+
+Nature : peuple

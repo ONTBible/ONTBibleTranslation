@@ -12,7 +12,7 @@
 
 ### Jemanden belügen
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] hat ein Grundstück verkauft und einen Teil des Geldes behalten. [[Kefaʾ|Kéfāʾ]] fragt ihn, warum **ha-sātān** seinen **lév** erfüllt hat, „*damit du die* **Řūaḥ ha-Qodèsh** pseusasthai“ (*Apostelgeschichte* 5:3). Das Griechische macht die **Řūaḥ** hier zum direkten Objekt: jemanden täuschen, ihn mit einer Lüge hintergehen. Im nächsten Vers ändert sich die Wendung: „*Nicht Menschen gegenüber hast du* epseusō, *sondern* **ʾĔlohīm** *gegenüber*“ (*Apostelgeschichte* 5:4). Das Grundstück gehörte ihm, das Geld auch, sagt [[Kefaʾ|Kéfāʾ]]. ==Der Vorwurf endet bei der Lüge.==
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] hat ein Grundstück verkauft und einen Teil des Geldes behalten. [[Kefaʾ|Kéfāʾ]] fragt ihn, warum **ha-sātān** seinen **lév** erfüllt hat, „*damit du die* **Řūaḥ ha-Qodèsh** pseusasthai“ (*Apostelgeschichte* 5:3). Das Griechische macht die **Řūaḥ** hier zum direkten Objekt: jemanden täuschen, ihn mit einer Lüge hintergehen. Im nächsten Vers ändert sich die Wendung: „*Nicht Menschen gegenüber hast du* epseusō, *sondern* **ʾĔlohīm** *gegenüber*“ (*Apostelgeschichte* 5:4). Das Grundstück gehörte ihm, das Geld auch, sagt [[Kefaʾ|Kéfāʾ]]. ==Der Vorwurf endet bei der Lüge.==
 
 ### Untereinander und gegen die Wahrheit
 

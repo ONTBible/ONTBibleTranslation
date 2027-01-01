@@ -15,13 +15,13 @@
 
 “*And ʿÉzèř, father of [[Ḥushah|Ḥūshāh]]*”: the verse says no more about him (*1 Chronicles* 4:4). [[Ḥushah|Ḥūshāh]] is a place in [[Yehudah|Yəhūdāh]]. So “father” probably means here the man who founded the village, or the ancestor of those who live in it.
 
-ʿÉzèř is placed among the sons of [[Ḥur-de-Yehudah|Ḥūř]], who are all connected with the region of [[Beit-Leḥem|Béth Lèḥèm]]. His brother [[Penuʾel-pere-de-Gedor|Pənūʾél]] is presented in the same way, as father of [[Gedor-ville-de-Yehudah|Gədoř]].
+ʿÉzèř is placed among the sons of [[Ḥur-de-Yehudah|Ḥūř]], who are all connected with the region of [[Beit-Leḥem|Béth Lèḥèm]]. His brother [[Penuʾel-pere-de-Gedor|PənūʾÉl]] is presented in the same way, as father of [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## See also
 
 House: [[Ḥur-de-Yehudah|Ḥūř]], the father.
 
-Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] and [[Penuʾel-pere-de-Gedor|Pənūʾél]].
+Brothers and sisters: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yishmaʾ|Yishmāʾ]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]] and [[Penuʾel-pere-de-Gedor|PənūʾÉl]].
 
 Son: [[Ḥushah|Ḥūshāh]].
 
@@ -45,3 +45,5 @@ Three other people bear it.
 — · עֵזֶר
 
 Several people bear this name; the number 5829 belongs to all of them.
+
+Nature : personne

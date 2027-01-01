@@ -12,7 +12,7 @@ The sun is there, and it stops giving light. (*skotizomai* / σκοτίζομα�
 
 ### The sky
 
-“*The sun* skotisthēsetai, *and the moon will not give its light*” (*Mark* 13:24). [[Yeshaʿyahu|Yəshaʿyāhū]] had said almost the same thing about the sun and the moon, for the day of **YHWH** (*Isaiah* 13:10). There the Hebrew uses a verb related to *ḥoshèkh*, darkness. It is the one found under all three uses compared in the Septuagint, the Greek translation of the Hebrew Bible. In *Revelation*, only a third of the sun, the moon and the stars is struck (*Revelation* 8:12).
+“*The sun* skotisthēsetai, *and the moon will not give its light*” (*Mark* 13:24). [[Yeshaʿyahu|YəshaʿYāhū]] had said almost the same thing about the sun and the moon, for the day of **YHWH** (*Isaiah* 13:10). There the Hebrew uses a verb related to *ḥoshèkh*, darkness. It is the one found under all three uses compared in the Septuagint, the Greek translation of the Hebrew Bible. In *Revelation*, only a third of the sun, the moon and the stars is struck (*Revelation* 8:12).
 
 ### The inside
 

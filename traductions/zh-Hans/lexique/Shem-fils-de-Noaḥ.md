@@ -61,3 +61,5 @@ Shém（谢姆）和 [[Yafet|Yèfèth]]（业斐思）拿起外衣，搭在肩�
 
 8035 · שֵׁם
 G4590 · Σήμ
+
+Nature : personne

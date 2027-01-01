@@ -31,3 +31,5 @@ The list gives two sons to [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]]. To Ba�
 ## Source
 
 1199 · בַּעֲרָא
+
+Nature : personne

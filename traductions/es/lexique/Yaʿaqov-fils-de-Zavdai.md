@@ -12,7 +12,7 @@
 
 El nombre es el del patriarca, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב): el talón, y el que le pisa los talones a otro. La ficha del patriarca cuenta el nombre entero.
 
-El padre, [[Zavday]], Ζεβεδαῖος en griego, lleva un nombre de la familia de *zāvad* (זָבַד): ==dotar==. Es el verbo de [[Léʾāh]] cuando nace su sexto hijo: «**ʾĔlohīm** *me ha dotado con una dote* **tōv**» (Génesis 30:20) — el único uso del verbo en todo el texto hebreo. Se lee también allí el nombre *Zavdī*, y la forma larga *Zəvadyāh* — ==**YHWH** ha dotado==. [[Zavday|Zavday]] sería una forma corta de este.
+El padre, [[Zavday]], Ζεβεδαῖος en griego, lleva un nombre de la familia de *zāvad* (זָבַד): ==dotar==. Es el verbo de [[Léʾāh]] cuando nace su sexto hijo: «**ʾĔlohīm** *me ha dotado con una dote* **tōv**» (Génesis 30:20) — el único uso del verbo en todo el texto hebreo. Se lee también allí el nombre *Zavdī*, y la forma larga *ZəvadYāh* — ==**YHWH** ha dotado==. [[Zavday|Zavday]] sería una forma corta de este.
 
 Este *Yaʿăqov* no es el hermano de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Los textos conocen a varios; a este se lo reconoce por su padre, y por su hermano [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
@@ -22,7 +22,7 @@ Se lo encuentra en una barca, en el mar de [[Gālīl]]. Con su hermano, repara l
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les da un sobrenombre, que Marcos traduce: ==«hijos del trueno»== (Marcos 3:17). La palabra que Marcos transcribe, Βοανηργές, no se deja devolver sin dificultad al hebreo o al arameo; el sentido que él le da, en cambio, es claro.
 
-Y el sobrenombre es merecido. Cuando una aldea de [[Shomron|Shoməřōn]] se niega a recibirlos, los dos hermanos proponen hacer bajar sobre ella el fuego del cielo (Lucas 9:54). El texto griego bizantino añade: «*como hizo [[ʾEliyyahu|ʾÉliyyāhū]]*» — que había hecho bajar el fuego sobre los hombres de un rey (2 Reyes 1:10).
+Y el sobrenombre es merecido. Cuando una aldea de [[Shomron|Shoməřōn]] se niega a recibirlos, los dos hermanos proponen hacer bajar sobre ella el fuego del cielo (Lucas 9:54). El texto griego bizantino añade: «*como hizo [[ʾEliyyahu|ʾÉliYYāhū]]*» — que había hecho bajar el fuego sobre los hombres de un rey (2 Reyes 1:10).
 
 Con [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], es de aquellos a quienes se llevan aparte: a la casa de [[Yaʾir-chef-de-synagogue|Yāʾīř]], a la montaña alta, a [[Gat-Shemanim|Gath-Shəmānīm]] (Marcos 5:37; 9:2; 14:33).
 
@@ -50,7 +50,7 @@ El [[Yaʿaqov-fils-de-Yitsḥaq|patriarca]], en cambio, sigue siendo *Iakōb*, s
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el patriarca cuyo nombre lleva. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, hermano de Yéshūaʿ]], otro portador, que no hay que confundir con él.
 
-[[ʾÉliyyāhū]], cuyo fuego se invoca. [[Gālīl]], el lago. [[Léʾāh]], para el verbo *zāvad*.
+[[ʾÉliYYāhū]], cuyo fuego se invoca. [[Gālīl]], el lago. [[Léʾāh]], para el verbo *zāvad*.
 
 ## El mismo nombre
 
@@ -63,8 +63,8 @@ Otras cuatro personas lo llevan.
 
 ## Cómo lo sabemos
 
-- ==El texto griego== del Nuevo Testamento, edición de la Society of Biblical Literature (SBLGNT, 2010). Marcos 1:19-20, 3:17, 5:37, 9:2, 10:35-39 y 14:33; Mateo 20:20 y 27:56; Lucas 9:54; Hechos de los Apóstoles 12:2. La frase sobre ʾÉliyyāhū está en el texto bizantino de Lucas 9:54, y no en esta edición.
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Zāvad* solo aparece allí en Génesis 30:20. *Zavdī* es allí nombre de hombre seis veces, *Zəvadyāh* nueve veces.
+- ==El texto griego== del Nuevo Testamento, edición de la Society of Biblical Literature (SBLGNT, 2010). Marcos 1:19-20, 3:17, 5:37, 9:2, 10:35-39 y 14:33; Mateo 20:20 y 27:56; Lucas 9:54; Hechos de los Apóstoles 12:2. La frase sobre ʾÉliYYāhū está en el texto bizantino de Lucas 9:54, y no en esta edición.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Zāvad* solo aparece allí en Génesis 30:20. *Zavdī* es allí nombre de hombre seis veces, *ZəvadYāh* nueve veces.
 
 ## Source
 
@@ -74,3 +74,5 @@ G2385 · Ἰάκωβος
 En un versículo hebreo, יַעֲקֹב designa al patriarca. Este hombre solo nos llega por el griego, Ἰάκωβος.
 
 El nombre del padre, Ζεβεδαῖος, tampoco tiene forma hebrea atestiguada.
+
+Nature : personne

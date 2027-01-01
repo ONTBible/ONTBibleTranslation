@@ -12,7 +12,7 @@ Ein junges Schaf aus diesem Jahr, das geschoren oder als Gabe dargebracht wird: 
 
 Das Neue Testament hat das Wort nur viermal, und jedes Mal spricht das Bild von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sieht ihn kommen und sagt: „*Siehe, der* amnos von **ʾĔlohīm**, *der die* **ḥattāʾth** *der Welt wegnimmt*“ (*Johannes* 1:29). Das Verb kann „wegnehmen“ oder „tragen“ bedeuten. Und an welches Lamm er denkt, sagt der Text nicht.
 
-Der Minister aus [[Koush|Kūsh]] liest eine Stelle bei [[Yeshaʿyahu|Yəshaʿyāhū]]: „*wie ein* amnos, *der vor seinem Scherer stumm bleibt*“ (*Apostelgeschichte* 8:32). Der hebräische Text spricht dort von einem Mutterschaf, *řāḥél* (*Jesaja* 53:7). Das Lamm der Offenbarung trägt dagegen einen anderen griechischen Namen, *arnion* (*Offenbarung* 5:6).
+Der Minister aus [[Koush|Kūsh]] liest eine Stelle bei [[Yeshaʿyahu|YəshaʿYāhū]]: „*wie ein* amnos, *der vor seinem Scherer stumm bleibt*“ (*Apostelgeschichte* 8:32). Der hebräische Text spricht dort von einem Mutterschaf, *řāḥél* (*Jesaja* 53:7). Das Lamm der Offenbarung trägt dagegen einen anderen griechischen Namen, *arnion* (*Offenbarung* 5:6).
 
 ## Woher wir das wissen
 

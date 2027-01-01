@@ -13,15 +13,15 @@
 
 ## What the corpus does with it
 
-“*There was a man of [[Binyāmin]], named Qīsh, son of [[ʾAviʾel|ʾĂvīʾél]]*” (*1 Samuel* 9:1). The text makes him a **gibbōř**: a man who carries weight, through his property and his rank. He is the father of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisřāʾél]].
+“*There was a man of [[Binyāmin]], named Qīsh, son of [[ʾAviʾel|ʾĂvīʾÉl]]*” (*1 Samuel* 9:1). The text makes him a **gibbōř**: a man who carries weight, through his property and his rank. He is the father of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[YisřāʾÉl]].
 
-His story begins with a loss. His donkeys have strayed. He says to his son: “*Take one of the boys with you, get up, go and look for the donkeys*” (*1 Samuel* 9:3). [[Shaʾul-fils-de-Qish|Shāʾūl]] searches for three days, and the search leads him to the **řoʾèh** [[Shemuʾel|Shəmūʾél]], who first says to him: “*As for the donkeys, do not trouble your **lév** about them, they have been found*” (*1 Samuel* 9:20).
+His story begins with a loss. His donkeys have strayed. He says to his son: “*Take one of the boys with you, get up, go and look for the donkeys*” (*1 Samuel* 9:3). [[Shaʾul-fils-de-Qish|Shāʾūl]] searches for three days, and the search leads him to the **řoʾèh** [[Shemuʾel|ShəmūʾÉl]], who first says to him: “*As for the donkeys, do not trouble your **lév** about them, they have been found*” (*1 Samuel* 9:20).
 
 ==The son went off to look for animals, and he comes back anointed.== The kingdom enters the story through the door of a farm.
 
 The father's name then comes back like a label. When [[Shaʾul-fils-de-Qish|Shāʾūl]] begins to speak among the **nəvīʾīm**, those who know him say to one another: “*What has happened to the son of Qīsh? Is [[Shaʾul-fils-de-Qish|Shāʾūl]], too, among the **nəvīʾīm**?*” (*1 Samuel* 10:11). Those who are speaking have known him “*since yesterday and the day before*”, the verse says: ==they bring him back to his father== because they know where he comes from.
 
-The genealogies do not quite agree. *1 Samuel* 9:1 makes Qīsh the son of [[ʾAviʾel|ʾĂvīʾél]]; *1 Chronicles* 8:33 writes: “[[Ner-fils-de-ʾAviʾel|Néř]] *fathered Qīsh, and Qīsh fathered [[Shaʾul-fils-de-Qish|Shāʾūl]]*”. Between the two, *1 Samuel* 14:51 names “*Qīsh, father of [[Shaʾul-fils-de-Qish|Shāʾūl]], and [[Ner-fils-de-ʾAviʾel|Néř]], father of [[ʾAvner|ʾAvnéř]], son of [[ʾAviʾel|ʾĂvīʾél]]*”: there [[Ner-fils-de-ʾAviʾel|Néř]] appears rather as Qīsh's brother. The received text keeps all three verses.
+The genealogies do not quite agree. *1 Samuel* 9:1 makes Qīsh the son of [[ʾAviʾel|ʾĂvīʾÉl]]; *1 Chronicles* 8:33 writes: “[[Ner-fils-de-ʾAviʾel|Néř]] *fathered Qīsh, and Qīsh fathered [[Shaʾul-fils-de-Qish|Shāʾūl]]*”. Between the two, *1 Samuel* 14:51 names “*Qīsh, father of [[Shaʾul-fils-de-Qish|Shāʾūl]], and [[Ner-fils-de-ʾAviʾel|Néř]], father of [[ʾAvner|ʾAvnéř]], son of [[ʾAviʾel|ʾĂvīʾÉl]]*”: there [[Ner-fils-de-ʾAviʾel|Néř]] appears rather as Qīsh's brother. The received text keeps all three verses.
 
 At the end, the line comes back to him. The bones of [[Shaʾul-fils-de-Qish|Shāʾūl]] and of [[Yehonatan|Yəhōnāthān]] are buried in [[Binyamin|Binyāmin]], at [[Tselaʿ|Tsélāʿ]], ==in the tomb of Qīsh his father== — “*and after that, **ʾĔlohīm** let himself be moved towards the land*” (*2 Samuel* 21:14).
 
@@ -41,7 +41,7 @@ The name takes no ending. In the phrase “Saoul, son of Kis”, nothing at the 
 
 ## See also
 
-His son: [[Shaʾul-fils-de-Qish|Shāʾūl]]. His grandson: [[Yehonatan|Yəhōnāthān]]. His tribe: [[Binyāmin]]. The **řoʾèh** who finds his donkeys: [[Shemuʾel|Shəmūʾél]]. The man of [[Shushan|Shūshan]] who counts a Qīsh among his fathers: [[Mordekhai|Mořdŏkhay]].
+His son: [[Shaʾul-fils-de-Qish|Shāʾūl]]. His grandson: [[Yehonatan|Yəhōnāthān]]. His tribe: [[Binyāmin]]. The **řoʾèh** who finds his donkeys: [[Shemuʾel|ShəmūʾÉl]]. The man of [[Shushan|Shūshan]] who counts a Qīsh among his fathers: [[Mordekhai|Mořdŏkhay]].
 
 ## The same name
 
@@ -64,3 +64,5 @@ Three other people bear it.
 G2797 · Κίς
 
 Several people bear this name; the number 7027 belongs to all of them.
+
+Nature : personne

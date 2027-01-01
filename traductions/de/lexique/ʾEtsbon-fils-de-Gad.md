@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · אֶצְבּוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 675 gehört ihnen allen.
+
+Nature : personne

@@ -41,7 +41,7 @@ Und doch sagt dasselbe Buch, dass **YHWH** mit ihm „*von Angesicht zu Angesich
 
 Er stirbt im Land [[Mōʾāv]], mit hundertzwanzig Jahren, das Auge noch klar. Er hat das Land von weitem gesehen. Er ist in einem Tal begraben, und „*niemand hat sein Grab gekannt bis auf diesen Tag*“ (*Deuteronomium* 34:6-7).
 
-„*In [[Yisraʾel|Yisřāʾél]] ist kein **nāvīʾ** mehr aufgestanden wie Moshèh, den **YHWH** von Angesicht zu Angesicht gekannt hat*“ (34:10).
+„*In [[Yisraʾel|YisřāʾÉl]] ist kein **nāvīʾ** mehr aufgestanden wie Moshèh, den **YHWH** von Angesicht zu Angesicht gekannt hat*“ (34:10).
 
 ## Auf Griechisch
 
@@ -66,3 +66,5 @@ Der Name bekommt ein Ende auf *-ēs*, das gebeugt wird: *Mōuseōs*, „von Mosh
 
 4872 · מֹשֶׁה
 G3475 · Μωϋσῆς
+
+Nature : personne

@@ -30,3 +30,5 @@ Shīzāʾ（シーザーʾ）は、息子の[[ʿAdinaʾ|ʿĂdīnāʾ]]（ʿア˘
 ## Source
 
 7877 · שִׁיזָא
+
+Nature : personne

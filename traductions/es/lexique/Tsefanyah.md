@@ -1,4 +1,4 @@
-# Tsəfanyāh, hijo de Kūshī
+# TsəfanYāh, hijo de Kūshī
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) y *Yāh*. *Tsāfan* es ==esconder lo que se quiere guardar==, ponerlo a salvo. La madre de [[Moshèh]] *tsāfan* a su hijo tres meses para librarlo de la muerte (*Éxodo* 2:2). Y el salmo dice: «*en mi* **lév** *he puesto tu palabra a salvo*» (*Salmos* 119:11). El nombre dice, pues, ==**YHWH** ha puesto a salvo==.
+(*TsəfanYāh* / צְפַנְיָה) — *tsāfan* (צָפַן) y *Yāh*. *Tsāfan* es ==esconder lo que se quiere guardar==, ponerlo a salvo. La madre de [[Moshèh]] *tsāfan* a su hijo tres meses para librarlo de la muerte (*Éxodo* 2:2). Y el salmo dice: «*en mi* **lév** *he puesto tu palabra a salvo*» (*Salmos* 119:11). El nombre dice, pues, ==**YHWH** ha puesto a salvo==.
 
 Los diccionarios ponen bajo la misma raíz *tsāfōn*, el septentrión, quizá ==el lado escondido==, el lado oscuro. El mismo nombre se ha encontrado en antiguos sellos hebreos, y el fenicio tiene uno igual, con [[Baʿal]] en lugar de *Yāh*: «[[Baʿal]] ha puesto a salvo».
 
 ## Lo que el corpus hace con él
 
-Habla ==en tiempos del rey [[Yoʾshiyyāhū]]==, y es, de todos los **nəvīʾīm** que tienen un libro, aquel cuyo primer versículo da ==la genealogía más larga== — cuatro generaciones: hijo de [[Kushi-fils-de-Gedalyah|Kūshī]], hijo de [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], hijo de [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], hijo de [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sofonías* 1:1). Ese último nombre es el de un rey. ==El texto no dice que sea él.== Que la genealogía suba tan alto lo hace pensar, porque las demás se detienen en el padre, o en el abuelo. En contra hay un silencio: el mismo versículo escribe «*rey de [[Yehudah|Yəhūdāh]]*» para [[Yoʾshiyyāhū]], y nada para [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]].
+Habla ==en tiempos del rey [[YoʾshiYYāhū]]==, y es, de todos los **nəvīʾīm** que tienen un libro, aquel cuyo primer versículo da ==la genealogía más larga== — cuatro generaciones: hijo de [[Kushi-fils-de-Gedalyah|Kūshī]], hijo de [[Gedalyah-fils-d-ʾAmaryah|GədalYāh]], hijo de [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh]], hijo de [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]] (*Sofonías* 1:1). Ese último nombre es el de un rey. ==El texto no dice que sea él.== Que la genealogía suba tan alto lo hace pensar, porque las demás se detienen en el padre, o en el abuelo. En contra hay un silencio: el mismo versículo escribe «*rey de [[Yehudah|Yəhūdāh]]*» para [[YoʾshiYYāhū]], y nada para [[Ḥizqiyyah-pere-d-ʾAmaryah|ḤizqiYYāh]].
 
 ### El día de YHWH
 
@@ -39,15 +39,15 @@ El libro termina con **YHWH** que canta. «**YHWH** *tu* **ʾĔlohīm** *está e
 
 ## Otro que lo lleva
 
-[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], hijo de [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], ==el segundo **kohén**== bajo el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Por medio de él el rey consulta a [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 21:1; 37:3), y es él quien le lee a [[Yirmeyahu|Yiřməyāhū]] la carta escrita contra él desde [[Bāvèl]] (*Jeremías* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] manda matarlo en [[Rivlah|Řivlāh]], después de la caída (*Jeremías* 52:24-27). ==Otro hombre, bajo el último rey de [[Yerushalayim|Yəřūshālayim]].==
+[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]], hijo de [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh]], ==el segundo **kohén**== bajo el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. Por medio de él el rey consulta a [[Yirmeyahu|YiřməYāhū]] (*Jeremías* 21:1; 37:3), y es él quien le lee a [[Yirmeyahu|YiřməYāhū]] la carta escrita contra él desde [[Bāvèl]] (*Jeremías* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] manda matarlo en [[Rivlah|Řivlāh]], después de la caída (*Jeremías* 52:24-27). ==Otro hombre, bajo el último rey de [[Yerushalayim|Yəřūshālayim]].==
 
 ## El libro que lleva su nombre
 
-*Tsəfanyāh*, en los **Nəvīʾīm**, entre los Doce.
+*TsəfanYāh*, en los **Nəvīʾīm**, entre los Doce.
 
 ## Ver también
 
-El rey de su tiempo: [[Yoʾshiyyāhū]].
+El rey de su tiempo: [[YoʾshiYYāhū]].
 
 Lo que anuncia a los doblegados: **ʿănāwāh**, **ʿānāw**, **ʿānī**, y el **séthèř**.
 
@@ -57,12 +57,12 @@ Lo que da vuelta: [[Bāvèl]] y su *sāfāh*.
 
 Otras dos personas lo llevan.
 
-- [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh, hijo de Maʿăséyāh]]
-- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh, padre de Yoʾshiyyāh]]
+- [[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh, hijo de MaʿăséYāh]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|TsəfanYāh, padre de YoʾshiYYāh]]
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí diez veces: una vez para el **nāvīʾ**, y sobre todo para el **kohén** de los tiempos de Yiřməyāhū. Se han comparado con él los primeros versículos de los demás libros de los **nəvīʾīm**.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí diez veces: una vez para el **nāvīʾ**, y sobre todo para el **kohén** de los tiempos de YiřməYāhū. Se han comparado con él los primeros versículos de los demás libros de los **nəvīʾīm**.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צְפַנְיָה: «**YHWH** ha guardado en reserva», los sellos hebreos y el nombre fenicio. En la raíz צפן: esconder, poner en reserva, y *tsāfōn*, el septentrión.
 
 ## Formes
@@ -74,3 +74,5 @@ Tsefanyahu
 — · צְפַנְיָה
 
 Varias personas llevan este nombre; el número 6846 es el de todas ellas.
+
+Nature : personne

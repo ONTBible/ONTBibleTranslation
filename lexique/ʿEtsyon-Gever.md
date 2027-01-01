@@ -17,13 +17,13 @@
 
 ## Des bateaux dans le désert
 
-Ce port est à la pointe de la mer Rouge, dans le pays d'[[ʾEdom|ʾĔdōm]], à côté d'[[ʾElat|ʾÉlath]]. [[Yisraʾel|Yisřāʾél]] y a campé en venant de [[Mitsrayim|Mitsřayim]] (*Nombres* 33:35).
+Ce port est à la pointe de la mer Rouge, dans le pays d'[[ʾEdom|ʾĔdōm]], à côté d'[[ʾElat|ʾÉlath]]. [[Yisraʾel|YisřāʾÉl]] y a campé en venant de [[Mitsrayim|Mitsřayim]] (*Nombres* 33:35).
 
 [[Shelomoh|Shəlomoh]] y construit des bateaux. Ses gens ne connaissent pas la mer. [[Ḥiram-roi-de-Tsor|Ḥīřām]], le roi de [[Tsor|Tsoř]], lui envoie des marins (*1 Rois* 9:26-27). Ils vont à [[ʾOfir|ʾŌfīř]] et rapportent quatre cent vingt *kikkāř* d'or. Un *kikkāř* pèse plus de trente kilos : cela fait des tonnes (*1 Rois* 9:28).
 
 ## Ceux qui ne sont jamais partis
 
-Un siècle plus tard, [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], veut recommencer. *2 Chroniques* 20:35-37 raconte qu'il s'associe à [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], roi de [[Yisraʾel|Yisřāʾél]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] vient lui dire que **YHWH** brise ce travail, parce qu'il s'est associé à ce roi.
+Un siècle plus tard, [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], veut recommencer. *2 Chroniques* 20:35-37 raconte qu'il s'associe à [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]], roi de [[Yisraʾel|YisřāʾÉl]]. [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]] vient lui dire que **YHWH** brise ce travail, parce qu'il s'est associé à ce roi.
 
 « *Les bateaux se brisèrent, et ils ne purent aller à [[Tarshish|Tařshīsh]]* » (*2 Chroniques* 20:37). *1 Rois* 22:49 (22:48) le dit aussi : ==ils se brisèrent à ʿÈtsyōn Gèvèř, au port même.==
 
@@ -45,3 +45,5 @@ La ville voisine : [[ʾElat|ʾÉlath]]. Là où vont les bateaux : [[ʾOfir|ʾŌ
 ## Source
 
 6100 · עֶצְיוֹן גֶּבֶר
+
+Nature : lieu

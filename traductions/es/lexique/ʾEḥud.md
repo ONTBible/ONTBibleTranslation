@@ -17,7 +17,7 @@
 
 ʾÉḥūd es de la tribu de [[Binyamin|Binyāmin]]. Sus hijos son los jefes de las familias que viven en [[Gevaʿ|Gèvaʿ]], al septentrión de [[Yerushalayim|Yəřūshālayim]]. Se los llevan a [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Crónicas* 8:6). El texto no dice por qué.
 
-Nombra a [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. Es este último, al parecer, quien dirige el traslado (*1 Crónicas* 8:7).
+Nombra a [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]]. Es este último, al parecer, quien dirige el traslado (*1 Crónicas* 8:7).
 
 ## ¿Es el zurdo?
 
@@ -27,7 +27,7 @@ En hebreo cambia una sola letra: una *ḥ* para uno, una *h* para el otro. Algun
 
 ## Ver también
 
-Sus hijos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
+Sus hijos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]].
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Sus hijos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾ
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

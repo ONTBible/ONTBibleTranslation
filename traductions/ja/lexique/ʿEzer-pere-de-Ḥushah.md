@@ -15,13 +15,13 @@
 
 「*そして[[Ḥushah|Ḥūshāh]]（ʿフーシャー）の父ʿÉzèř*（ʿエーゼㇽ）」。節はそれだけしか言いません（*歴代誌上* 4:4）。[[Ḥushah|Ḥūshāh]]（ʿフーシャー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）にある場所です。ですからここの「父」は、おそらく、その村を開いた人か、そこに住む人々の先祖という意味でしょう。
 
-ʿÉzèř（ʿエーゼㇽ）は[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）の子らの中に置かれています。その子らはみな、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）のあたりと結びついています。兄弟の[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）も同じように、[[Gedor-ville-de-Yehudah|Gədoř]]（ゲ˘ドㇽ）の父として紹介されています。
+ʿÉzèř（ʿエーゼㇽ）は[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）の子らの中に置かれています。その子らはみな、[[Beit-Leḥem|Béth Lèḥèm]]（ベーㇲ゚・レ゚ʿヘㇺ）のあたりと結びついています。兄弟の[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）も同じように、[[Gedor-ville-de-Yehudah|Gədoř]]（ゲ˘ドㇽ）の父として紹介されています。
 
 ## あわせて読む
 
 家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Shoval-fils-de-Ḥur|Shōvāl]]（ショーヴァーㇽ゚）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 息子：[[Ḥushah|Ḥūshāh]]（ʿフーシャー）。
 
@@ -45,3 +45,5 @@
 — · עֵזֶר
 
 この名を持つ人は何人もいます。5829番は、その全員に共通の番号です。
+
+Nature : personne

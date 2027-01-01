@@ -18,7 +18,7 @@ Pallūʾ ist der zweite der vier Söhne von [[Reʾuven-fils-de-Yaʿaqov|Řəʾū
 
 ## Die Erde, die sich öffnet
 
-„*Die Söhne von Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*“ (*Numeri* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] hat drei Söhne: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] und [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. In der Wüste erheben sich die beiden letzten gegen [[Mosheh|Moshèh]] und [[ʾAharon|ʾAhăřon]], zusammen mit der Gruppe von [[Qoraḥ|Qořaḥ]].
+„*Die Söhne von Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*“ (*Numeri* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] hat drei Söhne: [[Nemuʾel|NəmūʾÉl]], [[Datan|Dāthān]] und [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. In der Wüste erheben sich die beiden letzten gegen [[Mosheh|Moshèh]] und [[ʾAharon|ʾAhăřon]], zusammen mit der Gruppe von [[Qoraḥ|Qořaḥ]].
 
 ==„*Die Erde öffnete ihren Mund und verschlang sie*“== (*Numeri* 26:10). Das Buch hatte die Szene schon weiter vorn erzählt, im Kapitel 16. Dort sagte es nur, dass diese Männer Söhne von [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] waren, aus dem Stamm [[Reʾuven|Řəʾūvén]]. Erst die Liste der Sippen führt bis zu Pallūʾ zurück.
 
@@ -39,3 +39,5 @@ Der Sohn: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]].
 ## Source
 
 6396 · פַּלּוּא
+
+Nature : personne

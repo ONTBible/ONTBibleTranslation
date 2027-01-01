@@ -14,7 +14,7 @@
 
 ## Los hijos de ʿAmmōn
 
-El texto casi nunca dice «ʿAmmōn» a secas. De ciento seis usos, ==ciento cuatro dicen *bəné ʿAmmōn*, los hijos de ʿAmmōn==. No se nombra un país: se nombra ==una descendencia==, a la que siempre se une con su padre. Y ese padre es [[Bèn-ʿAmmī]], el hijo que la menor de [[Lōt]] concibió en la cueva (*Génesis* 19:38). ʿAmmōn es, pues, ==un pariente de [[Yisřāʾél]]==, por [[Lōt]], sobrino de [[ʾAvřāhām]].
+El texto casi nunca dice «ʿAmmōn» a secas. De ciento seis usos, ==ciento cuatro dicen *bəné ʿAmmōn*, los hijos de ʿAmmōn==. No se nombra un país: se nombra ==una descendencia==, a la que siempre se une con su padre. Y ese padre es [[Bèn-ʿAmmī]], el hijo que la menor de [[Lōt]] concibió en la cueva (*Génesis* 19:38). ʿAmmōn es, pues, ==un pariente de [[YisřāʾÉl]]==, por [[Lōt]], sobrino de [[ʾAvřāhām]].
 
 ## El país
 
@@ -24,9 +24,9 @@ Este pueblo dejó su propia escritura. Una botella de bronce hallada en Tell Sir
 
 ## Lo que el corpus hace con él
 
-Primero, ==un país dado==. Cuando [[Yisřāʾél]] bordea su frontera, **YHWH** dice: «*no los ataques, porque no te daré nada del país de los hijos de ʿAmmōn: a los hijos de* [[Lōt]] *se lo he dado*» (*Deuteronomio* 2:19). Los hijos de ʿAmmōn habían desposeído allí a su vez a un pueblo más antiguo, al que llamaban los [[Zamzummīm]].
+Primero, ==un país dado==. Cuando [[YisřāʾÉl]] bordea su frontera, **YHWH** dice: «*no los ataques, porque no te daré nada del país de los hijos de ʿAmmōn: a los hijos de* [[Lōt]] *se lo he dado*» (*Deuteronomio* 2:19). Los hijos de ʿAmmōn habían desposeído allí a su vez a un pueblo más antiguo, al que llamaban los [[Zamzummīm]].
 
-Luego, ==una puerta cerrada==. «*El ʿAmmōnī y el [[Moʾav|Mōʾāvī]] no entrarán en el* **qāhāl** *de* **YHWH**», porque no salieron al encuentro de [[Yisřāʾél]] con el pan y el agua, en el camino (*Deuteronomio* 23:4-5 (23:3-4)).
+Luego, ==una puerta cerrada==. «*El ʿAmmōnī y el [[Moʾav|Mōʾāvī]] no entrarán en el* **qāhāl** *de* **YHWH**», porque no salieron al encuentro de [[YisřāʾÉl]] con el pan y el agua, en el camino (*Deuteronomio* 23:4-5 (23:3-4)).
 
 Luego, ==un adversario constante==. [[Yiftaḥ|Yiftāḥ]] el [[Gilʿad|Gilʿādī]] los combate (*Jueces* 11). El primer acto de [[Shaʾul-fils-de-Qish|Shāʾūl]] como rey es librar a [[Yavesh|Yāvésh]] de [[Gilʿād]], a cuya gente [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] el ʿAmmōnī amenaza con reventarle el ojo derecho (*1 Samuel* 11). [[Dāwid]] manda sitiar [[Rabbah|Řabbāh]], y es durante ese asedio, habiéndose quedado él en [[Yerushalayim|Yəřūshālayim]], cuando hace venir a [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
 
@@ -53,3 +53,5 @@ Su antepasado: [[Bèn-ʿAmmī]], hijo de [[Lōt]]. Su medio hermano: [[Mōʾāv]
 5983 · עַמּוֹן
 
 El habitante, el ʿAmmōnī, tiene su propia palabra, como [[Kenaʿani|Kənaʿănī]] al lado de [[Kenaʿan|Kənaʿan]].
+
+Nature : peuple · lieu

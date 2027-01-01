@@ -39,3 +39,5 @@ Ses frères : [[Teman|Témān]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]], [[Qena
 ## Source
 
 201 · אוֹמָר
+
+Nature : personne

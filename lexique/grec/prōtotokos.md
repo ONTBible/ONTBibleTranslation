@@ -15,7 +15,7 @@ Un fils ouvre la série : le (*prōtotokos* / πρωτότοκος) est le premi
 
 ### L'aîné, un rang
 
-La Septante, la traduction grecque de la Bible hébraïque, le met presque toujours sur (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος) : 95 emplois sur 106 comparés. Or ==le *bəkhoř* peut être un rang que l'on reçoit==. **YHWH** dit de tout un peuple : « *Mon fils, mon* bəkhoř, *c'est* [[Yisraʾel|Yisřāʾél]] » (*Exode* 4:22). Et de [[Dawid|Dāwid]] : « *J'en ferai le* bəkhoř » (*Psaumes* 89:28).
+La Septante, la traduction grecque de la Bible hébraïque, le met presque toujours sur (*bəkhoř* / בְּכֹר | *prōtotokos* / πρωτότοκος) : 95 emplois sur 106 comparés. Or ==le *bəkhoř* peut être un rang que l'on reçoit==. **YHWH** dit de tout un peuple : « *Mon fils, mon* bəkhoř, *c'est* [[Yisraʾel|YisřāʾÉl]] » (*Exode* 4:22). Et de [[Dawid|Dāwid]] : « *J'en ferai le* bəkhoř » (*Psaumes* 89:28).
 
 Les lettres parlent ainsi de l'Oint : « prōtotokos *parmi beaucoup de frères* » (*Romains* 8:29), « prōtotokos *de toute création* » (*Colossiens* 1:15). Cette dernière phrase peut dire qu'il vient avant elle, ou qu'il a sur elle le rang de l'aîné.
 

@@ -51,3 +51,5 @@ Los que están junto a su hijo: [[Moshèh]], [[Kālév]].
 5126 · נוּן
 
 El texto hebreo lleva una vez la forma *Nōn* (נוֹן) de *1 Crónicas* 7:27.
+
+Nature : personne

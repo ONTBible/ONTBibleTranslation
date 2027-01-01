@@ -1,4 +1,4 @@
-# Yəhōʾāḥāz（耶荷¯阿¯海¯兹），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子
+# Yəhōʾāḥāz（耶荷¯阿¯海¯兹），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子
 
 ## 读音
 
@@ -15,7 +15,7 @@
 
 ## 百姓选的
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）刚在 [[Megiddo|Məgiddō]]（默吉德多¯）被 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王 [[Nekho|Nəkhō]]（讷霍¯）杀死。人们把他的遗体运回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。当地的百姓就选了 Yəhōʾāḥāz（耶荷¯阿¯海¯兹），把油倒在他头上，立他作 **mèlèkh**（麦列赫；*列王纪下* 23:30）。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）刚在 [[Megiddo|Məgiddō]]（默吉德多¯）被 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王 [[Nekho|Nəkhō]]（讷霍¯）杀死。人们把他的遗体运回 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。当地的百姓就选了 Yəhōʾāḥāz（耶荷¯阿¯海¯兹），把油倒在他头上，立他作 **mèlèkh**（麦列赫；*列王纪下* 23:30）。
 
 他二十三岁。他的哥哥 [[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）比他大两岁，可是大家选的不是他哥哥。
 
@@ -25,15 +25,15 @@
 
 ## 该为他哭的人
 
-*耶利米书*说到 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）的一个儿子 [[Shallum-fils-de-Yoʾshiyyahu|Shallum]]（沙勒鲁姆），他接着父亲作王，后来被带到远方。大概就是他，只是用了另一个名字。“*要为那离去的人哭，因为他再也不回来了*”（*耶利米书* 22:10-11）。
+*耶利米书*说到 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）的一个儿子 [[Shallum-fils-de-Yoʾshiyyahu|Shallum]]（沙勒鲁姆），他接着父亲作王，后来被带到远方。大概就是他，只是用了另一个名字。“*要为那离去的人哭，因为他再也不回来了*”（*耶利米书* 22:10-11）。
 
 王室的一份名单里也有一个 [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]]（沙勒鲁¯姆），是兄弟中的第四个（*历代志上* 3:15）。
 
 ## 另见
 
-父母：父亲 [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯），母亲 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒）。
+父母：父亲 [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯），母亲 [[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒）。
 
-兄弟：[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯）和 [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]]（沙勒鲁¯姆）。
+兄弟：[[Yehoyaqim|Yəhōyāqīm]]（耶荷¯雅¯季¯姆）、[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）和 [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]]（沙勒鲁¯姆）。
 
 ## 同名的人
 
@@ -52,3 +52,5 @@
 — · יְהוֹאָחָז
 
 叫这个名字的不止一个人；编号 3059 是他们共用的。
+
+Nature : personne

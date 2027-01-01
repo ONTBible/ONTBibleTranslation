@@ -1,4 +1,4 @@
-# ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yōʾél（ヨーエーㇽ゚）の父
+# ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、YōʾÉl（ヨーエーㇽ゚）の父
 
 ## 発音
 
@@ -11,28 +11,28 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）は「**YHWH**は助けた」という意味です。
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ)（ʿア˘ザㇽヤーフー）は「**YHWH**は助けた」という意味です。
 
 ## すぐ近くに並ぶ二人のʿĂzařyāhū（ʿア˘ザㇽヤーフー）
 
-この人は、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の枝の[[Lewi|Léwī]]（レ゚ーウィー）の人、[[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]]（ヨーエーㇽ゚）の父です。[[ʿAzaryahu-fils-de-Yehallelʾel|もう一人]]は[[Merari|Məřāřī]]（メ˘ラーリー）の枝の人で、自分でも仕事に加わります（*歴代誌下* 29:12）。こちらの人については、節は父だと言うだけです。息子のほうは、ほかの十三人とともに神殿に入り、そこにあるべきでないものをすべて運び出します。
+この人は、[[Qehat|Qəhāth]]（ʿケ˘ハーㇲ゚）の枝の[[Lewi|Léwī]]（レ゚ーウィー）の人、[[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]]（ヨーエーㇽ゚）の父です。[[ʿAzaryahu-fils-de-Yehallelʾel|もう一人]]は[[Merari|Məřāřī]]（メ˘ラーリー）の枝の人で、自分でも仕事に加わります（*歴代誌下* 29:12）。こちらの人については、節は父だと言うだけです。息子のほうは、ほかの十三人とともに神殿に入り、そこにあるべきでないものをすべて運び出します。
 
 ## あわせて読む
 
-息子：[[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]]（ヨーエーㇽ゚）。
+息子：[[Yoʾel-fils-de-ʿAzaryahu|YōʾÉl]]（ヨーエーㇽ゚）。
 
 ## 同じ名の人
 
 ほかに8人がこの名を持っています。
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhallèlʾél（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、ʿUzziyyāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū（ʿア˘ザㇽヤーフー）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、Nāthān（ナーサ゚ーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、YəhallèlʾÉl（イェ˘ハッレ゚ㇽ゚エーㇽ゚）の息子]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ʿŌdéd（ʿオーデーㇳ゙）の息子]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ʿŌvéd（ʿオーヴェーㇳ゙）の息子]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ʿUzziYYāhū（ʿウッズィッヤーフー）の時代のkohén（コヘーン）の長]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū（ʿア˘ザㇽヤーフー）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のkohén（コヘーン）の長]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · עֲזַרְיָהוּ
 
 この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。
+
+Nature : personne

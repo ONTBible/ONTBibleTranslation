@@ -33,3 +33,5 @@ Das Haus: [[ʾUri-père-de-Gever|ʾUřī]], der Vater.
 ## Source
 
 1398 · גֶּבֶר
+
+Nature : personne

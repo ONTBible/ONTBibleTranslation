@@ -1,4 +1,4 @@
-# ʾĔlīʾél, séptimo de los jefes de Gād
+# ʾĔlīʾÉl, séptimo de los jefes de Gād
 
 ## Pronunciación
 
@@ -8,25 +8,25 @@
 
 ## El **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es Dios». La misma palabra está dos veces.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es Dios». La misma palabra está dos veces.
 
 ## El séptimo
 
-El refugio de [[Dawid|Dāwid]] está «*en el desierto*» (*1 Crónicas* 12:9 (12:8)). Allí vive escondido, con los que lo han seguido. ʾĔlīʾél llega con otros diez jefes de [[Gad-fils-de-Yaʿaqov|Gād]]. Es «*el séptimo*», después de [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Crónicas* 12:12 (12:11)).
+El refugio de [[Dawid|Dāwid]] está «*en el desierto*» (*1 Crónicas* 12:9 (12:8)). Allí vive escondido, con los que lo han seguido. ʾĔlīʾÉl llega con otros diez jefes de [[Gad-fils-de-Yaʿaqov|Gād]]. Es «*el séptimo*», después de [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Crónicas* 12:12 (12:11)).
 
-Dos hombres fuertes de [[Dawid|Dāwid]] se llaman también ʾĔlīʾél, en la lista del capítulo anterior (*1 Crónicas* 11:46-47). Uno de ellos es quizá este jefe de [[Gad-fils-de-Yaʿaqov|Gād]]. Nada permite afirmarlo.
+Dos hombres fuertes de [[Dawid|Dāwid]] se llaman también ʾĔlīʾÉl, en la lista del capítulo anterior (*1 Crónicas* 11:46-47). Uno de ellos es quizá este jefe de [[Gad-fils-de-Yaʿaqov|Gād]]. Nada permite afirmarlo.
 
 ## El mismo nombre
 
 Otras siete personas lo llevan.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél de la tribu de Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, jefe de los hijos de Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, hijo de Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, hijo de Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř nombrado con ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, el Maḥăwīm]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, supervisor bajo Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl de la tribu de Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, jefe de los hijos de Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, hijo de Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, hijo de Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř nombrado con ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, el Maḥăwīm]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, supervisor bajo ḤizqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras siete personas lo llevan.
 — · אֱלִיאֵל
 
 Varias personas llevan este nombre; el número 447 es el de todas ellas.
+
+Nature : personne

@@ -17,7 +17,7 @@ Das Adjektiv misst alles: Größe, Menge, Bedeutung. Auch die Zeit misst es. „
 
 ### Der Kleine in der Familie
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dieses Wort an 32 von 46 Stellen für *qātān* und dessen Nebenform *qāton*: (*qātān* / קָטָן | *mikros* / μικρός). Das Hebräische meint damit den Kleinen und auch ==den Jüngsten==. [[Shemuʾel|Shəmūʾél]] fragt [[Yishai|Yishay]], ob alle seine Söhne da sind, und der Vater antwortet: „*Es bleibt noch der* qātān, *und siehe, er weidet die Herde*“ (*1. Samuel* 16:11). Es ist [[Dawid|Dāwid]].
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht dieses Wort an 32 von 46 Stellen für *qātān* und dessen Nebenform *qāton*: (*qātān* / קָטָן | *mikros* / μικρός). Das Hebräische meint damit den Kleinen und auch ==den Jüngsten==. [[Shemuʾel|ShəmūʾÉl]] fragt [[Yishai|Yishay]], ob alle seine Söhne da sind, und der Vater antwortet: „*Es bleibt noch der* qātān, *und siehe, er weidet die Herde*“ (*1. Samuel* 16:11). Es ist [[Dawid|Dāwid]].
 
 ### Diese Kleinen
 

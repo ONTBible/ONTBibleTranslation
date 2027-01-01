@@ -49,3 +49,5 @@ La ville qu'on y a reconnue : [[Yerushalayim|Yəřūshālayim]], et son autre ha
 ## Source
 
 4179 · מֹרִיָּה
+
+Nature : lieu

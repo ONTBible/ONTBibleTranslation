@@ -18,7 +18,7 @@ Bei den Griechen hieß „in der Zahl sein“ auch, einen Rang zu haben. Die Fei
 
 ### Der Sand am Meer
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort fast überall (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός) wieder: an 111 von 125 verglichenen Stellen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Wäre die Zahl der Söhne von* [[Yisraʾel|Yisřāʾél]] *auch wie der Sand am Meer, der Rest ist es, der gerettet wird*“ (*Römer* 9:27). Der Anfang ähnelt eher *Hosea* 2:1 (1:10), wo im Hebräischen tatsächlich *mispāř* steht, für einen Sand, den man weder messen noch zählen kann.
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort fast überall (*mispāř* / מִסְפָּר | *arithmos* / ἀριθμός) wieder: an 111 von 125 verglichenen Stellen. [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Wäre die Zahl der Söhne von* [[Yisraʾel|YisřāʾÉl]] *auch wie der Sand am Meer, der Rest ist es, der gerettet wird*“ (*Römer* 9:27). Der Anfang ähnelt eher *Hosea* 2:1 (1:10), wo im Hebräischen tatsächlich *mispāř* steht, für einen Sand, den man weder messen noch zählen kann.
 
 ### Eine Zahl zum Ausrechnen
 

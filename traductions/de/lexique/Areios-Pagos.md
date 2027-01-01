@@ -49,3 +49,5 @@ Die Stadt: [[Athenai|Athēnai]]. Die, die sich ihm anschließen: [[Dionusios]] u
 G697 · Ἄρειος Πάγος
 
 G698 · Ἀρεοπαγίτης
+
+Nature : lieu

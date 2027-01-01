@@ -30,16 +30,16 @@ House: [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]], the father.
 Twelve other people bear it.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, son of Shāʾūl]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, uncle of YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, gatekeeper married to a foreign woman]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, father of Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, father of MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, father of YəḥizqiYYāhū]]
 - [[Shallum-de-la-seconde-famille-de-Bani|Shallūm of the second family of Bānī]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, son of Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, son of Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, son of Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, son of Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, son of Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, son of YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, son of Yāvésh]]
 
 ## How we know this
@@ -53,3 +53,5 @@ Twelve other people bear it.
 — · שַׁלֻּם
 
 Several people bear this name; the number 7967 belongs to all of them.
+
+Nature : personne

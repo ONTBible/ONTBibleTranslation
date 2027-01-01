@@ -25,3 +25,5 @@ When [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends two men to spy on [[Yeriḥo|
 ## Source
 
 2792 · חֶרֶשׁ
+
+Nature : personne

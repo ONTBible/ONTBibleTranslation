@@ -33,7 +33,7 @@
 
 ## 选错了
 
-[[Dawid|Dāwid]]（达¯威德）老了。他的儿子 [[ʾAdoniyyah|ʾĂdoniyyāh]]（阿˘多尼伊雅¯°）想作王，摆下一场大宴。ʾÈvyāthāř（艾弗雅¯撒¯尔）支持他，军队的统领 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）也支持他。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）站在另一边（*列王纪上* 1:7-8）。最后作 **mèlèkh**（麦列赫）的是 [[Shelomoh|Shəlomoh]]（舍罗摩°）。
+[[Dawid|Dāwid]]（达¯威德）老了。他的儿子 [[ʾAdoniyyah|ʾĂdoniYYāh]]（阿˘多尼伊雅¯°）想作王，摆下一场大宴。ʾÈvyāthāř（艾弗雅¯撒¯尔）支持他，军队的统领 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）也支持他。[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）站在另一边（*列王纪上* 1:7-8）。最后作 **mèlèkh**（麦列赫）的是 [[Shelomoh|Shəlomoh]]（舍罗摩°）。
 
 [[Shelomoh|Shəlomoh]]（舍罗摩°）对 ʾÈvyāthāř（艾弗雅¯撒¯尔）说，他该死。不过还是留了他一命，因为他在 [[Dawid|Dāwid]]（达¯威德）面前抬过约柜，也和 [[Dawid|Dāwid]]（达¯威德）一起受过所有的苦。[[Shelomoh|Shəlomoh]]（舍罗摩°）打发他回 [[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）自己的田里去，把他的位置给了 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）。故事说，**YHWH** 从前对 [[ʿEli-kohen-à-Shiloh|ʿÉlī]]（蔼利¯）家说过一句话，就这样应验了（*列王纪上* 2:26-27）。
 
@@ -65,3 +65,5 @@
 
 54 · אֶבְיָתָר
 G8 · Ἀβιαθάρ
+
+Nature : personne

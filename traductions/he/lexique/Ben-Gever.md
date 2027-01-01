@@ -27,3 +27,5 @@
 ## Source
 
 1127 · בֶּן־גֶּבֶר
+
+Nature : personne

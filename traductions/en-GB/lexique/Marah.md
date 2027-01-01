@@ -13,7 +13,7 @@ From *mař* (מַר) — ==bitter==. *Māřāh*: ==the bitter one==. The text it
 
 ## Three days without water
 
-They have just passed through the sea. They have sung on the other side. And [[Mosheh|Moshèh]] sets [[Yisraʾel|Yisřāʾél]] on its way towards the desert of [[Shūř]]. “*They walked three days in the desert, and they did not find water*” (*Exodus* 15:22).
+They have just passed through the sea. They have sung on the other side. And [[Mosheh|Moshèh]] sets [[Yisraʾel|YisřāʾÉl]] on its way towards the desert of [[Shūř]]. “*They walked three days in the desert, and they did not find water*” (*Exodus* 15:22).
 
 Three days of walking with children and flocks, and the waterskins run dry. And here is a spring. You bend down, you drink — and you cannot drink.
 
@@ -57,3 +57,5 @@ The woman who takes up the name again: [[Naʿomi|Noʿŏmī]]. Another woman who 
 ## Source
 
 4785 · מָרָה
+
+Nature : lieu

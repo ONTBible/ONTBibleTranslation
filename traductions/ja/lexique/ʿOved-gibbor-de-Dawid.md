@@ -24,8 +24,8 @@
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd（ʿオーヴェーㇳ゙）、ʾÈflāl（エㇷラ゚ーㇽ゚）の息子]]
 - [[ʿOved|ʿŌvéd（ʿオーヴェーㇳ゙）、Boʿaz（ボʿアㇲ゙）の息子]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd（ʿオーヴェーㇳ゙）、Shəmaʿyāh（シェ˘マʿァヤー）の息子]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（ʿオーヴェーㇳ゙）、ʿĂzařyāhū（ʿア˘ザㇽヤーフー）の父]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd（ʿオーヴェーㇳ゙）、ShəmaʿYāh（シェ˘マʿァヤー）の息子]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd（ʿオーヴェーㇳ゙）、ʿĂzařYāhū（ʿア˘ザㇽヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@
 — · עוֹבֵד
 
 この名を持つ人は何人もいます。5744番は、その全員に共通の番号です。
+
+Nature : personne

@@ -35,3 +35,5 @@
 ## Source
 
 5318 · נֶפְתּוֹחַ
+
+Nature : lieu

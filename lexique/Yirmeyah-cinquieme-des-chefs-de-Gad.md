@@ -1,4 +1,4 @@
-# Yiřməyāh, cinquième des chefs de Gād
+# YiřməYāh, cinquième des chefs de Gād
 
 ## Prononciation
 
@@ -10,20 +10,20 @@
 
 ## Le **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה) veut peut-être dire « Yāh délie ». *Yāh* est une forme courte de **YHWH**.
+(*YiřməYāh* / יִרְמְיָה) veut peut-être dire « Yāh délie ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le fleuve en crue
 
-Yiřməyāh est « *le cinquième* » des onze chefs de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 12:11 (12:10)). Pour venir, sa troupe a passé le [[Yarden|Yařdén]] au premier mois de l'année. C'est le printemps : la neige fond, et le fleuve « *remplit toutes ses rives* » (*1 Chroniques* 12:16 (12:15)). À cette saison, traverser est dangereux. Eux sont passés.
+YiřməYāh est « *le cinquième* » des onze chefs de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 12:11 (12:10)). Pour venir, sa troupe a passé le [[Yarden|Yařdén]] au premier mois de l'année. C'est le printemps : la neige fond, et le fleuve « *remplit toutes ses rives* » (*1 Chroniques* 12:16 (12:15)). À cette saison, traverser est dangereux. Eux sont passés.
 
-Le dixième chef a presque le même nom, avec une syllabe de plus : [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. C'est le numéro qui les distingue.
+Le dixième chef a presque le même nom, avec une syllabe de plus : [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū]]. C'est le numéro qui les distingue.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[Yirmeyah-de-la-tribu-de-Menashsheh|Yiřməyāh de la tribu de Mənashshèh]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén chef de famille]]
+- [[Yirmeyah-de-la-tribu-de-Menashsheh|YiřməYāh de la tribu de Mənashshèh]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén chef de famille]]
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · יִרְמְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 3414 est le leur à toutes.
+
+Nature : personne

@@ -30,3 +30,5 @@ Sus hermanos: [[Pasakh|Pāsakh]] y [[ʿAshwat|ʿAshwāth]].
 ## Source
 
 1118 · בִּמְהָל
+
+Nature : personne

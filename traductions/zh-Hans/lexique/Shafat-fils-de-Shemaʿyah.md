@@ -1,4 +1,4 @@
-# Shāfāt（沙¯法¯特），Shəmaʿyāh（舍玛鄂雅¯°）的儿子
+# Shāfāt（沙¯法¯特），ShəmaʿYāh（舍玛鄂雅¯°）的儿子
 
 ## 读音
 
@@ -13,13 +13,13 @@
 
 ## 说是六个，名字只有五个
 
-[[Dawid|Dāwid]]（达¯威德）家的 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）有一份儿子的名单，Shāfāt（沙¯法¯特）在最后。名单刚写完他，这一节就报出总数：“*六个*”（*历代志上* 3:22）。可是重新数一遍，只有五个名字：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（易格阿¯勒）、[[Bariaḥ|Bāřīaḥ]]（巴¯哩¯娅合）、[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）和 Shāfāt（沙¯法¯特）。也许抄写时漏掉了一个。也可能这个数目把他们的父亲 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）也算了进去。最有名的 Shāfāt（沙¯法¯特），是 **nāvīʾ**（纳¯维¯′） [[ʾElishaʿ|ʾĔlīshāʿ]]（艾˘利¯沙¯鄂）的[[Shafat-pere-d-ʾElishaʿ|父亲]]（*列王纪上* 19:16）。
+[[Dawid|Dāwid]]（达¯威德）家的 [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（舍玛鄂雅¯°）有一份儿子的名单，Shāfāt（沙¯法¯特）在最后。名单刚写完他，这一节就报出总数：“*六个*”（*历代志上* 3:22）。可是重新数一遍，只有五个名字：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（易格阿¯勒）、[[Bariaḥ|Bāřīaḥ]]（巴¯哩¯娅合）、[[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（讷亚尔雅¯°）和 Shāfāt（沙¯法¯特）。也许抄写时漏掉了一个。也可能这个数目把他们的父亲 [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（舍玛鄂雅¯°）也算了进去。最有名的 Shāfāt（沙¯法¯特），是 **nāvīʾ**（纳¯维¯′） [[ʾElishaʿ|ʾĔlīshāʿ]]（艾˘利¯沙¯鄂）的[[Shafat-pere-d-ʾElishaʿ|父亲]]（*列王纪上* 19:16）。
 
 ## 另见
 
-家人：父亲 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+家人：父亲 [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
-兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（易格阿¯勒）、[[Bariaḥ|Bāřīaḥ]]（巴¯哩¯娅合）和 [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]]（讷亚尔雅¯°）。
+兄弟：[[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]（海特图¯什）、[[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]]（易格阿¯勒）、[[Bariaḥ|Bāřīaḥ]]（巴¯哩¯娅合）和 [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]]（讷亚尔雅¯°）。
 
 ## 同名的人
 
@@ -41,3 +41,5 @@
 — · שָׁפָט
 
 叫这个名字的不止一个人；编号 8202 是他们共用的。
+
+Nature : personne

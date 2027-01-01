@@ -26,3 +26,5 @@ Hidday（ヒッダィ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）のえり�
 ## Source
 
 1914 · הִדַּי
+
+Nature : personne

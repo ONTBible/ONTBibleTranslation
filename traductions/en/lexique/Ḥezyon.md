@@ -15,7 +15,7 @@
 
 Ḥèzyōn appears only at the moment when his grandson is introduced. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of [[Yehudah|Yəhūdāh]], sends silver and gold to [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], “*son of [[Tavrimmon|Tavřimmon]], son of Ḥèzyōn, **mèlèkh** of [[ʾAram|ʾĂřām]], who lived in [[Dammeseq|Dammèsèq]]*” (*1 Kings* 15:18).
 
-So three generations are named all at once. The text does not say clearly whether Ḥèzyōn reigned too. [[ʾAram|ʾĂřām]] is the country next to [[Yisraʾel|Yisřāʾél]], to the north.
+So three generations are named all at once. The text does not say clearly whether Ḥèzyōn reigned too. [[ʾAram|ʾĂřām]] is the country next to [[Yisraʾel|YisřāʾÉl]], to the north.
 
 ## See also
 
@@ -29,3 +29,5 @@ Son: [[Tavrimmon|Tavřimmon]].
 ## Source
 
 2383 · חֶזְיוֹן
+
+Nature : personne

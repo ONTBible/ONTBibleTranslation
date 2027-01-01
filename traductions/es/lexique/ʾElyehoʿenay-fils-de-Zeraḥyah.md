@@ -1,4 +1,4 @@
-# ʾÈlyəhōʿénay, hijo de Zəřaḥyāh
+# ʾÈlYəhōʿénay, hijo de ZəřaḥYāh
 
 ## Pronunciación
 
@@ -11,23 +11,23 @@
 
 ## El **Shém**
 
-(*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) significa «mis ojos están vueltos hacia **YHWH**».
+(*ʾÈlYəhōʿénay* / אֶלְיְהוֹעֵינַי) significa «mis ojos están vueltos hacia **YHWH**».
 
 ## Doscientos hombres que conducir
 
-ʾÈlyəhōʿénay, hijo de [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], deja [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Conduce a doscientos hombres de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 8:4). Solo otras dos familias de ese viaje son más numerosas.
+ʾÈlYəhōʿénay, hijo de [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]], deja [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Conduce a doscientos hombres de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 8:4). Solo otras dos familias de ese viaje son más numerosas.
 
-Los suyos ya habían dado mucha gente al primer regreso: 2 812 hombres (*Esdras* 2:6). Los que conduce ʾÈlyəhōʿénay se habían quedado en [[Bavel|Bāvèl]] hasta entonces.
+Los suyos ya habían dado mucha gente al primer regreso: 2 812 hombres (*Esdras* 2:6). Los que conduce ʾÈlYəhōʿénay se habían quedado en [[Bavel|Bāvèl]] hasta entonces.
 
 ## Ver también
 
-Su casa: [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], su padre.
+Su casa: [[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]], su padre.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay, hijo de Məshèlèmyāhū]]
+- [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay, hijo de MəshèlèmYāhū]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · אֶלְיְהוֹעֵינַי
 
 Varias personas llevan este nombre; el número 454 es el de todas ellas.
+
+Nature : personne

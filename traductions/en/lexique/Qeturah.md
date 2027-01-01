@@ -43,3 +43,5 @@ Children: [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Midyan
 ## Source
 
 6989 · קְטוּרָה
+
+Nature : personne

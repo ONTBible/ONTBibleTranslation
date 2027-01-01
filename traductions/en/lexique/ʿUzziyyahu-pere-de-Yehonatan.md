@@ -1,4 +1,4 @@
-# ʿUzziyyāhū, father of Yəhōnāthān
+# ʿUzziYYāhū, father of Yəhōnāthān
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*ʿUzziyyāhū* / עֻזִּיָּהוּ) means “my strength is Yāhū”. *Yāhū* is a short form of **YHWH**.
+(*ʿUzziYYāhū* / עֻזִּיָּהוּ) means “my strength is Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## Before the king of the same name
 
-This ʿUzziyyāhū is named only as a father. His son [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] watches over [[Dawid|Dāwid]]'s storerooms in the countryside (*1 Chronicles* 27:25). We know neither his tribe nor his trade. Much later, a **mèlèkh** of [[Yehudah|Yəhūdāh]] will bear the same name: [[ʿUzziyyahu|ʿUzziyyāhū]]. He too will have a great deal of land, vines and animals (*2 Chronicles* 26:10).
+This ʿUzziYYāhū is named only as a father. His son [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] watches over [[Dawid|Dāwid]]'s storerooms in the countryside (*1 Chronicles* 27:25). We know neither his tribe nor his trade. Much later, a **mèlèkh** of [[Yehudah|Yəhūdāh]] will bear the same name: [[ʿUzziyyahu|ʿUzziYYāhū]]. He too will have a great deal of land, vines and animals (*2 Chronicles* 26:10).
 
 ## See also
 
@@ -25,7 +25,7 @@ Son: [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]].
 
 One other person bears it.
 
-- [[ʿUzziyyahu|ʿUzziyyāhū, son of ʾĂmatsyāhū]]
+- [[ʿUzziyyahu|ʿUzziYYāhū, son of ʾĂmatsYāhū]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · עֻזִּיָּהוּ
 
 Several people bear this name; the number 5818 belongs to all of them.
+
+Nature : personne

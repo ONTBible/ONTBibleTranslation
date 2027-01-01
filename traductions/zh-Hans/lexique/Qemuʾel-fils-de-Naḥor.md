@@ -1,4 +1,4 @@
-# Qəmūʾél（客穆¯埃勒），Nāḥōř（纳¯豁¯尔）的儿子
+# QəmūʾÉl（客穆¯埃勒），Nāḥōř（纳¯豁¯尔）的儿子
 
 ## 读音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Qəmūʾél* / קְמוּאֵל）（客穆¯埃勒）。我们不知道这个名字是什么意思。
+（*QəmūʾÉl* / קְמוּאֵל）（客穆¯埃勒）。我们不知道这个名字是什么意思。
 
 ## 八个里的第三个
 
-[[Milkah|Milkāh]]（米勒卡¯°）给 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）生了八个儿子。其中六个，名单没有提到他们有孩子。Qəmūʾél（客穆¯埃勒）是两个例外之一：他是“[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]（阿˘喇¯姆）*的父亲*”（*创世记* 22:21）。另一个是 [[Betuʾel|Bəthūʾél]]（伯素¯埃勒），[[Rivqah|Řivqāh]]（哩弗喀¯°）的父亲。
+[[Milkah|Milkāh]]（米勒卡¯°）给 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔）生了八个儿子。其中六个，名单没有提到他们有孩子。QəmūʾÉl（客穆¯埃勒）是两个例外之一：他是“[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]（阿˘喇¯姆）*的父亲*”（*创世记* 22:21）。另一个是 [[Betuʾel|BəthūʾÉl]]（伯素¯埃勒），[[Rivqah|Řivqāh]]（哩弗喀¯°）的父亲。
 
 关于他，圣经没有再多说。另有两个人也叫这个名字：一个属于 [[ʾEfrayim|ʾÈfřayim]]（艾夫喇易姆）支派，一个属于 [[Lewi|Léwī]]（莱威¯）支派。
 
@@ -23,7 +23,7 @@
 
 父母：父亲 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳¯豁¯尔），母亲 [[Milkah|Milkāh]]（米勒卡¯°）。
 
-兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|Bəthūʾél]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
+兄弟：[[ʿUts-fils-de-Naḥor|ʿŪts]]（伍¯茨）、[[Buz-fils-de-Naḥor|Būz]]（布¯兹）、[[Kesed|Kèsèd]]（开赛德）、[[Ḥazo|Ḥăzō]]（海˘佐¯）、[[Pildash|Pildāsh]]（皮勒达¯什）、[[Yidlaf|Yidlāf]]（易德拉¯夫）、[[Betuʾel|BəthūʾÉl]]（伯素¯埃勒）、[[Tevaḥ|Tèvaḥ]]（帖瓦合）、[[Gaḥam]]（加海姆）、[[Taḥash-fils-de-Naḥor|Taḥash]]（塔海什）和 [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh]]（玛亚˘桦¯°）。
 
 儿子：[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]（阿˘喇¯姆）。
 
@@ -31,8 +31,8 @@
 
 另有两个人也叫这个名字。
 
-- [[Qemuʾel-de-la-tribu-de-Lewi|Léwī（莱威¯）支派的 Qəmūʾél（客穆¯埃勒）]]
-- [[Qemuʾel-fils-de-Shiftan|Qəmūʾél（客穆¯埃勒），Shiftān（席夫塔¯恩）的儿子]]
+- [[Qemuʾel-de-la-tribu-de-Lewi|Léwī（莱威¯）支派的 QəmūʾÉl（客穆¯埃勒）]]
+- [[Qemuʾel-fils-de-Shiftan|QəmūʾÉl（客穆¯埃勒），Shiftān（席夫塔¯恩）的儿子]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@
 — · קְמוּאֵל
 
 叫这个名字的不止一个人；编号 7055 是他们共用的。
+
+Nature : personne

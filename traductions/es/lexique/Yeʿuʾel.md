@@ -1,4 +1,4 @@
-# Yəʿūʾél
+# YəʿūʾÉl
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Yəʿūʾél* / יְעוּאֵל). No se sabe con exactitud qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
+(*YəʿūʾÉl* / יְעוּאֵל). No se sabe con exactitud qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
 
 ## Seiscientas noventa personas
 
-Yəʿūʾél es un jefe de familia de la tribu de [[Yehudah|Yəhūdāh]]. Desciende de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], uno de los dos gemelos que [[Tamar-belle-fille-de-Yehudah|Tāmāř]] le había dado a [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. El otro gemelo es [[Perets-fils-de-Yehudah|Pèřèts]], y a sus descendientes se los nombra dos versículos antes.
+YəʿūʾÉl es un jefe de familia de la tribu de [[Yehudah|Yəhūdāh]]. Desciende de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], uno de los dos gemelos que [[Tamar-belle-fille-de-Yehudah|Tāmāř]] le había dado a [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. El otro gemelo es [[Perets-fils-de-Yehudah|Pèřèts]], y a sus descendientes se los nombra dos versículos antes.
 
-Vueltos de [[Bavel|Bāvèl]], Yəʿūʾél y los suyos se instalan en [[Yerushalayim|Yəřūshālayim]]: «*y sus hermanos, seiscientos noventa*» (*1 Crónicas* 9:6). Un solo nombre le basta al texto para todo ese grupo.
+Vueltos de [[Bavel|Bāvèl]], YəʿūʾÉl y los suyos se instalan en [[Yerushalayim|Yəřūshālayim]]: «*y sus hermanos, seiscientos noventa*» (*1 Crónicas* 9:6). Un solo nombre le basta al texto para todo ese grupo.
 
 ## Cómo lo sabemos
 
@@ -28,3 +28,5 @@ Vueltos de [[Bavel|Bāvèl]], Yəʿūʾél y los suyos se instalan en [[Yerushal
 ## Source
 
 3262 · יְעוּאֵל
+
+Nature : personne

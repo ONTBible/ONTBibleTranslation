@@ -1,4 +1,4 @@
-# Mīkhāʾél, der malʾākh
+# MīkhāʾÉl, der malʾākh
 
 ## Aussprache
 
@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Mīkhāʾél* / מִיכָאֵל). Drei kleine Stücke: *mī*, „wer“; *khā*, „wie“; *ʾÉl*. ==Wer ist wie **ʾÉl**?==
+(*MīkhāʾÉl* / מִיכָאֵל). Drei kleine Stücke: *mī*, „wer“; *khā*, „wie“; *ʾÉl*. ==Wer ist wie **ʾÉl**?==
 
 Dieser Name ist ==eine Frage==. Er sagt von dem, der ihn trägt, nicht, dass er groß ist. Er lenkt den Blick woandershin, und jedes Mal, wenn man ihn ruft, stellt man sie wieder.
 
@@ -23,19 +23,19 @@ Die drei anderen Stellen sind in *Daniel*, und dort wird alles anders.
 
 ## Der für ein Volk dasteht
 
-[[Dāniyyéʾl]] hat eine Vision. Ein Bote erklärt ihm seine Verspätung: Er wurde vom **sař** des Königreichs [[Paras|Pāřas]], Persien, aufgehalten. Und jemand kam ihm zu Hilfe, „[[Mīkhāʾél]]*, einer der ersten* **sāřīm**“ (*Daniel* 10:13).
+[[DāniyyÉʾl]] hat eine Vision. Ein Bote erklärt ihm seine Verspätung: Er wurde vom **sař** des Königreichs [[Paras|Pāřas]], Persien, aufgehalten. Und jemand kam ihm zu Hilfe, „[[MīkhāʾÉl]]*, einer der ersten* **sāřīm**“ (*Daniel* 10:13).
 
-Etwas weiter ist er „*euer* **sař**“ (10:21). Dann kommt die letzte Szene, zur Zeit der großen Not: „*in jener Zeit wird dastehen* [[Mīkhāʾél]]*, der große* **sař***, der über den Söhnen deines Volkes steht*“ (12:1).
+Etwas weiter ist er „*euer* **sař**“ (10:21). Dann kommt die letzte Szene, zur Zeit der großen Not: „*in jener Zeit wird dastehen* [[MīkhāʾÉl]]*, der große* **sař***, der über den Söhnen deines Volkes steht*“ (12:1).
 
 ==Er steht da.== Das ist seine Haltung. Der Text sagt nicht, dass er über dieses Volk herrscht. Er sagt, dass er aufrecht steht.
 
 ## In den anderen Büchern
 
-Das Buch *Ḥănōkh* stellt ihn unter die vier, die von oben auf die Erde schauen und das vergossene Blut sehen, zusammen mit ʾŪřīʾél, [[Řāfāʾél]] und [[Gavřīʾél]] (9:1).
+Das Buch *Ḥănōkh* stellt ihn unter die vier, die von oben auf die Erde schauen und das vergossene Blut sehen, zusammen mit ʾŪřīʾÉl, [[ŘāfāʾÉl]] und [[GavřīʾÉl]] (9:1).
 
 Und in *Tōlədōth ʾĀdām wə-Ḥawwāh* ist er ==der erste **malʾākh**, den die ONT bei seinem Namen nennt==. Er kommt, um **ʾĀdām** zu holen und ihn in einer Vision emporzuheben, und er steht bei seinem Leib, als er stirbt.
 
-Ein **malʾākh** ist ein Gesandter: Das Wort sagt seinen Auftrag, nicht, woraus er gemacht ist. Mīkhāʾél ist sein Name. ==Das eine sagt das Amt, das andere sagt, wen man ruft.==
+Ein **malʾākh** ist ein Gesandter: Das Wort sagt seinen Auftrag, nicht, woraus er gemacht ist. MīkhāʾÉl ist sein Name. ==Das eine sagt das Amt, das andere sagt, wen man ruft.==
 
 ## Auf Griechisch
 
@@ -47,7 +47,7 @@ Der Name klingt fast wie im Hebräischen, aber seine Frage, „wer ist wie **ʾ�
 
 ## Siehe auch
 
-Die anderen Gesandten mit Namen: [[Řāfāʾél]], [[Gavřīʾél]] und [[Yahōʾél]] im *Ḥăzōn ʾAvřāhām*.
+Die anderen Gesandten mit Namen: [[ŘāfāʾÉl]], [[GavřīʾÉl]] und [[YahōʾÉl]] im *Ḥăzōn ʾAvřāhām*.
 
 Was er ist: ein **malʾākh** und, in *Daniel*, ein **sař**.
 
@@ -55,16 +55,16 @@ Was er ist: ein **malʾākh** und, in *Daniel*, ein **sař**.
 
 Zehn weitere Personen tragen ihn.
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, Anführer von tausend aus Mənashshèh]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, Sohn von ʾĂvīḥayil]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, Sohn von Baʿăséyāh]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, Sohn von Bəřiʿāh]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, Sohn von Yizřaḥyāh]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, Sohn von Yəhōshāfāt]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, Sohn von Yəshīshay]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, Vater von Səthūř]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, Vater von Zəvadyāh]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, Vater von ʿOmřī]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl, Anführer von tausend aus Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl, Sohn von ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl, Sohn von BaʿăséYāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl, Sohn von Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl, Sohn von YizřaḥYāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl, Sohn von Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl, Sohn von Yəshīshay]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl, Vater von Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl, Vater von ZəvadYāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl, Vater von ʿOmřī]]
 
 ## Woher wir das wissen
 
@@ -79,3 +79,5 @@ Zehn weitere Personen tragen ihn.
 G3413 · Μιχαήλ
 
 Mehrere Personen tragen diesen Namen; die Nummer 4317 gehört ihnen allen.
+
+Nature : messager

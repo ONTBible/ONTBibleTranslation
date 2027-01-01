@@ -33,3 +33,5 @@ Der Fels kehrt bei *Jesaja* wieder. **YHWH** wird [[ʾAssur|ʾAshshūř]] schlag
 ## Source
 
 6159 · עֹרֵב
+
+Nature : personne

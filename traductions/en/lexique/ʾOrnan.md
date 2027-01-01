@@ -14,7 +14,7 @@
 
 ## A Yəvūsī in the city of Dāwid
 
-ʾOřnān is not from [[Yisraʾel|Yisřāʾél]]. He is a [[Yevousi|Yəvūsī]], from the people who held [[Yerushalayim|Yəřūshālayim]] before [[Dawid|Dāwid]] took it. He still lives there. He has four sons, oxen and a threshing floor: a flat, hard piece of ground where wheat is beaten to separate the grain from the straw.
+ʾOřnān is not from [[Yisraʾel|YisřāʾÉl]]. He is a [[Yevousi|Yəvūsī]], from the people who held [[Yerushalayim|Yəřūshālayim]] before [[Dawid|Dāwid]] took it. He still lives there. He has four sons, oxen and a threshing floor: a flat, hard piece of ground where wheat is beaten to separate the grain from the straw.
 
 ## The sword above the threshing floor
 
@@ -42,7 +42,7 @@ In this second story, one sentence is surprising: “*All this, ʾĂřawnāh the
 
 [[Dawid|Dāwid]] builds the altar. Fire comes down from the sky onto the offering, and the envoy puts his sword back in its sheath (*1 Chronicles* 21:26-27). [[Dawid|Dāwid]] then decides that the house of **YHWH** will be there (*1 Chronicles* 22:1).
 
-It is his son [[Shelomoh|Shəlomoh]] who builds it, “*on the threshing floor of ʾOřnān the [[Yevousi|Yəvūsī]]*”, on Mount [[Moriyyah|Mořiyyāh]] (*2 Chronicles* 3:1). The great sanctuary of [[Yisraʾel|Yisřāʾél]] stands in the place where a foreigner threshed his wheat.
+It is his son [[Shelomoh|Shəlomoh]] who builds it, “*on the threshing floor of ʾOřnān the [[Yevousi|Yəvūsī]]*”, on Mount [[Moriyyah|Mořiyyāh]] (*2 Chronicles* 3:1). The great sanctuary of [[Yisraʾel|YisřāʾÉl]] stands in the place where a foreigner threshed his wheat.
 
 ## How we know this
 
@@ -53,3 +53,5 @@ It is his son [[Shelomoh|Shəlomoh]] who builds it, “*on the threshing floor o
 ## Source
 
 771 · אׇרְנָן
+
+Nature : personne

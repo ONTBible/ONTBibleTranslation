@@ -13,13 +13,13 @@
 
 ## 四个儿子，率领五百人
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派有五百个男人出征，往 [[Seʿir|Séʿīř]]（塞依¯尔）山里去。走在前面的是四兄弟：“*Yishʿī（易什依¯）的儿子 [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（珀拉特雅¯°）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（讷亚尔雅¯°）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（叻法¯雅¯°）和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]*（伍兹济¯埃勒）”（*历代志上* 4:42）。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派有五百个男人出征，往 [[Seʿir|Séʿīř]]（塞依¯尔）山里去。走在前面的是四兄弟：“*Yishʿī（易什依¯）的儿子 [[Pelatyah-fils-de-Yishʿi|PəlatYāh]]（珀拉特雅¯°）、[[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]]（讷亚尔雅¯°）、[[Refayah-fils-de-Yishʿi|ŘəfāYāh]]（叻法¯雅¯°）和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]]*（伍兹济¯埃勒）”（*历代志上* 4:42）。
 
 没有说 Yishʿī（易什依¯）也在场。文本提到他，是因为他的四个儿子一起带队。他们打败了 [[ʿAmaleq|ʿĂmāléq]]（亚˘玛¯莱刻）剩下的人，在山里住了下来。
 
 ## 另见
 
-儿女：[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]（珀拉特雅¯°）、[[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]]（讷亚尔雅¯°）、[[Refayah-fils-de-Yishʿi|Řəfāyāh]]（叻法¯雅¯°）和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]]（伍兹济¯埃勒）。
+儿女：[[Pelatyah-fils-de-Yishʿi|PəlatYāh]]（珀拉特雅¯°）、[[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]]（讷亚尔雅¯°）、[[Refayah-fils-de-Yishʿi|ŘəfāYāh]]（叻法¯雅¯°）和 [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]]（伍兹济¯埃勒）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@
 — · יִשְׁעִי
 
 叫这个名字的不止一个人；编号 3469 是他们共用的。
+
+Nature : personne

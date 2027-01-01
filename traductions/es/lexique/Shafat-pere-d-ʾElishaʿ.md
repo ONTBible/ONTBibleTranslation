@@ -13,9 +13,9 @@
 
 ## Una granja en ʾĀvél Məḥōlāh
 
-Shāfāt es el padre de [[ʾElishaʿ|ʾĔlīshāʿ]]. La familia vive en [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Tiene tierra y animales: cuando llega [[ʾEliyyahu|ʾÉliyyāhū]], doce yuntas de bueyes están arando, y el hijo lleva la última (*1 Reyes* 19:19).
+Shāfāt es el padre de [[ʾElishaʿ|ʾĔlīshāʿ]]. La familia vive en [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Tiene tierra y animales: cuando llega [[ʾEliyyahu|ʾÉliYYāhū]], doce yuntas de bueyes están arando, y el hijo lleva la última (*1 Reyes* 19:19).
 
-[[ʾEliyyahu|ʾÉliyyāhū]] echa su manto sobre el joven. Es una llamada a seguirlo. [[ʾElishaʿ|ʾĔlīshāʿ]] pide una sola cosa: «*Déjame besar a mi padre y a mi madre, e iré detrás de ti*» (*1 Reyes* 19:20). Luego mata su yunta de bueyes, hace una comida para la gente, y parte.
+[[ʾEliyyahu|ʾÉliYYāhū]] echa su manto sobre el joven. Es una llamada a seguirlo. [[ʾElishaʿ|ʾĔlīshāʿ]] pide una sola cosa: «*Déjame besar a mi padre y a mi madre, e iré detrás de ti*» (*1 Reyes* 19:20). Luego mata su yunta de bueyes, hace una comida para la gente, y parte.
 
 ## «Hijo de Shāfāt»
 
@@ -32,7 +32,7 @@ Su hijo: [[ʾElishaʿ|ʾĔlīshāʿ]].
 Otras cuatro personas lo llevan.
 
 - [[Shafat-de-la-tribu-de-Gad|Shāfāt de la tribu de Gād]]
-- [[Shafat-fils-de-Shemaʿyah|Shāfāt, hijo de Shəmaʿyāh]]
+- [[Shafat-fils-de-Shemaʿyah|Shāfāt, hijo de ShəmaʿYāh]]
 - [[Shafat-fils-de-ʿAdlay|Shāfāt, hijo de ʿAdlāy]]
 - [[Shafat-fils-de-Ḥori|Shāfāt, hijo de Ḥōřī]]
 
@@ -47,3 +47,5 @@ Otras cuatro personas lo llevan.
 — · שָׁפָט
 
 Varias personas llevan este nombre; el número 8202 es el de todas ellas.
+
+Nature : personne

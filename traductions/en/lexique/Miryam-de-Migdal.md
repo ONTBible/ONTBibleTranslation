@@ -79,3 +79,5 @@ G3137 · Μαρία
 G3137 · Μαριάμ
 
 Hebrew knows this name through the sister of Moshèh (4813). The Miřyām of Migdal does not appear in any Hebrew verse: she comes to us only from the Greek, Μαρία or Μαριάμ. It is the same name.
+
+Nature : personne

@@ -18,7 +18,7 @@ Die ersten beiden Fälle kennen auch die Erzählungen. Soldaten „exagousin“ 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, lassen sich 105 Stellen vergleichen. An 98 davon steht im Hebräischen (*yātsāʾ* / יָצָא | *exagō* / ἐξάγω), „hinausgehen“, hier „hinausgehen lassen“.
 
-==Es ist ein Verb für die Befreiung des Volkes.== Vier von zwölf Stellen kommen darauf zurück. [[Stefanos]] sagt von [[Mosheh|Moshèh]]: „*Er ist es, der sie* exēgagen“ (*Apostelgeschichte* 7:36). Der Brief an die Hebräer zitiert [[Yirmeyahu|Yiřməyāhū]]: der Tag, an dem, wie **YHWH** sagt, „*ich ihre Hand nahm, um sie aus dem Land* [[Mitsrayim|Mitsřayim]] *zu* exagagein“ (*Hebräer* 8:9). Unter diesem Verb hat das Hebräische in *Jeremia* 31:32 tatsächlich *yātsāʾ*.
+==Es ist ein Verb für die Befreiung des Volkes.== Vier von zwölf Stellen kommen darauf zurück. [[Stefanos]] sagt von [[Mosheh|Moshèh]]: „*Er ist es, der sie* exēgagen“ (*Apostelgeschichte* 7:36). Der Brief an die Hebräer zitiert [[Yirmeyahu|YiřməYāhū]]: der Tag, an dem, wie **YHWH** sagt, „*ich ihre Hand nahm, um sie aus dem Land* [[Mitsrayim|Mitsřayim]] *zu* exagagein“ (*Hebräer* 8:9). Unter diesem Verb hat das Hebräische in *Jeremia* 31:32 tatsächlich *yātsāʾ*.
 
 ## Woher wir das wissen
 

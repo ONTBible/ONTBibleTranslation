@@ -40,3 +40,5 @@ Its gods: [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]], [[ʿAn
 ## Source
 
 5617 · סְפַרְוַיִם
+
+Nature : lieu

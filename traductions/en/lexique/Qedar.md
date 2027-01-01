@@ -13,7 +13,7 @@
 
 ## The second of the twelve
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]] has twelve sons. Qédāř is born second, after [[Nevayot|Nəvāyōth]] (*Genesis* 25:13). Each of the twelve becomes the leader of a people, with its villages and its camps (*Genesis* 25:16).
+[[Yishmaʿeʾl|YishmāʿÉʾl]] has twelve sons. Qédāř is born second, after [[Nevayot|Nəvāyōth]] (*Genesis* 25:13). Each of the twelve becomes the leader of a people, with its villages and its camps (*Genesis* 25:16).
 
 Of the man himself, we know nothing else. Everywhere else, Qédāř is the name of his descendants, nomads of the desert of Arabia. None of his brothers is mentioned as often.
 
@@ -27,19 +27,19 @@ In a psalm, a man complains of living as a stranger, “*near the tents of Qéd�
 
 Qédāř raises sheep and goats. Its leaders trade with [[Tsor|Tsoř]], the great port: they sell it lambs, rams and goats (*Ezekiel* 27:21).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] pictures these flocks on the way to [[Yerushalayim|Yəřūshālayim]]: “*All the flocks of Qédāř will gather to you*” (*Isaiah* 60:7). Elsewhere, he invites the villages of Qédāř to raise their voice, along with the whole desert (*Isaiah* 42:11).
+[[Yeshaʿyahu|YəshaʿYāhū]] pictures these flocks on the way to [[Yerushalayim|Yəřūshālayim]]: “*All the flocks of Qédāř will gather to you*” (*Isaiah* 60:7). Elsewhere, he invites the villages of Qédāř to raise their voice, along with the whole desert (*Isaiah* 42:11).
 
 ## The end announced
 
-Qédāř also has archers, **gibbōřīm**, fighters who are feared. Yet [[Yeshaʿyahu|Yəshaʿyāhū]] announces that in one year, counted to the day, “*all the **kāvōd** of Qédāř will come to an end*”: everything that makes its weight and its strength. Of the archers, few will be left (*Isaiah* 21:16-17).
+Qédāř also has archers, **gibbōřīm**, fighters who are feared. Yet [[Yeshaʿyahu|YəshaʿYāhū]] announces that in one year, counted to the day, “*all the **kāvōd** of Qédāř will come to an end*”: everything that makes its weight and its strength. Of the archers, few will be left (*Isaiah* 21:16-17).
 
-[[Yirmeyahu|Yiřməyāhū]] speaks of the blow dealt to them by [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of [[Bavel|Bāvèl]]. The order is given to take their tents, their flocks and their camels (*Jeremiah* 49:28-29). ==It is a people that lives undisturbed, says the text, without gates or bolts== (*Jeremiah* 49:31).
+[[Yirmeyahu|YiřməYāhū]] speaks of the blow dealt to them by [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of [[Bavel|Bāvèl]]. The order is given to take their tents, their flocks and their camels (*Jeremiah* 49:28-29). ==It is a people that lives undisturbed, says the text, without gates or bolts== (*Jeremiah* 49:31).
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -49,3 +49,5 @@ Brothers and sisters: [[Nevayot|Nəvāyōth]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mi
 ## Source
 
 6938 · קֵדָר
+
+Nature : personne · peuple

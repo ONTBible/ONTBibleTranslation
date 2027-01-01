@@ -13,9 +13,9 @@
 
 ## L'enfant qui s'échappe
 
-Hădad est de la famille royale d'[[ʾEdom|ʾĔdōm]]. Il est encore un petit garçon quand l'armée de [[Dawid|Dāwid]] envahit son pays. [[Yoʾav|Yōʾāv]], le chef de l'armée, y reste six mois et fait tuer les hommes (*1 Rois* 11:16).
+Hădad est de la famille royale d'[[ʾEdom|ʾĔdōm]]. Il est encore un petit garçon quand l'armée de [[Dawid|Dāwid]] envahit son pays. [[Yoʾav|Yōʾāv]], le chef de l'armée, y reste six mois et tue tous les mâles (*1 Rois* 11:15-16).
 
-Quelques serviteurs de son père l'emmènent. Ils passent par [[Midyan|Midyān]], puis par [[Paʾran|Pāʾřān]], et arrivent à [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] donne à l'enfant une maison, du pain et une terre.
+Quelques serviteurs de [[Le-pere-de-Hadad-l-ʾAdomi|son père]] l'emmènent. Ils passent par [[Midyan|Midyān]], puis par [[Paʾran|Pāʾřān]], et arrivent à [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] donne à l'enfant une maison, du pain et une terre.
 
 ## « Laisse-moi partir »
 
@@ -36,7 +36,7 @@ Son fils : [[Genuvat|Gənuvath]].
 Deux autres personnes le portent.
 
 - [[Hadad-fils-de-Bedad|Hădad, fils de Bədad]]
-- [[Hadad-mari-de-Mehetavʾel|Hădad, mari de Məhétavʾél]]
+- [[Hadad-mari-de-Mehetavʾel|Hădad, mari de MəhétavʾÉl]]
 
 ## D'où nous le savons
 
@@ -50,3 +50,5 @@ Deux autres personnes le portent.
 — · הֲדַד
 
 Plusieurs personnes portent ce nom ; le numéro 1908 est le leur à toutes.
+
+Nature : personne

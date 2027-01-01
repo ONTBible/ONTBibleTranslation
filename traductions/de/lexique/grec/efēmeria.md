@@ -10,7 +10,7 @@
 
 Im Tempel dienen nicht alle **kohănīm** gleichzeitig. Sie sind in Gruppen eingeteilt, und jede Gruppe hat ihre Tage. Diese Dienstzeit und die Gruppe, die sie übernimmt, heißen (*efēmeria* / ἐφημερία). Man hört darin *hēmera*, den Tag.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ist ein **kohén** „*aus der* efēmeria“ von [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*Lukas* 1:5). Der Name kommt von weit her: Als man das Los über die Dienstabteilungen warf, fiel ihm die achte zu (*1. Chronik* 24:10). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] dient also „*in der Reihenfolge seiner* efēmeria“ (*Lukas* 1:8) an dem Tag, an dem er hineingeht, um das Räucherwerk darzubringen.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], der Vater von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], ist ein **kohén** „*aus der* efēmeria“ von [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]] (*Lukas* 1:5). Der Name kommt von weit her: Als man das Los über die Dienstabteilungen warf, fiel ihm die achte zu (*1. Chronik* 24:10). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] dient also „*in der Reihenfolge seiner* efēmeria“ (*Lukas* 1:8) an dem Tag, an dem er hineingeht, um das Räucherwerk darzubringen.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, ließen sich nur vier Stellen mit dem Hebräischen vergleichen. Zweimal gibt das Wort dort *maḥăloqèth* wieder, eine Abteilung: Das ist zu wenig, um daraus eine Regel abzuleiten.
 

@@ -1,4 +1,4 @@
-# ʿĂnāyāh, Oberhaupt des Volkes unter Nəḥèmyāh
+# ʿĂnāYāh, Oberhaupt des Volkes unter NəḥèmYāh
 
 ## Aussprache
 
@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*ʿĂnāyāh* / עֲנָיָה) bedeutet „Yāh hat geantwortet“, von *ʿānāh*, antworten. Yāh ist eine Kurzform von **YHWH**.
+(*ʿĂnāYāh* / עֲנָיָה) bedeutet „Yāh hat geantwortet“, von *ʿānāh*, antworten. Yāh ist eine Kurzform von **YHWH**.
 
 ## Vielleicht der Mann vom Podium
 
-ʿĂnāyāh ist der neunundzwanzigste der Oberhäupter des Volkes, nach [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemia* 10:23 (10:22)).
+ʿĂnāYāh ist der neunundzwanzigste der Oberhäupter des Volkes, nach [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemia* 10:23 (10:22)).
 
-Dieser Name kommt in der Bibel nur zweimal vor, und im Abstand von wenigen Wochen. Am ersten Tag des siebten Monats steht [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ein ʿĂnāyāh]] rechts von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], der vor dem ganzen Volk die *tōřāh* liest (*Nehemia* 8:4). Dann kommt die schriftliche Verpflichtung, dieser *tōřāh* zu folgen. Es liegt nahe, darin denselben Mann zu sehen. Der Text sagt es nicht.
+Dieser Name kommt in der Bibel nur zweimal vor, und im Abstand von wenigen Wochen. Am ersten Tag des siebten Monats steht [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ein ʿĂnāYāh]] rechts von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], der vor dem ganzen Volk die *tōřāh* liest (*Nehemia* 8:4). Dann kommt die schriftliche Verpflichtung, dieser *tōřāh* zu folgen. Es liegt nahe, darin denselben Mann zu sehen. Der Text sagt es nicht.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh, steht rechts von ʿÈzřāʾ]]
+- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh, steht rechts von ʿÈzřāʾ]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · עֲנָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6043 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Tōviyyāh, mit Ḥèlday aus Bāvèl gekommen
+# TōviYYāh, mit Ḥèlday aus Bāvèl gekommen
 
 ## Aussprache
 
@@ -10,20 +10,20 @@
 
 ## Der **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה). Der Name bedeutet „Yāh ist mein Gut“. Man hört darin das Wort **tōv**, gut. *Yāh* ist eine Kurzform von **YHWH**.
+(*TōviYYāh* / טוֹבִיָּה). Der Name bedeutet „Yāh ist mein Gut“. Man hört darin das Wort **tōv**, gut. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Gold für eine Krone
 
-Tōviyyāh ist einer der drei Männer, von denen [[Zekharyah-le-naviʾ|Zəkhařyāh]] Silber und Gold entgegennehmen soll, im Haus von [[Yoʾshiyyah|Yoʾshiyyāh]] (*Sacharja* 6:10). Sie kommen aus [[Bavel|Bāvèl]]. Der Tempel ist noch eine Baustelle.
+TōviYYāh ist einer der drei Männer, von denen [[Zekharyah-le-naviʾ|ZəkhařYāh]] Silber und Gold entgegennehmen soll, im Haus von [[Yoʾshiyyah|YoʾshiYYāh]] (*Sacharja* 6:10). Sie kommen aus [[Bavel|Bāvèl]]. Der Tempel ist noch eine Baustelle.
 
-Als die Kronen auf den Kopf von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] gesetzt werden, begleitet sie ein Wort: Ein Mann, der „Spross“ heißt, wird den Tempel von **YHWH** bauen (*Sacharja* 6:12). Danach werden die Kronen dort bleiben, und Tōviyyāh gehört zu denen, deren Namen sie bewahren werden (*Sacharja* 6:14).
+Als die Kronen auf den Kopf von [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] gesetzt werden, begleitet sie ein Wort: Ein Mann, der „Spross“ heißt, wird den Tempel von **YHWH** bauen (*Sacharja* 6:12). Danach werden die Kronen dort bleiben, und TōviYYāh gehört zu denen, deren Namen sie bewahren werden (*Sacharja* 6:14).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh, Vorfahr einer Familie von ungewisser Herkunft]]
-- [[Toviyyah-l-ʿAmmoni|Tōviyyāh, der ʿAmmonī]]
+- [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh, Vorfahr einer Familie von ungewisser Herkunft]]
+- [[Toviyyah-l-ʿAmmoni|TōviYYāh, der ʿAmmonī]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · טוֹבִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2900 gehört ihnen allen.
+
+Nature : personne

@@ -12,7 +12,7 @@ La lombriz de tierra, la larva de un insecto, lo que bulle en la madera o en el 
 
 La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra en cinco de los seis usos comparados donde el hebreo tiene (*tōlaʿath* / תּוֹלַעַת | *skōlēx* / σκώληξ), el gusano, o su forma vecina *tōléʿāh*.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de la gehena, «*donde el* skōlēx *de ellos no muere y donde el fuego no se apaga*» (*Marcos* 9:48). La frase viene del final del libro de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 66:24). Ahí la gente sale y ve cadáveres, los de los hombres que se rebelaron contra **YHWH**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de la gehena, «*donde el* skōlēx *de ellos no muere y donde el fuego no se apaga*» (*Marcos* 9:48). La frase viene del final del libro de [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaías* 66:24). Ahí la gente sale y ve cadáveres, los de los hombres que se rebelaron contra **YHWH**.
 
 ## Cómo lo sabemos
 

@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, fils d'ʾĀtsél
+# YishmāʿÉʾl, fils d'ʾĀtsél
 
 ## Prononciation
 
@@ -10,29 +10,29 @@
 
 ## Le **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». **ʾÉl** est un nom de Dieu.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». **ʾÉl** est un nom de Dieu.
 
 ## Le nom du premier fils d'ʾAvřāhām
 
 Une servante enceinte, [[Hagar|Hāgāř]], s'était enfuie dans le désert. C'est là que ce nom fut donné à [[Yishmaʿeʾl|son enfant]], parce que **YHWH** avait entendu sa peine (*Genèse* 16:11).
 
-Bien plus tard, une famille de [[Binyamin|Binyāmin]] le reprend. Ce Yishmāʿéʾl est le troisième fils d'[[ʾAtsel|ʾĀtsél]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:38 et 9:44).
+Bien plus tard, une famille de [[Binyamin|Binyāmin]] le reprend. Ce YishmāʿÉʾl est le troisième fils d'[[ʾAtsel|ʾĀtsél]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:38 et 9:44).
 
 ## Voir aussi
 
 Sa maison : [[ʾAtsel|ʾĀtsél]] son père.
 
-Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|Shəʿařyāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
+Ses frères : [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], [[Bokhru|Bokhřū]], [[Sheʿaryah|ShəʿařYāh]], [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]].
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, fils d'ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, fils de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, fils de Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la famille de Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, père de Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, fils d'ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, fils de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, fils de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén de la famille de Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, père de ZəvadYāhū]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Cinq autres personnes le portent.
 — · יִשְׁמָעֵאל
 
 Plusieurs personnes portent ce nom ; le numéro 3458 est le leur à toutes.
+
+Nature : personne

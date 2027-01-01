@@ -14,7 +14,7 @@
 
 ## Auf der richtigen Seite
 
-Als [[ʾAdoniyyah|ʾĂdoniyyāhū]] sich vor dem Tod von [[Dawid|Dāwid]] zum König ausruft, ist ein Shimʿī unter denen, die ihm nicht folgen (*1. Könige* 1:8).
+Als [[ʾAdoniyyah|ʾĂdoniYYāhū]] sich vor dem Tod von [[Dawid|Dāwid]] zum König ausruft, ist ein Shimʿī unter denen, die ihm nicht folgen (*1. Könige* 1:8).
 
 Unter [[Shelomoh|Shəlomoh]] versorgen zwölf Verwalter das Haus des Königs mit Nahrung, jeder einen Monat im Jahr. Der von [[Binyamin|Binyāmin]] ist „*Shimʿī, Sohn von [[ʾElaʾ|ʾÉlāʾ]]*“ (*1. Könige* 4:18). Das ist vielleicht derselbe Mann, für seine Treue belohnt. Der erste Vers gibt den Namen seines Vaters nicht an.
 
@@ -39,9 +39,9 @@ Das Haus: [[ʾElaʾ|ʾÉlāʾ]], der Vater.
 - [[Shimʿi-fils-de-Gog|Shimʿī, Sohn von Gōg]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, Sohn von Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, Sohn von Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, Sohn von Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, Sohn von PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, Sohn von Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, Bruder von Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, Bruder von KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, Hüter der Weinberge von Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, Großvater von Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, Vater von Yāqīm]]
@@ -58,3 +58,5 @@ Das Haus: [[ʾElaʾ|ʾÉlāʾ]], der Vater.
 — · שִׁמְעִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8096 gehört ihnen allen.
+
+Nature : personne

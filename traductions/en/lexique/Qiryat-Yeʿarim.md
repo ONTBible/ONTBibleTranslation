@@ -27,13 +27,13 @@ The [[Pelishtim|Pəlishtīm]] have taken the ark of **YHWH** in war. It brings t
 
 The men of Qiřyath Yəʿāřīm come to get it. They set it down in the house of [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], on the height, and his son [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] is set apart to watch over it (*1 Samuel* 7:1). “*And the days multiplied, and they came to twenty years*” (7:2).
 
-Then [[Dawid|Dāwid]] goes up with all [[Yisraʾel|Yisřāʾél]] to take it to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 13:6).
+Then [[Dawid|Dāwid]] goes up with all [[Yisraʾel|YisřāʾÉl]] to take it to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 13:6).
 
 ## Its people
 
 [[Shoval-fils-de-Ḥur|Shōvāl]] is the father of the town (*1 Chronicles* 2:50). Its families, among them the Yithřī, are named just after.
 
-The **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] also comes from there. He speaks against [[Yerushalayim|Yəřūshālayim]] and against the land, like [[Yirmeyahu|Yiřməyāhū]]. King [[Yehoyaqim|Yəhōyāqīm]] has him brought back from [[Mitsrayim|Mitsřayim]] and killed with the sword (*Jeremiah* 26:20-23).
+The **nāvīʾ** [[ʾUriyyahu|ʾŪřiYYāhū]] also comes from there. He speaks against [[Yerushalayim|Yəřūshālayim]] and against the land, like [[Yirmeyahu|YiřməYāhū]]. King [[Yehoyaqim|Yəhōyāqīm]] has him brought back from [[Mitsrayim|Mitsřayim]] and killed with the sword (*Jeremiah* 26:20-23).
 
 After the exile, the people coming back to three neighboring towns are counted together, Qiřyath Yəʿāřīm, [[Kefirah|Kəfīřāh]] and [[Beʾerot|Bəʾéřōth]]: 743 men (*Nehemiah* 7:29).
 
@@ -43,7 +43,7 @@ It is looked for mostly at Deir el-Azar, a height near Abu Ghosh, about ten kilo
 
 ## See also
 
-Those who keep the ark: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. The one who comes to take it: [[Dawid|Dāwid]]. The **nāvīʾ** who is killed: [[ʾUriyyahu|ʾŪřiyyāhū]].
+Those who keep the ark: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. The one who comes to take it: [[Dawid|Dāwid]]. The **nāvīʾ** who is killed: [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## How we know this
 
@@ -54,3 +54,5 @@ Those who keep the ark: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾEl
 ## Source
 
 7157 · קִרְיַת יְעָרִים
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## A name or a verb?
 
-[[ʾAgur|ʾĀgūř]], a wise man of whom we know only the page he left, addresses two people. First [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], whom he calls twice. Then ʾUkhāl, only once, last (*Proverbs* 30:1). They are perhaps his pupils.
+[[ʾAgur|ʾĀgūř]], a wise man of whom we know only the page he left, addresses two people. First [[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾÉl]], whom he calls twice. Then ʾUkhāl, only once, last (*Proverbs* 30:1). They are perhaps his pupils.
 
 Ancient Hebrew was written without vowels. With other vowels, the letters of ʾUkhāl give a verb: “and I am at the end of my strength”. The sentence would then name no one. Both readings exist, and nothing else in the Bible allows us to choose.
 
@@ -27,3 +27,5 @@ Ancient Hebrew was written without vowels. With other vowels, the letters of ʾU
 ## Source
 
 401 · אֻכָל
+
+Nature : personne

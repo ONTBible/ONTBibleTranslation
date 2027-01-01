@@ -1,4 +1,4 @@
-# Mattanyāh, who leads the praise
+# MattanYāh, who leads the praise
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The one who begins
 
-Mattanyāh is a [[Lewi|Léwī]], of the family of the singers of [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. He lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:15). When people pray, he is the one who gives the start: he is “*the leader for beginning*”, the one who launches the praise (*Nehemiah* 11:17). ==The others wait for his voice.== [[Baqbuqyah|Baqbuqyāh]] comes after him, “*the second among his brothers*”.
+MattanYāh is a [[Lewi|Léwī]], of the family of the singers of [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. He lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:15). When people pray, he is the one who gives the start: he is “*the leader for beginning*”, the one who launches the praise (*Nehemiah* 11:17). ==The others wait for his voice.== [[Baqbuqyah|BaqbuqYāh]] comes after him, “*the second among his brothers*”.
 
 ## Two other lists
 
-One list names the [[Lewi|Ləwiyyim]] who came up from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. In it a Mattanyāh is in charge of the songs of praise, he and his brothers (*Nehemiah* 12:8).
+One list names the [[Lewi|Ləwiyyim]] who came up from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. In it a MattanYāh is in charge of the songs of praise, he and his brothers (*Nehemiah* 12:8).
 
-Another list counts Mattanyāh and [[Baqbuqyah|Baqbuqyāh]] among the gatekeepers. They guard the storerooms, near the gates (*Nehemiah* 12:25).
+Another list counts MattanYāh and [[Baqbuqyah|BaqbuqYāh]] among the gatekeepers. They guard the storerooms, near the gates (*Nehemiah* 12:25).
 
 The name and the neighbor are the same. But these lists do not all speak of the same period. Is this one man, who lived a long time? Or a family that keeps the name of its ancestor? The text does not say.
 
@@ -32,13 +32,13 @@ House: [[Mikhaʾ-fils-de-Zikhri|Mīkhāʾ]], the father.
 
 Seven other people bear it.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh of the family of Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh of the family of Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh of the family of ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh of the second family of Bānī]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh, great-grandfather of ʿUzzī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, grandfather of Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, father of Yəʿīʾél]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh of the family of Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh of the family of Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh of the family of ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh of the second family of Bānī]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh, great-grandfather of ʿUzzī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, grandfather of Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, father of YəʿīʾÉl]]
 
 ## How we know this
 
@@ -52,3 +52,5 @@ Seven other people bear it.
 — · מַתַּנְיָה
 
 Several people bear this name; the number 4983 belongs to all of them.
+
+Nature : personne

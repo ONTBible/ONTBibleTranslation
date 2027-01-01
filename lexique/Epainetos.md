@@ -26,3 +26,5 @@ Les prémices sont les premiers fruits d'une récolte. L'[[Asia]] est la provinc
 G1866 · Ἐπαίνετος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἐπαίνετος.
+
+Nature : personne

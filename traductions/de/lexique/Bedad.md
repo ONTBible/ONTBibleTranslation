@@ -30,3 +30,5 @@ Der Sohn: [[Hadad-fils-de-Bedad|Hădad]].
 ## Source
 
 911 · בְּדַד
+
+Nature : personne

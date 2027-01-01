@@ -38,3 +38,5 @@ Sa fille : [[Bat-Shuaʿ|Bath-Shūaʿ]].
 ## Source
 
 7770 · שׁוּעַ
+
+Nature : personne

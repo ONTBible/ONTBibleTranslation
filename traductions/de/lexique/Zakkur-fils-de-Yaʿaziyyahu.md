@@ -1,4 +1,4 @@
-# Zakkūř, Sohn von Yaʿăziyyāhū
+# Zakkūř, Sohn von YaʿăziYYāhū
 
 ## Aussprache
 
@@ -18,7 +18,7 @@ Zakkūř wird zwischen [[Shoham]] und [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] g
 
 ## Siehe auch
 
-Das Haus: [[Yaʿaziyyahu|Yaʿăziyyāhū]], der Vater.
+Das Haus: [[Yaʿaziyyahu|YaʿăziYYāhū]], der Vater.
 
 Die Brüder: [[Beno|Bənō]], [[Shoham]] und [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]].
 
@@ -30,8 +30,8 @@ Sieben weitere Personen tragen ihn.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī, der die Verpflichtung besiegelt]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, Sohn von ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, Sohn von ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von Mattanyāh]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von Ḥammūʾél]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von MattanYāh]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, Vater von Shammūaʿ]]
 
 ## Woher wir das wissen
@@ -46,3 +46,5 @@ Sieben weitere Personen tragen ihn.
 — · זַכּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2139 gehört ihnen allen.
+
+Nature : personne

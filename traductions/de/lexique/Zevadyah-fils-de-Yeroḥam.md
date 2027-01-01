@@ -1,4 +1,4 @@
-# Zəvadyāh, Sohn von Yəřoḥām
+# ZəvadYāh, Sohn von Yəřoḥām
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) bedeutet „Yāh hat gegeben“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) bedeutet „Yāh hat gegeben“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Dieselbe Bedeutung wie Yōzāvād
 
-Zəvadyāh und [[Yozavad-de-Gederah|Yōzāvād]] sind in derselben Truppe. Ihre Namen bestehen aus denselben zwei Teilen, dem Namen Gottes und dem Verb *zāvad*, „ein Geschenk machen“. Der eine setzt Gott ans Ende, der andere an den Anfang.
+ZəvadYāh und [[Yozavad-de-Gederah|Yōzāvād]] sind in derselben Truppe. Ihre Namen bestehen aus denselben zwei Teilen, dem Namen Gottes und dem Verb *zāvad*, „ein Geschenk machen“. Der eine setzt Gott ans Ende, der andere an den Anfang.
 
-Zəvadyāh ist mit seinem Bruder [[Yoʿeʾlah|Yōʿéʾlāh]] nach [[Tsiqlag|Tsīqəlag]] gekommen. Sie sind Söhne von [[Yeroḥam-de-Gedor|Yəřoḥām]], „*aus [[Gedor-ville-de-Yehudah|Gədōř]]*“ (*1. Chronik* 12:8 (12:7)). Nach ihm wechselt die Erzählung den Ort: Es geht in die Wüste.
+ZəvadYāh ist mit seinem Bruder [[Yoʿeʾlah|Yōʿéʾlāh]] nach [[Tsiqlag|Tsīqəlag]] gekommen. Sie sind Söhne von [[Yeroḥam-de-Gedor|Yəřoḥām]], „*aus [[Gedor-ville-de-Yehudah|Gədōř]]*“ (*1. Chronik* 12:8 (12:7)). Nach ihm wechselt die Erzählung den Ort: Es geht in die Wüste.
 
 ## Siehe auch
 
@@ -28,11 +28,11 @@ Der Bruder: [[Yoʿeʾlah|Yōʿéʾlāh]].
 
 Fünf weitere Personen tragen ihn.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, Sohn von ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, Sohn von Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, Sohn von Mīkhāʾél]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, Sohn von ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén aus der Familie von ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, Sohn von ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, Sohn von Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, Sohn von MīkhāʾÉl]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, Sohn von ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén aus der Familie von ʾImméř]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Fünf weitere Personen tragen ihn.
 — · זְבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

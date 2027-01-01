@@ -1,4 +1,4 @@
-# Tōv ʾĂdoniyyāh
+# Tōv ʾĂdoniYYāh
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*Tōv ʾĂdoniyyāh* / טוֹב אֲדֹנִיָּה) veut dire « il est bon, mon Seigneur **YHWH** ». C'est un nom en deux mots, ce qui est rare.
+(*Tōv ʾĂdoniYYāh* / טוֹב אֲדֹנִיָּה) veut dire « il est bon, mon Seigneur **YHWH** ». C'est un nom en deux mots, ce qui est rare.
 
 ## Deux voisins dans un seul nom
 
-Il est le dernier des neuf [[Lewi|Ləwiyyim]] que le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envoie enseigner en [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8). Juste avant lui, la liste donne [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], puis [[Toviyyahu|Tōviyyāhū]]. Son nom à lui ressemble aux deux autres mis bout à bout.
+Il est le dernier des neuf [[Lewi|Ləwiyyim]] que le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envoie enseigner en [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8). Juste avant lui, la liste donne [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniYYāhū]], puis [[Toviyyahu|TōviYYāhū]]. Son nom à lui ressemble aux deux autres mis bout à bout.
 
 Certains se demandent donc si un copiste n'a pas écrit deux fois les mêmes noms. Le texte que nous avons compte bien un homme de plus, et on ne peut pas en dire davantage.
 
@@ -27,3 +27,5 @@ Certains se demandent donc si un copiste n'a pas écrit deux fois les mêmes nom
 ## Source
 
 2899 · טוֹב אֲדֹנִיָּה
+
+Nature : personne

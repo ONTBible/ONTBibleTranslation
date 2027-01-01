@@ -17,7 +17,7 @@ Am Tor wird der **mishpāt** gesprochen (*mishpāt* / מִשְׁפָּט). Jeman
 
 Über „Gerechtigkeit“ kann man lange reden: ob es im Land fair zugeht, ob jeder bekommt, was ihm zusteht. Ein **mishpāt** ==wird gesprochen==, in einem bestimmten Fall, von jemandem, der hingesehen hat. Das Deutsche hat dafür auch Verben: Man spricht Recht, man fällt ein Urteil.
 
-Nur erwartest du bei „Urteil“ vielleicht eine Strafe. Zwei Frauen streiten vor dem König [[Shelomoh|Shəlomoh]] um ein Kind. Er hört zu, er prüft, er sagt: „*Gebt ihr das lebende Kind, sie ist seine Mutter*“. Von einer Strafe steht nichts da. Die Erzählung schließt: „*Ganz [[Yisraʾel|Yisřāʾél]] hörte den **mishpāt**, den der König gesprochen hatte*“ (*1. Könige* 3:27-28). Der **mishpāt** ist dieser eine Satz, und er gibt ein Kind seiner Mutter zurück.
+Nur erwartest du bei „Urteil“ vielleicht eine Strafe. Zwei Frauen streiten vor dem König [[Shelomoh|Shəlomoh]] um ein Kind. Er hört zu, er prüft, er sagt: „*Gebt ihr das lebende Kind, sie ist seine Mutter*“. Von einer Strafe steht nichts da. Die Erzählung schließt: „*Ganz [[Yisraʾel|YisřāʾÉl]] hörte den **mishpāt**, den der König gesprochen hatte*“ (*1. Könige* 3:27-28). Der **mishpāt** ist dieser eine Satz, und er gibt ein Kind seiner Mutter zurück.
 
 Von da aus wird das Wort weiter. Beim Lesen solltest du das wissen:
 

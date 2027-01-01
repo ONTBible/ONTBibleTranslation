@@ -13,15 +13,15 @@
 
 ## 第三个兄弟
 
-Sithřī（西思哩¯）只提到过一次，和他的兄弟们一起：“[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）*的儿子：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（米¯沙¯埃勒）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（艾勒察¯法¯恩）和 Sithřī*（西思哩¯）”（*出埃及记* 6:22）。他的父亲是 [[Mosheh|Moshèh]]（摩榭°）的叔父。
+Sithřī（西思哩¯）只提到过一次，和他的兄弟们一起：“[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）*的儿子：[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（米¯沙¯埃勒）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（艾勒察¯法¯恩）和 Sithřī*（西思哩¯）”（*出埃及记* 6:22）。他的父亲是 [[Mosheh|Moshèh]]（摩榭°）的叔父。
 
-两个哥哥后来在荒漠里又出现了：他们抬走 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）儿子的尸首。故事没有提到 Sithřī（西思哩¯）。再往后，*历代志* 写 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）的儿子，写的是另外两个名字，没有他（*历代志上* 23:20）。
+两个哥哥后来在荒漠里又出现了：他们抬走 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）儿子的尸首。故事没有提到 Sithřī（西思哩¯）。再往后，*历代志* 写 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）的儿子，写的是另外两个名字，没有他（*历代志上* 23:20）。
 
 ## 另见
 
-家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）。
+家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）。
 
-兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]（米¯沙¯埃勒）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）和 [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（易什席伊雅¯°）。
+兄弟：[[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]]（米¯沙¯埃勒）、[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）和 [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]（易什席伊雅¯°）。
 
 ## 我们从哪里知道
 
@@ -32,3 +32,5 @@ Sithřī（西思哩¯）只提到过一次，和他的兄弟们一起：“[[ʿ
 ## Source
 
 5644 · סִתְרִי
+
+Nature : personne

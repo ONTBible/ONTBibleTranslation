@@ -18,7 +18,7 @@ Il dit aussi ce que l'on apprend par d'autres. Le roi [[Herodes-melekh-quand-na�
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *akouō* a presque toujours le même mot dessous : (*shāmaʿ* / שָׁמַע | *akouō* / ἀκούω), 754 emplois sur 794 comparés. Or *shāmaʿ* veut dire « entendre », « écouter », « comprendre » et « obéir ». ==Pour l'hébreu, une parole vraiment entendue se voit dans ce qu'on fait.==
 
-Au pied de la montagne, le peuple répond à [[Mosheh|Moshèh]] : « *nous ferons et nous écouterons* » (*Exode* 24:7), avec ce verbe. Et quand on demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quel est le premier des commandements, il commence par le même appel : « Akoue, [[Yisraʾel|Yisřāʾél]] » (*Marc* 12:29). C'est le *shəmaʿ* de *Deutéronome* 6:4.
+Au pied de la montagne, le peuple répond à [[Mosheh|Moshèh]] : « *nous ferons et nous écouterons* » (*Exode* 24:7), avec ce verbe. Et quand on demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quel est le premier des commandements, il commence par le même appel : « Akoue, [[Yisraʾel|YisřāʾÉl]] » (*Marc* 12:29). C'est le *shəmaʿ* de *Deutéronome* 6:4.
 
 ### Avoir des oreilles pour cela
 

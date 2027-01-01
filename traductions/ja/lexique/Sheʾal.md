@@ -25,3 +25,5 @@ Shəʾāl（シェ˘アーㇽ゚）は[[Bani-ancêtre-d-une-famille-du-premier-r
 ## Source
 
 7594 · שְׁאָל
+
+Nature : personne

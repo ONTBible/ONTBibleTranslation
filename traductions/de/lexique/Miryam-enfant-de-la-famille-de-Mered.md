@@ -15,13 +15,13 @@
 
 [[Miryam-sœur-de-Mosheh|Die Schwester]] von [[Mosheh|Moshèh]] heißt auch [[Miryam-sœur-de-Mosheh|Miřyām]]. Sie ist es, die nach dem Durchzug durch das Meer eine Handtrommel nimmt und die Frauen tanzen lässt (*Exodus* 15:20).
 
-Über die andere Miřyām gibt es nur wenige Worte: „*und sie wurde schwanger mit Miřyām, [[Shammay-fils-de-Mered|Shammay]] und [[Yishbaḥ]]*“ (*1. Chronik* 4:17). Die Mutter ist wohl [[Bityah|Bithyāh]] und der Vater [[Mered|Mèřèd]]. Der Name lässt an ein Mädchen denken. Aber die Liste sagt es nicht, und manche sehen darin einen Jungen.
+Über die andere Miřyām gibt es nur wenige Worte: „*und sie wurde schwanger mit Miřyām, [[Shammay-fils-de-Mered|Shammay]] und [[Yishbaḥ]]*“ (*1. Chronik* 4:17). Die Mutter ist wohl [[Bityah|BithYāh]] und der Vater [[Mered|Mèřèd]]. Der Name lässt an ein Mädchen denken. Aber die Liste sagt es nicht, und manche sehen darin einen Jungen.
 
 ## Siehe auch
 
-Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Bityah|Bithyāh]], die Mutter.
+Die Eltern: [[Mered|Mèřèd]], der Vater, und [[Bityah|BithYāh]], die Mutter.
 
-Die Brüder: [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|Yəqūthīʾél]].
+Die Brüder: [[Shammay-fils-de-Mered|Shammay]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] und [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## Derselbe Name
 
@@ -46,3 +46,5 @@ Sieben weitere Personen tragen ihn.
 — · מִרְיָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 4813 gehört ihnen allen.
+
+Nature : personne

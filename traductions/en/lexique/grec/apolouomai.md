@@ -10,7 +10,7 @@
 
 Washing the salt of the sea off your shoulders: the Greeks say (*apolouomai* / ἀπολούομαι). It is to wash yourself by making something ==go away==, salt or blood. *Louō* means to wash, *apo* says that the dirt leaves.
 
-The New Testament uses it twice, and what goes away is not mud. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] says to [[Shaʾul-de-Tarsos|Shāʾūl]]: “*get up, have yourself immersed and* apolousai *your failings*” (*Acts of the Apostles* 22:16).
+The New Testament uses it twice, and what goes away is not mud. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] says to [[Shaʾul-de-Tarsos|Shāʾūl]]: “*get up, have yourself immersed and* apolousai *your failings*” (*Acts of the Apostles* 22:16).
 
 Elsewhere, [[Shaʾul-de-Tarsos|Shāʾūl]] reminds the Corinthians what some of them have been: thieves, drunkards, swindlers. “*But you* apelousasthe*, but you were set apart, but you were declared* **tsaddīqīm**” (*1 Corinthians* 6:11). The form of the verb says that you act on yourself. Some translate “you were washed”, like the two verbs that follow; the Greek also allows “you washed yourselves”.
 

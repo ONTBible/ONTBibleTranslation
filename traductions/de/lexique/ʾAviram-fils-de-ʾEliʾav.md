@@ -33,13 +33,13 @@ Sie haben etwas vorzuwerfen. [[Mosheh|Moshèh]] hatte ein Land versprochen, in d
 
 Das Haus: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], der Vater.
 
-Die Brüder: [[Datan|Dāthān]] und [[Nemuʾel|Nəmūʾél]].
+Die Brüder: [[Datan|Dāthān]] und [[Nemuʾel|NəmūʾÉl]].
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, Sohn von Ḥīʾél]]
+- [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām, Sohn von ḤīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -52,3 +52,5 @@ Eine weitere Person trägt ihn.
 — · אֲבִירָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 48 gehört ihnen allen.
+
+Nature : personne

@@ -51,3 +51,5 @@
 ## Source
 
 6860 · צִקְלַג
+
+Nature : lieu

@@ -17,7 +17,7 @@ In Athēnai diskutiert [[Shaʾul-de-Tarsos|Shāʾūl]] jeden Tag „*auf der* ag
 
 ### Die Plätze der Dörfer
 
-Bei *Mařqūs* und *Mattithyāhū* wird die *agora* zum Dorfplatz. Kinder sitzen dort und rufen den anderen zu, sie hätten Flöte gespielt und niemand habe getanzt, *Matthäus* 11:16-17. Arbeiter warten dort untätig, dass jemand sie anstellt, *Matthäus* 20:3. Die Schreiber lassen sich dort gern grüßen, *Markus* 12:38. Und wer von dort kommt, isst nicht, ohne sich gewaschen zu haben, *Markus* 7:4, denn auf der *agora* mischen sich alle.
+Bei *Mařqūs* und *MattithYāhū* wird die *agora* zum Dorfplatz. Kinder sitzen dort und rufen den anderen zu, sie hätten Flöte gespielt und niemand habe getanzt, *Matthäus* 11:16-17. Arbeiter warten dort untätig, dass jemand sie anstellt, *Matthäus* 20:3. Die Schreiber lassen sich dort gern grüßen, *Markus* 12:38. Und wer von dort kommt, isst nicht, ohne sich gewaschen zu haben, *Markus* 7:4, denn auf der *agora* mischen sich alle.
 
 ### Was das Hebräische stattdessen hatte
 

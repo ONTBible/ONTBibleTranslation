@@ -27,3 +27,5 @@ Son: [[Menaḥem-fils-de-Gadi|Mənaḥém]].
 ## Source
 
 1424 · גָּדִי
+
+Nature : personne

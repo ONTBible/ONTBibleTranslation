@@ -13,7 +13,7 @@ Un trazo que se dibuja: la (*grafē* / γραφή) es primero un dibujo, una pin
 
 ### Los escritos
 
-Aquí el sentido se ha estrechado. Los 49 usos apuntan a escritos que tienen autoridad. En plural, son los escritos de [[Yisraʾel|Yisřāʾél]] tomados en conjunto. En singular, es la mayoría de las veces un pasaje preciso. En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de leer a [[Yeshaʿyahu|Yəshaʿyāhū]], y dice: «*Hoy esta* grafē *se ha cumplido en los oídos de ustedes*» (*Lucas* 4:21).
+Aquí el sentido se ha estrechado. Los 49 usos apuntan a escritos que tienen autoridad. En plural, son los escritos de [[Yisraʾel|YisřāʾÉl]] tomados en conjunto. En singular, es la mayoría de las veces un pasaje preciso. En [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de leer a [[Yeshaʿyahu|YəshaʿYāhū]], y dice: «*Hoy esta* grafē *se ha cumplido en los oídos de ustedes*» (*Lucas* 4:21).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, puso este nombre sobre (*kəthāv* / כְּתָב | *grafē* / γραφή), el escrito, en cinco de los doce usos comparados, y en otros tres sobre el verbo *kāthav*, escribir. No hay nada solemne en esas palabras: dicen lo que está escrito.
 

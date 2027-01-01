@@ -21,7 +21,7 @@
 
 En [[Yafo|Yāfō]], una gran tela baja del **shāmayim**, llena de animales, y una voz le dice a [[Kefaʾ|Kéfāʾ]] que coma. «*Esto ocurrió hasta* tris» (*Hechos de los Apóstoles* 10:16).
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, los cinco usos comparados corresponden a (*paʿam* / פַּעַם | *tris* / τρίς), el golpe, el latido. Así cuenta el hebreo las veces. [[ʾEliyyahu|ʾÉliyyāhū]] se tiende tres *pəʿāmīm* sobre el niño muerto y llama a **YHWH** (*1 Reyes* 17:21).
+En la Septuaginta, la traducción griega de la Biblia hebrea, los cinco usos comparados corresponden a (*paʿam* / פַּעַם | *tris* / τρίς), el golpe, el latido. Así cuenta el hebreo las veces. [[ʾEliyyahu|ʾÉliYYāhū]] se tiende tres *pəʿāmīm* sobre el niño muerto y llama a **YHWH** (*1 Reyes* 17:21).
 
 ## Cómo lo sabemos
 

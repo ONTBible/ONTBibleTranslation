@@ -50,7 +50,7 @@ Después de las aguas, la respuesta se vuelve una regla para todos: la vida del 
 
 ## Formes
 
-ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
+ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
 
 ## Source
 

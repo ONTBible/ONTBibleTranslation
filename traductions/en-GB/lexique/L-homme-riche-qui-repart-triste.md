@@ -33,3 +33,5 @@ The text does not say whether the man came back, or what he did with his possess
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne

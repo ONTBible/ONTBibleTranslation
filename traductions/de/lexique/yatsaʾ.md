@@ -32,7 +32,7 @@ Allein in Kapitel 19 der Genesis steht das Verb ==neunmal==. Die Menge schreit, 
 Eine Form des Verbs verdient einen Halt: *hōtséʾthīkhā* (הוֹצֵאתִיךָ), „==ich habe dich herausgeführt==“. Sie steht nur dreimal in der ganzen Bibel, und jedes Mal stellt **YHWH** sich damit vor:
 
 - bei [[ʾAvram|ʾAvřām]]: „*Ich bin **YHWH**, der dich aus [[ʾUr Kasdim|ʾŪř]] der [[Kasdim|Kasdīm]] herausgeführt hat*“ (Genesis 15:7);
-- bei [[Yisraʾel|Yisřāʾél]], am Sinai: „*Ich bin **YHWH**, dein **ʾĔlohīm**, der dich herausgeführt hat aus dem Land* [[Mitsrayim|Mitsřayim]]“ (Exodus 20:2);
+- bei [[Yisraʾel|YisřāʾÉl]], am Sinai: „*Ich bin **YHWH**, dein **ʾĔlohīm**, der dich herausgeführt hat aus dem Land* [[Mitsrayim|Mitsřayim]]“ (Exodus 20:2);
 - und als [[Mosheh|Moshèh]] daran erinnert, mit denselben Worten (Deuteronomium 5:6).
 
 ==Erst ein einzelner Mann, dann ein ganzes Volk, und dasselbe Wort.== Bevor **YHWH** irgendetwas verlangt, erinnert er an das, was er getan hat. Man lernt ihn kennen als den, der eine Tür geöffnet hat.

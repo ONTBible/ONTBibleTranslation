@@ -14,7 +14,7 @@
 
 ## Dreimal im selben Vers
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] schickt elf Männer aus, um [[Lewi|Ləwiyyim]] zu holen, die Helfer der **kohănīm** im Heiligtum. ==In der Liste kommt der Name ʾÈlnāthān dreimal vor== (*Esra* 8:16). Dieser hier ist der erste, an vierter Stelle, zwischen [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] und [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. Er ist ein Oberhaupt.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] schickt elf Männer aus, um [[Lewi|Ləwiyyim]] zu holen, die Helfer der **kohănīm** im Heiligtum. ==In der Liste kommt der Name ʾÈlnāthān dreimal vor== (*Esra* 8:16). Dieser hier ist der erste, an vierter Stelle, zwischen [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh]] und [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. Er ist ein Oberhaupt.
 
 Drei Männer desselben Namens in einer so kleinen Gruppe, das ist möglich. Es kann auch sein, dass ein Abschreiber den Namen wiederholt hat. Man kann es nicht wissen.
 
@@ -38,3 +38,5 @@ Vier weitere Personen tragen ihn.
 — · אֶלְנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 494 gehört ihnen allen.
+
+Nature : personne

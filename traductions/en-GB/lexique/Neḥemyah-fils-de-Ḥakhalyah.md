@@ -1,4 +1,4 @@
-# Nəḥèmyāh, son of Ḥăkhalyāh
+# NəḥèmYāh, son of ḤăkhalYāh
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Nəḥèmyāh* / נְחֶמְיָה) — from **nāḥam**, and from *-yah*, **YHWH**: ==Yāh consoles==, or ==Yāh has consoled==. **nāḥam** is not a surface consolation: it is ==to be seized in the depths of oneself, and to take things up again from there==. The book that bears this name opens on walls torn down and a man weeping.
+(*NəḥèmYāh* / נְחֶמְיָה) — from **nāḥam**, and from *-yah*, **YHWH**: ==Yāh consoles==, or ==Yāh has consoled==. **nāḥam** is not a surface consolation: it is ==to be seized in the depths of oneself, and to take things up again from there==. The book that bears this name opens on walls torn down and a man weeping.
 
 ## The man and his book
 
-The book begins with his name: *divřé Nəḥèmyāh bèn [[Ḥakhalyah|Ḥăkhalyāh]]*, ==the words of Nəḥèmyāh, son of [[Ḥakhalyah|Ḥăkhalyāh]]== (*Nehemiah* 1:1). That is why people say “the book of Nəḥèmyāh”: in it he often speaks in the first person, and he is the one telling the story.
+The book begins with his name: *divřé NəḥèmYāh bèn [[Ḥakhalyah|ḤăkhalYāh]]*, ==the words of NəḥèmYāh, son of [[Ḥakhalyah|ḤăkhalYāh]]== (*Nehemiah* 1:1). That is why people say “the book of NəḥèmYāh”: in it he often speaks in the first person, and he is the one telling the story.
 
 The text gives him two titles from the government of [[Pāřas]]: *ha-tiřshāthāʾ*, the title of a governor in the kingdom of [[Paras|Pāřas]], whose origin is debated (8:9; 10:2 (10:1)), and *ha-pèḥāh*, the governor (12:26).
 
@@ -51,7 +51,7 @@ He is governor for twelve years, and does not eat the governor's bread. Those be
 
 ## The joy
 
-The *tōřāh* is read before the whole people, and the people weep as they hear it. Nəḥèmyāh, the governor, with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the **kohén** and scribe: ==this day is consecrated to **YHWH**; do not mourn, do not weep==. Go and eat, drink, send shares to anyone who has nothing ready, ==for the joy of **YHWH** is your strength== (8:9-10).
+The *tōřāh* is read before the whole people, and the people weep as they hear it. NəḥèmYāh, the governor, with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the **kohén** and scribe: ==this day is consecrated to **YHWH**; do not mourn, do not weep==. Go and eat, drink, send shares to anyone who has nothing ready, ==for the joy of **YHWH** is your strength== (8:9-10).
 
 The man who had wept for days in [[Shushan|Shūshan]] stops the weeping of a whole people.
 
@@ -59,7 +59,7 @@ The book ends on his voice: ==remember me, my **ʾĔlohīm**, for **tōv**== (13
 
 ## See also
 
-The same **shém**: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], who came back from exile nearly a century earlier. Yet another [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], son of [[ʿAzbuq|ʿAzbūq]], head of a half-district of [[Bet-Tsur|Béth Tsūř]], repairs the wall ==as far as the place facing the tombs of [[Dāwid]]== (*Nehemiah* 3:16).
+The same **shém**: [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh]], who came back from exile nearly a century earlier. Yet another [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], son of [[ʿAzbuq|ʿAzbūq]], head of a half-district of [[Bet-Tsur|Béth Tsūř]], repairs the wall ==as far as the place facing the tombs of [[Dāwid]]== (*Nehemiah* 3:16).
 
 His brother: [[Ḥănānī]]. His people and his city: [[Yehudah|Yəhūdāh]], [[Yerushalayim|Yəřūshālayim]]. The kingdom he serves: [[Pāřas]].
 
@@ -71,8 +71,8 @@ What the name carries: **nāḥam**.
 
 Two other people bear it.
 
-- [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh, son of ʿAzbūq]]
-- [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh, who came with Zəřubbāvèl]]
+- [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh, son of ʿAzbūq]]
+- [[Neḥemyah-venu-avec-Zerubbavel|NəḥèmYāh, who came with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -86,3 +86,5 @@ Two other people bear it.
 — · נְחֶמְיָה
 
 Several people bear this name; the number 5166 belongs to all of them.
+
+Nature : personne

@@ -26,7 +26,7 @@ Il fait signe à l'autre barque de venir l'aider. Les fils de Zavday étaient le
 
 Ensuite, on ne parle plus de Zavday que pour désigner sa famille. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne aux deux frères un surnom, *Boanērges*, « *fils du tonnerre* » (*Marc* 3:17). Mais on continue de les appeler les fils de Zavday.
 
-Un jour, « *la mère des fils de Zavday* » vient se prosterner devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle voudrait que ses deux garçons soient assis à sa droite et à sa gauche dans son royaume (*Matthieu* 20:20-21). Cette femme est aussi parmi celles qui regardent de loin quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] meurt (*Matthieu* 27:56).
+Un jour, « *la mère des fils de Zavday* » vient se prosterner devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle voudrait que ses deux garçons soient assis à sa droite et à sa gauche dans son royaume (*Matthieu* 20:20-21). [[La-mere-des-fils-de-Zavday|Cette femme]] est aussi parmi celles qui regardent de loin quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] meurt (*Matthieu* 27:56).
 
 À la même place dans son récit, *Marc* nomme une [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]] (*Marc* 15:40). C'est peut-être elle, l'**ʾishshāh** de Zavday, mais aucun verset ne le dit.
 
@@ -42,7 +42,7 @@ Le grec écrit (*Zebedaios* / Ζεβεδαῖος). Le *v* de l'hébreu devient 
 
 ## Voir aussi
 
-Sa **ʾishshāh** : [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
+Sa **ʾishshāh** : [[La-mere-des-fils-de-Zavday|la mère de ses fils]], peut-être [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
 
 Ses enfants : [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
@@ -57,3 +57,5 @@ Ses enfants : [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavda
 G2199 · Ζεβεδαῖος
 
 L'hébreu donné ici est le nom qui se tient derrière.
+
+Nature : personne

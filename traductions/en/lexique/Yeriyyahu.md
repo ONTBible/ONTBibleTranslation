@@ -1,4 +1,4 @@
-# Yəřiyyāhū
+# YəřiYYāhū
 
 ## Pronunciation
 
@@ -12,17 +12,17 @@
 
 ## The **Shém**
 
-(*Yəřiyyāhū* / יְרִיָּהוּ): we do not really know what this name means. The end, Yāhū, is a short form of **YHWH**.
+(*YəřiYYāhū* / יְרִיָּהוּ): we do not really know what this name means. The end, Yāhū, is a short form of **YHWH**.
 
 ## Found in Gilʿād
 
-Yəřiyyāhū is “*the chief*” of the sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], who are [[Lewi|Ləwiyyim]] (*1 Chronicles* 23:19). Another passage probably speaks of him, under the name of [[Yeriyyah|Yəřiyyāh]]. In the fortieth year of his reign, [[Dawid|Dāwid]] has the people of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] searched for. Among them are found **gibbōřīm**, powerful men, at [[Yaʿzer|Yaʿzéř]] in [[Gilʿad|Gilʿād]]. [[Yeriyyah|Yəřiyyāh]] is their chief. [[Dawid|Dāwid]] entrusts to his brothers, two thousand seven hundred men, two and a half tribes on the other side of the [[Yarden|Yařdén]] (*1 Chronicles* 26:31-32).
+YəřiYYāhū is “*the chief*” of the sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], who are [[Lewi|Ləwiyyim]] (*1 Chronicles* 23:19). Another passage probably speaks of him, under the name of [[Yeriyyah|YəřiYYāh]]. In the fortieth year of his reign, [[Dawid|Dāwid]] has the people of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] searched for. Among them are found **gibbōřīm**, powerful men, at [[Yaʿzer|Yaʿzéř]] in [[Gilʿad|Gilʿād]]. [[Yeriyyah|YəřiYYāh]] is their chief. [[Dawid|Dāwid]] entrusts to his brothers, two thousand seven hundred men, two and a half tribes on the other side of the [[Yarden|Yařdén]] (*1 Chronicles* 26:31-32).
 
 ## See also
 
 House: [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], the father.
 
-Brothers: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] and [[Yeqamʿam|Yəqamʿām]].
+Brothers: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]], [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]] and [[Yeqamʿam|Yəqamʿām]].
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Brothers: [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-�
 — · יְרִיָּהוּ
 
 Several people bear this name; the number 3404 belongs to all of them.
+
+Nature : personne

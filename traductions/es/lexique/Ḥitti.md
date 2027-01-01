@@ -31,7 +31,7 @@ En el capítulo 23 del *Génesis*, los *bəné [[Ḥet|Ḥéth]]* reciben la pri
 
 Mira lo que acaba de hacer el relato: ==el único trozo de la tierra prometida que el patriarca posee de verdad es una tumba, y la pagó==. La promesa abarca todo el país; lo que él tiene de ella en vida cabe en un sepulcro comprado a ese pueblo.
 
-Se los vuelve a encontrar más adelante. [[ʿEsaw|ʿÉsāw]] toma dos mujeres de entre ellos (*Génesis* 26:34). Y el hombre a quien [[Dawid|Dāwid]] envía a morir para quitarle la suya es uno de ellos: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] ha-ḥittī (*2 Samuel* 11:3).
+Se los vuelve a encontrar más adelante. [[ʿEsaw|ʿÉsāw]] toma dos mujeres de entre ellos (*Génesis* 26:34). Y el hombre a quien [[Dawid|Dāwid]] envía a morir para quitarle la suya es uno de ellos: [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] ha-ḥittī (*2 Samuel* 11:3).
 
 ## Ver también
 
@@ -51,3 +51,5 @@ El lugar donde se los encontrará: [[Ḥèvřōn]], primer arraigo duradero de [
 ## Source
 
 2850 · הַחִתִּי
+
+Nature : peuple

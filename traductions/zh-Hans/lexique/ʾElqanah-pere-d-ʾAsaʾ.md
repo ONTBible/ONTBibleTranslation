@@ -14,9 +14,9 @@
 
 ## 在 Nətofāh（讷托法¯°）的村庄里
 
-[[Lewi|Ləwiyyim]]（乐威伊易姆）的名单到他结束：“[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（别咧赫雅¯°）*，[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]（阿¯萨¯′）的儿子，ʾÈlqānāh（艾勒喀¯纳¯°）的孙子，住在 [[Netofah|Nətofāthī]]（讷托法¯锡¯）的村庄里*”（*历代志上* 9:16）。住在那里的是谁？是刚刚提到的 ʾÈlqānāh（艾勒喀¯纳¯°），还是这一节所说的他的孙子 [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]（别咧赫雅¯°）？在希伯来文里，两种读法都行。
+[[Lewi|Ləwiyyim]]（乐威伊易姆）的名单到他结束：“[[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]（别咧赫雅¯°）*，[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]]（阿¯萨¯′）的儿子，ʾÈlqānāh（艾勒喀¯纳¯°）的孙子，住在 [[Netofah|Nətofāthī]]（讷托法¯锡¯）的村庄里*”（*历代志上* 9:16）。住在那里的是谁？是刚刚提到的 ʾÈlqānāh（艾勒喀¯纳¯°），还是这一节所说的他的孙子 [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]（别咧赫雅¯°）？在希伯来文里，两种读法都行。
 
-数点从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的家族时，[[Netofah|Nətofāh]]（讷托法¯°）和 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）写在一起（*尼希米记* 7:26）。叫 ʾÈlqānāh（艾勒喀¯纳¯°）的 [[Lewi|Ləwiyyim]]（乐威伊易姆）有很多。最出名的是 [[ʾElqanah-fils-de-Yeroḥam|Shəmūʾél（舍穆¯埃勒）的父亲]]。
+数点从 [[Bavel|Bāvèl]]（巴¯苇勒）回来的家族时，[[Netofah|Nətofāh]]（讷托法¯°）和 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）写在一起（*尼希米记* 7:26）。叫 ʾÈlqānāh（艾勒喀¯纳¯°）的 [[Lewi|Ləwiyyim]]（乐威伊易姆）有很多。最出名的是 [[ʾElqanah-fils-de-Yeroḥam|ShəmūʾÉl（舍穆¯埃勒）的父亲]]。
 
 ## 另见
 
@@ -45,3 +45,5 @@
 — · אֶלְקָנָה
 
 叫这个名字的不止一个人；编号 511 是他们共用的。
+
+Nature : personne

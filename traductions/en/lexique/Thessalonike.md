@@ -43,3 +43,5 @@ Those who come from there: [[Aristarkhos]], [[Sekoundos]]. The one who opens his
 ## Source
 
 G2332 · Θεσσαλονίκη
+
+Nature : personne · lieu

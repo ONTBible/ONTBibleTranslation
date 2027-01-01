@@ -29,3 +29,5 @@
 ## Source
 
 1081 · בַּלְאֲדָן
+
+Nature : personne

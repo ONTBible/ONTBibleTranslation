@@ -1,4 +1,4 @@
-# Bèn-Hădad, maestro de Ḥăzāʾél
+# Bèn-Hădad, maestro de ḤăzāʾÉl
 
 ## Pronunciación
 
@@ -20,16 +20,16 @@ Una noche, sus soldados creen oír carros y caballos. Piensan que llega un ejér
 
 ## «¿Viviré?»
 
-Más tarde, Bèn-Hădad está enfermo en [[Dammeseq|Dammèsèq]]. Se entera de que [[ʾElishaʿ|ʾĔlīshāʿ]] está en la ciudad. Le envía a [[Ḥazaʾel|Ḥăzāʾél]], con cuarenta camellos cargados de regalos y esta pregunta: «*¿Viviré, después de esta enfermedad?*» (*2 Reyes* 8:9).
+Más tarde, Bèn-Hădad está enfermo en [[Dammeseq|Dammèsèq]]. Se entera de que [[ʾElishaʿ|ʾĔlīshāʿ]] está en la ciudad. Le envía a [[Ḥazaʾel|ḤăzāʾÉl]], con cuarenta camellos cargados de regalos y esta pregunta: «*¿Viviré, después de esta enfermedad?*» (*2 Reyes* 8:9).
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] responde dos cosas. El **mèlèkh** puede curarse de su enfermedad, y sin embargo **YHWH** ha mostrado que va a morir. [[Ḥazaʾel|Ḥăzāʾél]] solo transmite la primera parte. ==Al día siguiente, una manta empapada en agua es extendida sobre el rostro del enfermo==, y él muere. [[Ḥazaʾel|Ḥăzāʾél]] reina en su lugar (*2 Reyes* 8:15).
+[[ʾElishaʿ|ʾĔlīshāʿ]] responde dos cosas. El **mèlèkh** puede curarse de su enfermedad, y sin embargo **YHWH** ha mostrado que va a morir. [[Ḥazaʾel|ḤăzāʾÉl]] solo transmite la primera parte. ==Al día siguiente, una manta empapada en agua es extendida sobre el rostro del enfermo==, y él muere. [[Ḥazaʾel|ḤăzāʾÉl]] reina en su lugar (*2 Reyes* 8:15).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
 - [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad, hijo de Tavřimmon]]
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, hijo de Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, hijo de ḤăzāʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · בֶּן־הֲדַד
 
 Varias personas llevan este nombre; el número 1130 es el de todas ellas.
+
+Nature : personne

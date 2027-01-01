@@ -15,7 +15,7 @@
 
 ## A visit that brings fear
 
-A book has been found in the temple. [[Yoʾshiyyahu|Yoʾshiyyāhū]], the **mèlèkh**, understands that the anger of **YHWH** is great against [[Yehudah|Yəhūdāh]]. He orders five men: “*Go, consult **YHWH** for me*” (*2 Kings* 22:13). ʾĂḥīqām is named just after the **kohén**.
+A book has been found in the temple. [[Yoʾshiyyahu|YoʾshiYYāhū]], the **mèlèkh**, understands that the anger of **YHWH** is great against [[Yehudah|Yəhūdāh]]. He orders five men: “*Go, consult **YHWH** for me*” (*2 Kings* 22:13). ʾĂḥīqām is named just after the **kohén**.
 
 They go to [[Ḥuldah|Ḥuldāh]] and come back with her answer. Disaster will come upon [[Yerushalayim|Yəřūshālayim]], but not in the lifetime of this **mèlèkh**.
 
@@ -23,25 +23,25 @@ In the same list, there are “*ʾĂḥīqām, son of [[Shafan-fils-d-ʾAtsalyah
 
 ## His hand protects a man
 
-Years pass. In the temple courtyard, [[Yirmeyahu|Yiřməyāhū]] announces that this house will be destroyed. He is seized: “*You will die*” (*Jeremiah* 26:8). The danger is real. Another **nāvīʾ**, [[ʾUriyyahu|ʾŪřiyyāhū]], said the same things, and the **mèlèkh** had him killed.
+Years pass. In the temple courtyard, [[Yirmeyahu|YiřməYāhū]] announces that this house will be destroyed. He is seized: “*You will die*” (*Jeremiah* 26:8). The danger is real. Another **nāvīʾ**, [[ʾUriyyahu|ʾŪřiYYāhū]], said the same things, and the **mèlèkh** had him killed.
 
-==“*The hand of ʾĂḥīqām, son of [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], was with [[Yirmeyahu|Yiřməyāhū]]*”==, so that he would not be handed over to the people (*Jeremiah* 26:24). The verse does not explain how he goes about it. We glimpse a man whose word counts in [[Yerushalayim|Yəřūshālayim]].
+==“*The hand of ʾĂḥīqām, son of [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], was with [[Yirmeyahu|YiřməYāhū]]*”==, so that he would not be handed over to the people (*Jeremiah* 26:24). The verse does not explain how he goes about it. We glimpse a man whose word counts in [[Yerushalayim|Yəřūshālayim]].
 
-## The father of Gədalyāhū
+## The father of GədalYāhū
 
-After that, ʾĂḥīqām no longer acts. But his name comes back sixteen times, always behind that of his son: “[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]*, son of ʾĂḥīqām*”.
+After that, ʾĂḥīqām no longer acts. But his name comes back sixteen times, always behind that of his son: “[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]*, son of ʾĂḥīqām*”.
 
-[[Yerushalayim|Yəřūshālayim]] has fallen. [[Nevukhadnettsar|Nəvūkhadnètstsař]] entrusts to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] the people who remain in the land (*2 Kings* 25:22). [[Yirmeyahu|Yiřməyāhū]], free at last, goes to live near him in [[Mitspah|Mitspāh]] (*Jeremiah* 40:6). The father had saved the **nāvīʾ**; the son welcomes him.
+[[Yerushalayim|Yəřūshālayim]] has fallen. [[Nevukhadnettsar|Nəvūkhadnètstsař]] entrusts to [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] the people who remain in the land (*2 Kings* 25:22). [[Yirmeyahu|YiřməYāhū]], free at last, goes to live near him in [[Mitspah|Mitspāh]] (*Jeremiah* 40:6). The father had saved the **nāvīʾ**; the son welcomes him.
 
-This does not last long. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], a man of the royal family, comes to eat at the house of [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], then kills him with the sword (*Jeremiah* 41:1-2). The text does not say whether ʾĂḥīqām was still alive.
+This does not last long. [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]], a man of the royal family, comes to eat at the house of [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], then kills him with the sword (*Jeremiah* 41:1-2). The text does not say whether ʾĂḥīqām was still alive.
 
 ## See also
 
 House: [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], the father.
 
-Brothers: [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] and [[Gemaryahu|Gəmařyāhū]].
+Brothers: [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] and [[Gemaryahu|GəmařYāhū]].
 
-Son: [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
+Son: [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]].
 
 ## How we know this
 
@@ -51,3 +51,5 @@ Son: [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
 ## Source
 
 296 · אֲחִיקָם
+
+Nature : personne

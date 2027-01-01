@@ -13,7 +13,7 @@ Vor jemandem hergehen, der den Weg nicht kennt oder ihn nicht sieht: Das ist (*h
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 7 von 10 Stellen für (*nāḥāh* / נָחָה | *hodēgeō* / ὁδηγέω), leiten. Nach dem Zug durch das Meer singt man für **YHWH**: „*Du hast durch deinen* **ḥèsèd** *dieses Volk geleitet, das du losgekauft hast*“ (*Exodus* 15:13).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt: „*Kann ein Blinder einen Blinden* hodēgein? *Werden nicht beide in ein Loch fallen?*“ (*Lukas* 6:39). [[Le-ministre-venu-de-Kush|Der Minister aus Kūsh]] liest auf der Heimreise [[Yeshaʿyahu|Yəshaʿyāhū]]. Man fragt ihn, ob er versteht, und er antwortet: „*Wie könnte ich denn, wenn mich niemand führt?*“ (*Apostelgeschichte* 8:31). Die **Řūaḥ** der Wahrheit „*wird euch in die ganze Wahrheit führen*“ (*Johannes* 16:13). Und das Lamm wird die Seinen „*zu Quellen mit Wassern des Lebens*“ führen (*Offenbarung* 7:17).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fragt: „*Kann ein Blinder einen Blinden* hodēgein? *Werden nicht beide in ein Loch fallen?*“ (*Lukas* 6:39). [[Le-ministre-venu-de-Kush|Der Minister aus Kūsh]] liest auf der Heimreise [[Yeshaʿyahu|YəshaʿYāhū]]. Man fragt ihn, ob er versteht, und er antwortet: „*Wie könnte ich denn, wenn mich niemand führt?*“ (*Apostelgeschichte* 8:31). Die **Řūaḥ** der Wahrheit „*wird euch in die ganze Wahrheit führen*“ (*Johannes* 16:13). Und das Lamm wird die Seinen „*zu Quellen mit Wassern des Lebens*“ führen (*Offenbarung* 7:17).
 
 ## Woher wir das wissen
 

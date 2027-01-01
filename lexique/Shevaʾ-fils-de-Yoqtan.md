@@ -23,7 +23,7 @@ Le pays du même nom, lui, est célèbre. Sa **malkāh**, sa reine, arrive un jo
 
 Sa maison : [[Yoqtan|Yoqtān]] son père.
 
-Ses frères : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[ʾOfir|ʾŌfīř]], [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]] et [[Yovav|Yōvāv]].
+Ses frères : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾÉl]], [[ʾOfir|ʾŌfīř]], [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]] et [[Yovav|Yōvāv]].
 
 ## Le même nom
 
@@ -44,3 +44,5 @@ Deux autres personnes le portent.
 — · שְׁבָא
 
 Plusieurs personnes portent ce nom ; le numéro 7614 est le leur à toutes.
+
+Nature : personne · peuple · lieu

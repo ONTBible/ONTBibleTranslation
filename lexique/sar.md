@@ -24,7 +24,7 @@ Regarde le verbe qui fait le **sař** dans ces quatre versets de la *Tōřāh*. 
 
 - En [[Mitsřayim]], quelques années plus tard : « *ils posèrent sur lui des **sāřīm** de corvée* » (*wa-yāsīmū ʿālāw sāřé missīm* / וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים), *Exode* 1:11. « Lui », c'est le peuple.
 
-- Un Hébreu lance à [[Moshèh]] : « *qui t'a posé, **ʾīsh** **sař** et **shofét**, sur nous ?* » (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exode* 2:14.
+- [[L-ʿIvri-qui-repond-a-Mosheh|Un Hébreu]] lance à [[Moshèh]] : « *qui t'a posé, **ʾīsh** **sař** et **shofét**, sur nous ?* » (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exode* 2:14.
 
 - [[Yitro|Yithřō]] conseille à [[Moshèh]] : « *pose sur eux des **sāřīm** de mille, des **sāřīm** de cent, des **sāřīm** de cinquante et des **sāřīm** de dix* » (*wə-samtā ʿăléhèm sāřé ʾălāfīm* / וְשַׂמְתָּ עֲלֵהֶם שָׂרֵי אֲלָפִים), *Exode* 18:21.
 
@@ -40,7 +40,7 @@ En akkadien, la langue de Babylone et de l'Assyrie, *šarru* est ==le mot ordina
 
 Le mot appelle presque toujours ce sur quoi il porte. Sur ses 421 emplois, ==323 sont à l'état construit ou portent un suffixe== : **sař** de quelque chose, **sař** de quelqu'un. On ne demande pas qui est **sař** ; on demande ==de quoi==.
 
-Le récit de [[Yosef-fils-de-Yaʿaqov|Yōséf]] en aligne toute une cour. Le **sař** des égorgeurs, qui achète [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genèse* 37:36. Le **sař** de la maison de détention, *Genèse* 39:21. Le **sař** des échansons et le **sař** des panetiers, *Genèse* 40:2. Le **sař** de l'armée de [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genèse* 21:22.
+Le récit de [[Yosef-fils-de-Yaʿaqov|Yōséf]] en aligne toute une cour. Le **sař** des égorgeurs, qui achète [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genèse* 37:36. Le **sař** [[Le-chef-de-la-prison-de-Yosef|de la maison de détention]], *Genèse* 39:21. Le **sař** des échansons et le **sař** des panetiers, *Genèse* 40:2. Le **sař** de l'armée de [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genèse* 21:22.
 
 Le mot ne dit donc pas une hauteur. Il dit ==un domaine, et quelqu'un qui en répond==. Le domaine peut être un four à pain ou une armée : le mot ne change pas.
 
@@ -54,11 +54,11 @@ Traduire « prince » fait entendre une naissance là où le texte dit ==une c
 
 ### Le même mot pour ce qu'on ne voit pas
 
-Au premier chapitre de *Daniel*, un fonctionnaire de cour donne des noms nouveaux à [[Daniyyeʾl|Dāniyyéʾl]] et à ses compagnons. C'est le **sař** des eunuques (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. Le livre l'appelle ainsi six fois.
+Au premier chapitre de *Daniel*, un fonctionnaire de cour donne des noms nouveaux à [[Daniyyeʾl|DāniyyÉʾl]] et à ses compagnons. C'est le **sař** des eunuques (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. Le livre l'appelle ainsi six fois.
 
-Au dixième chapitre, un envoyé parle à [[Daniyyeʾl|Dāniyyéʾl]] : « *le **sař** de la **malkhūth** de [[Paras|Pāřas]] s'est tenu contre moi vingt et un jours ; et voici, [[Mīkhāʾél]], l'un des premiers **sāřīm**, est venu m'aider* » (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
+Au dixième chapitre, un envoyé parle à [[Daniyyeʾl|DāniyyÉʾl]] : « *le **sař** de la **malkhūth** de [[Paras|Pāřas]] s'est tenu contre moi vingt et un jours ; et voici, [[MīkhāʾÉl]], l'un des premiers **sāřīm**, est venu m'aider* » (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
 
-Puis : « *je vais retourner combattre le **sař** de [[Paras|Pāřas]] ; et quand je sortirai, voici, le **sař** de [[Yāwān]] viendra* », *Daniel* 10:20. Et [[Mīkhāʾél]] reçoit deux titres : « *votre **sař*** » (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, et « *le grand **sař**, qui se tient sur les fils de ton peuple* » (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
+Puis : « *je vais retourner combattre le **sař** de [[Paras|Pāřas]] ; et quand je sortirai, voici, le **sař** de [[Yāwān]] viendra* », *Daniel* 10:20. Et [[MīkhāʾÉl]] reçoit deux titres : « *votre **sař*** » (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, et « *le grand **sař**, qui se tient sur les fils de ton peuple* » (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
 
 ==Le livre ne change pas de mot en changeant d'étage.== Ce qu'est le **sař** de [[Paras|Pāřas]], le texte ne le dit pas : ni sa nature, ni ce qui le relie aux rois de [[Paras|Pāřas]] que le même verset nomme. Il dit seulement ce que le mot dit toujours : une charge sur un domaine. Ici, le domaine est un peuple.
 
@@ -78,6 +78,10 @@ Le même verset donne ensuite des noms, et le dernier est *sař shālōm* (*sař
 
 Le français dit « Prince de la paix », et chaque mot y déplace quelque chose. « Prince » fait une naissance, « paix » fait une absence. L'hébreu dit ==celui qui répond d'un domaine==, et ce domaine est le **shālōm** : l'état où plus rien ne manque. Le verset commence par une naissance et finit par une charge. L'enfant naît, mais la *misřāh*, on la lui pose sur l'épaule.
 
+## Le pluriel
+
+Au pluriel : **sāřīm**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 421 emplois y sont comptés un par un : 266 sont construits, 57 portent un suffixe.
@@ -87,7 +91,7 @@ Le français dit « Prince de la paix », et chaque mot y déplace quelque cho
 
 ## Formes
 
-sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
+sar · ha-sar · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
 
 ## Source
 

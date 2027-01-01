@@ -39,3 +39,5 @@ Three other people bear it.
 — · קִישׁ
 
 Several people bear this name; the number 7027 belongs to all of them.
+
+Nature : personne

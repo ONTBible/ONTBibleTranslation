@@ -32,3 +32,5 @@ Der Vater: [[Dedan-fils-de-Yoqshan|Dədān]]. Die beiden anderen Gruppen: [[ʾAs
 ## Source
 
 3912 · לְטוּשִׁים
+
+Nature : peuple

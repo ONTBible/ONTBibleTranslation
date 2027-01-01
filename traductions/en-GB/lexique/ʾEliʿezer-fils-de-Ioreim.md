@@ -57,3 +57,5 @@ Ten other people bear it.
 G1663 · Ἐλιέζερ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

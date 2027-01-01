@@ -48,3 +48,5 @@ Otra persona lo lleva.
 — · בֻּקִּי
 
 Varias personas llevan este nombre; el número 1231 es el de todas ellas.
+
+Nature : personne

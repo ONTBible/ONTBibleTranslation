@@ -31,7 +31,7 @@ En la voyant pleurer, et pleurer avec elle ceux qui l'ont suivie, [[Yeshuaʿ-de-
 
 Six jours avant le Pèsaḥ, à [[Beit-Anyah|Béth-ʿAnyāh]], on donne un repas pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Miřyām prend ==une livre d'un parfum de nard pur, très coûteux==, en oint les pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et les essuie de ses cheveux ; ==et la maison se remplit de l'odeur du parfum== (*Jean* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui le livrera, proteste contre la dépense (*Jean* 12:4-5). La réponse la défend : elle l'a gardé pour le jour de sa mise au tombeau (*Jean* 12:7).
 
-*Marc* et *Matthieu* racontent une onction à [[Beit-Anyah|Béth-ʿAnyāh]], dans la maison de [[Shimʿon-le-lepreux|Shimʿōn]] le lépreux, par une femme qu'ils ne nomment pas, sur la tête et non sur les pieds (*Marc* 14:3-9 ; *Matthieu* 26:6-13). *Jean* nomme la sienne, et l'annonce dès le début du récit : Miřyām est celle qui a oint [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de parfum et lui a essuyé les pieds de ses cheveux (*Jean* 11:2).
+*Marc* et *Matthieu* racontent une onction à [[Beit-Anyah|Béth-ʿAnyāh]], dans la maison de [[Shimʿon-le-lepreux|Shimʿōn]] le lépreux, par [[La-femme-au-nard-de-Beit-ʿAnyah|une femme]] qu'ils ne nomment pas, sur la tête et non sur les pieds (*Marc* 14:3-9 ; *Matthieu* 26:6-13). *Jean* nomme la sienne, et l'annonce dès le début du récit : Miřyām est celle qui a oint [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de parfum et lui a essuyé les pieds de ses cheveux (*Jean* 11:2).
 
 ## Ce que le texte ne dit pas
 
@@ -78,3 +78,5 @@ G3137 · Μαριάμ
 G3137 · Μαρία
 
 Dans le texte hébreu, ce nom porte le numéro 4813, et il y désigne la sœur de Moshèh. Celle-ci ne paraît dans aucun verset hébreu : elle ne nous vient que du grec, Μαριάμ. C'est le même nom.
+
+Nature : personne

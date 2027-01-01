@@ -29,3 +29,5 @@ Sie antworten, dass die Frauen der ʿIvřīm voller Leben sind. „*Bevor die He
 ## Source
 
 6326 · פּוּעָה
+
+Nature : personne

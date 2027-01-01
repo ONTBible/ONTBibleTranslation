@@ -21,7 +21,7 @@ Er ist der letzte der vier Söhne von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], ei
 
 Das Haus: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], der Vater.
 
-Die Brüder: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] und [[Netanyah-fils-d-ʾAsaf|Nəthanyāh]].
+Die Brüder: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] und [[Netanyah-fils-d-ʾAsaf|NəthanYāh]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Zakkur-fils-d-ʾAsaf|Zakkūř]], [[Yosef-fils-d-ʾAsaf|Yōséf]] 
 ## Source
 
 841 · אֲשַׂרְאֵלָה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂmařyāh, son of Məřāyōth
+# ʾĂmařYāh, son of Məřāyōth
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*ʾĂmařyāh* / אֲמַרְיָה). The name means “Yāh has promised”, from the verb *ʾāmař*, to say. *Yāh* is a short form of **YHWH**.
+(*ʾĂmařYāh* / אֲמַרְיָה). The name means “Yāh has promised”, from the verb *ʾāmař*, to say. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather of the kohén of Dāwid
 
-ʾĂmařyāh is the son of [[Merayot|Məřāyōth]], in the family of the **kohănīm**. His son is [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], and his grandson is [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], who will serve at the sanctuary under [[Dawid|Dāwid]] (*1 Chronicles* 5:33-34 (6:7-8)).
+ʾĂmařYāh is the son of [[Merayot|Məřāyōth]], in the family of the **kohănīm**. His son is [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], and his grandson is [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], who will serve at the sanctuary under [[Dawid|Dāwid]] (*1 Chronicles* 5:33-34 (6:7-8)).
 
-Seven generations further on, the same list has a second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], who is also the father of an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] and the grandfather of a [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)).
+Seven generations further on, the same list has a second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], who is also the father of an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] and the grandfather of a [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)).
 
 ## See also
 
@@ -28,12 +28,12 @@ Son: [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]].
 
 Six other people bear it.
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařyāh of the second family of Bānī]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh, son of Shəfatyāh]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh, son of ʿĂzařyāh]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh, son of Ḥizqiyyāh]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh, son of Ḥèvřōn]]
-- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh, kohén, head of a family]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|ʾĂmařYāh of the second family of Bānī]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh, son of ShəfatYāh]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh, son of ʿĂzařYāh]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh, son of ḤizqiYYāh]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh, son of Ḥèvřōn]]
+- [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařYāh, kohén, head of a family]]
 
 ## How we know this
 
@@ -47,3 +47,5 @@ Six other people bear it.
 — · אֲמַרְיָה
 
 Several people bear this name; the number 568 belongs to all of them.
+
+Nature : personne

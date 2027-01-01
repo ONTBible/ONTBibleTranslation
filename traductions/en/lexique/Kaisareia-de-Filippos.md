@@ -17,7 +17,7 @@ It lies in the far north of the country, at the foot of the [[Ḥermon|Ḥèřm�
 
 ## The question on the road
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is walking with his disciples toward the villages nearby. On the way, he asks them: “*Who do people say that I am?*” Some say [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immersed. Others say [[ʾEliyyahu|ʾÉliyyāhū]].
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is walking with his disciples toward the villages nearby. On the way, he asks them: “*Who do people say that I am?*” Some say [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immersed. Others say [[ʾEliyyahu|ʾÉliYYāhū]].
 
 “*And you, who do you say that I am?*” [[Kefaʾ|Kéfāʾ]] answers: ==“*You are the Anointed One*”== (*Mark* 8:27-29). The Anointed One is the king people are waiting for, the one on whom the oil has been poured.
 
@@ -36,3 +36,5 @@ The one who gives it his name: [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Th
 
 G2542 · Καισάρεια
 G5376 · Φίλιππος
+
+Nature : lieu

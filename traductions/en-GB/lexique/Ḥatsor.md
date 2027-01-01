@@ -12,7 +12,7 @@
 
 (*Ḥātsōř* / חָצוֹר) — from *ḥātséř* (*ḥātséř* / חָצֵר), ==the enclosure==, the space surrounded by a fence: the courtyard of a house, the court of the tent, or the hamlet that has no rampart. *Ḥātsōř*: ==the enclosed place==.
 
-The name is common, and the text gives it to ==several places==: villages of [[Yehudah|Yəhūdāh]] and of [[Binyāmin]], and, in [[Yirmeyahu|Yiřməyāhū]], “kingdoms of Ḥātsōř” deep in the desert, among the sons of [[Qedar|Qédāř]]. The best known is ==the great city of the north==, and that is the one we follow here.
+The name is common, and the text gives it to ==several places==: villages of [[Yehudah|Yəhūdāh]] and of [[Binyāmin]], and, in [[Yirmeyahu|YiřməYāhū]], “kingdoms of Ḥātsōř” deep in the desert, among the sons of [[Qedar|Qédāř]]. The best known is ==the great city of the north==, and that is the one we follow here.
 
 ## The place
 
@@ -20,11 +20,11 @@ An immense city for its time, in the north of the country, above the valley of t
 
 ## What the corpus does with it
 
-Its **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], gathers all the kings of the north against [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. They are beaten. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] comes back, takes the city, strikes its king with the sword — and ==he burns it==. The text insists on this detail, and it is unique: all the other cities that stood on their mounds, [[Yisřāʾél]] did not burn — ==Ḥātsōř alone, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] burned== (11:13).
+Its **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], gathers all the kings of the north against [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. They are beaten. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] comes back, takes the city, strikes its king with the sword — and ==he burns it==. The text insists on this detail, and it is unique: all the other cities that stood on their mounds, [[YisřāʾÉl]] did not burn — ==Ḥātsōř alone, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] burned== (11:13).
 
 ### The second Yāvīn
 
-Then, later, the book of *Shofətīm* brings back ==a [[Yavin-maître-de-Siseraʾ|Yāvīn]], king of [[Kenaʿan|Kənaʿan]], who reigns in Ḥātsōř==. The commander of his army is called [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]; his nine hundred iron chariots oppress [[Yisřāʾél]] for twenty years. It is against him that [[Devorah|Dəvōřāh]] rises up. The same royal **shém**, the same city, after it was burned. ==The text does not explain it==: a name of a dynasty, a city rebuilt, two stories of one same memory — these readings exist, and the ONT does not decide.
+Then, later, the book of *Shofətīm* brings back ==a [[Yavin-maître-de-Siseraʾ|Yāvīn]], king of [[Kenaʿan|Kənaʿan]], who reigns in Ḥātsōř==. The commander of his army is called [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]; his nine hundred iron chariots oppress [[YisřāʾÉl]] for twenty years. It is against him that [[Devorah|Dəvōřāh]] rises up. The same royal **shém**, the same city, after it was burned. ==The text does not explain it==: a name of a dynasty, a city rebuilt, two stories of one same memory — these readings exist, and the ONT does not decide.
 
 ### What follows
 
@@ -49,3 +49,5 @@ The one who takes it and burns it: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. The 
 ## Source
 
 2674 · חָצוֹר
+
+Nature : lieu

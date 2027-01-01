@@ -16,7 +16,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, uses it for (*nātaʿ
 
 ### The vineyard
 
-A man “efuteusen *a vineyard*”, put a fence around it, dug a winepress in it and built a tower (*Mark* 12:1). [[Yeshaʿyahu|Yəshaʿyāhū]] had sung of a vineyard planted in the same way, with its tower and its winepress (*Isaiah* 5:2). The one who plants expects fruit: another man comes looking for some on his fig tree, planted in his vineyard, and finds none (*Luke* 13:6).
+A man “efuteusen *a vineyard*”, put a fence around it, dug a winepress in it and built a tower (*Mark* 12:1). [[Yeshaʿyahu|YəshaʿYāhū]] had sung of a vineyard planted in the same way, with its tower and its winepress (*Isaiah* 5:2). The one who plants expects fruit: another man comes looking for some on his fig tree, planted in his vineyard, and finds none (*Luke* 13:6).
 
 ### The one who plants and the one who waters
 

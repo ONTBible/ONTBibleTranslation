@@ -24,7 +24,7 @@ Together they enter the house of the [[Baʿal]], which is full of people. [[Yehu
 
 Only much later do we learn what he had asked of his children. Not to drink wine. Not to build a house, not to sow, not to plant a vineyard. Always to live in tents (*Jeremiah* 35:6-7).
 
-In the time of [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** of [[Yehudah|Yəhūdāh]], [[Yirmeyahu|Yiřməyāhū]] invites the whole family and sets cups of wine in front of it. ==It refuses, because Yōnādāv forbade it.== **YHWH** holds it up as an example to [[Yehudah|Yəhūdāh]], which does not listen. He promises that there will always be a descendant of Yōnādāv to stand before him (*Jeremiah* 35:19).
+In the time of [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** of [[Yehudah|Yəhūdāh]], [[Yirmeyahu|YiřməYāhū]] invites the whole family and sets cups of wine in front of it. ==It refuses, because Yōnādāv forbade it.== **YHWH** holds it up as an example to [[Yehudah|Yəhūdāh]], which does not listen. He promises that there will always be a descendant of Yōnādāv to stand before him (*Jeremiah* 35:19).
 
 ## See also
 
@@ -38,3 +38,5 @@ House: [[Rekhav-pere-de-Yehonadav|Řékhāv]], the father.
 ## Source
 
 3082 · יְהוֹנָדָב
+
+Nature : personne

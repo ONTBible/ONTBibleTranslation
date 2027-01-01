@@ -47,3 +47,5 @@ What he comes out of: the **mabbūl**.
 ## Source
 
 780 · אֲרָרָט
+
+Nature : lieu

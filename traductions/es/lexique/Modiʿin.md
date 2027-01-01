@@ -15,9 +15,9 @@
 
 En 167 antes de nuestra era, un rey griego reina sobre el país. Quiere que todos adopten las costumbres de su reino. Sus oficiales van a las ciudades y hacen ofrecer sobre un altar, a la manera de los griegos.
 
-En Modiʿin vive Mattithyāhū, un viejo **kohén** venido de [[Yerushalayim|Yəřūshālayim]], con sus cinco hijos. Los oficiales le hablan con respeto: empieza tú, y serás amigo del rey, tendrás plata y oro. Él se niega, en voz alta. Aunque todos los pueblos obedezcan, él y sus hijos guardarán la **bəřīth** de sus padres.
+En Modiʿin vive MattithYāhū, un viejo **kohén** venido de [[Yerushalayim|Yəřūshālayim]], con sus cinco hijos. Los oficiales le hablan con respeto: empieza tú, y serás amigo del rey, tendrás plata y oro. Él se niega, en voz alta. Aunque todos los pueblos obedezcan, él y sus hijos guardarán la **bəřīth** de sus padres.
 
-Otro hombre se adelanta para ofrecer en su lugar. Mattithyāhū corre y lo mata sobre el altar. Mata también al oficial, y derriba el altar. ==Luego grita que lo sigan los que se aferran a la **bəřīth**, y se va a la montaña, dejándolo todo== (*1 Macabeos* 2:15-28). La revuelta empieza allí.
+Otro hombre se adelanta para ofrecer en su lugar. MattithYāhū corre y lo mata sobre el altar. Mata también al oficial, y derriba el altar. ==Luego grita que lo sigan los que se aferran a la **bəřīth**, y se va a la montaña, dejándolo todo== (*1 Macabeos* 2:15-28). La revuelta empieza allí.
 
 ## Siete pirámides
 
@@ -43,3 +43,5 @@ La ciudad de donde viene la familia: [[Yerushalayim|Yəřūshālayim]].
 — · מודיעין
 
 La palabra no está en la Biblia hebrea: no tiene número. Se escribe aquí como se escribe hoy.
+
+Nature : lieu

@@ -46,10 +46,6 @@
 - [聖書協会共同訳（2018年）、日本聖書協会の聖書本文検索](https://www.bible.or.jp/read/vers_search/titlechapter.html)、*創世記* 8:20の「焼き尽くすいけにえ」。
 - [「供物」、『日本大百科全書』ほか](https://kotobank.jp/word/%E4%BE%9B%E7%89%A9-56101)（コトバンク）。供えた飲食物を、儀礼のあとで参加した人々がいただくこと。
 
-## Formes
-
-ʿoloth
-
 ## Source
 
 5930 a · עֹלָה

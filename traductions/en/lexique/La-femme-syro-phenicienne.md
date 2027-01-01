@@ -8,13 +8,13 @@
 
 ## He does not answer
 
-In *Matthew*, she cries out behind them: “*Have pity on me, Lord, son of [[Dawid|Dāwid]]!*” (*Matthew* 15:22). He does not answer her a word. The disciples want him to send her away, because she is crying out. He then says that he was sent only to the lost sheep of the house of [[Yisraʾel|Yisřāʾél]].
+In *Matthew*, she cries out behind them: “*Have pity on me, Lord, son of [[Dawid|Dāwid]]!*” (*Matthew* 15:22). He does not answer her a word. The disciples want him to send her away, because she is crying out. He then says that he was sent only to the lost sheep of the house of [[Yisraʾel|YisřāʾÉl]].
 
 She comes near and says: “*Lord, help me*” (*Matthew* 15:25).
 
 ## The bread and the little dogs
 
-The answer is hard: “*First let the children eat their fill. It is not good to take the children's bread and throw it to the little dogs*” (*Mark* 7:27). The children are those of [[Yisraʾel|Yisřāʾél]]. The little dogs are the others, and so her daughter.
+The answer is hard: “*First let the children eat their fill. It is not good to take the children's bread and throw it to the little dogs*” (*Mark* 7:27). The children are those of [[Yisraʾel|YisřāʾÉl]]. The little dogs are the others, and so her daughter.
 
 She does not protest against the image. She makes use of it: “*Lord, even the little dogs, under the table, eat the children's crumbs*” (*Mark* 7:28). She does not ask for the children's place. She asks for the crumbs, and she asks for them right away.
 
@@ -31,3 +31,5 @@ She goes home, on the strength of these words. She finds the child lying on the 
 ## Source
 
 G4949 · Συροφοινίκισσα
+
+Nature : personne

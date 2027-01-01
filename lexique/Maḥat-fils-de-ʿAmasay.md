@@ -13,7 +13,7 @@
 
 ## Le premier debout
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] vient de parler. Il a rappelé les portes fermées, les lampes éteintes, l'encens qu'on ne brûle plus (*2 Chroniques* 29:7). « *Et les [[Lewi|Ləwiyyim]] se levèrent* » : Maḥath est le premier des quatorze noms qui suivent (*2 Chroniques* 29:12). Quelques mois après, un [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] surveille les réserves de ce même Temple (*2 Chroniques* 31:13). C'est peut-être lui.
+[[Ḥizqiyyahu|ḤizqiYYāhū]] vient de parler. Il a rappelé les portes fermées, les lampes éteintes, l'encens qu'on ne brûle plus (*2 Chroniques* 29:7). « *Et les [[Lewi|Ləwiyyim]] se levèrent* » : Maḥath est le premier des quatorze noms qui suivent (*2 Chroniques* 29:12). Quelques mois après, un [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] surveille les réserves de ce même Temple (*2 Chroniques* 31:13). C'est peut-être lui.
 
 ## Voir aussi
 
@@ -23,7 +23,7 @@ Sa maison : [[ʿAmasay-pere-de-Maḥat|ʿĂmāsay]] son père.
 
 Une autre personne le porte.
 
-- [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath, surveillant sous Ḥizqiyyāhū]]
+- [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath, surveillant sous ḤizqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · מַחַת
 
 Plusieurs personnes portent ce nom ; le numéro 4287 est le leur à toutes.
+
+Nature : personne

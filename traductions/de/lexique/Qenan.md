@@ -18,8 +18,8 @@ Die *Genesis* gibt zwei Linien an, die von [[Qayin]] in Kapitel 4 und die von [[
 - [[Qayin]] und Qénān;
 - [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] und [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]];
 - [[ʿĪřād]] und [[Yèřèd]];
-- [[Meḥouyaʾel|Məḥūyāʾél]] und [[Mahălalʾél]];
-- [[Metoushaʾel|Məthūshāʾél]] und [[Metoushelaḥ|Məthūshèlaḥ]];
+- [[Meḥouyaʾel|MəḥūyāʾÉl]] und [[MahălalʾÉl]];
+- [[Metoushaʾel|MəthūshāʾÉl]] und [[Metoushelaḥ|Məthūshèlaḥ]];
 - [[Lamekh-fils-de-Metoushael|Lèmèkh]] und [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]].
 
 Warum? Viele Forscher meinen, dass eine einzige alte Liste in zwei Formen umlief und dass die *Genesis* beide bewahrt hat. Das ist möglich. Der Text selbst erklärt sich nicht.
@@ -30,7 +30,7 @@ Dabei stammen sie von demselben Mann (*Genesis* 4:1 und 4:25), und ein alter Mei
 
 ## Was man über ihn weiß
 
-> „*Qénān lebte siebzig Jahre, und er zeugte [[Mahălalʾél]].*“ (*Genesis* 5:12)
+> „*Qénān lebte siebzig Jahre, und er zeugte [[MahălalʾÉl]].*“ (*Genesis* 5:12)
 
 Er stirbt mit neunhundertzehn Jahren. Kein Wort, keine Tat. Er ist ein Glied, und ohne ihn reißt die Kette.
 
@@ -44,7 +44,7 @@ Er stirbt mit neunhundertzehn Jahren. Kein Wort, keine Tat. Er ist ein Glied, un
 
 ## Siehe auch
 
-Die Linie: [[ʾĔnōsh]], der Vater, [[Mahălalʾél]], der Sohn.
+Die Linie: [[ʾĔnōsh]], der Vater, [[MahălalʾÉl]], der Sohn.
 
 Der verwandte Name: [[Qayin]].
 
@@ -68,3 +68,5 @@ Eine weitere Person trägt ihn.
 G2536 · Καϊνάμ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7018 gehört ihnen allen.
+
+Nature : personne

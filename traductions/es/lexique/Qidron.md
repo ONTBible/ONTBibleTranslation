@@ -29,12 +29,12 @@ Más tarde, [[Shelomoh|Shəlomoh]] le permite vivir a [[Shimʿi-fils-de-Geraʾ|S
 Tres reyes de [[Yehudah|Yəhūdāh]] vacían la casa de **YHWH** de lo que no habría debido estar en ella. Cada vez, los restos terminan aquí.
 
 - [[ʾAsaʾ|ʾĀsāʾ]] quema allí el objeto que [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] había hecho para [[ʾAsherah|ʾĂshéřāh]] (*1 Reyes* 15:13).
-- Bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], los [[Lewi|Ləwiyyim]] llevan allí lo que han sacado de la casa (*2 Crónicas* 29:16).
-- [[Yoʾshiyyahu|Yoʾshiyyāhū]] quema allí la [[ʾAsherah|ʾĂshéřāh]], la reduce a polvo, y arroja el polvo sobre las tumbas de la gente del pueblo (*2 Reyes* 23:6).
+- Bajo [[Ḥizqiyyahu|ḤizqiYYāhū]], los [[Lewi|Ləwiyyim]] llevan allí lo que han sacado de la casa (*2 Crónicas* 29:16).
+- [[Yoʾshiyyahu|YoʾshiYYāhū]] quema allí la [[ʾAsherah|ʾĂshéřāh]], la reduce a polvo, y arroja el polvo sobre las tumbas de la gente del pueblo (*2 Reyes* 23:6).
 
 Así que por allí se enterraba a los muertos. Todavía se ven tumbas talladas en la roca en la ladera, en Silwan. Datan de los reyes de [[Yehudah|Yəhūdāh]].
 
-[[Yirmeyahu|Yiřməyāhū]] ve, sin embargo, un día en que todo ese valle, con sus cadáveres y sus cenizas, hasta el torrente del Qidřōn, será **qodèsh** para **YHWH** (*Jeremías* 31:40).
+[[Yirmeyahu|YiřməYāhū]] ve, sin embargo, un día en que todo ese valle, con sus cadáveres y sus cenizas, hasta el torrente del Qidřōn, será **qodèsh** para **YHWH** (*Jeremías* 31:40).
 
 ## Una noche
 
@@ -62,3 +62,5 @@ La ciudad: [[Yerushalayim|Yəřūshālayim]]. El jardín: [[Gat-Shemanim|Gath-Sh
 
 6939 · קִדְרוֹן
 G2748 · Κεδρών
+
+Nature : lieu

@@ -38,3 +38,5 @@ Two other people bear it.
 — · פָּסֵחַ
 
 Several people bear this name; the number 6454 belongs to all of them.
+
+Nature : personne

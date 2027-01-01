@@ -14,11 +14,11 @@
 
 ## Siebzig Esel
 
-ʿAvdōn richtet [[Yisraʾel|Yisřāʾél]] acht Jahre lang, nach [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Er ist aus [[Pirʿaton|Piřʿāthōn]], im Land [[ʾEfrayim|ʾÈfřayim]] (*Richter* 12:13).
+ʿAvdōn richtet [[Yisraʾel|YisřāʾÉl]] acht Jahre lang, nach [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Er ist aus [[Pirʿaton|Piřʿāthōn]], im Land [[ʾEfrayim|ʾÈfřayim]] (*Richter* 12:13).
 
 ==Seine vierzig Söhne und seine dreißig Enkel haben jeder ein eigenes Reittier: siebzig junge Esel== (*Richter* 12:14). In einem Land, in dem man zu Fuß geht, ist das ein Zeichen von Reichtum und Rang.
 
-Er wird bei sich zu Hause begraben, im „*Bergland des [[ʿAmaleq|ʿĂmāléqī]]*“ (*Richter* 12:15). [[ʿAmaleq|ʿĂmāléq]] ist ein Volk, das [[Yisraʾel|Yisřāʾél]] feind ist, und der Text erklärt diesen Ortsnamen nicht.
+Er wird bei sich zu Hause begraben, im „*Bergland des [[ʿAmaleq|ʿĂmāléqī]]*“ (*Richter* 12:15). [[ʿAmaleq|ʿĂmāléq]] ist ein Volk, das [[Yisraʾel|YisřāʾÉl]] feind ist, und der Text erklärt diesen Ortsnamen nicht.
 
 ## Siehe auch
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · עַבְדּוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 5658 gehört ihnen allen.
+
+Nature : personne

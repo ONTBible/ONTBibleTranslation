@@ -13,7 +13,7 @@ Aus Fleisch gemacht, so wie ein Tisch aus Holz gemacht ist. Die Endung des Worte
 
 ### Der Stein und das Fleisch
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] sagt den Korinthern, dass sie ein Brief sind, geschrieben „*nicht auf Tafeln aus Stein, sondern auf Tafeln, die* sarkinais **lév** *sind*“ (*2. Korinther* 3:3). Hier ist das Fleisch mehr wert als der Stein. Schon [[Yeḥezqeʾl|Yəḥèzqéʾl]] stellte die beiden Stoffe einander gegenüber: der **lév** aus Stein, der weggenommen wird, der **lév** aus **bāsāř**, der gegeben wird (*Ezechiel* 36:26). Die Septuaginta schreibt dort *sarkinos*; sie verwendet das Wort nur sehr selten.
+[[Shaʾul-de-Tarsos|Shāʾūl]] sagt den Korinthern, dass sie ein Brief sind, geschrieben „*nicht auf Tafeln aus Stein, sondern auf Tafeln, die* sarkinais **lév** *sind*“ (*2. Korinther* 3:3). Hier ist das Fleisch mehr wert als der Stein. Schon [[Yeḥezqeʾl|YəḥèzqÉʾl]] stellte die beiden Stoffe einander gegenüber: der **lév** aus Stein, der weggenommen wird, der **lév** aus **bāsāř**, der gegeben wird (*Ezechiel* 36:26). Die Septuaginta schreibt dort *sarkinos*; sie verwendet das Wort nur sehr selten.
 
 Anderswo klingt es weniger günstig. „*Ich aber bin* sarkinos, *verkauft unter die* **ḥattāʾth**“ (*Römer* 7:14). Und die Korinther, zu denen er „*wie zu* sarkinois“ spricht, werden mit ganz kleinen Kindern verglichen (*1. Korinther* 3:1).
 

@@ -1,4 +1,4 @@
-# Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、ʾĀtsél（アーツェーㇽ゚）の息子
+# YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、ʾĀtsél（アーツェーㇽ゚）の息子
 
 ## 発音
 
@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל)（イィㇱマーʿエーʾㇽ゚）は、「**ʾÉl**（エーㇽ゚）は聞く」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל)（イィㇱマーʿエーʾㇽ゚）は、「**ʾÉl**（エーㇽ゚）は聞く」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
 ## ʾAvřāhām（アヴラーハーㇺ）の最初の息子の名
 
@@ -22,17 +22,17 @@
 
 家：父[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）。
 
-兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Sheʿaryah|Shəʿařyāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
+兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Bokhru|Bokhřū]]（ボッㇹルー）、[[Sheʿaryah|ShəʿařYāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、ʾAvřāhām（アヴラーハーㇺ）の息子]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Nəthanyāh（ネ˘サ゚ンヤー）の息子]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）の父]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、ʾAvřāhām（アヴラーハーㇺ）の息子]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、NəthanYāh（ネ˘サ゚ンヤー）の息子]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -45,3 +45,5 @@
 — · יִשְׁמָעֵאל
 
 この名を持つ人は何人もいます。3458番は、その全員に共通の番号です。
+
+Nature : personne

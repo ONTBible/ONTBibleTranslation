@@ -10,26 +10,26 @@
 
 ## What the word says
 
-A camp in a desert. The people have to build the dwelling where **YHWH** will come and be among them: planks of acacia, hangings of linen, **kəřūvīm** of gold, a lamp with cups shaped like almond blossoms. The man chosen to lead the work is [[Betsalʾel|Bətsalʾél]]. He is a craftsman.
+A camp in a desert. The people have to build the dwelling where **YHWH** will come and be among them: planks of acacia, hangings of linen, **kəřūvīm** of gold, a lamp with cups shaped like almond blossoms. The man chosen to lead the work is [[Betsalʾel|BətsalʾÉl]]. He is a craftsman.
 
 **YHWH** says of him to [[Mosheh|Moshèh]]: “*I have filled him with **Řūaḥ** of **ʾĔlohīm**, in ḥokhmāh, in təvūnāh and in **daʿath***”. *Təvūnāh* is understanding. Then he lists the work: gold, silver and bronze, stone to be cut, wood to be carved (Exodus 31:3-5).
 
-English Bibles usually call this “wisdom”, and the word brings an old man to mind, someone who speaks little and has seen a great deal. Look at [[Betsalʾel|Bətsalʾél]] instead. He works with his hands. ==Ḥokhmāh== (*ḥokhmāh* / חָכְמָה) is first of all ==a hand that knows what it is doing==, the knowledge that ==brings a thing to completion==.
+English Bibles usually call this “wisdom”, and the word brings an old man to mind, someone who speaks little and has seen a great deal. Look at [[Betsalʾel|BətsalʾÉl]] instead. He works with his hands. ==Ḥokhmāh== (*ḥokhmāh* / חָכְמָה) is first of all ==a hand that knows what it is doing==, the knowledge that ==brings a thing to completion==.
 
 ## Who has it
 
 - ==The women who spin.== For this same dwelling, they spin goat hair “*in ḥokhmāh*” (Exodus 35:26).
-- ==The bronze caster.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], a widow's son, comes from [[Tsor|Tsoř]] to work for [[Shelomoh|Shəlomoh]]. He is filled with ḥokhmāh, *təvūnāh* and **daʿath** (1 Kings 7:14): the three words said of [[Betsalʾel|Bətsalʾél]], in the same order.
+- ==The bronze caster.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], a widow's son, comes from [[Tsor|Tsoř]] to work for [[Shelomoh|Shəlomoh]]. He is filled with ḥokhmāh, *təvūnāh* and **daʿath** (1 Kings 7:14): the three words said of [[Betsalʾel|BətsalʾÉl]], in the same order.
 - ==The sailors.== In the storm they reel and stagger like drunken men, “*and all their ḥokhmāh is swallowed up*” (Psalms 107:27). Everything they know about ships is no use to them now.
 - ==A woman in a besieged city.== She speaks to everyone “*with her ḥokhmāh*”, and the army goes away (2 Samuel 20:22).
 
 You may have used the sailors' verse without knowing it. In the King James Version, these men “are at their wit's end”. ==The “wit” that has run out is ḥokhmāh.==
 
-English does have a word for what [[Betsalʾel|Bətsalʾél]] has: “know-how”. It is a good word, and we keep it in the workshop. When we talk about how to live, we change words and say “wisdom”. ==Hebrew uses one word for both.==
+English does have a word for what [[Betsalʾel|BətsalʾÉl]] has: “know-how”. It is a good word, and we keep it in the workshop. When we talk about how to live, we change words and say “wisdom”. ==Hebrew uses one word for both.==
 
 ## Mishlé, or how to live as a craft
 
-The word comes back most often in *Mishlé*, Proverbs: 39 times out of 149. The book speaks of justice and honesty, and it also speaks of accounts, of work, of anger, of holding your tongue. Read it with [[Betsalʾel|Bətsalʾél]] in mind, and it changes color. ==Living becomes a craft==: you learn it, and you get better at it.
+The word comes back most often in *Mishlé*, Proverbs: 39 times out of 149. The book speaks of justice and honesty, and it also speaks of accounts, of work, of anger, of holding your tongue. Read it with [[Betsalʾel|BətsalʾÉl]] in mind, and it changes color. ==Living becomes a craft==: you learn it, and you get better at it.
 
 This brings ḥokhmāh close to **tōv**. One is the work of the hand; the other is what you can say when the work has come out right. The text does not make this link itself. The ONT proposes it.
 

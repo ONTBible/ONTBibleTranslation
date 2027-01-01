@@ -9,7 +9,7 @@
 
 ## Zwei Verse, zwei Altäre
 
-[[Mosheh|Moshèh]] steht am Rand des Landes, das er nicht betreten wird (*Deuteronomium* 32:52). Er trägt ein Lied vor „*in die Ohren des ganzen **qāhāl** von [[Yisraʾel|Yisřāʾél]]*“, *Deuteronomium* 31:30. Es handelt von einem Volk, das satt wird und schwer und das dann ausschlägt wie ein gut gefüttertes Tier: „*Es verließ* ʾĔlōah, *der es gemacht hatte*“, *Deuteronomium* 32:15.
+[[Mosheh|Moshèh]] steht am Rand des Landes, das er nicht betreten wird (*Deuteronomium* 32:52). Er trägt ein Lied vor „*in die Ohren des ganzen **qāhāl** von [[Yisraʾel|YisřāʾÉl]]*“, *Deuteronomium* 31:30. Es handelt von einem Volk, das satt wird und schwer und das dann ausschlägt wie ein gut gefüttertes Tier: „*Es verließ* ʾĔlōah, *der es gemacht hatte*“, *Deuteronomium* 32:15.
 
 Dann kommt der Vers mit dem Wort: „*Sie opfern den **shédīm**, dem, was nicht* ʾĕlōah *ist; **ʾĕlohīm**, die sie nicht kannten, neuen, von nahe gekommenen*“ (*yizbəḥū la-shédīm loʾ ʾĕlōah, ʾĕlohīm loʾ yədāʿūm* / יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ אֱלֹהִים לֹא יְדָעוּם), *Deuteronomium* 32:17.
 
@@ -70,7 +70,7 @@ Er ist eine Macht, die zu einem Menschen oder einem Ort gehört, und man bittet 
 
 ## Formes
 
-shed · shedim · la-shedim · Shed
+shed · Shed
 
 ## Source
 

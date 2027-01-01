@@ -1,4 +1,4 @@
-# Yiddō, son of Zəkhařyāhū
+# Yiddō, son of ZəkhařYāhū
 
 ## Pronunciation
 
@@ -12,11 +12,11 @@
 
 ## On the other side of the river
 
-The tribe of [[Menashsheh|Mənashshèh]] lives on both banks of the [[Yarden|Yařdén]]. Yiddō, son of [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], is the leader of the half that lives “*in [[Gilʿad|Gilʿād]]*”, to the east (*1 Chronicles* 27:21). It is a country of flocks. In the time of [[Mosheh|Moshèh]], the tribes that had many animals had asked to settle there (*Numbers* 32:1). Yiddō leads their descendants, under [[Dawid|Dāwid]].
+The tribe of [[Menashsheh|Mənashshèh]] lives on both banks of the [[Yarden|Yařdén]]. Yiddō, son of [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]], is the leader of the half that lives “*in [[Gilʿad|Gilʿād]]*”, to the east (*1 Chronicles* 27:21). It is a country of flocks. In the time of [[Mosheh|Moshèh]], the tribes that had many animals had asked to settle there (*Numbers* 32:1). Yiddō leads their descendants, under [[Dawid|Dāwid]].
 
 ## See also
 
-House: [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], the father.
+House: [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]], the father.
 
 ## The same name
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · יִדּוֹ
 
 Several people bear this name; the number 3035 belongs to all of them.
+
+Nature : personne

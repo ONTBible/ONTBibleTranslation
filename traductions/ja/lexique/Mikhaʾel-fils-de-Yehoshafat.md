@@ -1,4 +1,4 @@
-# Mīkhāʾél（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子
+# MīkhāʾÉl（ミーッハーエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の息子
 
 ## 発音
 
@@ -9,11 +9,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mīkhāʾél* / מִיכָאֵל)（ミーッハーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）のような者は誰か」という問いです。**ʾÉl**（エーㇽ゚）は、神の名の単数の形です。
+(*MīkhāʾÉl* / מִיכָאֵל)（ミーッハーエーㇽ゚）は「**ʾÉl**（エーㇽ゚）のような者は誰か」という問いです。**ʾÉl**（エーㇽ゚）は、神の名の単数の形です。
 
 ## 兄に殺される
 
-Mīkhāʾél（ミーッハーエーㇽ゚）は[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）の息子で、一覧の終わりから二番目です（*歴代誌下* 21:2）。父が死ぬと、長子の[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）が王国を取ります。彼は六人の弟を殺させ、いっしょに国の**sāřīm**（サーリーㇺ）、つまり長たちの何人かも殺させます。
+MīkhāʾÉl（ミーッハーエーㇽ゚）は[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）の息子で、一覧の終わりから二番目です（*歴代誌下* 21:2）。父が死ぬと、長子の[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）が王国を取ります。彼は六人の弟を殺させ、いっしょに国の**sāřīm**（サーリーㇺ）、つまり長たちの何人かも殺させます。
 
 物語の続きでは、今度は[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）の家族が打たれます。敵が彼の家に入り、妻たちと息子たちを連れ去ります。残るのは、いちばん下の息子だけです（*歴代誌下* 21:17）。
 
@@ -21,22 +21,22 @@ Mīkhāʾél（ミーッハーエーㇽ゚）は[[Yehoshafat|Yəhōshāfāt]]（
 
 家：父[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）。
 
-兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh]]（ʿア˘ザㇽヤー）、[[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél]]（イェ˘ʿヒーエーㇽ゚）、[[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū]]（ゼ˘ッハㇽヤーフー）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh]]（ʿア˘ザㇽヤー）、[[Shefatyahu-fils-de-Yehoshafat|Shəfatyāhū]]（シェ˘ファㇳヤーフー）。
+兄弟：[[Yoram-fils-de-Yehoshafat|Yəhōřām]]（イェ˘ホーラーㇺ）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh]]（ʿア˘ザㇽヤー）、[[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）、[[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh]]（ʿア˘ザㇽヤー）、[[Shefatyahu-fils-de-Yehoshafat|ShəfatYāhū]]（シェ˘ファㇳヤーフー）。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Baʿăséyāh（バʿア˘セーヤー）の息子]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Yizřaḥyāh（イィㇲ゙ラʿㇵヤー）の息子]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
-- [[Mikhaʾel|Mīkhāʾél（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél（ミーッハーエーㇽ゚）、Zəvadyāh（ゼ˘ヴァㇳ゙ヤー）の父]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl（ミーッハーエーㇽ゚）、Mənashshèh（メ˘ナッシェ）の千人の長]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl（ミーッハーエーㇽ゚）、ʾĂvīḥayil（ア˘ヴィーʿハイィㇽ゚）の息子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、BaʿăséYāh（バʿア˘セーヤー）の息子]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl（ミーッハーエーㇽ゚）、Bəřiʿāh（ベ˘リʿアー）の息子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、YizřaḥYāh（イィㇲ゙ラʿㇵヤー）の息子]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl（ミーッハーエーㇽ゚）、Yəshīshay（イェ˘シーシャィ）の息子]]
+- [[Mikhaʾel|MīkhāʾÉl（ミーッハーエーㇽ゚）、malʾākh（マㇽ゚アーッㇵ）]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl（ミーッハーエーㇽ゚）、Səthūř（セ˘ス゚ーㇽ）の父]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl（ミーッハーエーㇽ゚）、ZəvadYāh（ゼ˘ヴァㇳ゙ヤー）の父]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl（ミーッハーエーㇽ゚）、ʿOmřī（ʿオㇺリー）の父]]
 
 ## どうして分かるのか
 
@@ -49,3 +49,5 @@ Mīkhāʾél（ミーッハーエーㇽ゚）は[[Yehoshafat|Yəhōshāfāt]]（
 — · מִיכָאֵל
 
 この名を持つ人は何人もいます。4317番は、その全員に共通の番号です。
+
+Nature : personne

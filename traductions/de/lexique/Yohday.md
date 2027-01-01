@@ -31,3 +31,5 @@ Die Kinder: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Gés
 ## Source
 
 3056 · יָהְדָּי
+
+Nature : personne

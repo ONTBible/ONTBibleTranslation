@@ -1,4 +1,4 @@
-# Mattanyāh, Urgroßvater von ʿUzzī
+# MattanYāh, Urgroßvater von ʿUzzī
 
 ## Aussprache
 
@@ -10,31 +10,31 @@
 
 ## Der **Shém**
 
-(*Mattanyāh* / מַתַּנְיָה) bedeutet „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
+(*MattanYāh* / מַתַּנְיָה) bedeutet „Gabe von Yāh“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Zwei Zweige von Musikern
 
-Mattanyāh ist ein Nachkomme von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], dem Sänger. Man findet ihn am Anfang von zwei Zweigen. Auf der einen Seite ist [[ʿUzzi-fils-de-Bani|ʿUzzī]], der die [[Lewi|Ləwiyyim]] von [[Yerushalayim|Yəřūshālayim]] leitet (*Nehemia* 11:22). Auf der anderen [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], der an dem Tag, an dem man die ausgebesserte Mauer feiert, in eine Trompete bläst (*Nehemia* 12:35).
+MattanYāh ist ein Nachkomme von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], dem Sänger. Man findet ihn am Anfang von zwei Zweigen. Auf der einen Seite ist [[ʿUzzi-fils-de-Bani|ʿUzzī]], der die [[Lewi|Ləwiyyim]] von [[Yerushalayim|Yəřūshālayim]] leitet (*Nehemia* 11:22). Auf der anderen [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], der an dem Tag, an dem man die ausgebesserte Mauer feiert, in eine Trompete bläst (*Nehemia* 12:35).
 
-Ein [[Mattanyah-qui-entonne-la-louange|Mattanyāh, Sohn von Mīkhāʾ]], stimmt zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] das Lob an (*Nehemia* 11:17). Der Vater hat denselben Namen und der Vorfahre auch. Ein einziger Mann oder zwei? Nichts erlaubt es, das sicher zu sagen.
+Ein [[Mattanyah-qui-entonne-la-louange|MattanYāh, Sohn von Mīkhāʾ]], stimmt zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] das Lob an (*Nehemia* 11:17). Der Vater hat denselben Namen und der Vorfahre auch. Ein einziger Mann oder zwei? Nichts erlaubt es, das sicher zu sagen.
 
 ## Siehe auch
 
 Das Haus: [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ]], der Vater.
 
-Die Kinder: [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]] und [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]].
+Die Kinder: [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh]] und [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]].
 
 ## Derselbe Name
 
 Sieben weitere Personen tragen ihn.
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh aus der Familie von Paḥath Mōʾāv]]
-- [[Mattanyah-de-la-famille-de-Zattuʾ|Mattanyāh aus der Familie von Zattūʾ]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh aus der Familie von ʿÉlām]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh aus der zweiten Familie von Bānī]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh, Großvater von Ḥānān]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh, Vater von Yəʿīʾél]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh, der den Lobgesang anstimmt]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh aus der Familie von Paḥath Mōʾāv]]
+- [[Mattanyah-de-la-famille-de-Zattuʾ|MattanYāh aus der Familie von Zattūʾ]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh aus der Familie von ʿÉlām]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh aus der zweiten Familie von Bānī]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh, Großvater von Ḥānān]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh, Vater von YəʿīʾÉl]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh, der den Lobgesang anstimmt]]
 
 ## Woher wir das wissen
 
@@ -48,3 +48,5 @@ Sieben weitere Personen tragen ihn.
 — · מַתַּנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4983 gehört ihnen allen.
+
+Nature : personne

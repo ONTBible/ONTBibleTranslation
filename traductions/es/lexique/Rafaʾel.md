@@ -1,4 +1,4 @@
-# Řāfāʾél
+# ŘāfāʾÉl
 
 ## Pronunciación
 
@@ -17,21 +17,21 @@ Aparece en el *Sefar Gibbaraya*, y su cargo allí es doble: ==el juicio y la res
 
 El libro de *Ḥănōkh* dice lo mismo en dos órdenes, dadas de un solo aliento: «*Ata a [[ʿAzaʾzel|ʿĂzāʾzél]] de pies y manos, y arrójalo a las tinieblas*», y luego «*cura la **ʾèřèts** que los **malʾākhīm** han corrompido, y anuncia la curación de la **ʾèřèts***» (*Ḥănōkh* 10:4-7). ==Atar, luego curar: la misma mano, la misma misión.==
 
-En ese libro son ==cuatro== los que miran desde arriba la sangre derramada: [[Mikhaʾel|Mīkhāʾél]], ʾŪřīʾél, Řāfāʾél y [[Gavriʾel|Gavřīʾél]] (9:1). Otra lista cuenta siete, y Řāfāʾél vela allí sobre el espíritu de los hombres (20:3).
+En ese libro son ==cuatro== los que miran desde arriba la sangre derramada: [[Mikhaʾel|MīkhāʾÉl]], ʾŪřīʾÉl, ŘāfāʾÉl y [[Gavriʾel|GavřīʾÉl]] (9:1). Otra lista cuenta siete, y ŘāfāʾÉl vela allí sobre el espíritu de los hombres (20:3).
 
-El libro de *Tobías* cuenta el mismo cargo en una casa. Un anciano ciego y una joven atormentada oran a la misma hora, y Řāfāʾél es enviado «*para curarlos a los dos*» (*Tobías* 3:16-17).
+El libro de *Tobías* cuenta el mismo cargo en una casa. Un anciano ciego y una joven atormentada oran a la misma hora, y ŘāfāʾÉl es enviado «*para curarlos a los dos*» (*Tobías* 3:16-17).
 
 ## Ver también
 
-Los otros enviados nombrados: [[Mīkhāʾél]], [[Yahōʾél]].
+Los otros enviados nombrados: [[MīkhāʾÉl]], [[YahōʾÉl]].
 
 Donde aparece: la carta de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] a [[Shemiḥazah]].
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí una sola vez. Se lee *Řəfāʾél*.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí una sola vez. Se lee *ŘəfāʾÉl*.
 - [*The Book of Enoch*, traducción de R. H. Charles](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10), capítulos 9, 10 y 20.
-- [«The Book of Giants», traducción de Michael Wise, Martin Abegg y Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996. La carta de Ḥănōkh anuncia allí la destrucción para el día en que venga Řāfāʾél.
+- [«The Book of Giants», traducción de Michael Wise, Martin Abegg y Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996. La carta de Ḥănōkh anuncia allí la destrucción para el día en que venga ŘāfāʾÉl.
 - [*Tobías* 3:16-17](https://www.biblegateway.com/passage/?search=Tobit%203%3A16-17&version=NRSVUE), en la traducción inglesa NRSVue.
 
 ## Source
@@ -39,3 +39,5 @@ Donde aparece: la carta de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] a [[
 7501 · רָפָאֵל
 
 Este nombre se lee en *1 Crónicas* 26:7.
+
+Nature : messager

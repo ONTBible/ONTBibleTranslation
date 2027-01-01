@@ -25,3 +25,5 @@ The other book that gives this list has a clearer text. There the leader is call
 ## Source
 
 5722 · עֲדִינוֹ
+
+Nature : personne

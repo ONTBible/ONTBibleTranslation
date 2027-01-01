@@ -32,3 +32,5 @@ Gāʿash（ガーʿアㇱ）は、国の真ん中、[[ʾEfrayim|ʾÈfřayim]]（
 ## Source
 
 1608 · גָּעַשׁ
+
+Nature : lieu

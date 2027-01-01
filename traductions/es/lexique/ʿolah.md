@@ -42,10 +42,6 @@ Entonces **YHWH** «*respiró el olor que apacigua*» (*Génesis* 8:21). Escucha
 - [La Biblia Reina-Valera de 1909](https://api.getbible.net/v2/valera.json), leída en *Levítico* 1:9: «holocausto».
 - [UNESCO, *Las fiestas indígenas dedicadas a los muertos*](https://ich.unesco.org/es/RL/las-fiestas-indigenas-dedicadas-a-los-muertos-00054), para la ofrenda a los difuntos en México.
 
-## Formes
-
-ʿoloth
-
 ## Source
 
 5930 a · עֹלָה

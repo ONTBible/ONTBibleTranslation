@@ -13,7 +13,7 @@
 
 La corne du bœuf, d'abord. (*Keras* / κέρας) nomme aussi ce qu'on en tire : la corne à boire, la corne où l'on souffle. Elle est aussi une image de la force.
 
-L'hébreu fait de même. Dans la Septante, la traduction grecque de la Bible hébraïque, 51 emplois sur 57 rendent (*qèřèn* / קֶרֶן | *keras* / κέρας), la corne. Un psaume appelle **YHWH** « *la corne de ma délivrance* » (*Psaumes* 18:3 (18:2)). C'est cette langue que parle [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : **ʾĔlohīm** « *a relevé pour nous un* keras *de délivrance dans la maison de* [[Dawid|Dāwid]] » (*Luc* 1:69).
+L'hébreu fait de même. Dans la Septante, la traduction grecque de la Bible hébraïque, 51 emplois sur 57 rendent (*qèřèn* / קֶרֶן | *keras* / κέρας), la corne. Un psaume appelle **YHWH** « *la corne de ma délivrance* » (*Psaumes* 18:3 (18:2)). C'est cette langue que parle [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : **ʾĔlohīm** « *a relevé pour nous un* keras *de délivrance dans la maison de* [[Dawid|Dāwid]] » (*Luc* 1:69).
 
 ### Les cornes de l'Apocalypse
 
@@ -23,7 +23,7 @@ L'agneau en a sept (*Apocalypse* 5:6). Une autre bête en a deux, « *semblable
 
 ### Aux coins de l'autel
 
-L'autel de la *Tōřāh* a quatre cornes, une à chaque coin (*Exode* 27:2). Le prince [[ʾAdoniyyah|ʾĂdoniyyāhū]], qui a peur du roi, va les saisir (*1 Rois* 1:50). Dans l'Apocalypse, une voix sort des *kerata* de l'autel d'or (*Apocalypse* 9:13).
+L'autel de la *Tōřāh* a quatre cornes, une à chaque coin (*Exode* 27:2). Le prince [[ʾAdoniyyah|ʾĂdoniYYāhū]], qui a peur du roi, va les saisir (*1 Rois* 1:50). Dans l'Apocalypse, une voix sort des *kerata* de l'autel d'or (*Apocalypse* 9:13).
 
 ## D'où nous le savons
 

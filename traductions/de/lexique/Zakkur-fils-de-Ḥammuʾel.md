@@ -1,4 +1,4 @@
-# Zakkūř, Sohn von Ḥammūʾél
+# Zakkūř, Sohn von ḤammūʾÉl
 
 ## Aussprache
 
@@ -12,13 +12,13 @@
 
 (*Zakkūř* / זַכּוּר). Der Name kommt vom Verb *zākhař*, sich erinnern.
 
-## Zwischen Ḥammūʾél und Shimʿī
+## Zwischen ḤammūʾÉl und Shimʿī
 
-Zakkūř gehört zum Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], der ganz im Süden des Landes wohnt. Er ist der Sohn von [[Ḥammuʾel|Ḥammūʾél]] und der Vater von [[Shimʿi-fils-de-Zakkur|Shimʿī]], dem Mann mit den sechzehn Söhnen und den sechs Töchtern (*1. Chronik* 4:26-27). Die Liste nennt nur ein Kind von ihm. Aber sie spricht von den „*Brüdern*“ von [[Shimʿi-fils-de-Zakkur|Shimʿī]]. Wenn das Wort im engen Sinn gemeint ist, hatte Zakkūř also noch andere Söhne.
+Zakkūř gehört zum Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], der ganz im Süden des Landes wohnt. Er ist der Sohn von [[Ḥammuʾel|ḤammūʾÉl]] und der Vater von [[Shimʿi-fils-de-Zakkur|Shimʿī]], dem Mann mit den sechzehn Söhnen und den sechs Töchtern (*1. Chronik* 4:26-27). Die Liste nennt nur ein Kind von ihm. Aber sie spricht von den „*Brüdern*“ von [[Shimʿi-fils-de-Zakkur|Shimʿī]]. Wenn das Wort im engen Sinn gemeint ist, hatte Zakkūř also noch andere Söhne.
 
 ## Siehe auch
 
-Das Haus: [[Ḥammuʾel|Ḥammūʾél]], der Vater.
+Das Haus: [[Ḥammuʾel|ḤammūʾÉl]], der Vater.
 
 Der Sohn: [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
@@ -30,8 +30,8 @@ Sieben weitere Personen tragen ihn.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī, der die Verpflichtung besiegelt]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, Sohn von ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, Sohn von ʾĀsāf]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von Mattanyāh]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von Yaʿăziyyāhū]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von MattanYāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von YaʿăziYYāhū]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, Vater von Shammūaʿ]]
 
 ## Woher wir das wissen
@@ -46,3 +46,5 @@ Sieben weitere Personen tragen ihn.
 — · זַכּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2139 gehört ihnen allen.
+
+Nature : personne

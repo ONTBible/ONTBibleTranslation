@@ -33,7 +33,7 @@
 
 ## 治めたのに、そう呼ばれない人
 
-[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王座に、ひとりで座った女性がいます。[[ʿAtalyah|ʿĂthalyāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）です。息子が死ぬと、王の一族を殺させました。そして六年のあいだ、「molèkhèth、*この地を治めている*」とされます（列王記下 11:1-3）。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王座に、ひとりで座った女性がいます。[[ʿAtalyah|ʿĂthalYāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）です。息子が死ぬと、王の一族を殺させました。そして六年のあいだ、「molèkhèth、*この地を治めている*」とされます（列王記下 11:1-3）。
 
 物語に、その名は十五回出てきます。==**malkāh**（マㇽ゚カー）とは、一度も呼ばれません。==「治める」という動詞は使うのに、名詞は使わないのです。わけは書いてありません。正しい王とは認めていなかったのかもしれません。
 
@@ -55,14 +55,14 @@
 
 ## どうして分かるのか
 
-- レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は35回現れます。Shəvāʾ（シェ˘ヴァーʾ）について八回、エステル記に二十五回、雅歌に二回、*Tōřāh*（トーラー）には一回もありません。ʿĂthalyāhū（ʿア˘サ゚ㇽ゚ヤーフー）の名は、列王記下と歴代誌下でたどりました。
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は35回現れます。Shəvāʾ（シェ˘ヴァーʾ）について八回、エステル記に二十五回、雅歌に二回、*Tōřāh*（トーラー）には一回もありません。ʿĂthalYāhū（ʿア˘サ゚ㇽ゚ヤーフー）の名は、列王記下と歴代誌下でたどりました。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מַלְכָּה、גְּבֶרֶת、גְּבִירָהの項：治める女王と王の妻、女主人、大いなる婦人と王の母。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、מַלְכָּהの項：*mèlèkh*（メレ゚ッㇸ）の女性形。
 - [「女王」](https://kotobank.jp/word/%E5%A5%B3%E7%8E%8B-530686)と[「王妃」](https://kotobank.jp/word/%E7%8E%8B%E5%A6%83-449264)（コトバンク）：女性の君主と、国王の妻。「女王」にも、まれに「王の后」の意味があります。
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

@@ -1,4 +1,4 @@
-# Pədāyāh, son of Pařʿosh
+# PədāYāh, son of Pařʿosh
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Pədāyāh* / פְּדָיָה) means “Yāh has redeemed”, set free by paying the price. Yāh is a short form of **YHWH**.
+(*PədāYāh* / פְּדָיָה) means “Yāh has redeemed”, set free by paying the price. Yāh is a short form of **YHWH**.
 
 ## A sentence without a verb
 
-The text says only: “*after him, Pədāyāh, son of [[Parʿosh-pere-de-Pedayah|Pařʿosh]]*” (*Nehemiah* 3:25). It does not say which piece he repairs. The next verse speaks of the [[ʿOfel|ʿOfèl]], the slope where the Temple servants live, as far as the Water Gate. His part may have gone that far. He works after [[Palal-fils-de-ʾUzay|Pālāl]], near the old house of the king. On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh, a [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] stands to his left (*Nehemiah* 8:4). We do not know if it is him.
+The text says only: “*after him, PədāYāh, son of [[Parʿosh-pere-de-Pedayah|Pařʿosh]]*” (*Nehemiah* 3:25). It does not say which piece he repairs. The next verse speaks of the [[ʿOfel|ʿOfèl]], the slope where the Temple servants live, as far as the Water Gate. His part may have gone that far. He works after [[Palal-fils-de-ʾUzay|Pālāl]], near the old house of the king. On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh, a [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh]] stands to his left (*Nehemiah* 8:4). We do not know if it is him.
 
 ## See also
 
@@ -23,11 +23,11 @@ House: [[Parʿosh-pere-de-Pedayah|Pařʿosh]], the father.
 
 Five other people bear it.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, keeper of the storerooms]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, standing to the left of ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, son of Qōlāyāh]]
-- [[Pedayah-pere-de-Zevudah|Pədāyāh, father of Zəvūdāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, father of Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī, keeper of the storerooms]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, standing to the left of ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, son of QōlāYāh]]
+- [[Pedayah-pere-de-Zevudah|PədāYāh, father of Zəvūdāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, father of Zəřubbāvèl]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Five other people bear it.
 — · פְּדָיָה
 
 Several people bear this name; the number 6305 belongs to all of them.
+
+Nature : personne

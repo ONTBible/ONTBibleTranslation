@@ -1,4 +1,4 @@
-# Məshézavʾél, abuelo de Məshullām
+# MəshézavʾÉl, abuelo de Məshullām
 
 ## Pronunciación
 
@@ -11,22 +11,22 @@
 
 ## El **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** significa Dios. La primera parte del nombre viene de un verbo arameo, la lengua que se hablaba en [[Bavel|Bāvèl]].
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** significa Dios. La primera parte del nombre viene de un verbo arameo, la lengua que se hablaba en [[Bavel|Bāvèl]].
 
 ## Tres generaciones en una línea
 
-El libro presenta así a un hombre que repara la muralla: «[[Meshullam-fils-de-Berekhyah|Məshullām]]*, hijo de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], hijo de Məshézavʾél*» (*Nehemías* 3:4). Məshézavʾél solo aparece aquí. Quizá vivió en [[Bavel|Bāvèl]], como su nombre hace pensar, pero el texto no lo dice. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] firma más tarde el compromiso del pueblo de seguir la Tōřāh (*Nehemías* 10:22 (10:21)).
+El libro presenta así a un hombre que repara la muralla: «[[Meshullam-fils-de-Berekhyah|Məshullām]]*, hijo de [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]], hijo de MəshézavʾÉl*» (*Nehemías* 3:4). MəshézavʾÉl solo aparece aquí. Quizá vivió en [[Bavel|Bāvèl]], como su nombre hace pensar, pero el texto no lo dice. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl]] firma más tarde el compromiso del pueblo de seguir la Tōřāh (*Nehemías* 10:22 (10:21)).
 
 ## Ver también
 
-Su hijo: [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]].
+Su hijo: [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél, jefe del pueblo bajo Nəḥèmyāh]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél, padre de Pəthaḥyāh]]
+- [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|MəshézavʾÉl, jefe del pueblo bajo NəḥèmYāh]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl, padre de PəthaḥYāh]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · מְשֵׁיזַבְאֵל
 
 Varias personas llevan este nombre; el número 4898 es el de todas ellas.
+
+Nature : personne

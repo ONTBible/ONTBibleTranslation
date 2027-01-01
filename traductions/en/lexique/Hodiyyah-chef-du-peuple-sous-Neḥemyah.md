@@ -1,4 +1,4 @@
-# Hōdiyyāh, leader of the people under Nəḥèmyāh
+# HōdiYYāh, leader of the people under NəḥèmYāh
 
 ## Pronunciation
 
@@ -9,21 +9,21 @@
 
 ## The **Shém**
 
-(*Hōdiyyāh* / הוֹדִיָּה) means “my splendor is Yāh”. Yāh is a short form of **YHWH**.
+(*HōdiYYāh* / הוֹדִיָּה) means “my splendor is Yāh”. Yāh is a short form of **YHWH**.
 
 ## Outside the Ləwiyyim
 
-Two [[Lewi|Ləwiyyim]] called Hōdiyyāh have already sealed the pledge when we come to the chiefs of the people. This one is the fifteenth of these chiefs, before [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemiah* 10:19 (10:18)).
+Two [[Lewi|Ləwiyyim]] called HōdiYYāh have already sealed the pledge when we come to the chiefs of the people. This one is the fifteenth of these chiefs, before [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemiah* 10:19 (10:18)).
 
-His two neighbors bear the names of families that came back from [[Bavel|Bāvèl]]. He does not: no Hōdiyyāh family is counted among the people at the first return. So it is probably his own name.
+His two neighbors bear the names of families that came back from [[Bavel|Bāvèl]]. He does not: no HōdiYYāh family is counted among the people at the first return. So it is probably his own name.
 
 ## The same name
 
 Three other people bear it.
 
-- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh, Léwī named with Bənīnū]]
-- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh, who explains the tōřāh]]
-- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh, sister of Naḥam]]
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh, Léwī named with Bənīnū]]
+- [[Hodiyyah-qui-explique-la-torah|HōdiYYāh, who explains the tōřāh]]
+- [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh, sister of Naḥam]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Three other people bear it.
 — · הוֹדִיָּה
 
 Several people bear this name; the number 1941 belongs to all of them.
+
+Nature : personne

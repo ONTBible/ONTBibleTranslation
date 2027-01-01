@@ -14,7 +14,7 @@
 
 Pařbāř es un lugar del templo de [[Yerushalayim|Yəřūshālayim]], del lado del occidente. *1 Crónicas* 26 fija el sitio de los guardianes de las puertas, como una tabla de turnos: «*En el Pařbāř, al occidente: cuatro para el camino, dos para el Pařbāř*» (*1 Crónicas* 26:18). Ese lado les toca a [[Shuppim-le-portier|Shuppīm]] y a [[Ḥosah|Ḥosāh]] (*1 Crónicas* 26:16).
 
-Una palabra muy parecida, *Pařwāřīm*, está en el libro de los *Reyes*. Allí se encontraba la sala de [[Netan-Melekh|Nəthan-Mèlèkh]], un hombre del palacio. Muy cerca, a la entrada del templo, había caballos ofrecidos al sol. El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] manda quitarlos y quema los carros del sol (*2 Reyes* 23:11). Es probablemente el mismo lugar.
+Una palabra muy parecida, *Pařwāřīm*, está en el libro de los *Reyes*. Allí se encontraba la sala de [[Netan-Melekh|Nəthan-Mèlèkh]], un hombre del palacio. Muy cerca, a la entrada del templo, había caballos ofrecidos al sol. El **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] manda quitarlos y quema los carros del sol (*2 Reyes* 23:11). Es probablemente el mismo lugar.
 
 ## Ver también
 
@@ -29,3 +29,5 @@ Los que guardan ese lado: [[Shuppim-le-portier|Shuppīm]] y [[Ḥosah|Ḥosāh]]
 ## Source
 
 6503 · פַּרְבָּר
+
+Nature : lieu

@@ -29,3 +29,5 @@
 ## Source
 
 2129 · זִיפָה
+
+Nature : personne

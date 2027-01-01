@@ -1,4 +1,4 @@
-# Yōḥānān（ヨーʿハーナーン）、Yoʾshiyyāhū（ヨʾシッヤーフー）の息子
+# Yōḥānān（ヨーʿハーナーン）、YoʾshiYYāhū（ヨʾシッヤーフー）の息子
 
 ## 発音
 
@@ -13,7 +13,7 @@
 
 ## 王にならなかった長子
 
-彼は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）の長子です。一覧ははっきり言っています。「*長子はYōḥānān*（ヨーʿハーナーン）」（*歴代誌上* 3:15）。
+彼は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の**mèlèkh**（メレ゚ッㇸ）、[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の長子です。一覧ははっきり言っています。「*長子はYōḥānān*（ヨーʿハーナーン）」（*歴代誌上* 3:15）。
 
 父が戦いで死ぬと、ふつうは長子がその座につきます。ところが**mèlèkh**（メレ゚ッㇸ）にされるのは、別の息子[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）です（*列王記下* 23:30）。その後さらに、兄弟のうち二人が王になります。Yōḥānān（ヨーʿハーナーン）については、もう一言もありません。
 
@@ -21,7 +21,7 @@
 
 ## あわせて読む
 
-家：父[[Yoʾshiyyahu|Yoʾshiyyāhū]]（ヨʾシッヤーフー）。
+家：父[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）。
 
 ## 同じ名の人
 
@@ -33,10 +33,10 @@
 - [[Yoḥanan-fils-de-Resa|Yōḥānān（ヨーʿハーナーン）、Rēsa（レーサ′）の息子]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān（ヨーʿハーナーン）、Yōyādāʿ（ヨーヤーダーʿァ）の息子]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān（ヨーʿハーナーン）、Zavday（ザヴダィ）の息子]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、Zəkhařyāh（ゼ˘ッハㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān（ヨーʿハーナーン）、ZəkhařYāh（ゼ˘ッハㇽヤー）の息子]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān（ヨーʿハーナーン）、ha-Qātān（ハ＝ʿカーターン）の息子]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān（ヨーʿハーナーン）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān（ヨーʿハーナーン）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān（ヨーʿハーナーン）、Gād（ガーㇳ゙）の長たちの八番目]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān（ヨーʿハーナーン）、Kéfāʾ（ケーファーʾ）の父]]
 
@@ -52,3 +52,5 @@
 — · יוֹחָנָן
 
 この名を持つ人は何人もいます。3110番は、その全員に共通の番号です。
+
+Nature : personne

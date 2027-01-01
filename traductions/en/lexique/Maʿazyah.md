@@ -1,4 +1,4 @@
-# Maʿazyāh
+# MaʿazYāh
 
 ## Pronunciation
 
@@ -9,17 +9,17 @@
 
 ## The **Shém**
 
-(*Maʿazyāh* / מַעַזְיָה). We do not know exactly what this name means. It ends with Yāh, a short form of **YHWH**.
+(*MaʿazYāh* / מַעַזְיָה). We do not know exactly what this name means. It ends with Yāh, a short form of **YHWH**.
 
 ## The last turn of service
 
-Under [[Dawid|Dāwid]], the **kohănīm** serve in turn, in twenty-four groups drawn by lot. The twenty-fourth, the last, is called [[Maʿazyahu|Maʿazyāhū]], a long form of the same name (*1 Chronicles* 24:18).
+Under [[Dawid|Dāwid]], the **kohănīm** serve in turn, in twenty-four groups drawn by lot. The twenty-fourth, the last, is called [[Maʿazyahu|MaʿazYāhū]], a long form of the same name (*1 Chronicles* 24:18).
 
-At the first return from [[Bavel|Bāvèl]], the fourteenth leader of **kohănīm** is named Maʿadyāh (*Nehemiah* 12:5). In the next generation, the family is called Mōʿadyāh, and [[Piltay|Piltāy]] leads it (*Nehemiah* 12:17). It is thought that this is still Maʿazyāh: the three names are written almost the same way, and the place on the list is the same. The text does not say.
+At the first return from [[Bavel|Bāvèl]], the fourteenth leader of **kohănīm** is named MaʿadYāh (*Nehemiah* 12:5). In the next generation, the family is called MōʿadYāh, and [[Piltay|Piltāy]] leads it (*Nehemiah* 12:17). It is thought that this is still MaʿazYāh: the three names are written almost the same way, and the place on the list is the same. The text does not say.
 
 ## His seal
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Maʿazyāh is among the last three **kohănīm** to seal the people's pledge, with [[Bilgah-revenu-avec-Zerubbavel|Bilgay]] and [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] (*Nehemiah* 10:9 (10:8)). There are twenty-one of them in all.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], MaʿazYāh is among the last three **kohănīm** to seal the people's pledge, with [[Bilgah-revenu-avec-Zerubbavel|Bilgay]] and [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] (*Nehemiah* 10:9 (10:8)). There are twenty-one of them in all.
 
 ## How we know this
 
@@ -33,3 +33,5 @@ In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Maʿazyāh is a
 — · מַעַזְיָה
 
 Several people bear this name; the number 4590 belongs to all of them.
+
+Nature : personne

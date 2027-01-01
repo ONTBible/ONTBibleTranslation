@@ -47,7 +47,7 @@
 
 その手は打ちます。「***YHWH**の手は[[ʾAshdod|Ashdōd]]（アㇱドーㇳ゙′）の人々の上に重くのしかかった*」（サムエル記上 5:6）。
 
-その手は、言葉を運ぶ者をつかみもします。「***YHWH**の手がわたしの上にあった*」と[[Yeḥezqeʾl|Yəḥèzqéʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）は言い、それから骨の谷に下ろされます（エゼキエル書 37:1）。==どちらの場合も、逃げられません。==
+その手は、言葉を運ぶ者をつかみもします。「***YHWH**の手がわたしの上にあった*」と[[Yeḥezqeʾl|YəḥèzqÉʾl]]（イェ˘ʿヘㇲ゙ʿケーʾㇽ゚）は言い、それから骨の谷に下ろされます（エゼキエル書 37:1）。==どちらの場合も、逃げられません。==
 
 ## 石の手
 
@@ -68,7 +68,7 @@
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

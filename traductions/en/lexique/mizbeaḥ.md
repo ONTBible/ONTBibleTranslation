@@ -27,7 +27,7 @@ Stand at the tent in the desert and watch. The man slaughters the animal before 
 
 The rule given at [[Sinai|Sīnay]] is surprisingly simple: earth. Stones will do too, but only rough ones, “*for if you have raised your chisel on it, you have profaned it*” (Exodus 20:24-25).
 
-The tent travels, so it has its own: a box of acacia wood covered with bronze, with a horn at each corner (Exodus 27:1-2). Those horns saved lives, at least for a time. When [[ʾAdoniyyah|ʾĂdoniyyāhū]] is afraid of his brother [[Shelomoh|Shəlomoh]], he runs and takes hold of them (1 Kings 1:50).
+The tent travels, so it has its own: a box of acacia wood covered with bronze, with a horn at each corner (Exodus 27:1-2). Those horns saved lives, at least for a time. When [[ʾAdoniyyah|ʾĂdoniYYāhū]] is afraid of his brother [[Shelomoh|Shəlomoh]], he runs and takes hold of them (1 Kings 1:50).
 
 ## Is a god being fed?
 

@@ -1,4 +1,4 @@
-# Nəthanʾél, brother of Kōnanyāhū
+# NəthanʾÉl, brother of KōnanYāhū
 
 ## Pronunciation
 
@@ -11,26 +11,26 @@
 
 ## The **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”, from *nāthan*, to give. **ʾÉl** is a name of God.
+(*NəthanʾÉl* / נְתַנְאֵל) means “**ʾÉl** has given”, from *nāthan*, to give. **ʾÉl** is a name of God.
 
 ## Three brothers
 
-Among the leaders of the [[Lewi|Ləwiyyim]], there are three brothers: [[Konanyahu|Kōnanyāhū]], [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū]] and Nəthanʾél. With three other leaders, they give thousands of animals for the feast of *pèsaḥ* (*2 Chronicles* 35:9). “Brothers” may mean here that they have the same father. Among the [[Lewi|Ləwiyyim]], the word is also used for men of the same group. The verse does not let us choose.
+Among the leaders of the [[Lewi|Ləwiyyim]], there are three brothers: [[Konanyahu|KōnanYāhū]], [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū]] and NəthanʾÉl. With three other leaders, they give thousands of animals for the feast of *pèsaḥ* (*2 Chronicles* 35:9). “Brothers” may mean here that they have the same father. Among the [[Lewi|Ləwiyyim]], the word is also used for men of the same group. The verse does not let us choose.
 
 ## The same name
 
 Ten other people bear it.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél of Kana in Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél of the second family of Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, leader under Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, son of Tsūʿāř]]
-- [[Netanʾel-fils-de-Yishay|Nəthanʾél, son of Yishay]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, son of ʿOvéd ʾĔdōm]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén of the family of Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén with the trumpet]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, musician at the celebration of the wall]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, father of the scribe Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Kana in Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl of the second family of YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, leader under Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, son of Tsūʿāř]]
+- [[Netanʾel-fils-de-Yishay|NəthanʾÉl, son of Yishay]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, son of ʿOvéd ʾĔdōm]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén of the family of Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén with the trumpet]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, musician at the celebration of the wall]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, father of the scribe ShəmaʿYāh]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Ten other people bear it.
 — · נְתַנְאֵל
 
 Several people bear this name; the number 5417 belongs to all of them.
+
+Nature : personne

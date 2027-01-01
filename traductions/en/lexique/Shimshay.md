@@ -32,3 +32,5 @@ The **mèlèkh** has a search made, and it is found. His answer is read before [
 ## Source
 
 8124 · שִׁמְשַׁי
+
+Nature : personne

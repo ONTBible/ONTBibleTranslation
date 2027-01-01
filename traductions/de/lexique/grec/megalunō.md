@@ -15,7 +15,7 @@ Man kann auch jemanden mit Worten groß machen, indem man seine Größe ausspric
 
 Ein paar Zeilen weiter wechselt das Subjekt die Seite. Die Nachbarn von [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] erfahren, „*dass der Herr seine Güte zu ihr* emegalunen“ (*Lukas* 1:58).
 
-Das Hebräische hält beides in einem einzigen Verb zusammen. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 10 von 11 verglichenen Stellen (*gādal* / גָּדַל | *megalunō* / μεγαλύνω) wieder, „groß machen“. So macht **YHWH** [[Shelomoh|Shəlomoh]] groß in den Augen von ganz [[Yisraʾel|Yisřāʾél]] (*1. Chronik* 29:25). Und ein Psalm lädt dazu ein, dasselbe mit Worten zu tun: „gaddəlū **YHWH** *mit mir*“ (*Psalmen* 34:4 (34:3)).
+Das Hebräische hält beides in einem einzigen Verb zusammen. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben 10 von 11 verglichenen Stellen (*gādal* / גָּדַל | *megalunō* / μεγαλύνω) wieder, „groß machen“. So macht **YHWH** [[Shelomoh|Shəlomoh]] groß in den Augen von ganz [[Yisraʾel|YisřāʾÉl]] (*1. Chronik* 29:25). Und ein Psalm lädt dazu ein, dasselbe mit Worten zu tun: „gaddəlū **YHWH** *mit mir*“ (*Psalmen* 34:4 (34:3)).
 
 ## Woher wir das wissen
 

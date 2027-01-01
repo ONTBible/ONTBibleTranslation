@@ -14,9 +14,9 @@
 
 ## Der letzte Berg von Shāʾūl
 
-Gilboaʿ ist eine Hügelkette am Rand der großen Ebene von [[Yizreʿeʾl|Yizřəʿèʾl]]. Ihr höchster Punkt liegt nur knapp über fünfhundert Metern.
+Gilboaʿ ist eine Hügelkette am Rand der großen Ebene von [[Yizreʿeʾl|YizřəʿÈʾl]]. Ihr höchster Punkt liegt nur knapp über fünfhundert Metern.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] sammelt dort [[Yisraʾel|Yisřāʾél]]. Gegenüber, in [[Shunem|Shūném]], sieht er das Lager der [[Pelishtim|Pəlishtīm]]. Er bekommt Angst, „*und sein* **lév** *zitterte sehr*“ (*1. Samuel* 28:5).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] sammelt dort [[Yisraʾel|YisřāʾÉl]]. Gegenüber, in [[Shunem|Shūném]], sieht er das Lager der [[Pelishtim|Pəlishtīm]]. Er bekommt Angst, „*und sein* **lév** *zitterte sehr*“ (*1. Samuel* 28:5).
 
 Die Schlacht nimmt ein schlimmes Ende. Die Männer fliehen, und viele fallen am Hang. Drei Söhne von [[Shaʾul-fils-de-Qish|Shāʾūl]] werden getötet: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] und [[Malki-Shuaʿ|Malkī-Shūaʿ]]. Die Bogenschützen treffen ihn selbst. Er lässt sich in sein Schwert fallen (*1. Samuel* 31:1-6).
 
@@ -39,3 +39,5 @@ Die dort sterben: [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Yehonatan|Yəhōnāthān
 ## Source
 
 1533 · גִּלְבֹּעַ
+
+Nature : lieu

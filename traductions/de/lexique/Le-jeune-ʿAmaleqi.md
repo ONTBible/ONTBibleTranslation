@@ -4,7 +4,7 @@
 
 Am dritten Tag nach seiner Rückkehr nach [[Tsiqlag|Tsīqəlag]] sieht [[Dawid|Dāwid]] einen Mann kommen. Seine Kleider sind zerrissen, er hat Erde auf dem Kopf: die Zeichen der Trauer. Er wirft sich vor ihm zu Boden. Der Text nennt ihn „*den jungen Mann, der erzählte*“ und gibt seinen Namen nicht an.
 
-Er ist aus dem Lager von [[Yisraʾel|Yisřāʾél]] entkommen. Das Heer ist geflohen, viele sind tot, „*und auch [[Shaʾul-fils-de-Qish|Shāʾūl]] und [[Yehonatan|Yəhōnāthān]], sein Sohn*“ (*2. Samuel* 1:4).
+Er ist aus dem Lager von [[Yisraʾel|YisřāʾÉl]] entkommen. Das Heer ist geflohen, viele sind tot, „*und auch [[Shaʾul-fils-de-Qish|Shāʾūl]] und [[Yehonatan|Yəhōnāthān]], sein Sohn*“ (*2. Samuel* 1:4).
 
 ## Was er getan haben will
 
@@ -33,3 +33,5 @@ Hat er gelogen, um belohnt zu werden, nachdem er den Leichnam gefunden hatte? Od
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

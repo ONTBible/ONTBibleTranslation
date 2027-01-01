@@ -36,9 +36,9 @@ One of them is [[Qedesh-de-Naftali|Qèdèsh]], in [[Galil|Gālīl]]. It is a tow
 
 ## Singers and keepers of the treasury
 
-In [[Dawid|Dāwid]]'s time, a hundred and thirty of them come with their **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél]], to bring the ark of **YHWH** up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a great singer, is from this family (*1 Chronicles* 6:24-28 (6:39-43)).
+In [[Dawid|Dāwid]]'s time, a hundred and thirty of them come with their **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|YōʾÉl]], to bring the ark of **YHWH** up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a great singer, is from this family (*1 Chronicles* 6:24-28 (6:39-43)).
 
-Others keep the treasuries of the house of **YHWH**. When the people give precious stones to build it, they are handed to one of these men, [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] (*1 Chronicles* 29:8). Long afterward, under the **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], two men of Géřəshōn again help to clean this house (*2 Chronicles* 29:12).
+Others keep the treasuries of the house of **YHWH**. When the people give precious stones to build it, they are handed to one of these men, [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]] (*1 Chronicles* 29:8). Long afterward, under the **mèlèkh** [[Ḥizqiyyahu|YəḥizqiYYāhū]], two men of Géřəshōn again help to clean this house (*2 Chronicles* 29:12).
 
 ## See also
 
@@ -57,3 +57,5 @@ Children: [[Livni-fils-de-Gereshon|Livnī]] and [[Shimʿi-fils-de-Gereshon|Shim�
 ## Source
 
 1648 · גֵּרְשׁוֹן
+
+Nature : personne

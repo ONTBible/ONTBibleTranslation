@@ -18,7 +18,7 @@
 
 Die ONT legt sich nicht fest.
 
-## Ein Mann, der nicht aus Yisřāʾél ist
+## Ein Mann, der nicht aus YisřāʾÉl ist
 
 „*Es war ein **ʾīsh** im Land [[ʿOuts|ʿŪts]]; sein **shém** war ʾIyyōv*“ (*Ijob* 1:1). Keine Ahnenliste, kein Stamm: ein Mann des Ostens, in einem Land, das der Korpus über [[ʾĂřām]] mit dem Haus von [[Shem-fils-de-Noaḥ|Shém]] verbindet. Der Vers nennt ihn ==untadelig und aufrecht==, einen, der in der **yiřʾāh** von **ʾĔlohīm** steht und sich vom **řaʿ** abwendet.
 
@@ -34,7 +34,7 @@ Alles, was er hat, wird ihm genommen: die Herden, die Knechte, die Söhne, dann 
 
 ## Was die anderen Bücher davon bewahren
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] nennt ihn zusammen mit [[Noaḥ]] und [[Daniyyeʾl|Danʾel]] — drei Männer, die inmitten eines verurteilten Landes durch ihre **tsədāqāh** nur sich selbst retten würden (*Ezechiel* 14:14, 20). Der zweite ist ohne *Jod* geschrieben (דנאל): Der Text sagt nicht, ob es der [[Dāniyyéʾl]] der Verbannung ist.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] nennt ihn zusammen mit [[Noaḥ]] und [[Daniyyeʾl|Danʾel]] — drei Männer, die inmitten eines verurteilten Landes durch ihre **tsədāqāh** nur sich selbst retten würden (*Ezechiel* 14:14, 20). Der zweite ist ohne *Jod* geschrieben (דנאל): Der Text sagt nicht, ob es der [[DāniyyÉʾl]] der Verbannung ist.
 
 *Jakobus* 5:11 erinnert an ==die Ausdauer von ʾIyyōv== — auf Griechisch *hupomonē* (ὑπομονή), das ==Darunterbleiben==.
 
@@ -68,3 +68,5 @@ Was sein Buch berührt: **ha-sātān**, die **yiřʾāh**, die **tsədāqāh**.
 
 347 · אִיּוֹב
 G2492 · Ἰώβ
+
+Nature : personne

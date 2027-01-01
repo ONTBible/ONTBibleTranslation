@@ -14,7 +14,7 @@
 
 ## 歌手 ʾĀsāf（阿¯萨¯夫）的一位祖先
 
-唱歌的时候，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）站在 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）右边（*历代志上* 6:24 (6:39)）。书里把他的祖先一代一代往上数，直到 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）。ʾÉthān（埃撒¯恩）在其中是“[[Zimmah-fils-de-Shimʿi|Zimmāh]]（济姆玛¯°）*的儿子*”，[[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāyāh]]（亚˘达¯雅¯°）的父亲（*历代志上* 6:26-27 (6:41-42)）。
+唱歌的时候，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）站在 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）右边（*历代志上* 6:24 (6:39)）。书里把他的祖先一代一代往上数，直到 [[Lewi-fils-de-Yaʿaqov|Léwī]]（莱威¯）。ʾÉthān（埃撒¯恩）在其中是“[[Zimmah-fils-de-Shimʿi|Zimmāh]]（济姆玛¯°）*的儿子*”，[[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāYāh]]（亚˘达¯雅¯°）的父亲（*历代志上* 6:26-27 (6:41-42)）。
 
 这一章的另一份名单，在这个位置上写的是 [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]]（约¯阿¯合），他也是 [[Zimmah-fils-de-Shimʿi|Zimmāh]]（济姆玛¯°）的儿子（*历代志上* 6:6 (6:21)）。也许是同一个人，也许是他的兄弟。没有什么能说明。
 
@@ -24,7 +24,7 @@
 
 家人：父亲 [[Zimmah-fils-de-Shimʿi|Zimmāh]]（济姆玛¯°）。
 
-他的儿子：[[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāyāh]]（亚˘达¯雅¯°），另一份名单叫他 [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]]（依德多¯）。
+他的儿子：[[ʿIddo-fils-de-Yoʾaḥ|ʿĂdāYāh]]（亚˘达¯雅¯°），另一份名单叫他 [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]]（依德多¯）。
 
 ## 同名的人
 
@@ -46,3 +46,5 @@
 — · אֵיתָן
 
 叫这个名字的不止一个人；编号 387 是他们共用的。
+
+Nature : personne

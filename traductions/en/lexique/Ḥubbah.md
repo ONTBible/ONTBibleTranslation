@@ -34,3 +34,5 @@ Brothers: [[ʾAḥi-fils-de-Shomer|ʾĂḥī]], [[Rohgah|Řohgāh]] and [[ʾAram
 ## Source
 
 3160 · חֻבָּה
+
+Nature : personne

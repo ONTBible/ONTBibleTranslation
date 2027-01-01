@@ -38,3 +38,5 @@ Der, von dem sie ihren Namen haben: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērō
 ## Source
 
 G2265 · Ἡρῳδιανοί
+
+Nature : peuple

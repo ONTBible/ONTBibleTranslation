@@ -1,4 +1,4 @@
-# Yəshaʿyāh, father of ʾĪthīʾél
+# YəshaʿYāh, father of ʾĪthīʾÉl
 
 ## Pronunciation
 
@@ -11,23 +11,23 @@
 
 ## The **Shém**
 
-(*Yəshaʿyāh* / יְשַׁעְיָה) means “help of Yāh”: Yāh saves. *Yāh* is a short form of **YHWH**.
+(*YəshaʿYāh* / יְשַׁעְיָה) means “help of Yāh”: Yāh saves. *Yāh* is a short form of **YHWH**.
 
 ## At the very top of the line
 
-[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], of the tribe of [[Binyamin|Binyāmin]], is introduced with seven ancestors. Yəshaʿyāh is the seventh, the most distant (*Nehemiah* 11:7). The list stops at him. His name is a short form of that of the **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], who carried the word of **YHWH** in the time of the kings of [[Yehudah|Yəhūdāh]]. They are two different men: the **nāvīʾ** was the son of [[ʾAmots|ʾĀmōts]] (*Isaiah* 1:1).
+[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], of the tribe of [[Binyamin|Binyāmin]], is introduced with seven ancestors. YəshaʿYāh is the seventh, the most distant (*Nehemiah* 11:7). The list stops at him. His name is a short form of that of the **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]], who carried the word of **YHWH** in the time of the kings of [[Yehudah|Yəhūdāh]]. They are two different men: the **nāvīʾ** was the son of [[ʾAmots|ʾĀmōts]] (*Isaiah* 1:1).
 
 ## See also
 
-Son: [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾél]].
+Son: [[ʾItiʾel-fils-de-Yeshaʿyah|ʾĪthīʾÉl]].
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh of the family of Məřāřī]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, son of ʿĂthalyāh]]
-- [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh, son of Ḥănanyāh]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh of the family of Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh, son of ʿĂthalYāh]]
+- [[Yeshaʿyah-fils-de-Ḥananyah|YəshaʿYāh, son of ḤănanYāh]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · יְשַׁעְיָה
 
 Several people bear this name; the number 3470 belongs to all of them.
+
+Nature : personne

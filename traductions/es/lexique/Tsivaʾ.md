@@ -47,3 +47,5 @@ Luego se presenta [[Mefivoshet|Məfīvoshèth]]. No se ha lavado los pies ni la 
 ## Source
 
 6717 · צִיבָא
+
+Nature : personne

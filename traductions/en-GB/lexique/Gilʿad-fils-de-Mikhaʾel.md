@@ -1,4 +1,4 @@
-# Gilʿād, son of Mīkhāʾél
+# Gilʿād, son of MīkhāʾÉl
 
 ## Pronunciation
 
@@ -20,7 +20,7 @@ He is one of the ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1
 
 ## See also
 
-House: [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]], the father.
+House: [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]], the father.
 
 Son: [[Yaroaḥ|Yāřōaḥ]].
 
@@ -42,3 +42,5 @@ Two other people bear it.
 — · גִּלְעָד
 
 Several people bear this name; the number 1568 belongs to all of them.
+
+Nature : personne

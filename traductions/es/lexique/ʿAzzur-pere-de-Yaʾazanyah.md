@@ -1,4 +1,4 @@
-# ʿAzzuř, padre de Yaʾăzanyāh
+# ʿAzzuř, padre de YaʾăzanYāh
 
 ## Pronunciación
 
@@ -15,20 +15,20 @@
 
 ## En la puerta del oriente
 
-A ʿAzzuř solo se lo conoce por su hijo. [[Yeḥezqeʾl|Yəḥèzqéʾl]], llevado en visión a [[Yerushalayim|Yəřūshālayim]], ve a veinticinco hombres reunidos en la puerta oriental del templo. Reconoce a dos y los nombra con su padre: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]], hijo de ʿAzzuř, y [[Pelatyahu|Pəlatyāhū]], hijo de [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ezequiel* 11:1).
+A ʿAzzuř solo se lo conoce por su hijo. [[Yeḥezqeʾl|YəḥèzqÉʾl]], llevado en visión a [[Yerushalayim|Yəřūshālayim]], ve a veinticinco hombres reunidos en la puerta oriental del templo. Reconoce a dos y los nombra con su padre: [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]], hijo de ʿAzzuř, y [[Pelatyahu|PəlatYāhū]], hijo de [[Benayahu-pere-de-Pelatyahu|BənāYāhū]] (*Ezequiel* 11:1).
 
 Esos hombres dirigen al pueblo, y lo aconsejan mal. El texto no dice qué hacía el propio ʿAzzuř.
 
 ## Ver también
 
-Su hijo: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]].
+Su hijo: [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, padre de Ḥănanyāh]]
+- [[ʿAzzur-chef-du-peuple-sous-Neḥemyah|ʿAzzūř, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř, padre de ḤănanYāh]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · עַזֻּר
 
 Varias personas llevan este nombre; el número 5809 es el de todas ellas.
+
+Nature : personne

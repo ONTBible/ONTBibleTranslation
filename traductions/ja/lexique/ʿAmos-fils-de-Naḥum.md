@@ -26,7 +26,7 @@
 
 家：父[[Naḥum-fils-d-Esli|Naḥūm]]（ナʿフーㇺ）。
 
-息子：[[Mattityah-fils-de-ʿAmos|Mattithyāh]]（マッティㇲ゚ヤー）。
+息子：[[Mattityah-fils-de-ʿAmos|MattithYāh]]（マッティㇲ゚ヤー）。
 
 ## 同じ名の人
 
@@ -46,3 +46,5 @@
 G301 · Ἀμώς
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

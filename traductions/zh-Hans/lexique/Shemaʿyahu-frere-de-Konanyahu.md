@@ -1,4 +1,4 @@
-# Shəmaʿyāhū（舍玛鄂雅¯胡¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟
+# ShəmaʿYāhū（舍玛鄂雅¯胡¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟
 
 ## 读音
 
@@ -12,20 +12,20 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Shəmaʿyāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”，来自 *shāmaʿ*，听见。Yāhū 是 **YHWH** 的简短形式。
+（*ShəmaʿYāhū* / שְׁמַעְיָהוּ）（舍玛鄂雅¯胡¯）的意思是“Yāhū 听见了”，来自 *shāmaʿ*，听见。Yāhū 是 **YHWH** 的简短形式。
 
 ## 首领们献的礼物
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）守 *pèsaḥ* 节的时候，人人都拿出礼物。王送给百姓，圣殿的首领们送给 **kohănīm**（科哈˘尼¯姆），[[Lewi|Ləwiyyim]]（乐威伊易姆）的首领们送给 [[Lewi|Ləwiyyim]]（乐威伊易姆）。Shəmaʿyāhū（舍玛鄂雅¯胡¯）属于最后这一群。他排第二，紧跟在兄弟 [[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）后面，在 [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]]（讷撒恩埃勒）前面（*历代志下* 35:9）。
+[[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）守 *pèsaḥ* 节的时候，人人都拿出礼物。王送给百姓，圣殿的首领们送给 **kohănīm**（科哈˘尼¯姆），[[Lewi|Ləwiyyim]]（乐威伊易姆）的首领们送给 [[Lewi|Ləwiyyim]]（乐威伊易姆）。ShəmaʿYāhū（舍玛鄂雅¯胡¯）属于最后这一群。他排第二，紧跟在兄弟 [[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）后面，在 [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl]]（讷撒恩埃勒）前面（*历代志下* 35:9）。
 
 ## 同名的人
 
 另有四个人也叫这个名字。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），ʾŪřiyyāhū（乌¯哩伊雅¯胡¯）的父亲]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（舍玛鄂雅¯胡¯），Dəlāyāhū（得拉¯雅¯胡¯）的父亲]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū（舍玛鄂雅¯胡¯），Yəhōshāfāt（耶荷¯沙¯法¯特）所差的 Léwī（莱威¯）]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū（舍玛鄂雅¯胡¯），在 kohănīm（科哈˘尼¯姆）各城里分发的人]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），ʾŪřiYYāhū（乌¯哩伊雅¯胡¯）的父亲]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū（舍玛鄂雅¯胡¯），DəlāYāhū（得拉¯雅¯胡¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@
 — · שְׁמַעְיָהוּ
 
 叫这个名字的不止一个人；编号 8098 是他们共用的。
+
+Nature : personne

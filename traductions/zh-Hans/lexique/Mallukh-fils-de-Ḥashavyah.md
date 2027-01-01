@@ -1,4 +1,4 @@
-# Mallūkh（玛勒鲁¯赫），Ḥăshavyāh（海˘沙弗雅¯°）的儿子
+# Mallūkh（玛勒鲁¯赫），ḤăshavYāh（海˘沙弗雅¯°）的儿子
 
 ## 读音
 
@@ -20,7 +20,7 @@
 
 ## 另见
 
-家人：父亲 [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh]]（海˘沙弗雅¯°）。
+家人：父亲 [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh]]（海˘沙弗雅¯°）。
 
 儿子：[[ʿAvdi-fils-de-Mallukh|ʿAvdī]]（亚弗迪¯）。
 
@@ -45,3 +45,5 @@
 — · מַלּוּךְ
 
 叫这个名字的不止一个人；编号 4409 是他们共用的。
+
+Nature : personne

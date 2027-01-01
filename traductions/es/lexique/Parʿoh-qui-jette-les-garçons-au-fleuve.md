@@ -14,9 +14,9 @@
 
 ## Un pueblo demasiado numeroso
 
-Un nuevo **mèlèkh** reina sobre [[Mitsrayim|Mitsřayim]]. No conoció a [[Yosef-fils-de-Yaʿaqov|Yōséf]], el hombre que había salvado al país del hambre. Solo ve que los hijos de [[Yisraʾel|Yisřāʾél]] están por todas partes, y tiene miedo: en caso de guerra, se pondrían del lado del enemigo. «*Vamos, seamos hábiles con él*», dice hablando de ese pueblo (*Éxodo* 1:10).
+Un nuevo **mèlèkh** reina sobre [[Mitsrayim|Mitsřayim]]. No conoció a [[Yosef-fils-de-Yaʿaqov|Yōséf]], el hombre que había salvado al país del hambre. Solo ve que los hijos de [[Yisraʾel|YisřāʾÉl]] están por todas partes, y tiene miedo: en caso de guerra, se pondrían del lado del enemigo. «*Vamos, seamos hábiles con él*», dice hablando de ese pueblo (*Éxodo* 1:10).
 
-Pone sobre ellos **sāřīm**, jefes de trabajos forzados. Los hijos de [[Yisraʾel|Yisřāʾél]] le construyen dos ciudades de almacenes, [[Pitom|Pithom]] y [[Raʿamses|Řaʿamsés]] (*Éxodo* 1:11). Les amargan la vida con la arcilla y los ladrillos. Pero cuanto más los aplastan, más se multiplican.
+Pone sobre ellos **sāřīm**, jefes de trabajos forzados. Los hijos de [[Yisraʾel|YisřāʾÉl]] le construyen dos ciudades de almacenes, [[Pitom|Pithom]] y [[Raʿamses|Řaʿamsés]] (*Éxodo* 1:11). Les amargan la vida con la arcilla y los ladrillos. Pero cuanto más los aplastan, más se multiplican.
 
 ## La orden dada a las parteras
 
@@ -32,7 +32,7 @@ Su propia hija baja a lavarse al río. Ve una cesta entre las cañas, la abre, y
 
 Ya hombre, [[Mosheh|Moshèh]] mata a un [[Mitsri|Mitsřī]] que golpeaba a uno de sus hermanos. Pařʿoh se entera y quiere hacerlo morir. [[Mosheh|Moshèh]] huye al país de [[Midyan|Midyān]] (*Éxodo* 2:15).
 
-El **mèlèkh** muere mucho tiempo después. Los hijos de [[Yisraʾel|Yisřāʾél]], por su parte, siguen siendo esclavos, y claman (*Éxodo* 2:23).
+El **mèlèkh** muere mucho tiempo después. Los hijos de [[Yisraʾel|YisřāʾÉl]], por su parte, siguen siendo esclavos, y claman (*Éxodo* 2:23).
 
 ## En griego
 
@@ -50,10 +50,10 @@ Otras ocho personas lo llevan.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, en tiempos de ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, en tiempos de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, en tiempos de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, el de la copa de vino]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de Bithyāh]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de Tsidqiyyāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de BithYāh]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -69,3 +69,5 @@ Otras ocho personas lo llevan.
 G5328 · Φαραώ
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.
+
+Nature : personne

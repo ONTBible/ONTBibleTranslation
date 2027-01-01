@@ -39,3 +39,5 @@ The woman whose title it is: [[Devorah|Dəvōřāh]]. The torches: [[Gidʿōn]],
 3941 · לַפִּידוֹת
 
 The **shém** has its own number; the ordinary word, *lappīd*, the torch, has 3940.
+
+Nature : personne

@@ -21,7 +21,7 @@ The word comes from **gāvař**, to prevail. The **gibbōř** is the man who pre
 
 ## A word for the royal records
 
-When a reign ends, the book of Kings sends you to the archives. For ten kings it mentions their **gəvūřāh**, their exploits, and sometimes it says which: “*how he made war*” (*2 Kings* 14:28). For [[Ḥizqiyyahu|Ḥizqiyyāhū]], it has something else to tell: “*all his **gəvūřāh**, and how he made the pool and the channel, and brought the waters into the city*” (*2 Kings* 20:20).
+When a reign ends, the book of Kings sends you to the archives. For ten kings it mentions their **gəvūřāh**, their exploits, and sometimes it says which: “*how he made war*” (*2 Kings* 14:28). For [[Ḥizqiyyahu|ḤizqiYYāhū]], it has something else to tell: “*all his **gəvūřāh**, and how he made the pool and the channel, and brought the waters into the city*” (*2 Kings* 20:20).
 
 A wise man saw where this strength stops. There is a small city with few men in it, and a great king lays siege to it. A poor man saves it by his **ḥokhmāh**, and no one remembers him. “*Better **ḥokhmāh** than **gəvūřāh***”, he concludes, and he adds that the poor man's **ḥokhmāh** is despised (*Ecclesiastes* 9:14-16).
 
@@ -43,7 +43,7 @@ And when this people goes looking for horses and alliances, **YHWH** answers:
 
 This is *Isaiah* 30:15. ==The strength is in the last place anyone would look: in people who have stopped running.== Their reply comes in the next verse: no, we will flee on horseback.
 
-“*Let the **gibbōř** not praise himself for his **gəvūřāh***”, says [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 9:22 (9:23)). If he must be proud of something, let it be that he knows the one who does **ḥèsèd**, **mishpāt** and **tsədāqāh**.
+“*Let the **gibbōř** not praise himself for his **gəvūřāh***”, says [[Yirmeyahu|YiřməYāhū]] (*Jeremiah* 9:22 (9:23)). If he must be proud of something, let it be that he knows the one who does **ḥèsèd**, **mishpāt** and **tsədāqāh**.
 
 ## In the plural: what it has done
 
@@ -65,7 +65,7 @@ This is where the ONT found its name for the book of Acts: *Gəvūřōth ha-Nəv
 
 ## Formes
 
-gəvūřāh · gəvūřōth
+gəvūřāh
 
 ## Source
 

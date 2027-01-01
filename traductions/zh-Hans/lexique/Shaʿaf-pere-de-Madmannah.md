@@ -43,3 +43,5 @@ Shaʿaf（沙亚夫）是 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）�
 — · שַׁעַף
 
 叫这个名字的不止一个人；编号 8174 是他们共用的。
+
+Nature : personne

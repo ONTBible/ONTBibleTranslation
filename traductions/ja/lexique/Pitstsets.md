@@ -24,3 +24,5 @@ Pitstséts（ピッツェーツ）は、祭壇で仕える**kohănīm**（コハ
 ## Source
 
 6483 · פִּצֵּץ
+
+Nature : personne

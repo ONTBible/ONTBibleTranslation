@@ -16,7 +16,7 @@ It is first the name of [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s second son, born in
 
 ## The tribe in the heart of the hills
 
-The tribe receives the heart of the hills — *hař ʾÈfřayim*, ==the mountain of ʾÈfřayim== —, and on it [[Shiloh]], where the whole assembly of the sons of [[Yisřāʾél]] gathers to set up the tent of meeting (*Joshua* 18:1). The verb is that of the **qāhāl**. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] son of [[Nūn]] belongs to it (*Numbers* 13:8), and he is buried ==in his lot, on the mountain of ʾÈfřayim== (*Joshua* 24:30).
+The tribe receives the heart of the hills — *hař ʾÈfřayim*, ==the mountain of ʾÈfřayim== —, and on it [[Shiloh]], where the whole assembly of the sons of [[YisřāʾÉl]] gathers to set up the tent of meeting (*Joshua* 18:1). The verb is that of the **qāhāl**. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] son of [[Nūn]] belongs to it (*Numbers* 13:8), and he is buried ==in his lot, on the mountain of ʾÈfřayim== (*Joshua* 24:30).
 
 *Deuteronomy* 33:17 names it with its sister tribe in a single line: “*these are the myriads of ʾÈfřayim, and these are the thousands of [[Menashsheh|Mənashshèh]]*”. ==The myriads ahead of the thousands==: the younger still goes first, as on the old man's knees.
 
@@ -32,7 +32,7 @@ The **nəvīʾīm** speak of ʾÈfřayim as of a child.
 
 [[Hōshéaʿ]] hears **YHWH** say: “*how could I hand you over, ʾÈfřayim? ... my **lév** turns over within me*” (*Hosea* 11:8). And the rest of the verse says that his *niḥūmīm* (נִחוּמִים), from the root of **nāḥam**, ==have grown warm together== — *nikhməřū* (נִכְמְרוּ), the very verb used for [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s insides before his brother (*Genesis* 43:30).
 
-And [[Yirmeyahu|Yiřməyāhū]]: “*Is ʾÈfřayim a precious son to me, a child of delight? Each time I speak against him, I remember him still; that is why my insides tremble for him*” (*Jeremiah* 31:20). A few verses earlier, the younger has received the rank he was not given at birth: “*ʾÈfřayim is my firstborn*” (*Jeremiah* 31:9).
+And [[Yirmeyahu|YiřməYāhū]]: “*Is ʾÈfřayim a precious son to me, a child of delight? Each time I speak against him, I remember him still; that is why my insides tremble for him*” (*Jeremiah* 31:20). A few verses earlier, the younger has received the rank he was not given at birth: “*ʾÈfřayim is my firstborn*” (*Jeremiah* 31:9).
 
 ## See also
 
@@ -40,7 +40,7 @@ The man whose name it bears: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
 Its sister tribe: [[Menashsheh|Mənashshèh]]. Its neighbor to the south: [[Binyāmin]]. The kingdom it stands against: [[Yehudah|Yəhūdāh]].
 
-Those who speak of it as of a son: [[Hōshéaʿ]], [[Yirmeyahu|Yiřməyāhū]].
+Those who speak of it as of a son: [[Hōshéaʿ]], [[Yirmeyahu|YiřməYāhū]].
 
 The word that his **shém** carries: **ʿŏnī**, the bending of the land where the fruit came.
 
@@ -59,3 +59,5 @@ Efrayim
 669 · אֶפְרַיִם
 
 The same number holds for the man, Yōséf's second son.
+
+Nature : personne · peuple · lieu

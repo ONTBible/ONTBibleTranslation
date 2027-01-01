@@ -20,7 +20,7 @@ At the return from [[Bavel|Bāvèl]], the gatekeepers of the temple are counted 
 Two other people bear it.
 
 - [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř, ancestor of 98 men who returned]]
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, leader of the people under Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -33,3 +33,5 @@ Two other people bear it.
 — · אָטֵר
 
 Several people bear this name; the number 333 belongs to all of them.
+
+Nature : personne

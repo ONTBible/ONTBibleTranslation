@@ -1,4 +1,4 @@
-# Shəmařyāh, Sohn von Řəḥavʿām
+# ShəmařYāh, Sohn von Řəḥavʿām
 
 ## Aussprache
 
@@ -11,24 +11,24 @@
 
 ## Der **Shém**
 
-(*Shəmařyāh* / שְׁמַרְיָה) bedeutet „Yāh hat behütet“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ShəmařYāh* / שְׁמַרְיָה) bedeutet „Yāh hat behütet“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Prinzen in den befestigten Städten
 
-Shəmařyāh ist der zweite Sohn von [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] und dem **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2. Chronik* 11:19). Nur ein Sohn kann regieren. Der König verteilt die anderen auf die befestigten Städte von [[Yehudah|Yəhūdāh]] und [[Binyamin|Binyāmin]]. Er gibt ihnen viel zu essen und verlangt für sie viele Frauen (*2. Chronik* 11:23). Shəmařyāh hat wohl so gelebt, weit weg von der Hauptstadt.
+ShəmařYāh ist der zweite Sohn von [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] und dem **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2. Chronik* 11:19). Nur ein Sohn kann regieren. Der König verteilt die anderen auf die befestigten Städte von [[Yehudah|Yəhūdāh]] und [[Binyamin|Binyāmin]]. Er gibt ihnen viel zu essen und verlangt für sie viele Frauen (*2. Chronik* 11:23). ShəmařYāh hat wohl so gelebt, weit weg von der Hauptstadt.
 
 ## Siehe auch
 
 Die Eltern: [[Reḥavʿam|Řəḥavʿām]], der Vater, und [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], die Mutter.
 
-Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shemaryah-de-la-famille-de-Ḥarim|Shəmařyāh aus der Familie von Ḥāřim]]
-- [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh aus der zweiten Familie von Bānī]]
+- [[Shemaryah-de-la-famille-de-Ḥarim|ShəmařYāh aus der Familie von Ḥāřim]]
+- [[Shemaryah-de-la-seconde-famille-de-Bani|ShəmařYāh aus der zweiten Familie von Bānī]]
 
 ## Woher wir das wissen
 
@@ -41,3 +41,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁמַרְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 8114 gehört ihnen allen.
+
+Nature : personne

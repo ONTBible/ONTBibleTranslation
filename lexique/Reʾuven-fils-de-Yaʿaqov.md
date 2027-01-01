@@ -21,7 +21,7 @@ Le nom dit *voyez* ; la raison dit ==**YHWH** a vu==. Le regard qu'elle attend d
 
 ==Les mandragores.== Son premier geste est celui d'un enfant pour sa mère : au temps de la moisson du blé, il lui rapporte des champs des mandragores (*Genèse* 30:14). Tout ce qui suit entre les deux sœurs part de là — jusqu'à la naissance de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
-==La couche de son père.== Un verset très court dit qu'il alla coucher avec [[Bilhah|Bilhāh]], la concubine de son père — celle qui avait été la **shifḥāh** de [[Řāḥél]] —, « *et [[Yisraʾel|Yisřāʾél]] l'apprit* » (*Genèse* 35:22). Le texte ne dit rien de plus — sur le moment.
+==La couche de son père.== Un verset très court dit qu'il alla coucher avec [[Bilhah|Bilhāh]], la concubine de son père — celle qui avait été la **shifḥāh** de [[Řāḥél]] —, « *et [[Yisraʾel|YisřāʾÉl]] l'apprit* » (*Genèse* 35:22). Le texte ne dit rien de plus — sur le moment.
 
 ==La citerne.== À [[Dotan|Dothān]], quand les frères veulent tuer [[Yosef-fils-de-Yaʿaqov|Yōséf]], c'est lui qui dit : pas de sang, jetez-le dans cette citerne — ==avec l'idée de revenir le sortir==. Il revient : la citerne est vide. Il déchire ses vêtements : « *l'enfant n'est plus ; et moi, où vais-je, moi ?* » (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genèse* 37:29-30). Des années plus tard, en [[Mitsřayim]], quand le malheur tombe sur les frères, il le leur rappelle : « *ne vous avais-je pas dit : ne faites pas de **ḥātāʾ** contre l'enfant ? Et vous n'avez pas écouté* » (*Genèse* 42:22).
 
@@ -55,3 +55,5 @@ L'autre *ʾōnī* : [[Bèn-ʾŌnī]].
 — · רְאוּבֵן
 
 Les dictionnaires rangent ce nom sous le numéro 7205, celui de Řəʾūvén, la tribu : le texte hébreu y nomme la tribu plus souvent que l'homme dont elle tient son nom.
+
+Nature : personne

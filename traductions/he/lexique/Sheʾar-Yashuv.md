@@ -35,3 +35,5 @@
 ## Source
 
 7610 · שְׁאָר יָשׁוּב
+
+Nature : personne

@@ -18,7 +18,7 @@ Männer schlagen sich, und [[Mosheh|Moshèh]] will sie versöhnen: Sie sind doch
 
 In der Septuaginta steht es vor allem für (*māʾas* / מָאַס | *apōtheomai* / ἀπωθέομαι), verwerfen, an 18 von 53 verglichenen Stellen, dann für ein anderes Verb des Verwerfens, an 11 Stellen.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] fragt: „*Hat* **ʾĔlohīm** *etwa sein Volk weggestoßen? Ganz sicher nicht!*“ (*Römer* 11:1). Seine Antwort im nächsten Vers nimmt fast wörtlich einen Satz von [[Shemuʾel|Shəmūʾél]] auf: **YHWH** wird sein Volk nicht im Stich lassen (*1. Samuel* 12:22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] fragt: „*Hat* **ʾĔlohīm** *etwa sein Volk weggestoßen? Ganz sicher nicht!*“ (*Römer* 11:1). Seine Antwort im nächsten Vers nimmt fast wörtlich einen Satz von [[Shemuʾel|ShəmūʾÉl]] auf: **YHWH** wird sein Volk nicht im Stich lassen (*1. Samuel* 12:22).
 
 ## Woher wir das wissen
 

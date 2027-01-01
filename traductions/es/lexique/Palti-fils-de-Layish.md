@@ -6,7 +6,7 @@
 
 ## El **Shém**
 
-(*Paltī* / פַּלְטִי). El nombre viene del verbo *pālat*, escapar, ser puesto fuera de peligro. *2 Samuel* 3:15 lo llama Paltīʾél, una forma más larga: «liberación de **ʾÉl**».
+(*Paltī* / פַּלְטִי). El nombre viene del verbo *pālat*, escapar, ser puesto fuera de peligro. *2 Samuel* 3:15 lo llama PaltīʾÉl, una forma más larga: «liberación de **ʾÉl**».
 
 ## La sigue llorando
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · פַּלְטִי
 
 Varias personas llevan este nombre; el número 6406 es el de todas ellas.
+
+Nature : personne

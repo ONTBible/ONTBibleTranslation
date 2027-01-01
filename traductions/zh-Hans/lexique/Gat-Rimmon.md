@@ -34,3 +34,5 @@ Gath-Řimmōn（加思-哩姆摩¯恩）在 [[Dan|Dān]]（达¯恩）支派的�
 ## Source
 
 1667 · גַּת רִמּוֹן
+
+Nature : lieu

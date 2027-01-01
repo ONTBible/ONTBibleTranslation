@@ -13,9 +13,9 @@
 
 ## Wer wurde weggeführt?
 
-Qīsh ist der älteste der drei Vorväter, die für [[Mordekhai|Mořdŏkhay]] genannt werden (*Ester* 2:5). Der nächste Vers fügt hinzu: „*der aus [[Yerushalayim|Yəřūshālayim]] verbannt wurde*“, zur Zeit des **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Ester* 2:6). Der Satz kann von Qīsh sprechen. Er kann auch von [[Mordekhai|Mořdŏkhay]] sprechen, der dann sehr alt wäre.
+Qīsh ist der älteste der drei Vorväter, die für [[Mordekhai|Mořdŏkhay]] genannt werden (*Ester* 2:5). Der nächste Vers fügt hinzu: „*der aus [[Yerushalayim|Yəřūshālayim]] verbannt wurde*“, zur Zeit des **mèlèkh** [[Yehoyakhin|YəkhonYāh]] (*Ester* 2:6). Der Satz kann von Qīsh sprechen. Er kann auch von [[Mordekhai|Mořdŏkhay]] sprechen, der dann sehr alt wäre.
 
-Der erste **mèlèkh** von [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], war ebenfalls aus [[Binyamin|Binyāmin]], und sein Vater hieß [[Qish|Qīsh]]. Unser Qīsh ist vielleicht dieser Mann, als ferner Vorfahr genannt. Der Text sagt es nicht.
+Der erste **mèlèkh** von [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-fils-de-Qish|Shāʾūl]], war ebenfalls aus [[Binyamin|Binyāmin]], und sein Vater hieß [[Qish|Qīsh]]. Unser Qīsh ist vielleicht dieser Mann, als ferner Vorfahr genannt. Der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -41,3 +41,5 @@ Drei weitere Personen tragen ihn.
 — · קִישׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7027 gehört ihnen allen.
+
+Nature : personne

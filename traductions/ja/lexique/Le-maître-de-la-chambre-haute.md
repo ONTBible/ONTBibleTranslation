@@ -23,3 +23,5 @@ Pèsaḥの用意をする日です。Pèsaḥは、[[Mitsrayim|Mitsřayim]]（�
 ## Source
 
 — · *(本文は名を記していません)*
+
+Nature : personne

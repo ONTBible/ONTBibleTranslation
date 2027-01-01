@@ -21,3 +21,5 @@ Le garçon avait lâché sa main, puisqu'on le lui avait demandé. Est-il sorti 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

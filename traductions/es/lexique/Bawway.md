@@ -13,7 +13,7 @@
 
 ## La otra mitad de Qəʿīlāh
 
-Bawway es el **sař**, el jefe, de una mitad del distrito de [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] manda la otra. Las dos mitades reparan la muralla de [[Yerushalayim|Yəřūshālayim]] una al lado de la otra (*Nehemías* 3:17-18).
+Bawway es el **sař**, el jefe, de una mitad del distrito de [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh]] manda la otra. Las dos mitades reparan la muralla de [[Yerushalayim|Yəřūshālayim]] una al lado de la otra (*Nehemías* 3:17-18).
 
 Seis versículos más adelante, [[Binnuy-fils-de-Ḥenadad|Binnūy]], hijo de [[Ḥenadad-pere-de-Binnuy|Ḥénādād]] también él, repara «*un segundo tramo*» (*Nehemías* 3:24). En hebreo, los dos nombres se parecen. Quizá es el mismo hombre, cuyo nombre fue mal copiado, o bien dos hermanos.
 
@@ -30,3 +30,5 @@ Su casa: [[Ḥenadad-pere-de-Bawway|Ḥénādād]], su padre.
 ## Source
 
 942 · בַּוַּי
+
+Nature : personne

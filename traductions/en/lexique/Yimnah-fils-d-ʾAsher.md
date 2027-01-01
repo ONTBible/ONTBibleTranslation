@@ -44,3 +44,5 @@ One other person bears it.
 — · יִמְנָה
 
 Several people bear this name; the number 3232 belongs to all of them.
+
+Nature : personne · peuple

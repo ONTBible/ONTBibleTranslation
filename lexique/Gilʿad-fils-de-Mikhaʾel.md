@@ -1,4 +1,4 @@
-# Gilʿād, fils de Mīkhāʾél
+# Gilʿād, fils de MīkhāʾÉl
 
 ## Prononciation
 
@@ -20,7 +20,7 @@ Il est un des ancêtres d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chr
 
 ## Voir aussi
 
-Sa maison : [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] son père.
+Sa maison : [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl]] son père.
 
 Son fils : [[Yaroaḥ|Yāřōaḥ]].
 
@@ -42,3 +42,5 @@ Deux autres personnes le portent.
 — · גִּלְעָד
 
 Plusieurs personnes portent ce nom ; le numéro 1568 est le leur à toutes.
+
+Nature : personne

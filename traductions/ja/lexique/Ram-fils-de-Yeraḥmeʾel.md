@@ -1,4 +1,4 @@
-# Řām（ラーㇺ）、Yəřaḥməʾél（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
+# Řām（ラーㇺ）、YəřaḥməʾÉl（イェ˘ラʿㇵメ˘エーㇽ゚）の息子
 
 ## 発音
 
@@ -13,15 +13,15 @@
 
 ## 長子の長子
 
-父の[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）は、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の長子です。彼自身は[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の長子です。節はこの語を、続けて二度くり返します（*歴代誌上* 2:25）。
+父の[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）は、[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）の長子です。彼自身は[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）の長子です。節はこの語を、続けて二度くり返します（*歴代誌上* 2:25）。
 
-彼は、おじの名を持っています。[[Dawid|Dāwid]]（ダーウィㇳ゙）の先祖である、別の[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）です。二人を取り違えないようにしましょう。[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）の息子Řām（ラーㇺ）の息子は、[[Maʿats]]（マʿアツ）、[[Yamin-fils-de-Ram|Yāmīn]]（ヤーミーン）、[[ʿEqer|ʿÉqèř]]（ʿエーʿケㇽ）です（*歴代誌上* 2:27）。彼の枝は、書物の中ではそこで途切れます。
+彼は、おじの名を持っています。[[Dawid|Dāwid]]（ダーウィㇳ゙）の先祖である、別の[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）です。二人を取り違えないようにしましょう。[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）の息子Řām（ラーㇺ）の息子は、[[Maʿats]]（マʿアツ）、[[Yamin-fils-de-Ram|Yāmīn]]（ヤーミーン）、[[ʿEqer|ʿÉqèř]]（ʿエーʿケㇽ）です（*歴代誌上* 2:27）。彼の枝は、書物の中ではそこで途切れます。
 
 ## あわせて読む
 
-家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
+家：父[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）。
 
-兄弟：[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
+兄弟：[[Bunah|Būnāh]]（ブーナー）、[[ʾOren|ʾOřèn]]（オレン）、[[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]]（オツェㇺ）、[[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]（オーナーㇺ）。
 
 子ども：[[Maʿats]]（マʿアツ）、[[Yamin-fils-de-Ram|Yāmīn]]（ヤーミーン）、[[ʿEqer|ʿÉqèř]]（ʿエーʿケㇽ）。
 
@@ -44,3 +44,5 @@
 — · רָם
 
 この名を持つ人は何人もいます。7410番は、その全員に共通の番号です。
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Qōlāyāh, hijo de Maʿăséyāh
+# QōlāYāh, hijo de MaʿăséYāh
 
 ## Pronunciación
 
@@ -9,23 +9,23 @@
 
 ## El **Shém**
 
-(*Qōlāyāh* / קוֹלָיָה) significa «voz de Yāh». *Yāh* es una forma corta de **YHWH**.
+(*QōlāYāh* / קוֹלָיָה) significa «voz de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El cuarto antepasado de Sallūʾ
 
-Novecientos veintiocho hombres de [[Binyamin|Binyāmin]] habitan [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 11:8). El primero que se nombra es [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. Remontando su familia, encontramos a Qōlāyāh, en el cuarto lugar (*Nehemías* 11:7). Debió de vivir antes del exilio en [[Bavel|Bāvèl]], o durante él: no se da ninguna fecha. A [[Qolayah-pere-d-ʾAḥʾav|otro Qōlāyāh]] lo cita [[Yirmeyahu|Yiřməyāhū]], como padre de un hombre exiliado (*Jeremías* 29:21).
+Novecientos veintiocho hombres de [[Binyamin|Binyāmin]] habitan [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] (*Nehemías* 11:8). El primero que se nombra es [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. Remontando su familia, encontramos a QōlāYāh, en el cuarto lugar (*Nehemías* 11:7). Debió de vivir antes del exilio en [[Bavel|Bāvèl]], o durante él: no se da ninguna fecha. A [[Qolayah-pere-d-ʾAḥʾav|otro QōlāYāh]] lo cita [[Yirmeyahu|YiřməYāhū]], como padre de un hombre exiliado (*Jeremías* 29:21).
 
 ## Ver también
 
-Su casa: [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]], su padre.
+Su casa: [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh]], su padre.
 
-Su hijo: [[Pedayah-fils-de-Qolayah|Pədāyāh]].
+Su hijo: [[Pedayah-fils-de-Qolayah|PədāYāh]].
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh, padre de ʾAḥʾāv]]
+- [[Qolayah-pere-d-ʾAḥʾav|QōlāYāh, padre de ʾAḥʾāv]]
 
 ## Cómo lo sabemos
 
@@ -38,3 +38,5 @@ Otra persona lo lleva.
 — · קוֹלָיָה
 
 Varias personas llevan este nombre; el número 6964 es el de todas ellas.
+
+Nature : personne

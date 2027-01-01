@@ -31,3 +31,5 @@ Sus hermanos: [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shū�
 ## Source
 
 3236 · יִמְרָה
+
+Nature : personne

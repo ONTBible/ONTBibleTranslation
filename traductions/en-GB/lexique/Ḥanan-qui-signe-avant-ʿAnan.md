@@ -13,7 +13,7 @@
 
 ## Two Ḥānāns among the leaders of the people
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the people put a firm pledge in writing: to live according to the *tōřāh* of God. The men in charge set their seal on it. Forty-four leaders of the people are named, and Ḥānān is the fortieth. He is between [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] and [[ʿAnan-chef-du-peuple|ʿĀnān]], whose name sounds almost like his own (*Nehemiah* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Another Ḥānān]] has already signed, twelve names higher up.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], the people put a firm pledge in writing: to live according to the *tōřāh* of God. The men in charge set their seal on it. Forty-four leaders of the people are named, and Ḥānān is the fortieth. He is between [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh]] and [[ʿAnan-chef-du-peuple|ʿĀnān]], whose name sounds almost like his own (*Nehemiah* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Another Ḥānān]] has already signed, twelve names higher up.
 
 ## The same name
 
@@ -21,11 +21,11 @@ Nine other people bear it.
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān, ancestor of temple servants]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān, father-in-law of Qayyāfāʾ]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after Pəlatyāh]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān, leader named after PəlatYāh]]
 - [[Ḥanan-enfant-de-Maʿakhah|Ḥānān, child of Maʿăkhāh]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān, son of ʾĀtsél]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān, son of Shāshāq]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of Yigdalyāhū]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān, son of YigdalYāhū]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān, son of Zakkūř]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān, who explains the tōřāh]]
 
@@ -40,3 +40,5 @@ Nine other people bear it.
 — · חָנָן
 
 Several people bear this name; the number 2605 belongs to all of them.
+
+Nature : personne

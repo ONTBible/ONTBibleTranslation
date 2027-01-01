@@ -1,4 +1,4 @@
-# Yéhūʾ, hijo de Yōshivyāh
+# Yéhūʾ, hijo de YōshivYāh
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## Un jefe de pastores
 
-[[Yehuʾ|El Yéhūʾ]] más conocido es un rey, que subió al trono por las armas. Este conduce una familia y sus rebaños. Es de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], hijo de [[Yoshivyah|Yōshivyāh]] (*1 Crónicas* 4:35).
+[[Yehuʾ|El Yéhūʾ]] más conocido es un rey, que subió al trono por las armas. Este conduce una familia y sus rebaños. Es de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], hijo de [[Yoshivyah|YōshivYāh]] (*1 Crónicas* 4:35).
 
-Forma parte de los jefes que dejaron sus tierras, demasiado estrechas, en tiempos del rey [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Expulsaron a los habitantes de un valle rico en hierba y se quedaron allí (*1 Crónicas* 4:39-41).
+Forma parte de los jefes que dejaron sus tierras, demasiado estrechas, en tiempos del rey [[Ḥizqiyyahu|ḤizqiYYāhū]]. Expulsaron a los habitantes de un valle rico en hierba y se quedaron allí (*1 Crónicas* 4:39-41).
 
 ## Ver también
 
-Su casa: [[Yoshivyah|Yōshivyāh]], su padre.
+Su casa: [[Yoshivyah|YōshivYāh]], su padre.
 
 ## El mismo nombre
 
@@ -43,3 +43,5 @@ Otras cuatro personas lo llevan.
 — · יֵהוּא
 
 Varias personas llevan este nombre; el número 3058 es el de todas ellas.
+
+Nature : personne

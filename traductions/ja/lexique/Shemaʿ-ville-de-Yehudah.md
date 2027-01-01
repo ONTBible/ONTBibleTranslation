@@ -30,3 +30,5 @@
 ## Source
 
 8090 · שְׁמַע
+
+Nature : lieu

@@ -16,7 +16,7 @@
 
 ʿOmřī est le grand-père de [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]. Sa famille est de la tribu de Yəhūdāh, par [[Perets-fils-de-Yehudah|Pèřèts]] (*1 Chroniques* 9:4).
 
-Il ne faut pas le confondre avec [[ʿOmri-melekh-d-Yisraʾel|le roi ʿOmřī]]. Celui-là commandait l'armée de Yisřāʾél quand ses soldats l'ont fait roi. Il a acheté une colline et y a bâti une capitale, Shoməřōn (*1 Rois* 16:16 et 16:24). Le grand-père de ʿŪthay n'est connu que par ce verset.
+Il ne faut pas le confondre avec [[ʿOmri-melekh-d-Yisraʾel|le roi ʿOmřī]]. Celui-là commandait l'armée de YisřāʾÉl quand ses soldats l'ont fait roi. Il a acheté une colline et y a bâti une capitale, Shoməřōn (*1 Rois* 16:16 et 16:24). Le grand-père de ʿŪthay n'est connu que par ce verset.
 
 ## Voir aussi
 
@@ -29,8 +29,8 @@ Son fils : [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd]].
 Trois autres personnes le portent.
 
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, fils de Bèkhèř]]
-- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, fils de Mīkhāʾél]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de Yisřāʾél]]
+- [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, fils de MīkhāʾÉl]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de YisřāʾÉl]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · עׇמְרִי
 
 Plusieurs personnes portent ce nom ; le numéro 6018 est le leur à toutes.
+
+Nature : personne

@@ -11,13 +11,13 @@
 
 Die Leute von Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). Und Kaftōř, das ist ==fast sicher Kreta==. Die [[Mitsrayim|Mitsřīm]] sagten *Keftiu*, die Schreiber von Mari, am Euphrat, *kaptaru*: Weit voneinander entfernte Sprachen haben denselben Namen für dieselbe Insel bewahrt.
 
-[[Yirmeyahu|Yiřməyāhū]] weiß es: Er sagt „*die Insel von Kaftōř*“ oder seine Küste, denn das hebräische Wort steht für beides (*Jeremia* 47:4).
+[[Yirmeyahu|YiřməYāhū]] weiß es: Er sagt „*die Insel von Kaftōř*“ oder seine Küste, denn das hebräische Wort steht für beides (*Jeremia* 47:4).
 
 ## Die vom Meer kommen
 
 Sie kommen mit dem Schiff, und sie gehen nicht wieder fort. Die *Tōřāh* erzählt es in einer Zeile: Dorfbewohner, die [[ʿAwwim|ʿAwwīm]], lebten bis nach [[ʿAzzah|ʿAzzāh]]. „*Die Kaftořīm, ausgezogen aus Kaftōř, vernichteten sie und ließen sich an ihrer Stelle nieder*“ (*Deuteronomium* 2:23).
 
-*Amos* gibt ihnen einen bekannteren Namen. **YHWH** fragt dort: „*Habe ich nicht [[Yisraʾel|Yisřāʾél]] aus dem Land [[Mitsřayim]] heraufgeführt, und die [[Pelishtim|Pəlishtīm]] aus Kaftōř?*“ (*Amos* 9:7). Der Satz musste wehtun. ==Jedes Volk hat seinen Weg, und es ist derselbe, der sie alle öffnet.==
+*Amos* gibt ihnen einen bekannteren Namen. **YHWH** fragt dort: „*Habe ich nicht [[Yisraʾel|YisřāʾÉl]] aus dem Land [[Mitsřayim]] heraufgeführt, und die [[Pelishtim|Pəlishtīm]] aus Kaftōř?*“ (*Amos* 9:7). Der Satz musste wehtun. ==Jedes Volk hat seinen Weg, und es ist derselbe, der sie alle öffnet.==
 
 ## Ein Satz, der sich sperrt
 
@@ -45,3 +45,5 @@ Wer von dort heraufzieht: [[Pelishtim|Pəlishtīm]], nach *Amos* 9.
 ## Source
 
 3732 · כַּפְתֹּרִים
+
+Nature : peuple

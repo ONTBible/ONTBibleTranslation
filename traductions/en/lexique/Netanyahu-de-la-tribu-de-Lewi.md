@@ -1,4 +1,4 @@
-# Nəthanyāhū of the tribe of Léwī
+# NəthanYāhū of the tribe of Léwī
 
 ## Pronunciation
 
@@ -12,17 +12,17 @@
 
 ## The **Shém**
 
-(*Nəthanyāhū* / נְתַנְיָהוּ) means “**YHWH** has given”.
+(*NəthanYāhū* / נְתַנְיָהוּ) means “**YHWH** has given”.
 
 ## Two names with one meaning
 
-Nəthanyāhū is the second of the nine men of [[Lewi|Léwī]] whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends out to teach (*2 Chronicles* 17:8). One of his companions is called [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Their names mean the same thing. They are made of the same two pieces, the name of **YHWH** and the verb “to give”, but in reverse order. In Hebrew, both ways are common.
+NəthanYāhū is the second of the nine men of [[Lewi|Léwī]] whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends out to teach (*2 Chronicles* 17:8). One of his companions is called [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Their names mean the same thing. They are made of the same two pieces, the name of **YHWH** and the verb “to give”, but in reverse order. In Hebrew, both ways are common.
 
 ## The same name
 
 One other person bears it.
 
-- [[Netanyahu-pere-de-Yehudi|Nəthanyāhū, father of Yəhūdī]]
+- [[Netanyahu-pere-de-Yehudi|NəthanYāhū, father of Yəhūdī]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ One other person bears it.
 — · נְתַנְיָהוּ
 
 Several people bear this name; the number 5418 belongs to all of them.
+
+Nature : personne

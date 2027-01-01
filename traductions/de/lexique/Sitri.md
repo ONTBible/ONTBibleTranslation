@@ -13,15 +13,15 @@
 
 ## Der dritte Bruder
 
-Sithřī wird ein einziges Mal genannt, mit seinen Brüdern: „*Die Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] und Sithřī*“ (*Exodus* 6:22). Sein Vater ist der Onkel von [[Mosheh|Moshèh]].
+Sithřī wird ein einziges Mal genannt, mit seinen Brüdern: „*Die Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]: [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] und Sithřī*“ (*Exodus* 6:22). Sein Vater ist der Onkel von [[Mosheh|Moshèh]].
 
-Die beiden älteren kommen in der Wüste wieder vor: Sie tragen die Leichen der Söhne von [[ʾAharon|ʾAhăřon]] hinaus. Von Sithřī spricht die Erzählung nicht. Später, als die *Chronik* die Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] angibt, nennt sie zwei andere Namen und seinen nicht (*1. Chronik* 23:20).
+Die beiden älteren kommen in der Wüste wieder vor: Sie tragen die Leichen der Söhne von [[ʾAharon|ʾAhăřon]] hinaus. Von Sithřī spricht die Erzählung nicht. Später, als die *Chronik* die Söhne von [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] angibt, nennt sie zwei andere Namen und seinen nicht (*1. Chronik* 23:20).
 
 ## Siehe auch
 
-Das Haus: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], der Vater.
+Das Haus: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]], der Vater.
 
-Die Brüder: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] und [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+Die Brüder: [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] und [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]].
 
 ## Woher wir das wissen
 
@@ -32,3 +32,5 @@ Die Brüder: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-d
 ## Source
 
 5644 · סִתְרִי
+
+Nature : personne

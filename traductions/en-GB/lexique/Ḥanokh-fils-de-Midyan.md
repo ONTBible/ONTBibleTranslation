@@ -42,3 +42,5 @@ Three other people bear it.
 — · חֲנֹךְ
 
 Several people bear this name; the number 2585 belongs to all of them.
+
+Nature : personne

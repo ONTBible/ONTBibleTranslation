@@ -37,7 +37,7 @@ Un homme attendait d'être relevé de sa peine. ==La peine est maintenant chez *
 
 Les traductions écrivent ici « se repentit », et le lecteur s'étonne. Le mot français parle de faute. L'hébreu parle d'==un mouvement==, et le texte le dit de **YHWH** sans l'adoucir.
 
-Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (*1 Samuel* 15:11). [[Shemuʾel|Shəmūʾél]] déclare alors au roi : la Gloire de [[Yisraʾel|Yisřāʾél]] « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
+Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (*1 Samuel* 15:11). [[Shemuʾel|ShəmūʾÉl]] déclare alors au roi : la Gloire de [[Yisraʾel|YisřāʾÉl]] « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
 
 D'autres récits montrent à quoi le mot sert. À [[Ninweh|Nīnəwéh]], les gens reviennent de leur mauvaise voie, « *et l'**ʾĔlohīm** se **nāḥam**a du **řaʿ** qu'il avait dit qu'il leur ferait, et il ne le fit pas* » (*Jonas* 3:10). ==Quand ils se tournent, il se tourne.==
 

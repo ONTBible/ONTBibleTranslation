@@ -13,7 +13,7 @@ Un hombre hace girar su torno y modela la tierra. El (*kerameus* / κεραμε�
 
 ### El que da forma
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, los nueve usos comparados traducen todos el mismo hebreo: (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), «el que modela». Es el participio de *yātsař*, el verbo del que [[Yirmeyahu|Yiřməyāhū]] saca su escena. Baja a casa del *yōtséř*; la vasija se le echa a perder en la mano; el hombre hace otra con ella. Entonces **YHWH** le dice a la casa de [[Yisraʾel|Yisřāʾél]] que está en su mano como la arcilla (*Jeremías* 18:2-6).
+En la Septuaginta, la traducción griega de la Biblia hebrea, los nueve usos comparados traducen todos el mismo hebreo: (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), «el que modela». Es el participio de *yātsař*, el verbo del que [[Yirmeyahu|YiřməYāhū]] saca su escena. Baja a casa del *yōtséř*; la vasija se le echa a perder en la mano; el hombre hace otra con ella. Entonces **YHWH** le dice a la casa de [[Yisraʾel|YisřāʾÉl]] que está en su mano como la arcilla (*Jeremías* 18:2-6).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] se sirve de la misma imagen: «*¿Acaso el* kerameus *no tiene poder sobre la arcilla, para hacer de la misma masa una vasija para el honor y otra para la deshonra?*» (*Romanos* 9:21).
 

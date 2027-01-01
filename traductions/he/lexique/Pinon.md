@@ -25,3 +25,5 @@
 ## Source
 
 6373 · פִּינֹן
+
+Nature : personne

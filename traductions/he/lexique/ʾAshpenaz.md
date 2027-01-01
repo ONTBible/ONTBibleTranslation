@@ -26,3 +26,5 @@
 ## Source
 
 828 · אַשְׁפְּנַז
+
+Nature : personne

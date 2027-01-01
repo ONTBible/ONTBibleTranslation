@@ -28,3 +28,5 @@ Está en medio de un grupo de cinco hombres, entre [[Flegon|Flegōn]] y [[Patrob
 G2060 · Ἑρμῆς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἑρμῆς.
+
+Nature : personne

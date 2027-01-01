@@ -38,7 +38,7 @@ A la vuelta, está solo a la orilla de un vado. Un hombre lucha con él hasta el
 
 ¿Cuál es tu nombre?, pregunta el otro. Tiene que decirlo: *Yaʿăqov*. ==El que suplanta.==
 
-«*Ya no se dirá tu nombre Yaʿăqov, sino* [[Yisraʾel|Yisřāʾél]]*, porque has luchado con **ʾĔlohīm** y con hombres, y has resistido*» (*Génesis* 32:29 (32:28)).
+«*Ya no se dirá tu nombre Yaʿăqov, sino* [[Yisraʾel|YisřāʾÉl]]*, porque has luchado con **ʾĔlohīm** y con hombres, y has resistido*» (*Génesis* 32:29 (32:28)).
 
 Le pregunta al otro el suyo, y solo obtiene una pregunta: «*¿por qué preguntas mi nombre?*» Un **malʾākh** de **YHWH** responderá lo mismo, palabra por palabra, al padre de [[Shimshon|Shimshōn]] (*Jueces* 13:18). ¿Quién era? El *Génesis* dice «un hombre». *Oseas* dirá un **malʾākh** (12:5 (12:4)).
 
@@ -48,7 +48,7 @@ Al salir el sol, ==cojea==.
 
 Cuando [[ʾAvram|ʾAvřām]] se convierte en [[ʾAvřāhām]], el *Génesis* no vuelve a llamarlo nunca de otro modo. Con Yaʿăqov, no es así. Mucho más tarde, de noche, **ʾĔlohīm** lo llama todavía «*Yaʿăqov, Yaʿăqov*» (*Génesis* 46:2).
 
-==[[Yisraʾel|Yisřāʾél]] llegó a ser un pueblo. Y el hombre del talón se quedó debajo.==
+==[[Yisraʾel|YisřāʾÉl]] llegó a ser un pueblo. Y el hombre del talón se quedó debajo.==
 
 ## En griego
 
@@ -76,3 +76,5 @@ Sus paradas: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 
 3290 · יַעֲקֹב
 G2384 · Ἰακώβ
+
+Nature : personne

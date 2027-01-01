@@ -1,4 +1,4 @@
-# Shəvanyāh, Léwī, nach Shéřévəyāh genannt
+# ShəvanYāh, Léwī, nach ShéřévəYāh genannt
 
 ## Aussprache
 
@@ -12,20 +12,20 @@
 
 ## Der **Shém**
 
-(*Shəvanyāh* / שְׁבַנְיָה). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf Yāh, eine Kurzform von **YHWH**.
+(*ShəvanYāh* / שְׁבַנְיָה). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf Yāh, eine Kurzform von **YHWH**.
 
 ## Der dritte mit demselben Namen
 
-Auf der Verpflichtung des Volkes steht Shəvanyāh dreimal. [[Shevanyah-kohen-chef-de-famille|Der erste]] ist ein **kohén** (*Nehemia* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|Der zweite]] ist ein Mann aus [[Lewi|Léwī]], den man am Tag des Fastens schon auf den Stufen gesehen hat (*Nehemia* 10:11 (10:10)).
+Auf der Verpflichtung des Volkes steht ShəvanYāh dreimal. [[Shevanyah-kohen-chef-de-famille|Der erste]] ist ein **kohén** (*Nehemia* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|Der zweite]] ist ein Mann aus [[Lewi|Léwī]], den man am Tag des Fastens schon auf den Stufen gesehen hat (*Nehemia* 10:11 (10:10)).
 
-Dieser hier kommt zwei Verse weiter, nach [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] und [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Auch er ist ein Mann aus [[Lewi|Léwī]], der vierzehnte der siebzehn (*Nehemia* 10:13 (10:12)). Kein Vater wird angegeben, um die beiden [[Lewi|Ləwiyyim]] zu unterscheiden. Den letzten kennt man nur durch diese Zeile.
+Dieser hier kommt zwei Verse weiter, nach [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] und [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]. Auch er ist ein Mann aus [[Lewi|Léwī]], der vierzehnte der siebzehn (*Nehemia* 10:13 (10:12)). Kein Vater wird angegeben, um die beiden [[Lewi|Ləwiyyim]] zu unterscheiden. Den letzten kennt man nur durch diese Zeile.
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh, Léwī auf den Stufen]]
-- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh, kohén und Familienoberhaupt]]
+- [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh, Léwī auf den Stufen]]
+- [[Shevanyah-kohen-chef-de-famille|ShəvanYāh, kohén und Familienoberhaupt]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · שְׁבַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7645 gehört ihnen allen.
+
+Nature : personne

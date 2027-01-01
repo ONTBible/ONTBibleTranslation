@@ -25,3 +25,5 @@
 ## Source
 
 6474 · פַּעֲרַי
+
+Nature : personne

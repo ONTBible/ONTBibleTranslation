@@ -1,4 +1,4 @@
-# Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子
+# ZəkhařYāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子
 
 ## 発音
 
@@ -11,19 +11,19 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）。この名は「Yāhは思い出した」という意味です。*Yāh*は**YHWH**の短い形です。
+(*ZəkhařYāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）。この名は「Yāhは思い出した」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## 六か月
 
-父[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）は、41年の間王でした。Zəkhařyāh（ゼ˘ッハㇽヤー）のほうは、[[Shomron|Shoməřōn]]（ショメ˘ローン）で六か月しかもちません（*列王記下* 15:8）。この書は、彼が父たちと同じように**řaʿ**（ラʿァ）であることを行った、と言います。
+父[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）は、41年の間王でした。ZəkhařYāh（ゼ˘ッハㇽヤー）のほうは、[[Shomron|Shoməřōn]]（ショメ˘ローン）で六か月しかもちません（*列王記下* 15:8）。この書は、彼が父たちと同じように**řaʿ**（ラʿァ）であることを行った、と言います。
 
 [[Shallum-fils-de-Yavesh|Shallūm]]（シャッル゚ーㇺ）という男が、彼に対してたくらみます。==民の前で彼を打ち、殺し、その座を奪います==（*列王記下* 15:10）。
 
 ## 四代目
 
-そこで本文は、古い約束に目をとめます。**YHWH**は、Zəkhařyāh（ゼ˘ッハㇽヤー）の祖父の祖父[[Yehuʾ|Yéhūʾ]]（イェーフーʾ）に、こう言っていました。「*四代目までの子らが、あなたのために、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の王座に座る*」（*列王記下* 15:12）。
+そこで本文は、古い約束に目をとめます。**YHWH**は、ZəkhařYāh（ゼ˘ッハㇽヤー）の祖父の祖父[[Yehuʾ|Yéhūʾ]]（イェーフーʾ）に、こう言っていました。「*四代目までの子らが、あなたのために、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の王座に座る*」（*列王記下* 15:12）。
 
-数はぴったり合います。[[Yehuʾ|Yéhūʾ]]（イェーフーʾ）の後、[[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（ヨーアーㇱ）、[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）、Zəkhařyāh（ゼ˘ッハㇽヤー）が王になりました。この家族から王座に上る人は、もう誰もいません。
+数はぴったり合います。[[Yehuʾ|Yéhūʾ]]（イェーフーʾ）の後、[[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]]（イェ˘ホーアーʿハーㇲ゙）、[[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（ヨーアーㇱ）、[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]（ヤーロヴʿアーㇺ）、ZəkhařYāh（ゼ˘ッハㇽヤー）が王になりました。この家族から王座に上る人は、もう誰もいません。
 
 ## あわせて読む
 
@@ -33,23 +33,23 @@
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
-- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂmařYāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 
@@ -63,3 +63,5 @@
 — · זְכַרְיָה
 
 この名を持つ人は何人もいます。2148番は、その全員に共通の番号です。
+
+Nature : personne

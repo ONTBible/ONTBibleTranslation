@@ -10,7 +10,7 @@
 
 Wer gut festhält, was er ergriffen hat, lässt es nicht fallen. Das Wort (*eulabēs* / εὐλαβής) besteht aus *eu*, „gut“, und *labein*, „nehmen“. Man sagte es vom vorsichtigen Menschen, der mit den Dingen sorgfältig umgeht, und dann ==von dem, der sorgfältig auf das achtet, was er dem Himmel schuldet==. „Fromm“ bewahrt nur das Ende des Weges.
 
-Das Neue Testament verwendet es viermal, immer bei *Lukas* und in den *Apostelgeschichte*. In [[Yerushalayim|Yəřūshālayim]] ist [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] „**tsaddīq** *und* eulabēs *und wartet auf den Trost* von [[Yisraʾel|Yisřāʾél]]“ (*Lukas* 2:25). In [[Dammeseq|Dammèsèq]] ist [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] „*ein* eulabēs *Mann nach der* Tōřāh“ (*Apostelgeschichte* 22:12).
+Das Neue Testament verwendet es viermal, immer bei *Lukas* und in den *Apostelgeschichte*. In [[Yerushalayim|Yəřūshālayim]] ist [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] „**tsaddīq** *und* eulabēs *und wartet auf den Trost* von [[Yisraʾel|YisřāʾÉl]]“ (*Lukas* 2:25). In [[Dammeseq|Dammèsèq]] ist [[Ḥananyah-de-Dammaseq|ḤănanYāh]] „*ein* eulabēs *Mann nach der* Tōřāh“ (*Apostelgeschichte* 22:12).
 
 An anderen Stellen sind es Männer ohne Namen. Als [[Stefanos]] tot ist, „*begruben ihn* eulabeis *Männer und hielten eine große Klage um ihn*“ (*Apostelgeschichte* 8:2).
 

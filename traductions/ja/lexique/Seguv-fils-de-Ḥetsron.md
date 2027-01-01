@@ -22,7 +22,7 @@
 
 家：父[[Ḥetsron-fils-de-Perets|Ḥètsřōn]]（ʿヘツローン）。
 
-兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
+兄弟：[[Ram-fils-de-Ḥetsron|Řām]]（ラーㇺ）、[[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（イェ˘ラʿㇵメ˘エーㇽ゚）、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ゚ーヴ）、[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）。
 
 息子：[[Yaʾir-fils-de-Seguv|Yāʾīř]]（ヤーイーㇽ）。
 
@@ -30,7 +30,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[Seguv-fils-de-Ḥiʾel|Səgūv（セ˘グーヴ）、Ḥīʾél（ʿヒーエーㇽ゚）の息子]]
+- [[Seguv-fils-de-Ḥiʾel|Səgūv（セ˘グーヴ）、ḤīʾÉl（ʿヒーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · שְׂגוּב
 
 この名を持つ人は何人もいます。7687番は、その全員に共通の番号です。
+
+Nature : personne

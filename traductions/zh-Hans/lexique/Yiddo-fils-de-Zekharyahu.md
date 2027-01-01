@@ -1,4 +1,4 @@
-# Yiddō（易德多¯），Zəkhařyāhū（泽桦尔雅¯胡¯）的儿子
+# Yiddō（易德多¯），ZəkhařYāhū（泽桦尔雅¯胡¯）的儿子
 
 ## 读音
 
@@ -12,11 +12,11 @@
 
 ## 河的另一边
 
-[[Menashsheh|Mənashshèh]]（默纳什榭°）支派住在 [[Yarden|Yařdén]]（雅尔代恩）的两岸。[[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]（泽桦尔雅¯胡¯）的儿子 Yiddō（易德多¯），是住在东岸“[[Gilʿad|Gilʿād]]（吉勒亚¯德）”那半个支派的首领（*历代志上* 27:21）。那是放牧的地方。在 [[Mosheh|Moshèh]]（摩榭°）的时代，牲畜多的几个支派就请求过在那里安家（*民数记* 32:1）。[[Dawid|Dāwid]]（达¯威德）作王时，管理他们后代的就是 Yiddō（易德多¯）。
+[[Menashsheh|Mənashshèh]]（默纳什榭°）支派住在 [[Yarden|Yařdén]]（雅尔代恩）的两岸。[[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]]（泽桦尔雅¯胡¯）的儿子 Yiddō（易德多¯），是住在东岸“[[Gilʿad|Gilʿād]]（吉勒亚¯德）”那半个支派的首领（*历代志上* 27:21）。那是放牧的地方。在 [[Mosheh|Moshèh]]（摩榭°）的时代，牲畜多的几个支派就请求过在那里安家（*民数记* 32:1）。[[Dawid|Dāwid]]（达¯威德）作王时，管理他们后代的就是 Yiddō（易德多¯）。
 
 ## 另见
 
-家人：父亲 [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]]（泽桦尔雅¯胡¯）。
+家人：父亲 [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū]]（泽桦尔雅¯胡¯）。
 
 ## 同名的人
 
@@ -36,3 +36,5 @@
 — · יִדּוֹ
 
 叫这个名字的不止一个人；编号 3035 是他们共用的。
+
+Nature : personne

@@ -23,7 +23,7 @@ Another [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] drove the cart that carried the
 
 His house: [[ʾEḥud|ʾÉḥūd]], perhaps his father.
 
-Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
+Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## The same name
 
@@ -44,3 +44,5 @@ Two other people bear it.
 — · עֻזָּא
 
 Several people bear this name; the number 5798 belongs to all of them.
+
+Nature : personne

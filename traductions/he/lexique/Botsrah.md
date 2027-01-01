@@ -42,3 +42,5 @@
 ## Source
 
 1224 · בָּצְרָה
+
+Nature : lieu

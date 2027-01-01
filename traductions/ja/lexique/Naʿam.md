@@ -32,3 +32,5 @@ Nāʿam（ナーʿアㇺ）は、この一覧にある[[Kalev|Kālév]]（カー
 ## Source
 
 5277 · נָעַם
+
+Nature : personne

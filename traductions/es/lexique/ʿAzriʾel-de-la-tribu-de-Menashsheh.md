@@ -1,4 +1,4 @@
-# ʿAzřīʾél de la tribu de Mənashshèh
+# ʿAzřīʾÉl de la tribu de Mənashshèh
 
 ## Pronunciación
 
@@ -10,20 +10,20 @@
 
 ## El **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל). El nombre significa «mi ayuda es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
+(*ʿAzřīʾÉl* / עַזְרִיאֵל). El nombre significa «mi ayuda es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## Ayudados en el combate
 
-ʿAzřīʾél es uno de los siete jefes de la mitad de [[Menashsheh|Mənashshèh]] que vive al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24).
+ʿAzřīʾÉl es uno de los siete jefes de la mitad de [[Menashsheh|Mənashshèh]] que vive al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24).
 
-Unos versículos antes, esa media tribu hace la guerra con [[Reʾuven|Řəʾūvén]] y [[Gad-fils-de-Yaʿaqov|Gād]]. Los hombres claman a **ʾĔlohīm** en medio de la batalla, y son «*ayudados*» (*1 Crónicas* 5:20). Es el mismo verbo que en el nombre de ʿAzřīʾél. El texto no dice si él estaba allí.
+Unos versículos antes, esa media tribu hace la guerra con [[Reʾuven|Řəʾūvén]] y [[Gad-fils-de-Yaʿaqov|Gād]]. Los hombres claman a **ʾĔlohīm** en medio de la batalla, y son «*ayudados*» (*1 Crónicas* 5:20). Es el mismo verbo que en el nombre de ʿAzřīʾÉl. El texto no dice si él estaba allí.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél de la tribu de Naftālī]]
-- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél, padre de Səřāyāhū]]
+- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl de la tribu de Naftālī]]
+- [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾÉl, padre de SəřāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · עַזְרִיאֵל
 
 Varias personas llevan este nombre; el número 5837 es el de todas ellas.
+
+Nature : personne

@@ -16,13 +16,13 @@
 
 Zāvūd, hijo de Nāthān, tiene dos títulos en la lista de los hombres de [[Shelomoh|Shəlomoh]]: es **kohén** y «*amigo del **mèlèkh***» (*1 Reyes* 4:5). Amigo del rey parece ser un verdadero cargo, el de un allegado a quien se escucha. [[Ḥushay|Ḥūshay]] lo había tenido junto a [[Dawid|Dāwid]].
 
-[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], jefe de los administradores, tiene también un padre llamado Nāthān. Probablemente son hermanos. Su padre es quizá [[Natan-le-naviʾ|el nāvīʾ]] que había ayudado a [[Shelomoh|Shəlomoh]] a llegar a rey. El texto no lo precisa.
+[[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū]], jefe de los administradores, tiene también un padre llamado Nāthān. Probablemente son hermanos. Su padre es quizá [[Natan-le-naviʾ|el nāvīʾ]] que había ayudado a [[Shelomoh|Shəlomoh]] a llegar a rey. El texto no lo precisa.
 
 ## Ver también
 
 Su casa: [[Natan-le-naviʾ|Nāthān]], su padre.
 
-Su hermano: [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
+Su hermano: [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Su hermano: [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]].
 ## Source
 
 2071 · זָבוּד
+
+Nature : personne

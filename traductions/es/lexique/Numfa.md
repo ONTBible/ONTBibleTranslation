@@ -26,3 +26,5 @@
 G3564 · Νύμφας
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Νύμφα.
+
+Nature : personne

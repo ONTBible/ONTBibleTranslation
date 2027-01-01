@@ -22,7 +22,7 @@
 
 另有一个人也叫这个名字。
 
-- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād（艾勒扎¯瓦¯德），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād（艾勒扎¯瓦¯德），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · אֶלְזָבָד
 
 叫这个名字的不止一个人；编号 443 是他们共用的。
+
+Nature : personne

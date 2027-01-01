@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · חֶבְרוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 2275 gehört ihnen allen.
+
+Nature : personne

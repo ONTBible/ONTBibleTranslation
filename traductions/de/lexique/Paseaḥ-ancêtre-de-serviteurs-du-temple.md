@@ -14,7 +14,7 @@
 
 ## Ein Spitzname, der zum Familiennamen wurde
 
-Hinkte der Vorfahr? Sein Name lässt es vermuten, aber kein Vers erzählt es. Er hat ihn einer Familie von Dienern des Tempels hinterlassen. Bei der Rückkehr aus [[Bavel|Bāvèl]] wird sie nach der von [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] gezählt (*Esra* 2:49; *Nehemia* 7:51). Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] bessert der Sohn eines anderen [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] ein Tor von [[Yerushalayim|Yəřūshālayim]] aus (*Nehemia* 3:6).
+Hinkte der Vorfahr? Sein Name lässt es vermuten, aber kein Vers erzählt es. Er hat ihn einer Familie von Dienern des Tempels hinterlassen. Bei der Rückkehr aus [[Bavel|Bāvèl]] wird sie nach der von [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] gezählt (*Esra* 2:49; *Nehemia* 7:51). Zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] bessert der Sohn eines anderen [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] ein Tor von [[Yerushalayim|Yəřūshālayim]] aus (*Nehemia* 3:6).
 
 ## Derselbe Name
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · פָּסֵחַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 6454 gehört ihnen allen.
+
+Nature : personne · peuple

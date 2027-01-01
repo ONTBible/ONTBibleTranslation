@@ -29,3 +29,5 @@
 ## Source
 
 3031 · יִדְבָּשׁ
+
+Nature : personne

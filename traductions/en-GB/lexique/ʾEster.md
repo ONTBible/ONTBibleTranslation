@@ -45,3 +45,5 @@ The one who raises her: [[Mordekhai|Mořdŏkhay]]. The one she names: [[Hāmān]
 ## Source
 
 635 · אֶסְתֵּר
+
+Nature : personne

@@ -35,3 +35,5 @@ Su casa: [[ʿEnan|ʿÉnān]], su padre.
 ## Source
 
 299 · אֲחִירַע
+
+Nature : personne

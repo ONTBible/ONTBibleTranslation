@@ -19,7 +19,7 @@ El ejército del septentrión vuelve a [[Shomron|Shoməřōn]], su capital. Trae
 
 Otra persona lo lleva.
 
-- [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd, padre de ʿĂzařyāhū]]
+- [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Otra persona lo lleva.
 — · עֹדֵד
 
 Varias personas llevan este nombre; el número 5752 es el de todas ellas.
+
+Nature : personne

@@ -18,7 +18,7 @@ No lo confundas con [[Shevaʾ|Shəvāʾ]]. En hebreo, cambia la primera letra: �
 
 Ese versículo es *Salmos* 72:10. Habla de un rey justo, que salva al pobre: «*los reyes de* [[Shevaʾ|Shəvāʾ]] *y de Səvāʾ presentarán un don*». Vienen con las manos llenas.
 
-*Isaías* los nombra dos veces. En 43:3, **YHWH** dice a [[Yisraʾel|Yisřāʾél]]: «*he dado [[Mitsrayim|Mitsřayim]] por tu rescate, [[Koush|Kūsh]] y Səvāʾ en tu lugar*». En 45:14, por fin se los ve: «*los Səvāʾīm, hombres de alta estatura*».
+*Isaías* los nombra dos veces. En 43:3, **YHWH** dice a [[Yisraʾel|YisřāʾÉl]]: «*he dado [[Mitsrayim|Mitsřayim]] por tu rescate, [[Koush|Kūsh]] y Səvāʾ en tu lugar*». En 45:14, por fin se los ve: «*los Səvāʾīm, hombres de alta estatura*».
 
 ==En *Isaías*, las dos veces, [[Mitsrayim|Mitsřayim]] y [[Koush|Kūsh]] son nombrados con él.== Es una buena razón para buscar a este pueblo en África.
 
@@ -37,3 +37,5 @@ El nombre que se le parece: [[Shevaʾ|Shəvāʾ]].
 ## Source
 
 5434 · סְבָא
+
+Nature : personne · peuple

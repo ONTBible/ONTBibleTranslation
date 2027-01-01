@@ -43,3 +43,5 @@
 ## Source
 
 8542 · תַּמּוּז
+
+Nature : dieu

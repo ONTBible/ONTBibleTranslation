@@ -11,7 +11,7 @@
 
 Am Weinstock hängen Trauben, und was man davon isst, sind die reifen Beeren: (*stafulē* / σταφυλή). Für unreife Beeren und für Rosinen hat das Griechische andere Wörter. Die Ärzte nennen so auch das Zäpfchen im Hals, wenn es anschwillt und herunterhängt wie eine Beere.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an sechs von sieben Stellen (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή) wieder, die Weinbeere. Bei [[Hosheaʿ|Hōshéaʿ]] erinnert sich **YHWH**: „*Wie* ʿănāvīm *in der Wüste habe ich* [[Yisraʾel|Yisřāʾél]] *gefunden*“ (*Hosea* 9:10).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an sechs von sieben Stellen (*ʿénāv* / עֵנָב | *stafulē* / σταφυλή) wieder, die Weinbeere. Bei [[Hosheaʿ|Hōshéaʿ]] erinnert sich **YHWH**: „*Wie* ʿănāvīm *in der Wüste habe ich* [[Yisraʾel|YisřāʾÉl]] *gefunden*“ (*Hosea* 9:10).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] spricht von denen, die man an ihren Früchten erkennt: „*Pflückt man etwa* stafulas *von Dornen oder Feigen von Disteln?*“ (*Matthäus* 7:16).
 

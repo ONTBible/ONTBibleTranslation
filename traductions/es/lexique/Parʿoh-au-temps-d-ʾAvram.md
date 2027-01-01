@@ -31,11 +31,11 @@ Otras ocho personas lo llevan.
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh de la salida de Mitsřayim]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, en tiempos de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, en tiempos de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, el de la copa de vino]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, que arroja a los niños al río]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -49,3 +49,5 @@ Otras ocho personas lo llevan.
 — · פַּרְעֹה
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.
+
+Nature : personne

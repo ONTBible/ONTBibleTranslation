@@ -39,3 +39,5 @@
 ## Source
 
 2343 · חוּל
+
+Nature : personne

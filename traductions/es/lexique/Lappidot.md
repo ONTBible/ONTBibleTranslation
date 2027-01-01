@@ -39,3 +39,5 @@ Aquella de quien es el título: [[Devorah|Dəvōřāh]]. Las antorchas: [[Gidʿ�
 3941 · לַפִּידוֹת
 
 El **shém** lleva su propio número; la palabra común, *lappīd*, la antorcha, lleva el 3940.
+
+Nature : personne

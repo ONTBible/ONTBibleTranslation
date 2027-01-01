@@ -65,3 +65,5 @@ G3136 · Μάρθα
 Langue : araméen
 
 ここに示したヘブライ語は、その後ろにある名です。
+
+Nature : personne

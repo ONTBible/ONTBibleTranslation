@@ -13,7 +13,7 @@
 
 ## 从那里来，回那里去
 
-Qīř（季¯尔）是一个很远的地方。**nāvīʾ**（纳¯维¯′） [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]]（亚¯摩¯斯）说，**YHWH** 从那里领出了 [[ʾAram|ʾĂřām]]（阿˘喇¯姆），正如他从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）领出了 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒），从 [[Kaftorim|Kaftōř]]（卡夫托¯尔）领出了 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆；*阿摩司书* 9:7）。
+Qīř（季¯尔）是一个很远的地方。**nāvīʾ**（纳¯维¯′） [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]]（亚¯摩¯斯）说，**YHWH** 从那里领出了 [[ʾAram|ʾĂřām]]（阿˘喇¯姆），正如他从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）领出了 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒），从 [[Kaftorim|Kaftōř]]（卡夫托¯尔）领出了 [[Pelishtim|Pəlishtīm]]（珀利什提¯姆；*阿摩司书* 9:7）。
 
 他也宣告了反过来的一条路。[[Dammeseq|Dammèsèq]]（达姆麦赛刻）要陷落，“[[ʾAram|ʾĂřām]]（阿˘喇¯姆）*的百姓要被掳到 Qīř（季¯尔）去*”（*阿摩司书* 1:5）。
 
@@ -39,3 +39,5 @@ Qīř（季¯尔）到底在哪里，没有人能确定。人们多半往东边�
 ## Source
 
 7024 b · קִיר
+
+Nature : lieu

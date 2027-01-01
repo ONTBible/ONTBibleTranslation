@@ -47,3 +47,5 @@ One other person bears it.
 — · נַעֲמָה
 
 Several people bear this name; the number 5279 belongs to all of them.
+
+Nature : personne

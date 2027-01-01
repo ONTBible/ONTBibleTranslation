@@ -32,3 +32,5 @@
 ## Source
 
 4382 · מְכֵרָתִי
+
+Nature : peuple

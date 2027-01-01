@@ -13,9 +13,9 @@
 
 ## Der jüngste der zwölf
 
-Qédmāh schließt die Liste der Söhne von [[Yishmaʿeʾl|Yishmāʿéʾl]] ab (*Genesis* 25:15). Nach ihm zählt der Text zusammen: „*zwölf Oberhäupter, nach ihren Völkern*“ (*Genesis* 25:16). Die Verheißung an [[ʾAvraham|ʾAvřāhām]] ist gehalten (*Genesis* 17:20).
+Qédmāh schließt die Liste der Söhne von [[Yishmaʿeʾl|YishmāʿÉʾl]] ab (*Genesis* 25:15). Nach ihm zählt der Text zusammen: „*zwölf Oberhäupter, nach ihren Völkern*“ (*Genesis* 25:16). Die Verheißung an [[ʾAvraham|ʾAvřāhām]] ist gehalten (*Genesis* 17:20).
 
-*1. Chronik* 1:31 nennt ihn ebenfalls als Letzten und schließt dann: „*Das sind die Söhne von [[Yishmaʿeʾl|Yishmāʿéʾl]]*“.
+*1. Chronik* 1:31 nennt ihn ebenfalls als Letzten und schließt dann: „*Das sind die Söhne von [[Yishmaʿeʾl|YishmāʿÉʾl]]*“.
 
 ## Im Krieg fehlt er
 
@@ -25,9 +25,9 @@ Ist es dasselbe Volk unter einem anderen Namen oder ein anderes Volk? Der Text g
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdb
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

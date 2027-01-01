@@ -10,7 +10,7 @@
 
 Pelas una cebolla, cascas un huevo, raspas un pescado: lo que se desprende es una (*lepis* / λεπίς). La palabra viene de *lepō*, «pelar». El griego la dice incluso de las esquirlas que saltan del cobre bajo el martillo.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] llevaba tres días sin ver. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] le impone las manos, «*y al instante le cayeron de los ojos como unas* lepides, *y recobró la vista*» (*Hechos de los Apóstoles* 9:18). El relato dice «como»: compara, no describe una materia.
+[[Shaʾul-de-Tarsos|Shāʾūl]] llevaba tres días sin ver. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] le impone las manos, «*y al instante le cayeron de los ojos como unas* lepides, *y recobró la vista*» (*Hechos de los Apóstoles* 9:18). El relato dice «como»: compara, no describe una materia.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra traduce cinco de las cinco veces (*qasqèsèth* / קַשְׂקֶשֶׂת | *lepis* / λεπίς), la escama. Es ella la que, junto con la aleta, hace que un animal de las aguas se pueda comer (*Levítico* 11:9).
 

@@ -37,3 +37,5 @@ La palabra hebrea es un nombre de flor, el lirio. El griego guarda sus sonidos y
 G4677 · Σουσάννα
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

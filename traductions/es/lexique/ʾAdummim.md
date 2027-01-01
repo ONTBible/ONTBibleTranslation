@@ -35,3 +35,5 @@ Los dos extremos del camino: [[Yeriḥo|Yəřīḥō]] y [[Yerushalayim|Yəřūs
 ## Source
 
 131 · אֲדֻמִּים
+
+Nature : lieu

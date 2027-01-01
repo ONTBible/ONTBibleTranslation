@@ -43,3 +43,5 @@ Two other people bear it.
 — · רֶקֶם
 
 Several people bear this name; the number 7552 belongs to all of them.
+
+Nature : personne

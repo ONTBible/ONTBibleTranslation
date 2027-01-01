@@ -12,7 +12,7 @@
 
 Soldaten fürchten, dass ihre Gefangenen schwimmend entkommen. „*Es war die* boulē *der Soldaten, die Gefangenen zu töten*“ (*Apostelgeschichte* 27:42). Die (*boulē* / βουλή) ist das, was man nach reiflicher Überlegung entschieden hat: ein Plan, ein Entschluss. Davor steht der Rat, den man gibt oder den man miteinander hält. In [[Athenai|Athēnai]] hieß so auch der Rat selbst mit seinen fünfhundert Mitgliedern.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] gebraucht das Wort für die Gefährten von [[Kefaʾ|Kéfāʾ]]: „*Wenn diese* boulē *oder dieses Werk von Menschen kommt, wird es zerstört werden*“ (*Apostelgeschichte* 5:38). Und [[Shaʾul-de-Tarsos|Shāʾūl]] kündigt an, dass der Herr „*die* boulai *der* **lév**“ sichtbar machen wird (*1. Korinther* 4:5).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] gebraucht das Wort für die Gefährten von [[Kefaʾ|Kéfāʾ]]: „*Wenn diese* boulē *oder dieses Werk von Menschen kommt, wird es zerstört werden*“ (*Apostelgeschichte* 5:38). Und [[Shaʾul-de-Tarsos|Shāʾūl]] kündigt an, dass der Herr „*die* boulai *der* **lév**“ sichtbar machen wird (*1. Korinther* 4:5).
 
 ### Das Wort für die *ʿétsāh*
 

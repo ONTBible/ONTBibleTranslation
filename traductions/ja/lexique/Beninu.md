@@ -15,7 +15,7 @@
 
 十七人の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）が、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の民とともに、書面で誓います。Bənīnū（ベ˘ニーヌー）はその十七番目です（*ネヘミヤ記* 10:14 (10:13)）。彼のすぐ後から、民の長たちの一覧が始まります。
 
-彼の節では、三つの短い名が、説明もなく続きます。[[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]]（ホーディッヤー）、[[Bani-second-du-nom-sur-les-marches|Bānī]]（バーニー）、Bənīnū（ベ˘ニーヌー）。聖書で彼と同じ名を持つ人は、ほかにいません。
+彼の節では、三つの短い名が、説明もなく続きます。[[Hodiyyah-Lewi-nomme-avec-Beninu|HōdiYYāh]]（ホーディッヤー）、[[Bani-second-du-nom-sur-les-marches|Bānī]]（バーニー）、Bənīnū（ベ˘ニーヌー）。聖書で彼と同じ名を持つ人は、ほかにいません。
 
 ## どうして分かるのか
 
@@ -25,3 +25,5 @@
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

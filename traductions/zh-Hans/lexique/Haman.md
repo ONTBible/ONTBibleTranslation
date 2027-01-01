@@ -46,3 +46,5 @@ Hāmān（哈¯玛¯恩）从宴会上出来，心里高兴，却看见 [[Mordek
 ## Source
 
 2001 · הָמָן
+
+Nature : personne

@@ -30,3 +30,5 @@ Die beiden anderen Königreiche: [[ʾArarat|ʾĂřāřāt]] und [[ʾAshkenaz|ʾA
 ## Source
 
 4508 · מִנִּי
+
+Nature : peuple · lieu

@@ -16,11 +16,11 @@
 
 Sie leben im Süden, in der Nähe der [[Pelishtim|Pəlishtīm]]. Eines Tages verwüsten Plünderer aus [[ʿAmaleq|ʿĂmāléq]] „*den Süden der Kəřéthī*“ (*1. Samuel* 30:14).
 
-[[Tsefanyah|Tsəfanyāh]] nennt sie zusammen mit der Küste: „*Wehe den Bewohnern am Ufer des Meeres, dem Volk der Kəřéthīm!*“ (*Zefanja* 2:5). [[Yeḥezqeʾl|Yəḥèzqéʾl]] spielt mit ihrem Namen: *hikhřattī ʾèth Kəřéthīm*, „ich werde die Kəřéthīm ausrotten“ (*Ezechiel* 25:16). Zweimal hört man dieselben Buchstaben.
+[[Tsefanyah|TsəfanYāh]] nennt sie zusammen mit der Küste: „*Wehe den Bewohnern am Ufer des Meeres, dem Volk der Kəřéthīm!*“ (*Zefanja* 2:5). [[Yeḥezqeʾl|YəḥèzqÉʾl]] spielt mit ihrem Namen: *hikhřattī ʾèth Kəřéthīm*, „ich werde die Kəřéthīm ausrotten“ (*Ezechiel* 25:16). Zweimal hört man dieselben Buchstaben.
 
 ## Die Leibwache von Dāwid
 
-Und doch ==sind sie es, die den König bewachen==. Zusammen mit den [[Peleti|Pəléthī]] bilden sie seine persönliche Truppe, unter dem Befehl von [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] (*2. Samuel* 8:18; *1. Chronik* 18:17).
+Und doch ==sind sie es, die den König bewachen==. Zusammen mit den [[Peleti|Pəléthī]] bilden sie seine persönliche Truppe, unter dem Befehl von [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] (*2. Samuel* 8:18; *1. Chronik* 18:17).
 
 [[Dawid|Dāwid]] hatte bei den [[Pelishtim|Pəlishtīm]] gelebt, als er auf der Flucht war. Dort kann er sie kennengelernt haben. Als sein Sohn [[ʾAvshalom|ʾAvshālōm]] ihn aus [[Yerushalayim|Yəřūshālayim]] vertreibt, gehen sie mit ihm (*2. Samuel* 15:18). Und an dem Tag, an dem [[Shelomoh|Shəlomoh]] König wird, gehören sie zu denen, die ihn auf das Maultier des Königs setzen und ihn begleiten (*1. Könige* 1:38).
 
@@ -34,3 +34,5 @@ Und doch ==sind sie es, die den König bewachen==. Zusammen mit den [[Peleti|Pə
 ## Source
 
 3774 · כְּרֵתִי
+
+Nature : peuple

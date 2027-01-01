@@ -10,7 +10,7 @@
 
 Im Tempel sitzen Taubenhändler. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu ihnen: „*Macht* mē *das Haus meines Vaters zu einem Haus des Handels*“ (*Johannes* 2:16). Das kleine Wort (*mē* / μή) bedeutet „nicht“. Man verwendet es, um zu verbieten, zu bitten und zu warnen.
 
-Bei einem Befehl in der Gegenwart verlangt es gewöhnlich, mit etwas aufzuhören, das schon begonnen hat. So spricht ein **malʾākh** zu [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], den die Angst gepackt hat: „*Fürchte dich* mē“ (*Lukas* 1:13).
+Bei einem Befehl in der Gegenwart verlangt es gewöhnlich, mit etwas aufzuhören, das schon begonnen hat. So spricht ein **malʾākh** zu [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], den die Angst gepackt hat: „*Fürchte dich* mē“ (*Lukas* 1:13).
 
 ### Zwei Arten, Nein zu sagen
 

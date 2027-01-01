@@ -22,7 +22,7 @@
 
 ## 惹恼总督的婚事
 
-他的一个孙子娶了 [[Sanvallat]]（萨恩瓦勒拉特）的女儿，这个人当初讥笑过修城墙的人。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）不能容忍：“*我把他从我这里赶走了*”（*尼希米记* 13:28）。ʾÈlyāshīv（艾勒雅¯席¯弗）怎么看这件事，这一节没有说。
+他的一个孙子娶了 [[Sanvallat]]（萨恩瓦勒拉特）的女儿，这个人当初讥笑过修城墙的人。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）不能容忍：“*我把他从我这里赶走了*”（*尼希米记* 13:28）。ʾÈlyāshīv（艾勒雅¯席¯弗）怎么看这件事，这一节没有说。
 
 ## 另见
 
@@ -37,7 +37,7 @@
 - [[ʾElyashiv-de-la-famille-de-Zattuʾ|Zattūʾ（扎特图¯′）家族的 ʾÈlyāshīv（艾勒雅¯席¯弗）]]
 - [[ʾElyashiv-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾÈlyāshīv（艾勒雅¯席¯弗）]]
 - [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv（艾勒雅¯席¯弗），娶了外族女人的歌手]]
-- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlyōʿénay（艾勒约¯蔼纳伊）的儿子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv（艾勒雅¯席¯弗），ʾÈlYōʿénay（艾勒约¯蔼纳伊）的儿子]]
 - [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv（艾勒雅¯席¯弗），负责库房的 kohén（科亥恩）]]
 - [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv（艾勒雅¯席¯弗），第十一班的 kohén（科亥恩）]]
 - [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv（艾勒雅¯席¯弗），Yəhōḥānān（耶荷¯海¯纳¯恩）的父亲]]
@@ -54,3 +54,5 @@
 — · אֶלְיָשִׁיב
 
 叫这个名字的不止一个人；编号 475 是他们共用的。
+
+Nature : personne

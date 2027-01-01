@@ -32,3 +32,5 @@ Die Nachbarstädte: [[ʾOno|ʾŌnō]], [[Tsevoʿim|Tsəvoʿīm]]. Der, der [[Lod
 ## Source
 
 2307 · חָדִיד
+
+Nature : lieu

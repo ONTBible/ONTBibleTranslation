@@ -17,7 +17,7 @@
 
 Estas montañas se alzan a oriente del mar Muerto, frente a [[Yeriḥo|Yəřīḥō]]. El monte [[Nevo|Nəvō]] forma parte de ellas.
 
-[[Yisraʾel|Yisřāʾél]] acampa allí al final de su camino, justo antes de bajar a la llanura del [[Yarden|Yařdén]] (*Números* 33:47-48). **YHWH** le dice a [[Mosheh|Moshèh]]: «*Sube a esta montaña de los ʿĂvāřīm y mira el país que di a los hijos de [[Yisraʾel|Yisřāʾél]]*» (*Números* 27:12). Lo verá, y luego morirá, como su hermano [[ʾAharon|ʾAhăřon]] (*Números* 27:13).
+[[Yisraʾel|YisřāʾÉl]] acampa allí al final de su camino, justo antes de bajar a la llanura del [[Yarden|Yařdén]] (*Números* 33:47-48). **YHWH** le dice a [[Mosheh|Moshèh]]: «*Sube a esta montaña de los ʿĂvāřīm y mira el país que di a los hijos de [[Yisraʾel|YisřāʾÉl]]*» (*Números* 27:12). Lo verá, y luego morirá, como su hermano [[ʾAharon|ʾAhăřon]] (*Números* 27:13).
 
 «*Verás el país frente a ti, pero no entrarás en él*» (*Deuteronomio* 32:52).
 
@@ -36,3 +36,5 @@ La cumbre: [[Nevo|Nəvō]]. El que sube a ella: [[Mosheh|Moshèh]]. El país: [[
 ## Source
 
 5682 · עֲבָרִים
+
+Nature : lieu

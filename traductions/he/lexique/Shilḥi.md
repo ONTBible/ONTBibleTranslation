@@ -30,3 +30,5 @@
 ## Source
 
 7977 · שִׁלְחִי
+
+Nature : personne

@@ -22,7 +22,7 @@ The sentence goes on: “*and he fathered [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUz
 
 His house: [[ʾEḥud|ʾÉḥūd]], perhaps his father.
 
-Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
+Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## The same name
 
@@ -44,3 +44,5 @@ Three other people bear it.
 — · גֵּרָא
 
 Several people bear this name; the number 1617 belongs to all of them.
+
+Nature : personne

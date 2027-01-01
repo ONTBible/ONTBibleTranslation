@@ -12,7 +12,7 @@
 
 ## 是一个人，还是一个支派？
 
-一支队伍走在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）修好的城墙上。在首领后面，这一节列出“[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（耶胡¯达¯°）*，和 Binyāmin（比恩雅¯米恩），和 [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（舍玛鄂雅¯°），和 [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]*（易尔默雅¯°）”（*尼希米记* 12:34）。[[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]]（舍玛鄂雅¯°）和 [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]（易尔默雅¯°）是人名。但 [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（耶胡¯达¯°）和 Binyāmin（比恩雅¯米恩）也是住在城里的两个支派的名字。这里说的是两个人，还是这两个支派的人？两种读法，文本都留着。而且名字和这一幕正合：从中听得见 *yāmīn*（雅¯米¯恩），右边，这支队伍也正是“*往右边*”走的（*尼希米记* 12:31）。
+一支队伍走在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）修好的城墙上。在首领后面，这一节列出“[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（耶胡¯达¯°）*，和 Binyāmin（比恩雅¯米恩），和 [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（舍玛鄂雅¯°），和 [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]*（易尔默雅¯°）”（*尼希米记* 12:34）。[[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]]（舍玛鄂雅¯°）和 [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]（易尔默雅¯°）是人名。但 [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]（耶胡¯达¯°）和 Binyāmin（比恩雅¯米恩）也是住在城里的两个支派的名字。这里说的是两个人，还是这两个支派的人？两种读法，文本都留着。而且名字和这一幕正合：从中听得见 *yāmīn*（雅¯米¯恩），右边，这支队伍也正是“*往右边*”走的（*尼希米记* 12:31）。
 
 ## 同名的人
 
@@ -34,3 +34,5 @@
 — · בִּנְיָמִן
 
 叫这个名字的不止一个人；编号 1144 是他们共用的。
+
+Nature : personne · peuple

@@ -1,4 +1,4 @@
-# Ḥănanyāh, Sohn von Hémān
+# ḤănanYāh, Sohn von Hémān
 
 ## Aussprache
 
@@ -10,37 +10,37 @@
 
 ## Der **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) bedeutet „**YHWH** hat seine Gunst gezeigt“.
+(*ḤănanYāh* / חֲנַנְיָה) bedeutet „**YHWH** hat seine Gunst gezeigt“.
 
 ## Vierzehn Söhne und drei Töchter
 
-„*Und **ʾĔlohīm** gab [[Heman-le-chanteur|Hémān]] vierzehn Söhne und drei Töchter*“ (*1. Chronik* 25:5). Ḥănanyāh ist der sechste der Söhne. Die Töchter werden nicht mit Namen genannt. Der nächste Vers sagt, dass alle im Haus von **YHWH** singen, geleitet von ihrem Vater [[Heman-le-chanteur|Hémān]]. Ob auch die Töchter singen, sagt der Text nicht. Ḥănanyāh bekommt durch das Los die sechzehnte Dienstabteilung. Dort steht sein Name in der Langform, Ḥănanyāhū (*1. Chronik* 25:23).
+„*Und **ʾĔlohīm** gab [[Heman-le-chanteur|Hémān]] vierzehn Söhne und drei Töchter*“ (*1. Chronik* 25:5). ḤănanYāh ist der sechste der Söhne. Die Töchter werden nicht mit Namen genannt. Der nächste Vers sagt, dass alle im Haus von **YHWH** singen, geleitet von ihrem Vater [[Heman-le-chanteur|Hémān]]. Ob auch die Töchter singen, sagt der Text nicht. ḤănanYāh bekommt durch das Los die sechzehnte Dienstabteilung. Dort steht sein Name in der Langform, ḤănanYāhū (*1. Chronik* 25:23).
 
 ## Siehe auch
 
 Das Haus: [[Heman-le-chanteur|Hémān]], der Vater.
 
-Die Brüder: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
+Die Brüder: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
 
 ## Derselbe Name
 
 Fünfzehn weitere Personen tragen ihn.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh von Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh aus der Familie von Bévay]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh aus der Familie von Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, Gefährte von Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, Sohn von Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, Sohn von Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, Sohn von Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, Sohn von ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, Großvater von Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, Trompeter beim Fest]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, der kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, der Salbenmacher]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař der Festung]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh von Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh von Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh aus der Familie von Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh aus der Familie von YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, Gefährte von DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, Sohn von ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, Sohn von Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, Sohn von Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, Sohn von ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, Großvater von Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, Trompeter beim Fest]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, der kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, der Salbenmacher]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař der Festung]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh von Shappīřāʾ]]
 
 ## Woher wir das wissen
 
@@ -53,3 +53,5 @@ Fünfzehn weitere Personen tragen ihn.
 — · חֲנַנְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2608 gehört ihnen allen.
+
+Nature : personne

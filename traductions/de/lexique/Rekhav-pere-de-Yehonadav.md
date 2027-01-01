@@ -28,7 +28,7 @@ Eine Liste in *1. Chronik* geht weiter zurück. Sie nennt Familien von Schreiber
 
 Unter [[Yehoyaqim|Yəhōyāqīm]], dem **mèlèkh** von [[Yehudah|Yəhūdāh]], dringt das Heer von [[Bavel|Bāvèl]] in das Land ein. Die Řékhāvīm verlassen ihre Zelte und flüchten nach [[Yerushalayim|Yəřūshālayim]].
 
-[[Yirmeyahu|Yiřməyāhū]] lässt sie in einen Raum des Hauses von **YHWH** kommen. [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] ist da, mit seinen Brüdern, seinen Söhnen und der ganzen Familie. Man stellt Krüge voll Wein und Becher vor sie hin. „*Trinkt Wein!*“ (*Jeremia* 35:5).
+[[Yirmeyahu|YiřməYāhū]] lässt sie in einen Raum des Hauses von **YHWH** kommen. [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]] ist da, mit seinen Brüdern, seinen Söhnen und der ganzen Familie. Man stellt Krüge voll Wein und Becher vor sie hin. „*Trinkt Wein!*“ (*Jeremia* 35:5).
 
 ==Sie weigern sich.== Ihr Vorfahr [[Yehonadav|Yōnādāv]], Sohn von Řékhāv, hat ihnen den Wein, die Häuser und die Felder verboten. Sie haben ihm gehorcht, Männer, Frauen und Kinder. Da stellt **YHWH** ihre Treue [[Yehudah|Yəhūdāh]] als Beispiel hin: Sie hören auf einen Mann, der seit langem tot ist, und das Volk hört nicht auf **YHWH**, der noch zu ihm spricht (*Jeremia* 35:14-16).
 
@@ -43,7 +43,7 @@ Der Sohn: [[Yehonadav|Yəhōnādāv]].
 Zwei weitere Personen tragen ihn.
 
 - [[Rekhav-fils-de-Rimmon|Řékhāv, Sohn von Řimmōn]]
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv, Vater von Malkiyyāh]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv, Vater von MalkiYYāh]]
 
 ## Woher wir das wissen
 
@@ -56,3 +56,5 @@ Zwei weitere Personen tragen ihn.
 — · רֵכָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7394 gehört ihnen allen.
+
+Nature : personne

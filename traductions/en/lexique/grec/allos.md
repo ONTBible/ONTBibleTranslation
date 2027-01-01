@@ -20,7 +20,7 @@ Greek likes to repeat the word where English says “one… another”. [[Yeshua
 
 ### The Hebrew: “another”, or “one” and “one”
 
-The Septuagint, the Greek translation of the Hebrew Bible, gives 34 uses to compare. Half of them translate (*ʾaḥér* / אַחֵר | *allos* / ἄλλος), “another”. [[Shemuʾel|Shəmūʾél]] announces to [[Shaʾul-fils-de-Qish|Shāʾūl]] that the **Řūaḥ** of **YHWH** will seize him, and that he will be changed “*into an* **ʾīsh** ʾaḥér” (*1 Samuel* 10:6).
+The Septuagint, the Greek translation of the Hebrew Bible, gives 34 uses to compare. Half of them translate (*ʾaḥér* / אַחֵר | *allos* / ἄλλος), “another”. [[Shemuʾel|ShəmūʾÉl]] announces to [[Shaʾul-fils-de-Qish|Shāʾūl]] that the **Řūaḥ** of **YHWH** will seize him, and that he will be changed “*into an* **ʾīsh** ʾaḥér” (*1 Samuel* 10:6).
 
 Nine times, the Hebrew has (**ʾèḥād** / אֶחָד | *allos* / ἄλλος), “one”. ==To say “the one and the other”, Hebrew can say “one” and again “one”.== Speaking of two bulls, it writes twice “*the bull, the* **ʾèḥād**” (*1 Kings* 18:23).
 

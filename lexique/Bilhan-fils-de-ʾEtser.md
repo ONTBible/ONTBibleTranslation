@@ -15,7 +15,7 @@
 
 Bilhān ouvre la liste des trois fils de [[ʾEtser|ʾÉtsèř]] (*Genèse* 36:27). Sa famille est du peuple des [[Ḥorim|Ḥořī]]. *1 Chroniques* 1:42 le nomme aussi en premier.
 
-Son nom ressemble à celui de [[Bilhah|Bilhāh]], la servante de [[Raḥel|Řāḥél]], dans la maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. En [[Yisraʾel|Yisřāʾél]], un petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] s'appellera [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Rien ne relie ces personnes entre elles.
+Son nom ressemble à celui de [[Bilhah|Bilhāh]], la servante de [[Raḥel|Řāḥél]], dans la maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. En [[Yisraʾel|YisřāʾÉl]], un petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] s'appellera [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Rien ne relie ces personnes entre elles.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Ses frères : [[Zaʿawan|Zaʿăwān]] et [[Yaʿaqan|Yaʿăqān]].
 
 Une autre personne le porte.
 
-- [[Bilhan-fils-de-Yediʿaʾel|Bilhān, fils de Yədīʿăʾél]]
+- [[Bilhan-fils-de-Yediʿaʾel|Bilhān, fils de YədīʿăʾÉl]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · בִּלְהָן
 
 Plusieurs personnes portent ce nom ; le numéro 1092 est le leur à toutes.
+
+Nature : personne

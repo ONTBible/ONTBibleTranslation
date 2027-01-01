@@ -39,3 +39,5 @@ The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾ�
 ## Source
 
 8134 · שִׁנְאָב
+
+Nature : personne

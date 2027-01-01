@@ -42,3 +42,5 @@
 ## Source
 
 966 · בֶּזֶק
+
+Nature : lieu

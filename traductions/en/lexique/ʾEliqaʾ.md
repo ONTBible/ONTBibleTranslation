@@ -26,3 +26,5 @@ The other list of these fighters, in the first book of *Chronicles*, names [[Sha
 ## Source
 
 470 · אֱלִיקָא
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿUzzīʾél, Sohn von Hémān
+# ʿUzzīʾÉl, Sohn von Hémān
 
 ## Aussprache
 
@@ -11,27 +11,27 @@
 
 ## Der **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) bedeutet „meine Kraft ist **ʾÉl**“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
-## ʿUzzīʾél oder ʿĂzařʾél?
+## ʿUzzīʾÉl oder ʿĂzařʾÉl?
 
-ʿUzzīʾél ist der dritte Sohn von [[Heman-le-chanteur|Hémān]] (*1. Chronik* 25:4). Aber bei der Auslosung wird sein Name nicht gezogen. Stattdessen fällt die elfte Dienstabteilung auf einen ʿĂzařʾél, von dem noch nicht die Rede war (*1. Chronik* 25:18). Alle anderen Söhne von [[Heman-le-chanteur|Hémān]] sind da. Man nimmt also an, dass es derselbe Mann ist. Die beiden Namen ähneln sich. Der eine sagt „meine Kraft“, der andere sagt „hat geholfen“. Der Text erklärt den Unterschied nicht.
+ʿUzzīʾÉl ist der dritte Sohn von [[Heman-le-chanteur|Hémān]] (*1. Chronik* 25:4). Aber bei der Auslosung wird sein Name nicht gezogen. Stattdessen fällt die elfte Dienstabteilung auf einen ʿĂzařʾÉl, von dem noch nicht die Rede war (*1. Chronik* 25:18). Alle anderen Söhne von [[Heman-le-chanteur|Hémān]] sind da. Man nimmt also an, dass es derselbe Mann ist. Die beiden Namen ähneln sich. Der eine sagt „meine Kraft“, der andere sagt „hat geholfen“. Der Text erklärt den Unterschied nicht.
 
 ## Siehe auch
 
 Das Haus: [[Heman-le-chanteur|Hémān]], der Vater.
 
-Die Brüder: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
+Die Brüder: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]], [[Hotir|Hōthīř]] und andere.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, Nachkomme von Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, Sohn von Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, Sohn von Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, Sohn von Yishʿī]]
-- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél, Sohn von Ḥařhăyāh]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, Nachkomme von Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, Sohn von Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, Sohn von Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, Sohn von Yishʿī]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾÉl, Sohn von ḤařhăYāh]]
 
 ## Woher wir das wissen
 
@@ -44,3 +44,5 @@ Fünf weitere Personen tragen ihn.
 — · עֻזִּיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 5816 gehört ihnen allen.
+
+Nature : personne

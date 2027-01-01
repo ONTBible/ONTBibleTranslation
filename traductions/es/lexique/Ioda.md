@@ -29,3 +29,5 @@ Su hijo: [[Iosekh|Iōsēkh]].
 G2455 · Ἰωδά
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰωδά.
+
+Nature : personne

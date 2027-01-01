@@ -32,3 +32,5 @@ Ses enfants : [[Yeter-fils-de-Yadaʿ|Yèthèř]] et [[Yonatan-fils-de-Yadaʿ|Yō
 ## Source
 
 3047 · יָדָע
+
+Nature : personne

@@ -12,7 +12,7 @@ Zwei Männer bauen. Der eine wählt den Felsen, der andere stellt sein Haus „*
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspricht es immer (*ḥōl* / חוֹל | *ammos* / ἄμμος), an allen 18 verglichenen Stellen. Und dieser Sand dient vor allem dazu, ==zu sagen, was sich nicht zählen lässt==. **YHWH** verspricht [[ʾAvraham|ʾAvřāhām]] einen **zèřaʿ** „*wie der Sand am Ufer des Meeres*“ (*Genesis* 22:17).
 
-Im Griechischen kehrt das Bild wieder. Der Hebräerbrief nimmt es für die Kinder auf, die von einem einzigen Mann abstammen (*Hebräer* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]], der es umdreht: Auch wenn [[Yisraʾel|Yisřāʾél]] zahlreich ist „*wie der* ammos *des Meeres*“, ist es ein Rest, der gerettet wird (*Römer* 9:27). Und in der Offenbarung ist es ein feindliches Heer, das diese Zahl hat (*Offenbarung* 20:8).
+Im Griechischen kehrt das Bild wieder. Der Hebräerbrief nimmt es für die Kinder auf, die von einem einzigen Mann abstammen (*Hebräer* 11:12). [[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]], der es umdreht: Auch wenn [[Yisraʾel|YisřāʾÉl]] zahlreich ist „*wie der* ammos *des Meeres*“, ist es ein Rest, der gerettet wird (*Römer* 9:27). Und in der Offenbarung ist es ein feindliches Heer, das diese Zahl hat (*Offenbarung* 20:8).
 
 ## Woher wir das wissen
 

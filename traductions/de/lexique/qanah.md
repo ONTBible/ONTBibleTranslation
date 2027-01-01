@@ -9,7 +9,7 @@
 
 ## Siebzehn Silberstücke
 
-[[Yerushalayim|Yəřūshālayim]] wird belagert, und der König hat [[Yirmeyahu|Yiřməyāhū]] einsperren lassen. Da kommt ein Vetter zu Besuch und bietet ihm ein Feld an. [[Yirmeyahu|Yiřməyāhū]] kauft es. Er wiegt das Silber ab, siebzehn Stücke, er unterschreibt, er holt Zeugen dazu (*Jeremia* 32:9-10).
+[[Yerushalayim|Yəřūshālayim]] wird belagert, und der König hat [[Yirmeyahu|YiřməYāhū]] einsperren lassen. Da kommt ein Vetter zu Besuch und bietet ihm ein Feld an. [[Yirmeyahu|YiřməYāhū]] kauft es. Er wiegt das Silber ab, siebzehn Stücke, er unterschreibt, er holt Zeugen dazu (*Jeremia* 32:9-10).
 
 Das Verb ist *qānāh* (קָנָה): ==erwerben, kaufen==. Es gehört auf den Markt. Man *qānāh* ein Feld, ein Rind, einen Tontopf. Sogar die Weisheit: „*Erwirb die* **ḥokhmāh**“ (*Sprichwörter* 4:7).
 
@@ -37,7 +37,7 @@ Die ONT behält beide Bedeutungen. ==Er hat es gemacht, und es gehört ihm.==
 
 ## Das Rind weiß, wohin es gehört
 
-Fast ganz am Anfang des Buches Jesaja steht dieses Wort: „*Das Rind kennt seinen* qonéh, *und der Esel die Krippe seines Herrn. [[Yisraʾel|Yisřāʾél]] kennt nicht*“ (*Jesaja* 1:3).
+Fast ganz am Anfang des Buches Jesaja steht dieses Wort: „*Das Rind kennt seinen* qonéh, *und der Esel die Krippe seines Herrn. [[Yisraʾel|YisřāʾÉl]] kennt nicht*“ (*Jesaja* 1:3).
 
 Das Rind hat die Gelehrten nicht gelesen. ==Es weiß, wem es gehört und wer es füttert.==
 

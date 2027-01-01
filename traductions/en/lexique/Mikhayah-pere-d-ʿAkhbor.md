@@ -1,4 +1,4 @@
-# Mīkhāyāh, father of ʿAkhbōř
+# MīkhāYāh, father of ʿAkhbōř
 
 ## Pronunciation
 
@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Mīkhāyāh* / מִיכָיָה). The name is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
+(*MīkhāYāh* / מִיכָיָה). The name is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
 
 ## One name, two spellings
 
-Mīkhāyāh appears behind his son [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], one of the five men sent to [[Ḥuldah|Ḥuldāh]] by [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Kings* 22:12).
+MīkhāYāh appears behind his son [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], one of the five men sent to [[Ḥuldah|Ḥuldāh]] by [[Yoʾshiyyahu|YoʾshiYYāhū]] (*2 Kings* 22:12).
 
 The book of *Chronicles* shortens his name to Mīkhāh, and it calls his son [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]] (*2 Chronicles* 34:20). Mīkhāh is the same question, without the name of **YHWH** written at the end. Of the father, we know nothing more: neither his city nor his trade.
 
@@ -25,7 +25,7 @@ Son: [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]].
 
 One other person bears it.
 
-- [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh, trumpet player at the celebration]]
+- [[Mikhayah-joueur-de-trompette-à-la-fête|MīkhāYāh, trumpet player at the celebration]]
 
 ## How we know this
 
@@ -39,3 +39,5 @@ One other person bears it.
 — · מִיכָיָה
 
 Several people bear this name; the number 4320 belongs to all of them.
+
+Nature : personne

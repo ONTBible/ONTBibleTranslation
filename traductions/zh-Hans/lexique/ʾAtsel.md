@@ -27,7 +27,7 @@
 
 兄弟：[[Rafah-fils-de-Binʿaʾ|Řāfāh]]（喇¯法¯°）和 [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]]（艾勒亚¯萨¯°）。
 
-儿女：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|Shəʿařyāh]]（舍亚尔雅¯°）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
+儿女：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（亚兹哩¯喀¯姆）、[[Bokhru|Bokhřū]]（博赫噜¯）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Sheʿaryah|ShəʿařYāh]]（舍亚尔雅¯°）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（俄瓦德雅¯°）和 [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（海¯纳¯恩）。
 
 ## 我们从哪里知道
 
@@ -40,3 +40,5 @@
 — · אָצֵל
 
 编号 682 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。
+
+Nature : personne

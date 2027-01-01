@@ -1,4 +1,4 @@
-# Yəʿūʾél
+# YəʿūʾÉl
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Yəʿūʾél* / יְעוּאֵל). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf **ʾÉl**, einen Namen Gottes.
+(*YəʿūʾÉl* / יְעוּאֵל). Man weiß nicht genau, was dieser Name bedeutet. Er endet auf **ʾÉl**, einen Namen Gottes.
 
 ## Sechshundertneunzig Personen
 
-Yəʿūʾél ist ein Familienoberhaupt aus dem Stamm [[Yehudah|Yəhūdāh]]. Er stammt von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] ab, einem der beiden Zwillinge, die [[Tamar-belle-fille-de-Yehudah|Tāmāř]] [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] geboren hatte. Der andere Zwilling ist [[Perets-fils-de-Yehudah|Pèřèts]], und dessen Nachkommen werden zwei Verse weiter oben genannt.
+YəʿūʾÉl ist ein Familienoberhaupt aus dem Stamm [[Yehudah|Yəhūdāh]]. Er stammt von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] ab, einem der beiden Zwillinge, die [[Tamar-belle-fille-de-Yehudah|Tāmāř]] [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] geboren hatte. Der andere Zwilling ist [[Perets-fils-de-Yehudah|Pèřèts]], und dessen Nachkommen werden zwei Verse weiter oben genannt.
 
-Nach der Rückkehr aus [[Bavel|Bāvèl]] lassen sich Yəʿūʾél und die Seinen in [[Yerushalayim|Yəřūshālayim]] nieder: „*und ihre Brüder, sechshundertneunzig*“ (*1. Chronik* 9:6). Dem Text genügt ein einziger Name für diese ganze Gruppe.
+Nach der Rückkehr aus [[Bavel|Bāvèl]] lassen sich YəʿūʾÉl und die Seinen in [[Yerushalayim|Yəřūshālayim]] nieder: „*und ihre Brüder, sechshundertneunzig*“ (*1. Chronik* 9:6). Dem Text genügt ein einziger Name für diese ganze Gruppe.
 
 ## Woher wir das wissen
 
@@ -28,3 +28,5 @@ Nach der Rückkehr aus [[Bavel|Bāvèl]] lassen sich Yəʿūʾél und die Seinen
 ## Source
 
 3262 · יְעוּאֵל
+
+Nature : personne

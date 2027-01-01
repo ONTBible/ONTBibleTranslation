@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · בֻּקִּי
 
 Mehrere Personen tragen diesen Namen; die Nummer 1231 gehört ihnen allen.
+
+Nature : personne

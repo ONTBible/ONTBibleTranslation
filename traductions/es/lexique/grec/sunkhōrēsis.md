@@ -13,7 +13,7 @@
 
 En Alejandría se depositaba en el tribunal un acuerdo escrito entre dos personas. Se llamaba (*sunkhōrēsis* / συγχώρησις): lo que uno cede, lo que uno concede. El nombre viene del verbo *sunkhōreō*, ceder. Tomó también el sentido de perdón.
 
-[[ʾadam|ʾĀdām]] pidió ese perdón al dejar el Jardín. Los **malʾākhīm** lo pidieron para él a su muerte. Entonces [[Mikhaʾel|Mīkhāʾél]] se lo lleva al Jardín, como **ʾĔlohīm** había dicho, «*para la* sunkhōrēsis de [[ʾadam|ʾĀdām]]» (*Apocalipsis de Moisés*, capítulo 37).
+[[ʾadam|ʾĀdām]] pidió ese perdón al dejar el Jardín. Los **malʾākhīm** lo pidieron para él a su muerte. Entonces [[Mikhaʾel|MīkhāʾÉl]] se lo lleva al Jardín, como **ʾĔlohīm** había dicho, «*para la* sunkhōrēsis de [[ʾadam|ʾĀdām]]» (*Apocalipsis de Moisés*, capítulo 37).
 
 ## Cómo lo sabemos
 

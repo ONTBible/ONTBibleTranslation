@@ -23,3 +23,5 @@ Bésay（贝萨伊）的家族在圣殿供职，从 [[Bavel|Bāvèl]]（巴¯苇
 ## Source
 
 1153 · בֵּסַי
+
+Nature : personne

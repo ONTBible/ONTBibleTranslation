@@ -1,4 +1,4 @@
-# Yəhōḥānān, son of Məshèlèmyāhū
+# Yəhōḥānān, son of MəshèlèmYāhū
 
 ## Pronunciation
 
@@ -15,26 +15,26 @@
 
 ## Small and great in the same draw
 
-To give the gates to the families, lots are cast “*for the small as for the great*”, house by house (*1 Chronicles* 26:13). The house of [[Meshelemyahu|Məshèlèmyāhū]] has eighteen men, and Yəhōḥānān is his sixth son (*1 Chronicles* 26:3). That of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] has sixty-two. This changes nothing in the draw. The small house gets the east, the most guarded side.
+To give the gates to the families, lots are cast “*for the small as for the great*”, house by house (*1 Chronicles* 26:13). The house of [[Meshelemyahu|MəshèlèmYāhū]] has eighteen men, and Yəhōḥānān is his sixth son (*1 Chronicles* 26:3). That of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] has sixty-two. This changes nothing in the draw. The small house gets the east, the most guarded side.
 
 ## See also
 
-House: [[Meshelemyahu|Məshèlèmyāhū]], the father.
+House: [[Meshelemyahu|MəshèlèmYāhū]], the father.
 
-Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[Yatniʾel|Yathnīʾél]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+Brothers: [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl]], [[Zevadyahu-fils-de-Meshelemyahu|ZəvadYāhū]], [[Yatniʾel|YathnīʾÉl]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]] and [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlYəhōʿénay]].
 
 ## The same name
 
 Eight other people bear it.
 
-- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařYāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
-- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of Tōviyyāh]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of TōviYYāh]]
 - [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, present at the celebration of the wall]]
-- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of Yishmāʿéʾl]]
-- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařyāhū]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, father of YishmāʿÉʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Eight other people bear it.
 — · יְהוֹחָנָן
 
 Several people bear this name; the number 3076 belongs to all of them.
+
+Nature : personne

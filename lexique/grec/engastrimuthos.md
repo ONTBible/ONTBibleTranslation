@@ -28,7 +28,7 @@ Le **nāvīʾ** fait entendre la voix de l'*ʾōv* : « *ta voix sera, depuis l
 
 ### Ce que la langue laisse ouvert
 
-Dans le texte hébreu, l'*ʾōv* n'est jamais tout à fait la même chose. Il est en quelqu'un : « *un* **ʾīsh** *ou une* **ʾishshāh**, *quand il y aura en eux un* ʾōv » (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Lévitique* 20:27. Il est ce qu'on interroge : « *celui qui interroge un* ʾōv », *Deutéronome* 18:11. Il est la voix elle-même, chez *Yəshaʿyāhū*.
+Dans le texte hébreu, l'*ʾōv* n'est jamais tout à fait la même chose. Il est en quelqu'un : « *un* **ʾīsh** *ou une* **ʾishshāh**, *quand il y aura en eux un* ʾōv » (*kī yihyèh vāhèm ʾōv* / כִּי יִהְיֶה בָהֶם אוֹב), *Lévitique* 20:27. Il est ce qu'on interroge : « *celui qui interroge un* ʾōv », *Deutéronome* 18:11. Il est la voix elle-même, chez *YəshaʿYāhū*.
 
 ==Le mot hésite entre l'esprit, la personne et la pratique==, et le texte ne fixe pas l'un des trois. Le grec, lui, penche presque toujours vers la personne, et vers la manière dont sa voix sort. Une fois pourtant il glisse à son tour : « *devine-moi par l'*engastrimuthos », dit Shāʾūl à la femme (*1 Samuel* 28:8), et le mot désigne là ce qui parle en elle.
 

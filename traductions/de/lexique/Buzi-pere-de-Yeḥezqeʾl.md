@@ -1,4 +1,4 @@
-# Būzī, Vater von Yəḥèzqéʾl
+# Būzī, Vater von YəḥèzqÉʾl
 
 ## Aussprache
 
@@ -12,13 +12,13 @@
 
 ## Ein Vater im Schatten des Sohnes
 
-Būzī wird nur einmal genannt, auf der ersten Seite des Buches von [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Das Wort von **YHWH** erreicht den Sohn fern von zu Hause, im Land der [[Kasdim|Kasdīm]], am Ufer des Flusses [[Kevar|Kəvāř]] (*Ezechiel* 1:3).
+Būzī wird nur einmal genannt, auf der ersten Seite des Buches von [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Das Wort von **YHWH** erreicht den Sohn fern von zu Hause, im Land der [[Kasdim|Kasdīm]], am Ufer des Flusses [[Kevar|Kəvāř]] (*Ezechiel* 1:3).
 
-Der Vers sagt: „[[Yeḥezqeʾl|Yəḥèzqéʾl]]*, Sohn von Būzī, der **kohén***“. Im Hebräischen kann das letzte Wort den Vater ebenso gut meinen wie den Sohn. Auf jeden Fall ist man **kohén** vom Vater zum Sohn: Wer im Heiligtum dient, hat dieses Amt von seiner Familie.
+Der Vers sagt: „[[Yeḥezqeʾl|YəḥèzqÉʾl]]*, Sohn von Būzī, der **kohén***“. Im Hebräischen kann das letzte Wort den Vater ebenso gut meinen wie den Sohn. Auf jeden Fall ist man **kohén** vom Vater zum Sohn: Wer im Heiligtum dient, hat dieses Amt von seiner Familie.
 
 ## Siehe auch
 
-Der Sohn: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+Der Sohn: [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Der Sohn: [[Yeḥezqeʾl|Yəḥèzqéʾl]].
 ## Source
 
 941 · בּוּזִי
+
+Nature : personne

@@ -39,3 +39,5 @@
 ## Source
 
 3810 · לֹא דְבָר
+
+Nature : lieu

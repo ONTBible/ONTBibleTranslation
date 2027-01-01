@@ -15,11 +15,11 @@
 
 ## ¿Un hombre, o los grandes?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige a 128 **kohănīm** en [[Yerushalayim|Yəřūshālayim]]. El versículo lo llama «*hijo de ha-Gədōlīm*» (*Nehemías* 11:14). Se puede ver ahí el nombre de su padre. También se puede traducir «hijo de los grandes»: un hombre nacido en una familia importante. El hebreo se escribe de la misma manera en los dos casos, y el texto no da ningún otro detalle.
+[[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]] dirige a 128 **kohănīm** en [[Yerushalayim|Yəřūshālayim]]. El versículo lo llama «*hijo de ha-Gədōlīm*» (*Nehemías* 11:14). Se puede ver ahí el nombre de su padre. También se puede traducir «hijo de los grandes»: un hombre nacido en una familia importante. El hebreo se escribe de la misma manera en los dos casos, y el texto no da ningún otro detalle.
 
 ## Ver también
 
-Su hijo: [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
+Su hijo: [[Zavdiʾel-fils-de-ha-Gedolim|ZavdīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Su hijo: [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]].
 — · הַגְּדוֹלִים
 
 El número 1419 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

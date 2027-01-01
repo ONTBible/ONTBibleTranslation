@@ -38,3 +38,5 @@
 ## Source
 
 5738 · עֶדֶר
+
+Nature : personne

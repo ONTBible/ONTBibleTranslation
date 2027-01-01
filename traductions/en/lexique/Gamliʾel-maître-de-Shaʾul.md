@@ -1,4 +1,4 @@
-# Gamlīʾél, master of Shāʾūl
+# GamlīʾÉl, master of Shāʾūl
 
 ## Pronunciation
 
@@ -9,29 +9,29 @@
 
 ## The **Shém**
 
-(*Gamlīʾél* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ). The Greek text writes this Hebrew name the Greek way. It means “reward of **ʾÉl**”. [[Gamliʾel-fils-de-Pedah-Tsur|Another Gamlīʾél]] lives in the time of the desert.
+(*GamlīʾÉl* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ). The Greek text writes this Hebrew name the Greek way. It means “reward of **ʾÉl**”. [[Gamliʾel-fils-de-Pedah-Tsur|Another GamlīʾÉl]] lives in the time of the desert.
 
 ## “Leave them alone”
 
-The envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stand before the great council of [[Yerushalayim|Yəřūshālayim]]. The judges are furious and want to kill them. Gamlīʾél stands up. He is a Pharisee, a teacher of the *tōřāh*, respected by all the people. He has the accused taken outside for a moment (*Acts of the Apostles* 5:34).
+The envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stand before the great council of [[Yerushalayim|Yəřūshālayim]]. The judges are furious and want to kill them. GamlīʾÉl stands up. He is a Pharisee, a teacher of the *tōřāh*, respected by all the people. He has the accused taken outside for a moment (*Acts of the Apostles* 5:34).
 
 He recalls two men who had drawn crowds after them, then who died, and their people scattered. If this matter comes from men, he says, it will fall by itself. “*If it comes from **ʾĔlohīm**, you will not be able to bring them down*” (*Acts of the Apostles* 5:39). The council listens to him: it has them beaten, then it releases them.
 
 ## At his feet
 
-Later, [[Shaʾul-de-Tarsos|Shāʾūl]] says that he was raised in [[Yerushalayim|Yəřūshālayim]] and taught “*at the feet of Gamlīʾél*” (*Acts of the Apostles* 22:3). The student sat on the ground, in front of the teacher.
+Later, [[Shaʾul-de-Tarsos|Shāʾūl]] says that he was raised in [[Yerushalayim|Yəřūshālayim]] and taught “*at the feet of GamlīʾÉl*” (*Acts of the Apostles* 22:3). The student sat on the ground, in front of the teacher.
 
 ## In Greek
 
 *gah-mah-lee-EHL* — the stress is on *EHL*.
 
-The Greek name is (*Gamaliēl* / Γαμαλιήλ). It has one vowel more than the Hebrew: an *a* slips in between the *m* and the *l*. The *ʾ* of (*Gamlīʾél* / גַּמְלִיאֵל) is no longer written, and *i* and *ē* follow each other. There is no Greek ending: the form is the same in *Acts of the Apostles* 5:34 and 22:3.
+The Greek name is (*Gamaliēl* / Γαμαλιήλ). It has one vowel more than the Hebrew: an *a* slips in between the *m* and the *l*. The *ʾ* of (*GamlīʾÉl* / גַּמְלִיאֵל) is no longer written, and *i* and *ē* follow each other. There is no Greek ending: the form is the same in *Acts of the Apostles* 5:34 and 22:3.
 
 ## The same name
 
 One other person bears it.
 
-- [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél, son of Pədāh-Tsūř]]
+- [[Gamliʾel-fils-de-Pedah-Tsur|GamlīʾÉl, son of Pədāh-Tsūř]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ One other person bears it.
 G1059 · Γαμαλιήλ
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

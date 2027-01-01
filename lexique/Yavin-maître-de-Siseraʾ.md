@@ -15,7 +15,7 @@
 
 Yāvīn est appelé le **mèlèkh**, le roi, de [[Kenaʿan|Kənaʿan]]. Il règne à [[Ḥatsor|Ḥātsōř]], une ville que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait pourtant brûlée, après avoir vaincu un autre [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Le nom se transmettait peut-être dans la famille royale. Le texte ne le dit pas.
 
-Il a neuf cents chars de fer, et il écrase [[Yisraʾel|Yisřāʾél]] pendant vingt ans (*Juges* 4:3).
+Il a neuf cents chars de fer, et il écrase [[Yisraʾel|YisřāʾÉl]] pendant vingt ans (*Juges* 4:3).
 
 ## Un roi qu'on ne voit pas
 
@@ -25,7 +25,7 @@ Il y a pourtant un détail important. Yāvīn est en **shālōm**, en paix, avec
 
 ## Peu à peu
 
-Ce jour-là, Yāvīn est abaissé. Il n'est pas encore détruit. La main de [[Yisraʾel|Yisřāʾél]] pèse de plus en plus sur lui, jusqu'à sa fin (*Juges* 4:24).
+Ce jour-là, Yāvīn est abaissé. Il n'est pas encore détruit. La main de [[Yisraʾel|YisřāʾÉl]] pèse de plus en plus sur lui, jusqu'à sa fin (*Juges* 4:24).
 
 Un psaume demande à **ʾĔlohīm** de traiter d'autres ennemis « *comme [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], comme Yāvīn, au torrent de [[Qishon|Qīshōn]]* » (*Psaumes* 83:10 (83:9)).
 
@@ -46,3 +46,5 @@ Une autre personne le porte.
 — · יָבִין
 
 Plusieurs personnes portent ce nom ; le numéro 2985 est le leur à toutes.
+
+Nature : personne

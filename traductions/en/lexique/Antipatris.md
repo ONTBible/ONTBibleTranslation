@@ -36,3 +36,5 @@ The one who built it: [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]. The tw
 ## Source
 
 G494 · Ἀντιπατρίς
+
+Nature : lieu

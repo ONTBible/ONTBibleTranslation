@@ -33,3 +33,5 @@ Ihre Städte: [[Tsor|Tsoř]] und [[Tsidon|Tsīdon]]. Die Insel gegenüber: [[Kup
 ## Source
 
 G5403 · Φοινίκη
+
+Nature : lieu

@@ -25,3 +25,5 @@ In *Nehemia* 7:48 schreibt man den Namen Shalmay. In *Esra* 2:46 stehen im Text 
 ## Source
 
 8014 · שַׁלְמָי
+
+Nature : personne

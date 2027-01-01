@@ -14,7 +14,7 @@
 
 Pīnon ist *ʾallūf*, Sippenoberhaupt in [[ʾEdom|ʾĔdōm]], der sechste einer Liste von elf (*Genesis* 36:41; *1. Chronik* 1:52).
 
-Viel später zieht [[Yisraʾel|Yisřāʾél]] aus [[Mitsrayim|Mitsřayim]] aus und geht um das Land [[ʾEdom|ʾĔdōm]] herum. Eine seiner Stationen heißt [[Punon|Pūnon]] (*Numeri* 33:42). Im Hebräischen unterscheiden sich die beiden Namen um einen Buchstaben. Die Sippe von Pīnon hat diesem Ort vielleicht ihren Namen gelassen oder den ihren von ihm bekommen.
+Viel später zieht [[Yisraʾel|YisřāʾÉl]] aus [[Mitsrayim|Mitsřayim]] aus und geht um das Land [[ʾEdom|ʾĔdōm]] herum. Eine seiner Stationen heißt [[Punon|Pūnon]] (*Numeri* 33:42). Im Hebräischen unterscheiden sich die beiden Namen um einen Buchstaben. Die Sippe von Pīnon hat diesem Ort vielleicht ihren Namen gelassen oder den ihren von ihm bekommen.
 
 ## Woher wir das wissen
 
@@ -25,3 +25,5 @@ Viel später zieht [[Yisraʾel|Yisřāʾél]] aus [[Mitsrayim|Mitsřayim]] aus u
 ## Source
 
 6373 · פִּינֹן
+
+Nature : personne

@@ -31,3 +31,5 @@ Sākhəyāh（萨¯活雅¯°）的名字排在 [[Yeʿuts|Yəʿūts]]（耶伍¯
 ## Source
 
 7634 · שָׂכְיָה
+
+Nature : personne

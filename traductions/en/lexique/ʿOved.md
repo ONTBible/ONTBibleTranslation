@@ -12,7 +12,7 @@
 
 (*ʿŌvéd* / עוֹבֵד) — the participle of *ʿāvad* (*ʿāvad* / עָבַד), ==to serve==. *ʿŌvéd*: ==the one who serves==. The verb goes from the work of the soil to the service of the sanctuary: the **ʾĀdām** is placed in the Garden ==to serve it and to keep it== (*Genesis* 2:15), and the sons of [[Lewi|Léwī]] do the service of the tent. From there, the dictionary of Brown, Driver and Briggs understands the name as “worshipper”.
 
-The text does not say whom he serves. Another name in the Bible says it in full: [[ʿOvadyāh]], the one who serves *Yāh*.
+The text does not say whom he serves. Another name in the Bible says it in full: [[ʿOvadYāh]], the one who serves *Yāh*.
 
 ## What the story does with it
 
@@ -49,9 +49,9 @@ His house: [[Boʿaz]] and [[Rut|Řūth]], [[Naʿomi|Noʿŏmī]] who carries him,
 Four other people bear it.
 
 - [[ʿOved-fils-d-ʾEflal|ʿŌvéd, son of ʾÈflāl]]
-- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of Shəmaʿyāh]]
+- [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd, son of ShəmaʿYāh]]
 - [[ʿOved-gibbor-de-Dawid|ʿŌvéd, gibbōř of Dāwid]]
-- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařyāhū]]
+- [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -66,3 +66,5 @@ G5601 · Ἰωβήδ
 G5601 · Ἰωβήλ
 
 Several people bear this name; the number 5744 belongs to all of them.
+
+Nature : personne

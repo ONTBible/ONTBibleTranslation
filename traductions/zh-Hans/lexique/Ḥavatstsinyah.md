@@ -19,11 +19,11 @@
 
 Ḥăvatstsinyāh（海˘瓦茨齐恩雅¯°）属于 [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]（嘞桦¯维¯姆）宗族。他们是 [[Rekhav-pere-de-Yehonadav|Řékhāv]]（嘞桦¯弗）的后代，祖先 [[Yehonadav|Yōnādāv]]（约¯纳¯达¯弗）给他们留下一条规矩：不喝酒，不盖房子，不置田地，也不栽葡萄园。他们住在帐篷里。
 
-[[Bavel|Bāvèl]]（巴¯苇勒）的军队来了，他们只好躲进 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。那时，[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）去找的人，正是他的孙子 [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]]（雅阿˘扎恩雅¯°），连同全家（*耶利米书* 35:3）。
+[[Bavel|Bāvèl]]（巴¯苇勒）的军队来了，他们只好躲进 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）。那时，[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）去找的人，正是他的孙子 [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh]]（雅阿˘扎恩雅¯°），连同全家（*耶利米书* 35:3）。
 
 ## 另见
 
-儿子：[[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū]]（易尔默雅¯胡¯）。
+儿子：[[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū]]（易尔默雅¯胡¯）。
 
 ## 我们从哪里知道
 
@@ -34,3 +34,5 @@
 ## Source
 
 2262 · חֲבַצִּנְיָה
+
+Nature : personne

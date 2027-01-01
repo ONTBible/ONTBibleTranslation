@@ -31,15 +31,19 @@ Avant elle, **YHWH** **ʾĔlohīm** avait dit : « *Je lui ferai un* ʿézèř 
 
 ## ʾĪsh, ʾishshāh
 
-Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe.
+Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittəthāʾ* en araméen, *ʾunthā* en arabe.
 
 Le jeu est donc voulu. Le texte rapproche deux mots étrangers l'un à l'autre, comme il rapproche deux êtres. Le français ne peut pas le rendre ; l'ONT garde les mots hébreux.
 
 ## Femme, épouse, chacune
 
-**ʾIshshāh** dit la femme, et l'épouse : *ʾishtō*, « son **ʾishshāh** ». Au pluriel, le mot change : *nāshīm*. Il sert aussi à dire « chacune » : au désert, on attache les tentures « **ʾishshāh** *à sa sœur* », l'une à l'autre (Exode 26:6).
+**ʾIshshāh** dit la femme, et l'épouse : *ʾishtō*, « sa **ʾishshāh** ». Au pluriel, le mot change : *nāshīm*. Il sert aussi à dire « chacune » : au désert, on attache les tentures « **ʾishshāh** *à sa sœur* », l'une à l'autre (Exode 26:6).
 
 En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh** », jamais « son » ni « mon », même devant la voyelle. L'oreille accroche un peu. Mais on n'oublie pas qui est là.
+
+## Le pluriel
+
+Au pluriel : **nāshīm**.
 
 ## D'où nous le savons
 
@@ -49,7 +53,7 @@ En français, l'ONT écrit « *sa* **ʾishshāh** », « *ma* **ʾishshāh**�
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 

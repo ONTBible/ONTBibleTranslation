@@ -1,4 +1,4 @@
-# Zəvadyāh, Sohn von Mīkhāʾél
+# ZəvadYāh, Sohn von MīkhāʾÉl
 
 ## Aussprache
 
@@ -10,27 +10,27 @@
 
 ## Der **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה) bedeutet „Yāh hat ein Geschenk gemacht“. Yāh ist eine Kurzform von **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה) bedeutet „Yāh hat ein Geschenk gemacht“. Yāh ist eine Kurzform von **YHWH**.
 
 ## Achtzig Männer unterwegs
 
-Zəvadyāh, Sohn von [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], führt achtzig Männer aus der Familie von [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]] von [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] (*Esra* 8:8). Die Liste zählt nur die Männer. Aber auch Kinder machen die Reise mit, und der ganze Besitz der Familien (*Esra* 8:21).
+ZəvadYāh, Sohn von [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], führt achtzig Männer aus der Familie von [[Shefatyah-ancêtre-de-372-hommes-revenus|ShəfatYāh]] von [[Bavel|Bāvèl]] nach [[Yerushalayim|Yəřūshālayim]] (*Esra* 8:8). Die Liste zählt nur die Männer. Aber auch Kinder machen die Reise mit, und der ganze Besitz der Familien (*Esra* 8:21).
 
 Vor dem Aufbruch haben sie drei Tage an einem Fluss gelagert. Dann haben sie gefastet, um einen sicheren Weg zu erbitten.
 
 ## Siehe auch
 
-Das Haus: [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], der Vater.
+Das Haus: [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl]], der Vater.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh, Sohn von ʾÈlpaʿal]]
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, Sohn von Bəřiʿāh]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, Sohn von Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, Sohn von ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén aus der Familie von ʾImméř]]
+- [[Zevadyah-fils-d-ʾElpaʿal|ZəvadYāh, Sohn von ʾÈlpaʿal]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, Sohn von Bəřiʿāh]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, Sohn von Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, Sohn von ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén aus der Familie von ʾImméř]]
 
 ## Woher wir das wissen
 
@@ -43,3 +43,5 @@ Fünf weitere Personen tragen ihn.
 — · זְבַדְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 2069 gehört ihnen allen.
+
+Nature : personne

@@ -49,3 +49,5 @@ The other assembly without reproach: [[Filadelfeia]]. The city before it in the 
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

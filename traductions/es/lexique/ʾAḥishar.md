@@ -27,3 +27,5 @@ En la lista, casi todos los hombres llevan el nombre de su padre. ʾĂḥīshā�
 ## Source
 
 301 · אֲחִישָׁר
+
+Nature : personne

@@ -36,3 +36,5 @@ The great neighboring town: [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. The one that 
 ## Source
 
 4137 · מוֹלָדָה
+
+Nature : lieu

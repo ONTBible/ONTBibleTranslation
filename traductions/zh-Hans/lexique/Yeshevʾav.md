@@ -25,3 +25,5 @@
 ## Source
 
 3428 · יֶשֶׁבְאָב
+
+Nature : personne

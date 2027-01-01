@@ -15,13 +15,13 @@
 
 Nāḥāsh ist **mèlèkh** der Söhne von [[ʿAmmon|ʿAmmōn]], östlich des Flusses [[Yarden|Yařdén]]. Er lagert vor der Stadt [[Yavesh|Yāvésh]], im Land [[Gilʿad|Gilʿād]]. Die Bewohner sind bereit, sich zu unterwerfen: Schließ eine **bəřīth** mit uns, eine Verpflichtung, und wir werden dir dienen.
 
-Er stellt eine Bedingung: ==„*dass ich euch allen das rechte Auge aussteche*“==. Er will ganz [[Yisraʾel|Yisřāʾél]] demütigen (*1. Samuel* 11:2). Die Ältesten bitten um sieben Tage, um Hilfe zu suchen, und er lässt sie gewähren.
+Er stellt eine Bedingung: ==„*dass ich euch allen das rechte Auge aussteche*“==. Er will ganz [[Yisraʾel|YisřāʾÉl]] demütigen (*1. Samuel* 11:2). Die Ältesten bitten um sieben Tage, um Hilfe zu suchen, und er lässt sie gewähren.
 
 ## Vor dem Mittag geschlagen
 
 Die Boten kommen zu [[Shaʾul-fils-de-Qish|Shāʾūl]], der hinter seinen Rindern von den Feldern heimkehrt. Er ruft das Volk zusammen. Am Morgen dringt er in das Lager von Nāḥāsh ein und schlägt [[ʿAmmon|ʿAmmōn]], bis der Tag heiß wird (*1. Samuel* 11:11).
 
-Später wird [[Shemuʾel|Shəmūʾél]] sagen, dass das Volk einen König verlangte, als es Nāḥāsh kommen sah (*1. Samuel* 12:12).
+Später wird [[Shemuʾel|ShəmūʾÉl]] sagen, dass das Volk einen König verlangte, als es Nāḥāsh kommen sah (*1. Samuel* 12:12).
 
 ## Ein Freund von Dāwid?
 
@@ -47,3 +47,5 @@ Drei weitere Personen tragen ihn.
 — · נָחָשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5176 gehört ihnen allen.
+
+Nature : personne

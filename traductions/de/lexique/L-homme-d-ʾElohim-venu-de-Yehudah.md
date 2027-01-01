@@ -4,7 +4,7 @@
 
 Er kommt aus [[Yehudah|Yəhūdāh]]. Die Erzählung nennt ihn „den Mann von **ʾĔlohīm**“ und gibt seinen Namen nicht an. In [[Bet-ʾEl|Béth-ʾÉl]] steht der König [[Yarovʿam|Yāřovʿām]] bei dem Altar, den er hat bauen lassen.
 
-Der Mann spricht nicht mit dem König. Er spricht mit dem Stein: „*Altar, Altar!*“ (*1. Könige* 13:2). Eines Tages wird im Haus von [[Dawid|Dāwid]] ein Sohn geboren werden, und man wird auf dir Menschenknochen verbrennen. Er sagt sogar seinen Namen: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Der Mann spricht nicht mit dem König. Er spricht mit dem Stein: „*Altar, Altar!*“ (*1. Könige* 13:2). Eines Tages wird im Haus von [[Dawid|Dāwid]] ein Sohn geboren werden, und man wird auf dir Menschenknochen verbrennen. Er sagt sogar seinen Namen: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
 Der König streckt die Hand aus, um ihn festnehmen zu lassen. Seine Hand verdorrt, und er kann sie nicht mehr zurückziehen. Der Altar spaltet sich. Da bittet der König ihn, für ihn zu beten. Der Mann betet, und die Hand wird gesund.
 
@@ -24,7 +24,7 @@ Der alte Mann holt ihn, weint um ihn und legt ihn in sein eigenes Grab: „*Ach,
 
 ## Viele Könige später
 
-Der König [[Yoʾshiyyahu|Yoʾshiyyāhū]] wird geboren, wie er es gesagt hatte. Er zerstört den Altar von [[Bet-ʾEl|Béth-ʾÉl]] und verbrennt darauf die Knochen aus den Gräbern in der Nähe. Dann sieht er ein Denkmal und fragt, was das ist. Das ist das Grab des Mannes, der aus [[Yehudah|Yəhūdāh]] kam, antworten die Leute, der all das angekündigt hatte. „*Lasst ihn, niemand soll seine Knochen anrühren*“ (*2. Könige* 23:18).
+Der König [[Yoʾshiyyahu|YoʾshiYYāhū]] wird geboren, wie er es gesagt hatte. Er zerstört den Altar von [[Bet-ʾEl|Béth-ʾÉl]] und verbrennt darauf die Knochen aus den Gräbern in der Nähe. Dann sieht er ein Denkmal und fragt, was das ist. Das ist das Grab des Mannes, der aus [[Yehudah|Yəhūdāh]] kam, antworten die Leute, der all das angekündigt hatte. „*Lasst ihn, niemand soll seine Knochen anrühren*“ (*2. Könige* 23:18).
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Der König [[Yoʾshiyyahu|Yoʾshiyyāhū]] wird geboren, wie er es gesagt hatte.
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

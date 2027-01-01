@@ -1,4 +1,4 @@
-# Qavtsəʾél
+# QavtsəʾÉl
 
 ## Pronunciation
 
@@ -12,19 +12,19 @@
 
 ## The **Shém**
 
-(*Qavtsəʾél* / קַבְצְאֵל). The name probably says “**ʾÉl** gathers”. In it you hear *qāvats*, to gather, what a shepherd does when he brings his animals back in.
+(*QavtsəʾÉl* / קַבְצְאֵל). The name probably says “**ʾÉl** gathers”. In it you hear *qāvats*, to gather, what a shepherd does when he brings his animals back in.
 
 ## At the far end of the land
 
-It is a town in the south of [[Yehudah|Yəhūdāh]], very near the border of [[ʾEdom|ʾĔdōm]]. When the text counts the towns of the tribe, it begins at that end, and Qavtsəʾél comes first (*Joshua* 15:21).
+It is a town in the south of [[Yehudah|Yəhūdāh]], very near the border of [[ʾEdom|ʾĔdōm]]. When the text counts the towns of the tribe, it begins at that end, and QavtsəʾÉl comes first (*Joshua* 15:21).
 
-One man made its name known. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] comes from there. One snowy day, he goes down into a cistern and kills a lion in it (*2 Samuel* 23:20). One day he will command the army of [[Shelomoh|Shəlomoh]].
+One man made its name known. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] comes from there. One snowy day, he goes down into a cistern and kills a lion in it (*2 Samuel* 23:20). One day he will command the army of [[Shelomoh|Shəlomoh]].
 
-After the exile, people of [[Yehudah|Yəhūdāh]] settle there again. The name is then written *Yəqavtsəʾél* (*Nehemiah* 11:25). No one knows any longer where the town was.
+After the exile, people of [[Yehudah|Yəhūdāh]] settle there again. The name is then written *YəqavtsəʾÉl* (*Nehemiah* 11:25). No one knows any longer where the town was.
 
 ## See also
 
-The one who comes from there: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. The land: [[Yehudah|Yəhūdāh]], and [[ʾEdom|ʾĔdōm]] on the other side.
+The one who comes from there: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. The land: [[Yehudah|Yəhūdāh]], and [[ʾEdom|ʾĔdōm]] on the other side.
 
 ## How we know this
 
@@ -35,3 +35,5 @@ The one who comes from there: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. The 
 ## Source
 
 6909 · קַבְצְאֵל
+
+Nature : lieu

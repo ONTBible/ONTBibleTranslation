@@ -13,7 +13,7 @@
 
 ## Des Ləwiyyim au nom surprenant
 
-La deuxième année après le retour de [[Bavel|Bāvèl]], on commence à rebâtir la maison de Dieu. Des [[Lewi|Ləwiyyim]], qui aident au service du sanctuaire, surveillent les ouvriers. Les fils de Ḥénādād sont parmi eux, avec [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et [[Qadmiʾel|Qadmīʾél]] (*Esdras* 3:9). ==Leur ancêtre portait le nom d'un dieu étranger, et ils travaillent au temple de **YHWH**.== Plus tard, [[Binnuy-fils-de-Ḥenadad|Binnūy]], « *des fils de Ḥénādād* », signe l'engagement du peuple (*Néhémie* 10:10 (10:9)).
+La deuxième année après le retour de [[Bavel|Bāvèl]], on commence à rebâtir la maison de Dieu. Des [[Lewi|Ləwiyyim]], qui aident au service du sanctuaire, surveillent les ouvriers. Les fils de Ḥénādād sont parmi eux, avec [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et [[Qadmiʾel|QadmīʾÉl]] (*Esdras* 3:9). ==Leur ancêtre portait le nom d'un dieu étranger, et ils travaillent au temple de **YHWH**.== Plus tard, [[Binnuy-fils-de-Ḥenadad|Binnūy]], « *des fils de Ḥénādād* », signe l'engagement du peuple (*Néhémie* 10:10 (10:9)).
 
 ## Le même nom
 
@@ -33,3 +33,5 @@ Deux autres personnes le portent.
 — · חֵנָדָד
 
 Plusieurs personnes portent ce nom ; le numéro 2582 est le leur à toutes.
+
+Nature : personne

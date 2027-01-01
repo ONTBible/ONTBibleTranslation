@@ -17,7 +17,7 @@
 
 ʾÉḥūd（エーʿフーㇳ゙）は[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。その息子たちは、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の北の[[Gevaʿ|Gèvaʿ]]（ゲヴァʿァ）に住む諸家族の長です。彼らは[[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]（マーナーʿハㇲ゚）へ連れて行かれます（*歴代誌上* 8:6）。本文はその理由を語っていません。
 
-挙げられる名は、[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）です。人々を移したのは、この最後の人のようです（*歴代誌上* 8:7）。
+挙げられる名は、[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）です。人々を移したのは、この最後の人のようです（*歴代誌上* 8:7）。
 
 ## あの左利きの人か
 
@@ -27,7 +27,7 @@
 
 ## あわせて読む
 
-息子：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）。
+息子：[[Naʿaman-fils-d-ʾEhud|Naʿămān]]（ナʿア˘マーン）、[[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）、[[Geraʾ-fils-d-ʾEhud|Géřāʾ]]（ゲーラーʾ）。
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 ## Source
 
 261 · אֵחוּד
+
+Nature : personne

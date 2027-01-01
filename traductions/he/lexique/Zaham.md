@@ -29,3 +29,5 @@
 ## Source
 
 2093 · זָהַם
+
+Nature : personne

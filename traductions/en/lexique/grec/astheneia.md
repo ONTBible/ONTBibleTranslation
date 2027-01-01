@@ -17,7 +17,7 @@ English chooses between “sickness” and “weakness”. Greek does not have t
 
 ### Carried by another
 
-*Matthew* 8:17 quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: “*He himself took our* astheneias *and carried the diseases*”. In *Isaiah* 53:4, the Hebrew has *ḥŏlī*, disease. The verse comes right after some healings.
+*Matthew* 8:17 quotes [[Yeshaʿyahu|YəshaʿYāhū]]: “*He himself took our* astheneias *and carried the diseases*”. In *Isaiah* 53:4, the Hebrew has *ḥŏlī*, disease. The verse comes right after some healings.
 
 ### Boasting of it
 

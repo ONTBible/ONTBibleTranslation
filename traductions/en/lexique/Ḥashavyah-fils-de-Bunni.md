@@ -1,4 +1,4 @@
-# Ḥăshavyāh, son of Būnnī
+# ḤăshavYāh, son of Būnnī
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken into account”, as one takes someone into account. *Yāh* is a short form of **YHWH**.
+(*ḤăshavYāh* / חֲשַׁבְיָה) means “Yāh has taken into account”, as one takes someone into account. *Yāh* is a short form of **YHWH**.
 
 ## And before him?
 
-Ḥăshavyāh is the great-grandfather of [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], a man of [[Lewi|Léwī]] in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The two lists that name him part ways right after him. *Nehemiah* 11:15 adds his father, [[Bunni-pere-de-Ḥashavyah|Būnnī]]. *1 Chronicles* 9:14 says only: “*of the sons of [[Merari|Məřāřī]]*”. [[Merari|Məřāřī]] is one of the three sons of [[Lewi-fils-de-Yaʿaqov|Léwī]]. One list gives the father, the other gives the branch of the tribe.
+ḤăshavYāh is the great-grandfather of [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], a man of [[Lewi|Léwī]] in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The two lists that name him part ways right after him. *Nehemiah* 11:15 adds his father, [[Bunni-pere-de-Ḥashavyah|Būnnī]]. *1 Chronicles* 9:14 says only: “*of the sons of [[Merari|Məřāřī]]*”. [[Merari|Məřāřī]] is one of the three sons of [[Lewi-fils-de-Yaʿaqov|Léwī]]. One list gives the father, the other gives the branch of the tribe.
 
 ## See also
 
@@ -27,12 +27,12 @@ Son: [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]].
 
 Six other people bear it.
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh of the family of Ḥilqiyyāh]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, leader in Qəʿīlāh]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, son of ʾĂmatsyāh]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, son of Mattanyāh]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, son of Qəmūʾél]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh, who came from Kāsifyāʾ]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh of the family of ḤilqiYYāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh, leader in Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh, son of ʾĂmatsYāh]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh, son of MattanYāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh, son of QəmūʾÉl]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh, who came from Kāsifyāʾ]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Six other people bear it.
 — · חֲשַׁבְיָה
 
 Several people bear this name; the number 2811 belongs to all of them.
+
+Nature : personne

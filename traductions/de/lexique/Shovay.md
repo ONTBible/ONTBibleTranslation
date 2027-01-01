@@ -24,3 +24,5 @@ Die Familie von Shovāy schließt die kurze Liste der Torhüter ab, die aus [[Ba
 ## Source
 
 7630 · שֹׁבָי
+
+Nature : personne

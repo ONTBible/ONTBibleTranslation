@@ -11,7 +11,7 @@
 
 Choisir quelqu'un, et le prendre pour sien : (*hairetizō* / αἱρετίζω) est un proche parent de *haireomai*, « choisir ».
 
-*Matthieu* 12:18 est son seul emploi ici. Le récit cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Voici mon serviteur, que* hēretisa, *mon bien-aimé, en qui mon* **nèfèsh** *a pris plaisir* ». L'hébreu d'*Ésaïe* 42:1 dit d'abord « *je le tiens* », puis « *mon choisi* ».
+*Matthieu* 12:18 est son seul emploi ici. Le récit cite [[Yeshaʿyahu|YəshaʿYāhū]] : « *Voici mon serviteur, que* hēretisa, *mon bien-aimé, en qui mon* **nèfèsh** *a pris plaisir* ». L'hébreu d'*Ésaïe* 42:1 dit d'abord « *je le tiens* », puis « *mon choisi* ».
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend le plus souvent (*bāḥař* / בָּחַר | *hairetizō* / αἱρετίζω), « choisir » : 11 fois sur 17 emplois comparés. Le « choisi » d'*Ésaïe* est de cette famille.
 

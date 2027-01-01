@@ -22,7 +22,7 @@ Farther on, he writes: “*Let each one remain in the* klēsis *in which he was 
 
 ### A call that holds
 
-About [[Yisraʾel|Yisřāʾél]], [[Shaʾul-de-Tarsos|Shāʾūl]] writes that the gifts and the *klēsis* of **ʾĔlohīm** are “*without regret*” (*Romans* 11:29). The letter to the Ephesians draws from the call a way of living: “*to walk in a manner worthy of the* klēsis *with which you were called*” (*Ephesians* 4:1). And [[Shaʾul-de-Tarsos|Shāʾūl]] runs “*toward the prize of the* klēsis *from above*” (*Philippians* 3:14).
+About [[Yisraʾel|YisřāʾÉl]], [[Shaʾul-de-Tarsos|Shāʾūl]] writes that the gifts and the *klēsis* of **ʾĔlohīm** are “*without regret*” (*Romans* 11:29). The letter to the Ephesians draws from the call a way of living: “*to walk in a manner worthy of the* klēsis *with which you were called*” (*Ephesians* 4:1). And [[Shaʾul-de-Tarsos|Shāʾūl]] runs “*toward the prize of the* klēsis *from above*” (*Philippians* 3:14).
 
 ## How we know this
 

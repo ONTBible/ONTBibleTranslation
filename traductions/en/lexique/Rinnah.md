@@ -31,3 +31,5 @@ Brothers: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Ben-Ḥanan|Bèn-Ḥānān]] an
 ## Source
 
 7441 · רִנָּה
+
+Nature : personne

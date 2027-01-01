@@ -1,4 +1,4 @@
-# ʿĂdāyāh aus der zweiten Familie von Bānī
+# ʿĂdāYāh aus der zweiten Familie von Bānī
 
 ## Aussprache
 
@@ -9,21 +9,21 @@
 
 ## Der **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה) bedeutet „**YHWH** hat sich geschmückt“, wie man Schmuck anlegt.
+(*ʿĂdāYāh* / עֲדָיָה) bedeutet „**YHWH** hat sich geschmückt“, wie man Schmuck anlegt.
 
 ## Der Achtzehnte
 
-ʿĂdāyāh kommt nach [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], in der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esra* 10:39). Siebzehn Männer dieser Familie werden vor ihm genannt, neun nach ihm. Alle haben Frauen aus anderen Völkern geheiratet. Ein anderer [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] wurde schon aus demselben Grund aufgeführt, auch er bei Söhnen von [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esra* 10:29). Das Buch zählt sie getrennt.
+ʿĂdāYāh kommt nach [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], in der Familie von [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esra* 10:39). Siebzehn Männer dieser Familie werden vor ihm genannt, neun nach ihm. Alle haben Frauen aus anderen Völkern geheiratet. Ein anderer [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh]] wurde schon aus demselben Grund aufgeführt, auch er bei Söhnen von [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esra* 10:29). Das Buch zählt sie getrennt.
 
 ## Derselbe Name
 
 Fünf weitere Personen tragen ihn.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh aus der ersten Familie von Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, Sohn von Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, Sohn von Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, Sohn von Yəřoḥām]]
-- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, Vater von Yədīdāh]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh aus der ersten Familie von Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, Sohn von Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, Sohn von Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, Sohn von Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāYāh, Vater von Yədīdāh]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Fünf weitere Personen tragen ihn.
 — · עֲדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5718 gehört ihnen allen.
+
+Nature : personne

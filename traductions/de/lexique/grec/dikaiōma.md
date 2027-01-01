@@ -14,7 +14,7 @@ Ein gesprochenes Urteil, eine vollbrachte gerechte Tat, eine schriftliche Anordn
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, stellt es den Wörtern des Rechts gegenüber. An 36 von 76 verglichenen Stellen entspricht es (**mishpāt** / מִשְׁפָּט | *dikaiōma* / δικαίωμα), dem gefällten Urteil. Zweiunddreißig weitere verteilen sich zu gleichen Teilen auf *ḥoq* und **ḥuqqāh**, die Anordnung.
 
-Diese Sprache spricht *Lukas*, wo er [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] vorstellt: „*Sie gingen in allen Geboten und* dikaiōmasin *des Herrn, ohne Tadel*“ (*Lukas* 1:6).
+Diese Sprache spricht *Lukas*, wo er [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] und [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] vorstellt: „*Sie gingen in allen Geboten und* dikaiōmasin *des Herrn, ohne Tadel*“ (*Lukas* 1:6).
 
 ### Eine Tat oder ein Urteil
 

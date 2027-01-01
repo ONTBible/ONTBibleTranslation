@@ -13,7 +13,7 @@ Una túnica, un cinturón, las correas que sujetan los remos: cuando la cosa est
 
 Los dos usos describen el mismo cinturón, el de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: lleva un vestido de pelo de camello «*y un cinturón* dermatinēn *alrededor de la cintura*» (*Mateo* 3:4; lo mismo en *Marcos* 1:6).
 
-A otro hombre se lo reconocía por eso. Unos mensajeros le describen al rey al hombre que encontraron: pelo, y un cinturón de (*ʿōř* / עוֹר), de piel, ceñido a la cintura. El rey responde enseguida: «*Es* [[ʾEliyyahu|ʾÉliyyāhū]]» (*2 Reyes* 1:8). La Septuaginta, la traducción griega de la Biblia hebrea, traduce ese *ʿōř* por *dermatinos*. Mateo y Marcos describen, pues, a [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] con ==las palabras del retrato de [[ʾEliyyahu|ʾÉliyyāhū]]==, sin decirlo en ese lugar.
+A otro hombre se lo reconocía por eso. Unos mensajeros le describen al rey al hombre que encontraron: pelo, y un cinturón de (*ʿōř* / עוֹר), de piel, ceñido a la cintura. El rey responde enseguida: «*Es* [[ʾEliyyahu|ʾÉliYYāhū]]» (*2 Reyes* 1:8). La Septuaginta, la traducción griega de la Biblia hebrea, traduce ese *ʿōř* por *dermatinos*. Mateo y Marcos describen, pues, a [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] con ==las palabras del retrato de [[ʾEliyyahu|ʾÉliYYāhū]]==, sin decirlo en ese lugar.
 
 ## Cómo lo sabemos
 

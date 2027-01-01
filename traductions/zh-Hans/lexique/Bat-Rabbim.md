@@ -33,3 +33,5 @@
 ## Source
 
 1337 · בַּת רַבִּים
+
+Nature : lieu

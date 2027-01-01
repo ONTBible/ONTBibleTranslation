@@ -12,19 +12,19 @@
 
 ## Dos hermanos, casi el mismo nombre
 
-En la lista de los hijos de [[Heman-le-chanteur|Hémān]], Ḥănānī sigue a [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Sus nombres vienen del mismo verbo. El de su hermano dice además quién se inclina: Yāh, es decir, **YHWH** (*1 Crónicas* 25:4). El sorteo los mantiene casi vecinos. [[Ḥananyah-fils-de-Heman|Ḥănanyāh]] tiene el decimosexto turno de canto, y Ḥănānī el decimoctavo (*1 Crónicas* 25:25). Entre ellos pasa otro de sus hermanos.
+En la lista de los hijos de [[Heman-le-chanteur|Hémān]], Ḥănānī sigue a [[Ḥananyah-fils-de-Heman|ḤănanYāh]]. Sus nombres vienen del mismo verbo. El de su hermano dice además quién se inclina: Yāh, es decir, **YHWH** (*1 Crónicas* 25:4). El sorteo los mantiene casi vecinos. [[Ḥananyah-fils-de-Heman|ḤănanYāh]] tiene el decimosexto turno de canto, y Ḥănānī el decimoctavo (*1 Crónicas* 25:25). Entre ellos pasa otro de sus hermanos.
 
 ## Ver también
 
 Su casa: [[Heman-le-chanteur|Hémān]], su padre.
 
-Sus hermanos: [[Buqqiyyahu|Buqqiyyāhū]], [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
+Sus hermanos: [[Buqqiyyahu|BuqqiYYāhū]], [[Mattanyahu-fils-de-Heman|MattanYāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]], [[Shevuʾel-fils-de-Heman|ShəvūʾÉl]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|ḤănanYāh]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
-- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, hermano de Nəḥèmyāh]]
+- [[Ḥanani-frere-de-Neḥemyah|Ḥănānī, hermano de NəḥèmYāh]]
 - [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī, kohén de la familia de ʾImméř]]
 - [[Ḥanani|Ḥănānī, el vidente]]
 - [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī, músico en la fiesta de la muralla]]
@@ -41,3 +41,5 @@ Otras cuatro personas lo llevan.
 — · חֲנָנִי
 
 Varias personas llevan este nombre; el número 2607 es el de todas ellas.
+
+Nature : personne

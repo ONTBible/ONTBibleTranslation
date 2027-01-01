@@ -36,3 +36,5 @@ La tribu: [[Gad-fils-de-Yaʿaqov|Gād]]. Los lugares del mismo versículo: [[Ḥ
 ## Source
 
 7434 · רָמַת הַמִּצְפֶּה
+
+Nature : lieu

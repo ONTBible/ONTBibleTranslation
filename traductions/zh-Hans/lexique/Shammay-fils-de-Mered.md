@@ -13,13 +13,13 @@
 
 ## Mitsřayim（米茨喇易姆）王的外孙？
 
-Shammay（沙姆玛伊）的名字排在 [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）和 [[Yishbaḥ]]（易什巴合）之间（*历代志上* 4:17）。下一节说到“[[Parʿoh-pere-de-Bityah|Pařʿoh]]（帕尔俄°）*的女儿 [[Bityah|Bithyāh]]（比思雅¯°）的儿子*”。如果说的就是这三个，那么 Shammay（沙姆玛伊）的外祖父是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王，父亲则是列在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派里的人。关于他的一生，文本什么也没有说。同一支派里还有两个人叫这个名字。
+Shammay（沙姆玛伊）的名字排在 [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）和 [[Yishbaḥ]]（易什巴合）之间（*历代志上* 4:17）。下一节说到“[[Parʿoh-pere-de-Bityah|Pařʿoh]]（帕尔俄°）*的女儿 [[Bityah|BithYāh]]（比思雅¯°）的儿子*”。如果说的就是这三个，那么 Shammay（沙姆玛伊）的外祖父是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的王，父亲则是列在 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派里的人。关于他的一生，文本什么也没有说。同一支派里还有两个人叫这个名字。
 
 ## 另见
 
-父母：父亲 [[Mered|Mèřèd]]（麦咧德），母亲 [[Bityah|Bithyāh]]（比思雅¯°）。
+父母：父亲 [[Mered|Mèřèd]]（麦咧德），母亲 [[Bityah|BithYāh]]（比思雅¯°）。
 
-兄弟姐妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）、[[Yishbaḥ]]（易什巴合）、[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|Yəqūthīʾél]]（耶窟¯锡¯埃勒）。
+兄弟姐妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（米尔雅¯姆）、[[Yishbaḥ]]（易什巴合）、[[Yered-pere-de-Gedor|Yèřèd]]（业咧德）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（鹤苇尔）和 [[Yequtiʾel|YəqūthīʾÉl]]（耶窟¯锡¯埃勒）。
 
 ## 同名的人
 
@@ -40,3 +40,5 @@ Shammay（沙姆玛伊）的名字排在 [[Miryam-enfant-de-la-famille-de-Mered|
 — · שַׁמַּי
 
 叫这个名字的不止一个人；编号 8060 是他们共用的。
+
+Nature : personne

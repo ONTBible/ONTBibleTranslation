@@ -15,15 +15,15 @@
 
 ## El último de la lista
 
-El libro de las *Crónicas* pone en fila a los **kohănīm** de padre a hijo, desde [[ʾAharon|ʾAhăřon]] hasta el fin del reino de [[Yehudah|Yəhūdāh]]. Yəhōtsādāq es el último. Su padre es [[Serayah-fils-d-ʿAzaryah|Səřāyāh]] (*1 Crónicas* 5:40 (6:14)).
+El libro de las *Crónicas* pone en fila a los **kohănīm** de padre a hijo, desde [[ʾAharon|ʾAhăřon]] hasta el fin del reino de [[Yehudah|Yəhūdāh]]. Yəhōtsādāq es el último. Su padre es [[Serayah-fils-d-ʿAzaryah|SəřāYāh]] (*1 Crónicas* 5:40 (6:14)).
 
 La lista se detiene en una frase que explica por qué no va más lejos: «*Yəhōtsādāq partió cuando **YHWH** exilió a [[Yehudah|Yəhūdāh]] y a [[Yerushalayim|Yəřūshālayim]] por mano de [[Nevukhadnettsar|Nəvūkhadnètstsař]]*» (*1 Crónicas* 5:41 (6:15)). ==Él parte, y el registro se cierra.==
 
 ## Lo que deja tras de sí
 
-El otro relato de esos días es más duro. Los soldados de [[Bavel|Bāvèl]] han quemado el templo. Detienen a [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], el primero de los **kohănīm**, y lo llevan a [[Rivlah|Řivlāh]], donde se encuentra el **mèlèkh** [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Allí le dan muerte (*2 Reyes* 25:18-21).
+El otro relato de esos días es más duro. Los soldados de [[Bavel|Bāvèl]] han quemado el templo. Detienen a [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], el primero de los **kohănīm**, y lo llevan a [[Rivlah|Řivlāh]], donde se encuentra el **mèlèkh** [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Allí le dan muerte (*2 Reyes* 25:18-21).
 
-El hijo toma, pues, el camino del exilio en el momento en que matan a su padre, o poco después. Es de una familia hecha para servir en el templo, y ya no hay templo. El texto no dice si vio morir a [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]. Tampoco dice dónde vivió en [[Bavel|Bāvèl]], ni cuándo murió.
+El hijo toma, pues, el camino del exilio en el momento en que matan a su padre, o poco después. Es de una familia hecha para servir en el templo, y ya no hay templo. El texto no dice si vio morir a [[Serayah-fils-d-ʿAzaryah|SəřāYāh]]. Tampoco dice dónde vivió en [[Bavel|Bāvèl]], ni cuándo murió.
 
 ## Un nombre que vuelve gracias a su hijo
 
@@ -33,13 +33,13 @@ Ese hijo, [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], vuelve a [[Yerushalayim|
 
 ## Una corona
 
-El **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] recibe un día una orden sorprendente. Debe tomar plata y oro, hacer con ellos una corona, y ponerla en la cabeza del hijo de Yəhōtsādāq (*Zacarías* 6:11). El padre había partido al exilio con su pueblo. Al hijo lo coronan en la ciudad que se está reconstruyendo.
+El **nāvīʾ** [[Zekharyah-le-naviʾ|ZəkhařYāh]] recibe un día una orden sorprendente. Debe tomar plata y oro, hacer con ellos una corona, y ponerla en la cabeza del hijo de Yəhōtsādāq (*Zacarías* 6:11). El padre había partido al exilio con su pueblo. Al hijo lo coronan en la ciudad que se está reconstruyendo.
 
 La familia continúa después con [[Yoyaqim|Yōyāqīm]], su nieto (*Nehemías* 12:26).
 
 ## Ver también
 
-Su casa: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], su padre.
+Su casa: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], su padre.
 
 Su hermano: [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]].
 
@@ -53,3 +53,5 @@ Su hijo: [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 ## Source
 
 3087 · יְהוֹצָדָק
+
+Nature : personne

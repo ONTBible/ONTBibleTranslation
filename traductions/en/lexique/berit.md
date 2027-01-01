@@ -53,7 +53,7 @@ Does it always come without a condition? No. With [[ʾAvřāhām]], the uncircum
 
 One is given, the other asks to be kept. ==But both times, **YHWH** begins.==
 
-And when it is broken, **YHWH** does not go away. He announces another one: “*days are coming […] when I will cut with the house of [[Yisraʾel|Yisřāʾél]] and with the house of [[Yehudah|Yəhūdāh]] a new **bəřīth***”. Where will it be written? “*On their **lév***” (*Jeremiah* 31:31, 33).
+And when it is broken, **YHWH** does not go away. He announces another one: “*days are coming […] when I will cut with the house of [[Yisraʾel|YisřāʾÉl]] and with the house of [[Yehudah|Yəhūdāh]] a new **bəřīth***”. Where will it be written? “*On their **lév***” (*Jeremiah* 31:31, 33).
 
 Another said it with mountains: “*the mountains may move away, […] my **bəřīth** of **shālōm** will not totter*” (*Isaiah* 54:10).
 

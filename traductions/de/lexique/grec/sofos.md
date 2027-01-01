@@ -20,7 +20,7 @@ An 76 von 91 verglichenen Stellen steht *sofos* in der Septuaginta, der griechis
 
 An gut der Hälfte der Stellen klingt bei dem Wort allerdings ein Vorbehalt mit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dankt dem Vater, dass er diese Dinge „*vor* sofōn *und Verständigen*“ verborgen und sie den ganz Kleinen aufgedeckt hat (*Matthäus* 11:25).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Ich werde die Weisheit der* sofōn *zunichtemachen*“ (*1. Korinther* 1:19). Später gibt er einen Rat, der alles umkehrt: Wer sich für *sofos* hält, „*soll töricht werden, um* sofos *zu werden*“ (*1. Korinther* 3:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „*Ich werde die Weisheit der* sofōn *zunichtemachen*“ (*1. Korinther* 1:19). Später gibt er einen Rat, der alles umkehrt: Wer sich für *sofos* hält, „*soll töricht werden, um* sofos *zu werden*“ (*1. Korinther* 3:18).
 
 ### An den Taten zu sehen
 

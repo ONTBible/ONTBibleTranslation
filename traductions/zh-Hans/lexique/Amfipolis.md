@@ -35,3 +35,5 @@ Amfipolis 建在一座山丘上，离海几公里。它守着过河的地方，�
 ## Source
 
 G295 · Ἀμφίπολις
+
+Nature : lieu

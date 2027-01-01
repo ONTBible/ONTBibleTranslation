@@ -1,4 +1,4 @@
-# Bānī（巴¯尼¯），Ḥăshavyāh（海˘沙弗雅¯°）的儿子
+# Bānī（巴¯尼¯），ḤăshavYāh（海˘沙弗雅¯°）的儿子
 
 ## 读音
 
@@ -14,7 +14,7 @@ Bānī（巴¯尼¯）是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫
 
 ## 另见
 
-家人：父亲 [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh]]（海˘沙弗雅¯°）。
+家人：父亲 [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh]]（海˘沙弗雅¯°）。
 
 儿子：[[ʿUzzi-fils-de-Bani|ʿUzzī]]（伍兹济¯）。
 
@@ -25,7 +25,7 @@ Bānī（巴¯尼¯）是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫
 - [[Bani-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Bānī（巴¯尼¯）]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī（巴¯尼¯），第一批回归者中一个家族的祖先]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī（巴¯尼¯），Maʿăday（玛亚˘达伊）家族的祖先]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī（巴¯尼¯），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Bani-fils-de-Shemer|Bānī（巴¯尼¯），Shèmèř（榭麦尔）的儿子]]
 - [[Bani-le-Gadi|Bānī（巴¯尼¯），Gādī（加¯迪¯）]]
 - [[Bani-pere-d-ʾImri|Bānī（巴¯尼¯），ʾImřī（以姆哩¯）的父亲]]
@@ -45,3 +45,5 @@ Bānī（巴¯尼¯）是 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫
 — · בָּנִי
 
 叫这个名字的不止一个人；编号 1137 是他们共用的。
+
+Nature : personne

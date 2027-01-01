@@ -11,7 +11,7 @@
 
 Ce qui n'a pas été pris, celui que les autres ont laissé derrière eux : le verbe (*hupoleipō* / ὑπολείπω) dit « laisser en reste ». Au passif, c'est rester quand les autres ne sont plus là.
 
-[[ʾEliyyahu|ʾÉliyyāhū]] parle à **ʾĔlohīm** contre [[Yisraʾel|Yisřāʾél]] : « *Seigneur, ils ont tué tes* **nəvīʾīm**, *ils ont renversé tes autels, et moi, j'ai été* hupeleifthēn *seul, et ils cherchent ma* **nèfèsh** » (*Romains* 11:3). L'hébreu a là *yāthař*, « rester » (*1 Rois* 19:10).
+[[ʾEliyyahu|ʾÉliYYāhū]] parle à **ʾĔlohīm** contre [[Yisraʾel|YisřāʾÉl]] : « *Seigneur, ils ont tué tes* **nəvīʾīm**, *ils ont renversé tes autels, et moi, j'ai été* hupeleifthēn *seul, et ils cherchent ma* **nèfèsh** » (*Romains* 11:3). L'hébreu a là *yāthař*, « rester » (*1 Rois* 19:10).
 
 La réponse, au verset suivant, corrige son compte : sept mille hommes ont été gardés.
 

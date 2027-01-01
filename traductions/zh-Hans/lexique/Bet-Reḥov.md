@@ -37,3 +37,5 @@
 ## Source
 
 1050 · בֵּית רְחוֹב
+
+Nature : lieu

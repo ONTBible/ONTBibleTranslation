@@ -22,7 +22,7 @@ Les disciples l'emploient à leur tour, et mal à propos, contre ceux qui amène
 
 ### Laisser le reproche au Seigneur
 
-Face au *diabolos*, l'accusateur, [[Mikhaʾel|Mīkhāʾél]] n'ose pas porter de jugement injurieux. Il dit seulement : « *Que le Seigneur te* epitimēsai » (*Jude* 1:9). La phrase ressemble de près à celle de *Zacharie* 3:2, adressée à **ha-sātān**, où l'hébreu a *gāʿař*.
+Face au *diabolos*, l'accusateur, [[Mikhaʾel|MīkhāʾÉl]] n'ose pas porter de jugement injurieux. Il dit seulement : « *Que le Seigneur te* epitimēsai » (*Jude* 1:9). La phrase ressemble de près à celle de *Zacharie* 3:2, adressée à **ha-sātān**, où l'hébreu a *gāʿař*.
 
 ## D'où nous le savons
 

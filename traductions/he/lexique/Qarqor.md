@@ -32,3 +32,5 @@
 ## Source
 
 7174 · קַרְקֹר
+
+Nature : lieu

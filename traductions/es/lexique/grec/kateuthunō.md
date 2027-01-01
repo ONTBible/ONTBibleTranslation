@@ -11,7 +11,7 @@
 
 Unas vacas tiran de una carreta y van derecho por el camino de [[Bet-Shemesh|Béth Shèmèsh]], sin desviarse a la derecha ni a la izquierda. Es la escena de *1 Samuel* 6:12, y la Septuaginta, la traducción griega de la Biblia hebrea, pone allí nuestro verbo: (*kateuthunō* / κατευθύνω), ir derecho, enderezar, dirigir. Se oye en él *euthus*, «recto». Los griegos lo dicen de un barco que se gobierna.
 
-En el Nuevo Testamento, la dirección la lleva siempre otro. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] canta la luz que viene «*para dirigir nuestros pies por un camino de* **shālōm**» (*Lucas* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] quisiera volver a ver a los tesalonicenses, y pide que **ʾĔlohīm** y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quieran «*dirigir nuestro camino hacia ustedes*» (*1 Tesalonicenses* 3:11).
+En el Nuevo Testamento, la dirección la lleva siempre otro. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] canta la luz que viene «*para dirigir nuestros pies por un camino de* **shālōm**» (*Lucas* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] quisiera volver a ver a los tesalonicenses, y pide que **ʾĔlohīm** y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quieran «*dirigir nuestro camino hacia ustedes*» (*1 Tesalonicenses* 3:11).
 
 La tercera vez ya no son pies: «*que el Señor dirija sus* **lév** *hacia el amor* de **ʾĔlohīm**» (*2 Tesalonicenses* 3:5).
 

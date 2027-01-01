@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, fils de Yəhōḥānān
+# ʿĂzařYāhū, fils de Yəhōḥānān
 
 ## Prononciation
 
@@ -11,11 +11,11 @@
 
 ## Le **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Il arrête ses propres soldats
 
-ʿĂzařyāhū est un chef de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Son camp vient de gagner la guerre contre [[Yehudah|Yəhūdāh]]. L'armée veut faire entrer ses prisonniers dans [[Shomron|Shoməřōn]] pour en faire des esclaves. Le **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] vient de dire que c'est une faute. ʿĂzařyāhū est le premier nommé des quatre hommes qui se dressent alors devant les vainqueurs (*2 Chroniques* 28:12). Ils disent : « *Elle est grande, notre faute* » (*2 Chroniques* 28:13). Les captifs seront rendus.
+ʿĂzařYāhū est un chef de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Son camp vient de gagner la guerre contre [[Yehudah|Yəhūdāh]]. L'armée veut faire entrer ses prisonniers dans [[Shomron|Shoməřōn]] pour en faire des esclaves. Le **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] vient de dire que c'est une faute. ʿĂzařYāhū est le premier nommé des quatre hommes qui se dressent alors devant les vainqueurs (*2 Chroniques* 28:12). Ils disent : « *Elle est grande, notre faute* » (*2 Chroniques* 28:13). Les captifs seront rendus.
 
 ## Voir aussi
 
@@ -25,14 +25,14 @@ Sa maison : [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān]] son père.
 
 Huit autres personnes le portent.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, fils de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, fils de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, fils de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, fils de ʿŌdéd]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, fils de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén en chef sous ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén en chef sous Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, père de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, fils de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, fils de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, fils de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařYāhū, fils de ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, fils de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén en chef sous ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén en chef sous ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, père de YōʾÉl]]
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Huit autres personnes le portent.
 — · עֲזַרְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 5838 est le leur à toutes.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Un prisionero que guardar
 
-ʾĀmon es el **sař** de la ciudad, el que está a cargo de ella. El **mèlèkh** de [[Yisraʾel|Yisřāʾél]] reina en [[Shomron|Shoməřōn]]; es, pues, probablemente de esa ciudad de la que se trata.
+ʾĀmon es el **sař** de la ciudad, el que está a cargo de ella. El **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] reina en [[Shomron|Shoməřōn]]; es, pues, probablemente de esa ciudad de la que se trata.
 
 Un día le traen a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], que acaba de anunciar al **mèlèkh** un desastre en la guerra. ʾĀmon y [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh]], el hijo del **mèlèkh**, deben meterlo en la cárcel, con poco pan y poca agua, hasta que el **mèlèkh** vuelva «*en **shālōm***» (*1 Reyes* 22:26-27). El **mèlèkh** muere en el combate. La Biblia no dice qué hizo ʾĀmon con su prisionero.
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · אָמֹן
 
 Varias personas llevan este nombre; el número 526 es el de todas ellas.
+
+Nature : personne

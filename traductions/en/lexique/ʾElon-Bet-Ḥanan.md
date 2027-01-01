@@ -34,3 +34,5 @@ The steward: [[Ben-Deqer|Bèn-Dèqèř]]. The other towns: [[Maqats|Māqats]], [
 ## Source
 
 358 · אֵילוֹן בֵּית חָנָן
+
+Nature : lieu

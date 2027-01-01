@@ -14,11 +14,11 @@ Ein kranker Körper, eine Wunde, aber auch ein Schaden: Die Griechen gebrauchen 
 
 ### Der reparierte Altar
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, ist hier eindeutig: An 18 von 20 verglichenen Stellen steht (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), heilen. Auch das Hebräische weitet es auf Dinge aus. [[ʾEliyyahu|ʾÉliyyāhū]] „heilt“ den Altar von **YHWH**, der niedergerissen war (*1. Könige* 18:30): ==Dasselbe Verb gilt für einen Kranken und für Steine.==
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, ist hier eindeutig: An 18 von 20 verglichenen Stellen steht (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), heilen. Auch das Hebräische weitet es auf Dinge aus. [[ʾEliyyahu|ʾÉliYYāhū]] „heilt“ den Altar von **YHWH**, der niedergerissen war (*1. Könige* 18:30): ==Dasselbe Verb gilt für einen Kranken und für Steine.==
 
 ### Ein Volk, eine Wunde
 
-Auch ein ganzes Volk kann man heilen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: Der **lév** des Volkes ist dick geworden. Es hat die Augen geschlossen, damit es nicht sieht, nicht versteht, nicht umkehrt, „*und ich sie* iasomai“ (*Matthäus* 13:15).
+Auch ein ganzes Volk kann man heilen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: Der **lév** des Volkes ist dick geworden. Es hat die Augen geschlossen, damit es nicht sieht, nicht versteht, nicht umkehrt, „*und ich sie* iasomai“ (*Matthäus* 13:15).
 
 Ein Brief nimmt einen anderen Vers aus demselben Buch auf, in dem auch das Hebräische *řāfāʾ* hat (*Jesaja* 53:5): „*Durch seine Strieme* iathēte *ihr*“, ihr seid geheilt worden (*1. Petrus* 2:24).
 

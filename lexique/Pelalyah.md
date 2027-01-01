@@ -1,4 +1,4 @@
-# Pəlalyāh
+# PəlalYāh
 
 ## Prononciation
 
@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Pəlalyāh* / פְּלַלְיָה) veut dire « **YHWH** s'est interposé » : il est intervenu entre deux parties. Personne d'autre ne porte ce nom dans la Bible.
+(*PəlalYāh* / פְּלַלְיָה) veut dire « **YHWH** s'est interposé » : il est intervenu entre deux parties. Personne d'autre ne porte ce nom dans la Bible.
 
-## Grand-père de ʿĂdāyāh
+## Grand-père de ʿĂdāYāh
 
-Pəlalyāh descend d'un [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. C'est aussi le nom d'une des quatre familles de **kohănīm** revenues de [[Bavel|Bāvèl]] avec les premiers exilés : 1 247 hommes (*Esdras* 2:38). Son petit-fils [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] sert au sanctuaire de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:12). C'est le seul verset où l'on rencontre Pəlalyāh. La liste semblable du livre des *Chroniques* ne le mentionne pas (*1 Chroniques* 9:12).
+PəlalYāh descend d'un [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. C'est aussi le nom d'une des quatre familles de **kohănīm** revenues de [[Bavel|Bāvèl]] avec les premiers exilés : 1 247 hommes (*Esdras* 2:38). Son petit-fils [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] sert au sanctuaire de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:12). C'est le seul verset où l'on rencontre PəlalYāh. La liste semblable du livre des *Chroniques* ne le mentionne pas (*1 Chroniques* 9:12).
 
 ## Voir aussi
 
@@ -29,3 +29,5 @@ Son fils : [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]].
 ## Source
 
 6421 · פְּלַלְיָה
+
+Nature : personne

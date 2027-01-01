@@ -13,7 +13,7 @@ Ein Stoff wird aufgerollt, ein Wagen fährt um die Wendemarke: (*helissō* / ἑ
 
 In der *Bəřīth Ḥădāshāh* ist es der Himmel, der eingerollt wird. Der Brief an die Hebräer spricht von den **shāmayim**, die alt werden wie ein Kleidungsstück: „*Und wie einen Mantel wirst du sie* helixeis“ (*Hebräer* 1:12). Er zitiert einen Psalm, in dem das Hebräische etwas anderes sagt: Du wirst sie wechseln, und sie werden vergehen (*Psalmen* 102:27 (102:26)). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dort schon *helixeis*.
 
-Die *Offenbarung* nimmt einen anderen Gegenstand: „*Der* **shāmayim** *zog sich zurück wie eine Schriftrolle,* helissomenon“ (*Offenbarung* 6:14). Das Bild steht bei [[Yeshaʿyahu|Yəshaʿyāhū]]: Die **shāmayim** „*werden zusammengerollt wie eine Schriftrolle*“ (*Jesaja* 34:4). Auch dort verwendet die Septuaginta *helissō*.
+Die *Offenbarung* nimmt einen anderen Gegenstand: „*Der* **shāmayim** *zog sich zurück wie eine Schriftrolle,* helissomenon“ (*Offenbarung* 6:14). Das Bild steht bei [[Yeshaʿyahu|YəshaʿYāhū]]: Die **shāmayim** „*werden zusammengerollt wie eine Schriftrolle*“ (*Jesaja* 34:4). Auch dort verwendet die Septuaginta *helissō*.
 
 ## Woher wir das wissen
 

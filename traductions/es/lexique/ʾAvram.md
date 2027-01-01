@@ -68,3 +68,5 @@ Lo que toca su historia: la **bəřīth**, la **ʾĕmūnāh**, la **tsədāqāh*
 ## Source
 
 87 · אַבְרָם
+
+Nature : personne

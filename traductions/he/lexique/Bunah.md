@@ -29,3 +29,5 @@
 ## Source
 
 946 · בּוּנָה
+
+Nature : personne

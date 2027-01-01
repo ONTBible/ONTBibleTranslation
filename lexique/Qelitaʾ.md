@@ -14,7 +14,7 @@
 
 ## Un Léwī du temps d'ʿÈzřāʾ
 
-Qəlītāʾ est le neuvième des treize hommes qui font comprendre la *tōřāh* au peuple (*Néhémie* 8:7). Il met ensuite son sceau sur l'engagement écrit de tous, avec les autres [[Lewi|Ləwiyyim]], juste après [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 10:11 (10:10)).
+Qəlītāʾ est le neuvième des treize hommes qui font comprendre la *tōřāh* au peuple (*Néhémie* 8:7). Il met ensuite son sceau sur l'engagement écrit de tous, avec les autres [[Lewi|Ləwiyyim]], juste après [[Hodiyyah-qui-explique-la-torah|HōdiYYāh]] (*Néhémie* 10:11 (10:10)).
 
 Le livre d'*Esdras* parle aussi d'un [[Lewi|Léwī]] appelé [[Qelayah|Qélāyāh]], « *c'est Qəlītāʾ* ». Il avait épousé une étrangère (*Esdras* 10:23). C'est peut-être le même homme. Dans ce cas, il promet plus tard, avec les autres, de ne plus faire de tels mariages (*Néhémie* 10:31 (10:30)).
 
@@ -29,3 +29,5 @@ Le livre d'*Esdras* parle aussi d'un [[Lewi|Léwī]] appelé [[Qelayah|Qélāyā
 — · קְלִיטָא
 
 Le numéro 7042 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

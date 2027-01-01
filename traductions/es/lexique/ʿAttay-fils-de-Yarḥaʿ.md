@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · עַתַּי
 
 Varias personas llevan este nombre; el número 6262 es el de todas ellas.
+
+Nature : personne

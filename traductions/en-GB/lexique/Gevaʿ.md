@@ -22,7 +22,7 @@ Gèvaʿ is in the land of [[Binyamin|Binyāmin]], some ten kilometres north of [
 
 ## The border
 
-When the kingdom splits in two, Gèvaʿ is on the boundary. [[Baʿshaʾ|Baʿshāʾ]], king of [[Yisraʾel|Yisřāʾél]], fortifies [[Ramah|Řāmāh]] to close the road. [[ʾAsaʾ|ʾĀsāʾ]], king of [[Yehudah|Yəhūdāh]], pays the king of [[ʾAram|ʾĂřām]] to attack [[Baʿshaʾ|Baʿshāʾ]], who has to leave. [[ʾAsaʾ|ʾĀsāʾ]] takes the stones and the wood left there, and with them builds Gèvaʿ and [[Mitspah|Mitspāh]] (*1 Kings* 15:22).
+When the kingdom splits in two, Gèvaʿ is on the boundary. [[Baʿshaʾ|Baʿshāʾ]], king of [[Yisraʾel|YisřāʾÉl]], fortifies [[Ramah|Řāmāh]] to close the road. [[ʾAsaʾ|ʾĀsāʾ]], king of [[Yehudah|Yəhūdāh]], pays the king of [[ʾAram|ʾĂřām]] to attack [[Baʿshaʾ|Baʿshāʾ]], who has to leave. [[ʾAsaʾ|ʾĀsāʾ]] takes the stones and the wood left there, and with them builds Gèvaʿ and [[Mitspah|Mitspāh]] (*1 Kings* 15:22).
 
 To say “the whole kingdom of [[Yehudah|Yəhūdāh]]”, people then say “*from Gèvaʿ to [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]*” (*2 Kings* 23:8).
 
@@ -43,3 +43,5 @@ Across from it: [[Mikhmas|Mikhmās]]. Those who camp there: [[Shaʾul-fils-de-Qi
 ## Source
 
 1387 · גֶּבַע
+
+Nature : lieu

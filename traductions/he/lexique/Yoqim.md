@@ -29,3 +29,5 @@
 ## Source
 
 3137 · יוֹקִים
+
+Nature : personne

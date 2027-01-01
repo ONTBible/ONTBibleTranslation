@@ -32,3 +32,5 @@ The ancestor: [[Reʿu|Řəʿū]]. The larger people: [[ʾAram|ʾĂřām]]. The l
 ## Source
 
 — · Ruʾua
+
+Nature : peuple

@@ -1,4 +1,4 @@
-# Būnnī, father of Ḥăshavyāh
+# Būnnī, father of ḤăshavYāh
 
 ## Pronunciation
 
@@ -13,18 +13,18 @@
 
 ## The last name of the line
 
-[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]] is the first of the [[Lewi|Ləwiyyim]] listed in [[Yerushalayim|Yəřūshālayim]], in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. They are the men of the tribe of [[Lewi|Léwī]] who help at the sanctuary. Four ancestors are given, and Būnnī is the most distant (*Nehemiah* 11:15). The book of *Chronicles* copies the same line, but it ends differently: instead of Būnnī, it writes “*from among the sons of [[Merari|Məřāřī]]*” (*1 Chronicles* 9:14). [[Merari|Məřāřī]] is one of the three branches of the tribe.
+[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]] is the first of the [[Lewi|Ləwiyyim]] listed in [[Yerushalayim|Yəřūshālayim]], in the time of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. They are the men of the tribe of [[Lewi|Léwī]] who help at the sanctuary. Four ancestors are given, and Būnnī is the most distant (*Nehemiah* 11:15). The book of *Chronicles* copies the same line, but it ends differently: instead of Būnnī, it writes “*from among the sons of [[Merari|Məřāřī]]*” (*1 Chronicles* 9:14). [[Merari|Məřāřī]] is one of the three branches of the tribe.
 
 ## See also
 
-Son: [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]].
+Son: [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]].
 
 ## The same name
 
 Two other people bear it.
 
 - [[Bunni-Lewi-sur-les-marches|Bunnī, Léwī on the steps]]
-- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, leader of the people under Nəḥèmyāh]]
+- [[Bunni-chef-du-peuple-sous-Neḥemyah|Bunnī, leader of the people under NəḥèmYāh]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · בּוּנִּי
 
 Several people bear this name; the number 1138 belongs to all of them.
+
+Nature : personne

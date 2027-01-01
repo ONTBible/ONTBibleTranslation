@@ -1,4 +1,4 @@
-# Shèmaʿ, Sohn von Yōʾél
+# Shèmaʿ, Sohn von YōʾÉl
 
 ## Aussprache
 
@@ -19,7 +19,7 @@ Zur Zeit des **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] führt dieser Stamm
 
 ## Siehe auch
 
-Das Haus: [[Yoʾel-pere-de-Shemaʿ|Yōʾél]], der Vater.
+Das Haus: [[Yoʾel-pere-de-Shemaʿ|YōʾÉl]], der Vater.
 
 Der Sohn: [[ʿAzaz-fils-de-Shemaʿ|ʿĀzāz]].
 
@@ -43,3 +43,5 @@ Drei weitere Personen tragen ihn.
 — · שֶׁמַע
 
 Mehrere Personen tragen diesen Namen; die Nummer 8087 gehört ihnen allen.
+
+Nature : personne

@@ -12,7 +12,7 @@
 
 ## Responde a la llamada
 
-Yōvāv reina en [[Madon|Mādōn]], una ciudad del septentrión de [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], el **mèlèkh** de [[Ḥatsor|Ḥātsōř]], le envía un mensaje para unirse contra [[Yisraʾel|Yisřāʾél]] (*Josué* 11:1). Es el único de los reyes invitados cuyo nombre se da.
+Yōvāv reina en [[Madon|Mādōn]], una ciudad del septentrión de [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], el **mèlèkh** de [[Ḥatsor|Ḥātsōř]], le envía un mensaje para unirse contra [[Yisraʾel|YisřāʾÉl]] (*Josué* 11:1). Es el único de los reyes invitados cuyo nombre se da.
 
 Acampan juntos junto a las aguas de [[Merom|Méřōm]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] llega de repente y los pone en fuga. Hace cortar los jarretes de los caballos y quemar los carros (*Josué* 11:9). Al **mèlèkh** de [[Madon|Mādōn]] se lo cuenta entre los reyes vencidos, sin su nombre (*Josué* 12:19).
 
@@ -37,3 +37,5 @@ Otras cuatro personas lo llevan.
 — · יוֹבָב
 
 Varias personas llevan este nombre; el número 3103 es el de todas ellas.
+
+Nature : personne

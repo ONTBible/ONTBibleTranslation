@@ -31,3 +31,5 @@ Tèlaḥ（テラ゚ʿㇵ）は、[[ʾEfrayim|ʾÈfřayim]]（エㇷライィㇺ
 ## Source
 
 8520 · תֶּלַח
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Bilʿām* / בִּלְעָם). La ciudad se escribe como [[Bilʿam|Bilʿām]], el hombre al que hicieron venir para maldecir a [[Yisraʾel|Yisřāʾél]]. Pero es probablemente una forma corta de otro nombre, *Yivləʿām* (יִבְלְעָם), que la ciudad lleva en otros pasajes.
+(*Bilʿām* / בִּלְעָם). La ciudad se escribe como [[Bilʿam|Bilʿām]], el hombre al que hicieron venir para maldecir a [[Yisraʾel|YisřāʾÉl]]. Pero es probablemente una forma corta de otro nombre, *Yivləʿām* (יִבְלְעָם), que la ciudad lleva en otros pasajes.
 
 ## Una ciudad entregada
 
@@ -21,7 +21,7 @@ El libro de *Josué* hace la misma lista. En ese lugar nombra otras dos ciudades
 
 Con su nombre largo, la ciudad se da a [[Menashsheh|Mənashshèh]], aunque está en las tierras de [[Yissakhar|Yissākhāř]] (*Josué* 17:11). La tribu no logra expulsar a sus habitantes (*Jueces* 1:27).
 
-Cerca de ella termina la huida de [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. [[Yehuʾ|Yéhūʾ]] lo persigue y grita: «*¡A él también, golpéenlo!*» Lo golpean en su carro, «*en la subida de [[Gur|Gūř]], que está cerca de Yivləʿām*». Huye todavía hasta [[Megiddo|Məgiddō]], y allí muere (*2 Reyes* 9:27).
+Cerca de ella termina la huida de [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. [[Yehuʾ|Yéhūʾ]] lo persigue y grita: «*¡A él también, golpéenlo!*» Lo golpean en su carro, «*en la subida de [[Gur|Gūř]], que está cerca de Yivləʿām*». Huye todavía hasta [[Megiddo|Məgiddō]], y allí muere (*2 Reyes* 9:27).
 
 ## Dónde está
 
@@ -42,3 +42,5 @@ El hombre del mismo nombre: [[Bilʿam|Bilʿām]]. Donde muere el rey herido: [[M
 1109 b · בִּלְעָם
 
 El número 1109 a es el del hombre, [[Bilʿam|Bilʿām]]. Con la forma *Yivləʿām*, la ciudad lleva el número 2991.
+
+Nature : lieu

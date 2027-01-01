@@ -1,4 +1,4 @@
-# ʾĂvīřām, son of Ḥīʾél
+# ʾĂvīřām, son of ḤīʾÉl
 
 ## Pronunciation
 
@@ -15,13 +15,13 @@
 
 ## The firstborn of Yəřīḥoh
 
-[[Ḥiʾel|Ḥīʾél]] rebuilds the city of [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām is his eldest son. “*At the price of ʾĂvīřām, his firstborn, he laid its foundations*” (*1 Kings* 16:34).
+[[Ḥiʾel|ḤīʾÉl]] rebuilds the city of [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām is his eldest son. “*At the price of ʾĂvīřām, his firstborn, he laid its foundations*” (*1 Kings* 16:34).
 
 So the boy dies at the beginning of the work. Was it an accident, an illness? Was he killed for the building? The text does not say. It only recalls an ancient word of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who had announced it.
 
 ## See also
 
-House: [[Ḥiʾel|Ḥīʾél]], the father.
+House: [[Ḥiʾel|ḤīʾÉl]], the father.
 
 Brother: [[Seguv-fils-de-Ḥiʾel|Səgūv]].
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · אֲבִירָם
 
 Several people bear this name; the number 48 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿUzzīʾél, son of Ḥařhăyāh
+# ʿUzzīʾÉl, son of ḤařhăYāh
 
 ## Pronunciation
 
@@ -11,25 +11,25 @@
 
 ## The **Shém**
 
-(*ʿUzzīʾél* / עֻזִּיאֵל) means “my strength is **ʾÉl**”. **ʾÉl** means God.
+(*ʿUzzīʾÉl* / עֻזִּיאֵל) means “my strength is **ʾÉl**”. **ʾÉl** means God.
 
 ## The goldsmith
 
-ʿUzzīʾél melts and works precious metals. On the building site of the wall, he repairs a section between the men of [[Givʿon|Givʿōn]] and [[Ḥananyah-le-parfumeur|Ḥănanyāh]] the perfumer (*Nehemiah* 3:8). He is not the only one of his trade to come: other goldsmiths complete the circuit of the city, with the merchants, near the Sheep Gate (*Nehemiah* 3:32). The book says nothing else about him.
+ʿUzzīʾÉl melts and works precious metals. On the building site of the wall, he repairs a section between the men of [[Givʿon|Givʿōn]] and [[Ḥananyah-le-parfumeur|ḤănanYāh]] the perfumer (*Nehemiah* 3:8). He is not the only one of his trade to come: other goldsmiths complete the circuit of the city, with the merchants, near the Sheep Gate (*Nehemiah* 3:32). The book says nothing else about him.
 
 ## See also
 
-House: [[Ḥarhayah|Ḥařhăyāh]], the father.
+House: [[Ḥarhayah|ḤařhăYāh]], the father.
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél, descendant of Yədūthūn]]
-- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél, son of Bèlaʿ]]
-- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél, son of Hémān]]
-- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél, son of Qəhāth]]
-- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél, son of Yishʿī]]
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾÉl, descendant of Yədūthūn]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl, son of Bèlaʿ]]
+- [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl, son of Hémān]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl, son of Qəhāth]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl, son of Yishʿī]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Five other people bear it.
 — · עֻזִּיאֵל
 
 Several people bear this name; the number 5816 belongs to all of them.
+
+Nature : personne

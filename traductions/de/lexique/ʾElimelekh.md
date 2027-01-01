@@ -17,7 +17,7 @@ Er eröffnet das Buch *Řūth*, und er verlässt es im dritten Vers.
 
 „*In den Tagen, als die **shofətīm** richteten, kam eine Hungersnot ins Land.*“ Ein **ʾīsh** bricht auf aus [[Beit-Leḥem|Béth Lèḥèm]] — ==dem Haus des Brotes== —, weil es kein Brot mehr gibt, und geht als Gast in die Felder von [[Mōʾāv]], mit seiner **ʾishshāh** [[Naʿomi|Noʿŏmī]] und seinen beiden Söhnen. Er stirbt dort. Der Text sagt weder wie noch warum.
 
-Die Zeit, in der er lebt, ist die, die *Richter* 21:25 als letztes Wort zusammenfasst: ==Es gab keinen **mèlèkh** in [[Yisřāʾél]]==. Ein Mann, dessen **shém** „mein **ʾÉl** ist **mèlèkh**“ sagt, lebt in dieser Zeit. Der Text stellt die beiden nicht nebeneinander. Die Weisen Israels aber haben sich bei diesem Namen aufgehalten. In *Ruth Rabbah* (2:5) ändern sie ihn um einen Vokal: nicht mehr *ʾélī*, „mein **ʾÉl**“, sondern *ʾélay*, „zu mir“. „*Zu mir wird das Königtum kommen*“, sagte dieser Mann. Und das Buch endet tatsächlich mit einem **mèlèkh**: Sein letztes Wort ist [[Dāwid]] (*Rut* 4:22).
+Die Zeit, in der er lebt, ist die, die *Richter* 21:25 als letztes Wort zusammenfasst: ==Es gab keinen **mèlèkh** in [[YisřāʾÉl]]==. Ein Mann, dessen **shém** „mein **ʾÉl** ist **mèlèkh**“ sagt, lebt in dieser Zeit. Der Text stellt die beiden nicht nebeneinander. Die Weisen Israels aber haben sich bei diesem Namen aufgehalten. In *Ruth Rabbah* (2:5) ändern sie ihn um einen Vokal: nicht mehr *ʾélī*, „mein **ʾÉl**“, sondern *ʾélay*, „zu mir“. „*Zu mir wird das Königtum kommen*“, sagte dieser Mann. Und das Buch endet tatsächlich mit einem **mèlèkh**: Sein letztes Wort ist [[Dāwid]] (*Rut* 4:22).
 
 ### Was von ihm bleibt
 
@@ -40,3 +40,5 @@ Was sein **shém** trägt: **ʾÉl**, **mèlèkh**.
 ## Source
 
 458 · אֱלִימֶלֶךְ
+
+Nature : personne

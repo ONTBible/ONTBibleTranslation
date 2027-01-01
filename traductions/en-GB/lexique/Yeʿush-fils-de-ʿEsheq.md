@@ -45,3 +45,5 @@ Four other people bear it.
 — · יְעוּשׁ
 
 Several people bear this name; the number 3266 belongs to all of them.
+
+Nature : personne

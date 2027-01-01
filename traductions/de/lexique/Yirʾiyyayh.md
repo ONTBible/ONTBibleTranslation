@@ -15,15 +15,15 @@
 
 ## Am Tor festgenommen
 
-Das Heer von [[Bavel|Bāvèl]] ist für eine Weile abgezogen. [[Yirmeyahu|Yiřməyāhū]] nutzt das, um [[Yerushalayim|Yəřūshālayim]] zu verlassen: Er will in das Land [[Binyamin|Binyāmin]] gehen, um dort seinen Anteil an einem Besitz zu holen.
+Das Heer von [[Bavel|Bāvèl]] ist für eine Weile abgezogen. [[Yirmeyahu|YiřməYāhū]] nutzt das, um [[Yerushalayim|Yəřūshālayim]] zu verlassen: Er will in das Land [[Binyamin|Binyāmin]] gehen, um dort seinen Anteil an einem Besitz zu holen.
 
-Am Tor von [[Binyamin|Binyāmin]] befehligt Yiřʾiyyāyh die Wache. Er packt ihn: „*Du läufst zu den [[Kasdim|Kasdīm]] über!*“ Die [[Kasdim|Kasdīm]], das sind die Leute von [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] wehrt sich: „*Das ist falsch, ich laufe nicht zu den [[Kasdim|Kasdīm]] über*“ (*Jeremia* 37:13-14).
+Am Tor von [[Binyamin|Binyāmin]] befehligt Yiřʾiyyāyh die Wache. Er packt ihn: „*Du läufst zu den [[Kasdim|Kasdīm]] über!*“ Die [[Kasdim|Kasdīm]], das sind die Leute von [[Bavel|Bāvèl]]. [[Yirmeyahu|YiřməYāhū]] wehrt sich: „*Das ist falsch, ich laufe nicht zu den [[Kasdim|Kasdīm]] über*“ (*Jeremia* 37:13-14).
 
-Der Offizier hört nicht auf ihn. Abwegig war die Anklage nicht: [[Yirmeyahu|Yiřməyāhū]] riet dem Volk selbst, sich zu ergeben. Er führt ihn zu den **sāřīm**, den hohen Verantwortlichen, die ihn schlagen und einsperren lassen.
+Der Offizier hört nicht auf ihn. Abwegig war die Anklage nicht: [[Yirmeyahu|YiřməYāhū]] riet dem Volk selbst, sich zu ergeben. Er führt ihn zu den **sāřīm**, den hohen Verantwortlichen, die ihn schlagen und einsperren lassen.
 
 ## Siehe auch
 
-Das Haus: [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], der Vater.
+Das Haus: [[Shelemyah-fils-de-Ḥananyah|ShèlèmYāh]], der Vater.
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Das Haus: [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], der Vater.
 ## Source
 
 3376 · יִרְאִיָּיה
+
+Nature : personne

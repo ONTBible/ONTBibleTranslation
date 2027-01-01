@@ -19,7 +19,7 @@ Zuerst eine Absage. [[Shaʾul-de-Tarsos|Shāʾūl]] hat gerade gesagt, dass die,
 
 „*Dieser Art*“ lässt Platz für eine andere. Von den 11 Stellen stehen 6 im zweiten Brief an die Korinther. [[Shaʾul-de-Tarsos|Shāʾūl]] spricht dort von seiner eigenen: „*Denn unsere* kaukhēsis *ist diese: das Zeugnis unseres Gewissens*“ (*2. Korinther* 1:12).
 
-Sie kommt ihm auch von den Menschen. Er fragt die Thessalonicher: „*Wer ist denn unsere Hoffnung oder unsere Freude oder unser Siegeskranz der* kaukhēseōs? *Seid nicht auch ihr es* […]?“ (*1. Thessalonicher* 2:19). Schon [[Yeḥezqeʾl|Yəḥèzqéʾl]] sprach von einer prächtigen Krone, die auf einen Kopf gesetzt wird (*Ezechiel* 16:12), und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort genau dieses Wort.
+Sie kommt ihm auch von den Menschen. Er fragt die Thessalonicher: „*Wer ist denn unsere Hoffnung oder unsere Freude oder unser Siegeskranz der* kaukhēseōs? *Seid nicht auch ihr es* […]?“ (*1. Thessalonicher* 2:19). Schon [[Yeḥezqeʾl|YəḥèzqÉʾl]] sprach von einer prächtigen Krone, die auf einen Kopf gesetzt wird (*Ezechiel* 16:12), und die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dort genau dieses Wort.
 
 ## Woher wir das wissen
 

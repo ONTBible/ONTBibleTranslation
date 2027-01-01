@@ -10,7 +10,7 @@
 
 The (*odunē* / ὀδύνη) is pain, that of the body or that of grief. One Greek author warns that out of a small *odunē* great suffering can come.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] uses it of himself: “*I have a great sadness, and an unceasing* odunē *in my* **lév**” (*Romans* 9:2). He is thinking of his brothers by birth, the people of [[Yisraʾel|Yisřāʾél]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] uses it of himself: “*I have a great sadness, and an unceasing* odunē *in my* **lév**” (*Romans* 9:2). He is thinking of his brothers by birth, the people of [[Yisraʾel|YisřāʾÉl]].
 
 The other use adds the image of a sharp point. Some people, seized by the love of money, have gone astray, “*and they have pierced themselves with many* odunai” (*1 Timothy* 6:10). ==Here, the wound is one you give yourself.==
 

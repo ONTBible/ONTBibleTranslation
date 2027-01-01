@@ -34,3 +34,5 @@ House: [[Beʾeri-le-Ḥitti|Bəʾéřī]], the father.
 ## Source
 
 3067 · יְהוּדִית
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 Un champ est vendu. L'homme prélève une part du prix, puis il apporte le reste. Le verbe (*nosfizomai* / νοσφίζομαι) dit ce prélèvement : ==mettre de côté pour soi==, détourner. Il vient de *nosfi*, « à part, à l'écart ». Chez les vieux poètes grecs, il voulait dire se détourner de quelqu'un, l'abandonner.
 
-L'homme du champ s'appelle [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] : « *il* enosfisato *une part du prix, et sa femme le savait aussi* » (*Actes* 5:2). Le verset suivant reprend le verbe dans la question de [[Kefaʾ|Kéfāʾ]]. Celui-ci précise ensuite que l'argent était à la disposition du vendeur. Il lui reproche d'avoir menti.
+L'homme du champ s'appelle [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] : « *il* enosfisato *une part du prix, et sa femme le savait aussi* » (*Actes* 5:2). Le verset suivant reprend le verbe dans la question de [[Kefaʾ|Kéfāʾ]]. Celui-ci précise ensuite que l'argent était à la disposition du vendeur. Il lui reproche d'avoir menti.
 
 La Septante, la traduction grecque de la Bible hébraïque, emploie ce verbe dans l'histoire de [[ʿAkhan|ʿĀkhān]], qui avait pris de ce qui était voué à **YHWH** (*Josué* 7:1).
 

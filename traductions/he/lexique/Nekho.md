@@ -48,3 +48,5 @@
 ## Source
 
 5224 · נְכוֹ
+
+Nature : personne

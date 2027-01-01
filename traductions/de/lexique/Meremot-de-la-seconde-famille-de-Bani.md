@@ -20,7 +20,7 @@ Zur selben Zeit lebt ein bekannterer [[Meremot-fils-d-ʾUriyyah|Məřémōth]], 
 
 Eine weitere Person trägt ihn.
 
-- [[Meremot-fils-d-ʾUriyyah|Məřémōth, Sohn von ʾŪřiyyāh]]
+- [[Meremot-fils-d-ʾUriyyah|Məřémōth, Sohn von ʾŪřiYYāh]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · מְרֵמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4822 gehört ihnen allen.
+
+Nature : personne

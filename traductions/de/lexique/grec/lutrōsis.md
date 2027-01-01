@@ -12,7 +12,7 @@
 
 Die (*lutrōsis* / λύτρωσις) ist das Loskaufen selbst: Gefangene, die man befreit, ein Pfand, das man zurückholt. Das Lösegeld, *lutron*, ist die Summe; die *lutrōsis* ist das, was man damit erreicht.
 
-Die ersten beiden Stellen stehen am Anfang von *Lukas*, bei zwei alten Menschen. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] segnet **ʾĔlohīm**, der „*seinem Volk eine* lutrōsin *verschafft hat*“ (*Lukas* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] spricht von dem Kind zu allen, die „*die* lutrōsin *von* [[Yerushalayim|Yəřūshālayim]] *erwarteten*“ (*Lukas* 2:38). ==Ein Volk und eine Stadt sollen freikommen.==
+Die ersten beiden Stellen stehen am Anfang von *Lukas*, bei zwei alten Menschen. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] segnet **ʾĔlohīm**, der „*seinem Volk eine* lutrōsin *verschafft hat*“ (*Lukas* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] spricht von dem Kind zu allen, die „*die* lutrōsin *von* [[Yerushalayim|Yəřūshālayim]] *erwarteten*“ (*Lukas* 2:38). ==Ein Volk und eine Stadt sollen freikommen.==
 
 Schon ein Psalm trug diese Erwartung in sich: Bei **YHWH** ist der **ḥèsèd**, und reichlich ist bei ihm die *pədūth*, der Loskauf (*Psalmen* 130:7). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, setzt dafür *lutrōsis*.
 

@@ -43,3 +43,5 @@ La ville entre les deux montagnes : [[Shekhem|Shəkhèm]]. La montagne d'en face
 — · עֵיבָל
 
 Le numéro 5858 sert aussi à ʿÉvāl, un fils de Shōvāl, et à une seconde forme du nom de ʿŌvāl.
+
+Nature : lieu

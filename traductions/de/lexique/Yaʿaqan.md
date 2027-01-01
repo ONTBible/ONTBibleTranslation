@@ -16,7 +16,7 @@
 
 Yaʿăqān ist der dritte Sohn von [[ʾEtser|ʾÉtsèř]], einem der Oberhäupter, die im Land [[Seʿir|Séʿīř]] lebten, vor den Söhnen von [[ʿEsaw|ʿÉsāw]] (*1. Chronik* 1:42).
 
-Viel später zieht das Volk [[Yisraʾel|Yisřāʾél]] nach seinem Auszug aus [[Mitsrayim|Mitsřayim]] durch die Wüste. Einer seiner Lagerplätze heißt [[Bene-Yaʿaqan|Bəné Yaʿăqān]], „die Söhne von Yaʿăqān“ (*Numeri* 33:31). Es gab dort Brunnen (*Deuteronomium* 10:6). Vielleicht ist es der Ort seiner Familie. Der Text sagt es nicht.
+Viel später zieht das Volk [[Yisraʾel|YisřāʾÉl]] nach seinem Auszug aus [[Mitsrayim|Mitsřayim]] durch die Wüste. Einer seiner Lagerplätze heißt [[Bene-Yaʿaqan|Bəné Yaʿăqān]], „die Söhne von Yaʿăqān“ (*Numeri* 33:31). Es gab dort Brunnen (*Deuteronomium* 10:6). Vielleicht ist es der Ort seiner Familie. Der Text sagt es nicht.
 
 ## Siehe auch
 
@@ -33,3 +33,5 @@ Die Brüder: [[Bilhan-fils-de-ʾEtser|Bilhān]] und [[Zaʿawan|Zaʿăwān]].
 ## Source
 
 3292 · יַעֲקָן
+
+Nature : personne

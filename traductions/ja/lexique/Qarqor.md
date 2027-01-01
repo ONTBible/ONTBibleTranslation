@@ -32,3 +32,5 @@ Qařqoř（ʿカㇽʿコㇽ）は、[[Yarden|Yařdén]]（ヤㇽデーン）の�
 ## Source
 
 7174 · קַרְקֹר
+
+Nature : lieu

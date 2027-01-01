@@ -46,3 +46,5 @@
 ## Source
 
 8423 · תּוּבַל קַיִן
+
+Nature : personne

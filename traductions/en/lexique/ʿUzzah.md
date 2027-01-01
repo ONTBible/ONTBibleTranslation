@@ -37,3 +37,5 @@ Son: [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]].
 — · עֻזָּה
 
 Several people bear this name; the number 5798 belongs to all of them.
+
+Nature : personne

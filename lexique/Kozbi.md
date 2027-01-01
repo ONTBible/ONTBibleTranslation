@@ -10,7 +10,7 @@
 
 ## La fille d'un chef
 
-Kozbī est une femme de [[Midyan|Midyān]]. Son père, [[Tsur-pere-de-Kozbi|Tsūř]], y est chef de plusieurs clans. [[Zimri-fils-de-Saluʾ|Zimřī]], un chef de [[Yisraʾel|Yisřāʾél]], l'amène dans le camp, et ils meurent ensemble, percés d'un coup de lance (*Nombres* 25:8 ; 25:15).
+Kozbī est une femme de [[Midyan|Midyān]]. Son père, [[Tsur-pere-de-Kozbi|Tsūř]], y est chef de plusieurs clans. [[Zimri-fils-de-Saluʾ|Zimřī]], un chef de [[Yisraʾel|YisřāʾÉl]], l'amène dans le camp, et ils meurent ensemble, percés d'un coup de lance (*Nombres* 25:8 ; 25:15).
 
 Le récit ne rapporte aucune parole d'elle. Mais son nom revient aussitôt après : **YHWH** ordonne de combattre [[Midyan|Midyān]], à cause de ce qui s'est passé à [[Peʿor|Pəʿōř]] et « *à cause de Kozbī* » (*Nombres* 25:18).
 
@@ -27,3 +27,5 @@ Sa maison : [[Tsur-pere-de-Kozbi|Tsūř]] son père.
 ## Source
 
 3579 · כָּזְבִּי
+
+Nature : personne

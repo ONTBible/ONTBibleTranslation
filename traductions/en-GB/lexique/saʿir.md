@@ -41,7 +41,7 @@ The word comes back in the time of the kings. [[Yarovʿam|Yāřovʿām]] “*est
 
 Had he made only the calves, or the **səʿīřīm** too? The sentence allows both. In one case, the **səʿīřīm** are figures made by hand, like the calves; in the other, beings that people serve. ==The text does not decide.==
 
-Several scholars find them again in [[Yerushalayim|Yəřūshālayim]]. There King [[Yoʾshiyyahu|Yoʾshiyyāhū]] pulls down “*the high places of the gates*” (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Kings* 23:8. Keep the consonants, change the points, and you would read *ha-səʿīřīm*, “the high places of the hairy ones”. This is a proposal: the points in the manuscript do say “gates”.
+Several scholars find them again in [[Yerushalayim|Yəřūshālayim]]. There King [[Yoʾshiyyahu|YoʾshiYYāhū]] pulls down “*the high places of the gates*” (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Kings* 23:8. Keep the consonants, change the points, and you would read *ha-səʿīřīm*, “the high places of the hairy ones”. This is a proposal: the points in the manuscript do say “gates”.
 
 ### In the ruins
 
@@ -80,7 +80,7 @@ Hebrew holds together what English separates. So the ONT translates the goat, wh
 
 ## Formes
 
-saʿir · seʿirim · la-seʿirim · u-seʿirim · we-saʿir · we-la-seʿirim · Saʿir · Seʿirim · səʿīřīm
+saʿir · we-saʿir · Saʿir
 
 ## Source
 

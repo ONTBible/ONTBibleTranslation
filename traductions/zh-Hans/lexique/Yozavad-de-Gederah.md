@@ -23,14 +23,14 @@
 
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（约¯扎¯瓦¯德），娶了外族女人的 Léwī（莱威¯）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（约¯扎¯瓦¯德），负责外面工作的人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（约¯扎¯瓦¯德），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（约¯扎¯瓦¯德），YoʾshiYYāhū（约′席伊雅¯胡¯）时期 Ləwiyyim（乐威伊易姆）的首领]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（约¯扎¯瓦¯德），Shimʿāth（席姆亚¯思）的儿子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（约¯扎¯瓦¯德），Yéshūaʿ（叶舒¯娅鄂）的儿子]]
 - [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād（约¯扎¯瓦¯德），Pashḥūř（帕什户¯尔）家族的 kohén（科亥恩）]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（约¯扎¯瓦¯德），Mənashshèh（默纳什榭°）那里第一个叫这个名字的人]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（约¯扎¯瓦¯德），讲解 tōřāh（托¯喇¯°）的人]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（约¯扎¯瓦¯德），Mənashshèh（默纳什榭°）那里第二个叫这个名字的人]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（约¯扎¯瓦¯德），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（约¯扎¯瓦¯德），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · יוֹזָבָד
 
 叫这个名字的不止一个人；编号 3107 是他们共用的。
+
+Nature : personne

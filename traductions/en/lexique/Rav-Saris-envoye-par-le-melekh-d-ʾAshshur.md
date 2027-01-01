@@ -29,3 +29,5 @@ They stop near the channel of the upper pool, on the road to the field where clo
 — · רַב־סָרִיס
 
 Several people bear this name; the number 7249 belongs to all of them.
+
+Nature : personne

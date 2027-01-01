@@ -13,7 +13,7 @@ Thick mud, the mud of a mire or a sewer: the (*borboros* / βόρβορος). Th
 
 The word comes up in a proverb, about people who have known “*the way of* **tsədāqāh**” and have turned back. “*The dog that went back to its own vomit*”, and “*the sow that was washed, only to roll in the* borboros” (*2 Peter* 2:22).
 
-In the Septuagint, the Greek translation of the Hebrew Bible, only one use could be compared. It is the mud of the cistern into which [[Yirmeyahu|Yiřməyāhū]] is lowered with ropes, and where he sinks (*Jeremiah* 38:6). The Hebrew says *tīt*.
+In the Septuagint, the Greek translation of the Hebrew Bible, only one use could be compared. It is the mud of the cistern into which [[Yirmeyahu|YiřməYāhū]] is lowered with ropes, and where he sinks (*Jeremiah* 38:6). The Hebrew says *tīt*.
 
 ## How we know this
 

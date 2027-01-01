@@ -12,7 +12,7 @@ Le casque : ce qui va « autour de la tête ». Le mot (*perikefalaia* / πε�
 
 Ici, il ne sert que d'image, deux fois, et chaque fois avec la délivrance. « *Recevez la* perikefalaian *de la délivrance* », dit la lettre aux Éphésiens (*Éphésiens* 6:17). Aux Thessaloniciens, [[Shaʾul-de-Tarsos|Shāʾūl]] parle de revêtir « *pour* perikefalaian, *l'espérance de la délivrance* » (*1 Thessaloniciens* 5:8).
 
-L'image vient de [[Yeshaʿyahu|Yəshaʿyāhū]]. Là, c'est **YHWH** qui s'arme : il revêt la **tsədāqāh** comme une cuirasse, avec « *un casque de délivrance sur sa tête* » (*Ésaïe* 59:17). L'hébreu dit *kōvaʿ*, et la Septante, la traduction grecque de la Bible hébraïque, y met *perikefalaia*.
+L'image vient de [[Yeshaʿyahu|YəshaʿYāhū]]. Là, c'est **YHWH** qui s'arme : il revêt la **tsədāqāh** comme une cuirasse, avec « *un casque de délivrance sur sa tête* » (*Ésaïe* 59:17). L'hébreu dit *kōvaʿ*, et la Septante, la traduction grecque de la Bible hébraïque, y met *perikefalaia*.
 
 ## D'où nous le savons
 

@@ -13,9 +13,9 @@
 
 ## 从荒漠来的两个名字？
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒） [[Mivsam-fils-de-Yishmaʿeʾl|有个儿子]]叫 Mivsām（米弗萨¯姆），下一个叫 [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂；*创世记* 25:13-14）。而在 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派里，这两个名字又一起出现：[[Shallum-fils-de-Shaʾul|Shallum]]（沙勒鲁姆）的儿子 Mivsām（米弗萨¯姆），接着是他的儿子 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂；*历代志上* 4:25）。
+[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒） [[Mivsam-fils-de-Yishmaʿeʾl|有个儿子]]叫 Mivsām（米弗萨¯姆），下一个叫 [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]（米什玛¯鄂；*创世记* 25:13-14）。而在 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派里，这两个名字又一起出现：[[Shallum-fils-de-Shaʾul|Shallum]]（沙勒鲁姆）的儿子 Mivsām（米弗萨¯姆），接着是他的儿子 [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]]（米什玛¯鄂；*历代志上* 4:25）。
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）住在南边，荒漠的边上，[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的人常从那里经过。也许有些家族混在了一起。文本没有说。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）住在南边，荒漠的边上，[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的人常从那里经过。也许有些家族混在了一起。文本没有说。
 
 ## 另见
 
@@ -27,7 +27,7 @@
 
 另有一个人也叫这个名字。
 
-- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām（米弗萨¯姆），Yishmāʿéʾl（易什玛¯蔼′勒）的儿子]]
+- [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām（米弗萨¯姆），YishmāʿÉʾl（易什玛¯蔼′勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@
 — · מִבְשָׂם
 
 叫这个名字的不止一个人；编号 4017 是他们共用的。
+
+Nature : personne

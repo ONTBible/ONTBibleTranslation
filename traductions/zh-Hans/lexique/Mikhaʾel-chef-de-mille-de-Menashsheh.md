@@ -1,4 +1,4 @@
-# Mīkhāʾél（米¯桦¯埃勒），Mənashshèh（默纳什榭°）的千夫长
+# MīkhāʾÉl（米¯桦¯埃勒），Mənashshèh（默纳什榭°）的千夫长
 
 ## 读音
 
@@ -9,26 +9,26 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mīkhāʾél* / מִיכָאֵל）（米¯桦¯埃勒）是一个问句：“谁像 **ʾÉl**（埃勒）？”**ʾÉl**（埃勒）是上帝的一个名称。
+（*MīkhāʾÉl* / מִיכָאֵל）（米¯桦¯埃勒）是一个问句：“谁像 **ʾÉl**（埃勒）？”**ʾÉl**（埃勒）是上帝的一个名称。
 
 ## 对付那帮人
 
-Mīkhāʾél（米¯桦¯埃勒）统领 [[Menashsheh|Mənashshèh]]（默纳什榭°）支派的一千人。[[Dawid|Dāwid]]（达¯威德）正要回 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），他来投奔（*历代志上* 12:21 (12:20)）。他来得正是时候。他和六个同伴帮助 [[Dawid|Dāwid]]（达¯威德）“*对付那帮人*”（*历代志上* 12:22 (12:21)）。这大概是指 [[ʿAmaleq|ʿĂmāléqī]]（亚˘玛¯莱季¯）的强盗。他们刚刚烧了 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），掳走了妇女和孩子（*撒母耳记上* 30:1-2）。从那以后，这七个首领就在 [[Dawid|Dāwid]]（达¯威德）的军队里当了 **sāřīm**（萨¯哩¯姆），也就是统领。
+MīkhāʾÉl（米¯桦¯埃勒）统领 [[Menashsheh|Mənashshèh]]（默纳什榭°）支派的一千人。[[Dawid|Dāwid]]（达¯威德）正要回 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），他来投奔（*历代志上* 12:21 (12:20)）。他来得正是时候。他和六个同伴帮助 [[Dawid|Dāwid]]（达¯威德）“*对付那帮人*”（*历代志上* 12:22 (12:21)）。这大概是指 [[ʿAmaleq|ʿĂmāléqī]]（亚˘玛¯莱季¯）的强盗。他们刚刚烧了 [[Tsiqlag|Tsīqəlag]]（齐¯客拉格），掳走了妇女和孩子（*撒母耳记上* 30:1-2）。从那以后，这七个首领就在 [[Dawid|Dāwid]]（达¯威德）的军队里当了 **sāřīm**（萨¯哩¯姆），也就是统领。
 
 ## 同名的人
 
 另有十个人也叫这个名字。
 
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél（米¯桦¯埃勒），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél（米¯桦¯埃勒），Baʿăséyāh（巴亚˘塞雅¯°）的儿子]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél（米¯桦¯埃勒），Bəřiʿāh（伯哩亚¯°）的儿子]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél（米¯桦¯埃勒），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél（米¯桦¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél（米¯桦¯埃勒），Yəshīshay（耶席¯沙伊）的儿子]]
-- [[Mikhaʾel|Mīkhāʾél（米¯桦¯埃勒），malʾākh（玛勒阿¯赫）]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél（米¯桦¯埃勒），Səthūř（瑟素¯尔）的父亲]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél（米¯桦¯埃勒），Zəvadyāh（泽瓦德雅¯°）的父亲]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél（米¯桦¯埃勒），ʿOmřī（俄姆哩¯）的父亲]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl（米¯桦¯埃勒），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl（米¯桦¯埃勒），BaʿăséYāh（巴亚˘塞雅¯°）的儿子]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl（米¯桦¯埃勒），Bəřiʿāh（伯哩亚¯°）的儿子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl（米¯桦¯埃勒），YizřaḥYāh（易兹喇合雅¯°）的儿子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl（米¯桦¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Mikhaʾel-fils-de-Yeshishay|MīkhāʾÉl（米¯桦¯埃勒），Yəshīshay（耶席¯沙伊）的儿子]]
+- [[Mikhaʾel|MīkhāʾÉl（米¯桦¯埃勒），malʾākh（玛勒阿¯赫）]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl（米¯桦¯埃勒），Səthūř（瑟素¯尔）的父亲]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl（米¯桦¯埃勒），ZəvadYāh（泽瓦德雅¯°）的父亲]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl（米¯桦¯埃勒），ʿOmřī（俄姆哩¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@ Mīkhāʾél（米¯桦¯埃勒）统领 [[Menashsheh|Mənashshèh]]（默纳什
 — · מִיכָאֵל
 
 叫这个名字的不止一个人；编号 4317 是他们共用的。
+
+Nature : personne

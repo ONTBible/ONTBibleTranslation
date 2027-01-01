@@ -36,3 +36,5 @@ Le lieu voisin : [[Saleim]]. Celui qui immerge : [[Yoḥanan-fils-de-Zekharyah|Y
 ## Source
 
 G137 · Αἰνών
+
+Nature : lieu

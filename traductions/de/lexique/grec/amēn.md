@@ -32,7 +32,7 @@ In den Erzählungen über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wechselt das Wort d
 
 ### Ein Name
 
-Einmal bezeichnet *amēn* jemanden. Der Brief an die Versammlung von [[Laodikeia]] beginnt so: „*Das sagt der* Amēn, *der treue und wahre Zeuge*“ (*Offenbarung* 3:14). Schon [[Yeshaʿyahu|Yəshaʿyāhū]] sprach vom **ʾĔlohīm** des *ʾāmén* (*Jesaja* 65:16), von dem, bei dem man schwört, weil er hält.
+Einmal bezeichnet *amēn* jemanden. Der Brief an die Versammlung von [[Laodikeia]] beginnt so: „*Das sagt der* Amēn, *der treue und wahre Zeuge*“ (*Offenbarung* 3:14). Schon [[Yeshaʿyahu|YəshaʿYāhū]] sprach vom **ʾĔlohīm** des *ʾāmén* (*Jesaja* 65:16), von dem, bei dem man schwört, weil er hält.
 
 ## Woher wir das wissen
 

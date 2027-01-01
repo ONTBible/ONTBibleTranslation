@@ -29,7 +29,7 @@ Se los conoce primero por su trabajo. Homero, entre los griegos, habla de vestid
 
 De la misma costa viene otra cosa. [[Shelomoh|Shəlomoh]], viejo, camina detrás de [[ʿAshtoret|ʿAshtořèth]], el **ʾĕlohīm** de los Tsīdonīm (*1 Reyes* 11:5). [[ʾAḥʾav|ʾAḥʾāv]] se casa con [[ʾIzevel|ʾĪzèvèl]] y sirve al [[Baʿal]] (*1 Reyes* 16:31). *Ezequiel* 28:22 recibe una palabra contra la ciudad: «*aquí estoy contra ti, Tsīdon*».
 
-Y sin embargo, cuando el hambre cubre el país, es allí adonde **YHWH** envía a [[ʾEliyyahu|ʾÉliyyāhū]], a casa de una viuda de [[Tsarefat|Tsāřəfath]], «*que está en Tsīdon*» (*1 Reyes* 17:9). Es ella quien lo alimenta.
+Y sin embargo, cuando el hambre cubre el país, es allí adonde **YHWH** envía a [[ʾEliyyahu|ʾÉliYYāhū]], a casa de una viuda de [[Tsarefat|Tsāřəfath]], «*que está en Tsīdon*» (*1 Reyes* 17:9). Es ella quien lo alimenta.
 
 ==El texto guarda todo eso junto==: la madera del Templo, los dioses que se hacen entrar en él, y el pan de la viuda.
 
@@ -57,3 +57,5 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo; [[Ḥet|Ḥét
 
 6721 · צִידֹן
 G4605 · Σιδών
+
+Nature : lieu

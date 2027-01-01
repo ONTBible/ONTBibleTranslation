@@ -35,3 +35,5 @@ The two ends of the road: [[Yeriḥo|Yəřīḥō]] and [[Yerushalayim|Yəřūsh
 ## Source
 
 131 · אֲדֻמִּים
+
+Nature : lieu

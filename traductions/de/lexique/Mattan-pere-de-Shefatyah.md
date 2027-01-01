@@ -1,4 +1,4 @@
-# Mattān, Vater von Shəfatyāh
+# Mattān, Vater von ShəfatYāh
 
 ## Aussprache
 
@@ -13,13 +13,13 @@
 
 ## Ein Vater unter vieren
 
-Vier Männer fordern den Tod von [[Yirmeyahu|Yiřməyāhū]], und jeder wird mit seinem Vater genannt. Der erste ist [[Shefatyah-fils-de-Mattan|Shəfatyāh]], „*Sohn von Mattān*“ (*Jeremia* 38:1). Mehr weiß man über den Vater nicht.
+Vier Männer fordern den Tod von [[Yirmeyahu|YiřməYāhū]], und jeder wird mit seinem Vater genannt. Der erste ist [[Shefatyah-fils-de-Mattan|ShəfatYāh]], „*Sohn von Mattān*“ (*Jeremia* 38:1). Mehr weiß man über den Vater nicht.
 
 Viel früher war ein anderer [[Mattan-kohen-du-Baʿal|Mattān]] **kohén** des [[Baʿal]] in [[Yerushalayim|Yəřūshālayim]]; man hatte ihn vor seinen Altären getötet (*2. Könige* 11:18).
 
 ## Siehe auch
 
-Der Sohn: [[Shefatyah-fils-de-Mattan|Shəfatyāh]].
+Der Sohn: [[Shefatyah-fils-de-Mattan|ShəfatYāh]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · מַתָּן
 
 Mehrere Personen tragen diesen Namen; die Nummer 4977 gehört ihnen allen.
+
+Nature : personne

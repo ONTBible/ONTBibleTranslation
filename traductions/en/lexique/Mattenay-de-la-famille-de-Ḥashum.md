@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Mattənay* / מַתְּנַי) is a short form of Mattanyāh, “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*Mattənay* / מַתְּנַי) is a short form of MattanYāh, “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The first of Ḥāshum
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · מַתְּנַי
 
 Several people bear this name; the number 4982 belongs to all of them.
+
+Nature : personne

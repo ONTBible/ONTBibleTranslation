@@ -1,4 +1,4 @@
-# ʾĀsāf, Vorfahr von Mattanyāh
+# ʾĀsāf, Vorfahr von MattanYāh
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Der Sänger von Dāwid?
 
-[[Mattanyah-qui-entonne-la-louange|Mattanyāh]], ein Mann aus [[Lewi|Léwī]] in [[Yerushalayim|Yəřūshālayim]], stimmt nach der Rückkehr aus [[Bavel|Bāvèl]] das Loblied an. Seine Linie geht auf ʾĀsāf zurück (*1. Chronik* 9:15 und *Nehemia* 11:17).
+[[Mattanyah-qui-entonne-la-louange|MattanYāh]], ein Mann aus [[Lewi|Léwī]] in [[Yerushalayim|Yəřūshālayim]], stimmt nach der Rückkehr aus [[Bavel|Bāvèl]] das Loblied an. Seine Linie geht auf ʾĀsāf zurück (*1. Chronik* 9:15 und *Nehemia* 11:17).
 
 Nun hieß der berühmteste der Sänger von [[Dawid|Dāwid]] [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], und seine Nachkommen sangen noch immer: 128 sind aus [[Bavel|Bāvèl]] zurückgekehrt (*Esra* 2:41). Alles spricht dafür, dass er gemeint ist, mit übersprungenen Generationen in der Linie. Aber diese beiden Verse geben nur den Namen, ohne zu sagen, welcher ʾĀsāf es ist.
 
@@ -25,7 +25,7 @@ Der Sohn: [[Zikhri-fils-d-ʾAsaf|Zikhřī]].
 
 Drei weitere Personen tragen ihn.
 
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von Bèřèkhyāhū]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, Sohn von BèřèkhYāhū]]
 - [[ʾAsaf-gardien-du-parc|ʾĀsāf, Hüter des Parks]]
 - [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, Vater von Yōʾāḥ]]
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · אָסָף
 
 Mehrere Personen tragen diesen Namen; die Nummer 623 gehört ihnen allen.
+
+Nature : personne

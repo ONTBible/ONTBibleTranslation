@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Mattənay* / מַתְּנַי) es una forma corta de Mattanyāh, «don de Yāh». Yāh es una forma corta de **YHWH**.
+(*Mattənay* / מַתְּנַי) es una forma corta de MattanYāh, «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## El primero de Ḥāshum
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · מַתְּנַי
 
 Varias personas llevan este nombre; el número 4982 es el de todas ellas.
+
+Nature : personne

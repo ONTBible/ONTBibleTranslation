@@ -29,3 +29,5 @@
 ## Source
 
 5163 · נַחַם
+
+Nature : personne

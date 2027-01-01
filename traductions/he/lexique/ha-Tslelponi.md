@@ -31,3 +31,5 @@
 ## Source
 
 6753 · הַצְלֶלְפּוֹנִי
+
+Nature : personne

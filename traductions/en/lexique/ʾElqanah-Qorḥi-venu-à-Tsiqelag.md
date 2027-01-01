@@ -41,3 +41,5 @@ Seven other people bear it.
 — · אֶלְקָנָה
 
 Several people bear this name; the number 511 belongs to all of them.
+
+Nature : personne

@@ -9,7 +9,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mīkhāh* / מִיכָה)（ミーッハー）。Mīkhāyāh（ミーッハーヤー）の短い形の一つです。Mīkhāyāh（ミーッハーヤー）は「Yāhのような者は誰か」という問いです。*Yāh*は**YHWH**の短い形です。
+(*Mīkhāh* / מִיכָה)（ミーッハー）。MīkhāYāh（ミーッハーヤー）の短い形の一つです。MīkhāYāh（ミーッハーヤー）は「Yāhのような者は誰か」という問いです。*Yāh*は**YHWH**の短い形です。
 
 ## Yařdén（ヤㇽデーン）の向こう側
 
@@ -21,7 +21,7 @@ Mīkhāh（ミーッハー）は[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェー
 
 家：父[[Shimʿi-fils-de-Gog|Shimʿī]]（シㇺʿイー）。
 
-息子：[[Reʾayah-fils-de-Mikhah|Řəʾāyāh]]（レ˘アーヤー）。
+息子：[[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]]（レ˘アーヤー）。
 
 ## 同じ名の人
 
@@ -30,7 +30,7 @@ Mīkhāh（ミーッハー）は[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェー
 - [[Mikhah|Mōřèshèth（モーレシェㇲ゚）のMīkhāh（ミーッハー）]]
 - [[Mikhah-de-la-montagne-d-ʾEfrayim|ʾÈfřayim（エㇷライィㇺ）の山のMīkhāh（ミーッハー）]]
 - [[Mikhah-fils-de-Mefivoshet|Mīkhāh（ミーッハー）、Məfīvoshèth（メ˘フィーヴォシェㇲ゚）の息子]]
-- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（ミーッハー）、ʿUzzīʾél（ʿウッズィーエーㇽ゚）の息子]]
+- [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh（ミーッハー）、ʿUzzīʾÉl（ʿウッズィーエーㇽ゚）の息子]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@ Mīkhāh（ミーッハー）は[[Reʾuven|Řəʾūvén]]（レ˘ウーヴェー
 — · מִיכָה
 
 この名を持つ人は何人もいます。4318番は、その全員に共通の番号です。
+
+Nature : personne

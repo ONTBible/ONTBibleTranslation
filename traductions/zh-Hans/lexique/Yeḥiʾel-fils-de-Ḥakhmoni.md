@@ -1,4 +1,4 @@
-# Yəḥīʾél（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子
+# YəḥīʾÉl（耶希¯埃勒），Ḥakhmōnī（海赫摩¯尼¯）的儿子
 
 ## 读音
 
@@ -10,11 +10,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəḥīʾél* / יְחִיאֵל）（耶希¯埃勒）是一个愿望：“愿 **ʾÉl**（埃勒）活着！”**ʾÉl**（埃勒）是上帝的名字，单数形式。
+（*YəḥīʾÉl* / יְחִיאֵל）（耶希¯埃勒）是一个愿望：“愿 **ʾÉl**（埃勒）活着！”**ʾÉl**（埃勒）是上帝的名字，单数形式。
 
 ## 和王的儿子们在一起
 
-Yəḥīʾél（耶希¯埃勒）是 [[Dawid|Dāwid]]（达¯威德）身边的人。这一节先提到王的一位伯叔，“*是谋士，聪明人，又是文书*”。然后加上一句：[[Ḥakhmoni-pere-de-Yeḥiʾel|Ḥakhmōnī]]（海赫摩¯尼¯）的儿子 Yəḥīʾél（耶希¯埃勒）“*和 **mèlèkh**（麦列赫）的儿子们在一起*”（*历代志上* 27:32）。他在他们身边做什么，没有说。人们认为他抚养他们，或者教导他们。他父亲的名字，恰好就来自“有智慧”这个词。
+YəḥīʾÉl（耶希¯埃勒）是 [[Dawid|Dāwid]]（达¯威德）身边的人。这一节先提到王的一位伯叔，“*是谋士，聪明人，又是文书*”。然后加上一句：[[Ḥakhmoni-pere-de-Yeḥiʾel|Ḥakhmōnī]]（海赫摩¯尼¯）的儿子 YəḥīʾÉl（耶希¯埃勒）“*和 **mèlèkh**（麦列赫）的儿子们在一起*”（*历代志上* 27:32）。他在他们身边做什么，没有说。人们认为他抚养他们，或者教导他们。他父亲的名字，恰好就来自“有智慧”这个词。
 
 ## 另见
 
@@ -24,16 +24,16 @@ Yəḥīʾél（耶希¯埃勒）是 [[Dawid|Dāwid]]（达¯威德）身边的�
 
 另有十个人也叫这个名字。
 
-- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél（耶希¯埃勒），Yoʾshiyyāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
-- [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
-- [[Yeḥiʾel-fils-de-Yehoshafat|Yəḥīʾél（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
-- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
-- [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél（耶希¯埃勒），看守宝库的人]]
-- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
-- [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél（耶希¯埃勒），Shəkhanyāh（舍桦恩雅¯°）的父亲]]
-- [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél（耶希¯埃勒），ʿOvadyāh（俄瓦德雅¯°）的父亲]]
-- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél（耶希¯埃勒），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|YəḥīʾÉl（耶希¯埃勒），YoʾshiYYāhū（约′席伊雅¯胡¯）时期的圣殿主管]]
+- [[Yeḥiʾel-descendant-de-Heman|YəḥīʾÉl（耶希¯埃勒），Hémān（亥玛¯恩）的后代]]
+- [[Yeḥiʾel-fils-de-Yehoshafat|YəḥīʾÉl（耶希¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|YəḥīʾÉl（耶希¯埃勒），Dāwid（达¯威德）时期的竖琴手]]
+- [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|YəḥīʾÉl（耶希¯埃勒），Ḥāřim（海¯哩姆）家族的 kohén（科亥恩）]]
+- [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl（耶希¯埃勒），看守宝库的人]]
+- [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|YəḥīʾÉl（耶希¯埃勒），ʿÉlām（蔼拉¯姆）家族里娶了外族女人的人]]
+- [[Yeḥiʾel-pere-de-Shekhanyah|YəḥīʾÉl（耶希¯埃勒），ShəkhanYāh（舍桦恩雅¯°）的父亲]]
+- [[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl（耶希¯埃勒），ʿOvadYāh（俄瓦德雅¯°）的父亲]]
+- [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl（耶希¯埃勒），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -46,3 +46,5 @@ Yəḥīʾél（耶希¯埃勒）是 [[Dawid|Dāwid]]（达¯威德）身边的�
 — · יְחִיאֵל
 
 叫这个名字的不止一个人；编号 3171 是他们共用的。
+
+Nature : personne

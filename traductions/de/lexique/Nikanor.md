@@ -26,3 +26,5 @@ Nikanōr ist der vierte, zwischen [[Prokhoros]] und [[Timon|Timōn]] (*Apostelge
 G3527 · Νικάνωρ
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νικάνωρ.
+
+Nature : personne

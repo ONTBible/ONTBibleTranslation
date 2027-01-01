@@ -36,3 +36,5 @@ One other person bears it.
 — · יָבִין
 
 Several people bear this name; the number 2985 belongs to all of them.
+
+Nature : personne

@@ -21,7 +21,7 @@ Le texte compte alors ce qu'il a acheté : le champ, la grotte, et tous les arbr
 
 ## Six personnes
 
-[[Sarah|Sāřāh]] y est couchée la première. [[ʾAvraham|ʾAvřāhām]] la rejoint, enterré par ses deux fils, [[Yitsḥaq|Yitsḥāq]] et [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:9). Puis viennent [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] et [[Leʾah|Léʾāh]] (*Genèse* 49:31).
+[[Sarah|Sāřāh]] y est couchée la première. [[ʾAvraham|ʾAvřāhām]] la rejoint, enterré par ses deux fils, [[Yitsḥaq|Yitsḥāq]] et [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genèse* 25:9). Puis viennent [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] et [[Leʾah|Léʾāh]] (*Genèse* 49:31).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] meurt en [[Mitsrayim|Mitsřayim]]. Avant de mourir, il redit à ses fils où se trouve la grotte et qui y dort (*Genèse* 49:29-32). Ils le ramènent jusque-là (*Genèse* 50:13).
 
@@ -43,3 +43,5 @@ Le vendeur : [[ʿEfron|ʿÈfřōn]]. Le lieu en face : [[Mamreʾ|Mamřéʾ]]. Ce
 ## Source
 
 4375 · מַכְפֵּלָה
+
+Nature : lieu

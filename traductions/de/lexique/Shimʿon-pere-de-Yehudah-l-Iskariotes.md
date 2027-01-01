@@ -66,3 +66,5 @@ G4613 · Σίμων
 G2469 · Ἰσκαριώτης
 
 Das Hebräische hier ist der Name, der dahintersteht.
+
+Nature : personne

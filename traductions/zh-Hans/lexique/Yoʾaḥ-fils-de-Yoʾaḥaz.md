@@ -13,7 +13,7 @@
 
 ## 提醒的人
 
-Yōʾāḥ（约¯阿¯合）的官职叫 *mazkīř*，“提醒的人”：大概是掌管王的档案。**mèlèkh**（麦列赫） [[Yoʾshiyyahu|Yoʾshiyyāhū]]（约′席伊雅¯胡¯）派他和 [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩）、[[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]]（玛亚˘塞雅¯胡¯）一起去修理圣殿（*历代志下* 34:8）。施工期间，*tōřāh*（托¯喇¯°）的书找到了（*历代志下* 34:14）。大约九十年前，[[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）在位的时候，另一个 [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]（约¯阿¯合）担任的正是同一个官职（*列王纪下* 18:18）。
+Yōʾāḥ（约¯阿¯合）的官职叫 *mazkīř*，“提醒的人”：大概是掌管王的档案。**mèlèkh**（麦列赫） [[Yoʾshiyyahu|YoʾshiYYāhū]]（约′席伊雅¯胡¯）派他和 [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]（沙¯法¯恩）、[[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū]]（玛亚˘塞雅¯胡¯）一起去修理圣殿（*历代志下* 34:8）。施工期间，*tōřāh*（托¯喇¯°）的书找到了（*历代志下* 34:14）。大约九十年前，[[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）在位的时候，另一个 [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]（约¯阿¯合）担任的正是同一个官职（*列王纪下* 18:18）。
 
 ## 另见
 
@@ -40,3 +40,5 @@ Yōʾāḥ（约¯阿¯合）的官职叫 *mazkīř*，“提醒的人”：大�
 — · יוֹאָח
 
 叫这个名字的不止一个人；编号 3098 是他们共用的。
+
+Nature : personne

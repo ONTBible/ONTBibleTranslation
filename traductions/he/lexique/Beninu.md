@@ -25,3 +25,5 @@
 ## Source
 
 1148 · בְּנִינוּ
+
+Nature : personne

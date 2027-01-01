@@ -1,4 +1,4 @@
-# Yōthām, son of ʿUzziyyāhū
+# Yōthām, son of ʿUzziYYāhū
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## The son who takes his father's place
 
-Yōthām's father, [[ʿUzziyyahu|ʿUzziyyāhū]], is a powerful **mèlèkh**. One day, he goes into the house of **YHWH** to burn incense himself. That act is reserved for the **kohănīm**. A skin disease appears on his forehead (*2 Chronicles* 26:19).
+Yōthām's father, [[ʿUzziyyahu|ʿUzziYYāhū]], is a powerful **mèlèkh**. One day, he goes into the house of **YHWH** to burn incense himself. That act is reserved for the **kohănīm**. A skin disease appears on his forehead (*2 Chronicles* 26:19).
 
 He has to live apart, in a separate house, until his death. ==Yōthām then runs the palace and gives judgment in his place== (*2 Kings* 15:5). His father is still **mèlèkh**, but it is the son people come to see.
 
 ## A builder
 
-When [[ʿUzziyyahu|ʿUzziyyāhū]] dies, he is twenty-five. He reigns sixteen years in [[Yerushalayim|Yəřūshālayim]]. His mother is called [[Yerushaʾ|Yəřūshāʾ]].
+When [[ʿUzziyyahu|ʿUzziYYāhū]] dies, he is twenty-five. He reigns sixteen years in [[Yerushalayim|Yəřūshālayim]]. His mother is called [[Yerushaʾ|Yəřūshāʾ]].
 
 Yōthām builds a great deal. He rebuilds the upper gate of the house of **YHWH**. He works on the wall of the [[ʿOfel|ʿOfèl]], a height in [[Yerushalayim|Yəřūshālayim]]. He builds towns in the hill country of [[Yehudah|Yəhūdāh]], and in the woods fortresses and towers (*2 Chronicles* 27:3-4).
 
@@ -33,11 +33,11 @@ The people, for their part, do not change. They go on making offerings and burni
 
 ## The threat arrives
 
-During his reign, two neighbors begin to attack [[Yehudah|Yəhūdāh]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*2 Kings* 15:37). It is his son [[ʾAḥaz|ʾĀḥāz]] who will have to face them.
+During his reign, two neighbors begin to attack [[Yehudah|Yəhūdāh]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]] (*2 Kings* 15:37). It is his son [[ʾAḥaz|ʾĀḥāz]] who will have to face them.
 
 Yōthām is buried in the city of [[Dawid|Dāwid]]. *2 Kings* 15:30 speaks of a twentieth year of Yōthām, although his reign counts sixteen. Perhaps the years when he stood in for his father were added.
 
-Three **nəvīʾīm** speak during his lifetime: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] and [[Mikhah|Mīkhāh]]. And his name appears in the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:9).
+Three **nəvīʾīm** speak during his lifetime: [[Yeshaʿyahu|YəshaʿYāhū]], [[Hosheaʿ|Hōshéaʿ]] and [[Mikhah|Mīkhāh]]. And his name appears in the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:9).
 
 ## In Greek
 
@@ -47,7 +47,7 @@ Three **nəvīʾīm** speak during his lifetime: [[Yeshaʿyahu|Yəshaʿyāhū]],
 
 ## See also
 
-Parents: [[ʿUzziyyahu|ʿUzziyyāhū]], the father, and [[Yerushaʾ|Yəřūshāʾ]], the mother.
+Parents: [[ʿUzziyyahu|ʿUzziYYāhū]], the father, and [[Yerushaʾ|Yəřūshāʾ]], the mother.
 
 Son: [[ʾAḥaz|ʾĀḥāz]].
 
@@ -71,3 +71,5 @@ Two other people bear it.
 G2488 · Ἰωαθάμ
 
 Several people bear this name; the number 3147 belongs to all of them.
+
+Nature : personne

@@ -19,7 +19,7 @@ Los griegos lo decían también de un actor que sale a escena, de un ejército q
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, casi siempre hay debajo un solo verbo: (*yātsāʾ* / יָצָא | *exerkhomai* / ἐξέρχομαι), 446 de las 481 veces. Es el verbo de la salida de [[Mitsrayim|Mitsřayim]]: aquel día, todos los ejércitos de **YHWH** «salieron» del país (*Éxodo* 12:41).
 
-*Yātsāʾ* dice también el origen. De [[Beit-Leḥem|Béth Lèḥèm]] «saldrá» el que gobernará a [[Yisraʾel|Yisřāʾél]] (*Miqueas* 5:1), y *Mateo* 2:6 lo repite con *exerkhomai*. La carta a los Hebreos habla igual de los descendientes: «exelēluthotas *de los lomos* de [[ʾAvraham|ʾAvřāhām]]» (*Hebreos* 7:5).
+*Yātsāʾ* dice también el origen. De [[Beit-Leḥem|Béth Lèḥèm]] «saldrá» el que gobernará a [[Yisraʾel|YisřāʾÉl]] (*Miqueas* 5:1), y *Mateo* 2:6 lo repite con *exerkhomai*. La carta a los Hebreos habla igual de los descendientes: «exelēluthotas *de los lomos* de [[ʾAvraham|ʾAvřāhām]]» (*Hebreos* 7:5).
 
 ### Lo que sale sin tener pies
 

@@ -26,7 +26,7 @@ Drei weitere Personen tragen ihn.
 
 - [[ʿAqquv-ancêtre-de-serviteurs-du-temple|ʿAqqūv, Vorfahr von Dienern des Tempels]]
 - [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv, Oberhaupt einer Familie von Torhütern]]
-- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, Sohn von ʾÈlyōʿénay]]
+- [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv, Sohn von ʾÈlYōʿénay]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · עַקּוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 6126 gehört ihnen allen.
+
+Nature : personne

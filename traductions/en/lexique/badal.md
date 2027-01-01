@@ -27,7 +27,7 @@ This page has other verbs: orchestrate, set in place, name. But many things begi
 
 Elsewhere, the verb is used of people.
 
-> “*Is it too little for you that the **ʾĔlohīm** of [[Yisraʾel|Yisřāʾél]] has separated you from the assembly of [[Yisraʾel|Yisřāʾél]], to bring you near to him?*”
+> “*Is it too little for you that the **ʾĔlohīm** of [[Yisraʾel|YisřāʾÉl]] has separated you from the assembly of [[Yisraʾel|YisřāʾÉl]], to bring you near to him?*”
 
 [[Mosheh|Moshèh]] is speaking to [[Lewi|Levites]] (*Numbers* 16:9). They have been set apart ==for something==: the service of the dwelling. Three cities are separated in the same way, so that a man who has killed without meaning to can run there (*Deuteronomy* 19:2-7). And so is the whole people: “*I have separated you from the peoples, to be mine*” (*Leviticus* 20:26).
 

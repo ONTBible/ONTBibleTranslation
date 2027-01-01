@@ -14,7 +14,7 @@
 
 ## The third son of Řām
 
-ʿÉqèř is mentioned only once, after his brothers [[Maʿats]] and [[Yamin-fils-de-Ram|Yāmīn]]. Their father [[Ram-fils-de-Yeraḥmeʾel|Řām]] is the firstborn of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:27).
+ʿÉqèř is mentioned only once, after his brothers [[Maʿats]] and [[Yamin-fils-de-Ram|Yāmīn]]. Their father [[Ram-fils-de-Yeraḥmeʾel|Řām]] is the firstborn of [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Chronicles* 2:27).
 
 With these three names, the branch of [[Ram-fils-de-Yeraḥmeʾel|Řām]] is already finished. The next verse moves on to another family. Does the name of ʿÉqèř mean that foreigners had entered the family? We may wonder. The text says nothing about it.
 
@@ -33,3 +33,5 @@ Brothers: [[Maʿats]] and [[Yamin-fils-de-Ram|Yāmīn]].
 ## Source
 
 6134 · עֵקֶר
+
+Nature : personne

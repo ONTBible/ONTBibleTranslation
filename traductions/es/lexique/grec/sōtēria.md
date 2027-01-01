@@ -15,9 +15,9 @@ El barco está en plena tempestad. Desde hace catorce días, todos esperan sin c
 
 ### Una victoria, en hebreo
 
-La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra sobre varios nombres de una misma familia: (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) 36 de los 89 usos comparados, *təshūʿāh* 27 veces, *yéshaʿ* 12 veces. Esas palabras se dicen también de una batalla. El pueblo defiende a [[Yehonatan|Yəhōnāthān]] delante de su padre: es él «*quien ha hecho esta gran* yəshūʿāh *en* [[Yisraʾel|Yisřāʾél]]» (*1 Samuel* 14:45).
+La Septuaginta, la traducción griega de la Biblia hebrea, pone esta palabra sobre varios nombres de una misma familia: (*yəshūʿāh* / יְשׁוּעָה | *sōtēria* / σωτηρία) 36 de los 89 usos comparados, *təshūʿāh* 27 veces, *yéshaʿ* 12 veces. Esas palabras se dicen también de una batalla. El pueblo defiende a [[Yehonatan|Yəhōnāthān]] delante de su padre: es él «*quien ha hecho esta gran* yəshūʿāh *en* [[Yisraʾel|YisřāʾÉl]]» (*1 Samuel* 14:45).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] habla todavía así, después del nacimiento de su hijo, de una «sōtēria *lejos de nuestros enemigos y de la mano de todos los que nos odian*» (*Lucas* 1:71).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] habla todavía así, después del nacimiento de su hijo, de una «sōtēria *lejos de nuestros enemigos y de la mano de todos los que nos odian*» (*Lucas* 1:71).
 
 ### Lo que «salvación» hace olvidar
 

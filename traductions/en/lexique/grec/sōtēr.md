@@ -13,11 +13,11 @@
 
 At the harbor, sailors who have come home alive offer a sacrifice to [[Zeus]] *Sōtēr*. The (*sōtēr* / σωτήρ) is the one who pulls you out of danger. The Greeks called several of their **ʾĕlohīm** by this name, but also a philosopher, or a king: one of the Ptolemies bears this title, and it was still being given in Roman times.
 
-### The one who delivers [[Yisraʾel|Yisřāʾél]]
+### The one who delivers [[Yisraʾel|YisřāʾÉl]]
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 11 uses could be compared. All come from one family of words: (*yéshaʿ* / יֵשַׁע | *sōtēr* / σωτήρ), deliverance, 6 times, the verb *yāshaʿ*, “to save”, 4 times, and *yəshūʿāh* once. ==Most often, the Hebrew names the act, and the Greek names someone.==
 
-That someone can be a man. The people cry out, and **YHWH** raises up for them a *mōshīaʿ*, “someone who delivers”: it is [[ʿOtniʾel|ʿOthnīʾél]] (*Judges* 3:9).
+That someone can be a man. The people cry out, and **YHWH** raises up for them a *mōshīaʿ*, “someone who delivers”: it is [[ʿOtniʾel|ʿOthnīʾÉl]] (*Judges* 3:9).
 
 ### Two who bear the same title
 

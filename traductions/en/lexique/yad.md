@@ -41,7 +41,7 @@ The king of [[Sedom|Sədom]] offers to let [[ʾAvram|ʾAvřām]] keep the plunde
 
 ## The hand of YHWH
 
-It strikes: “*the hand of **YHWH** weighed on the people of [[ʾAshdod|Ashdōd]]*” (1 Samuel 5:6). And it takes hold of the one who must carry a word: “*the hand of **YHWH** was on me*”, says [[Yeḥezqeʾl|Yəḥèzqéʾl]], just before he is set down in the valley of bones (Ezekiel 37:1). ==Either way, nobody slips out of it.==
+It strikes: “*the hand of **YHWH** weighed on the people of [[ʾAshdod|Ashdōd]]*” (1 Samuel 5:6). And it takes hold of the one who must carry a word: “*the hand of **YHWH** was on me*”, says [[Yeḥezqeʾl|YəḥèzqÉʾl]], just before he is set down in the valley of bones (Ezekiel 37:1). ==Either way, nobody slips out of it.==
 
 ## A hand of stone
 
@@ -62,7 +62,7 @@ It strikes: “*the hand of **YHWH** weighed on the people of [[ʾAshdod|Ashdōd
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

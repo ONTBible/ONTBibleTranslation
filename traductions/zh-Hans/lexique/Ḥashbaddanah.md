@@ -15,7 +15,7 @@
 
 ## 站了一个上午
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）向百姓宣读 *tōřāh*（托¯喇¯°）的时候，有十三个人站在他两旁，Ḥashbaddānāh（海什巴德达¯纳¯°）是其中一个。他在左边，在 [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]]（海¯舒姆）和 [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh]]（泽桦尔雅¯°）中间（*尼希米记* 8:4）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（爱兹喇¯′）向百姓宣读 *tōřāh*（托¯喇¯°）的时候，有十三个人站在他两旁，Ḥashbaddānāh（海什巴德达¯纳¯°）是其中一个。他在左边，在 [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]]（海¯舒姆）和 [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh]]（泽桦尔雅¯°）中间（*尼希米记* 8:4）。
 
 宣读了很久：“*从天亮直到中午*”（*尼希米记* 8:3）。男男女女都在听。那十三个人站在宣读的人身边，在台上，或者在台旁。他们要做什么，文本没有说。
 
@@ -28,3 +28,5 @@
 ## Source
 
 2806 · חַשְׁבַּדָּנָה
+
+Nature : personne

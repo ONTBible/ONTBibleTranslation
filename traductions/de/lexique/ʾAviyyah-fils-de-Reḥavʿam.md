@@ -1,4 +1,4 @@
-# ʾĂviyyāh, Sohn von Řəḥavʿām
+# ʾĂviYYāh, Sohn von Řəḥavʿām
 
 ## Aussprache
 
@@ -11,21 +11,21 @@
 
 ## Der **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). Der Name bedeutet „Yāh ist mein Vater“. *Yāh* ist eine Kurzform von **YHWH**. Das Buch der *Könige* nennt ihn *ʾĂviyyām*.
+(*ʾĂviYYāh* / אֲבִיָּה). Der Name bedeutet „Yāh ist mein Vater“. *Yāh* ist eine Kurzform von **YHWH**. Das Buch der *Könige* nennt ihn *ʾĂviyyām*.
 
 ## Unter seinen Brüdern ausgewählt
 
-Sein Vater [[Reḥavʿam|Řəḥavʿām]] ist der König, unter dem das Königreich von [[Dawid|Dāwid]] in zwei Teile zerbrochen ist. Er hat viele Frauen, aber am liebsten ist ihm [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. ʾĂviyyāh ist der erste Sohn, den sie ihm schenkt.
+Sein Vater [[Reḥavʿam|Řəḥavʿām]] ist der König, unter dem das Königreich von [[Dawid|Dāwid]] in zwei Teile zerbrochen ist. Er hat viele Frauen, aber am liebsten ist ihm [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. ʾĂviYYāh ist der erste Sohn, den sie ihm schenkt.
 
 Er ist nicht der Erstgeborene der Familie. [[Reḥavʿam|Řəḥavʿām]] stellt ihn trotzdem an die Spitze seiner Brüder, denn er will ihn zum **mèlèkh** machen, zum König (*2. Chronik* 11:22). Die anderen schickt er in befestigte Städte, mit reichlich Vorräten.
 
-Der Name der Mutter ist eine Schwierigkeit. An einer Stelle ist sie [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], Tochter von [[ʾAvshalom|ʾAvshālōm]]. Zwei Kapitel weiter heißt sie [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]], Tochter von [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]] (*2. Chronik* 13:2).
+Der Name der Mutter ist eine Schwierigkeit. An einer Stelle ist sie [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], Tochter von [[ʾAvshalom|ʾAvshālōm]]. Zwei Kapitel weiter heißt sie [[Maʿakhah-mere-d-ʾAviyyah|MīkhāYāhū]], Tochter von [[ʾUriʾel-de-Givʿah|ʾŪřīʾÉl]] (*2. Chronik* 13:2).
 
 ## Die Rede auf dem Berg
 
-ʾĂviyyāh herrscht drei Jahre in [[Yerushalayim|Yəřūshālayim]]. Auf der anderen Seite regiert [[Yarovʿam|Yāřovʿām]] die Stämme des Nordens. Der Krieg bricht aus. Das Buch zählt vierhunderttausend Mann auf der einen Seite, achthunderttausend auf der anderen.
+ʾĂviYYāh herrscht drei Jahre in [[Yerushalayim|Yəřūshālayim]]. Auf der anderen Seite regiert [[Yarovʿam|Yāřovʿām]] die Stämme des Nordens. Der Krieg bricht aus. Das Buch zählt vierhunderttausend Mann auf der einen Seite, achthunderttausend auf der anderen.
 
-Vor dem Kampf steigt ʾĂviyyāh auf eine Anhöhe und ruft dem Heer gegenüber zu. **YHWH**, sagt er, hat die Herrschaft [[Dawid|Dāwid]] gegeben, „*ihm und seinen Söhnen, eine **bəřīth** aus Salz*“ (*2. Chronik* 13:5). Eine **bəřīth** ist eine Verpflichtung, die bindet. Salz macht haltbar: Diese hier soll dauern.
+Vor dem Kampf steigt ʾĂviYYāh auf eine Anhöhe und ruft dem Heer gegenüber zu. **YHWH**, sagt er, hat die Herrschaft [[Dawid|Dāwid]] gegeben, „*ihm und seinen Söhnen, eine **bəřīth** aus Salz*“ (*2. Chronik* 13:5). Eine **bəřīth** ist eine Verpflichtung, die bindet. Salz macht haltbar: Diese hier soll dauern.
 
 Dann klagt er sie an. Ihr habt goldene Kälber. Ihr habt die **kohănīm** vertrieben, die **YHWH** in seinem Haus dienen. Er endet mit einer Warnung: „*Kämpft nicht gegen **YHWH**, denn es wird euch nicht gelingen*“ (*2. Chronik* 13:12).
 
@@ -33,7 +33,7 @@ Dann klagt er sie an. Ihr habt goldene Kälber. Ihr habt die **kohănīm** vertr
 
 Während er spricht, schickt [[Yarovʿam|Yāřovʿām]] Männer in seinen Rücken. Die Leute von [[Yehudah|Yəhūdāh]] drehen sich um: Der Feind ist vor ihnen und hinter ihnen. Sie schreien zu **YHWH**, die Trompeten erklingen, das ganze Heer stößt einen lauten Schrei aus.
 
-==Da schlägt **ʾĔlohīm** [[Yarovʿam|Yāřovʿām]], und das doppelt so große Heer flieht== (*2. Chronik* 13:13-16). ʾĂviyyāh verfolgt es. Er nimmt mehrere Städte ein, darunter [[Bet-ʾEl|Béth ʾÉl]], genau dort, wo eines der goldenen Kälber stand.
+==Da schlägt **ʾĔlohīm** [[Yarovʿam|Yāřovʿām]], und das doppelt so große Heer flieht== (*2. Chronik* 13:13-16). ʾĂviYYāh verfolgt es. Er nimmt mehrere Städte ein, darunter [[Bet-ʾEl|Béth ʾÉl]], genau dort, wo eines der goldenen Kälber stand.
 
 ## Zwei Bücher, zwei Bilder
 
@@ -47,7 +47,7 @@ Man begräbt ihn in der Stadt von [[Dawid|Dāwid]]. Sein Sohn [[ʾAsaʾ|ʾĀsā�
 
 *a-bi-A* — betont wird *A*.
 
-*Matthäus* 1:7 nennt ihn (*Abia* / Ἀβιά). Das Hebräische ist (*ʾĂviyyāh* / אֲבִיָּה). Das *v* wird zu einem *b*, und das *h* am Ende, das man nicht hört, verschwindet. Das Griechische fügt nichts hinzu.
+*Matthäus* 1:7 nennt ihn (*Abia* / Ἀβιά). Das Hebräische ist (*ʾĂviYYāh* / אֲבִיָּה). Das *v* wird zu einem *b*, und das *h* am Ende, das man nicht hört, verschwindet. Das Griechische fügt nichts hinzu.
 
 Im Hebräischen sagt der Name „Yāh ist mein Vater“. Im Griechischen hört man das nicht mehr.
 
@@ -55,7 +55,7 @@ Im Hebräischen sagt der Name „Yāh ist mein Vater“. Im Griechischen hört m
 
 Die Eltern: [[Reḥavʿam|Řəḥavʿām]], der Vater, und [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], die Mutter.
 
-Die Geschwister: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Die Geschwister: [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 Der Sohn: [[ʾAsaʾ|ʾĀsāʾ]].
 
@@ -63,12 +63,12 @@ Der Sohn: [[ʾAsaʾ|ʾĀsāʾ]].
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, Frau von Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, Sohn von Bèkhèř]]
-- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh, Sohn von Shəmūʾél]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, Sohn von Yāřovʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén der achten Dienstabteilung]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén, aus Bāvèl zurückgekehrt]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, Frau von Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, Sohn von Bèkhèř]]
+- [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh, Sohn von ShəmūʾÉl]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, Sohn von Yāřovʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén der achten Dienstabteilung]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén, aus Bāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -84,3 +84,5 @@ Sechs weitere Personen tragen ihn.
 G7 · Ἀβιά
 
 Mehrere Personen tragen diesen Namen; die Nummer 29 gehört ihnen allen.
+
+Nature : personne

@@ -48,3 +48,5 @@ What one of them names there: **ʾÉl ʿÈlyōn**. What he is: a **kohén**.
 ## Source
 
 7740 · שָׁוֵה
+
+Nature : lieu

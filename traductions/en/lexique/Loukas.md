@@ -15,7 +15,7 @@
 
 “*Loukas greets you, the physician, the beloved*” (*Colossians* 4:14). It is the only verse that gives his trade. A physician beside a man in prison: that matters. Yet the text does not say that he treated [[Shaʾul-de-Tarsos|Shāʾūl]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] has just named his only companions who come from [[Yisraʾel|Yisřāʾél]], and Loukas is not one of them. So people often think that he came from another people.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has just named his only companions who come from [[Yisraʾel|YisřāʾÉl]], and Loukas is not one of them. So people often think that he came from another people.
 
 ## The last one left
 
@@ -37,3 +37,5 @@ For a very long time, two books have been attributed to Loukas: the one called *
 G3065 · Λουκᾶς
 
 This name comes to us only from the Greek of the New Testament: Λουκᾶς.
+
+Nature : personne

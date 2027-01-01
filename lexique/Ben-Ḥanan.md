@@ -31,3 +31,5 @@ Ses frères : [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]] et [[Tilo
 ## Source
 
 1135 · בֶּן־חָנָן
+
+Nature : personne

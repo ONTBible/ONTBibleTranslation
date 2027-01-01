@@ -1,4 +1,4 @@
-# ʾĀsāf, ancêtre de Mattanyāh
+# ʾĀsāf, ancêtre de MattanYāh
 
 ## Prononciation
 
@@ -13,7 +13,7 @@
 
 ## Le chanteur de Dāwid ?
 
-[[Mattanyah-qui-entonne-la-louange|Mattanyāh]], un [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]], entonne la louange après le retour de [[Bavel|Bāvèl]]. Sa lignée remonte à ʾĀsāf (*1 Chroniques* 9:15 et *Néhémie* 11:17).
+[[Mattanyah-qui-entonne-la-louange|MattanYāh]], un [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]], entonne la louange après le retour de [[Bavel|Bāvèl]]. Sa lignée remonte à ʾĀsāf (*1 Chroniques* 9:15 et *Néhémie* 11:17).
 
 Or le plus célèbre des chanteurs de [[Dawid|Dāwid]] s'appelait [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], et ses descendants chantaient encore : 128 sont rentrés de [[Bavel|Bāvèl]] (*Esdras* 2:41). Tout porte à croire qu'il s'agit de lui, avec des générations sautées dans la lignée. Mais ces deux versets donnent le nom seul, sans dire quel ʾĀsāf.
 
@@ -25,7 +25,7 @@ Son fils : [[Zikhri-fils-d-ʾAsaf|Zikhřī]].
 
 Trois autres personnes le portent.
 
-- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]]
+- [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de BèřèkhYāhū]]
 - [[ʾAsaf-gardien-du-parc|ʾĀsāf, gardien du parc]]
 - [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, père de Yōʾāḥ]]
 
@@ -40,3 +40,5 @@ Trois autres personnes le portent.
 — · אָסָף
 
 Plusieurs personnes portent ce nom ; le numéro 623 est le leur à toutes.
+
+Nature : personne

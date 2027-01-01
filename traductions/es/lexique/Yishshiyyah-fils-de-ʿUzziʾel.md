@@ -1,4 +1,4 @@
-# Yishshiyyāh, hijo de ʿUzzīʾél
+# YishshiYYāh, hijo de ʿUzzīʾÉl
 
 ## Pronunciación
 
@@ -10,27 +10,27 @@
 
 ## El **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
 
 ## «El hermano de Mīkhāh»
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] es un tío de [[Mosheh|Moshèh]]. Su casa tiene dos jefes en tiempos de [[Dawid|Dāwid]]: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] el primero, Yishshiyyāh el segundo (*1 Crónicas* 23:20). En la lista siguiente, lo presentan por su hermano mayor: «*el hermano de [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], Yishshiyyāh*». Un [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]] es citado después de él, como su hijo (*1 Crónicas* 24:25). En el mismo lugar, [[Yishshiyyah-fils-de-Reḥavyah|otro Yishshiyyāh]] es el jefe de una familia que desciende de [[Mosheh|Moshèh]] (*1 Crónicas* 24:21).
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]] es un tío de [[Mosheh|Moshèh]]. Su casa tiene dos jefes en tiempos de [[Dawid|Dāwid]]: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] el primero, YishshiYYāh el segundo (*1 Crónicas* 23:20). En la lista siguiente, lo presentan por su hermano mayor: «*el hermano de [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], YishshiYYāh*». Un [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]] es citado después de él, como su hijo (*1 Crónicas* 24:25). En el mismo lugar, [[Yishshiyyah-fils-de-Reḥavyah|otro YishshiYYāh]] es el jefe de una familia que desciende de [[Mosheh|Moshèh]] (*1 Crónicas* 24:21).
 
 ## Ver también
 
-Su casa: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], su padre.
+Su casa: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]], su padre.
 
-Sus hermanos: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]] y [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]].
+Sus hermanos: [[Mishaʾel-fils-de-ʿUzziʾel|MīshāʾÉl]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]] y [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]].
 
-Su hijo: [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]].
+Su hijo: [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Yishshiyyah-de-la-famille-de-Ḥarim|Yishshiyyāh de la familia de Ḥāřim]]
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, hijo de Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, hijo de Řəḥavyāh]]
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|YishshiYYāh de la familia de Ḥāřim]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, hijo de YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, hijo de ŘəḥavYāh]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras tres personas lo llevan.
 — · יִשִּׁיָּה
 
 Varias personas llevan este nombre; el número 3449 es el de todas ellas.
+
+Nature : personne

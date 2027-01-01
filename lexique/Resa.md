@@ -33,3 +33,5 @@ Son fils : [[Yoḥanan-fils-de-Resa|Yōḥānān]].
 G4488 · Ῥησά
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ῥησά.
+
+Nature : personne

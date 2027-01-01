@@ -19,13 +19,13 @@ English Bibles say “priest”. You may see a collar, a confession box, a man w
 
 There is an altar in his life, of course. But look at what comes first when [[Mosheh|Moshèh]] blesses the tribe of [[Lewi|Léwī]]:
 
-“*They teach your judgments to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and your Tōřāh to [[Yisraʾel|Yisřāʾél]]; they put incense before you and the whole offering on your altar*” (Deuteronomy 33:10).
+“*They teach your judgments to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and your Tōřāh to [[Yisraʾel|YisřāʾÉl]]; they put incense before you and the whole offering on your altar*” (Deuteronomy 33:10).
 
 ==Teaching comes first.== A **nāvīʾ** says it again: “*the lips of the kohén keep **daʿath**, and it is from his mouth that people seek the Tōřāh*” (Malachi 2:7). He teaches the people to tell what is set apart from what is ordinary (Leviticus 10:10-11). That is work for **bīnāh**, the discernment that draws a line between things.
 
 ## The first one
 
-The first kohén in the Bible is not from [[Yisraʾel|Yisřāʾél]]. [[ʾAvram|ʾAvřām]] is coming back from a battle. A king comes out to meet him with bread and wine: [[Malki-tsedeq|Malkī-Tsèdèq]], king of [[Shalem|Shālém]], “*kohén of **ʾÉl ʿÈlyōn***” (Genesis 14:18). The king blesses [[ʾAvram|ʾAvřām]], and then he is gone from the story.
+The first kohén in the Bible is not from [[Yisraʾel|YisřāʾÉl]]. [[ʾAvram|ʾAvřām]] is coming back from a battle. A king comes out to meet him with bread and wine: [[Malki-tsedeq|Malkī-Tsèdèq]], king of [[Shalem|Shālém]], “*kohén of **ʾÉl ʿÈlyōn***” (Genesis 14:18). The king blesses [[ʾAvram|ʾAvřām]], and then he is gone from the story.
 
 There is no Temple yet, no law, no tribe of [[Lewi|Léwī]]. ==The work is there before the institution.== Other peoples have their kohănīm too: [[Yosef-fils-de-Yaʿaqov|Yōséf]] marries the daughter of the one in the city of [[ʾOn-ville-de-Mitsrayim|ʾŌn]] (Genesis 41:45), and [[Mosheh|Moshèh]]'s father-in-law is kohén of [[Midyan|Midyān]] (Exodus 3:1).
 

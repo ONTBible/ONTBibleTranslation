@@ -16,7 +16,7 @@ Wer gegeben hat, bekommt nichts zurück. Das Mehl steigt als Rauch auf, ganz und
 
 „Restlos“ sagen wir, wenn etwas ganz und gar ausverkauft ist. Der Rest steckt in dem Wort, um zu sagen, dass es ihn nicht gibt. Hier darfst du es wörtlich nehmen. **Kālīl** (*kālīl* / כָּלִיל) meint nicht „viel“, es meint ==alles==.
 
-Das Wort begleitet die **ʿolāh**, die Opfergabe, die aufsteigt. [[Shemuʾel|Shəmūʾél]] nimmt ein Milchlamm und lässt es als **ʿolāh** **kālīl** für **YHWH** aufsteigen (1. Samuel 7:9). Der Segen über [[Lewi|Léwī]] nennt es neben dem Räucherwerk (Deuteronomium 33:10). Ein Psalm stellt die beiden Wörter nebeneinander, „**ʿolāh** *und* **kālīl**“ (Psalm 51:21 (51:19)). Deutsche Bibeln haben dafür eigens ein Wort gebildet: „Ganzopfer“.
+Das Wort begleitet die **ʿolāh**, die Opfergabe, die aufsteigt. [[Shemuʾel|ShəmūʾÉl]] nimmt ein Milchlamm und lässt es als **ʿolāh** **kālīl** für **YHWH** aufsteigen (1. Samuel 7:9). Der Segen über [[Lewi|Léwī]] nennt es neben dem Räucherwerk (Deuteronomium 33:10). Ein Psalm stellt die beiden Wörter nebeneinander, „**ʿolāh** *und* **kālīl**“ (Psalm 51:21 (51:19)). Deutsche Bibeln haben dafür eigens ein Wort gebildet: „Ganzopfer“.
 
 Auch ein Stoff kann so sein. Der Mantel des Hohen **kohén** ist **kālīl** aus violettem Blau (Exodus 28:31): Keine andere Farbe kommt hinein. Für das Tuch, das unterwegs die Lade von **YHWH** bedeckt, gilt dasselbe (Numeri 4:6).
 

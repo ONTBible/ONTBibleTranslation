@@ -15,13 +15,13 @@
 
 Yōʿāsh ist der zweite der neun Söhne von [[Bekher-fils-de-Binyamin|Bèkhèř]], im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 7:8).
 
-Sein Name ähnelt dem von zwei Königen, [[Yoʾash|Yōʾāsh]] von [[Yehudah|Yəhūdāh]] und [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] von [[Yisraʾel|Yisřāʾél]]. Im Hebräischen ist ein Buchstabe in der Mitte anders. In dieser Schreibweise trägt nur ein einziger anderer Mann den Namen: [[Yoʿash-gardien-de-l-huile-de-Dawid|ein Yōʿāsh]], der die Ölvorräte von [[Dawid|Dāwid]] hütet (*1. Chronik* 27:28).
+Sein Name ähnelt dem von zwei Königen, [[Yoʾash|Yōʾāsh]] von [[Yehudah|Yəhūdāh]] und [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] von [[Yisraʾel|YisřāʾÉl]]. Im Hebräischen ist ein Buchstabe in der Mitte anders. In dieser Schreibweise trägt nur ein einziger anderer Mann den Namen: [[Yoʿash-gardien-de-l-huile-de-Dawid|ein Yōʿāsh]], der die Ölvorräte von [[Dawid|Dāwid]] hütet (*1. Chronik* 27:28).
 
 ## Siehe auch
 
 Das Haus: [[Bekher-fils-de-Binyamin|Bèkhèř]], der Vater.
 
-Die Brüder: [[Zemirah|Zəmīřāh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
+Die Brüder: [[Zemirah|Zəmīřāh]], [[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]], [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]], [[ʿOmri-fils-de-Bekher|ʿOmřī]], [[Yeremot-fils-de-Bekher|Yəřémōth]], [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]], [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] und [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]].
 
 ## Derselbe Name
 
@@ -40,3 +40,5 @@ Eine weitere Person trägt ihn.
 — · יוֹעָשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3135 gehört ihnen allen.
+
+Nature : personne

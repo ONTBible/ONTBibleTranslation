@@ -1,4 +1,4 @@
-# Maʿăséyāh, dabei beim Fest der Mauer
+# MaʿăséYāh, dabei beim Fest der Mauer
 
 ## Aussprache
 
@@ -10,29 +10,29 @@
 
 ## Der **Shém**
 
-(*Maʿăséyāh* / מַעֲשֵׂיָה) bedeutet „Werk von **YHWH**“.
+(*MaʿăséYāh* / מַעֲשֵׂיָה) bedeutet „Werk von **YHWH**“.
 
 ## Ohne Trompete
 
-Im Haus Gottes haben sieben **kohănīm** eine Trompete. Danach werden acht weitere Männer genannt, und Maʿăséyāh ist der erste (*Nehemia* 12:42). Der Text gibt ihnen nichts in die Hände. Waren es **kohănīm**, Sänger, [[Lewi|Ləwiyyim]]? Man weiß es nicht wirklich. Unter den sieben gibt es einen [[Maʿaseyah-joueur-de-trompette-à-la-fête|anderen Maʿăséyāh]], im Vers davor (*Nehemia* 12:41). Der Name war in diesen Familien sehr verbreitet.
+Im Haus Gottes haben sieben **kohănīm** eine Trompete. Danach werden acht weitere Männer genannt, und MaʿăséYāh ist der erste (*Nehemia* 12:42). Der Text gibt ihnen nichts in die Hände. Waren es **kohănīm**, Sänger, [[Lewi|Ləwiyyim]]? Man weiß es nicht wirklich. Unter den sieben gibt es einen [[Maʿaseyah-joueur-de-trompette-à-la-fête|anderen MaʿăséYāh]], im Vers davor (*Nehemia* 12:41). Der Name war in diesen Familien sehr verbreitet.
 
 ## Derselbe Name
 
 Dreizehn weitere Personen tragen ihn.
 
-- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|Maʿăséyāh aus der Familie von Paḥath Mōʾāv]]
-- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|Maʿăséyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
-- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh, steht rechts von ʿÈzřāʾ]]
-- [[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh, Sohn von ʾĪthīʾél]]
-- [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh, Sohn von Bāřūkh]]
-- [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh, Sohn von ʿĂnanyāh]]
-- [[Maʿaseyah-joueur-de-trompette-à-la-fête|Maʿăséyāh, Trompeter beim Fest]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh, kohén aus der Familie von Pashḥūř]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh, kohén aus der Familie von Yéshūaʿ]]
-- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh, kohén aus der Familie von Ḥāřim]]
-- [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh, Vater von Tsəfanyāh]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|Maʿăséyāh, Vater des nach Bāvèl verbannten Tsidqiyyāhū]]
-- [[Maʿaseyah-qui-explique-la-torah|Maʿăséyāh, der die tōřāh erklärt]]
+- [[Maʿaseyah-de-la-famille-de-Paḥat-Moʾav|MaʿăséYāh aus der Familie von Paḥath Mōʾāv]]
+- [[Maʿaseyah-chef-du-peuple-sous-Neḥemyah|MaʿăséYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
+- [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh, steht rechts von ʿÈzřāʾ]]
+- [[Maʿaseyah-fils-d-ʾItiʾel|MaʿăséYāh, Sohn von ʾĪthīʾÉl]]
+- [[Maʿaseyah-fils-de-Barukh|MaʿăséYāh, Sohn von Bāřūkh]]
+- [[Maʿaseyah-fils-de-ʿAnanyah|MaʿăséYāh, Sohn von ʿĂnanYāh]]
+- [[Maʿaseyah-joueur-de-trompette-à-la-fête|MaʿăséYāh, Trompeter beim Fest]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh, kohén aus der Familie von Pashḥūř]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh, kohén aus der Familie von Yéshūaʿ]]
+- [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh, kohén aus der Familie von Ḥāřim]]
+- [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh, Vater von TsəfanYāh]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh, Vater des nach Bāvèl verbannten TsidqiYYāhū]]
+- [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh, der die tōřāh erklärt]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Dreizehn weitere Personen tragen ihn.
 — · מַעֲשֵׂיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4641 gehört ihnen allen.
+
+Nature : personne

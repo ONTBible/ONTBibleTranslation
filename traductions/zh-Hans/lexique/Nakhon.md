@@ -26,3 +26,5 @@ Nākhōn（纳¯霍¯恩）也许是这个打谷场的主人。它也可能是�
 ## Source
 
 5225 · נָכוֹן
+
+Nature : personne · lieu

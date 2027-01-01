@@ -24,3 +24,5 @@ In his last greeting to [[Timoteos|Timotheos]], [[Shaʾul-de-Tarsos|Shāʾūl]],
 G2803 · Κλαυδία
 
 This name comes to us only from the Greek of the New Testament: Κλαυδία.
+
+Nature : personne

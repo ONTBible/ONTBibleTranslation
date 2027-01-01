@@ -13,7 +13,7 @@
 
 Es ist ==derselbe **shém**== wie der des Sohnes von [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), von *shāmaʿ*, hören: ==**YHWH** hat gehört==. Das ist die Erklärung, die [[Leʾah|Léʾāh]] bei der Geburt von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, Sohn von Yaʿăqov]] gibt (*Genesis* 29:33).
 
-Das Gedächtnis von [[Yisraʾel|Yisřāʾél]] unterscheidet ihn durch das, was er war: *Shimʿōn ha-tsaddīq*, der, der **tsaddīq** ist — der Ordnung angepasst. Nicht „der Gerechte“ im Sinn einer Tugend, die man pflegt: ein Mann, der seinen Platz in der Ordnung hielt.
+Das Gedächtnis von [[Yisraʾel|YisřāʾÉl]] unterscheidet ihn durch das, was er war: *Shimʿōn ha-tsaddīq*, der, der **tsaddīq** ist — der Ordnung angepasst. Nicht „der Gerechte“ im Sinn einer Tugend, die man pflegt: ein Mann, der seinen Platz in der Ordnung hielt.
 
 ## Der kohén gādōl, an den man sich erinnert
 
@@ -23,7 +23,7 @@ Der Talmud bewahrt von seinem Dienst ein Zeichen: In den vierzig Jahren, in dene
 
 ## Welcher von beiden
 
-Zwei Männer namens Shimʿōn, jeder Sohn eines Ḥonyo, waren **kohén gādōl**, etwa ein Jahrhundert auseinander, und die Überlieferung schwankt zwischen ihnen. *Yōséf bén Mattithyāhū* (Josephus) gibt den Beinamen dem ersten: Man nannte ihn so, schreibt er, wegen seiner Frömmigkeit gegenüber **ʾĔlohīm** und seines Wohlwollens gegenüber den Seinen (*Jüdische Altertümer* XII, 2, 5). Ben Sira dagegen besingt „Shimʿōn, Sohn von Ḥonyo, den **kohén gādōl**“, in dem man oft den zweiten sieht: Unter ihm wurde das Haus ausgebessert und der Tempel befestigt, und Ben Sira zeigt ihn, wie er aus dem Haus des Vorhangs tritt, ==„wie der Morgenstern mitten in den Wolken“== (*Jesus Sirach* 50:1-6).
+Zwei Männer namens Shimʿōn, jeder Sohn eines Ḥonyo, waren **kohén gādōl**, etwa ein Jahrhundert auseinander, und die Überlieferung schwankt zwischen ihnen. *Yōséf bén MattithYāhū* (Josephus) gibt den Beinamen dem ersten: Man nannte ihn so, schreibt er, wegen seiner Frömmigkeit gegenüber **ʾĔlohīm** und seines Wohlwollens gegenüber den Seinen (*Jüdische Altertümer* XII, 2, 5). Ben Sira dagegen besingt „Shimʿōn, Sohn von Ḥonyo, den **kohén gādōl**“, in dem man oft den zweiten sieht: Unter ihm wurde das Haus ausgebessert und der Tempel befestigt, und Ben Sira zeigt ihn, wie er aus dem Haus des Vorhangs tritt, ==„wie der Morgenstern mitten in den Wolken“== (*Jesus Sirach* 50:1-6).
 
 ==Man weiß nicht sicher, welchen von beiden das Gedächtnis bewahrt hat==; die meisten neueren Gelehrten neigen zum zweiten.
 
@@ -61,4 +61,6 @@ Elf weitere Personen tragen ihn.
 
 — · שִׁמְעוֹן
 
-Dieser Mann kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus der *Mischna*, dem Talmud, *Yōséf bén Mattithyāhū* und Ben Sira. In der hebräischen Bibel ist der Name der des Sohnes von Yaʿăqov und des Stammes, der von ihm kommt.
+Dieser Mann kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus der *Mischna*, dem Talmud, *Yōséf bén MattithYāhū* und Ben Sira. In der hebräischen Bibel ist der Name der des Sohnes von Yaʿăqov und des Stammes, der von ihm kommt.
+
+Nature : personne

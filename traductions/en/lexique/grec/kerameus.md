@@ -13,7 +13,7 @@ A man turns his wheel and shapes the clay. The (*kerameus* / κεραμεύς) i
 
 ### The one who forms
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the nine uses compared all stand for the same Hebrew: (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), “the one who shapes”. It is the participle of *yātsař*, the verb from which [[Yirmeyahu|Yiřməyāhū]] draws his scene. He goes down to the *yōtséř*; the pot is spoiled in his hand; the man makes another one out of it. Then **YHWH** says to the house of [[Yisraʾel|Yisřāʾél]] that it is in his hand like clay (*Jeremiah* 18:2-6).
+In the Septuagint, the Greek translation of the Hebrew Bible, the nine uses compared all stand for the same Hebrew: (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), “the one who shapes”. It is the participle of *yātsař*, the verb from which [[Yirmeyahu|YiřməYāhū]] draws his scene. He goes down to the *yōtséř*; the pot is spoiled in his hand; the man makes another one out of it. Then **YHWH** says to the house of [[Yisraʾel|YisřāʾÉl]] that it is in his hand like clay (*Jeremiah* 18:2-6).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] uses the same image: “*Does the* kerameus *not have power over the clay, to make from the same lump one vessel for honor and another for dishonor?*” (*Romans* 9:21).
 

@@ -14,7 +14,7 @@
 
 ## Una guerra por Pəʿōř
 
-Unas mujeres de [[Midyan|Midyān]] habían arrastrado a [[Yisraʾel|Yisřāʾél]] hacia el [[Baʿal]] de [[Peʿor|Pəʿōř]], y habían muerto veinticuatro mil personas (*Números* 25:9). **YHWH** pide a [[Mosheh|Moshèh]] que responda con las armas.
+Unas mujeres de [[Midyan|Midyān]] habían arrastrado a [[Yisraʾel|YisřāʾÉl]] hacia el [[Baʿal]] de [[Peʿor|Pəʿōř]], y habían muerto veinticuatro mil personas (*Números* 25:9). **YHWH** pide a [[Mosheh|Moshèh]] que responda con las armas.
 
 Řèvaʿ es uno de los cinco **məlākhīm** de [[Midyan|Midyān]], unos reyes, muertos en esa guerra. Cierra la lista (*Números* 31:8). [[Bilʿam|Bilʿām]], el adivino que había aconsejado a [[Midyan|Midyān]], muere con ellos. *Josué* 13:21 vuelve a dar los cinco nombres en el mismo orden.
 
@@ -27,3 +27,5 @@ Unas mujeres de [[Midyan|Midyān]] habían arrastrado a [[Yisraʾel|Yisřāʾél
 ## Source
 
 7254 · רֶבַע
+
+Nature : personne

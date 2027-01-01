@@ -44,3 +44,5 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo. Los otros nomb
 1622 · גִּרְגָּשִׁי
 
 En el texto hebreo, este nombre lleva siempre el artículo, «el»: הַגִּרְגָּשִׁי, en *Génesis* 10:16 por ejemplo. La forma sin artículo, dada aquí, es la del diccionario. Ningún versículo la escribe tal cual.
+
+Nature : peuple

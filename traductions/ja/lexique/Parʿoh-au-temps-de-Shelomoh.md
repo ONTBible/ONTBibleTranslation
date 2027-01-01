@@ -20,11 +20,11 @@
 
 ## 贈り物の町
 
-Pařʿoh（パㇽʿオ）は軍を率いて、[[Gezer|Gèzèř]]（ゲゼㇽ）に向かって上って行きます。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）が、昔からの住民を一度も追い出せなかった町です。==彼は町を取り、焼き、そこに住む人々を殺し、それから、結婚する娘に与えます==（*列王記上* 9:16）。あとは、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）が建て直すだけです。
+Pařʿoh（パㇽʿオ）は軍を率いて、[[Gezer|Gèzèř]]（ゲゼㇽ）に向かって上って行きます。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）が、昔からの住民を一度も追い出せなかった町です。==彼は町を取り、焼き、そこに住む人々を殺し、それから、結婚する娘に与えます==（*列王記上* 9:16）。あとは、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）が建て直すだけです。
 
 ## 逃げて来た子ども
 
-同じ書は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に始まる別の話も語っています。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の軍が、[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）の男たちを殺しました。王家の小さな男の子[[Hadad-adversaire-de-Shelomoh|Hădad]]（ハ˘ダㇳ゙）は、父のしもべたちと逃げ、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）に着きます。
+同じ書は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に始まる別の話も語っています。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の軍が、[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）の男たちを殺しました。王家の小さな男の子[[Hadad-adversaire-de-Shelomoh|Hădad]]（ハ˘ダㇳ゙）は、父のしもべたちと逃げ、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）に着きます。
 
 Pařʿoh（パㇽʿオ）は彼に、家とパンと土地を与えます（*列王記上* 11:18）。彼を気に入り、自分の王妃[[Taḥpenes|Taḥpənés]]（タʿㇵペ˘ネーㇲ）の姉妹と結婚させます。生まれた子[[Genuvat|Gənuvath]]（ゲ˘ヌヴァㇲ゚）は、宮殿で、Pařʿoh（パㇽʿオ）の息子たちとともに育ちます。
 
@@ -47,11 +47,11 @@ Pařʿoh（パㇽʿオ）は彼に、家とパンと土地を与えます（*列
 - [[Parʿoh-de-la-sortie-de-Mitsrayim|Mitsřayim（ミツライィㇺ）を出るときのPařʿoh（パㇽʿオ）]]
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh（パㇽʿオ）、ʾAvřām（アヴラーㇺ）の時代の人]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh（パㇽʿオ）、Yōséf（ヨーセーㇷ）の時代の人]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（パㇽʿオ）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の人]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh（パㇽʿオ）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の人]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh（パㇽʿオ）、ぶどう酒の杯の話の人]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh（パㇽʿオ）、Bithyāh（ビㇲ゚ヤー）の父]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh（パㇽʿオ）、BithYāh（ビㇲ゚ヤー）の父]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh（パㇽʿオ）、男の子たちを川に投げ込ませる人]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（パㇽʿオ）、Tsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の時代のḤofřaʿ（ʿホㇷラʿァ）]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh（パㇽʿオ）、TsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の時代のḤofřaʿ（ʿホㇷラʿァ）]]
 
 ## どうして分かるのか
 
@@ -65,3 +65,5 @@ Pařʿoh（パㇽʿオ）は彼に、家とパンと土地を与えます（*列
 — · פַּרְעֹה
 
 この名を持つ人は何人もいます。6547番は、その全員に共通の番号です。
+
+Nature : personne

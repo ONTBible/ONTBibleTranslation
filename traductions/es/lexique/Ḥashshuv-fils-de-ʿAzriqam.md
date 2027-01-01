@@ -16,19 +16,19 @@
 
 ## El verbo del bisabuelo
 
-En esta familia de [[Lewi|Ləwiyyim]] se lee Ḥashshūv, hijo de [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], hijo de [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Crónicas* 9:14 y *Nehemías* 11:15). Ḥashshūv y su abuelo tienen nombres sacados del mismo verbo, *ḥāshav*: pensar, contar. Quizá el nieto recibió un nombre que recuerda el del abuelo. Su propio hijo, [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], es el primer hombre de [[Lewi|Léwī]] nombrado entre los habitantes de [[Yerushalayim|Yəřūshālayim]], después de la vuelta de [[Bavel|Bāvèl]].
+En esta familia de [[Lewi|Ləwiyyim]] se lee Ḥashshūv, hijo de [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], hijo de [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]] (*1 Crónicas* 9:14 y *Nehemías* 11:15). Ḥashshūv y su abuelo tienen nombres sacados del mismo verbo, *ḥāshav*: pensar, contar. Quizá el nieto recibió un nombre que recuerda el del abuelo. Su propio hijo, [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]], es el primer hombre de [[Lewi|Léwī]] nombrado entre los habitantes de [[Yerushalayim|Yəřūshālayim]], después de la vuelta de [[Bavel|Bāvèl]].
 
 ## Ver también
 
 Su casa: [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], su padre.
 
-Su hijo: [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]].
+Su hijo: [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv, jefe del pueblo bajo NəḥèmYāh]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv, hijo de Paḥath Mōʾāv]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv, vecino de Binyāmin]]
 
@@ -43,3 +43,5 @@ Otras tres personas lo llevan.
 — · חַשּׁוּב
 
 Varias personas llevan este nombre; el número 2815 es el de todas ellas.
+
+Nature : personne

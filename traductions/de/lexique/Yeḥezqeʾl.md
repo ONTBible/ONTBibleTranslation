@@ -1,4 +1,4 @@
-# Yəḥèzqéʾl, Sohn von Būzī
+# YəḥèzqÉʾl, Sohn von Būzī
 
 ## Aussprache
 
@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Yəḥèzqéʾl* / יְחֶזְקֵאל) — ein Verb in der unvollendeten Form, und **ʾÉl**. Das Verb ist *ḥāzaq* (חָזַק): ==fest sein, standhalten, hart werden==. Der Name sagt also ==**ʾÉl** macht fest== oder ==möge **ʾÉl** fest machen== — das Hebräische lässt beides offen.
+(*YəḥèzqÉʾl* / יְחֶזְקֵאל) — ein Verb in der unvollendeten Form, und **ʾÉl**. Das Verb ist *ḥāzaq* (חָזַק): ==fest sein, standhalten, hart werden==. Der Name sagt also ==**ʾÉl** macht fest== oder ==möge **ʾÉl** fest machen== — das Hebräische lässt beides offen.
 
 Und das Buch verwendet genau dieses Wort ==in dem Augenblick, in dem es ihn aussendet==. Das Volk, zu dem er geht, hat einen **lév**, der *ḥāzaq* ist, hart, verschlossen (*Ezechiel* 2:4). Da sagt **YHWH**: „*Siehe, ich habe dein Gesicht* ḥăzāqīm *gemacht gegen ihre Gesichter und deine Stirn* ḥāzaq *gegen ihre Stirnen*“ (*Ezechiel* 3:8). ==Der Härte setzt er etwas Härteres entgegen.==
 
@@ -31,7 +31,7 @@ Fast immer wird er auf dieselbe Weise gerufen: *bèn-ʾādām* (בֶּן־אָד
 
 Er isst eine Schriftrolle, und sie ist süß wie Honig (*Ezechiel* 3:3). Seine Zunge klebt an seinem Gaumen, und er bleibt stumm (*Ezechiel* 3:26). Er ritzt die Stadt in einen Ziegel, dann legt er sich vor ihr nieder: dreihundertneunzig Tage auf die eine Seite, vierzig auf die andere (*Ezechiel* 4:1-6).
 
-Und an dem Tag, an dem seine Frau stirbt — ==die Freude seiner Augen== —, wird ihm verboten, sie zu beweinen. Das Volk fragt, warum. Die Antwort ist neben *Ezechiel* 1:3 die einzige Stelle, an der ==sein Name in seinem Buch steht==: „*Yəḥèzqéʾl wird für euch ein Zeichen sein*“ (*Ezechiel* 24:24).
+Und an dem Tag, an dem seine Frau stirbt — ==die Freude seiner Augen== —, wird ihm verboten, sie zu beweinen. Das Volk fragt, warum. Die Antwort ist neben *Ezechiel* 1:3 die einzige Stelle, an der ==sein Name in seinem Buch steht==: „*YəḥèzqÉʾl wird für euch ein Zeichen sein*“ (*Ezechiel* 24:24).
 
 ## Was er fortgehen und zurückkommen sieht
 
@@ -43,7 +43,7 @@ Das letzte Wort seines Buches ist der Name einer Stadt: *YHWH shāmmāh* (יְה
 
 ## Das Buch, das seinen Namen trägt
 
-*Yəḥèzqéʾl*, den die ONT zu den **Nəvīʾīm** stellt. Die ONT macht daraus ==eine Tür zu den Nistāřōth== — die Vision des ersten Kapitels, das kosmische Haus der Kapitel 40 bis 48 —, und er bleibt bei den **Nəvīʾīm**: Eine Tür ist keine Wohnung.
+*YəḥèzqÉʾl*, den die ONT zu den **Nəvīʾīm** stellt. Die ONT macht daraus ==eine Tür zu den Nistāřōth== — die Vision des ersten Kapitels, das kosmische Haus der Kapitel 40 bis 48 —, und er bleibt bei den **Nəvīʾīm**: Eine Tür ist keine Wohnung.
 
 Eines sollte man wissen: ==Das Buch verwendet das Wort **mèřkāvāh** nie==. Es ist das Wort der Chronik für den Wagen der **kəřuvīm** (*1. Chronik* 28:18), und erst die Überlieferung hat es auf seine Vision gelegt. Ben Sira, der im 2. Jahrhundert vor unserer Zeitrechnung auf Hebräisch schreibt, fasst sein Leben in dem zusammen, was er gesehen hat: ==den Wagen== (*Jesus Sirach* 49:8).
 
@@ -51,7 +51,7 @@ Eines sollte man wissen: ==Das Buch verwendet das Wort **mèřkāvāh** nie==. E
 
 Der hebräische Text enthält diesen Namen dreimal. Beim dritten Mal ist es ==ein anderer Mann==: das Oberhaupt der zwanzigsten der Abteilungen der **kohén**, zur Zeit von [[Dāwid]] (*1. Chronik* 24:16).
 
-Das Buch spricht auch von einem gerechten und weisen [[Daniyyeʾl|Danʾel]], neben [[Noaḥ]] und [[ʾIyyōv]] (*Ezechiel* 14:14; 28:3). Ist es [[Dāniyyéʾl]] oder ein älterer Weiser? ==Die ONT legt sich nicht fest.==
+Das Buch spricht auch von einem gerechten und weisen [[Daniyyeʾl|Danʾel]], neben [[Noaḥ]] und [[ʾIyyōv]] (*Ezechiel* 14:14; 28:3). Ist es [[DāniyyÉʾl]] oder ein älterer Weiser? ==Die ONT legt sich nicht fest.==
 
 ## Siehe auch
 
@@ -59,13 +59,13 @@ Was er sieht: **kāvōd**, **mèřkāvāh**, **řūaḥ**.
 
 Wo er lebt: [[Kevar|Kəvāř]], in [[Kasdīm]].
 
-Die anderen **nəvīʾīm**: [[Yirmeyahu|Yiřməyāhū]], der Ältere, der in [[Yerushalayim|Yəřūshālayim]] geblieben ist, und [[Yeshaʿyahu|Yəshaʿyāhū]], der ebenfalls den Thron sah.
+Die anderen **nəvīʾīm**: [[Yirmeyahu|YiřməYāhū]], der Ältere, der in [[Yerushalayim|Yəřūshālayim]] geblieben ist, und [[Yeshaʿyahu|YəshaʿYāhū]], der ebenfalls den Thron sah.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeḥezqeʾl-kohen-du-vingtieme-tour|Yəḥèzqéʾl, kohén der zwanzigsten Dienstabteilung]]
+- [[Yeḥezqeʾl-kohen-du-vingtieme-tour|YəḥèzqÉʾl, kohén der zwanzigsten Dienstabteilung]]
 
 ## Woher wir das wissen
 
@@ -79,3 +79,5 @@ Eine weitere Person trägt ihn.
 — · יְחֶזְקֵאל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3168 gehört ihnen allen.
+
+Nature : personne

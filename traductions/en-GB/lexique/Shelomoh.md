@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*Shəlomoh* / שְׁלֹמֹה) — built on the root ש־ל־ם, that of **shālōm**: what is whole, what lacks nothing. The corpus itself reads the name this way. Before the birth, **YHWH** says to [[Dāwid]] that his son will be an **ʾīsh** of rest, ==for Shəlomoh will be his name, and I will give **shālōm** and quiet to [[Yisraʾel|Yisřāʾél]] in his days== (*1 Chronicles* 22:9).
+(*Shəlomoh* / שְׁלֹמֹה) — built on the root ש־ל־ם, that of **shālōm**: what is whole, what lacks nothing. The corpus itself reads the name this way. Before the birth, **YHWH** says to [[Dāwid]] that his son will be an **ʾīsh** of rest, ==for Shəlomoh will be his name, and I will give **shālōm** and quiet to [[Yisraʾel|YisřāʾÉl]] in his days== (*1 Chronicles* 22:9).
 
 Another reading has been proposed, from the verb of the same root, *shillém* — ==to restore, to make up for==. The child is born after the death of the first son of [[Bat-Shevaʿ|Bath-Shèvaʿ]], and his name would say ==what makes up for== that loss. The story of the birth does not say so.
 
@@ -20,7 +20,7 @@ The child is born out of a time of mourning. The first son is dead; [[Dāwid]] c
 
 ==Who names him?== The text writes ==he called== (ויקרא), and the reading tradition has us say ==she called== (וַתִּקְרָא). The manuscript keeps both: the written consonants say *he*, the reading noted in the margin says *she*. The ONT does not choose in its place.
 
-Then the shortest sentence: ==and **YHWH** loved him==. **YHWH** sends [[Natan-le-naviʾ|Nāthān]], who gives him a second name, *Yədīdəyāh* (*Yədīdəyāh* / יְדִידְיָהּ) — ==loved by Yāh== (12:25). The corpus will never use it again.
+Then the shortest sentence: ==and **YHWH** loved him==. **YHWH** sends [[Natan-le-naviʾ|Nāthān]], who gives him a second name, *YədīdəYāh* (*YədīdəYāh* / יְדִידְיָהּ) — ==loved by Yāh== (12:25). The corpus will never use it again.
 
 ## What he asks for
 
@@ -28,7 +28,7 @@ He is young, and he is king. At [[Givʿōn]], at night, **YHWH** speaks to him i
 
 Two women come before him with a living child and a dead child. Each one says: the living one is mine. He asks for a sword and orders the child to be cut in two. One of them cries out, because ==her insides burn for her son==: give him to her, but do not kill him (3:26).
 
-All [[Yisraʾel|Yisřāʾél]] hears of it, and sees ==that the **ḥokhmāh** of **ʾĔlohīm** is in him to do **mishpāt**== (3:28). Here **ḥokhmāh** is not knowledge: it is ==what brings a judgment to its right end==.
+All [[Yisraʾel|YisřāʾÉl]] hears of it, and sees ==that the **ḥokhmāh** of **ʾĔlohīm** is in him to do **mishpāt**== (3:28). Here **ḥokhmāh** is not knowledge: it is ==what brings a judgment to its right end==.
 
 ## The house he builds
 
@@ -42,11 +42,11 @@ The **malkāh** of [[Shevaʾ|Shəvāʾ]] hears about him and comes to test him w
 
 When he is old, his **nāshīm** ==turn his **lévāv** away== towards other **ʾĕlohīm**. He builds a high place for [[Kemosh|Kəmōsh]], the god of [[Mōʾāv]], and for [[Molèkh]], the god of [[ʿAmmōn]], on the mountain that faces [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 11:7); he follows [[ʿAshtoret|ʿAshtořèth]] and [[Milkom]] (11:5). Then the text says: ==his **lévāv** was not *shālém* with **YHWH**==, as that of [[Dāwid]] had been (11:4). *Shālém* — whole — ==is the very root of his name==. The text does not point it out; it writes it.
 
-After him, the **mamlākhāh** is torn apart. [[ʾĂḥiyyāh]] the **nāvīʾ** tears his new cloak into twelve pieces and gives ten of them to [[Yarovʿam|Yāřovʿām]] (11:29-31).
+After him, the **mamlākhāh** is torn apart. [[ʾĂḥiYYāh]] the **nāvīʾ** tears his new cloak into twelve pieces and gives ten of them to [[Yarovʿam|Yāřovʿām]] (11:29-31).
 
 ## What is attributed to him
 
-*Mishlé* opens with ==the proverbs of Shəlomoh, son of [[Dawid|Dāwid]]== (*Proverbs* 1:1), and part of it was copied out by the men of [[Ḥizqiyyāhū]] (25:1). The Song of Songs is said to be ==of Shəlomoh== (*Song of Songs* 1:1), and two psalms bear his name (*Psalms* 72 and 127). [[Qohelet|Qohèlèth]] calls himself ==son of [[Dawid|Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]== (*Ecclesiastes* 1:1). ==He does not say his name.== Tradition has read him as Shəlomoh; the text does not name him.
+*Mishlé* opens with ==the proverbs of Shəlomoh, son of [[Dawid|Dāwid]]== (*Proverbs* 1:1), and part of it was copied out by the men of [[ḤizqiYYāhū]] (25:1). The Song of Songs is said to be ==of Shəlomoh== (*Song of Songs* 1:1), and two psalms bear his name (*Psalms* 72 and 127). [[Qohelet|Qohèlèth]] calls himself ==son of [[Dawid|Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]== (*Ecclesiastes* 1:1). ==He does not say his name.== Tradition has read him as Shəlomoh; the text does not name him.
 
 ## In the Bəsōřōth
 
@@ -64,7 +64,7 @@ The name changes its ending, and in two ways: “of Shəlomoh” is *Solomōnos*
 
 ## See also
 
-His house: [[Dāwid]] his father, [[Bat-Shevaʿ|Bath-Shèvaʿ]] his mother, [[ʾĂdoniyyāh]] the brother who wanted to reign.
+His house: [[Dāwid]] his father, [[Bat-Shevaʿ|Bath-Shèvaʿ]] his mother, [[ʾĂdoniYYāh]] the brother who wanted to reign.
 
 Who anoints him: [[Natan-le-naviʾ|Nāthān]], at the spring of the [[Gīḥōn]] (*1 Kings* 1:38).
 
@@ -72,7 +72,7 @@ His places: [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Wha
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 293 times, 158 of them in *1 Kings* and 85 in *2 Chronicles*. *Yədīdəyāh* appears in it only once.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 293 times, 158 of them in *1 Kings* and 85 in *2 Chronicles*. *YədīdəYāh* appears in it only once.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/solomon), 2nd ed., 2007, in the article “Solomon”: the child's two names, the versions that say “she called”, and the Phoenician names built the same way.
 - [“Solomon”, *Abarim Publications*](https://abarim-publications.com/Meaning/Solomon.html), for the reading through *shillém*; it is a proposal, not a certainty.
 - ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/): this name appears there 12 times.
@@ -82,3 +82,5 @@ His places: [[Givʿōn]], [[Mořiyyāh]], [[Yerushalayim|Yəřūshālayim]]. Wha
 8010 · שְׁלֹמֹה
 G4672 · Σολομών
 G4672 · Σολομῶν
+
+Nature : personne

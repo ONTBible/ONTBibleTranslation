@@ -23,7 +23,7 @@
 
 ʾĀsənath（阿¯瑟纳思）生了两个男孩，“*在荒年到来以前*”（*创世记* 41:50）。名字是 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）起的。长子 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°），使他忘了自己的苦。第二个 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆），说的是他在受苦的地方结了果子。
 
-==这样，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）有两个支派，是一个 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）女子的后代。==后来 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）全家也到了，名单上又一次提到 ʾĀsənath（阿¯瑟纳思）和她的父亲（*创世记* 46:20）。
+==这样，[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）有两个支派，是一个 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）女子的后代。==后来 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）全家也到了，名单上又一次提到 ʾĀsənath（阿¯瑟纳思）和她的父亲（*创世记* 46:20）。
 
 ## 另见
 
@@ -42,3 +42,5 @@
 ## Source
 
 621 · אָסְנַת
+
+Nature : personne

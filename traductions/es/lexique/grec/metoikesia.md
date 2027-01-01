@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Cambiar de casa, irse a vivir a otra parte: la palabra (*metoikesia* / μετοικεσία) está construida sobre *oikos*, la casa. Puede nombrar una simple mudanza. En [[Mattityahu|Mattithyāhū]] nombra una sola cosa, el exilio a [[Bavel|Bāvèl]].
+Cambiar de casa, irse a vivir a otra parte: la palabra (*metoikesia* / μετοικεσία) está construida sobre *oikos*, la casa. Puede nombrar una simple mudanza. En [[Mattityahu|MattithYāhū]] nombra una sola cosa, el exilio a [[Bavel|Bāvèl]].
 
 La lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la usa como un hito: «*desde* [[Dawid|Dāwid]] *hasta la* metoikesia *de* [[Bavel|Bāvèl]], *catorce generaciones*» (*Mateo* 1:17). Cuatro usos en total, todos en ese primer capítulo.
 

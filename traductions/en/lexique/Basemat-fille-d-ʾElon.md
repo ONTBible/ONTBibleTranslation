@@ -20,7 +20,7 @@ The next verse says what this does to the household: they are “*a bitterness*�
 
 ## Two lists that do not match
 
-Ten chapters further on, the wives of [[ʿEsaw|ʿÉsāw]] are named again. The daughter of [[ʾElon-le-Ḥitti|ʾÉlon]] is now called [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Genesis* 36:2). There is indeed a [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], but she is the daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:3). And another passage calls that one [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Genesis* 28:9).
+Ten chapters further on, the wives of [[ʿEsaw|ʿÉsāw]] are named again. The daughter of [[ʾElon-le-Ḥitti|ʾÉlon]] is now called [[ʿAdah-fille-d-ʾElon|ʿĀdāh]] (*Genesis* 36:2). There is indeed a [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], but she is the daughter of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 36:3). And another passage calls that one [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] (*Genesis* 28:9).
 
 Perhaps the daughter of [[ʾElon-le-Ḥitti|ʾÉlon]] had two names. Or else [[ʾElon-le-Ḥitti|ʾÉlon]] had two daughters. Or else two memories of the same family have been kept side by side. The text leaves them this way, without making them agree.
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · בָּשְׂמַת
 
 Several people bear this name; the number 1315 belongs to all of them.
+
+Nature : personne

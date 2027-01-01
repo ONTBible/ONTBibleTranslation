@@ -14,7 +14,7 @@ Se teme a alguien: el jefe de los guardias trae a los enviados sin violencia, co
 
 ### «No temas»
 
-La orden vuelve, en boca de un **malʾākh** o de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un **malʾākh** le dice a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: «Mē fobou», «no temas», y le anuncia un hijo (*Lucas* 1:13). A un padre le avisan que se le murió la hija. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «*No* fobou, *solo confía*» (*Marcos* 5:36).
+La orden vuelve, en boca de un **malʾākh** o de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un **malʾākh** le dice a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]: «Mē fobou», «no temas», y le anuncia un hijo (*Lucas* 1:13). A un padre le avisan que se le murió la hija. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «*No* fobou, *solo confía*» (*Marcos* 5:36).
 
 ### El verbo hebreo que hay debajo
 

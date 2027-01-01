@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · מִתְרְדָת
 
 Varias personas llevan este nombre; el número 4990 es el de todas ellas.
+
+Nature : personne

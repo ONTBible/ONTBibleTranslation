@@ -27,7 +27,7 @@ His son [[Yitsḥaq|Yitsḥāq]] finds water again in the same place, and he too
 
 ==Here the land that can be sown comes to an end.== Beyond it there is only desert, and several people enter it from here, alone.
 
-[[Hagar|Hāgāř]] loses her way there with her son [[Yishmaʿeʾl|Yishmāʿéʾl]]. She carries a skin of water on her shoulder, and the skin runs dry (21:14-15). [[ʾEliyyahu|ʾÉliyyāhū]], threatened by [[ʾIzevel|ʾĪzèvèl]], leaves his servant at Bəʾéř Shèvaʿ and goes on alone, a day's walk, to ask to die (*1 Kings* 19:3-4).
+[[Hagar|Hāgāř]] loses her way there with her son [[Yishmaʿeʾl|YishmāʿÉʾl]]. She carries a skin of water on her shoulder, and the skin runs dry (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], threatened by [[ʾIzevel|ʾĪzèvèl]], leaves his servant at Bəʾéř Shèvaʿ and goes on alone, a day's walk, to ask to die (*1 Kings* 19:3-4).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] stops there too, already old, before leaving the land. At night, a voice calls him: “*Do not be afraid to go down to [[Mitsrayim|Mitsřayim]]*” (*Genesis* 46:3).
 
@@ -35,7 +35,7 @@ His son [[Yitsḥaq|Yitsḥāq]] finds water again in the same place, and he too
 
 To say “the whole land”, people name its two ends: [[Dan|Dān]] in the north, Bəʾéř Shèvaʿ in the south (*Judges* 20:1).
 
-The sons of [[Shemuʾel|Shəmūʾél]], [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] and [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], are judges there, and they take money to twist **mishpāt** (*1 Samuel* 8:2-3). A queen comes from there, [[Tsivyah|Tsivyāh]], the mother of [[Yoʾash|Yōʾāsh]]. And [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] asks people to stop going there on pilgrimage: “*Do not cross over to Bəʾéř Shèvaʿ*” (*Amos* 5:5).
+The sons of [[Shemuʾel|ShəmūʾÉl]], [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]] and [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviYYāh]], are judges there, and they take money to twist **mishpāt** (*1 Samuel* 8:2-3). A queen comes from there, [[Tsivyah|Tsivyāh]], the mother of [[Yoʾash|Yōʾāsh]]. And [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] asks people to stop going there on pilgrimage: “*Do not cross over to Bəʾéř Shèvaʿ*” (*Amos* 5:5).
 
 ## What the hill has given back
 
@@ -55,3 +55,5 @@ Another well of the south: [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]].
 ## Source
 
 884 · בְּאֵר שֶׁבַע
+
+Nature : lieu

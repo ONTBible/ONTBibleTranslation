@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, kohén de la famille de Pashḥūř
+# YishmāʿÉʾl, kohén de la famille de Pashḥūř
 
 ## Prononciation
 
@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». **ʾÉl** est un nom de Dieu.
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». **ʾÉl** est un nom de Dieu.
 
 ## Le nom du fils d'une étrangère
 
-Le premier [[Yishmaʿeʾl|Yishmāʿéʾl]] était le fils d'[[ʾAvraham|ʾAvřāhām]] et de [[Hagar|Hāgāř]], une femme de [[Mitsrayim|Mitsřayim]]. Un jour, sa mère et lui furent renvoyés, avec du pain et une outre d'eau (*Genèse* 21:14).
+Le premier [[Yishmaʿeʾl|YishmāʿÉʾl]] était le fils d'[[ʾAvraham|ʾAvřāhām]] et de [[Hagar|Hāgāř]], une femme de [[Mitsrayim|Mitsřayim]]. Un jour, sa mère et lui furent renvoyés, avec du pain et une outre d'eau (*Genèse* 21:14).
 
 Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un **kohén** de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] porte ce nom. Il a épousé une étrangère, et on lui demande de la renvoyer. Il est le troisième de sa famille sur la liste (*Esdras* 10:22). Le livre ne fait pas le rapprochement.
 
@@ -22,11 +22,11 @@ Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un **kohén** de la famill
 
 Cinq autres personnes le portent.
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl, fils d'ʾAvřāhām]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, fils d'ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, fils de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, fils de Yəhōḥānān]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, père de Zəvadyāhū]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl, fils d'ʾAvřāhām]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, fils d'ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, fils de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, fils de Yəhōḥānān]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, père de ZəvadYāhū]]
 
 ## D'où nous le savons
 
@@ -39,3 +39,5 @@ Cinq autres personnes le portent.
 — · יִשְׁמָעֵאל
 
 Plusieurs personnes portent ce nom ; le numéro 3458 est le leur à toutes.
+
+Nature : personne

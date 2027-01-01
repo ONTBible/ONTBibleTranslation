@@ -31,3 +31,5 @@
 ## Source
 
 4068 · מָדוֹן
+
+Nature : lieu

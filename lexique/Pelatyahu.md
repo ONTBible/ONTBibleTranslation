@@ -1,4 +1,4 @@
-# Pəlatyāhū
+# PəlatYāhū
 
 ## Prononciation
 
@@ -10,17 +10,17 @@
 
 ## Le **Shém**
 
-(*Pəlatyāhū* / פְּלַטְיָהוּ). Le nom vient de *pālat*, échapper. Il veut dire « Yāh a fait échapper ». *Yāhū* et *Yāh* sont des formes courtes de **YHWH**.
+(*PəlatYāhū* / פְּלַטְיָהוּ). Le nom vient de *pālat*, échapper. Il veut dire « Yāh a fait échapper ». *Yāhū* et *Yāh* sont des formes courtes de **YHWH**.
 
 ## Il meurt pendant qu'on parle
 
-Pəlatyāhū fait partie des vingt-cinq hommes que [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit à la porte orientale du temple, avec [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] (*Ézéchiel* 11:1). Ce sont des chefs du peuple, sûrs que la ville les protège. [[Yeḥezqeʾl|Yəḥèzqéʾl]] reçoit l'ordre de parler contre eux.
+PəlatYāhū fait partie des vingt-cinq hommes que [[Yeḥezqeʾl|YəḥèzqÉʾl]] voit à la porte orientale du temple, avec [[Yaʾazanyah-fils-de-ʿAzzur|YaʾăzanYāh]] (*Ézéchiel* 11:1). Ce sont des chefs du peuple, sûrs que la ville les protège. [[Yeḥezqeʾl|YəḥèzqÉʾl]] reçoit l'ordre de parler contre eux.
 
-==Il parle encore quand Pəlatyāhū meurt.== [[Yeḥezqeʾl|Yəḥèzqéʾl]] tombe le visage contre terre et crie très fort : « *Ah ! ʾĂdonāy YHWH, tu achèves le reste de [[Yisraʾel|Yisřāʾél]] !* » (*Ézéchiel* 11:13). L'homme qui vient de mourir portait un nom d'homme sauvé.
+==Il parle encore quand PəlatYāhū meurt.== [[Yeḥezqeʾl|YəḥèzqÉʾl]] tombe le visage contre terre et crie très fort : « *Ah ! ʾĂdonāy YHWH, tu achèves le reste de [[Yisraʾel|YisřāʾÉl]] !* » (*Ézéchiel* 11:13). L'homme qui vient de mourir portait un nom d'homme sauvé.
 
 ## Voir aussi
 
-Sa maison : [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] son père.
+Sa maison : [[Benayahu-pere-de-Pelatyahu|BənāYāhū]] son père.
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Sa maison : [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] son père.
 — · פְּלַטְיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 6410 est le leur à toutes.
+
+Nature : personne

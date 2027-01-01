@@ -17,7 +17,7 @@
 
 He sends men “*to [[ʾIddo|ʾIddō]], the leader, at Kāsifyāʾ, the place*”. He puts the words in their mouths: bring us people to serve (8:17).
 
-They come back with [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] and eighteen of his family, then [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] and twenty others, and two hundred twenty servants of the temple. ==Without this place, the caravan would have left without them.==
+They come back with [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] and eighteen of his family, then [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]], [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]] and twenty others, and two hundred twenty servants of the temple. ==Without this place, the caravan would have left without them.==
 
 The text says “*the place*” twice. It was perhaps somewhere people gathered. The text does not explain it. Kāsifyāʾ was in the region of [[Bavel|Bāvèl]], we do not know where.
 
@@ -30,3 +30,5 @@ The text says “*the place*” twice. It was perhaps somewhere people gathered.
 ## Source
 
 3703 · כָּסִפְיָא
+
+Nature : lieu

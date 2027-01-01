@@ -16,7 +16,7 @@ Le texte ne l'introduit pas d'abord par son nom, mais par sa place : « *sortit
 
 Il est de [[Gat|Gath]]. Le texte hébreu lui donne six coudées et un empan ; d'autres textes anciens, un manuscrit hébreu de Qumrân (4QSamᵃ), la Septante et l'historien Josèphe, comptent quatre coudées et un empan. Le récit, lui, ==le pèse plus qu'il ne le mesure== : une cuirasse d'écailles de cinq mille sicles de bronze, une hampe de lance comme une ensouple de tisserand, une pointe de fer de six cents sicles (*1 Samuel* 17:5-7).
 
-Quarante jours, matin et soir, il se tient là et défie les rangs de [[Yisřāʾél]] (*1 Samuel* 17:16). Quarante jours, c'est aussi la durée de la pluie au temps de [[Noaḥ]], et celle de [[Mosheh|Moshèh]] sur la montagne.
+Quarante jours, matin et soir, il se tient là et défie les rangs de [[YisřāʾÉl]] (*1 Samuel* 17:16). Quarante jours, c'est aussi la durée de la pluie au temps de [[Noaḥ]], et celle de [[Mosheh|Moshèh]] sur la montagne.
 
 Celui qui vient n'est pas un soldat. C'est le plus jeune fils de [[Yishai|Yishay]], envoyé par son père porter du pain à ses frères. Il refuse l'armure de [[Shaʾul-fils-de-Qish|Shāʾūl]], prend son bâton, choisit cinq pierres lisses dans le torrent et les met dans son sac de berger — son **kəlī** (*1 Samuel* 17:40).
 
@@ -43,3 +43,5 @@ Sa ville : [[Gat|Gath]]. Son peuple : [[Pelishtim|Pəlishtīm]]. Celui qui le tu
 ## Source
 
 1555 · גָּלְיָת
+
+Nature : personne

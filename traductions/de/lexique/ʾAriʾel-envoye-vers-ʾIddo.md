@@ -1,4 +1,4 @@
-# ʾĂřīʾél, zu ʾIddō gesandt
+# ʾĂřīʾÉl, zu ʾIddō gesandt
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*ʾĂřīʾél* / אֲרִיאֵל) bedeutet „Löwe von **ʾÉl**“. **ʾÉl** ist ein Name Gottes. Das Buch *Jesaja* gibt diesen Namen auch [[Yerushalayim|Yəřūshālayim]] (*Jesaja* 29:1).
+(*ʾĂřīʾÉl* / אֲרִיאֵל) bedeutet „Löwe von **ʾÉl**“. **ʾÉl** ist ein Name Gottes. Das Buch *Jesaja* gibt diesen Namen auch [[Yerushalayim|Yəřūshālayim]] (*Jesaja* 29:1).
 
 ## Ein Auftrag beim Aufbruch
 
 Die, die aus [[Bavel|Bāvèl]] zurückkehren, lagern am Ufer eines Flusses. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] mustert die Leute. Er findet **kohănīm**, aber keinen einzigen Mann aus dem Stamm [[Lewi|Léwī]], der ihnen im Heiligtum helfen könnte.
 
-Er schickt also elf Männer los, um welche zu holen, bei einem gewissen [[ʾIddo|ʾIddō]]. ʾĂřīʾél wird als zweiter genannt, gleich nach [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. Er gehört zu den neun, die der Text Oberhäupter nennt (*Esra* 8:16).
+Er schickt also elf Männer los, um welche zu holen, bei einem gewissen [[ʾIddo|ʾIddō]]. ʾĂřīʾÉl wird als zweiter genannt, gleich nach [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. Er gehört zu den neun, die der Text Oberhäupter nennt (*Esra* 8:16).
 
 ## Woher wir das wissen
 
@@ -27,3 +27,5 @@ Er schickt also elf Männer los, um welche zu holen, bei einem gewissen [[ʾIddo
 — · אֲרִיאֵל
 
 Die Nummer 740 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

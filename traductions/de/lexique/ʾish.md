@@ -48,10 +48,6 @@ In der Mehrzahl sieht das Wort ganz anders aus: *ʾănāshīm*. Sie ist von eine
 - [Wolfgang Pfeifer, *Etymologisches Wörterbuch des Deutschen*, Stichwort *Mann*](https://www.dwds.de/wb/etymwb/Mann): Die alte Bedeutung „Mensch“ lebt in „jemand“, „niemand“ und „man“ weiter; [ein anderer Eintrag](https://www.dwds.de/wb/etymwb/jedermann) nennt „jedermann“.
 - [Fünf deutsche Bibeln nebeneinander](https://www.bibleserver.com/LUT.EU.ELB.GNB.ZB/1.Mose2%2C23), *Genesis* 2:23. „Männin“ steht in der Lutherbibel und in der Elberfelder.
 
-## Formes
-
-ʾanshé
-
 ## Source
 
 376 · אִישׁ

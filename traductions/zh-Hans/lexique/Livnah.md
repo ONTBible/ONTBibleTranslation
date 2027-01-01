@@ -21,7 +21,7 @@
 
 ## 两位王的母亲
 
-[[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒）是 Livnāh（利弗纳¯°）人，她的父亲叫 [[Yirmeyahu-de-Livnah|Yiřməyāhū]]（易尔默雅¯胡¯），但不是那位 **nāvīʾ**（纳¯维¯′）。她有两个儿子，[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]（齐德季伊雅¯胡¯），在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王（*列王纪下* 23:31 和 24:18）。
+[[Ḥamutal|Ḥămūtal]]（海˘穆¯塔勒）是 Livnāh（利弗纳¯°）人，她的父亲叫 [[Yirmeyahu-de-Livnah|YiřməYāhū]]（易尔默雅¯胡¯），但不是那位 **nāvīʾ**（纳¯维¯′）。她有两个儿子，[[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）和 [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯），在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）作王（*列王纪下* 23:31 和 24:18）。
 
 ## 它在哪里
 
@@ -39,3 +39,5 @@
 ## Source
 
 3841 · לִבְנָה
+
+Nature : lieu

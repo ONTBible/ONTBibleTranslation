@@ -12,7 +12,7 @@
 
 ## Ein Grieche in Yəřūshālayim
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] zieht mit [[Barnabas]] nach [[Yerushalayim|Yəřūshālayim]] hinauf, und er nimmt Titos mit (*Galater* 2:1). Titos ist Grieche. Er hat die **mīlāh** nicht empfangen, das in das Fleisch geschnittene Zeichen, das die Männer von [[Yisraʾel|Yisřāʾél]] tragen.
+[[Shaʾul-de-Tarsos|Shāʾūl]] zieht mit [[Barnabas]] nach [[Yerushalayim|Yəřūshālayim]] hinauf, und er nimmt Titos mit (*Galater* 2:1). Titos ist Grieche. Er hat die **mīlāh** nicht empfangen, das in das Fleisch geschnittene Zeichen, das die Männer von [[Yisraʾel|YisřāʾÉl]] tragen.
 
 Einige möchten ihn dazu zwingen. [[Shaʾul-de-Tarsos|Shāʾūl]] gibt nicht nach, „*nicht einmal eine Stunde*“ (*Galater* 2:5). ==Titos muss sie nicht empfangen.== Für [[Shaʾul-de-Tarsos|Shāʾūl]] ist das der Beweis, dass die Leute aus den **gōyim**, aus den anderen Völkern, sich [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] anschließen können, ohne diesen Weg zu gehen.
 
@@ -46,3 +46,5 @@ In einem anderen Brief ist [[Shaʾul-de-Tarsos|Shāʾūl]] im Gefängnis und fas
 G5103 · Τίτος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Τίτος.
+
+Nature : personne

@@ -35,3 +35,5 @@ Das andere Dorf der Töpfer: [[Gederah|Gədéřāh]].
 ## Source
 
 5196 · נְטָעִים
+
+Nature : lieu

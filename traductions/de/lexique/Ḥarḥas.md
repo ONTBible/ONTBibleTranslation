@@ -30,3 +30,5 @@ Der Sohn: [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]].
 ## Source
 
 2745 · חַרְחַס
+
+Nature : personne

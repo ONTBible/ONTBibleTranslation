@@ -45,3 +45,5 @@ Sus vecinos: el [[Levanon|Ləvānōn]], [[Tsīdon]], el [[ʾĔmořī]]. Aquella 
 ## Source
 
 2768 · חֶרְמוֹן
+
+Nature : lieu

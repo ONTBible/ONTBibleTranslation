@@ -19,11 +19,11 @@
 另有九个人也叫这个名字。
 
 - [[Yosef-de-Harimataia|Harimathaia（哈喱玛撒怡娅）的 Yōséf（约¯塞夫）]]
-- [[Yosef-de-la-famille-de-Shevanyah|Shəvanyāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
+- [[Yosef-de-la-famille-de-Shevanyah|ShəvanYāh（舍瓦恩雅¯°）家族的 Yōséf（约¯塞夫）]]
 - [[Yosef-appele-Barsabbas|Yōséf（约¯塞夫），又叫 Barsabbas（巴洱萨卜巴斯）]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf（约¯塞夫），ʾĀsāf（阿¯萨¯夫）的儿子]]
 - [[Yosef-fils-de-Ionan|Yōséf（约¯塞夫），Iōnan（怡欧¯纳恩）的儿子]]
-- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），Mattithyāh（玛特提思雅¯°）的儿子]]
+- [[Yosef-fils-de-Mattityah|Yōséf（约¯塞夫），MattithYāh（玛特提思雅¯°）的儿子]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf（约¯塞夫），Yaʿăqov（雅亚˘廓弗）的儿子]]
 - [[Yosef-pere-de-Yigʾal|Yōséf（约¯塞夫），Yigʾāl（易格阿¯勒）的父亲]]
 - [[Yosef-epoux-de-Miryam|Yōséf（约¯塞夫），Miřyām（米尔雅¯姆）的丈夫]]
@@ -39,3 +39,5 @@
 — · יוֹסֵף
 
 叫这个名字的不止一个人；编号 3130 是他们共用的。
+
+Nature : personne

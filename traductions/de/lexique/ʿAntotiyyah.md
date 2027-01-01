@@ -16,13 +16,13 @@
 
 ## Der Name einer Stadt in Binyāmin?
 
-[[ʿAnatot|ʿĂnāthōth]] liegt ganz nahe bei [[Yerushalayim|Yəřūshālayim]], auf dem Land von [[Binyamin|Binyāmin]]. Von dort wird der **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] kommen, gesandt, um das Wort Gottes zu tragen (*Jeremia* 1:1). ʿAnthothiyyāh ist aus demselben Stamm: Er ist der neunte Sohn von [[Shashaq|Shāshāq]] (*1. Chronik* 8:24). Sein Name bewahrt vielleicht den der Stadt. Der Text sagt nicht, dass seine Familie dort gelebt hat; er setzt sie nach [[Yerushalayim|Yəřūshālayim]].
+[[ʿAnatot|ʿĂnāthōth]] liegt ganz nahe bei [[Yerushalayim|Yəřūshālayim]], auf dem Land von [[Binyamin|Binyāmin]]. Von dort wird der **nāvīʾ** [[Yirmeyahu|YiřməYāhū]] kommen, gesandt, um das Wort Gottes zu tragen (*Jeremia* 1:1). ʿAnthothiyyāh ist aus demselben Stamm: Er ist der neunte Sohn von [[Shashaq|Shāshāq]] (*1. Chronik* 8:24). Sein Name bewahrt vielleicht den der Stadt. Der Text sagt nicht, dass seine Familie dort gelebt hat; er setzt sie nach [[Yerushalayim|Yəřūshālayim]].
 
 ## Siehe auch
 
 Das Haus: [[Shashaq|Shāshāq]], der Vater.
 
-Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[Yifdeyah|Yifdəyāh]] und [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[Yifdeyah|YifdəYāh]] und [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEli
 ## Source
 
 6070 · עַנְתֹתִיָּה
+
+Nature : personne

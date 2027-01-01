@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*Saluden a Hērōdiōn, mi pariente*» (*Romanos* 16:11). En la misma lista, da también ese título a [[Andronikos]] y a [[Iounia]] (*Romanos* 16:7).
 
-La palabra griega puede designar a alguien de la familia. Puede designar también a alguien del mismo pueblo: más arriba en la carta, [[Shaʾul-de-Tarsos|Shāʾūl]] llama «*mis parientes*» a todos los de [[Yisraʾel|Yisřāʾél]] (*Romanos* 9:3-4). Hērōdiōn, a pesar de su nombre griego, era pues probablemente de [[Yisraʾel|Yisřāʾél]].
+La palabra griega puede designar a alguien de la familia. Puede designar también a alguien del mismo pueblo: más arriba en la carta, [[Shaʾul-de-Tarsos|Shāʾūl]] llama «*mis parientes*» a todos los de [[Yisraʾel|YisřāʾÉl]] (*Romanos* 9:3-4). Hērōdiōn, a pesar de su nombre griego, era pues probablemente de [[Yisraʾel|YisřāʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -28,3 +28,5 @@ La palabra griega puede designar a alguien de la familia. Puede designar tambié
 G2267 · Ἡρῳδίων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἡρωδίων.
+
+Nature : personne

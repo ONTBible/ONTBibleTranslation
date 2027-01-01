@@ -12,7 +12,7 @@ Sa dot est une ville. Son père a pris [[Gezer|Gèzèř]], l'a brûlée, a tué 
 
 [[Shelomoh|Shəlomoh]] lui fait construire une maison, du même travail que la salle de son propre palais (*1 Rois* 7:8). Elle quitte alors la cité de [[Dawid|Dāwid]] pour « *sa maison, qu'il avait bâtie pour elle* » (*1 Rois* 9:24).
 
-Un autre livre donne la raison du déménagement, dans la bouche de [[Shelomoh|Shəlomoh]] : « *Aucune femme à moi n'habitera dans la maison de [[Dawid|Dāwid]], roi de [[Yisraʾel|Yisřāʾél]], car ces lieux sont **qodèsh*** » (*2 Chroniques* 8:11). Cela veut dire mis à part, parce que le coffre de **YHWH** y est entré.
+Un autre livre donne la raison du déménagement, dans la bouche de [[Shelomoh|Shəlomoh]] : « *Aucune femme à moi n'habitera dans la maison de [[Dawid|Dāwid]], roi de [[Yisraʾel|YisřāʾÉl]], car ces lieux sont **qodèsh*** » (*2 Chroniques* 8:11). Cela veut dire mis à part, parce que le coffre de **YHWH** y est entré.
 
 Plus tard, le récit la range en tête des nombreuses étrangères que le roi a aimées (*1 Rois* 11:1). Elle-même ne dit rien nulle part.
 
@@ -23,3 +23,5 @@ Plus tard, le récit la range en tête des nombreuses étrangères que le roi a 
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

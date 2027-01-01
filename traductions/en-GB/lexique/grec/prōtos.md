@@ -25,7 +25,7 @@ In the mouth of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the two orders cro
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *prōtos* usually stands for (*řiʾshōn* / רִאשׁוֹן | *prōtos* / πρῶτος): 95 of the 127 uses compared. *Řiʾshōn* also means “first”, “earlier”, “leader”. Ten times, the Hebrew has **ʾèḥād**, “one”.
 
-In Hebrew, **YHWH** says in [[Yeshaʿyahu|Yəshaʿyāhū]]: “*I am* řiʾshōn *and I am last*” (*Isaiah* 44:6). There the Septuagint puts *prōtos* for *řiʾshōn*. In *Revelation*, the one who was dead and who is alive lays his hand on the seer who has fallen at his feet: “*Do not be afraid. I am the* prōtos *and the last*” (*Revelation* 1:17).
+In Hebrew, **YHWH** says in [[Yeshaʿyahu|YəshaʿYāhū]]: “*I am* řiʾshōn *and I am last*” (*Isaiah* 44:6). There the Septuagint puts *prōtos* for *řiʾshōn*. In *Revelation*, the one who was dead and who is alive lays his hand on the seer who has fallen at his feet: “*Do not be afraid. I am the* prōtos *and the last*” (*Revelation* 1:17).
 
 ### Ranks turned upside down
 

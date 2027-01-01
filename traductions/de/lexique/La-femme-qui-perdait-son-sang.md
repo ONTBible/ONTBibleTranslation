@@ -31,3 +31,5 @@ Er antwortet: „*Tochter, deine **ʾĕmūnāh** hat dich gerettet. Geh in Fried
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## 十一人兄弟の二番目
 
-[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）には十一人の息子がいます。ʿÉvèř（ʿエーヴェㇽ）の名は、[[Yishpan|Yishpān]]（イィㇱパーン）と[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）の間に挙がっています（*歴代誌上* 8:22）。
+[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）には十一人の息子がいます。ʿÉvèř（ʿエーヴェㇽ）の名は、[[Yishpan|Yishpān]]（イィㇱパーン）と[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）の間に挙がっています（*歴代誌上* 8:22）。
 
 同じ[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の[[ʿEver-fils-d-ʾElpaʿal|ʾÈlpaʿal（エㇽ゚パʿアㇽ゚）の息子]]も、[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]（ʿエーヴェㇽ）といいます（*歴代誌上* 8:12）。この名のいちばん古い人は、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）よりずっと前に生きていました。[[ʿEver|Noaḥ（ノァʿㇵ）の息子Shém（シェーㇺ）の子孫]]です（*創世記* 10:21）。
 
@@ -22,7 +22,7 @@
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（ʿエーラ゚ーㇺ）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -44,3 +44,5 @@
 — · עֵבֶר
 
 この名を持つ人は何人もいます。5677番は、その全員に共通の番号です。
+
+Nature : personne

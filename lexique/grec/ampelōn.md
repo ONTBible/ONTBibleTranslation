@@ -18,7 +18,7 @@ Il faut clôturer, creuser, bâtir. Celui qui a pris cette peine compte sur la r
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond à un seul hébreu : (*kèřèm* / כֶּרֶם | *ampelōn* / ἀμπελών), 66 fois sur 66 emplois comparés.
 
-Un *kèřèm* peut être un bien de famille. Le roi [[ʾAḥʾav|ʾAḥʾāv]] veut celui de [[Navot|Nāvōth]] pour en faire un potager (*1 Rois* 21:2). [[Navot|Nāvōth]] refuse : il le tient de ses pères. C'est aussi une image connue. [[Yeshaʿyahu|Yəshaʿyāhū]] chante un ami qui soigne son *kèřèm*, y bâtit une tour, y creuse une cuve, et n'en tire que de mauvais raisins (*Ésaïe* 5:2). Puis il donne la clé : « *le* kèřèm *de* **YHWH** *des armées, c'est la maison* d'[[Yisraʾel|Yisřāʾél]] » (*Ésaïe* 5:7).
+Un *kèřèm* peut être un bien de famille. Le roi [[ʾAḥʾav|ʾAḥʾāv]] veut celui de [[Navot|Nāvōth]] pour en faire un potager (*1 Rois* 21:2). [[Navot|Nāvōth]] refuse : il le tient de ses pères. C'est aussi une image connue. [[Yeshaʿyahu|YəshaʿYāhū]] chante un ami qui soigne son *kèřèm*, y bâtit une tour, y creuse une cuve, et n'en tire que de mauvais raisins (*Ésaïe* 5:2). Puis il donne la clé : « *le* kèřèm *de* **YHWH** *des armées, c'est la maison* d'[[Yisraʾel|YisřāʾÉl]] » (*Ésaïe* 5:7).
 
 ### Ceux qui y travaillent
 

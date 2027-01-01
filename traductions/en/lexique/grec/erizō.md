@@ -10,7 +10,7 @@
 
 To quarrel, to stand up to someone: that is (*erizō* / ἐρίζω). The verb comes from *eris*, strife.
 
-It appears only once, and to say what will not happen. *Matthew* applies to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] words of [[Yeshaʿyahu|Yəshaʿyāhū]] about the servant of **ʾĔlohīm**: “*He will not* erisei *and will not shout, and no one will hear his voice in the streets*” (*Matthew* 12:19).
+It appears only once, and to say what will not happen. *Matthew* applies to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] words of [[Yeshaʿyahu|YəshaʿYāhū]] about the servant of **ʾĔlohīm**: “*He will not* erisei *and will not shout, and no one will hear his voice in the streets*” (*Matthew* 12:19).
 
 The Hebrew of the passage does not speak of quarreling, and neither does the Septuagint, its Greek translation. The Hebrew says that the servant will not shout, will not raise his voice and will not make it heard outside (*Isaiah* 42:2). Where the quarreling in the Greek of *Matthew* comes from, we do not know.
 

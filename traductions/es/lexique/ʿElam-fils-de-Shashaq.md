@@ -13,7 +13,7 @@
 
 ## Un país, un antepasado, un hijo
 
-El primer ʿÉlām es [[ʿElam|un hijo de Shém]], hijo a su vez de [[Noaḥ]] (*Génesis* 10:22). El país tomó su nombre. [[Daniyyeʾl|Dāniyyéʾl]] se verá más tarde, en visión, en su gran ciudad, [[Shushan|Shūshan]] (*Daniel* 8:2).
+El primer ʿÉlām es [[ʿElam|un hijo de Shém]], hijo a su vez de [[Noaḥ]] (*Génesis* 10:22). El país tomó su nombre. [[Daniyyeʾl|DāniyyÉʾl]] se verá más tarde, en visión, en su gran ciudad, [[Shushan|Shūshan]] (*Daniel* 8:2).
 
 El hombre de esta lista no tiene vínculo conocido con ese país. Es el octavo hijo de [[Shashaq|Shāshāq]], de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:24).
 
@@ -21,7 +21,7 @@ El hombre de esta lista no tiene vínculo conocido con ese país. Es el octavo h
 
 Su casa: [[Shashaq|Shāshāq]], su padre.
 
-Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] y [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+Sus hermanos: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|ḤănanYāh]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|YifdəYāh]] y [[Penuʾel-fils-de-Shashaq|PənūʾÉl]].
 
 ## El mismo nombre
 
@@ -29,8 +29,8 @@ Otras cinco personas lo llevan.
 
 - [[ʿElam|ʿÉlām]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, antepasado de una familia del primer regreso]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, jefe del pueblo bajo NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, hijo de MəshèlèmYāhū]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, presente en la fiesta de la muralla]]
 
 ## Cómo lo sabemos
@@ -45,3 +45,5 @@ Otras cinco personas lo llevan.
 — · עֵילָם
 
 Varias personas llevan este nombre; el número 5867 es el de todas ellas.
+
+Nature : personne

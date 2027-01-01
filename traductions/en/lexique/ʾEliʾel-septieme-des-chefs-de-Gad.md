@@ -1,4 +1,4 @@
-# ʾĔlīʾél, seventh of the leaders of Gād
+# ʾĔlīʾÉl, seventh of the leaders of Gād
 
 ## Pronunciation
 
@@ -8,25 +8,25 @@
 
 ## The **Shém**
 
-(*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
+(*ʾĔlīʾÉl* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
 
 ## The seventh
 
-[[Dawid|Dāwid]]'s refuge is “*in the desert*” (*1 Chronicles* 12:9 (12:8)). He lives there in hiding, with those who have followed him. ʾĔlīʾél arrives there with ten other leaders of [[Gad-fils-de-Yaʿaqov|Gād]]. He is “*the seventh*”, after [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Chronicles* 12:12 (12:11)).
+[[Dawid|Dāwid]]'s refuge is “*in the desert*” (*1 Chronicles* 12:9 (12:8)). He lives there in hiding, with those who have followed him. ʾĔlīʾÉl arrives there with ten other leaders of [[Gad-fils-de-Yaʿaqov|Gād]]. He is “*the seventh*”, after [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Chronicles* 12:12 (12:11)).
 
-Two of [[Dawid|Dāwid]]'s strong men are also called ʾĔlīʾél, in the list of the chapter before (*1 Chronicles* 11:46-47). One of them may be this leader of [[Gad-fils-de-Yaʿaqov|Gād]]. Nothing allows us to state it.
+Two of [[Dawid|Dāwid]]'s strong men are also called ʾĔlīʾÉl, in the list of the chapter before (*1 Chronicles* 11:46-47). One of them may be this leader of [[Gad-fils-de-Yaʿaqov|Gād]]. Nothing allows us to state it.
 
 ## The same name
 
 Seven other people bear it.
 
-- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾél of the tribe of Mənashshèh]]
-- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél, leader of the sons of Ḥèvřōn]]
-- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél, son of Shimʿī]]
-- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél, son of Shāshāq]]
-- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél, gibbōř named with ʿŌvéd]]
-- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél, the Maḥăwīm]]
-- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél, overseer under Ḥizqiyyāhū]]
+- [[ʾEliʾel-de-la-tribu-de-Menashsheh|ʾĔlīʾÉl of the tribe of Mənashshèh]]
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾÉl, leader of the sons of Ḥèvřōn]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾÉl, son of Shimʿī]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl, son of Shāshāq]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾÉl, gibbōř named with ʿŌvéd]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾÉl, the Maḥăwīm]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾÉl, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -40,3 +40,5 @@ Seven other people bear it.
 — · אֱלִיאֵל
 
 Several people bear this name; the number 447 belongs to all of them.
+
+Nature : personne

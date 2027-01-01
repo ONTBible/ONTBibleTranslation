@@ -37,3 +37,5 @@
 ## Source
 
 163 · אַהֲוָא
+
+Nature : lieu

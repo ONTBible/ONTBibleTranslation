@@ -18,13 +18,13 @@ En la Septuaginta, la antigua traducción griega, *ekballō* es ==el verbo ordin
 
 *Gāřash* dice que a uno lo ponen fuera de un lugar ==al que pertenecía==. [[Qayin]]: «*mira, hoy me has echado*» (*hén géřashtā ʾothī ha-yōm* / הֵן גֵּרַשְׁתָּ אֹתִי הַיּוֹם), *Génesis* 4:14. [[Sarah|Sāřāh]]: «*echa a esta sirvienta y a su hijo*» (*gāřésh hā-ʾāmāh ha-zoʾth wə-ʾèth bənāh* / גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת בְּנָהּ), *Génesis* 21:10 — que *Gálatas* 4:30 cita con el mismo verbo griego. Y la mujer repudiada se llama «*una **ʾishshāh** echada por su **ʾīsh***» (*ʾishshāh gəřūshāh mé-ʾīshāh* / אִשָּׁה גְּרוּשָׁה מֵאִישָׁהּ), *Levítico* 21:7.
 
-El mismo verbo hace salir a [[Yisraʾel|Yisřāʾél]] de [[Mitsrayim|Mitsřayim]]: «*echar, los echará de aquí*» (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Éxodo* 11:1. El verbo repetido dice la certeza. ==No dice si uno pierde su lugar o si queda libre: dice que lo ponen fuera.==
+El mismo verbo hace salir a [[Yisraʾel|YisřāʾÉl]] de [[Mitsrayim|Mitsřayim]]: «*echar, los echará de aquí*» (*gāřésh yəgāřésh ʾèthkhèm mi-zèh* / גָּרֵשׁ יְגָרֵשׁ אֶתְכֶם מִזֶּה), *Éxodo* 11:1. El verbo repetido dice la certeza. ==No dice si uno pierde su lugar o si queda libre: dice que lo ponen fuera.==
 
 ### El pneuma que echa al desierto
 
 Marcos usa el verbo para los *daimonia* que se expulsan (*Marcos* 1:34). Y unos versículos antes, para el propio [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*y enseguida el* pneuma *lo echa al desierto*» (*kai euthus to pneuma auton ekballei eis tēn erēmon* / καὶ εὐθὺς τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον), *Marcos* 1:12.
 
-Mateo y Lucas cuentan la misma escena con verbos más suaves: fue «*conducido*» al desierto (*Mateo* 4:1), allí era «*llevado*» (*Lucas* 4:1). Marcos conserva el verbo rudo, el que usa la Septuaginta cuando Yisřāʾél es *echado* de Mitsřayim (*Éxodo* 12:39) — y también aquel día, ==el que es puesto fuera acaba en el desierto==. Marcos no relaciona él mismo las dos escenas. Tampoco dice si es una coacción o un envío, y la ONT no decide.
+Mateo y Lucas cuentan la misma escena con verbos más suaves: fue «*conducido*» al desierto (*Mateo* 4:1), allí era «*llevado*» (*Lucas* 4:1). Marcos conserva el verbo rudo, el que usa la Septuaginta cuando YisřāʾÉl es *echado* de Mitsřayim (*Éxodo* 12:39) — y también aquel día, ==el que es puesto fuera acaba en el desierto==. Marcos no relaciona él mismo las dos escenas. Tampoco dice si es una coacción o un envío, y la ONT no decide.
 
 ## Cómo lo sabemos
 

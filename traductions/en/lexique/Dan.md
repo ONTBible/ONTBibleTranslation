@@ -37,3 +37,5 @@ The pursuit: [[ʾAvřām]], as far as [[Dān]], then as far as [[Ḥōvāh]].
 ## Source
 
 1835 · דָּן
+
+Nature : personne · peuple · lieu

@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 5151 · נַחוּם
+
+Nature : personne

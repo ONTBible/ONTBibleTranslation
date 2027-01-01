@@ -11,7 +11,7 @@
 
 La carne que se corta, que se hierve o se asa, es el (*kreas* / κρέας). La palabra suele ir en plural cuando se trata de carne preparada: *krea*, «carnes».
 
-El hebreo lo dice con una palabra más amplia. En la Septuaginta, la traducción griega de la Biblia hebrea, *kreas* traduce 69 de las 73 veces (**bāsāř** / בָּשָׂר | *kreas* / κρέας). Es **bāsāř** lo que los cuervos le llevan a [[ʾEliyyahu|ʾÉliyyāhū]] por la mañana y por la tarde (*1 Reyes* 17:6). Pero **bāsāř** dice también el cuerpo vivo, el nuestro. ==*Kreas* retiene sobre todo lo que se come.==
+El hebreo lo dice con una palabra más amplia. En la Septuaginta, la traducción griega de la Biblia hebrea, *kreas* traduce 69 de las 73 veces (**bāsāř** / בָּשָׂר | *kreas* / κρέας). Es **bāsāř** lo que los cuervos le llevan a [[ʾEliyyahu|ʾÉliYYāhū]] por la mañana y por la tarde (*1 Reyes* 17:6). Pero **bāsāř** dice también el cuerpo vivo, el nuestro. ==*Kreas* retiene sobre todo lo que se come.==
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] es el único que la emplea aquí, y las dos veces habla de prescindir de ella. En [[Korinthos]] se discute sobre carnes ofrecidas a los ídolos. Él concluye: «*si un alimento hace tropezar a mi hermano, no comeré más* krea, *nunca jamás*» (*1 Corintios* 8:13). Lo mismo les escribe a los romanos: «*es bueno no comer* krea» si un hermano va a tropezar por ello (*Romanos* 14:21).
 

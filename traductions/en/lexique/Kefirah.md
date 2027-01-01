@@ -16,7 +16,7 @@
 
 It is one of the four towns of the [[Ḥiwwi|Ḥiwwī]] who are afraid of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. The best known is [[Givʿon|Givʿōn]]. Its messengers put on worn-out clothes and take dry bread: they pretend to come from very far away. An oath is sworn to them that their lives will be spared.
 
-Three days later, it comes out that they are neighbors. The sons of [[Yisraʾel|Yisřāʾél]] arrive before their towns: “[[Givʿon|Givʿōn]], *Kəfīřāh*, [[Beʾerot|Bəʾéřōth]] *and* [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]” (*Joshua* 9:17). But the oath has been sworn, and ==they are left alive==. They will cut the wood and draw the water for all the people (9:21).
+Three days later, it comes out that they are neighbors. The sons of [[Yisraʾel|YisřāʾÉl]] arrive before their towns: “[[Givʿon|Givʿōn]], *Kəfīřāh*, [[Beʾerot|Bəʾéřōth]] *and* [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]” (*Joshua* 9:17). But the oath has been sworn, and ==they are left alive==. They will cut the wood and draw the water for all the people (9:21).
 
 The town passes to the tribe of [[Binyamin|Binyāmin]] (*Joshua* 18:26). After the exile, its people come back from [[Bavel|Bāvèl]]. They are counted with those of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] and [[Beʾerot|Bəʾéřōth]]: seven hundred forty-three (*Ezra* 2:25; *Nehemiah* 7:29).
 
@@ -38,3 +38,5 @@ The three other towns: [[Givʿon|Givʿōn]], [[Beʾerot|Bəʾéřōth]], [[Qirya
 ## Source
 
 3716 · כְּפִירָה
+
+Nature : lieu

@@ -30,3 +30,5 @@
 ## Source
 
 2745 · חַרְחַס
+
+Nature : personne

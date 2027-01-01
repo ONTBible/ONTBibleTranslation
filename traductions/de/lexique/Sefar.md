@@ -40,3 +40,5 @@ Die, deren Land er begrenzt: die Söhne von [[Yoqtān]]. Das andere Ende: [[Mesh
 ## Source
 
 5611 · סְפָר
+
+Nature : lieu

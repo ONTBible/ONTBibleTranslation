@@ -18,7 +18,7 @@ Envoys from [[Yerushalayim|Yəřūshālayim]] come before [[Yoḥanan-fils-de-Ze
 
 *Ti* often does more than ask “what”. By itself it can ask ==why==. The men left staring upward are told: “ti *do you stand there looking towards the* **shāmayim**?” (*Acts of the Apostles* 1:11).
 
-With a preposition, the question becomes more precise. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] asks *kata ti*, “by what”: “*By what will I know this? For I am old*” (*Luke* 1:18).
+With a preposition, the question becomes more precise. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] asks *kata ti*, “by what”: “*By what will I know this? For I am old*” (*Luke* 1:18).
 
 ### Two Hebrew words
 

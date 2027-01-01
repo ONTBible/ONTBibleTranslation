@@ -74,3 +74,5 @@ Elf weitere Personen tragen ihn.
 G4613 · Σίμων
 
 Dieser Mann kommt in keinem hebräischen Vers vor; wir kennen ihn nur aus dem Griechischen, Σίμων. Die Wörterbücher ordnen den Namen unter der Nummer 8095 ein, der des Sohnes von Yaʿăqov: Ihn und den Stamm, der von ihm kommt, nennt der hebräische Text unter dieser Nummer.
+
+Nature : personne

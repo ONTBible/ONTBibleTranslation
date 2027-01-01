@@ -20,7 +20,7 @@ Il pleut, il fait froid. Les gens de l'île allument un grand feu et accueillent
 
 « *Cet homme est sûrement un meurtrier* », se disent les gens de l'île (*Actes* 28:4). Il secoue la bête dans le feu. On attend qu'il enfle ou qu'il tombe. Rien n'arrive. ==Alors ils changent d'avis, et disent que c'est un dieu== (*Actes* 28:6).
 
-[[Poplios|Poplios]], le premier de l'île, loge les naufragés trois jours. Son père a la fièvre ; [[Shaʾul-de-Tarsos|Shāʾūl]] prie, pose les mains sur lui, et il guérit. D'autres malades viennent. Au bout de trois mois, les voyageurs repartent sur un autre bateau, qui avait passé l'hiver là (*Actes* 28:7-11).
+[[Poplios|Poplios]], le premier de l'île, loge les naufragés trois jours. [[Le-pere-de-Poplios|Son père]] a la fièvre ; [[Shaʾul-de-Tarsos|Shāʾūl]] prie, pose les mains sur lui, et il guérit. D'autres malades viennent. Au bout de trois mois, les voyageurs repartent sur un autre bateau, qui avait passé l'hiver là (*Actes* 28:7-11).
 
 ## Où c'est
 
@@ -39,3 +39,5 @@ L'homme qui les accueille : [[Poplios|Poplios]]. Le voyageur : [[Shaʾul-de-Tars
 ## Source
 
 G3194 · Μελίτη
+
+Nature : lieu

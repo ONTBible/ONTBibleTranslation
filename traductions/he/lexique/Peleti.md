@@ -39,3 +39,5 @@
 ## Source
 
 6432 · פְּלֵתִי
+
+Nature : peuple

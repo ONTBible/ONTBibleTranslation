@@ -35,3 +35,5 @@ One other person bears it.
 — · צִלְּתַי
 
 Several people bear this name; the number 6769 belongs to all of them.
+
+Nature : personne

@@ -32,7 +32,7 @@ El verbo vuelve ==nueve veces== solo en el capítulo 19 del Génesis. La multitu
 Una forma del verbo merece una pausa: *hōtséʾthīkhā* (הוֹצֵאתִיךָ), «==te hice salir==», te saqué. Solo aparece tres veces en toda la Biblia, y cada vez **YHWH** se presenta:
 
 - a [[ʾAvram|ʾAvřām]]: «*yo soy **YHWH**, que te hice salir de [[ʾUr Kasdim|ʾŪř]] de los [[Kasdim|Kasdīm]]*» (Génesis 15:7);
-- a [[Yisraʾel|Yisřāʾél]], en el Sinaí: «*yo soy **YHWH** tu **ʾĔlohīm**, que te hice salir del país de* [[Mitsrayim|Mitsřayim]]» (Éxodo 20:2);
+- a [[Yisraʾel|YisřāʾÉl]], en el Sinaí: «*yo soy **YHWH** tu **ʾĔlohīm**, que te hice salir del país de* [[Mitsrayim|Mitsřayim]]» (Éxodo 20:2);
 - cuando [[Mosheh|Moshèh]] lo recuerda, con las mismas palabras (Deuteronomio 5:6).
 
 ==Un hombre solo, luego un pueblo entero, y la misma palabra.== Antes de pedir nada, **YHWH** recuerda lo que hizo. Se dio a conocer abriendo una puerta.

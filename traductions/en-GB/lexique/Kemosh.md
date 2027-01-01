@@ -15,19 +15,19 @@
 
 [[Mōʾāv]] is ==the people of Kəmōsh==: *ʿam Kəmōsh* (עַם כְּמוֹשׁ), says a song that the *Tōřāh* quotes (*Numbers* 21:29). And this song tells of a god who ==hands over his own sons as fugitives and his daughters into captivity== to [[Siḥon|Sīḥōn]], king of the [[ʾĔmořī]].
 
-[[Yiftaḥ|Yiftāḥ]], who judges [[Yisřāʾél]], speaks to the king of the sons of [[ʿAmmōn]] in the language of the border: “What Kəmōsh your **ʾĕlohīm** gives you to possess, do you not possess it? And all that **YHWH** our **ʾĔlohīm** has dispossessed before us, we possess” (*Judges* 11:24). The strange thing is that Kəmōsh is the god of [[Moʾav|Mōʾāv]], and not of [[ʿAmmon|ʿAmmōn]]; several scholars see here a mistake in the copying or in the story. The text does not explain itself about it. It lets a man argue with the other's words, without correcting him.
+[[Yiftaḥ|Yiftāḥ]], who judges [[YisřāʾÉl]], speaks to the king of the sons of [[ʿAmmōn]] in the language of the border: “What Kəmōsh your **ʾĕlohīm** gives you to possess, do you not possess it? And all that **YHWH** our **ʾĔlohīm** has dispossessed before us, we possess” (*Judges* 11:24). The strange thing is that Kəmōsh is the god of [[Moʾav|Mōʾāv]], and not of [[ʿAmmon|ʿAmmōn]]; several scholars see here a mistake in the copying or in the story. The text does not explain itself about it. It lets a man argue with the other's words, without correcting him.
 
-Then [[Yirmeyahu|Yiřməyāhū]] pronounces his end: Kəmōsh ==will go into exile, with his **kohănīm** and his chiefs== (*Jeremiah* 48:7). The god who was supposed to carry his people is carried off with it. And [[Mōʾāv]] will be ashamed of Kəmōsh ==as the house of [[Yisřāʾél]] was ashamed of [[Bet-ʾEl|Béth-ʾÉl]]==, its trust (48:13) — the text puts the neighbour's god and the sanctuary of [[Yisřāʾél]] on the same line.
+Then [[Yirmeyahu|YiřməYāhū]] pronounces his end: Kəmōsh ==will go into exile, with his **kohănīm** and his chiefs== (*Jeremiah* 48:7). The god who was supposed to carry his people is carried off with it. And [[Mōʾāv]] will be ashamed of Kəmōsh ==as the house of [[YisřāʾÉl]] was ashamed of [[Bet-ʾEl|Béth-ʾÉl]]==, its trust (48:13) — the text puts the neighbour's god and the sanctuary of [[YisřāʾÉl]] on the same line.
 
 ## The stone of the king of Mōʾāv
 
-In the ninth century BCE, a king of [[Mōʾāv]], [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] (Mesha), has a stele carved. On it he writes that [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[Yisřāʾél]], ==oppressed [[Moʾav|Mōʾāv]] for long days, because Kəmōsh was angry with his land==; then that Kəmōsh said to him “go”, and that he took back his towns. At [[Nevo|Nəvō]], he says he took the objects of **YHWH** and dragged them before Kəmōsh.
+In the ninth century BCE, a king of [[Mōʾāv]], [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] (Mesha), has a stele carved. On it he writes that [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[YisřāʾÉl]], ==oppressed [[Moʾav|Mōʾāv]] for long days, because Kəmōsh was angry with his land==; then that Kəmōsh said to him “go”, and that he took back his towns. At [[Nevo|Nəvō]], he says he took the objects of **YHWH** and dragged them before Kəmōsh.
 
 The stone is a block of black basalt. It was found at Dhiban, to the east of the Salt Sea, and it is now in the Louvre.
 
 It is one of the oldest mentions of **YHWH** outside the corpus. And it is ==the same reasoning as that of *Shofətīm*==, held on the other side of the border: a people is handed over when its god turns away from it, and raised up when he comes back.
 
-The Hebrew text tells of the revolt of the same king and of the campaign that follows it (*2 Kings* 3:4-27). [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], under siege, offers his firstborn son as an **ʿolāh** on the wall, ==“and there was a great anger against [[Yisřāʾél]]”== (3:27). The text does not say whose.
+The Hebrew text tells of the revolt of the same king and of the campaign that follows it (*2 Kings* 3:4-27). [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], under siege, offers his firstborn son as an **ʿolāh** on the wall, ==“and there was a great anger against [[YisřāʾÉl]]”== (3:27). The text does not say whose.
 
 ## See also
 
@@ -46,3 +46,5 @@ The neighbouring gods that [[Shelomoh|Shəlomoh]] served along with him: [[ʿAsh
 3645 · כְּמוֹשׁ
 
 In *Jeremiah* 48:7, the text writes כמיש (*Kəmīsh*) and is read *Kəmōsh*: a copying variant that the scholars who added the vowels pointed out without correcting it.
+
+Nature : dieu

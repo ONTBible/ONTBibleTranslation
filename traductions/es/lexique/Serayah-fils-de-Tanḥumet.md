@@ -1,4 +1,4 @@
-# Səřāyāh, hijo de Tanḥumèth
+# SəřāYāh, hijo de Tanḥumèth
 
 ## Pronunciación
 
@@ -10,13 +10,13 @@
 
 ## El **Shém**
 
-(*Səřāyāh* / שְׂרָיָה) significa «Yāh se mantiene firme». *Yāh* es una forma corta de **YHWH**.
+(*SəřāYāh* / שְׂרָיָה) significa «Yāh se mantiene firme». *Yāh* es una forma corta de **YHWH**.
 
 ## Un jefe de tropa en Mitspāh
 
-[[Yerushalayim|Yəřūshālayim]] ha caído, pero todavía hay hombres armados en el campo. Se enteran de que [[Bavel|Bāvèl]] ha nombrado a un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Sus jefes vienen a verlo a [[Mitspah|Mitspāh]], y Səřāyāh es uno de ellos (*2 Reyes* 25:23).
+[[Yerushalayim|Yəřūshālayim]] ha caído, pero todavía hay hombres armados en el campo. Se enteran de que [[Bavel|Bāvèl]] ha nombrado a un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]. Sus jefes vienen a verlo a [[Mitspah|Mitspāh]], y SəřāYāh es uno de ellos (*2 Reyes* 25:23).
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] les jura que pueden vivir en paz en el país. Les dice que recojan el vino, los frutos de verano y el aceite (*Jeremías* 40:10). El texto no dice qué es de Səřāyāh después del asesinato del gobernador.
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] les jura que pueden vivir en paz en el país. Les dice que recojan el vino, los frutos de verano y el aceite (*Jeremías* 40:10). El texto no dice qué es de SəřāYāh después del asesinato del gobernador.
 
 ## Ver también
 
@@ -26,12 +26,12 @@ Su casa: [[Tanḥumet|Tanḥumèth]], su padre.
 
 Otras seis personas lo llevan.
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh, hijo de ʿĂzařyāh]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh, hijo de Néřiyyāh]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh, hijo de Qənaz]]
-- [[Serayah-fils-de-ʿAsiʾel|Səřāyāh, hijo de ʿĂsīʾél]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh, el secretario de Dāwid]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh, que volvió con Zəřubbāvèl]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh, hijo de ʿĂzařYāh]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh, hijo de NéřiYYāh]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh, hijo de Qənaz]]
+- [[Serayah-fils-de-ʿAsiʾel|SəřāYāh, hijo de ʿĂsīʾÉl]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh, el secretario de Dāwid]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh, que volvió con Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -44,3 +44,5 @@ Otras seis personas lo llevan.
 — · שְׂרָיָה
 
 Varias personas llevan este nombre; el número 8304 es el de todas ellas.
+
+Nature : personne

@@ -20,9 +20,9 @@ Dann kommt das Porträt. Seine Augen sind „*wie die Lider der Morgenröte*“ 
 
 ## Eine alte Geschichte, anders erzählt
 
-Die Nachbarn von [[Yisraʾel|Yisřāʾél]] kannten dieses Ungeheuer. In Ugarit, an der Küste, erzählte man, wie der Gott [[Baʿal]] Lôtān besiegt hatte, ein Ungeheuer im Dienst des Meeresgottes. ==Das ist fast derselbe Name.==
+Die Nachbarn von [[Yisraʾel|YisřāʾÉl]] kannten dieses Ungeheuer. In Ugarit, an der Küste, erzählte man, wie der Gott [[Baʿal]] Lôtān besiegt hatte, ein Ungeheuer im Dienst des Meeresgottes. ==Das ist fast derselbe Name.==
 
-Die hebräischen Dichter greifen das Bild auf. In einem Psalm hat **ʾĔlohīm** „*die Köpfe von Liwyāthān*“ zerschmettert (*Psalmen* 74:14). [[Yeshaʿyahu|Yəshaʿyāhū]] kündigt den Tag an, an dem **YHWH** „*Liwyāthān, die flüchtige Schlange, und Liwyāthān, die gewundene Schlange*“ schlagen wird (*Jesaja* 27:1).
+Die hebräischen Dichter greifen das Bild auf. In einem Psalm hat **ʾĔlohīm** „*die Köpfe von Liwyāthān*“ zerschmettert (*Psalmen* 74:14). [[Yeshaʿyahu|YəshaʿYāhū]] kündigt den Tag an, an dem **YHWH** „*Liwyāthān, die flüchtige Schlange, und Liwyāthān, die gewundene Schlange*“ schlagen wird (*Jesaja* 27:1).
 
 Ein anderer Psalm schaut auf das Meer, weit und voller Schiffe, und hat keine Angst mehr: „*Liwyāthān, den du geformt hast, um mit ihm zu spielen*“ (*Psalmen* 104:26). Hier ist das Ungeheuer ein Geschöpf unter anderen. Das Hebräische lässt auch die Lesart „damit er darin spielt“ zu, im Meer.
 

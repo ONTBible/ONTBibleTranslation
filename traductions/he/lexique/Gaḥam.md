@@ -29,3 +29,5 @@
 ## Source
 
 1514 · גַּחַם
+
+Nature : personne

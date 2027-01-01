@@ -14,7 +14,7 @@ Es primero el hielo, el agua que el frío ha cuajado. La palabra (*krustallos* /
 
 El *Apocalipsis* lo emplea dos veces, siempre para comparar. Delante del trono hay «*como un mar de vidrio, semejante al* krustallō» (*Apocalipsis* 4:6). Y del trono sale un río de agua de la vida, «*brillante como* krustallon» (*Apocalipsis* 22:1).
 
-¿Hielo o cristal? Una visión más antigua hace dudar. [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve, por encima de los vivientes, una extensión que tiene el brillo del *qèřaḥ* (קֶרַח), el hielo (*Ezequiel* 1:22). La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *krustallos*. También en el *Apocalipsis* hay cuatro vivientes alrededor del trono.
+¿Hielo o cristal? Una visión más antigua hace dudar. [[Yeḥezqeʾl|YəḥèzqÉʾl]] ve, por encima de los vivientes, una extensión que tiene el brillo del *qèřaḥ* (קֶרַח), el hielo (*Ezequiel* 1:22). La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *krustallos*. También en el *Apocalipsis* hay cuatro vivientes alrededor del trono.
 
 ## Cómo lo sabemos
 

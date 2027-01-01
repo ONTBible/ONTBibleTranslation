@@ -34,3 +34,5 @@ Der Verwalter: [[Ben-Ḥesed|Bèn-Ḥèsèd]]. Der König: [[Shelomoh|Shəlomoh]
 ## Source
 
 700 · אֲרֻבּוֹת
+
+Nature : lieu

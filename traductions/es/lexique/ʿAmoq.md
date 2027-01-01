@@ -13,7 +13,7 @@
 
 ## Uno de los últimos de la lista
 
-El libro de *Nehemías* conserva los nombres de los jefes de **kohănīm** que volvieron de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]] y [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq está en el último grupo, entre [[Sallu|Sallū]] y [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemías* 12:7). Nadie más lleva este nombre en la Biblia.
+El libro de *Nehemías* conserva los nombres de los jefes de **kohănīm** que volvieron de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]] y [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq está en el último grupo, entre [[Sallu|Sallū]] y [[Ḥilqiyyah-revenu-avec-Zerubbavel|ḤilqiYYāh]] (*Nehemías* 12:7). Nadie más lleva este nombre en la Biblia.
 
 Su familia se encuentra de nuevo en la generación siguiente. Su jefe se llama entonces [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]] (*Nehemías* 12:20). Después ya no se oye hablar de ella.
 
@@ -26,3 +26,5 @@ Su familia se encuentra de nuevo en la generación siguiente. Su jefe se llama e
 ## Source
 
 5987 · עָמוֹק
+
+Nature : personne

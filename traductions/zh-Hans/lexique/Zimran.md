@@ -16,13 +16,13 @@
 
 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）娶 [[Qeturah|Qətūřāh]]（客图¯喇¯°）作 **ʾishshāh**（以什沙¯°）的时候，年纪已经很大了。Zimřān（济姆喇¯恩）是她给他生的第一个孩子（*创世记* 25:2）。
 
-可是他并不是父亲的长子：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）和 [[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）早就出生了。*历代志上* 1:32 又抄了一遍他的名字，仍然是六个人里的头一个。圣经没有再添什么，连他一个孩子的名字也没有。
+可是他并不是父亲的长子：[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）和 [[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）早就出生了。*历代志上* 1:32 又抄了一遍他的名字，仍然是六个人里的头一个。圣经没有再添什么，连他一个孩子的名字也没有。
 
 ## 另见
 
 父母：父亲 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆），母亲 [[Qeturah|Qətūřāh]]（客图¯喇¯°）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Yoqshan|Yoqshān]]（约刻沙¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Midyan|Midyān]]（米德雅¯恩）、[[Yishbaq|Yishbāq]]（易什巴¯刻）和 [[Shuaḥ|Shūaḥ]]（舒¯娅合）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）、[[Yoqshan|Yoqshān]]（约刻沙¯恩）、[[Medan|Mədān]]（默达¯恩）、[[Midyan|Midyān]]（米德雅¯恩）、[[Yishbaq|Yishbāq]]（易什巴¯刻）和 [[Shuaḥ|Shūaḥ]]（舒¯娅合）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@
 ## Source
 
 2175 · זִמְרָן
+
+Nature : personne

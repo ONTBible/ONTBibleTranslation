@@ -11,7 +11,7 @@
 
 ==«Tomado a punta de lanza»: la palabra cuenta el combate.== El (*aikhmalōtos* / αἰχμάλωτος) reúne *aikhmē*, la punta de la lanza, y un verbo que significa «ser tomado». Es el prisionero de guerra, hombre o mujer, al que se llevan.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] abre el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]] y lee: «*me envió a proclamarles a los* aikhmalōtoi *la liberación*» (*Lucas* 4:18). El hebreo tiene aquí (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), «a los que fueron hechos cautivos» (*Isaías* 61:1). No son condenados: son vencidos, lejos de su tierra.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] abre el rollo de [[Yeshaʿyahu|YəshaʿYāhū]] y lee: «*me envió a proclamarles a los* aikhmalōtoi *la liberación*» (*Lucas* 4:18). El hebreo tiene aquí (*li-shvūyim* / לִשְׁבוּיִם | *aikhmalōtois* / αἰχμαλώτοις), «a los que fueron hechos cautivos» (*Isaías* 61:1). No son condenados: son vencidos, lejos de su tierra.
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@ On the day [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is put to death, “*when the* hek
 
 ### A month, a seal
 
-“*In the* hektō *month*”, [[Gavriʾel|Gavřīʾél]] is sent to [[Natsrat|Nātsəřath]] (*Luke* 1:26). This is the sixth month of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]'s pregnancy (*Luke* 1:36).
+“*In the* hektō *month*”, [[Gavriʾel|GavřīʾÉl]] is sent to [[Natsrat|Nātsəřath]] (*Luke* 1:26). This is the sixth month of [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]'s pregnancy (*Luke* 1:36).
 
 In *Revelation*, the *hektos* seal is opened and the earth shakes; the sun turns black “*like sackcloth of hair*” (*Revelation* 6:12).
 

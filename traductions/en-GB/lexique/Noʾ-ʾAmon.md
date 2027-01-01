@@ -22,7 +22,7 @@ And yet it fell. About 663 BCE, the army of [[ʾAssur|ʾAshshūř]] took it and 
 
 [[Naḥum-le-naviʾ|Naḥūm]] tells this to [[Ninweh|Nīnəwéh]], the capital of [[ʾAssur|ʾAshshūř]]. He asks the city: “*Are you better than Noʾ ʾĀmōn?*” (*Nahum* 3:8). What you did to Thebes will be done to you.
 
-[[Yirmeyahu|Yiřməyāhū]] and [[Yeḥezqeʾl|Yəḥèzqéʾl]] announce still more blows against it. [[Yirmeyahu|Yiřməyāhū]] includes its god: “*I am going to deal harshly with [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] of Noʾ*” (*Jeremiah* 46:25).
+[[Yirmeyahu|YiřməYāhū]] and [[Yeḥezqeʾl|YəḥèzqÉʾl]] announce still more blows against it. [[Yirmeyahu|YiřməYāhū]] includes its god: “*I am going to deal harshly with [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] of Noʾ*” (*Jeremiah* 46:25).
 
 ## See also
 
@@ -38,3 +38,5 @@ The land: [[Mitsrayim|Mitsřayim]]. Its allies: [[Koush|Kūsh]] and [[Put|Pūt]]
 ## Source
 
 4996 · נֹא
+
+Nature : lieu

@@ -27,3 +27,5 @@ La lettre s'arrête une ligne plus loin. On ne sait donc de Poudēs que ceci : i
 G4227 · Πούδης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πούδης.
+
+Nature : personne

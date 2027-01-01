@@ -1,4 +1,4 @@
-# ʿOvadyāhū, supervisor de las obras del Templo
+# ʿOvadYāhū, supervisor de las obras del Templo
 
 ## Pronunciación
 
@@ -11,18 +11,18 @@
 
 ## El **Shém**
 
-(*ʿOvadyāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». Yāhū es una forma corta de **YHWH**.
+(*ʿOvadYāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## Músicos en la obra
 
-ʿOvadyāhū es un hombre de [[Lewi|Léwī]], de la rama de [[Merari|Məřāřī]]. Supervisa a los obreros que reparan el Templo, con [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] y otros dos. El mismo versículo añade un detalle sorprendente: hay allí también [[Lewi|Ləwiyyim]] «*hábiles con los instrumentos de música*» (*2 Crónicas* 34:12). Dirigen a los cargadores. Quizá su música daba el ritmo; el libro no lo precisa.
+ʿOvadYāhū es un hombre de [[Lewi|Léwī]], de la rama de [[Merari|Məřāřī]]. Supervisa a los obreros que reparan el Templo, con [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] y otros dos. El mismo versículo añade un detalle sorprendente: hay allí también [[Lewi|Ləwiyyim]] «*hábiles con los instrumentos de música*» (*2 Crónicas* 34:12). Dirigen a los cargadores. Quizá su música daba el ritmo; el libro no lo precisa.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū de la tribu de Zəvūlun]]
-- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū, intendente de ʾAḥʾāv]]
+- [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadYāhū de la tribu de Zəvūlun]]
+- [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadYāhū, intendente de ʾAḥʾāv]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otras dos personas lo llevan.
 — · עֹבַדְיָהוּ
 
 Varias personas llevan este nombre; el número 5662 es el de todas ellas.
+
+Nature : personne

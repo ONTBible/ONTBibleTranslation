@@ -38,3 +38,5 @@ The neighboring village: [[Beit-Anyah|Béth-ʿAnyāh]]. The height: the [[Mont-d
 — · בֵּית פַּגִּי
 
 G967 · Βηθφαγή
+
+Nature : lieu

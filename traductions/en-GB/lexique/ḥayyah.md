@@ -40,7 +40,7 @@ After the flood, the same words come back. The **Bəřīth** is not set up with 
 
 ## The living ones by the river
 
-Beside a river in a foreign land, [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees four shapes with four faces. He has no name for them, so he writes only this: four *ḥayyōth*, four ==living ones== (Ezekiel 1:5). The name comes later, in front of the Temple: “*and I knew that they were **kəřūvīm***” (Ezekiel 10:20). First he saw that they were alive. Then he understood what they were.
+Beside a river in a foreign land, [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees four shapes with four faces. He has no name for them, so he writes only this: four *ḥayyōth*, four ==living ones== (Ezekiel 1:5). The name comes later, in front of the Temple: “*and I knew that they were **kəřūvīm***” (Ezekiel 10:20). First he saw that they were alive. Then he understood what they were.
 
 ## How we know this
 
@@ -52,11 +52,11 @@ Beside a river in a foreign land, [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees four sha
 
 ## Formes
 
-ḥayyah · ḥayyim · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
+ḥayyah · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
 
 ## Source
 
-2416 a · חַיָּה
+2416 c · חַיָּה
 
 Nature : mot
 Thème : bêtes et plantes

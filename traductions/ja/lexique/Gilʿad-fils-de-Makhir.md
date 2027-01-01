@@ -30,13 +30,13 @@
 
 兄弟姉妹：[[Peresh|Pèřèsh]]（ペレㇱ）、[[Sharesh|Shāřèsh]]（シャーレㇱ）、[[ha-Molekhet|ha-Molèkhèth]]（ハ＝モレ゚ッヘㇲ゚）。
 
-子ども：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
+子ども：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Shemidaʿ|Shəmīdāʿ]]（シェ˘ミーダーʿァ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād（ギㇽ゚ʿアーㇳ゙）、Mīkhāʾél（ミーッハーエーㇽ゚）の息子]]
+- [[Gilʿad-fils-de-Mikhaʾel|Gilʿād（ギㇽ゚ʿアーㇳ゙）、MīkhāʾÉl（ミーッハーエーㇽ゚）の息子]]
 - [[Gilʿad-pere-de-Yiftaḥ|Gilʿād（ギㇽ゚ʿアーㇳ゙）、Yiftāḥ（イィㇷターʿㇵ）の父]]
 
 ## どうして分かるのか
@@ -50,3 +50,5 @@
 — · גִּלְעָד
 
 この名を持つ人は何人もいます。1568番は、その全員に共通の番号です。
+
+Nature : personne · peuple · lieu

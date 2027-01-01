@@ -9,17 +9,17 @@
 
 ## The **Shém**
 
-(*Pèqaḥ* / פֶּקַח). The name comes from a verb that means “to open”, above all to open the eyes. The **mèlèkh** he murders has almost the same name, [[Peqaḥyah|Pəqaḥyāh]].
+(*Pèqaḥ* / פֶּקַח). The name comes from a verb that means “to open”, above all to open the eyes. The **mèlèkh** he murders has almost the same name, [[Peqaḥyah|PəqaḥYāh]].
 
 ## The officer who takes the throne
 
-Pèqaḥ, son of [[Remalyahu|Řəmalyāhū]], is an officer of [[Peqaḥyah|Pəqaḥyāh]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. With fifty men from [[Gilʿad|Gilʿād]], he kills him in his palace, at [[Shomron|Shoməřōn]]. Then he reigns. The book gives him a reign of twenty years and says that he did what is **řaʿ** (*2 Kings* 15:25-28).
+Pèqaḥ, son of [[Remalyahu|ŘəmalYāhū]], is an officer of [[Peqaḥyah|PəqaḥYāh]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. With fifty men from [[Gilʿad|Gilʿād]], he kills him in his palace, at [[Shomron|Shoməřōn]]. Then he reigns. The book gives him a reign of twenty years and says that he did what is **řaʿ** (*2 Kings* 15:25-28).
 
 ## Two smoking bits of wood
 
 He makes an alliance with [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]]. Together, they march against [[Yerushalayim|Yəřūshālayim]], where [[ʾAḥaz|ʾĀḥāz]] reigns. They want to put a man of their own in his place, the son of [[Taveʾal|Tāvəʾal]] (*Isaiah* 7:6).
 
-In the city, people tremble like the trees of the forest in the wind. The **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] tells [[ʾAḥaz|ʾĀḥāz]] to stay calm. ==He calls the two kings “*two tail ends of smoking firebrands*”==, bits of wood that have almost gone out (*Isaiah* 7:4). They besiege the city and do not take it (*2 Kings* 16:5).
+In the city, people tremble like the trees of the forest in the wind. The **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] tells [[ʾAḥaz|ʾĀḥāz]] to stay calm. ==He calls the two kings “*two tail ends of smoking firebrands*”==, bits of wood that have almost gone out (*Isaiah* 7:4). They besiege the city and do not take it (*2 Kings* 16:5).
 
 ## The prisoners given back
 
@@ -35,7 +35,7 @@ Pèqaḥ ends as he had begun. A man plots against him, kills him and reigns in 
 
 ## See also
 
-House: [[Remalyahu|Řəmalyāhū]], the father.
+House: [[Remalyahu|ŘəmalYāhū]], the father.
 
 ## How we know this
 
@@ -46,3 +46,5 @@ House: [[Remalyahu|Řəmalyāhū]], the father.
 ## Source
 
 6492 · פֶּקַח
+
+Nature : personne

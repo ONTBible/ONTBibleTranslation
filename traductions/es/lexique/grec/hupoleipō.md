@@ -11,7 +11,7 @@
 
 Lo que nadie se llevó, aquel a quien los demás dejaron atrás: el verbo (*hupoleipō* / ὑπολείπω) dice «dejar como resto». En pasiva, es quedar cuando los demás ya no están.
 
-[[ʾEliyyahu|ʾÉliyyāhū]] le habla a **ʾĔlohīm** en contra de [[Yisraʾel|Yisřāʾél]]: «*Señor, mataron a tus* **nəvīʾīm**, *derribaron tus altares, y yo* hupeleifthēn *solo, y buscan mi* **nèfèsh**» (*Romanos* 11:3). El hebreo tiene ahí *yāthař*, «quedar» (*1 Reyes* 19:10).
+[[ʾEliyyahu|ʾÉliYYāhū]] le habla a **ʾĔlohīm** en contra de [[Yisraʾel|YisřāʾÉl]]: «*Señor, mataron a tus* **nəvīʾīm**, *derribaron tus altares, y yo* hupeleifthēn *solo, y buscan mi* **nèfèsh**» (*Romanos* 11:3). El hebreo tiene ahí *yāthař*, «quedar» (*1 Reyes* 19:10).
 
 La respuesta, en el versículo siguiente, le corrige la cuenta: siete mil hombres fueron guardados.
 

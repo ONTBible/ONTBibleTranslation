@@ -10,7 +10,7 @@
 
 En [[Athenai|Athēnai]], los *rētores* son los que toman la palabra ante la asamblea del pueblo. El (*rētōr* / ῥήτωρ) es el hombre cuyo oficio es hablar: orador, abogado, más tarde maestro de elocuencia. Nuestra «retórica» es de esa familia.
 
-Uno de ellos habla contra [[Shaʾul-de-Tarsos|Shāʾūl]]. El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] baja «*con algunos ancianos y un tal* [[Tertullos]], rētōr», y presentan la acusación ante el gobernador (*Hechos de los Apóstoles* 24:1). [[Tertullos]] empieza con un halago. A [[Felix|Fēlix]], dice, se le debe un gran **shālōm** (24:2-3).
+Uno de ellos habla contra [[Shaʾul-de-Tarsos|Shāʾūl]]. El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|ḤănanYāh]] baja «*con algunos ancianos y un tal* [[Tertullos]], rētōr», y presentan la acusación ante el gobernador (*Hechos de los Apóstoles* 24:1). [[Tertullos]] empieza con un halago. A [[Felix|Fēlix]], dice, se le debe un gran **shālōm** (24:2-3).
 
 ## Cómo lo sabemos
 

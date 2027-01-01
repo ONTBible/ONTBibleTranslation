@@ -11,7 +11,7 @@
 
 Man zählt eine Gruppe durch, und jemand gehört dazu. (*katarithmeō* / καταριθμέω) kommt von *arithmos*, der Zahl: Es heißt mitzählen, zu einer Gruppe rechnen.
 
-[[Kefaʾ|Kéfāʾ]] sagt es von [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], der die Männer geführt hat, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] festnahmen: „*Er war unter uns* katērithmēmenos, *und er hatte seinen Anteil an diesem Dienst bekommen*“ (*Apostelgeschichte* 1:17). Einige Verse weiter wird [[Mattityah-choisi-par-le-sort|Mattithyāh]] durch das Los bestimmt und zu den elf gezählt; da nimmt das Griechische ein anderes Verb (*Apostelgeschichte* 1:26).
+[[Kefaʾ|Kéfāʾ]] sagt es von [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], der die Männer geführt hat, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] festnahmen: „*Er war unter uns* katērithmēmenos, *und er hatte seinen Anteil an diesem Dienst bekommen*“ (*Apostelgeschichte* 1:17). Einige Verse weiter wird [[Mattityah-choisi-par-le-sort|MattithYāh]] durch das Los bestimmt und zu den elf gezählt; da nimmt das Griechische ein anderes Verb (*Apostelgeschichte* 1:26).
 
 ## Woher wir das wissen
 

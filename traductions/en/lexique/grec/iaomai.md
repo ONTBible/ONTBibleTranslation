@@ -14,11 +14,11 @@ A sick body, a wound, but also something damaged: the Greeks use (*iaomai* / ἰ
 
 ### The altar repaired
 
-The Septuagint, the Greek translation of the Hebrew Bible, is clear: of the 20 uses compared, 18 have (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), to heal. Hebrew too extends it to things. [[ʾEliyyahu|ʾÉliyyāhū]] “heals” the altar of **YHWH**, which had been torn down (*1 Kings* 18:30): ==the same verb serves for a sick person and for stones==.
+The Septuagint, the Greek translation of the Hebrew Bible, is clear: of the 20 uses compared, 18 have (*řāfāʾ* / רָפָא | *iaomai* / ἰάομαι), to heal. Hebrew too extends it to things. [[ʾEliyyahu|ʾÉliYYāhū]] “heals” the altar of **YHWH**, which had been torn down (*1 Kings* 18:30): ==the same verb serves for a sick person and for stones==.
 
 ### A people, a wound
 
-A whole people can be healed too. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: the **lév** of the people has grown thick. They have closed their eyes, for fear of seeing, of understanding, of turning back, “*and I will* iasomai *them*” (*Matthew* 13:15).
+A whole people can be healed too. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: the **lév** of the people has grown thick. They have closed their eyes, for fear of seeing, of understanding, of turning back, “*and I will* iasomai *them*” (*Matthew* 13:15).
 
 One letter takes up another verse of the same book, where the Hebrew also has *řāfāʾ* (*Isaiah* 53:5): “*by his bruise you* iathēte”, you were healed (*1 Peter* 2:24).
 

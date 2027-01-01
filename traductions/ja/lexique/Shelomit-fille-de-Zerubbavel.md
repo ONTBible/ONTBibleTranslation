@@ -14,7 +14,7 @@
 
 ## 「*彼らの姉妹*」
 
-*歴代誌上*の3章は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の男たちを何十人も並べています。娘はごくわずかです。初めのほう、[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子たちの後に、「*そして[[Tamar-fille-de-Dawid|Tāmāř]]（ターマーㇽ）、彼らの姉妹*」とあります（*歴代誌上* 3:9）。十節あとで、[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）と[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）の後に、同じ言葉がShəlomīth（シェ˘ロ゚ミーㇲ゚）について繰り返されます。「*彼らの姉妹*」（*歴代誌上* 3:19）。
+*歴代誌上*の3章は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の男たちを何十人も並べています。娘はごくわずかです。初めのほう、[[Dawid|Dāwid]]（ダーウィㇳ゙）の息子たちの後に、「*そして[[Tamar-fille-de-Dawid|Tāmāř]]（ターマーㇽ）、彼らの姉妹*」とあります（*歴代誌上* 3:9）。十節あとで、[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）と[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）の後に、同じ言葉がShəlomīth（シェ˘ロ゚ミーㇲ゚）について繰り返されます。「*彼らの姉妹*」（*歴代誌上* 3:19）。
 
 彼女は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還を率いた[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）の娘として、ただ一人名の挙がる人です。なぜその名が残されたのか、本文は語っていません。
 
@@ -22,7 +22,7 @@
 
 家：父[[Zerubbavel|Zəřubbāvèl]]（ゼ˘ルッバーヴェㇽ゚）。
 
-兄弟：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]（ベレッㇸヤー）、[[Ḥasadyah|Ḥăsadyāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
+兄弟：[[Meshullam-fils-de-Zerubbavel|Məshullām]]（メ˘シュッラ゚ーㇺ）、[[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Ḥashuvah|Ḥăshuvāh]]（ʿハ˘シュヴァー）、[[ʾOhel|ʾOhèl]]（オヘㇽ゚）、[[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]]（ベレッㇸヤー）、[[Ḥasadyah|ḤăsadYāh]]（ʿハ˘サㇳ゙ヤー）、[[Yushav-Ḥesed|Yūshav Ḥèsèd]]（ユーシャヴ・ʿヘセㇳ゙）、[[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]（ア˘ヴィーフーㇳ゙）。
 
 ## 同じ名の人
 
@@ -31,7 +31,7 @@
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Řəḥavʿām（レ˘ʿハヴʿアーㇺ）の子]]
 - [[Shelomit-fille-de-Divri|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Divřī（ディヴリー）の娘]]
 - [[Shelomit-fils-de-Yitshar|Shəlomīth（シェ˘ロ゚ミーㇲ゚）、Yitshāř（イィツハーㇽ）の息子]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、Yōsifyāh（ヨースィㇷヤー）の息子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（シェ˘ロ゚ーミーㇲ゚）、YōsifYāh（ヨースィㇷヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@
 — · שְׁלֹמִית
 
 この名を持つ人は何人もいます。8019番は、その全員に共通の番号です。
+
+Nature : personne

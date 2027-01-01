@@ -19,7 +19,7 @@
 
 Yəhōshuaʿ ist „*der **sař** der Stadt*“: Er ist für sie verantwortlich. Ein Tor heißt „*das Tor von Yəhōshuaʿ*“. Der Vers nennt die Stadt nicht. Man denkt an [[Yerushalayim|Yəřūshālayim]], wo die ganze Erzählung spielt.
 
-Am Eingang dieses Tores, auf der linken Seite, gab es *bāmōth*, Orte, an denen man Opfer darbrachte. Der **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lässt sie niederreißen (*2. Könige* 23:8). Der Text sagt nicht, was Yəhōshuaʿ davon hielt, und nicht einmal, ob er noch lebte.
+Am Eingang dieses Tores, auf der linken Seite, gab es *bāmōth*, Orte, an denen man Opfer darbrachte. Der **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] lässt sie niederreißen (*2. Könige* 23:8). Der Text sagt nicht, was Yəhōshuaʿ davon hielt, und nicht einmal, ob er noch lebte.
 
 ## Derselbe Name
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · יְהוֹשֻׁעַ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3091 gehört ihnen allen.
+
+Nature : personne

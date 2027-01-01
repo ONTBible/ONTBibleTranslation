@@ -20,13 +20,13 @@ Les êtres d'en haut en ont aussi, et le nombre change selon les visions.
 
 - Les **kəřuvīm** du coffre de **YHWH** étendent leurs ailes et couvrent le couvercle (Exode 25:20).
 - Les *səřāfīm* en ont six : deux pour cacher leur face, deux pour cacher leurs pieds, deux pour voler (Ésaïe 6:2).
-- Les vivants que voit [[Yeḥezqeʾl|Yəḥèzqéʾl]] en ont quatre (Ézéchiel 1:6).
+- Les vivants que voit [[Yeḥezqeʾl|YəḥèzqÉʾl]] en ont quatre (Ézéchiel 1:6).
 
 ## Le bord qu'on tient, le bord qu'on coupe
 
 Le pan du manteau parle pour celui qui le porte. Suis ce fil dans l'histoire des premiers rois.
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] attrape la *kānāf* du manteau de [[Shemuʾel|Shəmūʾél]], et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de [[Yisraʾel|Yisřāʾél]]* » (1 Samuel 15:27-28). Plus tard, dans une grotte, [[Dawid|Dāwid]] coupe en silence la *kānāf* du manteau de [[Shaʾul-fils-de-Qish|Shāʾūl]], puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:11)).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] attrape la *kānāf* du manteau de [[Shemuʾel|ShəmūʾÉl]], et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de [[Yisraʾel|YisřāʾÉl]]* » (1 Samuel 15:27-28). Plus tard, dans une grotte, [[Dawid|Dāwid]] coupe en silence la *kānāf* du manteau de [[Shaʾul-fils-de-Qish|Shāʾūl]], puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:11)).
 
 Et dix hommes de toutes les langues saisiront un jour la *kānāf* d'un homme de [[Yehudah|Yəhūdāh]] : « *nous irons avec vous* » (Zacharie 8:23).
 
@@ -40,7 +40,11 @@ L'aile, le pan, le coin : à chaque fois, ==ce qui s'étend jusqu'au bord==.
 
 ## Voir aussi
 
-*ʿōf*, ce qui vole. **kəřūv**, le gardien aux ailes étendues. **bəřīth**, l'engagement que le geste du manteau accompagne chez [[Yeḥezqeʾl|Yəḥèzqéʾl]].
+*ʿōf*, ce qui vole. **kəřūv**, le gardien aux ailes étendues. **bəřīth**, l'engagement que le geste du manteau accompagne chez [[Yeḥezqeʾl|YəḥèzqÉʾl]].
+
+## Le pluriel
+
+Au duel : **kənāfayim**.
 
 ## D'où nous le savons
 

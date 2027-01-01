@@ -15,7 +15,7 @@
 
 ## Ein Name, ein Siegel
 
-Řəḥōv ist nur durch sein Siegel bekannt. Er ist der zehnte der [[Lewi|Ləwiyyim]], die sich schriftlich verpflichten, zwischen [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] und [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemia* 10:12 (10:11)).
+Řəḥōv ist nur durch sein Siegel bekannt. Er ist der zehnte der [[Lewi|Ləwiyyim]], die sich schriftlich verpflichten, zwischen [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] und [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] (*Nehemia* 10:12 (10:11)).
 
 Lange davor hatte ein anderer [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] als Sohn [[Hadadʿezer|Hădadʿèzèř]], einen **mèlèkh**, den [[Dawid|Dāwid]] besiegt hat (*2. Samuel* 8:3). Der Mann aus [[Lewi|Léwī]] und dieser Mann aus dem Land [[ʾAram|ʾĂřām]] haben nur den Namen gemeinsam.
 
@@ -37,3 +37,5 @@ Eine weitere Person trägt ihn.
 — · רְחוֹב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7340 gehört ihnen allen.
+
+Nature : personne

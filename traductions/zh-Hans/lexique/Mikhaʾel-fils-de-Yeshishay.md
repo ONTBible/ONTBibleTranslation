@@ -1,4 +1,4 @@
-# Mīkhāʾél（米¯桦¯埃勒），Yəshīshay（耶席¯沙伊）的儿子
+# MīkhāʾÉl（米¯桦¯埃勒），Yəshīshay（耶席¯沙伊）的儿子
 
 ## 读音
 
@@ -9,13 +9,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mīkhāʾél* / מִיכָאֵל）（米¯桦¯埃勒）。这个名字是一个问句：“谁像 **ʾÉl**（埃勒）？”**ʾÉl**（埃勒）是上帝的名称，用的是单数。
+（*MīkhāʾÉl* / מִיכָאֵל）（米¯桦¯埃勒）。这个名字是一个问句：“谁像 **ʾÉl**（埃勒）？”**ʾÉl**（埃勒）是上帝的名称，用的是单数。
 
 ## 五代以后又用起来
 
-Mīkhāʾél（米¯桦¯埃勒）属于 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派。他的儿子是 [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]]（吉勒亚¯德），后代里有 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒；*历代志上* 5:14）。
+MīkhāʾÉl（米¯桦¯埃勒）属于 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯德）支派。他的儿子是 [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]]（吉勒亚¯德），后代里有 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒；*历代志上* 5:14）。
 
-而 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒）的儿子里，第一个写到的也叫 [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]]（米¯桦¯埃勒；*历代志上* 5:13）。这个名字隔了五代，又在家族里出现。圣经里有十来个男人叫这个名字。
+而 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]（阿˘维¯海易勒）的儿子里，第一个写到的也叫 [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]]（米¯桦¯埃勒；*历代志上* 5:13）。这个名字隔了五代，又在家族里出现。圣经里有十来个男人叫这个名字。
 
 ## 另见
 
@@ -27,16 +27,16 @@ Mīkhāʾél（米¯桦¯埃勒）属于 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯�
 
 另有十个人也叫这个名字。
 
-- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél（米¯桦¯埃勒），Mənashshèh（默纳什榭°）的千夫长]]
-- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél（米¯桦¯埃勒），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
-- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél（米¯桦¯埃勒），Baʿăséyāh（巴亚˘塞雅¯°）的儿子]]
-- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél（米¯桦¯埃勒），Bəřiʿāh（伯哩亚¯°）的儿子]]
-- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél（米¯桦¯埃勒），Yizřaḥyāh（易兹喇合雅¯°）的儿子]]
-- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél（米¯桦¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
-- [[Mikhaʾel|Mīkhāʾél（米¯桦¯埃勒），malʾākh（玛勒阿¯赫）]]
-- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél（米¯桦¯埃勒），Səthūř（瑟素¯尔）的父亲]]
-- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél（米¯桦¯埃勒），Zəvadyāh（泽瓦德雅¯°）的父亲]]
-- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél（米¯桦¯埃勒），ʿOmřī（俄姆哩¯）的父亲]]
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|MīkhāʾÉl（米¯桦¯埃勒），Mənashshèh（默纳什榭°）的千夫长]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl（米¯桦¯埃勒），ʾĂvīḥayil（阿˘维¯海易勒）的儿子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl（米¯桦¯埃勒），BaʿăséYāh（巴亚˘塞雅¯°）的儿子]]
+- [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl（米¯桦¯埃勒），Bəřiʿāh（伯哩亚¯°）的儿子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|MīkhāʾÉl（米¯桦¯埃勒），YizřaḥYāh（易兹喇合雅¯°）的儿子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|MīkhāʾÉl（米¯桦¯埃勒），Yəhōshāfāt（耶荷¯沙¯法¯特）的儿子]]
+- [[Mikhaʾel|MīkhāʾÉl（米¯桦¯埃勒），malʾākh（玛勒阿¯赫）]]
+- [[Mikhaʾel-pere-de-Setur|MīkhāʾÉl（米¯桦¯埃勒），Səthūř（瑟素¯尔）的父亲]]
+- [[Mikhaʾel-pere-de-Zevadyah|MīkhāʾÉl（米¯桦¯埃勒），ZəvadYāh（泽瓦德雅¯°）的父亲]]
+- [[Mikhaʾel-pere-de-ʿOmri|MīkhāʾÉl（米¯桦¯埃勒），ʿOmřī（俄姆哩¯）的父亲]]
 
 ## 我们从哪里知道
 
@@ -49,3 +49,5 @@ Mīkhāʾél（米¯桦¯埃勒）属于 [[Gad-fils-de-Yaʿaqov|Gād]]（加¯�
 — · מִיכָאֵל
 
 叫这个名字的不止一个人；编号 4317 是他们共用的。
+
+Nature : personne

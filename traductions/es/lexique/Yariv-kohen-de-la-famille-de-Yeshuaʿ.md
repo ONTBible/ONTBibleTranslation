@@ -13,7 +13,7 @@
 
 ## En la casa del gran kohén
 
-Yāřīv desciende de la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el que había reconstruido el altar a la vuelta de [[Bavel|Bāvèl]]. Muchos años después, cuatro hombres de esa familia se casaron con extranjeras. Yāřīv es el tercero, entre [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]] y [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]] (*Esdras* 10:18).
+Yāřīv desciende de la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el que había reconstruido el altar a la vuelta de [[Bavel|Bāvèl]]. Muchos años después, cuatro hombres de esa familia se casaron con extranjeras. Yāřīv es el tercero, entre [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]] y [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|GədalYāh]] (*Esdras* 10:18).
 
 Antes de la llegada a [[Yerushalayim|Yəřūshālayim]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] había enviado en misión a un jefe llamado [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. No se sabe si es el mismo.
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · יָרִיב
 
 Varias personas llevan este nombre; el número 3402 es el de todas ellas.
+
+Nature : personne

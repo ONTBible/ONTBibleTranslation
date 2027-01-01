@@ -1,4 +1,4 @@
-# Yəřiyyāhū
+# YəřiYYāhū
 
 ## Prononciation
 
@@ -12,17 +12,17 @@
 
 ## Le **Shém**
 
-(*Yəřiyyāhū* / יְרִיָּהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
+(*YəřiYYāhū* / יְרִיָּהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
 
 ## Retrouvés en Gilʿād
 
-Yəřiyyāhū est « *le chef* » des fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], des [[Lewi|Ləwiyyim]] (*1 Chroniques* 23:19). Un autre passage parle sans doute de lui, sous le nom de [[Yeriyyah|Yəřiyyāh]]. La quarantième année de son règne, [[Dawid|Dāwid]] fait chercher les gens de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. On trouve parmi eux des **gibbōřīm**, des hommes puissants, à [[Yaʿzer|Yaʿzéř]] en [[Gilʿad|Gilʿād]]. [[Yeriyyah|Yəřiyyāh]] est leur chef. [[Dawid|Dāwid]] confie à ses frères, deux mille sept cents hommes, deux tribus et demie de l'autre côté du [[Yarden|Yařdén]] (*1 Chroniques* 26:31-32).
+YəřiYYāhū est « *le chef* » des fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], des [[Lewi|Ləwiyyim]] (*1 Chroniques* 23:19). Un autre passage parle sans doute de lui, sous le nom de [[Yeriyyah|YəřiYYāh]]. La quarantième année de son règne, [[Dawid|Dāwid]] fait chercher les gens de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. On trouve parmi eux des **gibbōřīm**, des hommes puissants, à [[Yaʿzer|Yaʿzéř]] en [[Gilʿad|Gilʿād]]. [[Yeriyyah|YəřiYYāh]] est leur chef. [[Dawid|Dāwid]] confie à ses frères, deux mille sept cents hommes, deux tribus et demie de l'autre côté du [[Yarden|Yařdén]] (*1 Chroniques* 26:31-32).
 
 ## Voir aussi
 
 Sa maison : [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] son père.
 
-Ses frères : [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél]] et [[Yeqamʿam|Yəqamʿām]].
+Ses frères : [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh]], [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl]] et [[Yeqamʿam|Yəqamʿām]].
 
 ## D'où nous le savons
 
@@ -36,3 +36,5 @@ Ses frères : [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh]], [[Yaḥaziʾel-fils-d
 — · יְרִיָּהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 3404 est le leur à toutes.
+
+Nature : personne

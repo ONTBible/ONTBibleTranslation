@@ -12,7 +12,7 @@ Blind machen: (*tufloō* / τυφλόω), von *tuflos*, „blind“. Die Grieche
 
 An den drei Stellen verliert niemand das Augenlicht des Körpers. Aber ==es ist nie derselbe, der blind macht==.
 
-In *Johannes* 12:40 ist es ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Er* tetuflōken *ihre Augen, und er hat ihren* **lév** *verhärtet.*“ Das Hebräische spricht von Augen, die man verklebt (*Jesaja* 6:10). Bei [[Shaʾul-de-Tarsos|Shāʾūl]] heißt es, „der **ʾĕlohīm** *dieses Zeitalters* etuflōsen *die Gedanken derer, die nicht vertrauen*“ (*2. Korinther* 4:4). Im Brief von [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] weiß der, der seinen Bruder hasst, nicht, wohin er geht, „*weil die Finsternis seine Augen* etuflōsen“ (*1. Johannes* 2:11).
+In *Johannes* 12:40 ist es ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Er* tetuflōken *ihre Augen, und er hat ihren* **lév** *verhärtet.*“ Das Hebräische spricht von Augen, die man verklebt (*Jesaja* 6:10). Bei [[Shaʾul-de-Tarsos|Shāʾūl]] heißt es, „der **ʾĕlohīm** *dieses Zeitalters* etuflōsen *die Gedanken derer, die nicht vertrauen*“ (*2. Korinther* 4:4). Im Brief von [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] weiß der, der seinen Bruder hasst, nicht, wohin er geht, „*weil die Finsternis seine Augen* etuflōsen“ (*1. Johannes* 2:11).
 
 ## Woher wir das wissen
 

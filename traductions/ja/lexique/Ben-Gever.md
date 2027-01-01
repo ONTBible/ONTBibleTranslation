@@ -27,3 +27,5 @@ Bèn-Gèvèř（ベン＝ゲヴェㇽ）は、[[Shelomoh|Shəlomoh]]（シェ˘�
 ## Source
 
 1127 · בֶּן־גֶּבֶר
+
+Nature : personne

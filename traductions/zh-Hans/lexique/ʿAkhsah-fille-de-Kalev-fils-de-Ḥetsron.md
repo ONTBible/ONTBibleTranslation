@@ -28,7 +28,7 @@
 
 另有一个人也叫这个名字。
 
-- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh（亚赫萨¯°），ʿOthnīʾél（俄思尼¯埃勒）的妻子]]
+- [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh（亚赫萨¯°），ʿOthnīʾÉl（俄思尼¯埃勒）的妻子]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@
 — · עַכְסָה
 
 叫这个名字的不止一个人；编号 5915 是他们共用的。
+
+Nature : personne

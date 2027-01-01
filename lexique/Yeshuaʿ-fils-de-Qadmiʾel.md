@@ -1,4 +1,4 @@
-# Yéshūaʿ, fils de Qadmīʾél
+# Yéshūaʿ, fils de QadmīʾÉl
 
 ## Prononciation
 
@@ -15,13 +15,13 @@
 
 ## Groupe contre groupe, pour chanter
 
-Yéshūaʿ est l'un des chefs des [[Lewi|Ləwiyyim]], avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] et [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Leurs frères se tiennent en face d'eux, « *garde devant garde* », pour louer et remercier Dieu (*Néhémie* 12:24). C'est [[Dawid|Dāwid]] qui l'avait ordonné ainsi, des siècles plus tôt.
+Yéshūaʿ est l'un des chefs des [[Lewi|Ləwiyyim]], avec [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] et [[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]. Leurs frères se tiennent en face d'eux, « *garde devant garde* », pour louer et remercier Dieu (*Néhémie* 12:24). C'est [[Dawid|Dāwid]] qui l'avait ordonné ainsi, des siècles plus tôt.
 
-Dans d'autres listes, un [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et un [[Qadmiʾel|Qadmīʾél]] sont côte à côte, sans être père et fils (*Esdras* 2:40). Le mot « fils » vient peut-être d'une erreur de copie.
+Dans d'autres listes, un [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et un [[Qadmiʾel|QadmīʾÉl]] sont côte à côte, sans être père et fils (*Esdras* 2:40). Le mot « fils » vient peut-être d'une erreur de copie.
 
 ## Voir aussi
 
-Sa maison : [[Qadmiʾel|Qadmīʾél]] son père.
+Sa maison : [[Qadmiʾel|QadmīʾÉl]] son père.
 
 ## Le même nom
 
@@ -30,7 +30,7 @@ Huit autres personnes le portent.
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ de la famille de Paḥath Mōʾāv]]
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ du neuvième groupe de kohănīm]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ, distributeur dans les villes des kohănīm]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, fils d'ʾĂzanyāh]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ, fils d'ʾĂzanYāh]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ, fils d'ʾĔlīʿèzèř]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ, père de Yōzāvād]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ, père de ʿÉzèř]]
@@ -47,3 +47,5 @@ Huit autres personnes le portent.
 — · יֵשׁוּעַ
 
 Plusieurs personnes portent ce nom ; le numéro 3442 est le leur à toutes.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Řāfāʾél（喇¯法¯埃勒）
+# ŘāfāʾÉl（喇¯法¯埃勒）
 
 ## 读音
 
@@ -17,21 +17,21 @@
 
 *Ḥănōkh*（海˘诺¯赫）书说的是同一件事，一口气下了两道命令：“*把 [[ʿAzaʾzel|ʿĂzāʾzél]]（亚˘扎¯′载勒）的手脚捆起来，扔到黑暗里去*”，然后是“*医治* **malʾākhīm**（玛勒阿¯辉¯姆）*所败坏的* **ʾèřèts**（艾咧茨），*宣告* **ʾèřèts**（艾咧茨）*得医治*”（*Ḥănōkh*（海˘诺¯赫） 10:4-7）。==先捆绑，再医治：同一只手，同一个使命。==
 
-在这卷书里，从高处看着地上所流的血的有==四位==：[[Mikhaʾel|Mīkhāʾél]]（米¯桦¯埃勒）、ʾŪřīʾél（乌¯哩¯埃勒）、Řāfāʾél（喇¯法¯埃勒）和 [[Gavriʾel|Gavřīʾél]]（加弗哩¯埃勒；9:1）。另一份名单数出七位，其中 Řāfāʾél（喇¯法¯埃勒）看顾人的灵（20:3）。
+在这卷书里，从高处看着地上所流的血的有==四位==：[[Mikhaʾel|MīkhāʾÉl]]（米¯桦¯埃勒）、ʾŪřīʾÉl（乌¯哩¯埃勒）、ŘāfāʾÉl（喇¯法¯埃勒）和 [[Gavriʾel|GavřīʾÉl]]（加弗哩¯埃勒；9:1）。另一份名单数出七位，其中 ŘāfāʾÉl（喇¯法¯埃勒）看顾人的灵（20:3）。
 
-*多比传*把同样的职责放在一个家里来讲。一个失明的老人和一个受折磨的年轻女子，在同一个时辰祷告，Řāfāʾél（喇¯法¯埃勒）就奉差遣来“*医治他们两个人*”（*多比传* 3:16-17）。
+*多比传*把同样的职责放在一个家里来讲。一个失明的老人和一个受折磨的年轻女子，在同一个时辰祷告，ŘāfāʾÉl（喇¯法¯埃勒）就奉差遣来“*医治他们两个人*”（*多比传* 3:16-17）。
 
 ## 另见
 
-其他有名字的使者：[[Mīkhāʾél]]（米¯桦¯埃勒）、[[Yahōʾél]]（雅荷¯埃勒）。
+其他有名字的使者：[[MīkhāʾÉl]]（米¯桦¯埃勒）、[[YahōʾÉl]]（雅荷¯埃勒）。
 
 他出现在哪里：[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]（海˘诺¯赫）写给 [[Shemiḥazah]]（谢˘米海扎°）的信。
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中只出现一次，读作 *Řəfāʾél*（叻法¯埃勒）。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中只出现一次，读作 *ŘəfāʾÉl*（叻法¯埃勒）。
 - [*The Book of Enoch*，R. H. Charles 的英译本](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10)，第 9、10、20 章。
-- [“The Book of Giants”，Michael Wise、Martin Abegg 和 Edward Cook 英译，*The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm)，1996 年。Ḥănōkh（海˘诺¯赫）在信里宣告，Řāfāʾél（喇¯法¯埃勒）来的那一天，就是毁灭的日子。
+- [“The Book of Giants”，Michael Wise、Martin Abegg 和 Edward Cook 英译，*The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm)，1996 年。Ḥănōkh（海˘诺¯赫）在信里宣告，ŘāfāʾÉl（喇¯法¯埃勒）来的那一天，就是毁灭的日子。
 - [*多比传* 3:16-17](https://www.biblegateway.com/passage/?search=Tobit%203%3A16-17&version=NRSVUE)，英译本 NRSVue。
 
 ## Source
@@ -39,3 +39,5 @@
 7501 · רָפָאֵל
 
 这个名字见于 *历代志上* 26:7。
+
+Nature : messager

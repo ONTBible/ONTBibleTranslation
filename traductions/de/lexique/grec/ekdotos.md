@@ -10,7 +10,7 @@
 
 Ein Mann wird in die Gewalt anderer gegeben. Er ist (*ekdotos* / ἔκδοτος), „ausgeliefert“, vor allem dann, wenn Verrat im Spiel ist. Dasselbe Wort sagte man von einer Tochter, die verheiratet wurde. Es kommt von *ekdidōmi*, „herausgeben, ausliefern“.
 
-[[Kefaʾ|Kéfāʾ]] spricht vor den Leuten von [[Yisraʾel|Yisřāʾél]] über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Diesen Mann,* ekdoton *durch das festgelegte Vorhaben und das Vorherwissen von* **ʾĔlohīm**, *habt ihr durch die Hand gesetzloser Männer angenagelt und getötet*“ (*Apostelgeschichte* 2:23). Der Satz hält das Vorhaben von **ʾĔlohīm** und die Tat der Menschen zusammen. Wie das geht, erklärt er nicht.
+[[Kefaʾ|Kéfāʾ]] spricht vor den Leuten von [[Yisraʾel|YisřāʾÉl]] über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Diesen Mann,* ekdoton *durch das festgelegte Vorhaben und das Vorherwissen von* **ʾĔlohīm**, *habt ihr durch die Hand gesetzloser Männer angenagelt und getötet*“ (*Apostelgeschichte* 2:23). Der Satz hält das Vorhaben von **ʾĔlohīm** und die Tat der Menschen zusammen. Wie das geht, erklärt er nicht.
 
 ## Woher wir das wissen
 

@@ -43,3 +43,5 @@ Otras dos personas lo llevan.
 — · שֶׁכֶם
 
 Varias personas llevan este nombre; el número 7928 es el de todas ellas.
+
+Nature : personne

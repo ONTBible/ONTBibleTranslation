@@ -28,3 +28,5 @@ House: [[ʾUr|ʾŪř]], the father.
 ## Source
 
 465 · אֱלִיפַל
+
+Nature : personne

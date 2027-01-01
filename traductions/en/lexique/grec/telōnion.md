@@ -10,7 +10,7 @@
 
 A man is sitting at his toll booth. That booth is the (*telōnion* / τελώνιον): the place where you pay the tax, *telos*, to the collector, the *telōnēs*. The Greeks sometimes give the same name to the tax itself.
 
-The word appears three times, and each time it is the same meeting. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passes by and “*saw* [[Lewi-fils-de-Ḥalfay|Léwī]], *the son of* [[Ḥalfay|Ḥalfay]], *sitting at the* telōnion, *and he said to him: Follow me. And he got up and followed him*” (*Mark* 2:14). *Luke* also calls him [[Lewi-fils-de-Ḥalfay|Léwī]] (*Luke* 5:27). In *Matthew* 9:9, the man sitting there is called [[Mattityahu|Mattithyāhū]].
+The word appears three times, and each time it is the same meeting. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passes by and “*saw* [[Lewi-fils-de-Ḥalfay|Léwī]], *the son of* [[Ḥalfay|Ḥalfay]], *sitting at the* telōnion, *and he said to him: Follow me. And he got up and followed him*” (*Mark* 2:14). *Luke* also calls him [[Lewi-fils-de-Ḥalfay|Léwī]] (*Luke* 5:27). In *Matthew* 9:9, the man sitting there is called [[Mattityahu|MattithYāhū]].
 
 ## How we know this
 

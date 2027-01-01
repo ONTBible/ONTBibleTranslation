@@ -14,9 +14,9 @@
 
 ## Le père qu'elle a perdu
 
-ʾĂvīḥayil est déjà mort quand l'histoire commence, et sa femme aussi. Leur fille [[ʾEster|ʾÈstéř]] est orpheline. Son cousin [[Mordekhai|Mořdŏkhay]] l'a prise chez lui comme sa fille (*Esther* 2:7).
+ʾĂvīḥayil est déjà mort quand l'histoire commence, et [[La-mere-d-ʾEster|sa femme]] aussi. Leur fille [[ʾEster|ʾÈstéř]] est orpheline. Son cousin [[Mordekhai|Mořdŏkhay]] l'a prise chez lui comme sa fille (*Esther* 2:7).
 
-On nomme pourtant ʾĂvīḥayil à deux moments importants. Le jour où [[ʾEster|ʾÈstéř]] entre chez le roi, elle est « *fille d'ʾĂvīḥayil* » (*Esther* 2:15). Et quand, devenue **malkāh**, elle écrit à son peuple pour fixer la fête de Fūřīm, elle l'est encore (*Esther* 9:29). ==La reine de [[Paras|Pāřas]] porte le nom de son père.==
+On nomme pourtant ʾĂvīḥayil à deux moments importants. Le jour où [[ʾEster|ʾÈstéř]] entre chez le roi, elle est « *fille d'ʾĂvīḥayil* » (*Esther* 2:15). Et quand, devenue **malkāh**, elle écrit à son peuple pour fixer la fête de Pūřīm, elle l'est encore (*Esther* 9:29). ==La reine de [[Paras|Pāřas]] porte le nom de son père.==
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Quatre autres personnes le portent.
 - [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil, femme d'ʾĂvīshūř]]
 - [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil, fille d'ʾĔlīʾāv]]
 - [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil, fils de Ḥūřī]]
-- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, père de Tsūřīʾél]]
+- [[ʾAviḥayil-pere-de-Tsuriʾel|ʾĂvīḥayil, père de TsūřīʾÉl]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Quatre autres personnes le portent.
 — · אֲבִיחַיִל
 
 Plusieurs personnes portent ce nom ; le numéro 32 est le leur à toutes.
+
+Nature : personne

@@ -14,22 +14,22 @@
 
 ## El mismo nombre que un rey
 
-[[Yehuʾ|Un rey de Yisřāʾél]] se llama Yéhūʾ. Es conocido por conducir su carro como un loco (*2 Reyes* 9:20). Este no tiene carro ni tiene historia.
+[[Yehuʾ|Un rey de YisřāʾÉl]] se llama Yéhūʾ. Es conocido por conducir su carro como un loco (*2 Reyes* 9:20). Este no tiene carro ni tiene historia.
 
-Es el hijo de [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] y el padre de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], en una familia de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:38). Su nombre y el de su hijo hablan los dos de **YHWH**. Hasta ahí, ningún nombre de esta línea lo hacía desde [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
+Es el hijo de [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] y el padre de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]], en una familia de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:38). Su nombre y el de su hijo hablan los dos de **YHWH**. Hasta ahí, ningún nombre de esta línea lo hacía desde [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 
 ## Ver también
 
 Su casa: [[ʿOved-fils-d-ʾEflal|ʿŌvéd]], su padre.
 
-Su hijo: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]].
+Su hijo: [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh]].
 
 ## El mismo nombre
 
 Otras cuatro personas lo llevan.
 
 - [[Yehuʾ-de-ʿAnatot|Yéhūʾ de ʿĂnāthōth]]
-- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, hijo de Yōshivyāh]]
+- [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ, hijo de YōshivYāh]]
 - [[Yehuʾ|Yéhūʾ, hijo de Yəhōshāfāt]]
 - [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ, nāvīʾ hijo de Ḥănānī]]
 
@@ -45,3 +45,5 @@ Otras cuatro personas lo llevan.
 — · יֵהוּא
 
 Varias personas llevan este nombre; el número 3058 es el de todas ellas.
+
+Nature : personne

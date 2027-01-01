@@ -20,7 +20,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, took it for (*bāřak
 
 It comes down. **ʾĔlohīm** sent his servant “eulogounta *you, by turning each of you away from your wicked deeds*” (*Acts of the Apostles* 3:26).
 
-It goes up too. The mouth of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] opens, and he speaks, “eulogōn **ʾĔlohīm**” (*Luke* 1:64). Over five loaves and two fish, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] looks up to the **shāmayim**, then “eulogēsen, *and, having broken the loaves, he gave them to the disciples*” (*Matthew* 14:19).
+It goes up too. The mouth of [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] opens, and he speaks, “eulogōn **ʾĔlohīm**” (*Luke* 1:64). Over five loaves and two fish, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] looks up to the **shāmayim**, then “eulogēsen, *and, having broken the loaves, he gave them to the disciples*” (*Matthew* 14:19).
 
 And it goes from one person to another. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] cries out to [[Miryam-mère-de-Yeshuaʿ|Miřyām]]: “eulogēmenē *are you among the* **nāshīm**” (*Luke* 1:42). And [[Shaʾul-de-Tarsos|Shāʾūl]] stretches it to those who do harm: “eulogeite *those who persecute,* eulogeite *and do not curse*” (*Romans* 12:14).
 

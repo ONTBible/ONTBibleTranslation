@@ -43,3 +43,5 @@ Shaʿaf（シャʿアㇷ）は、[[Kalev-fils-de-Ḥetsron|Kālév]]（カーレ
 — · שַׁעַף
 
 この名を持つ人は何人もいます。8174番は、その全員に共通の番号です。
+
+Nature : personne

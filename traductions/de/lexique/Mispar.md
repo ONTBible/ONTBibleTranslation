@@ -12,7 +12,7 @@
 
 ## Die Zahl vor den Zahlen
 
-Mispāř kehrt mit [[Zerubbavel|Zəřubbāvèl]] und den anderen führenden Männern aus [[Bavel|Bāvèl]] heim (*Esra* 2:2). Sein Name trifft sich seltsam. Im selben Vers, ein paar Worte weiter, schreibt das Buch *mispař*, um „*die Zahl der Männer des Volkes [[Yisraʾel|Yisřāʾél]]*“ anzukündigen. Dann beginnen die Zahlen: so viele Männer für diese Familie, so viele für jene Stadt. Über Mispāř selbst erfährt man sonst nichts.
+Mispāř kehrt mit [[Zerubbavel|Zəřubbāvèl]] und den anderen führenden Männern aus [[Bavel|Bāvèl]] heim (*Esra* 2:2). Sein Name trifft sich seltsam. Im selben Vers, ein paar Worte weiter, schreibt das Buch *mispař*, um „*die Zahl der Männer des Volkes [[Yisraʾel|YisřāʾÉl]]*“ anzukündigen. Dann beginnen die Zahlen: so viele Männer für diese Familie, so viele für jene Stadt. Über Mispāř selbst erfährt man sonst nichts.
 
 ## Woher wir das wissen
 
@@ -23,3 +23,5 @@ Mispāř kehrt mit [[Zerubbavel|Zəřubbāvèl]] und den anderen führenden Män
 ## Source
 
 4558 · מִסְפָּר
+
+Nature : personne

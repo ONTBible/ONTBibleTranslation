@@ -14,7 +14,7 @@
 
 ## Trois générations avant Shāʾūl
 
-Tsəřōř est le père d'[[ʾAviʾel|ʾĂvīʾél]], qui est le grand-père de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il est de la tribu de [[Binyamin|Binyāmin]].
+Tsəřōř est le père d'[[ʾAviʾel|ʾĂvīʾÉl]], qui est le grand-père de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il est de la tribu de [[Binyamin|Binyāmin]].
 
 Le verset qui le nomme présente [[Qish|Qīsh]], le père de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il se termine par deux mots, *gibbōř ḥāyil* : un homme fort, ou un homme qui a du bien et du poids chez lui (*1 Samuel* 9:1). L'éloge vise sans doute [[Qish|Qīsh]]. Le verset suivant peut commencer : des ânesses se sont perdues.
 
@@ -22,7 +22,7 @@ Le verset qui le nomme présente [[Qish|Qīsh]], le père de [[Shaʾul-fils-de-Q
 
 Sa maison : [[Bekhorat|Bəkhōřath]] son père.
 
-Son fils : [[ʾAviʾel|ʾĂvīʾél]].
+Son fils : [[ʾAviʾel|ʾĂvīʾÉl]].
 
 ## D'où nous le savons
 
@@ -34,3 +34,5 @@ Son fils : [[ʾAviʾel|ʾĂvīʾél]].
 — · צְרוֹר
 
 Le numéro 6872 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

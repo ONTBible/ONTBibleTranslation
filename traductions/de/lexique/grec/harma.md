@@ -11,7 +11,7 @@
 
 Ein Gefährt, von Pferden gezogen: Der (*harma* / ἅρμα) ist der Wagen, vor allem der Streitwagen, aber auch der Rennwagen und der Reisewagen.
 
-Auf einer Reise begegnet man ihm: [[Le-ministre-venu-de-Kush|Der Minister aus Kūsh]] kehrt aus [[Yerushalayim|Yəřūshālayim]] zurück, „*er saß auf seinem* harmatos *und las den* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]“ (*Apostelgeschichte* 8:28). Die **Řūaḥ** schickt [[Filippos-un-des-Sept|Filippos]] zu diesem Wagen. Er steigt ein, und später hält der Wagen am Wasser.
+Auf einer Reise begegnet man ihm: [[Le-ministre-venu-de-Kush|Der Minister aus Kūsh]] kehrt aus [[Yerushalayim|Yəřūshālayim]] zurück, „*er saß auf seinem* harmatos *und las den* **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]“ (*Apostelgeschichte* 8:28). Die **Řūaḥ** schickt [[Filippos-un-des-Sept|Filippos]] zu diesem Wagen. Er steigt ein, und später hält der Wagen am Wasser.
 
 Der andere Wagen zieht in den Krieg, und man hört ihn nur: Die Flügel der Heuschrecken klingen „*wie der Lärm von* harmatōn *mit vielen Pferden, die in den Kampf laufen*“ (*Offenbarung* 9:9).
 

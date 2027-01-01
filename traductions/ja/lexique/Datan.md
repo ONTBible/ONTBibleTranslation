@@ -31,7 +31,7 @@ Dāthān（ダーサ゚ーン）が来ないので、[[Mosheh|Moshèh]]（モシ
 
 家：父[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）。
 
-兄弟：[[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]（ア˘ヴィーラーㇺ）、[[Nemuʾel|Nəmūʾél]]（ネ˘ムーエーㇽ゚）。
+兄弟：[[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]（ア˘ヴィーラーㇺ）、[[Nemuʾel|NəmūʾÉl]]（ネ˘ムーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -42,3 +42,5 @@ Dāthān（ダーサ゚ーン）が来ないので、[[Mosheh|Moshèh]]（モシ
 ## Source
 
 1885 · דָּתָן
+
+Nature : personne

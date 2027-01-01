@@ -33,3 +33,5 @@
 ## Source
 
 G4542 · Σαμαρῖτις
+
+Nature : personne

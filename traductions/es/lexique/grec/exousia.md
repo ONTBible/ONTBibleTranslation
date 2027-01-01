@@ -29,7 +29,7 @@ La Septuaginta pone dos palabras griegas sobre esta sola palabra hebrea: *arkhē
 
 ### Un dominio, y no una facultad
 
-El hebreo no pone la cosa en el mismo lugar. Cuando [[Ḥizqiyyahu|Ḥizqiyyāhū]] abre sus tesoros a los enviados de [[Bavel|Bāvèl]], no les esconde nada «*en su casa ni en toda su* mèmshālāh» (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Reyes* 20:13. Y el salmo de la salida de [[Mitsrayim|Mitsřayim]] lo dice de un pueblo: «[[Yisraʾel|Yisřāʾél]], *sus* mèmshālōth» (*Yisřāʾél mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Salmos* 114:2.
+El hebreo no pone la cosa en el mismo lugar. Cuando [[Ḥizqiyyahu|ḤizqiYYāhū]] abre sus tesoros a los enviados de [[Bavel|Bāvèl]], no les esconde nada «*en su casa ni en toda su* mèmshālāh» (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Reyes* 20:13. Y el salmo de la salida de [[Mitsrayim|Mitsřayim]] lo dice de un pueblo: «[[Yisraʾel|YisřāʾÉl]], *sus* mèmshālōth» (*YisřāʾÉl mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Salmos* 114:2.
 
 La palabra hebrea designa ==aquello sobre lo que se extiende la autoridad==: una casa, un territorio, un pueblo. El griego *exousia* designa ante todo ==lo que lleva quien la ejerce==. Al pasar de una a otra, el lector griego recibió una facultad donde el hebreo mostraba una extensión. Un último versículo, donde la Septuaginta escribe también *exousia*, dice su límite: «*nadie tiene* shiltōn *sobre el día de la muerte*» (*wə-ʾén shiltōn bə-yōm ha-māwèth* / וְאֵין שִׁלְטוֹן בְּיוֹם הַמָּוֶת), *Eclesiastés* 8:8.
 

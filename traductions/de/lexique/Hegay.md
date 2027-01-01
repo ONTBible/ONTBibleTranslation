@@ -31,3 +31,5 @@ Wenn ein Mädchen an der Reihe ist, zum König zu gehen, darf es mitnehmen, was 
 ## Source
 
 1896 · הֵגַי
+
+Nature : personne

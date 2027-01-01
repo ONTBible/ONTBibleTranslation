@@ -37,3 +37,5 @@ Zwei weitere Personen tragen ihn.
 — · בַּעֲנָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 1195 gehört ihnen allen.
+
+Nature : personne

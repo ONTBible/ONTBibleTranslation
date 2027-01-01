@@ -14,7 +14,7 @@ The Septuagint, the Greek translation of the Hebrew Bible, puts it most often fo
 
 ### Stealing a man
 
-Hebrew also says “steal” of a person who is carried off: the men of [[Yisraʾel|Yisřāʾél]] ask why those of [[Yehudah|Yəhūdāh]] have “stolen” the king (*2 Samuel* 19:42).
+Hebrew also says “steal” of a person who is carried off: the men of [[Yisraʾel|YisřāʾÉl]] ask why those of [[Yehudah|Yəhūdāh]] have “stolen” the king (*2 Samuel* 19:42).
 
 In *Matthew*, the thing to be stolen is a dead man. Chief **kohănīm** and [[Farisaioi|Pəřūshīm]] fear that the disciples will come to *kleptein* the body (*Matthew* 27:64). Afterwards, the chief **kohănīm** pay soldiers to say that it did happen, at night, while they were asleep (*Matthew* 28:13).
 

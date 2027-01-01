@@ -15,7 +15,7 @@
 
 En el desierto, dos hombres pelean en el campamento. Uno de ellos, cuyo padre es de [[Mitsrayim|Mitsřayim]], pronuncia el **shém** de **YHWH**, su nombre, y maldice. Lo llevan ante [[Mosheh|Moshèh]].
 
-El texto no dice cómo se llama. Nombra a su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], «*hija de Divřī, de la tribu de [[Dan|Dān]]*» (*Levítico* 24:11). A Divřī solo se lo conoce por este versículo. Sirve para situar a la familia, ya que el padre del culpable no tiene tribu en [[Yisraʾel|Yisřāʾél]].
+El texto no dice cómo se llama. Nombra a su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], «*hija de Divřī, de la tribu de [[Dan|Dān]]*» (*Levítico* 24:11). A Divřī solo se lo conoce por este versículo. Sirve para situar a la familia, ya que el padre del culpable no tiene tribu en [[Yisraʾel|YisřāʾÉl]].
 
 ## Ver también
 
@@ -30,3 +30,5 @@ Su hija: [[Shelomit-fille-de-Divri|Shəlomīth]].
 ## Source
 
 1704 · דִּבְרִי
+
+Nature : personne

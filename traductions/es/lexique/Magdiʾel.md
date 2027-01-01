@@ -1,4 +1,4 @@
-# Magdīʾél
+# MagdīʾÉl
 
 ## Pronunciación
 
@@ -8,13 +8,13 @@
 
 ## El **Shém**
 
-(*Magdīʾél* / מַגְדִּיאֵל). El nombre significa quizá «cosa preciosa de **ʾÉl**».
+(*MagdīʾÉl* / מַגְדִּיאֵל). El nombre significa quizá «cosa preciosa de **ʾÉl**».
 
 ## Un nombre con ʾÉl en ʾĔdōm
 
-Magdīʾél es *ʾallūf*, jefe de clan. Viene en décimo lugar en la lista que cierra *Génesis* 36, justo antes de [[ʿIram|ʿĪřām]] (*Génesis* 36:43). *1 Crónicas* 1:54 lo nombra en el mismo lugar.
+MagdīʾÉl es *ʾallūf*, jefe de clan. Viene en décimo lugar en la lista que cierra *Génesis* 36, justo antes de [[ʿIram|ʿĪřām]] (*Génesis* 36:43). *1 Crónicas* 1:54 lo nombra en el mismo lugar.
 
-Entre los once jefes de esta lista, es el único cuyo nombre lleva **ʾÉl**. En la familia de [[ʿEsaw|ʿÉsāw]], uno de los hijos, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], tiene también un nombre que termina así. La Biblia no dice de qué hijo de [[ʿEsaw|ʿÉsāw]] descendía Magdīʾél.
+Entre los once jefes de esta lista, es el único cuyo nombre lleva **ʾÉl**. En la familia de [[ʿEsaw|ʿÉsāw]], uno de los hijos, [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]], tiene también un nombre que termina así. La Biblia no dice de qué hijo de [[ʿEsaw|ʿÉsāw]] descendía MagdīʾÉl.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Entre los once jefes de esta lista, es el único cuyo nombre lleva **ʾÉl**. En
 ## Source
 
 4025 · מַגְדִּיאֵל
+
+Nature : personne

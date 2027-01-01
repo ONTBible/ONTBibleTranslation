@@ -26,3 +26,5 @@
 ## Source
 
 6514 · פְּרוּדָא
+
+Nature : personne

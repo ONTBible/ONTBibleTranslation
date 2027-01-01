@@ -36,7 +36,7 @@ Für [[Qayin]] ist es noch härter: „*wenn du der **ʾădāmāh** ==dienst==, 
 
 ## Den Herrn wechseln
 
-Das Buch *Exodus* dreht sich ganz um dieses Wort. [[Mitsrayim|Mitsřayim]] lässt die Söhne von [[Yisraʾel|Yisřāʾél]] „*mit Härte*“ dienen (1:13). Und was [[Mosheh|Moshèh]] von [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] verlangt, immer und immer wieder, passt in einen Satz: „*lass mein Volk ziehen, dass sie mir in der Wüste ==dienen==*“ (7:16).
+Das Buch *Exodus* dreht sich ganz um dieses Wort. [[Mitsrayim|Mitsřayim]] lässt die Söhne von [[Yisraʾel|YisřāʾÉl]] „*mit Härte*“ dienen (1:13). Und was [[Mosheh|Moshèh]] von [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] verlangt, immer und immer wieder, passt in einen Satz: „*lass mein Volk ziehen, dass sie mir in der Wüste ==dienen==*“ (7:16).
 
 Hier kommt uns ein deutsches Wort zu Hilfe: „Gottesdienst“. Heute denkt man dabei an eine Feier mit fester Uhrzeit. Aber „Dienst“ steckt noch darin, und Dienst hat auch, wer nachts im Krankenhaus arbeitet. Im *Exodus* liegen beide Seiten ganz offen. Dieselben Menschen, die dem König dienen, sollen **YHWH** dienen, in der Wüste.
 

@@ -39,3 +39,5 @@
 ## Source
 
 847 · אֶשְׁתָּאֹל
+
+Nature : lieu

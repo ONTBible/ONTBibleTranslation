@@ -17,7 +17,7 @@ Es kommt darauf an, dass ==keine Menschen da sind==. Gras darf dort wachsen: An 
 
 ### Der midbāř
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht im Hebräischen (*midbāř* / מִדְבָּר | *erēmos* / ἔρημος) an 230 von 296 Stellen. Und *midbāř* wird fast immer zu *erēmos*. Das ist das Land, durch das [[Yisraʾel|Yisřāʾél]] gezogen ist, als es [[Mitsrayim|Mitsřayim]] verließ. „*Unsere Väter haben das Manna gegessen in der* erēmō“ (*Johannes* 6:31); die meisten von ihnen sind dort gefallen (*1. Korinther* 10:5).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht im Hebräischen (*midbāř* / מִדְבָּר | *erēmos* / ἔρημος) an 230 von 296 Stellen. Und *midbāř* wird fast immer zu *erēmos*. Das ist das Land, durch das [[Yisraʾel|YisřāʾÉl]] gezogen ist, als es [[Mitsrayim|Mitsřayim]] verließ. „*Unsere Väter haben das Manna gegessen in der* erēmō“ (*Johannes* 6:31); die meisten von ihnen sind dort gefallen (*1. Korinther* 10:5).
 
 Dort hört man „*die Stimme von einem, der ruft in der* erēmō“ (*Markus* 1:3). Das Hebräische von *Jesaja* 40:3 kann man auch anders abteilen: Eine Stimme ruft, und im *midbāř* soll man den Weg frei machen.
 

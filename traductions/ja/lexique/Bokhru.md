@@ -22,7 +22,7 @@ Bokhřū（ボッㇹルー）は[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）
 
 家：父[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）。
 
-兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|Shəʿařyāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
+兄弟：[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]]（ʿアㇲ゙リーʿカーㇺ）、[[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Sheʿaryah|ShəʿařYāh]]（シェ˘ʿアㇽヤー）、[[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh]]（ʿオヴァㇳ゙ヤー）、[[Ḥanan-fils-d-ʾAtsel|Ḥānān]]（ʿハーナーン）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@ Bokhřū（ボッㇹルー）は[[ʾAtsel|ʾĀtsél]]（アーツェーㇽ゚）
 ## Source
 
 1074 · בֹּכְרוּ
+
+Nature : personne

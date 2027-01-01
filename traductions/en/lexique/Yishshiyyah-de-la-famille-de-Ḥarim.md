@@ -1,4 +1,4 @@
-# Yishshiyyāh of the family of Ḥāřim
+# YishshiYYāh of the family of Ḥāřim
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
+(*YishshiYYāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
 
 ## The second of Ḥāřim
 
-Yishshiyyāh follows [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] in the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Ezra* 10:31). This family was small at the first return from [[Bavel|Bāvèl]]: 320 men (*Ezra* 2:32). Yet eight of its men married foreign women, as many as in the large family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Long before him, a man of the same name had joined [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]], when [[Dawid|Dāwid]] was fleeing from [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 12:1-7).
+YishshiYYāh follows [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] in the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Ezra* 10:31). This family was small at the first return from [[Bavel|Bāvèl]]: 320 men (*Ezra* 2:32). Yet eight of its men married foreign women, as many as in the large family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Long before him, a man of the same name had joined [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]], when [[Dawid|Dāwid]] was fleeing from [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 12:1-7).
 
 ## The same name
 
 Three other people bear it.
 
-- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, son of Yizřaḥyāh]]
-- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, son of Řəḥavyāh]]
-- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, son of ʿUzzīʾél]]
+- [[Yishshiyyah-fils-de-Yizraḥyah|YishshiYYāh, son of YizřaḥYāh]]
+- [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh, son of ŘəḥavYāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh, son of ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Three other people bear it.
 — · יִשִּׁיָּה
 
 Several people bear this name; the number 3449 belongs to all of them.
+
+Nature : personne

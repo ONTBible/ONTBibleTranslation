@@ -34,3 +34,5 @@
 ## Source
 
 700 · אֲרֻבּוֹת
+
+Nature : lieu

@@ -10,7 +10,7 @@
 
 Dort legt man die Kranken hin, auf Betten und Matten, damit, wenn [[Kefaʾ|Kéfāʾ]] vorbeikommt, „*wenigstens der Schatten auf einen von ihnen fällt*“ (*Apostelgeschichte* 5:15). Dorthin sollen Gesandte hinausgehen, die man schlecht aufgenommen hat, und sagen, dass sie sogar den Staub der Stadt abschütteln (*Lukas* 10:10 und *Lukas* 10:11).
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 20 von 25 verglichenen Stellen für (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), die Straße oder den Platz. ==Auch das Hebräische hat sie nach ihrer Breite benannt.== Bei [[Zekharyah-le-naviʾ|Zəkhařyāh]] verspricht **YHWH**, dass die Plätze von [[Yerushalayim|Yəřūshālayim]] „*sich mit Jungen und Mädchen füllen, die spielen*“ (*Sacharja* 8:5).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es an 20 von 25 verglichenen Stellen für (*řəḥov* / רְחֹב | *plateia* / πλατεῖα), die Straße oder den Platz. ==Auch das Hebräische hat sie nach ihrer Breite benannt.== Bei [[Zekharyah-le-naviʾ|ZəkhařYāh]] verspricht **YHWH**, dass die Plätze von [[Yerushalayim|Yəřūshālayim]] „*sich mit Jungen und Mädchen füllen, die spielen*“ (*Sacharja* 8:5).
 
 Die letzte Stadt der *Offenbarung* hat eine *plateia*, in der Einzahl. Sie ist aus reinem Gold, „*wie durchsichtiges Glas*“ (*Offenbarung* 21:21).
 

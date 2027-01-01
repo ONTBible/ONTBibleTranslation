@@ -24,7 +24,7 @@ Die Skuthai sind Reiter, die aus Zentralasien kamen. Sie lebten in den Ebenen n�
 
 Herodot, ein griechischer Autor, erzählt schreckliche Dinge über sie. Es ist der Blick eines Fremden. Ihre Gräber zeigen eine andere Seite: Waffen, Pferdegeschirr und Goldschmuck voller Tierfiguren.
 
-Als der Brief geschrieben wird, ist ihre Macht längst vergangen. Im Land von [[Yisraʾel|Yisřāʾél]] nannte man [[Bet-Sheʾan|Béth Shəʾān]] auf Griechisch *Skuthopolis*, „die Stadt der Skuthai“. Man hat vermutet, dass sich eine ihrer Scharen dort niedergelassen hatte.
+Als der Brief geschrieben wird, ist ihre Macht längst vergangen. Im Land von [[Yisraʾel|YisřāʾÉl]] nannte man [[Bet-Sheʾan|Béth Shəʾān]] auf Griechisch *Skuthopolis*, „die Stadt der Skuthai“. Man hat vermutet, dass sich eine ihrer Scharen dort niedergelassen hatte.
 
 ## Siehe auch
 
@@ -39,3 +39,5 @@ Die mit ihnen genannt werden: [[Hellenes|Hellēnes]] und [[Ioudaioi|Yəhūdīm]]
 ## Source
 
 G4658 · Σκύθης
+
+Nature : peuple

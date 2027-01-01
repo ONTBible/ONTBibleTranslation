@@ -26,3 +26,5 @@
 ## Source
 
 5618 · סוֹפֶרֶת
+
+Nature : personne

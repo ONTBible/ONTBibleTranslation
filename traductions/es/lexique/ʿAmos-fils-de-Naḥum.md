@@ -26,7 +26,7 @@ Aquí los dos nombres van otra vez seguidos: ʿĀmōs, hijo de [[Naḥum-fils-d-
 
 Su casa: [[Naḥum-fils-d-Esli|Naḥūm]], su padre.
 
-Su hijo: [[Mattityah-fils-de-ʿAmos|Mattithyāh]].
+Su hijo: [[Mattityah-fils-de-ʿAmos|MattithYāh]].
 
 ## El mismo nombre
 
@@ -46,3 +46,5 @@ Otra persona lo lleva.
 G301 · Ἀμώς
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

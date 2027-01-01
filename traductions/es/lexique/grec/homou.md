@@ -11,7 +11,7 @@
 
 Dos hombres corren hacia una tumba. «*Corrían los dos* homou; *y el otro discípulo se adelantó corriendo, más rápido que* [[Kefaʾ|Kéfāʾ]]» (*Juan* 20:4). Salieron uno al lado del otro y no llegan al mismo tiempo. El adverbio (*homou* / ὁμοῦ) significa «juntos», y ante todo ==en el mismo lugar==. Viene de *homos*, «el mismo».
 
-Es un lugar, en efecto, lo que indica a la orilla del lago, donde [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] y otros «*estaban* homou» (*Juan* 21:2). Lo mismo el día de Pentecostés: «*estaban todos* homou *en el mismo lugar*» (*Hechos de los Apóstoles* 2:1).
+Es un lugar, en efecto, lo que indica a la orilla del lago, donde [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] y otros «*estaban* homou» (*Juan* 21:2). Lo mismo el día de Pentecostés: «*estaban todos* homou *en el mismo lugar*» (*Hechos de los Apóstoles* 2:1).
 
 También puede dejar el lugar de lado. Un proverbio separa al que siembra y al que cosecha. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] los reúne: «*para que el que siembra se alegre* homou, *y el que cosecha*» (*Juan* 4:36).
 

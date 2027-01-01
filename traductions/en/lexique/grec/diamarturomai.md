@@ -13,7 +13,7 @@
 
 A man who has been wronged calls on gods and human beings as his witnesses: that is the Greek use of (*diamarturomai* / διαμαρτύρομαι). The verb has the witness inside it, *martus*. It means something solemn, said in front of someone who will be able to confirm it.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 22 of the 30 uses compared stand for a single verb, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), to bear witness. [[Mosheh|Moshèh]] uses it in front of [[Yisraʾel|Yisřāʾél]]: “*Today I call as witnesses against you the* **shāmayim** *and the* **ʾèřèts**” (*Deuteronomy* 4:26). ==It is a warning, and it is binding.==
+In the Septuagint, the Greek translation of the Hebrew Bible, 22 of the 30 uses compared stand for a single verb, (*ʿūd* / עוּד | *diamarturomai* / διαμαρτύρομαι), to bear witness. [[Mosheh|Moshèh]] uses it in front of [[Yisraʾel|YisřāʾÉl]]: “*Today I call as witnesses against you the* **shāmayim** *and the* **ʾèřèts**” (*Deuteronomy* 4:26). ==It is a warning, and it is binding.==
 
 ### To warn
 

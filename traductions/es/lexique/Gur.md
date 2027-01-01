@@ -43,3 +43,5 @@ El libro solo nos ha llegado en eslavo antiguo. No se conoce el nombre que el r�
 — · *(ningún testigo hebreo)*
 
 El nombre solo nos llega por el eslavo eclesiástico, a través de un griego perdido. No hay ninguna forma hebrea atestiguada, y no se le puede atribuir ningún número.
+
+Nature : lieu

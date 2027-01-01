@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, hijo de Ḥètsřōn
+# YəřaḥməʾÉl, hijo de Ḥètsřōn
 
 ## Pronunciación
 
@@ -11,21 +11,21 @@
 
 ## El **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga compasión». **ʾÉl** es el nombre de Dios en singular.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga compasión». **ʾÉl** es el nombre de Dios en singular.
 
 ## El primogénito
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], tiene tres hijos nombrados juntos: Yəřaḥməʾél, [[Ram-fils-de-Ḥetsron|Řām]] y [[Kalev-fils-de-Ḥetsron|Kəlūvay]], que es otro nombre de [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Crónicas* 2:9). Yəřaḥməʾél es el primogénito. Sin embargo, es de [[Ram-fils-de-Ḥetsron|Řām]], su hermano, de quien desciende [[Dawid|Dāwid]].
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], tiene tres hijos nombrados juntos: YəřaḥməʾÉl, [[Ram-fils-de-Ḥetsron|Řām]] y [[Kalev-fils-de-Ḥetsron|Kəlūvay]], que es otro nombre de [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Crónicas* 2:9). YəřaḥməʾÉl es el primogénito. Sin embargo, es de [[Ram-fils-de-Ḥetsron|Řām]], su hermano, de quien desciende [[Dawid|Dāwid]].
 
-El primogénito tiene dos mujeres. La primera le da cinco hijos, y su nombre no se dice claramente. La otra se llama [[ʿAtarah|ʿĂtāřāh]]. El texto sigue a sus hijos durante varias generaciones. Anota incluso a los que mueren sin hijos. Luego cierra la lista: «*Esos fueron los hijos de Yəřaḥməʾél*» (*1 Crónicas* 2:33).
+El primogénito tiene dos mujeres. La primera le da cinco hijos, y su nombre no se dice claramente. La otra se llama [[ʿAtarah|ʿĂtāřāh]]. El texto sigue a sus hijos durante varias generaciones. Anota incluso a los que mueren sin hijos. Luego cierra la lista: «*Esos fueron los hijos de YəřaḥməʾÉl*» (*1 Crónicas* 2:33).
 
 ## Unas aldeas en el mediodía
 
 En tiempos de [[Dawid|Dāwid]], este nombre es el de un clan. Ocupa unas aldeas en el mediodía de la tierra de [[Yehudah|Yəhūdāh]].
 
-[[Dawid|Dāwid]] vive entonces entre los [[Pelishtim|Pəlishtīm]], al servicio de [[ʾAkhish|ʾĀkhīsh]]. Este le pregunta adónde ha ido a saquear. [[Dawid|Dāwid]] responde: donde la gente de [[Yehudah|Yəhūdāh]], donde los de Yəřaḥməʾél, donde los [[Qeni|Qénī]] (*1 Samuel* 27:10). ==Es una mentira.== En realidad atacaba a otros pueblos, y no dejaba a nadie con vida para contarlo.
+[[Dawid|Dāwid]] vive entonces entre los [[Pelishtim|Pəlishtīm]], al servicio de [[ʾAkhish|ʾĀkhīsh]]. Este le pregunta adónde ha ido a saquear. [[Dawid|Dāwid]] responde: donde la gente de [[Yehudah|Yəhūdāh]], donde los de YəřaḥməʾÉl, donde los [[Qeni|Qénī]] (*1 Samuel* 27:10). ==Es una mentira.== En realidad atacaba a otros pueblos, y no dejaba a nadie con vida para contarlo.
 
-Más tarde, envía una parte de su botín «*a los de las ciudades de Yəřaḥməʾél*» (*1 Samuel* 30:29). Los trata como amigos.
+Más tarde, envía una parte de su botín «*a los de las ciudades de YəřaḥməʾÉl*» (*1 Samuel* 30:29). Los trata como amigos.
 
 ## Ver también
 
@@ -35,14 +35,14 @@ Sus hermanos: [[Ram-fils-de-Ḥetsron|Řām]], [[Kalev-fils-de-Ḥetsron|Kālév
 
 Su **ʾishshāh**: [[ʿAtarah|ʿĂtāřāh]].
 
-Sus hijos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] y [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Sus hijos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] y [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél, hijo de Qīsh]]
-- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél, hijo del mèlèkh]]
+- [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl, hijo de Qīsh]]
+- [[Yeraḥmeʾel-fils-du-melekh|YəřaḥməʾÉl, hijo del mèlèkh]]
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Otras dos personas lo llevan.
 — · יְרַחְמְאֵל
 
 Varias personas llevan este nombre; el número 3396 es el de todas ellas.
+
+Nature : personne · peuple

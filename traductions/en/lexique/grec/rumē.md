@@ -11,7 +11,7 @@
 
 In older Greek, it is a rush: the charge of soldiers, the beating of wings, the blood racing in the veins. Later, the same word (*rumē* / ῥύμη) names a street, an alley, a lane in a camp. The dictionaries give both meanings without explaining how one led to the other.
 
-Here, there are only streets. In [[Dammeseq|Dammèsèq]], the Lord sends [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] into “*the* rumē *called Straight*” (*Acts of the Apostles* 9:11). When the iron gate opens in front of [[Kefaʾ|Kéfāʾ]], he and the **malʾākh** go forward by a single *rumē*, and the **malʾākh** leaves him (*Acts of the Apostles* 12:10).
+Here, there are only streets. In [[Dammeseq|Dammèsèq]], the Lord sends [[Ḥananyah-de-Dammaseq|ḤănanYāh]] into “*the* rumē *called Straight*” (*Acts of the Apostles* 9:11). When the iron gate opens in front of [[Kefaʾ|Kéfāʾ]], he and the **malʾākh** go forward by a single *rumē*, and the **malʾākh** leaves him (*Acts of the Apostles* 12:10).
 
 In a parable, a master whose guests do not come says to his servant: “*Go out quickly into the squares and the* rumas *of the city*” (*Luke* 14:21). So after the squares come the narrow passages. From there the servant is to bring back the poor, the crippled, the blind and the lame.
 

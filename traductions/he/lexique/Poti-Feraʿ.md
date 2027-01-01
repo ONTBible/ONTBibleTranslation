@@ -36,3 +36,5 @@
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

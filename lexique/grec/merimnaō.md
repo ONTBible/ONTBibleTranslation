@@ -22,7 +22,7 @@ Le grec ne réserve pas ce verbe à l'inquiétude. On l'emploie pour l'homme qui
 
 ### À qui l'on pense
 
-Dans une page sur le mariage, le verbe revient quatre fois. L'homme sans épouse « *se soucie des affaires du Seigneur* » (*1 Corinthiens* 7:32) ; l'homme marié, de celles du monde et de plaire à son **ʾishshāh**.
+Dans une page sur le mariage, le verbe revient quatre fois. L'homme sans épouse « *se soucie des affaires du Seigneur* » (*1 Corinthiens* 7:32) ; l'homme marié, de celles du monde et de plaire à sa **ʾishshāh**.
 
 ## D'où nous le savons
 

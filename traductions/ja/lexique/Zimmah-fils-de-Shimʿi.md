@@ -21,7 +21,7 @@
 
 家：父[[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]（シㇺʿイー）。
 
-兄弟かもしれない人：[[Shelomot-fils-de-Shimʿi|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）、[[Ḥaziʾel|Ḥăzīʾél]]（ʿハ˘ズィーエーㇽ゚）、[[Haran-fils-de-Shimʿi|Hāřān]]（ハーラーン）。
+兄弟かもしれない人：[[Shelomot-fils-de-Shimʿi|Shəlomōth]]（シェ˘ロ゚モーㇲ゚）、[[Ḥaziʾel|ḤăzīʾÉl]]（ʿハ˘ズィーエーㇽ゚）、[[Haran-fils-de-Shimʿi|Hāřān]]（ハーラーン）。
 
 息子：[[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]]（ヨーアーʿㇵ）。
 
@@ -42,3 +42,5 @@
 — · זִמָּה
 
 この名を持つ人は何人もいます。2155番は、その全員に共通の番号です。
+
+Nature : personne

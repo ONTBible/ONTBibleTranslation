@@ -22,7 +22,7 @@ Midyān（ミㇳ゙ヤーン）は、[[ʾAvraham|ʾAvřāhām]]（アヴラー�
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（ヨーセーㇷ）が穴の底にいるとき、Midyān（ミㇳ゙ヤーン）の商人たちが通りかかります（*創世記* 37:28）。もっと後、[[Mosheh|Moshèh]]（モシェ）は[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]（パㇽʿオ）から逃げて、「*Midyān（ミㇳ゙ヤーン）の地*」の井戸のそばで足を止めます（*出エジプト記* 2:15）。この地の**kohén**（コヘーン）には七人の娘がいて、その一人が[[Mosheh|Moshèh]]（モシェ）の**ʾishshāh**（イッシャー）になります。
 
-[[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）の時代、この同じ民は、畑に種がまかれるとすぐ、[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）に攻めて来ます（*士師記* 6:3）。==一覧によれば、この人々はみな、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の息子の一人から出ているのです。==
+[[Gidʿon|Gidʿōn]]（ギㇳ゙ʿオーン）の時代、この同じ民は、畑に種がまかれるとすぐ、[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）に攻めて来ます（*士師記* 6:3）。==一覧によれば、この人々はみな、[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の息子の一人から出ているのです。==
 
 ## ギリシア語で
 
@@ -36,7 +36,7 @@ Midyān（ミㇳ゙ヤーン）は、[[ʾAvraham|ʾAvřāhām]]（アヴラー�
 
 両親：父[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）、母[[Qeturah|Qətūřāh]]（ʿケ˘トゥーラー）。
 
-兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Yishbaq|Yishbāq]]（イィㇱバーʿㇰ）、[[Shuaḥ|Shūaḥ]]（シューァʿㇵ）。
+兄弟：[[Yishmaʿeʾl|YishmāʿÉʾl]]（イィㇱマーʿエーʾㇽ゚）、[[Yitsḥaq|Yitsḥāq]]（イィツʿハーʿㇰ）、[[Zimran|Zimřān]]（ズィㇺラーン）、[[Yoqshan|Yoqshān]]（ヨʿㇰシャーン）、[[Medan|Mədān]]（メ˘ダーン）、[[Yishbaq|Yishbāq]]（イィㇱバーʿㇰ）、[[Shuaḥ|Shūaḥ]]（シューァʿㇵ）。
 
 子ども：[[ʿEfah-fils-de-Midyan|ʿÉfāh]]（ʿエーファー）、[[ʿEfer-fils-de-Midyan|ʿÉfèř]]（ʿエーフェㇽ）、[[Ḥanokh-fils-de-Midyan|Ḥănokh]]（ʿハ˘ノッㇹ）、[[ʾAvidaʿ|ʾĂvīdāʿ]]（ア˘ヴィーダーʿァ）、[[ʾEldaʿah|ʾÈldāʿāh]]（エㇽ゚ダーʿアー）。
 
@@ -53,3 +53,5 @@ Midyān（ミㇳ゙ヤーン）は、[[ʾAvraham|ʾAvřāhām]]（アヴラー�
 G3099 · Μαδιάμ
 
 4080番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne · peuple · lieu

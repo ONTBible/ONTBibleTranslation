@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · יוֹעָשׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 3135 gehört ihnen allen.
+
+Nature : personne

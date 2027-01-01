@@ -18,7 +18,7 @@
 
 家人：父亲 [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（约¯纳¯撒¯恩）。
 
-兄弟：[[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°）、[[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]]（亚˘扎尔埃勒）、[[Milalay|Milălay]]（米拉˘拉伊）、[[Maʿay|Māʿay]]（玛¯亚伊）、[[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]]（讷撒恩埃勒）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（耶胡¯达¯°）和 [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（海˘纳¯尼¯）。
+兄弟：[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（泽桦尔雅¯°）、[[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]]（舍玛鄂雅¯°）、[[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]]（亚˘扎尔埃勒）、[[Milalay|Milălay]]（米拉˘拉伊）、[[Maʿay|Māʿay]]（玛¯亚伊）、[[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]]（讷撒恩埃勒）、[[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]]（耶胡¯达¯°）和 [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]]（海˘纳¯尼¯）。
 
 ## 我们从哪里知道
 
@@ -29,3 +29,5 @@
 ## Source
 
 1562 · גִּלֲלַי
+
+Nature : personne

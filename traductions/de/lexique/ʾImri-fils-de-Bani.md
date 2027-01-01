@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · אִמְרִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 566 gehört ihnen allen.
+
+Nature : personne

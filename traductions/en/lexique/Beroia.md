@@ -33,3 +33,5 @@ Its man: [[Sopatros|Sōpatros]]. Its country: [[Makedonia]]. The city before: [[
 ## Source
 
 G960 · Βέροια
+
+Nature : lieu

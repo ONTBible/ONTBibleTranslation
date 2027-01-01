@@ -23,3 +23,5 @@ La lista de los servidores del templo que volvieron de [[Bavel|Bāvèl]] cuenta 
 ## Source
 
 8547 · תָּמַח
+
+Nature : personne

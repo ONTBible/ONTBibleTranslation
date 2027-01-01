@@ -12,7 +12,7 @@
 
 Unos soldados temen que sus prisioneros se escapen a nado. «*La* boulē *de los soldados fue matar a los prisioneros*» (*Hechos de los Apóstoles* 27:42). La (*boulē* / βουλή) es lo que se ha decidido después de pensarlo: un plan, una resolución. Antes de eso, es el consejo que se da o que se celebra. En [[Athenai|Athēnai]] era también el nombre del Consejo mismo, con sus quinientos miembros.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] emplea la palabra para los compañeros de [[Kefaʾ|Kéfāʾ]]: «*si esta* boulē *o esta obra viene de los hombres, será destruida*» (*Hechos de los Apóstoles* 5:38). Y [[Shaʾul-de-Tarsos|Shāʾūl]] anuncia que el Señor hará visibles «*las* boulai *de los* **lév**» (*1 Corintios* 4:5).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] emplea la palabra para los compañeros de [[Kefaʾ|Kéfāʾ]]: «*si esta* boulē *o esta obra viene de los hombres, será destruida*» (*Hechos de los Apóstoles* 5:38). Y [[Shaʾul-de-Tarsos|Shāʾūl]] anuncia que el Señor hará visibles «*las* boulai *de los* **lév**» (*1 Corintios* 4:5).
 
 ### La palabra de la *ʿétsāh*
 

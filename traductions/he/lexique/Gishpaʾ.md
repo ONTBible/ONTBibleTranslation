@@ -25,3 +25,5 @@
 ## Source
 
 1658 · גִּשְׁפָּא
+
+Nature : personne

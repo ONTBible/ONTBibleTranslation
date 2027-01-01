@@ -23,7 +23,7 @@ Die Mehrzahl meint auch die ganze Dauer: „*Ich bin bei euch alle* hēmeras“,
 
 ### Der Tag, der kommt
 
-[[Yoʾel|Yōʾél]] kündigte den *yōm* von **YHWH** an, „*groß und furchterregend*“ (*Joel* 3:4 (2:31)). Die Briefe nehmen diese Erwartung auf. Sie sprechen vom „*Tag des Zorns*“ (*Römer* 2:5), von der „hēmera *unseres Herrn* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]“ (*2. Korinther* 1:14) oder einfach von der „*hēmera*“. ==An jenem Tag wird geurteilt.==
+[[Yoʾel|YōʾÉl]] kündigte den *yōm* von **YHWH** an, „*groß und furchterregend*“ (*Joel* 3:4 (2:31)). Die Briefe nehmen diese Erwartung auf. Sie sprechen vom „*Tag des Zorns*“ (*Römer* 2:5), von der „hēmera *unseres Herrn* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]“ (*2. Korinther* 1:14) oder einfach von der „*hēmera*“. ==An jenem Tag wird geurteilt.==
 
 Daher kommt ein erstaunlicher Ausdruck. [[Shaʾul-de-Tarsos|Shāʾūl]] macht sich wenig daraus, „*von einer menschlichen* hēmeras“ geprüft zu werden (*1. Korinther* 4:3): Er meint ein Gericht von Menschen.
 

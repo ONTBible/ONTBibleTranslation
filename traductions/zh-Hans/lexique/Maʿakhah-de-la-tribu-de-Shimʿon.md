@@ -14,11 +14,11 @@
 
 ## 是父亲，还是母亲？
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的首领名叫 [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]（舍法特雅¯胡¯），“*Maʿăkhāh（玛亚˘桦¯°）的儿子*”（*历代志上* 27:16）。这份名单里，每个首领都和父亲一起写出。所以人们认为 Maʿăkhāh（玛亚˘桦¯°）是男人。但是也有几个女人叫这个名字，其中有 [[Dawid|Dāwid]]（达¯威德）的一位妻子，[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）的母亲（*撒母耳记下* 3:3）。这一节没有给出别的细节。
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派的首领名叫 [[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]]（舍法特雅¯胡¯），“*Maʿăkhāh（玛亚˘桦¯°）的儿子*”（*历代志上* 27:16）。这份名单里，每个首领都和父亲一起写出。所以人们认为 Maʿăkhāh（玛亚˘桦¯°）是男人。但是也有几个女人叫这个名字，其中有 [[Dawid|Dāwid]]（达¯威德）的一位妻子，[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）的母亲（*撒母耳记下* 3:3）。这一节没有给出别的细节。
 
 ## 另见
 
-儿子：[[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]]（舍法特雅¯胡¯）。
+儿子：[[Shefatyahu-fils-de-Maʿakhah|ShəfatYāhū]]（舍法特雅¯胡¯）。
 
 ## 同名的人
 
@@ -28,7 +28,7 @@
 - [[Maʿakhah-enfant-de-Naḥor|Maʿăkhāh（玛亚˘桦¯°），Nāḥōř（纳¯豁¯尔）的孩子]]
 - [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh（玛亚˘桦¯°），Givʿōn（吉弗俄¯恩）之父的妻子]]
 - [[Maʿakhah-fille-de-Talmay|Maʿăkhāh（玛亚˘桦¯°），Talmay（塔勒玛伊）的女儿]]
-- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviyyāh（阿˘维伊雅¯°）的母亲]]
+- [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh（玛亚˘桦¯°），ʾĂviYYāh（阿˘维伊雅¯°）的母亲]]
 - [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh（玛亚˘桦¯°），Ḥānān（海¯纳¯恩）的父亲或母亲]]
 - [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh（玛亚˘桦¯°），Mākhīř（玛¯辉¯尔）的 ʾishshāh（以什沙¯°）]]
 
@@ -44,3 +44,5 @@
 — · מַעֲכָה
 
 叫这个名字的不止一个人；编号 4601 是他们共用的。
+
+Nature : personne

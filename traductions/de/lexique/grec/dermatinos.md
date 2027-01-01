@@ -13,7 +13,7 @@ Ein Gewand, ein Gürtel, die Riemen, die die Ruder halten: Ist etwas aus Haut ge
 
 Beide Stellen beschreiben denselben Gürtel, den von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]: Er trägt ein Gewand aus Kamelhaar „*und einen* dermatinēn *Gürtel um die Hüften*“ (*Matthäus* 3:4; ebenso *Markus* 1:6).
 
-Noch jemand war daran zu erkennen. Boten beschreiben dem König den Mann, den sie getroffen haben: Haare und einen Gürtel aus (*ʿōř* / עוֹר), aus Haut, eng um seine Hüften. Der König antwortet sofort: „*Das ist* [[ʾEliyyahu|ʾÉliyyāhū]]“ (*2. Könige* 1:8). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt dieses *ʿōř* mit *dermatinos* wieder. Matthäus und Markus beschreiben [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] also mit ==den Worten aus dem Porträt von [[ʾEliyyahu|ʾÉliyyāhū]]==, ohne es an dieser Stelle zu sagen.
+Noch jemand war daran zu erkennen. Boten beschreiben dem König den Mann, den sie getroffen haben: Haare und einen Gürtel aus (*ʿōř* / עוֹר), aus Haut, eng um seine Hüften. Der König antwortet sofort: „*Das ist* [[ʾEliyyahu|ʾÉliYYāhū]]“ (*2. Könige* 1:8). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt dieses *ʿōř* mit *dermatinos* wieder. Matthäus und Markus beschreiben [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] also mit ==den Worten aus dem Porträt von [[ʾEliyyahu|ʾÉliYYāhū]]==, ohne es an dieser Stelle zu sagen.
 
 ## Woher wir das wissen
 

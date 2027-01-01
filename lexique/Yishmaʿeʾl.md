@@ -1,4 +1,4 @@
-# Yishmāʿéʾl, fils d'ʾAvřāhām
+# YishmāʿÉʾl, fils d'ʾAvřāhām
 
 ## Prononciation
 
@@ -14,17 +14,17 @@ De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. =
 
 ## Ce que le corpus en fait
 
-Le nom est prononcé par le **malʾākh**, dans le désert, à une [[Hāgāř]] en fuite : « *tu appelleras son **shém** Yishmāʿéʾl, car **YHWH** a entendu ton **ʿonī*** » (*Genèse* 16:11). Regardez ce que ça pose. [[Ḥawwāh]] choisissait elle-même le **shém** de [[Shet|Shéth]] (*Genèse* 4:25). Ici, le **shém** est choisi par ==l'envoyé==, et il l'explique par ==ce que **YHWH** a déjà fait==. Quand l'enfant naît, c'est [[ʾAvřām]] qui le prononce (*Genèse* 16:15).
+Le nom est prononcé par le **malʾākh**, dans le désert, à une [[Hāgāř]] en fuite : « *tu appelleras son **shém** YishmāʿÉʾl, car **YHWH** a entendu ton **ʿonī*** » (*Genèse* 16:11). Regardez ce que ça pose. [[Ḥawwāh]] choisissait elle-même le **shém** de [[Shet|Shéth]] (*Genèse* 4:25). Ici, le **shém** est choisi par ==l'envoyé==, et il l'explique par ==ce que **YHWH** a déjà fait==. Quand l'enfant naît, c'est [[ʾAvřām]] qui le prononce (*Genèse* 16:15).
 
 Et ce que **YHWH** a entendu, c'est ==le **ʿonī** d'une **shifḥāh** venue de [[Mitsřayim]]==, ce sous quoi elle ployait. Le texte ne dit pas qu'elle ait crié ni prié. Le **shém** garde donc, pour toujours, ==ce que personne d'autre n'avait écouté==.
 
-Le récit rejoue ce nom deux fois. [[ʾAvřāhām]] plaide pour lui, et **ʾĔlohīm** répond : « *et pour Yishmāʿéʾl, je t'ai entendu* » (*Genèse* 17:20). Puis l'enfant a soif dans le désert, et « **ʾĔlohīm** *entendit la voix du garçon* » (*Genèse* 21:17). ==Chaque fois, le verbe est celui de son **shém**.==
+Le récit rejoue ce nom deux fois. [[ʾAvřāhām]] plaide pour lui, et **ʾĔlohīm** répond : « *et pour YishmāʿÉʾl, je t'ai entendu* » (*Genèse* 17:20). Puis l'enfant a soif dans le désert, et « **ʾĔlohīm** *entendit la voix du garçon* » (*Genèse* 21:17). ==Chaque fois, le verbe est celui de son **shém**.==
 
 Le **malʾākh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==à la face de tous ses frères== (*Genèse* 16:12). L'onagre est l'âne sauvage du désert, celui que personne n'attelle. Le texte ne le condamne pas : il décrit une liberté rétive. « À la face de » laisse deux lectures ouvertes : en vis-à-vis, ou contre eux.
 
 [[ʾAvřāhām]] le circoncit à treize ans, le jour même où il l'est aussi (*Genèse* 17:25-26). Et c'est avec [[Yitsḥāq]] qu'il enterrera son père, dans la grotte de [[Makhpelah|Makhpélāh]] (*Genèse* 25:9). Les deux frères sont là, côte à côte.
 
-D'autres hommes porteront ce **shém**. L'un d'eux tue [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
+D'autres hommes porteront ce **shém**. L'un d'eux tue [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]], le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
 
 ## Voir aussi
 
@@ -36,11 +36,11 @@ Où il est nommé : près du puits de [[Beʾer-laḥai-roʾi|Bəʾéř laḥay �
 
 Cinq autres personnes le portent.
 
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl, fils d'ʾĀtsél]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl, fils de Nəthanyāh]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl, fils de Yəhōḥānān]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl, kohén de la famille de Pashḥūř]]
-- [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl, père de Zəvadyāhū]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl, fils d'ʾĀtsél]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl, fils de NəthanYāh]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl, fils de Yəhōḥānān]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl, kohén de la famille de Pashḥūř]]
+- [[Yishmaʿeʾl-pere-de-Zevadyahu|YishmāʿÉʾl, père de ZəvadYāhū]]
 
 ## D'où nous le savons
 
@@ -52,3 +52,5 @@ Cinq autres personnes le portent.
 — · יִשְׁמָעֵאל
 
 Plusieurs personnes portent ce nom ; le numéro 3458 est le leur à toutes.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## Ein Vater, der unangekündigt auftaucht
 
-Die Liste des Stammes [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] geht vom Vater zum Sohn voran. Plötzlich sagt sie: „*Und die Söhne von ʿUllāʾ: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] und [[Ritsyaʾ|Řitsyāʾ]]*“ (*1. Chronik* 7:39). Nur war von ʿUllāʾ bisher noch nie die Rede.
+Die Liste des Stammes [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] geht vom Vater zum Sohn voran. Plötzlich sagt sie: „*Und die Söhne von ʿUllāʾ: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] und [[Ritsyaʾ|Řitsyāʾ]]*“ (*1. Chronik* 7:39). Nur war von ʿUllāʾ bisher noch nie die Rede.
 
 Vielleicht ist sein Name weiter oben beim Abschreiben ausgefallen. Vielleicht ist es auch nur eine andere Schreibweise für einen Namen, der schon dasteht, zum Beispiel [[Shuʿal|Shūʿāl]] (*1. Chronik* 7:36). Der Text erlaubt keine Entscheidung.
 
@@ -23,7 +23,7 @@ Der nächste Vers spricht von all diesen Männern zusammen: Familienoberhäupter
 
 ## Siehe auch
 
-Die Söhne: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] und [[Ritsyaʾ|Řitsyāʾ]].
+Die Söhne: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]] und [[Ritsyaʾ|Řitsyāʾ]].
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Die Söhne: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], [[Ḥanniʾel-fils-de-Shuʿ
 ## Source
 
 5925 · עֻלָּא
+
+Nature : personne

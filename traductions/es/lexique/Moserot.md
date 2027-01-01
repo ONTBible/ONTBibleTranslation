@@ -39,3 +39,5 @@ El que muere allí: [[ʾAharon|ʾAhăřon]]. La montaña donde el otro relato si
 ## Source
 
 4149 · מֹסֵרוֹת
+
+Nature : lieu

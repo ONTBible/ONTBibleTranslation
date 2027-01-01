@@ -25,3 +25,5 @@ In the next verse, eight [[Lewi|Ləwiyyim]] call on the crowd to stand up. Five 
 ## Source
 
 3662 · כְּנָנִי
+
+Nature : personne

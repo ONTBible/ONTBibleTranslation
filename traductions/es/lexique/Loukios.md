@@ -29,3 +29,5 @@ En una carta, [[Shaʾul-de-Tarsos|Shāʾūl]] transmite el saludo de un Loukios,
 G3066 · Λούκιος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Λούκιος.
+
+Nature : personne

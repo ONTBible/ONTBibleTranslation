@@ -25,7 +25,7 @@ So it is said of people as well as of boxes and altars. A man looks at the woman
 
 ## The tallest of the family
 
-[[Shemuʾel|Shəmūʾél]] arrives at [[Yishai|Yishay]]'s house. He has come to find a king there. The eldest son walks in, and [[Shemuʾel|Shəmūʾél]] thinks: this is the one. **YHWH** stops him.
+[[Shemuʾel|ShəmūʾÉl]] arrives at [[Yishai|Yishay]]'s house. He has come to find a king there. The eldest son walks in, and [[Shemuʾel|ShəmūʾÉl]] thinks: this is the one. **YHWH** stops him.
 
 > “*Do not look at his appearance, nor at the height of his **qōmāh**, for I have rejected him. […] The **ʾādām** sees what appears to the eyes, and **YHWH** sees all the way to the **lévāv**.*”
 
@@ -37,7 +37,7 @@ The book uses the word a second time, and it is for that very king. [[Shaʾul-fi
 
 Hebrew has another word for height, **govah**. The two often meet, and sometimes do the same work. [[Golyat|Golyāth]] has a **govah** of six cubits and a span (*1 Samuel* 17:4). The verse about the eldest son even says, word for word, “*the high of his **qōmāh***”.
 
-The difference is on the inside. ==**Govah** can rise all the way to the **lév**==: “[[Ḥizqiyyahu|Yəḥizqiyyāhū]] *lowered himself, from the **govah** of his **lév***” (*2 Chronicles* 32:26). Then it means pride. The **qōmāh** remains a size. Even for the great cedar that is about to be cut down, the reproach is in the verb, which belongs to the family of **govah**: “*you raised yourself up in **qōmāh***” (*Ezekiel* 31:10).
+The difference is on the inside. ==**Govah** can rise all the way to the **lév**==: “[[Ḥizqiyyahu|YəḥizqiYYāhū]] *lowered himself, from the **govah** of his **lév***” (*2 Chronicles* 32:26). Then it means pride. The **qōmāh** remains a size. Even for the great cedar that is about to be cut down, the reproach is in the verb, which belongs to the family of **govah**: “*you raised yourself up in **qōmāh***” (*Ezekiel* 31:10).
 
 You can be tall without being haughty. ==**Qōmāh** is what you measure; **govah** is what can go to your head.==
 

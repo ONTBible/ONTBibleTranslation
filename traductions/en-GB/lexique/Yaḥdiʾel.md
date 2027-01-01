@@ -1,4 +1,4 @@
-# Yaḥdīʾél
+# YaḥdīʾÉl
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Yaḥdīʾél* / יַחְדִּיאֵל). The name means “**ʾÉl** gives joy”. **ʾÉl** is the name of God in the singular.
+(*YaḥdīʾÉl* / יַחְדִּיאֵל). The name means “**ʾÉl** gives joy”. **ʾÉl** is the name of God in the singular.
 
 ## The last of the seven leaders
 
-Yaḥdīʾél closes the list of the leaders of the half-tribe of [[Menashsheh|Mənashshèh]] that lives east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24). Right after his name come the compliments, for all seven: strong and well-known men.
+YaḥdīʾÉl closes the list of the leaders of the half-tribe of [[Menashsheh|Mənashshèh]] that lives east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24). Right after his name come the compliments, for all seven: strong and well-known men.
 
-What follows is less joyful than his name. The half-tribe is taken into exile by [[ʾAssur|ʾAshshūř]], as far as the river of [[Gozan|Gōzān]] (*1 Chronicles* 5:26). No one else is called Yaḥdīʾél in the Bible.
+What follows is less joyful than his name. The half-tribe is taken into exile by [[ʾAssur|ʾAshshūř]], as far as the river of [[Gozan|Gōzān]] (*1 Chronicles* 5:26). No one else is called YaḥdīʾÉl in the Bible.
 
 ## How we know this
 
@@ -25,3 +25,5 @@ What follows is less joyful than his name. The half-tribe is taken into exile by
 ## Source
 
 3164 · יַחְדִּיאֵל
+
+Nature : personne

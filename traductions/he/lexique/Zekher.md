@@ -32,3 +32,5 @@
 ## Source
 
 2144 · זֶכֶר
+
+Nature : personne

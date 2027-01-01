@@ -12,7 +12,7 @@
 
 En la plaza del mercado, el pregonero anuncia lo que está en venta: (*prokērussō* / προκηρύσσω). El verbo es el del heraldo, *kērussō*, reforzado con *pro*. Ese *pro* puede querer decir «delante de todos» o «de antemano».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cuenta en una sinagoga la venida de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y justo antes de ella pone a [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], «prokēruxantos, *ante la cara de su entrada, una* **təvīlāh** *de* metanoia *a todo el pueblo de* [[Yisraʾel|Yisřāʾél]]» (*Hechos de los Apóstoles* 13:24). Aquí van bien los dos sentidos: les habla a todos, y ==pasa el primero==.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cuenta en una sinagoga la venida de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y justo antes de ella pone a [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], «prokēruxantos, *ante la cara de su entrada, una* **təvīlāh** *de* metanoia *a todo el pueblo de* [[Yisraʾel|YisřāʾÉl]]» (*Hechos de los Apóstoles* 13:24). Aquí van bien los dos sentidos: les habla a todos, y ==pasa el primero==.
 
 ## Cómo lo sabemos
 

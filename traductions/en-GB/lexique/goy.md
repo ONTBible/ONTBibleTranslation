@@ -24,7 +24,7 @@ The text gives no total. Jewish tradition counts seventy, and the Mishnah speaks
 
 Where the word comes from, we do not know. Some have compared it with *géw*, the body: a people would be “a body”. Others are not convinced.
 
-## Yisřāʾél too is a gōy
+## YisřāʾÉl too is a gōy
 
 At Sinai, a whole people hears this: “*you shall be for me a kingdom of* **kohănīm** *and a* **gōy** *set apart*” (Exodus 19:6). ==To be a **gōy** is the ordinary way for people to exist together==, with descendants, a land and a name.
 
@@ -32,11 +32,11 @@ At Sinai, a whole people hears this: “*you shall be for me a kingdom of* **koh
 
 ## But most often, the others
 
-This does not make the word neutral everywhere. ==Most of the time, the **gōyim** are the peoples round about.== [[Yisraʾel|Yisřāʾél]] is more often called *ʿam*, the people of **YHWH**.
+This does not make the word neutral everywhere. ==Most of the time, the **gōyim** are the peoples round about.== [[Yisraʾel|YisřāʾÉl]] is more often called *ʿam*, the people of **YHWH**.
 
 These other peoples are sometimes enemies, and sometimes neighbours whose customs are not to be followed: “*do not defile yourselves by any of this, for it is by all this that the* **gōyim** *have defiled themselves*” (Leviticus 18:24). The line drawn there is about what people do and whom they serve.
 
-And the word can turn around. When [[Yisraʾel|Yisřāʾél]] goes astray, *Yəshaʿyāhū* cries: “*woe,* **gōy** *that misses its target*” (Isaiah 1:4).
+And the word can turn around. When [[Yisraʾel|YisřāʾÉl]] goes astray, *YəshaʿYāhū* cries: “*woe,* **gōy** *that misses its target*” (Isaiah 1:4).
 
 ## Why the ONT keeps the word
 
@@ -51,7 +51,7 @@ In the *Sefar Gibbaraya*, [[Gilgamesh]] stands among the **gibbarayaʾ** who are
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 561 times.
-- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under גּוֹי. They note that it ordinarily refers to non-Hebrew peoples, often idolatrous or hostile, and fairly rarely to Yisřāʾél.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under גּוֹי. They note that it ordinarily refers to non-Hebrew peoples, often idolatrous or hostile, and fairly rarely to YisřāʾÉl.
 - ==Klein==, etymological dictionary of Hebrew, and ==Ben-Yehuda==, *Thesaurus*, under the same entry. The first accepts the link with *géw*, the body; the second doubts it.
 - [Mishnah, *Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5), for the seventy languages. ==Jastrow==, in his dictionary of the Hebrew of the rabbis, gives **gōy** in the sense of “non-Jew”.
 - [CNRTL, etymology of *gentil*](https://www.cnrtl.fr/etymologie/gentils), for the history of the French word, drawn from the same Latin.
@@ -60,7 +60,7 @@ In the *Sefar Gibbaraya*, [[Gilgamesh]] stands among the **gibbarayaʾ** who are
 
 ## Formes
 
-goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · bə-gōyéhèm · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
+goy · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
 
 ## Source
 

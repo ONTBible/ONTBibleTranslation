@@ -15,9 +15,9 @@
 
 Im Jahr 167 vor unserer Zeitrechnung herrscht ein griechischer König über das Land. Er will, dass alle die Bräuche seines Reiches annehmen. Seine Beamten kommen in die Städte und lassen auf einem Altar opfern, nach Art der Griechen.
 
-In Modiʿin lebt Mattithyāhū, ein alter **kohén**, der aus [[Yerushalayim|Yəřūshālayim]] gekommen ist, mit seinen fünf Söhnen. Die Beamten sprechen achtungsvoll mit ihm: Fang du an, dann wirst du ein Freund des Königs sein und Silber und Gold bekommen. Er weigert sich, mit lauter Stimme. Selbst wenn alle Völker gehorchen, werden er und seine Söhne die **bəřīth** ihrer Väter halten.
+In Modiʿin lebt MattithYāhū, ein alter **kohén**, der aus [[Yerushalayim|Yəřūshālayim]] gekommen ist, mit seinen fünf Söhnen. Die Beamten sprechen achtungsvoll mit ihm: Fang du an, dann wirst du ein Freund des Königs sein und Silber und Gold bekommen. Er weigert sich, mit lauter Stimme. Selbst wenn alle Völker gehorchen, werden er und seine Söhne die **bəřīth** ihrer Väter halten.
 
-Ein anderer Mann tritt vor, um an seiner Stelle zu opfern. Mattithyāhū läuft hin und tötet ihn auf dem Altar. Er tötet auch den Beamten und reißt den Altar nieder. ==Dann ruft er, wer an der **bəřīth** festhält, solle ihm folgen, und er geht ins Gebirge und lässt alles zurück== (*1. Makkabäer* 2:15-28). Dort beginnt der Aufstand.
+Ein anderer Mann tritt vor, um an seiner Stelle zu opfern. MattithYāhū läuft hin und tötet ihn auf dem Altar. Er tötet auch den Beamten und reißt den Altar nieder. ==Dann ruft er, wer an der **bəřīth** festhält, solle ihm folgen, und er geht ins Gebirge und lässt alles zurück== (*1. Makkabäer* 2:15-28). Dort beginnt der Aufstand.
 
 ## Sieben Pyramiden
 
@@ -43,3 +43,5 @@ Die Stadt, aus der die Familie kommt: [[Yerushalayim|Yəřūshālayim]].
 — · מודיעין
 
 Das Wort steht nicht in der hebräischen Bibel: Es hat keine Nummer. Hier ist es so geschrieben, wie man es heute schreibt.
+
+Nature : lieu

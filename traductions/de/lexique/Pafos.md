@@ -43,3 +43,5 @@ Die Insel: [[Kupros]]. Der andere Hafen: [[Salamis]]. Die Menschen der Erzählun
 G3974 · Πάφος
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

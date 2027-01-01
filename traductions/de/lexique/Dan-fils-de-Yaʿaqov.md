@@ -18,19 +18,19 @@ Da gibt sie ihm [[Bilhah|Bilhāh]], ihre **shifḥāh**: „*sie soll auf meinen
 
 ## Was sein Vater über ihn sagt
 
-Auf seinem Sterbebett greift [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] das Verb des Namens wieder auf: „*Dān wird sein Volk richten wie einer der Stämme von [[Yisraʾel|Yisřāʾél]]*“ (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genesis* 49:16. Dann kippt das Bild: „*Dān soll eine Schlange auf dem Weg sein, eine Viper auf dem Pfad, die das Pferd in die Fersen beißt, und sein Reiter stürzt nach hinten*“ (49:17). Das Wort für die Schlange ist *nāḥāsh* (נָחָשׁ), das aus dem Garten.
+Auf seinem Sterbebett greift [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] das Verb des Namens wieder auf: „*Dān wird sein Volk richten wie einer der Stämme von [[Yisraʾel|YisřāʾÉl]]*“ (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genesis* 49:16. Dann kippt das Bild: „*Dān soll eine Schlange auf dem Weg sein, eine Viper auf dem Pfad, die das Pferd in die Fersen beißt, und sein Reiter stürzt nach hinten*“ (49:17). Das Wort für die Schlange ist *nāḥāsh* (נָחָשׁ), das aus dem Garten.
 
 Und gleich nach Dān unterbricht sich der alte Mann für ein Gebet: „*auf deine Befreiung habe ich gewartet,* **YHWH**“ (49:18). Es ist das einzige Mal, dass **YHWH** in diesem ganzen Kapitel genannt wird. Der Text sagt nicht, was es auslöst.
 
 ## Was das Korpus von ihm behält
 
-Er zieht mit einem einzigen Sohn nach [[Mitsřayim]] hinab, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Genesis* 46:23). Und sein Name lebt in einer Stadt weiter. Als seine Nachkommen [[Dan|Layish]] einnehmen, ganz im Norden, „*nannten sie die Stadt Dān, nach dem Namen von Dān, ihrem Vater, der dem [[Yisraʾel|Yisřāʾél]] geboren worden war*“ (*Richter* 18:29). Wenn das Korpus „das ganze Land“ sagen will, sagt es „von [[Dān]] bis [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]]“ (*Richter* 20:1). ==Der Name eines Kindes, das auf Knien empfangen wurde, ist zu einem Grenzstein geworden.==
+Er zieht mit einem einzigen Sohn nach [[Mitsřayim]] hinab, [[Ḥushim-fils-de-Dan|Ḥushīm]] (*Genesis* 46:23). Und sein Name lebt in einer Stadt weiter. Als seine Nachkommen [[Dan|Layish]] einnehmen, ganz im Norden, „*nannten sie die Stadt Dān, nach dem Namen von Dān, ihrem Vater, der dem [[Yisraʾel|YisřāʾÉl]] geboren worden war*“ (*Richter* 18:29). Wenn das Korpus „das ganze Land“ sagen will, sagt es „von [[Dān]] bis [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]]“ (*Richter* 20:1). ==Der Name eines Kindes, das auf Knien empfangen wurde, ist zu einem Grenzstein geworden.==
 
 ## Siehe auch
 
 Das Haus: [[Řāḥél]], die ihm den Namen gibt; [[Bilhah|Bilhāh]], die ihn gebiert; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der Vater; Naftali, sein Bruder von derselben Mutter, gleich nach ihm geboren.
 
-Dieselbe Wurzel, mit dem Namen dessen, der richtet, am Ende: [[Dāniyyéʾl]].
+Dieselbe Wurzel, mit dem Namen dessen, der richtet, am Ende: [[DāniyyÉʾl]].
 
 Was aus seinem Namen wird: [[Dān]], die Stadt im Norden, und der Stamm, der sie einnimmt.
 
@@ -45,3 +45,5 @@ Was aus seinem Namen wird: [[Dān]], die Stadt im Norden, und der Stamm, der sie
 — · דָּן
 
 Die Wörterbücher führen diesen Namen unter der Nummer 1835, der von Dan: Der hebräische Text nennt damit den Stamm und seine Stadt viel öfter als den Mann, von dem sie ihren Namen haben.
+
+Nature : personne · peuple · lieu

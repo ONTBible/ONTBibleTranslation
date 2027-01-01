@@ -18,7 +18,7 @@ Le regard peut aussi servir à choisir. Les Douze demandent aux disciples : « 
 
 La Septante, la traduction grecque de la Bible hébraïque, a donné à ce verbe un grand poids. Sur 103 emplois comparés, 80 rendent (*pāqad* / פָּקַד | *episkeptomai* / ἐπισκέπτομαι). *Pāqad*, c'est passer en revue : compter des hommes, remarquer un absent, confier une charge, intervenir pour aider ou pour punir.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle dans cette langue quand il bénit le Seigneur, « *parce qu'il* epeskepsato *et fit un rachat pour son peuple* » (*Luc* 1:68). Et la lettre aux Hébreux reprend un psaume où l'hébreu a bien *pāqad* : « *Qu'est-ce qu'un homme, que tu te souviennes de lui, ou un fils d'homme, que tu* l'episkeptē *?* » (*Hébreux* 2:6).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] parle dans cette langue quand il bénit le Seigneur, « *parce qu'il* epeskepsato *et fit un rachat pour son peuple* » (*Luc* 1:68). Et la lettre aux Hébreux reprend un psaume où l'hébreu a bien *pāqad* : « *Qu'est-ce qu'un homme, que tu te souviennes de lui, ou un fils d'homme, que tu* l'episkeptē *?* » (*Hébreux* 2:6).
 
 ## D'où nous le savons
 

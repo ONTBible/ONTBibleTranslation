@@ -36,3 +36,5 @@
 ## Source
 
 1483 · גּוּר
+
+Nature : lieu

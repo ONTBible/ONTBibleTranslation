@@ -54,3 +54,5 @@ G966 · Βηθσαϊδά
 G966 · Βηθσαϊδάν
 
 La aldea solo nos llega por el griego de las Bəsōřōth, Βηθσαϊδά. Ningún libro del texto hebreo la nombra. La forma aramea que se le supone no está atestiguada en ninguna parte: ==darla aquí sería reconstruirla==.
+
+Nature : lieu

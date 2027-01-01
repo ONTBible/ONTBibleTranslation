@@ -15,7 +15,7 @@
 
 ## ¿Apartada, y luego de vuelta?
 
-En tiempos de [[Dawid|Dāwid]], el séptimo grupo de **kohănīm**, los que sirven en el santuario, se llamaba ya [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Crónicas* 24:10). Pero a la vuelta de [[Bavel|Bāvèl]], la familia no encuentra su nombre en los registros. Se le retira el servicio (*Esdras* 2:61-62). Más tarde, un tal [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], hijo de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], repara la muralla (*Nehemías* 3:4). Ahora bien, un **kohén** llamado [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], pesa el oro del templo (*Esdras* 8:33). La familia quizá fue restablecida.
+En tiempos de [[Dawid|Dāwid]], el séptimo grupo de **kohănīm**, los que sirven en el santuario, se llamaba ya [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Crónicas* 24:10). Pero a la vuelta de [[Bavel|Bāvèl]], la familia no encuentra su nombre en los registros. Se le retira el servicio (*Esdras* 2:61-62). Más tarde, un tal [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], hijo de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], repara la muralla (*Nehemías* 3:4). Ahora bien, un **kohén** llamado [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], pesa el oro del templo (*Esdras* 8:33). La familia quizá fue restablecida.
 
 ## El mismo nombre
 
@@ -36,3 +36,5 @@ Otras dos personas lo llevan.
 — · הַקּוֹץ
 
 Varias personas llevan este nombre; el número 6976 es el de todas ellas.
+
+Nature : personne · peuple

@@ -13,9 +13,9 @@
 
 ## Eighteen years of tribute
 
-ʿÈglōn is **mèlèkh**, king, of [[Moʾav|Mōʾāv]], east of the Salt Sea. [[Yisraʾel|Yisřāʾél]] again begins to do what is **řaʿ**, bad, in the eyes of **YHWH**, and **YHWH** makes this king stronger than it. ʿÈglōn allies himself with [[ʿAmmon|ʿAmmōn]] and [[ʿAmaleq|ʿĂmāléq]]. He takes “*the city of palm trees*”, near the [[Yarden|Yařdén]] (*Judges* 3:13).
+ʿÈglōn is **mèlèkh**, king, of [[Moʾav|Mōʾāv]], east of the Salt Sea. [[Yisraʾel|YisřāʾÉl]] again begins to do what is **řaʿ**, bad, in the eyes of **YHWH**, and **YHWH** makes this king stronger than it. ʿÈglōn allies himself with [[ʿAmmon|ʿAmmōn]] and [[ʿAmaleq|ʿĂmāléq]]. He takes “*the city of palm trees*”, near the [[Yarden|Yařdén]] (*Judges* 3:13).
 
-For eighteen years, [[Yisraʾel|Yisřāʾél]] brings him tribute. The text notes in passing that ʿÈglōn was a very fat man (*Judges* 3:17).
+For eighteen years, [[Yisraʾel|YisřāʾÉl]] brings him tribute. The text notes in passing that ʿÈglōn was a very fat man (*Judges* 3:17).
 
 ## The cool room
 
@@ -36,3 +36,5 @@ The servants find the doors shut. They think that their master is relieving hims
 — · עֶגְלוֹן
 
 The number 5700 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne

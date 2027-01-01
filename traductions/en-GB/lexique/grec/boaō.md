@@ -10,7 +10,7 @@
 
 A crowd cheering, wind and waves howling, a man calling for help: for all of them Greek says (*boaō* / βοάω), to cry out loudly. Another verb, *krazō*, leans towards the hoarse or wordless cry. *Boaō* carries an emotion, fear or joy, and often words.
 
-“*Voice of someone crying out in the wilderness: Prepare the way of* **YHWH**” (*Matthew* 3:3). Four of the twelve uses are this same sentence from [[Yeshaʿyahu|Yəshaʿyāhū]]. In *John* 1:23, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] applies it to himself: he is the voice.
+“*Voice of someone crying out in the wilderness: Prepare the way of* **YHWH**” (*Matthew* 3:3). Four of the twelve uses are this same sentence from [[Yeshaʿyahu|YəshaʿYāhū]]. In *John* 1:23, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] applies it to himself: he is the voice.
 
 ### What the Hebrew was crying
 

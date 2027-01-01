@@ -13,7 +13,7 @@
 
 ## La guardia del rey
 
-A los Pəléthī nunca se los nombra solos. Se dice siempre «*los [[Kereti|Kəřéthī]] y los Pəléthī*». Son los soldados adscritos a la persona de [[Dawid|Dāwid]]. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] los manda (*2 Samuel* 8:18).
+A los Pəléthī nunca se los nombra solos. Se dice siempre «*los [[Kereti|Kəřéthī]] y los Pəléthī*». Son los soldados adscritos a la persona de [[Dawid|Dāwid]]. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] los manda (*2 Samuel* 8:18).
 
 Muchos reyes antiguos confiaban su guardia a extranjeros: esos hombres no dependen de ninguna tribu, solo del rey. Es probablemente el caso aquí.
 
@@ -27,7 +27,7 @@ Y cuando [[Dawid|Dāwid]], ya muy viejo, elige a su sucesor, son ellos quienes e
 
 ## Ver también
 
-Su comandante: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Su rey: [[Dawid|Dāwid]].
+Su comandante: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. Su rey: [[Dawid|Dāwid]].
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ Su comandante: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. Su rey: [[Dawid|Dā
 ## Source
 
 6432 · פְּלֵתִי
+
+Nature : peuple

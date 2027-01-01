@@ -20,7 +20,7 @@
 
 另有六个人也叫这个名字。
 
-- [[ʿUzzi-de-la-famille-de-Yedaʿyah|Yədaʿyāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
+- [[ʿUzzi-de-la-famille-de-Yedaʿyah|YədaʿYāh（耶达鄂雅¯°）家族的 ʿUzzī（伍兹济¯）]]
 - [[ʿUzzi-fils-de-Buqqi|ʿUzzī（伍兹济¯），Buqqī（布刻季¯）的儿子]]
 - [[ʿUzzi-fils-de-Belaʿ|ʿUzzī（伍兹济¯），Bèlaʿ（别拉鄂）的儿子]]
 - [[ʿUzzi-fils-de-Bani|ʿUzzī（伍兹济¯），Bānī（巴¯尼¯）的儿子]]
@@ -39,3 +39,5 @@
 — · עֻזִּי
 
 叫这个名字的不止一个人；编号 5813 是他们共用的。
+
+Nature : personne

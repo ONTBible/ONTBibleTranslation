@@ -30,3 +30,5 @@
 ## Source
 
 291 · אַחְיָן
+
+Nature : personne

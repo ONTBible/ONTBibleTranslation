@@ -33,3 +33,5 @@
 ## Source
 
 267 · אֲחוּמַי
+
+Nature : personne

@@ -17,7 +17,7 @@
 
 Es allí donde dos de sus hijos, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] y [[Sarʾetser|Sařʾètsèř]], lo hieren con la espada. Huyen al país de [[ʾArarat|ʾĂřāřāt]], y otro hijo, [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]], reina en su lugar (*2 Reyes* 19:37; *Isaías* 37:38).
 
-[[Sanḥeriv|Sanḥéřīv]] había mandado decir a [[Ḥizqiyyahu|Ḥizqiyyāhū]], que reinaba en [[Yerushalayim|Yəřūshālayim]], que no se fiara de su dios (*2 Reyes* 19:10). ==Y es él quien muere rezando al suyo.== El texto pone los dos hechos y no añade nada.
+[[Sanḥeriv|Sanḥéřīv]] había mandado decir a [[Ḥizqiyyahu|ḤizqiYYāhū]], que reinaba en [[Yerushalayim|Yəřūshālayim]], que no se fiara de su dios (*2 Reyes* 19:10). ==Y es él quien muere rezando al suyo.== El texto pone los dos hechos y no añade nada.
 
 ## ¿Qué dios?
 
@@ -39,3 +39,5 @@ El que le rezaba: [[Sanḥeriv|Sanḥéřīv]]. Su ciudad: [[Ninweh|Nīnəwéh]]
 ## Source
 
 5268 · נִסְרֹךְ
+
+Nature : dieu

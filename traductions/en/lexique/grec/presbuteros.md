@@ -22,7 +22,7 @@ The Septuagint renders *zāqén* by *presbuteros* ==ninety times out of a hundre
 
 *Zāqén* comes from *zāqān*, ==the beard==. The elder is first of all the man whose face tells his years. At the gate of [[Beit-Leḥem|Béth Lèḥèm]], [[Boʿaz]] “*took ten **ʾănāshīm** from among the elders of the town, and said: sit down here; and they sat down*” (*wa-yiqqaḥ ʿăsāřāh ʾănāshīm mi-ziqné hā-ʿīř wa-yoʾmèř shəvū foh wa-yéshévū* / וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ פֹה וַיֵּשֵׁבוּ), *Ruth* 4:2. ==That they are there, seated, is enough to make the act valid.==
 
-[[Mosheh|Moshèh]] must go to them first: “*go, gather the elders of [[Yisraʾel|Yisřāʾél]]*” (*lékh wə-ʾāsaftā ʾèth ziqné Yisřāʾél* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exodus* 3:16. And it is before them, “*at the gate of his place*”, that parents bring the son who no longer listens to them (*Deuteronomy* 21:19).
+[[Mosheh|Moshèh]] must go to them first: “*go, gather the elders of [[Yisraʾel|YisřāʾÉl]]*” (*lékh wə-ʾāsaftā ʾèth ziqné YisřāʾÉl* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exodus* 3:16. And it is before them, “*at the gate of his place*”, that parents bring the son who no longer listens to them (*Deuteronomy* 21:19).
 
 ### What the Greek shifts
 

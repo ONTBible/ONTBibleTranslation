@@ -29,7 +29,7 @@ Then the sentence turns around: “*The* hōra *has come for the son of man to r
 
 ### What Hebrew puts into it
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 24 uses could be compared. Fourteen stand for (*ʿéth* / עֵת | *hōra* / ὥρα), “time”, the moment when a thing happens. This is the word you read in [[Daniyyeʾl|Dāniyyéʾl]], when he learns that the vision is “*for the* ʿéth *of the end*” (*Daniel* 8:17).
+In the Septuagint, the Greek translation of the Hebrew Bible, 24 uses could be compared. Fourteen stand for (*ʿéth* / עֵת | *hōra* / ὥρα), “time”, the moment when a thing happens. This is the word you read in [[Daniyyeʾl|DāniyyÉʾl]], when he learns that the vision is “*for the* ʿéth *of the end*” (*Daniel* 8:17).
 
 One letter has a similar expression: “*Little children, it is the last* hōra” (*1 John* 2:18).
 

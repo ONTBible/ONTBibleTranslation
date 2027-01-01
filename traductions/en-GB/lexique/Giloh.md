@@ -37,3 +37,5 @@ The one who comes from there: [[ʾAḥitofel|ʾĂḥīthofèl]]. His son: [[ʾEl
 ## Source
 
 1542 · גִּלֹה
+
+Nature : lieu

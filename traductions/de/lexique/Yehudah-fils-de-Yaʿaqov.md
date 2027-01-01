@@ -95,3 +95,5 @@ Elf weitere Personen tragen ihn.
 G2455 · Ἰούδας
 
 Im hebräischen Text trägt dieser Name die Nummer 3063: Er benennt dort den Stamm, das Land und das Königreich viel öfter als den Mann, von dem sie ihren Namen haben.
+
+Nature : personne

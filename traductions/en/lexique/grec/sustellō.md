@@ -13,7 +13,7 @@ The wind is rising, and the sailor shortens the sail. A snake draws itself in. L
 
 ### A dead man, and time
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] has just fallen dead on hearing the words of [[Kefaʾ|Kéfāʾ]]. “*The younger men got up and* sunesteilan *him, then they carried him out and buried him*” (*Acts of the Apostles* 5:6). This is usually understood to mean that they wrap the body, tight in a cloth; the verse does not mention the cloth.
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] has just fallen dead on hearing the words of [[Kefaʾ|Kéfāʾ]]. “*The younger men got up and* sunesteilan *him, then they carried him out and buried him*” (*Acts of the Apostles* 5:6). This is usually understood to mean that they wrap the body, tight in a cloth; the verse does not mention the cloth.
 
 To the Corinthians, [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*the time is* sunestalmenos” (*1 Corinthians* 7:29). In English we say “short”. The Greek lets you see ==a time that has been drawn in==, like the sail.
 

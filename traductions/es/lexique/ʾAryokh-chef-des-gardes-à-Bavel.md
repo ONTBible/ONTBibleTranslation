@@ -16,13 +16,13 @@
 
 El rey de [[Bavel|Bāvèl]] ha tenido un sueño, y ningún sabio ha sabido decirle cuál. Los condena a todos. ʾAřyōkh, el jefe de su guardia, sale para ejecutar la orden (*Daniel* 2:14).
 
-[[Daniyyeʾl|Dāniyyéʾl]] está en la lista. Le habla con prudencia y pregunta por qué una decisión tan dura. ʾAřyōkh podría herir sin una palabra. Le explica el asunto (*Daniel* 2:15). [[Daniyyeʾl|Dāniyyéʾl]] gana así tiempo.
+[[Daniyyeʾl|DāniyyÉʾl]] está en la lista. Le habla con prudencia y pregunta por qué una decisión tan dura. ʾAřyōkh podría herir sin una palabra. Le explica el asunto (*Daniel* 2:15). [[Daniyyeʾl|DāniyyÉʾl]] gana así tiempo.
 
 ## «He encontrado a un hombre»
 
-En la noche, [[Daniyyeʾl|Dāniyyéʾl]] recibe la respuesta. Vuelve a ver a ʾAřyōkh: no mates a los sabios, hazme entrar ante el rey, yo le daré el sentido de su sueño (*Daniel* 2:24).
+En la noche, [[Daniyyeʾl|DāniyyÉʾl]] recibe la respuesta. Vuelve a ver a ʾAřyōkh: no mates a los sabios, hazme entrar ante el rey, yo le daré el sentido de su sueño (*Daniel* 2:24).
 
-ʾAřyōkh lo lleva ante él a toda prisa. Anuncia al rey: «*He encontrado a un hombre entre los exiliados de [[Yehudah|Yəhūdāh]]*» (*Daniel* 2:25). No lo había buscado: era [[Daniyyeʾl|Dāniyyéʾl]] quien había venido a él. Después de eso, el libro ya no habla de ʾAřyōkh.
+ʾAřyōkh lo lleva ante él a toda prisa. Anuncia al rey: «*He encontrado a un hombre entre los exiliados de [[Yehudah|Yəhūdāh]]*» (*Daniel* 2:25). No lo había buscado: era [[Daniyyeʾl|DāniyyÉʾl]] quien había venido a él. Después de eso, el libro ya no habla de ʾAřyōkh.
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אַרְיוֹךְ
 
 Varias personas llevan este nombre; el número 746 es el de todas ellas.
+
+Nature : personne

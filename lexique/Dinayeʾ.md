@@ -25,3 +25,5 @@ Ils viennent en tête d'une longue liste, dans une lettre envoyée au roi de [[P
 ## Source
 
 1784 · דִּינָיֵא
+
+Nature : peuple

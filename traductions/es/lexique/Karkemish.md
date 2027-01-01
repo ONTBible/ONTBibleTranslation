@@ -20,7 +20,7 @@ Un rey de [[ʾAssur|ʾAshshūř]] la tomó, y se jacta de ello: «*¿No es* [[Ka
 
 ## Un rey muere por una guerra que no es la suya
 
-[[Nekho|Nəkhō]], rey de [[Mitsrayim|Mitsřayim]], sube a combatir en Kařkəmīsh. [[Yoʾshiyyahu|Yoʾshiyyāhū]], rey de [[Yehudah|Yəhūdāh]], le cierra el paso. [[Nekho|Nəkhō]] le manda decir que no viene contra él. [[Yoʾshiyyahu|Yoʾshiyyāhū]] no escucha. En [[Megiddo|Məgiddō]], los arqueros lo alcanzan. Lo llevan de vuelta a [[Yerushalayim|Yəřūshālayim]], y muere (*2 Crónicas* 35:20-24).
+[[Nekho|Nəkhō]], rey de [[Mitsrayim|Mitsřayim]], sube a combatir en Kařkəmīsh. [[Yoʾshiyyahu|YoʾshiYYāhū]], rey de [[Yehudah|Yəhūdāh]], le cierra el paso. [[Nekho|Nəkhō]] le manda decir que no viene contra él. [[Yoʾshiyyahu|YoʾshiYYāhū]] no escucha. En [[Megiddo|Məgiddō]], los arqueros lo alcanzan. Lo llevan de vuelta a [[Yerushalayim|Yəřūshālayim]], y muere (*2 Crónicas* 35:20-24).
 
 Unos años después, el ejército de [[Nekho|Nəkhō]] sigue a la orilla del río. [[Nevukhadnettsar|Nəvūkhadřèʾtstsař]] lo aplasta «*en Kařkəmīsh*», el año cuarto de [[Yehoyaqim|Yəhōyāqīm]] (*Jeremías* 46:2). ==Ese día, el país cambia de dueño.== El ejército de [[Bavel|Bāvèl]] estará pronto ante [[Yerushalayim|Yəřūshālayim]].
 
@@ -38,3 +38,5 @@ Sus ruinas están en la orilla occidental del [[Prat|Pəřāth]], en la frontera
 ## Source
 
 3751 · כַּרְכְּמִישׁ
+
+Nature : lieu

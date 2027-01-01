@@ -36,7 +36,7 @@ Nach dem großen Wasser kehren die beiden Wörter wieder. Die **Bəřīth** gilt
 
 ## Die Lebendigen am Fluss
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] steht am Ufer eines fremden Flusses und sieht vier Gestalten mit vier Gesichtern. Er weiß nicht, wie er sie nennen soll. Also schreibt er nur: vier *ḥayyōth*, vier ==Lebendige== (Ezechiel 1:5). Den Namen findet er später, vor dem Tempel: „*und ich erkannte, dass es **kəřūvīm** waren*“ (Ezechiel 10:20). Zuerst hat er gesehen, dass sie leben. Dann hat er verstanden, was sie sind.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] steht am Ufer eines fremden Flusses und sieht vier Gestalten mit vier Gesichtern. Er weiß nicht, wie er sie nennen soll. Also schreibt er nur: vier *ḥayyōth*, vier ==Lebendige== (Ezechiel 1:5). Den Namen findet er später, vor dem Tempel: „*und ich erkannte, dass es **kəřūvīm** waren*“ (Ezechiel 10:20). Zuerst hat er gesehen, dass sie leben. Dann hat er verstanden, was sie sind.
 
 ## Woher wir das wissen
 
@@ -48,11 +48,11 @@ Nach dem großen Wasser kehren die beiden Wörter wieder. Die **Bəřīth** gilt
 
 ## Formes
 
-ḥayyah · ḥayyim · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
+ḥayyah · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
 
 ## Source
 
-2416 a · חַיָּה
+2416 c · חַיָּה
 
 Nature : mot
 Thème : bêtes et plantes

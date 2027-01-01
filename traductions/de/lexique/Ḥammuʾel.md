@@ -1,4 +1,4 @@
-# Ḥammūʾél
+# ḤammūʾÉl
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Ḥammūʾél* / חַמּוּאֵל). Der Name endet auf **ʾÉl**, Gott. Was der Anfang bedeutet, ist nicht sicher.
+(*ḤammūʾÉl* / חַמּוּאֵל). Der Name endet auf **ʾÉl**, Gott. Was der Anfang bedeutet, ist nicht sicher.
 
 ## Mitten in der Liste
 
-Der Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] hat nur eine kurze Liste. Ḥammūʾél steht in ihrer Mitte. Er ist der Sohn von [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]], der Vater von [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] und der Großvater von [[Shimʿi-fils-de-Zakkur|Shimʿī]] (*1. Chronik* 4:26). Dieser Enkel wird ein sehr großes Haus haben, mit zweiundzwanzig Kindern. Von Ḥammūʾél selbst wird nichts erzählt, und sein Name kommt nirgends wieder vor.
+Der Stamm [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] hat nur eine kurze Liste. ḤammūʾÉl steht in ihrer Mitte. Er ist der Sohn von [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]], der Vater von [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] und der Großvater von [[Shimʿi-fils-de-Zakkur|Shimʿī]] (*1. Chronik* 4:26). Dieser Enkel wird ein sehr großes Haus haben, mit zweiundzwanzig Kindern. Von ḤammūʾÉl selbst wird nichts erzählt, und sein Name kommt nirgends wieder vor.
 
 ## Siehe auch
 
@@ -32,3 +32,5 @@ Der Sohn: [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]].
 ## Source
 
 2536 · חַמּוּאֵל
+
+Nature : personne

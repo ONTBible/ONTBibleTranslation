@@ -14,7 +14,7 @@
 
 ## El segundo firmante
 
-Mithřədāth escribe al **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] con [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] y otros compañeros (*Esdras* 4:7). No se sabe ni qué cargo tenía ni dónde vivía.
+Mithřədāth escribe al **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] con [[Bishlam|Bishlām]], [[Taveʾel|TāvəʾÉl]] y otros compañeros (*Esdras* 4:7). No se sabe ni qué cargo tenía ni dónde vivía.
 
 El mismo libro habla de otro [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], más antiguo. Aquel era tesorero del **mèlèkh** [[Koresh|Kōřèsh]]. Contó los objetos de la casa de **YHWH** que se enviaban de vuelta a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 1:8).
 
@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · מִתְרְדָת
 
 Varias personas llevan este nombre; el número 4990 es el de todas ellas.
+
+Nature : personne

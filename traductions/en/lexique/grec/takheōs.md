@@ -17,7 +17,7 @@ The master of a house sees his guests back out. In anger, he says to his slave: 
 
 ### Haste in Hebrew
 
-The Septuagint, the Greek translation of the Hebrew Bible, offers only eight uses to compare. Five stand for (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως), “in haste”. It is the order that a king sends to [[ʾEliyyahu|ʾÉliyyāhū]]: “*in haste, come down!*” (*2 Kings* 1:11).
+The Septuagint, the Greek translation of the Hebrew Bible, offers only eight uses to compare. Five stand for (*məhéřāh* / מְהֵרָה | *takheōs* / ταχέως), “in haste”. It is the order that a king sends to [[ʾEliyyahu|ʾÉliYYāhū]]: “*in haste, come down!*” (*2 Kings* 1:11).
 
 ### Too quickly
 

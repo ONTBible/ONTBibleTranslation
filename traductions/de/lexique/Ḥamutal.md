@@ -13,11 +13,11 @@
 
 ## Mutter von zwei Königen
 
-Ḥămūtal kommt aus [[Livnah|Livnāh]]. Sie ist die **ʾishshāh** von [[Yoʾshiyyahu|Yoʾshiyyāhū]], und zwei ihrer Söhne werden **mèlèkh**. Der erste, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], regiert drei Monate (*2. Könige* 23:31). Der König von [[Mitsrayim|Mitsřayim]] nimmt ihn mit, und er stirbt dort.
+Ḥămūtal kommt aus [[Livnah|Livnāh]]. Sie ist die **ʾishshāh** von [[Yoʾshiyyahu|YoʾshiYYāhū]], und zwei ihrer Söhne werden **mèlèkh**. Der erste, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], regiert drei Monate (*2. Könige* 23:31). Der König von [[Mitsrayim|Mitsřayim]] nimmt ihn mit, und er stirbt dort.
 
-Der zweite, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], regiert elf Jahre (*2. Könige* 24:18). Er ist der letzte **mèlèkh** von [[Yehudah|Yəhūdāh]].
+Der zweite, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]], regiert elf Jahre (*2. Könige* 24:18). Er ist der letzte **mèlèkh** von [[Yehudah|Yəhūdāh]].
 
-## Das Ende von Tsidqiyyāhū
+## Das Ende von TsidqiYYāhū
 
 Er lehnt sich gegen [[Bavel|Bāvèl]] auf und wird gefangen. Man tötet seine Söhne vor seinen Augen, dann sticht man ihm die Augen aus und legt ihn in Ketten (*2. Könige* 25:7). Der Text sagt nicht, ob Ḥămūtal bis dahin gelebt hat.
 
@@ -25,11 +25,11 @@ Er lehnt sich gegen [[Bavel|Bāvèl]] auf und wird gefangen. Man tötet seine S�
 
 ## Siehe auch
 
-Das Haus: [[Yirmeyahu-de-Livnah|Yiřməyāhū]], der Vater.
+Das Haus: [[Yirmeyahu-de-Livnah|YiřməYāhū]], der Vater.
 
-Der **ʾīsh**: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Der **ʾīsh**: [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-Die Kinder: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
+Die Kinder: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] und [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]].
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Die Kinder: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] und [[Tsidqiy
 ## Source
 
 2537 · חֲמוּטַל
+
+Nature : personne

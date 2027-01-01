@@ -23,7 +23,7 @@
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh（メ˘ナッシェ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Menashsheh-fils-de-Yosef|Mənashshèh（メ˘ナッシェ）、Yōséf（ヨーセーㇷ）の息子]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（メ˘ナッシェ）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の息子]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（メ˘ナッシェ）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の息子]]
 
 ## どうして分かるのか
 
@@ -37,3 +37,5 @@
 — · מְנַשֶּׁה
 
 この名を持つ人は何人もいます。4519番は、その全員に共通の番号です。
+
+Nature : personne

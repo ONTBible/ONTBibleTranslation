@@ -17,7 +17,7 @@ What is fixed in this way no longer moves. In the story of the rich man and [[ʾ
 
 ### To set one's face
 
-The Septuagint, the Greek translation of the Hebrew Bible, puts *stērizō* ten times out of fifteen for (*sīm* / שִׂים | *stērizō* / στηρίζω), a very common Hebrew verb: to set, to put. You read it when **YHWH** tells [[Yeḥezqeʾl|Yəḥèzqéʾl]] to set his face toward the mountains of [[Yisraʾel|Yisřāʾél]] (*Ezekiel* 6:2).
+The Septuagint, the Greek translation of the Hebrew Bible, puts *stērizō* ten times out of fifteen for (*sīm* / שִׂים | *stērizō* / στηρίζω), a very common Hebrew verb: to set, to put. You read it when **YHWH** tells [[Yeḥezqeʾl|YəḥèzqÉʾl]] to set his face toward the mountains of [[Yisraʾel|YisřāʾÉl]] (*Ezekiel* 6:2).
 
 *Luke* has the same turn of phrase: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] “fixed *his face to go to* [[Yerushalayim|Yəřūshālayim]]” (*Luke* 9:51). Some English Bibles say only that he was determined to go. ==The Greek keeps the face.==
 

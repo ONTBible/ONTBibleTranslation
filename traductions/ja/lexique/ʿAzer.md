@@ -26,3 +26,5 @@
 ## Source
 
 5827 · עָזֶר
+
+Nature : personne

@@ -13,11 +13,11 @@
 
 ## The city of bricks
 
-A new [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] reigns. He finds the sons of [[Yisraʾel|Yisřāʾél]] too numerous. He sets heads of forced labour over the people, “*to bend them down under their burdens*”. The people build two store cities for him, Pithom and [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11).
+A new [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] reigns. He finds the sons of [[Yisraʾel|YisřāʾÉl]] too numerous. He sets heads of forced labour over the people, “*to bend them down under their burdens*”. The people build two store cities for him, Pithom and [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11).
 
 Their life turns bitter: the mortar, the bricks, the work in the fields (*Exodus* 1:14).
 
-But the calculation fails. “*The more they were bent down, the more they multiplied*” (*Exodus* 1:12). ==The city bears the name of a god of [[Mitsrayim|Mitsřayim]], and it was the sons of [[Yisraʾel|Yisřāʾél]] who built it.== The Bible does not name it again.
+But the calculation fails. “*The more they were bent down, the more they multiplied*” (*Exodus* 1:12). ==The city bears the name of a god of [[Mitsrayim|Mitsřayim]], and it was the sons of [[Yisraʾel|YisřāʾÉl]] who built it.== The Bible does not name it again.
 
 ## Where it is found
 
@@ -37,3 +37,5 @@ The other city: [[Raʿamses|Řaʿamsés]]. The one who has it built: [[Parʿoh-q
 ## Source
 
 6619 · פִּתֹם
+
+Nature : lieu

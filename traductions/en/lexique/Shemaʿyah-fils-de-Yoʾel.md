@@ -1,4 +1,4 @@
-# Shəmaʿyāh, son of Yōʾél
+# ShəmaʿYāh, son of YōʾÉl
 
 ## Pronunciation
 
@@ -11,17 +11,17 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה). The name means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
+(*ShəmaʿYāh* / שְׁמַעְיָה). The name means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## Two names that sound alike
 
-Shəmaʿyāh is the son of [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], in the tribe of [[Reʾuven|Řəʾūvén]], east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:4). From him descends a family of leaders.
+ShəmaʿYāh is the son of [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]], in the tribe of [[Reʾuven|Řəʾūvén]], east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:4). From him descends a family of leaders.
 
-Four verses further on, a [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] is also “*son of [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]*”, in the same tribe (*1 Chronicles* 5:8). The two names come from the verb to hear. Is this a single man, whose name is written in two ways? The text does not allow us to say.
+Four verses further on, a [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] is also “*son of [[Yoʾel-pere-de-Shemaʿ|YōʾÉl]]*”, in the same tribe (*1 Chronicles* 5:8). The two names come from the verb to hear. Is this a single man, whose name is written in two ways? The text does not allow us to say.
 
 ## See also
 
-House: [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], the father.
+House: [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]], the father.
 
 Son: [[Gog|Gōg]].
 
@@ -29,26 +29,26 @@ Son: [[Gog|Gōg]].
 
 20 other people bear it.
 
-- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh of the family of ʾĂdonīqām]]
-- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh of the second family of Ḥāřim]]
-- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh, leader of the sons of ʾĔlītsāfān]]
-- [[Shemaʿyah-descendant-de-Yedutun|Shəmaʿyāh, descendant of Yədūthūn]]
-- [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh, sent to ʾIddō]]
-- [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh, son of Dəlāyāh]]
-- [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh, son of Gālāl]]
-- [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh, son of Mattanyāh]]
-- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh, son of ʿOvéd ʾĔdōm]]
-- [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh, son of Ḥashshūv]]
-- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh, keeper of the East Gate]]
-- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh, kohén of the family of Ḥāřim]]
-- [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh, kohén returned from Bāvèl]]
-- [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh, the Nèḥĕlāmī]]
-- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh, the scribe of the twenty-four divisions]]
-- [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh, musician at the celebration of the wall]]
-- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh, nāvīʾ in the time of Řəḥavʿām]]
-- [[Shemaʿyah-present-à-la-fête-du-mur|Shəmaʿyāh, present at the celebration of the wall]]
-- [[Shemaʿyah-pere-de-Shimri|Shəmaʿyāh, father of Shimřī]]
-- [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh, father of Ḥattūsh]]
+- [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|ShəmaʿYāh of the family of ʾĂdonīqām]]
+- [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh of the second family of Ḥāřim]]
+- [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|ShəmaʿYāh, leader of the sons of ʾĔlītsāfān]]
+- [[Shemaʿyah-descendant-de-Yedutun|ShəmaʿYāh, descendant of Yədūthūn]]
+- [[Shemaʿyah-envoye-vers-ʾIddo|ShəmaʿYāh, sent to ʾIddō]]
+- [[Shemaʿyah-fils-de-Delayah|ShəmaʿYāh, son of DəlāYāh]]
+- [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh, son of Gālāl]]
+- [[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh, son of MattanYāh]]
+- [[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh, son of ʿOvéd ʾĔdōm]]
+- [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh, son of Ḥashshūv]]
+- [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəmaʿYāh, keeper of the East Gate]]
+- [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh, kohén of the family of Ḥāřim]]
+- [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh, kohén returned from Bāvèl]]
+- [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh, the Nèḥĕlāmī]]
+- [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|ShəmaʿYāh, the scribe of the twenty-four divisions]]
+- [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh, musician at the celebration of the wall]]
+- [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh, nāvīʾ in the time of Řəḥavʿām]]
+- [[Shemaʿyah-present-à-la-fête-du-mur|ShəmaʿYāh, present at the celebration of the wall]]
+- [[Shemaʿyah-pere-de-Shimri|ShəmaʿYāh, father of Shimřī]]
+- [[Shemaʿyah-pere-de-Ḥattush|ShəmaʿYāh, father of Ḥattūsh]]
 
 ## How we know this
 
@@ -62,3 +62,5 @@ Son: [[Gog|Gōg]].
 — · שְׁמַעְיָה
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

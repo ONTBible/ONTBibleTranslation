@@ -1,4 +1,4 @@
-# ʿĂnāyāh, steht rechts von ʿÈzřāʾ
+# ʿĂnāYāh, steht rechts von ʿÈzřāʾ
 
 ## Aussprache
 
@@ -9,19 +9,19 @@
 
 ## Der **Shém**
 
-(*ʿĂnāyāh* / עֲנָיָה) bedeutet „Yāh hat geantwortet“, von *ʿānāh*, antworten. Yāh ist eine Kurzform von **YHWH**.
+(*ʿĂnāYāh* / עֲנָיָה) bedeutet „Yāh hat geantwortet“, von *ʿānāh*, antworten. Yāh ist eine Kurzform von **YHWH**.
 
 ## Wie ein einziger Mann
 
 Am ersten Tag des siebten Monats versammelt sich das ganze Volk „*wie ein einziger Mann*“ auf dem Platz vor dem Wassertor, in [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 8:1). Es bittet [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], das Buch der *tōřāh* von [[Mosheh|Moshèh]] zu bringen.
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] steigt auf ein Podium aus Holz. ʿĂnāyāh steht zu seiner Rechten, der dritte von sechs Männern (*Nehemia* 8:4). Der Text nennt weder seinen Beruf noch seine Familie. Ein [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]], Oberhaupt des Volkes, besiegelt später die gemeinsame Verpflichtung; vielleicht ist er es.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] steigt auf ein Podium aus Holz. ʿĂnāYāh steht zu seiner Rechten, der dritte von sechs Männern (*Nehemia* 8:4). Der Text nennt weder seinen Beruf noch seine Familie. Ein [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh]], Oberhaupt des Volkes, besiegelt später die gemeinsame Verpflichtung; vielleicht ist er es.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāYāh, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -35,3 +35,5 @@ Eine weitere Person trägt ihn.
 — · עֲנָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6043 gehört ihnen allen.
+
+Nature : personne

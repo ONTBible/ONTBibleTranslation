@@ -26,3 +26,5 @@ Ist es eine Frau oder ein Mann? Die alten Abschriften sind sich nicht einig: Die
 G3564 · Νύμφας
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Νύμφα.
+
+Nature : personne

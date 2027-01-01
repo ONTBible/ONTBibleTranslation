@@ -48,10 +48,6 @@
 - החוקים [*The Code of Hammurabi*, בתרגומו של רוברט פרנסיס הרפר](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, חוקים 144 עד 147.
 - [מילוג, בערך "גברת"](https://milog.co.il/%D7%92%D7%91%D7%A8%D7%AA), למובן של היום.
 
-## Formes
-
-shəfāḥōth
-
 ## Source
 
 8198 · שִׁפְחָה

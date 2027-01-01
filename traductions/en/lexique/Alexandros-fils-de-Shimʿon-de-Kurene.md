@@ -42,3 +42,5 @@ Three other people bear it.
 G223 · Ἀλέξανδρος
 
 This name comes to us only from the Greek of the New Testament: Ἀλέξανδρος.
+
+Nature : personne

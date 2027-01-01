@@ -39,3 +39,5 @@ Las etapas vecinas: [[Séʿīř]] antes, [[ʿÉn Mishpāt]] después.
 ## Source
 
 364 · אֵיל פָּארָן
+
+Nature : lieu

@@ -16,7 +16,7 @@ Herodot erzählt, dass die Skythen sie aus ihrem Land vertrieben haben, nördlic
 
 ## Was das Korpus daraus macht
 
-Er ist der erste Sohn von [[Yafet|Yèfèth]] (Genesis 10:2). Viel später stellt ihn *Yəḥèzqéʾl* in das Heer von [[Gog-du-pays-de-Magog|Gōg]]: „*Gomèř und alle seine Truppen, das Haus von* [[Togařmāh]], *im äußersten Norden*“ (Ezechiel 38:6). Einige Zeilen weiter zeigt er sie alle „*auf Pferden reitend*“ (Ezechiel 38:15). Aus dem Volk der Tafel ist eine Bedrohung geworden, die aus dem Norden herabkommt.
+Er ist der erste Sohn von [[Yafet|Yèfèth]] (Genesis 10:2). Viel später stellt ihn *YəḥèzqÉʾl* in das Heer von [[Gog-du-pays-de-Magog|Gōg]]: „*Gomèř und alle seine Truppen, das Haus von* [[Togařmāh]], *im äußersten Norden*“ (Ezechiel 38:6). Einige Zeilen weiter zeigt er sie alle „*auf Pferden reitend*“ (Ezechiel 38:15). Aus dem Volk der Tafel ist eine Bedrohung geworden, die aus dem Norden herabkommt.
 
 Denselben **shém** trägt auch eine **ʾishshāh**: [[Gomer-fille-de-Divlayim|Gomèř]], Tochter von [[Divlayim]], die *Hōshéaʿ* zur Frau nimmt (Hosea 1:3). Nichts verbindet sie mit dem Sohn von [[Yafet|Yèfèth]].
 
@@ -26,7 +26,7 @@ Das Haus: [[Yafet|Yèfèth]], der Vater, [[Noaḥ]], der Großvater; die Brüder
 
 Die Söhne: [[ʾAshkenaz|ʾAshkənaz]], [[Rifat|Řīfath]], [[Togařmāh]].
 
-Wo das Korpus ihn wieder aufnimmt: das versammelte Heer von [[Gog-du-pays-de-Magog|Gōg]] in *Yəḥèzqéʾl* 38.
+Wo das Korpus ihn wieder aufnimmt: das versammelte Heer von [[Gog-du-pays-de-Magog|Gōg]] in *YəḥèzqÉʾl* 38.
 
 ## Derselbe Name
 
@@ -44,3 +44,5 @@ Auch ein Mann trägt ihn.
 ## Source
 
 1586 · גֹּמֶר
+
+Nature : personne · peuple

@@ -25,7 +25,7 @@ Este versículo deja ==dos lecturas abiertas==. El *merismos* puede separar **n�
 
 ### El hebreo del reparto
 
-Ninguna palabra hebrea corresponde exactamente a *merismos*. Pero su familia sí: la Septuaginta traduce casi siempre el *ḥélèq* (חֵלֶק), la parte, por *meris*. Y la parte hebrea no es un pedazo suelto: es ==lo que le toca a alguien==. En [[Shiloh]], ante **YHWH**, se echan las suertes, «*y allí Yəhōshuaʿ repartió la **ʾèřèts** entre los hijos de Yisřāʾél*» (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Josué* 18:10. Cada tribu recibe su lugar.
+Ninguna palabra hebrea corresponde exactamente a *merismos*. Pero su familia sí: la Septuaginta traduce casi siempre el *ḥélèq* (חֵלֶק), la parte, por *meris*. Y la parte hebrea no es un pedazo suelto: es ==lo que le toca a alguien==. En [[Shiloh]], ante **YHWH**, se echan las suertes, «*y allí Yəhōshuaʿ repartió la **ʾèřèts** entre los hijos de YisřāʾÉl*» (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Josué* 18:10. Cada tribu recibe su lugar.
 
 El reparto puede hacerse incluso sin tierra. **YHWH** le dice a [[ʾAharon|ʾAhăřon]]: «*en el país de ellos no tendrás herencia* […]*; yo soy tu parte y tu herencia*» (*ʾănī ḥèlqəkhā wə-naḥălāthəkhā* / אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ), *Números* 18:20. ==Dividir, en hebreo, es asignar== — y lo que le toca a alguien puede ser **YHWH** mismo.
 

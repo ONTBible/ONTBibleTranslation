@@ -26,7 +26,7 @@ Le coffre de **YHWH** est à [[Yerushalayim|Yəřūshālayim]], mais sa maison n
 
 ## Voir aussi
 
-Ses enfants : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]], [[Tevalyahu|Təvalyāhū]] et [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū]].
+Ses enfants : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]], [[Tevalyahu|TəvalYāhū]] et [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū]].
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Ses enfants : [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosa
 — · חֹסָה
 
 Le numéro 2621 sert aussi à d'autres emplois du même mot, une ville ou un peuple par exemple : il n'est pas à cette personne seule.
+
+Nature : personne

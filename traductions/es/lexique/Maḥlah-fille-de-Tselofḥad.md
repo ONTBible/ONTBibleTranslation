@@ -50,3 +50,5 @@ Otra persona lo lleva.
 — · מַחְלָה
 
 Varias personas llevan este nombre; el número 4244 es el de todas ellas.
+
+Nature : personne

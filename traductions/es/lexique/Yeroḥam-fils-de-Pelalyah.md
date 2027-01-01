@@ -1,4 +1,4 @@
-# Yəřoḥām, hijo de Pəlalyāh
+# Yəřoḥām, hijo de PəlalYāh
 
 ## Pronunciación
 
@@ -15,15 +15,15 @@
 
 ## Su padre depende de la página
 
-En *1 Crónicas* 9:12, Yəřoḥām es «*hijo de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*». En *Nehemías* 11:12, es «*hijo de [[Pelalyah|Pəlalyāh]]*», y [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] solo llega tres nombres más arriba. La primera lista probablemente abrevió: saltó del padre a un antepasado conocido.
+En *1 Crónicas* 9:12, Yəřoḥām es «*hijo de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*». En *Nehemías* 11:12, es «*hijo de [[Pelalyah|PəlalYāh]]*», y [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] solo llega tres nombres más arriba. La primera lista probablemente abrevió: saltó del padre a un antepasado conocido.
 
-Su hijo [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] es un **kohén** que se instala en [[Yerushalayim|Yəřūshālayim]], después de la vuelta de [[Bavel|Bāvèl]]. De Yəřoḥām mismo, la Biblia no cuenta nada.
+Su hijo [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] es un **kohén** que se instala en [[Yerushalayim|Yəřūshālayim]], después de la vuelta de [[Bavel|Bāvèl]]. De Yəřoḥām mismo, la Biblia no cuenta nada.
 
 ## Ver también
 
-Su casa: [[Pelalyah|Pəlalyāh]], su padre.
+Su casa: [[Pelalyah|PəlalYāh]], su padre.
 
-Su hijo: [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]].
+Su hijo: [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]].
 
 ## El mismo nombre
 
@@ -33,8 +33,8 @@ Otras seis personas lo llevan.
 - [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām de la tribu de Dān]]
 - [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām, hijo de ʾĔlīhūʾ]]
 - [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām, padre de Shamshəřay]]
-- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, padre de Yivnəyāh]]
-- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, padre de ʿĂzařyāhū]]
+- [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām, padre de YivnəYāh]]
+- [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām, padre de ʿĂzařYāhū]]
 
 ## Cómo lo sabemos
 
@@ -47,3 +47,5 @@ Otras seis personas lo llevan.
 — · יְרֹחָם
 
 Varias personas llevan este nombre; el número 3395 es el de todas ellas.
+
+Nature : personne

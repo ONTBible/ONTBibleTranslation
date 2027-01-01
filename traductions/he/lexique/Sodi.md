@@ -27,3 +27,5 @@
 ## Source
 
 5476 · סוֹדִי
+
+Nature : personne

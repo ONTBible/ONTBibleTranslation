@@ -47,3 +47,5 @@
 ## Source
 
 8396 · תָּבוֹר
+
+Nature : lieu

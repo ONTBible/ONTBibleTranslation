@@ -31,3 +31,5 @@
 ## Source
 
 1654 · גֶּשֶׁם
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 On examine un candidat, on trouve qu'il lui manque ce qu'il faut, on l'écarte. (*apodokimazō* / ἀποδοκιμάζω), c'est rejeter ==après examen==. Quelqu'un a regardé, puis il a dit non.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les huit emplois comparés rendent tous le même verbe : (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), rejeter. [[Yirmeyahu|Yiřməyāhū]] l'emploie pour un métal que le fondeur n'arrive pas à purifier : « *argent rejeté, les a-t-on appelés, car* **YHWH** *les a rejetés* » (*Jérémie* 6:30).
+Dans la Septante, la traduction grecque de la Bible hébraïque, les huit emplois comparés rendent tous le même verbe : (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), rejeter. [[Yirmeyahu|YiřməYāhū]] l'emploie pour un métal que le fondeur n'arrive pas à purifier : « *argent rejeté, les a-t-on appelés, car* **YHWH** *les a rejetés* » (*Jérémie* 6:30).
 
 L'hébreu a encore *māʾas* dans le psaume des bâtisseurs (*Psaumes* 118:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cite : « *La pierre* qu'apedokimasan *les bâtisseurs, c'est elle qui est devenue tête d'angle* » (*Matthieu* 21:42). Ceux qui la refusent sont des gens du métier.
 

@@ -1,4 +1,4 @@
-# Ḥăshavyāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子
+# ḤăshavYāh（ʿハ˘シャヴヤー）、Būnnī（ブーンニー）の息子
 
 ## 発音
 
@@ -11,11 +11,11 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥăshavyāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心にとめた」という意味です。誰かを数に入れて、忘れずにいることです。*Yāh*は**YHWH**の短い形です。
+(*ḤăshavYāh* / חֲשַׁבְיָה)（ʿハ˘シャヴヤー）は「Yāhは心にとめた」という意味です。誰かを数に入れて、忘れずにいることです。*Yāh*は**YHWH**の短い形です。
 
 ## では、その前は？
 
-Ḥăshavyāh（ʿハ˘シャヴヤー）は、[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（シェ˘マʿァヤー）の曾祖父です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Lewi|Léwī]]（レ゚ーウィー）の人です。Ḥăshavyāh（ʿハ˘シャヴヤー）の名を挙げる二つの一覧は、彼のすぐ後で分かれます。*ネヘミヤ記* 11:15は父の[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）を加えます。*歴代誌上* 9:14は「[[Merari|Məřāřī]]（メ˘ラーリー）*の子らから*」としか言いません。[[Merari|Məřāřī]]（メ˘ラーリー）は、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の三人の息子の一人です。一方は父を挙げ、もう一方は部族の枝を挙げるのです。
+ḤăshavYāh（ʿハ˘シャヴヤー）は、[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]]（シェ˘マʿァヤー）の曾祖父です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住む[[Lewi|Léwī]]（レ゚ーウィー）の人です。ḤăshavYāh（ʿハ˘シャヴヤー）の名を挙げる二つの一覧は、彼のすぐ後で分かれます。*ネヘミヤ記* 11:15は父の[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）を加えます。*歴代誌上* 9:14は「[[Merari|Məřāřī]]（メ˘ラーリー）*の子らから*」としか言いません。[[Merari|Məřāřī]]（メ˘ラーリー）は、[[Lewi-fils-de-Yaʿaqov|Léwī]]（レ゚ーウィー）の三人の息子の一人です。一方は父を挙げ、もう一方は部族の枝を挙げるのです。
 
 ## あわせて読む
 
@@ -27,12 +27,12 @@
 
 ほかに6人がこの名を持っています。
 
-- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Ḥilqiyyāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
-- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
-- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、ʾĂmatsyāh（ア˘マツヤー）の息子]]
-- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh（ʿハ˘シャヴヤー）、Mattanyāh（マッタンヤー）の息子]]
-- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh（ʿハ˘シャヴヤー）、Qəmūʾél（ʿケ˘ムーエーㇽ゚）の息子]]
-- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh（ʿハ˘シャヴヤー）、ḤilqiYYāh（ʿヒㇽ゚ʿキッヤー）の一族の人]]
+- [[Ḥashavyah-chef-à-Qeʿilah|ḤăshavYāh（ʿハ˘シャヴヤー）、Qəʿīlāh（ʿケ˘ʿイーラ゚ー）の長]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|ḤăshavYāh（ʿハ˘シャヴヤー）、ʾĂmatsYāh（ア˘マツヤー）の息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|ḤăshavYāh（ʿハ˘シャヴヤー）、MattanYāh（マッタンヤー）の息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|ḤăshavYāh（ʿハ˘シャヴヤー）、QəmūʾÉl（ʿケ˘ムーエーㇽ゚）の息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh（ʿハ˘シャヴヤー）、Kāsifyāʾ（カースィㇷヤーʾ）から来た人]]
 
 ## どうして分かるのか
 
@@ -46,3 +46,5 @@
 — · חֲשַׁבְיָה
 
 この名を持つ人は何人もいます。2811番は、その全員に共通の番号です。
+
+Nature : personne

@@ -22,7 +22,7 @@
 另有两个人也叫这个名字。
 
 - [[Barzillay-de-Rogelim-en-Gilʿad|Gilʿād（吉勒亚¯德）的 Řogəlīm（啰葛利¯姆）的 Bařzillay（巴尔济勒拉伊）]]
-- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay（巴尔济勒拉伊），ʿAdřīʾél（亚德哩¯埃勒）的父亲]]
+- [[Barzillay-pere-de-ʿAdriʾel|Bařzillay（巴尔济勒拉伊），ʿAdřīʾÉl（亚德哩¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -35,3 +35,5 @@
 — · בַּרְזִלַּי
 
 叫这个名字的不止一个人；编号 1271 是他们共用的。
+
+Nature : personne

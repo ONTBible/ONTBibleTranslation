@@ -41,3 +41,5 @@
 ## Source
 
 6650 · צְבֹעִים
+
+Nature : lieu

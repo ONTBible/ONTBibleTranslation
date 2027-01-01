@@ -31,3 +31,5 @@
 ## Source
 
 2477 · חֲלַח
+
+Nature : lieu

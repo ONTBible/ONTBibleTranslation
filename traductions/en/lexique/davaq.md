@@ -29,7 +29,7 @@ One verse speaks of a couple, the other of a people and **YHWH**. ==Hebrew takes
 
 The King James Version has “cleave” in the first verse. It was a good, strong word, but it has gone out of daily use, and it has a twin that means the opposite: a butcher cleaves meat, and he is not joining anything. Today the plain word is *stick*. A wet shirt sticks to your back, and a friend sticks with you when things go wrong. English uses one verb for the shirt and for the friend, and so does Hebrew.
 
-The image of the belt ties the two verses together. **YHWH** says to [[Yirmeyahu|Yiřməyāhū]]: “*As the belt* **dāvaq** *to a man's waist, so I had made the whole house of [[Yisraʾel|Yisřāʾél]]* **dāvaq** *to me*” (Jeremiah 13:11).
+The image of the belt ties the two verses together. **YHWH** says to [[Yirmeyahu|YiřməYāhū]]: “*As the belt* **dāvaq** *to a man's waist, so I had made the whole house of [[Yisraʾel|YisřāʾÉl]]* **dāvaq** *to me*” (Jeremiah 13:11).
 
 ## Loving, and staying
 
@@ -40,7 +40,7 @@ But **dāvaq** adds something to love: you stay. When [[Naʿomi|Noʿŏmī]] send
 The book of Kings judges two kings with almost the same sentence.
 
 - [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] **dāvaq** to the faults of [[Yarovʿam|Yāřovʿām]]: “*he did not turn away from them*” (*loʾ sāř mimmènnāh* / לֹא סָר מִמֶּנָּה), 2 Kings 3:3.
-- [[Ḥizqiyyahu|Ḥizqiyyāhū]] **dāvaq** to **YHWH**: “*he did not turn away from following him*” (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Kings 18:6.
+- [[Ḥizqiyyahu|ḤizqiYYāhū]] **dāvaq** to **YHWH**: “*he did not turn away from following him*” (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Kings 18:6.
 
 You can stick to the best things and to the worst. ==The word tells you how firm the grip is. The rest of the sentence tells you what is being held.==
 
@@ -48,7 +48,7 @@ You can stick to the best things and to the worst. ==The word tells you how firm
 
 [[Lot|Lōt]] has to flee to the mountain, and he is afraid that he will not make it: “*for fear that the* **řaʿ** *might* **dāvaq** *to me and I might die*” (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Genesis 19:19. Disaster is running behind him.
 
-[[Yirmeyahu|Yiřməyāhū]] uses the same image for those who want to take refuge in [[Mitsrayim|Mitsřayim]]: famine will “**dāvaq** *behind you*”, all the way there (Jeremiah 42:16).
+[[Yirmeyahu|YiřməYāhū]] uses the same image for those who want to take refuge in [[Mitsrayim|Mitsřayim]]: famine will “**dāvaq** *behind you*”, all the way there (Jeremiah 42:16).
 
 Another meaning grows out of this. In a form of the verb that means “to make stick”, **dāvaq** becomes ==to catch up with==. [[Lavan|Lāvān]] pursues [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] for seven days, and he catches up with him at the mountain of [[Gilʿad|Gilʿād]] (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Genesis 31:23.
 

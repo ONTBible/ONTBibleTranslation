@@ -10,7 +10,7 @@
 
 The sail opens, the bird spreads its wings, the fisherman lays out his net. For all of this, Greek says (*ekpetannumi* / ἐκπετάννυμι): to spread wide what was folded.
 
-Here, it is hands. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]], and hears in his words **YHWH** speaking to [[Yisraʾel|Yisřāʾél]]: “*All day long I* exepetasa *my hands towards a people that does not obey and that talks back*” (*Romans* 10:21). The Hebrew of *Isaiah* 65:2 uses *pāřas*, “to spread out”, and speaks of “*a rebellious people*”.
+Here, it is hands. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]], and hears in his words **YHWH** speaking to [[Yisraʾel|YisřāʾÉl]]: “*All day long I* exepetasa *my hands towards a people that does not obey and that talks back*” (*Romans* 10:21). The Hebrew of *Isaiah* 65:2 uses *pāřas*, “to spread out”, and speaks of “*a rebellious people*”.
 
 ## How we know this
 

@@ -37,3 +37,5 @@ En la carta a [[Filemon|Filēmōn]], Epafras saluda el primero. [[Shaʾul-de-Tar
 G1889 · Ἐπαφρᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐπαφρᾶς.
+
+Nature : personne

@@ -12,13 +12,13 @@
 
 ## 他背后的五位祖先
 
-Maʿsay（玛鄂萨伊）是从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一位 **kohén**（科亥恩）。他的家系往上数五代，从 [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]]（亚˘迪¯埃勒）一直到 [[ʾImmer-pere-de-Meshillemit|ʾImméř]]（以姆梅尔；*历代志上* 9:12）。
+Maʿsay（玛鄂萨伊）是从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的一位 **kohén**（科亥恩）。他的家系往上数五代，从 [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]]（亚˘迪¯埃勒）一直到 [[ʾImmer-pere-de-Meshillemit|ʾImméř]]（以姆梅尔；*历代志上* 9:12）。
 
 在名单的同一个位置，*尼希米记* 11:13 写了一个名字相近的人，ʿĂmashsay，他的家系也到 [[ʾImmer-pere-de-Meshillemit|ʾImméř]]（以姆梅尔）为止。很可能就是他。他的弟兄有 128 人，是 **gibbōřīm**（吉卜博¯哩¯姆），有力气的人（*尼希米记* 11:14）。这很必要：在上帝的家里供职，需要人手。
 
 ## 另见
 
-家人：父亲 [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]]（亚˘迪¯埃勒）。
+家人：父亲 [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾÉl]]（亚˘迪¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -28,3 +28,5 @@ Maʿsay（玛鄂萨伊）是从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后 [
 ## Source
 
 4640 · מַעְשַׂי
+
+Nature : personne

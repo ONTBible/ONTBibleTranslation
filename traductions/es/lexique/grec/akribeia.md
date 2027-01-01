@@ -10,7 +10,7 @@
 
 Es el cuidado del que llega hasta el detalle. La (*akribeia* / ἀκρίβεια) es la precisión, y también el rigor: el de una flota bien llevada, el de una ley aplicada estrictamente. Con el dinero, es el ahorro, a veces la avaricia.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se presenta ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Nacido en [[Tarsos]], creció aquí, «*a los pies de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], *instruido según la* akribeia *de la* Tōřāh *de los padres*» (*Hechos de los Apóstoles* 22:3). La palabra es para él un título de honor. Puede hablar de la exactitud de la enseñanza recibida, o del rigor de la *Tōřāh* misma.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se presenta ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Nacido en [[Tarsos]], creció aquí, «*a los pies de* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], *instruido según la* akribeia *de la* Tōřāh *de los padres*» (*Hechos de los Apóstoles* 22:3). La palabra es para él un título de honor. Puede hablar de la exactitud de la enseñanza recibida, o del rigor de la *Tōřāh* misma.
 
 ## Cómo lo sabemos
 

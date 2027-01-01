@@ -50,3 +50,5 @@
 ## Source
 
 5857 · עַי
+
+Nature : lieu

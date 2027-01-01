@@ -1,4 +1,4 @@
-# Ḥăshavnəyāh, Léwī qui appelle à bénir
+# ḤăshavnəYāh, Léwī qui appelle à bénir
 
 ## Prononciation
 
@@ -12,19 +12,19 @@
 
 ## Le **Shém**
 
-(*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) veut peut-être dire « pensée de Yāh », de *ḥāshav*, penser, compter. Yāh est une forme courte de **YHWH**.
+(*ḤăshavnəYāh* / חֲשַׁבְנְיָה) veut peut-être dire « pensée de Yāh », de *ḥāshav*, penser, compter. Yāh est une forme courte de **YHWH**.
 
 ## Une longue prière
 
-Ḥăshavnəyāh est le quatrième des huit [[Lewi|Ləwiyyim]] qui disent au peuple : « *Levez-vous, bénissez **YHWH** votre Dieu* » (*Néhémie* 9:5). La prière qui suit remplit tout le reste du chapitre. Elle part du ciel et de la terre, passe par [[ʾAvraham|ʾAvřāhām]] et la sortie de [[Mitsrayim|Mitsřayim]], et finit au présent : « *nous voici aujourd'hui des serviteurs* » (*Néhémie* 9:36).
+ḤăshavnəYāh est le quatrième des huit [[Lewi|Ləwiyyim]] qui disent au peuple : « *Levez-vous, bénissez **YHWH** votre Dieu* » (*Néhémie* 9:5). La prière qui suit remplit tout le reste du chapitre. Elle part du ciel et de la terre, passe par [[ʾAvraham|ʾAvřāhām]] et la sortie de [[Mitsrayim|Mitsřayim]], et finit au présent : « *nous voici aujourd'hui des serviteurs* » (*Néhémie* 9:36).
 
-On ne sait pas lequel des huit la prononce, ni s'ils la disent ensemble. L'autre [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] est le père d'un homme qui a réparé la muraille.
+On ne sait pas lequel des huit la prononce, ni s'ils la disent ensemble. L'autre [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh]] est le père d'un homme qui a réparé la muraille.
 
 ## Le même nom
 
 Une autre personne le porte.
 
-- [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh, père de Ḥattūsh]]
+- [[Ḥashavneyah-pere-de-Ḥattush|ḤăshavnəYāh, père de Ḥattūsh]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Une autre personne le porte.
 — · חֲשַׁבְנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2813 est le leur à toutes.
+
+Nature : personne

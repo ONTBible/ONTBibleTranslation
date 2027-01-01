@@ -18,11 +18,11 @@ El hombre de muchos bienes, que se va triste, es un *neaniskos* (*Mateo* 19:22).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, traduce así (*bāḥūř* / בָּחוּר | *neaniskos* / νεανίσκος), el hombre joven, en 17 de los 31 usos comparados. El *naʿař*, el muchacho, viene después, 8 veces.
 
-[[Yoʾel|Yōʾél]] prometía sueños a los ancianos y visiones a los *baḥūřīm* (*Joel* 3:1). [[Kefaʾ|Kéfāʾ]] cita ese pasaje: «*los* neaniskoi *de ustedes verán visiones*» (*Hechos de los Apóstoles* 2:17).
+[[Yoʾel|YōʾÉl]] prometía sueños a los ancianos y visiones a los *baḥūřīm* (*Joel* 3:1). [[Kefaʾ|Kéfāʾ]] cita ese pasaje: «*los* neaniskoi *de ustedes verán visiones*» (*Hechos de los Apóstoles* 2:17).
 
 ### Los que sirven
 
-La palabra designa también al joven de servicio. [[Shappiraʾ|Shappīřāʾ]] muere poco después de [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], su **ʾīsh**; los *neaniskoi* entran, se la llevan y la entierran (*Hechos de los Apóstoles* 5:10).
+La palabra designa también al joven de servicio. [[Shappiraʾ|Shappīřāʾ]] muere poco después de [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], su **ʾīsh**; los *neaniskoi* entran, se la llevan y la entierran (*Hechos de los Apóstoles* 5:10).
 
 En el sepulcro vacío, las mujeres ven a «*un* neaniskon *sentado a la derecha, vestido con una túnica blanca*» (*Marcos* 16:5). El relato no dice quién es.
 

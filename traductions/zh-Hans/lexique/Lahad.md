@@ -30,3 +30,5 @@ Lāhad（拉¯哈德）只被提到一次，排在兄弟 [[ʾAḥumay|ʾĂḥūm
 ## Source
 
 3855 · לָהַד
+
+Nature : personne

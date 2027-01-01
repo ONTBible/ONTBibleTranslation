@@ -8,7 +8,7 @@
 
 A candidate is examined, he is found to lack what is needed, he is turned down. (*apodokimazō* / ἀποδοκιμάζω) is to reject ==after examining==. Someone looked, and then said no.
 
-In the Septuagint, the Greek translation of the Hebrew Bible, the eight uses compared all stand for the same verb: (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), to reject. [[Yirmeyahu|Yiřməyāhū]] uses it for a metal that the smelter cannot manage to purify: “*rejected silver, they have been called, for* **YHWH** *has rejected them*” (*Jeremiah* 6:30).
+In the Septuagint, the Greek translation of the Hebrew Bible, the eight uses compared all stand for the same verb: (*māʾas* / מָאַס | *apodokimazō* / ἀποδοκιμάζω), to reject. [[Yirmeyahu|YiřməYāhū]] uses it for a metal that the smelter cannot manage to purify: “*rejected silver, they have been called, for* **YHWH** *has rejected them*” (*Jeremiah* 6:30).
 
 The Hebrew has *māʾas* again in the psalm of the builders (*Psalms* 118:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes it: “*The stone that the builders* apedokimasan, *that very one has become the head of the corner*” (*Matthew* 21:42). The people who turn it down know their trade.
 

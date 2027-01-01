@@ -12,7 +12,7 @@
 
 ## Aus der Zerstreuung wird ein Amt
 
-Ihr Vater hatte von Léwī und [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] gesagt: „*Ich werde sie in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] aufteilen, ich werde sie in [[Yisraʾel|Yisřāʾél]] zerstreuen*“ (*Genesis* 49:7). Die Zerstreuung findet wirklich statt, aber in einer anderen Form.
+Ihr Vater hatte von Léwī und [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] gesagt: „*Ich werde sie in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] aufteilen, ich werde sie in [[Yisraʾel|YisřāʾÉl]] zerstreuen*“ (*Genesis* 49:7). Die Zerstreuung findet wirklich statt, aber in einer anderen Form.
 
 Am Fuß des Berges, nach dem goldenen Kalb, stellt sich [[Moshèh]] an das Tor des Lagers und ruft: „*Wer für **YHWH** ist, zu mir!*“ — und ==alle Söhne von Léwī== sammeln sich bei ihm (*Exodus* 32:26).
 
@@ -22,7 +22,7 @@ Léwī wird kein Gebiet erhalten. „***YHWH** ist sein Erbe*“ (*Deuteronomium
 
 Als **YHWH** [[ʾAhăřon]] den Dienst anvertraut, sagt er ihm, er soll seine Brüder herantreten lassen, den Stamm Léwī: *wə-yillāwū ʿālèkhā* — ==sie sollen sich dir anschließen== (*Numeri* 18:2). Es ist das Verb der Geburt, *yillāwèh*. Der Text hebt es nicht hervor; er wiederholt es.
 
-Und *Numeri* 3:12 sagt, wen sie ersetzen: **YHWH** nimmt die Ləwiyyim ==an die Stelle jedes Erstgeborenen== von [[Yisřāʾél]]. Der ganze Stamm steht für die Erstgeborenen aller anderen.
+Und *Numeri* 3:12 sagt, wen sie ersetzen: **YHWH** nimmt die Ləwiyyim ==an die Stelle jedes Erstgeborenen== von [[YisřāʾÉl]]. Der ganze Stamm steht für die Erstgeborenen aller anderen.
 
 [[Moshèh]] und [[ʾAhăřon]] sind selbst aus diesem Haus (*Exodus* 6:16-20).
 
@@ -59,3 +59,5 @@ Das andere Haus der Söhne von [[Leʾah|Léʾāh]], das der Könige: [[Yehudah|Y
 G3017 · Λευί
 
 Diese Nummer gilt auch für den Mann, etwa zwanzigmal. Häufiger nennt der hebräische Text den Stamm, etwa vierzigmal. Der *léwī*, „der aus Léwī“, ist für das Wörterbuch ein anderes Wort, 3881.
+
+Nature : personne · peuple

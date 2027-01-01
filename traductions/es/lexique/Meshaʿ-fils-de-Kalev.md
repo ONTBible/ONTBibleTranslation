@@ -39,3 +39,5 @@ Otra persona lo lleva.
 ## Source
 
 4337 · מֵישָׁע
+
+Nature : personne

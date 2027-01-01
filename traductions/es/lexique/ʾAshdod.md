@@ -24,9 +24,9 @@ El texto añade una observación de apariencia anodina: «*Por eso los **kohăn�
 
 Luego «*la mano de **YHWH** fue pesada*» sobre la ciudad (*1 Samuel* 5:6), y el arca parte hacia [[Gat|Gath]].
 
-La ciudad permanece en la palabra de los **nəvīʾīm**. Cuando el general de [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], viene a tomarla, [[Yeshaʿyahu|Yəshaʿyāhū]] anda tres años desnudo y descalzo, como un cautivo, ==señal viviente== de lo que espera a [[Mitsřayim]] y a [[Koush|Kūsh]], en quienes se ponía la confianza (*Isaías* 20:1-6). Las inscripciones de [[Sargon-melekh-d-ʾAshshur|Sařgōn]] cuentan la misma campaña. Azuru, el rey de la ciudad, había dejado de pagar el tributo. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] sitió ʾAshdōd, la tomó, y ==puso en ella un gobernador==. Era hacia 712 antes de nuestra era. Antes, [[ʿUzziyyāhū]] había derribado su muralla (*2 Crónicas* 26:6). [[Tsefanyah|Tsəfanyāh]] anuncia que la expulsarán en pleno mediodía (*Sofonías* 2:4).
+La ciudad permanece en la palabra de los **nəvīʾīm**. Cuando el general de [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], viene a tomarla, [[Yeshaʿyahu|YəshaʿYāhū]] anda tres años desnudo y descalzo, como un cautivo, ==señal viviente== de lo que espera a [[Mitsřayim]] y a [[Koush|Kūsh]], en quienes se ponía la confianza (*Isaías* 20:1-6). Las inscripciones de [[Sargon-melekh-d-ʾAshshur|Sařgōn]] cuentan la misma campaña. Azuru, el rey de la ciudad, había dejado de pagar el tributo. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] sitió ʾAshdōd, la tomó, y ==puso en ella un gobernador==. Era hacia 712 antes de nuestra era. Antes, [[ʿUzziYYāhū]] había derribado su muralla (*2 Crónicas* 26:6). [[Tsefanyah|TsəfanYāh]] anuncia que la expulsarán en pleno mediodía (*Sofonías* 2:4).
 
-A la vuelta del exilio, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encuentra a hombres de [[Yehudah|Yəhūdāh]] casados con mujeres de ʾAshdōd. «*La mitad de sus hijos hablaba el ʾashdōdīth, y no sabían hablar el yəhūdīth*» (*Nehemías* 13:23-24). El verbo traducido por «saber» es **nākhař**, aquel por el cual ==se coloca una cosa dentro o fuera==. La ciudad ha entrado en las casas por la boca de los niños.
+A la vuelta del exilio, [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] encuentra a hombres de [[Yehudah|Yəhūdāh]] casados con mujeres de ʾAshdōd. «*La mitad de sus hijos hablaba el ʾashdōdīth, y no sabían hablar el yəhūdīth*» (*Nehemías* 13:23-24). El verbo traducido por «saber» es **nākhař**, aquel por el cual ==se coloca una cosa dentro o fuera==. La ciudad ha entrado en las casas por la boca de los niños.
 
 En la *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], después de haber dejado al eunuco en el camino de [[ʿAzzāh]], «*se encontró en Azōtos*», y anunció la buena noticia de ciudad en ciudad a lo largo de la costa (*Hechos de los Apóstoles* 8:40).
 
@@ -38,7 +38,7 @@ Frente a (*ʾAshdōd* / אַשְׁדּוֹד), el griego (*Azōtos* / Ἄζωτ�
 
 ## Ver también
 
-Las cinco ciudades: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] y ʾAshdōd. El campeón que cae del mismo modo, sobre su rostro: [[Golyat|Golyāth]]. El **nāvīʾ** que anda desnudo por ella: [[Yeshaʿyahu|Yəshaʿyāhū]].
+Las cinco ciudades: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] y ʾAshdōd. El campeón que cae del mismo modo, sobre su rostro: [[Golyat|Golyāth]]. El **nāvīʾ** que anda desnudo por ella: [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Cómo lo sabemos
 
@@ -52,3 +52,5 @@ Las cinco ciudades: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾA
 
 795 · אַשְׁדּוֹד
 G108 · Ἄζωτος
+
+Nature : lieu

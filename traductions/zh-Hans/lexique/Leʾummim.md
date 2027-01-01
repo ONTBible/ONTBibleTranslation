@@ -33,3 +33,5 @@ Ləʾummīm（乐乌姆米¯姆）是 [[Dedan-fils-de-Yoqshan|Dədān]]（得达
 ## Source
 
 3817 · לְאֻמִּים
+
+Nature : peuple

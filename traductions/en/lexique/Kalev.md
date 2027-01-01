@@ -41,7 +41,7 @@ And *ʿéqèv*, “because”, is from the root of the heel, that of [[Yaʿaqov-
 
 ## Forty-five years later
 
-[[Yisraʾel|Yisřāʾél]] has entered the land. Kālév comes to find [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: “*today I am eighty-five years old; my strength today is what it was on the day [[Mosheh|Moshèh]] sent me*” (*Joshua* 14:10-11). And he asks for ==the very mountain== that had frightened them: “*give me this mountain; the [[ʿAnaqim|ʿĂnāqīm]] are there, and large fortified towns; perhaps* **YHWH** *will be with me*” (14:12).
+[[Yisraʾel|YisřāʾÉl]] has entered the land. Kālév comes to find [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: “*today I am eighty-five years old; my strength today is what it was on the day [[Mosheh|Moshèh]] sent me*” (*Joshua* 14:10-11). And he asks for ==the very mountain== that had frightened them: “*give me this mountain; the [[ʿAnaqim|ʿĂnāqīm]] are there, and large fortified towns; perhaps* **YHWH** *will be with me*” (14:12).
 
 He receives [[Ḥevron|Ḥèvřōn]]. And he drives out of it ==the same three names==: [[Sheshay|Shéshay]], [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] and [[Talmay-fils-de-ʿAnaq|Talmay]], the children of [[ʿAnaq|ʿĂnāq]] (*Joshua* 15:14). The names that the explorers had brought back from [[Ḥevron|Ḥèvřōn]], forty-five years earlier, are those he drives out of it.
 
@@ -78,3 +78,5 @@ One other person bears it.
 Several people bear this name; the number 3612 belongs to all of them.
 
 The Hebrew text counts separately *kèlèv*, the dog (number 3611), and the place named Kālév ʾÈfřāthāh in *1 Chronicles* 2:24 (number 3613).
+
+Nature : personne

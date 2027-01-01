@@ -27,3 +27,5 @@ Puřāh es el joven servidor de [[Gidʿon|Gidʿōn]]. El campamento de [[Midyan|
 ## Source
 
 6513 · פֻּרָה
+
+Nature : personne

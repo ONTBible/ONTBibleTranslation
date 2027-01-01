@@ -13,7 +13,7 @@
 
 ## 王的卫队
 
-Pəléthī（珀莱锡¯）从来不单独出现，总是说“[[Kereti|Kəřéthī]]（柯嘞锡¯）*和 Pəléthī*（珀莱锡¯）”。他们是 [[Dawid|Dāwid]]（达¯威德）的贴身士兵，由 [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]（伯纳¯雅¯胡¯）统领（*撒母耳记下* 8:18）。
+Pəléthī（珀莱锡¯）从来不单独出现，总是说“[[Kereti|Kəřéthī]]（柯嘞锡¯）*和 Pəléthī*（珀莱锡¯）”。他们是 [[Dawid|Dāwid]]（达¯威德）的贴身士兵，由 [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]（伯纳¯雅¯胡¯）统领（*撒母耳记下* 8:18）。
 
 古时候，许多王都把自己的护卫交给外族人：这些人不属于任何支派，只听王一个人的。这里大概也是这样。
 
@@ -27,7 +27,7 @@ Pəléthī（珀莱锡¯）从来不单独出现，总是说“[[Kereti|Kəřét
 
 ## 另见
 
-他们的统领：[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]（伯纳¯雅¯胡¯）。他们的王：[[Dawid|Dāwid]]（达¯威德）。
+他们的统领：[[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]（伯纳¯雅¯胡¯）。他们的王：[[Dawid|Dāwid]]（达¯威德）。
 
 ## 我们从哪里知道
 
@@ -39,3 +39,5 @@ Pəléthī（珀莱锡¯）从来不单独出现，总是说“[[Kereti|Kəřét
 ## Source
 
 6432 · פְּלֵתִי
+
+Nature : peuple

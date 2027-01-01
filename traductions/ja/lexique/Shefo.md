@@ -32,3 +32,5 @@
 ## Source
 
 8195 · שְׁפוֹ
+
+Nature : personne

@@ -47,7 +47,7 @@ Children: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] and [[Naḥshon|N
 Two other people bear it.
 
 - [[ʿAmminadav-aux-chars-dans-le-Cantique|ʿAmmīnādāv, with the chariots in the Song of Songs]]
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, leader of the sons of ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, leader of the sons of ʿUzzīʾÉl]]
 
 ## How we know this
 
@@ -62,3 +62,5 @@ Two other people bear it.
 G284 · Ἀμιναδάβ
 
 Several people bear this name; the number 5992 belongs to all of them.
+
+Nature : personne

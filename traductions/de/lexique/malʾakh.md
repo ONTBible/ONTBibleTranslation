@@ -35,7 +35,7 @@ Der ==malʾākh== von **YHWH** redet bald in seinem eigenen Namen, bald so, als 
 
 Meistens hat er auch keinen Namen. Einer weigert sich sogar, ihn zu nennen: „*Warum fragst du nach meinem **shém**? Er übersteigt dich*“ (*Richter* 13:18).
 
-Im hebräischen Korpus bekommen nur zwei einen Namen, beide im Buch *Daniel*: [[Gavriʾel|Gavřīʾél]] (8:16) und [[Mikhaʾel|Mīkhāʾél]] (10:13). Ein Lehrer des Talmud, Shimʿōn ben Lāqīsh, sagte, diese Namen seien mit den Verschleppten aus [[Bavel|Bāvèl]] heraufgekommen. Ein ==malʾākh== bleibt einer auch mit Namen. Die Aufgabe ist dieselbe, der Name kommt hinzu.
+Im hebräischen Korpus bekommen nur zwei einen Namen, beide im Buch *Daniel*: [[Gavriʾel|GavřīʾÉl]] (8:16) und [[Mikhaʾel|MīkhāʾÉl]] (10:13). Ein Lehrer des Talmud, Shimʿōn ben Lāqīsh, sagte, diese Namen seien mit den Verschleppten aus [[Bavel|Bāvèl]] heraufgekommen. Ein ==malʾākh== bleibt einer auch mit Namen. Die Aufgabe ist dieselbe, der Name kommt hinzu.
 
 ## An einer Quelle in der Wüste
 

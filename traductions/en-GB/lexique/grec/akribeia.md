@@ -10,7 +10,7 @@
 
 This is the care of someone who goes right down to the detail. (*akribeia* / ἀκρίβεια) is precision, and also strictness: that of a fleet kept in good order, that of a law applied to the letter. With money, it is thrift, sometimes stinginess.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] introduces himself to the crowd in [[Yerushalayim|Yəřūshālayim]]. Born in [[Tarsos]], he grew up here, “*at the feet of* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], *taught according to the* akribeia *of the* Tōřāh *of the fathers*” (*Acts of the Apostles* 22:3). For him the word is a title of honour. It may refer to the exactness of the teaching he received, or to the strictness of the *Tōřāh* itself.
+[[Shaʾul-de-Tarsos|Shāʾūl]] introduces himself to the crowd in [[Yerushalayim|Yəřūshālayim]]. Born in [[Tarsos]], he grew up here, “*at the feet of* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]], *taught according to the* akribeia *of the* Tōřāh *of the fathers*” (*Acts of the Apostles* 22:3). For him the word is a title of honour. It may refer to the exactness of the teaching he received, or to the strictness of the *Tōřāh* itself.
 
 ## How we know this
 

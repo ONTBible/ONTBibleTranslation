@@ -27,3 +27,5 @@
 ## Source
 
 3838 · לְבָנָה
+
+Nature : personne

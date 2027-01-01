@@ -10,7 +10,7 @@ Una mujer está dando a luz, y grita. Es la escena del Apocalipsis: «*está emb
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lo toma para sí mismo. Escribe a la gente de [[Galatia]]: «*hijos míos, por quienes de nuevo* ōdinō, *hasta que el Ungido tome forma en ustedes*» (*Gálatas* 4:19). ==Un hombre dice que está de parto==, y por segunda vez.
 
-Un poco más adelante cita a [[Yeshaʿyahu|Yəshaʿyāhū]], que le habla a una mujer estéril: «*estalla y grita, tú que no* ōdinousa» (*Gálatas* 4:27). El hebreo de *Isaías* 54:1 dice ahí *loʾ ḥālāh*, «no ha estado de parto».
+Un poco más adelante cita a [[Yeshaʿyahu|YəshaʿYāhū]], que le habla a una mujer estéril: «*estalla y grita, tú que no* ōdinousa» (*Gálatas* 4:27). El hebreo de *Isaías* 54:1 dice ahí *loʾ ḥālāh*, «no ha estado de parto».
 
 ## Cómo lo sabemos
 

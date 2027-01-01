@@ -26,7 +26,7 @@ C'est à [[Qedesh-de-Naftali|Qèdèsh]] qu'habite [[Baraq|Bāřāq]]. [[Devorah|
 
 Ils montent ensemble au mont [[Tavor|Tāvōř]], et ils gagnent. Dans le chant de victoire, Naftālī se tient « *sur les hauteurs du champ* » (*Juges* 5:18), là où l'on risque sa vie.
 
-Plus tard, des hommes de Naftālī répondent aussi à l'appel de [[Gidʿon|Gidʿōn]] (*Juges* 6:35). Et le jour où l'on fait de [[Dawid|Dāwid]] le **mèlèkh** de tout [[Yisraʾel|Yisřāʾél]], ceux de Naftālī arrivent avec des ânes, des chameaux et des mulets chargés de farine, de figues et de vin (*1 Chroniques* 12:41 (12:40)).
+Plus tard, des hommes de Naftālī répondent aussi à l'appel de [[Gidʿon|Gidʿōn]] (*Juges* 6:35). Et le jour où l'on fait de [[Dawid|Dāwid]] le **mèlèkh** de tout [[Yisraʾel|YisřāʾÉl]], ceux de Naftālī arrivent avec des ânes, des chameaux et des mulets chargés de farine, de figues et de vin (*1 Chroniques* 12:41 (12:40)).
 
 ## Le premier pays qui tombe
 
@@ -44,11 +44,11 @@ La forme ne change jamais, qu'il s'agisse du pays (*Matthieu* 4:15) ou de la tri
 
 ## Voir aussi
 
-Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Bilhah|Bilhāh]] sa mère.
+Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]] son père et [[Bilhah|Bilhāh]] sa mère.
 
 Ses frères et sœurs : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Ses enfants : [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] et [[Shillem|Shillém]].
+Ses enfants : [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] et [[Shillem|Shillém]].
 
 ## D'où nous le savons
 
@@ -61,3 +61,5 @@ Ses enfants : [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], 
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

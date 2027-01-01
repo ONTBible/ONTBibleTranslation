@@ -13,7 +13,7 @@
 
 ## Zwölf Quellen
 
-[[Yisraʾel|Yisřāʾél]] ist gerade durch das Meer gezogen. Drei Tage geht es durch die Wüste [[Shur|Shūř]], ohne Wasser zu finden (*Exodus* 15:22). In [[Marah|Māřāh]] gibt es welches, aber es ist bitter.
+[[Yisraʾel|YisřāʾÉl]] ist gerade durch das Meer gezogen. Drei Tage geht es durch die Wüste [[Shur|Shūř]], ohne Wasser zu finden (*Exodus* 15:22). In [[Marah|Māřāh]] gibt es welches, aber es ist bitter.
 
 Die nächste Station ist ʾÉlim. „*Dort waren zwölf Wasserquellen und siebzig Palmen, und sie lagerten dort, nahe am Wasser*“ (*Exodus* 15:27). ==Sonst erzählt der Text nichts: keine Klage, keinen Zorn.== Man trinkt und macht halt.
 
@@ -36,3 +36,5 @@ Die Station davor: [[Marah|Māřāh]]. Die Wüste, die man gerade durchquert hat
 ## Source
 
 362 · אֵילִם
+
+Nature : lieu

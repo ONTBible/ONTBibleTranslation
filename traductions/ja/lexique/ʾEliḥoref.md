@@ -14,15 +14,15 @@
 
 ## 王の書記
 
-ʾĔlīḥořèf（エ˘リ゚ーʿホレㇷ）と兄弟の[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）は、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の二人の書記です（*列王記上* 4:3）。[[Dawid|Dāwid]]（ダーウィㇳ゙）には一人しかいませんでした。王国が大きくなり、書くことも増えていたのでしょう。
+ʾĔlīḥořèf（エ˘リ゚ーʿホレㇷ）と兄弟の[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）は、[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）の二人の書記です（*列王記上* 4:3）。[[Dawid|Dāwid]]（ダーウィㇳ゙）には一人しかいませんでした。王国が大きくなり、書くことも増えていたのでしょう。
 
-二人は「[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（シーシャーʾ）*の息子*」です。これはたぶん、[[Dawid|Dāwid]]（ダーウィㇳ゙）の書記[[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（セ˘ラーヤー）の別の名です。節は二人と並べて、王の出来事を記録に残す役の[[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）を挙げます。こちらは、もう[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとで仕えていた人です。
+二人は「[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（シーシャーʾ）*の息子*」です。これはたぶん、[[Dawid|Dāwid]]（ダーウィㇳ゙）の書記[[Serayah-le-secretaire-de-Dawid|SəřāYāh]]（セ˘ラーヤー）の別の名です。節は二人と並べて、王の出来事を記録に残す役の[[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）を挙げます。こちらは、もう[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとで仕えていた人です。
 
 ## あわせて読む
 
-家：父[[Serayah-le-secretaire-de-Dawid|Səřāyāh]]（セ˘ラーヤー）。
+家：父[[Serayah-le-secretaire-de-Dawid|SəřāYāh]]（セ˘ラーヤー）。
 
-兄弟：[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]]（ア˘ʿヒッヤー）。
+兄弟：[[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiYYāh]]（ア˘ʿヒッヤー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@
 ## Source
 
 456 · אֱלִיחֹרֶף
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## El punto de partida
 
-Unos exiliados dejan [[Bavel|Bāvèl]] para volver a [[Yerushalayim|Yəřūshālayim]]. Los cuentan, familia por familia. Un grupo llega de cinco lugares, entre ellos [[Tel-Melaḥ|Tél Mèlaḥ]] y Tél Ḥařshāʾ. Y estos tienen un problema: «*no pudieron decir la casa de sus padres*» (*Esdras* 2:59). Nada prueba que sean de [[Yisraʾel|Yisřāʾél]].
+Unos exiliados dejan [[Bavel|Bāvèl]] para volver a [[Yerushalayim|Yəřūshālayim]]. Los cuentan, familia por familia. Un grupo llega de cinco lugares, entre ellos [[Tel-Melaḥ|Tél Mèlaḥ]] y Tél Ḥařshāʾ. Y estos tienen un problema: «*no pudieron decir la casa de sus padres*» (*Esdras* 2:59). Nada prueba que sean de [[Yisraʾel|YisřāʾÉl]].
 
 ==Los inscriben de todos modos.== Son seiscientos cincuenta y dos (*Esdras* 2:60). *Nehemías* 7:61-62 copia la lista y cuenta seiscientos cuarenta y dos.
 
@@ -23,7 +23,7 @@ El lugar está en Babilonia. No se ha encontrado.
 
 ## Ver también
 
-El otro montículo: [[Tel-Melaḥ|Tél Mèlaḥ]]. Las familias: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Un hombre del mismo nombre: [[Ḥarshaʾ|Ḥařshāʾ]].
+El otro montículo: [[Tel-Melaḥ|Tél Mèlaḥ]]. Las familias: [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|DəlāYāh]], [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|TōviYYāh]], [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Un hombre del mismo nombre: [[Ḥarshaʾ|Ḥařshāʾ]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ El otro montículo: [[Tel-Melaḥ|Tél Mèlaḥ]]. Las familias: [[Delayah-ancê
 ## Source
 
 8521 · תֵּל חַרְשָׁא
+
+Nature : lieu

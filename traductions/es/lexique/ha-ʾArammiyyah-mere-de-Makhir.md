@@ -17,13 +17,13 @@
 
 [[Menashsheh-fils-de-Yosef|Mənashshèh]] es el hijo primogénito de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Tiene una concubina, una esposa de segundo rango. Ella viene de [[ʾAram|ʾĂřām]], al septentrión.
 
-Trae al mundo a [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], luego a «[[Makhir-fils-de-Menashsheh|Mākhīř]]*, padre de [[Gilʿad-fils-de-Makhir|Gilʿād]]*» (*1 Crónicas* 7:14). ==La gente de [[Gilʿad|Gilʿād]] desciende, pues, de una extranjera cuyo nombre se ignora.== Es a [[Makhir-fils-de-Menashsheh|Mākhīř]] a quien [[Mosheh|Moshèh]] da esa región, al otro lado del [[Yarden|Yařdén]] (*Números* 32:40).
+Trae al mundo a [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], luego a «[[Makhir-fils-de-Menashsheh|Mākhīř]]*, padre de [[Gilʿad-fils-de-Makhir|Gilʿād]]*» (*1 Crónicas* 7:14). ==La gente de [[Gilʿad|Gilʿād]] desciende, pues, de una extranjera cuyo nombre se ignora.== Es a [[Makhir-fils-de-Menashsheh|Mākhīř]] a quien [[Mosheh|Moshèh]] da esa región, al otro lado del [[Yarden|Yařdén]] (*Números* 32:40).
 
 ## Ver también
 
 Su **ʾīsh**: [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-Sus hijos: [[Makhir-fils-de-Menashsheh|Mākhīř]] y [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]].
+Sus hijos: [[Makhir-fils-de-Menashsheh|Mākhīř]] y [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -36,3 +36,5 @@ Sus hijos: [[Makhir-fils-de-Menashsheh|Mākhīř]] y [[ʾAsriʾel-fils-de-Menash
 — · הָאֲרַמִּיָּה
 
 El número 761 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

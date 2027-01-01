@@ -24,7 +24,7 @@ El hebreo distinguía. El griego reúne, y esa palabra amplia es la que recibier
 
 ### La fórmula y su vecina
 
-«*La* basileia *de los* **shāmayim** *se ha acercado*», anuncia [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Mattityahu|Mattithyāhū]] (*Mateo* 4:17). En [[Markos|Mařqūs]], el mismo anuncio dice: «*la* basileia *de* **ʾĔlohīm**» (*Marcos* 1:15). Abbott-Smith considera equivalentes las dos expresiones, y relaciona la primera con el hebreo **malkhūth** **shāmayim**. Así que los **shāmayim** no dicen necesariamente dónde está.
+«*La* basileia *de los* **shāmayim** *se ha acercado*», anuncia [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Mattityahu|MattithYāhū]] (*Mateo* 4:17). En [[Markos|Mařqūs]], el mismo anuncio dice: «*la* basileia *de* **ʾĔlohīm**» (*Marcos* 1:15). Abbott-Smith considera equivalentes las dos expresiones, y relaciona la primera con el hebreo **malkhūth** **shāmayim**. Así que los **shāmayim** no dicen necesariamente dónde está.
 
 ### Ya, y todavía no
 

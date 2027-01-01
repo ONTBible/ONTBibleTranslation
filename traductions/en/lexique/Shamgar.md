@@ -14,7 +14,7 @@
 
 ## An ox driver's stick
 
-His whole story fits in one verse. Shamgař strikes down six hundred [[Pelishtim|Pəlishtīm]] with an ox goad, the long pointed stick used to drive the animals. “*He too saved [[Yisraʾel|Yisřāʾél]]*” (*Judges* 3:31).
+His whole story fits in one verse. Shamgař strikes down six hundred [[Pelishtim|Pəlishtīm]] with an ox goad, the long pointed stick used to drive the animals. “*He too saved [[Yisraʾel|YisřāʾÉl]]*” (*Judges* 3:31).
 
 ## Empty roads
 
@@ -33,3 +33,5 @@ House: [[ʿAnat|ʿĂnāth]], the father.
 ## Source
 
 8044 · שַׁמְגַּר
+
+Nature : personne

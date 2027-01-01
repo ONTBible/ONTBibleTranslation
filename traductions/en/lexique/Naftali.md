@@ -26,7 +26,7 @@ It is in [[Qedesh-de-Naftali|Qèdèsh]] that [[Baraq|Bāřāq]] lives. [[Devorah
 
 They go up Mount [[Tavor|Tāvōř]] together, and they win. In the victory song, Naftālī stands “*on the heights of the field*” (*Judges* 5:18), where people risk their lives.
 
-Later, men of Naftālī also answer the call of [[Gidʿon|Gidʿōn]] (*Judges* 6:35). And on the day [[Dawid|Dāwid]] is made **mèlèkh** of all [[Yisraʾel|Yisřāʾél]], those of Naftālī arrive with donkeys, camels and mules loaded with flour, figs and wine (*1 Chronicles* 12:41 (12:40)).
+Later, men of Naftālī also answer the call of [[Gidʿon|Gidʿōn]] (*Judges* 6:35). And on the day [[Dawid|Dāwid]] is made **mèlèkh** of all [[Yisraʾel|YisřāʾÉl]], those of Naftālī arrive with donkeys, camels and mules loaded with flour, figs and wine (*1 Chronicles* 12:41 (12:40)).
 
 ## The first land to fall
 
@@ -44,11 +44,11 @@ The form never changes, whether it is the land (*Matthew* 4:15) or the tribe (*R
 
 ## See also
 
-Parents: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], the father, and [[Bilhah|Bilhāh]], the mother.
+Parents: [[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]], the father, and [[Bilhah|Bilhāh]], the mother.
 
 Brothers and sisters: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] and [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
-Children: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] and [[Shillem|Shillém]].
+Children: [[Yaḥtseʾel|YaḥtsəʾÉl]], [[Guni-fils-de-Naftali|Gūnī]], [[Yetser-fils-de-Naftali|Yétsèř]] and [[Shillem|Shillém]].
 
 ## How we know this
 
@@ -61,3 +61,5 @@ Children: [[Yaḥtseʾel|Yaḥtsəʾél]], [[Guni-fils-de-Naftali|Gūnī]], [[Ye
 
 5321 · נַפְתָּלִי
 G3508 · Νεφθαλίμ
+
+Nature : personne · peuple

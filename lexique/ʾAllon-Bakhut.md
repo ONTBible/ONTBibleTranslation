@@ -37,3 +37,5 @@ Celle qui y repose : [[Devorah-nourrice-de-Rivqah|Dəvōřāh]]. Celle qu'elle a
 ## Source
 
 439 · אַלּוֹן בָּכוּת
+
+Nature : lieu

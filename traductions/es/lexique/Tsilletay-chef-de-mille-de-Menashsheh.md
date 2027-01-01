@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · צִלְּתַי
 
 Varias personas llevan este nombre; el número 6769 es el de todas ellas.
+
+Nature : personne

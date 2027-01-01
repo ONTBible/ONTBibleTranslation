@@ -13,7 +13,7 @@
 
 ## A Roman officer who prays
 
-Kornēlios is a centurion at [[Kaisareia-au-bord-de-la-mer|Kaisareia]], a port by the sea. He commands about a hundred soldiers in a troop called the Italian. He is not from [[Yisraʾel|Yisřāʾél]]. Yet he fears **ʾĔlohīm**, with all his house. He gives a great deal to the poor and prays without ceasing (*Acts of the Apostles* 10:2).
+Kornēlios is a centurion at [[Kaisareia-au-bord-de-la-mer|Kaisareia]], a port by the sea. He commands about a hundred soldiers in a troop called the Italian. He is not from [[Yisraʾel|YisřāʾÉl]]. Yet he fears **ʾĔlohīm**, with all his house. He gives a great deal to the poor and prays without ceasing (*Acts of the Apostles* 10:2).
 
 One day, at about three o'clock in the afternoon, he clearly sees a **malʾākh**, one sent by **ʾĔlohīm**, come into his house and call him by his name. He is afraid. The one sent reassures him: his prayers and his gifts have gone up to **ʾĔlohīm**. Then he gives him an order: to have a man called [[Kefaʾ|Shimʿōn]], nicknamed [[Kefaʾ|Kéfāʾ]], brought from [[Yafo|Yāfō]].
 
@@ -49,3 +49,5 @@ In [[Yerushalayim|Yəřūshālayim]], [[Kefaʾ|Kéfāʾ]] is reproached for havi
 G2883 · Κορνήλιος
 
 This name comes to us only from the Greek of the New Testament: Κορνήλιος.
+
+Nature : personne

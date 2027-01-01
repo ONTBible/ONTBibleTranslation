@@ -15,7 +15,7 @@
 
 ## Un nom, un sceau
 
-Řəḥōv n'est connu que par son sceau. Il est le dixième des [[Lewi|Ləwiyyim]] engagés par écrit, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] et [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Néhémie* 10:12 (10:11)).
+Řəḥōv n'est connu que par son sceau. Il est le dixième des [[Lewi|Ləwiyyim]] engagés par écrit, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] et [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] (*Néhémie* 10:12 (10:11)).
 
 Longtemps avant, un autre [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] avait pour fils [[Hadadʿezer|Hădadʿèzèř]], un **mèlèkh** que [[Dawid|Dāwid]] a battu (*2 Samuel* 8:3). Le Léwī et cet homme du pays d'[[ʾAram|ʾĂřām]] n'ont que le nom en commun.
 
@@ -37,3 +37,5 @@ Une autre personne le porte.
 — · רְחוֹב
 
 Plusieurs personnes portent ce nom ; le numéro 7340 est le leur à toutes.
+
+Nature : personne

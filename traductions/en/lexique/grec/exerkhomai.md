@@ -19,7 +19,7 @@ The Greeks also said it of an actor coming on stage, of an army setting out, of 
 
 In the Septuagint, the Greek translation of the Hebrew Bible, a single verb stands underneath almost everywhere: (*yātsāʾ* / יָצָא | *exerkhomai* / ἐξέρχομαι), 446 times out of 481. It is the verb of the going out from [[Mitsrayim|Mitsřayim]]: on that day, all the armies of **YHWH** “went out” of the land (*Exodus* 12:41).
 
-*Yātsāʾ* also tells of origin. From [[Beit-Leḥem|Béth Lèḥèm]], the one who will govern [[Yisraʾel|Yisřāʾél]] “will go out” (*Micah* 5:1), and *Matthew* 2:6 says it again with *exerkhomai*. The letter to the Hebrews speaks of descendants in the same way: they are “exelēluthotas *from the loins of* [[ʾAvraham|ʾAvřāhām]]” (*Hebrews* 7:5).
+*Yātsāʾ* also tells of origin. From [[Beit-Leḥem|Béth Lèḥèm]], the one who will govern [[Yisraʾel|YisřāʾÉl]] “will go out” (*Micah* 5:1), and *Matthew* 2:6 says it again with *exerkhomai*. The letter to the Hebrews speaks of descendants in the same way: they are “exelēluthotas *from the loins of* [[ʾAvraham|ʾAvřāhām]]” (*Hebrews* 7:5).
 
 ### What goes out without having feet
 

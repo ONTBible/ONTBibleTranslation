@@ -8,7 +8,7 @@
 
 Sheep gathered under someone's care: the (*poimnē* / ποίμνη) is the flock, and its name is related to *poimēn*, the shepherd. One Greek author even called humanity “the two-footed flock”.
 
-There is the flock that shepherds watch over at night (*Luke* 2:8), and the one whose milk the shepherd drinks (*1 Corinthians* 9:7). There is also the one that falls apart. On the evening when he is about to be arrested, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Zekharyah-le-naviʾ|Zəkhařyāh]] to his disciples: “*I will strike the shepherd, and the sheep of the* poimnēs *will be scattered*” (*Matthew* 26:31).
+There is the flock that shepherds watch over at night (*Luke* 2:8), and the one whose milk the shepherd drinks (*1 Corinthians* 9:7). There is also the one that falls apart. On the evening when he is about to be arrested, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quotes [[Zekharyah-le-naviʾ|ZəkhařYāh]] to his disciples: “*I will strike the shepherd, and the sheep of the* poimnēs *will be scattered*” (*Matthew* 26:31).
 
 Another time, he speaks of sheep that are not from this pen and that will hear his voice: “*and there will be one* poimnē, *one* poimēn” (*John* 10:16). ==In Greek, the flock and the shepherd sound almost the same.== The pen has a different name: *aulē*.
 

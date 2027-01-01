@@ -51,3 +51,5 @@ Four other people bear it.
 G2385 · Ἰάκωβος
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

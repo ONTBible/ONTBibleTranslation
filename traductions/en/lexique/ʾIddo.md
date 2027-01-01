@@ -15,7 +15,7 @@
 
 ʾIddō is in charge of a place called [[Kasifyaʾ|Kāsifyāʾ]], whose location is no longer known. Servants of the sanctuary live there. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], on his way to [[Yerushalayim|Yəřūshālayim]], needs them. He sends eleven men to him, and puts “*words in their mouths*”: he dictates the message to them (*Ezra* 8:17).
 
-ʾIddō must have accepted. The messengers come back with [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], a man of good sense, and his eighteen kinsmen, then twenty other men of [[Lewi|Léwī]] and two hundred and twenty servants (*Ezra* 8:18-20).
+ʾIddō must have accepted. The messengers come back with [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], a man of good sense, and his eighteen kinsmen, then twenty other men of [[Lewi|Léwī]] and two hundred and twenty servants (*Ezra* 8:18-20).
 
 ## How we know this
 
@@ -26,3 +26,5 @@
 ## Source
 
 112 · אִדּוֹ
+
+Nature : personne

@@ -20,7 +20,7 @@ Se llamaba Shimʿōn. Los textos le dan un padre, y no concuerdan en su nombre: 
 
 Tres *Bəsōřōth* cuentan el nuevo nombre, y no lo colocan en el mismo momento. En *Juan*, se da ==en el primer encuentro==: su hermano [[Andreas]] lo trae, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo mira, y habla (*Juan* 1:42). En *Marcos*, cuando los Doce son establecidos (*Marcos* 3:16). En *Mateo*, más tarde, en la región de [[Kaisareia-de-Filippos|Kaisareia]] de [[Filippos-tetrarque-de-l-Itouraia|Filippos]], con el juego de la piedra (*Mateo* 16:18).
 
-El corpus conoce **shémōth** que cambian: [[ʾAvřām]] pasa a ser [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] pasa a ser [[Yisřāʾél]]. Aquí nada se borra. En el último capítulo de *Juan*, a la orilla del lago, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo llama todavía tres veces «*Shimʿōn, hijo de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*» (*Juan* 21:15-17). ==El nuevo nombre se añade al antiguo, no lo reemplaza.==
+El corpus conoce **shémōth** que cambian: [[ʾAvřām]] pasa a ser [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] pasa a ser [[YisřāʾÉl]]. Aquí nada se borra. En el último capítulo de *Juan*, a la orilla del lago, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo llama todavía tres veces «*Shimʿōn, hijo de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*» (*Juan* 21:15-17). ==El nuevo nombre se añade al antiguo, no lo reemplaza.==
 
 ## El pescador
 
@@ -83,3 +83,5 @@ Langue : araméen
 El nombre solo nos llega por el griego de las *Bəsōřōth* y de las *ʾIggəřōth*, Κηφᾶς, que transcribe el arameo. ==No se le puede atribuir ningún número hebreo==: el texto hebreo no lleva esta palabra aramea.
 
 Lleva en cambio a su pariente hebreo, *kéf* (3710), en plural y solo dos veces: *Jeremías* 4:29 y *Job* 30:6.
+
+Nature : personne

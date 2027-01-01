@@ -15,7 +15,7 @@
 
 ʾIddō leitet einen Ort namens [[Kasifyaʾ|Kāsifyāʾ]], von dem man nicht mehr weiß, wo er lag. Dort leben Diener des Heiligtums. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], auf dem Weg nach [[Yerushalayim|Yəřūshālayim]], braucht sie. Er schickt elf Männer zu ihm und legt „*Worte in ihren Mund*“: Er gibt ihnen die Botschaft Wort für Wort vor (*Esra* 8:17).
 
-ʾIddō muss eingewilligt haben. Die Gesandten kommen zurück mit [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], einem klugen Mann, und seinen achtzehn Verwandten, dann mit zwanzig weiteren Männern aus [[Lewi|Léwī]] und zweihundertzwanzig Dienern (*Esra* 8:18-20).
+ʾIddō muss eingewilligt haben. Die Gesandten kommen zurück mit [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]], einem klugen Mann, und seinen achtzehn Verwandten, dann mit zwanzig weiteren Männern aus [[Lewi|Léwī]] und zweihundertzwanzig Dienern (*Esra* 8:18-20).
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@
 ## Source
 
 112 · אִדּוֹ
+
+Nature : personne

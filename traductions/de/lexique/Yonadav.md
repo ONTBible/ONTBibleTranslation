@@ -38,3 +38,5 @@ Das Haus: [[Shimʿah-fils-de-Yishay|Shimʿāh]], der Vater.
 ## Source
 
 3122 · יוֹנָדָב
+
+Nature : personne

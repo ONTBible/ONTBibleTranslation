@@ -19,7 +19,7 @@
 
 ## 祖传的行当
 
-Shallūm（沙勒鲁¯姆）是 [[Qoraḥ|Qořaḥ]]（廓喇合）的后代。他和他的兄弟们看守帐幕的门槛。他们的祖先早就看守 **YHWH** 营地的入口（*历代志上* 9:19）。==守门，是他们祖上传下来的产业。==他的长子 [[Mattityah-fils-de-Shallum|Mattithyāh]]（玛特提思雅¯°）干的是另一样活：管铁板上烤的薄饼（*历代志上* 9:31）。
+Shallūm（沙勒鲁¯姆）是 [[Qoraḥ|Qořaḥ]]（廓喇合）的后代。他和他的兄弟们看守帐幕的门槛。他们的祖先早就看守 **YHWH** 营地的入口（*历代志上* 9:19）。==守门，是他们祖上传下来的产业。==他的长子 [[Mattityah-fils-de-Shallum|MattithYāh]]（玛特提思雅¯°）干的是另一样活：管铁板上烤的薄饼（*历代志上* 9:31）。
 
 ## 归来的一家
 
@@ -27,7 +27,7 @@ Shallūm（沙勒鲁¯姆）是 [[Qoraḥ|Qořaḥ]]（廓喇合）的后代。�
 
 ## 另见
 
-儿子：[[Mattityah-fils-de-Shallum|Mattithyāh]]（玛特提思雅¯°）。
+儿子：[[Mattityah-fils-de-Shallum|MattithYāh]]（玛特提思雅¯°）。
 
 ## 同名的人
 
@@ -35,15 +35,15 @@ Shallūm（沙勒鲁¯姆）是 [[Qoraḥ|Qořaḥ]]（廓喇合）的后代。�
 
 - [[Shallum-fils-de-Shaʾul|Shallum（沙勒鲁姆），Shāʾūl（沙¯乌¯勒）的儿子]]
 - [[Shallum-fils-de-Tiqwah|Shallum（沙勒鲁姆），Tiqwāh（提刻娃¯°）的儿子]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），Yiřməyāhū（易尔默雅¯胡¯）父亲的兄弟]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum（沙勒鲁姆），YiřməYāhū（易尔默雅¯胡¯）父亲的兄弟]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum（沙勒鲁姆），娶了外族女人的守门人]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），Maʿăséyāhū（玛亚˘塞雅¯胡¯）的父亲]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），Yəḥizqiyyāhū（耶希兹季伊雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum（沙勒鲁姆），MaʿăséYāhū（玛亚˘塞雅¯胡¯）的父亲]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum（沙勒鲁姆），YəḥizqiYYāhū（耶希兹季伊雅¯胡¯）的父亲]]
 - [[Shallum-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 Shallūm（沙勒鲁¯姆）]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm（沙勒鲁¯姆），Hallōḥésh（哈勒罗¯黑什）的儿子]]
 - [[Shallum-fils-de-Sismay|Shallūm（沙勒鲁¯姆），Sismay（西斯玛伊）的儿子]]
 - [[Shallum-fils-de-Tsadoq|Shallūm（沙勒鲁¯姆），Tsādōq（察¯多¯刻）的儿子]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），Yoʾshiyyāhū（约′席伊雅¯胡¯）的儿子]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm（沙勒鲁¯姆），YoʾshiYYāhū（约′席伊雅¯胡¯）的儿子]]
 - [[Shallum-fils-de-Yavesh|Shallūm（沙勒鲁¯姆），Yāvésh（雅¯韦什）的儿子]]
 
 ## 我们从哪里知道
@@ -57,3 +57,5 @@ Shallūm（沙勒鲁¯姆）是 [[Qoraḥ|Qořaḥ]]（廓喇合）的后代。�
 — · שַׁלּוּם
 
 叫这个名字的不止一个人；编号 7967 是他们共用的。
+
+Nature : personne

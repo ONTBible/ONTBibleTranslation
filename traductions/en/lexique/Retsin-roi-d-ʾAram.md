@@ -15,13 +15,13 @@
 
 ## An alliance against Yəřūshālayim
 
-Řətsīn reigns in [[Dammeseq|Dammèsèq]]. With [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], he begins to attack [[Yehudah|Yəhūdāh]] under [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Kings* 15:37). He goes on under [[ʾAḥaz|ʾĀḥāz]]. The two kings surround [[Yerushalayim|Yəřūshālayim]], but they cannot take it (*2 Kings* 16:5).
+Řətsīn reigns in [[Dammeseq|Dammèsèq]]. With [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], he begins to attack [[Yehudah|Yəhūdāh]] under [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Kings* 15:37). He goes on under [[ʾAḥaz|ʾĀḥāz]]. The two kings surround [[Yerushalayim|Yəřūshālayim]], but they cannot take it (*2 Kings* 16:5).
 
 Further south, he succeeds. He seizes [[ʾElat|ʾÉlath]], a port on the Red Sea, and drives the people of [[Yehudah|Yəhūdāh]] out of it (*2 Kings* 16:6).
 
 ## A smoking brand
 
-The **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] reassures [[ʾAḥaz|ʾĀḥāz]]. These two enemies are only pieces of wood that are almost burned out (*Isaiah* 7:4). “*The head of [[ʾAram|ʾĂřām]] is [[Dammeseq|Dammèsèq]], and the head of [[Dammeseq|Dammèsèq]] is Řətsīn*” (*Isaiah* 7:8). So there is only a man there.
+The **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] reassures [[ʾAḥaz|ʾĀḥāz]]. These two enemies are only pieces of wood that are almost burned out (*Isaiah* 7:4). “*The head of [[ʾAram|ʾĂřām]] is [[Dammeseq|Dammèsèq]], and the head of [[Dammeseq|Dammèsèq]] is Řətsīn*” (*Isaiah* 7:8). So there is only a man there.
 
 ## The death of Řətsīn
 
@@ -45,3 +45,5 @@ One other person bears it.
 — · רְצִין
 
 Several people bear this name; the number 7526 belongs to all of them.
+
+Nature : personne

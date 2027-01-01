@@ -1,4 +1,4 @@
-# Yèḥdəyāhū, guardián de las asnas de Dāwid
+# YèḥdəYāhū, guardián de las asnas de Dāwid
 
 ## Pronunciación
 
@@ -11,17 +11,17 @@
 
 ## El **Shém**
 
-(*Yèḥdəyāhū* / יֶחְדְּיָהוּ) es probablemente un deseo: «¡que **YHWH** dé la alegría!»
+(*YèḥdəYāhū* / יֶחְדְּיָהוּ) es probablemente un deseo: «¡que **YHWH** dé la alegría!»
 
 ## Las burras del rey
 
-El burro lleva las cargas, y la gente monta en él. La burra vale mucho, porque da crías. Yèḥdəyāhū guarda las de [[Dawid|Dāwid]] (*1 Crónicas* 27:30). Lo llaman el [[Meronot|Méřonothī]]. Mucho más tarde, otro hombre del mismo lugar ayudará a levantar de nuevo la muralla de [[Yerushalayim|Yəřūshālayim]], junto a la gente de [[Givʿon|Givʿōn]] (*Nehemías* 3:7). Su aldea debía de encontrarse, pues, cerca de esa ciudad.
+El burro lleva las cargas, y la gente monta en él. La burra vale mucho, porque da crías. YèḥdəYāhū guarda las de [[Dawid|Dāwid]] (*1 Crónicas* 27:30). Lo llaman el [[Meronot|Méřonothī]]. Mucho más tarde, otro hombre del mismo lugar ayudará a levantar de nuevo la muralla de [[Yerushalayim|Yəřūshālayim]], junto a la gente de [[Givʿon|Givʿōn]] (*Nehemías* 3:7). Su aldea debía de encontrarse, pues, cerca de esa ciudad.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yeḥdeyahu-fils-de-Shevuʾel|Yèḥdəyāhū, hijo de Shəvūʾél]]
+- [[Yeḥdeyahu-fils-de-Shevuʾel|YèḥdəYāhū, hijo de ShəvūʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · יֶחְדְּיָהוּ
 
 Varias personas llevan este nombre; el número 3165 es el de todas ellas.
+
+Nature : personne

@@ -32,3 +32,5 @@ The one who comes from there: [[Palti-fils-de-Layish|Paltī]]. The neighbouring 
 ## Source
 
 1554 · גַּלִּים
+
+Nature : lieu

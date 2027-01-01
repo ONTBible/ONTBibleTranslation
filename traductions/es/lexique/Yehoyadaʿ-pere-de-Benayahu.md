@@ -1,4 +1,4 @@
-# Yəhōyādāʿ, padre de Bənāyāhū
+# Yəhōyādāʿ, padre de BənāYāhū
 
 ## Pronunciación
 
@@ -14,34 +14,34 @@
 
 ## Siempre «hijo de Yəhōyādāʿ»
 
-Este nombre se lee unas veinte veces, y casi siempre en la misma expresión: «[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]*, hijo de Yəhōyādāʿ*». Ese hijo, [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], es el jefe de la guardia de [[Dawid|Dāwid]], y luego el del ejército de [[Shelomoh|Shəlomoh]]. Otros hombres se llamaban Bənāyāhū en la misma época. El nombre del padre permitía saber de cuál se hablaba.
+Este nombre se lee unas veinte veces, y casi siempre en la misma expresión: «[[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]*, hijo de Yəhōyādāʿ*». Ese hijo, [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], es el jefe de la guardia de [[Dawid|Dāwid]], y luego el del ejército de [[Shelomoh|Shəlomoh]]. Otros hombres se llamaban BənāYāhū en la misma época. El nombre del padre permitía saber de cuál se hablaba.
 
-## Una familia de Qavtsəʾél
+## Una familia de QavtsəʾÉl
 
-Un versículo dice un poco más. Presenta a [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] como «*hijo de Yəhōyādāʿ, hijo de un hombre valiente, de numerosas hazañas, de [[Qavtseʾel|Qavtsəʾél]]*» (*1 Crónicas* 11:22). El valor parece, pues, venir de lejos en esta casa.
+Un versículo dice un poco más. Presenta a [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] como «*hijo de Yəhōyādāʿ, hijo de un hombre valiente, de numerosas hazañas, de [[Qavtseʾel|QavtsəʾÉl]]*» (*1 Crónicas* 11:22). El valor parece, pues, venir de lejos en esta casa.
 
-La frase deja una duda. El hombre de numerosas hazañas puede ser el padre de Yəhōyādāʿ, o bien el propio [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. [[Qavtseʾel|Qavtsəʾél]], su ciudad, se encuentra al mediodía de [[Yehudah|Yəhūdāh]], cerca de la frontera de [[ʾEdom|ʾĔdōm]] (*Josué* 15:21).
+La frase deja una duda. El hombre de numerosas hazañas puede ser el padre de Yəhōyādāʿ, o bien el propio [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. [[Qavtseʾel|QavtsəʾÉl]], su ciudad, se encuentra al mediodía de [[Yehudah|Yəhūdāh]], cerca de la frontera de [[ʾEdom|ʾĔdōm]] (*Josué* 15:21).
 
 ## ¿Era kohén?
 
-Una lista de los jefes de tropas lo da a pensar. En ella, [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] es «*hijo de Yəhōyādāʿ, el **kohén***», el que sirve en el santuario (*1 Crónicas* 27:5). ==Es el único lugar que le da ese título.==
+Una lista de los jefes de tropas lo da a pensar. En ella, [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] es «*hijo de Yəhōyādāʿ, el **kohén***», el que sirve en el santuario (*1 Crónicas* 27:5). ==Es el único lugar que le da ese título.==
 
 Otro pasaje va quizá en el mismo sentido. Cuando las tribus vienen a [[Ḥevron|Ḥèvřōn]] para hacer de [[Dawid|Dāwid]] su **mèlèkh**, un Yəhōyādāʿ conduce a la gente de [[ʾAharon|ʾAhăřon]], la familia de los **kohănīm**. Trae a tres mil setecientos hombres (*1 Crónicas* 12:28 (12:27)). Nada prueba que sea la misma persona.
 
 ## El nombre vuelve
 
-Más tarde, un [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], «*hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]*», aconseja al **mèlèkh** (*1 Crónicas* 27:34). Si se trata del mismo [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], le había dado a su hijo el nombre de su padre.
+Más tarde, un [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], «*hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]]*», aconseja al **mèlèkh** (*1 Crónicas* 27:34). Si se trata del mismo [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]], le había dado a su hijo el nombre de su padre.
 
 ## Ver también
 
-Su hijo: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]].
+Su hijo: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
 - [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ, consejero de Dāwid]]
-- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén antes que Tsəfanyāh]]
+- [[Yehoyadaʿ-kohen-avant-Tsefanyah|Yəhōyādāʿ, kohén antes que TsəfanYāh]]
 - [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ, marido de Yəhōshèvaʿ]]
 
 ## Cómo lo sabemos
@@ -55,3 +55,5 @@ Otras tres personas lo llevan.
 — · יְהוֹיָדָע
 
 Varias personas llevan este nombre; el número 3077 es el de todas ellas.
+
+Nature : personne

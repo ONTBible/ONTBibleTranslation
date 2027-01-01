@@ -40,3 +40,5 @@ Der den Befehl gegeben hat: [[Koresh|Kōřèsh]]. Der danach suchen lässt: [[Da
 307 · אַחְמְתָא
 
 Langue : araméen
+
+Nature : lieu

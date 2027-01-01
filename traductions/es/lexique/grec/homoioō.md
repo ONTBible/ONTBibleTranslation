@@ -20,7 +20,7 @@ El otro sentido toca la cosa misma: hacer semejante, o volverse semejante. En [[
 
 La Septuaginta, la traducción griega de la Biblia hebrea, solo ofrece ocho usos comparados. Seis veces el hebreo tiene (*dāmāh* / דָּמָה | *homoioō* / ὁμοιόω), «parecerse».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita uno de esos versículos, de [[Yeshaʿyahu|Yəshaʿyāhū]]. Si **YHWH** no nos hubiera dejado una semilla, «*como* [[Sedom|Sədom]] *habríamos llegado a ser, y como* [[ʿAmorah|ʿĂmořāh]] *nos* hōmoiōthēmen» (*Romanos* 9:29). En hebreo, el versículo termina en *dāmīnū*, «nos pareceríamos» (*Isaías* 1:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita uno de esos versículos, de [[Yeshaʿyahu|YəshaʿYāhū]]. Si **YHWH** no nos hubiera dejado una semilla, «*como* [[Sedom|Sədom]] *habríamos llegado a ser, y como* [[ʿAmorah|ʿĂmořāh]] *nos* hōmoiōthēmen» (*Romanos* 9:29). En hebreo, el versículo termina en *dāmīnū*, «nos pareceríamos» (*Isaías* 1:9).
 
 ## Cómo lo sabemos
 

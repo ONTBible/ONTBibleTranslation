@@ -30,3 +30,5 @@
 ## Source
 
 3818 · לֹא עַמִּי
+
+Nature : personne

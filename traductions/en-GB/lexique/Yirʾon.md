@@ -34,3 +34,5 @@ Its neighbours on the list: [[Migdal-ʾEl|Migdal-ʾÉl]], [[Ḥorem|Ḥŏřém]]
 ## Source
 
 3375 · יִרְאוֹן
+
+Nature : lieu

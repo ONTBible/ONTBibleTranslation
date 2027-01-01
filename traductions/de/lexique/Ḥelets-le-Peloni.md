@@ -25,7 +25,7 @@ Die Liste sagt genauer, dass er „*von den Söhnen von [[ʾEfrayim|ʾÈfřayim]
 
 Eine weitere Person trägt ihn.
 
-- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, Sohn von ʿĂzařyāh]]
+- [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts, Sohn von ʿĂzařYāh]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · חֶלֶץ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2503 gehört ihnen allen.
+
+Nature : personne

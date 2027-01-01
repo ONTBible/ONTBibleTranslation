@@ -27,3 +27,5 @@ Ləvānāh（レ゚˘ヴァーナー）の子らは、[[Netinim|Nəthīnīm]]（
 ## Source
 
 3838 · לְבָנָה
+
+Nature : personne

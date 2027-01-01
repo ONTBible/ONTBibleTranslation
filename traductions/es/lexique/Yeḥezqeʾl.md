@@ -1,4 +1,4 @@
-# Yəḥèzqéʾl, hijo de Būzī
+# YəḥèzqÉʾl, hijo de Būzī
 
 ## Pronunciación
 
@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Yəḥèzqéʾl* / יְחֶזְקֵאל) — un verbo en inacabado, y **ʾÉl**. El verbo es *ḥāzaq* (חָזַק): ==ser firme, resistir, endurecerse==. El nombre dice, pues, ==**ʾÉl** afirma, da firmeza==, o ==que **ʾÉl** dé firmeza== — el hebreo deja las dos lecturas.
+(*YəḥèzqÉʾl* / יְחֶזְקֵאל) — un verbo en inacabado, y **ʾÉl**. El verbo es *ḥāzaq* (חָזַק): ==ser firme, resistir, endurecerse==. El nombre dice, pues, ==**ʾÉl** afirma, da firmeza==, o ==que **ʾÉl** dé firmeza== — el hebreo deja las dos lecturas.
 
 Y el libro emplea esa palabra ==en el momento exacto en que lo envía==. El pueblo hacia el que parte tiene el **lév** *ḥāzaq*, duro, cerrado (*Ezequiel* 2:4). Entonces **YHWH** dice: «*mira, he hecho tu cara* ḥăzāqīm *contra sus caras, y tu frente* ḥāzaq *contra sus frentes*» (*Ezequiel* 3:8). ==A la dureza le opone algo más duro.==
 
@@ -31,7 +31,7 @@ Casi siempre lo llaman de la misma manera: *bèn-ʾādām* (בֶּן־אָדָם
 
 Come un rollo, y es dulce como la miel (*Ezequiel* 3:3). Su lengua se le pega al paladar, y se queda mudo (*Ezequiel* 3:26). Graba la ciudad en un ladrillo y luego se acuesta delante de ella: trescientos noventa días sobre un lado, cuarenta sobre el otro (*Ezequiel* 4:1-6).
 
-Y el día en que muere su mujer — ==la alegría de sus ojos== —, se le prohíbe llorarla. El pueblo pregunta por qué. La respuesta es el único lugar, con *Ezequiel* 1:3, donde ==su nombre aparece en su libro==: «*Yəḥèzqéʾl será para ustedes una señal*» (*Ezequiel* 24:24).
+Y el día en que muere su mujer — ==la alegría de sus ojos== —, se le prohíbe llorarla. El pueblo pregunta por qué. La respuesta es el único lugar, con *Ezequiel* 1:3, donde ==su nombre aparece en su libro==: «*YəḥèzqÉʾl será para ustedes una señal*» (*Ezequiel* 24:24).
 
 ## Lo que ve marcharse, y volver
 
@@ -43,7 +43,7 @@ La última palabra de su libro es un nombre de ciudad: *YHWH shāmmāh* (יְה�
 
 ## El libro que lleva su nombre
 
-*Yəḥèzqéʾl*, que la ONT coloca entre los **Nəvīʾīm**. La ONT hace de él ==una puerta hacia los Nistāřōth== — la visión del primer capítulo, la casa cósmica de los capítulos 40 a 48 —, y se queda entre los **Nəvīʾīm**: una puerta no es una morada.
+*YəḥèzqÉʾl*, que la ONT coloca entre los **Nəvīʾīm**. La ONT hace de él ==una puerta hacia los Nistāřōth== — la visión del primer capítulo, la casa cósmica de los capítulos 40 a 48 —, y se queda entre los **Nəvīʾīm**: una puerta no es una morada.
 
 Una cosa que conviene saber: ==el libro no emplea nunca la palabra **mèřkāvāh**==. Es la palabra de las *Crónicas* para el carro de los **kəřuvīm** (*1 Crónicas* 28:18), y es la tradición la que la puso sobre su visión. Ben Sira, que escribe en hebreo en el siglo II antes de nuestra era, resume su vida por lo que vio: ==el carro== (*Eclesiástico* 49:8).
 
@@ -51,7 +51,7 @@ Una cosa que conviene saber: ==el libro no emplea nunca la palabra **mèřkāvā
 
 El texto hebreo lleva este nombre tres veces. La tercera es ==otro hombre==: el jefe de la vigésima de las clases de **kohén**, en tiempos de [[Dāwid]] (*1 Crónicas* 24:16).
 
-El libro habla también de un [[Daniyyeʾl|Danʾel]] justo y sabio, con [[Noaḥ]] y [[ʾIyyōv]] (*Ezequiel* 14:14; 28:3). ¿Es [[Dāniyyéʾl]], o un sabio más antiguo? ==La ONT no decide.==
+El libro habla también de un [[Daniyyeʾl|Danʾel]] justo y sabio, con [[Noaḥ]] y [[ʾIyyōv]] (*Ezequiel* 14:14; 28:3). ¿Es [[DāniyyÉʾl]], o un sabio más antiguo? ==La ONT no decide.==
 
 ## Ver también
 
@@ -59,13 +59,13 @@ Lo que ve: **kāvōd**, **mèřkāvāh**, **řūaḥ**.
 
 Donde vive: [[Kevar|Kəvāř]], en [[Kasdīm]].
 
-Los otros **nəvīʾīm**: [[Yirmeyahu|Yiřməyāhū]], mayor que él, que se quedó en [[Yerushalayim|Yəřūshālayim]], y [[Yeshaʿyahu|Yəshaʿyāhū]], que también vio el trono.
+Los otros **nəvīʾīm**: [[Yirmeyahu|YiřməYāhū]], mayor que él, que se quedó en [[Yerushalayim|Yəřūshālayim]], y [[Yeshaʿyahu|YəshaʿYāhū]], que también vio el trono.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[Yeḥezqeʾl-kohen-du-vingtieme-tour|Yəḥèzqéʾl, kohén del vigésimo turno]]
+- [[Yeḥezqeʾl-kohen-du-vingtieme-tour|YəḥèzqÉʾl, kohén del vigésimo turno]]
 
 ## Cómo lo sabemos
 
@@ -79,3 +79,5 @@ Otra persona lo lleva.
 — · יְחֶזְקֵאל
 
 Varias personas llevan este nombre; el número 3168 es el de todas ellas.
+
+Nature : personne

@@ -20,7 +20,7 @@ De fait, le nom bouge d'un livre à l'autre : Bəʿon (*Nombres* 32:3), Béth Ba
 
 ## La pierre de Méshaʿ
 
-Au IXᵉ siècle avant notre ère, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** de [[Moʾav|Mōʾāv]], reprend le plateau. Il fait graver ses travaux sur une pierre, et ==la ville y est nommée parmi celles qu'il a bâties==. Bien plus tard, quand [[Yeḥezqeʾl|Yəḥèzqéʾl]] et [[Yirmeyahu|Yiřməyāhū]] en parlent, elle est encore à [[Moʾav|Mōʾāv]]. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la compte dans « *la splendeur du pays* » (*Ézéchiel* 25:9).
+Au IXᵉ siècle avant notre ère, [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** de [[Moʾav|Mōʾāv]], reprend le plateau. Il fait graver ses travaux sur une pierre, et ==la ville y est nommée parmi celles qu'il a bâties==. Bien plus tard, quand [[Yeḥezqeʾl|YəḥèzqÉʾl]] et [[Yirmeyahu|YiřməYāhū]] en parlent, elle est encore à [[Moʾav|Mōʾāv]]. [[Yeḥezqeʾl|YəḥèzqÉʾl]] la compte dans « *la splendeur du pays* » (*Ézéchiel* 25:9).
 
 ## Où elle se trouve
 
@@ -36,3 +36,5 @@ On la reconnaît dans les ruines de Maʿin, à environ six kilomètres de Madaba
 ## Source
 
 1186 · בַּעַל מְעוֹן
+
+Nature : lieu

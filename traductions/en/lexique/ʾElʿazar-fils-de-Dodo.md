@@ -14,7 +14,7 @@
 
 ## The hand stuck to the sword
 
-ʾÈlʿāzāř, son of [[Dodo-pere-d-ʾElʿazar|Dōdō]], is one of the three greatest fighters of [[Dawid|Dāwid]]. One day, facing the [[Pelishtim|Pəlishtīm]], the men of [[Yisraʾel|Yisřāʾél]] fall back. He stays. He strikes “*until his hand grew tired, and his hand stayed stuck to the sword*” (*2 Samuel* 23:10).
+ʾÈlʿāzāř, son of [[Dodo-pere-d-ʾElʿazar|Dōdō]], is one of the three greatest fighters of [[Dawid|Dāwid]]. One day, facing the [[Pelishtim|Pəlishtīm]], the men of [[Yisraʾel|YisřāʾÉl]] fall back. He stays. He strikes “*until his hand grew tired, and his hand stayed stuck to the sword*” (*2 Samuel* 23:10).
 
 **YHWH** gave a great victory that day, the story says. The troop came back behind him, only to gather the spoils.
 
@@ -49,3 +49,5 @@ Nine other people bear it.
 — · אֶלְעָזָר
 
 Several people bear this name; the number 499 belongs to all of them.
+
+Nature : personne

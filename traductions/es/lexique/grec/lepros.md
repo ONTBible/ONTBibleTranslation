@@ -13,7 +13,7 @@
 
 En griego, el adjetivo significa primero «escamoso, rugoso». Se decía de una orilla igual que de una piel. Usado como nombre, designa al hombre que tiene *lepra*. En la Septuaginta, la traducción griega de la Biblia hebrea, traduce siete de las siete veces el verbo (*tsāřaʿ* / צָרַע | *lepros* / λεπρός), padecer ese mal.
 
-En la sinagoga, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recuerda que había muchos *leproi* en [[Yisraʾel|Yisřāʾél]] en tiempos de [[ʾElishaʿ|ʾĔlīshāʿ]], «*y ninguno de ellos fue purificado, sino* [[Naʿaman|Naʿămān]], *el hombre* de [[ʾAram|ʾĂřām]]» (*Lucas* 4:27).
+En la sinagoga, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recuerda que había muchos *leproi* en [[Yisraʾel|YisřāʾÉl]] en tiempos de [[ʾElishaʿ|ʾĔlīshāʿ]], «*y ninguno de ellos fue purificado, sino* [[Naʿaman|Naʿămān]], *el hombre* de [[ʾAram|ʾĂřām]]» (*Lucas* 4:27).
 
 La palabra puede también quedarse pegada a un nombre. En [[Beit-Anyah|Béth-ʿAnyāh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está en la casa de «[[Shimʿon-le-lepreux|Shimʿōn]] *el* leprou» (*Mateo* 26:6). El versículo no dice si todavía lo era.
 

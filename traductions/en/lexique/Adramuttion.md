@@ -35,3 +35,5 @@ Its region: [[Musia]]. Its province: [[Asia]]. The port where they leave the shi
 ## Source
 
 G98 · Ἀδραμυττηνός
+
+Nature : lieu

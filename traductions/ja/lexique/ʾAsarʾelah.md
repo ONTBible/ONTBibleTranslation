@@ -21,7 +21,7 @@
 
 家：父[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）。
 
-兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）、[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（ネ˘サ゚ンヤー）。
+兄弟：[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）、[[Yosef-fils-d-ʾAsaf|Yōséf]]（ヨーセーㇷ）、[[Netanyah-fils-d-ʾAsaf|NəthanYāh]]（ネ˘サ゚ンヤー）。
 
 ## どうして分かるのか
 
@@ -32,3 +32,5 @@
 ## Source
 
 841 · אֲשַׂרְאֵלָה
+
+Nature : personne

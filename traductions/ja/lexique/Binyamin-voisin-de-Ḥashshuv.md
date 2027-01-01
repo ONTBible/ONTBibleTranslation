@@ -34,3 +34,5 @@ Binyāmin（ビンヤーミン）と[[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]
 — · בִּנְיָמִן
 
 この名を持つ人は何人もいます。1144番は、その全員に共通の番号です。
+
+Nature : personne

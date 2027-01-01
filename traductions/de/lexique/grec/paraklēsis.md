@@ -17,7 +17,7 @@ Das Deutsche wählt je nach Satz. Leute bitten „*mit viel* paraklēsis“ daru
 
 ### Der erwartete Trost
 
-In [[Yerushalayim|Yəřūshālayim]] lebt [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], ein Mann, „*der auf die* paraklēsis von [[Yisraʾel|Yisřāʾél]] *wartete*“ (*Lukas* 2:25). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, erlaubt nur wenige Vergleiche: acht Stellen. Die Hälfte entspricht hebräischen Nomen aus der Familie von *nāḥam*, „trösten“, alle bei den **nəvīʾīm**.
+In [[Yerushalayim|Yəřūshālayim]] lebt [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], ein Mann, „*der auf die* paraklēsis von [[Yisraʾel|YisřāʾÉl]] *wartete*“ (*Lukas* 2:25). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, erlaubt nur wenige Vergleiche: acht Stellen. Die Hälfte entspricht hebräischen Nomen aus der Familie von *nāḥam*, „trösten“, alle bei den **nəvīʾīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] macht daraus einen Titel: „**ʾĔlohīm** *aller* paraklēsis“ (*2. Korinther* 1:3). Dieser Brief enthält allein elf der neunundzwanzig Stellen.
 

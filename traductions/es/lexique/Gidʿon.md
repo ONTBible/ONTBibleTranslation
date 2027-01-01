@@ -26,13 +26,13 @@ Por la mañana, la ciudad quiere su muerte. Su padre responde: si [[Baʿal]] es 
 
 Es la explicación del relato. Varios estudiosos piensan que el nombre quería decir al principio otra cosa: «*que [[Baʿal]] sea grande*». En todo caso existía en tiempos de los jueces: se ha leído, escrito con tinta, en un cantarito encontrado cerca de [[Lakhish|Lākhīsh]], que data de hacia 1100 antes de nuestra era. ==Nada dice que sea el cántaro de Gidʿōn==; es el mismo nombre, en la misma época.
 
-Cuando [[Midyan|Midyān]] y sus aliados cruzan y acampan en el valle de [[Yizreʿeʾl|Yizřəʿèʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — el verbo de la ropa, con la **řūaḥ** como sujeto. Él toca el *shōfāř*, y el clan de [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] se levanta detrás de él. El mismo giro vuelve para [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Crónicas* 12:19 (12:18)) y para [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]], hijo de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el **kohén** (*2 Crónicas* 24:20), cada vez justo antes de que un hombre hable o actúe por los demás.
+Cuando [[Midyan|Midyān]] y sus aliados cruzan y acampan en el valle de [[Yizreʿeʾl|YizřəʿÈʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — el verbo de la ropa, con la **řūaḥ** como sujeto. Él toca el *shōfāř*, y el clan de [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] se levanta detrás de él. El mismo giro vuelve para [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Crónicas* 12:19 (12:18)) y para [[Zekharyah-fils-de-Yehoyadaʿ|ZəkhařYāh]], hijo de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el **kohén** (*2 Crónicas* 24:20), cada vez justo antes de que un hombre hable o actúe por los demás.
 
 ### Lo que sigue
 
 Pide señales, y el corpus se las concede: el vellón mojado sobre la era seca, luego seco sobre la era mojada — la **gizzāh** sostiene la escena.
 
-Su ejército es reducido de treinta y dos mil hombres a trescientos, para que [[Yisřāʾél]] no diga: *mi mano me ha salvado*. De noche, los trescientos rompen cántaros donde arden antorchas, y el campamento de [[Midyan|Midyān]] se vuelve contra sí mismo.
+Su ejército es reducido de treinta y dos mil hombres a trescientos, para que [[YisřāʾÉl]] no diga: *mi mano me ha salvado*. De noche, los trescientos rompen cántaros donde arden antorchas, y el campamento de [[Midyan|Midyān]] se vuelve contra sí mismo.
 
 Cuando le ofrecen reinar, a él y a sus hijos después de él, se niega en tres tiempos: «no gobernaré sobre ustedes, y mi hijo no gobernará sobre ustedes: **YHWH** gobernará sobre ustedes» (*Jueces* 8:23). Luego se hace un efod con el oro del botín, y ==eso se convierte en una trampa para su casa==. El corpus sostiene las dos cosas juntas, sin hacerlas concordar.
 
@@ -61,3 +61,5 @@ La señal: **gizzāh**. El hijo con **shém** de rey: [[ʾĂvīmèlèkh]]. Lo qu
 
 1439 · גִּדְעוֹן
 G1066 · Γεδεών
+
+Nature : personne

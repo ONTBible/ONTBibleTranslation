@@ -23,7 +23,7 @@ The plural also says a whole length of time: “*I am with you all the* hēmeras
 
 ### The day that is coming
 
-[[Yoʾel|Yōʾél]] announced the *yōm* of **YHWH**, “*great and fearsome*” (*Joel* 3:4 (2:31)). The letters take up this expectation. They speak of the “*day of anger*” (*Romans* 2:5), of “*the* hēmera *of our Lord* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” (*2 Corinthians* 1:14), or simply of “the *hēmera*”. ==That day is the day of judging.==
+[[Yoʾel|YōʾÉl]] announced the *yōm* of **YHWH**, “*great and fearsome*” (*Joel* 3:4 (2:31)). The letters take up this expectation. They speak of the “*day of anger*” (*Romans* 2:5), of “*the* hēmera *of our Lord* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]” (*2 Corinthians* 1:14), or simply of “the *hēmera*”. ==That day is the day of judging.==
 
 This explains a surprising expression. [[Shaʾul-de-Tarsos|Shāʾūl]] cares little about being examined “*by a human* hēmeras” (*1 Corinthians* 4:3): he means a court of men.
 

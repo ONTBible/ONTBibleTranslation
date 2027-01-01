@@ -1,4 +1,4 @@
-# ʾĂmařyāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）
+# ʾĂmařYāh（阿˘玛尔雅¯°），作家族首领的 kohén（科亥恩）
 
 ## 读音
 
@@ -10,30 +10,30 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂmařyāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”，照字面是“说了”，来自 *ʾāmař*（阿¯玛尔），说。Yāh 是 **YHWH** 的简短形式。
+（*ʾĂmařYāh* / אֲמַרְיָה）（阿˘玛尔雅¯°）的意思是“Yāh 许诺了”，照字面是“说了”，来自 *ʾāmař*（阿¯玛尔），说。Yāh 是 **YHWH** 的简短形式。
 
 ## 三份名单，一个名字
 
-ʾĂmařyāh（阿˘玛尔雅¯°）是 **kohănīm**（科哈˘尼¯姆）的一位首领，他们是在圣所里供职的人。他跟着第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）上来。他的名字在名单里排第四，后面是 [[Mallukh-kohen-chef-de-famille|Mallūkh]]（玛勒鲁¯赫）和 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 12:2）。
+ʾĂmařYāh（阿˘玛尔雅¯°）是 **kohănīm**（科哈˘尼¯姆）的一位首领，他们是在圣所里供职的人。他跟着第一批人从 [[Bavel|Bāvèl]]（巴¯苇勒）上来。他的名字在名单里排第四，后面是 [[Mallukh-kohen-chef-de-famille|Mallūkh]]（玛勒鲁¯赫）和 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 12:2）。
 
 到了下一代，他家的首领是 [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]]（耶荷¯海¯纳¯恩；*尼希米记* 12:13）。
 
-在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时候，有一个 ʾĂmařyāh（阿˘玛尔雅¯°）在百姓的誓约上盖了印，排在 [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]]（帕什户¯尔）和 [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh]]（玛勒基伊雅¯°）中间（*尼希米记* 10:4 (10:3)）。
+在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时候，有一个 ʾĂmařYāh（阿˘玛尔雅¯°）在百姓的誓约上盖了印，排在 [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř]]（帕什户¯尔）和 [[Malkiyyah-kohen-qui-scelle-l-engagement|MalkiYYāh]]（玛勒基伊雅¯°）中间（*尼希米记* 10:4 (10:3)）。
 
 ## 一个人，还是一个家族？
 
-第一批人归来，和立这份誓约，中间隔着两代人。所以文书上的 ʾĂmařyāh（阿˘玛尔雅¯°），也许是一个后代，用了祖先的名字。也可能是整个家族用这个名字立约。文本没有解释。**kohănīm**（科哈˘尼¯姆）和众人一起答应的事，末尾一句话就说完了：“*我们不会丢下我们上帝的殿*”（*尼希米记* 10:40 (10:39)）。
+第一批人归来，和立这份誓约，中间隔着两代人。所以文书上的 ʾĂmařYāh（阿˘玛尔雅¯°），也许是一个后代，用了祖先的名字。也可能是整个家族用这个名字立约。文本没有解释。**kohănīm**（科哈˘尼¯姆）和众人一起答应的事，末尾一句话就说完了：“*我们不会丢下我们上帝的殿*”（*尼希米记* 10:40 (10:39)）。
 
 ## 同名的人
 
 另有六个人也叫这个名字。
 
-- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařyāh（阿˘玛尔雅¯°）]]
-- [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
-- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařyāh（阿˘玛尔雅¯°），Shəfatyāh（舍法特雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh（阿˘玛尔雅¯°），ʿĂzařyāh（亚˘扎尔雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥizqiyyāh（希兹季伊雅¯°）的儿子]]
-- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařyāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
+- [[ʾAmaryah-de-la-seconde-famille-de-Bani|第二个 Bānī（巴¯尼¯）家族的 ʾĂmařYāh（阿˘玛尔雅¯°）]]
+- [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh（阿˘玛尔雅¯°），Məřāyōth（默喇¯约¯思）的儿子]]
+- [[ʾAmaryah-fils-de-Shefatyah|ʾĂmařYāh（阿˘玛尔雅¯°），ShəfatYāh（舍法特雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh（阿˘玛尔雅¯°），ʿĂzařYāh（亚˘扎尔雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařYāh（阿˘玛尔雅¯°），ḤizqiYYāh（希兹季伊雅¯°）的儿子]]
+- [[ʾAmaryah-fils-de-Ḥevron|ʾĂmařYāh（阿˘玛尔雅¯°），Ḥèvřōn（鹤弗啰¯恩）的儿子]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · אֲמַרְיָה
 
 叫这个名字的不止一个人；编号 568 是他们共用的。
+
+Nature : personne

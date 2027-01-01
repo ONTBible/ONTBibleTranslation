@@ -29,7 +29,7 @@ La fórmula «estos son los *tōlədoth* de» vuelve a lo largo del *Génesis*, 
 - **ʾĀdām**, en una variante: «*Este es el libro de los* tōlədoth *de **ʾĀdām***» (5:1).
 - [[Noaḥ]] (6:9), luego sus hijos (10:1).
 - [[Shem-fils-de-Noaḥ|Shém]] (11:10), luego [[Teraḥ|Tèřaḥ]] (11:27).
-- [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), luego [[Yitsḥaq|Yitsḥāq]] (25:19).
+- [[Yishmaʿeʾl|YishmāʿÉʾl]] (25:12), luego [[Yitsḥaq|Yitsḥāq]] (25:19).
 - [[ʿEsaw|ʿÉsāw]] (36:1 y 36:9), luego [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
 
 Mira a quién encuentras al otro lado de la puerta. La de [[Teraḥ|Tèřaḥ]] da a la historia de [[ʾAvraham|ʾAvřāhām]]. La de [[Yitsḥaq|Yitsḥāq]] da a la de sus gemelos. ==Se nombra al padre, y se cuenta a los hijos.==

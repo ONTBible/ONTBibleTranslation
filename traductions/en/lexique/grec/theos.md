@@ -19,7 +19,7 @@ In [[Lustra]], a crippled man has just stood up, and he is walking. The crowd sh
 
 The Septuagint, the Greek translation of the Hebrew Bible, took this common noun for (**ʾĔlohīm** / אֱלֹהִים | *theos* / θεός): 2,153 of the 2,677 uses compared. It also uses it for **ʾÉl**, 142 times. As for the Name, **YHWH**, it seldom becomes *theos*: about four times in a hundred.
 
-The two words are alike in one way. **ʾĔlohīm**, like *theos*, can refer to the one who is [[Yisraʾel|Yisřāʾél]]'s own, or to the **ʾĕlohīm** of the **gōyim**. Yet Hebrew has a plural form in both cases. Greek has to choose: *theos* or *theoi*.
+The two words are alike in one way. **ʾĔlohīm**, like *theos*, can refer to the one who is [[Yisraʾel|YisřāʾÉl]]'s own, or to the **ʾĕlohīm** of the **gōyim**. Yet Hebrew has a plural form in both cases. Greek has to choose: *theos* or *theoi*.
 
 ### “You are theoi”
 

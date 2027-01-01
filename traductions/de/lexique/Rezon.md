@@ -16,7 +16,7 @@
 
 Řəzōn, Sohn von [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], dient zuerst [[Hadadʿezer|Hădadʿèzèř]], dem **mèlèkh** von [[Tsovah|Tsōvāh]]. Er verlässt ihn und flieht. Als [[Dawid|Dāwid]] [[Tsovah|Tsōvāh]] schlägt, sammelt er Männer und wird ihr **sař**, ihr Anführer. Die Bande lässt sich in [[Dammeseq|Dammèsèq]] nieder und übernimmt dort die Macht (*1. Könige* 11:23-24).
 
-Die Erzählung sagt, dass **ʾĔlohīm** ihn gegen [[Shelomoh|Shəlomoh]] aufstehen ließ. Er bleibt der Feind von [[Yisraʾel|Yisřāʾél]] „*alle Tage von [[Shelomoh|Shəlomoh]]*“, und er herrscht über [[ʾAram|ʾĂřām]] (*1. Könige* 11:25).
+Die Erzählung sagt, dass **ʾĔlohīm** ihn gegen [[Shelomoh|Shəlomoh]] aufstehen ließ. Er bleibt der Feind von [[Yisraʾel|YisřāʾÉl]] „*alle Tage von [[Shelomoh|Shəlomoh]]*“, und er herrscht über [[ʾAram|ʾĂřām]] (*1. Könige* 11:25).
 
 ## Siehe auch
 
@@ -31,3 +31,5 @@ Das Haus: [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], der Vater.
 ## Source
 
 7331 · רְזוֹן
+
+Nature : personne

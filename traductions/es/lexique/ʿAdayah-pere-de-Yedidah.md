@@ -1,4 +1,4 @@
-# ʿĂdāyāh, padre de Yədīdāh
+# ʿĂdāYāh, padre de Yədīdāh
 
 ## Pronunciación
 
@@ -9,13 +9,13 @@
 
 ## El **Shém**
 
-(*ʿĂdāyāh* / עֲדָיָה). El nombre significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
+(*ʿĂdāYāh* / עֲדָיָה). El nombre significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
 
 ## El hombre de Botsqath
 
-ʿĂdāyāh vive en [[Botsqat|Botsqath]]. Es una ciudad de [[Yehudah|Yəhūdāh]], citada en otro lugar entre [[Lakhish|Lākhīsh]] y [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Su hija [[Yedidah|Yədīdāh]] se casó con el **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāYāh vive en [[Botsqat|Botsqath]]. Es una ciudad de [[Yehudah|Yəhūdāh]], citada en otro lugar entre [[Lakhish|Lākhīsh]] y [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Su hija [[Yedidah|Yədīdāh]] se casó con el **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
-El hijo de ambos, [[Yoʾshiyyahu|Yoʾshiyyāhū]], llega a ser **mèlèkh** a los ocho años. ʿĂdāyāh es, pues, el abuelo de un rey niño. Solo se lo conoce por esta frase (*2 Reyes* 22:1).
+El hijo de ambos, [[Yoʾshiyyahu|YoʾshiYYāhū]], llega a ser **mèlèkh** a los ocho años. ʿĂdāYāh es, pues, el abuelo de un rey niño. Solo se lo conoce por esta frase (*2 Reyes* 22:1).
 
 ## Ver también
 
@@ -25,11 +25,11 @@ Su hija: [[Yedidah|Yədīdāh]].
 
 Otras cinco personas lo llevan.
 
-- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh de la primera familia de Bānī]]
-- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh de la segunda familia de Bānī]]
-- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, hijo de Shimʿī]]
-- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh, hijo de Yōyāřīv]]
-- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, hijo de Yəřoḥām]]
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāYāh de la primera familia de Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāYāh de la segunda familia de Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāYāh, hijo de Shimʿī]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāYāh, hijo de Yōyāřīv]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh, hijo de Yəřoḥām]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras cinco personas lo llevan.
 — · עֲדָיָה
 
 Varias personas llevan este nombre; el número 5718 es el de todas ellas.
+
+Nature : personne

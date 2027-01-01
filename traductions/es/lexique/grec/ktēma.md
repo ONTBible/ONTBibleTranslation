@@ -10,7 +10,7 @@ Lo que uno ha adquirido y ahora es suyo: un (*ktēma* / κτῆμα). El nombre 
 
 Un joven oye a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] decirle que venda lo que posee y se lo dé a los pobres. Se va entristecido, «*porque tenía muchos* ktēmata» (*Mateo* 19:22). El texto no precisa cuáles.
 
-Los primeros discípulos, en cambio, «*vendían los* ktēmata *y los bienes, y los repartían entre todos*» (*Hechos de los Apóstoles* 2:45). Más adelante, [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], con [[Shappiraʾ|Shappīřāʾ]], su **ʾishshāh**, vende «*un* ktēma» (*Hechos de los Apóstoles* 5:1). Dos versículos después, [[Kefaʾ|Kéfāʾ]] habla del precio «del terreno»: esta vez sí se sabe de qué bien se trata.
+Los primeros discípulos, en cambio, «*vendían los* ktēmata *y los bienes, y los repartían entre todos*» (*Hechos de los Apóstoles* 2:45). Más adelante, [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]], con [[Shappiraʾ|Shappīřāʾ]], su **ʾishshāh**, vende «*un* ktēma» (*Hechos de los Apóstoles* 5:1). Dos versículos después, [[Kefaʾ|Kéfāʾ]] habla del precio «del terreno»: esta vez sí se sabe de qué bien se trata.
 
 ## Cómo lo sabemos
 

@@ -26,3 +26,5 @@ El versículo de Nətsīaḥ es muy corto: «*los hijos de Nətsīaḥ, los hijo
 ## Source
 
 5335 · נְצִיחַ
+
+Nature : personne

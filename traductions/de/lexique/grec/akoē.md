@@ -14,7 +14,7 @@
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, stehen an 33 von 36 verglichenen Stellen Wörter aus der Familie von „hören“ darunter: *shāmaʿ*, das Verb, *shémaʿ*, das Gerücht, und (*shəmūʿāh* / שְׁמוּעָה | *akoē* / ἀκοή), die Nachricht.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] fragt: „*Wer hat unserer* shəmūʿāh *vertraut?*“ (*Jesaja* 53:1). Der Satz wird zweimal auf Griechisch aufgenommen, mit *akoē* (*Johannes* 12:38, *Römer* 10:16). Ist es die Nachricht, die wir bekommen haben, oder die, die wir überbringen? „Unsere“ lässt beides offen.
+[[Yeshaʿyahu|YəshaʿYāhū]] fragt: „*Wer hat unserer* shəmūʿāh *vertraut?*“ (*Jesaja* 53:1). Der Satz wird zweimal auf Griechisch aufgenommen, mit *akoē* (*Johannes* 12:38, *Römer* 10:16). Ist es die Nachricht, die wir bekommen haben, oder die, die wir überbringen? „Unsere“ lässt beides offen.
 
 ### Was aus dem Hören entsteht
 

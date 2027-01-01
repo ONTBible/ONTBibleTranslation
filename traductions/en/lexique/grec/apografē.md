@@ -15,7 +15,7 @@ A name, a piece of land, a flock: they are written on a list, and the tax will f
 
 A birth is dated this way: “*this was the first* apografē*, when* [[Kurenios|Kurēnios]] *was governing Syria*” (*Luke* 2:2).
 
-In *Acts of the Apostles*, [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] reminds the council that “*in the days of the* apografē”, [[Yehudah-de-Galil|Yəhūdāh of Gālīl]] rose up and drew people after him. He perished, and his followers were scattered (*Acts of the Apostles* 5:37).
+In *Acts of the Apostles*, [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] reminds the council that “*in the days of the* apografē”, [[Yehudah-de-Galil|Yəhūdāh of Gālīl]] rose up and drew people after him. He perished, and his followers were scattered (*Acts of the Apostles* 5:37).
 
 ## How we know this
 

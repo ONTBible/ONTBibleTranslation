@@ -1,4 +1,4 @@
-# ʾĂviyyāh, Sohn von Shəmūʾél
+# ʾĂviYYāh, Sohn von ShəmūʾÉl
 
 ## Aussprache
 
@@ -11,36 +11,36 @@
 
 ## Der **Shém**
 
-(*ʾĂviyyāh* / אֲבִיָּה). Der Name bedeutet „*Yāh* ist mein Vater“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʾĂviYYāh* / אֲבִיָּה). Der Name bedeutet „*Yāh* ist mein Vater“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Richter in Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] ist alt geworden. Er setzt seine beiden Söhne als Richter in [[Yisraʾel|Yisřāʾél]] ein. ʾĂviyyāh ist der zweite, nach [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Sie haben ihren Sitz in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], ganz im Süden des Landes (*1. Samuel* 8:2).
+[[Shemuʾel|ShəmūʾÉl]] ist alt geworden. Er setzt seine beiden Söhne als Richter in [[Yisraʾel|YisřāʾÉl]] ein. ʾĂviYYāh ist der zweite, nach [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]]. Sie haben ihren Sitz in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], ganz im Süden des Landes (*1. Samuel* 8:2).
 
 Sie leben nicht wie ihr Vater. Sie laufen dem Gewinn nach, „*sie nahmen Geschenke und verdrehten den **mishpāt***“, das gerade Urteil (*1. Samuel* 8:3).
 
 ## Die Forderung der Ältesten
 
-Die Ältesten von [[Yisraʾel|Yisřāʾél]] kommen zu [[Shemuʾel|Shəmūʾél]]. ==Du bist alt, sagen sie, und deine Söhne gehen nicht auf deinen Wegen: Gib uns einen **mèlèkh**== (*1. Samuel* 8:5). So wird [[Yisraʾel|Yisřāʾél]] seinen ersten König bekommen, [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Die Ältesten von [[Yisraʾel|YisřāʾÉl]] kommen zu [[Shemuʾel|ShəmūʾÉl]]. ==Du bist alt, sagen sie, und deine Söhne gehen nicht auf deinen Wegen: Gib uns einen **mèlèkh**== (*1. Samuel* 8:5). So wird [[Yisraʾel|YisřāʾÉl]] seinen ersten König bekommen, [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-ʾĂviyyāh taucht in der Liste der Söhne von [[Shemuʾel|Shəmūʾél]] wieder auf (*1. Chronik* 6:13 (6:28)). Von dieser Sache ist dort nicht die Rede.
+ʾĂviYYāh taucht in der Liste der Söhne von [[Shemuʾel|ShəmūʾÉl]] wieder auf (*1. Chronik* 6:13 (6:28)). Von dieser Sache ist dort nicht die Rede.
 
 ## Siehe auch
 
-Das Haus: [[Shemuʾel|Shəmūʾél]], der Vater.
+Das Haus: [[Shemuʾel|ShəmūʾÉl]], der Vater.
 
-Der Bruder: [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
+Der Bruder: [[Yoʾel-fils-de-Shemuʾel|YōʾÉl]].
 
 ## Derselbe Name
 
 Sechs weitere Personen tragen ihn.
 
-- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh, Frau von Ḥètsřōn]]
-- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh, Sohn von Bèkhèř]]
-- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh, Sohn von Yāřovʿām]]
-- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh, Sohn von Řəḥavʿām]]
-- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh, kohén der achten Dienstabteilung]]
-- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh, kohén, aus Bāvèl zurückgekehrt]]
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviYYāh, Frau von Ḥètsřōn]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh, Sohn von Bèkhèř]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh, Sohn von Yāřovʿām]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh, Sohn von Řəḥavʿām]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh, kohén der achten Dienstabteilung]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh, kohén, aus Bāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
 
@@ -54,3 +54,5 @@ Sechs weitere Personen tragen ihn.
 — · אֲבִיָּה
 
 Mehrere Personen tragen diesen Namen; die Nummer 29 gehört ihnen allen.
+
+Nature : personne

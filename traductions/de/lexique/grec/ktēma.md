@@ -10,7 +10,7 @@ Was man erworben hat und was einem jetzt gehört: ein (*ktēma* / κτῆμα). 
 
 Ein junger Mann hört, wie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zu ihm sagt, er soll verkaufen, was er besitzt, und es den Armen geben. Er geht traurig fort, „*denn er hatte viele* ktēmata“ (*Matthäus* 19:22). Welche, sagt der Text nicht.
 
-Die ersten Jünger dagegen „*verkauften die* ktēmata *und die Güter und teilten sie unter alle auf*“ (*Apostelgeschichte* 2:45). Später verkauft [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] mit [[Shappiraʾ|Shappīřāʾ]], seiner **ʾishshāh**, „*einen* ktēma“ (*Apostelgeschichte* 5:1). Zwei Verse danach spricht [[Kefaʾ|Kéfāʾ]] vom Preis „des Grundstücks“: Diesmal weiß man, um welchen Besitz es geht.
+Die ersten Jünger dagegen „*verkauften die* ktēmata *und die Güter und teilten sie unter alle auf*“ (*Apostelgeschichte* 2:45). Später verkauft [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] mit [[Shappiraʾ|Shappīřāʾ]], seiner **ʾishshāh**, „*einen* ktēma“ (*Apostelgeschichte* 5:1). Zwei Verse danach spricht [[Kefaʾ|Kéfāʾ]] vom Preis „des Grundstücks“: Diesmal weiß man, um welchen Besitz es geht.
 
 ## Woher wir das wissen
 

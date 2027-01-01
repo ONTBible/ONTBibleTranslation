@@ -33,3 +33,5 @@
 ## Source
 
 3328 · יִצְחַר
+
+Nature : personne

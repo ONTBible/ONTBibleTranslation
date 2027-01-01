@@ -13,7 +13,7 @@
 
 ## 節の終わりに
 
-[[ʿAtalyah|ʿĂthalyāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）に対するたくらみは、名でいっぱいの一つの節に収まっています。五人の指揮官と、その五人の父です。Zikhřī（ズィッㇶリー）は、そのいちばん最後です。息子の[[ʾElishafat|ʾĔlīshāfāt]]（エ˘リ゚ーシャーファーㇳ）は百人の兵の長で、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）の側に立ちました（*歴代誌下* 23:1）。
+[[ʿAtalyah|ʿĂthalYāhū]]（ʿア˘サ゚ㇽ゚ヤーフー）に対するたくらみは、名でいっぱいの一つの節に収まっています。五人の指揮官と、その五人の父です。Zikhřī（ズィッㇶリー）は、そのいちばん最後です。息子の[[ʾElishafat|ʾĔlīshāfāt]]（エ˘リ゚ーシャーファーㇳ）は百人の兵の長で、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）の側に立ちました（*歴代誌下* 23:1）。
 
 この名々は、同じ日を語るもう一つの物語、*列王記*にはありません。そちらには、[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）が「*百人の長たち*」を来させたとだけあります（*列王記下* 11:4）。*歴代誌*がなければ、Zikhřī（ズィッㇶリー）のことは知られなかったでしょう。
 
@@ -25,7 +25,7 @@
 
 ほかに11人がこの名を持っています。
 
-- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviyyāh（ア˘ヴィッヤー）の一族の人]]
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī（ズィッㇶリー）、ʾĂviYYāh（ア˘ヴィッヤー）の一族の人]]
 - [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī（ズィッㇶリー）、Řəʾūvén（レ˘ウーヴェーン）の部族の人]]
 - [[Zikhri-fils-d-ʾAsaf|Zikhřī（ズィッㇶリー）、ʾĀsāf（アーサーㇷ）の息子]]
 - [[Zikhri-fils-de-Shimʿi|Zikhřī（ズィッㇶリー）、Shimʿī（シㇺʿイー）の息子]]
@@ -34,8 +34,8 @@
 - [[Zikhri-fils-de-Yoram|Zikhřī（ズィッㇶリー）、Yořām（ヨラーㇺ）の息子]]
 - [[Zikhri-fils-de-Yeroḥam|Zikhřī（ズィッㇶリー）、Yəřoḥām（イェ˘ロʿハーㇺ）の息子]]
 - [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī（ズィッㇶリー）、ʾÈfřayim（エㇷライィㇺ）のgibbōř（ギッボーㇽ）]]
-- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、Yōʾél（ヨーエーㇽ゚）の父]]
-- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasyāh（ʿア˘マㇲヤー）の父]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī（ズィッㇶリー）、YōʾÉl（ヨーエーㇽ゚）の父]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī（ズィッㇶリー）、ʿĂmasYāh（ʿア˘マㇲヤー）の父]]
 
 ## どうして分かるのか
 
@@ -49,3 +49,5 @@
 — · זִכְרִי
 
 この名を持つ人は何人もいます。2147番は、その全員に共通の番号です。
+
+Nature : personne

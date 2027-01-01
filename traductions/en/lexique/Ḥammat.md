@@ -34,3 +34,5 @@ Son: [[Rekhav-pere-de-Yehonadav|Řékhāv]].
 — · חַמַּת
 
 The number 2575 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.
+
+Nature : personne · lieu

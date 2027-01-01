@@ -15,9 +15,9 @@
 
 In 167 BCE, a Greek king rules the land. He wants everyone to adopt the customs of his kingdom. His officers come into the towns and have offerings made on an altar, in the Greek manner.
 
-At Modiʿin lives Mattithyāhū, an old **kohén** who came from [[Yerushalayim|Yəřūshālayim]], with his five sons. The officers speak to him with respect: go first, and you will be the king's friend, you will have silver and gold. He refuses, out loud. Even if all the peoples obey, he and his sons will keep the **bəřīth** of their fathers.
+At Modiʿin lives MattithYāhū, an old **kohén** who came from [[Yerushalayim|Yəřūshālayim]], with his five sons. The officers speak to him with respect: go first, and you will be the king's friend, you will have silver and gold. He refuses, out loud. Even if all the peoples obey, he and his sons will keep the **bəřīth** of their fathers.
 
-Another man steps forward to make the offering in his place. Mattithyāhū runs and kills him on the altar. He also kills the officer, and overturns the altar. ==Then he cries out that those who hold to the **bəřīth** should follow him, and he goes off into the mountains, leaving everything behind== (*1 Maccabees* 2:15-28). The revolt begins there.
+Another man steps forward to make the offering in his place. MattithYāhū runs and kills him on the altar. He also kills the officer, and overturns the altar. ==Then he cries out that those who hold to the **bəřīth** should follow him, and he goes off into the mountains, leaving everything behind== (*1 Maccabees* 2:15-28). The revolt begins there.
 
 ## Seven pyramids
 
@@ -43,3 +43,5 @@ The city the family comes from: [[Yerushalayim|Yəřūshālayim]].
 — · מודיעין
 
 The word is not in the Hebrew Bible, so it has no number. It is written here as it is written today.
+
+Nature : lieu

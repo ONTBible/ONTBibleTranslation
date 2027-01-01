@@ -50,3 +50,5 @@ Ihre Leute: [[Trofimos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], [[Alexan
 ## Source
 
 G2181 · Ἔφεσος
+
+Nature : lieu

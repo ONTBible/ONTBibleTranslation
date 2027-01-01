@@ -19,7 +19,7 @@ Le nom vient de *khairō*, « se réjouir », qui servait aussi à dire bonjou
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : 19 emplois ont pu être comparés. Six fois, l'hébreu a (*simḥāh* / שִׂמְחָה | *khara* / χαρά), la joie. Quatre fois, il a *sāsōn*, l'allégresse. La *simḥāh* reçoit d'ailleurs bien plus souvent un autre nom en grec.
 
-[[Yirmeyahu|Yiřməyāhū]] réunit les deux mots hébreux quand il parle à **YHWH** : « *Tes* **dəvāřīm** *se sont trouvés, et je les ai mangés ; ils sont devenus pour moi le* sāsōn *et la* simḥāh *de mon* **lév** » (*Jérémie* 15:16).
+[[Yirmeyahu|YiřməYāhū]] réunit les deux mots hébreux quand il parle à **YHWH** : « *Tes* **dəvāřīm** *se sont trouvés, et je les ai mangés ; ils sont devenus pour moi le* sāsōn *et la* simḥāh *de mon* **lév** » (*Jérémie* 15:16).
 
 ### Avec la peine
 

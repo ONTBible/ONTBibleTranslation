@@ -13,7 +13,7 @@
 
 ## Zwei Feldzüge
 
-Unter dem **mèlèkh** [[Sargon-melekh-d-ʾAshshur|Sařgōn]] greift ein Tařtān die Stadt [[ʾAshdod|ʾAshdōd]] an und nimmt sie ein. In jenem Jahr bekommt [[Yeshaʿyahu|Yəshaʿyāhū]] den Befehl, ohne Kleider und ohne Sandalen zu gehen (*Jesaja* 20:1-2).
+Unter dem **mèlèkh** [[Sargon-melekh-d-ʾAshshur|Sařgōn]] greift ein Tařtān die Stadt [[ʾAshdod|ʾAshdōd]] an und nimmt sie ein. In jenem Jahr bekommt [[Yeshaʿyahu|YəshaʿYāhū]] den Befehl, ohne Kleider und ohne Sandalen zu gehen (*Jesaja* 20:1-2).
 
 Unter [[Sanḥeriv|Sanḥéřīv]] kommt ein Tařtān mit einem großen Heer vor [[Yerushalayim|Yəřūshālayim]] an. Er ist der erste der drei Gesandten, aber er lässt [[Ravshaqeh|Řavshāqéh]] sprechen (*2. Könige* 18:17). Da es ein Titel ist, kann es sich um zwei Männer handeln. Der Text sagt es nicht.
 
@@ -26,3 +26,5 @@ Unter [[Sanḥeriv|Sanḥéřīv]] kommt ein Tařtān mit einem großen Heer vor
 ## Source
 
 8661 · תַּרְתָּן
+
+Nature : personne

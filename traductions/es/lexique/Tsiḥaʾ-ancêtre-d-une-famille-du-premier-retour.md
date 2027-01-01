@@ -34,3 +34,5 @@ Otra persona lo lleva.
 — · צִיחָא
 
 Varias personas llevan este nombre; el número 6727 es el de todas ellas.
+
+Nature : personne

@@ -18,13 +18,13 @@ In einem Land ohne großen Fluss, wo alles wächst oder stirbt je nach dem, was 
 
 ## Was das Korpus daraus macht
 
-==Er trifft ihn auf seinem eigenen Gebiet.== [[ʾÉliyyāhū]] kündigt [[ʾAḥʾāv]] an, dass es weder Tau noch Regen geben wird (*1. Könige* 17:1). Im dritten Jahr (18:1), auf dem [[Kařmèl]], rufen vierhundertfünfzig **nəvīʾīm** des Baʿal vom Morgen bis zum Mittag: *ha-Baʿal ʿănénū* (הַבַּעַל עֲנֵנוּ), „Baʿal, antworte uns!“
+==Er trifft ihn auf seinem eigenen Gebiet.== [[ʾÉliYYāhū]] kündigt [[ʾAḥʾāv]] an, dass es weder Tau noch Regen geben wird (*1. Könige* 17:1). Im dritten Jahr (18:1), auf dem [[Kařmèl]], rufen vierhundertfünfzig **nəvīʾīm** des Baʿal vom Morgen bis zum Mittag: *ha-Baʿal ʿănénū* (הַבַּעַל עֲנֵנוּ), „Baʿal, antworte uns!“
 
-Der Erzähler kommentiert nicht. Er hält fest: *wə-ʾén qōl wə-ʾén ʿonèh* — ==keine Stimme und niemand, der antwortet== (*1. Könige* 18:26). [[ʾÉliyyāhū]] spottet: Ruft lauter, er ist vielleicht auf Reisen, oder er schläft (18:27). Dann fällt das Feuer auf die **ʿolāh**, die für **YHWH** bereitet ist, und der Regen kommt (18:38, 45). Der Gott des Regens hat es nicht regnen lassen.
+Der Erzähler kommentiert nicht. Er hält fest: *wə-ʾén qōl wə-ʾén ʿonèh* — ==keine Stimme und niemand, der antwortet== (*1. Könige* 18:26). [[ʾÉliYYāhū]] spottet: Ruft lauter, er ist vielleicht auf Reisen, oder er schläft (18:27). Dann fällt das Feuer auf die **ʿolāh**, die für **YHWH** bereitet ist, und der Regen kommt (18:38, 45). Der Gott des Regens hat es nicht regnen lassen.
 
 ==Er nimmt ihm seinen Titel.== Bei [[Hōshéaʿ]] spricht **YHWH** zu seinem Volk wie zu einer Ehefrau: Du wirst mich *ʾīshī* (אִישִׁי) nennen, mein **ʾīsh**, und nicht mehr *baʿlī* (בַּעְלִי), mein Herr; und ich werde die Namen der *Bəʿālīm* aus deinem Mund entfernen (*Hosea* 2:18-19 (2:16-17)). Der Titel wird wieder ein gewöhnliches Wort — und **YHWH** lehnt sogar dieses Wort für sich ab.
 
-==Er ersetzt ihn durch die Schande.== Söhne aus dem Haus von [[Shaʾul-fils-de-Qish|Shāʾūl]] trugen den Titel in ihrem Namen: [[ʾIsh-Boshet|ʾÈshbāʿal]], *Məřīv-baʿal* (*1. Chronik* 8:33-34). Der Text von *Shəmūʾél* schreibt sie *ʾĪsh-boshèth* und [[Mefivoshet|Məfīvoshèth]] (*2. Samuel* 2:8; 4:4): *boshèth* (בֹּשֶׁת), ==die Schande==, dort, wo der Herr stand. [[Gidʿōn]], der [[Gidʿon|Yəřubbaʿal]] genannt wurde, wird dort zu [[Gidʿon|Yəřubbèshèth]] (*2. Samuel* 11:21). Und [[Yirmeyahu|Yiřməyāhū]] stellt die beiden Wörter nebeneinander: Altäre „für die Schande“, Altäre „für den Baʿal“ (*Jeremia* 11:13).
+==Er ersetzt ihn durch die Schande.== Söhne aus dem Haus von [[Shaʾul-fils-de-Qish|Shāʾūl]] trugen den Titel in ihrem Namen: [[ʾIsh-Boshet|ʾÈshbāʿal]], *Məřīv-baʿal* (*1. Chronik* 8:33-34). Der Text von *ShəmūʾÉl* schreibt sie *ʾĪsh-boshèth* und [[Mefivoshet|Məfīvoshèth]] (*2. Samuel* 2:8; 4:4): *boshèth* (בֹּשֶׁת), ==die Schande==, dort, wo der Herr stand. [[Gidʿōn]], der [[Gidʿon|Yəřubbaʿal]] genannt wurde, wird dort zu [[Gidʿon|Yəřubbèshèth]] (*2. Samuel* 11:21). Und [[Yirmeyahu|YiřməYāhū]] stellt die beiden Wörter nebeneinander: Altäre „für die Schande“, Altäre „für den Baʿal“ (*Jeremia* 11:13).
 
 ==Und er setzt ihn in die Mehrzahl.== *Ha-Bəʿālīm*, die Baʿal (*Richter* 2:11): der Titel, den jeder Ort seinem Herrn gab — [[Peʿor|Baʿal-Pəʿōř]], Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] in [[ʿÈqřōn]]. Ein Personenname hat im Hebräischen weder Artikel noch Mehrzahl; dieser hier hat beides. Er verhält sich wie *ha-mèlèkh*, „der König“: ==Er ist ein Rang==, nicht jemand.
 
@@ -42,7 +42,7 @@ Ein örtlicher Herr: [[Baʿal-Zevuv|Baʿal Zəvūv]], der Gott von [[ʿÈqřōn]
 
 Was man neben seinen Altären aufstellte: [[ʾĂshéřāh]].
 
-Die ihm in [[Yisřāʾél]] gedient haben: [[ʾAḥʾāv]] und [[ʾĪzèvèl]], Tochter von [[ʾEtbaʿal|ʾÈthbaʿal]], König von [[Tsīdon]].
+Die ihm in [[YisřāʾÉl]] gedient haben: [[ʾAḥʾāv]] und [[ʾĪzèvèl]], Tochter von [[ʾEtbaʿal|ʾÈthbaʿal]], König von [[Tsīdon]].
 
 ## Woher wir das wissen
 
@@ -57,3 +57,5 @@ Die ihm in [[Yisřāʾél]] gedient haben: [[ʾAḥʾāv]] und [[ʾĪzèvèl]], 
 G896 · Βάαλ
 
 Der hebräische Text hat auch einen gleich geschriebenen Namen, *1168 b*: zwei Männer und einen Ort dieses Namens in der *Chronik* (*1. Chronik* 4:33; 5:5; 8:30). Das gewöhnliche Wort, „Herr“, trägt eine andere Nummer, 1167.
+
+Nature : dieu

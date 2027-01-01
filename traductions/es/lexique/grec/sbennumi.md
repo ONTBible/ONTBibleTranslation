@@ -13,7 +13,7 @@ El fuego baja, y luego ya no hay fuego. El verbo (*sbennumi* / σβέννυμι)
 
 ### La mecha que humea
 
-*Mateo* 12:20 retoma unas palabras de [[Yeshaʿyahu|Yəshaʿyāhū]]: «*no quebrará una caña cascada, y no* sbesei *una mecha que humea*». El hebreo tiene aquí el verbo *kāvāh* (*Isaías* 42:3). Es también *kāvāh* lo que está detrás de «*el fuego no* sbennutai» (*Marcos* 9:48), tomado de la última frase del mismo libro (*Isaías* 66:24).
+*Mateo* 12:20 retoma unas palabras de [[Yeshaʿyahu|YəshaʿYāhū]]: «*no quebrará una caña cascada, y no* sbesei *una mecha que humea*». El hebreo tiene aquí el verbo *kāvāh* (*Isaías* 42:3). Es también *kāvāh* lo que está detrás de «*el fuego no* sbennutai» (*Marcos* 9:48), tomado de la última frase del mismo libro (*Isaías* 66:24).
 
 Unas jóvenes a las que les falta aceite lo dicen de sus lámparas: «*nuestras lámparas* sbennuntai» (*Mateo* 25:8). El escudo de la confianza permite *sbesai* todas las flechas encendidas del malo (*Efesios* 6:16).
 

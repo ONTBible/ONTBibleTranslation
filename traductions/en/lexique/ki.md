@@ -30,7 +30,7 @@ Take away *kī*, and you have a gaze without a verdict.
 > “*kī ʿāsīthā zoʾth*” — “*because you have done this*”, says **YHWH** **ʾĔlohīm** to the
 > *nāḥāsh*.
 
-This is also how the corpus ==ties a **shém** to its meaning==. The **malʾākh** **YHWH** says to [[Hāgāř]]: you will call him [[Yishmāʿéʾl]], “*kī shāmaʿ **YHWH** ʾèl ʿonyékh*” — “*==for **YHWH** has heard== your affliction*” (*Genesis* 16:11). And the **ʾĀdām** names his **ʾishshāh** [[Ḥawwāh]], “*kī hīʾ hāyəthāh ʾém kol ḥāy*” — “*for she was the mother of all that lives*” (*Genesis* 3:20).
+This is also how the corpus ==ties a **shém** to its meaning==. The **malʾākh** **YHWH** says to [[Hāgāř]]: you will call him [[YishmāʿÉʾl]], “*kī shāmaʿ **YHWH** ʾèl ʿonyékh*” — “*==for **YHWH** has heard== your affliction*” (*Genesis* 16:11). And the **ʾĀdām** names his **ʾishshāh** [[Ḥawwāh]], “*kī hīʾ hāyəthāh ʾém kol ḥāy*” — “*for she was the mother of all that lives*” (*Genesis* 3:20).
 
 In these verses, *kī* is more than a link in an argument: it is ==the seam between a name and what it carries==. A **shém** *carries*, and *kī* is the word by which the text says what.
 

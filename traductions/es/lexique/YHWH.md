@@ -17,7 +17,7 @@ Tardía no quiere decir moderna. La tradición tiberiense de Palestina decía ya
 
 ==Pero la wāw hace aquí algo más.== En los **shémōth**, los nombres propios, que lo llevan dentro, no suena como consonante. Lleva ==una vocal==.
 
-- 841 veces lleva el sonido «u»: *Yiřməyāhū*, *Yəshaʿyāhū*.
+- 841 veces lleva el sonido «u»: *YiřməYāhū*, *YəshaʿYāhū*.
 - 586 veces lleva el sonido «o»: *Yəhōshuaʿ*, *Yəhōnāthān*.
 
 Esa es la *o* de *Yəhō-* y la *u* de *-yahu*: ==no es una vocal añadida, es la tercera letra misma==. Parecían cuatro consonantes. En realidad ==dos suenan==, la yōd y la primera hé; ==una se ha vuelto vocal==, la wāw; y ==una calla==, la hé final.
@@ -68,12 +68,12 @@ El Nombre está escrito יְהוִה, con esas vocales, 306 veces; 301 veces, א
 
 ### Los trozos que nadie tapó
 
-Queda lo que el Nombre dejó ==donde a nadie se le ocurrió cubrirlo==: en los **shémōth**. Un padre que llama a su hijo *Yiřməyāhū* no recita el Nombre. Usa un trozo de él, y ese trozo cruzó los siglos al descubierto, en boca de todos.
+Queda lo que el Nombre dejó ==donde a nadie se le ocurrió cubrirlo==: en los **shémōth**. Un padre que llama a su hijo *YiřməYāhū* no recita el Nombre. Usa un trozo de él, y ese trozo cruzó los siglos al descubierto, en boca de todos.
 
 - Al principio, *yəhō-*, 586 veces: *Yəhōshuaʿ*, *Yəhōnāthān*, *Yəhōshāfāt*.
 - Al principio, *yō-*, cerca de 400 veces: *Yōnāthān*, *Yōʾāv*.
-- Al final, *-yāhū*, 841 veces: *Yiřməyāhū*, *Yəshaʿyāhū*.
-- Al final, *-yāh*, más de 700 veces: *Shəmaʿyāh*.
+- Al final, *-yāhū*, 841 veces: *YiřməYāhū*, *YəshaʿYāhū*.
+- Al final, *-yāh*, más de 700 veces: *ShəmaʿYāh*.
 
 Fíjate en las vocales, no en las letras. El trozo del final lleva una ==a== clara: *yah*. El del principio lleva una ==e==: *yeho*. Parecen dos Nombres.
 
@@ -124,7 +124,7 @@ El punto dentro de la última hé es un ==mappiq==: dice que la letra se oye. La
 
 ### Lo que la sostiene
 
-- ==*Yāhū* está en los **shémōth**.== Si la última hé cae, la pequeña *a* ya no hace falta: *Yāhūah* da *Yāhū*, la misma forma que llevan *Yiřməyāhū* y *Yəshaʿyāhū*.
+- ==*Yāhū* está en los **shémōth**.== Si la última hé cae, la pequeña *a* ya no hace falta: *Yāhūah* da *Yāhū*, la misma forma que llevan *YiřməYāhū* y *YəshaʿYāhū*.
 - ==Este final existe.== El texto hebreo trae 68 palabras que se cierran con una hé sonora y su pequeña *a*.
 - ==Un **shém** conocido parece haber hecho ese camino.== Junto a *Yéshūaʿ* (יֵשׁוּעַ) se encuentra *Yéshū* (ישו), sin la ʿayin ni su pequeña *a*. Un osario de la región de Jerusalén, de antes del año 70, trae las dos formas una al lado de la otra. La comparación con el Nombre es una idea de la ONT.
 - ==*Yāhū* podría ser una forma entera.== A. Cowley, que publicó los papiros de Elefantina, considera su יהו una forma más antigua del Nombre, y no su abreviatura.
@@ -168,4 +168,4 @@ la-YHWH · ba-YHWH · wa-YHWH · me-YHWH · ka-YHWH · u-me-YHWH · u-va-YHWH ·
 
 3068 · יְהוָה
 
-Nature : mot
+Nature : nom divin

@@ -23,7 +23,7 @@ Yākhīn（ヤーッヒーン）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（
 
 家：父[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（イェ˘ムーエーㇽ゚）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（ヤーミーン）、[[ʾOhad]]（オハㇳ゙）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（ゼラʿㇵ）、[[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（シャーウーㇽ゚）。
 
 ## 同じ名の人
 
@@ -43,3 +43,5 @@ Yākhīn（ヤーッヒーン）は、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（
 — · יָכִין
 
 この名を持つ人は何人もいます。3199番は、その全員に共通の番号です。
+
+Nature : personne

@@ -27,3 +27,5 @@ Der Verfasser nennt ihn „*hochverehrter*“ (*Lukas* 1:3). In der *Apostelgesc
 G2321 · Θεόφιλος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Θεόφιλος.
+
+Nature : personne

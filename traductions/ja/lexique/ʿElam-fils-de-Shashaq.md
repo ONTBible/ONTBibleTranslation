@@ -13,7 +13,7 @@
 
 ## 国、先祖、息子
 
-最初のʿÉlām（ʿエーラ゚ーㇺ）は[[ʿElam|Shém（シェーㇺ）の息子の一人]]で、[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）は[[Noaḥ]]（ノァʿㇵ）の息子です（*創世記* 10:22）。国は彼の名を取りました。のちに[[Daniyyeʾl|Dāniyyéʾl]]（ダーニッイェーʾㇽ゚）は、幻の中で、その大きな町[[Shushan|Shūshan]]（シューシャン）に自分がいるのを見ます（*ダニエル書* 8:2）。
+最初のʿÉlām（ʿエーラ゚ーㇺ）は[[ʿElam|Shém（シェーㇺ）の息子の一人]]で、[[Shem-fils-de-Noaḥ|Shém]]（シェーㇺ）は[[Noaḥ]]（ノァʿㇵ）の息子です（*創世記* 10:22）。国は彼の名を取りました。のちに[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は、幻の中で、その大きな町[[Shushan|Shūshan]]（シューシャン）に自分がいるのを見ます（*ダニエル書* 8:2）。
 
 この一覧の人と、その国とのつながりは知られていません。彼は[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の、[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）の八番目の息子です（*歴代誌上* 8:24）。
 
@@ -21,7 +21,7 @@
 
 家：父[[Shashaq|Shāshāq]]（シャーシャーʿㇰ）。
 
-兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|Yifdəyāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|Pənūʾél]]（ペ˘ヌーエーㇽ゚）。
+兄弟：[[Yishpan|Yishpān]]（イィㇱパーン）、[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（ʿエーヴェㇽ）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（エ˘リ゚ーエーㇽ゚）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（ʿアヴドーン）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（ズィッㇶリー）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（ʿハーナーン）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（ʿハ˘ナンヤー）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（ʿアンソ゚ス゚ィッヤー）、[[Yifdeyah|YifdəYāh]]（イィㇷデ˘ヤー）、[[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -29,8 +29,8 @@
 
 - [[ʿElam|ʿÉlām]]（ʿエーラ゚ーㇺ）
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām（ʿエーラ゚ーㇺ）、最初に帰還した一族の先祖]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（ʿエーラ゚ーㇺ）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（ʿエーラ゚ーㇺ）、Məshèlèmyāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām（ʿエーラ゚ーㇺ）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām（ʿエーラ゚ーㇺ）、MəshèlèmYāhū（メ˘シェレ゚ㇺヤーフー）の息子]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām（ʿエーラ゚ーㇺ）、城壁の祝いにいた人]]
 
 ## どうして分かるのか
@@ -45,3 +45,5 @@
 — · עֵילָם
 
 この名を持つ人は何人もいます。5867番は、その全員に共通の番号です。
+
+Nature : personne

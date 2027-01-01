@@ -17,7 +17,7 @@ Es ==la alta meseta que se extiende al oriente del lago de Kinneret== y del alto
 
 ## El reino de ʿŌg
 
-Cuando llega [[Yisraʾel|Yisřāʾél]], el Bāshān es el reino de [[ʿŌg]], ==el último de los **řəfāʾīm**== (*Deuteronomio* 3:11), que reina desde [[ʿAshtarot|ʿAshtāřōth]] y [[ʾÈdřèʿī]]. Sesenta ciudades, de altas murallas, en la región de [[ʾArgov|ʾAřgov]] (*Deuteronomio* 3:4-5). Y el texto da al país el nombre de los que lo habitaban: «*todo aquel Bāshān se llamaba país de los* **řəfāʾīm**» (*Deuteronomio* 3:13). *Génesis* 14:5 ya situaba a unos **řəfāʾīm** en la misma comarca, en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
+Cuando llega [[Yisraʾel|YisřāʾÉl]], el Bāshān es el reino de [[ʿŌg]], ==el último de los **řəfāʾīm**== (*Deuteronomio* 3:11), que reina desde [[ʿAshtarot|ʿAshtāřōth]] y [[ʾÈdřèʿī]]. Sesenta ciudades, de altas murallas, en la región de [[ʾArgov|ʾAřgov]] (*Deuteronomio* 3:4-5). Y el texto da al país el nombre de los que lo habitaban: «*todo aquel Bāshān se llamaba país de los* **řəfāʾīm**» (*Deuteronomio* 3:13). *Génesis* 14:5 ya situaba a unos **řəfāʾīm** en la misma comarca, en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
 
 Tomado el país, [[Mosheh|Moshèh]] lo da a la mitad de la tribu de [[Menashsheh|Mənashshèh]] (*Números* 32:33; *Deuteronomio* 3:13). Golan, en el Bāshān, se convierte en una de las ciudades de refugio (*Deuteronomio* 4:43; *Josué* 20:8).
 
@@ -48,3 +48,5 @@ Los que lo reciben: [[Menashsheh|Mənashshèh]]. Los que lo habitaban: los **ř�
 ## Source
 
 1316 · בָּשָׁן
+
+Nature : lieu

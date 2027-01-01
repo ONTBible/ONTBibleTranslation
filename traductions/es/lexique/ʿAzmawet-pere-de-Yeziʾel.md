@@ -1,4 +1,4 @@
-# ʿAzmāwèth, padre de Yəzīʾél
+# ʿAzmāwèth, padre de YəzīʾÉl
 
 ## Pronunciación
 
@@ -14,13 +14,13 @@
 
 ## ¿Padre, o aldea?
 
-Dos arqueros llegan junto a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|Yəzīʾél]] y [[Pelet-fils-de-ʿAzmawet|Pèlèt]], «*hijos de ʿAzmāwèth*» (*1 Crónicas* 12:3).
+Dos arqueros llegan junto a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|YəzīʾÉl]] y [[Pelet-fils-de-ʿAzmawet|Pèlèt]], «*hijos de ʿAzmāwèth*» (*1 Crónicas* 12:3).
 
 ʿAzmāwèth es quizá su padre. Es también el nombre de un pueblo cercano a [[Yerushalayim|Yəřūshālayim]]: 42 hombres de allí volverán de [[Bavel|Bāvèl]] (*Esdras* 2:24). «Hijos de» un pueblo, en hebreo, quiere decir «gente de ese pueblo». Por último, uno de los hombres fuertes de [[Dawid|Dāwid]] se llama también [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
 
 ## Ver también
 
-Sus hijos: [[Yeziʾel|Yəzīʾél]] y [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
+Sus hijos: [[Yeziʾel|YəzīʾÉl]] y [[Pelet-fils-de-ʿAzmawet|Pèlèt]].
 
 ## El mismo nombre
 
@@ -28,7 +28,7 @@ Otras tres personas lo llevan.
 
 - [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth de Baḥūřīm]]
 - [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth, hijo de Yəhōʿaddāh]]
-- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, hijo de ʿĂdīʾél]]
+- [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth, hijo de ʿĂdīʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otras tres personas lo llevan.
 — · עַזְמָוֶת
 
 Varias personas llevan este nombre; el número 5820 es el de todas ellas.
+
+Nature : personne

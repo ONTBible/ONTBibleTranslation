@@ -13,7 +13,7 @@
 
 *Lukas* beginnt sein Buch mit den „pragmata, *die sich unter uns erfüllt haben*“ (*Lukas* 1:1). Der (*pragma* / πρᾶγμα) kommt vom Verb *prassō*, „tun“: Es ist die getane Sache, dann jede Sache, jede Angelegenheit, um die man sich kümmert. Die Griechen stellten ihn dem Wort gegenüber: auf der einen Seite der Name, auf der anderen die wirkliche Sache.
 
-[[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] hat einen Teil vom Preis seines Feldes für sich behalten, und [[Kefaʾ|Kéfāʾ]] fragt ihn: „*Warum hast du diesen* pragma *in deinen* **lév** *gesetzt?*“ (*Apostelgeschichte* 5:4).
+[[Ḥananyah-ʾish-de-Shappira|ḤănanYāh]] hat einen Teil vom Preis seines Feldes für sich behalten, und [[Kefaʾ|Kéfāʾ]] fragt ihn: „*Warum hast du diesen* pragma *in deinen* **lév** *gesetzt?*“ (*Apostelgeschichte* 5:4).
 
 ### Das Wort und die Sache
 

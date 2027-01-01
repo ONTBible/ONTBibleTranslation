@@ -13,7 +13,7 @@
 
 ## Le panier et la muraille
 
-Aretas est **mèlèkh** : il règne sur les Nabatéens, un peuple d'Arabie. À [[Dammeseq|Dammèsèq]], son gouverneur fait garder la ville pour prendre [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corinthiens* 11:32).
+Aretas est **mèlèkh** : il règne sur les Nabatéens, un peuple d'Arabie. À [[Dammeseq|Dammèsèq]], [[Le-gouverneur-d-Aretas-a-Dammeseq|son gouverneur]] fait garder la ville pour prendre [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corinthiens* 11:32).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'échappe d'une drôle de façon : « *Par une fenêtre, dans un panier, on m'a descendu le long de la muraille* » (*2 Corinthiens* 11:33). Il raconte cela pour montrer sa faiblesse, pas son courage. *Actes* 9:23-25 raconte la même fuite, sans nommer Aretas.
 
@@ -27,3 +27,5 @@ Aretas est **mèlèkh** : il règne sur les Nabatéens, un peuple d'Arabie. À [
 G702 · Ἁρέτας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀρέτας.
+
+Nature : personne

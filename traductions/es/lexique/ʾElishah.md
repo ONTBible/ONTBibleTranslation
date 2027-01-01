@@ -16,9 +16,9 @@ No todos opinan lo mismo. Flavio Josefo pensaba en los eolios, unos griegos. Otr
 
 ## El color del barco
 
-*Yəḥèzqéʾl* canta la ciudad de [[Tsor|Tsoř]] como un navío magnífico, justo antes de hacerla hundirse. Cada pueblo ha aportado una pieza. La vela es de lino de [[Mitsrayim|Mitsřayim]]. ¿Y la tela tendida sobre el puente? «*El violeta y la púrpura de las islas de ʾĔlīshāh te cubrían*» (*Ezequiel* 27:7).
+*YəḥèzqÉʾl* canta la ciudad de [[Tsor|Tsoř]] como un navío magnífico, justo antes de hacerla hundirse. Cada pueblo ha aportado una pieza. La vela es de lino de [[Mitsrayim|Mitsřayim]]. ¿Y la tela tendida sobre el puente? «*El violeta y la púrpura de las islas de ʾĔlīshāh te cubrían*» (*Ezequiel* 27:7).
 
-Las dos palabras son *təkhélèth*, un azul violeta, y *ʾařgāmān*, un rojo púrpura. ==[[Yisraʾel|Yisřāʾél]] emplea los mismos dos tintes para la morada que construye en el desierto== (*Éxodo* 26:1). Vestían, pues, un santuario, y aquí un barco de mercaderes.
+Las dos palabras son *təkhélèth*, un azul violeta, y *ʾařgāmān*, un rojo púrpura. ==[[Yisraʾel|YisřāʾÉl]] emplea los mismos dos tintes para la morada que construye en el desierto== (*Éxodo* 26:1). Vestían, pues, un santuario, y aquí un barco de mercaderes.
 
 ## Ver también
 
@@ -36,3 +36,5 @@ En el mismo canto sobre [[Tsor|Tsoř]]: [[ʾArwadi|ʾAřwādī]] a los remos, [[
 ## Source
 
 473 · אֱלִישָׁה
+
+Nature : personne · lieu

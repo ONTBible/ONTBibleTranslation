@@ -16,7 +16,7 @@ Un hombre va por un camino. Se detiene, da media vuelta y echa a andar hacia el 
 
 En la Biblia hebrea, el nombre no dice casi nada más, y lo dice con sencillez. Solo aparece ocho veces.
 
-- [[Shemuʾel|Shəmūʾél]] hace su recorrido de juez, y luego viene «*su vuelta a [[Ramah|Řāmāh]], pues allí estaba su casa*» (*1 Samuel* 7:17).
+- [[Shemuʾel|ShəmūʾÉl]] hace su recorrido de juez, y luego viene «*su vuelta a [[Ramah|Řāmāh]], pues allí estaba su casa*» (*1 Samuel* 7:17).
 - Cinco veces es «*la vuelta del año*», la estación en que los reyes salen otra vez a la guerra (*2 Samuel* 11:1; *1 Reyes* 20:22).
 - Dos veces, en *Job*, es ==una respuesta==: la palabra que vuelve (*Job* 21:34 y 34:36).
 
@@ -24,7 +24,7 @@ En la Biblia hebrea, el nombre no dice casi nada más, y lo dice con sencillez. 
 
 La vuelta hacia **YHWH** sí está en esos libros. Pero la dice ==el verbo==, y a menudo en imperativo.
 
-- «*Vuelve, [[Yisraʾel|Yisřāʾél]], hasta **YHWH** tu **ʾĔlohīm***» (*Oseas* 14:2 (14:1)).
+- «*Vuelve, [[Yisraʾel|YisřāʾÉl]], hasta **YHWH** tu **ʾĔlohīm***» (*Oseas* 14:2 (14:1)).
 - «*Vuelvan a mí, y yo volveré a ustedes*» (*Zacarías* 1:3; *Malaquías* 3:7).
 
 Escucha la segunda frase. ==El mismo verbo va en los dos sentidos.== Uno vuelve, y el otro vuelve también. No es un culpable que da explicaciones: son dos que se reencuentran.

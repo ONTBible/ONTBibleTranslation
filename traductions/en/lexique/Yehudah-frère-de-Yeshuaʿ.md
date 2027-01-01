@@ -26,7 +26,7 @@ The Greek says *adelfos*, brother. Traditions do not agree on what this word cov
 
 One of the *ʾIggəřōth*, the *ʾIggèřèth Yəhūdāh*, opens like this: “*Yəhūdāh, servant of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] …, brother of* [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]” (*Jude* 1). He does not call himself the brother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], but ==his *doulos*==, his servant; and he places himself by the other brother, the one who holds [[Yerushalayim|Yəřūshālayim]]. Nor does he call himself a **shālīaḥ**. He refers his readers to the words “*spoken beforehand by the* **shəlīḥīm** *of our master*” (*Jude* 17), as to people other than himself.
 
-The letter is short, twenty-five verses, and it draws on what the ordinary eye does not see through. It speaks of the **malʾākhīm** “*who did not keep their domain, but left their own dwelling*” (*Jude* 6). It shows [[Mīkhāʾél]] disputing with the accuser — the Greek says *diabolos* — over the body of [[Mosheh|Moshèh]], and not daring to pronounce the judgment himself: “*may the master rebuke you*” (*Jude* 9). These are the words of *Zechariah* 3:2, where **ha-sātān** stands before the **malʾākh** of **YHWH** to accuse — *yigʿař YHWH bəkhā*, “*may* **YHWH** *rebuke you*”. And it ==quotes by name== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], whom it counts as *Bə-řéʾshīth* 5 does: “*the seventh from* **ʾĀdām**” (*Jude* 14). The passage quoted can be read in the book of *Ḥănōkh* (*1 Enoch* 1:9).
+The letter is short, twenty-five verses, and it draws on what the ordinary eye does not see through. It speaks of the **malʾākhīm** “*who did not keep their domain, but left their own dwelling*” (*Jude* 6). It shows [[MīkhāʾÉl]] disputing with the accuser — the Greek says *diabolos* — over the body of [[Mosheh|Moshèh]], and not daring to pronounce the judgment himself: “*may the master rebuke you*” (*Jude* 9). These are the words of *Zechariah* 3:2, where **ha-sātān** stands before the **malʾākh** of **YHWH** to accuse — *yigʿař YHWH bəkhā*, “*may* **YHWH** *rebuke you*”. And it ==quotes by name== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], whom it counts as *Bə-řéʾshīth* 5 does: “*the seventh from* **ʾĀdām**” (*Jude* 14). The passage quoted can be read in the book of *Ḥănōkh* (*1 Enoch* 1:9).
 
 ## One man, or two?
 
@@ -54,7 +54,7 @@ The letter that bears this name opens with this word, *Ioudas* (*Jude* 1:1). Our
 
 His house: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], his brother; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], the brother by whom he names himself; [[Miryam-mère-de-Yeshuaʿ|Miřyām]]; [[Natsrat|Nātsəřath]], the village.
 
-What his letter lets us see: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], whom he quotes; [[Mīkhāʾél]]; the **malʾākhīm** who left their dwelling.
+What his letter lets us see: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], whom he quotes; [[MīkhāʾÉl]]; the **malʾākhīm** who left their dwelling.
 
 ## The same name
 
@@ -77,7 +77,7 @@ Eleven other people bear it.
 - ==The Greek text== of the *Bəřīth Ḥădāshāh*, read in [the SBL edition](https://sblgnt.com/), 2010, and in the Byzantine text of Robinson and Pierpont. He is named in it among the brothers in *Mark* 6:3 and in *Matthew* 13:55; the letter is read in *Jude* 1 to 25.
 - [Eusebius of Caesarea, *Ecclesiastical History*, book III](https://www.newadvent.org/fathers/250103.htm), chapters 19 and 20, where he quotes Hegesippus.
 - [R. H. Charles, *The Book of Enoch*](http://www.pseudepigrapha.com/pseudepigrapha/enoch.htm), 1917, chapter 1, verse 9, for the passage that the letter quotes.
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Zechariah* 3:2, for the words that Mīkhāʾél takes up.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Zechariah* 3:2, for the words that MīkhāʾÉl takes up.
 
 ## Source
 
@@ -85,3 +85,5 @@ Eleven other people bear it.
 G2455 · Ἰούδας
 
 This man does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰούδας.
+
+Nature : personne

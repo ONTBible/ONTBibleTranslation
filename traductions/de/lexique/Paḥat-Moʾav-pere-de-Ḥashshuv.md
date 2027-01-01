@@ -26,7 +26,7 @@ Der Sohn: [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]].
 Zwei weitere Personen tragen ihn.
 
 - [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv, Vorfahr einer Familie der ersten Rückkehr]]
-- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Paḥat-Moʾav-chef-du-peuple-sous-Neḥemyah|Paḥath Mōʾāv, Oberhaupt des Volkes unter NəḥèmYāh]]
 
 ## Woher wir das wissen
 
@@ -40,3 +40,5 @@ Zwei weitere Personen tragen ihn.
 — · פַּחַת מוֹאָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 6355 gehört ihnen allen.
+
+Nature : personne · peuple

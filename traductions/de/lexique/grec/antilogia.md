@@ -10,7 +10,7 @@
 
 Zwei Menschen sind sich nicht einig, und das wird laut ausgesprochen. Die (*antilogia* / ἀντιλογία) reicht vom Einwand bis zum Streit.
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wurden 17 Stellen verglichen. Siebenmal hat das Hebräische (*řīv* / רִיב | *antilogia* / ἀντιλογία), den Streit, auch den, den man vor Richter bringt. Sechsmal hat es *məřīvāh*, aus derselben Familie. So heißt das Wasser, an dem [[Yisraʾel|Yisřāʾél]] in der Wüste mit **YHWH** stritt (*Numeri* 20:13).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, wurden 17 Stellen verglichen. Siebenmal hat das Hebräische (*řīv* / רִיב | *antilogia* / ἀντιλογία), den Streit, auch den, den man vor Richter bringt. Sechsmal hat es *məřīvāh*, aus derselben Familie. So heißt das Wasser, an dem [[Yisraʾel|YisřāʾÉl]] in der Wüste mit **YHWH** stritt (*Numeri* 20:13).
 
 Der Hebräerbrief kennt den Rechtsstreit: Unter Menschen macht der Schwur „*jeder* antilogias“ ein Ende (*Hebräer* 6:16). „*Ohne jede* antilogias“ bedeutet „ohne dass man darüber streiten kann“ (*Hebräer* 7:7). Später wird das Wort härter: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat „*eine solche* antilogian“ ertragen, von denen, die das Ziel verfehlen (*Hebräer* 12:3).
 

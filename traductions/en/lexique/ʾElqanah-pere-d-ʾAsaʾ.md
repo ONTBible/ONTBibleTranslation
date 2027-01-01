@@ -14,9 +14,9 @@
 
 ## In the villages of Nətofāh
 
-The list of the [[Lewi|Ləwiyyim]] ends with him: “[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*, son of [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], son of ʾÈlqānāh, who lives in the villages of [[Netofah|Nətofāthī]]*” (*1 Chronicles* 9:16). Who lives there? ʾÈlqānāh, named just before, or his grandson [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], whom the verse is about? The sentence allows both.
+The list of the [[Lewi|Ləwiyyim]] ends with him: “[[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]]*, son of [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], son of ʾÈlqānāh, who lives in the villages of [[Netofah|Nətofāthī]]*” (*1 Chronicles* 9:16). Who lives there? ʾÈlqānāh, named just before, or his grandson [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh]], whom the verse is about? The sentence allows both.
 
-[[Netofah|Nətofāh]] is mentioned with [[Beit-Leḥem|Béth Lèḥèm]] in the count of the families that came back from [[Bavel|Bāvèl]] (*Nehemiah* 7:26). Many [[Lewi|Ləwiyyim]] were called ʾÈlqānāh. The best known is [[ʾElqanah-fils-de-Yeroḥam|the father of Shəmūʾél]].
+[[Netofah|Nətofāh]] is mentioned with [[Beit-Leḥem|Béth Lèḥèm]] in the count of the families that came back from [[Bavel|Bāvèl]] (*Nehemiah* 7:26). Many [[Lewi|Ləwiyyim]] were called ʾÈlqānāh. The best known is [[ʾElqanah-fils-de-Yeroḥam|the father of ShəmūʾÉl]].
 
 ## See also
 
@@ -45,3 +45,5 @@ Seven other people bear it.
 — · אֶלְקָנָה
 
 Several people bear this name; the number 511 belongs to all of them.
+
+Nature : personne

@@ -14,7 +14,7 @@ En una comida, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] observa a los invitados, «*c�
 
 ### Cuando ʾĔlohīm escoge
 
-La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 101 de las 104 veces para (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), «escoger». Es el verbo de *Deuteronomio* 7:7, donde **YHWH** ha escogido a [[Yisraʾel|Yisřāʾél]], el más pequeño de todos los pueblos.
+La Septuaginta, la traducción griega de la Biblia hebrea, lo usa 101 de las 104 veces para (*bāḥař* / בָּחַר | *eklegomai* / ἐκλέγομαι), «escoger». Es el verbo de *Deuteronomio* 7:7, donde **YHWH** ha escogido a [[Yisraʾel|YisřāʾÉl]], el más pequeño de todos los pueblos.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] escribe en el mismo sentido: «*lo débil del mundo,* **ʾĔlohīm** *lo* exelexato, *para avergonzar a lo fuerte*» (*1 Corintios* 1:27).
 

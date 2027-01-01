@@ -17,7 +17,7 @@ Repetido, señala los dos lados. Crucifican a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 ### El hebreo hace lo mismo
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, el adverbio traduce sobre todo dos palabritas hebreas: (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), «esto», en 44 de los 82 usos, y *poh*, «aquí», en 33. Para irse de aquí, el hebreo dice «de esto». ==El hebreo también repite la palabra== para decir los dos lados. En la puerta del Templo que describe [[Yeḥezqeʾl|Yəḥèzqéʾl]], las cámaras son tres de un lado y tres del otro: *mi-poh* y *mi-poh*, «de aquí y de aquí» (*Ezequiel* 40:10).
+En la Septuaginta, la traducción griega de la Biblia hebrea, el adverbio traduce sobre todo dos palabritas hebreas: (*zèh* / זֶה | *enteuthen* / ἐντεῦθεν), «esto», en 44 de los 82 usos, y *poh*, «aquí», en 33. Para irse de aquí, el hebreo dice «de esto». ==El hebreo también repite la palabra== para decir los dos lados. En la puerta del Templo que describe [[Yeḥezqeʾl|YəḥèzqÉʾl]], las cámaras son tres de un lado y tres del otro: *mi-poh* y *mi-poh*, «de aquí y de aquí» (*Ezequiel* 40:10).
 
 ### De dónde viene una cosa
 

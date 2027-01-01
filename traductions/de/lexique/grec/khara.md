@@ -19,7 +19,7 @@ Der Name kommt von *khairō*, „sich freuen“, mit dem man auch grüßte. In e
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort selten: 19 Stellen ließen sich vergleichen. Sechsmal steht im Hebräischen (*simḥāh* / שִׂמְחָה | *khara* / χαρά), die Freude. Viermal steht dort *sāsōn*, der Jubel. Die *simḥāh* bekommt im Griechischen übrigens viel öfter einen anderen Namen.
 
-[[Yirmeyahu|Yiřməyāhū]] bringt die beiden hebräischen Wörter zusammen, als er zu **YHWH** spricht: „*Deine* **dəvāřīm** *fanden sich, und ich habe sie gegessen; sie wurden mir zum* sāsōn *und zur* simḥāh *meines* **lév**“ (*Jeremia* 15:16).
+[[Yirmeyahu|YiřməYāhū]] bringt die beiden hebräischen Wörter zusammen, als er zu **YHWH** spricht: „*Deine* **dəvāřīm** *fanden sich, und ich habe sie gegessen; sie wurden mir zum* sāsōn *und zur* simḥāh *meines* **lév**“ (*Jeremia* 15:16).
 
 ### Zusammen mit dem Schmerz
 

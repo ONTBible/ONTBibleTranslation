@@ -36,3 +36,5 @@ The rock across from it: [[Botsets|Bōtséts]]. The place of the fighting: [[Mik
 ## Source
 
 5573 · סֶנֶּה
+
+Nature : lieu

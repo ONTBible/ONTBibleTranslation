@@ -27,7 +27,7 @@
 
 家：父[[Ḥur-de-Yehudah|Ḥūř]]（ʿフーㇽ）。
 
-兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|Pənūʾél]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
+兄弟姉妹：[[ʾUri-fils-de-Ḥur|ʾŪřī]]（ウーリー）、[[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]]（サㇽ゚マーʾ）、[[Ḥaref|Ḥāřéf]]（ʿハーレーㇷ）、[[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]]（イィㇲ゙レ˘ʿエʾㇽ゚）、[[Yishmaʾ|Yishmāʾ]]（イィㇱマーʾ）、[[Yidbash|Yidbāsh]]（イィㇳ゙バーㇱ）、[[ha-Tslelponi|ha-Tslèlpōnī]]（ハ＝ツレ゚ㇽ゚ポーニー）、[[Penuʾel-pere-de-Gedor|PənūʾÉl]]（ペ˘ヌーエーㇽ゚）、[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]（ʿエーゼㇽ）。
 
 息子：[[ha-Roʾeh|hā-Řoʾèh]]（ハー＝ロエ）。
 
@@ -49,3 +49,5 @@
 — · שׁוֹבָל
 
 この名を持つ人は何人もいます。7732番は、その全員に共通の番号です。
+
+Nature : personne

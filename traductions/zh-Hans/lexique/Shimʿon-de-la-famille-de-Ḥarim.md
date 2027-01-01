@@ -15,7 +15,7 @@
 
 ## 一位祖先的名字
 
-第一个 Shimʿōn（席姆俄¯恩）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的第二个儿子，[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）有一个支派用他的名字。这一个活在很久以后，出自 [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家族。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，他娶了外族女子。他家写了八个人，他是第五个，排在 [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]]（舍玛鄂雅¯°）后面（*以斯拉记* 10:31）。在圣经的希伯来文书卷里，只有他和那位祖先叫这个名字。
+第一个 Shimʿōn（席姆俄¯恩）是 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）的第二个儿子，[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）有一个支派用他的名字。这一个活在很久以后，出自 [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（海¯哩姆）家族。从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，他娶了外族女子。他家写了八个人，他是第五个，排在 [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|ShəmaʿYāh]]（舍玛鄂雅¯°）后面（*以斯拉记* 10:31）。在圣经的希伯来文书卷里，只有他和那位祖先叫这个名字。
 
 ## 同名的人
 
@@ -45,3 +45,5 @@
 — · שִׁמְעוֹן
 
 叫这个名字的不止一个人；编号 8095 是他们共用的。
+
+Nature : personne

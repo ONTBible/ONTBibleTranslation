@@ -29,7 +29,7 @@ Die Septuaginta setzt für dieses eine hebräische Wort zwei griechische: *arkh�
 
 ### Ein Bereich und keine Befugnis
 
-Das Hebräische sucht die Sache an einem anderen Ort. Als [[Ḥizqiyyahu|Ḥizqiyyāhū]] den Gesandten aus [[Bavel|Bāvèl]] seine Schätze öffnet, verbirgt er ihnen nichts „*in seinem Haus und in seiner ganzen* mèmshālāh“ (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2. Könige* 20:13. Und der Psalm vom Auszug aus [[Mitsrayim|Mitsřayim]] sagt es von einem Volk: „[[Yisraʾel|Yisřāʾél]], *seine* mèmshālōth“ (*Yisřāʾél mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psalmen* 114:2.
+Das Hebräische sucht die Sache an einem anderen Ort. Als [[Ḥizqiyyahu|ḤizqiYYāhū]] den Gesandten aus [[Bavel|Bāvèl]] seine Schätze öffnet, verbirgt er ihnen nichts „*in seinem Haus und in seiner ganzen* mèmshālāh“ (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2. Könige* 20:13. Und der Psalm vom Auszug aus [[Mitsrayim|Mitsřayim]] sagt es von einem Volk: „[[Yisraʾel|YisřāʾÉl]], *seine* mèmshālōth“ (*YisřāʾÉl mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psalmen* 114:2.
 
 Das hebräische Wort bezeichnet ==das, worüber sich die Autorität erstreckt==: ein Haus, ein Gebiet, ein Volk. Das griechische *exousia* bezeichnet zuerst ==das, was der trägt, der sie ausübt==. Beim Übergang vom einen zum anderen hat der griechische Leser eine Befugnis bekommen, wo das Hebräische einen Bereich zeigte. Ein letzter Vers, in dem die Septuaginta ebenfalls *exousia* schreibt, nennt ihre Grenze: „*Niemand hat* shiltōn *über den Tag des Todes*“ (*wə-ʾén shiltōn bə-yōm ha-māwèth* / וְאֵין שִׁלְטוֹן בְּיוֹם הַמָּוֶת), *Kohelet* 8:8.
 

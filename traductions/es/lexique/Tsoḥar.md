@@ -33,3 +33,5 @@ Su hijo: [[ʿEfron|ʿÈfřōn]].
 — · צֹחַר
 
 El número 6714 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

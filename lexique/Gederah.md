@@ -36,3 +36,5 @@ Un verset parle de potiers, « *les habitants de [[Netaʿim|Nətāʿīm]] et de
 ## Source
 
 1449 · גְּדֵרָה
+
+Nature : lieu

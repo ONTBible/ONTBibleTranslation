@@ -14,9 +14,9 @@
 
 ## Mitten in einer Linie von Oberhäuptern
 
-Shimʿī gehört zum Stamm [[Reʾuven|Řəʾūvén]]. Sein Urgroßvater [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] eröffnet eine Liste von acht Männern, jeder der Sohn des vorigen. Darin ist er der vierte (*1. Chronik* 5:4).
+Shimʿī gehört zum Stamm [[Reʾuven|Řəʾūvén]]. Sein Urgroßvater [[Yoʾel-pere-de-Shemaʿyah|YōʾÉl]] eröffnet eine Liste von acht Männern, jeder der Sohn des vorigen. Darin ist er der vierte (*1. Chronik* 5:4).
 
-Sein Großvater hieß [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], „Yāh hat gehört“. Dasselbe Verb steckt also in beiden Namen, zwei Generationen auseinander. Etwa fünfzehn andere Shimʿī kommen in der Bibel vor.
+Sein Großvater hieß [[Shemaʿyah-fils-de-Yoʾel|ShəmaʿYāh]], „Yāh hat gehört“. Dasselbe Verb steckt also in beiden Namen, zwei Generationen auseinander. Etwa fünfzehn andere Shimʿī kommen in der Bibel vor.
 
 ## Siehe auch
 
@@ -39,9 +39,9 @@ Der Sohn: [[Mikhah-fils-de-Shimʿi|Mīkhāh]].
 - [[Shimʿi-fils-de-Gereshon|Shimʿī, Sohn von Géřəshōn]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī, Sohn von Iōsēkh]]
 - [[Shimʿi-fils-de-Livni|Shimʿī, Sohn von Livnī]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī, Sohn von Pədāyāh]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī, Sohn von PədāYāh]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī, Sohn von Zakkūř]]
-- [[Shimʿi-frere-de-Konanyahu|Shimʿī, Bruder von Kōnanyāhū]]
+- [[Shimʿi-frere-de-Konanyahu|Shimʿī, Bruder von KōnanYāhū]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī, Hüter der Weinberge von Dāwid]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī, Großvater von Mořdŏkhay]]
 - [[Shimʿi-pere-de-Yaqim|Shimʿī, Vater von Yāqīm]]
@@ -58,3 +58,5 @@ Der Sohn: [[Mikhah-fils-de-Shimʿi|Mīkhāh]].
 — · שִׁמְעִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 8096 gehört ihnen allen.
+
+Nature : personne

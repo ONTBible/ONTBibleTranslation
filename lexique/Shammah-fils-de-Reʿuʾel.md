@@ -1,4 +1,4 @@
-# Shammāh, fils de Řəʿūʾél
+# Shammāh, fils de ŘəʿūʾÉl
 
 ## Prononciation
 
@@ -14,17 +14,17 @@
 
 ## Petit-fils de ʿÉsāw et de Bāsəmath
 
-Shammāh est le troisième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Son grand-père est [[ʿEsaw|ʿÉsāw]] ; sa grand-mère, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genèse* 36:13). La liste nomme avec soin la grand-mère, parce que [[ʿEsaw|ʿÉsāw]] a eu trois femmes et que ses descendants sont rangés d'après elles.
+Shammāh est le troisième fils de [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]. Son grand-père est [[ʿEsaw|ʿÉsāw]] ; sa grand-mère, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genèse* 36:13). La liste nomme avec soin la grand-mère, parce que [[ʿEsaw|ʿÉsāw]] a eu trois femmes et que ses descendants sont rangés d'après elles.
 
 ## Un chef parmi d'autres
 
 Il est *ʾallūf*, chef de clan, au pays d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:17). *1 Chroniques* 1:37 rappelle son nom avec celui de ses trois frères.
 
-En [[Yisraʾel|Yisřāʾél]], ce nom sera porté au temps de [[Dawid|Dāwid]] : par l'un de ses frères, et par des hommes de sa troupe. Le Shammāh d'[[ʾEdom|ʾĔdōm]] a vécu des siècles avant eux.
+En [[Yisraʾel|YisřāʾÉl]], ce nom sera porté au temps de [[Dawid|Dāwid]] : par l'un de ses frères, et par des hommes de sa troupe. Le Shammāh d'[[ʾEdom|ʾĔdōm]] a vécu des siècles avant eux.
 
 ## Voir aussi
 
-Sa maison : [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] son père.
+Sa maison : [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]] son père.
 
 Ses frères : [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] et [[Mizzah|Mizzāh]].
 
@@ -47,3 +47,5 @@ Deux autres personnes le portent.
 — · שַׁמָּה
 
 Plusieurs personnes portent ce nom ; le numéro 8048 est le leur à toutes.
+
+Nature : personne

@@ -12,15 +12,15 @@
 
 ## Wasser für den, der Durst hat
 
-Témāʾ ist der neunte Sohn von [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). Seine Nachkommen leben an der Straße der Karawanen. [[ʾIyyov|ʾIyyōv]] spricht von Reisenden aus Témāʾ, die nach einem Bach Ausschau halten und ihn ausgetrocknet finden (*Ijob* 6:19).
+Témāʾ ist der neunte Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:15). Seine Nachkommen leben an der Straße der Karawanen. [[ʾIyyov|ʾIyyōv]] spricht von Reisenden aus Témāʾ, die nach einem Bach Ausschau halten und ihn ausgetrocknet finden (*Ijob* 6:19).
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] wiederum wendet sich an die „*Bewohner des Landes Témāʾ*“. Menschen fliehen vor dem Schwert. Sie haben Durst, und Témāʾ kommt ihnen mit Wasser und Brot entgegen (*Jesaja* 21:14-15).
+[[Yeshaʿyahu|YəshaʿYāhū]] wiederum wendet sich an die „*Bewohner des Landes Témāʾ*“. Menschen fliehen vor dem Schwert. Sie haben Durst, und Témāʾ kommt ihnen mit Wasser und Brot entgegen (*Jesaja* 21:14-15).
 
 ## Siehe auch
 
-Das Haus: [[Yishmaʿeʾl|Yishmāʿéʾl]], der Vater.
+Das Haus: [[Yishmaʿeʾl|YishmāʿÉʾl]], der Vater.
 
-Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] und [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Die Geschwister: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdb
 — · תֵּימָא
 
 Die Nummer 8485 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne · lieu

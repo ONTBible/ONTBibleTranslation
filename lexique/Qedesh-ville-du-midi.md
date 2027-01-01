@@ -32,3 +32,5 @@ La halte au nom presque pareil : [[Qadesh|Qādésh]]. La tribu : [[Yehudah|Yəh�
 — · קֶדֶשׁ
 
 Le numéro 6943 sert aussi à [[Qedesh-de-Naftali|Qèdèsh]] de [[Naftali|Naftālī]].
+
+Nature : lieu

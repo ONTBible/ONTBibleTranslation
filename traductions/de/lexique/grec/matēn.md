@@ -10,9 +10,9 @@
 
 Eine Last umsonst tragen, einen Traum haben, der nichts bedeutet: Dann setzt das Griechische (*matēn* / μάτην) dazu, „vergeblich, ohne Ergebnis“. Es sagt es auch von dem, was man ohne Grund tut, oder von dem, was man fälschlich behauptet. *Mataios*, „nichtig“, gehört zur selben Familie.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*shāwʾ* / שָׁוְא | *matēn* / μάτην), das Nichtige, das Falsche: an 6 von 18 verglichenen Stellen. So sagt **YHWH** bei [[Yirmeyahu|Yiřməyāhū]]: „*Vergeblich habe ich eure Söhne geschlagen, sie haben die Lehre nicht angenommen*“ (*Jeremia* 2:30).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es vor allem für (*shāwʾ* / שָׁוְא | *matēn* / μάτην), das Nichtige, das Falsche: an 6 von 18 verglichenen Stellen. So sagt **YHWH** bei [[Yirmeyahu|YiřməYāhū]]: „*Vergeblich habe ich eure Söhne geschlagen, sie haben die Lehre nicht angenommen*“ (*Jeremia* 2:30).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert [[Yeshaʿyahu|Yəshaʿyāhū]]: „Matēn *verehren sie mich, denn sie lehren als Lehren Gebote von Menschen*“ (*Markus* 7:7; *Matthäus* 15:9). Das Zitat folgt dem Griechischen. Im hebräischen Text, den wir lesen, steht kein Wort für „vergeblich“: Dort heißt es, ihre **yiřʾāh** vor **YHWH** sei „*ein Gebot von Menschen, angelernt*“ (*Jesaja* 29:13).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] zitiert [[Yeshaʿyahu|YəshaʿYāhū]]: „Matēn *verehren sie mich, denn sie lehren als Lehren Gebote von Menschen*“ (*Markus* 7:7; *Matthäus* 15:9). Das Zitat folgt dem Griechischen. Im hebräischen Text, den wir lesen, steht kein Wort für „vergeblich“: Dort heißt es, ihre **yiřʾāh** vor **YHWH** sei „*ein Gebot von Menschen, angelernt*“ (*Jesaja* 29:13).
 
 ## Woher wir das wissen
 

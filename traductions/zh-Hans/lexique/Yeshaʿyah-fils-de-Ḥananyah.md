@@ -1,4 +1,4 @@
-# Yəshaʿyāh（耶沙鄂雅¯°），Ḥănanyāh（海˘纳恩雅¯°）的儿子
+# YəshaʿYāh（耶沙鄂雅¯°），ḤănanYāh（海˘纳恩雅¯°）的儿子
 
 ## 读音
 
@@ -11,25 +11,25 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəshaʿyāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）。这个名字的意思是“Yāh 的解救”。*Yāh* 是 **YHWH** 的简短形式。
+（*YəshaʿYāh* / יְשַׁעְיָה）（耶沙鄂雅¯°）。这个名字的意思是“Yāh 的解救”。*Yāh* 是 **YHWH** 的简短形式。
 
 ## 带人归来的首领，他的孙子
 
-Yəshaʿyāh（耶沙鄂雅¯°）的名字，就是大 **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|Yəshaʿyāhū]]（耶沙鄂雅¯胡¯）的名字，只是短一些；那一位对 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王说话，早在被掳以前很久。他是后来的人。他的祖父 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）从 [[Bavel|Bāvèl]]（巴¯苇勒）带回了一批被掳的人。他的父亲是 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°），他的兄弟 [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（珀拉特雅¯°）就写在他前面（*历代志上* 3:21）。他的一生，我们只知道这些。
+YəshaʿYāh（耶沙鄂雅¯°）的名字，就是大 **nāvīʾ**（纳¯维¯′） [[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）的名字，只是短一些；那一位对 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王说话，早在被掳以前很久。他是后来的人。他的祖父 [[Zerubbavel|Zəřubbāvèl]]（泽噜卜巴¯苇勒）从 [[Bavel|Bāvèl]]（巴¯苇勒）带回了一批被掳的人。他的父亲是 [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°），他的兄弟 [[Pelatyah-fils-de-Ḥananyah|PəlatYāh]]（珀拉特雅¯°）就写在他前面（*历代志上* 3:21）。他的一生，我们只知道这些。
 
 ## 另见
 
-家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]（海˘纳恩雅¯°）。
+家人：父亲 [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]]（海˘纳恩雅¯°）。
 
-兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]（珀拉特雅¯°）、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]（叻法¯雅¯°）、[[ʾArnan|ʾAřnān]]（阿尔纳¯恩）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]（俄瓦德雅¯°）和 [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]（舍桦恩雅¯°）。
+兄弟：[[Pelatyah-fils-de-Ḥananyah|PəlatYāh]]（珀拉特雅¯°）、[[Refayah-descendant-de-Zerubbavel|ŘəfāYāh]]（叻法¯雅¯°）、[[ʾArnan|ʾAřnān]]（阿尔纳¯恩）、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh]]（俄瓦德雅¯°）和 [[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（舍桦恩雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Yeshaʿyah-de-la-famille-de-Merari|Məřāřī（默喇¯哩¯）家族的 Yəshaʿyāh（耶沙鄂雅¯°）]]
-- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh（耶沙鄂雅¯°），ʿĂthalyāh（亚˘撒勒雅¯°）的儿子]]
-- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh（耶沙鄂雅¯°），ʾĪthīʾél（以¯锡¯埃勒）的父亲]]
+- [[Yeshaʿyah-de-la-famille-de-Merari|Məřāřī（默喇¯哩¯）家族的 YəshaʿYāh（耶沙鄂雅¯°）]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|YəshaʿYāh（耶沙鄂雅¯°），ʿĂthalYāh（亚˘撒勒雅¯°）的儿子]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|YəshaʿYāh（耶沙鄂雅¯°），ʾĪthīʾÉl（以¯锡¯埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -42,3 +42,5 @@ Yəshaʿyāh（耶沙鄂雅¯°）的名字，就是大 **nāvīʾ**（纳¯维�
 — · יְשַׁעְיָה
 
 叫这个名字的不止一个人；编号 3470 是他们共用的。
+
+Nature : personne

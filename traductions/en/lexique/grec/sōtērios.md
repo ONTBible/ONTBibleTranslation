@@ -13,7 +13,7 @@
 
 The Septuagint, the Greek translation of the Hebrew Bible, gave it a surprising use. Of the 70 uses compared, 47 stand for (*shèlèm* / שֶׁלֶם | *sōtērios* / σωτήριος), one of the offerings, the one known in English as the “peace offering”. The Greeks had a similar custom: *ta sōtēria*, in the plural, were the offerings made in thanks for having been delivered.
 
-Elsewhere, the word stands for *yəshūʿāh*, “deliverance”, nine times. The letter to the Ephesians says: “*receive the helmet of* sōtēriou” (*Ephesians* 6:17). In [[Yeshaʿyahu|Yəshaʿyāhū]], it is **YHWH** who wears on his head a helmet of *yəshūʿāh* (*Isaiah* 59:17).
+Elsewhere, the word stands for *yəshūʿāh*, “deliverance”, nine times. The letter to the Ephesians says: “*receive the helmet of* sōtēriou” (*Ephesians* 6:17). In [[Yeshaʿyahu|YəshaʿYāhū]], it is **YHWH** who wears on his head a helmet of *yəshūʿāh* (*Isaiah* 59:17).
 
 ## How we know this
 

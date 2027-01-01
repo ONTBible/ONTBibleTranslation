@@ -25,7 +25,7 @@ Then comes the seventh from the **ʾĀdām**, and a verb breaks the rhythm. He *
 
 He walks about in this way for three hundred years. At the end, the text refuses its own refrain. It does not write *wa-yāmoth*, he died. It writes ==he was no more== — (*wə-ʾénènnū* / וְאֵינֶנּוּ), word for word *and he is not there* — because **ʾĔlohīm** had taken him (Genesis 5:24). The verb is *lāqaḥ* (*lāqaḥ* / לָקַח), to take, to carry off.
 
-The text says neither where nor how. In this list, ==he is the only one of whom it is not said that he died==. Only one other man will be taken in this way: [[ʾEliyyahu|ʾÉliyyāhū]], with the same verb (2 Kings 2:3), and he goes up in the storm (2 Kings 2:11).
+The text says neither where nor how. In this list, ==he is the only one of whom it is not said that he died==. Only one other man will be taken in this way: [[ʾEliyyahu|ʾÉliYYāhū]], with the same verb (2 Kings 2:3), and he goes up in the storm (2 Kings 2:11).
 
 ## The scribe of dreams
 
@@ -86,3 +86,5 @@ Three other people bear it.
 G1802 · Ἑνώχ
 
 The dictionaries give a single number to this name, 2585, and four men bear this name in *Genesis*. The number belongs to all of them.
+
+Nature : personne

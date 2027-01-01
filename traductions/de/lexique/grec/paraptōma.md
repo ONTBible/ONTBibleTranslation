@@ -22,7 +22,7 @@ Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gibt ihm k
 
 Man kann bei einem *paraptōma* ertappt werden. [[Shaʾul-de-Tarsos|Shāʾūl]] bittet dann, den Menschen wieder zurechtzubringen, „*in einer* **řūaḥ** *der Sanftmut*“ (*Galater* 6:1). Und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verbindet zwei Gesten: „*Wenn ihr den Menschen ihre* paraptōmata *erlasst, wird euer Vater des* **shāmayim** *auch euch erlassen*“ (*Matthäus* 6:14).
 
-Neun der neunzehn Stellen finden sich im Brief an die Römer. Dort fragt [[Shaʾul-de-Tarsos|Shāʾūl]] mit Blick auf [[Yisraʾel|Yisřāʾél]]: „*Sind sie gestolpert, um zu fallen? Ganz sicher nicht! Aber durch ihren* paraptōmati *kommt die Befreiung zu den* **gōyim**“ (*Römer* 11:11).
+Neun der neunzehn Stellen finden sich im Brief an die Römer. Dort fragt [[Shaʾul-de-Tarsos|Shāʾūl]] mit Blick auf [[Yisraʾel|YisřāʾÉl]]: „*Sind sie gestolpert, um zu fallen? Ganz sicher nicht! Aber durch ihren* paraptōmati *kommt die Befreiung zu den* **gōyim**“ (*Römer* 11:11).
 
 ## Woher wir das wissen
 

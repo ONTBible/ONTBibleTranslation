@@ -1,4 +1,4 @@
-# Mənashshèh, hijo de Ḥizqiyyāhū
+# Mənashshèh, hijo de ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==olvidar==: *el que hace olvidar*. Es el nombre del primer hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]], y de la tribu que sale de él, [[Menashsheh|Mənashshèh]]. Un rey de [[Yehudah|Yəhūdāh]] recibe, pues, ==el nombre de una tribu de la casa de [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. Su padre, [[Ḥizqiyyāhū]], había visto caer [[Shomron|Shoməřōn]] (*2 Reyes* 18:9-11), y había escrito a [[ʾEfrayim|ʾÈfřayim]] y a Mənashshèh para que subieran al Pèsaḥ de [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 30:1). El texto no dice por qué el hijo lleva este nombre.
+(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==olvidar==: *el que hace olvidar*. Es el nombre del primer hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]], y de la tribu que sale de él, [[Menashsheh|Mənashshèh]]. Un rey de [[Yehudah|Yəhūdāh]] recibe, pues, ==el nombre de una tribu de la casa de [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. Su padre, [[ḤizqiYYāhū]], había visto caer [[Shomron|Shoməřōn]] (*2 Reyes* 18:9-11), y había escrito a [[ʾEfrayim|ʾÈfřayim]] y a Mənashshèh para que subieran al Pèsaḥ de [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 30:1). El texto no dice por qué el hijo lleva este nombre.
 
 ## El rey que reina más tiempo
 
@@ -19,7 +19,7 @@ Sube al trono a los doce años, y reina ==cincuenta y cinco años== en [[Yerusha
 
 *2 Reyes* 21 no dice nada bueno de él. Reconstruye los lugares altos que su padre había derribado, levanta un altar a [[Baʿal]] y una [[ʾĂshéřāh]], y coloca la imagen de *hā-[[ʾAsherah|ʾĂshéřāh]]* en la casa de **YHWH** (21:7). Hace pasar a su hijo por el fuego (21:6), y ==derrama la sangre inocente hasta llenar con ella [[Yerushalayim|Yəřūshālayim]]== — *pèh lā-fèh*, de boca a boca (21:16).
 
-Cuando la ciudad caiga, el libro escribirá que fue «*a causa de las* **ḥattāʾth** *de Mənashshèh*» (*2 Reyes* 24:3). Y *Yiřməyāhū* lo repite: «*a causa de Mənashshèh, hijo de [[Ḥizqiyyahu|Yəḥizqiyyāhū]],* **mèlèkh** *de [[Yehudah|Yəhūdāh]], por lo que hizo en [[Yerushalayim|Yəřūshālayim]]*» (*Jeremías* 15:4).
+Cuando la ciudad caiga, el libro escribirá que fue «*a causa de las* **ḥattāʾth** *de Mənashshèh*» (*2 Reyes* 24:3). Y *YiřməYāhū* lo repite: «*a causa de Mənashshèh, hijo de [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *de [[Yehudah|Yəhūdāh]], por lo que hizo en [[Yerushalayim|Yəřūshālayim]]*» (*Jeremías* 15:4).
 
 ## Lo que *2 Reyes* no cuenta
 
@@ -49,7 +49,7 @@ Las dos formas aparecen seguidas en el mismo versículo: *Manassē* cuando su pa
 
 El mismo **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]], el hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], y la tribu que sale de él, [[Menashsheh|Mənashshèh]].
 
-Su linaje: [[Ḥizqiyyāhū]], su padre; [[ʾĀḥāz]], su abuelo; [[Dāwid]], su antepasado. El que derriba sus altares: [[Yoʾshiyyāhū]], su nieto (*2 Reyes* 23:12).
+Su linaje: [[ḤizqiYYāhū]], su padre; [[ʾĀḥāz]], su abuelo; [[Dāwid]], su antepasado. El que derriba sus altares: [[YoʾshiYYāhū]], su nieto (*2 Reyes* 23:12).
 
 Lo que levanta: [[Baʿal]], [[ʾĂshéřāh]].
 
@@ -74,3 +74,5 @@ Otras tres personas lo llevan.
 G3128 · Μανασσῆς
 
 El texto hebreo lleva este nombre ciento cuarenta y seis veces (4519), para el hijo de Yōséf, la tribu y algunos otros: el rey tiene veinticuatro.
+
+Nature : personne

@@ -27,3 +27,5 @@ Das nächste Kapitel geht zum Haus seines Zwillingsbruders über, [[Yaʿaqov-fil
 ## Source
 
 5902 · עִירָם
+
+Nature : personne

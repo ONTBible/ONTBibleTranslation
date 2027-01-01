@@ -13,7 +13,7 @@
 
 ## Taken in one day
 
-ʿÈglōn is a city in the hills, between the mountains of [[Yehudah|Yəhūdāh]] and the sea. Its king is called [[Devir-melekh-de-ʿEglon|Dəvīř]]. He joins four other kings to punish [[Givʿon|Givʿōn]], which has made peace with [[Yisraʾel|Yisřāʾél]] (*Joshua* 10:3-5).
+ʿÈglōn is a city in the hills, between the mountains of [[Yehudah|Yəhūdāh]] and the sea. Its king is called [[Devir-melekh-de-ʿEglon|Dəvīř]]. He joins four other kings to punish [[Givʿon|Givʿōn]], which has made peace with [[Yisraʾel|YisřāʾÉl]] (*Joshua* 10:3-5).
 
 The five kings are beaten. They hide in a cave, at [[Maqqedah|Maqqédāh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has them brought out and puts them to death (*Joshua* 10:16-26).
 
@@ -40,3 +40,5 @@ Its king: [[Devir-melekh-de-ʿEglon|Dəvīř]]. The cities taken along with it: 
 5700 · עֶגְלוֹן
 
 The number 5700 also serves for the king of Mōʾāv.
+
+Nature : lieu

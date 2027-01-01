@@ -12,7 +12,7 @@
 
 ## ¿Un hombre, o una tribu?
 
-Un cortejo avanza sobre el muro reparado de [[Yerushalayim|Yəřūshālayim]]. Después de los jefes, el versículo nombra a «[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, y Binyāmin, y [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]*» (*Nehemías* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] son hombres. Pero [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] y Binyāmin son también los nombres de las dos tribus que pueblan la ciudad. ¿Se trata de dos personas, o de la gente de esas tribus? El texto deja abiertas las dos lecturas. Y el nombre concuerda con la escena: en él se oye *yāmīn*, la derecha, y este cortejo sale «*hacia la derecha*» (*Nehemías* 12:31).
+Un cortejo avanza sobre el muro reparado de [[Yerushalayim|Yəřūshālayim]]. Después de los jefes, el versículo nombra a «[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, y Binyāmin, y [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]], y [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]*» (*Nehemías* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|ShəmaʿYāh]] y [[Yirmeyah-kohen-chef-de-famille|YiřməYāh]] son hombres. Pero [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] y Binyāmin son también los nombres de las dos tribus que pueblan la ciudad. ¿Se trata de dos personas, o de la gente de esas tribus? El texto deja abiertas las dos lecturas. Y el nombre concuerda con la escena: en él se oye *yāmīn*, la derecha, y este cortejo sale «*hacia la derecha*» (*Nehemías* 12:31).
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otras cuatro personas lo llevan.
 — · בִּנְיָמִן
 
 Varias personas llevan este nombre; el número 1144 es el de todas ellas.
+
+Nature : personne · peuple

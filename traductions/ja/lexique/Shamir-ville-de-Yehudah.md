@@ -31,3 +31,5 @@
 — · שָׁמִיר
 
 8069番は、[[Shamir-ville-d-ʾEfrayim|ʾÈfřayimの町Shāmīř]]にも使われます。
+
+Nature : lieu

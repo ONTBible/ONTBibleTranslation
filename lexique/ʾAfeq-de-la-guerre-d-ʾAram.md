@@ -15,7 +15,7 @@
 
 [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], roi d'[[ʾAram|ʾĂřām]], vient d'être battu dans la montagne. Ses conseillers ont une explication : celui que servent leurs ennemis est « *un **ʾĕlohīm** de montagnes* », un dieu qui n'est fort que là-haut (*1 Rois* 20:23). Il suffira de se battre en terrain plat.
 
-L'année suivante, il monte donc à ʾĂféq. En face, les fils de [[Yisraʾel|Yisřāʾél]] campent « *comme deux petits troupeaux de chèvres* », et [[ʾAram|ʾĂřām]] remplit le pays (*1 Rois* 20:27). Les deux camps restent sept jours face à face. Le septième, la bataille commence, et [[ʾAram|ʾĂřām]] la perd (*1 Rois* 20:29).
+L'année suivante, il monte donc à ʾĂféq. En face, les fils de [[Yisraʾel|YisřāʾÉl]] campent « *comme deux petits troupeaux de chèvres* », et [[ʾAram|ʾĂřām]] remplit le pays (*1 Rois* 20:27). Les deux camps restent sept jours face à face. Le septième, la bataille commence, et [[ʾAram|ʾĂřām]] la perd (*1 Rois* 20:29).
 
 Ceux qui restent s'enfuient dans la ville. Le mur tombe sur vingt-sept mille hommes. [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] se cache de chambre en chambre (*1 Rois* 20:30). Il finit par demander la vie sauve au roi [[ʾAḥʾav|ʾAḥʾāv]], qui la lui laisse (*1 Rois* 20:32-34).
 
@@ -40,3 +40,5 @@ Les deux rois : [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]] et [[ʾAḥʾav|ʾA�
 ## Source
 
 663 · אֲפֵק
+
+Nature : lieu

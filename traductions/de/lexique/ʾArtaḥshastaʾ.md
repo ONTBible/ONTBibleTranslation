@@ -27,13 +27,13 @@ Er und seine sieben Ratgeber geben Silber und Gold für das Haus Gottes. Er schr
 
 ## „Warum ist dein Gesicht traurig?“
 
-Dreizehn Jahre später reicht ihm ein Mann aus [[Yehudah|Yəhūdāh]] den Wein. Es ist [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Der **mèlèkh** bemerkt sein Gesicht: „*Du bist nicht krank*“, das kann nur ein Kummer des **lév** sein, des Herzens (*Nehemia* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] bekommt Angst, dann antwortet er. Die Stadt, in der seine Väter begraben sind, liegt in Trümmern, und ihre Tore sind verbrannt.
+Dreizehn Jahre später reicht ihm ein Mann aus [[Yehudah|Yəhūdāh]] den Wein. Es ist [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Der **mèlèkh** bemerkt sein Gesicht: „*Du bist nicht krank*“, das kann nur ein Kummer des **lév** sein, des Herzens (*Nehemia* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] bekommt Angst, dann antwortet er. Die Stadt, in der seine Väter begraben sind, liegt in Trümmern, und ihre Tore sind verbrannt.
 
-„*Was erbittest du?*“, sagt der **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] will hingehen und sie wieder aufbauen. ʾAřtaḥshastāʾ, neben dem seine Königin sitzt, fragt nur, wie lange die Reise dauern wird. Er gewährt Briefe, Holz aus seinem Wald, Offiziere und Reiter.
+„*Was erbittest du?*“, sagt der **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] will hingehen und sie wieder aufbauen. ʾAřtaḥshastāʾ, neben dem seine Königin sitzt, fragt nur, wie lange die Reise dauern wird. Er gewährt Briefe, Holz aus seinem Wald, Offiziere und Reiter.
 
 ## Zwölf Jahre fort
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] regiert [[Yehudah|Yəhūdāh]] vom zwanzigsten bis zum zweiunddreißigsten Jahr der Herrschaft (*Nehemia* 5:14). Dann kehrt er zum **mèlèkh** zurück und bittet ihn erneut um die Erlaubnis, wieder zu gehen (*Nehemia* 13:6).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] regiert [[Yehudah|Yəhūdāh]] vom zwanzigsten bis zum zweiunddreißigsten Jahr der Herrschaft (*Nehemia* 5:14). Dann kehrt er zum **mèlèkh** zurück und bittet ihn erneut um die Erlaubnis, wieder zu gehen (*Nehemia* 13:6).
 
 ʾAřtaḥshastāʾ hatte Arbeiten in [[Yerushalayim|Yəřūshālayim]] gestoppt. Das Buch *Esra* nennt ihn trotzdem nach [[Koresh|Kōřèsh]] und [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], unter den Königen, deren Befehle es möglich machten, das Haus Gottes zu vollenden (*Esra* 6:14).
 
@@ -50,3 +50,5 @@ Das Haus: [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], der Vater.
 ## Source
 
 783 · אַרְתַּחְשַׁשְׂתָּא
+
+Nature : personne

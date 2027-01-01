@@ -23,7 +23,7 @@ Los dos jóvenes esperan fuera de los muros, en la fuente de [[ʿEn-Rogel|Řogé
 
 Un muchacho los ve y avisa a [[ʾAvshalom|ʾAvshālōm]]. Huyen deprisa hasta [[Baḥurim|Baḥūřīm]], a casa de un hombre que tiene un pozo en su patio. Bajan a él.
 
-La mujer de la casa extiende una manta sobre el pozo y esparce grano encima. Ya no se ve nada. Llegan los servidores de [[ʾAvshalom|ʾAvshālōm]]: «*¿Dónde están ʾĂḥīmaʿats y [[Yonatan|Yəhōnāthān]]?*» Han pasado el agua, responde ella. Los hombres buscan, no encuentran, y vuelven a [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
+La mujer de la casa extiende una manta sobre el pozo y esparce grano encima. Ya no se ve nada. Llegan los servidores de [[ʾAvshalom|ʾAvshālōm]]: «*¿Dónde están ʾĂḥīmaʿats y [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]?*» Han pasado el agua, responde ella. Los hombres buscan, no encuentran, y vuelven a [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
 
 Los dos suben y corren a avisar a [[Dawid|Dāwid]]: que cruce el río enseguida. ==Al amanecer, toda su gente ha pasado al otro lado del [[Yarden|Yařdén]].==
 
@@ -41,13 +41,13 @@ Grita «***shālōm***» al llegar: todo va bien. Se postra y anuncia la victori
 
 Él responde que vio un gran tumulto y que no supo qué era (*2 Samuel* 18:29). Sin embargo, [[Yoʾav|Yōʾāv]] le había dicho que el hijo del **mèlèkh** había muerto. El texto no comenta su respuesta. [[Dawid|Dāwid]] lo hace ponerse a un lado. Es el [[Le-Kushi-qui-court-vers-Dawid|Kūshī]], llegado detrás de él, quien hace comprender la verdad.
 
-La lista de los **kohănīm** da a ʾĂḥīmaʿats un hijo, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]] (*1 Crónicas* 5:35 (6:9)).
+La lista de los **kohănīm** da a ʾĂḥīmaʿats un hijo, [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]] (*1 Crónicas* 5:35 (6:9)).
 
 ## Ver también
 
 Su casa: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], su padre.
 
-Su hijo: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]].
+Su hijo: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]].
 
 ## El mismo nombre
 
@@ -67,3 +67,5 @@ Otras dos personas lo llevan.
 — · אֲחִימַעַץ
 
 Varias personas llevan este nombre; el número 290 es el de todas ellas.
+
+Nature : personne

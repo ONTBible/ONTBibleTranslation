@@ -29,3 +29,5 @@
 ## Source
 
 1493 · גִּזוֹנִי
+
+Nature : peuple

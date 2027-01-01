@@ -33,7 +33,7 @@ Ihr Name macht die Schuld schwerer. ==Die, die nie die Augen schließen sollten,
 
 Von ihnen stammen die **gibbarayaʾ**, von denen das *Sefar Gibbaraya* spricht. Ein alter hebräischer Text, die Damaskusschrift, fasst die Sache in einer Zeile zusammen: Weil sie in der Verstocktheit ihres Herzens gingen, fielen die Wachenden des Himmels.
 
-Nicht alle haben versagt. Dasselbe Buch Henoch nennt sieben heilige **malʾākhīm**, die wachen, darunter [[Rafaʾel|Řāfāʾél]] und [[Mikhaʾel|Mīkhāʾél]].
+Nicht alle haben versagt. Dasselbe Buch Henoch nennt sieben heilige **malʾākhīm**, die wachen, darunter [[Rafaʾel|ŘāfāʾÉl]] und [[Mikhaʾel|MīkhāʾÉl]].
 
 ## Woher wir das wissen
 

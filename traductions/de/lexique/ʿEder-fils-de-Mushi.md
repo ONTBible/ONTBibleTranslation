@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · עֵדֶר
 
 Die Nummer 5740 steht auch für andere Verwendungen desselben Wortes, zum Beispiel für eine Stadt oder ein Volk: Sie gehört nicht dieser Person allein.
+
+Nature : personne

@@ -27,3 +27,5 @@ Ils étaient avec d'autres frères, que la lettre salue sans les nommer. On ne s
 G3969 · Πατροβᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πατροβᾶς.
+
+Nature : personne

@@ -21,7 +21,7 @@ Antes de él, la Biblia llama a todos los reyes de [[Mitsrayim|Mitsřayim]] «[[
 
 Cinco años más tarde, el propio Shīshaq llega ante [[Yerushalayim|Yəřūshālayim]], donde reina [[Reḥavʿam|Řəḥavʿām]] (*1 Reyes* 14:25). *2 Crónicas* 12:3 cuenta mil doscientos carros, sesenta mil jinetes, y una multitud sin número. Las ciudades fortificadas caen una tras otra.
 
-El **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] lleva la palabra de **YHWH** al **mèlèkh** y a los **sāřīm**: «*Ustedes me abandonaron; yo también los he abandonado en la mano de Shīshaq*» (*2 Crónicas* 12:5). Ellos se doblegan. La ciudad no será, pues, destruida, pero servirá a Shīshaq.
+El **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|ShəmaʿYāh]] lleva la palabra de **YHWH** al **mèlèkh** y a los **sāřīm**: «*Ustedes me abandonaron; yo también los he abandonado en la mano de Shīshaq*» (*2 Crónicas* 12:5). Ellos se doblegan. La ciudad no será, pues, destruida, pero servirá a Shīshaq.
 
 Él vacía los tesoros de la casa de **YHWH** y los del **mèlèkh**. «*Lo tomó todo*», dice el texto, hasta los escudos de oro que [[Shelomoh|Shəlomoh]] había hecho (*2 Crónicas* 12:9). Luego desaparece del relato.
 
@@ -33,3 +33,5 @@ El **nāvīʾ** [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] lleva
 ## Source
 
 7895 · שִׁישַׁק
+
+Nature : personne

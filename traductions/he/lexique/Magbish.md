@@ -31,3 +31,5 @@
 ## Source
 
 4019 · מַגְבִּישׁ
+
+Nature : personne · lieu

@@ -23,7 +23,7 @@ Three other people bear it.
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh of the family of Paḥath Mōʾāv]]
 - [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · מְנַשֶּׁה
 
 Several people bear this name; the number 4519 belongs to all of them.
+
+Nature : personne

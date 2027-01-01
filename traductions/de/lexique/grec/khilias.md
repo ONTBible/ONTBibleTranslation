@@ -19,7 +19,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, entspr
 
 ### Zwölfmal zwölf
 
-Neunzehn der dreiundzwanzig Stellen stehen in der Offenbarung. Sie zählt die, die das Siegel tragen: „*hundertvierundvierzig* khiliades […] *aus jedem Stamm der Söhne* von [[Yisraʾel|Yisřāʾél]]“ (*Offenbarung* 7:4). Dann folgen die Stämme, zwölf *khiliades* für jeden.
+Neunzehn der dreiundzwanzig Stellen stehen in der Offenbarung. Sie zählt die, die das Siegel tragen: „*hundertvierundvierzig* khiliades […] *aus jedem Stamm der Söhne* von [[Yisraʾel|YisřāʾÉl]]“ (*Offenbarung* 7:4). Dann folgen die Stämme, zwölf *khiliades* für jeden.
 
 Anderswo sprengt die Zahl jedes Maß. Rings um den Thron sind die **malʾākhīm** „*Myriaden von Myriaden und* khiliades *von* khiliadōn“ (*Offenbarung* 5:11).
 

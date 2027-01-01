@@ -12,7 +12,7 @@
 
 Der Mund eines Menschen, der Rachen eines Löwen, das Maul eines Pferdes, dem man das Gebiss anlegt: Das Griechische hat nur ein Wort, (*stoma* / στόμα). Es nennt so auch, was sich öffnet, die Mündung eines Flusses oder den Eingang einer Gasse.
 
-Der Mund ist auch das, was spricht. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], der stumm geworden war, schreibt den **shém** seines Sohnes auf eine Tafel. Sofort „*öffnete sich sein Mund und seine Zunge, und er sprach und segnete* **ʾĔlohīm**“ (*Lukas* 1:64).
+Der Mund ist auch das, was spricht. [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], der stumm geworden war, schreibt den **shém** seines Sohnes auf eine Tafel. Sofort „*öffnete sich sein Mund und seine Zunge, und er sprach und segnete* **ʾĔlohīm**“ (*Lukas* 1:64).
 
 ### Das hebräische Wort darunter
 

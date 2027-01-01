@@ -19,13 +19,13 @@ Le narrateur ne condamne pas, il n'excuse pas. ==Il raconte, et il donne les nom
 
 ## Le voisin d'en face
 
-L'enfant devient un peuple, installé à l'orient de la mer de Sel. Avec [[Yisraʾel|Yisřāʾél]], l'histoire est mêlée :
+L'enfant devient un peuple, installé à l'orient de la mer de Sel. Avec [[Yisraʾel|YisřāʾÉl]], l'histoire est mêlée :
 
 - **YHWH** défend de l'attaquer, car il a donné ce pays « *aux fils de [[Lōt]]* » (*Deutéronome* 2:9) ;
-- un roi de Mōʾāv domine [[Yisraʾel|Yisřāʾél]] dix-huit ans (*Juges* 3:14) ;
-- [[Dawid|Dāwid]] en fuite confie son père et sa mère au roi de Mōʾāv (*1 Samuel* 22:3).
+- un roi de Mōʾāv domine [[Yisraʾel|YisřāʾÉl]] dix-huit ans (*Juges* 3:14) ;
+- [[Dawid|Dāwid]] en fuite confie son père et [[La-mere-de-Dawid|sa mère]] au [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|roi de Mōʾāv]] (*1 Samuel* 22:3).
 
-Mōʾāv a parlé aussi, avec sa propre voix. ==Une grande pierre gravée par son roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== raconte comment il a repris ses villes à [[Yisraʾel|Yisřāʾél]], au neuvième siècle avant notre ère. Elle est au Louvre. Sa langue est une proche parente de l'hébreu.
+Mōʾāv a parlé aussi, avec sa propre voix. ==Une grande pierre gravée par son roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== raconte comment il a repris ses villes à [[Yisraʾel|YisřāʾÉl]], au neuvième siècle avant notre ère. Elle est au Louvre. Sa langue est une proche parente de l'hébreu.
 
 Et puis il y a [[Rut|Řūth]]. Elle est de Mōʾāv, elle suit sa belle-mère jusqu'à [[Beit-Leḥem|Béth Lèḥèm]], et son fils sera ==le grand-père de [[Dawid|Dāwid]]== (*Ruth* 4:17).
 
@@ -46,3 +46,5 @@ Ceux qui habitaient là avant lui : les [[ʾÉmīm]].
 ## Source
 
 4124 · מוֹאָב
+
+Nature : personne · peuple · lieu

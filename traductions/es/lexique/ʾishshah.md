@@ -57,7 +57,7 @@ La ONT escribe «la **ʾishshāh**», «esta **ʾishshāh**», siempre con el fe
 
 ## Formes
 
-ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+ʾishto · ʾeshet · ʾéshèth
 
 ## Source
 

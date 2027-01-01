@@ -16,13 +16,13 @@
 
 A pool ==at the foot of the city==, at the end of the hill of [[Dāwid]] that slopes down towards the south, at the lowest point. It does not begin there: ==its water comes from elsewhere==.
 
-It comes from the spring [[Giḥon|Gīḥōn]], the city's great source of living water, which gushes out on the other side of the hill, in the [[Qidron|Qidřōn]] ravine, to the east. [[Ḥizqiyyāhū]], when the **mèlèkh** of [[ʾAssur|ʾAshshūř]] advances against the city, ==stops up the spring and brings its waters down to the west of the city of [[Dāwid]]== (*2 Chronicles* 32:30). This tunnel is known: more than five hundred metres, cut into the rock from both ends.
+It comes from the spring [[Giḥon|Gīḥōn]], the city's great source of living water, which gushes out on the other side of the hill, in the [[Qidron|Qidřōn]] ravine, to the east. [[ḤizqiYYāhū]], when the **mèlèkh** of [[ʾAssur|ʾAshshūř]] advances against the city, ==stops up the spring and brings its waters down to the west of the city of [[Dāwid]]== (*2 Chronicles* 32:30). This tunnel is known: more than five hundred metres, cut into the rock from both ends.
 
 In 1880, an account in Hebrew was found there, carved in the wall. There were three cubits left to cut through when ==the voice of a man calling to the other== was heard through the stone. Then the two teams met, pick against pick, and the waters flowed from the spring to the pool.
 
 ### The water that flows gently
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] makes an image of it, in the time of [[ʾAḥaz|ʾĀḥāz]], the father of [[Ḥizqiyyāhū]]. So these waters were already flowing before the great tunnel. The people ==have rejected “the waters of the Shiloaḥ, which go gently”==, and take their joy in the kings next door, the king of [[ʾĂřām]] and the king of the north. So **YHWH** will bring up over them ==the waters of the river, mighty and many== — the king of [[ʾAssur|ʾAshshūř]] (*Isaiah* 8:6-7).
+[[Yeshaʿyahu|YəshaʿYāhū]] makes an image of it, in the time of [[ʾAḥaz|ʾĀḥāz]], the father of [[ḤizqiYYāhū]]. So these waters were already flowing before the great tunnel. The people ==have rejected “the waters of the Shiloaḥ, which go gently”==, and take their joy in the kings next door, the king of [[ʾĂřām]] and the king of the north. So **YHWH** will bring up over them ==the waters of the river, mighty and many== — the king of [[ʾAssur|ʾAshshūř]] (*Isaiah* 8:6-7).
 
 On one side, a trickle of water that makes no noise, at the foot of the city. On the other, the [[Prat|Pəřāth]] in flood. The **nāvīʾ** does not hide which one is stronger. ==He says which one was refused.==
 
@@ -52,14 +52,14 @@ The word “send”, which the Hebrew lets us hear, is lost. So *John* 9:7 has t
 
 ## See also
 
-The city: [[Yerushalayim|Yəřūshālayim]]. The king who dug: [[Ḥizqiyyāhū]]. The river of the Garden whose **shém** the spring bears: [[Gīḥōn]].
+The city: [[Yerushalayim|Yəřūshālayim]]. The king who dug: [[ḤizqiYYāhū]]. The river of the Garden whose **shém** the spring bears: [[Gīḥōn]].
 
 The other water in the city where people wait for a healing: [[Beit-Ḥesda|Béth-Ḥèsdāʾ]].
 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name is written in it only once, in *Isaiah* 8:6. The tunnel is told of in *2 Kings* 20:20 and *2 Chronicles* 32:30.
-- [Christopher Rollston, “The Siloam Inscription and Hezekiah's Tunnel”](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/), *Bible Odyssey*, 2017. He translates the six carved lines, gives the length of the tunnel, and says that most scholars date it to Ḥizqiyyāhū, but not all. The stone is in the museum of Istanbul.
+- [Christopher Rollston, “The Siloam Inscription and Hezekiah's Tunnel”](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/), *Bible Odyssey*, 2017. He translates the six carved lines, gives the length of the tunnel, and says that most scholars date it to ḤizqiYYāhū, but not all. The stone is in the museum of Istanbul.
 - ==The Greek text== of the *Bəřīth Ḥădāshāh*, in [the SBL edition](https://sblgnt.com/), 2010. *John* 9:1-41 and *Luke* 13:4.
 - [*Mishnah*, *Sukkah* 4:9](https://www.sefaria.org/Mishnah_Sukkah.4.9), put into writing around the year 200: the golden pitcher filled at the Shiloaḥ, and the walk up to the altar.
 
@@ -67,3 +67,5 @@ The other water in the city where people wait for a healing: [[Beit-Ḥesda|Bét
 
 7975 b · שִׁלֹחַ
 G4611 · Σιλωάμ
+
+Nature : lieu

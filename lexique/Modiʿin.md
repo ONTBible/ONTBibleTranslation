@@ -15,9 +15,9 @@
 
 En 167 avant notre ère, un roi grec règne sur le pays. Il veut que tous adoptent les usages de son royaume. Ses officiers viennent dans les villes et font offrir sur un autel, à la manière des Grecs.
 
-À Modiʿin vit Mattithyāhū, un vieux **kohén** venu de [[Yerushalayim|Yəřūshālayim]], avec ses cinq fils. Les officiers lui parlent avec respect : commence, et tu seras l'ami du roi, tu auras de l'argent et de l'or. Il refuse, à voix haute. Même si tous les peuples obéissent, lui et ses fils garderont la **bəřīth** de leurs pères.
+À Modiʿin vit MattithYāhū, un vieux **kohén** venu de [[Yerushalayim|Yəřūshālayim]], avec ses cinq fils. Les officiers lui parlent avec respect : commence, et tu seras l'ami du roi, tu auras de l'argent et de l'or. Il refuse, à voix haute. Même si tous les peuples obéissent, lui et ses fils garderont la **bəřīth** de leurs pères.
 
-Un autre homme s'avance pour offrir à sa place. Mattithyāhū court et le tue sur l'autel. Il tue aussi l'officier, et renverse l'autel. ==Puis il crie que ceux qui tiennent à la **bəřīth** le suivent, et il part dans la montagne, en laissant tout== (*1 Maccabées* 2:15-28). La révolte commence là.
+Un autre homme s'avance pour offrir à sa place. MattithYāhū court et le tue sur l'autel. Il tue aussi l'officier, et renverse l'autel. ==Puis il crie que ceux qui tiennent à la **bəřīth** le suivent, et il part dans la montagne, en laissant tout== (*1 Maccabées* 2:15-28). La révolte commence là.
 
 ## Sept pyramides
 
@@ -43,3 +43,5 @@ La ville d'où vient la famille : [[Yerushalayim|Yəřūshālayim]].
 — · מודיעין
 
 Le mot n'est pas dans la Bible hébraïque : il n'a pas de numéro. On l'écrit ici comme on l'écrit aujourd'hui.
+
+Nature : lieu

@@ -27,3 +27,5 @@ Seven men are chosen to see to it. Parmenas is the sixth, just before [[Nikolaos
 G3937 · Παρμενᾶς
 
 This name comes to us only from the Greek of the New Testament: Παρμενᾶς.
+
+Nature : personne

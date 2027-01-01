@@ -16,7 +16,7 @@
 
 Tiřhāqāh is **mèlèkh** of [[Koush|Kūsh]], the country south of [[Mitsrayim|Mitsřayim]]. He appears only in a rumour. [[Sanḥeriv|Sanḥéřīv]] is making war in [[Yehudah|Yəhūdāh]] when he is told: “*See, he has come out to fight you*” (*2 Kings* 19:9).
 
-At once, [[Sanḥeriv|Sanḥéřīv]] sends messengers back to [[Ḥizqiyyahu|Ḥizqiyyāhū]] to press him to surrender. The Bible does not tell of any battle between Tiřhāqāh and [[ʾAssur|ʾAshshūř]]. *Isaiah* 37:9 reports the same news.
+At once, [[Sanḥeriv|Sanḥéřīv]] sends messengers back to [[Ḥizqiyyahu|ḤizqiYYāhū]] to press him to surrender. The Bible does not tell of any battle between Tiřhāqāh and [[ʾAssur|ʾAshshūř]]. *Isaiah* 37:9 reports the same news.
 
 ## How we know this
 
@@ -27,3 +27,5 @@ At once, [[Sanḥeriv|Sanḥéřīv]] sends messengers back to [[Ḥizqiyyahu|�
 ## Source
 
 8640 · תִּרְהָקָה
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ## Lo que dice la palabra
 
-[[ʾEliyyahu|ʾÉliyyāhū]] cree que se ha quedado solo. La respuesta que recibe es un número: «*Me he reservado* heptakiskhilious *hombres, que no han doblado la rodilla ante* [[Baʿal]]» (*Romanos* 11:4). La palabra (*heptakiskhilioi* / ἑπτακισχίλιοι) significa siete mil. El griego la construye como una multiplicación: *heptakis*, «siete veces», y *khilioi*, «mil».
+[[ʾEliyyahu|ʾÉliYYāhū]] cree que se ha quedado solo. La respuesta que recibe es un número: «*Me he reservado* heptakiskhilious *hombres, que no han doblado la rodilla ante* [[Baʿal]]» (*Romanos* 11:4). La palabra (*heptakiskhilioi* / ἑπτακισχίλιοι) significa siete mil. El griego la construye como una multiplicación: *heptakis*, «siete veces», y *khilioi*, «mil».
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cita el libro de los Reyes, donde el hebreo dice en dos palabras *shivʿath ʾălāfīm*, «siete millares» (*1 Reyes* 19:18).
 

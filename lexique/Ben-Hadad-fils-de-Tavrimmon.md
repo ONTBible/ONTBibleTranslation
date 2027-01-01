@@ -14,13 +14,13 @@
 
 ## Un allié qu'on achète
 
-Bèn-Hădad règne à [[Dammeseq|Dammèsèq]]. Il a un accord avec [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Mais [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]], est menacé par [[Baʿshaʾ|Baʿshāʾ]]. Il lui envoie de l'argent et de l'or avec ce message : « *Va, romps ta **bəřīth** avec [[Baʿshaʾ|Baʿshāʾ]]* », ton engagement avec lui (*1 Rois* 15:19).
+Bèn-Hădad règne à [[Dammeseq|Dammèsèq]]. Il a un accord avec [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]]. Mais [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]], est menacé par [[Baʿshaʾ|Baʿshāʾ]]. Il lui envoie de l'argent et de l'or avec ce message : « *Va, romps ta **bəřīth** avec [[Baʿshaʾ|Baʿshāʾ]]* », ton engagement avec lui (*1 Rois* 15:19).
 
 Bèn-Hădad accepte. Il envoie ses troupes contre [[Dan|Dān]] et toute la terre de [[Naftali|Naftālī]] (*1 Rois* 15:20).
 
 ## Le même, ou son fils ?
 
-Au temps d'[[ʾAḥʾav|ʾAḥʾāv]], un Bèn-Hădad attaque [[Yisraʾel|Yisřāʾél]]. Est-ce encore le fils de [[Tavrimmon|Tavřimmon]] ? Il dit que son père a pris des villes au père d'[[ʾAḥʾav|ʾAḥʾāv]] (*1 Rois* 20:34). Beaucoup y voient donc un autre **mèlèkh** du même nom. Le texte ne tranche pas.
+Au temps d'[[ʾAḥʾav|ʾAḥʾāv]], un Bèn-Hădad attaque [[Yisraʾel|YisřāʾÉl]]. Est-ce encore le fils de [[Tavrimmon|Tavřimmon]] ? Il dit que son père a pris des villes au père d'[[ʾAḥʾav|ʾAḥʾāv]] (*1 Rois* 20:34). Beaucoup y voient donc un autre **mèlèkh** du même nom. Le texte ne tranche pas.
 
 ## Ivre à midi
 
@@ -30,7 +30,7 @@ Ce Bèn-Hădad vient avec trente-deux **məlākhīm** et encercle [[Shomron|Shom
 
 ## « Il est mon frère »
 
-Ses serviteurs expliquent la défaite : le dieu de [[Yisraʾel|Yisřāʾél]] est un dieu des montagnes ; en plaine, on gagnera. L'année suivante, ils se battent donc en plaine, près d'[[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. Ils perdent encore, et Bèn-Hădad se cache de chambre en chambre (*1 Rois* 20:30).
+Ses serviteurs expliquent la défaite : le dieu de [[Yisraʾel|YisřāʾÉl]] est un dieu des montagnes ; en plaine, on gagnera. L'année suivante, ils se battent donc en plaine, près d'[[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. Ils perdent encore, et Bèn-Hădad se cache de chambre en chambre (*1 Rois* 20:30).
 
 Ses hommes sortent avec des sacs autour des reins et des cordes sur la tête. Ils demandent la vie pour lui. « *Est-il encore vivant ? Il est mon frère* », répond [[ʾAḥʾav|ʾAḥʾāv]] (*1 Rois* 20:32). ==Il le fait monter sur son char, conclut avec lui une **bəřīth**, et le laisse partir.== Un **nāvīʾ** le lui reproche aussitôt.
 
@@ -46,8 +46,8 @@ Sa maison : [[Tavrimmon|Tavřimmon]] son père.
 
 Deux autres personnes le portent.
 
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, fils de Ḥăzāʾél]]
-- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, maître de Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, fils de ḤăzāʾÉl]]
+- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, maître de ḤăzāʾÉl]]
 
 ## D'où nous le savons
 
@@ -60,3 +60,5 @@ Deux autres personnes le portent.
 — · בֶּן־הֲדַד
 
 Plusieurs personnes portent ce nom ; le numéro 1130 est le leur à toutes.
+
+Nature : personne

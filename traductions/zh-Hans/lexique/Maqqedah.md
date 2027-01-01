@@ -39,3 +39,5 @@
 ## Source
 
 4719 · מַקֵּדָה
+
+Nature : lieu

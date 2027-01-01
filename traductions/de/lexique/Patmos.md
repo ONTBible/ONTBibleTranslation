@@ -41,3 +41,5 @@ Der, der schreibt: [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Vier der sieben St
 G3963 · Πάτμος
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

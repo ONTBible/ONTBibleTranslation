@@ -39,3 +39,5 @@ Das Haus: [[ʾĂřām]], der Vater; [[Shem-fils-de-Noaḥ|Shém]], der Großvate
 ## Source
 
 2343 · חוּל
+
+Nature : personne

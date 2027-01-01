@@ -15,7 +15,7 @@
 
 ## Un hombre de Binyāmin
 
-ʾĂvīʿèzèř viene de [[ʿAnatot|ʿĂnāthōth]], un pueblo cercano a [[Yerushalayim|Yəřūshālayim]], en la tierra de [[Binyamin|Binyāmin]]. Mucho más tarde, el **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], que habló en nombre de **YHWH**, nacerá en el mismo lugar (*Jeremías* 1:1).
+ʾĂvīʿèzèř viene de [[ʿAnatot|ʿĂnāthōth]], un pueblo cercano a [[Yerushalayim|Yəřūshālayim]], en la tierra de [[Binyamin|Binyāmin]]. Mucho más tarde, el **nāvīʾ** [[Yirmeyahu|YiřməYāhū]], que habló en nombre de **YHWH**, nacerá en el mismo lugar (*Jeremías* 1:1).
 
 Forma parte de los Treinta, la élite de los combatientes de [[Dawid|Dāwid]] (*2 Samuel* 23:27). [[Binyamin|Binyāmin]] es, sin embargo, la tribu de [[Shaʾul-fils-de-Qish|Shāʾūl]], el rey al que [[Dawid|Dāwid]] reemplazó. Hubo, pues, hombres de ese lado que lo siguieron.
 
@@ -41,3 +41,5 @@ Otras dos personas lo llevan.
 — · אֲבִיעֶזֶר
 
 Varias personas llevan este nombre; el número 44 es el de todas ellas.
+
+Nature : personne

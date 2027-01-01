@@ -33,3 +33,5 @@ Brothers: [[ʾEshban|ʾÈshbān]], [[Yitran-fils-de-Dishan|Yithřān]] and [[Ḥ
 ## Source
 
 3763 · כְּרָן
+
+Nature : personne

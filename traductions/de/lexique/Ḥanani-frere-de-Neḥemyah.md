@@ -1,4 +1,4 @@
-# Ḥănānī, Bruder von Nəḥèmyāh
+# Ḥănānī, Bruder von NəḥèmYāh
 
 ## Aussprache
 
@@ -12,17 +12,17 @@
 
 ## Die Nachricht, die zum Weinen bringt
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ist in [[Shushan|Shūshan]], weit weg von [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, „*einer meiner Brüder*“, kommt mit einigen Männern aus [[Yehudah|Yəhūdāh]] (*Nehemia* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] fragt sie nach Neuigkeiten. Sie sind schlecht: Die Mauer hat Breschen, die Tore sind verbrannt. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] setzt sich hin und weint. ==Einige Monate später bittet er den **mèlèkh**, den König, um die Erlaubnis, die Stadt wieder aufzubauen== (*Nehemia* 2:5).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] ist in [[Shushan|Shūshan]], weit weg von [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, „*einer meiner Brüder*“, kommt mit einigen Männern aus [[Yehudah|Yəhūdāh]] (*Nehemia* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] fragt sie nach Neuigkeiten. Sie sind schlecht: Die Mauer hat Breschen, die Tore sind verbrannt. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] setzt sich hin und weint. ==Einige Monate später bittet er den **mèlèkh**, den König, um die Erlaubnis, die Stadt wieder aufzubauen== (*Nehemia* 2:5).
 
 ## Wächter von Yəřūshālayim
 
-Die Mauer steht wieder. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vertraut die Bewachung der Stadt zwei Männern an: Ḥănānī, „*meinem Bruder*“, und [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], dem **sař** der Festung, ihrem Befehlshaber (*Nehemia* 7:2). Die Tore sollen erst geöffnet werden, wenn die Sonne heiß ist (*Nehemia* 7:3). Im Hebräischen kann „Bruder“ auch einen entfernteren Verwandten bezeichnen. Hier kommt das Wort zweimal vor, und nichts zwingt dazu, es anders zu verstehen.
+Die Mauer steht wieder. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] vertraut die Bewachung der Stadt zwei Männern an: Ḥănānī, „*meinem Bruder*“, und [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh]], dem **sař** der Festung, ihrem Befehlshaber (*Nehemia* 7:2). Die Tore sollen erst geöffnet werden, wenn die Sonne heiß ist (*Nehemia* 7:3). Im Hebräischen kann „Bruder“ auch einen entfernteren Verwandten bezeichnen. Hier kommt das Wort zweimal vor, und nichts zwingt dazu, es anders zu verstehen.
 
 ## Siehe auch
 
-Das Haus: [[Ḥakhalyah|Ḥăkhalyāh]], der Vater.
+Das Haus: [[Ḥakhalyah|ḤăkhalYāh]], der Vater.
 
-Der Bruder: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Der Bruder: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## Derselbe Name
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · חֲנָנִי
 
 Mehrere Personen tragen diesen Namen; die Nummer 2607 gehört ihnen allen.
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Quemar algo para que eche humo: eso es (*thumiaō* / θυμιάω). Los griegos lo dicen de una resina perfumada, de semillas echadas al fuego, y hasta de las abejas a las que se ahúma. Sin complemento, es quemar incienso.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] es **kohén**. «*Según la costumbre del servicio de los* **kohănīm**, *la suerte lo designó para* thumiasai, *entrando en el Templo del Señor*» (*Lucas* 1:9).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] es **kohén**. «*Según la costumbre del servicio de los* **kohănīm**, *la suerte lo designó para* thumiasai, *entrando en el Templo del Señor*» (*Lucas* 1:9).
 
 La Septuaginta, la traducción griega de la Biblia hebrea, usa sobre todo este verbo, o una forma vecina, para el hebreo *qātař*, quemar en ofrenda, hacer humear el incienso.
 

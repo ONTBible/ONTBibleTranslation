@@ -13,15 +13,15 @@
 
 ## 一つの名の、三つの書き方
 
-Mīkhāʾ（ミーッハーʾ）は[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）の父です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後の[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で、たたえる歌を歌い出す[[Lewi|Léwī]]（レ゚ーウィー）の人です。*歴代誌上* 9:15はMīkhāʾ（ミーッハーʾ）と、*ネヘミヤ記* 11:17はMīkhāh（ミーッハー）と書いています。最後の字が違うのです。
+Mīkhāʾ（ミーッハーʾ）は[[Mattanyah-qui-entonne-la-louange|MattanYāh]]（マッタンヤー）の父です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰った後の[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で、たたえる歌を歌い出す[[Lewi|Léwī]]（レ゚ーウィー）の人です。*歴代誌上* 9:15はMīkhāʾ（ミーッハーʾ）と、*ネヘミヤ記* 11:17はMīkhāh（ミーッハー）と書いています。最後の字が違うのです。
 
-先のほうに、「[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）*の子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）の子[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（ミーッハーヤー）の子[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*（マッタンヤー）」を先祖に持つ、ラッパを吹く人が出てきます（*ネヘミヤ記* 12:35）。おそらく同じ家族で、名を全部書いたものでしょう。
+先のほうに、「[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）*の子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]（ザックーㇽ）の子[[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]]（ミーッハーヤー）の子[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]*（マッタンヤー）」を先祖に持つ、ラッパを吹く人が出てきます（*ネヘミヤ記* 12:35）。おそらく同じ家族で、名を全部書いたものでしょう。
 
 ## あわせて読む
 
 家：父[[Zikhri-fils-d-ʾAsaf|Zikhřī]]（ズィッㇶリー）。
 
-息子：[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]（マッタンヤー）。
+息子：[[Mattanyah-qui-entonne-la-louange|MattanYāh]]（マッタンヤー）。
 
 ## 同じ名の人
 
@@ -42,3 +42,5 @@ Mīkhāʾ（ミーッハーʾ）は[[Mattanyah-qui-entonne-la-louange|Mattanyāh
 — · מִיכָא
 
 この名を持つ人は何人もいます。4316番は、その全員に共通の番号です。
+
+Nature : personne

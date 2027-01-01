@@ -11,7 +11,7 @@
 
 [[Dawid|Dāwid]] habla de [[Golyat|Golyāth]]: «*este* [[Pelishtim|Pəlishtī]] ʿāřél» (*1 Samuel* 17:36). El *ʿāřél* es aquel cuyo **bāsāř** no ha recibido la **mīlāh**. La Septuaginta, la traducción griega de la Biblia hebrea, lo traduce por (*aperitmētos* / ἀπερίτμητος), «no cortado alrededor»: en los 27 usos comparados, el hebreo es siempre (*ʿāřél* / עָרֵל | *aperitmētos* / ἀπερίτμητος).
 
-[[Yirmeyahu|Yiřməyāhū]] ya decía que la casa de [[Yisraʾel|Yisřāʾél]] era *ʿāřél* de **lév** (*Jeremías* 9:25 (9:26)). [[Stefanos]] les lanza la palabra a sus jueces, y le añade el oído: «*Nucas duras,* aperitmētoi *de* **lév** *y de oídos, ustedes se resisten siempre a la* **Řūaḥ ha-Qodèsh**» (*Hechos de los Apóstoles* 7:51).
+[[Yirmeyahu|YiřməYāhū]] ya decía que la casa de [[Yisraʾel|YisřāʾÉl]] era *ʿāřél* de **lév** (*Jeremías* 9:25 (9:26)). [[Stefanos]] les lanza la palabra a sus jueces, y le añade el oído: «*Nucas duras,* aperitmētoi *de* **lév** *y de oídos, ustedes se resisten siempre a la* **Řūaḥ ha-Qodèsh**» (*Hechos de los Apóstoles* 7:51).
 
 ## Cómo lo sabemos
 

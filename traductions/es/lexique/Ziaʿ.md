@@ -21,7 +21,7 @@ Hombres de [[Gad-fils-de-Yaʿaqov|Gād]], con los de [[Reʾuven|Řəʾūvén]] y
 
 Su casa: [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], su padre.
 
-Sus hermanos: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] y [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
+Sus hermanos: [[Mikhaʾel-fils-d-ʾAviḥayil|MīkhāʾÉl]], [[Meshullam-fils-d-ʾAviḥayil|Məshullām]], [[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]], [[Yoray|Yōřay]], [[Yaʿkan|Yaʿkān]] y [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ Sus hermanos: [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]], [[Meshullam-fils-d
 ## Source
 
 2127 · זִיעַ
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Zəkhařyāhū, Sohn von Yəvèřèkhyāhū
+# ZəkhařYāhū, Sohn von YəvèřèkhYāhū
 
 ## Aussprache
 
@@ -12,32 +12,32 @@
 
 ## Der **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“, von *zākhař*, sich erinnern. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) bedeutet „Yāhū hat sich erinnert“, von *zākhař*, sich erinnern. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Zeuge eines Satzes aus vier Wörtern
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] schreibt auf eine große Tafel vier Wörter, die eine Plünderung ankündigen. Er sagt noch nicht, um wen es geht. Zəkhařyāhū ist dabei, zusammen mit dem **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]. Sie sind, sagt der Text, „*zuverlässige Zeugen*“ (*Jesaja* 8:2).
+[[Yeshaʿyahu|YəshaʿYāhū]] schreibt auf eine große Tafel vier Wörter, die eine Plünderung ankündigen. Er sagt noch nicht, um wen es geht. ZəkhařYāhū ist dabei, zusammen mit dem **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]]. Sie sind, sagt der Text, „*zuverlässige Zeugen*“ (*Jesaja* 8:2).
 
-Ihre Rolle ist einfach: später sagen zu können, dass diese Wörter vor den Ereignissen geschrieben wurden und nicht danach. Ein anderer [[Zekharyah-le-naviʾ|Zəkhařyāh]], viel bekannter, hat ein Buch hinterlassen; er hat lange nach diesem hier gelebt.
+Ihre Rolle ist einfach: später sagen zu können, dass diese Wörter vor den Ereignissen geschrieben wurden und nicht danach. Ein anderer [[Zekharyah-le-naviʾ|ZəkhařYāh]], viel bekannter, hat ein Buch hinterlassen; er hat lange nach diesem hier gelebt.
 
 ## Siehe auch
 
-Das Haus: [[Yeverekhyahu|Yəvèřèkhyāhū]], der Vater.
+Das Haus: [[Yeverekhyahu|YəvèřèkhYāhū]], der Vater.
 
 ## Derselbe Name
 
 Zehn weitere Personen tragen ihn.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū aus dem Stamm Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, zur Zeit von ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, Vorsteher des Tempels unter Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, Nachkomme von ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, Sohn von Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, Sohn von Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, Sohn von Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, Sohn von Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Ḥosah|Zəkhařyāhū, Sohn von Ḥosāh]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, Vater von Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū aus dem Stamm Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, zur Zeit von ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, Vorsteher des Tempels unter YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, Nachkomme von ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, Sohn von BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, Sohn von MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, Sohn von YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, Sohn von Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Ḥosah|ZəkhařYāhū, Sohn von Ḥosāh]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, Vater von Yiddō]]
 
 ## Woher wir das wissen
 
@@ -51,3 +51,5 @@ Zehn weitere Personen tragen ihn.
 — · זְכַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 2148 gehört ihnen allen.
+
+Nature : personne

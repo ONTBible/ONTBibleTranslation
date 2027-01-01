@@ -33,3 +33,5 @@ Son: [[ʾOholiʾav|ʾOhŏlīʾāv]].
 ## Source
 
 294 · אֲחִיסָמָךְ
+
+Nature : personne

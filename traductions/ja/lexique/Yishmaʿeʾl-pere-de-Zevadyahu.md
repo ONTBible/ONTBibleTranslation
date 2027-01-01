@@ -1,4 +1,4 @@
-# Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Zəvadyāhū（ゼ˘ヴァㇳ゙ヤーフー）の父
+# YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、ZəvadYāhū（ゼ˘ヴァㇳ゙ヤーフー）の父
 
 ## 発音
 
@@ -10,27 +10,27 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל)（イィㇱマーʿエーʾㇽ゚）は、「**ʾÉl**（エーㇽ゚）は聞く」という意味です。**ʾÉl**（エーㇽ゚）は、単数形で言う神の名です。
+(*YishmāʿÉʾl* / יִשְׁמָעֵאל)（イィㇱマーʿエーʾㇽ゚）は、「**ʾÉl**（エーㇽ゚）は聞く」という意味です。**ʾÉl**（エーㇽ゚）は、単数形で言う神の名です。
 
 ## 高官の父
 
-彼の名は、息子の[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）を紹介するために使われています。**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に裁きの場を設けたところです。そして「*Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の息子*」[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）に、**mèlèkh**（メレ゚ッㇸ）に関わる件を任せます（*歴代誌下* 19:11）。
+彼の名は、息子の[[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）を紹介するために使われています。**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に裁きの場を設けたところです。そして「*YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）の息子*」[[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）に、**mèlèkh**（メレ゚ッㇸ）に関わる件を任せます（*歴代誌下* 19:11）。
 
 ですからこの家は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）で重んじられています。けれども、この父について、ほかには何も分かっていません。彼は、[[Hagar|Hāgāř]]（ハーガーㇽ）の産んだ[[ʾAvraham|ʾAvřāhām]]（アヴラーハーㇺ）の最初の息子と同じ名を持っています（*創世記* 16:15）。
 
 ## あわせて読む
 
-息子：[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]（ゼ˘ヴァㇳ゙ヤーフー）。
+息子：[[Zevadyahu-fils-de-Yishmaʿeʾl|ZəvadYāhū]]（ゼ˘ヴァㇳ゙ヤーフー）。
 
 ## 同じ名の人
 
 ほかに5人がこの名を持っています。
 
-- [[Yishmaʿeʾl|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、ʾAvřāhām（アヴラーハーㇺ）の息子]]
-- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、ʾĀtsél（アーツェーㇽ゚）の息子]]
-- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Nəthanyāh（ネ˘サ゚ンヤー）の息子]]
-- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
-- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
+- [[Yishmaʿeʾl|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、ʾAvřāhām（アヴラーハーㇺ）の息子]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、ʾĀtsél（アーツェーㇽ゚）の息子]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、NəthanYāh（ネ˘サ゚ンヤー）の息子]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、Yəhōḥānān（イェ˘ホーʿハーナーン）の息子]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|YishmāʿÉʾl（イィㇱマーʿエーʾㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -43,3 +43,5 @@
 — · יִשְׁמָעֵאל
 
 この名を持つ人は何人もいます。3458番は、その全員に共通の番号です。
+
+Nature : personne

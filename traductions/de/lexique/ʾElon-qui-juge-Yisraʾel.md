@@ -1,4 +1,4 @@
-# ʾÉlōn, der Yisřāʾél richtet
+# ʾÉlōn, der YisřāʾÉl richtet
 
 ## Aussprache
 
@@ -13,7 +13,7 @@
 
 ## Zehn Jahre ohne Geschichte
 
-ʾÉlōn ist aus dem Stamm [[Zevulun|Zəvūlun]]. Er kommt nach [[ʾIvtsan|ʾIvtsān]] und richtet [[Yisraʾel|Yisřāʾél]] zehn Jahre lang (*Richter* 12:11). Das Buch erzählt nichts von diesen Jahren: keinen Krieg, keine Familie, kein Wort.
+ʾÉlōn ist aus dem Stamm [[Zevulun|Zəvūlun]]. Er kommt nach [[ʾIvtsan|ʾIvtsān]] und richtet [[Yisraʾel|YisřāʾÉl]] zehn Jahre lang (*Richter* 12:11). Das Buch erzählt nichts von diesen Jahren: keinen Krieg, keine Familie, kein Wort.
 
 Man begräbt ihn in [[ʾAyyalon|ʾAyyālōn]], im Land [[Zevulun|Zəvūlun]] (*Richter* 12:12). Im Hebräischen können sein Name und der dieses Ortes mit denselben Buchstaben geschrieben werden. Schon der Vorfahr [[Zevulun|Zəvūlun]] hatte einen Sohn namens ʾÉlōn (*Genesis* 46:14): Der Name ist im Stamm geblieben.
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · אֵלוֹן
 
 Mehrere Personen tragen diesen Namen; die Nummer 356 gehört ihnen allen.
+
+Nature : personne

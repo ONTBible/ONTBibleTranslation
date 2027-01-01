@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, supervisor bajo Ḥizqiyyāhū
+# ʿĂzazYāhū, supervisor bajo ḤizqiYYāhū
 
 ## Pronunciación
 
@@ -10,18 +10,18 @@
 
 ## El **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) significa «**YHWH** es poderoso».
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) significa «**YHWH** es poderoso».
 
 ## El segundo de diez
 
-Para guardar los dones del pueblo, el rey [[Ḥizqiyyahu|Ḥizqiyyāhū]] y el jefe del Templo nombran a diez supervisores. ʿĂzazyāhū viene en segundo lugar, después de [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Crónicas* 31:13). No hay que confundirlo con un [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] más antiguo, que tocaba la lira delante del arca de **YHWH** en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 15:21).
+Para guardar los dones del pueblo, el rey [[Ḥizqiyyahu|ḤizqiYYāhū]] y el jefe del Templo nombran a diez supervisores. ʿĂzazYāhū viene en segundo lugar, después de [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl]] (*2 Crónicas* 31:13). No hay que confundirlo con un [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]] más antiguo, que tocaba la lira delante del arca de **YHWH** en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 15:21).
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, tañedor de lira bajo Dāwid]]
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, padre de Hōshéaʿ]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, tañedor de lira bajo Dāwid]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, padre de Hōshéaʿ]]
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · עֲזַזְיָהוּ
 
 Varias personas llevan este nombre; el número 5812 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yizřəʿèʾl, fils de Hōshéaʿ
+# YizřəʿÈʾl, fils de Hōshéaʿ
 
 ## Prononciation
 
@@ -11,13 +11,13 @@
 
 ## Le **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). Le nom veut dire « **ʾÉl** sème ». C'est aussi celui d'une ville et de sa vallée.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). Le nom veut dire « **ʾÉl** sème ». C'est aussi celui d'une ville et de sa vallée.
 
 ## Un nom taché de sang, puis de blé
 
-[[Hosheaʿ|Hōshéaʿ]] a un premier fils, et **YHWH** choisit son nom. À [[Yizreʿeʾl|Yizřəʿèʾl]], le chef de guerre [[Yehuʾ|Yéhūʾ]] avait tué toute la maison du **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Rois* 10:11). Ce sang sera réclamé à ses descendants, qui règnent encore (*Osée* 1:4). L'enfant porte le nom du lieu.
+[[Hosheaʿ|Hōshéaʿ]] a un premier fils, et **YHWH** choisit son nom. À [[Yizreʿeʾl|YizřəʿÈʾl]], le chef de guerre [[Yehuʾ|Yéhūʾ]] avait tué tous ceux qui restaient là de la maison du **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Rois* 10:11). Ce sang sera réclamé à ses descendants, qui règnent encore (*Osée* 1:4). L'enfant porte le nom du lieu.
 
-Plus loin, le même nom retrouve son sens de semailles. La terre répondra au blé, au vin et à l'huile, « *et eux répondront à Yizřəʿèʾl* ». Puis **YHWH** promet : « *Je la sèmerai pour moi dans le pays* » (*Osée* 2:24-25, soit 2:22-23 dans les Bibles françaises).
+Plus loin, le même nom retrouve son sens de semailles. La terre répondra au blé, au vin et à l'huile, « *et eux répondront à YizřəʿÈʾl* ». Puis **YHWH** promet : « *Je la sèmerai pour moi dans le pays* » (*Osée* 2:24-25, soit 2:22-23 dans les Bibles françaises).
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Ses frères et sœurs : [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] et [[Loʾ-ʿAmmi|Lo
 
 Une autre personne le porte.
 
-- [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl de ʿÉtām]]
+- [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl de ʿÉtām]]
 
 ## D'où nous le savons
 
@@ -42,3 +42,5 @@ Une autre personne le porte.
 — · יִזְרְעֶאל
 
 Plusieurs personnes portent ce nom ; le numéro 3157 est le leur à toutes.
+
+Nature : personne

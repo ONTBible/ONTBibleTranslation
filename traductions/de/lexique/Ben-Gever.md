@@ -27,3 +27,5 @@ Am Ende der Liste hat ein gewisser [[Gever-fils-de-ʾUri|Gèvèř]] ebenfalls ei
 ## Source
 
 1127 · בֶּן־גֶּבֶר
+
+Nature : personne

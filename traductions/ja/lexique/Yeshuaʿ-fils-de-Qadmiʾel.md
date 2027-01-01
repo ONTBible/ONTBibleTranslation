@@ -1,4 +1,4 @@
-# Yéshūaʿ（イェーシューァʿ）、Qadmīʾél（ʿカㇳ゙ミーエーㇽ゚）の息子
+# Yéshūaʿ（イェーシューァʿ）、QadmīʾÉl（ʿカㇳ゙ミーエーㇽ゚）の息子
 
 ## 発音
 
@@ -15,13 +15,13 @@
 
 ## 組と組が向き合って歌う
 
-Yéshūaʿ（イェーシューァʿ）は、[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]]（ʿハ˘シャヴヤー）、[[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]（シェーレーヴェ˘ヤー）とともに、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長の一人です。兄弟たちは彼らと向き合い、「*組と組が向かい合って*」立ち、神をほめたたえ、感謝します（*ネヘミヤ記* 12:24）。そう定めたのは、何百年も前の[[Dawid|Dāwid]]（ダーウィㇳ゙）でした。
+Yéshūaʿ（イェーシューァʿ）は、[[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]]（ʿハ˘シャヴヤー）、[[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]（シェーレーヴェ˘ヤー）とともに、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長の一人です。兄弟たちは彼らと向き合い、「*組と組が向かい合って*」立ち、神をほめたたえ、感謝します（*ネヘミヤ記* 12:24）。そう定めたのは、何百年も前の[[Dawid|Dāwid]]（ダーウィㇳ゙）でした。
 
-ほかの一覧では、[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]（イェーシューァʿ）という人と[[Qadmiʾel|Qadmīʾél]]（ʿカㇳ゙ミーエーㇽ゚）という人が並んでいますが、父と息子ではありません（*エズラ記* 2:40）。「息子」という語は、写し間違いから来ているのかもしれません。
+ほかの一覧では、[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]（イェーシューァʿ）という人と[[Qadmiʾel|QadmīʾÉl]]（ʿカㇳ゙ミーエーㇽ゚）という人が並んでいますが、父と息子ではありません（*エズラ記* 2:40）。「息子」という語は、写し間違いから来ているのかもしれません。
 
 ## あわせて読む
 
-家：父[[Qadmiʾel|Qadmīʾél]]（ʿカㇳ゙ミーエーㇽ゚）。
+家：父[[Qadmiʾel|QadmīʾÉl]]（ʿカㇳ゙ミーエーㇽ゚）。
 
 ## 同じ名の人
 
@@ -30,7 +30,7 @@ Yéshūaʿ（イェーシューァʿ）は、[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥ
 - [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ（イェーシューァʿ）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の第九の組の人]]
 - [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ（イェーシューァʿ）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人]]
-- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanyāh（ア˘ザンヤー）の息子]]
+- [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ（イェーシューァʿ）、ʾĂzanYāh（ア˘ザンヤー）の息子]]
 - [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ（イェーシューァʿ）、ʾĔlīʿèzèř（エ˘リ゚ーʿエゼㇽ）の息子]]
 - [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ（イェーシューァʿ）、Yōzāvād（ヨーザーヴァーㇳ゙）の父]]
 - [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ（イェーシューァʿ）、ʿÉzèř（ʿエーゼㇽ）の父]]
@@ -47,3 +47,5 @@ Yéshūaʿ（イェーシューァʿ）は、[[Ḥashavyah-venu-de-Kasifyaʾ|Ḥ
 — · יֵשׁוּעַ
 
 この名を持つ人は何人もいます。3442番は、その全員に共通の番号です。
+
+Nature : personne

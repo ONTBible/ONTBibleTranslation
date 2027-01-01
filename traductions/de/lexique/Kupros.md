@@ -39,3 +39,5 @@ Die Leute von dort: [[Barnabas]], [[Mnason|Mnasōn]]. Der Statthalter: [[Sergios
 ## Source
 
 G2954 · Κύπρος
+
+Nature : lieu

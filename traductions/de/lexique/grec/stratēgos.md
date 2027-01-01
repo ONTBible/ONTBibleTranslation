@@ -20,7 +20,7 @@ Im Neuen Testament ist kein *stratēgos* ein Feldherr.
 
 In [[Yerushalayim|Yəřūshālayim]] ist es der Befehlshaber der Tempelwache. Er kommt mit den **kohănīm**, als [[Kefaʾ|Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] zum Volk sprechen (*Apostelgeschichte* 4:1). Später holt er mit seinen Männern die **shəlīḥīm**, ohne Gewalt, denn sie fürchten, das Volk könnte sie mit Steinen bewerfen (*Apostelgeschichte* 5:26).
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dieses Wort an sieben von dreizehn Stellen für (*sāgān* / סָגָן | *stratēgos* / στρατηγός) genommen, einen Mann, der befiehlt. Bei [[Yeḥezqeʾl|Yəḥèzqéʾl]] sind es Männer unter den Söhnen von [[ʾAssur|ʾAshshūř]], also Assyrien (*Ezechiel* 23:12).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hatte dieses Wort an sieben von dreizehn Stellen für (*sāgān* / סָגָן | *stratēgos* / στρατηγός) genommen, einen Mann, der befiehlt. Bei [[Yeḥezqeʾl|YəḥèzqÉʾl]] sind es Männer unter den Söhnen von [[ʾAssur|ʾAshshūř]], also Assyrien (*Ezechiel* 23:12).
 
 ### In [[Filippoi]]
 

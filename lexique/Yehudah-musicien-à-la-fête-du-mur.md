@@ -20,7 +20,7 @@ Le nom de Yəhūdāh fait entendre le verbe « louer », « remercier ». De
 
 Sa maison : [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]] son père.
 
-Ses frères : [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] et [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+Ses frères : [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]], [[Shemaʿyah-musicien-à-la-fête-du-mur|ShəmaʿYāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾÉl]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl]] et [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
 
 ## Le même nom
 
@@ -50,3 +50,5 @@ Onze autres personnes le portent.
 — · יְהוּדָה
 
 Plusieurs personnes portent ce nom ; le numéro 3063 est le leur à toutes.
+
+Nature : personne

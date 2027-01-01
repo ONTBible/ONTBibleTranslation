@@ -25,15 +25,15 @@ La première fois que le corpus nomme la montagne de Gilʿād (*Genèse* 31:21),
 
 ## Le baume
 
-Gilʿād est aussi ==le pays du baume==, le *tsŏřī* (*tsŏřī* / צֳרִי), une résine qui soigne. Les marchands qui achèteront [[Yosef-fils-de-Yaʿaqov|Yōséf]] arrivent de Gilʿād, leurs chameaux chargés de *tsŏřī*, et descendent vers [[Mitsřayim]] (*Genèse* 37:25). D'où la question de [[Yirmeyahu|Yiřməyāhū]] devant la plaie de son peuple : « n'y a-t-il pas de *tsŏřī* en Gilʿād ? n'y a-t-il pas là de médecin ? » (*Jérémie* 8:22). Le verset continue : pourquoi donc ==la guérison ne monte-t-elle pas== ?
+Gilʿād est aussi ==le pays du baume==, le *tsŏřī* (*tsŏřī* / צֳרִי), une résine qui soigne. Les marchands qui achèteront [[Yosef-fils-de-Yaʿaqov|Yōséf]] arrivent de Gilʿād, leurs chameaux chargés de *tsŏřī*, et descendent vers [[Mitsřayim]] (*Genèse* 37:25). D'où la question de [[Yirmeyahu|YiřməYāhū]] devant la plaie de son peuple : « n'y a-t-il pas de *tsŏřī* en Gilʿād ? n'y a-t-il pas là de médecin ? » (*Jérémie* 8:22). Le verset continue : pourquoi donc ==la guérison ne monte-t-elle pas== ?
 
 ## Ceux qui en viennent
 
-Trois hommes, au moins, viennent de ce pays d'au-delà du fleuve. [[Yiftaḥ|Yiftāḥ]] le Gilʿādī, fils d'une *zōnāh*, chassé par ses frères et rappelé par les anciens de Gilʿād (*Juges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, qui exerce la fonction de **shofét** (*Juges* 10:3). Et [[ʾÉliyyāhū]] le [[Tishbi|Tishbī]], ==un des résidents de Gilʿād== — *toshāv*, celui qui habite un lieu sans y avoir de terre —, qui se dresse devant [[ʾAḥʾāv]] sans que le récit l'ait présenté (*1 Rois* 17:1).
+Trois hommes, au moins, viennent de ce pays d'au-delà du fleuve. [[Yiftaḥ|Yiftāḥ]] le Gilʿādī, fils d'une *zōnāh*, chassé par ses frères et rappelé par les anciens de Gilʿād (*Juges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, qui exerce la fonction de **shofét** (*Juges* 10:3). Et [[ʾÉliYYāhū]] le [[Tishbi|Tishbī]], ==un des résidents de Gilʿād== — *tōshāv*, celui qui habite un lieu sans y avoir de terre —, qui se dresse devant [[ʾAḥʾāv]] sans que le récit l'ait présenté (*1 Rois* 17:1).
 
 ## Voir aussi
 
-Ceux qui s'y affrontent : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lāvān]]. Ceux qui en viennent : [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliyyāhū]]. Le pays voisin : [[Bāshān]].
+Ceux qui s'y affrontent : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lāvān]]. Ceux qui en viennent : [[Yaʾir-de-Gilʿad|Yāʾīř]], [[ʾÉliYYāhū]]. Le pays voisin : [[Bāshān]].
 
 ## D'où nous le savons
 
@@ -45,3 +45,5 @@ Ceux qui s'y affrontent : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lāvān]
 1568 · גִּלְעָד
 
 Le monceau-témoin de *Genèse* 31, *Galʿéd*, porte un autre numéro (1567) : c'est un autre nom, même quand le récit les rapproche.
+
+Nature : lieu

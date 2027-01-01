@@ -1,4 +1,4 @@
-# Ḥilqiyyāh, returned with Zəřubbāvèl
+# ḤilqiYYāh, returned with Zəřubbāvèl
 
 ## Pronunciation
 
@@ -11,20 +11,20 @@
 
 ## The **Shém**
 
-(*Ḥilqiyyāh* / חִלְקִיָּה) means “my share is Yāh”. *Yāh* is a short form of **YHWH**. The share is what comes to someone when something is divided.
+(*ḤilqiYYāh* / חִלְקִיָּה) means “my share is Yāh”. *Yāh* is a short form of **YHWH**. The share is what comes to someone when something is divided.
 
 ## A name that suits a kohén
 
 The **kohănīm** serve in the sanctuary. When the country had been divided among the tribes, they had not received any land: **YHWH** had told [[ʾAharon|ʾAhăřon]] that he himself would be his share (*Numbers* 18:20).
 
-Ḥilqiyyāh is one of their leaders at the return from [[Bavel|Bāvèl]] (*Nehemiah* 12:7). In the generation that follows, his family is led by [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Nehemiah* 12:21).
+ḤilqiYYāh is one of their leaders at the return from [[Bavel|Bāvèl]] (*Nehemiah* 12:7). In the generation that follows, his family is led by [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|ḤăshavYāh]] (*Nehemiah* 12:21).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh, standing to the right of ʿÈzřāʾ]]
-- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh, son of ʾAmtsī]]
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|ḤilqiYYāh, standing to the right of ʿÈzřāʾ]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|ḤilqiYYāh, son of ʾAmtsī]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Two other people bear it.
 — · חִלְקִיָּה
 
 Several people bear this name; the number 2518 belongs to all of them.
+
+Nature : personne

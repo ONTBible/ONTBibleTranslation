@@ -1,4 +1,4 @@
-# ʿAzřīʾél, padre de Səřāyāhū
+# ʿAzřīʾÉl, padre de SəřāYāhū
 
 ## Pronunciación
 
@@ -10,24 +10,24 @@
 
 ## El **Shém**
 
-(*ʿAzřīʾél* / עַזְרִיאֵל) significa «mi ayuda es **ʾÉl**».
+(*ʿAzřīʾÉl* / עַזְרִיאֵל) significa «mi ayuda es **ʾÉl**».
 
 ## Un nombre en una orden de arresto
 
-El hijo de ʿAzřīʾél, [[Serayahu|Səřāyāhū]], sirve al **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Con otros dos, debe apresar a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|Yiřməyāhū]] después del asunto del rollo quemado (*Jeremías* 36:26). No los encontrarán.
+El hijo de ʿAzřīʾÉl, [[Serayahu|SəřāYāhū]], sirve al **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Con otros dos, debe apresar a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|YiřməYāhū]] después del asunto del rollo quemado (*Jeremías* 36:26). No los encontrarán.
 
 Del padre, el texto solo conserva el nombre.
 
 ## Ver también
 
-Su hijo: [[Serayahu|Səřāyāhū]].
+Su hijo: [[Serayahu|SəřāYāhū]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél de la tribu de Mənashshèh]]
-- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél de la tribu de Naftālī]]
+- [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl de la tribu de Mənashshèh]]
+- [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾÉl de la tribu de Naftālī]]
 
 ## Cómo lo sabemos
 
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · עַזְרִיאֵל
 
 Varias personas llevan este nombre; el número 5837 es el de todas ellas.
+
+Nature : personne

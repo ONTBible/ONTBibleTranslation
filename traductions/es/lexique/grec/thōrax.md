@@ -11,7 +11,7 @@
 
 Una coraza de bronce, una casaca de lino, una cota de escamas: lo que protege el torso del combatiente es el (*thōrax* / θώραξ). El nombre pasó después a lo que cubre, el pecho. Nuestro «tórax» solo ha conservado este segundo sentido.
 
-La carta a los Efesios dice cómo equiparse para mantenerse en pie: «*vestidos con el* thōraka *de la* **tsədāqāh**» (*Efesios* 6:14). La imagen viene de [[Yeshaʿyahu|Yəshaʿyāhū]], donde es **YHWH** quien se equipa: «*se vistió de* **tsədāqāh** *como de una coraza*» (*Isaías* 59:17). El hebreo dice allí (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
+La carta a los Efesios dice cómo equiparse para mantenerse en pie: «*vestidos con el* thōraka *de la* **tsədāqāh**» (*Efesios* 6:14). La imagen viene de [[Yeshaʿyahu|YəshaʿYāhū]], donde es **YHWH** quien se equipa: «*se vistió de* **tsədāqāh** *como de una coraza*» (*Isaías* 59:17). El hebreo dice allí (*shiřyān* / שִׁרְיָן | *thōrax* / θώραξ).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] corta la pieza de otro modo para los tesalonicenses: «*un* thōraka *de confianza y de amor*» (*1 Tesalonicenses* 5:8).
 

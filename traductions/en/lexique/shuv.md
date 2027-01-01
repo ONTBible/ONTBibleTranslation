@@ -32,7 +32,7 @@ And at the end, the text says that [[Rut|Řūth]] “*came back*” from [[Moʾa
 
 ## To come back to someone
 
-The **nəvīʾīm** took this verb from the road and used it to speak to a whole people. “*Come back, [[Yisraʾel|Yisřāʾél]], all the way to **YHWH** your* **ʾĔlohīm**” (*Hosea* 14:2 (14:1)). In *Amos* 4, a reproach falls five times, like the refrain of a song: “*And you did not come back all the way to me.*”
+The **nəvīʾīm** took this verb from the road and used it to speak to a whole people. “*Come back, [[Yisraʾel|YisřāʾÉl]], all the way to **YHWH** your* **ʾĔlohīm**” (*Hosea* 14:2 (14:1)). In *Amos* 4, a reproach falls five times, like the refrain of a song: “*And you did not come back all the way to me.*”
 
 The return goes both ways: “*Come back to me, and I will come back to you*” (*Malachi* 3:7).
 
@@ -54,7 +54,7 @@ A visitor announces a son to [[ʾAvraham|ʾAvřāhām]]: *shōv ʾāshūv*, “*
 
 ## Formes
 
-shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
 
 ## Source
 

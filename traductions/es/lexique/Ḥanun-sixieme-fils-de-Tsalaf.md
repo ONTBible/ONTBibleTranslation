@@ -14,7 +14,7 @@
 
 ## El sexto
 
-A Ḥānūn se lo presenta de una manera poco común: «*Ḥānūn, hijo de [[Tsalaf|Tsālāf]], el sexto*» (*Nehemías* 3:30). Tenía, pues, al menos cinco hermanos mayores. Ninguno de ellos es nombrado en la obra. ¿Por qué anotar su rango? El libro no lo explica. Repara un segundo tramo de la muralla con [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]. Otro [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] rehízo la Puerta del Valle, en el lado opuesto de la ciudad (*Nehemías* 3:13).
+A Ḥānūn se lo presenta de una manera poco común: «*Ḥānūn, hijo de [[Tsalaf|Tsālāf]], el sexto*» (*Nehemías* 3:30). Tenía, pues, al menos cinco hermanos mayores. Ninguno de ellos es nombrado en la obra. ¿Por qué anotar su rango? El libro no lo explica. Repara un segundo tramo de la muralla con [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh]]. Otro [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] rehízo la Puerta del Valle, en el lado opuesto de la ciudad (*Nehemías* 3:13).
 
 ## Ver también
 
@@ -38,3 +38,5 @@ Otras dos personas lo llevan.
 — · חָנוּן
 
 Varias personas llevan este nombre; el número 2586 es el de todas ellas.
+
+Nature : personne

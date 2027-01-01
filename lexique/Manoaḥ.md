@@ -23,7 +23,7 @@ Mānōaḥ veut retenir l'envoyé et lui apprêter un chevreau ; l'envoyé refus
 
 Alors il pose la question que sa **ʾishshāh** n'avait pas posée : « *quel est ton **shém**, pour que nous te rendions **kāvōd** quand ta parole arrivera ?* » La réponse est brève : « *pourquoi demandes-tu mon **shém** ? Il est* pilʾī » (*pilʾī* / פִּלְאִי) — ==hors de prise==. Le mot est de la famille de *pèlèʾ*, ce qui dépasse ce qu'on peut saisir.
 
-Est-ce une dérobade ? [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait posé la même question à celui qui luttait avec lui, et reçu la même réponse, mot pour mot : *lā-māh zèh tishʾal li-shmī* (*Genèse* 32:30 (32:29)). Rashi l'explique là-bas : « *nous n'avons pas de* **shém** *fixe ; nos noms changent, selon la mission dont on nous charge* ». Le *Bereshit Rabbah*, un midrash ancien, comprend de même notre verset. ==Le nom suit la mission== : cet envoyé n'en a pas d'autre à donner. Le verset suivant reprend la même racine : Mānōaḥ offre à **YHWH**, *maflīʾ la-ʿăsōth* — ==celui qui agit hors de prise== —, pendant que sa **ʾishshāh** et lui regardent.
+Est-ce une dérobade ? [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait posé la même question à [[L-homme-qui-lutte-avec-Yaʿaqov|celui qui luttait avec lui]], et reçu la même réponse, mot pour mot : *lā-māh zèh tishʾal li-shmī* (*Genèse* 32:30 (32:29)). Rashi l'explique là-bas : « *nous n'avons pas de* **shém** *fixe ; nos noms changent, selon la mission dont on nous charge* ». Le *Bereshit Rabbah*, un midrash ancien, comprend de même notre verset. ==Le nom suit la mission== : cet envoyé n'en a pas d'autre à donner. Le verset suivant reprend la même racine : Mānōaḥ offre à **YHWH**, *maflīʾ la-ʿăsōth* — ==celui qui agit hors de prise== —, pendant que sa **ʾishshāh** et lui regardent.
 
 ### La flamme
 
@@ -52,3 +52,5 @@ Ce qu'il voit monter dans la flamme : le **malʾākh**, et l'**ʿolāh**.
 4495 · מָנוֹחַ
 
 Les dictionnaires séparent le **shém** du mot ordinaire : *mānōaḥ*, le lieu où l'on se pose, porte le numéro 4494 (*Genèse* 8:9, *Ruth* 3:1). Mêmes lettres, mêmes voyelles ; seul le numéro les distingue.
+
+Nature : personne

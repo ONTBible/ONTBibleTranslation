@@ -19,7 +19,7 @@ The other list calls him *Ḥélèd*, with the same father and the same village 
 
 ## The last month of the year
 
-This Ḥèlday commands the twelfth division of the army, that of the twelfth month: twenty-four thousand men. He descends from [[ʿOtniʾel|ʿOthnīʾél]] (*1 Chronicles* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] had taken a town in the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], then delivered [[Yisraʾel|Yisřāʾél]]. So the family had already given one man of war.
+This Ḥèlday commands the twelfth division of the army, that of the twelfth month: twenty-four thousand men. He descends from [[ʿOtniʾel|ʿOthnīʾÉl]] (*1 Chronicles* 27:15). [[ʿOtniʾel|ʿOthnīʾÉl]] had taken a town in the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], then delivered [[Yisraʾel|YisřāʾÉl]]. So the family had already given one man of war.
 
 ## See also
 
@@ -34,3 +34,5 @@ House: [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], the father.
 ## Source
 
 2460 · חֵלֶב
+
+Nature : personne

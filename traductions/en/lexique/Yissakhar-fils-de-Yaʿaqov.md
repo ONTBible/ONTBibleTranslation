@@ -51,3 +51,5 @@ One other person bears it.
 — · יִשָּׂשכָר
 
 The name is listed under 3485, together with the tribe: the text names the tribe far more often than the man it takes its name from.
+
+Nature : personne · peuple

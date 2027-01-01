@@ -36,7 +36,7 @@ Beide Szenen sind mit denselben Worten geschrieben. Am Sīnay *wohnt* die **kāv
 
 Und viel später, in der *Bəřīth Ḥădāshāh*, tragen die Versammlung in der Wüste und die der Jünger dasselbe griechische Wort, *ekklēsia*. Es ist das Wort, das die Septuaginta am häufigsten für **qāhāl** verwendet.
 
-Ein Berg, dann ein Zelt. Das Ziel aber war schon genannt worden: „*Ich werde mitten unter den Söhnen von [[Yisraʾel|Yisřāʾél]] wohnen*“ (*Exodus* 29:45). ==Der Gipfel war nicht das Ende des Weges.==
+Ein Berg, dann ein Zelt. Das Ziel aber war schon genannt worden: „*Ich werde mitten unter den Söhnen von [[Yisraʾel|YisřāʾÉl]] wohnen*“ (*Exodus* 29:45). ==Der Gipfel war nicht das Ende des Weges.==
 
 ## Auf Griechisch
 
@@ -66,3 +66,5 @@ Sīnay
 
 5514 · סִינַי
 G4614 · Σινᾶ
+
+Nature : lieu

@@ -14,7 +14,7 @@
 
 ## Familiennamen, die wiederkehren
 
-Pūʾāh ist der Vater von [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], dem Mann, der dreiundzwanzig Jahre lang [[Yisraʾel|Yisřāʾél]] richtet. Man weiß von ihm nur das und den Namen seines Stammes, [[Yissakhar|Yissākhāř]] (*Richter* 10:1).
+Pūʾāh ist der Vater von [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], dem Mann, der dreiundzwanzig Jahre lang [[Yisraʾel|YisřāʾÉl]] richtet. Man weiß von ihm nur das und den Namen seines Stammes, [[Yissakhar|Yissākhāř]] (*Richter* 10:1).
 
 Sein Name und der seines Sohnes sind alt in diesem Stamm. Lange vor ihnen hatte [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], der Vorfahr des Stammes, seine ersten beiden Söhne [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] und [[Puwwah|Puwwāh]] genannt, fast derselbe Name wie Pūʾāh (*Genesis* 46:13). Vater und Sohn tragen hier also die Namen zweier Brüder von einst.
 
@@ -36,3 +36,5 @@ Der Sohn: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]].
 — · פּוּאָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6312 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yaʿăzīʾél
+# YaʿăzīʾÉl
 
 ## Pronunciación
 
@@ -9,17 +9,17 @@
 
 ## El **Shém**
 
-(*Yaʿăzīʾél* / יַעֲזִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
+(*YaʿăzīʾÉl* / יַעֲזִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
 
 ## Tres versículos, tres maneras de escribirlo
 
 Este hombre de [[Lewi|Léwī]] es un músico de [[Dawid|Dāwid]]. Se lo puede seguir de versículo en versículo gracias a sus vecinos, porque su nombre cambia cada vez.
 
-Cuando se elige a los músicos, se llama Yaʿăzīʾél (*1 Crónicas* 15:18). Dos versículos más adelante, es ʿĂzīʾél, entre los mismos dos hombres, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] y [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Crónicas* 15:20). En el capítulo siguiente, se lee en ese lugar Yəʿīʾél (*1 Crónicas* 16:5). Un copista pudo equivocarse. El verdadero nombre era quizá ʿUzzīʾél, que es corriente entre los [[Lewi|Ləwiyyim]].
+Cuando se elige a los músicos, se llama YaʿăzīʾÉl (*1 Crónicas* 15:18). Dos versículos más adelante, es ʿĂzīʾÉl, entre los mismos dos hombres, [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]] y [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Crónicas* 15:20). En el capítulo siguiente, se lee en ese lugar YəʿīʾÉl (*1 Crónicas* 16:5). Un copista pudo equivocarse. El verdadero nombre era quizá ʿUzzīʾÉl, que es corriente entre los [[Lewi|Ləwiyyim]].
 
 ## Su trabajo
 
-Toca el arpa mientras el arca de **YHWH** sube a [[Yerushalayim|Yəřūshālayim]]. Después, [[Dawid|Dāwid]] lo conserva entre los músicos que sirven delante del arca, en su tienda. Si es de verdad el Yəʿīʾél del versículo 5, ocupa allí el tercer lugar, después de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]].
+Toca el arpa mientras el arca de **YHWH** sube a [[Yerushalayim|Yəřūshālayim]]. Después, [[Dawid|Dāwid]] lo conserva entre los músicos que sirven delante del arca, en su tienda. Si es de verdad el YəʿīʾÉl del versículo 5, ocupa allí el tercer lugar, después de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Toca el arpa mientras el arca de **YHWH** sube a [[Yerushalayim|Yəřūshālayim
 ## Source
 
 3268 · יַעֲזִיאֵל
+
+Nature : personne

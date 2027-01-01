@@ -1,4 +1,4 @@
-# Gəmařyāhū
+# GəmařYāhū
 
 ## Aussprache
 
@@ -12,21 +12,21 @@
 
 ## Der **Shém**
 
-(*Gəmařyāhū* / גְּמַרְיָהוּ) bedeutet „Yāhū hat zu Ende geführt“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*GəmařYāhū* / גְּמַרְיָהוּ) bedeutet „Yāhū hat zu Ende geführt“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## In seinem Saal wird gelesen
 
-Gəmařyāhū ist der Sohn des Schreibers [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. Er hat einen Saal im oberen Hof, am Eingang des neuen Tores des Hauses von **YHWH**.
+GəmařYāhū ist der Sohn des Schreibers [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. Er hat einen Saal im oberen Hof, am Eingang des neuen Tores des Hauses von **YHWH**.
 
-An einem Fasttag ist die Menge aus allen Städten von [[Yehudah|Yəhūdāh]] gekommen. [[Barukh|Bāřūkh]] setzt sich in diesen Saal und liest laut die Schriftrolle mit den Worten von [[Yirmeyahu|Yiřməyāhū]] vor (*Jeremia* 36:10). Gəmařyāhū ist nicht da: Er sitzt im Palast mit den anderen **sāřīm**, den hohen Verantwortlichen.
+An einem Fasttag ist die Menge aus allen Städten von [[Yehudah|Yəhūdāh]] gekommen. [[Barukh|Bāřūkh]] setzt sich in diesen Saal und liest laut die Schriftrolle mit den Worten von [[Yirmeyahu|YiřməYāhū]] vor (*Jeremia* 36:10). GəmařYāhū ist nicht da: Er sitzt im Palast mit den anderen **sāřīm**, den hohen Verantwortlichen.
 
 ## Sein Sohn läuft zum Palast
 
-[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], der Sohn von Gəmařyāhū, hat alles gehört. Er geht zum Palast hinab und wiederholt seinem Vater und den anderen, was gerade vorgelesen wurde. Sie lassen [[Barukh|Bāřūkh]] kommen, hören ihrerseits zu und sehen einander erschrocken an.
+[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], der Sohn von GəmařYāhū, hat alles gehört. Er geht zum Palast hinab und wiederholt seinem Vater und den anderen, was gerade vorgelesen wurde. Sie lassen [[Barukh|Bāřūkh]] kommen, hören ihrerseits zu und sehen einander erschrocken an.
 
 ## Verbrenne sie nicht
 
-Die Schriftrolle kommt vor den **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]], der bei einem Kohlebecken sitzt. Während man vorliest, werden die Spalten abgeschnitten und ins Feuer geworfen. Gəmařyāhū fleht ihn mit zwei anderen an aufzuhören (*Jeremia* 36:25). Der **mèlèkh** hört nicht, und die ganze Schriftrolle geht darin auf.
+Die Schriftrolle kommt vor den **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]], der bei einem Kohlebecken sitzt. Während man vorliest, werden die Spalten abgeschnitten und ins Feuer geworfen. GəmařYāhū fleht ihn mit zwei anderen an aufzuhören (*Jeremia* 36:25). Der **mèlèkh** hört nicht, und die ganze Schriftrolle geht darin auf.
 
 ## Siehe auch
 
@@ -47,3 +47,5 @@ Der Sohn: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]].
 — · גְּמַרְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 1587 gehört ihnen allen.
+
+Nature : personne

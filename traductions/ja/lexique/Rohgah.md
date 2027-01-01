@@ -30,3 +30,5 @@
 ## Source
 
 7303 · רָהְגָּה
+
+Nature : personne

@@ -33,3 +33,5 @@
 ## Source
 
 4587 · מְעוֹנֹתַי
+
+Nature : personne

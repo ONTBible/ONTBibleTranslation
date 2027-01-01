@@ -28,3 +28,5 @@
 ## Source
 
 465 · אֱלִיפַל
+
+Nature : personne

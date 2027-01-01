@@ -18,7 +18,7 @@ Magi arrive “*from the risings*”, and so from the east (*Matthew* 2:1). Then
 
 ### A rising that comes from above
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], at the birth of his son, sings of the compassion of **ʾĔlohīm**, by which “*an* anatolē *from on high will visit us*” (*Luke* 1:78). The picture is strange, because the sun and the stars come up from below. What follows speaks of giving light to those who are sitting in darkness: so it is a light. The verb *anatellō* is also said of a plant that sprouts, and elsewhere the Septuagint uses *anatolē* for *tsèmaḥ*, “the sprout”: “*here is a man,* anatolē *is his* **shém**” (*Zechariah* 6:12). This second picture may remain behind the first.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], at the birth of his son, sings of the compassion of **ʾĔlohīm**, by which “*an* anatolē *from on high will visit us*” (*Luke* 1:78). The picture is strange, because the sun and the stars come up from below. What follows speaks of giving light to those who are sitting in darkness: so it is a light. The verb *anatellō* is also said of a plant that sprouts, and elsewhere the Septuagint uses *anatolē* for *tsèmaḥ*, “the sprout”: “*here is a man,* anatolē *is his* **shém**” (*Zechariah* 6:12). This second picture may remain behind the first.
 
 ## How we know this
 

@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, overseer under Ḥizqiyyāhū
+# ʿĂzazYāhū, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -10,18 +10,18 @@
 
 ## The **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is mighty”.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) means “**YHWH** is mighty”.
 
 ## Second out of ten
 
-To guard the people's gifts, king [[Ḥizqiyyahu|Ḥizqiyyāhū]] and the head of the Temple appoint ten overseers. ʿĂzazyāhū comes second, after [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Chronicles* 31:13). He must not be confused with an older [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]], who played the lyre before the ark of **YHWH** in the time of [[Dawid|Dāwid]] (*1 Chronicles* 15:21).
+To guard the people's gifts, king [[Ḥizqiyyahu|ḤizqiYYāhū]] and the head of the Temple appoint ten overseers. ʿĂzazYāhū comes second, after [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl]] (*2 Chronicles* 31:13). He must not be confused with an older [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]], who played the lyre before the ark of **YHWH** in the time of [[Dawid|Dāwid]] (*1 Chronicles* 15:21).
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, lyre player under Dāwid]]
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, father of Hōshéaʿ]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, lyre player under Dāwid]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, father of Hōshéaʿ]]
 
 ## How we know this
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · עֲזַזְיָהוּ
 
 Several people bear this name; the number 5812 belongs to all of them.
+
+Nature : personne

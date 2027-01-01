@@ -21,7 +21,7 @@ Five other people bear it.
 
 - [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ, son of Shimʿōn]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, son of Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, son of Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, son of ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, son of ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, father of Yōvāv]]
 
@@ -37,3 +37,5 @@ Five other people bear it.
 — · זֶרַח
 
 Several people bear this name; the number 2226 belongs to all of them.
+
+Nature : personne

@@ -30,3 +30,5 @@ Shimʾāh（席姆阿¯°）是 [[Miqlot-pere-de-Shimʾah|Miqlōth]]（米刻罗
 ## Source
 
 8039 · שִׁמְאָה
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yədīʿăʾél, fils de Shimřī
+# YədīʿăʾÉl, fils de Shimřī
 
 ## Prononciation
 
@@ -10,13 +10,13 @@
 
 ## Le **Shém**
 
-(*Yədīʿăʾél* / יְדִיעֲאֵל). On y reconnaît le verbe *yādaʿ*, « connaître », et **ʾÉl**, « Dieu ». Le nom veut sans doute dire « connu de Dieu ».
+(*YədīʿăʾÉl* / יְדִיעֲאֵל). On y reconnaît le verbe *yādaʿ*, « connaître », et **ʾÉl**, « Dieu ». Le nom veut sans doute dire « connu de Dieu ».
 
 ## Deux frères, un seul surnom
 
-« *Yədīʿăʾél, fils de [[Shimri-pere-de-Yediʿaʾel|Shimřī]], et [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]], son frère, le Tītsī* » (*1 Chroniques* 11:45). Voilà deux hommes forts de [[Dawid|Dāwid]]. Le surnom vient à la fin, après [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Vaut-il pour les deux frères ou pour le second seulement ? La phrase ne permet pas de choisir.
+« *YədīʿăʾÉl, fils de [[Shimri-pere-de-Yediʿaʾel|Shimřī]], et [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]], son frère, le Tītsī* » (*1 Chroniques* 11:45). Voilà deux hommes forts de [[Dawid|Dāwid]]. Le surnom vient à la fin, après [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Vaut-il pour les deux frères ou pour le second seulement ? La phrase ne permet pas de choisir.
 
-Un [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] de la tribu de [[Menashsheh|Mənashshèh]] rejoint aussi [[Dawid|Dāwid]], à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:21 (12:20)). Rien ne dit que c'est lui.
+Un [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl]] de la tribu de [[Menashsheh|Mənashshèh]] rejoint aussi [[Dawid|Dāwid]], à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:21 (12:20)). Rien ne dit que c'est lui.
 
 ## Voir aussi
 
@@ -28,9 +28,9 @@ Son frère : [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]].
 
 Trois autres personnes le portent.
 
-- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél, chef de mille de Mənashshèh]]
-- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, fils de Binyāmin]]
-- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél, fils de Məshèlèmyāhū]]
+- [[Yediʿaʾel-chef-de-mille-de-Menashsheh|YədīʿăʾÉl, chef de mille de Mənashshèh]]
+- [[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl, fils de Binyāmin]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|YədīʿăʾÉl, fils de MəshèlèmYāhū]]
 
 ## D'où nous le savons
 
@@ -44,3 +44,5 @@ Trois autres personnes le portent.
 — · יְדִיעֲאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 3043 est le leur à toutes.
+
+Nature : personne

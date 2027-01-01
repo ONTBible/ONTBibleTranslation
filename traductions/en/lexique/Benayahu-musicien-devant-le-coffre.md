@@ -1,4 +1,4 @@
-# Bənāyāhū, musician before the ark
+# BənāYāhū, musician before the ark
 
 ## Pronunciation
 
@@ -10,30 +10,30 @@
 
 ## The **Shém**
 
-(*Bənāyāhū* / בְּנָיָהוּ) means “Yāh has built”. Yāh and Yāhū are short forms of **YHWH**.
+(*BənāYāhū* / בְּנָיָהוּ) means “Yāh has built”. Yāh and Yāhū are short forms of **YHWH**.
 
 ## A harp
 
-[[Dawid|Dāwid]] wants the ark of **YHWH** to enter [[Yerushalayim|Yəřūshālayim]] with music. He asks the leaders of the [[Lewi|Ləwiyyim]] to place singers with harps, lyres and cymbals (*1 Chronicles* 15:16). Bənāyāhū is in the second rank, behind the three masters. He plays the harp with seven others (*1 Chronicles* 15:20).
+[[Dawid|Dāwid]] wants the ark of **YHWH** to enter [[Yerushalayim|Yəřūshālayim]] with music. He asks the leaders of the [[Lewi|Ləwiyyim]] to place singers with harps, lyres and cymbals (*1 Chronicles* 15:16). BənāYāhū is in the second rank, behind the three masters. He plays the harp with seven others (*1 Chronicles* 15:20).
 
-When the ark is set in its tent, he remains in its service. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] leads with his cymbals, and Bənāyāhū plays under his orders (*1 Chronicles* 16:5).
+When the ark is set in its tent, he remains in its service. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] leads with his cymbals, and BənāYāhū plays under his orders (*1 Chronicles* 16:5).
 
 ## A trumpet
 
-In the same procession, a Bənāyāhū walks before the ark and sounds the trumpet (*1 Chronicles* 15:24). That one is a **kohén**: he serves at the sanctuary. [[Dawid|Dāwid]] then keeps him with [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél]], to sound “*continually*” before the ark of the **bəřīth**, the commitment of **ʾĔlohīm** (*1 Chronicles* 16:6).
+In the same procession, a BənāYāhū walks before the ark and sounds the trumpet (*1 Chronicles* 15:24). That one is a **kohén**: he serves at the sanctuary. [[Dawid|Dāwid]] then keeps him with [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl]], to sound “*continually*” before the ark of the **bəřīth**, the commitment of **ʾĔlohīm** (*1 Chronicles* 16:6).
 
 ## One man or two?
 
-In chapter 16, the two roles follow one another: a Bənāyāhū with the harp in verse 5, a Bənāyāhū with the trumpet in verse 6. They are therefore probably two men, a musician of [[Lewi|Léwī]] and a **kohén**. The text does not say so clearly, and gives the father of neither.
+In chapter 16, the two roles follow one another: a BənāYāhū with the harp in verse 5, a BənāYāhū with the trumpet in verse 6. They are therefore probably two men, a musician of [[Lewi|Léwī]] and a **kohén**. The text does not say so clearly, and gives the father of neither.
 
 ## The same name
 
 Four other people bear it.
 
-- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, son of Yəhōyādāʿ]]
-- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, father of Pəlatyāhū]]
-- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū, father of the adviser Yəhōyādāʿ]]
-- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū, overseer under Ḥizqiyyāhū]]
+- [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū, son of Yəhōyādāʿ]]
+- [[Benayahu-pere-de-Pelatyahu|BənāYāhū, father of PəlatYāhū]]
+- [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū, father of the adviser Yəhōyādāʿ]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|BənāYāhū, overseer under ḤizqiYYāhū]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Four other people bear it.
 — · בְּנָיָהוּ
 
 Several people bear this name; the number 1141 belongs to all of them.
+
+Nature : personne

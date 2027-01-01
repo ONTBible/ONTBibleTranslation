@@ -20,9 +20,9 @@ Después viene el retrato. Sus ojos son «*como los párpados de la aurora*» (4
 
 ## Un viejo relato, contado de otra manera
 
-Los vecinos de [[Yisraʾel|Yisřāʾél]] conocían a este monstruo. En Ugarit, en la costa, se contaba cómo el dios [[Baʿal]] había vencido a Lôtān, un monstruo al servicio del dios del mar. ==Es casi el mismo nombre.==
+Los vecinos de [[Yisraʾel|YisřāʾÉl]] conocían a este monstruo. En Ugarit, en la costa, se contaba cómo el dios [[Baʿal]] había vencido a Lôtān, un monstruo al servicio del dios del mar. ==Es casi el mismo nombre.==
 
-Los poetas hebreos retoman la imagen. En un salmo, **ʾĔlohīm** aplastó «*las cabezas de Liwyāthān*» (*Salmos* 74:14). [[Yeshaʿyahu|Yəshaʿyāhū]] anuncia el día en que **YHWH** golpeará a «*Liwyāthān, serpiente que huye, y a Liwyāthān, serpiente tortuosa*» (*Isaías* 27:1).
+Los poetas hebreos retoman la imagen. En un salmo, **ʾĔlohīm** aplastó «*las cabezas de Liwyāthān*» (*Salmos* 74:14). [[Yeshaʿyahu|YəshaʿYāhū]] anuncia el día en que **YHWH** golpeará a «*Liwyāthān, serpiente que huye, y a Liwyāthān, serpiente tortuosa*» (*Isaías* 27:1).
 
 Otro salmo mira el mar, ancho, lleno de barcos, y ya no tiene miedo: «*Liwyāthān, a quien modelaste para jugar con él*» (*Salmos* 104:26). Aquí el monstruo es una criatura entre las demás. El hebreo deja leer también «para que juegue allí», en el mar.
 

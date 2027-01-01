@@ -32,3 +32,5 @@
 ## Source
 
 3435 · יִשְׁבָּק
+
+Nature : personne

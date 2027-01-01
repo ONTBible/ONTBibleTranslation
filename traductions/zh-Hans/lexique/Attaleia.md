@@ -31,3 +31,5 @@
 ## Source
 
 G825 · Ἀττάλεια
+
+Nature : lieu

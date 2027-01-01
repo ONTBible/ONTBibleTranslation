@@ -50,3 +50,5 @@ Die Szene, in der er vorkommt: der Streit zwischen den Hirten von [[ʾAvřām]] 
 6522 · פְּרִזִּי
 
 Im hebräischen Text trägt dieser Name immer den Artikel, „der“: הַפְּרִזִּי, zum Beispiel in *Genesis* 13:7. Die Form ohne Artikel, die hier steht, ist die des Wörterbuchs. Kein Vers schreibt sie so.
+
+Nature : peuple

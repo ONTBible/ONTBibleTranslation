@@ -21,7 +21,7 @@ Wer (*nous* / νοῦς) hat, der hat für einen Griechen gesunden Menschenverst
 
 ### Unter dem Griechischen eine **řūaḥ**
 
-„*Wer hat den* nous *von* **YHWH** *erkannt?*“, fragt er und zitiert damit [[Yeshaʿyahu|Yəshaʿyāhū]] (*1. Korinther* 2:16). Das Hebräische von *Jesaja* 40:13 fragt: Wer hat die **Řūaḥ** von **YHWH** gemessen? Erst die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dort *nous* gesetzt.
+„*Wer hat den* nous *von* **YHWH** *erkannt?*“, fragt er und zitiert damit [[Yeshaʿyahu|YəshaʿYāhū]] (*1. Korinther* 2:16). Das Hebräische von *Jesaja* 40:13 fragt: Wer hat die **Řūaḥ** von **YHWH** gemessen? Erst die Septuaginta, die griechische Übersetzung der hebräischen Bibel, hat dort *nous* gesetzt.
 
 Sie verwendet das Wort übrigens selten. An vier von acht verglichenen Stellen gibt es den **lév** wieder, den Ort, an dem im Hebräischen die Entscheidung fällt. Für eine Regel ist das zu wenig.
 

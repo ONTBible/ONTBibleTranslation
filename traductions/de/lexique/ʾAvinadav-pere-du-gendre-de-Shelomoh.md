@@ -40,3 +40,5 @@ Drei weitere Personen tragen ihn.
 — · אֲבִינָדָב
 
 Mehrere Personen tragen diesen Namen; die Nummer 41 gehört ihnen allen.
+
+Nature : personne

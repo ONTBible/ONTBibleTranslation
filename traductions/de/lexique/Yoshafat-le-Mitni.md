@@ -34,3 +34,5 @@ Eine weitere Person trägt ihn.
 — · יוֹשָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 3146 gehört ihnen allen.
+
+Nature : personne

@@ -22,7 +22,7 @@ Es sind ernste Augenblicke. [[Haman|Hāmān]] bekommt den Ring des Königs, mit 
 
 ## Das Wort ʾĂgāgī
 
-[[Haman|Hāmān]] heißt „*Sohn von Hammədāthāʾ, der ʾĂgāgī*“. Dieses Wort kann an [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] denken lassen, den **mèlèkh** von [[ʿAmaleq|ʿĂmāléq]], den [[Shaʾul-fils-de-Qish|Shāʾūl]] besiegt hatte (*1. Samuel* 15:8). Hammədāthāʾ würde dann von einem alten Feind von [[Yisraʾel|Yisřāʾél]] abstammen. Das Buch lässt das Wort ohne Erklärung.
+[[Haman|Hāmān]] heißt „*Sohn von Hammədāthāʾ, der ʾĂgāgī*“. Dieses Wort kann an [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] denken lassen, den **mèlèkh** von [[ʿAmaleq|ʿĂmāléq]], den [[Shaʾul-fils-de-Qish|Shāʾūl]] besiegt hatte (*1. Samuel* 15:8). Hammədāthāʾ würde dann von einem alten Feind von [[Yisraʾel|YisřāʾÉl]] abstammen. Das Buch lässt das Wort ohne Erklärung.
 
 ## Siehe auch
 
@@ -37,3 +37,5 @@ Der Sohn: [[Haman|Hāmān]].
 ## Source
 
 4099 · הַמְּדָתָא
+
+Nature : personne

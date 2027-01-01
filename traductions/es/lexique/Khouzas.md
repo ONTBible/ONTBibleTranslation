@@ -32,3 +32,5 @@ Su **ʾishshāh**: [[Yoḥanah|Yōḥānāh]].
 G5529 · Χουζᾶς
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Χουζᾶς.
+
+Nature : personne

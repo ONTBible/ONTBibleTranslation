@@ -15,13 +15,13 @@
 
 ## 第一个写到的
 
-[[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）儿子的名单由 Yəʿūsh（耶伍¯什）开头。他母亲是 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思），写出名字的第一位妻子（*历代志下* 11:19）。所以他也许是长子。可是他没有作成 **mèlèkh**（麦列赫）。父亲更看重另一位妻子生的 [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°），立他作众兄弟的首领，好让他作王（*历代志下* 11:22）。Yəʿūsh（耶伍¯什）心里怎么想，圣经没有说。
+[[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆）儿子的名单由 Yəʿūsh（耶伍¯什）开头。他母亲是 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思），写出名字的第一位妻子（*历代志下* 11:19）。所以他也许是长子。可是他没有作成 **mèlèkh**（麦列赫）。父亲更看重另一位妻子生的 [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（阿˘维伊雅¯°），立他作众兄弟的首领，好让他作王（*历代志下* 11:22）。Yəʿūsh（耶伍¯什）心里怎么想，圣经没有说。
 
 ## 另见
 
 父母：父亲 [[Reḥavʿam|Řəḥavʿām]]（叻海弗亚¯姆），母亲 [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]]（玛海˘拉思）。
 
-兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思）。
+兄弟姐妹：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]]（阿˘维伊雅¯°）、[[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]]（舍玛尔雅¯°）、[[Zaham|Zāham]]（扎¯哈姆）、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]（亚特塔伊）、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]]（济¯扎¯′）和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]（舍罗米¯思）。
 
 ## 同名的人
 
@@ -43,3 +43,5 @@
 — · יְעוּשׁ
 
 叫这个名字的不止一个人；编号 3266 是他们共用的。
+
+Nature : personne

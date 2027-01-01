@@ -11,7 +11,7 @@
 
 Ein seltenes Verb, (*kharitoō* / χαριτόω), ist aus *kharis* gebaut, der Gunst: ==jemanden in die Gunst stellen==, ihn damit überhäufen.
 
-Der **malʾākh** [[Gavriʾel|Gavřīʾél]] macht daraus beinahe einen Namen. Er tritt bei [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ein und sagt zu ihr: „*Freu dich,* kekharitōmenē, *der Herr ist mit dir*“ (*Lukas* 1:28). Die Form zeigt etwas, das schon geschehen ist und andauert: „du, der die Gunst geschenkt wurde“. Oft sagt man „voll der Gnade“. Das Griechische spricht nicht von einer Fülle: Es sagt, dass ein anderer an ihr gehandelt hat. Die beiden ersten Wörter antworten einander im Klang, *khaire*, *kekharitōmenē*, und sie gehören zur selben Familie.
+Der **malʾākh** [[Gavriʾel|GavřīʾÉl]] macht daraus beinahe einen Namen. Er tritt bei [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ein und sagt zu ihr: „*Freu dich,* kekharitōmenē, *der Herr ist mit dir*“ (*Lukas* 1:28). Die Form zeigt etwas, das schon geschehen ist und andauert: „du, der die Gunst geschenkt wurde“. Oft sagt man „voll der Gnade“. Das Griechische spricht nicht von einer Fülle: Es sagt, dass ein anderer an ihr gehandelt hat. Die beiden ersten Wörter antworten einander im Klang, *khaire*, *kekharitōmenē*, und sie gehören zur selben Familie.
 
 Die andere Stelle spricht von „uns“. Der Brief an die Epheser lobt die Gunst von **ʾĔlohīm**, „*mit der er uns im Geliebten* ekharitōsen“ (*Epheser* 1:6). Das Griechische stellt das Nomen und das Verb nebeneinander, als sagte man „die Gunst, mit der er uns begünstigt hat“.
 

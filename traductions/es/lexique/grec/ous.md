@@ -17,7 +17,7 @@ El (*ous* / οὖς) es la oreja, y el oído. Los griegos les veían orejas tamb
 
 ### Oír de verdad
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la pone casi siempre por (*ʾozèn* / אֹזֶן | *ous* / οὖς): 136 de los 143 usos comparados. El oído puede estar ahí y no oír. [[Yirmeyahu|Yiřməyāhū]] dice de su pueblo: «*su* ʾozèn *es incircunciso, no pueden prestar atención*» (*Jeremías* 6:10).
+La Septuaginta, la traducción griega de la Biblia hebrea, la pone casi siempre por (*ʾozèn* / אֹזֶן | *ous* / οὖς): 136 de los 143 usos comparados. El oído puede estar ahí y no oír. [[Yirmeyahu|YiřməYāhū]] dice de su pueblo: «*su* ʾozèn *es incircunciso, no pueden prestar atención*» (*Jeremías* 6:10).
 
 [[Stefanos]] retoma la imagen ante sus jueces: «*incircuncisos de* **lév** *y de* ōsin» (*Hechos de los Apóstoles* 7:51). Unos versículos más adelante, ellos se tapan los *ōta* (*Hechos de los Apóstoles* 7:57).
 

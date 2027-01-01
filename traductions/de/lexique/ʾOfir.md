@@ -43,3 +43,5 @@ Das Haus: [[Yoqtān]], sein Vater, [[ʿÉvèř]], sein Großvater; seine Nachbar
 ## Source
 
 211 · אוֹפִיר
+
+Nature : personne · lieu

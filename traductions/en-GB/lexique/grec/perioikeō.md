@@ -10,7 +10,7 @@
 
 To live somewhere, *oikeō*, with *peri*, “around”: the verb (*perioikeō* / περιοικέω) is said of those whose houses surround yours. In Greek, you “live around” someone, the way you surround a place.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] had been mute. His tongue is loosened, he speaks and blesses **ʾĔlohīm**. “*And a fear came on all those who* perioikountas *around them*” (*Luke* 1:65). From the neighbourhood, the news then spreads to the whole hill country of [[Yehudah|Yəhūdāh]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] had been mute. His tongue is loosened, he speaks and blesses **ʾĔlohīm**. “*And a fear came on all those who* perioikountas *around them*” (*Luke* 1:65). From the neighbourhood, the news then spreads to the whole hill country of [[Yehudah|Yəhūdāh]].
 
 ## How we know this
 

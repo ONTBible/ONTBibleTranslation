@@ -38,3 +38,5 @@ Les villes de la même plainte : [[Ḥeshbon|Ḥèshbōn]], [[Yaʿzer|Yaʿzéř]
 ## Source
 
 7643 · שִׂבְמָה
+
+Nature : lieu

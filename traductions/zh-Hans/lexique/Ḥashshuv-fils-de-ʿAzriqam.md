@@ -16,19 +16,19 @@
 
 ## 曾祖父的动词
 
-在这个 [[Lewi|Ləwiyyim]]（乐威伊易姆）的家庭里，我们读到 Ḥashshūv（海什舒¯弗），他是 [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（亚兹哩¯喀¯姆）的儿子，[[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（亚兹哩¯喀¯姆）是 [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]]（海˘沙弗雅¯°）的儿子（*历代志上* 9:14 和 *尼希米记* 11:15）。Ḥashshūv（海什舒¯弗）和祖父的名字来自同一个动词，*ḥāshav*：思想，计算。孙子的名字，也许是为了让人记起祖父。他自己的儿子 [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（舍玛鄂雅¯°），在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民里，是第一个写到的 [[Lewi|Léwī]]（莱威¯）族的人。
+在这个 [[Lewi|Ləwiyyim]]（乐威伊易姆）的家庭里，我们读到 Ḥashshūv（海什舒¯弗），他是 [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（亚兹哩¯喀¯姆）的儿子，[[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（亚兹哩¯喀¯姆）是 [[Ḥashavyah-fils-de-Bunni|ḤăshavYāh]]（海˘沙弗雅¯°）的儿子（*历代志上* 9:14 和 *尼希米记* 11:15）。Ḥashshūv（海什舒¯弗）和祖父的名字来自同一个动词，*ḥāshav*：思想，计算。孙子的名字，也许是为了让人记起祖父。他自己的儿子 [[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]]（舍玛鄂雅¯°），在从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的居民里，是第一个写到的 [[Lewi|Léwī]]（莱威¯）族的人。
 
 ## 另见
 
 家人：父亲 [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]]（亚兹哩¯喀¯姆）。
 
-儿子：[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]]（舍玛鄂雅¯°）。
+儿子：[[Shemaʿyah-fils-de-Ḥashshuv|ShəmaʿYāh]]（舍玛鄂雅¯°）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领]]
+- [[Ḥashshuv-chef-du-peuple-sous-Neḥemyah|Ḥashshūv（海什舒¯弗），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领]]
 - [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv（海什舒¯弗），Paḥath Mōʾāv（帕海思·摩¯阿¯弗）的儿子]]
 - [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv（海什舒¯弗），Binyāmin（比恩雅¯米恩）的邻居]]
 
@@ -43,3 +43,5 @@
 — · חַשּׁוּב
 
 叫这个名字的不止一个人；编号 2815 是他们共用的。
+
+Nature : personne

@@ -15,7 +15,7 @@ Se trata aquí de Yéshūaʿ de [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, el
 
 (*Yéshūaʿ* / יֵשׁוּעַ) es ==el mismo **shém**== que el de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], el sucesor de [[Moshèh]], en la forma que le da el hebreo del Segundo Templo. El propio texto hebreo lo muestra, y de dos maneras.
 
-El **kohén gādōl** que vuelve del exilio con [[Zerubbavel|Zəřubbāvèl]] se llama *Yəhōshuaʿ* en los **nəvīʾīm** [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|Zəkhařyāh]], y *Yéshūaʿ* en el relato de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: es [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]. ==Un solo hombre, dos edades de la lengua.==
+El **kohén gādōl** que vuelve del exilio con [[Zerubbavel|Zəřubbāvèl]] se llama *Yəhōshuaʿ* en los **nəvīʾīm** [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|ZəkhařYāh]], y *Yéshūaʿ* en el relato de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]: es [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]. ==Un solo hombre, dos edades de la lengua.==
 
 Y *Nehemías* 8:17, para decir desde cuándo no se había celebrado así la fiesta de las cabañas, se remonta «*a los días de Yéshūaʿ bin [[Nun|Nūn]]*»: el propio hijo de [[Nūn]], llamado con la forma breve.
 
@@ -33,7 +33,7 @@ De ahí la manera de designarlo. No se dice solo «Yéshūaʿ»: se dice ==«Yé
 
 ## Un nombre dado, y su razón
 
-Las *Bəsōřōth* no dejan este nombre a la elección de la familia. En *Lucas*, es anunciado antes de que el niño sea concebido (*Lucas* 1:31), y puesto el octavo día, en la **mīlāh**, tal como [[Gavřīʾél]] lo había dado (*Lucas* 2:21). En *Mateo*, se dice la razón (*Mateo* 1:21). «*Llamarás su* **shém** *Yéshūaʿ, porque es él quien liberará a su pueblo de sus yerros*». En hebreo, el verbo sería *yāshaʿ*, aquel del que está hecho el nombre. Y la palabra griega para esos yerros, *hamartia*, es la que suele traducir **ḥattāʾth** en la Septuaginta.
+Las *Bəsōřōth* no dejan este nombre a la elección de la familia. En *Lucas*, es anunciado antes de que el niño sea concebido (*Lucas* 1:31), y puesto el octavo día, en la **mīlāh**, tal como [[GavřīʾÉl]] lo había dado (*Lucas* 2:21). En *Mateo*, se dice la razón (*Mateo* 1:21). «*Llamarás su* **shém** *Yéshūaʿ, porque es él quien liberará a su pueblo de sus yerros*». En hebreo, el verbo sería *yāshaʿ*, aquel del que está hecho el nombre. Y la palabra griega para esos yerros, *hamartia*, es la que suele traducir **ḥattāʾth** en la Septuaginta.
 
 El griego conserva el sentido y pierde el sonido: *Iēsous* y *sōsei*, «él liberará», no se parecen. En hebreo, *Yéshūaʿ* y *yōshīaʿ* ==se responden==. La frase solo explica el nombre a quien sabe hebreo.
 
@@ -76,3 +76,5 @@ Yéshūaʿ de Nātsəřath
 G2424 · Ἰησοῦς
 
 Este hombre no aparece en ningún versículo hebreo; solo nos llega por el griego, Ἰησοῦς. El nombre, en cambio, sí está en el texto hebreo, con el número 3442: veintinueve veces, diez de ellas para el **kohén gādōl** del regreso, a quien va este número. La forma larga, יְהוֹשֻׁעַ, tiene el número 3091; va al hijo de Nūn.
+
+Nature : personne

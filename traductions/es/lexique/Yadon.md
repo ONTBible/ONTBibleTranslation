@@ -12,7 +12,7 @@
 
 ## Venido de otra ciudad
 
-Yādōn no vive en [[Yerushalayim|Yəřūshālayim]]. Lo llaman «*el [[Meronot|Méřonothī]]*», de un lugar que casi no se conoce. Repara la muralla con [[Melatyah|Məlatyāh]] y unos hombres de [[Givʿon|Givʿōn]] y de [[Mitspah|Mitspāh]] (*Nehemías* 3:7). En tiempos de [[Dawid|Dāwid]], otro hombre del mismo lugar tenía a su cargo las asnas del rey (*1 Crónicas* 27:30).
+Yādōn no vive en [[Yerushalayim|Yəřūshālayim]]. Lo llaman «*el [[Meronot|Méřonothī]]*», de un lugar que casi no se conoce. Repara la muralla con [[Melatyah|MəlatYāh]] y unos hombres de [[Givʿon|Givʿōn]] y de [[Mitspah|Mitspāh]] (*Nehemías* 3:7). En tiempos de [[Dawid|Dāwid]], otro hombre del mismo lugar tenía a su cargo las asnas del rey (*1 Crónicas* 27:30).
 
 El final del versículo habla de la sede del gobernador de más allá del Río. El hebreo permite dos lecturas: esos hombres dependían de él, o bien repararon hasta su residencia.
 
@@ -25,3 +25,5 @@ El final del versículo habla de la sede del gobernador de más allá del Río. 
 ## Source
 
 3036 · יָדוֹן
+
+Nature : personne

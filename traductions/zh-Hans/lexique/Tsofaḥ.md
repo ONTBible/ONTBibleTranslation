@@ -34,3 +34,5 @@ Tsōfaḥ（措¯法合）是 [[Ḥotam-fils-de-Ḥever|Ḥōthām]]（豁¯撒�
 ## Source
 
 6690 · צוֹפַח
+
+Nature : personne

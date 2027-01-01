@@ -1,4 +1,4 @@
-# Zakkūř, Sohn von Mattanyāh
+# Zakkūř, Sohn von MattanYāh
 
 ## Aussprache
 
@@ -16,11 +16,11 @@
 
 Zakkūř tut in dieser Erzählung nichts. Man nennt ihn, um zu sagen, wessen Sohn [[Ḥanan-fils-de-Zakkur|Ḥānān]] ist.
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] hat gerade drei Männer ausgewählt, die die Vorratskammern des Hauses Gottes hüten sollen. [[Ḥanan-fils-de-Zakkur|Ḥānān]] soll ihnen helfen. Nur er wird mit seinem Vater und seinem Großvater vorgestellt: „[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, Sohn von Zakkūř, Sohn von [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]*“ (*Nehemia* 13:13). Der Vers nennt den Grund für all diese Entscheidungen: Man hielt sie für zuverlässige Männer.
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] hat gerade drei Männer ausgewählt, die die Vorratskammern des Hauses Gottes hüten sollen. [[Ḥanan-fils-de-Zakkur|Ḥānān]] soll ihnen helfen. Nur er wird mit seinem Vater und seinem Großvater vorgestellt: „[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, Sohn von Zakkūř, Sohn von [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]]*“ (*Nehemia* 13:13). Der Vers nennt den Grund für all diese Entscheidungen: Man hielt sie für zuverlässige Männer.
 
 ## Siehe auch
 
-Das Haus: [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]], der Vater.
+Das Haus: [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh]], der Vater.
 
 Der Sohn: [[Ḥanan-fils-de-Zakkur|Ḥānān]].
 
@@ -32,8 +32,8 @@ Sieben weitere Personen tragen ihn.
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī, der die Verpflichtung besiegelt]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř, Sohn von ʾImřī]]
 - [[Zakkur-fils-d-ʾAsaf|Zakkūř, Sohn von ʾĀsāf]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von Yaʿăziyyāhū]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von Ḥammūʾél]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von YaʿăziYYāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von ḤammūʾÉl]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř, Vater von Shammūaʿ]]
 
 ## Woher wir das wissen
@@ -48,3 +48,5 @@ Sieben weitere Personen tragen ihn.
 — · זַכּוּר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2139 gehört ihnen allen.
+
+Nature : personne

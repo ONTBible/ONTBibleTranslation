@@ -34,3 +34,5 @@ Das Haus: [[Gomer|Gomèř]], der Vater; [[Yafet|Yèfèth]], der Großvater; die 
 7384 b · רִיפַת
 
 Man liest diesen Namen in *Genesis* 10:3.
+
+Nature : personne · peuple

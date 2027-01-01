@@ -1,4 +1,4 @@
-# Zəkhařyāhū, hijo de Ḥosāh
+# ZəkhařYāhū, hijo de Ḥosāh
 
 ## Pronunciación
 
@@ -12,32 +12,32 @@
 
 ## El **Shém**
 
-(*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. *Yāhū* es una forma corta de **YHWH**.
+(*ZəkhařYāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. *Yāhū* es una forma corta de **YHWH**.
 
 ## Dos porteros del mismo nombre
 
-El mismo capítulo nombra a dos Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|El primero]] es el primogénito de [[Meshelemyahu|Məshèlèmyāhū]]. La suerte le da la puerta del septentrión (*1 Crónicas* 26:14). Este es el cuarto y último hijo de [[Ḥosah|Ḥosāh]], cuya casa guarda el occidente (*1 Crónicas* 26:11). Los dos hombres sirvieron, pues, en la misma época, cada uno en su puerta. El nombre del padre permite no confundirlos.
+El mismo capítulo nombra a dos ZəkhařYāhū. [[Zekharyahu-fils-de-Meshelemyahu|El primero]] es el primogénito de [[Meshelemyahu|MəshèlèmYāhū]]. La suerte le da la puerta del septentrión (*1 Crónicas* 26:14). Este es el cuarto y último hijo de [[Ḥosah|Ḥosāh]], cuya casa guarda el occidente (*1 Crónicas* 26:11). Los dos hombres sirvieron, pues, en la misma época, cada uno en su puerta. El nombre del padre permite no confundirlos.
 
 ## Ver también
 
 Su casa: [[Ḥosah|Ḥosāh]], su padre.
 
-Sus hermanos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū]] y [[Tevalyahu|Təvalyāhū]].
+Sus hermanos: [[Shimri-fils-de-Ḥosah|Shimřī]], [[Ḥilqiyyahu-fils-de-Ḥosah|ḤilqiYYāhū]] y [[Tevalyahu|TəvalYāhū]].
 
 ## El mismo nombre
 
 Otras diez personas lo llevan.
 
-- [[Zekharyahu-de-la-tribu-de-Reʾuven|Zəkhařyāhū de la tribu de Řəʾūvén]]
-- [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū, en tiempos de ʿUzziyyāhū]]
-- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū, jefe del Templo bajo Yoʾshiyyāhū]]
-- [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū, descendiente de ʾĀsāf]]
-- [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū, hijo de Bənāyāh]]
-- [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū, hijo de Məshèlèmyāhū]]
-- [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū, hijo de Yishshiyyāh]]
-- [[Zekharyahu-fils-de-Yehoshafat|Zəkhařyāhū, hijo de Yəhōshāfāt]]
-- [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū, hijo de Yəvèřèkhyāhū]]
-- [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū, padre de Yiddō]]
+- [[Zekharyahu-de-la-tribu-de-Reʾuven|ZəkhařYāhū de la tribu de Řəʾūvén]]
+- [[Zekharyahu-au-temps-de-ʿUzziyyahu|ZəkhařYāhū, en tiempos de ʿUzziYYāhū]]
+- [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|ZəkhařYāhū, jefe del Templo bajo YoʾshiYYāhū]]
+- [[Zekharyahu-descendant-d-ʾAsaf|ZəkhařYāhū, descendiente de ʾĀsāf]]
+- [[Zekharyahu-fils-de-Benayah|ZəkhařYāhū, hijo de BənāYāh]]
+- [[Zekharyahu-fils-de-Meshelemyahu|ZəkhařYāhū, hijo de MəshèlèmYāhū]]
+- [[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū, hijo de YishshiYYāh]]
+- [[Zekharyahu-fils-de-Yehoshafat|ZəkhařYāhū, hijo de Yəhōshāfāt]]
+- [[Zekharyahu-fils-de-Yeverekhyahu|ZəkhařYāhū, hijo de YəvèřèkhYāhū]]
+- [[Zekharyahu-pere-de-Yiddo|ZəkhařYāhū, padre de Yiddō]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras diez personas lo llevan.
 — · זְכַרְיָהוּ
 
 Varias personas llevan este nombre; el número 2148 es el de todas ellas.
+
+Nature : personne

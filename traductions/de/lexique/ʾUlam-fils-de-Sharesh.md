@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · אוּלָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 198 gehört ihnen allen.
+
+Nature : personne

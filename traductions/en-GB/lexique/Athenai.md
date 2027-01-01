@@ -37,3 +37,5 @@ Those who follow him: [[Dionusios|Dionusios]] and [[Damaris|Damaris]]. Those he 
 G116 · Ἀθῆναι
 
 This name comes to us only from the Greek.
+
+Nature : lieu

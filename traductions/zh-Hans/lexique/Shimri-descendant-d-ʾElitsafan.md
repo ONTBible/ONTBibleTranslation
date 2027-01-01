@@ -14,15 +14,15 @@
 
 ## 十四个人里的第七个
 
-响应 [[Ḥizqiyyahu|Ḥizqiyyāhū]]（希兹季伊雅¯胡¯）的 [[Lewi|Ləwiyyim]]（乐威伊易姆），一家来两个，一家一家地写。Shimřī（席姆哩¯）和 [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]]（耶依¯埃勒）代表 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）的子孙（*历代志下* 29:13）。Shimřī（席姆哩¯）是名单上的第七个名字。他和其他人一起召集自己的弟兄，作好准备，然后进去洁净 **YHWH** 的殿（*历代志下* 29:15）。
+响应 [[Ḥizqiyyahu|ḤizqiYYāhū]]（希兹季伊雅¯胡¯）的 [[Lewi|Ləwiyyim]]（乐威伊易姆），一家来两个，一家一家地写。Shimřī（席姆哩¯）和 [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl]]（耶依¯埃勒）代表 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）的子孙（*历代志下* 29:13）。Shimřī（席姆哩¯）是名单上的第七个名字。他和其他人一起召集自己的弟兄，作好准备，然后进去洁净 **YHWH** 的殿（*历代志下* 29:15）。
 
 ## 同名的人
 
 另有三个人也叫这个名字。
 
-- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
+- [[Shimri-fils-de-Shemaʿyah|Shimřī（席姆哩¯），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
 - [[Shimri-fils-de-Ḥosah|Shimřī（席姆哩¯），Ḥosāh（豁萨¯°）的儿子]]
-- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），Yədīʿăʾél（耶迪¯亚˘埃勒）的父亲]]
+- [[Shimri-pere-de-Yediʿaʾel|Shimřī（席姆哩¯），YədīʿăʾÉl（耶迪¯亚˘埃勒）的父亲]]
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 — · שִׁמְרִי
 
 叫这个名字的不止一个人；编号 8113 是他们共用的。
+
+Nature : personne

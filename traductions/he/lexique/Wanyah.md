@@ -27,3 +27,5 @@
 ## Source
 
 2057 · וַנְיָה
+
+Nature : personne

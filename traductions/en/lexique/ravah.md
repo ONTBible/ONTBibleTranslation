@@ -44,7 +44,7 @@ The first announces a pain, the other two a promise. ==The servant who ran away 
 
 ## A king is afraid
 
-When *Exodus* opens, the formula has come true: the sons of [[Yisraʾel|Yisřāʾél]] “*bore fruit, swarmed, became many*” (*Exodus* 1:7). [[Parʿoh|Pařʿoh]] looks at them and grows uneasy. They must be stopped, “*for fear that they become many*” (1:10). He crushes them with work.
+When *Exodus* opens, the formula has come true: the sons of [[Yisraʾel|YisřāʾÉl]] “*bore fruit, swarmed, became many*” (*Exodus* 1:7). [[Parʿoh|Pařʿoh]] looks at them and grows uneasy. They must be stopped, “*for fear that they become many*” (1:10). He crushes them with work.
 
 “*The more they were bent down, the more they became many*” (1:12). ==The king is fighting a verb.==
 

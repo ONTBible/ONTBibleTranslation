@@ -37,3 +37,5 @@ El puerto anterior: [[Troas|Trōas]]. El puerto siguiente: [[Neapolis]].
 ## Source
 
 G4543 · Σαμοθρᾴκη
+
+Nature : lieu

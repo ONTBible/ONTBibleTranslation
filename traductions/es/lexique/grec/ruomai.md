@@ -19,7 +19,7 @@ En la Septuaginta, *ruomai* traduce sobre todo el verbo (*nātsal* / נָצַל 
 
 Se oye ante la cruz. Unos jefes de los **kohănīm** se burlan de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Se fio de* **ʾĔlohīm**; *que lo libre ahora, si lo quiere*» (*Mateo* 27:43). Sus palabras se parecen a las de un salmo, donde unos burlones dicen de un hombre que sufre: «*que lo libre, pues se complace en él*» (*Salmos* 22:9 (22:8)). El hebreo usa ahí *nātsal*, y la Septuaginta ya tiene *ruomai* en ese versículo.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cita también a [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Vendrá de* [[Tsiyyon|Tsiyyōn]] *el que libra*» (*Romanos* 11:26). El hebreo tiene ahí otra palabra, *goʾél*, el pariente que rescata (*Isaías* 59:20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cita también a [[Yeshaʿyahu|YəshaʿYāhū]]: «*Vendrá de* [[Tsiyyon|Tsiyyōn]] *el que libra*» (*Romanos* 11:26). El hebreo tiene ahí otra palabra, *goʾél*, el pariente que rescata (*Isaías* 59:20).
 
 ### Pedir y contar
 

@@ -10,7 +10,7 @@ Ein römischer Offizier verhört [[Shaʾul-de-Tarsos|Shāʾūl]], den er hat fes
 
 Die (*politeia* / πολιτεία) ist hier ==das Bürgerrecht==, die Stellung und die Rechte des Bürgers. Das Wort reicht weiter. Die Griechen verwenden es auch für den Alltag eines Bürgers, für die Art, wie ein Staat regiert wird, für die Bürgerschaft selbst.
 
-In diese letzte Richtung geht der Brief an die Epheser. Er erinnert Menschen aus den **gōyim** daran, dass sie früher „*fremd waren gegenüber der* politeia von [[Yisraʾel|Yisřāʾél]]“ (*Epheser* 2:12). Man kann an die Gemeinschaft denken, zu der sie nicht gehörten, oder an das Recht dazuzugehören, das ihnen fehlte.
+In diese letzte Richtung geht der Brief an die Epheser. Er erinnert Menschen aus den **gōyim** daran, dass sie früher „*fremd waren gegenüber der* politeia von [[Yisraʾel|YisřāʾÉl]]“ (*Epheser* 2:12). Man kann an die Gemeinschaft denken, zu der sie nicht gehörten, oder an das Recht dazuzugehören, das ihnen fehlte.
 
 ## Woher wir das wissen
 

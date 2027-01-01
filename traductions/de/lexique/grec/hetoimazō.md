@@ -22,7 +22,7 @@ In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, haben 
 
 ### Der Weg
 
-Eine Stimme ruft in der Wüste: „Hetoimasate *den Weg von* **YHWH**“ (*Markus* 1:3). Dieser Vers kommt von [[Yeshaʿyahu|Yəshaʿyāhū]], und das Hebräische verwendet dort ein anderes Verb, *pannū* (*Jesaja* 40:3).
+Eine Stimme ruft in der Wüste: „Hetoimasate *den Weg von* **YHWH**“ (*Markus* 1:3). Dieser Vers kommt von [[Yeshaʿyahu|YəshaʿYāhū]], und das Hebräische verwendet dort ein anderes Verb, *pannū* (*Jesaja* 40:3).
 
 ## Woher wir das wissen
 

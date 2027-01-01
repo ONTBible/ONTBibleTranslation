@@ -25,8 +25,8 @@ Six other people bear it.
 
 - [[ʿElam|ʿÉlām, son of Shém, and his land]]
 - [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām, ancestor of a family of the first return]]
-- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under Nəḥèmyāh]]
-- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of Məshèlèmyāhū]]
+- [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām, leader of the people under NəḥèmYāh]]
+- [[ʿElam-fils-de-Meshelemyahu|ʿÉlām, son of MəshèlèmYāhū]]
 - [[ʿElam-fils-de-Shashaq|ʿÉlām, son of Shāshāq]]
 - [[ʿElam-present-à-la-fête-du-mur|ʿÉlām, present at the celebration of the wall]]
 
@@ -42,3 +42,5 @@ Six other people bear it.
 — · עֵילָם
 
 Several people bear this name; the number 5867 belongs to all of them.
+
+Nature : personne

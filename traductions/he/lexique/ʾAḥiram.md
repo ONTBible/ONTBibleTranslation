@@ -37,3 +37,5 @@
 ## Source
 
 297 · אֲחִירָם
+
+Nature : personne

@@ -15,13 +15,13 @@
 
 ## La familia de la espina
 
-Uno de los constructores de la muralla es [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], hijo de ha-Qōts. Repara dos tramos del muro (*Nehemías* 3:4 y 3:21).
+Uno de los constructores de la muralla es [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], hijo de ha-Qōts. Repara dos tramos del muro (*Nehemías* 3:4 y 3:21).
 
 ha-Qōts es también el nombre de [[ha-Qots-dont-la-famille-est-ecartee|una familia]] de **kohănīm**, los que sirven en el santuario. A la vuelta de [[Bavel|Bāvèl]], no encontró su nombre en los registros, y la apartaron del servicio (*Esdras* 2:61-62). «Hijo de ha-Qōts» quizá quiere decir aquí que [[Meremot-fils-d-ʾUriyyah|Məřémōth]] es de esa familia. El texto no lo precisa.
 
 ## Ver también
 
-Su hijo: [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]].
+Su hijo: [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · הַקּוֹץ
 
 Varias personas llevan este nombre; el número 6976 es el de todas ellas.
+
+Nature : personne

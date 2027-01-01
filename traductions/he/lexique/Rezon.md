@@ -31,3 +31,5 @@
 ## Source
 
 7331 · רְזוֹן
+
+Nature : personne

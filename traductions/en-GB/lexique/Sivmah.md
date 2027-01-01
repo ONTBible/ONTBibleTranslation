@@ -38,3 +38,5 @@ The towns in the same lament: [[Ḥeshbon|Ḥèshbōn]], [[Yaʿzer|Yaʿzéř]]. 
 ## Source
 
 7643 · שִׂבְמָה
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# ʾĂmatsyāh, father of Yōshāh
+# ʾĂmatsYāh, father of Yōshāh
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה). The name means “**YHWH** has been strong”. It ends in *Yāh*, a short form of **YHWH**.
+(*ʾĂmatsYāh* / אֲמַצְיָה). The name means “**YHWH** has been strong”. It ends in *Yāh*, a short form of **YHWH**.
 
 ## The father of a leader
 
-ʾĂmatsyāh is from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is mentioned only to introduce his son: “[[Yoshah|Yōshāh]]*, son of ʾĂmatsyāh*” (*1 Chronicles* 4:34). This son is one of the family leaders who set out to look for new pastures. Among the thirteen leaders named, only a few have their father beside them. ʾĂmatsyāh is the first father mentioned.
+ʾĂmatsYāh is from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is mentioned only to introduce his son: “[[Yoshah|Yōshāh]]*, son of ʾĂmatsYāh*” (*1 Chronicles* 4:34). This son is one of the family leaders who set out to look for new pastures. Among the thirteen leaders named, only a few have their father beside them. ʾĂmatsYāh is the first father mentioned.
 
 ## See also
 
@@ -24,8 +24,8 @@ Son: [[Yoshah|Yōshāh]].
 
 Two other people bear it.
 
-- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh, son of Ḥilqiyyāh]]
-- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh, kohén of Béth-ʾÉl]]
+- [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsYāh, son of ḤilqiYYāh]]
+- [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsYāh, kohén of Béth-ʾÉl]]
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Two other people bear it.
 — · אֲמַצְיָה
 
 Several people bear this name; the number 558 belongs to all of them.
+
+Nature : personne

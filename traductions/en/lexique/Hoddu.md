@@ -27,3 +27,5 @@ The same phrase comes back later. [[Mordekhai|Mořdŏkhay]] has letters written 
 ## Source
 
 1912 · הֹדּוּ
+
+Nature : lieu

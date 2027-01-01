@@ -42,3 +42,5 @@ Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [
 8413 · תִּדְעָל
 
 Man liest diesen Namen in *Genesis* 14:1.
+
+Nature : personne

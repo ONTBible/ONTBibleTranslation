@@ -22,7 +22,7 @@
 
 家人：父亲 [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）。
 
-兄弟：[[Yemuʾel|Yəmūʾél]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（雅¯辉¯恩）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（择喇合）和 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
+兄弟：[[Yemuʾel|YəmūʾÉl]]（耶穆¯埃勒）、[[Yamin-fils-de-Shimʿon|Yāmīn]]（雅¯米¯恩）、[[Yakhin-fils-de-Shimʿon|Yākhīn]]（雅¯辉¯恩）、[[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]]（择喇合）和 [[Shaʾul-fils-de-Shimʿon|Shāʾūl]]（沙¯乌¯勒）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@
 ## Source
 
 161 · אֹהַד
+
+Nature : personne

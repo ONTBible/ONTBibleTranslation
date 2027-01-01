@@ -24,7 +24,7 @@ Der Sohn: [[ʾAḥinadav|ʾĂḥīnādāv]].
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, Großvater des nāvīʾ Zəkhařyāh]]
+- [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ, Großvater des nāvīʾ ZəkhařYāh]]
 - [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ, mit Zəřubbāvèl zurückgekehrt]]
 
 ## Woher wir das wissen
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · עִדֹּא
 
 Mehrere Personen tragen diesen Namen; die Nummer 5714 gehört ihnen allen.
+
+Nature : personne

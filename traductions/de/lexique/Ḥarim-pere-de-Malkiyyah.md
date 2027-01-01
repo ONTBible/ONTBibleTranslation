@@ -1,4 +1,4 @@
-# Ḥāřim, Vater von Malkiyyāh
+# Ḥāřim, Vater von MalkiYYāh
 
 ## Aussprache
 
@@ -14,11 +14,11 @@
 
 ## Ein Vater oder ein Vorfahr
 
-Beim Ofenturm ist einer der Bauleute [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], Sohn von Ḥāřim (*Nehemia* 3:11). Ḥāřim kann sein Vater sein. Aber es ist auch der Name [[Ḥarim-ancêtre-de-320-hommes-revenus|einer Familie]], die aus [[Bavel|Bāvèl]] zurückgekehrt ist, dreihundertzwanzig Personen stark (*Esra* 2:32). „Sohn von Ḥāřim“ würde dann „aus der Familie von Ḥāřim“ bedeuten. Das Hebräische gebraucht in beiden Fällen dasselbe Wort, und der Vers sagt nicht mehr dazu.
+Beim Ofenturm ist einer der Bauleute [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]], Sohn von Ḥāřim (*Nehemia* 3:11). Ḥāřim kann sein Vater sein. Aber es ist auch der Name [[Ḥarim-ancêtre-de-320-hommes-revenus|einer Familie]], die aus [[Bavel|Bāvèl]] zurückgekehrt ist, dreihundertzwanzig Personen stark (*Esra* 2:32). „Sohn von Ḥāřim“ würde dann „aus der Familie von Ḥāřim“ bedeuten. Das Hebräische gebraucht in beiden Fällen dasselbe Wort, und der Vers sagt nicht mehr dazu.
 
 ## Siehe auch
 
-Der Sohn: [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]].
+Der Sohn: [[Malkiyyah-fils-de-Ḥarim|MalkiYYāh]].
 
 ## Derselbe Name
 
@@ -39,3 +39,5 @@ Drei weitere Personen tragen ihn.
 — · חָרִם
 
 Mehrere Personen tragen diesen Namen; die Nummer 2766 gehört ihnen allen.
+
+Nature : personne

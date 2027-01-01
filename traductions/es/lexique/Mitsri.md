@@ -25,7 +25,7 @@ Tres formas se encuentran ya en el *Génesis*:
 
 ¿De dónde viene? Cuatro capítulos antes, [[Pařʿoh]] había colmado a [[ʾAvřām]] de animales, de sirvientes y de **shəfāḥōth** (*Génesis* 12:16). Quizá ella era una de ellas. El texto no lo dice, deja que el lector lo recuerde.
 
-Escucha también el verbo. [[Sarai|Sāřay]] la doblega, **ʿānāh** (*Génesis* 16:6). Un capítulo antes, el mismo verbo anunciaba lo que la descendencia de [[ʾAvřām]] sufriría en un país extranjero (*Génesis* 15:13). Y volverá cuando [[Mitsřayim]] doblegue a [[Yisraʾel|Yisřāʾél]] (*Éxodo* 1:11-12). ==La primera doblegada es una [[Mitsrayim|Mitsřīth]], en la tienda de [[ʾAvřām]].==
+Escucha también el verbo. [[Sarai|Sāřay]] la doblega, **ʿānāh** (*Génesis* 16:6). Un capítulo antes, el mismo verbo anunciaba lo que la descendencia de [[ʾAvřām]] sufriría en un país extranjero (*Génesis* 15:13). Y volverá cuando [[Mitsřayim]] doblegue a [[Yisraʾel|YisřāʾÉl]] (*Éxodo* 1:11-12). ==La primera doblegada es una [[Mitsrayim|Mitsřīth]], en la tienda de [[ʾAvřām]].==
 
 ## Cuando el país significa la gente
 
@@ -70,3 +70,5 @@ Mitsri · Mitsrit · Mitsrim
 
 4713 · מִצְרִי
 G124 · Αἰγύπτιος
+
+Nature : peuple

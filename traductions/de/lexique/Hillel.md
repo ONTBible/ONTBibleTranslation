@@ -13,7 +13,7 @@
 
 ## Der Vater des Richters mit den siebzig Eseln
 
-Hillél wird nur genannt, um zu sagen, wessen Sohn [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] ist. Das Buch schreibt ihn zweimal: als [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] beginnt, [[Yisraʾel|Yisřāʾél]] zu richten, und als er stirbt (*Richter* 12:13 und 12:15).
+Hillél wird nur genannt, um zu sagen, wessen Sohn [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] ist. Das Buch schreibt ihn zweimal: als [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] beginnt, [[Yisraʾel|YisřāʾÉl]] zu richten, und als er stirbt (*Richter* 12:13 und 12:15).
 
 Die Familie ist aus [[Pirʿaton|Piřʿāthōn]], einer Stadt im Land [[ʾEfrayim|ʾÈfřayim]]. Hillél hatte durch [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] vierzig Enkel. Das ist alles, was man von ihm weiß.
 
@@ -29,3 +29,5 @@ Der Sohn: [[ʿAvdon-fils-de-Hillel|ʿAvdōn]].
 ## Source
 
 1985 · הִלֵּל
+
+Nature : personne

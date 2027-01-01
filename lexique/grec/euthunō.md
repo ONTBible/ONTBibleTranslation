@@ -17,7 +17,7 @@ Un pilote garde son bateau dans la ligne, un cocher son char, un berger son trou
 
 On peut aussi rendre droit ce qui ne l'est pas. À ceux qui demandent qui il est, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] répond : « *Je suis la voix de quelqu'un qui crie dans le désert :* euthunate *le chemin de* **YHWH** » (*Jean* 1:23).
 
-Il cite [[Yeshaʿyahu|Yəshaʿyāhū]]. Dans l'hébreu d'*Ésaïe* 40:3, deux ordres se suivent, un pour le chemin, un pour la route. Le second, *yashshərū* (יַשְּׁרוּ), demande de l'aplanir. La citation n'en garde qu'un.
+Il cite [[Yeshaʿyahu|YəshaʿYāhū]]. Dans l'hébreu d'*Ésaïe* 40:3, deux ordres se suivent, un pour le chemin, un pour la route. Le second, *yashshərū* (יַשְּׁרוּ), demande de l'aplanir. La citation n'en garde qu'un.
 
 ## D'où nous le savons
 

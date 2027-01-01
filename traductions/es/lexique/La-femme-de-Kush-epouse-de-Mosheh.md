@@ -19,3 +19,5 @@ El versículo lo dice dos veces: «*porque había tomado a una mujer de [[Koush|
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

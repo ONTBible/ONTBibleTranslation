@@ -30,3 +30,5 @@
 ## Source
 
 7320 · רֹמַמְתִּי עֶזֶר
+
+Nature : personne

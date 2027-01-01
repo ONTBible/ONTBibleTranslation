@@ -1,4 +1,4 @@
-# Yořām, Sohn von Yəshaʿyāhū
+# Yořām, Sohn von YəshaʿYāhū
 
 ## Aussprache
 
@@ -13,11 +13,11 @@
 
 ## Ein Nachkomme von Moshèh
 
-[[Mosheh|Moshèh]] hatte zwei Söhne. Vom zweiten, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], geht eine Linie von fünf Namen aus: [[Reḥavyah|Řəḥavyāhū]], Yəshaʿyāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1. Chronik* 26:25). Yořām steht in der Mitte. Sein Vater Yəshaʿyāhū ist vielleicht der, den ein anderes Kapitel [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] nennt (*1. Chronik* 24:21). Das Buch geht diese Linie durch, um den letzten vorzustellen, [[Shelomot-fils-de-Zikhri|Shəlomōth]], Enkel von Yořām. Er ist es, der zur Zeit von [[Dawid|Dāwid]] die Schätze von **YHWH** hütet.
+[[Mosheh|Moshèh]] hatte zwei Söhne. Vom zweiten, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], geht eine Linie von fünf Namen aus: [[Reḥavyah|ŘəḥavYāhū]], YəshaʿYāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1. Chronik* 26:25). Yořām steht in der Mitte. Sein Vater YəshaʿYāhū ist vielleicht der, den ein anderes Kapitel [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]] nennt (*1. Chronik* 24:21). Das Buch geht diese Linie durch, um den letzten vorzustellen, [[Shelomot-fils-de-Zikhri|Shəlomōth]], Enkel von Yořām. Er ist es, der zur Zeit von [[Dawid|Dāwid]] die Schätze von **YHWH** hütet.
 
 ## Siehe auch
 
-Das Haus: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]], vielleicht der Vater.
+Das Haus: [[Yishshiyyah-fils-de-Reḥavyah|YishshiYYāh]], vielleicht der Vater.
 
 Der Sohn: [[Zikhri-fils-de-Yoram|Zikhřī]].
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · יֹרָם
 
 Mehrere Personen tragen diesen Namen; die Nummer 3141 gehört ihnen allen.
+
+Nature : personne

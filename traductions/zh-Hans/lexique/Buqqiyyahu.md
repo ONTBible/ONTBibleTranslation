@@ -1,4 +1,4 @@
-# Buqqiyyāhū（布刻季伊雅¯胡¯）
+# BuqqiYYāhū（布刻季伊雅¯胡¯）
 
 ## 读音
 
@@ -11,17 +11,17 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Buqqiyyāhū* / בֻּקִּיָּהוּ）（布刻季伊雅¯胡¯）的意思是“被 Yāhū 试验过的”，受过他考验的。*Yāhū* 是 **YHWH** 的简短形式。
+（*BuqqiYYāhū* / בֻּקִּיָּהוּ）（布刻季伊雅¯胡¯）的意思是“被 Yāhū 试验过的”，受过他考验的。*Yāhū* 是 **YHWH** 的简短形式。
 
 ## 最大那一家的长子
 
-有三个家族为 [[Dawid|Dāwid]]（达¯威德）唱歌。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）带来四个儿子，[[Yedutun|Yədūthūn]]（耶杜¯素¯恩）六个，[[Heman-le-chanteur|Hémān]]（亥玛¯恩）十四个。这十四个人的名单由 Buqqiyyāhū（布刻季伊雅¯胡¯）开头（*历代志上* 25:4）。抽签的时候，前五个班次都归了另外两家。[[Heman-le-chanteur|Hémān]]（亥玛¯恩）家等着。他们家的第一个班次是第六班，抽中的就是 Buqqiyyāhū（布刻季伊雅¯胡¯；*历代志上* 25:13）。圣经里没有别人叫这个名字。
+有三个家族为 [[Dawid|Dāwid]]（达¯威德）唱歌。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）带来四个儿子，[[Yedutun|Yədūthūn]]（耶杜¯素¯恩）六个，[[Heman-le-chanteur|Hémān]]（亥玛¯恩）十四个。这十四个人的名单由 BuqqiYYāhū（布刻季伊雅¯胡¯）开头（*历代志上* 25:4）。抽签的时候，前五个班次都归了另外两家。[[Heman-le-chanteur|Hémān]]（亥玛¯恩）家等着。他们家的第一个班次是第六班，抽中的就是 BuqqiYYāhū（布刻季伊雅¯胡¯；*历代志上* 25:13）。圣经里没有别人叫这个名字。
 
 ## 另见
 
 家人：父亲 [[Heman-le-chanteur|Hémān]]（亥玛¯恩）。
 
-兄弟：[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（玛特塔恩雅¯胡¯）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（伍兹济¯埃勒）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（舍武¯埃勒）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（耶哩¯摩¯思）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（海˘纳恩雅¯°）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（海˘纳¯尼¯）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（艾˘利¯阿¯撒¯°）、[[Giddalti|Giddaltī]]（吉德达勒提¯）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（啰玛姆提¯·爱择尔）、[[Yoshbeqashah|Yoshbəqāshāh]]（约什伯喀¯沙¯°）、[[Malloti|Mallōthī]]（玛勒罗¯锡¯）、[[Hotir|Hōthīř]]（荷¯锡¯尔），还有其他人。
+兄弟：[[Mattanyahu-fils-de-Heman|MattanYāhū]]（玛特塔恩雅¯胡¯）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]]（伍兹济¯埃勒）、[[Shevuʾel-fils-de-Heman|ShəvūʾÉl]]（舍武¯埃勒）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（耶哩¯摩¯思）、[[Ḥananyah-fils-de-Heman|ḤănanYāh]]（海˘纳恩雅¯°）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（海˘纳¯尼¯）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（艾˘利¯阿¯撒¯°）、[[Giddalti|Giddaltī]]（吉德达勒提¯）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（啰玛姆提¯·爱择尔）、[[Yoshbeqashah|Yoshbəqāshāh]]（约什伯喀¯沙¯°）、[[Malloti|Mallōthī]]（玛勒罗¯锡¯）、[[Hotir|Hōthīř]]（荷¯锡¯尔），还有其他人。
 
 ## 我们从哪里知道
 
@@ -31,3 +31,5 @@
 ## Source
 
 1232 · בֻּקִּיָּהוּ
+
+Nature : personne

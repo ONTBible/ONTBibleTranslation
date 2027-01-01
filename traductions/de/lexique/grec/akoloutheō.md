@@ -25,7 +25,7 @@ Von 89 Stellen stehen 78 in den vier Erzählungen vom Leben von [[Yeshuaʿ-de-Na
 
 Die Septuaginta verwendet dieses Verb selten: nur sechs verglichene Stellen, und fünf davon geben (*hālakh* / הָלַךְ | *akoloutheō* / ἀκολουθέω) wieder, „gehen“. Das Hebräische braucht dafür kein eigenes Verb. Es sagt „hinter jemandem gehen“.
 
-Eine dieser fünf Stellen erinnert stark an die Szene mit den Netzen. [[ʾElishaʿ|ʾĔlīshāʿ]] pflügt. [[ʾEliyyahu|ʾÉliyyāhū]] wirft seinen Mantel über ihn. Der lässt seine Rinder stehen, bittet darum, seinen Vater und seine Mutter küssen zu dürfen, „*und dann werde ich hinter dir gehen*“ (*1. Könige* 19:20).
+Eine dieser fünf Stellen erinnert stark an die Szene mit den Netzen. [[ʾElishaʿ|ʾĔlīshāʿ]] pflügt. [[ʾEliyyahu|ʾÉliYYāhū]] wirft seinen Mantel über ihn. Der lässt seine Rinder stehen, bittet darum, seinen Vater und seine Mutter küssen zu dürfen, „*und dann werde ich hinter dir gehen*“ (*1. Könige* 19:20).
 
 ### Was ohne Beine folgt
 

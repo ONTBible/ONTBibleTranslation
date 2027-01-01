@@ -13,9 +13,9 @@
 
 ## Eine Vision am Wasser
 
-[[Daniyyeʾl|Dāniyyéʾl]] sieht sich in [[Shushan|Shūshan]], der befestigten Stadt im Land [[ʿElam|ʿÉlām]], weit östlich von [[Bavel|Bāvèl]]. Er steht am Ufer des ʾŪlāy (*Daniel* 8:2). Ein Widder mit zwei Hörnern steht vor dem Wasser. Ein Ziegenbock kommt von Westen, so schnell, dass er den Boden nicht berührt, und wirft ihn um (*Daniel* 8:3-7).
+[[Daniyyeʾl|DāniyyÉʾl]] sieht sich in [[Shushan|Shūshan]], der befestigten Stadt im Land [[ʿElam|ʿÉlām]], weit östlich von [[Bavel|Bāvèl]]. Er steht am Ufer des ʾŪlāy (*Daniel* 8:2). Ein Widder mit zwei Hörnern steht vor dem Wasser. Ein Ziegenbock kommt von Westen, so schnell, dass er den Boden nicht berührt, und wirft ihn um (*Daniel* 8:3-7).
 
-[[Daniyyeʾl|Dāniyyéʾl]] versteht es nicht. Da ruft eine Männerstimme zwischen den beiden Ufern: „[[Gavriʾel|Gavřīʾél]], *erkläre diesem da die Vision*“ (*Daniel* 8:16). Der Widder, das sind die Könige von [[Madai|Māday]], den Medern, und von [[Paras|Pāřas]], Persien; der Bock ist der König von [[Yawan|Yāwān]], Griechenland (*Daniel* 8:20-21).
+[[Daniyyeʾl|DāniyyÉʾl]] versteht es nicht. Da ruft eine Männerstimme zwischen den beiden Ufern: „[[Gavriʾel|GavřīʾÉl]], *erkläre diesem da die Vision*“ (*Daniel* 8:16). Der Widder, das sind die Könige von [[Madai|Māday]], den Medern, und von [[Paras|Pāřas]], Persien; der Bock ist der König von [[Yawan|Yāwān]], Griechenland (*Daniel* 8:20-21).
 
 ## Wo es liegt
 
@@ -23,7 +23,7 @@ Die Griechen nannten ihn *Eulaios*. Mehrere Flüsse fließen bei [[Shushan|Shūs
 
 ## Siehe auch
 
-Der sieht: [[Daniyyeʾl|Dāniyyéʾl]]. Der erklärt: [[Gavriʾel|Gavřīʾél]].
+Der sieht: [[Daniyyeʾl|DāniyyÉʾl]]. Der erklärt: [[Gavriʾel|GavřīʾÉl]].
 
 Das Land: [[ʿElam|ʿÉlām]].
 
@@ -37,3 +37,5 @@ Das Land: [[ʿElam|ʿÉlām]].
 ## Source
 
 195 · אוּלַי
+
+Nature : lieu

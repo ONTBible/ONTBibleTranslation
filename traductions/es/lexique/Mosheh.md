@@ -41,7 +41,7 @@ Y sin embargo el mismo libro dice que **YHWH** le hablaba «*cara a cara, como u
 
 Muere en el país de [[Mōʾāv]], a los ciento veinte años, con los ojos todavía claros. Ha visto el país de lejos. Está enterrado en un valle, y «*nadie ha conocido su tumba, hasta el día de hoy*» (*Deuteronomio* 34:6-7).
 
-«*No se ha vuelto a levantar en [[Yisraʾel|Yisřāʾél]] un **nāvīʾ** como Moshèh, a quien **YHWH** conoció cara a cara*» (34:10).
+«*No se ha vuelto a levantar en [[Yisraʾel|YisřāʾÉl]] un **nāvīʾ** como Moshèh, a quien **YHWH** conoció cara a cara*» (34:10).
 
 ## En griego
 
@@ -66,3 +66,5 @@ El nombre recibe un final en *-ēs*, que se declina: *Mōuseōs*, «de Moisés»
 
 4872 · מֹשֶׁה
 G3475 · Μωϋσῆς
+
+Nature : personne

@@ -41,3 +41,5 @@ El que escribe: [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Cuatro de las siete c
 G3963 · Πάτμος
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

@@ -57,3 +57,5 @@ Tsevoʾyim
 6636 · צְבֹיִים
 
 Mit seinen Vokalen steht der Name nur einmal in der *Genesis*, in 10:19: וּצְבֹיִם. In 14:2 und 14:8 hat man nur die Konsonanten, צביים. *Hosea* 11:8 schreibt ihn mit einem *ʾālèf* mehr: כִּצְבֹאיִם.
+
+Nature : lieu

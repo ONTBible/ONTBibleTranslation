@@ -35,3 +35,5 @@ Pataraは[[Lukia]]（ル゚キァ）の大きな港でした。今のトルコ�
 ## Source
 
 G3959 · Πάταρα
+
+Nature : lieu

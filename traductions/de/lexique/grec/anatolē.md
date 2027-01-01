@@ -18,7 +18,7 @@ Magier kommen „*von den Aufgängen*“, also aus dem Osten (*Matthäus* 2:1). 
 
 ### Ein Aufgang, der von oben kommt
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] besingt bei der Geburt seines Sohnes das Erbarmen von **ʾĔlohīm**, durch das „*uns eine* anatolē *aus der Höhe besuchen wird*“ (*Lukas* 1:78). Das Bild ist seltsam, denn ein Gestirn steigt von unten auf. Gleich darauf ist davon die Rede, die zu erleuchten, die im Dunkeln sitzen: Es ist ein Licht. Das Verb *anatellō* sagt man auch von einer Pflanze, die wächst, und die Septuaginta setzt *anatolē* anderswo für *tsèmaḥ*, „den Spross“: „*Sieh, ein Mann,* anatolē *ist sein* **shém**“ (*Sacharja* 6:12). Dieses zweite Bild kann hinter dem ersten stehen.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] besingt bei der Geburt seines Sohnes das Erbarmen von **ʾĔlohīm**, durch das „*uns eine* anatolē *aus der Höhe besuchen wird*“ (*Lukas* 1:78). Das Bild ist seltsam, denn ein Gestirn steigt von unten auf. Gleich darauf ist davon die Rede, die zu erleuchten, die im Dunkeln sitzen: Es ist ein Licht. Das Verb *anatellō* sagt man auch von einer Pflanze, die wächst, und die Septuaginta setzt *anatolē* anderswo für *tsèmaḥ*, „den Spross“: „*Sieh, ein Mann,* anatolē *ist sein* **shém**“ (*Sacharja* 6:12). Dieses zweite Bild kann hinter dem ersten stehen.
 
 ## Woher wir das wissen
 

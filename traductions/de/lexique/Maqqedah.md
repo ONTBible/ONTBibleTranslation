@@ -39,3 +39,5 @@ Die fünf Könige: [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]], [[Hoham|Hōhām]], [[P
 ## Source
 
 4719 · מַקֵּדָה
+
+Nature : lieu

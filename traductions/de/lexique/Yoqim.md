@@ -29,3 +29,5 @@ Die Brüder: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoʾash-fil
 ## Source
 
 3137 · יוֹקִים
+
+Nature : personne

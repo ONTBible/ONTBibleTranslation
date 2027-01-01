@@ -24,7 +24,7 @@ Die ONT behält trotzdem *Fandana*, weil die Handschriften es so schreiben.
 
 ## Eine Straße, die die *Genesis* kennt
 
-Beladene Kamele auf dem Weg hinab nach [[Mitsřayim]]: Auch die *Genesis* zeigt solche. Es sind [[Yishmaʿeʾl|Yishməʿéʾlīm]], die aus [[Gilʿad|Gilʿād]] kommen, mit Harzen und Balsam, und an sie werden Brüder ihren Bruder verkaufen (*Genesis* 37:25-28).
+Beladene Kamele auf dem Weg hinab nach [[Mitsřayim]]: Auch die *Genesis* zeigt solche. Es sind [[Yishmaʿeʾl|YishməʿÉʾlīm]], die aus [[Gilʿad|Gilʿād]] kommen, mit Harzen und Balsam, und an sie werden Brüder ihren Bruder verkaufen (*Genesis* 37:25-28).
 
 Das Buch setzt seine Geschichte also ==auf eine gewöhnliche Straße, mitten unter die Geschäfte==. Und was die Götter zu Fall bringt, ist weder ein Kampf noch ein Wunder. Es ist ein Kamel, das schreit.
 
@@ -43,3 +43,5 @@ Das Buch setzt seine Geschichte also ==auf eine gewöhnliche Straße, mitten unt
 — · *(in keinem hebräischen Text belegt)*
 
 Der Name ist uns nur auf Kirchenslawisch überliefert, über einen verlorenen griechischen Text. Keine hebräische Form ist belegt, und keine Nummer kann ihm zugewiesen werden.
+
+Nature : lieu

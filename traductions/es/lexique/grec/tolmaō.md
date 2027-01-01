@@ -16,7 +16,7 @@ Los griegos lo usan para el valor y para el descaro. Lo usan también para quien
 
 De dieciséis usos, nueve están en una frase negativa. Ya nadie se atreve a hacerle preguntas a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marcos* 12:34). A la orilla del lago, «*ninguno de los discípulos* etolma *preguntarle: Tú, ¿quién eres?*» (*Juan* 21:12). Sabían que era el Señor.
 
-[[Mosheh|Moshèh]], ante la zarza, tiembla y «no etolma *mirar*» (*Hechos de los Apóstoles* 7:32). Hasta [[Mikhaʾel|Mīkhāʾél]], que disputa con el *diabolos*, «no etolmēsen *pronunciar contra él un juicio insultante*» (*Judas* 1:9).
+[[Mosheh|Moshèh]], ante la zarza, tiembla y «no etolma *mirar*» (*Hechos de los Apóstoles* 7:32). Hasta [[Mikhaʾel|MīkhāʾÉl]], que disputa con el *diabolos*, «no etolmēsen *pronunciar contra él un juicio insultante*» (*Judas* 1:9).
 
 ### Hasta dónde se atreve uno
 

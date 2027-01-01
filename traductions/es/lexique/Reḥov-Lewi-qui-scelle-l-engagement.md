@@ -15,7 +15,7 @@
 
 ## Un nombre, un sello
 
-Řəḥōv solo es conocido por su sello. Es el décimo de los [[Lewi|Ləwiyyim]] comprometidos por escrito, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] y [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemías* 10:12 (10:11)).
+Řəḥōv solo es conocido por su sello. Es el décimo de los [[Lewi|Ləwiyyim]] comprometidos por escrito, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] y [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] (*Nehemías* 10:12 (10:11)).
 
 Mucho tiempo antes, otro [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] tenía por hijo a [[Hadadʿezer|Hădadʿèzèř]], un **mèlèkh** al que [[Dawid|Dāwid]] derrotó (*2 Samuel* 8:3). El hombre de [[Lewi|Léwī]] y ese hombre del país de [[ʾAram|ʾĂřām]] solo tienen en común el nombre.
 
@@ -37,3 +37,5 @@ Otra persona lo lleva.
 — · רְחוֹב
 
 Varias personas llevan este nombre; el número 7340 es el de todas ellas.
+
+Nature : personne

@@ -44,3 +44,5 @@
 ## Source
 
 7956 · שֵׁלָה
+
+Nature : personne

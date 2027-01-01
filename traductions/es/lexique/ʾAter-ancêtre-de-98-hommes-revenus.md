@@ -13,17 +13,17 @@
 
 ## Una familia pequeña
 
-Hasta aquí, en la lista de la vuelta de [[Bavel|Bāvèl]], cada familia cuenta centenares o millares de hombres. La de ʾĀtéř solo tiene 98 (*Esdras* 2:16; *Nehemías* 7:21). El texto añade un nombre: «*los hijos de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*». Se trata probablemente de la rama de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]], en la familia de ʾĀtéř. Otra familia de [[ʾAter-le-portier|ʾĀtéř]] vuelve en el mismo momento, la [[ʾAter-le-portier|de los porteros]] (*Esdras* 2:42).
+Hasta aquí, en la lista de la vuelta de [[Bavel|Bāvèl]], cada familia cuenta centenares o millares de hombres. La de ʾĀtéř solo tiene 98 (*Esdras* 2:16; *Nehemías* 7:21). El texto añade un nombre: «*los hijos de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]*». Se trata probablemente de la rama de [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]], en la familia de ʾĀtéř. Otra familia de [[ʾAter-le-portier|ʾĀtéř]] vuelve en el mismo momento, la [[ʾAter-le-portier|de los porteros]] (*Esdras* 2:42).
 
 ## Ver también
 
-Su hijo: [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]].
+Su hijo: [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]].
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, jefe del pueblo bajo Nəḥèmyāh]]
+- [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř, jefe del pueblo bajo NəḥèmYāh]]
 - [[ʾAter-le-portier|ʾĀtéř, el portero]]
 
 ## Cómo lo sabemos
@@ -37,3 +37,5 @@ Otras dos personas lo llevan.
 — · אָטֵר
 
 Varias personas llevan este nombre; el número 333 es el de todas ellas.
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## Dieselben drei Namen, zweimal
 
-In der Liste der **kohănīm** liest man zuerst: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]], [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1. Chronik* 5:33-34 (6:7-8)). Dieser [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] dient unter [[Dawid|Dāwid]]. Vier Verse weiter kehren dieselben drei Namen wieder, in derselben Reihenfolge: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1. Chronik* 5:37-38 (6:11-12)). Hier geht es um den zweiten ʾĂḥītūv.
+In der Liste der **kohănīm** liest man zuerst: [[ʾAmaryah-fils-de-Merayot|ʾĂmařYāh]], [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1. Chronik* 5:33-34 (6:7-8)). Dieser [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] dient unter [[Dawid|Dāwid]]. Vier Verse weiter kehren dieselben drei Namen wieder, in derselben Reihenfolge: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1. Chronik* 5:37-38 (6:11-12)). Hier geht es um den zweiten ʾĂḥītūv.
 
 In einer Familie, die die Namen der Alten wieder aufnahm, ist das möglich. Ein Abschreiber kann auch zweimal dieselbe Folge geschrieben haben. Der Text erlaubt keine Entscheidung.
 
@@ -25,7 +25,7 @@ Die Linie von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dem Schreiber, der aus [
 
 ## Siehe auch
 
-Das Haus: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], der Vater.
+Das Haus: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]], der Vater.
 
 Der Sohn: [[Tsadoq-pere-de-Shallum|Tsādōq]].
 
@@ -47,3 +47,5 @@ Zwei weitere Personen tragen ihn.
 — · אֲחִיטוּב
 
 Mehrere Personen tragen diesen Namen; die Nummer 285 gehört ihnen allen.
+
+Nature : personne

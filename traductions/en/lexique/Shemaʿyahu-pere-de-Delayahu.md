@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, father of Dəlāyāhū
+# ShəmaʿYāhū, father of DəlāYāhū
 
 ## Pronunciation
 
@@ -12,26 +12,26 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”. *Yāhū* is a short form of **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”. *Yāhū* is a short form of **YHWH**.
 
 ## The father of a high official
 
-Shəmaʿyāhū has a son at the palace, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. This son is one of the men to whom the reading done by [[Barukh|Bāřūkh]] is reported (*Jeremiah* 36:12), and he will ask the **mèlèkh** not to burn the scroll.
+ShəmaʿYāhū has a son at the palace, [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]]. This son is one of the men to whom the reading done by [[Barukh|Bāřūkh]] is reported (*Jeremiah* 36:12), and he will ask the **mèlèkh** not to burn the scroll.
 
-In the same period, the father of [[ʾUriyyahu|ʾŪřiyyāhū]], the man killed by this same **mèlèkh**, is also called [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]. Nothing says that he is the same person.
+In the same period, the father of [[ʾUriyyahu|ʾŪřiYYāhū]], the man killed by this same **mèlèkh**, is also called [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū]]. Nothing says that he is the same person.
 
 ## See also
 
-Son: [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]].
+Son: [[Delayahu-fils-de-Shemaʿyahu|DəlāYāhū]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī sent by Yəhōshāfāt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributor in the towns of the kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, brother of Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, father of ʾŪřiyyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī sent by Yəhōshāfāt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributor in the towns of the kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, brother of KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, father of ʾŪřiYYāhū]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Four other people bear it.
 — · שְׁמַעְיָהוּ
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

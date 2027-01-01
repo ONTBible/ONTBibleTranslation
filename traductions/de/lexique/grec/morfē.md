@@ -10,7 +10,7 @@
 
 Der Umriss einer Pflanze, die Farbe eines Gesichts, die Gestalten, die durch einen Traum ziehen: Die Griechen sagen (*morfē* / μορφή) für das Aussehen, in dem sich etwas zeigt. Gern sagen sie es von der Schönheit.
 
-Ein Handwerker bei [[Yeshaʿyahu|Yəshaʿyāhū]] schnitzt das Holz „*nach der* tavnīth *eines* **ʾīsh**“ (*Jesaja* 44:13). Die Septuaginta, die griechische Übersetzung, schreibt dort *morfē*. Das Wort ist in ihr selten.
+Ein Handwerker bei [[Yeshaʿyahu|YəshaʿYāhū]] schnitzt das Holz „*nach der* tavnīth *eines* **ʾīsh**“ (*Jesaja* 44:13). Die Septuaginta, die griechische Übersetzung, schreibt dort *morfē*. Das Wort ist in ihr selten.
 
 ### Zwei Formen in einem Satz
 

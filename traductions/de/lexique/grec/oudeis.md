@@ -25,7 +25,7 @@ Das Wort schließt die Tür, und ein kleiner Zusatz öffnet sie manchmal wieder.
 
 ### Ein Mann, und dann nicht
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet 109 Stellen zum Vergleich, und das Hebräische wechselt dabei. Das häufigste hebräische Wort, 24-mal, ist **ʾīsh**, „ein Mann“, in einem verneinten Satz. Dann kommt *məʾūmāh*, „etwas“, 18-mal. So sagt das Volk zu [[Shemuʾel|Shəmūʾél]], er habe nicht „*aus der Hand eines* **ʾīsh** *irgendetwas*“ genommen (*1. Samuel* 12:4). Das Hebräische nennt den Mann und die Sache und verneint sie dann. Das Griechische sagt „von niemandem“ und „nichts“.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet 109 Stellen zum Vergleich, und das Hebräische wechselt dabei. Das häufigste hebräische Wort, 24-mal, ist **ʾīsh**, „ein Mann“, in einem verneinten Satz. Dann kommt *məʾūmāh*, „etwas“, 18-mal. So sagt das Volk zu [[Shemuʾel|ShəmūʾÉl]], er habe nicht „*aus der Hand eines* **ʾīsh** *irgendetwas*“ genommen (*1. Samuel* 12:4). Das Hebräische nennt den Mann und die Sache und verneint sie dann. Das Griechische sagt „von niemandem“ und „nichts“.
 
 ### Nichts sein
 

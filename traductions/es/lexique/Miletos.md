@@ -35,3 +35,5 @@ El que se queda allí enfermo: [[Trofimos|Trofimos]]. El que se despide: [[Shaʾ
 ## Source
 
 G3399 · Μίλητος
+
+Nature : lieu

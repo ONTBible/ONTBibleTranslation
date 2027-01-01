@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Mattənay* / מַתְּנַי) is a short form of *Mattanyāh*, “gift of Yāh”. *Yāh* is a short form of **YHWH**.
+(*Mattənay* / מַתְּנַי) is a short form of *MattanYāh*, “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Following Yōyāřīv
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] was among the leaders of the **kohănīm** who came back with [[Zerubbavel|Zəřubbāvèl]]. Under the high **kohén** [[Yoyaqim|Yōyāqīm]], Mattənay leads his family (*Nehemiah* 12:19). This house had a place of honour: when lots had been drawn for the order of service, in the time of [[Dawid|Dāwid]], its name had come out first (*1 Chronicles* 24:7). The next family, that of [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], has [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] as its leader at that time.
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] was among the leaders of the **kohănīm** who came back with [[Zerubbavel|Zəřubbāvèl]]. Under the high **kohén** [[Yoyaqim|Yōyāqīm]], Mattənay leads his family (*Nehemiah* 12:19). This house had a place of honour: when lots had been drawn for the order of service, in the time of [[Dawid|Dāwid]], its name had come out first (*1 Chronicles* 24:7). The next family, that of [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh]], has [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] as its leader at that time.
 
 ## The same name
 
@@ -34,3 +34,5 @@ Two other people bear it.
 — · מַתְּנַי
 
 Several people bear this name; the number 4982 belongs to all of them.
+
+Nature : personne

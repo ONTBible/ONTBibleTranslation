@@ -17,7 +17,7 @@ The philosophers built on this. For Aristotle, the human being is the only livin
 
 ### Nine times out of ten, a dāvāř
 
-When the Septuagint is compared with the Hebrew, *logos* stands for a Hebrew word 738 times, and 668 times that word is **dāvāř**: ==nine times out of ten==. When [[Yirmeyahu|Yiřməyāhū]] tells how he was called, “*it came to pass, the* **dāvāř** *of* **YHWH**, *to me*” (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jeremiah* 1:4, the Greek writes *logos kuriou*.
+When the Septuagint is compared with the Hebrew, *logos* stands for a Hebrew word 738 times, and 668 times that word is **dāvāř**: ==nine times out of ten==. When [[Yirmeyahu|YiřməYāhū]] tells how he was called, “*it came to pass, the* **dāvāř** *of* **YHWH**, *to me*” (*wa-yəhī dəvař YHWH ʾélay* / וַיְהִי דְבַר יְהוָה אֵלַי), *Jeremiah* 1:4, the Greek writes *logos kuriou*.
 
 [[Mikhah|Mīkhāh]] uses it beside the *tōřāh*, in a perfect parallel: “*from* [[Tsiyyon|Tsiyyōn]] *will go out the* torah *and the* **dāvāř** *of* **YHWH** *from* [[Yerushalayim|Yəřūshālayim]]” (*kī mi-Tsiyyōn tétséʾ thōřāh ū-dəvař YHWH mīřūshālayim* / כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר יְהוָה מִירוּשָׁלִָם), *Micah* 4:2. The Greek uses *nomos* and *logos* there.
 

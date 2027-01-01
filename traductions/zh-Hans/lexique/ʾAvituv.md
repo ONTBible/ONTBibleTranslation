@@ -30,3 +30,5 @@
 ## Source
 
 36 · אֲבִיטוּב
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 Zwei Männer laufen zu einem Grab. „*Die beiden liefen* homou; *und der andere Jünger lief voraus, schneller als* [[Kefaʾ|Kéfāʾ]]“ (*Johannes* 20:4). Sie sind Seite an Seite losgelaufen und kommen doch nicht gleichzeitig an. Das Adverb (*homou* / ὁμοῦ) bedeutet „zusammen“, und zwar zuerst ==am selben Ort==. Es kommt von *homos*, „derselbe“.
 
-Einen Ort meint es auch am Ufer des Sees, wo [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] und andere „homou *waren*“ (*Johannes* 21:2). Ebenso am Pfingsttag: „*Sie waren alle* homou *am selben Ort*“ (*Apostelgeschichte* 2:1).
+Einen Ort meint es auch am Ufer des Sees, wo [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] und andere „homou *waren*“ (*Johannes* 21:2). Ebenso am Pfingsttag: „*Sie waren alle* homou *am selben Ort*“ (*Apostelgeschichte* 2:1).
 
 Der Ort kann aber auch in den Hintergrund treten. Ein Sprichwort trennt den, der sät, von dem, der erntet. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] bringt sie zusammen: „*damit sich der, der sät,* homou *freut, und der, der erntet*“ (*Johannes* 4:36).
 

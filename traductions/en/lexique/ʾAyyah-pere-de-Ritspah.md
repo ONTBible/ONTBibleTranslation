@@ -14,7 +14,7 @@
 
 ## A name attached to his daughter
 
-ʾAyyāh is known only through his daughter, [[Ritspah|Řitspāh]]. She lives with [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]], as his concubine: a companion of lower rank than a wife. The text introduces her like this: “*her name was [[Ritspah|Řitspāh]], daughter of ʾAyyāh*” (*2 Samuel* 3:7).
+ʾAyyāh is known only through his daughter, [[Ritspah|Řitspāh]]. She lives with [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|YisřāʾÉl]], as his concubine: a companion of lower rank than a wife. The text introduces her like this: “*her name was [[Ritspah|Řitspāh]], daughter of ʾAyyāh*” (*2 Samuel* 3:7).
 
 ## Named even in mourning
 
@@ -43,3 +43,5 @@ One other person bears it.
 — · אַיָּה
 
 Several people bear this name; the number 345 belongs to all of them.
+
+Nature : personne

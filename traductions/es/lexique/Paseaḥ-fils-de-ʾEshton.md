@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · פָּסֵחַ
 
 Varias personas llevan este nombre; el número 6454 es el de todas ellas.
+
+Nature : personne

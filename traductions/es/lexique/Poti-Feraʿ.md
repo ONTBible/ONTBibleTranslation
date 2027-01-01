@@ -19,7 +19,7 @@ Nunca se lo ve actuar. Se lo nombra tres veces, siempre para decir de quién es 
 
 ## El abuelo de dos tribus
 
-Pōtī-Fèřaʿ pasa a ser así el suegro de [[Yosef-fils-de-Yaʿaqov|Yōséf]], un hebreo que poco antes estaba todavía en la cárcel. Sus nietos, [[Menashsheh-fils-de-Yosef|Mənashshèh]] y [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], darán su nombre a dos tribus de [[Yisraʾel|Yisřāʾél]] (*Génesis* 46:20).
+Pōtī-Fèřaʿ pasa a ser así el suegro de [[Yosef-fils-de-Yaʿaqov|Yōséf]], un hebreo que poco antes estaba todavía en la cárcel. Sus nietos, [[Menashsheh-fils-de-Yosef|Mənashshèh]] y [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], darán su nombre a dos tribus de [[Yisraʾel|YisřāʾÉl]] (*Génesis* 46:20).
 
 Más tarde, el hambre obliga a la gente de [[Mitsrayim|Mitsřayim]] a vender sus campos a [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]. Los **kohănīm** del país, en cambio, conservan los suyos, porque [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] los alimenta (*Génesis* 47:22). El texto no dice si Pōtī-Fèřaʿ vivía todavía.
 
@@ -36,3 +36,5 @@ Su hija: [[ʾAsenat|ʾĀsənath]].
 ## Source
 
 6319 · פּוֹטִי־פֶרַע
+
+Nature : personne

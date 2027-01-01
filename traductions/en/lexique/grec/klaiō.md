@@ -12,7 +12,7 @@ In the house of the head of the synagogue there is an uproar, people “klaionta
 
 The Septuagint, the Greek translation of the Hebrew Bible, makes it the word for one Hebrew verb, or nearly so: (*bākhāh* / בָּכָה | *klaiō* / κλαίω), in 70 of the 82 uses compared.
 
-*Matthew* quotes [[Yirmeyahu|Yiřməyāhū]], who uses this verb: “[[Raḥel|Řāḥél]] klaiousa *her children, and she would not be comforted, because they are no more*” (*Matthew* 2:18). In Greek you can “weep someone” with no preposition, as English says “to mourn someone”.
+*Matthew* quotes [[Yirmeyahu|YiřməYāhū]], who uses this verb: “[[Raḥel|Řāḥél]] klaiousa *her children, and she would not be comforted, because they are no more*” (*Matthew* 2:18). In Greek you can “weep someone” with no preposition, as English says “to mourn someone”.
 
 ### Whom people weep for
 

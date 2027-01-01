@@ -16,7 +16,7 @@ The two uses stand side by side in the same book. The woman who was losing blood
 
 ### What Hebrew had underneath
 
-In the Septuagint, the Greek translation of the Hebrew Bible, only 27 uses could be compared. The most frequent Hebrew word is (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7 times. It too serves on both sides. Men go by night to take back the *gəwiyyāh* of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king, from the wall where it was displayed (*1 Samuel* 31:12). And the man whom [[Daniyyeʾl|Dāniyyéʾl]] sees has a *gəwiyyāh*, and he is very much alive (*Daniel* 10:6).
+In the Septuagint, the Greek translation of the Hebrew Bible, only 27 uses could be compared. The most frequent Hebrew word is (*gəwiyyāh* / גְּוִיָּה | *sōma* / σῶμα), 7 times. It too serves on both sides. Men go by night to take back the *gəwiyyāh* of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king, from the wall where it was displayed (*1 Samuel* 31:12). And the man whom [[Daniyyeʾl|DāniyyÉʾl]] sees has a *gəwiyyāh*, and he is very much alive (*Daniel* 10:6).
 
 ### Many members, one body
 

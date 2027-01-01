@@ -19,9 +19,9 @@ D'autres y entendent un mot de l'hébreu plus tardif, *zevel*, le fumier : une i
 
 ## Ce que le corpus en fait
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chasse des esprits, et des scribes descendus de [[Yerushalayim|Yəřūshālayim]] expliquent la chose : « *il a Baʿal-Zəvūl* », et c'est par le chef des *daimonia* (δαιμόνια) qu'il les chasse (*Marc* 3:22). *Matthieu* 12:24 met la phrase dans la bouche des Pharisiens ; *Luc* 11:15 dit seulement « certains d'entre eux ». Il répond par une image de maison : personne n'entre chez le fort pour piller ses biens ==sans avoir d'abord lié le fort== (*Marc* 3:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chasse des esprits, et des scribes descendus de [[Yerushalayim|Yəřūshālayim]] expliquent la chose : « *il a Baʿal-Zəvūl* », et c'est par le chef des *daimonia* (δαιμόνια) qu'il les chasse (*Marc* 3:22). *Matthieu* 12:24 met la phrase dans la bouche des [[Farisaioi|Pəřūshīm]] ; *Luc* 11:15 dit seulement « certains d'entre eux ». Il répond par une image de maison : personne n'entre chez le fort pour piller ses biens ==sans avoir d'abord lié le fort== (*Marc* 3:27).
 
-*Mattithyāhū* fait entendre le même mot autrement : « *s'ils ont appelé le maître de maison Baʿal-Zəvūl, combien plus ceux de sa maison* » (*Matthieu* 10:25). Le grec dit *oikodespotēs* (οἰκοδεσπότης), ==le maître de la maison== — exactement ce que *baʿal zəvul* peut vouloir dire. Si la lecture *zəvul* est juste, la phrase joue sur le nom ; le grec ne permet pas de l'affirmer.
+*MattithYāhū* fait entendre le même mot autrement : « *s'ils ont appelé le maître de maison Baʿal-Zəvūl, combien plus ceux de sa maison* » (*Matthieu* 10:25). Le grec dit *oikodespotēs* (οἰκοδεσπότης), ==le maître de la maison== — exactement ce que *baʿal zəvul* peut vouloir dire. Si la lecture *zəvul* est juste, la phrase joue sur le nom ; le grec ne permet pas de l'affirmer.
 
 ## Un nom, ou deux
 
@@ -45,3 +45,5 @@ Le titre seul : [[Baʿal]].
 G954 · Βεελζεβούλ
 
 Le nom ne nous vient que du grec des *Bəsōřōth*, Βεελζεβούλ. L'hébreu porte bien *zəvul*, « demeure », mais jamais le nom composé : la forme hébraïque est la lecture la plus suivie, non la seule.
+
+Nature : dieu

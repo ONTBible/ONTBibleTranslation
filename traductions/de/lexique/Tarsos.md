@@ -17,7 +17,7 @@ Tarsos ist die große Stadt von [[Kilikia]], im Süden der heutigen Türkei. Sie
 
 ## Ein Mann aus Tarsos
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ist dort geboren (*Apostelgeschichte* 22:3). In [[Dammeseq|Dammèsèq]] soll ein Jünger, [[Ḥananyah-de-Dammaseq|Ḥănanyāh]], ihn aufsuchen. Man beschreibt ihn ihm so: „*Suche einen Mann namens* [[Shaʾul-de-Tarsos|Shāʾūl]], *aus Tarsos*“ (*Apostelgeschichte* 9:11).
+[[Shaʾul-de-Tarsos|Shāʾūl]] ist dort geboren (*Apostelgeschichte* 22:3). In [[Dammeseq|Dammèsèq]] soll ein Jünger, [[Ḥananyah-de-Dammaseq|ḤănanYāh]], ihn aufsuchen. Man beschreibt ihn ihm so: „*Suche einen Mann namens* [[Shaʾul-de-Tarsos|Shāʾūl]], *aus Tarsos*“ (*Apostelgeschichte* 9:11).
 
 Später nehmen Soldaten ihn in [[Yerushalayim|Yəřūshālayim]] fest und halten ihn für einen anderen. Er antwortet: „*Ich bin ein [[Ioudaioi|Yəhūdī]], aus Tarsos in [[Kilikia]], Bürger einer Stadt, die nicht ohne Ruf ist*“ (*Apostelgeschichte* 21:39).
 
@@ -39,3 +39,5 @@ Der dort geboren ist: [[Shaʾul-de-Tarsos|Shāʾūl]]. Der ihn dort holen kommt:
 ## Source
 
 G5019 · Ταρσός
+
+Nature : lieu

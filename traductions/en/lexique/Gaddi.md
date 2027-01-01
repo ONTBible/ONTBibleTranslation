@@ -28,3 +28,5 @@ House: [[Susi|Sūsī]], the father.
 ## Source
 
 1426 · גַּדִּי
+
+Nature : personne

@@ -24,11 +24,11 @@ El canto que sigue a la batalla habla del agua: «*El torrente de Qīshōn los b
 
 ## Después del fuego del Kařmèl
 
-[[ʾEliyyahu|ʾÉliyyāhū]] ha desafiado a los **nəvīʾīm** del [[Baʿal]] en la montaña. El fuego ha caído. El pueblo los apresa. [[ʾEliyyahu|ʾÉliyyāhū]] los hace bajar al torrente de Qīshōn, y allí los degüella (*1 Reyes* 18:40). La sequía duraba desde hacía años. Al atardecer, vuelve la lluvia.
+[[ʾEliyyahu|ʾÉliYYāhū]] ha desafiado a los **nəvīʾīm** del [[Baʿal]] en la montaña. El fuego ha caído. El pueblo los apresa. [[ʾEliyyahu|ʾÉliYYāhū]] los hace bajar al torrente de Qīshōn, y allí los degüella (*1 Reyes* 18:40). La sequía duraba desde hacía años. Al atardecer, vuelve la lluvia.
 
 ## Ver también
 
-La batalla: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]. La llanura: [[Megiddo|Məgiddō]]. La montaña: [[Karmel|Kařmèl]], y [[ʾEliyyahu|ʾÉliyyāhū]].
+La batalla: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]. La llanura: [[Megiddo|Məgiddō]]. La montaña: [[Karmel|Kařmèl]], y [[ʾEliyyahu|ʾÉliYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ La batalla: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]], [[Siseraʾ-chef-de-l-ar
 ## Source
 
 7028 · קִישׁוֹן
+
+Nature : lieu

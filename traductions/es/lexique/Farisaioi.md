@@ -34,7 +34,7 @@ Es una disputa de familia, sobre la manera de vivir la *tōřāh*. Más tarde, e
 
 ## Los que conocemos por su nombre
 
-[[Naqdimon|Nikodēmos]] viene a ver a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de noche, y más tarde ayuda a sepultarlo (*Juan* 3:1-2 y 19:39). [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] toma la palabra en el consejo, y se renuncia a matar a los enviados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hechos de los Apóstoles* 5:33-40). Los azotan y luego los sueltan. Otros Pəřūshīm dieron su confianza a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Toman la palabra entre sus discípulos, en [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 15:5).
+[[Naqdimon|Nikodēmos]] viene a ver a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de noche, y más tarde ayuda a sepultarlo (*Juan* 3:1-2 y 19:39). [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] toma la palabra en el consejo, y se renuncia a matar a los enviados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Hechos de los Apóstoles* 5:33-40). Los azotan y luego los sueltan. Otros Pəřūshīm dieron su confianza a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Toman la palabra entre sus discípulos, en [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 15:5).
 
 Y [[Shaʾul-de-Tarsos|Shāʾūl]] no habla en pasado. Ante el consejo grita: «*yo soy* Farisaios*, hijo de* Farisaioi» (*Hechos de los Apóstoles* 23:6).
 
@@ -58,3 +58,5 @@ El otro partido del consejo: [[Saddoukaioi]]. Los que a veces se unen a ellos: [
 — · פְּרוּשִׁים
 
 G5330 · Φαρισαῖος
+
+Nature : peuple

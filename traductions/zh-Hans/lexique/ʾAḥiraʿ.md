@@ -35,3 +35,5 @@
 ## Source
 
 299 · אֲחִירַע
+
+Nature : personne

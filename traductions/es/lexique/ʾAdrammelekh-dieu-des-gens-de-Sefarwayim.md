@@ -36,3 +36,5 @@ Otra persona lo lleva.
 — · אַדְרַמֶּלֶךְ
 
 Varias personas llevan este nombre; el número 152 es el de todas ellas.
+
+Nature : dieu

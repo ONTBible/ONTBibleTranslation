@@ -28,3 +28,5 @@ House: [[ʿEr-fils-de-Shelah|ʿÉř]], the father.
 ## Source
 
 3922 · לֵכָה
+
+Nature : lieu

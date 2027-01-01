@@ -14,7 +14,7 @@ The *ū* is said ==“oo”==, as in “moon”: *ḥūř*.
 
 ## After Pəʿōř
 
-The story begins elsewhere. At [[Peʿor|Pəʿōř]], some sons of [[Yisraʾel|Yisřāʾél]] attached themselves to the [[Baʿal]] of the place, with the women of [[Moʾav|Mōʾāv]] and of [[Midyan|Midyān]] (*Numbers* 25). What it costs comes in *Numbers* 31. **YHWH** tells [[Moshèh]] to carry out ==the vengeance of the sons of [[Yisraʾel|Yisřāʾél]] on the [[Midyan|Midyānīm]]==, and it will be his last act: “*afterward you will be gathered to your people*” (31:2).
+The story begins elsewhere. At [[Peʿor|Pəʿōř]], some sons of [[Yisraʾel|YisřāʾÉl]] attached themselves to the [[Baʿal]] of the place, with the women of [[Moʾav|Mōʾāv]] and of [[Midyan|Midyān]] (*Numbers* 25). What it costs comes in *Numbers* 31. **YHWH** tells [[Moshèh]] to carry out ==the vengeance of the sons of [[Yisraʾel|YisřāʾÉl]] on the [[Midyan|Midyānīm]]==, and it will be his last act: “*afterward you will be gathered to your people*” (31:2).
 
 A thousand men per tribe set out, and with them [[Pinḥas|Pīnəḥās]], son of [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] the **kohén**, ==the utensils of the **qodèsh** and the trumpets in his hand== (31:6). They kill every male.
 
@@ -42,7 +42,7 @@ Three other people bear it.
 
 - [[Ḥur-de-Yehudah|Ḥūř of Yəhūdāh]]
 - [[Ḥur-pere-de-l-intendant|Ḥūř, father of the steward]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, father of Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, father of ŘəfāYāh]]
 
 ## How we know this
 
@@ -55,3 +55,5 @@ Three other people bear it.
 — · חוּר
 
 In the Hebrew text, this name has the number 2354, the same as for Ḥūř of Yəhūdāh.
+
+Nature : personne

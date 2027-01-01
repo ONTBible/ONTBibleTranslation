@@ -12,7 +12,7 @@ To be (*enantion* / ἐναντίον) someone is to be facing him, where he can
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses it for the face, (*pānīm* / פָּנִים | *enantion* / ἐναντίον), in 123 of the 249 uses compared, and nearly one time in four for the eye, *ʿayin*. ==To be before someone is to be seen.==
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] are “*both* **tsaddīqīm** enantion **ʾĔlohīm**” (*Luke* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] receives favour and **ḥokhmāh** “enantion [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]” (*Acts of the Apostles* 7:10).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] are “*both* **tsaddīqīm** enantion **ʾĔlohīm**” (*Luke* 1:6). [[Yosef-fils-de-Yaʿaqov|Yōséf]] receives favour and **ḥokhmāh** “enantion [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]” (*Acts of the Apostles* 7:10).
 
 You can also be before the one who has you in his hands: “*like a silent lamb* enantion *the one who shears it*” (*Acts of the Apostles* 8:32, quoting *Isaiah* 53:7). There the Hebrew speaks of a ewe “at the face” of those who shear her.
 

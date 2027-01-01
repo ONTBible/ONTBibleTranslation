@@ -1,4 +1,4 @@
-# ʿĂnāyāh, jefe del pueblo bajo Nəḥèmyāh
+# ʿĂnāYāh, jefe del pueblo bajo NəḥèmYāh
 
 ## Pronunciación
 
@@ -9,19 +9,19 @@
 
 ## El **Shém**
 
-(*ʿĂnāyāh* / עֲנָיָה) significa «Yāh ha respondido», de *ʿānāh*, responder. Yāh es una forma corta de **YHWH**.
+(*ʿĂnāYāh* / עֲנָיָה) significa «Yāh ha respondido», de *ʿānāh*, responder. Yāh es una forma corta de **YHWH**.
 
 ## Quizá el hombre de la tarima
 
-ʿĂnāyāh es el vigésimo noveno de los jefes del pueblo, después de [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemías* 10:23 (10:22)).
+ʿĂnāYāh es el vigésimo noveno de los jefes del pueblo, después de [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemías* 10:23 (10:22)).
 
-Este nombre solo aparece dos veces en la Biblia, y con unas semanas de diferencia. El primer día del séptimo mes, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|un ʿĂnāyāh]] está de pie a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que lee la *tōřāh* ante todo el pueblo (*Nehemías* 8:4). Luego viene el compromiso escrito de seguir esa *tōřāh*. Es tentador ver en él al mismo hombre. El texto no lo dice.
+Este nombre solo aparece dos veces en la Biblia, y con unas semanas de diferencia. El primer día del séptimo mes, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|un ʿĂnāYāh]] está de pie a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que lee la *tōřāh* ante todo el pueblo (*Nehemías* 8:4). Luego viene el compromiso escrito de seguir esa *tōřāh*. Es tentador ver en él al mismo hombre. El texto no lo dice.
 
 ## El mismo nombre
 
 Otra persona lo lleva.
 
-- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāYāh, de pie a la derecha de ʿÈzřāʾ]]
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ Otra persona lo lleva.
 — · עֲנָיָה
 
 Varias personas llevan este nombre; el número 6043 es el de todas ellas.
+
+Nature : personne

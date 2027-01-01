@@ -1,4 +1,4 @@
-# ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəqamyāh（耶喀姆雅¯°）的儿子
+# ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），YəqamYāh（耶喀姆雅¯°）的儿子
 
 ## 读音
 
@@ -14,13 +14,13 @@
 
 ## 名单的尽头
 
-从仆人 [[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂）开始，一代代往下数的长长一串，到这里停住了。[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（耶喀姆雅¯°）的儿子 ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），是第十三个名字，也是最后一个（*历代志上* 2:41）。
+从仆人 [[Yarḥaʿ|Yařḥāʿ]]（雅尔海¯鄂）开始，一代代往下数的长长一串，到这里停住了。[[Yeqamyah-fils-de-Shallum|YəqamYāh]]（耶喀姆雅¯°）的儿子 ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），是第十三个名字，也是最后一个（*历代志上* 2:41）。
 
 一份名单，往往停在编写它的那个时候。ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂）或者他的孩子，也许需要证明自己从哪里来：通过 [[Sheshan|Shéshān]]（谢沙¯恩）的女儿，出自 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）。这是猜测。书里紧接着就写 [[Kalev-fils-de-Ḥetsron|Kālév]]（卡¯莱弗）的儿子们去了。
 
 ## 另见
 
-家人：父亲 [[Yeqamyah-fils-de-Shallum|Yəqamyāh]]（耶喀姆雅¯°）。
+家人：父亲 [[Yeqamyah-fils-de-Shallum|YəqamYāh]]（耶喀姆雅¯°）。
 
 ## 同名的人
 
@@ -30,7 +30,7 @@
 - [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），ʿAmmīhūd（亚姆米¯胡¯德）的儿子]]
 - [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəhōshāfāt（耶荷¯沙¯法¯特）时期的 kohén（科亥恩）]]
 - [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Yəhōyāqīm（耶荷¯雅¯季¯姆）的文士]]
-- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），Nəthanyāh（讷撒恩雅¯°）的父亲]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ（艾˘利¯沙¯玛¯鄂），NəthanYāh（讷撒恩雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -43,3 +43,5 @@
 — · אֱלִישָׁמָע
 
 叫这个名字的不止一个人；编号 476 是他们共用的。
+
+Nature : personne

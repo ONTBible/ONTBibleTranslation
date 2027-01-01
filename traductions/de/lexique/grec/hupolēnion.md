@@ -14,7 +14,7 @@ In der Kelter werden die Trauben zerstampft, und der Saft läuft nach unten. Das
 
 Ein Mann pflanzt einen Weinberg, „*er umgab ihn mit einem Zaun, hob einen* hupolēnion *aus und baute einen Turm*“ (*Markus* 12:1). Dieses Becken ist also eine Grube, die man aushebt.
 
-Schon [[Yeshaʿyahu|Yəshaʿyāhū]] sang von einem Weinberg mit seinem Turm und seinem *yèqèv*, dem Becken, das darin ausgehauen ist (*Jesaja* 5:2).
+Schon [[Yeshaʿyahu|YəshaʿYāhū]] sang von einem Weinberg mit seinem Turm und seinem *yèqèv*, dem Becken, das darin ausgehauen ist (*Jesaja* 5:2).
 
 ## Woher wir das wissen
 

@@ -1,4 +1,4 @@
-# Yaḥăzīʾél, archer of Binyāmin
+# YaḥăzīʾÉl, archer of Binyāmin
 
 ## Pronunciation
 
@@ -9,22 +9,22 @@
 
 ## The **Shém**
 
-(*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”.
+(*YaḥăzīʾÉl* / יַחֲזִיאֵל) means “**ʾÉl** sees”.
 
 ## A shooter with both hands
 
-Yaḥăzīʾél is part of the troop from [[Binyamin|Binyāmin]] that arrived at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:5 (12:4)). These men have the bow, the sling and arrows. They use “*the right hand and the left*” (*1 Chronicles* 12:2).
+YaḥăzīʾÉl is part of the troop from [[Binyamin|Binyāmin]] that arrived at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:5 (12:4)). These men have the bow, the sling and arrows. They use “*the right hand and the left*” (*1 Chronicles* 12:2).
 
-It is a specialty of their tribe. In the past, seven hundred men of [[Binyamin|Binyāmin]] could sling a stone at a hair without missing it (*Judges* 20:16). His name is listed between that of [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] and that of [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
+It is a specialty of their tribe. In the past, seven hundred men of [[Binyamin|Binyāmin]] could sling a stone at a hair without missing it (*Judges* 20:16). His name is listed between that of [[Yirmeyahu-archer-de-Binyamin|YiřməYāh]] and that of [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
 
 ## The same name
 
 Four other people bear it.
 
-- [[Yaḥaziʾel|Yaḥăzīʾél, son of Zəkhařyāhū]]
-- [[Yaḥaziʾel-fils-de-Ḥevron|Yaḥăzīʾél, son of Ḥèvřōn]]
-- [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél, kohén with the trumpet]]
-- [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél, father of Shəkhanyāh]]
+- [[Yaḥaziʾel|YaḥăzīʾÉl, son of ZəkhařYāhū]]
+- [[Yaḥaziʾel-fils-de-Ḥevron|YaḥăzīʾÉl, son of Ḥèvřōn]]
+- [[Yaḥaziʾel-kohen-à-la-trompette|YaḥăzīʾÉl, kohén with the trumpet]]
+- [[Yaḥaziʾel-pere-de-Shekhanyah|YaḥăzīʾÉl, father of ShəkhanYāh]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Four other people bear it.
 — · יַחֲזִיאֵל
 
 Several people bear this name; the number 3166 belongs to all of them.
+
+Nature : personne

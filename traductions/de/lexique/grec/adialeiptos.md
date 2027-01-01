@@ -10,7 +10,7 @@
 
 Ein Schmerz, der einem keinen Augenblick Ruhe lässt: Das ist eine der beiden Stellen. *Dialeipō* bedeutet, einen Abstand zu lassen, eine Pause zu machen. Mit dem verneinenden *a-* meint (*adialeiptos* / ἀδιάλειπτος) das, was ==keine Lücke lässt==.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] denkt an sein Volk, an [[Yisraʾel|Yisřāʾél]], und schreibt: „*Ich habe eine große Traurigkeit und einen* adialeiptos *Schmerz in meinem* **lév**“ (*Römer* 9:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] denkt an sein Volk, an [[Yisraʾel|YisřāʾÉl]], und schreibt: „*Ich habe eine große Traurigkeit und einen* adialeiptos *Schmerz in meinem* **lév**“ (*Römer* 9:2).
 
 Die andere Stelle ist zärtlich. An [[Timoteos|Timotheos]] schreibt er: „*Ich bewahre in meinen Bitten eine* adialeiptos *Erinnerung an dich, Nacht und Tag*“ (*2. Timotheus* 1:3). Dasselbe Adjektiv dient also für einen Kummer und für eine Zuneigung. „Ständig“ trifft den Gedanken; das Griechische fügt das Bild der fehlenden Pause hinzu.
 

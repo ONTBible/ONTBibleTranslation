@@ -14,7 +14,7 @@ A wineskin is a bag made of hide. Young wine is poured in, the skin is old, and 
 
 It also means to tear. You must not throw your pearls in front of pigs, for fear that they turn around and “*tear you apart*” (*Matthew* 7:6).
 
-A voice can burst out too. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]], who is speaking to a woman without children: “*burst out and shout, you who are not in labour*” (*Galatians* 4:27). The Hebrew there has a similar verb, *pātsaḥ*, “to burst out”, followed by the word “cry” (*Isaiah* 54:1).
+A voice can burst out too. [[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]], who is speaking to a woman without children: “*burst out and shout, you who are not in labour*” (*Galatians* 4:27). The Hebrew there has a similar verb, *pātsaḥ*, “to burst out”, followed by the word “cry” (*Isaiah* 54:1).
 
 That leaves the child whom a father brings, and whom a **řūaḥ** throws to the ground (*Mark* 9:18). The form is almost the same. Abbott-Smith sees another use here, equal to that of a related verb that means “to knock down, to hurl”.
 

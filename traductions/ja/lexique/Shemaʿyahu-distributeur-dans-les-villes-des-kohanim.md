@@ -1,4 +1,4 @@
-# Shəmaʿyāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人
+# ShəmaʿYāhū（シェ˘マʿァヤーフー）、kohănīm（コハ˘ニーㇺ）の町々で分け与える人
 
 ## 発音
 
@@ -12,20 +12,20 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。Yāhūは**YHWH**の短い形です。
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ)（シェ˘マʿァヤーフー）は「Yāhūは聞いた」という意味で、聞く、という*shāmaʿ*から来ています。Yāhūは**YHWH**の短い形です。
 
 ## 四番目の名
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）のもとで、贈り物を町ごとに分けるしくみが整えられます。Shəmaʿyāhū（シェ˘マʿァヤーフー）は、それを任された六人の四番目です。その前には[[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]]（ʿエーデン）、[[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]]（ミンヤーミン）、[[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]]（イェーシューァʿ）がいます（*歴代誌下* 31:15）。彼らが渡す相手を、節は「*彼らの兄弟たち*」と呼んでいます。ですから彼ら自身も、おそらく**kohănīm**（コハ˘ニーㇺ）か[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）でしょう。
+[[Ḥizqiyyahu|ḤizqiYYāhū]]（ʿヒㇲ゙ʿキッヤーフー）のもとで、贈り物を町ごとに分けるしくみが整えられます。ShəmaʿYāhū（シェ˘マʿァヤーフー）は、それを任された六人の四番目です。その前には[[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]]（ʿエーデン）、[[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]]（ミンヤーミン）、[[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]]（イェーシューァʿ）がいます（*歴代誌下* 31:15）。彼らが渡す相手を、節は「*彼らの兄弟たち*」と呼んでいます。ですから彼ら自身も、おそらく**kohănīm**（コハ˘ニーㇺ）か[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）でしょう。
 
 ## 同じ名の人
 
 ほかに4人がこの名を持っています。
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Kōnanyāhū（コーナンヤーフー）の兄弟]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、ʾŪřiyyāhū（ウーリッヤーフー）の父]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū（シェ˘マʿァヤーフー）、Dəlāyāhū（デ˘ラ゚ーヤーフー）の父]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū（シェ˘マʿァヤーフー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）に遣わされたLéwī（レ゚ーウィー）]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、KōnanYāhū（コーナンヤーフー）の兄弟]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、ʾŪřiYYāhū（ウーリッヤーフー）の父]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū（シェ˘マʿァヤーフー）、DəlāYāhū（デ˘ラ゚ーヤーフー）の父]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 — · שְׁמַעְיָהוּ
 
 この名を持つ人は何人もいます。8098番は、その全員に共通の番号です。
+
+Nature : personne

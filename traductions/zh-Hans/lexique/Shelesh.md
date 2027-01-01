@@ -31,3 +31,5 @@ Shélèsh（谢列什）的名字让人想到三，而他正好是 [[Ḥotam-fil
 ## Source
 
 8028 · שֵׁלֶשׁ
+
+Nature : personne

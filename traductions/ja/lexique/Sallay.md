@@ -12,7 +12,7 @@
 
 ## 九百二十八人
 
-Sallāy（サッラ゚ーィ）の名のすぐ後に、数が来ます。928です。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）の時代に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいる、[[Binyamin|Binyāmin]]（ビンヤーミン）の男たちの合計です（*ネヘミヤ記* 11:8）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族の[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）の人々は468人ですから（*ネヘミヤ記* 11:6）、その二倍近くになります。
+Sallāy（サッラ゚ーィ）の名のすぐ後に、数が来ます。928です。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代に[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住んでいる、[[Binyamin|Binyāmin]]（ビンヤーミン）の男たちの合計です（*ネヘミヤ記* 11:8）。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）族の[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）の人々は468人ですから（*ネヘミヤ記* 11:6）、その二倍近くになります。
 
 Sallāy（サッラ゚ーィ）の名は、前の節の[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の名に似ています。そして[[Gabbay]]（ガッバィ）の名と、「と」もなしに、くっついて書かれています。二人の人なのか、一人だけなのか、本文からは分かりません。
 
@@ -28,3 +28,5 @@ Sallāy（サッラ゚ーィ）の名は、前の節の[[Salluʾ-descendant-de-Y
 — · סַלָּי
 
 この名を持つ人は何人もいます。5543番は、その全員に共通の番号です。
+
+Nature : personne

@@ -26,7 +26,7 @@
 
 家：父[[Gilʿad-fils-de-Makhir|Gilʿād]]（ギㇽ゚ʿアーㇳ゙）。
 
-兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
+兄弟：[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]（ア˘ヴィーʿエゼㇽ）、[[Ḥeleq-fils-de-Gilʿad|Ḥélèq]]（ʿヘーレ゚ʿㇰ）、[[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾÉl]]（アㇲリーエーㇽ゚）、[[Shekhem-fils-de-Gilʿad|Shèkhèm]]（シェッヘㇺ）、[[Ḥefer-fils-de-Gilʿad|Ḥéfèř]]（ʿヘーフェㇽ）。
 
 子ども：[[ʾAḥyan|ʾAḥyān]]（アʿㇵヤーン）、[[Shekhem-fils-de-Shemidaʿ|Shèkhèm]]（シェッヘㇺ）、[[Liqḥi|Liqḥī]]（リ゚ʿㇰʿヒー）、[[ʾAniʿam|ʾĂnīʿām]]（ア˘ニーʿアーㇺ）。
 
@@ -38,3 +38,5 @@
 ## Source
 
 8061 · שְׁמִידָע
+
+Nature : personne

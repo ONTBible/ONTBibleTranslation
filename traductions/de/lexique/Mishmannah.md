@@ -14,7 +14,7 @@
 
 ## Der vierte
 
-Von Mishmannāh kennt man den Stamm und den Rang: Er ist „*der vierte*“ der Anführer aus [[Gad-fils-de-Yaʿaqov|Gād]], die zu [[Dawid|Dāwid]] gekommen sind (*1. Chronik* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] ist der dritte, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] der fünfte.
+Von Mishmannāh kennt man den Stamm und den Rang: Er ist „*der vierte*“ der Anführer aus [[Gad-fils-de-Yaʿaqov|Gād]], die zu [[Dawid|Dāwid]] gekommen sind (*1. Chronik* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] ist der dritte, [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]] der fünfte.
 
 Der Stamm [[Gad-fils-de-Yaʿaqov|Gād]] hat gute Weiden, östlich des [[Yarden|Yařdén]], und viel Vieh (*Numeri* 32:1). Diese Männer haben ihre Tiere verlassen, um in die Wüste zu gehen, dorthin, wo [[Dawid|Dāwid]] sich versteckt.
 
@@ -27,3 +27,5 @@ Der Stamm [[Gad-fils-de-Yaʿaqov|Gād]] hat gute Weiden, östlich des [[Yarden|Y
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

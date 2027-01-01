@@ -27,3 +27,5 @@ Er fügt hinzu: „*Sie waren im Gesalbten vor mir*“ (*Römer* 16:7). Andronik
 G408 · Ἀνδρόνικος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἀνδρόνικος.
+
+Nature : personne

@@ -25,7 +25,7 @@ Dann wird [[ʿEsaw|ʿÉsāw]] geboren, der Bruder von [[Yaʿaqov-fils-de-Yitsḥ
 
 Wo wird er wohnen? „[[ʿEsaw|ʿÉsāw]] *wohnte im Bergland von Séʿīř*“ (36:8). *Séʿāř*, *sāʿiř*, *Séʿīř*: ==Der Mann und sein Berg klingen gleich==. Der Text hebt es nicht hervor. Es genügt, es laut zu hören.
 
-Das Land wird auch [[ʾEdom|ʾĔdōm]] heißen. *Deuteronomium* erzählt, dass die Söhne von [[ʿEsaw|ʿÉsāw]] die [[Ḥorim|Ḥořīm]] von dort vertrieben und sich an ihrer Stelle niedergelassen haben (2:12). Und es verbietet [[Yisraʾel|Yisřāʾél]], daran zu rühren: ==[[ʿEsaw|ʿÉsāw]] ist es gegeben worden== (2:5).
+Das Land wird auch [[ʾEdom|ʾĔdōm]] heißen. *Deuteronomium* erzählt, dass die Söhne von [[ʿEsaw|ʿÉsāw]] die [[Ḥorim|Ḥořīm]] von dort vertrieben und sich an ihrer Stelle niedergelassen haben (2:12). Und es verbietet [[Yisraʾel|YisřāʾÉl]], daran zu rühren: ==[[ʿEsaw|ʿÉsāw]] ist es gegeben worden== (2:5).
 
 ## Der Berg, von dem man ihn kommen sieht
 
@@ -43,3 +43,5 @@ Die dort wohnten: die [[Ḥořīm]]. Der, dessen Bruder dort wohnt: [[Yaʿaqov-f
 ## Source
 
 8165 a · שֵׂעִיר
+
+Nature : personne · lieu

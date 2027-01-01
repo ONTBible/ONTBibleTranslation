@@ -30,3 +30,5 @@
 ## Source
 
 2704 · חֲצַר עֵינָן
+
+Nature : lieu

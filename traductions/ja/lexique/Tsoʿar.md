@@ -46,3 +46,5 @@
 ## Source
 
 6820 · צוֹעַר
+
+Nature : lieu

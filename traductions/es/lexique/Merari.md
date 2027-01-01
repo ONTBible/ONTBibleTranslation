@@ -13,7 +13,7 @@
 
 ## El tercer hermano
 
-Məřāřī es el último de los tres hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Baja a [[Mitsrayim|Mitsřayim]] con la familia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Génesis* 46:11). Tiene dos hijos, [[Maḥli-fils-de-Merari|Maḥlī]] y [[Mushi|Mūshī]] (*Éxodo* 6:19). *1 Crónicas* 24:26-27 le añade otro, [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Məřāřī es el último de los tres hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Baja a [[Mitsrayim|Mitsřayim]] con la familia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Génesis* 46:11). Tiene dos hijos, [[Maḥli-fils-de-Merari|Maḥlī]] y [[Mushi|Mūshī]] (*Éxodo* 6:19). *1 Crónicas* 24:26-27 le añade otro, [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 ## La carga más pesada
 
@@ -31,13 +31,13 @@ Una de las ciudades es [[Ramot-Gilʿad|Řāmoth]], en el país de [[Gilʿad|Gil�
 
 ## En la puerta, en el canto, en la obra
 
-En la casa de **YHWH**, en [[Yerushalayim|Yəřūshālayim]], un hombre de Məřāřī, [[ʾEtan-fils-de-Qishi|ʾÉthān]], canta a la izquierda de [[Heman-le-chanteur|Hémān]] (*1 Crónicas* 6:29 (6:44)). [[Ḥosah|Ḥosāh]] y sus hijos guardan una puerta, al occidente (*1 Crónicas* 26:10-16). Bajo el **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] se repara el edificio, y dos hombres de esta familia vigilan a los obreros (*2 Crónicas* 34:12).
+En la casa de **YHWH**, en [[Yerushalayim|Yəřūshālayim]], un hombre de Məřāřī, [[ʾEtan-fils-de-Qishi|ʾÉthān]], canta a la izquierda de [[Heman-le-chanteur|Hémān]] (*1 Crónicas* 6:29 (6:44)). [[Ḥosah|Ḥosāh]] y sus hijos guardan una puerta, al occidente (*1 Crónicas* 26:10-16). Bajo el **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] se repara el edificio, y dos hombres de esta familia vigilan a los obreros (*2 Crónicas* 34:12).
 
 ## A la orilla del río
 
 Siglos después, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trae de vuelta a un grupo desde [[Bavel|Bāvèl]]. Se detiene tres días a la orilla de un río para ver quién está allí. Encuentra **kohănīm**, pero «*hijos de [[Lewi|Léwī]], no encontré*» (*Esdras* 8:15).
 
-Manda a buscarlos. Llegan treinta y ocho hombres: [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] con los suyos, de la familia de [[Maḥli-fils-de-Merari|Maḥlī]], y luego [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] y [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]], «*de los hijos de Məřāřī*», con los suyos (*Esdras* 8:18-19). Como [[Maḥli-fils-de-Merari|Maḥlī]] es hijo de Məřāřī, todos los hijos de [[Lewi|Léwī]] nombrados allí son de esta familia.
+Manda a buscarlos. Llegan treinta y ocho hombres: [[Shereveyah-de-la-famille-de-Maḥli|ShéřévəYāh]] con los suyos, de la familia de [[Maḥli-fils-de-Merari|Maḥlī]], y luego [[Ḥashavyah-venu-de-Kasifyaʾ|ḤăshavYāh]] y [[Yeshaʿyah-de-la-famille-de-Merari|YəshaʿYāh]], «*de los hijos de Məřāřī*», con los suyos (*Esdras* 8:18-19). Como [[Maḥli-fils-de-Merari|Maḥlī]] es hijo de Məřāřī, todos los hijos de [[Lewi|Léwī]] nombrados allí son de esta familia.
 
 ## Ver también
 
@@ -45,7 +45,7 @@ Su casa: [[Lewi-fils-de-Yaʿaqov|Léwī]], su padre.
 
 Sus hermanos y hermanas: [[Gereshon|Géřəshōn]], [[Qehat|Qəhāth]] y [[Yokheved|Yōkhèvèd]].
 
-Sus hijos: [[Maḥli-fils-de-Merari|Maḥlī]], [[Mushi|Mūshī]] y [[Yaʿaziyyahu|Yaʿăziyyāhū]].
+Sus hijos: [[Maḥli-fils-de-Merari|Maḥlī]], [[Mushi|Mūshī]] y [[Yaʿaziyyahu|YaʿăziYYāhū]].
 
 ## Cómo lo sabemos
 
@@ -56,3 +56,5 @@ Sus hijos: [[Maḥli-fils-de-Merari|Maḥlī]], [[Mushi|Mūshī]] y [[Yaʿaziyya
 ## Source
 
 4847 · מְרָרִי
+
+Nature : personne

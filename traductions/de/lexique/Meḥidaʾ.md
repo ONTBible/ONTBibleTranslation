@@ -25,3 +25,5 @@ Məḥīdāʾ hat einer Familie von [[Netinim|nəthīnīm]] seinen Namen gegeben
 ## Source
 
 4240 · מְחִידָא
+
+Nature : personne

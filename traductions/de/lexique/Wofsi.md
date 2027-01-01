@@ -29,3 +29,5 @@ Der Sohn: [[Naḥbi|Naḥbī]].
 ## Source
 
 2058 · וׇפְסִי
+
+Nature : personne

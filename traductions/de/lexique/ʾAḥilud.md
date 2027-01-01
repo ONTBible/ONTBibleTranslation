@@ -35,3 +35,5 @@ Die Kinder: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] und [[Baʿanaʾ-fils
 ## Source
 
 286 · אֲחִילוּד
+
+Nature : personne

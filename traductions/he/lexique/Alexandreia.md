@@ -39,3 +39,5 @@
 ## Source
 
 G221 · Ἀλεξανδρεύς
+
+Nature : lieu

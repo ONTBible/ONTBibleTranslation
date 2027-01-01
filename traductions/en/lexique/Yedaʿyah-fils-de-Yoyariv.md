@@ -1,4 +1,4 @@
-# Yədaʿyāh, son of Yōyāřīv
+# YədaʿYāh, son of Yōyāřīv
 
 ## Pronunciation
 
@@ -10,19 +10,19 @@
 
 ## The **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה). The name comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה). The name comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
 
 ## A kohén who lives in Yəřūshālayim
 
-After the return from [[Bavel|Bāvèl]], the city has few inhabitants. Two lists keep the names of those who settle there. In both, Yədaʿyāh opens the part about the **kohănīm**, those who serve in the sanctuary (*1 Chronicles* 9:10 and *Nehemiah* 11:10).
+After the return from [[Bavel|Bāvèl]], the city has few inhabitants. Two lists keep the names of those who settle there. In both, YədaʿYāh opens the part about the **kohănīm**, those who serve in the sanctuary (*1 Chronicles* 9:10 and *Nehemiah* 11:10).
 
-The two lists do not say quite the same thing. *Nehemiah* calls him “*Yədaʿyāh, son of [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*”. *1 Chronicles* writes “*Yədaʿyāh and [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]*”, like two men placed side by side. Yəhōyāřīv is the long form of [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. The text does not say which of the two lists is right.
+The two lists do not say quite the same thing. *Nehemiah* calls him “*YədaʿYāh, son of [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*”. *1 Chronicles* writes “*YədaʿYāh and [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]*”, like two men placed side by side. Yəhōyāřīv is the long form of [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. The text does not say which of the two lists is right.
 
 ## A name that became a family
 
-The two names follow each other again in the list of the **kohănīm** who came up from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]: “[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*, Yədaʿyāh*” (*Nehemiah* 12:6). One generation later, in the time of [[Yoyaqim|Yōyāqīm]], Yədaʿyāh is the name of a house. Its leader is called [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Nehemiah* 12:19).
+The two names follow each other again in the list of the **kohănīm** who came up from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]: “[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*, YədaʿYāh*” (*Nehemiah* 12:6). One generation later, in the time of [[Yoyaqim|Yōyāqīm]], YədaʿYāh is the name of a house. Its leader is called [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Nehemiah* 12:19).
 
-Another [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh]] is named one verse after him, in the same list (*Nehemiah* 12:7). So there were two families with this name.
+Another [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh]] is named one verse after him, in the same list (*Nehemiah* 12:7). So there were two families with this name.
 
 ## See also
 
@@ -32,9 +32,9 @@ House: [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], the father.
 
 Three other people bear it.
 
-- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh, last of the twenty-two leaders]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén of the second division]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, who gives for the crowns]]
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|YədaʿYāh, last of the twenty-two leaders]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén of the second division]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, who gives for the crowns]]
 
 ## How we know this
 
@@ -48,3 +48,5 @@ Three other people bear it.
 — · יְדַעְיָה
 
 Several people bear this name; the number 3048 belongs to all of them.
+
+Nature : personne

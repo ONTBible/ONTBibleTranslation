@@ -8,7 +8,7 @@
 
 ### Irse de aquí
 
-Toda una ciudad sale al encuentro de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y «*le suplicaron que* metabē *de su territorio*» (*Mateo* 8:34). El verbo (*metabainō* / μεταβαίνω) junta *meta*, que aquí marca el cambio, y la idea de caminar: dejar un lugar por otro. [[Mattityahu|Mattithyāhū]] lo usa seis veces, la mitad del total.
+Toda una ciudad sale al encuentro de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y «*le suplicaron que* metabē *de su territorio*» (*Mateo* 8:34). El verbo (*metabainō* / μεταβαίνω) junta *meta*, que aquí marca el cambio, y la idea de caminar: dejar un lugar por otro. [[Mattityahu|MattithYāhū]] lo usa seis veces, la mitad del total.
 
 Los enviados, en cambio, no deben cambiar de techo: «*No* metabainete *de casa en casa*» (*Lucas* 10:7). Hasta una montaña puede recibir la orden: «Metaba *de aquí para allá, y* metabēsetai» (*Mateo* 17:20).
 

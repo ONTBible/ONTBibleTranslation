@@ -18,9 +18,9 @@
 
 Léwī da entonces una gran comida en su casa. Muchos recaudadores de impuestos están a la mesa con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y sus discípulos (*Marcos* 2:15; *Lucas* 5:29). Hay quien se queja: ¿por qué come con ellos? [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde: «*No son los sanos los que necesitan un médico, sino los enfermos*» (*Marcos* 2:17).
 
-## ¿Léwī o Mattithyāhū?
+## ¿Léwī o MattithYāhū?
 
-*Mateo* cuenta la misma escena, en el mismo puesto de peaje, con la misma palabra: «*Sígueme*». Pero el hombre se llama [[Mattityahu|Mattithyāhū]] (*Mateo* 9:9). A menudo se ha pensado que un solo hombre llevaba los dos nombres. Ningún texto lo dice. *Marcos* y *Lucas* citan a [[Mattityahu|Mattithyāhū]] entre los Doce, sin recordar el peaje ni a Léwī.
+*Mateo* cuenta la misma escena, en el mismo puesto de peaje, con la misma palabra: «*Sígueme*». Pero el hombre se llama [[Mattityahu|MattithYāhū]] (*Mateo* 9:9). A menudo se ha pensado que un solo hombre llevaba los dos nombres. Ningún texto lo dice. *Marcos* y *Lucas* citan a [[Mattityahu|MattithYāhū]] entre los Doce, sin recordar el peaje ni a Léwī.
 
 Uno de los Doce es también «*hijo de [[Ḥalfay|Ḥalfay]]*»: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] (*Marcos* 3:18). ¿Eran hermanos? No se sabe.
 
@@ -50,7 +50,7 @@ Otras tres personas lo llevan.
 
 - ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 3018.
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista hace un solo hombre de Léwī y de Mattithyāhū.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista hace un solo hombre de Léwī y de MattithYāhū.
 
 ## Source
 
@@ -59,3 +59,5 @@ G3017 · Λευί
 G3018 · Λευίς
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

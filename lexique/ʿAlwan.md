@@ -33,3 +33,5 @@ Ses frères : [[Manaḥat|Mānaḥath]], [[ʿEval|ʿÉvāl]], [[Shefo|Shəfō]] 
 ## Source
 
 5935 · עַלְוָן
+
+Nature : personne

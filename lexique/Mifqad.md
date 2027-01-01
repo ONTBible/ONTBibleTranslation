@@ -13,7 +13,7 @@
 
 ## La dernière porte du tour
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] fait relever la muraille de [[Yerushalayim|Yəřūshālayim]]. Le livre suit les équipes, morceau après morceau, tout autour de la ville. La porte du Mifqād vient presque à la fin. En face d'elle travaille [[Malkiyyah-l-orfevre|Malkiyyāh]], du métier des orfèvres. Il répare jusqu'à la maison des serviteurs du Temple et des marchands, puis jusqu'à la chambre haute de l'angle (*Néhémie* 3:31).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] fait relever la muraille de [[Yerushalayim|Yəřūshālayim]]. Le livre suit les équipes, morceau après morceau, tout autour de la ville. La porte du Mifqād vient presque à la fin. En face d'elle travaille [[Malkiyyah-l-orfevre|MalkiYYāh]], du métier des orfèvres. Il répare jusqu'à la maison des serviteurs du Temple et des marchands, puis jusqu'à la chambre haute de l'angle (*Néhémie* 3:31).
 
 Encore un morceau, et le tour est fini : on revient à la porte des Brebis, d'où l'on était parti (*Néhémie* 3:32).
 
@@ -21,7 +21,7 @@ La porte était donc vers l'orient de la ville, près du Temple. Sa place exacte
 
 ## Voir aussi
 
-Celui qui répare en face : [[Malkiyyah-l-orfevre|Malkiyyāh]]. Celui qui dirige le chantier : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Celui qui répare en face : [[Malkiyyah-l-orfevre|MalkiYYāh]]. Celui qui dirige le chantier : [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## D'où nous le savons
 
@@ -32,3 +32,5 @@ Celui qui répare en face : [[Malkiyyah-l-orfevre|Malkiyyāh]]. Celui qui dirige
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

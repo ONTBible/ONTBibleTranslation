@@ -1,4 +1,4 @@
-# ʿĂsīʾél
+# ʿĂsīʾÉl
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*ʿĂsīʾél* / עֲשִׂיאֵל). El nombre significa «hecho por **ʾÉl**», por Dios.
+(*ʿĂsīʾÉl* / עֲשִׂיאֵל). El nombre significa «hecho por **ʾÉl**», por Dios.
 
 ## Tres generaciones antes de Yéhūʾ
 
-Para [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], un jefe de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], la lista no se contenta con el padre. Se remonta: «*hijo de [[Yoshivyah|Yōshivyāh]], hijo de [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], hijo de ʿĂsīʾél*» (*1 Crónicas* 4:35). ʿĂsīʾél es el bisabuelo, y es en él donde se detiene. Esta familia apreciaba probablemente a su antepasado. Vivía varias decenas de años antes de la partida de los jefes hacia los pastos de [[Gedor-ville-de-Yehudah|Gədoř]].
+Para [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], un jefe de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], la lista no se contenta con el padre. Se remonta: «*hijo de [[Yoshivyah|YōshivYāh]], hijo de [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]], hijo de ʿĂsīʾÉl*» (*1 Crónicas* 4:35). ʿĂsīʾÉl es el bisabuelo, y es en él donde se detiene. Esta familia apreciaba probablemente a su antepasado. Vivía varias decenas de años antes de la partida de los jefes hacia los pastos de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Ver también
 
-Su hijo: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
+Su hijo: [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]].
 
 ## Cómo lo sabemos
 
@@ -29,3 +29,5 @@ Su hijo: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]].
 ## Source
 
 6221 · עֲשִׂיאֵל
+
+Nature : personne

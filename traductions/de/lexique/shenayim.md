@@ -17,7 +17,7 @@
 - *naʿălayim*, ein Paar Sandalen;
 - *yōmayim*, zwei Tage, und *shənāthayim*, zwei Jahre.
 
-Nur Nomen haben diese Form, Verben und Adjektive nicht. Und sie bleibt am Paar haften, selbst wenn man weiterzählt. Die Wesen, die [[Yeshaʿyahu|Yəshaʿyāhū]] rings um den Thron sieht, haben „*sechs Flügel*“, und „Flügel“ steht auch dort in der Form für zwei (*Jesaja* 6:2).
+Nur Nomen haben diese Form, Verben und Adjektive nicht. Und sie bleibt am Paar haften, selbst wenn man weiterzählt. Die Wesen, die [[Yeshaʿyahu|YəshaʿYāhū]] rings um den Thron sieht, haben „*sechs Flügel*“, und „Flügel“ steht auch dort in der Form für zwei (*Jesaja* 6:2).
 
 Vorsicht bei zwei sehr bekannten Wörtern: **shāmayim**, die Himmel, und *mayim*, die Wasser. Auch sie enden auf *-ayim*, und oft hält man sie für Duale. ==Sie sind keine==, erklären die Grammatiker: Es sind gewöhnliche Mehrzahlen, die nur so aussehen. Zwei Himmel sind in dem Wort also nicht versteckt.
 

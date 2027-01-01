@@ -20,7 +20,7 @@ El griego repite de buena gana la palabra donde en español decimos «uno… otr
 
 ### El hebreo: «otro», o «uno» y «uno»
 
-La Septuaginta, la traducción griega de la Biblia hebrea, ofrece 34 usos comparados. La mitad traduce (*ʾaḥér* / אַחֵר | *allos* / ἄλλος), «otro». [[Shemuʾel|Shəmūʾél]] le anuncia a [[Shaʾul-fils-de-Qish|Shāʾūl]] que la **Řūaḥ** de **YHWH** se apoderará de él, y que será cambiado «*en un* **ʾīsh** ʾaḥér» (*1 Samuel* 10:6).
+La Septuaginta, la traducción griega de la Biblia hebrea, ofrece 34 usos comparados. La mitad traduce (*ʾaḥér* / אַחֵר | *allos* / ἄλλος), «otro». [[Shemuʾel|ShəmūʾÉl]] le anuncia a [[Shaʾul-fils-de-Qish|Shāʾūl]] que la **Řūaḥ** de **YHWH** se apoderará de él, y que será cambiado «*en un* **ʾīsh** ʾaḥér» (*1 Samuel* 10:6).
 
 Nueve veces, el hebreo tiene (**ʾèḥād** / אֶחָד | *allos* / ἄλλος), «uno». ==Para decir «el uno y el otro», el hebreo puede decir «uno» y otra vez «uno».== Ante dos toros, escribe dos veces «*el toro, el* **ʾèḥād**» (*1 Reyes* 18:23).
 

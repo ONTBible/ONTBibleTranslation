@@ -10,7 +10,7 @@
 
 ## Al pie de la torre del rey
 
-Pālāl trabaja en un lugar cargado de historia. Repara el muro frente al ángulo y a la torre «*que sale de la casa del rey, la de arriba*», cerca del patio de la guardia (*Nehemías* 3:25). Hace mucho que no hay rey en [[Yerushalayim|Yəřūshālayim]], pero el lugar conserva su nombre. Es en el patio de la guardia donde habían encerrado a [[Yirmeyahu|Yiřməyāhū]], el **nāvīʾ**, que llevaba la palabra de **YHWH**, mientras el ejército de [[Bavel|Bāvèl]] rodeaba la ciudad (*Jeremías* 32:2). Después de Pālāl viene [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Pālāl trabaja en un lugar cargado de historia. Repara el muro frente al ángulo y a la torre «*que sale de la casa del rey, la de arriba*», cerca del patio de la guardia (*Nehemías* 3:25). Hace mucho que no hay rey en [[Yerushalayim|Yəřūshālayim]], pero el lugar conserva su nombre. Es en el patio de la guardia donde habían encerrado a [[Yirmeyahu|YiřməYāhū]], el **nāvīʾ**, que llevaba la palabra de **YHWH**, mientras el ejército de [[Bavel|Bāvèl]] rodeaba la ciudad (*Jeremías* 32:2). Después de Pālāl viene [[Pedayah-fils-de-Parʿosh|PədāYāh]].
 
 ## Ver también
 
@@ -25,3 +25,5 @@ Su casa: [[ʾUzay|ʾŪzay]], su padre.
 ## Source
 
 6420 · פָּלָל
+
+Nature : personne

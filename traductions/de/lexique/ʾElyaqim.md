@@ -1,4 +1,4 @@
-# ʾÈlyāqīm, Sohn von Ḥilqiyyāhū
+# ʾÈlyāqīm, Sohn von ḤilqiYYāhū
 
 ## Aussprache
 
@@ -14,8 +14,8 @@
 
 ## Mehrere Männer mit diesem Namen
 
-- ==der Sohn von [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]==, der zur Zeit von [[Ḥizqiyyāhū]] *über das Haus* gesetzt ist (Jesaja 22:20-25; 2. Könige 18-19) — von ihm spricht der Text am meisten;
-- ==ein Sohn von [[Yoʾshiyyāhū]]==, den [[Pařʿoh]] [[Nekho|Nəkhoh]] zum König macht, wobei er seinen Namen in [[Yehoyaqim|Yəhōyāqīm]] ändert (2. Könige 23:34): Das Verb bleibt, und **ʾÉl** wird zu *Yāh*;
+- ==der Sohn von [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]==, der zur Zeit von [[ḤizqiYYāhū]] *über das Haus* gesetzt ist (Jesaja 22:20-25; 2. Könige 18-19) — von ihm spricht der Text am meisten;
+- ==ein Sohn von [[YoʾshiYYāhū]]==, den [[Pařʿoh]] [[Nekho|Nəkhoh]] zum König macht, wobei er seinen Namen in [[Yehoyaqim|Yəhōyāqīm]] ändert (2. Könige 23:34): Das Verb bleibt, und **ʾÉl** wird zu *Yāh*;
 - ein **kohén**, der bei der Einweihung der Mauer von [[Yerushalayim|Yəřūshālayim]] die Trompete bläst (Nehemia 12:41).
 
 Auch die beiden griechischen Stammbäume der Bəsōřōth enthalten diesen Namen, Ἐλιακίμ, unter den Vorfahren von [[Yosef-epoux-de-Miryam|Yōséf]] (Matthäus 1:13; Lukas 3:30).
@@ -24,7 +24,7 @@ Auch die beiden griechischen Stammbäume der Bəsōřōth enthalten diesen Namen
 
 Das Amt gehört zuerst einem anderen, [[Shèvnāʾ]], der sich ein Grab in den Fels hauen lässt. Man hat ein Grab dieser Art gegenüber der Stadt gefunden, in Silwān. Die beschädigte Inschrift des Türsturzes nennt einen Mann, dessen Name auf *-yāhū* endet, „*der über das Haus gesetzt ist*“. Viele erkennen darin [[Shevnaʾ|Shèvnāʾ]], ohne es beweisen zu können.
 
-**YHWH** verjagt ihn, dann ruft er: „*An jenem Tag werde ich meinen Knecht rufen, ʾÈlyāqīm, Sohn von [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]]*“ (Jesaja 22:20).
+**YHWH** verjagt ihn, dann ruft er: „*An jenem Tag werde ich meinen Knecht rufen, ʾÈlyāqīm, Sohn von [[Ḥilqiyyahu-pere-d-ʾElyaqim|ḤilqiYYāhū]]*“ (Jesaja 22:20).
 
 Die Szene ist eine Einsetzung, aus Gesten gemacht: „*Ich werde ihm dein Gewand anziehen, ich werde ihn mit deinem Gürtel gürten, ich werde deine Macht in seine Hand legen*“. ==Und er wird ein Vater sein== für die Bewohner von [[Yerushalayim|Yəřūshālayim]] und für das Haus von [[Yehudah|Yəhūdāh]] (22:21). Dann der Schlüssel: „*Ich werde auf seine Schulter den Schlüssel legen zum Haus von* [[Dāwid]]; *er wird öffnen, und niemand wird schließen; er wird schließen, und niemand wird öffnen*“ (22:22).
 
@@ -36,7 +36,7 @@ Dann der letzte Vers: „*An jenem Tag wird der Pflock, der an einem festen Ort 
 
 ## Auf der Mauer
 
-Als das Heer von [[ʾAssur|ʾAshshūř]] vor [[Yerushalayim|Yəřūshālayim]] steht, ist es ʾÈlyāqīm, ==der über das Haus gesetzt ist==, der an der Spitze der drei Männer des Königs hinausgeht, mit [[Shevnaʾ|Shèvnāʾ]], dem Schreiber, und [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], Sohn von [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2. Könige 18:18). Mit den beiden anderen bittet er den Offizier: „*Sprich zu deinen Knechten auf Aramäisch, wir verstehen es; sprich nicht in der Sprache von [[Yehudah|Yəhūdāh]] zu uns, vor den Ohren des Volkes, das auf der Mauer ist*“ (18:26). Der Offizier lehnt ab. Sie kommen zum König zurück, ==mit zerrissenen Kleidern== (18:37), und der König schickt sie zu [[Yeshaʿyahu|Yəshaʿyāhū]] (19:2).
+Als das Heer von [[ʾAssur|ʾAshshūř]] vor [[Yerushalayim|Yəřūshālayim]] steht, ist es ʾÈlyāqīm, ==der über das Haus gesetzt ist==, der an der Spitze der drei Männer des Königs hinausgeht, mit [[Shevnaʾ|Shèvnāʾ]], dem Schreiber, und [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], Sohn von [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] (2. Könige 18:18). Mit den beiden anderen bittet er den Offizier: „*Sprich zu deinen Knechten auf Aramäisch, wir verstehen es; sprich nicht in der Sprache von [[Yehudah|Yəhūdāh]] zu uns, vor den Ohren des Volkes, das auf der Mauer ist*“ (18:26). Der Offizier lehnt ab. Sie kommen zum König zurück, ==mit zerrissenen Kleidern== (18:37), und der König schickt sie zu [[Yeshaʿyahu|YəshaʿYāhū]] (19:2).
 
 ## Was aus dem Schlüssel wird
 
@@ -44,7 +44,7 @@ Der Schlüssel aus Jesaja 22:22 kehrt fast Wort für Wort in der Vision von [[Yo
 
 ## Siehe auch
 
-Der, den er ersetzt: [[Shèvnāʾ]]. Sein König: [[Ḥizqiyyāhū]]. Der König, der diesen Namen trug, bevor er einen anderen bekam: [[Yehoyaqim|Yəhōyāqīm]].
+Der, den er ersetzt: [[Shèvnāʾ]]. Sein König: [[ḤizqiYYāhū]]. Der König, der diesen Namen trug, bevor er einen anderen bekam: [[Yehoyaqim|Yəhōyāqīm]].
 
 Was der Name und der Pflock sagen: **qūm**, **māqōm**, **kāvōd**.
 
@@ -68,3 +68,5 @@ Drei weitere Personen tragen ihn.
 — · אֶלְיָקִים
 
 Mehrere Personen tragen diesen Namen; die Nummer 471 gehört ihnen allen.
+
+Nature : personne

@@ -30,3 +30,5 @@ La frase hebrea empieza por «*Y envió Béth ʾÉl Sař-ʾÈtsèř*». Se puede
 — · שַׂר־אֶצֶר
 
 Varias personas llevan este nombre; el número 8272 es el de todas ellas.
+
+Nature : personne

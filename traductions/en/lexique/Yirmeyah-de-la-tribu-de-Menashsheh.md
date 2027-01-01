@@ -1,4 +1,4 @@
-# Yiřməyāh of the tribe of Mənashshèh
+# YiřməYāh of the tribe of Mənashshèh
 
 ## Pronunciation
 
@@ -10,20 +10,20 @@
 
 ## The **Shém**
 
-(*Yiřməyāh* / יִרְמְיָה). The name perhaps means “Yāh loosens”, as one opens what was knotted. *Yāh* is a short form of **YHWH**.
+(*YiřməYāh* / יִרְמְיָה). The name perhaps means “Yāh loosens”, as one opens what was knotted. *Yāh* is a short form of **YHWH**.
 
 ## The same name as the nāvīʾ
 
-This Yiřməyāh is not the one of the book of *Jeremiah*. The **nāvīʾ**, who carries the word of **YHWH**, is from [[ʿAnatot|ʿĂnāthōth]], near Yəřūshālayim. This one lives far to the north, east of the Yařdén, and earlier.
+This YiřməYāh is not the one of the book of *Jeremiah*. The **nāvīʾ**, who carries the word of **YHWH**, is from [[ʿAnatot|ʿĂnāthōth]], near Yəřūshālayim. This one lives far to the north, east of the Yařdén, and earlier.
 
-He is the fifth of the seven leaders of the half-tribe of [[Menashsheh|Mənashshèh]], between [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] and [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1 Chronicles* 5:24).
+He is the fifth of the seven leaders of the half-tribe of [[Menashsheh|Mənashshèh]], between [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾÉl]] and [[Hodawyah-de-la-tribu-de-Menashsheh|HōdawYāh]] (*1 Chronicles* 5:24).
 
 ## The same name
 
 Two other people bear it.
 
-- [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh, fifth of the leaders of Gād]]
-- [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh, kohén, head of a family]]
+- [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh, fifth of the leaders of Gād]]
+- [[Yirmeyah-kohen-chef-de-famille|YiřməYāh, kohén, head of a family]]
 
 ## How we know this
 
@@ -36,3 +36,5 @@ Two other people bear it.
 — · יִרְמְיָה
 
 Several people bear this name; the number 3414 belongs to all of them.
+
+Nature : personne

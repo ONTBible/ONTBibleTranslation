@@ -36,3 +36,5 @@ A man of [[Yehudah|Yəhūdāh]] who has the name of the fruit: [[Tappuaḥ|Tapp�
 ## Source
 
 1054 · בֵּית תַּפּוּחַ
+
+Nature : lieu

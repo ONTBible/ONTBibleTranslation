@@ -14,15 +14,15 @@
 
 ## Der Mann, den man nach Mitsřayim schickt
 
-ʾÈlnāthān gehört zu den **sāřīm**, den hohen Amtsträgern des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Sein Vater [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] diente schon zur Zeit von [[Yoʾshiyyahu|Yoʾshiyyāhū]] am Hof.
+ʾÈlnāthān gehört zu den **sāřīm**, den hohen Amtsträgern des **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Sein Vater [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] diente schon zur Zeit von [[Yoʾshiyyahu|YoʾshiYYāhū]] am Hof.
 
-[[ʾUriyyahu|ʾŪřiyyāhū]] hat gegen [[Yerushalayim|Yəřūshālayim]] gesprochen und ist dann geflohen. ʾÈlnāthān zieht mit einigen Männern los, um ihn aus [[Mitsrayim|Mitsřayim]] zu holen. Er bringt ihn zurück, und der **mèlèkh** tötet ihn (*Jeremia* 26:22-23).
+[[ʾUriyyahu|ʾŪřiYYāhū]] hat gegen [[Yerushalayim|Yəřūshālayim]] gesprochen und ist dann geflohen. ʾÈlnāthān zieht mit einigen Männern los, um ihn aus [[Mitsrayim|Mitsřayim]] zu holen. Er bringt ihn zurück, und der **mèlèkh** tötet ihn (*Jeremia* 26:22-23).
 
 ## Vor dem Feuer
 
-Man findet ihn im Palast wieder, im Winter, mit den anderen Amtsträgern. Dort liegt eine Schriftrolle: die Worte von [[Yirmeyahu|Yiřməyāhū]]. Der **mèlèkh** lässt ihre Spalten abschneiden und wirft sie in ein Kohlenfeuer.
+Man findet ihn im Palast wieder, im Winter, mit den anderen Amtsträgern. Dort liegt eine Schriftrolle: die Worte von [[Yirmeyahu|YiřməYāhū]]. Der **mèlèkh** lässt ihre Spalten abschneiden und wirft sie in ein Kohlenfeuer.
 
-ʾÈlnāthān und zwei andere flehen ihn an, die Rolle nicht zu verbrennen. „*Er hörte nicht auf sie*“ (*Jeremia* 36:25). Der Mann, der [[ʾUriyyahu|ʾŪřiyyāhū]] in den Tod zurückgebracht hatte, versucht diesmal, ein Buch zu retten. Der Text erklärt nicht, warum.
+ʾÈlnāthān und zwei andere flehen ihn an, die Rolle nicht zu verbrennen. „*Er hörte nicht auf sie*“ (*Jeremia* 36:25). Der Mann, der [[ʾUriyyahu|ʾŪřiYYāhū]] in den Tod zurückgebracht hatte, versucht diesmal, ein Buch zu retten. Der Text erklärt nicht, warum.
 
 Ein [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān]] aus [[Yerushalayim|Yəřūshālayim]] ist auch der Großvater des **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]] (*2. Könige* 24:8). Vielleicht ist er es.
 
@@ -50,3 +50,5 @@ Vier weitere Personen tragen ihn.
 — · אֶלְנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 494 gehört ihnen allen.
+
+Nature : personne

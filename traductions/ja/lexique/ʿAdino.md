@@ -25,3 +25,5 @@
 ## Source
 
 5722 · עֲדִינוֹ
+
+Nature : personne

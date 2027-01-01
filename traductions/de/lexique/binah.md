@@ -26,11 +26,11 @@ Das ist *1. Könige* 3:21, und das Verb kommt wieder aus derselben Wurzel (*wā-
 
 ## Verstand oder Einsicht?
 
-Schlag *Jesaja* 11:2 in zwei deutschen Bibeln auf. In der einen steht „Verstand“, in der anderen „Einsicht“. Beides ist nicht falsch. **bīnāh** braucht man, um Worte zu verstehen (*Sprichwörter* 1:2). Ein Volk mit fremder Sprache ist „ohne **bīnāh**“ für den, der ihm zuhört (*Jesaja* 33:19). Und [[Daniyyeʾl|Dāniyyéʾl]] sucht sie, als er eine Vision nicht begreift (*Daniel* 8:15).
+Schlag *Jesaja* 11:2 in zwei deutschen Bibeln auf. In der einen steht „Verstand“, in der anderen „Einsicht“. Beides ist nicht falsch. **bīnāh** braucht man, um Worte zu verstehen (*Sprichwörter* 1:2). Ein Volk mit fremder Sprache ist „ohne **bīnāh**“ für den, der ihm zuhört (*Jesaja* 33:19). Und [[Daniyyeʾl|DāniyyÉʾl]] sucht sie, als er eine Vision nicht begreift (*Daniel* 8:15).
 
 Aber „Verstand“ klingt nach Kopf und Schule, und wer „Einsicht zeigt“, gibt meistens einen Fehler zu. Näher kommst du mit „unterscheiden“. Darin steckt „scheiden“, trennen, und genau das tut auch die hebräische Wurzel.
 
-Man muss dafür nicht studiert haben. **bīnāh** hat ein Handwerker, der Gold und Bronze bearbeitet (*2. Chronik* 2:12-13 (2:13-14)). **bīnāh** haben die Söhne von [[Yissakhar|Yissāshkhāř]], die merken, was die Stunde verlangt, „*um zu wissen, was [[Yisraʾel|Yisřāʾél]] tun soll*“ (*1. Chronik* 12:33 (12:32)). Und der Falke, der seine Flügel nach Süden ausbreitet — fliegt er etwa durch deine **bīnāh** (*Ijob* 39:26)?
+Man muss dafür nicht studiert haben. **bīnāh** hat ein Handwerker, der Gold und Bronze bearbeitet (*2. Chronik* 2:12-13 (2:13-14)). **bīnāh** haben die Söhne von [[Yissakhar|Yissāshkhāř]], die merken, was die Stunde verlangt, „*um zu wissen, was [[Yisraʾel|YisřāʾÉl]] tun soll*“ (*1. Chronik* 12:33 (12:32)). Und der Falke, der seine Flügel nach Süden ausbreitet — fliegt er etwa durch deine **bīnāh** (*Ijob* 39:26)?
 
 Die Griechen haben das Wort meistens mit *sunesis* übersetzt. Bei Homer heißt so die Stelle, an der zwei Flüsse zusammenfließen: Verstehen ist im Griechischen ==ein Zusammenbringen==. Das Hebräische steht am anderen Ufer: ==Es versteht, indem es trennt==.
 

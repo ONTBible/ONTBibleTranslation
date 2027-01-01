@@ -50,3 +50,5 @@ The book says nothing else about him. It does not say that he is **ha-sātān**.
 11 · אֲבַדּוֹן
 
 G3 · Ἀβαδδών
+
+Nature : lieu · messager

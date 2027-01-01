@@ -17,7 +17,7 @@
 
 Some kings of [[Yehudah|Yəhūdāh]] had offered horses and chariots to the sun, as to a god. The horses stood at the very entrance of the temple of **YHWH**, near the room of Nəthan-Mèlèkh. He is a *sāřīs*, a man in the service of the palace.
 
-The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has the horses taken away. “*The chariots of the sun, he burned them in the fire*” (*2 Kings* 23:11). Did Nəthan-Mèlèkh look after these horses? The verse does not say. His name serves only to locate the place.
+The **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] has the horses taken away. “*The chariots of the sun, he burned them in the fire*” (*2 Kings* 23:11). Did Nəthan-Mèlèkh look after these horses? The verse does not say. His name serves only to locate the place.
 
 ## How we know this
 
@@ -28,3 +28,5 @@ The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has the horses taken away. “*
 ## Source
 
 5419 · נְתַן־מֶלֶךְ
+
+Nature : personne

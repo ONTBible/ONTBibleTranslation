@@ -28,7 +28,7 @@
 
 [[ʾAḥitofel|ʾĂḥīthofèl]] schlägt vor, noch in derselben Nacht mit zwölftausend Männern aufzubrechen und [[Dawid|Dāwid]] zu schlagen, solange er erschöpft ist. Der Plan gefällt. [[ʾAvshalom|ʾAvshālōm]] will trotzdem auch Ḥūshay hören.
 
-„*Der Rat, den [[ʾAḥitofel|ʾĂḥīthofèl]] gegeben hat, ist diesmal nicht **tōv***“, sagt er (*2. Samuel* 17:7). [[Dawid|Dāwid]] und seine Männer sind **gibbōřīm**, furchtbare Kämpfer, wütend „*wie eine Bärin, der man die Jungen genommen hat*“. Zuerst muss man ganz [[Yisraʾel|Yisřāʾél]] versammeln, zahlreich wie der Sand am Meer. Dann wird man über ihn herfallen, wie der Tau auf den Boden fällt.
+„*Der Rat, den [[ʾAḥitofel|ʾĂḥīthofèl]] gegeben hat, ist diesmal nicht **tōv***“, sagt er (*2. Samuel* 17:7). [[Dawid|Dāwid]] und seine Männer sind **gibbōřīm**, furchtbare Kämpfer, wütend „*wie eine Bärin, der man die Jungen genommen hat*“. Zuerst muss man ganz [[Yisraʾel|YisřāʾÉl]] versammeln, zahlreich wie der Sand am Meer. Dann wird man über ihn herfallen, wie der Tau auf den Boden fällt.
 
 ==[[ʾAvshalom|ʾAvshālōm]] und die Seinen ziehen diesen Rat vor.== Die Erzählung sagt, warum: **YHWH** hatte beschlossen, den von [[ʾAḥitofel|ʾĂḥīthofèl]] scheitern zu lassen, der der gute war (*2. Samuel* 17:14).
 
@@ -53,3 +53,5 @@ Der Sohn: [[Baʿanaʾ-fils-de-Ḥushay|Baʿănāʾ]].
 ## Source
 
 2365 · חוּשַׁי
+
+Nature : personne

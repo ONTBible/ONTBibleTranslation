@@ -49,3 +49,5 @@ Smurna（斯穆洱纳）是 [[Asia]]（娅西娅）的大港口之一。海水�
 ## Source
 
 G4668 · Σμύρνα
+
+Nature : lieu

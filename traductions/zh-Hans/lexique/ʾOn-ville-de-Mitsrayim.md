@@ -19,7 +19,7 @@
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]]（约¯塞夫）出了监牢，解开了 [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°）的梦，受命掌管全国。[[Parʿoh-au-temps-de-Yosef|Pařʿoh]]（帕尔俄°）给了他一个埃及名字，又给他一位 **ʾishshāh**（以什沙¯°）：[[ʾAsenat|ʾĀsənath]]（阿¯瑟纳思），她是 ʾŌn（奥¯恩）的 **kohén**（科亥恩） [[Poti-Feraʿ|Pōtī-Fèřaʿ]]（波¯提¯-斐喇鄂）的女儿（*创世记* 41:45）。
 
-一个被哥哥们卖掉的希伯来牧人，就这样进了这个国家的一个名门。==[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）有两个支派，是这位 ʾŌn（奥¯恩）城女子的后代==：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）和 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆；*创世记* 46:20）。
+一个被哥哥们卖掉的希伯来牧人，就这样进了这个国家的一个名门。==[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）有两个支派，是这位 ʾŌn（奥¯恩）城女子的后代==：[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）和 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆；*创世记* 46:20）。
 
 ## 另见
 
@@ -34,3 +34,5 @@
 ## Source
 
 204 · אוֹן
+
+Nature : lieu

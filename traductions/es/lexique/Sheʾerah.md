@@ -34,3 +34,5 @@ Sus hermanos: [[Refaḥ|Řèfaḥ]] y [[Reshef|Řèshèf]].
 ## Source
 
 7609 · שֶׁאֱרָה
+
+Nature : personne

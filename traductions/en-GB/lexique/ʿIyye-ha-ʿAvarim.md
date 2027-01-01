@@ -17,7 +17,7 @@
 
 ## The far end of the desert
 
-[[Yisraʾel|Yisřāʾél]] is at last coming near lands where people live. It leaves [[ʾOvot|ʾOvoth]] and camps at ʿIyyé hā-ʿĂvāřīm, “*in the desert that faces* [[Moʾav|Mōʾāv]], *towards the rising sun*” (*Numbers* 21:11). The list of stages says: “*on the border of* [[Moʾav|Mōʾāv]]” (*Numbers* 33:44).
+[[Yisraʾel|YisřāʾÉl]] is at last coming near lands where people live. It leaves [[ʾOvot|ʾOvoth]] and camps at ʿIyyé hā-ʿĂvāřīm, “*in the desert that faces* [[Moʾav|Mōʾāv]], *towards the rising sun*” (*Numbers* 21:11). The list of stages says: “*on the border of* [[Moʾav|Mōʾāv]]” (*Numbers* 33:44).
 
 ==At the edge of an inhabited land, the camp bears the name of a heap of ruins.== The text does not say which city had fallen there.
 
@@ -38,3 +38,5 @@ The stage before: [[ʾOvot|ʾOvoth]]. The mountains: [[ʿAvarim|ʿĂvāřīm]]. 
 ## Source
 
 5863 · עִיֵּי הָעֲבָרִים
+
+Nature : lieu

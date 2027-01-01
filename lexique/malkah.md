@@ -32,7 +32,7 @@ Le Cantique, lui, met le mot au pluriel : « *soixante sont les* **məlākhōth
 
 ## Celle qui a régné sans le mot
 
-Une femme a tenu seule le trône de [[Yehudah|Yəhūdāh]]. Elle s'appelle [[ʿAtalyah|ʿĂthalyāhū]]. Son fils est mort ; elle fait tuer la famille royale, et pendant six ans elle est « molèkhèth, *régnante, sur le pays* » (2 Rois 11:1-3).
+Une femme a tenu seule le trône de [[Yehudah|Yəhūdāh]]. Elle s'appelle [[ʿAtalyah|ʿĂthalYāhū]]. Son fils est mort ; elle fait tuer la famille royale, et pendant six ans elle est « molèkhèth, *régnante, sur le pays* » (2 Rois 11:1-3).
 
 Les récits la nomment quinze fois. ==Pas une fois ils ne l'appellent **malkāh**.== Le verbe, oui ; le nom, non. Le texte ne dit pas pourquoi. Peut-être ne la tenait-il pas pour légitime.
 
@@ -54,15 +54,19 @@ La *gəvīřāh* a un vrai rang. Le roi [[ʾAsaʾ|ʾĀsāʾ]] le retire à [[Ma�
 
 **mèlèkh**, dont ce mot est le féminin. **gəvèřèth**, celle qui commande dans une maison. **malkhūth**, la royauté. **shifḥāh**, la servante.
 
+## Le pluriel
+
+Au pluriel : **məlākhōth**.
+
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 35 fois : huit pour Shəvāʾ, vingt-cinq dans Esther, deux dans le Cantique, aucune dans la *Tōřāh*. Le nom de ʿĂthalyāhū a été suivi dans 2 Rois et 2 Chroniques.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 35 fois : huit pour Shəvāʾ, vingt-cinq dans Esther, deux dans le Cantique, aucune dans la *Tōřāh*. Le nom de ʿĂthalYāhū a été suivi dans 2 Rois et 2 Chroniques.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מַלְכָּה, גְּבֶרֶת et גְּבִירָה : la reine régnante et l'épouse royale ; la maîtresse ; la grande dame et la mère du roi.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מַלְכָּה : le féminin de *mèlèkh*.
 
 ## Formes
 
-malkah · ha-malkah · malkat · melakhot · məlākhōth
+malkah · ha-malkah · malkat
 
 ## Source
 

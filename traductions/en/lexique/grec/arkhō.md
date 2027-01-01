@@ -19,7 +19,7 @@ The form of the verb helps you choose. In the active voice, *arkhō*, it means t
 
 Only two verses have this meaning. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of “*those who are thought to govern the* **gōyim**” (*Mark* 10:42), and he adds at once that it is not so among his disciples.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|Yəshaʿyāhū]]: the root of [[Yishai|Yishay]] is “*the one who rises to* arkhein *the* **gōyim**; *in him the* **gōyim** *will hope*” (*Romans* 15:12). The Hebrew of *Isaiah* 11:10 shows this root standing like a banner for the peoples.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes [[Yeshaʿyahu|YəshaʿYāhū]]: the root of [[Yishai|Yishay]] is “*the one who rises to* arkhein *the* **gōyim**; *in him the* **gōyim** *will hope*” (*Romans* 15:12). The Hebrew of *Isaiah* 11:10 shows this root standing like a banner for the peoples.
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the active stands above all for (*māshal* / מָשַׁל | *arkhō* / ἄρχω), “to govern”, 9 of the 26 uses compared. This is the verb of the lights, set in place “*to govern the day and the night*” (*Genesis* 1:18).
 

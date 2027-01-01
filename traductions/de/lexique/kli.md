@@ -8,7 +8,7 @@
 
 ## Der Töpfer und das misslungene Stück
 
-Du stehst in einer Töpferwerkstatt. [[Yirmeyahu|Yiřməyāhū]] ist hinuntergegangen und sieht zu, wie sich die beiden Steine drehen.
+Du stehst in einer Töpferwerkstatt. [[Yirmeyahu|YiřməYāhū]] ist hinuntergegangen und sieht zu, wie sich die beiden Steine drehen.
 
 > „*Und der* **kəlī**, *den er aus dem Ton machte, missriet in der Hand des Töpfers. Und er fing von vorn an und machte daraus einen anderen* **kəlī**, *so wie es in den Augen des Töpfers recht war.*“ (Jeremia 18:4)
 

@@ -30,3 +30,5 @@ Divlayim（迪弗拉易姆）是 [[Gomer-fille-de-Divlayim|Gomèř]]（戈麦尔
 ## Source
 
 1691 · דִּבְלַיִם
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] veut partir pour le [[Galil|Gālīl]]. Il trouve Filippos et lui dit seulement : « *Suis-moi* » (*Jean* 1:43). Filippos est de [[Beit-Tsaida|Bēthsaida]], la ville d'[[Andreas]] et de [[Kefaʾ|Kéfāʾ]].
 
-Il va aussitôt chercher [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] : celui dont [[Mosheh|Moshèh]] et les **nəvīʾīm** ont écrit, dit-il, nous l'avons trouvé, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le fils de [[Yosef-epoux-de-Miryam|Yōséf]], de [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] demande si quelque chose de bon peut venir de [[Natsrat|Nātsəřath]]. Filippos ne discute pas : « *Viens et vois* » (*Jean* 1:46).
+Il va aussitôt chercher [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] : celui dont [[Mosheh|Moshèh]] et les **nəvīʾīm** ont écrit, dit-il, nous l'avons trouvé, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le fils de [[Yosef-epoux-de-Miryam|Yōséf]], de [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] demande si quelque chose de bon peut venir de [[Natsrat|Nātsəřath]]. Filippos ne discute pas : « *Viens et vois* » (*Jean* 1:46).
 
 ## Le prix du pain
 
@@ -57,3 +57,5 @@ Trois autres personnes le portent.
 G5376 · Φίλιππος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φίλιππος.
+
+Nature : personne

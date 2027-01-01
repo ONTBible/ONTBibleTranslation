@@ -19,7 +19,7 @@ La tente est la maison des bergers et des voyageurs. C'est aussi le mot qu'on li
 
 Sa maison : [[Zerubbavel|Zəřubbāvèl]] son père.
 
-Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
+Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh]], [[Ḥasadyah|ḤăsadYāh]], [[Yushav-Ḥesed|Yūshav Ḥèsèd]] et [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]].
 
 ## D'où nous le savons
 
@@ -30,3 +30,5 @@ Ses frères et sœurs : [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥanany
 ## Source
 
 169 · אֹהֶל
+
+Nature : personne

@@ -16,7 +16,7 @@
 
 Bəʾéřī es el padre de [[Hosheaʿ|Hōshéaʿ]]. Solo se lo encuentra en la primera línea del libro de su hijo: «*Palabra de YHWH que fue a [[Hosheaʿ|Hōshéaʿ]], hijo de Bəʾéřī*» (*Oseas* 1:1).
 
-El versículo da luego la época. Cuatro **məlākhīm**, cuatro reyes, se suceden en [[Yehudah|Yəhūdāh]], y [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], reina en [[Yisraʾel|Yisřāʾél]]. El texto no dice ni la ciudad de Bəʾéřī ni su oficio.
+El versículo da luego la época. Cuatro **məlākhīm**, cuatro reyes, se suceden en [[Yehudah|Yəhūdāh]], y [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], reina en [[Yisraʾel|YisřāʾÉl]]. El texto no dice ni la ciudad de Bəʾéřī ni su oficio.
 
 ## Ver también
 
@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · בְּאֵרִי
 
 Varias personas llevan este nombre; el número 882 es el de todas ellas.
+
+Nature : personne

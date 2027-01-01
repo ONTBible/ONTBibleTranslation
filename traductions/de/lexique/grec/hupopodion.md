@@ -14,7 +14,7 @@ Eine kleine, niedrige Bank vor einem Sitz, auf die man die Füße stellt: der (*
 
 Nur ein einziger Vers spricht vom Möbelstück. In der Versammlung bietet man dem gut gekleideten Mann einen guten Platz an, und zum Armen sagt man: „*Setz dich da hin, unter meinen* hupopodion“ (*Jakobus* 2:3).
 
-Überall sonst gehört er zu einem Thron, und das Wort kommt aus der Schrift. Im Hebräischen steht dort *hădom*, „Fußschemel“. Viermal wird der Psalm zitiert oder aufgegriffen: „*bis ich deine Feinde hinlege als* hupopodion *deiner Füße*“ (*Lukas* 20:43, nach *Psalmen* 110:1). Zweimal ist es das Wort von **YHWH** bei [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Der* **shāmayim** *ist mein Thron, und* die **ʾèřèts** der hupopodion *meiner Füße*“ (*Apostelgeschichte* 7:49, nach *Jesaja* 66:1).
+Überall sonst gehört er zu einem Thron, und das Wort kommt aus der Schrift. Im Hebräischen steht dort *hădom*, „Fußschemel“. Viermal wird der Psalm zitiert oder aufgegriffen: „*bis ich deine Feinde hinlege als* hupopodion *deiner Füße*“ (*Lukas* 20:43, nach *Psalmen* 110:1). Zweimal ist es das Wort von **YHWH** bei [[Yeshaʿyahu|YəshaʿYāhū]]: „*Der* **shāmayim** *ist mein Thron, und* die **ʾèřèts** der hupopodion *meiner Füße*“ (*Apostelgeschichte* 7:49, nach *Jesaja* 66:1).
 
 ## Woher wir das wissen
 

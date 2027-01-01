@@ -1,4 +1,4 @@
-# Pədāyāh, Vater von Zəvūdāh
+# PədāYāh, Vater von Zəvūdāh
 
 ## Aussprache
 
@@ -9,13 +9,13 @@
 
 ## Der **Shém**
 
-(*Pədāyāh* / פְּדָיָה). Der Name bedeutet „Yāh hat losgekauft“, so wie man zahlt, damit jemand frei wird. *Yāh* ist eine Kurzform von **YHWH**.
+(*PədāYāh* / פְּדָיָה). Der Name bedeutet „Yāh hat losgekauft“, so wie man zahlt, damit jemand frei wird. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Aus Řūmāh
 
-Pədāyāh stammt aus [[Rumah|Řūmāh]], einem Ort, den die Bibel nur hier nennt. Seine Tochter [[Zevudah|Zəvūdāh]] ist in das Haus des **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] gekommen.
+PədāYāh stammt aus [[Rumah|Řūmāh]], einem Ort, den die Bibel nur hier nennt. Seine Tochter [[Zevudah|Zəvūdāh]] ist in das Haus des **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]] gekommen.
 
-Ihr Sohn [[Yehoyaqim|Yəhōyāqīm]] herrscht elf Jahre in [[Yerushalayim|Yəřūshālayim]]. Als der Text diesen König vorstellt, nennt er seine Mutter und dann den Vater seiner Mutter (*2. Könige* 23:36). Mehr erfährt man über Pədāyāh nicht.
+Ihr Sohn [[Yehoyaqim|Yəhōyāqīm]] herrscht elf Jahre in [[Yerushalayim|Yəřūshālayim]]. Als der Text diesen König vorstellt, nennt er seine Mutter und dann den Vater seiner Mutter (*2. Könige* 23:36). Mehr erfährt man über PədāYāh nicht.
 
 ## Siehe auch
 
@@ -25,11 +25,11 @@ Die Tochter: [[Zevudah|Zəvūdāh]].
 
 Fünf weitere Personen tragen ihn.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, Hüter der Vorratskammern]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, steht links von ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, Sohn von Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, Sohn von Qōlāyāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, Vater von Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī, Hüter der Vorratskammern]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, steht links von ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, Sohn von Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, Sohn von QōlāYāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, Vater von Zəřubbāvèl]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Fünf weitere Personen tragen ihn.
 — · פְּדָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6305 gehört ihnen allen.
+
+Nature : personne

@@ -45,3 +45,5 @@ Der Mann, der aufspringt: [[L-infirme-de-Lustra|der Gelähmte von Lustra]]. Der,
 G3082 · Λύστρα
 
 Dieser Name ist uns nur aus dem Griechischen überliefert.
+
+Nature : lieu

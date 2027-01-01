@@ -13,13 +13,13 @@
 
 ## A treasury to watch over
 
-Zéthām works with his brother [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]. Both are [[Lewi|Ləwiyyim]], of the family of [[Gereshon|Géřəshōn]]. They are in charge of guarding the treasuries of the house of **YHWH** (*1 Chronicles* 26:22). That is where what people have given is stored: gold, silver, and also precious stones, which [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] receives (*1 Chronicles* 29:8). In the list of families, Zéthām is the second of the three sons of [[Livni-fils-de-Gereshon|Laʿdān]] (*1 Chronicles* 23:8).
+Zéthām works with his brother [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]]. Both are [[Lewi|Ləwiyyim]], of the family of [[Gereshon|Géřəshōn]]. They are in charge of guarding the treasuries of the house of **YHWH** (*1 Chronicles* 26:22). That is where what people have given is stored: gold, silver, and also precious stones, which [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]] receives (*1 Chronicles* 29:8). In the list of families, Zéthām is the second of the three sons of [[Livni-fils-de-Gereshon|Laʿdān]] (*1 Chronicles* 23:8).
 
 ## See also
 
 House: [[Livni-fils-de-Gereshon|Laʿdān]], the father. Laʿdān may be another name for [[Livni-fils-de-Gereshon|Livnī]].
 
-Brothers: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
+Brothers: [[Yeḥiʾel-le-gardien-du-tresor|YəḥīʾÉl]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|YōʾÉl]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Brothers: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] and [[Yoʾel-gardien
 ## Source
 
 2241 · זֵתָם
+
+Nature : personne

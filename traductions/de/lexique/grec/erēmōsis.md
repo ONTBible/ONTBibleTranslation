@@ -11,7 +11,7 @@
 
 Einen Ort veröden, ihn verwüsten: Der Name für diese Tat ist (*erēmōsis* / ἐρήμωσις). „*Wenn ihr* [[Yerushalayim|Yəřūshālayim]] *von Heeren eingeschlossen seht, dann wisst, dass seine* erēmōsis *nahe ist*“ (*Lukas* 21:20).
 
-An derselben Stelle der Rede haben *Matthäus* 24:15 und *Markus* 13:14 einen rätselhafteren Ausdruck, „*der Gräuel der* erēmōseōs“. *Matthäus* nennt [[Daniyyeʾl|Dāniyyéʾl]], und beide Erzählungen schieben ein: „*Wer das liest, soll es verstehen*“. Was es ist, erklären sie nicht.
+An derselben Stelle der Rede haben *Matthäus* 24:15 und *Markus* 13:14 einen rätselhafteren Ausdruck, „*der Gräuel der* erēmōseōs“. *Matthäus* nennt [[Daniyyeʾl|DāniyyÉʾl]], und beide Erzählungen schieben ein: „*Wer das liest, soll es verstehen*“. Was es ist, erklären sie nicht.
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, geben alle sechs verglichenen Stellen (*shāmém* / שָׁמֵם | *erēmōsis* / ἐρήμωσις) wieder. Dieses Verb bedeutet zweierlei: verwüstet sein und starr vor Entsetzen sein. ==Das Hebräische hat dasselbe Wort für die Ruine und für den, der sie ansieht.== In *Daniel* 11:31 ist der Gräuel *məshōmém*, eine Form dieses Verbs.
 

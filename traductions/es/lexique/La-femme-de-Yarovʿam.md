@@ -2,13 +2,13 @@
 
 ## Disfrázate
 
-Su marido es [[Yarovʿam|Yāřovʿām]], rey de [[Yisraʾel|Yisřāʾél]]. El hijo de ambos, [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh]], ha caído enfermo. El texto la llama «la mujer de [[Yarovʿam|Yāřovʿām]]» y no da su nombre.
+Su marido es [[Yarovʿam|Yāřovʿām]], rey de [[Yisraʾel|YisřāʾÉl]]. El hijo de ambos, [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviYYāh]], ha caído enfermo. El texto la llama «la mujer de [[Yarovʿam|Yāřovʿām]]» y no da su nombre.
 
-El rey quiere consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]], en [[Shiloh]], pero no quiere que se sepa. La envía a ella: «*Levántate, disfrázate, y que no se sepa que eres la mujer de [[Yarovʿam|Yāřovʿām]]*» (*1 Reyes* 14:2). Llevará diez panes, tortas y un tarro de miel. Ella no dice nada, y va.
+El rey quiere consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]], en [[Shiloh]], pero no quiere que se sepa. La envía a ella: «*Levántate, disfrázate, y que no se sepa que eres la mujer de [[Yarovʿam|Yāřovʿām]]*» (*1 Reyes* 14:2). Llevará diez panes, tortas y un tarro de miel. Ella no dice nada, y va.
 
 ## El ruido de sus pasos
 
-[[ʾAḥiyyah|ʾĂḥiyyāh]] es viejo y ya no ve. El disfraz no sirve de nada ante un ciego. Y **YHWH** le ha avisado de su visita.
+[[ʾAḥiyyah|ʾĂḥiYYāh]] es viejo y ya no ve. El disfraz no sirve de nada ante un ciego. Y **YHWH** le ha avisado de su visita.
 
 Él oye sus pasos en la puerta: «*Entra, mujer de [[Yarovʿam|Yāřovʿām]]. ¿Por qué te disfrazas? Tengo el encargo de decirte una cosa dura*» (*1 Reyes* 14:6). Ella no ha tenido tiempo de hacer su pregunta.
 
@@ -18,7 +18,7 @@ El rey quiere consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]], en [[Shil
 
 Luego le habla a ella: «*Y tú, levántate, ve a tu casa. Cuando tus pies entren en la ciudad, el niño morirá*» (*1 Reyes* 14:12).
 
-Añade una sola cosa dulce. Todo [[Yisraʾel|Yisřāʾél]] llorará a ese hijo, y será el único de la familia que tenga una tumba, «*porque se ha encontrado en él algo de **tōv***» (*1 Reyes* 14:13), algo justo y bueno ante **YHWH**.
+Añade una sola cosa dulce. Todo [[Yisraʾel|YisřāʾÉl]] llorará a ese hijo, y será el único de la familia que tenga una tumba, «*porque se ha encontrado en él algo de **tōv***» (*1 Reyes* 14:13), algo justo y bueno ante **YHWH**.
 
 Tiene, pues, que volver sabiendo que su regreso será la hora de la muerte. El texto no dice si caminó más despacio. «*Ella se levantó, se fue y llegó a [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Cuando cruzaba el umbral de la casa, el muchacho murió*» (*1 Reyes* 14:17).
 
@@ -31,3 +31,5 @@ Lo entierran, y todo el país lo llora (*1 Reyes* 14:18). Ella no ha pronunciado
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

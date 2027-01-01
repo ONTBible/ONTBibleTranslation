@@ -38,3 +38,5 @@
 ## Source
 
 2078 · זֶבַח
+
+Nature : personne

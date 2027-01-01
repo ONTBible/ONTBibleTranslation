@@ -1,4 +1,4 @@
-# Sallūʾ（萨勒鲁¯′），Hōdawyāh（荷¯达邬雅¯°）的孙子
+# Sallūʾ（萨勒鲁¯′），HōdawYāh（荷¯达邬雅¯°）的孙子
 
 ## 读音
 
@@ -14,7 +14,7 @@
 
 ## Binyāmin（比恩雅¯米恩）的头一个
 
-从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住满了人。名单先写 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的人，再写 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的人。第二组由 Sallūʾ（萨勒鲁¯′）开头，还写出他父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆）和祖父 [[Hodawyah-pere-de-Meshullam|Hōdawyāh]]（荷¯达邬雅¯°）的名字（*历代志上* 9:7）。
+从 [[Bavel|Bāvèl]]（巴¯苇勒）归来以后，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）重新住满了人。名单先写 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的人，再写 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的人。第二组由 Sallūʾ（萨勒鲁¯′）开头，还写出他父亲 [[Meshullam-fils-de-Hodawyah|Məshullām]]（默舒勒拉¯姆）和祖父 [[Hodawyah-pere-de-Meshullam|HōdawYāh]]（荷¯达邬雅¯°）的名字（*历代志上* 9:7）。
 
 他这个支派在城里总共有 956 人（*历代志上* 9:9）。*尼希米记* 11:7 写到 [[Binyamin|Binyāmin]]（比恩雅¯米恩）这一组，开头也是[[Salluʾ-descendant-de-Yoʿed|一个 Sallūʾ（萨勒鲁¯′）]]，大概是同一个人。
 
@@ -40,3 +40,5 @@
 — · סַלּוּא
 
 叫这个名字的不止一个人；编号 5543 是他们共用的。
+
+Nature : personne

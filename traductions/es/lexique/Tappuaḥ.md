@@ -36,3 +36,5 @@ Sus hermanos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Reqem-fils-de-Ḥevron|Ř
 — · תַּפֻּחַ
 
 El número 8599 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

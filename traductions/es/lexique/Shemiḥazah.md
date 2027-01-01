@@ -20,7 +20,7 @@ Otros lo cortan o lo entienden de otra manera, y el libro no explica este nombre
 
 ## Lo que el corpus hace con él
 
-Es ==el jefe de los **ʿīřīn**== que dejaron su guardia. La lista de los jefes lo pone a la cabeza (1 Henoc 6:7), y la orden dada a [[Mikhaʾel|Mīkhāʾél]] apunta a él el primero: ata a Shemiḥazah y a sus compañeros, que se unieron a las mujeres (10:11).
+Es ==el jefe de los **ʿīřīn**== que dejaron su guardia. La lista de los jefes lo pone a la cabeza (1 Henoc 6:7), y la orden dada a [[Mikhaʾel|MīkhāʾÉl]] apunta a él el primero: ata a Shemiḥazah y a sus compañeros, que se unieron a las mujeres (10:11).
 
 Su nombre deja oír *ḥāzāh*, y ese verbo tiene peso. Es el de la visión del **nāvīʾ**, el *ḥāzōn*, y el del **ḥozèh**.
 
@@ -51,3 +51,5 @@ Quién pronuncia sobre él: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], po
 Langue : araméen
 
 El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203). No aparece en ningún libro del texto hebreo: no tiene, pues, número.
+
+Nature : messager

@@ -28,3 +28,5 @@ Der Sklave von Filēmōn, [[Onesimos|Onēsimos]], ist bei ihm. [[Shaʾul-de-Tars
 G5371 · Φιλήμων
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Φιλήμων.
+
+Nature : personne

@@ -26,9 +26,9 @@ Fünfundachtzig **kohănīm** sterben an diesem Tag. Dann wird die ganze Stadt e
 
 ## In Sichtweite von Yəřūshālayim
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] beschreibt ein Heer, das von Norden herabzieht, Dorf um Dorf. Nov ist seine letzte Station. Von dort schwingt der Feind die Hand gegen den Berg [[Tsiyyon|Tsiyyōn]] (*Jesaja* 10:32). Wenn das wirklich die Stadt der **kohănīm** ist, lag sie also ganz in der Nähe, auf einer Anhöhe, von der man [[Yerushalayim|Yəřūshālayim]] sieht. Den Ort hat man nicht mit Sicherheit wiedergefunden.
+[[Yeshaʿyahu|YəshaʿYāhū]] beschreibt ein Heer, das von Norden herabzieht, Dorf um Dorf. Nov ist seine letzte Station. Von dort schwingt der Feind die Hand gegen den Berg [[Tsiyyon|Tsiyyōn]] (*Jesaja* 10:32). Wenn das wirklich die Stadt der **kohănīm** ist, lag sie also ganz in der Nähe, auf einer Anhöhe, von der man [[Yerushalayim|Yəřūshālayim]] sieht. Den Ort hat man nicht mit Sicherheit wiedergefunden.
 
-Nach dem Exil wohnen dort Leute aus [[Binyamin|Binyāmin]], zwischen [[ʿAnatot|ʿĂnāthōth]] und [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]] (*Nehemia* 11:32).
+Nach dem Exil wohnen dort Leute aus [[Binyamin|Binyāmin]], zwischen [[ʿAnatot|ʿĂnāthōth]] und [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəYāh]] (*Nehemia* 11:32).
 
 ## Siehe auch
 
@@ -43,3 +43,5 @@ Der, der aufnimmt: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]]. Der, d
 ## Source
 
 5011 · נֹב
+
+Nature : lieu

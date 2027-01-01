@@ -25,3 +25,5 @@ Tabbāʿōth（塔卜巴¯俄¯思）的子孙是 [[Netinim|nəthīnīm]]（讷�
 ## Source
 
 2884 · טַבָּעוֹת
+
+Nature : personne

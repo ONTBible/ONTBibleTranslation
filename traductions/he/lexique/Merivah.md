@@ -50,3 +50,5 @@
 ## Source
 
 4809 · מְרִיבָה
+
+Nature : lieu

@@ -14,7 +14,7 @@ Se está muriendo. Las mujeres que están de pie a su lado le dicen lo que se di
 
 Sin embargo habla, para poner nombre al niño: [[ʾI-Khavod|ʾĪ-Khāvōd]], «no hay **kāvōd**», o «¿dónde está la **kāvōd**?». La **kāvōd** es el peso de una presencia, lo que hace que cuente.
 
-Ella explica: «*La **kāvōd** se ha ido al exilio lejos de [[Yisraʾel|Yisřāʾél]], porque el arca de **ʾĔlohīm** ha sido tomada*» (*1 Samuel* 4:22). El narrador dice que pensaba también en su suegro y en su marido. En la última frase de ella, solo queda el arca.
+Ella explica: «*La **kāvōd** se ha ido al exilio lejos de [[Yisraʾel|YisřāʾÉl]], porque el arca de **ʾĔlohīm** ha sido tomada*» (*1 Samuel* 4:22). El narrador dice que pensaba también en su suegro y en su marido. En la última frase de ella, solo queda el arca.
 
 ## Cómo lo sabemos
 
@@ -23,3 +23,5 @@ Ella explica: «*La **kāvōd** se ha ido al exilio lejos de [[Yisraʾel|Yisřā
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

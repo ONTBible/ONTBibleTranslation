@@ -52,3 +52,5 @@ Where the meeting takes place: the valley of [[Shāwéh]].
 
 8004 · שָׁלֵם
 G4532 · Σαλήμ
+
+Nature : lieu

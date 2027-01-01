@@ -25,7 +25,7 @@ Two of these five names change a little in *1 Chronicles* 1:40. [[ʿAlwan|ʿAlw�
 
 ## Another Shōvāl
 
-The name appears again in the tribe of [[Yehudah|Yəhūdāh]]: [[Shoval-fils-de-Ḥur|Shōvāl]], son of [[Ḥur-de-Yehudah|Ḥūř]], is called father of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chronicles* 2:50). He lives in [[Yisraʾel|Yisřāʾél]], and nothing in the text connects him to the [[Ḥorim|Ḥořī]] chief.
+The name appears again in the tribe of [[Yehudah|Yəhūdāh]]: [[Shoval-fils-de-Ḥur|Shōvāl]], son of [[Ḥur-de-Yehudah|Ḥūř]], is called father of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chronicles* 2:50). He lives in [[Yisraʾel|YisřāʾÉl]], and nothing in the text connects him to the [[Ḥorim|Ḥořī]] chief.
 
 ## See also
 
@@ -53,3 +53,5 @@ One other person bears it.
 — · שׁוֹבָל
 
 Several people bear this name; the number 7732 belongs to all of them.
+
+Nature : personne

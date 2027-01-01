@@ -1,4 +1,4 @@
-# ʾĂzanyāh
+# ʾĂzanYāh
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʾĂzanyāh* / אֲזַנְיָה) means “**YHWH** has heard”. It comes from the same word as *ʾozèn*, the ear: it is to turn one's ear toward someone. Yāh, at the end, is a short form of **YHWH**.
+(*ʾĂzanYāh* / אֲזַנְיָה) means “**YHWH** has heard”. It comes from the same word as *ʾozèn*, the ear: it is to turn one's ear toward someone. Yāh, at the end, is a short form of **YHWH**.
 
 ## The father of Yéshūaʿ
 
-After the **kohănīm**, it is the [[Lewi|Ləwiyyim]] who put their seal on the people's pledge. The first is “[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]*, son of ʾĂzanyāh*” (*Nehemiah* 10:10 (10:9)).
+After the **kohănīm**, it is the [[Lewi|Ləwiyyim]] who put their seal on the people's pledge. The first is “[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]]*, son of ʾĂzanYāh*” (*Nehemiah* 10:10 (10:9)).
 
 This [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] is everywhere in the book: he explains the *tōřāh* to the crowd, he cries out to **YHWH** on the steps (*Nehemiah* 8:7 and 9:4). His father is named only here, on this official document.
 
@@ -30,3 +30,5 @@ Son: [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]].
 ## Source
 
 245 · אֲזַנְיָה
+
+Nature : personne

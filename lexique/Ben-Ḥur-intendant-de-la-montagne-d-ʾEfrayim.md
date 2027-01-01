@@ -34,3 +34,5 @@ Sa maison : [[Ḥur-pere-de-l-intendant|Ḥūř]] son père.
 — · בֶּן־חוּר
 
 Plusieurs personnes portent ce nom ; le numéro 1133 est le leur à toutes.
+
+Nature : personne

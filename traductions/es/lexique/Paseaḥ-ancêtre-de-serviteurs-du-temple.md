@@ -14,7 +14,7 @@
 
 ## Un apodo vuelto nombre de familia
 
-¿Cojeaba el antepasado? Su nombre lo hace pensar, pero ningún versículo lo cuenta. Se lo dejó a una familia de servidores del templo. En la vuelta de [[Bavel|Bāvèl]], se la cuenta después de la de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49; *Nehemías* 7:51). En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el hijo de otro [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] repara una puerta de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:6).
+¿Cojeaba el antepasado? Su nombre lo hace pensar, pero ningún versículo lo cuenta. Se lo dejó a una familia de servidores del templo. En la vuelta de [[Bavel|Bāvèl]], se la cuenta después de la de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49; *Nehemías* 7:51). En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], el hijo de otro [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] repara una puerta de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:6).
 
 ## El mismo nombre
 
@@ -34,3 +34,5 @@ Otras dos personas lo llevan.
 — · פָּסֵחַ
 
 Varias personas llevan este nombre; el número 6454 es el de todas ellas.
+
+Nature : personne · peuple

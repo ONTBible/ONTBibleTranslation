@@ -17,7 +17,7 @@ El español elige según la frase. Unas personas piden «*con mucha* paraklēsis
 
 ### El consuelo esperado
 
-En [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] es un hombre «*que esperaba la* paraklēsis de [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:25). La Septuaginta, la traducción griega de la Biblia hebrea, permite pocas comparaciones: ocho usos. La mitad corresponde a nombres hebreos de la familia de *nāḥam*, «consolar», todos en los **nəvīʾīm**.
+En [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] es un hombre «*que esperaba la* paraklēsis de [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:25). La Septuaginta, la traducción griega de la Biblia hebrea, permite pocas comparaciones: ocho usos. La mitad corresponde a nombres hebreos de la familia de *nāḥam*, «consolar», todos en los **nəvīʾīm**.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] hace de ella un título: «**ʾĔlohīm** *de toda* paraklēsis» (*2 Corintios* 1:3). Esa carta contiene por sí sola once de los veintinueve usos.
 

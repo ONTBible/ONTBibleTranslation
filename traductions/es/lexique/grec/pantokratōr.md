@@ -18,7 +18,7 @@ La Septuaginta, la traducción griega de la Biblia hebrea, la usa mucho: 136 uso
 
 ### En el Apocalipsis
 
-Nueve de los diez usos están en el *Apocalipsis*. Cuatro vivientes dicen sin descanso: «**Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *el* pantokratōr» (*Apocalipsis* 4:8). Es el grito que oyó [[Yeshaʿyahu|Yəshaʿyāhū]], donde el hebreo dice «**YHWH** *tsəvāʾōth*» (*Isaías* 6:3).
+Nueve de los diez usos están en el *Apocalipsis*. Cuatro vivientes dicen sin descanso: «**Qādōsh**, **qādōsh**, **qādōsh**, **YHWH** **ʾĔlohīm**, *el* pantokratōr» (*Apocalipsis* 4:8). Es el grito que oyó [[Yeshaʿyahu|YəshaʿYāhū]], donde el hebreo dice «**YHWH** *tsəvāʾōth*» (*Isaías* 6:3).
 
 Al final del libro, la ciudad no tiene Templo, «*porque el Señor* **ʾĔlohīm**, *el* pantokratōr, *es su Templo, y el cordero*» (*Apocalipsis* 21:22).
 

@@ -15,7 +15,7 @@
 
 Tsèlèq is one of the Thirty, [[Dawid|Dāwid]]'s elite troop, and he is “*the [[ʿAmmon|ʿAmmōnī]]*” (*2 Samuel* 23:37; *1 Chronicles* 11:39). [[ʿAmmon|ʿAmmōn]] is the neighboring people, east of the [[Yarden|Yařdén]]. [[Dawid|Dāwid]] fought a long war against it and took its capital.
 
-How did this man come to be there? The text does not explain it. He is not the only foreigner in the troop: the first list ends with [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the [[Ḥitti|Ḥittī]] (*2 Samuel* 23:39).
+How did this man come to be there? The text does not explain it. He is not the only foreigner in the troop: the first list ends with [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] the [[Ḥitti|Ḥittī]] (*2 Samuel* 23:39).
 
 ## How we know this
 
@@ -26,3 +26,5 @@ How did this man come to be there? The text does not explain it. He is not the o
 ## Source
 
 6768 · צֶלֶק
+
+Nature : personne

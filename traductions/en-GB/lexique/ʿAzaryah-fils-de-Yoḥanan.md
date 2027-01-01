@@ -1,4 +1,4 @@
-# ʿĂzařyāh, son of Yōḥānān
+# ʿĂzařYāh, son of Yōḥānān
 
 ## Pronunciation
 
@@ -10,15 +10,15 @@
 
 ## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**.
+(*ʿĂzařYāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**.
 
 ## The only one with a comment
 
-The list of the **kohănīm** lines up fathers and sons, almost without a word more. When it comes to ʿĂzařyāh, it stops: “*he is the one who was **kohén** in the house that [[Shelomoh|Shəlomoh]] had built in [[Yerushalayim|Yəřūshālayim]]*” (*1 Chronicles* 5:36 (6:10)). ==That house is the first temple.==
+The list of the **kohănīm** lines up fathers and sons, almost without a word more. When it comes to ʿĂzařYāh, it stops: “*he is the one who was **kohén** in the house that [[Shelomoh|Shəlomoh]] had built in [[Yerushalayim|Yəřūshālayim]]*” (*1 Chronicles* 5:36 (6:10)). ==That house is the first temple.==
 
 ## Him, or his grandfather?
 
-One difficulty remains. In the time of [[Shelomoh|Shəlomoh]], the **kohén** is another [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], a descendant of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Kings* 4:2). That one is [[ʿAzaryah-fils-d-ʾAḥimaʿats|the grandfather]] of this one (*1 Chronicles* 5:35-36 (6:9-10)).
+One difficulty remains. In the time of [[Shelomoh|Shəlomoh]], the **kohén** is another [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh]], a descendant of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Kings* 4:2). That one is [[ʿAzaryah-fils-d-ʾAḥimaʿats|the grandfather]] of this one (*1 Chronicles* 5:35-36 (6:9-10)).
 
 Perhaps the remark was about the grandfather, and it slipped by one line. It may also simply mean that the grandson served in this temple, once [[Shelomoh|Shəlomoh]] was dead. The text does not decide.
 
@@ -30,22 +30,22 @@ The book of *Ezra* puts him among the ancestors of [[ʿEzraʾ-fils-de-Serayah|ʿ
 
 House: [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]], the father.
 
-Son: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]].
+Son: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařYāh]].
 
 ## The same name
 
 Ten other people bear it.
 
-- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh, companion of Dāniyyéʾl]]
-- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh, son of ʾÉthān]]
-- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh, son of ʾĂḥīmaʿats]]
-- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh, son of Yéhūʾ]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh, son of Yəhōshāfāt named first]]
-- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh, son of Yəhōshāfāt named fourth]]
-- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh, son of Ḥilqiyyāhū]]
-- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh, who builds near his house]]
-- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh, who explains the tōřāh]]
-- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh, who returns with Zəřubbāvèl]]
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh, companion of DāniyyÉʾl]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařYāh, son of ʾÉthān]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařYāh, son of ʾĂḥīmaʿats]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařYāh, son of Yéhūʾ]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařYāh, son of Yəhōshāfāt named first]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařYāh, son of Yəhōshāfāt named fourth]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařYāh, son of ḤilqiYYāhū]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh, who builds near his house]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařYāh, who explains the tōřāh]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařYāh, who returns with Zəřubbāvèl]]
 
 ## How we know this
 
@@ -58,3 +58,5 @@ Ten other people bear it.
 — · עֲזַרְיָה
 
 Several people bear this name; the number 5838 belongs to all of them.
+
+Nature : personne

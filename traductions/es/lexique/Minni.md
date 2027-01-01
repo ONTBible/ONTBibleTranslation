@@ -30,3 +30,5 @@ Los otros dos reinos: [[ʾArarat|ʾĂřāřāt]] y [[ʾAshkenaz|ʾAshkənaz]]. L
 ## Source
 
 4508 · מִנִּי
+
+Nature : peuple · lieu

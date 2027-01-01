@@ -13,7 +13,7 @@
 
 ## „Keine Söhne, sondern Töchter“
 
-Shéshān stammt von [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] ab, im Stamm [[Yehudah|Yəhūdāh]]. Ein erster Satz gibt ihm ein Kind, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1. Chronik* 2:31). Ein anderer sagt genauer: „*Shéshān hatte keine Söhne, sondern Töchter*“ (*1. Chronik* 2:34). [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] ist also wohl eine Tochter.
+Shéshān stammt von [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] ab, im Stamm [[Yehudah|Yəhūdāh]]. Ein erster Satz gibt ihm ein Kind, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1. Chronik* 2:31). Ein anderer sagt genauer: „*Shéshān hatte keine Söhne, sondern Töchter*“ (*1. Chronik* 2:34). [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] ist also wohl eine Tochter.
 
 In dieser Welt gehen das Land und der Name über die Söhne weiter. Ohne Jungen droht die Familie zu verschwinden.
 
@@ -38,3 +38,5 @@ Die Tochter: [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]].
 ## Source
 
 8348 · שֵׁשָׁן
+
+Nature : personne

@@ -37,3 +37,5 @@ La que descansa allí: [[Devorah-nourrice-de-Rivqah|Dəvōřāh]]. Aquella a qui
 ## Source
 
 439 · אַלּוֹן בָּכוּת
+
+Nature : lieu

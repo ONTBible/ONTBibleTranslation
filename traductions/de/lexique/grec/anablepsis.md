@@ -10,7 +10,7 @@
 
 Geschlossene Augen öffnen sich, und das Tageslicht ist wieder da: (*anablepsis* / ἀνάβλεψις), die Rückkehr des Sehens. Das Nomen ist vom Verb *anablepō* gebildet.
 
-In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus der Rolle von [[Yeshaʿyahu|Yəshaʿyāhū]]. Der, der an dieser Stelle spricht, ist gesandt, „*den Gefangenen die Freilassung zu verkünden und den Blinden die* anablepsis“ (*Lukas* 4:18).
+In [[Natsrat|Nātsəřath]] liest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aus der Rolle von [[Yeshaʿyahu|YəshaʿYāhū]]. Der, der an dieser Stelle spricht, ist gesandt, „*den Gefangenen die Freilassung zu verkünden und den Blinden die* anablepsis“ (*Lukas* 4:18).
 
 Der hebräische Text sagt hier etwas anderes. Er spricht nicht von Blinden, sondern von gefesselten Gefangenen, denen man *pəqaḥ-qōaḥ* (פְּקַח קוֹחַ) verkündet, eine „Öffnung“ (*Jesaja* 61:1). Die Septuaginta, die alte griechische Übersetzung, hatte darin Augen gehört, die sich öffnen, und *Lukas* hat dasselbe Wort wie sie.
 

@@ -35,3 +35,5 @@ G2459 · Τίτιος
 G2459 · Ἰοῦστος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ἰοῦστος.
+
+Nature : personne

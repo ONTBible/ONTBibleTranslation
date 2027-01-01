@@ -13,7 +13,7 @@
 
 Wenn ein naher Mensch stirbt, gibt es den Schmerz, und es gibt die Trauer, die man vor aller Augen hält. (*penthos* / πένθος) meint den Schmerz, vor allem den um einen Toten. „Ein *penthos* machen“ heißt im Griechischen, öffentlich zu trauern. Die Wörterbücher bringen es mit *paskhō* zusammen, „erleiden“.
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es fast immer, an zwölf von vierzehn Stellen, für (*ʾévèl* / אֵבֶל | *penthos* / πένθος), die Trauer. Das ist die Zeit, die vergeht, bevor [[Dawid|Dāwid]] die Frau von [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] zu sich holen lässt (*2. Samuel* 11:27).
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es fast immer, an zwölf von vierzehn Stellen, für (*ʾévèl* / אֵבֶל | *penthos* / πένθος), die Trauer. Das ist die Zeit, die vergeht, bevor [[Dawid|Dāwid]] die Frau von [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] zu sich holen lässt (*2. Samuel* 11:27).
 
 ### Die keine sehen wird
 

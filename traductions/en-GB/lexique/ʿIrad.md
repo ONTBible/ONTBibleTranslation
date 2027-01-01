@@ -16,7 +16,7 @@ The ear, though, hears something. The name begins like *ʿīř* (*ʿīř* / עִ
 
 ## What we know
 
-Son of [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], grandson of [[Qayin]], father of [[Meḥouyaʾel|Məḥūyāʾél]]: it all fits in one verse (Genesis 4:18). He does not speak, he does not act, his death is not told.
+Son of [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], grandson of [[Qayin]], father of [[Meḥouyaʾel|MəḥūyāʾÉl]]: it all fits in one verse (Genesis 4:18). He does not speak, he does not act, his death is not told.
 
 He is ==a link in a chain==. The line passes through him to reach [[Lamekh-fils-de-Metoushael|Lèmèkh]], whose children will be the last ones named (Genesis 4:19-22).
 
@@ -26,7 +26,7 @@ The Greek translators write *Gaïdad*. The *g* at the beginning stands for the *
 
 ## See also
 
-His line: [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] his father, [[Meḥouyaʾel|Məḥūyāʾél]] his son, then [[Metoushaʾel|Məthūshāʾél]] and [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+His line: [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] his father, [[Meḥouyaʾel|MəḥūyāʾÉl]] his son, then [[Metoushaʾel|MəthūshāʾÉl]] and [[Lamekh-fils-de-Metoushael|Lèmèkh]].
 
 ## How we know this
 
@@ -37,3 +37,5 @@ His line: [[Qayin]], [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] his father, [[Meḥou
 ## Source
 
 5897 · עִירָד
+
+Nature : personne

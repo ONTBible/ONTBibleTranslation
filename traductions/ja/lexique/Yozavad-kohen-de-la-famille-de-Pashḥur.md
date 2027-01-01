@@ -13,7 +13,7 @@
 
 ## 二つの節、二人のYōzāvād（ヨーザーヴァーㇳ゙）
 
-Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の家の**kohén**（コヘーン）です。よその国の女性との結婚を調べた記録に、彼の名があります。六人の五番目、[[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）の次です（*エズラ記* 10:22）。
+Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の家の**kohén**（コヘーン）です。よその国の女性との結婚を調べた記録に、彼の名があります。六人の五番目、[[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）の次です（*エズラ記* 10:22）。
 
 次の節から、**kohănīm**（コハ˘ニーㇺ）を助ける[[Lewi|Léwī]]（レ゚ーウィー）の人々、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の一覧が始まります。その初めにいるのは、もう一人の[[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]]（ヨーザーヴァーㇳ゙）です（*エズラ記* 10:23）。本文は二人を、確かに別々の群れに置いています。
 
@@ -24,13 +24,13 @@ Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Pashḥur-ancêtre-d-une-fami
 - [[Yozavad-de-Gederah|Gədéřāh（ゲ˘デーラー）のYōzāvād（ヨーザーヴァーㇳ゙）]]
 - [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād（ヨーザーヴァーㇳ゙）、よその国の女性をめとったLéwī（レ゚ーウィー）]]
 - [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād（ヨーザーヴァーㇳ゙）、外の仕事を受け持つ人]]
-- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Yoʾshiyyāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
+- [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、YoʾshiYYāhū（ヨʾシッヤーフー）の時代のLəwiyyim（レ゚˘ウィッイィㇺ）の長]]
 - [[Yozavad-fils-de-Shimʿat|Yōzāvād（ヨーザーヴァーㇳ゙）、Shimʿāth（シㇺʿアーㇲ゚）の息子]]
 - [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād（ヨーザーヴァーㇳ゙）、Yéshūaʿ（イェーシューァʿ）の息子]]
 - [[Yozavad-premier-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の一人目]]
 - [[Yozavad-qui-explique-la-torah|Yōzāvād（ヨーザーヴァーㇳ゙）、tōřāh（トーラー）を説き明かす人]]
 - [[Yozavad-second-du-nom-chez-Menashsheh|Yōzāvād（ヨーザーヴァーㇳ゙）、Mənashshèh（メ˘ナッシェ）の一族でこの名の二人目]]
-- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、Ḥizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
+- [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād（ヨーザーヴァーㇳ゙）、ḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代の監督]]
 
 ## どうして分かるのか
 
@@ -44,3 +44,5 @@ Yōzāvād（ヨーザーヴァーㇳ゙）は、[[Pashḥur-ancêtre-d-une-fami
 — · יוֹזָבָד
 
 この名を持つ人は何人もいます。3107番は、その全員に共通の番号です。
+
+Nature : personne

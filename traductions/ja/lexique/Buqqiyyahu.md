@@ -1,4 +1,4 @@
-# Buqqiyyāhū（ブッʿキッヤーフー）
+# BuqqiYYāhū（ブッʿキッヤーフー）
 
 ## 発音
 
@@ -11,17 +11,17 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Buqqiyyāhū* / בֻּקִּיָּהוּ)（ブッʿキッヤーフー）は「Yāhūに試された者」という意味です。*Yāhū*は**YHWH**の短い形です。
+(*BuqqiYYāhū* / בֻּקִּיָּהוּ)（ブッʿキッヤーフー）は「Yāhūに試された者」という意味です。*Yāhū*は**YHWH**の短い形です。
 
 ## いちばん大きな一族の長子
 
-三つの一族が、[[Dawid|Dāwid]]（ダーウィㇳ゙）のために歌います。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）は四人の息子を、[[Yedutun|Yədūthūn]]（イェ˘ドゥース゚ーン）は六人を、[[Heman-le-chanteur|Hémān]]（ヘーマーン）は十四人を出します。Buqqiyyāhū（ブッʿキッヤーフー）は、その十四人の一覧の最初にいます（*歴代誌上* 25:4）。くじを引くと、最初の五つの組は、ほかの二つの一族に当たります。[[Heman-le-chanteur|Hémān]]（ヘーマーン）の一族は待ちます。初めて当たるのは六番目の組で、それがBuqqiyyāhū（ブッʿキッヤーフー）の番です（*歴代誌上* 25:13）。聖書に、この名を持つ人はほかにいません。
+三つの一族が、[[Dawid|Dāwid]]（ダーウィㇳ゙）のために歌います。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）は四人の息子を、[[Yedutun|Yədūthūn]]（イェ˘ドゥース゚ーン）は六人を、[[Heman-le-chanteur|Hémān]]（ヘーマーン）は十四人を出します。BuqqiYYāhū（ブッʿキッヤーフー）は、その十四人の一覧の最初にいます（*歴代誌上* 25:4）。くじを引くと、最初の五つの組は、ほかの二つの一族に当たります。[[Heman-le-chanteur|Hémān]]（ヘーマーン）の一族は待ちます。初めて当たるのは六番目の組で、それがBuqqiyyāhū（ブッʿキッヤーフー）の番です（*歴代誌上* 25:13）。聖書に、この名を持つ人はほかにいません。
 
 ## あわせて読む
 
 家：父[[Heman-le-chanteur|Hémān]]（ヘーマーン）。
 
-兄弟：[[Mattanyahu-fils-de-Heman|Mattanyāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
+兄弟：[[Mattanyahu-fils-de-Heman|MattanYāhū]]（マッタンヤーフー）、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）、[[Shevuʾel-fils-de-Heman|ShəvūʾÉl]]（シェ˘ヴゥーエーㇽ゚）、[[Yerimot-fils-de-Heman|Yəřīmōth]]（イェ˘リーモーㇲ゚）、[[Ḥananyah-fils-de-Heman|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Ḥanani-fils-de-Heman|Ḥănānī]]（ʿハ˘ナーニー）、[[ʾEliʾatah|ʾĔlīʾāthāh]]（エ˘リ゚ーアーサ゚ー）、[[Giddalti|Giddaltī]]（ギッダㇽ゚ティー）、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]（ロマㇺティー・ʿエゼㇽ）、[[Yoshbeqashah|Yoshbəqāshāh]]（ヨㇱベ˘ʿカーシャー）、[[Malloti|Mallōthī]]（マッロ゚ース゚ィー）、[[Hotir|Hōthīř]]（ホース゚ィーㇽ）、ほか。
 
 ## どうして分かるのか
 
@@ -31,3 +31,5 @@
 ## Source
 
 1232 · בֻּקִּיָּהוּ
+
+Nature : personne

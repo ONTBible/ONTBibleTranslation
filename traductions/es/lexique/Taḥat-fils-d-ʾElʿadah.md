@@ -42,3 +42,5 @@ Otras dos personas lo llevan.
 — · תַּחַת
 
 Varias personas llevan este nombre; el número 8480 es el de todas ellas.
+
+Nature : personne

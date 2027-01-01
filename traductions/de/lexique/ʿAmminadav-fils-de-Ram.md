@@ -47,7 +47,7 @@ Die Kinder: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] und [[Naḥshon
 Zwei weitere Personen tragen ihn.
 
 - [[ʿAmminadav-aux-chars-dans-le-Cantique|ʿAmmīnādāv, bei den Wagen im Hohelied]]
-- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, Oberhaupt der Söhne von ʿUzzīʾél]]
+- [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv, Oberhaupt der Söhne von ʿUzzīʾÉl]]
 
 ## Woher wir das wissen
 
@@ -62,3 +62,5 @@ Zwei weitere Personen tragen ihn.
 G284 · Ἀμιναδάβ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5992 gehört ihnen allen.
+
+Nature : personne

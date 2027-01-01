@@ -1,4 +1,4 @@
-# ʿAqqūv（ʿアッʿクーヴ）、ʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）の息子
+# ʿAqqūv（ʿアッʿクーヴ）、ʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）の息子
 
 ## 発音
 
@@ -16,13 +16,13 @@
 
 ## 七人兄弟の真ん中
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）には七人の息子がいます。ʿAqqūv（ʿアッʿクーヴ）は四番目、つまり真ん中です。前に三人、後に三人います（*歴代誌上* 3:24）。彼らは[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の人々で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還のずっと後の時代です。そのころ、ほかにもʿAqqūv（ʿアッʿクーヴ）という人たちが[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で務めています。[[ʿAqquv-chef-d-une-famille-de-portiers|一人]]は門番で（*歴代誌上* 9:17）、[[ʿAqquv-qui-explique-la-torah|もう一人]]は民に律法を説明します（*ネヘミヤ記* 8:7）。
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）には七人の息子がいます。ʿAqqūv（ʿアッʿクーヴ）は四番目、つまり真ん中です。前に三人、後に三人います（*歴代誌上* 3:24）。彼らは[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の人々で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還のずっと後の時代です。そのころ、ほかにもʿAqqūv（ʿアッʿクーヴ）という人たちが[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で務めています。[[ʿAqquv-chef-d-une-famille-de-portiers|一人]]は門番で（*歴代誌上* 9:17）、[[ʿAqquv-qui-explique-la-torah|もう一人]]は民に律法を説明します（*ネヘミヤ記* 8:7）。
 
 ## あわせて読む
 
-家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）。
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）。
 
-兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]（ペ˘ラ゚ーヤー）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]]（ホーダゥヤー）、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）、[[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]]（ペ˘ラ゚ーヤー）、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]（ヨーʿハーナーン）、[[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]]（デ˘ラ゚ーヤー）、[[ʿAnani|ʿĂnānī]]（ʿア˘ナーニー）。
 
 ## 同じ名の人
 
@@ -44,3 +44,5 @@
 — · עַקּוּב
 
 この名を持つ人は何人もいます。6126番は、その全員に共通の番号です。
+
+Nature : personne

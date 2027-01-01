@@ -33,3 +33,5 @@ Un Iasōn saluda a los discípulos de [[Rome|Rōmē]] al final de una carta de [
 G2394 · Ἰάσων
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Ἰάσων.
+
+Nature : personne

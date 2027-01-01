@@ -14,7 +14,7 @@
 
 ## El primogénito
 
-ʾAmnōn es el mayor de los hijos de [[Dawid|Dāwid]]. Nació en [[Ḥevron|Ḥèvřōn]], antes de que su padre reinara sobre todo [[Yisraʾel|Yisřāʾél]]. Su madre es [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], de Yizřəʿèʾl (*2 Samuel* 3:2).
+ʾAmnōn es el mayor de los hijos de [[Dawid|Dāwid]]. Nació en [[Ḥevron|Ḥèvřōn]], antes de que su padre reinara sobre todo [[Yisraʾel|YisřāʾÉl]]. Su madre es [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], de YizřəʿÈʾl (*2 Samuel* 3:2).
 
 ## Una falsa enfermedad
 
@@ -24,7 +24,7 @@ Su medio hermano [[ʾAvshalom|ʾAvshālōm]] tiene una hermana muy hermosa, [[Ta
 
 ## El crimen
 
-Él la agarra. Ella le suplica: «*No, hermano mío, no me hagas violencia. Eso no se hace en [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 13:12). Le dice que hable más bien con el **mèlèkh**. ==Él no quiere escucharla, y la viola.==
+Él la agarra. Ella le suplica: «*No, hermano mío, no me hagas violencia. Eso no se hace en [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 13:12). Le dice que hable más bien con el **mèlèkh**. ==Él no quiere escucharla, y la viola.==
 
 Inmediatamente después empieza a odiarla, con más fuerza de la que la había amado. «*Levántate, vete*», le dice (*2 Samuel* 13:15). Ella responde que echarla es todavía peor. Él llama a su sirviente, la hace arrojar fuera y manda cerrar la puerta tras ella.
 
@@ -42,7 +42,7 @@ Primero anuncian a [[Dawid|Dāwid]] que todos sus hijos han muerto. Es [[Yonadav
 
 Sus padres: [[Dawid|Dāwid]], su padre, y [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], su madre.
 
-Sus hermanos y hermanas: [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
+Sus hermanos y hermanas: [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] y [[Nefeg-fils-de-Dawid|Nèfèg]], y otros.
 
 ## El mismo nombre
 
@@ -61,3 +61,5 @@ Otra persona lo lleva.
 — · אַמְנוֹן
 
 Varias personas llevan este nombre; el número 550 es el de todas ellas.
+
+Nature : personne

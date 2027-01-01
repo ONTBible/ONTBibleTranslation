@@ -15,13 +15,13 @@
 
 ## Un nombre dado lejos de la tierra
 
-La lista de *1 Crónicas* 3 sigue la casa de [[Dawid|Dāwid]], de padre a hijo, hasta después de la caída de [[Yerushalayim|Yəřūshālayim]]. Yəhōshāmāʿ es en ella el penúltimo de seis nombres, puestos después del de [[Sheʾaltiʾel|Shəʾaltīʾél]] (*1 Crónicas* 3:18). Su padre, o su abuelo, es el rey llevado cautivo a [[Bavel|Bāvèl]]: la frase permite las dos cosas. En esa familia que lo ha perdido todo, a un niño lo llaman «**YHWH** ha oído». El versículo no dice nada más de él.
+La lista de *1 Crónicas* 3 sigue la casa de [[Dawid|Dāwid]], de padre a hijo, hasta después de la caída de [[Yerushalayim|Yəřūshālayim]]. Yəhōshāmāʿ es en ella el penúltimo de seis nombres, puestos después del de [[Sheʾaltiʾel|ShəʾaltīʾÉl]] (*1 Crónicas* 3:18). Su padre, o su abuelo, es el rey llevado cautivo a [[Bavel|Bāvèl]]: la frase permite las dos cosas. En esa familia que lo ha perdido todo, a un niño lo llaman «**YHWH** ha oído». El versículo no dice nada más de él.
 
 ## Ver también
 
-Su casa: [[Sheʾaltiʾel|Shəʾaltīʾél]], su padre.
+Su casa: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], su padre.
 
-Sus hermanos: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]] y [[Nedavyah|Nədavyāh]].
+Sus hermanos: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]] y [[Nedavyah|NədavYāh]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Sus hermanos: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]
 ## Source
 
 1953 · יְהוֹשָׁמָע
+
+Nature : personne

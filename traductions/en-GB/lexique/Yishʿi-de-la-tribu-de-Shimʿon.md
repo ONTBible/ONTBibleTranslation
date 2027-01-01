@@ -13,13 +13,13 @@
 
 ## Four sons at the head of five hundred men
 
-Five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] go to war towards the mountains of [[Seʿir|Séʿīř]]. Four brothers march in front: “[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]*, [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]], sons of Yishʿī*” (*1 Chronicles* 4:42).
+Five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] go to war towards the mountains of [[Seʿir|Séʿīř]]. Four brothers march in front: “[[Pelatyah-fils-de-Yishʿi|PəlatYāh]]*, [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]], sons of Yishʿī*” (*1 Chronicles* 4:42).
 
 Yishʿī is not said to be present. The text names him because his four sons command together. They defeat what was left of the people of [[ʿAmaleq|ʿĂmāléq]] and settle in the mountains.
 
 ## See also
 
-Children: [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]], [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]].
+Children: [[Pelatyah-fils-de-Yishʿi|PəlatYāh]], [[Neʿaryah-fils-de-Yishʿi|NəʿařYāh]], [[Refayah-fils-de-Yishʿi|ŘəfāYāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾÉl]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ Three other people bear it.
 — · יִשְׁעִי
 
 Several people bear this name; the number 3469 belongs to all of them.
+
+Nature : personne

@@ -16,11 +16,11 @@
 
 Una mujer de [[Beit-Leḥem|Béth Lèḥèm]] tiene un nombre sacado de la misma palabra: [[Naʿomi|Noʿŏmī]], la suegra de [[Rut|Řūth]]. De vuelta en su país sin marido y sin hijos, ya no quiere que la llamen así (*Rut* 1:20).
 
-ʾÈlnāʿam, por su parte, tiene dos hijos, [[Yerivay|Yəřīvay]] y [[Yoshawyah|Yōshawyāh]]. Están entre los hombres fuertes de [[Dawid|Dāwid]] (*1 Crónicas* 11:46). Por ellos ha llegado hasta nosotros el nombre del padre.
+ʾÈlnāʿam, por su parte, tiene dos hijos, [[Yerivay|Yəřīvay]] y [[Yoshawyah|YōshawYāh]]. Están entre los hombres fuertes de [[Dawid|Dāwid]] (*1 Crónicas* 11:46). Por ellos ha llegado hasta nosotros el nombre del padre.
 
 ## Ver también
 
-Sus hijos: [[Yerivay|Yəřīvay]] y [[Yoshawyah|Yōshawyāh]].
+Sus hijos: [[Yerivay|Yəřīvay]] y [[Yoshawyah|YōshawYāh]].
 
 ## Cómo lo sabemos
 
@@ -30,3 +30,5 @@ Sus hijos: [[Yerivay|Yəřīvay]] y [[Yoshawyah|Yōshawyāh]].
 ## Source
 
 493 · אֶלְנָעַם
+
+Nature : personne

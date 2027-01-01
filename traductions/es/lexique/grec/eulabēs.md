@@ -10,7 +10,7 @@
 
 El que sujeta bien lo que ha tomado no lo deja caer. La palabra (*eulabēs* / εὐλαβής) está hecha de *eu*, «bien», y de *labein*, «tomar». Sirvió para el hombre prudente, que maneja las cosas con cuidado, y después para ==el hombre que cuida lo que le debe al cielo==. «Piadoso» solo conserva el final del camino.
 
-El Nuevo Testamento la emplea cuatro veces, todas en *Lucas* y en *Hechos de los Apóstoles*. En [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] es «**tsaddīq** *y* eulabēs, *a la espera de la consolación de* [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:25). En [[Dammeseq|Dammèsèq]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] es «*un hombre* eulabēs *según la* Tōřāh» (*Hechos de los Apóstoles* 22:12).
+El Nuevo Testamento la emplea cuatro veces, todas en *Lucas* y en *Hechos de los Apóstoles*. En [[Yerushalayim|Yəřūshālayim]], [[Shimʿon-qui-attend-au-Temple|Shimʿōn]] es «**tsaddīq** *y* eulabēs, *a la espera de la consolación de* [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:25). En [[Dammeseq|Dammèsèq]], [[Ḥananyah-de-Dammaseq|ḤănanYāh]] es «*un hombre* eulabēs *según la* Tōřāh» (*Hechos de los Apóstoles* 22:12).
 
 En otros lugares, son hombres sin nombre. Cuando [[Stefanos]] muere, «*unos hombres* eulabeis *lo enterraron e hicieron por él un gran duelo*» (*Hechos de los Apóstoles* 8:2).
 

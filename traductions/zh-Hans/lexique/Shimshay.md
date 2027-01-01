@@ -32,3 +32,5 @@ Shimshay（席姆沙伊）是 *sāfəřāʾ*，文书：把事情写下来的人
 ## Source
 
 8124 · שִׁמְשַׁי
+
+Nature : personne

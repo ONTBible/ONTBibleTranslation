@@ -43,3 +43,5 @@ Children: [[Gereshom-fils-de-Mosheh|Géřəshom]] and [[ʾEliʿezer-fils-de-Mosh
 ## Source
 
 6855 · צִפֹּרָה
+
+Nature : personne

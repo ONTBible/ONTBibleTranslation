@@ -1,4 +1,4 @@
-# Ḥănamʾél
+# ḤănamʾÉl
 
 ## Pronunciation
 
@@ -10,21 +10,21 @@
 
 ## The **Shém**
 
-(*Ḥănamʾél* / חֲנַמְאֵל). We do not know what this name means. All that can be recognized in it, at the end, is the word **ʾÉl**.
+(*ḤănamʾÉl* / חֲנַמְאֵל). We do not know what this name means. All that can be recognized in it, at the end, is the word **ʾÉl**.
 
 ## A field for sale in the middle of a war
 
-The army of [[Bavel|Bāvèl]] surrounds [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|Yiřməyāhū]] is shut up in the court of the guard. **YHWH** warns him: your cousin is going to come and offer you his field.
+The army of [[Bavel|Bāvèl]] surrounds [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|YiřməYāhū]] is shut up in the court of the guard. **YHWH** warns him: your cousin is going to come and offer you his field.
 
-Ḥănamʾél does indeed arrive. He has a piece of land at [[ʿAnatot|ʿĂnāthōth]], the family's village, in the land of [[Binyamin|Binyāmin]]. When a man has to sell, his closest relative has the right to buy, so that the land stays in the family. “*Buy my field, I beg you*” (*Jeremiah* 32:8).
+ḤănamʾÉl does indeed arrive. He has a piece of land at [[ʿAnatot|ʿĂnāthōth]], the family's village, in the land of [[Binyamin|Binyāmin]]. When a man has to sell, his closest relative has the right to buy, so that the land stays in the family. “*Buy my field, I beg you*” (*Jeremiah* 32:8).
 
 ## Seventeen pieces of silver
 
-[[Yirmeyahu|Yiřməyāhū]] weighs the silver, seventeen shekels. He writes the deed, seals it and calls witnesses. Ḥănamʾél is there when he hands the deed to [[Barukh|Bāřūkh]], who must keep it in a clay jar.
+[[Yirmeyahu|YiřməYāhū]] weighs the silver, seventeen shekels. He writes the deed, seals it and calls witnesses. ḤănamʾÉl is there when he hands the deed to [[Barukh|Bāřūkh]], who must keep it in a clay jar.
 
 The purchase seems absurd: the enemy is going to take everything. That is where its meaning lies. “*Houses, fields and vineyards will again be bought in this land*” (*Jeremiah* 32:15).
 
-In verse 12, the Hebrew says “*Ḥănamʾél my uncle*”, and not “*my uncle's son*” as in verses 8 and 9. A word has perhaps dropped out in copying.
+In verse 12, the Hebrew says “*ḤănamʾÉl my uncle*”, and not “*my uncle's son*” as in verses 8 and 9. A word has perhaps dropped out in copying.
 
 ## See also
 
@@ -39,3 +39,5 @@ House: [[Shallum-oncle-de-Yirmeyahu|Shallum]], the father.
 ## Source
 
 2601 · חֲנַמְאֵל
+
+Nature : personne

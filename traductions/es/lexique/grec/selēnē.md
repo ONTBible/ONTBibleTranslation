@@ -12,7 +12,7 @@ La luna. Su nombre griego, (*selēnē* / σελήνη), es pariente de *selas*, 
 
 La Septuaginta la emplea para los dos nombres hebreos de la luna: en los pasajes comparados, diez veces *yāřéaḥ* (יָרֵחַ) y dos veces *ləvānāh*.
 
-En el Nuevo Testamento, la *selēnē* es una luz que puede faltar. «*La* selēnē *no dará su claridad*» (*Mateo* 24:29). [[Kefaʾ|Kéfāʾ]] cita a [[Yoʾel|Yōʾél]]: se convertirá en sangre, antes de que venga el día de **YHWH** (*Hechos de los Apóstoles* 2:20). La ciudad del Apocalipsis ya no la necesita: la alumbra la **Kāvōd** de **ʾĔlohīm** (*Apocalipsis* 21:23).
+En el Nuevo Testamento, la *selēnē* es una luz que puede faltar. «*La* selēnē *no dará su claridad*» (*Mateo* 24:29). [[Kefaʾ|Kéfāʾ]] cita a [[Yoʾel|YōʾÉl]]: se convertirá en sangre, antes de que venga el día de **YHWH** (*Hechos de los Apóstoles* 2:20). La ciudad del Apocalipsis ya no la necesita: la alumbra la **Kāvōd** de **ʾĔlohīm** (*Apocalipsis* 21:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le deja, sin embargo, su parte: «*una es la* **kāvōd** *del sol, otra la* **kāvōd** *de la* selēnēs» (*1 Corintios* 15:41).
 

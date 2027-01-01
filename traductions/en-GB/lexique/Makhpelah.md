@@ -21,7 +21,7 @@ The text then counts what he has bought: the field, the cave, and all the trees,
 
 ## Six people
 
-[[Sarah|Sāřāh]] is the first to be laid there. [[ʾAvraham|ʾAvřāhām]] joins her, buried by his two sons, [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:9). Then come [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] and [[Leʾah|Léʾāh]] (*Genesis* 49:31).
+[[Sarah|Sāřāh]] is the first to be laid there. [[ʾAvraham|ʾAvřāhām]] joins her, buried by his two sons, [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:9). Then come [[Yitsḥaq|Yitsḥāq]], [[Rivqah|Řivqāh]] and [[Leʾah|Léʾāh]] (*Genesis* 49:31).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dies in [[Mitsrayim|Mitsřayim]]. Before dying, he tells his sons once more where the cave is and who sleeps in it (*Genesis* 49:29-32). They bring him all the way back there (*Genesis* 50:13).
 
@@ -43,3 +43,5 @@ The seller: [[ʿEfron|ʿÈfřōn]]. The place facing it: [[Mamreʾ|Mamřéʾ]]. 
 ## Source
 
 4375 · מַכְפֵּלָה
+
+Nature : lieu

@@ -33,3 +33,5 @@
 ## Source
 
 807 · אֲשִׁימָא
+
+Nature : dieu

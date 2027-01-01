@@ -40,3 +40,5 @@
 ## Source
 
 7152 · קְרִיּוֹת
+
+Nature : lieu

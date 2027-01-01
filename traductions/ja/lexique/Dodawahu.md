@@ -14,7 +14,7 @@
 
 ## Māřéshāh（マーレーシャー）の人
 
-息子は[[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）です。[[Yisraʾel|Yisřāʾél]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]]（ア˘ʿハㇲ゙ヤーフー）と手を結んだことで、**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）を責める人です。本文はこの息子を、父と町によって紹介します。「[[Mareshah-ville-de-Yehudah|Māřéshāh]]（マーレーシャー）*の、Dodāwāhū（ドダーワーフー）の息子*」（*歴代誌下* 20:37）。
+息子は[[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]]（エ˘リ゚ーʿエゼㇽ）です。[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）の**mèlèkh**（メレ゚ッㇸ）、[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāhū]]（ア˘ʿハㇲ゙ヤーフー）と手を結んだことで、**mèlèkh**（メレ゚ッㇸ）の[[Yehoshafat|Yəhōshāfāt]]（イェ˘ホーシャーファーㇳ）を責める人です。本文はこの息子を、父と町によって紹介します。「[[Mareshah-ville-de-Yehudah|Māřéshāh]]（マーレーシャー）*の、Dodāwāhū（ドダーワーフー）の息子*」（*歴代誌下* 20:37）。
 
 [[Mareshah-ville-de-Yehudah|Māřéshāh]]（マーレーシャー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の町です。Dodāwāhū（ドダーワーフー）もそこに住んでいたのかもしれません。聖書の中で、この名を持つ人はほかにいません。
 
@@ -31,3 +31,5 @@
 ## Source
 
 1735 · דֹּדָוָהוּ
+
+Nature : personne

@@ -20,7 +20,7 @@ Man denkt dabei an die **təshūvāh**, die Umkehr zu **ʾĔlohīm**, eine Kehrt
 
 ### Geführt und beschenkt
 
-Man kommt nicht immer allein dorthin. „*Die Güte* von **ʾĔlohīm** *führt dich zur* metanoia“ (*Römer* 2:4). Anderswo wird sie [[Yisraʾel|Yisřāʾél]] gegeben (*Apostelgeschichte* 5:31).
+Man kommt nicht immer allein dorthin. „*Die Güte* von **ʾĔlohīm** *führt dich zur* metanoia“ (*Römer* 2:4). Anderswo wird sie [[Yisraʾel|YisřāʾÉl]] gegeben (*Apostelgeschichte* 5:31).
 
 ## Woher wir das wissen
 

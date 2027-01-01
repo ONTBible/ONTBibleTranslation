@@ -15,13 +15,13 @@
 
 ## El primero en ser nombrado
 
-Yəʿūsh abre la lista de los hijos de [[Reḥavʿam|Řəḥavʿām]]. Su madre es [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la primera esposa nombrada (*2 Crónicas* 11:19). Quizá es, pues, el primogénito. Sin embargo, no llegará a ser **mèlèkh**. Su padre prefiere a [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], el hijo de otra esposa, y lo pone a la cabeza de sus hermanos para que reine (*2 Crónicas* 11:22). La Biblia no dice cómo lo aceptó Yəʿūsh.
+Yəʿūsh abre la lista de los hijos de [[Reḥavʿam|Řəḥavʿām]]. Su madre es [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la primera esposa nombrada (*2 Crónicas* 11:19). Quizá es, pues, el primogénito. Sin embargo, no llegará a ser **mèlèkh**. Su padre prefiere a [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], el hijo de otra esposa, y lo pone a la cabeza de sus hermanos para que reine (*2 Crónicas* 11:22). La Biblia no dice cómo lo aceptó Yəʿūsh.
 
 ## Ver también
 
 Sus padres: [[Reḥavʿam|Řəḥavʿām]], su padre, y [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], su madre.
 
-Sus hermanos y hermanas: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Sus hermanos y hermanas: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]], [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## El mismo nombre
 
@@ -43,3 +43,5 @@ Otras cuatro personas lo llevan.
 — · יְעוּשׁ
 
 Varias personas llevan este nombre; el número 3266 es el de todas ellas.
+
+Nature : personne

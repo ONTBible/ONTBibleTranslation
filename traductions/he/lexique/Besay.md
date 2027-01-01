@@ -23,3 +23,5 @@
 ## Source
 
 1153 · בֵּסַי
+
+Nature : personne

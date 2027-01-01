@@ -15,7 +15,7 @@
 
 Pařnākh is of the tribe of [[Zevulun|Zəvūlun]]. His son [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]] is chosen as a leader for the dividing of [[Kenaʿan|Kənaʿan]], and this is how the father comes to be named, only once (*Numbers* 34:25).
 
-No one else in the Bible has this name. It may come from another language: the families of [[Yisraʾel|Yisřāʾél]] lived for a long time in [[Mitsrayim|Mitsřayim]], then in the desert. The text gives no clue.
+No one else in the Bible has this name. It may come from another language: the families of [[Yisraʾel|YisřāʾÉl]] lived for a long time in [[Mitsrayim|Mitsřayim]], then in the desert. The text gives no clue.
 
 ## See also
 
@@ -30,3 +30,5 @@ Son: [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]].
 ## Source
 
 6535 · פַּרְנָךְ
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Yizřəʿèʾl, ciudad y valle
+# YizřəʿÈʾl, ciudad y valle
 
 ## Pronunciación
 
@@ -11,35 +11,35 @@
 
 ## El **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». **ʾÉl** es un nombre de Dios.
+(*YizřəʿÈʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». **ʾÉl** es un nombre de Dios.
 
 ## Una ciudad por encima de los campos
 
-El valle de Yizřəʿèʾl es una gran llanura de buena tierra, al septentrión del país. La ciudad está en una altura, a su borde. Desde allí se ve de lejos a quien viene.
+El valle de YizřəʿÈʾl es una gran llanura de buena tierra, al septentrión del país. La ciudad está en una altura, a su borde. Desde allí se ve de lejos a quien viene.
 
 En esa llanura acampan ejércitos: [[Midyan|Midyān]] en tiempos de [[Gidʿon|Gidʿōn]] (*Jueces* 6:33), después [[Shaʾul-fils-de-Qish|Shāʾūl]], antes de su última batalla (*1 Samuel* 29:1).
 
 ## La viña
 
-[[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], tiene allí un palacio. Un día de lluvia, después de años secos, [[ʾEliyyahu|ʾÉliyyāhū]] corre delante de su carro hasta la entrada de la ciudad (*1 Reyes* 18:45-46).
+[[ʾAḥʾav|ʾAḥʾāv]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], tiene allí un palacio. Un día de lluvia, después de años secos, [[ʾEliyyahu|ʾÉliYYāhū]] corre delante de su carro hasta la entrada de la ciudad (*1 Reyes* 18:45-46).
 
 Al lado del palacio está la viña de [[Navot|Nāvōth]]. El rey la quiere. [[Navot|Nāvōth]] se niega a ceder la tierra de sus padres. La **malkāh** [[ʾIzevel|ʾĪzèvèl]], la reina, hace que lo acusen falsos testigos, y lo matan a pedradas (*1 Reyes* 21).
 
 ## El vigía en la torre
 
-Pasan los años. El hijo de [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], herido en la guerra, se cura en Yizřəʿèʾl. El vigía ve llegar una tropa. A la cabeza viene [[Yehuʾ|Yéhūʾ]], un comandante del ejército que quiere tomar el trono. El vigía lo reconoce por su manera de llevar el carro: «*conduce como un loco*» (*2 Reyes* 9:20).
+Pasan los años. El hijo de [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], herido en la guerra, se cura en YizřəʿÈʾl. El vigía ve llegar una tropa. A la cabeza viene [[Yehuʾ|Yéhūʾ]], un comandante del ejército que quiere tomar el trono. El vigía lo reconoce por su manera de llevar el carro: «*conduce como un loco*» (*2 Reyes* 9:20).
 
 ==Se encuentran en el campo de [[Navot|Nāvōth]].== Allí [[Yehuʾ|Yéhūʾ]] mata a [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] de un flechazo. Luego entra en la ciudad. A [[ʾIzevel|ʾĪzèvèl]] la arrojan por una ventana (*2 Reyes* 9:21-33). Las cabezas de setenta hijos de la casa de [[ʾAḥʾav|ʾAḥʾāv]] quedan en dos montones a la puerta (*2 Reyes* 10:7-8).
 
 ## Un nombre al revés
 
-**YHWH** dice al **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] que llame a su hijo [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]], a causa de la sangre derramada allí (*Oseas* 1:4). Más adelante, el mismo nombre vuelve a ser una promesa de siembra (*Oseas* 2:24-25 (2:22-23)).
+**YHWH** dice al **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] que llame a su hijo [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]], a causa de la sangre derramada allí (*Oseas* 1:4). Más adelante, el mismo nombre vuelve a ser una promesa de siembra (*Oseas* 2:24-25 (2:22-23)).
 
 ## Lo que se ha encontrado
 
 Unas excavaciones han sacado a la luz un recinto con torres y un foso, del tiempo de esos reyes. Al pie de la colina, unas cubas talladas en la roca hacen pensar en un lagar.
 
-## Otra Yizřəʿèʾl
+## Otra YizřəʿÈʾl
 
 Hay una ciudad del mismo nombre en las montañas de [[Yehudah|Yəhūdāh]] (*Josué* 15:56). Quizá sea la de [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], una mujer de [[Dawid|Dāwid]].
 
@@ -49,11 +49,11 @@ Su gente: [[Navot|Nāvōth]], [[ʾAḥʾav|ʾAḥʾāv]], [[ʾIzevel|ʾĪzèvèl
 
 Los que llegan allí en carro: [[Yehuʾ|Yéhūʾ]], y antes que él [[ʾAḥʾav|ʾAḥʾāv]].
 
-El niño que se cae cuando la noticia llega de Yizřəʿèʾl: [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 4:4).
+El niño que se cae cuando la noticia llega de YizřəʿÈʾl: [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 4:4).
 
 Una ciudad de la misma llanura: [[Megiddo|Məgiddō]].
 
-Las personas del mismo nombre: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, hijo de Hōshéaʿ]]; [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl de ʿÉtām]].
+Las personas del mismo nombre: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl, hijo de Hōshéaʿ]]; [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl de ʿÉtām]].
 
 ## Cómo lo sabemos
 
@@ -65,3 +65,5 @@ Las personas del mismo nombre: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl, hi
 ## Source
 
 3157 · יִזְרְעֶאל
+
+Nature : lieu

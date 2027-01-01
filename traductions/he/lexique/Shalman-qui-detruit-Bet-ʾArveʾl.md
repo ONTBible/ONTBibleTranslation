@@ -29,3 +29,5 @@
 ## Source
 
 8020 · שַׁלְמָן
+
+Nature : personne

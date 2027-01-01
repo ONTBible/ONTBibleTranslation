@@ -56,4 +56,4 @@ Otras Biblias en español escriben «el Señor», y siguen así la antigua costu
 
 136 · אֲדֹנָי
 
-Nature : mot
+Nature : nom divin

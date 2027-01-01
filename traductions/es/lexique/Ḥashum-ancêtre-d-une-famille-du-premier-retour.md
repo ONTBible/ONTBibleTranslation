@@ -25,7 +25,7 @@ Los hijos de Ḥāshum dejan [[Bavel|Bāvèl]] con la primera caravana, la de [[
 
 Otras dos personas lo llevan.
 
-- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum, jefe del pueblo bajo NəḥèmYāh]]
 - [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum, de pie a la izquierda de ʿÈzřāʾ]]
 
 ## Cómo lo sabemos
@@ -40,3 +40,5 @@ Otras dos personas lo llevan.
 — · חָשֻׁם
 
 Varias personas llevan este nombre; el número 2828 es el de todas ellas.
+
+Nature : personne

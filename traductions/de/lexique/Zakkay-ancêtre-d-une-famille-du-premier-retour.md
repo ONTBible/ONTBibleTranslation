@@ -29,3 +29,5 @@ Eine weitere Person trägt ihn.
 ## Source
 
 2140 · זַכַּי
+
+Nature : personne

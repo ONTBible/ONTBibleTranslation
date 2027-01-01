@@ -16,13 +16,13 @@
 
 ==Dort öffnen sich die **shāmayim**==.
 
-„*Ich war mitten unter den Verbannten, am Fluss Kəvāř; die* **shāmayim** *öffneten sich, und ich sah Visionen von* **ʾĔlohīm**“ (*Ezechiel* 1:1). Der **dāvāř** von **YHWH** kommt zu [[Yeḥezqeʾl|Yəḥèzqéʾl]], Sohn von [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], dem **kohén** — der Satz kann den Titel dem Vater wie dem Sohn geben —, und ==die Hand von **YHWH** war dort auf ihm== (*Ezechiel* 1:3).
+„*Ich war mitten unter den Verbannten, am Fluss Kəvāř; die* **shāmayim** *öffneten sich, und ich sah Visionen von* **ʾĔlohīm**“ (*Ezechiel* 1:1). Der **dāvāř** von **YHWH** kommt zu [[Yeḥezqeʾl|YəḥèzqÉʾl]], Sohn von [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], dem **kohén** — der Satz kann den Titel dem Vater wie dem Sohn geben —, und ==die Hand von **YHWH** war dort auf ihm== (*Ezechiel* 1:3).
 
 Man muss ermessen, wo man ist. Ein Mann aus einer Familie von **kohănīm**, ohne ein Haus, in dem er dienen kann, fern von [[Yerushalayim|Yəřūshālayim]], in einem flachen Land, am Rand eines Kanals, unter Verschleppten. ==Und dort, außerhalb des Landes, zeigt sich die **kāvōd**== — die Lebewesen mit den vier Gesichtern, die Räder, der Thron über dem Gewölbe.
 
 ### Der Ort, der zum Maß wird
 
-Nach dieser Vision verlässt Kəvāř das Buch nicht mehr. Er wird ==der Vergleichspunkt== für alles, was [[Yeḥezqeʾl|Yəḥèzqéʾl]] danach sieht. In der Ebene sieht er die **kāvōd** „*wie die* **kāvōd**, *die ich am Fluss Kəvāř gesehen hatte*“ (*Ezechiel* 3:23). In einer Vision in das Haus von [[Yerushalayim|Yəřūshālayim]] versetzt, erkennt er dort die **kəřuvīm**: „*Das ist das Lebewesen, das ich am Fluss Kəvāř gesehen hatte*“ (*Ezechiel* 10:15, 20, 22). Und als die **kāvōd** in das wieder aufgebaute Haus zurückkommt, ==ist die Vision noch immer „*wie die, die ich am Fluss Kəvāř gesehen hatte*“== (*Ezechiel* 43:3).
+Nach dieser Vision verlässt Kəvāř das Buch nicht mehr. Er wird ==der Vergleichspunkt== für alles, was [[Yeḥezqeʾl|YəḥèzqÉʾl]] danach sieht. In der Ebene sieht er die **kāvōd** „*wie die* **kāvōd**, *die ich am Fluss Kəvāř gesehen hatte*“ (*Ezechiel* 3:23). In einer Vision in das Haus von [[Yerushalayim|Yəřūshālayim]] versetzt, erkennt er dort die **kəřuvīm**: „*Das ist das Lebewesen, das ich am Fluss Kəvāř gesehen hatte*“ (*Ezechiel* 10:15, 20, 22). Und als die **kāvōd** in das wieder aufgebaute Haus zurückkommt, ==ist die Vision noch immer „*wie die, die ich am Fluss Kəvāř gesehen hatte*“== (*Ezechiel* 43:3).
 
 Der Ort des Exils ist zum Maßstab geworden: ==Man misst das Haus an dem, was man am Rand eines Kanals gesehen hat==.
 
@@ -30,11 +30,11 @@ Der Ort des Exils ist zum Maßstab geworden: ==Man misst das Haus an dem, was ma
 
 Die Verbannten leben am Kəvāř, an einer Stelle, die der Text [[Tel-ʾAviv|Tél ʾĀvīv]] nennt (*Ezechiel* 3:15). Ein *tél* ist ein Hügel aus den Trümmern einer alten Stadt; *ʾāvīv* ist im Hebräischen die noch weiche Ähre der Gerste. Oft bringt man den Namen mit einem akkadischen Ausdruck zusammen, *til abūbi*, ==„der Hügel der Sintflut“==: ein Trümmerhaufen, wie ihn die Flut zurückgelassen hätte. Die Könige von [[ʾAssur|ʾAshshūř]] verwenden ihn für die Städte, die sie dem Erdboden gleichgemacht haben. Die Verbindung ist möglich, nicht bewiesen.
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] bleibt dort ==sieben Tage, mitten unter ihnen sitzend, starr vor Entsetzen==.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] bleibt dort ==sieben Tage, mitten unter ihnen sitzend, starr vor Entsetzen==.
 
 ## Siehe auch
 
-Der dort sieht: [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Das Land: [[Bāvèl]], die [[Kasdīm]]. Was sich dort zeigt: **kāvōd**, **kəřūv**, **mèřkāvāh**.
+Der dort sieht: [[Yeḥezqeʾl|YəḥèzqÉʾl]]. Das Land: [[Bāvèl]], die [[Kasdīm]]. Was sich dort zeigt: **kāvōd**, **kəřūv**, **mèřkāvāh**.
 
 Nicht zu verwechseln: In *Kohelet* bilden dieselben Buchstaben, כְּבָר, ein Adverb — ==„schon“==. Ein anderes Wort, das nichts mit dem Fluss zu tun hat.
 
@@ -48,3 +48,5 @@ Nicht zu verwechseln: In *Kohelet* bilden dieselben Buchstaben, כְּבָר, ei
 ## Source
 
 3529 · כְּבָר
+
+Nature : lieu

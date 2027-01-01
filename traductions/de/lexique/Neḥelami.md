@@ -12,15 +12,15 @@
 
 ## Ein Wort, in dem man „Traum“ hört
 
-Es ist der Beiname von [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]], einem Verbannten in [[Bavel|Bāvèl]], der im Namen von **YHWH** spricht, ohne gesandt zu sein (*Jeremia* 29:31). Das Kapitel wiederholt ihn dreimal.
+Es ist der Beiname von [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]], einem Verbannten in [[Bavel|Bāvèl]], der im Namen von **YHWH** spricht, ohne gesandt zu sein (*Jeremia* 29:31). Das Kapitel wiederholt ihn dreimal.
 
-Nun hört ein hebräisches Ohr in diesem Wort *ḥālam*, „träumen“. Und der Brief von [[Yirmeyahu|Yiřməyāhū]], etwas weiter oben, warnte die Verbannten gerade davor: „*Hört nicht auf die Träume, die ihr träumt*“ (*Jeremia* 29:8).
+Nun hört ein hebräisches Ohr in diesem Wort *ḥālam*, „träumen“. Und der Brief von [[Yirmeyahu|YiřməYāhū]], etwas weiter oben, warnte die Verbannten gerade davor: „*Hört nicht auf die Träume, die ihr träumt*“ (*Jeremia* 29:8).
 
-Ist das ein Wortspiel, als würde man sagen „[[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]] der Träumer“? Oder ein echter Ortsname, der in Vergessenheit geraten ist? Der Text sagt es nicht.
+Ist das ein Wortspiel, als würde man sagen „[[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]] der Träumer“? Oder ein echter Ortsname, der in Vergessenheit geraten ist? Der Text sagt es nicht.
 
 ## Siehe auch
 
-Der Mann, der diesen Beinamen trägt: [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]]. Der, den er zum Schweigen bringen will: [[Yirmeyahu|Yiřməyāhū]].
+Der Mann, der diesen Beinamen trägt: [[Shemaʿyah-le-Neḥelami|ShəmaʿYāh]]. Der, den er zum Schweigen bringen will: [[Yirmeyahu|YiřməYāhū]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Der Mann, der diesen Beinamen trägt: [[Shemaʿyah-le-Neḥelami|Shəmaʿyāh]].
 ## Source
 
 5161 · נֶחֱלָמִי
+
+Nature : personne

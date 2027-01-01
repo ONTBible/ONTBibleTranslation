@@ -35,7 +35,7 @@ The word “messenger” misses something too. A messenger delivers and leaves; 
 
 ## A name, now and then
 
-Most often, the one who is sent has no name. One of them even refuses to tell his: “*why do you ask for my **shém**? It is beyond you*” (*Judges* 13:18). In the Hebrew corpus, the only ones who receive one are in *Daniel*: [[Gavriʾel|Gavřīʾél]] (8:16) and [[Mikhaʾel|Mīkhāʾél]] (10:13). A master of the Talmud, Shimʿōn ben Lāqīsh, said that these names had come up from [[Bavel|Bāvèl]] with the deportees. And one who has a name does not stop being a ==malʾākh==. The task remains, the name is added.
+Most often, the one who is sent has no name. One of them even refuses to tell his: “*why do you ask for my **shém**? It is beyond you*” (*Judges* 13:18). In the Hebrew corpus, the only ones who receive one are in *Daniel*: [[Gavriʾel|GavřīʾÉl]] (8:16) and [[Mikhaʾel|MīkhāʾÉl]] (10:13). A master of the Talmud, Shimʿōn ben Lāqīsh, said that these names had come up from [[Bavel|Bāvèl]] with the deportees. And one who has a name does not stop being a ==malʾākh==. The task remains, the name is added.
 
 ## By a spring, in the desert
 

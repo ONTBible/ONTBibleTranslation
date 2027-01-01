@@ -41,3 +41,5 @@ The tribe of the town: [[Gad-fils-de-Yaʿaqov|Gād]].
 ## Source
 
 6829 · צָפוֹן
+
+Nature : lieu

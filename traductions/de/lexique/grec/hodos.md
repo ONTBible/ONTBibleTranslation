@@ -23,7 +23,7 @@ Die Griechen kannten das Bild schon: Ein *hodos* kann bei ihnen eine Vorgehenswe
 
 ### Jemandem den Weg bereiten
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] antwortet mit den Worten von [[Yeshaʿyahu|Yəshaʿyāhū]]: „*Ich bin die Stimme dessen, der in der Wüste ruft: Macht* den hodon *von* **YHWH** *gerade*“ (*Johannes* 1:23). Im Hebräischen steht dort *dèřèkh*, dann *məsillāh*, die große Straße (*Jesaja* 40:3).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] antwortet mit den Worten von [[Yeshaʿyahu|YəshaʿYāhū]]: „*Ich bin die Stimme dessen, der in der Wüste ruft: Macht* den hodon *von* **YHWH** *gerade*“ (*Johannes* 1:23). Im Hebräischen steht dort *dèřèkh*, dann *məsillāh*, die große Straße (*Jesaja* 40:3).
 
 ### „Der Weg“
 

@@ -18,7 +18,7 @@ Philon d'Alexandrie, au premier siècle, l'entendait comme « le peuple qui lè
 
 Ce qu'on sait tient au pays. Les éclaireurs envoyés par [[Mosheh|Moshèh]] le disent en Nombres 13:29 : « [[ʿAmaleq|ʿĂmāléq]] *habite au pays du midi* ». C'est ==le Négev et le désert qui le suit==, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]].
 
-Ce sont surtout des gens de troupeaux et de coups de main. Ils montent avec leurs chameaux et leurs tentes quand les récoltes de [[Yisraʾel|Yisřāʾél]] sont mûres, et ne laissent rien derrière eux (Juges 6:3-5). Mais ils ont aussi une ville, que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] vient attaquer (1 Samuel 15:5).
+Ce sont surtout des gens de troupeaux et de coups de main. Ils montent avec leurs chameaux et leurs tentes quand les récoltes de [[Yisraʾel|YisřāʾÉl]] sont mûres, et ne laissent rien derrière eux (Juges 6:3-5). Mais ils ont aussi une ville, que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] vient attaquer (1 Samuel 15:5).
 
 ## Un nom qui vient trop tôt
 
@@ -32,7 +32,7 @@ Les anciens lecteurs l'avaient vu. Rashi, au onzième siècle, l'écrit en une l
 
 Dans la Genèse, ils ne sont qu'une étape. Mais ils habitent ==sur la route par où l'on sortira de [[Mitsrayim|Mitsřayim]]==.
 
-Quand [[Yisraʾel|Yisřāʾél]] vient de traverser la mer, ils sont les premiers à l'attaquer, à [[Refidim|Řəfīdīm]] (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
+Quand [[Yisraʾel|YisřāʾÉl]] vient de traverser la mer, ils sont les premiers à l'attaquer, à [[Refidim|Řəfīdīm]] (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
 
 ## Voir aussi
 
@@ -54,3 +54,5 @@ Ceux qui les frappent : [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], 
 6003 · עֲמָלֵקִי
 
 On lit ce nom en *Genèse* 14:7.
+
+Nature : peuple

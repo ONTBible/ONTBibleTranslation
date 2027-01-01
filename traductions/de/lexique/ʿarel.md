@@ -34,7 +34,7 @@ Aber die Bibel bleibt nicht beim Körper des Mannes stehen. Sie gebraucht das Wo
 
 Auf Deutsch sind das drei verschiedene Dinge. [[Mosheh|Moshèh]] ist dann „ungeschickt im Reden“, wie eine Bibel übersetzt. Von einem Ohr sagen wir, es sei taub, von einem Menschen, er sei verschlossen. Das Hebräische hat für alle drei ==dasselbe Wort wie für das Zeichen am Körper==.
 
-Und hier kehrt es sich um. Jeremia zählt die Nachbarvölker auf, und er schiebt das eigene dazwischen. Dann schließt er: Alle **gōyim** sind *ʿăřélīm*, und „*das ganze Haus von [[Yisraʾel|Yisřāʾél]] ist **ʿāřél** am Herzen*“ (*Jeremia* 9:25 (9:26)). ==Die das Zeichen trugen, glaubten sich drinnen.==
+Und hier kehrt es sich um. Jeremia zählt die Nachbarvölker auf, und er schiebt das eigene dazwischen. Dann schließt er: Alle **gōyim** sind *ʿăřélīm*, und „*das ganze Haus von [[Yisraʾel|YisřāʾÉl]] ist **ʿāřél** am Herzen*“ (*Jeremia* 9:25 (9:26)). ==Die das Zeichen trugen, glaubten sich drinnen.==
 
 ## Öffnen
 

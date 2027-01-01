@@ -11,7 +11,7 @@
 
 Töne, die nicht zusammenpassen: (*asumfōnos* / ἀσύμφωνος) verneint *sumfōnos*, „was zusammenklingt“, woher unsere „Sinfonie“ kommt. Später sagte man das Wort von Leuten, die sich nicht einig sind, und sogar von Leuten, die nicht dieselbe Sprache sprechen.
 
-In [[Rome|Rōmē]] hat [[Shaʾul-de-Tarsos|Shāʾūl]] von morgens bis abends vor [[Ioudaioi|Yəhūdīm]] gesprochen. Die einen lassen sich überzeugen, die anderen nicht. „*Sie waren untereinander* asumfōnoi *und gingen weg*“ (*Apostelgeschichte* 28:25), als [[Shaʾul-de-Tarsos|Shāʾūl]] noch ein einziges Wort gesagt hatte, ein Wort von [[Yeshaʿyahu|Yəshaʿyāhū]].
+In [[Rome|Rōmē]] hat [[Shaʾul-de-Tarsos|Shāʾūl]] von morgens bis abends vor [[Ioudaioi|Yəhūdīm]] gesprochen. Die einen lassen sich überzeugen, die anderen nicht. „*Sie waren untereinander* asumfōnoi *und gingen weg*“ (*Apostelgeschichte* 28:25), als [[Shaʾul-de-Tarsos|Shāʾūl]] noch ein einziges Wort gesagt hatte, ein Wort von [[Yeshaʿyahu|YəshaʿYāhū]].
 
 ## Woher wir das wissen
 

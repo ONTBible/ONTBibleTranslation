@@ -33,3 +33,5 @@ Le guerrier : [[Paʿaray|Paʿăřay]]. La grande ville voisine : [[Ḥevron|Ḥ�
 ## Source
 
 694 · אֲרַב
+
+Nature : lieu

@@ -1,4 +1,4 @@
-# Yōḥānān, hijo de Yoʾshiyyāhū
+# Yōḥānān, hijo de YoʾshiYYāhū
 
 ## Pronunciación
 
@@ -13,7 +13,7 @@
 
 ## El primogénito que no reinó
 
-Es el primer hijo de [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. La lista lo dice claramente: «*el primogénito, Yōḥānān*» (*1 Crónicas* 3:15).
+Es el primer hijo de [[Yoʾshiyyahu|YoʾshiYYāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. La lista lo dice claramente: «*el primogénito, Yōḥānān*» (*1 Crónicas* 3:15).
 
 Cuando el padre muere en la guerra, es por lo común el primogénito quien toma su lugar. Sin embargo, se hace **mèlèkh** a otro hijo, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Reyes* 23:30). Luego reinarán todavía dos de sus hermanos. De Yōḥānān, ni una palabra más.
 
@@ -21,7 +21,7 @@ Cuando el padre muere en la guerra, es por lo común el primogénito quien toma 
 
 ## Ver también
 
-Su casa: [[Yoʾshiyyahu|Yoʾshiyyāhū]], su padre.
+Su casa: [[Yoʾshiyyahu|YoʾshiYYāhū]], su padre.
 
 ## El mismo nombre
 
@@ -33,10 +33,10 @@ Otras doce personas lo llevan.
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
-- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de ZəkhařYāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]
-- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlyōʿénay]]
-- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařyāh]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlYōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařYāh]]
 - [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, octavo de los jefes de Gād]]
 - [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]]
 
@@ -52,3 +52,5 @@ Otras doce personas lo llevan.
 — · יוֹחָנָן
 
 Varias personas llevan este nombre; el número 3110 es el de todas ellas.
+
+Nature : personne

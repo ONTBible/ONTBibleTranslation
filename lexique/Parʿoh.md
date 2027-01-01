@@ -60,11 +60,11 @@ Neuf autres personnes le portent.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, au temps d'ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, au temps de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, au temps de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de Ḥizqiyyāhū]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, au temps de ḤizqiYYāhū]]
 - [[Parʿoh-celui-de-la-coupe-de-vin|Pařʿoh, celui de la coupe de vin]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de Bithyāh]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, père de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, qui jette les garçons au fleuve]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ au temps de TsidqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -75,3 +75,5 @@ Neuf autres personnes le portent.
 ## Source
 
 6547 · פַּרְעֹה
+
+Nature : personne

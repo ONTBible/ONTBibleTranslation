@@ -46,3 +46,5 @@ Die andere Partei: die [[Farisaioi|Pəřūshīm]]. Der **kohén gādōl** jener 
 ## Source
 
 G4523 · Σαδδουκαῖος
+
+Nature : peuple

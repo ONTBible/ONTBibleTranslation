@@ -13,7 +13,7 @@
 
 ## Entrado en la familia de Dāwid
 
-Yèthèř tuvo un hijo de [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], la hermana de [[Dawid|Dāwid]]: [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Crónicas* 2:17). ¿De dónde venía? Un libro lo llama [[Yishmaʿeʾl|Yishməʿéʾlī]], de la descendencia de [[Yishmaʿeʾl|Yishmāʿéʾl]]. El otro lo llama [[Yisraʾel|Yisřəʾélī]], hombre de [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 17:25). La primera respuesta parece más probable, porque no había razón para precisar la segunda.
+Yèthèř tuvo un hijo de [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], la hermana de [[Dawid|Dāwid]]: [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Crónicas* 2:17). ¿De dónde venía? Un libro lo llama [[Yishmaʿeʾl|YishməʿÉʾlī]], de la descendencia de [[Yishmaʿeʾl|YishmāʿÉʾl]]. El otro lo llama [[Yisraʾel|YisřəʾÉlī]], hombre de [[Yisraʾel|YisřāʾÉl]] (*2 Samuel* 17:25). La primera respuesta parece más probable, porque no había razón para precisar la segunda.
 
 ## El padre de un hombre asesinado
 
@@ -46,3 +46,5 @@ Otras tres personas lo llevan.
 — · יֶתֶר
 
 Varias personas llevan este nombre; el número 3500 es el de todas ellas.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂzařyāhū, hijo de ʿŌdéd
+# ʿĂzařYāhū, hijo de ʿŌdéd
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
+(*ʿĂzařYāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Al encuentro del rey
 
-El **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] acaba de vencer a un ejército inmenso. La **řūaḥ** de **ʾĔlohīm**, el soplo de Dios, viene sobre ʿĂzařyāhū (*2 Crónicas* 15:1). Él sale al encuentro del rey y le dice que **YHWH** está con ellos cuando ellos están con él. Añade: «*Si ustedes lo buscan, se dejará encontrar por ustedes*» (*2 Crónicas* 15:2). Termina con unas palabras de ánimo: que las manos de ustedes no flaqueen. [[ʾAsaʾ|ʾĀsāʾ]] lo escucha y hace quitar los ídolos del país.
+El **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] acaba de vencer a un ejército inmenso. La **řūaḥ** de **ʾĔlohīm**, el soplo de Dios, viene sobre ʿĂzařYāhū (*2 Crónicas* 15:1). Él sale al encuentro del rey y le dice que **YHWH** está con ellos cuando ellos están con él. Añade: «*Si ustedes lo buscan, se dejará encontrar por ustedes*» (*2 Crónicas* 15:2). Termina con unas palabras de ánimo: que las manos de ustedes no flaqueen. [[ʾAsaʾ|ʾĀsāʾ]] lo escucha y hace quitar los ídolos del país.
 
 ## Ver también
 
@@ -25,14 +25,14 @@ Su casa: [[ʿOded-pere-de-ʿAzaryahu|ʿŌdéd]], su padre.
 
 Otras ocho personas lo llevan.
 
-- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, hijo de Nāthān]]
-- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, hijo de Yəhallèlʾél]]
-- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū, hijo de Yəhōḥānān]]
-- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, hijo de Yəřoḥām]]
-- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, hijo de ʿŌvéd]]
-- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, kohén principal bajo ʿUzziyyāhū]]
-- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, kohén principal bajo Ḥizqiyyāhū]]
-- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, padre de Yōʾél]]
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařYāhū, hijo de Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařYāhū, hijo de YəhallèlʾÉl]]
+- [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařYāhū, hijo de Yəhōḥānān]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařYāhū, hijo de Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařYāhū, hijo de ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařYāhū, kohén principal bajo ʿUzziYYāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařYāhū, kohén principal bajo ḤizqiYYāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařYāhū, padre de YōʾÉl]]
 
 ## Cómo lo sabemos
 
@@ -45,3 +45,5 @@ Otras ocho personas lo llevan.
 — · עֲזַרְיָהוּ
 
 Varias personas llevan este nombre; el número 5838 es el de todas ellas.
+
+Nature : personne

@@ -22,7 +22,7 @@
 
 家人：父亲 [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（别拉鄂）。
 
-兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]（伍兹济¯埃勒）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]（阿尔德）、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]（纳亚˘玛¯恩）、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]（艾茨博¯恩）、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]（伍兹济¯）、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾÉl]]（伍兹济¯埃勒）、[[ʿIri|ʿĪřī]]（依¯哩¯）、[[ʾAddar|ʾAddāř]]（阿德达¯尔）、[[Geraʾ-fils-de-Belaʿ|Géřāʾ]]（盖喇¯′）、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]（阿˘维¯胡¯德）、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]（阿˘维¯舒¯娅鄂）和 [[ʾAḥoaḥ|ʾĂḥōaḥ]]（阿˘豁¯娅合）。
 
 ## 同名的人
 
@@ -32,8 +32,8 @@
 - [[Yerimot-fils-de-Dawid|Yəřīmōth（耶哩¯摩¯思），Dāwid（达¯威德）的儿子]]
 - [[Yerimot-fils-de-Heman|Yəřīmōth（耶哩¯摩¯思），Hémān（亥玛¯恩）的儿子]]
 - [[Yerimot-fils-de-Mushi|Yəřīmōth（耶哩¯摩¯思），Mūshī（穆¯席¯）的儿子]]
-- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾél（亚兹哩¯埃勒）的儿子]]
-- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），Ḥizqiyyāhū（希兹季伊雅¯胡¯）时期的监督]]
+- [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth（耶哩¯摩¯思），ʿAzřīʾÉl（亚兹哩¯埃勒）的儿子]]
+- [[Yerimot-surveillant-sous-Ḥizqiyyahu|Yəřīmōth（耶哩¯摩¯思），ḤizqiYYāhū（希兹季伊雅¯胡¯）时期的监督]]
 
 ## 我们从哪里知道
 
@@ -47,3 +47,5 @@
 — · יְרִימוֹת
 
 叫这个名字的不止一个人；编号 3406 是他们共用的。
+
+Nature : personne

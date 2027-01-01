@@ -15,7 +15,7 @@
 
 ## Una etapa en el desierto
 
-[[Yisraʾel|Yisřāʾél]] camina y acampa, camina y acampa. *Números* 33 guarda la lista de las paradas. Allí se lee: «*Partieron de [[Moserot|Moséřōth]] y acamparon en Bəné Yaʿăqān*» (*Números* 33:31). Luego se ponen otra vez en camino.
+[[Yisraʾel|YisřāʾÉl]] camina y acampa, camina y acampa. *Números* 33 guarda la lista de las paradas. Allí se lee: «*Partieron de [[Moserot|Moséřōth]] y acamparon en Bəné Yaʿăqān*» (*Números* 33:31). Luego se ponen otra vez en camino.
 
 El *Deuteronomio* da el nombre entero: Bəʾéřoth Bəné Yaʿăqān, «los pozos de los hijos de [[Yaʿaqan|Yaʿăqān]]» (*Deuteronomio* 10:6). ==Se acampaba, pues, donde un clan tenía agua.==
 
@@ -32,3 +32,5 @@ El lugar no se ha encontrado.
 ## Source
 
 1142 · בְּנֵי יַעֲקָן
+
+Nature : peuple · lieu

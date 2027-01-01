@@ -29,3 +29,5 @@ In einem Brief richtet [[Shaʾul-de-Tarsos|Shāʾūl]] den Gruß eines Loukios a
 G3066 · Λούκιος
 
 Dieser Name ist uns nur aus dem Griechischen des Neuen Testaments überliefert: Λούκιος.
+
+Nature : personne

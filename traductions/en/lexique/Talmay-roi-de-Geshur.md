@@ -42,3 +42,5 @@ One other person bears it.
 — · תַּלְמַי
 
 Several people bear this name; the number 8526 belongs to all of them.
+
+Nature : personne

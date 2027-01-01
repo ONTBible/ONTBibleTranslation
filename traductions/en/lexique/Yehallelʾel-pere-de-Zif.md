@@ -1,4 +1,4 @@
-# Yəhallèlʾél, father of Zīf
+# YəhallèlʾÉl, father of Zīf
 
 ## Pronunciation
 
@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yəhallèlʾél* / יְהַלֶּלְאֵל). The name means “he will praise **ʾÉl**”, he will sing to God. The verb is that of *halləlū Yāh*, “praise Yāh” (*Psalms* 113:1).
+(*YəhallèlʾÉl* / יְהַלֶּלְאֵל). The name means “he will praise **ʾÉl**”, he will sing to God. The verb is that of *halləlū Yāh*, “praise Yāh” (*Psalms* 113:1).
 
 ## Four sons, and no father named
 
-The line begins with him: “*and the sons of Yəhallèlʾél: [[Zif|Zīf]] and [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] and [[ʾAsarʾel|ʾĂsařʾél]]*” (*1 Chronicles* 4:16). The previous verse speaks of [[ʾElah-fils-de-Kalev|ʾÉlāh]], son of [[Kalev|Kālév]]. Yəhallèlʾél is perhaps of this house, but the link is not written. The other [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] of the Bible is from the tribe of [[Lewi|Léwī]] (*2 Chronicles* 29:12).
+The line begins with him: “*and the sons of YəhallèlʾÉl: [[Zif|Zīf]] and [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] and [[ʾAsarʾel|ʾĂsařʾÉl]]*” (*1 Chronicles* 4:16). The previous verse speaks of [[ʾElah-fils-de-Kalev|ʾÉlāh]], son of [[Kalev|Kālév]]. YəhallèlʾÉl is perhaps of this house, but the link is not written. The other [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl]] of the Bible is from the tribe of [[Lewi|Léwī]] (*2 Chronicles* 29:12).
 
 ## See also
 
@@ -23,13 +23,13 @@ His house: [[ʾElah-fils-de-Kalev|ʾÉlāh]], perhaps his father.
 
 Perhaps his brother: [[Qenaz-fils-de-ʾElah|Qənaz]].
 
-Children: [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] and [[ʾAsarʾel|ʾĂsařʾél]].
+Children: [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] and [[ʾAsarʾel|ʾĂsařʾÉl]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél, father of ʿĂzařyāhū]]
+- [[Yehallelʾel-pere-de-ʿAzaryahu|YəhallèlʾÉl, father of ʿĂzařYāhū]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · יְהַלֶּלְאֵל
 
 Several people bear this name; the number 3094 belongs to all of them.
+
+Nature : personne

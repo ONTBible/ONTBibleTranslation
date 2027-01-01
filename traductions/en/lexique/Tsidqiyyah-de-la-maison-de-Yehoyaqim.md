@@ -1,4 +1,4 @@
-# Tsidqiyyāh of the house of Yəhōyāqīm
+# TsidqiYYāh of the house of Yəhōyāqīm
 
 ## Pronunciation
 
@@ -11,25 +11,25 @@
 
 ## The **Shém**
 
-(*Tsidqiyyāh* / צִדְקִיָּה) means “**YHWH** is justice”: what is right comes from him.
+(*TsidqiYYāh* / צִדְקִיָּה) means “**YHWH** is justice”: what is right comes from him.
 
 ## “His son”, but whose?
 
-The verse is very short: “*The sons of [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|Yəkhonyāh]] his son, Tsidqiyyāh his son*” (*1 Chronicles* 3:16). The second “his” may refer to [[Yehoyaqim|Yəhōyāqīm]], or to [[Yehoyakhin|Yəkhonyāh]], which is another name for king [[Yehoyakhin|Yəhōyākhīn]].
+The verse is very short: “*The sons of [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|YəkhonYāh]] his son, TsidqiYYāh his son*” (*1 Chronicles* 3:16). The second “his” may refer to [[Yehoyaqim|Yəhōyāqīm]], or to [[Yehoyakhin|YəkhonYāh]], which is another name for king [[Yehoyakhin|Yəhōyākhīn]].
 
-The last king of [[Yehudah|Yəhūdāh]] is also called [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. One book makes him the uncle of [[Yehoyakhin|Yəhōyākhīn]] (*2 Kings* 24:17), another his brother (*2 Chronicles* 36:10). If “brother” is correct, this could be he. If not, he is a prince about whom we know nothing.
+The last king of [[Yehudah|Yəhūdāh]] is also called [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]. One book makes him the uncle of [[Yehoyakhin|Yəhōyākhīn]] (*2 Kings* 24:17), another his brother (*2 Chronicles* 36:10). If “brother” is correct, this could be he. If not, he is a prince about whom we know nothing.
 
 ## See also
 
 House: [[Yehoyakhin|Yəhōyākhīn]], the father.
 
-Brother: [[Sheʾaltiʾel|Shəʾaltīʾél]].
+Brother: [[Sheʾaltiʾel|ShəʾaltīʾÉl]].
 
 ## The same name
 
 One other person bears it.
 
-- [[Tsidqiyyah-nomme-apres-Neḥemyah|Tsidqiyyāh, named after Nəḥèmyāh]]
+- [[Tsidqiyyah-nomme-apres-Neḥemyah|TsidqiYYāh, named after NəḥèmYāh]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · צִדְקִיָּה
 
 Several people bear this name; the number 6667 belongs to all of them.
+
+Nature : personne

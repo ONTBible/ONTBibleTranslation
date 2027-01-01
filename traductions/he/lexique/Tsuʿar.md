@@ -37,3 +37,5 @@
 ## Source
 
 6686 · צוּעָר
+
+Nature : personne

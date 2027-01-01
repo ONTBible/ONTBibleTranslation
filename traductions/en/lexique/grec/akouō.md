@@ -18,7 +18,7 @@ It also covers what you learn from others. King [[Herodes-melekh-quand-naît-Yes
 
 In the Septuagint, the Greek translation of the Hebrew Bible, *akouō* almost always has the same word underneath: (*shāmaʿ* / שָׁמַע | *akouō* / ἀκούω), in 754 of the 794 uses compared. And *shāmaʿ* means “hear”, “listen”, “understand” and “obey”. ==In Hebrew, words that have truly been heard show in what you do.==
 
-At the foot of the mountain, the people answer [[Mosheh|Moshèh]]: “*we will do and we will listen*” (*Exodus* 24:7), with this verb. And when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is asked which is the first of the commandments, he begins with the same call: “Akoue, [[Yisraʾel|Yisřāʾél]]” (*Mark* 12:29). This is the *shəmaʿ* of *Deuteronomy* 6:4.
+At the foot of the mountain, the people answer [[Mosheh|Moshèh]]: “*we will do and we will listen*” (*Exodus* 24:7), with this verb. And when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is asked which is the first of the commandments, he begins with the same call: “Akoue, [[Yisraʾel|YisřāʾÉl]]” (*Mark* 12:29). This is the *shəmaʿ* of *Deuteronomy* 6:4.
 
 ### Having ears for it
 

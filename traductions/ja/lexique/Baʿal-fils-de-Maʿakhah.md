@@ -18,7 +18,7 @@
 
 ## あわせて読む
 
-家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]]（イェ˘ʿイーエーㇽ゚）。
+家：母[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）、父[[Yeʿiʾel-pere-de-Givʿon|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）。
 
 兄弟：[[Qish|Qīsh]]（ʿキーㇱ）、[[Ner-fils-de-ʾAviʾel|Néř]]（ネーㇽ）、[[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]（ʿアヴドーン）、[[Tsur-fils-de-Maʿakhah|Tsūř]]（ツゥーㇽ）、[[Nadav-fils-de-Maʿakhah|Nādāv]]（ナーダーヴ）、[[Gedor|Gədōř]]（ゲ˘ドーㇽ）、[[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]]（アʿㇵヨー）、[[Zekher|Zèkhèř]]（ゼッヘㇽ）、[[Miqlot-pere-de-Shimʾah|Miqlōth]]（ミʿㇰロ゚ーㇲ゚）。
 
@@ -26,7 +26,7 @@
 
 ほかに1人がこの名を持っています。
 
-- [[Baʿal-fils-de-Reʾayah|Baʿal（バʿアㇽ゚）、Řəʾāyāh（レ˘アーヤー）の息子]]
+- [[Baʿal-fils-de-Reʾayah|Baʿal（バʿアㇽ゚）、ŘəʾāYāh（レ˘アーヤー）の息子]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · בַּעַל
 
 この名を持つ人は何人もいます。1168番は、その全員に共通の番号です。
+
+Nature : personne

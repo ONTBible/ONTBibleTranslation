@@ -13,13 +13,13 @@
 
 ## El hijo de un vencedor
 
-Su padre es [[ʿOtniʾel|ʿOthnīʾél]]. [[Kalev|Kālév]] había prometido su hija al que tomara la ciudad de [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. [[ʿOtniʾel|ʿOthnīʾél]] la tomó, y recibió a [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] por **ʾishshāh** (*Jueces* 1:12-13). Más tarde, libró a [[Yisraʾel|Yisřāʾél]] de un rey extranjero (*Jueces* 3:9-10).
+Su padre es [[ʿOtniʾel|ʿOthnīʾÉl]]. [[Kalev|Kālév]] había prometido su hija al que tomara la ciudad de [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. [[ʿOtniʾel|ʿOthnīʾÉl]] la tomó, y recibió a [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] por **ʾishshāh** (*Jueces* 1:12-13). Más tarde, libró a [[Yisraʾel|YisřāʾÉl]] de un rey extranjero (*Jueces* 3:9-10).
 
-De Ḥăthath, el hijo, la Biblia solo conserva una palabra: «*y los hijos de [[ʿOtniʾel|ʿOthnīʾél]]: Ḥăthath*» (*1 Crónicas* 4:13). El nombre de su madre no se repite.
+De Ḥăthath, el hijo, la Biblia solo conserva una palabra: «*y los hijos de [[ʿOtniʾel|ʿOthnīʾÉl]]: Ḥăthath*» (*1 Crónicas* 4:13). El nombre de su madre no se repite.
 
 ## Ver también
 
-Su casa: [[ʿOtniʾel|ʿOthnīʾél]], su padre.
+Su casa: [[ʿOtniʾel|ʿOthnīʾÉl]], su padre.
 
 Su hermano: [[Meʿonotay|Məʿōnothay]].
 
@@ -31,3 +31,5 @@ Su hermano: [[Meʿonotay|Məʿōnothay]].
 ## Source
 
 2867 · חֲתַת
+
+Nature : personne

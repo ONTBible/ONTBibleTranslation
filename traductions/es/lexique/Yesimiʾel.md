@@ -1,4 +1,4 @@
-# Yəsīmiʾél
+# YəsīmiʾÉl
 
 ## Pronunciación
 
@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*Yəsīmiʾél* / יְשִׂימִאֵל). El nombre significa «**ʾÉl** establece», **ʾÉl** pone en su lugar. **ʾÉl** es el nombre de Dios en singular.
+(*YəsīmiʾÉl* / יְשִׂימִאֵל). El nombre significa «**ʾÉl** establece», **ʾÉl** pone en su lugar. **ʾÉl** es el nombre de Dios en singular.
 
 ## En el valle de Gədoř
 
-Yəsīmiʾél es el penúltimo de los siete jefes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] nombrados en *1 Crónicas* 4:36. Es uno de los que dejan sus tierras con sus rebaños y se instalan cerca de [[Gedor-ville-de-Yehudah|Gədoř]].
+YəsīmiʾÉl es el penúltimo de los siete jefes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] nombrados en *1 Crónicas* 4:36. Es uno de los que dejan sus tierras con sus rebaños y se instalan cerca de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 La gente que vivía allí antes que ellos era de la familia de [[Ḥam|Ḥām]], uno de los hijos de [[Noaḥ]] (*1 Crónicas* 4:40). El texto cuenta sin rodeos que fueron exterminados. Los clanes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] habitaron en su lugar, «*porque allí había pasto para su ganado menor*» (*1 Crónicas* 4:41).
 
@@ -26,3 +26,5 @@ La gente que vivía allí antes que ellos era de la familia de [[Ḥam|Ḥām]],
 ## Source
 
 3450 · יְשִׂימִאֵל
+
+Nature : personne

@@ -27,3 +27,5 @@
 ## Source
 
 301 · אֲחִישָׁר
+
+Nature : personne

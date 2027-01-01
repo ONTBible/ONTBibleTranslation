@@ -1,4 +1,4 @@
-# Yəřaḥməʾél, Sohn von Qīsh
+# YəřaḥməʾÉl, Sohn von Qīsh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yəřaḥməʾél* / יְרַחְמְאֵל) bedeutet „möge **ʾÉl** zärtlich sein“. **ʾÉl** ist der Name Gottes in der Einzahl.
+(*YəřaḥməʾÉl* / יְרַחְמְאֵל) bedeutet „möge **ʾÉl** zärtlich sein“. **ʾÉl** ist der Name Gottes in der Einzahl.
 
 ## Im Haus nebenan gab es nur Töchter
 
-Sein Vater [[Qish-fils-de-Maḥli|Qīsh]] hatte einen Bruder, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. Dieser starb ohne Söhne, er hatte nur Töchter. Die Söhne von [[Qish-fils-de-Maḥli|Qīsh]], ihre Cousins, nahmen sie zu Frauen (*1. Chronik* 23:22). Yəřaḥməʾél ist der einzige Sohn von [[Qish-fils-de-Maḥli|Qīsh]], dessen Namen man kennt. Er wird genannt, als [[Dawid|Dāwid]] die Männer aus [[Lewi|Léwī]] nach Familien einteilt und man die Reihenfolge ihres Dienstes auslost (*1. Chronik* 24:29-31).
+Sein Vater [[Qish-fils-de-Maḥli|Qīsh]] hatte einen Bruder, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. Dieser starb ohne Söhne, er hatte nur Töchter. Die Söhne von [[Qish-fils-de-Maḥli|Qīsh]], ihre Cousins, nahmen sie zu Frauen (*1. Chronik* 23:22). YəřaḥməʾÉl ist der einzige Sohn von [[Qish-fils-de-Maḥli|Qīsh]], dessen Namen man kennt. Er wird genannt, als [[Dawid|Dāwid]] die Männer aus [[Lewi|Léwī]] nach Familien einteilt und man die Reihenfolge ihres Dienstes auslost (*1. Chronik* 24:29-31).
 
 ## Siehe auch
 
@@ -25,8 +25,8 @@ Das Haus: [[Qish-fils-de-Maḥli|Qīsh]], der Vater.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél, Sohn von Ḥètsřōn]]
-- [[Yeraḥmeʾel-fils-du-melekh|Yəřaḥməʾél, Sohn des mèlèkh]]
+- [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl, Sohn von Ḥètsřōn]]
+- [[Yeraḥmeʾel-fils-du-melekh|YəřaḥməʾÉl, Sohn des mèlèkh]]
 
 ## Woher wir das wissen
 
@@ -39,3 +39,5 @@ Zwei weitere Personen tragen ihn.
 — · יְרַחְמְאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3396 gehört ihnen allen.
+
+Nature : personne

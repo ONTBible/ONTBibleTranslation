@@ -10,7 +10,7 @@
 
 La luna había desaparecido, y vuelve: es la (*noumēnia* / νουμηνία), de *neos*, «nuevo», y *mēn*, «mes». ==La palabra nombra la luna nueva y el primer día del mes.== Cuando el calendario y el cielo ya no coincidían, los griegos precisaban: «la *noumēnia* según la luna».
 
-En [[Yisraʾel|Yisřāʾél]], ese día tenía sus ofrendas y sus trompetas (*Números* 10:10). El hebreo habla ahí del comienzo de los meses; la Septuaginta, la traducción griega, pone *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*Que nadie los juzgue por la comida o la bebida, ni a propósito de una fiesta, de una* noumēnia *o de shabbats*» (*Colosenses* 2:16).
+En [[Yisraʾel|YisřāʾÉl]], ese día tenía sus ofrendas y sus trompetas (*Números* 10:10). El hebreo habla ahí del comienzo de los meses; la Septuaginta, la traducción griega, pone *noumēnia*. [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*Que nadie los juzgue por la comida o la bebida, ni a propósito de una fiesta, de una* noumēnia *o de shabbats*» (*Colosenses* 2:16).
 
 ## Cómo lo sabemos
 

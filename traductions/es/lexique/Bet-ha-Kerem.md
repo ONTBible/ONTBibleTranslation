@@ -15,9 +15,9 @@
 
 ## Un fuego en la altura
 
-[[Yirmeyahu|Yiřməyāhū]] ve venir un ejército. Grita a la gente de [[Binyamin|Binyāmin]] que huya de [[Yerushalayim|Yəřūshālayim]]: «*En [[Teqoaʿ|Təqōaʿ]], toquen el cuerno. Sobre Béth ha-Kèřèm, levanten una señal. Porque la desgracia se asoma desde el septentrión*» (*Jeremías* 6:1). ==Así que esa altura se veía de lejos.==
+[[Yirmeyahu|YiřməYāhū]] ve venir un ejército. Grita a la gente de [[Binyamin|Binyāmin]] que huya de [[Yerushalayim|Yəřūshālayim]]: «*En [[Teqoaʿ|Təqōaʿ]], toquen el cuerno. Sobre Béth ha-Kèřèm, levanten una señal. Porque la desgracia se asoma desde el septentrión*» (*Jeremías* 6:1). ==Así que esa altura se veía de lejos.==
 
-[[Yerushalayim|Yəřūshālayim]] es tomada y arrasada. Más de un siglo después, se vuelven a levantar sus muros. [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], el **sař**, el jefe, del distrito de Béth ha-Kāřèm, repara una de las puertas de [[Yerushalayim|Yəřūshālayim]], la de la Basura. Coloca las hojas, los cerrojos y las barras (*Nehemías* 3:14).
+[[Yerushalayim|Yəřūshālayim]] es tomada y arrasada. Más de un siglo después, se vuelven a levantar sus muros. [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], el **sař**, el jefe, del distrito de Béth ha-Kāřèm, repara una de las puertas de [[Yerushalayim|Yəřūshālayim]], la de la Basura. Coloca las hojas, los cerrojos y las barras (*Nehemías* 3:14).
 
 ## Dónde se encuentra
 
@@ -33,3 +33,5 @@ Se propone a menudo Ramat Rahel, una colina al mediodía de [[Yerushalayim|Yəř
 ## Source
 
 1021 · בֵּית הַכֶּרֶם
+
+Nature : lieu

@@ -18,13 +18,13 @@
 
 ## 几百年后，在城墙上
 
-[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）毁了，后来又重建起来。庆祝新城墙的那天，两支大合唱队在上面行走。第一支里有 [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]（泽桦尔雅¯°）。文本把他的祖先一个个往上数：[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（约¯纳¯撒¯恩）、[[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]]（舍玛鄂雅¯°）、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]（玛特塔恩雅¯°）、[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]（米¯桦¯雅¯°），然后是“*Zakkūř（扎克库¯尔）的儿子，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的孙子*”（*尼希米记* 12:35）。可见 Zakkūř（扎克库¯尔）家族还在为 **YHWH** 奏乐。
+[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）毁了，后来又重建起来。庆祝新城墙的那天，两支大合唱队在上面行走。第一支里有 [[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（泽桦尔雅¯°）。文本把他的祖先一个个往上数：[[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]（约¯纳¯撒¯恩）、[[Shemaʿyah-fils-de-Mattanyah|ShəmaʿYāh]]（舍玛鄂雅¯°）、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（玛特塔恩雅¯°）、[[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]]（米¯桦¯雅¯°），然后是“*Zakkūř（扎克库¯尔）的儿子，[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）的孙子*”（*尼希米记* 12:35）。可见 Zakkūř（扎克库¯尔）家族还在为 **YHWH** 奏乐。
 
 ## 另见
 
 家人：父亲 [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（阿¯萨¯夫）。
 
-兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）、[[Netanyah-fils-d-ʾAsaf|Nəthanyāh]]（讷撒恩雅¯°）和 [[ʾAsarʾelah|ʾĂsařʾélāh]]（阿˘萨尔埃拉¯°）。
+兄弟：[[Yosef-fils-d-ʾAsaf|Yōséf]]（约¯塞夫）、[[Netanyah-fils-d-ʾAsaf|NəthanYāh]]（讷撒恩雅¯°）和 [[ʾAsarʾelah|ʾĂsařʾélāh]]（阿˘萨尔埃拉¯°）。
 
 ## 同名的人
 
@@ -33,9 +33,9 @@
 - [[Zakkur-de-la-famille-de-Bigway|Bigway（比格娃伊）家族的 Zakkūř（扎克库¯尔）]]
 - [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř（扎克库¯尔），在誓约上盖印的 Léwī（莱威¯）]]
 - [[Zakkur-fils-d-ʾImri|Zakkūř（扎克库¯尔），ʾImřī（以姆哩¯）的儿子]]
-- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），Mattanyāh（玛特塔恩雅¯°）的儿子]]
-- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），Yaʿăziyyāhū（雅亚˘济伊雅¯胡¯）的儿子]]
-- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），Ḥammūʾél（海姆穆¯埃勒）的儿子]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř（扎克库¯尔），MattanYāh（玛特塔恩雅¯°）的儿子]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř（扎克库¯尔），YaʿăziYYāhū（雅亚˘济伊雅¯胡¯）的儿子]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř（扎克库¯尔），ḤammūʾÉl（海姆穆¯埃勒）的儿子]]
 - [[Zakkur-pere-de-Shammuaʿ|Zakkūř（扎克库¯尔），Shammūaʿ（沙姆穆¯娅鄂）的父亲]]
 
 ## 我们从哪里知道
@@ -50,3 +50,5 @@
 — · זַכּוּר
 
 叫这个名字的不止一个人；编号 2139 是他们共用的。
+
+Nature : personne

@@ -39,3 +39,5 @@ Otra persona lo lleva.
 — · שֹׁמֵר
 
 Varias personas llevan este nombre; el número 7763 es el de todas ellas.
+
+Nature : personne

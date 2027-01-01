@@ -14,7 +14,7 @@
 
 ## La copa que se hace pasar
 
-**YHWH** tiende a [[Yirmeyahu|Yiřməyāhū]] una copa de vino: es su ira. Todas las naciones tienen que beber de ella. Se tambalearán, a causa de la espada que viene (*Jeremías* 25:15-16).
+**YHWH** tiende a [[Yirmeyahu|YiřməYāhū]] una copa de vino: es su ira. Todas las naciones tienen que beber de ella. Se tambalearán, a causa de la espada que viene (*Jeremías* 25:15-16).
 
 [[Yerushalayim|Yəřūshālayim]] bebe la primera. Justo después viene «*Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]], sus servidores, sus **sāřīm** y todo su pueblo*» (*Jeremías* 25:19). Los **sāřīm** son sus altos responsables. El texto no da el nombre de este rey.
 
@@ -26,10 +26,10 @@ Otras ocho personas lo llevan.
 - [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh, en tiempos de ʾAvřām]]
 - [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh, en tiempos de Shəlomoh]]
 - [[Parʿoh-au-temps-de-Yosef|Pařʿoh, en tiempos de Yōséf]]
-- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de Ḥizqiyyāhū]]
-- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de Bithyāh]]
+- [[Parʿoh-au-temps-de-Ḥizqiyyahu|Pařʿoh, en tiempos de ḤizqiYYāhū]]
+- [[Parʿoh-pere-de-Bityah|Pařʿoh, padre de BithYāh]]
 - [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh, que arroja a los niños al río]]
-- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de Tsidqiyyāhū]]
+- [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh, Ḥofřaʿ en tiempos de TsidqiYYāhū]]
 
 ## Cómo lo sabemos
 
@@ -43,3 +43,5 @@ Otras ocho personas lo llevan.
 — · פַּרְעֹה
 
 Varias personas llevan este nombre; el número 6547 es el de todas ellas.
+
+Nature : personne

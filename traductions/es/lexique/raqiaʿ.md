@@ -43,7 +43,7 @@ La palabra *řāqīaʿ* no está en ese versículo. Pero se reconocen las dos re
 
 ## Por encima
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] vio un *řāqīaʿ* de cerca. Estaba extendido por encima de cuatro vivientes, «*como el resplandor de un hielo temible*» (*Ezequiel* 1:22). Y sobre ese hielo había un trono (1:26).
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] vio un *řāqīaʿ* de cerca. Estaba extendido por encima de cuatro vivientes, «*como el resplandor de un hielo temible*» (*Ezequiel* 1:22). Y sobre ese hielo había un trono (1:26).
 
 ==Lo que para nosotros es techo, para otro es suelo.==
 

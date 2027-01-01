@@ -17,7 +17,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, traduce casi siemp
 
 ### Mañana moriremos
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] retoma una frase recogida por [[Yeshaʿyahu|Yəshaʿyāhū]]: «*Comamos y bebamos, que* aurion *morimos*» (*1 Corintios* 15:32). El hebreo tiene, en efecto, *māḥāř*: la ciudad come y bebe en vez de llorar (*Isaías* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] la retoma para los que dijeran que los muertos no se levantan.
+[[Shaʾul-de-Tarsos|Shāʾūl]] retoma una frase recogida por [[Yeshaʿyahu|YəshaʿYāhū]]: «*Comamos y bebamos, que* aurion *morimos*» (*1 Corintios* 15:32). El hebreo tiene, en efecto, *māḥāř*: la ciudad come y bebe en vez de llorar (*Isaías* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] la retoma para los que dijeran que los muertos no se levantan.
 
 ### Lo que no está en nuestras manos
 

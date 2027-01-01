@@ -39,3 +39,5 @@ The one who sends the present: [[Dawid|Dāwid]]. The town it comes from: [[Tsiql
 ## Source
 
 3492 · יַתִּיר
+
+Nature : lieu

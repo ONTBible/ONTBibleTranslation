@@ -16,7 +16,7 @@
 
 Les deux cortèges ont fait le tour de [[Yerushalayim|Yəřūshālayim]] par le haut du mur, chacun de son côté. Ils se rejoignent dans la maison de Dieu. Sept **kohănīm** sont là avec des trompettes, et ʾÈlyāqīm est le premier nommé (*Néhémie* 12:41).
 
-Son nom va bien à cette journée : on fête un mur qui était à terre et qu'on a remis debout. Un [[ʾElyaqim|autre ʾÈlyāqīm]] était maître du palais au temps du roi [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Rois* 18:18).
+Son nom va bien à cette journée : on fête un mur qui était à terre et qu'on a remis debout. Un [[ʾElyaqim|autre ʾÈlyāqīm]] était maître du palais au temps du roi [[Ḥizqiyyahu|ḤizqiYYāhū]] (*2 Rois* 18:18).
 
 ## Le même nom
 
@@ -24,7 +24,7 @@ Trois autres personnes le portent.
 
 - [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm, fils d'ʾĂvīhūd]]
 - [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, fils de Meleas]]
-- [[ʾElyaqim|ʾÈlyāqīm, fils de Ḥilqiyyāhū]]
+- [[ʾElyaqim|ʾÈlyāqīm, fils de ḤilqiYYāhū]]
 
 ## D'où nous le savons
 
@@ -37,3 +37,5 @@ Trois autres personnes le portent.
 — · אֶלְיָקִים
 
 Plusieurs personnes portent ce nom ; le numéro 471 est le leur à toutes.
+
+Nature : personne

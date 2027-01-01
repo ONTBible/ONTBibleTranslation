@@ -27,3 +27,5 @@ Médād（梅达¯德）和 [[ʾEldad|ʾÈldād]]（艾勒达¯德）的名字�
 ## Source
 
 4312 · מֵידָד
+
+Nature : personne

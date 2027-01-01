@@ -13,7 +13,7 @@
 
 ## La última puerta de la vuelta
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] hace levantar de nuevo la muralla de [[Yerushalayim|Yəřūshālayim]]. El libro sigue a los equipos, tramo tras tramo, alrededor de toda la ciudad. La puerta del Mifqād viene casi al final. Frente a ella trabaja [[Malkiyyah-l-orfevre|Malkiyyāh]], del oficio de los orfebres. Repara hasta la casa de los sirvientes del Templo y de los comerciantes, y luego hasta la sala alta de la esquina (*Nehemías* 3:31).
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] hace levantar de nuevo la muralla de [[Yerushalayim|Yəřūshālayim]]. El libro sigue a los equipos, tramo tras tramo, alrededor de toda la ciudad. La puerta del Mifqād viene casi al final. Frente a ella trabaja [[Malkiyyah-l-orfevre|MalkiYYāh]], del oficio de los orfebres. Repara hasta la casa de los sirvientes del Templo y de los comerciantes, y luego hasta la sala alta de la esquina (*Nehemías* 3:31).
 
 Un tramo más, y la vuelta está completa: se llega otra vez a la Puerta de las Ovejas, de donde se había salido (*Nehemías* 3:32).
 
@@ -21,7 +21,7 @@ La puerta estaba, pues, hacia el oriente de la ciudad, cerca del Templo. No se c
 
 ## Ver también
 
-El que repara enfrente: [[Malkiyyah-l-orfevre|Malkiyyāh]]. El que dirige la obra: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+El que repara enfrente: [[Malkiyyah-l-orfevre|MalkiYYāh]]. El que dirige la obra: [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]].
 
 ## Cómo lo sabemos
 
@@ -32,3 +32,5 @@ El que repara enfrente: [[Malkiyyah-l-orfevre|Malkiyyāh]]. El que dirige la obr
 ## Source
 
 4663 · מִפְקָד
+
+Nature : lieu

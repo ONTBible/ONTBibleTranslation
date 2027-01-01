@@ -12,13 +12,13 @@
 
 (*ʿAzbūq* / עַזְבּוּק): we do not know what this name means.
 
-## The father of the other Nəḥèmyāh
+## The father of the other NəḥèmYāh
 
-The book of Nehemiah speaks a great deal of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], son of [[Ḥakhalyah|Ḥăkhalyāh]], who directs the work. Now one of the leaders who repair the wall has the same name. So that they are not confused, the verse gives his father: “[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]]*, son of ʿAzbūq*” (*Nehemiah* 3:16). ʿAzbūq is named only in this place. We know nothing of his life.
+The book of Nehemiah speaks a great deal of [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]], son of [[Ḥakhalyah|ḤăkhalYāh]], who directs the work. Now one of the leaders who repair the wall has the same name. So that they are not confused, the verse gives his father: “[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]]*, son of ʿAzbūq*” (*Nehemiah* 3:16). ʿAzbūq is named only in this place. We know nothing of his life.
 
 ## See also
 
-Son: [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]].
+Son: [[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]].
 
 ## How we know this
 
@@ -29,3 +29,5 @@ Son: [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]].
 ## Source
 
 5802 · עַזְבּוּק
+
+Nature : personne

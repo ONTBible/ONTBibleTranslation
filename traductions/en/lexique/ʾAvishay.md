@@ -20,7 +20,7 @@ They get as far as [[Shaʾul-fils-de-Qish|Shāʾūl]], who is asleep. His spear 
 
 ## Three brothers
 
-ʾĂvīshay has two brothers, [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂsāhʾél]]. At the battle of [[Givʿon|Givʿōn]], [[ʾAvner|ʾAvnéř]] kills [[ʿAsahʾel|ʿĂsāhʾél]]. ʾĂvīshay and [[Yoʾav|Yōʾāv]] pursue [[ʾAvner|ʾAvnéř]] until sunset. Later, [[Yoʾav|Yōʾāv]] draws him aside and kills him. The story lays this murder to the account of both brothers (*2 Samuel* 3:30).
+ʾĂvīshay has two brothers, [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂsāhʾÉl]]. At the battle of [[Givʿon|Givʿōn]], [[ʾAvner|ʾAvnéř]] kills [[ʿAsahʾel|ʿĂsāhʾÉl]]. ʾĂvīshay and [[Yoʾav|Yōʾāv]] pursue [[ʾAvner|ʾAvnéř]] until sunset. Later, [[Yoʾav|Yōʾāv]] draws him aside and kills him. The story lays this murder to the account of both brothers (*2 Samuel* 3:30).
 
 Against the [[ʿAmmon|ʿAmmōn]], the two men divide the army between them. Each promises to help the other if the enemy is too strong. That day, the [[ʿAmmon|ʿAmmōn]] flee before ʾĂvīshay (*2 Samuel* 10:14).
 
@@ -28,7 +28,7 @@ Against the [[ʿAmmon|ʿAmmōn]], the two men divide the army between them. Each
 
 Driven out by his son [[ʾAvshalom|ʾAvshālōm]], [[Dawid|Dāwid]] leaves [[Yerushalayim|Yəřūshālayim]]. A man of the family of [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Shimʿi-fils-de-Geraʾ|Shimʿī]], follows him, throwing stones and insults at him. ʾĂvīshay is indignant: “*Why should this dead dog curse my master, the **mèlèkh**? Let me go across, and cut off his head*” (*2 Samuel* 16:9). [[Dawid|Dāwid]] holds him back.
 
-On the return, [[Shimʿi-fils-de-Geraʾ|Shimʿī]] comes to ask forgiveness. ʾĂvīshay still wants his death. [[Dawid|Dāwid]] refuses a second time: no one will be killed today in [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 19:22-23 (19:21-22)).
+On the return, [[Shimʿi-fils-de-Geraʾ|Shimʿī]] comes to ask forgiveness. ʾĂvīshay still wants his death. [[Dawid|Dāwid]] refuses a second time: no one will be killed today in [[Yisraʾel|YisřāʾÉl]] (*2 Samuel* 19:22-23 (19:21-22)).
 
 In the battle against [[ʾAvshalom|ʾAvshālōm]], he commands a third of the army. Like the other commanders, he receives the order to spare the young man. It is [[Yoʾav|Yōʾāv]] who disobeys.
 
@@ -42,7 +42,7 @@ The list of the **gibbōřīm**, the elite fighters, keeps another exploit: he b
 
 House: [[Tseruyah|Tsəřūyāh]], the mother.
 
-Brothers: [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂsāhʾél]].
+Brothers: [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂsāhʾÉl]].
 
 ## How we know this
 
@@ -52,3 +52,5 @@ Brothers: [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂsāhʾél]].
 ## Source
 
 52 · אֲבִישַׁי
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ## Just after a gap in the text
 
-The list of the leaders of the **kohănīm** follows a simple rhythm: for such a family, such a man. Suddenly, a name is missing: “*For [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]; for [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]; for [[Maʿazyah|Mōʿadyāh]], Piltāy*” (*Nehemiah* 12:17). The leader of [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] has disappeared, probably forgotten by a copyist. Piltāy comes right after. He leads the family of [[Maʿazyah|Mōʿadyāh]], called [[Maʿazyah|Maʿadyāh]] elsewhere (*Nehemiah* 12:5).
+The list of the leaders of the **kohănīm** follows a simple rhythm: for such a family, such a man. Suddenly, a name is missing: “*For [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]; for [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]; for [[Maʿazyah|MōʿadYāh]], Piltāy*” (*Nehemiah* 12:17). The leader of [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] has disappeared, probably forgotten by a copyist. Piltāy comes right after. He leads the family of [[Maʿazyah|MōʿadYāh]], called [[Maʿazyah|MaʿadYāh]] elsewhere (*Nehemiah* 12:5).
 
 ## How we know this
 
@@ -21,3 +21,5 @@ The list of the leaders of the **kohănīm** follows a simple rhythm: for such a
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

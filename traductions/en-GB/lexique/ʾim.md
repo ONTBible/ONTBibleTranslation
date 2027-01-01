@@ -25,7 +25,7 @@ Hebrew swears in the same way, and in earnest. [[ʾAvřām]] raises his hand tow
 
 The sentence stops there. Yet everyone understands: ==“I will take nothing”==. In an oath, *ʾim* means “certainly not”.
 
-Why? It is often explained in this way: the rest is passed over in silence. *If I do this… may misfortune come upon me.* The English speaker says the curse aloud, and hardly thinks of it. The Hebrew speaker usually leaves it unsaid. Sometimes we see half of it. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] says to the young [[Shemuʾel|Shəmūʾél]]: “*May* **ʾĔlohīm** *do this to you, and more besides, ==if== you hide a word from me*” (1 Samuel 3:17). The grammarians warn, however, that the explanation is not certain.
+Why? It is often explained in this way: the rest is passed over in silence. *If I do this… may misfortune come upon me.* The English speaker says the curse aloud, and hardly thinks of it. The Hebrew speaker usually leaves it unsaid. Sometimes we see half of it. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] says to the young [[Shemuʾel|ShəmūʾÉl]]: “*May* **ʾĔlohīm** *do this to you, and more besides, ==if== you hide a word from me*” (1 Samuel 3:17). The grammarians warn, however, that the explanation is not certain.
 
 **YHWH** swears in the same way: “*==If== they enter into my rest…*” (Psalm 95:11). In other words: they will not enter it.
 

@@ -10,7 +10,7 @@ Er sagt „die Königin“. Aber die Frauen des Königs sitzen schon mit ihm am 
 
 Sie beruhigt ihn zuerst: „*Deine Gedanken sollen dich nicht erschrecken*“. Dann sagt sie ihm, was er hätte wissen müssen: „*Es gibt in deinem Königreich einen Mann, in dem die **řūaḥ** der heiligen **ʾĕlohīm** ist*“ (*Daniel* 5:11). Die **řūaḥ**, das ist der Hauch, der belebt.
 
-Der König [[Nevukhadnettsar|Nəvūkhadnètstsař]] hatte ihn an die Spitze aller seiner Gelehrten gestellt. Er erklärt die Träume und löst die schwierigen Dinge. Sie nennt seinen Namen: „*Man rufe also [[Daniyyeʾl|Dāniyyéʾl]]*“ (*Daniel* 5:12).
+Der König [[Nevukhadnettsar|Nəvūkhadnètstsař]] hatte ihn an die Spitze aller seiner Gelehrten gestellt. Er erklärt die Träume und löst die schwierigen Dinge. Sie nennt seinen Namen: „*Man rufe also [[Daniyyeʾl|DāniyyÉʾl]]*“ (*Daniel* 5:12).
 
 Der König lässt ihn kommen, und er liest die Schrift. In derselben Nacht wird [[Belshaʾtstsar|Bélshaʾtstsař]] getötet (*Daniel* 5:30). Von ihr weiß man nichts weiter.
 
@@ -21,3 +21,5 @@ Der König lässt ihn kommen, und er liest die Schrift. In derselben Nacht wird 
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

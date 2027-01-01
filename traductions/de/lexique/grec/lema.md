@@ -10,7 +10,7 @@ In der neunten Stunde ruft [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mit lauter Stimme:
 
 Die beiden Berichte, die es bewahren, übersetzen es sofort. *Matthäus* setzt *hinati*, „warum“; *Markus* setzt *eis ti*, „wozu“ (*Markus* 15:34).
 
-==Der Ruf nimmt den Anfang eines Psalms auf==: „*Mein* **ʾÉl**, *mein* **ʾÉl**, *warum hast du mich verlassen?*“ Im Hebräischen steht dort (*lāmāh* / לָמָה), gebildet aus *lə-*, „für“, und *māh*, „was“ (*Psalmen* 22:2 (22:1)). Das Verb danach, *sabakhthani*, ist aramäisch. Einige, die dabeistehen, sagen, er rufe [[ʾEliyyahu|ʾÉliyyāhū]] (*Matthäus* 27:47), denn *ēli* klingt ähnlich wie dieser **shém**.
+==Der Ruf nimmt den Anfang eines Psalms auf==: „*Mein* **ʾÉl**, *mein* **ʾÉl**, *warum hast du mich verlassen?*“ Im Hebräischen steht dort (*lāmāh* / לָמָה), gebildet aus *lə-*, „für“, und *māh*, „was“ (*Psalmen* 22:2 (22:1)). Das Verb danach, *sabakhthani*, ist aramäisch. Einige, die dabeistehen, sagen, er rufe [[ʾEliyyahu|ʾÉliYYāhū]] (*Matthäus* 27:47), denn *ēli* klingt ähnlich wie dieser **shém**.
 
 ## Woher wir das wissen
 

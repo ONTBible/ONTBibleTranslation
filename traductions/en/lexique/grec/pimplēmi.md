@@ -16,7 +16,7 @@ Out of 24 uses, 22 are in *Luke* and in *Acts of the Apostles*. And most of the 
 
 People are filled with anger (*Luke* 4:28), with fear (*Luke* 5:26), with jealousy (*Acts of the Apostles* 5:17). They are also filled with **Řūaḥ**. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] is, when she hears the greeting of [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luke* 1:41). In [[Yerushalayim|Yəřūshālayim]], “*they were all* eplēsthēsan *with* **Řūaḥ ha-Qodèsh**, *and began to speak in other languages*” (*Acts of the Apostles* 2:4).
 
-Hebrew speaks this way. **ʾĔlohīm** says of the craftsman [[Betsalʾel|Bətsalʾél]]: I have filled him with **Řūaḥ** (*Exodus* 31:3). The verb is (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). In the Septuagint, the Greek translation of the Hebrew Bible, *pimplēmi* stands for it in 40 of the 64 uses compared.
+Hebrew speaks this way. **ʾĔlohīm** says of the craftsman [[Betsalʾel|BətsalʾÉl]]: I have filled him with **Řūaḥ** (*Exodus* 31:3). The verb is (*māléʾ* / מָלֵא | *pimplēmi* / πίμπλημι). In the Septuagint, the Greek translation of the Hebrew Bible, *pimplēmi* stands for it in 40 of the 64 uses compared.
 
 ### Full days
 

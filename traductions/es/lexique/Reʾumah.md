@@ -35,3 +35,5 @@ Sus hijos: [[Tevaḥ|Tèvaḥ]], [[Gaḥam]], [[Taḥash-fils-de-Naḥor|Taḥas
 ## Source
 
 7208 · רְאוּמָה
+
+Nature : personne

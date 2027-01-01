@@ -1,4 +1,4 @@
-# Pədāyāhū
+# PədāYāhū
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*Pədāyāhū* / פְּדָיָהוּ) significa «**YHWH** ha rescatado», como se paga para que alguien quede libre.
+(*PədāYāhū* / פְּדָיָהוּ) significa «**YHWH** ha rescatado», como se paga para que alguien quede libre.
 
-## Padre de Yōʾél
+## Padre de YōʾÉl
 
-Pədāyāhū es de la tribu de [[Menashsheh|Mənashshèh]]. Su hijo [[Yoʾel-fils-de-Pedayahu|Yōʾél]] dirige la mitad de esa tribu que vive al occidente del [[Yarden|Yařdén]], en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:20). Otros hombres tienen casi el mismo nombre, en su forma corta, [[Pedayah-pere-de-Zevudah|Pədāyāh]]. Uno de ellos es el abuelo de un **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2 Reyes* 23:36). Este es el único cuyo nombre termina en *-yāhū*.
+PədāYāhū es de la tribu de [[Menashsheh|Mənashshèh]]. Su hijo [[Yoʾel-fils-de-Pedayahu|YōʾÉl]] dirige la mitad de esa tribu que vive al occidente del [[Yarden|Yařdén]], en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:20). Otros hombres tienen casi el mismo nombre, en su forma corta, [[Pedayah-pere-de-Zevudah|PədāYāh]]. Uno de ellos es el abuelo de un **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2 Reyes* 23:36). Este es el único cuyo nombre termina en *-yāhū*.
 
 ## Ver también
 
-Su hijo: [[Yoʾel-fils-de-Pedayahu|Yōʾél]].
+Su hijo: [[Yoʾel-fils-de-Pedayahu|YōʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Su hijo: [[Yoʾel-fils-de-Pedayahu|Yōʾél]].
 — · פְּדָיָהוּ
 
 Varias personas llevan este nombre; el número 6305 es el de todas ellas.
+
+Nature : personne

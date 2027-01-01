@@ -53,7 +53,7 @@ Le nom revient deux fois, bien plus tard, chez ceux qui se souviennent. *1 Chron
 
 Ce qu'il devient : [[ʾAvřāhām]].
 
-Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] son **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la [[Mitsrayim|Mitsřīth]].
+Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] sa **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la [[Mitsrayim|Mitsřīth]].
 
 Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāqāh**, la **tařdémāh**, et le **kohén** [[Malkī-Tsèdèq]].
 
@@ -68,3 +68,5 @@ Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāq�
 ## Source
 
 87 · אַבְרָם
+
+Nature : personne

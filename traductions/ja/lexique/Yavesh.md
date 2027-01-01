@@ -13,7 +13,7 @@
 
 ## 父か、町か
 
-Yāvésh（ヤーヴェーㇱ）は三回現れ、いつも同じ言い方です。「Yāvésh（ヤーヴェーㇱ）の子[[Shallum-fils-de-Yavesh|Shallūm]]（シャッル゚ーㇺ）」。この[[Shallum-fils-de-Yavesh|Shallūm]]（シャッル゚ーㇺ）は、**mèlèkh**（メレ゚ッㇸ）の[[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]]（ゼ˘ッハㇽヤー）を殺し、[[Shomron|Shoməřōn]]（ショメ˘ローン）の王座を奪います（*列王記下* 15:10）。それを保つのは一か月です。それから[[Menaḥem-fils-de-Gadi|Mənaḥém]]（メ˘ナʿヘーㇺ）が[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）から来て、今度は彼を殺します（*列王記下* 15:13-14）。
+Yāvésh（ヤーヴェーㇱ）は三回現れ、いつも同じ言い方です。「Yāvésh（ヤーヴェーㇱ）の子[[Shallum-fils-de-Yavesh|Shallūm]]（シャッル゚ーㇺ）」。この[[Shallum-fils-de-Yavesh|Shallūm]]（シャッル゚ーㇺ）は、**mèlèkh**（メレ゚ッㇸ）の[[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh]]（ゼ˘ッハㇽヤー）を殺し、[[Shomron|Shoməřōn]]（ショメ˘ローン）の王座を奪います（*列王記下* 15:10）。それを保つのは一か月です。それから[[Menaḥem-fils-de-Gadi|Mənaḥém]]（メ˘ナʿヘーㇺ）が[[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]（ティㇽツァー）から来て、今度は彼を殺します（*列王記下* 15:13-14）。
 
 ## 同じ名の町
 
@@ -34,3 +34,5 @@ Yāvésh（ヤーヴェーㇱ）は、[[Yarden|Yařdén]]（ヤㇽデーン）�
 — · יָבֵשׁ
 
 3003番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。
+
+Nature : personne · lieu

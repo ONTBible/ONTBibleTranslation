@@ -27,3 +27,5 @@ Gādī（加¯迪¯）是 [[Menaḥem-fils-de-Gadi|Mənaḥém]]（默纳黑姆�
 ## Source
 
 1424 · גָּדִי
+
+Nature : personne

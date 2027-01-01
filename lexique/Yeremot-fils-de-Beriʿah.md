@@ -22,7 +22,7 @@ Les autres Yəřémōth de la Bible sont plus tardifs. Ce sont trois hommes mari
 
 Sa maison : [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] son père.
 
-Ses frères : [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]], [[Yishpah|Yishpāh]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+Ses frères : [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Zevadyah-fils-de-Beriʿah|ZəvadYāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Mikhaʾel-fils-de-Beriʿah|MīkhāʾÉl]], [[Yishpah|Yishpāh]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
 
 ## Le même nom
 
@@ -45,3 +45,5 @@ Quatre autres personnes le portent.
 — · יְרֵמוֹת
 
 Plusieurs personnes portent ce nom ; le numéro 3406 est le leur à toutes.
+
+Nature : personne

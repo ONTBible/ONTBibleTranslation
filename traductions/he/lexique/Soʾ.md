@@ -25,3 +25,5 @@
 ## Source
 
 5471 · סוֹא
+
+Nature : personne

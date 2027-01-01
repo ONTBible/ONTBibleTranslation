@@ -43,3 +43,5 @@ Otra persona lo lleva.
 — · אַחְלָי
 
 Varias personas llevan este nombre; el número 304 es el de todas ellas.
+
+Nature : personne

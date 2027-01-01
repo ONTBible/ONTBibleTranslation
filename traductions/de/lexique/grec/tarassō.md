@@ -15,7 +15,7 @@ Ein Gott des Meeres wühlt die Fluten auf, ein Pflug wendet die Erde, man rührt
 
 ### Eine Stadt, eine Versammlung
 
-Auch Menschen wühlt man auf. Bei der Nachricht von einem neugeborenen König „etarakhthē [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]*, und ganz* [[Yerushalayim|Yəřūshālayim]] *mit ihm*“ (*Matthäus* 2:3). Die Angst ist nicht weit: Als [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] erschrickt, überfällt sie ihn im selben Satz (*Lukas* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet das Verb für die, die die Galater mit einer anderen Botschaft durcheinanderbringen (*Galater* 1:7).
+Auch Menschen wühlt man auf. Bei der Nachricht von einem neugeborenen König „etarakhthē [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]*, und ganz* [[Yerushalayim|Yəřūshālayim]] *mit ihm*“ (*Matthäus* 2:3). Die Angst ist nicht weit: Als [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] erschrickt, überfällt sie ihn im selben Satz (*Lukas* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] verwendet das Verb für die, die die Galater mit einer anderen Botschaft durcheinanderbringen (*Galater* 1:7).
 
 ### Im Inneren
 

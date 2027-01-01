@@ -1,4 +1,4 @@
-# Maʿăséyāhū, joueur de harpe sous Dāwid
+# MaʿăséYāhū, joueur de harpe sous Dāwid
 
 ## Prononciation
 
@@ -11,21 +11,21 @@
 
 ## Le **Shém**
 
-(*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
+(*MaʿăséYāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Pour un seul jour ?
 
-Maʿăséyāhū est un [[Lewi|Léwī]] choisi pour la musique quand [[Dawid|Dāwid]] fait venir le coffre de **YHWH** (*1 Chroniques* 15:18). Il joue de la harpe avec sept autres, à côté de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chroniques* 15:20). Puis le coffre arrive, et [[Dawid|Dāwid]] nomme ceux qui joueront désormais devant lui. Les autres joueurs de harpe y sont presque tous. Maʿăséyāhū et [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] n'y sont pas (*1 Chroniques* 16:5). La raison n'est pas donnée.
+MaʿăséYāhū est un [[Lewi|Léwī]] choisi pour la musique quand [[Dawid|Dāwid]] fait venir le coffre de **YHWH** (*1 Chroniques* 15:18). Il joue de la harpe avec sept autres, à côté de [[Benayahu-musicien-devant-le-coffre|BənāYāhū]] (*1 Chroniques* 15:20). Puis le coffre arrive, et [[Dawid|Dāwid]] nomme ceux qui joueront désormais devant lui. Les autres joueurs de harpe y sont presque tous. MaʿăséYāhū et [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] n'y sont pas (*1 Chroniques* 16:5). La raison n'est pas donnée.
 
 ## Le même nom
 
 Cinq autres personnes le portent.
 
-- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū, chef de la ville de Yəřūshālayim]]
-- [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū, fils d'ʾĀḥāz]]
-- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū, fils de Shallum le gardien du seuil]]
-- [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū, fils de ʿĂdāyāhū]]
-- [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū, officier de ʿUzziyyāhū]]
+- [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|MaʿăséYāhū, chef de la ville de Yəřūshālayim]]
+- [[Maʿaseyahu-fils-d-ʾAḥaz|MaʿăséYāhū, fils d'ʾĀḥāz]]
+- [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|MaʿăséYāhū, fils de Shallum le gardien du seuil]]
+- [[Maʿaseyahu-fils-de-ʿAdayahu|MaʿăséYāhū, fils de ʿĂdāYāhū]]
+- [[Maʿaseyahu-officier-de-ʿUzziyyahu|MaʿăséYāhū, officier de ʿUzziYYāhū]]
 
 ## D'où nous le savons
 
@@ -38,3 +38,5 @@ Cinq autres personnes le portent.
 — · מַעֲשֵׂיָהוּ
 
 Plusieurs personnes portent ce nom ; le numéro 4641 est le leur à toutes.
+
+Nature : personne

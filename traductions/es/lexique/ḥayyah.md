@@ -36,7 +36,7 @@ Después de las aguas, vuelven a aparecer. La **Bəřīth** no se levanta solo c
 
 ## Los vivientes del río
 
-Junto a un río extranjero, [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve cuatro figuras de cuatro rostros. No sabe cómo llamarlas, y escribe solo eso: cuatro *ḥayyōth*, cuatro ==vivientes== (Ezequiel 1:5). La Reina-Valera pone «cuatro animales». El nombre llegará más tarde, ante el Templo: «*y supe que eran **kəřūvīm***» (Ezequiel 10:20). Primero vio que vivían. Después entendió lo que eran.
+Junto a un río extranjero, [[Yeḥezqeʾl|YəḥèzqÉʾl]] ve cuatro figuras de cuatro rostros. No sabe cómo llamarlas, y escribe solo eso: cuatro *ḥayyōth*, cuatro ==vivientes== (Ezequiel 1:5). La Reina-Valera pone «cuatro animales». El nombre llegará más tarde, ante el Templo: «*y supe que eran **kəřūvīm***» (Ezequiel 10:20). Primero vio que vivían. Después entendió lo que eran.
 
 ## Cómo lo sabemos
 
@@ -48,11 +48,11 @@ Junto a un río extranjero, [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve cuatro figuras d
 
 ## Formes
 
-ḥayyah · ḥayyim · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
+ḥayyah · ḥayyat ha-sadeh · ʿetz ha-ḥayyim · ruaḥ ḥayyim · ʿéts ha-ḥayyīm
 
 ## Source
 
-2416 a · חַיָּה
+2416 c · חַיָּה
 
 Nature : mot
 Thème : bêtes et plantes

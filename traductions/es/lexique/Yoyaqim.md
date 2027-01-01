@@ -17,9 +17,9 @@
 
 ## Un tiempo que lleva su nombre
 
-Y sin embargo, toda una lista se fecha por él. «*En los días de Yōyāqīm*», cada familia de **kohănīm** tiene un nuevo jefe, y el libro los nombra uno tras otro (*Nehemías* 12:12). [[Merayah|Məřāyāh]] y [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] son los primeros. Los padres habían vuelto de [[Bavel|Bāvèl]], y ahora son los hijos los que sirven.
+Y sin embargo, toda una lista se fecha por él. «*En los días de Yōyāqīm*», cada familia de **kohănīm** tiene un nuevo jefe, y el libro los nombra uno tras otro (*Nehemías* 12:12). [[Merayah|Məřāyāh]] y [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh]] son los primeros. Los padres habían vuelto de [[Bavel|Bāvèl]], y ahora son los hijos los que sirven.
 
-Más abajo, el libro acerca sus días a los de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] el gobernador y de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el escriba (*Nehemías* 12:26). Su hijo, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], le sucede.
+Más abajo, el libro acerca sus días a los de [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] el gobernador y de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el escriba (*Nehemías* 12:26). Su hijo, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], le sucede.
 
 ## Ver también
 
@@ -35,3 +35,5 @@ Su hijo: [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]].
 ## Source
 
 3113 · יוֹיָקִים
+
+Nature : personne

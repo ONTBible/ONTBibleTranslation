@@ -17,7 +17,7 @@
 
 The list of the men married to foreign women names seventeen **kohănīm**. ʾÈlʿāsāh is the seventeenth. He belongs to the family of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], and he comes after [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Ezra* 10:22). After him, the text moves on to the [[Lewi|Ləwiyyim]].
 
-In the time of [[Yirmeyahu|Yiřməyāhū]], another [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] had carried a letter from [[Yerushalayim|Yəřūshālayim]] to the exiles in [[Bavel|Bāvèl]] (*Jeremiah* 29:3).
+In the time of [[Yirmeyahu|YiřməYāhū]], another [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] had carried a letter from [[Yerushalayim|Yəřūshālayim]] to the exiles in [[Bavel|Bāvèl]] (*Jeremiah* 29:3).
 
 ## The same name
 
@@ -38,3 +38,5 @@ Three other people bear it.
 — · אֶלְעָשָׂה
 
 Several people bear this name; the number 501 belongs to all of them.
+
+Nature : personne

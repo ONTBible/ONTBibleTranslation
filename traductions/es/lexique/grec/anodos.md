@@ -10,7 +10,7 @@
 
 En Atenas, el camino que trepa hacia la Acrópolis es una (*anodos* / ἄνοδος): *hodos*, «el camino», y *ana*, «hacia arriba». La palabra se dice también de un viaje tierra adentro, y de una estrella que sale. Platón la usa para la **nèfèsh** que se eleva hacia lo que solo el pensamiento puede ver.
 
-[[Mikhaʾel|Mīkhāʾél]] le avisa a [[Shet|Shéth]] de que a su padre solo le quedan tres días de vida. «*Cuando salga su* **nèfèsh**, *vas a contemplar su* anodos*, temible*» (*Apocalipsis de Moisés*, capítulo 13).
+[[Mikhaʾel|MīkhāʾÉl]] le avisa a [[Shet|Shéth]] de que a su padre solo le quedan tres días de vida. «*Cuando salga su* **nèfèsh**, *vas a contemplar su* anodos*, temible*» (*Apocalipsis de Moisés*, capítulo 13).
 
 ## Cómo lo sabemos
 

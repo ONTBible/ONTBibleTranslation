@@ -28,7 +28,7 @@ Zilpāh（ズィㇽ゚パー）は、贈り物として物語に入って来ま�
 
 ## あわせて読む
 
-この人の**ʾīsh**（イーㇱ）：[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]（イィㇲラーエーㇽ゚）。
+この人の**ʾīsh**（イーㇱ）：[[Yaʿaqov-fils-de-Yitsḥaq|YisřāʾÉl]]（イィㇲラーエーㇽ゚）。
 
 子ども：[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]（アーシェーㇽ）。
 
@@ -41,3 +41,5 @@ Zilpāh（ズィㇽ゚パー）は、贈り物として物語に入って来ま�
 ## Source
 
 2153 · זִלְפָּה
+
+Nature : personne

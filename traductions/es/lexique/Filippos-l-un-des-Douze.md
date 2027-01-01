@@ -14,7 +14,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quiere partir hacia el [[Galil|Gālīl]]. Encuentra a Filippos y le dice solamente: «*Sígueme*» (*Juan* 1:43). Filippos es de [[Beit-Tsaida|Bēthsaida]], la ciudad de [[Andreas]] y de [[Kefaʾ|Kéfāʾ]].
 
-Enseguida va a buscar a [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: aquel de quien escribieron [[Mosheh|Moshèh]] y los **nəvīʾīm**, dice, lo hemos encontrado, es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], el hijo de [[Yosef-epoux-de-Miryam|Yōséf]], de [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] pregunta si de [[Natsrat|Nātsəřath]] puede venir algo bueno. Filippos no discute: «*Ven y ve*» (*Juan* 1:46).
+Enseguida va a buscar a [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]: aquel de quien escribieron [[Mosheh|Moshèh]] y los **nəvīʾīm**, dice, lo hemos encontrado, es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], el hijo de [[Yosef-epoux-de-Miryam|Yōséf]], de [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]] pregunta si de [[Natsrat|Nātsəřath]] puede venir algo bueno. Filippos no discute: «*Ven y ve*» (*Juan* 1:46).
 
 ## El precio del pan
 
@@ -57,3 +57,5 @@ Otras tres personas lo llevan.
 G5376 · Φίλιππος
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Φίλιππος.
+
+Nature : personne

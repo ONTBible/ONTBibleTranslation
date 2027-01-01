@@ -1,4 +1,4 @@
-# Baʿăséyāh
+# BaʿăséYāh
 
 ## Pronunciation
 
@@ -10,17 +10,17 @@
 
 ## The **Shém**
 
-(*Baʿăséyāh* / בַּעֲשֵׂיָה). The name ends with Yāh, a short form of **YHWH**. The beginning may come from the verb *ʿāsāh*, “to make”. The meaning remains uncertain.
+(*BaʿăséYāh* / בַּעֲשֵׂיָה). The name ends with Yāh, a short form of **YHWH**. The beginning may come from the verb *ʿāsāh*, “to make”. The meaning remains uncertain.
 
 ## A name written only once
 
-No other man in the Bible is called Baʿăséyāh. We find him in the family of the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], between [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], his father, and [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], his son (*1 Chronicles* 6:25 (6:40)). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] comes four generations after him. The book does not say what trade Baʿăséyāh practised, or where he lived.
+No other man in the Bible is called BaʿăséYāh. We find him in the family of the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], between [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]], his father, and [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]], his son (*1 Chronicles* 6:25 (6:40)). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] comes four generations after him. The book does not say what trade BaʿăséYāh practised, or where he lived.
 
 ## See also
 
-House: [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], the father.
+House: [[Malkiyyah-ancêtre-d-ʾAsaf|MalkiYYāh]], the father.
 
-Son: [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]].
+Son: [[Mikhaʾel-fils-de-Baʿaseyah|MīkhāʾÉl]].
 
 ## How we know this
 
@@ -31,3 +31,5 @@ Son: [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]].
 ## Source
 
 1202 · בַּעֲשֵׂיָה
+
+Nature : personne

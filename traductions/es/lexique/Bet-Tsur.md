@@ -21,11 +21,11 @@ Cuando el reino se parte en dos, a [[Reḥavʿam|Řəḥavʿām]] solo le queda 
 
 ## Un jefe que carga piedras
 
-Después del exilio, la muralla de [[Yerushalayim|Yəřūshālayim]] está por tierra. Cada uno viene a rehacer un tramo. Entre ellos, «[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], *hijo de [[ʿAzbuq|ʿAzbūq]], **sař** de la mitad del distrito de Béth Tsūř*» (*Nehemías* 3:16). No hay que confundirlo con [[Neḥemyah-fils-de-Ḥakhalyah|el otro Nəḥèmyāh]], que dirige la obra.
+Después del exilio, la muralla de [[Yerushalayim|Yəřūshālayim]] está por tierra. Cada uno viene a rehacer un tramo. Entre ellos, «[[Neḥemyah-fils-de-ʿAzbuq|NəḥèmYāh]], *hijo de [[ʿAzbuq|ʿAzbūq]], **sař** de la mitad del distrito de Béth Tsūř*» (*Nehemías* 3:16). No hay que confundirlo con [[Neḥemyah-fils-de-Ḥakhalyah|el otro NəḥèmYāh]], que dirige la obra.
 
 ## Dónde se encuentra
 
-En la colina de Khirbet et-Tubeiqa, a unos seis kilómetros al septentrión de [[Ḥevron|Ḥèvřōn]]. Se han encontrado allí muros, y una moneda con el nombre de un gobernador llamado Yəḥizqiyyāh.
+En la colina de Khirbet et-Tubeiqa, a unos seis kilómetros al septentrión de [[Ḥevron|Ḥèvřōn]]. Se han encontrado allí muros, y una moneda con el nombre de un gobernador llamado YəḥizqiYYāh.
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ En la colina de Khirbet et-Tubeiqa, a unos seis kilómetros al septentrión de [
 ## Source
 
 1049 · בֵּית צוּר
+
+Nature : lieu

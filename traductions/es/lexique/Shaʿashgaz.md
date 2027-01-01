@@ -26,3 +26,5 @@ Allí se queda. Solo volverá a ver al rey si él lo desea y «*la llama por su 
 ## Source
 
 8190 · שַׁעֲשְׁגַז
+
+Nature : personne

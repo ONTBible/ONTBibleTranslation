@@ -15,7 +15,7 @@
 
 Stell dir eine Ebene vor und an ihrem Rand einen runden Berg, ==und ringsum nichts==. Er ist fast sechshundert Meter hoch. Man sieht ihn von sehr weit. Drei Stämme stoßen bei ihm aneinander: [[Yissakhar|Yissākhāř]], [[Zevulun|Zəvūlun]] und [[Naftali|Naftālī]].
 
-Er ist so leicht zu erkennen, dass er zum Bild wird. Um zu sagen, dass ein Feind ganz sicher kommt, sagt [[Yirmeyahu|Yiřməyāhū]]: „*wie* Tāvōř *unter den Bergen*“ (*Jeremia* 46:18). Ein Psalm lässt ihn zusammen mit dem [[Ḥermon|Ḥèřmōn]] vor Freude jubeln (*Psalmen* 89:13 (89:12)).
+Er ist so leicht zu erkennen, dass er zum Bild wird. Um zu sagen, dass ein Feind ganz sicher kommt, sagt [[Yirmeyahu|YiřməYāhū]]: „*wie* Tāvōř *unter den Bergen*“ (*Jeremia* 46:18). Ein Psalm lässt ihn zusammen mit dem [[Ḥermon|Ḥèřmōn]] vor Freude jubeln (*Psalmen* 89:13 (89:12)).
 
 ## Zehntausend Männer steigen hinab
 
@@ -31,7 +31,7 @@ Zwei Könige von [[Midyan|Midyān]] haben am Tāvōř Männer getötet. [[Gidʿo
 
 Eine Stadt mit demselben Namen wird den [[Lewi|Léwī]] aus der Familie von [[Merari|Məřāřī]] gegeben, im Gebiet von [[Zevulun|Zəvūlun]] (*1. Chronik* 6:62 (6:77)). Sie lag wohl nahe beim Berg.
 
-Und [[Shemuʾel|Shəmūʾél]] kündigt [[Shaʾul-fils-de-Qish|Shāʾūl]] an, dass er bei der „*Eiche von Tāvōř*“ drei Männer treffen wird (*1. Samuel* 10:3). Sie gehen nach [[Bet-ʾEl|Béth-ʾÉl]] hinauf: Diese Eiche steht also viel weiter im Süden.
+Und [[Shemuʾel|ShəmūʾÉl]] kündigt [[Shaʾul-fils-de-Qish|Shāʾūl]] an, dass er bei der „*Eiche von Tāvōř*“ drei Männer treffen wird (*1. Samuel* 10:3). Sie gehen nach [[Bet-ʾEl|Béth-ʾÉl]] hinauf: Diese Eiche steht also viel weiter im Süden.
 
 ## Siehe auch
 
@@ -42,8 +42,10 @@ Die hinaufsteigen: [[Devorah|Dəvōřāh]], [[Baraq|Bāřāq]]. Der unten auf si
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort zehnmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort תָּבוֹר, das den Berg, die Stadt und die Eiche trennt.
 - [„Tabor, Mount“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tabor-mount.html), 1939: die Form des Berges und seine Höhe, 1.843 Fuß (562 Meter).
-- [„Mount Tabor“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Mount_Tabor): seine Lage am Ende der Ebene von [[Yizreʿeʾl|Yizřəʿèʾl]] und seine Höhe, mit 575 Metern angegeben.
+- [„Mount Tabor“, englische *Wikipedia*](https://en.wikipedia.org/wiki/Mount_Tabor): seine Lage am Ende der Ebene von [[Yizreʿeʾl|YizřəʿÈʾl]] und seine Höhe, mit 575 Metern angegeben.
 
 ## Source
 
 8396 · תָּבוֹר
+
+Nature : lieu

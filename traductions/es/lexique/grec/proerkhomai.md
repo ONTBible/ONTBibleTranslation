@@ -19,7 +19,7 @@ La distancia puede estar medida. Tras salir de la cárcel detrás del **malʾāk
 
 El verbo dice también que uno va por delante. Una multitud corre a pie y llega antes que la barca: «proēlthon *antes que ellos*» (*Marcos* 6:33). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] *va delante* de los que vienen a arrestar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Lucas* 22:47).
 
-Un **malʾākh** le anuncia a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] lo que hará su hijo: «proeleusetai *delante de él, con la* **řūaḥ** *y el poder de* [[ʾEliyyahu|ʾÉliyyāhū]]» (*Lucas* 1:17). Aquí, el que va delante prepara.
+Un **malʾākh** le anuncia a [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] lo que hará su hijo: «proeleusetai *delante de él, con la* **řūaḥ** *y el poder de* [[ʾEliyyahu|ʾÉliYYāhū]]» (*Lucas* 1:17). Aquí, el que va delante prepara.
 
 ## Cómo lo sabemos
 

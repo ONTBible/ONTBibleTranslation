@@ -13,7 +13,7 @@
 
 ## Der mèlèkh von Ḥèvřōn
 
-Hōhām herrscht in [[Ḥevron|Ḥèvřōn]]. Er ist der Erste, dem [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] eine Botschaft schickt: Man muss [[Givʿon|Givʿōn]] schlagen, das mit [[Yisraʾel|Yisřāʾél]] Frieden geschlossen hat (*Josua* 10:3).
+Hōhām herrscht in [[Ḥevron|Ḥèvřōn]]. Er ist der Erste, dem [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] eine Botschaft schickt: Man muss [[Givʿon|Givʿōn]] schlagen, das mit [[Yisraʾel|YisřāʾÉl]] Frieden geschlossen hat (*Josua* 10:3).
 
 Er endet wie die vier anderen, aus einer Höhle geholt und in [[Maqqedah|Maqqédāh]] getötet. Einige Tage später wird [[Ḥevron|Ḥèvřōn]] eingenommen, und man tötet dort noch „*seinen mèlèkh*“ (*Josua* 10:37). Vielleicht ist es ein Nachfolger. Der Text erklärt es nicht.
 
@@ -26,3 +26,5 @@ Er endet wie die vier anderen, aus einer Höhle geholt und in [[Maqqedah|Maqqéd
 ## Source
 
 1944 · הוֹהָם
+
+Nature : personne

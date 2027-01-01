@@ -28,3 +28,5 @@
 ## Source
 
 2812 · חֲשַׁבְנָה
+
+Nature : personne

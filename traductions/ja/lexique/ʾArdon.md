@@ -33,3 +33,5 @@
 ## Source
 
 715 · אַרְדּוֹן
+
+Nature : personne

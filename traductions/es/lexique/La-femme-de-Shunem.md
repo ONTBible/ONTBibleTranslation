@@ -41,3 +41,5 @@ Y ese día, justamente, [[Geḥazi|Géḥăzī]] le está contando la historia d
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

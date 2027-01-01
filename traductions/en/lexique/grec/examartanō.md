@@ -10,7 +10,7 @@
 
 The archer aims, and the arrow goes wide. Greek says *hamartanō*, to miss the mark. The verb (*examartanō* / ἐξαμαρτάνω) adds *ex-* in front. It is said of the shot that misses, and also of a wrong done to someone.
 
-[[Mikhaʾel|Mīkhāʾél]] announces to [[Shet|Shéth]] what will come at the end of time, when a **qādōsh** people will rise again: “*they* will *no longer* miss *the mark before him, for the evil* **lév** *will be taken away from them*” (*Apocalypse of Moses*, chapter 13). Another **lév** will be given to them, taught what is good.
+[[Mikhaʾel|MīkhāʾÉl]] announces to [[Shet|Shéth]] what will come at the end of time, when a **qādōsh** people will rise again: “*they* will *no longer* miss *the mark before him, for the evil* **lév** *will be taken away from them*” (*Apocalypse of Moses*, chapter 13). Another **lév** will be given to them, taught what is good.
 
 ## How we know this
 

@@ -37,3 +37,5 @@
 ## Source
 
 G4543 · Σαμοθρᾴκη
+
+Nature : lieu

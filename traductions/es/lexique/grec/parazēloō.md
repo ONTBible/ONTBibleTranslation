@@ -12,7 +12,7 @@ Alguien ve que le dan a otro lo que él creía suyo, y arde. Provocarle ese fueg
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] lo toma del canto de [[Mosheh|Moshèh]]: «*Yo los* parazēlōsō *con lo que no es un* **gōy**» (*Romanos* 10:19). El hebreo tiene ahí *qānāʾ*, ser celoso (*Deuteronomio* 32:21). El canto responde golpe por golpe: ellos me dieron celos con lo que no es un dios, yo les daré celos con lo que no es un pueblo.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] pone luego en él una esperanza. La liberación les llegó a los **gōyim** «*para* parazēlōsai *a ellos*» (*Romanos* 11:11), a [[Yisraʾel|Yisřāʾél]]. Él querría dar celos a los de su **bāsāř**, «*y salvar a algunos de ellos*» (*Romanos* 11:14).
+[[Shaʾul-de-Tarsos|Shāʾūl]] pone luego en él una esperanza. La liberación les llegó a los **gōyim** «*para* parazēlōsai *a ellos*» (*Romanos* 11:11), a [[Yisraʾel|YisřāʾÉl]]. Él querría dar celos a los de su **bāsāř**, «*y salvar a algunos de ellos*» (*Romanos* 11:14).
 
 El verbo también puede apuntar más alto. A los que comen en dos mesas, les pregunta: «*¿O acaso* parazēloumen *al Señor? ¿Somos más fuertes que él?*» (*1 Corintios* 10:22).
 

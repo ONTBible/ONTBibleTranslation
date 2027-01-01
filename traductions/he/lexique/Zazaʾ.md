@@ -31,3 +31,5 @@
 ## Source
 
 2117 · זָזָא
+
+Nature : personne

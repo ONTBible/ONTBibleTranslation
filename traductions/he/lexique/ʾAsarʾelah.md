@@ -32,3 +32,5 @@
 ## Source
 
 841 · אֲשַׂרְאֵלָה
+
+Nature : personne

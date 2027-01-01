@@ -14,7 +14,7 @@ La *ū* se dice ==«u»==, como en «luna»: *ḥūř*.
 
 ## Después de Pəʿōř
 
-El relato empieza en otra parte. En [[Peʿor|Pəʿōř]], unos hijos de [[Yisraʾel|Yisřāʾél]] se unieron al [[Baʿal]] del lugar, con las mujeres de [[Moʾav|Mōʾāv]] y de [[Midyan|Midyān]] (*Números* 25). Lo que eso cuesta viene en *Números* 31. **YHWH** le dice a [[Moshèh]] que ejecute ==la venganza de los hijos de [[Yisraʾel|Yisřāʾél]] sobre los [[Midyan|Midyānīm]]==, y será su último acto: «*después serás recogido con tu pueblo*» (31:2).
+El relato empieza en otra parte. En [[Peʿor|Pəʿōř]], unos hijos de [[Yisraʾel|YisřāʾÉl]] se unieron al [[Baʿal]] del lugar, con las mujeres de [[Moʾav|Mōʾāv]] y de [[Midyan|Midyān]] (*Números* 25). Lo que eso cuesta viene en *Números* 31. **YHWH** le dice a [[Moshèh]] que ejecute ==la venganza de los hijos de [[Yisraʾel|YisřāʾÉl]] sobre los [[Midyan|Midyānīm]]==, y será su último acto: «*después serás recogido con tu pueblo*» (31:2).
 
 Parten mil hombres por tribu, y con ellos [[Pinḥas|Pīnəḥās]], hijo de [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] el **kohén**, ==con los utensilios del **qodèsh** y las trompetas en la mano== (31:6). Matan a todo varón.
 
@@ -42,7 +42,7 @@ Otras tres personas lo llevan.
 
 - [[Ḥur-de-Yehudah|Ḥūř de Yəhūdāh]]
 - [[Ḥur-pere-de-l-intendant|Ḥūř, padre del intendente]]
-- [[Ḥur-pere-de-Refayah|Ḥūř, padre de Řəfāyāh]]
+- [[Ḥur-pere-de-Refayah|Ḥūř, padre de ŘəfāYāh]]
 
 ## Cómo lo sabemos
 
@@ -55,3 +55,5 @@ Otras tres personas lo llevan.
 — · חוּר
 
 En el texto hebreo, este nombre lleva el número 2354, el mismo que para Ḥūř de Yəhūdāh.
+
+Nature : personne

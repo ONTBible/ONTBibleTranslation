@@ -12,13 +12,13 @@
 
 ## Der letzte Name des Hauses von Dāwid
 
-Kapitel 3 von *1. Chronik* beginnt mit den Söhnen, die [[Dawid|Dāwid]] in [[Ḥevron|Ḥèvřōn]] geboren wurden. Es geht von König zu König hinab, durch die Gefangenschaft in [[Bavel|Bāvèl]], dann über [[Zerubbavel|Zəřubbāvèl]] und seine Nachkommen. ==Der allerletzte Name ist der von ʿĂnānī==, dem siebten Sohn von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1. Chronik* 3:24). Nach ihm zählt der Vers „*sieben*“, und das nächste Kapitel spricht von anderen Familien aus [[Yehudah|Yəhūdāh]]. ʿĂnānī lebte also vielleicht zu der Zeit, als die Liste geschrieben wurde.
+Kapitel 3 von *1. Chronik* beginnt mit den Söhnen, die [[Dawid|Dāwid]] in [[Ḥevron|Ḥèvřōn]] geboren wurden. Es geht von König zu König hinab, durch die Gefangenschaft in [[Bavel|Bāvèl]], dann über [[Zerubbavel|Zəřubbāvèl]] und seine Nachkommen. ==Der allerletzte Name ist der von ʿĂnānī==, dem siebten Sohn von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]] (*1. Chronik* 3:24). Nach ihm zählt der Vers „*sieben*“, und das nächste Kapitel spricht von anderen Familien aus [[Yehudah|Yəhūdāh]]. ʿĂnānī lebte also vielleicht zu der Zeit, als die Liste geschrieben wurde.
 
 ## Siehe auch
 
-Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], der Vater.
+Das Haus: [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlYōʿénay]], der Vater.
 
-Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]] und [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]].
+Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]] und [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]].
 
 ## Woher wir das wissen
 
@@ -29,3 +29,5 @@ Die Brüder: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-
 ## Source
 
 6054 · עֲנָנִי
+
+Nature : personne

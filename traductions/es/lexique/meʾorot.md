@@ -31,7 +31,7 @@ Y los dos tienen un servicio que cumplir. Los del cielo separan el día de la no
 
 Entre los vecinos, el sol y la luna eran dioses. En Babilonia, Shamash, el sol, tenía sus templos en Sippar y en Larsa; Sîn, la luna, tenía los suyos sobre todo en [[ʾUr Kasdim|ʾŪř]] y en [[Ḥaran|Ḥāřān]], las dos ciudades de donde viene la familia de [[ʾAvram|ʾAvřām]].
 
-[[Yisraʾel|Yisřāʾél]] conocía la tentación. La ley previene: «*no sea que levantes los ojos hacia los* **shāmayim**, *que veas el sol, la luna y las estrellas, […] y que te postres ante ellos*» (Deuteronomio 4:19). Y bajo los últimos reyes de [[Yehudah|Yəhūdāh]], se les quemaban perfumes (2 Reyes 23:5).
+[[Yisraʾel|YisřāʾÉl]] conocía la tentación. La ley previene: «*no sea que levantes los ojos hacia los* **shāmayim**, *que veas el sol, la luna y las estrellas, […] y que te postres ante ellos*» (Deuteronomio 4:19). Y bajo los últimos reyes de [[Yehudah|Yəhūdāh]], se les quemaban perfumes (2 Reyes 23:5).
 
 Por eso muchos lectores piensan que el silencio de Génesis 1 es intencional: ningún nombre que sea también el de un dios, solo una tarea. El texto no lo explica. Y no hay que forzar esta lectura: «lámpara» no es una burla. En [[Mitsrayim|Mitsřayim]] llamaban al dios sol «la lámpara viva», y un canto de [[Dawid|Dāwid]] le dice a **YHWH**: «*tú eres mi lámpara*» (2 Samuel 22:29).
 

@@ -12,7 +12,7 @@
 
 ## La dispersion devenue une charge
 
-Leur père avait dit de Léwī et de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] : « *je les répartirai dans [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai dans [[Yisraʾel|Yisřāʾél]]* » (*Genèse* 49:7). La dispersion a bien lieu, mais sous une autre forme.
+Leur père avait dit de Léwī et de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] : « *je les répartirai dans [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai dans [[Yisraʾel|YisřāʾÉl]]* » (*Genèse* 49:7). La dispersion a bien lieu, mais sous une autre forme.
 
 Au pied de la montagne, après le veau d'or, [[Moshèh]] se tient à la porte du camp et crie : « *qui est pour **YHWH**, à moi !* » — et ==tous les fils de Léwī== se rassemblent auprès de lui (*Exode* 32:26).
 
@@ -22,7 +22,7 @@ Léwī ne recevra pas de territoire. « *c'est **YHWH** qui est son héritage*�
 
 Quand **YHWH** confie le service à [[ʾAhăřon]], il lui dit de faire approcher ses frères, la tribu de Léwī : *wə-yillāwū ʿālèkhā* — ==qu'ils s'attachent à toi== (*Nombres* 18:2). C'est le verbe de la naissance, *yillāwèh*. Le texte ne le souligne pas ; il le répète.
 
-Et *Nombres* 3:12 dit ce qu'ils remplacent : **YHWH** prend les Ləwiyyim ==à la place de tout premier-né== d'[[Yisřāʾél]]. La tribu entière tient lieu des aînés de toutes les autres.
+Et *Nombres* 3:12 dit ce qu'ils remplacent : **YHWH** prend les Ləwiyyim ==à la place de tout premier-né== d'[[YisřāʾÉl]]. La tribu entière tient lieu des aînés de toutes les autres.
 
 [[Moshèh]] et [[ʾAhăřon]] sont eux-mêmes de cette maison (*Exode* 6:16-20).
 
@@ -59,3 +59,5 @@ L'autre maison des fils de [[Leʾah|Léʾāh]], celle des rois : [[Yehudah|Yəh�
 G3017 · Λευί
 
 Ce numéro vaut aussi pour l'homme, une vingtaine de fois. Le texte hébreu nomme plus souvent la tribu, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.
+
+Nature : personne · peuple

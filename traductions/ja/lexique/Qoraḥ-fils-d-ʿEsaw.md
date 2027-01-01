@@ -26,7 +26,7 @@ Qořaḥ（ʿコラʿㇵ）は、[[ʾOholivamah|ʾOhŏlīvāmāh]]（オホ˘リ
 
 両親：父[[ʿEsaw|ʿÉsāw]]（ʿエーサーゥ）、母[[ʾOholivamah|ʾOhŏlīvāmāh]]（オホ˘リ゚ーヴァーマー）。
 
-兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（エ˘リ゚ーファㇲ゙）、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（レ˘ʿウーエーㇽ゚）、[[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Yaʿlam|Yaʿlām]]（ヤʿァラ゚ーㇺ）。
+兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（エ˘リ゚ーファㇲ゙）、[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（レ˘ʿウーエーㇽ゚）、[[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]]（イェ˘ʿウーㇱ）、[[Yaʿlam|Yaʿlām]]（ヤʿァラ゚ーㇺ）。
 
 ## 同じ名の人
 
@@ -47,3 +47,5 @@ Qořaḥ（ʿコラʿㇵ）は、[[ʾOholivamah|ʾOhŏlīvāmāh]]（オホ˘リ
 — · קֹרַח
 
 この名を持つ人は何人もいます。7141番は、その全員に共通の番号です。
+
+Nature : personne

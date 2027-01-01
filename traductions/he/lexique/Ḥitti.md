@@ -51,3 +51,5 @@
 ## Source
 
 2850 · הַחִתִּי
+
+Nature : peuple

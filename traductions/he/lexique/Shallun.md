@@ -30,3 +30,5 @@
 ## Source
 
 7968 · שַׁלּוּן
+
+Nature : personne

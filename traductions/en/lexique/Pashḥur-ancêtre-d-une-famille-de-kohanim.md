@@ -19,28 +19,28 @@ When the people come home from [[Bavel|Bāvèl]], the families are counted. The 
 
 ## Those who stay in the city
 
-A man of this family, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], settles in [[Yerushalayim|Yəřūshālayim]]. The two lists of inhabitants trace his line back to Pashḥūř, son of [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Chronicles* 9:12 and *Nehemiah* 11:12).
+A man of this family, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]], settles in [[Yerushalayim|Yəřūshālayim]]. The two lists of inhabitants trace his line back to Pashḥūř, son of [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]] (*1 Chronicles* 9:12 and *Nehemiah* 11:12).
 
 ## Six marriages
 
-In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a search is made for the men who have married women from other peoples. Six **kohănīm** of the house of Pashḥūř are on the list. The first is [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] (*Ezra* 10:22).
+In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a search is made for the men who have married women from other peoples. Six **kohănīm** of the house of Pashḥūř are on the list. The first is [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay]] (*Ezra* 10:22).
 
-Pashḥūř himself lived earlier. The book of *Jeremiah* speaks of a [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], also a son of [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]], before the city was taken (*Jeremiah* 21:1). The family may descend from him. No verse says so.
+Pashḥūř himself lived earlier. The book of *Jeremiah* speaks of a [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], also a son of [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|MalkiYYāh]], before the city was taken (*Jeremiah* 21:1). The family may descend from him. No verse says so.
 
 ## See also
 
-House: [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]], the father.
+House: [[Malkiyyah-ancêtre-de-ʿAdayah|MalkiYYāh]], the father.
 
-Son: [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]].
+Son: [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]].
 
 ## The same name
 
 Four other people bear it.
 
 - [[Pashḥur-fils-d-ʾImmer|Pashḥūř, son of ʾImméř]]
-- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of Malkiyyāh sent by Tsidqiyyāhū]]
+- [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř, son of MalkiYYāh sent by TsidqiYYāhū]]
 - [[Pashḥur-kohen-qui-scelle-l-engagement|Pashḥūř, kohén who seals the pledge]]
-- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of Gədalyāhū]]
+- [[Pashḥur-pere-de-Gedalyahu|Pashḥūř, father of GədalYāhū]]
 
 ## How we know this
 
@@ -54,3 +54,5 @@ Four other people bear it.
 — · פַּשְׁחוּר
 
 Several people bear this name; the number 6583 belongs to all of them.
+
+Nature : personne · peuple

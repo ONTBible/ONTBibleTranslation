@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A hole worn into something: (*trumalia* / τρυμαλιά), from a verb that means “to wear away”. The Greeks said it of the mesh of a net and of the hole in a needle. The Septuagint, the Greek translation of the Hebrew Bible, uses it for a cleft in the rock, where [[Yirmeyahu|Yiřməyāhū]] is to hide a belt (*Jeremiah* 13:4).
+A hole worn into something: (*trumalia* / τρυμαλιά), from a verb that means “to wear away”. The Greeks said it of the mesh of a net and of the hole in a needle. The Septuagint, the Greek translation of the Hebrew Bible, uses it for a cleft in the rock, where [[Yirmeyahu|YiřməYāhū]] is to hide a belt (*Jeremiah* 13:4).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is speaking to his disciples: “*It is easier for a camel to pass through the* trumalias *of the needle than for a rich person to enter the reign* of **ʾĔlohīm**” (*Mark* 10:25). ==The same word stretches from a hollow in a rock to the eye of a needle.==
 

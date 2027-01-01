@@ -13,13 +13,13 @@
 
 ## Grandson of a king of Mitsřayim?
 
-Shammay is named between [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] and [[Yishbaḥ]] (*1 Chronicles* 4:17). The next verse speaks of the “*sons of [[Bityah|Bithyāh]], daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]]*”. If these three are indeed the ones meant, Shammay had as his grandfather the king of [[Mitsrayim|Mitsřayim]], and as his father a man placed in the tribe of [[Yehudah|Yəhūdāh]]. The text says nothing of his life. Two other men of the same tribe bear this name.
+Shammay is named between [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] and [[Yishbaḥ]] (*1 Chronicles* 4:17). The next verse speaks of the “*sons of [[Bityah|BithYāh]], daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]]*”. If these three are indeed the ones meant, Shammay had as his grandfather the king of [[Mitsrayim|Mitsřayim]], and as his father a man placed in the tribe of [[Yehudah|Yəhūdāh]]. The text says nothing of his life. Two other men of the same tribe bear this name.
 
 ## See also
 
-Parents: [[Mered|Mèřèd]], the father, and [[Bityah|Bithyāh]], the mother.
+Parents: [[Mered|Mèřèd]], the father, and [[Bityah|BithYāh]], the mother.
 
-Brothers and sisters: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] and [[Yequtiʾel|Yəqūthīʾél]].
+Brothers and sisters: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] and [[Yequtiʾel|YəqūthīʾÉl]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · שַׁמַּי
 
 Several people bear this name; the number 8060 belongs to all of them.
+
+Nature : personne

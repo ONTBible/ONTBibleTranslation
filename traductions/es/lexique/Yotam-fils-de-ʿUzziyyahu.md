@@ -1,4 +1,4 @@
-# Yōthām, hijo de ʿUzziyyāhū
+# Yōthām, hijo de ʿUzziYYāhū
 
 ## Pronunciación
 
@@ -13,13 +13,13 @@
 
 ## El hijo que reemplaza a su padre
 
-El padre de Yōthām, [[ʿUzziyyahu|ʿUzziyyāhū]], es un **mèlèkh** poderoso. Un día entra en la casa de **YHWH** para quemar él mismo incienso. Ese gesto está reservado a los **kohănīm**. Una enfermedad de la piel aparece en su frente (*2 Crónicas* 26:19).
+El padre de Yōthām, [[ʿUzziyyahu|ʿUzziYYāhū]], es un **mèlèkh** poderoso. Un día entra en la casa de **YHWH** para quemar él mismo incienso. Ese gesto está reservado a los **kohănīm**. Una enfermedad de la piel aparece en su frente (*2 Crónicas* 26:19).
 
 Debe vivir apartado, en una casa separada, hasta su muerte. ==Yōthām dirige entonces el palacio y juzga en su lugar== (*2 Reyes* 15:5). Su padre sigue siendo **mèlèkh**, pero es al hijo a quien vienen a buscar.
 
 ## Un constructor
 
-A la muerte de [[ʿUzziyyahu|ʿUzziyyāhū]], tiene veinticinco años. Reina dieciséis años en [[Yerushalayim|Yəřūshālayim]]. Su madre se llama [[Yerushaʾ|Yəřūshāʾ]].
+A la muerte de [[ʿUzziyyahu|ʿUzziYYāhū]], tiene veinticinco años. Reina dieciséis años en [[Yerushalayim|Yəřūshālayim]]. Su madre se llama [[Yerushaʾ|Yəřūshāʾ]].
 
 Yōthām construye mucho. Rehace la puerta alta de la casa de **YHWH**. Trabaja en la muralla del [[ʿOfel|ʿOfèl]], una altura de [[Yerushalayim|Yəřūshālayim]]. Edifica ciudades en la montaña de [[Yehudah|Yəhūdāh]], y en los bosques fortalezas y torres (*2 Crónicas* 27:3-4).
 
@@ -33,11 +33,11 @@ El pueblo, en cambio, no cambia. Sigue ofreciendo y quemando incienso en los lug
 
 ## Llega la amenaza
 
-Bajo su reinado, dos vecinos empiezan a atacar a [[Yehudah|Yəhūdāh]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]], y [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*2 Reyes* 15:37). Es su hijo [[ʾAḥaz|ʾĀḥāz]] quien tendrá que hacerles frente.
+Bajo su reinado, dos vecinos empiezan a atacar a [[Yehudah|Yəhūdāh]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]], y [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*2 Reyes* 15:37). Es su hijo [[ʾAḥaz|ʾĀḥāz]] quien tendrá que hacerles frente.
 
 A Yōthām lo entierran en la ciudad de [[Dawid|Dāwid]]. *2 Reyes* 15:30 habla de un vigésimo año de Yōthām, mientras que su reinado tiene dieciséis. Quizá se añadieron los años en que reemplazaba a su padre.
 
-Tres **nəvīʾīm** hablan en vida suya: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] y [[Mikhah|Mīkhāh]]. Y su nombre figura en la lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:9).
+Tres **nəvīʾīm** hablan en vida suya: [[Yeshaʿyahu|YəshaʿYāhū]], [[Hosheaʿ|Hōshéaʿ]] y [[Mikhah|Mīkhāh]]. Y su nombre figura en la lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:9).
 
 ## En griego
 
@@ -47,7 +47,7 @@ Tres **nəvīʾīm** hablan en vida suya: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosh
 
 ## Ver también
 
-Sus padres: [[ʿUzziyyahu|ʿUzziyyāhū]], su padre, y [[Yerushaʾ|Yəřūshāʾ]], su madre.
+Sus padres: [[ʿUzziyyahu|ʿUzziYYāhū]], su padre, y [[Yerushaʾ|Yəřūshāʾ]], su madre.
 
 Su hijo: [[ʾAḥaz|ʾĀḥāz]].
 
@@ -71,3 +71,5 @@ Otras dos personas lo llevan.
 G2488 · Ἰωαθάμ
 
 Varias personas llevan este nombre; el número 3147 es el de todas ellas.
+
+Nature : personne

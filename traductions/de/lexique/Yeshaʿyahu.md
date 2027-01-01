@@ -1,4 +1,4 @@
-# Yəshaʿyāhū, Sohn von ʾĀmōts
+# YəshaʿYāhū, Sohn von ʾĀmōts
 
 ## Aussprache
 
@@ -12,7 +12,7 @@
 
 ## Der **Shém**
 
-(*Yəshaʿyāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* und *Yāhū*. *Yèshaʿ*, das ist ==die Befreiung==: Ein Mann ist in die Enge getrieben, von allen Seiten bedrängt, und jemand zieht ihn heraus. Der Name sagt also: ==Die Befreiung kommt von **YHWH**==.
+(*YəshaʿYāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* und *Yāhū*. *Yèshaʿ*, das ist ==die Befreiung==: Ein Mann ist in die Enge getrieben, von allen Seiten bedrängt, und jemand zieht ihn heraus. Der Name sagt also: ==Die Befreiung kommt von **YHWH**==.
 
 Oft hat man diese Wurzel mit dem Bild der Weite erklärt, des Raumes, der sich öffnet. Das Bild passt gut zu dem Wort, aber die Gelehrten streiten heute über diese Herkunft.
 
@@ -20,11 +20,11 @@ Es ist die Wurzel von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], von [[Hōshéaʿ]
 
 ## Der nāvīʾ von vier Königen
 
-Er ist ==ein **nāvīʾ** aus [[Yerushalayim|Yəřūshālayim]]==, zur Zeit von vier Königen von [[Yehudah|Yəhūdāh]]: [[ʿUzziyyāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾĀḥāz]] und [[Ḥizqiyyāhū]] (*Jesaja* 1:1). Es ist das 8. Jahrhundert vor unserer Zeitrechnung, die Stunde, in der [[ʾAssur|ʾAshshūř]] die kleinen Königreiche eines nach dem anderen verschlingt.
+Er ist ==ein **nāvīʾ** aus [[Yerushalayim|Yəřūshālayim]]==, zur Zeit von vier Königen von [[Yehudah|Yəhūdāh]]: [[ʿUzziYYāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾĀḥāz]] und [[ḤizqiYYāhū]] (*Jesaja* 1:1). Es ist das 8. Jahrhundert vor unserer Zeitrechnung, die Stunde, in der [[ʾAssur|ʾAshshūř]] die kleinen Königreiche eines nach dem anderen verschlingt.
 
 ### Das Jahr, in dem der König stirbt
 
-Alles beginnt mit einem Datum: „*im Todesjahr des Königs* [[ʿUzziyyāhū]]“. Der Thron der Erde wird leer, und er sieht einen anderen, ==hoch und erhaben==, und die Säume des Gewandes füllen das *hékhāl* (*Jesaja* 6:1).
+Alles beginnt mit einem Datum: „*im Todesjahr des Königs* [[ʿUzziYYāhū]]“. Der Thron der Erde wird leer, und er sieht einen anderen, ==hoch und erhaben==, und die Säume des Gewandes füllen das *hékhāl* (*Jesaja* 6:1).
 
 *Səřāfīm* rufen einander *qādōsh* zu (קָדוֹשׁ), dreimal — das Adjektiv zu **qodèsh**. Er selbst entdeckt, dass ==seine Lippen unrein sind==, inmitten eines Volkes mit unreinen Lippen. Eine Glut, vom Altar genommen, berührt sie.
 
@@ -36,11 +36,11 @@ Er spricht nicht nur: ==Sein Haus spricht==. Seine Frau wird *ha-nəvīʾāh* ge
 
 Er sagt es selbst: „*Ich und die Kinder, die* **YHWH** *mir gegeben hat, wir sind Zeichen*“ (*Jesaja* 8:18). Und drei Jahre lang geht er nackt und barfuß, ==ein lebendes Zeichen== gegen [[Mitsřayim]] und [[Koush|Kūsh]] (*Jesaja* 20:3).
 
-Als das Heer von [[ʾAssur|ʾAshshūř]] die Stadt einschließt, zerreißt der König [[Ḥizqiyyāhū]] seine Kleider und schickt Männer zu Yəshaʿyāhū (*2. Könige* 19:2). Die Antwort kommt: Die Stadt wird nicht eingenommen. Und so geschieht es.
+Als das Heer von [[ʾAssur|ʾAshshūř]] die Stadt einschließt, zerreißt der König [[ḤizqiYYāhū]] seine Kleider und schickt Männer zu YəshaʿYāhū (*2. Könige* 19:2). Die Antwort kommt: Die Stadt wird nicht eingenommen. Und so geschieht es.
 
 ## Das Buch, das seinen Namen trägt
 
-*Yəshaʿyāhū*, das die ONT zu den **Nəvīʾīm** stellt — nach [[Yirmeyahu|Yiřməyāhū]] und [[Yeḥezqeʾl|Yəḥèzqéʾl]], um mit dem Trost zu enden. Dort liest man die sechs Fähigkeiten der **řūaḥ** von **YHWH**, die auf dem verheißenen König ruhen: **ḥokhmāh** und **bīnāh**, **ʿétsāh** und **gəvūřāh**, **daʿath** und **yiřʾāh** (*Jesaja* 11:2-3).
+*YəshaʿYāhū*, das die ONT zu den **Nəvīʾīm** stellt — nach [[Yirmeyahu|YiřməYāhū]] und [[Yeḥezqeʾl|YəḥèzqÉʾl]], um mit dem Trost zu enden. Dort liest man die sechs Fähigkeiten der **řūaḥ** von **YHWH**, die auf dem verheißenen König ruhen: **ḥokhmāh** und **bīnāh**, **ʿétsāh** und **gəvūřāh**, **daʿath** und **yiřʾāh** (*Jesaja* 11:2-3).
 
 Und seine Rolle ist es, die man [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in der Versammlung von [[Natsrat|Nātsəřath]] reicht. Er rollt sie auf und liest: *die* **řūaḥ** *ist auf mir … um zu verkünden* (*lə-vasséř* / לְבַשֵּׂר) *den* **ʿănāwīm** — das Verb des **məvasséř** (*Lukas* 4:17-21; *Jesaja* 61:1). ==Ein Mann, der nach der Befreiung benannt ist, liest die Rolle eines Mannes, der nach der Befreiung benannt ist.== [[Loukas|Lūqās]] weist nicht darauf hin.
 
@@ -64,15 +64,15 @@ Dieses *-yāhū* trug den Namen von **YHWH**. Auf Griechisch hört man ihn nicht
 
 Dieselbe Wurzel: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Hōshéaʿ]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
-Die Könige seiner Zeit: [[ʿUzziyyāhū]], [[ʾĀḥāz]], [[Ḥizqiyyāhū]].
+Die Könige seiner Zeit: [[ʿUzziYYāhū]], [[ʾĀḥāz]], [[ḤizqiYYāhū]].
 
-Die anderen **nəvīʾīm**: [[Yirmeyahu|Yiřməyāhū]], [[Yeḥezqeʾl|Yəḥèzqéʾl]] — und [[Mīkhāh]], sein Zeitgenosse, der ==dasselbe Orakel== von den Schwertern trägt, die zu Pflugscharen werden (*Jesaja* 2:4; *Micha* 4:3).
+Die anderen **nəvīʾīm**: [[Yirmeyahu|YiřməYāhū]], [[Yeḥezqeʾl|YəḥèzqÉʾl]] — und [[Mīkhāh]], sein Zeitgenosse, der ==dasselbe Orakel== von den Schwertern trägt, die zu Pflugscharen werden (*Jesaja* 2:4; *Micha* 4:3).
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū, Sohn von Yədūthūn]]
+- [[Yeshaʿyahu-fils-de-Yedutun|YəshaʿYāhū, Sohn von Yədūthūn]]
 
 ## Woher wir das wissen
 
@@ -80,7 +80,7 @@ Eine weitere Person trägt ihn.
 - [James K. Aitken und Graham I. Davies, „ישׁע, to save, help“, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, aktualisiert 2023. Sie berichten von der Erklärung durch „weit sein“ und sagen, warum sie bestritten wird.
 - [„The Great Isaiah Scroll“](http://dss.collections.imj.org.il/isaiah), Israel-Museum. Die Seite zeigt die ganze Rolle und gibt das Datum an, um 125 vor unserer Zeitrechnung, und die vierundfünfzig Spalten.
 - [*Jesus Sirach* 48:24](https://www.sefaria.org/Ben_Sira.48.24), im hebräischen Text: „mit einer **řūaḥ** der **gəvūřāh** sah er das Ende“.
-- [*Das Martyrium des Jesaja*, Kapitel 5](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/), übersetzt von R. H. Charles, 1913: Dort wird er mit einer Holzsäge zersägt. Auch der [Babylonische Talmud, *Yevamot* 49b](https://www.sefaria.org/Yevamot.49b), erzählt von diesem Tod: Yəshaʿyāhū hat sich in einer Zeder versteckt, und der König lässt den Baum zersägen.
+- [*Das Martyrium des Jesaja*, Kapitel 5](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/), übersetzt von R. H. Charles, 1913: Dort wird er mit einer Holzsäge zersägt. Auch der [Babylonische Talmud, *Yevamot* 49b](https://www.sefaria.org/Yevamot.49b), erzählt von diesem Tod: YəshaʿYāhū hat sich in einer Zeder versteckt, und der König lässt den Baum zersägen.
 - ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/): Der Name steht dort 22-mal.
 
 ## Source
@@ -89,3 +89,5 @@ Eine weitere Person trägt ihn.
 G2268 · Ἠσαΐας
 
 Mehrere Personen tragen diesen Namen; die Nummer 3470 gehört ihnen allen.
+
+Nature : personne

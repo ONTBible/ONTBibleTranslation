@@ -23,7 +23,7 @@ El griego puso a veces bajo el mismo nombre otros dos títulos hebreos, el *řo�
 
 ### Hombres y libros
 
-La palabra designa primero a los de antaño, por quienes habló **ʾĔlohīm**: así «*el* profētou [[Yoʾel|Yōʾél]]» (*Hechos de los Apóstoles* 2:16). Designa también sus libros. En el camino, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explica las Escrituras «*empezando por* [[Mosheh|Moshèh]] *y por todos los* profētōn» (*Lucas* 24:27).
+La palabra designa primero a los de antaño, por quienes habló **ʾĔlohīm**: así «*el* profētou [[Yoʾel|YōʾÉl]]» (*Hechos de los Apóstoles* 2:16). Designa también sus libros. En el camino, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explica las Escrituras «*empezando por* [[Mosheh|Moshèh]] *y por todos los* profētōn» (*Lucas* 24:27).
 
 Los hay vivos. [[Yehudah-surnomme-Barsabbas|Yəhūdāh]] y [[Silas]], «*que también eran* profētai», animan largamente a los hermanos (*Hechos de los Apóstoles* 15:32). En la lista de [[Shaʾul-de-Tarsos|Shāʾūl]] vienen en segundo lugar, después de los **shəlīḥīm** (*1 Corintios* 12:28).
 

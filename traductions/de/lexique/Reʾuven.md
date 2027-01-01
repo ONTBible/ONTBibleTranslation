@@ -68,3 +68,5 @@ Das Wort seiner Geburt: **ʿŏnī**, die Last, unter der man sich krümmt und di
 G4502 · Ῥουβήν
 
 Diese Nummer gilt auch für den Mann, etwa zwanzigmal; der hebräische Text nennt dort öfter den Stamm, etwa fünfzigmal.
+
+Nature : personne · peuple

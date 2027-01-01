@@ -17,13 +17,13 @@
 
 往上一章，[[Dawid|Dāwid]]（达¯威德）手下的名单，头一个是 [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]]（雅¯硕弗亚¯姆），他举起长矛对付三百个敌人。这一个呢，排在五个 [[Qoraḥ|Qořḥīm]]（廓尔希¯姆）人的最后（*历代志上* 12:7 (12:6)）。
 
-会是同一个人吗？那一个是 [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]（扎弗迪¯埃勒）的儿子，属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。这一个和 [[Yoʿezer|Yōʿèzèř]]（约¯爱择尔），还有从 [[Binyamin|Binyāmin]]（比恩雅¯米恩）来的人算在一起。所以一般认为是两个人。
+会是同一个人吗？那一个是 [[Zavdiʾel-pere-de-Yashovʿam|ZavdīʾÉl]]（扎弗迪¯埃勒）的儿子，属于 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）支派。这一个和 [[Yoʿezer|Yōʿèzèř]]（约¯爱择尔），还有从 [[Binyamin|Binyāmin]]（比恩雅¯米恩）来的人算在一起。所以一般认为是两个人。
 
 ## 同名的人
 
 另有一个人也叫这个名字。
 
-- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām（雅¯硕弗亚¯姆），Zavdīʾél（扎弗迪¯埃勒）的儿子]]
+- [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām（雅¯硕弗亚¯姆），ZavdīʾÉl（扎弗迪¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 — · יָשׇׁבְעָם
 
 叫这个名字的不止一个人；编号 3434 是他们共用的。
+
+Nature : personne

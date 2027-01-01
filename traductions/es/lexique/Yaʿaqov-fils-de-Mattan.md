@@ -16,7 +16,7 @@
 
 *Mateo* escribe: «*Yaʿăqov engendró a [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]*» (*Mateo* 1:16). Lucas, en cambio, llama a [[Yosef-epoux-de-Miryam|Yōséf]] hijo de [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Lucas* 3:23). Las dos listas dan, pues, un padre diferente al mismo hombre, y ninguna explica la otra.
 
-Yaʿăqov y su hijo llevan juntos los nombres de un padre y un hijo mucho más antiguos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que recibió el nombre de [[Yisraʾel|Yisřāʾél]], y [[Yosef-fils-de-Yaʿaqov|Yōséf]], vendido por sus hermanos a [[Mitsrayim|Mitsřayim]]. El texto no hace ningún comentario al respecto.
+Yaʿăqov y su hijo llevan juntos los nombres de un padre y un hijo mucho más antiguos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que recibió el nombre de [[Yisraʾel|YisřāʾÉl]], y [[Yosef-fils-de-Yaʿaqov|Yōséf]], vendido por sus hermanos a [[Mitsrayim|Mitsřayim]]. El texto no hace ningún comentario al respecto.
 
 ## En griego
 
@@ -51,3 +51,5 @@ Otras cuatro personas lo llevan.
 G2384 · Ἰακώβ
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

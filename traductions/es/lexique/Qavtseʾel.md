@@ -1,4 +1,4 @@
-# Qavtsəʾél
+# QavtsəʾÉl
 
 ## Pronunciación
 
@@ -12,19 +12,19 @@
 
 ## El **Shém**
 
-(*Qavtsəʾél* / קַבְצְאֵל). El nombre dice probablemente «**ʾÉl** reúne». Se oye en él *qāvats*, reunir, el gesto del pastor que junta a sus animales.
+(*QavtsəʾÉl* / קַבְצְאֵל). El nombre dice probablemente «**ʾÉl** reúne». Se oye en él *qāvats*, reunir, el gesto del pastor que junta a sus animales.
 
 ## En el extremo del país
 
-Es una ciudad del mediodía de [[Yehudah|Yəhūdāh]], muy cerca de la frontera de [[ʾEdom|ʾĔdōm]]. Cuando el texto cuenta las ciudades de la tribu, empieza por ese extremo, y Qavtsəʾél viene la primera (*Josué* 15:21).
+Es una ciudad del mediodía de [[Yehudah|Yəhūdāh]], muy cerca de la frontera de [[ʾEdom|ʾĔdōm]]. Cuando el texto cuenta las ciudades de la tribu, empieza por ese extremo, y QavtsəʾÉl viene la primera (*Josué* 15:21).
 
-Un hombre dio a conocer su nombre. [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] viene de allí. Un día de nieve, baja a una cisterna y mata allí a un león (*2 Samuel* 23:20). Un día mandará el ejército de [[Shelomoh|Shəlomoh]].
+Un hombre dio a conocer su nombre. [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]] viene de allí. Un día de nieve, baja a una cisterna y mata allí a un león (*2 Samuel* 23:20). Un día mandará el ejército de [[Shelomoh|Shəlomoh]].
 
-Después del exilio, gente de [[Yehudah|Yəhūdāh]] se instala allí de nuevo. El nombre se escribe entonces *Yəqavtsəʾél* (*Nehemías* 11:25). Ya nadie sabe dónde estaba la ciudad.
+Después del exilio, gente de [[Yehudah|Yəhūdāh]] se instala allí de nuevo. El nombre se escribe entonces *YəqavtsəʾÉl* (*Nehemías* 11:25). Ya nadie sabe dónde estaba la ciudad.
 
 ## Ver también
 
-El que viene de allí: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. El país: [[Yehudah|Yəhūdāh]], y [[ʾEdom|ʾĔdōm]] del otro lado.
+El que viene de allí: [[Benayahu-fils-de-Yehoyadaʿ|BənāYāhū]]. El país: [[Yehudah|Yəhūdāh]], y [[ʾEdom|ʾĔdōm]] del otro lado.
 
 ## Cómo lo sabemos
 
@@ -35,3 +35,5 @@ El que viene de allí: [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. El país: [
 ## Source
 
 6909 · קַבְצְאֵל
+
+Nature : lieu

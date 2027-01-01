@@ -18,7 +18,7 @@ Eine Sache *menei*, wenn sie dauert. Was jemand gebaut hat, hält der Prüfung s
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt es an 14 von 33 verglichenen Stellen (*ʿāmad* / עָמַד | *menō* / μένω) wieder, „aufrecht stehen“. An acht weiteren steht es für *qūm*, „aufstehen, sich erheben“. ==Wo das Griechische bleibt, steht das Hebräische oft aufrecht.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] schreibt, dass das Gras verdorrt und dass der **dāvāř** unseres **ʾĔlohīm** *yāqūm*, aufrecht steht, für immer (*Jesaja* 40:8). Der erste Brief von [[Kefaʾ|Kéfāʾ]] nimmt diesen Vers auf Griechisch auf: „*das Wort des Herrn* menei“ (*1. Petrus* 1:25).
+[[Yeshaʿyahu|YəshaʿYāhū]] schreibt, dass das Gras verdorrt und dass der **dāvāř** unseres **ʾĔlohīm** *yāqūm*, aufrecht steht, für immer (*Jesaja* 40:8). Der erste Brief von [[Kefaʾ|Kéfāʾ]] nimmt diesen Vers auf Griechisch auf: „*das Wort des Herrn* menei“ (*1. Petrus* 1:25).
 
 ### In jemandem bleiben
 

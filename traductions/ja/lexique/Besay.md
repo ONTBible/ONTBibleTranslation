@@ -23,3 +23,5 @@ Bésay（ベーサィ）の一族は神殿に仕え、[[Bavel|Bāvèl]]（バー
 ## Source
 
 1153 · בֵּסַי
+
+Nature : personne

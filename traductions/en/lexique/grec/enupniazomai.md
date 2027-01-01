@@ -8,7 +8,7 @@
 
 ## What the word says
 
-[[Kefaʾ|Kéfāʾ]] explains what is happening in [[Yerushalayim|Yəřūshālayim]] with words of the **nāvīʾ** [[Yoʾel|Yōʾél]]: “*your young men will see visions, and your elders* enupniasthēsontai *with* enupniois” (*Acts of the Apostles* 2:17). The verb (*enupniazomai* / ἐνυπνιάζομαι) means to dream. The verb and the noun have the same root: they will “dream dreams”.
+[[Kefaʾ|Kéfāʾ]] explains what is happening in [[Yerushalayim|Yəřūshālayim]] with words of the **nāvīʾ** [[Yoʾel|YōʾÉl]]: “*your young men will see visions, and your elders* enupniasthēsontai *with* enupniois” (*Acts of the Apostles* 2:17). The verb (*enupniazomai* / ἐνυπνιάζομαι) means to dream. The verb and the noun have the same root: they will “dream dreams”.
 
 ==This doubling is in the Hebrew==: *ḥălomōth yaḥălomūn*, “they will dream dreams” (*Joel* 3:1 (2:28)). Hebrew puts the noun next to its verb, and the Greek followed it.
 

@@ -41,3 +41,5 @@ Eine weitere Person trägt ihn.
 — · רְחֹב
 
 Mehrere Personen tragen diesen Namen; die Nummer 7340 gehört ihnen allen.
+
+Nature : personne

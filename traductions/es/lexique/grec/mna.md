@@ -12,7 +12,7 @@ La *mna*, la mina, es un peso, y también ==una suma de dinero: cien dracmas==, 
 
 ### Una palabra venida de los semitas
 
-Los griegos no inventaron este nombre, lo recibieron del mundo semítico. El hebreo tiene el mismo: (*mānèh* / מָנֶה | *mna* / μνᾶ). El libro de [[Yeḥezqeʾl|Yəḥèzqéʾl]] fija su peso (*Ezequiel* 45:12).
+Los griegos no inventaron este nombre, lo recibieron del mundo semítico. El hebreo tiene el mismo: (*mānèh* / מָנֶה | *mna* / μνᾶ). El libro de [[Yeḥezqeʾl|YəḥèzqÉʾl]] fija su peso (*Ezequiel* 45:12).
 
 ### En un paño
 

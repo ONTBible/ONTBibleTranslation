@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*Mīkhal* / מִיכַל) — Michal in unseren Bibeln. Man liest darin gewöhnlich eine Kurzform von [[Mīkhāʾél]] — „==wer ist wie **ʾÉl**?==“ —, die Frage ohne ihr Ende. Die Herkunft ist nicht sicher, und die ONT gibt sie nicht als gesichert aus.
+(*Mīkhal* / מִיכַל) — Michal in unseren Bibeln. Man liest darin gewöhnlich eine Kurzform von [[MīkhāʾÉl]] — „==wer ist wie **ʾÉl**?==“ —, die Frage ohne ihr Ende. Die Herkunft ist nicht sicher, und die ONT gibt sie nicht als gesichert aus.
 
 ## Was der Text daraus macht
 
@@ -22,22 +22,24 @@ Da gibt [[Shaʾul-fils-de-Qish|Shāʾūl]] sie einem anderen Mann, Palti, Sohn v
 
 Das zweite Fenster. Die Lade von **YHWH** zieht in die Stadt von [[Dawid|Dāwid]] ein, und [[Dawid|Dāwid]] springt und dreht sich vor **YHWH**. „*Mīkhal, Tochter von [[Shaʾul-fils-de-Qish|Shāʾūl]], schaute durch das Fenster*“ — der Text sagt nicht „Frau von [[Dawid|Dāwid]]“ — „*und sie verachtete ihn in ihrem **lév***“ (*2. Samuel* 6:16).
 
-Sie geht ihm entgegen, und ihre Rede handelt von der **kāvōd**: „*Was für eine **kāvōd** hat er sich heute gegeben, der **mèlèkh** von [[Yisřāʾél]], als er sich vor den Dienerinnen seiner Knechte entblößte!*“ [[Dawid|Dāwid]] antwortet ihr mit demselben Wort: Bei eben diesen Dienerinnen ==wird er Gewicht haben== (*2. Samuel* 6:20-22). Der Streit geht um das, was Gewicht hat.
+Sie geht ihm entgegen, und ihre Rede handelt von der **kāvōd**: „*Was für eine **kāvōd** hat er sich heute gegeben, der **mèlèkh** von [[YisřāʾÉl]], als er sich vor den Dienerinnen seiner Knechte entblößte!*“ [[Dawid|Dāwid]] antwortet ihr mit demselben Wort: Bei eben diesen Dienerinnen ==wird er Gewicht haben== (*2. Samuel* 6:20-22). Der Streit geht um das, was Gewicht hat.
 
 Das Kapitel endet mit einem Satz: „*Und Mīkhal, Tochter von [[Shaʾul-fils-de-Qish|Shāʾūl]], hatte kein Kind bis zum Tag ihres Todes*“ (*2. Samuel* 6:23). Der Text stellt ihn einfach dahinter, ==ohne zu sagen, woraus er folgt==.
 
-Ein letzter Vers nennt sie noch, und er macht Schwierigkeiten. *2. Samuel* 21:8 spricht von den fünf Söhnen, „*die Mīkhal, Tochter von [[Shaʾul-fils-de-Qish|Shāʾūl]], dem [[ʿAdriʾel|ʿAdřīʾél]] gebar*“. Aber [[ʿAdriʾel|ʿAdřīʾél]] war der Mann ihrer Schwester [[Merav|Méřav]] (*1. Samuel* 18:19), und ein Teil der alten Übersetzungen, griechische und die syrische, liest hier „[[Merav|Méřav]]“. Der überlieferte Text löst den Widerspruch nicht auf.
+Ein letzter Vers nennt sie noch, und er macht Schwierigkeiten. *2. Samuel* 21:8 spricht von den fünf Söhnen, „*die Mīkhal, Tochter von [[Shaʾul-fils-de-Qish|Shāʾūl]], dem [[ʿAdriʾel|ʿAdřīʾÉl]] gebar*“. Aber [[ʿAdriʾel|ʿAdřīʾÉl]] war der Mann ihrer Schwester [[Merav|Méřav]] (*1. Samuel* 18:19), und ein Teil der alten Übersetzungen, griechische und die syrische, liest hier „[[Merav|Méřav]]“. Der überlieferte Text löst den Widerspruch nicht auf.
 
 ## Siehe auch
 
-Der Vater: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Der Bruder: [[Yehonatan|Yəhōnāthān]]. Der Mann: [[Dāwid]]. Der Name, dessen Kurzform der ihre wäre: [[Mīkhāʾél]].
+Der Vater: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Der Bruder: [[Yehonatan|Yəhōnāthān]]. Der Mann: [[Dāwid]]. Der Name, dessen Kurzform der ihre wäre: [[MīkhāʾÉl]].
 
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort 18-mal, in 17 Versen: zehnmal in *1. Samuel*, siebenmal in *2. Samuel*, einmal in *1. Chronik* (15:29), wo die Szene am Fenster wiederkehrt. Die Zählung der Stellen des Verbs *ʾāhav*, „lieben“, mit einer Frau als Subjekt ist am selben Text gemacht.
-- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מִיכַל: vielleicht eine Zusammenziehung von Mīkhāʾél. Sie halten Mīkhal in *2. Samuel* 21:8 für einen Fehler an der Stelle von Méřav.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort מִיכַל: vielleicht eine Zusammenziehung von MīkhāʾÉl. Sie halten Mīkhal in *2. Samuel* 21:8 für einen Fehler an der Stelle von Méřav.
 - [„Michal“, *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/michal), für die alten Übersetzungen von *2. Samuel* 21:8 und für den Verweis auf den Talmud (*Sanhedrin* 19b), der den Widerspruch bespricht.
 
 ## Source
 
 4324 · מִיכַל
+
+Nature : personne

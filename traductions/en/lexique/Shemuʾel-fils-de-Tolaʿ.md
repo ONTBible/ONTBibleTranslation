@@ -1,4 +1,4 @@
-# Shəmūʾél, son of Tōlāʿ
+# ShəmūʾÉl, son of Tōlāʿ
 
 ## Pronunciation
 
@@ -11,26 +11,26 @@
 
 ## The **Shém**
 
-(*Shəmūʾél* / שְׁמוּאֵל). The name probably means “name of **ʾÉl**”, name of God.
+(*ShəmūʾÉl* / שְׁמוּאֵל). The name probably means “name of **ʾÉl**”, name of God.
 
 ## The same name as the nāvīʾ
 
-This Shəmūʾél is the last named of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], in the tribe of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:2). He is at the head of a house of fighting men.
+This ShəmūʾÉl is the last named of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], in the tribe of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:2). He is at the head of a house of fighting men.
 
-Do not take him for the great [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, the one who carries the word of **YHWH** and who pours the oil on Dāwid's head. That one is the son of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]].
+Do not take him for the great [[Shemuʾel|ShəmūʾÉl]], the **nāvīʾ**, the one who carries the word of **YHWH** and who pours the oil on Dāwid's head. That one is the son of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]].
 
 ## See also
 
 House: [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], the father.
 
-Brothers: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|Řəfāyāh]], [[Yeriʾel|Yəřīʾél]], [[Yaḥmay]] and [[Yivsam|Yivsām]].
+Brothers: [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], [[Refayah-fils-de-Tolaʿ|ŘəfāYāh]], [[Yeriʾel|YəřīʾÉl]], [[Yaḥmay]] and [[Yivsam|Yivsām]].
 
 ## The same name
 
 Two other people bear it.
 
-- [[Shemuʾel|Shəmūʾél, son of ʾÈlqānāh]]
-- [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél, son of ʿAmmīhūd]]
+- [[Shemuʾel|ShəmūʾÉl, son of ʾÈlqānāh]]
+- [[Shemuʾel-fils-de-ʿAmmihud|ShəmūʾÉl, son of ʿAmmīhūd]]
 
 ## How we know this
 
@@ -43,3 +43,5 @@ Two other people bear it.
 — · שְׁמוּאֵל
 
 Several people bear this name; the number 8050 belongs to all of them.
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## La bataille contre Sīḥōn
 
-[[Yisraʾel|Yisřāʾél]] arrive du désert, à l'orient de la mer de Sel. Il demande à [[Siḥon|Sīḥōn]], **mèlèkh** du pays, de le laisser traverser par la route. [[Siḥon|Sīḥōn]] refuse et sort avec tout son peuple. La bataille a lieu à Yāhtsāh. [[Siḥon|Sīḥōn]] est battu et perd sa terre (*Nombres* 21:21-24). [[Mosheh|Moshèh]], puis [[Yiftaḥ|Yiftāḥ]], racontent encore cette journée (*Deutéronome* 2:32 ; *Juges* 11:20).
+[[Yisraʾel|YisřāʾÉl]] arrive du désert, à l'orient de la mer de Sel. Il demande à [[Siḥon|Sīḥōn]], **mèlèkh** du pays, de le laisser traverser par la route. [[Siḥon|Sīḥōn]] refuse et sort avec tout son peuple. La bataille a lieu à Yāhtsāh. [[Siḥon|Sīḥōn]] est battu et perd sa terre (*Nombres* 21:21-24). [[Mosheh|Moshèh]], puis [[Yiftaḥ|Yiftāḥ]], racontent encore cette journée (*Deutéronome* 2:32 ; *Juges* 11:20).
 
 La ville va à la tribu de [[Reʾuven|Řəʾūvén]], puis à des [[Lewi|Léwī]], la famille de [[Merari|Məřāřī]] (*Josué* 13:18 ; 21:36).
 
@@ -21,7 +21,7 @@ La ville va à la tribu de [[Reʾuven|Řəʾūvén]], puis à des [[Lewi|Léwī]
 
 Plus tard, elle est à [[Moʾav|Mōʾāv]]. *Ésaïe* et *Jérémie* y entendent les cris d'un pays qui tombe (*Ésaïe* 15:4 ; *Jérémie* 48:34).
 
-Une pierre gravée raconte ce changement. [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], y dit que le roi de [[Yisraʾel|Yisřāʾél]] s'était installé à Yahats, et qu'il la lui a prise.
+Une pierre gravée raconte ce changement. [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Moʾav|Mōʾāv]], y dit que le roi de [[Yisraʾel|YisřāʾÉl]] s'était installé à Yahats, et qu'il la lui a prise.
 
 L'endroit exact n'est pas connu.
 
@@ -40,3 +40,5 @@ La tribu : [[Reʾuven|Řəʾūvén]]. Le pays : [[Moʾav|Mōʾāv]].
 ## Source
 
 3096 · יַהְצָה
+
+Nature : lieu

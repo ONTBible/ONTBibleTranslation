@@ -16,13 +16,13 @@
 
 The king of [[Bavel|Bāvèl]] has had a dream, and no wise man has been able to tell him what it was. He condemns them all. ʾAřyōkh, the commander of his guard, goes out to carry out the order (*Daniel* 2:14).
 
-[[Daniyyeʾl|Dāniyyéʾl]] is on the list. He speaks to him with care and asks why the decision is so harsh. ʾAřyōkh could strike without a word. He explains the matter to him (*Daniel* 2:15). In this way [[Daniyyeʾl|Dāniyyéʾl]] gains time.
+[[Daniyyeʾl|DāniyyÉʾl]] is on the list. He speaks to him with care and asks why the decision is so harsh. ʾAřyōkh could strike without a word. He explains the matter to him (*Daniel* 2:15). In this way [[Daniyyeʾl|DāniyyÉʾl]] gains time.
 
 ## “I have found a man”
 
-During the night, [[Daniyyeʾl|Dāniyyéʾl]] receives the answer. He goes back to see ʾAřyōkh: do not kill the wise men, bring me in to the king, I will give him the meaning of his dream (*Daniel* 2:24).
+During the night, [[Daniyyeʾl|DāniyyÉʾl]] receives the answer. He goes back to see ʾAřyōkh: do not kill the wise men, bring me in to the king, I will give him the meaning of his dream (*Daniel* 2:24).
 
-ʾAřyōkh takes him there in great haste. He announces to the king: “*I have found a man among the exiles of [[Yehudah|Yəhūdāh]]*” (*Daniel* 2:25). He had not looked for him: it was [[Daniyyeʾl|Dāniyyéʾl]] who had come to him. After that, the book says no more about ʾAřyōkh.
+ʾAřyōkh takes him there in great haste. He announces to the king: “*I have found a man among the exiles of [[Yehudah|Yəhūdāh]]*” (*Daniel* 2:25). He had not looked for him: it was [[Daniyyeʾl|DāniyyÉʾl]] who had come to him. After that, the book says no more about ʾAřyōkh.
 
 ## The same name
 
@@ -42,3 +42,5 @@ One other person bears it.
 — · אַרְיוֹךְ
 
 Several people bear this name; the number 746 belongs to all of them.
+
+Nature : personne

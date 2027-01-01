@@ -10,7 +10,7 @@
 
 „*Sie legte ihn in eine Futterkrippe,* dioti *in der Unterkunft kein Platz für sie war*“ (*Lukas* 2:7). Zuerst das Geschehen, dann der Grund. Das Wort (*dioti* / διότι) zieht einen kleinen Satz zusammen, *dia touto hoti*: „deswegen, weil …“. Es läuft in die andere Richtung als *dio*, „deshalb“, das vom Grund ausgeht.
 
-Meist hat es mehr Nachdruck als das einfache *hoti*, „weil“. Manchmal wird es leichter, und „denn“ genügt: „*Hab keine Angst,* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], dioti *deine Bitte ist erhört worden*“ (*Lukas* 1:13).
+Meist hat es mehr Nachdruck als das einfache *hoti*, „weil“. Manchmal wird es leichter, und „denn“ genügt: „*Hab keine Angst,* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], dioti *deine Bitte ist erhört worden*“ (*Lukas* 1:13).
 
 ### Das kī im Hebräischen
 

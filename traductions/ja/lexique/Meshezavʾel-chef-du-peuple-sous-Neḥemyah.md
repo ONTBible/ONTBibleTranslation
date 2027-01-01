@@ -1,4 +1,4 @@
-# Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Nəḥèmyāh（ネ˘ʿヘㇺヤー）の時代の民の長
+# MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長
 
 ## 発音
 
@@ -11,20 +11,20 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は救い出す」という意味です。**ʾÉl**（エーㇽ゚）は、神の名の単数の形です。
+(*MəshézavʾÉl* / מְשֵׁיזַבְאֵל)（メ˘シェーザヴエーㇽ゚）は「**ʾÉl**（エーㇽ゚）は救い出す」という意味です。**ʾÉl**（エーㇽ゚）は、神の名の単数の形です。
 
 ## 数ページの中に三度
 
-この名は、*ネヘミヤ記*にしか出てきません。[[Meshezavʾel-grand-pere-de-Meshullam|一人のMəshézavʾél（メ˘シェーザヴエーㇽ゚）]]は、城壁を築いた人の祖父です（*ネヘミヤ記* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|もう一人]]は、[[Paras|Pāřas]]（パーラㇲ）の**mèlèkh**（メレ゚ッㇸ）のもとで民のことを扱う[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）の父です（*ネヘミヤ記* 11:24）。
+この名は、*ネヘミヤ記*にしか出てきません。[[Meshezavʾel-grand-pere-de-Meshullam|一人のMəshézavʾél（メ˘シェーザヴエーㇽ゚）]]は、城壁を築いた人の祖父です（*ネヘミヤ記* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|もう一人]]は、[[Paras|Pāřas]]（パーラㇲ）の**mèlèkh**（メレ゚ッㇸ）のもとで民のことを扱う[[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]（ペ˘サ゚ʿㇵヤー）の父です（*ネヘミヤ記* 11:24）。
 
-ここにいるのは、誓約に印を押す長の二十四番目で、[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]（ツァードーʿㇰ）の前に挙げられます（*ネヘミヤ記* 10:22 (10:21)）。[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]（ペ˘サ゚ʿㇵヤー）の父かもしれません。本文ははっきり言っていません。
+ここにいるのは、誓約に印を押す長の二十四番目で、[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]（ツァードーʿㇰ）の前に挙げられます（*ネヘミヤ記* 10:22 (10:21)）。[[Petaḥyah-fils-de-Meshezavʾel|PəthaḥYāh]]（ペ˘サ゚ʿㇵヤー）の父かもしれません。本文ははっきり言っていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父]]
-- [[Meshezavʾel-pere-de-Petaḥyah|Məshézavʾél（メ˘シェーザヴエーㇽ゚）、Pəthaḥyāh（ペ˘サ゚ʿㇵヤー）の父]]
+- [[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）、Məshullām（メ˘シュッラ゚ーㇺ）の祖父]]
+- [[Meshezavʾel-pere-de-Petaḥyah|MəshézavʾÉl（メ˘シェーザヴエーㇽ゚）、PəthaḥYāh（ペ˘サ゚ʿㇵヤー）の父]]
 
 ## どうして分かるのか
 
@@ -38,3 +38,5 @@
 — · מְשֵׁיזַבְאֵל
 
 この名を持つ人は何人もいます。4898番は、その全員に共通の番号です。
+
+Nature : personne

@@ -11,7 +11,7 @@
 
 *Sunetos* is said of a person who understands. The verb (*sunetizō* / συνετίζω) is to make someone able to understand. The examples the dictionary gives all come from the Greek Bible. “*Make me understand*”, the psalm asks (*Psalms* 119:34). The Hebrew there has a verb from the family of **bīnāh**, discernment.
 
-Near the Garden, [[Mikhaʾel|Mīkhāʾél]] announces to [[Shet|Shéth]] what will come in the last times. A **qādōsh** people will rise again, and their evil **lév** will be taken from them. “*They will be given a* **lév** sunetizomenē *towards good*” (*Apocalypse of Moses*, chapter 13). So it is ==a **lév** that is taught to understand== what is good.
+Near the Garden, [[Mikhaʾel|MīkhāʾÉl]] announces to [[Shet|Shéth]] what will come in the last times. A **qādōsh** people will rise again, and their evil **lév** will be taken from them. “*They will be given a* **lév** sunetizomenē *towards good*” (*Apocalypse of Moses*, chapter 13). So it is ==a **lév** that is taught to understand== what is good.
 
 ## How we know this
 

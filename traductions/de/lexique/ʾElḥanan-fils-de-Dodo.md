@@ -14,7 +14,7 @@
 
 ## Unter den Dreißig
 
-Die Dreißig sind die Elitetruppe von [[Dawid|Dāwid]]. In der Liste kommt ʾÈlḥānān direkt nach [[ʿAsahʾel|ʿĂsāhʾél]], dem Bruder von [[Yoʾav|Yōʾāv]] (*2. Samuel* 23:24). Sein Vater ist [[Dodo-pere-d-ʾElḥanan|Dodō]], und er ist aus [[Beit-Leḥem|Béth Lèḥèm]], wie [[Dawid|Dāwid]].
+Die Dreißig sind die Elitetruppe von [[Dawid|Dāwid]]. In der Liste kommt ʾÈlḥānān direkt nach [[ʿAsahʾel|ʿĂsāhʾÉl]], dem Bruder von [[Yoʾav|Yōʾāv]] (*2. Samuel* 23:24). Sein Vater ist [[Dodo-pere-d-ʾElḥanan|Dodō]], und er ist aus [[Beit-Leḥem|Béth Lèḥèm]], wie [[Dawid|Dāwid]].
 
 [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Ein anderer ʾÈlḥānān]] aus [[Beit-Leḥem|Béth Lèḥèm]] hat einen Riesen aus [[Gat|Gath]] besiegt. Dessen Vater trägt einen anderen Namen. Man zählt sie also als zwei Männer, ohne es behaupten zu können.
 
@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · אֶלְחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 445 gehört ihnen allen.
+
+Nature : personne

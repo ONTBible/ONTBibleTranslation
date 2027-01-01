@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Qīsh* / קִישׁ): Man weiß nicht, was dieser Name bedeutet. Der Vater von [[Shaʾul-fils-de-Qish|Shāʾūl]], dem ersten **mèlèkh** (König) von [[Yisraʾel|Yisřāʾél]], heißt auch [[Qish|Qīsh]].
+(*Qīsh* / קִישׁ): Man weiß nicht, was dieser Name bedeutet. Der Vater von [[Shaʾul-fils-de-Qish|Shāʾūl]], dem ersten **mèlèkh** (König) von [[Yisraʾel|YisřāʾÉl]], heißt auch [[Qish|Qīsh]].
 
 ## Zwei Brüder, eine einzige Nachkommenschaft
 
@@ -19,7 +19,7 @@ Der Bruder stirbt ohne Sohn. Er hinterlässt Töchter, und sie heiraten ihre Vet
 
 ## Ein Name für die Losziehung
 
-[[Dawid|Dāwid]] lässt die Reihenfolge des Dienstes unter den Familien der [[Lewi|Ləwiyyim]] auslosen. Die Liste geht zuerst über [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] und vermerkt, dass er keinen Sohn hatte. Dann kommt Qīsh, mit [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1. Chronik* 24:29). Der Vers kündigt „*die Söhne von Qīsh*“ an, in der Mehrzahl, aber er nennt nur einen.
+[[Dawid|Dāwid]] lässt die Reihenfolge des Dienstes unter den Familien der [[Lewi|Ləwiyyim]] auslosen. Die Liste geht zuerst über [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] und vermerkt, dass er keinen Sohn hatte. Dann kommt Qīsh, mit [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]] (*1. Chronik* 24:29). Der Vers kündigt „*die Söhne von Qīsh*“ an, in der Mehrzahl, aber er nennt nur einen.
 
 ## Siehe auch
 
@@ -27,7 +27,7 @@ Das Haus: [[Maḥli-fils-de-Merari|Maḥlī]], der Vater.
 
 Die Brüder: [[Livni-fils-de-Maḥli|Livnī]] und [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]].
 
-Der Sohn: [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]].
+Der Sohn: [[Yeraḥmeʾel-fils-de-Qish|YəřaḥməʾÉl]].
 
 ## Derselbe Name
 
@@ -49,3 +49,5 @@ Drei weitere Personen tragen ihn.
 — · קִישׁ
 
 Mehrere Personen tragen diesen Namen; die Nummer 7027 gehört ihnen allen.
+
+Nature : personne

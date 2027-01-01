@@ -63,7 +63,7 @@
 
 ## Formes
 
-roʿim · roʿeh tsoʾn · Roʿeh
+roʿeh tsoʾn · Roʿeh
 
 ## Source
 

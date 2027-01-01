@@ -1,4 +1,4 @@
-# Ḥŏvayyāh
+# ḤŏvaYYāh
 
 ## Aussprache
 
@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Ḥŏvayyāh* / חֳבַיָּה) bedeutet „Yāh hat verborgen“, Yāh hat in Sicherheit gebracht. Yāh ist eine Kurzform von **YHWH**.
+(*ḤŏvaYYāh* / חֳבַיָּה) bedeutet „Yāh hat verborgen“, Yāh hat in Sicherheit gebracht. Yāh ist eine Kurzform von **YHWH**.
 
 ## Kohănīm ohne Register
 
-Drei Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind, sagen, sie seien Familien von **kohănīm**, denen, die im Heiligtum dienen. Die von Ḥŏvayyāh ist die erste, vor der von [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Esra* 2:61; *Nehemia* 7:63). Sie suchen ihre Namen in den Registern und finden sie nicht. Der Statthalter verbietet ihnen, den Anteil zu essen, der den **kohănīm** vorbehalten ist. Man wird warten müssen, bis ein **kohén** Gott befragen kann (*Esra* 2:62-63).
+Drei Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind, sagen, sie seien Familien von **kohănīm**, denen, die im Heiligtum dienen. Die von ḤŏvaYYāh ist die erste, vor der von [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Esra* 2:61; *Nehemia* 7:63). Sie suchen ihre Namen in den Registern und finden sie nicht. Der Statthalter verbietet ihnen, den Anteil zu essen, der den **kohănīm** vorbehalten ist. Man wird warten müssen, bis ein **kohén** Gott befragen kann (*Esra* 2:62-63).
 
 ## Woher wir das wissen
 
@@ -26,3 +26,5 @@ Drei Familien, die aus [[Bavel|Bāvèl]] heimgekehrt sind, sagen, sie seien Fami
 ## Source
 
 2252 · חֳבַיָּה
+
+Nature : personne

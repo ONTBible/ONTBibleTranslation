@@ -8,7 +8,7 @@
 
 A drop of dew comes loose and falls. Something falls from the rock. (*Apopiptō* / ἀποπίπτω) is to fall ==by coming unstuck==: *piptō*, to fall, with *apo*, “away from”.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] has not been able to see since the road. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] enters the house and lays his hands on him. “*And at once there* apepesan *from his eyes something like scales, and he recovered his sight*” (*Acts of the Apostles* 9:18). The text says “like”: it compares, it does not say that they were scales.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has not been able to see since the road. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] enters the house and lays his hands on him. “*And at once there* apepesan *from his eyes something like scales, and he recovered his sight*” (*Acts of the Apostles* 9:18). The text says “like”: it compares, it does not say that they were scales.
 
 ## How we know this
 

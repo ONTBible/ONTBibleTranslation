@@ -13,7 +13,7 @@
 
 ## La ville d'un juge
 
-Après la mort d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], un homme se lève pour sauver [[Yisraʾel|Yisřāʾél]] : [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Il est de la tribu de [[Yissakhar|Yissākhāř]], mais il n'habite pas chez les siens. Il vit à Shāmīř, « *dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]* » (*Juges* 10:1).
+Après la mort d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], un homme se lève pour sauver [[Yisraʾel|YisřāʾÉl]] : [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Il est de la tribu de [[Yissakhar|Yissākhāř]], mais il n'habite pas chez les siens. Il vit à Shāmīř, « *dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]* » (*Juges* 10:1).
 
 Il y juge le peuple pendant vingt-trois ans. Puis il meurt, et ==on l'enterre à Shāmīř== (*Juges* 10:2). C'est tout ce qu'on sait de la ville. Son emplacement n'est pas connu.
 
@@ -31,3 +31,5 @@ Celui qui y vit : [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Sa région : [[ʾEfrayim|�
 ## Source
 
 8069 · שָׁמִיר
+
+Nature : lieu

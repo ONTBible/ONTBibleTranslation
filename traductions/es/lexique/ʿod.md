@@ -19,7 +19,7 @@ El español la traduce bien. Lo que hay que ver es lo que pasa cuando se le pone
 
 Con esas dos palabritas se construyen las grandes promesas. Después de las aguas, **ʾĔlohīm** le dice a [[Noaḥ]]: «*ya no será eliminada toda carne por las aguas del **mabbūl**, y ya no habrá **mabbūl** para destruir la **ʾèřèts***» (*wə-loʾ yihyèh ʿōd mabbūl* / וְלֹא יִהְיֶה עוֹד מַבּוּל, *Génesis* 9:11). ==Dos veces *loʾ… ʿōd* en un solo versículo==, y una tercera cuatro versículos más adelante.
 
-La misma forma de hablar cambia un nombre: «*tu **shém** ya no se dirá [[ʾAvřām]]: será [[ʾAvřāhām]]*» (17:5). Y [[Yeshaʿyahu|Yəshaʿyāhū]] la usa para las armas: «*un **gōy** ya no levantará la espada contra un **gōy**, y ya no aprenderán la guerra*» (*Isaías* 2:4).
+La misma forma de hablar cambia un nombre: «*tu **shém** ya no se dirá [[ʾAvřām]]: será [[ʾAvřāhām]]*» (17:5). Y [[Yeshaʿyahu|YəshaʿYāhū]] la usa para las armas: «*un **gōy** ya no levantará la espada contra un **gōy**, y ya no aprenderán la guerra*» (*Isaías* 2:4).
 
 ## Sin negación, lo que dura
 

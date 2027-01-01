@@ -19,7 +19,7 @@ En la Septuaginta, la traducción griega de la Biblia hebrea, la palabra corresp
 
 ### Doce veces doce
 
-El Apocalipsis lleva diecinueve de los veintitrés usos. Cuenta a los marcados con el sello: «*ciento cuarenta y cuatro* khiliades […] *de toda tribu de los hijos* de [[Yisraʾel|Yisřāʾél]]» (*Apocalipsis* 7:4). Siguen las tribus, doce *khiliades* para cada una.
+El Apocalipsis lleva diecinueve de los veintitrés usos. Cuenta a los marcados con el sello: «*ciento cuarenta y cuatro* khiliades […] *de toda tribu de los hijos* de [[Yisraʾel|YisřāʾÉl]]» (*Apocalipsis* 7:4). Siguen las tribus, doce *khiliades* para cada una.
 
 En otro lugar, la cuenta se desborda. Alrededor del trono, los **malʾākhīm** son «*miríadas de miríadas y* khiliades *de* khiliadōn» (*Apocalipsis* 5:11).
 

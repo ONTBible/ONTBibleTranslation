@@ -49,3 +49,5 @@ One other person bears it.
 — · שׁוּתֶלַח
 
 Several people bear this name; the number 7803 belongs to all of them.
+
+Nature : personne

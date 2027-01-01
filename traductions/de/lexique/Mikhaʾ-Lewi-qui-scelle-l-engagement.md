@@ -38,3 +38,5 @@ Zwei weitere Personen tragen ihn.
 — · מִיכָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 4316 gehört ihnen allen.
+
+Nature : personne

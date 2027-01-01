@@ -1,4 +1,4 @@
-# ʾAmtsī, son of Zəkhařyāh
+# ʾAmtsī, son of ZəkhařYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## In the family of a kohén
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is one of the **kohănīm**, those who serve at the sanctuary. He lives in [[Yerushalayim|Yəřūshālayim]], with 242 men of his family (*Nehemiah* 11:13). The book of *Nehemiah* gives six of his ancestors, and ʾAmtsī is the third (*Nehemiah* 11:12). The book of *Chronicles* introduces the same [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] but skips several names: it goes from [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] to [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12). ʾAmtsī is one of those left out.
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] is one of the **kohănīm**, those who serve at the sanctuary. He lives in [[Yerushalayim|Yəřūshālayim]], with 242 men of his family (*Nehemiah* 11:13). The book of *Nehemiah* gives six of his ancestors, and ʾAmtsī is the third (*Nehemiah* 11:12). The book of *Chronicles* introduces the same [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]] but skips several names: it goes from [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] to [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12). ʾAmtsī is one of those left out.
 
 ## See also
 
-House: [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh]], the father.
+House: [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh]], the father.
 
-Son: [[Pelalyah|Pəlalyāh]].
+Son: [[Pelalyah|PəlalYāh]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ One other person bears it.
 — · אַמְצִי
 
 Several people bear this name; the number 557 belongs to all of them.
+
+Nature : personne

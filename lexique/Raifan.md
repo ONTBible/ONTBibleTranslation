@@ -43,3 +43,5 @@ Celui qu'on nomme avec lui : [[Molekh|Molèkh]]. Celui qui parle : [[Stefanos]].
 G4481 · Ῥαιφάν
 
 L'hébreu d'*Amos* 5:26 porte un autre nom, כִּיּוּן, *kiyyūn*.
+
+Nature : dieu

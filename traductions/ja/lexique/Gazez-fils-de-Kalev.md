@@ -38,3 +38,5 @@ Gāzéz（ガーゼーㇲ゙）は、[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]（ʿ
 — · גָּזֵז
 
 この名を持つ人は何人もいます。1495番は、その全員に共通の番号です。
+
+Nature : personne

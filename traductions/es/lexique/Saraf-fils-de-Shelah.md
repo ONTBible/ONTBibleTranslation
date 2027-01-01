@@ -8,7 +8,7 @@
 
 ## El **Shém**
 
-(*Sāřāf* / שָׂרָף). El nombre significa «ardiente». La misma palabra designa la serpiente que [[Mosheh|Moshèh]] modela en el desierto (*Números* 21:8), y los seres de seis alas que ve [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 6:2).
+(*Sāřāf* / שָׂרָף). El nombre significa «ardiente». La misma palabra designa la serpiente que [[Mosheh|Moshèh]] modela en el desierto (*Números* 21:8), y los seres de seis alas que ve [[Yeshaʿyahu|YəshaʿYāhū]] (*Isaías* 6:2).
 
 ## Con Yōʾāsh, en Mōʾāv
 
@@ -29,3 +29,5 @@ Sus hermanos: [[ʿEr-fils-de-Shelah|ʿÉř]], [[Laʿdah|Laʿdāh]], [[Yoqim|Yōq
 ## Source
 
 8315 · שָׂרָף
+
+Nature : personne

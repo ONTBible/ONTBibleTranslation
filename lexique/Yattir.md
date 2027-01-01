@@ -39,3 +39,5 @@ Celui qui envoie le cadeau : [[Dawid|Dāwid]]. La ville d'où il part : [[Tsiqla
 ## Source
 
 3492 · יַתִּיר
+
+Nature : lieu

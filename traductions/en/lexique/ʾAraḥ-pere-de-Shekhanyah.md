@@ -1,4 +1,4 @@
-# ʾĀřaḥ, father of Shəkhanyāh
+# ʾĀřaḥ, father of ShəkhanYāh
 
 ## Pronunciation
 
@@ -14,13 +14,13 @@
 
 ## The grandfather of a bride
 
-ʾĀřaḥ is named to say whose son [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] is. The daughter of [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] married [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the man who tries to stop the wall of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 6:18).
+ʾĀřaḥ is named to say whose son [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] is. The daughter of [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] married [[Toviyyah-l-ʿAmmoni|TōviYYāh]], the man who tries to stop the wall of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 6:18).
 
-A large family that came back from [[Bavel|Bāvèl]] is also called [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemiah* 7:10 counts 652 men in it, *Ezra* 2:5 counts 775. [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] may have been part of it. “Son of ʾĀřaḥ” would then mean “from the family of ʾĀřaḥ”. The text does not decide.
+A large family that came back from [[Bavel|Bāvèl]] is also called [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemiah* 7:10 counts 652 men in it, *Ezra* 2:5 counts 775. [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]] may have been part of it. “Son of ʾĀřaḥ” would then mean “from the family of ʾĀřaḥ”. The text does not decide.
 
 ## See also
 
-Son: [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]].
+Son: [[Shekhanyah-fils-d-ʾAraḥ|ShəkhanYāh]].
 
 ## The same name
 
@@ -40,3 +40,5 @@ Two other people bear it.
 — · אָרַח
 
 Several people bear this name; the number 733 belongs to all of them.
+
+Nature : personne

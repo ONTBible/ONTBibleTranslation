@@ -15,7 +15,7 @@
 
 ### 一座城，一群人
 
-人也会被搅动。听说有个新生的王，“[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（亥¯喽¯代¯斯） etarakhthē，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）*全城的人也一样*”（*马太福音* 2:3）。害怕离得不远：[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]（泽桦尔雅¯°）心里慌乱时，同一句话里害怕就落到他身上（*路加福音* 1:12）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）用这个动词说那些用另一个消息搅扰加拉太人的人（*加拉太书* 1:7）。
+人也会被搅动。听说有个新生的王，“[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（亥¯喽¯代¯斯） etarakhthē，[[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）*全城的人也一样*”（*马太福音* 2:3）。害怕离得不远：[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]（泽桦尔雅¯°）心里慌乱时，同一句话里害怕就落到他身上（*路加福音* 1:12）。[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）用这个动词说那些用另一个消息搅扰加拉太人的人（*加拉太书* 1:7）。
 
 ### 在里面
 

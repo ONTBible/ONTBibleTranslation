@@ -8,7 +8,7 @@
 
 ## What the word says
 
-In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]]: he is sent “*to proclaim a* dekton *year of* **YHWH**” (*Luke* 4:19). Shortly after, he says to those listening to him: “*no* **nāvīʾ** *is* dektos *in his homeland*” (*Luke* 4:24). ==The year is welcome, the one who announces it is not.==
+In [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reads the scroll of [[Yeshaʿyahu|YəshaʿYāhū]]: he is sent “*to proclaim a* dekton *year of* **YHWH**” (*Luke* 4:19). Shortly after, he says to those listening to him: “*no* **nāvīʾ** *is* dektos *in his homeland*” (*Luke* 4:24). ==The year is welcome, the one who announces it is not.==
 
 The adjective (*dektos* / δεκτός) comes from *dekhomai*, “to receive”. It is said of what people accept gladly.
 

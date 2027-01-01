@@ -10,7 +10,7 @@ Auf dem Meer, mitten im Sturm, ist der Himmel verschlossen: „*Weder Sonne noch
 
 Die Griechen verwenden es auch für den Feind, der plötzlich auftaucht, für einen Traum, für einen Gott, der sich sehen lässt.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] kündigt einen Aufgang von oben an, „*um denen zu* epifanai, *die in der Finsternis und im Schatten des Todes sitzen*“ (*Lukas* 1:79). Der Brief an [[Titos|Titos]] behält dieses Verb des Lichts für etwas, das man nicht mit den Augen sieht: „Epefanē *nämlich die Gunst von* **ʾĔlohīm**, *die befreit, für alle Menschen*“ (*Titus* 2:11).
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] kündigt einen Aufgang von oben an, „*um denen zu* epifanai, *die in der Finsternis und im Schatten des Todes sitzen*“ (*Lukas* 1:79). Der Brief an [[Titos|Titos]] behält dieses Verb des Lichts für etwas, das man nicht mit den Augen sieht: „Epefanē *nämlich die Gunst von* **ʾĔlohīm**, *die befreit, für alle Menschen*“ (*Titus* 2:11).
 
 ## Woher wir das wissen
 

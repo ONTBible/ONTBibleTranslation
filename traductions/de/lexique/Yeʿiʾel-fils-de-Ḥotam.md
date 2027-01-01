@@ -1,4 +1,4 @@
-# Yəʿīʾél, Sohn von Ḥōthām
+# YəʿīʾÉl, Sohn von Ḥōthām
 
 ## Aussprache
 
@@ -10,13 +10,13 @@
 
 ## Der **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל). Man weiß nicht, was dieser Name bedeutet. Am Ende erkennt man **ʾÉl**, „Gott“.
+(*YəʿīʾÉl* / יְעִיאֵל). Man weiß nicht, was dieser Name bedeutet. Am Ende erkennt man **ʾÉl**, „Gott“.
 
 ## So geschrieben, anders gelesen
 
-Die hebräische Handschrift bewahrt hier eine kleine Arbeitsspur. In die Zeile hat der Abschreiber Yəʿūʾél geschrieben, so wie er es übernommen hatte. Aber die Überlieferung verlangt, Yəʿīʾél zu lesen (*1. Chronik* 11:44). Ein Buchstabe trennt die beiden, ein ו oder ein י.
+Die hebräische Handschrift bewahrt hier eine kleine Arbeitsspur. In die Zeile hat der Abschreiber YəʿūʾÉl geschrieben, so wie er es übernommen hatte. Aber die Überlieferung verlangt, YəʿīʾÉl zu lesen (*1. Chronik* 11:44). Ein Buchstabe trennt die beiden, ein ו oder ein י.
 
-Yəʿīʾél kam zusammen mit seinem Bruder [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] zu [[Dawid|Dāwid]]. Der Vater der beiden ist aus [[ʿAroʿer|ʿĂřoʿéř]]. Beide stehen in der Liste der starken Männer.
+YəʿīʾÉl kam zusammen mit seinem Bruder [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] zu [[Dawid|Dāwid]]. Der Vater der beiden ist aus [[ʿAroʿer|ʿĂřoʿéř]]. Beide stehen in der Liste der starken Männer.
 
 ## Siehe auch
 
@@ -28,14 +28,14 @@ Der Bruder: [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]].
 
 Acht weitere Personen tragen ihn.
 
-- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél aus der Familie von ʾĂdonīqām]]
-- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél aus der Familie von Nəvō]]
-- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, Oberhaupt im Stamm Řəʾūvén]]
-- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, Oberhaupt der Ləwiyyim unter Yoʾshiyyāhū]]
-- [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél, Nachkomme von ʾĔlītsāfān]]
-- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, Sohn von Mattanyāh]]
-- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, Torhüter und Leierspieler]]
-- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, Schreiber von ʿUzziyyāhū]]
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|YəʿīʾÉl aus der Familie von ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|YəʿīʾÉl aus der Familie von Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|YəʿīʾÉl, Oberhaupt im Stamm Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|YəʿīʾÉl, Oberhaupt der Ləwiyyim unter YoʾshiYYāhū]]
+- [[Yeʿiʾel-descendant-d-ʾElitsafan|YəʿīʾÉl, Nachkomme von ʾĔlītsāfān]]
+- [[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl, Sohn von MattanYāh]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|YəʿīʾÉl, Torhüter und Leierspieler]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|YəʿīʾÉl, Schreiber von ʿUzziYYāhū]]
 
 ## Woher wir das wissen
 
@@ -49,3 +49,5 @@ Acht weitere Personen tragen ihn.
 — · יְעִיאֵל
 
 Mehrere Personen tragen diesen Namen; die Nummer 3273 gehört ihnen allen.
+
+Nature : personne

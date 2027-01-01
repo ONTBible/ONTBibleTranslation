@@ -41,3 +41,5 @@ Otra persona lo lleva.
 — · שַׁעַף
 
 Varias personas llevan este nombre; el número 8174 es el de todas ellas.
+
+Nature : personne

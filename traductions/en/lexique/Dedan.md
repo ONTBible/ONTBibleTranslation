@@ -46,3 +46,5 @@ A man bears it too.
 ## Source
 
 1719 a · דְּדָן
+
+Nature : personne · peuple · lieu

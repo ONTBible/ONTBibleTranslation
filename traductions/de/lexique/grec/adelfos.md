@@ -18,13 +18,13 @@ Der Plural *adelfoi* kann auch einen Bruder und eine Schwester meinen. Wenn ein 
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht es fast nur für (*ʾāḥ* / אָח | *adelfos* / ἀδελφός): an 565 von 587 verglichenen Stellen. Das hebräische Wort aber reicht weit. Es meint den Sohn derselben Mutter, dann den Verwandten, dann jeden Mann aus demselben Volk.
 
-*Deuteronomium* 15:3 zeigt es: Vom Fremden darf man die Schuld einfordern, dem eigenen *ʾāḥ* erlässt man sie. Genauso spricht [[Shaʾul-de-Tarsos|Shāʾūl]], wenn er an [[Yisraʾel|Yisřāʾél]] denkt: „*meine* adelfoi, *meine Verwandten nach dem* **bāsāř**“ (*Römer* 9:3).
+*Deuteronomium* 15:3 zeigt es: Vom Fremden darf man die Schuld einfordern, dem eigenen *ʾāḥ* erlässt man sie. Genauso spricht [[Shaʾul-de-Tarsos|Shāʾūl]], wenn er an [[Yisraʾel|YisřāʾÉl]] denkt: „*meine* adelfoi, *meine Verwandten nach dem* **bāsāř**“ (*Römer* 9:3).
 
 ### Die nicht dieselbe Mutter haben
 
 Die Jünger nennen sich untereinander so. Das taten nicht nur sie: Auch Griechen sagten es unter Mitgliedern desselben Kultes, desselben Vereins.
 
-Es kann schwerfallen, dieses Wort auszusprechen. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] tritt bei dem Mann ein, der gekommen war, um seine Leute festzunehmen, legt ihm die Hände auf und beginnt: „[[Shaʾul-de-Tarsos|Shāʾūl]], *Bruder*“ (*Apostelgeschichte* 9:17). Später schickt [[Shaʾul-de-Tarsos|Shāʾūl]] [[Onesimos|Onēsimos]] zu dessen Herrn zurück, „*nicht mehr als Sklaven, sondern als einen, der mehr ist als ein Sklave, als geliebten* adelfos“ (*Philemon* 1:16).
+Es kann schwerfallen, dieses Wort auszusprechen. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] tritt bei dem Mann ein, der gekommen war, um seine Leute festzunehmen, legt ihm die Hände auf und beginnt: „[[Shaʾul-de-Tarsos|Shāʾūl]], *Bruder*“ (*Apostelgeschichte* 9:17). Später schickt [[Shaʾul-de-Tarsos|Shāʾūl]] [[Onesimos|Onēsimos]] zu dessen Herrn zurück, „*nicht mehr als Sklaven, sondern als einen, der mehr ist als ein Sklave, als geliebten* adelfos“ (*Philemon* 1:16).
 
 ### Brüder oder Cousins?
 

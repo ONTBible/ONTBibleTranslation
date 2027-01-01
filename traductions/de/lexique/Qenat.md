@@ -33,3 +33,5 @@ Der sie einnimmt: [[Novaḥ]]. Die sie zurückerobern: [[Geshur|Gəshūř]], [[�
 ## Source
 
 7079 · קְנָת
+
+Nature : lieu

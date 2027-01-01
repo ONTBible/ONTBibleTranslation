@@ -12,7 +12,7 @@ El (*ōtion* / ὠτίον) es la oreja. La forma de la palabra dice «orejita»
 
 *Lucas* lo muestra en dos versículos. Uno de los que rodean a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le corta al servidor del **kohén gādōl** la oreja derecha, y *Lucas* escribe *ous* (*Lucas* 22:50). En el versículo siguiente, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] frena a los suyos, «*y, tocándole* el ōtiou, *lo curó*» (*Lucas* 22:51). Los tres usos de la palabra hablan de esa misma oreja.
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, los 11 usos comparados traducen todos (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). El hebreo tiene una manera hermosa de decir que se revela un secreto: «**YHWH** *le había destapado el oído a* [[Shemuʾel|Shəmūʾél]]» (*1 Samuel* 9:15). El griego conserva ahí *ōtion*.
+En la Septuaginta, la traducción griega de la Biblia hebrea, los 11 usos comparados traducen todos (*ʾozèn* / אֹזֶן | *ōtion* / ὠτίον). El hebreo tiene una manera hermosa de decir que se revela un secreto: «**YHWH** *le había destapado el oído a* [[Shemuʾel|ShəmūʾÉl]]» (*1 Samuel* 9:15). El griego conserva ahí *ōtion*.
 
 ## Cómo lo sabemos
 

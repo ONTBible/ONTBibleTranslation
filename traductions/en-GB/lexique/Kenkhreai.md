@@ -40,3 +40,5 @@ The one who serves the assembly: [[Foibe|Foibē]]. Those who board the ship: [[P
 G2747 · Κεγχρεαί
 
 This name comes to us only from the Greek.
+
+Nature : lieu

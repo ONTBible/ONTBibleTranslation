@@ -20,7 +20,7 @@
 
 Sa maison : [[Qots|Qōts]] son père.
 
-Ses frères : [[ʿAnuv|ʿĀnūv]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
+Son frère : [[ʿAnuv|ʿĀnūv]]. Peut-être ses frères : [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
 
 ## D'où nous le savons
 
@@ -31,3 +31,5 @@ Ses frères : [[ʿAnuv|ʿĀnūv]], [[Harum|Hāřūm]] et [[Yaʿbets|Yaʿbéts]].
 ## Source
 
 6637 · צֹבֵבָה
+
+Nature : personne

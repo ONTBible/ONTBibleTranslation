@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Léwī sent by Yəhōshāfāt
+# ShəmaʿYāhū, Léwī sent by Yəhōshāfāt
 
 ## Pronunciation
 
@@ -12,11 +12,11 @@
 
 ## The **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. *Yāhū* is a short form of **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. *Yāhū* is a short form of **YHWH**.
 
 ## Teaching from town to town
 
-[[Yehoshafat|Yəhōshāfāt]] has been **mèlèkh** of [[Yehudah|Yəhūdāh]] for three years. He sends sixteen men to teach in his towns: five **sāřīm**, his officials, then nine [[Lewi|Ləwiyyim]] and two **kohănīm**, who serve at the sanctuary. Shəmaʿyāhū is the first of the nine [[Lewi|Ləwiyyim]] (*2 Chronicles* 17:8).
+[[Yehoshafat|Yəhōshāfāt]] has been **mèlèkh** of [[Yehudah|Yəhūdāh]] for three years. He sends sixteen men to teach in his towns: five **sāřīm**, his officials, then nine [[Lewi|Ləwiyyim]] and two **kohănīm**, who serve at the sanctuary. ShəmaʿYāhū is the first of the nine [[Lewi|Ləwiyyim]] (*2 Chronicles* 17:8).
 
 They do not arrive empty-handed. They have with them “*the book of the tōřāh of **YHWH***” (*2 Chronicles* 17:9), his teaching put in writing. They go around all the towns, and they teach the people.
 
@@ -24,10 +24,10 @@ They do not arrive empty-handed. They have with them “*the book of the tōřā
 
 Four other people bear it.
 
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, distributor in the towns of the kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, brother of Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, father of ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, father of Dəlāyāhū]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, distributor in the towns of the kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, brother of KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, father of ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, father of DəlāYāhū]]
 
 ## How we know this
 
@@ -41,3 +41,5 @@ Four other people bear it.
 — · שְׁמַעְיָהוּ
 
 Several people bear this name; the number 8098 belongs to all of them.
+
+Nature : personne

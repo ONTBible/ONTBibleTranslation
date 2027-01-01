@@ -19,7 +19,7 @@ One frequent form, *hestēka*, carries both together: I stood up, and here I am,
 
 The Septuagint, the Greek translation of the Hebrew Bible, uses *histēmi* 294 times out of 453 for (*ʿāmad* / עָמַד | *histēmi* / ἵστημι), to stand. Much more rarely, 62 times, it is (*qūm* / קוּם | *histēmi* / ἵστημι), to get up.
 
-*ʿĀmad* also expresses a service. [[ʾEliyyahu|ʾÉliyyāhū]] swears by “**YHWH** […] *before whom I stand*” (*1 Kings* 17:1). The sons of [[Lewi-fils-de-Yaʿaqov|Léwī]] are set apart “*to stand before* **YHWH** *to serve him*” (*Deuteronomy* 10:8). When [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sees “*a* **malʾākh** *of the Lord standing to the right of the altar of incense*” (*Luke* 1:11), we may recognize this posture, in the place of the service.
+*ʿĀmad* also expresses a service. [[ʾEliyyahu|ʾÉliYYāhū]] swears by “**YHWH** […] *before whom I stand*” (*1 Kings* 17:1). The sons of [[Lewi-fils-de-Yaʿaqov|Léwī]] are set apart “*to stand before* **YHWH** *to serve him*” (*Deuteronomy* 10:8). When [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] sees “*a* **malʾākh** *of the Lord standing to the right of the altar of incense*” (*Luke* 1:11), we may recognize this posture, in the place of the service.
 
 ### To hold, not to fall
 
@@ -29,7 +29,7 @@ He says it of the *Tōřāh* too. Do we cancel it by trust? “*May that not hap
 
 ### Thirty coins
 
-To weigh, you set the metal on the scales, and the same verb is used. The chief **kohănīm** strike a deal with [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: “*they* estēsan *him thirty pieces of silver*” (*Matthew* 26:15). This can be understood as “they weighed out to him”, or “they fixed for him”. In [[Zekharyah-le-naviʾ|Zəkhařyāh]], the Hebrew does say: “*they weighed out my wages, thirty of silver*” (*Zechariah* 11:12), and there the Septuagint already writes *estēsan*.
+To weigh, you set the metal on the scales, and the same verb is used. The chief **kohănīm** strike a deal with [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]: “*they* estēsan *him thirty pieces of silver*” (*Matthew* 26:15). This can be understood as “they weighed out to him”, or “they fixed for him”. In [[Zekharyah-le-naviʾ|ZəkhařYāh]], the Hebrew does say: “*they weighed out my wages, thirty of silver*” (*Zechariah* 11:12), and there the Septuagint already writes *estēsan*.
 
 ## How we know this
 

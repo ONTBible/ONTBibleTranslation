@@ -17,7 +17,7 @@ In the Septuagint, the Greek translation of the Hebrew Bible, it almost always s
 
 ### Tomorrow we will die
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] takes up a sentence reported by [[Yeshaʿyahu|Yəshaʿyāhū]]: “*Let us eat and drink, for* aurion *we die*” (*1 Corinthians* 15:32). The Hebrew does have *māḥāř*: the city eats and drinks instead of weeping (*Isaiah* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] uses it for those who would say that the dead do not rise again.
+[[Shaʾul-de-Tarsos|Shāʾūl]] takes up a sentence reported by [[Yeshaʿyahu|YəshaʿYāhū]]: “*Let us eat and drink, for* aurion *we die*” (*1 Corinthians* 15:32). The Hebrew does have *māḥāř*: the city eats and drinks instead of weeping (*Isaiah* 22:13). [[Shaʾul-de-Tarsos|Shāʾūl]] uses it for those who would say that the dead do not rise again.
 
 ### What is not in our hands
 

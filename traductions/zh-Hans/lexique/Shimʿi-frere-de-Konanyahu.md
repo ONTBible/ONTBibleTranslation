@@ -1,4 +1,4 @@
-# Shimʿī（席姆依¯），Kōnanyāhū（科¯纳恩雅¯胡¯）的兄弟
+# Shimʿī（席姆依¯），KōnanYāhū（科¯纳恩雅¯胡¯）的兄弟
 
 ## 读音
 
@@ -14,11 +14,11 @@
 
 ## 哥哥的副手
 
-两兄弟负责圣殿的库房。[[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）总管。Shimʿī（席姆依¯）是“*副手*”（*历代志下* 31:12）。百姓送来的东西都交给他们：礼物，收成的十分之一，还有专门留给 **YHWH** 的东西。有十个监督“*在 [[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）和他兄弟 Shimʿī（席姆依¯）的手下*”（*历代志下* 31:13）。可见文本总是把两个人写在一起。
+两兄弟负责圣殿的库房。[[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）总管。Shimʿī（席姆依¯）是“*副手*”（*历代志下* 31:12）。百姓送来的东西都交给他们：礼物，收成的十分之一，还有专门留给 **YHWH** 的东西。有十个监督“*在 [[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）和他兄弟 Shimʿī（席姆依¯）的手下*”（*历代志下* 31:13）。可见文本总是把两个人写在一起。
 
 ## 另见
 
-兄弟：[[Konanyahu|Kōnanyāhū]]（科¯纳恩雅¯胡¯）。
+兄弟：[[Konanyahu|KōnanYāhū]]（科¯纳恩雅¯胡¯）。
 
 ## 同名的人
 
@@ -36,7 +36,7 @@
 - [[Shimʿi-fils-de-Gog|Shimʿī（席姆依¯），Gōg（戈¯格）的儿子]]
 - [[Shimʿi-fils-de-Iosekh|Shimʿī（席姆依¯），Iōsēkh（怡欧¯塞¯赫）的儿子]]
 - [[Shimʿi-fils-de-Livni|Shimʿī（席姆依¯），Livnī（利弗尼¯）的儿子]]
-- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），Pədāyāh（珀达¯雅¯°）的儿子]]
+- [[Shimʿi-fils-de-Pedayah|Shimʿī（席姆依¯），PədāYāh（珀达¯雅¯°）的儿子]]
 - [[Shimʿi-fils-de-Zakkur|Shimʿī（席姆依¯），Zakkūř（扎克库¯尔）的儿子]]
 - [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī（席姆依¯），看管 Dāwid（达¯威德）葡萄园的人]]
 - [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī（席姆依¯），Mořdŏkhay（摩尔多˘桦伊）的祖父]]
@@ -54,3 +54,5 @@
 — · שִׁמְעִי
 
 叫这个名字的不止一个人；编号 8096 是他们共用的。
+
+Nature : personne

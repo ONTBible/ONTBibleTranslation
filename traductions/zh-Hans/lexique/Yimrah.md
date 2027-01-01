@@ -31,3 +31,5 @@ Yimřāh（易姆喇¯°）是 [[Tsofaḥ|Tsōfaḥ]]（措¯法合）的第五�
 ## Source
 
 3236 · יִמְרָה
+
+Nature : personne

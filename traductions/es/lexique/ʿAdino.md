@@ -25,3 +25,5 @@ El otro libro que da esta lista tiene un texto más claro. El jefe se llama all�
 ## Source
 
 5722 · עֲדִינוֹ
+
+Nature : personne

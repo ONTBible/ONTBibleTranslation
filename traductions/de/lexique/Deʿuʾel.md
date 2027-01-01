@@ -1,4 +1,4 @@
-# Dəʿūʾél
+# DəʿūʾÉl
 
 ## Aussprache
 
@@ -11,17 +11,17 @@
 
 ## Der **Shém**
 
-(*Dəʿūʾél* / דְּעוּאֵל). Der Name verbindet das Verb *yādaʿ*, kennen, mit **ʾÉl**, Gott. Er bedeutet vielleicht „von **ʾÉl** gekannt“.
+(*DəʿūʾÉl* / דְּעוּאֵל). Der Name verbindet das Verb *yādaʿ*, kennen, mit **ʾÉl**, Gott. Er bedeutet vielleicht „von **ʾÉl** gekannt“.
 
 ## Ein Buchstabe, der sich ändert
 
-Viermal nennt die Bibel diesen Mann Dəʿūʾél (*Numeri* 1:14; 7:42; 7:47; 10:20). Ein einziges Mal, im Kapitel über das Lager, nennt sie ihn Řəʿūʾél (*Numeri* 2:14).
+Viermal nennt die Bibel diesen Mann DəʿūʾÉl (*Numeri* 1:14; 7:42; 7:47; 10:20). Ein einziges Mal, im Kapitel über das Lager, nennt sie ihn ŘəʿūʾÉl (*Numeri* 2:14).
 
 Der ganze Unterschied liegt am ersten Buchstaben. Im Hebräischen sehen das *d* und das *r* fast gleich aus: ד und ר. Nur eine kleine Ecke, oben rechts, trennt sie. Es ist also möglich, dass ein Abschreiber den einen für den anderen gehalten hat. Es kann auch sein, dass der Mann unter beiden Namen bekannt war. Der Text entscheidet es nicht.
 
 ## Der Vater von ʾÈlyāsāf
 
-Dəʿūʾél ist aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]]. Sein Sohn [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] ist dessen Oberhaupt zur Zeit von [[Mosheh|Moshèh]]. Die Bibel erwähnt den Vater nur, um den Sohn vorzustellen, und erzählt nichts von ihm.
+DəʿūʾÉl ist aus dem Stamm [[Gad-fils-de-Yaʿaqov|Gād]]. Sein Sohn [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] ist dessen Oberhaupt zur Zeit von [[Mosheh|Moshèh]]. Die Bibel erwähnt den Vater nur, um den Sohn vorzustellen, und erzählt nichts von ihm.
 
 ## Siehe auch
 
@@ -36,3 +36,5 @@ Der Sohn: [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]].
 ## Source
 
 1845 · דְּעוּאֵל
+
+Nature : personne

@@ -15,7 +15,7 @@
 
 ## 説き明かす人々の中に
 
-Shabbəthay（シャッベ˘サ゚ィ）は、民に*tōřāh*（トーラー）を分からせる十三人の六番目で、[[ʿAqquv-qui-explique-la-torah|ʿAqqūv]]（ʿアッʿクーヴ）と[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]（ホーディッヤー）の間にいます（*ネヘミヤ記* 8:7）。
+Shabbəthay（シャッベ˘サ゚ィ）は、民に*tōřāh*（トーラー）を分からせる十三人の六番目で、[[ʿAqquv-qui-explique-la-torah|ʿAqqūv]]（ʿアッʿクーヴ）と[[Hodiyyah-qui-explique-la-torah|HōdiYYāh]]（ホーディッヤー）の間にいます（*ネヘミヤ記* 8:7）。
 
 「[[Lewi|Léwī]]（レ゚ーウィー）*の人*」である[[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]]（シャッベ˘サ゚ィ）が、すでに、よその国の女性との結婚の件に関わっていました（*エズラ記* 10:15）。[[Shabbetay-charge-des-travaux-du-dehors|また別の一人]]は、[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の長で、神殿の外の仕事を率います（*ネヘミヤ記* 11:16）。めずらしい名で、三人とも同じ時代の人です。一人の人なのかもしれませんが、本文は語っていません。
 
@@ -38,3 +38,5 @@ Shabbəthay（シャッベ˘サ゚ィ）は、民に*tōřāh*（トーラー）
 — · שַׁבְּתַי
 
 この名を持つ人は何人もいます。7678番は、その全員に共通の番号です。
+
+Nature : personne

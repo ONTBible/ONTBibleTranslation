@@ -10,7 +10,7 @@
 
 A man is put into the power of other people. He is (*ekdotos* / ἔκδοτος), “handed over”, especially when there is betrayal. The same word was used of a daughter given in marriage. It comes from *ekdidōmi*, “to give up, to hand over”.
 
-[[Kefaʾ|Kéfāʾ]] speaks of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in front of the people of [[Yisraʾel|Yisřāʾél]]: “*this man,* ekdoton *by the settled purpose and the foreknowledge* of **ʾĔlohīm**, *you nailed up by the hand of lawless men, and put to death*” (*Acts of the Apostles* 2:23). The sentence holds together the purpose of **ʾĔlohīm** and the act of human beings. It does not explain how.
+[[Kefaʾ|Kéfāʾ]] speaks of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in front of the people of [[Yisraʾel|YisřāʾÉl]]: “*this man,* ekdoton *by the settled purpose and the foreknowledge* of **ʾĔlohīm**, *you nailed up by the hand of lawless men, and put to death*” (*Acts of the Apostles* 2:23). The sentence holds together the purpose of **ʾĔlohīm** and the act of human beings. It does not explain how.
 
 ## How we know this
 

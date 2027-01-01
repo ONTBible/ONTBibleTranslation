@@ -25,3 +25,5 @@ Elle ne parle plus. Lui la mentionne encore : « *Mon haleine est devenue étr
 ## Source
 
 — · *(le texte ne donne pas son nom)*
+
+Nature : personne

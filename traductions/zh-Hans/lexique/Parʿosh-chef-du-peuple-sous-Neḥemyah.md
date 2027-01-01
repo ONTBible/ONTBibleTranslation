@@ -1,4 +1,4 @@
-# Pařʿosh（帕尔俄什），Nəḥèmyāh（讷鹤姆雅¯°）时期的百姓首领
+# Pařʿosh（帕尔俄什），NəḥèmYāh（讷鹤姆雅¯°）时期的百姓首领
 
 ## 读音
 
@@ -14,7 +14,7 @@
 
 ## 总是排第一
 
-数点从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的家族时，[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（帕尔俄什）是第一个：2172 人（*以斯拉记* 2:3）。在 [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（讷鹤姆雅¯°）的时候，百姓的首领在誓约上盖印，Pařʿosh（帕尔俄什）还是第一个（*尼希米记* 10:15 (10:14)）。
+数点从 [[Bavel|Bāvèl]]（巴¯苇勒）归来的家族时，[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（帕尔俄什）是第一个：2172 人（*以斯拉记* 2:3）。在 [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（讷鹤姆雅¯°）的时候，百姓的首领在誓约上盖印，Pařʿosh（帕尔俄什）还是第一个（*尼希米记* 10:15 (10:14)）。
 
 这两件事中间，过了好几代人。盖印的首领也许和祖先同名，或者他是用家族的名义盖的。文本没有说。
 
@@ -23,8 +23,8 @@
 另有三个人也叫这个名字。
 
 - [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh（帕尔俄什），第一批回归者中一个家族的祖先]]
-- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（帕尔俄什），Zəkhařyāh（泽桦尔雅¯°）的祖先]]
-- [[Parʿosh-pere-de-Pedayah|Pařʿosh（帕尔俄什），Pədāyāh（珀达¯雅¯°）的父亲]]
+- [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh（帕尔俄什），ZəkhařYāh（泽桦尔雅¯°）的祖先]]
+- [[Parʿosh-pere-de-Pedayah|Pařʿosh（帕尔俄什），PədāYāh（珀达¯雅¯°）的父亲]]
 
 ## 我们从哪里知道
 
@@ -38,3 +38,5 @@
 — · פַּרְעֹשׁ
 
 叫这个名字的不止一个人；编号 6551 是他们共用的。
+
+Nature : personne · peuple

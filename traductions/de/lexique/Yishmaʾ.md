@@ -13,13 +13,13 @@
 
 ## In der Gegend von ʿÉtām
 
-Yishmāʾ wird zwischen seinen Brüdern [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] und [[Yidbash|Yidbāsh]] genannt, mit ihrer Schwester (*1. Chronik* 4:3). Alle vier sind mit [[ʿEtam|ʿÉtām]] verbunden, einem Ort in [[Yehudah|Yəhūdāh]]. In der Höhlung eines Felsens von [[ʿEtam|ʿÉtām]] hat sich [[Shimshon|Shimshōn]], der Mann mit der gewaltigen Kraft, vor den [[Pelishtim|Pəlishtīm]] versteckt (*Richter* 15:8). Vielleicht handelt es sich um denselben Ort. Von Yishmāʾ hat man nur den Namen.
+Yishmāʾ wird zwischen seinen Brüdern [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]] und [[Yidbash|Yidbāsh]] genannt, mit ihrer Schwester (*1. Chronik* 4:3). Alle vier sind mit [[ʿEtam|ʿÉtām]] verbunden, einem Ort in [[Yehudah|Yəhūdāh]]. In der Höhlung eines Felsens von [[ʿEtam|ʿÉtām]] hat sich [[Shimshon|Shimshōn]], der Mann mit der gewaltigen Kraft, vor den [[Pelishtim|Pəlishtīm]] versteckt (*Richter* 15:8). Vielleicht handelt es sich um denselben Ort. Von Yishmāʾ hat man nur den Namen.
 
 ## Siehe auch
 
 Das Haus: [[Ḥur-de-Yehudah|Ḥūř]], der Vater.
 
-Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|Pənūʾél]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōvāl]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], [[Ḥaref|Ḥāřéf]], [[Yizreʿeʾl-de-ʿEtam|YizřəʿÈʾl]], [[Yidbash|Yidbāsh]], [[ha-Tslelponi|ha-Tslèlpōnī]], [[Penuʾel-pere-de-Gedor|PənūʾÉl]] und [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
 ## Woher wir das wissen
 
@@ -30,3 +30,5 @@ Die Geschwister: [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Shoval-fils-de-Ḥur|Shōv�
 ## Source
 
 3457 · יִשְׁמָא
+
+Nature : personne

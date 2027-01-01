@@ -17,7 +17,7 @@
 
 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] bedeutet „Sohn der rechten Hand“. ʾÉhūd ist aus diesem Stamm, und seine rechte Hand ist gebunden, sagt der Text: Er gebraucht die linke (*Richter* 3:15).
 
-[[Yisraʾel|Yisřāʾél]] zahlt [[ʿEglon|ʿÈglōn]], dem König von [[Moʾav|Mōʾāv]], seit achtzehn Jahren einen Tribut. ʾÉhūd bekommt den Auftrag, ihn zu überbringen. Er macht sich ein kurzes, zweischneidiges Schwert und versteckt es unter seinem Gewand, am rechten Oberschenkel. Ein Rechtshänder trägt seines auf der anderen Seite.
+[[Yisraʾel|YisřāʾÉl]] zahlt [[ʿEglon|ʿÈglōn]], dem König von [[Moʾav|Mōʾāv]], seit achtzehn Jahren einen Tribut. ʾÉhūd bekommt den Auftrag, ihn zu überbringen. Er macht sich ein kurzes, zweischneidiges Schwert und versteckt es unter seinem Gewand, am rechten Oberschenkel. Ein Rechtshänder trägt seines auf der anderen Seite.
 
 ## „Ich habe ein geheimes Wort“
 
@@ -33,7 +33,7 @@ Im Gebirge von [[ʾEfrayim|ʾÈfřayim]] bläst er den Schofar. Die Männer zieh
 
 Das Haus: [[Geraʾ-fils-de-Binyamin|Géřāʾ]], der Vater oder der Vorfahr.
 
-Vielleicht die Kinder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] und [[ʾAḥiḥud|ʾĂḥīḥud]].
+Vielleicht die Kinder: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] und [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Derselbe Name
 
@@ -53,3 +53,5 @@ Eine weitere Person trägt ihn.
 — · אֵהוּד
 
 Mehrere Personen tragen diesen Namen; die Nummer 164 gehört ihnen allen.
+
+Nature : personne

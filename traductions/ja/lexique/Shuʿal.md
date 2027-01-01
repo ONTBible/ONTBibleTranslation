@@ -24,7 +24,7 @@ Shūʿāl（シューʿアーㇽ゚）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshé
 
 兄弟：[[Suaḥ|Sūaḥ]]（スーァʿㇵ）、[[Ḥarnefer|Ḥařnèfèř]]（ʿハㇽネフェㇽ）、[[Beri|Béřī]]（ベーリー）、[[Yimrah|Yimřāh]]（イィㇺラー）、[[Betser|Bètsèř]]（ベツェㇽ）、[[Hod|Hōd]]（ホーㇳ゙）、[[Shammaʾ-fils-de-Tsofaḥ|Shammāʾ]]（シャㇺマーʾ）、[[Shilshah|Shilshāh]]（シㇽ゚シャー）、[[Yitran-fils-de-Tsofaḥ|Yithřān]]（イィㇲ゚ラーン）、[[Beʾeraʾ|Bəʾéřāʾ]]（ベ˘エーラーʾ）。
 
-子どもかもしれない人：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（アーラʿㇵ）、[[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]]（ʿハンニーエーㇽ゚）、[[Ritsyaʾ|Řitsyāʾ]]（リツヤーʾ）。
+子どもかもしれない人：[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]]（アーラʿㇵ）、[[Ḥanniʾel-fils-de-Shuʿal|ḤannīʾÉl]]（ʿハンニーエーㇽ゚）、[[Ritsyaʾ|Řitsyāʾ]]（リツヤーʾ）。
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@ Shūʿāl（シューʿアーㇽ゚）は、[[ʾAsher-fils-de-Yisraʾel|ʾĀshé
 ## Source
 
 7777 · שׁוּעָל
+
+Nature : personne · lieu

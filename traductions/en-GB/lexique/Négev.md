@@ -40,3 +40,5 @@ Who camps there: [[ʾAvřāhām]], [[Lōt]], [[Yitsḥāq]].
 ## Source
 
 5045 · נֶגֶב
+
+Nature : lieu

@@ -32,3 +32,5 @@ Sus hijos: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]
 ## Source
 
 2458 · חֶלְאָה
+
+Nature : personne

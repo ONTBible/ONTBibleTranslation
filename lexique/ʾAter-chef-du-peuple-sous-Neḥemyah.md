@@ -1,4 +1,4 @@
-# ʾĀtéř, chef du peuple sous Nəḥèmyāh
+# ʾĀtéř, chef du peuple sous NəḥèmYāh
 
 ## Prononciation
 
@@ -13,7 +13,7 @@
 
 ## Deux noms collés
 
-Au premier retour de [[Bavel|Bāvèl]], on comptait 98 « *fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]* » (*Néhémie* 7:21). ==Sur l'engagement du peuple, les deux mêmes noms se suivent encore : ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Néhémie* 10:18 (10:17)).
+Au premier retour de [[Bavel|Bāvèl]], on comptait 98 « *fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|ḤizqiYYāh]]* » (*Néhémie* 7:21). ==Sur l'engagement du peuple, les deux mêmes noms se suivent encore : ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|ḤizqiYYāh]]== (*Néhémie* 10:18 (10:17)).
 
 Est-ce un hasard ? Ce sont peut-être deux chefs de la même famille. Ou bien un seul nom double, qu'on a compté pour deux en recopiant la liste. Le texte ne permet pas de choisir.
 
@@ -35,3 +35,5 @@ Deux autres personnes le portent.
 — · אָטֵר
 
 Plusieurs personnes portent ce nom ; le numéro 333 est le leur à toutes.
+
+Nature : personne

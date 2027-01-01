@@ -20,7 +20,7 @@ You can also “hope in” a person, a turn of phrase the Greeks knew. This is h
 
 ### The gōyim and his name
 
-*Matthew* quotes the **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]: “*and in his* **shém** **gōyim** elpiousin” (*Matthew* 12:21). These are the words of the Septuagint. The Hebrew said something else: “*and for his* Tōřāh *the islands will wait*” (*Isaiah* 42:4). The verb there is *yāḥal*.
+*Matthew* quotes the **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]]: “*and in his* **shém** **gōyim** elpiousin” (*Matthew* 12:21). These are the words of the Septuagint. The Hebrew said something else: “*and for his* Tōřāh *the islands will wait*” (*Isaiah* 42:4). The verb there is *yāḥal*.
 
 ## How we know this
 

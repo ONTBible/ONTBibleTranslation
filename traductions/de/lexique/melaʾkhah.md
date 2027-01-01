@@ -19,7 +19,7 @@ So endet die erste Woche der Welt: „*Und* **ʾĔlohīm** **kālāh**, *am sieb
 
 ## Die Baustelle des Zeltes
 
-Im Buch Exodus steht das Wort auf Schritt und Tritt, denn dort wird das Zelt der Wüste gebaut. Der wichtigste Handwerker heißt [[Betsalʾel|Bətsalʾél]]. Er wird erfüllt mit **ḥokhmāh**, mit *təvūnāh*, mit **daʿath** „*und mit jeder* məlāʾkhāh“ (Exodus 31:3). Er schnitzt, er gießt Gold, und in die Zeltbahnen werden **kəřuvīm** gewebt (Exodus 36:8).
+Im Buch Exodus steht das Wort auf Schritt und Tritt, denn dort wird das Zelt der Wüste gebaut. Der wichtigste Handwerker heißt [[Betsalʾel|BətsalʾÉl]]. Er wird erfüllt mit **ḥokhmāh**, mit *təvūnāh*, mit **daʿath** „*und mit jeder* məlāʾkhāh“ (Exodus 31:3). Er schnitzt, er gießt Gold, und in die Zeltbahnen werden **kəřuvīm** gewebt (Exodus 36:8).
 
 Am Ende fällt der Satz aus der Genesis noch einmal: „*und* [[Mosheh|Moshèh]] **kālāh** *die* məlāʾkhāh“ (Exodus 40:33). Und nicht nur dieses Wort kehrt wieder.
 
@@ -40,7 +40,7 @@ Das Wort gehört aber nicht den Künstlern allein. Es passt auf jede Beschäftig
 
 „*Sechs Tage wirst du dienen, und du wirst deine ganze* məlāʾkhāh *tun. Und der siebte Tag ist* shabbāth *für* **YHWH**: *Du wirst keine* məlāʾkhāh *tun*“ (Exodus 20:9-10). Es ist das Wort vom siebten Tag der Welt, und der Text erinnert gleich danach daran.
 
-Was genau soll liegen bleiben? Eine vollständige Liste gibt das Gesetz nicht. [[Yirmeyahu|Yiřməyāhū]] nennt ein Beispiel: eine Last durch die Stadttore tragen (Jeremia 17:22). Es geht weniger darum, sich zu schonen. Die Arbeit selbst soll ruhen, für dich, die Kinder, die Knechte, die Tiere und den Fremden, der gerade bei dir ist.
+Was genau soll liegen bleiben? Eine vollständige Liste gibt das Gesetz nicht. [[Yirmeyahu|YiřməYāhū]] nennt ein Beispiel: eine Last durch die Stadttore tragen (Jeremia 17:22). Es geht weniger darum, sich zu schonen. Die Arbeit selbst soll ruhen, für dich, die Kinder, die Knechte, die Tiere und den Fremden, der gerade bei dir ist.
 
 ## Siehe auch
 

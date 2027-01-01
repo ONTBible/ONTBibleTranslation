@@ -16,19 +16,19 @@
 
 El ejército de los [[Pelishtim|Pəlishtīm]] acampa en [[Shunem|Shūném]], en la llanura (*1 Samuel* 28:4). El rey [[Shaʾul-fils-de-Qish|Shāʾūl]] tiene miedo, y **YHWH** ya no le responde. Pide que le busquen a una mujer que haga hablar a los muertos. Sus servidores saben adónde ir: «*Mira, hay una mujer en ʿÉn-Dōř*» (*1 Samuel* 28:7).
 
-Se cambia de ropa y parte de noche con dos hombres. En esa casa, [[La-femme-de-ʿEn-Dor|la mujer]] hace subir a [[Shemuʾel|Shəmūʾél]], que está muerto. El muerto le anuncia al rey la derrota. «*Mañana, tú y tus hijos estarán conmigo*» (*1 Samuel* 28:19). ==Es la última noche de [[Shaʾul-fils-de-Qish|Shāʾūl]].==
+Se cambia de ropa y parte de noche con dos hombres. En esa casa, [[La-femme-de-ʿEn-Dor|la mujer]] hace subir a [[Shemuʾel|ShəmūʾÉl]], que está muerto. El muerto le anuncia al rey la derrota. «*Mañana, tú y tus hijos estarán conmigo*» (*1 Samuel* 28:19). ==Es la última noche de [[Shaʾul-fils-de-Qish|Shāʾūl]].==
 
 ## Una ciudad que no fue tomada
 
 La aldea es más antigua que esta historia. Le toca a la tribu de [[Menashsheh|Mənashshèh]], con otras ciudades de la llanura (*Josué* 17:11). Pero [[Menashsheh|Mənashshèh]] no consigue tomarlas, y la gente de [[Kenaʿan|Kənaʿan]] se queda en ellas (*Josué* 17:12).
 
-Un salmo sitúa allí también el fin de los enemigos de [[Yisraʾel|Yisřāʾél]], los de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]: «*fueron destruidos en ʿÉn-Dōř*» (*Salmos* 83:11 (83:10)).
+Un salmo sitúa allí también el fin de los enemigos de [[Yisraʾel|YisřāʾÉl]], los de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]: «*fueron destruidos en ʿÉn-Dōř*» (*Salmos* 83:11 (83:10)).
 
 Se la suele buscar cerca de la montaña del [[Tavor|Tāvōř]]. Una aldea conservó allí mucho tiempo el nombre de Endur. Pero se excavó en ella sin encontrar nada antiguo. Otros sitúan ʿÉn-Dōř al otro lado de la llanura, al mediodía.
 
 ## Ver también
 
-La que vive allí: [[La-femme-de-ʿEn-Dor|la mujer de ʿÉn-Dōř]]. Los que se encuentran allí: [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Shemuʾel|Shəmūʾél]].
+La que vive allí: [[La-femme-de-ʿEn-Dor|la mujer de ʿÉn-Dōř]]. Los que se encuentran allí: [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Shemuʾel|ShəmūʾÉl]].
 
 ## Cómo lo sabemos
 
@@ -39,3 +39,5 @@ La que vive allí: [[La-femme-de-ʿEn-Dor|la mujer de ʿÉn-Dōř]]. Los que se 
 ## Source
 
 5874 · עֵין דּוֹר
+
+Nature : lieu

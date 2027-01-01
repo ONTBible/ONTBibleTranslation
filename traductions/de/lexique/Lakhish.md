@@ -15,11 +15,11 @@
 
 Lākhīsh bewacht die Hügel zwischen dem Meer und dem Bergland. Sein König schließt sich mit vier anderen gegen [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] zusammen. Die Stadt wird am zweiten Tag eingenommen, und [[Horam|Hořām]], der König von [[Gezer|Gèzèř]], der ihr zu Hilfe gekommen ist, wird geschlagen (*Josua* 10:31-33).
 
-[[Reḥavʿam|Řəḥavʿām]] befestigt sie (*2. Chronik* 11:9). Ein König von [[Yehudah|Yəhūdāh]], [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], flüchtet sich dorthin, als man ihn töten will. Man verfolgt ihn bis in die Stadt, und dort tötet man ihn (*2. Könige* 14:19).
+[[Reḥavʿam|Řəḥavʿām]] befestigt sie (*2. Chronik* 11:9). Ein König von [[Yehudah|Yəhūdāh]], [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāhū]], flüchtet sich dorthin, als man ihn töten will. Man verfolgt ihn bis in die Stadt, und dort tötet man ihn (*2. Könige* 14:19).
 
 ## Die Belagerung
 
-[[Sanḥeriv|Sanḥéřīv]], König von [[ʾAssur|ʾAshshūř]], hat die Städte von [[Yehudah|Yəhūdāh]] eingenommen. Er steht vor Lākhīsh. [[Ḥizqiyyahu|Ḥizqiyyāhū]] schreibt ihm: „*Ich habe gefehlt. Zieh von mir ab. Was du mir auferlegst, werde ich tragen*“ (*2. Könige* 18:14). Er zahlt dreihundert Talente Silber und dreißig Talente Gold. Das reicht nicht: Von Lākhīsh aus zieht [[Ravshaqeh|Řavshāqéh]] mit einem Heer nach [[Yerushalayim|Yəřūshālayim]] (18:17).
+[[Sanḥeriv|Sanḥéřīv]], König von [[ʾAssur|ʾAshshūř]], hat die Städte von [[Yehudah|Yəhūdāh]] eingenommen. Er steht vor Lākhīsh. [[Ḥizqiyyahu|ḤizqiYYāhū]] schreibt ihm: „*Ich habe gefehlt. Zieh von mir ab. Was du mir auferlegst, werde ich tragen*“ (*2. Könige* 18:14). Er zahlt dreihundert Talente Silber und dreißig Talente Gold. Das reicht nicht: Von Lākhīsh aus zieht [[Ravshaqeh|Řavshāqéh]] mit einem Heer nach [[Yerushalayim|Yəřūshālayim]] (18:17).
 
 [[Mikhah|Mīkhāh]], der aus [[Moreshet-Gat|Mōřèshèth]] in derselben Gegend kommt, spielt mit dem Namen. Das schnelle Pferd heißt *řèkhèsh*: „*Spann das schnelle Pferd vor den Wagen, Bewohnerin von Lākhīsh*“ (*Micha* 1:13). Man spannt wohl an, um zu fliehen.
 
@@ -45,3 +45,5 @@ Es ist Tell ed-Duweir, südlich von [[Gat|Gath]], in den Hügeln. Der Vorschlag 
 ## Source
 
 3923 · לָכִישׁ
+
+Nature : lieu

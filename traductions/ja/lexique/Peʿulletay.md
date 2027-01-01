@@ -22,7 +22,7 @@ Pəʿulləthay（ペ˘ʿウッレ゚˘サ゚ィ）で、[[ʿOved-ʾEdom|ʿOvéd 
 
 家：父[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]（ʿオヴェーㇳ゙・エ˘ドーㇺ）。
 
-兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]（ネ˘サ゚ンエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]]（ʿアㇺミーエーㇽ゚）。
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|ShəmaʿYāh]]（シェ˘マʿァヤー）、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]（イェ˘ホーザーヴァーㇳ゙）、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]（ヨーアーʿㇵ）、[[Sakhar|Sākhāř]]（サーッハーㇽ）、[[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]]（イィッサーッハーㇽ）、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾÉl]]（ʿアㇺミーエーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@ Pəʿulləthay（ペ˘ʿウッレ゚˘サ゚ィ）で、[[ʿOved-ʾEdom|ʿOvéd 
 ## Source
 
 6469 · פְּעֻלְּתַי
+
+Nature : personne

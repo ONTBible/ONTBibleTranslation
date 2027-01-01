@@ -53,3 +53,5 @@ Aquello con lo que lo relacionan los enviados: los **nəfīlīm**, y los **řəf
 6061 · עֲנָק
 
 El antepasado lleva el número 6061, y el pueblo, los ʿĂnāqīm, el 6062. *Josué* 21:11 lo escribe una vez ʿAnoq (עֲנוֹק).
+
+Nature : personne

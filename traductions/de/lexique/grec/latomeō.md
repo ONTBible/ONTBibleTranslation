@@ -10,7 +10,7 @@ Der Fels ist da, und man höhlt darin eine Kammer aus, indem man Stein wegnimmt.
 
 Beide Stellen sprechen vom selben Grab. [[Yosef-de-Harimataia|Yōséf von Harimathaia]] legt den Leichnam von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] „*in sein neues Grab, das er in den Felsen* elatomēsen“ (*Matthäus* 27:60). *Markus* spricht von „*einem Grab, das in den Felsen* lelatomēmenon *war*“ (*Markus* 15:46), und nennt den nicht, der es ausgehauen hat.
 
-Gebaut wird hier nichts: ==Man nimmt weg, und die Leere wird zu einem Ort.== Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Verb für die Zisternen, die der König [[ʿUzziyyahu|ʿUzziyyāhū]] graben lässt (*2. Chronik* 26:10).
+Gebaut wird hier nichts: ==Man nimmt weg, und die Leere wird zu einem Ort.== Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Verb für die Zisternen, die der König [[ʿUzziyyahu|ʿUzziYYāhū]] graben lässt (*2. Chronik* 26:10).
 
 ## Woher wir das wissen
 

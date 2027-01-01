@@ -1,4 +1,4 @@
-# ʾOtsèm, hijo de Yəřaḥməʾél
+# ʾOtsèm, hijo de YəřaḥməʾÉl
 
 ## Pronunciación
 
@@ -14,15 +14,15 @@
 
 ## Diez versículos después del otro
 
-Solo dos hombres se llaman así en la Biblia, y están en el mismo capítulo. El primero es [[ʾOtsem-fils-de-Yishay|un hermano de Dāwid]] (*1 Crónicas* 2:15). El segundo es este, cuarto hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:25).
+Solo dos hombres se llaman así en la Biblia, y están en el mismo capítulo. El primero es [[ʾOtsem-fils-de-Yishay|un hermano de Dāwid]] (*1 Crónicas* 2:15). El segundo es este, cuarto hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]] (*1 Crónicas* 2:25).
 
 En la lista, el hermano de [[Dawid|Dāwid]] viene primero. Pero este vivió mucho antes: es el nieto de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], un antepasado lejano de [[Dawid|Dāwid]].
 
 ## Ver también
 
-Su casa: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], su padre.
+Su casa: [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]], su padre.
 
-Sus hermanos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh]] y [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
+Sus hermanos: [[Ram-fils-de-Yeraḥmeʾel|Řām]], [[Bunah|Būnāh]], [[ʾOren|ʾOřèn]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiYYāh]] y [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## El mismo nombre
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · אֹצֶם
 
 Varias personas llevan este nombre; el número 684 es el de todas ellas.
+
+Nature : personne

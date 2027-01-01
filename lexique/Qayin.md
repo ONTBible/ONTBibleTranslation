@@ -78,3 +78,5 @@ Le peuple qui porte le même nom : les [[Qeni|Qénites]].
 
 7014 b · קַיִן
 G2535 · Κάϊν
+
+Nature : personne · peuple

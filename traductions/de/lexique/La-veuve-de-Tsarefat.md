@@ -2,7 +2,7 @@
 
 ## Zwei Stücke Holz
 
-Es regnet nicht mehr. [[ʾEliyyahu|ʾÉliyyāhū]] hat es angekündigt, und der Bach, aus dem er trank, ist ausgetrocknet. **YHWH** schickt ihn nach [[Tsarefat|Tsāřəfath]], bei [[Tsidon|Tsīdon]], außerhalb seines Landes: „*Siehe, ich habe dort einer Witwe befohlen, dich zu ernähren*“ (*1. Könige* 17:9). Der Text gibt ihren Namen nicht an.
+Es regnet nicht mehr. [[ʾEliyyahu|ʾÉliYYāhū]] hat es angekündigt, und der Bach, aus dem er trank, ist ausgetrocknet. **YHWH** schickt ihn nach [[Tsarefat|Tsāřəfath]], bei [[Tsidon|Tsīdon]], außerhalb seines Landes: „*Siehe, ich habe dort einer Witwe befohlen, dich zu ernähren*“ (*1. Könige* 17:9). Der Text gibt ihren Namen nicht an.
 
 Er findet sie am Eingang der Stadt. Sie sammelt Holz. Er bittet sie um Wasser, und sie geht welches holen. Er fügt hinzu: auch ein Stück Brot.
 
@@ -10,13 +10,13 @@ Da bleibt sie stehen: „*Ich habe nichts Gebackenes, nur eine Handvoll Mehl im 
 
 ## Zuerst für mich
 
-[[ʾEliyyahu|ʾÉliyyāhū]] sagt ihr, sie soll keine Angst haben, dann verlangt er viel: „*Mach mir zuerst davon einen kleinen Fladen*“ (*1. Könige* 17:13). Für sie und ihren Sohn kommt es danach. Er verspricht, dass Mehl und Öl nicht ausgehen werden bis zu dem Tag, an dem es regnet.
+[[ʾEliyyahu|ʾÉliYYāhū]] sagt ihr, sie soll keine Angst haben, dann verlangt er viel: „*Mach mir zuerst davon einen kleinen Fladen*“ (*1. Könige* 17:13). Für sie und ihren Sohn kommt es danach. Er verspricht, dass Mehl und Öl nicht ausgehen werden bis zu dem Tag, an dem es regnet.
 
 Sie tut es. „*Der Topf mit Mehl wurde nicht leer, und dem Krug fehlte es nicht an Öl*“ (*1. Könige* 17:16). Alle essen, lange Zeit.
 
 ## Ihr Sohn in ihren Armen
 
-Dann wird [[Le-fils-de-la-veuve-de-Tsarefat|ihr Sohn]] krank, und er hat keinen Atem mehr. Sie fährt [[ʾEliyyahu|ʾÉliyyāhū]] an: „*Was ist zwischen mir und dir, Mann von **ʾĔlohīm**? Du bist zu mir gekommen, um an meine Schuld zu erinnern und meinen Sohn zu töten!*“ (*1. Könige* 17:18). Welche Schuld? Der Text sagt es nicht.
+Dann wird [[Le-fils-de-la-veuve-de-Tsarefat|ihr Sohn]] krank, und er hat keinen Atem mehr. Sie fährt [[ʾEliyyahu|ʾÉliYYāhū]] an: „*Was ist zwischen mir und dir, Mann von **ʾĔlohīm**? Du bist zu mir gekommen, um an meine Schuld zu erinnern und meinen Sohn zu töten!*“ (*1. Könige* 17:18). Welche Schuld? Der Text sagt es nicht.
 
 Er nimmt das Kind aus ihren Armen und steigt in das obere Zimmer hinauf. Als er wieder herunterkommt, gibt er es ihr zurück: „*Sieh, dein Sohn lebt*“ (*1. Könige* 17:23).
 
@@ -24,7 +24,7 @@ Er nimmt das Kind aus ihren Armen und steigt in das obere Zimmer hinauf. Als er 
 
 ## Eine Fremde
 
-Jahrhunderte später erwähnt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sie vor den Leuten seiner Stadt. Es gab viele Witwen in [[Yisraʾel|Yisřāʾél]] zur Zeit der Dürre, und [[ʾEliyyahu|ʾÉliyyāhū]] wurde zu keiner von ihnen gesandt, „*sondern nach [[Tsarefat|Tsāřəfath]], im Land von [[Tsidon|Tsīdon]], zu einer Witwe*“ (*Lukas* 4:26). Die, die ihm zuhören, werden zornig.
+Jahrhunderte später erwähnt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sie vor den Leuten seiner Stadt. Es gab viele Witwen in [[Yisraʾel|YisřāʾÉl]] zur Zeit der Dürre, und [[ʾEliyyahu|ʾÉliYYāhū]] wurde zu keiner von ihnen gesandt, „*sondern nach [[Tsarefat|Tsāřəfath]], im Land von [[Tsidon|Tsīdon]], zu einer Witwe*“ (*Lukas* 4:26). Die, die ihm zuhören, werden zornig.
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Jahrhunderte später erwähnt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sie vor den Leu
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʾĂsařʾél
+# ʾĂsařʾÉl
 
 ## Pronunciación
 
@@ -10,15 +10,15 @@
 
 ## El **Shém**
 
-(*ʾĂsařʾél* / אֲשַׂרְאֵל). El nombre termina en **ʾÉl**, Dios. El sentido del comienzo no es seguro.
+(*ʾĂsařʾÉl* / אֲשַׂרְאֵל). El nombre termina en **ʾÉl**, Dios. El sentido del comienzo no es seguro.
 
 ## El último de cuatro hermanos
 
-ʾĂsařʾél es hijo de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], y cierra la línea después de [[Zif|Zīf]], [[Zifah|Zīfāh]] y [[Tireyaʾ|Tīřəyāʾ]] (*1 Crónicas* 4:16). El primero de esos hermanos lleva el nombre de una ciudad de [[Yehudah|Yəhūdāh]], cerca de [[Ḥevron|Ḥèvřōn]]. La familia vivía, pues, probablemente por ese lado. El padre y este hijo tienen los dos la palabra **ʾÉl** en su nombre. Los otros tres no la tienen.
+ʾĂsařʾÉl es hijo de [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]], y cierra la línea después de [[Zif|Zīf]], [[Zifah|Zīfāh]] y [[Tireyaʾ|Tīřəyāʾ]] (*1 Crónicas* 4:16). El primero de esos hermanos lleva el nombre de una ciudad de [[Yehudah|Yəhūdāh]], cerca de [[Ḥevron|Ḥèvřōn]]. La familia vivía, pues, probablemente por ese lado. El padre y este hijo tienen los dos la palabra **ʾÉl** en su nombre. Los otros tres no la tienen.
 
 ## Ver también
 
-Su casa: [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], su padre.
+Su casa: [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]], su padre.
 
 Sus hermanos: [[Zif|Zīf]], [[Zifah|Zīfāh]] y [[Tireyaʾ|Tīřəyāʾ]].
 
@@ -31,3 +31,5 @@ Sus hermanos: [[Zif|Zīf]], [[Zifah|Zīfāh]] y [[Tireyaʾ|Tīřəyāʾ]].
 ## Source
 
 840 · אֲשַׂרְאֵל
+
+Nature : personne

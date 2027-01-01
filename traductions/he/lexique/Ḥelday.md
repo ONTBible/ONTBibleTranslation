@@ -25,3 +25,5 @@
 ## Source
 
 2469 · חֶלְדַּי
+
+Nature : personne

@@ -13,7 +13,7 @@ You roll up a cloth; a chariot wheels around the turning post. (*Helissō* / ἑ
 
 In the *Bəřīth Ḥădāshāh*, what gets rolled up is the sky. The letter to the Hebrews speaks of the **shāmayim**, which will grow old like a garment: “*and like a cloak you will* helixeis *them*” (*Hebrews* 1:12). It is quoting a psalm, where the Hebrew says something else: you will change them, and they will pass away (*Psalms* 102:27 (102:26)). The Septuagint, the Greek translation of the Hebrew Bible, already had *helixeis* there.
 
-*Revelation* changes the object: “*the* **shāmayim** *drew back like a scroll* helissomenon” (*Revelation* 6:14). The image is in [[Yeshaʿyahu|Yəshaʿyāhū]]: the **shāmayim** “*will be rolled up like a scroll*” (*Isaiah* 34:4). There too, the Septuagint uses *helissō*.
+*Revelation* changes the object: “*the* **shāmayim** *drew back like a scroll* helissomenon” (*Revelation* 6:14). The image is in [[Yeshaʿyahu|YəshaʿYāhū]]: the **shāmayim** “*will be rolled up like a scroll*” (*Isaiah* 34:4). There too, the Septuagint uses *helissō*.
 
 ## How we know this
 

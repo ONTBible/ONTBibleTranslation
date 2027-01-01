@@ -1,4 +1,4 @@
-# ʾÈlyōʿénay, son of Nəʿařyāh
+# ʾÈlYōʿénay, son of NəʿařYāh
 
 ## Pronunciation
 
@@ -9,31 +9,31 @@
 
 ## The **Shém**
 
-(*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). The name means “toward **YHWH** are my eyes”.
+(*ʾÈlYōʿénay* / אֶלְיוֹעֵינַי). The name means “toward **YHWH** are my eyes”.
 
 ## Father of seven sons
 
 A song says the same thing as this name: servants watch the hand of their master, “*so our eyes toward **YHWH***” (*Psalms* 123:2).
 
-ʾÈlyōʿénay is the eldest, or at least the first one named, of the three sons of [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] (*1 Chronicles* 3:23). He himself has seven sons, from [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]] to [[ʿAnani|ʿĂnānī]] (*1 Chronicles* 3:24). ==With them ends the list of [[Dawid|Dāwid]]'s descendants.== They are the last ones that the author of *Chronicles* knows, or wants to name.
+ʾÈlYōʿénay is the eldest, or at least the first one named, of the three sons of [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]] (*1 Chronicles* 3:23). He himself has seven sons, from [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]] to [[ʿAnani|ʿĂnānī]] (*1 Chronicles* 3:24). ==With them ends the list of [[Dawid|Dāwid]]'s descendants.== They are the last ones that the author of *Chronicles* knows, or wants to name.
 
 ## See also
 
-House: [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], the father.
+House: [[Neʿaryah-fils-de-Shemaʿyah|NəʿařYāh]], the father.
 
-Brothers: [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh]] and [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
+Brothers: [[Ḥizqiyyah-fils-de-Neʿaryah|ḤizqiYYāh]] and [[ʿAzriqam-fils-de-Neʿaryah|ʿAzřīqām]].
 
-Children: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] and [[ʿAnani|ʿĂnānī]].
+Children: [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh]], [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]], [[Pelayah-fils-de-ʾElyoʿenay|PəlāYāh]], [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]], [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]], [[Delayah-fils-de-ʾElyoʿenay|DəlāYāh]] and [[ʿAnani|ʿĂnānī]].
 
 ## The same name
 
 Five other people bear it.
 
-- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay of the family of Zattūʾ]]
-- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlyōʿénay of the tribe of Shimʿōn]]
-- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay, son of Bèkhèř]]
-- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay, trumpet player at the celebration]]
-- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay, kohén of the family of Pashḥūř]]
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay of the family of Zattūʾ]]
+- [[ʾElyoʿenay-de-la-tribu-de-Shimʿon|ʾÈlYōʿénay of the tribe of Shimʿōn]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay, son of Bèkhèř]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlYōʿénay, trumpet player at the celebration]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlYōʿénay, kohén of the family of Pashḥūř]]
 
 ## How we know this
 
@@ -46,3 +46,5 @@ Five other people bear it.
 — · אֶלְיוֹעֵינַי
 
 Several people bear this name; the number 454 belongs to all of them.
+
+Nature : personne

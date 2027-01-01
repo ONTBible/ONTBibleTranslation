@@ -43,3 +43,5 @@
 ## Source
 
 8165 a · שֵׂעִיר
+
+Nature : personne · lieu

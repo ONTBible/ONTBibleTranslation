@@ -1,4 +1,4 @@
-# Hōdawyāh aus dem Stamm Mənashshèh
+# HōdawYāh aus dem Stamm Mənashshèh
 
 ## Aussprache
 
@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Hōdawyāh* / הוֹדַוְיָה). Der Name verbindet wohl *hōd*, „Hoheit“, und *Yāh*, eine Kurzform von **YHWH**.
+(*HōdawYāh* / הוֹדַוְיָה). Der Name verbindet wohl *hōd*, „Hoheit“, und *Yāh*, eine Kurzform von **YHWH**.
 
 ## Oberhäupter, dann das Exil
 
-Hōdawyāh ist der sechste der sieben Oberhäupter des halben Stammes [[Menashsheh|Mənashshèh]]. Man nennt sie **gibbōřīm**, mächtige Kämpfer (*1. Chronik* 5:24).
+HōdawYāh ist der sechste der sieben Oberhäupter des halben Stammes [[Menashsheh|Mənashshèh]]. Man nennt sie **gibbōřīm**, mächtige Kämpfer (*1. Chronik* 5:24).
 
 Der nächste Vers hat einen anderen Ton. Diese Stämme verlassen den Gott ihrer Väter und folgen „*den **ʾĕlohīm** der Völker des Landes*“ (*1. Chronik* 5:25). Da führt der **mèlèkh** von [[ʾAssur|ʾAshshūř]] sie weit weg von zu Hause. Der Text sagt nicht, welche Oberhäupter an diesem Tag noch lebten.
 
@@ -21,9 +21,9 @@ Der nächste Vers hat einen anderen Ton. Diese Stämme verlassen den Gott ihrer 
 
 Drei weitere Personen tragen ihn.
 
-- [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh, Sohn von ʾÈlyōʿénay]]
-- [[Hodawyah-le-Lewi|Hōdawyāh, der Léwī]]
-- [[Hodawyah-pere-de-Meshullam|Hōdawyāh, Vater von Məshullām]]
+- [[Hodawyah-fils-de-ʾElyoʿenay|HōdawYāh, Sohn von ʾÈlYōʿénay]]
+- [[Hodawyah-le-Lewi|HōdawYāh, der Léwī]]
+- [[Hodawyah-pere-de-Meshullam|HōdawYāh, Vater von Məshullām]]
 
 ## Woher wir das wissen
 
@@ -37,3 +37,5 @@ Drei weitere Personen tragen ihn.
 — · הוֹדַוְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 1938 gehört ihnen allen.
+
+Nature : personne

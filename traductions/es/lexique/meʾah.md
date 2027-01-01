@@ -42,7 +42,7 @@ Y puede decir la cosecha que nadie esperaba. [[Yitsḥaq|Yitsḥāq]] siembra en
 
 ## Formes
 
-meʾah · meʾot · meʾat · maʾtayim
+meʾah · meʾat
 
 ## Source
 

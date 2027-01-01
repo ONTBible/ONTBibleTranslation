@@ -13,9 +13,9 @@
 
 ## The youngest of the twelve
 
-Qédmāh closes the list of the sons of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). After him, the text adds them up: “*twelve chiefs, according to their peoples*” (*Genesis* 25:16). The promise made to [[ʾAvraham|ʾAvřāhām]] is kept (*Genesis* 17:20).
+Qédmāh closes the list of the sons of [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:15). After him, the text adds them up: “*twelve chiefs, according to their peoples*” (*Genesis* 25:16). The promise made to [[ʾAvraham|ʾAvřāhām]] is kept (*Genesis* 17:20).
 
-*1 Chronicles* 1:31 also names him last, before concluding: “*These are the sons of [[Yishmaʿeʾl|Yishmāʿéʾl]]*”.
+*1 Chronicles* 1:31 also names him last, before concluding: “*These are the sons of [[Yishmaʿeʾl|YishmāʿÉʾl]]*”.
 
 ## Missing from the war
 
@@ -25,9 +25,9 @@ Is it the same people under another name, or a different people? The text gives 
 
 ## See also
 
-House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
+House: [[Yishmaʿeʾl|YishmāʿÉʾl]], the father.
 
-Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## How we know this
 
@@ -38,3 +38,5 @@ Brothers and sisters: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|
 ## Source
 
 6929 · קֵדְמָה
+
+Nature : personne · peuple

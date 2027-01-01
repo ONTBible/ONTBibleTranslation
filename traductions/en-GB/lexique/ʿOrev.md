@@ -33,3 +33,5 @@ The rock comes back in *Isaiah*. **YHWH** will strike [[ʾAssur|ʾAshshūř]] as
 ## Source
 
 6159 · עֹרֵב
+
+Nature : personne

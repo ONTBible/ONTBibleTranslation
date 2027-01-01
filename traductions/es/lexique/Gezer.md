@@ -27,7 +27,7 @@ En *1 Crónicas* 20:4, es allí donde [[Sibbekhay|Sibbəkhay]] mata a un guerrer
 
 ## Lo que guardó la tierra
 
-Un rey de [[Mitsrayim|Mitsřayim]], Merneptah, ya se jacta en una piedra de haber tomado Gèzèř. La misma piedra nombra a [[Yisraʾel|Yisřāʾél]].
+Un rey de [[Mitsrayim|Mitsřayim]], Merneptah, ya se jacta en una piedra de haber tomado Gèzèř. La misma piedra nombra a [[Yisraʾel|YisřāʾÉl]].
 
 Cerca del cerro se encontraron rocas donde alguien grabó «*límite de Gèzèř*». Así se sabe con seguridad que el lugar es ese.
 
@@ -47,3 +47,5 @@ Su rey: [[Horam|Hořām]]. El que la reconstruye: [[Shelomoh|Shəlomoh]]. Las ci
 ## Source
 
 1507 · גֶּזֶר
+
+Nature : lieu

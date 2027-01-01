@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Léwī enviado por Yəhōshāfāt
+# ShəmaʿYāhū, Léwī enviado por Yəhōshāfāt
 
 ## Pronunciación
 
@@ -12,11 +12,11 @@
 
 ## El **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. *Yāhū* es una forma corta de **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. *Yāhū* es una forma corta de **YHWH**.
 
 ## Enseñar de ciudad en ciudad
 
-[[Yehoshafat|Yəhōshāfāt]] es **mèlèkh** de [[Yehudah|Yəhūdāh]] desde hace tres años. Envía a dieciséis hombres a enseñar en sus ciudades: cinco **sāřīm**, sus jefes, luego nueve [[Lewi|Ləwiyyim]] y dos **kohănīm**, que sirven en el santuario. Shəmaʿyāhū es el primero de los nueve [[Lewi|Ləwiyyim]] (*2 Crónicas* 17:8).
+[[Yehoshafat|Yəhōshāfāt]] es **mèlèkh** de [[Yehudah|Yəhūdāh]] desde hace tres años. Envía a dieciséis hombres a enseñar en sus ciudades: cinco **sāřīm**, sus jefes, luego nueve [[Lewi|Ləwiyyim]] y dos **kohănīm**, que sirven en el santuario. ShəmaʿYāhū es el primero de los nueve [[Lewi|Ləwiyyim]] (*2 Crónicas* 17:8).
 
 No llegan con las manos vacías. Llevan consigo «*el libro de la tōřāh de **YHWH***» (*2 Crónicas* 17:9), su enseñanza puesta por escrito. Recorren todas las ciudades, y enseñan al pueblo.
 
@@ -24,10 +24,10 @@ No llegan con las manos vacías. Llevan consigo «*el libro de la tōřāh de **
 
 Otras cuatro personas lo llevan.
 
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, repartidor en las ciudades de los kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, hermano de Kōnanyāhū]]
-- [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū, padre de ʾŪřiyyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, padre de Dəlāyāhū]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, repartidor en las ciudades de los kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, hermano de KōnanYāhū]]
+- [[Shemaʿyahu-pere-d-ʾUriyyahu|ShəmaʿYāhū, padre de ʾŪřiYYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, padre de DəlāYāhū]]
 
 ## Cómo lo sabemos
 
@@ -41,3 +41,5 @@ Otras cuatro personas lo llevan.
 — · שְׁמַעְיָהוּ
 
 Varias personas llevan este nombre; el número 8098 es el de todas ellas.
+
+Nature : personne

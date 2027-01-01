@@ -27,3 +27,5 @@ La carta termina una línea más adelante. De Poudēs solo se sabe, pues, esto: 
 G4227 · Πούδης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Πούδης.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿĂzazyāhū, Aufseher unter Ḥizqiyyāhū
+# ʿĂzazYāhū, Aufseher unter ḤizqiYYāhū
 
 ## Aussprache
 
@@ -10,18 +10,18 @@
 
 ## Der **Shém**
 
-(*ʿĂzazyāhū* / עֲזַזְיָהוּ) bedeutet „**YHWH** ist mächtig“.
+(*ʿĂzazYāhū* / עֲזַזְיָהוּ) bedeutet „**YHWH** ist mächtig“.
 
 ## Der Zweite von zehn
 
-Um die Gaben des Volkes zu hüten, ernennen König [[Ḥizqiyyahu|Ḥizqiyyāhū]] und das Oberhaupt des Tempels zehn Aufseher. ʿĂzazyāhū kommt an zweiter Stelle, nach [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2. Chronik* 31:13). Man darf ihn nicht mit einem älteren [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] verwechseln, der zur Zeit von [[Dawid|Dāwid]] die Leier vor der Lade von **YHWH** spielte (*1. Chronik* 15:21).
+Um die Gaben des Volkes zu hüten, ernennen König [[Ḥizqiyyahu|ḤizqiYYāhū]] und das Oberhaupt des Tempels zehn Aufseher. ʿĂzazYāhū kommt an zweiter Stelle, nach [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|YəḥīʾÉl]] (*2. Chronik* 31:13). Man darf ihn nicht mit einem älteren [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū]] verwechseln, der zur Zeit von [[Dawid|Dāwid]] die Leier vor der Lade von **YHWH** spielte (*1. Chronik* 15:21).
 
 ## Derselbe Name
 
 Zwei weitere Personen tragen ihn.
 
-- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, Leierspieler unter Dāwid]]
-- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazyāhū, Vater von Hōshéaʿ]]
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazYāhū, Leierspieler unter Dāwid]]
+- [[ʿAzazyahu-pere-de-Hosheaʿ|ʿĂzazYāhū, Vater von Hōshéaʿ]]
 
 ## Woher wir das wissen
 
@@ -34,3 +34,5 @@ Zwei weitere Personen tragen ihn.
 — · עֲזַזְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5812 gehört ihnen allen.
+
+Nature : personne

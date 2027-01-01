@@ -35,3 +35,5 @@ Der Sohn: [[ʾElitsur|ʾĔlītsūř]].
 ## Source
 
 7707 · שְׁדֵיאוּר
+
+Nature : personne

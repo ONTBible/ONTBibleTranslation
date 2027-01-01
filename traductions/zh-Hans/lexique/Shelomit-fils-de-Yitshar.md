@@ -31,7 +31,7 @@
 - [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth（舍罗米¯思），Řəḥavʿām（叻海弗亚¯姆）的孩子]]
 - [[Shelomit-fille-de-Divri|Shəlomīth（舍罗米¯思），Divřī（迪弗哩¯）的女儿]]
 - [[Shelomit-fille-de-Zerubbavel|Shəlomīth（舍罗米¯思），Zəřubbāvèl（泽噜卜巴¯苇勒）的女儿]]
-- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），Yōsifyāh（约¯西夫雅¯°）的儿子]]
+- [[Shelomit-fils-de-Yosifyah|Shəlōmīth（舍罗¯米¯思），YōsifYāh（约¯西夫雅¯°）的儿子]]
 
 ## 我们从哪里知道
 
@@ -44,3 +44,5 @@
 — · שְׁלֹמִית
 
 叫这个名字的不止一个人；编号 8019 是他们共用的。
+
+Nature : personne

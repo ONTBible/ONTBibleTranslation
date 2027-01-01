@@ -1,4 +1,4 @@
-# Baʿal, hijo de Řəʾāyāh
+# Baʿal, hijo de ŘəʾāYāh
 
 ## Pronunciación
 
@@ -12,13 +12,13 @@
 
 ## El padre del último jefe
 
-Baʿal es de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Crónicas* 5:5). Su padre se llama [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], «Yāh ha visto»: un nombre vuelto hacia **YHWH**. El suyo hace pensar en el dios de los vecinos. Pero la palabra puede también significar simplemente «señor», y el texto no dice en quién pensaban sus padres.
+Baʿal es de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Crónicas* 5:5). Su padre se llama [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]], «Yāh ha visto»: un nombre vuelto hacia **YHWH**. El suyo hace pensar en el dios de los vecinos. Pero la palabra puede también significar simplemente «señor», y el texto no dice en quién pensaban sus padres.
 
 Su hijo [[Beʾerah|Bəʾéřāh]] será jefe de la tribu, y partirá al exilio.
 
 ## Ver también
 
-Su casa: [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], su padre.
+Su casa: [[Reʾayah-fils-de-Mikhah|ŘəʾāYāh]], su padre.
 
 Su hijo: [[Beʾerah|Bəʾéřāh]].
 
@@ -40,3 +40,5 @@ Otra persona lo lleva.
 — · בַּעַל
 
 Varias personas llevan este nombre; el número 1168 es el de todas ellas.
+
+Nature : personne

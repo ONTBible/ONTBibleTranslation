@@ -37,3 +37,5 @@ Shéshay（谢沙伊）和他的兄弟 [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]
 ## Source
 
 8344 · שֵׁשַׁי
+
+Nature : personne

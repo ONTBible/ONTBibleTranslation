@@ -15,7 +15,7 @@ Ein Soldat löst sich aus dem Getümmel und weicht zu den Seinen zurück. In den
 
 ### Wenn die Gefahr näher kommt
 
-Bei [[Mattityahu|Mattithyāhū]] stehen zehn der vierzehn Stellen, und bei ihm folgt das Verb oft auf eine Bedrohung. Die Magier ziehen sich auf einem anderen Weg zurück (*Matthäus* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] steht in der Nacht auf und zieht sich mit dem Kind und seiner Mutter nach [[Mitsrayim|Mitsřayim]] zurück (*Matthäus* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erfährt, dass man ihn vernichten will, und „*er zog sich von dort zurück*“ (*Matthäus* 12:15).
+Bei [[Mattityahu|MattithYāhū]] stehen zehn der vierzehn Stellen, und bei ihm folgt das Verb oft auf eine Bedrohung. Die Magier ziehen sich auf einem anderen Weg zurück (*Matthäus* 2:12). [[Yosef-epoux-de-Miryam|Yōséf]] steht in der Nacht auf und zieht sich mit dem Kind und seiner Mutter nach [[Mitsrayim|Mitsřayim]] zurück (*Matthäus* 2:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] erfährt, dass man ihn vernichten will, und „*er zog sich von dort zurück*“ (*Matthäus* 12:15).
 
 Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, bietet wenige Fälle: acht verglichene, davon fünf für Verben, die „fliehen“ bedeuten. So entfernt sich [[Mosheh|Moshèh]], als der **mèlèkh** von [[Mitsrayim|Mitsřayim]] ihn töten will (*Exodus* 2:15).
 

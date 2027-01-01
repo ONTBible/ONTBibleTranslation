@@ -20,7 +20,7 @@ A town of the [[Bāshān]], the high basalt plateau ==east of the [[Yařdén]]==
 
 ## The battle
 
-When [[Yisřāʾél]] goes up by the road of the [[Bāshān]], [[ʿŌg]] comes out to meet it, he and all his people, ==for the battle at ʾÈdřèʿī== (*Numbers* 21:33). And **YHWH** says to [[Moshèh]]: “*do not fear him, for I have given him into your hands, him, all his people and his land*” (21:34). [[ʿŌg]] is beaten there, and sixty fortified towns are taken (*Deuteronomy* 3:4-5).
+When [[YisřāʾÉl]] goes up by the road of the [[Bāshān]], [[ʿŌg]] comes out to meet it, he and all his people, ==for the battle at ʾÈdřèʿī== (*Numbers* 21:33). And **YHWH** says to [[Moshèh]]: “*do not fear him, for I have given him into your hands, him, all his people and his land*” (21:34). [[ʿŌg]] is beaten there, and sixty fortified towns are taken (*Deuteronomy* 3:4-5).
 
 The text says why this king carried weight: “*only* [[ʿŌg]]*, king of the* [[Bāshān]]*, was left of the rest of the* **řəfāʾīm**”. People were still shown his iron bed at [[Rabbah|Řabbāh]], among the sons of [[ʿAmmōn]]: nine cubits long (*Deuteronomy* 3:11). ==ʾÈdřèʿī is the place where the last king descended from the **řəfāʾīm** falls.==
 
@@ -44,3 +44,5 @@ What [[ʿŌg]] was: the last king descended from the **řəfāʾīm**.
 ## Source
 
 154 · אֶדְרֶעִי
+
+Nature : lieu

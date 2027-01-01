@@ -15,13 +15,13 @@
 
 ## Ein Name, fern vom Land gegeben
 
-Die Liste von *1. Chronik* 3 folgt dem Haus von [[Dawid|Dāwid]] vom Vater zum Sohn, bis nach dem Fall von [[Yerushalayim|Yəřūshālayim]]. Yəhōshāmāʿ ist darin der vorletzte von sechs Namen, die nach dem von [[Sheʾaltiʾel|Shəʾaltīʾél]] stehen (*1. Chronik* 3:18). Sein Vater oder sein Großvater ist der König, der gefangen nach [[Bavel|Bāvèl]] geführt wurde: Der Satz lässt beides zu. In dieser Familie, die alles verloren hat, nennt man einen Jungen „**YHWH** hat gehört“. Mehr sagt der Vers nicht über ihn.
+Die Liste von *1. Chronik* 3 folgt dem Haus von [[Dawid|Dāwid]] vom Vater zum Sohn, bis nach dem Fall von [[Yerushalayim|Yəřūshālayim]]. Yəhōshāmāʿ ist darin der vorletzte von sechs Namen, die nach dem von [[Sheʾaltiʾel|ShəʾaltīʾÉl]] stehen (*1. Chronik* 3:18). Sein Vater oder sein Großvater ist der König, der gefangen nach [[Bavel|Bāvèl]] geführt wurde: Der Satz lässt beides zu. In dieser Familie, die alles verloren hat, nennt man einen Jungen „**YHWH** hat gehört“. Mehr sagt der Vers nicht über ihn.
 
 ## Siehe auch
 
-Das Haus: [[Sheʾaltiʾel|Shəʾaltīʾél]], der Vater.
+Das Haus: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], der Vater.
 
-Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]] und [[Nedavyah|Nədavyāh]].
+Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]] und [[Nedavyah|NədavYāh]].
 
 ## Woher wir das wissen
 
@@ -31,3 +31,5 @@ Die Brüder: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]
 ## Source
 
 1953 · יְהוֹשָׁמָע
+
+Nature : personne

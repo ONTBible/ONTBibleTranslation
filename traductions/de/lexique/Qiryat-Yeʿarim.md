@@ -27,13 +27,13 @@ Die [[Pelishtim|Pəlishtīm]] haben die Lade von **YHWH** im Krieg erbeutet. Sie
 
 Die Männer von Qiřyath Yəʿāřīm kommen und holen sie. Sie stellen sie bei [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] ab, auf der Anhöhe, und sein Sohn [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] wird abgesondert, um über sie zu wachen (*1. Samuel* 7:1). „*Und die Tage mehrten sich, und es wurden zwanzig Jahre*“ (7:2).
 
-Dann zieht [[Dawid|Dāwid]] mit ganz [[Yisraʾel|Yisřāʾél]] hinauf, um sie nach [[Yerushalayim|Yəřūshālayim]] zu bringen (*1. Chronik* 13:6).
+Dann zieht [[Dawid|Dāwid]] mit ganz [[Yisraʾel|YisřāʾÉl]] hinauf, um sie nach [[Yerushalayim|Yəřūshālayim]] zu bringen (*1. Chronik* 13:6).
 
 ## Die Menschen der Stadt
 
 [[Shoval-fils-de-Ḥur|Shōvāl]] ist der Vater der Stadt (*1. Chronik* 2:50). Ihre Sippen, darunter die Yithřī, werden gleich danach genannt.
 
-Auch der **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] kommt von dort. Er spricht gegen [[Yerushalayim|Yəřūshālayim]] und gegen das Land, wie [[Yirmeyahu|Yiřməyāhū]]. Der König [[Yehoyaqim|Yəhōyāqīm]] lässt ihn aus [[Mitsrayim|Mitsřayim]] zurückholen und mit dem Schwert töten (*Jeremia* 26:20-23).
+Auch der **nāvīʾ** [[ʾUriyyahu|ʾŪřiYYāhū]] kommt von dort. Er spricht gegen [[Yerushalayim|Yəřūshālayim]] und gegen das Land, wie [[Yirmeyahu|YiřməYāhū]]. Der König [[Yehoyaqim|Yəhōyāqīm]] lässt ihn aus [[Mitsrayim|Mitsřayim]] zurückholen und mit dem Schwert töten (*Jeremia* 26:20-23).
 
 Nach dem Exil zählt man die Rückkehrer aus drei Nachbarstädten zusammen, Qiřyath Yəʿāřīm, [[Kefirah|Kəfīřāh]] und [[Beʾerot|Bəʾéřōth]]: 743 Männer (*Nehemia* 7:29).
 
@@ -43,7 +43,7 @@ Man sucht sie vor allem in Deir el-Azar, einer Anhöhe bei Abu Ghosh, etwa zehn 
 
 ## Siehe auch
 
-Die die Lade hüten: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. Der sie holen kommt: [[Dawid|Dāwid]]. Der getötete **nāvīʾ**: [[ʾUriyyahu|ʾŪřiyyāhū]].
+Die die Lade hüten: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]]. Der sie holen kommt: [[Dawid|Dāwid]]. Der getötete **nāvīʾ**: [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## Woher wir das wissen
 
@@ -54,3 +54,5 @@ Die die Lade hüten: [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], [[ʾElʿa
 ## Source
 
 7157 · קִרְיַת יְעָרִים
+
+Nature : lieu

@@ -17,15 +17,15 @@
 
 ## 来自战胜者国家的名字
 
-同一节的六个名字里，有四个带着 **YHWH** 的简短形式：[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（耶喀姆雅¯°）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）和 [[Nedavyah|Nədavyāh]]（讷达弗雅¯°）。Shènʾatstsař（榭恩阿茨察尔）夹在他们中间，用的是 [[Bavel|Bāvèl]]（巴¯苇勒）的名字（*历代志上* 3:18）。[[Dawid|Dāwid]]（达¯威德）家的这一支，当时正被掳在那里。
+同一节的六个名字里，有四个带着 **YHWH** 的简短形式：[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（珀达¯雅¯°）、[[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]]（耶喀姆雅¯°）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）和 [[Nedavyah|NədavYāh]]（讷达弗雅¯°）。Shènʾatstsař（榭恩阿茨察尔）夹在他们中间，用的是 [[Bavel|Bāvèl]]（巴¯苇勒）的名字（*历代志上* 3:18）。[[Dawid|Dāwid]]（达¯威德）家的这一支，当时正被掳在那里。
 
 归来的时候，**YHWH** 殿里的器物交给了 [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的一位首领，名叫 [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]]（谢什巴茨察尔；*以斯拉记* 1:8）。两个名字很像。是同一个人吗？没有一节经文这样说。
 
 ## 另见
 
-家人：父亲 [[Sheʾaltiʾel|Shəʾaltīʾél]]（舍阿勒提¯埃勒）。
+家人：父亲 [[Sheʾaltiʾel|ShəʾaltīʾÉl]]（舍阿勒提¯埃勒）。
 
-兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|Pədāyāh]]（珀达¯雅¯°）、[[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]]（耶喀姆雅¯°）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）和 [[Nedavyah|Nədavyāh]]（讷达弗雅¯°）。
+兄弟：[[Malkiram|Malkīřām]]（玛勒基¯喇¯姆）、[[Pedayah-pere-de-Zerubbavel|PədāYāh]]（珀达¯雅¯°）、[[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]]（耶喀姆雅¯°）、[[Yehoshamaʿ|Yəhōshāmāʿ]]（耶荷¯沙¯玛¯鄂）和 [[Nedavyah|NədavYāh]]（讷达弗雅¯°）。
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 ## Source
 
 8137 · שֶׁנְאַצַּר
+
+Nature : personne

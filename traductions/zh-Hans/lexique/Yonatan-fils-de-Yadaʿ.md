@@ -15,7 +15,7 @@
 
 他的兄弟 [[Yeter-fils-de-Yadaʿ|Yèthèř]]（业噻尔）死的时候没有儿子。Yōnāthān（约¯纳¯撒¯恩）却有两个：[[Pelet-fils-de-Yonatan|Pèlèth]]（派列思）和 [[Zazaʾ|Zāzāʾ]]（扎¯扎¯′；*历代志上* 2:32-33）。
 
-这两个名字后面，书里写了一句收尾的话：“*这些是 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]（耶喇合默埃勒）的子孙*”。看上去名单到此为止。可是下一节又接着写，讲起 [[Sheshan|Shéshān]]（谢沙¯恩）和他仆人的事。
+这两个名字后面，书里写了一句收尾的话：“*这些是 [[Yeraḥmeʾel-fils-de-Ḥetsron|YəřaḥməʾÉl]]（耶喇合默埃勒）的子孙*”。看上去名单到此为止。可是下一节又接着写，讲起 [[Sheshan|Shéshān]]（谢沙¯恩）和他仆人的事。
 
 ## 另见
 
@@ -31,8 +31,8 @@
 
 - [[Yonatan-de-la-famille-de-Mallukh|Mallūkh（玛勒鲁¯赫）家族的 Yōnāthān（约¯纳¯撒¯恩）]]
 - [[Yonatan-fils-de-Qareaḥ|Yōnāthān（约¯纳¯撒¯恩），Qāřéaḥ（喀¯嘞娅合）的儿子]]
-- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），Shəmaʿyāh（舍玛鄂雅¯°）的儿子]]
-- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾél（亚˘萨¯贺埃勒）的儿子]]
+- [[Yonatan-fils-de-Shemaʿyah|Yōnāthān（约¯纳¯撒¯恩），ShəmaʿYāh（舍玛鄂雅¯°）的儿子]]
+- [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān（约¯纳¯撒¯恩），ʿĂsāhʾÉl（亚˘萨¯贺埃勒）的儿子]]
 - [[Yonatan-le-Harari|Yōnāthān（约¯纳¯撒¯恩），Hăřāřī（哈˘喇¯哩¯）]]
 - [[Yonatan-pere-de-ʿEved|Yōnāthān（约¯纳¯撒¯恩），ʿÈvèd（爱苇德）的父亲]]
 
@@ -47,3 +47,5 @@
 — · יוֹנָתָן
 
 叫这个名字的不止一个人；编号 3129 是他们共用的。
+
+Nature : personne

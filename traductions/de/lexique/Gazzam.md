@@ -24,3 +24,5 @@ Die Söhne von Gazzām dienen am Tempel. Sie kommen aus [[Bavel|Bāvèl]] zurüc
 ## Source
 
 1502 · גַּזָּם
+
+Nature : personne

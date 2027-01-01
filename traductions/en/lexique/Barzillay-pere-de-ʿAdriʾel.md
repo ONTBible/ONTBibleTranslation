@@ -1,4 +1,4 @@
-# Bařzillay, father of ʿAdřīʾél
+# Bařzillay, father of ʿAdřīʾÉl
 
 ## Pronunciation
 
@@ -13,13 +13,13 @@
 
 ## The grandfather of five condemned men
 
-Five of the seven men whom [[Dawid|Dāwid]] hands over to the people of [[Givʿon|Givʿōn]] are the sons of [[ʿAdriʾel|ʿAdřīʾél]], “*son of Bařzillay the [[ʾAvel-Meḥolah|Məḥolāthī]]*”, the man of [[ʾAvel-Meḥolah|Məḥōlāh]] (*2 Samuel* 21:8). Bařzillay is their grandfather on the father's side. Their other grandfather is [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Five of the seven men whom [[Dawid|Dāwid]] hands over to the people of [[Givʿon|Givʿōn]] are the sons of [[ʿAdriʾel|ʿAdřīʾÉl]], “*son of Bařzillay the [[ʾAvel-Meḥolah|Məḥolāthī]]*”, the man of [[ʾAvel-Meḥolah|Məḥōlāh]] (*2 Samuel* 21:8). Bařzillay is their grandfather on the father's side. Their other grandfather is [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-The verse gives [[Mikhal|Mīkhal]] as their mother. Yet the story said earlier that [[ʿAdriʾel|ʿAdřīʾél]] had married her sister [[Merav|Méřav]] (*1 Samuel* 18:19). Of Bařzillay himself, we learn nothing else.
+The verse gives [[Mikhal|Mīkhal]] as their mother. Yet the story said earlier that [[ʿAdriʾel|ʿAdřīʾÉl]] had married her sister [[Merav|Méřav]] (*1 Samuel* 18:19). Of Bařzillay himself, we learn nothing else.
 
 ## See also
 
-Son: [[ʿAdriʾel|ʿAdřīʾél]].
+Son: [[ʿAdriʾel|ʿAdřīʾÉl]].
 
 ## The same name
 
@@ -39,3 +39,5 @@ Two other people bear it.
 — · בַּרְזִלַּי
 
 Several people bear this name; the number 1271 belongs to all of them.
+
+Nature : personne

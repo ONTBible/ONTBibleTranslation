@@ -23,7 +23,7 @@ In *1. Chronik* 4:24 erwartet man Yākhīn nach [[Yamin-fils-de-Shimʿon|Yāmīn
 
 Das Haus: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], der Vater.
 
-Die Brüder: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] und [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Die Brüder: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Zeraḥ-fils-de-Shimʿon|Zèřaḥ]] und [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## Derselbe Name
 
@@ -43,3 +43,5 @@ Zwei weitere Personen tragen ihn.
 — · יָכִין
 
 Mehrere Personen tragen diesen Namen; die Nummer 3199 gehört ihnen allen.
+
+Nature : personne

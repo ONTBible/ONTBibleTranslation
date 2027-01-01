@@ -15,13 +15,13 @@
 
 Nāḥāsh es **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], al oriente del río [[Yarden|Yařdén]]. Acampa ante la ciudad de [[Yavesh|Yāvésh]], en el país de [[Gilʿad|Gilʿād]]. Los habitantes están dispuestos a someterse: haz con nosotros una **bəřīth**, un compromiso, y te serviremos.
 
-Él pone una condición: ==«*que les saque a todos el ojo derecho*»==. Quiere humillar a todo [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 11:2). Los ancianos piden siete días para buscar ayuda, y él los deja hacer.
+Él pone una condición: ==«*que les saque a todos el ojo derecho*»==. Quiere humillar a todo [[Yisraʾel|YisřāʾÉl]] (*1 Samuel* 11:2). Los ancianos piden siete días para buscar ayuda, y él los deja hacer.
 
 ## Vencido antes del mediodía
 
 Los mensajeros llegan a casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], que vuelve de los campos detrás de sus bueyes. Él reúne al pueblo. Por la mañana entra en el campamento de Nāḥāsh y golpea a [[ʿAmmon|ʿAmmōn]] hasta la hora del calor (*1 Samuel* 11:11).
 
-Más tarde, [[Shemuʾel|Shəmūʾél]] dirá que fue al ver venir a Nāḥāsh cuando el pueblo reclamó un rey (*1 Samuel* 12:12).
+Más tarde, [[Shemuʾel|ShəmūʾÉl]] dirá que fue al ver venir a Nāḥāsh cuando el pueblo reclamó un rey (*1 Samuel* 12:12).
 
 ## ¿Un amigo de Dāwid?
 
@@ -47,3 +47,5 @@ Otras tres personas lo llevan.
 — · נָחָשׁ
 
 Varias personas llevan este nombre; el número 5176 es el de todas ellas.
+
+Nature : personne

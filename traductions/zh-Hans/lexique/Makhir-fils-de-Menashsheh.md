@@ -19,7 +19,7 @@ Mākhīř（玛¯辉¯尔）是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默�
 
 ## Gilʿād（吉勒亚¯德）地
 
-[[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）住了很久。等百姓从那里出来的时候，Mākhīř（玛¯辉¯尔）这个名字指的是一个大家族，就是他的后代。
+[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）住了很久。等百姓从那里出来的时候，Mākhīř（玛¯辉¯尔）这个名字指的是一个大家族，就是他的后代。
 
 这个家族向 [[Yarden|Yařdén]]（雅尔代恩）东边的 [[Gilʿad|Gilʿād]]（吉勒亚¯德）高地进发，夺取了那里，赶走了 [[ʾEmori|ʾĔmořī]]（艾˘摩哩¯）人。==于是 [[Mosheh|Moshèh]]（摩榭°）把 [[Gilʿad|Gilʿād]]（吉勒亚¯德）给了“[[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）*的儿子 Mākhīř*（玛¯辉¯尔）”==（*民数记* 32:40）。*约书亚记* 说出了原因：“*因为他是个战士*”（*约书亚记* 17:1）。
 
@@ -43,7 +43,7 @@ Mākhīř（玛¯辉¯尔）的 **ʾishshāh**（以什沙¯°）叫 [[Maʿakhah
 
 父母：父亲 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°），母亲 [[ha-ʾArammiyyah-mere-de-Makhir|ha-ʾĂřammiyyāh]]（哈-阿˘喇姆米伊雅¯°）。
 
-兄弟：[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]]（阿斯哩¯埃勒）。
+兄弟：[[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（阿斯哩¯埃勒）。
 
 **ʾishshāh**（以什沙¯°）：[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]（玛亚˘桦¯°）。
 
@@ -53,7 +53,7 @@ Mākhīř（玛¯辉¯尔）的 **ʾishshāh**（以什沙¯°）叫 [[Maʿakhah
 
 另有一个人也叫这个名字。
 
-- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř（玛¯辉¯尔），ʿAmmīʾél（亚姆米¯埃勒）的儿子]]
+- [[Makhir-fils-d-ʿAmmiʾel|Mākhīř（玛¯辉¯尔），ʿAmmīʾÉl（亚姆米¯埃勒）的儿子]]
 
 ## 我们从哪里知道
 
@@ -67,3 +67,5 @@ Mākhīř（玛¯辉¯尔）的 **ʾishshāh**（以什沙¯°）叫 [[Maʿakhah
 — · מָכִיר
 
 叫这个名字的不止一个人；编号 4353 是他们共用的。
+
+Nature : personne · peuple

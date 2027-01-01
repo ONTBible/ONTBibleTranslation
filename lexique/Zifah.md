@@ -12,13 +12,13 @@
 
 ## Deux noms presque pareils
 
-« [[Zif|Zīf]] *et Zīfāh* » : la liste met les deux côte à côte, en tête des fils de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chroniques* 4:16). S'agit-il d'un frère, ou d'une sœur ? La ligne dit « *fils* », et ce mot peut parfois couvrir les deux. [[Zif|Zīf]] est aussi le nom d'une ville. Zīfāh pourrait être un hameau voisin. Le texte laisse tout cela ouvert.
+« [[Zif|Zīf]] *et Zīfāh* » : la liste met les deux côte à côte, en tête des fils de [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]] (*1 Chroniques* 4:16). S'agit-il d'un frère, ou d'une sœur ? La ligne dit « *fils* », et ce mot peut parfois couvrir les deux. [[Zif|Zīf]] est aussi le nom d'une ville. Zīfāh pourrait être un hameau voisin. Le texte laisse tout cela ouvert.
 
 ## Voir aussi
 
-Sa maison : [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] son père.
+Sa maison : [[Yehallelʾel-pere-de-Zif|YəhallèlʾÉl]] son père.
 
-Ses frères : [[Zif|Zīf]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾél]].
+Ses frères : [[Zif|Zīf]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾÉl]].
 
 ## D'où nous le savons
 
@@ -29,3 +29,5 @@ Ses frères : [[Zif|Zīf]], [[Tireyaʾ|Tīřəyāʾ]] et [[ʾAsarʾel|ʾĂsařʾ
 ## Source
 
 2129 · זִיפָה
+
+Nature : personne

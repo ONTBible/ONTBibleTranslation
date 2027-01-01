@@ -32,3 +32,5 @@ Die Brüder: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], [[Bekher-fils-d-ʾEf
 ## Source
 
 496 · אֶלְעָד
+
+Nature : personne

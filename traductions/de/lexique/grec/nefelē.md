@@ -18,7 +18,7 @@ Auf dem Berg gehen auch drei Jünger in die Wolke hinein: „*Eine* nefelē *kam
 
 ### Die jemanden trägt
 
-[[Daniyyeʾl|Dāniyyéʾl]] sah mit den Wolken der **shāmayim** jemanden kommen, „*wie ein Menschensohn*“ (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] greift diese Worte auf: „*Sie werden den Menschensohn in* nefelais *kommen sehen*“ (*Markus* 13:26). Und als er emporgehoben wird, „*entzog ihn eine* nefelē *ihren Augen*“ (*Apostelgeschichte* 1:9).
+[[Daniyyeʾl|DāniyyÉʾl]] sah mit den Wolken der **shāmayim** jemanden kommen, „*wie ein Menschensohn*“ (*Daniel* 7:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] greift diese Worte auf: „*Sie werden den Menschensohn in* nefelais *kommen sehen*“ (*Markus* 13:26). Und als er emporgehoben wird, „*entzog ihn eine* nefelē *ihren Augen*“ (*Apostelgeschichte* 1:9).
 
 ## Woher wir das wissen
 

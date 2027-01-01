@@ -12,7 +12,7 @@
 
 ## Ce que le corpus en fait
 
-Le texte le présente d'une formule pleine : *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de force, ==de la famille d'[[ʾĔlīmèlèkh]]==, à [[Beit-Leḥem|Béth Lèḥèm]]. Il a des champs, des moissonneurs, un intendant.
+Le texte le présente d'une formule pleine : *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de force, ==de la famille d'[[ʾĔlīmèlèkh]]==, à [[Beit-Leḥem|Béth Lèḥèm]]. Il a des champs, des moissonneurs, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|un intendant]].
 
 Il arrive de la ville et salue ses moissonneurs : « **YHWH** soit avec vous ». Ils répondent : « que **YHWH** te bénisse ». Le premier mot qu'on entend de lui ==nomme **YHWH**==.
 
@@ -22,17 +22,17 @@ Il voit une glaneuse qu'il ne connaît pas et demande à qui elle est. Il sait d
 
 À minuit il s'éveille en sursaut : ==une **ʾishshāh** est couchée à ses pieds==. « Qui es-tu ? » — « Je suis [[Rut|Řūth]] ta servante ; étends ton aile sur ta servante, car tu es *goʾél*. »
 
-Il répond par une bénédiction, et par un scrupule. Il y a un *goʾél* plus proche que lui. ==Il ne passera pas devant.==
+Il répond par une bénédiction, et par un scrupule. Il y a [[Le-goʾel-qui-renonce|un]] *goʾél* plus proche que lui. ==Il ne passera pas devant.==
 
 ### La porte
 
 Au matin il monte à la porte et s'assied. L'autre passe. Le texte ==refuse de lui donner un nom== : Boʿaz l'appelle *pəlonī ʾalmonī* (*pəlonī ʾalmonī* / פְּלֹנִי אַלְמֹנִי), ==un tel==.
 
-Devant dix anciens, Boʿaz expose : le champ d'[[ʾĔlīmèlèkh]] est à racheter. L'autre veut bien le champ. Mais avec le champ vient [[Rut|Řūth]], et le devoir de ==relever le **shém** du mort sur son héritage==. Alors il se retire, et ôte sa sandale.
+Devant dix anciens, Boʿaz expose : le champ d'[[ʾĔlīmèlèkh]] est à racheter. L'autre veut bien le champ. Mais avec le champ vient [[Rut|Řūth]], et le devoir de ==relever le **shém** du mort sur son héritage==. Qui doit prendre [[Rut|Řūth]] ? L'hébreu se lit de deux façons (*Ruth* 4:5). Les lettres écrites disent « *j'acquiers* » : ce sera Boʿaz. La marge des scribes dit « *tu acquiers* » : ce sera l'autre, avec le champ. L'autre se retire, et ôte sa sandale.
 
 L'homme qui ne veut pas faire vivre le **shém** d'un mort ==n'a pas de **shém** dans le récit==. Le corpus ne le souligne pas ; il le fait.
 
-Boʿaz prend [[Rut|Řūth]] pour **ʾishshāh**, « *pour que le **shém** du mort ne soit pas retranché d'entre ses frères* ». Tout le peuple et les anciens le bénissent : que l'**ʾishshāh** soit comme [[Řāḥél]] et [[Léʾāh]], qui ont bâti la maison d'[[Yisřāʾél]] (*Ruth* 4:11).
+Boʿaz prend [[Rut|Řūth]] pour **ʾishshāh**, « *pour que le **shém** du mort ne soit pas retranché d'entre ses frères* ». Tout le peuple et les anciens le bénissent : que l'**ʾishshāh** soit comme [[Řāḥél]] et [[Léʾāh]], qui ont bâti la maison d'[[YisřāʾÉl]] (*Ruth* 4:11).
 
 ### Après lui
 
@@ -52,7 +52,7 @@ Le nom s'écrit de deux façons : (*Boes* / Βόες) en *Matthieu* 1:5, (*Boos*
 
 ## Voir aussi
 
-Sa maison : [[Rut|Řūth]], sa **ʾishshāh**, [[ʿŌvéd]] son fils, [[Yishai|Yishay]] et [[Dāwid]] après lui. Sa mère selon *Mattithyāhū* : [[Řāḥāv]].
+Sa maison : [[Rut|Řūth]], sa **ʾishshāh**, [[ʿŌvéd]] son fils, [[Yishai|Yishay]] et [[Dāwid]] après lui. Sa mère selon *MattithYāhū* : [[Řāḥāv]].
 
 Celle qui l'a mis en mouvement : [[Naʿomi|Noʿŏmī]].
 
@@ -68,3 +68,5 @@ Celle qui l'a mis en mouvement : [[Naʿomi|Noʿŏmī]].
 1162 · בֹּעַז
 G1003 · Βόες
 G1003 · Βόος
+
+Nature : personne

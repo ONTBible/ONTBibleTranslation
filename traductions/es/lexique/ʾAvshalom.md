@@ -15,13 +15,13 @@
 
 ## Lo que el texto hace con él
 
-Es el tercer hijo de [[Dāwid]], nacido en [[Ḥèvřōn]]. El texto dice que no se encontraba en todo [[Yisřāʾél]] un hombre tan hermoso. Su cabellera, que se cortaba una vez al año, ==pesaba== doscientos siclos — le resultaba *kāvéd*, pesada, la palabra del peso (*2 Samuel* 14:25-26).
+Es el tercer hijo de [[Dāwid]], nacido en [[Ḥèvřōn]]. El texto dice que no se encontraba en todo [[YisřāʾÉl]] un hombre tan hermoso. Su cabellera, que se cortaba una vez al año, ==pesaba== doscientos siclos — le resultaba *kāvéd*, pesada, la palabra del peso (*2 Samuel* 14:25-26).
 
 Su hermana [[Tamar-fille-de-Dawid|Tāmāř]] es violada por el medio hermano de ambos, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. ʾAvshālōm no le dice nada a él, «*ni **řaʿ** ni **tōv***» (*2 Samuel* 13:22) — los dos extremos nombrados para decir: nada en absoluto. Espera dos años.
 
 Luego viene la fiesta de la esquila, aquella en que un rebaño entrega su lana. ʾAvshālōm tiene esquiladores en [[Baʿal-Ḥatsor|Baʿal-Ḥātsōř]], invita allí a todos los hijos del **mèlèkh**, y [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] muere en ella (*2 Samuel* 13:23-29). La muerte tiene lugar ==en medio de una fiesta de esquila== — el verbo es **gāzaz**.
 
-Huye durante tres años a [[Geshur|Gəshūř]]. Una mujer de [[Teqoaʿ|Təqōaʿ]], enviada por [[Yōʾāv]], consigue su regreso. Entonces se sienta cada mañana cerca de la puerta. A todo hombre que viene al **mèlèkh** por un **mishpāt**, le dice que él le daría la razón, si fuera juez. «*Y ʾAvshālōm robó el **lév** de los hombres de [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 15:6).
+Huye durante tres años a [[Geshur|Gəshūř]]. Una mujer de [[Teqoaʿ|Təqōaʿ]], enviada por [[Yōʾāv]], consigue su regreso. Entonces se sienta cada mañana cerca de la puerta. A todo hombre que viene al **mèlèkh** por un **mishpāt**, le dice que él le daría la razón, si fuera juez. «*Y ʾAvshālōm robó el **lév** de los hombres de [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 15:6).
 
 La revuelta estalla en [[Ḥevron|Ḥèvřōn]]. [[Dāwid]] deja la ciudad a pie, con la cabeza cubierta, llorando, por la subida de los Olivos (*2 Samuel* 15:30).
 
@@ -51,3 +51,5 @@ Su padre: [[Dāwid]]. El que lo trae de vuelta y el que lo mata: [[Yōʾāv]]. E
 ## Source
 
 53 · אַבְשָׁלוֹם
+
+Nature : personne

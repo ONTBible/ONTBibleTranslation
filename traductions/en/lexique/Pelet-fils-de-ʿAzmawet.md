@@ -12,7 +12,7 @@
 
 ## A name for Tsīqəlag
 
-At [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] is himself a man who has escaped. [[Shaʾul-fils-de-Qish|Shāʾūl]] has hunted him from hiding place to hiding place. It is in this town that Pèlèt comes to find him, with his brother [[Yeziʾel|Yəzīʾél]] (*1 Chronicles* 12:3).
+At [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] is himself a man who has escaped. [[Shaʾul-fils-de-Qish|Shāʾūl]] has hunted him from hiding place to hiding place. It is in this town that Pèlèt comes to find him, with his brother [[Yeziʾel|YəzīʾÉl]] (*1 Chronicles* 12:3).
 
 They are archers, of the tribe of [[Binyamin|Binyāmin]]. The name of [[ʿAzmawet-pere-de-Yeziʾel|their father]] contains the word “death”. The son's speaks of coming out of it alive.
 
@@ -20,7 +20,7 @@ They are archers, of the tribe of [[Binyamin|Binyāmin]]. The name of [[ʿAzmawe
 
 House: [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]], the father.
 
-Brother: [[Yeziʾel|Yəzīʾél]].
+Brother: [[Yeziʾel|YəzīʾÉl]].
 
 ## The same name
 
@@ -42,3 +42,5 @@ Three other people bear it.
 — · פֶּלֶט
 
 Several people bear this name; the number 6404 belongs to all of them.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Bèřèkhyāh, hijo de ʿIddōʾ
+# BèřèkhYāh, hijo de ʿIddōʾ
 
 ## Pronunciación
 
@@ -10,19 +10,19 @@
 
 ## El **Shém**
 
-(*Bèřèkhyāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
+(*BèřèkhYāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
 
 ## Unas veces nombrado, otras omitido
 
-Bèřèkhyāh es el padre de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. El libro de su hijo lo nombra dos veces, el segundo año del reinado de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], cuando los exiliados han vuelto de [[Bavel|Bāvèl]] (*Zacarías* 1:1 y 1:7).
+BèřèkhYāh es el padre de [[Zekharyah-le-naviʾ|ZəkhařYāh]]. El libro de su hijo lo nombra dos veces, el segundo año del reinado de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], cuando los exiliados han vuelto de [[Bavel|Bāvèl]] (*Zacarías* 1:1 y 1:7).
 
-*Esdras* 5:1 presenta al mismo [[Zekharyah-le-naviʾ|Zəkhařyāh]] de otra manera: «*hijo de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*». Bèřèkhyāh no está ahí. En hebreo, «hijo» puede significar nieto, e [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] es el abuelo. El texto no explica por qué falta el padre.
+*Esdras* 5:1 presenta al mismo [[Zekharyah-le-naviʾ|ZəkhařYāh]] de otra manera: «*hijo de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*». BèřèkhYāh no está ahí. En hebreo, «hijo» puede significar nieto, e [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] es el abuelo. El texto no explica por qué falta el padre.
 
 ## En griego
 
 *ba-ra-KHI-as* — el acento va en *KHI*.
 
-*Mateo* 23:35 escribe *Barakhiou* (Βαραχίου), «de Barakhias». El nombre es (*Barakhias* / Βαραχίας). La *kh* de (*Bèřèkhyāh* / בֶּרֶכְיָה) se ha mantenido, pero las dos primeras vocales se han vuelto *a*.
+*Mateo* 23:35 escribe *Barakhiou* (Βαραχίου), «de Barakhias». El nombre es (*Barakhias* / Βαραχίας). La *kh* de (*BèřèkhYāh* / בֶּרֶכְיָה) se ha mantenido, pero las dos primeras vocales se han vuelto *a*.
 
 El final *-yāh* se ha convertido en *-ias*, una terminación griega. *Yāh*, la forma corta de **YHWH**, ya no se reconoce en él.
 
@@ -30,15 +30,15 @@ El final *-yāh* se ha convertido en *-ias*, una terminación griega. *Yāh*, la
 
 Su casa: [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]], su padre.
 
-Su hijo: [[Zekharyah-le-naviʾ|Zəkhařyāh]].
+Su hijo: [[Zekharyah-le-naviʾ|ZəkhařYāh]].
 
 ## El mismo nombre
 
 Otras tres personas lo llevan.
 
-- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, hijo de ʾĀsāʾ]]
-- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, hijo de Məshézavʾél]]
-- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, hijo de Zəřubbāvèl]]
+- [[Berekhyah-fils-d-ʾAsaʾ|BèřèkhYāh, hijo de ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|BèřèkhYāh, hijo de MəshézavʾÉl]]
+- [[Berekhyah-fils-de-Zerubbavel|BèřèkhYāh, hijo de Zəřubbāvèl]]
 
 ## Cómo lo sabemos
 
@@ -53,3 +53,5 @@ Otras tres personas lo llevan.
 G914 · Βαραχίας
 
 Varias personas llevan este nombre; el número 1296 es el de todas ellas.
+
+Nature : personne

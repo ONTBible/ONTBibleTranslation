@@ -50,3 +50,5 @@ El que se nombra con él: [[Hermes-dieu-des-Grecs|Hermēs]]. Sus hijos, en un ba
 G2203 · Ζεύς
 
 Este nombre solo nos llega por el griego.
+
+Nature : dieu

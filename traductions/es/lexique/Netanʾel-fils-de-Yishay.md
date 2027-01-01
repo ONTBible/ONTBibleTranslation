@@ -1,4 +1,4 @@
-# Nəthanʾél, hijo de Yishay
+# NəthanʾÉl, hijo de Yishay
 
 ## Pronunciación
 
@@ -11,13 +11,13 @@
 
 ## El **Shém**
 
-(*Nəthanʾél* / נְתַנְאֵל). El nombre significa «**ʾÉl** ha dado». Viene del verbo *nāthan*, dar.
+(*NəthanʾÉl* / נְתַנְאֵל). El nombre significa «**ʾÉl** ha dado». Viene del verbo *nāthan*, dar.
 
-## Sin nombre ante Shəmūʾél
+## Sin nombre ante ShəmūʾÉl
 
-El **nāvīʾ** [[Shemuʾel|Shəmūʾél]] viene a [[Beit-Leḥem|Béth Lèḥèm]] a elegir un rey entre los hijos de [[Yishai|Yishay]]. El padre los hace pasar uno por uno. A los tres primeros se los nombra. Los otros desfilan sin que el relato diga cómo se llaman (*1 Samuel* 16:6-10).
+El **nāvīʾ** [[Shemuʾel|ShəmūʾÉl]] viene a [[Beit-Leḥem|Béth Lèḥèm]] a elegir un rey entre los hijos de [[Yishai|Yishay]]. El padre los hace pasar uno por uno. A los tres primeros se los nombra. Los otros desfilan sin que el relato diga cómo se llaman (*1 Samuel* 16:6-10).
 
-Una lista llena ese vacío: «*Nəthanʾél, el cuarto*» (*1 Crónicas* 2:14). Es, pues, el primero de los que el relato deja sin nombre. El elegido es su hermano pequeño, [[Dawid|Dāwid]].
+Una lista llena ese vacío: «*NəthanʾÉl, el cuarto*» (*1 Crónicas* 2:14). Es, pues, el primero de los que el relato deja sin nombre. El elegido es su hermano pequeño, [[Dawid|Dāwid]].
 
 ## Ver también
 
@@ -29,16 +29,16 @@ Sus hermanos y hermanas: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾ�
 
 Otras diez personas lo llevan.
 
-- [[Netanʾel-de-Kana-en-Galil|Nəthanʾél de Kana en Gālīl]]
-- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél de la segunda familia de Yədaʿyāh]]
-- [[Netanʾel-chef-sous-Yehoshafat|Nəthanʾél, jefe bajo Yəhōshāfāt]]
-- [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél, hijo de Tsūʿāř]]
-- [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél, hijo de ʿOvéd ʾĔdōm]]
-- [[Netanʾel-frere-de-Konanyahu|Nəthanʾél, hermano de Kōnanyāhū]]
-- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél, kohén de la familia de Pashḥūř]]
-- [[Netanʾel-kohen-à-la-trompette|Nəthanʾél, kohén con la trompeta]]
-- [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél, músico en la fiesta de la muralla]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél, padre del escriba Shəmaʿyāh]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la segunda familia de YədaʿYāh]]
+- [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, jefe bajo Yəhōshāfāt]]
+- [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, hijo de Tsūʿāř]]
+- [[Netanʾel-fils-de-ʿOved-ʾEdom|NəthanʾÉl, hijo de ʿOvéd ʾĔdōm]]
+- [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl, hermano de KōnanYāhū]]
+- [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl, kohén de la familia de Pashḥūř]]
+- [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl, kohén con la trompeta]]
+- [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl, músico en la fiesta de la muralla]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl, padre del escriba ShəmaʿYāh]]
 
 ## Cómo lo sabemos
 
@@ -51,3 +51,5 @@ Otras diez personas lo llevan.
 — · נְתַנְאֵל
 
 Varias personas llevan este nombre; el número 5417 es el de todas ellas.
+
+Nature : personne

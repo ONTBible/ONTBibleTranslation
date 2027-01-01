@@ -28,3 +28,5 @@ Der Name kehrt in einem zweiten Brief wieder, mit [[Filetos|Filētos]]. Beide sa
 G5211 · Ὑμέναιος
 
 Dieser Name ist uns nur aus dem Griechisch des Neuen Testaments bekannt: Ὑμεναῖος.
+
+Nature : personne

@@ -22,7 +22,7 @@ A un hombre lo mataron allí, [[Antipas|Antipas]]. Los demás se mantuvieron fir
 
 ## La piedrecita blanca
 
-Sigue un reproche. Algunos se aferran a la enseñanza de [[Bilʿam|Bilʿām]], que le había mostrado a [[Balaq|Bālāq]] cómo hacer caer a los hijos de [[Yisraʾel|Yisřāʾél]] (2:14). Se trata de comer carne ofrecida a los ídolos, y de desenfreno.
+Sigue un reproche. Algunos se aferran a la enseñanza de [[Bilʿam|Bilʿām]], que le había mostrado a [[Balaq|Bālāq]] cómo hacer caer a los hijos de [[Yisraʾel|YisřāʾÉl]] (2:14). Se trata de comer carne ofrecida a los ídolos, y de desenfreno.
 
 Al que salga vencedor, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le promete una piedrecita blanca. En ella está escrito un **shém** nuevo, un nombre «*que nadie conoce, salvo el que lo recibe*» (2:17).
 
@@ -41,3 +41,5 @@ El hombre al que mataron allí: [[Antipas|Antipas]]. Los dos nombres de antaño:
 G4010 · Πέργαμος
 
 Este nombre solo nos llega por el griego.
+
+Nature : lieu

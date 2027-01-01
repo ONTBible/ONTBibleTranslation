@@ -45,3 +45,5 @@ The other stages: [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], [[Hām]], [[S
 7740 + 7156 · שָׁוֵה קִרְיָתַיִם
 
 The name is made of two words, and each has its number in the dictionaries: שָׁוֵה (7740), then קִרְיָתַיִם (7156) (*Genesis* 14:5).
+
+Nature : lieu

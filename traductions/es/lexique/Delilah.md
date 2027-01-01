@@ -44,3 +44,5 @@ Aquel a quien entrega: [[Shimshōn]]. Los que le pagan: los [[Pelishtim|Pəlisht
 ## Source
 
 1807 · דְּלִילָה
+
+Nature : personne

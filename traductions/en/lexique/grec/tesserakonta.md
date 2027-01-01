@@ -13,7 +13,7 @@
 
 “*Having fasted* tesserakonta *days and* tesserakonta *nights, after that he was hungry*” (*Matthew* 4:2). The number is (*tesserakonta* / τεσσεράκοντα), “forty”. *Mark* and *Luke* count the same days for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in the wilderness (*Mark* 1:13, *Luke* 4:2). After his suffering, he shows himself alive to his **shəlīḥīm** “*for* tesserakonta *days*” (*Acts of the Apostles* 1:3).
 
-Anyone who knows the *Tōřāh* has already met this count. The rain of the **mabbūl** falls for forty days and forty nights (*Genesis* 7:12). [[Mosheh|Moshèh]] stays just as long on the mountain (*Exodus* 24:18), and [[ʾEliyyahu|ʾÉliyyāhū]] walks just as long to [[Ḥorev|Ḥořév]] (*1 Kings* 19:8). There the Hebrew writes *ʾařbāʿīm* (אַרְבָּעִים). None of these stories explains the number.
+Anyone who knows the *Tōřāh* has already met this count. The rain of the **mabbūl** falls for forty days and forty nights (*Genesis* 7:12). [[Mosheh|Moshèh]] stays just as long on the mountain (*Exodus* 24:18), and [[ʾEliyyahu|ʾÉliYYāhū]] walks just as long to [[Ḥorev|Ḥořév]] (*1 Kings* 19:8). There the Hebrew writes *ʾařbāʿīm* (אַרְבָּעִים). None of these stories explains the number.
 
 ### Forty years
 

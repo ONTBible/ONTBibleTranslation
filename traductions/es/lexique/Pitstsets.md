@@ -24,3 +24,5 @@ Pitstséts está a la cabeza de una familia de **kohănīm**, los que sirven en 
 ## Source
 
 6483 · פִּצֵּץ
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## À son tour de garde
 
-Les [[Lewi|Ləwiyyim]] rentrés avec [[Zerubbavel|Zəřubbāvèl]] ont la charge des chants de louange. ʿUnnī et [[Baqbuqyah|Baqbuqyāh]] se tiennent en face de leurs frères, « *selon les gardes* » (*Néhémie* 12:9). Une garde, c'est le temps de service d'un groupe, avant qu'un autre le remplace. Au temps de [[Dawid|Dāwid]], un [[ʿUnni-joueur-de-harpe-sous-Dawid|autre ʿUnnī]] jouait de la harpe devant le coffre de Dieu (*1 Chroniques* 15:20).
+Les [[Lewi|Ləwiyyim]] rentrés avec [[Zerubbavel|Zəřubbāvèl]] ont la charge des chants de louange. ʿUnnī et [[Baqbuqyah|BaqbuqYāh]] se tiennent en face de leurs frères, « *selon les gardes* » (*Néhémie* 12:9). Une garde, c'est le temps de service d'un groupe, avant qu'un autre le remplace. Au temps de [[Dawid|Dāwid]], un [[ʿUnni-joueur-de-harpe-sous-Dawid|autre ʿUnnī]] jouait de la harpe devant le coffre de Dieu (*1 Chroniques* 15:20).
 
 ## Le même nom
 
@@ -34,3 +34,5 @@ Une autre personne le porte.
 — · עֻנִּי
 
 Plusieurs personnes portent ce nom ; le numéro 6042 est le leur à toutes.
+
+Nature : personne

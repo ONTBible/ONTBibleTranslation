@@ -53,3 +53,5 @@ G4091 · Πιλᾶτος
 G4194 · Πόντιος
 
 This name comes to us only from the Greek of the New Testament: Πιλᾶτος.
+
+Nature : personne

@@ -30,3 +30,5 @@
 ## Source
 
 3144 · יוֹשָׁה
+
+Nature : personne

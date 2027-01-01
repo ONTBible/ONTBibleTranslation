@@ -48,3 +48,5 @@
 ## Source
 
 4471 · מַמְרֵא
+
+Nature : personne · lieu

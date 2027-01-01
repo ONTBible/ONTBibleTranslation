@@ -27,7 +27,7 @@ Un paso más, porque la medida no basta: la **tsədāqāh** es también algo que
 
 La **tsədāqāh** va a menudo con el **mishpāt**: casi un versículo de cada tres las pone juntas. Se las puede entender así: la **tsədāqāh** es ==el orden justo==, el **mishpāt** es ==la decisión que lo restablece==. En español, «justicia» sirve para las dos.
 
-*Yəshaʿyāhū* juega con su sonido. **YHWH** esperaba de su viña **mishpāt**, y lo que encuentra es *mispāḥ*, probablemente la sangre derramada. Esperaba **tsədāqāh**, y lo que oye es *tsəʿāqāh*, ==el grito== (Isaías 5:7). En hebreo cambia una sola letra, y todo está perdido.
+*YəshaʿYāhū* juega con su sonido. **YHWH** esperaba de su viña **mishpāt**, y lo que encuentra es *mispāḥ*, probablemente la sangre derramada. Esperaba **tsədāqāh**, y lo que oye es *tsəʿāqāh*, ==el grito== (Isaías 5:7). En hebreo cambia una sola letra, y todo está perdido.
 
 ## Lo que se le cuenta a ʾAvřām
 

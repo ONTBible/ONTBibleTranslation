@@ -22,9 +22,9 @@ The text does not say which it means. At [[ʿEqron|ʿÈqřōn]] itself, a jar sh
 
 ## What the text does with it
 
-[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], king of [[Yisřāʾél]], has fallen through the lattice of his upper room, at [[Shomron|Shoməřōn]]. He is ill. He sends messengers: go and consult Baʿal Zəvūv, the **ʾĕlohīm** of [[ʿÈqřōn]], to learn whether I will survive this illness (*2 Kings* 1:2). [[ʿÈqřōn]] is a city of the [[Pelishtim|Pəlishtīm]], towards the southwest, in the coastal plain. The king of a people who have **YHWH** sends to question the god of another people.
+[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], king of [[YisřāʾÉl]], has fallen through the lattice of his upper room, at [[Shomron|Shoməřōn]]. He is ill. He sends messengers: go and consult Baʿal Zəvūv, the **ʾĕlohīm** of [[ʿÈqřōn]], to learn whether I will survive this illness (*2 Kings* 1:2). [[ʿÈqřōn]] is a city of the [[Pelishtim|Pəlishtīm]], towards the southwest, in the coastal plain. The king of a people who have **YHWH** sends to question the god of another people.
 
-A **malʾākh** of **YHWH** sends [[ʾÉliyyāhū]] to meet the messengers, with a question that comes back three times in the chapter: ==“Is it because there is no **ʾĔlohīm** in [[Yisřāʾél]] that you are going to consult Baʿal Zəvūv, the **ʾĕlohīm** of [[ʿÈqřōn]]?”== (1:3, 6, 16). The reproach is not about the wish to be healed. It is about ==the address==: to whom one asks. And the verdict falls on this choice — the king will not come down from the bed he climbed into (1:4). He dies (1:17).
+A **malʾākh** of **YHWH** sends [[ʾÉliYYāhū]] to meet the messengers, with a question that comes back three times in the chapter: ==“Is it because there is no **ʾĔlohīm** in [[YisřāʾÉl]] that you are going to consult Baʿal Zəvūv, the **ʾĕlohīm** of [[ʿÈqřōn]]?”== (1:3, 6, 16). The reproach is not about the wish to be healed. It is about ==the address==: to whom one asks. And the verdict falls on this choice — the king will not come down from the bed he climbed into (1:4). He dies (1:17).
 
 One more thing, which the text does not underline. The messengers describe the man who stopped them: *ʾīsh baʿal séʿāř* (אִישׁ בַּעַל שֵׂעָר), ==a man master of hair== — a hairy man, or one clothed in a skin with hair: Hebrew allows both —, a leather belt at his loins (1:8). The chapter uses *baʿal* four times for the god, and once for this **nāvīʾ** whom the king recognizes at once. You may hear a play on words in it; the text does not say so.
 
@@ -45,3 +45,5 @@ The title alone: [[Baʿal]].
 ## Source
 
 1176 · בַּעַל זְבוּב
+
+Nature : dieu

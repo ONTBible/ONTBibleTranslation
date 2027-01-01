@@ -46,3 +46,5 @@
 ## Source
 
 6678 · צוֹבָה
+
+Nature : lieu

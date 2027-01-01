@@ -32,3 +32,5 @@ Son: [[Shimʿi-fils-de-Iosekh|Shimʿī]].
 G2501 · Ἰωσήχ
 
 This name comes to us only from the Greek of the New Testament: Ἰωσήχ.
+
+Nature : personne

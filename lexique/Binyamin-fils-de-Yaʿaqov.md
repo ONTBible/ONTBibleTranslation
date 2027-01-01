@@ -12,7 +12,7 @@
 
 ## Deux noms dans un seul verset
 
-La caravane descend de [[Bet-ʾEl|Béth-ʾÉl]]. Il reste un bout de chemin avant [[ʾEfratah|ʾÈfřāth]], et [[Řāḥél]] accouche, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* ». Puis le texte écrit, sans rien entre les deux : « *et comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** [[Bèn-ʾŌnī]] ; et son père l'appela Binyāmin* » (*Genèse* 35:18).
+La caravane descend de [[Bet-ʾEl|Béth-ʾÉl]]. Il reste un bout de chemin avant [[ʾEfratah|ʾÈfřāth]], et [[Řāḥél]] accouche, et l'accouchement est dur. [[L-accoucheuse-de-Raḥel|La sage-femme]] lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* ». Puis le texte écrit, sans rien entre les deux : « *et comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** [[Bèn-ʾŌnī]] ; et son père l'appela Binyāmin* » (*Genèse* 35:18).
 
 ==Un nom donné par une mère qui meurt, et remplacé dans la même phrase.== Le texte ne dit pas pourquoi le père change le nom. Il pose les deux côte à côte, et c'est le second qui reste.
 
@@ -56,3 +56,5 @@ Quatre autres personnes le portent.
 — · בִּנְיָמִין
 
 Les dictionnaires rangent ce nom sous le numéro 1144, celui de Binyāmin, la tribu : le texte hébreu y nomme la tribu et son territoire bien plus souvent que l'homme dont ils tiennent leur nom.
+
+Nature : personne · peuple · lieu

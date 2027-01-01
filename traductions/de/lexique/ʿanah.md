@@ -21,7 +21,7 @@ In einer deutschen Bibel wirst du dieses Verb kaum wiedererkennen. Je nach Vers 
 
 ## Ein Königswort
 
-Ein Nachbar von [[Yisraʾel|Yisřāʾél]] hat es in Stein hauen lassen. Um 840 vor unserer Zeitrechnung errichtet [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], König von [[Moʾav|Mōʾāv]], eine Stele aus Basalt. Er erzählt darauf, dass [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], König von [[Yisraʾel|Yisřāʾél]], „[[Moʾav|Mōʾāv]] *lange Tage gebeugt*“ hatte. ==Es ist unser Verb==, in einer Schwestersprache des Hebräischen. Dieses Mal ist es [[Yisraʾel|Yisřāʾél]], das beugt.
+Ein Nachbar von [[Yisraʾel|YisřāʾÉl]] hat es in Stein hauen lassen. Um 840 vor unserer Zeitrechnung errichtet [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], König von [[Moʾav|Mōʾāv]], eine Stele aus Basalt. Er erzählt darauf, dass [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], König von [[Yisraʾel|YisřāʾÉl]], „[[Moʾav|Mōʾāv]] *lange Tage gebeugt*“ hatte. ==Es ist unser Verb==, in einer Schwestersprache des Hebräischen. Dieses Mal ist es [[Yisraʾel|YisřāʾÉl]], das beugt.
 
 ## Das Haus des Schläfers
 

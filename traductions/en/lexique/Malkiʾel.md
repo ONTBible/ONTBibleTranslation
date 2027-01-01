@@ -1,4 +1,4 @@
-# Malkīʾél
+# MalkīʾÉl
 
 ## Pronunciation
 
@@ -8,13 +8,13 @@
 
 ## The **Shém**
 
-(*Malkīʾél* / מַלְכִּיאֵל). The name means “My **mèlèkh** is **ʾÉl**”: my king is God.
+(*MalkīʾÉl* / מַלְכִּיאֵל). The name means “My **mèlèkh** is **ʾÉl**”: my king is God.
 
 ## Among the youngest on the journey
 
-Malkīʾél is the second son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], and the grandson of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who leads the whole family to [[Mitsrayim|Mitsřayim]], is his great-grandfather (*Genesis* 46:17).
+MalkīʾÉl is the second son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], and the grandson of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who leads the whole family to [[Mitsrayim|Mitsřayim]], is his great-grandfather (*Genesis* 46:17).
 
-No one is **mèlèkh** in [[Yisraʾel|Yisřāʾél]] yet at this time. Still, the child bears this word in his name, and applies it to God.
+No one is **mèlèkh** in [[Yisraʾel|YisřāʾÉl]] yet at this time. Still, the child bears this word in his name, and applies it to God.
 
 ## Father of Biřzāyith
 
@@ -38,3 +38,5 @@ Son: [[Birzayit|Biřzāyith]].
 ## Source
 
 4439 · מַלְכִּיאֵל
+
+Nature : personne

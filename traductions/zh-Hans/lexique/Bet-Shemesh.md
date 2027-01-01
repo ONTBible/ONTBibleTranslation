@@ -29,7 +29,7 @@ Béth Shèmèsh（贝思·榭麦什）的人正在谷地里收麦子。“*他�
 
 ## 两个王面对面
 
-后来，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]（阿˘玛茨雅¯°）向 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的王 [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（约¯阿¯什）挑战。两人就在这里交锋。[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]]（阿˘玛茨雅¯°）打败了，被捉住，得胜的王又去把 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙拆开一个缺口（*列王纪下* 14:11-13）。
+后来，[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）的王 [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]]（阿˘玛茨雅¯°）向 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的王 [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]（约¯阿¯什）挑战。两人就在这里交锋。[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsYāh]]（阿˘玛茨雅¯°）打败了，被捉住，得胜的王又去把 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙拆开一个缺口（*列王纪下* 14:11-13）。
 
 [[ʾAḥaz|ʾĀḥāz]]（阿¯海¯兹）作王的时候，[[Pelishtim|Pəlishtīm]]（珀利什提¯姆）占领了这座城（*历代志下* 28:18）。
 
@@ -41,7 +41,7 @@ Béth Shèmèsh（贝思·榭麦什）的人正在谷地里收麦子。“*他�
 
 - 一座在 [[Naftali|Naftālī]]（纳夫塔¯利¯）分到的地里，在北方。这个支派没有把 [[Kenaʿan|Kənaʿan]]（柯纳亚恩）人赶走：他们留了下来，被迫服劳役（*约书亚记* 19:38；*士师记* 1:33）。
 - 一座在 [[Yissakhar|Yissākhāř]]（易斯萨¯桦¯尔）的边界上，靠近 [[Yarden|Yařdén]]（雅尔代恩；*约书亚记* 19:22）。
-- 一座在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。[[Yirmeyahu|Yiřməyāhū]]（易尔默雅¯胡¯）宣告，那里立着的石柱要被打碎（*耶利米书* 43:13）。它大概就是太阳城 [[ʾOn-ville-de-Mitsrayim|ʾŌn]]（奥¯恩）。
+- 一座在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。[[Yirmeyahu|YiřməYāhū]]（易尔默雅¯胡¯）宣告，那里立着的石柱要被打碎（*耶利米书* 43:13）。它大概就是太阳城 [[ʾOn-ville-de-Mitsrayim|ʾŌn]]（奥¯恩）。
 
 ## 另见
 
@@ -57,3 +57,5 @@ Béth Shèmèsh（贝思·榭麦什）的人正在谷地里收麦子。“*他�
 ## Source
 
 1053 · בֵּית שֶׁמֶשׁ
+
+Nature : lieu

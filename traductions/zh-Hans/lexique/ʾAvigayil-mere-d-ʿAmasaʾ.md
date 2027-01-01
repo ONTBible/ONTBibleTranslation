@@ -19,7 +19,7 @@
 
 ## 两个表兄弟，面对面
 
-她的儿子 [[ʿAmasaʾ|ʿĂmāsāʾ]]（亚˘玛¯萨¯′），父亲是 [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]（业噻尔）。一卷书说他是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的后代，另一卷称他是 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）人。
+她的儿子 [[ʿAmasaʾ|ʿĂmāsāʾ]]（亚˘玛¯萨¯′），父亲是 [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]（业噻尔）。一卷书说他是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的后代，另一卷称他是 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）人。
 
 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）反叛父亲 [[Dawid|Dāwid]]（达¯威德）的时候，叫 [[ʿAmasaʾ|ʿĂmāsāʾ]]（亚˘玛¯萨¯′）统领他的军队。对面，[[Dawid|Dāwid]]（达¯威德）的军队听 [[Yoʾav|Yōʾāv]]（约¯阿¯弗）的，他是 [[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）的儿子。==两姐妹的儿子，各带一边的军队。==后来，[[Yoʾav|Yōʾāv]]（约¯阿¯弗）抓住 [[ʿAmasaʾ|ʿĂmāsāʾ]]（亚˘玛¯萨¯′）的胡子，好像要亲他，就把他杀了（*撒母耳记下* 20:9-10）。
 
@@ -27,7 +27,7 @@
 
 父母：父亲 [[Yishai|Yishay]]（易沙伊），母亲 [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）。
 
-兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|Nəthanʾél]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）和 [[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）。
+兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）和 [[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）。
 
 **ʾīsh**（以¯什）：[[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]（业噻尔）。
 
@@ -50,3 +50,5 @@
 — · אֲבִיגַיִל
 
 叫这个名字的不止一个人；编号 26 是他们共用的。
+
+Nature : personne

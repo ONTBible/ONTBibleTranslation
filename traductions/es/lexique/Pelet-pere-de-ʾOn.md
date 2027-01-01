@@ -40,3 +40,5 @@ Otras tres personas lo llevan.
 — · פֶּלֶת
 
 Varias personas llevan este nombre; el número 6431 es el de todas ellas.
+
+Nature : personne

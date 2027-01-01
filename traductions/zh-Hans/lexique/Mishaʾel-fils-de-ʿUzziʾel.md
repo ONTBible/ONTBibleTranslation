@@ -1,4 +1,4 @@
-# Mīshāʾél（米¯沙¯埃勒），ʿUzzīʾél（伍兹济¯埃勒）的儿子
+# MīshāʾÉl（米¯沙¯埃勒），ʿUzzīʾÉl（伍兹济¯埃勒）的儿子
 
 ## 读音
 
@@ -9,26 +9,26 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Mīshāʾél* / מִישָׁאֵל）（米¯沙¯埃勒）。这个名字是一个问句：“谁是 **ʾÉl**（埃勒）那样的？”
+（*MīshāʾÉl* / מִישָׁאֵל）（米¯沙¯埃勒）。这个名字是一个问句：“谁是 **ʾÉl**（埃勒）那样的？”
 
 ## 把死人抬到外面去
 
-Mīshāʾél（米¯沙¯埃勒）是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）和 [[Mosheh|Moshèh]]（摩榭°）的堂兄弟。[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的两个儿子 [[Nadav|Nādāv]]（纳¯达¯弗）和 [[ʾAvihuʾ|ʾĂvīhūʾ]]（阿˘维¯胡¯′），刚刚死在 **YHWH** 面前，被火烧死。
+MīshāʾÉl（米¯沙¯埃勒）是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）和 [[Mosheh|Moshèh]]（摩榭°）的堂兄弟。[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）的两个儿子 [[Nadav|Nādāv]]（纳¯达¯弗）和 [[ʾAvihuʾ|ʾĂvīhūʾ]]（阿˘维¯胡¯′），刚刚死在 **YHWH** 面前，被火烧死。
 
-[[Mosheh|Moshèh]]（摩榭°）叫来 Mīshāʾél（米¯沙¯埃勒）和他的兄弟 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（艾勒察¯法¯恩）：“*过来，把你们的亲族从圣所前抬走，抬到营外去*”（*利未记* 10:4）。他们过来，把两个人抬走，两人身上还穿着内袍。[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）和他另外两个儿子，却不可以走出帐幕。
+[[Mosheh|Moshèh]]（摩榭°）叫来 MīshāʾÉl（米¯沙¯埃勒）和他的兄弟 [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]（艾勒察¯法¯恩）：“*过来，把你们的亲族从圣所前抬走，抬到营外去*”（*利未记* 10:4）。他们过来，把两个人抬走，两人身上还穿着内袍。[[ʾAharon|ʾAhăřon]]（阿哈˘啰恩）和他另外两个儿子，却不可以走出帐幕。
 
 ## 另见
 
-家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]（伍兹济¯埃勒）。
+家人：父亲 [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（伍兹济¯埃勒）。
 
-兄弟：[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）、[[Sitri|Sithřī]]（西思哩¯）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）和 [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]（易什席伊雅¯°）。
+兄弟：[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]]（艾˘利¯察¯法¯恩）、[[Sitri|Sithřī]]（西思哩¯）、[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（米¯桦¯°）和 [[Yishshiyyah-fils-de-ʿUzziʾel|YishshiYYāh]]（易什席伊雅¯°）。
 
 ## 同名的人
 
 另有两个人也叫这个名字。
 
-- [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél（米¯沙¯埃勒），Dāniyyéʾl（达¯尼伊叶′勒）的同伴]]
-- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|Mīshāʾél（米¯沙¯埃勒），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
+- [[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl（米¯沙¯埃勒），DāniyyÉʾl（达¯尼伊叶′勒）的同伴]]
+- [[Mishaʾel-debout-à-gauche-de-ʿEzraʾ|MīshāʾÉl（米¯沙¯埃勒），站在 ʿÈzřāʾ（爱兹喇¯′）左边的人]]
 
 ## 我们从哪里知道
 
@@ -41,3 +41,5 @@ Mīshāʾél（米¯沙¯埃勒）是 [[ʾAharon|ʾAhăřon]]（阿哈˘啰恩�
 — · מִישָׁאֵל
 
 叫这个名字的不止一个人；编号 4332 是他们共用的。
+
+Nature : personne

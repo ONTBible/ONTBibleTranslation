@@ -36,3 +36,5 @@ House: [[Kenaʿan|Kənaʿan]], the father; [[Ḥām]], the grandfather; the brot
 ## Source
 
 721 · הָאַרְוָדִי
+
+Nature : peuple

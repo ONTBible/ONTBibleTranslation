@@ -20,7 +20,7 @@ In English, “blaspheme” is hardly used anymore except about **ʾĔlohīm** o
 
 ### The **Shém** treated with contempt
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] quotes Scripture: “*the* **Shém** *of* **ʾĔlohīm** blasfēmeitai *because of you among the* **gōyim**” (*Romans* 2:24). In [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** says that his **Shém** is *minnoʾāts* (מִנֹּאָץ), treated with contempt, all day long (*Isaiah* 52:5). There, the people have been taken away for nothing. The words “among the **gōyim**” come from the Septuagint, the Greek translation of the Hebrew Bible; the Hebrew does not have them. In the letter, the reproach goes to the man who boasts of the *Tōřāh* and breaks it.
+[[Shaʾul-de-Tarsos|Shāʾūl]] quotes Scripture: “*the* **Shém** *of* **ʾĔlohīm** blasfēmeitai *because of you among the* **gōyim**” (*Romans* 2:24). In [[Yeshaʿyahu|YəshaʿYāhū]], **YHWH** says that his **Shém** is *minnoʾāts* (מִנֹּאָץ), treated with contempt, all day long (*Isaiah* 52:5). There, the people have been taken away for nothing. The words “among the **gōyim**” come from the Septuagint, the Greek translation of the Hebrew Bible; the Hebrew does not have them. In the letter, the reproach goes to the man who boasts of the *Tōřāh* and breaks it.
 
 ## How we know this
 

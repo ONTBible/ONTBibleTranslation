@@ -1,4 +1,4 @@
-# Mīkhāyāh, Trompeter beim Fest
+# MīkhāYāh, Trompeter beim Fest
 
 ## Aussprache
 
@@ -9,17 +9,17 @@
 
 ## Der **Shém**
 
-(*Mīkhāyāh* / מִיכָיָה) ist eine Frage: „Wer ist wie Yāh?“ *Yāh* ist eine Kurzform von **YHWH**.
+(*MīkhāYāh* / מִיכָיָה) ist eine Frage: „Wer ist wie Yāh?“ *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Eine Frage mitten unter den Trompeten
 
-Sieben **kohănīm** stehen mit Trompeten im Haus Gottes, am Ende des großen Zuges auf der Mauer. Mīkhāyāh ist der vierte, der in der Mitte (*Nehemia* 12:41). Man darf ihn nicht mit dem [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]] aus Vers 35 verwechseln, der ein ferner Vorfahr eines der Musiker ist. Dieser hier lebt, und er bläst.
+Sieben **kohănīm** stehen mit Trompeten im Haus Gottes, am Ende des großen Zuges auf der Mauer. MīkhāYāh ist der vierte, der in der Mitte (*Nehemia* 12:41). Man darf ihn nicht mit dem [[Mikhaʾ-ancêtre-d-ʿUzzi|MīkhāYāh]] aus Vers 35 verwechseln, der ein ferner Vorfahr eines der Musiker ist. Dieser hier lebt, und er bläst.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Mikhayah-pere-d-ʿAkhbor|Mīkhāyāh, Vater von ʿAkhbōř]]
+- [[Mikhayah-pere-d-ʿAkhbor|MīkhāYāh, Vater von ʿAkhbōř]]
 
 ## Woher wir das wissen
 
@@ -33,3 +33,5 @@ Eine weitere Person trägt ihn.
 — · מִיכָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 4320 gehört ihnen allen.
+
+Nature : personne

@@ -11,9 +11,9 @@
 
 (*Zāvād* / זָבָד) means “he has given”, or else “a gift”.
 
-## Mattithyāh, then Zāvād
+## MattithYāh, then Zāvād
 
-Among the men of [[Nevo|Nəvō]], two names that speak of a gift follow each other: [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]], “gift of Yāh”, then Zāvād (*Ezra* 10:43). Zāvād is the third of the seven men of [[Nevo|Nəvō]] who took wives from other peoples. The two other Zāvād in the list come from larger families, [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] and [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. This one comes from a small group: 52 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:29).
+Among the men of [[Nevo|Nəvō]], two names that speak of a gift follow each other: [[Mattityah-de-la-famille-de-Nevo|MattithYāh]], “gift of Yāh”, then Zāvād (*Ezra* 10:43). Zāvād is the third of the seven men of [[Nevo|Nəvō]] who took wives from other peoples. The two other Zāvād in the list come from larger families, [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] and [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. This one comes from a small group: 52 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:29).
 
 ## The same name
 
@@ -36,3 +36,5 @@ Five other people bear it.
 — · זָבָד
 
 Several people bear this name; the number 2066 belongs to all of them.
+
+Nature : personne

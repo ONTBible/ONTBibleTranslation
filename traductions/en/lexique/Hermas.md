@@ -28,3 +28,5 @@ After Hermas come “*the brothers who are with them*”. Their names are not wr
 G2057 · Ἑρμᾶς
 
 This name comes to us only from the Greek of the New Testament: Ἑρμᾶς.
+
+Nature : personne

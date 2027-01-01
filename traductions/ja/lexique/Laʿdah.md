@@ -34,3 +34,5 @@ Laʿdāh（ラ゚ʿァダー）は[[Shelah|Shélāh]]（シェーラ゚ー）の
 ## Source
 
 3935 · לַעְדָּה
+
+Nature : personne

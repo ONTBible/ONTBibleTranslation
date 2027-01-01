@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Saluez Hērōdiōn, mon parent* » (*Romains* 16:11). Dans la même liste, il donne aussi ce titre à [[Andronikos]] et à [[Iounia]] (*Romains* 16:7).
 
-Le mot grec peut désigner quelqu'un de la famille. Il peut aussi désigner quelqu'un du même peuple : plus haut dans la lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] appelle « *mes parents* » tous ceux de [[Yisraʾel|Yisřāʾél]] (*Romains* 9:3-4). Hērōdiōn, malgré son nom grec, était donc sans doute de [[Yisraʾel|Yisřāʾél]].
+Le mot grec peut désigner quelqu'un de la famille. Il peut aussi désigner quelqu'un du même peuple : plus haut dans la lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] appelle « *mes parents* » tous ceux de [[Yisraʾel|YisřāʾÉl]] (*Romains* 9:3-4). Hērōdiōn, malgré son nom grec, était donc sans doute de [[Yisraʾel|YisřāʾÉl]].
 
 ## D'où nous le savons
 
@@ -28,3 +28,5 @@ Le mot grec peut désigner quelqu'un de la famille. Il peut aussi désigner quel
 G2267 · Ἡρῳδίων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἡρωδίων.
+
+Nature : personne

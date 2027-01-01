@@ -47,3 +47,5 @@ Washtī（ワㇱティー）は**malkāh**（マㇽ゚カー）、王妃です�
 ## Source
 
 2060 · וַשְׁתִּי
+
+Nature : personne

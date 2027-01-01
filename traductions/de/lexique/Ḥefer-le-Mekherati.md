@@ -15,7 +15,7 @@
 
 Der Beiname von Ḥéfèř, „*der [[Mekherati|Məkhéřāthī]]*“, sollte sofort sagen, woher er kam (*1. Chronik* 11:36). Heute sagt er uns nichts mehr: Kein Ort dieses Namens ist bekannt.
 
-Es bleibt dies: Dieser Mann hat seine Kraft in den Dienst von [[Dawid|Dāwid]] gestellt. In der Liste der Kämpfer steht er direkt vor [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. In der ähnlichen Liste von *2. Samuel* 23 fehlt sein Name.
+Es bleibt dies: Dieser Mann hat seine Kraft in den Dienst von [[Dawid|Dāwid]] gestellt. In der Liste der Kämpfer steht er direkt vor [[ʾAḥiyyah-le-Peloni|ʾĂḥiYYāh]]. In der ähnlichen Liste von *2. Samuel* 23 fehlt sein Name.
 
 ## Derselbe Name
 
@@ -36,3 +36,5 @@ Zwei weitere Personen tragen ihn.
 — · חֵפֶר
 
 Mehrere Personen tragen diesen Namen; die Nummer 2660 gehört ihnen allen.
+
+Nature : personne

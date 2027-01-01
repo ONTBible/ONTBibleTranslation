@@ -25,3 +25,5 @@ Paʿăřay（パʿア˘ラィ）は、[[Dawid|Dāwid]]（ダーウィㇳ゙）�
 ## Source
 
 6474 · פַּעֲרַי
+
+Nature : personne

@@ -32,3 +32,5 @@
 ## Source
 
 8091 · שָׁמָע
+
+Nature : personne

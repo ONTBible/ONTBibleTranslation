@@ -33,3 +33,5 @@ Die Insel: [[Krete|Krētē]]. Die Station davor: [[Knidos]]. Die Station danach:
 ## Source
 
 G4534 · Σαλμώνη
+
+Nature : lieu

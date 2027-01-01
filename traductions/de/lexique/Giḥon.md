@@ -22,9 +22,9 @@ Diese Lesart hat ein Problem. Der Nil entspringt nicht am selben Ort wie Tigris 
 
 ## Die Quelle von Yəřūshālayim
 
-Ein anderer Gīḥōn, ganz klein, zählt viel in der Geschichte von [[Yisraʾel|Yisřāʾél]]. Es ist ==eine Quelle ganz nah bei [[Yerushalayim|Yəřūshālayim]]==, im Tal.
+Ein anderer Gīḥōn, ganz klein, zählt viel in der Geschichte von [[Yisraʾel|YisřāʾÉl]]. Es ist ==eine Quelle ganz nah bei [[Yerushalayim|Yəřūshālayim]]==, im Tal.
 
-Der König [[Dawid|Dāwid]] ist alt. Er lässt seinen Sohn [[Shelomoh|Shəlomoh]] auf sein eigenes Maultier steigen und sagt: „*führt ihn hinab nach Gīḥōn*“ (*1. Könige* 1:33). Dort salbt ihn [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], der **kohén**, zum König, und das Volk schreit vor Freude. Später verschließt der König [[Ḥizqiyyahu|Yəḥizqiyyāhū]] den Austritt der Wasser des Gīḥōn und leitet sie zur Stadt (*2. Chronik* 32:30).
+Der König [[Dawid|Dāwid]] ist alt. Er lässt seinen Sohn [[Shelomoh|Shəlomoh]] auf sein eigenes Maultier steigen und sagt: „*führt ihn hinab nach Gīḥōn*“ (*1. Könige* 1:33). Dort salbt ihn [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], der **kohén**, zum König, und das Volk schreit vor Freude. Später verschließt der König [[Ḥizqiyyahu|YəḥizqiYYāhū]] den Austritt der Wasser des Gīḥōn und leitet sie zur Stadt (*2. Chronik* 32:30).
 
 Der Fluss des Gartens und die Quelle der Stadt tragen denselben Namen. Der Text verbindet sie nicht. Das Verb „hervorbrechen“ genügt, um beide zu erklären.
 
@@ -45,3 +45,5 @@ Das Land, das er umgibt: [[Koush|Kūsh]].
 ## Source
 
 1521 · גִּיחוֹן
+
+Nature : lieu

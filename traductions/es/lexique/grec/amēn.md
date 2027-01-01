@@ -32,7 +32,7 @@ En los relatos sobre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], la palabra cambia de lu
 
 ### Un nombre
 
-Una vez, *amēn* designa a alguien. La carta a la asamblea de [[Laodikeia]] empieza así: «*Esto dice el* Amēn*, el testigo digno de confianza y verdadero*» (*Apocalipsis* 3:14). [[Yeshaʿyahu|Yəshaʿyāhū]] ya hablaba del **ʾĔlohīm** del *ʾāmén* (*Isaías* 65:16), aquel por quien se jura porque es firme.
+Una vez, *amēn* designa a alguien. La carta a la asamblea de [[Laodikeia]] empieza así: «*Esto dice el* Amēn*, el testigo digno de confianza y verdadero*» (*Apocalipsis* 3:14). [[Yeshaʿyahu|YəshaʿYāhū]] ya hablaba del **ʾĔlohīm** del *ʾāmén* (*Isaías* 65:16), aquel por quien se jura porque es firme.
 
 ## Cómo lo sabemos
 

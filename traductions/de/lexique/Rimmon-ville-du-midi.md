@@ -16,7 +16,7 @@
 
 Sie ist eine Stadt im Süden von [[Yehudah|Yəhūdāh]], die dann der Stamm von [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] bekommt (*Josua* 15:32; 19:7). Ihr Name folgt auf den von ʿAyin, „die Quelle“, und am Ende wachsen die beiden zu einem zusammen: ʿÉn Řimmōn, „die Quelle des Granatapfels“ (*Nehemia* 11:29).
 
-Um das ganze Land zu nennen, geht [[Zekharyah-le-naviʾ|Zəkhařyāh]] von einem Ende zum anderen: „*von [[Gevaʿ|Gèvaʿ]] bis Řimmōn, südlich von [[Yerushalayim|Yəřūshālayim]]*“ (*Sacharja* 14:10). [[Gevaʿ|Gèvaʿ]] liegt im Norden.
+Um das ganze Land zu nennen, geht [[Zekharyah-le-naviʾ|ZəkhařYāh]] von einem Ende zum anderen: „*von [[Gevaʿ|Gèvaʿ]] bis Řimmōn, südlich von [[Yerushalayim|Yəřūshālayim]]*“ (*Sacharja* 14:10). [[Gevaʿ|Gèvaʿ]] liegt im Norden.
 
 Meistens sucht man sie in Khirbet Umm er-Rumamin, etwa fünfzehn Kilometer nördlich von [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
 
@@ -38,3 +38,5 @@ Die Stämme: [[Yehudah|Yəhūdāh]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[
 ## Source
 
 7417 c · רִמּוֹן
+
+Nature : lieu

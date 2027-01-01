@@ -38,7 +38,7 @@ Pero [[ʾAvshalom|ʾAvshālōm]] quiere oír también a [[Ḥushay|Ḥūshay]]. 
 
 El texto no explica su gesto. Quizá había comprendido que la revuelta estaba perdida y que [[Dawid|Dāwid]] volvería. Su hijo [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] se cuenta entre los combatientes de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:34).
 
-Junto al **mèlèkh**, otros toman el lugar del consejero: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], y [[ʾEvyatar|ʾÈvyāthāř]] (*1 Crónicas* 27:34).
+Junto al **mèlèkh**, otros toman el lugar del consejero: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|BənāYāhū]], y [[ʾEvyatar|ʾÈvyāthāř]] (*1 Crónicas* 27:34).
 
 ## Ver también
 
@@ -52,3 +52,5 @@ Su hijo: [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]].
 ## Source
 
 302 · אֲחִיתֹפֶל
+
+Nature : personne

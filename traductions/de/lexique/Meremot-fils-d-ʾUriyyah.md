@@ -1,4 +1,4 @@
-# Məřémōth, Sohn von ʾŪřiyyāh
+# Məřémōth, Sohn von ʾŪřiYYāh
 
 ## Aussprache
 
@@ -14,11 +14,11 @@
 
 ## Das Gold in seinen Händen
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] kommt aus [[Bavel|Bāvèl]] mit einem Vermögen, das für das Haus Gottes bestimmt ist. Am vierten Tag wiegt man es. ==Məřémōth, dem Sohn des **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], übergibt man das Silber, das Gold und die Geräte== (*Esra* 8:33). Das Gewicht wird sofort aufgeschrieben.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] kommt aus [[Bavel|Bāvèl]] mit einem Vermögen, das für das Haus Gottes bestimmt ist. Am vierten Tag wiegt man es. ==Məřémōth, dem Sohn des **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], übergibt man das Silber, das Gold und die Geräte== (*Esra* 8:33). Das Gewicht wird sofort aufgeschrieben.
 
 ## Zwei Mauerstücke
 
-Als [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] die Mauern von [[Yerushalayim|Yəřūshālayim]] wieder aufrichten lässt, bessert Məřémōth ein Stück nahe beim Fischtor aus (*Nehemia* 3:4). Dann übernimmt er ein zweites. Dieses verläuft am Haus des **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] entlang, von der Tür bis zum Ende (*Nehemia* 3:21).
+Als [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] die Mauern von [[Yerushalayim|Yəřūshālayim]] wieder aufrichten lässt, bessert Məřémōth ein Stück nahe beim Fischtor aus (*Nehemia* 3:4). Dann übernimmt er ein zweites. Dieses verläuft am Haus des **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] entlang, von der Tür bis zum Ende (*Nehemia* 3:21).
 
 Sein Großvater oder sein Vorfahr heißt [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]. Eine Familie dieses Namens war bei der ersten Rückkehr vom Dienst ausgeschlossen worden, weil sie die Liste ihrer Vorfahren nicht mehr fand (*Esra* 2:61-62). Ist es dieselbe? Der Text sagt es nicht.
 
@@ -28,7 +28,7 @@ Ein Məřémōth setzt sein Siegel auf die Verpflichtung des Volkes, unter den *
 
 ## Siehe auch
 
-Das Haus: [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], der Vater.
+Das Haus: [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], der Vater.
 
 ## Derselbe Name
 
@@ -48,3 +48,5 @@ Eine weitere Person trägt ihn.
 — · מְרֵמוֹת
 
 Mehrere Personen tragen diesen Namen; die Nummer 4822 gehört ihnen allen.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# ʿOvadyāh, fils de Shəmaʿyāh
+# ʿOvadYāh, fils de ShəmaʿYāh
 
 ## Prononciation
 
@@ -10,34 +10,34 @@
 
 ## Le **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». *Yāh* est une forme courte de **YHWH**.
+(*ʿOvadYāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un homme, deux noms
 
-ʿOvadyāh est un [[Lewi|Léwī]]. Il s'installe à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:16 donne sa lignée : fils de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], fils de [[Galal-fils-de-Yedutun|Gālāl]], fils de [[Yedutun-pere-de-Galal|Yədūthūn]].
+ʿOvadYāh est un [[Lewi|Léwī]]. Il s'installe à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:16 donne sa lignée : fils de [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]], fils de [[Galal-fils-de-Yedutun|Gālāl]], fils de [[Yedutun-pere-de-Galal|Yədūthūn]].
 
-*Néhémie* 11:17 suit la même lignée, mais nomme l'homme ʿAvdāʾ, fils de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. ʿAvdāʾ vient du même mot que ʿOvadyāh, « serviteur ». Il est simplement plus court : le nom de Dieu n'y est plus. C'est très probablement la même personne.
+*Néhémie* 11:17 suit la même lignée, mais nomme l'homme ʿAvdāʾ, fils de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. ʿAvdāʾ vient du même mot que ʿOvadYāh, « serviteur ». Il est simplement plus court : le nom de Dieu n'y est plus. C'est très probablement la même personne.
 
 ## Aux portes
 
-Un ʿOvadyāh est cité une troisième fois, avec cinq autres. Ils montent la garde près des portes, là où sont les réserves (*Néhémie* 12:25). Trois de ces voisins sont aussi dans les listes d'habitants : [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], [[Talmon|Talmōn]] et [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]. On pense donc au même ʿOvadyāh, sans pouvoir en être certain, car le verset ne donne aucun père.
+Un ʿOvadYāh est cité une troisième fois, avec cinq autres. Ils montent la garde près des portes, là où sont les réserves (*Néhémie* 12:25). Trois de ces voisins sont aussi dans les listes d'habitants : [[Mattanyah-qui-entonne-la-louange|MattanYāh]], [[Talmon|Talmōn]] et [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]. On pense donc au même ʿOvadYāh, sans pouvoir en être certain, car le verset ne donne aucun père.
 
 ## Voir aussi
 
-Sa maison : [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]] son père.
+Sa maison : [[Shemaʿyah-fils-de-Galal|ShəmaʿYāh]] son père.
 
 ## Le même nom
 
 Huit autres personnes le portent.
 
-- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh, chef sous Yəhōshāfāt]]
-- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh, descendant de Zəřubbāvèl]]
-- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh, deuxième des chefs de Gād]]
-- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh, fils d'ʾĀtsél]]
-- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh, fils de Yizřaḥyāh]]
-- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh, fils de Yəḥīʾél]]
-- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh, kohén qui scelle l'engagement]]
-- [[ʿOvadyah|ʿOvadyāh, le nāvīʾ]]
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadYāh, chef sous Yəhōshāfāt]]
+- [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadYāh, descendant de Zəřubbāvèl]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadYāh, deuxième des chefs de Gād]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadYāh, fils d'ʾĀtsél]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadYāh, fils de YizřaḥYāh]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadYāh, fils de YəḥīʾÉl]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadYāh, kohén qui scelle l'engagement]]
+- [[ʿOvadyah|ʿOvadYāh, le nāvīʾ]]
 
 ## D'où nous le savons
 
@@ -50,3 +50,5 @@ Huit autres personnes le portent.
 — · עֹבַדְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 5662 est le leur à toutes.
+
+Nature : personne

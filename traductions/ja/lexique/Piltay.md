@@ -10,7 +10,7 @@
 
 ## 本文の抜けたところのすぐ後
 
-**kohănīm**（コハ˘ニーㇺ）の長の一覧は、どの家族には誰、という単純な調子で進みます。ところが突然、名が一つ抜けます。「[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]]（ア˘ヴィッヤー）*には[[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（ズィッㇶリー）、[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（ミンヤーミーン）には、[[Maʿazyah|Mōʿadyāh]]（モーʿアㇳ゙ヤー）には、Piltāy*（ピㇽ゚ターィ）」（*ネヘミヤ記* 12:17）。[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（ミンヤーミーン）の長が消えています。おそらく、写した人が書き落としたのでしょう。Piltāy（ピㇽ゚ターィ）はそのすぐ後に来ます。彼が率いるのは[[Maʿazyah|Mōʿadyāh]]（モーʿアㇳ゙ヤー）の家族で、別のところでは[[Maʿazyah|Maʿadyāh]]（マʿアㇳ゙ヤー）と呼ばれています（*ネヘミヤ記* 12:5）。
+**kohănīm**（コハ˘ニーㇺ）の長の一覧は、どの家族には誰、という単純な調子で進みます。ところが突然、名が一つ抜けます。「[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviYYāh]]（ア˘ヴィッヤー）*には[[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（ズィッㇶリー）、[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（ミンヤーミーン）には、[[Maʿazyah|MōʿadYāh]]（モーʿアㇳ゙ヤー）には、Piltāy*（ピㇽ゚ターィ）」（*ネヘミヤ記* 12:17）。[[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]]（ミンヤーミーン）の長が消えています。おそらく、写した人が書き落としたのでしょう。Piltāy（ピㇽ゚ターィ）はそのすぐ後に来ます。彼が率いるのは[[Maʿazyah|MōʿadYāh]]（モーʿアㇳ゙ヤー）の家族で、別のところでは[[Maʿazyah|MaʿadYāh]]（マʿアㇳ゙ヤー）と呼ばれています（*ネヘミヤ記* 12:5）。
 
 ## どうして分かるのか
 
@@ -21,3 +21,5 @@
 ## Source
 
 6408 · פִּלְטָי
+
+Nature : personne

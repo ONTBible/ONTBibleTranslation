@@ -45,3 +45,5 @@
 ## Source
 
 831 · אַשְׁקְלוֹן
+
+Nature : lieu

@@ -24,13 +24,13 @@ Bajo [[Shelomoh|Shəlomoh]], el administrador [[Ben-Gever|Bèn-Gèvèř]] reside
 
 ## Una flecha disparada al azar
 
-[[ʾAram|ʾĂřām]] tomó la ciudad. [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|Yisřāʾél]], quiere recuperarla. «*¿Saben que Řāmoth Gilʿād es nuestra?*» (*1 Reyes* 22:3). [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], viene con él. Cuatrocientos **nəvīʾīm** prometen la victoria. Uno solo, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], anuncia la muerte del rey.
+[[ʾAram|ʾĂřām]] tomó la ciudad. [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], quiere recuperarla. «*¿Saben que Řāmoth Gilʿād es nuestra?*» (*1 Reyes* 22:3). [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], viene con él. Cuatrocientos **nəvīʾīm** prometen la victoria. Uno solo, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], anuncia la muerte del rey.
 
 [[ʾAḥʾav|ʾAḥʾāv]] se disfraza para la batalla. Un hombre dispara el arco sin apuntar a nadie. La flecha pasa entre las piezas de la coraza. Mantienen al rey de pie en su carro, frente a [[ʾAram|ʾĂřām]], y muere al atardecer (22:34-35).
 
 ## Aceite en una habitación
 
-Años después, se sigue peleando aquí. Al rey [[Yoram-fils-de-ʾAḥʾav|Yōřām]], un hijo de [[ʾAḥʾav|ʾAḥʾāv]], lo hieren los hombres de [[Ḥazaʾel|Ḥăzāʾél]] (*2 Reyes* 8:28). Se va a curarse. El ejército se queda.
+Años después, se sigue peleando aquí. Al rey [[Yoram-fils-de-ʾAḥʾav|Yōřām]], un hijo de [[ʾAḥʾav|ʾAḥʾāv]], lo hieren los hombres de [[Ḥazaʾel|ḤăzāʾÉl]] (*2 Reyes* 8:28). Se va a curarse. El ejército se queda.
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] envía entonces a [[Le-jeune-naviʾ-qui-oint-Yehuʾ|un joven]], un **nāvīʾ**. Lleva aparte a un comandante, [[Yehuʾ|Yéhūʾ]], le derrama el aceite sobre la cabeza, lo hace **mèlèkh**, abre la puerta y huye. Los demás comandantes echan sus mantos sobre los escalones, bajo los pies de [[Yehuʾ|Yéhūʾ]], y tocan el cuerno (9:1-13). La casa de [[ʾAḥʾav|ʾAḥʾāv]] va a acabarse.
 
@@ -40,7 +40,7 @@ No se sabe. Se han propuesto varios lugares, entre ellos Tell er-Rumeith y Reimu
 
 ## Ver también
 
-La batalla: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. El aceite: [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. El herido: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], y [[Ḥazaʾel|Ḥăzāʾél]]. El administrador: [[Ben-Gever|Bèn-Gèvèř]].
+La batalla: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. El aceite: [[ʾElishaʿ|ʾĔlīshāʿ]], [[Yehuʾ|Yéhūʾ]]. El herido: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], y [[Ḥazaʾel|ḤăzāʾÉl]]. El administrador: [[Ben-Gever|Bèn-Gèvèř]].
 
 ## Cómo lo sabemos
 
@@ -52,3 +52,5 @@ La batalla: [[ʾAḥʾav|ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]], [[Mikhaye
 ## Source
 
 7433 · רָמֹת גִּלְעָד
+
+Nature : lieu

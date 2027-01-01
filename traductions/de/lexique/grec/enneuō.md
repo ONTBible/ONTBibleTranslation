@@ -8,7 +8,7 @@
 
 Eine Bewegung mit dem Kopf, und der andere versteht. Das Verb (*enneuō* / ἐννεύω) setzt *en* vor *neuō*, „den Kopf neigen“. Es gilt für jedes Zeichen, das man jemandem ohne Worte gibt.
 
-Das Kind von [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] ist acht Tage alt. Sie will es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] nennen, und die Familie wundert sich. Da „eneneuon *sie seinem Vater, um zu erfahren, wie er es nennen lassen wolle*“ (*Lukas* 1:62). Der Vater, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], kann nicht mehr sprechen. Er verlangt eine Schreibtafel und antwortet schriftlich.
+Das Kind von [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] ist acht Tage alt. Sie will es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] nennen, und die Familie wundert sich. Da „eneneuon *sie seinem Vater, um zu erfahren, wie er es nennen lassen wolle*“ (*Lukas* 1:62). Der Vater, [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], kann nicht mehr sprechen. Er verlangt eine Schreibtafel und antwortet schriftlich.
 
 ## Woher wir das wissen
 

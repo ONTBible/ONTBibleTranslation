@@ -1,4 +1,4 @@
-# Pədāyāh, father of Zəvūdāh
+# PədāYāh, father of Zəvūdāh
 
 ## Pronunciation
 
@@ -9,13 +9,13 @@
 
 ## The **Shém**
 
-(*Pədāyāh* / פְּדָיָה). The name means “Yāh has redeemed”, as one pays to set someone free. *Yāh* is a short form of **YHWH**.
+(*PədāYāh* / פְּדָיָה). The name means “Yāh has redeemed”, as one pays to set someone free. *Yāh* is a short form of **YHWH**.
 
 ## From Řūmāh
 
-Pədāyāh is from [[Rumah|Řūmāh]], a place the Bible names only here. His daughter [[Zevudah|Zəvūdāh]] entered the house of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+PədāYāh is from [[Rumah|Řūmāh]], a place the Bible names only here. His daughter [[Zevudah|Zəvūdāh]] entered the house of the **mèlèkh** [[Yoʾshiyyahu|YoʾshiYYāhū]].
 
-Their son [[Yehoyaqim|Yəhōyāqīm]] reigns eleven years in [[Yerushalayim|Yəřūshālayim]]. It is when presenting this king that the text names his mother, then his mother's father (*2 Kings* 23:36). We learn nothing else about Pədāyāh.
+Their son [[Yehoyaqim|Yəhōyāqīm]] reigns eleven years in [[Yerushalayim|Yəřūshālayim]]. It is when presenting this king that the text names his mother, then his mother's father (*2 Kings* 23:36). We learn nothing else about PədāYāh.
 
 ## See also
 
@@ -25,11 +25,11 @@ Daughter: [[Zevudah|Zəvūdāh]].
 
 Five other people bear it.
 
-- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, keeper of the storerooms]]
-- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, standing to the left of ʿÈzřāʾ]]
-- [[Pedayah-fils-de-Parʿosh|Pədāyāh, son of Pařʿosh]]
-- [[Pedayah-fils-de-Qolayah|Pədāyāh, son of Qōlāyāh]]
-- [[Pedayah-pere-de-Zerubbavel|Pədāyāh, father of Zəřubbāvèl]]
+- [[Pedayah-Lewi-gardien-des-reserves|PədāYāh, Léwī, keeper of the storerooms]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|PədāYāh, standing to the left of ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|PədāYāh, son of Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|PədāYāh, son of QōlāYāh]]
+- [[Pedayah-pere-de-Zerubbavel|PədāYāh, father of Zəřubbāvèl]]
 
 ## How we know this
 
@@ -42,3 +42,5 @@ Five other people bear it.
 — · פְּדָיָה
 
 Several people bear this name; the number 6305 belongs to all of them.
+
+Nature : personne

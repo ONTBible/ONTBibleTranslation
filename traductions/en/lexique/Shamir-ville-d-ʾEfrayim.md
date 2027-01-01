@@ -13,7 +13,7 @@
 
 ## The town of a judge
 
-After the death of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], a man rises up to save [[Yisraʾel|Yisřāʾél]]: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. He is from the tribe of [[Yissakhar|Yissākhāř]], but he does not live among his own people. He lives in Shāmīř, “*in the hill country of [[ʾEfrayim|ʾÈfřayim]]*” (*Judges* 10:1).
+After the death of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], a man rises up to save [[Yisraʾel|YisřāʾÉl]]: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. He is from the tribe of [[Yissakhar|Yissākhāř]], but he does not live among his own people. He lives in Shāmīř, “*in the hill country of [[ʾEfrayim|ʾÈfřayim]]*” (*Judges* 10:1).
 
 There he judges the people for twenty-three years. Then he dies, and ==he is buried in Shāmīř== (*Judges* 10:2). That is all we know about the town. Its location is not known.
 
@@ -31,3 +31,5 @@ The one who lives there: [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]. Its region: [[ʾEfr
 ## Source
 
 8069 · שָׁמִיר
+
+Nature : lieu

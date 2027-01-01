@@ -10,7 +10,7 @@
 
 Wohnen, *oikeō*, mit *peri*, „um … herum“: Das Verb (*perioikeō* / περιοικέω) gilt denen, deren Häuser rings um deines stehen. Im Griechischen „umwohnt“ man jemanden, so wie man einen Ort umgibt.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] war stumm. Seine Zunge löst sich, er spricht und segnet **ʾĔlohīm**. „*Und Furcht kam über alle, die um sie her* perioikountas“ (*Lukas* 1:65). Von der Nachbarschaft wandert die Nachricht dann durch das ganze Bergland von [[Yehudah|Yəhūdāh]].
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] war stumm. Seine Zunge löst sich, er spricht und segnet **ʾĔlohīm**. „*Und Furcht kam über alle, die um sie her* perioikountas“ (*Lukas* 1:65). Von der Nachbarschaft wandert die Nachricht dann durch das ganze Bergland von [[Yehudah|Yəhūdāh]].
 
 ## Woher wir das wissen
 

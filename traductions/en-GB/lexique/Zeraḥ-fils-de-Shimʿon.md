@@ -27,7 +27,7 @@ But their tribe has melted away. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] had fif
 
 House: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the father.
 
-Brothers: [[Yemuʾel|Yəmūʾél]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] and [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
+Brothers: [[Yemuʾel|YəmūʾÉl]], [[Yamin-fils-de-Shimʿon|Yāmīn]], [[ʾOhad]], [[Yakhin-fils-de-Shimʿon|Yākhīn]] and [[Shaʾul-fils-de-Shimʿon|Shāʾūl]].
 
 ## The same name
 
@@ -35,7 +35,7 @@ Five other people bear it.
 
 - [[Zeraḥ-de-Kush|Zèřaḥ of Kūsh]]
 - [[Zeraḥ-fils-de-Yehudah|Zèřaḥ, son of Yəhūdāh]]
-- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, son of Řəʿūʾél]]
+- [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ, son of ŘəʿūʾÉl]]
 - [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ, son of ʿIddō]]
 - [[Zeraḥ-pere-de-Yovav|Zèřaḥ, father of Yōvāv]]
 
@@ -51,3 +51,5 @@ Five other people bear it.
 — · זֶרַח
 
 Several people bear this name; the number 2226 belongs to all of them.
+
+Nature : personne

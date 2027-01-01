@@ -10,7 +10,7 @@
 
 „*Was bedeutet euch dieser Dienst?*“, werden die Kinder beim Pessach fragen (*Exodus* 12:26). Im Hebräischen steht *ʿăvodāh*, der Dienst, die Arbeit. Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, schreibt dort (*latreia* / λατρεία).
 
-Bei den Griechen ist es zuerst die Lage dessen, der sich anstellen lässt und für einen anderen arbeitet, dann der Dienst für die Götter. An unseren fünf Stellen ==geht es immer um den Dienst für **ʾĔlohīm**==. Die **kohănīm** gehen in das erste Zelt „*und verrichten die* latreias“ (*Hebräer* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] zählt die *latreia* zu dem, was [[Yisraʾel|Yisřāʾél]] gehört (*Römer* 9:4).
+Bei den Griechen ist es zuerst die Lage dessen, der sich anstellen lässt und für einen anderen arbeitet, dann der Dienst für die Götter. An unseren fünf Stellen ==geht es immer um den Dienst für **ʾĔlohīm**==. Die **kohănīm** gehen in das erste Zelt „*und verrichten die* latreias“ (*Hebräer* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] zählt die *latreia* zu dem, was [[Yisraʾel|YisřāʾÉl]] gehört (*Römer* 9:4).
 
 Er bittet auch die Leute in [[Rome|Rōmē]], ihre Körper als lebendige Gabe darzubringen: Das ist „*eure vernünftige* latreia“ (*Römer* 12:1).
 

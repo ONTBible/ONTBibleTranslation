@@ -22,13 +22,13 @@ Zuerst ist es ==eine Grenze==. Die von [[Yehudah|Yəhūdāh]] und [[Binyāmin]] 
 
 ### Das Tal, in dem man verbrennt
 
-Dann wird das Tal ==der Ort des [[Tofet|Tofèth]]== — der Feuerstelle, an der man Kinder durch das Feuer gehen ließ. Der König [[ʾĀḥāz]] verbrennt dort seine Söhne (*2. Chronik* 28:3), und nach ihm der König [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] (*2. Chronik* 33:6). [[Yoʾshiyyāhū]] macht den Ort unbrauchbar, damit dort niemand mehr seinen Sohn oder seine Tochter für [[Molèkh]] durch das Feuer gehen lässt (*2. Könige* 23:10).
+Dann wird das Tal ==der Ort des [[Tofet|Tofèth]]== — der Feuerstelle, an der man Kinder durch das Feuer gehen ließ. Der König [[ʾĀḥāz]] verbrennt dort seine Söhne (*2. Chronik* 28:3), und nach ihm der König [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] (*2. Chronik* 33:6). [[YoʾshiYYāhū]] macht den Ort unbrauchbar, damit dort niemand mehr seinen Sohn oder seine Tochter für [[Molèkh]] durch das Feuer gehen lässt (*2. Könige* 23:10).
 
-[[Yirmeyahu|Yiřməyāhū]] geht dort hinab, durch das Scherbentor, einen Töpferkrug in der Hand. Er zerbricht ihn vor den Ältesten: „*So werde ich dieses Volk und diese Stadt zerbrechen*“ (*Jeremia* 19:1-11). Und er kündigt an, dass das Tal einen anderen Namen bekommt: Man wird nicht mehr [[Tofet|Tofèth]] sagen und auch nicht Tal von Bèn-Hinnom, sondern ==Tal des Tötens==, und man wird im [[Tofet|Tofèth]] begraben, weil der Platz fehlt (*Jeremia* 7:31-32).
+[[Yirmeyahu|YiřməYāhū]] geht dort hinab, durch das Scherbentor, einen Töpferkrug in der Hand. Er zerbricht ihn vor den Ältesten: „*So werde ich dieses Volk und diese Stadt zerbrechen*“ (*Jeremia* 19:1-11). Und er kündigt an, dass das Tal einen anderen Namen bekommt: Man wird nicht mehr [[Tofet|Tofèth]] sagen und auch nicht Tal von Bèn-Hinnom, sondern ==Tal des Tötens==, und man wird im [[Tofet|Tofèth]] begraben, weil der Platz fehlt (*Jeremia* 7:31-32).
 
 ### Der Name, der in die Bəsōřōth übergeht
 
-Am Ende seines Buches zeigt [[Yeshaʿyahu|Yəshaʿyāhū]] die, die aus der Stadt hinausgehen und ==die Leichen== der Männer ansehen, die sich aufgelehnt haben: „*Ihr Wurm wird nicht sterben, ihr Feuer wird nicht erlöschen*“ (*Jesaja* 66:24). Der Vers nennt das Tal nicht; er spielt außerhalb der Mauern, und ==man sieht dort Tote an==.
+Am Ende seines Buches zeigt [[Yeshaʿyahu|YəshaʿYāhū]] die, die aus der Stadt hinausgehen und ==die Leichen== der Männer ansehen, die sich aufgelehnt haben: „*Ihr Wurm wird nicht sterben, ihr Feuer wird nicht erlöschen*“ (*Jesaja* 66:24). Der Vers nennt das Tal nicht; er spielt außerhalb der Mauern, und ==man sieht dort Tote an==.
 
 In den Bəsōřōth nimmt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] diesen Vers auf, und er gibt ihm den Namen des Tals: „*die* geenna, *wo ihr Wurm nicht stirbt und wo das Feuer nicht erlischt*“ (*Markus* 9:47-48). Der Name kommt zwölfmal vor, elfmal in seinem Mund; das zwölfte Mal steht er im Brief von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Jakobus* 3:6).
 
@@ -42,7 +42,7 @@ Der **Shəʾōl** ist ==unten==, unter der Erde: Jeder Tote steigt dorthin hinab
 
 Der Ort des Feuers im Tal: [[Tofet|Tofèth]]. Der Gott, für den man dort die Kinder durch das Feuer gehen ließ: [[Molèkh]].
 
-Die Stadt, die es umschließt: [[Yerushalayim|Yəřūshālayim]]. Der **nāvīʾ**, der ihm einen neuen Namen gibt: [[Yirmeyahu|Yiřməyāhū]].
+Die Stadt, die es umschließt: [[Yerushalayim|Yəřūshālayim]]. Der **nāvīʾ**, der ihm einen neuen Namen gibt: [[Yirmeyahu|YiřməYāhū]].
 
 Was es nicht ist: der **Shəʾōl**.
 
@@ -61,3 +61,5 @@ Ben-Hinnom
 ## Source
 
 2011 · הִנֹּם
+
+Nature : personne · lieu

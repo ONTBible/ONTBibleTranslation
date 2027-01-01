@@ -34,3 +34,5 @@
 ## Source
 
 G624 · Ἀπολλωνία
+
+Nature : lieu

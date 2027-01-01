@@ -22,7 +22,7 @@
 
 家：父[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]（ビンヤーミン）。
 
-兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]]（イェ˘ディーʿア˘エーㇽ゚）。
+兄弟：[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]（ベラ゚ʿァ）、[[Bekher-fils-de-Binyamin|Bèkhèř]]（ベッヘㇽ）、[[ʾAshbel|ʾAshbél]]（アㇱベーㇽ゚）、[[Geraʾ-fils-de-Binyamin|Géřāʾ]]（ゲーラーʾ）、[[Naʿaman-fils-de-Binyamin|Naʿămān]]（ナʿア˘マーン）、[[Muppim|Muppīm]]（ムッピーㇺ）、[[Ḥuppim-fils-de-Binyamin|Ḥuppīm]]（ʿフッピーㇺ）、[[ʾArd-fils-de-Binyamin|ʾAřd]]（アㇽㇳ゙）、[[ʾAḥiram|ʾĂḥīřām]]（ア˘ʿヒーラーㇺ）、[[Yediʿaʾel-fils-de-Binyamin|YədīʿăʾÉl]]（イェ˘ディーʿア˘エーㇽ゚）。
 
 ## どうして分かるのか
 
@@ -33,3 +33,5 @@
 ## Source
 
 7220 · רֹאשׁ
+
+Nature : personne

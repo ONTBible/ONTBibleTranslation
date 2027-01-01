@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-[[Kefaʾ|Kéfāʾ]] explica lo que pasa en [[Yerushalayim|Yəřūshālayim]] con palabras del **nāvīʾ** [[Yoʾel|Yōʾél]]: «*sus jóvenes verán visiones, y sus ancianos* enupniasthēsontai *con* enupniois» (*Hechos de los Apóstoles* 2:17). El verbo (*enupniazomai* / ἐνυπνιάζομαι) significa soñar. El verbo y el nombre son de la misma raíz: «soñarán sueños».
+[[Kefaʾ|Kéfāʾ]] explica lo que pasa en [[Yerushalayim|Yəřūshālayim]] con palabras del **nāvīʾ** [[Yoʾel|YōʾÉl]]: «*sus jóvenes verán visiones, y sus ancianos* enupniasthēsontai *con* enupniois» (*Hechos de los Apóstoles* 2:17). El verbo (*enupniazomai* / ἐνυπνιάζομαι) significa soñar. El verbo y el nombre son de la misma raíz: «soñarán sueños».
 
 ==Esa repetición está en el hebreo==: *ḥălomōth yaḥălomūn*, «soñarán sueños» (*Joel* 3:1 (2:28)). El hebreo pone el nombre al lado de su verbo, y el griego lo siguió.
 

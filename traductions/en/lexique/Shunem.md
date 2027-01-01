@@ -14,11 +14,11 @@
 
 ## A village at the edge of the plain
 
-Shūném belongs to the tribe of [[Yissakhar|Yissākhāř]], next to [[Yizreʿeʾl|Yizřəʿèʾl]] (*Joshua* 19:18). It is recognized in the village of Sulam, at the foot of a hill, seven or eight kilometers south of Mount [[Tavor|Tāvōř]]. From there, you see the whole great plain, as far as the [[Karmel|Kařmèl]].
+Shūném belongs to the tribe of [[Yissakhar|Yissākhāř]], next to [[Yizreʿeʾl|YizřəʿÈʾl]] (*Joshua* 19:18). It is recognized in the village of Sulam, at the foot of a hill, seven or eight kilometers south of Mount [[Tavor|Tāvōř]]. From there, you see the whole great plain, as far as the [[Karmel|Kařmèl]].
 
 ## Shāʾūl's fear
 
-The [[Pelishtim|Pəlishtīm]] come and camp at Shūném. Facing them, [[Shaʾul-fils-de-Qish|Shāʾūl]] gathers [[Yisraʾel|Yisřāʾél]] on the mountain of [[Gilboaʿ|Gilboaʿ]]. Each army sees the other. Before their camp, “*he was afraid, and his* **lév** *trembled greatly*” (*1 Samuel* 28:5). He will die on that mountain (*1 Samuel* 31:8).
+The [[Pelishtim|Pəlishtīm]] come and camp at Shūném. Facing them, [[Shaʾul-fils-de-Qish|Shāʾūl]] gathers [[Yisraʾel|YisřāʾÉl]] on the mountain of [[Gilboaʿ|Gilboaʿ]]. Each army sees the other. Before their camp, “*he was afraid, and his* **lév** *trembled greatly*” (*1 Samuel* 28:5). He will die on that mountain (*1 Samuel* 31:8).
 
 ## The young woman
 
@@ -44,3 +44,5 @@ The women who come from there: [[La-femme-de-Shunem|the woman of Shūném]], [[�
 ## Source
 
 7766 · שׁוּנֵם
+
+Nature : lieu

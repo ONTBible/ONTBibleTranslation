@@ -35,3 +35,5 @@ Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo; sus hermanos [
 6786 · צְמָרִי
 
 En el texto hebreo, este nombre lleva siempre el artículo, «el»: הַצְּמָרִי, en *Génesis* 10:18 por ejemplo. La forma sin artículo, la que se da aquí, es la del diccionario. Ningún versículo la escribe tal cual.
+
+Nature : peuple

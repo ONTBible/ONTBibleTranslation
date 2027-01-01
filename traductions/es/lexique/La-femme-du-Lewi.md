@@ -22,7 +22,7 @@ Entonces su marido la agarra y la empuja fuera. «*La conocieron y la maltrataro
 
 ## Doce pedazos
 
-Él corta su cuerpo en doce y envía los pedazos por todo [[Yisraʾel|Yisřāʾél]]. Ella no tiene tumba en el relato.
+Él corta su cuerpo en doce y envía los pedazos por todo [[Yisraʾel|YisřāʾÉl]]. Ella no tiene tumba en el relato.
 
 Los que lo ven dicen: «*Piensen en ella, tomen consejo y hablen*» (*Jueces* 19:30). Más adelante, el narrador la llama «*la mujer asesinada*» (*Jueces* 20:4).
 
@@ -33,3 +33,5 @@ Los que lo ven dicen: «*Piensen en ella, tomen consejo y hablen*» (*Jueces* 19
 ## Source
 
 — · *(el texto no da su nombre)*
+
+Nature : personne

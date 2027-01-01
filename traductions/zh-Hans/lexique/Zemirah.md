@@ -22,7 +22,7 @@
 
 家人：父亲 [[Bekher-fils-de-Binyamin|Bèkhèř]]（别淮尔）。
 
-兄弟：[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh]]（阿˘维伊雅¯°）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
+兄弟：[[Yoʿash-fils-de-Bekher|Yōʿāsh]]（约¯亚¯什）、[[ʾEliʿezer-fils-de-Bekher|ʾĔlīʿèzèř]]（艾˘利¯爱择尔）、[[ʾElyoʿenay-fils-de-Bekher|ʾÈlYōʿénay]]（艾勒约¯蔼纳伊）、[[ʿOmri-fils-de-Bekher|ʿOmřī]]（俄姆哩¯）、[[Yeremot-fils-de-Bekher|Yəřémōth]]（耶嘞摩¯思）、[[ʾAviyyah-fils-de-Bekher|ʾĂviYYāh]]（阿˘维伊雅¯°）、[[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]]（亚˘纳¯梭¯思）和 [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]]（亚¯列麦思）。
 
 ## 我们从哪里知道
 
@@ -33,3 +33,5 @@
 ## Source
 
 2160 · זְמִירָה
+
+Nature : personne

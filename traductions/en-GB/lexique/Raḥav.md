@@ -26,13 +26,13 @@ Then she goes up to the roof and speaks.
 
 *I know that **YHWH** has given you the land.* She has heard what happened at the Sea of Reeds, and what befell the two kings of the [[ʾĔmořī]], [[Siḥon|Sīḥōn]] and [[ʿŌg]]. *Our **lév** melted*, she says. And she concludes: “for **YHWH** your **ʾĔlohīm**, he is **ʾĔlohīm** in the **shāmayim** above and on the **ʾèřèts** below”. ==It is the very formula that *Deuteronomy* 4:39 puts in the mouth of [[Moshèh]]==, spoken here by a woman of the land they are coming to take.
 
-And she asks for ==what she has given==: *I have shown you **ḥèsèd**; show, you too, **ḥèsèd** to my father's house*. A *zōnāh* of [[Kenaʿan|Kənaʿan]] speaks to the envoys of [[Yisřāʾél]] ==in the language of the **bəřīth**==.
+And she asks for ==what she has given==: *I have shown you **ḥèsèd**; show, you too, **ḥèsèd** to my father's house*. A *zōnāh* of [[Kenaʿan|Kənaʿan]] speaks to the envoys of [[YisřāʾÉl]] ==in the language of the **bəřīth**==.
 
 ### The cord
 
 She lets them down through the window, with a rope, along the wall. They leave her a sign: *tiqwath ḥūt ha-shānī* (*tiqwath ḥūt ha-shānī* / תִּקְוַת חוּט הַשָּׁנִי), ==this cord of scarlet thread==, to be tied to the window. The word for the cord, *tiqwāh*, is elsewhere the word for ==the waiting that stretches towards what is coming==.
 
-When the city falls, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has her brought out with all her father's house. “She has lived in the midst of [[Yisřāʾél]] to this day”, the text says, because she hid ==the **malʾākhīm**== — the word here means human envoys, those whom [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had sent.
+When the city falls, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has her brought out with all her father's house. “She has lived in the midst of [[YisřāʾÉl]] to this day”, the text says, because she hid ==the **malʾākhīm**== — the word here means human envoys, those whom [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had sent.
 
 ## What the Bəsōřōth and the ʾIggəřōth make of it
 
@@ -52,7 +52,7 @@ Both forms end with a *b*. Hebrew writes *b* and *v* with the same letter, and h
 
 ## See also
 
-The city: [[Yeriḥo|Yəřīḥō]]. The one who spares her: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Her son according to *Mattithyāhū*: [[Boʿaz]].
+The city: [[Yeriḥo|Yəřīḥō]]. The one who spares her: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Her son according to *MattithYāhū*: [[Boʿaz]].
 
 Not to be confused with her: *řahav*, the monster of the waters, with a he.
 
@@ -71,3 +71,5 @@ G4460 · Ῥαάβ
 G4477 · Ῥαχάβ
 
 The monster of the waters is another word, and the dictionaries number it separately (7294, and 7293 in *ʾIyyōv* and in *Isaiah* 30:7): a he, not a het.
+
+Nature : personne

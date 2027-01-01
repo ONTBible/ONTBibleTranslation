@@ -35,3 +35,5 @@ G2541 · Καῖσαρ
 G828 · Αὐγοῦστος
 
 This name comes to us only from the Greek of the New Testament: Αὔγουστος.
+
+Nature : personne

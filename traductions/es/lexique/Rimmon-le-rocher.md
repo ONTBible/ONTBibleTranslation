@@ -14,7 +14,7 @@
 
 ## Seiscientos hombres y cuatro meses
 
-Estalla una guerra en [[Yisraʾel|Yisřāʾél]]. Todas las tribus se levantan contra una sola, [[Binyamin|Binyāmin]]. Gente de [[Givʿah-de-Binyamin|Givʿāh]], una de sus ciudades, había matado a una mujer, y [[Binyamin|Binyāmin]] se negó a entregarlos.
+Estalla una guerra en [[Yisraʾel|YisřāʾÉl]]. Todas las tribus se levantan contra una sola, [[Binyamin|Binyāmin]]. Gente de [[Givʿah-de-Binyamin|Givʿāh]], una de sus ciudades, había matado a una mujer, y [[Binyamin|Binyāmin]] se negó a entregarlos.
 
 La tribu queda casi destruida. «*Y se volvieron, y huyeron al desierto, hacia la roca de Řimmōn, seiscientos hombres, y se quedaron en la roca de Řimmōn cuatro meses*» (*Jueces* 20:47).
 
@@ -41,3 +41,5 @@ La tribu: [[Binyamin|Binyāmin]]. La ciudad donde empieza todo: [[Givʿah-de-Bin
 — · רִמּוֹן
 
 El número 7417 sirve también para la ciudad del mediodía.
+
+Nature : lieu

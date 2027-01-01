@@ -27,3 +27,5 @@ Para Krēskēs no hay reproche. Probablemente se fue a trabajar, quizá a petici
 G2913 · Κρήσκης
 
 Este nombre solo nos llega por el griego del Nuevo Testamento: Κρήσκης.
+
+Nature : personne

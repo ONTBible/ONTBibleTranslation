@@ -25,7 +25,7 @@
 
 父母：父亲 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬），母亲 [[ʾOholivamah|ʾOhŏlīvāmāh]]（奥荷˘利¯瓦¯玛¯°）。
 
-兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）、[[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]]（耶伍¯什）和 [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]（廓喇合）。
+兄弟：[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]（艾˘利¯法兹）、[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）、[[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]]（耶伍¯什）和 [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]（廓喇合）。
 
 ## 我们从哪里知道
 
@@ -36,3 +36,5 @@
 ## Source
 
 3281 · יַעְלָם
+
+Nature : personne

@@ -10,7 +10,7 @@
 
 ### Das ganz kleine Kind
 
-„*Am achten Tag kamen sie, um den* paidion *zu beschneiden, und sie nannten ihn nach seinem Vater* [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]“ (*Lukas* 1:59). Das Kind ist eine Woche alt und hat seinen Namen noch nicht bekommen. Das Wort (*paidion* / παιδίον) ist eine Verkleinerungsform von *pais*, „Kind“. Ein griechischer Autor lässt es bis zum Alter von sieben Jahren gelten.
+„*Am achten Tag kamen sie, um den* paidion *zu beschneiden, und sie nannten ihn nach seinem Vater* [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]]“ (*Lukas* 1:59). Das Kind ist eine Woche alt und hat seinen Namen noch nicht bekommen. Das Wort (*paidion* / παιδίον) ist eine Verkleinerungsform von *pais*, „Kind“. Ein griechischer Autor lässt es bis zum Alter von sieben Jahren gelten.
 
 Die Grenze ist nicht streng. Das Mädchen, das [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aufrichtet, ist zwölf Jahre alt (*Markus* 5:42), und er sagt von ihr: „*Der* paidion *ist nicht tot, er schläft*“ (*Markus* 5:39). Im Griechischen ist das Wort sächlich, wie unser „Kind“. Es gilt für ein Mädchen ebenso wie für einen Jungen.
 
@@ -22,7 +22,7 @@ Das zweite Kapitel von *Matthäus* wiederholt es neunmal, immer für [[Yeshuaʿ-
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt *paidion* zuerst (*yèlèd* / יֶלֶד | *paidion* / παιδίον) wieder, das Kind: an 30 von 72 verglichenen Stellen. Dann folgt *naʿař*, der Junge, 19-mal.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] sagte: „*Hier bin ich, ich und die* yəlādīm, *die* **YHWH** *mir gegeben hat*“ (*Jesaja* 8:18). Der Brief an die Hebräer legt diesen Satz [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in den Mund: „*Hier bin ich, ich und die* paidia, *die* **ʾĔlohīm** *mir gegeben hat*“ (*Hebräer* 2:13). Die Kinder sind dann die, die er seine Brüder nennt.
+[[Yeshaʿyahu|YəshaʿYāhū]] sagte: „*Hier bin ich, ich und die* yəlādīm, *die* **YHWH** *mir gegeben hat*“ (*Jesaja* 8:18). Der Brief an die Hebräer legt diesen Satz [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in den Mund: „*Hier bin ich, ich und die* paidia, *die* **ʾĔlohīm** *mir gegeben hat*“ (*Hebräer* 2:13). Die Kinder sind dann die, die er seine Brüder nennt.
 
 ### Erwachsene so anreden
 

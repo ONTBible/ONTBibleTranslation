@@ -54,11 +54,11 @@ Wer „Fürst“ liest, hört eine Geburt, wo der Text ==ein Amt== nennt. Daran 
 
 ### Dasselbe Wort für das, was man nicht sieht
 
-Im ersten Kapitel von *Daniel* gibt ein Hofbeamter [[Daniyyeʾl|Dāniyyéʾl]] und seinen Gefährten neue Namen. Er ist der **sař** der Eunuchen (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. Das Buch nennt ihn sechsmal so.
+Im ersten Kapitel von *Daniel* gibt ein Hofbeamter [[Daniyyeʾl|DāniyyÉʾl]] und seinen Gefährten neue Namen. Er ist der **sař** der Eunuchen (*sař ha-sāřīsīm* / שַׂר הַסָּרִיסִים), *Daniel* 1:7. Das Buch nennt ihn sechsmal so.
 
-Im zehnten Kapitel spricht ein Gesandter zu [[Daniyyeʾl|Dāniyyéʾl]]: „*Der **sař** der **malkhūth** von [[Paras|Pāřas]] hat mir einundzwanzig Tage entgegengestanden; und siehe, [[Mikhaʾel|Mīkhāʾél]], einer der ersten **sāřīm**, ist mir zu Hilfe gekommen*“ (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
+Im zehnten Kapitel spricht ein Gesandter zu [[Daniyyeʾl|DāniyyÉʾl]]: „*Der **sař** der **malkhūth** von [[Paras|Pāřas]] hat mir einundzwanzig Tage entgegengestanden; und siehe, [[Mikhaʾel|MīkhāʾÉl]], einer der ersten **sāřīm**, ist mir zu Hilfe gekommen*“ (*wə-sař malkhūth Pāřas ʿoméd lə-nègdī* / וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי), *Daniel* 10:13.
 
-Dann: „*Ich werde zurückkehren, um gegen den **sař** von [[Paras|Pāřas]] zu kämpfen; und wenn ich ausziehe, siehe, dann wird der **sař** von [[Yawan|Yāwān]] kommen*“, *Daniel* 10:20. Und [[Mikhaʾel|Mīkhāʾél]] bekommt zwei Titel: „*euer **sař***“ (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, und „*der große **sař**, der über den Söhnen deines Volkes steht*“ (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
+Dann: „*Ich werde zurückkehren, um gegen den **sař** von [[Paras|Pāřas]] zu kämpfen; und wenn ich ausziehe, siehe, dann wird der **sař** von [[Yawan|Yāwān]] kommen*“, *Daniel* 10:20. Und [[Mikhaʾel|MīkhāʾÉl]] bekommt zwei Titel: „*euer **sař***“ (*sařkhèm* / שַׂרְכֶם), *Daniel* 10:21, und „*der große **sař**, der über den Söhnen deines Volkes steht*“ (*ha-sař ha-gādōl* / הַשַּׂר הַגָּדוֹל), *Daniel* 12:1.
 
 ==Das Buch wechselt das Stockwerk, aber nicht das Wort.== Was der **sař** von [[Paras|Pāřas]] ist, sagt der Text nicht: weder seine Natur noch was ihn mit den Königen von [[Paras|Pāřas]] verbindet, die derselbe Vers nennt. Er sagt nur, was das Wort immer sagt: ein Amt über einen Bereich. Hier ist der Bereich ein Volk.
 
@@ -92,7 +92,7 @@ Der Vers beginnt mit einer Geburt und endet mit einem Amt. Das Kind wird geboren
 
 ## Formes
 
-sar · sarim · sarei · ha-sar · ha-sarim · sareihem · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
+sar · ha-sar · sarkhem · sarei Farʿoh · Sar · sāřé Fařʿoh
 
 ## Source
 

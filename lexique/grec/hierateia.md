@@ -11,7 +11,7 @@
 
 Le nom d'une charge se distingue de l'homme qui la porte. L'homme est l'*hiereus*, le **kohén**. Sa charge, avec ses droits et ses tours de service, est l'(*hierateia* / ἱερατεία).
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est de service au Temple. « *Selon la coutume de l'*hierateias, *le sort lui donna d'entrer dans le sanctuaire du Seigneur et d'y brûler l'encens* » (*Luc* 1:9). Il ne choisit pas sa tâche : elle est tirée au sort.
+[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] est de service au Temple. « *Selon la coutume de l'*hierateias, *le sort lui donna d'entrer dans le sanctuaire du Seigneur et d'y brûler l'encens* » (*Luc* 1:9). Il ne choisit pas sa tâche : elle est tirée au sort.
 
 La lettre aux Hébreux rappelle un autre côté de la charge : « *ceux des fils de* [[Lewi-fils-de-Yaʿaqov|Léwī]] *qui reçoivent l'*hierateian *ont l'ordre de prélever la dîme sur le peuple, selon la* Tōřāh » (*Hébreux* 7:5). On la reçoit, et l'on naît dans la famille qui la reçoit.
 

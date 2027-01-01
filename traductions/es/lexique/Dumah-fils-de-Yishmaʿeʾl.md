@@ -13,15 +13,15 @@
 
 ## Una voz en la noche
 
-Dūmāh es el sexto hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:14). Es el jefe de un pueblo de Arabia, del que no se cuenta nada.
+Dūmāh es el sexto hijo de [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Génesis* 25:14). Es el jefe de un pueblo de Arabia, del que no se cuenta nada.
 
-El nombre vuelve en [[Yeshaʿyahu|Yəshaʿyāhū]], a la cabeza de una palabra breve y oscura. Alguien llama desde [[Seʿir|Séʿīř]]: «*Centinela, ¿qué hay de la noche?*» (*Isaías* 21:11). [[Seʿir|Séʿīř]] es el país de [[ʾEdom|ʾĔdōm]]. ¿Es la tierra de este hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]], u otro nombre dado a [[ʾEdom|ʾĔdōm]], «Silencio»? El texto no decide.
+El nombre vuelve en [[Yeshaʿyahu|YəshaʿYāhū]], a la cabeza de una palabra breve y oscura. Alguien llama desde [[Seʿir|Séʿīř]]: «*Centinela, ¿qué hay de la noche?*» (*Isaías* 21:11). [[Seʿir|Séʿīř]] es el país de [[ʾEdom|ʾĔdōm]]. ¿Es la tierra de este hijo de [[Yishmaʿeʾl|YishmāʿÉʾl]], u otro nombre dado a [[ʾEdom|ʾĔdōm]], «Silencio»? El texto no decide.
 
 ## Ver también
 
-Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+Su casa: [[Yishmaʿeʾl|YishmāʿÉʾl]], su padre.
 
-Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾÉl]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾ
 — · דּוּמָה
 
 El número 1746 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.
+
+Nature : personne

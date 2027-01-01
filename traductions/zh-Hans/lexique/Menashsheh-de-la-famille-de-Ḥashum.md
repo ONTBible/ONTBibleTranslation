@@ -23,7 +23,7 @@
 
 - [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv（帕海思·摩¯阿¯弗）家族的 Mənashshèh（默纳什榭°）]]
 - [[Menashsheh-fils-de-Yosef|Mənashshèh（默纳什榭°），Yōséf（约¯塞夫）的儿子]]
-- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），Ḥizqiyyāhū（希兹季伊雅¯胡¯）的儿子]]
+- [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh（默纳什榭°），ḤizqiYYāhū（希兹季伊雅¯胡¯）的儿子]]
 
 ## 我们从哪里知道
 
@@ -37,3 +37,5 @@
 — · מְנַשֶּׁה
 
 叫这个名字的不止一个人；编号 4519 是他们共用的。
+
+Nature : personne

@@ -12,7 +12,7 @@ En casa del jefe de la sinagoga hay alboroto, gente «klaiontas *y dando grandes
 
 La Septuaginta, la traducción griega de la Biblia hebrea, hace de él la palabra de un solo verbo hebreo, o casi: (*bākhāh* / בָּכָה | *klaiō* / κλαίω), en 70 de los 82 usos comparados.
 
-*Mateo* cita a [[Yirmeyahu|Yiřməyāhū]], que usa ese verbo: «[[Raḥel|Řāḥél]] klaiousa *a sus hijos, y no quería que la consolaran, porque ya no están*» (*Mateo* 2:18). En griego, como en español, se puede «llorar a alguien».
+*Mateo* cita a [[Yirmeyahu|YiřməYāhū]], que usa ese verbo: «[[Raḥel|Řāḥél]] klaiousa *a sus hijos, y no quería que la consolaran, porque ya no están*» (*Mateo* 2:18). En griego, como en español, se puede «llorar a alguien».
 
 ### Por quién se llora
 

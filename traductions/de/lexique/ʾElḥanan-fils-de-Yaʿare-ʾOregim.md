@@ -39,3 +39,5 @@ Eine weitere Person trägt ihn.
 — · אֶלְחָנָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 445 gehört ihnen allen.
+
+Nature : personne

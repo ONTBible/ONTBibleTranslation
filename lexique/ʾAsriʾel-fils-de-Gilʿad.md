@@ -1,4 +1,4 @@
-# ʾAsřīʾél, fils de Gilʿād
+# ʾAsřīʾÉl, fils de Gilʿād
 
 ## Prononciation
 
@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*ʾAsřīʾél* / אַשְׂרִיאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
+(*ʾAsřīʾÉl* / אַשְׂרִיאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Le troisième de la liste
 
-Quand on compte les tribus au bord du [[Yarden|Yařdén]], ʾAsřīʾél est le troisième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Nombres* 26:31). Il garde la même place quand on tire au sort la terre des familles de [[Menashsheh|Mənashshèh]] (*Josué* 17:2).
+Quand on compte les tribus au bord du [[Yarden|Yařdén]], ʾAsřīʾÉl est le troisième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Nombres* 26:31). Il garde la même place quand on tire au sort la terre des familles de [[Menashsheh|Mənashshèh]] (*Josué* 17:2).
 
-*1 Chroniques* 7:14 cite aussi un [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], mais il le dit fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], né de sa concubine, une femme d'[[ʾAram|ʾĂřām]]. Est-ce un autre homme, ou le même rattaché autrement ? Le texte ne permet pas de trancher.
+*1 Chroniques* 7:14 cite aussi un [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], mais il le dit fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], né de [[ha-ʾArammiyyah-mere-de-Makhir|sa concubine]], une femme d'[[ʾAram|ʾĂřām]]. Est-ce un autre homme, ou le même rattaché autrement ? Le texte ne permet pas de trancher.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Ses frères : [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]], [[Ḥeleq-fils-d
 
 Une autre personne le porte.
 
-- [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél, fils de Mənashshèh]]
+- [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl, fils de Mənashshèh]]
 
 ## D'où nous le savons
 
@@ -41,3 +41,5 @@ Une autre personne le porte.
 — · אַשְׂרִיאֵל
 
 Plusieurs personnes portent ce nom ; le numéro 844 est le leur à toutes.
+
+Nature : personne

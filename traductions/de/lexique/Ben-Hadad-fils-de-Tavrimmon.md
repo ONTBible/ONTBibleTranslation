@@ -14,13 +14,13 @@
 
 ## Ein Verbündeter, den man kauft
 
-Bèn-Hădad herrscht in [[Dammeseq|Dammèsèq]]. Er hat ein Abkommen mit [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** von [[Yisraʾel|Yisřāʾél]]. Aber [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** von [[Yehudah|Yəhūdāh]], wird von [[Baʿshaʾ|Baʿshāʾ]] bedroht. Er schickt ihm Silber und Gold mit dieser Botschaft: „*Geh, brich deine **bəřīth** mit [[Baʿshaʾ|Baʿshāʾ]]*“, deine Verpflichtung ihm gegenüber (*1. Könige* 15:19).
+Bèn-Hădad herrscht in [[Dammeseq|Dammèsèq]]. Er hat ein Abkommen mit [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]]. Aber [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** von [[Yehudah|Yəhūdāh]], wird von [[Baʿshaʾ|Baʿshāʾ]] bedroht. Er schickt ihm Silber und Gold mit dieser Botschaft: „*Geh, brich deine **bəřīth** mit [[Baʿshaʾ|Baʿshāʾ]]*“, deine Verpflichtung ihm gegenüber (*1. Könige* 15:19).
 
 Bèn-Hădad nimmt an. Er schickt seine Truppen gegen [[Dan|Dān]] und das ganze Land [[Naftali|Naftālī]] (*1. Könige* 15:20).
 
 ## Derselbe oder sein Sohn?
 
-Zur Zeit von [[ʾAḥʾav|ʾAḥʾāv]] greift ein Bèn-Hădad [[Yisraʾel|Yisřāʾél]] an. Ist es noch der Sohn von [[Tavrimmon|Tavřimmon]]? Er sagt, dass sein Vater dem Vater von [[ʾAḥʾav|ʾAḥʾāv]] Städte genommen hat (*1. Könige* 20:34). Viele sehen darin deshalb einen anderen **mèlèkh** desselben Namens. Der Text entscheidet es nicht.
+Zur Zeit von [[ʾAḥʾav|ʾAḥʾāv]] greift ein Bèn-Hădad [[Yisraʾel|YisřāʾÉl]] an. Ist es noch der Sohn von [[Tavrimmon|Tavřimmon]]? Er sagt, dass sein Vater dem Vater von [[ʾAḥʾav|ʾAḥʾāv]] Städte genommen hat (*1. Könige* 20:34). Viele sehen darin deshalb einen anderen **mèlèkh** desselben Namens. Der Text entscheidet es nicht.
 
 ## Betrunken am Mittag
 
@@ -30,7 +30,7 @@ Am Mittag trinkt er mit seinen Verbündeten in den Zelten. Ein kleiner Trupp kom
 
 ## „Er ist mein Bruder“
 
-Seine Diener erklären die Niederlage: Der Gott von [[Yisraʾel|Yisřāʾél]] ist ein Gott der Berge; in der Ebene wird man siegen. Im folgenden Jahr kämpfen sie also in der Ebene, bei [[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. Sie verlieren wieder, und Bèn-Hădad versteckt sich, von Kammer zu Kammer (*1. Könige* 20:30).
+Seine Diener erklären die Niederlage: Der Gott von [[Yisraʾel|YisřāʾÉl]] ist ein Gott der Berge; in der Ebene wird man siegen. Im folgenden Jahr kämpfen sie also in der Ebene, bei [[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. Sie verlieren wieder, und Bèn-Hădad versteckt sich, von Kammer zu Kammer (*1. Könige* 20:30).
 
 Seine Männer kommen heraus, Säcke um die Hüften und Stricke um den Kopf. Sie bitten um sein Leben. „*Lebt er noch? Er ist mein Bruder*“, antwortet [[ʾAḥʾav|ʾAḥʾāv]] (*1. Könige* 20:32). ==Er lässt ihn auf seinen Wagen steigen, schließt mit ihm eine **bəřīth** und lässt ihn gehen.== Ein **nāvīʾ** wirft es ihm sofort vor.
 
@@ -46,8 +46,8 @@ Das Haus: [[Tavrimmon|Tavřimmon]], der Vater.
 
 Zwei weitere Personen tragen ihn.
 
-- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, Sohn von Ḥăzāʾél]]
-- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, Herr von Ḥăzāʾél]]
+- [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad, Sohn von ḤăzāʾÉl]]
+- [[Ben-Hadad-maître-de-Ḥazaʾel|Bèn-Hădad, Herr von ḤăzāʾÉl]]
 
 ## Woher wir das wissen
 
@@ -60,3 +60,5 @@ Zwei weitere Personen tragen ihn.
 — · בֶּן־הֲדַד
 
 Mehrere Personen tragen diesen Namen; die Nummer 1130 gehört ihnen allen.
+
+Nature : personne

@@ -44,3 +44,5 @@ Eine weitere Person trägt ihn.
 — · יִתְרָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3506 gehört ihnen allen.
+
+Nature : personne

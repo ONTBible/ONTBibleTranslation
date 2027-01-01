@@ -9,7 +9,7 @@
 
 ## The arrow
 
-A king of [[Yisraʾel|Yisřāʾél]] goes off to war. He has been told that he will not come back, so he dresses as an ordinary soldier. “*A man drew his bow without aiming, and he struck the king of [[Yisraʾel|Yisřāʾél]] between the* dəvāqīm *and the breastplate*” (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Kings 22:34. The same story is told again in 2 Chronicles 18:33.
+A king of [[Yisraʾel|YisřāʾÉl]] goes off to war. He has been told that he will not come back, so he dresses as an ordinary soldier. “*A man drew his bow without aiming, and he struck the king of [[Yisraʾel|YisřāʾÉl]] between the* dəvāqīm *and the breastplate*” (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Kings 22:34. The same story is told again in 2 Chronicles 18:33.
 
 What are these *dəvāqīm*? We do not know exactly. They are probably the places where the pieces of the armor meet, or a piece attached to it. The King James Version chose the first answer: “between the joints of the harness”.
 
@@ -49,7 +49,7 @@ In the Hebrew of the rabbis, the word slid from the place to the product. There 
 
 ## Formes
 
-deveq · devaqim · ha-devaqim
+deveq
 
 ## Source
 

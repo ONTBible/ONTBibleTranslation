@@ -13,7 +13,7 @@
 
 ## Celui qui garde trace
 
-Yōʾāḥ est le *mazkīř* du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] : l'homme chargé de rappeler les faits et d'en garder trace. Le mot vient du verbe « se souvenir ».
+Yōʾāḥ est le *mazkīř* du **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]] : l'homme chargé de rappeler les faits et d'en garder trace. Le mot vient du verbe « se souvenir ».
 
 L'armée d'[[ʾAssur|ʾAshshūř]] est devant [[Yerushalayim|Yəřūshālayim]]. Trois hommes sortent pour l'entendre : le chef du palais, le scribe, et Yōʾāḥ (*2 Rois* 18:18). Il est toujours nommé le troisième.
 
@@ -50,3 +50,5 @@ Cinq autres personnes le portent.
 — · יוֹאָח
 
 Plusieurs personnes portent ce nom ; le numéro 3098 est le leur à toutes.
+
+Nature : personne

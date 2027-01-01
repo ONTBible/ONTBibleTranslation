@@ -16,7 +16,7 @@
 
 In the Septuagint, the Greek translation of the Hebrew Bible, 12 of the 13 uses compared stand for a single verb, (*bāsař* / בָּשַׂר | *euangelizō* / εὐαγγελίζω), “to carry news”. The tie is close in both directions: this Hebrew verb almost always becomes *euangelizō*.
 
-The one who does it is called the **məvasséř**. [[Yeshaʿyahu|Yəshaʿyāhū]] looks at his feet on the mountains: he makes **shālōm** heard, and he says to [[Tsiyyon|Tsiyyōn]]: “*Your* **ʾĔlohīm** *reigns*” (*Isaiah* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes this verse in the plural: “*How beautiful they are, the feet of those who* euangelizomenōn *good things!*” (*Romans* 10:15).
+The one who does it is called the **məvasséř**. [[Yeshaʿyahu|YəshaʿYāhū]] looks at his feet on the mountains: he makes **shālōm** heard, and he says to [[Tsiyyon|Tsiyyōn]]: “*Your* **ʾĔlohīm** *reigns*” (*Isaiah* 52:7). [[Shaʾul-de-Tarsos|Shāʾūl]] quotes this verse in the plural: “*How beautiful they are, the feet of those who* euangelizomenōn *good things!*” (*Romans* 10:15).
 
 ### To the poor
 

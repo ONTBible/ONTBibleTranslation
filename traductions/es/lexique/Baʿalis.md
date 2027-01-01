@@ -12,9 +12,9 @@
 
 ## Un rey vecino detrás de un asesinato
 
-Baʿălīs es **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], al oriente del [[Yarden|Yařdén]]. Unos comandantes de tropas vienen a advertir al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: «*¿Sabes bien que Baʿălīs ha enviado a [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] para matarte?*» (*Jeremías* 40:14).
+Baʿălīs es **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], al oriente del [[Yarden|Yařdén]]. Unos comandantes de tropas vienen a advertir al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]]: «*¿Sabes bien que Baʿălīs ha enviado a [[Yishmaʿeʾl-fils-de-Netanyah|YishmāʿÉʾl]] para matarte?*» (*Jeremías* 40:14).
 
-[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] no les cree, y es asesinado. El asesino se refugia después entre los hijos de [[ʿAmmon|ʿAmmōn]], lo que apoya la acusación. El texto no dice qué esperaba ganar Baʿălīs con ello.
+[[Gedalyahu-fils-d-ʾAḥiqam|GədalYāhū]] no les cree, y es asesinado. El asesino se refugia después entre los hijos de [[ʿAmmon|ʿAmmōn]], lo que apoya la acusación. El texto no dice qué esperaba ganar Baʿălīs con ello.
 
 ## Cómo lo sabemos
 
@@ -25,3 +25,5 @@ Baʿălīs es **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], al oriente del 
 ## Source
 
 1185 · בַּעֲלִיס
+
+Nature : personne

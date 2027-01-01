@@ -1,4 +1,4 @@
-# ʿĂsāyāh, Knecht von Yoʾshiyyāhū
+# ʿĂsāYāh, Knecht von YoʾshiYYāhū
 
 ## Aussprache
 
@@ -10,28 +10,28 @@
 
 ## Der **Shém**
 
-(*ʿĂsāyāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ʿĂsāYāh* / עֲשָׂיָה). Der Name bedeutet „Yāh hat gemacht“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Der Diener des mèlèkh
 
-ʿĂsāyāh hat im Text keinen Vater. Er hat einen Titel: „*Diener des **mèlèkh***“ (*2. Könige* 22:12). Das ist nicht unbedingt ein Hausdiener. Dieser Titel bezeichnet auch einen Vertrauten, der dem König nahesteht.
+ʿĂsāYāh hat im Text keinen Vater. Er hat einen Titel: „*Diener des **mèlèkh***“ (*2. Könige* 22:12). Das ist nicht unbedingt ein Hausdiener. Dieser Titel bezeichnet auch einen Vertrauten, der dem König nahesteht.
 
-Er ist der letzte der fünf Männer, die [[Yoʾshiyyahu|Yoʾshiyyāhū]] nach der Lesung des wiedergefundenen Buches aussendet. Die anderen sind ein **kohén**, ein Schreiber und zwei Männer, die mit dem Namen ihres Vaters vorgestellt werden.
+Er ist der letzte der fünf Männer, die [[Yoʾshiyyahu|YoʾshiYYāhū]] nach der Lesung des wiedergefundenen Buches aussendet. Die anderen sind ein **kohén**, ein Schreiber und zwei Männer, die mit dem Namen ihres Vaters vorgestellt werden.
 
 ## Im zweiten Viertel
 
 Die fünf gehen zu [[Ḥuldah|Ḥuldāh]] nach Hause, in das zweite Viertel von [[Yerushalayim|Yəřūshālayim]], und sprechen mit ihr (*2. Könige* 22:14). Sie gibt ihnen die Antwort von **YHWH**, und sie bringen sie dem **mèlèkh**.
 
-*2. Chronik* 34:20 gibt dieselbe Liste, mit ʿĂsāyāh an derselben Stelle. Nach diesem Tag wird er nicht mehr genannt.
+*2. Chronik* 34:20 gibt dieselbe Liste, mit ʿĂsāYāh an derselben Stelle. Nach diesem Tag wird er nicht mehr genannt.
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh aus dem Stamm Shimʿōn]]
-- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh, der Älteste der Shīlōnī]]
-- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh, Oberhaupt der Söhne von Məřāřī]]
-- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāyāh, Sohn von Ḥaggiyyāh]]
+- [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāYāh aus dem Stamm Shimʿōn]]
+- [[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh, der Älteste der Shīlōnī]]
+- [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāYāh, Oberhaupt der Söhne von Məřāřī]]
+- [[ʿAsayah-fils-de-Ḥaggiyyah|ʿĂsāYāh, Sohn von ḤaggiYYāh]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · עֲשָׂיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 6222 gehört ihnen allen.
+
+Nature : personne

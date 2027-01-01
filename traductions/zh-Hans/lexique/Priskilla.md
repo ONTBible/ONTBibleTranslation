@@ -17,7 +17,7 @@ Priskilla（普喱斯基勒拉）是 [[Akulas]]（娅居拉斯）的 **ʾishshā
 
 ## 她教导一个有学问的人
 
-有一个从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的 [[Alexandreia]]（娅莱˘克斯娅恩德唻˘怡娅）来的人，名叫 [[Apollos|Apollōs]]（娅波勒罗¯斯），到了 [[Efesos]]（皑˘费˘索斯）。他口才好，又熟读 [[Yisraʾel|Yisřāʾél]]（易斯喇¯埃勒）的经文。他讲论 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的事，但只知道 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的浸水。
+有一个从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的 [[Alexandreia]]（娅莱˘克斯娅恩德唻˘怡娅）来的人，名叫 [[Apollos|Apollōs]]（娅波勒罗¯斯），到了 [[Efesos]]（皑˘费˘索斯）。他口才好，又熟读 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的经文。他讲论 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）的事，但只知道 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的浸水。
 
 Priskilla（普喱斯基勒拉）和 [[Akulas]]（娅居拉斯）在会堂里听他讲。==他们把他接过来，更准确地给他讲解 **ʾĔlohīm**（艾˘罗熙¯姆）的道路==（*使徒行传* 18:26）。后来 [[Apollos|Apollōs]]（娅波勒罗¯斯）动身去希腊，在那里大大帮助了门徒们。
 
@@ -42,3 +42,5 @@ G4252 · Πρίσκιλλα
 G4251 · Πρίσκα
 
 这个名字只经由新约的希腊文传到我们手里：Πρίσκιλλα。
+
+Nature : personne

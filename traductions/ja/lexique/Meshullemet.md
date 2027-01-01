@@ -37,3 +37,5 @@ Məshullèmèth（メ˘シュッレ゚メㇲ゚）は、[[Yehudah|Yəhūdāh]]�
 ## Source
 
 4922 · מְשֻׁלֶּמֶת
+
+Nature : personne

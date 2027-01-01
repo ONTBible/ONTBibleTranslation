@@ -16,7 +16,7 @@
 
 Sie hat [[ʾEdom|ʾĔdōm]] schon sehr früh einen König gegeben: [[Yovav-fils-de-Zeraḥ|Yōvāv]], Sohn von [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], „*aus Botsřāh*“ (*Genesis* 36:33). Später nennt man sie, wenn man vom ganzen Land sprechen will.
 
-[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] kündigt ein Feuer an: „*Es wird die Paläste von Botsřāh fressen*“ (*Amos* 1:12). [[Yirmeyahu|Yiřməyāhū]] sieht einen Adler, der seine Flügel über ihr ausbreitet (*Jeremia* 49:22).
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] kündigt ein Feuer an: „*Es wird die Paläste von Botsřāh fressen*“ (*Amos* 1:12). [[Yirmeyahu|YiřməYāhū]] sieht einen Adler, der seine Flügel über ihr ausbreitet (*Jeremia* 49:22).
 
 ## Der, der aus Botsřāh kommt
 
@@ -42,3 +42,5 @@ Südöstlich des Salzmeers, auf einem von Schluchten umgebenen Felssporn, bewahr
 ## Source
 
 1224 · בָּצְרָה
+
+Nature : lieu

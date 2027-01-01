@@ -43,3 +43,5 @@ Eine weitere Person trägt ihn.
 — · עֲזוּבָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 5806 gehört ihnen allen.
+
+Nature : personne

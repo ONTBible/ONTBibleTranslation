@@ -13,13 +13,13 @@
 
 ## 十一个兄弟里的第一个
 
-[[Shashaq|Shāshāq]]（沙¯沙¯刻）的儿子里，Yishpān（易什帕¯恩）排在最前面（*历代志上* 8:22）。文本没有说他是长子，但在这类名单里，第一个写出的往往就是。他后面有十个兄弟，一直到 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。全家都属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，算在住到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去的那些家族里（*历代志上* 8:28）。
+[[Shashaq|Shāshāq]]（沙¯沙¯刻）的儿子里，Yishpān（易什帕¯恩）排在最前面（*历代志上* 8:22）。文本没有说他是长子，但在这类名单里，第一个写出的往往就是。他后面有十个兄弟，一直到 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒）。全家都属于 [[Binyamin|Binyāmin]]（比恩雅¯米恩）支派，算在住到 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）去的那些家族里（*历代志上* 8:28）。
 
 ## 另见
 
 家人：父亲 [[Shashaq|Shāshāq]]（沙¯沙¯刻）。
 
-兄弟：[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|Yifdəyāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|Pənūʾél]]（珀努¯埃勒）。
+兄弟：[[ʿEver-fils-de-Shashaq|ʿÉvèř]]（蔼苇尔）、[[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾÉl]]（艾˘利¯埃勒）、[[ʿAvdon-fils-de-Shashaq|ʿAvdōn]]（亚弗多¯恩）、[[Zikhri-fils-de-Shashaq|Zikhřī]]（济赫哩¯）、[[Ḥanan-fils-de-Shashaq|Ḥānān]]（海¯纳¯恩）、[[Ḥananyah-fils-de-Shashaq|ḤănanYāh]]（海˘纳恩雅¯°）、[[ʿElam-fils-de-Shashaq|ʿÉlām]]（蔼拉¯姆）、[[ʿAntotiyyah|ʿAnthothiyyāh]]（亚恩梭锡伊雅¯°）、[[Yifdeyah|YifdəYāh]]（易夫得雅¯°）和 [[Penuʾel-fils-de-Shashaq|PənūʾÉl]]（珀努¯埃勒）。
 
 ## 我们从哪里知道
 
@@ -30,3 +30,5 @@
 ## Source
 
 3473 · יִשְׁפָּן
+
+Nature : personne

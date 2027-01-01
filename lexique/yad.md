@@ -41,7 +41,7 @@ Le roi de [[Sedom|Sədom]] propose à [[ʾAvram|ʾAvřām]] de garder le butin. 
 
 ## La main de YHWH
 
-Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]]* » (1 Samuel 5:6). Et elle saisit celui qui doit porter une parole : « *la main de **YHWH** fut sur moi* », dit [[Yeḥezqeʾl|Yəḥèzqéʾl]], avant d'être déposé dans la vallée des os (Ézéchiel 37:1). ==Dans les deux cas, on ne lui échappe pas.==
+Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]]* » (1 Samuel 5:6). Et elle saisit celui qui doit porter une parole : « *la main de **YHWH** fut sur moi* », dit [[Yeḥezqeʾl|YəḥèzqÉʾl]], avant d'être déposé dans la vallée des os (Ézéchiel 37:1). ==Dans les deux cas, on ne lui échappe pas.==
 
 ## Une main de pierre
 
@@ -53,6 +53,10 @@ Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]
 
 **Nèfèsh**, dont le compte est demandé à une main. **mishpāt**, l'acte de juger. *Nāthān*, le verbe qui donne et qui installe.
 
+## Le pluriel
+
+Au duel : **yādayim**.
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 617 fois.
@@ -61,7 +65,7 @@ Elle frappe : « *la main de **YHWH** pesa sur les gens d'[[ʾAshdod|ʾAshdōd]
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

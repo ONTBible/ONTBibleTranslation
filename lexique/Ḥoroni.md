@@ -13,9 +13,9 @@
 
 ## Une étiquette collée à un seul homme
 
-Le mot ne sert que pour [[Sanvallat]], l'homme qui ne veut pas voir [[Yerushalayim|Yəřūshālayim]] se relever. Quand [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arrive avec les lettres du roi, « [[Sanvallat]] *le Ḥořonī* » l'apprend et le prend très mal (*Néhémie* 2:10). Puis il se moque (2:19).
+Le mot ne sert que pour [[Sanvallat]], l'homme qui ne veut pas voir [[Yerushalayim|Yəřūshālayim]] se relever. Quand [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] arrive avec les lettres du roi, « [[Sanvallat]] *le Ḥořonī* » l'apprend et le prend très mal (*Néhémie* 2:10). Puis il se moque (2:19).
 
-La troisième fois, à la fin du livre, le mot fait mal : un petit-fils du grand **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] est devenu « *gendre de [[Sanvallat]] le Ḥořonī* ». [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le chasse (13:28).
+La troisième fois, à la fin du livre, le mot fait mal : un petit-fils du grand **kohén** [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]] est devenu « *gendre de [[Sanvallat]] le Ḥořonī* ». [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] le chasse (13:28).
 
 ## D'où vient-il ?
 
@@ -31,3 +31,5 @@ On hésite entre deux lieux. Les uns pensent à [[Bet-Ḥoron|Béth Ḥōřōn]]
 ## Source
 
 2772 · חֹרֹנִי
+
+Nature : peuple

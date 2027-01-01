@@ -31,3 +31,5 @@
 ## Source
 
 6637 · צֹבֵבָה
+
+Nature : personne

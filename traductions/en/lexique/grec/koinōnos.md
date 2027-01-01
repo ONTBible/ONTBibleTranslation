@@ -22,7 +22,7 @@ The share can be a wrong. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] blames scribes and 
 
 It can be an ordeal: “*as you are* koinōnoi *in the sufferings, so too in the comfort*” (*2 Corinthians* 1:7).
 
-It can, finally, be taken at a table. In [[Yisraʾel|Yisřāʾél]], asks [[Shaʾul-de-Tarsos|Shāʾūl]], “*those who eat the sacrifices, are they not* koinōnoi *of the altar?*” (*1 Corinthians* 10:18).
+It can, finally, be taken at a table. In [[Yisraʾel|YisřāʾÉl]], asks [[Shaʾul-de-Tarsos|Shāʾūl]], “*those who eat the sacrifices, are they not* koinōnoi *of the altar?*” (*1 Corinthians* 10:18).
 
 ## How we know this
 

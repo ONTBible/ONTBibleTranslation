@@ -26,3 +26,5 @@
 ## Source
 
 4344 · מַכְבַּנַּי
+
+Nature : personne

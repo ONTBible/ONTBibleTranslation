@@ -10,13 +10,13 @@
 
 ### Stopping short
 
-The people are waiting for [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who has gone into the sanctuary, “*and they* ethaumazon *that he was taking so long*” (*Luke* 1:21). (*thaumazō* / θαυμάζω) means to be amazed. The verb covers the whole road from puzzlement to admiration. It does not say whether you approve.
+The people are waiting for [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]], who has gone into the sanctuary, “*and they* ethaumazon *that he was taking so long*” (*Luke* 1:21). (*thaumazō* / θαυμάζω) means to be amazed. The verb covers the whole road from puzzlement to admiration. It does not say whether you approve.
 
 *Luke* uses it most, thirteen times out of forty-three. People are amazed at what some shepherds tell them (*Luke* 2:18). [[Kefaʾ|Kéfāʾ]] goes home from the empty tomb “thaumazōn *at what had happened*” (*Luke* 24:12).
 
 ### Amazed in his turn
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is amazed too. In front of an officer: “*he* ethaumasen *and said to those who were following him* […]*: in no one in* [[Yisraʾel|Yisřāʾél]] *have I found such trust*” (*Matthew* 8:10). And in his own country, “*he* ethaumazen *at their lack of trust*” (*Mark* 6:6).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is amazed too. In front of an officer: “*he* ethaumasen *and said to those who were following him* […]*: in no one in* [[Yisraʾel|YisřāʾÉl]] *have I found such trust*” (*Matthew* 8:10). And in his own country, “*he* ethaumazen *at their lack of trust*” (*Mark* 6:6).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] turns it into a reproach: “Thaumazō *that you are turning away so quickly* […] *to another good news*” (*Galatians* 1:6).
 

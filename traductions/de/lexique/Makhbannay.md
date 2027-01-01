@@ -13,7 +13,7 @@
 
 ## Der Elfte und Letzte
 
-Makhbannay beschließt die Reihe der Anführer von [[Gad-fils-de-Yaʿaqov|Gād]], hinter [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]] (*1. Chronik* 12:14 (12:13)). Der Letzte der Liste ist deshalb nicht der Schwächste: Der Text sagt, dass der Kleinste dieser Männer hundert wert ist (*1. Chronik* 12:15 (12:14)).
+Makhbannay beschließt die Reihe der Anführer von [[Gad-fils-de-Yaʿaqov|Gād]], hinter [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū]] (*1. Chronik* 12:14 (12:13)). Der Letzte der Liste ist deshalb nicht der Schwächste: Der Text sagt, dass der Kleinste dieser Männer hundert wert ist (*1. Chronik* 12:15 (12:14)).
 
 Nach ihm verlässt man die Namen und kommt zur Tat. Die Truppe überquert den [[Yarden|Yařdén]] bei Hochwasser und jagt die Bewohner der Täler vor sich her. Makhbannay war bei dieser Überquerung dabei.
 
@@ -26,3 +26,5 @@ Nach ihm verlässt man die Namen und kommt zur Tat. Die Truppe überquert den [[
 ## Source
 
 4344 · מַכְבַּנַּי
+
+Nature : personne

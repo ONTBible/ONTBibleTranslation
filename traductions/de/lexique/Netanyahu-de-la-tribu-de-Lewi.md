@@ -1,4 +1,4 @@
-# Nəthanyāhū aus dem Stamm Léwī
+# NəthanYāhū aus dem Stamm Léwī
 
 ## Aussprache
 
@@ -12,17 +12,17 @@
 
 ## Der **Shém**
 
-(*Nəthanyāhū* / נְתַנְיָהוּ) bedeutet „**YHWH** hat gegeben“.
+(*NəthanYāhū* / נְתַנְיָהוּ) bedeutet „**YHWH** hat gegeben“.
 
 ## Zwei Namen für dieselbe Bedeutung
 
-Nəthanyāhū ist der zweite der neun Männer aus [[Lewi|Léwī]], die der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] zum Lehren aussendet (*2. Chronik* 17:8). Einer seiner Gefährten heißt [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Ihre Namen bedeuten dasselbe. Sie bestehen aus denselben zwei Teilen, dem Namen von **YHWH** und dem Verb „geben“, aber in umgekehrter Reihenfolge. Im Hebräischen sind beide Arten üblich.
+NəthanYāhū ist der zweite der neun Männer aus [[Lewi|Léwī]], die der **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] zum Lehren aussendet (*2. Chronik* 17:8). Einer seiner Gefährten heißt [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Ihre Namen bedeuten dasselbe. Sie bestehen aus denselben zwei Teilen, dem Namen von **YHWH** und dem Verb „geben“, aber in umgekehrter Reihenfolge. Im Hebräischen sind beide Arten üblich.
 
 ## Derselbe Name
 
 Eine weitere Person trägt ihn.
 
-- [[Netanyahu-pere-de-Yehudi|Nəthanyāhū, Vater von Yəhūdī]]
+- [[Netanyahu-pere-de-Yehudi|NəthanYāhū, Vater von Yəhūdī]]
 
 ## Woher wir das wissen
 
@@ -36,3 +36,5 @@ Eine weitere Person trägt ihn.
 — · נְתַנְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 5418 gehört ihnen allen.
+
+Nature : personne

@@ -13,15 +13,15 @@
 
 ## Mientras un rey está en la cárcel
 
-Malkīřām abre un grupo de seis nombres de la casa de [[Dawid|Dāwid]] (*1 Crónicas* 3:18). Es hijo de [[Yehoyakhin|Yəhōyākhīn]], llamado también [[Yehoyakhin|Yəkhonyāh]], o bien hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]: la lista permite las dos cosas.
+Malkīřām abre un grupo de seis nombres de la casa de [[Dawid|Dāwid]] (*1 Crónicas* 3:18). Es hijo de [[Yehoyakhin|Yəhōyākhīn]], llamado también [[Yehoyakhin|YəkhonYāh]], o bien hijo de [[Sheʾaltiʾel|ShəʾaltīʾÉl]]: la lista permite las dos cosas.
 
 [[Yehoyakhin|Yəhōyākhīn]] fue **mèlèkh** tres meses en [[Yerushalayim|Yəřūshālayim]]. Después quedó cautivo en [[Bavel|Bāvèl]]. En el año treinta y siete, un nuevo rey de [[Bavel|Bāvèl]] lo saca de la cárcel y lo hace comer a su mesa (*2 Reyes* 25:27-29). En la familia de este rey sin trono, un niño se llama «mi rey es alto».
 
 ## Ver también
 
-Su casa: [[Sheʾaltiʾel|Shəʾaltīʾél]], su padre.
+Su casa: [[Sheʾaltiʾel|ShəʾaltīʾÉl]], su padre.
 
-Sus hermanos: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|Nədavyāh]].
+Sus hermanos: [[Pedayah-pere-de-Zerubbavel|PədāYāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|YəqamYāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|NədavYāh]].
 
 ## Cómo lo sabemos
 
@@ -31,3 +31,5 @@ Sus hermanos: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾ
 ## Source
 
 4443 · מַלְכִּירָם
+
+Nature : personne

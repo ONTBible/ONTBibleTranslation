@@ -1,4 +1,4 @@
-# Məřémōth, son of ʾŪřiyyāh
+# Məřémōth, son of ʾŪřiYYāh
 
 ## Pronunciation
 
@@ -14,11 +14,11 @@
 
 ## The gold in his hands
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from [[Bavel|Bāvèl]] with a fortune meant for the house of God. On the fourth day, it is weighed. ==It is to Məřémōth, son of the **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], that the silver, the gold and the objects are handed== (*Ezra* 8:33). The weight is written down at once.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from [[Bavel|Bāvèl]] with a fortune meant for the house of God. On the fourth day, it is weighed. ==It is to Məřémōth, son of the **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], that the silver, the gold and the objects are handed== (*Ezra* 8:33). The weight is written down at once.
 
 ## Two pieces of wall
 
-When [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has the walls of [[Yerushalayim|Yəřūshālayim]] rebuilt, Məřémōth repairs a section near the Fish Gate (*Nehemiah* 3:4). Then he takes on a second one. That one runs along the house of the **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], from the door to the far end (*Nehemiah* 3:21).
+When [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] has the walls of [[Yerushalayim|Yəřūshālayim]] rebuilt, Məřémōth repairs a section near the Fish Gate (*Nehemiah* 3:4). Then he takes on a second one. That one runs along the house of the **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], from the door to the far end (*Nehemiah* 3:21).
 
 His grandfather or his ancestor is called [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]. A family of that name had been kept out of the service at the first return, because it could not find the list of its ancestors (*Ezra* 2:61-62). Is it the same one? The text does not say.
 
@@ -28,7 +28,7 @@ A Məřémōth puts his seal on the people's pledge, among the **kohănīm** (*N
 
 ## See also
 
-House: [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], the father.
+House: [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]], the father.
 
 ## The same name
 
@@ -48,3 +48,5 @@ One other person bears it.
 — · מְרֵמוֹת
 
 Several people bear this name; the number 4822 belongs to all of them.
+
+Nature : personne

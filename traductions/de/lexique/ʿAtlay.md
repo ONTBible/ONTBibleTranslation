@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*ʿAthlay* / עַתְלַי) bedeutet vielleicht „**YHWH** ist erhöht“. Er ähnelt dem Namen von [[ʿAtalyah|ʿĂthalyāh]], der Frau, die sechs Jahre in [[Yerushalayim|Yəřūshālayim]] geherrscht hat (*2. Könige* 11:3).
+(*ʿAthlay* / עַתְלַי) bedeutet vielleicht „**YHWH** ist erhöht“. Er ähnelt dem Namen von [[ʿAtalyah|ʿĂthalYāh]], der Frau, die sechs Jahre in [[Yerushalayim|Yəřūshālayim]] geherrscht hat (*2. Könige* 11:3).
 
 ## Der Letzte von Bévay
 
@@ -23,3 +23,5 @@ In der Familie von [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] wer
 ## Source
 
 6270 · עַתְלַי
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Ḥănanyāh de la famille de Bévay
+# ḤănanYāh de la famille de Bévay
 
 ## Prononciation
 
@@ -10,31 +10,31 @@
 
 ## Le **Shém**
 
-(*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
+(*ḤănanYāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Un nom très porté
 
-Il y a beaucoup de Ḥănanyāh dans la Bible. [[Ḥananyah-fils-de-ʿAzzur|L'un]] brise le joug de bois que [[Yirmeyahu|Yiřməyāh]] portait sur le cou (*Jérémie* 28:10). [[Ḥananyah-sar-de-la-forteresse|Un autre]] commande la forteresse de [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*Néhémie* 7:2). Celui-ci n'a laissé que son nom. Il est de la famille de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], deuxième de quatre hommes, après [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], et il a pris une femme dans un autre peuple (*Esdras* 10:28).
+Il y a beaucoup de ḤănanYāh dans la Bible. [[Ḥananyah-fils-de-ʿAzzur|L'un]] brise le joug de bois que [[Yirmeyahu|YiřməYāh]] portait sur le cou (*Jérémie* 28:10). [[Ḥananyah-sar-de-la-forteresse|Un autre]] commande la forteresse de [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*Néhémie* 7:2). Celui-ci n'a laissé que son nom. Il est de la famille de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], deuxième de quatre hommes, après [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], et il a pris une femme dans un autre peuple (*Esdras* 10:28).
 
 ## Le même nom
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
-- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
-- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]
-- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]]
-- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, fils de Hémān]]
-- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, fils de Shèlèmyāh]]
-- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, fils de Shāshāq]]
-- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, fils de Zəřubbāvèl]]
-- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, fils de ʿAzzūř]]
-- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, grand-père de Yiřʾiyyāyh]]
-- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, joueur de trompette à la fête]]
-- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, le kohén gādōl]]
-- [[Ḥananyah-le-parfumeur|Ḥănanyāh, le parfumeur]]
-- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la forteresse]]
-- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+- [[Ḥananyah-de-Dammaseq|ḤănanYāh de Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh de la famille de YiřməYāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh, chef du peuple sous NəḥèmYāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh, compagnon de DāniyyÉʾl]]
+- [[Ḥananyah-fils-de-Heman|ḤănanYāh, fils de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|ḤănanYāh, fils de ShèlèmYāh]]
+- [[Ḥananyah-fils-de-Shashaq|ḤănanYāh, fils de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|ḤănanYāh, fils de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|ḤănanYāh, fils de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|ḤănanYāh, grand-père de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|ḤănanYāh, joueur de trompette à la fête]]
+- [[Ḥananyah-le-kohen-gadol|ḤănanYāh, le kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|ḤănanYāh, le parfumeur]]
+- [[Ḥananyah-sar-de-la-forteresse|ḤănanYāh, sař de la forteresse]]
+- [[Ḥananyah-ʾish-de-Shappira|ḤănanYāh, ʾīsh de Shappīřāʾ]]
 
 ## D'où nous le savons
 
@@ -47,3 +47,5 @@ Quinze autres personnes le portent.
 — · חֲנַנְיָה
 
 Plusieurs personnes portent ce nom ; le numéro 2608 est le leur à toutes.
+
+Nature : personne

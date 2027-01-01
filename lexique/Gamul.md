@@ -22,3 +22,5 @@ Gāmūl est **kohén**, un homme qui sert à l'autel. Au tirage au sort, il a le
 ## Source
 
 1577 · גָּמוּל
+
+Nature : personne

@@ -15,13 +15,13 @@
 
 ## 荆棘的一家
 
-修城墙的人里有一个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），他是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）的儿子，[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）是 ha-Qōts（哈-廓¯茨）的儿子。他修了两段墙（*尼希米记* 3:4 和 3:21）。
+修城墙的人里有一个 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思），他是 [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（乌¯哩伊雅¯°）的儿子，[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（乌¯哩伊雅¯°）是 ha-Qōts（哈-廓¯茨）的儿子。他修了两段墙（*尼希米记* 3:4 和 3:21）。
 
 ha-Qōts（哈-廓¯茨）也是[[ha-Qots-dont-la-famille-est-ecartee|一个家族]]的名字，那是在圣所供职的 **kohănīm**（科哈˘尼¯姆）家族。从 [[Bavel|Bāvèl]]（巴¯苇勒）回来以后，他们在名册里找不到自己的名字，就被排除在职务以外（*以斯拉记* 2:61-62）。这里说“ha-Qōts（哈-廓¯茨）的儿子”，意思也许是 [[Meremot-fils-d-ʾUriyyah|Məřémōth]]（默嘞摩¯思）出自这一家。文本没有说明。
 
 ## 另见
 
-儿子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]]（乌¯哩伊雅¯°）。
+儿子：[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiYYāh]]（乌¯哩伊雅¯°）。
 
 ## 同名的人
 
@@ -42,3 +42,5 @@ ha-Qōts（哈-廓¯茨）也是[[ha-Qots-dont-la-famille-est-ecartee|一个家�
 — · הַקּוֹץ
 
 叫这个名字的不止一个人；编号 6976 是他们共用的。
+
+Nature : personne

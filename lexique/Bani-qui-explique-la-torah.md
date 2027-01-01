@@ -20,7 +20,7 @@ Puis un groupe appelle la foule à se lever pour bénir **YHWH**. Un Bānī en e
 
 ## Bānī ou Binnūy ?
 
-Deux autres listes de [[Lewi|Ləwiyyim]] commencent par [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et [[Qadmiʾel|Qadmīʾél]]. Entre les deux, on n'y lit pas Bānī, mais Binnūy (*Néhémie* 10:10 (10:9) et 12:8). En hébreu, les deux noms se ressemblent beaucoup. C'est peut-être le même homme. Le texte ne le précise pas.
+Deux autres listes de [[Lewi|Ləwiyyim]] commencent par [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et [[Qadmiʾel|QadmīʾÉl]]. Entre les deux, on n'y lit pas Bānī, mais Binnūy (*Néhémie* 10:10 (10:9) et 12:8). En hébreu, les deux noms se ressemblent beaucoup. C'est peut-être le même homme. Le texte ne le précise pas.
 
 ## Le même nom
 
@@ -29,9 +29,9 @@ Dix autres personnes le portent.
 - [[Bani-de-la-seconde-famille-de-Bani|Bānī de la seconde famille de Bānī]]
 - [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī, ancêtre d'une famille du premier retour]]
 - [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī, ancêtre de la famille de Maʿăday]]
-- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous Nəḥèmyāh]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī, chef du peuple sous NəḥèmYāh]]
 - [[Bani-fils-de-Shemer|Bānī, fils de Shèmèř]]
-- [[Bani-fils-de-Ḥashavyah|Bānī, fils de Ḥăshavyāh]]
+- [[Bani-fils-de-Ḥashavyah|Bānī, fils de ḤăshavYāh]]
 - [[Bani-le-Gadi|Bānī, le Gādī]]
 - [[Bani-pere-d-ʾImri|Bānī, père d'ʾImřī]]
 - [[Bani-pere-de-Reḥum|Bānī, père de Řəḥūm]]
@@ -49,3 +49,5 @@ Dix autres personnes le portent.
 — · בָּנִי
 
 Plusieurs personnes portent ce nom ; le numéro 1137 est le leur à toutes.
+
+Nature : personne

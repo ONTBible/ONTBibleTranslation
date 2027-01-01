@@ -1,4 +1,4 @@
-# Řəʾāyāh, Sohn von Mīkhāh
+# ŘəʾāYāh, Sohn von Mīkhāh
 
 ## Aussprache
 
@@ -11,13 +11,13 @@
 
 ## Der **Shém**
 
-(*Řəʾāyāh* / רְאָיָה). Der Name bedeutet „Yāh hat gesehen“. *Yāh* ist eine Kurzform von **YHWH**.
+(*ŘəʾāYāh* / רְאָיָה). Der Name bedeutet „Yāh hat gesehen“. *Yāh* ist eine Kurzform von **YHWH**.
 
 ## Dasselbe Verb wie bei Řəʾūvén
 
-Řəʾāyāh ist aus dem Stamm [[Reʾuven|Řəʾūvén]] (*1. Chronik* 5:5). Sein Name beginnt wie der des Vorfahren mit dem Verb *řāʾāh*, sehen. Bei der Geburt von [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] hatte seine Mutter [[Leʾah|Léʾāh]] gesagt: „*Ja, **YHWH** hat mein Leid gesehen*“ (*Genesis* 29:32).
+ŘəʾāYāh ist aus dem Stamm [[Reʾuven|Řəʾūvén]] (*1. Chronik* 5:5). Sein Name beginnt wie der des Vorfahren mit dem Verb *řāʾāh*, sehen. Bei der Geburt von [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] hatte seine Mutter [[Leʾah|Léʾāh]] gesagt: „*Ja, **YHWH** hat mein Leid gesehen*“ (*Genesis* 29:32).
 
-Řəʾāyāh ist der Großvater von [[Beʾerah|Bəʾéřāh]], dem Oberhaupt, das der **mèlèkh** von [[ʾAssur|ʾAshshūř]] weit aus dem Land wegführen wird.
+ŘəʾāYāh ist der Großvater von [[Beʾerah|Bəʾéřāh]], dem Oberhaupt, das der **mèlèkh** von [[ʾAssur|ʾAshshūř]] weit aus dem Land wegführen wird.
 
 ## Siehe auch
 
@@ -29,7 +29,7 @@ Der Sohn: [[Baʿal-fils-de-Reʾayah|Baʿal]].
 
 Eine weitere Person trägt ihn.
 
-- [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh, Vorfahr von Dienern des Tempels]]
+- [[Reʾayah-ancêtre-de-serviteurs-du-temple|ŘəʾāYāh, Vorfahr von Dienern des Tempels]]
 
 ## Woher wir das wissen
 
@@ -42,3 +42,5 @@ Eine weitere Person trägt ihn.
 — · רְאָיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 7211 gehört ihnen allen.
+
+Nature : personne

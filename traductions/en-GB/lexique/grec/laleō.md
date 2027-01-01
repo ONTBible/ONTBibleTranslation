@@ -26,7 +26,7 @@ A Hebrew formula puts two verbs of speaking one after the other: “**YHWH** *sp
 
 ### Sent to speak
 
-“*I am* [[Gavriʾel|Gavřīʾél]], *the one who stands before* **ʾĔlohīm**, *and I was sent to* lalēsai *to you*” (*Luke* 1:19). In *Acts of the Apostles*, all are filled with **Řūaḥ** **qādōsh** and begin to “lalein *in other languages, as the* **Řūaḥ** *gave them to speak out*” (*Acts of the Apostles* 2:4).
+“*I am* [[Gavriʾel|GavřīʾÉl]], *the one who stands before* **ʾĔlohīm**, *and I was sent to* lalēsai *to you*” (*Luke* 1:19). In *Acts of the Apostles*, all are filled with **Řūaḥ** **qādōsh** and begin to “lalein *in other languages, as the* **Řūaḥ** *gave them to speak out*” (*Acts of the Apostles* 2:4).
 
 ## How we know this
 

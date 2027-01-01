@@ -15,7 +15,7 @@
 
 ### Körper, die antworten
 
-*Lukas* verwendet es zehnmal, die *Apostelgeschichte* sechsmal; sonst findet man es nur zweimal, bei *Matthäus*, für einen Feigenbaum, der vertrocknet. Bei *Lukas* geht es an acht von zehn Stellen um einen Körper, der wiederhergestellt wird. Der Mund von [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] öffnet sich, eine verkrümmte Frau richtet sich auf, ein Blinder sieht. In der *Apostelgeschichte* zieht [[Kefaʾ|Kéfāʾ]] einen Mann an der rechten Hand hoch: „parakhrēma *wurden seine Füße und seine Knöchel fest*“ (*Apostelgeschichte* 3:7).
+*Lukas* verwendet es zehnmal, die *Apostelgeschichte* sechsmal; sonst findet man es nur zweimal, bei *Matthäus*, für einen Feigenbaum, der vertrocknet. Bei *Lukas* geht es an acht von zehn Stellen um einen Körper, der wiederhergestellt wird. Der Mund von [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] öffnet sich, eine verkrümmte Frau richtet sich auf, ein Blinder sieht. In der *Apostelgeschichte* zieht [[Kefaʾ|Kéfāʾ]] einen Mann an der rechten Hand hoch: „parakhrēma *wurden seine Füße und seine Knöchel fest*“ (*Apostelgeschichte* 3:7).
 
 Der Tod kann genauso schnell kommen. [[Shappiraʾ|Shappīřāʾ]] fällt [[Kefaʾ|Kéfāʾ]] *parakhrēma* vor die Füße und stirbt (*Apostelgeschichte* 5:10).
 

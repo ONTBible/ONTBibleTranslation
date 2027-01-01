@@ -18,7 +18,7 @@ Philo of Alexandria, in the first century, understood it as “the people that l
 
 What we do know has to do with the land. The scouts sent by [[Mosheh|Moshèh]] say it in Numbers 13:29, “[[ʿAmaleq|ʿĂmāléq]] *lives in the land of the south*”. It is ==the Negev and the desert that follows it==, between [[Kenaʿan|Kənaʿan]] and [[Mitsřayim]].
 
-They are above all people of flocks and raids. They come up with their camels and their tents when the harvests of [[Yisraʾel|Yisřāʾél]] are ripe, and leave nothing behind them (Judges 6:3-5). But they also have a town, which king [[Shaʾul-fils-de-Qish|Shāʾūl]] comes to attack (1 Samuel 15:5).
+They are above all people of flocks and raids. They come up with their camels and their tents when the harvests of [[Yisraʾel|YisřāʾÉl]] are ripe, and leave nothing behind them (Judges 6:3-5). But they also have a town, which king [[Shaʾul-fils-de-Qish|Shāʾūl]] comes to attack (1 Samuel 15:5).
 
 ## A name that comes too early
 
@@ -32,7 +32,7 @@ The ancient readers had seen it. Rashi, in the eleventh century, writes it in on
 
 In Genesis, they are only a stage. But they live ==on the road by which the people will come out of [[Mitsrayim|Mitsřayim]]==.
 
-When [[Yisraʾel|Yisřāʾél]] has just crossed the sea, they are the first to attack it, at [[Refidim|Řəfīdīm]] (Exodus 17:8). Deuteronomy says how: they cut off ==the tail of the column==, the stragglers, “*when you were exhausted and at the end of your strength*” (Deuteronomy 25:18). The verb is drawn from the word “tail”.
+When [[Yisraʾel|YisřāʾÉl]] has just crossed the sea, they are the first to attack it, at [[Refidim|Řəfīdīm]] (Exodus 17:8). Deuteronomy says how: they cut off ==the tail of the column==, the stragglers, “*when you were exhausted and at the end of your strength*” (Deuteronomy 25:18). The verb is drawn from the word “tail”.
 
 ## See also
 
@@ -54,3 +54,5 @@ Those who strike them: [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [
 6003 · עֲמָלֵקִי
 
 This name is found in *Genesis* 14:7.
+
+Nature : peuple

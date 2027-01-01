@@ -16,7 +16,7 @@
 
 The return from [[Bāvèl]] has taken place, the foundations of the house of **YHWH** have been laid, and the building work has stopped. It remains stopped ==until the second year of the reign of Dāřəyāwèsh, king of [[Paras|Pāřas]]== (*Ezra* 4:24).
 
-His years then serve as a calendar for the **nəvīʾīm** of the return: “*the second year of King Dāřəyāwèsh, the sixth month, the first day*”, the **Dāvāř** of **YHWH** comes through [[Ḥaggai|Ḥaggay]] (*Haggai* 1:1), then, in the eighth month, through [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zechariah* 1:1). Twenty-three days after the first word, the work starts again (*Haggai* 1:15). The king does not say a word there. ==He is a date== — and it is under this date that [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] rise up to build (*Ezra* 5:1-2).
+His years then serve as a calendar for the **nəvīʾīm** of the return: “*the second year of King Dāřəyāwèsh, the sixth month, the first day*”, the **Dāvāř** of **YHWH** comes through [[Ḥaggai|Ḥaggay]] (*Haggai* 1:1), then, in the eighth month, through [[Zekharyah-le-naviʾ|ZəkhařYāh]] (*Zechariah* 1:1). Twenty-three days after the first word, the work starts again (*Haggai* 1:15). The king does not say a word there. ==He is a date== — and it is under this date that [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] rise up to build (*Ezra* 5:1-2).
 
 ## The scroll that was found again
 
@@ -38,7 +38,7 @@ Yet the two kings of this name each issue a written order that no one must chang
 
 The text also names a *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, who is used to date a register of heads of families and of **kohănīm** (*Nehemiah* 12:22). The text does not say whether he is this one; the dictionary of Brown, Driver and Briggs sees in him a later king, the last of this name.
 
-His kingdom: [[Pāřas]], and [[Madai|Māday]] where the scroll is found again. The one whose decree he finds again and confirms: [[Kōřèsh]]. Those whose words he dates: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Those who build under him: [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
+His kingdom: [[Pāřas]], and [[Madai|Māday]] where the scroll is found again. The one whose decree he finds again and confirms: [[Kōřèsh]]. Those whose words he dates: [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|ZəkhařYāh]]. Those who build under him: [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
 
 ## The same name
 
@@ -59,3 +59,5 @@ Two other people bear it.
 1867 + 1868 · דָּרְיָוֶשׁ
 
 1867 for Hebrew, 1868 for Aramaic. Under both, he is the one the text names most often — seven times out of ten under 1867, nine out of fifteen under 1868.
+
+Nature : personne

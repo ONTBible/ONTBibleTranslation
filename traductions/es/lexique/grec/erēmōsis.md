@@ -11,7 +11,7 @@
 
 Dejar un lugar desierto, devastarlo: el nombre de ese acto es (*erēmōsis* / ἐρήμωσις). «*Cuando vean a* [[Yerushalayim|Yəřūshālayim]] *rodeada de ejércitos, sepan entonces que su* erēmōsis *está cerca*» (*Lucas* 21:20).
 
-En el mismo punto del discurso, *Mateo* 24:15 y *Marcos* 13:14 tienen una expresión más oscura, «*la abominación de la* erēmōseōs». *Mateo* nombra a [[Daniyyeʾl|Dāniyyéʾl]], y los dos relatos deslizan: «*que el que lee entienda*». No explican qué es.
+En el mismo punto del discurso, *Mateo* 24:15 y *Marcos* 13:14 tienen una expresión más oscura, «*la abominación de la* erēmōseōs». *Mateo* nombra a [[Daniyyeʾl|DāniyyÉʾl]], y los dos relatos deslizan: «*que el que lee entienda*». No explican qué es.
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, los seis usos comparados traducen (*shāmém* / שָׁמֵם | *erēmōsis* / ἐρήμωσις). Ese verbo dice dos cosas: estar devastado, y quedarse pasmado. ==El hebreo tiene la misma palabra para la ruina y para el que la mira.== En *Daniel* 11:31, la abominación es *məshōmém*, una forma de ese verbo.
 

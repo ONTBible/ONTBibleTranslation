@@ -15,7 +15,7 @@
 
 ## Der, der erinnert
 
-Als [[Dawid|Dāwid]] über ganz [[Yisraʾel|Yisřāʾél]] herrscht, stellt der Text die Liste der Männer auf, die um ihn sind. [[Yoʾav|Yōʾāv]] befehligt das Heer. Yəhōshāfāt ist *mazkīř* (*2. Samuel* 8:16).
+Als [[Dawid|Dāwid]] über ganz [[Yisraʾel|YisřāʾÉl]] herrscht, stellt der Text die Liste der Männer auf, die um ihn sind. [[Yoʾav|Yōʾāv]] befehligt das Heer. Yəhōshāfāt ist *mazkīř* (*2. Samuel* 8:16).
 
 Dieses Wort kommt vom Verb „sich erinnern“. Der *mazkīř* ist der, der erinnert. Die Bibel beschreibt seine Arbeit nicht. Man meint, dass er den **mèlèkh** über die Angelegenheiten auf dem Laufenden hielt oder dass er schriftlich festhielt, was getan wurde.
 
@@ -50,3 +50,5 @@ Drei weitere Personen tragen ihn.
 — · יְהוֹשָׁפָט
 
 Mehrere Personen tragen diesen Namen; die Nummer 3092 gehört ihnen allen.
+
+Nature : personne

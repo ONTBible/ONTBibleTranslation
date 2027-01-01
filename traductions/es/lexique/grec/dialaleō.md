@@ -6,7 +6,7 @@
 
 ## Lo que dice la palabra
 
-Un mudo acaba de recobrar el habla: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] habla de nuevo. Y resulta que toda una región se pone a hablar también. «*En toda la región montañosa de* [[Yehudah|Yəhūdāh]] dielaleito *todas estas cosas*» (*Lucas* 1:65): la gente se las contaba, en todas partes se comentaban.
+Un mudo acaba de recobrar el habla: [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] habla de nuevo. Y resulta que toda una región se pone a hablar también. «*En toda la región montañosa de* [[Yehudah|Yəhūdāh]] dielaleito *todas estas cosas*» (*Lucas* 1:65): la gente se las contaba, en todas partes se comentaban.
 
 El verbo (*dialaleō* / διαλαλέω) está hecho de *laleō*, hablar, y de *dia*, que aquí hace pasar la palabra de uno a otro. ==Es hablar de una cosa entre varios.==
 

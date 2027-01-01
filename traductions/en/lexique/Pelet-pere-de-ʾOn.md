@@ -40,3 +40,5 @@ Three other people bear it.
 — · פֶּלֶת
 
 Several people bear this name; the number 6431 belongs to all of them.
+
+Nature : personne

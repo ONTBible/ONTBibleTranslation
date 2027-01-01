@@ -1,4 +1,4 @@
-# Yōshivyāh
+# YōshivYāh
 
 ## Pronunciación
 
@@ -10,17 +10,17 @@
 
 ## El **Shém**
 
-(*Yōshivyāh* / יוֹשִׁבְיָה). El nombre significa «Yāh hace habitar», Yāh instala a alguien en algún lugar. *Yāh* es una forma corta de **YHWH**.
+(*YōshivYāh* / יוֹשִׁבְיָה). El nombre significa «Yāh hace habitar», Yāh instala a alguien en algún lugar. *Yāh* es una forma corta de **YHWH**.
 
 ## El padre de un jefe de Shimʿōn
 
-Trece jefes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son nombrados seguidos, en tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]. De casi todos, el texto no cita ningún pariente. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] es una de las excepciones: con él se llega hasta su bisabuelo. Yōshivyāh es su padre (*1 Crónicas* 4:35).
+Trece jefes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] son nombrados seguidos, en tiempos del **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]]. De casi todos, el texto no cita ningún pariente. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] es una de las excepciones: con él se llega hasta su bisabuelo. YōshivYāh es su padre (*1 Crónicas* 4:35).
 
-Estos jefes buscaban hierba para sus rebaños. Se instalaron en un valle ancho y tranquilo (*1 Crónicas* 4:39-41). Para la familia de Yōshivyāh, el nombre viene bien.
+Estos jefes buscaban hierba para sus rebaños. Se instalaron en un valle ancho y tranquilo (*1 Crónicas* 4:39-41). Para la familia de YōshivYāh, el nombre viene bien.
 
 ## Ver también
 
-Su casa: [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], su padre.
+Su casa: [[Serayah-fils-de-ʿAsiʾel|SəřāYāh]], su padre.
 
 Su hijo: [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 
@@ -32,3 +32,5 @@ Su hijo: [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]].
 ## Source
 
 3143 · יוֹשִׁבְיָה
+
+Nature : personne

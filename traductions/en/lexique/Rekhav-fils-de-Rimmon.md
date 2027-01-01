@@ -34,7 +34,7 @@ Brother: [[Baʿanah-fils-de-Rimmon|Baʿănāh]].
 
 Two other people bear it.
 
-- [[Rekhav-pere-de-Malkiyyah|Řékhāv, father of Malkiyyāh]]
+- [[Rekhav-pere-de-Malkiyyah|Řékhāv, father of MalkiYYāh]]
 - [[Rekhav-pere-de-Yehonadav|Řékhāv, father of Yəhōnādāv]]
 
 ## How we know this
@@ -48,3 +48,5 @@ Two other people bear it.
 — · רֵכָב
 
 Several people bear this name; the number 7394 belongs to all of them.
+
+Nature : personne

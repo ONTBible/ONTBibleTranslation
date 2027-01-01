@@ -1,4 +1,4 @@
-# Mattithyāh, son of ʿĀmōs
+# MattithYāh, son of ʿĀmōs
 
 ## Pronunciation
 
@@ -10,13 +10,13 @@
 
 ## The **Shém**
 
-(*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). The Greek slightly lengthens this Hebrew name, which means “gift of Yāh”. Yāh is a short form of **YHWH**.
+(*MattithYāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). The Greek slightly lengthens this Hebrew name, which means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The name comes back six places higher
 
-Mattithyāh is the son of [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] and the father of the second [[Yosef-fils-de-Mattityah|Yōséf]] in the list (*Luke* 3:24-25). He is in eighth place going back from [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
+MattithYāh is the son of [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] and the father of the second [[Yosef-fils-de-Mattityah|Yōséf]] in the list (*Luke* 3:24-25). He is in eighth place going back from [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
 
-A [[Mattityah-fils-de-Shimʿi|second Mattithyāh]] is found in the next verse. He is an ancestor of this one. Only their fathers let us tell them apart.
+A [[Mattityah-fils-de-Shimʿi|second MattithYāh]] is found in the next verse. He is an ancestor of this one. Only their fathers let us tell them apart.
 
 ## In Greek
 
@@ -24,7 +24,7 @@ A [[Mattityah-fils-de-Shimʿi|second Mattithyāh]] is found in the next verse. H
 
 *Luke* names him (*Mattathias* / Ματταθίας). The Hebrew *-yāh* became *-ias*, an ending that changes with the sentence: in the list, we read *Mattathiou*, “of Mattathias”. The first *i* became *a*.
 
-The same list gives the same name to [[Mattityah-fils-de-Shimʿi|Mattithyāh, son of Shimʿī]].
+The same list gives the same name to [[Mattityah-fils-de-Shimʿi|MattithYāh, son of Shimʿī]].
 
 ## See also
 
@@ -36,11 +36,11 @@ Son: [[Yosef-fils-de-Mattityah|Yōséf]].
 
 Five other people bear it.
 
-- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh of the family of Nəvō]]
-- [[Mattityah-choisi-par-le-sort|Mattithyāh, chosen by lot]]
-- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, standing to the right of ʿÈzřāʾ]]
-- [[Mattityah-fils-de-Shallum|Mattithyāh, son of Shallūm]]
-- [[Mattityah-fils-de-Shimʿi|Mattithyāh, son of Shimʿī]]
+- [[Mattityah-de-la-famille-de-Nevo|MattithYāh of the family of Nəvō]]
+- [[Mattityah-choisi-par-le-sort|MattithYāh, chosen by lot]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|MattithYāh, standing to the right of ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|MattithYāh, son of Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|MattithYāh, son of Shimʿī]]
 
 ## How we know this
 
@@ -54,3 +54,5 @@ Five other people bear it.
 G3161 · Ματταθίας
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

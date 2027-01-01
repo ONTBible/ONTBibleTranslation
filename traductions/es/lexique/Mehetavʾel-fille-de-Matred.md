@@ -1,4 +1,4 @@
-# Məhétavʾél, hija de Matřéd
+# MəhétavʾÉl, hija de Matřéd
 
 ## Pronunciación
 
@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Məhétavʾél* / מְהֵיטַבְאֵל). El nombre significa «**ʾÉl** hace bien». Se reconoce en él la familia de la palabra **tōv**.
+(*MəhétavʾÉl* / מְהֵיטַבְאֵל). El nombre significa «**ʾÉl** hace bien». Se reconoce en él la familia de la palabra **tōv**.
 
 ## La única esposa de la lista
 
-Ocho reyes de [[ʾEdom|ʾĔdōm]] se suceden en *Génesis* 36. Para siete de ellos no se nombra a ninguna mujer. El octavo, [[Hadad-mari-de-Mehetavʾel|Hădad]], vive en la ciudad de [[Paʿu|Pāʿū]], y el texto añade: «*el **shém** de su **ʾishshāh** era Məhétavʾél*» (*Génesis* 36:39).
+Ocho reyes de [[ʾEdom|ʾĔdōm]] se suceden en *Génesis* 36. Para siete de ellos no se nombra a ninguna mujer. El octavo, [[Hadad-mari-de-Mehetavʾel|Hădad]], vive en la ciudad de [[Paʿu|Pāʿū]], y el texto añade: «*el **shém** de su **ʾishshāh** era MəhétavʾÉl*» (*Génesis* 36:39).
 
 Da después a su madre, [[Matred|Matřéd]], y luego a [[Me-Zahav|Mé Zāhāv]]. *1 Crónicas* 1:50 conserva esos tres nombres. No se le conoce ningún hijo.
 
@@ -29,7 +29,7 @@ Su **ʾīsh**: [[Hadad-mari-de-Mehetavʾel|Hădad]].
 
 Otra persona lo lleva.
 
-- [[Mehetavʾel-pere-de-Delayah|Məhétavʾél, padre de Dəlāyāh]]
+- [[Mehetavʾel-pere-de-Delayah|MəhétavʾÉl, padre de DəlāYāh]]
 
 ## Cómo lo sabemos
 
@@ -42,3 +42,5 @@ Otra persona lo lleva.
 — · מְהֵיטַבְאֵל
 
 Varias personas llevan este nombre; el número 4105 es el de todas ellas.
+
+Nature : personne

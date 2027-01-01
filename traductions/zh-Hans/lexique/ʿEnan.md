@@ -34,3 +34,5 @@
 ## Source
 
 5881 · עֵינָן
+
+Nature : personne

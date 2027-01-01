@@ -1,4 +1,4 @@
-# ʿÈzřāʾ, son of Səřāyāh
+# ʿÈzřāʾ, son of SəřāYāh
 
 ## Pronunciation
 
@@ -14,7 +14,7 @@
 
 ## A skilled scribe
 
-ʿÈzřāʾ lives in [[Bavel|Bāvèl]], in a family of **kohănīm**, those who serve at the sanctuary. The book goes back from son to father, over sixteen names, as far as [[ʾAharon|ʾAhăřon]], the first of them. It calls him son of [[Serayah-fils-d-ʿAzaryah|Səřāyāh]]; the word can also mean descendant.
+ʿÈzřāʾ lives in [[Bavel|Bāvèl]], in a family of **kohănīm**, those who serve at the sanctuary. The book goes back from son to father, over sixteen names, as far as [[ʾAharon|ʾAhăřon]], the first of them. It calls him son of [[Serayah-fils-d-ʿAzaryah|SəřāYāh]]; the word can also mean descendant.
 
 He is a “*scribe skilled in the* tōřāh *of [[Mosheh|Moshèh]]*” (*Ezra* 7:6). The *tōřāh* is the instructions that **YHWH** gave to his people. ʿÈzřāʾ has decided on three things: to seek it, to do it, and to teach it (*Ezra* 7:10). The **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] lets him leave for [[Yerushalayim|Yəřūshālayim]], with gold, silver and a letter. He also gives him the task of appointing judges.
 
@@ -28,7 +28,7 @@ So they fast, and they leave. Four months after the departure from [[Bavel|Bāv�
 
 There, he is told that men have married women from other peoples, even some **kohănīm** and leaders. He tears his garment and his cloak. He pulls hair from his head and his beard, then stays sitting, crushed, until evening (*Ezra* 9:3-4).
 
-He prays, weeping, in front of the house of God, and a crowd weeps with him. [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] proposes sending away these women and their children. ʿÈzřāʾ makes the leaders swear. Then he withdraws to a room, without eating or drinking (*Ezra* 10:6). Everyone is called to come within three days. The men of [[Yehudah|Yəhūdāh]] are soon in the square, trembling, in the rain. He speaks to them standing, and they agree.
+He prays, weeping, in front of the house of God, and a crowd weeps with him. [[Shekhanyah-fils-de-Yeḥiʾel|ShəkhanYāh]] proposes sending away these women and their children. ʿÈzřāʾ makes the leaders swear. Then he withdraws to a room, without eating or drinking (*Ezra* 10:6). Everyone is called to come within three days. The men of [[Yehudah|Yəhūdāh]] are soon in the square, trembling, in the rain. He speaks to them standing, and they agree.
 
 ## On the wooden platform
 
@@ -44,7 +44,7 @@ When the wall is finished, two processions go around it along the top, singing. 
 
 ## See also
 
-House: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], the father.
+House: [[Serayah-fils-d-ʿAzaryah|SəřāYāh]], the father.
 
 Brother: [[Yehotsadaq|Yəhōtsādāq]].
 
@@ -66,3 +66,5 @@ One other person bears it.
 — · עֶזְרָא
 
 Several people bear this name; the number 5830 belongs to all of them.
+
+Nature : personne

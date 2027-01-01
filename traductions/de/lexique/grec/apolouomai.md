@@ -10,7 +10,7 @@
 
 Sich das Meersalz von den Schultern spülen: Dafür haben die Griechen (*apolouomai* / ἀπολούομαι). Man wäscht sich, und dabei geht etwas ==ab==, das Salz oder das Blut. *Louō* bedeutet waschen, *apo* zeigt, dass der Schmutz verschwindet.
 
-Im Neuen Testament steht es zweimal, und was dort abgeht, ist kein Schlamm. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] sagt zu [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Steh auf, lass dich untertauchen und* apolousai *deine Verfehlungen*“ (*Apostelgeschichte* 22:16).
+Im Neuen Testament steht es zweimal, und was dort abgeht, ist kein Schlamm. [[Ḥananyah-de-Dammaseq|ḤănanYāh]] sagt zu [[Shaʾul-de-Tarsos|Shāʾūl]]: „*Steh auf, lass dich untertauchen und* apolousai *deine Verfehlungen*“ (*Apostelgeschichte* 22:16).
 
 An der anderen Stelle erinnert [[Shaʾul-de-Tarsos|Shāʾūl]] die Korinther daran, was einige von ihnen gewesen sind: Diebe, Trinker, Räuber. „*Aber ihr habt euch* apelousasthe, *aber ihr seid abgesondert worden, aber ihr seid für* **tsaddīqīm** *erklärt worden*“ (*1. Korinther* 6:11). Die Form des Verbs zeigt, dass man an sich selbst handelt. Manchmal übersetzt man „ihr seid gewaschen worden“, passend zu den beiden Verben danach. Das Griechische erlaubt auch „ihr habt euch gewaschen“.
 

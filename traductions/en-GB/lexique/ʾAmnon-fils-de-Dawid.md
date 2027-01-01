@@ -14,7 +14,7 @@
 
 ## The firstborn
 
-ʾAmnōn is the eldest of the sons of [[Dawid|Dāwid]]. He was born in [[Ḥevron|Ḥèvřōn]], before his father reigned over all [[Yisraʾel|Yisřāʾél]]. His mother is [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], from Yizřəʿèʾl (*2 Samuel* 3:2).
+ʾAmnōn is the eldest of the sons of [[Dawid|Dāwid]]. He was born in [[Ḥevron|Ḥèvřōn]], before his father reigned over all [[Yisraʾel|YisřāʾÉl]]. His mother is [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], from YizřəʿÈʾl (*2 Samuel* 3:2).
 
 ## A false illness
 
@@ -24,7 +24,7 @@ His half brother [[ʾAvshalom|ʾAvshālōm]] has a very beautiful sister, [[Tama
 
 ## The crime
 
-He seizes her. She begs him: “*No, my brother, do not do me violence. That is not done in [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 13:12). She tells him to speak to the **mèlèkh** instead. ==He will not listen to her, and he rapes her.==
+He seizes her. She begs him: “*No, my brother, do not do me violence. That is not done in [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 13:12). She tells him to speak to the **mèlèkh** instead. ==He will not listen to her, and he rapes her.==
 
 Immediately afterwards, he begins to hate her, more strongly than he had loved her. “*Get up, go away*”, he tells her (*2 Samuel* 13:15). She answers that driving her out is even worse. He calls his servant, has her thrown outside and has the door shut behind her.
 
@@ -42,7 +42,7 @@ At first [[Dawid|Dāwid]] is told that all his sons are dead. It is [[Yonadav|Y�
 
 Parents: [[Dawid|Dāwid]], the father, and [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], the mother.
 
-Brothers and sisters: [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniyyāhū]], [[Shefatyah-fils-de-Dawid|Shəfatyāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
+Brothers and sisters: [[Kilʾav|Kilʾāv]], [[ʾAvshalom|ʾAvshālōm]], [[ʾAdoniyyah|ʾĂdoniYYāhū]], [[Shefatyah-fils-de-Dawid|ShəfatYāh]], [[Yitreʿam|Yithřəʿām]], [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]], [[Shovav-fils-de-Dawid|Shōvāv]], [[Natan-fils-de-Dawid|Nāthān]], [[Shelomoh|Shəlomoh]], [[Yivḥar|Yivḥāř]], [[ʾElishuaʿ|ʾĔlīshūaʿ]] and [[Nefeg-fils-de-Dawid|Nèfèg]], and others.
 
 ## The same name
 
@@ -61,3 +61,5 @@ One other person bears it.
 — · אַמְנוֹן
 
 Several people bear this name; the number 550 belongs to all of them.
+
+Nature : personne

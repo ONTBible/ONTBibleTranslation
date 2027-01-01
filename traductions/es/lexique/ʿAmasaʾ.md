@@ -14,7 +14,7 @@
 
 ## Lo que el corpus hace con él
 
-Es hijo de [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]], hermana de [[Tseruyah|Tsəřūyāh]]: el primo de [[Yōʾāv]], el sobrino de [[Dāwid]]. Su padre se llama [[Yeter-pere-d-ʿAmasaʾ|Yithřāʾ]], «*el [[Yisraʾel|Yisřəʾélī]]*», en *2 Samuel* 17:25, y [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]], «*el [[Yishmaʿeʾl|Yishməʿéʾlī]]*», en *1 Crónicas* 2:17. Los dos textos no concuerdan, y la ONT no decide.
+Es hijo de [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]], hermana de [[Tseruyah|Tsəřūyāh]]: el primo de [[Yōʾāv]], el sobrino de [[Dāwid]]. Su padre se llama [[Yeter-pere-d-ʿAmasaʾ|Yithřāʾ]], «*el [[Yisraʾel|YisřəʾÉlī]]*», en *2 Samuel* 17:25, y [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]], «*el [[Yishmaʿeʾl|YishməʿÉʾlī]]*», en *1 Crónicas* 2:17. Los dos textos no concuerdan, y la ONT no decide.
 
 Cuando [[ʾAvshālōm]] se subleva, hace de ʿĂmāsāʾ el comandante de su ejército, en lugar de [[Yoʾav|Yōʾāv]] (*2 Samuel* 17:25). La sublevación es aplastada.
 
@@ -22,7 +22,7 @@ Cuando [[ʾAvshālōm]] se subleva, hace de ʿĂmāsāʾ el comandante de su ej�
 
 Cerca de la gran piedra de [[Givʿōn]], [[Yoʾav|Yōʾāv]] viene a su encuentro. Su espada, sujeta al cinturón, se desliza y cae cuando avanza. Pregunta: «*¿Estás en **shālōm**, hermano mío?*», y con la mano derecha toma la barba de ʿĂmāsāʾ para besarlo. ʿĂmāsāʾ ==no se fija en la espada== que [[Yoʾav|Yōʾāv]] tiene en la mano. Un solo golpe (*2 Samuel* 20:8-10).
 
-Queda revolcándose en su sangre, en medio del camino, y todos los que pasan se detienen. Un hombre lo saca del camino, al campo, y echa una prenda sobre él; entonces el pueblo pasa (*2 Samuel* 20:12). ==Es el mismo verbo que en la muerte de [[ʿĂsāhʾél]]==: los que llegaban se detenían (*2 Samuel* 2:23). El relato marca dos veces la misma parada alrededor de un muerto, y [[Yoʾav|Yōʾāv]] está al final de las dos: venga al primero, mata al segundo.
+Queda revolcándose en su sangre, en medio del camino, y todos los que pasan se detienen. Un hombre lo saca del camino, al campo, y echa una prenda sobre él; entonces el pueblo pasa (*2 Samuel* 20:12). ==Es el mismo verbo que en la muerte de [[ʿĂsāhʾÉl]]==: los que llegaban se detenían (*2 Samuel* 2:23). El relato marca dos veces la misma parada alrededor de un muerto, y [[Yoʾav|Yōʾāv]] está al final de las dos: venga al primero, mata al segundo.
 
 [[Dawid|Dāwid]] lo recuerda al final. [[Yoʾav|Yōʾāv]] mató a [[ʾAvner|ʾAvnéř]] y a ʿĂmāsāʾ, «*y puso la sangre de la guerra en **shālōm***» (*1 Reyes* 2:5).
 
@@ -30,7 +30,7 @@ Otro [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]], uno de los jefes de [[ʾEfrayi
 
 ## Ver también
 
-El que lo mata: [[Yōʾāv]]. Aquel a quien sirvió: [[ʾAvshālōm]]. El lugar de su muerte: [[Givʿōn]]. El otro muerto que detiene a los que pasan: [[ʿĂsāhʾél]].
+El que lo mata: [[Yōʾāv]]. Aquel a quien sirvió: [[ʾAvshālōm]]. El lugar de su muerte: [[Givʿōn]]. El otro muerto que detiene a los que pasan: [[ʿĂsāhʾÉl]].
 
 ## El mismo nombre
 
@@ -48,3 +48,5 @@ Otra persona lo lleva.
 — · עֲמָשָׂא
 
 Varias personas llevan este nombre; el número 6021 es el de todas ellas.
+
+Nature : personne

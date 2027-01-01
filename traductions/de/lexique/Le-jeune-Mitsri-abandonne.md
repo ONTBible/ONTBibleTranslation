@@ -21,3 +21,5 @@ Er führt sie. Die Plünderer sind da, weit verstreut, sie essen, trinken und ta
 ## Source
 
 — · *(der Text nennt den Namen nicht)*
+
+Nature : personne

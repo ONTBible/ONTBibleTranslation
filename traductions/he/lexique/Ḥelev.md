@@ -34,3 +34,5 @@
 ## Source
 
 2460 · חֵלֶב
+
+Nature : personne

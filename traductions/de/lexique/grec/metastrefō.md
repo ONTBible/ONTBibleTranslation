@@ -11,7 +11,7 @@
 
 Ein Krieger macht kehrt, um sich dem Feind zu stellen oder um zu fliehen. Man wendet eine Anklage gegen den, der sie erhoben hat. Das Verb (*metastrefō* / μεταστρέφω) meint diese Kehrtwende und dann alles, was sich von Grund auf ändert.
 
-[[Kefaʾ|Kéfāʾ]] spricht es aus, als er [[Yoʾel|Yōʾél]] zitiert: „*Die Sonne* metastrafēsetai *in Finsternis und der Mond in Blut*“ (*Apostelgeschichte* 2:20). Im Hebräischen hat dieser Vers (*Joel* 3:4 (2:31)) das Verb *hāfakh* (הָפַךְ), „umkehren, umstürzen“. Nach Abbott-Smith ist es dieses Verb, das die Septuaginta, die griechische Übersetzung der hebräischen Bibel, am häufigsten mit *metastrefō* wiedergibt.
+[[Kefaʾ|Kéfāʾ]] spricht es aus, als er [[Yoʾel|YōʾÉl]] zitiert: „*Die Sonne* metastrafēsetai *in Finsternis und der Mond in Blut*“ (*Apostelgeschichte* 2:20). Im Hebräischen hat dieser Vers (*Joel* 3:4 (2:31)) das Verb *hāfakh* (הָפַךְ), „umkehren, umstürzen“. Nach Abbott-Smith ist es dieses Verb, das die Septuaginta, die griechische Übersetzung der hebräischen Bibel, am häufigsten mit *metastrefō* wiedergibt.
 
 Man kann eine Sache auch zum Schlechten wenden, bis sie verfälscht ist. Den Galatern schreibt [[Shaʾul-de-Tarsos|Shāʾūl]] von Leuten, die sie verwirren „*und die gute Nachricht des Gesalbten* metastrepsai *wollen*“ (*Galater* 1:7).
 

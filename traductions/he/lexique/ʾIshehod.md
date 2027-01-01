@@ -34,3 +34,5 @@
 ## Source
 
 379 · אִישְׁהוֹד
+
+Nature : personne

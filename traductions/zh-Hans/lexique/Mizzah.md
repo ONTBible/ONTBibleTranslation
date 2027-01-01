@@ -13,9 +13,9 @@
 
 ## 四个里的最后一个
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）是 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）的儿子。他的母亲 [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思）是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）的女儿（*创世记* 36:3）。所以从 Mizzāh（米兹扎¯°）往上数三代，两边正好是 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的两个儿子：[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）这边是 [[Yitsḥaq|Yitsḥāq]]（易茨海¯刻），[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思）那边是 [[Yishmaʿeʾl|Yishmāʿéʾl]]（易什玛¯蔼′勒）。
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）是 [[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）的儿子。他的母亲 [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思）是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）的女儿（*创世记* 36:3）。所以从 Mizzāh（米兹扎¯°）往上数三代，两边正好是 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）的两个儿子：[[ʿEsaw|ʿÉsāw]]（蔼萨¯邬）这边是 [[Yitsḥaq|Yitsḥāq]]（易茨海¯刻），[[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]]（巴¯瑟玛思）那边是 [[Yishmaʿeʾl|YishmāʿÉʾl]]（易什玛¯蔼′勒）。
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）有四个儿子，Mizzāh（米兹扎¯°）写在名单的末尾（*创世记* 36:13）。
+[[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）有四个儿子，Mizzāh（米兹扎¯°）写在名单的末尾（*创世记* 36:13）。
 
 ## ʾĔdōm（艾˘多¯姆）地的首领
 
@@ -25,7 +25,7 @@
 
 ## 另见
 
-家人：父亲 [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]（叻伍¯埃勒）。
+家人：父亲 [[Reʿuʾel-fils-d-ʿEsaw|ŘəʿūʾÉl]]（叻伍¯埃勒）。
 
 兄弟：[[Naḥat-fils-de-Reʿuʾel|Naḥath]]（纳海思）、[[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]]（择喇合）和 [[Shammah-fils-de-Reʿuʾel|Shammāh]]（沙姆玛¯°）。
 
@@ -38,3 +38,5 @@
 ## Source
 
 4199 · מִזָּה
+
+Nature : personne

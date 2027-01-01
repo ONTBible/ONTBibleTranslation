@@ -35,3 +35,5 @@
 ## Source
 
 7417 a · רִמּוֹן
+
+Nature : dieu

@@ -35,7 +35,7 @@
 
 ## 他们长什么样？
 
-文本各处给的样子并不相同。他们有翅膀。在 [[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）看见的那座殿的墙上，他们有==两张脸==（以西结书 41:18）。在他那个大异象里，他们有==四张==（以西结书 10:14），他要过一阵子才明白自己看的是什么：“*我就知道，那是* kəřuvīm（柯噜维¯姆）”（以西结书 10:20）。
+文本各处给的样子并不相同。他们有翅膀。在 [[Yeḥezqeʾl|YəḥèzqÉʾl]]（耶鹤兹楷′勒）看见的那座殿的墙上，他们有==两张脸==（以西结书 41:18）。在他那个大异象里，他们有==四张==（以西结书 10:14），他要过一阵子才明白自己看的是什么：“*我就知道，那是* kəřuvīm（柯噜维¯姆）”（以西结书 10:20）。
 
 邻近的民族也知道类似的存在，由几种活物合成一体，把他们安在神庙的门口。中国的古墓里也有这样拼成的身体，守着墓门，叫镇墓兽：有的兽身人面，有的人身兽面。只是它们守的是死人的地方，==kəřuvīm（柯噜维¯姆）== 守的，是通往生命树的路。
 
@@ -57,7 +57,7 @@
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现 91 次，31 次在 [[Yeḥezqeʾl|Yəḥèzqéʾl]]（耶鹤兹楷′勒）那里。
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个词在其中出现 91 次，31 次在 [[Yeḥezqeʾl|YəḥèzqÉʾl]]（耶鹤兹楷′勒）那里。
 - [Alice Wood，“כְּרוּב”](https://sahd-online.com/words/krub/)，*Semantics of Ancient Hebrew Database*，2014 年，2026 年修订。她认为来源不能确定，和 *kurību* 的联系有可能，而看守分别出来的地方是他们最初的职责。
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary)，K 卷，第 559 页，见 *kurību* 条：“守护神灵的像，样子不像人”。书里引了以撒哈顿的铭文。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כְּרוּב 条，关于各处用法的分类。
@@ -67,7 +67,7 @@
 
 ## Formes
 
-keruvim · kəřuvīm · kəřūv
+kəřūv
 
 ## Source
 

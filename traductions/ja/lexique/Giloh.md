@@ -37,3 +37,5 @@ Giloh（ギロ゚）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の山地
 ## Source
 
 1542 · גִּלֹה
+
+Nature : lieu

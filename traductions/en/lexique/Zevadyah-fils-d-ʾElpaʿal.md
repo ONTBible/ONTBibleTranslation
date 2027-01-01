@@ -1,4 +1,4 @@
-# Zəvadyāh, son of ʾÈlpaʿal
+# ZəvadYāh, son of ʾÈlpaʿal
 
 ## Pronunciation
 
@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*Zəvadyāh* / זְבַדְיָה). The name means “Yāh has given a present”. *Yāh* is a short form of **YHWH**.
+(*ZəvadYāh* / זְבַדְיָה). The name means “Yāh has given a present”. *Yāh* is a short form of **YHWH**.
 
 ## At the head of seven brothers
 
-After the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the list goes on to those of [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh is named first, and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] last (*1 Chronicles* 8:17-18). Two verses earlier, [[Zevadyah-fils-de-Beriʿah|a son of Bəřiʿāh]] already had this name (*1 Chronicles* 8:15).
+After the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the list goes on to those of [[ʾElpaʿal|ʾÈlpaʿal]]. ZəvadYāh is named first, and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] last (*1 Chronicles* 8:17-18). Two verses earlier, [[Zevadyah-fils-de-Beriʿah|a son of Bəřiʿāh]] already had this name (*1 Chronicles* 8:15).
 
 A third man with this name joins [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]], when [[Dawid|Dāwid]] is fleeing from king [[Shaʾul-fils-de-Qish|Shāʾūl]]. He is [[Zevadyah-fils-de-Yeroḥam|the son of Yəřoḥām]] (*1 Chronicles* 12:8 (12:7)).
 
@@ -28,11 +28,11 @@ Brothers: [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]], [[Mishʿam|Mishʿām]], [[Sham
 
 Five other people bear it.
 
-- [[Zevadyah-fils-de-Beriʿah|Zəvadyāh, son of Bəřiʿāh]]
-- [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh, son of Mīkhāʾél]]
-- [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh, son of Yəřoḥām]]
-- [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh, son of ʿĂsāhʾél]]
-- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh, kohén of the family of ʾImméř]]
+- [[Zevadyah-fils-de-Beriʿah|ZəvadYāh, son of Bəřiʿāh]]
+- [[Zevadyah-fils-de-Mikhaʾel|ZəvadYāh, son of MīkhāʾÉl]]
+- [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh, son of Yəřoḥām]]
+- [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh, son of ʿĂsāhʾÉl]]
+- [[Zevadyah-kohen-de-la-famille-d-ʾImmer|ZəvadYāh, kohén of the family of ʾImméř]]
 
 ## How we know this
 
@@ -45,3 +45,5 @@ Five other people bear it.
 — · זְבַדְיָה
 
 Several people bear this name; the number 2069 belongs to all of them.
+
+Nature : personne

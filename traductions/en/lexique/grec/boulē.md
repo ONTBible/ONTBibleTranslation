@@ -12,7 +12,7 @@
 
 Some soldiers are afraid that their prisoners will swim away and escape. “*The* boulē *of the soldiers was to kill the prisoners*” (*Acts of the Apostles* 27:42). The (*boulē* / βουλή) is what people have decided after thinking it over: a plan, a resolution. One step earlier, it is the advice that is given, or the council that is held. In [[Athenai|Athēnai]], it was also the name of the Council itself, with its five hundred members.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] uses the word for the companions of [[Kefaʾ|Kéfāʾ]]: “*if this* boulē *or this work comes from men, it will be destroyed*” (*Acts of the Apostles* 5:38). And [[Shaʾul-de-Tarsos|Shāʾūl]] announces that the Lord will bring to light “*the* boulai *of the* **lév**” (*1 Corinthians* 4:5).
+[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]] uses the word for the companions of [[Kefaʾ|Kéfāʾ]]: “*if this* boulē *or this work comes from men, it will be destroyed*” (*Acts of the Apostles* 5:38). And [[Shaʾul-de-Tarsos|Shāʾūl]] announces that the Lord will bring to light “*the* boulai *of the* **lév**” (*1 Corinthians* 4:5).
 
 ### The word for *ʿétsāh*
 

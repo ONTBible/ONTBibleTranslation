@@ -1,4 +1,4 @@
-# Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子
+# ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōyādāʿ（イェ˘ホーヤーダーʿァ）の息子
 
 ## 発音
 
@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Zəkhařyāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）— *zākhař*(זָכַר)、==思い出す==、と*Yāh*。==**YHWH**は思い出した。==彼の物語は、まるごとこの動詞の中におさまります。帰還の時代の**nāvīʾ**（ナーヴィーʾ）、[[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]と、[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の父である**kohén**（コヘーン）、[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]と、==同じ**shém**（シェーㇺ）です==。
+(*ZəkhařYāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）— *zākhař*(זָכַר)、==思い出す==、と*Yāh*。==**YHWH**は思い出した。==彼の物語は、まるごとこの動詞の中におさまります。帰還の時代の**nāvīʾ**（ナーヴィーʾ）、[[Zekharyah-le-naviʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]と、[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（ヨーʿハーナーン）の父である**kohén**（コヘーン）、[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]と、==同じ**shém**（シェーㇺ）です==。
 
 ## 王を救った人の息子
 
@@ -25,13 +25,13 @@
 
 本文は彼を*ha-kohén*と呼びます。それなのに彼は**nəvīʾīm**（ネ˘ヴィーイーㇺ）の決まった言い方で語り、彼に語らせているのは、彼をまとう**Řūaḥ**（ルーァʿㇵ）です。==生まれによっては**kohén**（コヘーン）、そしてその日は**nāvīʾ**（ナーヴィーʾ）の口==。
 
-彼は王の命令で、石で打ち殺されます。==**YHWH**の家の庭で==（*歴代誌下* 24:21）。王は、Zəkhařyāh（ゼ˘ッハㇽヤー）の父が自分に示した**ḥèsèd**（ʿヘセㇳ゙）を思い出しませんでした。*loʾ zākhař*（ロ゚ʾ・ザーッハㇽ）、==名の動詞そのものです==（*歴代誌下* 24:22）。死んでいく人は言います。「*どうか**YHWH**が見て、求めるように*」。
+彼は王の命令で、石で打ち殺されます。==**YHWH**の家の庭で==（*歴代誌下* 24:21）。王は、ZəkhařYāh（ゼ˘ッハㇽヤー）の父が自分に示した**ḥèsèd**（ʿヘセㇳ゙）を思い出しませんでした。*loʾ zākhař*（ロ゚ʾ・ザーッハㇽ）、==名の動詞そのものです==（*歴代誌下* 24:22）。死んでいく人は言います。「*どうか**YHWH**が見て、求めるように*」。
 
 ## Hèvèl（ヘヴェㇽ゚）の血からZəkhařyāh（ゼ˘ッハㇽヤー）の血まで
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が彼の名を挙げます。==[[Hèvèl]]（ヘヴェㇽ゚）の血から、祭壇と家の間で殺されたZəkhařyāh（ゼ˘ッハㇽヤー）の血まで==（*ルカ福音書* 11:51）。*ルカ福音書*は彼を、その血がこの世代に求められる**nəvīʾīm**（ネ˘ヴィーイーㇺ）の中に入れています（*ルカ福音書* 11:49-51）。死んでいく人は言っていました。**YHWH**が求める、と。
 
-[[Mattityahu|Mattithyāhū]]（マッティㇲ゚ヤーフー）の*bəsōřāh*は、この**kohén**（コヘーン）の殺害について、彼を[[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]（ベレッㇸヤー）*の息子*と呼びます。それは**nāvīʾ**（ナーヴィーʾ）の父の名です（*マタイ福音書* 23:35）。==受けとり方は二つあります。==一つは、二人の父が取り違えられたというもの。*ルカ福音書*は父の名を挙げておらず、殺された場所は確かに*歴代誌*の場所です。もう一つは、別の人のことだというもの。ヨセフスは、「*バルクの息子*」ゼカリヤという人が、ローマとの戦争の間に、神殿の真ん中で熱心党に殺されたと語っています。
+[[Mattityahu|MattithYāhū]]（マッティㇲ゚ヤーフー）の*bəsōřāh*は、この**kohén**（コヘーン）の殺害について、彼を[[Berekhyah-fils-de-ʿIddoʾ|BèřèkhYāh]]（ベレッㇸヤー）*の息子*と呼びます。それは**nāvīʾ**（ナーヴィーʾ）の父の名です（*マタイ福音書* 23:35）。==受けとり方は二つあります。==一つは、二人の父が取り違えられたというもの。*ルカ福音書*は父の名を挙げておらず、殺された場所は確かに*歴代誌*の場所です。もう一つは、別の人のことだというもの。ヨセフスは、「*バルクの息子*」ゼカリヤという人が、ローマとの戦争の間に、神殿の真ん中で熱心党に殺されたと語っています。
 
 ## 煮えたつ血
 
@@ -41,13 +41,13 @@
 
 *za-kha-RI-as* — *RI*を強く発音します。
 
-彼のギリシア語の名は(*Zakharias* / Ζαχαρίας)です。ヘブライ語の終わりの*-yāh*は*-ias*になり、文の中で形が変わります。彼の名を挙げる二つの節は、どちらも同じ形、*Zakhariou*です。どちらも「Zəkhařyāh（ゼ˘ッハㇽヤー）の」血のことを語っているからです（*マタイ福音書* 23:35、*ルカ福音書* 11:51）。
+彼のギリシア語の名は(*Zakharias* / Ζαχαρίας)です。ヘブライ語の終わりの*-yāh*は*-ias*になり、文の中で形が変わります。彼の名を挙げる二つの節は、どちらも同じ形、*Zakhariou*です。どちらも「ZəkhařYāh（ゼ˘ッハㇽヤー）の」血のことを語っているからです（*マタイ福音書* 23:35、*ルカ福音書* 11:51）。
 
 ヘブライ語では、この名は**YHWH**が思い出したと言っています。ギリシア語では、それがもう聞こえません。
 
 ## あわせて読む
 
-同じ**shém**（シェーㇺ）を持つほかの人：*マタイ福音書*がその父の名を彼に与えている[[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]、そして[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]。
+同じ**shém**（シェーㇺ）を持つほかの人：*マタイ福音書*がその父の名を彼に与えている[[Zekharyah-le-naviʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]、そして[[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]。
 
 彼を石で打ち殺させる王：[[Yōʾāsh]]（ヨーアーㇱ）。最初の血：[[Hèvèl]]（ヘヴェㇽ゚）。彼の名を挙げる人：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）。
 
@@ -55,23 +55,23 @@
 
 ほかに17人がこの名を持っています。
 
-- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
-- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
-- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
-- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
-- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂmařyāh（ア˘マㇽヤー）の息子]]
-- [[Zekharyah-fils-de-Bevay|Zəkhařyāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
-- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
-- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
-- [[Zekharyah-fils-de-Yonatan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
-- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
-- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
-- [[Zekharyah-le-naviʾ|Zəkhařyāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
-- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
-- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
-- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿIddōʾ（ʿイッドーʾ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
+- [[Zekharyah-de-la-famille-de-ʿElam|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Zekharyah-chef-sous-Yehoshafat|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʿÈzřāʾ（ʿエㇲ゙ラーʾ）の左に立つ人]]
+- [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾIddō（イッドー）のもとへ遣わされた人]]
+- [[Zekharyah-fils-d-ʾAmaryah|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂmařYāh（ア˘マㇽヤー）の息子]]
+- [[Zekharyah-fils-de-Bevay|ZəkhařYāh（ゼ˘ッハㇽヤー）、Bévay（ベーヴァィ）の息子]]
+- [[Zekharyah-fils-de-Pashḥur|ZəkhařYāh（ゼ˘ッハㇽヤー）、Pashḥūř（パㇱʿフーㇽ）の息子]]
+- [[Zekharyah-fils-de-Yarovʿam|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yāřovʿām（ヤーロヴʿアーㇺ）の息子]]
+- [[Zekharyah-fils-de-Yonatan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōnāthān（ヨーナーサ゚ーン）の息子]]
+- [[Zekharyah-fils-du-Shiloni|ZəkhařYāh（ゼ˘ッハㇽヤー）、Shilonī（シロ゚ニー）の息子]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|ZəkhařYāh（ゼ˘ッハㇽヤー）、祝いでラッパを吹く人]]
+- [[Zekharyah-le-naviʾ|ZəkhařYāh（ゼ˘ッハㇽヤー）、nāvīʾ（ナーヴィーʾ）]]
+- [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh（ゼ˘ッハㇽヤー）、ʾĂvī（ア˘ヴィー）の父]]
+- [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh（ゼ˘ッハㇽヤー）、Yōḥānān（ヨーʿハーナーン）の父]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|ZəkhařYāh（ゼ˘ッハㇽヤー）、神殿の工事の監督]]
 
 ## どうして分かるのか
 
@@ -87,3 +87,5 @@
 G2197 · Ζαχαρίας
 
 ヘブライ語本文は、彼の名を一度挙げます（*歴代誌下* 24:20）。その名は**nāvīʾ**と同じ名で、辞典の番号は2148です。
+
+Nature : personne

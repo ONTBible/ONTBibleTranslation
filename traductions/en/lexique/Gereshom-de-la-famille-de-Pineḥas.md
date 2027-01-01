@@ -38,3 +38,5 @@ One other person bears it.
 — · גֵּרְשֹׁם
 
 Several people bear this name; the number 1647 belongs to all of them.
+
+Nature : personne

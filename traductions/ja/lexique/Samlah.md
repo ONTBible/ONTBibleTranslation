@@ -30,3 +30,5 @@
 ## Source
 
 8072 · שַׂמְלָה
+
+Nature : personne

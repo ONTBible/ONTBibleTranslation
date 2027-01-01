@@ -10,7 +10,7 @@ Anything flat and wide can be a (*plax* / πλάξ): a plain, the top of a hill,
 
 In the Septuagint, the Greek translation of the Hebrew Bible, the ten uses compared all stand for (*lūaḥ* / לוּחַ | *plax* / πλάξ), the tablet. The best known are “luḥoth *of stone, written by the finger of* **ʾĔlohīm**” (*Exodus* 31:18). The letter to the Hebrews places them in the ark covered with gold: “*the* plakes *of the* **bəřīth**” (*Hebrews* 9:4).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] changes the material. The Corinthians are a letter written “*not on* plaxin *of stone, but on* plaxin *that are* **lév** *of* **bāsāř**” (*2 Corinthians* 3:3). [[Yeḥezqeʾl|Yəḥèzqéʾl]] had announced a **lév** of stone taken away, and a **lév** of **bāsāř** given (*Ezekiel* 36:26).
+[[Shaʾul-de-Tarsos|Shāʾūl]] changes the material. The Corinthians are a letter written “*not on* plaxin *of stone, but on* plaxin *that are* **lév** *of* **bāsāř**” (*2 Corinthians* 3:3). [[Yeḥezqeʾl|YəḥèzqÉʾl]] had announced a **lév** of stone taken away, and a **lév** of **bāsāř** given (*Ezekiel* 36:26).
 
 ## How we know this
 

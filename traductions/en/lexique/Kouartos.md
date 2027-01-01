@@ -28,3 +28,5 @@ Whose brother? Among themselves, those who were attached to [[Yeshuaʿ-de-Natsra
 G2890 · Κούαρτος
 
 This name comes to us only from the Greek of the New Testament: Κούαρτος.
+
+Nature : personne

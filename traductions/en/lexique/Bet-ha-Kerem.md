@@ -15,9 +15,9 @@
 
 ## A fire on the height
 
-[[Yirmeyahu|Yiřməyāhū]] sees an army coming. He cries out to the people of [[Binyamin|Binyāmin]] to flee [[Yerushalayim|Yəřūshālayim]]: “*At [[Teqoaʿ|Təqōaʿ]], sound the horn. On Béth ha-Kèřèm, raise a signal. For misfortune is leaning down from the north*” (*Jeremiah* 6:1). ==So this height could be seen from far away.==
+[[Yirmeyahu|YiřməYāhū]] sees an army coming. He cries out to the people of [[Binyamin|Binyāmin]] to flee [[Yerushalayim|Yəřūshālayim]]: “*At [[Teqoaʿ|Təqōaʿ]], sound the horn. On Béth ha-Kèřèm, raise a signal. For misfortune is leaning down from the north*” (*Jeremiah* 6:1). ==So this height could be seen from far away.==
 
-[[Yerushalayim|Yəřūshālayim]] is taken and razed. More than a century later, its walls are raised again. [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], the **sař**, the chief, of the district of Béth ha-Kāřèm, repairs one of the gates of [[Yerushalayim|Yəřūshālayim]], the Dung Gate. He sets up the doors, the bolts and the bars (*Nehemiah* 3:14).
+[[Yerushalayim|Yəřūshālayim]] is taken and razed. More than a century later, its walls are raised again. [[Malkiyyah-fils-de-Rekhav|MalkiYYāh]], the **sař**, the chief, of the district of Béth ha-Kāřèm, repairs one of the gates of [[Yerushalayim|Yəřūshālayim]], the Dung Gate. He sets up the doors, the bolts and the bars (*Nehemiah* 3:14).
 
 ## Where it is found
 
@@ -33,3 +33,5 @@ Ramat Rahel, a hill south of [[Yerushalayim|Yəřūshālayim]], is often suggest
 ## Source
 
 1021 · בֵּית הַכֶּרֶם
+
+Nature : lieu

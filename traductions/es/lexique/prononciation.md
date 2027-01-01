@@ -114,7 +114,7 @@ Estas piden poco esfuerzo. Es su escritura la que puede engañar.
 - *sh*: la del inglés «she», o la de «¡sh!» para pedir silencio; no la «ch» de «chico». Si eres de Buenos Aires o de Montevideo, quizá sea la que haces en «yo». *Shabbāth* empieza así.
 - *ts*: de un solo golpe, como en «pizza».
 - *w*: el comienzo de «hueso», con los labios redondeados y sin poner una *g* delante. *Dāwid*: *da-WID*.
-- *y*: suave, la «i» de «bien», también al principio de la palabra; no la de «yo» dicho con fuerza. [[Yisraʾel|Yisřāʾél]].
+- *y*: suave, la «i» de «bien», también al principio de la palabra; no la de «yo» dicho con fuerza. [[Yisraʾel|YisřāʾÉl]].
 - *h*: un verdadero soplo, como en el inglés *house*. En español es muda, aquí se oye: *ʾĔlohīm* se dice *ʾe-lo-HIM*, y no «elo-im». Al final de una palabra, casi nunca se oye.
 - *g*: siempre la de «gato», nunca la de «gente». Ante *i* y *é* suena como en «guitarra», sin que se escriba la *u*: **gibbōř**.
 - *s*: siempre la de «sol», también entre dos vocales: **ḥèsèd** no lleva ningún zumbido.

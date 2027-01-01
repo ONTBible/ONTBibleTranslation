@@ -13,11 +13,11 @@
 
 ## Die Stadt der Ziegel
 
-Ein neuer [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] herrscht. Er findet, dass die Söhne von [[Yisraʾel|Yisřāʾél]] zu zahlreich sind. Er setzt Fronaufseher über das Volk, „*um es unter ihren Lasten zu beugen*“. Das Volk baut für ihn zwei Vorratsstädte, Pithom und [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11).
+Ein neuer [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] herrscht. Er findet, dass die Söhne von [[Yisraʾel|YisřāʾÉl]] zu zahlreich sind. Er setzt Fronaufseher über das Volk, „*um es unter ihren Lasten zu beugen*“. Das Volk baut für ihn zwei Vorratsstädte, Pithom und [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11).
 
 Ihr Leben wird bitter: der Mörtel, die Ziegel, die Arbeit auf den Feldern (*Exodus* 1:14).
 
-Aber die Rechnung geht nicht auf. „*Je mehr man es beugte, desto mehr vermehrte es sich*“ (*Exodus* 1:12). ==Die Stadt trägt den Namen eines Gottes von [[Mitsrayim|Mitsřayim]], und gebaut haben sie die Söhne von [[Yisraʾel|Yisřāʾél]].== Danach nennt die Bibel sie nicht mehr.
+Aber die Rechnung geht nicht auf. „*Je mehr man es beugte, desto mehr vermehrte es sich*“ (*Exodus* 1:12). ==Die Stadt trägt den Namen eines Gottes von [[Mitsrayim|Mitsřayim]], und gebaut haben sie die Söhne von [[Yisraʾel|YisřāʾÉl]].== Danach nennt die Bibel sie nicht mehr.
 
 ## Wo sie zu finden ist
 
@@ -37,3 +37,5 @@ Die andere Stadt: [[Raʿamses|Řaʿamsés]]. Der sie bauen lässt: [[Parʿoh-qui
 ## Source
 
 6619 · פִּתֹם
+
+Nature : lieu

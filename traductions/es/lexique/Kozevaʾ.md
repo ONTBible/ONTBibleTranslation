@@ -28,3 +28,5 @@ A menudo se piensa que es el mismo sitio que [[Keziv|Kəzīv]], donde nació [[S
 ## Source
 
 3578 · כֹזֵבָא
+
+Nature : lieu

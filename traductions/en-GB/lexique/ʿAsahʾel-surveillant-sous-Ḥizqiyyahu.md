@@ -1,4 +1,4 @@
-# ʿĂsāhʾél, overseer under Ḥizqiyyāhū
+# ʿĂsāhʾÉl, overseer under ḤizqiYYāhū
 
 ## Pronunciation
 
@@ -11,19 +11,19 @@
 
 ## The **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) means “God has made”.
+(*ʿĂsāhʾÉl* / עֲשָׂהאֵל) means “God has made”.
 
 ## After the runner
 
-The [[ʿAsahʾel|first ʿĂsāhʾél]] in the Bible ran “*like a gazelle*” and died in war, in the time of [[Dawid|Dāwid]] (*2 Samuel* 2:18). This one has a calmer task. He watches over the storerooms of the Temple: the grain, the oil and the wine given by the people. He is the fourth of the ten men placed under [[Konanyahu|Kōnanyāhū]] (*2 Chronicles* 31:13).
+The [[ʿAsahʾel|first ʿĂsāhʾÉl]] in the Bible ran “*like a gazelle*” and died in war, in the time of [[Dawid|Dāwid]] (*2 Samuel* 2:18). This one has a calmer task. He watches over the storerooms of the Temple: the grain, the oil and the wine given by the people. He is the fourth of the ten men placed under [[Konanyahu|KōnanYāhū]] (*2 Chronicles* 31:13).
 
 ## The same name
 
 Three other people bear it.
 
-- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾél, sent by Yəhōshāfāt]]
-- [[ʿAsahʾel|ʿĂsāhʾél, son of Tsəřūyāh]]
-- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél, father of Yōnāthān]]
+- [[ʿAsahʾel-envoye-par-Yehoshafat|ʿĂsāhʾÉl, sent by Yəhōshāfāt]]
+- [[ʿAsahʾel|ʿĂsāhʾÉl, son of Tsəřūyāh]]
+- [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾÉl, father of Yōnāthān]]
 
 ## How we know this
 
@@ -37,3 +37,5 @@ Three other people bear it.
 — · עֲשָׂהאֵל
 
 Several people bear this name; the number 6214 belongs to all of them.
+
+Nature : personne

@@ -14,7 +14,7 @@
 
 ## The fourth
 
-Of Mishmannāh, we know the tribe and the rank: he is “*the fourth*” of the chiefs of [[Gad-fils-de-Yaʿaqov|Gād]] who came to [[Dawid|Dāwid]] (*1 Chronicles* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] is the third, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] the fifth.
+Of Mishmannāh, we know the tribe and the rank: he is “*the fourth*” of the chiefs of [[Gad-fils-de-Yaʿaqov|Gād]] who came to [[Dawid|Dāwid]] (*1 Chronicles* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] is the third, [[Yirmeyah-cinquieme-des-chefs-de-Gad|YiřməYāh]] the fifth.
 
 The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has good pastures, east of the [[Yarden|Yařdén]], and a great many livestock (*Numbers* 32:1). These men left their animals for the desert, where [[Dawid|Dāwid]] is hiding.
 
@@ -27,3 +27,5 @@ The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has good pastures, east of the [[Yard
 ## Source
 
 4925 · מִשְׁמַנָּה
+
+Nature : personne

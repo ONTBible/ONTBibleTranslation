@@ -22,17 +22,17 @@
 
 Un ==pueblo sin pasado==. Ningún libro de la Biblia hebrea lo nombra. Josefo tampoco, él que tuvo el mando en [[Gālīl]] y cuenta allí doscientas cuarenta ciudades y pueblos.
 
-El pueblo ocupa una altura del bajo [[Gālīl]], por encima de la llanura de [[Yizreʿeʾl|Yizřəʿèʾl]], que se extiende a su mediodía.
+El pueblo ocupa una altura del bajo [[Gālīl]], por encima de la llanura de [[Yizreʿeʾl|YizřəʿÈʾl]], que se extiende a su mediodía.
 
-Allí es enviado [[Gavřīʾél]], «a una ciudad de [[Gālīl]] llamada Nātsəřath» (*Lucas* 1:26). De allí baja [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacia el [[Yařdén]] (*Marcos* 1:9), y es el nombre del pueblo el que queda unido al suyo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
+Allí es enviado [[GavřīʾÉl]], «a una ciudad de [[Gālīl]] llamada Nātsəřath» (*Lucas* 1:26). De allí baja [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacia el [[Yařdén]] (*Marcos* 1:9), y es el nombre del pueblo el que queda unido al suyo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
 
 ### El pueblo que lo conoce demasiado
 
-Un día de Shabbat, en la casa de reunión de su pueblo, le tienden el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]], y lee *Isaías* 61. Luego dice que lo escrito se cumple ==hoy==, delante de ellos.
+Un día de Shabbat, en la casa de reunión de su pueblo, le tienden el rollo de [[Yeshaʿyahu|YəshaʿYāhū]], y lee *Isaías* 61. Luego dice que lo escrito se cumple ==hoy==, delante de ellos.
 
 La asamblea lo admira, y luego recuerda de dónde viene: ==«¿no es este el hijo de [[Yosef-epoux-de-Miryam|Yōséf]]?»== Él responde que ningún **nāvīʾ** es bien recibido en su patria. Entonces lo empujan fuera de la ciudad, ==hasta el borde de la altura donde está construida==, para arrojarlo abajo. Él pasa en medio de ellos y se va (*Lucas* 4:16-30).
 
-El desprecio viene también de al lado. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], de [[Qanah-de-Galil|Qānāh]], en la misma región (*Juan* 21:2): «¿de Nātsəřath puede salir algo bueno?» (*Juan* 1:46).
+El desprecio viene también de al lado. [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]], de [[Qanah-de-Galil|Qānāh]], en la misma región (*Juan* 21:2): «¿de Nātsəřath puede salir algo bueno?» (*Juan* 1:46).
 
 ## Un nombre que se vuelve título
 
@@ -62,3 +62,5 @@ G3478 · Ναζαρέτ
 G3478 · Ναζαρά
 
 El nombre solo nos llega por el griego de las Bəsōřōth, que lo escribe Ναζαρέτ, Ναζαρέθ o Ναζαρά según los pasajes. Ningún libro de la Biblia hebrea lo lleva. Sus consonantes hebreas, נצרת, solo están atestiguadas más tarde, en una inscripción de Cesarea (siglos III-IV) que enumera las clases de **kohănīm** — ==sin vocales==. No se puede dar, por tanto, ninguna forma con vocales sin inventarla.
+
+Nature : lieu

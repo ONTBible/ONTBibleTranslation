@@ -32,3 +32,5 @@ Eine weitere Person trägt ihn.
 — · גִּדֵּל
 
 Mehrere Personen tragen diesen Namen; die Nummer 1435 gehört ihnen allen.
+
+Nature : personne

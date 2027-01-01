@@ -1,4 +1,4 @@
-# Mattanyāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人
+# MattanYāh（マッタンヤー）、Zattūʾ（ザットゥーʾ）の一族の人
 
 ## 発音
 
@@ -10,23 +10,23 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Mattanyāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
+(*MattanYāh* / מַתַּנְיָה)（マッタンヤー）は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
 
 ## Zattūʾ（ザットゥーʾ）の三番目
 
-節一つをへだてて、二つの一族にそれぞれMattanyāh（マッタンヤー）がいます。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族は、[[Mattanyah-de-la-famille-de-ʿElam|自分たちのMattanyāh（マッタンヤー）]]を最初に挙げています。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の一族は、この人を三番目に、[[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]]（エㇽ゚ヨーʿエーナィ）と[[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）の後に挙げています（*エズラ記* 10:26-27）。彼もまた、よその国の女性と結婚しました。名を挙げて選ばれた一族の長たちが、第十の月の一日から、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに座って、こうした結婚を調べます（*エズラ記* 10:16）。
+節一つをへだてて、二つの一族にそれぞれMattanyāh（マッタンヤー）がいます。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族は、[[Mattanyah-de-la-famille-de-ʿElam|自分たちのMattanyāh（マッタンヤー）]]を最初に挙げています。[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の一族は、この人を三番目に、[[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）と[[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]]（エㇽ゚ヤーシーヴ）の後に挙げています（*エズラ記* 10:26-27）。彼もまた、よその国の女性と結婚しました。名を挙げて選ばれた一族の長たちが、第十の月の一日から、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに座って、こうした結婚を調べます（*エズラ記* 10:16）。
 
 ## 同じ名の人
 
 ほかに7人がこの名を持っています。
 
-- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Mattanyāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
-- [[Mattanyah-de-la-famille-de-ʿElam|Mattanyāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
-- [[Mattanyah-de-la-seconde-famille-de-Bani|Mattanyāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
-- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
-- [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
-- [[Mattanyah-pere-de-Yeʿiʾel|Mattanyāh（マッタンヤー）、Yəʿīʾél（イェ˘ʿイーエーㇽ゚）の父]]
-- [[Mattanyah-qui-entonne-la-louange|Mattanyāh（マッタンヤー）、賛美を歌い始める人]]
+- [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|MattanYāh（マッタンヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
+- [[Mattanyah-de-la-famille-de-ʿElam|MattanYāh（マッタンヤー）、ʿÉlām（ʿエーラ゚ーㇺ）の一族の人]]
+- [[Mattanyah-de-la-seconde-famille-de-Bani|MattanYāh（マッタンヤー）、Bānī（バーニー）の第二の一族の人]]
+- [[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh（マッタンヤー）、ʿUzzī（ʿウッズィー）の曾祖父]]
+- [[Mattanyah-grand-pere-de-Ḥanan|MattanYāh（マッタンヤー）、Ḥānān（ʿハーナーン）の祖父]]
+- [[Mattanyah-pere-de-Yeʿiʾel|MattanYāh（マッタンヤー）、YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）の父]]
+- [[Mattanyah-qui-entonne-la-louange|MattanYāh（マッタンヤー）、賛美を歌い始める人]]
 
 ## どうして分かるのか
 
@@ -40,3 +40,5 @@
 — · מַתַּנְיָה
 
 この名を持つ人は何人もいます。4983番は、その全員に共通の番号です。
+
+Nature : personne

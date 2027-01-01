@@ -15,7 +15,7 @@
 
 ## Der Neffe, der einen Riesen tötet
 
-Sein Vater [[Shimʿah-fils-de-Yishay|Shimʿāh]] ist ein Bruder von [[Dawid|Dāwid]]. In [[Gat|Gath]] verhöhnt [[L-homme-immense-de-Gat|ein Mann von riesigem Wuchs]] mit sechs Fingern an jeder Hand und sechs Zehen an jedem Fuß [[Yisraʾel|Yisřāʾél]]. Yəhōnāthān ist es, der ihn erschlägt (*2. Samuel* 21:21; *1. Chronik* 20:7).
+Sein Vater [[Shimʿah-fils-de-Yishay|Shimʿāh]] ist ein Bruder von [[Dawid|Dāwid]]. In [[Gat|Gath]] verhöhnt [[L-homme-immense-de-Gat|ein Mann von riesigem Wuchs]] mit sechs Fingern an jeder Hand und sechs Zehen an jedem Fuß [[Yisraʾel|YisřāʾÉl]]. Yəhōnāthān ist es, der ihn erschlägt (*2. Samuel* 21:21; *1. Chronik* 20:7).
 
 Die Szene erinnert an eine andere. Sein Onkel [[Dawid|Dāwid]] hatte, noch ganz jung, auf den Hohn eines anderen Riesen aus [[Gat|Gath]] geantwortet, [[Golyat|Golyāth]].
 
@@ -36,10 +36,10 @@ Der Bruder: [[Yonadav|Yōnādāv]].
 Sechs weitere Personen tragen ihn.
 
 - [[Yehonatan|Yəhōnāthān, Sohn von Shāʾūl]]
-- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von Shəmaʿyāh]]
+- [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān aus der Familie von ShəmaʿYāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, von Yəhōshāfāt gesandt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, Sohn von Géřəshom]]
-- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziyyāhū]]
+- [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān, Sohn von ʿUzziYYāhū]]
 - [[Yehonatan-le-scribe|Yəhōnāthān, der Schreiber]]
 
 ## Woher wir das wissen
@@ -54,3 +54,5 @@ Sechs weitere Personen tragen ihn.
 — · יְהוֹנָתָן
 
 Mehrere Personen tragen diesen Namen; die Nummer 3083 gehört ihnen allen.
+
+Nature : personne

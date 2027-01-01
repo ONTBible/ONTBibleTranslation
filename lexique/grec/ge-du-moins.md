@@ -18,7 +18,7 @@ Un homme va demander du pain à son ami au milieu de la nuit. Celui-ci ne se lè
 
 Il s'accroche volontiers à d'autres petits mots. *Ei de mē ge* veut dire « sinon » : « *sinon, vous n'avez pas de salaire* » (*Matthieu* 6:1). *Ara ge* ouvre une question : « Ara ge *comprends-tu ce que tu lis ?* » (*Actes* 8:30). Avec un autre accent, il tire une conclusion, « ainsi donc » (*Matthieu* 7:20).
 
-*Kai ge* veut dire « et même », « et aussi ». La Septante, la traduction grecque de la Bible hébraïque, a mis *ge* sur (*gam* / גַּם | *ge* / γέ), « aussi », dans 125 emplois comparés sur 130. [[Kefaʾ|Kéfāʾ]] cite ainsi [[Yoʾel|Yōʾél]] : « *Et,* ge, *sur mes serviteurs et sur mes servantes, en ces jours-là, je répandrai de ma* **Řūaḥ** » (*Actes* 2:18). L'hébreu a *wə-gam*, « et aussi » (*Joël* 3:2 (2:29)).
+*Kai ge* veut dire « et même », « et aussi ». La Septante, la traduction grecque de la Bible hébraïque, a mis *ge* sur (*gam* / גַּם | *ge* / γέ), « aussi », dans 125 emplois comparés sur 130. [[Kefaʾ|Kéfāʾ]] cite ainsi [[Yoʾel|YōʾÉl]] : « *Et,* ge, *sur mes serviteurs et sur mes servantes, en ces jours-là, je répandrai de ma* **Řūaḥ** » (*Actes* 2:18). L'hébreu a *wə-gam*, « et aussi » (*Joël* 3:2 (2:29)).
 
 ## D'où nous le savons
 

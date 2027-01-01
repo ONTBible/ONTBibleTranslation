@@ -14,7 +14,7 @@
 
 Falta un hombre entre los Doce, porque [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] el [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] ha muerto. [[Kefaʾ|Kéfāʾ]] propone reemplazarlo. Hace falta alguien que haya seguido a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] desde la **təvīlāh** de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], la inmersión en el agua, hasta el último día.
 
-Dos hombres sirven: Yōséf y [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Hechos de los Apóstoles* 1:23). Oran, y luego echan suertes. La suerte cae sobre el otro. Así que Yōséf lo había visto todo desde el principio. Ningún libro habla de él antes de ese día, ni después.
+Dos hombres sirven: Yōséf y [[Mattityah-choisi-par-le-sort|MattithYāh]] (*Hechos de los Apóstoles* 1:23). Oran, y luego echan suertes. La suerte cae sobre el otro. Así que Yōséf lo había visto todo desde el principio. Ningún libro habla de él antes de ese día, ni después.
 
 ## En griego
 
@@ -31,11 +31,11 @@ Un solo versículo da sus tres nombres (*Hechos de los Apóstoles* 1:23), y el g
 Otras nueve personas lo llevan.
 
 - [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
-- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de Shəvanyāh]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de ShəvanYāh]]
 - [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la segunda familia de Bānī]]
 - [[Yosef-fils-d-ʾAsaf|Yōséf, hijo de ʾĀsāf]]
 - [[Yosef-fils-de-Ionan|Yōséf, hijo de Iōnan]]
-- [[Yosef-fils-de-Mattityah|Yōséf, hijo de Mattithyāh]]
+- [[Yosef-fils-de-Mattityah|Yōséf, hijo de MattithYāh]]
 - [[Yosef-fils-de-Yaʿaqov|Yōséf, hijo de Yaʿăqov]]
 - [[Yosef-pere-de-Yigʾal|Yōséf, padre de Yigʾāl]]
 - [[Yosef-epoux-de-Miryam|Yōséf, esposo de Miřyām]]
@@ -54,3 +54,5 @@ G923 · Βαρσαββᾶς
 G2459 · Ἰοῦστος
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

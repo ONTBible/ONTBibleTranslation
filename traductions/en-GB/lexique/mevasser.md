@@ -25,7 +25,7 @@ The first one shouts: **shālōm**! The second announces the victory. The king a
 
 The boy is dead. ==The same run carried the victory and the grief.== A commander had warned the runner: today, you are not a man of good news, “*for the king's son is dead*” (18:20).
 
-The verb, *bissař*, almost always means ==to announce something good==. Almost. One day, the **məvasséř** arrives at the sanctuary of [[Shiloh]], and he says: [[Yisraʾel|Yisřāʾél]] has fled, your two sons are dead, and the ark of **ʾĔlohīm** is taken (*1 Samuel* 4:17). It is the very same word.
+The verb, *bissař*, almost always means ==to announce something good==. Almost. One day, the **məvasséř** arrives at the sanctuary of [[Shiloh]], and he says: [[Yisraʾel|YisřāʾÉl]] has fled, your two sons are dead, and the ark of **ʾĔlohīm** is taken (*1 Samuel* 4:17). It is the very same word.
 
 ## Feet on the mountains
 

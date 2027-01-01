@@ -12,7 +12,7 @@ Du verfügst über das, was dir gehört: Du ordnest es, du teilst es zu, du verm
 
 In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht darunter ein ganz anderes hebräisches Verb: *kāřath*, „schneiden“, an 61 von 68 verglichenen Stellen. ==Das Hebräische schneidet eine **bəřīth**, das Griechische verfügt sie.==
 
-So zitiert *Hebräer* 8:10 den Vers *Jeremia* 31:33, wo im Hebräischen *kāřath* steht: „*Das ist die* **Bəřīth**, *die ich* diathēsomai *für das Haus von* [[Yisraʾel|Yisřāʾél]]“.
+So zitiert *Hebräer* 8:10 den Vers *Jeremia* 31:33, wo im Hebräischen *kāřath* steht: „*Das ist die* **Bəřīth**, *die ich* diathēsomai *für das Haus von* [[Yisraʾel|YisřāʾÉl]]“.
 
 Ohne *diathēkē* daneben behält das Verb seine weite Bedeutung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu denen, die bei ihm geblieben sind: „*Und ich* diatithemai *für euch eine Königsherrschaft, so wie mein Vater eine für mich verfügt hat*“ (*Lukas* 22:29).
 

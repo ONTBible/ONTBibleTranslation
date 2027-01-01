@@ -15,7 +15,7 @@
 
 In the city where people are settling again, four family leaders of [[Binyamin|Binyāmin]] are named. ʾÉlāh is the third, with his father [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] and his grandfather [[Mikhri|Mikhřī]] (*1 Chronicles* 9:8).
 
-[[ʾElah-fils-de-Baʿshaʾ|A king of Yisřāʾél]] had this name long before him. He reigned two years, and one of his officers killed him while he was drinking (*1 Kings* 16:8-10).
+[[ʾElah-fils-de-Baʿshaʾ|A king of YisřāʾÉl]] had this name long before him. He reigned two years, and one of his officers killed him while he was drinking (*1 Kings* 16:8-10).
 
 ## See also
 
@@ -41,3 +41,5 @@ Four other people bear it.
 — · אֵלָה
 
 Several people bear this name; the number 425 belongs to all of them.
+
+Nature : personne

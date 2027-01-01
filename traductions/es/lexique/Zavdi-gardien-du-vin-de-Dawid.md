@@ -33,3 +33,5 @@ Otras dos personas lo llevan.
 — · זַבְדִּי
 
 Varias personas llevan este nombre; el número 2067 es el de todas ellas.
+
+Nature : personne

@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-Una palabra invoca la desgracia sobre alguien: es la (*katara* / κατάρα), la maldición. En la Septuaginta, la traducción griega de la Biblia hebrea, traduce veintitrés de las veintiocho veces (*qəlālāh* / קְלָלָה | *katara* / κατάρα). *Deuteronomio* 11:26 la pone delante de [[Yisraʾel|Yisřāʾél]], frente a la bendición.
+Una palabra invoca la desgracia sobre alguien: es la (*katara* / κατάρα), la maldición. En la Septuaginta, la traducción griega de la Biblia hebrea, traduce veintitrés de las veintiocho veces (*qəlālāh* / קְלָלָה | *katara* / κατάρα). *Deuteronomio* 11:26 la pone delante de [[Yisraʾel|YisřāʾÉl]], frente a la bendición.
 
 La carta de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] conserva el mismo cara a cara: «*De la misma boca salen bendición y* katara» (*Santiago* 3:10). La carta a los Hebreos lo muestra en un campo. La tierra que bebe la lluvia y alimenta recibe la bendición; la que da espinas está «*cerca de la* kataras» (*Hebreos* 6:8).
 

@@ -13,7 +13,7 @@
 
 ## 自分の行の、終わりから二人目
 
-[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の人のうち八人が、よその国の女性と結婚していました。Binnūy（ビンヌーィ）は七人目で、[[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]]（ベ˘ツァㇽ゚エーㇽ゚）と[[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]]（メ˘ナッシェ）の間にいます（*エズラ記* 10:30）。八節先に、もう一人の[[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]]（ビンヌーィ）が同じ理由で挙げられています（*エズラ記* 10:38）。こうした結婚をすべて調べるために、男たちは決められた日に呼び出されました。彼らは、自分の町の長老や裁く人といっしょに来ました（*エズラ記* 10:14）。
+[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の人のうち八人が、よその国の女性と結婚していました。Binnūy（ビンヌーィ）は七人目で、[[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|BətsalʾÉl]]（ベ˘ツァㇽ゚エーㇽ゚）と[[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]]（メ˘ナッシェ）の間にいます（*エズラ記* 10:30）。八節先に、もう一人の[[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]]（ビンヌーィ）が同じ理由で挙げられています（*エズラ記* 10:38）。こうした結婚をすべて調べるために、男たちは決められた日に呼び出されました。彼らは、自分の町の長老や裁く人といっしょに来ました（*エズラ記* 10:14）。
 
 ## 同じ名の人
 
@@ -21,7 +21,7 @@
 
 - [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy（ビンヌーィ）、Bānī（バーニー）の第二の一族の人]]
 - [[Binnuy-fils-de-Ḥenadad|Binnūy（ビンヌーィ）、Ḥénādād（ʿヘーナーダーㇳ゙）の息子]]
-- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、Nōʿadyāh（ノーʿアㇳ゙ヤー）の父]]
+- [[Binnuy-pere-de-Noʿadyah|Binnūy（ビンヌーィ）、NōʿadYāh（ノーʿアㇳ゙ヤー）の父]]
 
 ## どうして分かるのか
 
@@ -35,3 +35,5 @@
 — · בִּנּוּי
 
 この名を持つ人は何人もいます。1131番は、その全員に共通の番号です。
+
+Nature : personne

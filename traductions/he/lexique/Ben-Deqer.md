@@ -30,3 +30,5 @@
 ## Source
 
 1128 · בֶּן־דֶּקֶר
+
+Nature : personne

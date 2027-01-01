@@ -39,3 +39,5 @@
 ## Source
 
 364 · אֵיל פָּארָן
+
+Nature : lieu

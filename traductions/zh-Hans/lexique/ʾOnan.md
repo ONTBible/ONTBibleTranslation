@@ -41,3 +41,5 @@
 ## Source
 
 209 · אוֹנָן
+
+Nature : personne

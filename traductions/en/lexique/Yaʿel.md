@@ -39,3 +39,5 @@ The story does not say why she did this, when her house was at peace with the en
 ## Source
 
 3278 · יָעֵל
+
+Nature : personne

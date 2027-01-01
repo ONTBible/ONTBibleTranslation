@@ -32,3 +32,5 @@
 ## Source
 
 3454 · יְשִׁישַׁי
+
+Nature : personne

@@ -18,7 +18,7 @@ Sirve también para distinguir a la gente de quienes la dirigen. Unos jefes quie
 
 En la Septuaginta, la traducción griega de la Biblia hebrea, *laos* traduce casi siempre (*ʿam* / עַם | *laos* / λαός), el pueblo: 1495 de las 1548 veces. **Gōy** solo se vuelve *laos* doce veces. El griego tiene, pues, dos cajones: *laos* para *ʿam*, *ethnos* para **gōy**.
 
-El uso cargó la diferencia. El *laos* es de ordinario [[Yisraʾel|Yisřāʾél]]; los *ethnē* son los demás. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], con el niño en brazos, habla de una luz «*para el desvelamiento de los* **gōyim**, *y* **kāvōd** *de tu* laou [[Yisraʾel|Yisřāʾél]]» (*Lucas* 2:32). La frontera sigue siendo flexible: el versículo de antes dice «*todos los* laōn», en plural (*Lucas* 2:31).
+El uso cargó la diferencia. El *laos* es de ordinario [[Yisraʾel|YisřāʾÉl]]; los *ethnē* son los demás. [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], con el niño en brazos, habla de una luz «*para el desvelamiento de los* **gōyim**, *y* **kāvōd** *de tu* laou [[Yisraʾel|YisřāʾÉl]]» (*Lucas* 2:32). La frontera sigue siendo flexible: el versículo de antes dice «*todos los* laōn», en plural (*Lucas* 2:31).
 
 ### «Mi pueblo»
 

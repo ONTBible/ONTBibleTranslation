@@ -15,15 +15,15 @@
 
 Yishbaḥ（イィㇱバʿㇵ）は「[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱテ˘モァʿ）*の父*」です（*歴代誌上* 4:17）。[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱテ˘モァʿ）は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の山地の町です。ですから彼は、この町を開いた人か、町の人々の先祖です。町は後に、祭壇に仕える**kohănīm**（コハ˘ニーㇺ）に与えられました（*ヨシュア記* 21:14）。[[Dawid|Dāwid]]（ダーウィㇳ゙）は、戦利品の一部をそこへ送りました（*サムエル記上* 30:28）。
 
-節は「*彼女は身ごもった*」と言いますが、母の名を挙げていません。おそらく、次の節が名を挙げる[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）の娘、[[Bityah|Bithyāh]]（ビㇲ゚ヤー）でしょう。
+節は「*彼女は身ごもった*」と言いますが、母の名を挙げていません。おそらく、次の節が名を挙げる[[Parʿoh-pere-de-Bityah|Pařʿoh]]（パㇽʿオ）の娘、[[Bityah|BithYāh]]（ビㇲ゚ヤー）でしょう。
 
 ## あわせて読む
 
-両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|Bithyāh]]（ビㇲ゚ヤー）。
+両親：父[[Mered|Mèřèd]]（メレㇳ゙）、母[[Bityah|BithYāh]]（ビㇲ゚ヤー）。
 
-兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|Yəqūthīʾél]]（イェ˘ʿクース゚ィーエーㇽ゚）。
+兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]（ミㇽヤーㇺ）、[[Shammay-fils-de-Mered|Shammay]]（シャㇺマィ）、[[Yered-pere-de-Gedor|Yèřèd]]（イェレㇳ゙）、[[Ḥever-pere-de-Sokho|Ḥèvèř]]（ʿヘヴェㇽ）、[[Yequtiʾel|YəqūthīʾÉl]]（イェ˘ʿクース゚ィーエーㇽ゚）。
 
-この人の**ʾishshāh**（イッシャー）：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]（ホーディッヤー）。
+この人の**ʾishshāh**（イッシャー）：[[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]]（ホーディッヤー）。
 
 息子：[[Garmi|Gařmī]]（ガㇽミー）。
 
@@ -36,3 +36,5 @@ Yishbaḥ（イィㇱバʿㇵ）は「[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]（エㇱ�
 ## Source
 
 3431 · יִשְׁבַּח
+
+Nature : personne

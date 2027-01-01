@@ -26,7 +26,7 @@ La pequeña ciudad de as-Samuʿ, a unos doce kilómetros al mediodía de [[Ḥev
 
 ## Ver también
 
-Aquel al que llaman su padre: [[Yishbaḥ|Yishbāḥ]]. Aquella cuya familia está unida a la ciudad: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+Aquel al que llaman su padre: [[Yishbaḥ|Yishbāḥ]]. Aquella cuya familia está unida a la ciudad: [[Hodiyyah-sœur-de-Naḥam|HōdiYYāh]].
 
 ## Cómo lo sabemos
 
@@ -37,3 +37,5 @@ Aquel al que llaman su padre: [[Yishbaḥ|Yishbāḥ]]. Aquella cuya familia est
 ## Source
 
 851 · אֶשְׁתְּמֹעַ
+
+Nature : lieu

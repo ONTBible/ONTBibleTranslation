@@ -42,3 +42,5 @@ An archer who bears the same name: [[Berakhah-archer-de-Binyamin|Bəřākhāh]].
 1294 · בְּרָכָה
 
 The number 1294 also serves for [[Berakhah-archer-de-Binyamin|the archer]].
+
+Nature : lieu

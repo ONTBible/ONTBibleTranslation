@@ -27,10 +27,10 @@
 
 - [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān（ʿハーナーン）、神殿のしもべたちの先祖]]
 - [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān（ʿハーナーン）、Qayyāfāʾ（ʿカッヤーファーʾ）のしゅうと]]
-- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、Pəlatyāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
+- [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān（ʿハーナーン）、PəlatYāh（ペ˘ラ゚ㇳヤー）の次に挙げられる長]]
 - [[Ḥanan-fils-d-ʾAtsel|Ḥānān（ʿハーナーン）、ʾĀtsél（アーツェーㇽ゚）の息子]]
 - [[Ḥanan-fils-de-Shashaq|Ḥānān（ʿハーナーン）、Shāshāq（シャーシャーʿㇰ）の息子]]
-- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、Yigdalyāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
+- [[Ḥanan-fils-de-Yigdalyahu|Ḥānān（ʿハーナーン）、YigdalYāhū（イィㇰ゙ダㇽ゚ヤーフー）の息子]]
 - [[Ḥanan-fils-de-Zakkur|Ḥānān（ʿハーナーン）、Zakkūř（ザックーㇽ）の息子]]
 - [[Ḥanan-qui-explique-la-torah|Ḥānān（ʿハーナーン）、tōřāh（トーラー）を説き明かす人]]
 - [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān（ʿハーナーン）、ʿĀnān（ʿアーナーン）の前に署名する人]]
@@ -46,3 +46,5 @@
 — · חָנָן
 
 この名を持つ人は何人もいます。2605番は、その全員に共通の番号です。
+
+Nature : personne

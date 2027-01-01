@@ -16,7 +16,7 @@
 
 ## La niña con nombre de rechazo
 
-Es el segundo descendiente de [[Gomer-fille-de-Divlayim|Gomèř]] y la única hija. **YHWH** da la razón de su nombre: «*No tendré más compasión de la casa de [[Yisraʾel|Yisřāʾél]]*» (*Oseas* 1:6). Lo que sigue nos enseña que fue amamantada hasta el final, antes del nacimiento de su hermano pequeño (*Oseas* 1:8).
+Es el segundo descendiente de [[Gomer-fille-de-Divlayim|Gomèř]] y la única hija. **YHWH** da la razón de su nombre: «*No tendré más compasión de la casa de [[Yisraʾel|YisřāʾÉl]]*» (*Oseas* 1:6). Lo que sigue nos enseña que fue amamantada hasta el final, antes del nacimiento de su hermano pequeño (*Oseas* 1:8).
 
 El nombre no se queda tal cual. En el capítulo siguiente, hay que decir a las hermanas: «*Řuḥāmāh*», aquella de quien se tiene compasión (*Oseas* 2:3, es decir, 2:1 en muchas Biblias en español). ==El «no» ha caído.==
 
@@ -24,7 +24,7 @@ El nombre no se queda tal cual. En el capítulo siguiente, hay que decir a las h
 
 Sus padres: [[Hosheaʿ|Hōshéaʿ]], su padre, y [[Gomer-fille-de-Divlayim|Gomèř]], su madre.
 
-Sus hermanos: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] y [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
+Sus hermanos: [[Yizreʿeʾl-fils-de-Hosheaʿ|YizřəʿÈʾl]] y [[Loʾ-ʿAmmi|Loʾ ʿAmmī]].
 
 ## Cómo lo sabemos
 
@@ -34,3 +34,5 @@ Sus hermanos: [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] y [[Loʾ-ʿAmmi|Lo
 ## Source
 
 3819 · לֹא רֻחָמָה
+
+Nature : personne

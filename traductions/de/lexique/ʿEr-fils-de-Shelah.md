@@ -44,3 +44,5 @@ Zwei weitere Personen tragen ihn.
 — · עֵר
 
 Mehrere Personen tragen diesen Namen; die Nummer 6147 gehört ihnen allen.
+
+Nature : personne

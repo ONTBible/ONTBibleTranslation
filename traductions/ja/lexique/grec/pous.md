@@ -19,7 +19,7 @@
 
 願いごとをする人は、相手の足もとに身を投げます。会堂の長[[Yaʾir-chef-de-synagogue|Yāʾīř]]（ヤーイーㇽ）は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）を見ると「*その* podes *のもとにひれ伏す*」（*マルコ福音書* 5:22）。
 
-学ぶ人は、足もとに座ります。[[Miryam-de-Beit-Anyah|Miřyām]]（ミㇽヤーㇺ）は「[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）*の* podes *のもとに座り、その言葉を聞いていた*」（*ルカ福音書* 10:39）。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で「[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]]（ガㇺリ゚ーエーㇽ゚）*の* podes *のもとで*」育てられたと言います（*使徒言行録* 22:3）。
+学ぶ人は、足もとに座ります。[[Miryam-de-Beit-Anyah|Miřyām]]（ミㇽヤーㇺ）は「[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）*の* podes *のもとに座り、その言葉を聞いていた*」（*ルカ福音書* 10:39）。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で「[[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]（ガㇺリ゚ーエーㇽ゚）*の* podes *のもとで*」育てられたと言います（*使徒言行録* 22:3）。
 
 ある食事の席で、動きが逆になります。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）がたらいに水を入れ、「*弟子たちの* podes *を洗い*」始めるのです（*ヨハネ福音書* 13:5）。
 

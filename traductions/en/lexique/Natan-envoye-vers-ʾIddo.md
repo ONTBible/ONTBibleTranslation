@@ -13,7 +13,7 @@
 
 ## Going to find those who are missing
 
-On the bank of the river [[ʾAhawaʾ|ʾAhăwāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] notices that no man of [[Lewi|Léwī]] is on the journey. Yet some are needed to serve in the sanctuary of [[Yerushalayim|Yəřūshālayim]]. He chooses eleven messengers. Nāthān is the seventh, between an [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] and [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Ezra* 8:16).
+On the bank of the river [[ʾAhawaʾ|ʾAhăwāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] notices that no man of [[Lewi|Léwī]] is on the journey. Yet some are needed to serve in the sanctuary of [[Yerushalayim|Yəřūshālayim]]. He chooses eleven messengers. Nāthān is the seventh, between an [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] and [[Zekharyah-envoye-vers-ʾIddo|ZəkhařYāh]] (*Ezra* 8:16).
 
 The best-known [[Natan-le-naviʾ|Nāthān]] in the Bible lived long before him: he is the **nāvīʾ** who spoke to [[Dawid|Dāwid]].
 
@@ -39,3 +39,5 @@ Five other people bear it.
 — · נָתָן
 
 Several people bear this name; the number 5416 belongs to all of them.
+
+Nature : personne

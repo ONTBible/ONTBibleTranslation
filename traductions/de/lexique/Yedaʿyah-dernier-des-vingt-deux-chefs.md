@@ -1,4 +1,4 @@
-# Yədaʿyāh, das letzte der zweiundzwanzig Oberhäupter
+# YədaʿYāh, das letzte der zweiundzwanzig Oberhäupter
 
 ## Aussprache
 
@@ -10,21 +10,21 @@
 
 ## Der **Shém**
 
-(*Yədaʿyāh* / יְדַעְיָה) kommt von *yādaʿ*, kennen. Es bedeutet „Yāh hat gekannt“. *Yāh* ist eine Kurzform von **YHWH**.
+(*YədaʿYāh* / יְדַעְיָה) kommt von *yādaʿ*, kennen. Es bedeutet „Yāh hat gekannt“. *Yāh* ist eine Kurzform von **YHWH**.
 
-## Der zweite Yədaʿyāh
+## Der zweite YədaʿYāh
 
-Zweiundzwanzig Oberhäupter der **kohănīm** sind mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurückgekehrt. Die Liste enthält zwei Yədaʿyāh. Der [[Yedaʿyah-fils-de-Yoyariv|erste]] folgt auf [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemia* 12:6). Dieser hier schließt die Liste, einen Vers weiter unten (*Nehemia* 12:7).
+Zweiundzwanzig Oberhäupter der **kohănīm** sind mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurückgekehrt. Die Liste enthält zwei YədaʿYāh. Der [[Yedaʿyah-fils-de-Yoyariv|erste]] folgt auf [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemia* 12:6). Dieser hier schließt die Liste, einen Vers weiter unten (*Nehemia* 12:7).
 
-Das ist kein Abschreibfehler, denn auch die Liste der nächsten Generation zählt zwei. Auf den ersten folgt [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] und auf den zweiten [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemia* 12:19 und 21).
+Das ist kein Abschreibfehler, denn auch die Liste der nächsten Generation zählt zwei. Auf den ersten folgt [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] und auf den zweiten [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl]] (*Nehemia* 12:19 und 21).
 
 ## Derselbe Name
 
 Drei weitere Personen tragen ihn.
 
-- [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh, Sohn von Yōyāřīv]]
-- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh, kohén der zweiten Dienstabteilung]]
-- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh, der für die Kronen gibt]]
+- [[Yedaʿyah-fils-de-Yoyariv|YədaʿYāh, Sohn von Yōyāřīv]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|YədaʿYāh, kohén der zweiten Dienstabteilung]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|YədaʿYāh, der für die Kronen gibt]]
 
 ## Woher wir das wissen
 
@@ -38,3 +38,5 @@ Drei weitere Personen tragen ihn.
 — · יְדַעְיָה
 
 Mehrere Personen tragen diesen Namen; die Nummer 3048 gehört ihnen allen.
+
+Nature : personne

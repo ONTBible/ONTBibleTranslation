@@ -26,3 +26,5 @@
 ## Source
 
 8223 · שָׁפָם
+
+Nature : personne

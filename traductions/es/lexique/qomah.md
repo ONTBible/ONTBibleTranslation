@@ -25,7 +25,7 @@ Y la tiene una mujer. Un hombre mira a la que ama: «*tu **qōmāh** se parece a
 
 ## El más alto de la familia
 
-[[Shemuʾel|Shəmūʾél]] llega a casa de [[Yishai|Yishay]]. Ahí tiene que encontrar a un rey. Entra el hijo mayor, y [[Shemuʾel|Shəmūʾél]] piensa: es él. **YHWH** lo detiene.
+[[Shemuʾel|ShəmūʾÉl]] llega a casa de [[Yishai|Yishay]]. Ahí tiene que encontrar a un rey. Entra el hijo mayor, y [[Shemuʾel|ShəmūʾÉl]] piensa: es él. **YHWH** lo detiene.
 
 > «*No mires su apariencia, ni la altura de su **qōmāh**, porque lo he rechazado. […] El **ʾādām** ve lo que aparece a los ojos, y **YHWH** ve hasta el **lévāv**.*»
 
@@ -35,9 +35,9 @@ El libro emplea la palabra una segunda vez, y es justamente para él. [[Shaʾul-
 
 ## **qōmāh** y **govah**
 
-El hebreo tiene otra palabra para la altura, **govah**. Las dos se encuentran a menudo, y a veces sirven para lo mismo. [[Golyat|Golyāth]] tiene un **govah** de seis codos y un palmo (*1 Samuel* 17:4). El versículo de [[Shemuʾel|Shəmūʾél]] dice incluso, palabra por palabra, «*lo alto de su **qōmāh***».
+El hebreo tiene otra palabra para la altura, **govah**. Las dos se encuentran a menudo, y a veces sirven para lo mismo. [[Golyat|Golyāth]] tiene un **govah** de seis codos y un palmo (*1 Samuel* 17:4). El versículo de [[Shemuʾel|ShəmūʾÉl]] dice incluso, palabra por palabra, «*lo alto de su **qōmāh***».
 
-La diferencia se ve por dentro. ==**Govah** puede subir hasta el **lév**==: «[[Ḥizqiyyahu|Yəḥizqiyyāhū]] *se rebajó, del **govah** de su **lév***» (*2 Crónicas* 32:26). Entonces dice el orgullo. El español hizo un camino parecido: de *alto* sacó *altivo*, que se dice de un hombre, y también de una torre.
+La diferencia se ve por dentro. ==**Govah** puede subir hasta el **lév**==: «[[Ḥizqiyyahu|YəḥizqiYYāhū]] *se rebajó, del **govah** de su **lév***» (*2 Crónicas* 32:26). Entonces dice el orgullo. El español hizo un camino parecido: de *alto* sacó *altivo*, que se dice de un hombre, y también de una torre.
 
 La **qōmāh** no sube ahí. En español hablamos de *estatura moral*; la **qōmāh** se queda en lo que se puede medir. Hasta en el gran cedro que van a talar, el reproche no está en **qōmāh**, sino en el verbo, *gāvah*, elevarse: «*te elevaste en **qōmāh***» (*Ezequiel* 31:10).
 

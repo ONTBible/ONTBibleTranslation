@@ -18,7 +18,7 @@ Zīzāʾ ist das dritte Kind von [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2.
 
 Die Eltern: [[Reḥavʿam|Řəḥavʿām]], der Vater, und [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], die Mutter.
 
-Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
+Die Geschwister: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviYYāh]], [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]], [[Shemaryah-fils-de-Reḥavʿam|ShəmařYāh]], [[Zaham|Zāham]], [[ʿAttay-fils-de-Reḥavʿam|ʿAttay]] und [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]].
 
 ## Derselbe Name
 
@@ -38,3 +38,5 @@ Eine weitere Person trägt ihn.
 — · זִיזָא
 
 Mehrere Personen tragen diesen Namen; die Nummer 2124 gehört ihnen allen.
+
+Nature : personne

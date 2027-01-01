@@ -25,3 +25,5 @@
 ## Source
 
 3752 · כַּרְכַּס
+
+Nature : personne

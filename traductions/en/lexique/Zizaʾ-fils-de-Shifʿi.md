@@ -14,7 +14,7 @@
 
 Zīzāʾ is the last of the thirteen leaders of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is also the one the text introduces with the most care: behind his name we read those of five ancestors (*1 Chronicles* 4:37).
 
-In the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], these thirteen men lead their clans toward the entrance of [[Gedor-ville-de-Yehudah|Gədoř]]. There they find rich grass, defeat the inhabitants and stay on the spot (*1 Chronicles* 4:39-41).
+In the time of the **mèlèkh** [[Ḥizqiyyahu|ḤizqiYYāhū]], these thirteen men lead their clans toward the entrance of [[Gedor-ville-de-Yehudah|Gədoř]]. There they find rich grass, defeat the inhabitants and stay on the spot (*1 Chronicles* 4:39-41).
 
 ## See also
 
@@ -38,3 +38,5 @@ One other person bears it.
 — · זִיזָא
 
 Several people bear this name; the number 2124 belongs to all of them.
+
+Nature : personne

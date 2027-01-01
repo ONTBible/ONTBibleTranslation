@@ -24,3 +24,5 @@ Dans la longue suite de saluts qui ferme la lettre à [[Rome|Rōmē]], Amplias a
 G291 · Ἀμπλιᾶτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀμπλίας.
+
+Nature : personne

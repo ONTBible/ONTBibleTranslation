@@ -14,7 +14,7 @@ El verbo es transparente: (*zōopoieō* / ζῳοποιέω), de *zōos*, «vivo
 
 ### Quién puede hacerlo
 
-Un rey de [[Yisraʾel|Yisřāʾél]] recibe una carta que le pide sanar a [[Naʿaman|Naʿămān]]. Se rasga la ropa: «*¿Soy yo* **ʾĔlohīm**, *para hacer morir y para hacer vivir?*» (*2 Reyes* 5:7). El hebreo tiene una forma del verbo *ḥāyāh*, «vivir», que basta para decir «hacer vivir». La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *zōopoieō*.
+Un rey de [[Yisraʾel|YisřāʾÉl]] recibe una carta que le pide sanar a [[Naʿaman|Naʿămān]]. Se rasga la ropa: «*¿Soy yo* **ʾĔlohīm**, *para hacer morir y para hacer vivir?*» (*2 Reyes* 5:7). El hebreo tiene una forma del verbo *ḥāyāh*, «vivir», que basta para decir «hacer vivir». La Septuaginta, la traducción griega de la Biblia hebrea, pone ahí *zōopoieō*.
 
 La pregunta del rey ilumina una frase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*como el padre levanta a los muertos y* zōopoiei, *así también el hijo* zōopoiei *a los que quiere*» (*Juan* 5:21).
 

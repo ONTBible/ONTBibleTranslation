@@ -61,3 +61,5 @@ Eleven other people bear it.
 G4826 · Συμεών
 
 The Hebrew given here is the name that stands behind it.
+
+Nature : personne

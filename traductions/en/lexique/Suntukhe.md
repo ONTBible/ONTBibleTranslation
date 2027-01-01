@@ -28,3 +28,5 @@ He also says why they matter: “*They fought alongside me for the announcement*
 G4941 · Συντύχη
 
 This name comes to us only from the Greek of the New Testament: Συντύχη.
+
+Nature : personne

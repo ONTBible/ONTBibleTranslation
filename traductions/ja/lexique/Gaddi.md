@@ -28,3 +28,5 @@
 ## Source
 
 1426 · גַּדִּי
+
+Nature : personne

@@ -13,7 +13,7 @@
 
 ## Two campaigns
 
-Under the **mèlèkh** [[Sargon-melekh-d-ʾAshshur|Sařgōn]], a Tařtān attacks the city of [[ʾAshdod|ʾAshdōd]] and takes it. That year, [[Yeshaʿyahu|Yəshaʿyāhū]] receives the order to walk without clothes or sandals (*Isaiah* 20:1-2).
+Under the **mèlèkh** [[Sargon-melekh-d-ʾAshshur|Sařgōn]], a Tařtān attacks the city of [[ʾAshdod|ʾAshdōd]] and takes it. That year, [[Yeshaʿyahu|YəshaʿYāhū]] receives the order to walk without clothes or sandals (*Isaiah* 20:1-2).
 
 Under [[Sanḥeriv|Sanḥéřīv]], a Tařtān arrives before [[Yerushalayim|Yəřūshālayim]] with a large army. He is the first of the three envoys, but he lets [[Ravshaqeh|Řavshāqéh]] speak (*2 Kings* 18:17). Since it is a title, these may be two men. The text does not say.
 
@@ -26,3 +26,5 @@ Under [[Sanḥeriv|Sanḥéřīv]], a Tařtān arrives before [[Yerushalayim|Yə
 ## Source
 
 8661 · תַּרְתָּן
+
+Nature : personne

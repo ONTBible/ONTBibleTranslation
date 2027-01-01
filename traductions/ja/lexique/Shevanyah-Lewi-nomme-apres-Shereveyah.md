@@ -1,4 +1,4 @@
-# Shəvanyāh（シェ˘ヴァンヤー）、Shéřévəyāh（シェーレーヴェ˘ヤー）の次に挙げられるLéwī（レ゚ーウィー）
+# ShəvanYāh（シェ˘ヴァンヤー）、ShéřévəYāh（シェーレーヴェ˘ヤー）の次に挙げられるLéwī（レ゚ーウィー）
 
 ## 発音
 
@@ -12,20 +12,20 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Shəvanyāh* / שְׁבַנְיָה)（シェ˘ヴァンヤー）。この名の意味は、はっきりとは分かっていません。終わりのYāhは**YHWH**の短い形です。
+(*ShəvanYāh* / שְׁבַנְיָה)（シェ˘ヴァンヤー）。この名の意味は、はっきりとは分かっていません。終わりのYāhは**YHWH**の短い形です。
 
 ## 同じ名の三人目
 
-民の誓約には、Shəvanyāh（シェ˘ヴァンヤー）という名が三度書かれています。[[Shevanyah-kohen-chef-de-famille|一人目]]は**kohén**（コヘーン）です（*ネヘミヤ記* 10:5 (10:4)）。[[Shevanyah-Lewi-sur-les-marches|二人目]]は[[Lewi|Léwī]]（レ゚ーウィー）の人で、断食の日に、すでに段の上に出てきた人です（*ネヘミヤ記* 10:11 (10:10)）。
+民の誓約には、ShəvanYāh（シェ˘ヴァンヤー）という名が三度書かれています。[[Shevanyah-kohen-chef-de-famille|一人目]]は**kohén**（コヘーン）です（*ネヘミヤ記* 10:5 (10:4)）。[[Shevanyah-Lewi-sur-les-marches|二人目]]は[[Lewi|Léwī]]（レ゚ーウィー）の人で、断食の日に、すでに段の上に出てきた人です（*ネヘミヤ記* 10:11 (10:10)）。
 
-こちらのShəvanyāh（シェ˘ヴァンヤー）は二節先、[[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（ザックーㇽ）と[[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]（シェーレーヴェ˘ヤー）の後に来ます。やはり[[Lewi|Léwī]]（レ゚ーウィー）の人で、十七人の十四番目です（*ネヘミヤ記* 10:13 (10:12)）。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の二人を見分けるための父の名は、記されていません。最後のShəvanyāh（シェ˘ヴァンヤー）は、この一行でしか知られていません。
+こちらのShəvanyāh（シェ˘ヴァンヤー）は二節先、[[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（ザックーㇽ）と[[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]（シェーレーヴェ˘ヤー）の後に来ます。やはり[[Lewi|Léwī]]（レ゚ーウィー）の人で、十七人の十四番目です（*ネヘミヤ記* 10:13 (10:12)）。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の二人を見分けるための父の名は、記されていません。最後のShəvanyāh（シェ˘ヴァンヤー）は、この一行でしか知られていません。
 
 ## 同じ名の人
 
 ほかに2人がこの名を持っています。
 
-- [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh（シェ˘ヴァンヤー）、階段の上のLéwī（レ゚ーウィー）]]
-- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh（シェ˘ヴァンヤー）、一族の長であるkohén（コヘーン）]]
+- [[Shevanyah-Lewi-sur-les-marches|ShəvanYāh（シェ˘ヴァンヤー）、階段の上のLéwī（レ゚ーウィー）]]
+- [[Shevanyah-kohen-chef-de-famille|ShəvanYāh（シェ˘ヴァンヤー）、一族の長であるkohén（コヘーン）]]
 
 ## どうして分かるのか
 
@@ -39,3 +39,5 @@
 — · שְׁבַנְיָה
 
 この名を持つ人は何人もいます。7645番は、その全員に共通の番号です。
+
+Nature : personne

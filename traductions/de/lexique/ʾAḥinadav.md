@@ -30,3 +30,5 @@ Das Haus: [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], der Vater.
 ## Source
 
 292 · אֲחִינָדָב
+
+Nature : personne

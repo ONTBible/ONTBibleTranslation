@@ -36,3 +36,5 @@ Deux autres personnes le portent.
 — · אֲחִימֶלֶךְ
 
 Plusieurs personnes portent ce nom ; le numéro 288 est le leur à toutes.
+
+Nature : personne

@@ -31,3 +31,5 @@
 ## Source
 
 1051 · בֵּית רָפָא
+
+Nature : peuple · lieu

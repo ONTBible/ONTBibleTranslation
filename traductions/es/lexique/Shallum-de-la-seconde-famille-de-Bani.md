@@ -15,7 +15,7 @@
 
 ## Un portero y él
 
-Dos Shallūm son anotados por haberse casado con extranjeras. [[Shallum-portier-marie-à-une-etrangere|Uno]] guarda las puertas del Templo (*Esdras* 10:24). El otro es este, vigésimo quinto de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). El nombre es uno de los más corrientes de la Biblia: trece hombres lo llevan, entre ellos [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], un rey que solo reinó un mes (*2 Reyes* 15:13).
+Dos Shallūm son anotados por haberse casado con extranjeras. [[Shallum-portier-marie-à-une-etrangere|Uno]] guarda las puertas del Templo (*Esdras* 10:24). El otro es este, vigésimo quinto de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). El nombre es uno de los más corrientes de la Biblia: trece hombres lo llevan, entre ellos [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de [[Yisraʾel|YisřāʾÉl]], un rey que solo reinó un mes (*2 Reyes* 15:13).
 
 ## El mismo nombre
 
@@ -23,15 +23,15 @@ Otras doce personas lo llevan.
 
 - [[Shallum-fils-de-Shaʾul|Shallum, hijo de Shāʾūl]]
 - [[Shallum-fils-de-Tiqwah|Shallum, hijo de Tiqwāh]]
-- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de Yiřməyāhū]]
+- [[Shallum-oncle-de-Yirmeyahu|Shallum, tío de YiřməYāhū]]
 - [[Shallum-portier-marie-à-une-etrangere|Shallum, portero casado con una extranjera]]
-- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de Maʿăséyāhū]]
-- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de Yəḥizqiyyāhū]]
+- [[Shallum-pere-de-Maʿaseyahu|Shallum, padre de MaʿăséYāhū]]
+- [[Shallum-pere-de-Yeḥizqiyyahu|Shallum, padre de YəḥizqiYYāhū]]
 - [[Shallum-fils-de-Halloḥesh|Shallūm, hijo de Hallōḥésh]]
 - [[Shallum-fils-de-Qoreʾ|Shallūm, hijo de Qōřéʾ]]
 - [[Shallum-fils-de-Sismay|Shallūm, hijo de Sismay]]
 - [[Shallum-fils-de-Tsadoq|Shallūm, hijo de Tsādōq]]
-- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de Yoʾshiyyāhū]]
+- [[Shallum-fils-de-Yoʾshiyyahu|Shallūm, hijo de YoʾshiYYāhū]]
 - [[Shallum-fils-de-Yavesh|Shallūm, hijo de Yāvésh]]
 
 ## Cómo lo sabemos
@@ -45,3 +45,5 @@ Otras doce personas lo llevan.
 — · שַׁלּוּם
 
 Varias personas llevan este nombre; el número 7967 es el de todas ellas.
+
+Nature : personne

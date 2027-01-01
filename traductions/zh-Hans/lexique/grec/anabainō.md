@@ -26,7 +26,7 @@
 
 ### 上去和下来
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）曾在梦里看见 **malʾākhīm**（玛勒阿¯辉¯姆）上去下来（*创世记* 28:12）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）在 [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]（讷撒恩埃勒）面前，又用了这两个动词，先后顺序也一样（*约翰福音* 1:51）。
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）曾在梦里看见 **malʾākhīm**（玛勒阿¯辉¯姆）上去下来（*创世记* 28:12）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）在 [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl]]（讷撒恩埃勒）面前，又用了这两个动词，先后顺序也一样（*约翰福音* 1:51）。
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]（约¯海¯纳¯恩）从头到尾让这两个词连在一起：没有人上过 **shāmayim**（沙¯玛易姆），只有从那里下来的那一位（*约翰福音* 3:13）。那天早晨，[[Miryam-de-Migdal|Migdāl（米格达¯勒）的 Miřyām（米尔雅¯姆）]] 又见到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂），他对她说：“*我* 上去，*到我父亲、也是你们父亲那里*”（*约翰福音* 20:17）。
 

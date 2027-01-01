@@ -1,4 +1,4 @@
-# Shəmaʿyāhū, Vater von ʾŪřiyyāhū
+# ShəmaʿYāhū, Vater von ʾŪřiYYāhū
 
 ## Aussprache
 
@@ -12,26 +12,26 @@
 
 ## Der **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“. *Yāhū* ist eine Kurzform von **YHWH**.
+(*ShəmaʿYāhū* / שְׁמַעְיָהוּ) bedeutet „Yāhū hat gehört“. *Yāhū* ist eine Kurzform von **YHWH**.
 
 ## Der Vater eines getöteten Mannes
 
-Shəmaʿyāhū ist der Vater von [[ʾUriyyahu|ʾŪřiyyāhū]], der im Namen von **YHWH** gegen [[Yerushalayim|Yəřūshālayim]] sprach. Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] ließ ihn mit dem Schwert töten.
+ShəmaʿYāhū ist der Vater von [[ʾUriyyahu|ʾŪřiYYāhū]], der im Namen von **YHWH** gegen [[Yerushalayim|Yəřūshālayim]] sprach. Der **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] ließ ihn mit dem Schwert töten.
 
 Die Familie kam aus [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], „der Stadt der Wälder“ (*Jeremia* 26:20). Dort war die Lade von **YHWH** lange geblieben, bevor [[Dawid|Dāwid]] sie nach [[Yerushalayim|Yəřūshālayim]] hinaufbringen ließ. Der Text sagt nichts weiter über den Vater.
 
 ## Siehe auch
 
-Der Sohn: [[ʾUriyyahu|ʾŪřiyyāhū]].
+Der Sohn: [[ʾUriyyahu|ʾŪřiYYāhū]].
 
 ## Derselbe Name
 
 Vier weitere Personen tragen ihn.
 
-- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū, Léwī, von Yəhōshāfāt gesandt]]
-- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|Shəmaʿyāhū, Verteiler in den Städten der kohănīm]]
-- [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū, Bruder von Kōnanyāhū]]
-- [[Shemaʿyahu-pere-de-Delayahu|Shəmaʿyāhū, Vater von Dəlāyāhū]]
+- [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|ShəmaʿYāhū, Léwī, von Yəhōshāfāt gesandt]]
+- [[Shemaʿyahu-distributeur-dans-les-villes-des-kohanim|ShəmaʿYāhū, Verteiler in den Städten der kohănīm]]
+- [[Shemaʿyahu-frere-de-Konanyahu|ShəmaʿYāhū, Bruder von KōnanYāhū]]
+- [[Shemaʿyahu-pere-de-Delayahu|ShəmaʿYāhū, Vater von DəlāYāhū]]
 
 ## Woher wir das wissen
 
@@ -45,3 +45,5 @@ Vier weitere Personen tragen ihn.
 — · שְׁמַעְיָהוּ
 
 Mehrere Personen tragen diesen Namen; die Nummer 8098 gehört ihnen allen.
+
+Nature : personne

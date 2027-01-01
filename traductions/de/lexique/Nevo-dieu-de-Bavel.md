@@ -21,7 +21,7 @@ Er galt als Sohn von [[Merodakh|Məřodākh]], dem großen Gott von [[Bavel|Bāv
 
 Jedes Jahr zum Neujahrsfest trug man sein Standbild aus seiner Stadt, Borsippa, bis nach [[Bavel|Bāvèl]], damit er seinen Vater begrüßt. Das war ein Fest.
 
-Auch [[Yeshaʿyahu|Yəshaʿyāhū]] zeigt Standbilder unterwegs, aber sie gehen ins Exil: „[[Merodakh|Bél]] *hat sich gebeugt, Nəvō sackt zusammen*“ (*Jesaja* 46:1). Man hat sie auf Tiere geladen, und die Tiere sind erschöpft. Die Götter konnten die Last nicht retten: Sie werden selbst weggeführt (46:2).
+Auch [[Yeshaʿyahu|YəshaʿYāhū]] zeigt Standbilder unterwegs, aber sie gehen ins Exil: „[[Merodakh|Bél]] *hat sich gebeugt, Nəvō sackt zusammen*“ (*Jesaja* 46:1). Man hat sie auf Tiere geladen, und die Tiere sind erschöpft. Die Götter konnten die Last nicht retten: Sie werden selbst weggeführt (46:2).
 
 Da spricht **YHWH** zum Haus von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Dieses Haus trägt er seit dem Mutterleib, und er wird es tragen, bis die Haare weiß sind (46:3-4). ==Sie werden getragen; er trägt.==
 
@@ -40,3 +40,5 @@ Der, der mit ihm genannt wird: [[Merodakh|Məřodākh oder Bél]]. Der Berg und 
 5015 b · נְבוֹ
 
 Der Buchstabe *a* derselben Nummer gehört dem Berg und den Städten.
+
+Nature : dieu

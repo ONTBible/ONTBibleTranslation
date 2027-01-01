@@ -61,3 +61,5 @@ Otras once personas lo llevan.
 G4826 · Συμεών
 
 El hebreo que se da aquí es el nombre que está detrás.
+
+Nature : personne

@@ -1,4 +1,4 @@
-# Səřāyāh（セ˘ラーヤー）、ʿĂsīʾél（ʿア˘スィーエーㇽ゚）の息子
+# SəřāYāh（セ˘ラーヤー）、ʿĂsīʾÉl（ʿア˘スィーエーㇽ゚）の息子
 
 ## 発音
 
@@ -10,30 +10,30 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Səřāyāh* / שְׂרָיָה)（セ˘ラーヤー）。この名は「Yāhはしっかりと立つ」という意味です。*Yāh*は**YHWH**の短い形です。
+(*SəřāYāh* / שְׂרָיָה)（セ˘ラーヤー）。この名は「Yāhはしっかりと立つ」という意味です。*Yāh*は**YHWH**の短い形です。
 
 ## Yéhūʾ（イェーフーʾ）の祖父
 
-このSəřāyāh（セ˘ラーヤー）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）族の人です。彼の名は、孫を紹介するために使われます。「[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]（イェーフーʾ）*、[[Yoshivyah|Yōshivyāh]]（ヨーシヴヤー）の子、Səřāyāh（セ˘ラーヤー）の子、[[ʿAsiʾel|ʿĂsīʾél]]（ʿア˘スィーエーㇽ゚）の子*」（*歴代誌上* 4:35）。[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]（イェーフーʾ）は、**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|Ḥizqiyyāhū]]（ʿヒㇲ゙ʿキッヤーフー）の時代の、部族の長の一人です。
+このSəřāyāh（セ˘ラーヤー）は[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）族の人です。彼の名は、孫を紹介するために使われます。「[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]（イェーフーʾ）*、[[Yoshivyah|YōshivYāh]]（ヨーシヴヤー）の子、SəřāYāh（セ˘ラーヤー）の子、[[ʿAsiʾel|ʿĂsīʾÉl]]（ʿア˘スィーエーㇽ゚）の子*」（*歴代誌上* 4:35）。[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]（イェーフーʾ）は、**mèlèkh**（メレ゚ッㇸ）の[[Ḥizqiyyahu|ḤizqiYYāhū]]（ʿヒㇲ゙ʿキッヤーフー）の時代の、部族の長の一人です。
 
 ですからSəřāyāh（セ˘ラーヤー）は、その二世代前に、[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の町々がある国の南で生きていました。どの町に住んでいたのか、本文は語っていません。
 
 ## あわせて読む
 
-家：父[[ʿAsiʾel|ʿĂsīʾél]]（ʿア˘スィーエーㇽ゚）。
+家：父[[ʿAsiʾel|ʿĂsīʾÉl]]（ʿア˘スィーエーㇽ゚）。
 
-息子：[[Yoshivyah|Yōshivyāh]]（ヨーシヴヤー）。
+息子：[[Yoshivyah|YōshivYāh]]（ヨーシヴヤー）。
 
 ## 同じ名の人
 
 ほかに6人がこの名を持っています。
 
-- [[Serayah-fils-d-ʿAzaryah|Səřāyāh（セ˘ラーヤー）、ʿĂzařyāh（ʿア˘ザㇽヤー）の息子]]
-- [[Serayah-fils-de-Neriyyah|Səřāyāh（セ˘ラーヤー）、Néřiyyāh（ネーリッヤー）の息子]]
-- [[Serayah-fils-de-Qenaz|Səřāyāh（セ˘ラーヤー）、Qənaz（ʿケ˘ナㇲ゙）の息子]]
-- [[Serayah-fils-de-Tanḥumet|Səřāyāh（セ˘ラーヤー）、Tanḥumèth（タンʿフメㇲ゚）の息子]]
-- [[Serayah-le-secretaire-de-Dawid|Səřāyāh（セ˘ラーヤー）、Dāwid（ダーウィㇳ゙）の書記官]]
-- [[Serayah-revenu-avec-Zerubbavel|Səřāyāh（セ˘ラーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
+- [[Serayah-fils-d-ʿAzaryah|SəřāYāh（セ˘ラーヤー）、ʿĂzařYāh（ʿア˘ザㇽヤー）の息子]]
+- [[Serayah-fils-de-Neriyyah|SəřāYāh（セ˘ラーヤー）、NéřiYYāh（ネーリッヤー）の息子]]
+- [[Serayah-fils-de-Qenaz|SəřāYāh（セ˘ラーヤー）、Qənaz（ʿケ˘ナㇲ゙）の息子]]
+- [[Serayah-fils-de-Tanḥumet|SəřāYāh（セ˘ラーヤー）、Tanḥumèth（タンʿフメㇲ゚）の息子]]
+- [[Serayah-le-secretaire-de-Dawid|SəřāYāh（セ˘ラーヤー）、Dāwid（ダーウィㇳ゙）の書記官]]
+- [[Serayah-revenu-avec-Zerubbavel|SəřāYāh（セ˘ラーヤー）、Zəřubbāvèl（ゼ˘ルッバーヴェㇽ゚）とともに帰った人]]
 
 ## どうして分かるのか
 
@@ -46,3 +46,5 @@
 — · שְׂרָיָה
 
 この名を持つ人は何人もいます。8304番は、その全員に共通の番号です。
+
+Nature : personne

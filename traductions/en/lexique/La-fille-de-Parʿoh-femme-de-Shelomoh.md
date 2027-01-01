@@ -12,7 +12,7 @@ Her dowry is a city. Her father took [[Gezer|Gèzèř]], burned it, killed its i
 
 [[Shelomoh|Shəlomoh]] has a house built for her, of the same work as the hall of his own palace (*1 Kings* 7:8). She then leaves the city of [[Dawid|Dāwid]] for “*her house, which he had built for her*” (*1 Kings* 9:24).
 
-Another book gives the reason for the move, in the mouth of [[Shelomoh|Shəlomoh]]: “*No wife of mine will live in the house of [[Dawid|Dāwid]], king of [[Yisraʾel|Yisřāʾél]], for these places are **qodèsh***” (*2 Chronicles* 8:11). That means set apart, because the ark of **YHWH** has entered there.
+Another book gives the reason for the move, in the mouth of [[Shelomoh|Shəlomoh]]: “*No wife of mine will live in the house of [[Dawid|Dāwid]], king of [[Yisraʾel|YisřāʾÉl]], for these places are **qodèsh***” (*2 Chronicles* 8:11). That means set apart, because the ark of **YHWH** has entered there.
 
 Later, the story puts her at the head of the many foreign women the king loved (*1 Kings* 11:1). She herself says nothing anywhere.
 
@@ -23,3 +23,5 @@ Later, the story puts her at the head of the many foreign women the king loved (
 ## Source
 
 — · *(the text does not give the name)*
+
+Nature : personne
